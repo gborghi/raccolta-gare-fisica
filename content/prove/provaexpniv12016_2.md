@@ -12,6 +12,7 @@ pdf: >-
 cluster: Meccanica
 n_problemi: '16'
 tags:
+  - topic/circuits
   - kg/prova
   - anno/2016
   - paese/Brasile

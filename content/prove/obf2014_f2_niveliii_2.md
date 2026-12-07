@@ -10,6 +10,12 @@ pdf: gare di altri paesi/Brasile/OBF214_Provas_2a_Fase/OBF2014_F2_NivelIII.pdf
 generator: llm-retranscribed
 tags:
   - kg/prova
+  - topic/electrostatics
+  - topic/wave-optics
+  - topic/geometric-optics
+  - topic/newtonian-mechanics
+  - topic/conservation-of-momentum
+  - topic/thermodynamics
 title: OBF 2014 · Fase 2 · Livello III
 ---
 

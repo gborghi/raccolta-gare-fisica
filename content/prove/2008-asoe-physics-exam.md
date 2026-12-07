@@ -9,7 +9,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="ASOE 2008 — Quesito 1" data-tags="kg/prova,paese/Australia,comp/ASOE"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="ASOE 2008 — Quesito 1" data-tags="kg/prova,paese/Australia,comp/ASOE,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -48,7 +48,7 @@ Una pietra caduta dal tetto di un edificio a un solo piano sulla superficie dell
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="ASOE 2008 — Quesito 2" data-tags="kg/prova,paese/Australia,comp/ASOE"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="ASOE 2008 — Quesito 2" data-tags="kg/prova,paese/Australia,comp/ASOE,topic/newtonian-mechanics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -91,7 +91,7 @@ Durante la collisione:
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="ASOE 2008 — Quesito 3" data-tags="kg/prova,paese/Australia,comp/ASOE,object/block"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="ASOE 2008 — Quesito 3" data-tags="kg/prova,paese/Australia,comp/ASOE,object/block,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -130,7 +130,7 @@ David esercita una forza orizzontale costante su una grande scatola di file che 
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="ASOE 2008 — Quesito 4" data-tags="kg/prova,paese/Australia,comp/ASOE,object/block"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="ASOE 2008 — Quesito 4" data-tags="kg/prova,paese/Australia,comp/ASOE,object/block,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -169,7 +169,7 @@ Se David, nella domanda precedente, raddoppia la forza orizzontale costante che 
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="ASOE 2008 — Quesito 5" data-tags="kg/prova,paese/Australia,comp/ASOE,object/star"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="ASOE 2008 — Quesito 5" data-tags="kg/prova,paese/Australia,comp/ASOE,object/star,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -212,7 +212,7 @@ Qual è la migliore dichiarazione del difetto nell'argomento sopra indicato?
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="ASOE 2008 — Quesito 6" data-tags="kg/prova,paese/Australia,comp/ASOE"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="ASOE 2008 — Quesito 6" data-tags="kg/prova,paese/Australia,comp/ASOE,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -259,7 +259,7 @@ Rachel e Jordan hanno mai la stessa velocità?
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="ASOE 2008 — Quesito 7" data-tags="kg/prova,paese/Australia,comp/ASOE"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="ASOE 2008 — Quesito 7" data-tags="kg/prova,paese/Australia,comp/ASOE,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -306,7 +306,7 @@ L'accelerazione di Rachel è uguale all'accelerazione di Giordania. Entrambe le 
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="ASOE 2008 — Quesito 8" data-tags="kg/prova,paese/Australia,comp/ASOE"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="ASOE 2008 — Quesito 8" data-tags="kg/prova,paese/Australia,comp/ASOE,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -345,7 +345,7 @@ Lara tiene il suo bambino pesato in un centro per la prima infanzia ogni quattro
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="ASOE 2008 — Quesito 9" data-tags="kg/prova,paese/Australia,comp/ASOE"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="ASOE 2008 — Quesito 9" data-tags="kg/prova,paese/Australia,comp/ASOE,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -384,7 +384,7 @@ Lara tiene il suo bambino pesato in un centro per la prima infanzia ogni quattro
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="ASOE 2008 — Quesito 10" data-tags="kg/prova,paese/Australia,comp/ASOE,object/tank-container"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="ASOE 2008 — Quesito 10" data-tags="kg/prova,paese/Australia,comp/ASOE,object/tank-container,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -397,7 +397,7 @@ Which graph shows the concentration $[Z]$ as a function of time? *(Five graphs A
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1l-Z2B6vCFV_5e861jMVDe5P7MgZ5fTwV/view)
 
 
@@ -410,12 +410,12 @@ Quale grafico mostra la concentrazione $[Z]$ in funzione del tempo? *(Quattro gr
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1l-Z2B6vCFV_5e861jMVDe5P7MgZ5fTwV/view)
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="ASOE 2008 — Quesito 11" data-tags="kg/prova,paese/Australia,comp/ASOE"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="ASOE 2008 — Quesito 11" data-tags="kg/prova,paese/Australia,comp/ASOE,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -440,15 +440,15 @@ d. Sketch a plot of the net force acting on the elephant as a function of time f
 
 <div class="qlang-split" data-lang="it"></div>
 
-Un elefante di stunt in un circo salta da una piattaforma per atterrare a decine di metri su un materasso sotto. A metà strada, l'elefante apre un paracadute, rallentando leggermente la sua discesa. In questa domanda vi viene chiesto di disegnare diagrammi del corpo libero. Un diagramma del corpo libero è un diagramma che mostra le forze, e solo le forze, che agiscono sul corpo di interesse.
+Un elefante da spettacolo in un circo salta da una piattaforma per atterrare, qualche decina di metri più in basso, su un materassino. A metà discesa, l'elefante apre un paracadute, rallentando leggermente la caduta. In questa domanda ti viene chiesto di disegnare diagrammi del corpo libero. Un diagramma del corpo libero è un diagramma che mostra le forze, e solo le forze, che agiscono sul corpo di interesse.
 
-a. Disegna un diagramma del corpo libero che mostri le forze che agiscono sull'elefante subito dopo che ha saltato dalla piattaforma, ma prima che il paracadutista si sia aperto. Indicare le dimensioni relative delle forze che agiscono secondo la lunghezza delle frecce che rappresentano le forze. *(2 marchi) *
+a. Disegna un diagramma del corpo libero che mostri le forze agenti sull'elefante immediatamente dopo che è saltato dalla piattaforma, ma prima che il paracadute si sia aperto. Indica le grandezze relative delle forze agenti mediante la lunghezza delle frecce che rappresentano le forze. *(2 punti)*
 
-b. Disegna un diagramma del corpo libero che mostra le forze che agiscono sull'elefante dopo che il paracadutista si è aperto, ma prima che l'elefante tocchi il materasso. Indicare le dimensioni relative delle forze che agiscono secondo la lunghezza delle frecce che rappresentano le forze. *(2 marchi) *
+b. Disegna un diagramma del corpo libero che mostri le forze agenti sull'elefante dopo che il paracadute si è aperto, ma prima che l'elefante tocchi il materasso. Indica le grandezze relative delle forze agenti mediante la lunghezza delle frecce che le rappresentano. *(2 punti)*
 
-c. Disegna un diagramma del corpo libero che mostra le forze che agiscono sull'elefante dopo che l'elefante tocca il materasso ma prima che si ferma completamente. Indicare le dimensioni relative delle forze che agiscono secondo la lunghezza delle frecce che rappresentano le forze. *(2 marchi) *
+c. Disegna un diagramma del corpo libero che mostri le forze agenti sull'elefante dopo che l'elefante ha toccato il materasso ma prima che si fermi completamente. Indica le grandezze relative delle forze agenti tramite la lunghezza delle frecce che rappresentano le forze. *(2 punti)*
 
-d. Segna un diagramma della forza della rete che agisce sull'elefante in funzione del tempo dal momento in cui salta dalla piattaforma fino a quando si riposa sul materasso. Etichettate tutti gli eventi rilevanti sullo schizzo, come l'ora in cui si apre il paracadute, l'ora in cui l'elefante tocca il materasso e l'ora in cui si riposa. *(4 marchi) *
+d. Disegna un grafico della forza risultante che agisce sull'elefante in funzione del tempo, a partire dal momento in cui l'elefante salta dalla piattaforma fino a quando non si ferma sul materasso. Sulla rappresentazione grafica, etichetta tutti gli eventi rilevanti, come l'istante in cui il paracadute si apre, l'istante in cui l'elefante tocca il materasso e l'istante in cui si ferma. *(4 punti)*
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -458,7 +458,7 @@ d. Segna un diagramma della forza della rete che agisce sull'elefante in funzion
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="ASOE 2008 — Quesito 12" data-tags="kg/prova,paese/Australia,comp/ASOE,object/gas,object/tank-container,object/resistor,object/battery,object/bubble"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="ASOE 2008 — Quesito 12" data-tags="kg/prova,paese/Australia,comp/ASOE,object/gas,object/tank-container,object/resistor,object/battery,object/bubble,topic/thermodynamics,topic/circuits,topic/kinetic-theory"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -489,43 +489,43 @@ e. Find the rate of change of the radius of the balloon as a function of its rad
 **Topic:** [[Thermodynamics]], [[Circuits]], [[Kinetic Theory]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Differential Equations (metodo)|Differential Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]], [[Resistor (object)|Resistor]], [[Battery (object)|Battery]], [[Bubble (object)|Bubble]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]], [[Resistor (object)|Resistor]], [[Battery (object)|Battery]], [[Bubble (object)|Bubble]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1l-Z2B6vCFV_5e861jMVDe5P7MgZ5fTwV/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Un uomo d'affari decide di riempire i palloncini con aria usando un compressore. Due serbatoi sono riempiti: uno con aria fresca in giardino invernale e l'altro con aria calda e umida da un bagno dopo la doccia. Il contatore di densità integrato sul compressore indica che l'aria del bagno è meno densa dell'aria del giardino.
+Un uomo d'affari decide di riempire dei palloncini d'aria usando un compressore. Vengono riempiti due serbatoi: uno con aria fresca da giardino invernale, l'altro con aria calda e umida proveniente da un bagno dopo la doccia. Il misuratore di densità integrato nel compressore indica che l'aria nel bagno è meno densa dell'aria nel giardino.
 
-a. Usando la legge dei gas ideali, spiegate perché sia la temperatura più alta che l'umidità più elevata contribuiscono alla diminuzione della densità dell'aria. *Suggestone: considerate due volumi di aria uguali alla stessa pressione.* *(2 marchi) *
+a. Utilizzando la legge dei gas ideali, spiega perché sia la temperatura più elevata sia l'umidità più alta contribuiscono alla diminuzione della densità dell'aria. *Suggerimento: considera due volumi uguali di aria alla stessa pressione.* *(2 punti)*
 
-Riempie due palloncini, uno da ogni serbatoio, dopo che è passato abbastanza tempo da far sì che l'aria sia ora a la stessa temperatura. Ogni pallone ha un numero uguale di molli d'aria.
+Riempie due palloncini, uno con l'aria di ciascun serbatoio, dopo che è trascorso un tempo sufficiente affinché l'aria sia ormai tutta alla stessa temperatura. In ciascun palloncino viene introdotto un uguale numero di moli di aria.
 
-b. Commento con spiegazione sulle relative dimensioni dei palloncini. *(2 marchi) *
+b. Commenta, fornendo una spiegazione, le dimensioni relative dei palloncini. *(2 punti)*
 
-c. Commento con spiegazione sulle relative masse dei palloncini. *(2 marchi) *
+c. Commenta, fornendo una spiegazione, le masse relative dei palloni. *(2 punti)*
 
-Un palloncino è riempito di molli d'aria $n$ e viene inserito una resistenza $R$ prima di sigillare il palloncino, lasciando le connessioni ad ogni estremità pendenti liberamente. Quando arriva il momento di far rivivere la festa, i terminali sono collegati a una batteria.
+Un pallone viene riempito con $n$ moli di aria e, prima che il pallone venga sigillato, si inserisce una resistenza di valore $R$, lasciando i collegamenti a ciascuna estremità penzolare liberamente. Quando arriva il momento di animare la festa, i terminali vengono collegati a una batteria.
 
-d. Spiegate cosa succede al pallone quando la batteria viene collegata. *(1 marchio) *
+d. Spiega cosa succede al pallone quando la batteria viene collegata. *(1 punto)*
 
-Quando la pelle del palloncino si allunga, la pressione all'interno del palloncino cambia in base alla
+Man mano che la superficie del pallone si allunga, la pressione all'interno del pallone varia in base a
 
 $$P = rG$$
 
-dove $G$ è una costante e $r$ è il raggio del palloncino sul raggio di interesse. La capacità termico (ratio del calore aggiunto alla variazione della temperatura del gas) può essere presumita essere costante $C$ sullo stesso intervallo.
+dove $G$ è una costante e $r$ è il raggio del pallone nell'intervallo di interesse. La capacità termica (rapporto tra il calore aggiunto e la variazione di temperatura del gas) può essere assunta costante e pari a $C$ nello stesso intervallo.
 
-e. Trova il tasso di variazione del raggio del palloncino in funzione del suo raggio e delle sue quantità costanti quando viene applicata una tensione $V$ alla resistenza. *(3 marchi) *
+e. Determinare la velocità di variazione del raggio del pallone in funzione del suo raggio e delle grandezze costanti quando una tensione $V$ viene applicata al resistore. *(3 punti)*
 
 **Topic:** [[Thermodynamics]], [[Circuits]], [[Kinetic Theory]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Differential Equations (metodo)|Differential Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]], [[Resistor (object)|Resistor]], [[Battery (object)|Battery]], [[Bubble (object)|Bubble]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]], [[Resistor (object)|Resistor]], [[Battery (object)|Battery]], [[Bubble (object)|Bubble]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1l-Z2B6vCFV_5e861jMVDe5P7MgZ5fTwV/view)
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="ASOE 2008 — Quesito 13" data-tags="kg/prova,paese/Australia,comp/ASOE,object/resistor,object/calorimeter"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="ASOE 2008 — Quesito 13" data-tags="kg/prova,paese/Australia,comp/ASOE,object/resistor,object/calorimeter,topic/thermodynamics,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -556,21 +556,21 @@ d. Is this consistent with your answer to part c? Why or why not? What else coul
 
 <div class="qlang-split" data-lang="it"></div>
 
-Simon sta facendo una tazza di cioccolato caldo. Mette un po' d'acqua nel caldaio e lo accende. L'acqua ha una capacità termico specifica di $4.2\ \text{kJ\,kg}^{-1}\text{K}^{-1}$, il che significa che occorre $4.2\ \text{kJ}$ per riscaldare $1\ \text{kg}$ di acqua di $1\ \text{K}$. La caldaia disegna $10\ \text{A}$ e è collegata a una normale presa di parete ($240\ \text{V}$).
+Simon sta preparando una tazza di cioccolata calda. Mette un po' d'acqua nella sua caldaia e la accende. L'acqua ha una capacità termica specifica di $4.2\ \text{kJ\,kg}^{-1}\text{K}^{-1}$, il che significa che occorrono $4.2\ \text{kJ}$ per riscaldare $1\ \text{kg}$ di acqua di $1\ \text{K}$. La caldaia assorbe $10\ \text{A}$ ed è collegata a una presa a muro normale ($240\ \text{V}$).
 
-a. Quanto tempo ci vorrà per far bollire $200\ \text{ml}$ l'acqua nella caldaia? Supponiamo che l'acqua comincia a $20\ ^\circ\text{C}$. Spiegate brevemente le altre ipotesi o approssimazioni che fate. *(4 marchi) *
+a. Quanto tempo ci vorrà perché il bollitore faccia bollire $200\ \text{ml}$ d'acqua? Si supponga che l'acqua parta da $20\ ^\circ\text{C}$. Spiega brevemente eventuali altre ipotesi o approssimazioni che adotti. *(4 punti)*
 
-b. Qual è la resistenza della cottura? *(1 marchio) *
+b. Qual è la resistenza del bollitore? *(1 punto)*
 
-Simon mescola la polvere di cioccolato con l' acqua calda $200\ \text{ml}$ per fare cioccolato caldo. Il cioccolato caldo è a una temperatura $T_{HC} = 90\ ^\circ\text{C}$. Simon non vuole bruciare la lingua e non vuole bere il suo cioccolato caldo, quindi aggiunge $50\ \text{ml}$ di latte freddo a temperatura $T_m = 4\ ^\circ\text{C}$.
+Simon mescola il cacao in polvere con la $200\ \text{ml}$ di acqua calda per preparare la cioccolata calda. La cioccolata calda è a una temperatura $T_{HC} = 90\ ^\circ\text{C}$. Simon non vuole bruciarsi la lingua ed è impaziente di bere la sua cioccolata calda, quindi aggiunge $50\ \text{ml}$ di latte freddo a una temperatura $T_m = 4\ ^\circ\text{C}$.
 
-c. Trova la nuova temperatura del cioccolato caldo una volta che il latte si è completamente mescolato. Spiegate brevemente le vostre ipotesi o le vostre approssimazioni. *(3 marchi) *
+c. Determina la nuova temperatura del cioccolato caldo una volta che il latte si sia mescolato completamente. Spiega brevemente eventuali ipotesi o approssimazioni che adotti. *(3 punti)*
 
-Simon, che studia scienze con entusiasmo e beve cauto cioccolato caldo, decide di misurare la temperatura del suo cioccolato caldo usando un termometro di liquido in vetro. Misura la temperatura come $70\ ^\circ\text{C}$.
+Simon, essendo uno studente di scienze entusiasta e un bevitore di cioccolata calda cauto, decide di misurare la temperatura della propria cioccolata calda utilizzando un termometro a liquido in vetro. Misura la temperatura e ottiene $70\ ^\circ\text{C}$.
 
-d. È coerente con la tua risposta alla parte c? Perché o perché no? Cosa altro potrebbe aver cambiato la temperatura del cioccolato caldo? *(2 marchi) *
+d. Ciò è coerente con la tua risposta alla parte c? Perché sì o perché no? Cos'altro avrebbe potuto accadere per modificare la temperatura del cioccolato caldo? *(2 punti)*
 
-Informazioni utili: * $0\ ^\circ\text{C} = 273\ \text{K}$; densità di acqua: $1\ \text{g/ml}$.
+*Informazioni utili:* $0\ ^\circ\text{C} = 273\ \text{K}$; densità dell'acqua: $1\ \text{g/ml}$.
 
 **Topic:** [[Thermodynamics]], [[Circuits]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -580,7 +580,7 @@ Informazioni utili: * $0\ ^\circ\text{C} = 273\ \text{K}$; densità di acqua: $1
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="ASOE 2008 — Quesito 14" data-tags="kg/prova,paese/Australia,comp/ASOE,object/capacitor,object/resistor"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="ASOE 2008 — Quesito 14" data-tags="kg/prova,paese/Australia,comp/ASOE,object/capacitor,object/resistor,topic/electrostatics,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -617,27 +617,27 @@ f. Given the physical situation, will the current actually be constant? Why or w
 
 <div class="qlang-split" data-lang="it"></div>
 
-Un condensatore è un componente utilizzato in molti circuiti elettrici che immagazzina la carica utilizzando un campo elettrico. La differenza di potenziale $V$ tra un condensatore è
+Un condensatore è un componente utilizzato in molti circuiti elettrici, che immagazzina carica tramite un campo elettrico. La differenza di potenziale $V$ ai capi di un condensatore è
 
 $$V = \frac{q}{C}$$
 
-in cui $q$ è la carica immagazzinata nel condensatore e $C$ è la capacità, una proprietà che dipende dal singolo condensatore.
+dove $q$ è la carica immagazzinata nel condensatore e $C$ è la capacità, una proprietà che dipende dal singolo condensatore.
 
-Un condensatore di piastre parallele è costituito da due piastre conduttrici parallele (una con carica $+q$, l'altra $-q$). Le piastre sono molto grandi rispetto alla distanza tra di loro e possono essere considerate infinite per una buona approssimazione. Ignora gli effetti di bordo.
+Un condensatore a piastre parallele è costituito da due piastre conduttrici parallele (una porta la carica $+q$, l'altra $-q$). Le piastre sono molto grandi rispetto alla distanza che le separa e, con una buona approssimazione, possono essere considerate infinite. Si trascurino gli effetti di bordo.
 
-a. Disegnare un diagramma di campo elettrico che mostri il campo dovuto alla carica positiva sulla targa superiore. *(1,5 marchi) *
+a. Disegna un diagramma del campo elettrico che mostri il campo dovuto alla carica positiva sulla piastra superiore. *(1,5 punti)*
 
-b. Disegnare un diagramma di campo elettrico che mostri il campo dovuto alla carica negativa sulla targa inferiore. *(1,5 marchi) *
+b. Disegna un diagramma del campo elettrico che mostri il campo dovuto alla carica negativa sulla piastra inferiore. *(1,5 punti)*
 
-c. Usando la sovrapposizione dei due campi disegnati nelle parti a e b, disegnare un diagramma di campo elettrico che mostra il campo totale nel condensatore di piastra parallela e intorno a esso. *(2 marchi) *
+c. Utilizzando la sovrapposizione dei due campi tracciati nelle parti a e b, disegna uno schema del campo elettrico che mostri il campo totale all'interno e intorno al condensatore a piastre parallele. *(2 punti)*
 
-Un condensatore con capacità $C$ e carica $q$ sulla piastra positiva è collegato a un circuito di resistenza $R$ in modo tale che la corrente sia permessa di scorrere, riducendo così la carica su ciascuna piastra.
+Un condensatore con capacità $C$ e carica $q$ sulla piastra positiva è collegato a un circuito con resistenza $R$ in modo che la corrente possa fluire, riducendo così la carica su ciascuna piastra.
 
-d. Trova la corrente quando il circuito è collegato per la prima volta. *(2 marchi) *
+d. Determina la corrente quando il circuito viene collegato per la prima volta. *(2 punti)*
 
-e. Supponendo che la corrente sia costante, quanto tempo prima non ci sarà carica sulle piastre? *(2 marchi) *
+e. Supponendo che la corrente sia costante, quanto tempo passerà prima che sulle placche non rimanga alcuna carica? *(2 punti)*
 
-f. Data la situazione fisica, la corrente sarà davvero costante? Perché o perché no? *(1 marchio) *
+f. Data la situazione fisica, la corrente sarà effettivamente costante? Perché sì o perché no? *(1 punto)*
 
 **Topic:** [[Electrostatics]], [[Circuits]]
 **Metodi:** [[Gauss's Law (metodo)|Gauss's Law]], [[Electric Potential Method (metodo)|Electric Potential Method]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
@@ -647,7 +647,7 @@ f. Data la situazione fisica, la corrente sarà davvero costante? Perché o perc
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="ASOE 2008 — Quesito 15" data-tags="kg/prova,paese/Australia,comp/ASOE,object/mirror"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="ASOE 2008 — Quesito 15" data-tags="kg/prova,paese/Australia,comp/ASOE,object/mirror,topic/oscillations-e-waves,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -683,26 +683,26 @@ c. Plot an appropriate graph on the graph paper provided and find the velocity o
 
 <div class="qlang-split" data-lang="it"></div>
 
-Un'onda con lunghezza d'onda $\lambda$, periodo $T$ e ampiezza $A$ viaggia nella direzione positiva $x$.
+Un'onda con lunghezza d'onda $\lambda$, periodo $T$ e ampiezza $A$ si propaga nella direzione $x$ positiva.
 
-a. Segna l'onda in tempo $t = 0$ con la marcatura di eventuali quantità rilevanti sugli assi. Sulla stessa linea di riferimento, disegnare anche l'onda a $t = \tfrac{1}{2}T$. Assicurati di etichettare quale onda si verifica a che ora. *(2 marchi) *
+a. Disegna lo schizzo dell'onda al tempo $t = 0$, indicando sugli assi le grandezze rilevanti. Sullo stesso sistema di assi, disegna anche lo schizzo dell'onda al tempo $t = \tfrac{1}{2}T$. Assicurati di etichettare quale onda si verifica in quale tempo. *(2 punti)*
 
-b. Derivare, mostrando tutto il vostro lavoro, la relazione tra lunghezza d'onda, frequenza e velocità dell'onda:
+b. Deriva, mostrando tutti i tuoi passaggi, la relazione tra la lunghezza d'onda, la frequenza e la velocità dell'onda:
 
 $$v = f\lambda$$
 
-Sarà utile riferirsi alla tua risposta dalla parte a. *(2 marchi) *
+Riferirsi alla tua risposta della parte a sarà utile. *(2 punti)*
 
-Lucy si trova a breve distanza di fronte a uno specchio e canta una nota pura in modo tale che dove si trova sente un volume ridotto della nota a causa di interferenze tra la nota mentre la canta e quando si riflette di nuovo su di lei.
+Lucy si trova a breve distanza davanti a uno specchio e canta una nota pura in modo che, nel punto in cui si trova, senta la nota con un volume ridotto a causa dell'interferenza tra la nota che canta e quella che le viene riflessa indietro.
 
-Lucy canta una serie di note pure e registra quanto è lontana dallo specchio per ogni nota quando trova il primo punto tranquillo dallo specchio. I suoi dati sono riportati di seguito:
+Lucy canta una serie di note pure e registra, per ciascuna nota, a che distanza si trova dallo specchio quando trova il primo punto tranquillo rispetto allo specchio. I suoi dati sono riportati di seguito:
 
-# Nota # A # B # C # D # E # F #
+| Note | A | B | C | D | E | F |
 |------|-----|-----|-----|-----|-----|-----|
-# Frequenza # 440 # 494 # 523 # 587 # 659 # 698 #
-Per questo, ho pensato che sarebbe meglio se non fosse un'altra cosa.
+| Frequenza (Hz) | 440 | 494 | 523 | 587 | 659 | 698 |
+| Distanza (m) | 0.39 | 0.36 | 0.33 | 0.30 | 0.28 | 0.24 |
 
-c. Tracciate un grafico appropriato sulla carta grafica fornita e trovate la velocità del suono nel bagno di Lucy. *(6 marchi) *
+c. Traccia un grafico appropriato sul foglio a quadretti fornito e determina la velocità del suono nel bagno di Lucy. *(6 punti)*
 
 **Topic:** [[Oscillations & Waves]], [[Wave Optics]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
@@ -712,7 +712,7 @@ c. Tracciate un grafico appropriato sulla carta grafica fornita e trovate la vel
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="ASOE 2008 — Quesito 16" data-tags="kg/prova,paese/Australia,comp/ASOE,object/inclined-plane"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="ASOE 2008 — Quesito 16" data-tags="kg/prova,paese/Australia,comp/ASOE,object/inclined-plane,topic/newtonian-mechanics,topic/conservation-of-energy,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -743,21 +743,21 @@ c. Explain how you could experimentally determine the coefficient of friction $\
 
 <div class="qlang-split" data-lang="it"></div>
 
-Kate e Mary scendono sulla scorciante pendice della disperazione, che può essere considerata senza attrito per una buona approssimazione. Kate ha massa $m_K = 70\ \text{kg}$ e parte dal riposo in cima alla pendicia. Mary ha massa $m_M = 60\ \text{kg}$ e siede sulla parte piatta della diapositiva, $1\ \text{m}$ sopra il terreno. La parte superiore della pendenza è $3\ \text{m}$ sopra la parte piatta e la parte inferiore della pendenza è inclinata a $25°$ verso l'orizzontale.
+Kate e Mary stanno scivolando giù per il pendio scivoloso della disperazione, il quale può essere considerato, con buona approssimazione, privo di attrito. Kate ha massa $m_K = 70\ \text{kg}$ e parte da ferma in cima al pendio. Mary ha massa $m_M = 60\ \text{kg}$ e siede sulla parte piana della pista da scivolo, a $1\ \text{m}$ di altezza rispetto al suolo. La cima del pendio si trova a $3\ \text{m}$ di altezza rispetto alla parte piana, e la base del pendio forma un angolo di $25°$ con l'orizzontale.
 
-a. Quanto veloce viaggia Kate quando raggiunge Mary? *(3 marchi) *
+a. A che velocità viaggia Kate quando raggiunge Mary? *(3 punti)*
 
-Quando Kate raggiunge Mary si scontrano e continuano a muoversi insieme.
+Quando Kate raggiunge Mary, si scontrano e continuano a scendere insieme sullo scivolo.
 
-b. Quanto veloci sono Kate e Mary dopo l'incidente? *(2,5 punti) *
+b. Con che velocità si stanno muovendo Kate e Mary immediatamente dopo la collisione? *(2,5 punti)*
 
-In fondo alla pendenza si trova la pista di ghiaia di doom inclinata in un angolo di $25°$ verso l'orizzontale. Quando l'attrito agisce su un corpo che scivola in pendice, la forza di attrito viene data da
+In fondo al pendio si trova il sentiero di ghiaia della rovina, inclinato di un angolo di $25°$ rispetto all'orizzontale. Quando l'attrito agisce su un corpo che scivola lungo un pendio ruvido, la forza di attrito è data da
 
 $$F = \mu N$$
 
-dove $N$ è la forza normale sul corpo a causa della superficie lungo la quale si scivola, e $\mu$ è il coefficiente di attrito per queste due superfici, determinato solitamente sperimentalmente.
+dove $N$ è la forza normale agente sul corpo a causa della superficie lungo la quale esso scivola, e $\mu$ è il coefficiente di attrito per quelle due superfici, di solito determinato sperimentalmente.
 
-c. Spiegare come si potrebbe determinare sperimentalmente il coefficiente di attrito $\mu$ tra gli scaricatori e la pista. Includere nella tua spiegazione quali misure effettuare, come ridurre al minimo le incertezze nelle misurazioni e come utilizzare le tue misurazioni per trovare $\mu$. *(4,5 punti) *
+c. Spiega come potresti determinare sperimentalmente il coefficiente di attrito $\mu$ tra i pattini e la rotaia. Nella tua spiegazione, includi quali misurazioni effettueresti, come ridurresti al minimo le incertezze nelle misurazioni e come utilizzeresti le tue misurazioni per trovare $\mu$. *(4,5 punti)*
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]], [[Conservation of Momentum]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]

@@ -10,6 +10,10 @@ pdf: gare di altri paesi/Brasile/OBF214_Provas_1a_Fase/OBF2014_F1_NII_V1.pdf
 cluster: Meccanica
 n_problemi: '2'
 tags:
+  - topic/newtonian-mechanics
+  - topic/rotational-dynamics
+  - topic/conservation-of-energy
+  - topic/thermodynamics
   - kg/prova
   - anno/2014
   - paese/Brasile

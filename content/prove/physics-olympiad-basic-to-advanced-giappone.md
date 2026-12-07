@@ -154,7 +154,7 @@ Densità dell'acqua di mare: $\rho_{\text{sea}} = 1.03 \times 10^3\,\text{kg/m}^
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Giappone — Quesito 4" data-tags="kg/prova,paese/Giappone,comp/Giappo,cluster/Meccanica,object/star"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Giappone — Quesito 4" data-tags="kg/prova,paese/Giappone,comp/Giappo,cluster/Meccanica,object/star,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -264,7 +264,7 @@ Al mezzogiorno del solstizio estivo, l'angolo di altitudine del Sole (angolo sop
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Giappone — Quesito 6" data-tags="kg/prova,paese/Giappone,comp/Giappo,cluster/Meccanica,object/droplet"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Giappone — Quesito 6" data-tags="kg/prova,paese/Giappone,comp/Giappo,cluster/Meccanica,object/droplet,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -387,19 +387,25 @@ A ball is thrown horizontally from the top of a cliff of height $H$ with initial
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Problema 2.2. Pallina lanciata da un dirupo**
+**Problema 2.2. Palla lanciata da una scogliera**
 
-Una pallina viene lanciata orizzontalmente dalla cima di un dirupo alto $H$ con velocità iniziale $v_0$.
+Una palla viene lanciata orizzontalmente dalla cima di una scogliera alta $H$ con una velocità iniziale di $v_0$.
 
-(1) Determinare il tempo $t$ impiegato per colpire il suolo.
+(1) Determina il tempo $t$ necessario per toccare terra.
 
-(2) Determinare la distanza orizzontale $x$ percorsa.
+(2) Determina la distanza orizzontale $x$ percorsa.
 
-(3) Determinare la velocità della pallina subito prima dell'impatto con il suolo.
+(3) Determina la velocità della palla immediatamente prima che tocchi terra.
 
-(4) Determinare l'angolo $\alpha$ che il vettore velocità forma con l'orizzontale subito prima dell'impatto.
+(4) Determina l'angolo $\alpha$ che il vettore velocità forma con l'orizzontale subito prima dell'impatto.
 
-(Prima sfida)
+(la 1st Sfida)
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Ball (object)|Ball]], [[Projectile (object)|Projectile]]
+**Fonte:** [Testo (PDF) — p.49](https://drive.google.com/file/d/1j0sRhYUcwMA12L6LbZyLA4ICY-NlXN3w/view)
 
 
 
@@ -513,7 +519,7 @@ Un secondo treno di lunghezza $L$ passa attraverso una piattaforma di stazione d
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="Giappone — Quesito 11" data-tags="kg/prova,paese/Giappone,comp/Giappo,cluster/Meccanica"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="Giappone — Quesito 11" data-tags="kg/prova,paese/Giappone,comp/Giappo,cluster/Meccanica,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -564,7 +570,7 @@ Un paracadutista di massa $m$ cade attraverso l'aria con una forza di trazione p
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="Giappone — Quesito 12" data-tags="kg/prova,paese/Giappone,comp/Giappo,cluster/Meccanica,object/inclined-plane,topic/newtonian-mechanics,argomento/meccanica,difficolta/3,multidisciplina/mono"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="Giappone — Quesito 12" data-tags="kg/prova,paese/Giappone,comp/Giappo,cluster/Meccanica,object/inclined-plane,topic/newtonian-mechanics,argomento/meccanica,difficolta/3,multidisciplina/mono,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -662,7 +668,7 @@ Un blocco di massa $m$ è situato su un piano inclinato di angolo $\theta$. Il c
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="Giappone — Quesito 14" data-tags="kg/prova,paese/Giappone,comp/Giappo,cluster/Meccanica,object/satellite,object/planet,object/star"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="Giappone — Quesito 14" data-tags="kg/prova,paese/Giappone,comp/Giappo,cluster/Meccanica,object/satellite,object/planet,object/star,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -717,7 +723,7 @@ Date: Distanza Terra  Sole $r_E = 1.50 \times 10^{11}\,\text{m}$; Distanza Giove
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="Giappone — Quesito 15" data-tags="kg/prova,paese/Giappone,comp/Giappo,cluster/Meccanica,object/pulley,object/rope-string,object/disk,topic/rotational-dynamics,argomento/meccanica,difficolta/3,multidisciplina/mono"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="Giappone — Quesito 15" data-tags="kg/prova,paese/Giappone,comp/Giappo,cluster/Meccanica,object/pulley,object/rope-string,object/disk,topic/rotational-dynamics,argomento/meccanica,difficolta/3,multidisciplina/mono,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -738,7 +744,7 @@ An Atwood machine consists of two masses $m_1$ and $m_2$ ($m_1 > m_2$) connected
 **Topic:** [[Rotational Dynamics]] [[Newtonian Mechanics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pulley (object)|Pulley]], [[Rope/String (object)|Rope/String]], [[Disk (object)|Disk]]
+**Objects:** [[Pulley (object)|Pulley]], [[Rope-String (object)|Rope/String]], [[Disk (object)|Disk]]
 **Fonte:** [Testo (PDF) — p.88](https://drive.google.com/file/d/1j0sRhYUcwMA12L6LbZyLA4ICY-NlXN3w/view)
 
 
@@ -759,7 +765,7 @@ Una macchina Atwood è composta da due masse $m_1$ e $m_2$ ($m_1 > m_2$) collega
 **Topic:** [[Rotational Dynamics]] [[Newtonian Mechanics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pulley (object)|Pulley]], [[Rope/String (object)|Rope/String]], [[Disk (object)|Disk]]
+**Objects:** [[Pulley (object)|Pulley]], [[Rope-String (object)|Rope/String]], [[Disk (object)|Disk]]
 **Fonte:** [Testo (PDF) — p.88](https://drive.google.com/file/d/1j0sRhYUcwMA12L6LbZyLA4ICY-NlXN3w/view)
 
 
@@ -874,7 +880,7 @@ La legge di Hubble afferma che le galassie lontane si allontanano da noi con vel
 
 
 
-<span class="atom-split" id="q18" data-atom="q18" data-title="Giappone — Quesito 18" data-tags="kg/prova,paese/Giappone,comp/Giappo,cluster/Meccanica,object/rope-string,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/2,multidisciplina/mono"></span>
+<span class="atom-split" id="q18" data-atom="q18" data-title="Giappone — Quesito 18" data-tags="kg/prova,paese/Giappone,comp/Giappo,cluster/Meccanica,object/rope-string,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/2,multidisciplina/mono,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -899,7 +905,7 @@ A transverse sinusoidal wave on a string is described by $y(x,t) = A\sin(kx - \o
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.113](https://drive.google.com/file/d/1j0sRhYUcwMA12L6LbZyLA4ICY-NlXN3w/view)
 
 
@@ -924,12 +930,12 @@ Un'onda sinusoidale trasversale su una stringa è descritta da $y(x,t) = A\sin(k
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.113](https://drive.google.com/file/d/1j0sRhYUcwMA12L6LbZyLA4ICY-NlXN3w/view)
 
 
 
-<span class="atom-split" id="q19" data-atom="q19" data-title="Giappone — Quesito 19" data-tags="kg/prova,paese/Giappone,comp/Giappo,cluster/Meccanica,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/3,multidisciplina/mono"></span>
+<span class="atom-split" id="q19" data-atom="q19" data-title="Giappone — Quesito 19" data-tags="kg/prova,paese/Giappone,comp/Giappo,cluster/Meccanica,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/3,multidisciplina/mono,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -980,7 +986,7 @@ Due microfoni sono posizionati a distanza $d = 1.0\,\text{m}$ a distanza lungo u
 
 
 
-<span class="atom-split" id="q20" data-atom="q20" data-title="Giappone — Quesito 20" data-tags="kg/prova,paese/Giappone,comp/Giappo,cluster/Meccanica"></span>
+<span class="atom-split" id="q20" data-atom="q20" data-title="Giappone — Quesito 20" data-tags="kg/prova,paese/Giappone,comp/Giappo,cluster/Meccanica,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1082,7 +1088,7 @@ L'indice di rifrazione $n$ del vetro dipende dalla lunghezza d'onda (dispersione
 
 
 
-<span class="atom-split" id="q22" data-atom="q22" data-title="Giappone — Quesito 22" data-tags="kg/prova,paese/Giappone,comp/Giappo,cluster/Meccanica,object/battery,object/resistor"></span>
+<span class="atom-split" id="q22" data-atom="q22" data-title="Giappone — Quesito 22" data-tags="kg/prova,paese/Giappone,comp/Giappo,cluster/Meccanica,object/battery,object/resistor,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1137,7 +1143,7 @@ Un circuito contiene due batterie con FEM $\varepsilon_1 = 12\,\text{V}$ (resist
 
 
 
-<span class="atom-split" id="q23" data-atom="q23" data-title="Giappone — Quesito 23" data-tags="kg/prova,paese/Giappone,comp/Giappo,cluster/Meccanica,object/resistor"></span>
+<span class="atom-split" id="q23" data-atom="q23" data-title="Giappone — Quesito 23" data-tags="kg/prova,paese/Giappone,comp/Giappo,cluster/Meccanica,object/resistor,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1184,7 +1190,7 @@ Dodici resistitori uguali, ciascuno di resistenza $R$, sono collegati lungo i bo
 
 
 
-<span class="atom-split" id="q24" data-atom="q24" data-title="Giappone — Quesito 24" data-tags="kg/prova,paese/Giappone,comp/Giappo,cluster/Meccanica,object/coil"></span>
+<span class="atom-split" id="q24" data-atom="q24" data-title="Giappone — Quesito 24" data-tags="kg/prova,paese/Giappone,comp/Giappo,cluster/Meccanica,object/coil,topic/electromagnetism,topic/electromagnetic-induction"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1239,7 +1245,7 @@ Un generatore a mano (dynamo) è costituito da una bobina rettangolare di giri $
 
 
 
-<span class="atom-split" id="q25" data-atom="q25" data-title="Giappone — Quesito 25" data-tags="kg/prova,paese/Giappone,comp/Giappo,cluster/Meccanica,object/wire,object/coil,object/solenoid"></span>
+<span class="atom-split" id="q25" data-atom="q25" data-title="Giappone — Quesito 25" data-tags="kg/prova,paese/Giappone,comp/Giappo,cluster/Meccanica,object/wire,object/coil,object/solenoid,topic/electromagnetism,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1302,7 +1308,7 @@ Il problema 4.4. Legge di Biot e Savart
 
 
 
-<span class="atom-split" id="q26" data-atom="q26" data-title="Giappone — Quesito 26" data-tags="kg/prova,paese/Giappone,comp/Giappo,cluster/Meccanica,object/mirror"></span>
+<span class="atom-split" id="q26" data-atom="q26" data-title="Giappone — Quesito 26" data-tags="kg/prova,paese/Giappone,comp/Giappo,cluster/Meccanica,object/mirror,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1357,7 +1363,7 @@ Le equazioni di Maxwell nel vuoto prevedono onde elettromagnetiche.
 
 
 
-<span class="atom-split" id="q27" data-atom="q27" data-title="Giappone — Quesito 27" data-tags="kg/prova,paese/Giappone,comp/Giappo,cluster/Meccanica,object/point-charge"></span>
+<span class="atom-split" id="q27" data-atom="q27" data-title="Giappone — Quesito 27" data-tags="kg/prova,paese/Giappone,comp/Giappo,cluster/Meccanica,object/point-charge,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1404,7 +1410,7 @@ Una particella carica di massa $m$, carica $q > 0$, entra in una regione di camp
 
 
 
-<span class="atom-split" id="q28" data-atom="q28" data-title="Giappone — Quesito 28" data-tags="kg/prova,paese/Giappone,comp/Giappo,cluster/Meccanica,object/rod"></span>
+<span class="atom-split" id="q28" data-atom="q28" data-title="Giappone — Quesito 28" data-tags="kg/prova,paese/Giappone,comp/Giappo,cluster/Meccanica,object/rod,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1447,7 +1453,7 @@ Il problema 5.1. Proprietà della temperatura
 
 
 
-<span class="atom-split" id="q29" data-atom="q29" data-title="Giappone — Quesito 29" data-tags="kg/prova,paese/Giappone,comp/Giappo,cluster/Meccanica,object/ball"></span>
+<span class="atom-split" id="q29" data-atom="q29" data-title="Giappone — Quesito 29" data-tags="kg/prova,paese/Giappone,comp/Giappo,cluster/Meccanica,object/ball,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1498,7 +1504,7 @@ Quando una palla di massa $m$ cade da un'altezza $h$ e si riposa (collissione in
 
 
 
-<span class="atom-split" id="q30" data-atom="q30" data-title="Giappone — Quesito 30" data-tags="kg/prova,paese/Giappone,comp/Giappo,cluster/Meccanica,object/gas"></span>
+<span class="atom-split" id="q30" data-atom="q30" data-title="Giappone — Quesito 30" data-tags="kg/prova,paese/Giappone,comp/Giappo,cluster/Meccanica,object/gas,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1549,7 +1555,7 @@ Un mole di un gas monatomo ideale subisce il seguente ciclo: (A→B) espansione 
 
 
 
-<span class="atom-split" id="q31" data-atom="q31" data-title="Giappone — Quesito 31" data-tags="kg/prova,paese/Giappone,comp/Giappo,cluster/Meccanica,object/tank-container"></span>
+<span class="atom-split" id="q31" data-atom="q31" data-title="Giappone — Quesito 31" data-tags="kg/prova,paese/Giappone,comp/Giappo,cluster/Meccanica,object/tank-container,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1570,7 +1576,7 @@ A thermos contains $m_1 = 200\,\text{g}$ of tea at $T_1 = 80°\text{C}$. You add
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.209](https://drive.google.com/file/d/1j0sRhYUcwMA12L6LbZyLA4ICY-NlXN3w/view)
 
 
@@ -1591,12 +1597,12 @@ Un termo contiene $m_1 = 200\,\text{g}$ di tè a $T_1 = 80°\text{C}$. Aggiungi 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.209](https://drive.google.com/file/d/1j0sRhYUcwMA12L6LbZyLA4ICY-NlXN3w/view)
 
 
 
-<span class="atom-split" id="q32" data-atom="q32" data-title="Giappone — Quesito 32" data-tags="kg/prova,paese/Giappone,comp/Giappo,cluster/Meccanica,object/atom"></span>
+<span class="atom-split" id="q32" data-atom="q32" data-title="Giappone — Quesito 32" data-tags="kg/prova,paese/Giappone,comp/Giappo,cluster/Meccanica,object/atom,topic/thermodynamics,topic/kinetic-theory"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1695,7 +1701,7 @@ Relazione Einstein Smoluchowski.
 
 
 
-<span class="atom-split" id="q33" data-atom="q33" data-title="Giappone — Quesito 33" data-tags="kg/prova,paese/Giappone,comp/Giappo,cluster/Meccanica,object/gas,object/tank-container"></span>
+<span class="atom-split" id="q33" data-atom="q33" data-title="Giappone — Quesito 33" data-tags="kg/prova,paese/Giappone,comp/Giappo,cluster/Meccanica,object/gas,object/tank-container,topic/thermodynamics,topic/kinetic-theory"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1738,7 +1744,7 @@ Suppose $N$ gas molecules of mass $m$ are in a box of volume $V = LS$ (length $L
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
 **Metodi:** [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.228](https://drive.google.com/file/d/1j0sRhYUcwMA12L6LbZyLA4ICY-NlXN3w/view)
 
 
@@ -1781,7 +1787,7 @@ Supponiamo che le molecole di gas $N$ di massa $m$ siano in una scatola di volum
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
 **Metodi:** [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.228](https://drive.google.com/file/d/1j0sRhYUcwMA12L6LbZyLA4ICY-NlXN3w/view)
 
 
@@ -1841,7 +1847,7 @@ Nota: nel 1960, Pound e Rebka misurarono questo spostamento gravitazionale al ro
 
 
 
-<span class="atom-split" id="q35" data-atom="q35" data-title="Giappone — Quesito 35" data-tags="kg/prova,paese/Giappone,comp/Giappo,cluster/Meccanica,object/cart,object/mirror,object/satellite"></span>
+<span class="atom-split" id="q35" data-atom="q35" data-title="Giappone — Quesito 35" data-tags="kg/prova,paese/Giappone,comp/Giappo,cluster/Meccanica,object/cart,object/mirror,object/satellite,topic/special-relativity"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -2105,7 +2111,7 @@ In un ammasso di sodio di atomi $N$, gli elettroni sono confinati in una sfera d
 
 
 
-<span class="atom-split" id="q37" data-atom="q37" data-title="Giappone — Quesito 37" data-tags="kg/prova,paese/Giappone,comp/Giappo,cluster/Meccanica,object/star,object/electron"></span>
+<span class="atom-split" id="q37" data-atom="q37" data-title="Giappone — Quesito 37" data-tags="kg/prova,paese/Giappone,comp/Giappo,cluster/Meccanica,object/star,object/electron,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -2196,7 +2202,7 @@ Trova gli esponenti $a$ e $b$ in ciascun caso.
 
 
 
-<span class="atom-split" id="q38" data-atom="q38" data-title="Giappone — Quesito 38" data-tags="kg/prova,paese/Giappone,comp/Giappo,cluster/Meccanica,object/cylinder,object/piston,object/gas,object/manometer"></span>
+<span class="atom-split" id="q38" data-atom="q38" data-title="Giappone — Quesito 38" data-tags="kg/prova,paese/Giappone,comp/Giappo,cluster/Meccanica,object/cylinder,object/piston,object/gas,object/manometer,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -2273,7 +2279,7 @@ Incertezza del prodotto: $\Delta c = \sqrt{(P \cdot \Delta V)^2 + (V \cdot \Delt
 
 
 
-<span class="atom-split" id="q39" data-atom="q39" data-title="Giappone — Quesito 39" data-tags="kg/prova,paese/Giappone,comp/Giappo,cluster/Meccanica,object/cylinder,object/gas"></span>
+<span class="atom-split" id="q39" data-atom="q39" data-title="Giappone — Quesito 39" data-tags="kg/prova,paese/Giappone,comp/Giappo,cluster/Meccanica,object/cylinder,object/gas,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -2344,7 +2350,7 @@ Una quantità fissa di aria è contenuta in un cilindro chiuso da un tappo di go
 
 
 
-<span class="atom-split" id="q40" data-atom="q40" data-title="Giappone — Quesito 40" data-tags="kg/prova,paese/Giappone,comp/Giappo,cluster/Meccanica,object/cylinder,object/piston,object/gas"></span>
+<span class="atom-split" id="q40" data-atom="q40" data-title="Giappone — Quesito 40" data-tags="kg/prova,paese/Giappone,comp/Giappo,cluster/Meccanica,object/cylinder,object/piston,object/gas,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -2423,7 +2429,7 @@ Usando la legge di Boyle $P \cdot V = c$: $f = cS/V - P_0 S$.
 
 
 
-<span class="atom-split" id="q41" data-atom="q41" data-title="Giappone — Quesito 41" data-tags="kg/prova,paese/Giappone,comp/Giappo,cluster/Fisica Moderna,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/3,multidisciplina/multi,object/diffraction-grating,object/photon,object/screen"></span>
+<span class="atom-split" id="q41" data-atom="q41" data-title="Giappone — Quesito 41" data-tags="kg/prova,paese/Giappone,comp/Giappo,cluster/Fisica Moderna,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/3,multidisciplina/multi,object/diffraction-grating,object/photon,object/screen,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -2464,31 +2470,29 @@ An LED emits light when the applied voltage $V$ satisfies $eV \ge h\nu$, where $
 
 <div class="qlang-split" data-lang="it"></div>
 
-Esercizio pratico 2. Misurazione della costante di Planck
+**Esercizio pratico 2. Misurazione della costante di Planck**
 
-**Sopporto**: Misurare la lunghezza d'onda $\lambda$ della luce dei LED utilizzando una griglia di diffrazione, quindi misurare l'energia fotonica $E$ della tensione di attivazione del LED e utilizzare $E = h\nu = hc/\lambda$ per determinare la costante di Planck $h$.
+**Scopo**: misurare la lunghezza d'onda $\lambda$ della luce emessa dai LED utilizzando un reticolo di diffrazione, quindi misurare l'energia del fotone $E$ a partire dalla tensione di accensione del LED, e utilizzare $E = h\nu = hc/\lambda$ per determinare la costante di Planck $h$.
 
-**Esperimento 1: misurazione della lunghezza d'onda**
+**Esperimento 1: Misura della lunghezza d'onda**
 
-Utilizzando uno spettroscopio semplice con griglia di diffrazione (intervallo di scarico $d = 2.00 \times 10^{-6}\,\text{m}$), la condizione di interferenza costruttiva è:
-$$\frac{xd}{\sqrt{l^2 + x^2}} = m\lambda \quad (m = 0, 1, 2, \ldots)$$
-dove $l$ è la distanza tra la griglia e lo schermo e $x$ è il spostamento del punto di ordine $m$.
+Utilizzando uno spettroscopio semplice con reticolo di diffrazione (passo delle righe del reticolo $d = 2.00 \times 10^{-6}\,\text{m}$), la condizione di interferenza costruttiva è: $$\frac{xd}{\sqrt{l^2 + x^2}} = m\lambda \quad (m = 0, 1, 2, \ldots)$$, dove $l$ è la distanza tra il reticolo e lo schermo e $x$ è lo spostamento del punto della $m$-esima ordine.
 
-(1) Usando lo spettroscopio, misurare $x$ per il punto di diffrazione $m = 1$ di ogni colore LED (rosso, verde, blu). Registrazione $l$ (distanza da griglia a fessura). Calcolare $\lambda$ per ciascuna.
+(1) Utilizzando lo spettroscopio, misura $x$ per la macchia di diffrazione $m = 1$ di ciascun colore LED (rosso, verde, blu). Registra $l$ (distanza tra il reticolo e la fenditura). Calcola $\lambda$ per ciascuno.
 
-(2) Estimare l'incertezza in $\lambda$ a causa delle incertezze di misura in $x$ e $l$.
+(2) Stimare l'incertezza in $\lambda$ dovuta alle incertezze di misura in $x$ e $l$.
 
-**Esperimento 2: misurazione dell'energia fotonica**
+**Esperimento 2: Misurazione dell'energia dei fotoni**
 
-Un LED emette luce quando la tensione applicata $V$ soddisfa $eV \ge h\nu$, dove $e$ è la carica elementare. Al soglio $eV_{\text{threshold}} = h\nu = hc/\lambda$.
+Un LED emette luce quando la tensione applicata $V$ soddisfa $eV \ge h\nu$, dove $e$ è la carica elementare. Ala soglia, $eV_{\text{threshold}} = h\nu = hc/\lambda$.
 
-(3) Aumentare lentamente la tensione di ogni LED fino a quando non comincia a emettere luce. Registra la tensione soglia $V_{\text{threshold}}$.
+(3) Aumentare lentamente la tensione ai capi di ciascun LED finché non inizia appena a emettere luce. Registrare la tensione di soglia $V_{\text{threshold}}$.
 
-(4) Calcolare $h = eV_{\text{threshold}} \lambda / c$ per ogni colore LED. Metaglia dei risultati per ottenere la migliore stima di $h$.
+(4) Calcola $h = eV_{\text{threshold}} \lambda / c$ per ciascun colore LED. Fai la media dei risultati per ottenere la migliore stima di $h$.
 
-(5) Confronta il valore di $h$ con il valore standard $h = 6.626 \times 10^{-34}\,\text{J·s}$. Discutete delle fonti di errore.
+(5) Confronta il tuo valore di $h$ con il valore standard $h = 6.626 \times 10^{-34}\,\text{J·s}$. Discuti le fonti di errore.
 
-(la seconda sfida  sperimentale)
+(La 2ª Sfida — sperimentale)
 
 **Topic:** [[Modern-Quantum Physics]] [[Wave Optics]]
 **Metodi:** [[Photon Energy Relation (metodo)|Photon Energy Relation]] [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]] [[Experimental Data Analysis (metodo)|Experimental Data Analysis]] [[Error Propagation (metodo)|Error Propagation]]

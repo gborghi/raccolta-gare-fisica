@@ -10,6 +10,12 @@ pdf: gare di altri paesi/Brasile/OBF2017_Provas/ProvaNivel1Fase1final2017b.pdf
 cluster: Meccanica
 n_problemi: '10'
 tags:
+  - topic/order-of-magnitude-estimation
+  - topic/kinetic-theory
+  - topic/thermodynamics
+  - topic/conservation-of-energy
+  - topic/newtonian-mechanics
+  - topic/conservation-of-momentum
   - kg/prova
   - anno/2017
   - paese/Brasile

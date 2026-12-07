@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2007 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/block"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2007 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/block,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -54,27 +54,12 @@ F
 <div class="qlang-split" data-lang="it"></div>
 
 01. Un blocco di massa m si trova su una tavola di massa M e
-lunghezza
-che si posa su una superficie orizzontale. - Ma non lo scordate.
-la superficie e si considera che vi sia uno scatto tra la tavola e la superficie
-di cui al punto 1.7.1 del presente capitolo,
-rispettivamente pari a
- e
-.
-l
-e
-$\mu$
-c
-$\mu$
-In un determinato istante viene applicata una forza orizzontale F,
-tabella, come mostra la figura 1.
-a) Qual è il valore di F per che il blocco comincia a scivolare su
-- La tavola?
-b) Indicare il tempo t necessario per cadere dal pannello.
+Un blocco di lunghezza l poggia su una superficie orizzontale. Si trascuri l'attrito tra la tavola e la superficie e si consideri che esiste attrito tra il blocco e la tavola, con coefficienti di attrito statico e cinetico rispettivamente uguali a $\mu$ e $\mu$. In un determinato istante, sulla tavola viene applicata una forza orizzontale F, come mostrato nella figura 1.
+a) Quale deve essere il valore di F affinché il blocco inizi a scivolare sulla
+tavola?
+b) Trova il tempo t che il blocco impiegherà per cadere dalla tavola.
 
-M
-m
-F
+M m F
 
 Fig. 1
 
@@ -86,28 +71,13 @@ Fig. 1
 
 <div class="qlang-split" data-lang="en"></div>
 
-01. A block of mass m is on a board of mass M and
-length
-which rests on a horizontal surface. You despise him.
-the surface of the board and consider that there is friction between the
-a width of not more than 15 mm,
-respectively equal to
- e
-.
-l
-e
-$\mu$
-c
-$\mu$
-At a given moment a horizontal force F is applied over the
-table, as shown in Figure 1.
-(a) What is the F value for the block to begin to slide over the
+01. A block of mass m rests on a board of mass M and
+Length that rests on a horizontal surface. Neglect the friction between the board and the surface, and assume that there is friction between the block and the board, with the coefficients of static and kinetic friction equal to e and $\mu$, respectively. l and $\mu$ At a given instant, a horizontal force F is applied to the board, as shown in Figure 1.
+a) What should the value of F be for the block to start sliding on the
 board?
-(b) Find t how long it will take the block to fall off the board.
+b) Find the time t it will take for the block to fall off the board.
 
-M
-m
-F
+M m F
 
 Fig. 1
 
@@ -119,7 +89,7 @@ Fig. 1
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2007 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/pendulum"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2007 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/pendulum,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -152,21 +122,12 @@ Fig. 2
 
 <div class="qlang-split" data-lang="it"></div>
 
-02. Un corpo di massa m, attaccato a una corda di lunghezza
- e de
-massa trascurabile, viene abbandonata dalla posizione orizzontale A, come mostra la
-Figura 2. Il sistema di controllo delle forze di dissipazione
-si trova in un campo gravitazionale modulo g, si chiede:
-l
-a) A quali punti della traiettoria il vettore di accelerazione del corpo avrà
-componente verticale verso il basso? E con senso di sopra?
-b) Determina l'angolo $\theta$ verso il quale il vettore di accelerazione sarà in direzione
-orizzontale.
-A
-B
-C
-$\theta$
-g
+02. Un corpo di massa m, vincolato a una corda di lunghezza
+e di massa trascurabile, viene abbandonato dalla posizione orizzontale A, come mostra la figura 2. Trascurando le forze dissipative e supponendo che il sistema si trovi in un campo gravitazionale di modulo g, si chiede: l
+a) In quali punti della traiettoria sarà presente il vettore accelerazione del corpo?
+Componente verticale con verso verso il basso? E con verso verso l'alto?
+b) Determina l'angolo $\theta$ per cui il vettore accelerazione sarà nella direzione
+orizzontale. A B C $\theta$ g
 
 Fig. 2
 
@@ -178,20 +139,24 @@ Fig. 2
 
 <div class="qlang-split" data-lang="en"></div>
 
-02. A body of mass m, attached to a rope of length and negligible mass, is released from the horizontal position A, as shown in figure 2. Neglecting dissipative forces and considering that the system is in a gravitational field of magnitude g, the following questions are asked:
-l
-a) At which points of the trajectory will the acceleration vector of the body have a vertical component pointing downward? And pointing upward?
-b) Determine the angle $\theta$ for which the acceleration vector will be in the horizontal direction.
-A
-B
-C
-$\theta$ g
+02. A body of mass m, attached to a rope of length
+With negligible mass, it is released from the horizontal position A, as shown in Figure 2. Neglecting dissipative forces and assuming that the system is in a gravitational field of magnitude g, the question is: l
+a) At which points along the trajectory will the body's acceleration vector have
+Vertical component with a downward direction? And with an upward direction?
+b) Determine the angle $\theta$ for which the acceleration vector will be in the direction
+horizontal. A B C $\theta$ g
 
 Fig. 2
 
+**Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Vector Decomposition (metodo)|Vector Decomposition]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Pendulum (object)|Pendulum]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1Gk1b2ND1hDmJSb3JZ4XCh_xvwdDYTXwm/view)
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2007 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/gas"></span>
+
+<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2007 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/gas,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -272,34 +237,13 @@ Fig. 3
 
 <div class="qlang-split" data-lang="en"></div>
 
-03.
-N
-Other, of a kind used for the manufacture of goods
-de
-um
-Gas
-Ideal
-It is
-um
-process
-Cyclic
-(
-) shown in the diagram Volume (V) vs Temperature
-(T) from Figure 3.
-1
-3
-2
-1
-$\to$
-$\to$
-$\to$
-(a) Draw a diagram of an equivalent pressure (P) against
-The following is the list of the products:
-(b) Describe and explain the situations in which the system absorbs heat or
-It's losing heat.
+03. N moles of an ideal gas undergo a cyclic process ( ) shown in the Volume (V) versus Temperature (T) diagram in Figure 3. 1 3 2 1 $\to$ $\to$ $\to$
+a) Sketch the diagram of an equivalent plot of Pressure (P) versus
+Volume (V).
+b) Describe and explain the situations in which the system absorbs heat or
+Loses heat.
 
-Fig. 3
-3
+Fig. 3 3
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]]
@@ -309,7 +253,7 @@ Fig. 3
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2007 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/gas"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2007 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/gas,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -329,10 +273,8 @@ um volume de 1 litro. Considere que o expoente de Poisson para este gás
 
 <div class="qlang-split" data-lang="it"></div>
 
-04. Un gas ideale sotto pressione di 3 atm, temperatura di 327 oC e
-che occupa un volume di 9 litri, subisce un processo adiabatico, raggiungendo
-un volume di 1 litro. Considera che l'esposizione di Poisson a questo gas
-é $\gamma$ = 1,5. Determina la pressione e la temperatura del gas dopo il processo.
+04. Un gas ideale a una pressione di 3 atm, a una temperatura di 327 °C e
+Occupando un volume di 9 litri, subisce un processo adiabatico, raggiungendo un volume di 1 litro. Si consideri che l'esponente di Poisson per questo gas è $\gamma$ = 1,5. Determinare la pressione e la temperatura del gas dopo il processo.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]]
@@ -342,10 +284,8 @@ un volume di 1 litro. Considera che l'esposizione di Poisson a questo gas
 
 <div class="qlang-split" data-lang="en"></div>
 
-04. An ideal gas under pressure of 3 atm, a temperature of 327 oC and
-The volume of the product is 9 litres, and it undergoes an adiabatic process, which is
-a volume of 1 litre. Consider that the Poisson exponent for this gas
-é $\gamma$ = 1,5. Determine the gas pressure and temperature after the process.
+04. An ideal gas at a pressure of 3 atm and a temperature of 327 °C and
+Occupying a volume of 9 liters, it undergoes an adiabatic process and reaches a volume of 1 liter. Assume that the Poisson exponent for this gas is $\gamma$ = 1.5. Determine the pressure and temperature of the gas after the process.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]]
@@ -355,7 +295,7 @@ a volume of 1 litre. Consider that the Poisson exponent for this gas
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2007 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/rope-string"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2007 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/rope-string,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -372,45 +312,41 @@ do movimento para que o comprimento de onda permaneça constante?
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Gk1b2ND1hDmJSb3JZ4XCh_xvwdDYTXwm/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-05. Una corda ha una estremità fissa mentre l'altra
-presenta un movimento trasversale di frequenza 5 Hz. La corda ha
-20 m di lunghezza, massa totale di 0,5 kg e esteso con una
-una tensione di 1000 N.
-Qual è la velocità d'onda e la sua lunghezza d'onda?
-- **B.** Se la tensione della corda è raddoppiata, quale dovrebbe essere la nuova frequenza
-del movimento per mantenere costante la lunghezza d'onda?
+05. Una corda ha un'estremità fissa mentre l'altra
+Presenta un moto trasversale con frequenza di 5 Hz. La corda ha una lunghezza di 20 m, una massa totale di 0,5 kg ed è tesa con una tensione di 1000 N.
+- **A.** Qual è la velocità dell'onda e la sua lunghezza d'onda?
+- **B.** Se la tensione sulla corda viene raddoppiata, quale dovrà essere la nuova frequenza?
+del moto affinché la lunghezza d'onda rimanga costante?
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Gk1b2ND1hDmJSb3JZ4XCh_xvwdDYTXwm/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-05. One rope has one end fixed while the other
-has a cross-sectional motion of 5 Hz frequency. The rope has
-20 m long, total mass of 0,5 kg and stretched with a
-a voltage of 1000 N.
-- What is the speed of the wave and its wavelength?
-- **B.** If the voltage on the rope is doubled, what should be the new frequency
-of motion so that the wavelength remains constant?
+05. A rope has one end fixed while the other
+It exhibits a transverse motion with a frequency of 5 Hz. The string is 20 m long, has a total mass of 0.5 kg, and is stretched with a tension of 1000 N.
+- **A.** What is the wave speed and its wavelength?
+- **B.** If the tension in the string is doubled, what should the new frequency be?
+of the motion so that the wavelength remains constant?
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Gk1b2ND1hDmJSb3JZ4XCh_xvwdDYTXwm/view)
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2007 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/lens"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2007 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/lens,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -472,52 +408,11 @@ altura da imagem? Ela será real ou virtual?
 
 <div class="qlang-split" data-lang="it"></div>
 
-06. Un fascio di luce, la cui lunghezza d'onda nell'aria vale
-nm
-600
-=
-$\lambda$
-, ao
-penetrare in un materiale 1 ha la sua lunghezza d'onda alterata per
-nm
-400
-. Questo stesso fascio, penetrando nel materiale 2, ha il suo
-velocità modificata per
-. Con il materiale 1 costruisci una lente piana convexa con un raggio di curvatura pari a 40 cm, mentre
-che con il materiale 2 è costruito un obiettivo piano-concave con raggio di
-la stessa magnitudo. Quindi le parti piatte delle due lenti sono
-Collegati tra loro, formando una sola lente. Considerando che il
-indice di refrazione dell'aria è
-1
-=
-n
-e che la velocità della luce nel vuoto
-sia
-, determina:
-1 =
-$\lambda$
-s
-m
-v
-/
-10
-5,1
-8
-2
-$\times$
-=
-s
-m
-c
-/
-10
-3
-8
-$\times$
-=
+06. Un fascio di luce, il cui lunghezza d'onda nell'aria vale
+nm 600 = $\lambda$; quando penetra in un materiale 1, la sua lunghezza d'onda viene modificata a nm 400. Lo stesso fascio, quando penetra nel materiale 2, ha la sua velocità modificata a . Con il materiale 1 si costruisce una lente piano-convessa con raggio di curvatura pari a 40 cm, mentre con il materiale 2 si costruisce una lente piano-concava con raggio di uguale grandezza. Successivamente, le facce piane delle due lenti vengono incollate l'una all'altra, formando una singola lente. Considerando che l'indice di rifrazione dell'aria sia 1 = n e che la velocità della luce nel vuoto sia , determina: 1 = $\lambda$ s m v / 10 5,1 8 2 $\times$ = s m c / 10 3 8 $\times$ =
 - **A.** La distanza focale di questa lente.
-- **B.** Se un oggetto di 5 cm di altezza è a 20 cm dalla lente, quale sarà la
-- L'altezza dell'immagine? Sarà reale o virtuale?
+- **B.** Se un oggetto alto 5 cm si trova a 20 cm dalla lente, quale sarà la
+Altezza dell'immagine? Sarà reale o virtuale?
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Ray Tracing (metodo)|Ray Tracing]]
@@ -527,52 +422,11 @@ $\times$
 
 <div class="qlang-split" data-lang="en"></div>
 
-06. A beam of light whose wavelength in the air is valid
-nm
-600
-=
-$\lambda$
-, ao
-penetrate a material 1 has its wavelength changed to
-nm
-400
-. That same beam, as it penetrates material 2, has its own
-speed changed to
-. With material 1 construct a flat-convex lens with a curvature radius equal to 40 cm, while
-The material 2 is a flat-concave lens with a radius of
-The same magnitude. Then the flat parts of the two lenses are
-They stick together, forming a single lens. Whereas the
-the air refractive index is
-1
-=
-n
-And that the speed of light in the vacuum
-be
-, determine:
-1 =
-$\lambda$
-s
-m
-v
-/
-10
-5,1
-8
-2
-$\times$
-=
-s
-m
-c
-/
-10
-3
-8
-$\times$
-=
-- **A** The focal length of this lens.
-- **B.** If an object 5 cm high is 20 cm from the lens, which is the
-The height of the image? Is it real or virtual?
+06. A beam of light whose wavelength in air is
+nm 600 = $\lambda$; when entering material 1, its wavelength is altered to nm 400. The same beam, when entering material 2, has its speed altered to . Using material 1, a plano-convex lens with a radius of curvature equal to 40 cm is constructed, whereas using material 2, a plano-concave lens with a radius of the same magnitude is constructed. Next, the flat faces of the two lenses are glued together, forming a single lens. Assuming that the refractive index of air is 1 = n and that the speed of light in a vacuum is , determine: 1 = $\lambda$ s m v / 10 5,1 8 2 $\times$ = s m c / 10 3 8 $\times$ =
+- **A.** The focal length of this lens.
+- **B.** If an object 5 cm tall is 20 cm from the lens, what will the
+Image height? Will it be real or virtual?
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Ray Tracing (metodo)|Ray Tracing]]
@@ -582,7 +436,7 @@ The height of the image? Is it real or virtual?
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2007 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/resistor"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2007 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/resistor,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -630,7 +484,7 @@ horas será de R\$144,00. Sabendo que a empresa cobra R\$0,60 por kW h
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2007 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/sphere,object/spring,object/point-charge"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2007 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/sphere,object/spring,object/point-charge,topic/electrostatics,topic/oscillations-e-waves,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -661,19 +515,14 @@ Fig. 4
 
 <div class="qlang-split" data-lang="it"></div>
 
-08. Su un piano orizzontale senza attrito c'è, al punto O, una piccola
-sfera di massa m e carico q, attaccata ad una molla ideale di costante
-La struttura è stata rivestita in una serie di elementi di calcolo. 4). Mettendo un carico
-puntoforme q2 = 12 q fisso, a 4 d di distanza da O, la sfera si sposta
-per il punto A, che è a 3 d di distanza da O, il sistema rimane in
-equilibrio. Considerando che la mola obbedisce alla legge di Hooke, determina:
-- **A.** La costante della mola k.
-- **B.** L'energia elettrostatica potenziale del sistema di carica in questa situazione
+08. Su un piano orizzontale privo di attrito, nel punto O, c'è un piccolo
+Sfera di massa m e carica q, collegata a una molla ideale di costante elastica sconosciuta k e non deformata (Fig. 4). Collocando una carica puntiforme q2 = –12 q fissa, a una distanza 4 d da O, la sfera si sposta nel punto A, che si trova a una distanza 3 d da O, e il sistema rimane in equilibrio. Supponendo che la molla obbedisca alla legge di Hooke, determina:
+- **A.** La costante elastica della molla k.
+- **B.** L'energia potenziale elettrostatica del sistema di cariche in questa situazione
 di equilibrio.
-c) Dopo un certo periodo, il carico q2 si ritira improvvisamente e, a causa della forza di
-Quando la molla viene restituita, la sfera oscilla. Determina il periodo di
-oscillazione della sfera.
-d) Calcolare l'energia meccanica totale del sistema sfera  mola.
+c) Dopo un certo tempo, la carica q2 viene rimossa improvvisamente e, a causa della forza di
+Al rilascio della molla, la sfera inizia a oscillare. Determina il periodo di oscillazione della sfera.
+d) Calcoli l'energia meccanica totale del sistema sfera-molla.
 
 Fig. 4
 
@@ -685,19 +534,14 @@ Fig. 4
 
 <div class="qlang-split" data-lang="en"></div>
 
-08. On a horizontal plane without friction there is, at point O, a small
-a mass sphere m and a charge q, attached to an ideal constant spring
-Unknown elastic k and unstretched (Fig. 4). Putting a load
-point shape q2 = 12 q fixed, at a distance of 4 d from O, the sphere moves
-to point A, which is 3 d away from O, leaving the system at
-The balance. Considering that the spring obeys Hooke's law, determine:
-- **A** The spring constant k.
-- **B.** The electrostatic potential energy of the load system in this situation
-The balance.
-(c) After a certain time the load q2 is suddenly removed and, due to the force of
-The spring is restored, the sphere oscillates. Determine the period of
-oscillation of the sphere.
-(d) Calculate the total mechanical energy of the sphere system  mol.
+08. On a horizontal, frictionless plane, at point O, there is a small
+A sphere of mass m and charge q is attached to an ideal spring with unknown spring constant k and in its unstretched state (Fig. 4). When a fixed point charge q2 = –12 q is placed at a distance 4 d from O, the sphere moves to point A, which is at a distance 3 d from O, and the system comes to equilibrium. Assuming that the spring obeys Hooke's law, determine:
+- **A.** The spring constant k.
+- **B.** The electrostatic potential energy of the charge system in this situation
+of equilibrium.
+c) After some time, charge q2 is suddenly removed, and due to the force of
+When the spring is released, the sphere begins to oscillate. Determine the period of oscillation of the sphere.
+d) Calculate the total mechanical energy of the sphere–spring system.
 
 Fig. 4
 

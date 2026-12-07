@@ -87,6 +87,7 @@ In some cases, it is noted that when the right end of the bar hits the floor, it
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1_XYByEaEgD8Gp9Q7xkoOtFu7HGXe64vf/view)
+**Answer:** **1) v₀ = √(2gh) · 2) m(v₁ + v₀) = FΔt; Iω₁ = (ℓ/2) cos α · FΔt; ½mv₀² = ½mv₁² + ½Iω₁² (elastic impact) · 3) v₁ = v₀(1 − 3 cos² α)/(1 + 3 cos² α), vertical; ω₁ = 12 v₀ cos α/(ℓ(1 + 3 cos² α)) · 4) vertical uniformly accelerated motion with acceleration g; two cases: v₁ upwards or downwards · 5) impossible for 0 < α < 54.7° (v₁ < 0) · 6) h/ℓ = α(1 + 3 cos² α)²/(24 cos α(1 − 3 cos² α)), for 54.7° < α < 90° · 7) h = 2.14 m**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1e4KlXZNPC7xeq8GdCRwNTha-yICqynz7/view)
 
 
@@ -127,7 +128,7 @@ Il riscaldatore viene spento, e il servomeccanismo arrestato, quando il volume d
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Gas (object)|Gas]], [[Cylinder (object)|Cylinder]], [[Piston (object)|Piston]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Gas (object)|Gas]], [[Cylinder (object)|Cylinder]], [[Piston (object)|Piston]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1_XYByEaEgD8Gp9Q7xkoOtFu7HGXe64vf/view)
 **Risposta:** **1) V₀ = 1000 cm³, p₀ = 367.0 kPa, T₀ = 293.15 K · 2) V_f = 2000 cm³, p_f = 234.2 kPa, T_f = 374.1 K · 3) p(V) = p₀ − k(V − V₀), k = 10ρ_Hg g/S = 1.328 × 10⁸ Pa m⁻³ · 4) L = 300.6 J, ΔU = 253.3 J, Q = 553.9 J · 5) Δt = Q/P = 276.9 s · 6) T(V) = T₀V(p₀ + kV₀ − kV)/(p₀V₀); T_max = 375.6 K per V = 1881 cm³ · 7) v_f = 2P/((7p₀ − 17kV₀)S) = 1.29 mm/s**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1e4KlXZNPC7xeq8GdCRwNTha-yICqynz7/view)
@@ -165,8 +166,9 @@ The heater is turned off, and the service mechanism is shut down when the volume
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Gas (object)|Gas]], [[Cylinder (object)|Cylinder]], [[Piston (object)|Piston]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Gas (object)|Gas]], [[Cylinder (object)|Cylinder]], [[Piston (object)|Piston]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1_XYByEaEgD8Gp9Q7xkoOtFu7HGXe64vf/view)
+**Answer:** **1) V₀ = 1000 cm³, p₀ = 367.0 kPa, T₀ = 293.15 K · 2) V_f = 2000 cm³, p_f = 234.2 kPa, T_f = 374.1 K · 3) p(V) = p₀ − k(V − V₀), k = 10ρ_Hg g/S = 1.328 × 10⁸ Pa m⁻³ · 4) W = 300.6 J, ΔU = 253.3 J, Q = 553.9 J · 5) Δt = Q/P = 276.9 s · 6) T(V) = T₀V(p₀ + kV₀ − kV)/(p₀V₀); T_max = 375.6 K at V = 1881 cm³ · 7) v_f = 2P/((7p₀ − 17kV₀)S) = 1.29 mm/s**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1e4KlXZNPC7xeq8GdCRwNTha-yICqynz7/view)
 
 
@@ -212,28 +214,34 @@ Si supponga che nella reazione chimica che avviene nella pila ogni molecola di e
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Electrostatic pendulum** — 100 points
+**Electrostatic Pendulum** — 100 points
 
-The figure alongside shows a device that we can call an "electrostatic pendulum". It consists of a physical pendulum that oscillates in a vertical plane about a fixed pivot $F$. To the lower end of the rod forming it a counterweight is attached, while the upper end terminates in a small metal sphere $P$, of radius $r$. In the same vertical plane there are two other metal spheres $A$ and $B$, identical to $P$, placed in a symmetric position with respect to the pendulum, at a distance much greater than their radius and at a height equal to that at which $P$ oscillates. $A$ and $B$ are connected, by means of two conductors having high resistance and negligible capacitance, to an electrostatic generator: $A$ is connected to the positive pole, while $B$ to the negative one, which is grounded. Let $V$ be the electric potential difference of the generator.
+The figure beside shows a device that we can call an "electrostatic pendulum". It consists of a physical pendulum that oscillates in a vertical plane about a fixed pivot $F$. At the lower end of the rod that forms it, a counterweight is attached, while the upper end terminates in a small metallic sphere $P$ with radius $r$. In the same vertical plane, there are two other metallic spheres $A$ and $B$, identical to $P$, positioned symmetrically with respect to the pendulum, at a distance much greater than their radius and at a height equal to the height at which $P$ oscillates. $A$ and $B$ are connected, via two conductors with high resistance and negligible capacitance, to an electrostatic generator: $A$ is connected to the positive pole, while $B$ is connected to the negative pole, which is grounded. Let $V$ be the electrical potential difference of the generator.
 
-In its oscillations, the sphere $P$ periodically and alternately comes into contact with $A$ and $B$. We will make the hypothesis that the electrical resistance of the conductors connecting these spheres to the generator and to ground is sufficiently high that they can be considered electrically isolated from the circuit during the very brief time of contact with the oscillating sphere but sufficiently small that they return to a situation of equilibrium in a time shorter than half the oscillation period of the pendulum.
+In its oscillations, the sphere $P$ comes into contact periodically and alternately with $A$ and $B$. We will assume that the electrical resistance of the conductors connecting these spheres to the generator and to earth is high enough that, during the very brief contact time with the oscillating sphere, the spheres can be regarded as electrically isolated from the circuit, yet low enough that they return to an equilibrium state in a time shorter than half the oscillation period of the pendulum.
 
-**NOTE:** Apart from the instants of contact, the spheres $A$ and $B$ will be considered as isolated conductors, neglecting any electrostatic induction effect between them and with the pendulum sphere even when the latter is nearby; this schematization, however clearly rough, is adequate for the treatment of the problem.
+**NOTE:** Apart from the instants of contact, spheres $A$ and $B$ shall be regarded as isolated conductors, with any electrostatic induction effects between them and with the pendulum sphere—even when the latter is nearby—being neglected; this simplification, however clearly crude, is adequate for treating the problem.
 
-Because of the electrostatic interactions due to the contacts, the pendulum therefore acquires, at each oscillation, at least enough energy to compensate for that lost due to friction, and can thus continue to operate for a very long time.
+Due to the electrostatic interactions arising from the contacts, the pendulum therefore acquires, with each oscillation, energy that is at least sufficient to compensate for the energy lost through friction, and can thus continue to operate for a very long time.
 
-1. Determine, as a function of $V$, the expression for the charge $Q_A$ deposited on the sphere $A$ when $P$ is far from it, and likewise that of the charge $Q_B$ deposited on $B$ when $P$ is far from $B$. Also calculate the numerical values by setting $V = 2000\text{ V}$ and $r = 2\text{ cm}$.
+1. Determine, in terms of $V$, the expression for the charge $Q_A$ deposited on the sphere $A$ when $P$ is far from it, and similarly the expression for the charge $Q_B$ deposited on $B$ when $P$ is far from $B$. Also calculate the numerical values by setting $V = 2000\text{ V}$ and $r = 2\text{ cm}$.
 
-2. Find the expression, as a function of $Q_A$, for the charge $q_1$ carried by $P$ in its motion from $A$ to $B$, and that $q_2$ carried on the return from $B$ to $A$. Consider the equilibrium situation, in which $q_1$ and $q_2$ respectively maintain the same value at each oscillation. Also calculate their numerical values.
+2. Find the expression, in terms of $Q_A$, for the charge $q_1$ carried by $P$ as it moves from $A$ to $B$, and for the charge $q_2$ carried on the return journey from $B$ to $A$. Consider the equilibrium situation in which $q_1$ and $q_2$ each retain the same value on each oscillation. Also calculate their numerical values.
 
-3. The result found in the previous point shows that, considering a complete oscillation, there is a net transfer of charge from $A$ to $B$, and therefore an electric current of average intensity $I$. Write, as a function of $Q_A$, of the period of the oscillations $T$ and of the potential $V$, the expression for $I$ and for the equivalent resistance of the circuit, $R_e$. Calculate the numerical values assuming that the pendulum makes 95 oscillations per minute.
+3. The result obtained in the previous point shows that, considering one complete oscillation, there is a net transfer of charge from $A$ to $B$, and hence an electric current with an average magnitude of $I$. Write, in terms of $Q_A$, the period of the oscillations $T$, and the potential $V$, the expression for $I$ and for the equivalent resistance of the circuit, $R_e$. Calculate the numerical values assuming that the pendulum makes 95 oscillations per minute.
 
-4. The insulation of a real generator is never perfect (batteries discharge, after a very long time, even if they are not used), and therefore, in addition to the one already considered carried by the pendulum bob, there is also another small current, which we will call parasitic, that flows from the positive pole to the negative pole of the generator; associated with this current there is obviously a resistance $R_p$. Draw the diagram of the overall electrical circuit taking these considerations into account. Calculate the value of $I_p$ assuming $R_p = 10\text{ G}\Omega$ and compare it with $I$.
+4. The insulation of a real generator is never perfect (batteries discharge, after a very long time, even if they are not used), and therefore, in addition to the current already considered as being carried by the small pendulum bob, there is also another small current, which we will call parasitic, flowing from the positive pole to the negative pole of the generator; associated with this current there is, of course, a resistance $R_p$. Draw the schematic of the overall electrical circuit taking these considerations into account. Calculate the value of $I_p$ assuming $R_p = 10\text{ G}\Omega$ and compare it with $I$.
 
-Assume that in the chemical reaction that takes place in the battery each molecule of electrolyte provides two elementary electric charges and that the battery operates for a time $\Delta t$.
+Suppose that, in the chemical reaction occurring in the cell, each electrolyte molecule provides two elementary electric charges and that the cell operates for a time $\Delta t$.
 
-5. Write the expression for the total charge $Q_t$ that flows through the generator in one operating period $\Delta t$ and for the minimum number of moles of electrolyte, $n$, that must initially be present in the generator for the reaction to last for the entire time $\Delta t$. Calculate the numerical values by setting $\Delta t = 1\text{ anno}$.
+5. Write the expression for the total charge $Q_t$ that passes through the generator over an operating period $\Delta t$, and for the minimum number of moles of electrolyte, $n$, that must initially be present in the generator so that the reaction lasts for the entire duration $\Delta t$. Calculate the numerical values by setting $\Delta t = 1\text{ anno}$.
 
-6. Determine the expression and the numerical value of the amount of energy that the generator delivers at each oscillation.
+6. Determine the expression and the numerical value of the amount of energy that the generator delivers per oscillation.
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1e4KlXZNPC7xeq8GdCRwNTha-yICqynz7/view)
+**Topic:** [[Electrostatics]], [[Circuits]]
+**Metodi:** [[Electric Potential Method (metodo)|Electric Potential Method]], [[Coulomb's Law (metodo)|Coulomb's Law]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Sphere (object)|Sphere]], [[Battery (object)|Battery]], [[Wire (object)|Wire]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1_XYByEaEgD8Gp9Q7xkoOtFu7HGXe64vf/view)
+**Answer:** **1) Q_A = 4πε₀rV = 4.451 nC, Q_B = 0 · 2) q₁ = 2Q_A/3 = 2.967 nC, q₂ = Q_A/3 = 1.484 nC · 3) I = Q_A/(3T) = 2.349 nA, R_e = V/I = 851 GΩ · 4) I_p = V/R_p = 200.0 nA, about 85 times I: the leakage current dominates · 5) Q_t = VΔt(4πε₀r/(3T) + 1/R_p) = 6.39 C; n = Q_t/(2eN_A) = 33.1 µmol · 6) E = I_t V T = 256 µJ**
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1e4KlXZNPC7xeq8GdCRwNTha-yICqynz7/view)

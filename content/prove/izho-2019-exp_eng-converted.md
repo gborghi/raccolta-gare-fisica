@@ -116,88 +116,87 @@ Replace the laser with the LED which is a source of white light. Remove the neut
 
 **Assorbimento della luce (15,0 punti)**
 
-*Competizione sperimentale – 12 gennaio 2019 (XV IZhO). La competizione sperimentale consiste in un unico problema e dura 3 ore.*
+*Gara sperimentale — 12 gennaio 2019 (XV IZhO). La gara sperimentale è costituita da un unico problema e dura 3 ore.*
 
 ### Attrezzatura sperimentale
 
 ![[IZhO-2019-Exp_eng-converted_p2_f1.png]]
 
 1. Banco ottico con supporti:
-   - 1a – Supporto per una sorgente di luce, con vite;
-   - 1b – Supporto per un fotodetettore, con vite;
-   - 1c, 1d, 1e – supporti;
+- 1a – supporto per una sorgente luminosa con la vite;
+- 1b – supporto per un fotodetettore con la vite;
+- 1c, 1d, 1e – supporti;
 
 ![[IZhO-2019-Exp_eng-converted_p2_f2.png]]
 
 - 2a – filtro neutro sul supporto;
-- 2b, 3, 3a, 3b – non utilizzati in questo esperimento.
+- 2b, 3, 3a, 3b – non utilizzati in questo esperimento;
 
 ![[IZhO-2019-Exp_eng-converted_p2_f3.png]]
 
-Sorgenti di luce:
-- 4 – Diodo emettitore di luce (LED): 4a – connessioni per l’alimentazione; 4b – vite di fissaggio;
-- 5 – Laser: 5a – anello con scala per ruotare il laser; 5b – connessioni per l’alimentazione; 5c – vite per regolare la larghezza del raggio sul lato anteriore; 5d – vite di fissaggio;
-- 6 – Alimentatore delle sorgenti di luce: 6a – interruttore; 6b – connessioni alla sorgente di luce.
+Fonti luminose: - 4 – diodo emettitore di luce (LED): 4a – conduce a un alimentatore; 4b – vite di fissaggio; - 5 – laser: 5a – anello per ruotare il laser con la scala; 5b – conduce a un alimentatore; 5c – vite per la regolazione della larghezza del fascio sul lato anteriore; 5d – vite di fissaggio; - 6 – alimentatore per le fonti luminose: 6a – interruttore; 6b – conduce a una fonte luminosa.
 
-> Tenere la sorgente accesa solo durante le misurazioni!
-> Non puntare il raggio laser verso i propri occhi o quelli di ***chiunque***: è estremamente pericoloso!
+> Mantieni la sorgente in funzione solo durante le misurazioni! > Non puntare il raggio laser negli occhi tuoi o di ***chiunque altro***: è molto pericoloso!
 
 ![[IZhO-2019-Exp_eng-converted_p3_f4.png]]
 
-- 7 – Resistore variabile da 100 kΩ: 7a, 7b, 7c – Terminali per la connessione in un circuito; 7d – Manopola per modificare la resistenza;
-- 8 – Interruttore: 8a, 8b – Terminali per la connessione in un circuito.
+- 7 – resistore variabile da 100 kΩ: 7a, 7b, 7c – morsetti per il collegamento a un circuito; 7d – manopola per modificare la resistenza;
+- 8 – interruttore: 8a, 8b – morsetti per il collegamento a un circuito;
 
 ![[IZhO-2019-Exp_eng-converted_p3_f5.png]]
 
-- 11 – Multimetro: 11a – posizione del selettore per misurare la resistenza (100 kΩ); 11b – posizione del selettore per misurare la tensione continua (2 V); 11d, 11e – Connettori per i cavi di prova; 11f – Interruttore per l’accensione/spegnimento.
+- 11 – multimetro: 11a – portata per misurare la resistenza (100 kΩ); 11b – portata per misurare la tensione continua (2 V); 11d, 11e – connettori per i cavi di prova; 11f – accensione/spegnimento.
 
-> Se lo schermo del multimetro è in modalità “sospesa”, premere due volte l’interruttore per accenderlo!
-> Durante la misurazione della resistenza, il multimetro deve essere scollegato dall’alimentazione!
+> Se il multimetro da tavolo è in modalità "sleep", premi due volte il pulsante di accensione/spegnimento! > Quando si misura la resistenza con il multimetro, l'oggetto da misurare deve essere scollegato dall'alimentazione!
 
-Un set di filtri a pellicola: 5 filtri grigi, 5 filtri blu, 5 filtri gialli. Molletta da bucato.
+Un set di filtri per pellicole: 5 filtri grigi, 5 filtri blu, 5 filtri gialli. Molletta.
 
 ### Parte 1. Studio di un fotodetettore
 
 ![[IZhO-2019-Exp_eng-converted_p4_f6.png]]
 
-Per misurare l’intensità della luce, in seguito verrà utilizzato il fotodiodo. La f.e.m. prodotta quando la luce colpisce il fotodiodo dipende in modo complesso dall’intensità della luce incidente. Pertanto, viene utilizzato il circuito mostrato nella figura per misurare l’intensità della luce. La tensione misurata con un multimetro dipende sia dall’intensità della luce incidente che dalla resistenza del resistore variabile.
+Per misurare l'intensità luminosa, d'ora in poi si utilizza la fotodiodo. La forza elettromotrice generata quando la luce incide sulla fotodiodo dipende in modo complesso dall'intensità della luce incidente. Pertanto, per misurare l'intensità luminosa si utilizza il circuito mostrato nella figura. La tensione misurata da un multimetro dipende sia dall'intensità della luce incidente sia dalla resistenza del resistore variabile.
 
-Installare il fotodetettore e il laser sul banco ottico. Dirigere il raggio di luce esattamente verso il fotodetettore. Inserire un filtro neutro in uno dei supporti. Ruotando l’anello del laser, assicurarsi che la tensione applicata al resistore (alla sua massima resistenza) sia almeno di 350 mV.
+Installare il fotodettore e il laser sul banco ottico. Indirizzare il fascio luminoso esattamente verso il fotodettore. Installare un filtro neutro in uno dei supporti. Ruotando l'anello del laser, assicurarsi che la tensione ai capi della resistenza (alla sua resistenza massima) sia almeno di 350 mV.
 
-**1.1** Modificare il circuito mostrato sopra aggiungendo un interruttore, in modo da poter misurare sia la resistenza del resistore che la tensione applicata ad esso utilizzando il solo multimetro a disposizione. Disegnare schematicamente il circuito elettrico proposto.
+**1.1** Modifica il circuito mostrato sopra aggiungendo l'interruttore, in modo da poter misurare la resistenza del resistore e la tensione ai suoi capi con l'unico multimetro disponibile. Disegna in modo schematico il circuito elettrico che proponi.
 
-**1.2** Utilizzando il circuito realizzato in 1.1, misurare la dipendenza della tensione applicata al resistore dalla sua resistenza.
+**1.2** Utilizzando il tuo circuito elettrico di 1.1, misura la dipendenza della tensione ai capi del resistore dalla sua resistenza.
 
-**1.3** Utilizzando i dati ottenuti in 1.2, tracciare un grafico che rappresenti la tensione applicata al resistore in funzione della corrente che attraversa lo stesso.
+**1.3** Utilizzando i dati di 1.2, tracciare un grafico della tensione ai capi del resistore in funzione della sua corrente.
 
-**1.4** Tracciare un grafico che rappresenti la potenza termica generata nel resistore in funzione della sua resistenza.
+**1.4** Disegna un grafico della potenza termica generata nel resistore in funzione della sua resistenza.
 
-**1.5** Determinare la resistenza del resistore alla quale la potenza termica raggiunge il suo valore massimo. Effettuare eventuali misurazioni aggiuntive, se necessario.
+**1.5** Determina la resistenza del resistore per cui la potenza termica raggiunge il valore massimo. Effettua misurazioni aggiuntive, se necessario.
 
 ### Parte 2. Assorbimento della radiazione laser
 
-In questa parte dell’esperimento, effettuare tutte le misurazioni con la resistenza del resistore variabile approssimativamente uguale a 3 kΩ. Annotare il valore della resistenza utilizzato per le misurazioni. Installare il filtro neutro sul banco ottico, tra il laser e il fotodetettore. Ruotando l’anello del laser, assicurarsi che la tensione massima applicata al resistore sia approssimativamente di 180-190 mV. Misurare sulla portata 200 mV del multimetro; in questo modo, la tensione indicata dal multimetro è direttamente proporzionale all’intensità della luce incidente. Tenere i filtri con la molletta e posizionarli direttamente vicino al fotodetettore.
+In questa parte dell'esperimento, effettua tutte le misurazioni con una resistenza del reostato variabile pari approssimativamente a 3 kΩ. Annota il valore della resistenza a cui hai effettuato le misurazioni. Monta il filtro neutro sul banco ottico, tra il laser e il fotodetettore. Ruotando l'anello del laser, assicurati che la tensione massima ai capi della resistenza sia pari approssimativamente a 180-190 mV. Misura nella gamma da 200 mV del multimetro. In questa modalità, la tensione indicata dal multimetro è direttamente proporzionale all'intensità della luce incidente. Tieni i filtri luminosi con la molletta e posizionali direttamente vicino al fotodetettore.
 
-L’intensità della luce $I$ che passa attraverso il filtro è proporzionale all’intensità della luce incidente $I_0$:
+L'intensità della luce $I$ trasmessa attraverso il filtro è proporzionale all'intensità della luce incidente $I_0$:
 
 $$I = kI_0 \qquad (1)$$
 
-Il coefficiente di trasmissione $k$ non dipende dall’intensità della luce incidente, ma può dipendere dalla sua lunghezza d’onda.
+La trasmittanza $k$ non dipende dall'intensità della luce incidente, ma può dipendere dalla sua lunghezza d'onda.
 
-**2.1** Utilizzando la formula (1), determinare in che modo l’intensità della luce trasmessa attraverso $n$ filtri luminosi identici varia in funzione del numero $n$ di tali filtri.
+**2.1** Utilizzando la formula (1), si ottenga la dipendenza dell'intensità della luce trasmessa attraverso $n$ filtri luminosi identici dal numero $n$ di filtri luminosi.
 
-**2.2** Misurare come varia l’intensità della luce $I_n$ in funzione del numero di filtri $n$ per tutti i filtri forniti (grigio, giallo e blu). Tracciare grafici delle relazioni ottenute su scale che permettano di verificare la formula ricavata nella Sezione 2.1.
+**2.2** Misura la dipendenza dell'intensità luminosa $I_n$ dal numero di filtri $n$ per tutti i filtri forniti (grigi, gialli e blu). Traccia i grafici delle dipendenze ottenute su scale che consentano di verificare la formula ottenuta nella Sezione 2.1.
 
-**2.3** Calcolare il coefficiente di trasmissione di tutti i filtri e stimare gli errori sperimentali dei loro valori.
+**2.3** Calcolare la trasmittanza di tutti i filtri. Stimare gli errori sperimentali dei loro valori.
 
-**2.4** Misurare il coefficiente di trasmissione per coppie di filtri diversi: grigio + blu, grigio + giallo; blu + giallo. Calcolare teoricamente il coefficiente di trasmissione di ciascuna coppia di filtri.
+**2.4** Misura la trasmittanza per le coppie di filtri diversi: grigio + blu, grigio + giallo; blu + giallo. Calcola teoricamente la trasmittanza di ciascuna coppia di filtri.
 
 ### Parte 3. Assorbimento della luce bianca
 
-Sostituire il laser con un LED, che è una sorgente di luce bianca. Rimuovere il filtro neutro. Dirigere il raggio emesso dal LED direttamente verso il fotodetettore. Impostare la resistenza del resistore a circa 10 kΩ. Annotare il valore della resistenza utilizzato per le misurazioni.
+Sostituisci il laser con il LED, che è una sorgente di luce bianca. Rimuovi il filtro neutro. Indirizza direttamente verso il fotodetettore la radiazione emessa dal LED. Imposta la resistenza del resistore a circa 10 kΩ. Annota il valore della resistenza a cui hai effettuato le misurazioni.
 
-**3.1** Misurare come varia l’intensità della luce in funzione del numero di filtri per tutti i tipi di filtri forniti (grigio, giallo e blu). Tracciare grafici di queste relazioni nella stessa scala della Parte 2.
+**3.1** Misura la dipendenza dell'intensità luminosa dal numero di filtri per tutti i tipi di filtri forniti (grigi, gialli e blu). Traccia i grafici di queste dipendenze sulla stessa scala utilizzata nella Parte 2.
 
-**3.2** Verificare se la formula ottenuta nel paragrafo 2.1 si applica anche alla sorgente di luce bianca. Indicare la causa principale che può portare a violazioni di tale relazione.
+**3.2** Verificare se la formula ottenuta nel paragrafo 2.1 è soddisfatta per la sorgente luminosa bianca. Indicare una causa principale che possa portare a eventuali violazioni di tale relazione.
 
-**3.3** Misurare il coefficiente di trasmissione per coppie di filtri diversi: grigio + blu, grigio + giallo; blu + giallo. Utilizzando i dati ottenuti nell’intero esperimento, verificare se il coefficiente di trasmissione di una coppia di filtri è uguale al prodotto dei coefficienti di trasmissione dei singoli filtri.
+**3.3** Misura la trasmittanza per coppie di filtri diversi: grigio + blu, grigio + giallo; blu + giallo. Utilizzando i dati ottenuti in tutto l'esperimento, verifica se la trasmittanza di una coppia di filtri è uguale al prodotto delle trasmittanze di ciascun filtro.
+
+**Topic:** [[Circuits]], [[Wave Optics]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Error Propagation (metodo)|Error Propagation]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]

@@ -62,6 +62,8 @@ In alcuni esperimenti di magnetomeccanica quantistica una piccola particella mag
     - a. **[2,5 punti]** Considera $\chi = -1$. Calcola la forza magnetica $\mathbf F$ sulla sfera nell'origine e studia la stabilità del sistema per piccoli spostamenti in termini dei coefficienti di rigidezza $\kappa_{\alpha\beta}$, definiti come $\kappa_{\alpha\beta} \equiv -\left.\dfrac{\partial F_\alpha}{\partial \beta}\right|_{\mathbf r=0}$, con $\alpha,\beta = (x,y,z)$.
     - b. **[2,5 punti]** Considera $\chi = +1$. Calcola la forza magnetica $\mathbf F$ sulla sfera nell'origine e studia la stabilità del sistema per piccoli spostamenti in termini dei coefficienti di rigidezza definiti come sopra.
 
+![[PLANCKS_2025_Q01_sol2.png]] ![[PLANCKS_2025_Q01_sol3.png]]
+
 **Risposta:** 1. $\mathbf B_a = B_0\left(-\frac{x}{R}\hat x-\frac{y}{R}\hat y+\frac{2z}{R}\hat z\right)$ con $B_0=\dfrac{24\mu_0 I}{25\sqrt5\,R}$; 2. $\mathbf F=\frac{4\pi a^3}{3\mu_0}\frac{3\chi}{3+\chi}\frac{B_0^2}{R}\left(\frac{x}{R}\hat x+\frac{y}{R}\hat y+\frac{4z}{R}\hat z\right)$, nulla nell'origine; $\kappa=-\frac{4\pi a^3}{3\mu_0}\frac{B_0^2}{R^2}\frac{3\chi}{3+\chi}\,\mathrm{diag}(1,1,4)$: (a) $\chi=-1$: tutti i $\kappa>0$, levitazione stabile (più rigida lungo $z$); (b) $\chi=+1$: tutti i $\kappa<0$, instabile in ogni direzione
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -71,6 +73,7 @@ In alcuni esperimenti di magnetomeccanica quantistica una piccola particella mag
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Coil (object)|Coil]], [[Sphere (object)|Sphere]], [[Magnetic Dipole (object)|Magnetic Dipole]]
 **Fonte:** [Testo (PDF) — p.3](https://estudiantes.rsef.es/PLANCKS25/PLANCKS25_Soluciones.pdf#page=3) · [Soluzione ufficiale (PDF) — p.4](https://estudiantes.rsef.es/PLANCKS25/PLANCKS25_Soluciones.pdf#page=4)
+![[PLANCKS_2025_Q01_sol1.png]]
 
 
 
@@ -127,6 +130,8 @@ Considera un gas racchiuso in un contenitore e studia l'adsorbimento delle parti
 4. **[2 punti]** Supponi $N_B \gg N \gg N_S$. Trova la relazione esplicita $n = n(T)$. A quale temperatura una cella della superficie ha la stessa probabilità di essere occupata o libera?
 5. **[2 punti]** Nel limite $N_B \gg N \gg N_S$, trova la frazione di particelle adsorbite $\theta \equiv n/N_S$ in funzione della pressione del gas e traccia il grafico di $\theta$ in funzione di $p$ a temperatura fissata (isoterma di Langmuir). Trova la pressione per cui metà delle particelle è adsorbita. Dai un'interpretazione fisica della dipendenza di $\theta$ da $p$.
 
+![[PLANCKS_2025_Q02_sol2.png]]
+
 **Risposta:** 1. $S=k_B\ln(\Omega_B\Omega_S)$ con $\Omega_B=\frac{N_B!}{(N-n)!(N_B-N+n)!}$, $\Omega_S=\frac{N_S!}{n!(N_S-n)!}$ (forma di Stirling nella soluzione); 2. $\frac{(N-n)(N_S-n)}{n(N_B-N+n)}=e^{-\epsilon/k_BT}$; $T\to\infty$: $n/N=N_S/(N_S+N_B)$; $T\to0$: $n=N_S$; 3. stessa equazione, uguagliando i potenziali chimici di volume e superficie; 4. $\frac{n}{N_S}\simeq\frac{1}{\frac{N_B}{N}e^{-\epsilon/k_BT}+1}$, occupazione a metà per $T\simeq\frac{\epsilon}{k_B\ln(N_B/N)}$; 5. $\theta=\frac{p}{p+p_0}$ con $p_0=\frac{k_BT}{V_0}e^{-\epsilon/k_BT}$ (copertura a metà per $p=p_0$)
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -136,10 +141,11 @@ Considera un gas racchiuso in un contenitore e studia l'adsorbimento delle parti
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.7](https://estudiantes.rsef.es/PLANCKS25/PLANCKS25_Soluciones.pdf#page=7) · [Soluzione ufficiale (PDF) — p.8](https://estudiantes.rsef.es/PLANCKS25/PLANCKS25_Soluciones.pdf#page=8)
+![[PLANCKS_2025_Q02_sol1.png]]
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="PLANCKS 2025 — Barcelona — Problema 3" data-tags="kg/prova,paese/International,comp/PLANCKS,tipo-gara/squadre,livello/universitario,difficolta/5,multidisciplina/multi,topic/thermodynamics,topic/oscillations-and-waves,argomento/termodinamica"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="PLANCKS 2025 — Barcelona — Problema 3" data-tags="kg/prova,paese/International,comp/PLANCKS,tipo-gara/squadre,livello/universitario,difficolta/5,multidisciplina/multi,topic/thermodynamics,topic/oscillations-and-waves,argomento/termodinamica,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -204,6 +210,8 @@ Un tipo di esperimento per rivelare il comportamento ondulatorio della temperatu
 4. **[1 punto]** Discuti la possibilità che il calore fluisca dal freddo al caldo.
 5. **[3 punti]** Analizza ora la compatibilità dell'equazione di Maxwell–Cattaneo (1) con il secondo principio della termodinamica. Trova la produzione di entropia nell'ipotesi di equilibrio locale e discutine il segno. Fai lo stesso assumendo una densità di entropia di non equilibrio del tipo $s(u,\mathbf q) = s_{eq}(u) - \dfrac{\tau}{2\kappa T^2}\mathbf q^2$, dove $u$ è la densità di energia e $s_{eq}$ la densità di entropia di equilibrio locale. Nota: trascura i termini di ordine superiore al secondo nella produzione di entropia.
 
+![[PLANCKS_2025_Q03_sol2.png]] ![[PLANCKS_2025_Q03_sol3.png]]
+
 **Risposta:** 1. per tempi sperimentali $t_p\gg\tau$: $\mathbf q=-\kappa\nabla T$; 2. $\tau\,\partial_t^2T+\partial_tT=\frac{\kappa}{C_V}\nabla^2T$, equazione delle onde per $\omega\gg1/\tau$, $v_{SS}=c/\sqrt3<c$; 3. $\Delta T=A\,e^{-t/2\tau}\cos(\omega_rt)\cos(2\pi x/L)$ con $\omega_r=\sqrt{\frac{4\kappa\tau}{C_V}k^2-1}\,/2\tau$; oscillazione osservabile per $L<\frac{2\pi}{\sqrt{1+4\pi^2}}\sqrt{\frac{\kappa\tau}{C_V}}\simeq v_{SS}\tau$; 4. sì: per esempio nell'onda stazionaria, dopo mezzo periodo una zona fredda diventa più calda; 5. equilibrio locale: $\sigma_s=\frac{q^2+\tau\,\mathbf q\cdot\dot{\mathbf q}}{\kappa T^2}$, segno non definito; con l'entropia di non equilibrio $\sigma_s=\frac{q^2}{\kappa T^2}>0$
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -213,6 +221,7 @@ Un tipo di esperimento per rivelare il comportamento ondulatorio della temperatu
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://estudiantes.rsef.es/PLANCKS25/PLANCKS25_Soluciones.pdf#page=10) · [Soluzione ufficiale (PDF) — p.11](https://estudiantes.rsef.es/PLANCKS25/PLANCKS25_Soluciones.pdf#page=11)
+![[PLANCKS_2025_Q03_sol1.png]]
 
 
 
@@ -265,31 +274,35 @@ $$H^2=\left(\frac{\dot a}{a}\right)^2=\frac{8\pi G}{3}\rho-\frac{k}{a^2}, \qquad
 
 **Alcune domande sul nostro Universo [10 punti]**
 
-- Rispondi alle domande in modo chiaro, ordinato e conciso, sottolineando il risultato finale.
-- Prima di iniziare leggi la sezione *Formule* qui sotto, con equazioni e definizioni utili.
+- Rispondi alle domande in modo chiaro, strutturato e conciso, sottolineando il risultato finale.
+- Prima di iniziare, leggi la sezione *Formulae* qui sotto, dove troverai alcune equazioni e definizioni utili.
 
-**Formule.** Indichiamo con $a = a(t)$ il fattore di scala dell'universo (normalizzato con $a(t_0) = 1$) e con $H = H(t) = \dot a/a$ il parametro di Hubble (funzione del tempo $t$); la costante di Hubble è $H_0 = H(t_0)$. Il tempo $t_0$ è l'istante attuale. Come al solito $\dot a = da/dt$ e $\ddot a = d^2a/dt^2$. La densità di energia totale dell'universo è la somma di tutti i contributi, $\rho = \sum_A \rho_A$, e analogamente per la pressione totale, $P = \sum_A P_A$. La prima e la seconda equazione di Friedmann sono
+**Formule.** Indichiamo con $a = a(t)$ il fattore di scala dell'universo (normalizzato come $a(t_0) = 1$) e con $H = H(t) = \dot a/a$ il parametro di Hubble (una funzione del tempo $t$); la costante di Hubble è $H_0 = H(t_0)$. Il tempo $t_0$ è il tempo odierno. Come al solito, $\dot a = da/dt$ e $\ddot a = d^2a/dt^2$. La densità di energia totale dell'universo è la somma di tutti i contributi, $\rho = \sum_A \rho_A$, e analogamente per la pressione totale, $P = \sum_A P_A$. Le equazioni di Friedmann prima e seconda sono
 
 $$H^2=\left(\frac{\dot a}{a}\right)^2=\frac{8\pi G}{3}\rho-\frac{k}{a^2}, \qquad \frac{d\rho_A}{dt}=-3H\,(\rho_A+P_A)$$
 
-($G$ = costante di Newton, $k$ = curvatura dell'universo). La seconda equazione vale per ogni $A$; sommando su $A$ si ha $d\rho/dt = -3H(\rho+P)$. La densità critica e le grandezze $\Omega_A$ sono definite come $\rho_c = \dfrac{3H_0^2}{8\pi G}$, $\Omega_A \equiv \dfrac{\rho_A(t_0)}{\rho_c}$. Consideriamo 3 componenti fluide (ideali) dell'universo: materia ($M$, non relativistica), radiazione ($R$, fotoni o simili) e costante cosmologica ($\Lambda$). Per esse l'equazione di stato è lineare, $P_A = w_A\rho_A$, con $w_M = 0$, $w_R = 1/3$, $w_\Lambda = -1$; $\Omega_M = \rho_M(t_0)/\rho_c$, e analogamente per $R$ e $\Lambda$.
+($G$ = costante di Newton, $k$ = curvatura dell'universo). La seconda equazione vale per ciascun $A$; sommando su $A$ si ottiene $d\rho/dt = -3H(\rho+P)$. La densità critica e le grandezze $\Omega_A$ sono definite come $\rho_c = \dfrac{3H_0^2}{8\pi G}$, $\Omega_A \equiv \dfrac{\rho_A(t_0)}{\rho_c}$. Consideriamo 3 (ideal) componenti fluide dell'universo: materia ($M$, non relativistica), radiazione ($R$, fotoni o simili) e costante cosmologica ($\Lambda$). Per queste, l'equazione di stato è lineare, $P_A = w_A\rho_A$, con $w_M = 0$, $w_R = 1/3$, $w_\Lambda = -1$; $\Omega_M = \rho_M(t_0)/\rho_c$, e analogamente per $R$ e $\Lambda$.
 
-**1.a [1 punto]** Considera una componente $A$ dell'universo con equazione di stato $P_A = w_A\rho_A$, con $w_A$ costante. Usa le equazioni di Friedmann per mostrare che $\rho_A \propto a^{\pi_A}$ e calcola $\pi_A$ in funzione di $w_A$.
+**1.a [1 punto]** Si consideri una componente $A$ dell'universo con equazione di stato $P_A = w_A\rho_A$, con costante $w_A$. Utilizzando le equazioni di Friedmann, si dimostri che $\rho_A \propto a^{\pi_A}$ e si calcoli $\pi_A$ in funzione di $w_A$.
 
-**1.b [1 punto]** La dipendenza della densità di energia da $a$ si può dedurre da argomenti fisici per $A = M, R, \Lambda$: (i) per la materia $\rho_M \propto a^{-3}$ per la diluizione dovuta all'espansione; (ii) per la radiazione $\rho_R \propto a^{-4}$ perché oltre alla diluizione c'è lo spostamento verso il rosso dell'energia; (iii) per la costante cosmologica $\rho_\Lambda$ è costante. Usa (i), (ii), (iii) e il risultato di (a) per dedurre $w_M$, $w_R$, $w_\Lambda$.
+**1.b [1 punto]** La dipendenza della densità di energia da $a$ può essere dedotta da argomentazioni fisiche per $A = M, R, \Lambda$: (i) per la materia $\rho_M \propto a^{-3}$ a causa della diluizione dovuta all'espansione; (ii) per la radiazione $\rho_R \propto a^{-4}$ poiché, oltre alla diluizione, c'è lo spostamento verso il rosso dell'energia; (iii) per la costante cosmologica $\rho_\Lambda$ è costante. Usare (i), (ii), (iii) e il risultato di (a) per dedurre $w_M$, $w_R$, $w_\Lambda$.
 
-**2.a [2 punti]** Dalle equazioni di Friedmann si ricava un'equazione $\ddot a = aG(\alpha\rho+\beta P)$ ($\rho$ = densità di energia totale, $P$ = pressione totale). Calcola le costanti $\alpha$ e $\beta$.
+**2.a [2 punti]** Dalle equazioni di Friedmann si può ricavare un'equazione $\ddot a = aG(\alpha\rho+\beta P)$ ($\rho$ = densità energetica totale, $P$ = pressione totale). Calcolare le costanti $\alpha$ e $\beta$.
 
-**2.b [2 punti]** Definisci il parametro di decelerazione $q_0 = -\left.\dfrac{a\ddot a}{\dot a^2}\right|_0$, con $a$, $\dot a$, $\ddot a$ calcolati in $t = t_0$. Calcola $q_0$ in funzione solo di $\Omega_M$, $\Omega_R$ e $\Omega_\Lambda$. (Per informazione: nel nostro universo domina $\Omega_\Lambda$, quindi $q_0 < 0$: l'espansione accelera.)
+**2.b [2 punti]** Definisci il parametro di decelerazione $q_0 = -\left.\dfrac{a\ddot a}{\dot a^2}\right|_0$, con $a$, $\dot a$, $\ddot a$ presi in $t = t_0$. Calcola $q_0$ come funzione solo di $\Omega_M$, $\Omega_R$ e $\Omega_\Lambda$. (A titolo informativo: nel nostro universo domina $\Omega_\Lambda$, quindi $q_0 < 0$: l'espansione è accelerata.)
 
-**3.** Considera un universo piatto ($k = 0$) con materia e costante cosmologica ($\rho_R = 0$). Lo scopo è calcolare l'età $t_0$ di tale universo.
+**3.** Si consideri un universo piatto ($k = 0$) con materia e costante cosmologica ($\rho_R = 0$). L'obiettivo è calcolare l'età $t_0$ di un tale universo.
 
-- a. **[2 punti]** Mostra che $t_0$ è dato da un integrale $t_0 = \displaystyle\int_{\alpha_1}^{\alpha_2} da\, f(a, H_0, \Omega_M, \Omega_\Lambda)$. Trova gli estremi di integrazione $\alpha_1$, $\alpha_2$ e la funzione $f$.
-- b. **[2 punti]** Risolvi l'integrale e trova $t_0$ come funzione analitica solo di $H_0$ e $\Omega_\Lambda$ (serviranno varie sostituzioni; puoi iniziare con $x = a^{3/2}$). (Per informazione: con i valori osservati di $H_0$ e $\Omega_\Lambda$ si ottiene con ottima approssimazione l'età del nostro universo.)
+- a. **[2 punti]** Dimostrare che $t_0$ è espresso da un integrale $t_0 = \displaystyle\int_{\alpha_1}^{\alpha_2} da\, f(a, H_0, \Omega_M, \Omega_\Lambda)$. Determinare i limiti di integrazione $\alpha_1$, $\alpha_2$ e la funzione $f$.
+- b. **[2 punti]** Risolvi l'integrale e determina $t_0$ come funzione analitica di soltanto $H_0$ e $\Omega_\Lambda$ (saranno necessarie diverse sostituzioni; potresti iniziare con $x = a^{3/2}$). (Curiosità: con i valori osservati di $H_0$ e $\Omega_\Lambda$, questo fornisce l'età del nostro universo con un'approssimazione molto buona.)
 
-**Risposta:** 1.a $\pi_A=-3(1+w_A)$; 1.b $w_M=0$, $w_R=1/3$, $w_\Lambda=-1$; 2.a $\frac{\ddot a}{a}=-\frac{4\pi G}{3}(\rho+3P)$, quindi $\alpha=-4\pi/3$, $\beta=-4\pi$; 2.b $q_0=\frac12\Omega_M+\Omega_R-\Omega_\Lambda$; 3.a $t_0=\frac{1}{H_0}\int_0^1\frac{da/a}{\sqrt{\Omega_M/a^3+\Omega_\Lambda}}$; 3.b $t_0=\frac{2}{3H_0\sqrt{\Omega_\Lambda}}\sinh^{-1}\sqrt{\frac{\Omega_\Lambda}{1-\Omega_\Lambda}}=\frac{2}{3H_0\sqrt{\Omega_\Lambda}}\ln\frac{\sqrt{\Omega_\Lambda}+1}{\sqrt{1-\Omega_\Lambda}}$
+**Risposta:** 1.a $\pi_A=-3(1+w_A)$; 1.b $w_M=0$, $w_R=1/3$, $w_\Lambda=-1$; 2.a $\frac{\ddot a}{a}=-\frac{4\pi G}{3}(\rho+3P)$, so $\alpha=-4\pi/3$, $\beta=-4\pi$; 2.b $q_0=\frac12\Omega_M+\Omega_R-\Omega_\Lambda$; 3.a $t_0=\frac{1}{H_0}\int_0^1\frac{da/a}{\sqrt{\Omega_M/a^3+\Omega_\Lambda}}$; 3.b $t_0=\frac{2}{3H_0\sqrt{\Omega_\Lambda}}\sinh^{-1}\sqrt{\frac{\Omega_\Lambda}{1-\Omega_\Lambda}}=\frac{2}{3H_0\sqrt{\Omega_\Lambda}}\ln\frac{\sqrt{\Omega_\Lambda}+1}{\sqrt{1-\Omega_\Lambda}}$
 
-**Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
+**Soluzione:**
+
+![[PLANCKS_2025_Q04_sol1.png]]
+
+*Official solution (PLANCKS 2025, Barcelona), from the [official PDF](https://estudiantes.rsef.es/PLANCKS25/PLANCKS25_Soluciones.pdf#page=16) — p. 16.*
 
 **Topic:** [[Astrophysics]], [[Gravitation]]
 **Metodi:** [[Differential Equations (metodo)|Differential Equations]], [[Calculus-Integration (metodo)|Calculus-Integration]]
@@ -346,31 +359,36 @@ Constants: $G = 6.7\times10^{-11}\ \mathrm{m^3\,kg^{-1}\,s^{-2}}$; $c = 3\times1
 
 <div class="qlang-split" data-lang="it"></div>
 
-**L'ombra di un buco nero [10 punti]**
+**Ombra del buco nero [10 punti]**
 
-Vogliamo osservare l'«ombra» di un buco nero con un sistema di telescopi a terra. Consideriamo un buco nero di Schwarzschild attorno al quale la materia orbita a raggi che vanno dall'orbita circolare stabile più interna (ISCO) fino a distanze maggiori. Quella materia emette luce, che vogliamo fotografare con i nostri telescopi. Nota: in questo esercizio non consideriamo la deflessione dei raggi di luce vicino al buco nero.
+Vorremmo osservare l'"ombra" di un buco nero con un sistema telescopico terrestre. A tal fine, consideriamo un buco nero di Schwarzschild attorno al quale la materia orbita a raggi compresi tra l'orbita circolare stabile più interna (ISCO) e distanze maggiori. Tale materia emetterà luce, che vogliamo riprodurre con i nostri telescopi. Nota: in questo esercizio non consideriamo la deviazione dei raggi di luce nelle vicinanze del buco nero.
 
-1. Per calcolare il raggio dell'ISCO consideriamo l'energia potenziale efficace data dalla Relatività Generale (RG) per una massa di prova $m$, a distanza $r$ dal centro del buco nero e con momento angolare $L$:
-$$V_{\rm eff}(r)=-\frac{GmM}{r}+\frac{L^2}{2mr^2}-\frac{R_s}{2}\cdot\frac{L^2}{mr^3}, \qquad (1)$$
-dove $G$ è la costante gravitazionale, $M$ la massa del buco nero, $R_s = 2GM/c^2$ il raggio di Schwarzschild e $c$ la velocità della luce.
-    - a. **[1,5 punti]** Trova l'energia potenziale efficace per la legge di gravitazione di Newton in funzione del momento angolare e confrontala con quella della RG. In quali situazioni gli effetti della RG sono rilevanti e in quali no?
+1. Per calcolare il raggio dell'ISCO, consideriamo l'energia potenziale efficace fornita dalla Relatività Generale (GR) per una massa di prova $m$, posta a una distanza $r$ dal centro del buco nero e dotata di momento angolare $L$:
+$$V_{\rm eff}(r)=-\frac{GmM}{r}+\frac{L^2}{2mr^2}-\frac{R_s}{2}\cdot\frac{L^2}{mr^3}, \qquad (1)$$, dove $G$ è la costante gravitazionale, $M$ è la massa del buco nero, $R_s = 2GM/c^2$ è il raggio di Schwarzschild e $c$ è la velocità della luce.
+- a. **[1,5 punti]** Determina l'energia potenziale efficace per la legge di gravitazione di Newton in funzione del momento angolare e confrontala con quella della RG. In quali situazioni gli effetti della RG saranno rilevanti e in quali no?
 
-    D'ora in poi considera l'Eq. (1) e $L$ costante del moto.
-    - b. **[1 punto]** Trova le orbite $r = r(L)$ e mostra che esiste un valore minimo di $L$.
-    - c. **[4 punti]** Trova l'intervallo delle orbite possibili $r$, l'intervallo di $r$ per le soluzioni stabili e il raggio dell'ISCO. Suggerimento: può essere utile tracciare $L^2$ in funzione di $r$, ma non è necessario per ottenere il punteggio pieno.
-2. Un buco nero supermassiccio attivo, relativamente vicino alla nostra Galassia, ha massa di circa $5\times10^9\,M_\odot$ (con massa solare $M_\odot = 2\times10^{30}$ kg) e si trova a 16,7 Mpc (1 pc = $3{,}1\times10^{16}$ m).
-    - a. **[0,5 punti]** Calcola l'estensione angolare del raggio dell'ISCO di quel buco nero supermassiccio, osservato dalla Terra.
-    - b. **[3 punti]** Per fotografare il buco nero occorre progettare un sistema con risoluzione angolare migliore dell'estensione angolare trovata al punto precedente, nel caso migliore almeno doppia. Le migliori risoluzioni angolari si ottengono con osservazioni interferometriche, in cui la stessa onda incidente è rivelata da coppie di telescopi lontani e i loro segnali vengono moltiplicati tra loro per generare una figura di interferenza (nel cosiddetto correlatore). La risoluzione angolare è allora circa $\lambda/D$, dove $\lambda$ è la lunghezza d'onda della luce osservata e $D$ la distanza tra una coppia di telescopi. A grandi distanze i due telescopi possono solo registrare i segnali, digitalizzarli e correlarli in seguito offline. Tecnicamente sono realizzabili precisioni di ritardo tra stazioni diverse dell'ordine di $\sim 1$ ps. La figura seguente mostra la trasparenza dell'atmosfera terrestre alla luce di diverse lunghezze d'onda. Sai scegliere una lunghezza d'onda di osservazione adatta per l'interferometro e la distanza minima necessaria tra due telescopi per ottenere le risoluzioni angolari trovate al punto 2a?
+D'ora in poi, si consideri l'Eq. (1) e si consideri che $L$ è una costante del moto.
+- b. **[1 punto]** Trova le orbite $r = r(L)$ e dimostra che esiste un valore minimo di $L$.
+- c. **[4 punti]** Determina l'intervallo delle orbite possibili $r$, l'intervallo di $r$ per le soluzioni stabili e il raggio ISCO. Suggerimento: potrebbe esserti utile tracciare il grafico di $L^2$ in funzione di $r$, ma non è obbligatorio per ottenere il punteggio massimo.
+2. Un buco nero supermassiccio, relativamente vicino e attivo, nelle vicinanze della nostra Galassia, ha una massa di circa $5\times10^9\,M_\odot$ (dove la massa solare è $M_\odot = 2\times10^{30}$ kg) e una distanza di 16,7 Mpc (1 pc = $3.1\times10^{16}$ m).
+- a. **[0,5 punti]** Calcola l'estensione angolare del raggio dell'ISCO di quel buco nero supermassiccio, se osservato dalla Terra.
+- b. **[3 punti]** Per immaginare quel buco nero, dobbiamo progettare un sistema che raggiunga una risoluzione angolare migliore dell'estensione angolare dell'oggetto ricavata nella sezione precedente, nel migliore dei casi almeno due volte migliore. Le migliori risoluzioni angolari possono essere ottenute mediante osservazioni interferometriche, in cui la stessa onda incidente viene rilevata da coppie di telescopi distanti e i loro segnali vengono moltiplicati tra loro per generare un pattern di interferenza (nel cosiddetto correlatore). La risoluzione angolare è allora approssimativamente $\lambda/D$, dove $\lambda$ indica la lunghezza d'onda dell'onda luminosa osservata e $D$ la distanza tra una coppia di telescopi. A grandi distanze, entrambi i telescopi possono solo registrare i segnali, digitalizzarli e correlarli in seguito offline. Tecnicamente, sono realizzabili precisioni di ritardo tra stazioni diverse dell'ordine di $\sim 1$ ps. La figura seguente mostra la trasparenza dell'atmosfera terrestre alla luce a diverse lunghezze d'onda. Riesci a scegliere una lunghezza d'onda di osservazione adatta per l'interferometro e la distanza minima richiesta tra due coppie di telescopi per ottenere le risoluzioni angolari riscontrate nella domanda 2a?
 
 ![[PLANCKS_2025_Q05_fig1.png]]
 
-*Figura 1: Trasparenza dell'atmosfera terrestre. Nota la scala verticale invertita. Credit: ESA/Hubble (F. Granato).*
+*Figura 1: Trasparenza dell'atmosfera terrestre. Si noti la scala verticale invertita. Credito: ESA/Hubble (F. Granato).*
 
-Costanti: $G = 6{,}7\times10^{-11}\ \mathrm{m^3\,kg^{-1}\,s^{-2}}$; $c = 3\times10^8$ m/s; raggio terrestre = 6378 km.
+Costanti: $G = 6.7\times10^{-11}\ \mathrm{m^3\,kg^{-1}\,s^{-2}}$; $c = 3\times10^8$ m/s; raggio della Terra = 6378 km.
 
-**Risposta:** 1.a Newton: $-\frac{GmM}{r}+\frac{L^2}{2mr^2}$; il termine di RG conta solo quando $r$ è confrontabile con $R_s$; 1.b $r=\frac{L^2\pm\sqrt{L^4-12L^2G^2M^2m^2/c^2}}{2GMm^2}$, quindi $L\ge L_{min}=\sqrt{12}\,GMm/c=\sqrt3\,mR_sc$; 1.c orbite per $r>\frac32R_s$; stabili per $r>3R_s$, instabili per $\frac32R_s<r<3R_s$; $r_{\rm ISCO}=3R_s$; 2.a $r_{\rm ISCO}=4{,}5\times10^{13}$ m, $\theta\approx8{,}6\times10^{-11}$ rad; 2.b $\lambda\approx0{,}9$ mm (accettati anche 1–1,3 mm) con base $D=\lambda/\theta\approx1\times10^7$ m (circa l'80% del diametro terrestre)
+**Risposta:** 1.a Newton: $-\frac{GmM}{r}+\frac{L^2}{2mr^2}$; the GR term matters only when $r$ is comparable to $R_s$; 1.b $r=\frac{L^2\pm\sqrt{L^4-12L^2G^2M^2m^2/c^2}}{2GMm^2}$, so $L\ge L_{min}=\sqrt{12}\,GMm/c=\sqrt3\,mR_sc$; 1.c orbits for $r>\frac32R_s$; stable for $r>3R_s$, unstable for $\frac32R_s<r<3R_s$; $r_{\rm ISCO}=3R_s$; 2.a $r_{\rm ISCO}=4.5\times10^{13}$ m, $\theta\approx8.6\times10^{-11}$ rad; 2.b $\lambda\approx0.9$ mm (1–1.3 mm also accepted) with baseline $D=\lambda/\theta\approx1\times10^7$ m (about 80% of the Earth's diameter)
 
-**Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
+**Soluzione:**
+
+![[PLANCKS_2025_Q05_sol1.png]]
+
+![[PLANCKS_2025_Q05_sol2.png]]
+
+*Official solution (PLANCKS 2025, Barcelona), from the [official PDF](https://estudiantes.rsef.es/PLANCKS25/PLANCKS25_Soluciones.pdf#page=19) — p. 19, 20.*
 
 **Topic:** [[Gravitation]], [[Astrophysics]], [[Wave Optics]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]]
@@ -418,39 +436,42 @@ In the remaining sections, assume that the initial height $x_0$, where pulling b
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Differential Equations (metodo)|Differential Equations]], [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Calculus-Integration (metodo)|Calculus-Integration]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.21](https://estudiantes.rsef.es/PLANCKS25/PLANCKS25_Soluciones.pdf#page=21) · [Soluzione ufficiale (PDF) — p.22](https://estudiantes.rsef.es/PLANCKS25/PLANCKS25_Soluciones.pdf#page=22)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Tirare verso l'alto una catena con forza costante [10 punti]**
+**Tirare una catena verso l'alto con una forza costante [10 punti]**
 
 ![[PLANCKS_2025_Q06_fig1.png]]
 
-Si tira un estremo di una catena molto lunga, inizialmente ammucchiata su un tavolo, con una forza costante $F$, come in figura. All'inizio un tratto molto corto di lunghezza $x_0$ è tenuto verticale e fermo. La catena è soggetta all'attrazione gravitazionale terrestre, con accelerazione costante $g$. La catena è formata da anelli infinitesimi sia in lunghezza sia in massa, così da poterla trattare come un sistema continuo con densità lineare di massa uniforme $\lambda$. Trascura l'altezza e l'estensione orizzontale del mucchio sul tavolo.
+Si consideri di tirare un'estremità di una catena molto lunga, inizialmente ammucchiata su un tavolo, con una forza costante $F$, come illustrato nella figura. All'inizio, un tratto molto breve di lunghezza $x_0$ viene tenuto verticalmente fermo. La catena è soggetta all'attrazione gravitazionale terrestre, con un'accelerazione costante $g$. La catena è costituita da anelli infinitesimally piccoli sia in lunghezza sia in massa, il che consente di trattarla come un sistema continuo con una densità lineare di massa uniforme $\lambda$. Si trascurino l'altezza e l'estensione orizzontale del mucchio sul tavolo.
 
-1. **[3 punti]** Ricava l'equazione differenziale ordinaria per la velocità $v$ del tratto di catena che sale in funzione della sua altezza $x$ (1 punto) e risolvila ottenendo l'espressione (2 punti)
-$$v=\sqrt{\frac{F}{\lambda}\left(1-\frac{x_0^2}{x^2}\right)-\frac23gx_0\left(\frac{x}{x_0}-\frac{x_0^2}{x^2}\right)}$$
-*Suggerimento:* può servire un fattore integrante $\mu(x)$ per risolvere l'equazione.
-2. **[1 punto]** Determina l'altezza massima $x_{\max}$ che la catena può raggiungere con la forza applicata.
-3. **[1 punto]** Spiega perché $x_{\max}$ supera l'altezza di equilibrio $x_{\rm eq} = F/(\lambda g)$, alla quale la forza $F$ bilancia il peso della catena.
+1. **[3 punti]** Deriva l'equazione differenziale ordinaria per la velocità $v$ del tratto ascendente di una catena in funzione della sua altezza $x$ (1 punto), e risolvila per ottenere l'espressione (2 punti)
+$$v=\sqrt{\frac{F}{\lambda}\left(1-\frac{x_0^2}{x^2}\right)-\frac23gx_0\left(\frac{x}{x_0}-\frac{x_0^2}{x^2}\right)}$$ *Suggerimento:* potrebbe essere necessario un fattore integrante $\mu(x)$ per risolvere l'equazione. 2. **[1 punto]** Determina l'altezza massima $x_{\max}$ che la catena può raggiungere con la forza applicata. 3. **[1 punto]** Spiega perché $x_{\max}$ supera l'altezza di equilibrio $x_{\rm eq} = F/(\lambda g)$, in cui la forza $F$ bilancia il peso della catena.
 
-Nei punti seguenti supponi che l'altezza iniziale $x_0$ sia molto minore dell'altezza di equilibrio, cioè $x_0 \ll x_{\rm eq}$.
+Nelle sezioni rimanenti, si assuma che l'altezza iniziale $x_0$, dove inizia il traino, sia molto inferiore all'altezza di equilibrio, cioè $x_0 \ll x_{\rm eq}$.
 
-4. **[1 punto]** Determina $x(t)$ per tempi molto maggiori di $x_0\sqrt{\lambda/F}$ e fino all'istante in cui l'estremo della catena raggiunge l'altezza massima.
-5. **[2 punti]** Ricava la velocità del tratto di catena che scende in funzione di $x$, dopo che la catena ha raggiunto l'altezza massima $x_{\max}$.
-6. **[1 punto]** Calcola l'altezza minima $x_{\min}$ raggiunta dal tratto verticale della catena durante la discesa. *Suggerimento:* l'equazione $\frac32-\xi+\log\left(\frac{2\xi}{3}\right)=0$ ha due soluzioni, $\xi_0 = 3/2$ e $\xi_1 \approx 0{,}625$.
-7. **[1 punto]** Traccia un grafico approssimato di $x(t)$ in un intervallo di tempo che comprenda diversi cicli come descritto nei punti precedenti.
+4. **[1 punto]** Determina $x(t)$ per scale temporali molto maggiori di $x_0\sqrt{\lambda/F}$ e fino al momento in cui l'estremità della catena raggiunge la sua altezza massima.
+5. **[2 punti]** Determina la velocità del tratto discendente della catena in funzione di $x$ dopo che la catena ha raggiunto la propria altezza massima $x_{\max}$.
+6. **[1 punto]** Calcola l'altezza minima, $x_{\min}$, che il tratto verticale della catena raggiungerà durante la sua discesa. *Suggerimento:* l'equazione $\frac32-\xi+\log\left(\frac{2\xi}{3}\right)=0$ ha due soluzioni, $\xi_0 = 3/2$ e $\xi_1 \approx 0.625$.
+7. **[1 punto]** Disegna uno schizzo approssimativo del grafico di $x(t)$ per un intervallo di tempo che comprenda diversi cicli, come descritto nelle domande precedenti.
 
-**Risposta:** 1. $F-\lambda gx=\lambda\dot x^2+\lambda x\ddot x$, cioè $2\frac{F}{\lambda}-2gx=2v^2+x\frac{dv^2}{dx}$; il fattore integrante $x$ dà la $v$ indicata; 2. $x_{\max}=\frac{\sqrt{3(3F-2gx_0\lambda)(F+2gx_0\lambda)}+3F-2gx_0\lambda}{4g\lambda}$; 3. sotto $x_{\rm eq}$ la forza supera il peso, quindi la catena sale ancora quando arriva a $x_{\rm eq}$; 4. $x=t\left(\sqrt{F/\lambda}-\frac16gt\right)$ per $t\gg x_0\sqrt{\lambda/F}$; 5. $v=\sqrt{2g(x_{\max}-x)-\frac{2F}{\lambda}\log\frac{x_{\max}}{x}}$ (con $x_{\max}=\frac{3F}{2\lambda g}$); 6. $x_{\min}=\frac{F}{\lambda g}\xi_1=0{,}625\frac{F}{\lambda g}$; 7. oscillazioni smorzate di $x(t)$ attorno a $F/(\lambda g)$: primo massimo $3F/(2\lambda g)$, primo minimo circa $0{,}625F/(\lambda g)$ (grafico nella soluzione ufficiale)
+**Risposta:** 1. $F-\lambda gx=\lambda\dot x^2+\lambda x\ddot x$, i.e. $2\frac{F}{\lambda}-2gx=2v^2+x\frac{dv^2}{dx}$; integrating factor $x$ gives the stated $v$; 2. $x_{\max}=\frac{\sqrt{3(3F-2gx_0\lambda)(F+2gx_0\lambda)}+3F-2gx_0\lambda}{4g\lambda}$; 3. below $x_{\rm eq}$ the force exceeds the weight, so the chain still moves upwards when it reaches $x_{\rm eq}$; 4. $x=t\left(\sqrt{F/\lambda}-\frac16gt\right)$ for $t\gg x_0\sqrt{\lambda/F}$; 5. $v=\sqrt{2g(x_{\max}-x)-\frac{2F}{\lambda}\log\frac{x_{\max}}{x}}$ (with $x_{\max}=\frac{3F}{2\lambda g}$); 6. $x_{\min}=\frac{F}{\lambda g}\xi_1=0.625\frac{F}{\lambda g}$; 7. damped oscillations of $x(t)$ around $F/(\lambda g)$: first maximum $3F/(2\lambda g)$, first minimum about $0.625F/(\lambda g)$ (plot in the official solution)
 
-**Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
+**Soluzione:**
+
+![[PLANCKS_2025_Q06_sol1.png]]
+
+![[PLANCKS_2025_Q06_sol2.png]]
+
+*Official solution (PLANCKS 2025, Barcelona), from the [official PDF](https://estudiantes.rsef.es/PLANCKS25/PLANCKS25_Soluciones.pdf#page=22) — p. 22, 23.*
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Differential Equations (metodo)|Differential Equations]], [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Calculus-Integration (metodo)|Calculus-Integration]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.21](https://estudiantes.rsef.es/PLANCKS25/PLANCKS25_Soluciones.pdf#page=21) · [Soluzione ufficiale (PDF) — p.22](https://estudiantes.rsef.es/PLANCKS25/PLANCKS25_Soluciones.pdf#page=22)
 
 
@@ -526,6 +547,8 @@ Da allora sono passati molti anni e l'umanità ha compiuto imprese incredibili, 
 
 4. **[2 punti]** Quando Michelson usò l'interferometro stellare per studiare Betelgeuse, una gigante rossa nella costellazione di Orione, trovò che il primo minimo di visibilità delle frange di interferenza si aveva per una distanza tra le fenditure $d$ = 308 cm. Usando una lunghezza d'onda media di 570 nm, qual è il diametro angolare della stella? Se la distanza di Orione è stimata in $1{,}6\times10^{15}$ km, qual è il diametro della stella?
 
+![[PLANCKS_2025_Q07_sol2.png]] ![[PLANCKS_2025_Q07_sol3.png]]
+
 **Risposta:** 1. $I(x,y)\propto I_0\,\mathrm{sinc}^2\!\left(\frac{\pi xL}{\lambda D}\right)\mathrm{sinc}^2\!\left(\frac{\pi yL}{\lambda D}\right)$ (stessa figura di un'apertura quadrata di lato $L=l$, per il principio di Babinet, tranne che nell'origine); primi minimi a $\theta_{\min,x}\approx x/D=\lambda/L$ e $\theta_{\min,y}\approx y/D=\lambda/L$; sì, c'è una macchia luminosa in $x=y=0$; 2.a $\theta_{\rm RP}=\lambda/L$; 2.b $\Delta\theta=4{,}8\times10^{-5}$ rad $>\theta_{\rm RP}=2{,}3\times10^{-7}$ rad: risolte; 3. $V=\dfrac{\sin(\pi bd/a\lambda)}{\pi bd/a\lambda}$; 4. $\theta=\lambda/d=1{,}85\times10^{-7}$ rad, $b=a\theta=2{,}96\times10^{11}$ m
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -535,6 +558,7 @@ Da allora sono passati molti anni e l'umanità ha compiuto imprese incredibili, 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Slit (object)|Slit]], [[Screen (object)|Screen]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.24](https://estudiantes.rsef.es/PLANCKS25/PLANCKS25_Soluciones.pdf#page=24) · [Soluzione ufficiale (PDF) — p.25](https://estudiantes.rsef.es/PLANCKS25/PLANCKS25_Soluciones.pdf#page=25)
+![[PLANCKS_2025_Q07_sol1.png]]
 
 
 
@@ -595,37 +619,44 @@ Our goal is to use the tight-binding approximation, as explained in the introduc
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Nanonastri di grafene [10 punti]**
+Nanoribboni di grafene [10 punti]
 
-**Introduzione.** Il grafene non ha una banda proibita (gap) elettronica, e questo ne limita l'uso nei dispositivi elettronici. I nanonastri di grafene (Figura 2 (sinistra)) si comportano invece diversamente. Stimiamo l'apertura del gap nei nanonastri di grafene con una valutazione approssimata della dispersione dell'energia in funzione del vettore d'onda $k$. Un metodo adatto per calcolare le bande di energia è l'approssimazione tight-binding (TBA), che approssima la funzione d'onda elettronica come combinazione lineare di orbitali atomici. La periodicità del reticolo si introduce con il teorema di Bloch $\psi_k(x+na)=e^{ikna}\psi_k(x)$, dove $a$ è il vettore di traslazione in 1D e $n$ un intero. In questo esercizio ci limitiamo alle interazioni tra primi vicini. Come esempio di TBA in una catena unidimensionale, considera una catena infinita di poliacetilene con legami singoli e doppi (Figura 1 (sinistra)).
+**Introduzione.** Il grafene non presenta un gap di banda elettronico, il che ne limita l'applicazione nei dispositivi elettronici. Tuttavia, i nanoribbon di grafene (Figura 2 (a sinistra)) mostrano un comportamento diverso. Stimiamo l'apertura del gap di banda nei nanoribbon di grafene utilizzando una valutazione approssimata della dispersione energetica in funzione del vettore d'onda $k$. Un metodo adatto per calcolare le bande energetiche è l'approssimazione a legami forti (TBA), che approssima la funzione d'onda elettronica come combinazione lineare di orbitali atomici. La periodicità del reticolo viene introdotta tramite il teorema di Bloch $\psi_k(x+na)=e^{ikna}\psi_k(x)$, dove $a$ è il vettore di traslazione in 1D e $n$ è un numero intero. In questo esercizio ci limitiamo alle interazioni tra primi vicini. Come esempio di TBA in una catena unidimensionale, si consideri una catena infinita di carbonio di poliacetilene con legami singoli e doppi (Figura 1 (a sinistra)).
 
 ![[PLANCKS_2025_Q08_fig1.png]]
 
-*Figura 1: (sinistra) catena di poliacetilene; (destra) rappresentazione schematica.*
+*Figura 1: (a sinistra) catena di poliacetilene; (a destra) rappresentazione schematica.*
 
-In questo caso la cella unitaria è formata da due atomi, indicati come atomo 1 e atomo 2 (Fig. 1 (destra)). Nella TBA la funzione d'onda si può scrivere come combinazione lineare delle funzioni d'onda della cella unitaria, $\psi^i(x)$, che a loro volta si esprimono tramite le funzioni d'onda degli orbitali atomici $\phi_i(x)$, ciascuna con un fattore di fase (teorema di Bloch):
-$$\psi_k(x)=\zeta_1\psi_k^1(x)+\zeta_2\psi_k^2(x)\quad\text{con}\quad \psi_k^{1,2}(x)=\frac{1}{\sqrt{N_c}}\sum_{n=1}^{N_c}e^{ik(x+na)}\phi_{1,2}(x+na) \qquad (1)$$
-dove $n$ scorre sulle $N_c$ celle unitarie. Per risolvere l'equazione di Schrödinger la si proietta su $\langle\psi_k^1\rvert$ e $\langle\psi_k^2\rvert$, ottenendo un sistema di due equazioni. Supponiamo non nulle solo le interazioni tra primi vicini. L'integrale di hopping $\langle\phi_i\rvert H\lvert\phi_j\rangle$ per l'interazione $1\to2$ è $\gamma_1$ e per l'interazione $2\to1$ è $\gamma_2$ (Fig. 1b). L'energia di sito è $\langle\phi_i\rvert H\lvert\phi_i\rangle=\varepsilon_0$ e il termine di sovrapposizione degli orbitali è $\langle\phi_i\vert\phi_j\rangle=\delta_{ij}$. Si ottiene così l'equazione agli autovalori (Eq. 2) da risolvere per l'energia $\varepsilon_k$. In sintesi, ogni elemento della matrice descrive le interazioni tra $i$ e $j$, come indicato dalle etichette di righe e colonne, con fattori di fase come $e^{\pm ika}$ per le interazioni con primi vicini in celle diverse:
-$$\begin{pmatrix}\varepsilon_0 & \gamma_1+\gamma_2e^{-ika}\\ \gamma_1+\gamma_2e^{+ika} & \varepsilon_0\end{pmatrix}\begin{pmatrix}\zeta_1\\ \zeta_2\end{pmatrix}=\varepsilon_k\begin{pmatrix}1&0\\0&1\end{pmatrix}\begin{pmatrix}\zeta_1\\ \zeta_2\end{pmatrix} \qquad (2)$$
+In questo caso, la cella unitaria è composta da due atomi, denominati atomo 1 e atomo 2 (Fig. 1 (a destra)). All'interno di TBA, la funzione d'onda può essere espressa come combinazione lineare delle funzioni d'onda presenti nella cella unitaria, $\psi^i(x)$, le quali possono essere scritte in termini delle funzioni d'onda degli orbitali atomici $\phi_i(x)$, ciascuna ponderata da un fattore di fase (teorema di Bloch): $$\psi_k(x)=\zeta_1\psi_k^1(x)+\zeta_2\psi_k^2(x)\quad\text{with}\quad \psi_k^{1,2}(x)=\frac{1}{\sqrt{N_c}}\sum_{n=1}^{N_c}e^{ik(x+na)}\phi_{1,2}(x+na) \qquad (1)$$, dove $n$ varia sulle $N_c$ celle unitarie. Per risolvere l'equazione di Schrödinger, la proiettiamo su $\langle\psi_k^1\rvert$ e $\langle\psi_k^2\rvert$, ottenendo un sistema di due equazioni. Si assume che solo le interazioni tra primi vicini siano non nulle. L'integrale di salto $\langle\phi_i\rvert H\lvert\phi_j\rangle$ per l'interazione tra $1\to2$ è $\gamma_1$, e per l'interazione tra $2\to1$ è $\gamma_2$ (Fig. 1b). L'energia sul sito è $\langle\phi_i\rvert H\lvert\phi_i\rangle=\varepsilon_0$ e il termine di sovrapposizione orbitale è $\langle\phi_i\vert\phi_j\rangle=\delta_{ij}$. Ciò porta all'equazione agli autovalori (Eq. 2) che deve essere risolta per l'energia, $\varepsilon_k$. In sintesi, ciascun termine della matrice tiene conto delle interazioni tra $i$ e $j$, come mostrato dalle etichette di riga e colonna, ponderati da fattori di fase come $e^{\pm ika}$ quando si interagisce con primi vicini in celle diverse: $$\begin{pmatrix}\varepsilon_0 & \gamma_1+\gamma_2e^{-ika}\\ \gamma_1+\gamma_2e^{+ika} & \varepsilon_0\end{pmatrix}\begin{pmatrix}\zeta_1\\ \zeta_2\end{pmatrix}=\varepsilon_k\begin{pmatrix}1&0\\0&1\end{pmatrix}\begin{pmatrix}\zeta_1\\ \zeta_2\end{pmatrix} \qquad (2)$$
 
-**Domande.** I nanonastri di grafene armchair sono catene lineari unidimensionali, infinitamente lunghe, di larghezza W, come in Figura 2 (sinistra).
+**Domande.** I nanoribbon di grafene a forma di poltrona sono catene lineari unidimensionali, di lunghezza infinita, con larghezza W, come illustrato nella Figura 2 (a sinistra).
 
 ![[PLANCKS_2025_Q08_fig2.png]]
 
-*Figura 2: (sinistra) nanonastro di grafene armchair; (destra) rappresentazione schematica usata per la TBA in questo esercizio.*
+*Figura 2: (a sinistra) poltrona a nanoribbon di grafene; (a destra) rappresentazione schematica utilizzata per il TBA in questo esercizio.*
 
-Lo scopo è usare l'approssimazione tight-binding, come spiegato nell'introduzione, per calcolare la relazione di dispersione dell'energia. Per semplicità considera il nanonastro infinito più semplice lungo la direzione $x$, come in Fig. 2 (destra). Supponi nulla l'energia di sito $\varepsilon_0$ e che gli integrali di hopping tra primi vicini siano $\gamma$ e $\gamma_e$ (Fig. 2 (destra)), con valori $\gamma=-2{,}70$ eV e $\gamma_e=-3{,}02$ eV.
+Il nostro obiettivo è utilizzare l'approssimazione a legami forti, come spiegato nell'introduzione, per calcolare la relazione di dispersione energetica. A titolo di semplificazione, si consideri la nanoribbona infinita più semplice lungo la direzione $x$, come mostrato nella Fig. 2 (a destra). Si assuma che l'energia sul sito, $\varepsilon_0$, sia nulla, e che gli integrali di salto tra i vicini più prossimi siano $\gamma$ e $\gamma_e$ (Fig. 2 (a destra)), con valori pari a $\gamma=-2.70$ eV e $\gamma_e=-3.02$ eV.
 
 1. **[1 punto]** Costruisci la cella unitaria.
 2. **[1 punto]** Scrivi la funzione d'onda di un orbitale elettronico nella cella unitaria.
-3. **[2,5 punti]** Costruisci la matrice dell'equazione agli autovalori, applicando la TBA oppure per analogia con l'Eq. (2).
-4. **[2 punti]** Calcola il gap di energia nel punto $\Gamma$ ($k=0$).
-5. **[1 punto]** Che cosa succederebbe al gap se l'interazione tra gli atomi del nanonastro fosse la stessa per tutti, cioè $\gamma=\gamma_e=-2{,}70$ eV?
-6. **[2,5 punti]** Rappresenta schematicamente: i) l'energia $E$ in funzione del vettore d'onda $k$ tra $0$ e $\pi/a$ per tutte le bande; ii) $E$ in funzione della densità degli stati (DOS) per la banda di valenza. Nota: ricorda che in 3D la DOS si calcola come $g(E)=\frac{2}{(2\pi)^3}\int_S\frac{dS}{\lvert\nabla_kE\rvert}$, dove l'integrale è esteso a una superficie a energia costante e il fattore 2 tiene conto della degenerazione di spin.
+3. **[2,5 punti]** Costruire la matrice dell'equazione agli autovalori, applicando TBA oppure per similitudine con l'Eq. (2).
+4. **[2 punti]** Calcola il gap energetico nel punto $\Gamma$ ($k=0$).
+5. **[1 punto]** Cosa accadrebbe con il gap energetico se l'interazione tra gli atomi nella nanoribbona fosse la stessa per tutti gli atomi, cioè $\gamma=\gamma_e=-2.70$ eV?
+6. **[2,5 punti]** Realizza una rappresentazione schematica di: i) energia $E$ in funzione del vettore d'onda $k$ tra $0$ e $\pi/a$ per tutte le bande; ii) $E$ in funzione della densità degli stati (DOS) per la banda di valenza. Nota: ricorda che la DOS in 3D può essere valutata secondo $g(E)=\frac{2}{(2\pi)^3}\int_S\frac{dS}{\lvert\nabla_kE\rvert}$, dove l'integrale viene effettuato su una superficie a energia costante, e il fattore 2 tiene conto della degenerazione di spin.
 
-**Risposta:** 1. cella unitaria di 4 atomi (1, 2, 3, 4) di lunghezza $a$; 2. $\psi_k=\sum_{j=1}^4\zeta_j\psi_k^j$ con $\psi_k^j=\frac{1}{\sqrt{N_c}}\sum_ne^{ik(x+na)}\phi_j(x+na)$; 3. matrice 4×4 con diagonale nulla, $H_{12}=H_{34}=\gamma$, $H_{23}=\gamma_e$, $H_{14}=\gamma_ee^{-ika}$, $H_{41}=\gamma_ee^{ika}$, $H_{13}=H_{24}=0$ (hermitiana); 4. $\varepsilon_k=\pm\sqrt{\gamma^2+\gamma_e^2\pm\sqrt2\,\gamma\gamma_e\sqrt{1+\cos ka}}$; in $k=0$: $\pm5{,}724$ eV, $\pm0{,}324$ eV, quindi $E_{gap}=0{,}648$ eV; 5. $E_{gap}=0$ (come nel grafene); 6. quattro bande come nel grafico ufficiale; la DOS 1D $g(\varepsilon)=\frac{8}{\pi aB}\frac{\varepsilon_k(\varepsilon_k^2-A)/B}{\sin ka}$ diverge per $k\to0$ (bordi di banda)
+**Risposta:** 1. unit cell of 4 atoms (1, 2, 3, 4) of length $a$; 2. $\psi_k=\sum_{j=1}^4\zeta_j\psi_k^j$ with $\psi_k^j=\frac{1}{\sqrt{N_c}}\sum_ne^{ik(x+na)}\phi_j(x+na)$; 3. 4×4 matrix with zero diagonal, $H_{12}=H_{34}=\gamma$, $H_{23}=\gamma_e$, $H_{14}=\gamma_ee^{-ika}$, $H_{41}=\gamma_ee^{ika}$, $H_{13}=H_{24}=0$ (Hermitian); 4. $\varepsilon_k=\pm\sqrt{\gamma^2+\gamma_e^2\pm\sqrt2\,\gamma\gamma_e\sqrt{1+\cos ka}}$; at $k=0$: $\pm5.724$ eV, $\pm0.324$ eV, so $E_{gap}=0.648$ eV; 5. $E_{gap}=0$ (as in graphene); 6. four bands as in the official plot; the 1D DOS $g(\varepsilon)=\frac{8}{\pi aB}\frac{\varepsilon_k(\varepsilon_k^2-A)/B}{\sin ka}$ diverges at $k\to0$ (band edges)
 
-**Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
+**Soluzione:**
+
+![[PLANCKS_2025_Q08_sol1.png]]
+
+![[PLANCKS_2025_Q08_sol2.png]]
+
+![[PLANCKS_2025_Q08_sol3.png]]
+
+![[PLANCKS_2025_Q08_sol4.png]]
+
+*Official solution (PLANCKS 2025, Barcelona), from the [official PDF](https://estudiantes.rsef.es/PLANCKS25/PLANCKS25_Soluciones.pdf#page=30) — p. 30, 31, 32, 33.*
 
 **Topic:** [[Modern-Quantum Physics]]
 **Metodi:** [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[Symmetry Argument (metodo)|Symmetry Argument]]
@@ -689,36 +720,33 @@ Lo scopo è usare l'approssimazione tight-binding, come spiegato nell'introduzio
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Algoritmo quantistico di Grover e urti classici [15 punti]**
+**Algoritmo quantistico di Grover e collisioni classiche [15 punti]**
 
-> L'**algoritmo quantistico di Grover** è un algoritmo a oracolo che trova un registro in una lista non strutturata di $N$ registri (immagina di cercare un nome in un elenco telefonico conoscendo il numero di telefono). L'idea è partire da uno stato con lo stesso peso su tutti i registri:
-> $$\lvert\psi_0\rangle=\frac{1}{\sqrt N}\sum_{x=0}^{N-1}\lvert x\rangle,$$
-> e applicare operazioni che amplificano l'ampiezza del registro marcato, indicato con $\lvert w\rangle$. Prima si scrive $\lvert\psi_0\rangle$ in una base bidimensionale
-> $$\lvert\psi_0\rangle=\sqrt{\frac{N-1}{N}}\lvert\alpha\rangle+\sqrt{\frac1N}\lvert w\rangle,$$
-> dove $\lvert\alpha\rangle$ è lo stato di tutti i registri non marcati (ovviamente $\langle\alpha\vert w\rangle=0$). Nella base $\{\lvert\alpha\rangle,\lvert w\rangle\}$ l'oracolo è dato dalla matrice unitaria $U=\begin{pmatrix}1&0\\0&-1\end{pmatrix}$, che aggiunge una fase $-1$ all'ampiezza dello stato marcato $\lvert w\rangle$. L'algoritmo di Grover è il seguente:
-> - (I) Applica l'oracolo $U$.
-> - (II) Esegui un'operazione unitaria che si può vedere come una riflessione rispetto a $\lvert\psi_0\rangle$: $K=2\lvert\psi_0\rangle\langle\psi_0\rvert-\mathbb 1$.
-> - (III) Ripeti le operazioni (I) e (II) finché l'ampiezza di $\lvert w\rangle$ è massima, cioè finché, misurando lo stato dopo queste iterazioni, si ottiene $\lvert w\rangle$ con probabilità massima.
+> L'**algoritmo quantistico di Grover** è un algoritmo basato su oracolo in grado di trovare un registro all'interno di un elenco non strutturato di $N$ registri (si immagini di trovare un nome in un elenco telefonico quando ci viene fornito il numero di telefono). L'idea è partire da uno stato a pesi uguali di tutti i registri: > $$\lvert\psi_0\rangle=\frac{1}{\sqrt N}\sum_{x=0}^{N-1}\lvert x\rangle,$$ > e eseguire alcune operazioni che aumentano l'ampiezza del registro marcato indicato con $\lvert w\rangle$. Innanzitutto si scrive $\lvert\psi_0\rangle$ in una base bidimensionale > $$\lvert\psi_0\rangle=\sqrt{\frac{N-1}{N}}\lvert\alpha\rangle+\sqrt{\frac1N}\lvert w\rangle,$$ > dove $\lvert\alpha\rangle$ è lo stato di tutti i registri non marcati (naturalmente, $\langle\alpha\vert w\rangle=0$). Nella base $\{\lvert\alpha\rangle,\lvert w\rangle\}$, l'oracolo è dato dalla matrice unitaria $U=\begin{pmatrix}1&0\\0&-1\end{pmatrix}$ che aggiunge una fase, $-1$, all'ampiezza dello stato marcato $\lvert w\rangle$. L'algoritmo di Grover è il seguente: > - (I) Applicare l'oracolo $U$. > - (II) Eseguire un'operazione unitaria che può essere vista come una riflessione rispetto a $\lvert\psi_0\rangle$: $K=2\lvert\psi_0\rangle\langle\psi_0\rvert-\mathbb 1$. > - (III) Ripetere le operazioni (I) e (II) finché l'ampiezza di $\lvert w\rangle$ non è massima, cioè quando, misurando lo stato dopo queste iterazioni, si ottiene $\lvert w\rangle$ con probabilità massima.
 
-1. **[2 punti]** Mostra che $KU$ si può scrivere come matrice di rotazione $G(\theta)=\begin{pmatrix}\cos\theta&-\sin\theta\\ \sin\theta&\cos\theta\end{pmatrix}$ e trova $\theta$ in funzione di $N$.
-2. **[2 punti]** Mostra che se $N=4$ basta una iterazione dell'algoritmo di Grover per trovare lo stato marcato. [Ricorda che $\cos\theta/2=\sqrt{(1+\cos\theta)/2}$ e $\sin\theta/2=\sqrt{(1-\cos\theta)/2}$.]
-3. **[2 punti]** Trova l'espressione generale di $N$ (che in generale non sarà un numero naturale) in funzione del numero $n$ di chiamate all'oracolo necessarie perché l'algoritmo di Grover trovi esattamente lo stato marcato. Per $N$ grande usa lo sviluppo di Taylor per trovare l'espressione asintotica di $n$ in funzione di $N$.
+1. **[2 punti]** Dimostra che $KU$ può essere scritto come matrice di rotazione $G(\theta)=\begin{pmatrix}\cos\theta&-\sin\theta\\ \sin\theta&\cos\theta\end{pmatrix}$, e determina $\theta$ in funzione di $N$.
+2. **[2 punti]** Dimostra che, se $N=4$, una iterazione dell'algoritmo di Grover è sufficiente per trovare lo stato marcato. [Ricorda che $\cos\theta/2=\sqrt{(1+\cos\theta)/2}$ e $\sin\theta/2=\sqrt{(1-\cos\theta)/2}$.]
+3. **[2 punti]** Trova l'espressione generale di $N$ (sebbene in generale non sarà un numero naturale) in funzione del numero di volte, $n$, in cui l'oracolo deve essere richiamato affinché l'algoritmo di Grover trovi esattamente lo stato marcato. Per soluzioni con $N$ grande, usa lo sviluppo di Taylor per trovare l'espressione asintotica di $n$ in funzione di $N$.
 
-> È interessante notare che l'algoritmo quantistico di Grover è formalmente equivalente al seguente **problema classico di urti**. Immagina un mondo classico distopico in cui l'energia è diventata scarsissima. Vogliamo progettare un treno di montagna che funzioni senza consumare energia, sfruttando solo la fisica degli urti elastici.
->
-> Il treno è formato da due parti: una locomotiva senza motore di massa $m_1$ e una carrozza di massa $m_2$, con $m_1>m_2$. La locomotiva sta dietro e la carrozza davanti. Partendo da ferme da una certa altezza sulla montagna, scendono verso una stazione a valle, raggiungendo una velocità finale $v=1$ (in unità arbitrarie).
->
-> Anche se le due parti scendono insieme, non sono collegate fisicamente. Arrivata alla stazione a valle, la carrozza urta un muro, inverte la velocità e poi urta la locomotiva. Questi urti possono ripetersi più volte. Tutti gli urti sono perfettamente elastici e avvengono uno dopo l'altro.
+È interessante rendersi conto che l'algoritmo quantistico di Grover è formalmente equivalente al seguente **problema classico di scattering**. Immagina un mondo classico distopico in cui l'energia è diventata molto scarsa. In questo scenario, ci proponiamo di progettare un treno da montagna che funzioni senza consumare energia, affidandosi esclusivamente alla fisica delle collisioni elastiche. > > Il treno è composto da due parti: una locomotiva senza motore di massa $m_1$ e una carrozza di massa $m_2$, con $m_1>m_2$. La locomotiva è posizionata in coda, mentre la carrozza è in testa. Partendo da fermo da un'altezza iniziale in montagna, il treno scende verso una stazione di valle, raggiungendo una velocità finale $v=1$ (in unità arbitrarie). > > Sebbene i componenti del treno scendano simultaneamente, non sono fisicamente collegati. Una volta raggiunta la stazione di valle, la carrozza collide con un muro, invertendo la propria velocità, e successivamente collide con la locomotiva. Queste collisioni possono ripetersi più volte. Si assume che tutte le collisioni siano perfettamente elastiche e avvengano in sequenza.
 
-4. **[2 punti]** Dimostra che questo problema classico di urti è formalmente equivalente alle operazioni dell'algoritmo di Grover, dove l'oracolo $U$ corrisponde all'urto di $m_2$ con il muro della stazione e $K$ rappresenta gli urti locomotiva–carrozza. Ricava le espressioni che legano $m_1$ e $m_2$ a $N$. *Suggerimento:* è molto utile riscalare le velocità come $\xi_i=\sqrt{m_i/M}\,v_i$ con $M=m_1+m_2$. Per semplificare la notazione conviene anche definire il rapporto $\eta=m_1/m_2$.
-5. **[2 punti]** Qual è il rapporto minimo tra le masse $\eta=m_1/m_2$ (con $\eta>1$) perché la carrozza resti ferma alla stazione a valle dopo la discesa del treno?
-6. **[1 punto]** Se il treno ha impiegato un tempo $T$ a scendere, quanto tempo hanno i passeggeri per fare la spesa prima che la locomotiva, dopo aver raggiunto la quota massima, torni alla stazione a valle? (Supponi che la montagna sia un piano inclinato.)
-7. **[2 punti]** Nella situazione precedente, quando la locomotiva torna alla stazione urta la carrozza ferma e avviene un secondo ciclo di urti. Alla fine di questo ciclo, quali sono le velocità finali della carrozza e della locomotiva?
-8. **[2 punti]** Ricava l'espressione generale del rapporto tra le masse $\eta$ per cui si verifica questo fenomeno di «parcheggio e ripresa» (park-and-pick-up).
+4. **[2 punti]** Dimostrare che questo problema classico di scattering è formalmente equivalente alle operazioni dell'algoritmo di Grover, dove l'oracolo $U$ corrisponde alla collisione di $m_2$ con la parete inferiore e $K$ rappresenta le collisioni tra la locomotiva e i vagoni. Derivare le espressioni che legano $m_1$ e $m_2$ a $N$. *Suggerimento:* la seguente ricalibratura delle velocità è molto utile: $\xi_i=\sqrt{m_i/M}\,v_i$ dove $M=m_1+m_2$. Per semplificare la notazione, è anche conveniente definire il rapporto $\eta=m_1/m_2$.
+5. **[2 punti]** Qual è il rapporto di massa minimo, $\eta=m_1/m_2$ (con $\eta>1$), necessario affinché la carrozza rimanga ferma alla stazione inferiore dopo la discesa del treno?
+6. **[1 punto]** Se il treno ha impiegato un tempo di $T$ per scendere, quanto tempo hanno i passeggeri per fare la spesa prima che la locomotiva, dopo aver raggiunto la sua altezza massima, torni alla stazione in basso? (Si assuma che la montagna sia un piano inclinato.)
+7. **[2 punti]** Nello scenario sopra descritto, quando la locomotiva raggiunge la stazione inferiore, urta il vagone fermo e si verifica un secondo giro di collisioni. Quando questo giro termina, quali sono le velocità finali del vagone e della locomotiva?
+8. **[2 punti]** Deriva l'espressione generale per il rapporto di massa $\eta$ al quale si verifica questo fenomeno di "parcheggio e ritiro".
 
-**Risposta:** 1. $KU=G(\theta)$ con $\cos\theta=\frac{N-2}{N}$, $\sin\theta=\frac{2\sqrt{N-1}}{N}$; 2. $\lvert\psi_0\rangle=(\cos\frac\theta2,\sin\frac\theta2)$ e $KU\lvert\psi_0\rangle=\lvert w\rangle$ richiede $\frac32\theta=\frac\pi2$, $\theta=\pi/3$, cioè $N=1/\sin^2(\pi/6)=4$; 3. $\theta=\frac{\pi}{2n+1}$, $N=\left[\sin^2\frac{\pi}{2(2n+1)}\right]^{-1}$ (cioè $N-1=\cot^2\frac{\pi}{2(2n+1)}$); per $N$ grande: $n\simeq\frac\pi4\sqrt N$; 4. matrice d'urto elastico $S$ nelle velocità riscalate, $SU=G(\theta)$ con $\cos\theta=\frac{\eta-1}{\eta+1}$, $\sin\theta=\frac{2\sqrt\eta}{\eta+1}$, $\eta=\cot^2(\theta/2)$; 5. $\eta_{\min}=\cot^2(\pi/5)=1+2/\sqrt5$ (due cicli di urti, $\theta=2\pi/5$); 6. $T'=2\frac{v_1'}{v_1}T=2\sqrt{\frac{1+\eta}{\eta}}\,T=2(\sqrt5-1)T\approx2{,}47\,T$; 7. le velocità finali sono quelle iniziali invertite ($\xi=-(\cos\frac\pi5,\sin\frac\pi5)$): uguali a quelle iniziali ($v=1$) ma invertite; 8. $\theta_n=\frac{2\pi}{2n+1}$, $\eta_n=\cot^2\frac{\pi}{2n+1}$ ($n$ = numero di urti locomotiva–carrozza; $n=1$ dà $\eta_1=1/3$, cioè $m_1<m_2$)
+**Risposta:** 1. $KU=G(\theta)$ with $\cos\theta=\frac{N-2}{N}$, $\sin\theta=\frac{2\sqrt{N-1}}{N}$; 2. $\lvert\psi_0\rangle=(\cos\frac\theta2,\sin\frac\theta2)$ and $KU\lvert\psi_0\rangle=\lvert w\rangle$ requires $\frac32\theta=\frac\pi2$, $\theta=\pi/3$, i.e. $N=1/\sin^2(\pi/6)=4$; 3. $\theta=\frac{\pi}{2n+1}$, $N=\left[\sin^2\frac{\pi}{2(2n+1)}\right]^{-1}$ (i.e. $N-1=\cot^2\frac{\pi}{2(2n+1)}$); for large $N$: $n\simeq\frac\pi4\sqrt N$; 4. elastic collision matrix in rescaled velocities $S$, $SU=G(\theta)$ with $\cos\theta=\frac{\eta-1}{\eta+1}$, $\sin\theta=\frac{2\sqrt\eta}{\eta+1}$, $\eta=\cot^2(\theta/2)$; 5. $\eta_{\min}=\cot^2(\pi/5)=1+2/\sqrt5$ (two collision rounds, $\theta=2\pi/5$); 6. $T'=2\frac{v_1'}{v_1}T=2\sqrt{\frac{1+\eta}{\eta}}\,T=2(\sqrt5-1)T\approx2.47\,T$; 7. the final velocities are the initial ones reversed ($\xi=-(\cos\frac\pi5,\sin\frac\pi5)$): identical to the initial ones ($v=1$) but reversed; 8. $\theta_n=\frac{2\pi}{2n+1}$, $\eta_n=\cot^2\frac{\pi}{2n+1}$ ($n$ = number of locomotive–coach collisions; $n=1$ gives $\eta_1=1/3$, i.e. $m_1<m_2$)
 
-**Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
+**Soluzione:**
+
+![[PLANCKS_2025_Q09_sol1.png]]
+
+![[PLANCKS_2025_Q09_sol2.png]]
+
+![[PLANCKS_2025_Q09_sol3.png]]
+
+*Official solution (PLANCKS 2025, Barcelona), from the [official PDF](https://estudiantes.rsef.es/PLANCKS25/PLANCKS25_Soluciones.pdf#page=36) — p. 36, 37, 38.*
 
 **Topic:** [[Modern-Quantum Physics]], [[Conservation of Momentum]], [[Conservation of Energy]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Vector Decomposition (metodo)|Vector Decomposition]]

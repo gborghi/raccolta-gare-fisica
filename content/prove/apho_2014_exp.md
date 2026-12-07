@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2014 — Sperimentale — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/wave-optics,argomento/ottica,difficolta/4,multidisciplina/multi,object/lens,object/mirror,object/screen"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2014 — Sperimentale — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/wave-optics,argomento/ottica,difficolta/4,multidisciplina/multi,object/lens,object/mirror,object/screen,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -298,172 +298,138 @@ No error analysis is needed for Experiment D.
 
 <div class="qlang-split" data-lang="it"></div>
 
-### Velocità del Suono Ultrasonico in Soluzione
+### Velocità del suono ultrasonico in soluzione
 
 #### 1. Introduzione
 
-Le onde sonore ad ultrasuoni hanno molte applicazioni nell'industria, per test non distruttivi, sonar, imaging medico, ecc. L'effetto acustico-ottico è ampiamente utilizzato nello studio delle onde ultrasoniche. I dispositivi acustico-ottici sono ora utilizzati per la modulazione, il trattamento dei segnali e il cambio di frequenza dei fasci luminosi. Con la disponibilità di laser, l'effetto acustico-ottico può essere facilmente osservato. Inoltre, lo sviluppo di trasduttori piezoelettrici ad alta frequenza può essere utilizzato per generare effetti acustico-ottici.
+Le onde sonore ultrasoniche hanno molte applicazioni nell'industria, per i controlli non distruttivi, il sonar, l'imaging medico, ecc. L'effetto acusto-ottico è ampiamente utilizzato nello studio delle onde ultrasoniche. Oggi i dispositivi acusto-ottici vengono impiegati nella modulazione, nell'elaborazione dei segnali e nello spostamento di frequenza dei fasci luminosi. Con la disponibilità dei laser, l'effetto acusto-ottico può essere osservato facilmente. Inoltre, lo sviluppo di trasduttori piezoelettrici ad alta frequenza può essere sfruttato per generare effetti acusto-ottici.
 
-In questo esperimento APhO2014, ci imbarcheremo in un viaggio per indagare sulle proprietà del viaggio sonoro in soluzioni selezionate:
+In questo esperimento dell'APhO2014, intraprenderemo un viaggio per sondare le proprietà della propagazione del suono in alcune soluzioni selezionate:
 
-- (i) l'uso dell'effetto acustico-ottico nel regime di diffrazione Raman-Nath, e
-- (ii) mediante visualizzazione diretta delle onde in piedi.
+- (i) utilizzando l'effetto acusto-ottico nel regime di diffrazione di Raman-Nath, e
+- (ii) mediante visualizzazione diretta delle onde stazionarie.
 
-Inoltre, si apprenderà che si possono effettuare esperimenti molto interessanti utilizzando elementi semplici ed economici facilmente accessibili.
+Inoltre, scopriremo anche che si possono eseguire esperimenti molto interessanti avvalendosi di oggetti semplici ed economici, di facile reperimento.
 
 #### 2. Precauzioni di sicurezza e consigli generali
 
 1. Non fissare direttamente il raggio laser.
-2. Il trasduttore piezoelettrico deve essere acceso **solo dopo essere stato inserito in modo sicuro all'interno dell'acqua nella cella di vetro**.
-3. Non immergere la mano nella cella di vetro riempita d' acqua se il trasduttore piezoelettrico è acceso.
-4. Fai attenzione a non versare l'acqua, specialmente sulla presa elettrica.
-5. Manipola il contenitore di vetro e i giacche di laboratorio in modo sicuro.
-6. Non bere/consumere alcun materiale fornito per l'esperimento.
-7. Indossare gli occhiali laser quando il laser è ON.
-8. Spegni il puntatore laser quando non è in uso per evitare inutili scarichi di batteria.
-9. Spegni il trasduttore piezoelettrico se non è in uso per evitare il riscaldamento dell'acqua. La velocità del suono nell'acqua cambia con la temperatura.
-10. Vi viene fornita una cartella di plastica per conservare le domande e le schede di risposta per proteggere le carte dall'acqua.
-11. Poiché sul tavolo di lavoro c'è poco spazio, conservare nella scatola gli apparecchi non usati e tenerli sul pavimento.
-12. Vi sono fornite tre celle di vetro e potete usarne una nuova quando passate dall'esperimento all'altro.
+2. Il trasduttore piezoelettrico deve essere acceso **solo dopo essere stato collocato saldamente all'interno dell'acqua nella cella di vetro**.
+3. Non immergere la mano nella cella di vetro riempita d'acqua se il trasduttore piezoelettrico è acceso.
+4. Fai attenzione a non rovesciare l'acqua, soprattutto sulla presa elettrica.
+5. Maneggiare il contenitore di vetro e i lab-jack in modo sicuro.
+6. Non bere né consumare alcuno dei materiali forniti per l'esperimento.
+7. Indossare gli occhiali di protezione laser ogni volta che il laser è ACCESO.
+8. Spegni il puntatore laser quando non è in uso per evitare un consumo inutile della batteria.
+9. Spegnere il trasduttore piezoelettrico se non è in uso, per evitare il riscaldamento dell'acqua. La velocità del suono nell'acqua varia con la temperatura.
+10. Vi viene fornito un cartelline di plastica per conservare il vostro foglio delle domande e i fogli delle risposte, al fine di proteggere i documenti dall'acqua.
+11. Poiché lo spazio sul tavolo da lavoro è limitato, riponi l'attrezzatura non utilizzata nella scatola e lascia la scatola sul pavimento.
+12. Ti vengono fornite tre celle di vetro e puoi utilizzarne una nuova quando passi da un esperimento al successivo.
 
-#### 3. Apparecchi
+#### 3. Apparato
 
-Vi sono fornite le seguenti componenti:
+Ti vengono forniti i seguenti componenti:
 
-♬ Tag: articolo ♬
+| Etichetta | Elemento |
 |---|---|
-♬ Glass Cell per liquidi ♬ 3 ♬ per esperimenti ♬
-Per la piattaforma in alluminio per la piattaforma in alluminio per la piattaforma in alluminio per la piattaforma in alluminio per la piattaforma in alluminio per la piattaforma in alluminio per la piattaforma in alluminio per la piattaforma in alluminio per la piattaforma in alluminio per la piattaforma in alluminio per la piattaforma in alluminio per la piattaforma in alluminio per la piattaforma in alluminio per la piattaforma in alluminio per la piattaforma in alluminio per la piattaforma in alluminio
-# C # Transduttore piezoelettrico #
-# # Tenere # # per # C #
- (D2)  Placca regolabile  da montare su D1 
- (E)  Laser Pointer con giacca di plastica per tenere il laser acceso 
-✓ (F) ✓ Disegno per montare schede di risposta (o schede di scrittura aggiuntive) per contrassegnare i margini/modelli ✓
-∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙                                                                                                                                                                                                                                                                                                                                                                                                                           
-# Il specchio # # 2 #
-∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙  ∙ ∙ ∙    ∙     ∙                                                                                                                                                                                                                                                                                                                                                               
-∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙  ∙ ∙  ∙  ∙     ∙    ∙       ∙           ∙                                                                                                                                                                                                                                                                                         
-# Saltare 500 g #
-♬ Bottolo di soluzione con concentrazione sconosciuta di sale nell'acqua minerale per l'esperimento C ♬
-♬ M ♬ Siroppo di mais leggero 0,5 litro × 3 ♬
-# La scala digitale #
-♬ (O) ♬ Misurando il contenitore per l'acqua ♬
- (P)  Misurando il nastro 
-♬ (Q) ♬ Righello ♬
-# Vernier Caliper #
- Occhiali di sicurezza  occhiali laser 
- Container di plastica da 4 litri  per la smaltimento dell'acqua 
-# # Il tessuto # # il tessuto # # il tessuto # # il tessuto # # il tessuto # # il tessuto # # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # il tessuto # # il tessuto # il tessuto # il tessuto # # il tessuto # il tessuto # # # il tessuto # # il tessuto # # # # il tessuto # # il tessuto # il tessuto # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # #
-# Un cucchiaio #
-# Le forbici #
-♬ X ♬ Scotch tape e Stick-Tack ♬
- (Y)  Termometro dentro una scatola di plastica 
+| (A) | Cella di vetro per liquidi × 3 – per esperimenti |
+| (B) | Piattaforma in alluminio per (A) – opzionale |
+| (C) | Trasduttore piezoelettrico |
+| (D1) | Supporto per (C) |
+| (D2) | Piastra regolabile – da montare su D1 |
+| (E) | Puntatore laser con custodia in plastica per mantenere il laser acceso |
+| (F) | Pannello schermo per il montaggio dei Fogli di risposta (o dei Fogli di scrittura aggiuntivi) per segnare frange/pattern |
+| (G) | Cric da laboratorio × 4 – per il montaggio del puntatore laser e dei componenti ottici |
+| (H) | Specchio × 2 |
+| (I) | Lente × 2 (distanze focali 5,0 cm e 15,0 cm) |
+| (J) | Acqua minerale 1,5 L × 2 e 0,5 L × 2 |
+| (K) | Sale (500 g) |
+| (L) | Bottiglia di soluzione con concentrazione sconosciuta di sale in acqua minerale per l'Esperimento C |
+| (M) | Sciroppo di mais leggero 0,5 L × 3 |
+| (N) | Bilancia digitale |
+| (O) | Recipiente di misura per l'acqua |
+| (P) | Metro a nastro |
+| (Q) | Righello |
+| (R) | Calibro vernier |
+| (S) | Occhiali di protezione – occhiali per il laser |
+| (T) | Recipiente di plastica da 4 L – per lo smaltimento dell'acqua |
+| (U) | Rotolo di fazzoletti × 2 |
+| (V) | Cucchiaio |
+| (W) | Forbici |
+| (X) | Nastro adesivo e Stick-Tack |
+| (Y) | Termometro all'interno di una custodia in plastica |
 
-> [figura] Figura 1
-> ![[APhO_2014_exp_p4_f1.png]]
-> Immagini dell'apparecchio e dei componenti necessari per questo problema esperimentare.
+> [!figure] Figura 1 > ![[APhO_2014_exp_p4_f1.png]] > Immagini dell'apparato e dei componenti necessari per questo problema sperimentale.
 
 ---
 
-### Esperimento A  Misura della frequenza delle onde ultrasuoniche utilizzando il metodo di difrazione
+### Esperimento A — Misura della frequenza delle onde ultrasoniche mediante il metodo della diffrazione
 
-Quando le onde sonore viaggiano in un mezzo, si producono fluttuazioni di pressione che provocano la variazione dell'indice di rifrazione del mezzo. In condizioni adeguate, le onde sonore producono una griglia per indici di rifrazione periodica in movimento nei materiali e questa griglia può essere rilevata otticamente. Questo è noto come effetto acustico-ottico. Debye e Sears, nel 1932, furono tra i primi a dimostrare la diffrazione della luce da questa griglia di indice di rifrazione periodica in movimento. Un trattamento teorico dettagliato fu formulato da Raman e Nath nel 1935.
+Quando le onde sonore si propagano in un mezzo, esse danno origine a fluttuazioni di pressione che determinano una variazione dell'indice di rifrazione del mezzo. In condizioni appropriate, le onde sonore producono nei materiali una griglia periodica mobile dell'indice di rifrazione, e tale griglia può essere rilevata otticamente. Questo fenomeno è noto come effetto acusto-ottico. Debye e Sears, nel 1932, furono tra i primi a dimostrare la diffrazione della luce da parte di questa griglia periodica mobile dell'indice di rifrazione. Un trattamento teorico dettagliato fu formulato da Raman e Nath nel 1935.
 
-> [figura] Figura 2
-> ![[APhO_2014_exp_p5_f1.png]]
-> Movimento della griglia per indici di rifrazione periodici in liquido mediante onde ultrasoniche.
+> [!figure] Figura 2 > ![[APhO_2014_exp_p5_f1.png]] > Griglia periodica di indice di rifrazione mobile in un liquido tramite onde ultrasoniche.
 
-Come mostrato alla figura 2, un fascio di luce è diffratto dalla griglia per indici di rifrazione periodica in movimento. La luce diffratta segue l'equazione della griglia
+Come mostrato nella Figura 2, un fascio di luce viene diffratto dalla griglia periodica di indice di rifrazione in movimento. La luce diffratta segue l'equazione della griglia.
 
 $$d\sin\theta = i\,\lambda_{\text{medium}} \qquad (1)$$
 
-in cui $d$ è l'elemento di grigliazione, $\theta$ è l'angolo di diffrazione, $i$ è l'ordine di diffrazione e $\lambda_{\text{medium}}$ è la lunghezza d'onda della luce nel mezzo.
+dove $d$ è l'elemento del reticolo, $\theta$ è l'angolo di diffrazione, $i$ è l'ordine di diffrazione e $\lambda_{\text{medium}}$ è la lunghezza d'onda della luce nel mezzo.
 
-Secondo Raman e Nath, l'elemento di griglia $d$ è uguale alla lunghezza d'onda ****, $\lambda_s$, dell'onda ultrasuonica nel mezzo come mostrato nella figura 2.
+Secondo Raman e Nath, l'elemento di reticolo $d$ è uguale alla **lunghezza d'onda**, $\lambda_s$, dell'onda ultrasonica nel mezzo, come mostrato nella Figura 2.
 
-In questo esperimento, il metodo di diffrazione verrà utilizzato per misurare la frequenza delle onde ultrasoniche generate da un trasduttore piezoelettrico (C) utilizzando il valore conosciuto della velocità del suono nell'acqua minerale. La figura 3 mostra la velocità del suono nell'acqua minerale in funzione della temperatura.
+In questo esperimento, si impiegherà il metodo della diffrazione per misurare la frequenza delle onde ultrasoniche generate da un trasduttore piezoelettrico (C), utilizzando il valore noto della velocità del suono nell'acqua minerale. La Figura 3 mostra la velocità del suono nell'acqua minerale in funzione della temperatura.
 
-> [figura] Figura 3
-> ![[APhO_2014_exp_p6_f1.png]]
-> Velocità del suono nell'acqua minerale in funzione della temperatura.
+> [!figure] Figura 3 > ![[APhO_2014_exp_p6_f1.png]] > Velocità del suono nell'acqua minerale in funzione della temperatura.
 
-Il trasduttore piezoelettrico (C) è posizionato nella fessura circolare del tenitore (D1) inserito nella cella di vetro (A) riempita di 1,5 l di acqua minerale. Quando si accende il trasduttore, nell'acqua viene stabilita una griglia per l'indice di rifrazione periodica in movimento verticale, come mostrato alla figura 4 ((a). Per l'esperimento A, assicurarsi che la piastra (D2) sia posizionata sopra il livello dell'acqua, poiché viene utilizzata solo per evitare spargimenti. Un incidente di fascio laser perpendicolare alla griglia provoca la formazione dei margini di diffrazione. A distanza sufficientemente grande dalla griglia, sullo schermo (F) possono essere formate margini chiaramente distinti per la misurazione e l'analisi, come descritto alla figura 4 ((b).
+Il trasduttore piezoelettrico (C) è posizionato nella fessura circolare del supporto (D1), collocato nella cella di vetro (A) riempita con 1,5 L di acqua minerale. All'attivazione del trasduttore, nell'acqua si instaura una griglia di indice di rifrazione periodica in movimento verticale, come mostrato nella Figura 4(a). Per l'esperimento A, assicurarsi che la piastra (D2) sia posizionata al di sopra del livello dell'acqua, poiché viene utilizzata solo per evitare schizzi. Un fascio laser incidente perpendicolarmente alla griglia determina la formazione delle frange di diffrazione. A una distanza sufficientemente grande dalla griglia, sullo schermo (F) possono formarsi frange chiaramente distinguibili per la misurazione e l'analisi, come descritto nella Figura 4(b).
 
-> [figura] Figura 4
-> ![[APhO_2014_exp_p7_f1.png]]
-> a) Schema della configurazione per la configurazione di reti per indici di rifrazione periodici in movimento (non disegnata su scala). b) Progetto di impostazione proposto per la struttura sperimentale.
+> [!figure] Figura 4 > ![[APhO_2014_exp_p7_f1.png]] > (a) Schema della configurazione per l'impostazione di un reticolo di indice di rifrazione periodico mobile (non in scala). (b) Disposizione suggerita per la configurazione sperimentale.
 
-Il calcolo della frequenza delle onde ultrasoniche generate dal trasduttore piezoelettrico in acqua minerale richiede innanzitutto la determinazione della lunghezza d'onda del suono in acqua, $\lambda_s$. Con l'equazione (1) e la figura 5, che mostra tutti i parametri pertinenti, rispondere alla domanda A1.
+Il calcolo della frequenza delle onde ultrasoniche generate dal trasduttore piezoelettrico nell'acqua minerale richiede, in primo luogo, la determinazione della lunghezza d'onda del suono nell'acqua, $\lambda_s$. Utilizzando l'equazione (1) e la Figura 5, che mostra tutti i parametri rilevanti, rispondere alla Domanda A1.
 
-> [!questione] A1. (1.5)
-> L'espressione $\lambda_s$ è indicata nell'equazione (2) sotto l'approssimazione a piccolo angolo.
->
-> $$\lambda_s = A(m-1)\,\frac{n_{air}\,\lambda_{air}}{D_m} \qquad (2)$$
->
-> **Derivare un'espressione per $A$ in termini di $b$, $g$, $L$, $n_w$, $n_g$ e $n_{air}$** Qui
->
-> - $\lambda_s$ è la lunghezza d'onda dell'onda ad ultrasuoni nell'acqua,
-> - $b$ è la distanza dal centro della griglia alla parete interna della cella di vetro,
-> - $g$ è lo spessore della parete della cella di vetro,
-> - $m$ è il numero totale di margini di diffrazione contati sullo schermo,
-> - $n_w$, $n_g$ e $n_{air}$ sono rispettivamente indici di rifrazione di acqua, vetro e aria,
-> - $L$ è la distanza dalla parete del contenitore di vetro allo schermo,
-> - $\lambda_{air}$ è la lunghezza d'onda della luce laser nell'aria, e
-> - $D_m$ è la diffusione dei margini di diffrazione $m$ sullo schermo.
+> [!question] A1. (1.5) > Un'espressione per $\lambda_s$ è fornita nell'equazione (2) nell'ambito dell'approssimazione degli angoli piccoli. > > $$\lambda_s = A(m-1)\,\frac{n_{air}\,\lambda_{air}}{D_m} \qquad (2)$$ > > **Derivare un'espressione per $A$ in funzione di $b$, $g$, $L$, $n_w$, $n_g$ e $n_{air}$.** Qui > > - $\lambda_s$ è la lunghezza d'onda dell'onda ultrasonica nell'acqua, > - $b$ è la distanza dal centro del reticolo alla parete interna della cella di vetro, > - $g$ è lo spessore della parete della cella di vetro, > - $m$ è il numero totale di frange di diffrazione conteggiate sullo schermo, > - $n_w$, $n_g$ e $n_{air}$ sono gli indici di rifrazione dell'acqua, del vetro e dell'aria, rispettivamente, > - $L$ è la distanza dalla parete del contenitore di vetro allo schermo, > - $\lambda_{air}$ è la lunghezza d'onda della luce laser nell'aria, e > - $D_m$ è l'ampiezza della diffusione delle frange di diffrazione $m$ sullo schermo.
 
-> [figura] Figura 5
-> ![[APhO_2014_exp_p8_f1.png]]
-> a) Schema del percorso del fascio di luce diffratto con l'etichettatura dei parametri pertinenti. b) Un esempio del modello di margine visto sullo schermo.
+> [!figure] Figura 5 > ![[APhO_2014_exp_p8_f1.png]] > (a) Diagramma schematico del percorso del fascio di luce diffratta con i parametri rilevanti etichettati. (b) Un esempio del pattern di frange osservato sullo schermo.
 
-Ora impostare l'esperimento prendendo suggerimenti dagli schemi mostrati nella Figura 4 e 5. Fate lo sforzo di generare il maggior numero possibile di margini. Per questa parte è necessario montare la scheda di risposta A2 sullo schermo (F) per registrare i margini di diffrazione. Poiché il profilo del fascio laser potrebbe non essere perfettamente simmetrico, si dovrebbe ruotare il laser per ottenere i migliori margini possibili. Tenete il vostro lavoro pulito e pulito. Poiché la velocità del suono in acqua dipende dalla temperatura dell'acqua, la temperatura deve essere monitorata durante l'esperimento. Vi viene fornita una cartella di plastica per conservare le domande e le schede di risposta per proteggere le carte dalle perdite d'acqua.
+Ora allestisci l'esperimento facendo riferimento agli schemi mostrati nelle figure 4 e 5. Impegnati a generare il maggior numero possibile di frange. Per questa parte, devi montare il Foglio di risposte A2 sullo Schermo (F) per registrare le frange di diffrazione. Poiché il profilo del fascio laser potrebbe non essere perfettamente simmetrico, dovresti ruotare il laser per ottenere le migliori frange possibili. Mantieni il tuo lavoro ordinato e pulito. Dato che la velocità del suono nell'acqua dipende dalla temperatura dell'acqua, durante l'esperimento occorre monitorare la temperatura. Ti viene fornita una cartellina di plastica per conservare il tuo foglio delle domande e i fogli di risposte, al fine di proteggere i fogli da eventuali versamenti d'acqua.
 
-> [!questione] A2. (2.5)
-> Segna tutti i modelli di margine che si misurano sulla scheda di risposta A2. Scrivere chiaramente il numero di margini contati, $m$, e la diffusione $D_m$ dei margini. Nota la temperatura dell'acqua minerale.
->
-> Non dimenticate di notare i parametri sperimentali pertinenti, anche nella scheda A3, necessari per i calcoli.
+> [!question] A2. (2.5) > Segna tutti i motivi di frange che misuri nel Foglio di risposte A2. Scrivi chiaramente il numero di frange conteggiate, $m$, e la dispersione $D_m$ delle frange. Annota la temperatura dell'acqua minerale. > > Non dimenticare di annotare, anche nel Foglio di risposte A3, i parametri sperimentali rilevanti necessari per i calcoli.
 
-> [nota]
-> Quando si è completati i marchi dei margini, si prega di spegnere il trasduttore piezoelettrico (C) e il puntatore laser (E) mentre si lavora all'analisi e ai calcoli dei dati.
+> [!note] > Ogni volta che hai completato la marcatura dei margini, ti preghiamo di spegnere il Trasduttore piezoelettrico (C) e il Puntatore laser (E) mentre lavori all'analisi dei dati e ai calcoli.
 
-Per le seguenti domande potete usare:
+Per le seguenti domande, puoi utilizzare:
 
 - $n_w$ = indice di rifrazione dell'acqua = $1.333 \pm 0.007$
 - $n_{air}$ = indice di rifrazione dell'aria = $1.000 \pm 0.0003$
 - $n_g$ = indice di rifrazione del vetro = $1.50 \pm 0.05$
-- $\lambda_{air}$ = lunghezza d'onda della luce laser nell'aria = $660 \pm 3$ nm
+- $\lambda_{air}$ = la lunghezza d'onda della luce laser nell'aria = $660 \pm 3$ nm
 - Figura 3 per determinare la velocità del suono nell'acqua minerale.
 
-> [nota]
-> Per l'analisi degli errori, per semplificare il calcolo, è possibile trascurare le incertezze di $n_w$, $n_g$, $n_{air}$ e $\lambda_{air}$.
+> [!note] > Per la tua analisi degli errori, per semplificare il tuo calcolo, puoi trascurare le incertezze in $n_w$, $n_g$, $n_{air}$ e $\lambda_{air}$.
 
-> [!questione] A3. (1.0)
-> Misurare e registrare tutti i parametri pertinenti nella scheda di risposta A3 e calcolare la lunghezza d'onda del suono, $\lambda_s$, in acqua minerale.
+> [!question] A3. (1.0) > Misura e registra tutti i parametri rilevanti nel Foglio di risposte A3 e calcola la lunghezza d'onda del suono, $\lambda_s$, nell'acqua minerale.
 
-> [!questione] A4. (0.5)
-> Calcolare e registrare la frequenza delle onde ultrasoniche, $f_s$, in acqua minerale.
+> [!question] A4. (0.5) > Calcola e registra la frequenza delle onde ultrasoniche, $f_s$, nell'acqua minerale.
 
-> [!questione] A5. (1.0)
-> Eseguire un'analisi di errore per stimare l'incertezza in $f_s$.
+> [!question] A5. (1.0) > Effettuare un'analisi degli errori per stimare l'incertezza in $f_s$.
 
 ---
 
-### Esperimento B  Misura della frequenza delle onde ultrasuoniche utilizzando il metodo di proiezione
+### Esperimento B — Misura della frequenza delle onde ultrasoniche mediante il metodo di proiezione
 
-Nell'esperimento B, un metodo diverso, chiamato metodo di proiezione, sarà utilizzato per misurare la frequenza delle onde ultrasoniche nell'acqua minerale mediante visualizzazione diretta. Per questo, nell'acqua minerale viene montato un modello di onde in piedi utilizzando la piastra regolabile (D2) come riflettore di onde ultrasuoniche. La sovrapposizione delle onde in movimento, dal trasduttore piezoelettrico e dalla piastra riflettore regolabile, che si muovono in direzioni opposte genera un modello di onde in piedi. La figura 6 mostra lo schema di impostazione del metodo di proiezione. Come mostrato nello schema, viene inserito un obiettivo (I) tra il laser (E) e la parete della cella di vetro (A). Il modello di onde in piedi nella cella di vetro viene poi proiettato sullo schermo con un ingrandimento $M = D_B / p$.
+Nell'Esperimento B verrà utilizzato un metodo diverso, chiamato Metodo di Proiezione, per misurare la frequenza delle onde ultrasoniche nell'acqua minerale mediante visualizzazione diretta. A tal fine, nell'acqua minerale viene generato un pattern di onde stazionarie utilizzando la Piastra Regolabile (D2) come riflettore delle onde ultrasoniche. La sovrapposizione delle onde progressive provenienti dal trasduttore piezoelettrico e dalla piastra riflettente regolabile, che si propagano in direzioni opposte, genera un pattern di onde stazionarie. La Figura 6 mostra lo schema della configurazione del metodo di proiezione. Come mostrato nello schema, una Lente (I) viene inserita tra il Laser (E) e la parete della Cella di Vetro (A). Il pattern di onde stazionarie all'interno della cella di vetro viene quindi proiettato sullo schermo con un ingrandimento di $M = D_B / p$.
 
-> [figura] Figura 6
-> ![[APhO_2014_exp_p10_f1.png]]
-> a) Schema del metodo di proiezione con i parametri pertinenti etichettati. b) Un esempio del modello di onde in piedi proiettato sullo schermo.
+> [!figure] Figura 6 > ![[APhO_2014_exp_p10_f1.png]] > (a) Schema del metodo di proiezione con i parametri rilevanti etichettati. (b) Un esempio del pattern dell'onda stazionaria proiettato sullo schermo.
 
-L'ingrandimento, $M$, della regione $p$ sullo schermo (F) in termini di parametri mostrati alla figura 6 è dato con l'equazione (3)
+L'ingrandimento, $M$, della regione $p$ sullo schermo (F), in termini dei parametri mostrati nella Figura 6, è dato dall'equazione (3).
 
 $$M = \frac{\dfrac{(S_1 - f_L)}{n_{air}} + \dfrac{2g}{n_g} + \dfrac{(a+b)}{n_w} + \dfrac{S_2}{n_{air}}}{\dfrac{(S_1 - f_L)}{n_{air}} + \dfrac{g}{n_g} + \dfrac{a}{n_w}} \qquad (3)$$
 
-Ecco qua.
+Qui
 
 - $S_1$ è la distanza dal centro della lente alla parete esterna della cella di vetro,
-- $S_2$ è la distanza dalla parete esterna della cella di vetro allo schermo (F),
-- $f_L$ è la distanza focale della lente,
+- $S_2$ è la distanza dal muro esterno della cella di vetro allo schermo (F),
+- $f_L$ è la lunghezza focale dell'obiettivo,
 - $a$ è la distanza dal centro della griglia alla parete interna sinistra della cella di vetro,
 - $b$ è la distanza dal centro della griglia alla parete interna destra della cella di vetro,
 - $g$ è lo spessore della parete della cella di vetro,
@@ -471,102 +437,77 @@ Ecco qua.
 - $n_g$ è l'indice di rifrazione del vetro, e
 - $n_{air}$ è l'indice di rifrazione dell'aria.
 
-Le regioni luminose e scure del modello proiettato sono correlate ai nodi e agli antinodi del modello di onde in piedi.
+Le regioni chiare e scure nel pattern proiettato sono correlate ai nodi e agli antinodi del pattern d'onda stazionaria.
 
-> [!questione] B1. (1.0)
-> Supponiamo che il numero di regioni luminose contate nella lunghezza $D_B$ sullo schermo sia $m_B$.
->
-> Utilizzare l'equazione (3), per scrivere l'espressione per $\lambda_s$ in termini di parametri misurabili e dati.
+> [!question] B1. (1.0) > Si supponga che il numero di regioni luminose conteggiate all'interno della lunghezza $D_B$ sullo schermo sia $m_B$. > > Utilizzando l'equazione (3), si scriva l'espressione per $\lambda_s$ in funzione dei parametri misurabili e noti.
 
-Ora impostare l'esperimento prendendo suggerimenti dalla schematica mostrata nella Figura 6. Per questa parte è necessario montare il foglio di risposta B2 sullo schermo (F) per registrare il modello di onde in piedi proiettato.
+Ora allestisci l'esperimento facendo riferimento allo schema mostrato nella Figura 6. Per questa parte, devi montare il Foglio di risposta B2 sullo Schermo (F) per registrare il pattern della onda stazionaria proiettato.
 
 Alcune raccomandazioni per la procedura sperimentale sono:
 
-- Per ottenere un'onda ultrasonica in piedi per il metodo di proiezione, immergere l'impianto regolabile (D2) nell'acqua.
-- regolare attentamente le viti di livellamento, per ottenere un modello stabile e ben definito come mostrato alla figura 6 (b).
-- Sono fornite due lenti a lunghezza focale di 5,0 cm e 15,0 cm. Per l'esperimento B utilizzare **solo uno di questi obiettivi**.
+- Per ottenere un'onda ultrasonica stazionaria nel metodo di proiezione, immergere nella acqua la piastra regolabile (D2).
+- Regolare con attenzione le viti di livellamento per ottenere un pattern stabile e ben definito, come mostrato nella Figura 6(b).
+- Sono fornite due lenti con lunghezze focali di 5,0 cm e 15,0 cm. Per l'Esperimento B, utilizzare **solo una** di queste lenti.
 
-> [!questione] B2. (2.0)
-> Segnalare i modelli di onde in piedi proiettati sulla scheda B2. Scrivere chiaramente il numero delle regioni luminose contate, $m_B$, e il corrispondente spread $D_B$. Nota la temperatura dell'acqua minerale.
->
-> Non dimenticate di notare i parametri sperimentali pertinenti, anche nella scheda di risposta B3, necessari per i calcoli.
+> [!question] B2. (2.0) > Segna sul Foglio di risposte B2 i pattern proiettati delle onde stazionarie. Scrivi chiaramente il numero di regioni luminose contate, $m_B$, e la dispersione corrispondente, $D_B$. Annota la temperatura dell'acqua minerale. > > Non dimenticare di annotare, anche sul Foglio di risposte B3, i parametri sperimentali rilevanti necessari per i calcoli.
 
-> [!questione] B3. (1.5)
-> Misurare e registrare tutti i parametri pertinenti nella scheda B3 e calcolare la lunghezza d'onda del suono, $\lambda_s$, nell'acqua minerale.
+> [!question] B3. (1.5) > Misura e registra tutti i parametri rilevanti nel Foglio di risposte B3 e calcola la lunghezza d'onda del suono, $\lambda_s$, nell'acqua minerale.
 
-> [!questione] B4. (0.5)
-> Calcolare e registrare la frequenza delle onde ultrasoniche, $f_s$, in acqua minerale.
+> [!question] B4. (0.5) > Calcolare e registrare la frequenza delle onde ultrasoniche, $f_s$, nell'acqua minerale.
 
-Per l'analisi degli errori nella parte successiva, per semplificare il calcolo, è possibile trascurare le incertezze di $n_w$, $n_g$, $n_{air}$ e $f_L$.
+Per la tua analisi degli errori nella parte successiva, per semplificare il tuo calcolo, puoi trascurare le incertezze in $n_w$, $n_g$, $n_{air}$ e $f_L$.
 
-> [!questione] B5. (1.0)
-> Eseguire un'analisi di errore per stimare l'incertezza in $f_s$.
+> [!question] B5. (1.0) > Effettuare un'analisi degli errori per stimare l'incertezza in $f_s$.
 
 ---
 
-### Esperimento C  Per determinare la concentrazione di sale di una soluzione
+### Esperimento C — Per determinare la concentrazione salina di una soluzione
 
-In questo esperimento, vi viene fornita una bottiglia (L) etichettata come "Concentrazione sconosciuta" che contiene una soluzione di sale con una quantità sconosciuta di sale dissoluta in acqua minerale. L'esperimento C ha lo scopo di determinare la concentrazione della soluzione di sale.
+In questo esperimento, ti viene fornita una bottiglia (L) etichettata "Concentrazione sconosciuta", che contiene una soluzione salina con una quantità sconosciuta di sale disciolto in acqua minerale. Lo scopo dell'Esperimento C è determinare la concentrazione della soluzione salina.
 
-L'approccio di questo metodo consiste nel dissolvere quantità crescenti e conosciute di sale in 1,5 litri di acqua minerale nella Cella di vetro (A) e successivamente misurare la velocità del suono in acqua con la concentrazione di sale conosciuta utilizzando la frequenza delle onde ultrasoniche determinata nell'esperimento A o B. Dopo aver sciolto una quantità nota di sale nell'acqua, misurare la velocità del suono nella soluzione salina utilizzando **SOLO uno** dei due metodi descritti nell'esperimento A e nell'esperimento B.
+L'approccio adottato in questo metodo consiste nel disciogliere quantità crescenti e note di sale in 1,5 litri di acqua minerale all'interno della Cella di Vetro (A) e, successivamente, nel misurare la velocità del suono nell'acqua con la concentrazione di sale nota, utilizzando la frequenza delle onde ultrasoniche determinata nell'Esperimento A o B. Dopo aver disciolto una quantità nota di sale nell'acqua, misurare la velocità del suono nella soluzione salina utilizzando **SOLO UNO** dei due metodi descritti nell'Esperimento A e nell'Esperimento B.
 
-Dovrete tracciare un grafico della velocità del suono rispetto alla concentrazione della soluzione salina $C_s$ (dove $C_s$ è la massa del sale dissoluto in acqua divisa per massa combinata di acqua e sale). Questa sarà la curva di calibrazione.
+Dovrai tracciare un grafico della velocità del suono in funzione della concentrazione della soluzione salina $C_s$ (dove $C_s$ è la massa di sale disciolto nell'acqua divisa per la massa complessiva di acqua e sale). Questa sarà la tua curva di calibrazione.
 
-Poi si procede a misurare la velocità del suono in soluzione con una quantità sconosciuta di sale dissoluta in acqua minerale (L) etichettata come "Concentrazione sconosciuta" e si utilizza la curva di calibrazione per determinare la concentrazione di sale nella soluzione sconosciuta.
+Successivamente, procedi a misurare la velocità del suono in una soluzione contenente una quantità sconosciuta di sale disciolto in acqua minerale (L), etichettata come "Concentrazione sconosciuta", e utilizza la tua curva di calibrazione per determinare la concentrazione di sale nella soluzione sconosciuta.
 
-Supponiamo che l'indice di rifrazione della soluzione di sale cambie trascurabilmente con l'aggiunta di sale e che il suo valore possa essere ancora preso come $1.333 \pm 0.007$.
+Si assuma che l'indice di rifrazione della soluzione salina vari in misura trascurabile all'aggiunta di sale e che il suo valore possa comunque essere considerato pari a $1.333 \pm 0.007$.
 
-Per l'esperimento C, effettuare **SOLO una misura** corrispondente a ciascuna delle diverse concentrazioni di sale.
+Per l'esperimento C, effettua **SOLO una** misura corrispondente a ciascuna delle diverse concentrazioni di sale.
 
-> [avvertimento]
-> Ricordate di spegnere il trasduttore piezoelettrico e il puntatore laser quando non sono in uso.
+> [!warning] > Ricorda di spegnere il trasduttore piezoelettrico e il puntatore laser quando non sono in uso.
 
-È necessario montare la scheda di risposta C1 sullo schermo (F) per registrare il modello osservato.
+È necessario montare il Foglio delle risposte C1 sullo Schermo (F) per registrare il pattern osservato.
 
-> [questione] C1. (1.0)
-> Segnalare i modelli osservati sulla scheda di risposta C1 per ogni nota concentrazione di sale utilizzata. Etichettare ogni modello registrato con la corrispondente concentrazione di sale. Non dimenticate di notare i parametri sperimentali pertinenti, nella scheda di risposta C2, necessari per i calcoli.
->
-> Se per la marcatura sono necessari fogli aggiuntivi, si prega di utilizzare fogli scritti.
+> [!question] C1. (1.0) > Segna i pattern osservati sul Foglio di risposte C1 per ciascuna concentrazione nota di sale utilizzata. Etichetta ciascun pattern registrato con la corrispondente concentrazione di sale. Non dimenticare di annotare, sul Foglio di risposte C2, i parametri sperimentali rilevanti necessari per i calcoli. > > Se sono necessari fogli aggiuntivi per la segnalazione, utilizza per favore i Fogli di scrittura.
 
-> [!questione] C2. (2.0)
-> Misurare e registrare tutti i parametri pertinenti nella scheda di risposta e calcolare la velocità del suono, $v_s$, in ciascuna delle conosciute concentrazioni di sale.
+> [!question] C2. (2.0) > Misurare e registrare tutti i parametri rilevanti nel foglio delle risposte e calcolare la velocità del suono, $v_s$, per ciascuna delle concentrazioni saline note.
 
-> [!questione] C3. (1.0)
-> Ritracciare la velocità del suono, $v_s$, in soluzione contro la concentrazione di sale, $C_s$, della soluzione. Includi le barre di errore, supponendo che l'errore percentuale sia lo stesso di quello ottenuto nell'esperimento A o nell'esperimento B, per ogni punto di dati.
+> [!question] C3. (1.0) > Rappresenta graficamente la velocità del suono, $v_s$, in soluzione in funzione della concentrazione di sale, $C_s$, della soluzione. Includi le barre d'errore, supponendo che l'errore percentuale sia uguale a quello ottenuto nell'Esperimento A o nell'Esperimento B, per ciascun punto dati.
 
-Ora eseguire l'esperimento per determinare la concentrazione di sale sconosciuta, $C_s$, della soluzione etichettata come "Concentrazione sconosciuta" (L).
+Ora esegui l'esperimento per determinare la concentrazione sconosciuta del sale, $C_s$, della soluzione contrassegnata come "Concentrazione sconosciuta" (L).
 
-> [interrogazione] C4. (0.8)
-> Segnalare il modello osservato sulla scheda di risposta C4 per soluzione di concentrazione di sale sconosciuta. Nota la temperatura della soluzione.
->
-> Notare i parametri sperimentali pertinenti nella scheda delle risposte C4 e calcolare la velocità del suono, $v_s$, in questa soluzione.
+> [!question] C4. (0.8) > Segna il pattern osservato sul Foglio delle risposte C4 per la soluzione a concentrazione di sale sconosciuta. Annota la temperatura della soluzione. > > Annota i parametri sperimentali rilevanti sul Foglio delle risposte C4 e calcola la velocità del suono, $v_s$, in questa soluzione.
 
-> [interrogazione] C5. (0.2)
-> Determinazione della concentrazione di sale nella soluzione sconosciuta. Scrivi la tua risposta e l'incertezza nella scheda C5.
+> [!question] C5. (0.2) > Determina la concentrazione di sale nella soluzione sconosciuta. Scrivi la risposta insieme all'incertezza sul Foglio delle risposte C5.
 
 ---
 
-### Esperimento D  Misura della velocità del suono in soluzione di siroppo di mais
+### Esperimento D — Misurazione della velocità del suono in una soluzione di sciroppo di mais
 
-In questo esperimento, viene fornito una soluzione di siroppo di mais (M) che si deve versare in una delle nuove Celle di vetro (A).
+In questo esperimento, ti viene fornita una soluzione di sciroppo di mais (M), che dovrai versare in una delle nuove celle di vetro (A).
 
-La velocità del suono nella soluzione di siroppo di mais verrà misurata **utilizzando il metodo di diffrazione illustrato nell'esperimento A**. Tuttavia, per calcolare la velocità del suono occorre prima determinare l'indice di rifrazione del siroppo di mais.
+La velocità del suono nella soluzione di sciroppo di mais sarà misurata **utilizzando il metodo della diffrazione illustrato nell'esperimento A**. Tuttavia, per calcolare la velocità del suono, occorre innanzitutto determinare l'indice di rifrazione dello sciroppo di mais.
 
-Utilizzando le risorse fornite, progettare e effettuare un esperimento per determinare l'indice di rifrazione del siroppo di mais.
+Utilizzando le risorse fornite, progetta ed esegui un esperimento per determinare l'indice di rifrazione dello sciroppo di mais.
 
-> [!questione] D1. (1.5)
-> Disegnare uno schema etichettato dell'esperimento che hai progettato.
->
-> Eseguire questo esperimento, registrare i parametri necessari e calcolare l'indice di rifrazione del siroppo di mais.
+> [!question] D1. (1.5) > Disegna uno schizzo annotato dell'esperimento che hai progettato. > > Esegui questo esperimento, registra i parametri rilevanti necessari e calcola l'indice di rifrazione dello sciroppo di mais.
 
-Ora, impostate l'esperimento per il metodo di diffrazione dell'esperimento A per determinare la velocità del suono nel siroppo di mais.
+Ora allestisci l'esperimento per il metodo della diffrazione dell'Esperimento A al fine di determinare la velocità del suono nello sciroppo di mais.
 
-> [!questione] D2. (1.0)
-> Segnalare i margini della scheda D2.
->
-> Misurare e annotare tutti i parametri pertinenti necessari per calcolare la velocità $v_s$ del suono nella soluzione di siroppo di mais.
+> [!question] D2. (1.0) > Segna le frange sul Foglio delle risposte D2. > > Misura e annota tutti i parametri rilevanti necessari per calcolare la velocità, $v_s$, del suono nella soluzione di sciroppo di mais.
 
-Non è necessaria alcuna analisi di errori per l'esperimento D.
+Per l'Esperimento D non è necessaria alcuna analisi degli errori.
 
 ---
 

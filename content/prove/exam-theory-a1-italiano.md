@@ -60,21 +60,16 @@ Q=
 
 <div class="qlang-split" data-lang="en"></div>
 
-Theory
-A1-1
-Italian (Italy)
-Zero-length springs and slinky springs - Answered sheet
-Part A: Static (3.0 points)
+Theory A1-1 Italian (Italy) Zero-length spring and Slinky spring - Answer Sheet Part A: Statics (3.0 points)
 A.1 (0.5 pt)
 
 $\Delta y=$
 A.2 (0.5 pt)
 
 $\Delta W=$
-A.3 (2.0 pt)
+A.3 (2.0 pts)
 
-H=
-The following points shall be added:
+H= Part B: Dynamics (5.5 points)
 B.1 (2.5 pt)
 
 tc=
@@ -87,9 +82,8 @@ A=
 B=
 B.3 (0.5 pt)
 
-Vmin =
-Part C: Energy balance (1.5 points)
-C.1 (1.5 pt)
+vmin = Part C: Energy Balance (1.5 points)
+C.1 (1.5 pts)
 
 Q=
 

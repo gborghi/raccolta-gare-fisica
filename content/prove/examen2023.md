@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2023 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/planet,object/satellite"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2023 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/planet,object/satellite,topic/gravitation,topic/astrophysics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -55,32 +55,15 @@ cara de la Luna? ¿Y de la Tierra?
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 1: Campo gravitazionale (obbligo). Un noto milionario ha chiesto
-costruire un hotel di lusso di dieci piani nello spazio. Lo spazio proposto
-para situarlo es el denominado punto de Lagrange $L_4$, debido a su gran estabilidad y magníficas
-vista. Il punto $L_4$, insieme alla Terra e alla Luna, formano un triangolo equilaterale come se
-mostra nella figura (la distanza tra le stelle non è a scala) e i tre corpi girano
-O con la stessa velocità angolare e si mantengono sempre in una stessa
-piano.
+Problema 1: Campo gravitazionale (obbligatorio). Un noto milionario ha proposto di costruire nello spazio un complesso alberghiero di gran lusso di dieci piani. La posizione proposta per collocarlo è il cosiddetto punto di Lagrange $L_4$, grazie alla sua grande stabilità e alle magnifiche vedute. Il punto $L_4$, insieme alla Terra e alla Luna, forma un triangolo equilatero come mostrato nella figura (la distanza tra gli astri non è in scala) e i tre corpi ruotano attorno all'origine O con la stessa velocità angolare e rimangono sempre nello stesso piano.
 
-Magnitud
-Valore
-$G$
-$6{,}67\cdot10^{-11}\ \text{N m}^2\,\text{kg}^{-2}$
-$M_L$
-$7{,}35\cdot10^{22}\ \text{kg}$
-$M_T$
-$5{,}97\cdot10^{24}\ \text{kg}$
-$d$
-$3{,}84\cdot10^{8}\ \text{m}$
-$r_T$
-$6371\ \text{km}$
+Magnitudo Valore $G$ $6{,}67\cdot10^{-11}\ \text{N m}^2\,\text{kg}^{-2}$ $M_L$ $7{,}35\cdot10^{22}\ \text{kg}$ $M_T$ $5{,}97\cdot10^{24}\ \text{kg}$ $d$ $3{,}84\cdot10^{8}\ \text{m}$ $r_T$ $6371\ \text{km}$
 
-a. Calcola l'energia potenziale che il complesso alberghiero avrebbe al punto $L_4$ sapendo che
-la massa di ogni pianta è di 50 tonnellate.
-- **B.** Determina l'energia cinetica minima sulla superficie terrestre per consentire al complesso di raggiungere $L_4$. Qual è la velocità sulla superficie terrestre?
-- **C.** Imagine como serían las vistas desde el complejo hotelero: ¿se vería siempre la misma
-Il volto della luna? E la Terra?
+a. Calcola l'energia potenziale che avrebbe il complesso alberghiero nel punto $L_4$ sapendo che
+La massa di ogni pianta è di 50 tonnellate.
+- **B.** Determina l'energia cinetica minima sulla superficie terrestre affinché il complesso potesse raggiungere $L_4$. Quale dovrebbe essere la velocità sulla superficie terrestre?
+- **C.** Immagina com'erbero le vedute dal complesso alberghiero: si vedrebbe sempre la stessa
+Faccia della Luna? E quella della Terra?
 
 **Topic:** [[Gravitation]], [[Astrophysics]], [[Newtonian Mechanics]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kepler's Laws (metodo)|Kepler's Laws]]
@@ -90,32 +73,15 @@ Il volto della luna? E la Terra?
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 1: Gravitational field (mandatory). A well-known millionaire has raised
-Build a luxury ten-story hotel complex in space. The proposed location
-para situarlo es el denominado punto de Lagrange $L_4$, debido a su gran estabilidad y magníficas
-The view. The point $L_4$ together with the Earth and the Moon form an equilateral triangle as
-The distance between the stars is not on the scale, and the three bodies are spinning.
-around the origin or with the same angular velocity and always stay on the same
-It's flat.
+Problem 1: Gravitational Field (mandatory). A well-known millionaire has proposed building a ten-story, ultra-luxury hotel complex in space. The proposed location for it is the so-called Lagrange point $L_4$, owing to its great stability and magnificent views. The point $L_4$, together with the Earth and the Moon, forms an equilateral triangle as shown in the figure (the distances between the celestial bodies are not to scale), and the three bodies revolve around the origin O with the same angular velocity and always remain in the same plane.
 
-Magnitude
-Value
-$G$
-$6{,}67\cdot10^{-11}\ \text{N m}^2\,\text{kg}^{-2}$
-$M_L$
-$7{,}35\cdot10^{22}\ \text{kg}$
-$M_T$
-$5{,}97\cdot10^{24}\ \text{kg}$
-$d$
-$3{,}84\cdot10^{8}\ \text{m}$
-$r_T$
-$6371\ \text{km}$
+Magnitude Value $G$ $6{,}67\cdot10^{-11}\ \text{N m}^2\,\text{kg}^{-2}$ $M_L$ $7{,}35\cdot10^{22}\ \text{kg}$ $M_T$ $5{,}97\cdot10^{24}\ \text{kg}$ $d$ $3{,}84\cdot10^{8}\ \text{m}$ $r_T$ $6371\ \text{km}$
 
-a. Calculate the potential energy the hotel complex would have at the point $L_4$ knowing that
-The mass of each plant is 50 tons.
-- **B.** Determine the minimum kinetic energy on the earth's surface so that the complex can reach $L_4$. What should be the speed on the Earth's surface?
-- **C.** Imagine como serían las vistas desde el complejo hotelero: ¿se vería siempre la misma
-The face of the moon? What about the Earth?
+a. Calculate the potential energy that the hotel complex would have at point $L_4$, given that
+The mass of each plant is 50 tonnes.
+- **B.** Determine the minimum kinetic energy at the Earth's surface for the complex to be able to reach $L_4$. What should the speed be at the Earth's surface?
+- **C.** Imagine what the views from the hotel complex would be like: would the same view always be seen?
+Moon's face? And Earth's?
 
 **Topic:** [[Gravitation]], [[Astrophysics]], [[Newtonian Mechanics]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kepler's Laws (metodo)|Kepler's Laws]]
@@ -125,7 +91,7 @@ The face of the moon? What about the Earth?
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2023 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/gas,object/tank-container,object/piston"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2023 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/gas,object/tank-container,object/piston,topic/oscillations-e-waves,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -171,84 +137,63 @@ $2{,}9\cdot10^{-2}\ \text{kg mol}^{-1}$
 **Topic:** [[Oscillations & Waves]], [[Thermodynamics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]], [[Piston (object)|Piston]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]], [[Piston (object)|Piston]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1DCeC5rBJvzvwKvlsyhaWb9ZWb67gWNSO/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 2: Oscillazioni (opzionale). L'esperimento di Rüchardt (vedi figura) chiude all'aria a pressione atmosferica ($p$) un materasso di volume $V$, mediante un tappo di lunghezza
-$L$ e $S$ che può oscillare sul collo di detto materasso. Sposta leggermente la tappa
-una distanza molto inferiore alla sua lunghezza. Questo spostamento provoca una diminuzione del
-volume $(\Delta V)$ e un aumento della pressione $(\Delta p)$ dell'aria contenuta nel materasso. Dopo questo,
-si solleva il tappo e si osserva come esso descrive un movimento oscillatorio armonioso
-- semplice. In determinate condizioni, la velocità angolare di tale movimento viene descritta da
+Problema 2: Oscillazioni (opzionale). Nell'esperimento di Rüchardt (vedi figura), a pressione atmosferica ($p$), si racchiude aria in un pallone di volume $V$ mediante un tappo di lunghezza $L$ e sezione $S$ che può oscillare nel collo di detto pallone. Si spinge leggermente il tappo di una distanza molto inferiore alla sua lunghezza. Questo spostamento determina una diminuzione del volume $(\Delta V)$ e un aumento della pressione $(\Delta p)$ dell'aria contenuta nel pallone. Successivamente, si lascia andare il tappo e si osserva che esso descrive un moto oscillatorio armonico semplice. In certe condizioni, la velocità angolare di detto moto è descritta da
 
 $$\omega = \sqrt{\frac{S\,p\,\gamma}{\rho\,L\,V}}$$
 
 dove $\rho$ è la densità dell'aria e $\gamma$ è il cosiddetto coefficiente adiabatico.
-- **A.** Raziona i motivi per cui la tappa descrive questo movimento.
-- **B.** Ricordando la legge dei gas ideali: $p\,V = n\,R\,T$, dove $n$ è il numero di molli, $T$
-la temperatura e $R$ la costante dei gas ideali, dimostrano che la frequenza angolare
-Il movimento del tappo è descritto da
+- **A.** Spiega le ragioni per cui il tappo descrive questo movimento.
+- **B.** Ricordando la legge dei gas ideali: $p\,V = n\,R\,T$, dove $n$ è il numero di moli, $T$
+la temperatura y $R$ la costante dei gas ideali, dimostri che la frequenza angolare del moto del tappo è descritta da
 
 $$\omega = \sqrt{\frac{S\,R\,T\,\gamma}{p_m\,L\,V}}$$
 
 dove $p_m$ è il peso molecolare dell'aria.
-c. Questo esperimento permette di ottenere in modo più o meno semplice il coefficiente adiabatico
-dell'aria. Determina con la consapevolezza che le oscillazioni del tappo presentano un periodo di
-oscillazione di $t = 12{,}82$ ms.
+c. Questo esperimento consente di ottenere, in modo più o meno semplice, il coefficiente adiabatico.
+dell'aria. Determinalo sapendo che le oscillazioni del tappo hanno un periodo di oscillazione di $t = 12{,}82$ ms.
 
-Magnitud
-Valore
-$T$
-$300\ \text{K}$
-$V$
-$1{,}0\cdot10^{-3}\ \text{m}^3$
-$S$
-$1{,}0\cdot10^{-4}\ \text{m}^2$
-$L$
-$5{,}0\cdot10^{-2}\ \text{m}$
-$R$
-$8{,}314\ \text{J mol}^{-1}\,\text{K}^{-1}$
-$p_m$
-$2{,}9\cdot10^{-2}\ \text{kg mol}^{-1}$
+Magnitudine Valore $T$ $300\ \text{K}$ $V$ $1{,}0\cdot10^{-3}\ \text{m}^3$ $S$ $1{,}0\cdot10^{-4}\ \text{m}^2$ $L$ $5{,}0\cdot10^{-2}\ \text{m}$ $R$ $8{,}314\ \text{J mol}^{-1}\,\text{K}^{-1}$ $p_m$ $2{,}9\cdot10^{-2}\ \text{kg mol}^{-1}$
 
 **Topic:** [[Oscillations & Waves]], [[Thermodynamics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]], [[Piston (object)|Piston]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]], [[Piston (object)|Piston]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1DCeC5rBJvzvwKvlsyhaWb9ZWb67gWNSO/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 2: Oscillations (optional). In the Rüchardt experiment (see figure), air at atmospheric pressure ($p$) is enclosed in a flask of volume $V$ by means of a stopper of length $L$ and cross-sectional area $S$, which can oscillate within the neck of the flask. The stopper is slightly pushed a distance much smaller than its length. This displacement causes a decrease in volume $(\Delta V)$ and an increase in pressure $(\Delta p)$ of the air enclosed in the flask. After this, the stopper is released and it is observed that the stopper performs simple harmonic motion. Under certain conditions, the angular velocity of this motion is given by
+Problem 2: Oscillations (optional). In the Rüchardt experiment (see figure), air is confined at atmospheric pressure ($p$) inside a flask of volume $V$ by means of a stopper of length $L$ and cross-sectional area $S$ that can oscillate in the neck of the flask. The stopper is pushed slightly by a distance much smaller than its length. This displacement causes a decrease in volume $(\Delta V)$ and an increase in the pressure $(\Delta p)$ of the air contained in the flask. After this, the stopper is released, and it is observed to perform simple harmonic oscillatory motion. Under certain conditions, the angular velocity of this motion is described by
 
 $$\omega = \sqrt{\frac{S\,p\,\gamma}{\rho\,L\,V}}$$
 
-where $\rho$ is the density of air and $\gamma$ is the so-called adiabatic coefficient.
-
-- **A.** Explain why the stopper performs this motion.
-- **B.** Recalling the ideal gas law: $p\,V = n\,R\,T$, where $n$ is the number of moles, $T$ the temperature, and $R$ the ideal gas constant, prove that the angular frequency of the stopper's motion is described by
+where $\rho$ is the air density and $\gamma$ is the so-called adiabatic coefficient.
+- **A.** Explain the reasons why the plug describes this motion.
+- **B.** Recalling the ideal gas law: $p\,V = n\,R\,T$, where $n$ is the number of moles, $T$
+the temperature and $R$ the ideal gas constant; prove that the angular frequency of the cork's motion is described by
 
 $$\omega = \sqrt{\frac{S\,R\,T\,\gamma}{p_m\,L\,V}}$$
 
-where $p_m$ is the molar mass of air.
+where $p_m$ is the molecular weight of air.
+c. This experiment makes it possible to obtain the adiabatic coefficient in a more or less straightforward manner.
+of the air. Determine it knowing that the oscillations of the stopper have an oscillation period of $t = 12{,}82$ ms.
 
-c. This experiment allows for a relatively simple determination of the adiabatic coefficient of air. Determine it, knowing that the stopper's oscillations have a period of $t = 12{,}82$ ms.
+Magnitude Value $T$ $300\ \text{K}$ $V$ $1{,}0\cdot10^{-3}\ \text{m}^3$ $S$ $1{,}0\cdot10^{-4}\ \text{m}^2$ $L$ $5{,}0\cdot10^{-2}\ \text{m}$ $R$ $8{,}314\ \text{J mol}^{-1}\,\text{K}^{-1}$ $p_m$ $2{,}9\cdot10^{-2}\ \text{kg mol}^{-1}$
 
-| Magnitude | Value |
-|-----------|-------|
-| $T$     | $300\ \text{K}$ |
-| $V$     | $1{,}0\cdot10^{-3}\ \text{m}^3$ |
-| $S$     | $1{,}0\cdot10^{-4}\ \text{m}^2$ |
-| $L$     | $5{,}0\cdot10^{-2}\ \text{m}$ |
-| $R$     | $8{,}314\ \text{J mol}^{-1}\,\text{K}^{-1}$ |
-| $p_m$     | $2{,}9\cdot10^{-2}\ \text{kg mol}^{-1}$ |
-
+**Topic:** [[Oscillations & Waves]], [[Thermodynamics]]
+**Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]], [[Piston (object)|Piston]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1DCeC5rBJvzvwKvlsyhaWb9ZWb67gWNSO/view)
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2023 — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica"></span>
+
+<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2023 — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -305,47 +250,21 @@ determine la densidad del fluido problema, realizando una estimación del error 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 3: sperimentale (opzionale). Per misurare la densità di un fluido è possibile
-ricorrere al principio di Archimede, che si basa sul fatto che i corpi immersi in tutto o in tutto
-in un fluido, si subiscono l'azione di una forza ascendente chiamata spinta
-E. Questo rende sembrare che pesino meno all'interno del fluido che in superficie. Il valore di tale spinta
+Problema 3: Sperimentale (opzionale). Per misurare la densità di un fluido è possibile ricorrere al principio di Archimede, il quale si basa sul fatto che i corpi immersi totalmente o parzialmente in un fluido subiscono l'azione di una forza verso l'alto denominata spinta di Archimede.
+E. Ciò fa sì che sembri che all'interno del fluido pesino meno che all'esterno. Il valore di tale spinta
 è determinato da
 
 $$E = \rho_f\,V\,g$$
 
-dove $V$ è il volume del corpo immerso, $g$ l'accelerazione della gravità e $\rho_f$
-la densità del fluido. Si vuole determinare la densità di un fluido problematico utilizzando il
-Principio di Archimede. Per questo, in laboratorio, è stato misurato il pulso ($E_0$)
-per un fluido di densità nota $(\rho_0)$ su un corpo immerso e il pulso (E) effettuato
-per il problema del fluido sul corpo stesso. Dalle informazioni riportate nella tabella:
+dove $V$ è il volume del corpo immerso, $g$ è l'accelerazione di gravità e $\rho_f$ è la densità del fluido. Si vuole determinare la densità di un fluido in esame utilizzando il principio di Archimede. A tale scopo, in laboratorio, sono stati misurati la spinta ($E_0$) esercitata da un fluido di densità nota $(\rho_0)$ su un corpo immerso e la spinta (E) esercitata dal fluido in esame sullo stesso corpo. A partire dai dati riportati nella tabella:
 
-Corpo
-$E_0 \pm 0.02$ (N)
-$E \pm 0.02$ (N)
-1
-0.08
-0.06
-2
-0.10
-0.08
-3
-0.18
-0.20
-4
-0.26
-0.28
-5
-0.32
-0.38
-6
-0.40
-0.48
+Corpo $E_0 \pm 0.02$ (N) $E \pm 0.02$ (N) 1 0.08 0.06 2 0.10 0.08 3 0.18 0.20 4 0.26 0.28 5 0.32 0.38 6 0.40 0.48
 
-- **A.** Realizzare un grafico che rappresenta i valori di E rispetto a quelli di $E_0$.
-- **B.** Calcola il valore della pendenza e stima la sua incertezza.
-- **C.** Calcola la sequenza di origine e la sua incertezza. Discutere il valore ottenuto.
-- **D.** Dal valore della pendenza e conoscendo la densità dell'acqua $(\rho_0 = 1.00$ g $\text{cm}^{-3})$
-determinare la densità del fluido problematico, effettuando una stima dell'errore del risultato ottenuto.
+- **A.** Realizzi un grafico che rappresenti i valori di E in funzione di quelli di $E_0$.
+- **B.** Calcoli il valore della pendenza e stimi la sua incertezza.
+- **C.** Calcoli l'ordinata all'origine e la sua incertezza. Discuta il valore ottenuto.
+- **D.** A partire dal valore della pendenza e conoscendo la densità dell'acqua $(\rho_0 = 1.00$ g $\text{cm}^{-3})$
+Determinare la densità del fluido in esame, effettuando una stima dell'errore del risultato ottenuto.
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Graph Linearization (metodo)|Graph Linearization]], [[Error Propagation (metodo)|Error Propagation]]
@@ -355,47 +274,21 @@ determinare la densità del fluido problematico, effettuando una stima dell'erro
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 3: Experimental (optional) To measure the density of a fluid is possible
-The principle of the Archimedes principle, which is based on the principle that all submerged bodies or
-In a fluid they partly experience the action of an upward force called a push.
-E. This makes it look like they weigh less inside the fluid than they did outside. The value of such a push
+Problem 3: Experimental (optional). To measure the density of a fluid, it is possible to use Archimedes' principle, which is based on the fact that bodies wholly or partially submerged in a fluid experience an upward force called buoyancy.
+E. This makes it seem as though they weigh less inside the fluid than outside it. The value of said buoyant force
 is determined by
 
 $$E = \rho_f\,V\,g$$
 
-where $V$ is the volume of the body submerged, $g$ gravity acceleration and $\rho_f$
-the density of the fluid. The density of a problem fluid is to be determined using the
-The principle of Archimedes. For this purpose, the thrust ($E_0$) was measured in the laboratory.
-by a fluid of known density $(\rho_0)$ over a submerged body and the thrust (E)
-It's the fluid problem over the same body. From the data shown in the table:
+where $V$ is the volume of the body that is submerged, $g$ is the acceleration due to gravity, and $\rho_f$ is the density of the fluid. The aim is to determine the density of a fluid under investigation using Archimedes' principle. To this end, in the laboratory, the buoyant force ($E_0$) exerted by a fluid of known density $(\rho_0)$ on a submerged body has been measured, as has the buoyant force (E) exerted by the fluid under investigation on the same body. Based on the data shown in the table:
 
-Body
-$E_0 \pm 0.02$ (N)
-$E \pm 0.02$ (N)
-1
-0.08
-0.06
-2
-0.10
-0.08
-3
-0.18
-0.20
-4
-0.26
-0.28
-5
-0.32
-0.38
-6
-0.40
-0.48
+Body $E_0 \pm 0.02$ (N) $E \pm 0.02$ (N) 1 0.08 0.06 2 0.10 0.08 3 0.18 0.20 4 0.26 0.28 5 0.32 0.38 6 0.40 0.48
 
-- **A.** Draw a graph representing the values of E versus those of $E_0$.
+- **A.** Create a graph showing E values against $E_0$ values.
 - **B.** Calculate the value of the slope and estimate its uncertainty.
-- **C.** Calculate the order of origin and its uncertainty. Discuss the value obtained.
-- **D.** From the slope value and the water density $(\rho_0 = 1.00$ g $\text{cm}^{-3})$
-determine the density of the problem fluid by making an estimate of the error of the result obtained.
+- **C.** Calculate the y-intercept and its uncertainty. Discuss the value obtained.
+- **D.** Starting from the value of the slope and knowing the density of water $(\rho_0 = 1.00$ g $\text{cm}^{-3})$
+Determine the density of the fluid in question, providing an estimate of the error in the result obtained.
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Graph Linearization (metodo)|Graph Linearization]], [[Error Propagation (metodo)|Error Propagation]]
@@ -405,7 +298,7 @@ determine the density of the problem fluid by making an estimate of the error of
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Spagna 2023 — Quesito 4" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/electron,object/wire"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Spagna 2023 — Quesito 4" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/electron,object/wire,topic/electromagnetism,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -458,43 +351,22 @@ específicos. ¿Cuál es el más sensible de todos? Justifique su respuesta.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 4: elettromagnetismo (opzionale). La compassa del tuo cellulare può misurare
-i campi magnetici grazie a un piccolo sensore come quello che mostra la figura. Se
-composto da un frammento rettangolare di materiale conduttore o semiconduttore di misura $L$,
-$d$, e $x$ attraverso il quale viene trasmesso un corrente $I$. In questo caso, il campo magnetico $B$ incide su
-perpendicolare a una delle facce del dispositivo come mostrato nella figura. # Quando passa
-La corrente, gli elettroni si accumulano nella parte superiore del materiale, e la parte inferiore si accumula
-carica positivamente. Di conseguenza, si presenta una differenza di potenziale tra gli estremi
-superiore e inferiore, $V_\text{Hall}$ (chiamato così per il suo scopritore), che è molto facile da misurare.
+Problema 4: Elettromagnetismo (opzionale). La bussola del tuo telefono cellulare può misurare i campi magnetici grazie a un sensore minuscolo come quello mostrato nella figura. Esso è costituito da un frammento rettangolare di materiale conduttore o semiconduttore, con dimensioni $L$, $d$ e $x$, attraverso il quale si fa passare una corrente $I$. In questo caso, il campo magnetico $B$ incide perpendicolarmente su una delle facce del dispositivo, come mostrato nella figura. Quando la corrente passa, gli elettroni si accumulano nella parte superiore del materiale, e la parte inferiore si carica positivamente. Di conseguenza, tra gli estremi superiore e inferiore compare una differenza di potenziale, $V_\text{Hall}$ (così chiamata in onore del suo scopritore), che è molto facile da misurare.
 
-materiale
-$n$ (elettroni/m$^3$)
-$x$ (m)
-Copro
-$8{,}5\cdot10^{28}$
-$1{,}1\cdot10^{-4}$
-tedesco
-$2{,}4\cdot10^{19}$
-$1{,}1\cdot10^{-6}$
-di silicio
-$1{,}4\cdot10^{16}$
-$1{,}2\cdot10^{-4}$
+materiale $n$ (elettroni/m$^3$) $x$ (m) rame $8{,}5\cdot10^{28}$ $1{,}1\cdot10^{-4}$ germanio $2{,}4\cdot10^{19}$ $1{,}1\cdot10^{-6}$ silicio $1{,}4\cdot10^{16}$ $1{,}2\cdot10^{-4}$
 
-a. Spiega perché gli elettroni si accumulano nella parte superiore e perché la parte inferiore
-si carica positivamente.
-b. All'interno del materiale circolano, in ogni istante, $n$ elettroni/m$^3$ (solo disegnata
-uno). Dimostra che il numero totale di elettroni circolanti all'interno del dispositivo
-è $N = n\,L\,x\,d$, e che il carico totale associato è $Q = e\,n\,L\,x\,d$, essendo $e$ il carico di un
-l'elettrone.
-c. Gli elettroni si accumulano nella faccia superiore fino a raggiungere l'equilibrio tra la forza
-la forza elettrica che agisce su una carica totale $Q$ e la forza magnetica che agisce su una
-corrente $I$. Dimostrare che
+a. Spieghi perché gli elettroni si accumulano sulla faccia superiore, e perché la faccia inferiore
+Se viene caricato positivamente.
+b. All'interno del materiale circolano, in ogni istante, $n$ elettroni/m$^3$ (se è stato disegnato solo
+1). Dimostri che il numero totale di elettroni che circolano all'interno del dispositivo è $N = n\,L\,x\,d$, e che la carica totale associata è $Q = e\,n\,L\,x\,d$, essendo $e$ la carica di un elettrone.
+c. Gli elettroni si accumulano sulla faccia superiore fino a raggiungere l'equilibrio tra la forza
+forza elettrica che agisce sulla carica totale $Q$, e la forza magnetica che agisce sulla corrente $I$. Dimostri che
 
 $$V_\text{Hall} = \frac{B\,I}{e\,n\,x}.$$
 
-Ricorda che, come in un condensatore di facce piane-parallellose, $E = \dfrac{V_\text{Hall}}{d}$.
-d. Il tabella mostra dati relativi a diversi sensori, ognuno di un materiale e di un spessore
-- specifici. Qual è il più sensibile di tutti? giustifica la tua risposta.
+Si ricordi che, come in un condensatore a facce piane parallele, $E = \dfrac{V_\text{Hall}}{d}$.
+d. La tabella mostra dati relativi a diversi sensori, ciascuno di un materiale e di uno spessore diversi.
+specifici. Qual è il più sensibile di tutti? Giustifichi la sua risposta.
 
 **Topic:** [[Electromagnetism]], [[Electrostatics]]
 **Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Electric Potential Method (metodo)|Electric Potential Method]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -504,43 +376,22 @@ d. Il tabella mostra dati relativi a diversi sensori, ognuno di un materiale e d
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 4: Electromagnetism (optional) Your cell phone compass can measure
-magnetic fields thanks to a tiny sensor like the one shown in the figure. Se
-consisting of a rectangular fragment of conductive or semiconductor material measuring $L$,
-$d$, and $x$ through which a current $I$ is passed. In this case, the magnetic field $B$
-perpendicular to one of the faces of the device as shown in the figure. On the way
-The electrons are accumulated on the top of the material, and the bottom is
-It's charging positively. As a consequence, a potential difference between the extremes appears.
-The upper and lower, $V_\text{Hall}$ (named after its discoverer), which is very easy to measure.
+Problem 4: Electromagnetism (optional). The compass in your mobile phone can measure magnetic fields thanks to a tiny sensor like the one shown in the figure. It consists of a rectangular piece of conductive or semiconductor material with dimensions $L$, $d$, and $x$, through which a current $I$ is passed. In this case, the magnetic field $B$ impinges perpendicularly on one of the faces of the device, as shown in the figure. When the current flows, electrons accumulate at the top of the material, and the bottom part becomes positively charged. As a result, a potential difference between the top and bottom ends, $V_\text{Hall}$ (named in honor of its discoverer), appears; this potential difference is very easy to measure.
 
-Other materials
-$n$ (electrones/m$^3$)
-$x$ (m)
-Copper
-$8{,}5\cdot10^{28}$
-$1{,}1\cdot10^{-4}$
-German
-$2{,}4\cdot10^{19}$
-$1{,}1\cdot10^{-6}$
-Other, of a kind used for the manufacture of cement
-$1{,}4\cdot10^{16}$
-$1{,}2\cdot10^{-4}$
+Material $n$ (electrons/m$^3$) $x$ (m) copper $8{,}5\cdot10^{28}$ $1{,}1\cdot10^{-4}$ germanium $2{,}4\cdot10^{19}$ $1{,}1\cdot10^{-6}$ silicon $1{,}4\cdot10^{16}$ $1{,}2\cdot10^{-4}$
 
 a. Explain why electrons accumulate on the upper face, and why the lower face
-It's charging positively.
-b. Within the material, at any given moment, $n$ electrons/m$^3$ are circulated (only drawn
-One . Demonstrate that the total number of electrons circulating within the device
-is $N = n\,L\,x\,d$, and the associated total load is $Q = e\,n\,L\,x\,d$, with $e$ being the load of a
-electron.
-c. The electrons accumulate on the upper face until the balance between the force is reached.
-The electrical force acting on the total load $Q$ and the magnetic force acting on the
-corriente $I$. Proving that
+It becomes positively charged.
+b. Inside the material, at each instant, $n$ electrons/m$^3$ are circulating (only has been drawn
+1). Prove that the total number of electrons circulating within the device is $N = n\,L\,x\,d$, and that the associated total charge is $Q = e\,n\,L\,x\,d$, where $e$ is the charge of an electron.
+c. Electrons accumulate on the upper face until equilibrium is reached between the force
+the electric force acting on the total charge $Q$, and the magnetic force acting on the current $I$. Prove that
 
 $$V_\text{Hall} = \frac{B\,I}{e\,n\,x}.$$
 
-Remember, like in a parallel plane-faced capacitor, $E = \dfrac{V_\text{Hall}}{d}$.
-d. The table shows data on different sensors, each of a material and thickness
-specific. Which one is the most sensitive of them all? Justify your answer.
+Remember that, as in a parallel-plate capacitor, $E = \dfrac{V_\text{Hall}}{d}$.
+d. The table shows data relating to different sensors, each with a different material and thickness.
+Specific ones. Which one is the most sensitive of all? Justify your answer.
 
 **Topic:** [[Electromagnetism]], [[Electrostatics]]
 **Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Electric Potential Method (metodo)|Electric Potential Method]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]

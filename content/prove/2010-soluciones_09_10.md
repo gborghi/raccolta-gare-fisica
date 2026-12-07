@@ -10,6 +10,13 @@ pdf: gare di altri paesi/Spagna/Samanca-locali/2010 soluciones_09_10.pdf
 cluster: Gravitazione e Astrofisica
 n_problemi: '5'
 tags:
+  - topic/conservation-of-energy
+  - topic/newtonian-mechanics
+  - topic/oscillations-e-waves
+  - topic/gravitation
+  - topic/fluid-mechanics
+  - topic/magnetism
+  - topic/electromagnetism
   - kg/prova
   - anno/2010
   - paese/Spagna

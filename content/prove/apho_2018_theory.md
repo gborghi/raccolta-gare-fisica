@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2018 — Teorica — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/atom,object/electron,object/photon"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2018 — Teorica — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/atom,object/electron,object/photon,topic/electromagnetism,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -163,139 +163,139 @@ Now we extend the previous results to the three-dimensional potential which is t
 
 <div class="qlang-split" data-lang="it"></div>
 
-### Trappola ottica di atomi neutri (12 punti)
+### Trappola ottica per atomi neutri (12 punti)
 
-Le trappole ottiche sono strumenti versatili per creare sistemi di atomi ultracogli che oggi svolgono un ruolo molto importante nella fisica quantistica e si ritiene che abbiano applicazioni altamente non triviali nella tecnologia e nelle misurazioni quantistiche. Splendendo un raggio laser su un insieme di atomi neutri, siamo in grado di catturare e raffreddare questi atomi. Quando gli atomi vengono raffreddati a temperatura di quasi zero assoluto, rivelano l'intero affascinante comportamento quantistico, in particolare la loro BoseEinstein condensazione (BEC).
+Le trappole ottiche sono strumenti versatili per creare sistemi atomici ultrafreddi che oggi svolgono un ruolo molto importante nella fisica quantistica e si ritiene abbiano applicazioni tutt'altro che banali sia nella tecnologia sia nelle misurazioni quantistiche. Irradiando con un fascio laser un insieme di atomi neutri, siamo in grado di catturare e raffreddare questi atomi. Quando gli atomi vengono raffreddati fino a temperature prossime allo zero assoluto, manifestano l'intero affascinante comportamento quantistico, in particolare la loro condensazione di Bose-Einstein (BEC).
 
-In questo problema studierai i concetti di base di una trappola ottica di atomi neutri e una delle firme per riconoscere il BEC negli esperimenti sugli atomi di sodio.
+In questo problema studierai i concetti di base di una trappola ottica per atomi neutri e una delle firme per riconoscere il BEC negli esperimenti sugli atomi di sodio.
 
-Un atomo di sodio neutro può essere ben descritto come un nucleo con carica positiva $e$ circondato da una nube di elettroni omogenei con carica negativa $-e$. La massa del nucleo è molto più grande della massa della nube di elettroni. In assenza di un campo elettrico esterno, il nucleo e i centri nuvolosi coincidono. Il campo elettrico di un raggio laser interagisce con il nucleo positivo così come la nube di elettroni dell'atomo, quindi viene indotto un dipolo elettrico. A sua volta, questo dipolo indotto interagisce con il campo elettrico del raggio laser e quindi dà luogo ad un'energia potenziale di dipolo dell'atomo. Si dice che l'atomo senta un potenziale ottico. Quest'ultimo dipende dal profilo di intensità $I(\vec{r})$ e dalla frequenza del fascio laser in uso. Scegliendo un laser ad adeguata intensità e frequenza, si può formare un pozzo potenziale simile a una trappola per confinare gli atomi neutri.
+Un atomo di sodio neutro può essere ben descritto come un nucleo a carica positiva $e$, circondato da una nube elettronica omogenea a carica negativa $-e$. La massa del nucleo è molto maggiore della massa della nube elettronica. In assenza di un campo elettrico esterno, i centri del nucleo e della nube coincidono. Il campo elettrico di un fascio laser interagisce sia con il nucleo positivo sia con la nube elettronica dell'atomo, per cui si induce un dipolo elettrico. A sua volta, questo dipolo indotto interagirà con il campo elettrico del fascio laser, dando così origine a un'energia potenziale di dipolo dell'atomo. Si dice che l'atomo percepisca un potenziale ottico. Quest'ultimo dipende dal profilo di intensità $I(\vec{r})$ nonché dalla frequenza del fascio laser utilizzato. Scegliendo un'intensità e una frequenza del laser appropriate, si può formare una buca di potenziale simile a una trappola per confinare gli atomi neutri.
 
-Si inizia considerando la polarizzazione di un atomo neutro collocato in un campo elettrico esterno uniforme $\vec{E}_0 = E_0 \hat{u}$, dove $\hat{u}$ è un vettore unitario e $E_0$ è l'intensità del campo. Poi viene indotto un momento di dipolo $\vec{p}_0 = e\ell\hat{u} = \alpha E_0 \hat{u}$. Qui, $\ell$ è la distanza tra i centri di carica negativa e positiva, e $\alpha$ è chiamato *polarizzabilità*.
+Iniziamo considerando la polarizzazione di un atomo neutro collocato in un campo elettrico esterno uniforme $\vec{E}_0 = E_0 \hat{u}$, dove $\hat{u}$ è un vettore unitario e $E_0$ è l'intensità del campo. Successivamente, viene indotto un momento di dipolo $\vec{p}_0 = e\ell\hat{u} = \alpha E_0 \hat{u}$. Qui, $\ell$ è la distanza tra i centri delle cariche negative e positive, e $\alpha$ è chiamato *polarizzabilità*.
 
 ![[APhO_2018_theory_Q1_p1_f1.png]]
 
-> **Figura 1.** Distribuzione di nuvole elettroniche. [1] Distribuzione sferica della nube di elettroni intorno al nucleo atomico; [2] Nube di elettroni spostate (separazione di $+$ e $-$ all'interno dell'atomo) in un campo elettrico.
+> **Figura 1.** Distribuzione della nuvola elettronica. [1] Distribuzione sferica della nuvola elettronica attorno al nucleo atomico; [2] Nuvola elettronica spostata (separazione di $+$ e $-$ all'interno dell'atomo) in un campo elettrico.
 
-##### 1 (1,5 punti)
+#### 1 (1,5 punti)
 
-Inizialmente il campo esterno è disattivato. In seguito, la magnitudine del campo viene aumentata da zero a $E_0$ molto lentamente in modo che il campo elettrico possa essere considerato efficacemente indipendente dal tempo in questa domanda. Il valore istantaneo del campo esterno è indicato da $\vec{E} = E\hat{u}$.
+Inizialmente il campo esterno è disattivato. Poi l'intensità del campo viene aumentata da zero a $E_0$ molto lentamente, in modo che in questa questione il campo elettrico possa essere considerato effettivamente indipendente dal tempo. Il valore istantaneo del campo esterno è indicato con $\vec{E} = E\hat{u}$.
 
-**1.1** *(0.75pt) * Trova la potenza istantanea assorbita dall'atomo dal campo esterno in termini di $\vec{E}$ e $\dot{\vec{p}}$, dove $\dot{\vec{p}}$ è il cambiamento di velocità del momento diopole indotto.
+**1.1** *(0.75 pt)* Determina la potenza istantanea assorbita dall'atomo dal campo esterno in funzione di $\vec{E}$ e $\dot{\vec{p}}$, dove $\dot{\vec{p}}$ è la velocità di variazione del momento di dipolo indotto.
 
-**1.2** *(0.75pt) * Trova il lavoro totale svolto dal campo esterno sull'atomo quando il campo elettrico è aumentato da zero a $E = E_0$. Di conseguenza si deduce un'espressione per l'energia potenziale di dipolo indotta $U_{induced}$ in termini di $\vec{E}_o$ e $\vec{p}_o$.
+**1.2** *(0.75pt)* Determina il lavoro totale compiuto dal campo esterno sull'atomo quando il campo elettrico viene aumentato da zero a $E = E_0$. Da ciò, ricava un'espressione per l'energia potenziale del dipolo indotto $U_{induced}$ in funzione di $\vec{E}_o$ e $\vec{p}_o$.
 
-Si noti che quando il campo elettrico esterno è spento, la nube di elettroni oscilla con una frequenza naturale $\omega_0$ a causa della sua inerzia e della forza di ripristino di Coulomb.
+Si noti che, quando il campo elettrico esterno viene disattivato, la nube elettronica oscilla con una frequenza naturale $\omega_0$ a causa della sua inerzia e della forza di richiamo coulombiana.
 
-##### 2 (1,0 punti)
+#### 2 (1,0 punto)
 
-In seguito studieremo il caso in cui gli atomi neutri sono collocati in un campo laser esterno che varia in tempo e spazio come $\vec{E}(\vec{r}, t) = \hat{u}\,E_0(\vec{r})\cos\omega t$. I momenti di dipole $\vec{p}$ indotti oscilleranno con la frequenza del campo laser di guida $\omega$. È noto che un dipolo oscillante emette radiazioni elettromagnetiche. In tal modo, l'elettrone riceve un certo impulso di retrocesso che provoca un attrito elettromagnetico che provoca un spostamento di fase tra il campo elettrico applicato e il momento di dipolo indotto. Pertanto, il momento di dipole indotto assume la forma $\vec{p}(\vec{r}, t) = \hat{u}\,E_0(\vec{r})\,\alpha(\omega)\cos[\omega t + \varphi(\omega)]$. Qui sia la polarizzabilità $\alpha$ che il cambiamento di fase $\varphi$ dipendono dalla frequenza di guida $\omega$. A causa della natura oscillante, tutte le quantità fisiche di interesse si rivelano solo attraverso i valori corrispondenti in media temporale per un periodo $2\pi/\omega$ del campo laser. Il valore medio temporale di una quantità che varia periodicamente è definito come:
+Di seguito studieremo il caso in cui gli atomi neutri siano posti in un campo laser esterno che varia nel tempo e nello spazio secondo $\vec{E}(\vec{r}, t) = \hat{u}\,E_0(\vec{r})\cos\omega t$. I momenti di dipolo indotti $\vec{p}$ oscilleranno con la frequenza $\omega$ del campo laser di eccitazione. È ben noto che un dipolo oscillante emette esso stesso radiazione elettromagnetica. Così facendo, l'elettrone riceve una certa quantità di moto di rinculo, la quale causa un attrito elettromagnetico che determina uno spostamento di fase tra il campo elettrico applicato e il momento di dipolo indotto. Pertanto, il momento di dipolo indotto assume la forma $\vec{p}(\vec{r}, t) = \hat{u}\,E_0(\vec{r})\,\alpha(\omega)\cos[\omega t + \varphi(\omega)]$. Qui, sia la polarizzabilità $\alpha$ sia lo spostamento di fase $\varphi$ dipendono dalla frequenza di eccitazione $\omega$. A causa della natura oscillante, tutte le grandezze fisiche di nostro interesse si manifestano solo tramite i corrispondenti valori medi nel tempo su un periodo $2\pi/\omega$ del campo laser. Il valore medio nel tempo di una grandezza che varia periodicamente è definito come
 
 $$\langle f(t)\rangle = \frac{\omega}{2\pi}\int_0^{2\pi/\omega} f(t)\,dt.$$
 
-In seguito, la notazione $\langle\ldots\rangle$ indica la media temporale del quantitativo allegato.
+D'ora in poi, la notazione $\langle\ldots\rangle$ indica la media temporale della grandezza racchiusa.
 
-L'intensità laser $I(\vec{r})$ è correlata all'ampiezza del campo elettrico laser $E_0$ come $I(\vec{r}) = \dfrac{\varepsilon_0 c\,E_0^2(\vec{r})}{2}$, dove $\varepsilon_0$ è la permissività dello spazio libero e $c$ è la velocità della luce.
+L'intensità del laser $I(\vec{r})$ è legata all'ampiezza del campo elettrico laser $E_0$ secondo la relazione $I(\vec{r}) = \dfrac{\varepsilon_0 c\,E_0^2(\vec{r})}{2}$, dove $\varepsilon_0$ è la permittività del vuoto e $c$ è la velocità della luce.
 
-**2.1** *(1.0pt) * Trova l'energia potenziale di dipole indotta $U_{dip}(\vec{r}) = \langle U_{induced}(\vec{r}, t)\rangle$ in termini di $\alpha$, $\varphi$, $\varepsilon_0$, $c$ e $I(\vec{r})$.
+**2.1** *(1.0pt)* Determina l'energia potenziale del dipolo indotto $U_{dip}(\vec{r}) = \langle U_{induced}(\vec{r}, t)\rangle$ in funzione di $\alpha$, $\varphi$, $\varepsilon_0$, $c$ e $I(\vec{r})$.
 
-##### 3 (1,0 punti)
+#### 3 (1,0 punto)
 
-Oltre a catturare atomi neutri nella trappola attraverso l'energia potenziale di dipole indotta, il campo elettrico oscillante può causare una forza di dispersione sugli atomi derivante dall'assorbimento e dall'emissione di luce. I processi di dispersione della luce portano al riscaldamento o alle perdite di atomi dalla trappola e possono essere caratterizzati dalla velocità di dispersione, che è correlata al numero di fotoni dispersi da un atomo in unità di tempo e è definita da $\Gamma_{sc}(\vec{r}) = \dfrac{\langle P_{abs}(\vec{r})\rangle}{\hbar\omega}$. Qui, $\langle P_{abs}(\vec{r})\rangle$ è la potenza media temporale assorbita dal campo laser, e $\hbar\omega$ è l'energia fotonica ($\hbar = h/2\pi$).
+Oltre a catturare gli atomi neutri nella trappola tramite l'energia potenziale del dipolo indotto, il campo elettrico oscillante può esercitare una forza di scattering sugli atomi, forza che deriva dall'assorbimento e dall'emissione di luce. I processi di scattering della luce portano oppure al riscaldamento oppure alla perdita di atomi dalla trappola, e possono essere caratterizzati dalla velocità di scattering, che è legata al numero di fotoni dispersi da un atomo in unità di tempo ed è definita da $\Gamma_{sc}(\vec{r}) = \dfrac{\langle P_{abs}(\vec{r})\rangle}{\hbar\omega}$. Qui, $\langle P_{abs}(\vec{r})\rangle$ è la potenza assorbita dal campo laser, media nel tempo, e $\hbar\omega$ è l'energia del fotone ($\hbar = h/2\pi$).
 
-**3.1** *(1.0pt) * Trova il tasso di dispersione $\Gamma_{sc}(\vec{r})$ in termini di $\alpha$, $\varphi$, $\varepsilon_0$, $c$, $I(\vec{r})$, $\hbar$ e $\omega$.
+**3.1** *(1.0pt)* Determina il tasso di scattering $\Gamma_{sc}(\vec{r})$ in funzione di $\alpha$, $\varphi$, $\varepsilon_0$, $c$, $I(\vec{r})$, $\hbar$ e $\omega$.
 
-##### 4 (2,0 punti)
+#### 4 (2,0 punti)
 
-Entrambe le quantità $U_{dip}$ e $\Gamma_{sc}(\vec{r})$ dipendono dalla polarizzabilità $\alpha$. Per calcolare la polarizzabilità $\alpha$, si adotterà il modello di oscillatore unidimensionale in presenza di un campo elettrico $\vec{E}(t) = \hat{u}\,E_0\cos\omega t$. Lasciate $Ox$ l'asse parallelo al vettore unitario $\hat{u}$. In questo modello il movimento dell'elettrone è determinato da tre forze:
+Entrambe le grandezze $U_{dip}$ e $\Gamma_{sc}(\vec{r})$ dipendono dalla polarizzabilità $\alpha$. Per calcolare la polarizzabilità $\alpha$, adotteremo il modello dell'oscillatore unidimensionale in presenza di un campo elettrico $\vec{E}(t) = \hat{u}\,E_0\cos\omega t$. Sia $Ox$ l'asse parallelo al versore $\hat{u}$. In questo modello, il moto dell'elettrone è determinato da tre forze:
 
-i) La forza di ripristino $-m_e\omega_0^2\,x\cdot\hat{u}$ che descrive l'oscillazione libera con la frequenza naturale $\omega_0$ corrispondente alla frequenza di transizione ottica atomica. Utilizziamo $x$ per indicare il spostamento del centro di carica negativa da quello positivo, che si presume sia a riposo.
+i) La forza di richiamo $-m_e\omega_0^2\,x\cdot\hat{u}$ che descrive l'oscillazione libera con la frequenza naturale $\omega_0$ corrispondente alla frequenza della transizione ottica atomica. Utilizziamo $x$ per indicare lo spostamento del centro della carica negativa rispetto a quello della carica positiva, che si assume in quiete.
 
 ii) La forza motrice del campo laser $-eE_0\cos\omega t\cdot\hat{u}$.
 
-iii) La forza di attenuazione $-m_e\gamma_\omega\dot{x}\cdot\hat{u}$ che deriva dalla radiazione della carica accelerante e è caratterizzata dal tasso di attenuazione $\gamma_\omega$ a seconda della frequenza.
+iii) La forza di smorzamento $-m_e\gamma_\omega\dot{x}\cdot\hat{u}$, che ha origine dalla radiazione della carica in accelerazione e è caratterizzata dal tasso di smorzamento dipendente dalla frequenza $\gamma_\omega$.
 
-Pertanto, l'equazione di movimento dell'elettrone è data come
+Pertanto, l'equazione del moto dell'elettrone è data da
 
 $$\ddot{x} + \gamma_\omega\dot{x} + \omega_0^2\,x = -\frac{eE_0\cos\omega t}{m_e}.$$
 
-La soluzione di questa equazione è $x = x_0\cos(\omega t + \varphi)$. Qui devono essere determinate $x_0$ e $\varphi$.
+La soluzione di questa equazione è $x = x_0\cos(\omega t + \varphi)$. Qui $x_0$ e $\varphi$ devono essere determinati.
 
-**4.1** *(2.0pt) * Trova la polarizzabilità $\alpha$ in termini di $\gamma_\omega$, $e$, $m_e$, $\omega_0$ e $\omega$.
+**4.1** *(2.0pt)* Determina la polarizzabilità $\alpha$ in funzione di $\gamma_\omega$, $e$, $m_e$, $\omega_0$ e $\omega$.
 
-##### 5 (1,0 punti)
+#### 5 (1,0 punto)
 
-Infatti il tasso di ammortizzazione dell'energia $\gamma_\omega$ è indipendente dalle orbite degli elettroni. Adotteremo quindi un altro modello semplice in cui il centro nuvola di elettroni esegue un movimento circolare in assenza del campo laser ma con la frequenza $\omega$ e la velocità $v$. Essendo accelerato, l'elettrone irradia un'onda elettromagnetica con potenza data dalla formula di Larmor $P_L = \dfrac{1}{6\pi\varepsilon_0}\dfrac{e^2 a^2}{c^3}$ con $a$ che denota l'accelerazione. Si suppone che la forza di ammortizzazione sia correlata al tasso di ammortizzazione $\gamma_\omega$ come $F_d = -m_e\gamma_\omega v$. Supponiamo anche che l'energia totale dell'elettrone sia grande rispetto alla perdita di energia per ciclo.
+Infatti, il tasso di smorzamento dell'energia $\gamma_\omega$ è indipendente dalle orbite elettroniche. Pertanto, adotteremo un altro modello semplice in cui il centro della nuvola elettronica compie un moto circolare in assenza del campo laser, ma con frequenza $\omega$ e velocità $v$. Essendo accelerato, l'elettrone irradia un'onda elettromagnetica la cui potenza è data dalla formula di Larmor $P_L = \dfrac{1}{6\pi\varepsilon_0}\dfrac{e^2 a^2}{c^3}$, dove $a$ indica l'accelerazione. Si suppone che la forza di smorzamento sia legata al tasso di smorzamento $\gamma_\omega$ secondo $F_d = -m_e\gamma_\omega v$. Si assume inoltre che l'energia totale dell'elettrone sia grande rispetto alla perdita di energia per ciclo.
 
-**5.1** *(1.0pt) * Trova il tasso di ammortizzazione energetica $\gamma_\omega$ in termini di $e$, $\varepsilon_0$, $c$, $m_e$ e $\omega$.
+**5.1** *(1.0pt)* Determina il tasso di smorzamento dell'energia $\gamma_\omega$ in funzione di $e$, $\varepsilon_0$, $c$, $m_e$ e $\omega$.
 
-##### 6 (0,5 punti)
+#### 6 (0,5 punti)
 
-Quando la frequenza di guida $\omega$ è vicina alla frequenza naturale $\omega_0$, la polarizzabilità diventa più grande, portando ad un valore più elevato del potenziale diopolare e ad un aumento del tasso di dispersione. Pertanto, considerando il rapporto $U_{dip}(\vec{r})/\hbar\Gamma_{sc}(\vec{r})$, si può trovare una frequenza laser appropriata per ridurre la velocità di diffusione mantenendo un potenziale di intrappolamento ragionevolmente profondo.
+Quando la frequenza di eccitazione $\omega$ è prossima alla frequenza naturale $\omega_0$, la polarizzabilità aumenta, il che comporta un valore più elevato del potenziale di dipolo nonché un tasso di scattering maggiore. Pertanto, considerando il rapporto $U_{dip}(\vec{r})/\hbar\Gamma_{sc}(\vec{r})$, si può individuare una frequenza laser appropriata per ridurre il tasso di scattering mantenendo un potenziale di intrappolamento ragionevolmente profondo.
 
-**6.1** *(0.5pt) * Introducendo il tasso di ammortizzazione a $\omega = \omega_0$, come $\gamma \equiv \gamma_{\omega_0}$, trovi il rapporto $U_{dip}(\vec{r})/\hbar\Gamma_{sc}(\vec{r})$ in termini di $\omega$, $\omega_0$ e $\gamma$.
+**6.1** *(0.5pt)* Introducendo il tasso di smorzamento in $\omega = \omega_0$, come $\gamma \equiv \gamma_{\omega_0}$, si determini il rapporto $U_{dip}(\vec{r})/\hbar\Gamma_{sc}(\vec{r})$ in funzione di $\omega$, $\omega_0$ e $\gamma$.
 
-##### 7 (1,5 punti)
+#### 7 (1,5 punti)
 
-Dal risultato sopra riportato si può vedere che è possibile ottenere contemporaneamente un potenziale di intrappolamento profondo e bassi tassi di riscaldamento scegliendo la frequenza laser $\omega$ per non essere troppo vicina alla transizione ottica atomica $\omega_0$, nonché un'elevata intensità laser. Poiché il tasso di dispersione $\Gamma_{sc}(\vec{r})$ è positivo, e dal rapporto ottenuto $U_{dip}(\vec{r})/\hbar\Gamma_{sc}(\vec{r})$, se $\omega < \omega_0$ il potenziale di dipole è negativo e gli atomi vengono catturati in una regione focalizzata di fascio laser con massima intensità. Una volta che gli atomi sono catturati nella trappola, riducendo la profondità del pozzo di cattura per rimuovere gli atomi ad alta energia, si può raffreddare il gas atomico confinato a temperature ultrafredde, consentendo la formazione di BEC. Un progresso rivoluzionario nella fisica dei BEC era stato raggiunto con gli atomi di sodio $^{23}$Na alla fine degli anni novanta (D. M. Stamper-Kurn et al., Fisica. Il reverendo. Lett. **80**, 2027 (1998)).
+Dal risultato sopra riportato si può vedere che è possibile ottenere simultaneamente un potenziale di intrappolamento profondo e basse velocità di riscaldamento scegliendo la frequenza laser $\omega$ in modo che non sia troppo vicina alla transizione ottica atomica $\omega_0$, nonché una intensità laser elevata. Poiché la velocità di scattering $\Gamma_{sc}(\vec{r})$ è positiva, e dal rapporto $U_{dip}(\vec{r})/\hbar\Gamma_{sc}(\vec{r})$ ottenuto sopra, se $\omega < \omega_0$ allora il potenziale di dipolo è negativo e gli atomi vengono catturati in una regione focalizzata del fascio laser a intensità massima. Una volta che gli atomi sono catturati nella trappola, riducendo la profondità della buca di intrappolamento per rimuovere gli atomi ad alta energia, si può raffreddare il gas atomico confinato fino a temperature ultrafredde, consentendo la formazione di un BEC. Un progresso rivoluzionario nella fisica del BEC è stato ottenuto con atomi di sodio $^{23}$Na alla fine degli anni Novanta (D. M. Stamper-Kurn et al., Phys. Rev. Lett. **80**, 2027 (1998)).
 
-La fisica del BEC può essere compresa come segue. Nella natura, ci sono due tipi di particelle: bosoni con spin a numeri interi e fermioni con spin a metà intero. Due fermioni identici non possono esistere nello stesso stato quantistico. Al contrario, i bosoni multipli non sono vietati di occupare uno stato quantistico: a temperature ultra basse una grande frazione di bosoni può condensare nello stato con la più bassa energia possibile e formare una nube di condensato (bosoni di condensato), mentre i bosoni del resto sono nello stato eccitato con energia superiore (bosoni non condensati o termici). Analisiamo un esempio pratico di un gas diluito di atomi di sodio, che sono bosoni, confinati nella trappola ottica creata da un raggio laser di Gaussian (Fig. 2a). Il raggio laser ha la lunghezza d'onda $\lambda$ corrispondente alla frequenza $\omega$ (con $\omega < \omega_0$). Il fascio si propaga lungo l'asse $z$ con il profilo di intensità
+La fisica del BEC può essere compresa come segue. In natura, esistono due tipi di particelle: i bosoni, con spin intero, e i fermioni, con spin semintero. Due fermioni identici non possono coesistere nello stesso stato quantico. Al contrario, non è vietato che più bosoni occupino lo stesso stato quantico: a temperature ultrabasse, una larga frazione di bosoni può condensarsi nello stato a energia più bassa possibile e formare una nube di condensato (bosoni del condensato), mentre i restanti bosoni si trovano nello stato eccitato a energia più alta (bosoni non condensati o termici). Analizziamo un esempio pratico di un gas diluito di atomi di sodio, che sono bosoni, confinati nella trappola ottica creata da un fascio laser gaussiano (Fig. 2a). Il fascio laser ha la lunghezza d'onda $\lambda$ corrispondente alla frequenza $\omega$ (con $\omega < \omega_0$). Il fascio si propaga lungo l'asse $z$ con il profilo di intensità
 
 $$I(\rho, z) = \frac{2P}{\pi D(z)^2}\exp\!\left(-\frac{2\rho^2}{D(z)^2}\right),$$
 
-dove $\rho = \sqrt{x^2 + y^2}$ e la cintura è $D(z) = D_0\sqrt{1 + z^2/z_R^2}$ con $z_R = \pi D_0^2/\lambda$ che indica la lunghezza di Rayleigh. La potenza totale del laser $P$ e il parametro della cintura del fascio $D_0$ determinano i parametri del potenziale di intrappolamento ottico, uno dei quali è la profondità potenziale $U_{depth}$. Quest'ultimo è definito dal valore assoluto del minimo locale dell'energia potenziale, tenendo come riferimento l'energia potenziale a zero all'infinito (Figura 2b).
+dove $\rho = \sqrt{x^2 + y^2}$ e la dimensione della vita è $D(z) = D_0\sqrt{1 + z^2/z_R^2}$, con $z_R = \pi D_0^2/\lambda$ che indica la lunghezza di Rayleigh. La potenza laser totale $P$ e il parametro della vita del fascio $D_0$ determinano i parametri del potenziale di trappola ottica, uno dei quali è la profondità del potenziale $U_{depth}$. Quest'ultima è definita dal valore assoluto del minimo locale dell'energia potenziale, prendendo come riferimento l'energia potenziale nulla all'infinito (Fig. 2b).
 
 ![[APhO_2018_theory_Q1_p4_f2.png]]
 
-> **Figura 2.** (a) Fascio di Gaussian. La busta rappresenta la cintura del fascio $D(z)$ sul piano $z = const$. (Adottato da wikipedia); (b) Illustrazione di trappola ottica lungo l'asse $x$ creato da un fascio di Gaussian con $\omega < \omega_0$. La linea tracciata corrisponde ad un approccio armonico vicino al fondo della trappola.
+> **Figura 2.** (a) Fascio gaussiano. L'involucro rappresenta la vita del fascio $D(z)$ nel piano $z = const$. (Tratto da Wikipedia); (b) Illustrazione di una trappola ottica lungo l'asse $x$ creata da un fascio gaussiano con $\omega < \omega_0$. La linea tratteggiata corrisponde a un'approssimazione armonica vicino al fondo della trappola.
 
-**7.1** *(0,5pt) * Trova l'espressione per la profondità di potenziale di dipole $U_{depth}$ in termini di $c$, $\omega$, $\omega_0$, $\gamma$, $P$ e $D_0$.
+**7.1** *(0.5pt)* Trova l'espressione per la profondità del potenziale di dipolo $U_{depth}$ in funzione di $c$, $\omega$, $\omega_0$, $\gamma$, $P$ e $D_0$.
 
-**7.2** * 1,0pt) * Data la potenza laser $P = 4$ mW, la lunghezza d'onda laser $\lambda = 985$ nm, $D_0 = 6\ \mu$ m e la lunghezza d'onda naturale per il sodio $\lambda_0 = 589$ nm, valutare la profondità potenziale $U_{depth}$. Esprimere la risposta in una temperatura equivalente $T_0$, alla quale l'energia termica dell'atomo non intrappolato è pari alla profondità della trappola.
+**7.2** *(1.0pt)* Dati la potenza del laser $P = 4$ mW, la lunghezza d'onda del laser $\lambda = 985$ nm, $D_0 = 6\ \mu$ m e la lunghezza d'onda naturale del sodio $\lambda_0 = 589$ nm, valutare la profondità potenziale $U_{depth}$. Esprimere la risposta come temperatura equivalente $T_0$, alla quale l'energia termica dell'atomo non intrappolato è uguale alla profondità della trappola.
 
-##### 8 (0,5 punti)
+#### 8 (0,5 punti)
 
-Quando la temperatura della nuvola $T$ è molto inferiore a quella equivalente $T_0$, il potenziale ottico può essere ben approssimato da un potenziale armonico cilindricamente simmetrico
+Quando la temperatura della nube $T$ è molto inferiore alla temperatura equivalente $T_0$, il potenziale ottico può essere ben approssimato da un potenziale armonico a simmetria cilindrica.
 
 $$U_{dip}(\rho, z) = -U_{depth} + \frac{1}{2}m\Omega_\rho^2\rho^2 + \frac{1}{2}m\Omega_z^2 z^2,$$
 
-in cui $m$ è la massa di un atomo di sodio e $\Omega_\rho$, $\Omega_z$ sono frequenze di oscillazione nelle direzioni corrispondenti.
+dove $m$ è la massa di un atomo di sodio e $\Omega_\rho$, $\Omega_z$ sono le frequenze di oscillazione nelle direzioni corrispondenti.
 
-**8.1** *(0.5pt) * Trova l'espressione per $\Omega_\rho$, $\Omega_z$ in termini di $T_0$, $m$, $D_0$, $z_R$ e $k_B$. Qui $k_B$ è la costante di Boltzmann.
+**8.1** *(0.5 pt)* Trova l'espressione per $\Omega_\rho$, $\Omega_z$ in funzione di $T_0$, $m$, $D_0$, $z_R$ e $k_B$. Qui $k_B$ è la costante di Boltzmann.
 
-Ricordate che a temperature ultrabasse, la nube di atomi di sodio è composta da atomi di condensato e atomi termici. I bosoni condensati si comportano secondo il principio di incertezza che può essere utilizzato per stimare la dimensione spaziale o la distribuzione di impulso della nuvola. D'altra parte, i bosoni termici sono descritti dalla fisica classica, in particolare, obbediscono alla legge di distribuzione di MaxwellBoltzmann.
+Si ricordi che, a temperature ultrabasse, la nube atomica di sodio è costituita da atomi del condensato e da atomi termici. I bosoni del condensato si comportano secondo il principio di indeterminazione, il quale può essere utilizzato per stimare le dimensioni spaziali o la distribuzione dell'impulso della nube. D'altro canto, i bosoni termici sono descritti dalla fisica classica; in particolare, obbediscono alla legge di distribuzione di Maxwell-Boltzmann.
 
-Stimiamo la dimensione della nube di condensato, cioè la distanza media degli atomi di sodio condensato dal centro della trappola. Moviendo dentro questa nuvola, ogni atomo di condensato ha energia potenziale e energia cinetica. L'energia potenziale è una funzione monotonicamente crescente della dimensione della nube, e la particella cerca di ridurla per raggiungere il livello di energia più basso. D'altra parte, man mano che la dimensione della nuvola diminuisce, il principio di incertezza richiede un aumento del momento delle particelle, che si traduce in un aumento dell'energia cinetica. La particella trova quindi una dimensione ottimale della nube per bilanciare le due tendenze opposte dei due diversi contributi energetici.
+Stimiamo le dimensioni della nube di condensato, ossia la distanza media degli atomi di sodio del condensato dal centro della trappola. Muovendosi all'interno di questa nube, ciascun atomo del condensato possiede sia energia potenziale sia energia cinetica. L'energia potenziale è una funzione monotonicamente crescente delle dimensioni della nube, e la particella cerca di ridurla per raggiungere il livello energetico più basso. D'altra parte, man mano che le dimensioni della nube diminuiscono, il principio di indeterminazione richiede un aumento della quantità di moto della particella, il che comporta un aumento dell'energia cinetica. La particella trova quindi delle dimensioni ottimali della nube per bilanciare le due tendenze opposte dei due diversi contributi energetici.
 
-##### 9 (1,0 punti)
+#### 9 (1,0 punto)
 
-Per semplificazione, consideriamo il caso più semplice del potenziale di trappola unidimensional $U(z) = const + \dfrac{1}{2}m\Omega_z^2 z^2$.
+Per semplicità, consideriamo il caso più semplice di un potenziale di trappola unidimensionale $U(z) = const + \dfrac{1}{2}m\Omega_z^2 z^2$.
 
-**9.1** *(0.5pt) * Estimare la dimensione $z_0$ della frazione di condensa in termini di $m$, $\hbar$, $\Omega_z$.
+**9.1** *(0.5 pt)* Stimare la dimensione $z_0$ della frazione di condensato in termini di $m$, $\hbar$, $\Omega_z$.
 
-**9.2** *(0.25pt) * Trova l'espressione per $E_{min}$  il livello di energia più basso, in termini di $\hbar$, $\Omega_z$.
+**9.2** *(0.25pt)* Trova l'espressione per $E_{min}$ — il livello energetico più basso — in funzione di $\hbar$, $\Omega_z$.
 
-**9.3** *(0.25pt) * Trova la velocità media delle particelle $\nu_0$ in termini di $m$, $\hbar$, $\Omega_z$.
+**9.3** *(0.25 pt)* Determina la velocità media delle particelle $\nu_0$ in funzione di $m$, $\hbar$, $\Omega_z$.
 
-In questo articolo, scopriremo come differenziare la nube di condensato da quella termica spegnendo la trappola di confinamento. È necessario catturare l'immagine del profilo di densità delle nuvole.
+Nel seguito, scopriremo come distinguere la nube di condensato da quella termica spegnendo la trappola confinante. È necessario acquisire l'immagine del profilo di densità della nube.
 
-Il gas termico mostrerà una distribuzione isotròpica della velocità Maxwell anche se la trappola è anisotròpica. Al contrario, la distribuzione della velocità di un BEC è anisotropa. Più precisamente, il BEC si espanderà più velocemente lungo l'asse di confinamento forte che lungo l'asse di confinamento debole. L'espansione avviene prevalentemente nella direzione radial, e il condensato inizialmente a forma di sigaro diventa a forma di pancake. Pertanto, il profilo di densità dopo un lungo periodo di volo sarà anisotropo e invertito rispetto alla forma della nuvola nella trappola.
+Il gas termico presenterà una distribuzione delle velocità di Maxwell isotropa, anche se la trappola è anisotropa. Al contrario, la distribuzione delle velocità di un BEC è anisotropa. Più precisamente, il BEC si espande più rapidamente lungo l'asse di confinamento forte che lungo l'asse di confinamento debole. L'espansione avviene prevalentemente nella direzione radiale, e il condensato, inizialmente a forma di sigaro, diventa a forma di frittella. Pertanto, il profilo di densità dopo un lungo tempo di volo sarà anisotropo e invertito rispetto alla forma della nube nella trappola.
 
 ![[APhO_2018_theory_Q1_p5_f3.png]]
 
-> **Figura 3.** Forma di nuvola. [1] Prima di spegnere la trappola; [2] Molto tempo dopo aver spegnato la trappola.
+> **Figura 3.** Forma della nuvola. [1] Prima di spegnere la trappola; [2] Molto tempo dopo aver spento la trappola.
 
-#####10 (2,0 punti)
+#### 10 (2,0 punti)
 
-Ora estendiamo i risultati precedenti al potenziale tridimensionale, come è il caso della trappola ottica in un raggio laser di Gaussian.
+Ora estendiamo i risultati precedenti al potenziale tridimensionale, che corrisponde al caso della trappola ottica in un fascio laser gaussiano.
 
-**10.1** *(0.5pt) * Trova il rapporto di aspetto $\dfrac{z_0}{\rho_0}$ in termini di $\Omega_\rho$, $\Omega_z$, dove $z_0$ e $\rho_0$ sono le dimensioni iniziali del nubo di condensa.
+**10.1** *(0.5pt)* Determina il rapporto d'aspetto $\dfrac{z_0}{\rho_0}$ in funzione di $\Omega_\rho$, $\Omega_z$, dove $z_0$ e $\rho_0$ sono le dimensioni iniziali della nube di condensato.
 
-**10.2** *(0.5pt) * Quando la trappola è spenta, il condensato si espanderà in diverse direzioni con diverse velocità iniziali $v_\rho$ e $v_z$. Determinare il rapporto $\dfrac{v_\rho}{v_z}$ in termini di $\Omega_\rho$, $\Omega_z$.
+**10.2** *(0.5 pt)* Quando la trappola viene disattivata, il condensato si espanderà in direzioni diverse con velocità iniziali diverse $v_\rho$ e $v_z$. Determina il rapporto $\dfrac{v_\rho}{v_z}$ in funzione di $\Omega_\rho$, $\Omega_z$.
 
-**10.3** *(0.5pt) * Supponendo che le velocità di espansione della nuvola rimangano invariate durante l'espansione, trovare il rapporto di aspetto della nuvola di condensa dopo un lungo periodo di tempo $\dfrac{z_L}{\rho_L}$ quando la dimensione della nuvola è molto maggiore della sua dimensione iniziale, cioè $z_L \gg z_0$ e $\rho_L \gg \rho_0$.
+**10.3** *(0.5pt)* Supponendo che le velocità di espansione della nube rimangano invariate durante l'espansione, determina il rapporto d'aspetto della nube del condensato dopo un lungo periodo di tempo $\dfrac{z_L}{\rho_L}$, quando le dimensioni della nube sono molto maggiori delle sue dimensioni iniziali, cioè $z_L \gg z_0$ e $\rho_L \gg \rho_0$.
 
-**10.4** *(0.5pt) * Come nella domanda 10.3, trovare il rapporto di aspetto della nuvola termica dopo un lungo periodo di tempo $\dfrac{z_{T,L}}{\rho_{T,L}}$ quando la dimensione della nuvola è molto maggiore della sua dimensione iniziale, cioè $z_{T,L} \gg z_0$ e $\rho_{T,L} \gg \rho_0$.
+**10.4** *(0.5pt)* Come nella domanda 10.3, determinare il rapporto d'aspetto della nube termica dopo un lungo periodo di tempo $\dfrac{z_{T,L}}{\rho_{T,L}}$, quando le dimensioni della nube sono molto maggiori delle sue dimensioni iniziali, cioè $z_{T,L} \gg z_0$ e $\rho_{T,L} \gg \rho_0$.
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1ZIFK-t1gfZNc3wqxqK7xZaSdL94IV24r/view)
 
@@ -308,7 +308,7 @@ Ora estendiamo i risultati precedenti al potenziale tridimensionale, come è il 
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="APhO 2018 — Teorica — Quesito 2" data-tags="kg/prova,paese/Asia,comp/APhO,topic/gravitation,argomento/gravitazione-e-astrofisica,difficolta/4,multidisciplina/multi,object/wire,object/satellite,object/spring"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="APhO 2018 — Teorica — Quesito 2" data-tags="kg/prova,paese/Asia,comp/APhO,topic/gravitation,argomento/gravitazione-e-astrofisica,difficolta/4,multidisciplina/multi,object/wire,object/satellite,object/spring,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -410,89 +410,89 @@ Building a tower of greater height than $r_C$ is necessary if we wish to use it 
 
 <div class="qlang-split" data-lang="it"></div>
 
-### Ascensione spaziale (8,0 punti)
+### Ascensore spaziale (8,0 punti)
 
 Formula matematica utile:
 
 $$e^x = 1 + \frac{x}{1!} + \frac{x^2}{2!} + \frac{x^3}{3!} + \ldots$$
 
-Attualmente, l'uso di razzi è l'unico metodo praticabile per trasportare materiale dalla Terra alla Luna, a Marte e oltre. Tuttavia, questo metodo di viaggio nello spazio non è così efficiente. Un ascensore spaziale, se possibile, fornire una tecnologia completamente nuova per i viaggi spaziali (Fig. 1). Si tratta di una struttura lunga ancorata all'equatore e che raggiunge un'altitudine superiore all'orbita geostazionaria (GEO). L'orbita geostazionaria è un'orbita circolare posizionata a circa 42300 km dal centro della Terra e che ha un periodo della stessa durata e direzione della rotazione della Terra. Un oggetto in questa orbita apparirà stazionario rispetto alla Terra in rotazione. Le idee moderne dell'ascensore spaziale furono proposte per la prima volta da Artsutanov (Artsutanov, Y. Il testo è stato pubblicato nel corso della sua pubblicazione. Tuttavia, solo una modesta attenzione fu rivolta al tema fino a quando Pearson non pubblicò un ispirante articolo "La Torre Orbitale: un lanciatore di astronavi che utilizza l'energia rotazionale della Terra" (Pearson J., Acta Astronautica). Vol. 2, p. 785, 1975). Nel suo articolo, Pearson ha sottolineato molte caratteristiche utili dell'ascensore spaziale e ha chiarito che per far sì che questo diventi una realtà, sarebbe necessario utilizzare un materiale molto più forte ma molto più leggero dell'acciaio. A causa della mancanza di tale materiale, per molti anni non fu possibile proseguire questa ricerca, fino ai 1990 quando furono scoperti i nanotubes di carbonio, un nuovo materiale composto da array esagonali di atomi di carbonio. Nel 2003, il progetto Porto (http://www.port.com/) è stato lanciato per costruire e gestire un ascensore spaziale con la tecnologia attuale.
+Attualmente, l'uso dei razzi è l'unico metodo praticabile per trasportare materiale dalla Terra alla Luna, a Marte e oltre. Tuttavia, questo metodo di viaggio spaziale non è così efficiente. Un ascensore spaziale, se si riuscisse a costruirlo, fornirebbe una tecnologia del tutto nuova per i viaggi spaziali (Fig. 1). Si tratta di una struttura lunga, ancorata all'equatore e che raggiunge un'altitudine superiore a quella dell'orbita geostazionaria (GEO). L'orbita geostazionaria è un'orbita circolare situata a circa 42.300 km dal centro della Terra e caratterizzata da un periodo della stessa durata e nella stessa direzione della rotazione terrestre. Un oggetto in questa orbita apparirà fermo rispetto alla Terra in rotazione. Le idee moderne sull'ascensore spaziale furono proposte per la prima volta da Artsutanov (Artsutanov, Y. et al., Science, 158, 946, 1967). Tuttavia, l'argomento ricevette solo una modesta attenzione finché Pearson non pubblicò un articolo stimolante, "The Orbital Tower: a Spacecraft Launcher Using the Earth's Rotational Energy" (Pearson J., Acta Astronautica. Vol. 2, p. 785, 1975). Nell'articolo di Pearson vennero evidenziate molte caratteristiche utili dell'ascensore spaziale e fu chiarito che, affinché l'ascensore spaziale potesse mai diventare realtà, sarebbe stato necessario utilizzare un materiale molto più resistente ma molto più leggero dell'acciaio. A causa della mancanza di un tale materiale, per molti anni questa ricerca proseguì poco, fino agli anni '90, quando furono scoperti i nanotubi di carbonio, un nuovo materiale composto da array esagonali di atomi di carbonio. Nel 2003 fu avviato il progetto Port (http://www.port.com/) per costruire e gestire un ascensore spaziale con la tecnologia attuale.
 
 ![[APhO_2018_theory_Q2_p1_f1.png]]
 
-> **Figura 1.** Ascensione spaziale (adattato da Wikipedia). (1) Terra; (2) Polo Nord; (3) Ancorato all'equatore; (4) Alpinista; (5) Contro-peso; (6) Rotato con la Terra; (7) Cable; (8) Altitudine in orbita geostazionaria.
+> **Figura 1.** Ascensore spaziale (adattato da Wikipedia). (1) Terra; (2) Polo Nord; (3) Ancorato all'equatore; (4) Cabina di salita; (5) Contrappeso; (6) Ruota insieme alla Terra; (7) Cavo; (8) Altitudine dell'orbita geostazionaria.
 
-In questa parte studieremo due progetti di ascensore spaziale, le proprietà meccaniche dei nanotubi di carbonio e esploreremo alcune applicazioni dell'ascensore spaziale. Vi viene data la massa della Terra $M = 5.98 \times 10^{24}$ kg, il raggio della Terra $R = 6370$ km, il raggio dell'orbita geostazionaria $R_G = 42300$ km, la massa solare $M_S = 2 \times 10^{30}$ kg, il raggio orbitale della Terra attorno al Sole $R_E = 1.5 \times 10^8$ km $= 1$ AU (AU  l'unità astronomica), la velocità orbitale della Terra 30,9 km/s e la velocità di rotazione della Terra attorno al suo asse $\omega = 7.27 \times 10^{-5}$ rad/s.
+In questa parte studieremo due progetti di un ascensore spaziale, le proprietà meccaniche dei nanotubi di carbonio ed esploreremo alcune applicazioni dell'ascensore spaziale. Vi vengono fornite la massa della Terra $M = 5.98 \times 10^{24}$ kg, il raggio della Terra $R = 6370$ km, il raggio dell'orbita geostazionaria $R_G = 42300$ km, la massa solare $M_S = 2 \times 10^{30}$ kg, il raggio orbitale della Terra attorno al Sole $R_E = 1.5 \times 10^8$ km $= 1$ UA (UA: l'unità astronomica), la velocità orbitale della Terra di 30.9 km/s e la velocità di rotazione della Terra attorno al proprio asse $\omega = 7.27 \times 10^{-5}$ rad/s.
 
-#### 1. L'ascensore cilindrico con sezione trasversale uniforme (1,5 punti)
+#### 1. L'ascensore spaziale cilindrico a sezione trasversale uniforme (1,5 punti)
 
-Consideriamo prima un ascensore spaziale, che è un filo cilindrico con un'intersezione uniforme $A$ ed è omogeneo con densità $\rho$. Si tratta di un cilindro posizionato verticalmente all'equatore. La sua altezza è superiore all'altezza dell'orbita satellitare geostazionaria, in modo che la tensione (forza per unità di area) sul fondo del cilindro sia zero. Il cilindro è in tensione lungo tutta la sua lunghezza, con la tensione che si regola in modo che ogni elemento del cilindro sia in equilibrio sotto l'azione delle forze gravitazionali, centrifughe e di tensione.
+Consideriamo innanzitutto un ascensore spaziale, che è un cavo cilindrico a sezione trasversale uniforme $A$ e omogeneo con densità $\rho$. Si tratta di un cilindro disposto verticalmente all'equatore. La sua altezza è maggiore dell'altezza dell'orbita del satellite geostazionario, cosicché la tensione (forza per unità di area) alla base del cilindro è nulla. Il cilindro è soggetto a trazione lungo tutta la sua lunghezza, e la tensione si adatta in modo che ciascun elemento del cilindro sia in equilibrio sotto l'azione delle forze gravitazionali, centrifughe e di trazione.
 
-**1.1** *(0.5pt) * Calcolare l'altezza dell'estremità superiore del cilindro sopra la superficie terrestre.
+**1.1** *(0.5 pt)* Calcola l'altezza dell'estremità superiore del cilindro rispetto alla superficie terrestre.
 
-**1.2** *(0.5pt)* Trova la distanza dal centro della Terra al punto in cui la tensione nel cilindro è massima.
+**1.2** *(0.5 pt)* Determina la distanza dal centro della Terra al punto in cui la tensione nel cilindro è massima.
 
-**1.3** *(0.5pt) * Trova l'espressione per la tensione massima del cilindro in termini di $\rho$, $R_G$, $R$ e l'accelerazione gravitazionale $g$. Se il cilindro è in acciaio con una densità di 7900 kg/m3, la resistenza alla trazione è di 5,0 GPa, valutare il rapporto tra la tensione massima e la resistenza alla trazione dell'acciaio. La resistenza alla tensione è la tensione massima che un materiale può sopportare.
+**1.3** *(0.5 pt)* Determina l'espressione per la tensione massima del cilindro in funzione di $\rho$, $R_G$, $R$ e dell'accelerazione di gravità $g$. Se il cilindro è realizzato in acciaio con densità pari a 7900 kg/m³ e resistenza a trazione pari a 5.0 GPa, valuta il rapporto tra la tensione massima e la resistenza a trazione dell'acciaio. La resistenza a trazione è la tensione massima che un materiale può sopportare.
 
 #### 2. Nanotubi di carbonio (2,5 punti)
 
-Il calcolo della parte precedente mostra che per costruire l'ascensore spaziale è necessario disporre di materiali leggeri con una resistenza alla trazione molto elevata. I nanotubi di carbonio sono materiali che soddisfano tali requisiti a causa dei forti legami chimici tra atomi molto leggeri. Due polimorfi naturali del carbonio sono il diamante e il grafite. Nel diamante ogni atomo di carbonio è circondato da quattro atomi vicini (NN) per formare un tetraedro. Il grafite ha una struttura di strati. In ogni strato, gli atomi di carbonio sono disposti in una rete a piano esagonale con tre NN. Sebbene il diamante sia noto come il materiale più duro, i legami covalenti tra gli atomi di carbonio nei strati esagonali di grafite sono più forti di quelli tra gli atomi di carbonio nei tetraedri di diamante. La grafite è molto più morbida del diamante a causa del legame di van der Waals tra atomi di carbonio di diversi strati, che è molto più debole del legame covalente.
+Il calcolo effettuato nella parte precedente mostra che, per costruire l'ascensore spaziale, è necessario disporre di materiali leggeri con una resistenza a trazione molto elevata. I nanotubi di carbonio sono materiali che soddisfano tali requisiti grazie ai forti legami chimici tra atomi molto leggeri. I due polimorfi naturali del carbonio sono il diamante e il grafite. Nel diamante, ogni atomo di carbonio è circondato da quattro atomi vicini più prossimi (NN) per formare un tetraedro. Il grafite ha una struttura a strati. In ciascuno strato, gli atomi di carbonio sono disposti in una rete planare esagonale con tre NN. Sebbene il diamante sia noto come il materiale più duro, i legami covalenti tra gli atomi di carbonio negli strati esagonali del grafite sono più forti di quelli tra gli atomi di carbonio nei tetraedri del diamante. Il grafite è molto più morbido del diamante a causa del legame di van der Waals tra gli atomi di carbonio di strati diversi, il quale è molto più debole del legame covalente.
 
 ![[APhO_2018_theory_Q2_p2_f2.png]]
 
-> **Figura 2.** Struttura grafite
+> **Figura 2.** Struttura della grafite
 
 ![[APhO_2018_theory_Q2_p3_f3.png]]
 
-> **Figura 3.** Grafene (a) e nanotubi di carbonio (b).
+> **Figura 3.** Grafene (a) e nanotubo di carbonio (b).
 
-Uno strato monatomo in grafite è chiamato graphene e ha spessore monoatomo. La foglia di grafene isolata non è stabile e ha la tendenza a rotolare per formare sfere di carbonio o nanotubi di carbonio. La rete cristallina esagonale del grafene è raffigurata nella figura. 4. La distanza tra due atomi di carbonio NN è $a = 0.142$ nm e la distanza tra due legami paralleli più vicini è $b = 0.246$ nm. Poiché i legami covalenti tra gli atomi di carbonio nel graphene sono molto forti, le proprietà meccaniche dei nanotubi di carbonio sono molto speciali. Hanno un modulo di Young estremamente grande e resistenza alla trazione, oltre a una densità molto leggera. Il modulo di Young è definito come il rapporto tra la tensione lungo un asse e la tensione (ratio di deformazione sulla lunghezza iniziale) lungo quell'asse nell'intervallo di tensione in cui si trova la legge di Hooke.
+Uno strato monatomico nella grafite è chiamato grafene e ha uno spessore monatomico. Il foglio di grafene isolato non è stabile e tende a arrotolarsi formando sfere di carbonio o nanotubi di carbonio. La struttura cristallina esagonale del grafene è illustrata nella Fig. 4. La distanza tra due atomi di carbonio vicini più vicini è di $a = 0.142$ nm, e la distanza tra due legami paralleli più vicini è di $b = 0.246$ nm. Poiché i legami covalenti tra gli atomi di carbonio nel grafene sono molto forti, le proprietà meccaniche dei nanotubi di carbonio sono molto particolari. Essi presentano un modulo di Young e una resistenza a trazione estremamente elevati, nonché una densità molto bassa. Il modulo di Young è definito come il rapporto tra la tensione lungo un asse e la deformazione (rapporto tra la deformazione e la lunghezza iniziale) lungo tale asse, nell'intervallo di tensione in cui vale la legge di Hooke.
 
 ![[APhO_2018_theory_Q2_p3_f4.png]]
 
-> **Figura 4.** Graphene.
+> **Figura 4.** Grafene.
 
 ![[APhO_2018_theory_Q2_p4_f5.png]]
 
-> **Figura 5.** Un'illustrazione di un nanotubo di carbonio con 9 legami paralleli di carbonio. Nota: in questo problema, ci sono 27 legami paralleli di carbonio. (1) legame parallelo; (2) legame inclinato; (3) asse del tubo.
+> **Figura 5.** Illustrazione di un nanotubo di carbonio con 9 legami paralleli carbonio-carbonio. Nota: in questo problema, ci sono 27 legami paralleli carbonio-carbonio. (1) legante parallelo; (2) legante obliquo; (3) asse del tubo.
 
-Ora esaminiamo alcune proprietà meccaniche di un nanotubo di carbonio che presenta 27 legami carbonio-carbonio paralleli all'asse del tubo (per un'illustrazione, si veda la Figura 5). Il legame tra due atomi di carbonio può essere descritto dal potenziale di Morse $V(x) = V_0\left(e^{-4x/a} - 2e^{-2x/a}\right)$. Qui $a = 0.142$ nm è la distanza di equilibrio tra due atomi di carbonio vicini più prossimi, $V_0 = 4.93$ eV è l'energia di legame, e $x$ è lo spostamento dell'atomo dalla posizione di equilibrio. D'ora in poi, approssimiamo il potenziale di Morse con un potenziale quadratico $V(x) = P + Qx^2$. Tutte le interazioni tra atomi non vicini più prossimi vengono trascurate. In questa approssimazione, si può ipotizzare che gli atomi di carbonio siano legati tramite "molle" con costante elastica $k$. Le variazioni degli angoli tra i legami vengono trascurate.
+Ora esaminiamo alcune proprietà meccaniche di un nanotubo di carbonio che presenta 27 legami carbonio-carbonio paralleli all'asse del tubo (per un'illustrazione, si veda la Figura 5). Il legame tra due atomi di carbonio può essere descritto dal potenziale di Morse $V(x) = V_0\left(e^{-4x/a} - 2e^{-2x/a}\right)$. Qui $a = 0.142$ nm è la distanza di equilibrio tra due atomi di carbonio vicini più prossimi, $V_0 = 4.93$ eV è l'energia di legame e $x$ è lo spostamento dell'atomo dalla posizione di equilibrio. D'ora in poi, approssimiamo il potenziale di Morse con un potenziale quadratico $V(x) = P + Qx^2$. Si trascurano tutte le interazioni tra atomi non vicini più prossimi. In questa approssimazione, si può ipotizzare che gli atomi di carbonio siano legati tramite "molle" con costante elastica $k$. Si trascurano le variazioni degli angoli tra i legami.
 
-**2.1** *(0.25pt) * Trova i coefficienti $P$ e $Q$ in termini di $a$ e $V_0$.
+**2.1** *(0.25pt)* Determina i coefficienti $P$ e $Q$ in funzione di $a$ e $V_0$.
 
-**2.2** *(0,25pt) * Calcolare il valore della costante di molla $k$.
+**2.2** *(0.25pt)* Calcola il valore della costante elastica $k$.
 
-**2.3** *(0.5pt) * Calcolare il valore del modulo del nanotubo di carbonio Young.
+**2.3** *(0.5 pt)* Calcola il valore del modulo di Young del nanotubo di carbonio.
 
-Per stimare la resistenza a trazione, si assume che, quando la "molla" che collega gli atomi di carbonio raggiunge la massima estensione $x_{max}$, l'energia potenziale armonica sia uguale all'energia di legame.
+Per stimare la resistenza a trazione, supponiamo che, quando la "molla" che collega gli atomi di carbonio raggiunge l'allungamento massimo $x_{max}$, l'energia potenziale armonica sia uguale all'energia di legame.
 
-**2.4** *(0.5pt) * Calcolare il valore della estensione massima $x_{max}$ della molla.
+**2.4** *(0.5 pt)* Calcola il valore della massima estensione $x_{max}$ della molla.
 
-**2.5** *(0,5pt) * Estimare la resistenza alla trazione $\sigma_0$ del nanotubo di carbonio.
+**2.5** *(0.5 pt)* Stimare la resistenza a trazione $\sigma_0$ del nanotubo di carbonio.
 
-**2.6** *(0.5pt) * Dato che la massa molare del carbonio è di 12 g, calcolare la densità del nanotubo di carbonio.
+**2.6** *(0.5 pt)* Sapendo che la massa molare del carbonio è 12 g, stimare la densità del nanotubo di carbonio.
 
-#### 3. L'ascensore spaziale con tensione uniforme (2.5 punti)
+#### 3. L'ascensore spaziale conico a sforzo uniforme (2,5 punti)
 
-Nella sezione precedente, la densità e la resistenza alla trazione dei nanotubi di carbonio sono state valutate teoricamente. Questi valori valutati dipendono effettivamente dalla struttura specifica dei nanotubi di carbonio. Tuttavia, l'idea di costruire ascensori spaziali è davvero fattibile. Ora studieremo un nuovo design di ascensore spaziale della cosiddetta torre a taglio la cui sezione trasversale varia con l'altezza in modo tale che sia la tensione $\sigma$ che la densità di massa $\rho$ siano uniformi su tutta la lunghezza della torre. La torre ha una simmetria assiale e è posizionata verticalmente all'equatore; la sua altezza è maggiore dell'altezza dell'orbita satellitare geostazionaria. Indicare la superficie trasversale della torre a rottura sulla superficie terrestre per $A_S$ e ad altezza geostazionaria $A_G$.
+Nella sezione precedente, la densità e la resistenza a trazione dei nanotubi di carbonio sono state valutate teoricamente. Tali valori valutati dipendono effettivamente dalla struttura specifica dei nanotubi di carbonio. Ciononostante, l'idea di costruire un ascensore spaziale è davvero fattibile. Ora studieremo una nuova progettazione di ascensore spaziale, quella della cosiddetta torre conica, la cui sezione trasversale varia con l'altezza in modo tale che sia la tensione $\sigma$ sia la densità di massa $\rho$ siano uniformi lungo l'intera lunghezza della torre. La torre ha simmetria assiale ed è disposta verticalmente all'equatore; la sua altezza è maggiore dell'altezza dell'orbita del satellite geostazionario. Si indichi con $A_S$ l'area della sezione trasversale della torre conica sulla superficie terrestre e con $A_G$ l'area della sezione trasversale della torre conica all'altezza geostazionaria.
 
-**3.1** *(0.5pt) * Trova la sezione trasversale $A(h)$ in funzione della distanza $h$ verso l'alto della torre dal terreno.
+**3.1** *(0.5 pt)* Determina la sezione trasversale $A(h)$ in funzione della distanza $h$ lungo la torre a partire dal suolo.
 
-**3.2** *(0.5pt) * La torre è progettata simmetricamente in modo che le sezioni incrociate alle due estremità siano uguali, trovare la distanza dal centro della Terra alla fine superiore della torre.
+**3.2** *(0.5 punti)* La torre è progettata in modo simmetrico affinché le sezioni trasversali alle due estremità siano uguali; determina la distanza dal centro della Terra all'estremità superiore della torre.
 
-**3.3** *(0,5pt) * Il rapporto di abbassamento è definito come $A_G/A_S$. Trova il rapporto di abbassamento della torre in nanotubi di carbonio con resistenza alla trazione di 130 GPa e densità di 1300 kg/m3.
+**3.3** *(0.5 pt)* Il rapporto di affusolamento è definito come $A_G/A_S$. Determinare il rapporto di affusolamento della torre realizzata con nanotubi di carbonio, avente resistenza a trazione pari a 130 GPa e densità pari a 1300 kg/m³.
 
-**3.4** *(1.0pt) * Possiamo ridurre notevolmente la lunghezza dell'ascensore terminandolo all'estremità superiore con un contrappeso della massa appropriata. Si deve $h_C$ essere l'altezza della torre rispetto all'altezza geostazionaria e trovare il rapporto di massa $m_C$ del contrappeso e $h_C$.
+**3.4** *(1.0pt)* Possiamo accorciare considerevolmente la lunghezza dell'ascensore terminandolo all'estremità superiore con un contrappeso di massa appropriata. Sia $h_C$ l'altezza della torre rispetto all'altezza geostazionaria, e si determini la relazione tra la massa $m_C$ del contrappeso e $h_C$.
 
-#### 4. Applicazioni: lancio di carico utile in orbita e navi spaziali verso gli altri pianeti (1,5 punti)
+#### 4. Applicazioni: lancio di carichi utili in orbita e di sonde spaziali verso gli altri pianeti (1,5 punti)
 
-L'applicazione principale dell'ascensore spaziale è l'uso dell'energia di rotazione della torre per lanciare il carico utile in orbita o inviare la sonda spaziale agli altri pianeti. È molto facile portare il carico utile nello spazio: basta farlo salire dall'ascensore ad un'altitudine $r$ e rilasciarlo dal riposo. Per semplificare i calcoli, supponiamo che il movimento della torre si verifichi nel piano dell'orbita terrestre.
+L'applicazione principale dell'ascensore spaziale è l'utilizzo dell'energia rotazionale della torre per lanciare carichi utili in orbita o inviare sonde spaziali sugli altri pianeti. È molto facile portare un carico utile nello spazio: dobbiamo semplicemente farlo salire lungo l'ascensore fino a un'altitudine di $r$ e lasciarlo partire da fermo. Per semplificare i calcoli, supponiamo che il moto della torre avvenga nel piano dell'orbita terrestre.
 
-**4.1** *(0.5pt) * Trova l'altezza critica $r_C$ su la torre, misurata dal centro della Terra, alla quale l'oggetto dovrebbe essere rilasciato dal riposo per sfuggire alla gravità terrestre.
+**4.1** *(0.5 pt)* Determina l'altezza critica $r_C$ rispeto al centro della Terra, lungo la torre, alla quale l'oggetto dovrebbe essere lasciato partire da fermo per sfuggire alla gravità terrestre.
 
-La costruzione di una torre di altezza superiore a $r_C$ è necessaria se vogliamo usarla per lanciare navi spaziali in viaggi verso altri pianeti. Dato che l'altezza della torre è di 107000 km dal centro della Terra.
+È necessario costruire una torre più alta di $r_C$ se vogliamo usarla per lanciare veicoli spaziali in viaggi verso altri pianeti. Considerato che l'altezza della torre, misurata dal centro della Terra, è di 107000 km.
 
-**4.2** *(1.0pt) * Trova le distanze minime e massime dal Sole che una sonda spaziale rilasciata dal riposo dalla cima della torre può raggiungere. Date le vostre risposte in unità astronomiche. Negli aspetti della gravità della Terra a questa altezza.
+**4.2** *(1,0 pt)* Determina le distanze minime e massime dal Sole che può raggiungere un'astronave lasciata partire da ferma dalla sommità della torre. Esprimi le risposte in unità astronomiche. A questa altezza, si trascura l'attrazione gravitazionale terrestre.
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1ZTXfmssedfjKUCVsaxvwDigX1FbbF-f4/view)
 
@@ -505,7 +505,7 @@ La costruzione di una torre di altezza superiore a $r_C$ è necessaria se voglia
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="APhO 2018 — Teorica — Quesito 3" data-tags="kg/prova,paese/Asia,comp/APhO,topic/thermodynamics,argomento/termodinamica,difficolta/5,multidisciplina/multi,object/battery,object/resistor"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="APhO 2018 — Teorica — Quesito 3" data-tags="kg/prova,paese/Asia,comp/APhO,topic/thermodynamics,argomento/termodinamica,difficolta/5,multidisciplina/multi,object/battery,object/resistor,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -691,175 +691,174 @@ When the coefficient of performance has its maximum value $\beta_{max}$, the cur
 
 <div class="qlang-split" data-lang="it"></div>
 
-### Effetti termoelettrici e loro applicazioni nel generatore e frigorifero termoelettrici (10 pt)
+### Effetti termoelettrici e loro applicazioni nel generatore termoelettrico e nel frigorifero termoelettrico (10 pt)
 
 #### Introduzione: Effetti termoelettrici
 
-Gli effetti termoelettrici nei materiali conduttori sono dovuti all'interazione tra corrente termico e corrente elettrica. In questo problema consideriamo solo tre effetti termoelettrici predominanti, vale a dire gli effetti Joule, Seebeck e Peltier, ignorando gli altri.
+Gli effetti termoelettrici nei materiali conduttori sono dovuti all'interazione tra flusso termico e corrente elettrica. In questo problema consideriamo solo tre effetti termoelettrici predominanti, vale a dire gli effetti Joule, Seebeck e Peltier, trascurando gli altri.
 
-L'effetto Joule **** è una conseguenza dell'interazione tra i portanti elettrici e la rete cristallina. Se si muove in direzione in presenza di corrente elettrica, i portatori trasferiscono una parte della loro energia alla rete di cristallo vibrante, e di conseguenza il cristallo viene riscaldato. L' effetto Joule è irreversibile.
+L'**effetto Joule** è una conseguenza dell'interazione tra i portatori di carica elettrica e la rete cristallina. Muovendosi in modo direzionale in presenza di corrente elettrica, i portatori trasferiscono una parte della loro energia alla rete cristallina in vibrazione, e di conseguenza il cristallo si riscalda. L'effetto Joule è irreversibile.
 
-The **Seebeck effect** can be observed in a thermocouple consisting of two dissimilar conducting bars A and B connecting by direct junction (Fig. 1a) o un'incombinazione attraverso un materiale intermedio C (Fig. 1b). Il materiale C è un buon conduttore elettrico con un calore specifico molto piccolo. Quando le due unioni del termoparte sono mantenute a temperature diverse $T_1$ e $T_2$ (Fig. 1a, b) si produce la forza elettromotrice Seebeck (emf)
+L'**effetto Seebeck** può essere osservato in un termocoppia costituita da due barre conduttrici disomogenee A e B collegate mediante giunzione diretta (Fig. 1a) oppure mediante una giunzione tramite un materiale intermedio C (Fig. 1b). Il materiale C è un buon conduttore elettrico con un calore specifico molto piccolo. Quando le due giunzioni della termocoppia sono mantenute a temperature diverse $T_1$ e $T_2$ (Fig. 1a,b), si genera la forza elettromotrice (fem) di Seebeck.
 
 $$
 \epsilon = \alpha(T_1 - T_2) \tag{1}
 $$
 
-dove $\alpha$ è il coefficiente Seebeck del termopare. $\alpha$ è considerato indipendente dalla temperatura. L'effetto Seebeck viene applicato nel generatore termoelettrico per convertire l'energia termica in energia elettrica.
+dove $\alpha$ è il coefficiente di Seebeck della termocoppia. $\alpha$ è considerato indipendente dalla temperatura. L'effetto Seebeck viene sfruttato nel generatore termoelettrico per convertire l'energia termica in energia elettrica.
 
 ![[APhO_2018_theory_Q3_p1_f1.png]]
 
-> **Figura 1.** (a) giunzioni dirette. b) le unioni attraverso un materiale intermedio C. (1) Fonte di calore (temperatura $T_1$); (2) Sciacquatore di calore (temperatura $T_2$).
+> **Figura 1.** (a) giunzioni dirette. (b) giunzioni tramite un materiale intermedio C. (1) Sorgente di calore (temperatura $T_1$); (2) Sink di calore (temperatura $T_2$).
 
-##### L'effetto Peltier
+#### L'effetto Peltier
 
-Ogni volta che il corrente passa attraverso un circuito termopare consisteva in due conduttori diversi A e B con giunzioni dirette (Fig. 2a) o collegati attraverso un conduttore intermedio C (Fig. 2b), a seconda della direzione corrente, il calore viene assorbito o rilasciato nelle unioni dei due conduttori. Questo è l'effetto Peltier. La potenza termico di Peltier $q$ apparsa in una giunzione è
+Ogni volta che una corrente attraversa il circuito di un termocoppia costituito da due conduttori dissimili A e B con giunzioni dirette (Fig. 2a) oppure giunti tramite un conduttore intermedio C (Fig. 2b), a seconda della direzione della corrente, alle giunzioni dei due conduttori si assorbe o si cede calore. Questo è l'effetto Peltier. La potenza termica Peltier $q$ che compare in una giunzione è
 
 $$
 q = \pi I \tag{2}
 $$
 
-$\pi$ è il coefficiente di Peltier di questa giunzione. Gli effetti Seebeck e Peltier sono effetti reversibili, in contrasto con l'effetto Joule irreversibile. Sebbene gli effetti Seebeck e Peltier richiedano un collegamento tra gli elementi termoelementi, sono essenzialmente effetti a granellamento. Un ciclo elettrico chiuso in un termopare con effetto Peltier (Fig. 2b) può essere utilizzato come frigorifero quando il calore viene rimosso da una giunzione isolata e respinto dall'altra.
+$\pi$ è il coefficiente di Peltier di questa giunzione. Gli effetti Seebeck e Peltier sono effetti reversibili, a differenza dell'effetto Joule irreversibile. Sebbene gli effetti Seebeck e Peltier richiedano giunzioni tra i termoelementi, essi sono essenzialmente effetti di massa. Un ciclo elettrico chiuso in un termocoppia con l'effetto Peltier (Fig. 2b) può essere utilizzato come frigorifero quando il calore viene sottratto da una giunzione isolata e ceduto all'altra.
 
-Per semplicità, la radiazione di calore, la circolazione, la conduzione attraverso l'ambiente circostante sono considerate trascurabili, e la corrente di calore dovrebbe essere all'interno del termopare e alla fonte di calore e al dissipatore di calore.
+Per semplicità, si considerano trascurabili la radiazione termica, la circolazione e la conduzione attraverso l'ambiente circostante; inoltre, si suppone che il flusso termico sia all'interno del termocoppia e sia presente presso la sorgente di calore e il dissipatore di calore.
 
 ![[APhO_2018_theory_Q3_p2_f2.png]]
 
-> **Figura 2.** (a) Giunzioni dirette; (b) Giunzioni attraverso un materiale intermedio C.
+> **Figura 2.** (a) Giunzioni dirette; (b) giunzioni tramite un materiale intermedio C.
 
-Per il calcolo numerico, i dati sulle proprietà termiche ed elettriche dei materiali e della termoparta studiata in questo problema sono riportati nelle tabelle 1 e 2.
+I dati relativi alle proprietà termiche ed elettriche dei materiali e al termocoppia esaminati in questo problema sono riportati nelle Tabelle 1 e 2 per il calcolo numerico.
 
-| Name | Material | Resistivity $\rho$ ($\Omega\cdot$m) | Thermal conductivity $k$ (W$\cdot$m$^{-1}\cdot$K$^{-1}$) |
+| Nome | Materiale | Resistività $\rho$ ($\Omega\cdot$m) | Conduttività termica $k$ (W$\cdot$m$^{-1}\cdot$K$^{-1}$) |
 |------|----------|-------------------------------------|---------------------------------------------------------|
 | A | Bi$_2$Te$_{2.7}$Se$_{0.3}$ | $1.0 \times 10^{-5}$ | 1.4 |
 | B | Bi$_{0.5}$Sb$_{1.5}$Te$_3$ | $1.0 \times 10^{-5}$ | 1.4 |
 
-> **Tabella 1:** Parametri dei materiali utilizzati nella termoparta (a temperatura ambiente)
+> **Tabella 1:** Parametri dei materiali utilizzati nel termocoppia (a temperatura ambiente)
 
-| Thermocouple AB | Length (m) | Seebeck's coefficient $\alpha$ ($\mu$V$\cdot$K$^{-1}$) |
+| Termocoppia AB | Lunghezza (m) | Coefficiente di Seebeck $\alpha$ ($\mu$V$\cdot$K$^{-1}$) |
 |-----------------|------------|--------------------------------------------------------|
 |  | 0.02 | 420 |
 
-> **Tabella 2:** Parametri della termopoppia.
+> **Tabella 2:** Parametri del termocoppia.
 
 ### A. Trasferimento di calore e generatore termoelettrico
 
-#### A1. Trasferimento di calore in una barra di conduttore omogenea
+#### A1. Trasferimento di calore in una barra conduttrice omogenea
 
-Un corrente elettrica $I$ (Figura 3) scorre lungo una barra di conduttore omogenea con lunghezza $L$, resistività $\rho$, conducibilità termica $k$. Le due estremità della barra sono situate alle coordinate $x = 0$ e $x = L$ nell'asse OX. La temperatura a $x = 0$ è $T_1$, a $x = L$ è $T_2$ ($T_1 > T_2$), entrambe le temperature sono mantenute costanti.
+Una corrente elettrica $I$ (Figura 3) scorre lungo una barra conduttrice omogenea di lunghezza $L$, resistività $\rho$ e conducibilità termica $k$. Le due estremità della barra si trovano alle coordinate $x = 0$ e $x = L$ sull'asse OX. La temperatura in $x = 0$ è $T_1$, in $x = L$ è $T_2$ ($T_1 > T_2$); entrambe le temperature sono mantenute costanti.
 
 ![[APhO_2018_theory_Q3_p3_f3.png]]
 
 > **Figura 3**
 
-La corrente termico $q(x)$ (la quantità di calore trasferita per sezione perpendicolare per unità di tempo) che scorre nella barra è descritta dalla legge di Fourier
+La corrente termica $q(x)$ (la quantità di calore trasferita attraverso una sezione trasversale perpendicolare all'unità di tempo) che fluisce nella barra è descritta dalla legge di Fourier
 
 $$
 q(x) = -kS\frac{dT(x)}{dx} \tag{3}
 $$
 
-Qui $k$ è la conducibilità termica e $S$ è l'area trasversale della barra.
+Qui $k$ è la conduttività termica, e $S$ è l'area della sezione trasversale della barra.
 
-**A1.1** *(0,75pt) * Trova la distribuzione della temperatura $T(x)$ quando $x$ varia lungo la barra allo stato di stabilità, purché non si perda calore per l'ambiente circostante.
-Suggerimento: l'equazione $\dfrac{d^2T(x)}{dx^2} = a$ ha la soluzione $T(x) = \dfrac{1}{2}ax^2 + C_1 x + C_2$, dove $C_1$ e $C_2$ sono derivate dalle condizioni di confine.
+**A1.1** *(0.75 pt)* Determina la distribuzione della temperatura $T(x)$ quando $x$ varia lungo la barra in regime stazionario, supponendo che non vi siano perdite di calore verso l'ambiente circostante. Suggerimento: l'equazione $\dfrac{d^2T(x)}{dx^2} = a$ ammette la soluzione $T(x) = \dfrac{1}{2}ax^2 + C_1 x + C_2$, dove $C_1$ e $C_2$ derivano dalle condizioni al contorno.
 
-**A1.2** *(1.0pt) * Trova la corrente termico $q(x)$ rispettivamente nei punti $x$ e $q(0)$, $q(L)$ alle due estremità.
+**A1.2** *(1.0pt)* Determina il flusso termico $q(x)$ nel punto $x$ e $q(0)$, $q(L)$ alle due estremità, rispettivamente.
 
-#### A2. Relazione tra i coefficienti Peltier e Seebeck
+#### A2. Relazione tra i coefficienti di Peltier e di Seebeck
 
-La relazione tra i coefficienti Peltier e Seebeck per tutte le temperature è generalmente dimostrata nella termodinamica. Qui, questa relazione è derivata per il caso particolare in cui la termoparta è costituita da materiali conduttori A e B (Fig. 1b) con il coefficiente Seebeck $\alpha$ e una resistività sufficientemente piccola da poter trascurare l'effetto Joule. I coefficienti di Peltier alle giunzioni calde (temperatura $T_1$) e fredde (temperatura $T_2$) sono rispettivamente $\pi_1$ e $\pi_2$. Durante il processo elettrico, il gas elettronico nel termopare esegue un ciclo termodinamico ideale.
+La relazione tra i coefficienti di Peltier e di Seebeck per l'intero intervallo di temperature è generalmente dimostrata in termodinamica. Qui, tale relazione viene ricavata per il caso particolare in cui il termocoppia è costituita dai materiali conduttori A e B (Fig. 1b), con coefficiente di Seebeck $\alpha$ e resistività sufficientemente piccola da consentire di trascurare l'effetto Joule. I coefficienti di Peltier alle giunzioni calda (temperatura $T_1$) e fredda (temperatura $T_2$) sono rispettivamente $\pi_1$ e $\pi_2$. Durante il processo elettrico, il gas elettronico nella termocoppia compie un ciclo termodinamico ideale.
 
-**A2.1** *(0.25pt) * Trova l'espressione della corrente di calore ricevuta dal gas elettronico dalla fonte di calore con temperatura $T_1$.
+**A2.1** *(0.25 pt)* Trova l'espressione per il flusso termico ricevuto dal gas di elettroni dalla sorgente termica a temperatura $T_1$.
 
-**A2.2** *(0.25pt) * Trova l'espressione della corrente termica trasferita dal gas elettronico al dissipatore termico a temperatura $T_2$.
+**A2.2** *(0.25 pt)* Trova l'espressione per il flusso termico trasferito dal gas di elettroni al dissipatore termico a temperatura $T_2$.
 
-**A2.3** *(0,5pt) * Trova la potenza elettrica netta prodotta dal gas elettronico se il coefficiente Seebeck è $\alpha$.
+**A2.3** *(0.5 pt)* Determina la potenza elettrica netta prodotta dal gas di elettroni se il coefficiente di Seebeck è $\alpha$.
 
-**A2.4** *(0,5pt) * Esprimere il coefficiente Peltier $\pi$ in una giunzione in termini del coefficiente Seebeck $\alpha$ e della temperatura $T$ della giunzione.
+**A2.4** *(0.5 pt)* Esprimi il coefficiente di Peltier $\pi$ in una giunzione in funzione del coefficiente di Seebeck $\alpha$ e della temperatura $T$ della giunzione.
 
 #### A3. Generatore termoelettrico
 
 ![[APhO_2018_theory_Q3_p4_f4.png]]
 
-> **Figura 4.** Generatore termoelettrico. (1) Fonte di calore (temperatura $T_1$); (2) Sciacquatore di calore (temperatura $T_2$).
+> **Figura 4.** Generatore termoelettrico. (1) Fonte di calore (temperatura $T_1$); (2) Sink di calore (temperatura $T_2$).
 
-In seguito il coefficiente Peltier $\pi$ è considerato uguale a $\alpha T$ per tutte le temperature e deve essere preso in considerazione il calore di Joule.
+In seguito, il coefficiente Peltier $\pi$ si considera uguale a $\alpha T$ per tutte le temperature, e il calore Joule deve essere preso in considerazione.
 
-Il termocoppello costituito da due barre di conduttori A e B di uguale lunghezza $L$ è utilizzato come generatore termoelettrico (Fig. 4). I parametri delle barre A e B sono: aree di sezione trasversale $S_A$, $S_B$; resistenze $\rho_A$, $\rho_B$; conductività termica $k_A$, $k_B$. Le estremità inferiori delle barre A e B sono collegate ad un carico di resistenza $R_L$. I parametri della termoparta sono: $\alpha$ il coefficiente di Seebeck, $R = \dfrac{\rho_A L}{S_A} + \dfrac{\rho_B L}{S_B}$ la resistenza interna, $K = \dfrac{k_A S_A}{L} + \dfrac{k_B S_B}{L}$ la conduttività termica. La parte superiore della termoparta calda (la parte inferiore del termoparta freddo) è mantenuta a temperature $T_1$ ($T_2$) e $T_1 > T_2$. Indicare $q_1$ come potenza termica presa dalla fonte di calore a temperatura $T_1$, $q_2$ come potenza termica trasferita al serbatoio a temperatura $T_2$ dalla termocoppia.
+Il termocoppia costituita da due barre conduttrici A e B di uguale lunghezza $L$ viene utilizzata come generatore termoelettrico (Fig. 4). I parametri delle barre A e B sono: aree della sezione trasversale $S_A$, $S_B$; resistività $\rho_A$, $\rho_B$; conducibilità termica $k_A$, $k_B$. Le estremità inferiori delle barre A e B sono collegate a un carico di resistenza $R_L$. I parametri della termocoppia sono: $\alpha$ il coefficiente di Seebeck, $R = \dfrac{\rho_A L}{S_A} + \dfrac{\rho_B L}{S_B}$ la resistenza interna, $K = \dfrac{k_A S_A}{L} + \dfrac{k_B S_B}{L}$ la conduttanza termica. L'estremità superiore calda (l'estremità inferiore fredda) della termocoppia è mantenuta alla temperatura $T_1$ ($T_2$) e $T_1 > T_2$. Si indichi con $q_1$ la potenza termica prelevata dalla sorgente di calore a temperatura $T_1$, e con $q_2$ la potenza termica trasferita dal termocoppia al dissipatore di calore a temperatura $T_2$.
 
-**A3.1** *(0,5pt) * Trova le espressioni di $q_1$, $q_2$ in termini di parametri di termopare $\alpha$, $K$, $R$, temperature $T_1$, $T_2$ e corrente $I$.
+**A3.1** *(0.5 pt)* Determina le espressioni per $q_1$ e $q_2$ in funzione dei parametri del termocoppia $\alpha$, $K$, $R$, delle temperature $T_1$, $T_2$ e della corrente $I$.
 
-L'efficienza del generatore termoelettrico è definita come $\eta = \dfrac{P_L}{q_1}$, dove $P_L$ è la potenza elettrica del carico. Il rapporto tra il carico e le resistenze interne della termoparta è indicato come $m = \dfrac{R_L}{R}$.
+L'efficienza del generatore termoelettrico è definita come $\eta = \dfrac{P_L}{q_1}$, dove $P_L$ è la potenza elettrica del carico. Il rapporto tra il carico e le resistenze interne del termocoppia è indicato con $m = \dfrac{R_L}{R}$.
 
-**A3.2** *(0.75pt) * Trova l'espressione per l'efficienza $\eta$ in termini di parametri del termoparte $\alpha$, $K$, $R$, le temperature $T_1$, $T_2$ e il rapporto di resistenza $m$.
+**A3.2** *(0.75 pt)* Determina l'espressione per l'efficienza $\eta$ in funzione dei parametri del termocoppia $\alpha$, $K$, $R$, delle temperature $T_1$, $T_2$ e del rapporto di resistenza $m$.
 
-Per determinare l'efficienza dei generatori termoelettrici, sono necessarie le seguenti proprietà del termopare: bassa resistenza elettrica per ridurre al minimo il riscaldamento di Joule, bassa conducibilità termica per trattenere il calore alle giunzioni e mantenere un grande gradiente di temperatura. Queste tre proprietà sono riunite in una quantità $Z = \dfrac{\alpha^2}{KR}$, che viene chiamata la figura di merito della termopara.
+Per determinare l'efficienza dei generatori termoelettrici, sono necessarie le seguenti proprietà della termocoppia: una bassa resistenza elettrica per minimizzare il riscaldamento jouleano, una bassa conducibilità termica per trattenere il calore alle giunzioni e il mantenimento di un ampio gradiente di temperatura. Queste tre proprietà vengono riunite in una sola grandezza, $Z = \dfrac{\alpha^2}{KR}$, che viene denominata figura di merito della termocoppia.
 
-**A3.3** *(0.25pt) * Trova l'espressione per l'efficienza in termini di $Z$, l'efficienza ideale del ciclo Carnot $\eta_c = \dfrac{T_1 - T_2}{T_1}$, $T_1$ e $m$.
+**A3.3** *(0.25 pt)* Trova l'espressione per l'efficienza in funzione di $Z$, dell'efficienza ideale del ciclo di Carnot $\eta_c = \dfrac{T_1 - T_2}{T_1}$, di $T_1$ e di $m$.
 
 #### A4. L'efficienza massima
 
-L'efficienza della termopoppia è pari a $\eta_P$ quando la potenza elettrica del carico raggiunge il valore massimo, $P_L = P_{max}$.
+L'efficienza del termocoppia è pari a $\eta_P$ quando la potenza elettrica del carico assume il valore massimo, $P_L = P_{max}$.
 
-**A4.1** *(0.25pt) * Trova l'espressione per il $\eta_P$ in termini di figura di merito $Z$, $T_1$ e $T_2$.
+**A4.1** *(0.25pt)* Trova l'espressione per il $\eta_P$ in funzione del parametro di merito $Z$, $T_1$ e $T_2$.
 
-L'efficienza è massima $\eta = \eta_{max}$ quando il rapporto di resistenza $m$ assume un certo valore indicato da $M$.
+L'efficienza è massima $\eta = \eta_{max}$ quando il rapporto di resistenza $m$ assume un certo valore indicato con $M$.
 
-**A4.2** *(0.75pt) * Trova l'espressione per $M$ in termini di $T_1$, $T_2$ e $Z$.
+**A4.2** *(0.75 pt)* Trova l'espressione per $M$ in funzione di $T_1$, $T_2$ e $Z$.
 
-**A4.3** *(0.25pt) * Esprimere l'efficienza massima $\eta_{max}$ tramite $T_1$, $T_2$, $Z$ e $M$.
+**A4.3** *(0.25pt)* Esprimi l'efficienza massima $\eta_{max}$ tramite $T_1$, $T_2$, $Z$ e $M$.
 
-#### A5. Il valore massimo del merito
+#### A5. Il valore di merito massimo
 
-L'aumento della cifra di merito del termopare conduce ad un aumento dell'efficienza del generatore termoelettrico. In pratica, le aree di sezione trasversale $S_A$, $S_B$ delle barre del termoparte sono scelte in modo che la figura di merito del termoparte abbia un valore massimo $Z = Z_m$.
+Aumentando il fattore di merito del termocoppia, si ottiene un aumento dell'efficienza del generatore termoelettrico. In pratica, le aree della sezione trasversale $S_A$, $S_B$ delle aste del termocoppia vengono scelte in modo che il fattore di merito del termocoppia abbia il valore massimo $Z = Z_m$.
 
-**A5.1** *(0,5pt) * Derivare l'espressione per il rapporto tra le superfici di sezione trasversale $\dfrac{S_A}{S_B}$ delle barre in termini di $\rho_A$, $\rho_B$, $k_A$, $k_B$ quando la figura di merito della termopara è massima.
+**A5.1** *(0.5 pt)* Deriva l'espressione del rapporto tra le aree della sezione trasversale $\dfrac{S_A}{S_B}$ delle barre in funzione di $\rho_A$, $\rho_B$, $k_A$, $k_B$ quando il merito del termocoppia è massimo.
 
-**A5.2** *(0.25pt) * Esprimere la cifra massima di merito $Z_m$ in termini di $\alpha$, $\rho_A$, $\rho_B$, $k_A$, $k_B$.
+**A5.2** *(0.25pt)* Esprimi il valore massimo del merito $Z_m$ in funzione di $\alpha$, $\rho_A$, $\rho_B$, $k_A$, $k_B$.
 
 #### A6. L'efficienza ottimale
 
-L'efficienza ottimale $\eta_{opt}$ del generatore termoelettrico è definita come l'efficienza quando la potenza elettrica al carico e la figura di merito sono entrambi al massimo. La fonte di calore caldo e il lavandino di calore freddo sono mantenuti rispettivamente a temperature $T_1 = 423$ K e $T_2 = 303$ K.
+L'efficienza ottimale $\eta_{opt}$ del generatore termoelettrico è definita come l'efficienza nel caso in cui sia la potenza elettrica a carico sia il coefficiente di merito raggiungano i valori massimi. La sorgente di calore calda e il dissipatore di calore freddo sono mantenuti alle temperature di $T_1 = 423$ K e $T_2 = 303$ K, rispettivamente.
 
-**A6.1** *(0,5pt) * Trova il valore numerico $\eta_{opt}$ del generatore termoelettrico realizzato con materiali con i parametri indicati nella tabella 1 e confrontale con l'efficienza ideale $\eta_c$.
+**A6.1** *(0.5 pt)* Determinare il valore numerico $\eta_{opt}$ del generatore termoelettrico realizzato con materiali i cui parametri sono riportati nella Tabella 1, e confrontarlo con l'efficienza ideale $\eta_c$.
 
-**A6.2** *(0.25pt) * Trova il valore numerico dell'efficienza massima $\eta_{max}$ del generatore termoelettrico realizzato con determinati materiali.
+**A6.2** *(0.25 pt)* Determina il valore numerico dell'efficienza massima $\eta_{max}$ del generatore termoelettrico realizzato con i materiali dati.
 
 ### B. Frigorifero termoelettrico
 
-Il termopare con i parametri $\alpha$, $K$, $R$ indicati nella domanda A3 è utilizzato come frigorifero termoelettrico e descritto nella figura. 5.
+Il termocoppia con i parametri $\alpha$, $K$, $R$ indicati nella domanda A3 viene utilizzata come frigorifero termoelettrico ed è descritta nella Fig. 5.
 
-#### B1. Potenza di raffreddamento e differenza massima di temperatura
+#### B1. La potenza frigorifera e la differenza di temperatura massima
 
-L'estremità superiore della termoparta è una fonte di calore con temperatura iniziale $T_1$. È termicamente isolato dall'ambiente circostante e deve essere raffreddato. Le estremità inferiori della termocoppia, le barre A e B sono collegate a una batteria e sono a temperatura $T_2$ del disipadore termico. Il senso della corrente elettrica è scelto in modo che il calore di Peltier sia assorbito nella giunzione superiore e rilasciato al dissipatore di calore nella giunzione inferiore.
+L'estremità superiore del termocoppia è una sorgente di calore con temperatura iniziale $T_1$. È termicamente isolata dall'ambiente circostante e deve essere raffreddata. Le estremità inferiori del termocoppia, le barre A e B, sono collegate a una batteria e si trovano alla temperatura $T_2$ del dissipatore di calore. Il verso della corrente elettrica è scelto in modo che il calore di Peltier venga assorbito nella giunzione superiore e ceduto al dissipatore di calore nella giunzione inferiore.
 
 ![[APhO_2018_theory_Q3_p6_f5.png]]
 
-> **Figura 5.** frigorifero termoelettrico. (1) Fonte di calore isolata (temperatura $T_1$); (2) Sciacquatore di calore (temperatura $T_2$).
+> **Figura 5.** Frigorifero termoelettrico. (1) Sorgente di calore isolata (temperatura $T_1$); (2) Sink termico (temperatura $T_2$).
 
-**B1.1** *(0,25pt) * Trova l'espressione per la potenza di raffreddamento $q_C$ (correnti di corrente di calore dalla fonte di calore alle barre dei termopari) in termini di parametri del termopari $\alpha$, $K$, $R$ e $T_1$, $T_2$, $I$.
+**B1.1** *(0.25 pt)* Trovare l'espressione della potenza di raffreddamento $q_C$ (il flusso termico scorre dalla sorgente di calore verso le barre dei termocoppie) in funzione dei parametri del termocoppia $\alpha$, $K$, $R$ e $T_1$, $T_2$, $I$.
 
-**B1.2** *(0,5pt) * Trova l'espressione per la differenza massima di temperatura $\Delta T_{max} = T_2 - T_{1\,min}$ in termini della figura di merito $Z$ della termoparta e della temperatura più bassa della fonte di calore isolata $T_{1\,min}$.
+**B1.2** *(0.5 pt)* Determina l'espressione per la differenza di temperatura massima $\Delta T_{max} = T_2 - T_{1\,min}$ in funzione del parametro di merito $Z$ della termocoppia e della temperatura più bassa della sorgente di calore isolata $T_{1\,min}$.
 
-#### B2. La corrente di lavoro
+#### B2. La corrente di funzionamento
 
-Per il frigorifero si utilizza la termoparta realizzata con materiali A e B con il miglior valore di valore $Z_m$ della parte A.
+Il termocoppia realizzata con i materiali A e B, che presenta il miglior valore del coefficiente di merito $Z_m$ riscontrato nella parte A, viene utilizzata per il frigorifero.
 
-**B2.1** *(0,25pt) * Calcolare il valore numerico della temperatura minima della fonte di calore isolata $T_{1\,min}$ se la temperatura del disipadore di calore è $T_2 = 300$ K.
+**B2.1** *(0.25pt)* Calcolare il valore numerico della temperatura minima della sorgente di calore isolata $T_{1\,min}$ se la temperatura del dissipatore di calore è $T_2 = 300$ K.
 
-**B2.2** *(0,5pt) * Calcolare l'intensità di corrente di lavoro $I_w$ del frigorifero termoelettrico quando la temperatura della fonte di calore è al valore minimo $T_{1\,min}$ e la temperatura del disipadore di calore $T_2 = 300$ K. Per semplificazione, le aree di sezione trasversale delle barre sono prese come uguali, $S_A = S_B = 10^{-4}\,$m$^2$.
+**B2.2** *(0.5 pt)* Calcolare l'intensità di corrente di funzionamento $I_w$ del frigorifero termoelettrico quando la temperatura della sorgente di calore è pari al valore minimo $T_{1\,min}$ e la temperatura del dissipatore di calore è $T_2 = 300$ K. Per semplicità, si assume che le aree della sezione trasversale delle barre siano uguali, $S_A = S_B = 10^{-4}\,$m$^2$.
 
-#### B3. Il coefficiente di prestazioni
+#### B3. Il coefficiente di prestazione
 
-Quando la differenza di temperatura è inferiore al suo valore massimo $\Delta T_{max}$, il coefficiente di prestazioni $\beta$ viene solitamente utilizzato per valutare le prestazioni del frigorifero termoelettrico. $\beta = \dfrac{q_C}{P}$, dove $P$ è la potenza elettrica fornita.
+Quando la differenza di temperatura è inferiore al suo valore massimo $\Delta T_{max}$, il coefficiente di prestazione $\beta$ viene di solito utilizzato per valutare le prestazioni del frigorifero termoelettrico. $\beta = \dfrac{q_C}{P}$, dove $P$ è la potenza elettrica fornita.
 
-**B3.1** *(0,5pt) * Trova l'espressione per il coefficiente di prestazione $\beta$ in termini di parametri $\alpha$, $K$, $R$ della termopoppia e $T_1$, $T_2$, $I$.
+**B3.1** *(0.5 pt)* Determina l'espressione per il coefficiente di prestazione $\beta$ in funzione dei parametri $\alpha$, $K$, $R$ del termocoppia e $T_1$, $T_2$, $I$.
 
-Quando il coefficiente di prestazione ha il suo valore massimo $\beta_{max}$, l'intensità di corrente è $I_\beta$.
+Quando il coefficiente di prestazione raggiunge il suo valore massimo $\beta_{max}$, l'intensità di corrente è $I_\beta$.
 
-**B3.2** *(0.25pt) * Trova l'espressione per $I_\beta$ in termini di parametri $\alpha$, $Z$, $R$ della termoparta e temperature $T_1$, $T_2$.
+**B3.2** *(0.25pt)* Trovare l'espressione per $I_\beta$ in funzione dei parametri $\alpha$, $Z$, $R$ della termocoppia e delle temperature $T_1$, $T_2$.
 
-**B3.3** *(0.25pt) * Trova l'espressione per il coefficiente massimo di prestazione $\beta_{max}$.
+**B3.3** *(0.25pt)* Trova l'espressione per il coefficiente di prestazione massimo $\beta_{max}$.
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1cb_ymnAaKPIU2euPa5xcJ5cNqlTO3vO4/view)
 

@@ -84,60 +84,16 @@ conservazione del momento angolare.
 
 <div class="qlang-split" data-lang="en"></div>
 
-1. Preserving the moment of angular momentum.
- Sia $L_1$ il momento angolare del sistema Terra-Luna adesso, cioè in questo momento di
-Time is running out. Si facciano, ora, le seguenti assunzioni: i) $L_1$ si ottiene dalla soma del momento
-angle of rotation of the earth on itself and that of the moon's rotation
-(ii) the Moon's orbit is circular and the Moon itself may be
-(iii) the axis of rotation of the Earth and that of the Earth's revolution
-The moons around the Earth are parallel and perpendicular to the plane of the lunar orbit;
-To simplify the calculations, the moon's circular motion is around the center of the Earth.
-And not around the mass center. In the whole problem, in all the moments of inertia,
-force moments and angular moments are defined relative to the Earth's axis;
-The influence of the sun is neglected.
-1a
-It takes the formula that it expresses now, that is, at this moment in time,
-the total angular moment of the Earth-Moon system. Express the result in
-Function: (a) the moment of inertia, $I_E$, of the Earth; (b) the velocity
-angular, $\omega_{E1}$, of the Earth at this time;
-The Moon's motion, $I_{M1}$, at this time, relative to the axis
-(d) the angular velocity of the Moon, $\omega_{M1}$, in this
-I'm going to take a moment.
-0.2
-Figure two. The gravitational pull of the Moon produces two tidal highs that
-They appear as two swellings on the Earth's surface. The
-Earth rotation, the line connecting the two tidal peaks passing through the
-The center of the Earth doesn't even pass through the center of the Moon. The fact that the line
-The first is the tidal peak and the one that passes through the centers of Earth and Moon.
-The momentum of a force that is caused by the transfer of the
-angular momentum from the rotational motion of the Earth on itself to the motion of the Moon
-around the Earth. The drawing is not in scale.
-The angular momentum transfer process will end when the period of
-The rotation of the Earth and the period of revolution of the Moon around the Earth will be
-They're the same. At that point the two tidal peaks will be aligned with the centres of the
-Earth and the Moon and the moment of the forces will be null.
-1b
-It takes the formula that expresses the final total angular moment of the
-The Earth-Moon system, $L_2$, when it comes to ceasing, that is, the transfer of the Earth's magnetic field to the Earth.
-It's the corner time. The assumptions to be made in developing the calculation are the following:
-the same as those indicated before Question 1a. Express the result in a function:
-del momento d’inerzia della Terra, $I_E$; b) della velocità angolare, $\omega_2$,
-of the Earth in its rotation and of the Moon in its rotation around it.
-(c) the final moment of inertia of the Moon, $I_{M2}$.
-0.2
-1c
-By ignoring the contribution of the Earth's rotation to the angular momentum
-The final total is the formula which, in this situation, expresses the
-The time of the angle is preserved.
-0.3
+1. Conservation of angular momentum.
+Let $L_1$ be the angular momentum of the Earth-Moon system now, that is, at this instant in time. Let the following assumptions now be made: i) $L_1$ is obtained by summing the angular momentum of the Earth's rotation on its own axis and that of the Moon's rotation around the Earth; ii) the Moon's orbit is circular, and the Moon itself can be regarded as a point mass; iii) the Earth's axis of rotation and the Moon's axis of revolution around the Earth are parallel and perpendicular to the plane of the Moon's orbit; iv) to simplify the calculations, the Moon's circular motion takes place around the Earth's center and not around the center of mass. Throughout the problem, all moments of inertia, moments of forces, and angular momenta are defined with respect to the Earth's axis; v) the influence of the Sun is neglected. 1a Derive the formula expressing, now—that is, at this instant in time—the total angular momentum of the Earth-Moon system. Express the result in terms of: a) the moment of inertia, $I_E$, of the Earth; b) the angular velocity, $\omega_{E1}$, of the Earth at this instant in time; c) the moment of inertia of the Moon, $I_{M1}$, at this instant in time, with respect to the Earth's axis of rotation; d) the angular velocity of the Moon, $\omega_{M1}$, at this instant in time. 0.2 Figure 2. The Moon's gravitational attraction produces two tidal maxima that appear as two bulges on the Earth's surface. Due to the Earth's rotation, the line joining the two tidal maxima and passing through the Earth's center does not also pass through the Moon's center. The fact that the line joining the tidal maxima and the line passing through the centers of the Earth and the Moon are not coincident gives rise to a moment of a force that is the cause of the transfer of angular momentum from the Earth's rotation on its own axis to the Moon's motion around the Earth. The drawing is not to scale. The process of angular momentum transfer will end when the Earth's rotation period and the Moon's period of revolution around the Earth are equal. At that moment, the two tidal maxima will be aligned with the centers of the Earth and the Moon, and the moment of the forces will be zero. 1b Derive the formula expressing the final total angular momentum of the Earth-Moon system, $L_2$, when the transfer of angular momentum comes to an end—that is, ceases. The assumptions to be made in order to carry out the calculation are the same as those specified before question 1a. Express the result as a function of: a) the Earth's moment of inertia, $I_E$; b) the angular velocity, $\omega_2$, of the Earth in its rotation on its own axis and of the Moon in its rotation around the Earth; c) the Moon's final moment of inertia, $I_{M2}$. 0.2 1c Neglecting the contribution of the Earth's rotation to the total final angular momentum, derive the formula that expresses the conservation of angular momentum in this situation. 0.3
 
 <!--fig:start-->
-**p.1** — Raggio laser puntato verso osservatorio
+**p.1** — Laser beam directed toward the observatory
 ![[_attachments/problema teorico 1/problema teorico 1_p1_f1.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.2** — Attrazione gravitazionale e rigonfiamenti di marea
+**p.2** — Gravitational attraction and tidal bulges
 ![[_attachments/problema teorico 1/problema teorico 1_p2_f2.png]]
 <!--fig:end-->
 
@@ -297,6 +253,10 @@ Calculate the numerical value of the ratio between the final angular momenta of 
 ![[_attachments/problema teorico 1/problema teorico 1_p4_f3.png]]
 <!--fig:end-->
 
+**Topic:** [[Rotational Dynamics]], [[Gravitation]], [[Newtonian Mechanics]]
+**Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Significant Figures (competenza)|Significant Figures]]
+**Objects:** [[Planet (object)|Planet]], [[Satellite (object)|Satellite]]
 **Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/16QG-pgXnrzlEs6fq75ownHVG_Dl8HU-8/view)
 
 
@@ -422,6 +382,10 @@ Find by how much the Earth's angular velocity $\omega_{E1}$ decreases over one y
 ![[_attachments/problema teorico 1/problema teorico 1_p5_f4.png]]
 <!--fig:end-->
 
+**Topic:** [[Rotational Dynamics]], [[Gravitation]], [[Newtonian Mechanics]]
+**Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Planet (object)|Planet]], [[Satellite (object)|Satellite]]
 **Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/16QG-pgXnrzlEs6fq75ownHVG_Dl8HU-8/view)
 
 
@@ -475,27 +439,12 @@ mel momento di moto attuale.
 
 <div class="qlang-split" data-lang="en"></div>
 
-4. Where is the missing mechanical energy in the balance?
+4. Where is the mechanical energy missing from the balance?
+While the angular momentum of the system is conserved, the total mechanical energy (the sum of the rotational and gravitational energies) does not remain constant. This aspect of the problem is analyzed in this section. 4a Derive an expression for the total mechanical energy, E, (rotational and gravitational) of the Earth-Moon system at the present instant of the motion. Express the result solely in terms of $I_E$, $\omega_{E1}$, $M_M$, $M_E$, $D_1$, and $G$. 0.4 4b Derive an expression for the change in energy $E$, $\Delta E$, in terms of the changes in $D_1$ and $\omega_{E1}$. Calculate the numerical value of $\Delta E$ over one year, using the changes in $D_1$ and $\omega_{E1}$ calculated in points 3g and 3h. 0.4 The next part of the problem makes it possible to verify that the decrease in mechanical energy is consistent with an estimate of the energy dissipated as heat in the tides that the Moon produces on Earth. In this estimate, it is assumed that the average rise in sea level due to the tide is 0.5 m—that is, that a layer of water of $h = 0.5\ \text{m}$ covers the entire surface of the Earth (for simplicity, it is assumed that the entire surface of the Earth is covered by water). Moreover, this occurs twice a day. It is also assumed that 10% of the gravitational energy is dissipated as heat generated by viscosity when the tide recedes. The density of water is $\rho_{water} = 10^3\ \text{kg/m}^3$, and the acceleration due to gravity at the Earth's surface is $g = 9.8\ \text{m/s}^2$. 4c What is the mass of this surface layer of water? 0.2 4d Calculate how much energy is dissipated over one year. Compare this value with the mechanical energy lost by the Earth-Moon system over one year at the present instant of the motion. 0.3
 
-While the angular momentum of the system is conserved, the total mechanical energy (the sum of rotational and gravitational energy) does not remain constant. This aspect of the problem is analyzed in this section.
-
-4a
-Derive an expression for the total mechanical energy, E (rotational and gravitational), of the Earth-Moon system at the current moment in time.
-Express the result solely in terms of $I_E$, $\omega_{E1}$, $M_M$, $M_E$, $D_1$, and $G$.
-0.4
-
-4b
-Derive an expression for the change in energy $E$, $\Delta E$, as a function of the changes in $D_1$ and $\omega_{E1}$. Calculate the numerical value of $\Delta E$ over one year, using the changes in $D_1$ and $\omega_{E1}$ computed in parts 3g and 3h.
-0.4
-
-The next part of the problem allows verifying that the decrease in mechanical energy is consistent with an estimate of the energy dissipated as heat by tides generated by the Moon on Earth. In this estimation, it is assumed that the average increase in sea level due to tides is 0.5 m, meaning a water layer of thickness $h = 0.5\ \text{m}$ covers the entire surface of Earth (for simplicity, it is assumed that the whole Earth's surface is covered by water). Moreover, this occurs twice per day. It is also assumed that 10% of the gravitational energy is dissipated as heat due to viscosity during tidal recession. The density of water is $\rho_{water} = 10^3\ \text{kg/m}^3$, and the acceleration due to gravity at Earth's surface is $g = 9.8\ \text{m/s}^2$.
-
-4c
-What is the mass of this surface layer of water?
-0.2
-4d
-
-Calculate how much energy is dissipated in one year. Compare this value with the mechanical energy lost by the Earth-Moon system in one year due to the current angular momentum.
-0.3
-
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/16QG-pgXnrzlEs6fq75ownHVG_Dl8HU-8/view)
+**Topic:** [[Conservation of Energy]], [[Rotational Dynamics]], [[Gravitation]]
+**Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Physical Modeling (metodo)|Physical Modeling]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Planet (object)|Planet]], [[Satellite (object)|Satellite]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1i1XKz8E4JFdtlEuapCb_VbdW8NvWN9hc/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/16QG-pgXnrzlEs6fq75ownHVG_Dl8HU-8/view)

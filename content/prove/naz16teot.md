@@ -38,7 +38,7 @@ Si consideri ora una situazione in cui la carrucola è sostituita da una ruota d
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]], [[Rotational Dynamics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Rope/String (object)|Rope/String]], [[Pulley (object)|Pulley]], [[Block (object)|Block]], [[Ball (object)|Ball]], [[Gear (object)|Gear]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Rope-String (object)|Rope/String]], [[Pulley (object)|Pulley]], [[Block (object)|Block]], [[Ball (object)|Ball]], [[Gear (object)|Gear]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/17x6b0O5ciOYVHuybh260vvRs4-dVEtJ2/view)
 **Risposta:** **1) serve un attrito A = m₁g = 8.34 N < A_max = µ_s Mg = 20.5 N: il sistema è in equilibrio · 2) Δt > 0.82 s: durata impossibile, il sistema non resta fermo · 3) V = m₂v/(m₁ + m₂ + M) = 0.554 m/s · 4) a = (m₁ + m₂ − µ_d M)g/(m₁ + m₂ + M) = −0.99 m s⁻² · 5) V′ = m₂v/(m₁ + m₂ + m₃/2 + M) = 0.510 m/s · 6) a′ = (m₁ + m₂ − µ_d M)g/(m₁ + m₂ + m₃/2 + M) = −0.91 m s⁻²**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1xwYBM9D1JxIqUwMxLnH9ouojs2QlYTSm/view)
@@ -69,8 +69,9 @@ The following table shows the number of units of the vehicle:
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]], [[Rotational Dynamics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Rope/String (object)|Rope/String]], [[Pulley (object)|Pulley]], [[Block (object)|Block]], [[Ball (object)|Ball]], [[Gear (object)|Gear]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Rope-String (object)|Rope/String]], [[Pulley (object)|Pulley]], [[Block (object)|Block]], [[Ball (object)|Ball]], [[Gear (object)|Gear]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/17x6b0O5ciOYVHuybh260vvRs4-dVEtJ2/view)
+**Answer:** **1) it needs friction A = m₁g = 8.34 N < A_max = µ_s Mg = 20.5 N: the system is in equilibrium · 2) Δt > 0.82 s: impossible duration, the system cannot stay at rest · 3) V = m₂v/(m₁ + m₂ + M) = 0.554 m/s · 4) a = (m₁ + m₂ − µ_d M)g/(m₁ + m₂ + M) = −0.99 m s⁻² · 5) V′ = m₂v/(m₁ + m₂ + m₃/2 + M) = 0.510 m/s · 6) a′ = (m₁ + m₂ − µ_d M)g/(m₁ + m₂ + m₃/2 + M) = −0.91 m s⁻²**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1xwYBM9D1JxIqUwMxLnH9ouojs2QlYTSm/view)
 
 
@@ -145,6 +146,7 @@ In the presence of a non-zero moment of force, the angular moment $L$ of the ele
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Solenoid (object)|Solenoid]], [[Wire (object)|Wire]], [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/17x6b0O5ciOYVHuybh260vvRs4-dVEtJ2/view)
+**Answer:** **1) B_int = µ₀nI, Φ_int = πµ₀R²nI · 2) Φ_ext = −Φ_int = −πµ₀R²nI · 3) F = −e v × B; planar trajectory, in the median plane · 4) proof · 5) dL = −erB_ext(r) dr = (e/2π) dΦ · 6) L(P) = µ₀R²enI_min/2 · 7) I_min = 2mv₀/(µ₀enR)**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1xwYBM9D1JxIqUwMxLnH9ouojs2QlYTSm/view)
 
 
@@ -181,7 +183,7 @@ Per rendere reversibile il processo di termalizzazione, con delle opportune modi
 **Topic:** [[Thermodynamics]], [[Circuits]], [[Kinetic Theory]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[Differential Equations (metodo)|Differential Equations]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]], [[Resistor (object)|Resistor]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/17x6b0O5ciOYVHuybh260vvRs4-dVEtJ2/view)
 **Risposta:** **1) W_r = ℰ²/r, T₁ = T₀ + 2ℰ²Δt/(3Rnr) · 2) W_d,max = (kℓ²/d)·2ℰ²Δt/(3Rnr) · 3) k ≪ 3Rnd/(2ℓ²Δt) · 4) F_b = ℰ²Δt/(3hr) · 5) T_eq = (T₀ + T₁)/2 · 6) ΔS = (3nR/2) ln((T₀ + T₁)²/(4T₀T₁)) > 0 · 7) parte del calore ceduto dal gas caldo diventa lavoro, quindi l'energia finale del gas è minore · 8) T_rev = √(T₀T₁)**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1xwYBM9D1JxIqUwMxLnH9ouojs2QlYTSm/view)
@@ -189,32 +191,19 @@ Per rendere reversibile il processo di termalizzazione, con delle opportune modi
 
 <div class="qlang-split" data-lang="en"></div>
 
-P3 Heat and cooling  100 points
+P3 Heat and Cool — 100 Points
 
-The inside of a container with insulating walls in a square section is $2h + d$ long. A movable set of a square side shape $\ell$ and thickness $d$ may be rotated to divide the container into two equal parts at a constant rate.
-The container is inserted $2n$ moles of helium at $T_0$ temperature and the set is then slowly lowered and fixed with the block shown in the figure; in this one an electrical resistance $r$ is also reported schematically, the real geometry of which is such that the gas contained in the right chamber can be heated evenly; the volume occupied by the resistance can be ignored. The thermal capacity of the heating element and the seating is negligible.
-NOTE  Please note that the resistance symbol $r$ is not to be confused with the perfect gas constant capital $R$.
-The electrical circuit is connected to an electrical generator. $\mathcal{E}$ for a short time $\Delta t$. The assumption is that the septum is a good thermal insulator between the two chambers at this time; in other words, the heat conduction coefficient $k$ of the septum is small but not negligible over long periods.
-1. To obtain the $W_r$ power output from the heater and to calculate the gas temperature $T_1$ at the end of the heating.
-2. Find the expression of the maximum value of the power $W_d$ dispersed through the sept during heating.
-3. From the comparison of the two powers, determine the condition which must satisfy the conduction coefficient $k$ of the material with which the sexting is made in order for the assumption that it constitutes a good thermal insulator to be valid.
-4. In terms of the given quantities, express the force that the block must exert on the set when the heating element is turned off.
-Since the septum is not a perfect insulator, the two parts of the gas will eventually reach thermal equilibrium (called the thermalisation process).
-5. Calculate the heat equilibrium temperature $T_\text{eq}$ of the system.
-The heat exchanged at a time $dt$ between the two parts of the gas, with $T_f$ the temperature of the cold gas, with $T_c$ that of the hot gas, shall be indicated by $dQ$.
-6. Since the thermalisation process is irreversible, entropy of the system increases. How much?
-To make the thermalisation process reversible, with appropriate modifications and after replacing the septum with a perfectly insulating one, the two chambers are put into contact through a reversible Carnot machine and the experience is repeated by running the machine endless cycles between the instantaneous temperatures $T_f$ and $T_c$ of the two gases, until the thermal equilibrium is reached.
-7. Explain why the final gas temperature will now be lower than the one above, point 5.
-8. Determine the thermal equilibrium temperature $T_\text{rev}$, which is achieved by using the reversible machine.
+The interior of a container with insulating walls of square cross-section is $2h + d$ long. A movable partition, square in shape with side $\ell$ and thickness $d$, can be rotated to divide the container into two equal, airtight parts. $2n$ moles of helium at temperature $T_0$ are introduced into the container, and subsequently the partition is slowly lowered and fixed with the block shown in the figure; the figure also schematically shows an electrical resistor $r$, whose actual geometry is such that it can heat uniformly the gas contained in the right chamber; the volume occupied by the resistor can be neglected. The heat capacities of the heating element and the partition are to be regarded as negligible. NOTE – Care should be taken not to confuse the symbol $r$ for the resistor with the uppercase symbol $R$ for the ideal gas constant. The electrical circuit is connected to an emf generator $\mathcal{E}$ for a short time $\Delta t$. Assume that during this time the partition acts as a good thermal insulator between the two chambers; in other words, the thermal conductivity coefficient $k$ of the partition is small but not negligible over long times. 1. Derive the expression for the power $W_r$ delivered by the heater and calculate the temperature $T_1$ of the gas at the end of the heating. 2. Derive the expression for the maximum value of the power $W_d$ dissipated through the partition during heating. 3. By comparing the two powers, determine the condition that the conductivity coefficient $k$ of the material of which the partition is made must satisfy for the assumption that the partition is a good thermal insulator to be valid. 4. In terms of the given quantities, express the force that the block must exert on the partition at the moment the heating element is switched off. Since the partition is not a perfect insulator, the two portions of gas will, over a long time, reach thermal equilibrium (this is called the thermalization process). 5. Calculate the thermal equilibrium temperature $T_\text{eq}$ of the system. Let $dQ$ denote the heat exchanged over a time $dt$ between the two portions of gas, let $T_f$ denote the temperature of the cold gas, and let $T_c$ denote that of the hot gas. 6. Since the thermalization process is irreversible, the entropy of the system increases. By how much? To make the thermalization process reversible, with appropriate modifications and after replacing the partition with a perfectly insulating one, the two chambers are brought into contact through a reversible Carnot machine, and the experiment is repeated by having the machine perform infinitesimal cycles between the instantaneous temperatures $T_f$ and $T_c$ of the two gases, until thermal equilibrium is reached. 7. Explain why the final temperature of the gas will now be lower than that found above at point 5. 8. Determine the thermal equilibrium temperature $T_\text{rev}$, which is reached by using the reversible machine.
 
 <!--fig:start-->
-**p.6**  Square container with rotating mobile sevent
+**p.6** — Square container with a rotatable movable partition
 ![[_attachments/Naz16teoT/Naz16teoT_p6_f3.png]]
 <!--fig:end-->
 
 **Topic:** [[Thermodynamics]], [[Circuits]], [[Kinetic Theory]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[Differential Equations (metodo)|Differential Equations]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]], [[Resistor (object)|Resistor]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/17x6b0O5ciOYVHuybh260vvRs4-dVEtJ2/view)
+**Answer:** **1) W_r = ℰ²/r, T₁ = T₀ + 2ℰ²Δt/(3Rnr) · 2) W_d,max = (kℓ²/d)·2ℰ²Δt/(3Rnr) · 3) k ≪ 3Rnd/(2ℓ²Δt) · 4) F_b = ℰ²Δt/(3hr) · 5) T_eq = (T₀ + T₁)/2 · 6) ΔS = (3nR/2) ln((T₀ + T₁)²/(4T₀T₁)) > 0 · 7) part of the heat given by the hot gas becomes work, so the final energy of the gas is lower · 8) T_rev = √(T₀T₁)**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1xwYBM9D1JxIqUwMxLnH9ouojs2QlYTSm/view)

@@ -76,23 +76,23 @@ La portata è la quantità di fluido che attraversa una sezione di area $A$ nell
 
 <div class="qlang-split" data-lang="en"></div>
 
-**A viscous fluid**
+A viscous "veil"
 
-Viscosity is a property that quantifies the resistance of fluids to the relative flow of one layer of fluid over another. The dynamic viscosity coefficient $\mu$ (hereinafter simply viscosity) is defined by taking into account the force to be applied to a layer of fluid to move at a different speed than another layer adjacent to the first layer, at a distance $\Delta x$, i.e.
+Viscosity is a property that quantifies the resistance of fluids to the relative sliding of one fluid layer over another. The dynamic viscosity coefficient $\mu$ (hereinafter simply "viscosity") is defined by considering the force that must be applied to a fluid layer in order to make it slide at a different velocity than another layer, adjacent to the first, situated at a distance $\Delta x$, that is
 
 $$\mu = \frac{F\,\Delta x}{S\,\Delta v}$$
 
-where $F$ is the applied force, $\Delta v$ the difference in speed between the two layers and $S$ the portion of contact surface considered between the two layers.
+where $F$ is the applied force, $\Delta v$ is the velocity difference between the two layers, and $S$ is the considered portion of the contact surface between the two layers.
 
-For a wide class of liquids, viscosity is independent of both the $F/S$ ratio (called *cutting effort*) and the $\Delta v/\Delta x$ ratio (*speed gradient*): these liquids are called *Newtonian liquids*. In these, viscosity decreases with temperature rise according to Arrhenius's report
+For a broad class of liquids, viscosity is independent of both the ratio $F/S$ (called *shear stress*) and the ratio $\Delta v/\Delta x$ (*velocity gradient*): these liquids are called *Newtonian liquids*. In these liquids, viscosity decreases as temperature increases according to the Arrhenius relation.
 
 $$\mu = \mu_0\, e^{E/(RT)}$$
 
-where $\mu_0$ is a constant related to the molecular weight and molar volume of the liquid, $E$ is a constant characteristic of the liquid called *activation energy* and is related to a mole, $R$ the gas constant and $T$ the absolute temperature.
+where $\mu_0$ is a constant related to the molecular weight and molar volume of the liquid, $E$ is a constant characteristic of the liquid called *activation energy* and is referenced to one mole, $R$ is the gas constant, and $T$ is the absolute temperature.
 
-The data in the table show the temperature-related trend of mercury viscosity:
+The data in the table show how the viscosity of mercury varies with temperature:
 
-| Temperatura $t$ (°C) | Viscosità $\mu$ ($10^{-3}$ Pa s) |
+| Temperature $t$ (°C) | Viscosity $\mu$ ($10^{-3}$ Pa s) |
 |---|---|
 | 0 | 1.681 |
 | 10 | 1.621 |
@@ -104,23 +104,23 @@ The data in the table show the temperature-related trend of mercury viscosity:
 | 70 | 1.327 |
 | 100 | 1.232 |
 
-**1.** Si vogliono determinare i valori delle costanti $\mu_0$ ed $E$ per il mercurio. For this purpose, a graph shall be drawn on the millimeter sheet of paper using the data in the table, after choosing the most appropriate size to be shown on the two axes. The values required are derived from this graph.
+**1.** The values of the constants $\mu_0$ and $E$ for mercury are to be determined. To this end, on the graph paper, plot a graph using the data given in the table, after choosing in the most appropriate manner the quantities to be plotted on the two axes. Derive the required values from this graph.
 
-The aim is to study the velocity of a Newtonian fluid, density $\rho$, which under the action of gravity flows over a vertical wall, forming a so-called *water wave* of small thickness $s$. The nature of the fluid is irrelevant. For this purpose, a certain amount of this fluid, of height $h$ and width $\ell$ (as shown in Figure) is considered to be much smaller than the height and width of the wall. Assume that the portion in question is sufficiently far from the edges of the wall.
+One wishes to study the velocity of a Newtonian liquid with density $\rho$, which, under the action of gravity, flows over a vertical wall, forming a so-called *water sheet* of small thickness $s$. The nature of the fluid is irrelevant. To this end, consider a certain quantity of this fluid, with height $h$ and width $\ell$ (as shown in the figure), both much smaller than the height and width of the wall. Suppose that the portion under consideration is sufficiently far from the edges of the wall.
 
-Under normal conditions, the flow is stationary and, if the thickness $s$ is small, also laminar. The speed vector is therefore at each point of the water veil always parallel to the $y$ axis. For uniformity, the fluid speed does not depend on the $z$ coordinate. In addition, since the portion of liquid is considered to be far from the upper edge of the wall, the speed is also independent of $y$. Of course, however, the speed depends on the distance from the wall: $v = v(x)$. Due to the adhesion forces between the liquid and the wall, the water velocity in contact with the wall can be assumed to be zero: $v(0) = 0$.
+Under steady-state conditions, the flow is stationary and, if the thickness $s$ is small, also laminar. Consequently, at every point in the water sheet, the velocity vector is always parallel to the $y$ axis. For uniformity, the fluid velocity does not depend on the $z$ coordinate. Moreover, since the considered portion of liquid is far from the upper edge of the wall, the velocity is also independent of $y$. Obviously, however, the velocity depends on the distance from the wall: $v = v(x)$. Due to the adhesive forces between the liquid and the wall, it can be assumed that the velocity of the water in contact with the wall is zero: $v(0) = 0$.
 
-Consider a $\sigma$ plane parallel to the wall, at a distance $x$ from it, with $0 < x < s$.
+Consider a plane $\sigma$ parallel to the wall, at a distance $x$ from it, with $0 < x < s$.
 
-**2.** The force agent is obtained on the portion of the water veil between $x$ and $s$.
+**2.** Determine the weight force acting on the portion of the water film bounded by $x$ and $s$.
 
-**3.** Si ricavi la forza d'attrito viscoso agente lungo il piano $\sigma$ sulla porzione del velo d'acqua compresa tra $x$ e $s$.
+**3.** Derive the viscous frictional force acting along the plane $\sigma$ on the portion of the water film bounded by $x$ and $s$.
 
-**4.** Dalla considerazione che ci si trova in condizione di regime, si determini la dipendenza del modulo della velocità $v$ dalla distanza $x$ dalla parete.
+**4.** By considering that the system is in a steady-state condition, determine the dependence of the magnitude of the velocity $v$ on the distance $x$ from the wall.
 
-The flow rate is the amount of fluid that passes through a section of area $A$ in the unit of time. When the volume is referred to, it is called *volume range*.
+Flow rate is the quantity of fluid that passes through a cross-section of area $A$ per unit time. When expressed in terms of volume, it is called *volumetric flow rate*.
 
-**5.** Si ricavi la portata volumetrica del velo d'acqua, relativamente alla porzione considerata.
+**5.** Determine the volumetric flow rate of the water film for the portion under consideration.
 
 <!--fig:start-->
 **Figure (from the text)**
@@ -172,7 +172,7 @@ Relativamente alla distribuzione delle cariche indotte, sarà sufficiente studia
 **Topic:** [[Electrostatics]], [[Newtonian Mechanics]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Electric Potential Method (metodo)|Electric Potential Method]], [[Symmetry Argument (metodo)|Symmetry Argument]], [[Gauss's Law (metodo)|Gauss's Law]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Point Charge (object)|Point Charge]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Point Charge (object)|Point Charge]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1len4cFtDw9PBRvEAxzR-SjUqpR_TZ3af/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/18Cy4mmNLddGLALeu-RcWUBqaEOWUkEY2/view)
 
@@ -209,7 +209,7 @@ The total amount of induced charge on the conductive plane shall be calculated.
 **Topic:** [[Electrostatics]], [[Newtonian Mechanics]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Electric Potential Method (metodo)|Electric Potential Method]], [[Symmetry Argument (metodo)|Symmetry Argument]], [[Gauss's Law (metodo)|Gauss's Law]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Point Charge (object)|Point Charge]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Point Charge (object)|Point Charge]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1len4cFtDw9PBRvEAxzR-SjUqpR_TZ3af/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/18Cy4mmNLddGLALeu-RcWUBqaEOWUkEY2/view)
 
@@ -257,31 +257,31 @@ La radiazione inoltre è completamente polarizzata circolarmente in verso destro
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Radiation pressure with a helical motor**
+Radiation pressure with helical motion
 
-In this problem, the mechanical effects of the interaction between radiation and matter are studied in a very simplified way.
+In this problem, the mechanical effects of the interaction between radiation and matter are studied in a highly simplified manner.
 
-A homogeneous microscopic sphere of radius $r = 50.0\,\mu\text{m}$ and mass $m = 4.68 \times 10^{-6}\,\text{g}$ is made up of a perfectly absorbent material (black body) and with high thermal conductivity. It has the same temperature as the surrounding environment, equal to $T_0 = 20.0°\text{C}$, and its thermal capacity is $C = 1.8 \times 10^{-6}\,\text{J/K}$. The sphere is surrounded by a vacuum, it is free to move but at the initial moment it is in instantaneous silence in the reference system of the laboratory, that is, it has zero velocity and angular velocity. From the initial moment it is illuminated by a beam of radiation from a $\text{CO}_2$ laser, collimated (i.e. parallel and uniform intensity) and circular section with a diameter $d = 1.0\,\text{mm}$, so as to invest the entire sphere. The radiation beam is turned vertically from the bottom upwards and so the radiation pressure exerted on the sphere a force that opposes its weight. The radiation emitted has a constant power (starting at the initial instant) $P = 8.0\,\text{kW}$ and a wavelength $\lambda = 10.59\,\mu\text{m}$. By absorbing radiation, the sphere is pushed upwards and, by its weight and this push, it begins to move vertically.
+A homogeneous microscopic sphere with radius $r = 50.0\,\mu\text{m}$ and mass $m = 4.68 \times 10^{-6}\,\text{g}$ is made of a perfectly absorbing material (a black body) with high thermal conductivity. It has the same temperature as its surroundings, namely $T_0 = 20.0°\text{C}$, and its heat capacity is $C = 1.8 \times 10^{-6}\,\text{J/K}$. The sphere is surrounded by a vacuum, is free to move, but at the initial instant it is instantaneously at rest in the laboratory reference frame—that is, its velocity and angular velocity are zero. Starting from the initial instant, it is illuminated by a beam of radiation from a laser at $\text{CO}_2$; the beam is collimated (that is, parallel and of uniform intensity) and has a circular cross-section with diameter $d = 1.0\,\text{mm}$, so that it strikes the entire sphere. The radiation beam is directed vertically from bottom to top; therefore, the radiation pressure exerts on the sphere a force that opposes its weight. The emitted radiation has a constant power (starting from the initial instant) of $P = 8.0\,\text{kW}$ and a wavelength of $\lambda = 10.59\,\mu\text{m}$. By absorbing the radiation, the sphere experiences an upward push, and owing to its weight and this push, it begins to move vertically.
 
-It 's:
+Locate:
 
-**1.** the power radiated from the sphere to the environment and that from the environment absorbed by the sphere before the start of irradiation;
+**1.** the power radiated by the small sphere toward the surroundings and the power coming from the surroundings and absorbed by the small sphere before the start of radiation;
 
-**2.** the power absorbed from the sphere by the laser beam; the ratio of this power to the radiated power shall be calculated immediately after the start of the radiation;
+**2.** The power absorbed by the small sphere from the laser beam; calculate the ratio of this power to the radiated power immediately after the start of irradiation;
 
-**3.** after how long, $t_{100}$, the sphere reaches the temperature of $100.0°\text{C}$; note that the energy associated with the sphere's motion is completely negligible compared to that absorbed by the beam;
+**3.** After how much time, $t_{100}$, does the small sphere reach the temperature of $100.0°\text{C}$? Note that the energy associated with the motion of the small sphere is completely negligible compared with the energy absorbed by the beam;
 
-**4.** acceleration of the sphere along the vertical direction after the start of irradiation, specifying whether it is facing up or down.
+**4.** The acceleration of the small sphere along the vertical direction after the start of radiation, specifying whether it is directed upward or downward.
 
-Radiation is also completely polarised circularly to the right, meaning that the angular momentum of all photons (called di spin, whose modulus is $h/(2\pi)$, where $h$ is Planck's constant) is turned in the same direction and in the same direction as their velocity. By absorbing photons, the sphere acquires an angular moment equal to the sum of the angular spin moments of the photons absorbed. Since these are all aligned, this angular moment is not zero and the sphere then begins to rotate: therefore its points (excluding those on the axis) describe helical trajectories.
+Moreover, the radiation is completely right-handed circularly polarized, which means that the angular momentum of all the photons—called "spin" angular momentum, with a magnitude of $h/(2\pi)$, where $h$ is Planck's constant—is directed in the same direction and the same sense as their velocity. By absorbing the photons, the small sphere acquires an angular momentum equal to the sum of the spin angular momenta of the absorbed photons. Since these angular momenta are all aligned, this angular momentum is nonzero, and the sphere therefore begins to rotate: consequently, its points (excluding those on the axis) trace helical paths.
 
-The angular acceleration of the sphere after the start of radiation is found.
+**5.** Find the angular acceleration of the small sphere after the start of radiation.
 
-**6.** The propeller described at each point of the sphere (excluding those on the axis) is shown to be at constant speed and its speed is determined.
+**6.** Prove that the helix described by each point of the small sphere (excluding those on the axis) has a constant pitch, and determine the pitch.
 
-**7.** Calculate the speed and angular velocity of the sphere at time $t_{100}$.
+**7.** Calculate the velocity and the angular velocity of the small sphere at time $t_{100}$.
 
-*Suggest*: It may be useful to remember that the moment of inertia of a homogeneous sphere relative to a passing axis through the centre is $I = \frac{2}{5}mr^2$, where $m$ and $r$ are the mass and radius of the sphere respectively.
+*Suggestion*: It may be helpful to recall that the moment of inertia of a homogeneous sphere about an axis passing through its center is $I = \frac{2}{5}mr^2$, where $m$ and $r$ are respectively the mass and the radius of the sphere.
 
 **Topic:** [[Modern-Quantum Physics]], [[Newtonian Mechanics]], [[Thermodynamics]]
 **Metodi:** [[Photon Energy Relation (metodo)|Photon Energy Relation]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Kinematic Equations (metodo)|Kinematic Equations]]

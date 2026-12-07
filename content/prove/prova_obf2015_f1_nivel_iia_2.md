@@ -12,6 +12,18 @@ pdf: >-
 cluster: Meccanica
 n_problemi: '25'
 tags:
+  - topic/astrophysics
+  - topic/order-of-magnitude-estimation
+  - topic/newtonian-mechanics
+  - topic/conservation-of-energy
+  - topic/conservation-of-momentum
+  - topic/gravitation
+  - topic/fluid-mechanics
+  - topic/thermodynamics
+  - topic/oscillations-e-waves
+  - topic/geometric-optics
+  - topic/elasticity-e-materials
+  - topic/wave-optics
   - kg/prova
   - anno/2015
   - paese/Brasile

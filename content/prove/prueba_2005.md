@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 2005 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/resistor,object/battery"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 2005 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/resistor,object/battery,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -82,83 +82,49 @@ consume en los circuitos es de \$0,20 por kW-hora.
 
 Problema 1: Risparmiamo energia o denaro?
 
-Una resistenza variabile ha numerose applicazioni in circuiti semplici; per esempio, per controllare l'illuminazione prodotta da lampadine a incandescenza in certi apparecchi o ambienti.
-In questo problema vi proponiamo due circuiti semplici che possono essere usati per controllare la luminosità di un'unica lampada, come mostrato nelle figure (a) e (b).
+Una resistenza variabile ha numerose applicazioni nei circuiti semplici; ad esempio, per controllare l'illuminazione prodotta da lampadine a incandescenza in alcuni apparecchi o ambienti. In questo problema le proponiamo due circuiti semplici che possono essere utilizzati per controllare la luminosità di una singola lampada, come mostrato nelle figure (a) e (b).
 
-Indichiamo con $R_a$ e $R_b$ i valori delle resistenze tra C e D nei circuiti (a) e (b), rispettivamente; la resistenza tra C e A è $R$. La differenza di potenziale massima che si può applicare alla lampada B, affinché raggiunga la sua luminosità massima, è $V_B$. Cioè, se la differenza di potenziale applicata alla lampada è maggiore di $V_B$, la lampada si brucia. Nel nostro caso la differenza di potenziale $V$ della sorgente è maggiore di $V_B$.
-Supponendo che in entrambi i circuiti la lampada B sia accesa con la stessa luminosità (non necessariamente la massima) e che la sua resistenza in tali condizioni sia $r$,
+Indichiamo con $R_a$ e $R_b$ i valori delle resistenze tra C e D nei circuiti (a) e
+(b), rispettivamente; la resistenza tra C e A è $R$. La differenza di potenziale massima
+Ciò che si può applicare alla lampada B affinché raggiunga il suo massimo livello di luminosità è $V_B$. Vale a dire che, se la differenza di potenziale applicata alla lampada è maggiore di $V_B$, la lampada si brucia. Nel nostro caso, la differenza di potenza $V$ della sorgente è maggiore di $V_B$. Supponendo che in entrambi i circuiti la lampada B sia accesa con la stessa luminosità (non necessariamente massima) e che la sua resistenza in tali condizioni sia $r$,
 
-Si chiede:
+Si richiede:
 
-1. Trovare $R_a$ in termini di $R_b$, $R$ e $r$ nelle condizioni dei circuiti, sopra enunciate.
-2. Dimostrare che $R_b$ è minore di $R_a$.
-3. Dimostrare che per la stessa luminosità di illuminazione (la stessa potenza sviluppata) della lampada B in entrambi i circuiti, vale che
-$(P_b / P_a) = [(R_a + r) / R_T] > 1$ ; $R_T = R_b + r (R - R_b) / (r + R - R_b)$ , dove $P_a$ e $P_b$ sono i valori della potenza elettrica fornita dalla sorgente di differenza di potenziale $V$ nei circuiti (a) e (b) rispettivamente.
-4. È noto che di solito le lampade si bruciano all'accensione, poiché il loro filamento a temperatura ambiente ha una resistenza sensibilmente minore che nelle condizioni di lavoro, quando sono accese. Per questo, sia (a) sia (b) possono essere pensati come circuiti protettivi della lampada B al momento dell'accensione.
-Per quali valori di $R_a$ e $R_b$ la protezione menzionata è massima, in ciascun circuito?
-5. Sia la potenza di lavoro per la massima luminosità della lampada B pari a 2 W; la sua resistenza interna, in quelle condizioni, è $r_m = 9\ \Omega$. Il valore di $R = 20\ \Omega$ e $V =
-6$ V. La lampada ha una vita utile di $T = 1000$ ore, se la si accende a massima luminosità ogni volta. Si sa che se la lampada viene accesa inizialmente, ogni volta, con una luminosità $b_i = x_i b_m$, dove $0 \leq x_i \leq 1$, e poi le si fa raggiungere la massima luminosità $b_m$, gradualmente, in un tempo molto breve che ci permette di trascurare l'energia consumata dalle lampade in quel processo, la vita utile della lampada aumenta a
-$T_i = T + (1 - x_i) T$ .
+1. Trovare $R_a$ in termini di $R_b$, $R$ e $r$ nelle condizioni dei circuiti, sopra
+Enunciate. 2. Dimostrare che $R_b$ è minore di $R_a$. 3. Dimostrare che, per lo stesso livello di luminosità dell'illuminazione (la stessa potenza sviluppata) della lampada B in entrambi i circuiti, vale che $(P_b / P_a) = [(R_a + r) / R_T] > 1$ ; $R_T = R_b + r (R - R_b) / (r + R - R_b)$, dove $P_a$ e $P_b$ sono i valori della potenza elettrica fornita dalla sorgente di differenza di potenziale $V$ nei circuiti (a) e (b) rispettivamente. 4. È noto che di solito le lampade si bruciano all'accensione, poiché il loro filamento, quando è a temperatura ambiente, ha una resistenza sensibilmente minore rispetto alle condizioni di funzionamento, quando sono accese. Per questo, sia (a) che (b) possono essere considerati circuiti protettori della lampada B al momento dell'accensione. Per quali valori di $R_a$ e $R_b$ la protezione menzionata è massima, in ciascun circuito? 5. Sia la potenza di funzionamento per la luminosità massima della lampada B pari a 2 W; la sua resistenza interna, in tali condizioni, è $r_m = 9\ \Omega$. Il valore di $R = 20\ \Omega$ e $V = 6$ V. La lampada ha una durata utile di $T = 1000$ ore, se viene accesa alla luminosità massima ogni volta. Si sa che, se la lampada viene inizialmente accesa ogni volta con una luminosità $b_i = x_i b_m$, dove $0 \leq x_i \leq 1$, e poi le si fa raggiungere gradualmente la luminosità massima $b_m$ in un tempo molto breve che ci permette di trascurare l'energia consumata dalle lampade in tale processo, la durata utile della lampada aumenta a $T_i = T + (1 - x_i) T$.
 
-Nel caso del circuito (a) la luminosità minima possibile di B corrisponde a $b = 0{,}5\ b_m$.
+Nel caso del circuito (a), il minimo livello di luminosità possibile di B corrisponde a $b = 0{,}5\ b_m$.
 
 Con queste informazioni,
 
-determinare quale dei due circuiti risulta più economico, dopo 6000 ore di uso della lampada, poiché se questa si brucia bisogna sostituirla immediatamente. Il prezzo della lampada è di \$2 e il costo dell'energia, che viene consumata nei circuiti, è di \$0,20 per kW-ora.
+Determinare quale dei due circuiti risulti più economico dopo 6000 ore di utilizzo della lampada, poiché se questa si brucia bisogna sostituirla immediatamente. Il prezzo della lampada è di \$2 y el costo de la energía, que se consume en los circuitos es de \$0,20 per kWh.
+
+**Topic:** [[Circuits]]
+**Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Resistor (object)|Resistor]], [[Battery (object)|Battery]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/12-kt96hFZFVffo2PCl63oIz0w-0TUClo/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
 Problem 1: Do we save energy or money?
 
-A variable resistor has numerous applications in simple circuits; for
-example, to control the lighting produced by incandescent bulbs in
-certain devices or environments.
-In this problem we propose two simple circuits that can be used to control
-the brightness of a single lamp, as shown in figures (a) and (b).
+A variable resistor has numerous applications in simple circuits; for example, to control the illumination produced by incandescent bulbs in certain devices or environments. In this problem, we propose two simple circuits that can be used to control the brightness of a single lamp, as shown in figures (a) and (b).
 
-Let us denote by $R_a$ and $R_b$ the values of the resistances between C and D in circuits (a) and
+Let us denote with $R_a$ and $R_b$ the values of the resistances between C and D in circuits (a) and
 (b), respectively; the resistance between C and A is $R$. The maximum potential difference
-that can be applied to lamp B, so that it reaches its maximum brightness, is $V_B$. That is,
-if the potential difference applied to the lamp is greater than $V_B$, the lamp
-burns out. In our case the potential difference $V$ of the source is greater than $V_B$.
-Assuming that in both circuits lamp B is lit with the same brightness (not
-necessarily the maximum) and its resistance under those conditions is $r$,
+What can be applied to lamp B so that it reaches its maximum brightness is $V_B$. That is, if the potential difference applied to the lamp is greater than $V_B$, the lamp burns out. In our case, the power difference $V$ of the source is greater than $V_B$. Assuming that in both circuits lamp B is lit with the same brightness (not necessarily the maximum) and that its resistance under those conditions is $r$,
 
-It is required:
+Requested:
 
-1. Find $R_a$ in terms of $R_b$, $R$ and $r$ under the circuit conditions stated
-above.
-2. Show that $R_b$ is smaller than $R_a$.
-3. Show that for the same illumination brightness (the same power
-developed) of lamp B in both circuits, it holds that
-$(P_b / P_a) = [(R_a + r) / R_T] > 1$ ; $R_T = R_b + r (R - R_b) / (r + R - R_b)$ ,
-where $P_a$ and $P_b$ are the values of the electrical power supplied by the source
-of potential difference $V$ in circuits (a) and (b) respectively.
-4. It is known that lamps usually burn out when switched on, since their
-filament, being at room temperature, has a noticeably lower resistance
-than under working conditions, when they are on. For this reason,
-both (a) and (b) can be thought of as circuits protecting lamp B
-at the moment of switch-on.
-For which values of $R_a$ and $R_b$ is the mentioned protection maximum, in each
-circuit?
-5. Let the working power for maximum brightness of lamp B be equal to 2 W; its
-internal resistance, under those conditions, is $r_m = 9\ \Omega$. The value of $R = 20\ \Omega$ and $V =
-6$ V. The lamp has a useful life $T = 1000$ hours, if it is switched on at maximum
-brightness every time. It is known that if the lamp is initially switched on, each time,
-with a brightness $b_i = x_i b_m$, where $0 \leq x_i \leq 1$, and then made to reach the maximum
-brightness $b_m$ gradually, in a very short time that allows us to neglect
-the energy consumed by the lamps in that process, the useful life of the lamp
-increases to
-$T_i = T + (1 - x_i) T$ .
+1. Find $R_a$ in terms of $R_b$, $R$, and $r$ under the circuit conditions above
+Stated. 2. Prove that $R_b$ is less than $R_a$. 3. Prove that, for the same illumination brightness (the same power developed) of lamp B in both circuits, it holds that $(P_b / P_a) = [(R_a + r) / R_T] > 1$ ; $R_T = R_b + r (R - R_b) / (r + R - R_b)$, where $P_a$ and $P_b$ are the values of the electrical power supplied by the potential difference source $V$ in circuits (a) and (b), respectively. 4. It is known that lamps usually burn out when switched on, since at room temperature their filament has a resistance substantially lower than under operating conditions, when the lamps are on. For this reason, both (a) and (b) can be regarded as protective circuits for lamp B at the moment of switching on. For what values of $R_a$ and $R_b$ is the mentioned protection maximal in each circuit? 5. Let the operating power for maximum brightness of lamp B be 2 W; its internal resistance under those conditions is $r_m = 9\ \Omega$. The value of $R = 20\ \Omega$ and $V = 6$ V. The lamp has a service life of $T = 1000$ hours if it is switched on at maximum brightness each time. It is known that if the lamp is initially switched on each time at a brightness of $b_i = x_i b_m$, where $0 \leq x_i \leq 1$, and is then made to gradually reach the maximum brightness $b_m$ in a very short time that allows us to neglect the energy consumed by the lamps in that process, the lamp's service life increases to $T_i = T + (1 - x_i) T$.
 
-In the case of circuit (a) the minimum possible brightness of B corresponds to $b = 0{,}5\ b_m$.
+In the case of circuit (a), the minimum possible brightness of B corresponds to $b = 0{,}5\ b_m$.
 
 With this information,
 
-determine which of the two circuits is more economical, after 6000
-hours of lamp use, since if it burns out it must be replaced
-immediately. The price of the lamp is \$2 and the cost of the energy consumed
-in the circuits is \$0,20 per kW-hour.
+Determine which of the two circuits is more economical after 6000 hours of lamp use, since if the lamp burns out, it must be replaced immediately. The price of the lamp is \$2 y el costo de la energía, que se consume en los circuitos es de \$0.20 per kWh.
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -168,7 +134,7 @@ in the circuits is \$0,20 per kW-hour.
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 2005 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/cylinder,object/gas"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 2005 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/cylinder,object/gas,topic/fluid-mechanics,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -223,45 +189,22 @@ puede suponer como $g = 10.0\ \text{m/s}^2$; la altura de la campana es $D = 4.0
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 2: Un lavoro in aria sotto l'acqua
+Problema 2: Un lavoro nell'aria sott'acqua
 
-Una campana di immersione è utilizzata da un equipaggio di lavoro per scendere fino a una
-un certo livello di profondità in un lago o in mare e svolgere diversi compiti aiutati con
-strumenti in un ambiente libero dall'acqua.
-Un modello semplice di questa campana è costituito da un cilindro di altezza $D$ chiuso in
-la parte superiore e aperta la parte inferiore. All'interno di tale cilindro (la campana) si
-I lavoratori, insieme ai loro strumenti e materiali, sono collocati su un pavimento tipico.
-griglia che si trova sopra il marchio di sicurezza situato a $a$ distanza dalla parte
-superiore. (Vedere figura)
+Una campana da immersione è utilizzata da una squadra di lavoro per scendere fino a una certa profondità in un lago o in mare e svolgere varie attività con l'ausilio di attrezzi in un ambiente privo d'acqua. Un modello semplice di tale campana è costituito da un cilindro di altezza $D$, chiuso nella parte superiore e aperto nella parte inferiore. All'interno di detto cilindro (la campana) si trovano i lavoratori, insieme ai loro attrezzi e materiali, su un pavimento a griglia situato sopra il segno di sicurezza, che si trova alla distanza $a$ dalla parte superiore. (Vedi figura)
 
-Supponiamo che si faccia scendere la campana per riparare il guasto di un sottomarino, che
-si trova a una profondità $H$ nel mare. Si sa che la temperatura diminuisce con
-la profondità $h$ in conformità con
-$t(h) = t_0 - k h$ ,
-in cui $t$ e $t_0$ sono espressi in $^\circ\text{C}$; $t_0$ è la temperatura dell'aria sulla superficie dell'acqua;
-$k$ è una costante.
+Si supponga di far scendere la campana per riparare il guasto di un sottomarino che si trova in mare a una profondità di $H$. Si sa che la temperatura diminuisce con la profondità $h$ secondo $t(h) = t_0 - k h$, dove $t$ e $t_0$ sono espressi in $^\circ\text{C}$; $t_0$ è la temperatura dell'aria sulla superficie dell'acqua; $k$ è una costante.
 
-Supponiamo che l'aria all'interno della campana si comporti come un gas ideale e che
-Il sistema raggiunge rapidamente, in ogni posizione della campana, la temperatura dell'acqua che
-corrisponde alla profondità del livello dell'acqua all'interno della campana. La campana
-è perfettamente rigido e il suo cambiamento di volume con la temperatura è sconsiderato.
+Si supponga che l'aria all'interno della campana si comporti come un gas ideale e che questo raggiunga rapidamente, in ciascuna posizione della campana, la temperatura dell'acqua corrispondente alla profondità del livello dell'acqua all'interno della campana. La campana è perfettamente rigida e la sua variazione di volume in funzione della temperatura è trascurabile.
 
 Domande:
 
-1. A che profondità $h_s$ l'acqua raggiunge il marchio di sicurezza sulla campana
-quando questa è immersa?
-2. Si $H > h_s$ ,
-quale percentuale di aria, rispetto all'aria iniziale contenuta nella campana, è
-deve aggiungere in modo che il livello di acqua all'interno della campana non superino
-il marchio di sicurezza?
+1. A quale profondità $h_s$ l'acqua raggiunge il segno di sicurezza sulla campana
+Quando questa viene immersa? 2. Se $H > h_s$, quale percentuale di aria, rispetto all'aria iniziale contenuta nella campana, si deve aggiungere affinché il livello dell'acqua all'interno della campana non superi il segno di sicurezza?
 
-Prima di tutto, eseguire i suoi calcoli senza assegnare valori numerici alle diverse
-parametri e variabili, e poi sostituirli con i seguenti dati:
-Numerico per dare la sua risposta numerica.
+Esegua prima i suoi calcoli senza assegnare valori numerici ai diversi parametri e alle diverse variabili, e poi sostituisca tali parametri e variabili con i seguenti dati numerici per fornire la sua risposta numerica.
 
-Dati numerici:
-La pressione atmosferica a livello del mare è $p_0 = 1.033 \times 10^5$ pascal; $a = 2.0$ m; $k = 0.5\ ^\circ\text{C/m}$; $t_0 = 20\ ^\circ\text{C}$; la densità dell'acqua è $\rho = 1.0\ \text{g/cm}^3$; l'accelerazione della gravità è
-può supporre come $g = 10.0\ \text{m/s}^2$; la altezza della campana è $D = 4.0$ m; $H = 20.0$ m.
+Dati numerici: La pressione atmosferica al livello del mare è $p_0 = 1.033 \times 10^5$ pascal; $a = 2.0$ m; $k = 0.5\ ^\circ\text{C/m}$; $t_0 = 20\ ^\circ\text{C}$; la densità dell'acqua è $\rho = 1.0\ \text{g/cm}^3$; l'accelerazione di gravità si può supporre pari a $g = 10.0\ \text{m/s}^2$; l'altezza della campana è $D = 4.0$ m; $H = 20.0$ m.
 
 **Topic:** [[Fluid Mechanics]], [[Thermodynamics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
@@ -271,45 +214,22 @@ può supporre come $g = 10.0\ \text{m/s}^2$; la altezza della campana è $D = 4.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 2: A work in the air underwater
+Problem 2: A Job in the Air Under Water
 
-A diving bell is used by a work crew to descend to a
-The first is to take a deep dive into a lake or sea and perform various tasks assisted by
-tools in a water-free environment.
-A simple model of this bell is a cylinder height $D$ closed in
-its upper part and open at its lower part. Within the cylinder (the bell) is
-They place workers, along with their tools and materials, on a typical floor.
-a grid above the safety mark located at $a$ distance from the part
-higher. (See figure)
+A diving bell is used by a work team to descend to a certain depth in a lake or in the sea and to carry out various tasks with the aid of tools in an environment free of water. A simple model of such a bell is a cylinder with a height of $D$, closed at the top and open at the bottom. Inside this cylinder (the bell), the workers, along with their tools and materials, are positioned on a grating-type floor that lies above the safety mark located at a distance of $a$ from the top. (See figure)
 
-Suppose you lower the bell to repair the breakdown of a submarine, which
-It is located at a depth of $H$ in the sea. The temperature is known to decrease with
-the depth $h$ according to
-$t(h) = t_0 - k h$ ,
-where $t$ and $t_0$ are expressed in $^\circ\text{C}$; $t_0$ is the air temperature above the water surface;
-$k$ is a constant.
+Suppose the bell is lowered to repair a submarine malfunction, with the submarine located at a depth of $H$ in the sea. It is known that the temperature decreases with depth $h$ according to $t(h) = t_0 - k h$, where $t$ and $t_0$ are expressed in $^\circ\text{C}$; $t_0$ is the air temperature above the water surface; $k$ is a constant.
 
-Suppose that the air inside the bell behaves as an ideal gas and that the
-It reaches, rapidly, at each position of the bell, the temperature of the water that
-The depth of the water level inside the bell. The bell
-It's perfectly rigid and its volume change with temperature is despicable.
+Suppose that the air inside the bell behaves like an ideal gas and that, at each position of the bell, this air quickly reaches the temperature of the water corresponding to the depth of the water level inside the bell. The bell is perfectly rigid, and its change in volume with temperature is negligible.
 
 Questions:
 
-1. At what depth $h_s$ does the water reach the safety mark on the bell
-When this one's submerged?
-2. Si $H > h_s$ ,
-What percentage of air, relative to the initial air contained in the bell, is
-must be added so that the water level inside the bell does not exceed
-The safety mark?
+1. At what depth $h_s$ does the water reach the safety mark on the bell?
+When is this submerged? 2. If $H > h_s$, what percentage of air—relative to the initial air contained in the bell—must be added so that the water level inside the bell does not exceed the safety mark?
 
-First, do your calculations without assigning numerical values to the different
-parameters and variables, and then replace them with the following data:
-numerical to give your numerical answer.
+First, carry out your calculations without assigning numerical values to the various parameters and variables; then, replace them with the following numerical data to provide your numerical answer.
 
-The following data are available:
-The atmospheric pressure at sea level is $p_0 = 1.033 \times 10^5$ pascal; $a = 2.0$ m; $k = 0.5\ ^\circ\text{C/m}$; $t_0 = 20\ ^\circ\text{C}$; the water density is $\rho = 1.0\ \text{g/cm}^3$; gravity acceleration is
-can be assumed as $g = 10.0\ \text{m/s}^2$; the height of the bell is $D = 4.0$ m; $H = 20.0$ m.
+Numerical data: Atmospheric pressure at sea level is $p_0 = 1.033 \times 10^5$ pascals; $a = 2.0$ m; $k = 0.5\ ^\circ\text{C/m}$; $t_0 = 20\ ^\circ\text{C}$; the density of water is $\rho = 1.0\ \text{g/cm}^3$; the acceleration due to gravity can be assumed to be $g = 10.0\ \text{m/s}^2$; the height of the bell is $D = 4.0$ m; $H = 20.0$ m.
 
 **Topic:** [[Fluid Mechanics]], [[Thermodynamics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
@@ -319,7 +239,7 @@ can be assumed as $g = 10.0\ \text{m/s}^2$; the height of the bell is $D = 4.0$ 
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 2005 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/wheel,object/pipe-tube"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 2005 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/wheel,object/pipe-tube,topic/newtonian-mechanics,topic/rotational-dynamics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -461,178 +381,170 @@ experimento.
 **Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]], [[Fluid Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Wheel (object)|Wheel]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Wheel (object)|Wheel]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/12-kt96hFZFVffo2PCl63oIz0w-0TUClo/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 3: Salta rotella, salta.
+Problema 3: Salta ruedita, salta.
 
-Un misuratore di distanza lineare, usualmente utilizzato da aziende di installazione di tubazioni o cablaggi sotterranei, può essere costruito impiegando una ruota di massa
-$M$ e di un metro di circonferenza, alla quale viene aggiunto un dispositivo di lettura per registrare il numero di giri della ruota, corrispondente alla distanza da misurare (in questo caso il numero di giri è uguale alla distanza misurata, espressa in metri).
+Un misuratore di distanza lineare, solitamente utilizzato da aziende specializzate nell'installazione di tubazioni o cablaggi sotterranei, può essere costruito impiegando una ruota di massa $M$ e con una circonferenza di un metro, alla quale viene aggiunto un dispositivo di lettura per registrare il numero di giri della ruota, corrispondente alla distanza da misurare (in questo caso il numero di giri è uguale alla distanza misurata, espressa in metri).
 
-Il dispositivo di lettura include, tra le altre cose, il collocare all'interno della circonferenza della ruota un apparecchio di massa $m$ il cui passaggio è registrato a ogni giro da un contatore, senza alcuna azione meccanica tra di essi. Alla ruota viene applicata sul suo centro O (vedi figure) una forza orizzontale $f$, in generale variabile, in modo tale che la ruota avanzi con velocità costante $v$, su un percorso orizzontale. La velocità $v$ corrisponde anche al modulo della velocità tangenziale di rivoluzione della circonferenza della ruota e di conseguenza è il modulo della velocità della massa $m$ vista da un sistema di riferimento, S, che avanza con il centro della ruota.
+Il dispositivo di lettura prevede, tra l'altro, di collocare all'interno della circonferenza della ruota un apparecchio di massa $m$, il cui passo viene registrato a ogni giro da un contatore, senza alcuna azione meccanica tra i due. Sulla ruota, nel suo centro O (vedi figure), viene applicata una forza orizzontale $f$, in generale variabile, in modo tale che la ruota avanzi con velocità costante $v$ su un percorso orizzontale. La velocità $v$ corrisponde inoltre al modulo della velocità tangenziale di rivoluzione della circonferenza della ruota e, di conseguenza, è il modulo della velocità della massa $m$ osservata da un sistema di riferimento S che avanza insieme al centro della ruota.
 
-Si riconosce che a partire da un certo valore minimo, $v_a$, della velocità della ruota, questa può staccarsi dal suolo, verificandosi allora un piccolo salto verticale della stessa, visto dallo stesso sistema di riferimento S già menzionato.
+Se la ruota viene riconosciuta a partire da un certo valore minimo, $v_a$, della sua velocità, essa può staccarsi da terra, verificandosi allora un piccolo salto verticale della stessa, osservato dallo stesso sistema di riferimento S già menzionato.
 
 Domande:
 
-a) Disegnare qualitativamente, nella figura 1, i vettori che rappresentano le forze agenti sulla massa $m$, nella posizione indicata nella figura, e la loro risultante, sapendo che la massa $m$ descrive un moto circolare uniforme di raggio uguale a quello della ruota nel sistema di riferimento S.
-b) Quanto vale il modulo della risultante delle forze sulla massa $m$, in termini dei parametri del problema?
-c) Disegnare qualitativamente, nella figura 2, i vettori che rappresentano le forze agenti solamente sulla ruota, tenendo conto che il sistema si sposta con velocità costante $v$ in direzione orizzontale, senza slittare, nell'istante che corrisponde alla figura.
-d) In quale posizione della massa $m$, la ruota è in condizioni di staccarsi dal suolo (saltare) quando si raggiunge la velocità minima $v_a$?
-e) Nelle condizioni del punto d), qual è la condizione che si deve soddisfare affinché la ruota si stacchi dal suolo?
-f) Determinare il valore di $v_a$ per $m = 50$ g e la massa della ruota $M = 450$ g.
+a) Disegnare qualitativamente, nella figura 1, i vettori che rappresentano le forze
+forze agenti sulla massa $m$, nella posizione indicata nella figura, e la loro risultante, sapendo che la massa $m$ descrive un moto circolare uniforme di raggio pari a quello della ruota nel sistema di riferimento S.
+b) Quanto vale il modulo della risultante delle forze agenti sulla massa $m$, in
+in termini dei parametri del problema?
+c) Disegnare qualitativamente, nella figura 2, i vettori che rappresentano le forze
+Agiscono soltanto sulla ruota, tenendo conto che, nell'istante corrispondente alla figura, il sistema si sposta con velocità costante $v$ in direzione orizzontale, senza slittare.
+d) In quale posizione della massa $m$ la ruota è in condizione di staccarsi dal
+Di solito (salto) quando si raggiunge la velocità minima $v_a$?
+e) Nelle condizioni del punto d), qual è la condizione che deve essere soddisfatta?
+Per far sì che la ruota si stacchi da terra? f) Determinare il valore di $v_a$ per $m = 50$ g e la massa della ruota $M = 450$ g.
 
 Si supponga che l'accelerazione di gravità sia $g = 10.0\ \text{m/s}^2$.
 
-OLIMPIADE ARGENTINA
-DI FISICA 2005
+OLIMPIADE ARGENTINA DI FISICA 2005
 
 Istanza Nazionale
 
-PROVA SPERIMENTALE
-17 ottobre 2005
+PROVA SPERIMENTALE 17 ottobre 2005
 
-- Scrivete il vostro nome su tutti i fogli e numerateli.
-- Ricordate che non potete utilizzare calcolatrici programmabili né qualsiasi altro materiale che non sia incluso nella prova, a parte gli strumenti di scrittura.
-- Prima di iniziare a risolvere ogni problema leggete attentamente TUTTO l'enunciato dello stesso.
+- Scriva il suo nome su tutte le pagine e le numeri.
+- Ricordi che non può utilizzare calcolatrici programmabili né alcun altro strumento.
+Materiale non incluso nella prova, ad eccezione degli strumenti di scrittura. - Prima di iniziare a risolvere ciascun problema, legga attentamente l'INTERO enunciato dello stesso.
 
 Nome:
 
-Numero totale di fogli consegnati (compresi il frontespizio e gli enunciati):
-Determinazione della densità dell'alcol relativa a quella dell'acqua.
+Numero totale di fogli consegnati (inclusa la copertina e gli enunciati): Determinazione della densità dell'alcol rispetto a quella dell'acqua.
 
-Il principio di Archimede ci dice
+Il principio di Archimede ci esprime
 
-"Un corpo immerso in un fluido riceve una spinta dal basso verso l'alto pari al peso del volume di fluido spostato". Con questa informazione e utilizzando i seguenti
+"Un corpo immerso in un fluido subisce una spinta dal basso verso l'alto pari al peso del volume di fluido spostato". Con queste informazioni e utilizzando i seguenti
 
 Elementi disponibili
 
-• Alcol
-• Una siringa da 10 $\text{cm}^3$
-• Un bicchiere di plastica contenente acqua comune a temperatura ambiente. Si può ottenere altra acqua se necessario.
-• Un bicchiere di plastica più piccolo dove si può versare l'alcol per caricare la siringa.
-• Una provetta, supposta di sezione trasversale e spessore di parete uniformi nella sua parte cilindrica.
-• Un pennarello non solubile in acqua.
-• Una squadra graduata in millimetri.
-• Fogli di carta millimetrata. Se ne possono richiedere altri se necessario.
-• Carta assorbente.
-• Fogli di carta bianca. Se ne possono richiedere altri se necessario.
+• Alcol • Una siringa da 10 $\text{cm}^3$ • Un bicchiere di plastica contenente acqua comune a temperatura ambiente. Se necessario, si può ottenere altra acqua. • Un bicchiere di plastica più piccolo in cui si può versare l'alcol per riempire la siringa. • Una provetta, supposta di sezione trasversale e spessore della parete uniformi nella sua parte cilindrica. • Un pennarello insolubile in acqua. • Un goniometro graduato in millimetri. • Fogli di carta millimetrata. Se necessario, si possono richiedere altri fogli. • Carta assorbente. • Fogli di carta bianca. Se necessario, si possono richiedere altri fogli.
 
-Si chiede
+Si richiede
 
-Determinare la densità dell'alcol relativa a quella dell'acqua alla temperatura della stanza mediante il seguente
+Determinare la densità dell'alcol rispetto a quella dell'acqua a temperatura ambiente mediante il seguente
 
 Procedimento sperimentale
 
-a) In un punto vicino all'estremità chiusa della provetta, nella parte cilindrica della stessa, tracciare una linea trasversale di riferimento (A). Vedere la figura 1.
-b) Immergere la provetta vuota in acqua e aggiungere nella stessa la minima quantità di acqua in modo che rimanga in posizione verticale (vedere la figura 1).
-c) A partire da questo livello, aggiungere una piccola quantità di acqua con la siringa e misurare le distanze $L_1$ e $L_2$. Ripetere misurazioni simili per diverse quantità di acqua nella provetta.
-d) Tracciare il grafico dei valori misurati di $L_1$ in funzione di $L_2$ e tracciare la retta che, a proprio giudizio, meglio si adatta agli stessi.
-e) Determinare il valore della pendenza della retta tracciata e fornire una stima del suo errore.
-f) Dedurre l'espressione della pendenza della retta in termini delle variabili fisiche e geometriche dell'esperimento. Esplicitare chiaramente le variabili e/o i parametri utilizzati nei propri calcoli. Per esempio, designare con $g$ l'accelerazione di gravità e con $\rho_a$ la densità dell'acqua.
-Ora con l'Alcol:
+a) In un punto vicino all'estremità chiusa della provetta, nella parte
+Cilindrica della stessa, tracciare una linea trasversale di riferimento (A). Vedere la figura 1.
+b) Immerga il tubo da prova vuoto in acqua e vi aggiunga la quantità minima
+Quantità d'acqua tale da far sì che rimanga in posizione verticale (vedi la figura 1).
+c) A partire da questo livello, aggiunga una piccola quantità d'acqua con la siringa e
+Misuri le distanze $L_1$ e $L_2$. Ripeta misurazioni simili per quantità diverse d'acqua nel tubo da esperimento.
+d) Tracciare i grafici dei valori misurati di $L_1$ in funzione di $L_2$ e tracciare la retta che, a sua
+criterio, migliore adattamento agli stessi.
+e) Determina il valore della pendenza della retta tracciata e fornisci una stima del suo
+Errore. f) Deduca l'espressione della pendenza della retta in termini delle variabili fisiche e geometriche dell'esperimento. Specifichi chiaramente le variabili e/o i parametri che utilizza nei suoi calcoli. Ad esempio, indichi con $g$ l'accelerazione di gravità e con $\rho_a$ la densità dell'acqua. Ora con l'alcol:
 
-g) Immergere la provetta vuota nell'acqua e aggiungere in essa la minima quantità di alcol in modo che rimanga in posizione verticale (vedere la figura 1).
-h) A partire da questo livello, aggiungere una piccola quantità di alcol con la siringa e misurare le distanze $L_1$ e $L_2$. Ripetere misurazioni simili per diverse quantità di alcol nella provetta.
-i) Tracciare il grafico dei valori misurati di $L_1$ in funzione di $L_2$ e tracciare la retta che, a proprio giudizio, meglio si adatta agli stessi.
-j) Determinare il valore della pendenza della retta tracciata e fornire una stima del suo errore.
-k) Dedurre l'espressione della pendenza della retta in termini delle variabili fisiche e geometriche dell'esperimento. Esplicitare chiaramente le variabili e/o i parametri utilizzati nei propri calcoli. Per esempio, indicare con $g$ l'accelerazione di gravità, con $\rho_a$ la densità dell'acqua e con $\rho$ la densità dell'alcol.
+g) Immerga il tubo da esperimento vuoto nell'acqua e vi aggiunga la quantità minima di alcol in modo che il tubo rimanga in posizione verticale (vedere la figura 1). h) A partire da questo livello, aggiunga una piccola quantità di alcol con la siringa e misuri le distanze $L_1$ e $L_2$. Ripeta misurazioni simili per diverse quantità di alcol nel tubo da esperimento. i) Tracci il grafico dei valori misurati di $L_1$ in funzione di $L_2$ e tracci la retta che, a suo giudizio, si adatti meglio a tali valori. j) Determini il valore della pendenza della retta tracciata e fornisca una stima del suo errore. k) Deduca l'espressione della pendenza della retta in termini delle variabili fisiche e geometriche dell'esperimento. Specifichi chiaramente le variabili e/o i parametri che utilizza nei suoi calcoli. Ad esempio, indichi con $g$ l'accelerazione di gravità, con $\rho_a$ la densità dell'acqua e con $\rho$ la densità dell'alcol.
 
-Determinazione della densità dell'alcol relativa a quella dell'acqua:
+Determinazione della densità dell'alcol rispetto a quella dell'acqua:
 
-l) Utilizzando le pendenze determinate sopra, trovare la densità dell'alcol relativa a quella dell'acqua, con la corrispondente stima del suo errore.
+l) Utilizzando le pendenze determinate sopra, si determini la densità dell'alcol rispetto a quella dell'acqua, con la corrispondente stima del suo errore.
 
 Raccomandazioni:
 
-Se si cambia liquido nella siringa o nella provetta, asciugarli bene prima dei cambiamenti.
+Quando si cambia il liquido nella siringa o nella provetta, asciugarli bene prima dei cambi.
 
-Al termine della prova lasciare sul tavolo tutti gli elementi forniti per l'esperimento.
+Al termine della prova, lasci sul tavolo tutti gli elementi forniti per l'esperimento.
+
+**Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]], [[Fluid Mechanics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Graph Linearization (metodo)|Graph Linearization]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Wheel (object)|Wheel]], [[Pipe-Tube (object)|Pipe/Tube]]
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/12-kt96hFZFVffo2PCl63oIz0w-0TUClo/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 3: Jump, little wheel, jump.
+Problem 3: Little wheel, jump, jump.
 
-A linear distance meter, usually used by pipe or underground cabling installation companies, can be built using a wheel of mass
-$M$ and one meter in circumference, to which a reading device is added to record the number of turns of the wheel, corresponding to the distance to be measured (in this case the number of turns is equal to the measured distance, expressed in meters).
+A linear distance meter, commonly used by companies that install underground piping or cabling, can be constructed using a wheel with mass $M$ and a circumference of one metre, to which a reading device is added to record the number of wheel revolutions corresponding to the distance to be measured (in this case, the number of revolutions equals the measured distance expressed in metres).
 
-The reading device includes, among other things, placing inside the circumference of the wheel a device of mass $m$ whose passage is registered on each turn by a counter, with no mechanical action between them. A horizontal force $f$ is applied to the wheel at its center O (see figures), generally variable, such that the wheel moves forward with constant speed $v$, on a horizontal path. The speed $v$ also corresponds to the modulus of the tangential revolution speed of the circumference of the wheel and therefore is the modulus of the speed of the mass $m$ as seen from a reference frame, S, that moves forward with the center of the wheel.
+The reading device includes, among other things, placing inside the wheel's circumference a device of mass $m$, whose travel is recorded each revolution by a counter, with no mechanical action between them. A horizontal force $f$, generally variable, is applied to the wheel at its center O (see the figures), in such a way that the wheel advances at a constant speed $v$ along a horizontal path. The speed $v$ also corresponds to the magnitude of the tangential velocity of the wheel's circumference during revolution and is therefore the magnitude of the velocity of the mass $m$ as viewed from a reference frame S that moves along with the wheel's center.
 
-It is recognized that starting from a certain minimum value, $v_a$, of the wheel's speed, it can lift off the ground, whereupon a small vertical jump of the wheel occurs, as seen from the same reference frame S already mentioned.
+It is recognized from a certain minimum value, $v_a$, of the wheel speed; the wheel can then lift off the ground, resulting in a small vertical jump of the wheel as seen from the same reference system S already mentioned.
 
 Questions:
 
-a) Qualitatively draw, in figure 1, the vectors representing the forces acting on the mass $m$, in the position indicated in the figure, and their resultant, knowing that the mass $m$ describes a uniform circular motion with a radius equal to that of the wheel in the reference frame S.
-b) What is the magnitude of the resultant of the forces on the mass $m$, in terms of the parameters of the problem?
-c) Qualitatively draw, in figure 2, the vectors representing the forces acting on the wheel only, taking into account that the system moves with constant velocity $v$ in the horizontal direction, without slipping, at the instant corresponding to the figure.
-d) In what position of the mass $m$ is the wheel in conditions to lift off the ground (jump) when the minimum velocity $v_a$ is reached?
-e) Under the conditions of point d), what is the condition that must be satisfied for the wheel to lift off the ground?
-f) Determine the value of $v_a$ for $m = 50$ g and the mass of the wheel $M = 450$ g.
+a) Qualitatively draw, in Figure 1, the vectors representing the forces.
+Forces acting on mass $m$, at the position indicated in the figure, and their resultant, given that mass $m$ describes uniform circular motion with a radius equal to that of the wheel in reference frame S.
+b) What is the magnitude of the resultant of the forces acting on mass $m$, in
+In terms of the problem parameters?
+c) Qualitatively draw, in Figure 2, the vectors representing the forces.
+Acting solely on the wheel, taking into account that, at the instant corresponding to the figure, the system moves with constant velocity $v$ in the horizontal direction without slipping.
+d) At what position of the mass $m$ is the wheel able to detach from the
+Do I usually jump when the minimum speed $v_a$ is reached?
+e) Under the conditions of point d), what condition must be satisfied?
+So that the wheel lifts off the ground? f) Determine the value of $v_a$ for $m = 50$ g and the mass of the wheel $M = 450$ g.
 
-Assume that the acceleration of gravity is $g = 10.0\ \text{m/s}^2$.
+Suppose that the acceleration due to gravity is $g = 10.0\ \text{m/s}^2$.
 
-ARGENTINE OLYMPIAD
-OF PHYSICS 2005
+2005 Argentine Physics Olympiad
 
 National Instance
 
-EXPERIMENTAL TEST
-October 17, 2005
+EXPERIMENTAL TEST October 17, 2005
 
-- Write your name on all the sheets and number them.
-- Remember that you may not use programmable calculators or any other material not included in the exam, apart from writing utensils.
-- Before starting to solve each problem, carefully read the ENTIRE statement of the problem.
+- Write your name on all pages and number them.
+- Remember that you cannot use programmable calculators or any other ones
+Materials not included in the test, apart from writing utensils. - Before starting to solve each problem, read the entire statement of the problem carefully.
 
 Name:
 
-Total number of sheets submitted (including the cover page and the problem statements):
-Determination of the density of alcohol relative to that of water.
+Total number of sheets submitted (including the cover page and the problem statements): Determination of the density of alcohol relative to that of water.
 
-Archimedes' principle states
+Archimedes' principle expresses for us
 
-"A body submerged in a fluid receives an upward buoyant force equal to the weight of the volume of fluid displaced." With this information and using the following
+"A body immersed in a fluid experiences an upward buoyant force equal to the weight of the volume of fluid displaced." With this information and using the following
 
 Available elements
 
-• Alcohol
-• A 10 $\text{cm}^3$ syringe
-• A plastic cup containing ordinary water at room temperature. More water can be obtained if necessary.
-• A smaller plastic cup into which alcohol can be poured to load the syringe.
-• A test tube, assumed to have a uniform cross-section and wall thickness in its cylindrical part.
-• A water-insoluble marker.
-• A graduated square graduated in millimeters.
-• Sheets of graph paper. More can be requested if necessary.
-• Absorbent paper.
-• Sheets of blank paper. More can be requested if necessary.
+• Alcohol • One syringe of 10 $\text{cm}^3$ • One plastic cup containing plain water at room temperature. More water can be obtained if needed. • One smaller plastic cup into which alcohol can be poured to fill the syringe. • One test tube, assumed to have a uniform cross-section and wall thickness in its cylindrical part. • One marker that is insoluble in water. • One set square graduated in millimetres. • Sheets of graph paper. More can be requested if needed. • Absorbent paper. • Sheets of blank paper. More can be requested if needed.
 
-It is requested
+Requested
 
-To determine the density of alcohol relative to that of water at room temperature by means of the following
+Determine the density of alcohol relative to that of water at room temperature by means of the following
 
 Experimental procedure
 
-a) In a place near the closed end of the test tube, in the cylindrical part of it, draw a transverse reference line (A). See figure 1.
-b) Submerge the empty test tube in water and add to it the minimum amount of water so that it remains in a vertical position (see figure 1).
-c) From this level, add a small amount of water with the syringe and measure the distances $L_1$ and $L_2$. Repeat similar measurements for different amounts of water in the test tube.
-d) Plot the measured values of $L_1$ as a function of $L_2$ and draw the line that, in your judgment, best fits them.
-e) Determine the value of the slope of the drawn line and give an estimate of its error.
-f) Deduce the expression for the slope of the line in terms of the physical and geometric variables of the experiment. Clearly specify the variables and/or parameters you use in your calculations. For example, denote by $g$ the acceleration of gravity and by $\rho_a$ the density of water.
-Now with Alcohol:
+a) At a point near the closed end of the test tube, in the part
+For its cylindrical part, mark a transverse reference line (A). See Figure 1.
+b) Immerse the empty test tube in water and add the minimum amount to it.
+Amount of water such that it remains in a vertical position (see Figure 1).
+c) Starting from this level, add a small amount of water using the syringe and
+Measure the distances $L_1$ and $L_2$. Repeat similar measurements for different amounts of water in the test tube.
+d) Plot the measured values of $L_1$ against $L_2$ and draw the straight line that, to its
+criterion, best fit to them.
+e) Determine the value of the slope of the drawn line and give an estimate of its
+error. f) Derive the expression for the slope of the line in terms of the physical and geometric variables of the experiment. Clearly specify the variables and/or parameters used in your calculations. For example, denote $g$ as the acceleration due to gravity and $\rho_a$ as the density of water. Now with Alcohol:
 
-g) Submerge the empty test tube in the water and add to it the minimum amount of alcohol so that it remains in a vertical position (see figure 1).
-h) Starting from this level, add a small amount of alcohol with the syringe and measure the distances $L_1$ and $L_2$. Repeat similar measurements for different amounts of alcohol in the test tube.
-i) Plot the measured values of $L_1$ as a function of $L_2$ and draw the line that, in your judgment, best fits them.
-j) Determine the value of the slope of the drawn line and give an estimate of its error.
-k) Deduce the expression for the slope of the line in terms of the physical and geometric variables of the experiment. Clearly specify the variables and/or parameters you use in your calculations. For example, denote by $g$ the acceleration of gravity, by $\rho_a$ the density of water and by $\rho$ the density of alcohol.
+g) Submerge the empty test tube in the water and add the minimum amount of alcohol to the tube so that it remains in a vertical position (see Figure 1). h) Starting from this level, add a small amount of alcohol using the syringe and measure the distances $L_1$ and $L_2$. Repeat similar measurements for different amounts of alcohol in the test tube. i) Plot the measured values of $L_1$ as a function of $L_2$ and draw the straight line that, in your judgment, best fits them. j) Determine the value of the slope of the drawn line and provide an estimate of its error. k) Derive the expression for the slope of the line in terms of the physical and geometric variables of the experiment. Clearly specify the variables and/or parameters used in your calculations. For example, designate $g$ as the acceleration due to gravity, $\rho_a$ as the density of water, and $\rho$ as the density of alcohol.
 
 Determination of the density of alcohol relative to that of water:
 
-l) Using the slopes determined above, find the density of alcohol relative to that of water, with the corresponding estimate of its error.
+l) Using the slopes determined above, find the density of alcohol relative to that of water, along with the corresponding estimate of its error.
 
 Recommendations:
 
-If you change the liquid in the syringe or in the test tube, dry them well before the changes.
+If you change the liquid in the syringe or in the test tube, dry them thoroughly before making the change.
 
-At the end of the test, leave all the elements provided for the experiment on the table.
+When you finish the test, leave all the items provided for the experiment on the table.
+
+**Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]], [[Fluid Mechanics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Graph Linearization (metodo)|Graph Linearization]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Wheel (object)|Wheel]], [[Pipe-Tube (object)|Pipe/Tube]]
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/12-kt96hFZFVffo2PCl63oIz0w-0TUClo/view)

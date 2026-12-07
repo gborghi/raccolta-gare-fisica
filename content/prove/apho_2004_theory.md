@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2004 — Teorica — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/5,multidisciplina/mono,object/spring,object/satellite"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2004 — Teorica — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/5,multidisciplina/mono,object/spring,object/satellite,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -41,23 +41,30 @@ Note: The mass of the spring is negligible and the astronaut is floating.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Misurare la massa nello stato di assenza di peso**
+**Misura la massa nello stato di assenza di peso**
 
-Nelle navicelle spaziali in orbita attorno alla Terra si ha uno stato di assenza di peso, per cui non è possibile usare strumenti comuni per misurare il peso e quindi dedurre la massa dell'astronauta. Skylab 2 e alcune altre navicelle spaziali sono dotate di un Dispositivo per la Misura della Massa del Corpo, che consiste in una sedia fissata a un'estremità di una molla. L'altra estremità della molla è fissata a un punto fisso della navicella. L'asse della molla passa per il centro di massa della navicella. La costante elastica (la rigidità) della molla è $k = 605.6 \ \text{N/m}$.
+Nell'astronave in orbita attorno alla Terra, si verifica uno stato di assenza di peso, per cui non è possibile utilizzare strumenti ordinari per misurare il peso e poi dedurre la massa dell'astronauta. Skylab 2 e alcune altre navicelle spaziali sono dotate di un dispositivo per la misurazione della massa corporea, costituito da una sedia fissata a un'estremità di una molla. L'altra estremità della molla è fissata a un punto fisso dell'astronave. L'asse della molla passa per il centro di massa dell'astronave. La costante di forza (la rigidità) della molla è $k = 605.6 \ \text{N/m}$.
 
-**1.** Quando la navicella è ferma sul banco di prova, la sedia (senza persona) oscilla con il periodo $T_0 = 1.28195 \ \text{s}$.
+**1.** Quando il veicolo spaziale è fissato sulla rampa, la sedia (senza persona) oscilla con periodo $T_0 = 1.28195 \ \text{s}$.
 
-Calcolare la massa $m_0$ della sedia. *[2 punti]*
+Calcola la massa $m_0$ della sedia. *[2 punti]*
 
-**2.** Quando la navicella orbita attorno alla Terra, l'astronauta si sistema sulla sedia e misura il periodo $T'$ delle oscillazioni della sedia. Ottiene $T' = 2.33044 \ \text{s}$, quindi calcola in modo approssimato la sua massa. Si sente però insicuro e cerca di trovare il valore esatto della sua massa. Effettua nuovamente la misura del periodo di oscillazione della sedia (senza persona) e ottiene $T_0' = 1.27395 \ \text{s}$.
+**2.** Quando il veicolo spaziale orbita attorno alla Terra, l'astronauta si allaccia alla poltrona e misura il periodo $T'$ delle oscillazioni della poltrona. Ottiene $T' = 2.33044 \ \text{s}$, poi calcola approssimativamente la propria massa. Prova un certo dubbio e cerca di trovare il valore reale della propria massa. Misura di nuovo il periodo di oscillazione della poltrona (senza la persona) e ottiene $T_0' = 1.27395 \ \text{s}$.
 
-Qual è il valore esatto della massa dell'astronauta e della massa della navicella? *[4 punti]*
+Qual è il valore reale della massa dell'astronauta e della massa del veicolo? *[4 punti]*
 
-Nota: La massa della molla è trascurabile e l'astronauta è in sospensione.
+Nota: la massa della molla è trascurabile e l'astronauta fluttua.
+
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/14M5FHgQIszdvVNrL5F14Hk6yMLeYUF8e/view)
+
+**Topic:** [[Oscillations & Waves]]
+**Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Hooke's Law (metodo)|Hooke's Law]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Significant Figures (competenza)|Significant Figures]]
+**Objects:** [[Spring (object)|Spring]], [[Satellite (object)|Satellite]]
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="APhO 2004 — Teorica — Quesito 2" data-tags="kg/prova,paese/Asia,comp/APhO,topic/geometric-optics,argomento/ottica,difficolta/5,multidisciplina/mono,object/pipe-tube"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="APhO 2004 — Teorica — Quesito 2" data-tags="kg/prova,paese/Asia,comp/APhO,topic/geometric-optics,argomento/ottica,difficolta/5,multidisciplina/mono,object/pipe-tube,topic/mathematics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -130,7 +137,7 @@ $$ds = dz \sqrt{1 + \left(\frac{dx}{dz}\right)^2}$$
 **Topic:** [[Geometric Optics]], [[Mathematics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]], [[Differential Equations (metodo)|Differential Equations]], [[Calculus-Integration (metodo)|Calculus-Integration]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -139,55 +146,55 @@ $$ds = dz \sqrt{1 + \left(\frac{dx}{dz}\right)^2}$$
 
 ![[APhO_2004_theory_Q2_p1_f1.png]]
 
-Una fibra ottica è costituita da un nucleo cilindrico di raggio $a$, costituito da un materiale trasparente con un indice di rifrazione che varia gradualmente dal valore $n = n_1$ sull'asse a $n = n_2$ (con $1 < n_2 < n_1$) a una distanza $a$ dall'asse, secondo la formula
+Una fibra ottica è costituita da un nucleo cilindrico di raggio $a$, realizzato in un materiale trasparente il cui indice di rifrazione varia gradualmente dal valore $n = n_1$ sull'asse a $n = n_2$ (con $1 < n_2 < n_1$) a una distanza $a$ dall'asse, secondo la formula
 
 $$n = n(x) = n_1 \sqrt{1 - \alpha^2 x^2}$$
 
-dove $x$ è la distanza dall'asse del nucleo e $\alpha$ è una costante. Il nucleo è circondato da un rivestimento in materiale con indice di rifrazione costante $n_2$. Al di fuori della fibra si trova l'aria, con un indice di rifrazione $n_0$.
+dove $x$ è la distanza dall'asse del nucleo e $\alpha$ è una costante. Il nucleo è circondato da un rivestimento realizzato con un materiale avente indice di rifrazione costante $n_2$. All'esterno della fibra c'è l'aria, con indice di rifrazione $n_0$.
 
-Il $Oz$ deve essere l'asse della fibra, con O  al centro della fine della fibra.
+Sia $Oz$ l'asse della fibra, con O — il centro dell'estremità della fibra.
 
-Se si tratta di $n_0 = 1.000$; $n_1 = 1.500$; $n_2 = 1.460$, $a = 25 \ \mu\text{m}$.
+Dati $n_0 = 1.000$; $n_1 = 1.500$; $n_2 = 1.460$, $a = 25 \ \mu\text{m}$.
 
-**1.** Un raggio di luce monocromatico entra nella fibra al punto O sotto un angolo di incidenza $\theta_i$, il piano di incidenza essendo il piano $xOz$.
+**1.** Un raggio di luce monocromatico entra nella fibra nel punto O con un angolo d'incidenza $\theta_i$, essendo il piano d'incidenza il piano $xOz$.
 
-&nbsp;&nbsp;&nbsp;&nbsp;**a.** Mostra che in ogni punto della traiettoria della luce nella fibra, l'indice di rifrazione $n$ e l'angolo $\theta$ tra il raggio di luce e l'asse $Oz$ soddisfano la relazione $n \cos\theta = C$ dove $C$ è una costante. Trova l'espressione per $C$ in termini di $n_1$ e $\theta_i$. *[1,0 punti]*
+&nbsp;&nbsp;&nbsp;&nbsp;**a.** Dimostrare che in ogni punto della traiettoria della luce all'interno della fibra, l'indice di rifrazione $n$ e l'angolo $\theta$ tra il raggio di luce e l'asse $Oz$ soddisfano la relazione $n \cos\theta = C$, dove $C$ è una costante. Trovare l'espressione per $C$ in funzione di $n_1$ e $\theta_i$. *[1,0 punti]*
 
-&nbsp;&nbsp;&nbsp;&nbsp;**b.** Utilizzare il risultato trovato in 1.a. e la relazione trigonometrica $\cos\theta = \left(1 + \tan^2\theta\right)^{-\frac{1}{2}}$, dove $\tan\theta = \dfrac{dx}{dz} = x'$ è la pendenza della tangente sulla traiettoria al punto $(x, z)$, derivano un'equazione per $x'$. Trova l'espressione completa per $\alpha$ in termini di $n_1$, $n_2$ e $a$. Differenziando i due lati di questa equazione rispetto a $z$, trovi l'equazione per la seconda derivata $x''$. *[1,0 punti]*
+&nbsp;&nbsp;&nbsp;&nbsp;**b.** Utilizzando il risultato ottenuto in 1.a. e la relazione trigonometrica $\cos\theta = \left(1 + \tan^2\theta\right)^{-\frac{1}{2}}$, dove $\tan\theta = \dfrac{dx}{dz} = x'$ è il coefficiente angolare della tangente alla traiettoria nel punto $(x, z)$, ricavare un'equazione per $x'$. Trovare l'espressione completa per $\alpha$ in funzione di $n_1$, $n_2$ e $a$. Derivando rispetto a $z$ entrambi i membri di questa equazione, trovare l'equazione per la seconda derivata $x''$. *[1,0 punti]*
 
-&nbsp;&nbsp;&nbsp;&nbsp;**c.** Trova l'espressione di $x$ come funzione di $z$, cioè $x = f(z)$, che soddisfa l'equazione sopra. Questa è l'equazione della traiettoria della luce nella fibra. *[1,0 punti]*
+&nbsp;&nbsp;&nbsp;&nbsp;**c.** Trovare l'espressione di $x$ in funzione di $z$, cioè $x = f(z)$, che soddisfa l'equazione sopra indicata. Questa è l'equazione della traiettoria della luce all'interno della fibra. *[1,0 punti]*
 
-&nbsp;&nbsp;&nbsp;&nbsp;**d.** Segnare un periodo completo delle traiettorie dei raggi luminosi che entrano nella fibra sotto due angoli di incidenza diversi $\theta_i$. *[1,0 punti]*
+&nbsp;&nbsp;&nbsp;&nbsp;**d.** Disegna un periodo completo delle traiettorie dei raggi luminosi che entrano nella fibra con due diversi angoli di incidenza $\theta_i$. *[1,0 punti]*
 
 **2.** La luce si propaga nella fibra ottica.
 
-&nbsp;&nbsp;&nbsp;&nbsp;**a.** Trova l'angolo di incidenza massimo $\theta_{iM}$, sotto il quale il raggio di luce può ancora propagarsi all'interno del nucleo della fibra. *[1,5 punti]*
+&nbsp;&nbsp;&nbsp;&nbsp;**a.** Determina l'angolo d'incidenza massimo $\theta_{iM}$, al di sotto del quale il raggio di luce può ancora propagarsi all'interno del nucleo della fibra. *[1,5 punti]*
 
-&nbsp;&nbsp;&nbsp;&nbsp;**b.** Determinare l'espressione per la coordinata $z$ dei punti di attraversamento di un raggio di luce con asse $Oz$ per $\theta_i \neq 0$. *[1,5 punti]*
+&nbsp;&nbsp;&nbsp;&nbsp;**b.** Determina l'espressione per la coordinata $z$ dei punti di intersezione di un raggio di luce con l'asse $Oz$ per $\theta_i \neq 0$. *[1,5 punti]*
 
-La luce viene utilizzata per trasmettere segnali sotto forma di impulsi di luce molto brevi (di larghezza di impulso trascurabile).
+**3.** La luce viene utilizzata per trasmettere segnali sotto forma di impulsi luminosi molto brevi (con una larghezza d'impulso trascurabile).
 
-&nbsp;&nbsp;&nbsp;&nbsp;**a.** Determina il tempo $\tau$ necessario per il viaggio della luce dal punto O al primo punto di attraversamento con $Oz$ per l'angolo di incidenza $\theta_i \neq 0$ e $\theta_i \leq \theta_{iM}$.
+&nbsp;&nbsp;&nbsp;&nbsp;**a.** Determina il tempo $\tau$ necessario alla luce per percorrere la distanza dal punto O al primo punto di intersezione con $Oz$, per l'angolo d'incidenza $\theta_i \neq 0$ e $\theta_i \leq \theta_{iM}$.
 
-Il rapporto tra le coordinate $z$ del primo punto di attraversamento e $\tau$ è chiamato velocità di propagazione del segnale luminoso lungo la fibra. Supponiamo che questa velocità varia monotone con $\theta_i$. Trova questa velocità (chiamata $v_M$) per $\theta_i = \theta_{iM}$.
+Il rapporto tra la coordinata $z$ del primo punto di intersezione e $\tau$ è chiamato velocità di propagazione del segnale luminoso lungo la fibra. Si supponga che questa velocità vari monotonicamente con $\theta_i$. Determinare questa velocità (chiamata $v_M$) per $\theta_i = \theta_{iM}$.
 
-Trova anche la velocità di propagazione (chiamata $v_0$) della luce lungo l'asse $Oz$.
+Trova inoltre la velocità di propagazione (chiamata $v_0$) della luce lungo l'asse $Oz$.
 
 Confronta le due velocità. *[3,25 punti]*
 
-Il fascio luminoso che trasporta i segnali è un fascio di convergenza che entra nella fibra a O sotto diversi angoli di incidenza $\theta_i$ con $0 \leq \theta_i \leq \theta_{iM}$. Calcolare la frequenza di ripetizione più alta $f$ degli impulsi del segnale, in modo che a distanza $z = 1000 \ \text{m}$ siano ancora separati due impulsi consecutivi (cioè che gli impulsi non si sovrappongono). *[1,75 punti]*
+&nbsp;&nbsp;&nbsp;&nbsp;**b.** Il fascio luminoso che trasporta i segnali è un fascio convergente che entra nella fibra in O con angoli di incidenza diversi $\theta_i$ e $0 \leq \theta_i \leq \theta_{iM}$. Calcolare la frequenza di ripetizione più alta $f$ degli impulsi di segnale, in modo che a una distanza $z = 1000 \ \text{m}$ due impulsi consecutivi siano ancora separati (vale a dire che gli impulsi non si sovrappongono). *[1,75 punti]*
 
 **Attenzione**
 
-1. Le proprietà onduali della luce non sono considerate in questo problema.
+1. In questo problema non si tengono in considerazione le proprietà ondulatorie della luce.
 
-2. Non si deve considerare la dispersione cromatica della fibra.
+2. Trascurare qualsiasi dispersione cromatica nella fibra.
 
 3. La velocità della luce nel vuoto è $c = 2.998 \times 10^8 \ \text{m/s}$.
 
 4. È possibile utilizzare le seguenti formule:
 
-- La lunghezza di un piccolo elemento d'arco $ds$ nel piano $xOz$ è
+- La lunghezza di un piccolo elemento di arco $ds$ nel piano $xOz$ è
 
 $$ds = dz \sqrt{1 + \left(\frac{dx}{dz}\right)^2}$$
 
@@ -195,18 +202,18 @@ $$ds = dz \sqrt{1 + \left(\frac{dx}{dz}\right)^2}$$
 
 - $\displaystyle \int \frac{z^2 \, dz}{\sqrt{a^2 - b^2 z^2}} = -\frac{z\sqrt{a^2 - b^2 z^2}}{2b^2} + \frac{a^2 \, Arc\sin\dfrac{bz}{a}}{2b^3}$
 
-- $Arc\sin x$ è la funzione inversa della funzione seno. Il suo valore è pari all'angolo il cui seno è $x$, se $y = Arc\sin x$ allora $\sin y = x$.
+- $Arc\sin x$ è la funzione inversa della funzione seno. Il suo valore è uguale all'angolo il cui seno è $x$; se $y = Arc\sin x$, allora $\sin y = x$.
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1qQAH16N1EwfrkVWcnGKzm8K2vXVyJc-t/view)
 
 **Topic:** [[Geometric Optics]], [[Mathematics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]], [[Differential Equations (metodo)|Differential Equations]], [[Calculus-Integration (metodo)|Calculus-Integration]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="APhO 2004 — Teorica — Quesito 3" data-tags="kg/prova,paese/Asia,comp/APhO,topic/thermodynamics,argomento/termodinamica,difficolta/5,multidisciplina/mono,object/cylinder,object/piston,object/gas"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="APhO 2004 — Teorica — Quesito 3" data-tags="kg/prova,paese/Asia,comp/APhO,topic/thermodynamics,argomento/termodinamica,difficolta/5,multidisciplina/mono,object/cylinder,object/piston,object/gas,topic/kinetic-theory"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -292,53 +299,53 @@ where $T$ is boiling temperature of water under pressure $p$, $\mu$ — its mola
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Compressione e espansione di un sistema a due gas**
+**Compressione ed espansione di un sistema a due gas**
 
-Un cilindro è diviso in due comparti con una partizione mobile NM. Il compartimento a sinistra è limitato dal fond del cilindro e dalla partizione NM (Figura 1). Questo compartimento contiene un mol di vapore d'acqua. Il compartimento a destra è limitato dalla partizione NM e da un pistone mobile AB. Questo compartimento contiene un mole di gas azoto ($N_2$).
+Un cilindro è diviso in due compartimenti da una parete divisoria mobile NM. Il compartimento a sinistra è delimitato dal fondo del cilindro e dalla parete divisoria NM (Figura 1). Questo compartimento contiene un mole di vapore acqueo. Il compartimento a destra è delimitato dalla parete divisoria NM e da un pistone mobile AB. Questo compartimento contiene un mole di gas azoto ($N_2$).
 
-All'inizio, i volumi e le temperature dei gas in due compartimenti sono uguali. La partizione NM è ben calore conduttivo. La sua capacità termico è molto piccola e può essere trascurata.
+Inizialmente, i volumi e le temperature dei gas nei due scomparti sono uguali. La parete divisoria NM è un buon conduttore di calore. La sua capacità termica è molto piccola e può essere trascurata.
 
 ![[APhO_2004_theory_Q3_p1_f1.png]]
 
-Il volume specifico di acqua liquida è trascurabile rispetto al volume specifico di vapore idrico alla stessa temperatura.
+Il volume specifico dell'acqua liquida è trascurabile rispetto al volume specifico del vapore acqueo alla stessa temperatura.
 
-Il calore latente specifico di vaporizzazione $L$ è definito come la quantità di calore che deve essere consegnata a una unità di massa di sostanza per convertire la sostanza dallo stato liquido in vapore alla stessa temperatura. Per l'acqua a $T_0 = 373 \ \text{K}$, $L = 2250 \ \text{kJ/kg}$.
+Il calore latente specifico di vaporizzazione $L$ è definito come la quantità di calore che deve essere fornita a un'unità di massa di sostanza per convertirla dallo stato liquido a quello di vapore alla stessa temperatura. Per l'acqua a $T_0 = 373 \ \text{K}$, $L = 2250 \ \text{kJ/kg}$.
 
-**1.** Supponiamo che il pistone e la parete del cilindro siano conducenti al calore, la partizione NM può scivolare liberamente senza attrito. Lo stato iniziale dei gas nel cilindro è definito come segue:
+**1.** Si supponga che il pistone e la parete del cilindro siano conduttori di calore e che la parete di separazione NM possa scorrere liberamente senza attrito. Lo stato iniziale dei gas nel cilindro è definito come segue:
 
 Pressione $p_1 = 0.5 \ \text{atm.}$; volume totale $V_1 = 2V_0$; temperatura $T_1 = 373 \ \text{K}$.
 
-Il pistone AB comprime lentamente i gas in un processo quasi-statico (quasi-equilibrio) e isotermo al volume finale $V_F = V_0/4$.
+Il pistone AB comprime lentamente i gas in un processo quasi statico (quasi in equilibrio) e isotermo fino al volume finale $V_F = V_0/4$.
 
-&nbsp;&nbsp;&nbsp;&nbsp;**a.** Disegna la curva $p(V)$, cioè la curva che rappresenta la dipendenza della pressione $p$ sul volume totale $V$ di entrambi i gas nel cilindro a temperatura $T_1$. Calcolare le coordinate dei punti importanti della curva. *[1,5 pts]*
+&nbsp;&nbsp;&nbsp;&nbsp;**a.** Tracciare la curva $p(V)$, cioè la curva che rappresenta la dipendenza della pressione $p$ dal volume totale $V$ di entrambi i gas nel cilindro a temperatura $T_1$. Calcolare le coordinate dei punti importanti della curva. *[1.5 punti]*
 
-Costante del gas: $R = 8.31 \ \text{J/mol.K}$ o $R = 0.0820 \ \text{L.atm./mol.K}$
+Costante dei gas: $R = 8.31 \ \text{J/mol.K}$ o $R = 0.0820 \ \text{L.atm./mol.K}$
 
-Un'ATM. $= 101.3 \ \text{kPa}$;
+1 atm. $= 101.3 \ \text{kPa}$;
 
-Sotto la pressione $p_0 = 1$ atm, l'acqua bolle a temperatura $T_0 = 373 \ \text{K}$.
+Sotto la pressione di $p_0 = 1$ atm, l'acqua bolle alla temperatura di $T_0 = 373 \ \text{K}$.
 
-&nbsp;&nbsp;&nbsp;&nbsp;**b.** Calcolare il lavoro svolto dal pistone nel processo di compressione dei gas. *[1,0 pts]*
+&nbsp;&nbsp;&nbsp;&nbsp;**b.** Calcolare il lavoro compiuto dal pistone nel processo di compressione dei gas. *[1,0 punti]*
 
 $$\int \frac{dV}{V} = \ln V$$
 
-&nbsp;&nbsp;&nbsp;&nbsp;**c.** Calcolare il calore trasmesso all'esterno nel processo. *[1,5 pts]*
+&nbsp;&nbsp;&nbsp;&nbsp;**c.** Calcolare il calore ceduto all'esterno nel processo. *[1,5 pt]*
 
-**2.** Tutte le condizioni come in 1. se non è che vi sia attrito tra la partizione NM e la parete del cilindro in modo che NM si sposthi solo quando la differenza delle pressioni che agiscono sulle sue due facce opposte raggiunge 0,5 atm. e sopra (supponendo che i coefficienti di attrito statico e cinetico siano uguali).
+**2.** Tutte le condizioni come in 1., tranne il fatto che c'è attrito tra la parete di separazione NM e la parete del cilindro, cosicché NM si sposta solo quando la differenza delle pressioni che agiscono sulle sue due facce opposte raggiunge 0,5 atm. o più (supponendo che i coefficienti di attrito statico e cinetico siano uguali).
 
-&nbsp;&nbsp;&nbsp;&nbsp;**a.** Disegnare la curva $p(V)$ che rappresenta la pressione $p$ nel compartimento destro in funzione del volume totale $V$ di entrambi i gas nel cilindro a temperatura costante $T_1$. *[1,5 pts]*
+&nbsp;&nbsp;&nbsp;&nbsp;**a.** Tracciare la curva $p(V)$ che rappresenta la pressione $p$ nel compartimento destro in funzione del volume totale $V$ di entrambi i gas nel cilindro, a temperatura costante $T_1$. *[1.5 pt]*
 
-&nbsp;&nbsp;&nbsp;&nbsp;**b.** Calcolare il lavoro svolto dal pistone nel comprimere i gas. *[0,5 pts]*
+&nbsp;&nbsp;&nbsp;&nbsp;**b.** Calcola il lavoro compiuto dal pistone nel comprimere i gas. *[0.5 punti]*
 
-&nbsp;&nbsp;&nbsp;&nbsp;**c.** Dopo che il volume dei gas raggiunge il valore $V_F = V_0/4$, il pistone AB si sposta lentamente verso destra e determina un processo quasi statico e isotermo di espansione di entrambe le sostanze (acqua e azoto) fino al volume totale iniziale $2V_0$. Continuare a disegnare il diagramma della domanda 2.a. la curva che rappresenta questo processo *[2.0 pts]*
+&nbsp;&nbsp;&nbsp;&nbsp;**c.** Dopo che il volume dei gas raggiunge il valore $V_F = V_0/4$, il pistone AB si sposta lentamente verso destra e determina un processo di espansione quasi statico e isotermo di entrambe le sostanze (acqua e azoto) fino al volume totale iniziale $2V_0$. Continua a tracciare nel diagramma della questione 2.a. la curva che rappresenta questo processo *[2,0 punti]*
 
-*Suggetta per 2. *
+*Suggerimento per il 2.*
 
-Crea una tabella come quella mostrata qui e usala per disegnare le curve come richiesto nel punto 2.a. e 2.c.
+Crea una tabella come quella mostrata qui e utilizzala per tracciare le curve come richiesto in 2.a e 2.c.
 
- Stato  Compartimento sinistro Volume  Pressione  Compartimento destro Volume  Pressione  Volume totale  Pressione sul pistone AB 
+| Stato | Volume \| Pressione del compartimento sinistro | Volume \| Pressione del compartimento destro | Volume totale | Pressione sul pistone AB |
 |---|---|---|---|---|
-| initial | $V_0$ \| 0.5 atm. | $V_0$ \| 0.5 atm. | $2V_0$ | 0.5 atm. |
+| iniziale | $V_0$ \| 0,5 atm | $V_0$ \| 0,5 atm | $2V_0$ | 0,5 atm |
 | 2 | \| | \| | | |
 | 3 | \| | \| | | |
 | . | \| | \| | | |
@@ -346,21 +353,21 @@ Crea una tabella come quella mostrata qui e usala per disegnare le curve come ri
 | . | \| | \| | | |
 | . | \| | \| | | |
 | . | \| | \| | | |
-| final | \| | \| | $2V_0$ | |
+| finale | \| | \| | $2V_0$ | |
 
-**3.** Supponiamo che la parete e il fond del cilindro e del pistone siano isolanti termici, la partizione NM sia fissa e termostatica, lo stato iniziale dei gas è come in 1. Il pistone AB si muove lentamente verso il lato destro e aumenta il volume del compartimento destro fino a quando il vapore d'acqua inizia a condensi nel compartimento sinistro.
+**3.** Si supponga che la parete, il fondo del cilindro e il pistone siano isolanti termici, che la parete divisoria NM sia fissa e conduttiva al calore, e che lo stato iniziale dei gas sia quello descritto in 1. Il pistone AB si sposta lentamente verso il lato destro e aumenta il volume del compartimento destro finché il vapore acqueo non inizia a condensarsi nel compartimento sinistro.
 
-&nbsp;&nbsp;&nbsp;&nbsp;**a.** Calcolare il volume finale del compartimento destro. * [3 pts] *
+&nbsp;&nbsp;&nbsp;&nbsp;**a.** Calcola il volume finale del vano destro. *[3 punti]*
 
-&nbsp;&nbsp;&nbsp;&nbsp;**b.** Calcolare il lavoro svolto dal gas in questa espansione. *[1 pts]*
+&nbsp;&nbsp;&nbsp;&nbsp;**b.** Calcola il lavoro compiuto dal gas in questa espansione. *[1 pt]*
 
-Il rapporto tra capacità termico isobarica e isochorica $\gamma = \dfrac{C_p}{C_V}$ per l'azoto è $\gamma_1 = \dfrac{7}{5}$ e per il vapore acqueo $\gamma_2 = \dfrac{8}{6}$.
+Il rapporto tra il calore specifico a pressione costante e quello a volume costante $\gamma = \dfrac{C_p}{C_V}$ è $\gamma_1 = \dfrac{7}{5}$ per l'azoto e $\gamma_2 = \dfrac{8}{6}$ per il vapore acqueo.
 
-Nell'intervallo di temperatura da 353 K a 393 K si può usare la seguente formula approssimativa:
+Nell'intervallo di temperatura da 353 K a 393 K si può utilizzare la seguente formula approssimata:
 
 $$p = p_0 \, exp\left[-\frac{\mu L}{R}\left(\frac{1}{T} - \frac{1}{T_0}\right)\right]$$
 
-se $T$ è la temperatura di bollio dell'acqua sotto pressione $p$, $\mu$  la sua massa molare. I seguenti tipi di $p_0$, $L$ e $T_0$ sono indicati sopra.
+dove $T$ è la temperatura di ebollizione dell'acqua a pressione $p$, $\mu$ è la sua massa molare. $p_0$, $L$ e $T_0$ sono indicati sopra.
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1fyZ9nRcTeN0C6jjUZ5SomNvRL6PZv2_7/view)
 

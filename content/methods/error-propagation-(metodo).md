@@ -5,8 +5,6 @@ concept_id: method_error_propagation
 tags:
   - graph/method
 ---
-<img class="concept-icon" src="../static/concept-icons/error-propagation-metodo.svg" alt="" loading="lazy">
-
 
 
 *Method* — **546** problemi/quesiti.

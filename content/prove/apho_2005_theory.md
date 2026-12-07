@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2005 — Teorica — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/5,multidisciplina/multi,object/gas,object/cylinder,object/piston,object/spring,object/pendulum"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2005 — Teorica — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/5,multidisciplina/multi,object/gas,object/cylinder,object/piston,object/spring,object/pendulum,topic/oscillations-e-waves,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -57,31 +57,31 @@ How many cycles of this maneuver does it take for the child to build up the ampl
 
 ### 1A. Cilindro a molla con pistone massiccio
 
-Si considerino $n = 2$ moli di gas elio ideale a pressione $P_0$, volume $V_0$ e temperatura $T_0 = 300\ \text{K}$, poste in un contenitore cilindrico verticale (vedi Figura 1.1). Un pistone orizzontale mobile, privo di attrito, di massa $m = 10\ \text{kg}$ (si assuma $g = 9.8\ \text{m/s}^2$) e con area della sezione trasversale $A = 500\ \text{cm}^2$, comprime il gas, lasciando vuota la sezione superiore del contenitore. Una molla verticale è fissata al pistone e alla parete superiore del contenitore. Si trascuri qualsiasi perdita di gas attraverso il contatto superficiale tra i componenti, e si trascurino le capacità termiche specifiche del contenitore, del pistone e della molla. Inizialmente il sistema è in equilibrio e la molla non è deformata. Si trascuri la massa della molla.
+Si considerino $n = 2$ moli di gas elio ideale a pressione $P_0$, volume $V_0$ e temperatura $T_0 = 300\ \text{K}$, poste in un contenitore cilindrico verticale (vedi Figura 1.1). Un pistone orizzontale mobile e privo di attrito, di massa $m = 10\ \text{kg}$ (si assuma $g = 9.8\ \text{m/s}^2$) e con sezione trasversale $A = 500\ \text{cm}^2$, comprime il gas, lasciando vuota la sezione superiore del contenitore. Una molla verticale è fissata al pistone e alla parete superiore del contenitore. Si trascuri qualsiasi perdita di gas attraverso il contatto superficiale tra i componenti e si neghittiscano le capacità termiche specifiche del contenitore, del pistone e della molla. Inizialmente il sistema è in equilibrio e la molla è a riposo, non deformata. Si trascuri la massa della molla.
 
-**a.** Calcolare la frequenza $f$ di piccola oscillazione del pistone, quando è leggermente spostato dalla posizione di equilibrio. (2 punti)
+**a.** Calcola la frequenza $f$ delle piccole oscillazioni del pistone quando viene spostato leggermente dalla posizione di equilibrio. (2 punti)
 
 ![[_attachments/APhO_2005_theory/APhO_2005_theory_Q1_p1_f1.png]]
 *Figura 1.1*
 
-**b.** Poi il pistone viene spinto verso il basso fino a quando il volume del gas è dimezzato e rilasciato a velocità zero. Calcolare il valore (s) del volume del gas quando la velocità del pistone è
+**b.** Poi il pistone viene spinto verso il basso finché il volume del gas non viene dimezzato, e viene rilasciato con velocità nulla. Calcolare il valore o i valori del volume del gas quando la velocità del pistone è
 
 $$\sqrt{\frac{4 g V_0}{5 A}}$$
 
 (3 punti)
 
-Sia la costante elastica $k = mgA/V_0$. Tutti i processi nel gas sono adiabatici. Costante del gas $R = 8.314\ \text{J K}^{-1}\text{mol}^{-1}$. Per il gas monoatomico (elio), utilizzare la costante di Laplace $\gamma = 5/3$.
+Sia $k = mgA/V_0$ la costante elastica della molla. Tutti i processi nel gas sono adiabatici. Costante del gas $R = 8.314\ \text{J K}^{-1}\text{mol}^{-1}$. Per il gas monoatomico (elio), utilizzare la costante di Laplace $\gamma = 5/3$.
 
 ### 1B. L'oscillazione parametrica (5 punti)
 
-Un bambino accresce il movimento di uno swing in piedi e in squat. La traiettoria seguita dal centro di massa del bambino è illustrata nella figura. 1.2. Se il bambino è in piedi, $r_u$ è la distanza radial dal centro di massa del bambino quando si sta in piedi, mentre $r_d$ è la distanza radial dal centro di massa del bambino quando si sta inclinando. Il rapporto di $r_d$ a $r_u$ deve essere $2^{1/10} = 1.072$, cioè il bambino muove il suo centro di massa di circa il 7% rispetto alla sua distanza radial media dal pivot dello swing.
+Un bambino genera il moto di un'altalena alzandosi in piedi e accovacciandosi. La traiettoria seguita dal centro di massa del bambino è illustrata nella Fig. 1.2. Sia $r_u$ la distanza radiale dal fulcro dell'altalena al centro di massa del bambino quando il bambino è in piedi, mentre $r_d$ è la distanza radiale dal fulcro dell'altalena al centro di massa del bambino quando il bambino è accovacciato. Sia $2^{1/10} = 1.072$ il rapporto tra $r_d$ e $r_u$; in altre parole, il bambino sposta il proprio centro di massa di circa il 7% rispetto alla propria distanza radiale media dal fulcro dell'altalena.
 
-Per mantenere l'analisi semplice si presume che lo swing sia meno di massa, che l'ampiezza dello swing sia sufficientemente piccola e che la massa del bambino risieda al suo centro di massa. Si presume inoltre che i passaggi da squatting a stand (i passaggi da A a B e da E a F) siano rapidi rispetto al ciclo di swing e possono essere considerati istantanei. Si presume altresì che le transizioni di squatting (le transizioni da C a D e da G a H) possano essere considerate immediate.
+Per mantenere semplice l'analisi, si assume che l'altalena sia priva di massa, che l'ampiezza dell'oscillazione dell'altalena sia sufficientemente piccola e che la massa del bambino sia concentrata nel suo centro di massa. Si assume inoltre che le transizioni dallo squat alla posizione eretta (le transizioni da A a B e da E a F) siano rapide rispetto al ciclo dell'oscillazione dell'altalena e possano essere considerate istantanee. Analogamente, si assume che anche le transizioni nello squat (le transizioni da C a D e da G a H) possano essere considerate come avvenimenti istantanei.
 
 ![[_attachments/APhO_2005_theory/APhO_2005_theory_Q1_p2_f2.png]]
 *Figura 1.2*
 
-Quanti cicli di questa manovra ci vogliono per aumentare l'ampiezza (o la velocità angolare massima) dello swing di un fattore due?
+Quanti cicli di questa manovra occorrono perché il bambino raddoppi l'ampiezza (o la velocità angolare massima) dell'oscillazione?
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1W824ziTn9eYHnflI64HFDAFYYdU8Dnio/view)
 
@@ -92,7 +92,7 @@ Quanti cicli di questa manovra ci vogliono per aumentare l'ampiezza (o la veloci
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="APhO 2005 — Teorica — Quesito 2" data-tags="kg/prova,paese/Asia,comp/APhO,topic/magnetism,argomento/elettromagnetismo,difficolta/5,multidisciplina/mono,object/electron,object/solenoid,object/particle-beam,object/magnet"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="APhO 2005 — Teorica — Quesito 2" data-tags="kg/prova,paese/Asia,comp/APhO,topic/magnetism,argomento/elettromagnetismo,difficolta/5,multidisciplina/mono,object/electron,object/solenoid,object/particle-beam,object/magnet,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -155,49 +155,49 @@ The beam will be focused due to the fringe field. Calculate the approximate foca
 
 <div class="qlang-split" data-lang="it"></div>
 
-### Concentramento magnetico
+### Focalizzazione magnetica
 
-Esistono molti dispositivi che utilizzano fasci fini di particelle cariche. Il tubo a raggi catodici utilizzato negli osciloscopi, nei ricevitori televisivi o nei microscopi elettronici. In questi dispositivi il fascio di particelle è focalizzato e deviato in modo molto simile a quello di un fascio di luce in uno strumento ottico.
+Esistono molti dispositivi che utilizzano sottili fasci di particelle cariche. Il tubo a raggi catodici è impiegato negli oscilloscopi, nei ricevitori televisivi o nei microscopi elettronici. In questi dispositivi, il fascio di particelle viene focalizzato e deviato in modo molto simile a come un fascio di luce viene focalizzato e deviato in uno strumento ottico.
 
-I raggi delle particelle possono essere focalizzati da campi elettrici o da campi magnetici. Nel problema 2A e 2B vedremo come il raggio può essere focalizzato da un campo magnetico.
+I fasci di particelle possono essere focalizzati da campi elettrici o da campi magnetici. Nei problemi 2A e 2B vedremo come il fascio può essere focalizzato da un campo magnetico.
 
-### 2A. Solenoide di messa a fuoco magnetica (4 punti)
+### 2A. Solenoide di focalizzazione magnetica (4 punti)
 
-La figura 2.1 mostra un cannone elettronico situato all'interno (vicino al centro) di un lungo solenoide. Gli elettroni che emergono dal buco dell'anodo hanno una piccola componente di velocità trasversale. L'elettrone seguirà un percorso elicottero. Dopo una volta completa, l'elettrone ritornerà all'asse che collega il buco e il punto F. Con la regolazione corretta del campo magnetico $B$ all'interno del solenoide, tutti gli elettroni convergono nello stesso punto F dopo una volta completa. Utilizzi i seguenti dati:
+La Figura 2.1 mostra un cannone elettronico situato all'interno (vicino al centro) di una lunga solenoide. Gli elettroni che emergono dal foro sull'anodo hanno una piccola componente di velocità trasversale. L'elettrone seguirà una traiettoria elicoidale. Dopo un giro completo, l'elettrone tornerà sull'asse che congiunge il foro e il punto F. Regolando correttamente il campo magnetico $B$ all'interno della solenoide, tutti gli elettroni convergeranno nello stesso punto F dopo un giro completo. Utilizzare i seguenti dati:
 
 - La differenza di tensione che accelera gli elettroni $V = 10\ \text{kV}$
-- Distanza tra l'anodo e il punto di fuoco F, $L = 0.50\ \text{m}$
+- La distanza tra l'anodo e il punto focale F, $L = 0.50\ \text{m}$
 - La massa di un elettrone $m = 9.11 \times 10^{-31}\ \text{kg}$
 - La carica di un elettrone $e = 1.60 \times 10^{-19}\ \text{C}$
 - $\mu_0 = 4\pi \times 10^{-7}\ \text{H/m}$
-- Trattare il problema in modo non relativistico
+- Tratta il problema in modo non relativistico
 
-**a.** Calcolare $B$ in modo che l'elettrone ritorni all'asse al punto F dopo una volta completa. (3 punti)
+**a.** Calcola $B$ in modo che l'elettrone torni sull'asse nel punto F dopo una rotazione completa. (3 punti)
 
-**b.** Trova la corrente nel solenoide se quest'ultimo ha 500 giri per metro. 1 punto)
+**b.** Determina la corrente nel solenoide se quest'ultimo ha 500 spire per metro. (1 punto)
 
 ![[_attachments/APhO_2005_theory/APhO_2005_theory_Q2_p1_f1.png]]
 *Figura 2.1*
 
-### 2B. Concentramento magnetico (campo di fringing) (6 punti)
+### 2B. Focalizzazione magnetica (campo di fringing) (6 punti)
 
-Due magneti a poli posizionati su piani orizzontali sono separati da una certa distanza in modo che il campo magnetico tra loro sia $B$ in direzione verticale (vedere figura 2.2). Le facce dei pali sono rettangolari, con lunghezza $l$ e larghezza $w$. Considerate il campo di margine vicino ai bordi dei poli (il campo di margine è un campo particolarmente associato agli effetti di bordo). Supponiamo che l'estensione del campo di margine sia $b$ (vedi figura. 2.3). Il campo di margine ha due componenti $B_x\,\mathbf{i}$ e $B_z\,\mathbf{k}$. Per semplicità, supponiamo che $|B_x| = B|z|/b$ dove $z = 0$ sia il piano medio del divario, esplicitamente:
+Due magneti a due poli, posizionati su piani orizzontali, sono separati da una certa distanza tale che il campo magnetico tra di essi sia $B$ in direzione verticale (vedi Figura 2.2). Le facce dei poli sono rettangolari, con lunghezza $l$ e larghezza $w$. Si consideri il campo di bordo vicino ai bordi dei poli (il campo di bordo è il campo particolarmente associato agli effetti di bordo). Si supponga che l'estensione del campo di bordo sia $b$ (vedi Fig. 2.3). Il campo di bordo ha due componenti, $B_x\,\mathbf{i}$ e $B_z\,\mathbf{k}$. Per semplicità, si assuma che $|B_x| = B|z|/b$, dove $z = 0$ è il piano mediano dell'interstizio, esplicitamente:
 
-- quando la particella entra nel campo marginale $B_x = +B z / b$,
-- quando la particella entra nel campo di margine dopo aver attraversato il magnete, $B_x = -B z / b$
+- quando la particella entra nel campo periferico $B_x = +B z / b$,
+- quando la particella entra nel campo marginale dopo aver attraversato il magnete, $B_x = -B z / b$
 
 ![[_attachments/APhO_2005_theory/APhO_2005_theory_Q2_p2_f2.png]]
-*Fig. 2.2: Vista complessiva (nota che $\theta$ è molto piccolo).*
+*Fig. 2.2: Vista d'insieme (si noti che $\theta$ è molto piccolo).*
 
 ![[_attachments/APhO_2005_theory/APhO_2005_theory_Q2_p3_f3.png]]
-*Figura 2.3. Campo di margine*
+*Figura 2.3. Campo di bordo*
 
-Un raggio parallelo stretto di particelle, ciascuna di massa $m$ e carica positiva $q$, entra nel magnete (vicino al centro) con una velocità elevata $v$ parallela al piano orizzontale. La dimensione verticale del fascio è paragonabile alla distanza tra i poli magnetici. Un certo raggio entra nel magnete ad un angolo $\theta$ dalla linea centrale del magnete e lascia il magnete ad un angolo $-\theta$ (vedere figura 2.4.). Supponiamo che $\theta$ sia molto piccolo). Supponiamo che l'angolo $\theta$ con cui la particella entra nel campo di margine sia lo stesso dell'angolo $\theta$ quando entra nel campo uniforme.
+Un fascio parallelo stretto di particelle, ciascuna di massa $m$ e carica positiva $q$, entra nel magnete (vicino al centro) con una elevata velocità $v$ parallela al piano orizzontale. Le dimensioni verticali del fascio sono paragonabili alla distanza tra i poli del magnete. Un certo fascio entra nel magnete con un angolo $\theta$ rispetto alla linea centrale del magnete e esce dal magnete con un angolo $-\theta$ (vedi Figura 2.4. Si assuma che $\theta$ sia molto piccolo). Si assuma che l'angolo $\theta$ con cui la particella entra nel campo di fuga sia uguale all'angolo $\theta$ con cui essa entra nel campo uniforme.
 
 ![[_attachments/APhO_2005_theory/APhO_2005_theory_Q2_p3_f4.png]]
-*Figura 2.4. Vista di cima*
+*Figura 2.4. Vista in pianta*
 
-Il raggio sarà focalizzato a causa del campo di margine. Calcolare la distanza focale approssimativa se definiamo la distanza focale come illustrato nella figura 2.5 (assumere $b \ll l$ e supporre che la componente $z$ della deflessione nel campo magnetico uniforme $B$ sia molto piccola).
+Il fascio sarà focalizzato a causa del campo di bordo. Calcolare la lunghezza focale approssimativa se definiamo la lunghezza focale come illustrato nella Figura 2.5 (si assuma $b \ll l$ e si assuma che la componente $z$ della deviazione nel campo magnetico uniforme $B$ sia molto piccola).
 
 ![[_attachments/APhO_2005_theory/APhO_2005_theory_Q2_p4_f5.png]]
 *Figura 2.5. Vista laterale*
@@ -211,7 +211,7 @@ Il raggio sarà focalizzato a causa del campo di margine. Calcolare la distanza 
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="APhO 2005 — Teorica — Quesito 3" data-tags="kg/prova,paese/Asia,comp/APhO,topic/special-relativity,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/mirror,object/photon"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="APhO 2005 — Teorica — Quesito 3" data-tags="kg/prova,paese/Asia,comp/APhO,topic/special-relativity,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/mirror,object/photon,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -264,42 +264,42 @@ By referring to figure 3.3 for light wave propagation or using other methods, de
 
 <div class="qlang-split" data-lang="it"></div>
 
-### Deformazione della luce da uno specchio in movimento
+### Deflessione della luce da uno specchio in movimento
 
-Il riflesso della luce da uno specchio relativistico non è una novità. Einstein ha discusso la possibilità o elaborato il processo utilizzando la trasformazione di Lorentz per ottenere la formula di riflessione a causa di uno specchio in movimento con una velocità $\vec{v}$. Questa formula, tuttavia, potrebbe anche essere derivata utilizzando un metodo relativamente più semplice. Considerate il processo di riflessione come mostrato alla figura. 3.1, dove uno specchio piano M si muove con una velocità $\vec{v} = v\,\hat{e}_x$ (dove $\hat{e}_x$ è un vettore unitario nella direzione x) osservata dal quadro di laboratorio F. Lo specchio forma un angolo $\phi$ rispetto alla velocità (nota che $0 \le \phi \le 90^\circ$, cfr. figura 3.1). Il piano dello specchio ha $\mathbf{n}$ come normale. Il fascio luminoso ha un angolo di incidenza $\alpha$ e un angolo di riflessione $\beta$, che sono gli angoli tra $\vec{n}$ e il fascio di incidenza $1$ e il fascio di riflessione $1'$, rispettivamente nel quadro di laboratorio F. Si può dimostrare che,
+La riflessione della luce da parte di uno specchio in moto relativistico non è una novità dal punto di vista teorico. Einstein discusse la possibilità o elaborò il procedimento utilizzando la trasformazione di Lorentz per ottenere la formula della riflessione dovuta a uno specchio che si muove con velocità $\vec{v}$. Tuttavia, questa formula potrebbe essere ottenuta anche mediante un metodo relativamente più semplice. Si consideri il processo di riflessione come mostrato in figura. 3.1, dove uno specchio piano M si muove con velocità $\vec{v} = v\,\hat{e}_x$ (dove $\hat{e}_x$ è un vettore unitario nella direzione x), osservato dal sistema di riferimento di laboratorio F. Lo specchio forma un angolo $\phi$ rispetto alla velocità (si noti che $0 \le \phi \le 90^\circ$, vedi figura 3.1). Il piano dello specchio ha $\mathbf{n}$ come normale. Il raggio di luce ha un angolo d'incidenza $\alpha$ e un angolo di riflessione $\beta$, che sono rispettivamente gli angoli tra $\vec{n}$ e il raggio incidente $1$ e il raggio riflesso $1'$, nel sistema di riferimento di laboratorio F. Si può dimostrare che,
 
 $$
 \sin\alpha - \sin\beta = \frac{v}{c}\sin\phi\,\sin(\alpha + \beta) \tag{1}
 $$
 
 ![[_attachments/APhO_2005_theory/APhO_2005_theory_Q3_p1_f1.png]]
-*Figura 3.1. Riflessione della luce da uno specchio in movimento relativistico*
+*Figura 3.1. Riflessione della luce da parte di uno specchio in movimento relativistico*
 
 ### 3A. Lo specchio di Einstein (2,5 punti)
 
-Circa un secolo fa Einstein derivò la legge del riflesso di un'onda elettromagnetica da uno specchio in movimento con una velocità costante $\vec{v} = -v\,\hat{e}_x$ (vedi Figura. 3.2). Applicando la trasformazione di Lorentz al risultato ottenuto nel quadro del resto dello specchio, Einstein scoprì che:
+Circa un secolo fa, Einstein ricavò la legge di riflessione di un'onda elettromagnetica da parte di uno specchio che si muove con velocità costante $\vec{v} = -v\,\hat{e}_x$ (vedi Fig. 3.2). Applicando la trasformazione di Lorentz al risultato ottenuto nel sistema di riferimento a riposo dello specchio, Einstein trovò che:
 
 $$
 \cos\beta = \frac{\left(1 + \left(\dfrac{v}{c}\right)^2\right)\cos\alpha - 2\dfrac{v}{c}}{1 - 2\dfrac{v}{c}\cos\alpha + \left(\dfrac{v}{c}\right)^2} \tag{2}
 $$
 
-Derivare questa formula utilizzando l'Equazione (1) senza trasformazione di Lorentz!
+Deriva questa formula utilizzando l'equazione (1) senza la trasformazione di Lorentz!
 
 ![[_attachments/APhO_2005_theory/APhO_2005_theory_Q3_p2_f2.png]]
-*Figura 3.2. Lo specchio di Einstein si muove a sinistra con una velocità $v$.*
+*Figura 3.2. Lo specchio di Einstein si muove verso sinistra con una velocità di $v$.*
 
-### 3B. Scenario di frequenza (2 punti)
+### 3B. Spostamento di frequenza (2 punti)
 
-Nella stessa situazione di 3A, se la luce incidente è un fascio monocromatico che colpisce M con una frequenza $f$, trovare la nuova frequenza $f'$ dopo che essa si riflette dalla superficie dello specchio in movimento. Se $\alpha = 30^\circ$ e $v = 0.6\,c$ nella figura 3.2, si trova uno spostamento di frequenza $\Delta f$ in percentuale di $f$.
+Nella stessa situazione di 3A, se la luce incidente è un fascio monocromatico che colpisce M con una frequenza $f$, determina la nuova frequenza $f'$ dopo la riflessione dalla superficie dello specchio in movimento. Se $\alpha = 30^\circ$ e $v = 0.6\,c$ nella figura 3.2, determina lo spostamento di frequenza $\Delta f$ espresso in percentuale di $f$.
 
 ### 3C. Equazione dello specchio in movimento (5,5 punti)
 
 ![[_attachments/APhO_2005_theory/APhO_2005_theory_Q3_p3_f3.png]]
 *Figura 3.3.*
 
-La figura 3.3 mostra le posizioni dello specchio nel tempo $t_0$ e $t$. Poiché l'osservatore si muove a sinistra, lo specchio si muove relativamente a destra. Il fascio luminoso 1 cade sul punto $a$ a $t_0$ e si riflette come fascio $1'$. Il fascio di luce 2 cade sul punto $d$ a $t$ e si riflette come fascio $2'$. Pertanto, $\overline{ab}$ è il fronte d'onda della luce in arrivo al tempo $t_0$. Gli atomi al punto sono disturbati dal fronte d'onda incidente $\overline{ab}$ e iniziano a irradiare un'onda. La perturbazione dovuta al fronte d'onda $\overline{ab}$ si ferma al momento $t$ quando il fronte d'onda colpisce il punto $d$. Il semicircolo nella figura rappresenta il fronte d'onda della valletta in tempo $t$.
+La Figura 3.3 mostra le posizioni dello specchio ai tempi $t_0$ e $t$. Poiché l'osservatore si muove verso sinistra, lo specchio si sposta relativamente verso destra. Il raggio luminoso 1 incide sul punto $a$ al tempo $t_0$ e viene riflesso come raggio $1'$. Il raggio luminoso 2 incide sul punto $d$ al tempo $t$ e viene riflesso come raggio $2'$. Pertanto, $\overline{ab}$ è il fronte d'onda della luce incidente al tempo $t_0$. Gli atomi nel punto vengono perturbati dal fronte d'onda incidente $\overline{ab}$ e iniziano a irradiare un'onda elementare. La perturbazione dovuta al fronte d'onda $\overline{ab}$ cessa al tempo $t$, quando il fronte d'onda colpisce il punto $d$. Il semicerchio nella figura rappresenta il fronte d'onda dell'onda elementare al tempo $t$.
 
-In riferimento alla figura 3.3 per la propagazione delle onde di luce o utilizzando altri metodi, derivare l'equazione (1).
+Facendo riferimento alla figura 3.3 per la propagazione delle onde luminose oppure utilizzando altri metodi, ricava l'equazione (1).
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1Qj4lIYfiE1mh7FSH0GZk2tP8casFmvuB/view)
 

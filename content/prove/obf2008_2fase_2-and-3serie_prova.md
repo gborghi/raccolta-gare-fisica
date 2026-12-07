@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2008 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/sphere"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2008 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/sphere,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -38,6 +38,7 @@ tags:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1ODPI2pz0KoQlmNRBJ_9wTSTqFT9bfISa/view)
+**Risposta:** **1,05 ρ_água** · *risposta dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -48,10 +49,11 @@ tags:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1ODPI2pz0KoQlmNRBJ_9wTSTqFT9bfISa/view)
+**Answer:** **1,05 ρ_água** · *deduced answer, not official*
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2008 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2008 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -100,7 +102,7 @@ Fig. 1
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2008 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/block,object/inclined-plane,object/spring"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2008 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/block,object/inclined-plane,object/spring,topic/conservation-of-energy,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -129,6 +131,7 @@ Fig. 2
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Block (object)|Block]], [[Inclined Plane (object)|Inclined Plane]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1ODPI2pz0KoQlmNRBJ_9wTSTqFT9bfISa/view)
+**Risposta:** **H−2μd** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -141,10 +144,11 @@ Fig. 2
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Block (object)|Block]], [[Inclined Plane (object)|Inclined Plane]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1ODPI2pz0KoQlmNRBJ_9wTSTqFT9bfISa/view)
+**Answer:** **H−2μd** \* · *doubtful answer: deduced and checked against the official solution*
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2008 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/cart"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2008 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/cart,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -169,6 +173,7 @@ Fig. 2
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cart (object)|Cart]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ODPI2pz0KoQlmNRBJ_9wTSTqFT9bfISa/view)
+**Risposta:** **23 m/s, mesmo sentido** · *risposta dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -179,10 +184,11 @@ Fig. 2
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cart (object)|Cart]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ODPI2pz0KoQlmNRBJ_9wTSTqFT9bfISa/view)
+**Answer:** **23 m/s, mesmo sentido** · *deduced answer, not official*
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2008 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2008 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/conservation-of-momentum,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -225,7 +231,7 @@ Fig. 3
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2008 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/inclined-plane"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2008 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/inclined-plane,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -250,6 +256,7 @@ Fig. 3
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ODPI2pz0KoQlmNRBJ_9wTSTqFT9bfISa/view)
+**Risposta:** **6,4 N** · *risposta dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -260,10 +267,11 @@ Fig. 3
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ODPI2pz0KoQlmNRBJ_9wTSTqFT9bfISa/view)
+**Answer:** **6,4 N** · *deduced answer, not official*
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2008 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/projectile"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2008 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/projectile,topic/newtonian-mechanics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -300,7 +308,7 @@ Fig. 3
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2008 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/projectile"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2008 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/projectile,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -343,7 +351,7 @@ Fig. 3
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2008 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/block,object/spring"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2008 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/block,object/spring,topic/oscillations-e-waves,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -386,7 +394,7 @@ Fig. 4
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2008 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2008 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -429,7 +437,7 @@ Fig. 5
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2008 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/heat-engine"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2008 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/heat-engine,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -454,6 +462,7 @@ Fig. 5
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Heat Engine (object)|Heat Engine]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ODPI2pz0KoQlmNRBJ_9wTSTqFT9bfISa/view)
+**Risposta:** **38,4 L** · *risposta dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -464,10 +473,11 @@ Fig. 5
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Heat Engine (object)|Heat Engine]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ODPI2pz0KoQlmNRBJ_9wTSTqFT9bfISa/view)
+**Answer:** **38,4 L** · *deduced answer, not official*
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2008 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/lens,object/screen"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2008 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/lens,object/screen,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -492,6 +502,7 @@ Fig. 5
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Lens (object)|Lens]], [[Screen (object)|Screen]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ODPI2pz0KoQlmNRBJ_9wTSTqFT9bfISa/view)
+**Risposta:** **25 cm** · *risposta dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -502,10 +513,11 @@ Fig. 5
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Lens (object)|Lens]], [[Screen (object)|Screen]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ODPI2pz0KoQlmNRBJ_9wTSTqFT9bfISa/view)
+**Answer:** **25 cm** · *deduced answer, not official*
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="OBF 2008 — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/lens"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="OBF 2008 — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/lens,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -536,6 +548,7 @@ Fig. 6
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ODPI2pz0KoQlmNRBJ_9wTSTqFT9bfISa/view)
+**Risposta:** **0,5 cm/s** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -549,10 +562,11 @@ Figure 6
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ODPI2pz0KoQlmNRBJ_9wTSTqFT9bfISa/view)
+**Answer:** **0,5 cm/s** \* · *doubtful answer: deduced and checked against the official solution*
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="OBF 2008 — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="OBF 2008 — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -595,7 +609,7 @@ Replace all the branches with just one lamp.
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="OBF 2008 — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/sphere,object/point-charge"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="OBF 2008 — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/sphere,object/point-charge,topic/electrostatics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -647,7 +661,7 @@ Figure 7
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="OBF 2008 — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/point-charge"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="OBF 2008 — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/point-charge,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -676,6 +690,7 @@ Fig. 8
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1ODPI2pz0KoQlmNRBJ_9wTSTqFT9bfISa/view)
+**Risposta:** **(q^2/(4πε_0 d))(4+√2)** · *risposta dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -688,3 +703,4 @@ Fig. 8
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1ODPI2pz0KoQlmNRBJ_9wTSTqFT9bfISa/view)
+**Answer:** **(q^2/(4πε_0 d))(4+√2)** · *deduced answer, not official*

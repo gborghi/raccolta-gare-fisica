@@ -43,25 +43,26 @@ dove $R$ è il raggio della Terra e $g_0$ l'accelerazione di gravità standard (
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PROBLEM no. 1 – Tunnel Journey** (90 Points)
+**PROBLEM No. 1 – Journey Through the Tunnel** (90 Points)
 
-**Question no. 1.**
+**Question No. 1.**
 
-In the electrostatic case, from Gauss's Theorem, it follows that the internal field within the uniformly distributed negative charge is given by
+In the electrostatic case, from Gauss's theorem, it follows that the field inside the uniformly charged negative charge distribution is equal to
 
-$$
-\vec{E}(r) = -\frac{E_0}{R} \vec{r} \quad \text{where} \quad E_0 \quad \text{is the magnitude of the field at} \quad r = R.
-$$
+$$ \vec{E}(r) = -\frac{E_0}{R} \vec{r} \quad \text{dove} \quad E_0 \quad \text{è il modulo del campo per} \quad r = R. $$
 
-In analogy, we will have
+By analogy, we will have
 
-$$
-\vec{g}(r) = -\frac{g_0}{R} \vec{r}
-$$
+$$ \vec{g}(r) = -\frac{g_0}{R} \vec{r} $$
 
-where $R$ is the radius of the Earth and $g_0$ the standard gravitational acceleration (at sea level).
+where $R$ is the radius of the Earth and $g_0$ is the standard acceleration of gravity (at sea level).
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Va7qk65pw4KhrSHqk3FDwxTrntCKkWuT/view)
+**Topic:** [[Gravitation]], [[Electrostatics]]
+**Metodi:** [[Gauss's Law (metodo)|Gauss's Law]], [[Physical Modeling (metodo)|Physical Modeling]], [[Symmetry Argument (metodo)|Symmetry Argument]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Planet (object)|Planet]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1Va7qk65pw4KhrSHqk3FDwxTrntCKkWuT/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Va7qk65pw4KhrSHqk3FDwxTrntCKkWuT/view)
 
 
 
@@ -95,21 +96,22 @@ $$
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Question no. 2.**
+**Question No. 2.**
 
-Let $x$ be the projection of the vector $\vec{r}$ along the tunnel, the equation of motion is that of a harmonic oscillation:
+This $x$ is the projection of the vector $\vec{r}$ along the tunnel; the equation of motion is that of simple harmonic motion:
 
-$$
-m\ddot{x} = -m\frac{g_0}{R}x \quad \Rightarrow \quad \ddot{x} + \omega^2 x = 0 \quad \text{with} \quad \omega^2 = \frac{g_0}{R} \quad \Rightarrow \quad T_0 = 2\pi\sqrt{\frac{R}{g_0}}
-$$
+$$ m\ddot{x} = -m\frac{g_0}{R}x \quad \Rightarrow \quad \ddot{x} + \omega^2 x = 0 \quad \text{con} \quad \omega^2 = \frac{g_0}{R} \quad \Rightarrow \quad T_0 = 2\pi\sqrt{\frac{R}{g_0}} $$
 
-where $T_0$ is the period of a complete oscillation. The duration of the journey ($T$) is half of the period:
+where $T_0$ is the period of a complete oscillation. The duration of the journey ($T$) is half the period:
 
-$$
-T = \pi\sqrt{R/g_0} = 2.53 \times 10^3 \, \text{s} \approx 42 \, \text{min} \quad \text{(independent of the latitude $\varphi$!)}
-$$
+$$ T = \pi\sqrt{R/g_0} = 2.53 \times 10^3 \, \text{s} \approx 42 \, \text{min} \quad \text{(indipendente dalla latitudine $\varphi$!)} $$
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Va7qk65pw4KhrSHqk3FDwxTrntCKkWuT/view)
+**Topic:** [[Newtonian Mechanics]], [[Oscillations & Waves]]
+**Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Planet (object)|Planet]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1Va7qk65pw4KhrSHqk3FDwxTrntCKkWuT/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Va7qk65pw4KhrSHqk3FDwxTrntCKkWuT/view)
 
 
 
@@ -163,41 +165,34 @@ $$
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Question no. 3.**
+**Question No. 3.**
 
-The maximum velocity is found using energy conservation or the time-dependent equation:
+The maximum speed is found using energy conservation or the equation of motion:
 
-$$
-\frac{1}{2}mv_{\text{max}}^2 = U_{\text{max}} - U_{\text{min}} \quad \text{where, by symmetry, the potential energy $U$ depends only on $r$:}
-$$
+$$ \frac{1}{2}mv_{\text{max}}^2 = U_{\text{max}} - U_{\text{min}} \quad \text{dove, per simmetria, l'energia potenziale $U$ è funzione solo di $r$:} $$
 
-$$
-U(r) = U(0) - \int_0^r m\vec{g}(r) \cdot d\vec{r} = -\int_0^r m\,g(r)\,dr = m(g_0/2R)r^2
-$$
+$$ U(r) = U(0) - \int_0^r m\vec{g}(r) \cdot d\vec{r} = -\int_0^r m\,g(r)\,dr = m(g_0/2R)r^2 $$
 
-having set $\vec{g}(r) = g(r)\,\hat{r} = -(g_0/R)\,\vec{r}$ and $U(0) = 0$.
+Having set $\vec{g}(r) = g(r)\,\hat{r} = -(g_0/R)\,\vec{r}$ and $U(0) = 0$.
 
-Since $r_{\text{max}} = R$ and $r_{\text{min}} = R\sin\varphi$, we find
+Since $r_{\text{max}} = R$ and $r_{\text{min}} = R\operatorname{sen}\varphi$ are then, one finds
 
-$$
-\Delta U = U_{\text{max}} - U_{\text{min}} = m\frac{g_0}{2R}\left(R^2 - R^2\sin^2\varphi\right) = \frac{1}{2}mg_0R\cos^2\varphi \quad \text{and therefore}
-$$
+$$ \Delta U = U_{\text{max}} - U_{\text{min}} = m\frac{g_0}{2R}\left(R^2 - R^2\operatorname{sen}^2\varphi\right) = \frac{1}{2}mg_0R\cos^2\varphi \quad \text{e quindi} $$
 
-$$
-v_{\text{max}} = \sqrt{2\Delta U/m} = \sqrt{g_0R}\,\cos\varphi = 3.95 \, \text{km/s}.
-$$
+$$ v_{\text{max}} = \sqrt{2\Delta U/m} = \sqrt{g_0R}\,\cos\varphi = 3.95 \, \text{km/s}. $$
 
-Alternatively,
+Or else
 
-$$
-x(t) = A\cos\omega t \quad \text{with} \quad A = R\cos\varphi \quad \Rightarrow \quad v(t) = -R\omega\cos\varphi\sin\omega t \quad \Rightarrow
-$$
+$$ x(t) = A\cos\omega t \quad \text{con} \quad A = R\cos\varphi \quad \Rightarrow \quad v(t) = -R\omega\cos\varphi\operatorname{sen}\omega t \quad \Rightarrow $$
 
-$$
-\Rightarrow \quad v_{\text{max}} = R\omega\cos\varphi = \sqrt{g_0R}\,\cos\varphi
-$$
+$$ \Rightarrow \quad v_{\text{max}} = R\omega\cos\varphi = \sqrt{g_0R}\,\cos\varphi $$
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Va7qk65pw4KhrSHqk3FDwxTrntCKkWuT/view)
+**Topic:** [[Conservation of Energy]], [[Oscillations & Waves]], [[Newtonian Mechanics]]
+**Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Conservation Laws (metodo)|Conservation Laws]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Planet (object)|Planet]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1Va7qk65pw4KhrSHqk3FDwxTrntCKkWuT/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Va7qk65pw4KhrSHqk3FDwxTrntCKkWuT/view)
 
 
 
@@ -251,39 +246,29 @@ Si osservi che nel riferimento non inerziale si dovrebbe considerare anche la fo
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Question no. 4.**
+**Question No. 4.**
 
-The Earth's rotation in the reference frame (non-inertial) of the Earth generates a centrifugal force opposite to the component of the field parallel to the tunnel: $F_c = m \Omega^2 x$. This does not alter the equation but only modifies one of its coefficients.
+The Earth's rotation in the (non-inertial) reference frame of the Earth gives rise to a centrifugal force opposite to the component of the field parallel to the tunnel: $F_c = m \Omega^2 x$. This therefore does not alter the equation but merely modifies one of its coefficients.
 
-$$
-m\ddot{x} = -m[(g_0/R) - \Omega^2)]x \quad \Rightarrow \quad \omega'^2 = (g_0/R) - \Omega^2 \quad \Rightarrow \quad T'_o = \frac{2\pi}{\sqrt{(g_0/R) - \Omega^2}}
-$$
+$$ m\ddot{x} = -m[(g_0/R) - \Omega^2)]x \quad \Rightarrow \quad \omega'^2 = (g_0/R) - \Omega^2 \quad \Rightarrow \quad T'_o = \frac{2\pi}{\sqrt{(g_0/R) - \Omega^2}} $$
 
 Numerically
 
-$$
-g_0/R = 1.54 \times 10^{-6} \, \text{s}^{-2} \quad \text{and} \quad \Omega^2 = \frac{4\pi^2}{T_g^2} = (7.29 \times 10^{-5})^2 = 5.32 \times 10^{-9} \, \text{s}^{-2}
-$$
+$$ g_0/R = 1.54 \times 10^{-6} \, \text{s}^{-2} \quad \text{e} \quad \Omega^2 = \frac{4\pi^2}{T_g^2} = (7.29 \times 10^{-5})^2 = 5.32 \times 10^{-9} \, \text{s}^{-2} $$
 
-where $T_g$ is the duration of a day.
+where $T_g$ is the duration of the day.
 
-One can therefore approximate the solution by setting
+The solution can therefore be approximated by setting
 
-$$
-\frac{g_0}{R} - \Omega^2 = \left(1 - \frac{R\Omega^2}{g_0}\right)\frac{g_0}{R} \quad \Rightarrow \quad \left(\frac{g_0}{R} - \Omega^2\right)^{-1/2} = \left(1 + \frac{R\Omega^2}{2g_0}\right)\left(\frac{g_0}{R}\right)^{-1/2}
-$$
+$$ \frac{g_0}{R} - \Omega^2 = \left(1 - \frac{R\Omega^2}{g_0}\right)\frac{g_0}{R} \quad \Rightarrow \quad \left(\frac{g_0}{R} - \Omega^2\right)^{-1/2} = \left(1 + \frac{R\Omega^2}{2g_0}\right)\left(\frac{g_0}{R}\right)^{-1/2} $$
 
-$$
-T' = \frac{1}{2} T_o' = \pi \left(\frac{g_0}{R} - \Omega^2\right)^{-1/2} \approx \left(1 + \frac{R\Omega^2}{2g_0}\right)\pi\sqrt{\frac{g_0}{R}} = \left(1 + \frac{R\Omega^2}{2g_0}\right)T
-$$
+$$ T' = \frac{1}{2} T_o' = \pi \left(\frac{g_0}{R} - \Omega^2\right)^{-1/2} \approx \left(1 + \frac{R\Omega^2}{2g_0}\right)\pi\sqrt{\frac{g_0}{R}} = \left(1 + \frac{R\Omega^2}{2g_0}\right)T $$
 
 The (positive) variation is therefore
 
-$$
-\delta T = \frac{R\Omega^2}{2g_0}T \approx 4 \, \text{s}
-$$
+$$ \delta T = \frac{R\Omega^2}{2g_0}T \approx 4 \, \text{s} $$
 
-Note that in the non-inertial reference frame one should also consider the Coriolis force ($F_{\text{Cor}} = -2m\vec{\omega} \times \vec{v}$); however, this is always perpendicular to the direction of motion and in this case it is canceled by the constraint reaction.
+Note that in the non-inertial reference frame, the Coriolis force ($F_{\text{Cor}} = -2m\vec{\omega} \times \vec{v}$) should also be taken into account; however, this force is always perpendicular to the direction of motion and, in this case, is canceled by the constraint reaction.
 
 **Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
@@ -363,59 +348,48 @@ $$
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Question no. 5.**
+**Question No. 5.**
 
-Let $\eta$ be the fraction of energy lost in a journey (complete semi-oscillation). The condition is that
+Let $\eta$ be the fraction of energy lost in one journey (a complete half-oscillation). The condition is that
 
-$$
-\delta U = -\eta \Delta U \quad \text{with} \quad \eta = 0.01
-$$
+$$ \delta U = -\eta \Delta U \quad \text{con} \quad \eta = 0.01 $$
 
-But from the expression $U(r)$ seen in point 3., it follows that
+But from the expression $U(r)$ seen at point 3, one obtains
 
-$$
-\frac{\delta U}{U(r)} = 2\frac{\delta r}{r}
-$$
+$$ \frac{\delta U}{U(r)} = 2\frac{\delta r}{r} $$
 
-For $r = R$ we have $\delta r = \frac{R}{2}\frac{\delta U}{U(R)} = -\frac{R}{2}\frac{\eta \Delta U}{U(R)}$
+For $r = R$, we have $\delta r = \frac{R}{2}\frac{\delta U}{U(R)} = -\frac{R}{2}\frac{\eta \Delta U}{U(R)}$
 
-$$
-\delta r = -\frac{\eta R}{2}\frac{mg_0R\cos^2\varphi}{2}\frac{2}{mg_0R} = -\frac{1}{2}\eta R\cos^2\varphi
-$$
+$$ \delta r = -\frac{\eta R}{2}\frac{mg_0R\cos^2\varphi}{2}\frac{2}{mg_0R} = -\frac{1}{2}\eta R\cos^2\varphi $$
 
 The distance from the arrival station is finally obtained as
 
-$$
-D = \left|\frac{\delta r}{\cos\varphi}\right| = \frac{1}{2}\eta R\cos\varphi \approx 15.9 \, \text{km}
-$$
+$$ D = \left|\frac{\delta r}{\cos\varphi}\right| = \frac{1}{2}\eta R\cos\varphi \approx 15.9 \, \text{km} $$
 
-Here too, alternatively, one could consider as potential energy that associated with harmonic motion (as in the case of a spring) given by
+Here too, alternatively, one could consider as potential energy the energy associated with harmonic motion (as in the case of a spring), given by
 
-$$
-U' = \frac{1}{2}kx^2 \quad \text{with} \quad k = \frac{m g_0}{R}
-$$
+$$ U' = \frac{1}{2}kx^2 \quad \text{con} \quad k = \frac{m g_0}{R} $$
 
-It is immediately seen that this differs from the gravitational potential energy—calculated above—only by a constant term, which therefore proves irrelevant:
+It is immediately apparent that this differs from the gravitational one—calculated above—only by a constant term, which is therefore inconsequential:
 
-$$
-U(r) = \frac{1}{2}\frac{m g_0}{R}r^2 = \frac{1}{2}\frac{m g_0}{R}x^2 + \frac{1}{2}\frac{m g_0}{R}y^2 = U'(x) + \text{cost}
-$$
+$$ U(r) = \frac{1}{2}\frac{m g_0}{R}r^2 = \frac{1}{2}\frac{m g_0}{R}x^2 + \frac{1}{2}\frac{m g_0}{R}y^2 = U'(x) + \text{cost} $$
 
-where $y$ is the distance of the tunnel from the center of the Earth.
+where $y$ is the distance of the tunnel from the Earth's center.
 
 ![[teo10sol_Q05_f1.png]]
 The condition is now expressed as
 
-$$
-\delta U' = -\eta \Delta U' \quad \text{and} \quad \frac{\delta U'}{U'(x)} = 2 \frac{\delta x}{x} \quad \Rightarrow \quad \delta x = -\frac{\eta}{2} \frac{x}{U'(x)} \Delta U'
-$$
+$$ \delta U' = -\eta \Delta U' \quad \text{e} \quad \frac{\delta U'}{U'(x)} = 2 \frac{\delta x}{x} \quad \Rightarrow \quad \delta x = -\frac{\eta}{2} \frac{x}{U'(x)} \Delta U' $$
 
-For $x = R \cos \varphi$ and $\Delta U' = U'(R \cos \varphi)$ we recover
+For $x = R \cos \varphi$ and $\Delta U' = U'(R \cos \varphi)$, it is found
 
-$$
-D = |\delta x| = \frac{1}{2} \eta R \cos \varphi
-$$
+$$ D = |\delta x| = \frac{1}{2} \eta R \cos \varphi $$
 
+**Topic:** [[Conservation of Energy]], [[Oscillations & Waves]]
+**Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Conservation Laws (metodo)|Conservation Laws]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Planet (object)|Planet]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1Va7qk65pw4KhrSHqk3FDwxTrntCKkWuT/view)
 **Answer:** **15.9 km** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Va7qk65pw4KhrSHqk3FDwxTrntCKkWuT/view)
 
 
@@ -462,31 +436,23 @@ $$
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Question no. 6.**
+**Question No. 6.**
 
-If the oscillation amplitude is halved, the total energy becomes one-fourth of the initial value, while the oscillation period remains unchanged. One can therefore write again
+If the amplitude of the oscillation is halved, the total energy becomes one quarter of the initial energy, while the oscillation period remains unchanged. It can therefore be written again
 
-$$
-\delta U = -\eta U \quad \Rightarrow \quad \frac{\delta U}{T} = -\eta \frac{U}{T}
-$$
+$$ \delta U = -\eta U \quad \Rightarrow \quad \frac{\delta U}{T} = -\eta \frac{U}{T} $$
 
-If the energy variation is slow, one can identify the incremental ratio with the derivative (see hint in terms of average and instantaneous power) and write
+If the change in energy is slow, one may confuse the incremental ratio with the derivative (see the suggestion in terms of average and instantaneous power) and write
 
-$$
-\frac{dU}{dt} = -\frac{\eta}{T} U \quad \Rightarrow \quad U(t) = U_0 e^{-t/\tau} \quad \text{with} \quad \tau = T/\eta \quad \text{and} \quad U_0 = U(R)
-$$
+$$ \frac{dU}{dt} = -\frac{\eta}{T} U \quad \Rightarrow \quad U(t) = U_0 e^{-t/\tau} \quad \text{con} \quad \tau = T/\eta \quad \text{e} \quad U_0 = U(R) $$
 
-The condition to impose is
+The condition to be imposed is
 
-$$
-U(NT) = \frac{1}{4} U_0 \quad \Rightarrow \quad e^{-NT/(T/\eta)} = \frac{1}{4} \quad \Rightarrow \quad \eta N = \ln 4
-$$
+$$ U(NT) = \frac{1}{4} U_0 \quad \Rightarrow \quad e^{-NT/(T/\eta)} = \frac{1}{4} \quad \Rightarrow \quad \eta N = \ln 4 $$
 
 The amplitude will have halved after
 
-$$
-N = \frac{\ln 4}{\eta} \approx 139 \quad \text{trips.}
-$$
+$$ N = \frac{\ln 4}{\eta} \approx 139 \quad \text{viaggi.} $$
 
 **Topic:** [[Oscillations & Waves]], [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Differential Equations (metodo)|Differential Equations]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
@@ -519,13 +485,18 @@ Il moto però non è più armonico dato che, solo per una distribuzione omogenea
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Question no. 7.**
+**Question No. 7.**
 
-In the two-layer Earth model, with a heavy core, the gravitational field inside the core increases linearly with $r$ and is obviously greater than in the previous case. This is also true in the mantle; indeed, the density of the mantle must necessarily be less than that of a homogeneous Earth, and therefore, for a fixed spherical surface of radius $r$ in the mantle region, the external mass is certainly smaller than in the case of a homogeneous Earth. Consequently, the mass inside the surface is always greater and thus the gravitational field is also greater; therefore, the journey will take less time.
+In the two-layer Earth model with a heavy core, the gravitational field within the core increases linearly with $r$ and is obviously greater than in the case considered earlier. This is also true in the mantle; in fact, the density of the mantle must necessarily be less than that of a homogeneous Earth, and consequently, given a spherical surface of radius $r$ in the mantle region, the external mass is certainly less than in the case of a homogeneous Earth. Therefore, the mass of the part inside the surface is always greater, and so the gravitational field is also greater; hence the journey will take less time.
 
-However, the motion is no longer harmonic because only for a uniform distribution does the linear dependence between field and distance from the center hold.
+However, the motion is no longer harmonic, since the linear dependence between the field and the distance from the center holds only for a homogeneous distribution.
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Va7qk65pw4KhrSHqk3FDwxTrntCKkWuT/view)
+**Topic:** [[Gravitation]], [[Newtonian Mechanics]]
+**Metodi:** [[Gauss's Law (metodo)|Gauss's Law]], [[Physical Modeling (metodo)|Physical Modeling]], [[Symmetry Argument (metodo)|Symmetry Argument]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Planet (object)|Planet]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Va7qk65pw4KhrSHqk3FDwxTrntCKkWuT/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Va7qk65pw4KhrSHqk3FDwxTrntCKkWuT/view)
 
 
 
@@ -561,23 +532,24 @@ valido qualunque sia lo stato B.
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PROBLEM no. 2 – Thermodynamic Cycle** (90 Points)
+**PROBLEM No. 2 – Thermodynamic Cycle** (90 Points)
 
-**Question no. 1.**
+**Question No. 1.**
 
 For the isobaric transformation:
 
-$$
-\frac{T_A}{V_A} = \frac{T_C}{V_C} \quad \Rightarrow \quad T_C = 2 T_A = 580 \text{ K}
-$$
+$$ \frac{T_A}{V_A} = \frac{T_C}{V_C} \quad \Rightarrow \quad T_C = 2 T_A = 580 \text{ K} $$
 
-$$
-Q_{C \to A} = n c_p (T_A - T_C) = \frac{7}{2} n R T_A = -\frac{7}{2} 8.31 \text{ J K}^{-1} 290 \text{ K} = -8.43 \text{ kJ}
-$$
+$$ Q_{C \to A} = n c_p (T_A - T_C) = \frac{7}{2} n R T_A = -\frac{7}{2} 8.31 \text{ J K}^{-1} 290 \text{ K} = -8.43 \text{ kJ} $$
 
-valid for any state B.
+Valid regardless of the state B.
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Va7qk65pw4KhrSHqk3FDwxTrntCKkWuT/view)
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Gas (object)|Gas]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Va7qk65pw4KhrSHqk3FDwxTrntCKkWuT/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Va7qk65pw4KhrSHqk3FDwxTrntCKkWuT/view)
 
 
 
@@ -640,50 +612,55 @@ $580 \text{ K} \leq T_{\text{B}} < 765 \text{ K}$
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Question no. 2.**
+**Question No. 2.**
 
-The temperature $T_{\text{B}}$ in state B must be greater than or equal to $T_{\text{C}}$, that is, in the $p-V$ plane point B must lie above the isotherm for C. Indeed, in an adiabatic expansion, work is positive at the expense of internal energy and thus temperature can only decrease or remain equal (in the extreme case of zero work). It follows that
+The temperature $T_{\text{B}}$ in state B must be greater than or equal to $T_{\text{C}}$; that is, in the $p-V$ plane, B must lie above the isotherm for C. Indeed, in adiabatic expansion, work is positive at the expense of internal energy, and therefore the temperature can only decrease or remain the same (for zero work, as an extreme case). It follows that
 
 $(T_{\text{B}})_{\text{min}} = T_{\text{C}} = 580 \text{ K}$
 
 ![[teo10sol_Q09_f1.png]]
-At the same time, since reversible adiabatic processes are isoentropic curves, point B must lie below the reversible adiabatic curve for C because entropy can only increase or at most remain constant (if the gas transformation were a reversible adiabatic process). The maximum, or rather the supremum, for temperature $T_{\text{B}}$ can be computed along a reversible adiabatic transformation where $TV^{\gamma-1} = \text{constant}$, with $\gamma = c_p/c_V = 7/5$ in the case of a diatomic gas. Therefore
+At the same time, since reversible adiabats are isentropic curves, point B must lie below the reversible adiabat for C, given that entropy can only increase or at most remain constant (if the gas transformation were a reversible adiabatic process). The maximum, or rather the upper bound, for the temperature $T_{\text{B}}$ can be calculated for a reversible adiabatic transformation where $TV^{\gamma-1} = \text{cost}$, where $\gamma = c_p/c_V = 7/5$ in the case of a diatomic gas. Therefore
 
 $(T_{\text{B}})_{\text{sup}} = \left(\frac{V_{\text{C}}}{V_{\text{B}}}\right)^{\gamma-1} T_{\text{C}} = 2^{2/5} T_{\text{C}} = 765 \text{ K}$
 
-The reasoning above can be developed starting from the same premises by discussing the different contributions of heat and work to determine the minimum value of $T_{\text{B}}$ and computing the entropy change for the maximum value. In what follows, $c_p$ and $c_V$ will denote molar heat capacities at constant pressure and volume, respectively.
+The reasoning carried out above can be developed starting from the same premises by discussing the different contributions of heat and work in order to determine the minimum value of $T_{\text{B}}$ and by calculating the change in entropy for the maximum value. In what follows, $c_p$ and $c_V$ will denote the molar heats, respectively at constant pressure and at constant volume.
 
 For a thermodynamic cycle $\Delta U = 0 \quad \Rightarrow \quad Q = L$
 
-$Q_{\text{A} \to \text{B}} = n c_V (T_{\text{B}} - T_{\text{A}}) = \frac{5}{2} n R (T_{\text{B}} - T_{\text{A}}) \quad \text{absorbed during the isochore}$
+$Q_{\text{A} \to \text{B}} = n c_V (T_{\text{B}} - T_{\text{A}}) = \frac{5}{2} n R (T_{\text{B}} - T_{\text{A}}) \quad \text{assorbito durante l'isocora}$
 
-$Q_{\text{B} \to \text{C}} = 0 \quad \text{being an adiabatic process}$
+$Q_{\text{B} \to \text{C}} = 0 \quad \text{essendo un'adiabatica}$
 
-$Q_{\text{C} \to \text{A}} = n c_p (T_{\text{A}} - T_{\text{C}}) = \frac{7}{2} n R (T_{\text{A}} - T_{\text{C}}) \quad \text{released during the isobar}$
+$Q_{\text{C} \to \text{A}} = n c_p (T_{\text{A}} - T_{\text{C}}) = \frac{7}{2} n R (T_{\text{A}} - T_{\text{C}}) \quad \text{ceduto durante l'isobara}$
 
-$L_{\text{A} \to \text{B}} = 0 \quad \text{because there is no volume change}$
+$L_{\text{A} \to \text{B}} = 0 \quad \text{perché non c'è variazione di volume}$
 
-$L_{\text{B} \to \text{C}} \geq 0 \quad \text{work done on the outside in the irreversible adiabatic expansion}$
+$L_{\text{B} \to \text{C}} \geq 0 \quad \text{lavoro fatto verso l'esterno nell'adiabatica irreversibile}$
 
-$L_{\text{C} \to \text{A}} = p \Delta V = n R (T_{\text{A}} - T_{\text{C}}) < 0 \quad \text{because the gas is compressed}$
+$L_{\text{C} \to \text{A}} = p \Delta V = n R (T_{\text{A}} - T_{\text{C}}) < 0 \quad \text{perché il gas viene compresso}$
 
-Thus, from the first law,
+Thus, for the first principle, we have
 
 $Q_{\text{A} \to \text{B}} + Q_{\text{C} \to \text{A}} = L_{\text{B} \to \text{C}} + L_{\text{C} \to \text{A}} \quad \Rightarrow \quad L_{\text{B} \to \text{C}} = n c_V (T_{\text{B}} - T_{\text{A}}) + n c_p (T_{\text{A}} - T_{\text{C}}) - n R (T_{\text{A}} - T_{\text{C}}) = n c_V T_{\text{B}} + n (-c_V + c_p - R) T_{\text{A}} - n (c_p - R) T_{\text{C}} = n c_V (T_{\text{B}} - T_{\text{C}})$
 
-Since it is an expansion, work must be non-negative, so
+Since it is an expansion, the work must be non-negative, hence
 
 $(T_{\text{B}} - T_{\text{C}}) \geq 0 \quad \Rightarrow \quad T_{\text{B}} \geq T_{\text{C}}$
 
-For the irreversible adiabatic expansion, it must be $\Delta S > 0$, that is,
+For irreversible adiabatic expansion, it must be $\Delta S > 0$, that is
 
 $\Delta S_{\text{B} \to \text{C}} = n R \ln \frac{V_{\text{C}}}{V_{\text{B}}} + n c_V \ln \frac{T_{\text{C}}}{T_{\text{B}}} = n R \left( \ln 2 + \frac{5}{2} \ln \frac{T_{\text{C}}}{T_{\text{B}}} \right) > 0 \quad \Rightarrow \quad \ln \frac{T_{\text{C}}}{T_{\text{B}}} > -\frac{2}{5} \ln 2 \quad \Rightarrow \quad T_{\text{B}} < 2^{2/5} T_{\text{C}}$
 
-In conclusion, for the temperature in state B the following conditions hold:
+In short, the conditions apply to the temperature of state B.
 
 $580 \text{ K} \leq T_{\text{B}} < 765 \text{ K}$
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Va7qk65pw4KhrSHqk3FDwxTrntCKkWuT/view)
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[Ideal Gas Law (metodo)|Ideal Gas Law]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Gas (object)|Gas]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1Va7qk65pw4KhrSHqk3FDwxTrntCKkWuT/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Va7qk65pw4KhrSHqk3FDwxTrntCKkWuT/view)
 
 
 
@@ -723,26 +700,27 @@ Come caso superiore estremo si ha quello di un'adiabatica reversibile che rende 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Question no. 3.**
+**Question No. 3.**
 
-The cycle performed by the gas is defined as thermal if the gas does work on the outside: $L > 0$ and therefore also $Q > 0$; in other words, the gas absorbs more heat than it releases. Conversely, if work is done on the gas from outside ($L < 0$ and $Q < 0$), then it performs a refrigeration cycle.
+The cycle performed by the gas has been defined as a thermal cycle if the gas does work on the surroundings: $L > 0$ and therefore also $Q > 0$; in other words, the gas absorbs more heat than it gives up; conversely, if work is done on the gas from the outside ($L < 0$ and $Q < 0$), then it undergoes a refrigeration cycle.
 
-The particular value of $T_B$ for which the cycle changes from refrigeration to thermal is obtained by imposing that $Q = Q_{A \to B} + Q_{C \to A} = 0$, i.e., $Q_{A \to B} = -Q_{C \to A}$
+The particular value of $T_B$ at which the cycle changes from refrigeration to heating is therefore obtained by imposing that $Q = Q_{A \to B} + Q_{C \to A} = 0$, that is, $Q_{A \to B} = -Q_{C \to A}$
 
-$$
-\frac{5}{2} nR (T_B - T_A) = \frac{7}{2} nR (T_C - T_A) \quad \Rightarrow \quad 2T_A + 5T_B - 7T_C = 0 \quad \Rightarrow \quad T_B = \frac{12}{5} T_A = 696 \, \text{K} \,.
-$$
+$$ \frac{5}{2} nR (T_B - T_A) = \frac{7}{2} nR (T_C - T_A) \quad \Rightarrow \quad 2T_A + 5T_B - 7T_C = 0 \quad \Rightarrow \quad T_B = \frac{12}{5} T_A = 696 \, \text{K} \,. $$
 
 Alternatively:
 
-$$
-n c_V (T_B - T_A) = n c_p (T_C - T_A) \quad \Rightarrow \quad T_B = \frac{1}{c_V} \left( c_V T_A + c_p T_A \right) = (1 + \gamma) T_A = \frac{12}{5} T_A
-$$
+$$ n c_V (T_B - T_A) = n c_p (T_C - T_A) \quad \Rightarrow \quad T_B = \frac{1}{c_V} \left( c_V T_A + c_p T_A \right) = (1 + \gamma) T_A = \frac{12}{5} T_A $$
 
-Let $T_0$ be this temperature; then for $T_B < T_0$ the cycle is refrigeration, while for $T_B > T_0$ the cycle is thermal.
+With said $T_0$ temperature, it follows that for $T_B < T_0$ the cycle is a refrigeration cycle, whereas for $T_B > T_0$ the cycle is a thermal cycle.
 
-As an extreme upper case, there is a reversible adiabatic process that makes the entire cycle reversible: note that only in this case is the work calculable through the area of the $p-V$ plane bounded by the curve representing the cycle, and only in this case does the clockwise direction of traversal confirm that it is a thermal cycle.
+As the extreme upper case, one has that of a reversible adiabatic process that makes the entire cycle reversible: note that only in this case is the work calculable from the area in the $p-V$ plane bounded by the curve representing the cycle, and only in this case does the clockwise direction of traversal of the cycle confirm that this is a thermodynamic cycle.
 
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Gas (object)|Gas]]
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1Va7qk65pw4KhrSHqk3FDwxTrntCKkWuT/view)
 **Answer:** **696 K** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Va7qk65pw4KhrSHqk3FDwxTrntCKkWuT/view)
 
 
@@ -795,39 +773,36 @@ I grafici dei due parametri sono riportati qui sotto.
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Question no. 4.**
+**Question No. 4.**
 
 The efficiency of a thermodynamic cycle is
 
-$$
-\eta = \frac{L}{Q_1} = \frac{Q}{Q_1} = \frac{Q_1 + Q_2}{Q_1} = \frac{Q_1 - |Q_2|}{Q_1} = 1 - \frac{|Q_2|}{Q_1}
-$$
+$$ \eta = \frac{L}{Q_1} = \frac{Q}{Q_1} = \frac{Q_1 + Q_2}{Q_1} = \frac{Q_1 - |Q_2|}{Q_1} = 1 - \frac{|Q_2|}{Q_1} $$
 
-where $Q$ is the total heat exchanged, while $Q_1$ and $Q_2$ are those actually absorbed and released ($Q_1 > 0$, $Q_2 < 0$). The efficiency is therefore a function of the temperature $T_B$:
+where $Q$ is the total heat exchanged, while $Q_1$ and $Q_2$ are the heat actually absorbed and released ($Q_1 > 0$, $Q_2 < 0$). The efficiency is therefore a function of the temperature $T_B$:
 
-$$
-\eta(T_B) = 1 - \frac{Q_{C \to A}}{Q_{A \to B}} = 1 - \frac{n \, c_p (T_C - T_A)}{n \, c_V (T_B - T_A)} = 1 - \frac{c_p T_A}{c_V (T_B - T_A)} = 1 - \gamma \frac{1}{T_B / T_A - 1}
-$$
+$$ \eta(T_B) = 1 - \frac{Q_{C \to A}}{Q_{A \to B}} = 1 - \frac{n \, c_p (T_C - T_A)}{n \, c_V (T_B - T_A)} = 1 - \frac{c_p T_A}{c_V (T_B - T_A)} = 1 - \gamma \frac{1}{T_B / T_A - 1} $$
 
-The expression for efficiency, valid for $696 \, \text{K} < T_B < 765 \, \text{K}$, is a monotonic increasing function of $T_B$. Numerically it results: $\eta(696 \, \text{K}) = 0$ and $\eta(765 \, \text{K}) = 0.15$
+The expression for efficiency, valid for $696 \, \text{K} < T_B < 765 \, \text{K}$, is a monotonically increasing function of $T_B$. Numerically, it yields: $\eta(696 \, \text{K}) = 0$ and $\eta(765 \, \text{K}) = 0.15$
 
-The refrigeration efficiency
+Refrigeration efficiency
 
-$$
-\varepsilon = \frac{Q_1}{|L|} = \frac{Q_1}{|Q|} = \frac{Q_1}{|Q_2| - Q_1} = \frac{1}{|Q_2| / Q_1 - 1} \quad \text{is also a monotonic increasing function of } T_B:
-$$
+$$ \varepsilon = \frac{Q_1}{|L|} = \frac{Q_1}{|Q|} = \frac{Q_1}{|Q_2| - Q_1} = \frac{1}{|Q_2| / Q_1 - 1} \quad \text{è pure una funzione monotona crescente di } T_B: $$
 
-$$
-\varepsilon(T_B) = \frac{1}{|Q_{C \to A}| / Q_{A \to B} - 1} = \left( \frac{n \, c_p T_A}{n \, c_V (T_B - T_A)} - 1 \right)^{-1} = \left( \frac{\gamma}{T_B / T_A - 1} - 1 \right)^{-1}
-$$
+$$ \varepsilon(T_B) = \frac{1}{|Q_{C \to A}| / Q_{A \to B} - 1} = \left( \frac{n \, c_p T_A}{n \, c_V (T_B - T_A)} - 1 \right)^{-1} = \left( \frac{\gamma}{T_B / T_A - 1} - 1 \right)^{-1} $$
 
-It is found: $\varepsilon(580 \, \text{K}) = 2.5$ and $\varepsilon(T_B \to 696 \, \text{K}) \to \infty$.
+It follows that: $\varepsilon(580 \, \text{K}) = 2.5$ and $\varepsilon(T_B \to 696 \, \text{K}) \to \infty$.
 
-The graphs of the two parameters are reported below.
+The graphs of the two parameters are shown below.
 
 ![[teo10sol_Q11_f1.png]]
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Va7qk65pw4KhrSHqk3FDwxTrntCKkWuT/view)
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Gas (object)|Gas]]
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1Va7qk65pw4KhrSHqk3FDwxTrntCKkWuT/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Va7qk65pw4KhrSHqk3FDwxTrntCKkWuT/view)
 
 
 
@@ -994,171 +969,133 @@ $$
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]], [[Calculus-Integration (metodo)|Calculus-Integration]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1Va7qk65pw4KhrSHqk3FDwxTrntCKkWuT/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Va7qk65pw4KhrSHqk3FDwxTrntCKkWuT/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PROBLEM no. 2 – Exploring the Bottom** (50 Points)
+**PROBLEM No. 3 – Exploring the Bottom** (50 Points)
 
-**Question no. 3.**
+**Question No. 1.**
 
-Consider an arbitrary point A on the bottom of the basin, at a distance $x$ from the foot of the perpendicular drawn from the observation point O, and the light ray originating from this point that arrives at the same point O. Due to the refraction experienced by light in passing from water to air, it appears to be emitted from a point A', as shown in the figure.
+Consider an arbitrary point A on the bottom of the tank, at a distance $x$ from the foot of the perpendicular drawn from the observation point O, and the ray of light that, starting from this point, reaches the same point O. Due to the refraction experienced by the light as it passes from water to air, the ray appears to be emitted from a point A', as shown in the figure.
 
 ![[teo10sol_Q12_f1.png]]
-In terms of the angle $\varphi$ shown in the figure, one has $x = L \tan \varphi$.
+In terms of the angle $\varphi$ shown in the figure, we have $x = L \operatorname{tg} \varphi$.
 
-The ray originating from A, at an angle $\varphi$ with respect to the vertical, passes through O; instead, a neighboring ray originating at angle $\varphi + d\varphi$ reaches the interface surface at a point distant from O by an amount $dx$, given by
+The ray emanating from A, making an angle $\varphi$ with the vertical, passes through O; Instead, an adjacent ray that departs at angle $\varphi + d\varphi$ reaches the interface at a point a distance $dx$ from O, where $dx$ is given by
 
-$$
-x + dx = L \tan(\varphi + d\varphi) \quad \Rightarrow \quad dx = L \left[ \tan(\varphi + d\varphi) - \tan \varphi \right] \quad \Rightarrow \quad dx = L \left[ \frac{\tan(\varphi + d\varphi) - \tan \varphi}{d\varphi} \right] d\varphi
-$$
+$$ x + dx = L \operatorname{tg}(\varphi + d\varphi) \quad \Rightarrow \quad dx = L \left[ \operatorname{tg}(\varphi + d\varphi) - \operatorname{tg} \varphi \right] \quad \Rightarrow \quad dx = L \left[ \frac{\operatorname{tg}(\varphi + d\varphi) - \operatorname{tg} \varphi}{d\varphi} \right] d\varphi $$
 
-and, considering that as $d\varphi \to 0$ the expression within square brackets is the derivative of the function $\tan \varphi$, one obtains
+e, considering that for $d\varphi \to 0$ the expression in square brackets is the derivative of the function $\operatorname{tg} \varphi$, we have
 
-$$
-dx = \frac{L}{\cos^2 \varphi} d\varphi \quad \text{(1)}
-$$
+$$ dx = \frac{L}{\cos^2 \varphi} d\varphi \quad \text{(1)} $$
 
 Note: The same result could have been obtained by differentiating the initial expression:
 
-$$
-x = L \tan \varphi \quad \Rightarrow \quad dx = L \, d(\tan \varphi) \quad \Rightarrow \quad dx = L \frac{1}{\cos^2 \varphi} d\varphi
-$$
+$$ x = L \operatorname{tg} \varphi \quad \Rightarrow \quad dx = L \, d(\operatorname{tg} \varphi) \quad \Rightarrow \quad dx = L \frac{1}{\cos^2 \varphi} d\varphi $$
 
-Similarly, denoting by $\ell$ the depth of point A', one has that
+Similarly, if $\ell$ denotes the depth of point A', then
 
-$$
-x = \frac{\ell}{\cos^2 \vartheta} d\vartheta \quad \text{(2)}
-$$
+$$ x = \frac{\ell}{\cos^2 \vartheta} d\vartheta \quad \text{(2)} $$
 
-Differentiating Snell's Law, $\sin \vartheta = n \sin \varphi$, one obtains
+By differentiating Snell's Law, $\operatorname{sen} \vartheta = n \operatorname{sen} \varphi$, one obtains
 
-$$
-d(\sin \vartheta) = n d(\sin \varphi) \quad \Rightarrow \quad \cos \vartheta \, d\vartheta = n \cos \varphi \, d\varphi \quad \Rightarrow \quad d\varphi = \frac{1}{n} \frac{\cos \vartheta}{\cos \varphi} d\vartheta \,.
-$$
+$$ d(\operatorname{sen} \vartheta) = n d(\operatorname{sen} \varphi) \quad \Rightarrow \quad \cos \vartheta \, d\vartheta = n \cos \varphi \, d\varphi \quad \Rightarrow \quad d\varphi = \frac{1}{n} \frac{\cos \vartheta}{\cos \varphi} d\vartheta \,. $$
 
-Substituting the expression for $d\varphi$ just obtained into (1), one finds
+Substituting the expression for $d\varphi$ just obtained into (1) yields
 
-$$
-dx = \frac{L}{n} \frac{\cos \vartheta}{\cos^3 \varphi} d\vartheta \quad \text{(3)}
-$$
+$$ dx = \frac{L}{n} \frac{\cos \vartheta}{\cos^3 \varphi} d\vartheta \quad \text{(3)} $$
 
-and equating expressions (2) and (3), one finally obtains
+And by equating expressions (2) and (3), one finally obtains
 
-$$
-\ell = \frac{L}{n} \left( \frac{\cos \vartheta}{\cos \varphi} \right)^3 \quad \text{(4)}
-$$
+$$ \ell = \frac{L}{n} \left( \frac{\cos \vartheta}{\cos \varphi} \right)^3 \quad \text{(4)} $$
 
-From $x = L \tan \varphi$ one also derives that
+Always from $x = L \operatorname{tg} \varphi$ it follows that
 
-$$
-\frac{x}{L} = \frac{\sqrt{1 - \cos^2 \varphi}}{\cos \varphi} \quad \Rightarrow \quad \cos^2 \varphi = \frac{1}{1 + (x/L)^2}
-$$
+$$ \frac{x}{L} = \frac{\sqrt{1 - \cos^2 \varphi}}{\cos \varphi} \quad \Rightarrow \quad \cos^2 \varphi = \frac{1}{1 + (x/L)^2} $$
 
-On the other hand, applying Snell's Law, one can also write
+On the other hand, by applying Snell's Law, one can also write
+
+$$ \frac{x}{L} = \frac{\operatorname{sen} \vartheta / n}{\sqrt{1 - (\operatorname{sen} \vartheta / n)^2}} \quad \Rightarrow \quad \left(\frac{x}{L}\right)^2 = \frac{1 - \cos^2 \vartheta}{n^2 - 1 + \cos^2 \vartheta} \quad \Rightarrow \quad \cos^2 \vartheta = \frac{1 + (1 - n^2)(x/L)^2}{1 + (x/L)^2} $$
+
+In the final analysis
+
+$$ \left(\frac{\cos \vartheta}{\cos \varphi}\right)^2 = 1 - (n^2 - 1) \left(\frac{x}{L}\right)^2 $$
+
+which, when substituted in (4), yields
 
 $$
-\frac{x}{L} = \frac{\sin \vartheta / n}{\sqrt{1 - (\sin \vartheta / n)^2}} \quad \Rightarrow \quad \left(\frac{x}{L}\right)^2 = \frac{1 - \cos^2 \vartheta}{n^2 - 1 + \cos^2 \vartheta} \quad \Rightarrow \quad \cos^2 \vartheta = \frac{1 + (1 - n^2)(x/L)^2}{1 + (x/L)^2}
-$$
-
-Finally,
-
-$$
-\left(\frac{\cos \vartheta}{\cos \varphi}\right)^2 = 1 - (n^2 - 1) \left(\frac{x}{L}\right)^2
-$$
-
-which, when substituted into (4), yields
-
-$$
-\ell = \frac{L}{n} \left[\sqrt{1 - (n^2 - 1) \left(\frac{x}{L}\right)^2}\right]^3
-\tag{5}
+\ell = \frac{L}{n} \left[\sqrt{1 - (n^2 - 1) \left(\frac{x}{L}\right)^2}\right]^3 \tag{5}
 $$
 
 Alternative solution
 
-As before, besides the ray emerging from A and passing through O, consider a second ray forming a small angle $\alpha$ with the first one, and crossing the water surface at point O'.
+As before, in addition to the ray emanating from A and passing through O, consider a second ray that makes a small angle $\alpha$ with the first ray and crosses the water surface at a point O'.
 
 ![[teo10sol_Q12_f2.png]]
-The depth $\ell$ of A' can be expressed as a function of the actual depth $L$, the distance $x$, and the refractive index $n$, by noting that segment OO' is a common side of triangles OHO' and OH'O'.
+The depth $\ell$ of A' can be expressed in terms of the effective depth $L$, the distance $x$, and the refractive index $n$, considering that the segment OO' is a common side of the two triangles OHO' and OH'O'.
 
-From simple geometric considerations, one finds that $\widehat{OO'H} = \varphi$ and $\widehat{OO'H'} = \vartheta$. From the geometry of the system, one successively obtains
-
-$$
-\overline{A'O'} = \frac{\ell}{\cos(\vartheta - \beta)}; \quad \overline{O'H'} = \overline{A'O'} \sin \beta = \ell \frac{\sin \beta}{\cos(\vartheta - \beta)}; \quad \overline{OO'} = \frac{\overline{O'H'}}{\cos \vartheta} = \ell \frac{\sin \beta}{\cos(\vartheta - \beta) \cos \vartheta}.
-\tag{1'}
-$$
-
-Similarly,
+From simple geometric considerations, it follows that $\widehat{OO'H} = \varphi$ and $\widehat{OO'H'} = \vartheta$. From the geometry of the system, subsequently, one obtains
 
 $$
-\overline{AO'} = \frac{L}{\cos(\varphi - \alpha)}; \quad \overline{O'H} = \overline{AO'} \sin \alpha = L \frac{\sin \alpha}{\cos(\varphi - \alpha)}; \quad \overline{OO'} = \frac{\overline{O'H}}{\cos \varphi} = L \frac{\sin \alpha}{\cos(\varphi - \alpha) \cos \varphi}.
-\tag{2'}
+\overline{A'O'} = \frac{\ell}{\cos(\vartheta - \beta)}; \quad \overline{O'H'} = \overline{A'O'} \operatorname{sen} \beta = \ell \frac{\operatorname{sen} \beta}{\cos(\vartheta - \beta)}; \quad \overline{OO'} = \frac{\overline{O'H'}}{\cos \vartheta} = \ell \frac{\operatorname{sen} \beta}{\cos(\vartheta - \beta) \cos \vartheta}. \tag{1'}
 $$
 
-Equating (1') and (2'), one obtains
+Similarly
 
 $$
-\ell = L \frac{\sin \alpha \cos \vartheta \cos(\vartheta - \beta)}{\sin \beta \cos \varphi \cos(\varphi - \alpha)}.
+\overline{AO'} = \frac{L}{\cos(\varphi - \alpha)}; \quad \overline{O'H} = \overline{AO'} \operatorname{sen} \alpha = L \frac{\operatorname{sen} \alpha}{\cos(\varphi - \alpha)}; \quad \overline{OO'} = \frac{\overline{O'H}}{\cos \varphi} = L \frac{\operatorname{sen} \alpha}{\cos(\varphi - \alpha) \cos \varphi}. \tag{2'}
 $$
 
-Recalling that the beam divergence is very small, one may approximate $\sin \alpha \approx \alpha$, $\sin \beta \approx \beta$, and $\cos \alpha \approx \cos \beta \approx 1$; thus, the previous expression becomes
+By equating (1') and (2'), one obtains
+
+$$ \ell = L \frac{\operatorname{sen} \alpha \cos \vartheta \cos(\vartheta - \beta)}{\operatorname{sen} \beta \cos \varphi \cos(\varphi - \alpha)}. $$
+
+Recalling that the beam divergence is very small, $\operatorname{sen} \alpha \approx \alpha$, $\operatorname{sen} \beta \approx \beta$, and $\cos \alpha \approx \cos \beta \approx 1$ can be approximated; therefore, the preceding expression becomes
 
 $$
-\ell = L \left(\frac{\cos \vartheta}{\cos \varphi}\right)^2 \frac{\alpha}{\beta}.
-\tag{3'}
+\ell = L \left(\frac{\cos \vartheta}{\cos \varphi}\right)^2 \frac{\alpha}{\beta}. \tag{3'}
 $$
 
-Snell's Law applied at points O and O' respectively yields
+Snell's law applied at points O and O' yields respectively
+
+$$ \frac{\operatorname{sen} \vartheta}{\operatorname{sen} \varphi} = n, \quad \text{e} \quad \frac{\operatorname{sen} (\vartheta - \beta)}{\operatorname{sen} (\varphi - \alpha)} = n. $$
+
+With the introduced approximation and bearing in mind the first expression, the second expression yields
+
+$$ \operatorname{sen} \vartheta - \beta \cos \vartheta = n \operatorname{sen} \varphi - n\alpha \cos \varphi \quad \Rightarrow \quad \beta \cos \vartheta = n\alpha \cos \varphi \quad \Rightarrow \quad \frac{\beta}{\alpha} = n \frac{\cos \varphi}{\cos \vartheta}. $$
+
+Substituting the latter into (3') yields
 
 $$
-\frac{\sin \vartheta}{\sin \varphi} = n, \quad \text{and} \quad \frac{\sin (\vartheta - \beta)}{\sin (\varphi - \alpha)} = n.
+\ell = \frac{L}{n} \left( \frac{\cos \vartheta}{\cos \varphi} \right)^3 \tag{4'}
 $$
 
-With the approximation introduced and keeping in mind the first expression, from the second one it follows that
+which coincides with (4). Snell's law, expressed in terms of the cosines of the angles, can be written
+
+$$ \frac{1 - \cos^2 \vartheta}{1 - \cos^2 \varphi} = n^2 \quad \Rightarrow \quad \cos^2 \vartheta = 1 - n^2 (1 - \cos^2 \varphi) = n^2 \cos^2 \varphi - (n^2 - 1) $$
+
+So
+
+$$ \left( \frac{\cos \vartheta}{\cos \varphi} \right)^2 = n^2 - \frac{n^2 - 1}{\cos^2 \varphi} = n^2 - (n^2 - 1)(1 + \operatorname{tg}^2 \varphi) = 1 - (n^2 - 1) \operatorname{tg}^2 \varphi $$
+
+Finally, recalling that $\operatorname{tg} \varphi = x/L$, from the preceding expression we have
+
+$$ \frac{\cos \vartheta}{\cos \varphi} = \sqrt{1 - (n^2 - 1) + \left( \frac{x}{L} \right)^2} $$
+
+and the (4') – as a function of $L$, $n$, and $x$ – is written as
 
 $$
-\sin \vartheta - \beta \cos \vartheta = n \sin \varphi - n\alpha \cos \varphi \quad \Rightarrow \quad \beta \cos \vartheta = n\alpha \cos \varphi \quad \Rightarrow \quad \frac{\beta}{\alpha} = n \frac{\cos \varphi}{\cos \vartheta}.
-$$
-
-Substituting this last result into (3') yields
-
-$$
-\ell = \frac{L}{n} \left( \frac{\cos \vartheta}{\cos \varphi} \right)^3
-\tag{4'}
-$$
-
-which coincides with (4). Snell's Law, expressed in terms of the cosines of the angles, can be written as
-
-$$
-\frac{1 - \cos^2 \vartheta}{1 - \cos^2 \varphi} = n^2 \quad \Rightarrow \quad \cos^2 \vartheta = 1 - n^2 (1 - \cos^2 \varphi) = n^2 \cos^2 \varphi - (n^2 - 1)
-$$
-
-Therefore,
-
-$$
-\left( \frac{\cos \vartheta}{\cos \varphi} \right)^2 = n^2 - \frac{n^2 - 1}{\cos^2 \varphi} = n^2 - (n^2 - 1)(1 + \tan^2 \varphi) = 1 - (n^2 - 1) \tan^2 \varphi
-$$
-
-Finally, recalling that $\tan \varphi = x/L$, from the previous expression one has
-
-$$
-\frac{\cos \vartheta}{\cos \varphi} = \sqrt{1 - (n^2 - 1) + \left( \frac{x}{L} \right)^2}
-$$
-
-and (4') — expressed as a function of $L$, $n$, and $x$ — becomes
-
-$$
-\ell = \frac{L}{n} \left[ \sqrt{1 - (n^2 - 1) \left( \frac{x}{L} \right)^2} \right]^3.
-\tag{5'}
+\ell = \frac{L}{n} \left[ \sqrt{1 - (n^2 - 1) \left( \frac{x}{L} \right)^2} \right]^3. \tag{5'}
 $$
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]], [[Calculus-Integration (metodo)|Calculus-Integration]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1Va7qk65pw4KhrSHqk3FDwxTrntCKkWuT/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Va7qk65pw4KhrSHqk3FDwxTrntCKkWuT/view)
 
@@ -1179,20 +1116,23 @@ Per $\vartheta = 0^\circ$ anche $\varphi = 0^\circ$ ovvero $x = 0$, per cui dall
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1Va7qk65pw4KhrSHqk3FDwxTrntCKkWuT/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Va7qk65pw4KhrSHqk3FDwxTrntCKkWuT/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Question no. 2.**
+**Question No. 2.**
 
-As can also be understood from the figure, the geometric position $\ell$ of the image A' decreases as $\vartheta$ increases, therefore $\ell_{\min}$ occurs when $\vartheta = 90^\circ$ and $\ell_{\max}$ when $\vartheta = 0^\circ$.
-For $\vartheta = 90^\circ$, $\cos \vartheta = 0$, $\sin \varphi = 1/n$ and $\cos \varphi = \sqrt{n^2 - 1}/n$, so from (4) it follows that $\ell_{\min} = 0$.
-For $\vartheta = 0^\circ$, also $\varphi = 0^\circ$ i.e. $x = 0$, so from (5) it follows that $\ell_{\max} = L/n$.
+As can also be understood from the figure, the geometric position $\ell$ of image A' decreases as $\vartheta$ increases; thus, $\ell_{\min}$ holds when $\vartheta = 90^\circ$, and $\ell_{\max}$ when $\vartheta = 0^\circ$. For $\vartheta = 90^\circ$, $\cos \vartheta = 0$, $\operatorname{sen} \varphi = 1/n$, and $\cos \varphi = \sqrt{n^2 - 1}/n$, equation (4) gives $\ell_{\min} = 0$. For $\vartheta = 0^\circ$, $\varphi = 0^\circ$ as well, that is, $x = 0$; hence, equation (5) gives $\ell_{\max} = L/n$.
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Va7qk65pw4KhrSHqk3FDwxTrntCKkWuT/view)
+**Topic:** [[Geometric Optics]]
+**Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
+**Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1Va7qk65pw4KhrSHqk3FDwxTrntCKkWuT/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Va7qk65pw4KhrSHqk3FDwxTrntCKkWuT/view)
 
 
 
@@ -1219,28 +1159,29 @@ $$
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1Va7qk65pw4KhrSHqk3FDwxTrntCKkWuT/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Va7qk65pw4KhrSHqk3FDwxTrntCKkWuT/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Question no. 3.**
+**Question No. 3.**
 
-The maximum value of $x$ occurs when the expression under the square root in (5) vanishes (it cannot be negative for real $\ell$), therefore
+The maximum value of $x$ occurs when the value under the square root in (5) becomes zero (it cannot be negative for a real $\ell$), therefore
 
-$$
-x_{\max} = \frac{L}{\sqrt{n^2 - 1}}
-$$
+$$ x_{\max} = \frac{L}{\sqrt{n^2 - 1}} $$
 
-and the area of the total bottom surface that can be observed is
+and the area of the total observable seabed surface is
 
-$$
-S = \pi x_{\max}^2 = \frac{\pi L^2}{n^2 - 1}
-$$
+$$ S = \pi x_{\max}^2 = \frac{\pi L^2}{n^2 - 1} $$
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Va7qk65pw4KhrSHqk3FDwxTrntCKkWuT/view)
+**Topic:** [[Geometric Optics]]
+**Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
+**Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1Va7qk65pw4KhrSHqk3FDwxTrntCKkWuT/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Va7qk65pw4KhrSHqk3FDwxTrntCKkWuT/view)
 
 
 
@@ -1262,9 +1203,14 @@ $$
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PROBLEM no. 4 – Currents in a Ring** (70 Points)
+**PROBLEM No. 4 – Currents in a Loop** (70 Points)
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Va7qk65pw4KhrSHqk3FDwxTrntCKkWuT/view)
+**Topic:** [[Circuits]], [[Magnetism]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Wire (object)|Wire]]
+**Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1Va7qk65pw4KhrSHqk3FDwxTrntCKkWuT/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Va7qk65pw4KhrSHqk3FDwxTrntCKkWuT/view)
 
 
 
@@ -1304,27 +1250,26 @@ $$
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Question no. 1.**
+**Question No. 1.**
 
 The equivalent resistance between points A and B is given by
 
-$$
-R^* = \frac{R_1 R_2}{R_1 + R_2} \quad \text{with} \quad R_i = \frac{\rho \ell_i}{\sigma}
-$$
+$$ R^* = \frac{R_1 R_2}{R_1 + R_2} \quad \text{con} \quad R_i = \frac{\rho \ell_i}{\sigma} $$
 
-where $\sigma$ is the cross-sectional area of the wire; since $R_1 + R_2 = \rho L / \sigma$ we have
+where $\sigma$ is the cross-sectional area of the wire; where $R_1 + R_2 = \rho L / \sigma$, we have
 
-$$
-R^* = \frac{\rho}{\sigma} \frac{\ell_1 \ell_2}{L} = x(1-x) \frac{\rho L}{\sigma}
-$$
+$$ R^* = \frac{\rho}{\sigma} \frac{\ell_1 \ell_2}{L} = x(1-x) \frac{\rho L}{\sigma} $$
 
-For constant current ($I_0$), the maximum potential difference occurs when the equivalent resistance is maximized, i.e., for $x = 1/2$, or when B is diametrically opposite to A. We have
+With constant current ($I_0$), the maximum voltage difference occurs when the equivalent resistance is maximum—that is, for $x = 1/2$—or when B is diametrically opposite to A. We have
 
-$$
-R^*_{\text{max}} = \frac{1}{4} \frac{\rho L}{\sigma} = \frac{V_0}{I_0} \quad \Rightarrow \quad \sigma = \frac{\rho L I_0}{4V_0} \quad \text{from which finally} \quad d = 2r = 2\sqrt{\frac{\sigma}{\pi}} = \sqrt{\frac{\rho L I_0}{\pi V_0}} = 0.624 \text{ mm}
-$$
+$$ R^*_{\text{max}} = \frac{1}{4} \frac{\rho L}{\sigma} = \frac{V_0}{I_0} \quad \Rightarrow \quad \sigma = \frac{\rho L I_0}{4V_0} \quad \text{da cui infine} \quad d = 2r = 2\sqrt{\frac{\sigma}{\pi}} = \sqrt{\frac{\rho L I_0}{\pi V_0}} = 0.624 \text{ mm} $$
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Va7qk65pw4KhrSHqk3FDwxTrntCKkWuT/view)
+**Topic:** [[Circuits]]
+**Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Wire (object)|Wire]]
+**Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1Va7qk65pw4KhrSHqk3FDwxTrntCKkWuT/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Va7qk65pw4KhrSHqk3FDwxTrntCKkWuT/view)
 
 
 
@@ -1380,6 +1325,10 @@ The required graph of $V(x)$ is shown alongside.
 
 ![[teo10sol_Q17_f1.png]]
 
+**Topic:** [[Circuits]]
+**Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Wire (object)|Wire]]
 **Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Va7qk65pw4KhrSHqk3FDwxTrntCKkWuT/view)
 
 
@@ -1429,36 +1378,32 @@ Anche qui, a fianco è riportato il grafico della funzione $W_1(x)$.
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Question no. 3.**
+**Question No. 3.**
 
-Given that $R_1 = xR$ and $R_2 = (1-x)R$, the power dissipated in the first arc is
+Given $R_1 = xR$ and $R_2 = (1-x)R$, the power dissipated in the first arc is
 
-$$
-W_1 = R_1 I_1^2 \quad \text{with} \quad I_1 = I_0 \frac{R_2}{R_1 + R_2} = I_0 \frac{R_2}{R} \quad \text{(current divider)}.
-$$
+$$ W_1 = R_1 I_1^2 \quad \text{con} \quad I_1 = I_0 \frac{R_2}{R_1 + R_2} = I_0 \frac{R_2}{R} \quad \text{(partitore di corrente)}. $$
 
-Therefore,
+So
 
-$$
-W_1(x) = xR \, I_0^2 \frac{(1-x)^2 R^2}{R^2} = x(1-x)^2 \, I_0^2 R
-$$
+$$ W_1(x) = xR \, I_0^2 \frac{(1-x)^2 R^2}{R^2} = x(1-x)^2 \, I_0^2 R $$
 
-Note that $W_1(x)$ is not symmetric with respect to $x = 1/2$.
-The maximum of $W_1$ is found by differentiation
+Note that $W_1(x)$ is not symmetric with respect to $x = 1/2$. The maximum of $W_1$ is found by differentiation.
 
-$$
-\frac{dW_1(x)}{dx} = \left[(1-x)^2 - 2x(1-x)\right] I_0^2 R = (1-x)(1-3x) I_0^2 R = 0 \quad \text{for} \quad x = \frac{1}{3}
-$$
+$$ \frac{dW_1(x)}{dx} = \left[(1-x)^2 - 2x(1-x)\right] I_0^2 R = (1-x)(1-3x) I_0^2 R = 0 \quad \text{per} \quad x = \frac{1}{3} $$
 
-$$
-W_{1,\text{max}} = \frac{4}{27} I_0^2 R = 14.8 \text{ mW} \quad \text{when the wires form an angle of } 120^\circ.
-$$
+$$ W_{1,\text{max}} = \frac{4}{27} I_0^2 R = 14.8 \text{ mW} \quad \text{quando i fili formano un angolo di } 120^\circ. $$
 
-Also here, adjacent is the graph of the function $W_1(x)$.
+Here too, the graph of the function $W_1(x)$ is shown beside it.
 
 ![[teo10sol_Q18_f1.png]]
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Va7qk65pw4KhrSHqk3FDwxTrntCKkWuT/view)
+**Topic:** [[Circuits]]
+**Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Calculus-Integration (metodo)|Calculus-Integration]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Wire (object)|Wire]]
+**Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1Va7qk65pw4KhrSHqk3FDwxTrntCKkWuT/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Va7qk65pw4KhrSHqk3FDwxTrntCKkWuT/view)
 
 
 
@@ -1492,20 +1437,21 @@ $$
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Question no. 4.**
+**Question No. 4.**
 
-The magnetic field at the center of the ring is zero in every case. Indeed, recalling Laplace's expression for calculating the magnetic field,
+The magnetic field at the center of the ring is zero in all cases. Indeed, recalling Laplace's expression for calculating the magnetic field,
 
-$$
-\vec{B} = \frac{\mu_0 I}{4\pi} \int_\gamma \frac{d\vec{\ell} \times \hat{r}}{r^2}
-$$
+$$ \vec{B} = \frac{\mu_0 I}{4\pi} \int_\gamma \frac{d\vec{\ell} \times \hat{r}}{r^2} $$
 
-the contribution from the two straight wires is zero because they are aligned with the center of the ring (and therefore $\vec{d\ell} \times \hat{r} = 0$), and for the two arcs carrying currents in opposite directions, denoting by $a$ the radius of the ring [$a = L/(2\pi)$], one has
+The contribution of the two straight wires is zero, since they are aligned with the center of the ring (and thus $\vec{d\ell} \times \hat{r} = 0$), and for the two arcs carrying currents in opposite directions, with $a$ denoting the radius of the ring [$a = L/(2\pi)$], we have
 
-$$
-B = \frac{\mu_0 I_1}{2a} \frac{\ell_1}{L} - \frac{\mu_0 I_2}{2a} \frac{\ell_2}{L} = \frac{\mu_0 \pi}{L^2} (\ell_1 I_1 - \ell_2 I_2) \quad \text{but} \quad \ell_1 I_1 - \ell_2 I_2 = 0 \quad \text{as seen in point 2.}
-$$
+$$ B = \frac{\mu_0 I_1}{2a} \frac{\ell_1}{L} - \frac{\mu_0 I_2}{2a} \frac{\ell_2}{L} = \frac{\mu_0 \pi}{L^2} (\ell_1 I_1 - \ell_2 I_2) \quad \text{ma} \quad \ell_1 I_1 - \ell_2 I_2 = 0 \quad \text{come si è visto al punto 2.} $$
 
+**Topic:** [[Magnetism]], [[Circuits]]
+**Metodi:** [[Biot-Savart Law (metodo)|Biot-Savart Law]], [[Symmetry Argument (metodo)|Symmetry Argument]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Wire (object)|Wire]]
+**Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1Va7qk65pw4KhrSHqk3FDwxTrntCKkWuT/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Va7qk65pw4KhrSHqk3FDwxTrntCKkWuT/view)
 
 
@@ -1546,24 +1492,23 @@ e-mail: olifis@libero.it
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Question no. 5.**
+**Question No. 5.**
 
-Answers 1, 2 and 3 do not change; what changes is the magnetic field at the center of the ring.
+Answers 1, 2, and 3 do not change; however, the magnetic field at the center of the ring does change.
 
-Now it is due to the perpendicular wire and therefore lies in the plane of the ring; its magnitude remains independent of the position of B (thus from $x$) and can be obtained either from the Laplace expression given above, or more simply by symmetry considerations, observing that two infinitesimal segments of wire arranged symmetrically with respect to a plane orthogonal to the wire itself give equal contributions to the field calculated at any point on the plane.
+Now it is due to the perpendicular wire and is therefore in the plane of the ring; its magnitude is nevertheless independent of the position of B (and hence of $x$) and can be obtained from the Laplace expression given above, or more simply by symmetry considerations, noting that two infinitesimal wire segments arranged symmetrically with respect to a plane orthogonal to the wire itself make equal contributions to the field calculated at any point in the plane.
 
-Thus, the magnitude of the field is half that of an infinite straight wire and equals
+Thus, the magnitude of the field is half that of an infinitely long straight wire and equals
 
-$$
-B = \frac{1}{2} \frac{\mu_0 I_0}{2\pi a} = \frac{\mu_0 I_0}{2L} = 0.157\ \mu\text{T}
-$$
+$$ B = \frac{1}{2} \frac{\mu_0 I_0}{2\pi a} = \frac{\mu_0 I_0}{2L} = 0.157\ \mu\text{T} $$
 
 Material produced by the group
 
-Secretariat of the Italian Physics Olympiad  
-at Liceo Scientifico “U. Morin”  
-VENEZIA MESTRE  
-fax: 041.584.1272  
-e-mail: olifis@libero.it
+Secretariat of the Italian Physics Olympiads at the "U. Morin" Scientific Lyceum, VENEZIA MESTRE, fax: 041.584.1272, e-mail: olifis@libero.it
 
+**Topic:** [[Magnetism]]
+**Metodi:** [[Biot-Savart Law (metodo)|Biot-Savart Law]], [[Symmetry Argument (metodo)|Symmetry Argument]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Wire (object)|Wire]]
+**Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1Va7qk65pw4KhrSHqk3FDwxTrntCKkWuT/view)
 **Answer:** **0.157 μT** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Va7qk65pw4KhrSHqk3FDwxTrntCKkWuT/view)

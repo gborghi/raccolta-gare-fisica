@@ -111,74 +111,32 @@ IPhO 2000
 
 **IPhO 2000**
 
-Country
-Student No.
-Question No.
-Page No.
-Total No. of pages
-IPhO 2000
+Country Student No. Question No. Page No. Total No. of pages IPhO 2000
 
-ANSWER SHEET FOR EXPERIMENTAL PROBLEM 4 (a)
-This part consists only of observations to be made.
-It does not carry any points.
-
+ANSWER SHEET FOR EXPERIMENTAL PROBLEM 4
+(a)
+This part consists solely of observations to be made. It does not involve scores.
 (b)(i)
-(1 point)
-Wavelength in nm
-Resistance in Ω
-Conductance in S⁻¹
-
+(1 point) Wavelength in nm Resistance in Conductance in -1
 (b)(ii)
-Draw, on the provided millimeter paper, a graph of the photoresistor's conductance G as a function of wavelength λ.
-(2 points)
+On the supplied graph paper, plot a graph of the conductance G of the photoresistor as a function of wavelength.
 
+2 points)
 (c)(i)
-Enter the experimental data here below.
-(1 point)
+Enter the experimental data below (1 point)
 
-Country
-Student No.
-Question No.
-Page No.
-Total No. of pages
-IPhO 2000
-
+Country Student No. Question No. Page No. Total No. of pages IPhO 2000
 (c)(ii)
-Draw, on the provided millimeter paper, a graph to show that lamp A emits like a black body.
-(1 point)
-
+On the supplied graph paper, plot a graph to show that bulb A emits radiation like a black body. (1 point)
 (d)
-Complete the following table:
-(3 points)
-
-(i) Resistance of lamp C when off, at 300 K
-RC1 =
-
-(ii) Resistance of lamp C when it appears as bright as lamp B
-RC2 =
-RB =
-
-(iii) Common temperature of filaments of lamps C and B
-T2V =
-
-(iv) Resistance of lamp A when supplied with 12 V
-R12V =
-
-(v) Temperature of filament of lamp when supplied with 12 V
-T12V =
-
+Complete the following table: (3 points) (i) Resistance of bulb C when off, at 300 K: RC1 = (ii) Resistance of bulb C when it appears like B: RC2 = RB = (iii) Common temperature of the filaments of bulbs C and B: T2V = (iv) Resistance of bulb A when powered at 12 V: R12V = (v) Temperature of the filament of the bulb powered at 12 V: T12V =
 (e)
-Enter the correct values of conductance G′ (in arbitrary units) in the table below. Draw, on the provided millimeter paper, a correct graph of conductance G′ of the photoresistor as a function of wavelength λ.
-(2 points)
+Enter the correct values of conductance G’ (in arbitrary units) in the table below. On the graph paper, plot a correct graph of the photoresistor’s conductance G’ as a function of wavelength .. (2 points) Wavelength in nm Conductance in -1 Correction factor Correct value of conductance
 
-Wavelength in nm
-Conductance in S⁻¹
-Correction factor
-Corrected value of conductance
+Country Student No. Question No. Page No. Total No. of pages IPhO 2000
 
-Country
-Student No.
-Question No.
-Page No.
-Total No. of pages
-IPhO 2000
+**Topic:** [[Thermodynamics]], [[Circuits]], [[Modern-Quantum Physics]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
+**Objects:** [[Diffraction Grating (object)|Diffraction Grating]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1QndqVTTsCrI6DfUaSpkEGhAb4TkTnbD6/view)

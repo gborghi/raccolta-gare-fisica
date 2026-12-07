@@ -10,6 +10,10 @@ pdf: gare di altri paesi/Spagna/Jaen/Soluciones problemas Olimpiada 2017.pdf
 cluster: Meccanica
 n_problemi: '9'
 tags:
+  - topic/newtonian-mechanics
+  - topic/order-of-magnitude-estimation
+  - topic/gravitation
+  - topic/conservation-of-energy
   - kg/prova
   - anno/2017
   - paese/Spagna

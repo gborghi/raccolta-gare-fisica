@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Brasile 2006 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Elettromagnetismo,object/pipe-tube,object/sphere"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Brasile 2006 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Elettromagnetismo,object/pipe-tube,object/sphere,topic/fluid-mechanics,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -30,45 +30,33 @@ alta. Descreva e justifique o fenômeno observado.
 **Topic:** [[Fluid Mechanics]], [[Rotational Dynamics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Sphere (object)|Sphere]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1n06TVogn3A609pkFCpDzd4v5CU8UIvTi/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 1  Uno studente in visita a un museo di scienze ha osservato un sistema in cui ci sono due tubi
-inclinati montati su una piattaforma che può ruotare attorno ad un asse verticale. I tubi sono
-E' un tubo completamente riempito da un unico liquido e ogni tubo contiene una sfera che è dipinta con
-diverso colore. La figura A rappresenta il sistema quando è in posizione fissa. I visitatori del museo possono
-girare l'insieme attraverso una manopola (non mostrata nella figura). La figura B mostra una visione
-istantanea di ciò che si osserva quando l'insieme ruota a una velocità angolare sufficiente $\omega$
-alto. Descrivere e giustificare il fenomeno osservato.
+Domanda 1 – Uno studente in visita a un museo delle scienze ha osservato un sistema in cui sono presenti due tubi inclinati montati su una piattaforma che può ruotare attorno a un asse verticale. I tubi sono completamente riempiti dallo stesso liquido e ciascun tubo contiene una sfera dipinta di un colore diverso. La figura A rappresenta il sistema quando è fermo. I visitatori del museo possono far ruotare l'insieme mediante una manovella (non mostrata nella figura). La figura B mostra un'istantanea di ciò che si osserva quando l'insieme ruota con una velocità angolare $\omega$ sufficientemente elevata. Descriva e giustifichi il fenomeno osservato.
 
 **Topic:** [[Fluid Mechanics]], [[Rotational Dynamics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Sphere (object)|Sphere]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1n06TVogn3A609pkFCpDzd4v5CU8UIvTi/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 1  A student visiting a science museum observed a system in which there are two tubes
-slopes mounted on a platform that can rotate around a vertical axis. The pipes are
-They're completely filled with the same liquid and each tube contains a sphere that's painted with
-A different color. Figure A represents the system when it is stationary. Visitors to the museum can
-rotate the assembly through a crank (not shown in Figure). Figure B shows a view
-instantaneous of what is observed when the set rotates at a sufficiently angular speed $\omega$
-High. Describe and justify the observed phenomenon.
+Question 1 – A student visiting a science museum observed a system in which two inclined tubes are mounted on a platform that can rotate about a vertical axis. The tubes are completely filled with the same liquid, and each tube contains a sphere painted a different color. Figure A shows the system when it is at rest. Museum visitors can rotate the assembly by means of a crank (not shown in the figure). Figure B shows an instantaneous view of what is observed when the assembly rotates at a sufficiently high angular velocity $\omega$. Describe and justify the phenomenon observed.
 
 **Topic:** [[Fluid Mechanics]], [[Rotational Dynamics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Sphere (object)|Sphere]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1n06TVogn3A609pkFCpDzd4v5CU8UIvTi/view)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Brasile 2006 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Elettromagnetismo,object/prism"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Brasile 2006 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Elettromagnetismo,object/prism,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -103,25 +91,9 @@ gelo $= 33$ J/g; $\pi = 3$; $\sqrt{2} = 1{,}4$; $\sqrt{3} = 1{,}7$; $\text{sen}\
 
 <div class="qlang-split" data-lang="it"></div>
 
-In un laboratorio di ottica, una fonte laser F di lunghezza d'onda $\lambda$ è regolata
-per il suo fascio incidere sulla superficie curva di un prisma cilindrico di $R$ radius e indice di refrazione
-$n=\sqrt{2}$, come illustrato nella figura seguente. In che posizione deve essere collocato un secondo prisma,
-identico al primo, in modo che il fascio laser, dopo aver attraversato i due prismi, prosegua in una direzione
-perallineare l'asse $x$?
+Domanda 2 – In un laboratorio di ottica, una sorgente laser F con lunghezza d'onda $\lambda$ è regolata in modo che il suo fascio incida sulla superficie curva di un prisma cilindrico di raggio $R$ e indice di rifrazione $n=\sqrt{2}$, come illustrato nella figura sottostante. In quale posizione deve essere collocato un secondo prisma, identico al primo, affinché il fascio laser, dopo aver attraversato i due prismi, prosegua in una direzione parallela all'asse $x$?
 
-Leggi attentamente le istruzioni qui sotto
-1 - Questo test è rivolto esclusivamente agli studenti della terza elementare. Contiene otto
-- Le domande. Ogni domanda ha un valore di 10 punti e la prova un totale di 80 punti.
-2 - Il Libro delle Risposte contiene istruzioni che devono essere lette con attenzione prima dell'inizio della
-Prova.
-3 - Tutti i risultati numerici devono essere espressi in unità nel Sistema internazionale e
-seguendo le istruzioni specifiche della questione.
-4 - La durata di questo esame è di quattro ore e il studente deve rimanere in sala per un minimo di tempo.
-60 minuti.
-Se necessario, e salvo indicazione contraria, utilizzare: velocità di luce in vuoto $= 3{,}0\times10^8$ m/s;
-Accelerazione della gravità $g =10$ $\text{m/s}^2$; $1$ atm $= 10^5$ Pa; densità dell'acqua liquida $= 1{,}00$ $\text{g/cm}^3$; calore
-specifico di acqua liquida $= 4{,}2$ J/g·K; specifico di calore del ghiaccio $= 2{,}1$ J/g·K; calore latente di fusione del ghiaccio
-gelo $= 33$ J/g; $\pi = 3$; $\sqrt{2} = 1{,}4$; $\sqrt{3} = 1{,}7$; $\text{sen}\,30^\circ = 0{,}5$; $\cos 30^\circ = 0{,}85$.
+LEGGETE ATTENTAMENTE LE ISTRUZIONI SOTTOSTANTI 1 - Questa prova è destinata esclusivamente agli studenti del 3° anno del Liceo. Contiene otto quesiti. Ogni quesito vale 10 punti e la prova ha un punteggio totale di 80 punti. 2 - Il Foglio delle Risposte contiene istruzioni che devono essere lette attentamente prima dell'inizio della prova. 3 - Tutti i risultati numerici devono essere espressi in unità del Sistema Internazionale e seguendo le istruzioni specifiche del quesito. 4 - La durata di questa prova è di quattro ore; lo studente deve rimanere in aula per almeno sessanta minuti. Se necessario, e salvo diversa indicazione, usate: velocità della luce nel vuoto $= 3{,}0\times10^8$ m/s; accelerazione di gravità $g =10$ $\text{m/s}^2$; $1$ atm $= 10^5$ Pa; densità dell'acqua liquida $= 1{,}00$ $\text{g/cm}^3$; calore specifico dell'acqua liquida $= 4{,}2$ J/g·K; calore specifico del ghiaccio $= 2{,}1$ J/g·K; calore latente di fusione del ghiaccio $= 33$ J/g; $\pi = 3$; $\sqrt{2} = 1{,}4$; $\sqrt{3} = 1{,}7$; $\text{sen}\,30^\circ = 0{,}5$; $\cos 30^\circ = 0{,}85$.
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]]
@@ -131,25 +103,9 @@ gelo $= 33$ J/g; $\pi = 3$; $\sqrt{2} = 1{,}4$; $\sqrt{3} = 1{,}7$; $\text{sen}\
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 2  In an optical laboratory, an F laser source of $\lambda$ wavelength is adjusted
-for its beam to strike the curved surface of a cylindrical prism of $R$ radius and refractive index
-$n=\sqrt{2}$ as shown in the figure below. In which position shall a second prism be placed,
-The laser beam, after crossing the two prisms, continues in one direction.
-parallel to the $x$ axis?
+Question 2 – In an optics laboratory, a laser source F with wavelength $\lambda$ is adjusted so that its beam strikes the curved surface of a cylindrical prism with radius $R$ and refractive index $n=\sqrt{2}$, as illustrated in the figure below. At what position should a second prism, identical to the first, be placed so that, after passing through both prisms, the laser beam travels in a direction parallel to the $x$ axis?
 
-Read the instructions carefully below
-1 - This test is intended exclusively for pupils in the third grade of secondary education. It contains eight
-Questions. Each question is worth 10 points and the proof a total of 80 points.
-2 - The Answer Book contains instructions which must be read carefully before the start of the
-I'll try that.
-3 - All numerical results shall be expressed in units in the International System and
-following the specific instructions in the matter.
-4 - The duration of this test is four hours and the student must remain in the classroom for at least
-60 minutes.
-If necessary, and unless otherwise stated, use: vacuum light speed $= 3{,}0\times10^8$ m/s;
-aceleração da gravidade $g =10$ $\text{m/s}^2$; $1$ atm $= 10^5$ Pa; densidade da água líquida $= 1{,}00$ $\text{g/cm}^3$; calor
-specific to liquid water $= 4{,}2$ J/g·K; specific heat to ice $= 2{,}1$ J/g·K; latent heat to melt of the
-gelo $= 33$ J/g; $\pi = 3$; $\sqrt{2} = 1{,}4$; $\sqrt{3} = 1{,}7$; $\text{sen}\,30^\circ = 0{,}5$; $\cos 30^\circ = 0{,}85$.
+READ THE INSTRUCTIONS BELOW CAREFULLY 1 - This exam is intended exclusively for 3rd-year high school students. It contains eight questions. Each question is worth 10 points, and the total for the exam is 80 points. 2 - The Answer Booklet contains instructions that must be read carefully before the exam begins. 3 - All numerical results must be expressed in units of the International System and in accordance with the specific instructions for each question. 4 - The duration of this exam is four hours, and the student must remain in the room for at least sixty minutes. If necessary, and unless otherwise indicated, use: speed of light in a vacuum $= 3{,}0\times10^8$ m/s; acceleration due to gravity $g =10$ $\text{m/s}^2$; $1$ atm $= 10^5$ Pa; density of liquid water $= 1{,}00$ $\text{g/cm}^3$; specific heat capacity of liquid water $= 4{,}2$ J/g·K; specific heat capacity of ice $= 2{,}1$ J/g·K; latent heat of fusion of ice $= 33$ J/g; $\pi = 3$; $\sqrt{2} = 1{,}4$; $\sqrt{3} = 1{,}7$; $\text{sen}\,30^\circ = 0{,}5$; $\cos 30^\circ = 0{,}85$.
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]]
@@ -159,7 +115,7 @@ gelo $= 33$ J/g; $\pi = 3$; $\sqrt{2} = 1{,}4$; $\sqrt{3} = 1{,}7$; $\text{sen}\
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Brasile 2006 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Elettromagnetismo,object/gas,object/cylinder,object/piston"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Brasile 2006 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Elettromagnetismo,object/gas,object/cylinder,object/piston,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -183,14 +139,7 @@ estado de equilíbrio. Qual a massa de gelo que se funde neste processo?
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 3  Un certo porzione di gas ideale è chiusa nella camera formata da un pistone a
-un cilindro verticale. Inizialmente, la posizione del pistone è mantenuta fissa attraverso un pino in modo che la
-La pressione iniziale del gas è $p_0=1{,}00$ atm e il suo volume è $5{,}00$ litri. La pressione esterna del pistone $p_\text{ext}=10{,}0$ atm
-è dato dalla somma della pressione atmosferica e della pressione esercitata da una massa $m$ che è sostenuta nel suo
-superficie esterna. Le pareti del cilindro sono diatermico e l'insieme è parzialmente immerso in
-Un miscela di acqua e ghiaccio in equilibrio tra loro e con l'atmosfera (tutti i sottosistemi sono in
-temperatura $0\ ^\circ\text{C}$). A un certo punto, il pino viene rimosso e si aspetta che il sistema raggiunga un nuovo
-stato di equilibrio. Che massa di ghiaccio si fonde in questo processo?
+Domanda 3 – Una certa porzione di gas ideale è racchiusa nella camera formata da un pistone accoppiato a un cilindro verticale. Inizialmente, la posizione del pistone è mantenuta fissa mediante un perno, in modo che la pressione iniziale del gas sia $p_0=1{,}00$ atm e il suo volume sia $5{,}00$ litri. La pressione esterna al pistone, $p_\text{ext}=10{,}0$ atm, è data dalla somma della pressione atmosferica e della pressione esercitata da una massa $m$ che poggia sulla sua superficie esterna. Le pareti del cilindro sono diatermiche e l'insieme è parzialmente immerso in una miscela di acqua e ghiaccio in equilibrio tra loro e con l'atmosfera (tutti i sottosistemi sono alla temperatura di $0\ ^\circ\text{C}$). In un certo momento, il perno viene rimosso e si prevede che il sistema raggiunga un nuovo stato di equilibrio. Qual è la massa di ghiaccio che si fonde in questo processo?
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -200,14 +149,7 @@ stato di equilibrio. Che massa di ghiaccio si fonde in questo processo?
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 3  A certain portion of the ideal gas is enclosed in the chamber formed by a piston coupled to the
-a vertical cylinder. Initially, the piston position is held fixed by a pin so that the piston is
-The gas's initial pressure is $p_0=1{,}00$ atm and its volume is $5{,}00$ litres. The external pressure of the piston $p_\text{ext}=10{,}0$ atm
-is given by the sum of the atmospheric pressure and the pressure exerted by a mass $m$ that is supported on its
-the external surface. The cylinder walls are diathermic and the assembly is partially immersed in
-The first is that the water and ice mix are in balance with each other and with the atmosphere (all subsystems are in the same
-The temperature of the test chemical is $0\ ^\circ\text{C}$. At some point, the pine is removed and the system is expected to reach a new
-the state of balance. What mass of ice does this process melt?
+Question 3 – A certain portion of an ideal gas is confined within the chamber formed by a piston attached to a vertical cylinder. Initially, the piston's position is held fixed by a pin, so that the initial pressure of the gas is $p_0=1{,}00$ atm and its volume is $5{,}00$ liters. The external pressure on the piston, $p_\text{ext}=10{,}0$ atm, is given by the sum of the atmospheric pressure and the pressure exerted by a mass $m$ resting on its outer surface. The walls of the cylinder are diathermic, and the assembly is partially immersed in a mixture of water and ice that is in equilibrium with itself and with the atmosphere (all subsystems are at a temperature of $0\ ^\circ\text{C}$). At a certain moment, the pin is removed, and the system is expected to reach a new equilibrium state. What is the mass of ice that melts in this process?
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -217,7 +159,7 @@ the state of balance. What mass of ice does this process melt?
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Brasile 2006 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Elettromagnetismo,object/atom,object/magnetic-dipole"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Brasile 2006 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Elettromagnetismo,object/atom,object/magnetic-dipole,topic/magnetism,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -247,51 +189,29 @@ $p=3/4$. Qual a probabilidade de um grupo de 6 átomos apresentar a magnetizaç�
 
 <div class="qlang-split" data-lang="it"></div>
 
-Questione 4  La paramagnetismo dei materiali può essere spiegata dal comportamento dell'allineamento o
-non dei momenti di dipolo magnetico dei loro atomi. In altre parole, in una convenzione in cui il
-L'asse cartesiano $z$ punta verso l'alto, il componente $z$ del momento di dipolo magnetico può assumere
-solo i valori $+\mu_0$ (alto) o $-\mu_0$ (basso), dove $\mu_0$ è l'intensità del momento di dipolo
-magnetico di ogni atomo. In assenza di campo magnetico esterno, i momenti di dipolo magnetico
-Le dimensioni dei sistemi di magnetizzazione sono orientate al caso in modo che la magnetizzazione $M$ del sistema, data dalla somma dei sistemi di magnetizzazione, sia indicata come
-Momenti di dipolo magnetici, è nulla. In presenza di un campo magnetico che punta in direzione $z$, $M$
-E' diverso da zero, perché i dipoli magnetici tendono ad allinearsi con il campo esterno. Nel frattempo, il
-L'allineamento non è totale, poiché oltre all'interazione con il campo, ci sono interazioni termiche che favoriscono la
-- Non sono un problema. In materiali paramagnetistici, l'intensità del campo esterno $B$ e la temperatura $T$
-determinano la probabilità di allineamento di un dipolo magnetico con il campo. Considerate una
-una situazione in cui la probabilità che un dipolo magnetico si orienti in direzione del campo è
-$p=3/4$. Qual è la probabilità che un gruppo di 6 atomi abbia la magnetizzazione $M=2\mu_0$?
+Domanda 4 – Il paramagnetismo dei materiali può essere spiegato dal comportamento di allineamento o meno dei momenti di dipolo magnetico dei loro atomi. In modo semplificato, in una convenzione in cui l'asse cartesiano $z$ punta verso l'alto, la componente $z$ del momento di dipolo magnetico può assumere solo i valori $+\mu_0$ (verso l'alto) o $-\mu_0$ (verso il basso), dove $\mu_0$ è l'intensità del momento di dipolo magnetico di ciascun atomo. In assenza di un campo magnetico esterno, i momenti di dipolo magnetico degli atomi sono orientati casualmente, cosicché la magnetizzazione $M$ del sistema, data dalla somma dei momenti di dipolo magnetico, è nulla. In presenza di un campo magnetico diretto secondo la direzione $z$, $M$ è diversa da zero, poiché i dipoli magnetici tendono ad allinearsi con il campo esterno. Tuttavia, l'allineamento non è totale, poiché, oltre all'interazione con il campo, vi sono interazioni termiche che favoriscono il disordine. Nei materiali paramagnetici, l'intensità del campo esterno $B$ e la temperatura $T$ determinano la probabilità che un dipolo magnetico si allinei con il campo. Si consideri una determinata situazione in cui la probabilità che un dipolo magnetico si orienti nella direzione del campo è $p=3/4$. Qual è la probabilità che un gruppo di 6 atomi presenti la magnetizzazione $M=2\mu_0$?
 
 **Topic:** [[Magnetism]], [[Thermodynamics]]
 **Metodi:** [[Statistical Averaging (metodo)|Statistical Averaging]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Atom (object)|Atom]], [[Magnetic Dipole (object)|Magnetic Dipole]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1n06TVogn3A609pkFCpDzd4v5CU8UIvTi/view)
+**Risposta:** **1215/4096** · *risposta dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 4  The paramagnetism of materials can be explained by the alignment behaviour or
-Not the moments of magnetic dipole of your atoms. In simple terms, in a convention in which the
-eixo cartesiano $z$ aponta para cima, a componente $z$ do momento de dipolo magnético pode assumir
-only the values $+\mu_0$ (upwards) or $-\mu_0$ (downwards) where $\mu_0$ is the dipole moment intensity
-magnetic of each atom. In the absence of an external magnetic field, the magnetic dipole moments
-The atoms are randomly oriented so that the magnetization $M$ of the system, given by the sum of the
-magnetic dipole moments, it is zero. In the presence of a magnetic field pointing in the direction $z$, $M$
-It's different from zero because the magnetic dipoles tend to align with the outer field. In the meantime, the
-The alignment is not complete, as in addition to the interaction with the field, thermal interactions are also present that favour the
-It's a mess. In paramagnetic materials, the external field intensity $B$ and the temperature $T$
-determine the probability of alignment of a magnetic dipole with the field. Consider one
-a given situation in which the probability of a magnetic dipole orienting in the direction of the field is
-$p=3/4$. What is the probability that a group of 6 atoms will have the magnetization $M=2\mu_0$?
+Question 4 – The paramagnetism of materials can be explained by the behavior of whether or not the magnetic dipole moments of their atoms align. Simply put, in a convention in which the Cartesian axis $z$ points upward, the $z$ component of the magnetic dipole moment can take only the values $+\mu_0$ (upward) or $-\mu_0$ (downward), where $\mu_0$ is the magnitude of the magnetic dipole moment of each atom. In the absence of an external magnetic field, the magnetic dipole moments of the atoms are oriented randomly, so the magnetization $M$ of the system, given by the sum of the magnetic dipole moments, is zero. In the presence of a magnetic field pointing in the $z$ direction, $M$ is nonzero because the magnetic dipoles tend to align with the external field. However, the alignment is not complete, since in addition to the interaction with the field, there are thermal interactions that favor disorder. In paramagnetic materials, the magnitude of the external field $B$ and the temperature $T$ determine the probability that a magnetic dipole aligns with the field. Consider a particular situation in which the probability that a magnetic dipole orients itself in the direction of the field is $p=3/4$. What is the probability that a group of 6 atoms has the magnetization $M=2\mu_0$?
 
 **Topic:** [[Magnetism]], [[Thermodynamics]]
 **Metodi:** [[Statistical Averaging (metodo)|Statistical Averaging]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Atom (object)|Atom]], [[Magnetic Dipole (object)|Magnetic Dipole]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1n06TVogn3A609pkFCpDzd4v5CU8UIvTi/view)
+**Answer:** **1215/4096** · *deduced answer, not official*
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Brasile 2006 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Elettromagnetismo,object/tank-container"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Brasile 2006 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Elettromagnetismo,object/tank-container,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -308,45 +228,33 @@ gravidade e $\rho$ para a densidade da água.
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Continuity Equation (metodo)|Continuity Equation]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1n06TVogn3A609pkFCpDzd4v5CU8UIvTi/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 5  Un recipiente contenente acqua ha una piccola apertura di area di sezione trasversale $a$
-situato a una profondità $h$ e che è inizialmente bloccato da un tampone T, come riportato in figura
-- Sotto. Movendo e tenendo il tampone a una piccola distanza $\Delta x$ a destra, l'acqua si spinge
-attraverso l'apertura, colpisce il tampone, collide inelasticamente e scorre verticalmente verso il basso. Determina (a) a
-velocità con cui l'acqua esce dall'apertura e (b) la forza esercitata dall'acqua nel tampone in termini di $a$, $h$,
-$g$ e densità dell'acqua. Quando si esprimono i risultati, oltre alle dimensioni data, utilizzare $g$ per accelerare la
-gravità e $\rho$ per la densità dell'acqua.
+Domanda 5 – Un recipiente contenente acqua presenta una piccola apertura di area della sezione trasversale $a$, situata a una profondità $h$ e inizialmente bloccata da un tappo T, come mostrato nella figura sottostante. Spostando e tenendo il tappo a una piccola distanza $\Delta x$ verso destra, l'acqua zampilla attraverso l'apertura, raggiunge il tappo, urta in modo anelastico e scorre verticalmente verso il basso. Determinare (a) la velocità con cui l'acqua esce dall'apertura e (b) la forza esercitata dall'acqua sul tappo in termini di $a$, $h$, $g$ e della densità dell'acqua. Nell'esprimere i risultati, oltre alle grandezze date, utilizzare $g$ per l'accelerazione di gravità e $\rho$ per la densità dell'acqua.
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Continuity Equation (metodo)|Continuity Equation]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1n06TVogn3A609pkFCpDzd4v5CU8UIvTi/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 5  A water container has a small cross section area opening $a$
-located at a depth $h$ and initially blocked by a T-tube as shown in Figure
-Down there. Movendo-se e segurando-se o tampão a uma pequena distância $\Delta x$ para a direita, a água esguicha
-through the opening, hits the buffer, collides inelastically and slides vertically down. Determine (a) the
-the speed at which water exits the opening and (b) the force exerted by the water in the buffer in terms of $a$, $h$,
-$g$ and water density. When expressing your results, in addition to the given quantities, use $g$ to accelerate the
-gravity and $\rho$ for water density.
+Question 5 – A container holding water has a small opening with cross-sectional area $a$ located at a depth $h$, and the opening is initially blocked by a plug T, as shown in the figure below. By moving the plug and holding it a short distance $\Delta x$ to the right, water jets out through the opening, strikes the plug, collides inelastically with it, and flows vertically downward. Determine (a) the speed at which the water exits through the opening and (b) the force exerted by the water on the plug in terms of $a$, $h$, $g$, and the density of water. When expressing your results, in addition to the given quantities, use $g$ for the acceleration due to gravity and $\rho$ for the density of water.
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Continuity Equation (metodo)|Continuity Equation]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1n06TVogn3A609pkFCpDzd4v5CU8UIvTi/view)
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Brasile 2006 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Elettromagnetismo,object/capacitor,object/resistor,object/inductor,object/switch"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Brasile 2006 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Elettromagnetismo,object/capacitor,object/resistor,object/inductor,object/switch,topic/circuits,topic/electromagnetic-induction"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -369,12 +277,7 @@ $V_{12}=V_1-V_2$ e $V_{34}=V_3-V_4$ em função do tempo para o caso do elemento
 
 <div class="qlang-split" data-lang="it"></div>
 
-In questo caso, la capacità di un'unità di accensione è di circa un milione di unità.
-$C_1=20{,}0$ $\mu\text{F}$ e $C_2=10{,}0$ $\mu\text{F}$ e fonti di tensione uguali a $V_0=6{,}00$ V (nota che ha la polarizzazione inversa).
-Inizialmente si chiudono solo le chiavi S1 e S3 e si aspetta un tempo sufficiente per
-il sistema raggiunge l'equilibrio. In seguito, in un certo istante, si scambiano simultaneamente le posizioni delle
-chiavi: S1 e S3 sono aperte e S2 e S4 sono chiuse. Sbocciate sulla stessa scheda le differenze di potenziale
-$V_{12}=V_1-V_2$ e $V_{34}=V_3-V_4$ in funzione del tempo per il caso in cui l'elemento X sia (a) un resistore di $R=300$ $\Omega$ e
+Domanda 6 – Nel circuito illustrato di seguito, i condensatori 1 e 2 hanno, rispettivamente, capacità $C_1=20{,}0$ $\mu\text{F}$ e $C_2=10{,}0$ $\mu\text{F}$, e le sorgenti di tensione sono uguali a $V_0=6{,}00$ V (si noti che hanno polarità inversa). Inizialmente si chiudono solo gli interruttori S1 e S3 e si attende un tempo sufficientemente lungo affinché il sistema raggiunga l'equilibrio. Successivamente, in un certo istante, si scambiano simultaneamente le posizioni degli interruttori: S1 e S3 vengono aperti e S2 e S4 vengono chiusi. Tracciate, su un unico grafico, le differenze di potenziale $V_{12}=V_1-V_2$ e $V_{34}=V_3-V_4$ in funzione del tempo per il caso in cui l'elemento X sia (a) un resistore di $R=300$ $\Omega$ e
 (b) un induttore di $L=2{,}40$ H.
 
 **Topic:** [[Circuits]], [[Electromagnetic Induction]]
@@ -385,12 +288,18 @@ $V_{12}=V_1-V_2$ e $V_{34}=V_3-V_4$ in funzione del tempo per il caso in cui l'e
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 6 – In the circuit illustrated below, capacitors 1 and 2 have capacitances respectively of $C_1=20{,}0$ $\mu\text{F}$ and $C_2=10{,}0$ $\mu\text{F}$, and voltage sources equal to $V_0=6{,}00$ V (note that they have reversed polarity).
-Initially, only switches S1 and S3 are closed, and a sufficiently long time is waited for the system to reach equilibrium. Then, at a certain instant, the switch positions are simultaneously changed: S1 and S3 are opened, and S2 and S4 are closed. Sketch on the same graph the potential differences $V_{12}=V_1-V_2$ and $V_{34}=V_3-V_4$ as functions of time for the case in which element X is (a) a resistor of $R=300$ $\Omega$ and (b) an inductor of $L=2{,}40$ H.
+Question 6 – In the circuit illustrated below, capacitors 1 and 2 have capacitances $C_1=20{,}0$ $\mu\text{F}$ and $C_2=10{,}0$ $\mu\text{F}$, respectively, and the voltage sources are equal to $V_0=6{,}00$ V (note that they are oppositely polarized). Initially, only switches S1 and S3 are closed, and a sufficiently long time is allowed to elapse for the system to reach equilibrium. Then, at a certain instant, the positions of the switches are simultaneously swapped: S1 and S3 are opened and S2 and S4 are closed. On a single graph, sketch the potential differences $V_{12}=V_1-V_2$ and $V_{34}=V_3-V_4$ as functions of time for the case in which element X is (a) a resistor of $R=300$ $\Omega$ and
+(b) an inductor of $L=2{,}40$ H.
+
+**Topic:** [[Circuits]], [[Electromagnetic Induction]]
+**Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Differential Equations (metodo)|Differential Equations]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Capacitor (object)|Capacitor]], [[Resistor (object)|Resistor]], [[Inductor (object)|Inductor]], [[Switch (object)|Switch]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1n06TVogn3A609pkFCpDzd4v5CU8UIvTi/view)
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Brasile 2006 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Elettromagnetismo,object/nucleus"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="Brasile 2006 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Elettromagnetismo,object/nucleus,topic/nuclear-e-particle-physics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -412,12 +321,7 @@ entre as energias cinéticas do nêutron e da partícula alfa produzidas após a
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 7  La reazione nucleare che si verifica nelle bombe di idrogeno e nelle stelle comporta la fusione di un nucleo
-diuteriano con un trizio che forma una particella alfa e un neutrone. Una delle difficoltà tecniche per
-L'uso di questa reazione come fonte di energia per la produzione di energia elettrica deriva dal fatto che, dopo la
-La maggior parte dell'energia viene conservata dal neutrone, che, essendo elettricamente neutro, non può essere
-facilmente indirizzata. Usando i principi di conservazione dell'energia e del tempo, stima il rapporto $K_n/K_\alpha$
-tra le energie cinetiche del neutrone e della particella alfa prodotte dopo la reazione.
+Domanda 7 – La reazione nucleare che avviene nelle bombe all'idrogeno e nelle stelle comporta la fusione di un deuterone con un trizio, i quali formano una particella alfa e un neutrone. Una delle difficoltà tecniche per l'uso di questa reazione come fonte di energia per la produzione di energia elettrica deriva dal fatto che, dopo la reazione, la maggior parte dell'energia rimane al neutrone il quale, essendo elettricamente neutro, non può essere facilmente diretto. Utilizzando i principi di conservazione dell'energia e della quantità di moto, stima il rapporto $K_n/K_\alpha$ tra le energie cinetiche del neutrone e della particella alfa prodotte dopo la reazione.
 
 **Topic:** [[Nuclear & Particle Physics]], [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Mass-Energy Equivalence (metodo)|Mass-Energy Equivalence]]
@@ -427,12 +331,7 @@ tra le energie cinetiche del neutrone e della particella alfa prodotte dopo la r
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 7  The nuclear reaction that occurs in hydrogen bombs and stars involves the fusion of a
-Deuteronomy with a tritium that forms an alpha particle and a neutron. One of the technical difficulties for
-The use of this reaction as an energy source for electrical energy production comes from the fact that after the
-In the reaction, most of the energy is left with the neutron, which, because it's electrically neutral, can't be
-easily directed. Using the principles of energy and momentum conservation, estimate the ratio $K_n/K_\alpha$
-between the kinetic energies of the neutron and the alpha particle produced after the reaction.
+Question 7 – The nuclear reaction that occurs in hydrogen bombs and in stars involves the fusion of a deuteron with a tritium nucleus to form an alpha particle and a neutron. One of the technical difficulties in using this reaction as an energy source for generating electricity stems from the fact that, after the reaction, most of the energy goes to the neutron, which, being electrically neutral, cannot be easily directed. Using the principles of conservation of energy and momentum, estimate the ratio $K_n/K_\alpha$ of the kinetic energies of the neutron and the alpha particle produced after the reaction.
 
 **Topic:** [[Nuclear & Particle Physics]], [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Mass-Energy Equivalence (metodo)|Mass-Energy Equivalence]]
@@ -442,7 +341,7 @@ between the kinetic energies of the neutron and the alpha particle produced afte
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="Brasile 2006 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Elettromagnetismo,object/resistor,object/switch"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="Brasile 2006 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Elettromagnetismo,object/resistor,object/switch,topic/electromagnetic-induction,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -465,13 +364,7 @@ quando a chave S é fechada.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 8  Una cinta metallica lunga $d$ si muove a velocità $\vec{v}$ in direzione del suo
-lunghezza in una regione di campo magnetico uniforme perpendicolare al suo piano, secondo
-Il campo è stato illustrato nella figura seguente (assume che il senso del campo sia fuori dal foglio). I punti A e B indicano:
-spazzole conduttrici che toccano la cinta, mettendo in contatto elettrico con il circuito. Questo ha un
-resistore di resistenza $R$, una chiave S che è inizialmente aperta e la sua linea tracciata indica una
-parte che passa sotto la cinta. Supponendo che tutti i conducenti siano ideali, spiegate cosa succede
-quando la chiave S è chiusa.
+Domanda 8 – Una lunga nastro metallico di larghezza $d$ si sposta con velocità $\vec{v}$ nella direzione della sua lunghezza in una regione di campo magnetico uniforme perpendicolare al suo piano, come illustrato nella figura sottostante (si assuma che il verso del campo sia uscente dal foglio). I punti A e B indicano spazzole conduttrici che toccano il nastro, stabilendo un contatto elettrico con il circuito. Questo presenta un resistore di resistenza $R$, un interruttore S inizialmente aperto, e la sua linea tratteggiata indica una parte che passa sotto il nastro. Supponendo che tutti i conduttori siano ideali, spiega cosa accade quando l'interruttore S viene chiuso.
 
 **Topic:** [[Electromagnetic Induction]], [[Circuits]]
 **Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Lenz's Law (metodo)|Lenz's Law]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
@@ -481,13 +374,7 @@ quando la chiave S è chiusa.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 8  A metallic tape of $d$ width moves at $\vec{v}$ speed in the direction of its
-length in a magnetic field region perpendicular to its plane, as
-The field is taken out of the paper. Points A and B indicate
-conductive brushes touching the tape, establishing electrical contact with the circuit. This one has a
-resistance $R$, an S key initially open and its traced line indicates a
-part that goes under the tape. Assuming all drivers are ideal, explain what happens
-when the S key is closed.
+Question 8 – A long metal strip of width $d$ moves with velocity $\vec{v}$ in the direction of its length through a region of uniform magnetic field perpendicular to its plane, as illustrated in the figure below (assume that the field direction is out of the page). Points A and B indicate conductive brushes that contact the strip, establishing electrical contact with the circuit. The circuit contains a resistor of resistance $R$ and a switch S that is initially open; its dashed line indicates a part that passes beneath the strip. Assuming all conductors are ideal, explain what happens when switch S is closed.
 
 **Topic:** [[Electromagnetic Induction]], [[Circuits]]
 **Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Lenz's Law (metodo)|Lenz's Law]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]

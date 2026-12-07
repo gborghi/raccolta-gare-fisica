@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Brasile 2006 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Brasile 2006 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -41,47 +41,39 @@ exercícios esse ventrículo terá bombeado:
 
 <div class="qlang-split" data-lang="it"></div>
 
-1. La seguente citazione è stata tratta da un libro di Biofisica: "Il cuore è un organo vuoto e muscolare,
-specialista nel pompare sangue ai polmoni, agli organi e ai tessuti. Fisicamente, possiamo pensare al cuore
-come pompa di suczione/escezione, che funziona normalmente a una pressione massima (sistonica) dell'ordine
-di $120{,}0\ \text{mmHg}$ e di una pressione minima (diastólica) di $80{,}0\ \text{mmHg}$. Supponiamo che durante un
-con un ritmo di 120 battiti al minuto, il cuore riesce a pompare ogni
-contrazione del suo ventrículo sinistro intorno a $80\ \text{cm}^3$ di sangue. Ciò significa che per cinque minuti di
-Esercizi che questo ventricolo ha pompato:
-- **A** 48 litri
-- **B** 480 litri
+1. La citazione seguente è tratta da un libro di biofisica: "Il cuore è un organo cavo e muscoloso,
+specializzato nel pompare il sangue verso i polmoni, gli organi e i tessuti". Dal punto di vista fisico, possiamo considerare il cuore come una pompa di aspirazione/eiezione, che normalmente opera con una pressione massima (sistolica) dell'ordine di $120{,}0\ \text{mmHg}$ e una pressione minima (diastolica) pari a $80{,}0\ \text{mmHg}$. Supponiamo che, durante un intenso sforzo fisico, con una frequenza di 120 battiti/min, il cuore riesca a pompare, a ogni contrazione del suo ventricolo sinistro, circa $80\ \text{cm}^3$ di sangue. Ciò significa che, durante cinque minuti di esercizio, questo ventricolo avrà pompato:
+- **A.** 48 litri
+- **B.** 480 litri
 - **C.** 40 litri d) 96 litri
-- **E** 50 litri
+- **E.** 50 litri
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1MO1f5ATTanvFRmbn8n7dYey6CM2Zur0G/view)
+**Risposta:** **A**
 
 <div class="qlang-split" data-lang="en"></div>
 
-1. The following quote is taken from a biophysics book: "The heart is a hollow, muscular organ,
-Specialised in pumping blood to the lungs, organs and tissues. Physically, we can think of the heart
-as a suction/jet pump, normally operating at a maximum (systolic) pressure of the order
-de $120{,}0\ \text{mmHg}$ e uma pressão mínima (diastólica) com valor de $80{,}0\ \text{mmHg}$. Let's say that during a
-intense physical exertion, at a rate of 120 beats/min, the heart can pump each
-contraction of your left ventricle around $80\ \text{cm}^3$ of blood. This means that for five minutes of
-exercises that ventricle will have pumped:
-- **A** 48 litres
-- **B** 480 litres
-- **C** 40 litres d) 96 litres
-- **E** 50 litres
+1. The following quotation was taken from a biophysics book: "The heart is a hollow, muscular organ,
+"specialized in pumping blood to the lungs, organs, and tissues." Physically, we can think of the heart as a suction/ejection pump that normally operates with a maximum (systolic) pressure on the order of $120{,}0\ \text{mmHg}$ and a minimum (diastolic) pressure of value $80{,}0\ \text{mmHg}$. Let us assume that during intense physical exertion, at a rate of 120 beats per minute, the heart is able to pump about $80\ \text{cm}^3$ of blood with each contraction of its left ventricle. This means that over five minutes of exercise, this ventricle will have pumped:
+- **A.** 48 liters
+- **B.** 480 liters
+- **C.** 40 liters d) 96 liters
+- **E.** 50 liters
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1MO1f5ATTanvFRmbn8n7dYey6CM2Zur0G/view)
+**Answer:** **A**
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Brasile 2006 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Brasile 2006 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -111,11 +103,8 @@ e) 3,0
 
 <div class="qlang-split" data-lang="it"></div>
 
-2. Due carrelli A e B, considerati punti materiali, partono simultaneamente dal riposo separati da una
-Distanza $300\ \text{m}$, in collisione. La macchina A, che si muove a destra, ha un'accelerazione di
-modulo costante pari a $2{,}0\ \text{m/s}^2$ e la macchina B, che si sposta a sinistra, ha anche un'accelerazione
-di modulo costante e uguale a $4{,}0\ \text{m/s}^2$. Da questi valori si determina il più breve tempo, in secondi, che i
-le auto si spostano in linea retta.
+2. Due carrelli A e B, considerati punti materiali, partono simultaneamente da fermo, separati da una
+distanza di $300\ \text{m}$, muovendosi l'uno incontro all'altro. L'auto A, che si muove verso destra, ha un'accelerazione di modulo costante e pari a $2{,}0\ \text{m/s}^2$, e l'auto B, che si muove verso sinistra, ha anch'essa un'accelerazione di modulo costante e pari a $4{,}0\ \text{m/s}^2$. A partire da questi valori, determina il tempo minimo, in secondi, che le auto impiegano per incrociarsi, considerando che si muovono in linea retta.
 a) 5,0
 
 b) 10,0
@@ -134,11 +123,8 @@ e) 3,0
 
 <div class="qlang-split" data-lang="en"></div>
 
-2. Two cars A and B, considered material points, shall leave the resting place simultaneously separated by a
-distance of $300\ \text{m}$, going against each other. Car A, moving to the right, has a speed of
-The vehicle is equipped with a constant module equal to $2{,}0\ \text{m/s}^2$ and the car B, which moves to the left, also has an acceleration
-of a constant module equal to $4{,}0\ \text{m/s}^2$. From these figures, you can determine the shortest time in seconds that the
-cars drive to cross each other, assuming they move in a straight line.
+2. Two cars A and B, considered as material points, start simultaneously from rest, being separated by a
+distance of $300\ \text{m}$, moving towards each other. Car A, which is moving to the right, has an acceleration with a constant magnitude equal to $2{,}0\ \text{m/s}^2$, and Car B, which is moving to the left, also has an acceleration with a constant magnitude equal to $4{,}0\ \text{m/s}^2$. Using these values, determine the shortest time, in seconds, it takes for the cars to pass each other, assuming that they move in a straight line.
 a) 5,0
 
 b) 10,0
@@ -157,7 +143,7 @@ e) 3,0
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Brasile 2006 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/ball,object/projectile"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Brasile 2006 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/ball,object/projectile,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -188,12 +174,8 @@ e) 3,25 m
 
 <div class="qlang-split" data-lang="it"></div>
 
-3. Durante il campionato brasiliano di calcio, un giocatore di una determinata squadra, mentre si ricarica un fallimento con
-Barriera, ha colpito la palla che era in riposo sul suolo con velocità iniziale di modulo $15{,}0\ \text{m/s}$,
-a un angolo $\theta$ con la linea orizzontale. La palla ha descritto una parabola, superando la barriera, ma è stato
-interceptata dal goalkeeper, situata $18{,}0\ \text{m}$ dalla posizione iniziale della palla. In base a questo contesto, determinare l'altezza
-dove la palla era quando fu intercettata. Per questo, disprezza la resistenza dell'aria e considera $\operatorname{sen}\theta = 0{,}6$ e
-$\cos\theta = 0{,}8$.
+3. Durante il campionato brasiliano di calcio, un giocatore di una determinata squadra, calciando una punizione con
+Barreira, ha calciato il pallone che si trovava in quiete sul suolo con velocità iniziale di modulo $15{,}0\ \text{m/s}$, formando un angolo $\theta$ con l'orizzontale. Il pallone ha descritto una parabola, superando la barriera, ma è stato intercettato dal portiere, situato a $18{,}0\ \text{m}$ dalla posizione iniziale del pallone. A partire da questo contesto, determina l'altezza a cui si trovava il pallone quando è stato intercettato. A tal fine, trascura la resistenza dell'aria e considera $\operatorname{sen}\theta = 0{,}6$ e $\cos\theta = 0{,}8$.
 a) 4,05 m
 
 b) 2,25 m
@@ -212,12 +194,8 @@ e) 3,25 m
 
 <div class="qlang-split" data-lang="en"></div>
 
-3. During the Brazilian football championship, a player of a certain team while charging a foul with
-barrier, kicked the ball that was resting on the ground at initial module speed $15{,}0\ \text{m/s}$,
-fazendo um ângulo $\theta$ com a horizontal. The ball described a parable, overcoming the barrier, but it was
-intercepted by the goalkeeper, located $18{,}0\ \text{m}$ from the starting position of the ball. From this context, determine the height
-The ball was on it when it was intercepted. For this, disregard the resistance of the air and consider $\operatorname{sen}\theta = 0{,}6$ and
-$\cos\theta = 0{,}8$.
+3. During the Brazilian football championship, a player from a particular team, when taking a free kick with
+Barreira kicked the ball, which was at rest on the ground, with an initial speed of magnitude $15{,}0\ \text{m/s}$, at an angle $\theta$ to the horizontal. The ball followed a parabolic path, cleared the barrier, but was intercepted by the goalkeeper, who was located at a distance $18{,}0\ \text{m}$ from the ball's initial position. Based on this scenario, determine the height at which the ball was when it was intercepted. To do this, neglect air resistance and consider $\operatorname{sen}\theta = 0{,}6$ and $\cos\theta = 0{,}8$.
 a) 4,05 m
 
 b) 2,25 m
@@ -236,7 +214,7 @@ e) 3,25 m
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Brasile 2006 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/rope-string"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Brasile 2006 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/rope-string,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -257,39 +235,44 @@ LEIA ATENTAMENTE AS INSTRUÇÕES ABAIXO:
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1MO1f5ATTanvFRmbn8n7dYey6CM2Zur0G/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-4. Un corpo solido descrive un moto circolare uniformemente variato su un tavolo orizzontale, legato da un filo inestensibile. Inizialmente nel punto $t=0\ \text{s}$, la sua velocità scalare vale $3{,}0\ \text{m/s}$ e dopo un intervallo di tempo $2\ \text{s}$ la velocità diventa $4{,}0\ \text{m/s}$. Trascurando ogni attrito, determinare il modulo della sua accelerazione vettoriale al tempo $t=2\ \text{s}$, sapendo che il corpo impiega $8\ \text{s}$ a compiere un giro completo.
-- **A.** 2,5 m/s$^2$
-- **B.** 5 m/s$^2$
-- **C.** 1,5 m/s$^2$
-- **D.** 3,0 m/s$^2$
-- **E.** 4,0 m/s$^2$
-
-LEGGI ATTENTAMENTE LE ISTRUZIONI DI SEGUITO:
-
-<div class="qlang-split" data-lang="en"></div>
-
-4. A massive body describes a uniformly varying circular motion over a horizontal table and
-trapped by an unbreakable thread. Initially at $t=0\ \text{s}$, its speed of scale is $3{,}0\ \text{m/s}$ and after $2\ \text{s}$ its
-speed is $4{,}0\ \text{m/s}$. Disregarding all friction, determine the modulus of its vector acceleration
-no tempo $t=2\ \text{s}$ , sabendo-se que o corpo gasta $8\ \text{s}$ para dar uma volta completa.
+4. Un corpo massiccio descrive un moto circolare uniformemente variato su un tavolo orizzontale e
+Trascinato da un filo inestensibile. Inizialmente in $t=0\ \text{s}$, la sua velocità scalare vale $3{,}0\ \text{m/s}$ e dopo $2\ \text{s}$ la sua velocità diventa $4{,}0\ \text{m/s}$. Trascurando tutti gli attriti, determina il modulo della sua accelerazione vettoriale al tempo $t=2\ \text{s}$, sapendo che il corpo impiega $8\ \text{s}$ per compiere una rivoluzione completa.
 - **A.** 2,5 m/s$^2$
 - **B.** 5 m/s$^2$
 
 c) 1,5 m/s$^2$
  d) 3,0 m/s$^2$
  e) 4,0 m/s$^2$
-Please read the instructions below carefully:
+LEGGI ATTENTAMENTE LE ISTRUZIONI DI SEGUITO:
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1MO1f5ATTanvFRmbn8n7dYey6CM2Zur0G/view)
+
+<div class="qlang-split" data-lang="en"></div>
+
+4. A solid body undergoes uniformly varied circular motion on a horizontal table and
+Held by an inextensible string. Initially at $t=0\ \text{s}$, its speed magnitude is $3{,}0\ \text{m/s}$, and after $2\ \text{s}$ its speed becomes $4{,}0\ \text{m/s}$. Neglecting all friction, determine the magnitude of its vector acceleration at time $t=2\ \text{s}$, given that the body takes $8\ \text{s}$ to complete one full revolution.
+- **A.** 2,5 m/s$^2$
+- **B.** 5 m/s$^2$
+
+c) 1,5 m/s$^2$
+ d) 3,0 m/s$^2$
+ e) 4,0 m/s$^2$
+READ THE INSTRUCTIONS BELOW CAREFULLY:
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1MO1f5ATTanvFRmbn8n7dYey6CM2Zur0G/view)
 
 
@@ -447,9 +430,16 @@ caderno.
 
 <div class="qlang-split" data-lang="en"></div>
 
-**answer sheet**
+notebook
 
-04) The Answer Sheet with the student's identification is located on the last page of this booklet.
+04) The Answer Sheet bearing the student's identification is on the last page of this
+notebook.
+
+**Topic:** [[Mathematics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1MO1f5ATTanvFRmbn8n7dYey6CM2Zur0G/view)
 
 
 
@@ -499,7 +489,7 @@ At least 90 minutes.
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="Brasile 2006 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/block"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="Brasile 2006 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/block,topic/newtonian-mechanics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -552,56 +542,54 @@ e) 2,0 m/s$^2$
 
 <div class="qlang-split" data-lang="it"></div>
 
-06) È vietato l'uso di qualsiasi tipo di calcolatrice e telefono cellulare.
-Dati: accelerazione dovuta alla gravità sulla superficie terrestre $10\ \text{m/s}^2$; densità dell'acqua $10^3\ \text{kg/m}^3$; velocità della luce nel vuoto $3\times10^8\ \text{m/s}$; $\operatorname{sen} 30^\circ = 0{,}5$; $\cos 30^\circ = 0{,}8$; $\pi = 3$
-5. "Inizia a valere l'obbligatorietà dell'airbag per i nuovi veicoli, ossia da ora in poi tutti i veicoli devono uscire dalle fabbriche con questi dispositivi, garantisce il governo" (http://g1.globo.com/carros/noticia/).. All'udire questa notizia, il professore Physicson ha fornito in classe la seguente spiegazione ai suoi studenti:
-"L'airbag è costituito da un sacchetto di materiale plastico che, quando si gonfia rapidamente nel momento in cui avviene una forte decelerazione del veicolo, si interpone tra il guidatore/passeggero e la struttura rigida del veicolo, attenuando così l'impatto reciproco".
-In base a queste informazioni, valutare i seguenti punti, identificando quello che contiene un'informazione corretta:
-a) Una delle vantaggi dell'airbag durante l'impatto è aumentare il tempo di contatto tra il volto del guidatore e la struttura rigida dell'automobile, riducendo così l'impatto.
-b) L'impatto del guidatore contro l'airbag ha una durata minore rispetto all'impatto di un altro guidatore direttamente contro la struttura del veicolo.
-c) L'impulso esercitato dalla struttura del veicolo sul guidatore non è uguale alla variazione della quantità di moto del guidatore.
-d) La variazione della quantità di moto del guidatore è diversa, in un impatto, con o senza la protezione dell'airbag.
-e) La variazione della quantità di moto del guidatore è uguale alla variazione della quantità di moto del veicolo.
+06) È vietato l'uso di qualsiasi tipo di calcolatrice e di telefono cellulare.
+Dati: accelerazione di gravità sulla superficie terrestre $10\ \text{m/s}^2$; densità dell'acqua $10^3\ \text{kg/m}^3$; velocità della luce nel vuoto $3\times10^8\ \text{m/s}$; $\operatorname{sen} 30^\circ = 0{,}5$; $\cos 30^\circ = 0{,}8$; $\pi = 3$ 5. "Entra in vigore l'obbligo di airbag per le auto nuove, vale a dire che, da ora in poi, tutti i veicoli devono uscire di fabbrica con questi dispositivi, assicura il governo" (http://g1.globo.com/carros/noticia/). Sentita questa notizia, il professore Physicson ha fornito la seguente spiegazione in aula ai suoi studenti: "L'airbag è costituito da un sacco di materiale plastico che, gonfiandosi rapidamente nel momento in cui si verifica una forte decelerazione del veicolo, si interpone tra il conducente/il passeggero e la struttura rigida del veicolo, attenuando così l'impatto reciproco". In possesso di queste informazioni, valutate gli elementi seguenti, individuando quello che presenta un'informazione corretta:
+a) Uno dei vantaggi dell'airbag durante la collisione è aumentare il tempo di contatto tra il viso del conducente
+e la struttura rigida dell'automobile, riducendo così l'impatto.
+b) L'impatto di un conducente contro l'airbag ha una durata inferiore a quella dell'impatto di un altro conducente.
+Direttamente contro la struttura del veicolo.
+c) L'impulso esercitato dalla struttura del veicolo sul conducente non è uguale alla variazione della quantità di
+movimento del conducente.
+d) La variazione della quantità di moto dell'autista del veicolo è diversa, in una collisione, con o senza
+La protezione dell'airbag.
+e) La variazione della quantità di moto del conducente è uguale alla variazione della quantità di moto del
+veicolo.
 
-6. Durante le lezioni sulle leggi di Newton, in particolare sulle condizioni di attrito tra superfici a contatto, il professore ha posto un oggetto di massa $1{,}0\ \text{kg}$ appoggiato su una tavola di massa $4{,}0\ \text{kg}$, come mostrato nella figura seguente. Successivamente, il professore ha tirato l'oggetto applicandogli una forza $\vec{F}$ orizzontale e costante.
-Considerando che l'attrito tra la tavola e il tavolo sia trascurabile e che i coefficienti di attrito statico e dinamico tra l'oggetto e la tavola siano rispettivamente 0,8 e 0,6, l'accelerazione massima che la tavola può raggiungere sarà di:
+6. Durante le lezioni sulle leggi di Newton, in particolare sulle condizioni di attrito tra superfici in
+Contato: il professore ha collocato un oggetto di massa $1{,}0\ \text{kg}$ appoggiato su una tavola di $4{,}0\ \text{kg}$, come mostra la figura sottostante. Successivamente, il professore tira l'oggetto applicandogli una forza $\vec{F}$ orizzontale e costante. Supponendo che l'attrito tra la tavola e il tavolo sia trascurabile e che i coefficienti di attrito statico e dinamico tra l'oggetto e la tavola siano pari a 0,8 e 0,6 rispettivamente, la massima accelerazione che la tavola possa acquisire sarà di:
 
 a) 1,0 m/s$^2$
+
 b) 1,2 m/s$^2$
+
 c) 1,5 m/s$^2$
 d) 1,6 m/s$^2$
+
 e) 2,0 m/s$^2$
+
+**Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]]
+**Metodi:** [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Block (object)|Block]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1MO1f5ATTanvFRmbn8n7dYey6CM2Zur0G/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-06) The use of any kind of calculator and mobile phone is prohibited.
-Data: gravity acceleration at the earth's surface $10\ \text{m/s}^2$; water density $10^3\ \text{kg/m}^3$;
-The speed of light in vacuum $3\times10^8\ \text{m/s}$; $\operatorname{sen} 30^\circ = 0{,}5$; $\cos 30^\circ = 0{,}8$; $\pi = 3$
-5. Airbags are now compulsory for new cars, i.e. from now on all vehicles will be airbags.
-The government guarantees that these items must be removed from the factory (http://g1.globo.com/car/noticia/). When I hear this
-Professor Physicson gave the following explanation in the classroom to his students:
-The airbag consists of a plastic bag which, when rapidly inflated,
-The vehicle is slowing down rapidly, and the driver/passenger is stuck between the rigid structure of the vehicle and the driver's seat.
-The vehicle is thus less likely to have mutual impact.
-If you have this information, please consider the following items, verifying that the correct information is provided:
-(a) One of the advantages of the airbag during a collision is to increase the contact time between the driver's face
-And the rigid structure of the car, thus reducing the impact.
-(b) The collision of one driver with the airbag shall be of a shorter duration than that of another driver
-directly against the vehicle structure.
-(c) The force exerted by the vehicle structure on the driver is not equal to the change in the quantity of
-the driver's movement.
-(d) The variation in the amount of movement of the driver of the vehicle is different in a collision, with or without
-the airbag protection.
-(e) The change in the amount of movement of the driver is equal to the change in the amount of movement of the driver
+06) The use of any type of calculator or mobile phone is prohibited.
+Data: acceleration due to gravity at the Earth's surface $10\ \text{m/s}^2$; density of water $10^3\ \text{kg/m}^3$; speed of light in a vacuum $3\times10^8\ \text{m/s}$; $\operatorname{sen} 30^\circ = 0{,}5$; $\cos 30^\circ = 0{,}8$; $\pi = 3$ 5. "The requirement for airbags in new cars comes into effect; that is, from now on, all vehicles must leave the factory with these items, the government assures" (http://g1.globo.com/carros/noticia/). Upon hearing this news, Professor Physicson gave the following explanation in class to his students: "An airbag consists of a bag made of plastic material which, when it inflates rapidly at the moment a strong deceleration of the vehicle occurs, comes between the driver/passenger and the vehicle's rigid structure, thereby softening the mutual impact." Having these pieces of information, evaluate the following items and identify the one that presents correct information:
+a) One of the advantages of the airbag during a collision is to increase the contact time between the driver's face
+and the rigid structure of the automobile, thereby reducing the impact.
+b) The collision of one driver with the airbag lasts less than the collision of another driver.
+Directly against the vehicle structure.
+c) The impulse exerted by the vehicle structure on the driver is not equal to the change in the quantity of
+Driver's movement.
+d) In a collision, with or without, the change in the momentum of the vehicle driver is different.
+The protection of the "air-bag".
+e) The change in the driver's momentum is equal to the change in the momentum of the
 vehicle.
 
-6. During the lessons on Newton's laws, especially on the conditions of friction between surfaces in
-contact, the teacher placed an object with $1{,}0\ \text{kg}$ mass supported on a $4{,}0\ \text{kg}$ board, as shown
-the figure below. The teacher then pulls the object by applying a force $\vec{F}$
-horizontal and constant.
-Whereas the friction between the board and the table is negligible and the static friction coefficients
-The acceleration between the object and the board shall be 0,8 and 0,6 respectively, the maximum acceleration of the
-board you can buy will be from:
+6. During classes on Newton's laws, especially on the conditions of friction between surfaces in
+Upon contact, the teacher placed an object with a mass of $1{,}0\ \text{kg}$ on a board of $4{,}0\ \text{kg}$, as shown in the figure below. Then, the teacher pulls the object by applying a horizontal, constant force $\vec{F}$ to it. Assuming that the friction between the board and the table is negligible and that the coefficients of static and kinetic friction between the object and the board are 0.8 and 0.6, respectively, the greatest acceleration the board can attain will be:
 
 a) 1,0 m/s$^2$
 
@@ -620,7 +608,7 @@ e) 2,0 m/s$^2$
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="Brasile 2006 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/block,object/spring"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="Brasile 2006 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/block,object/spring,topic/conservation-of-energy,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -651,12 +639,8 @@ e) 4,5 m/s
 
 <div class="qlang-split" data-lang="it"></div>
 
-7. Nel fare un esperimento nel laboratorio della scuola, il professore suggerisce agli studenti di lanciare un blocco
-di $1{,}0\ \text{kg}$ su una tavola parzialmente liscia in modo che essa si schianti con un anteparco attaccato a una
-molla di costante elastica $2{,}0\ \text{N/m}$, come mostrato nella figura seguente. Sapendo che il coefficiente di attrito
-la dinamica tra le superfici in contatto è di 0,1, si verifica che la compressione massima della molla dopo l'impatto
-è stato $20\ \text{cm}$. In questo contesto, gli studenti hanno concluso che la velocità del blocco all'istante di collisione
-era di circa:
+7. Durante un esperimento nel laboratorio della scuola, l'insegnante suggerisce agli alunni di lanciare un blocco
+de $1{,}0\ \text{kg}$ su un tavolo parzialmente liscio, in modo tale che esso urti contro uno schermo fissato a una molla di costante elastica $2{,}0\ \text{N/m}$, come mostrato nella figura sottostante. Sapendo che il coefficiente di attrito dinamico tra le superfici a contatto vale 0,1, si verifica che la compressione massima della molla dopo l'urto è stata di $20\ \text{cm}$. In questa prospettiva, gli studenti hanno concluso che la velocità del blocco nell'istante dell'urto era approssimativamente pari a:
 
 a) 0,7 m/s
 
@@ -675,12 +659,8 @@ e) 4,5 m/s
 
 <div class="qlang-split" data-lang="en"></div>
 
-7. When conducting an experiment in the school laboratory, the teacher suggests that students throw a block
-of $1{,}0\ \text{kg}$ on a partially smooth table, such that it collides with a frontal bulkhead attached to a
-mola de constante elástica $2{,}0\ \text{N/m}$, como mostra a figura abaixo. The friction coefficient is
-dynamic between contact surfaces is 0,1, the maximum spring compression after collision is verified
-was $20\ \text{cm}$. In this perspective, the students concluded that the block's velocity at the instant of collision
-was approximately equal to:
+7. When carrying out an experiment in the school laboratory, the teacher suggests that the students throw a block.
+de $1{,}0\ \text{kg}$ on a partially smooth table, in such a way that it collides with a barrier attached to a spring with spring constant $2{,}0\ \text{N/m}$, as shown in the figure below. Given that the coefficient of kinetic friction between the contacting surfaces is 0.1, it is found that the maximum compression of the spring after the collision was $20\ \text{cm}$. In this context, the students concluded that the velocity of the block at the instant of the collision was approximately equal to:
 
 a) 0,7 m/s
 
@@ -699,7 +679,7 @@ e) 4,5 m/s
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="Brasile 2006 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/block,object/inclined-plane"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="Brasile 2006 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/block,object/inclined-plane,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -725,10 +705,8 @@ sabendo-se que o coeficiente de atrito cinético entre eles vale 0,2.
 
 <div class="qlang-split" data-lang="it"></div>
 
-8. Il blocco di massa inerziale si trova sul piano inclinato della figura seguente. All'improvviso, il professore
-lo spinge, lo lancia verso l'alto, notando che si ferma dopo aver percorso una distanza di $1\ \text{m}$. A partire da questo
-Context, chiede alla classe di determinare la velocità di lancio del blocco, in valori approssimativi,
-se si sa che il coefficiente di attrito cinetico tra loro è di 0,2.
+8. Il blocco di massa inerziale giace sul piano inclinato della figura sottostante. All'improvviso, il professore lo
+Lo spinge, lanciandolo verso l'alto, e si accorge che si ferma dopo aver percorso una distanza di $1\ \text{m}$. In questo contesto, chiede alla classe di determinare, in valori approssimati, la velocità di lancio del blocco, sapendo che il coefficiente di attrito cinetico tra i due vale 0,2.
 - **A.** 1,50 m/s
 - **B.** 3,63 m/s
 - **C.** 5,50 m/s
@@ -740,13 +718,12 @@ se si sa che il coefficiente di attrito cinetico tra loro è di 0,2.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1MO1f5ATTanvFRmbn8n7dYey6CM2Zur0G/view)
+**Risposta:** **A**
 
 <div class="qlang-split" data-lang="en"></div>
 
-8. The block of mass inert rests on the sloping plane of the figure below. Suddenly, the professor
-It pushes it upwards, realizing that it stops after a distance of $1\ \text{m}$. From this one
-context, he asks the class to determine the launch speed of the block, in approximate values,
-whereas the kinetic friction coefficient between them is 0.2.
+8. The inertial mass block rests on the inclined plane in the figure below. Suddenly, the professor it
+It imparts an impulse, hurling it upward, and it is observed that the block comes to a stop after traveling a distance of $1\ \text{m}$. In this context, the person asks the class to determine the block's launch velocity to within approximate values, given that the coefficient of kinetic friction between them is 0.2.
 - **A.** 1,50 m/s
 - **B.** 3,63 m/s
 - **C.** 5,50 m/s
@@ -758,10 +735,11 @@ whereas the kinetic friction coefficient between them is 0.2.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1MO1f5ATTanvFRmbn8n7dYey6CM2Zur0G/view)
+**Answer:** **A**
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="Brasile 2006 — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/sphere,object/rope-string"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="Brasile 2006 — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/sphere,object/rope-string,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -783,19 +761,15 @@ para mantê-la em equilíbrio é de:
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Sphere (object)|Sphere]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Sphere (object)|Sphere]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1MO1f5ATTanvFRmbn8n7dYey6CM2Zur0G/view)
 **Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-9. Il professor Physicson fa un esperimento in classe usando una bilancia di braccia uguale,
-il modello è rappresentato nella figura. Si costruiscono due sfere con massa di modellazione, verificando che una
-di cui $0{,}6\ \text{cm}^3$, $m_1=1{,}0\ \text{g}$ di massa, completamente immerso in acqua e preso da un
-un filo sottile di un volume e una massa scarsa, ad uno dei bracci della bilancia. Ricordando che la densità dell'acqua vale
-$1{,}0\ \text{g/cm}^3$, quindi la massa $m_2$ (in gramme) dell'altra sfera che deve essere sospesa sull'altro braccio della bilancia,
-per mantenerla in equilibrio è:
+9. Il professor Physicson conduce un esperimento in aula utilizzando una bilancia a bracci uguali, la cui
+Il modello è rappresentato nella figura. Si costruiscono due sfere con la plastilina, verificando che una di esse abbia volume $0{,}6\ \text{cm}^3$, massa $m_1=1{,}0\ \text{g}$ ed è completamente immersa nell'acqua e fissata, mediante un filo sottile di volume e massa trascurabili, a uno dei bracci della bilancia. Ricordando che la densità dell'acqua vale $1{,}0\ \text{g/cm}^3$, allora la massa $m_2$ (in grammi) dell'altra sfera, che deve essere sospesa sull'altro braccio della bilancia per mantenerla in equilibrio, è pari a:
 
 - **A.** 0,2
 - **B.** 0,3
@@ -806,17 +780,14 @@ per mantenerla in equilibrio è:
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Sphere (object)|Sphere]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Sphere (object)|Sphere]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1MO1f5ATTanvFRmbn8n7dYey6CM2Zur0G/view)
+**Risposta:** **E**
 
 <div class="qlang-split" data-lang="en"></div>
 
-9. Professor Physicson conducts an experiment in the classroom using an equal-arm scale, whose
-The model is shown in the figure. He makes two spheres with a modeling mass, verifying that one
-The volume of the water is $0{,}6\ \text{cm}^3$, the mass is $m_1=1{,}0\ \text{g}$ and it is completely immersed in water and trapped by a
-a fine thread of scanty weight and weight, to one of the arms of the scales. Remembering that the density of water is worth
-$1{,}0\ \text{g/cm}^3$, then the mass $m_2$ (in grams) of the other sphere which shall be suspended on the other arm of the scale,
-to keep it in balance is to:
+9. Professor Physicson conducts an experiment in the classroom using an equal-arm balance, whose
+The model is shown in the figure. He makes two spheres from modeling clay, noting that one of them has volume $0{,}6\ \text{cm}^3$, has mass $m_1=1{,}0\ \text{g}$, and is completely submerged in water and attached, by a thin thread of negligible volume and mass, to one of the arms of the balance. Remembering that the density of water is $1{,}0\ \text{g/cm}^3$, then the mass $m_2$ (in grams) of the other sphere, which must be suspended from the other arm of the balance in order to keep it in equilibrium, is:
 
 - **A.** 0,2
 - **B.** 0,3
@@ -827,12 +798,13 @@ to keep it in balance is to:
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Sphere (object)|Sphere]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Sphere (object)|Sphere]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1MO1f5ATTanvFRmbn8n7dYey6CM2Zur0G/view)
+**Answer:** **E**
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="Brasile 2006 — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/droplet"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="Brasile 2006 — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/droplet,topic/geometric-optics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -866,24 +838,16 @@ d) Todas são corretas
 
 <div class="qlang-split" data-lang="it"></div>
 
-10. Durante una lezione sui fenomeni ondulatori, il professore ha tenuto considerazioni su alcuni di essi,
-quando una delle sue studentesse, che ascoltava attentamente le sue spiegazioni, chiese:
-La più elegante che penso nella natura è quella dell'arcobaleno. Come si fa la sua formazione, professore?
-Il professore, sfruttando il segno, estese la domanda alla classe, ottenendo alcune risposte. Vediamo:
-I. L'arcobaleno con i suoi colori nasce a causa del fenomeno della riflessione della luce nelle goccioline d'acqua sospese nel
-atmosfera;
-II. I colori sono propri delle goccioline, indipendentemente dal riflesso della luce;
-III. Il fenomeno che ha causato la formazione dei colori è chiamato dispersione della luce solare sulle goccioline di
-acqua.
-Per quanto riguarda le affermazioni, possiamo affermare che:
-a) Solo I è corretto
+10. Durante una lezione sui fenomeni ondulatori, il professore faceva delle considerazioni su alcuni di essi,
+quando una delle sue allieve, che ascoltava attentamente la sua spiegazione, pose la seguente domanda: «Uno dei fenomeni che ritengo più eleganti in natura è quello dell'arcobaleno. Come avviene la sua formazione, professore?». Il professore, cogliendo l'occasione, estese la domanda all'intera classe, ottenendo alcune risposte. Vediamo: I. L'arcobaleno con i suoi colori sorge a causa del fenomeno della riflessione della luce sulle goccioline d'acqua sospese nell'atmosfera; II. I colori sono propri delle goccioline, indipendentemente dalla riflessione della luce; III. Il fenomeno responsabile della formazione dei colori si chiama dispersione della luce solare sulle goccioline d'acqua. Riguardo alle affermazioni, possiamo affermare che:
+a) Solo I è corretta
 
-b) Solo III è corretto
+b) Solo la III è corretta
 
-c) I e II sono corretti
-d) Tutti corretti
+c) I e II sono corrette
+d) Sono tutte corrette
 
-e) II e III sono corrette.
+e) La II e la III sono corrette.
 
 **Topic:** [[Geometric Optics]], [[Oscillations & Waves]]
 **Metodi:** [[Ray Tracing (metodo)|Ray Tracing]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -893,24 +857,26 @@ e) II e III sono corrette.
 
 <div class="qlang-split" data-lang="en"></div>
 
-10. During a lesson on wave phenomena, the teacher was making observations about some of them when one of his attentive students asked: "One of the most elegant phenomena I find in nature is the rainbow. How exactly does it form, teacher?"
-
-Taking advantage of the opportunity, the teacher extended the question to the whole class, receiving several responses. Let's examine them:
-
-I. The rainbow with its colors arises due to the phenomenon of light reflection in water droplets suspended in the atmosphere;
-II. The colors are intrinsic to the droplets, independent of light reflection;
-III. The phenomenon responsible for the formation of colors is called dispersion of sunlight on water droplets.
-
-With regard to these statements, we can say that:
+10. During a lesson on wave phenomena, the teacher was offering observations about some of them,
+When one of his students, who was listening attentively to his explanation, asked the following question: "One of the most elegant phenomena I find in nature is the rainbow. How does it form, Professor?" Taking the opportunity, the professor extended the question to the class and received some answers. Let us see: I. The rainbow with its colors arises due to the phenomenon of light reflection in the water droplets suspended in the atmosphere; II. The colors are inherent to the droplets and are independent of light reflection; III. The phenomenon responsible for the formation of the colors is called the dispersion of sunlight on the water droplets. With regard to the statements, we can assert that:
 a) Only I is correct
+
 b) Only III is correct
+
 c) I and II are correct
 d) All are correct
-e) II and III are correct
+
+e) II and III are correct.
+
+**Topic:** [[Geometric Optics]], [[Oscillations & Waves]]
+**Metodi:** [[Ray Tracing (metodo)|Ray Tracing]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Droplet (object)|Droplet]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1MO1f5ATTanvFRmbn8n7dYey6CM2Zur0G/view)
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="Brasile 2006 — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="Brasile 2006 — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -940,20 +906,15 @@ e) 3,25 MHz
 
 <div class="qlang-split" data-lang="it"></div>
 
-11. L'ecografia è un esame non invasivo che utilizza alcuni dei fenomeni ondulativi - ad esempio
-La riflessione e la trasmissione, con bassa intensità, nella diagnosi degli organi del corpo umano. Una buona diagnosi
-deriva dalla relazione tra una bassa lunghezza d'onda e una buona risoluzione visiva. La maggior parte dei
-di questi apparecchi ha una lunghezza d'onda $\lambda$ che obbedisce all'inequità $\lambda/d \leq 10^{-1}$, dove (d) rappresenta il
-diametro del corpo da analizzare. Se la velocità del suono in mezzo grasso vale approssimativamente
-$1450{,}0\ \text{m/s}$, la frequenza d'onda minima da usare nell'apparecchio per diagnosticare un corpo
-con un diametro di $2\ \text{mm}$ è di:
+11. L'ultrasuono o l'ecografia è un esame non invasivo che utilizza alcuni dei fenomeni ondulatori - ad esempio
+Da riflessione e trasmissione, con bassa intensità - nella diagnosi degli organi del corpo umano. Una buona diagnosi deriva dalla relazione tra una bassa lunghezza d'onda e una buona risoluzione visiva. In particolare, la maggior parte di questi apparecchi ha una lunghezza d'onda $\lambda$ che soddisfa la disuguaglianza $\lambda/d \leq 10^{-1}$, dove (d) rappresenta il diametro del corpo da analizzare. Se la velocità del suono in un mezzo grasso vale approssimativamente $1450{,}0\ \text{m/s}$, la frequenza minima dell'onda che deve essere utilizzata nell'apparecchio per diagnosticare un corpuscolo con diametro di $2\ \text{mm}$ è di:
 a) 1,45 MHz
 
-- **B** 10,0 MHz
+- **B.** 10,0 MHz
 - **C.** 7,25 MHz
 
 d) 14,5 MHz
-(e) 3,25 MHz
+e) 3,25 MHz
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -963,20 +924,15 @@ d) 14,5 MHz
 
 <div class="qlang-split" data-lang="en"></div>
 
-11. Ultrasound or ultrasound is a noninvasive examination that uses some of the wave phenomena - for example,
-The human body's low-intensity reflex and transmission in organ diagnosis. A good diagnosis
-It's the relationship between a low wavelength and good visual resolution. In particular, most of the
-The wavelength of these devices $\lambda$ is equal to $\lambda/d \leq 10^{-1}$, where (d) represents the
-the body diameter to be examined. If the speed of sound in a greasy environment is approximately
-$1450{,}0\ \text{m/s}$, the minimum frequency of the wave to be used in the apparatus to diagnose a body
-a diameter of $2\ \text{mm}$ is of:
-(a) 1,45 MHz
+11. Ultrasound, or sonography, is a non-invasive examination that uses some of the wave phenomena—for example
+From reflection and transmission, at low intensity—in the diagnosis of human body organs. A good diagnosis results from the relationship between a short wavelength and good visual resolution. Notably, most of these devices have a wavelength $\lambda$ that satisfies the inequality $\lambda/d \leq 10^{-1}$, where (d) represents the diameter of the body to be analyzed. If the speed of sound in a fatty medium is approximately $1450{,}0\ \text{m/s}$, the minimum frequency of the wave that must be used in the device to diagnose a corpuscle with a diameter of $2\ \text{mm}$ is:
+a) 1.45 MHz
 
-- **B** 10,0 MHz
-- **C** 7,25 MHz
+- **B.** 10.0 MHz
+- **C.** 7.25 MHz
 
-(d) 14,5 MHz
-(e) 3,25 MHz
+d) 14.5 MHz
+e) 3.25 MHz
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -986,7 +942,7 @@ a diameter of $2\ \text{mm}$ is of:
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="Brasile 2006 — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/slit,object/lens"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="Brasile 2006 — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/slit,object/lens,topic/geometric-optics,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1024,28 +980,14 @@ e) I e II estão corretas
 
 <div class="qlang-split" data-lang="it"></div>
 
-12. Thomas Young (1773-1829) divenne famoso per l'esperimento della doppia fessura, nel quale sostenne che il
-comportamento ondulatorio della luce, così fortemente discusso un secolo prima da Isaac Newton (16431727),
-Christiaan Huygens (1629695), tra gli altri. Oltre a essere un fisico, T. Young era anche un medico, uno dei
-I primi a descrivere correttamente l'anatomia dell'occhio umano. In uno dei suoi studi scientifici,
-Observations on Vision, descrive il processo di formazione dell'immagine nella retina, dando al cristalino un'idea di
-la responsabilità di focalizzare oggetti situati a diverse distanze. Da questa prospettiva,
-Indicare qui sotto la proposizione (s) corretta (s):
-I.
-Il cristallino è un obiettivo di tipo convergente;
-II.
-L'immagine formata nella retina in un occhio normale (emetrope) è reale, inversa e inferiore all'oggetto
-a fuoco;
-III.
-la lontananza e la presbiopia si correggono con l'uso di obiettivi convergenti;
-IV.
-La miopia e l'astigmatismo si correggono con l'uso di lenti divergenti e cilindrici, rispettivamente.
-- **A.** Tutti corretti;
-- **B.** I, II e III, sono corretti;
+12. Thomas Young (1773–1829) divenne famoso per l'esperimento della doppia fenditura, nel quale difese il
+Comportamento ondulatorio della luce, così ampiamente discusso un secolo prima da Isaac Newton (1643–1727), Christiaan Huygens (1629–695), tra gli altri. Oltre che fisico, T. Young era anche medico, essendo uno dei primi a descrivere correttamente l'anatomia dell'occhio umano. In uno dei suoi saggi scientifici, “Observations on Vision”, descrive il processo di formazione dell'immagine sulla retina, attribuendo al cristallino la responsabilità della messa a fuoco di oggetti posti a diverse distanze. Da questa prospettiva, individui di seguito la o le proposizioni corrette: I. Il cristallino è una lente convergente; II. L'immagine formata sulla retina, in un occhio normale (emmetrope), è reale, invertita e più piccola dell'oggetto messo a fuoco; III. L'ipermetropia e la presbiopia si correggono con l'uso di lenti convergenti; IV. La miopia e l'astigmatismo si correggono con l'uso di lenti divergenti e di lenti cilindriche, rispettivamente.
+- **A.** Sono tutte corrette;
+- **B.** I, II e III sono corrette;
 
-c) II, III e IV sono corretti;
-d) Solo l'I è corretto;
-e) I e II sono corretti
+c) II, III e IV sono corrette;
+d) Solo I è corretta;
+e) I e II sono corrette
 
 **Topic:** [[Geometric Optics]], [[Wave Optics]]
 **Metodi:** [[Ray Tracing (metodo)|Ray Tracing]], [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -1055,22 +997,24 @@ e) I e II sono corretti
 
 <div class="qlang-split" data-lang="en"></div>
 
-12. Thomas Young (1773–1829) became famous for the double-slit experiment, in which he advocated the wave nature of light—intensely debated a century earlier by Isaac Newton (1643–1727), Christiaan Huygens (1629–1695), among others. Besides being a physicist, T. Young was also a physician and one of the first to correctly describe the anatomy of the human eye. In one of his scientific essays, "Observations on Vision," he described the process of image formation on the retina, assigning to the lens (crystalline) the responsibility for focusing objects located at different distances. Based on this perspective, identify below the correct statement(s):
-
-I. The crystalline lens is a converging type of lens;
-II. In a normal eye (emmetropic), the image formed on the retina is real, inverted, and smaller than the focused object;
-III. Hypermetropia and presbyopia are corrected using converging lenses;
-IV. Myopia and astigmatism are corrected using diverging lenses and cylindrical lenses, respectively.
-
+12. Thomas Young (1773–1829) became famous for the double-slit experiment, in which he advocated the
+The wave nature of light, so vigorously debated a century earlier by Isaac Newton (1643–1727), Christiaan Huygens (1629–1695), among others. Besides being a physicist, T. Young was also a physician and was one of the first to correctly describe the anatomy of the human eye. In one of his scientific essays, "Observations on Vision," he describes the process of image formation on the retina, attributing to the lens the responsibility for focusing objects at different distances. From this perspective, identify below the correct proposition(s): I. The lens is a converging lens; II. The image formed on the retina in a normal (emmetropic) eye is real, inverted, and smaller than the focused object; III. Hyperopia and presbyopia are corrected by using converging lenses; IV. Myopia and astigmatism are corrected by using diverging lenses and cylindrical lenses, respectively.
 - **A.** All are correct;
 - **B.** I, II, and III are correct;
-- **C.** II, III, and IV are correct;
-- **D.** Only I is correct;
-- **E.** I and II are correct
+
+c) II, III, and IV are correct;
+d) Only I is correct;
+e) I and II are correct
+
+**Topic:** [[Geometric Optics]], [[Wave Optics]]
+**Metodi:** [[Ray Tracing (metodo)|Ray Tracing]], [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Slit (object)|Slit]], [[Lens (object)|Lens]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1MO1f5ATTanvFRmbn8n7dYey6CM2Zur0G/view)
 
 
 
-<span class="atom-split" id="q17" data-atom="q17" data-title="Brasile 2006 — Quesito 17" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/heat-engine"></span>
+<span class="atom-split" id="q17" data-atom="q17" data-title="Brasile 2006 — Quesito 17" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/heat-engine,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1102,14 +1046,8 @@ e) 900
 
 <div class="qlang-split" data-lang="it"></div>
 
-13. Nel 1824, il giovane ingegnere francese Nicolas L. Sadi Carnot ha pubblicato un piccolo libro intitolato
-riflessioni sulla potenza motrice del fuoco, in cui descrive e analisa una macchina ideale e immaginaria,
-Opposizione della macchina termico di J. Il progetto di ricerca, che ha portato a un'azione di ricerca, ha portato a un'azione di ricerca e di ricerca.
-Carnot" e di fondamentale importanza per la seconda legge della termodinamica. Sadi Carnot nel suo sviluppo
-Il modello ipotetico, che non ha tenuto conto delle difficoltà tecniche reali, idealizza un ciclo termodinamico
-completamente reversibile. L'esempio di questo modello teorico è una macchina termica di Carnot che opera
-a temperature $400\ \text{K}$ e $300\ \text{K}$. Se in ogni ciclo la macchina riceve 1200 calorie dalla fonte calda, il calore
-rifiutato a ciclo a fonte fredda, in calorie, vale:
+13. Nel 1824, il giovane ingegnere francese Nicolas L. Sadi Carnot pubblicò un piccolo libro intitolato –
+Riflessioni sulla forza motrice del fuoco, in cui egli descrive e analizza una macchina ideale e immaginaria, in opposizione alla macchina termica di J. Watt, la quale realizzerebbe una trasformazione ciclica oggi nota come "ciclo di Carnot" e di fondamentale importanza per la seconda legge della termodinamica. Sadi Carnot, nello sviluppare il proprio modello ipotetico, non tenne conto delle difficoltà tecniche reali, idealizzando un ciclo termodinamico completamente reversibile. A titolo di esempio di tale modello teorico, si consideri una macchina termica di Carnot che opera alle temperature di $400\ \text{K}$ e $300\ \text{K}$. Se in ogni ciclo la macchina riceve 1200 calorie dalla sorgente calda, il calore ceduto per ciclo alla sorgente fredda, in calorie, vale:
 a) 300
 
 - **B.** 450
@@ -1127,14 +1065,8 @@ e) 900
 
 <div class="qlang-split" data-lang="en"></div>
 
-13. In 1824, the young French engineer Nicolas L. Sadi Carnot has published a little book titled 
-reflections on the motive power of fire, in which he describes and analyzes an ideal and imaginary machine, in
-The heat engine of J. Watt, who would carry out a cyclical transformation known today as the "cycle of
-Carnot" and of fundamental importance to the second law of thermodynamics. Sadi Carnot developing his
-The first is the hypothetical model, which did not take into account the actual technical difficulties, idealizing a thermodynamic cycle.
-completely reversible. The example of this theoretical model is a Carnot heat machine operating
-at temperatures of $400\ \text{K}$ and $300\ \text{K}$. If in each cycle, the machine receives 1200 calories from the hot source, the heat
-Rejected by cycle at cold source, in calories, is:
+13. In 1824, the young French engineer Nicolas L. Sadi Carnot published a small book entitled –
+Reflections on the motive power of fire, in which he describes and analyzes an ideal and imaginary machine, as opposed to J. Watt's heat engine, which would carry out a cyclic transformation now known as the "Carnot cycle" and of fundamental importance to the second law of thermodynamics. In developing his hypothetical model, Sadi Carnot did not take real technical difficulties into account, idealizing a completely reversible thermodynamic cycle. Following this theoretical model, consider a Carnot heat engine operating at temperatures $400\ \text{K}$ and $300\ \text{K}$. If, in each cycle, the engine receives 1200 calories from the hot reservoir, the heat rejected to the cold reservoir per cycle, in calories, is:
 a) 300
 
 - **B.** 450
@@ -1152,7 +1084,7 @@ e) 900
 
 
 
-<span class="atom-split" id="q18" data-atom="q18" data-title="Brasile 2006 — Quesito 18" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica"></span>
+<span class="atom-split" id="q18" data-atom="q18" data-title="Brasile 2006 — Quesito 18" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1180,47 +1112,47 @@ dos retrovisores e antena, que funcionam como um para-raios em sua carroceria.
 
 <div class="qlang-split" data-lang="it"></div>
 
-14. Dopo una lezione sui tre processi di elettrificazione (atrito, contatto e induzione) uno degli studenti presenti
-In questa lezione, ha chiesto al suo insegnante cosa sarebbe successo se, durante una forte tempesta, un fulmine
-E' arrivato al bus che li porta a casa. Il professore ha affermato che i passeggeri dentro l'autobus:
-- MSK1/ Niente sarebbe stato colpito, perché i pneumatici di gomma del bus assicurano il loro isolamento elettrico.
-Sarebbero elettrocutati, perché il corpo metallico del bus è un buon conduttore di elettricità.
-- **C.** Alcuni passeggeri sarebbero stati colpiti in parte, poiché il discarico sarebbe stato distribuito uniformemente tra le due parti della nave e la nave.
-superficie esterna e interna dell'autobus.
-(d) Non sarebbero stati colpiti, poiché la carrozzeria metallica del bus agisce come un'armatura elettrostatica, rendendo il
-campo elettrico interno zero.
-e) Non sarebbero stati colpiti, poiché il carico elettrico si accumulava nelle parti puntate del bus, ad esempio:
-dei retrospective e dell'antenna, che funzionano come un parabrezza nella carrozzeria.
+14. Dopo una lezione sui tre processi di elettrizzazione (attrito, contatto e induzione), uno degli alunni presenti
+In questa aula, uno studente ha messo in discussione il proprio insegnante, chiedendo cosa sarebbe successo se, durante una forte tempesta, un fulmine avesse colpito l'autobus che li porta a casa. L'insegnante ha affermato correttamente che i passeggeri all'interno dell'autobus:
+- **A.** Non subirebbero alcun danno, poiché gli pneumatici di gomma dell'autobus ne garantiscono l'isolamento elettrico.
+- **B.** Subirebbero una folgorazione, poiché la carrozzeria metallica dell'autobus è un buon conduttore di elettricità.
+- **C.** Alcuni passeggeri sarebbero parzialmente colpiti, poiché la scarica è distribuita in modo uguale tra la
+Superficie esterna e interna dell'autobus.
+d) Non subirebbero alcun danno, poiché la carrozzeria metallica dell'autobus funge da schermatura elettrostatica, rendendo il
+Campo elettrico interno nullo.
+e) Non subirebbero alcun danno, poiché l'accumulo di cariche elettriche avverrebbe sulle parti appuntite dell'autobus, a titolo di esempio
+Due specchietti retrovisori e un'antenna, che fungono da parafulmine sulla carrozzeria.
 
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Symmetry Argument (metodo)|Symmetry Argument]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1MO1f5ATTanvFRmbn8n7dYey6CM2Zur0G/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
-14. After a class on the three electrification processes (friction, contact and induction) one of the students present
-In this class, he asked his teacher what would happen if, during a strong storm, a lightning bolt
-I hit the bus that takes them home. The professor correctly stated that the passengers on the bus:
-- Nothing would be affected, as the rubber tyres of the bus ensure its electrical insulation.
-They would be electrocuted because the bus' metal body is a good conductor of electricity.
-- **C.** Some passengers would be partially affected as the discharge is evenly distributed between the two
-the external and internal surface of the bus.
-(d) Nothing would be affected, as the metallic body of the bus acts as an electrostatic shield, making the
-The electric field shall be zero.
-(e) Nothing would be affected, as electrical charges would accumulate on the pointed parts of the bus, e.g.
-The mirrors and antenna, which function as a lightning rod in your body.
+14. After a lesson on the three processes of electrification (friction, contact, and induction), one of the students present
+In this class, they questioned their teacher, asking what would happen if, during a severe storm, a lightning bolt struck the bus that takes them home. Correctly, the teacher stated that the passengers inside the bus:
+- **A.** They would suffer nothing, since the bus's rubber tires ensure their electrical isolation.
+- **B.** They would be electrocuted, since the bus's metal body is a good conductor of electricity.
+- **C.** Some passengers would be partially affected, since the discharge is distributed equally among the
+External and internal surface of the bus.
+d) Nothing would be harmed, since the bus's metal body acts as an electrostatic shield, making the
+Internal electric field is zero.
+e) Nothing would suffer, since the accumulation of electric charges would occur at the pointed parts of the bus, for example
+Two rearview mirrors and an antenna, which act as a lightning rod on its bodywork.
 
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Symmetry Argument (metodo)|Symmetry Argument]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1MO1f5ATTanvFRmbn8n7dYey6CM2Zur0G/view)
+**Answer:** **C**
 
 
 
-<span class="atom-split" id="q19" data-atom="q19" data-title="Brasile 2006 — Quesito 19" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/capacitor,object/battery"></span>
+<span class="atom-split" id="q19" data-atom="q19" data-title="Brasile 2006 — Quesito 19" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/capacitor,object/battery,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1249,10 +1181,8 @@ e) 0,01 V/m
 
 <div class="qlang-split" data-lang="it"></div>
 
-15. Usando un multimetro, il professor Physicson ha misurato la differenza di potenziale elettrico tra due schede
-pianure e parallele di una batteria, separate da $10\ \text{cm}$ l'una dall'altra, con un valore di $10\ \text{volts}$.
-In particolare, non essendo stato utilizzato un dispositivo per misurare il campo elettrico tra le plache, ha verificato che la stessa
-è equivalente a:
+15. Utilizzando un multimetro, il professor Physicson ha misurato la differenza di potenziale elettrico tra due piastre.
+Piastre piane e parallele di una batteria, distanziate tra loro di $10\ \text{cm}$, che danno un valore di $10\ \text{volts}$. In particolare, non essendoci uno strumento per misurare il campo elettrico tra le piastre, egli ha verificato che lo stesso è equivalente a:
 a) 10 V/m
 
 b) 100 V/m
@@ -1271,10 +1201,8 @@ e) 0,01 V/m
 
 <div class="qlang-split" data-lang="en"></div>
 
-15. Using a multimeter, Professor Physicson measured the electrical potential difference between two plates
-flat and parallel sides of a battery, separated from each other by $10\ \text{cm}$, to a value of $10\ \text{volts}$.
-Notably, since there was no instrument to measure the electric field between the plates, he found that the same
-is equivalent to:
+15. Using a multimeter, Professor Physicson measured the electric potential difference between two plates.
+Plates and parallel plates of a battery, separated from $10\ \text{cm}$ from one another, yielding a value of $10\ \text{volts}$. Notably, since there was no instrument for measuring the electric field between the plates, he determined that it was equivalent to:
 a) 10 V/m
 
 b) 100 V/m
@@ -1293,7 +1221,7 @@ e) 0,01 V/m
 
 
 
-<span class="atom-split" id="q20" data-atom="q20" data-title="Brasile 2006 — Quesito 20" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica"></span>
+<span class="atom-split" id="q20" data-atom="q20" data-title="Brasile 2006 — Quesito 20" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,topic/circuits,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1326,14 +1254,8 @@ e) R$ 8,00
 
 <div class="qlang-split" data-lang="it"></div>
 
-16. Uno studente di fisica decide di calcolare il consumo di energia elettrica di alcuni apparecchi
-più elettrici dissipative che possiedi a casa. Per questo, consulta le targhe indicative di ogni apparecchio
-che dispone, con la seguente notazione:
-01 ferro elettrico ($400\ \text{W}$–$220\ \text{V}$);
-01 doccia elettrica ($3000\ \text{W}$–$220\ \text{V}$);
-01 torte ($500\ \text{W}$–$220\ \text{V}$).
-Usando ciascuno di questi apparecchi per una media di 10 minuti al giorno, quanto costerà (circa in reali) il
-consumo in 30 giorni, se la compagnia elettrica locale addebita R$ 0,25 per 1 kWh?
+16. Uno studente di fisica decide di fare i conti sul consumo di energia elettrica di alcuni apparecchi.
+gli apparecchi elettrici più dissipativi che possiede in casa. A tal fine, consulta le piccole targhette informative di ciascun apparecchio di cui dispone, annotando i seguenti valori: 01 ferro elettrico ($400\ \text{W}$–$220\ \text{V}$); 01 scaldabagno elettrico ($3000\ \text{W}$–$220\ \text{V}$); 01 tostapane ($500\ \text{W}$–$220\ \text{V}$). Utilizzando ciascuno di questi apparecchi in media per 10 minuti al giorno, quanto costerà (all'incirca in reais) il consumo per 30 giorni, se la compagnia elettrica locale addebita 0,25 R$ per 1 kWh?
 a) R$ 2,87
 
 b) R$ 10,00
@@ -1352,24 +1274,27 @@ e) R$ 8,00
 
 <div class="qlang-split" data-lang="en"></div>
 
-16. A Physics student decides to do the calculations on the electrical energy consumption of some of the most dissipative electrical appliances he has at home. To do this, he consults the nameplates of each appliance he has, noting the following values:
- 01 electric iron ($400\ \text{W}$–$220\ \text{V}$);
- 01 electric shower ($3000\ \text{W}$–$220\ \text{V}$);
- 01 toaster ($500\ \text{W}$–$220\ \text{V}$).
-Using each of these appliances on average 10 minutes per day, how much will the consumption cost (approximately in reais) over 30 days, if the local electric power company charges R$ 0,25 por 1 kWh?
-a) R$ 2.87
+16. A physics student decides to do the calculations regarding the electricity consumption of some appliances.
+the most power-dissipating electrical appliances he has at home. To do this, he consults the label on each appliance he has, noting the following values: 01 electric iron ($400\ \text{W}$–$220\ \text{V}$); 01 electric shower ($3000\ \text{W}$–$220\ \text{V}$); 01 toaster ($500\ \text{W}$–$220\ \text{V}$). If he uses each of these appliances for an average of 10 minutes per day, how much will the consumption over 30 days cost (approximately in reais), if the local electricity company charges R$ 0.25 per 1 kWh?
+a) R$ 2,87
 
-b) R$ 10.00
+b) R$ 10,00
 
-c) R$ 3.00
+c) R$ 3,00
 
-d) R$ 4.87
+d) R$ 4,87
 
-e) R$ 8.00
+e) R$ 8,00
+
+**Topic:** [[Circuits]], [[Conservation of Energy]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1MO1f5ATTanvFRmbn8n7dYey6CM2Zur0G/view)
 
 
 
-<span class="atom-split" id="q21" data-atom="q21" data-title="Brasile 2006 — Quesito 21" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/resistor"></span>
+<span class="atom-split" id="q21" data-atom="q21" data-title="Brasile 2006 — Quesito 21" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/resistor,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1424,7 +1349,7 @@ continuous electric current passing over the resistor $3{,}0\ \Omega$, consideri
 
 
 
-<span class="atom-split" id="q22" data-atom="q22" data-title="Brasile 2006 — Quesito 22" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica"></span>
+<span class="atom-split" id="q22" data-atom="q22" data-title="Brasile 2006 — Quesito 22" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,topic/oscillations-e-waves,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1454,12 +1379,8 @@ c) 300 m
 
 <div class="qlang-split" data-lang="it"></div>
 
-18. Tra i vari apparecchi elettromagnetici utilizzati per la medicina, il più comune è il
-Il più sofisticato è il dispositivo di risonanza magnetica. La tecnica utilizzata in quest'ultimo, per
-per ottenere immagini dei nuclei di tessuti del corpo umano, si tratta di sottoporre il paziente ad un campo intenso
-Magnetico, con onde di frequenza $1\ \text{MHz}$. Sapendo che ogni radiazione elettromagnetica generata
-E quando la velocità della luce si diffonde, possiamo determinare che la lunghezza d'onda generata in questo momento
-apparecchio vale:
+18. Tra i vari apparecchi elettromagnetici utilizzati a beneficio della medicina, il più comune è l'apparecchio
+de raggi X, e il più sofisticato è l'apparecchio per la risonanza magnetica. La tecnica impiegata in quest'ultimo, per ottenere immagini dei nuclei dei tessuti del corpo umano, consiste nel sottoporre il paziente a un intenso campo magnetico, con onde di frequenza pari a $1\ \text{MHz}$. Sapendo che ogni radiazione elettromagnetica generata in quel momento si propaga alla velocità della luce, possiamo determinare che la lunghezza d'onda generata in questo apparecchio vale:
 a) 30 m
 
 b) 3 m
@@ -1477,12 +1398,8 @@ c) 300 m
 
 <div class="qlang-split" data-lang="en"></div>
 
-18. Of the various electromagnetic devices used for medical purposes, the most common is the
-The most sophisticated is the MRI machine. The technique used in the latter, to
-To obtain images of the tissue nuclei of the human body, it involves subjecting the patient to an intense field
-Magnetic, with waves of a frequency equal to $1\ \text{MHz}$. Since all the electromagnetic radiation generated
-And then the wavelength of the wave propagates at that moment.
-appliance is valid:
+18. Among the various electromagnetic devices used for the benefit of medicine, the most common is the device
+X-rays, and the most sophisticated is the magnetic resonance imaging machine. The technique used in the latter, to obtain images of the nuclei of human body tissues, consists of subjecting the patient to an intense magnetic field, with waves having a frequency equal to $1\ \text{MHz}$. Knowing that all electromagnetic radiation generated at that moment propagates at the speed of light, we can determine that the wavelength generated in this device is:
 a) 30 m
 
 b) 3 m
@@ -1500,7 +1417,7 @@ c) 300 m
 
 
 
-<span class="atom-split" id="q23" data-atom="q23" data-title="Brasile 2006 — Quesito 23" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/photon,object/electron"></span>
+<span class="atom-split" id="q23" data-atom="q23" data-title="Brasile 2006 — Quesito 23" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/photon,object/electron,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1539,29 +1456,16 @@ e) estão corretas as afirmativas I, III e V
 
 <div class="qlang-split" data-lang="it"></div>
 
-19. L'anno 2015 è stato considerato, nel campo della fisica, l'anno internazionale della luce, proposto dalla
-Unesco per i vari anniversari relativi all'interpretazione e alla comprensione delle radiazioni. 110 anni fa,
-Il fisico Albert Einstein proponeva nel suo articolo che la luce si comporti come se la sua energia fosse concentrata.
-in pacchetti discreti, chiamati quanti di energia, poi denominati fotoni (1925).
-Notabilmente, usò questa ipotesi per descrivere l'effetto fotoelettrico, visto da Hertz nel 1886 durante il
-la realizzazione del suo esperimento di prova delle onde elettromagnetiche. In relazione a questo fenomeno,
-analizzare le seguenti proposte, identificando le corrette:
-I. L'energia degli elettroni rimossi dalla lamella metallica dai fotoni non dipende dal tempo di esposizione alla
-luci incidenti;
-II. L'energia degli elettroni rimossi aumenta con l'aumento della lunghezza d'onda della luce incidente;
-III. I fotoni incidenti nella lamina metallica, per rimuovere gli elettroni dalla stessa, devono avere un'energia
-- Non lo so.
-IV. L'energia di ogni elettrone rimosso dalla lama metallica è pari all'energia del fotone che l'ha rimosso.
-V. Il quantum di energia di un fotone di luce incidente sulla lamina metallica è direttamente proporzionale a
-la sua intensità.
+19. Nel campo della fisica, il 2015 è stato considerato l'Anno internazionale della Luce, una proposta suggerita dalla
+UNESCO in virtù dei vari anniversari relativi all'interpretazione e alla comprensione delle radiazioni. 110 anni fa, il fisico Albert Einstein propose nel suo articolo che la luce si comportasse come se la sua energia fosse concentrata in pacchetti discreti, chiamati "quanta" di energia, successivamente denominati fotoni (1925). Notabilmente, egli utilizzò questa ipotesi per descrivere l'effetto fotoelettrico, osservato da Hertz nel 1886 durante la realizzazione del suo esperimento per la dimostrazione delle onde elettromagnetiche. Riguardo a questo fenomeno, analizzi le seguenti proposizioni, individuando quella o quelle corrette: I. L'energia degli elettroni rimossi dalla lamina metallica dai fotoni non dipende dal tempo di esposizione alla luce incidente; II. L'energia degli elettroni rimossi aumenta all'aumentare della lunghezza d'onda della luce incidente; III. I fotoni incidenti sulla lamina metallica, affinché ne rimuovano elettroni, devono avere un'energia minima. IV. L'energia di ciascun elettrone rimosso dalla lamina metallica è uguale all'energia del fotone che lo ha rimosso. V. Il quantum di energia di un fotone della luce incidente sulla lamina metallica è direttamente proporzionale alla sua intensità.
 
-a) le affermazioni I e V sono corrette.
+a) Le affermazioni I e V sono corrette.
 
-- **B.** le affermazioni IV e V sono corrette.
-- **C.** le affermazioni I e III sono corrette
+- **B.** Le affermazioni IV e V sono corrette.
+- **C.** Le affermazioni I e III sono corrette
 
-d) le affermazioni II e IV sono corrette.
-(e) le affermazioni I, III e V sono corrette;
+d) Le affermazioni II e IV sono corrette.
+e) Le affermazioni I, III e V sono corrette
 
 **Topic:** [[Modern-Quantum Physics]]
 **Metodi:** [[Photon Energy Relation (metodo)|Photon Energy Relation]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -1571,25 +1475,26 @@ d) le affermazioni II e IV sono corrette.
 
 <div class="qlang-split" data-lang="en"></div>
 
-19. The year 2015 was considered, in the context of Physics, the International Year of Light, a proposal suggested by UNESCO due to several anniversaries related to the interpretation and understanding of radiation. One hundred ten years ago, physicist Albert Einstein proposed in his paper that light behaved as if its energy were concentrated in discrete packets called "quanta" of energy, later named photons (1925).
-
-Notably, he used this hypothesis to describe the photoelectric effect, observed by Hertz in 1886 during his experiment confirming electromagnetic waves. Regarding this phenomenon, analyze the following statements and identify the correct one(s):
-
-I. The energy of electrons removed from the metallic plate by photons does not depend on the exposure time to incident light;
-II. The energy of electrons removed increases with increasing wavelength of incident light;
-III. Incident photons on the metallic plate must have a minimum energy in order to remove electrons from it;
-IV. The energy of each electron removed from the metallic plate is equal to the energy of the photon that removed it;
-V. The quantum of energy of a photon of incident light on the metallic plate is directly proportional to its intensity.
+19. In the field of Physics, the year 2015 was regarded as the International Year of Light, a proposal put forward by
+UNESCO in view of the various anniversaries relating to the interpretation and understanding of radiation. 110 years ago, the physicist Albert Einstein proposed in his paper that light behaved as if its energy were concentrated in discrete packets called "quanta" of energy, later termed photons (1925). Notably, he used this hypothesis to describe the photoelectric effect, which Hertz observed in 1886 while carrying out his experiment to confirm electromagnetic waves. With regard to this phenomenon, analyze the following propositions and identify the correct one(s): I. The energy of the electrons ejected from the metal plate by photons does not depend on the exposure time to the incident light; II. The energy of the ejected electrons increases as the wavelength of the incident light increases; III. Photons incident on the metal plate must have a minimum energy in order to eject electrons from it; IV. The energy of each electron ejected from the metal plate is equal to the energy of the photon that ejected it; V. The energy quantum of a photon of the light incident on the metal plate is directly proportional to its intensity.
 
 a) Statements I and V are correct.
-**B.** Statements IV and V are correct.
-**C.** Statements I and III are correct.
+
+- **B.** Statements IV and V are correct.
+- **C.** Statements I and III are correct
+
 d) Statements II and IV are correct.
-e) Statements I, III, and V are correct
+e) Statements I, III, and V are correct.
+
+**Topic:** [[Modern-Quantum Physics]]
+**Metodi:** [[Photon Energy Relation (metodo)|Photon Energy Relation]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Photon (object)|Photon]], [[Electron (object)|Electron]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1MO1f5ATTanvFRmbn8n7dYey6CM2Zur0G/view)
 
 
 
-<span class="atom-split" id="q24" data-atom="q24" data-title="Brasile 2006 — Quesito 24" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/tank-container"></span>
+<span class="atom-split" id="q24" data-atom="q24" data-title="Brasile 2006 — Quesito 24" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/tank-container,topic/thermodynamics,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1614,18 +1519,14 @@ e) 48,5%
 **Topic:** [[Thermodynamics]], [[Circuits]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Physical Modeling (metodo)|Physical Modeling]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1MO1f5ATTanvFRmbn8n7dYey6CM2Zur0G/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
 20. Nel laboratorio di fisica di un'università locale, il professore ha chiesto ai suoi studenti di misurare il
-rendimento di un forno a microonde utilizzando solo un amperimetro. Per questo uno degli studenti ha fatto la seguente cosa:
-Esperienza: con il forno collegato alla rete di $220\ \text{V}$, ha messo dentro un bicchiere di acqua ($400\ \text{ml}$)
-temperatura locale, cioè $20\ ^\circ\text{C}$. Poi si è collegato il forno alla potenza elettrica massima, identificando una
-la corrente nell'ampielitro di $12\ \text{A}$ e, a $100\ \text{s}$, l'acqua si ebolli a $100\ ^\circ\text{C}$. Dall'altro lato, se si disprezza la capacità termico del calibro, assumendo che il calore specifico dell'acqua sia $1\ \text{cal/g}\,^\circ\text{C}$ e $1\ \text{cal} = 4\ \text{J}$, il
-il reddito calcolato è stato approssimativamente di:
+Rendimento di un forno a microonde utilizzando solo un amperometro. A tal fine, uno degli studenti ha eseguito il seguente esperimento: con il forno collegato alla rete di $220\ \text{V}$, ha posto all'interno di esso un bicchiere con acqua ($400\ \text{ml}$) alla temperatura locale, cioè $20\ ^\circ\text{C}$. Successivamente, si è acceso il forno alla potenza elettrica massima, rilevando un'intensità di corrente sull'amperometro pari a $12\ \text{A}$ e, a $100\ \text{s}$, l'acqua ha iniziato a bollire a $100\ ^\circ\text{C}$. Da quanto esposto, trascurando la capacità termica del bicchiere, assumendo che il calore specifico dell'acqua valga $1\ \text{cal/g}\,^\circ\text{C}$ e $1\ \text{cal} = 4\ \text{J}$, il rendimento calcolato è stato approssimativamente di:
 a) 44,5%
 
  b) 24%
@@ -1639,17 +1540,13 @@ e) 48,5%
 **Topic:** [[Thermodynamics]], [[Circuits]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Physical Modeling (metodo)|Physical Modeling]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1MO1f5ATTanvFRmbn8n7dYey6CM2Zur0G/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-20. In the physics lab of a local university, the professor asked his students to measure the
-The output of a microwave oven using only one ampere. To do this, one of the students did the following:
-Experience: With the oven connected to the $220\ \text{V}$ network, put a glass of water ($400\ \text{ml}$) inside the oven.
-the local temperature, i.e. $20\ ^\circ\text{C}$. The oven was then connected to the maximum electrical power, identifying a
-corrente no amperímetro de $12\ \text{A}$ e, em $100\ \text{s}$, a água entra em ebulição a $100\ ^\circ\text{C}$. From the above, the thermal capacity of the glass being neglected, assuming that the specific heat of the water is $1\ \text{cal/g}\,^\circ\text{C}$ and $1\ \text{cal} = 4\ \text{J}$, the
-the calculated income was approximately:
+20. In the Physics Laboratory of a local university, the professor asked his students to measure the
+The efficiency of a microwave oven using only an ammeter. To this end, one of the students carried out the following experiment: With the oven connected to the $220\ \text{V}$ mains, they placed a glass of water ($400\ \text{ml}$) at the local temperature, that is, $20\ ^\circ\text{C}$, inside it. Then the oven was set to maximum electrical power; an ammeter reading of $12\ \text{A}$ was recorded, and at $100\ \text{s}$ the water began to boil at $100\ ^\circ\text{C}$. Based on what has been stated, neglecting the heat capacity of the glass, assuming that the specific heat of water is $1\ \text{cal/g}\,^\circ\text{C}$ and $1\ \text{cal} = 4\ \text{J}$, the calculated efficiency was approximately:
 a) 44,5%
 
  b) 24%
@@ -1663,5 +1560,5 @@ e) 48,5%
 **Topic:** [[Thermodynamics]], [[Circuits]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Physical Modeling (metodo)|Physical Modeling]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1MO1f5ATTanvFRmbn8n7dYey6CM2Zur0G/view)

@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 2014 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 2014 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/newtonian-mechanics,topic/rotational-dynamics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -89,47 +89,25 @@ OAF 2014 - 5
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 1
-Sfruttando il vento
-L'energia eolica è attualmente una fonte di energia rinnovabile.
-La competitività con le altre fonti di energia rinnovabili e anche con le
-tradizionali non rinnovabili. Il generatore aereo trasforma l'energia cinetica del
-Il vento a energia meccanica (evidente nel giro delle pale del
-E poi questa energia meccanica viene trasformata in energia elettrica. Es
-dire che abbiamo una macchina, che opera in modo generatore di energia
-La velocità di funzionamento del rotore del generatore aereo è determinata dalla
-l'azione del vento sulle pale.
+Problema 1: Sfruttare il vento. L'energia eolica rappresenta attualmente una fonte di energia rinnovabile, competitiva con altre fonti di energia rinnovabile e persino con le tradizionali fonti non rinnovabili. L'aerogeneratore trasforma l'energia cinetica del vento in energia meccanica (che si manifesta nella rotazione delle pale del generatore) e poi questa energia meccanica viene trasformata in energia elettrica. Ciò significa che abbiamo una macchina che opera in modalità di generazione di energia elettrica, grazie alla rotazione dell'albero del rotore dell'aerogeneratore, indotta dall'azione del vento sulle pale.
 
-a) Se le foglie del generatore hanno una lunghezza di 20 m calcola quale è il
-zona che si spazza quando si gira.
-b) Supponendo che la velocità del vento sia di 30 km/h calcoli quale sia il
-volume di aria per unità di tempo che passa attraverso l'area
-circolare calcolata in lettera a).
-c) Sapendo che la densità dell'aria è $1{,}2\ \text{kg/m}^3$ calcola la potenza del
-vento (energia per unità di tempo) che incide sul generatore.
+a) Se le pale del generatore hanno una lunghezza di 20 m, calcoli qual è il
+Area che spazzano quando ruotano.
+b) Supponendo che la velocità del vento sia di 30 km/h, calcoli qual è il
+Volume d'aria per unità di tempo che passa attraverso l'area circolare calcolata nella prescrizione a).
+c) Sapendo che la densità dell'aria è di $1{,}2\ \text{kg/m}^3$, calcoli la potenza del
+Vento (energia per unità di tempo) che incide sul generatore.
 d) Se il generatore ha un'efficienza teorica del 48% per trasformare
-energia cinetica del vento in energia di rotazione del generatore,
-determina l'energia per unità di tempo (potenza), che il generatore
-assorbe l'energia eolica.
-e) Calcolare la velocità del vento nella parte posteriore del generatore.
-(f) Indicare con la lettera greca un parametro importante nei
-Generatori. Il suo valore corrisponde al rapporto esistente tra la
-velocità alle estremità delle pale e velocità del vento
-Incidente. In tre generatori a sciala la potenza ottimale (48%) è
-si ottiene quando vale 7. Calcola la velocità che ha l'estremità di
-quando si genera la potenza ottimale.
-g) Calcolare l'accelerazione centripeta delle estremità delle palle.
-h) Calcolare la velocità angolare del rotore.
-OAF 2014 - 4
-Problema n.1: sfruttare il vento (NIVEL 1)
-Pagina delle risposte (Esprimi tutte le risposte nel sistema MKS)
+Convertendo l'energia cinetica del vento in energia di rotazione del generatore, determini l'energia per unità di tempo (potenza) che il generatore assorbe dall'energia eolica.
+e) Calcoli la velocità del vento nella parte posteriore del generatore.
+f) Se denota con la lettera greca a un parametro importante nei generatori. Il suo valore corrisponde al rapporto che esiste tra la velocità alle estremità delle pale e la velocità del vento incidente. Nei generatori a tre pale, la potenza ottimale (48%) si ottiene quando vale 7. Calcoli la velocità che ha l'estremità delle pale quando si genera la potenza ottimale. g) Calcoli l'accelerazione centripeta delle estremità delle pale. h) Calcoli la velocità angolare del rotore. OAF 2014 - 4 Problema n. 1: Sfruttando il vento (LIVELLO 1) Foglio delle risposte (Esprima tutte le risposte nel sistema MKS)
 
 Punteggio
 a)
 Valore dell'area
 
 b)
-Volumi di aria per unità di tempo
+Volume d'aria per unità di tempo
 
 c)
 Potenza del vento
@@ -140,15 +118,11 @@ Potenza assorbita dal generatore.
 e)
 Velocità del vento
 
-f)
-Velocità dell'estremità delle pale
+f) Velocità dell'estremità delle pale
 
-g)
-Accelerazione dell'estremità delle palle
+g) Accelerazione dell'estremità delle pale
 
-h)
-Velocità angolare del rotore
-OAF 2014 - 5
+h) Velocità angolare del rotore OAF 2014 - 5
 
 **Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]], [[Conservation of Energy]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Conservation of Energy (metodo)|Conservation of Energy]]
@@ -158,27 +132,25 @@ OAF 2014 - 5
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 1
-Taking advantage of the wind
-Wind energy is currently a renewable energy source, competitive with other renewable energy sources and even with traditional non-renewable ones. The wind turbine transforms the kinetic energy of the wind into mechanical energy (which is evidenced in the rotation of the generator blades) and then this mechanical energy is transformed into electrical energy. That is to say, we have a machine that operates as an electrical energy generator, thanks to the rotation of the rotor shaft of the wind turbine, caused by the action of the wind on the blades.
+Problem 1: Harnessing the Wind. Wind energy is currently a renewable energy source that is competitive with other renewable energy sources and even with traditional non-renewable sources. The wind turbine converts the kinetic energy of the wind into mechanical energy (evident in the rotation of the turbine blades), and this mechanical energy is then converted into electrical energy. In other words, we have a machine that operates as an electrical power generator, thanks to the rotation of the wind turbine's rotor shaft caused by the action of the wind on the blades.
 
-a) If the generator blades are 20 m long, calculate the area they sweep when they rotate.
-b) Assuming the wind speed is 30 km/h, calculate the volume of air per unit time that passes through the circular area calculated in part a).
-c) Knowing that the air density is $1{,}2\ \text{kg/m}^3$, calculate the wind power (energy per unit time) that strikes the generator.
-d) If the generator has a theoretical efficiency of 48% for transforming the kinetic energy of the wind into rotational energy of the generator, determine the energy per unit time (power) that the generator absorbs from the wind energy.
-e) Calculate the wind speed behind the generator.
-f) The Greek letter a denotes an important parameter in generators. Its value corresponds to the ratio between the speed at the tips of the blades and the incident wind speed. In three-blade generators, the optimal power (48%) is obtained when it equals 7. Calculate the speed at the tip of the blades when the optimal power is generated.
-g) Calculate the centripetal acceleration of the tips of the blades.
-h) Calculate the angular velocity of the rotor.
-OAF 2014 - 4
-Problem No. 1: Taking advantage of the wind (LEVEL 1)
-Answer Sheet (Express all answers in the MKS system)
+a) If the generator blades have a length of 20 m, calculate what the
+Area swept when they rotate.
+b) Assuming the wind speed is 30 km/h, calculate what the
+Volume of air per unit time passing through the circular area calculated in requirement a).
+c) Knowing that the density of air is $1{,}2\ \text{kg/m}^3$, calculate the power of the
+Wind (energy per unit time) impinging on the generator.
+d) If the generator has a theoretical efficiency of 48% for converting
+Converting wind kinetic energy into the generator's rotational energy, determine the energy per unit time (power) that the generator absorbs from wind energy.
+e) Calculate the wind speed at the rear of the generator.
+f) A Greek letter denotes an important parameter in generators. Its value corresponds to the ratio between the speed at the blade tips and the speed of the incident wind. In three-blade generators, the optimal power (48%) is achieved when its value is 7. Calculate the speed of the blade tips when the optimal power is generated. g) Calculate the centripetal acceleration of the blade tips. h) Calculate the angular velocity of the rotor. OAF 2014 - 4 Problem No. 1: Harnessing the Wind (LEVEL 1) Answer Sheet (Express all answers in the MKS system)
 
-Score a)
-Value of the area
+Score
+a)
+Area value
 
 b)
-Volume of air per unit time
+Air volume per unit time
 
 c)
 Wind power
@@ -189,19 +161,21 @@ Power absorbed by the generator.
 e)
 Wind speed
 
-f)
-Speed of the tip of the blades
+f) Blade tip speed
 
-g)
-Acceleration of the tip of the blades
+g) Blade tip acceleration
 
-h)
-Angular velocity of the rotor
-OAF 2014 - 5
+h) Angular velocity of the rotor OAF 2014 - 5
+
+**Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]], [[Conservation of Energy]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Conservation of Energy (metodo)|Conservation of Energy]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Unit Conversion (competenza)|Unit Conversion]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1Y4as6whtZDnXJzbDvTCxZ8Yiln9dl22X/view)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 2014 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 2014 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -304,64 +278,19 @@ OAF 2014 - 8
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 2
-In merito alla linea di galleggiamento…
-Il grado di salinità delle acque in diversi luoghi degli oceani non è il
-- Proprio così. I marinai esperti sanno di questo e di come influenzano la linea.
-della flottazione della sua nave.
-La densità di una soluzione di acqua e sale dipende dalla salinità della
-Soluzione come mostrato in Figura 1.
-Figura 1. Dipendenze della densità dell'acqua dalla salinità.
+Problema 2: Riguardo alla linea di galleggiamento… Il grado di salinità delle acque in diverse zone degli oceani non è lo stesso. I marinai esperti lo sanno, così come sanno in che modo ciò influisce sulla linea di galleggiamento della loro nave. La densità di una soluzione di acqua e sale dipende dalla salinità della soluzione, come mostrato nella Figura 1. Figura 1. Dipendenza della densità dell'acqua dalla salinità.
 
-La figura 2 mostra un piano trasversale di una nave. Considerare che il
-lui stesso ha iniziato il suo viaggio da qualche parte nell'oceano atlantico vicino all'est
-di Brasile, con una salinità di 36,5 ‰
-E l'ha conclusa da qualche parte nel
-oceano atlantico vicino a Puerto Santa Cruz, situato nella provincia argentina
-di Santa Cruz , dove c' è una salinità di 34 ‰ .
+Nella Figura 2 è mostrato un piano trasversale di una nave. Si consideri che la stessa ha iniziato il proprio viaggio in un punto qualsiasi dell'Oceano Atlantico vicino alla costa orientale del Brasile, dove la salinità è di 36,5 ‰, e lo ha concluso in un punto qualsiasi dell'Oceano Atlantico vicino a Puerto Santa Cruz, situato nella provincia argentina di Santa Cruz, dove la salinità è di 34 ‰.
 
-a) stabilire le densità corrispondenti al luogo di partenza e al luogo di partenza
-- La fine del viaggio.
+a) Stabilire le densità corrispondenti al luogo di partenza e al luogo
+della fine del viaggio.
 
-Caldo (Ca)
-Figura 2: piano trasversale di una nave
-Linea di flottazione
-Acqua oceanica
-nave
-30
-31
-32
-33
-34
-35
-36
-37
-38
-39
-40
-41
-42
-1,024
-1,026
-1,028
-1,030
-1,032
-1,034
+Calado (Ca) Figura 2: sezione trasversale di una nave Linea di galleggiamento Acqua oceanica nave 30 31 32 33 34 35 36 37 38 39 40 41 42 1,024 1,026 1,028 1,030 1,032 1,034
 
-Densità ($\text{g/cm}^3$)
-Salinità (‰)
-OAF 2014 - 6
-Il bacino (Ca) è la profondità che raggiunge nell'acqua la parte immersa di
-una nave; cioè la distanza che separa la superficie dell'acqua (linea di
-flottazione) della base o del fondo della nave
+Densità ($\text{g/cm}^3$) Salinità (‰) OAF 2014 - 6 Il pescaggio (Ca) è la profondità raggiunta in acqua dalla parte sommersa di una nave; vale a dire la distanza che separa la superficie dell'acqua (linea di galleggiamento) dalla “base” o dal “fondo” della nave
 
-b) Determinare il calato alla fine del viaggio se all'inizio del viaggio era
-de 12m. Supponiamo che la nave sia come quella della Figura 2. Esprimere il
-E' stato un risultato di 6 cifre significative.
-OAF 2014 - 7
-Problema n.2: In merito alla linea di galleggiamento… (NIVEL 1)
-Pagina delle risposte
-Esprimere tutte le risposte nel sistema MKS
+b) Determinare il pescaggio alla fine della traversata se all'inizio della stessa era
+da 12 m. Si supponga che la nave sia come quella della Figura 2. Si esprima il risultato con 6 cifre significative. OAF 2014 - 7 Problema n. 2: Riguardo alla linea di galleggiamento… (LIVELLO 1) Foglio delle risposte Si esprimano tutte le risposte nel sistema MKS
 
 Punteggio
 a)
@@ -369,8 +298,7 @@ densità corrispondente al luogo di partenza
 
 $1028{,}5\ \dfrac{\text{Kg}}{\text{m}^3}$
 
-densità corrispondente al luogo di fine del viaggio
-$1026{,}5\ \dfrac{\text{Kg}}{\text{m}^3}$
+densità corrispondente al luogo di fine del viaggio $1026{,}5\ \dfrac{\text{Kg}}{\text{m}^3}$
 
 2
 
@@ -378,8 +306,7 @@ $1026{,}5\ \dfrac{\text{Kg}}{\text{m}^3}$
 
 2
 b)
-Scalata alla fine del viaggio
-$m\,g = e_i = e_f$ (impulsi)
+calato alla fine del viaggio $m\,g = e_i = e_f$ (spinte)
 
 $e_i = Ca_i\,L\,a\,\rho_i = Ca_f\,L\,a\,\rho_f = e_f$
 
@@ -389,8 +316,7 @@ $Ca_f = \dfrac{\rho_i}{\rho_f}\,Ca_i = 12{,}0234\ \text{m}$
 
 +
 
-1 (cifre)
-OAF 2014 - 8
+1(cifre) OAF 2014 - 8
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -400,66 +326,35 @@ OAF 2014 - 8
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 2
-About the waterline…
-The degree of salinity of the waters in different places of the oceans is not the same. Experienced sailors know this and how it influences the waterline of their ship.
-The density of a solution of water and salt depends on the salinity of the solution as shown in Figure 1.
-Figure 1. Dependence of the density of water on salinity.
+Problem 2: Regarding the waterline… The salinity level of water varies in different parts of the oceans. Experienced sailors are aware of this and of how it affects their vessel's waterline. The density of a water-and-salt solution depends on the solution's salinity, as shown in Figure 1. Figure 1. Dependence of water density on salinity.
 
-Figure 2 shows a cross-section of a ship. Consider that it began its voyage somewhere in the Atlantic Ocean near the east of Brazil where there is a salinity of 36.5 ‰ and concluded it somewhere in the Atlantic Ocean near Puerto Santa Cruz, located in the Argentine province of Santa Cruz where there is a salinity of 34 ‰ .
+Figure 2 shows a cross-sectional plan of a ship. Assume that the ship began its voyage somewhere in the Atlantic Ocean near eastern Brazil, where the salinity is 36.5‰, and completed it somewhere in the Atlantic Ocean near Puerto Santa Cruz, which is located in the Argentine province of Santa Cruz, where the salinity is 34‰.
 
-a) Establish the densities corresponding to the place of departure and the place of the end of the voyage.
+a) Determine the densities corresponding to the departure location and the location
+of the end of the journey.
 
-Draft (Ca)
-Figure 2: cross-section of a ship
-Waterline
-Ocean water ship
-30
-31
-32
-33
-34
-35
-36
-37
-38
-39
-40
-41
-42
-1.024
-1.026
-1.028
-1.030
-1.032
-1.034
+Draft (Ca) Figure 2: transverse section of a ship Waterline Ocean water ship 30 31 32 33 34 35 36 37 38 39 40 41 42 1.024 1.026 1.028 1.030 1.032 1.034
 
-Density ($\text{g/cm}^3$)
-Salinity (‰)
-OAF 2014 - 6
-The draft (Ca) is the depth reached in the water by the submerged part of a ship; that is, the distance that separates the surface of the water (waterline) from the "base" or "bottom" of the ship
+Density ($\text{g/cm}^3$) Salinity (‰) OAF 2014 - 6 Draft (Ca) is the depth to which the submerged part of a ship extends in the water; that is, the distance between the water surface (waterline) and the "base" or "bottom" of the ship
 
-b) Determine the draft at the end of the voyage if at the start of the voyage it was 12 m. Assume that the vessel is like the one in Figure 2. Express the result with 6 significant figures.
-OAF 2014 - 7
-Problem No. 2: About the waterline… (LEVEL 1)
-Answer Sheet
-Express all answers in the MKS system
+b) Determine the draft at the end of the voyage if at the beginning of it it was
+of 12 m. Assume that the vessel is like the one in Figure 2. Express the result with 6 significant figures. OAF 2014 - 7 Problem No. 2: Regarding the waterline… (LEVEL 1) Answer Sheet Express all answers in the MKS system
 
-Score a)
-density corresponding to the departure location
+Score
+a)
+density corresponding to the exit location
 
 $1028{,}5\ \dfrac{\text{Kg}}{\text{m}^3}$
 
-density corresponding to the location at the end of the voyage
-$1026{,}5\ \dfrac{\text{Kg}}{\text{m}^3}$
+Density corresponding to the location at the end of the journey $1026{,}5\ \dfrac{\text{Kg}}{\text{m}^3}$
 
 2
 
 +
 
-2 b)
-draft at the end of the voyage
-$m\,g = e_i = e_f$ (buoyant forces)
+2
+b)
+Draft at the end of the voyage $m\,g = e_i = e_f$ (pushes)
 
 $e_i = Ca_i\,L\,a\,\rho_i = Ca_f\,L\,a\,\rho_f = e_f$
 
@@ -469,12 +364,17 @@ $Ca_f = \dfrac{\rho_i}{\rho_f}\,Ca_i = 12{,}0234\ \text{m}$
 
 +
 
-1(digits)
-OAF 2014 - 8
+1(digits) OAF 2014 - 8
+
+**Topic:** [[Fluid Mechanics]]
+**Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Significant Figures (competenza)|Significant Figures]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1Y4as6whtZDnXJzbDvTCxZ8Yiln9dl22X/view)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 2014 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,object/sphere,object/pipe-tube,object/gas"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 2014 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,object/sphere,object/pipe-tube,object/gas,topic/thermodynamics,topic/fluid-mechanics,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -680,252 +580,197 @@ Elementos disponibles
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]], [[Rotational Dynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Sphere (object)|Sphere]], [[Pipe/Tube (object)|Pipe/Tube]], [[Gas (object)|Gas]]
+**Objects:** [[Sphere (object)|Sphere]], [[Pipe-Tube (object)|Pipe/Tube]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1Y4as6whtZDnXJzbDvTCxZ8Yiln9dl22X/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 3
-L'anatra bevitrice.
-L'anatra bevitrice è un giocattolo, brevettato nel 1946, in cui una figura a forma di anatra simula di bere da un bicchiere posto davanti. Questo giocattolo è una macchina termica semplice e molto ingegnosa.
-L'anatra è fatta di vetro e consta di due sfere collegate da un tubo come mostrato nella figura 1. La sfera inferiore, che simula il corpo dell'anatra, contiene una sostanza volatile, la cui temperatura di ebollizione è vicina alla temperatura ambiente. La sfera superiore, che simula la testa, è ricoperta di un materiale assorbente. L'anatra può ruotare attorno a un asse, il quale è appoggiato su una struttura che simula le zampe dell'anatra.
-Per iniziare il movimento si bagna la testa dell'anatra con acqua, e dopo alcuni momenti, l'anatra si inclina per bere l'acqua dal bicchiere, poi recupera la sua posizione verticale. Qualche secondo dopo, l'anatra si inclina nuovamente a bere e ripete questo movimento finché c'è acqua nel bicchiere. Nella figura 1, è schematizzato il movimento dell'anatra.
+Problema 3 Il papero bevitore. Il papero bevitore è un giocattolo brevettato nel 1946, in cui una figura a forma di papero simula di bere da un bicchiere collocato davanti. Questo giocattolo è una macchina termica semplice e molto ingegnosa. Il papero è fatto di vetro e consta di due sfere collegate da un tubo, come mostrato nella figura 1. La sfera inferiore, che simula il corpo del papero, contiene una sostanza volatile la cui temperatura di ebollizione è prossima alla temperatura ambiente. La sfera superiore, che simula la testa, è ricoperta da un materiale assorbente. Il papero può ruotare attorno a un asse, il quale poggia su una struttura che simula le zampe del papero. Per avviare il movimento, si bagna d'acqua la testa del papero e, dopo qualche istante, il papero si inclina per bere l'acqua dal bicchiere, poi riprende la sua posizione verticale. Qualche secondo dopo, il papero si inclina di nuovo per bere e ripete questo movimento finché c'è acqua nel bicchiere. Nella figura 1 è schematizzato il movimento del papero.
 
-Figura 1. Anatra bevitrice.
+Figura 1. Pato bevedor.
 
-Per capirne il funzionamento, dobbiamo prima capire la meccanica del movimento. Nella sfera inferiore (corpo) coesistono liquido e vapore della stessa sostanza, per cui per una data temperatura si avrà una determinata pressione. Nella sfera superiore (testa) c'è solo vapore di tale sostanza, sebbene coesista con il liquido presente nel collo. Cioè, la pressione del vapore nella testa sarà determinata dalla sua temperatura di coesistenza. Se si stabilisce una piccola differenza di temperatura tra la testa e il corpo dell'anatra, si produrrà una differenza di pressione tra i due ambienti. Per contrastare questa differenza di pressione, parte del liquido sale o scende attraverso il tubo (collo dell'anatra) finché non si raggiunge una situazione di equilibrio in cui non fluisce più liquido. Questa ridistribuzione del liquido produce un cambiamento nella posizione del centro di massa dell'anatra. A causa della forma in cui è costruita l'anatra, il cambiamento nella posizione del centro di massa ha associato un momento della forza tale da produrre l'oscillazione dell'anatra.
-La differenza di temperatura tra la testa e il corpo dell'anatra si stabilisce per l'evaporazione dell'acqua che bagna la testa dell'anatra. La provvista d'acqua che evapora dalla testa si ottiene con ogni inclinazione dell'anatra per bere.
+Per comprendere il suo funzionamento, dobbiamo prima capire la meccanica del moto. Nella sfera inferiore (corpo) coesistono liquido e vapore della stessa sostanza, per cui, a una data temperatura, si avrà una determinata pressione. Nella sfera superiore (testa) c'è solo vapore di detta sostanza, sebbene coesista con il liquido presente nel collo. Ciò significa che la pressione del vapore nella testa sarà determinata dalla sua temperatura di coesistenza. Se si stabilisce una piccola differenza di temperatura tra la testa e il corpo dell'anatra, si produrrà una differenza di pressione tra i due compartimenti. Per contrastare questa differenza di pressione, una parte del liquido sale o scende attraverso il tubo (il collo dell'anatra) finché non si raggiunge una situazione di equilibrio in cui il liquido non fluisce più. Questa ridistribuzione del liquido produce una variazione nella posizione del centro di massa dell'anatra. A causa della forma in cui è costruita l'anatra, la variazione della posizione del centro di massa è associata a una coppia tale da produrre l'oscillazione dell'anatra. La differenza di temperatura tra la testa e il corpo dell'anatra si stabilisce per evaporazione dell'acqua che bagna la testa dell'anatra. La fornitura di acqua che evapora dalla testa si ottiene con ciascuna inclinazione dell'anatra per bere.
 
-Modello
-Nella figura 2 è mostrato il nostro modello dell'anatra bevitrice. La parte inferiore dell'anatra è formata da un cubo di 6 cm di lato e la parte superiore (testa) da una sfera di 4 cm di diametro. Entrambe le parti sono collegate da un tubo di 2 cm di diametro e di 12 cm di lunghezza, misurata dalla parte superiore del cubo fino alla parte inferiore della testa.
-OAF 2014 - 9
-Il cubo contiene un liquido la cui temperatura di ebollizione è $40^\circ\text{C}$ e la cui densità è $1{,}336\ \text{g cm}^{-3}$. Il resto dell'anatra è pieno del vapore della stessa sostanza che riempie il corpo.
-Nel nostro modello si considererà come corpo dell'anatra la porzione del cubo piena di liquido e come collo la parte del tubo che va dalla superficie del liquido, contenuto nel cubo, fino alla parte inferiore della testa.
-Come mostrato nella figura 2, il tubo si estende verso l'interno del liquido in modo che il vapore contenuto nel cubo sia isolato dal vapore contenuto nel resto dell'anatra generando due ambienti con vapore isolati.
-Sulla testa, l'anatra ha un cappello di 80 g simulato da un cilindro di 4 cm di diametro e 5 cm di altezza. L'asse attorno al quale la nostra anatra può ruotare è situato a 2 cm sopra il cubo ed è parallelo al piano del disegno (Vedi figura 2).
-Sia la massa del vetro che forma l'anatra sia la massa di vapore contenuta in essa, sono trascurabili rispetto alle masse del cappello e del liquido contenuto nel cubo.
+Modello: nella figura 2 è mostrato il nostro modello dell'anatra bevitrice. La parte inferiore dell'anatra è costituita da un cubo con spigolo di 6 cm, mentre la parte superiore (la testa) è costituita da una sfera di 4 cm di diametro. Entrambe le parti sono collegate da un tubo di 2 cm di diametro e 12 cm di lunghezza, misurata dalla parte superiore del cubo fino alla parte inferiore della testa. OAF 2014 - 9 Il cubo contiene un liquido la cui temperatura di ebollizione è $40^\circ\text{C}$ e la cui densità è $1{,}336\ \text{g cm}^{-3}$. Il resto dell'anatra è pieno del vapore della stessa sostanza che riempie il corpo. Nel nostro modello, si considererà come corpo dell'anatra la porzione del cubo piena di liquido e come collo la parte del tubo che va dalla superficie del liquido contenuto nel cubo fino alla parte inferiore della testa. Come mostrato nella figura 2, il tubo si estende all'interno del liquido in modo che il vapore contenuto nel cubo sia isolato dal vapore contenuto nel resto dell'anatra, generando due compartimenti con vapore isolati. Sulla testa, l'anatra ha un cappello di 80 g simulato da un cilindro di 4 cm di diametro e 5 cm di altezza. L'asse attorno al quale la nostra anatra può ruotare è situato a 2 cm sopra il cubo ed è parallelo al piano del disegno (vedi figura 2). Sia la massa del vetro che costituisce l'anatra sia la massa del vapore in essa contenuto sono trascurabili rispetto alle masse del cappello e del liquido contenuto nel cubo.
 
 Figura 2. Modello dell'Anatra bevitrice.
 
-Attività
-1) Determinare la massa di liquido contenuta nel cubo (Massa del corpo,
-$M_\text{cuerpo}$). Si consideri trascurabile la massa del vetro.
-OAF 2014 - 10
-2) La coesistenza della fase liquida e gassosa di qualsiasi sostanza avviene a una pressione di equilibrio (P) e a una temperatura (T) legate dall'equazione di Clausius-Clapeyron (Equazione 1),
+Attività 1) Determinare la massa del liquido contenuto nel cubo (massa del corpo, $M_\text{cuerpo}$). Si consideri trascurabile la massa del vetro. OAF 2014 - 10 2) La coesistenza delle fasi liquida e gassosa di qualsiasi sostanza si verifica a una pressione di equilibrio (P) e a una temperatura (T) legate dall'equazione di Clausius-Clapeyron (Equazione 1),
 
 $$P(T) = P_0\exp\left[-\frac{\Delta h}{R}\left(\frac{1}{T} - \frac{1}{T_b}\right)\right] \quad (1)$$
 
-dove $P_0 = 1{,}013\times10^5$ Pa, $R = 8{,}3145\ \text{J K}^{-1}\text{mol}^{-1}$ è la costante universale dei gas, $\Delta h = 28094{,}5\ \text{J mol}^{-1}$ è la "variazione di entalpia di vaporizzazione molare" della sostanza e $T_b$ è la sua temperatura di ebollizione in Kelvin.
+dove $P_0 = 1{,}013\times10^5$ Pa, $R = 8{,}3145\ \text{J K}^{-1}\text{mol}^{-1}$ è la costante universale dei gas, $\Delta h = 28094{,}5\ \text{J mol}^{-1}$ è la "variazione di entalpia di vaporizzazione molare" della sostanza e $T_b$ è la sua temperatura di ebollizione in kelvin.
 
-Determinare la pressione all'interno della testa ($P_\text{cabeza}$) e del cubo ($P_\text{cubo}$) se l'anatra si trova inizialmente alla temperatura ambiente ($T_a$) il cui valore è
-$25^\circ\text{C}$.
+Determinare la pressione all'interno della testa ($P_\text{cabeza}$) e del cubo ($P_\text{cubo}$) se l'anatra si trova inizialmente alla temperatura ambiente ($T_a$), il cui valore è $25^\circ\text{C}$.
 
-3) Determinare la temperatura della testa ($T_\text{cabeza}$) se questa si bagna con 10 mg di acqua a temperatura ambiente. Si supponga che l'umidità ambiente sia inferiore al
-100%.
+3) Determinare la temperatura della testa ($T_\text{cabeza}$) se questa si bagna con 10 mg di
+Acqua a temperatura ambiente. Si supponga che l'umidità ambientale sia inferiore al 100%.
 
-Si supponga che tutto il calore necessario per evaporare l'acqua sia fornito dalla testa e che questa abbia un calore specifico effettivo $C = 47{,}5\ \text{J}\ ^\circ\text{C}^{-1}$.
+Si supponga che tutto il calore necessario per far evaporare l'acqua sia fornito dalla testa e che questa abbia un calore specifico effettivo $C = 47{,}5\ \text{J}\ ^\circ\text{C}^{-1}$.
 
-Nota: Nel caso in cui l'umidità ambiente sia inferiore al 100%, l'acqua evapora senza bisogno di raggiungere i $100^\circ\text{C}$ (temperatura di ebollizione dell'acqua). In questo caso, l'energia necessaria per evaporare un grammo di acqua è di 2257 J.
+Nota: Se l'umidità ambientale è inferiore al 100%, l'acqua evapora senza che sia necessario raggiungere i $100^\circ\text{C}$ (temperatura di ebollizione dell'acqua). In questo caso, l'energia necessaria per evaporare un grammo d'acqua è di 2257 J.
 
 4) Determinare la nuova pressione all'interno della testa ($P'_\text{cabeza}$).
 
-5) Determinare l'altezza ($h$) del liquido nel collo, rispetto alla superficie del liquido contenuto nel cubo, per la nuova pressione di equilibrio. Si supponga che la temperatura del corpo dell'anatra si mantenga costante e uguale alla temperatura ambiente.
+5) Determinare l'altezza ($h$) del liquido nel collo, rispetto alla superficie del
+Liquido contenuto nel secchio, per la nuova pressione di equilibrio. Si supponga che la temperatura del corpo dell'anatra rimanga costante e uguale alla temperatura ambiente.
 
 6) Determinare di quanto diminuisce l'altezza del liquido nel cubo ($\Delta z$).
 
-7) Determinare la massa di liquido contenuta nel cubo ($M'_\text{cuerpo}$) e nel collo ($M_\text{cuello}$).
-OAF 2014 - 11
-Problema N.3: L'anatra bevitrice. (LIVELLO 1)
-Foglio delle Risposte
-Esprimere tutte le risposte nel sistema MKS
+7) Determinare la massa del liquido contenuto nel cubo ($M'_\text{cuerpo}$) e nel collo
+($M_\text{cuello}$). OAF 2014 - 11 Problema N. 3: Il Pato bevedor. (1st Level) Foglio delle risposte: esprima tutte le risposte nel sistema MKS
 
-Punteggio
-1)
-$M_\text{cuerpo} =$
+Punteggio 1) $M_\text{cuerpo} =$
 
-2)
-$P_\text{cubo} =$
+2) $P_\text{cubo} =$
 
- $P_\text{cabeza} =$
+$P_\text{cabeza} =$
 
-3)
-$T_\text{cabeza} =$
+3) $T_\text{cabeza} =$
 
-4)
-$P'_\text{cabeza} =$
+4) $P'_\text{cabeza} =$
 
-5)
-$h =$
+5) $h =$
 
-6)
-$\Delta z =$
+6) $\Delta z =$
 
-7)
-$M_\text{cuello} =$
+7) $M_\text{cuello} =$
 
- $M'_\text{cuerpo} =$
-OAF 2014 - 12
+$M'_\text{cuerpo} =$ OAF 2014 - 12
 
-Istanza Nazionale
-Prova Sperimentale
-Livello 1
-OAF 2014 - 13
-La Fisica della clessidra.
+Istanza Nazionale Prova Sperimentale Livello 1 OAF 2014 - 13 La fisica dell'orologio a clessidra.
 
-Introduzione:
-La materia granulare o materia granulata è quella formata da un insieme di particelle macroscopiche solide. La dimensione di queste particelle è tale che la forza di interazione dominante tra esse è quella di attrito. Come esempi di materia granulare si trovano i grani e i semi, la neve, la sabbia, ecc.
+Introduzione: La materia granulare è quella costituita da un insieme di particelle solide macroscopiche. Le dimensioni di queste particelle sono tali che la forza di interazione dominante tra di esse è quella di attrito. Esempi di materia granulare sono i chicchi e i semi, la neve, la sabbia, ecc.
 
-Nello studio dei mezzi granulari, esiste un ampio capitolo che comprende i problemi del flusso di materia sotto forma di grani. Questo interesse risale all'antichità quando venivano usate, per misurare il tempo, le clessidre.
+All'interno dello studio dei mezzi granulari, esiste un capitolo esteso che tratta i problemi del flusso di materia sotto forma di grani. Questo interesse risale all'antichità, quando per misurare il tempo si usavano gli orologi a clessidra.
 
-Nei liquidi che fuoriescono attraverso un orifizio, il flusso, massa per unità di tempo, dipende principalmente dall'altezza del liquido all'interno del recipiente. Il fenomeno si spiega attraverso il teorema di Torricelli ed è dovuto all'aumento della pressione idrostatica sul fondo del recipiente all'aumentare dell'altezza del fluido. Tuttavia, nei mezzi granulari, la pressione sul fondo del contenitore smette di aumentare quando il materiale raggiunge un'altezza di circa due volte il suo diametro. Per questa ragione, se un contenitore di materia granulare viene perforato nella sua parte inferiore, i grani fluiranno verso l'esterno in modo tale che il loro flusso sia costante.
+Nei liquidi che fuoriescono attraverso un orifizio, la portata, cioè la massa per unità di tempo, dipende principalmente dall'altezza del liquido all'interno del recipiente. Il fenomeno si spiega tramite il teorema di Torricelli ed è dovuto all'aumento della pressione idrostatica sul fondo del recipiente all'aumentare dell'altezza del fluido. Tuttavia, nei mezzi granulari, la pressione sul fondo del contenitore smette di aumentare quando il materiale raggiunge un'altezza pari approssimativamente al doppio del diametro del contenitore stesso. Per questa ragione, se un contenitore di materiale granulare viene forato nella parte inferiore, i grani fluiranno verso l'esterno in modo tale che la loro portata sarà costante.
 
-Il flusso f (massa per unità di tempo) di un materiale granulare che passa attraverso un'apertura di diametro D sotto l'azione del campo gravitatorio terrestre, è:
+Il flusso f (massa per unità di tempo) di un materiale granulare che passa attraverso un'apertura di diametro D sotto l'azione del campo gravitazionale terrestre è:
 
 $$f = \frac{m}{t} = \text{cte}$$
 
-e dipende dal diametro dell'orifizio secondo l'espressione:
+y dipende dal diametro dell'orifizio secondo l'espressione:
 
 $$f = A\,D^{(1)}$$
 
-dove y A sono costanti.
+dove y e A sono costanti.
 
-Obiettivo:
-Determinare sperimentalmente il flusso f per diversi diametri dell'orifizio di uscita
+Obiettivo: Determinare sperimentalmente il flusso f per diversi diametri dell'orifizio di uscita
 
-Elementi disponibili
-- Porta bottiglia
-- 2 bacinelle con coperchio
+Elementi disponibili - Piede porta-bottiglia
+
+- 2 borracce con tappo
 - 1 kg di sabbia
+
 - Bilancia
 - Cronometro
-- Righello
-- Nastro adesivo di carta
+
+- Regola
+- Nastro adesivo per mascheratura
+
+**Topic:** [[Thermodynamics]], [[Fluid Mechanics]], [[Rotational Dynamics]]
+**Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Sphere (object)|Sphere]], [[Pipe-Tube (object)|Pipe/Tube]], [[Gas (object)|Gas]]
+**Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1Y4as6whtZDnXJzbDvTCxZ8Yiln9dl22X/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 3
-The drinking duck.
-The drinking duck is a toy, patented in 1946, in which a figure shaped like a duck simulates drinking from a glass placed in front of it. This toy is a simple and very ingenious heat engine.
-The duck is made of glass and consists of two spheres connected by a tube as shown in figure 1. The lower sphere, which simulates the duck's body, contains a volatile substance, whose boiling temperature is close to room temperature. The upper sphere, which simulates the head, is covered with an absorbent material. The duck can rotate around an axis, which is supported on a structure that simulates the duck's legs.
-To start the movement, the duck's head is wetted with water, and after a few moments, the duck tilts to drink water from the glass, then returns to its vertical position. A few seconds later, the duck tilts again to drink and repeats this movement as long as there is water in the glass. In figure 1, the movement of the duck is schematized.
+Problem 3 The Drinking Duck. The Drinking Duck is a toy patented in 1946; in it, a duck-shaped figure simulates drinking from a glass placed in front. This toy is a simple and very ingenious heat engine. The duck is made of glass and consists of two spheres connected by a tube, as shown in Figure 1. The lower sphere, which simulates the duck's body, contains a volatile substance whose boiling point is close to room temperature. The upper sphere, which simulates the head, is covered with an absorbent material. The duck can rotate about an axis that is supported on a structure simulating the duck's legs. To start the motion, the duck's head is wetted with water; after a few moments, the duck tilts to drink water from the glass and then returns to its upright position. A few seconds later, the duck tilts again to drink and repeats this motion as long as there is water in the glass. Figure 1 schematically illustrates the duck's motion.
 
-Figure 1. Drinking duck.
+Figure 1. Drinking Duck.
 
-To understand how it works, we first have to understand the mechanics of the motion. In the lower sphere (body), liquid and vapor of the same substance coexist, so for a given temperature there will be a determined pressure. In the upper sphere (head) there is only vapor of that substance, although coexisting with the liquid present in the neck. That is, the vapor pressure in the head will be determined by its coexistence temperature. If a small temperature difference is established between the head and the body of the duck, a pressure difference will be produced between the two chambers. To counteract this pressure difference, part of the liquid rises or descends through the tube (the duck's neck) until an equilibrium situation is reached in which no more liquid flows. This redistribution of liquid produces a change in the position of the duck's center of mass. Due to the way the duck is built, the change in the position of the center of mass has an associated torque such that it produces the oscillation of the duck.
-The temperature difference between the head and the body of the duck is established by the evaporation of the water that wets the duck's head. The supply of water that evaporates from the head is achieved with each tilt of the duck to drink.
+To understand how it works, we first have to understand the mechanics of motion. In the lower sphere (the body), liquid and vapor of the same substance coexist; therefore, at a given temperature, a specific pressure will prevail. In the upper sphere (the head), there is only vapor of that substance, although it coexists with the liquid present in the neck. That is, the vapor pressure in the head will be determined by its coexistence temperature. If a small temperature difference is established between the head and the body of the duck, a pressure difference will arise between the two chambers. To counteract this pressure difference, some of the liquid rises or falls through the tube (the duck's neck) until an equilibrium state is reached in which no more liquid flows. This redistribution of liquid causes a change in the position of the duck's center of mass. Due to the way the duck is constructed, the change in the position of the center of mass is associated with a torque that causes the duck to oscillate. The temperature difference between the head and the body of the duck is established by the evaporation of the water that wets the duck's head. The supply of water that evaporates from the head is provided by each time the duck tilts its head to drink.
 
-Model
-Figure 2 shows our model of the drinking duck. The lower part of the duck consists of a cube with a side of 6 cm, and the upper part (head) consists of a sphere with a diameter of 4 cm. Both parts are connected by a tube with a diameter of 2 cm and a length of 12 cm, measured from the top of the cube to the bottom of the head.
-OAF 2014 - 9
-The cube contains a liquid whose boiling temperature is $40^\circ\text{C}$ and whose density is $1{,}336\ \text{g cm}^{-3}$. The rest of the duck is filled with the vapor of the same substance that fills the body.
-In our model, the body of the duck will be considered to be the portion of the cube filled with liquid, and the neck will be considered to be the part of the tube that goes from the surface of the liquid contained in the cube to the bottom of the head.
-As shown in Figure 2, the tube extends into the interior of the liquid so that the vapor contained in the cube is isolated from the vapor contained in the rest of the duck, generating two chambers with isolated vapor.
-On its head, the duck has a hat of 80 g simulated by a cylinder with a diameter of 4 cm and a height of 5 cm. The axis around which our duck can rotate is located 2 cm above the cube and is parallel to the plane of the drawing (see Figure 2).
-Both the mass of the glass that forms the duck and the mass of vapor contained in it are negligible compared with the masses of the hat and of the liquid contained in the cube.
+In Figure 2, our model of the drinking duck is shown. The lower part of the duck consists of a cube with sides 6 cm long, and the upper part (the head) consists of a sphere with a diameter of 4 cm. The two parts are connected by a tube 2 cm in diameter and 12 cm long, measured from the top of the cube to the bottom of the head. OAF 2014 - 9 The cube contains a liquid whose boiling temperature is $40^\circ\text{C}$ and whose density is $1{,}336\ \text{g cm}^{-3}$. The rest of the duck is filled with vapor of the same substance that fills the body. In our model, the portion of the cube filled with liquid will be considered the body of the duck, and the part of the tube extending from the surface of the liquid contained in the cube to the bottom of the head will be considered the neck. As shown in Figure 2, the tube extends into the liquid so that the vapor contained in the cube is isolated from the vapor contained in the rest of the duck, creating two isolated vapor compartments. On top of the head, the duck has a hat weighing 80 g, simulated by a cylinder 4 cm in diameter and 5 cm high. The axis about which our duck can rotate is located 2 cm above the cube and is parallel to the plane of the drawing (see Figure 2). Both the mass of the glass that forms the duck and the mass of vapor contained within it are negligible compared with the masses of the hat and of the liquid contained in the cube.
 
-Figure 2. Model of the drinking duck.
+Figure 2. Model of the Drinking Duck.
 
-Activities
-1) Determine the mass of liquid contained in the cube (Mass of the body,
-$M_\text{cuerpo}$). Consider the mass of the glass negligible.
-OAF 2014 - 10
-2) The coexistence of the liquid and gaseous phase of any substance occurs at an equilibrium pressure (P) and at a temperature (T) related by the Clausius-Clapeyron equation (Equation 1),
+Activities 1) Determine the mass of the liquid contained in the cube (Mass of the body, $M_\text{cuerpo}$). Consider the mass of the glass to be negligible. OAF 2014 - 10 2) The coexistence of the liquid and gas phases of any substance occurs at an equilibrium pressure (P) and a temperature (T) related by the Clausius-Clapeyron equation (Equation 1),
 
 $$P(T) = P_0\exp\left[-\frac{\Delta h}{R}\left(\frac{1}{T} - \frac{1}{T_b}\right)\right] \quad (1)$$
 
-where $P_0 = 1{,}013\times10^5$ Pa, $R = 8{,}3145\ \text{J K}^{-1}\text{mol}^{-1}$ is the universal gas constant, $\Delta h = 28094{,}5\ \text{J mol}^{-1}$ is the "molar enthalpy of vaporization change" of the substance and $T_b$ is its boiling temperature in Kelvin.
+where $P_0 = 1{,}013\times10^5$ Pa, $R = 8{,}3145\ \text{J K}^{-1}\text{mol}^{-1}$ is the universal gas constant, $\Delta h = 28094{,}5\ \text{J mol}^{-1}$ is the "molar enthalpy of vaporization" of the substance, and $T_b$ is its boiling temperature in Kelvin.
 
-Determine the pressure inside the head ($P_\text{cabeza}$) and of the cube ($P_\text{cubo}$) if the duck is initially at room temperature ($T_a$) whose value is
-$25^\circ\text{C}$.
+Determine the pressure inside the head ($P_\text{cabeza}$) and inside the cube ($P_\text{cubo}$) if the duck is initially at room temperature ($T_a$), whose value is $25^\circ\text{C}$.
 
-3) Determine the temperature of the head ($T_\text{cabeza}$) if it is wetted with 10 mg of water at room temperature. Assume that the ambient humidity is less than
-100%.
+3) Determine the temperature of the head ($T_\text{cabeza}$) if it gets wet with 10 mg of
+Water at room temperature. Assume that the ambient humidity is less than 100%.
 
-Assume that all the heat necessary to evaporate the water is provided by the head and that the head has an effective specific heat $C = 47{,}5\ \text{J}\ ^\circ\text{C}^{-1}$.
+Suppose that all the heat required to evaporate the water is supplied by the head, and that the head has an effective specific heat of $C = 47{,}5\ \text{J}\ ^\circ\text{C}^{-1}$.
 
-Note: In case the ambient humidity is less than 100%, the water evaporates without needing to reach $100^\circ\text{C}$ (boiling temperature of water). In this case, the energy necessary to evaporate one gram of water is 2257 J.
+Note: If the ambient humidity is less than 100%, water evaporates without the need to reach $100^\circ\text{C}$ (the boiling point of water). In this case, the energy required to evaporate one gram of water is 2257 J.
 
 4) Determine the new pressure inside the head ($P'_\text{cabeza}$).
 
-5) Determine the height ($h$) of the liquid in the neck, relative to the surface of the liquid contained in the bucket, for the new equilibrium pressure. Assume that the temperature of the duck's body remains constant and equal to the ambient temperature.
+5) Determine the height ($h$) of the liquid in the neck, relative to the surface of the
+Liquid contained in the cube, for the new equilibrium pressure. Assume that the temperature of the duck's body remains constant and equal to the ambient temperature.
 
-6) Determine by how much the height of the liquid in the bucket decreases ($\Delta z$).
+6) Determine by how much the height of the liquid in the cube decreases ($\Delta z$).
 
-7) Determine the mass of liquid contained in the bucket ($M'_\text{cuerpo}$) and in the neck ($M_\text{cuello}$).
-OAF 2014 - 11
-Problem No. 3: The Drinking Duck. (LEVEL 1)
-Answer Sheet
-Express all answers in the MKS system
+7) Determine the mass of the liquid contained in the cube ($M'_\text{cuerpo}$) and in the neck
+($M_\text{cuello}$). OAF 2014 - 11 Problem No. 3: The Drinking Duck. (1st Level) Answer Sheet. Express all answers in the MKS system.
 
-Score
-1)
-$M_\text{cuerpo} =$
+Score 1) $M_\text{cuerpo} =$
 
-2)
-$P_\text{cubo} =$
+2) $P_\text{cubo} =$
 
- $P_\text{cabeza} =$
+$P_\text{cabeza} =$
 
-3)
-$T_\text{cabeza} =$
+3) $T_\text{cabeza} =$
 
-4)
-$P'_\text{cabeza} =$
+4) $P'_\text{cabeza} =$
 
-5)
-$h =$
+5) $h =$
 
-6)
-$\Delta z =$
+6) $\Delta z =$
 
-7)
-$M_\text{cuello} =$
+7) $M_\text{cuello} =$
 
- $M'_\text{cuerpo} =$
-OAF 2014 - 12
+$M'_\text{cuerpo} =$ OAF 2014 - 12
 
-National Instance
-Experimental Test
-Level 1
-OAF 2014 - 13
-The Physics of the hourglass.
+National Instance Experimental Test Level 1 OAF 2014 - 13 The Physics of the Hourglass.
 
-Introduction:
-Granular matter or granular material is that which is formed by a set of solid macroscopic particles. The size of these particles is such that the dominant interaction force between them is friction. Examples of granular matter include grains and seeds, snow, sand, etc.
+Introduction: Granular matter, or granulated matter, is matter composed of a collection of macroscopic solid particles. The size of these particles is such that the dominant interaction force between them is friction. Examples of granular matter include grains and seeds, snow, sand, etc.
 
-Within the study of granular media, there is an extensive chapter covering the problems of the flow of matter in the form of grains. This interest dates back to antiquity when hourglasses were used to measure time.
+Within the study of granular media, there is an extensive chapter covering the problems of the flow of material in granular form. This interest dates back to antiquity, when sand clocks were used to measure time.
 
-In liquids that escape through an orifice, the flow, mass per unit time, depends mainly on the height of the liquid inside the container. The phenomenon is explained through Torricelli's theorem and is due to the increase in hydrostatic pressure at the bottom of the container as the height of the fluid increases. However, in granular media, the pressure at the bottom of the container stops increasing when the material reaches a height of approximately twice its diameter. For this reason, if a container of granular material is perforated at its lower part, the grains will flow outward in such a way that their flow is constant.
+In liquids that escape through an orifice, the flow rate—mass per unit time—depends mainly on the height of the liquid inside the container. The phenomenon is explained by Torricelli's theorem and is due to the increase in hydrostatic pressure at the bottom of the container as the fluid height increases. However, in granular media, the pressure at the bottom of the container stops increasing when the material reaches a height of approximately twice the container's diameter. For this reason, if a container of granular material is perforated at its bottom, the grains will flow out in such a way that their flow rate is constant.
 
-The flow f (mass per unit time) of a granular material that passes through an opening of diameter D under the action of the Earth's gravitational field is:
+The flow rate f (mass per unit time) of a granular material passing through an opening of diameter D under the action of the Earth's gravitational field is:
 
 $$f = \frac{m}{t} = \text{cte}$$
 
-and depends on the diameter of the orifice according to the expression:
+y depends on the hole diameter according to the expression:
 
 $$f = A\,D^{(1)}$$
 
-where and A are constants.
+where y and A are constants.
 
-Objective:
-Experimentally determine the flow f for different diameters of the outlet orifice
+Objective: To experimentally determine the flow rate f for different diameters of the outlet orifice.
 
-Available elements
-- Bottle holder stand
+Available elements - Bottle holder part
 
-- 2 bowls with lid
+- 2 bowls with lids
 - 1 kg of sand
 
 - Balance
 - Stopwatch
 
-- Ruler
+- Rule
 - Masking tape
 
+**Topic:** [[Thermodynamics]], [[Fluid Mechanics]], [[Rotational Dynamics]]
+**Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Sphere (object)|Sphere]], [[Pipe-Tube (object)|Pipe/Tube]], [[Gas (object)|Gas]]
+**Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1Y4as6whtZDnXJzbDvTCxZ8Yiln9dl22X/view)
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Argentina 2014 — Quesito 4" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica"></span>
+
+<span class="atom-split" id="q04" data-atom="q04" data-title="Argentina 2014 — Quesito 4" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/rotational-dynamics,topic/conservation-of-energy,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -1031,64 +876,27 @@ OAF 2014 - 20
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 1
-Sfruttando il vento.
-L'energia eolica è attualmente una fonte di energia rinnovabile.
-La competitività con le altre fonti di energia rinnovabili e anche con le
-tradizionali non rinnovabili. Il generatore aereo trasforma l'energia cinetica del
-Il vento a energia meccanica (evidente nel giro delle pale del
-E poi questa energia meccanica viene trasformata in energia elettrica. Es
-dire che abbiamo una macchina, che opera in modo generatore di energia
-La velocità di movimento del rotore del generatore aereo è determinata dalla
-l'azione del vento sulle pale.
+Problema 1: Sfruttare il vento. Attualmente, l'energia eolica rappresenta una fonte di energia rinnovabile, competitiva con altre fonti di energia rinnovabile e persino con le tradizionali fonti non rinnovabili. L'aerogeneratore trasforma l'energia cinetica del vento in energia meccanica (che si manifesta nella rotazione delle pale del generatore) e poi questa energia meccanica viene trasformata in energia elettrica. Ciò significa che abbiamo una macchina che funziona come generatore di energia elettrica, grazie alla rotazione dell'albero del rotore dell'aerogeneratore, indotta dall'azione del vento sulle pale.
 
-a) Se le foglie del generatore hanno una lunghezza di 20 m calcola quale è il
-zona che si spazza quando si gira.
-b) Supponendo che la velocità del vento sia di 30 km/h calcoli quale sia il
-volume di aria per unità di tempo che passa attraverso l'area
-circolare calcolata in lettera a).
-c) Sapendo che la densità dell'aria è $1{,}2\ \text{kg/m}^3$ calcola la potenza del
-vento (energia per unità di tempo) che incide sul generatore.
+a) Se le pale del generatore hanno una lunghezza di 20 m, calcoli qual è il
+area che spazzano quando ruotano.
+b) Ipotizzando che la velocità del vento sia di 30 km/h, calcoli qual è il
+Volume d'aria per unità di tempo che passa attraverso l'area circolare calcolata nella prescrizione a).
+c) Sapendo che la densità dell'aria è di $1{,}2\ \text{kg/m}^3$, calcoli la potenza del
+Vento (energia per unità di tempo) che incide sul generatore.
 d) Se il generatore ha un'efficienza teorica del 48% per trasformare
-energia cinetica del vento in energia di rotazione del generatore,
-determina l'energia per unità di tempo (potenza), che il generatore
-assorbe l'energia eolica.
-e) Calcolare la velocità del vento nella parte posteriore del generatore.
-(f) Indicare con la lettera greca un parametro importante nei
-Generatori. Il suo valore corrisponde al rapporto esistente tra la
-velocità alle estremità delle pale e velocità del vento
-Incidente. In tre generatori a sciala la potenza ottimale (48%) è
-si ottiene quando vale 7. Calcola la velocità che ha l'estremità di
-quando si genera la potenza ottimale.
-g) Calcolare l'accelerazione centripeta delle estremità delle palle.
-h) Calcolare la velocità angolare del rotore.
-i) Calcolare il torque del generatore.
+Convertendo l'energia cinetica del vento in energia di rotazione del generatore, determini l'energia per unità di tempo (potenza) che il generatore assorbe dall'energia eolica.
+e) Calcoli la velocità del vento nella parte posteriore del generatore.
+f) Se denota con la lettera greca a un parametro importante nei generatori. Il suo valore corrisponde al rapporto tra la velocità alle estremità delle pale e la velocità del vento incidente. Nei generatori a tre pale, la potenza ottimale (48%) si ottiene quando il valore è 7. Calcoli la velocità che ha l'estremità delle pale quando si genera la potenza ottimale. g) Calcoli l'accelerazione centripeta delle estremità delle pale. h) Calcoli la velocità angolare del rotore. i) Calcoli la coppia del generatore.
 
-Potenza di rotazione del rotore della turbina
-il vento viene trasferito al generatore tramite il treno
-La capacità di trasmissione di un'unità di
-Cassa moltiplicatrice e asse ad alta velocità
-OAF 2014 - 18
-j) Se necessario generare corrente alternata a frequenza di
-50Hz, calcola il rapporto di moltiplicazione che deve avere la cassa
-moltiplicatore.
-k) Supponendo che solo il 90% dell'energia eolica assorbita sia
-che si trasforma in energia elettrica e che essa viene generata a una tensione
-13kV effettivamente calcola quale sia il corrente effettivo generato.
-L'anno di domanda elettrica del dipartimento di Punilla Córdoba è di
-circa $2{,}5\times10^{11}$ MWh e l'energia eolica disponibile annuale è
-di $2{,}68\times10^8$ MWh. Calcolare quale percentuale di energia consumata nel
-Il settore Punilla può essere prodotto con energia eolica.
-OAF 2014 - 19
-Problema n.1: sfruttare il vento (NIVEL 2)
-Pagina delle risposte (Esprimi tutte le risposte nel sistema MKS)
+La potenza della rotazione del rotore della turbina eolica viene trasferita al generatore attraverso il gruppo di trasmissione, cioè attraverso l'albero principale, il riduttore e l'albero ad alta velocità OAF 2014 - 18 j) Se fosse necessario generare corrente alternata con una frequenza di 50 Hz, calcoli il rapporto di moltiplicazione che deve avere il riduttore. k) Supponendo che solo il 90% dell'energia eolica assorbita venga trasformata in energia elettrica e che questa venga generata a una tensione efficace di 13 kV, calcoli quale sia la corrente efficace che viene generata. l) La domanda elettrica annua del dipartimento Punilla Córdoba è di circa $2{,}5\times10^{11}$ MWh e l'energia eolica annua disponibile è di $2{,}68\times10^8$ MWh. Calcoli quale percentuale dell'energia consumata nel dipartimento Punilla potrà essere prodotta da energia eolica. OAF 2014 - 19 Problema n. 1: Sfruttando il vento (LIVELLO 2) Foglio delle risposte (Esprima tutte le risposte nel sistema MKS)
 
 Punteggio
 a)
 Valore dell'area
 
 b)
-Volumi di aria per unità di tempo
+Volume d'aria per unità di tempo
 
 c)
 Potenza del vento
@@ -1099,28 +907,19 @@ Potenza assorbita dal generatore.
 e)
 Velocità del vento
 
-f)
-Velocità dell'estremità delle palle
+f) Velocità dell'estremità delle pale
 
-g)
-Accelerazione dell'estremità delle palle
+g) Accelerazione dell'estremità delle pale
 
-h)
-Velocità angolare del rotore
+h) Velocità angolare del rotore
 
-i)
-Torque
+i) Coppia
 
-j)
-Relazione di moltiplicazione
+j) Relazione di moltiplicazione
 
-k)
-Corrente efficace
+k) Corrente effettiva
 
-l)
-Percentuale di energia elettrica a partire dall'energia
-aereo
-OAF 2014 - 20
+l) Percentuale di energia elettrica da energia eolica OAF 2014 - 20
 
 **Topic:** [[Rotational Dynamics]], [[Conservation of Energy]], [[Electromagnetism]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Conservation of Energy (metodo)|Conservation of Energy]]
@@ -1130,37 +929,30 @@ OAF 2014 - 20
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 1
-Taking advantage of the wind.
-Wind energy is currently a renewable energy source, competitive with other renewable energy sources and even with traditional non-renewable ones. The wind turbine transforms the kinetic energy of the wind into mechanical energy (which is evidenced in the rotation of the generator blades) and then this mechanical energy is transformed into electrical energy. That is to say, we have a machine that operates as an electrical energy generator, thanks to the rotation of the wind turbine rotor shaft, caused by the action of the wind on the blades.
+Problem 1: Making Use of the Wind. Wind energy is currently a renewable energy source that is competitive with other renewable energy sources and even with traditional non-renewable sources. The wind turbine converts the kinetic energy of the wind into mechanical energy (evident in the rotation of the turbine blades), and this mechanical energy is then converted into electrical energy. In other words, we have a machine that operates as an electrical power generator, thanks to the rotation of the wind turbine's rotor shaft caused by the action of the wind on the blades.
 
-a) If the generator blades are 20 m long, calculate the area they sweep when they rotate.
-b) Assuming the wind speed is 30 km/h, calculate the volume of air per unit time that passes through the circular area calculated in part a).
-c) Knowing that the air density is $1{,}2\ \text{kg/m}^3$, calculate the wind power (energy per unit time) that strikes the generator.
-d) If the generator has a theoretical efficiency of 48% for transforming the kinetic energy of the wind into rotational energy of the generator, determine the energy per unit time (power) that the generator absorbs from the wind energy.
-e) Calculate the wind speed behind the generator.
-f) The Greek letter a denotes an important parameter in generators. Its value corresponds to the ratio between the speed at the tips of the blades and the speed of the incident wind. In three-bladed generators, the optimal power (48%) is obtained when it equals 7. Calculate the speed at the tip of the blades when the optimal power is generated.
-g) Calculate the centripetal acceleration of the tips of the blades.
-h) Calculate the angular velocity of the rotor.
-i) Calculate the torque of the generator.
+a) If the generator blades have a length of 20 m, calculate what the
+Area swept when they rotate.
+b) Assuming the wind speed is 30 km/h, calculate what the
+Volume of air per unit time passing through the circular area calculated in requirement a).
+c) Knowing that the density of air is $1{,}2\ \text{kg/m}^3$, calculate the power of the
+Wind (energy per unit time) impinging on the generator.
+d) If the generator has a theoretical efficiency of 48% for converting
+Convert the kinetic energy of the wind into the rotational energy of the generator, and determine the energy per unit time (power) that the generator absorbs from the wind energy.
+e) Calculate the wind speed at the rear of the generator.
+f) A Greek letter denotes an important parameter in generators. Its value corresponds to the ratio between the speed at the blade tips and the speed of the incident wind. In three-blade generators, the optimal power (48%) is achieved when its value is 7. Calculate the speed of the blade tips when the optimal power is generated. g) Calculate the centripetal acceleration of the blade tips. h) Calculate the angular velocity of the rotor. i) Calculate the torque of the generator.
 
-The power from the rotation of the wind turbine rotor is transferred to the generator through the drive train, that is, through the main shaft, the gearbox and the high-speed shaft
-OAF 2014 - 18 j) If it were necessary to generate alternating current with a frequency of
-50Hz, calculate the multiplication ratio that the gearbox must have.
-k) Assuming that only 90% of the absorbed wind energy is transformed into electrical energy and that this is generated at an effective voltage of 13kV, calculate what the effective current generated is.
-l) The annual electricity demand of the Punilla Córdoba department is approximately $2{,}5\times10^{11}$ MWh and the available annual wind energy is $2{,}68\times10^8$ MWh. Calculate what percentage of the energy consumed in the Punilla department can be produced by wind energy.
-OAF 2014 - 19
-Problem No. 1: Taking advantage of the wind (LEVEL 2)
-Answer Sheet (Express all answers in the MKS system)
+The power of the rotation of the wind turbine rotor is transferred to the generator through the power train, that is, through the main shaft, the gearbox, and the high-speed shaft. OAF 2014 - 18 j) If it is necessary to generate alternating current with a frequency of 50 Hz, calculate the gear ratio that the gearbox must have. k) Assuming that only 90% of the absorbed wind energy is converted into electrical energy and that this energy is generated at an RMS voltage of 13 kV, calculate what the RMS current generated is. l) The annual electrical demand of the Punilla Córdoba department is approximately $2{,}5\times10^{11}$ MWh, and the annual available wind energy is $2{,}68\times10^8$ MWh. Calculate what percentage of the energy consumed in the Punilla department can be produced by wind energy. OAF 2014 - 19 Problem No. 1: Harnessing the Wind (LEVEL 2) Answer Sheet (Express all answers in the MKS system)
 
-Score a)
-Value of the area
+Score
+a)
+Area value
 
 b)
-Volume of air per unit time
+Air volume per unit time
 
 c)
-Power of the wind
+Wind power
 
 d)
 Power absorbed by the generator.
@@ -1168,31 +960,29 @@ Power absorbed by the generator.
 e)
 Wind speed
 
-f)
-Speed of the tip of the blades
+f) Blade tip speed
 
-g)
-Acceleration of the tip of the blades
+g) Blade tip acceleration
 
-h)
-Angular velocity of the rotor
+h) Rotor angular velocity
 
-i)
-Torque
+i) Torque
 
-j)
-Multiplication ratio
+j) Multiplication ratio
 
-k)
-Effective current
+k) Effective current
 
-l)
-Percentage of electrical energy from wind energy
-OAF 2014 - 20
+l) Percentage of electricity from wind energy OAF 2014 - 20
+
+**Topic:** [[Rotational Dynamics]], [[Conservation of Energy]], [[Electromagnetism]]
+**Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Conservation of Energy (metodo)|Conservation of Energy]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Unit Conversion (competenza)|Unit Conversion]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.16](https://drive.google.com/file/d/1Y4as6whtZDnXJzbDvTCxZ8Yiln9dl22X/view)
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Argentina 2014 — Quesito 5" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Argentina 2014 — Quesito 5" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -1385,109 +1175,41 @@ OAF 2014 - 24
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 2
-In merito alla linea di galleggiamento…
-Il grado di salinità delle acque in diverse zone degli oceani non è il
-- Proprio così. I marinai esperti sanno di questo e di come influenzano la linea.
-della flottazione della sua nave.
-La densità di una soluzione di acqua e sale dipende dalla salinità della
-Soluzione come mostrato in Figura 1.
+Problema 2: Sulla linea di galleggiamento… Il grado di salinità delle acque in luoghi diversi degli oceani non è lo stesso. I marinai esperti lo sanno, e sanno anche come ciò influisce sulla linea di galleggiamento della loro nave. La densità di una soluzione di acqua e sale dipende dalla salinità della soluzione, come mostrato nella Figura 1.
 
-Figura 1. Dipendenze della densità dell'acqua dalla salinità.
+Figura 1. Dipendenza della densità dell'acqua dalla salinità.
 
-La figura 2 mostra un piano trasversale di una nave. Considerare che il
-lui stesso ha iniziato il suo viaggio da qualche parte nell'oceano atlantico vicino all'est
-di Brasile, con una salinità di 36,5 ‰
-E l'ha conclusa da qualche parte nel
-oceano atlantico vicino a Puerto Santa Cruz, situato nella provincia argentina
-di Santa Cruz , dove c' è una salinità di 34 ‰ .
+Nella Figura 2 è mostrato un piano trasversale di una nave. Si consideri che la stessa ha iniziato il proprio viaggio in un punto qualsiasi dell'Oceano Atlantico vicino alla costa orientale del Brasile, dove la salinità è di 36,5 ‰, e lo ha concluso in un punto qualsiasi dell'Oceano Atlantico vicino a Puerto Santa Cruz, situato nella provincia argentina di Santa Cruz, dove la salinità è di 34 ‰.
 
-a) stabilire le densità corrispondenti al luogo di partenza e al luogo di partenza
-- La fine del viaggio.
+a) Stabilire le densità corrispondenti al luogo di partenza e al luogo
+della fine del viaggio.
 
-Il bacino (Ca) è la profondità che raggiunge nell'acqua la parte immersa di
-una nave; cioè la distanza che separa la superficie dell'acqua (linea di
-flottazione) della base o del fondo della nave
+Il pescaggio (Ca) è la profondità raggiunta in acqua dalla parte sommersa di una nave; vale a dire la distanza che separa la superficie dell'acqua (linea di galleggiamento) dalla "base" o dal "fondo" della nave.
 
-Caldo (Ca)
-Figura 2: piano trasversale di una nave
-Linea di flottazione
-Acqua oceanica
-nave
-30
-31
-32
-33
-34
-35
-36
-37
-38
-39
-40
-41
-42
-1,024
-1,026
-1,028
-1,030
-1,032
-1,034
+Calado (Ca) Figura 2: sezione trasversale di una nave Linea di galleggiamento Acqua oceanica nave 30 31 32 33 34 35 36 37 38 39 40 41 42 1,024 1,026 1,028 1,030 1,032 1,034
 
-Densità ($\text{g/cm}^3$)
-Salinità (‰)
-OAF 2014 - 21
-b) Determinare il calato alla fine del viaggio se all'inizio del viaggio era
-de 12m. Supponiamo che la nave sia come quella della Figura 2. Esprimere il
-Con 6 cifre significative.
+Densità ($\text{g/cm}^3$) Salinità (‰) OAF 2014 - 21
+b) Determinare il pescaggio alla fine della traversata se all'inizio della stessa era
+da 12 m. Si supponga che la nave sia come quella della Figura 2. Si esprima il risultato con 6 cifre significative.
 
-- Di scontri tra navi.
-I vecchi lupi marini, i marinai esperti, sapete
-perfettamente che le navi che navigano insieme si attirano tra loro con
-abbastanza forte. Per questo i capitano prendono in considerazione questo fenomeno quando
-Manipolazione con la sua nave.
-Cercheremo di capire questo fenomeno applicando il teorema di Bernoulli
-(Equazione di Bernoulli) e il principio della conservazione della massa.
-Nella Figura 3 si possono vedere due navi uguali che navigano a velocità uguale
-v=40km/h vicine all'altra in acque tranquille lasciando tra di sé un canale di
-La larghezza d=20 m; questo è lo stesso che se le due navi fossero ferme e il
-L'acqua correrebbe in direzione opposta, circondandoli. Supponiamo che la salinità del
-l'acqua è 34 ‰:
+Riguardo agli urti tra navi. I vecchi lupi di mare, cioè i marinai esperti, sanno perfettamente che le navi che navigano insieme si attraggono a vicenda con una forza piuttosto intensa. Per questo i capitani tengono conto di questo fenomeno quando manovrano la propria nave. Cercheremo di comprendere questo fenomeno applicando il teorema di Bernoulli (equazione di Bernoulli) e il principio di conservazione della massa. Nella Figura 3 si possono vedere due navi identiche che navigano con velocità v=40 km/h una accanto all'altra in acque calme, lasciando tra loro un "canale" di larghezza d=20 m; è come se le due navi fossero ferme e l'acqua scorresse in direzione opposta "circondandole". Si supponga che la salinità dell'acqua sia 34 ‰:
 
 Figura 3
 
-c) Trovare la magnitudo e il senso della velocità dell'acqua vista da
-un sistema di riferimento che si muove a 40 km/h, parallelo ai
-Le navi e nello stesso senso che le navi. Realizzare un grafico
-la velocità di riferimento.
+c) Determinare il modulo e il verso della velocità dell'acqua vista da
+Un sistema di riferimento che si muove a 40 km/h, parallelamente alle navi e nello stesso verso delle navi. Realizzare un grafico esplicativo in cui siano riportate le velocità corrispondenti.
 d) Determinare, nello stesso sistema di riferimento, la velocità dell'acqua
-che circola tra le navi (canale di larghezza d). Supponiamo che l'intero
-Acqua che viene e scorre attraverso la sezione J J che ha un'area
-$A = Ca\cdot D$ lo hace, al pasar entre los buques, por la sección “KK ́” que
-ha un'area $A^* = Ca\cdot d$. Mentre l'acqua che circola da un lato
-esterno alle navi non è interessato.
-e) Usando il Principio di Bernoulli, determinare la differenza di pressione che
-si verifica tra i due lati di ciascuna nave.
-f) Determinare la forza netta su ciascuna nave. Considerare i relativi
-lunghe (L) e linee di galleggiamento.
-Supponendo che con manovre di timone il capitano di una delle navi
-può neutralizzare l'effetto di questa forza se il modulo non supera un valore $F_c$.
-g) Esprimere la distanza minima ($d_m$) tra navi, in modo da
-non si verifica una collisione.
+Quella che circola tra le navi (canale di larghezza d). Si supponga che tutta l'acqua che "proviene" e fluisce attraverso la sezione "J J ́", che ha un'area $A = Ca\cdot D$, nel passare tra le navi lo faccia attraverso la sezione "KK ́", che ha un'area $A^* = Ca\cdot d$. Mentre l'acqua che circola sul lato "esterno" rispetto alle navi non viene influenzata.
+e) Utilizzando il principio di Bernoulli, determinare la differenza di pressione che
+Se si genera tra entrambi i lati di ciascuna delle navi. f) Determinare la forza risultante su ciascuna nave. Considerare le rispettive lunghezze (L) e le linee di galleggiamento. Supponendo che, mediante manovre del timone, il capitano di una delle navi possa neutralizzare l'effetto di questa forza se il suo modulo non supera un valore $F_c$. g) Dare un'espressione per la distanza minima ($d_m$) tra le navi, affinché non si verifichi una collisione.
 
-Dati: L=294m, a=32m, d=20m, v=40km/h
-OAF 2014 - 22
-Problema n.2: In merito alla linea di galleggiamento… (NIVEL 2)
-Pagina delle risposte
-Esprimere tutte le risposte nel sistema MKS
+Dati: L=294 m, a=32 m, d=20 m, v=40 km/h OAF 2014 - 22 Problema n. 2: Riguardo alla linea di galleggiamento… (2nd Level) Foglio delle risposte Esprima tutte le risposte nel sistema MKS
 
 Punteggio
 a)
 densità corrispondente al luogo di partenza
 
-$1028{,}5\ \dfrac{\text{Kg}}{\text{m}^3}$
-densità corrispondente al luogo di fine del viaggio
-$1026{,}5\ \dfrac{\text{Kg}}{\text{m}^3}$
+$1028{,}5\ \dfrac{\text{Kg}}{\text{m}^3}$ densità corrispondente al luogo di fine del viaggio $1026{,}5\ \dfrac{\text{Kg}}{\text{m}^3}$
 
 2
 
@@ -1495,8 +1217,7 @@ $1026{,}5\ \dfrac{\text{Kg}}{\text{m}^3}$
 
 2
 b)
-Scalata alla fine del viaggio
-$m\,g = e_i = e_f$ (impulsi)
+calado al termine del viaggio $m\,g = e_i = e_f$ (spinte)
 
 $e_i = Ca_i\,L\,a\,\rho_i = Ca_f\,L\,a\,\rho_f = e_f$
 
@@ -1506,19 +1227,17 @@ $Ca_f = \dfrac{\rho_i}{\rho_f}\,Ca_i = 12{,}0234\ \text{m}$
 
 +
 
-1 (cifre)
+1(cifre)
 c)
 velocità dell'acqua
 
-Grafico esplicativo
+grafico esplicativo
 
-L'acqua ha velocità zero rispetto alla terra ($v_{at} = 0$).
-La barca ha una velocità di 40 km/h ($v_{bt}$) rispetto alla terra.
+L'acqua ha, rispetto alla terra, velocità zero ($v_{at} = 0$). La barca ha, rispetto alla terra, una velocità di 40 km/h ($v_{bt}$).
 
-Si realizza
-$v_{at} = v_{ab} + v_{bt}$
+Se si soddisfa $v_{at} = v_{ab} + v_{bt}$
 
-in questo modo, $v_{ab} = -40\ \text{km/h} = -11{,}11\ \text{m/s}$
+asi, $v_{ab} = -40\ \text{km/h} = -11{,}11\ \text{m/s}$
 
 1
 d)
@@ -1526,33 +1245,20 @@ velocità dell'acqua che circola tra le navi
 
 $Ca\,D\,v_{ab} = Ca\,d\,v_\text{canal}$
 
- $v_\text{canal} = \dfrac{D}{d}\,v_{ab} = \dfrac{52}{20}\,(-11{,}11)\ \dfrac{\text{m}}{\text{s}}$
-1
-$O_t$
-$O_b$
-$v_{bt}$
-OAF 2014 - 23
+$v_\text{canal} = \dfrac{D}{d}\,v_{ab} = \dfrac{52}{20}\,(-11{,}11)\ \dfrac{\text{m}}{\text{s}}$ 1 $O_t$ $O_b$ $v_{bt}$ OAF 2014 - 23
 
 e)
-differenzia di pressione tra i due lati di ciascun
-navi
+differenza di pressione tra i due lati di ciascuna delle navi
 
- $\dfrac{\rho_f}{2}\,v_{ab}^2 + P_\text{ext} = \dfrac{\rho_f}{2}\,v_\text{canal}^2 + P_\text{int}$
-$\Delta P = P_\text{ext} - P_\text{int} = \dfrac{\rho_f}{2}\left(v_\text{canal}^2 - v_{ab}^2\right)$
-$\Delta P = \dfrac{\rho_f}{2}\left(\left(\dfrac{D}{d}\right)^2 - 1\right)v_{ab}^2$
+$\dfrac{\rho_f}{2}\,v_{ab}^2 + P_\text{ext} = \dfrac{\rho_f}{2}\,v_\text{canal}^2 + P_\text{int}$ $\Delta P = P_\text{ext} - P_\text{int} = \dfrac{\rho_f}{2}\left(v_\text{canal}^2 - v_{ab}^2\right)$ $\Delta P = \dfrac{\rho_f}{2}\left(\left(\dfrac{D}{d}\right)^2 - 1\right)v_{ab}^2$
 
 $\Delta P = 364904{,}8\ \text{Pa}$
 
-2
-f)
-forza netta su ogni nave.
+2 f) forza netta su ciascuna nave.
 
 $F = Ca_f\,L\,\Delta P = 1289894483{,}5\ \text{N}$
 
-1
-g)
-espressione della distanza minima ($d_m$) tra navi, per
-che non si verifichi un incidente.
+1 g) espressione della distanza minima ($d_m$) tra le navi, affinché non si verifichi una collisione.
 
 $F_c \geq Ca_f\,L\,\Delta P_c = Ca_f\,L\,\dfrac{\rho_f}{2}\left(\left(\dfrac{D}{d_m}\right)^2 - 1\right)v_{ab}^2$
 
@@ -1560,8 +1266,7 @@ $F_c \geq Ca_f\,L\,\dfrac{\rho_f}{2}\left(\left(\dfrac{a + d_m}{d_m}\right)^2 - 
 
 $d_m \geq \dfrac{a}{\left[\dfrac{F_c}{Ca_f\,L\,\dfrac{\rho_f}{2}\,v_{ab}^2} + 1\right]^{1/2} - 1}$
 
-2
-OAF 2014 - 24
+2 OAF 2014 - 24
 
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Continuity Equation (metodo)|Continuity Equation]]
@@ -1571,82 +1276,49 @@ OAF 2014 - 24
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 2
-About the waterline…
-The degree of salinity of the waters in different places of the oceans is not the same. Experienced sailors know this and how it influences the waterline of their ship.
-The density of a solution of water and salt depends on the salinity of the solution as shown in Figure 1.
+Problem 2: About the waterline… The salinity level of seawater varies from place to place in the oceans. Experienced sailors are aware of this and of how it affects their vessel's waterline. The density of a water-and-salt solution depends on the solution's salinity, as shown in Figure 1.
 
 Figure 1. Dependence of water density on salinity.
 
-Figure 2 shows a cross-section of a ship. Consider that it began its voyage somewhere in the Atlantic Ocean near the east of Brazil where there is a salinity of 36.5 ‰ and concluded it somewhere in the Atlantic Ocean near Puerto Santa Cruz, located in the Argentine province of Santa Cruz where there is a salinity of 34 ‰ .
+Figure 2 shows a cross-sectional plan of a ship. Suppose that the ship began its voyage somewhere in the Atlantic Ocean near eastern Brazil, where the salinity is 36.5‰, and completed it somewhere in the Atlantic Ocean near Puerto Santa Cruz, located in the Argentine province of Santa Cruz, where the salinity is 34‰.
 
-a) Establish the densities corresponding to the place of departure and the place of the end of the voyage.
+a) Determine the densities corresponding to the departure location and the location
+of the end of the journey.
 
-The draft (Ca) is the depth reached in the water by the submerged part of a ship; that is, the distance that separates the surface of the water (waterline) from the "base" or "bottom" of the ship
+Draft (Ca) is the depth to which the submerged part of a ship extends in the water; that is, the distance between the water surface (waterline) and the "base" or "bottom" of the ship.
 
-Draft (Ca)
-Figure 2: cross-section of a ship
-Waterline
-Ocean water ship
-30
-31
-32
-33
-34
-35
-36
-37
-38
-39
-40
-41
-42
-1.024
-1.026
-1.028
-1.030
-1.032
-1.034
+Draft (Ca) Figure 2: transverse section of a ship Waterline Ocean water ship 30 31 32 33 34 35 36 37 38 39 40 41 42 1.024 1.026 1.028 1.030 1.032 1.034
 
-Density ($\text{g/cm}^3$)
-Salinity (‰)
-OAF 2014 - 21
-b) Determine the draft at the end of the voyage if at the beginning of the same it was 12 m. Assume that the ship is like the one in Figure 2. Express the result with 6 significant figures.
+Density ($\text{g/cm}^3$) Salinity (‰) OAF 2014 - 21
+b) Determine the draft at the end of the voyage if at the beginning of it it was
+of 12 m. Assume that the vessel is like the one in Figure 2. Express the result with 6 significant figures.
 
-About collisions between ships.
-Old sea wolves, that is, experienced sailors, know perfectly well that ships sailing together attract each other with considerable force. This is why captains take this phenomenon into account when maneuvering their vessel.
-We will try to understand this phenomenon by applying Bernoulli's theorem (Bernoulli's equation) and the principle of conservation of mass.
-In Figure 3 two identical vessels can be seen sailing at speed v=40km/h side by side in calm waters, leaving between them a "channel" of width d=20m; this is the same as if the two ships were stationary and the water flowed in the opposite direction "around them". Assume that the salinity of the water is 34 ‰:
+About collisions between ships. Old salts—that is, experienced sailors—know perfectly well that ships sailing together attract each other with considerable force. For this reason, captains take this phenomenon into account when maneuvering their vessel. We will try to understand this phenomenon by applying Bernoulli's theorem (the Bernoulli equation) and the principle of conservation of mass. In Figure 3, two identical ships can be seen sailing side by side at a speed of v=40 km/h in calm waters, leaving a "channel" of width d=20 m between them; this is the same as if both ships were stationary and the water were flowing in the opposite direction, "flowing around them." Assume that the salinity of the water is 34‰:
 
 Figure 3
 
-c) Find the magnitude and direction of the velocity of the water as seen from a reference frame that moves at 40 km/h, parallel to the ships and in the same direction as the ships. Make an explanatory graph showing the corresponding velocities.
-d) Determine, in the same reference frame, the velocity of the water flowing between the ships (channel of width d). Assume that all the water that "comes" and flows through the section "J J ́" which has an area
-$A = Ca\cdot D$ does so, upon passing between the ships, through the section "KK ́" which has an area $A^* = Ca\cdot d$. Meanwhile, the water flowing on the "outer" side of the ships is not affected.
-e) Using Bernoulli's Principle, determine the pressure difference that occurs between both sides of each of the ships.
-f) Determine the net force on each ship. Consider the respective lengths (L) and waterlines.
-Assuming that by rudder maneuvers the captain of one of the ships can neutralize the effect of this force if its magnitude does not exceed a value $F_c$.
-g) Give an expression for the minimum distance ($d_m$) between ships, so that a collision does not occur.
+c) Find the magnitude and direction of the water's velocity as viewed from
+A reference system moving at 40 km/h, parallel to the vessels and in the same direction as the vessels. Create an explanatory diagram showing the corresponding velocities.
+d) Determine the water velocity in the same reference system.
+Water that circulates between the vessels (channel of width d). Assume that all the water that "comes" and flows through the section "J J ́" having an area $A = Ca\cdot D$ does so, as it passes between the vessels, through the section "KK ́" having an area $A^* = Ca\cdot d$. Meanwhile, the water that circulates on the "outer" side of the vessels is not affected.
+e) Using Bernoulli's Principle, determine the pressure difference that
+It occurs between both sides of each of the vessels. f) Determine the net force on each vessel. Consider the respective lengths (L) and waterlines. Assuming that, by means of rudder maneuvers, the captain of one of the vessels can neutralize the effect of this force if its magnitude does not exceed a value of $F_c$. g) Give an expression for the minimum distance ($d_m$) between the vessels, so that a collision does not occur.
 
-Data: L= 294m, a =32m, d=20m, v=40km/h
-OAF 2014 - 22
-Problem No. 2: About the waterline… (LEVEL 2)
-Answer Sheet
-Express all answers in the MKS system
+Data: L=294 m, a=32 m, d=20 m, v=40 km/h OAF 2014 - 22 Problem No. 2: Regarding the waterline… (2nd Level) Answer Sheet Express all answers in the MKS system
 
-Score a)
-density corresponding to the departure location
+Score
+a)
+density corresponding to the exit point
 
-$1028{,}5\ \dfrac{\text{Kg}}{\text{m}^3}$ density corresponding to the location of the end of the voyage
-$1026{,}5\ \dfrac{\text{Kg}}{\text{m}^3}$
+$1028{,}5\ \dfrac{\text{Kg}}{\text{m}^3}$ density corresponding to the location at the end of the journey $1026{,}5\ \dfrac{\text{Kg}}{\text{m}^3}$
 
 2
 
 +
 
-2 b)
-draft at the end of the voyage
-$m\,g = e_i = e_f$ (buoyancy forces)
+2
+b)
+Drawn in at the end of the voyage $m\,g = e_i = e_f$ (pushes)
 
 $e_i = Ca_i\,L\,a\,\rho_i = Ca_f\,L\,a\,\rho_f = e_f$
 
@@ -1656,48 +1328,38 @@ $Ca_f = \dfrac{\rho_i}{\rho_f}\,Ca_i = 12{,}0234\ \text{m}$
 
 +
 
-1(digits)
+1 (digits)
 c)
-speed of the water
+water velocity
 
-explanatory graph
+explanatory diagram
 
-The water has zero velocity with respect to land ($v_{at} = 0$) .
-The boat has a velocity of 40 km/h with respect to land ($v_{bt}$) .
+With respect to the ground, water has a speed of zero ($v_{at} = 0$). With respect to the ground, the boat has a speed of 40 km/h ($v_{bt}$).
 
-It holds that
-$v_{at} = v_{ab} + v_{bt}$
+$v_{at} = v_{ab} + v_{bt}$ is met
 
-thus, $v_{ab} = -40\ \text{km/h} = -11{,}11\ \text{m/s}$
+Asi, $v_{ab} = -40\ \text{km/h} = -11{,}11\ \text{m/s}$
 
-1 d)
-speed of the water flowing between the ships
+1
+d)
+Speed of the water circulating between the vessels
 
 $Ca\,D\,v_{ab} = Ca\,d\,v_\text{canal}$
 
- $v_\text{canal} = \dfrac{D}{d}\,v_{ab} = \dfrac{52}{20}\,(-11{,}11)\ \dfrac{\text{m}}{\text{s}}$
-1
-$O_t$
-$O_b$
-$v_{bt}$
-OAF 2014 - 23
+$v_\text{canal} = \dfrac{D}{d}\,v_{ab} = \dfrac{52}{20}\,(-11{,}11)\ \dfrac{\text{m}}{\text{s}}$ 1 $O_t$ $O_b$ $v_{bt}$ OAF 2014 - 23
 
 e)
-pressure difference between both sides of each of the ships
+Pressure difference between both sides of each of the vessels
 
- $\dfrac{\rho_f}{2}\,v_{ab}^2 + P_\text{ext} = \dfrac{\rho_f}{2}\,v_\text{canal}^2 + P_\text{int}$
-$\Delta P = P_\text{ext} - P_\text{int} = \dfrac{\rho_f}{2}\left(v_\text{canal}^2 - v_{ab}^2\right)$
-$\Delta P = \dfrac{\rho_f}{2}\left(\left(\dfrac{D}{d}\right)^2 - 1\right)v_{ab}^2$
+$\dfrac{\rho_f}{2}\,v_{ab}^2 + P_\text{ext} = \dfrac{\rho_f}{2}\,v_\text{canal}^2 + P_\text{int}$ $\Delta P = P_\text{ext} - P_\text{int} = \dfrac{\rho_f}{2}\left(v_\text{canal}^2 - v_{ab}^2\right)$ $\Delta P = \dfrac{\rho_f}{2}\left(\left(\dfrac{D}{d}\right)^2 - 1\right)v_{ab}^2$
 
 $\Delta P = 364904{,}8\ \text{Pa}$
 
-2 f)
-net force on each ship.
+2 f) Net force on each vessel.
 
 $F = Ca_f\,L\,\Delta P = 1289894483{,}5\ \text{N}$
 
-1 g)
-expression for the minimum distance ($d_m$) between ships, so that a collision does not occur.
+1 g) expression of the minimum distance ($d_m$) between vessels so that a collision does not occur.
 
 $F_c \geq Ca_f\,L\,\Delta P_c = Ca_f\,L\,\dfrac{\rho_f}{2}\left(\left(\dfrac{D}{d_m}\right)^2 - 1\right)v_{ab}^2$
 
@@ -1705,12 +1367,17 @@ $F_c \geq Ca_f\,L\,\dfrac{\rho_f}{2}\left(\left(\dfrac{a + d_m}{d_m}\right)^2 - 
 
 $d_m \geq \dfrac{a}{\left[\dfrac{F_c}{Ca_f\,L\,\dfrac{\rho_f}{2}\,v_{ab}^2} + 1\right]^{1/2} - 1}$
 
-2
-OAF 2014 - 24
+2 OAF 2014 - 24
+
+**Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
+**Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Continuity Equation (metodo)|Continuity Equation]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.19](https://drive.google.com/file/d/1Y4as6whtZDnXJzbDvTCxZ8Yiln9dl22X/view)
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Argentina 2014 — Quesito 6" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,object/sphere,object/pipe-tube,object/gas"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Argentina 2014 — Quesito 6" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,object/sphere,object/pipe-tube,object/gas,topic/thermodynamics,topic/rotational-dynamics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -1961,409 +1628,203 @@ el Cuello
 **Topic:** [[Thermodynamics]], [[Rotational Dynamics]], [[Fluid Mechanics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Sphere (object)|Sphere]], [[Pipe/Tube (object)|Pipe/Tube]], [[Gas (object)|Gas]]
+**Objects:** [[Sphere (object)|Sphere]], [[Pipe-Tube (object)|Pipe/Tube]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.23](https://drive.google.com/file/d/1Y4as6whtZDnXJzbDvTCxZ8Yiln9dl22X/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 3
-Il Patto Bevitore.
-Il pato bevitore è un giocattolo brevettato nel 1946, in cui una figura con
-forma di pato simula bere da un bicchiere posto davanti. Questo giocattolo è un
-Una macchina termico semplice e molto intelligente.
-Il pato è fatto di vetro e consiste di due sfere collegate da un tubo
-come mostrato nella figura 1. La sfera inferiore, che simula il corpo del pato,
-contiene una sostanza volatile, la cui temperatura di ebollizione è vicina alla temperatura di
-temperatura ambiente. La sfera superiore, che simula la testa, è coperta da
-un materiale assorbente. Il pato può ruotare attorno ad un asse, che è
-appoggiato su una struttura che simula le zampe di un pato.
-Per iniziare il movimento si bagna la testa del pato con acqua, e dopo un po' di
-Qualche volta, il pato si penza a bere l'acqua dal bicchiere, poi riprende il suo
-posizione verticale. Qualche secondo dopo, il pato si inclina di nuovo verso
-bere e ripetere questo movimento finché c'è acqua nel bicchiere. In figura 1, si
-schematizza il movimento del pato.
+Problema 3 Il papero bevitore. Il papero bevitore è un giocattolo brevettato nel 1946, in cui una figura a forma di papero simula di bere da un bicchiere collocato davanti. Questo giocattolo è una macchina termica semplice e molto ingegnosa. Il papero è fatto di vetro e è costituito da due sfere collegate da un tubo, come mostrato nella figura 1. La sfera inferiore, che simula il corpo del papero, contiene una sostanza volatile la cui temperatura di ebollizione è prossima alla temperatura ambiente. La sfera superiore, che simula la testa, è ricoperta da un materiale assorbente. Il papero può ruotare attorno a un asse, il quale è sostenuto da una struttura che simula le zampe del papero. Per avviare il movimento, si bagna con acqua la testa del papero e, dopo qualche istante, il papero si inclina per bere l'acqua dal bicchiere, poi riprende la sua posizione verticale. Qualche secondo dopo, il papero si inclina di nuovo per bere e ripete questo movimento finché c'è acqua nel bicchiere. Nella figura 1 è schematizzato il movimento del papero.
 
-Figura 1. - Pato bevitore.
+Figura 1. Pato bevedor.
 
-Per capire come funziona, dobbiamo prima capire la meccanica.
-del movimento. Nella sfera inferiore (corpo) coesistono liquido e vapore della
-La sostanza stessa, quindi per una determinata temperatura si avrà una
-- una certa pressione. Nella sfera superiore (capella) c'è solo vapore di felicità
-sostanza, anche se coesistente con il liquido presente nel collo. Questo è, la
-La pressione del vapore nella testa sarà determinata dalla sua temperatura di
-Coesistenza. Se si stabilisce una piccola differenza di temperatura tra la
-la testa e il corpo della zanzara, si produrrà una differenza di pressione tra i due
-- Le prese. Per contrastare questa differenza di pressione, parte del liquido sale
-o scende per il tubo (collo della zanza) fino a che si raggiunge una situazione di
-equilibrio in cui non scorre più liquido. Questa ridistribuzione del liquido produce
-un cambiamento nella posizione del centro di massa del pato. A causa della forma in cui
-che è costruito il pato, il cambiamento nella posizione del centro di massa ha
-associato a una torsione tale da produrre l'oscillazione del pato.
-La differenza di temperatura tra la testa e il corpo del pato si stabilisce
-per l'evaporazione dell'acqua che bagna la testa del pato. Il sistema di approvvigionamento idrico
-che evapora dalla testa si ottiene con ogni inclinazione del pato per
-Beviamo.
+Per comprendere il suo funzionamento, dobbiamo prima capire la meccanica del movimento. Nella sfera inferiore (corpo) coesistono liquido e vapore della stessa sostanza, per cui, a una data temperatura, si avrà una determinata pressione. Nella sfera superiore (testa) c'è solo vapore di detta sostanza, sebbene coesista con il liquido presente nel collo. Ciò significa che la pressione del vapore nella testa sarà determinata dalla sua temperatura di coesistenza. Se si stabilisce una piccola differenza di temperatura tra la testa e il corpo dell'anatra, si produrrà una differenza di pressione tra i due compartimenti. Per contrastare questa differenza di pressione, una parte del liquido sale o scende attraverso il tubo (il collo dell'anatra) finché non si raggiunge una situazione di equilibrio in cui il liquido non fluisce più. Questa ridistribuzione del liquido produce una variazione nella posizione del centro di massa dell'anatra. A causa della forma in cui è costruita l'anatra, la variazione nella posizione del centro di massa è associata a una coppia tale da provocare l'oscillazione dell'anatra. La differenza di temperatura tra la testa e il corpo dell'anatra si stabilisce per evaporazione dell'acqua che bagna la testa dell'anatra. La fornitura di acqua che evapora dalla testa si ottiene con ogni inclinazione dell'anatra per bere.
 
-Modello
-La figura 2 mostra il nostro modello di pato bevitore.
-il pato è formato da un cubo di 6 cm sul lato e la parte superiore (capello) da
-una sfera di 4 cm di diametro. Entrambe le parti sono collegate da un tubo di 2
-diametro di 1 cm e lunghezza di 12 cm, misurata dalla parte superiore del cubo
-fino alla parte inferiore della testa.
-OAF 2014 - 25
-Il cubo contiene un liquido la cui temperatura di ebollizione è $40^\circ\text{C}$ e il cui
-la densità è $1{,}336\ \text{g cm}^{-3}$. Il resto del pato è pieno di vapore di essa.
-sostanza che riempie il corpo.
-Nel nostro modello si considera come corpo di pato la porzione di
-Cubo pieno di liquido e come collo alla parte del tubo che va dalla
-superficie del liquido contenuta nel cubo fino alla parte inferiore della
-- La testa.
-Come mostrato in figura 2, il tubo si estende verso l'interno del liquido
-Il vapore contenuto nel cubo è così isolato dal vapore contenuto
-nel resto del pato generando due recinti isolati a vapore.
-Sopra la testa, il pato ha un cappello da 80 g simulato da un cilindro da 4
-di diametro di 1 cm e altezza di 5 cm. L'asse intorno al quale il nostro pato può
-rotare è situato a 2 cm sopra il cubo ed è parallelo al piano del disegno
-(Vedi figura 2).
-Sia la massa del vetro che forma il pato che la massa del vapore
-contenuti in esso, sono dispregiati davanti alle masse del cappello e del
-liquido contenuto nel cubo.
+Modello: nella figura 2 è mostrato il nostro modello dell'anatra bevitrice. La parte inferiore dell'anatra è costituita da un cubo di 6 cm di lato, mentre la parte superiore (la testa) è costituita da una sfera di 4 cm di diametro. Entrambe le parti sono collegate da un tubo di 2 cm di diametro e di 12 cm di lunghezza, misurata dalla parte superiore del cubo fino alla parte inferiore della testa. OAF 2014 - 25 Il cubo contiene un liquido la cui temperatura di ebollizione è $40^\circ\text{C}$ e la cui densità è $1{,}336\ \text{g cm}^{-3}$. Il resto dell'anatra è pieno del vapore della stessa sostanza che riempie il corpo. Nel nostro modello, si considererà come corpo dell'anatra la porzione del cubo piena di liquido e come collo la parte del tubo che va dalla superficie del liquido contenuto nel cubo fino alla parte inferiore della testa. Come mostrato nella figura 2, il tubo si estende all'interno del liquido in modo che il vapore contenuto nel cubo sia isolato dal vapore contenuto nel resto dell'anatra, generando due compartimenti con vapore isolati. Sulla testa, l'anatra ha un cappello di 80 g simulato da un cilindro di 4 cm di diametro e 5 cm di altezza. L'asse attorno al quale la nostra anatra può ruotare è situato 2 cm sopra il cubo ed è parallelo al piano del disegno (vedi figura 2). Sia la massa del vetro che forma l'anatra sia la massa del vapore in essa contenuto sono trascurabili rispetto alle masse del cappello e del liquido contenuto nel cubo.
 
-Figura 2 Modello del Patto Bevitore.
+Figura 2. Modello dell'Anatra bevitrice.
 
-Attività
-1) Determinare la massa di liquido contenuta nel cubo (massa del corpo,
-$M_\text{cuerpo}$). Considera dispregiata la massa del vetro.
-OAF 2014 - 26
-2) La coesistenza della fase liquida e gassosa di qualsiasi sostanza si verifica a
-una pressione di equilibrio (P) e una temperatura (T) legate dall'equazione
-di Clausiuss-Clayperon (equazione 1),
+Attività 1) Determinare la massa del liquido contenuto nel cubo (Massa del corpo, $M_\text{cuerpo}$). Si consideri trascurabile la massa del vetro. OAF 2014 - 26 2) La coesistenza della fase liquida e di quella gassosa di qualsiasi sostanza si verifica a una pressione di equilibrio (P) e a una temperatura (T) legate dall'equazione di Clausius-Clapeyron (Equazione 1),
 
 $$P(T) = P_0\exp\left[-\frac{\Delta h}{R}\left(\frac{1}{T} - \frac{1}{T_b}\right)\right] \quad (1)$$
 
-dove $P_0 = 1{,}013\times10^5$ Pa, $R = 8{,}3145\ \text{J K}^{-1}\text{mol}^{-1}$ è la costante universale di
-i gas, $\Delta h = 28094{,}5\ \text{J mol}^{-1}$ è la " variazione di entalpia di vaporizzazione
-"mollar" della sostanza e $T_b$ è la sua temperatura di ebollizione in Kelvin.
+dove $P_0 = 1{,}013\times10^5$ Pa, $R = 8{,}3145\ \text{J K}^{-1}\text{mol}^{-1}$ è la costante universale dei gas, $\Delta h = 28094{,}5\ \text{J mol}^{-1}$ è la "variazione di entalpia di vaporizzazione molare" della sostanza e $T_b$ è la sua temperatura di ebollizione in kelvin.
 
-Determinazione della pressione all'interno della testa ($P_\text{cabeza}$) e del cubo ($P_\text{cubo}$) se il
-pato se encuentra inicialmente a la temperatura ambiente ($T_a$) cuyo valor es
-$25^\circ\text{C}$.
+Determinare la pressione all'interno della testa ($P_\text{cabeza}$) e del cubo ($P_\text{cubo}$) se l'anatra si trova inizialmente alla temperatura ambiente ($T_a$), il cui valore è $25^\circ\text{C}$.
 
-3) Determinazione della temperatura della testa ($T_\text{cabeza}$) se si bagna con 10 mg di
-acqua a temperatura ambiente. Supponiamo che l'umidità ambientale sia inferiore a
-100%.
+3) Determinare la temperatura della testa ($T_\text{cabeza}$) se questa si bagna con 10 mg di
+Acqua a temperatura ambiente. Si supponga che l'umidità ambientale sia inferiore al 100%.
 
-Supponiamo che tutto il calore necessario per evaporare l'acqua sia fornito dalla
-la testa e che essa abbia un specifico calore efficace $C = 47{,}5\ \text{J}\ ^\circ\text{C}^{-1}$.
+Si supponga che tutto il calore necessario per far evaporare l'acqua sia fornito dalla testa e che questa abbia un calore specifico effettivo $C = 47{,}5\ \text{J}\ ^\circ\text{C}^{-1}$.
 
-Nota: se l'umidità ambientale è inferiore al 100%, l'acqua si evapora
-senza necessità di raggiungere $100^\circ\text{C}$ (temperatura di ebollizione dell'acqua). En
-In questo caso, l'energia necessaria per evaporare un grammo di acqua è di 2257 J.
+Nota: Se l'umidità ambientale è inferiore al 100%, l'acqua evapora senza che sia necessario raggiungere i $100^\circ\text{C}$ (temperatura di ebollizione dell'acqua). In questo caso, l'energia necessaria per evaporare un grammo d'acqua è di 2257 J.
 
-4) Determinazione della nuova pressione all'interno della testa ($P'_\text{cabeza}$).
+4) Determinare la nuova pressione all'interno della testa ($P'_\text{cabeza}$).
 
-5) Determinare l'altezza ($h$) del liquido nel collo rispetto alla superficie del collo.
-liquido contenuto nel cubo, per la nuova pressione di equilibrio. Supponiamo che la
-la temperatura del corpo del pato è costante e uguale alla temperatura
-ambiente.
+5) Determinare l'altezza ($h$) del liquido nel collo, rispetto alla superficie del
+liquido contenuto nel secchio, per la nuova pressione di equilibrio. Si supponga che la temperatura del corpo dell'anatra rimanga costante e pari alla temperatura ambiente.
 
-6) Determina quanto diminuisce l'altezza del liquido nel cubo ($\Delta z$).
+6) Determinare di quanto diminuisce l'altezza del liquido nel cubo ($\Delta z$).
 
-7) Determinazione della massa di liquido contenuta nel cubo ($M'_\text{cuerpo}$) e nel collo
+7) Determinare la massa del liquido contenuto nel cubo ($M'_\text{cuerpo}$) e nel collo
 ($M_\text{cuello}$).
 
-8) Determinare la posizione iniziale del centro di massa del pato rispetto all'asse di
-rotazione quando l'intero sistema è a $T_a$.
+8) Determinare la posizione iniziale del centro di massa dell'anatra rispetto dell'asse di
+Rotazione quando l'intero sistema si trova a $T_a$.
 
-Aiuto: per un corpo a densità uniforme, il centro di massa coincide con
-il suo centro geometrico.
+Aiuto: per un corpo a densità uniforme, il centro di massa coincide con il suo centro geometrico.
 
-(a) Nella scheda mostrata nella scheda di risposta, indicare la posizione del
-centro di massa del corpo, della porzione di liquido contenuta nel collo e del
-cappello (in schema l'asse e si trova perpendicolare alla superficie
-della foglia). In tabella I, indicare le posizioni, per quanto riguarda l'asse di rotazione, di
-ogni centro di massa indicato, corrispondente al valore di massa.
+a) Nello schema mostrato nel foglio di risposta, indichi la posizione del
+centro di massa del corpo, della porzione di liquido contenuta nel collo e del cappello (nello schema, l'asse y è perpendicolare alla superficie della lamina). Nella Tabella I, indichi le posizioni, rispetto all'asse di rotazione, di ciascun centro di massa indicato, insieme al valore di massa corrispondente.
 
-b) Sulla base del punto precedente, determinare la posizione del centro di massa del
+b) Sulla base del punto precedente, determini la posizione del centro di massa del
 sistema.
 
-9) Determina il modulo ($\tau$) della torsione generata dal peso del pato se il peso del pato è
-inclinare un angolo di $5^\circ$ rispetto alla verticale. Supponiamo che l'angolo sia
-Il punto di vista della Commissione è che la situazione di
-OAF 2014 - 27
-centro di massa non cambia a causa del spostamento del liquido prodotto dalla
-inclinazione.
+9) Determina il modulo ($\tau$) della coppia generata dal peso dell'anatra se questa si
+Inclina di un angolo di $5^\circ$ rispetto alla verticale. Si supponga che l'angolo sia sufficientemente piccolo da poter considerare che la posizione del centro di massa dell'OAF 2014 - 27 non cambi a causa dello spostamento del liquido prodotto dall'inclinazione.
 
-10) Determina l'accelerazione angolare iniziale ($\gamma$) del pato quando è inclinato $5^\circ$
-rispetto alla verticale.
+10) Determina l'accelerazione angolare iniziale ($\gamma$) dell'anatra quando è inclinata di $5^\circ$
+Rispetto alla verticale.
 
-Aiuto
-Il momento di inerzia per un parallelepipedone retto rettangolare di massa M
-per un'asse come mostrato in figura 3a è:
+Aiuto Il momento d'inerzia di un parallelepipedo rettangolo retto di massa M rispetto a un asse come quello mostrato nella figura 3a è,
 
 $$I = \frac{1}{12}M(a^2 + b^2)$$
 
-Il momento di inerzia di un cilindro di massa M rispetto ad un asse come il
-il numero di persone che hanno ricevuto il permesso di trasferire il numero di persone che hanno ricevuto il permesso di trasferire il numero di persone che hanno ricevuto il permesso di trasferire il numero di persone che hanno ricevuto il permesso di trasferire il numero di persone che hanno ricevuto il permesso di trasferire il numero di persone che hanno ricevuto il permesso di trasferire il numero di persone che hanno ricevuto il permesso di trasferire il numero di persone che hanno ricevuto il permesso di trasferire il numero di persone che hanno ricevuto il permesso di trasferire il numero di persone che hanno ricevuto il permesso di trasferire il numero di persone che hanno ricevuto il numero di persone che hanno ricevuto il permesso di trasferire il numero di persone che hanno ricevuto il numero di persone che hanno ricevuto il permesso di trasferire.
+Il momento d'inerzia di un cilindro di massa M rispetto a un asse come quello mostrato nella figura 3b è,
 
 $$I = \frac{1}{12}M(3R^2 + L^2)$$
 
-Figura 3a. Parallepipedone retto rettangolare, b. Cindro di massa M
+Figura 3a. Parallelepipedo rettangolo retto, b. Cilindro di massa M
 
-Datati e costanti
-Parametro
-Valore
-Unità
-$P_0$
-$1{,}013\times10^5$
-Pa
-$\Delta h$
-28094.5
-$\text{J mol}^{-1}$
-R
-8.3145
-$\text{J K}^{-1}\text{mol}^{-1}$
-$\rho$
-1.336
-$\text{g cm}^{-3}$
-$T_b$
-40
-$^\circ\text{C}$
-C
-47.5
-$\text{J}\ ^\circ\text{C}^{-1}$
-$L_v$
-2257
-$\text{kJ kg}^{-1}$
-$c_\text{agua}$
-4.1813
-$\text{J g}^{-1}\,{}^\circ\text{C}^{-1}$
-g
-9.8
-$\text{m s}^{-2}$
-$T_a$
-25
-$^\circ\text{C}$
-$m_\text{agua}$
-10
-mg
-m
-80
-g
-OAF 2014 - 28
-Problema numero tre: il pato bevitore. (NIVEL 2)
-Pagina delle risposte
-Esprimere tutte le risposte nel sistema MKS
+Dati e costanti Parametro Valore Unità $P_0$ $1{,}013\times10^5$ Pa $\Delta h$ 28094.5 $\text{J mol}^{-1}$ R 8.3145 $\text{J K}^{-1}\text{mol}^{-1}$ $\rho$ 1.336 $\text{g cm}^{-3}$ $T_b$ 40 $^\circ\text{C}$ C 47.5 $\text{J}\ ^\circ\text{C}^{-1}$ $L_v$ 2257 $\text{kJ kg}^{-1}$ $c_\text{agua}$ 4.1813 $\text{J g}^{-1}\,{}^\circ\text{C}^{-1}$ g 9.8 $\text{m s}^{-2}$ $T_a$ 25 $^\circ\text{C}$ $m_\text{agua}$ 10 mg m 80 g OAF 2014 - 28 Problema n. 3: L'Anatra bevitrice. (LIVELLO 2) Foglio delle risposte Esprima tutte le risposte nel sistema MKS
 
-Punteggio
-1)
-$M_\text{cuerpo} =$
+Punteggio 1) $M_\text{cuerpo} =$
 
-2)
-$P_\text{cubo} =$
+2) $P_\text{cubo} =$
 
- $P_\text{cabeza} =$
+$P_\text{cabeza} =$
 
-3)
-$T_\text{cabeza} =$
+3) $T_\text{cabeza} =$
 
-4)
-$P'_\text{cabeza} =$
+4) $P'_\text{cabeza} =$
 
-5)
-$h =$
+5) $h =$
 
-6)
-$\Delta z =$
+6) $\Delta z =$
 
-7)
-$M_\text{cuello} =$
+7) $M_\text{cuello} =$
 
- $M'_\text{cuerpo} =$
+$M'_\text{cuerpo} =$
 
-8a)
-Punteggio
-OAF 2014 - 29
-Tabella I
-Posizione del centro di massa
-Massa
+8a) Punteggio OAF 2014 - 29 Tabella I Posizione del centro di massa Massa
 
-x
-y
-z
+x y z
 
-Cappello
+Cappello messicano
 
 Corpo
 
-L'acqua
-contenuto in
-Il Collo
+Liquido contenuto nel collo
 
 8b) $x_\text{CM} =$
 
- $y_\text{CM} =$
+$y_\text{CM} =$
 
- $z_\text{CM} =$
+$z_\text{CM} =$
 
 9)
 
 **Topic:** [[Thermodynamics]], [[Rotational Dynamics]], [[Fluid Mechanics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Sphere (object)|Sphere]], [[Pipe/Tube (object)|Pipe/Tube]], [[Gas (object)|Gas]]
+**Objects:** [[Sphere (object)|Sphere]], [[Pipe-Tube (object)|Pipe/Tube]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.23](https://drive.google.com/file/d/1Y4as6whtZDnXJzbDvTCxZ8Yiln9dl22X/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 3
-The drinking duck.
-The drinking duck is a toy, patented in 1946, in which a figure shaped like a duck simulates drinking from a glass placed in front of it. This toy is a simple and very ingenious heat engine.
-The duck is made of glass and consists of two spheres connected by a tube as shown in figure 1. The lower sphere, which simulates the duck's body, contains a volatile substance, whose boiling temperature is close to room temperature. The upper sphere, which simulates the head, is covered with an absorbent material. The duck can rotate around an axis, which is supported on a structure that simulates the duck's legs.
-To start the movement, the duck's head is wetted with water, and after a few moments, the duck tilts to drink water from the glass, then returns to its vertical position. A few seconds later, the duck tilts again to drink and repeats this movement as long as there is water in the glass. Figure 1 schematically shows the duck's movement.
+Problem 3 The Drinking Duck. The Drinking Duck is a toy patented in 1946; in it, a duck-shaped figure simulates drinking from a glass placed in front. This toy is a simple and very ingenious heat engine. The duck is made of glass and consists of two spheres connected by a tube, as shown in Figure 1. The lower sphere, which simulates the duck's body, contains a volatile substance whose boiling point is close to room temperature. The upper sphere, which simulates the head, is covered with an absorbent material. The duck can rotate about an axis that rests on a structure simulating the duck's legs. To start the motion, the duck's head is wetted with water; after a few moments, the duck tilts to drink water from the glass and then returns to its upright position. A few seconds later, the duck tilts again to drink and repeats this motion as long as there is water in the glass. Figure 1 schematically illustrates the duck's motion.
 
-Figure 1. Drinking duck.
+Figure 1. Drinking Duck.
 
-To understand how it works, we first have to understand the mechanics of the motion. In the lower sphere (body), liquid and vapor of the same substance coexist, so for a given temperature there will be a determined pressure. In the upper sphere (head) there is only vapor of that substance, although coexisting with the liquid present in the neck. That is, the vapor pressure in the head will be determined by its coexistence temperature. If a small temperature difference is established between the head and the body of the duck, a pressure difference will be produced between the two chambers. To counteract this pressure difference, part of the liquid rises or descends through the tube (the duck's neck) until an equilibrium situation is reached in which no more liquid flows. This redistribution of liquid produces a change in the position of the duck's center of mass. Due to the way the duck is built, the change in the position of the center of mass has an associated torque such that it produces the oscillation of the duck.
-The temperature difference between the head and the body of the duck is established by the evaporation of the water that wets the duck's head. The supply of water that evaporates from the head is achieved with each tilt of the duck to drink.
+To understand how it works, we first have to understand the mechanics of motion. In the lower sphere (the body), liquid and vapor of the same substance coexist; therefore, at a given temperature, a particular pressure will prevail. In the upper sphere (the head), there is only vapor of that substance, although it coexists with the liquid present in the neck. That is, the vapor pressure in the head will be determined by its coexistence temperature. If a small temperature difference is established between the head and the body of the duck, a pressure difference will arise between the two chambers. To counteract this pressure difference, part of the liquid rises or falls through the tube (the duck's neck) until an equilibrium condition is reached in which no more liquid flows. This redistribution of liquid causes a change in the position of the duck's center of mass. Due to the way the duck is constructed, the change in the position of the center of mass is associated with a torque that causes the duck to oscillate. The temperature difference between the head and the body of the duck is established by the evaporation of the water that wets the duck's head. The supply of water that evaporates from the head is provided by each time the duck tilts its head to drink.
 
-Model
-Figure 2 shows our model of the drinking duck. The lower part of the duck consists of a cube with a side of 6 cm, and the upper part (head) consists of a sphere with a diameter of 4 cm. Both parts are connected by a tube with a diameter of 2 cm and a length of 12 cm, measured from the upper part of the cube to the lower part of the head.
-OAF 2014 - 25
-The cube contains a liquid whose boiling temperature is $40^\circ\text{C}$ and whose density is $1{,}336\ \text{g cm}^{-3}$. The rest of the duck is filled with the vapor of the same substance that fills the body.
-In our model, the body of the duck will be considered to be the portion of the cube filled with liquid, and the neck will be considered to be the part of the tube that goes from the surface of the liquid contained in the cube to the lower part of the head.
-As shown in Figure 2, the tube extends into the interior of the liquid so that the vapor contained in the cube is isolated from the vapor contained in the rest of the duck, generating two chambers with isolated vapor.
-On the head, the duck has a hat of 80 g simulated by a cylinder with a diameter of 4 cm and a height of 5 cm. The axis around which our duck can rotate is located 2 cm above the cube and is parallel to the plane of the drawing (see Figure 2).
-Both the mass of the glass that forms the duck and the mass of vapor contained in it are negligible compared with the masses of the hat and of the liquid contained in the cube.
+In Figure 2, our model of the drinking duck is shown. The lower part of the duck consists of a cube with sides 6 cm long, and the upper part (the head) consists of a sphere with a diameter of 4 cm. The two parts are connected by a tube 2 cm in diameter and 12 cm long, measured from the top of the cube to the bottom of the head. OAF 2014 - 25 The cube contains a liquid whose boiling temperature is $40^\circ\text{C}$ and whose density is $1{,}336\ \text{g cm}^{-3}$. The rest of the duck is filled with vapor of the same substance that fills the body. In our model, the portion of the cube filled with liquid will be considered the body of the duck, and the part of the tube extending from the surface of the liquid contained in the cube to the bottom of the head will be considered the neck. As shown in Figure 2, the tube extends into the liquid so that the vapor contained in the cube is isolated from the vapor contained in the rest of the duck, creating two isolated vapor compartments. On top of the head, the duck has a hat weighing 80 g, simulated by a cylinder 4 cm in diameter and 5 cm high. The axis about which our duck can rotate is located 2 cm above the cube and is parallel to the plane of the drawing (see Figure 2). Both the mass of the glass that forms the duck and the mass of vapor contained within it are negligible compared with the masses of the hat and of the liquid contained in the cube.
 
-Figure 2. Model of the drinking duck.
+Figure 2. Model of the Drinking Duck.
 
-Activities
-1) Determine the mass of liquid contained in the cube (Mass of the body,
-$M_\text{cuerpo}$). Consider the mass of the glass negligible.
-OAF 2014 - 26
-2) The coexistence of the liquid and gaseous phase of any substance occurs at an equilibrium pressure (P) and at a temperature (T) linked by the Clausius-Clapeyron equation (Equation 1),
+Activities 1) Determine the mass of the liquid contained in the cube (Mass of the body, $M_\text{cuerpo}$). Consider the mass of the glass to be negligible. OAF 2014 - 26 2) The coexistence of the liquid and gas phases of any substance occurs at an equilibrium pressure (P) and a temperature (T) related by the Clausius-Clapeyron equation (Equation 1),
 
 $$P(T) = P_0\exp\left[-\frac{\Delta h}{R}\left(\frac{1}{T} - \frac{1}{T_b}\right)\right] \quad (1)$$
 
-where $P_0 = 1{,}013\times10^5$ Pa, $R = 8{,}3145\ \text{J K}^{-1}\text{mol}^{-1}$ is the universal gas constant, $\Delta h = 28094{,}5\ \text{J mol}^{-1}$ is the "molar enthalpy of vaporization change" of the substance and $T_b$ is its boiling temperature in Kelvin.
+where $P_0 = 1{,}013\times10^5$ Pa, $R = 8{,}3145\ \text{J K}^{-1}\text{mol}^{-1}$ is the universal gas constant, $\Delta h = 28094{,}5\ \text{J mol}^{-1}$ is the "molar enthalpy of vaporization" of the substance, and $T_b$ is its boiling temperature in Kelvin.
 
-Determine the pressure inside the head ($P_\text{cabeza}$) and of the cube ($P_\text{cubo}$) if the duck is initially at room temperature ($T_a$) whose value is
-$25^\circ\text{C}$.
+Determine the pressure inside the head ($P_\text{cabeza}$) and inside the cube ($P_\text{cubo}$) if the duck is initially at room temperature ($T_a$), whose value is $25^\circ\text{C}$.
 
-3) Determine the temperature of the head ($T_\text{cabeza}$) if it is wetted with 10 mg of water at room temperature. Assume that the ambient humidity is less than
-100%.
+3) Determine the temperature of the head ($T_\text{cabeza}$) if it gets wet with 10 mg of
+Water at room temperature. Assume that the ambient humidity is less than 100%.
 
-Assume that all the heat necessary to evaporate the water is provided by the head and that the head has an effective specific heat $C = 47{,}5\ \text{J}\ ^\circ\text{C}^{-1}$.
+Suppose that all the heat required to evaporate the water is supplied by the head, and that the head has an effective specific heat of $C = 47{,}5\ \text{J}\ ^\circ\text{C}^{-1}$.
 
-Note: In case the ambient humidity is less than 100%, the water evaporates without needing to reach the $100^\circ\text{C}$ (boiling temperature of water). In this case, the energy necessary to evaporate one gram of water is 2257 J.
+Note: If the ambient humidity is less than 100%, water evaporates without the need to reach $100^\circ\text{C}$ (the boiling point of water). In this case, the energy required to evaporate one gram of water is 2257 J.
 
 4) Determine the new pressure inside the head ($P'_\text{cabeza}$).
 
-5) Determine the height ($h$) of the liquid in the neck, relative to the surface of the liquid contained in the bucket, for the new equilibrium pressure. Assume that the temperature of the duck's body remains constant and equal to the ambient temperature.
+5) Determine the height ($h$) of the liquid in the neck, relative to the surface of the
+Liquid contained in the cube, for the new equilibrium pressure. Assume that the temperature of the duck's body remains constant and equal to the ambient temperature.
 
-6) Determine by how much the height of the liquid in the bucket decreases ($\Delta z$).
+6) Determine by how much the height of the liquid in the cube decreases ($\Delta z$).
 
-7) Determine the mass of liquid contained in the bucket ($M'_\text{cuerpo}$) and in the neck ($M_\text{cuello}$).
+7) Determine the mass of the liquid contained in the cube ($M'_\text{cuerpo}$) and in the neck
+($M_\text{cuello}$).
 
-8) Determine the initial position of the duck's center of mass relative to the axis of rotation when the entire system is at $T_a$.
+8) Determine the initial position of the duck's center of mass relative to the axis of
+Rotation when the entire system is at $T_a$.
 
-Hint: For a body with uniform density, the center of mass coincides with its geometric center.
+Help: For a body with uniform density, the center of mass coincides with its geometric center.
 
-a) In the diagram shown on the answer sheet, indicate the position of the center of mass of the body, of the portion of liquid contained in the neck, and of the hat (in the diagram the y-axis is perpendicular to the surface of the sheet). In Table I, indicate the positions, relative to the axis of rotation, of each indicated center of mass together with the corresponding mass value.
+a) In the diagram shown on the answer sheet, indicate the position of the
+Center of mass of the body, of the portion of liquid contained in the neck, and of the hat (in the diagram, the y-axis is perpendicular to the surface of the leaf). In Table I, indicate, relative to the axis of rotation, the positions of each specified center of mass together with the corresponding mass value.
 
-b) Based on the previous point, determine the position of the center of mass of the system.
+b) Based on the preceding point, determine the position of the center of mass of the
+system.
 
-9) Determine the magnitude ($\tau$) of the torque generated by the weight of the duck if it tilts an angle of $5^\circ$ with respect to the vertical. Assume that the angle is small enough that the position of the
-OAF 2014 - 27 center of mass can be considered unchanged due to the displacement of the liquid produced by the tilt.
+9) Determine the magnitude ($\tau$) of the torque generated by the weight of the duck if the latter is
+It is inclined at an angle of $5^\circ$ relative to the vertical. Assume that the angle is small enough that the position of the center of mass of OAF 2014 - 27 can be considered unchanged due to the displacement of the liquid caused by the inclination.
 
-10) Determine the initial angular acceleration ($\gamma$) of the duck when it is tilted $5^\circ$ with respect to the vertical.
+10) Determine the initial angular acceleration ($\gamma$) of the duck when it is tilted $5^\circ$
+with respect to the vertical.
 
-Help
-The moment of inertia for a right rectangular parallelepiped of mass M about an axis like the one shown in figure 3a is,
+Help: The moment of inertia of a right rectangular parallelepiped of mass M about an axis such as the one shown in Figure 3a is,
 
 $$I = \frac{1}{12}M(a^2 + b^2)$$
 
-The moment of inertia of a cylinder of mass M about an axis like the one shown in figure 3b is,
+The moment of inertia of a cylinder of mass M about an axis such as the one shown in Figure 3b is,
 
 $$I = \frac{1}{12}M(3R^2 + L^2)$$
 
 Figure 3a. Right rectangular parallelepiped, b. Cylinder of mass M
 
-Data and constants
-Parameter
-Value
-Unit
-$P_0$
-$1{,}013\times10^5$
-Pa
-$\Delta h$
-28094.5
-$\text{J mol}^{-1}$
-R
-8.3145
-$\text{J K}^{-1}\text{mol}^{-1}$
-$\rho$
-1.336
-$\text{g cm}^{-3}$
-$T_b$
-40
-$^\circ\text{C}$
-C
-47.5
-$\text{J}\ ^\circ\text{C}^{-1}$
-$L_v$
-2257
-$\text{kJ kg}^{-1}$
-$c_\text{agua}$
-4.1813
-$\text{J g}^{-1}\,{}^\circ\text{C}^{-1}$ g
-9.8
-$\text{m s}^{-2}$
-$T_a$
-25
-$^\circ\text{C}$
-$m_\text{agua}$
-10 mg m
-80 g
-OAF 2014 - 28
-Problem No. 3: The drinking duck. (LEVEL 2)
-Answer Sheet
-Express all answers in the MKS system
+Data and constants Parameter Value Unit $P_0$ $1{,}013\times10^5$ Pa $\Delta h$ 28094.5 $\text{J mol}^{-1}$ R 8.3145 $\text{J K}^{-1}\text{mol}^{-1}$ $\rho$ 1.336 $\text{g cm}^{-3}$ $T_b$ 40 $^\circ\text{C}$ C 47.5 $\text{J}\ ^\circ\text{C}^{-1}$ $L_v$ 2257 $\text{kJ kg}^{-1}$ $c_\text{agua}$ 4.1813 $\text{J g}^{-1}\,{}^\circ\text{C}^{-1}$ g 9.8 $\text{m s}^{-2}$ $T_a$ 25 $^\circ\text{C}$ $m_\text{agua}$ 10 mg m 80 g OAF 2014 - 28 Problem No. 3: The Drinking Duck. (2ND LEVEL) Answer Sheet Express all answers in the MKS system
 
-Score
-1)
-$M_\text{cuerpo} =$
+Score 1) $M_\text{cuerpo} =$
 
-2)
-$P_\text{cubo} =$
+2) $P_\text{cubo} =$
 
- $P_\text{cabeza} =$
+$P_\text{cabeza} =$
 
-3)
-$T_\text{cabeza} =$
+3) $T_\text{cabeza} =$
 
-4)
-$P'_\text{cabeza} =$
+4) $P'_\text{cabeza} =$
 
-5)
-$h =$
+5) $h =$
 
-6)
-$\Delta z =$
+6) $\Delta z =$
 
-7)
-$M_\text{cuello} =$
+7) $M_\text{cuello} =$
 
- $M'_\text{cuerpo} =$
+$M'_\text{cuerpo} =$
 
-8a)
-Score
-OAF 2014 - 29
-Table I
-Position of the Center of Mass
-Mass
+8a) OAF 2014 Score - 29 Table I Position of the Center of Mass Mass
 
 x y z
 
@@ -2375,8 +1836,14 @@ Liquid contained in the Neck
 
 8b) $x_\text{CM} =$
 
- $y_\text{CM} =$
+$y_\text{CM} =$
 
- $z_\text{CM} =$
+$z_\text{CM} =$
 
 9)
+
+**Topic:** [[Thermodynamics]], [[Rotational Dynamics]], [[Fluid Mechanics]]
+**Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Sphere (object)|Sphere]], [[Pipe-Tube (object)|Pipe/Tube]], [[Gas (object)|Gas]]
+**Fonte:** [Testo (PDF) — p.23](https://drive.google.com/file/d/1Y4as6whtZDnXJzbDvTCxZ8Yiln9dl22X/view)

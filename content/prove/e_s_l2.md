@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Nordic-Baltic · Soluzioni — Quesito 1" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Meccanica,object/rope-string,object/block"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Nordic-Baltic · Soluzioni — Quesito 1" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Meccanica,object/rope-string,object/block,topic/elasticity-e-materials,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -38,7 +38,7 @@ Fibers made of elastic rubber can be stretched to lengths $l$, much longer than 
 **Topic:** [[Elasticity & Materials]], [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Hooke's Law (metodo)|Hooke's Law]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Block (object)|Block]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1eK_HrySXA8SdAAEHuDoPEy4RUssL9IHY/view)
 
 
@@ -56,19 +56,19 @@ Le fibre in gomma elastica possono essere estese fino a lunghezze $l$, molto pi�
 
 4) Supponiamo che un piccolo corpo sia fissato ad una estremità della fibra e il sistema sia messo in rotazione attorno all'altra estremità della fibra. In caso di movimento circolare del corpo, esprimere la lunghezza della fibra $l$ tramite $l_0$, $S_0$, $E_0$ e l'energia cinetica del corpo $K$ (la energia cinetica della fibra e della gravità possono essere trascurate). 1, 5 punti)
 
-5) Analizziamo un moto leggermente non circolare del corpo. Descriviamo il moto del sistema mediante la variazione della lunghezza della fibra $r(t) = l(t) - l(0)$, la velocità radiale $v_r(t)$ e tangenziale $v_t(t)$ del corpo (le componenti rispettivamente parallele e perpendicolari alla fibra). I valori iniziali di tali grandezze sono indicati come $L \equiv l(0)$, $V_r \equiv v_r(0)$ e $V_t \equiv v_t(0)$. I valori $L$ e $V_t$ sono scelti in modo che, se la velocità radiale iniziale fosse nulla, il moto sia circolare. Scrivete due equazioni indipendenti che mettano in relazione tra loro $r(t)$, $v_r(t)$ e $v_t(t)$ (utilizzando anche la massa del corpo $m$, insieme ai parametri $L$, $V_r$, $V_t$, $l_0$, $S_0$, $E_0$). 3,5 punti)
+5) Analizziamo un movimento leggermente non circolare del corpo. Descriviamo il movimento del sistema con il cambiamento di lunghezza della fibra $r(t) = l(t) - l(0)$, la velocità radial $v_r(t)$ e tangenziale $v_t(t)$ del corpo (le componenti rispettivamente parallele e perpendicolari alla fibra). I valori iniziali di tali quantità sono designati come $L \equiv l(0)$, $V_r \equiv v_r(0)$ e $V_t \equiv v_t(0)$. I valori $L$ e $V_t$ sono scelti in modo che se la velocità radial iniziale fosse zero, il movimento sia circolare. Write down two independent equations relating $r(t)$, $v_r(t)$, and $v_t(t)$ to each other (using also the mass of the body $m$, together with the parameters $L$, $V_r$, $V_t$, $l_0$, $S_0$, $E_0$). 3,5 punti)
 
 6) Trovare la relazione tra $r(t)$ e $v_r(t)$ (contiene anche i parametri $m$, $L$, $V_r$, $V_t$, $l_0$, $S_0$, $E_0$) supponendo che $|r| \ll L$, e trovare il periodo $T$ di piccole oscillazioni di $r(t)$. Semplificare l'espressione di $T$ per $L \gg l_0$ (3 punti).
 
 **Topic:** [[Elasticity & Materials]], [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Hooke's Law (metodo)|Hooke's Law]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Block (object)|Block]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1eK_HrySXA8SdAAEHuDoPEy4RUssL9IHY/view)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Nordic-Baltic · Soluzioni — Quesito 2" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Meccanica,object/planet,object/star"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Nordic-Baltic · Soluzioni — Quesito 2" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Meccanica,object/planet,object/star,topic/gravitation,topic/astrophysics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -121,7 +121,7 @@ Due pianeti si muovono in orbite circolari intorno a una stella di massa $M = 2.
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Nordic-Baltic · Soluzioni — Quesito 3" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Meccanica,object/lens"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Nordic-Baltic · Soluzioni — Quesito 3" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Meccanica,object/lens,topic/geometric-optics,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -170,7 +170,7 @@ Due pianeti si muovono in orbite circolari intorno a una stella di massa $M = 2.
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Nordic-Baltic · Soluzioni — Quesito 4" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Meccanica"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Nordic-Baltic · Soluzioni — Quesito 4" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Meccanica,topic/wave-optics,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -209,10 +209,11 @@ Una piastra di vetro spessa è rivestita da un sottile film trasparente. Lo spet
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1eK_HrySXA8SdAAEHuDoPEy4RUssL9IHY/view)
+**Risposta:** **50 µm**
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Nordic-Baltic · Soluzioni — Quesito 5" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Meccanica,object/cylinder"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Nordic-Baltic · Soluzioni — Quesito 5" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Meccanica,object/cylinder,topic/rigid-body-statics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -265,7 +266,7 @@ Un'ellisse di quarto ordine è definita con l'equazione $\dfrac{x^4}{a^4} + \dfr
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Nordic-Baltic · Soluzioni — Quesito 6" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Meccanica,object/magnet,object/sphere"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Nordic-Baltic · Soluzioni — Quesito 6" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Meccanica,object/magnet,object/sphere,topic/magnetism,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -326,7 +327,7 @@ Alcuni tipi di giocattoli magnetici sono costituiti da sfere ferromagnetiche e m
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Nordic-Baltic · Soluzioni — Quesito 7" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Meccanica,object/pipe-tube,object/gas"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="Nordic-Baltic · Soluzioni — Quesito 7" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Meccanica,object/pipe-tube,object/gas,topic/thermodynamics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -354,7 +355,7 @@ Consider a passive cooling system. Cold air (at normal conditions: $p_0 = 10^5$ 
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Bernoulli's Equation (metodo)|Bernoulli's Equation]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Gas (object)|Gas]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1eK_HrySXA8SdAAEHuDoPEy4RUssL9IHY/view)
 
 
@@ -382,12 +383,12 @@ Considerate un sistema di raffreddamento passivo. L'aria fredda (a condizioni no
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Bernoulli's Equation (metodo)|Bernoulli's Equation]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Gas (object)|Gas]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1eK_HrySXA8SdAAEHuDoPEy4RUssL9IHY/view)
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="Nordic-Baltic · Soluzioni — Quesito 8" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Meccanica,object/wire"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="Nordic-Baltic · Soluzioni — Quesito 8" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Meccanica,object/wire,topic/magnetism,topic/electromagnetic-induction"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -430,3 +431,4 @@ Si consideri un ciclo rettangolare di filo con dimensioni $a = 0.03$ m e $b = 1.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1eK_HrySXA8SdAAEHuDoPEy4RUssL9IHY/view)
+**Risposta:** **280 µWb**

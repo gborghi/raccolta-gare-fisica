@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2006 · Fase 3 · 1ª e 2ª serie — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/cylinder"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2006 · Fase 3 · 1ª e 2ª serie — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/cylinder,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -41,18 +41,9 @@ cilindro igual a $2{,}00.10^{-4}\ \text{m}^2$ e comprimento $L=8{,}00.10^{-2}\ \
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 01) Due recipienti contengono acqua e sono conservati, uno di essi è
-la temperatura $\theta_A=100\ ^\circ\text{C}$ e l'altra $\theta_B=$ $0\ ^\circ\text{C}$. Il calore passa da un
-per l'altro mediante la connessione stabilita da una pezzo
-cilindrica, termicamente isolata dall'ambiente tra i recipienti,
-costituito da due parti massicce e geometricamente uguali, una di
-argento "A" e l'altro di alluminio "B", uniti come indicato. Con la concessione
-che il coefficiente di conducibilità termico dell'argento sia
-$K_A=400\ \text{W.m}^{-1}.^\circ\text{C}^{-1}$ e $K_B=200\ \text{W.m}^{-1}.^\circ\text{C}^{-1}$ di alluminio, e che ciascuna
-una delle parti ha un'area S di sezione perpendicolare all'asse del
-cilindro di $2{,}00.10^{-4}\ \text{m}^2$ e lunghezza $L=8{,}00.10^{-2}\ \text{m}$, calcola:
-- **A.** il valore di temperatura $\theta_J$ della giunzione tra A e B.
-- **B.** la quantità di energia E, in joules, che attraversa le parti in 1 secondo.
+Domanda 01) Due recipienti contengono acqua e vengono mantenuti, uno alla temperatura $\theta_A=100\ ^\circ\text{C}$ e l'altro a $\theta_B=$ $0\ ^\circ\text{C}$. Il calore passa da uno all'altro tramite il collegamento stabilito da un pezzo cilindrico, termicamente isolato dall'ambiente, posto tra i recipienti; tale pezzo è formato da due parti massicce e geometricamente uguali, una di argento "A" e l'altra di alluminio "B", unite come indicato. Supponendo che il coefficiente di conducibilità termica dell'argento sia $K_A=400\ \text{W.m}^{-1}.^\circ\text{C}^{-1}$ e quello dell'alluminio $K_B=200\ \text{W.m}^{-1}.^\circ\text{C}^{-1}$, e che ciascuna delle parti abbia un'area S della sezione perpendicolare all'asse del cilindro pari a $2{,}00.10^{-4}\ \text{m}^2$ e una lunghezza $L=8{,}00.10^{-2}\ \text{m}$, calcola:
+- **A.** il valore della temperatura $\theta_J$ al giunto tra A e B.
+- **B.** la quantità di energia E, in joule, che attraversa i pezzi in 1 secondo.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
@@ -62,18 +53,9 @@ cilindro di $2{,}00.10^{-4}\ \text{m}^2$ e lunghezza $L=8{,}00.10^{-2}\ \text{m}
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 01) Two containers contain water and are kept, one of them
-at $\theta_A=100\ ^\circ\text{C}$ and the other, $\theta_B=$ $0\ ^\circ\text{C}$. The heat goes from one
-to the other by the connection established by a piece
-a cylindrical, heat-insulated environment between the containers,
-consisting of two equal parts, one of which is a solid and one of which is geometrically equal
-silver 'A' and aluminium 'B' joined as indicated. Admitting
-the coefficient of thermal conductivity of silver is
-$K_A=400\ \text{W.m}^{-1}.^\circ\text{C}^{-1}$ and aluminium $K_B=200\ \text{W.m}^{-1}.^\circ\text{C}^{-1}$ and that each
-one of the parts has a section S area perpendicular to the axis of the
-cilindro igual a $2{,}00.10^{-4}\ \text{m}^2$ e comprimento $L=8{,}00.10^{-2}\ \text{m}$, calcule:
-- **A** the temperature value $\theta_J$ of the junction between A and B.
-- **B** the amount of energy E, in joules, that passes through the pieces in 1 second.
+Question 01) Two containers hold water and are maintained, one at temperature $\theta_A=100\ ^\circ\text{C}$ and the other at $\theta_B=$ $0\ ^\circ\text{C}$. Heat passes from one to the other through the connection established by a cylindrical piece, thermally insulated from the surroundings, situated between the containers; the piece consists of two solid, geometrically identical parts, one of silver "A" and the other of aluminum "B", joined as indicated. Assuming that the thermal conductivity coefficient of silver is $K_A=400\ \text{W.m}^{-1}.^\circ\text{C}^{-1}$ and that of aluminum is $K_B=200\ \text{W.m}^{-1}.^\circ\text{C}^{-1}$, and that each of the parts has a cross-sectional area S perpendicular to the cylinder's axis equal to $2{,}00.10^{-4}\ \text{m}^2$ and a length $L=8{,}00.10^{-2}\ \text{m}$, calculate:
+- **A.** The value of the temperature $\theta_J$ at the junction between A and B.
+- **B.** the amount of energy E, in joules, that passes through the parts in 1 second.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
@@ -83,7 +65,7 @@ cilindro igual a $2{,}00.10^{-4}\ \text{m}^2$ e comprimento $L=8{,}00.10^{-2}\ \
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2006 · Fase 3 · 1ª e 2ª serie — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/lens"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2006 · Fase 3 · 1ª e 2ª serie — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/lens,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -111,18 +93,11 @@ natureza, o tamanho e a orientação referente à lâmpada.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 02) Due obiettivi L1 e L2 sono disposti
-L'axial di una luce che attraversa L2 è
-lo stesso che ha attraversato L1. Una lampada è
-12 cm di fronte a L1, lente convergente
-con distanza focale $f_1=8\ \text{cm}$. L'obiettivo L2 è a 18 cm
-di L1 ed è un'ottica divergente a distanza focale
-$f_2=4\ \text{cm}$. In queste condizioni:
-a) determinare la distanza dalla lampada
-che servirà di oggetto per l'obiettivo L2. Descrivi la sua natura, dimensione e orientamento
-relativa alla lampada.
-b) determina la distanza dalla lampada da cui si trova l'immagine L2. Descrivi il tuo
-la natura, la dimensione e l'orientamento della lampada.
+Domanda 02) Due lenti L1 e L2 sono disposte assialmente in modo tale che la luce che attraversa L2 sia la stessa che ha attraversato L1. Una lampada è posizionata a 12 cm davanti a L1, una lente convergente con distanza focale $f_1=8\ \text{cm}$. La lente L2 si trova a 18 cm da L1 ed è una lente divergente con distanza focale $f_2=4\ \text{cm}$. In queste condizioni:
+a) determina a che distanza dalla lampada si trova
+Ciò che servirà da oggetto per la lente L2. Descriva la sua natura, le dimensioni e l'orientamento rispetto alla lampada.
+b) determina a che distanza dalla lampada si trova l'immagine formata da L2. Descrivi la tua
+natura, le dimensioni e l'orientamento relativi alla lampada.
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Ray Tracing (metodo)|Ray Tracing]], [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]]
@@ -132,18 +107,11 @@ la natura, la dimensione e l'orientamento della lampada.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 02) Two L1 and L2 lenses are available
-Axially so that the light passing through L2 is
-Same one that went through L1. A lamp is
-positioned 12 cm ahead of L1, convergent lens
-with focal length $f_1=8\ \text{cm}$. L2 lens is 18cm.
-L1 and is a divergent lens with focal length
-$f_2=4\ \text{cm}$. Under these conditions:
-(a) determine the distance from the lamp
-which will serve as the object for the L2 lens. Describe its nature, size and orientation
-relating to the lamp.
-(b) determine the distance from the lamp to which the L2 image is located. Describe your
-the nature, size and orientation of the lamp.
+Question 02) Two lenses, L1 and L2, are arranged axially such that the light passing through L2 is the same as the light that passed through L1. A lamp is positioned 12 cm in front of L1, a converging lens with focal length $f_1=8\ \text{cm}$. Lens L2 is 18 cm from L1 and is a diverging lens with focal length $f_2=4\ \text{cm}$. Under these conditions:
+a) determine how far it is from the lamp
+What will serve as the object for lens L2. Describe its nature, size, and orientation relative to the lamp.
+b) determine the distance from the lamp at which the image formed by L2 is located. Describe its
+Nature, size, and orientation relating to the lamp.
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Ray Tracing (metodo)|Ray Tracing]], [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]]
@@ -153,7 +121,7 @@ the nature, size and orientation of the lamp.
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2006 · Fase 3 · 1ª e 2ª serie — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/block,object/spring"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2006 · Fase 3 · 1ª e 2ª serie — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/block,object/spring,topic/oscillations-e-waves,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -179,16 +147,9 @@ Considerando as massas das molas desprezíveis:
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 03) Un blocco di massa di 1,00 kg è
-Appiccicato alle estremità di due spruzze, secondo:
-mostra la figura. Le molle sono identiche e hanno
-la costante elastica $k=50{,}0\ \text{N/m}$. - Si allontana il blocco
-10 cm a destra della posizione di equilibrio. Da questa parte
-($x_o=10{,}0\ \text{cm}$) il blocco è abbandonato nel
-instante $t_o=0\ \text{s}$, passando a oscilar livremente graças à inexistência de forças dissipativas.
-Considerando le masse delle scarse sorgenti:
-- **A.** determina la massima accelerazione a cui il blocco è sottoposto.
-- **B.** calcola il valore dell'energia cinetica del blocco quando esso passa dalla posizione $x=4{,}00\ \text{cm}$.
+Domanda 03) Un blocco di massa pari a 1,00 kg è fissato, alle estremità, a due molle, come mostrato nella figura. Le molle sono identiche e hanno costante elastica $k=50{,}0\ \text{N/m}$. Si allontana il blocco di 10,0 cm verso destra rispetto alla posizione di equilibrio. Da questa posizione ($x_o=10{,}0\ \text{cm}$) il blocco viene lasciato andare all'istante $t_o=0\ \text{s}$, iniziando a oscillare liberamente grazie all'assenza di forze dissipative. Considerando trascurabili le masse delle molle:
+- **A.** determinare la massima accelerazione a cui è sottoposto il blocco.
+- **B.** Calcola il valore dell'energia cinetica del blocco quando questo passa per la posizione $x=4{,}00\ \text{cm}$.
 
 **Topic:** [[Oscillations & Waves]], [[Conservation of Energy]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Hooke's Law (metodo)|Hooke's Law]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -198,16 +159,9 @@ Considerando le masse delle scarse sorgenti:
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 03) A block of mass equal to 1,00 kg is
-attached to the ends of two springs, as follows:
-Show me the figure. The springs are identical and have
-constante elástica $k=50{,}0\ \text{N/m}$. Move the block away
-10 cm to the right of the equilibrium position. From this
-position ($x_o=10{,}0\ \text{cm}$) the block is abandoned on
-The resulting pressure is measured at the moment of $t_o=0\ \text{s}$, which freely oscillates due to the absence of dissipative forces.
-Considering the masses of the despicable springs:
-- **A** determines the maximum acceleration to which the block is subjected.
-- **B.** calculates the kinetic energy value of the block when it passes the position $x=4{,}00\ \text{cm}$.
+Question 03) A block with a mass of 1.00 kg is attached at the ends to two springs, as shown in the figure. The springs are identical and have a spring constant of $k=50{,}0\ \text{N/m}$. The block is displaced 10.0 cm to the right of the equilibrium position. From this position ($x_o=10{,}0\ \text{cm}$), the block is released at time $t_o=0\ \text{s}$ and begins to oscillate freely because no dissipative forces are present. Assuming the masses of the springs are negligible:
+- **A.** determine the maximum acceleration to which the block is subjected.
+- **B.** Calculate the value of the kinetic energy of the block when it passes through position $x=4{,}00\ \text{cm}$.
 
 **Topic:** [[Oscillations & Waves]], [[Conservation of Energy]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Hooke's Law (metodo)|Hooke's Law]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -217,7 +171,7 @@ Considering the masses of the despicable springs:
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2006 · Fase 3 · 1ª e 2ª serie — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/gas,object/tank-container"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2006 · Fase 3 · 1ª e 2ª serie — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/gas,object/tank-container,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -233,43 +187,37 @@ de água misturado ao oxigênio à temperatura de $127{,}0\ ^\circ\text{C}$. Cal
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1j_QQ2X3k1iWS51ViAPfjjb7TPhU9WFVu/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-In un recipiente con una capacità costante pari a 830 litri sono
-a $27{,}0\ ^\circ\text{C}$ 2,00 mol di gas idrogeno e 2,00 mol di gas ossigeno. Un'ispirazione che infiamma
-la miscelazione e, come risultato dell'evento, si ottiene la combustione di tutto l'idrogeno risultando in vapore
-di acqua miscelato all'ossigeno a temperatura $127{,}0\ ^\circ\text{C}$. Calcola:
-- **A.** la pressione del misto prima dell'esplosione;
+Domanda 04) In un recipiente con capacità costante pari a 830 litri vengono introdotti, a $27{,}0\ ^\circ\text{C}$, 2,00 moli di gas idrogeno e 2,00 moli di gas ossigeno. Una scintilla infiamma la miscela e, come risultato dell'evento, si ha la combustione di tutto l'idrogeno, con formazione di vapore acqueo mescolato all'ossigeno alla temperatura di $127{,}0\ ^\circ\text{C}$. Calcolare:
+- **A.** la pressione della miscela prima dell'esplosione;
 - **B.** la pressione della miscela dopo l'esplosione.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1j_QQ2X3k1iWS51ViAPfjjb7TPhU9WFVu/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 04) In a container with a constant capacity equal to 830 litres,
-colocados, a $27{,}0\ ^\circ\text{C}$, 2,00 mols de gás hidrogênio e 2,00 mols de gás oxigênio. A spark ignites the
-mixing and as a result of the event all hydrogen is burned resulting in steam
-of water mixed with oxygen at $127{,}0\ ^\circ\text{C}$. Calculate:
-- **A** the pressure of the mixture before the explosion;
-- **B** the pressure of the mixture after the explosion.
+Question 04) In a container with a constant capacity of 830 liters, at $27{,}0\ ^\circ\text{C}$, 2.00 moles of hydrogen gas and 2.00 moles of oxygen gas are placed. A spark ignites the mixture, and as a result of the event, the entire hydrogen undergoes combustion, producing water vapor mixed with oxygen at a temperature of $127{,}0\ ^\circ\text{C}$. Calculate:
+- **A.** the pressure of the mixture before the explosion;
+- **B.** the pressure of the mixture after the explosion.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1j_QQ2X3k1iWS51ViAPfjjb7TPhU9WFVu/view)
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2006 · Fase 3 · 1ª e 2ª serie — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/projectile"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2006 · Fase 3 · 1ª e 2ª serie — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/projectile,topic/conservation-of-energy,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -295,23 +243,21 @@ e que a temperatura de fusão $\theta_f$ do chumbo seja igual a $327\ ^\circ\tex
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quesito 05) Trovandosi a una temperatura pari a $50{,}0\ ^\circ\text{C}$ e muovendosi a una velocità di 400 m/s, un proiettile di piombo rivestito di rame urta frontalmente contro un ostacolo indeformabile. Con l'urto, considerato anelastico, il proiettile, ammaccato, arresta il suo moto, potendosi ammettere che l'energia dissipata dall'impatto sia stata totalmente trasformata in calore che, inizialmente, resta trattenuto nel proiettile. Poiché il proiettile è costituito da 50 g di piombo e da
-50 g di rame e considerando che il calore latente di fusione del piombo sia $L_f=23000\ \text{J/kg}$, che il calore specifico del piombo solido sia $c_{Pb}= 130\ \text{J.kg}^{-1}.^\circ\text{C}^{-1}$, che quello del rame solido sia $c_{Cu}=400\ \text{J.kg}^{-1}.^\circ\text{C}^{-1}$ e che la temperatura di fusione $\theta_f$ del piombo sia pari a $327\ ^\circ\text{C}$,
-- **A.** calcoli il valore della quantità di calore assorbita dal proiettile, in joule.
-- **B.** calcoli la massa di piombo del proiettile che fonde con l'impatto.
+Domanda 05) Essendo a una temperatura pari a $50{,}0\ ^\circ\text{C}$ e muovendosi a una velocità di 400 m/s, un proiettile di piombo rivestito di rame collide frontalmente contro un ostacolo indeformabile. A seguito dell'urto, considerato anelastico, il proiettile, deformato, cessa il proprio movimento; si può ammettere che l'energia dissipata dall'impatto sia stata interamente trasformata in calore che, inizialmente, rimane trattenuto nel proiettile. Poiché il proiettile è costituito da 50 g di piombo e da 50 g di rame, e considerando che il calore latente di fusione del piombo sia $L_f=23000\ \text{J/kg}$, che il calore specifico del piombo solido sia $c_{Pb}= 130\ \text{J.kg}^{-1}.^\circ\text{C}^{-1}$, che quello del rame solido sia $c_{Cu}=400\ \text{J.kg}^{-1}.^\circ\text{C}^{-1}$ e che la temperatura di fusione $\theta_f$ del piombo sia pari a $327\ ^\circ\text{C}$,
+- **A.** Calcolare il valore della quantità di calore assorbita dal proiettile, in joule.
+- **B.** Calcola la massa di piombo del proiettile che si fonde all'impatto.
+
+**Topic:** [[Conservation of Energy]], [[Thermodynamics]]
+**Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Projectile (object)|Projectile]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1j_QQ2X3k1iWS51ViAPfjjb7TPhU9WFVu/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 05) Being at a temperature of $50{,}0\ ^\circ\text{C}$ and moving at a speed of 400
-m/s, a lead and copper-coated projectile collides frontally against an obstacle
-It's not deformed. With the collision, considered inelastic, the projectile, massed, ceases its movement,
-The impact energy was completely converted into
-heat that is initially retained in the projectile. As the projectile is made up of 50g of lead and
-50 g of copper and taking into account that the latent heat of lead melting is $L_f=23000\ \text{J/kg}$, that the heat of the
-specific to solid lead is $c_{Pb}= 130\ \text{J.kg}^{-1}.^\circ\text{C}^{-1}$, that of solid copper is $c_{Cu}=400\ \text{J.kg}^{-1}.^\circ\text{C}^{-1}$
-and the melting temperature $\theta_f$ of lead is equal to $327\ ^\circ\text{C}$,
-- **A** calculates the value of the amount of heat absorbed by the projectile in joules.
-- **B** calculate the lead mass of the projectile that melts with impact.
+Question 05) At a temperature equal to $50{,}0\ ^\circ\text{C}$ and moving at a speed of 400 m/s, a lead projectile coated with copper collides head-on with an indeformable obstacle. As a result of the collision, which is considered inelastic, the deformed projectile comes to rest, and it may be assumed that the energy dissipated by the impact has been entirely converted into heat that initially remains within the projectile. Since the projectile consists of 50 g of lead and 50 g of copper, and assuming that the latent heat of fusion of lead is $L_f=23000\ \text{J/kg}$, that the specific heat of solid lead is $c_{Pb}= 130\ \text{J.kg}^{-1}.^\circ\text{C}^{-1}$, that that of solid copper is $c_{Cu}=400\ \text{J.kg}^{-1}.^\circ\text{C}^{-1}$, and that the melting temperature $\theta_f$ of lead is equal to $327\ ^\circ\text{C}$,
+- **A.** Calculate the value of the amount of heat absorbed by the projectile, in joules.
+- **B.** Calculate the mass of the lead in the projectile that melts on impact.
 
 **Topic:** [[Conservation of Energy]], [[Thermodynamics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
@@ -321,7 +267,7 @@ and the melting temperature $\theta_f$ of lead is equal to $327\ ^\circ\text{C}$
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2006 · Fase 3 · 1ª e 2ª serie — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2006 · Fase 3 · 1ª e 2ª serie — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -345,14 +291,10 @@ b) quanto vale a velocidade $v_{A/C}$ do automóvel relativamente ao caminhão n
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 06) Un autista guida un'auto a velocità di scala $v_{iA}= 108{,}0\ \text{km/h}$ in un
-Stretta strada con nebbia. All'improvviso, vede la parte posteriore di un camion,
-in avanti, che viaggia nella stessa direzione e direzione a una velocità di scala costante $v_C=36{,}0\ \text{km/h}$.
-Il conducente della macchina prende 0,600s per reagire alla situazione e azionare i frenati, ottenendo una
-un'accelerazione costante $a_A$ con modulo pari a $4{,}00\ \text{m/s}^2$. Determina:
-a) dopo quanto tempo, contato a partire dall'istante iniziale dell'osservazione, la vettura si schianta contro il
+Domanda 06) Un conducente guida un'automobile con una velocità scalare $v_{iA}= 108{,}0\ \text{km/h}$ su un tratto rettilineo di strada in presenza di nebbia. All'improvviso, scorge la parte posteriore di un camion, 49,5 m più avanti, che procede nella stessa direzione e nello stesso verso con una velocità scalare costante $v_C=36{,}0\ \text{km/h}$. Il conducente dell'automobile impiega 0,600 s per reagire alla situazione e azionare i freni, ottenendo una decelerazione costante $a_A$ di modulo pari a $4{,}00\ \text{m/s}^2$. Determina:
+a) Dopo quanto tempo, calcolato a partire dall'istante iniziale dell'osservazione, l'auto collide contro il
 camion:
-b) quanto vale la velocità $v_{A/C}$ dell'automobile rispetto al camion all'istante della collisione.
+b) Qual è il valore della velocità $v_{A/C}$ dell'automobile rispetto al camion nell'istante dell'urto?
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -362,14 +304,10 @@ b) quanto vale la velocità $v_{A/C}$ dell'automobile rispetto al camion all'ist
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 06) A driver drives a car at a speed of $v_{iA}= 108{,}0\ \text{km/h}$ in a
-Straight stretch of road with fog. Suddenly, he sees the back of a truck,
-forward, traveling in the same direction and direction at a constant climbing speed $v_C=36{,}0\ \text{km/h}$.
-The driver of the car takes 0.600s to react to the situation and to turn the brakes, obtaining a
-desaceleração constante $a_A$ com módulo igual a $4{,}00\ \text{m/s}^2$. Determine:
-(a) after how long, counting from the initial moment of observation, the car collides with the
-the following:
-(b) the value of the vehicle speed $v_{A/C}$ in relation to the truck at the time of the collision.
+Question 06) A driver is steering a car at a scalar speed of $v_{iA}= 108{,}0\ \text{km/h}$ along a straight stretch of foggy road. Suddenly, he spots the rear of a truck 49.5 m ahead, which is traveling in the same direction and sense at a constant scalar speed of $v_C=36{,}0\ \text{km/h}$. The car driver takes 0.600 s to react to the situation and apply the brakes, resulting in a constant deceleration of $a_A$ with a magnitude equal to $4{,}00\ \text{m/s}^2$. Determine:
+a) After how much time, measured from the initial instant of the observation, does the car collide with the
+truck:
+b) What is the value of the velocity $v_{A/C}$ of the car relative to the truck at the instant of the collision?
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -379,7 +317,7 @@ the following:
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2006 · Fase 3 · 1ª e 2ª serie — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2006 · Fase 3 · 1ª e 2ª serie — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,topic/conservation-of-momentum,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -412,23 +350,11 @@ tenderá a velocidade do automóvel B.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 07) La figura rappresenta un vagone A, in
-il riposato, che contiene all'interno un'auto B,
-anche in riposo. Le loro masse sono uguali.
-i freni dell'automobile sono sciolti e si può considerare
-che per questa situazione non ci sono apprezzabili conflitti tra B e
-e A. In un istante il vagone A viene messo in
-movimento reticolo a velocità pari a 1,00 m/s e,
-Dopo qualche istante, si verifica un colpiscio tra la
-parete del vagone contro il paracadute dell'auto.
-considerando che il coefficiente di restituzione dello shock
-a causa delle proprietà dei muri del vagone e dei
-il paraurti di auto è pari a 0,50,
-a) calcola la velocità dell'automobile rispetto al vagone immediatamente dopo la prima collisione
+Domanda 07) La figura rappresenta un vagone A, in quiete, che all'interno contiene un'automobile B, anch'essa in quiete. Le masse di entrambi sono uguali, i freni dell'automobile sono rilasciati e si può considerare che, in questa situazione, non vi siano attriti apprezzabili tra B e A. In un istante qualsiasi, il vagone A viene messo in moto rettilineo con una velocità pari a 1,00 m/s e, dopo alcuni istanti, si verifica una collisione tra la parete del vagone e il paraurti dell'automobile. Considerando che il coefficiente di restituzione dell'urto, dovuto alle proprietà delle pareti del vagone e a quelle dei paraurti dell'automobile, è pari a 0,50,
+a) Calcoli la velocità dell'automobile rispetto al vagone immediatamente dopo la prima collisione.
 tra loro.
-b) Gli scontrini dell'auto B contro i muri del vagone A si succedono, da un lato, da un altro
-Un altro. Dopo un numero molto elevato di collisioni, calcola, rispetto al suolo, quanto
-- si deve tenere la velocità della macchina B.
+b) Gli urti dell'automobile B contro le pareti del vagone A si susseguiranno, ora da un lato, ora da
+Outro. Dopo un numero molto elevato di collisioni, calcola, rispetto al suolo, a quale valore tenderà la velocità dell'automobile B.
 
 **Topic:** [[Conservation of Momentum]], [[Newtonian Mechanics]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation Laws (metodo)|Conservation Laws]]
@@ -438,23 +364,11 @@ Un altro. Dopo un numero molto elevato di collisioni, calcola, rispetto al suolo
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 07) The figure represents a carriage A in
-rest, containing a B-car,
-I'm also at rest. The masses of both are equal,
-The brakes on the vehicle are loose and can be considered
-that for this situation there are no appreciable conflicts between B and
-e A. In an instant, car A is put on
-a straight line movement of 1,00 m/s and,
-After a few moments, a collision occurs between the
-the wall of the carriage against the bumper of the car.
-Whereas the shock refund coefficient
-due to the properties of the walls of the wagon and the walls of the wagon
-the vehicle's bumper is equal to 0,50,
-(a) calculate the speed of the car relative to the wagon immediately after the first collision
-between them.
-(b) Collisions of car B against the walls of car A will occur, either on one side or on the other side of the car.
-Another one. After a very high number of collisions, calculate, relative to the soil, how much
-It will be the speed of car B.
+Question 07) The figure shows a carriage A at rest, containing inside it a car B that is also at rest. The masses of both are equal, the car's brakes are released, and, for this situation, it can be assumed that there are no appreciable frictional forces between B and A. At some instant, carriage A is set in rectilinear motion with a speed of 1.00 m/s, and after a few instants, a collision occurs between the carriage wall and the car's bumper. Assuming that the coefficient of restitution for the collision, owing to the properties of the carriage walls and those of the car's bumpers, is equal to 0.50,
+a) Calculate the speed of the car relative to the carriage immediately after the first collision.
+among them.
+b) Impacts of car B against the walls of carriage A will follow one after another, now on one side, now on
+Conclusion. After a very large number of collisions, calculate, relative to the ground, what the velocity of car B will tend toward.
 
 **Topic:** [[Conservation of Momentum]], [[Newtonian Mechanics]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation Laws (metodo)|Conservation Laws]]
@@ -464,7 +378,7 @@ It will be the speed of car B.
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2006 · Fase 3 · 1ª e 2ª serie — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/projectile"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2006 · Fase 3 · 1ª e 2ª serie — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/projectile,topic/newtonian-mechanics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -499,25 +413,12 @@ c) o valor, em N, da força F da explosão, constante, de duração 1ms e que at
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 08) Il cannone mostrato spara una
-Granate di massa $m=6{,}00\ \text{kg}$ di voce $O(x_O;y_O)$
-0 m;0 m) che raggiunge il suo punto più alto in posizione
-$P(x_P;y_P)$
-de
-coordinate
-(3000m;1125m).
-A 20,0 minuti dal fuoco, la granata
-esplode e i suoi frammenti a e b di masse
-di $m_a=2{,}00\ \text{kg}$ e $m_b=4{,}00\ \text{kg}$, rispettivamente,
-cadono secondo le tragittorie coplanari alla tragittoria
-prima dell'esplosione. Sfrutta la resistenza dell'aria e
-Calcola:
-- **A.** il valore delle coordinate del punto di esplosione;
-- **B.** le coordinate di posizione $A(x_A;y_A)$ del frammento a nel momento in cui il frammento b, 1,0
-secondo dopo l'esplosione, tocca il suolo in un punto $B(x_B;y_B)$, la cui posizione è data dalle
-coordinate (3000m;300m);
-c) il valore, in N, della forza F dell'esplosione, costante, di durata 1 ms, che ha agito nel frammento A.
-(lasciare indicato la radice quadrata)
+Domanda 08) Il cannone mostrato spara una granata di massa $m=6{,}00\ \text{kg}$ dalla posizione $O(x_O;y_O)$ (0 m; 0 m), la quale raggiunge il proprio punto più alto nella posizione $P(x_P;y_P)$ di coordinate (3000 m; 1125 m). Trascorsi 20,0 s dal lancio, la granata esplode e i suoi frammenti “a” e “b”, di masse pari rispettivamente a $m_a=2{,}00\ \text{kg}$ e $m_b=4{,}00\ \text{kg}$, cadono lungo traiettorie coplanari alla traiettoria precedente all'esplosione. Si trascuri la resistenza dell'aria e si calcoli:
+- **A.** o valore delle coordinate del punto di esplosione;
+- **B.** come coordinate di posizione $A(x_A;y_A)$ del frammento “a” nell'istante in cui il frammento “b”, 1,0
+Secondo dopo l'esplosione, tocca il suolo in un punto $B(x_B;y_B)$, la cui posizione è data dalle coordinate (3000m;300m);
+c) il valore, in N, della forza F dell'esplosione, costante, della durata di 1 ms, che ha agito sul frammento A.
+(lasciare indicata la radice quadrata)
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]]
@@ -527,25 +428,12 @@ c) il valore, in N, della forza F dell'esplosione, costante, di durata 1 ms, che
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 08) The cannon shown fires a
-a mass of $m=6{,}00\ \text{kg}$ of heading $O(x_O;y_O)$
-(0m;0m) reaching its highest point at position
-$P(x_P;y_P)$
-de
-Coordinates
-(3000m;1125m).
-20 seconds after the shot, the grenade
-explodes and its fragments a and b of masses
-equal to $m_a=2{,}00\ \text{kg}$ and $m_b=4{,}00\ \text{kg}$ respectively,
-falling according to coplanar trajectories to trajectory
-Before the explosion. It disregards air resistance and
-calculate:
-- **A** the value of the explosion point coordinates;
-- **B.** the position coordinates $A(x_A;y_A)$ of the fragment a at the moment when the fragment b, 1,0
-Second after the explosion, touch the ground at a point $B(x_B;y_B)$, the position of which is given by the
-The following shall be added to the list of the following:
-(c) the value in N of the force F of the explosion, constant, of 1ms duration and which acted on fragment A.
-(left square root indicated)
+Question 08) The cannon shown fires a grenade of mass $m=6{,}00\ \text{kg}$ from position $O(x_O;y_O)$ (0 m; 0 m); the grenade reaches its highest point at position $P(x_P;y_P)$ with coordinates (3000 m; 1125 m). Twenty point zero seconds after firing, the grenade explodes, and its fragments “a” and “b”, with masses equal to $m_a=2{,}00\ \text{kg}$ and $m_b=4{,}00\ \text{kg}$ respectively, fall along trajectories coplanar with the trajectory prior to the explosion. Neglect air resistance and calculate:
+- **A.** the value of the coordinates of the explosion point;
+- **B.** as the position coordinates $A(x_A;y_A)$ of fragment “a” at the instant when fragment “b”, 1.0
+Second after the explosion, it touches the ground at a point $B(x_B;y_B)$, whose position is given by the coordinates (3000m;300m);
+c) The value, in N, of the constant explosion force F, with a duration of 1 ms, that acted on fragment A.
+(leave the square root indicated)
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]]
@@ -555,7 +443,7 @@ The following shall be added to the list of the following:
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2006 · Fase 3 · 1ª e 2ª serie — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/cart,object/coil"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2006 · Fase 3 · 1ª e 2ª serie — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/cart,object/coil,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -593,28 +481,11 @@ veículo quando ele é obrigado a frear com uma desaceleração constante e para
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 09) Il camion raffigurato nella figura
-porta una bobina di acciaio. I coefficienti di
-Fratto statico $\mu_E$ e cinematico $\mu_C$, tra la bobina e la
-la carrozzeria è pari rispettivamente a 0,18 e 0,15.
-Considera che il camion si sta muovendo con
-una velocità di scalazione pari a 20 m/s in una
-La strada in due situazioni diverse: la prima,
-su un tratto orizzontale della strada che presenta
-Una
-curva
-circolare
-con
-a
-pista
-inclinato
-La seconda (fig. 2) è in un
-Stretta e orizzontale della strada.
-a) Calcolare, nel primo caso, il valore minimo del raggio
-di curvatura del tracciato occupato dal camion
-che gli permetta di completare la curva senza che la sua carica scenda dal carrozzino.
-b) Calcolare, nel secondo caso, la velocità con cui la bobina di acciaio si schianta contro la cabina del veicolo.
-quando viene costretto a frenare con un rallentamento costante e fermarsi esattamente a 10s.
+Domanda 09) Il camion rappresentato nella figura trasporta una bobina d'acciaio. I coefficienti di attrito statico $\mu_E$ e cinetico $\mu_C$ tra la bobina e la carrozzeria sono rispettivamente pari a 0,18 e 0,15. Si consideri che il camion si stia muovendo con una velocità scalare pari a 20 m/s su una strada in due situazioni distinte: la prima, in un tratto orizzontale della strada che presenta una curva circolare con la carreggiata inclinata lateralmente (fig. 1), e la seconda (fig. 2), in un tratto rettilineo e orizzontale della strada.
+a) Nel primo caso, calcoli il valore minimo del raggio
+Raggio di curvatura della pista occupata dal camion tale da consentirgli di completare la curva senza che il carico scivoli sul pianale del veicolo.
+b) Calcoli, nel secondo caso, la velocità con cui la bobina d'acciaio collide contro la cabina del
+veicolo quando è obbligato a frenare con una decelerazione costante e a fermarsi esattamente in 10 s.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -624,14 +495,21 @@ quando viene costretto a frenare con un rallentamento costante e fermarsi esatta
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 09) The truck shown in the figure transports a steel coil. The coefficients of static friction $\mu_E$ and kinetic friction $\mu_C$ between the coil and the truck bed are respectively equal to 0.18 and 0.15.
-Consider that the truck is moving with a scalar speed equal to 20 m/s on a road in two distinct situations: the first, on a horizontal stretch of the road that has a circular curve with the track banked laterally (fig.1), and the second (fig.2), on a straight and horizontal stretch of the road.
-a) Calculate, in the first case, the smallest value of the radius of curvature of the track occupied by the truck that allows it to complete the curve without its load sliding on the truck bed.
-b) Calculate, in the second case, the speed with which the steel coil collides against the cabin of the vehicle when it is forced to brake with a constant deceleration and stop in exactly 10 s.
+Question 09) The truck shown in the figure is transporting a steel coil. The coefficients of static friction $\mu_E$ and kinetic friction $\mu_C$ between the coil and the truck bed are respectively equal to 0.18 and 0.15. Assume that the truck is moving at a scalar speed of 20 m/s on a road in two different situations: first, on a horizontal section of the road that includes a circular curve with the roadway banked laterally (Fig. 1), and second (Fig. 2), on a straight, horizontal section of the road.
+a) In the first case, calculate the smallest value of the radius.
+The curvature of the lane occupied by the truck, such that the truck can complete the turn without its load sliding on the cargo bed.
+b) In the second case, calculate the speed at which the steel coil collides with the cabin of the
+vehicle when it is forced to brake with a constant deceleration and come to a stop in exactly 10 s.
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Cart (object)|Cart]], [[Coil (object)|Coil]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1j_QQ2X3k1iWS51ViAPfjjb7TPhU9WFVu/view)
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2006 · Fase 3 · 1ª e 2ª serie — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/cylinder,object/pipe-tube,object/spring"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2006 · Fase 3 · 1ª e 2ª serie — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/cylinder,object/pipe-tube,object/spring,topic/conservation-of-energy,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -654,57 +532,39 @@ quadrada).
 **Topic:** [[Conservation of Energy]], [[Newtonian Mechanics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Hooke's Law (metodo)|Hooke's Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Cylinder (object)|Cylinder]], [[Pipe/Tube (object)|Pipe/Tube]], [[Spring (object)|Spring]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Pipe-Tube (object)|Pipe/Tube]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1j_QQ2X3k1iWS51ViAPfjjb7TPhU9WFVu/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 10) Il tubo cilindrico rappresentato permette di
-movimento del corpo cilindrico G con massa $m=2{,}50\ \text{kg}$ e
-contenente, attaccato alla base, una molla di costante elastica
-$k=0{,}120\ \text{kN/m}$. La situazione A mostra il corpo cilindrico nel
-Esatto quando viene semplicemente abbandonato e
-la situazione B il momento in cui, a causa della sua caduta,
-la molla è mostrata sotto la massima deformazione possibile. Esiste
-durante l'intero cadimento una forza di attrito costante tra
-il mobile e la sua guida cilindrica di valore di 5,00 N. Come la
-misura a vale 2,00m calcola:
-- **A.** il valore b in metri;
-- **B.** la velocità massima raggiunta dal corpo cilindrico G durante la caduta (la sinistra indica la radice)
-quadrato).
+Domanda 10) Il tubo cilindrico rappresentato consente il movimento del corpo cilindrico G di massa $m=2{,}50\ \text{kg}$ e contiene, fissata alla base, una molla di costante elastica $k=0{,}120\ \text{kN/m}$. La situazione A mostra il corpo cilindrico nell'istante esatto in cui viene semplicemente lasciato cadere, e la situazione B mostra l'istante in cui, per effetto della sua caduta, la molla risulta deformata al massimo possibile. Durante tutta la caduta esiste una forza di attrito costante tra il corpo in movimento e la sua guida cilindrica, di valore 5,00 N. Poiché la misura “a” vale 2,00 m, calcola:
+- **A.** la misura “b” in metri;
+- **B.** la velocità massima raggiunta dal corpo cilindrico G durante la caduta (lasciare indicata la radice
+quadrata).
 
 **Topic:** [[Conservation of Energy]], [[Newtonian Mechanics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Hooke's Law (metodo)|Hooke's Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Cylinder (object)|Cylinder]], [[Pipe/Tube (object)|Pipe/Tube]], [[Spring (object)|Spring]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Pipe-Tube (object)|Pipe/Tube]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1j_QQ2X3k1iWS51ViAPfjjb7TPhU9WFVu/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 10) The represented cylindrical tube allows the
-the movement of the cylindrical body G with mass $m=2{,}50\ \text{kg}$ and
-Containing, by weight, a base of a constant elastic spring
-$k=0{,}120\ \text{kN/m}$. The situation A shows the cylindrical body in the
-The exact moment he is simply abandoned and
-situation B the moment when, as a result of its fall, a
-The spring is shown at maximum possible deformation. There is
-During the whole fall a constant frictional force between
-the furniture and its cylindrical guide of a value of 5,00N. As the
-measure a is worth 2,00m calculate:
-- **A** the measure b in metres;
-- **B.** the maximum speed achieved by the cylindrical body G during the fall (left indicated at the root)
+Question 10) The cylindrical tube shown allows the cylindrical body G, with mass $m=2{,}50\ \text{kg}$, to move, and it contains, attached to the base, a spring with spring constant $k=0{,}120\ \text{kN/m}$. Situation A shows the cylindrical body at the exact instant when it is simply released, and situation B shows the instant when, as a result of its fall, the spring is shown at its maximum possible deformation. Throughout the entire fall, there is a constant frictional force of 5.00 N between the moving body and its cylindrical guide. Since the measurement “a” is 2.00 m, calculate:
+- **A.** the measure “b” in meters;
+- **B.** the maximum speed attained by the cylindrical body G during the fall (leave the root indicated
 square).
 
 **Topic:** [[Conservation of Energy]], [[Newtonian Mechanics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Hooke's Law (metodo)|Hooke's Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Cylinder (object)|Cylinder]], [[Pipe/Tube (object)|Pipe/Tube]], [[Spring (object)|Spring]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Pipe-Tube (object)|Pipe/Tube]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1j_QQ2X3k1iWS51ViAPfjjb7TPhU9WFVu/view)
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2006 · Fase 3 · 1ª e 2ª serie — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/nucleus"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2006 · Fase 3 · 1ª e 2ª serie — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/nucleus,topic/conservation-of-momentum,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -727,37 +587,29 @@ após a colisão.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Una particella alfa (nucleo di elio), muovendosi nella direzione e direzione del semicilogramma orizzontale positivo, si schianta contro un nucleo di ossigeno in riposo. Dopo lo shock, ogni
-Il componente del sistema, particella alfa e nucleo di ossigeno, si muovono in direzioni
-equivalenti rispettivamente a $53^\circ$ e $300^\circ$ rispetto alla direzione e alla direzione del precedente spostamento della
-particella alfa. Se la massa del nucleo $m_N$ di ossigeno è 4 volte superiore a quella della particella alfa $m_P$,
-determinare il rapporto tra i moduli $v_P$ della velocità della particella e quello del nucleo di ossigeno, $v_N$,
-dopo l'incontro.
+Domanda 11) Una particella alfa (nucleo di elio), muovendosi nella direzione e nel verso del semiasse orizzontale positivo, collide con un nucleo di ossigeno a riposo. Dopo l'urto, ciascun componente del sistema, la particella alfa e il nucleo di ossigeno, inizia a muoversi con direzioni rispettivamente uguali a $53^\circ$ e a $300^\circ$ rispetto alla direzione e al verso del moto precedente della particella alfa. Se la massa del nucleo $m_N$ di ossigeno è 4 volte maggiore di quella della particella alfa $m_P$, determina il rapporto tra i moduli della velocità $v_P$ della particella e quella del nucleo di ossigeno, $v_N$, dopo la collisione.
 
 **Topic:** [[Conservation of Momentum]], [[Newtonian Mechanics]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Nucleus (object)|Nucleus]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1j_QQ2X3k1iWS51ViAPfjjb7TPhU9WFVu/view)
+**Risposta:** **87/20 ≈ 4,3** \* · *risposta dubbia: dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 11) An alpha particle (helium core) moving in the direction and direction of the positive horizontal semiconductor collides with a resting oxygen core. After the shock, each
-The system component, alpha particle and oxygen core, move in different directions.
-equal to $53^\circ$ and $300^\circ$ respectively in relation to the direction and direction of the previous displacement of the
-The alpha particle. If the mass of the oxygen $m_N$ core is 4 times that of the alpha particle $m_P$,
-determine the ratio between the $v_P$ speed modules of the particle and the oxygen core, $v_N$,
-after the collision.
+Question 11) An alpha particle (a helium nucleus), moving in the direction and sense of the positive horizontal semi-axis, collides with a stationary oxygen nucleus. After the collision, each constituent of the system—the alpha particle and the oxygen nucleus—moves with directions respectively equal to $53^\circ$ and $300^\circ$ relative to the direction and sense of the alpha particle's previous displacement. If the mass of the oxygen nucleus $m_N$ is 4 times greater than that of the alpha particle $m_P$, determine the ratio of the magnitudes of the velocity $v_P$ of the particle to that $v_N$ of the oxygen nucleus after the collision.
 
 **Topic:** [[Conservation of Momentum]], [[Newtonian Mechanics]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Nucleus (object)|Nucleus]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1j_QQ2X3k1iWS51ViAPfjjb7TPhU9WFVu/view)
+**Answer:** **87/20 ≈ 4,3** \* · *doubtful answer: deduced, not official*
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2006 · Fase 3 · 1ª e 2ª serie — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2006 · Fase 3 · 1ª e 2ª serie — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -788,23 +640,22 @@ la densità dell'alluminio è pari a $2{,}50\ \text{g/cm}^3$ e la densità dell'
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1j_QQ2X3k1iWS51ViAPfjjb7TPhU9WFVu/view)
+**Risposta:** **3/7 kg** \* · *risposta dubbia: dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 12) A statue is made of an alloy of aluminum and gold. It is attached to a dynamometer
-It charges 5.00 N outdoors and 4.50 N when submerged in water. Determine the mass of gold present
-in the statue admitting air density as zero, water density equal to $1{,}00\ \text{g/cm}^3$,
-The aluminium density equal to $2{,}50\ \text{g/cm}^3$ and the gold density equal to $20{,}00\ \text{g/cm}^3$.
+Question 12) A statue is made of an alloy of aluminum and gold. Attached to a dynamometer, it reads 5.00 N in open air and 4.50 N when submerged in water. Determine the mass of gold present in the statue, assuming the density of air is zero, the density of water is $1{,}00\ \text{g/cm}^3$, the density of aluminum is $2{,}50\ \text{g/cm}^3$, and the density of gold is $20{,}00\ \text{g/cm}^3$.
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1j_QQ2X3k1iWS51ViAPfjjb7TPhU9WFVu/view)
+**Answer:** **3/7 kg** \* · *doubtful answer: deduced, not official*
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="OBF 2006 · Fase 3 · 1ª e 2ª serie — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="OBF 2006 · Fase 3 · 1ª e 2ª serie — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -830,16 +681,10 @@ incandescente? (admita que ambas as lâmpadas não se “queimem” durante esse
 
 <div class="qlang-split" data-lang="it"></div>
 
-Questioni 13) Una pubblicità di una lampada elettronica afferma che la sua lampada di
-25W ha una luminosità equivalente a quella di una lampada incandescente di potenza pari a 75W. Um
-l'utente intende sostituire la lampada incandescente con la lampada elettronica,
-presenta un "consumo" inferiore. Considerate che la lampada elettronica costa R\$16,00 e che la
-R\$2,00; que 1kWh de energia elétrica custa R\$ 0,35 e che qualsiasi
-La lampada deve essere accesa per otto ore al giorno.
-- **A.** Calcola il costo annuo di energia elettrica per mantenere accesa la lampada elettronica.
-- **B.** Se le due lampe devono essere accese contemporaneamente, per quanto tempo (giorni di utilizzo)
-la lampada elettronica deve funzionare per essere economicamente più vantaggiosa della lampada elettronica
-incandescente? (accetta che entrambe le lampade non si accendano durante questo periodo).
+Domanda 13) Una pubblicità di una certa lampada elettronica afferma che la sua lampada da 25 W ha una "luminosità" equivalente a quella di una lampada a incandescenza con potenza pari a 75 W. Un utente intende sostituire la lampada a incandescenza con la lampada elettronica, ritenendo che questa abbia un "consumo" inferiore. Si consideri che la lampada elettronica costa R\$16,00 e a incandescente, R\$2,00; che 1 kWh di energia elettrica costa R\$0,35 e che, qualunque sia la lampada, questa dovrà restare accesa per 8 ore al giorno.
+- **A.** Calcoli il costo annuo dell'energia elettrica necessario per mantenere accesa la lampada elettronica.
+- **B.** Se le due lampade dovranno restare accese contemporaneamente, per quanto tempo (giorni di utilizzo)?
+La lampada elettronica dovrà funzionare per risultare economicamente più vantaggiosa di quella a incandescenza? (si ammetta che entrambe le lampade non si “brucino” durante questo periodo).
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -849,16 +694,10 @@ incandescente? (accetta che entrambe le lampade non si accendano durante questo 
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 13) An advertisement for a particular electronic lamp states that its lamp is
-25W has a luminosity equivalent to that of a 75W incandescent lamp. Um
-user intends to replace the incandescent lamp with an electronic lamp because he understands that it
-It has a lower 'consumption'. Consider that the electronic lamp costs R\$16,00 and the
-incandescente, R\$2,00; que 1kWh de energia elétrica custa R\$0,35 e que qualquer que seja a
-lamp, it should be on for eight hours a day.
-- **A.** Calculate the annual electrical energy cost to keep the electronic lamp on.
-- **B.** If both lamps have to be switched on simultaneously, for how long (days of use)
-The electronic lamp must function to be more economically advantageous than the
-- What? (admit that both lamps do not burn during this period).
+Question 13) An advertisement for a particular electronic lamp states that its 25W lamp has a "brightness" equivalent to that of an incandescent lamp with a power rating of 75W. A user intends to replace the incandescent lamp with the electronic lamp because they believe the latter has lower "consumption". Assume that the electronic lamp costs R$$16,00 e a incandescente, R\$2.00, that 1 kWh of electrical energy costs R$0.35, and that, regardless of the lamp, it will have to be on for 8 hours a day.
+- **A.** Calculate the annual cost of electricity for keeping the electronic lamp lit.
+- **B.** If both lamps have to remain on simultaneously, for how long (days of use)?
+Should the electronic lamp have to be operational in order to be economically more advantageous than the incandescent lamp? (Assume that neither lamp "burns out" during this period.)
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -868,7 +707,7 @@ The electronic lamp must function to be more economically advantageous than the
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="OBF 2006 · Fase 3 · 1ª e 2ª serie — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/pulley,object/spring"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="OBF 2006 · Fase 3 · 1ª e 2ª serie — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/pulley,object/spring,topic/conservation-of-energy,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -895,16 +734,9 @@ b) a potência motriz $P_m$ deste motor em kW.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Question 14) Il dispositivo rappresentato è costituito da un motore elettrico
-W che presenta una pollia P di raggio $r=5{,}0\ \text{cm}$ attaccata al suo asse di
-rotazione. Una cintura di pelle è tenuta allungata attraverso
-due molle M1 e M2 in modo da mantenere la cintura friczionata
-- Si', ma non è così. Ammetti che il motore sta funzionando
-con una frequenza f stabile pari a 20 Hz e che le molle M1 e M2
-sono trainati da forze di $F_1=400\ \text{N}$ e $F_2=100\ \text{N}$
-rispettivamente. Sulla base di questi dati calcoli:
-a) l'energia $E_m$, in joule, dissipata termicamente, proveniente dalla frizione
-tra la polizza e la cintura, in una singola rotazione;
+Domanda 14) Il dispositivo rappresentato è costituito da un motore elettrico “W” che presenta una puleggia “P” di raggio $r=5{,}0\ \text{cm}$ fissata al suo albero di rotazione. Una cinghia “C” di cuoio viene mantenuta tesa mediante due molle “M1” e “M2” in modo da far sì che la cinghia rimanga a contatto per attrito con la puleggia quando il motore è in funzione. Si assuma che il motore stia funzionando con una frequenza f stabile e pari a 20 Hz e che le molle M1 e M2 siano sollecitate da forze di valore rispettivamente pari a $F_1=400\ \text{N}$ e $F_2=100\ \text{N}$. A partire da questi dati, calcolare:
+a) all'energia $E_m$, in joule, dissipata termicamente, derivante dall'attrito
+tra la puleggia e la cinghia, durante una singola rotazione;
 b) la potenza motrice $P_m$ di questo motore in kW.
 
 **Topic:** [[Conservation of Energy]], [[Rotational Dynamics]]
@@ -915,13 +747,20 @@ b) la potenza motrice $P_m$ di questo motore in kW.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 14) The device shown consists of an electric motor "W" that has a pulley "P" of radius $r=5{,}0\ \text{cm}$ attached to its rotation shaft. A leather belt "C" is kept taut by means of two springs "M1" and "M2" so as to keep the belt rubbing against the pulley while the motor is running. Assume that the motor is operating with a stable frequency f equal to 20 Hz and that the springs M1 and M2 are pulled by forces equal to $F_1=400\ \text{N}$ and $F_2=100\ \text{N}$ respectively. From these data, calculate:
-a) the energy $E_m$, in joules, dissipated as heat, arising from the friction between the pulley and the belt, during a single rotation;
-b) the driving power $P_m$ of this motor in kW.
+Question 14) The device shown consists of an electric motor “W” having a pulley “P” with radius $r=5{,}0\ \text{cm}$ attached to its rotation shaft. A leather belt “C” is kept taut by means of two springs “M1” and “M2” so that, when the motor is running, the belt remains in friction contact with the pulley. Assume that the motor is operating at a stable frequency f equal to 20 Hz and that springs M1 and M2 are subjected to forces of magnitudes $F_1=400\ \text{N}$ and $F_2=100\ \text{N}$, respectively. Using these data, calculate:
+a) the energy $E_m$, in joules, dissipated thermally and arising from friction
+between the pulley and the belt, during a single revolution;
+b) the brake power $P_m$ of this motor in kW.
+
+**Topic:** [[Conservation of Energy]], [[Rotational Dynamics]]
+**Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Pulley (object)|Pulley]], [[Spring (object)|Spring]]
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1j_QQ2X3k1iWS51ViAPfjjb7TPhU9WFVu/view)
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="OBF 2006 · Fase 3 · 1ª e 2ª serie — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/ball,object/beam"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="OBF 2006 · Fase 3 · 1ª e 2ª serie — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/ball,object/beam,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -947,15 +786,10 @@ em função da posição x para o intervalo $0{,}00\ \text{m} \leq x \leq 0{,}80
 
 <div class="qlang-split" data-lang="it"></div>
 
-Question 15) Una palla di peso $P_B=100\ \text{N}$, rotolata in movimento
-reticola e uniforme, attraversa il ponte formato da una tavola
-homogênea, de secção constante e de peso $P_T=300\ \text{N}$ apoiada
-per le parti identificate dalle lettere A e B. Distanza da A a
-B vale 0,60 m e la distanza da B a C vale 0,20 m. A partire da
-di questi dati:
-a) calcolare il valore della reazione di supporto $R_A$ in punto A quando:
-la palla sta passando sopra il supporto B;
-b) ottenere un'espressione $R_A = f(x)$ che dà la reazione di supporto $R_A$
+Domanda 15) Una palla di peso $P_B=100\ \text{N}$, rotolando con moto rettilineo uniforme, attraversa il "ponte" formato da un'asse omogenea, di sezione costante e di peso $P_T=300\ \text{N}$, sostenuta da elementi identificati dalle lettere "A" e "B". La distanza da A a B è di 0,60 m e la distanza da B a C è di 0,20 m. A partire da questi dati:
+a) calcoli il valore della reazione vincolare $R_A$ nel punto A quando la
+la sfera starà passando sopra il supporto B;
+b) ottenga un'espressione $R_A = f(x)$ che fornisca la reazione di vincolo $R_A$
 in funzione della posizione x per l'intervallo $0{,}00\ \text{m} \leq x \leq 0{,}80\ \text{m}$.
 
 **Topic:** [[Rigid Body Statics]]
@@ -966,16 +800,11 @@ in funzione della posizione x per l'intervallo $0{,}00\ \text{m} \leq x \leq 0{,
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 15) A ball of $P_B=100\ \text{N}$ weight rolling in motion
-straight and uniform, crosses the bridge formed by a board
-Homogeneous, of a constant section and of a supporting weight $P_T=300\ \text{N}$
-by parts identified by the letters A and B. The distance from A to
-B is 0.60m and the distance from B to C is 0.20m. From
-of these data:
-(a) calculate the value of the supporting reaction $R_A$ in point A when the
-ball is passing over support B;
-(b) obtain an expression $R_A = f(x)$ giving the supporting reaction $R_A$
-em função da posição x para o intervalo $0{,}00\ \text{m} \leq x \leq 0{,}80\ \text{m}$.
+Question 15) A ball of weight $P_B=100\ \text{N}$, rolling in uniform rectilinear motion, passes across the "bridge" formed by a homogeneous board with constant cross-section and weight $P_T=300\ \text{N}$, supported by components identified by the letters "A" and "B". The distance from A to B is 0.60 m, and the distance from B to C is 0.20 m. Based on this data:
+a) calculate the value of the support reaction $R_A$ at point A when a
+the ball will be passing over support B;
+b) obtain an expression $R_A = f(x)$ that gives the support reaction $R_A$
+as a function of position x for the interval $0{,}00\ \text{m} \leq x \leq 0{,}80\ \text{m}$.
 
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
@@ -985,7 +814,7 @@ em função da posição x para o intervalo $0{,}00\ \text{m} \leq x \leq 0{,}80
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="OBF 2006 · Fase 3 · 1ª e 2ª serie — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/block,object/rope-string"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="OBF 2006 · Fase 3 · 1ª e 2ª serie — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/block,object/rope-string,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1016,73 +845,39 @@ B?
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Block (object)|Block]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Block (object)|Block]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1j_QQ2X3k1iWS51ViAPfjjb7TPhU9WFVu/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 16) Due blocchi omogenei e in forma di
-di massa $m_A=3{,}0\ \text{kg}$ e $m_B=2{,}0\ \text{kg}$ sono
-basati su un pavimento e formano un sistema confondente
-- Figura. Attraverso un cordone, si desidera tirare e
-stampa
-um
-movimento
-Rettinetto
-uniformemente
-di velocità
-ao
-sistema,
-Inizialmente
-em
-Riposare.
-considerando che il coefficiente di attrito cinetico tra la
-la superficie di B e a del pavimento vale $\mu_{B/P}=0{,}40$; che tra le superfici di A e B vale $\mu_{A/B}=0{,}50$; che la
-misura a vale 18 cm e che l'operatore spinga il blocco B con una forza $F=55\ \text{N}$, calcola:
-- **A.** l'intensità di accelerazione del blocco A;
-- **B.** dopo quanto tempo il centro del blocco A sarà allineato verticalmente con il lato del blocco
+Domanda 16) Due blocchi omogenei a forma di parallelepipedo, di masse $m_A=3{,}0\ \text{kg}$ e $m_B=2{,}0\ \text{kg}$, sono appoggiati su un pavimento e costituiscono un sistema come mostrato nella figura. Mediante una corda, si vuole tirare e imprimere al sistema, inizialmente in quiete, un moto rettilineo uniformemente accelerato. Considerando che il coefficiente di attrito dinamico tra la superficie di B e quella del pavimento vale $\mu_{B/P}=0{,}40$; che tra le superfici di A e di B vale $\mu_{A/B}=0{,}50$; che la misura “a” vale 18 cm e che l'operatore tira il blocco B con una forza $F=55\ \text{N}$, calcolare:
+- **A.** l'intensità dell'accelerazione del blocco A;
+- **B.** Dopo quanto tempo il centro del blocco A sarà allineato verticalmente con il lato del blocco?
 B?
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Block (object)|Block]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Block (object)|Block]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1j_QQ2X3k1iWS51ViAPfjjb7TPhU9WFVu/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question No 16) Two homogeneous blocks in the form of
-Paralleled pepper, of a mass $m_A=3{,}0\ \text{kg}$ and $m_B=2{,}0\ \text{kg}$ are
-They are supported on a floor and form a confusing system
-It's a figure. Through a cord, you want to pull and
-Printing
-um
-movement
-Other, of a kind used for the manufacture of goods
-uniformly
-Other, of a kind used for the manufacture of goods
-ao
-system,
-initially
-em
-I'm going to rest.
-Whereas the kinetic friction coefficient between the
-superfície de B e a do piso vale $\mu_{B/P}=0{,}40$; que entre as superfícies de A e de B vale $\mu_{A/B}=0{,}50$; que a
-measure a is 18 cm and if the operator pulls the block B with a force $F=55\ \text{N}$, calculate:
-- **A** the acceleration intensity of block A;
-- **B.** after how long the center of block A will be aligned vertically with the side of block
+Question 16) Two homogeneous, cuboid-shaped blocks with masses $m_A=3{,}0\ \text{kg}$ and $m_B=2{,}0\ \text{kg}$ are resting on a floor and form a system as shown in the figure. Using a cord, one wishes to pull and impart uniformly accelerated rectilinear motion to the system, which is initially at rest. Assuming that the coefficient of kinetic friction between the surface of B and the floor surface is $\mu_{B/P}=0{,}40$; that between the surfaces of A and B it is $\mu_{A/B}=0{,}50$; that the dimension “a” is 18 cm; and that the operator pulls block B with a force $F=55\ \text{N}$, calculate:
+- **A.** the magnitude of the acceleration of block A;
+- **B.** After how much time will the center of block A be vertically aligned with the side of the block?
 B?
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Block (object)|Block]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Block (object)|Block]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1j_QQ2X3k1iWS51ViAPfjjb7TPhU9WFVu/view)
 
 
 
-<span class="atom-split" id="q17" data-atom="q17" data-title="OBF 2006 · Fase 3 · 1ª e 2ª serie — Quesito 17" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna"></span>
+<span class="atom-split" id="q17" data-atom="q17" data-title="OBF 2006 · Fase 3 · 1ª e 2ª serie — Quesito 17" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,topic/fluid-mechanics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1105,13 +900,9 @@ Questões exclusivas da 1a série
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 17) Il mangiacolo di irrigazione giardino rappresentato lancia un jet di
-$0{,}500\ \text{dm}^3$ di acqua per secondo a velocità pari a 2,00 m/s contro
-un muro formando un angolo $\alpha$ pari a $37^\circ$. Supponiamo che l'acqua sia
-Calcola il valore della forza di reazione di
-- Parete contro il jet.
+Domanda 17) Il tubo per l'irrigazione dei giardini rappresentato proietta un getto d'acqua di $0{,}500\ \text{dm}^3$ al secondo con una velocità pari a 2,00 m/s contro un muro, formando un angolo $\alpha$ pari a $37^\circ$. Supponendo che l'acqua venga deviata completamente come indicato, calcola il valore della forza di reazione del muro sul getto.
 
-Questioni esclusive di prima categoria
+Domande esclusive della 1ª serie
 
 **Topic:** [[Fluid Mechanics]], [[Conservation of Momentum]]
 **Metodi:** [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Continuity Equation (metodo)|Continuity Equation]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -1121,13 +912,9 @@ Questioni esclusive di prima categoria
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 17) The garden water hose depicted throws a jet of water
-$0{,}500\ \text{dm}^3$ of water per second at a speed equal to 2,00m/s against
-a wall forming an angle $\alpha$ equal to $37^\circ$. Assuming the water is
-If the force is completely deflected as indicated, calculate the reaction force value of the
-wall against the jet.
+Question 17) The garden hose shown discharges a jet of $0{,}500\ \text{dm}^3$ of water per second at a speed of 2.00 m/s against a wall at an angle $\alpha$ equal to $37^\circ$. Assuming that the water is deflected entirely as indicated, calculate the magnitude of the wall's reaction force on the jet.
 
-Exclusive issues of the first series
+Exclusive questions for the 1st Series
 
 **Topic:** [[Fluid Mechanics]], [[Conservation of Momentum]]
 **Metodi:** [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Continuity Equation (metodo)|Continuity Equation]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -1137,7 +924,7 @@ Exclusive issues of the first series
 
 
 
-<span class="atom-split" id="q18" data-atom="q18" data-title="OBF 2006 · Fase 3 · 1ª e 2ª serie — Quesito 18" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/beam"></span>
+<span class="atom-split" id="q18" data-atom="q18" data-title="OBF 2006 · Fase 3 · 1ª e 2ª serie — Quesito 18" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/beam,topic/conservation-of-momentum,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1166,19 +953,10 @@ pára.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 18  solo per 1a. serie) La figura è
-rappresentati da un bambino di massa $m_m=40{,}0\ \text{kg}$ in piedi
-su una tavola liscia di legno di massa $m_p=80\ \text{kg}$
-che ha una lunghezza di 5,00 metri. Bambino e tavoletta
-Inizialmente, sono a riposo e la lavagna è
-Appoggiata su un ancoraggio di un lago, galleggiante in
-le sue acque. In un certo momento il bambino sta andando in
-la scheda che si dirige verso l'ancoraio, fermarsi dopo
-spostarsi di 4,00 metri in 10,0 secondi. Non considerando
-Eventi esterni (venti, movimento delle acque, attrito fluido, tra gli altri) si richiedono:
-- **A.** calcolare la velocità del bambino rispetto all'ancoraio mentre cammina;
-- **B.** la distanza minima che la scheda si trova dall'estremità dell'ancoraio nel momento in cui il bambino
-- Smettila.
+Domanda 18 – solo per la 1ª serie) Nella figura sono rappresentati un ragazzo di massa $m_m=40{,}0\ \text{kg}$ in piedi su una tavola liscia di legno di massa $m_p=80\ \text{kg}$, lunga 5,00 m. Il ragazzo e la tavola sono inizialmente in quiete, e la tavola è appoggiata a un attracco di un lago, galleggiando sulle sue acque. In un dato istante, il ragazzo cammina sulla tavola dirigendosi verso l'attracco, fermandosi dopo essersi spostato di 4,00 m in 10,0 s. Trascurando eventi esterni (venti, movimento delle acque, attrito con il fluido, tra gli altri), si chiede:
+- **A.** calcolare la velocità del ragazzo rispetto all'ormeggio mentre cammina;
+- **B.** la distanza minima a cui si trova la tavola dall'estremità del punto di ormeggio nel momento in cui il ragazzo
+Fermati.
 
 **Topic:** [[Conservation of Momentum]], [[Newtonian Mechanics]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation Laws (metodo)|Conservation Laws]]
@@ -1188,19 +966,10 @@ Eventi esterni (venti, movimento delle acque, attrito fluido, tra gli altri) si 
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 18  only for 1a. series) In the figure are
-represented a standing mass of $m_m=40{,}0\ \text{kg}$
-on a flat board of wood of a mass $m_p=80\ \text{kg}$
-which has a length of 5.00 m. Boy and board
-They're at rest at first, and the board is
-It is situated on a lake anchorage, floating in
-your waters. At a certain moment the boy walks in
-board heading to the anchorage, stopping after
-Move four metres in 10.0 seconds. Not considering
-external events (winds, water movement, fluid friction, etc.) are requested:
-- **A.** calculate the speed of the child relative to the anchorage while walking;
-- **B.** the minimum distance from the end of the anchorage when the child is
-Stop it, please.
+Question 18 – for 1st Grade only) The figure shows a boy of mass $m_m=40{,}0\ \text{kg}$ standing on a smooth wooden plank of mass $m_p=80\ \text{kg}$ that is 5.00 m long. Initially, the boy and the plank are at rest, and the plank is leaning against a dock on a lake, floating on the water. At a given instant, the boy walks on the plank toward the dock, coming to a stop after moving 4.00 m in 10.0 s. Ignoring external events (winds, water movement, fluid friction, among others), what is required:
+- **A.** calculate the boy's speed relative to the mooring point while he is walking;
+- **B.** the minimum distance from the board to the end of the mooring at the instant when the boy
+Stop.
 
 **Topic:** [[Conservation of Momentum]], [[Newtonian Mechanics]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation Laws (metodo)|Conservation Laws]]
@@ -1210,7 +979,7 @@ Stop it, please.
 
 
 
-<span class="atom-split" id="q19" data-atom="q19" data-title="OBF 2006 · Fase 3 · 1ª e 2ª serie — Quesito 19" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/planet,object/satellite"></span>
+<span class="atom-split" id="q19" data-atom="q19" data-title="OBF 2006 · Fase 3 · 1ª e 2ª serie — Quesito 19" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/planet,object/satellite,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1233,37 +1002,29 @@ planeta é igual a 10 dias terrestres (dia de 24h).
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 19  solo per 1a. serie) Il raggio di un pianeta vale $5{,}00.10^6\ \text{m}$ e uno dei suoi satelliti
-descrive un percorso circolare con un raggio di curvatura pari a $1{,}50.10^8\ \text{m}$. Ammette, come prima
-approccio, che il centro dell'orbita di questo satellite coincida con il centro di massa di questo pianeta,
-Il fatto che il pianeta abbia una massa molto superiore a quella del satellite. Calcolare l'accelerazione della
-La gravità sulla superficie del pianeta, sapendo che il periodo di rivoluzione del satellite intorno al
-un pianeta è uguale a 10 giorni terrestri (giorno di 24 ore).
+Domanda 19 – solo per la 1ª serie) Il raggio di un pianeta vale $5{,}00.10^6\ \text{m}$ e uno dei suoi satelliti descrive una traiettoria circolare con un raggio di curvatura pari a $1{,}50.10^8\ \text{m}$. Si ammetta, come prima approssimazione, che il centro dell'orbita di questo satellite coincida con il centro di massa di questo pianeta, poiché la massa del pianeta è molto superiore a quella del satellite. Calcola l'accelerazione di gravità sulla superficie del pianeta, sapendo che il periodo di rivoluzione del satellite attorno al pianeta è pari a 10 giorni terrestri (giorno di 24 h).
 
 **Topic:** [[Gravitation]]
 **Metodi:** [[Kepler's Laws (metodo)|Kepler's Laws]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]], [[Satellite (object)|Satellite]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1j_QQ2X3k1iWS51ViAPfjjb7TPhU9WFVu/view)
+**Risposta:** **6,51 m/s²** \* · *risposta dubbia: dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 19  only for 1a. The radius of a planet is $5{,}00.10^6\ \text{m}$ and one of its satellites
-describes a circular trajectory with a radius of curvature equal to $1{,}50.10^8\ \text{m}$. Admit it, as first
-approximation, that the center of orbit of this satellite coincides with the center of mass of this planet,
-The fact that the planet's mass is much higher than that of the satellite. Calculate the acceleration of the
-The gravity of the planet's surface, since the period of revolution of the satellite around the
-planet is equal to 10 Earth days (a 24-hour day).
+Question 19 – for 1st Grade only) The radius of a planet is $5{,}00.10^6\ \text{m}$, and one of its satellites follows a circular path with a radius of curvature equal to $1{,}50.10^8\ \text{m}$. As a first approximation, assume that the center of this satellite's orbit coincides with the center of mass of this planet, since the planet's mass is much greater than the satellite's mass. Calculate the acceleration due to gravity at the surface of the planet, given that the satellite's orbital period around the planet is equal to 10 Earth days (a day being 24 hours).
 
 **Topic:** [[Gravitation]]
 **Metodi:** [[Kepler's Laws (metodo)|Kepler's Laws]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]], [[Satellite (object)|Satellite]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1j_QQ2X3k1iWS51ViAPfjjb7TPhU9WFVu/view)
+**Answer:** **6,51 m/s²** \* · *doubtful answer: deduced, not official*
 
 
 
-<span class="atom-split" id="q20" data-atom="q20" data-title="OBF 2006 · Fase 3 · 1ª e 2ª serie — Quesito 20" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/rope-string"></span>
+<span class="atom-split" id="q20" data-atom="q20" data-title="OBF 2006 · Fase 3 · 1ª e 2ª serie — Quesito 20" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/rope-string,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1279,36 +1040,32 @@ b) a relação $P_1/P_2$.
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1j_QQ2X3k1iWS51ViAPfjjb7TPhU9WFVu/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 20  solo per 1a. serie) La struttura rappresentata
-sostengono in equilibrio due corpi di pesi P1 e P2. Come i
-gli angoli $\alpha$ e $\beta$ sono uguali rispettivamente a $143^\circ$ e $106^\circ$, calcolare:
+Domanda 20 – solo per la 1ª serie) La struttura rappresentata sorregge, in equilibrio, due corpi di pesi P1 e P2. Poiché gli angoli $\alpha$ e $\beta$ sono rispettivamente uguali a $143^\circ$ e $106^\circ$, calcolare:
 a) il valore dello sforzo di trazione che si verifica nel cavo identificato
-per la lettera c);
-b) il rapporto $P_1/P_2$.
+per la lettera c;
+b) la relazione $P_1/P_2$.
 
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1j_QQ2X3k1iWS51ViAPfjjb7TPhU9WFVu/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 20  only for 1a. series) The structure represented
-holds two bodies of weights P1 and P2 in balance. As the
-The angles $\alpha$ and $\beta$ are equal to $143^\circ$ and $106^\circ$ respectively, calculate:
-(a) the value of the traction stress that occurs on the cable identified
-by point (c);
-(b) the ratio $P_1/P_2$.
+Question 20 – for 1st grade only) The structure shown supports, in equilibrium, two bodies with weights P1 and P2. Since the angles $\alpha$ and $\beta$ are respectively equal to $143^\circ$ and $106^\circ$, calculate:
+a) the value of the tensile force that occurs in the identified cable
+by letter c;
+b) the relation $P_1/P_2$.
 
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1j_QQ2X3k1iWS51ViAPfjjb7TPhU9WFVu/view)

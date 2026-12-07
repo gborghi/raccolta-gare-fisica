@@ -12,6 +12,19 @@ pdf: >-
 cluster: Meccanica
 n_problemi: '24'
 tags:
+  - topic/newtonian-mechanics
+  - topic/rotational-dynamics
+  - topic/conservation-of-momentum
+  - topic/conservation-of-energy
+  - topic/fluid-mechanics
+  - topic/rigid-body-statics
+  - topic/geometric-optics
+  - topic/oscillations-e-waves
+  - topic/thermodynamics
+  - topic/electrostatics
+  - topic/circuits
+  - topic/electromagnetism
+  - topic/modern-quantum-physics
   - kg/prova
   - anno/2016
   - paese/Brasile

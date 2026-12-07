@@ -49,6 +49,9 @@ tags:
 ![[_attachments/Version 5 IPhO2013_T3_italiano/Version 5 IPhO2013_T3_italiano_p1_f1.png]]
 <!--fig:end-->
 
+**Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Continuity Equation (metodo)|Continuity Equation]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/181XaRk8rlzLuC3eafGZXvO2xQi54tabZ/view)
 
 
@@ -75,13 +78,18 @@ tags:
 
 <div class="qlang-split" data-lang="en"></div>
 
-**(3.2)** Using assumptions 1–3, estimate the ice sliding velocity $v_x$ near the coast ($x \approx L$), given the accumulation rate $a \approx 0.5\ \text{m/anno}$, the thickness of the ice layer $H \approx 2\ \text{km}$, and the distance from the divide to the coast $L \approx 700\ \text{km}$.
+**(3.2)** Using assumptions 1–3, estimate the flow velocity $v_x$ of the ice near the coast ($x \approx L$), given the accumulation rate $a \approx 0.5\ \text{m/anno}$, the layer thickness $H \approx 2\ \text{km}$, and the distance from the divide to the coast $L \approx 700\ \text{km}$.
 
-*(points: 0.3)*
+*(score: 0.3)*
 
 ---
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/181XaRk8rlzLuC3eafGZXvO2xQi54tabZ/view)
+**Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1FQnv8kKJ7hATOb8DSNIOadNUxzK9nLks/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/181XaRk8rlzLuC3eafGZXvO2xQi54tabZ/view)
 
 
 
@@ -111,17 +119,22 @@ $$\frac{\partial v_x}{\partial x} + \frac{\partial v_z}{\partial z} = 0$$
 
 <div class="qlang-split" data-lang="en"></div>
 
-**(3.3)** Use mass conservation to derive an expression for the horizontal sliding velocity of the ice $v_x$ in terms of $x$, $a$ and $H$.
+**(3.3)** Use conservation of mass to derive an expression for the horizontal sliding velocity of the ice $v_x$ as a function of $x$, $a$, and $H$.
 
 *(score: 0.6)*
 
-From the assumption of incompressibility, i.e., constant density of ice $\rho$, it follows that mass conservation implies the following constraint on the components of the ice's sliding velocity:
+From the assumption of incompressibility, that is, of constant density of the ice $\rho$, it follows that conservation of mass implies the following restriction on the components of the ice flow velocity:
 
 $$\frac{\partial v_x}{\partial x} + \frac{\partial v_z}{\partial z} = 0$$
 
 ---
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/181XaRk8rlzLuC3eafGZXvO2xQi54tabZ/view)
+**Topic:** [[Fluid Mechanics]], [[Thermodynamics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Conservation Laws (metodo)|Conservation Laws]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1FQnv8kKJ7hATOb8DSNIOadNUxzK9nLks/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/181XaRk8rlzLuC3eafGZXvO2xQi54tabZ/view)
 
 
 
@@ -153,7 +166,7 @@ e dall'ipotesi 5 (che $v_x$ sia indipendente da $z$), ricava $v_z$ in funzione d
 
 <div class="qlang-split" data-lang="en"></div>
 
-**(3.4)** Write an expression for the dependence on $z$ of the vertical component of the ice's sliding velocity $v_z(z)$.
+**(3.4)** Write an expression for the dependence of the vertical component of the ice flow velocity $v_z(z)$ on $z$.
 
 *(score: 0.6)*
 
@@ -161,11 +174,16 @@ From the continuity equation for an incompressible fluid:
 
 $$\frac{\partial v_x}{\partial x} + \frac{\partial v_z}{\partial z} = 0$$
 
-and using assumption 5 (that $v_x$ is independent of $z$), derive $v_z$ as a function of $z$, $a$ and $H$.
+And from hypothesis 5 (that $v_x$ is independent of $z$), derive $v_z$ as a function of $z$, $a$, and $H$.
 
 ---
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/181XaRk8rlzLuC3eafGZXvO2xQi54tabZ/view)
+**Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Continuity Equation (metodo)|Continuity Equation]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1FQnv8kKJ7hATOb8DSNIOadNUxzK9nLks/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/181XaRk8rlzLuC3eafGZXvO2xQi54tabZ/view)
 
 
 
@@ -252,70 +270,70 @@ Per stimare la grandezza dell'attrazione gravitazionale sull'acqua, lo strato di
 
 <div class="qlang-split" data-lang="en"></div>
 
-**(3.5 – 3.9)** Questa sezione comprende i sottoproblemi relativi alle traiettorie di scorrimento, all'età del ghiaccio, agli indicatori climatici e all'innalzamento del livello del mare.
+**(3.5 – 3.9)** This section includes the subproblems relating to flow trajectories, ice age, climate indicators, and sea-level rise.
 
-**Traiettorie di scorrimento**
+Sliding trajectories
 
-A small ice particle with an initial position $(x_0, H)$ on the surface will, over time, pass as part of the ice sheet along a trajectory of movement $z(x)$ in the vertical plane $(x, z)$.
+A small particle of ice with initial position $(x_0, H)$ on the surface will, over time, flow as part of the ice layer along a flow trajectory $z(x)$ in the vertical plane $(x, z)$.
 
-**(3.5)** It is an expression for the flow path $z(x)$.
+**(3.5)** Derive an expression for the sliding trajectory $z(x)$.
 
-*(punteggio: 0.9)*
-
----
-
-**Age and climate indicators in the dynamic ice sheet**
-
-Based on the components of the flow rate and the ice sheet, it is possible to estimate the ice age at a specific depth from the ice sheet surface.
-
-**(3.6)** Write an expression for the age of ice $t(z)$ in terms of the height $z$ with respect to the ground, exactly at the ice divider ($x = 0$).
-
-*(punteggio: 1.0)*
+*(score: 0.9)*
 
 ---
 
-The cartilage of a sample inside Greenland's ice sheet penetrates through past snow layers and the sample can be analyzed to reveal past climate changes. One of the best indicators is the so-called $\delta^{18}\text{O}$, defined as
+Indicators of Age and Climate in the Dynamic Ice Layer
+
+Based on the components of the flow velocity and the ice sheet, it is possible to estimate the age of the ice at a specific depth from the surface of the ice sheet.
+
+**(3.6)** Write an expression for the age $t(z)$ of the ice as a function of the height $z$ above the ground, exactly at the ice divisor ($x = 0$).
+
+*(score: 1.0)*
+
+---
+
+The coring of a sample from within Greenland's ice sheet penetrates through past snow layers, and the sample can be analyzed to reveal past climate changes. One of the best indicators is the so-called $\delta^{18}\text{O}$, defined as
 
 $$\delta^{18}\text{O} = \frac{\left[\,{}^{18}\text{O}/{}^{16}\text{O}\,\right]_{\text{campione}} - \left[\,{}^{18}\text{O}/{}^{16}\text{O}\,\right]_{\text{rif}}}{\left[\,{}^{18}\text{O}/{}^{16}\text{O}\,\right]_{\text{rif}}}$$
 
-where $\left[\,{}^{18}\text{O}/{}^{16}\text{O}\,\right]$ indicates the relative abundance of the two stable isotopes ${}^{18}\text{O}$ and ${}^{16}\text{O}$ of oxygen. The reference is based on the isotopic composition of the oceans around the equator.
+where $\left[\,{}^{18}\text{O}/{}^{16}\text{O}\,\right]$ indicates the relative abundance of the two stable isotopes of oxygen, ${}^{18}\text{O}$ and ${}^{16}\text{O}$. The reference is based on the isotopic composition of the oceans around the Equator.
 
-Greenland ice sheet observations show that $\delta^{18}\text{O}$ in snow varies approximately linearly with temperature, Fig. 3.2(a). Assuming this has always occurred, $\delta^{18}\text{O}$ derived from the carotene sample at depth $d = H - z$ leads to an estimate of the temperature of Greenland at the time $t(z)$.
+Observations of the Greenland ice sheet show that $\delta^{18}\text{O}$ in the snow varies approximately linearly with temperature, Fig. 3.2(a). Assuming that this has always been the case, $\delta^{18}\text{O}$ derived from the core sample taken at depth $d = H - z$ leads to an estimate of the temperature of Greenland at time $t(z)$.
 
-**Figure 3.2:** (a) Observed ratio of $\delta^{18}\text{O}$ in snow to mean annual surface temperature. (b) Measurements of $\delta^{18}\text{O}$ in terms of depth from the surface, taken from a surface-carotene ice core to the rock bed at a specific point along the Greenland ice divide where $H = 3060\ \text{m}$.
+**Figure 3.2:** (a) Observed relationship between $\delta^{18}\text{O}$ in snow as a function of the annual mean surface temperature. (b) Measurements of $\delta^{18}\text{O}$ as a function of depth from the surface, taken from an ice core drilled from the surface down to the bedrock at a specific point along the Greenland ice divide where $H = 3060\ \text{m}$.
 
-Measurements of $\delta^{18}\text{O}$ in a 3060 m long Greenland ice core show a sharp change from $\delta^{18}\text{O}$ to a depth of 1492 m, Fig. 3.2 (b), signalling the end of the last glaciation. The glaciation began 120,000 years ago, at a depth of 3,040 m, and the present interglacial period began 11,700 years ago, at a depth of 1,492 m. Assume that these two periods can be described by two different accumulation rates, $a_{\text{ia}}$ (ice age, 'ice age') and $a_{\text{ig}}$ (interglacial age, 'interglacial age', respectively). Puoi assumere che $H$ rimanga costante durante questi 120000 anni.
+Measurements of $\delta^{18}\text{O}$ in a 3060 m long Greenland ice core show a sharp change in $\delta^{18}\text{O}$ at a depth of 1492 m, Fig. 3.2(b), indicating the end of the last glacial period. The glaciation began 120000 years ago, corresponding to a depth of 3040 m, and the current interglacial epoch began 11700 years ago, at a depth of 1492 m. Assume that these two periods can be described respectively by two different accumulation rates, $a_{\text{ia}}$ (ice age) and $a_{\text{ig}}$ (interglacial age). You may assume that $H$ remains constant over these 120000 years.
 
-**(3.7a)** Determines the accumulation rates of $a_{\text{ia}}$ and $a_{\text{ig}}$.
+**(3.7a)** Determine the accumulation rates $a_{\text{ia}}$ and $a_{\text{ig}}$.
 
-*(punteggio: 0.8)*
+*(score: 0.8)*
 
-**(3.7b)** Using the data in Fig. 3.2, finds the temperature change during the transition from the ice age to interglacial.
+**(3.7b)** Using the data in Fig. 3.2, find the change in temperature during the transition from the Ice Age to the interglacial period.
 
-*(punteggio: 0.2)*
-
----
-
-**Rising sea level due to the melting of Greenland's ice sheet**
-
-A complete melting of the Greenland ice sheet would cause sea levels to rise throughout the ocean. For a rough estimate of sea level rise, a uniform ocean-wide rise of constant area $A_{\text{ocean}}$ can be considered.
-
-**(3.8)** Calculates the average global sea level rise $\Delta h_{\text{sea}}$ that would result from the complete melting of Greenland's ice sheet, given its current area $A_{\text{ice}} = 1.7 \times 10^{12}\ \text{m}^2$, $H = 2\ \text{km}$, $\rho_{\text{ghiaccio}} = 917\ \text{kg/m}^3$, $\rho_{\text{acqua}} = 1025\ \text{kg/m}^3$, and $A_{\text{ocean}} = 3.62 \times 10^{14}\ \text{m}^2$.
-
-*(punteggio: 0.6)*
+*(score: 0.2)*
 
 ---
 
-Greenland's massive ice sheet exerts a gravitational pull on the surrounding oceans. If the ice sheet were to melt, this local rise would be missing and sea levels would drop near Greenland, an effect that would partly balance the sea rise calculated above.
+Rise in sea level due to the melting of Greenland's ice sheet
 
-To estimate the magnitude of gravitational attraction on water, the Greenland ice sheet is now modeled as a point of mass located at ground level, having a mass equal to that of the Greenland ice sheet $M_{\text{ice}}$. Copenhagen lies $d_C = 3500\ \text{km}$ along the Earth's surface from the centre of the ice ball. We can consider the Earth, without the ice ball, to have spherical symmetry and a global ocean spread over the entire surface of the Earth equal to $A_{\text{ocean}} = 3.62 \times 10^{14}\ \text{m}^2$. All the effects of the Earth's rotation can be overlooked.
+A complete melting of the Greenland Ice Sheet would cause sea levels to rise throughout the ocean. For a rough estimate of sea-level rise, one can consider a uniform rise throughout the ocean with constant area $A_{\text{ocean}}$.
 
-**(3.9)** Using this model, it determines the difference $\Delta h = h_C - h_A$ between sea levels in Copenhagen ($h_C$) and at a point diametrically opposite Greenland ($h_A$).
+**(3.8)** Calculate the global mean sea-level rise $\Delta h_{\text{sea}}$ that would result from the complete melting of the Greenland Ice Sheet, given its current area $A_{\text{ice}} = 1.7 \times 10^{12}\ \text{m}^2$, $H = 2\ \text{km}$, $\rho_{\text{ghiaccio}} = 917\ \text{kg/m}^3$, $\rho_{\text{acqua}} = 1025\ \text{kg/m}^3$, and $A_{\text{ocean}} = 3.62 \times 10^{14}\ \text{m}^2$.
 
-*(punteggio: 1.8)*
+*(score: 0.6)*
+
+---
+
+Greenland's massive ice sheet exerts a gravitational attraction on the surrounding oceans. If the ice sheet melted, this local rise would cease and sea level would fall near Greenland—an effect that would partly offset the sea-level rise calculated above.
+
+To estimate the magnitude of the gravitational attraction on the water, Greenland's ice sheet is now modeled as a point mass located at ground level, with a mass equal to that of Greenland's ice sheet $M_{\text{ice}}$. Copenhagen is $d_C = 3500\ \text{km}$ along the Earth's surface from the center of the ice ball. We can consider the Earth, without the ice ball, to have spherical symmetry and to have a global ocean spread over the entire Earth's surface equal to $A_{\text{ocean}} = 3.62 \times 10^{14}\ \text{m}^2$. All effects related to the Earth's rotation can be neglected.
+
+**(3.9)** Using this model, determine the difference $\Delta h = h_C - h_A$ between sea levels in Copenhagen ($h_C$) and at a point diametrically opposite Greenland ($h_A$).
+
+*(score: 1.8)*
 
 <!--fig:start-->
-**p.4** — Grafici delta 18O vs temperatura e profondita
+**p.4** — Graphs of δ18O vs. temperature and depth
 ![[_attachments/Version 5 IPhO2013_T3_italiano/Version 5 IPhO2013_T3_italiano_p4_f2.png]]
 <!--fig:end-->
 

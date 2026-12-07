@@ -395,4 +395,8 @@ where the parameters , and are constants for a given illumination. Suppose that
 ![[_attachments/Version 4 IPhO2013_E2_italiano/Version 4 IPhO2013_E2_italiano_p9_f8.png]]
 <!--fig:end-->
 
+**Topic:** [[Circuits]], [[Electrostatics]], [[Geometric Optics]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Physical Modeling (metodo)|Physical Modeling]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Resistor (object)|Resistor]], [[Wire (object)|Wire]]
 **Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1hzdHAhuYLQgwtcz2OAADmzpCH0pe8QkM/view)

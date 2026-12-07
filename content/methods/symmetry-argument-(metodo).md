@@ -5,8 +5,6 @@ concept_id: method_symmetry_argument
 tags:
   - graph/method
 ---
-<img class="concept-icon" src="../static/concept-icons/symmetry-argument-metodo.svg" alt="" loading="lazy">
-
 
 
 *Method* — **437** problemi/quesiti.

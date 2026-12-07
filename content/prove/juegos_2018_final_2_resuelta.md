@@ -10,6 +10,7 @@ pdf: gare di altri paesi/Argentina/juegos/juegos_2018_final_2_resuelta.pdf
 cluster: ''
 n_problemi: '1'
 tags:
+  - topic/newtonian-mechanics
   - kg/prova
   - anno/2018
   - paese/Argentina

@@ -10,6 +10,7 @@ pdf: gare di altri paesi/Brasile/OBF2017_Provas/ProvaExpFinal2017.pdf
 generator: llm-retranscribed
 tags:
   - kg/prova
+  - topic/circuits
 title: Brasile 2017 · Sperimentale
 ---
 

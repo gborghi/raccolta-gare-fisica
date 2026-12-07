@@ -10,6 +10,15 @@ pdf: gare di altri paesi/India/biologia/INBO2023-Questions-en.pdf
 cluster: Onde e Oscillazioni
 n_problemi: '56'
 tags:
+  - topic/thermodynamics
+  - topic/wave-optics
+  - topic/fluid-mechanics
+  - topic/modern-quantum-physics
+  - topic/elasticity-e-materials
+  - topic/nuclear-e-particle-physics
+  - topic/electrostatics
+  - topic/conservation-of-energy
+  - topic/oscillations-e-waves
   - kg/prova
   - anno/2023
   - paese/India
@@ -35,10 +44,10 @@ IV. Stocks of: NaH$_2$PO$_4$ solution, Na$_2$HPO$_4$ solution and water.
 
 (pKa values for phosphoric acid: 2.12, 7.21, 12.32)
 
-- **A.** Only I
-- **B.** Only IV
-- **C.** Only I, II and IV
-- **D.** I, II, III and IV
+(A) Only I
+(B) Only IV
+(C) Only I, II and IV
+(D) I, II, III and IV
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -51,10 +60,10 @@ IV. Stocks of: NaH$_2$PO$_4$ solution, Na$_2$HPO$_4$ solution and water.
 
 I, II and III respectively represent:
 
-- **A.** hemoglobin, oxyhemoglobin and water.
-- **B.** oxyhemoglobin, hemoglobin and water.
-- **C.** water, hemoglobin and oxyhemoglobin.
-- **D.** oxyhemoglobin, water and hemoglobin.
+(A) hemoglobin, oxyhemoglobin and water.
+(B) oxyhemoglobin, hemoglobin and water.
+(C) water, hemoglobin and oxyhemoglobin.
+(D) oxyhemoglobin, water and hemoglobin.
 
 <!--fig:start-->
 ![[_attachments/INBO2023-Questions-en/INBO2023-Questions-en_p2_f1.png]]
@@ -81,10 +90,10 @@ I, II and III respectively represent:
 
 Which of the following can be deduced from the observations?
 
-- **A.** The experiments I – VI were carried out at successively increasing temperatures.
-- **B.** The nature of solute must be highly non-polar.
-- **C.** Increase of solute concentration outside has resulted in proportional increase in rate of entry of the solute into the cell.
-- **D.** The major limiting factor for the rate of entry is the carrier protein transporter.
+(A) The experiments I – VI were carried out at successively increasing temperatures.
+(B) The nature of solute must be highly non-polar.
+(C) Increase of solute concentration outside has resulted in proportional increase in rate of entry of the solute into the cell.
+(D) The major limiting factor for the rate of entry is the carrier protein transporter.
 
 <!--fig:start-->
 ![[_attachments/INBO2023-Questions-en/INBO2023-Questions-en_p3_f2.png]]
@@ -102,10 +111,10 @@ Which of the following can be deduced from the observations?
 
 If lanes 1 and 2 indicate the separation of proteins from the crude cell homogenate and after salt fractionation respectively, then which of the techniques are represented in lanes 3, 4 and 5 respectively?
 
-- **A.** Ion exchange chromatography; affinity chromatography and gel filtration chromatography
-- **B.** Gel filtration chromatography; ion exchange chromatography and affinity chromatography
-- **C.** Affinity chromatography; ion exchange chromatography and gel filtration chromatography
-- **D.** Ion exchange chromatography; gel filtration chromatography and affinity chromatography
+(A) Ion exchange chromatography; affinity chromatography and gel filtration chromatography
+(B) Gel filtration chromatography; ion exchange chromatography and affinity chromatography
+(C) Affinity chromatography; ion exchange chromatography and gel filtration chromatography
+(D) Ion exchange chromatography; gel filtration chromatography and affinity chromatography
 
 **Topic:** [[Modern-Quantum Physics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -120,10 +129,10 @@ $$\text{R–H} + \text{NADPH} + \text{H}^+ + \text{O}_2 \rightleftharpoons \text
 
 These enzymes are also found useful in detoxification of xenobiotics (chemicals foreign to an organism). Which of the following is the most likely mode of action of these enzymes?
 
-- **A.** They create a non-reducing environment by utilizing NADPH, thus nullifying the effect of the xenobiotics.
-- **B.** They create anaerobic conditions in the cell by utilizing oxygen and thus decreasing the effect of the xenobiotics.
-- **C.** They convert the xenobiotics to its polar form, which is easy to be excreted.
-- **D.** They promote oxidative phosphorylation to generate ATP for detoxification of the xenobiotics.
+(A) They create a non-reducing environment by utilizing NADPH, thus nullifying the effect of the xenobiotics.
+(B) They create anaerobic conditions in the cell by utilizing oxygen and thus decreasing the effect of the xenobiotics.
+(C) They convert the xenobiotics to its polar form, which is easy to be excreted.
+(D) They promote oxidative phosphorylation to generate ATP for detoxification of the xenobiotics.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -157,10 +166,10 @@ These enzymes are also found useful in detoxification of xenobiotics (chemicals 
 
 E, F and G respectively most likely represent:
 
-- **A.** SER; Mitochondria and Lysosome
-- **B.** Lysosome; Mitochondria and Peroxisome
-- **C.** Golgi; Mitochondria and Peroxisome
-- **D.** Golgi; Peroxisome and Lysosome
+(A) SER; Mitochondria and Lysosome
+(B) Lysosome; Mitochondria and Peroxisome
+(C) Golgi; Mitochondria and Peroxisome
+(D) Golgi; Peroxisome and Lysosome
 
 **Topic:** [[Modern-Quantum Physics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Symmetry Argument (metodo)|Symmetry Argument]]
@@ -171,10 +180,10 @@ E, F and G respectively most likely represent:
 
 (1 point) Water movement via soil and within different parts of a plant can take place through various pathways. The major transport in the soil and through the cell walls respectively occur via:
 
-- **A.** apoplast and symplast.
-- **B.** symplast and apoplast.
-- **C.** bulk transport and apoplast.
-- **D.** apoplast and transmembrane pathway.
+(A) apoplast and symplast.
+(B) symplast and apoplast.
+(C) bulk transport and apoplast.
+(D) apoplast and transmembrane pathway.
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -185,10 +194,10 @@ E, F and G respectively most likely represent:
 
 (1 point) Secondary wall thickening and lignification of tracheids and vessels is considered an important adaptation for water transport because:
 
-- **A.** lignification of the walls gives strength to tall plants.
-- **B.** the hydrophobic nature of lignin helps plants absorb water more efficiently.
-- **C.** strong lignin walls resist collapse of column structure which would result from high surface tension of water.
-- **D.** biodegradability of lignin being very low, it gives plants protection from various infections.
+(A) lignification of the walls gives strength to tall plants.
+(B) the hydrophobic nature of lignin helps plants absorb water more efficiently.
+(C) strong lignin walls resist collapse of column structure which would result from high surface tension of water.
+(D) biodegradability of lignin being very low, it gives plants protection from various infections.
 
 **Topic:** [[Fluid Mechanics]], [[Elasticity & Materials]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -201,10 +210,10 @@ E, F and G respectively most likely represent:
 
 Mark the correct interpretation.
 
-- **A.** Upto 10 mM concentration of sucrose, uptake is by a carrier molecule while later it shifts to simple diffusion.
-- **B.** It is likely that soybean cell membrane has more than one transporters that have different affinities for sucrose molecules.
-- **C.** At initial sucrose concentration, the transport indicates typical saturation kinetics, which is indicative of active transport.
-- **D.** Initial uptake of sucrose leads to oxidative phosphorylation leading to rise in rate of sucrose uptake.
+(A) Upto 10 mM concentration of sucrose, uptake is by a carrier molecule while later it shifts to simple diffusion.
+(B) It is likely that soybean cell membrane has more than one transporters that have different affinities for sucrose molecules.
+(C) At initial sucrose concentration, the transport indicates typical saturation kinetics, which is indicative of active transport.
+(D) Initial uptake of sucrose leads to oxidative phosphorylation leading to rise in rate of sucrose uptake.
 
 <!--fig:start-->
 ![[_attachments/INBO2023-Questions-en/INBO2023-Questions-en_p5_f3.png]]
@@ -220,10 +229,10 @@ Mark the correct interpretation.
 
 (1 point) Phytoalexins are a type of oligosaccharin molecules which act as defense molecules in case of any pathogenic attack in plants. Which of the following is the correct sequence of attack and defense?
 
-- **A.** Fungal invasion of plant cells → Pectinase secreted by plant cells → Phytoalexins produced by plant cells.
-- **B.** Fungal invasion of plant cells → Chitinase secreted by plant cells → Phytoalexins produced by fungal cells.
-- **C.** Plant cell invades fungal body → Pectinase secreted by plant cells → Phytoalexins produced by plant cells.
-- **D.** Fungal invasion of plant cells → Pectinase secreted by fungal cells → Phytoalexins produced by plant cells.
+(A) Fungal invasion of plant cells → Pectinase secreted by plant cells → Phytoalexins produced by plant cells.
+(B) Fungal invasion of plant cells → Chitinase secreted by plant cells → Phytoalexins produced by fungal cells.
+(C) Plant cell invades fungal body → Pectinase secreted by plant cells → Phytoalexins produced by plant cells.
+(D) Fungal invasion of plant cells → Pectinase secreted by fungal cells → Phytoalexins produced by plant cells.
 
 **Topic:** [[Modern-Quantum Physics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -240,10 +249,10 @@ Mark the correct interpretation.
 (iv) Increased stomatal conductance
 (v) Increased cell elongation
 
-- **A.** (i) & (ii)
-- **B.** (i) & (iii)
-- **C.** (ii) & (v)
-- **D.** (iii) & (iv)
+(A) (i) & (ii)
+(B) (i) & (iii)
+(C) (ii) & (v)
+(D) (iii) & (iv)
 
 **Topic:** [[Fluid Mechanics]], [[Thermodynamics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -254,10 +263,10 @@ Mark the correct interpretation.
 
 (1 point) A researcher was studying photosynthesis in two species of photoautotrophic diatoms P and Q. The efficiency of photosynthesis in terms of uptake of CO$_2$ was determined with increasing ambient CO$_2$ concentration (Graph I) and increasing intercellular CO$_2$ concentration at two different concentrations of O$_2$ (Graph II). Based on these experimental findings, diatoms P and Q respectively possess ______ & ______ pathway of photosynthesis.
 
-- **A.** C3 and C4
-- **B.** C4 and C3
-- **C.** C3 and CAM
-- **D.** C4 and CAM
+(A) C3 and C4
+(B) C4 and C3
+(C) C3 and CAM
+(D) C4 and CAM
 
 <!--fig:start-->
 ![[_attachments/INBO2023-Questions-en/INBO2023-Questions-en_p7_f4.png]]
@@ -273,10 +282,10 @@ Mark the correct interpretation.
 
 (1 point) Anika was studying pigments found in red algae. During this study, she extracted the pigments in different solvents. Following were the absorption spectra (P and Q) of the aqueous extracts. Select an option which correctly depicts the two pigments.
 
-- **A.** P: Phycocyanin, Q: Xanthophyll
-- **B.** P: Chlorophyll a, Q: Chlorophyll d
-- **C.** P: Phycoerythrin, Q: Phycocyanin
-- **D.** P: Chlorophyll b, Q: Phycoerythrin
+(A) P: Phycocyanin, Q: Xanthophyll
+(B) P: Chlorophyll a, Q: Chlorophyll d
+(C) P: Phycoerythrin, Q: Phycocyanin
+(D) P: Chlorophyll b, Q: Phycoerythrin
 
 **Topic:** [[Wave Optics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -287,10 +296,10 @@ Mark the correct interpretation.
 
 (1 point) Among various types of digestive systems, horse exhibits a modified monogastric type of stomach and digestive system. The correct path of food in this type of digestive system is:
 
-- **A.** Mouth → esophagus → stomach → small intestine → large colon → small colon → cecum → rectum → anus
-- **B.** Mouth → esophagus → stomach → small intestine → cecum → large colon → small colon → rectum → anus
-- **C.** Mouth → esophagus → cecum → stomach → small intestine → large colon → rectum → anus
-- **D.** Mouth → esophagus → cecum → small intestine → large colon → small colon → rectum → anus
+(A) Mouth → esophagus → stomach → small intestine → large colon → small colon → cecum → rectum → anus
+(B) Mouth → esophagus → stomach → small intestine → cecum → large colon → small colon → rectum → anus
+(C) Mouth → esophagus → cecum → stomach → small intestine → large colon → rectum → anus
+(D) Mouth → esophagus → cecum → small intestine → large colon → small colon → rectum → anus
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -301,10 +310,10 @@ Mark the correct interpretation.
 
 (1 point) Balance of internal environment or homeostasis is maintained in fish by different mechanisms. Two species of fish P and Q are shown in the figures. Which of the following correctly describes homeostasis in them?
 
-- **A.** Fish P loses salt by diffusion and gains water by osmosis.
-- **B.** Fish Q gain salt and water by diffusion and osmosis respectively.
-- **C.** In fish P, active transport across skin helps recover the salts.
-- **D.** In fish Q, active transport in kidneys helps to recover Mg$^{2+}$, SO$_4^{2-}$ and other divalent cations.
+(A) Fish P loses salt by diffusion and gains water by osmosis.
+(B) Fish Q gain salt and water by diffusion and osmosis respectively.
+(C) In fish P, active transport across skin helps recover the salts.
+(D) In fish Q, active transport in kidneys helps to recover Mg$^{2+}$, SO$_4^{2-}$ and other divalent cations.
 
 <!--fig:start-->
 ![[_attachments/INBO2023-Questions-en/INBO2023-Questions-en_p8_f5.png]]
@@ -322,10 +331,10 @@ Mark the correct interpretation.
 
 X, Y and Z most likely respectively represent:
 
-- **A.** a sprinter, a distance runner and an individual with mitochondrial disease.
-- **B.** a marathon runner, a sprinter and a healthy individual.
-- **C.** a person above 80 years of age, a young adult and a child below 15 years.
-- **D.** an old person with sedentary lifestyle, a young individual with active lifestyle and a young individual with sedentary lifestyle.
+(A) a sprinter, a distance runner and an individual with mitochondrial disease.
+(B) a marathon runner, a sprinter and a healthy individual.
+(C) a person above 80 years of age, a young adult and a child below 15 years.
+(D) an old person with sedentary lifestyle, a young individual with active lifestyle and a young individual with sedentary lifestyle.
 
 <!--fig:start-->
 ![[_attachments/INBO2023-Questions-en/INBO2023-Questions-en_p8_f6.png]]
@@ -343,10 +352,10 @@ X, Y and Z most likely respectively represent:
 
 P, Q, X and Y respectively represent:
 
-- **A.** oleic acid, stearic acid, proximal part and distal part.
-- **B.** palmitic acid, stearic acid, distal part and mid part.
-- **C.** stearic acid, oleic acid, distal part and proximal part.
-- **D.** stearic acid, palmitic acid, mid part and distal part.
+(A) oleic acid, stearic acid, proximal part and distal part.
+(B) palmitic acid, stearic acid, distal part and mid part.
+(C) stearic acid, oleic acid, distal part and proximal part.
+(D) stearic acid, palmitic acid, mid part and distal part.
 
 <!--fig:start-->
 ![[_attachments/INBO2023-Questions-en/INBO2023-Questions-en_p9_f7.png]]
@@ -364,10 +373,10 @@ P, Q, X and Y respectively represent:
 
 Select the correct statement from the following.
 
-- **A.** The continuous decrease in RMR upto 10°C shows that the animal is a heterotherm.
-- **B.** The cost for thermoregulation decreases as the animal grows older.
-- **C.** The body temperature of newborn is much higher than the older animal.
-- **D.** As the animal grows older, the metabolic requirements of the animal decrease.
+(A) The continuous decrease in RMR upto 10°C shows that the animal is a heterotherm.
+(B) The cost for thermoregulation decreases as the animal grows older.
+(C) The body temperature of newborn is much higher than the older animal.
+(D) As the animal grows older, the metabolic requirements of the animal decrease.
 
 <!--fig:start-->
 ![[_attachments/INBO2023-Questions-en/INBO2023-Questions-en_p9_f8.png]]
@@ -385,10 +394,10 @@ Select the correct statement from the following.
 
 P, Q and R respectively are:
 
-- **A.** free fatty acids, glucose and insulin.
-- **B.** insulin, liver glycogen and free fatty acids.
-- **C.** ketone bodies, glucagon and insulin.
-- **D.** glucagon, glucose and liver glycogen.
+(A) free fatty acids, glucose and insulin.
+(B) insulin, liver glycogen and free fatty acids.
+(C) ketone bodies, glucagon and insulin.
+(D) glucagon, glucose and liver glycogen.
 
 <!--fig:start-->
 ![[_attachments/INBO2023-Questions-en/INBO2023-Questions-en_p10_f9.png]]
@@ -404,10 +413,10 @@ P, Q and R respectively are:
 
 (1 point) Assume that independent orientation of chromosomes in meiosis and random union of gametes produced by male and female of a species are the only responsible factors for genetic variations in their offspring. If the diploid chromosome number of this species is 40, the number of possible combinations of chromosomes for their sperm / ovum is $A^P$ and number of possible combinations of chromosomes for their offspring is $B^Q$, then values of A, B, P and Q would be:
 
-- **A.** A=20, B=20, P=40, Q=40
-- **B.** A=40, B=40, P=20, Q=20
-- **C.** A=2, B=2, P=20, Q=40
-- **D.** A=2, B=2, P=40, Q=40
+(A) A=20, B=20, P=40, Q=40
+(B) A=40, B=40, P=20, Q=20
+(C) A=2, B=2, P=20, Q=40
+(D) A=2, B=2, P=40, Q=40
 
 **Topic:** [[Modern-Quantum Physics]]
 **Metodi:** [[Statistical Averaging (metodo)|Statistical Averaging]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -418,10 +427,10 @@ P, Q and R respectively are:
 
 (1 point) Consider the genome of a diploid organism. The palindromic recognition site for the restriction enzyme P occurs once in a certain intergenic region of this genome. A mutation arises in the recognition site of P in this region of the genome that makes the new palindromic site susceptible to restriction enzyme Q but not to P anymore. This mutation spreads in the population. Consider (i) random mating and (ii) absence of any correlation of this mutation with fitness and (iii) P and Q are identical to each other except for the site they recognize. After a long time in evolutionary terms, most of the genomes in the population will be cleaved by:
 
-- **A.** only P
-- **B.** only Q
-- **C.** neither P nor Q
-- **D.** both P and Q
+(A) only P
+(B) only Q
+(C) neither P nor Q
+(D) both P and Q
 
 **Topic:** [[Modern-Quantum Physics]]
 **Metodi:** [[Statistical Averaging (metodo)|Statistical Averaging]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -432,10 +441,10 @@ P, Q and R respectively are:
 
 (1 point) Consider a hypothetical species where meiotic cell division occurs after zygote formation. This organism is likely to be:
 
-- **A.** sexual diploid.
-- **B.** asexual diploid.
-- **C.** sexual haploid.
-- **D.** asexual haploid.
+(A) sexual diploid.
+(B) asexual diploid.
+(C) sexual haploid.
+(D) asexual haploid.
 
 **Topic:** [[Modern-Quantum Physics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -446,10 +455,10 @@ P, Q and R respectively are:
 
 (1 point) Considering the extant animals with flight, what is the minimum number of independent migration events to land assuming that life originated in oceans?
 
-- **A.** 1
-- **B.** 2
-- **C.** 3
-- **D.** 4
+(A) 1
+(B) 2
+(C) 3
+(D) 4
 
 **Topic:** [[Modern-Quantum Physics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]]
@@ -460,10 +469,10 @@ P, Q and R respectively are:
 
 (1 point) Genetic drift is a random fluctuation in allelic frequencies owing to the variations in reproductive fitness in populations. The chance of drift causing gene fixation is highest:
 
-- **A.** in small populations.
-- **B.** in large populations.
-- **C.** when neutral genes are located near genes under selection.
-- **D.** when genes are under negative selection.
+(A) in small populations.
+(B) in large populations.
+(C) when neutral genes are located near genes under selection.
+(D) when genes are under negative selection.
 
 **Topic:** [[Modern-Quantum Physics]]
 **Metodi:** [[Statistical Averaging (metodo)|Statistical Averaging]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -476,10 +485,10 @@ P, Q and R respectively are:
 
 The inheritance pattern of the trait is most likely to be:
 
-- **A.** X-linked recessive
-- **B.** Autosomal recessive
-- **C.** X-linked dominant
-- **D.** Autosomal dominant with incomplete penetrance
+(A) X-linked recessive
+(B) Autosomal recessive
+(C) X-linked dominant
+(D) Autosomal dominant with incomplete penetrance
 
 <!--fig:start-->
 ![[_attachments/INBO2023-Questions-en/INBO2023-Questions-en_p11_f10.png]]
@@ -504,10 +513,10 @@ The inheritance pattern of the trait is most likely to be:
 
 Mark the correct statement.
 
-- **A.** III could be clayey soil with the maximum field capacity among I – IV.
-- **B.** I could be sandy soil with maximum field capacity among I – IV.
-- **C.** II could be sandy soil with least water retention capacity among I - IV.
-- **D.** IV could be silty soil with least water retention capacity among I - IV.
+(A) III could be clayey soil with the maximum field capacity among I – IV.
+(B) I could be sandy soil with maximum field capacity among I – IV.
+(C) II could be sandy soil with least water retention capacity among I - IV.
+(D) IV could be silty soil with least water retention capacity among I - IV.
 
 **Topic:** [[Fluid Mechanics]], [[Elasticity & Materials]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]]
@@ -525,10 +534,10 @@ ii. In the MID region, during low tide exposure period, maximum photosynthesis w
 iii. In the UP region, animals resistant to desiccation stress (dry, hot & direct sunlight during low tides) are more likely to be found.
 iv. An animal having its fundamental niche in MID and UP regions may have its realized niche in the MID region due to inter-specific competition.
 
-- **A.** i and ii only
-- **B.** iii and iv only
-- **C.** i, ii and iii
-- **D.** iv only
+(A) i and ii only
+(B) iii and iv only
+(C) i, ii and iii
+(D) iv only
 
 <!--fig:start-->
 ![[_attachments/INBO2023-Questions-en/INBO2023-Questions-en_p12_f11.png]]
@@ -546,10 +555,10 @@ iv. An animal having its fundamental niche in MID and UP regions may have its re
 
 Which of the following statements is correct?
 
-- **A.** Type III curve represents fish and Type I curve represents frog since adult frogs are prey species for many predators and hence the mortality rate for adults will be high.
-- **B.** Both fish and frog will show Type III curve.
-- **C.** Mosquito and frog lay their eggs in water but adults live on land. The rate of mortality and survivorship for both the species in water and on land will respectively be curves III and II.
-- **D.** Both mosquito and frog pass through metamorphosis stages where high mortality occurs, hence they both will show curve type I.
+(A) Type III curve represents fish and Type I curve represents frog since adult frogs are prey species for many predators and hence the mortality rate for adults will be high.
+(B) Both fish and frog will show Type III curve.
+(C) Mosquito and frog lay their eggs in water but adults live on land. The rate of mortality and survivorship for both the species in water and on land will respectively be curves III and II.
+(D) Both mosquito and frog pass through metamorphosis stages where high mortality occurs, hence they both will show curve type I.
 
 <!--fig:start-->
 ![[_attachments/INBO2023-Questions-en/INBO2023-Questions-en_p13_f12.png]]
@@ -567,10 +576,10 @@ Which of the following statements is correct?
 
 What can be the most plausible explanation for these findings?
 
-- **A.** The two habitats must be very different from each other in terms of temperature and humidity.
-- **B.** The two species observed by group 1 must have been physically isolated from each other.
-- **C.** Species observed by group 2 must have experienced post-zygotic barrier.
-- **D.** Pre-zygotic barrier is stronger in species studied by group 2 than that studied by group 1.
+(A) The two habitats must be very different from each other in terms of temperature and humidity.
+(B) The two species observed by group 1 must have been physically isolated from each other.
+(C) Species observed by group 2 must have experienced post-zygotic barrier.
+(D) Pre-zygotic barrier is stronger in species studied by group 2 than that studied by group 1.
 
 <!--fig:start-->
 ![[_attachments/INBO2023-Questions-en/INBO2023-Questions-en_p13_f13.png]]
@@ -606,10 +615,10 @@ Which of the following profiles match the variation of body temperature of a mod
 
 (1 point) Alcock (1979) while studying reproductive strategies of Digger Bees (Centris pallida) identified two different strategies, patrolling and hovering. Patrolling involves activities such as finding virgin females buried in the nest, excavating them and mating with them. Excavation takes a few minutes during which there is a chance that other males might arrive resulting in violent fights. Hovering males, on the other hand, hover near flowering trees and wait for receptive females to fly by. Mating success is more in patrolling as compared to hovering. Which of the following statements is correct?
 
-- **A.** Smaller males may prefer patrolling and larger males may prefer hovering to give tough competition for reproduction.
-- **B.** Larger males may prefer patrolling and smaller males may prefer hovering for better reproductive success.
-- **C.** All males irrespective of their size would prefer patrolling strategy for better reproductive success.
-- **D.** Larger and smaller males both may prefer hovering to avoid violent fights.
+(A) Smaller males may prefer patrolling and larger males may prefer hovering to give tough competition for reproduction.
+(B) Larger males may prefer patrolling and smaller males may prefer hovering for better reproductive success.
+(C) All males irrespective of their size would prefer patrolling strategy for better reproductive success.
+(D) Larger and smaller males both may prefer hovering to avoid violent fights.
 
 **Topic:** [[Modern-Quantum Physics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Statistical Averaging (metodo)|Statistical Averaging]]
@@ -627,10 +636,10 @@ ii. Predation on young decreases in the direction from P to Q.
 iii. Food availability becomes abundant in the direction of Q to P.
 iv. Competition for nesting sites increases from P to Q.
 
-- **A.** i and iii
-- **B.** ii and iii
-- **C.** iii and iv
-- **D.** Only iv
+(A) i and iii
+(B) ii and iii
+(C) iii and iv
+(D) Only iv
 
 <!--fig:start-->
 ![[_attachments/INBO2023-Questions-en/INBO2023-Questions-en_p15_f16.png]]
@@ -755,10 +764,10 @@ Elements: P: Silicon, Q: Copper, R: Manganese, S: Sulfur
 
 Choose the correct option:
 
-- **A.** I: S, II: P, III: R, IV: Q
-- **B.** I: P, II: R, III: Q, IV: S
-- **C.** I: S, II: R, III: Q, IV: P
-- **D.** I: R, II: S, III: P, IV: Q
+(A) I: S, II: P, III: R, IV: Q
+(B) I: P, II: R, III: Q, IV: S
+(C) I: S, II: R, III: Q, IV: P
+(D) I: R, II: S, III: P, IV: Q
 
 **Topic:** [[Modern-Quantum Physics]], [[Electrostatics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -882,11 +891,11 @@ II. Dextrose 5% solution (Isotonic)
 III. Dextrose 2.5% solution (Hypotonic)
 
 Descriptions:
-- **A.** Initially acts as isotonic and then hypotonic solution.
-- **B.** Used to replace sodium losses in burn injuries.
-- **C.** Used to treat cellular dehydration but should not be used with blood products.
-- **D.** Should not be used in pulmonary oedema.
-- **E.** Used to treat hypernatremia.
+(A) Initially acts as isotonic and then hypotonic solution.
+(B) Used to replace sodium losses in burn injuries.
+(C) Used to treat cellular dehydration but should not be used with blood products.
+(D) Should not be used in pulmonary oedema.
+(E) Used to treat hypernatremia.
 
 Match the descriptions to the appropriate solution and fill in the blanks with the appropriate number of the fluid (I – III).
 

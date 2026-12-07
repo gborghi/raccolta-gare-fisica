@@ -137,112 +137,117 @@ Choose the value of the coefficient $B$ in the formula $U = BN^{\beta}$ such tha
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Torsione: costruzione della curva di potenziale**
+**Torsione: Costruzione della curva del potenziale**
 
-*Prova sperimentale — 12 gennaio 2026 (XXII IZhO). La prova sperimentale consiste in un problema e dura 4 ore.*
+*Gara sperimentale — 12 gennaio 2026 (XXII IZhO). La gara sperimentale consiste in un unico problema. Questa parte della gara dura 4 ore.*
 
-Il comportamento dei sistemi meccanici con un grado di libertà è completamente determinato dalla dipendenza dell’energia potenziale del sistema dalla coordinata; il grafico di tale dipendenza viene chiamato curva di potenziale. In molti casi, il calcolo teorico di questa dipendenza può risultare complicato, o addirittura impossibile. In tali situazioni, la curva di potenziale può essere ottenuta sulla base di dati sperimentali.
+Il comportamento dei sistemi meccanici a un grado di libertà è interamente determinato dalla dipendenza dell'energia potenziale del sistema dalla coordinata, il cui grafico è chiamato curva potenziale. In molti casi, il calcolo teorico di tale dipendenza può risultare complicato e talvolta persino impossibile. In tali situazioni, la curva potenziale può essere ottenuta sulla base di dati sperimentali.
 
-In questo lavoro si chiede di determinare la dipendenza dell’energia potenziale dalla coordinata per il caso di un’asta metallica in rotazione libera, sospesa da due fili verticali. Durante tutti gli esperimenti, mantenere costanti la lunghezza dei fili $l$ e la distanza tra di essi $h$.
+In questo lavoro, si deve determinare la dipendenza dell'energia potenziale dalla coordinata per la rotazione libera di una sbarra metallica sospesa mediante due fili verticali. Durante tutti gli esperimenti, mantenere costanti la lunghezza del filo $l$ e la distanza tra i fili $h$.
 
 ![[IZhO-2026-PhysExp_eng_p2_f1.png]]
 
-Per effettuare le misurazioni, seguire la seguente procedura. Partendo dalla posizione iniziale, quando i fili sono verticali (1), ruotare l’asta di mezzo giro (2) in modo che i fili entrino in contatto. Successivamente continuare a ruotare l’asta fino a quando i fili non siano avvolti tra loro, effettuando il numero necessario di giri completi $N$ (3). Dopo di ciò, ruotare l’asta di un altro quarto di giro e lasciarla andare. Avviare il cronometro soltanto quando, durante lo svolgimento dei fili, l’asta raggiunge nuovamente la posizione (3). Misurare quindi il tempo impiegato per effettuare il numero necessario di giri fino alla posizione (4). Nei calcoli, si assuma che la velocità angolare dell’asta nella posizione iniziale (3) sia zero, nonostante l’aggiunta di quel quarto di giro.
+Per effettuare le misurazioni, seguire la procedura seguente. Partendo dalla posizione iniziale, quando le filettature sono verticali (1), ruotare la barra di mezzo giro (2), in modo che le filettature entrino in contatto. Poi continuare a ruotare la barra in modo che le filettature si avvolgano, compiendo il numero richiesto di giri completi $N$ (3). Successivamente, ruotare la barra di un quarto di giro in più e rilasciarla. Avviare il cronometro solo quando, durante lo svolgimento, la barra raggiunge di nuovo la posizione (3). Dopodiché, misurare il tempo necessario per compiere il numero richiesto di giri di rotazione fino alla posizione (4). Nei calcoli, si assuma che la velocità angolare della barra nella posizione iniziale (3) sia nulla, nonostante il quarto di giro in più.
 
 ![[IZhO-2026-PhysExp_eng_p2_f2.png]]
 
-In questo problema vengono utilizzate due coordinate interconnesse: $N$ – il numero di giri effettuati durante la torsione dei fili, contati dalla posizione inferiore dell’asta (2) verso l’alto; $k$ – il numero di giri compiuti dall’asta durante lo svolgimento dei fili, contati partendo dalla posizione (3) con $N = 30$ e andando verso il basso. L’unità di misura per queste coordinate è “un giro”. Di conseguenza, l’unità di velocità $V$ è “numero di giri al secondo”, con dimensione $[V] = \text{s}^{-1}$. Per misurare l’energia viene utilizzato il quadrato della velocità, ovvero $E = V^2$, che è proporzionale all’energia cinetica rotazionale dell’asta. In questo caso, l’unità di energia viene definita come $[E] = \text{s}^{-2}$ – ***Ku*** (unità kazaka). L’energia potenziale dell’asta è considerata zero nella posizione (3) per $N = 30$, a meno che non venga specificata un’altra posizione “zero”.
+In questo problema si utilizzano due coordinate interconnesse: $N$ – il numero di giri durante la torsione dei fili, contati a partire dalla posizione inferiore dell'asta (2) verso l'alto; $k$ – il numero di giri compiuti dall'asta durante lo svolgimento dei fili, contati a partire dalla posizione (3) a $N = 30$ verso il basso. L'unità di misura delle coordinate è "un giro". Di conseguenza, l'unità di velocità $V$ è "numero di giri al secondo", con dimensione $[V] = \text{s}^{-1}$. Come misura dell'energia, si utilizza il quadrato della velocità $E = V^2$, che è proporzionale all'energia cinetica rotazionale dell'asta. Chiamiamo l'unità di energia in questo caso $[E] = \text{s}^{-2}$ – ***Ku*** (unità kazaka). Si assume che l'energia potenziale dell'asta sia nulla nella posizione (3) per $N = 30$, a meno che non venga specificata un'altra posizione di "zero".
 
 ### Parte 1. Introduzione teorica
 
-La massa dell’asta è $m_1 = 50{,}0$ g, mentre la massa di un dado è $m_2 = 6{,}4$ g.
+La massa della sbarra è di $m_1 = 50.0$ g, e la massa di una dado è di $m_2 = 6.4$ g.
 
-**1.1** Esprimere l’unità di energia ***Ku*** in joule e calcolarne il valore numerico.
+**1.1** Esprimi l'unità di energia ***Ku*** in joule e calcola il suo valore numerico.
 
-Durante le misurazioni, è necessario determinare i tempi $t(k)$ durante i quali l’asta compie $k$ giri. Si supponga che questa dipendenza possa essere approssimativamente descritta dalla formula
+Durante le misurazioni, è necessario misurare i tempi $t(k)$ durante i quali l'asta compie $k$ giri. Si supponga che questa dipendenza sia descritta approssimativamente dalla formula
 
 $$t(k) = Ak^{\alpha},$$
 
 dove $A, \alpha$ sono costanti.
 
-**1.2** Ricavare una formula per calcolare la velocità $V(k)$ e l’energia cinetica $E(k)$ in unità ***Ku***, in funzione della coordinata $k$, che può essere considerata formalmente continua. Esprimerle in termini dei parametri $A$, $\alpha$ e $k$.
+**1.2** Deriva una formula per calcolare la velocità $V(k)$ e l'energia cinetica $E(k)$ in unità ***Ku*** in funzione della coordinata $k$, che può essere trattata formalmente come continua. Esprimi tali grandezze in termini dei parametri $A$, $\alpha$ e $k$.
 
-Si assuma che l’energia potenziale $U$ sia zero nella posizione (2), e si supponga che la sua dipendenza dalla coordinata $N$ possa essere approssimativamente descritta dalla seguente formula:
+Si assuma che l'energia potenziale $U$ sia nulla nella posizione (2), e si consideri che la sua dipendenza dalla coordinata $N$ sia approssimativamente descritta dalla formula:
 
 $$U(N) = BN^{\beta}.$$
 
-Si indichi con $T$ il tempo necessario perché l’asta si srotoli dalla posizione iniziale (3) alla posizione inferiore (4). In queste condizioni, la dipendenza approssimativa di $T(N)$ è data dalla formula %% Kepler: nel PDF la formula di T(N) non è stampata (la frase finisce qui; più avanti, in 4.4, compare T(N) = GN^γ). %%
+Si indichi con $T$ il tempo necessario affinché la sbarra si srotoli dalla posizione iniziale (3) alla posizione inferiore (4). In queste condizioni, la dipendenza approssimata $T(N)$ è data dalla formula %% Kepler: nel PDF la formula di T(N) non è stampata (la frase finisce qui; più avanti, in 4.4, compare T(N) = GN^γ). %%
 
-**1.3** Esprimere l’esponente $\gamma$ in termini dell’esponente $\beta$.
+**1.3** Esprimi l'esponente $\gamma$ in funzione dell'esponente $\beta$.
 
 ### Parte 2. Studio della legge del moto
 
-Posizionare l’asta nella posizione iniziale (3) con $N = 30$. Lasciare andare l’asta e utilizzare un cronometro con memoria dei giri (lap) per registrare i valori $t(k)$ durante i quali l’asta compie $k$ giri dalla posizione iniziale. Eseguire le misurazioni nell’intervallo $k = 0$ a $30$, raccogliendo dati ogni tre giri.
+Posiziona la sbarra nella posizione iniziale (3) con $N = 30$. Rilascia la sbarra e utilizza un cronometro con memoria dei giri per registrare i tempi $t(k)$ durante i quali la sbarra compie $k$ giri a partire dalla posizione iniziale. Esegui le misurazioni nell'intervallo da $k = 0$ a $30$, raccogliendo i dati ogni tre giri.
 
 **2.1** Inserire i valori misurati $t(k)$ nella Tabella 1.
 
-**2.2** Tracciare il grafico della legge del moto $k(t)$.
+**2.2** Traccia il grafico della legge del moto $k(t)$.
 
-Per calcolare la velocità dell’asta a partire dai dati sperimentali, utilizzare la formula simmetrica
+Per calcolare la velocità della barra a partire dai dati sperimentali, utilizzare la formula simmetrica.
 
 $$V(k) = \frac{6}{t(k+3) - t(k-3)}.$$
 
-**2.3** Utilizzando i dati sperimentali, calcolare i valori dell’energia cinetica $E(k)$ per tutte le coordinate $k$ misurate. Inserire i risultati nella Tabella 1, nella colonna “$E(k)$ (exp.).”
+**2.3** Utilizzando i dati sperimentali, calcolare i valori dell'energia cinetica $E(k)$ per tutti i valori misurati della coordinata $k$. Inserire i risultati nella Tabella 1, nella colonna "$E(k)$ (exp.)".
 
-**2.4** Tracciare la dipendenza $E(k)$ ottenuta. Etichettarla come “N. 1”.
+**2.4** Traccia il grafico della dipendenza risultante $E(k)$. Etichettala come n. 1.
 
-**2.5** Scrivere la formula dell’energia potenziale dell’asta $U(k)$, esprimendola in termini di $E(k)$.
+**2.5** Scrivi la formula per l'energia potenziale della sbarra $U(k)$, esprimendola in termini di $E(k)$.
 
-**2.6** Tracciare la dipendenza di $t(k)$ dal numero di giri $k$ utilizzando una scala logaritmica.
+**2.6** Rappresenta graficamente la dipendenza di $t(k)$ dal numero di spire $k$ utilizzando una scala logaritmica.
 
 **2.7** Calcolare i valori dei parametri $A$ e $\alpha$, e stimare le loro incertezze.
 
-**2.8** Utilizzando i valori ottenuti per i parametri $A$ e $\alpha$, calcolare i valori dell’energia cinetica $E(k)$ secondo quanto indicato nella Sezione 1.2. Inserire i risultati nella Tabella 1, nella colonna “$E(k)$ (theor.).”
+**2.8** Utilizzando i valori ottenuti dei parametri $A$ e $\alpha$, calcolare i valori dell'energia cinetica $E(k)$ in conformità con la Sezione 1.2. Inserire i risultati nella Tabella 1, nella colonna "$E(k)$ (teor.)".
 
-**2.9** Tracciare la dipendenza calcolata dell’energia cinetica dell’asta $E(k)$ sullo stesso grafico utilizzato nella Sezione 2.4. Etichettarla come “N. 2”.
+**2.9** Rappresenta graficamente, sullo stesso grafico della Sezione 2.4, la dipendenza calcolata dell'energia cinetica della sbarra $E(k)$. Etichettalo come n. 2.
 
-### Parte 3. Sondaggio passo per passo
+### Parte 3. Sondaggio Passo Passo
 
-In questa parte, non è necessario stimare le incertezze. Per determinare i parametri delle relazioni osservate, utilizzare il metodo grafico.
+In questa parte, non è richiesta la stima delle incertezze. Per determinare i parametri delle dipendenze, utilizzare il metodo grafico.
 
-Più piccolo è l’intervallo, più accurate sono le formule approssimative che descrivono il movimento. In questa parte del lavoro, si chiede di studiare il movimento dell’asta in piccoli intervalli di variazione della coordinata $N$, i cui limiti sono specificati nelle ***Writing Sheets*** (fogli risposte). Il valore più alto corrisponde alla posizione iniziale. Per ogni intervallo, è necessario misurare il tempo impiegato dall’asta per compiere $k = 10$ giri rispetto alla posizione iniziale; la coordinata $k$ varia da 1 a 10 all’interno di ciascun intervallo. Eseguire le misurazioni con un passo di $\Delta k = 1$, utilizzando un cronometro con memoria dei giri (lap) e registrando il tempo trascorso dopo ogni giro dell’asta.
+Più piccolo è l'intervallo, più accuratamente le formule approssimate (di adattamento) descrivono il moto. In questa parte del lavoro, è richiesto di studiare il moto della sbarra negli intervalli piccoli di variazione della coordinata $N$, i cui limiti sono specificati nelle ***Schede di scrittura***. Il valore più grande corrisponde alla posizione iniziale. Per ogni intervallo, si deve misurare la legge del moto, ossia i tempi durante i quali la sbarra compie $k = 10$ giri a partire dalla posizione iniziale. All'interno di ciascun intervallo assegnato della coordinata $N$, la coordinata $k$ varia da 1 a 10. Eseguire le misurazioni con un passo $\Delta k = 1$. Utilizzare un cronometro con memoria dei giri e registrare il tempo dopo ogni giro della sbarra.
 
-Per ogni intervallo, si assume che la relazione temporale $t(k)$ possa essere approssimativamente descritta dalla funzione $t(k) = Ak^{\alpha}$, con valori specifici per i parametri $A$ e $\alpha$, da determinare. Per ciascun intervallo specificato, eseguire i seguenti compiti.
+Per ciascun intervallo, si assuma che la dipendenza ottenuta $t(k)$ possa essere descritta approssimativamente dalla funzione $t(k) = Ak^{\alpha}$, con i propri valori dei parametri $A$ e $\alpha$, che è necessario determinare. Per ciascuno degli intervalli specificati, svolgere i seguenti compiti.
 
-**3.1** Misurare i tempi $t(k)$ impiegati dall’asta per compiere $k$ giri rispetto alla posizione iniziale.
+**3.1** Misurare i valori dei tempi $t(k)$ durante i quali la sbarra compie $k$ giri a partire dalla posizione iniziale.
 
-**3.2** Tracciare la relazione $t(k)$ sulle sezioni predisposte delle ***Writing Sheets*** (fogli risposte), utilizzando una scala logaritmica.
+**3.2** Rappresenta graficamente la dipendenza di $t(k)$ rispetto alle sezioni predisposte dei ***Fogli di Scrittura*** utilizzando una scala logaritmica.
 
-**3.3** Tracciare una retta di interpolazione per gli ultimi sei punti (per valori di $k$ da 5 a 10).
+**3.3** Traccia una linea retta di smussamento passante per gli ultimi sei punti (per i valori di $k$ da 5 a 10).
 
-**3.** Utilizzando il grafico lineare costruito, determinare i valori dei parametri $A$ e $\alpha$, indicando le formule utilizzate per il loro calcolo. %% Kepler: numerato «3.» nel PDF (sarebbe 3.4). %%
+**3.** Utilizzando il grafo lineare costruito, determinare i valori dei parametri $A$ e $\alpha$, indicando le formule utilizzate per il loro calcolo. %% Kepler: numerato «3.» nel PDF (sarebbe 3.4). %%
 
-**3.5** Calcolare la variazione dell’energia cinetica dell’asta $E_{5-10} = E(10) - E(5)$ quando la coordinata $k$ cambia da 5 a 10. Indicare la formula utilizzata per calcolare questa quantità.
+**3.5** Calcolare la variazione dell'energia cinetica della barra $E_{5-10} = E(10) - E(5)$ quando la coordinata $k$ varia da 5 a 10. Fornire la formula utilizzata per calcolare questa grandezza.
 
-Riassumere i risultati ottenuti. Per farlo, si assuma che l’asta si srotoli partendo dalla posizione iniziale $N = 30$.
+Riassumi i risultati ottenuti. A tal fine, supponi che la sbarra si svolga dalla posizione iniziale $N = 30$.
 
-**3.6** Utilizzando i dati ottenuti in questa parte, calcolare i valori dell’energia cinetica dell’asta $E(k)$ dopo $k = 5, 10, 15, 20, 25$ e 30 giri. Disegnare, sul grafico della Sezione 2.4, la dipendenza ottenuta in questa parte. Etichettarla come “N. 3”.
+**3.6** Utilizzando i dati ottenuti in questa parte, calcolare i valori dell'energia cinetica della sbarra $E(k)$ dopo $k = 5, 10, 15, 20, 25$ e dopo 30 giri. Sul grafico della Sezione 2.4, riportare la dipendenza ottenuta in questa parte. Etichettarla come n. 3.
 
-### Parte 4. Tempo di srotolamento
+### Parte 4. Tempo di rilassamento
 
-In questa parte, è necessario studiare la dipendenza del tempo totale di srotolamento $T(N)$ dell’asta dal numero iniziale di giri $N$ fino alla posizione inferiore (4).
+In questa parte, è richiesto di indagare la dipendenza del tempo totale di svolgimento $T(N)$ della sbarra dal valore iniziale $N$ fino alla posizione inferiore (4).
 
-**4.1** Misurare la dipendenza del tempo totale di srotolamento $T(N)$ dal numero di giri $N$ per i valori $N = 5, 10, 15, 20, 25, 30..$
+**4.1** Misurare la dipendenza del tempo totale di svolgimento $T(N)$ della sbarra dal numero di giri $N$ per $N = 5, 10, 15, 20, 25, 30..$
 
-**4.2** Stimare l’incertezza nella misurazione del tempo di srotolamento per $N = 10$. Per farlo, eseguire almeno cinque misurazioni di questo tempo.
+**4.2** Stimare l'incertezza nella misurazione del tempo di svolgimento per $N = 10$. A tale scopo, effettuare almeno cinque misurazioni di tale tempo.
 
-**4.3** Disegnare la dipendenza ottenuta $T(N)$ utilizzando una scala logaritmica.
+**4.3** Tracciare il grafico della dipendenza ottenuta $T(N)$ utilizzando una scala logaritmica.
 
-**4.4** Supponendo che questa dipendenza sia descritta dalla formula $T(N) = GN^{\gamma}$, determinare l’esponente $\gamma$ in questa formula.
+**4.4** Ipotizzando che questa dipendenza sia descritta dalla formula $T(N) = GN^{\gamma}$, determina l'esponente $\gamma$ in questa formula.
 
-**4.5** Utilizzando il valore ottenuto per l’esponente $\gamma$, calcolare il valore dell’esponente $\beta$ nella formula che descrive la dipendenza dell’energia potenziale dalla coordinata, $U = BN^{\beta}$.
+**4.5** Utilizzando il valore ottenuto per l'esponente $\gamma$, calcolare il valore dell'esponente $\beta$ nella formula per la dipendenza dell'energia potenziale dalla coordinata, $U = BN^{\beta}$.
 
-Si assuma che lo srotolamento dell’asta inizi dalla posizione $N = 30$.
+Si assuma che lo svolgimento della sbarra inizi dalla posizione $N = 30$.
 
-**4.6** Calcolare i valori dell’energia cinetica $E(k)$ dell’asta dopo $k = 5, 10, 15, 20, 25, 30$ giri. Indicare le formule utilizzate per il calcolo di $E(k)$.
+**4.6** Calcola i valori dell'energia cinetica della sbarra $E(k)$ dopo $k = 5, 10, 15, 20, 25, 30$ giri. Indica le formule che hai utilizzato per calcolare $E(k)$.
 
-Scegliere il valore del coefficiente $B$ nella formula $U = BN^{\beta}$ in modo che il valore dell’energia cinetica a $k = 30$ coincida con quello calcolato nella Sezione 3.6.
+Scegli il valore del coefficiente $B$ nella formula $U = BN^{\beta}$ in modo che il valore dell'energia cinetica in $k = 30$ coincida con il valore di tale energia calcolato nella Sezione 3.6.
 
-**4.7** Tracciare, sul grafico della Sezione 2.4, la dipendenza ottenuta in questa parte. Etichettarla come “N. 4”.
+**4.7** Rappresenta sul grafico della Sezione 2.4 la dipendenza ottenuta in questa parte. Etichettala come n. 4.
 
-*La Tabella 1 e i fogli di lavoro non sono presenti nel PDF ufficiale. Il cronometro utilizzato è descritto in [[prove/instruction_stopwatch_eng#q01|istruzioni dei cronometri FS-810 e FS-830]].*
+*La Tabella 1 e i Fogli di Scrittura non sono presenti nel PDF ufficiale. Il cronometro utilizzato è descritto in [[prove/instruction_stopwatch_eng#q01|istruzioni dei cronometri FS-810 e FS-830]].*
+
+**Topic:** [[Rotational Dynamics]]
+**Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]]
+**Risposta:** **valori della soluzione ufficiale (sperimentale): 1.1) con a = 25 cm e h = 15 cm, 1 Ku ≈ 6.35·10⁻³ J · 1.2) V(k) = k^(1−α)/(αA), E(k) = V² = (k^(1−α)/(αA))² · 1.3) γ = 1 − β/2 · 2.5) U(k) = −E(k) · 2.7) α = 0.684 ± 0.006, ln A = 1.50 ± 0.02, A = 4.48 Ku, ΔA = ±0.07 Ku · 3.4) per gli intervalli 35–25, 30–20, 25–15, 20–10, 15–5, 10–0: α = 0.672, 0.664, 0.680, 0.672, 0.676, 0.648 e A = 4.482, 4.807, 4.953, 5.366, 5.930, 7.029 · 3.5) E₅₋₁₀ = E(10) − E(5) = (10^(1−α)/(αA))² − (5^(1−α)/(αA))² = 0.182, 0.172, 0.138, 0.127, 0.100, 0.094 Ku · 3.6) E(k) per k = 5, 10, 15, 20, 25, 30: 0.182, 0.354, 0.492, 0.619, 0.719, 0.814 Ku · 4.4) γ = 0.45 · 4.5) β = 2(1 − γ) = 1.10 · 4.6) E′(k) = U′(30) − U′(N − k) con U′ = N^β, normalizzata con E(30) = 0.814 Ku: E(k) per k = 5, 10, 15, 20, 25, 30: 0.149, 0.294, 0.436, 0.572, 0.702, 0.814 Ku**

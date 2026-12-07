@@ -10,6 +10,13 @@ pdf: gare di altri paesi/Spagna/Jaen/2025 Examen resuelto.pdf
 cluster: Termodinamica
 n_problemi: '10'
 tags:
+  - topic/newtonian-mechanics
+  - topic/conservation-of-energy
+  - topic/conservation-of-momentum
+  - topic/electrostatics
+  - topic/electromagnetic-induction
+  - topic/magnetism
+  - topic/thermodynamics
   - kg/prova
   - anno/2025
   - paese/Spagna

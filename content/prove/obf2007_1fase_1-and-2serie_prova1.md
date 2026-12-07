@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2007 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/piston,object/cylinder"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2007 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/piston,object/cylinder,topic/newtonian-mechanics,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -78,6 +78,7 @@ Possiamo dire dalle quattro affermazioni sopra che:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Piston (object)|Piston]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **A**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -108,10 +109,11 @@ We can say from the above four statements that:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Piston (object)|Piston]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Answer:** **A**
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2007 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2007 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/thermodynamics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -156,6 +158,7 @@ Qual è l'approfondita percentuale di energia che arriva alle ruote del veicolo 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -176,10 +179,11 @@ What is the approximate percentage of energy that reaches the wheels of the vehi
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Answer:** **C**
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2007 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2007 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -244,34 +248,42 @@ Si può dire dalle affermazioni precedenti che:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Text 3** — The value of 17% of the losses can be reduced by good drivability. The BMW 325i Touring automobile has about 15,000 N of weight, distributed close to the ideal of 50% at the front and 50% at the rear. In the case of the Prius, with 12,000 N, this ratio is 60/40. The automobile, when braked, undergoes a transfer of weight from the rear part to the front part. Newton's first law: an automobile at rest or in Uniform Rectilinear Motion (URM) will remain that way until an external force acts on it. The second law: when a force is applied to an automobile, the change in motion is proportional to the force divided by the mass of the car ($\vec{F} = m\vec{a}$). The third law: for every force exerted on the automobile by another object, the automobile exerts a force of equal magnitude and opposite direction.
+**Text 3** — 17% of the losses can be reduced by good handling. The BMW 325i Touring has a weight of about 15,000 N, distributed close to the ideal 50% at the front and 50% at the rear. In the case of the Prius, with 12,000 N, this ratio is 60/40. When the car is braked, its weight shifts from the rear to the front. Newton's first law: a car at rest or in uniform rectilinear motion (MRU) will remain that way until an external force acts on it. The second law: when a force is applied to a car, the change in motion is proportional to the force divided by the car's mass ($\vec{F} = m\vec{a}$). The third law: for every force exerted on the car by another object, the car exerts a force of equal magnitude and opposite direction.
 
 **Question 3**
 
 After reading this third text, the two students continued the dialogue:
 
-I) – Yeah, we cause greater dynamic balance by braking the automobile violently, and thus a good understanding of Newton's laws helps us save fuel.
+I) – Indeed, by braking the car violently, we create greater dynamic equilibrium, and thus a good understanding of Newton's laws helps us save fuel.
 
-II) – Interesting. It is also good to know that we should avoid potholes, since the imbalances cause greater fuel use.
+II) – Interesting. It's also good to know that we should avoid potholes, since imbalances lead to greater fuel consumption.
 
-III) – Yeah, on a very flat road Newton's second law is the biggest factor in fuel economy.
+III) – Indeed, on a very flat road, Newton's second law is the biggest factor in fuel savings.
 
-IV) – And the weight of the BMW 325i Touring is divided into 6,000 N on each axle of the automobile, causing greater fuel economy.
+IV) – And the weight of the BMW 325i Touring is distributed as 6,000 N on each axle of the car, resulting in greater fuel economy.
 
-We can say of the statements above that:
+We can say of the above statements that:
 
-- **A.** All are incorrect
+- **A.** All of them are incorrect
 - **B.** II and III are correct.
 - **C.** Only II is correct.
 - **D.** Only II and IV are correct.
 - **E.** All are correct.
 
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Answer:** **C**
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2007 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+
+<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2007 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -342,6 +354,7 @@ Solo l'I è giusto.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **D**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -369,10 +382,14 @@ We can say of the three previous statements that:
 ![[_attachments/OBF2007_1Fase_1&2serie_prova1/OBF2007_1Fase_1&2serie_prova1_p4_f1.png]]
 *velocity-time graph for car motion*
 <!--fig:end-->
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Answer:** **D**
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2007 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2007 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -433,32 +450,40 @@ In relazione a queste affermazioni possiamo dire che:
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **E**
 
 <div class="qlang-split" data-lang="en"></div>
 
 **Question 5**
 
-Within the EPA (Environmental Protection Agency), an American environmental protection agency, there is a service that performs standardized gasoline consumption tests on different automobiles (fueleconomy.gov/feg/fe_test_schedules.shtml).
+Within the EPA (Environmental Protection Agency), an American environmental protection agency, there is a service that conducts standardized gasoline consumption tests on different automobiles (fueleconomy.gov/feg/fe_test_schedules.shtml).
 
-In one of the tests, a graph of speed × time was made for urban traffic. Regarding this graph we can say that:
+In one of the tests, a speed-versus-time graph was created for urban traffic. With regard to this graph, we can say that:
 
-I) In the approximate time interval between 780 s and 960 s the average speed of the automobile under test was approximately 25 km/h.
+I) Over the approximate time interval between 780 s and 960 s, the average speed of the car under test was approximately 25 km/h.
 
-II) In the approximate time interval between 180 s and 340 s the average speed of the automobile under test was exactly 80 km/h.
+II) In the approximate time interval between 180 s and 340 s, the average speed of the vehicle under test was exactly 80 km/h.
 
-III) In the approximate time interval between 120 s and 180 s the automobile under test was stopped.
+III) During the approximate time interval between 120 s and 180 s, the vehicle under test was stationary.
 
-Regarding these statements we can say that:
+With regard to these statements, we can say that:
 
-- **A.** All are incorrect.
+- **A.** All of them are incorrect.
 - **B.** Only I and III are correct.
 - **C.** Only II is correct.
 - **D.** All are correct.
 - **E.** Only III is correct.
 
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Answer:** **E**
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2007 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+
+<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2007 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -499,22 +524,30 @@ La velocità media più alta si è verificata nell'intervallo da 393 s a 484 s.
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **D**
 
 <div class="qlang-split" data-lang="en"></div>
 
 **Question 6**
 
-The standardized test below represents the movement of a car on a road. Note that the car never stopped. Regarding this new graph (speed × time for a road cycle), which of the statements below is correct?
+The following standardized test represents the motion of a car on a road. Note that the car never stopped. With regard to this new graph (speed vs. time for a road cycle), which of the statements below is correct?
 
 - **A.** The average acceleration up to 44 s is about 10 m/s².
-- **B.** In the interval from 44 s to 704 s the lowest speed was 20 m/s
+- **B.** In the interval from 44 s to 704 s, the lowest speed was 20 m/s
 - **C.** The approximate distance traveled by the car was 100 km.
 - **D.** The highest average speed occurred in the interval from 393 s to 484 s.
-- **E.** During the test there were 6 speed peaks.
+- **E.** During the test, 6 speed peaks occurred.
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Answer:** **D**
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2007 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2007 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -555,22 +588,30 @@ Se un veicolo sulla strada è in fase di accelerazione, quale forza agisce su qu
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Problem 7**
+**Question 7**
 
-If a vehicle on the road is being accelerated, what is the force acting on this vehicle to produce this acceleration?
+If a vehicle on the road is being accelerated, what force acts on this vehicle to produce this acceleration?
 
-- **A.** The force of the engines on the wheels.
-- **B.** The force of static friction of the tires on the asphalt.
-- **C.** The force of static friction of the asphalt on the tires.
-- **D.** The force of kinetic friction of the tires on the asphalt.
-- **E.** The normal force of the road on the automobile.
+- **A.** The force of the motors at the wheels.
+- **B.** The static friction force of the tires on asphalt.
+- **C.** The static friction force between the asphalt and the tires.
+- **D.** The kinetic friction force of the tires on asphalt.
+- **E.** The normal force exerted by the road on the car.
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Answer:** **C**
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2007 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2007 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -623,6 +664,7 @@ Considere, por simplicidade, que o Prius tem uma área $A$ virtual de 3 m². Sup
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -647,10 +689,11 @@ Considere, por simplicidade, que o Prius tem uma área $A$ virtual de 3 m². Sup
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Answer:** **C**
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2007 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/ball"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2007 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/ball,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -691,12 +734,13 @@ Nella figura seguente, i due veicoli sono in MRU con la stessa velocità e l'aut
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **D**
 
 <div class="qlang-split" data-lang="en"></div>
 
 **Question 9**
 
-In the figure below, the two vehicles are in uniform rectilinear motion with the same speed, and the convertible car "takes advantage" of the truck's slipstream to save fuel. The passenger in the convertible throws a small ball upward with an initial speed of 10 m/s. After how long should the ball return to this passenger's hand? If the horizontal distance traveled by the ball is 40 m, what is the speed of the truck?
+In the figure below, the two vehicles are in uniform rectilinear motion at the same speed, and the convertible car "takes advantage of" the vacuum behind the truck to save fuel. The passenger in the convertible throws a small ball upward with an initial speed of 10 m/s. After how much time should the ball return to this passenger's hand? If the horizontal distance traveled by the ball is 40 m, what is the speed of the truck?
 
 - **A.** 1.0 s and 18 km/h
 - **B.** 0.5 s and 36 km/h
@@ -704,9 +748,16 @@ In the figure below, the two vehicles are in uniform rectilinear motion with the
 - **D.** 2.0 s and 72 km/h
 - **E.** 1.0 s and 36 km/h
 
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Ball (object)|Ball]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Answer:** **D**
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2007 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+
+<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2007 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -747,12 +798,13 @@ Considerando che il coefficiente di attrito cinetico ($\mu$) tra asfalto e pneum
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **E**
 
 <div class="qlang-split" data-lang="en"></div>
 
 **Question 10**
 
-Considering the coefficient of kinetic friction ($\mu$) between the asphalt and the tire equal to 0.02 and the mass of the BMW car (text 3) equal to 1,500 kg, what will be the magnitude of the work done by the kinetic friction force over the distance traveled from the previous question?
+Considering the coefficient of kinetic friction ($\mu$) between asphalt and the tire to be 0.02, and the mass of the BMW car (text 3) to be 1,500 kg, what will be the magnitude of the work done by the kinetic friction force over the distance traveled in the previous question?
 
 - **A.** 11.0 kJ
 - **B.** 13.0 kJ
@@ -760,9 +812,16 @@ Considering the coefficient of kinetic friction ($\mu$) between the asphalt and 
 - **D.** 8.0 kJ
 - **E.** 12.0 kJ
 
+**Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
+**Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Answer:** **E**
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2007 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/battery"></span>
+
+<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2007 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/battery,topic/conservation-of-energy,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -803,22 +862,30 @@ Supponiamo che la Prius fosse a 20 m/s e che avesse visto la lombalgia elettroni
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **D**
 
 <div class="qlang-split" data-lang="en"></div>
 
 **Question 11**
 
-Suppose the Prius car was traveling at 20 m/s and saw the electronic speed bump that limits the speed to a maximum of 40 km/h. You then used the regenerative brake and a speed of 36 km/h was detected. Knowing that 54% of the total energy was wasted, how much energy was accumulated in the battery?
+Suppose the Prius was traveling at 20 m/s and saw the electronic speed bump that limits the speed to a maximum of 40 km/h. You then used regenerative braking, and a speed of 36 km/h was detected. Knowing that 54% of the total energy was wasted, how much energy was stored in the battery?
 
-- **A.** 82.8 J
+- **A.** 82,8 J
 - **B.** 79.2 kJ
-- **C.** 72.9 J
+- **C.** 72,9 J
 - **D.** 82.8 kJ
-- **E.** 79.2 J
+- **E.** 79,2 J
+
+**Topic:** [[Conservation of Energy]], [[Newtonian Mechanics]]
+**Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Battery (object)|Battery]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Answer:** **D**
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2007 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/pendulum"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2007 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/pendulum,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -871,28 +938,36 @@ III) In 1 sta aumentando di velocità, in 2 sta aumentando di velocità e in 3 s
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **D**
 
 <div class="qlang-split" data-lang="en"></div>
 
 **Question 12**
 
-A pendulum is fixed to the ceiling of an automobile. This pendulum can be called an accelerometer. Consider the three possible situations for the accelerometer, with the car coming from its right to the left:
+A pendulum is attached to the ceiling of a car. This pendulum can be called an accelerometer. Consider the three possible situations for the accelerometer, with the car coming from your right to your left:
 
-I) In 1 the car is losing speed, in 3 gaining speed and in 2 it is in uniform rectilinear motion.
+I) In 1, the car is losing speed; in 3, it is gaining speed; and in 2, it is in uniform rectilinear motion.
 
-II) In 1 it is being accelerated, in 3 decelerating and in 2 it is in uniform rectilinear motion.
+II) In 1, it is accelerating; in 3, it is decelerating; and in 2, it is in uniform rectilinear motion.
 
-III) In 1 it is gaining speed, in 2 it is in uniform rectilinear motion and in 3 it is decelerating.
+III) In 1, it is gaining speed; in 2, it is in uniform rectilinear motion; and in 3, it is decelerating.
 
-- **A.** All are wrong.
+- **A.** All of them are incorrect.
 - **B.** Only II is correct.
 - **C.** II and III are correct.
 - **D.** Only I is correct.
 - **E.** All are correct.
 
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Pendulum (object)|Pendulum]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Answer:** **D**
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="OBF 2007 — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+
+<span class="atom-split" id="q13" data-atom="q13" data-title="OBF 2007 — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -945,28 +1020,36 @@ Solo III è giusto.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **D**
 
 <div class="qlang-split" data-lang="en"></div>
 
 **Question 13**
 
-Since we talked about the accelerometer, reflect on these statements:
+Since we're talking about accelerometers, reflect on these statements:
 
-I) When we step on the car's brake, we change the velocity. Therefore, the brake is an accelerator.
+I) When we press the car's brake, we change the speed. So, the brake is an accelerator.
 
-II) When we turn the car's steering wheel and make a curve, we are using an accelerator, which changes the direction of the car's velocity vector.
+II) When we turn the car steering wheel and make a turn, we are using acceleration, which changes the direction of the car's velocity vector.
 
-III) On a flat road, when we increase the speed, we are obviously using an accelerator.
+III) On a flat road, when we increase our speed, we are obviously using the accelerator.
 
-- **A.** Only I is wrong.
-- **B.** I and II are wrong.
+- **A.** Only I is incorrect.
+- **B.** I and II are incorrect.
 - **C.** Only III is correct.
 - **D.** All are correct.
 - **E.** I and III are correct.
 
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Answer:** **D**
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="OBF 2007 — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/inclined-plane"></span>
+
+<span class="atom-split" id="q14" data-atom="q14" data-title="OBF 2007 — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/inclined-plane,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1007,6 +1090,7 @@ Un'auto sta saliendo a velocità costante su un inclinato inclinato $\theta$, us
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -1025,10 +1109,11 @@ Um automóvel está subindo com velocidade constante uma ladeira íngreme de inc
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Answer:** **C**
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="OBF 2007 — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="OBF 2007 — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/conservation-of-energy,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1069,22 +1154,30 @@ Dopo l'ascesa di cui alla domanda precedente, il conducente deve guidare a 15 m/
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **A**
 
 <div class="qlang-split" data-lang="en"></div>
 
 **Question 15**
 
-After the climb referred to in the previous question, the driver drives at a speed of 15 m/s and the height $h$ is equal to 5 m. Using the regenerative brake and the data presented in the previous questions, how much energy will be added to the battery if the car reaches the bottom with the same speed? Remember that only a part of the energy (see question 11) will be used to recharge the battery, since there was energy loss.
+After the ascent mentioned in the previous question, the driver drives at a speed of 15 m/s, and the height $h$ is equal to 5 m. Using regenerative braking and the data presented in the previous questions, how much energy will be added to the battery if the car reaches the bottom with the same speed? Remember that only a portion of the energy (see question 11) will be used to recharge the battery, since there was an energy loss.
 
 - **A.** 27.6 kJ
-- **B.** 32.4 J
+- **B.** 32,4 J
 - **C.** 32.4 kJ
 - **D.** 34.4 kJ
-- **E.** 27.6 J
+- **E.** 27,6 J
+
+**Topic:** [[Conservation of Energy]], [[Newtonian Mechanics]]
+**Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Conservation Laws (metodo)|Conservation Laws]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Answer:** **A**
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="OBF 2007 — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="OBF 2007 — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1125,6 +1218,7 @@ Approfondendo l'energia chimica contenuta in un litro di benzina per $30 \times 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **D**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -1143,10 +1237,11 @@ Approaching the chemical energy contained in a liter of gasoline to $30 \times 1
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Answer:** **D**
 
 
 
-<span class="atom-split" id="q17" data-atom="q17" data-title="OBF 2007 — Quesito 17" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q17" data-atom="q17" data-title="OBF 2007 — Quesito 17" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1191,17 +1286,23 @@ Abbiamo scoperto che molta energia viene sprecata nei parcheggi e nei traffico l
 
 **Question 17**
 
-We have learned that a lot of energy is wasted when the car stops and in slow traffic in cities (other losses — 17%). For this reason, drivers try to stop as little as possible. In some cities it is possible to find synchronized traffic lights. Noticing that the lines begin to go out, and that the time of each "line" of the traffic light is 1 s, in a total of 10 lines. Consider that you are stopped at a distance of 100 m from the traffic light. Which of the accelerations below makes you cross the first signal comfortably? Consider the dissipative effects to be zero and the yellow light nonexistent.
+We learn that a lot of energy is wasted during vehicle stops and in slow city traffic (other losses—17%). For this reason, drivers try to stop as little as possible. In some cities, synchronized traffic lights can be found. Note that the bars start to go out and that each "bar" of the traffic light lasts 1 s, for a total of 10 bars. Suppose you are stopped 100 m from the traffic light. Which of the accelerations below will allow you to cross the first signal comfortably? Assume that dissipative effects are negligible and that the yellow light does not exist.
 
-- **A.** 1.5 m/s²
-- **B.** 0.5 m/s²
-- **C.** 1.0 m/s²
-- **D.** 2.0 m/s²
-- **E.** 3.0 m/s²
+- **A.** 1,5 m/s²
+- **B.** 0,5 m/s²
+- **C.** 1,0 m/s²
+- **D.** 2,0 m/s²
+- **E.** 3,0 m/s²
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
 
 
 
-<span class="atom-split" id="q18" data-atom="q18" data-title="OBF 2007 — Quesito 18" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q18" data-atom="q18" data-title="OBF 2007 — Quesito 18" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1266,24 +1367,25 @@ In relazione a queste affermazioni possiamo dire che:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **D**
 
 <div class="qlang-split" data-lang="en"></div>
 
 **Question 18**
 
-Please interpret these two photos. The first shows a car at high speed making a right turn in which there was a lot of weight transfer to the front of the car (90% is the value estimated by the experts). In the detail of this photo, it can be observed that the right rear tire barely touches the asphalt.
+Please interpret these two photos. The first shows a car traveling at high speed while making a right-hand turn, during which there was a great deal of weight transfer to the front of the car (90% is the value estimated by experts). In the detail of this photo, it can be seen that the right rear tire makes little contact with the asphalt.
 
-The second photo seems to show that the experienced driver felt that, due to the high speed at which he was coming, there was no traction on the wheel to make the turn. He preferred to brake and then drive away.
+In the second photo, it seems that the experienced driver felt that, given the high speed at which he was coming, he didn't have enough wheel traction to make the turn. He preferred to brake and then drive off.
 
-Considering this dialogue between the two students and what you understood from text 3, evaluate the following statements:
+Considering this dialogue between the two students and what you understood from Text 3, evaluate the following statements:
 
-I) In the first photo, the driver made the turn at a very high speed, so the combined action of the vehicle's inertia and the height of the CG causes the rear of the vehicle to lift, including with the danger of rolling over.
+I) In the first photo, the driver negotiated the turn at a very high speed; thus, the combined effect of the vehicle's inertia and the height of its center of gravity caused the rear of the vehicle to lift, even posing a risk of rollover.
 
-II) In the second photo, the driver was coming at a very high speed and, since he could not make the turn, to avoid rolling over, he preferred to brake, leaving only the tire marks on the asphalt.
+II) In the second photo, the driver was coming at a very high speed, and since he couldn't negotiate the curve, to avoid rolling over he opted to brake instead, leaving only the tire marks on the asphalt.
 
-III) To make turns on roads, the car's steering wheel is turned so that the interaction of the friction force between the tire and the asphalt changes the car to a new direction.
+III) To make turns on roads, the car's steering wheel is turned so that the interaction of the frictional force between the tire and the asphalt changes the car's direction to a new one.
 
-Regarding these statements, we can say that:
+With regard to these statements, we can say that:
 
 - **A.** Only statement III is correct.
 - **B.** Statements I and II are correct.
@@ -1291,9 +1393,16 @@ Regarding these statements, we can say that:
 - **D.** All statements are correct.
 - **E.** Only statement II is always correct.
 
+**Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Answer:** **D**
 
 
-<span class="atom-split" id="q19" data-atom="q19" data-title="OBF 2007 — Quesito 19" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/inclined-plane"></span>
+
+<span class="atom-split" id="q19" data-atom="q19" data-title="OBF 2007 — Quesito 19" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/inclined-plane,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1334,6 +1443,7 @@ Uno degli aspetti della direzione delle curve che vorremmo richiamare l'attenzio
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -1352,10 +1462,11 @@ One of the aspects of curve direction that we would like to draw attention to is
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Answer:** **C**
 
 
 
-<span class="atom-split" id="q20" data-atom="q20" data-title="OBF 2007 — Quesito 20" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q20" data-atom="q20" data-title="OBF 2007 — Quesito 20" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1400,24 +1511,32 @@ Con una scossa inelastica, a che velocità è andata l'insieme?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **D**
 
 <div class="qlang-split" data-lang="en"></div>
 
 **Question 20**
 
-A careless and hurried driver was driving an automobile of total mass $m$, at a speed of 25 m/s and collided head-on with an empty truck of total mass 10 times greater than his and with a speed of 5 m/s.
+A careless and hurried driver was driving a car with a total mass of $m$ at a speed of 25 m/s and collided head-on with an empty truck whose total mass was 10 times greater than the car's and whose speed was 5 m/s.
 
-Since there was an inelastic collision, what speed did the combined mass end up with?
+If there was an inelastic collision, what velocity did the system end up with?
 
-- **A.** 25/11 m/s to its left.
-- **B.** 75/11 m/s to its left.
-- **C.** 75/11 m/s to its right.
-- **D.** 25/11 m/s to its right.
-- **E.** 25/9 m/s to its left.
+- **A.** 25/11 m/s to your left.
+- **B.** 75/11 m/s to your left.
+- **C.** 75/11 m/s to your right.
+- **D.** 25/11 m/s to your right.
+- **E.** 25/9 m/s to your left.
+
+**Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]]
+**Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Answer:** **D**
 
 
 
-<span class="atom-split" id="q21" data-atom="q21" data-title="OBF 2007 — Quesito 21" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/heat-engine,object/cylinder"></span>
+<span class="atom-split" id="q21" data-atom="q21" data-title="OBF 2007 — Quesito 21" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/heat-engine,object/cylinder,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1490,38 +1609,46 @@ In relazione a questo dialogo si può affermare che:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Heat Engine (object)|Heat Engine]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **E**
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Text 5** (mandatory for 2nd-year students) — Appreciate, now, the cutaway of a 4-cylinder ICE. The operating principle of the engine was developed by Nicolaus Otto in 1862. The Otto cycle has 4 strokes. The efficiency $(e)$ of the ICE is:
+**Text 5** (mandatory for students in 2º year) — Now, please examine the cross-section of a 4-cylinder internal combustion engine. The operating principle of the engine was developed by Nicolaus Otto in 1862. The Otto cycle has 4 strokes. The efficiency $(e)$ of the internal combustion engine is:
 
 $$e = 1 - \frac{T_{\text{fria}}}{T_{\text{quente}}}$$
 
-where $T_{\text{fria}}$ ($T_{\text{quente}}$) is the temperature of the Cold (Hot) source.
+where $T_{\text{fria}}$ ($T_{\text{quente}}$) is the Temperature of the Cold (Hot) Source.
 
 **Question 21**
 
-Please summarize the operation of the ICE.
+Please summarize how MCI works.
 
 I) - First of all, it is important to say that the heat resulting from combustion is a form of energy.
 
-II) - We can state that part of the energy from the hot source is transformed into work and the rest of the heat is lost in the automobile's radiator.
+II) - We can state that part of the energy from the hot source is converted into work, and the remaining heat is lost in the car radiator.
 
-III) - It is true. This is the reason we put water in the radiator, since its specific heat is one of the highest in nature.
+III) - That's true. This is why we put water in the radiator, since its specific heat is among the highest in nature.
 
-IV) - The expression for the efficiency $(e)$ of the ICE is always $e = 1 - T_{\text{fria}}/T_{\text{quente}}$ where $T_{\text{fria}}$ ($T_{\text{quente}}$) is the temperature of the Cold (Hot) source.
+IV) - The expression for the efficiency $(e)$ of the MCI is always $e = 1 - T_{\text{fria}}/T_{\text{quente}}$, where $T_{\text{fria}}$ ($T_{\text{quente}}$) is the Temperature of the Cold (Hot) Source.
 
 Regarding this dialogue, you can state that:
 
-- **A.** I, II and III are correct
+- **A.** I, II, and III are correct
 - **B.** II and III are correct.
 - **C.** I and IV are correct.
-- **D.** All are correct.
+- **D.** All of them are correct.
 - **E.** Only I is correct.
 
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Heat Engine (object)|Heat Engine]], [[Cylinder (object)|Cylinder]]
+**Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Answer:** **E**
 
 
-<span class="atom-split" id="q22" data-atom="q22" data-title="OBF 2007 — Quesito 22" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/cylinder,object/gas,object/piston"></span>
+
+<span class="atom-split" id="q22" data-atom="q22" data-title="OBF 2007 — Quesito 22" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/cylinder,object/gas,object/piston,topic/thermodynamics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1562,12 +1689,13 @@ Il terzo tempo è il momento della combustione del miscelato aria e benzina. Al 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** [[Cylinder (object)|Cylinder]], [[Gas (object)|Gas]], [[Piston (object)|Piston]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
 **Question 22**
 
-The third stroke is the moment of combustion of the air and gasoline mixture. At the moment of the explosion, it applies a pressure of $3 \times 10^5$ N/m² on the upper part of the 10 cm² cylinder. What will be the resultant force if the local air pressure is $10^5$ N/m²?
+The third stroke is the moment of combustion of the air-gasoline mixture. At the moment of explosion, the mixture exerts a pressure of $3 \times 10^5$ N/m² on the top of the cylinder, which has an area of 10 cm². What will the resulting force be if the local air pressure is $10^5$ N/m²?
 
 - **A.** $2 \times 10^5$ N
 - **B.** $2 \times 10^3$ N
@@ -1575,9 +1703,16 @@ The third stroke is the moment of combustion of the air and gasoline mixture. At
 - **D.** $2 \times 10^4$ N
 - **E.** $2 \times 10^6$ N
 
+**Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
+**Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Gas (object)|Gas]], [[Piston (object)|Piston]]
+**Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Answer:** **C**
 
 
-<span class="atom-split" id="q23" data-atom="q23" data-title="OBF 2007 — Quesito 23" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/heat-engine,object/gas"></span>
+
+<span class="atom-split" id="q23" data-atom="q23" data-title="OBF 2007 — Quesito 23" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/heat-engine,object/gas,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1634,6 +1769,7 @@ In relazione a queste affermazioni, diciamo che:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Heat Engine (object)|Heat Engine]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **E**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -1660,10 +1796,11 @@ In relation to these claims we say that:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Heat Engine (object)|Heat Engine]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Answer:** **E**
 
 
 
-<span class="atom-split" id="q24" data-atom="q24" data-title="OBF 2007 — Quesito 24" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/heat-engine,object/cylinder"></span>
+<span class="atom-split" id="q24" data-atom="q24" data-title="OBF 2007 — Quesito 24" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/heat-engine,object/cylinder,topic/thermodynamics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1704,6 +1841,7 @@ Supponiamo che il motore a 4 cilindri (testo 5) abbia un'efficienza di 0.21 come
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Heat Engine (object)|Heat Engine]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **A**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -1722,10 +1860,11 @@ Let's say the 4-cylinder engine (text 5) has an efficiency of 0.21 as in text 2,
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Heat Engine (object)|Heat Engine]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Answer:** **A**
 
 
 
-<span class="atom-split" id="q25" data-atom="q25" data-title="OBF 2007 — Quesito 25" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/tank-container"></span>
+<span class="atom-split" id="q25" data-atom="q25" data-title="OBF 2007 — Quesito 25" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/tank-container,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1744,7 +1883,7 @@ Conectado ao radiador através de uma mangueira, existe o tanque de expansão. E
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
 **Risposta:** **B**
 
@@ -1764,14 +1903,15 @@ Connesso al radiatore attraverso un tubo, c'è il serbatoio di espansione. Quest
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **B**
 
 <div class="qlang-split" data-lang="en"></div>
 
 **Question 25**
 
-Connected to the radiator through a hose, there is the expansion tank. This tank has the role of accumulating the excess water, which is initially at 10 °C and which will overflow when the temperature of the water placed in the radiator rises, due to the explosions of the fuel in the engine cylinders. Assuming that on this occasion the water is at 90 °C and has a volumetric expansion coefficient $\gamma = 4{,}0 \times 10^{-4}$ °C$^{-1}$ and that the radiator is made of copper with a linear expansion coefficient $\alpha = 2{,}0 \times 10^{-5}$ °C$^{-1}$, completely filled with 20 liters of water. The amount of water that will overflow will be:
+Connected to the radiator by a hose, there is the expansion tank. This tank serves to collect the excess water, which is initially at 10 °C and will spill over when the temperature of the water placed in the radiator rises due to the explosions of the fuel in the engine cylinders. Assuming that on this occasion the water is at 90 °C and has a volumetric expansion coefficient of $\gamma = 4{,}0 \times 10^{-4}$ °C$^{-1}$, and that the radiator is made of copper with a linear expansion coefficient of $\alpha = 2{,}0 \times 10^{-5}$ °C$^{-1}$, and is completely filled with 20 liters of water. The amount of water that will spill over will be:
 
 - **A.** 629 cm³
 - **B.** 544 cm³
@@ -1779,9 +1919,16 @@ Connected to the radiator through a hose, there is the expansion tank. This tank
 - **D.** 472 cm³
 - **E.** 252 cm³
 
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
+**Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Answer:** **B**
 
 
-<span class="atom-split" id="q26" data-atom="q26" data-title="OBF 2007 — Quesito 26" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+
+<span class="atom-split" id="q26" data-atom="q26" data-title="OBF 2007 — Quesito 26" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1822,12 +1969,13 @@ Spesso quando andiamo al servizio per riempire il serbatoio, ci capita di calibr
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **A**
 
 <div class="qlang-split" data-lang="en"></div>
 
 **Question 26**
 
-Often when we go to the gas station to fill the tank, we take the opportunity to calibrate (inflate or deflate) the tires. Normally, car manufacturers, together with the tire manufacturer, suggest a certain pressure given in the owner's manual, which indicates for a given car 28 psi (pound-force/inch²) of pressure. Knowing that 1.0 pound is worth 0.453 kg and 1 in is worth $2{,}54 \times 10^{-2}$ m, and the approximate pressure at sea level is $10^5$ N/m², what is the pressure of 28 psi approximately worth?
+Often, when we go to the gas station to fill up the tank, we take the opportunity to calibrate (inflate or deflate) the tires. Normally, car manufacturers, together with the tire manufacturer, recommend a specific tire pressure in the owner's manual; for a given car, this manual indicates a pressure of 28 psi (pounds-force per square inch). Given that 1.0 pound equals 0.453 kg and 1 in equals $2{,}54 \times 10^{-2}$ m, and that the approximate pressure at sea level is $10^5$ N/m², what is the approximate value of 28 psi?
 
 - **A.** Twice the pressure at sea level.
 - **B.** One and a half times the pressure at sea level.
@@ -1835,9 +1983,16 @@ Often when we go to the gas station to fill the tank, we take the opportunity to
 - **D.** Fifteen times the pressure at sea level.
 - **E.** Two and a half times the pressure at sea level.
 
+**Topic:** [[Fluid Mechanics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
+**Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Answer:** **A**
 
 
-<span class="atom-split" id="q27" data-atom="q27" data-title="OBF 2007 — Quesito 27" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/mirror"></span>
+
+<span class="atom-split" id="q27" data-atom="q27" data-title="OBF 2007 — Quesito 27" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/mirror,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1878,12 +2033,13 @@ Guarda la parola AMBULANCE scritta nella foto sotto in due modi: quella di front
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
 **Question 27**
 
-Look at the word AMBULÂNCIA written in the photo below in two ways: the one at the front is seen correctly in the rearview mirror of an automobile. We say that some letters do not change when placed in front of the mirror, while others do change; those that do not change are called invariant under specular reflection. Could you say how many uppercase letters of the Portuguese alphabet do not change in front of a mirror? Include the letters K, W and Y, and, as can be seen, these last two are invariant under reflection.
+Look at the word AMBULÂNCIA written in two ways in the photo below: the one at the front is seen correctly in a car's rearview mirror. We say that some letters do not change when placed in front of a mirror, while others do; these letters that do not change are called invariants under specular reflection. Could you say how many capital letters of the Portuguese alphabet do not change in front of a mirror? Include the letters K, W, and Y, and, as can be seen, these last two are invariant under reflection.
 
 - **A.** 9
 - **B.** 10
@@ -1891,9 +2047,16 @@ Look at the word AMBULÂNCIA written in the photo below in two ways: the one at 
 - **D.** 12
 - **E.** 13
 
+**Topic:** [[Geometric Optics]]
+**Metodi:** [[Ray Tracing (metodo)|Ray Tracing]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Mirror (object)|Mirror]]
+**Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Answer:** **C**
 
 
-<span class="atom-split" id="q28" data-atom="q28" data-title="OBF 2007 — Quesito 28" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/mirror"></span>
+
+<span class="atom-split" id="q28" data-atom="q28" data-title="OBF 2007 — Quesito 28" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/mirror,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1919,9 +2082,9 @@ Na figura abaixo se vê a luz emitida por um dos faróis dianteiro de um automó
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Quesito 28**
+**Domanda 28**
 
-Nella figura sottostante si vede la luce emessa da uno dei fari anteriori di un'automobile. Considerando la lampada un punto nel fuoco, quale tipo di specchio è il più conveniente per riflettere le luci della lampada e produrre il fascio di luce dell'illustrazione?
+Nella figura sottostante si vede la luce emessa da uno dei fari anteriori di un'automobile. Considerando la lampadina un punto nel fuoco, che tipo di specchio è il più adatto per riflettere le luci della lampadina e produrre il fascio luminoso dell'illustrazione?
 
 - **A.** Parabolico.
 - **B.** Convesso.
@@ -1929,21 +2092,35 @@ Nella figura sottostante si vede la luce emessa da uno dei fari anteriori di un'
 - **D.** I tre precedenti.
 - **E.** Piano.
 
+**Topic:** [[Geometric Optics]]
+**Metodi:** [[Ray Tracing (metodo)|Ray Tracing]], [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Mirror (object)|Mirror]]
+**Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **A**
+
 <div class="qlang-split" data-lang="en"></div>
 
 **Question 28**
 
-In the figure below, the light emitted by one of a car's headlights can be seen. Considering the lamp as a point at the focus, what type of mirror is most convenient for reflecting the lamp's light and producing the light beam shown in the illustration?
+In the figure below, the light emitted by one of the headlights of a car can be seen. Assuming the bulb is a point at the focus, what type of mirror is most suitable for reflecting the light from the bulb and producing the light beam shown in the illustration?
 
 - **A.** Parabolic.
 - **B.** Convex.
 - **C.** Concave.
-- **D.** The three previous ones.
-- **E.** Plane.
+- **D.** The three preceding ones.
+- **E.** Planar.
+
+**Topic:** [[Geometric Optics]]
+**Metodi:** [[Ray Tracing (metodo)|Ray Tracing]], [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Mirror (object)|Mirror]]
+**Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Answer:** **A**
 
 
 
-<span class="atom-split" id="q29" data-atom="q29" data-title="OBF 2007 — Quesito 29" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/mirror"></span>
+<span class="atom-split" id="q29" data-atom="q29" data-title="OBF 2007 — Quesito 29" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/mirror,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1996,18 +2173,19 @@ III) I raggi luminosi che incidono parallelo all'asse principale sono deviati, a
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **A**
 
 <div class="qlang-split" data-lang="en"></div>
 
 **Question 29**
 
-It is possible to find on trucks two composite rear-view mirrors on the driver's side. The lower mirror is flat. Regarding the upper mirror we can say that:
+On trucks, two composite rearview mirrors can be found on the driver's side. The lower mirror is flat. Regarding the upper mirror, we can say that:
 
-I) Like the lower one, we observe the image behind the mirror, and it is, therefore, a real image.
+I) Like that of the lower one, we observe the image behind the mirror, and therefore it is a real image.
 
-II) The area reflected to the driver's eye is larger than that reflected by the lower mirror; therefore, it is part of a concave mirror.
+II) The area reflected toward the driver's eye is larger than the area reflected by the lower mirror; therefore, it is part of a concave mirror.
 
-III) The light rays that strike parallel to the principal axis are deviated, moving away from the principal axis and its focus is obtained from the extension of these rays.
+III) Light rays that strike parallel to the principal axis are deflected away from the principal axis, and their focal point is obtained by extending these rays.
 
 - **A.** Only statement III is correct.
 - **B.** Statements I and II are correct.
@@ -2015,9 +2193,16 @@ III) The light rays that strike parallel to the principal axis are deviated, mov
 - **D.** All statements are correct.
 - **E.** Only statement II is always correct.
 
+**Topic:** [[Geometric Optics]]
+**Metodi:** [[Ray Tracing (metodo)|Ray Tracing]], [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Mirror (object)|Mirror]]
+**Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Answer:** **A**
 
 
-<span class="atom-split" id="q30" data-atom="q30" data-title="OBF 2007 — Quesito 30" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/lever"></span>
+
+<span class="atom-split" id="q30" data-atom="q30" data-title="OBF 2007 — Quesito 30" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/lever,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -2082,27 +2267,35 @@ Le dichiarazioni presentate in questi ultimi indicano che:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Lever (object)|Lever]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **A**
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Problem 30**
+**Question 30**
 
-After all this discussion, let's move on to the car. The brake system of an automobile uses a brake fluid that connects the force applied to the pedal to the wheels of the automobile:
+After all this discussion, let's get in the car. A car's braking system uses brake fluid to transmit the force applied to the pedal to the car's wheels:
 
-I) – When we apply a force to the pedal, it is amplified by the lever arm. But the size of this lever is not enough to achieve a pressure on the discs and drums to stop the automobile.
+I) – When we apply a force to the pedal, that force is amplified by the lever arm. But the size of this lever is not sufficient to generate pressure on the discs and drums to bring the car to a stop.
 
-II) – The fluid is used to transmit the pressure, since it obeys the law of nature that says: when pressure is exerted at a point in a liquid, this pressure is transmitted to all other points of the liquid.
+II) – The fluid is used to transmit pressure because it obeys the law of nature which states: when pressure is applied at a point in a liquid, that pressure is transmitted to all other points in the liquid.
 
-III) – The force obtained by the lever principle is subsequently amplified by an application of Pascal's principle of fluids:
+III) – The force obtained through the lever principle is subsequently amplified by an application of Pascal's principle of fluids:
 
 $$F_1 \cdot A_2 = F_2 \cdot A_1$$
 
-Where $F$ and $A$ mean respectively Force and Area.
+Where $F$ and $A$ mean Force and Area, respectively.
 
-From these statements it follows that:
+From these statements, it follows that:
 
 - **A.** Only I and III are correct.
 - **B.** All are correct.
 - **C.** Only I and II are correct.
 - **D.** Only III is correct.
-- **E.** All are wrong.
+- **E.** All of them are incorrect.
+
+**Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
+**Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Lever (object)|Lever]]
+**Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Answer:** **A**

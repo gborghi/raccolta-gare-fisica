@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="BPhO 2002 — Quesito 1" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Elettromagnetismo,object/resistor,object/spring,object/beam,object/projectile,object/satellite"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="BPhO 2002 — Quesito 1" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Elettromagnetismo,object/resistor,object/spring,object/beam,object/projectile,object/satellite,topic/newtonian-mechanics,topic/nuclear-e-particle-physics,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -149,121 +149,49 @@ Figure 1.2
 
 <div class="qlang-split" data-lang="it"></div>
 
-Q1
-Sottolineare i principi fisici e fare stime motivate se del caso.
+Q1 Sottolinea i principi fisici e fai stime motivate quando appropriato.
 
 a)
-Determina la corrente I attraverso l'ampilometro A in ciascuno dei quattro circuiti
-Figura 1.1. L'ampilometro ha una resistenza zero. Il voltmeter, in (ii), ha infinito
-resistenza e una lettura di 8V. La resistenza R non è stata specificata.
+Determinare la corrente I che attraversa l'amperometro A in ciascuno dei quattro circuiti della Figura 1.1. L'amperometro ha resistenza nulla. Il voltmetro, in (ii), ha resistenza infinita e una lettura di 8 V. La resistenza R non è stata specificata.
 
 b)
- U
-ha una semivita' molto lunga e si decompone attraverso una serie di prodotti per la figlia
-che finisce con un isotopo stabile di piombo. Provi molto antichi di U
-minerali, che non hanno
-se la situazione è stata alterata fisicamente o chimicamente, si prevede che la situazione di equilibrio
-tra gli elementi della figlia, purché la loro emivita sia stata notevolmente più breve
-di U
-. Analisi di un minerale di U
-indica che per ogni 1,00 g di U
+L'U ha un'emivita molto lunga e decade attraverso una serie di prodotti figli che termina con un isotopo stabile del piombo. Ci si aspetterebbe che campioni molto antichi di minerale di U, i quali non hanno subito modifiche fisiche o chimiche, mostrassero un equilibrio tra gli elementi figli, a condizione che la loro emivita fosse considerevolmente più breve di quella dell'U. L'analisi di un minerale di U mostra che per ogni 1,00 g di U
 
-- E' 0,300.
-238
-92
-238
-92
-238
-92
-238
-92
-238
-92
-$\mu$ g o
- . La mezza vita di
-E' 1602 anni.
-226
-88
-Ra
-226
-88
-Ra
-Qual è la meta-vita di U
- ?
+C'è 0.300 238 92 238 92 238 92 238 92 238 92 $\mu$ g o . L'emivita di è di 1602 anni. 226 88 Ra 226 88 Ra Qual è l'emivita di U ?
 
 [8]
-238
-92
+238 92
 
 c)
-Un fascio uniforme AOB, O essendo il punto medio di AB, massa M, si fonda su tre elementi identici
-springs verticali con costanti di rigidità k1, k2 e k3 rispettivamente a A, O e B. Il
-le basi delle molle sono fissate a una piattaforma orizzontale. Determina la compressione di
-le sorgenti e le loro forze di compressione nel caso:
+Una trave uniforme AOB, con O punto medio di AB, massa M, poggia su tre molle verticali identiche aventi costanti di rigidità k1, k2 e k3 rispettivamente in A, O e B. Le basi delle molle sono fissate a una piattaforma orizzontale. Determinare la compressione delle molle e le loro forze di compressione nel caso:
 
-(i)
-k1 = k3 = k
-e k2 = 2k
+(i) k1 = k3 = k e k2 = 2k
 
-(ii)
-k1 = k, k2 = 2k e k3 = 3k
+(ii) k1 = k, k2 = 2k e k3 = 3k
 [8]
 d)
-Un razzo, di massa totale di 1,00 $\times$ 104 kg, viene lanciato verticalmente; ottanta per cento della massa
-- Sono combustibile. Al momento dell'accensione, il tempo t = 0, la spinta è uguale al peso del razzo. Il
-i gas di scarico espulsi hanno una velocità di 9,00 $\times$ 102 ms 1. Presumendo il tasso di combustibile
-il consumo e l'accelerazione dovuta alla gravità sono costanti, calcolare:
+Un razzo, con massa totale di 1.00 $\times$ 104 kg, viene lanciato verticalmente; l'ottanta per cento della massa è costituito da carburante. All'accensione, all'istante t = 0, la spinta è uguale al peso del razzo. I gas di scarico espulsi hanno una velocità di 9.00 $\times$ 102 m s–1. Supponendo che il tasso di consumo del carburante e l'accelerazione di gravità siano costanti, calcolare:
 
-(i)
-la massa, m, dei gas espulsi al secondo
+(i) la massa, m, dei gas espulsi al secondo
 
-(ii)
-l'accelerazione, ae, del razzo quando il combustibile è quasi esaurito al momento
-- Conti.
+(ii) l'accelerazione, ae, del razzo quando il carburante è quasi esaurito al tempo te cont.
 
-2
-(iii)
-la massa, M, del razzo al momento t
-(iv)
-l'accelerazione, a, del razzo al momento t, dove 0 $\leq$ t $\leq$ te
-(v)
-Segnare un grafico dell'accelerazione, a, del razzo da t = 0 a t = $\infty$. [8]
+2 (iii) la massa, M, del razzo al tempo t (iv) l'accelerazione, a, del razzo al tempo t, dove 0 $\leq$ t $\leq$ te (v) Disegna un grafico dell'accelerazione, a, del razzo da t = 0 a t = $\infty$ . [8]
 
 e)
-È stato dimostrato che il volume V di acqua nel Mar Mediterraneo è di
-approssimativamente uguale al volume di una grande goccia di pioggia moltiplicata per il numero di
-molecole nella goccia di pioggia. Utilizzare questo risultato per stimare V.
+È stato dimostrato che il volume V dell'acqua nel Mar Mediterraneo è approssimativamente uguale al volume di una grossa goccia di pioggia moltiplicato per il numero di molecole contenute nella goccia di pioggia. Usa questo risultato per stimare V.
 [8]
-f)
-- Dove si trovano i satelliti geostazionari?
-(ii) Il quadrato del periodo orbitale di un corpo in orbita circolare attorno a un pianeta è
-proporzionale al cubo del suo raggio orbitale. Determinare il raggio orbitale R di un
-Il sistema di controllo dei satelliti geostazionari è stato sviluppato in base a una valutazione del
-- La Luna.
-- Perché è difficile ricevere programmi televisivi satellitari quando vivi in
-latitudini vicine ai poli?
+f) (i) Dove si trovano i satelliti geostazionari? (ii) Il quadrato del periodo orbitale di un corpo in orbita circolare attorno a un pianeta è proporzionale al cubo del raggio orbitale di tale corpo. Determina il raggio orbitale R di un satellite geostazionario applicando questo risultato a un satellite geostazionario e alla Luna. (iii) Perché è difficile ricevere i programmi televisivi satellitari quando si vive a latitudini vicine ai poli?
 [12]
-g)
-Un neutrone che si muove attraverso l'acqua pesante, testa in avanti, un isolamento stazionario
-- Dott.
-(i) Supponendo che la massa m del neutrone sia pari alla metà di quella del deuteron, mostrare
-che il rapporto tra la velocità finale del deuteron, v d, e la velocità di incidente del
-neutrone, un, è (%).
-- Determinare la percentuale dell'energia cinetica iniziale acquisita dal Deuteron.
+g) Un neutrone che si muove attraverso l'acqua pesante urta frontalmente un deuterone isolato e fermo. (i) Supponendo che la massa m del neutrone sia pari alla metà di quella del deuterone, dimostrare che il rapporto tra la velocità finale del deuterone, v d, e la velocità incidente del neutrone, un, è (%). (ii) Determinare la percentuale dell'energia cinetica iniziale acquisita dal deuterone.
 
-- quante collisioni di questo tipo sarebbero necessarie per rallentare il neutrone dal
-10 Mev a 0,0l ev?
+(iii) Quante di tali collisioni sarebbero necessarie per rallentare il neutrone da 10 MeV a 0,01 eV?
 [16]
-h)
-Una luce bianca brilla verticalmente su un disco di CD ROM orizzontale. Il disco è
-visto da un insegnante il cui occhio è a 0,50 m di distanza orizzontale dal disco e
-0,35 m in verticale sopra il piano orizzontale, figura 1.2. Una luce gialla di lunghezza d'onda
-590 nm sono osservati a causa della diffrazione di primo ordine.
+h) Una luce bianca illumina verticalmente dall'alto un disco CD-ROM orizzontale. Il disco viene osservato da un insegnante il cui occhio si trova a una distanza orizzontale di 0,50 m dal disco e a 0,35 m di altezza verticale sopra il suo piano orizzontale, Figura 1.2. Si osserva una luce gialla di lunghezza d'onda 590 nm a causa della diffrazione di primo ordine.
 
-(i) Riduzione del spaziamento d tra le tracce adiacenti della ROM CD.
+(i) Dedurre la distanza d tra le tracce adiacenti del CD-ROM.
 
-(ii) La ROM CD è inclinata, in senso orario, ad un angolo di 5°.
-Determina la lunghezza d'onda osservata.
+(ii) Il CD-ROM è inclinato in senso orario di un angolo di 5°. Determinare la lunghezza d'onda osservata ora.
  [12]
 
 Figura 1.2
@@ -278,7 +206,7 @@ Figura 1.2
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="BPhO 2002 — Quesito 2" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Elettromagnetismo,object/cylinder,object/piston,object/gas"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="BPhO 2002 — Quesito 2" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Elettromagnetismo,object/cylinder,object/piston,object/gas,topic/thermodynamics,topic/kinetic-theory,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -355,55 +283,50 @@ The oxygen molecule has a molar mass of 0.032 kg.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Q2 a)
-Scrivere un'equazione energetica che esprima il primo principio della termodinamica.
-Definire tutti i termini dell'equazione.
+Q2
+a)
+Scrivi un'equazione energetica che esprima la prima legge della termodinamica. Definisci tutti i termini presenti nell'equazione.
 
 [5]
 
 b)
-L’acqua in un bollitore elettrico viene portata a ebollizione in 180 s, riscaldandosi da 20 °C a 100 °C. Ci vogliono ulteriori 1200 s perché il bollitore si asciughi completamente. Calcolare il calore latente specifico di vaporizzazione dell’acqua, L, a 100 °C. La capacità termica specifica dell’acqua è 4200 J kg⁻¹K⁻¹.
+L'acqua in un bollitore elettrico viene portata a ebollizione in 180 s, con un aumento della temperatura da 20 °C a 100 °C. Successivamente, occorrono altri 1200 s per far evaporare completamente l'acqua dal bollitore. Calcolare il calore latente specifico di vaporizzazione dell'acqua, L, a 100 °C. Il calore specifico dell'acqua è 4200 J kg⁻¹ K⁻¹.
 
-Indicare ogni ipotesi fatta.
+Indicate eventuali ipotesi formulate.
 
 [4]
 
 c)
-Un cilindro, con un pistone privo di massa, ha un diametro interno di 0.24 m. Il cilindro contiene acqua e vapore acqueo a 100 °C. È immerso in un bagno termostatico a 100 °C, come mostrato in Figura 2.1. La pressione atmosferica è di 1.01 $\times$ 10⁵ Pa. Il vapore nel cilindro occupa una lunghezza di 0.20 m ed ha una massa di 0.37 g.
-
-0,2 m
-Pressione atmosferica
-Acqua
-Bagno termostatico a 100 °C
+Un cilindro, dotato di un pistone privo di peso, ha un diametro interno di 0,24 m. Il cilindro contiene acqua e vapore a 100 °C. È collocato in un bagno a temperatura costante di 100 °C, Figura 2.1. La pressione atmosferica è di 1,01 $\times$ 105 Pa. Il vapore all'interno del cilindro occupa una lunghezza di 0,20 m e ha una massa di 0,37 g. 0,2 m Pressione atmosferica Acqua. Bagno a temperatura costante a 100 °C
 
 Figura 2.1
+
 Figura 2.1
 
-(i)
-Qual è la pressione P del vapore nel cilindro?
-(ii)
-Se il pistone si muove lentamente verso il basso di una distanza pari a 0.10 m, quanto lavoro W viene compiuto per ridurre il volume del sistema?
-(iii)
-Qual è la temperatura finale Tf nel cilindro?
-(iv)
-Determinare il calore Qc prodotto nel cilindro.
+(i) Qual è la pressione P del vapore nel cilindro? (ii) Se il pistone si sposta molto lentamente verso il basso per una distanza di 0,10 m, quanta lavoro, W, viene compiuto nel ridurre il volume del sistema? (iii) Qual è la temperatura finale, Tf, nel cilindro? (iv) Determina il calore Qc prodotto nel cilindro.
 
 [6]
 
 d)
-Una molecola di ossigeno vicino alla superficie della Terra ha una velocità diretta verticalmente verso l’alto, con modulo pari al valore quadratico medio (rms). Se non incontra un'altra molecola, calcolare:
+Una molecola di ossigeno vicino alla superficie della Terra ha una velocità verticalmente verso l'alto il cui modulo è uguale al valore quadratico medio (rms). Se non incontra un'altra molecola, calcola:
 
-(i) l'altezza H raggiunta se la temperatura superficiale è 283 K
-(ii) la temperatura superficiale Ts necessaria affinché la molecola possa sfuggire al campo gravitazionale della Terra, se l'energia potenziale per unità di massa alla superficie terrestre è (-GME/RE).
+(i) l'altezza H raggiunta se la temperatura della superficie è 283 K; (ii) la temperatura superficiale Ts necessaria affinché la molecola sfugga al campo gravitazionale terrestre, se l'energia potenziale per unità di massa sulla superficie terrestre è (-GME/RE).
 
 La molecola di ossigeno ha una massa molare di 0,032 kg.
 
-[5]
+ [5]
+
 4
 
+**Topic:** [[Thermodynamics]], [[Kinetic Theory]], [[Gravitation]]
+**Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Piston (object)|Piston]], [[Gas (object)|Gas]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1avei0SwIRo91-r96w93LiLkNOLdcUTGp/view)
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="BPhO 2002 — Quesito 3" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Elettromagnetismo"></span>
+
+<span class="atom-split" id="q03" data-atom="q03" data-title="BPhO 2002 — Quesito 3" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Elettromagnetismo,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -482,65 +405,38 @@ Figure 4.1
 
 Q3
 a)
-Due dipper identici oscillanti sincronicamente separati da una distanza orizzontale
-L = 3,0 m, con un periodo di 1,00 s, producono onde su un lago liscio che viaggiano a un
-velocità di 1,2 ms-1. I centri delle onde sono A e B. O è il punto medio di AB.
+Due oscillatori a immersione identici e in oscillazione sincrona, distanti orizzontalmente di l = 3,0 m e con periodo di 1,00 s, generano sul lago liscio delle onde che si propagano a una velocità di 1,2 m s⁻¹. I centri delle onde si trovano in A e B. O è il punto medio di AB.
 
-(i)
-Disegnare un diagramma di scala dei fronti d'onda presenti dopo le 4.00 s.
+(i) Disegna un diagramma in scala dei fronti d'onda presenti dopo 4,00 s.
 
-(ii)
-Quali condizioni devono essere soddisfatte per le condizioni costruttive e distruttive
-interferenza delle onde d'acqua, in un punto che è a una distanza x da A e
-Distanza y da B?
+(ii) Quali condizioni devono essere soddisfatte affinché le onde d'acqua interferiscano in modo costruttivo e in modo distruttivo in un punto distante x da A e y da B?
 
-- Indicare, nel diagramma, le regioni in cui si verificano
+(iii) Segna, nel diagramma, le regioni in cui costruttiva e distruttiva
 
-si verificano interferenze.
+Si verifica un'interferenza.
 
-(iv)
-P è un punto a grande distanza, rispetto a l, da A e B, ad un angolo
-$\theta$ = POB. Quali sono le condizioni per un'azione costruttiva e distruttiva
-interferenza a P?
+(iv) P è un punto situato a una distanza, rispetto a l, notevole da A e B, con un angolo $\theta$ = POB. Quali sono le condizioni per l'interferenza costruttiva e quella distruttiva in P?
 [10]
 
 b)
-Una barca attraversa un lago liscio a una velocità di 5,0 m/s-1. Le onde sul lago viaggiano a
-2.5 m s-1. Le onde generate dalla barca producono un'onda di arco. Questo è tangenziale a
-le onde create dalla barca. Qual è l'angolo, $\phi$, che l'onda di arco fa con la
-- La velocità della barca? Spiega il calcolo.
+Una barca attraversa un lago calmo a una velocità di 5,0 m s-1. Le onde sul lago si propagano a 2,5 m s-1. Le onde generate dalla barca producono un'onda di prua. Quest'ultima è tangente alle onde create dalla barca. Quale angolo, $\phi$, forma l'onda di prua con la velocità della barca? Spiega il calcolo.
  [4]
 c)
-La figura 3.1 mostra un quadrato ABCD orizzontale con lati lunghi 2000 m. Coerente
-I segnali radio di 10,0 MHz, con lunghezza d'onda $\lambda$, sono trasmessi da A e B.
+La Figura 3.1 mostra un quadrato orizzontale ABCD con lati di lunghezza 2000 m. Segnali radio coerenti a 10,0 MHz, con lunghezza d'onda $\lambda$, vengono trasmessi da A e da B.
 
-(i)
-Calcolare il valore di $\lambda$.
+(i) Calcola il valore di $\lambda$.
 
-(ii)
-Qual è la differenza di percorso pB per i due segnali, da A e B, ricevuti al
-B? Esprimere in termini di $nB\lambda$ e dedurre il valore di nB. Ripeto
-il calcolo del punto C e ottenere il corrispondente pC e nC.
+(ii) Qual è la differenza di cammino pB per i due segnali, provenienti da A e da B, ricevuti in B? Esprimetela in termini del prodotto $nB\lambda$ e deducete il valore di nB. Ripetete il calcolo per il punto C e ottenete i corrispondenti pC e nC.
 
-(iii)
-Un osservatore a C si muove verso B, una distanza x, nella direzione CB per
-ricevere il primo segnale di massima forza. Determina x.
+(iii) Un osservatore in C si muove verso B, per una distanza x, nella direzione CB al fine di ricevere il primo segnale di intensità massima. Determinare x.
 
  [6]
 
-2000m
-A
-B
-+
+2000m A B +
 
-2000m
-x
-B
-C
-Figura 3.1
+2000m x B C Figura 3.1
 
-5
-Figura 4.1
+5 Figura 4.1
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Superposition Principle (metodo)|Superposition Principle]], [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Wave Equation (metodo)|Wave Equation]]
@@ -550,7 +446,7 @@ Figura 4.1
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="BPhO 2002 — Quesito 4" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Elettromagnetismo,object/point-charge"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="BPhO 2002 — Quesito 4" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Elettromagnetismo,object/point-charge,topic/magnetism,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -631,64 +527,33 @@ $\pm$
 
 Q4
 
-Vaso
-camera
- P
-O
-+
-Ioni
-Film
-Figura 4.1
+Camera a vuoto P O + Film ionico Figura 4.1
 
-Uno spettrometro di massa misura la massa m degli ioni. Un ione, carica Q, è accelerato a
-una velocità alta V. Si inietta a angolo retto verso OP a O, Figura 4.1, in una regione con una
-campo magnetico uniforme B perpendicolare alla velocità iniziale dell'ioone. Il
-Ioni che influenzano il film fotografico a P. Misurando la distanza OP la massa
-di ioni può essere determinato. Lo spettrometro è contenuto in una camera a vuoto.
+Uno spettrometro di massa misura la massa m degli ioni. Un ione, avente carica Q, viene accelerato fino a raggiungere una velocità elevata v. Viene iniettato in O, Figura 4.1, perpendicolarmente a OP, all'interno di una regione in cui è presente un campo magnetico uniforme B perpendicolare alla velocità iniziale dell'ione. L'ione impatterà sulla pellicola fotografica in P. Misurando la distanza OP, si può determinare la massa dell'ione. Lo spettrometro è contenuto in una camera a vuoto.
 
 a)
-Mostralo .
+Dimostra che:
 
-(i)
-il percorso di un ione è circolare e indica la direzione del campo magnetico
+(i) la traiettoria di uno ione è circolare e indicare la direzione del campo magnetico
 
-(ii)
-il raggio R del cerchio è dato da
+(ii) il raggio R del cerchio è dato da
 
- R = mv /(BQ).
+R = mv /(BQ).
 [4]
 b)
-Ioni singolari di
-sono accelerati attraverso un P.D. di 500 V e
-iniettato nello spettometro di massa con densità di flusso magnetico B = 0,70 T.
-41
-19
-39
-19
-K
-e
-K
+Gli ioni monovalenti di sono accelerati attraverso una differenza di potenziale di 500 V e iniettati nello spettrometro di massa con una densità di flusso magnetico B = 0,70 T. 41 19 39 19 K e K
 
-(i)
-Qual è la velocità v i degli ioni iniettati nello spettrometro?
+(i) Qual è la velocità v i degli ioni iniettati nello spettrometro?
 
-(ii)
-Determina la velocità con cui gli ioni colpiscono il film, v f.
+(ii) Determina la velocità con cui gli ioni impattano sul film, v f.
 
-(iii)
-Calcolare la distanza OP per ogni ione.
+(iii) Calcolare la distanza OP per ciascun ione.
 [7]
 
 c)
-- se la tensione di accelerazione oscilla all'interno di un intervallo (500
-5) V, ottenere
-$\pm$
+(i) Se la tensione di accelerazione fluttua entro l'intervallo (500 5) V, si ottenga $\pm$
 
-lo spread in OP per ogni ione.
-Determina se lo spettrometro può distinguere i due ioni.
- (ii)
-Come si può una piccola variazione nella direzione incidentale degli ioni, per una costante
-V i, influenzano le loro traiettorie?
+La dispersione in OP per ciascun ione. Determinare se lo spettrometro può distinguere i due ioni. (ii) In che modo una piccola variazione della direzione d'incidenza degli ioni, con v i costante, influenzerà le loro traiettorie?
 [9]
 
 6
@@ -701,7 +566,7 @@ V i, influenzano le loro traiettorie?
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="BPhO 2002 — Quesito 5" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Elettromagnetismo,object/inclined-plane,object/block,object/coil"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="BPhO 2002 — Quesito 5" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Elettromagnetismo,object/inclined-plane,object/block,object/coil,topic/newtonian-mechanics,topic/electromagnetic-induction"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -770,45 +635,34 @@ a)
 
 Figura 5.1
 
-Un studente, di peso 80 kg, si trova su un insieme orizzontale di scale del bagno, di trascurabile
-massa, attaccata a una piattaforma senza massa che scivola verso il basso di 30o, figura 5.1. Il
-Le scale sono di 75 kg. Calcola:
+Uno studente di massa 80 kg si trova in piedi su una bilancia da bagno orizzontale, di massa trascurabile, fissata a una piattaforma priva di massa che scivola verso il basso lungo un piano inclinato di 30°, Figura 5.1. La bilancia indica 75 kg. Calcolare:
 
-(i)
-l'accelerazione verticale av dello studente
+(i) l'accelerazione verticale av dello studente
 
-(ii)
-l'accelerazione dello studente lungo la pendenza come
-(iii)
-il coefficiente di attrito dinamico $\mu$ tra la piattaforma e la pendenza, se
-$\mu$ è il rapporto tra la forza di attrito e la reazione normale.
+(ii) l'accelerazione dello studente lungo il piano inclinato come (iii) il coefficiente di attrito dinamico $\mu$ tra la piattaforma e il piano inclinato, dove $\mu$ è il rapporto tra la forza d'attrito e la reazione normale.
 [10]
 b)
-un anello di metallo di massa m, di raggio r con un piccolo raggio di superficie trasversale, e
-resistenza R cade, simmetricamente, dal riposo, al momento t = 0, in una radial orizzontale
-campo magnetico di magnitudo B, figura 5.2. Al momento t ha una velocità verticale v, un
-Accelerazione a e corrente I.
+Un anello metallico di massa m, raggio r e piccolo raggio dell'area della sezione trasversale, con resistenza R, cade in modo simmetrico partendo da fermo al tempo t = 0, in un campo magnetico radiale orizzontale di intensità B, Figura 5.2. Al tempo t, esso ha una velocità verticale v, un'accelerazione a e una corrente I.
 
 N
 
-Vista del piano
+Vista in pianta
 
 B
 
 Figura 5.2
 
-- dimostrare che, a causa della velocità con cui il flusso magnetico viene tagliato,
+(i) Dimostrare che, a causa della velocità con cui il flusso magnetico viene intersecato,
 
 I = $2\pi rBv$ /R.
 
-- Riduzione del
+(ii) Dedurre che
 
 ma = mg – $(2\pi rB)2v/R$.
 
-(iii) Derivare la variazione iniziale di v con t.
-Riduci la velocità terminale dell'anello.
+(iii) Deriva la variazione iniziale di v rispetto a t. Deduci la velocità terminale dell'anello.
 
-(iv) Segna graficamente la variazione di a e v con t.
+(iv) Disegna graficamente la variazione di a e v in funzione di t.
 
  [10]
 
@@ -822,7 +676,7 @@ Riduci la velocità terminale dell'anello.
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="BPhO 2002 — Quesito 6" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Elettromagnetismo,object/battery,object/switch,object/capacitor,object/resistor"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="BPhO 2002 — Quesito 6" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Elettromagnetismo,object/battery,object/switch,object/capacitor,object/resistor,topic/circuits,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -929,91 +783,47 @@ Give any necessary calculations.
 Q6
 
 a)
-La figura 6.1 mostra un circuito ideale con batteria, emf V, interruttore S, ammetro A di
-resistenza trascurabile e un condensatore, capacità C. Il interruttore si muove continuamente
-da A a B, n volte al secondo, dove n è un grande intero. Ottenere un'espressione per
-la corrente media che ho registrato con l'ampmitratore.
+La Figura 6.1 mostra un circuito ideale con una batteria, forza elettromotrice V, un interruttore S, un amperometro A a resistenza trascurabile e un condensatore di capacità C. L'interruttore si sposta continuamente da A a B, n volte al secondo, dove n è un intero grande. Si ricavi un'espressione per la corrente media I registrata dall'amperometro.
 
-A
-B
-Cos-(1/3) cos3wt+(1/5) cos5wt
--1.5
--1
--0.5
-0
-0.5
-1
-1.5
-0
-1
-2
-3
-4
-5
-6
-Tempo/Arb
-Amp/arb
+A B Cos wt-(1/3)cos3wt+(1/5)Cos5wt -1.5 -1 -0.5 0 0.5 1 1.5 0 1 2 3 4 5 6 Tempo/Amp arb/arb
 
-C
-S
-mA
-V
-Figura 6.2
+C S mA V Figura 6.2
 
 Figura 6.1
 
-Come sarebbe cambiata questa corrente se fosse inclusa una resistenza al piombo R con la:
+Come cambierebbe questa corrente se venisse inclusa una resistenza di piombo R con il:
 
-(i)
-Batteria?
+(i) batteria?
 
-(ii)
-Ammeter?
+(ii) amperometro?
 
  [7]
 
 b)
-L'espressione F (t) = (4/ $\pi$) [cos (2 $\pi ft$) - cos (6 $\pi ft$) + cos (10
-ft)]
-$\pi$
-è un'approssimazione ad un'unità di onde quadrate di frequenza f al tempo t, figura 6.2.
+L'espressione F (t) = (4/ $\pi$) [cos (2 $\pi ft$) - cos (6 $\pi ft$) + cos (10 ft)] $\pi$ è un'approssimazione di un'onda quadra unitaria di frequenza f al tempo t, Figura 6.2.
 
-Per ogni termine cosino si deve dare il
+Per ciascun termine coseno, fornisci il
 
-(i)
-Ampiezza
+(i) ampiezza
 
-(iii)
-fase
+(iii) fase
 
-(ii)
-frequenza
+(ii) frequenza
 
-(iv)
-Periodo
+(iv) periodo
 
  [4]
 
 c)
-Una tensione a onde quadrate, con valore massimo Vo, viene applicata separatamente su una resistenza con
-resistenza R e un condensatore con capacità C. Grafici di schizzo della variazione con
-tempo di;
-- la corrente I attraverso la resistenza;
-- la carica Q del condensatore.
-(iii) Superponere a questi grafici I e Q derivanti dalla tensione VoF (t).
+Una tensione a onda quadra, con valore di picco Vo, viene applicata separatamente ai capi di un resistore di resistenza R e di un condensatore di capacità C. Disegna i grafici della variazione nel tempo di: (i) la corrente I che attraversa il resistore; (ii) la carica Q sul condensatore. (iii) Sovrapponi a questi grafici I e Q risultanti dalla tensione VoF(t).
  [4]
 
 d)
-Un generatore di segnali, resistenza 300Ω, produce un segnale a onde quadrate di frequenza
-1,0 MHz. La produzione del generatore è collegata ad un osciloscopio, con un numero insignificante di
-Capacità, mediante un cavo coassiale di capacità 1,5 $\times$ 10-9F e resistenza trascurabile.
-Segna la traccia osservata sullo schermo dell'oscilloscopio.
-Date i calcoli necessari.
+Un generatore di segnali, con resistenza di 300 Ω, produce un segnale a onda quadra di frequenza 1,0 MHz. L'uscita del generatore è collegata a un oscilloscopio, avente capacità trascurabile, tramite un cavo coassiale con capacità di 1,5 $\times$ 10-9 F e resistenza trascurabile. Disegna lo schema della traccia osservata sullo schermo dell'oscilloscopio. Fornisci tutti i calcoli necessari.
 
  [5]
 
-8
-9
+8 9
 
 **Topic:** [[Circuits]], [[Oscillations & Waves]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Superposition Principle (metodo)|Superposition Principle]], [[Differential Equations (metodo)|Differential Equations]]

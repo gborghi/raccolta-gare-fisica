@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2010 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Gravitazione e Astrofisica,object/satellite,object/planet"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2010 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Gravitazione e Astrofisica,object/satellite,object/planet,topic/gravitation,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -52,29 +52,13 @@ Datos:
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 1 .
+Problema 1:
 
-Un satellite di massa di 5000 tonnellate, che descrive una traccia circolare in
-Torno su un pianeta. Il raggio del pianeta è di 12.000 Km e l'accelerazione gravitazionale
-la superficie è $6\ \text{m/s}^2$:
+Un satellite con una massa di 5000 tonnellate descrive una traiettoria circolare attorno a un pianeta. Il raggio del pianeta è 12000 km e l'accelerazione gravitazionale proprio sulla sua superficie è $6\ \text{m/s}^2$ :
 
-Quanto vale la massa del pianeta?
-Se il satellite è a 50.000 km dalla superficie del pianeta, che tempo
-Ti fa un giro?
-Se vogliamo che passi a una
-Orbita che si estende a 80.000 Km dalla
-la superficie del pianeta, quanto
-cambia la sua energia potenziale
-gravità?
-Quanto vale l'energia totale del
-satellite in orbita che distante
-50.000 chilometri dalla superficie?
-Per passare a quella di 80.000 Km,
-Il satellite deve, vincere o perdere
-energia? e in che misura?
+Qual è il valore della massa del pianeta? Se il satellite si trova a 50.000 km sopra la superficie del pianeta, quanto tempo impiega a compiere un giro? Se vogliamo che passi a un'orbita distante 80.000 km dalla superficie del pianeta, di quanto varia la sua energia potenziale gravitazionale? Qual è il valore dell'energia totale del satellite nell'orbita distante 50.000 km dalla superficie? Per passare a quella a 80.000 km, il satellite deve guadagnare o perdere energia? E di quanto?
 
-Dati:
- $G = 6{,}67\cdot10^{-11}\ \text{N}\cdot\text{m}^2/\text{Kg}^2$
+Dati: $G = 6{,}67\cdot10^{-11}\ \text{N}\cdot\text{m}^2/\text{Kg}^2$
 
 **Topic:** [[Gravitation]], [[Conservation of Energy]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Kepler's Laws (metodo)|Kepler's Laws]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -84,29 +68,13 @@ Dati:
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem number one:
+Problem 1:
 
-A satellite with a mass of 5000 tonnes, describes a circular path in the
-I'm going back to a planet. The planet's radius is 12,000 kilometers and gravitational acceleration is
-just above its surface is $6\ \text{m/s}^2$:
+A satellite with a mass of 5000 tonnes follows a circular path around a planet. The radius of the planet is 12000 km, and the gravitational acceleration exactly at its surface is $6\ \text{m/s}^2$ :
 
-How much is the mass of the planet worth?
-If the satellite is 50,000 kilometers above the planet's surface, what time is it?
-- It takes you a minute to go around?
-If we want it to go to one
-orbiting at a distance of 80,000 km from the
-the surface of the planet, how much
-It changes its potential energy.
-What about gravity?
-What is the total energy value of the
-satellite in the orbit that distances
-50,000 kilometers from the surface?
-To get past the 80,000-kilometer,
-The satellite must win or lose.
-energy? And how much?
+What is the mass of the planet? If the satellite is 50,000 km above the planet's surface, how long does it take to complete one orbit? If we want it to move to an orbit 80,000 km from the planet's surface, by how much does its gravitational potential energy change? What is the total energy of the satellite in the orbit 50,000 km from the surface? To move to the 80,000-km orbit, must the satellite gain or lose energy? And by how much?
 
-The data:
- $G = 6{,}67\cdot10^{-11}\ \text{N}\cdot\text{m}^2/\text{Kg}^2$
+Data: $G = 6{,}67\cdot10^{-11}\ \text{N}\cdot\text{m}^2/\text{Kg}^2$
 
 **Topic:** [[Gravitation]], [[Conservation of Energy]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Kepler's Laws (metodo)|Kepler's Laws]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -116,7 +84,7 @@ The data:
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2010 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Gravitazione e Astrofisica,object/point-charge,object/rope-string,object/spring"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2010 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Gravitazione e Astrofisica,object/point-charge,object/rope-string,object/spring,topic/conservation-of-momentum,topic/electrostatics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -246,7 +214,7 @@ VIBRACIONES Y ONDAS
 **Topic:** [[Conservation of Momentum]], [[Electrostatics]], [[Oscillations & Waves]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Coulomb's Law (metodo)|Coulomb's Law]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Point Charge (object)|Point Charge]], [[Rope/String (object)|Rope/String]], [[Spring (object)|Spring]]
+**Objects:** [[Point Charge (object)|Point Charge]], [[Rope-String (object)|Rope/String]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1T7rNKkVvq9fJ26_d_26pzGeW0dKvsHAD/view)
 
 
@@ -254,210 +222,142 @@ VIBRACIONES Y ONDAS
 
 Problema 2:
 
-Un pattinatore di 735 N è a riposo con le sue pattinate sul ghiaccio.
-Poi lanciare una pietra di massa $m = 2\ \text{kg}$ in direzione orizzontale con
-velocità $v = 10\ \text{m/s}$. Se il pattinatore si ritira 15 cm prima di fermarsi di nuovo:
-Qual è il coefficiente di rottura tra le pattinette e il suolo?
-Quanto tempo ci è voluto per fermarsi?
+Un pattinatore il cui peso è di 735 N è in quiete con i pattini sull'ghiaccio. Successivamente, lancia una pietra di massa $m = 2\ \text{kg}$ in direzione orizzontale con velocità $v = 10\ \text{m/s}$. Se il pattinatore indietreggia di 15 cm prima di fermarsi di nuovo: quale sarà il coefficiente di attrito tra i pattini e il suolo? Quanto tempo è impiegato dal pattinatore per fermarsi?
 
-Che lavoro hanno fatto le forze di rasatura?
+Quale lavoro hanno svolto le forze di attrito?
 
-DINAMICIA-GRAVITÀ
-L'esercizio delle domande
+Dinamica-Gravità Esercizio di domande
 
 Questioni:
 
-1.- Se secondo il principio di azione e reazione, due corpi che interagiscono sono
-Due forze uguali ma opposte. Perché quando si lancia una marcia?
-contro una palla da biliardo, la seconda cambia appena la sua posizione e la prima
-- E' anche in ritiro?
+1.- Secondo il principio di azione e reazione, due corpi che interagiscono si scambiano due forze uguali e opposte: perché, quando si lancia una biglia contro una palla da biliardo, la seconda modifica appena la propria posizione e la prima addirittura indietreggia?
 
-2.- Dica se la seguente affermazione è corretta e giustifica la tua
-Risposta: Il valore del campo gravitazionale in un punto
-Qualsiasi spazio che circonda un pianeta, dipende dal
-valore della massa corporea che si
-- Si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si,
+2.- Indica se la seguente affermazione è corretta e giustifica la tua risposta: Il valore del campo gravitatorio in un punto qualsiasi dello spazio che circonda un pianeta dipende dal valore della massa del corpo che si trova in tale punto.
 
-3.- Se il sole si restringesse mantenendo la sua massa,
-Celebriamo il Natale più o meno spesso.
-che attualmente?
+3.- Se il Sole si riducesse di dimensioni, mantenendo la sua massa, celebreremmo il Natale con una frequenza maggiore o minore rispetto a quella attuale?
 
-4.- Può essere curva la traccia di un mobile se non è agito alcuna forza su di esso?
-Raziona la risposta.
-● P
-L = 20 cm
-g
+4.- La traiettoria di un corpo in movimento può essere curvilinea se su di esso non agisce alcuna forza? Motiva la risposta. ● P L = 20 cm g
 
-L
-m m m
-+q +q +q
-XXI Olimpiada di Fisica in Spagna
-Fase locale. Cordoba, 22 febbraio 2010
+L m m m +q +q +q XXI OLIMPIADE SPAGNOLA DI FISICA Fase locale. Cordova, 22 febbraio 2010
 
-Nome:
+Cognomi: Nome:
 
-L'esercizio dei problemi
+ESERCIZIO DI PROBLEMI
 
-Il problema:
+Problema:
 
-La figura mostra tre cariche
-I punti positivi identici, ognuno di
-massa $m = 3\cdot10^{-20}\ \text{Kg}$ e carico elettrico q che
-Appendono a tre fili inespandibili e senza
-di massa che sono sospesi da esso
-punto P. In questo caso, le cariche sono
-che si trovano in equilibrio. Sapendo che la
-La lunghezza delle fili estremità è $L = 20\ \text{cm}$ e l'angolo mostrato nella figura è
-de $45^\circ$:
+Nella figura sono mostrate tre cariche puntiformi positive identiche, ciascuna di massa $m = 3\cdot10^{-20}\ \text{Kg}$ e di carica elettrica q, che pendono da tre fili inestensibili e privi di massa sospesi dallo stesso punto P. In questa situazione le cariche sono in equilibrio. Sapendo che la lunghezza dei fili estremi è $L = 20\ \text{cm}$ e che l'angolo mostrato nella figura è di $45^\circ$:
 
-a) Disegna un diagramma di forze che mostri tutte le forze che agiscono
-su ogni carico punteggiato q e calcola il valore di tale carico elettrico q.
-- **B.** Calcola il campo elettrico al punto P dal quale le cariche sono sospese.
-- **C.** Se un protone viene messo a riposo al punto P e viene lasciato libero, quale sarebbe
-La sua velocità 50 ns dopo essere stato rilasciato? Descrive il percorso compiuto
-per il protone.
-I dati: $1\ \text{ns} = 10^{-9}\ \text{s}$; $g = 9{,}8\ \text{m/s}^2$; $K_e = 9\cdot10^9\ \text{N}\cdot\text{m}^2/\text{C}^2$; $m_p = 1{,}67\cdot10^{-27}\ \text{Kg}$
-(massa del protone); $q_p = 1{,}6\cdot10^{-19}\ \text{C}$ (carga del protone).
+a) Disegna un diagramma delle forze che mostri tutte le forze agenti.
+Su ciascuna carica puntiforme q e calcola il valore della suddetta carica elettrica q.
+- **B.** Calcola il campo elettrico nel punto P da cui le cariche sono sospese.
+- **C.** Se si colloca un protone in quiete nel punto P e lo si lascia libero, quale sarebbe
+a una velocità di 50 ns dopo il rilascio? Descrivi la traiettoria percorsa dal protone. Dati: $1\ \text{ns} = 10^{-9}\ \text{s}$; $g = 9{,}8\ \text{m/s}^2$; $K_e = 9\cdot10^9\ \text{N}\cdot\text{m}^2/\text{C}^2$; $m_p = 1{,}67\cdot10^{-27}\ \text{Kg}$ (massa del protone); $q_p = 1{,}6\cdot10^{-19}\ \text{C}$ (carica del protone).
 
-L'esercizio delle domande
-Questioni:
+ESERCIZIO SULLE QUESTIONI Questioni:
 
-1.- Indica se le seguenti affermazioni sono vere o false e giustifica brevemente
-la tua risposta:
-a) Le superfici equipotenziali non possono essere tagliate in una
+1.- Indica se le seguenti affermazioni sono vere o false e giustifica brevemente la tua risposta:
+a) Le superfici equipotenziali non possono intersecarsi in un
 punto.
 b) Se una particella carica potesse muoversi liberamente,
-Marcherà lungo una linea di campo elettrico.
+Marcerebbe lungo una linea di campo elettrico.
 
-2.- Due spirale di radius rispettivamente 3 e 5 cm si girano a velocità
-angolare
-$\omega$ all'interno di un campo magnetico uniforme la cui direzione è
-perpendicolare all'asse di rotazione delle spire. In quale di esse il corrente indotta è
-- Maio? Raziona la tua risposta.
+2.- Due spire di raggio rispettivamente di 3 e 5 cm ruotano con una velocità angolare $\omega$ all'interno di un campo magnetico uniforme la cui direzione è perpendicolare all'asse di rotazione delle spire. In quale delle due la corrente indotta è maggiore? Motiva la tua risposta.
 
-L'elettricità e il magnetismo
-XXI Olimpiada di Fisica in Spagna
-Fase locale. Cordoba, 22 febbraio 2010
+ELETTRICITÀ E MAGNETISMO XXI OLIMPIADE SPAGNOLA DI FISICA Fase locale. Cordova, 22 febbraio 2010
 
-Nome:
+Cognomi: Nome:
 
-L'esercizio dei problemi
+ESERCIZIO DI PROBLEMI
 
-Il problema:
+Problema:
 
-Una particella che fa un M.A.S. percorre una distanza totale di 20 cm in ciascuna
-vibrazione completa con un periodo di 4 s. Sapendo che all'istante iniziale la
-la particella si trova nella posizione di allungamento
-massimo.
-Determina la posizione della particella in funzione
-del tempo.
-Quali sono i valori della velocità e della velocità?
-5 s dopo che la particella passa
-- Per il lato del percorso?
-Se la particella ha una massa di 10 g, qual è il
-Valore dell'energia cinetica e del potenziale elastico all'istante precedente? Spiega
-che sarebbe successo con l'energia meccanica.
+Una particella che compie un M.A.S. percorre una distanza totale di 20 cm in ogni oscillazione completa, con un periodo di 4 s. Sapendo che all'istante iniziale la particella si trova nella posizione di elongazione massima, determinare la posizione della particella in funzione del tempo. Quali sono i valori della velocità e dell'accelerazione 5 s dopo che la particella è passata per l'estremo della traiettoria? Se la particella ha una massa di 10 g, qual è il valore dell'energia cinetica e dell'energia potenziale elastica nell'istante precedente? Spiega cosa accadrebbe all'energia meccanica.
 
-L'esercizio delle domande
+ESERCIZIO SULLE QUESTIONI
 
 Questioni:
 
-1.- Che cosa si intende per onda longitudinale e onda
-- Trasversale? Le onde sonore sono longitudinali o
-- Le trasversali?
+1.- Che cosa si intende per onda longitudinale e onda trasversale? Le onde sonore sono longitudinali o trasversali?
 
-2.- Due oggetti della stessa massa sono legati a
-- Sulla stessa pista. Si allungano a volta, il primo 10
-cm e il secondo 5 cm, e vengono lasciati liberi. Qual è il loro numero?
-Due oggetti raggiungeranno prima la posizione di equilibrio?
+2.- Due oggetti, della stessa massa, sono collegati a due molle identiche. Vengono allungati contemporaneamente, il primo di 10 cm e il secondo di 5 cm, e poi vengono lasciati liberi. Quale dei due oggetti raggiungerà per primo la posizione di equilibrio?
 
-Vibrazioni e onde
+VIBRAZIONI E ONDE
 
 **Topic:** [[Conservation of Momentum]], [[Electrostatics]], [[Oscillations & Waves]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Coulomb's Law (metodo)|Coulomb's Law]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Point Charge (object)|Point Charge]], [[Rope/String (object)|Rope/String]], [[Spring (object)|Spring]]
+**Objects:** [[Point Charge (object)|Point Charge]], [[Rope-String (object)|Rope/String]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1T7rNKkVvq9fJ26_d_26pzGeW0dKvsHAD/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
 Problem 2:
 
-A skater weighing 735 N is initially at rest on ice with skates on the surface.
-Subsequently, he throws a stone of mass $m = 2\ \text{kg}$ horizontally with velocity $v = 10\ \text{m/s}$.
-If the skater recoils 15 cm before coming to a complete stop again:
-What will be the coefficient of friction between the skates and the ground?
-How long did it take for the skater to stop?
+A skater whose weight is 735 N is at rest with the skates on the ice. Next, the skater throws a stone of mass $m = 2\ \text{kg}$ horizontally with a speed of $v = 10\ \text{m/s}$. If the skater moves backward 15 cm before coming to rest again: What will be the coefficient of friction between the skates and the ground? How long did it take the skater to come to a stop?
 
-What work was done by the friction forces?
+What work did the frictional forces do?
 
-DYNAMICS-GRAVITY
-QUESTION EXERCISE
+Dynamics-Gravity Question Exercise
 
 Questions:
 
-1.- According to the principle of action and reaction, two interacting bodies exert equal but opposite forces on each other. Why then, when a marble is thrown against a billiard ball, does the second barely change its position while the first even rebounds?
+1.- If, according to the principle of action and reaction, two interacting bodies exert two equal but opposite forces on each other, why, when a marble is thrown at a billiard ball, does the second barely change its position and does the first even roll backward?
 
-2.- State whether the following statement is correct and justify your answer: The value of the gravitational field at any point in space surrounding a planet depends on the mass of the body placed at that point.
+2.- State whether the following statement is correct and justify your answer: The value of the gravitational field at any point in space surrounding a planet depends on the value of the mass of the body located at that point.
 
-3.- If the Sun were to shrink in size while keeping its mass constant, would we celebrate Christmas more or less frequently than today?
+3.- If the Sun were to shrink in size while retaining its mass, would we celebrate Christmas more or less frequently than we do now?
 
-4.- Can the trajectory of a moving object be curved if no force acts on it?
-Justify your answer.
+4.- Can the path of a moving object be curved if no force acts on it? Reason your answer. ● P L = 20 cm g
 
-● P
-L = 20 cm g
+L m m m +q +q +q XXI Spanish Physics Olympiad Local Round. Córdoba, 22 February 2010
 
-L m m m
-+q +q +q
-XXI SPANISH PHYSICS OLYMPIAD
-Local Phase. Córdoba, February 22, 2010
-
-Last names: First name:
+Surnames: Given name:
 
 PROBLEM EXERCISE
 
 Problem:
 
-In the figure, three identical positive point charges are shown, each with mass $m = 3\cdot10^{-20}\ \text{Kg}$ and electric charge q, hanging from three inextensible, massless strings suspended from the same point P. In this configuration, the charges are in equilibrium. Given that the length of the outer strings is $L = 20\ \text{cm}$ and the angle shown in the figure is $45^\circ$:
+The figure shows three identical positive point charges, each with mass $m = 3\cdot10^{-20}\ \text{Kg}$ and electric charge q, hanging from three inextensible, massless threads suspended from the same point P. In this situation, the charges are in equilibrium. Given that the length of the outer threads is $L = 20\ \text{cm}$ and the angle shown in the figure is $45^\circ$:
 
-a) Draw a free-body diagram showing all forces acting on each point charge q, and calculate the value of this electric charge q.
-- **B.** Calculate the electric field at point P, from which the charges are suspended.
-- **C.** If a proton is placed at rest at point P and released, what would be its speed after 50 ns? Describe the trajectory followed by the proton.
-Data: $1\ \text{ns} = 10^{-9}\ \text{s}$; $g = 9{,}8\ \text{m/s}^2$; $K_e = 9\cdot10^9\ \text{N}\cdot\text{m}^2/\text{C}^2$; $m_p = 1{,}67\cdot10^{-27}\ \text{Kg}$ (proton mass); $q_p = 1{,}6\cdot10^{-19}\ \text{C}$ (proton charge).
+a) Draw a force diagram showing all the forces acting.
+On each point charge q, and calculate the value of said electric charge q.
+- **B.** Calculate the electric field at point P, where the charges are suspended.
+- **C.** If a proton is placed at rest at point P and released, what would it be?
+What is its speed 50 ns after being released? Describe the path taken by the proton. Data: $1\ \text{ns} = 10^{-9}\ \text{s}$; $g = 9{,}8\ \text{m/s}^2$; $K_e = 9\cdot10^9\ \text{N}\cdot\text{m}^2/\text{C}^2$; $m_p = 1{,}67\cdot10^{-27}\ \text{Kg}$ (proton mass); $q_p = 1{,}6\cdot10^{-19}\ \text{C}$ (proton charge).
 
-EXERCISE ON QUESTIONS
-
-Questions:
+EXERCISE ON QUESTIONS Questions:
 
 1.- Indicate whether the following statements are true or false, and briefly justify your answer:
-a) Equipotential surfaces cannot intersect at a point.
-b) If a charged particle could move freely, it would travel along an electric field line.
+a) Equipotential surfaces cannot intersect at a
+Point.
+b) If a charged particle could move freely,
+It would travel along a line of electric field.
 
-2.- Two loops of radii 3 and 5 cm, respectively, rotate with angular velocity $\omega$ in a uniform magnetic field whose direction is perpendicular to the axis of rotation of the loops. In which loop is the induced current greater? Justify your answer.
+2.- Two coils with radii of 3 cm and 5 cm respectively rotate with an angular velocity of $\omega$ within a uniform magnetic field whose direction is perpendicular to the axis of rotation of the coils. In which of them is the induced current greater? Reason your answer.
 
-ELECTRICITY AND MAGNETISM
-XXI SPANISH PHYSICS OLYMPIAD
-Local Phase. Córdoba, February 22, 2010
+ELECTRICITY AND MAGNETISM XXI SPANISH PHYSICS OLYMPIAD Local Round. Córdoba, 22 February 2010
 
-Last names: First name:
+Surnames: Given name:
 
 PROBLEM EXERCISE
 
 Problem:
 
-A particle undergoing simple harmonic motion (SHM) travels a total distance of 20 cm in each complete oscillation, with a period of 4 s. It is known that at the initial instant, the particle is located at maximum elongation.
-
-Determine the position of the particle as a function of time.
-What are the values of velocity and acceleration 5 s after the particle passes through the end of its trajectory?
-If the mass of the particle is 10 g, what are the values of kinetic energy and elastic potential energy at the previous instant? Explain what would happen to the mechanical energy.
+A particle undergoing simple harmonic motion travels a total distance of 20 cm in each complete vibration, with a period of 4 s. Given that at the initial instant the particle is at the position of maximum displacement, determine the particle's position as a function of time. What are the values of the velocity and the acceleration 5 s after the particle passes through the extreme of the path? If the particle has a mass of 10 g, what are the values of the kinetic energy and the elastic potential energy at the preceding instant? Explain what would happen to the mechanical energy.
 
 QUESTION EXERCISE
 
-Questions:
+Issues:
 
-1.- What is meant by longitudinal wave and transverse wave? Are sound waves longitudinal or transversal?
+1.- What is meant by longitudinal waves and transverse waves? Are sound waves longitudinal or transverse?
 
-2.- Two objects of equal mass are attached to identical springs. Both are stretched simultaneously: the first by 10 cm and the second by 5 cm, then released. Which of the two objects will reach equilibrium first?
+2.- Two objects of the same mass are attached to two identical springs. They are stretched at the same time—the first by 10 cm and the second by 5 cm—and then released. Which of the two objects will reach the equilibrium position first?
 
 VIBRATIONS AND WAVES
+
+**Topic:** [[Conservation of Momentum]], [[Electrostatics]], [[Oscillations & Waves]]
+**Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Coulomb's Law (metodo)|Coulomb's Law]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Point Charge (object)|Point Charge]], [[Rope-String (object)|Rope/String]], [[Spring (object)|Spring]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1T7rNKkVvq9fJ26_d_26pzGeW0dKvsHAD/view)

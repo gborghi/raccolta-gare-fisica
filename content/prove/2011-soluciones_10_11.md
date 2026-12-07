@@ -10,6 +10,13 @@ pdf: gare di altri paesi/Spagna/Samanca-locali/2011 soluciones_10_11.pdf
 cluster: Termodinamica
 n_problemi: '5'
 tags:
+  - topic/newtonian-mechanics
+  - topic/oscillations-e-waves
+  - topic/thermodynamics
+  - topic/electrostatics
+  - topic/fluid-mechanics
+  - topic/gravitation
+  - topic/geometric-optics
   - kg/prova
   - anno/2011
   - paese/Spagna

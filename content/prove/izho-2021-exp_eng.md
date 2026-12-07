@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="IZhO 2021 — Quesito 1" data-tags="kg/prova,paese/Kazakhstan,comp/IZhO,cluster/Oscillations &amp; Waves,topic/oscillations-waves"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="IZhO 2021 — Quesito 1" data-tags="kg/prova,paese/Kazakhstan,comp/IZhO,cluster/Oscillations &amp; Waves,topic/oscillations-waves,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -142,91 +142,91 @@ Let the error in measuring the oscillation period of the pendulum in a real expe
 
 <div class="qlang-split" data-lang="it"></div>
 
-**ESPERIMENTO AL COMPUTER: un pendolo matematico, ovvero quale angolo si può considerare abbastanza piccolo...**  
+**ESPERIMENTO AL COMPUTER: un pendolo matematico o quale angolo può essere considerato piuttosto piccolo ...**
 
-*Prova sperimentale – 9 gennaio 2021 (XVII IZhO).*  
+*Competizione sperimentale — 9 gennaio 2021 (XVII IZhO).*
 
-In fondo, la fisica è una scienza sperimentale e questa è sicuramente la sua forza principale. Tuttavia, senza comprendere un gran numero di fatti sperimentali, la fisica degenererebbe in una semplice descrizione di un’enorme quantità di fenomeni e processi. È proprio ignorando caratteristiche insignificanti dell’oggetto di studio che, nel lontano passato, sono nate le leggi fisiche e i modelli corrispondenti. Negli ultimi decenni si è registrato un rapido progresso in campi come la modellazione al computer, ovvero quelli che oggi vengono comunemente definiti “esperimenti con il computer”. I modelli fisici sviluppati possono essere infatti implementati direttamente su computer sotto forma di processi computazionali, permettendo di studiare in modo approfondito le regolarità interessanti nelle loro forme pure. In questa competizione vi viene chiesto di effettuare un esperimento del genere per un sistema ben noto, ovvero il pendolo matematico.  
+Nel suo nucleo, la fisica è una scienza sperimentale e questo è senza dubbio il suo punto di forza. Tuttavia, senza comprendere un gran numero di fatti sperimentali, la fisica degenererebbe in una descrizione di una quantità enorme di fenomeni e processi. È così che, nel lontano passato, le leggi fisiche e i modelli corrispondenti presero vita, ignorando le caratteristiche insignificanti dell'oggetto in esame. Negli ultimi decenni si è assistito a un rapido progresso in un campo come la modellazione computazionale o, come è ormai comune dire, l'esperimento computerizzato. Il punto è che i modelli fisici sviluppati possono essere implementati direttamente su computer sotto forma di processo computazionale e le regolarità di interesse possono essere investigate a fondo nelle loro forme pure. In questa competizione, vi si chiede di condurre un simile esperimento computerizzato per un noto sistema costituito da un pendolo matematico.
 
-Esiste una formula nota per calcolare il periodo di oscillazione di un pendolo matematico di lunghezza $l$ sottoposto a un campo gravitazionale uniforme terrestre, caratterizzato dall’accelerazione di gravità $g$. Tuttavia, questa formula è applicabile soltanto per angoli di deviazione abbastanza piccoli. La domanda principale che dovrete affrontare in questo esperimento computazionale è: ***“Quale angolo di deviazione si può considerare piccolo?”***
+È ben nota una formula per il periodo di oscillazione di un pendolo matematico di lunghezza $l$, sottoposto a un campo gravitazionale uniforme terrestre caratterizzato dall'accelerazione di gravità $g$. Tuttavia, questa formula è applicabile solo per angoli di deviazione piuttosto piccoli. La domanda principale a cui devi rispondere svolgendo questo esperimento computazionale è: ***"Quale deviazione angolare può essere considerata piccola?"***
 
-Nella letteratura didattica sugli esperimenti di laboratorio si trova spesso l’indicazione che l’angolo di deviazione massimo non dovrebbe superare i $1^\circ$, $2^\circ$, $5^\circ$, ecc. È necessario rispondere alla domanda sopra menzionata sulla base di questo esperimento al computer. In particolare, si deve studiare la dipendenza del periodo di oscillazione di un pendolo matematico dalla sua ampiezza, ovvero dall’angolo di deviazione massimo rispetto alla verticale.
+Nella letteratura didattica sugli esperimenti di laboratorio, si può trovare l'indicazione che l'angolo di deflessione massimo non deve superare $1^\circ$, $2^\circ$, $5^\circ$, ecc. Devi rispondere alla domanda sopra formulata sulla base di questo esperimento al computer! Nello specifico, ti si chiede di studiare la dipendenza del periodo di oscillazione di un pendolo matematico dall'ampiezza, che è la deflessione angolare massima rispetto alla verticale.
 
-L’ordine con cui vengono condotti ed elaborati i risultati di un esperimento al computer non differisce molto da quello di un esperimento reale su scala completa. Pertanto, le fasi di questo problema corrispondono direttamente alle principali tappe di un vero esperimento fisico.
+L'ordine di conduzione e di elaborazione dei risultati di un esperimento al computer non differisce molto dall'ordine di un esperimento reale su larga scala. Pertanto, le parti di questo problema corrispondono direttamente alle fasi principali di un esperimento fisico reale.
 
-### 1. Costruire un modello teorico.
+### 1. Costruzione di un modello teorico.
 
 ![[IZhO-2021-Exp_eng_p1_f1.png]]
 
-Si consideri un pendolo matematico, costituito da una piccola pallina massiccia sospesa su un filo inestensibile di lunghezza $l$. Il pendolo è soggetto al campo gravitazionale, con un’accelerazione di caduta libera pari a $g$. Nel seguito si trascuri completamente la resistenza dell’aria.
+Si consideri un pendolo matematico, costituito da una piccola sfera massiccia sospesa a un filo inestensibile di lunghezza $l$. Il pendolo è soggetto al campo gravitazionale caratterizzato dall'accelerazione di caduta libera $g$. Di seguito, si trascuri completamente la resistenza dell'aria.
 
-**1.1** Scrivere una formula per il periodo $T$ delle piccole oscillazioni di un pendolo matematico.
+**1.1** Scrivi una formula per il periodo $T$ delle piccole oscillazioni di un pendolo matematico.
 
-Si assuma che, al momento iniziale $t_0 = 0$, l’angolo di deviazione del filo rispetto alla verticale sia $\varphi_0$, e che la velocità iniziale della pallina sia uguale a zero. La pallina si muove lungo un arco di cerchio; pertanto, la sua posizione è determinata dall’angolo di deviazione del filo rispetto alla verticale $\varphi$, mentre il tasso di variazione di questo angolo nel tempo è dato dalla velocità angolare $\omega = \dfrac{d\varphi}{dt}$.
+Si assuma che, all'istante iniziale $t_0 = 0$, l'angolo di deviazione del filo rispetto alla verticale sia $\varphi_0$ e che la velocità iniziale della palla sia pari a zero. La palla si muove lungo un arco di cerchio; pertanto, la sua posizione è determinata dall'angolo di deviazione del filo rispetto alla verticale $\varphi$, e la variazione di tale angolo nel tempo è determinata dalla velocità angolare $\omega = \dfrac{d\varphi}{dt}$.
 
-**1.2** Ottenere una formula esatta per la dipendenza della velocità angolare del pendolo dall’angolo di deviazione, $\omega(\varphi)$, per una data ampiezza angolare $\varphi_0$ e valori noti di $l$ e $g$.
+**1.2** Ottenere una formula esatta per la dipendenza della velocità angolare del pendolo dall'angolo di deviazione $\omega(\varphi)$, per una data ampiezza angolare $\varphi_0$ e valori noti di $l, g$.
 
-Il movimento del pendolo è simmetrico rispetto alla verticale; pertanto, per calcolare il periodo di oscillazione, è sufficiente determinare il tempo $t_1$ del suo moto dalla deviazione massima a quella nulla.
+Il moto del pendolo è simmetrico rispetto alla verticale; pertanto, per calcolare il periodo di oscillazione, basta valutare il tempo $t_1$ del suo moto dalla massima deflessione fino a zero.
 
-**1.3** Scrivere un’espressione esatta per calcolare il tempo $t_1$, in base alla dipendenza nota tra la velocità angolare e l’angolo di deviazione, $\omega(\varphi)$.
+**1.3** Scrivi un'espressione esatta per calcolare il tempo $t_1$ a partire dalla dipendenza nota della velocità angolare dall'angolo di deviazione $\omega(\varphi)$.
 
-**1.4** Esprimere il periodo di oscillazione $T$ in termini del tempo $t_1$.
+**1.4** Esprimi un periodo di oscillazioni $T$ in funzione del tempo $t_1$.
 
-In un esperimento al computer, durante i calcoli, si usano raramente le grandezze dimensionali reali, poiché possono presentare ordini di grandezza molto diversi e risultano estremamente scomode da manipolare. Di solito, tutte le grandezze vengono rese adimensionali o ridotte utilizzando valori caratteristici di un determinato problema. Ad esempio, nel nostro studio, il tempo caratteristico è il periodo delle oscillazioni; pertanto, è conveniente introdurre il tempo adimensionale $\tau$, che viene calcolato con la seguente formula:
+In un esperimento al computer, durante i calcoli, le grandezze dimensionali reali vengono raramente utilizzate, poiché possono avere ordini di grandezza molto diversi ed è estremamente scomodo lavorarci. Di solito, tutte le grandezze vengono rese adimensionali oppure ridotte con l'ausilio di alcuni valori caratteristici di un dato problema. Ad esempio, nel nostro studio, il tempo caratteristico è il periodo delle oscillazioni; pertanto, è comodo introdurre il tempo adimensionale $\tau$, che è determinato dalla seguente formula:
 
 $$\tau = t\sqrt{\frac{g}{l}}.$$
 
-**1.5** Scrivere una formula che correli la velocità angolare in unità adimensionali $\tilde{\omega} = \dfrac{d\varphi}{d\tau}$ con la velocità angolare precedentemente definita $\omega$.  
+**1.5** Scrivi una formula che metta in relazione la velocità angolare in unità adimensionali $\tilde{\omega} = \dfrac{d\varphi}{d\tau}$ con la velocità angolare $\omega$ definita in precedenza.
 
-**1.6** Determinare un periodo $\tilde{T}$ delle piccole oscillazioni del pendolo matematico nelle unità adimensionali di tempo.  
+**1.6** Determina un periodo $\tilde{T}$ delle piccole oscillazioni del pendolo matematico nelle unità di tempo adimensionali.
 
-**1.7** Determinare la dipendenza della velocità angolare $\tilde{\omega}$ dall’angolo di deflessione $\varphi$: $\tilde{\omega}(\varphi)$.  
+**1.7** Determina una dipendenza della velocità angolare $\tilde{\omega}$ dall'angolo di deviazione $\varphi$: $\tilde{\omega}(\varphi)$.
 
-**ATTENZIONE! Nelle seguenti parti verranno utilizzate ovunque le grandezze adimensionali introdotte: il tempo $\tau$, il periodo $\tilde{T}$ e la velocità angolare $\tilde{\omega}$, che vengono rispettivamente denotati con $t$, $T$ e $\omega$.**  
+**ATTENZIONE! In quanto segue, le grandezze adimensionali introdotte vengono utilizzate ovunque: il tempo $\tau$, il periodo $\tilde{T}$ e la velocità angolare $\tilde{\omega}$, indicati rispettivamente come $t$, $T$ e $\omega$.**
 
-### 2. Progettare l’apparato sperimentale, pianificare l’esperimento.
+### 2. Progettare una configurazione sperimentale, pianificare un esperimento.
 
 ![[IZhO-2021-Exp_eng_p2_f2.png]]
 
-In un esperimento al computer, questa fase corrisponde allo sviluppo di un algoritmo di calcolo. In questo caso, l’idea principale dei calcoli numerici è quella di dividere la traiettoria del movimento in piccole sezioni, all’interno delle quali il movimento viene descritto in modo approssimativo.
+In un esperimento al computer, questa fase corrisponde allo sviluppo di un algoritmo di calcolo. In questo caso, l'idea principale dei calcoli numerici (al computer) è dividere la traiettoria del moto in piccoli tratti, nei quali il moto viene descritto in modo approssimato.
 
-Dividiamo l’intervallo di movimento da $\varphi = \varphi_0$ a $\varphi = 0$ in $N$ intervalli uguali di larghezza $\Delta\varphi$. Denominiamo i punti di divisione $\varphi_k$, con $k = 0, 1, \ldots N$, e le velocità angolari in questi punti $\omega_k$. L’approssimazione principale utilizzata nei calcoli successivi è quella secondo cui, in ciascun intervallo da $\varphi_k$ a $\varphi_{k+1}$, il movimento del pendolo viene considerato uniformemente accelerato. È naturale aspettarsi che, aumentando il numero di intervalli di divisione $N$, anche l’accuratezza dei calcoli aumenti.
+Suddividiamo l'intervallo di moto da $\varphi = \varphi_0$ a $\varphi = 0$ in $N$ intervalli uguali di ampiezza $\Delta\varphi$. Indichiamo i punti di suddivisione con $\varphi_k$, $k = 0, 1, \ldots N$ e le velocità angolari in tali punti con $\omega_k$. L'approssimazione principale utilizzata nei calcoli successivi consiste nel considerare il moto del pendolo uniformemente accelerato in ciascun intervallo da $\varphi_k$ a $\varphi_{k+1}$. È naturale aspettarsi che, con l'aumentare del numero di intervalli di partizione $N$, l'accuratezza del calcolo debba crescere.
 
-All’interno dell’ambito di questa approssimazione, è facile determinare il tempo impiegato dal pendolo per muoversi nell’intervallo da $\varphi_0$ a 0. Data un’ampiezza $\varphi_0$ e il numero di intervalli $N$, l’algoritmo di calcolo viene individuato attraverso la risposta alle seguenti domande.
+Nel quadro dell'approssimazione adottata, è semplice determinare il tempo del moto del pendolo nell'intervallo da $\varphi_0$ a 0. Per una data ampiezza $\varphi_0$ e per il numero di intervalli di suddivisione $N$, l'algoritmo di calcolo emerge dalla sequenza delle risposte alle seguenti domande.
 
-**2.1** Determinare l’intervallo di divisione $\Delta\varphi$.  
+**2.1** Determina l'intervallo di partizione $\Delta\varphi$.
 
-**2.2** Determinare le coordinate dei punti di divisione $\varphi_k$.  
+**2.2** Determina le coordinate dei punti di separazione $\varphi_k$.
 
-**2.3** Esprimere la velocità angolare $\omega_k$ nel punto $\varphi_k$, considerando un angolo iniziale di deflessione arbitrario $\varphi_0$. Scrivere questa formula per il caso particolare in cui $\varphi_0 = \dfrac{\pi}{2}$.  
+**2.3** Esprimi la velocità angolare $\omega_k$ nel punto $\varphi_k$ a un angolo di deviazione iniziale arbitrario $\varphi_0$. Scrivi questa formula per un caso particolare di $\varphi_0 = \dfrac{\pi}{2}$.
 
-**2.4** Determinare il tempo di percorrenza $\Delta t_k$ del $k$-esimo intervallo, da $\varphi_{k-1}$ a $\varphi_k$.
+**2.4** Determina il tempo di percorrenza $\Delta t_k$ per l'intervallo $k$-esimo da $\varphi_{k-1}$ a $\varphi_k$.
 
-**2.5** Trovare un’espressione per il tempo $t_k$ necessario alla pallina per raggiungere l’angolo $\varphi_k$. Per semplificare le cose, esprimerlo in termini del tempo di percorrenza $t_{k-1}$ fino al valore precedente dell’angolo $\varphi_{k-1}$.  
+**2.5** Trova un'espressione per il tempo $t_k$ necessario affinché la palla raggiunga l'angolo $\varphi_k$. Per semplificare, esprimi tale tempo in funzione del tempo di percorrenza $t_{k-1}$ fino al valore precedente dell'angolo $\varphi_{k-1}$.
 
-**2.6** Formulare un’espressione per il periodo di oscillazione $T_N$ in funzione della divisione del percorso in intervalli dati.  
+**2.6** Scrivi una formula per il periodo di oscillazione $T_N$ per una data suddivisione in intervalli.
 
-### 3. Esperimento di prova, stima degli errori.  
+### 3. Esperimento di prova, stima degli errori.
 
-A questo stadio è necessario verificare che l’apparato sia funzionante, il che significa la possibilità di eseguire i calcoli secondo l’algoritmo sviluppato in precedenza, e valutare se si raggiunge l’accuratezza richiesta nei risultati.  
+In questa fase, è necessario assicurarsi che l'installazione sia operativa, il che in questo caso significa la possibilità di eseguire calcoli secondo l'algoritmo sviluppato sopra, e valutare se si raggiunga la precisione richiesta dei risultati.
 
-Come già accennato, gli errori di calcolo dipendono dal numero di intervalli di divisione $N$. In questa attività, i calcoli devono essere eseguiti “manualmente” utilizzando la calcolatrice, e non al computer. Un aumento di $N$ riduce l’errore nei calcoli, ma aumenta il tempo necessario per eseguirli. Pertanto è importante scegliere il valore ottimale di $N$, cioè quello minimo che garantisca l’accuratezza richiesta. A questo stadio, effettuare tutti i calcoli con $\varphi_0 = \dfrac{\pi}{2}$.  
+Come osservato in precedenza, gli errori di calcolo dipendono dal numero di intervalli di partizione $N$. In questo compito, devi eseguire i calcoli non al computer, ma "manualmente" utilizzando la tua calcolatrice. Un aumento di $N$ riduce l'errore dei calcoli, ma aumenta il tempo necessario per eseguirli. Pertanto, è importante scegliere il suo valore ottimale, cioè il valore minimo al quale si ottiene la precisione richiesta. In questa fase, esegui tutti i calcoli a $\varphi_0 = \dfrac{\pi}{2}$.
 
-***ATTENZIONE! Da ora in poi, i calcoli devono essere eseguiti con un’accuratezza di 4 cifre decimali. Per risparmiare tempo, pianificare attentamente l’intera sequenza di calcoli: utilizzare i valori già calcolati in precedenza, definire le costanti necessarie presenti nelle formule (per evitare di ricalcolarle più volte) e annotare i risultati dei calcoli intermedi nella forma più conveniente.***
+***ATTENZIONE! D'ORA IN POI, I CALCOLI DOVRANNO ESSERE ESEGUITI CON UNA PRECISIONE DI 4 CIFRE DECIMALI. PER RISPARMIARE TEMPO, VALUTA CON ATTENZIONE L'INTERA SEQUENZA DI CALCOLI: UTILIZZA I VALORI CALCOLATI PRECEDENTEMENTE, DEFINISCI LE COSTANTI NECESSARIE PRESENTI NELLE FORMULE (PER NON RICALCOLARLE PIÙ VOLTE), SCRIVI I RISULTATI DEI CALCOLI INTERMEDI NELLA FORMA PIÙ COMODA.***
 
-**3.1** Calcolare i tempi di percorrenza $t_k$ dei punti con angoli $\varphi_k$ per $N = 1, 2, 4, 8, 16, 32$. Determinare i valori approssimativi dei periodi di oscillazione $T_N$, calcolati per un dato $N$. I risultati devono essere riportati nella Tabella 1.
+**3.1** Calcolare i tempi di percorrenza $t_k$ per i punti con angoli $\varphi_k$ per $N = 1, 2, 4, 8, 16, 32$. Determinare i valori approssimati dei periodi di oscillazione $T_N$, calcolati per un dato $N$. I risultati devono essere riportati nella Tabella 1.
 
-**3.2** Tracciare il Grafico 1 che rappresenta la legge del movimento $\varphi(t)$ del pendolo nel quarto di periodo, basandosi sui calcoli effettuati per $N = 16$.
+**3.2** Tracciare il Grafico 1 della legge del moto $\varphi(t)$ del pendolo per un quarto del periodo, sulla base dei risultati dei calcoli a $N = 16$.
 
-**3.3** Nello stesso Grafico 1, tracciare anche la legge del movimento $\varphi(t)$, assumendo che le oscillazioni siano piccole. I risultati dei calcoli devono essere riportati nella Tabella 2.
+**3.3** Sullo stesso Grafico 1, rappresenta graficamente la legge del moto $\varphi(t)$, supponendo che le oscillazioni siano piccole. I risultati dei calcoli della legge del moto devono essere presentati nella Tabella 2.
 
-Come stima dell’errore relativo nel calcolo del periodo di oscillazione quando il percorso viene diviso in $N$ intervalli, utilizziamo il seguente valore:
+Come stima dell'errore relativo nel calcolo del periodo di oscillazione quando si divide in $N$ intervalli, utilizziamo il seguente valore
 
 $$\varepsilon_N = \frac{T_N - T_{32}}{T_{32}},$$
 
-dove $T_{32}$ rappresenta il periodo calcolato con $N = 32$, valore che è il più vicino al valore reale.
+dove $T_{32}$ indica il periodo calcolato a $N = 32$, che è il più vicino al valore reale.
 
-La dipendenza dell’errore di calcolo relativo $\varepsilon_N$ dal numero di intervalli di partizione $N$ viene descritta dalla seguente formula approssimativa.
+La dipendenza dell'errore di calcolo relativo $\varepsilon_N$ dal numero di intervalli di partizione $N$ è descritta dalla formula approssimata
 
 $$\varepsilon_N = \frac{C}{N^{\gamma}},$$
 
@@ -234,26 +234,30 @@ dove $C$ e $\gamma$ sono alcune costanti.
 
 **3.4** Calcolare gli errori relativi $\varepsilon_N$ nella determinazione dei periodi. I risultati devono essere presentati nella Tabella 3.
 
-**3.5** Dimostrare nel Grafico 2 l’applicabilità della formula sopra indicata per gli errori relativi e trovare i valori dei parametri $C$ e $\gamma$.
+**3.5** Dimostra, nel Grafico 2, l'applicabilità della formula sopra indicata per l'errore relativo e determina i valori dei parametri $C$ e $\gamma$.
 
-**3.6** Determinare il valore minimo $N_{min}$ al quale l’errore relativo nel calcolo del periodo non supera lo 0,2%.
+**3.6** Determinare il valore minimo $N_{min}$ al quale l'errore relativo nel calcolo del periodo non supera lo 0,2%.
 
-Nei calcoli successivi, utilizzare esclusivamente il valore trovato di $N_{min}$ come numero di intervalli di suddivisione.
+Nei calcoli successivi, utilizzare solo il valore trovato $N_{min}$ per il numero di intervalli di partizione.
 
-### 4. Esperimento: la dipendenza del periodo dall’ampiezza.
+### 4. Esperimento: la dipendenza del periodo dall'ampiezza.
 
-In questa fase dell’esperimento al computer, determiniamo la dipendenza del periodo di oscillazione del pendolo matematico dall’ampiezza, $T(\varphi_0)$, che è descritta dalla formula:
+In questa fase dell'esperimento al computer, determiniamo la dipendenza del periodo di oscillazione del pendolo matematico dall'ampiezza, $T(\varphi_0)$, descritta dalla formula
 
 $$T(\varphi_0) = T_0\left(a + \frac{\varphi_0^2}{b}\right),$$
 
-dove $T_0$ designa il periodo delle piccole oscillazioni del pendolo, $a, b$ sono valori costanti.
+dove $T_0$ indica il periodo delle piccole oscillazioni del pendolo, mentre $a, b$ sono valori costanti.
 
-**4.1** Calcolare i periodi di oscillazione del pendolo matematico per il seguente insieme di ampiezze $\varphi_0$: $15^\circ, 30^\circ, 45^\circ, 60^\circ, 75^\circ$ e $90^\circ$, già determinate.
+**4.1** Calcola i periodi di oscillazione del pendolo matematico per il seguente insieme di ampiezze $\varphi_0$: $15^\circ, 30^\circ, 45^\circ, 60^\circ, 75^\circ$ e $90^\circ$, che hai già determinato.
 
-**4.2** Dimostrare nel Grafico 3 l’applicabilità della formula sopra riportata per la dipendenza del periodo di oscillazione del pendolo dalla sua ampiezza.
+**4.2** Dimostra, nel Grafico 3, l'applicabilità della formula sopra indicata per la dipendenza del periodo di oscillazione del pendolo dall'ampiezza.
 
-**4.3** Determinare i valori dei parametri $a, b$.
+**4.3** Determina i valori dei parametri $a, b$.
 
-Si supponga che l’errore nella misurazione del periodo di oscillazione del pendolo in un esperimento reale sia approssimativamente pari al 5%.
+Si supponga che l'errore nella misurazione del periodo di oscillazione del pendolo in un esperimento reale sia approssimativamente pari al 5%.
 
-**4.4** Determinare a quali angoli $\varphi_0$, espressi in gradi, le oscillazioni del pendolo matematico possono essere considerate piccole.
+**4.4** Determina a quali angoli $\varphi_0$, espressi in gradi, le oscillazioni del pendolo matematico possono essere considerate piccole.
+
+**Topic:** [[Oscillations & Waves]]
+**Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]], [[Error Propagation (metodo)|Error Propagation]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Error Propagation (competenza)|Error Propagation]]

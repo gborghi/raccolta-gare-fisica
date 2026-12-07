@@ -10,6 +10,15 @@ pdf: gare di altri paesi/Brasile/OBF215_Provas_3a_Fase/OBF2015_ProvaN3_3fase.pdf
 cluster: Elettromagnetismo
 n_problemi: '8'
 tags:
+  - topic/circuits
+  - topic/thermodynamics
+  - topic/geometric-optics
+  - topic/electrostatics
+  - topic/oscillations-e-waves
+  - topic/modern-quantum-physics
+  - topic/rigid-body-statics
+  - topic/newtonian-mechanics
+  - topic/electromagnetic-induction
   - kg/prova
   - anno/2015
   - paese/Brasile

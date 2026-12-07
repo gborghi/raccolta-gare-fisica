@@ -109,86 +109,61 @@ TOTALE — 115
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Code: Graders**
+**Abbreviation: Correctors**
 
-Physics Olympiad 2013 – National Competition – Experimental Test
-Grading Grid
+2013 Physics Olympiad – National Competition – Experimental Test Assessment Grid
 
-Code: Graders:
+Abbreviation: Correctors:
 
-Max Points | Points
+MAX Points | Points
 
 **1 — Average distance between the coils**
 
-Correct measurement, clearly described (1 pt) — 1
-Plausible value (7 – 10 mm) with uncertainty (1 pt) — 1
-Correct expression of the measurement $d$ (1 pt) — 1
+Correct measurement, clearly described (1 pt) — 1 Plausible value (7–10 mm) with uncertainty (1 pt) — 1 Correct expression of the measurement $d$ (1 pt) — 1
 
 **2 — Mass of 1 cm² of aluminum foil**
 
-Correct measurement clearly described (1 pt) — 1
-Maximize the arms: arm > 9 cm (0.5 + 0.5 pt) — 1
-Achieves equilibrium (2 pt) Repeats (2 pt/equilibrium) max 10 pt — 10
-Correct coherent calculation (2 pt) — 2
-Value with at least two significant digits and deviation $\Delta m_1$ from the value $3{,}39\cdot10^{-3}\ \text{g}$ :
-$\Delta m_1\leq0{,}1\cdot10^{-3}\ \text{g}$ (5 pt) — $\Delta m_1 = 0{,}2\cdot10^{-3}\ \text{g}$ (2 pt) — $\Delta m_1 > 0{,}2\cdot10^{-3}\ \text{g}$ (0 pt) — 5
-Uncertainty of direct and indirect measurements (1 + 1 pt) — 2
-Correct expression of the measurement (1 pt) — 1
+Correct measurement clearly described (1 pt) — 1 Maximize the arms: arm > 9 cm (0.5 + 0.5 pt) — 1 Achieve equilibrium (2 pts) Repeat (2 pts/equilibrium), max 10 pts — 10 Consistent correct calculation (2 pts) — 2 Value with at least two significant figures and deviation $\Delta m_1$ from value $3{,}39\cdot10^{-3}\ \text{g}$: $\Delta m_1\leq0{,}1\cdot10^{-3}\ \text{g}$ (5 pts) — $\Delta m_1 = 0{,}2\cdot10^{-3}\ \text{g}$ (2 pts) — $\Delta m_1 > 0{,}2\cdot10^{-3}\ \text{g}$ (0 pts) — 5 Uncertainty of direct and indirect measurements (1 + 1 pt) — 2 Correct expression of the measurement (1 pt) — 1
 
-total — 25
+Total — 25
 
-**3 — Current $I$ vs $n$ in repulsion**
+**3 — Current $I$ vs $n$ in Repulsion**
 
-Clear table (1 pt), with units of measurement (1 pt), uncertainties of $I$ (1 pt) — 3
-Reliable values for $I$, with possible repetitions for a given $n$ (0.5 pt/measurement → max 10 pt) — 10
-Formula $I^2 = k\,n$ or equivalent (2 pt) — 2
-Correct calculation of $k$ from linearized graph or from linear regression with calculator (10 pt)
-from unweighted arithmetic mean (5 pt) — 10
-Value with at least two significant digits and deviation $\Delta k$ from the reference values (see tab3-4 on page 4)
-$|\Delta k|\leq0{,}002\ \text{A}^2$ (5 pt) — $|\Delta k| = 0{,}003\ \text{A}^2$ (2 pt) — $|\Delta k| > 0{,}003\ \text{A}^2$ (0 pt) — 5 evaluates the uncertainty of $k$ (2 pt) — 2
-Correct expression of the measurement (1 pt) — 1
+Clear table (1 pt), with units of measurement (1 pt), uncertainties of $I$ (1 pt) — 3 reliable values for $I$, with possible repetitions for a given $n$ (0.5 pt/measurement → max 10 pt) — 10 Formula $I^2 = k\,n$ or equivalent (2 pt) — 2 Correct calculation of $k$ from a linearized graph or from linear regression using a calculator (10 pt) from an unweighted arithmetic mean (5 pt) — 10 Value with at least two significant figures and deviation $\Delta k$ from the reference values (see tab3-4 on p. 4) $|\Delta k|\leq0{,}002\ \text{A}^2$ (5 pt) — $|\Delta k| = 0{,}003\ \text{A}^2$ (2 pt) — $|\Delta k| > 0{,}003\ \text{A}^2$ (0 pt) — 5 assesses the uncertainty of $k$ (2 pt) — 2 Correct expression of the measurement (1 pt) — 1
 
 **4 — Electrodynamic force vs $I$ in repulsion**
 
-Correct mathematical procedure (4 pts) and clear (1 pt) — 5
-Writes formula $F = k'\,I^2$ or equivalent (2 pts) — 2
-Value of $k'$ consistent with the mass measurement of the samples and of $k = I^2/n$ (2 pts) — 2
-Evaluates uncertainty of $k'$ (2 pts) — 2
-Correct expression of the measurement (1 pt) — 1
+Correct mathematical procedure (4 pts) and clear (1 pt) — 5 Writes formula $F = k'\,I^2$ or an equivalent (2 pts) — 2 Value of $k'$ consistent with the mass measurement of the samples and of $k = I^2/n$ (2 pts) — 2 Evaluates the uncertainty of $k'$ (2 pts) — 2 Correct expression of the measurement (1 pt) — 1
 
-total — 45
+Total — 45
 
-**5 — Circuit for currents in the same direction**
+**5 — Circuit for Concurrent Currents**
 
-Drawing, even limited to the modifications only, correct (4 pts) clear (1 pt) — 5
-Builds the circuit (there is at least one measurement of $I$ in attraction) (5 pts) — 5
+Drawing, even if limited to the modifications only, corrected (4 pts) clear (1 pt) — 5 Build the circuit (there is at least one measurement of $I$ in attraction) (5 pts) — 5
 
-**6 — Table $I$ vs $n$ in attraction**
+**6 — Table $I$ vs $n$ in Attraction**
 
-Does not indicate any precaution (see answer 8): 0.2 pts/meas (max 2 pts) — (2)
-Indicates at least one precaution (see answer 8): 0.5 pts/meas (max 5 pts) — (5)
-Obtains values of $I$ in excess or in defect with respect to the corresponding ones in repulsion (see answer 4) that are definitely consistent with the precaution (see answer 8) 1 pt/meas (max 10 pts) — 10
+Does not indicate any measure (see answer 8): 0.2 pt/mis (max 2 pt) — (2) Indicates at least one measure (see answer 8): 0.5 pt/mis (max 5 pt) — (5) Obtains values of $I$ that are higher or lower than the corresponding values in repulsion (see answer 4), which are certainly consistent with the measure (see answer 8): 1 pt/mis (max 10 pt) — 10
 
-**7 — Explanation of the instability of equilibrium in attraction**
+**7 — Explanation of the Instability of Attractive Equilibrium**
 
-Correct complete clear explanation (15 pts) — 15
+Complete, clear, correct explanation (15 pts) — 15
 
-Electrodynamic force varies as the distance between the coils varies (0.5 pts), increases or decreases (0.5 pts) — (1)
-Considers the three moments of the three forces involved (1 pt) — (1)
-Balancing effect of the weight of the yoke (3 pts) — (3)
-Comparison between the moment of the weight of the yoke and the “delta-moment” of electrodynamic force (4 pts) — (4)
-Dependence on the value of the current $I$ of the stability or otherwise (5 pts) — (5)
-Clear explanation (1 pt) — (1)
+The electrical force varies with the distance between the coils (0.5 pt), increasing or decreasing (0.5 pt) — (1) Consider the moments of the three forces at play (1 pt) — (1) Balancing effect of the weight of the yoke (3 pt) — (3) Comparison between the moment of the weight of the yoke and the “delta-moment” of the electrodynamic force (4 pt) — (4) Dependence of stability or lack thereof on the value of the current $I$ (5 pt) — (5) Clear explanation (1 pt) — (1)
 
 **8 — Precautions**
 
-Use your hand or a movable support to counteract deviations from the horizontal position (2 pts) — (2)
-Use a fixed support appropriately (5 pts) indicating errors in excess or in defect for $I$ (5 pts) — 10
+Use the hand or movable support to influence deviations from the horizontal position (2 pts) — (2) Use an appropriate fixed support (5 pts), indicating errors in excess or in deficiency for $I$ (5 pts) — 10
 
-total — 45
+Total — 45
 
-Other significant precautions (2 pts/precaution max 10 pts) [note them in a footnote] BONUS
+Other significant measures (2 pts/measure, max 10 pts) [note them at the bottom of the page] BONUS
 
 TOTAL — 115
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Citf2EfE8sOWP6CpYR9R-EHf14KXXwcU/view)
+**Topic:** [[Magnetism]], [[Rotational Dynamics]], [[Circuits]]
+**Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Error Propagation (metodo)|Error Propagation]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Error Propagation (competenza)|Error Propagation]]
+**Objects:** [[Coil (object)|Coil]], [[Beam (object)|Beam]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1IyC0r7q2DK_KUn1JOzC2RyM0_WG8vpZa/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Citf2EfE8sOWP6CpYR9R-EHf14KXXwcU/view)

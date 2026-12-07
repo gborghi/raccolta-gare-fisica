@@ -5,12 +5,10 @@ concept_id: cluster_fisica_moderna
 tags:
   - graph/cluster
 ---
-<img class="concept-icon" src="../static/concept-icons/fisica-moderna.svg" alt="" loading="lazy">
 
 
-
-*Area* — **594** problemi · **3** topic.
+*Area* — **582** problemi · **3** topic.
 
 ## Topic dell'area
 
-<div class="paged-list" data-src="cl/3.json" data-count="131"></div>
+<div class="paged-list" data-src="cl/3.json" data-count="119"></div>

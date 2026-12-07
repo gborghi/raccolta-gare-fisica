@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Anacleto 2024 Nazionale Sperimentale — Problema 1" data-tags="kg/prova,nazione/italia,comp/anacleto,cluster/Meccanica,object/rope-string,object/block"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Anacleto 2024 Nazionale Sperimentale — Problema 1" data-tags="kg/prova,nazione/italia,comp/anacleto,cluster/Meccanica,object/rope-string,object/block,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -48,7 +48,7 @@ Per ogni grandezza indica la sensibilità dello strumento usato (bilancia e acce
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Block (object)|Block]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/11OHZHdkO--RYJt9FTOMeP0DXVO1tM13q/view)
 
 
@@ -56,33 +56,34 @@ Per ogni grandezza indica la sensibilità dello strumento usato (bilancia e acce
 
 **PART 1 — Measurement of Acceleration and Data Collection (Table 1)**
 
-A "sled" of variable mass $M$ is placed on a horizontal table and connected via a string passing over a metal pin to a body of constant mass $m$ undergoing free fall. Using the **ARDUINO SCIENCE JOURNAL (ASJ)** app mounted on the sled, measure the acceleration $a_{\rm eff}$ of the sled for at least 7 different values of $M$, repeating each measurement at least 4 times. Also record the "background acceleration" (smartphone reading when the sled is stationary) and subtract it from each measurement.
+A "sled" with variable mass $M$ rests on a horizontal table and is connected, via a string that runs over a metal peg, to a body of constant mass $m$ that is falling. Using the ARDUINO SCIENCE JOURNAL (ASJ) app mounted on the sled, measure the acceleration $a_{\rm eff}$ of the sled for at least 7 different values of $M$, repeating each measurement at least 4 times. Also record the "background acceleration" (the smartphone reading when the sled is at rest) and correct for it in each trial.
 
-It can be shown that, in the absence of friction, the theoretical acceleration of the sled would be:
-$$a_t = \frac{m}{M+m}\,g \quad (1)$$
+It can be shown that, in the absence of friction, the theoretical acceleration of the sled would be: $$a_t = \frac{m}{M+m}\,g \quad (1)$$
 
-where $m$ is the mass of the pulling body (constant), $M$ is the sled's mass, $g$ is the acceleration due to gravity. The measured acceleration $a_{\rm eff}$ turns out to be less than $a_t$ due to the presence of friction.
+where $m$ is the mass of the towing body (constant), $M$ is the mass of the sled, and $g$ is the acceleration due to gravity. The measured acceleration $a_{\rm eff}$ is less than $a_t$ due to the presence of friction.
 
-Record in **Table 1** (data sheet):
-- recording number
-- sled mass $M$ (in kg)
-- background acceleration (in m/s²)
-- corrected acceleration $a_{\rm eff}$ (in m/s²)
+Enter in **Table 1** (data sheet): - registration number - mass of the sled $M$ (in kg) - background acceleration (in m/s²) - background-corrected acceleration $a_{\rm eff}$ (in m/s²)
 
-For each quantity, indicate the instrument's sensitivity (balance and accelerometer) and use correct SI units.
+For each quantity, indicate the sensitivity of the instrument used (balance and accelerometer) and the correct SI units.
 
 <!--fig:start-->
 ![[_attachments/ANAinLAB_2024/ANAinLAB_2024_p13_f1.png]]
-*Diagram of sled on table with hanging pulling mass*
+*Sled sliding on a table with a pulling weight*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/ANAinLAB_2024/ANAinLAB_2024_p15_f2.png]]
 *Smartphone orientation on the sled*
 <!--fig:end-->
 
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Block (object)|Block]]
+**Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/11OHZHdkO--RYJt9FTOMeP0DXVO1tM13q/view)
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Anacleto 2024 Nazionale Sperimentale — Problema 2" data-tags="kg/prova,nazione/italia,comp/anacleto,cluster/Meccanica,object/block"></span>
+
+<span class="atom-split" id="q02" data-atom="q02" data-title="Anacleto 2024 Nazionale Sperimentale — Problema 2" data-tags="kg/prova,nazione/italia,comp/anacleto,cluster/Meccanica,object/block,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -122,30 +123,30 @@ Inoltre, **spiega come hai determinato le incertezze** sulle varie misure (sia r
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PARTE 2 — Elaborazione dati e calcolo di $\mu_d$ (Tabella 2)**
+**PART 2 — Data Processing and Calculation of $\mu_d$ (Table 2)**
 
-Using the data in Table 1, for each mass value $M$ of the sled, it is calculated:
+Using the data from Table 1, for each value of mass $M$ of the sled, calculate:
 
 1. Theoretical acceleration (without friction):
 $$a_t = \frac{m}{M+m}\,g \quad (1)$$
 
-2. The mean of the effective accelerations measured $\bar{a}_{\rm eff}$ and the relative maximum half-dispersion as uncertainty.
+2. The mean of the measured effective accelerations $\bar{a}_{\rm eff}$ and the corresponding maximum semi-dispersion as the uncertainty.
 
-3. The change in acceleration:
+3. The variation of acceleration:
 $$\Delta a = a_t - \bar{a}_{\rm eff} \quad (4)$$
 
-4. The force of friction:
+4. The frictional force:
 $$F_a = M\cdot\Delta a \quad (6)$$
 
-5. The pressure of the sled:
+5. The pushing force of the sled:
 $$P_s = M\cdot g \quad ()$$
 
-6. The dynamic friction coefficient:
+6. The dynamic sliding friction coefficient:
 $$\mu_d = \frac{\Delta a}{g} \quad (8)$$
 
-Report all results with the correct SI units. and the appropriate number of significant figures.
+Report all results with the correct SI units and the appropriate number of significant figures.
 
-In addition, **explains how you determined the uncertainties** on the various measures (both Table 1 and Table 2). Finally, the mean $\mu_d = \overline{\mu_d} \pm \Delta\mu_d$ obtained from the $M$ variable is calculated.
+Furthermore, **explain how you determined the uncertainties** for the various measurements (both those relating to the data in Table 1 and those relating to the data in Table 2). Finally, calculate the mean value $\mu_d = \overline{\mu_d} \pm \Delta\mu_d$ obtained as $M$ varies.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Conservation Laws (metodo)|Conservation Laws]], [[Error Propagation (metodo)|Error Propagation]], [[Statistical Averaging (metodo)|Statistical Averaging]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -155,7 +156,7 @@ In addition, **explains how you determined the uncertainties** on the various me
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Anacleto 2024 Nazionale Sperimentale — Problema 3" data-tags="kg/prova,nazione/italia,comp/anacleto,cluster/Meccanica"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Anacleto 2024 Nazionale Sperimentale — Problema 3" data-tags="kg/prova,nazione/italia,comp/anacleto,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 

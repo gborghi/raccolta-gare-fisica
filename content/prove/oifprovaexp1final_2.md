@@ -10,6 +10,8 @@ pdf: gare di altri paesi/Brasile/OBF2016_Provas/OIFProvaExp1Final.pdf
 cluster: Meccanica
 n_problemi: '1'
 tags:
+  - topic/fluid-mechanics
+  - topic/order-of-magnitude-estimation
   - kg/prova
   - anno/2016
   - paese/Brasile

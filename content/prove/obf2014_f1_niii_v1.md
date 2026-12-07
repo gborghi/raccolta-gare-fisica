@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2014 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2014 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics,topic/rotational-dynamics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -50,7 +50,7 @@ P1
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2014 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/gear,object/coil,object/resistor,object/disk,object/gas"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2014 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/gear,object/coil,object/resistor,object/disk,object/gas,topic/rotational-dynamics,topic/electromagnetic-induction,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -276,44 +276,35 @@ e
 
 <div class="qlang-split" data-lang="it"></div>
 
-P2
-T
-T
-P
-T
-T1
-T2
-P1
-P2
-V
-V
-1
-2
-3 generatore eliche rotore scatola degli ingranaggi controllo della velocità controllo della direzione del vento torre anemometro
+P2 T T P T T1 T2 P1 P2 V V 1 2 3 generatore eliche rotore riduttore controllo della velocità controllo della direzione del vento torre anemometro
 
-il rapporto tra l'energia fornita e l'energia prodotta è chiamato efficienza. Per le domande a cui si riferisce questo testo, considera che la densità dell'aria è $1{,}2\ \text{kg/m}^3$, la sua velocità è di 6 m/s, che la lunghezza di ciascuna elica è 50 m e l'efficienza della turbina è pari al 60%.
+Il rapporto tra l'energia fornita e l'energia prodotta è chiamato efficienza. Per le questioni a cui si riferisce il presente testo, si consideri che la densità dell'aria è $1{,}2\ \text{kg/m}^3$, la sua velocità è di 6 m/s, la lunghezza di ciascuna elica è di 50 m e l'efficienza della turbina è pari al 60%.
 
-9. La figura a lato mostra l'anemometro, installato in un aerogeneratore, usato per misurare la velocità del vento. Se l'anemometro ha $R = 60$ cm ed esegue 250 rotazioni in un minuto, qual è la velocità del vento?
+9. La figura accanto mostra l'anemometro, installato in un aerogeneratore, utilizzato per misurare la velocità del
+Vento. Se l'anemometro ha $R = 60$ cm e compie 250 rotazioni in un minuto, qual è la velocità del vento?
 - **A.** 5,0 m/s
 - **B.** 8,0 m/s
 - **C.** 10 m/s
 - **D.** 12 m/s
 - **E.** 15 m/s
 
-10. Il rotore dell'aerogeneratore fa girare l'ingranaggio A con un'accelerazione angolare costante di $4\ \text{rad/s}^2$. Il raggio dell'ingranaggio A è il triplo del raggio dell'ingranaggio B. Se l'ingranaggio B inizialmente gira a 20 rad/s, determina la velocità angolare dell'ingranaggio B dopo 2 s.
+10. Il rotore dell'aerogeneratore fa ruotare l'ingranaggio A con un'accelerazione
+Costante angolare di $4\ \text{rad/s}^2$. Il raggio dell'ingranaggio A è il triplo del raggio dell'ingranaggio B. Se l'ingranaggio B sta inizialmente ruotando a 20 rad/s, determina la velocità angolare dell'ingranaggio B dopo 2 s.
 - **A.** 44,0 rad/s
 - **B.** 48,3 rad/s
 - **C.** 32,0 rad/s
 - **D.** 24,0 rad/s
 - **E.** 5,7 rad/s
 
-11. Durante una raffica di vento le eliche di una turbina eolica sono accelerate con accelerazione angolare costante di $0{,}45\ \text{rad/s}^2$. Qual è il rapporto tra il modulo dell'accelerazione centripeta e il modulo dell'accelerazione tangenziale di un punto all'estremità dell'elica dopo che questa ha completato 2 giri se inizialmente le eliche hanno velocità angolare di 5 rad/s?
+11. Durante una raffica di vento, le pale di una turbina eolica vengono accelerate con un'accelerazione angolare.
+costante di $0{,}45\ \text{rad/s}^2$. Qual è il rapporto tra il modulo dell'accelerazione centripeta e il modulo dell'accelerazione tangenziale di un punto all'estremità dell'elica dopo che questa ha compiuto 2 giri, se inizialmente le eliche hanno una velocità angolare di 5 rad/s?
 - **A.** 80
 - **B.** 60
 - **C.** 40
 - **D.** 20 (e) 10
 
-12. Una lamentela costante degli abitanti vicino agli impianti eolici è stata il livello di rumori a bassa frequenza causati dalle turbine, principalmente in aree dove altri tipi di rumori sono assenti. Un produttore di turbine eoliche garantisce che a una distanza di 300 m una delle sue grandi turbine genera meno di 50 dB, confrontando questo livello di rumore con il rumore prodotto da un condizionatore d'aria o da un frigorifero. Qual è il livello di rumore quando viene installata una seconda turbina di questo tipo? Supponete che le abitazioni siano approssimativamente equidistanti dalle due turbine.
+12. Una lamentela costante degli abitanti vicini agli impianti eolici è stata il livello di rumori a bassa
+Frequenza causata dalle turbine, principalmente nelle aree in cui altri tipi di rumore sono assenti. Un produttore di turbine eoliche garantisce che, a una distanza di 300 m, una delle sue grandi turbine genera meno di 50 dB, confrontando tale livello di rumore con il rumore prodotto da un condizionatore d'aria o da un frigorifero. Qual è il livello di rumore quando verrà installata una seconda turbina di questo tipo? Si supponga che le abitazioni siano approssimativamente equidistanti dalle due turbine.
 - **A.** 100 dB
 - **B.** 87 dB
 - **C.** 65 dB
@@ -321,18 +312,17 @@ il rapporto tra l'energia fornita e l'energia prodotta è chiamato efficienza. P
 (d) 56 dB
 (e) 53 dB
 
-13. La maggior parte dell'energia prodotta dal sole è dovuta a:
+13. La maggior parte dell'energia prodotta dal Sole è dovuta a:
 
 - **A.** fissione nucleare
 - **B.** fusione nucleare
 - **C.** reazione chimica
 - **D.** attrazione gravitazionale
 - **E.** forza elettromotrice associata alla variazione del flusso del campo magnetico
-A
-B
-R
+A B R
 
-14. Luce con lunghezza d'onda di 500 nm con intensità di $400\ \text{W/m}^2$ incide normalmente su un insieme di celle fotovoltaiche. Qual è il numero di fotoni al secondo che raggiungono questo insieme se esso è quadrato con lato che misura 10 cm di lunghezza?
+14. Una luce con lunghezza d'onda di 500 nm e intensità di $400\ \text{W/m}^2$ incide normalmente su un
+Insieme di celle fotovoltaiche. Qual è il numero di fotoni al secondo che colpiscono questo insieme se esso è quadrato con lato lungo 10 cm?
 - **A.** $10^5$
 - **B.** $10^9$
 
@@ -340,64 +330,59 @@ R
 (d) $10^{16}$
 (e) $10^{19}$
 
-15. La tensione elettrica di una cella fotovoltaica tipica è dell'ordine di 0,5 V. Considerando che il pannello solare P indicato in figura è composto da 36 celle, la potenza dissipata dal resistore $R_1$ e il valore indicato dall'amperometro sono approssimativamente uguali a:
+15. La tensione elettrica di una cella fotovoltaica tipica è di
+ordine di 0,5 V. Considerando che il pannello solare P indicato nella figura è composto da 36 celle, la potenza dissipata dal resistore $R_1$ e il valore indicato dall'amperometro sono approssimativamente uguali a:
 - **A.** 15 W e 1,5 A
 - **B.** 20 W e 0,75 A
 - **C.** 20 W e 2,25 A
 - **D.** 30 W e 0,75 A
 - **E.** 30 W e 1,5 A
 
-Il testo seguente si riferisce ai quesiti da 16 a 18.
-Il principio basilare di generazione di energia elettrica a partire da un'azione meccanica (convertitore elettromeccanico) è illustrato nella figura a lato. Si consideri una bobina piana con N spire di area A fatte con filo conduttore. Un agente esterno deve applicare un momento motore alla bobina per farla ruotare. Quando la spira sta ruotando con velocità angolare $\omega$ costante (il momento motore eguaglia il momento resistente) in presenza di un campo magnetico, B, anch'esso costante, una forza elettromotrice è indotta nella spira. L'origine di questa forza elettromotrice è la variazione temporale del flusso del campo magnetico attraverso la bobina. Il flusso del campo magnetico è dato da $\phi = NBA \cos \omega t$ e la forza elettromotrice è $\varepsilon = NBA\omega \sin(\omega t)$. Si desidera costruire un generatore che produca una tensione alternata con picco di 120 V. Si dispone di magneti che possono produrre un campo magnetico approssimativamente costante di 1,6 T, di 250 m di filo di rame calibro 12, diametro di
-2 mm e resistività $1{,}7\times10^{-8}\ \Omega\text{m}$, per costruire una bobina.
-16. Come è nota la legge fisica che garantisce che la condizione necessaria e sufficiente affinché una forza elettromotrice sia indotta in un circuito è l'esistenza di un flusso magnetico variabile nel tempo?
+Il testo seguente si riferisce alle domande da 16 a 18. Il principio di base della generazione di energia elettrica a partire da un'azione meccanica (convertitore elettromeccanico) è illustrato nella figura accanto. Si consideri una bobina piana con N spire di area A realizzate con filo conduttore. Un agente esterno deve applicare una coppia motrice alla bobina per farla ruotare. Quando la spira ruota con velocità angolare $\omega$ costante (la coppia motrice uguaglia la coppia resistente) in presenza di un campo magnetico B anch'esso costante, nella spira viene indotta una forza elettromotrice. L'origine di questa forza elettromotrice è la variazione nel tempo del flusso del campo magnetico attraverso la bobina. Il flusso del campo magnetico è dato da $\phi = NBA \cos \omega t$ e la forza elettromotrice è $\varepsilon = NBA\omega \sin(\omega t)$. Si intende costruire un generatore che produca una tensione alternata con picco di 120 V. Si dispone di magneti che possono produrre un campo magnetico approssimativamente costante di 1,6 T, di 250 m di filo di rame di calibro 12, con diametro di 2 mm e resistività $1{,}7\times10^{-8}\ \Omega\text{m}$, per costruire una bobina. 16. Come è nota la legge fisica che garantisce che la condizione necessaria e sufficiente affinché una forza elettromotrice venga indotta in un circuito sia l'esistenza di un flusso magnetico variabile nel tempo?
 - **A.** Legge di Ampère
 - **B.** Legge di Faraday
 - **C.** Legge di Maxwell
 - **D.** Legge di Fourier
 (e) Legge di Biot-Savart
-17. La bobina può essere quadrata o circolare. Per una determinata frequenza, qual è il rapporto tra il lato della bobina quadrata e il raggio della bobina circolare?
+17. La bobina può essere quadrata o circolare. Per una data frequenza, qual è il rapporto tra il lato della
+Avvolgimento quadrato e il raggio dell'avvolgimento circolare?
 - **A.** 1,0
 - **B.** 2,0
 - **C.** 2,5
 - **D.** 3,0
 - **E.** 3,5
 
-18. Supponendo che la bobina sia circolare con 10 cm di raggio, qual è la frequenza minima della tensione generata?
+18. Supponendo che la bobina sia circolare con un raggio di 10 cm, qual è la frequenza minima della tensione generata?
 - **A.** 6,0 Hz
 - **B.** 3,0 Hz
 - **C.** 1,0 Hz
 - **D.** 0,7 Hz
 - **E.** 0,3 Hz
-$\theta$
-R
+$\theta$ R
 
-Il testo seguente si riferisce ai quesiti 19 e 20.
+Il testo seguente si riferisce alle domande 19 e 20.
 
-Alcune fonti di energia rinnovabili come il vento e il sole possiedono un potenziale energetico molto grande, ma poiché sono soggette a fattori non controllabili la fornitura di energia può non essere stabile, essendo soggetta a variabilità. Tanto importante quanto l'aumento dell'efficienza delle macchine convertitrici di energia sono i sistemi di accumulo di tali energie. Poiché il vento non soffia continuamente e il sole non brilla tutti i giorni allo stesso modo, alcuni meccanismi devono essere sviluppati per accumulare energia e sopperire a questa variabilità. Una forma di accumulare energia meccanica, la quale può essere convertita in energia elettrica, è attraverso i flywheels. In pratica un volano consiste in un rotore che gira a una velocità elevata. Un volano moderno utilizza materiali in fibra di carbonio e i rotori girano nel vuoto attorno a un asse che è supportato tramite levitazione magnetica per evitare perdite per attrito. Se la generazione di energia è elevata, si può usare parte di questa energia per far girare il rotore. Man mano che si necessita di energia per sopperire a certe variazioni nella generazione, si può convertire l'energia cinetica di rotazione del rotore in energia elettrica. Un altro modo di immagazzinare energia è usare l'energia prodotta in eccesso per pompare gas ad alta pressione in un grande serbatoio. Quando l'energia immagazzinata è necessaria, basta liberare il gas compresso e produrre energia elettrica tramite turbine. Alcuni paesi stanno usando strutture geologiche vuote come miniere abbandonate o grandi caverne per l'immagazzinamento.
-19. Un volano può essere usato per evitare lo spreco di energia cinetica quando un veicolo frena.
-Alcuni esperti suggeriscono che circa il 50% dell'energia cinetica iniziale di un veicolo di 2500 kg potrebbe essere immagazzinata quando questo diminuisce la sua velocità da 12 m/s fino alla quiete. Supponendo che questo volano sia un disco di raggio 0,60 m, di spessore 0,10 m e fatto di acciaio, con densità di $7{,}4\times10^3\ \text{kg/m}^3$, quale velocità angolare in rad/s dovrebbe avere per raggiungere i dati suggeriti dall'esperto? Dato: il momento d'inerzia di un disco di raggio R e massa m è $mR^2/2$.
+Alcune fonti di energia rinnovabile, come il vento e il sole, hanno un potenziale energetico molto elevato, ma poiché sono soggette a fattori non controllabili, la fornitura di energia può non essere stabile ed essere soggetta a variabilità. Quanto l'aumento dell'efficienza delle macchine convertitrici di energia, sono importanti i sistemi di accumulo di tali energie. Poiché il vento non soffia continuamente e il sole non splende ogni giorno allo stesso modo, devono essere sviluppati alcuni meccanismi per accumulare energia e compensare tale variabilità. Un modo per accumulare energia meccanica, che può essere convertita in energia elettrica, è tramite i volani. In sostanza, un volano è costituito da un rotore che gira ad alta velocità. Un volano moderno utilizza materiali in fibra di carbonio e i rotori girano nel vuoto attorno a un asse sostenuto mediante levitazione magnetica per evitare perdite dovute all'attrito. Se la generazione di energia è elevata, si può usare parte di tale energia per far girare il rotore. Man mano che sia necessaria energia per compensare certe variazioni nella generazione, si può convertire l'energia cinetica di rotazione del rotore in energia elettrica. Un altro modo per accumulare energia è usare l'energia prodotta in eccesso per pompare gas ad alta pressione in un serbatoio grande. Quando l'energia accumulata è necessaria, basta rilasciare il gas compresso e produrre energia elettrica tramite turbine. Alcuni paesi stanno utilizzando strutture geologiche vuote, come miniere abbandonate o grandi caverne, per l'accumulo. 19. Un volano può essere usato per evitare lo spreco di energia cinetica quando un veicolo frena. Alcuni esperti suggeriscono che circa il 50% dell'energia cinetica iniziale di un veicolo di 2500 kg potrebbe essere accumulata quando questo riduce la propria velocità da 12 m/s fino all'arresto. Supponendo che tale volano sia un disco di raggio 0,60 m, spessore 0,10 m e realizzato in acciaio, con densità $7{,}4\times10^3\ \text{kg/m}^3$, qual è la velocità angolare in rad/s che dovrebbe avere per raggiungere i valori suggeriti dall'esperto? Dato: il momento d'inerzia di un disco di raggio R e massa m è $mR^2/2$.
 - **A.** 5
 - **B.** 10
 - **C.** 15
 - **D.** 20
 - **E.** 25
-20. Quale quantità di energia può essere immagazzinata in una camera di $500000\ \text{m}^3$ di volume se l'aria viene compressa da $1\times10^5$ Pa fino a $50\times10^5$ Pa a temperatura costante? Considera l'aria come gas ideale.
+20. Quanta energia può essere immagazzinata in una camera di $500000\ \text{m}^3$ di volume se l'aria è
+Compressione da $1\times10^5$ Pa a $50\times10^5$ Pa a temperatura costante? Si consideri l'aria come gas ideale.
 - **A.** $2{,}5\times10^4 \ln(50)$ GJ
 - **B.** $2{,}5\times10^2 \ln(50)$ MJ
 - **C.** $2{,}5\times10^7 \ln(50)$ kJ
 - **D.** $2{,}5\times10^5 \ln(50)$ GJ
 - **E.** $2{,}5\times10^5 \ln(50)$ MJ
 
-OLIMPIADE BRASILIANA DI FISICA
-FOGLIO DELLE RISPOSTE LIVELLO III – SCUOLA SECONDARIA
-Studenti della 3a classe e 4a (istruzione tecnica)
+OLIMPIADE BRASILIANA DI FISICA FOGLIO DELLE RISPOSTE LIVELLO III – SCUOLA SECONDARIA DI SECONDO GRADO Alunni del 3° anno e del 4° anno (istruzione tecnica)
 
-COMPILARE USANDO STAMPATELLO
+COMPILARE UTILIZZANDO LETTERE STAMPATELLE
 
 NOME: ____________________________________________________________________________
 
-TELEFONO PER CONTATTI: (___) _____________E-MAIL: ________________________________________
+TELEFONO PER CONTATTO: (___) _____________ E-MAIL: ________________________________________
 
 SCUOLA:___________________________________________________________________________
 
@@ -407,7 +392,7 @@ FIRMA: ____________________________________________
 
 alternativa
 
-quesito a b c d e
+domanda a b c d e
 
 01
 
@@ -421,46 +406,43 @@ quesito a b c d e
 
 06
 
+**Topic:** [[Rotational Dynamics]], [[Electromagnetic Induction]], [[Conservation of Energy]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Gear (object)|Gear]], [[Coil (object)|Coil]], [[Resistor (object)|Resistor]], [[Disk (object)|Disk]], [[Gas (object)|Gas]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1VTPYvgRaGF443kSzE6qY2J65UYOLWX0u/view)
+
 <div class="qlang-split" data-lang="en"></div>
 
-P2
-T
-T
-P
-T
-T1
-T2
-P1
-P2
-V
-V
-1
-2
-3 generator propellers rotor gearbox speed control wind direction control tower anemometer
+P2 T T P T T1 T2 P1 P2 V V 1 2 3 generator propellers rotor gearbox speed control wind direction control tower anemometer
 
-ratio between the energy supplied and the energy produced is called efficiency. For the questions to which this text refers, consider that the air density is $1{,}2\ \text{kg/m}^3$, its speed is 6 m/s, that the length of each propeller is 50 m and the turbine efficiency is equal to 60%.
+The ratio between the energy supplied and the energy produced is called efficiency. For the questions referred to in this text, assume that the density of the air is $1{,}2\ \text{kg/m}^3$, its velocity is 6 m/s, the length of each propeller is 50 m, and the efficiency of the turbine is 60%.
 
-9. The figure beside shows the anemometer, installed in a wind turbine, used to measure wind speed. If the anemometer has $R = 60$ cm and performs 250 rotations in one minute, what is the wind speed?
-- **A.** 5.0 m/s
-- **B.** 8.0 m/s
+9. The figure alongside shows the anemometer, installed on a wind turbine, used to measure the speed of the
+Wind. If the anemometer has $R = 60$ cm and makes 250 revolutions per minute, what is the wind speed?
+- **A.** 5,0 m/s
+- **B.** 8,0 m/s
 - **C.** 10 m/s
 - **D.** 12 m/s
 - **E.** 15 m/s
 
-10. The rotor of the wind turbine turns gear A with a constant angular acceleration of $4\ \text{rad/s}^2$. The radius of gear A is three times the radius of gear B. If gear B is initially rotating at 20 rad/s, determine the angular velocity of gear B after 2 s.
+10. The wind turbine rotor rotates gear A with an acceleration
+Angular constant of $4\ \text{rad/s}^2$. The radius of gear A is three times the radius of gear B. If gear B is initially rotating at 20 rad/s, determine the angular velocity of gear B after 2 s.
 - **A.** 44.0 rad/s
 - **B.** 48.3 rad/s
 - **C.** 32.0 rad/s
 - **D.** 24.0 rad/s
 - **E.** 5.7 rad/s
 
-11. During a gust of wind the propellers of a wind turbine are accelerated with constant angular acceleration of $0{,}45\ \text{rad/s}^2$. What is the ratio between the magnitude of the centripetal acceleration and the magnitude of the tangential acceleration of a point at the tip of the propeller after it completes 2 turns if initially the propellers have an angular velocity of 5 rad/s?
+11. During a gust of wind, the blades of a wind turbine are accelerated with angular acceleration.
+constant of $0{,}45\ \text{rad/s}^2$. What is the ratio of the magnitude of the centripetal acceleration to the magnitude of the tangential acceleration of a point at the end of the propeller after it has completed 2 revolutions, if initially the propellers have an angular velocity of 5 rad/s?
 - **A.** 80
 - **B.** 60
 - **C.** 40
 - **D.** 20 (e) 10
 
-12. A constant complaint from residents near wind farms has been the level of low-frequency noise caused by the turbines, mainly in areas where other types of noise are absent. A wind turbine manufacturer guarantees that at a distance of 300 m one of its large turbines generates less than 50 dB, comparing this noise level with the noise produced by an air conditioner or a refrigerator. What is the noise level when a second such turbine is installed? Assume that the residences are approximately equidistant from the two turbines.
+12. A constant complaint from residents living near wind farms has been the level of low-frequency noise.
+Noise frequency caused by the turbines, mainly in areas where other types of noise are absent. A wind turbine manufacturer guarantees that, at a distance of 300 m, one of its large turbines produces less than 50 dB, comparing this noise level to the noise produced by an air conditioner or a refrigerator. What will the noise level be when a second such turbine is installed? Assume that the residences are approximately equidistant from the two turbines.
 - **A.** 100 dB
 - **B.** 87 dB
 - **C.** 65 dB
@@ -474,12 +456,11 @@ ratio between the energy supplied and the energy produced is called efficiency. 
 - **B.** nuclear fusion
 - **C.** chemical reaction
 - **D.** gravitational attraction
-- **E.** electromotive force associated with the variation of the magnetic field flux
-A
-B
-R
+- **E.** electromotive force associated with the variation of the magnetic flux
+A B R
 
-14. Light with a wavelength of 500 nm with intensity $400\ \text{W/m}^2$ strikes normally on a set of photovoltaic cells. What is the number of photons per second that hit this set if it is square with a side measuring 10 cm in length?
+14. Light with a wavelength of 500 nm and an intensity of $400\ \text{W/m}^2$ falls normally on a
+A set of photovoltaic cells. What is the number of photons per second that strike this set if it is square with sides 10 cm long?
 - **A.** $10^5$
 - **B.** $10^9$
 
@@ -487,28 +468,27 @@ R
 (d) $10^{16}$
 (e) $10^{19}$
 
-15. The electric voltage of a typical photovoltaic cell is on the order of 0.5 V. Considering that the solar panel P indicated in the figure is composed of 36 cells, the power dissipated by the resistor $R_1$ and the value indicated by the ammeter are approximately equal to:
-- **A.** 15 W and 1.5 A
-- **B.** 20 W and 0.75 A
-- **C.** 20 W and 2.25 A
-- **D.** 30 W and 0.75 A
-- **E.** 30 W and 1.5 A
+15. The electrical voltage of a typical photovoltaic cell is of the
+A voltage of 0.5 V. Assuming that the solar panel P shown in the figure consists of 36 cells, the power dissipated by the resistor $R_1$ and the value indicated by the ammeter are approximately equal to:
+- **A.** 15 W e 1,5 A
+- **B.** 20 W e 0,75 A
+- **C.** 20 W e 2,25 A
+- **D.** 30 W e 0,75 A
+- **E.** 30 W e 1,5 A
 
-The following text refers to questions 16 to 18.
-The basic principle of generating electrical energy from a mechanical action (electromechanical converter) is illustrated in the figure beside. Consider a flat coil with N turns of area A made with conducting wire. An external agent must apply a driving torque to the coil to make it rotate. When the turn is rotating with constant angular velocity $\omega$ (driving torque equals the resistive torque) in the presence of a magnetic field, B, also constant, an electromotive force is induced in the turn. The origin of this electromotive force is the temporal variation of the magnetic field flux through the coil. The magnetic field flux is given by $\phi = NBA \cos \omega t$ and the electromotive force is $\varepsilon = NBA\omega \sin(\omega t)$. It is desired to build a generator that produces an alternating voltage with a peak of 120 V. Magnets are available that can produce an approximately constant magnetic field of 1.6 T, 250 m of 12-gauge copper wire, diameter of
-2 mm and resistivity $1{,}7\times10^{-8}\ \Omega\text{m}$, to build a coil.
-16. What is the physical law known as the one that guarantees that the necessary and sufficient condition for an electromotive force to be induced in a circuit is the existence of a magnetic flux varying in time?
-- **A.** Ampère's law
-- **B.** Faraday's law
-- **C.** Maxwell's law
-- **D.** Fourier's law
-(e) Biot-Savart law
-17. The coil can be square or circular. For a given frequency, what is the ratio between the side of the square coil and the radius of the circular coil?
-- **A.** 1.0
-- **B.** 2.0
-- **C.** 2.5
-- **D.** 3.0
-- **E.** 3.5
+The following text refers to questions 16 to 18. The basic principle of generating electrical energy from a mechanical action (an electromechanical converter) is illustrated in the figure beside it. Consider a flat coil with N turns of area A, made of conducting wire. An external agent must apply a motoring torque to the coil to make it rotate. When the turn is rotating at a constant angular velocity $\omega$ (the motoring torque equals the resistive torque) in the presence of a magnetic field B that is also constant, an electromotive force is induced in the turn. The origin of this electromotive force is the time variation of the magnetic flux through the coil. The magnetic flux is given by $\phi = NBA \cos \omega t$, and the electromotive force is $\varepsilon = NBA\omega \sin(\omega t)$. It is desired to build a generator that produces an alternating voltage with a peak value of 120 V. Available are magnets that can produce an approximately constant magnetic field of 1.6 T, 250 m of 12-gauge copper wire with a diameter of 2 mm and resistivity $1{,}7\times10^{-8}\ \Omega\text{m}$, for building a coil. 16. What is the name of the physical law that ensures that the necessary and sufficient condition for an electromotive force to be induced in a circuit is the existence of magnetic flux that varies with time?
+- **A.** Ampère's Law
+- **B.** Faraday's Law
+- **C.** Maxwell's Law
+- **D.** Fourier's Law
+(e) Biot-Savart Law
+17. The coil can be square or circular. For a given frequency, what is the ratio between the side of the
+Square coil and the radius of the circular coil?
+- **A.** 1,0
+- **B.** 2,0
+- **C.** 2,5
+- **D.** 3,0
+- **E.** 3,5
 
 18. Assuming the coil is circular with a radius of 10 cm, what is the minimum frequency of the generated voltage?
 - **A.** 6.0 Hz
@@ -516,35 +496,31 @@ The basic principle of generating electrical energy from a mechanical action (el
 - **C.** 1.0 Hz
 - **D.** 0.7 Hz
 - **E.** 0.3 Hz
-$\theta$
-R
+$\theta$ R
 
 The following text refers to questions 19 and 20.
 
-Some renewable energy sources such as wind and sun have a very large energy potential, but because they are subject to uncontrollable factors, the energy supply may not be stable, being subject to variability. As important as increasing the efficiency of energy conversion machines are the storage systems for these energies. Since the wind does not blow continuously and the sun does not shine every day in the same way, some mechanisms must be developed to store energy and compensate for this variability. One way to store mechanical energy, which can be converted into electrical energy, is through flywheels. Basically a flywheel consists of a rotor that spins at high speed. A modern flywheel uses carbon fiber materials and the rotors spin in a vacuum around an axis that is supported through magnetic levitation to avoid losses through friction. If the power generation is high, part of that energy can be used to make the rotor spin. As energy is needed to supply certain variations in generation, the rotational kinetic energy of the rotor can be converted into electrical energy. Another way to store energy is to use the surplus energy produced to pump gas at high pressure into a large tank. When the stored energy is needed, it is enough to release the compressed gas and produce electrical energy through turbines. Some countries are using empty geological structures such as abandoned mines or large caverns for storage.
-19. A flywheel can be used to avoid wasting kinetic energy when a vehicle brakes.
-Some experts suggest that about 50% of the initial kinetic energy of a 2500 kg vehicle could be stored when it decreases its speed from 12 m/s to rest. Assuming that this flywheel is a disk of radius 0.60 m, thickness 0.10 m and made of steel, with density $7{,}4\times10^3\ \text{kg/m}^3$, what is the angular velocity in rad/s that it should have to reach the data suggested by the expert? Given: the moment of inertia of a disk of radius R and mass m is $mR^2/2$.
+Some renewable energy sources, such as wind and solar, have very great energy potential; however, because they are subject to uncontrollable factors, the energy supply may not be stable and may be subject to variability. As important as increasing the efficiency of energy conversion machines are the systems for storing such energies. Since the wind does not blow continuously and the sun does not shine in the same way every day, some mechanisms must be developed to store energy and compensate for this variability. One way to store mechanical energy, which can be converted into electrical energy, is through flywheels. Basically, a flywheel consists of a rotor that spins at high speed. A modern flywheel uses carbon-fiber materials, and the rotors spin in a vacuum around an axis supported by magnetic levitation to avoid losses due to friction. If energy generation is high, some of that energy can be used to make the rotor spin. As energy is needed to compensate for certain variations in generation, the rotational kinetic energy of the rotor can be converted into electrical energy. Another way to store energy is to use surplus generated energy to pump gas at high pressure into a large tank. When the stored energy is needed, simply release the compressed gas and generate electrical energy by means of turbines. Some countries are using empty geological structures, such as abandoned mines or large caverns, for storage. 19. A flywheel can be used to prevent the waste of kinetic energy when a vehicle brakes. Some experts suggest that about 50% of the initial kinetic energy of a 2500 kg vehicle could be stored when the vehicle slows from 12 m/s to rest. Assuming that this flywheel is a disk with a radius of 0.60 m, a thickness of 0.10 m, and is made of steel with a density of $7{,}4\times10^3\ \text{kg/m}^3$, what angular velocity in rad/s should it have to achieve the values suggested by the expert? Given: the moment of inertia of a disk with radius R and mass m is $mR^2/2$.
 - **A.** 5
 - **B.** 10
 - **C.** 15
 - **D.** 20
 - **E.** 25
-20. What amount of energy can be stored in a chamber of $500000\ \text{m}^3$ volume if the air is compressed from $1\times10^5$ Pa to $50\times10^5$ Pa at constant temperature? Consider the air as an ideal gas.
+20. What amount of energy can be stored in a $500000\ \text{m}^3$ chamber of volume if the air is
+compressed from $1\times10^5$ Pa to $50\times10^5$ Pa at constant temperature? Treat air as an ideal gas.
 - **A.** $2{,}5\times10^4 \ln(50)$ GJ
 - **B.** $2{,}5\times10^2 \ln(50)$ MJ
 - **C.** $2{,}5\times10^7 \ln(50)$ kJ
 - **D.** $2{,}5\times10^5 \ln(50)$ GJ
 - **E.** $2{,}5\times10^5 \ln(50)$ MJ
 
-BRAZILIAN PHYSICS OLYMPIAD
-ANSWER SHEET LEVEL III – HIGH SCHOOL
-Students of the 3rd and 4th year (technical education)
+Brazilian Physics Olympiad Answer Sheet Level III – Secondary Education: 3rd-year and 4th-year students (technical education)
 
-FILL IN USING BLOCK LETTERS
+Fill in using block letters
 
 NAME: ____________________________________________________________________________
 
-PHONE FOR CONTACT: (___) _____________E-MAIL: ________________________________________
+CONTACT PHONE: (___) _____________ E-MAIL: ________________________________________
 
 SCHOOL:___________________________________________________________________________
 
@@ -567,3 +543,9 @@ question a b c d e
 05
 
 06
+
+**Topic:** [[Rotational Dynamics]], [[Electromagnetic Induction]], [[Conservation of Energy]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Gear (object)|Gear]], [[Coil (object)|Coil]], [[Resistor (object)|Resistor]], [[Disk (object)|Disk]], [[Gas (object)|Gas]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1VTPYvgRaGF443kSzE6qY2J65UYOLWX0u/view)

@@ -45,6 +45,10 @@ The forces acting on the block of mass $m_1$ are: its weight (vertical), the nor
 
 ![[teo07sol_Q01_f1.png]]
 
+**Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Block (object)|Block]]
 **Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1hoy21j3GWYFtnpzCdep8Bq7x5OUwIC4d/view)
 
 
@@ -91,33 +95,28 @@ $$
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Question no. 2.**
+**Question No. 2.**
 
-At equilibrium, the net force on each block must be zero. In components, taking the $x$-axis horizontal from left to right and the $y$-axis vertical from bottom to top, and denoting by $F_0$ the magnitude of $\vec{F}$ under equilibrium conditions, one obtains:
+At equilibrium, the resultant of the forces on each block must be zero. In components, taking the $x$ axis as horizontal from left to right and the $y$ axis as vertical from bottom to top, and denoting by $F_0$ the magnitude of $\vec{F}$ under equilibrium conditions, we have:
 
-$$
-F_0 - N' \sin \theta = 0
-$$
+$$ F_0 - N' \operatorname{sen} \theta = 0 $$
 
-$$
-N - m_2 g - N' \cos \theta = 0
-$$
+$$ N - m_2 g - N' \cos \theta = 0 $$
 
-$$
-N' \sin \theta - N'' = 0
-$$
+$$ N' \operatorname{sen} \theta - N'' = 0 $$
 
-$$
-N' \cos \theta - m_1 g = 0
-$$
+$$ N' \cos \theta - m_1 g = 0 $$
 
-From the first and fourth of these equations, by simple substitutions, one obtains:
+From the first and fourth of these equations, by simple substitutions, we have
 
-$$
-N' = \frac{m_1 g}{\cos \theta} \quad F_0 = m_1 g \tan \theta = 28.3\,\mathrm{N}
-$$
+$$ N' = \frac{m_1 g}{\cos \theta} \quad F_0 = m_1 g \tan \theta = 28.3\,\mathrm{N} $$
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1hoy21j3GWYFtnpzCdep8Bq7x5OUwIC4d/view)
+**Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Conservation Laws (metodo)|Conservation Laws]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Block (object)|Block]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1hoy21j3GWYFtnpzCdep8Bq7x5OUwIC4d/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1hoy21j3GWYFtnpzCdep8Bq7x5OUwIC4d/view)
 
 
 
@@ -171,41 +170,32 @@ $$
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Question no. 3.**
+**Question No. 3.**
 
-With a greater force, equal to $2F_0$, equilibrium is no longer maintained; the body of mass $m_2$ moves with horizontal acceleration $a_2$, and the body of mass $m_1$ moves with vertical acceleration $a_1$. The previous equations therefore change as follows:
+With a greater force equal to $2F_0$, equilibrium no longer exists; the body of mass $m_2$ moves with a horizontal acceleration of $a_2$, and the body of mass $m_1$ moves with a vertical acceleration of $a_1$. The preceding equations are therefore modified as follows:
 
-$$
-2F_0 - N' \sin \theta = m_2 a_2
-$$
+$$ 2F_0 - N' \operatorname{sen} \theta = m_2 a_2 $$
 
-$$
-N - m_2 g - N' \cos \theta = 0
-$$
+$$ N - m_2 g - N' \cos \theta = 0 $$
 
-$$
-N' \sin \theta - N'' = 0
-$$
+$$ N' \operatorname{sen} \theta - N'' = 0 $$
 
-$$
-N' \cos \theta - m_1 g = m_1 a_1
-$$
+$$ N' \cos \theta - m_1 g = m_1 a_1 $$
 
-Moreover, from geometric considerations, the relationship between the displacements, and therefore the accelerations, of the two blocks is $a_1 : a_2 = \sin \theta : \cos \theta$, that is $a_2 = a_1 / \tan \theta$. Substituting into the first and fourth equations above, we obtain:
+Furthermore, for geometric reasons, among the displacements—and hence the accelerations—of the two blocks, the relation $a_1 : a_2 = \operatorname{sen} \theta : \cos \theta$ holds, that is, $a_2 = a_1 / \tan \theta$. Substituting into the first and fourth equations above yields:
 
-$$
-N' = \frac{2F_0}{\sin \theta} - \frac{m_2 a_1}{\sin \theta \tan \theta} = \frac{2m_1 g}{\cos \theta} - \frac{m_2 a_1}{\sin \theta \tan \theta}
-$$
+$$ N' = \frac{2F_0}{\operatorname{sen} \theta} - \frac{m_2 a_1}{\operatorname{sen} \theta \tan \theta} = \frac{2m_1 g}{\cos \theta} - \frac{m_2 a_1}{\operatorname{sen} \theta \tan \theta} $$
 
-$$
-a_1 = \frac{N' \cos \theta}{m_1} - g = g - \frac{m_2 a_1}{m_1 \tan^2 \theta}
-$$
+$$ a_1 = \frac{N' \cos \theta}{m_1} - g = g - \frac{m_2 a_1}{m_1 \tan^2 \theta} $$
 
-$$
-a_1 = g \frac{m_1 \tan^2 \theta}{m_1 \tan^2 \theta + m_2} = 3.50 \, \mathrm{m \, s^{-2}}
-$$
+$$ a_1 = g \frac{m_1 \tan^2 \theta}{m_1 \tan^2 \theta + m_2} = 3.50 \, \mathrm{m \, s^{-2}} $$
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1hoy21j3GWYFtnpzCdep8Bq7x5OUwIC4d/view)
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Block (object)|Block]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1hoy21j3GWYFtnpzCdep8Bq7x5OUwIC4d/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1hoy21j3GWYFtnpzCdep8Bq7x5OUwIC4d/view)
 
 
 
@@ -232,13 +222,19 @@ Nota: Sostituendo ad $a_1$ il valore già arrotondato, così come è stato ripor
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Question no. 4.**
+**Question No. 4.**
 
-The block of mass $m_2$ has an acceleration $a_2 = a_1 / \tan \theta$ and therefore, starting from the instant $t = 0$ when the force $\vec{F}$ doubles in magnitude, it has a velocity $v = a_2 t$. The power to be applied is thus $W = 2F_0 v = 2m_1 g a_1 t$. It increases linearly with time, with a coefficient $2m_1 g a_1 = 344 \, \mathrm{W \, s^{-1}}$.
+The mass block $m_2$ has an acceleration $a_2 = a_1 / \tan \theta$ and therefore, starting from the instant $t = 0$ at which the force $\vec{F}$ doubles in magnitude, it has a velocity $v = a_2 t$. The power to be applied is therefore $W = 2F_0 v = 2m_1 g a_1 t$. It increases linearly with time with a coefficient $2m_1 g a_1 = 344 \, \mathrm{W \, s^{-1}}$.
 
-Note: Substituting $a_1$ with the already rounded value, as reported above in point 3, would yield $W/t = 343 \, \mathrm{W \, s^{-1}}$, which is equally acceptable.
+Note: By substituting the already rounded value of $a_1$, as reported above in point 3, one would obtain $W/t = 343 \, \mathrm{W \, s^{-1}}$, which is equally acceptable.
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1hoy21j3GWYFtnpzCdep8Bq7x5OUwIC4d/view)
+**Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Block (object)|Block]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1hoy21j3GWYFtnpzCdep8Bq7x5OUwIC4d/view)
+**Answer:** **344 W/s** \* · *doubtful answer: taken from the solutions PDF, to be confirmed*
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1hoy21j3GWYFtnpzCdep8Bq7x5OUwIC4d/view)
 
 
 
@@ -305,53 +301,41 @@ $$
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Question no. 5.**
+**Question No. 5.**
 
-In the presence of friction forces, $\vec{A}$ and $\vec{A}''$ (respectively) on the horizontal and vertical surfaces that are added to the other forces already considered, the minimum force $F$ required to achieve equilibrium must be less than $F_0$, so that the horizontal friction must act in the positive direction of $x$ to hinder the motion of the block of mass $m_2$ toward the left, and the vertical friction must act upward to hinder the motion of the block of mass $m_1$ downward, motions that would occur in the absence of $\vec{F}$ and friction.
+In the presence of frictional forces $\vec{A}$ and $\vec{A}''$ (respectively) on the horizontal and vertical surfaces, which are added to the other forces already considered, the minimum force $F$ required to achieve equilibrium must be less than $F_0$; therefore, the horizontal frictional force must act in the positive direction of $x$ to oppose the motion of the block of mass $m_2$ to the left, and the vertical frictional force must act upward to oppose the motion of the block of mass $m_1$ downward—motions that would occur in the absence of $\vec{F}$ and of frictional forces.
 
-Therefore, the previous equations are modified as follows:
+So the preceding equations are modified as follows:
 
-$$
-F + A - N' \sin \theta = 0
-$$
+$$ F + A - N' \operatorname{sen} \theta = 0 $$
 
-$$
-N - m_2 g - N' \cos \theta = 0
-$$
+$$ N - m_2 g - N' \cos \theta = 0 $$
 
-$$
-N' \sin \theta - N'' = 0
-$$
+$$ N' \operatorname{sen} \theta - N'' = 0 $$
 
-$$
-N' \cos \theta + A'' - m_1 g = 0
-$$
+$$ N' \cos \theta + A'' - m_1 g = 0 $$
 
-The maximum possible values of $A$ and $A''$ are respectively $A = \mu N$ and $A'' = \mu N''$. We denote their actual values by $A = \rho N$ and $A'' = \rho'' N''$. This time all four of the previous equations are needed; it follows that
+The maximum possible values of $A$ and $A''$ are $A = \mu N$ and $A'' = \mu N''$, respectively. Let us denote their actual values by $A = \rho N$ and $A'' = \rho'' N''$. This time, all four of the preceding equations are needed; it follows that
 
-$$
-N'' = N' \sin \theta
-$$
+$$ N'' = N' \operatorname{sen} \theta $$
 
-$$
-N' \cos \theta + \rho'' N' \sin \theta - m_1 g = 0 \quad \Rightarrow \quad N' = \frac{m_1 g}{\cos \theta + \rho'' \sin \theta}
-$$
+$$ N' \cos \theta + \rho'' N' \operatorname{sen} \theta - m_1 g = 0 \quad \Rightarrow \quad N' = \frac{m_1 g}{\cos \theta + \rho'' \operatorname{sen} \theta} $$
 
-$$
-N = \left( \frac{m_1 \cos \theta}{\cos \theta + \rho'' \sin \theta} + m_2 \right) g
-$$
+$$ N = \left( \frac{m_1 \cos \theta}{\cos \theta + \rho'' \operatorname{sen} \theta} + m_2 \right) g $$
 
-$$
-F = \frac{m_1 \sin \theta - \rho (m_1 + m_2) \cos \theta - \rho \rho'' m_2 \sin \theta}{\cos \theta + \rho'' \sin \theta} g
-$$
+$$ F = \frac{m_1 \operatorname{sen} \theta - \rho (m_1 + m_2) \cos \theta - \rho \rho'' m_2 \operatorname{sen} \theta}{\cos \theta + \rho'' \operatorname{sen} \theta} g $$
 
-The value of $F$ decreases monotonically with increasing $\rho$ and $\rho''$, so to minimize $F$ (as long as it remains positive, naturally) one must assume the maximum possible values for both $\rho$ and $\rho''$. The last formula therefore becomes:
+The value of $F$ decreases monotonically as both $\rho$ and $\rho''$ increase; therefore, to minimize $F$ (so long as it is positive, of course), one must take the maximum possible values for both $\rho$ and $\rho''$. The final formula thus becomes:
 
-$$
-F_{\min} = \frac{m_1 \sin \theta - \mu (m_1 + m_2) \cos \theta - \mu^2 m_2 \sin \theta}{\cos \theta + \mu \sin \theta} g = 10.7 \, \mathrm{N}
-$$
+$$ F_{\min} = \frac{m_1 \operatorname{sen} \theta - \mu (m_1 + m_2) \cos \theta - \mu^2 m_2 \operatorname{sen} \theta}{\cos \theta + \mu \operatorname{sen} \theta} g = 10.7 \, \mathrm{N} $$
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1hoy21j3GWYFtnpzCdep8Bq7x5OUwIC4d/view)
+**Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Block (object)|Block]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1hoy21j3GWYFtnpzCdep8Bq7x5OUwIC4d/view)
+**Answer:** **10.7 N** \* · *doubtful answer: taken from the solutions PDF, to be confirmed*
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1hoy21j3GWYFtnpzCdep8Bq7x5OUwIC4d/view)
 
 
 
@@ -399,35 +383,32 @@ $$
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PROBLEM no. 2 – Watch out for inductances!** (50 Points)
+**PROBLEM No. 2 – Watch Out for Inductances!** (50 Points)
 
-**Question no. 1.**
+**Question No. 1.**
 
-At the closing of the switch, the current through the inductance remains instantaneously zero and the equation for the active mesh gives
+When the switch is opened, the current through the inductor remains zero instantaneously, and the equation of the active loop gives
 
-$$
-3RI_0 = \mathcal{E} \quad \Rightarrow \quad \mathcal{E} = 3 \, (2.5 \, \text{k}\Omega) \, (5 \, \text{mA}) = 37.5 \, \text{V}
-$$
+$$ 3RI_0 = \mathcal{E} \quad \Rightarrow \quad \mathcal{E} = 3 \, (2.5 \, \text{k}\Omega) \, (5 \, \text{mA}) = 37.5 \, \text{V} $$
 
-In steady state, instead, the electromotive force across the inductance is zero, so the resistance seen by the generator is $R^* = R + (R_2 \parallel R_1)$, hence the equation for the equivalent circuit gives
+In steady state, however, the emf across the inductance terminals is zero; therefore, the resistance seen by the generator is $R^* = R + (R_2 \parallel R_1)$, so the equation of the equivalent circuit gives
 
-$$
-R^* I_1 = \mathcal{E} \quad \Rightarrow \quad \left( R + \frac{2R \, R_1}{2R + R_1} \right) I_1 = \frac{2R^2 + 3R R_1}{2R + R_1} I_1 = \frac{2R + 3R_1}{2R + R_1} R I_1 = \mathcal{E}
-$$
+$$ R^* I_1 = \mathcal{E} \quad \Rightarrow \quad \left( R + \frac{2R \, R_1}{2R + R_1} \right) I_1 = \frac{2R^2 + 3R R_1}{2R + R_1} I_1 = \frac{2R + 3R_1}{2R + R_1} R I_1 = \mathcal{E} $$
 
-which, substituting the previous expression for $\mathcal{E}$, reduces to
+which, by substituting the previous expression for $\mathcal{E}$, reduces to
 
-$$
-(2R + 3R_1) I_1 = 3 \, (2R + R_1) I_0 \quad \Rightarrow \quad 3 \, (I_1 - I_0) \, R_1 = 2 \, (3I_0 - I_1) \, R
-$$
+$$ (2R + 3R_1) I_1 = 3 \, (2R + R_1) I_0 \quad \Rightarrow \quad 3 \, (I_1 - I_0) \, R_1 = 2 \, (3I_0 - I_1) \, R $$
 
 from which
 
-$$
-R_1 = \frac{2 \, (3I_0 - I_1)}{3 \, (I_1 - I_0)} \, R = \frac{2 \, (15 - 9) \, \text{mA}}{3 \, (9 - 5) \, \text{mA}} \, R = R = 2.5 \, \text{k}\Omega
-$$
+$$ R_1 = \frac{2 \, (3I_0 - I_1)}{3 \, (I_1 - I_0)} \, R = \frac{2 \, (15 - 9) \, \text{mA}}{3 \, (9 - 5) \, \text{mA}} \, R = R = 2.5 \, \text{k}\Omega $$
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1hoy21j3GWYFtnpzCdep8Bq7x5OUwIC4d/view)
+**Topic:** [[Circuits]], [[Electromagnetic Induction]]
+**Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Inductor (object)|Inductor]], [[Resistor (object)|Resistor]], [[Switch (object)|Switch]], [[Battery (object)|Battery]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1hoy21j3GWYFtnpzCdep8Bq7x5OUwIC4d/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1hoy21j3GWYFtnpzCdep8Bq7x5OUwIC4d/view)
 
 
 
@@ -469,28 +450,29 @@ $$
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Question no. 2.**
+**Question No. 2.**
 
-The magnetic energy stored in the circuit is $U_L = \frac{1}{2} L I_L^2$, where $I_L$ is the current in the inductance branch. At steady state, the voltage across the inductance is zero and thus it suffices to consider the parallel combination of the resistances $R_1 = R$ and $R_2 = 2R$: it immediately follows that the current in $R_1$ is double the other and equal to $2/3$ of the total current.
+The magnetic energy stored in the circuit is $U_L = \frac{1}{2} L I_L^2$, where $I_L$ is the current in the inductor branch. In steady state, the voltage across the inductor is zero; therefore, it suffices to consider the parallel combination of the resistors $R_1 = R$ and $R_2 = 2R$: it follows immediately that the current in $R_1$ is twice the other current and equals $2/3$ of the total current.
 
-More formally, this current is determined by the equations (known as the current divider equations):
+More formally, this current is determined by the equations (called current-divider equations):
 
 $$
 \begin{cases}
-I_L + I_{R_2} = I_1 \\
-R \, I_L = 2R \, I_{R_2}
+I_L + I_{R_2} = I_1 \\ R \, I_L = 2R \, I_{R_2}
 \end{cases}
-\quad \Rightarrow \quad I_L = \frac{2R}{3R} \, I_1 = \frac{2}{3} \, I_1 = 6 \, \text{mA}
-$$
+\quad \Rightarrow \quad I_L = \frac{2R}{3R} \, I_1 = \frac{2}{3} \, I_1 = 6 \, \text{mA} $$
 
-Immediately after the switch is reopened, the magnetic energy is dissipated by the resistances $R_1$ and $R_2$, in parts proportional to their resistance values, since the current is the same at every point of the loop: thus $W_1 = R_1 \, I^2$; $W_2 = R_2 \, I^2$.
+As soon as the switch is closed again, the magnetic energy is dissipated by the resistors $R_1$ and $R_2$ in proportions proportional to the values of the two resistors, since the current is the same at every point in the loop: hence $W_1 = R_1 \, I^2$; $W_2 = R_2 \, I^2$.
 
-Therefore, in resistance $R_1$, one-third of the stored energy is dissipated: hence
+In the resistor $R_1$, therefore, $1/3$ of the stored energy is dissipated: hence
 
-$$
-U = \frac{1}{3} \, U_L = \frac{1}{3} \, \frac{1}{2} \, L \, I_L^2 \quad \Rightarrow \quad L = \frac{6U}{I_L^2} = 6.67 \, \text{mH}
-$$
+$$ U = \frac{1}{3} \, U_L = \frac{1}{3} \, \frac{1}{2} \, L \, I_L^2 \quad \Rightarrow \quad L = \frac{6U}{I_L^2} = 6.67 \, \text{mH} $$
 
+**Topic:** [[Circuits]], [[Electromagnetic Induction]]
+**Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Inductor (object)|Inductor]], [[Resistor (object)|Resistor]], [[Switch (object)|Switch]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1hoy21j3GWYFtnpzCdep8Bq7x5OUwIC4d/view)
 **Answer:** **6.67 mH** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hoy21j3GWYFtnpzCdep8Bq7x5OUwIC4d/view)
 
 
@@ -539,35 +521,32 @@ $$
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Question no. 3.**
+**Question No. 3.**
 
-The voltage across the inductance, $V_L$, just after the circuit is opened, when the current is $I_L$, is determined from the loop equation
+The voltage across the inductor, $V_L$, immediately when the circuit is opened, when the current is $I_L$, is determined by the loop equation.
 
-$$
-(2R + R_1) I_L - V_L = 0 \quad \Rightarrow \quad V_L = 3R \, I_L = 3 \, (2.5 \, \text{k}\Omega) \, (6 \, \text{mA}) = 45 \, \text{V}
-$$
+$$ (2R + R_1) I_L - V_L = 0 \quad \Rightarrow \quad V_L = 3R \, I_L = 3 \, (2.5 \, \text{k}\Omega) \, (6 \, \text{mA}) = 45 \, \text{V} $$
 
-which is greater than the electromotive force of the generator.
+which is greater than the generator's emf.
 
-Observation: In the case under consideration, with $R_2 = 2R$, it holds that
+Observation: In the case at hand, with $R_2 = 2R$, it holds that
 
-$$
-V_L = (2R + R_1) \, I_L = (2R + R_1) \, \frac{2R}{2R + R_1} \, I_1 = 2R \, I_1
-$$
+$$ V_L = (2R + R_1) \, I_L = (2R + R_1) \, \frac{2R}{2R + R_1} \, I_1 = 2R \, I_1 $$
 
-while it has been shown that
+whereas it has been seen that
 
-$$
-\mathcal{E} = \frac{2R + 3R_1}{2R + R_1} \, R I_1
-$$
+$$ \mathcal{E} = \frac{2R + 3R_1}{2R + R_1} \, R I_1 $$
 
-The condition on $R_1$ for which it will be $V_L > \mathcal{E}$ at the opening of the circuit is given by
+The condition on $R_1$ under which $V_L > \mathcal{E}$ will be at the opening of the circuit is given by
 
-$$
-\frac{V_L}{\mathcal{E}} = \frac{2 \, (2R + R_1)}{2R + 3R_1} > 1 \quad \Rightarrow \quad R_1 < 2R
-$$
+$$ \frac{V_L}{\mathcal{E}} = \frac{2 \, (2R + R_1)}{2R + 3R_1} > 1 \quad \Rightarrow \quad R_1 < 2R $$
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1hoy21j3GWYFtnpzCdep8Bq7x5OUwIC4d/view)
+**Topic:** [[Circuits]], [[Electromagnetic Induction]]
+**Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Inductor (object)|Inductor]], [[Resistor (object)|Resistor]], [[Switch (object)|Switch]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1hoy21j3GWYFtnpzCdep8Bq7x5OUwIC4d/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1hoy21j3GWYFtnpzCdep8Bq7x5OUwIC4d/view)
 
 
 
@@ -597,17 +576,20 @@ $$
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PROBLEM no. 3 – What a hot summer this year!** (100 Points)
+**PROBLEM No. 3 – What heat this summer!** (100 Points)
 
-**Question no. 1.**
+**Question No. 1.**
 
-The energy flux entering the apartment, in the form of heat due to conduction, is given by $\Phi_{\text{in}} = K \left( T_{\text{e}} - T \right)$. The energy flux extracted by the air conditioner from the apartment is given by $\Phi_{\text{out}} = \alpha \varepsilon P$, where $\varepsilon$ is the efficiency of an ideal refrigerator (i.e., a refrigerator that uses the Carnot cycle). Since the air conditioner operates between two reservoirs, the apartment at temperature $T$ and the external environment at temperature $T_{\text{e}}$, the efficiency of a Carnot refrigerator operating between the same reservoirs is given by $\varepsilon = T / (T_{\text{e}} - T)$, so that, substituting back into the expression for the outgoing flux, one obtains
+The energy flow that enters the apartment in the form of heat by conduction is given by $\Phi_{\text{in}} = K \left( T_{\text{e}} - T \right)$. The energy flow that the air conditioner extracts from the apartment is given by $\Phi_{\text{out}} = \alpha \varepsilon P$, where $\varepsilon$ is the efficiency of an ideal refrigerator (that is, a refrigerator that uses the Carnot cycle). Since the air conditioner operates between two reservoirs—the apartment at temperature $T$ and the outside environment at temperature $T_{\text{e}}$—the efficiency of a Carnot refrigerator operating between the same reservoirs is given by $\varepsilon = T / (T_{\text{e}} - T)$; therefore, by reassembling the relation for the outgoing flow, we have
 
-$$
-\Phi_{\text{out}} = \alpha \frac{T}{T_{\text{e}} - T} P
-$$
+$$ \Phi_{\text{out}} = \alpha \frac{T}{T_{\text{e}} - T} P $$
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1hoy21j3GWYFtnpzCdep8Bq7x5OUwIC4d/view)
+**Topic:** [[Thermodynamics]], [[Conservation of Energy]]
+**Metodi:** [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Heat Engine (object)|Heat Engine]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1hoy21j3GWYFtnpzCdep8Bq7x5OUwIC4d/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1hoy21j3GWYFtnpzCdep8Bq7x5OUwIC4d/view)
 
 
 
@@ -647,25 +629,19 @@ Delle due radici, una sola è minore della temperatura esterna, per cui si ha $T
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Question no. 2.**
+**Question No. 2.**
 
-In steady-state conditions, the incoming flux is equal to the outgoing flux. Therefore one has
+Under steady-state conditions, the inlet flow equals the outlet flow. Therefore, we have
 
-$$
-K \left( T_{\text{e}} - T \right) = \alpha \frac{T}{T_{\text{e}} - T} P
-$$
+$$ K \left( T_{\text{e}} - T \right) = \alpha \frac{T}{T_{\text{e}} - T} P $$
 
-$$
-K T^2 - \left( 2 K T_{\text{e}} + \alpha P \right) T + K T_{\text{e}}^2 = 0 \quad \Rightarrow \quad T^2 - \left( 2 T_{\text{e}} + \theta \right) T + T_{\text{e}}^2 = 0
-$$
+$$ K T^2 - \left( 2 K T_{\text{e}} + \alpha P \right) T + K T_{\text{e}}^2 = 0 \quad \Rightarrow \quad T^2 - \left( 2 T_{\text{e}} + \theta \right) T + T_{\text{e}}^2 = 0 $$
 
 with $T_{\text{e}} = 305 \, \text{K}$ and having set $\theta = \alpha P / K = 0.84 \, \text{K}$.
 
-$$
-T = \frac{2 T_{\text{e}} + \theta \pm \sqrt{4 T_{\text{e}} \theta + \theta^2}}{2}
-$$
+$$ T = \frac{2 T_{\text{e}} + \theta \pm \sqrt{4 T_{\text{e}} \theta + \theta^2}}{2} $$
 
-Of the two roots, only one is lower than the external temperature, so one has $T = 289 \, \text{K} = 16^\circ \text{C}$.
+Of the two roots, only one is lower than the outside temperature, so $T = 289 \, \text{K} = 16^\circ \text{C}$.
 
 **Topic:** [[Thermodynamics]], [[Conservation of Energy]]
 **Metodi:** [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Differential Equations (metodo)|Differential Equations]]
@@ -719,21 +695,17 @@ La temperatura (approssimata) dell'appartamento dopo un'ora è di $27.4^\circ \t
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Question no. 3.**
+**Question No. 3.**
 
-When the air conditioner is turned off, there is only energy flow from outside to inside the apartment. One has
+When the air conditioner is turned off, there is only an energy flow from outside into the apartment. There is
 
-$$
-\frac{\Delta Q}{\Delta t} = K \left( T_{\text{e}} - T(t) \right) \quad \text{and} \quad \Delta Q = C \, \Delta T
-$$
+$$ \frac{\Delta Q}{\Delta t} = K \left( T_{\text{e}} - T(t) \right) \quad \text{e} \quad \Delta Q = C \, \Delta T $$
 
-At each time interval $\Delta t$, the temperature variation is given by
+At each time interval $\Delta t$, there is a temperature change given by
 
-$$
-\Delta T = \beta \left( T_{\text{e}} - T \right) \Delta t \quad \text{having set} \quad \beta = K / C \,.
-$$
+$$ \Delta T = \beta \left( T_{\text{e}} - T \right) \Delta t \quad \text{avendo posto} \quad \beta = K / C \,. $$
 
-With this expression, starting from the initial value of $(T_{\text{e}} - T)$, $\Delta T$ and $T$ can be calculated every 15 minutes, as shown in the following table.
+Using this expression, starting from the initial value of $(T_{\text{e}} - T)$, $\Delta T$ and $T$ can be calculated every 15 minutes, as shown in the following table.
 
 | Time $t$ [min] | $T_{\text{e}} - T(t)$ [$^\circ$C] | $\Delta T$ [$^\circ$C] | $T(t)$ [$^\circ$C] |
 |:----------------:|:----------------------------------:|:------------------------:|:--------------------:|
@@ -745,6 +717,12 @@ With this expression, starting from the initial value of $(T_{\text{e}} - T)$, $
 
 The (approximate) temperature of the apartment after one hour is $27.4^\circ \text{C}$.
 
+**Topic:** [[Thermodynamics]], [[Conservation of Energy]]
+**Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Differential Equations (metodo)|Differential Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Heat Engine (object)|Heat Engine]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1hoy21j3GWYFtnpzCdep8Bq7x5OUwIC4d/view)
+**Answer:** **27.4 °C** \* · *doubtful answer: taken from the solutions PDF, to be confirmed*
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1hoy21j3GWYFtnpzCdep8Bq7x5OUwIC4d/view)
 
 
@@ -787,27 +765,21 @@ $$
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Question no. 4.**
+**Question No. 4.**
 
-Consider two consecutive terms of the sequence: $F_k = T_{\text{e}} - T(t_k)$ and the following one $F_{k+1} = T_{\text{e}} - T(t_{k+1})$
+Consider two consecutive terms of the sequence: $F_k = T_{\text{e}} - T(t_k)$ and the following term $F_{k+1} = T_{\text{e}} - T(t_{k+1})$.
 
 Proceeding as above, one can write that
 
-$$
-T(t_{k+1}) - T(t_k) = \Delta T = \beta \left[ T_{\text{e}} - T(t_k) \right] \Delta t
-$$
+$$ T(t_{k+1}) - T(t_k) = \Delta T = \beta \left[ T_{\text{e}} - T(t_k) \right] \Delta t $$
 
-that is, substituting in terms of $F_k$ and $F_{k+1}$
+That is, substituting in terms of $F_k$ and $F_{k+1}$
 
-$$
-(T_{\text{e}} - F_{k+1}) - (T_{\text{e}} - F_k) = F_k - F_{k+1} = \beta F_k \Delta t \quad \Rightarrow \quad F_{k+1} = (1 - \beta \Delta t) F_k \quad \Rightarrow \quad \frac{F_{k+1}}{F_k} = 1 - \beta \Delta t
-$$
+$$ (T_{\text{e}} - F_{k+1}) - (T_{\text{e}} - F_k) = F_k - F_{k+1} = \beta F_k \Delta t \quad \Rightarrow \quad F_{k+1} = (1 - \beta \Delta t) F_k \quad \Rightarrow \quad \frac{F_{k+1}}{F_k} = 1 - \beta \Delta t $$
 
-The sequence $F_k$ is therefore a geometric progression with ratio $(1 - \beta \Delta t)$, so that
+The sequence $F_k$ is therefore a geometric progression with common ratio $(1 - \beta \Delta t)$, for which
 
-$$
-F(t_k) = F(t_0) (1 - \beta \Delta t)^k \quad \Rightarrow \quad T_e - T(t_k) = (T_e - T_0) (1 - \beta \Delta t)^k
-$$
+$$ F(t_k) = F(t_0) (1 - \beta \Delta t)^k \quad \Rightarrow \quad T_e - T(t_k) = (T_e - T_0) (1 - \beta \Delta t)^k $$
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Differential Equations (metodo)|Differential Equations]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -850,23 +822,24 @@ $$
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Question no. 5.**
+**Question No. 5.**
 
-One now sets $\Delta t = t/n$ and after $n$ time increments, that is at time $t$, one obtains
+Now $\Delta t = t/n$ is set, and after $n$ time increments, that is, at time $t$, we have
 
-$$
-F(t_n) = T_e - T(t_n) = (T_e - T_0) \left(1 - \frac{\beta t}{n}\right)^n
-$$
+$$ F(t_n) = T_e - T(t_n) = (T_e - T_0) \left(1 - \frac{\beta t}{n}\right)^n $$
 
-For $n \to \infty$, setting $x = -\frac{n}{\beta t}$, one has that $x \to -\infty$, and one reduces to the *well-known limit* $\lim_{x \to -\infty} \left(1 + \frac{1}{x}\right)^x = e$.
+For $n \to \infty$ position $x = -\frac{n}{\beta t}$, it follows that $x \to -\infty$, and one is led back to the *notable limit* $\lim_{x \to -\infty} \left(1 + \frac{1}{x}\right)^x = e$.
 
-Indeed
+In fact
 
-$$
-F(t) = T_e - T(t) = \lim_{x \to -\infty} (T_e - T_0) \left(1 + \frac{1}{x}\right)^{-\beta t\, x} = (T_e - T_0) \lim_{x \to -\infty} \left[\left(1 + \frac{1}{x}\right)^x\right]^{-\beta t} = (T_e - T_0)\, e^{-\beta t}
-$$
+$$ F(t) = T_e - T(t) = \lim_{x \to -\infty} (T_e - T_0) \left(1 + \frac{1}{x}\right)^{-\beta t\, x} = (T_e - T_0) \lim_{x \to -\infty} \left[\left(1 + \frac{1}{x}\right)^x\right]^{-\beta t} = (T_e - T_0)\, e^{-\beta t} $$
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1hoy21j3GWYFtnpzCdep8Bq7x5OUwIC4d/view)
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Differential Equations (metodo)|Differential Equations]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[Calculus-Integration (metodo)|Calculus-Integration]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Heat Engine (object)|Heat Engine]]
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1hoy21j3GWYFtnpzCdep8Bq7x5OUwIC4d/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1hoy21j3GWYFtnpzCdep8Bq7x5OUwIC4d/view)
 
 
 
@@ -896,17 +869,20 @@ $$
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Question no. 6.**
+**Question No. 6.**
 
 The characteristic time of the process is given by the time constant $\tau = 1/\beta = C/K = 3.7 \times 10^3$ s.
 
-The temperature of the apartment after one hour (i.e., for $t = 3600$ s) therefore results in
+The temperature of the apartment after one hour (that is, for $t = 3600$ s) is therefore
 
-$$
-T(t) = T_e - (T_e - T_0)\, e^{-t/\tau} = 26.7^\circ\text{C}
-$$
+$$ T(t) = T_e - (T_e - T_0)\, e^{-t/\tau} = 26.7^\circ\text{C} $$
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1hoy21j3GWYFtnpzCdep8Bq7x5OUwIC4d/view)
+**Topic:** [[Thermodynamics]], [[Conservation of Energy]]
+**Metodi:** [[Differential Equations (metodo)|Differential Equations]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Heat Engine (object)|Heat Engine]]
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1hoy21j3GWYFtnpzCdep8Bq7x5OUwIC4d/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1hoy21j3GWYFtnpzCdep8Bq7x5OUwIC4d/view)
 
 
 
@@ -938,19 +914,22 @@ Un'espressione analoga vale ovviamente per gli ioni.
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PROBLEM no. 4 – A flight measurement.** (50 Points)
+**PROBLEM No. 4 – A Rough Measurement.** (50 Points)
 
-**Question no. 1.**
+**Question No. 1.**
 
-Since the electric field is uniform, the force acting on an electron (or on an ion) is constant and has a magnitude equal to $eE$; furthermore, the motion occurs in the direction and sense of the field. At a generic time $t < t_e$, each electron will have traveled a distance $v_e t$. It follows that the work done on a single electron, as a function of time, is:
+Since the electric field is uniform, the force acting on an electron (or on an ion) is constant, with a magnitude equal to $eE$; moreover, the motion occurs in the direction and sense of the field. At a generic instant $t < t_e$, each electron will have traveled a distance $v_e t$. It follows that the work done on a single electron as a function of time is:
 
-$$
-\mathcal{L}_e = eE v_e t
-$$
+$$ \mathcal{L}_e = eE v_e t $$
 
-An analogous expression clearly holds for the ions.
+An analogous expression naturally holds for ions.
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1hoy21j3GWYFtnpzCdep8Bq7x5OUwIC4d/view)
+**Topic:** [[Electrostatics]], [[Modern-Quantum Physics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Capacitor (object)|Capacitor]], [[Electron (object)|Electron]], [[Point Charge (object)|Point Charge]]
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1hoy21j3GWYFtnpzCdep8Bq7x5OUwIC4d/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1hoy21j3GWYFtnpzCdep8Bq7x5OUwIC4d/view)
 
 
 
@@ -994,31 +973,28 @@ $$
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Question no. 2.**
+**Question No. 2.**
 
-Since the detector can be considered as an isolated capacitor, the energy required to move electrons and ions is drawn from that stored in the capacitor. We can therefore write:
+Since the detector can be regarded as an isolated capacitor, the energy required to cause electrons and ions to migrate is drawn from the energy stored in the capacitor. We can therefore write:
 
-$$
-\frac{1}{2} C V_0^2 = N e E v_i t + N e E v_e t + \frac{1}{2} C V_c^2
-$$
+$$ \frac{1}{2} C V_0^2 = N e E v_i t + N e E v_e t + \frac{1}{2} C V_c^2 $$
 
-From this:
+From here:
 
-$$
-\frac{1}{2} C (V_0^2 - V_c^2) = N e E (v_i + v_e) t
-$$
+$$ \frac{1}{2} C (V_0^2 - V_c^2) = N e E (v_i + v_e) t $$
 
-$$
-\frac{1}{2} C (V_0 + V_c)(V_0 - V_c) = \frac{1}{2} C (V_0 + V_c)\, V(t) = N e \frac{V_c}{d} (v_i + v_e) t
-$$
+$$ \frac{1}{2} C (V_0 + V_c)(V_0 - V_c) = \frac{1}{2} C (V_0 + V_c)\, V(t) = N e \frac{V_c}{d} (v_i + v_e) t $$
 
-Since the signal $V(t)$ is much smaller than $V_0$, we can approximate, with good accuracy, $V_c = V_0$ in the previous expression, obtaining finally:
+Since the signal $V(t)$ is much smaller than $V_0$, we can, to a good approximation, substitute $V_c = V_0$ in the preceding expression, yielding finally:
 
-$$
-V(t) = \frac{N e}{C d} (v_i + v_e)\, t
-$$
+$$ V(t) = \frac{N e}{C d} (v_i + v_e)\, t $$
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1hoy21j3GWYFtnpzCdep8Bq7x5OUwIC4d/view)
+**Topic:** [[Electrostatics]], [[Modern-Quantum Physics]]
+**Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Electric Potential Method (metodo)|Electric Potential Method]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Capacitor (object)|Capacitor]], [[Electron (object)|Electron]], [[Point Charge (object)|Point Charge]]
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1hoy21j3GWYFtnpzCdep8Bq7x5OUwIC4d/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1hoy21j3GWYFtnpzCdep8Bq7x5OUwIC4d/view)
 
 
 
@@ -1046,15 +1022,18 @@ $$
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Question no. 3.**
+**Question No. 3.**
 
-At the instant $t_e = x/v_e$ electrons reach the anode, and from that moment onward they no longer absorb energy. The signal $V$ continues to increase, but only the ions contribute:
+At the instant $t_e = x/v_e$, the electrons reach the anode, and from that moment on they no longer absorb energy. The signal $V$ continues to increase, but only ions contribute:
 
-$$
-V(t) = \frac{Ne}{Cd}(v_i t + x)
-$$
+$$ V(t) = \frac{Ne}{Cd}(v_i t + x) $$
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1hoy21j3GWYFtnpzCdep8Bq7x5OUwIC4d/view)
+**Topic:** [[Electrostatics]], [[Modern-Quantum Physics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Capacitor (object)|Capacitor]], [[Electron (object)|Electron]], [[Point Charge (object)|Point Charge]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1hoy21j3GWYFtnpzCdep8Bq7x5OUwIC4d/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1hoy21j3GWYFtnpzCdep8Bq7x5OUwIC4d/view)
 
 
 
@@ -1087,19 +1066,23 @@ Si noti che a questo risultato si può arrivare molto facilmente osservando che,
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Question no. 4.**
+**Question No. 4.**
 
-At the instant $t_i = (d - x)/v_i$ the ions reach the cathode. At that point, the signal becomes:
+At the instant $t_i = (d - x)/v_i$, the ions reach the cathode. At that point, the signal becomes:
 
-$$
-V(t) = \frac{Ne}{Cd}(d - x + x) = \frac{Ne}{C}
-$$
+$$ V(t) = \frac{Ne}{Cd}(d - x + x) = \frac{Ne}{C} $$
 
-As can be seen, the final value depends only on the capacitance of the capacitor and on the number of electron-ion pairs produced by the passage of the ionizing particle.
+As can be seen, the final value depends solely on the capacitance of the capacitor and on the number of electron-ion pairs produced by the passage of the ionizing particle.
 
-Note that this result can be reached very easily by observing that, after all the charge “produced” by ionization has been collected, the charge on the plates decreases by an amount $Ne$, and the potential $V_0$ decreases by an amount $Ne/C$.
+Note that this result can be reached very easily by observing that, after all the charge "produced" by ionization has been collected, the charge on the plates decreases by an amount $Ne$, and the potential $V_0$ decreases by an amount $Ne/C$.
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1hoy21j3GWYFtnpzCdep8Bq7x5OUwIC4d/view)
+**Topic:** [[Electrostatics]], [[Modern-Quantum Physics]]
+**Metodi:** [[Electric Potential Method (metodo)|Electric Potential Method]], [[Physical Modeling (metodo)|Physical Modeling]], [[Conservation Laws (metodo)|Conservation Laws]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Capacitor (object)|Capacitor]], [[Electron (object)|Electron]], [[Point Charge (object)|Point Charge]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1hoy21j3GWYFtnpzCdep8Bq7x5OUwIC4d/view)
+**Answer:** **V = Ne/C** \* · *doubtful answer: taken from the solutions PDF, to be confirmed*
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1hoy21j3GWYFtnpzCdep8Bq7x5OUwIC4d/view)
 
 
 
@@ -1132,17 +1115,18 @@ e-mail: olifis@libero.it
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Question no. 5.**
+**Question No. 5.**
 
-The qualitative graph of the signal collected by the detector then becomes:
+The qualitative plot of the signal collected by the detector is then as follows:
 
 ![[teo07sol_Q19_f1.png]]
 Material produced by the group
 
-Secretariat of the Italian Physics Olympiad  
-located at Liceo Scientifico “U. Morin”  
-VENEZIA MESTRE  
-fax: 041.584.1272  
-e-mail: olifis@libero.it
+Secretariat of the Italian Physics Olympiads at the "U. Morin" Scientific Lyceum, VENEZIA MESTRE, fax: 041.584.1272, e-mail: olifis@libero.it
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1hoy21j3GWYFtnpzCdep8Bq7x5OUwIC4d/view)
+**Topic:** [[Electrostatics]], [[Modern-Quantum Physics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Capacitor (object)|Capacitor]], [[Electron (object)|Electron]], [[Point Charge (object)|Point Charge]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1hoy21j3GWYFtnpzCdep8Bq7x5OUwIC4d/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1hoy21j3GWYFtnpzCdep8Bq7x5OUwIC4d/view)

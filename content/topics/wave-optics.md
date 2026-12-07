@@ -5,12 +5,10 @@ concept_id: topic_wave_optics
 tags:
   - graph/topic
 ---
-<img class="concept-icon" src="../static/concept-icons/wave-optics.svg" alt="" loading="lazy">
 
 
-
-*Topic* — **555** problemi/quesiti.
+*Topic* — **550** problemi/quesiti.
 
 ## Problemi e quesiti
 
-<div class="paged-list" data-src="cl/167.json" data-count="549"></div>
+<div class="paged-list" data-src="cl/169.json" data-count="544"></div>

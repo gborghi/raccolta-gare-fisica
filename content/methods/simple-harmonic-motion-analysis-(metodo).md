@@ -5,8 +5,6 @@ concept_id: method_simple_harmonic_motion_analysis
 tags:
   - graph/method
 ---
-<img class="concept-icon" src="../static/concept-icons/simple-harmonic-motion-analysis-metodo.svg" alt="" loading="lazy">
-
 
 
 *Method* — **1179** problemi/quesiti.

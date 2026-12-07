@@ -50,33 +50,34 @@ Si supponga ora che ci sia un attrito non trascurabile e che i coefficienti stat
 
 <div class="qlang-split" data-lang="en"></div>
 
-An ideal spring of constant elasticity $k = 30\ \text{N/m}$ and rest length $\ell_0 = 30\ \text{cm}$ shall be fixed at one end at the lowest point of an inclined plane of an angle $\theta = 30°$ from the horizontal, and shall be rested on the inclined plane.
+An ideal spring with spring constant $k = 30\ \text{N/m}$ and resting length $\ell_0 = 30\ \text{cm}$ is fixed at one end at the lowest point of an inclined plane that makes an angle $\theta = 30°$ with the horizontal, and rests on the inclined plane.
 
-A Cartesian reference system is fixed with the origin at the base of the sloping plane and the $x$ axis parallel to the plane and oriented upwards.
+Establish a Cartesian reference system with its origin at the base of the inclined plane and the $x$ axis parallel to the plane and directed upward.
 
-A mass block $m = 200\ \text{g}$ is left standing free on the sloping plane. The position of the block shall always be given by the $x_A$ coordinate of its front face (A); initially A shall be $70\ \text{cm}$ from the origin of the coordinates. Consider, at first, a situation where friction is negligible.
+A block of mass $m = 200\ \text{g}$ is released from rest on the inclined plane. The position of the block will always be given by the coordinate $x_A$ of its front face (A); initially, A is $70\ \text{cm}$ from the origin of coordinates. Consider, in a first stage, a situation in which friction is negligible.
 
-1. Express  scalar  the resulting force on the block, $F_R$, as a function of $x$, both when the block is detached from the spring and when it is in contact with it. Determine at which position $x_0$ the resulting force is zero. A graph of $F_R(x)$ is drawn.
+1. Express — scalarly — the resultant force acting on the block, $F_R$, as a function of $x$, both when the block is detached from the spring and when it is in contact with the spring. Determine the position $x_0$ at which the resultant force is zero. Plot a graph of $F_R(x)$.
 
-2. The position $x_1$ at which the block reaches its maximum speed shall be determined.
+2. Determine the position $x_1$ at which the block reaches its maximum velocity.
 
-3. The expression of the potential energy and kinetic energy of the block is given by $x$.
+3. Find the expressions for the potential energy and the kinetic energy of the block as functions of $x$.
 
-4. Determine the position $x_2$ where the block reverses its motor.
+4. Determine the position $x_2$ at which the block reverses its motion.
 
-Assume now that there is a non-negligible friction and that the static and dynamic coefficients are $\mu_s = 0.56$ and $\mu_d = 0.52$ respectively.
+Suppose now that there is non-negligible friction and that the static and dynamic coefficients are $\mu_s = 0.56$ and $\mu_d = 0.52$, respectively.
 
-5. It happens that again in this case the block, left standing in point A, slides, and you find yourself in which position $x_3$ is now reversing its motor.
+5. Verify that, even in this case, the block, left stationary at point A, slides, and determine at which position $x_3$ it now reverses its motion.
 
-6. The expression $E(x)$ of the mechanical energy function of $x$ is found in the block motion from $x_A$ to $x_3$.
+6. Find the expression $E(x)$ for the mechanical energy as a function of $x$ in the motion of the block from $x_A$ to $x_3$.
 
-7. The position $x_4$ shall be determined at which the block reaches its maximum speed.
+7. Determine the position $x_4$ at which the block attains its maximum speed.
 
-8. Find the position $x_5$ at which the block is permanently stopped.
+8. Determine at which position $x_5$ the block comes to a complete stop.
 
 **Topic:** [[Newtonian Mechanics]], [[Oscillations & Waves]], [[Conservation of Energy]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Hooke's Law (metodo)|Hooke's Law]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Spring (object)|Spring]], [[Inclined Plane (object)|Inclined Plane]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1osqnovsWDLFk05CkkMxZWImTMZdX-ouE/view)
+**Answer:** **1) F_R = −mg sin α for x ≥ ℓ₀ (block detached); F_R = k(ℓ₀ − x) − mg sin α for x < ℓ₀; it vanishes at x₀ = ℓ₀ − (mg/k) sin α = 26.73 cm · 2) x₁ = x₀ = 26.73 cm · 3) U(x) = mgx sin α for x ≥ ℓ₀, U(x) = ½k(ℓ₀ − x)² + mgx sin α for x < ℓ₀; E_k = mg(x_A − x) sin α for x ≥ ℓ₀, E_k = mg(x_A − x) sin α − ½k(ℓ₀ − x)² for x < ℓ₀ · 4) x₂ = 10.2 cm · 5) tan 30° = 0.58 > µ_s = 0.56, so it slides; x₃ = 24.6 cm · 6) E(x) = mg[µ_d cos α(x − x_A) + x_A sin α] · 7) x₄ = ℓ₀ − (mg/k)(sin α − µ_d cos α) = 29.7 cm · 8) at x₃ |A_s| = 0.65 N < µ_s mg cos α = 0.951 N: it stops at x₅ = x₃ = 24.6 cm**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1SAia3L9MOqLCZaPu73Fs-jNqYQiQkPyi/view)

@@ -337,4 +337,8 @@ Devise a procedure to obtain these values. Report the expressions and/or equatio
 ![[_attachments/problema sperimentale 1/problema sperimentale 1_p3_f4.png]]
 <!--fig:end-->
 
+**Topic:** [[Wave Optics]], [[Geometric Optics]], [[Oscillations & Waves]]
+**Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Superposition Principle (metodo)|Superposition Principle]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Error Propagation (competenza)|Error Propagation]]
+**Objects:** [[Lens (object)|Lens]], [[Mirror (object)|Mirror]], [[Screen (object)|Screen]]
 **Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1VkgraHGRh6Ftg6YtwX-S7vtwHjfz6s6Z/view)

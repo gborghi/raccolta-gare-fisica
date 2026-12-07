@@ -350,37 +350,31 @@ $$B =$$
 
 <div class="qlang-split" data-lang="it"></div>
 
-Considerare il movimento degli elettroni in un metallo in presenza di campi elettrici ($\vec{E}$) e magnetici ($\vec{B}$). A causa delle collisioni si verifica una forza di "retardo" sull'elettrone che è modellata da $m\vec{v}/\tau$ dove $m$ è la massa dell'elettrone, $\vec{v}$ la sua velocità e $\tau$ un tempo di collisione tipico. Prendete la grandezza della carica elettronica da $e$ (nota $e$ è positiva). Ignora la gravità.
+Si consideri il moto degli elettroni in un metallo in presenza di campi elettrici ($\vec{E}$) e magnetici ($\vec{B}$). A causa delle collisioni, sull'elettrone si genera una forza "retardante" modellata da $m\vec{v}/\tau$, dove $m$ è la massa dell'elettrone, $\vec{v}$ la sua velocità e $\tau$ un tempo tipico di collisione. Si assuma che il modulo della carica dell'elettrone sia $e$ (si noti che $e$ è positivo). Si trascuri la gravità.
 
 [ **1 + 2 + 2.5 + 3 + 2 + 1.5 = 12** ]
 
-a) Indicare l'equazione di movimento dell'elettrone.
+(a) Enunciare l'equazione del moto dell'elettrone.
 
-b) Considerate i casi $\vec{E} = 0$ e $\tau \to \infty$. Ottenere l'espressione per la frequenza angolare del ciclotrone $\omega_c$ e il suo valore numerico per il caso $B = 5.70$ T.
+(b) Si consideri il caso $\vec{E} = 0$ e $\tau \to \infty$. Si ricavi l'espressione della frequenza angolare di ciclotrone $\omega_c$ e il suo valore numerico per il caso $B = 5.70$ T.
 
-$$\omega_c =$$
-$$\text{Value of } \omega_c =$$
+$$\omega_c =$$ $$\text{Value of } \omega_c =$$
 
-c) Considerate il caso di $\vec{B} = 0$ e $\vec{E} = E\hat{i}$. Se $n$ è il numero di elettroni liberi (valenza) per unità di volume, si ottiene l'espressione per la conduttività $\sigma_0$ del campione. Ottenere anche il valore numerico della conduttività di Cu dato che $n = 8.45 \times 10^{28}\ \text{m}^{-3}$ e $\tau = 2.48 \times 10^{-14}$ s. Supponiamo stato di stabilità, cioè l'accelerazione si abbassa e si raggiunge la velocità terminale.
+(c) Si consideri il caso di $\vec{B} = 0$ e $\vec{E} = E\hat{i}$. Se $n$ è il numero di elettroni di valenza liberi per unità di volume, si ricavi l'espressione per la conduttività $\sigma_0$ del campione. Si ricavi inoltre il valore numerico della conduttività del rame, dato che $n = 8.45 \times 10^{28}\ \text{m}^{-3}$ e $\tau = 2.48 \times 10^{-14}$ s. Si assume uno stato stazionario, cioè l'accelerazione diminuisce fino a scomparire e si raggiunge la velocità terminale.
 
-$$\sigma_0 =$$
-$$\text{Value of } \sigma_0 =$$
+$$\sigma_0 =$$ $$\text{Value of } \sigma_0 =$$
 
-d) Considerare i casi $\vec{E} = E_y\hat{j} + E_z\hat{k}$ ($E_x = 0$) e $\vec{B} = B\hat{k}$. Assumere lo stato di stabilità e correlare $\{j_x, j_y, j_z\}$ a $\{E_x, E_y, E_z\}$. Qui $j$ sono le densità di corrente (corente per unità di superficie).
+(d) Si consideri il caso $\vec{E} = E_y\hat{j} + E_z\hat{k}$ ($E_x = 0$) e $\vec{B} = B\hat{k}$. Si assuma lo stato stazionario e si metta in relazione $\{j_x, j_y, j_z\}$ con $\{E_x, E_y, E_z\}$. Qui le $j$ sono le densità di corrente (corrente per unità di area).
 
-$$j_x = \sigma_{xy}E_y + \sigma_{xz}E_z$$
-$$j_y = \sigma_{yy}E_y + \sigma_{yz}E_z$$
-$$j_z = \sigma_{zy}E_y + \sigma_{zz}E_z$$
+$$j_x = \sigma_{xy}E_y + \sigma_{xz}E_z$$ $$j_y = \sigma_{yy}E_y + \sigma_{yz}E_z$$ $$j_z = \sigma_{zy}E_y + \sigma_{zz}E_z$$
 
-dove $\sigma_{ij}$ devono essere scritti in termini di $\sigma_0$, $\omega_c$ e $\tau$.
+dove gli $\sigma_{ij}$ devono essere espressi in termini di $\sigma_0$, $\omega_c$ e $\tau$.
 
-$$\sigma_{xy} = \qquad \sigma_{xz} =$$
-$$\sigma_{yy} = \qquad \sigma_{yz} =$$
-$$\sigma_{zy} = \qquad \sigma_{zz} =$$
+$$\sigma_{xy} = \qquad \sigma_{xz} =$$ $$\sigma_{yy} = \qquad \sigma_{yz} =$$ $$\sigma_{zy} = \qquad \sigma_{zz} =$$
 
-e) Sketch $j_x$ ($y$-asse) contro $B$ ($x$-asse).
+(e) Schizzo di $j_x$ (asse $y$) rispetto a $B$ (asse $x$).
 
-(f) Prendendo come esempio Cu, per quale valore del campo magnetico $j_x$ sarà il massimo?
+(f) Prendendo Cu come esempio, per quale valore del campo magnetico $j_x$ sarà massimo?
 
 $$B =$$
 
@@ -459,7 +453,7 @@ Condition on $\gamma$:
 
 <div class="qlang-split" data-lang="it"></div>
 
-Due blocchi, per esempio $B$ e $C$, ognuno di massa $m$ sono collegati da una molla leggera di forza costante $k$ e da una lunghezza naturale $L$. L'intero sistema si basa su una tavola senza attrito in modo tale che $x_B = 0$ e $x_C = L$, dove $x_B$ e $x_C$ sono rispettivamente le coordinate dei blocchi $B$ e $C$. Un altro blocco (chiamato $A$) di massa $M$, che viaggia a velocità $V_0$, si schianta di fronte al blocco $B$ in un istante $t = 0$ (vedi figura 1. (3)).
+Due blocchi, diciamo $B$ e $C$, ciascuno di massa $m$, sono collegati da una molla leggera con costante elastica $k$ e lunghezza a riposo $L$. L'intero sistema è appoggiato su un tavolo privo di attrito in modo tale che $x_B = 0$ e $x_C = L$, dove $x_B$ e $x_C$ sono le coordinate dei blocchi $B$ e $C$ rispettivamente. Un altro blocco (denominato $A$) di massa $M$, che si muove con velocità $V_0$, urta frontalmente il blocco $B$ in un istante $t = 0$ (vedi Fig. (3)).
 
 [ **3 + 2 + 2 + 3 = 10** ]
 
@@ -475,7 +469,7 @@ Due blocchi, per esempio $B$ e $C$, ognuno di massa $m$ sono collegati da una mo
 \node at (1.1,1.85) {$V_0$};
 % block B
 \draw (3.5,0) rectangle (4.6,1.0) node[midway] {$B$};
-% molla (a zig-zag)
+% spring (zig-zag)
 \draw (4.6,0.5) -- (4.8,0.5) -- (4.95,0.75) -- (5.25,0.25) -- (5.55,0.75) -- (5.85,0.25) -- (6.0,0.5) -- (6.2,0.5);
 % block C
 \draw (6.2,0) rectangle (7.3,1.0) node[midway] {$C$};
@@ -484,32 +478,27 @@ Due blocchi, per esempio $B$ e $C$, ognuno di massa $m$ sono collegati da una mo
 \end{document}
 ```
 
-(a) Ottenere le velocità dei blocchi $A$, $B$ e $C$ subito dopo la collisione a $t = 0$? Esprimere le velocità in termini di $V_0$ e $\gamma = m/M$. Supponiamo che la collisione sia elastica.
+(a) Determinare le velocità dei blocchi $A$, $B$ e $C$ subito dopo l'urto in $t = 0$? Esprimere le velocità in funzione di $V_0$ e $\gamma = m/M$. Si assuma che l'urto sia elastico.
 
-$$V_A =$$
-$$V_B =$$
-$$V_C =$$
+$$V_A =$$ $$V_B =$$ $$V_C =$$
 
-b) Disegnare diagrammi di corpo libero per i blocchi $B$ e $C$ dopo la collisione e annotare l'equazione di movimento.
+(b) Disegna i diagrammi del corpo libero per i blocchi $B$ e $C$ dopo la collisione e scrivi l'equazione del moto.
 
 Diagramma del corpo libero:
 
-Equazione di movimento:
+Equazione del moto:
 
-c) Per $t > 0$ le posizioni dei blocchi sono indicate da
+(c) Per $t > 0$, le posizioni dei blocchi sono determinate da
 
-$$x_B = \alpha t + \beta \sin(\omega t) \quad (1)$$
-$$x_C = L + \alpha t - \beta \sin(\omega t) \quad (2)$$
+$$x_B = \alpha t + \beta \sin(\omega t) \quad (1)$$ $$x_C = L + \alpha t - \beta \sin(\omega t) \quad (2)$$
 
-Trova $\omega$ in termini di $m$ e $k$. Esprimere $\alpha$ e $\beta$ in termini di $V_0$, $\gamma$ e $\omega$. (Per questa parte, ignorare il movimento del blocco A.)
+Trova $\omega$ in funzione di $m$ e $k$. Esprimi $\alpha$ e $\beta$ in funzione di $V_0$, $\gamma$ e $\omega$. (Per questa parte, ignora il moto del blocco A.)
 
-$$\omega =$$
-$$\alpha =$$
-$$\beta =$$
+$$\omega =$$ $$\alpha =$$ $$\beta =$$
 
-d) Ottenere la condizione di $\gamma$ tale che il blocco $A$ si schianti di nuovo con il blocco $B$ in un certo momento $t > 0$?
+(d) Si determini la condizione su $\gamma$ tale che il blocco $A$ urterà di nuovo il blocco $B$ in un certo istante $t > 0$?
 
-Condizione di $\gamma$:
+Condizione su $\gamma$:
 
 **Topic:** [[Conservation of Momentum]], [[Oscillations & Waves]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]

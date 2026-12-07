@@ -86,17 +86,17 @@ Si assuma che tutte le palline siano identiche, che nessuna abbia sbattuto sui b
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Biliardo interrotto**
+Interrupted Billiards
 
-Marco is playing pool. He hits a ball, which reaches a speed of $\vec v = 5\ \text{m s}^{-1}$; this hits others (partially anelastically), which in turn start to move and hit other balls. Marco's little sister walks by and naively takes a ball from the table. She tells Marco that the balls that are left on the table are 3 and they move:
+Marco is playing billiards. He strikes a ball, which reaches a speed of $\vec v = 5\ \text{m s}^{-1}$; this ball strikes other balls (in a partially inelastic manner), and those balls in turn begin to move and strike other balls. Marco's little sister passes by and, innocently, picks up a ball from the table. She tells Marco that there are 3 balls still on the table that are in motion:
 
-- with a speed of $2\ \text{m s}^{-1}$ and an angle of $43°$ with respect to $\vec v$;
-- with a speed of $0.5\ \text{m s}^{-1}$ and an angle of $187°$ with respect to $\vec v$;
-- with a speed of $1\ \text{m s}^{-1}$ and an angle of $321°$ with respect to $\vec v$.
+- with a speed of $2\ \text{m s}^{-1}$ and an angle of $43°$ relative to $\vec v$;
+- at a speed of $0.5\ \text{m s}^{-1}$ and at an angle of $187°$ relative to $\vec v$;
+- with a speed of $1\ \text{m s}^{-1}$ and an angle of $321°$ relative to $\vec v$.
 
-It assumes that all balls are identical, that none have hit the edges, that the angles are measured clockwise and that friction and rotational motion are negligible. Marco vuole calcolare la velocità $\vec u$ della pallina rubata dalla sorellina. If $u_\parallel$ and $u_\perp$ are the components of $\vec u$ parallel to and perpendicular to $\vec v$, what is $|u_\parallel| + |u_\perp|$? If what the little sister says is impossible, answer 0.
+Assume that all the balls are identical, that none of them has hit the edges, that the angles are measured counterclockwise, and that friction and rotational motion are negligible. Marco wants to calculate the velocity $\vec u$ of the ball stolen from his little sister. If $u_\parallel$ and $u_\perp$ are the components of $\vec u$ parallel to and perpendicular to $\vec v$, what is the value of $|u_\parallel| + |u_\perp|$? If what the little sister says is impossible, answer 0.
 
-*Unità di misura:* m/s. *Precisione richiesta:* $0.5\%$.
+*Unit of measurement:* m/s. *Required precision:* $0.5\%$.
 
 **Topic:** [[Conservation of Momentum]], [[Newtonian Mechanics]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -122,7 +122,7 @@ Consideriamo una bottiglietta rigida alla temperatura di $300\ \text{K}$, il cui
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1R77cF9qrSKliTk4sHoW7OD5zPAH9H9ix/view)
 **Risposta:** **0.52490** · [Soluzioni (PDF)](https://drive.google.com/file/d/1UVtLo-tuBRb0CbEDf1ZlsnHMmQ7wY2hV/view)
 
@@ -138,7 +138,7 @@ Consider a bottle rigid at $300\ \text{K}$, the volume of which is occupied for 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1R77cF9qrSKliTk4sHoW7OD5zPAH9H9ix/view)
 **Answer:** **0.52490** · [Soluzioni (PDF)](https://drive.google.com/file/d/1UVtLo-tuBRb0CbEDf1ZlsnHMmQ7wY2hV/view)
 
@@ -159,7 +159,7 @@ Un secchio cilindrico, con area di base pari ad $A$, è riempito di acqua fino a
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Differential Equations (metodo)|Differential Equations]], [[Calculus-Integration (metodo)|Calculus-Integration]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1R77cF9qrSKliTk4sHoW7OD5zPAH9H9ix/view)
 **Risposta:** **169.44300 s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1UVtLo-tuBRb0CbEDf1ZlsnHMmQ7wY2hV/view)
 
@@ -175,7 +175,7 @@ A cylindrical bucket with a base area of $A$ shall be filled with water up to an
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Differential Equations (metodo)|Differential Equations]], [[Calculus-Integration (metodo)|Calculus-Integration]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1R77cF9qrSKliTk4sHoW7OD5zPAH9H9ix/view)
 **Answer:** **169.44300 s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1UVtLo-tuBRb0CbEDf1ZlsnHMmQ7wY2hV/view)
 
@@ -220,6 +220,10 @@ A hollow cylinder, of radius $r = 10\ \text{cm}$, rolls without slipping on a fi
 *hollow cylinder on fixed semicylinder, angle θ*
 <!--fig:end-->
 
+**Topic:** [[Rotational Dynamics]], [[Conservation of Energy]]
+**Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Cylinder (object)|Cylinder]]
 **Answer:** **1.04720 rad** · [Soluzioni (PDF)](https://drive.google.com/file/d/1UVtLo-tuBRb0CbEDf1ZlsnHMmQ7wY2hV/view)
 
 

@@ -47,27 +47,26 @@ $$p_0 = p_1 + p_2 = \frac{(n_1 + n_2) R T_0}{V} = \frac{(n_1 + n_2)\, p_{\text{O
 
 <div class="qlang-split" data-lang="en"></div>
 
-PROBLEM no. 1 – Ozone dissociation energy
+Problem No. 1 – Ozone Dissociation Energy
 
-Question no. 1.
+Question No. 1.
 
-In the two compartments there are
-$$n_1 = \frac{32\ \text{g}}{32\ \text{g mol}^{-1}} = 1\ \text{mol}$$ of oxygen and
-$$n_2 = \frac{4\ \text{g}}{48\ \text{g mol}^{-1}} = \frac{1}{12}\ \text{mol}$$ of ozone.
+In the two compartments, there are $$n_1 = \frac{32\ \text{g}}{32\ \text{g mol}^{-1}} = 1\ \text{mol}$$ of oxygen and $$n_2 = \frac{4\ \text{g}}{48\ \text{g mol}^{-1}} = \frac{1}{12}\ \text{mol}$$ of ozone.
 
-The temperature is
-$$T_0 = \frac{p_{\text{O}_2} V_{\text{O}_2}}{n_1 R} = \frac{(1.015\times10^5\ \text{N m}^{-2})(0.0230\ \text{m}^3)}{(1\ \text{mol})(8.31\ \text{J K}^{-1}\text{mol}^{-1})} = 281\ \text{K}$$
+The temperature is $$T_0 = \frac{p_{\text{O}_2} V_{\text{O}_2}}{n_1 R} = \frac{(1.015\times10^5\ \text{N m}^{-2})(0.0230\ \text{m}^3)}{(1\ \text{mol})(8.31\ \text{J K}^{-1}\text{mol}^{-1})} = 281\ \text{K}$$
 
-The volume of the second compartment is
-$$V_{\text{O}_3} = \frac{n_2 R T_0}{p_{\text{O}_3}} = \frac{n_2\, p_{\text{O}_2}}{n_1\, p_{\text{O}_3}} V_{\text{O}_2} = 2\ \text{dm}^3$$
+The volume of the second compartment is $$V_{\text{O}_3} = \frac{n_2 R T_0}{p_{\text{O}_3}} = \frac{n_2\, p_{\text{O}_2}}{n_1\, p_{\text{O}_3}} V_{\text{O}_2} = 2\ \text{dm}^3$$
 
-Once the two compartments are put in communication, the volume of the mixture is
-$$V = V_{\text{O}_2} + V_{\text{O}_3} = \frac{n_1\, p_{\text{O}_3} + n_2\, p_{\text{O}_2}}{n_1\, p_{\text{O}_3}} V_{\text{O}_2} = 25\ \text{dm}^3$$
+With the two compartments connected, the volume of the mixture is $$V = V_{\text{O}_2} + V_{\text{O}_3} = \frac{n_1\, p_{\text{O}_3} + n_2\, p_{\text{O}_2}}{n_1\, p_{\text{O}_3}} V_{\text{O}_2} = 25\ \text{dm}^3$$.
 
-According to Dalton's law, the pressure of the gas mixture is equal to the sum of the partial pressures:
-$$p_0 = p_1 + p_2 = \frac{(n_1 + n_2) R T_0}{V} = \frac{(n_1 + n_2)\, p_{\text{O}_3} p_{\text{O}_2}}{n_1\, p_{\text{O}_3} + n_2\, p_{\text{O}_2}} = 1.012\times10^5\ \text{N m}^{-2}$$
+According to Dalton's law, the pressure of the gas mixture is equal to the sum of the partial pressures: $$p_0 = p_1 + p_2 = \frac{(n_1 + n_2) R T_0}{V} = \frac{(n_1 + n_2)\, p_{\text{O}_3} p_{\text{O}_2}}{n_1\, p_{\text{O}_3} + n_2\, p_{\text{O}_2}} = 1.012\times10^5\ \text{N m}^{-2}$$
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Nwgjy1B4t0gfmzcSOomNqmnnaiRSRXtb/view)
+**Topic:** [[Thermodynamics]], [[Kinetic Theory]]
+**Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Gas (object)|Gas]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1Nwgjy1B4t0gfmzcSOomNqmnnaiRSRXtb/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Nwgjy1B4t0gfmzcSOomNqmnnaiRSRXtb/view)
 
 
 
@@ -111,25 +110,17 @@ e quindi $1.40\times10^5\ \text{J mol}^{-1}$.
 
 Question No. 2.
 
-The energy of the gas system, except for an arbitrary constant, at the beginning of the process is
-$$U_0 = n(C_v)_{\text{O}_2} T_0 + \frac{1}{12} n(C_v)_{\text{O}_3} T_0 = \frac{67}{24} R T_0 = \frac{67}{26} p_0 V_0$$
-where $n = 1\ \text{mol}$ and $T_0$ is the initial temperature inside the cylinder; $(C_v)_{\text{O}_2} = 5/2\,R$ and $(C_v)_{\text{O}_3} = 7/2\,R$ are taken into account.
+The energy of the gaseous system, up to an arbitrary constant, at the beginning of the process is $$U_0 = n(C_v)_{\text{O}_2} T_0 + \frac{1}{12} n(C_v)_{\text{O}_3} T_0 = \frac{67}{24} R T_0 = \frac{67}{26} p_0 V_0$$, where $n = 1\ \text{mol}$ and $T_0$ is the initial temperature inside the cylinder; account has been taken of the fact that $(C_v)_{\text{O}_2} = 5/2\,R$ and $(C_v)_{\text{O}_3} = 7/2\,R$.
 
-At the end of the process, after the reaction $2\text{O}_3 \to 3\text{O}_2$, at temperature $T_1$, the internal energy is:
-$$U_1 = \left(1 + \frac{3}{2}\frac{1}{12}\right) n(C_v)_{\text{O}_2} T_1 = \frac{45}{16} R T_1$$
+At the end of the process, after the reaction $2\text{O}_3 \to 3\text{O}_2$, at temperature $T_1$, the internal energy is: $$U_1 = \left(1 + \frac{3}{2}\frac{1}{12}\right) n(C_v)_{\text{O}_2} T_1 = \frac{45}{16} R T_1$$
 
-The initial temperature is known, while the final temperature $T_1$ remains to be expressed in terms of known quantities. The ideal gas equation implies, in the final situation, that the
-$$T_1 = \frac{8}{9}\frac{p_0 V_1}{R} = 631\ \text{K} \quad\Rightarrow\quad U_1 = \frac{5}{2} p_0 V_1$$
+The initial temperature is known, whereas the final temperature $T_1$ still has to be expressed in terms of known quantities. The ideal gas equation implies, in the final situation $$T_1 = \frac{8}{9}\frac{p_0 V_1}{R} = 631\ \text{K} \quad\Rightarrow\quad U_1 = \frac{5}{2} p_0 V_1$$
 
-As the volume has increased, the work done by the system is
-$$W = p_0(V_1 - V_0) \quad\text{con}\quad V_1 = V_0 + \Delta V = (25 + 33.6)\ \text{dm}^3 = 58.6\ \text{dm}^3.$$
+Since the volume has increased, the work done by the system is $$W = p_0(V_1 - V_0) \quad\text{con}\quad V_1 = V_0 + \Delta V = (25 + 33.6)\ \text{dm}^3 = 58.6\ \text{dm}^3.$$
 
-The energy developed (or absorbed) in the reaction is
-$$Q = U_1 - U_0 + W$$
+The energy developed (or absorbed) in the reaction is $$Q = U_1 - U_0 + W$$
 
-The reaction is therefore exothermic and the energy developed in the reaction is
-$$Q = \frac{45}{16} R T_1 - \frac{67}{44} R T_0 + p_0(V_1 - V_0) = p_0\left(\frac{7}{2} V_1 - \frac{93}{26} V_0\right) = 1.170\times10^4\ \text{J}$$
-and then $1.40\times10^5\ \text{J mol}^{-1}$.
+The reaction is therefore exothermic, and the energy released in the reaction is $$Q = \frac{45}{16} R T_1 - \frac{67}{44} R T_0 + p_0(V_1 - V_0) = p_0\left(\frac{7}{2} V_1 - \frac{93}{26} V_0\right) = 1.170\times10^4\ \text{J}$$ and therefore $1.40\times10^5\ \text{J mol}^{-1}$.
 
 **Topic:** [[Thermodynamics]], [[Conservation of Energy]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -172,17 +163,13 @@ Dunque la dissociazione dell’ozono è endotermica, avviene cioè con assorbime
 
 Question No. 3.
 
-Because atomic oxygen recombines into $\text{O}_2$, for each ozone molecule that dissociates, the recombining energy $\epsilon_D/2$ is developed.
+Since atomic oxygen recombines into $\text{O}_2$, for each ozone molecule that dissociates, the recombination energy $\epsilon_D/2$ is released.
 
-Indicating with $x$ the energy developed in the dissociation of an ozone molecule, it can be written
-$$Q = \frac{1}{12} N_A \left(\frac{\epsilon_D}{2} + x\right)$$
-And then
-$$x = \frac{12Q}{N_A} - \frac{\epsilon_D}{2}.$$
+Denoting by $x$ the energy released in the dissociation of an ozone molecule, one can write $$Q = \frac{1}{12} N_A \left(\frac{\epsilon_D}{2} + x\right)$$ and hence $$x = \frac{12Q}{N_A} - \frac{\epsilon_D}{2}.$$
 
-I take into account the previous expression for $Q$
-$$x = \frac{12}{N_A} p_0 \left(\frac{7}{2} V_1 - \frac{93}{26} V_0\right) - \frac{\epsilon_D}{2} = -1.74\times10^{-19}\ \text{J}.$$
+Taking into account the previous expression for $Q$ $$x = \frac{12}{N_A} p_0 \left(\frac{7}{2} V_1 - \frac{93}{26} V_0\right) - \frac{\epsilon_D}{2} = -1.74\times10^{-19}\ \text{J}.$$
 
-So the dissociation of ozone is endothermic, that is, it happens with energy absorption.
+Thus, the dissociation of ozone is endothermic—that is, it occurs with the absorption of energy.
 
 **Topic:** [[Thermodynamics]], [[Modern-Quantum Physics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Conservation Laws (metodo)|Conservation Laws]]
@@ -218,16 +205,20 @@ $$mg\mu_d x_0 = \frac{1}{2} k x_0^2 \quad\Rightarrow\quad x_0 = \frac{2mg\mu_d}{
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Problem no. 2 – Dragging by friction**
+Problem No. 2 – Frictional Drag
 
-We will refer the motion of the block to the ground.
+We will report the motion of the block relative to the ground.
 
-**Question no. 1.**
+Question No. 1.
 
-The block is subject to a horizontal force $F_a = mg\mu_d$. The displacement $x_0$ of the block ceases when the work done by $F_a$ equals the potential energy stored in the spring:
-$$mg\mu_d x_0 = \frac{1}{2} k x_0^2 \quad\Rightarrow\quad x_0 = \frac{2mg\mu_d}{k} = 0.42\ \text{m}$$
+The block is subject to a horizontal force $F_a = mg\mu_d$. The displacement $x_0$ of the block ceases when the work done by $F_a$ equals the potential energy stored in the spring: $$mg\mu_d x_0 = \frac{1}{2} k x_0^2 \quad\Rightarrow\quad x_0 = \frac{2mg\mu_d}{k} = 0.42\ \text{m}$$
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Nwgjy1B4t0gfmzcSOomNqmnnaiRSRXtb/view)
+**Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Hooke's Law (metodo)|Hooke's Law]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Block (object)|Block]], [[Spring (object)|Spring]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Nwgjy1B4t0gfmzcSOomNqmnnaiRSRXtb/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Nwgjy1B4t0gfmzcSOomNqmnnaiRSRXtb/view)
 
 
 
@@ -268,22 +259,15 @@ Questa relazione è caratteristica dei moti armonici, con posizione di equilibri
 
 Question No. 2.
 
-If the speed of the tape is such that it is always possible to crawle, the force $F_a$ acting on the block due to dynamic friction will be a constant force and above all will always be directed in the same direction (that of the motion of the tape). The situation is therefore indistinguishable from that of a mass suspended at a spring under the action of gravitational force (which in this case is represented by the force $F_a$). The motion will therefore be harmonious around the point M, of static mass equilibrium. The position of this point is
-$$x_M = \frac{mg\mu_d}{k}$$
+If the belt speed is such that a slipping condition always prevails, the force $F_a$ acting on the block, due to dynamic friction, will be a constant force and, above all, will always be directed in the same sense (that of the motion of the strip). The situation is therefore indistinguishable from that of a mass suspended from a spring under the action of gravitational force (which in this case is represented by the force $F_a$). The motion will therefore be harmonic about point M, the static equilibrium point of the mass. The position of this point is $$x_M = \frac{mg\mu_d}{k}$$
 
-The period is
-$$T = 2\pi\sqrt{\frac{m}{k}} = 1.69\ \text{s}$$
-and the width, since the starting position is $x = 0$, shall be
-$$A = \frac{mg\mu_d}{k} = 0.21\ \text{m}.$$
+The period is $$T = 2\pi\sqrt{\frac{m}{k}} = 1.69\ \text{s}$$, and the amplitude, since the initial position is $x = 0$, will be $$A = \frac{mg\mu_d}{k} = 0.21\ \text{m}.$$.
 
-Alternative, more formal
+ALTERNATIVE, more formal
 
-The total force of the agent on the block, for a general displacement $x$ from the initial position, is
-$$F = F_a - kx = mg\mu_d - kx$$
-whereby
-$$ma = m\frac{d^2 x}{dt^2} = -kx + mg\mu_d = -k\left(x - \frac{mg\mu_d}{k}\right)$$
+The total force acting on the block, for a generic displacement $x$ from the initial position, is $$F = F_a - kx = mg\mu_d - kx$$, hence $$ma = m\frac{d^2 x}{dt^2} = -kx + mg\mu_d = -k\left(x - \frac{mg\mu_d}{k}\right)$$
 
-This ratio is characteristic of harmonic motions, with a position of equilibrium $x_M = mg\mu_d/k$ from the initial position, as we have already said.
+This relationship is characteristic of harmonic motions, with the equilibrium position at a distance of $x_M = mg\mu_d/k$ from the initial position, as we had already said.
 
 **Topic:** [[Newtonian Mechanics]], [[Oscillations & Waves]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Differential Equations (metodo)|Differential Equations]]
@@ -423,28 +407,20 @@ $$A_1 = \sqrt{\frac{(\mu_s - \mu_d)^2 m^2 g^2}{k^2} + \frac{mv^2}{k}} = 0.19\ \t
 
 Question No. 5.
 
-The Q point is such that
-$$k x_Q = \mu_s mg \quad\Rightarrow\quad x_Q = \frac{\mu_s mg}{k} = 0.35\ \text{m}$$
+Point Q is such that $$k x_Q = \mu_s mg \quad\Rightarrow\quad x_Q = \frac{\mu_s mg}{k} = 0.35\ \text{m}$$
 
-The point P is the symmetrical of Q with respect to M.
+Point P is the reflection of Q with respect to M.
 
-Immediately after detachment the block continues to move towards the side of the tape until the work done by the friction force, adding to the kinetic energy possessed at the time of detachment, equals the potential energy increase of the spring. Indicating with $x_F$ the position of a stop point:
-$$\mu_d mg (x_F - x_Q) + \frac{1}{2} mv^2 = \frac{1}{2} k(x_F^2 - x_Q^2)$$
-from which
-$$\frac{1}{2} k x_F^2 - \mu_d mg x_F + \left(\mu_d mg x_Q - \frac{1}{2} k x_Q^2 - \frac{1}{2} mv^2\right) = 0$$
-and, taking into account the expression $x_Q$,
-$$\frac{1}{2} k x_F^2 - \mu_d mg x_F + \left(\frac{\mu_d \mu_s m^2 g^2}{k} - \frac{\mu_s^2 m^2 g^2}{2k} - \frac{1}{2} mv^2\right) = 0$$
+Immediately after detachment, the block continues to move in the direction of the belt until the work done by the frictional force, when added to the kinetic energy possessed at the moment of detachment, equals the increase in the spring's potential energy. Letting $x_F$ denote the position of a stopping point: $$\mu_d mg (x_F - x_Q) + \frac{1}{2} mv^2 = \frac{1}{2} k(x_F^2 - x_Q^2)$$ from which $$\frac{1}{2} k x_F^2 - \mu_d mg x_F + \left(\mu_d mg x_Q - \frac{1}{2} k x_Q^2 - \frac{1}{2} mv^2\right) = 0$$ and, taking into account the expression for $x_Q$, $$\frac{1}{2} k x_F^2 - \mu_d mg x_F + \left(\frac{\mu_d \mu_s m^2 g^2}{k} - \frac{\mu_s^2 m^2 g^2}{2k} - \frac{1}{2} mv^2\right) = 0$$
 
-Solving the equation in $x_F$:
-$$x_F = \frac{\mu_d mg}{k} \pm \sqrt{\frac{(\mu_s - \mu_d)^2 m^2 g^2}{k^2} + \frac{mv^2}{k}}$$
+Solving the equation in $x_F$: $$x_F = \frac{\mu_d mg}{k} \pm \sqrt{\frac{(\mu_s - \mu_d)^2 m^2 g^2}{k^2} + \frac{mv^2}{k}}$$
 
-The two values found represent the position of the block at the R, S ends of the oscillation and confirm the predictions made in point 4).
+The two values found represent the position of the block at the extremes R and S of the oscillation, and confirm the predictions made in point 4).
 
-The width is therefore:
-$$A_1 = \sqrt{\frac{(\mu_s - \mu_d)^2 m^2 g^2}{k^2} + \frac{mv^2}{k}} = 0.19\ \text{m}$$
+The amplitude is therefore: $$A_1 = \sqrt{\frac{(\mu_s - \mu_d)^2 m^2 g^2}{k^2} + \frac{mv^2}{k}} = 0.19\ \text{m}$$
 
 <!--fig:start-->
-The position of the block according to the time
+**p.5** — Position of the block as a function of time
 ![[_attachments/NAZ94SOL/NAZ94SOL_p5_f1.png]]
 <!--fig:end-->
 
@@ -494,26 +470,29 @@ nella parte di tipo p della giunzione.
 
 <div class="qlang-split" data-lang="en"></div>
 
-PROBLEM no. 3 – n-p junction
+Problem No. 3 – n-p Junction
 
-Question no. 1.
+Question No. 1.
 
-Place the origin of a reference system on the junction and denote by $\ell_+$ the width of the depletion region in the n-type part of the junction and by $\ell_-$ the width in the p-type part. Then $\ell_+ + \ell_- = \ell_0$.
+Place the origin of a reference system at the junction, denote by $\ell_+$ the extent of the depletion region in the n-type part of the junction and by $\ell_-$ the extent in the p-type part. Then $\ell_+ + \ell_- = \ell_0$.
 
-In the steady state the electric current flowing in the semiconductor is zero. In this condition the electric field is also zero in the region where there are free charges, that is, outside the depletion region.
+In a steady-state situation, the electric current flowing through the semiconductor is zero. Under this condition, the electric field in the region where free charges are present—that is, outside the depletion region—is also zero.
 
-Since the depletion region is characterized by a transverse dimension $d$ much larger than the width $\ell_0$, one may assume that inside it the electric field is directed parallel to the longitudinal axis of the semiconductor sample.
+Since the depletion region is characterized by a transverse dimension $d$ that is much greater than the width $\ell_0$, it can be assumed that, within the region, the electric field is directed parallel to the longitudinal axis of the semiconductor sample.
 
-Setting $E(-\ell_+) = E(\ell_-) = 0$ and applying Gauss's theorem one obtains
-$$E(x) = \frac{qn_+}{\epsilon}(\ell_+ + x) = \frac{qn_-}{\epsilon}\left(\ell_- + \frac{\ell_-}{\ell_+} x\right)$$ in the n-type part of the junction and
-$$E(x) = \frac{qn_-}{\epsilon}(\ell_- - x)$$ in the p-type part of the junction.
+By setting $E(-\ell_+) = E(\ell_-) = 0$ and applying Gauss's theorem, one obtains $$E(x) = \frac{qn_+}{\epsilon}(\ell_+ + x) = \frac{qn_-}{\epsilon}\left(\ell_- + \frac{\ell_-}{\ell_+} x\right)$$ in the n-type part of the junction and $$E(x) = \frac{qn_-}{\epsilon}(\ell_- - x)$$ in the p-type part of the junction.
 
 <!--fig:start-->
 **p.6** — Electric field in the n-p junction
 ![[_attachments/NAZ94SOL/NAZ94SOL_p6_f2.png]]
 <!--fig:end-->
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Nwgjy1B4t0gfmzcSOomNqmnnaiRSRXtb/view)
+**Topic:** [[Electrostatics]], [[Modern-Quantum Physics]]
+**Metodi:** [[Gauss's Law (metodo)|Gauss's Law]], [[Electric Potential Method (metodo)|Electric Potential Method]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1Nwgjy1B4t0gfmzcSOomNqmnnaiRSRXtb/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Nwgjy1B4t0gfmzcSOomNqmnnaiRSRXtb/view)
 
 
 
@@ -552,20 +531,13 @@ $$V_g(0) = \frac{qn_-}{2\epsilon}\ell_0^2 = 0.56\ \text{V}$$
 
 Question No. 2.
 
-By assigning $V_g(\ell_-) = 0$, the electric potential at a distance $x$ from the junction can be determined as the area between the curve and the axis of the axis in the electric field graph depending on the distance. He 's getting rich .
-$$V_g(x) = \frac{qn_-}{2\epsilon}(\ell_- - x)^2$$
-for positive values of $x$ and
-$$V_g(x) = \frac{qn_-}{2\epsilon}\ell_-^2 + \frac{qn_+}{2\epsilon}\ell_+^2 - \frac{qn_+}{2\epsilon}(\ell_+ + x)^2 = \frac{qn_-}{2\epsilon}\ell_-^2 - \frac{qn_+}{2\epsilon}(x^2 + 2\ell_+ x)$$
-for negative values of $x$. The potential difference in the junction shall assume a maximum value for $x = -\ell_+$.
+By assigning $V_g(\ell_-) = 0$, the electric potential at a distance $x$ from the junction can be determined as the area between the curve and the horizontal axis in the graph of the electric field as a function of distance. $$V_g(x) = \frac{qn_-}{2\epsilon}(\ell_- - x)^2$$ is obtained for positive values of $x$, and $$V_g(x) = \frac{qn_-}{2\epsilon}\ell_-^2 + \frac{qn_+}{2\epsilon}\ell_+^2 - \frac{qn_+}{2\epsilon}(\ell_+ + x)^2 = \frac{qn_-}{2\epsilon}\ell_-^2 - \frac{qn_+}{2\epsilon}(x^2 + 2\ell_+ x)$$ for negative values of $x$. The potential difference at the junction will attain its maximum value for $x = -\ell_+$.
 
-Considering that the sample is overall neutral and with the values of the load densities of the problem, we have
-$$\ell_+ = \ell_- \frac{n_-}{n_+} = 0.035\,\ell_- \lll \ell_-$$
+Considering that the sample is overall neutral and has the charge density values from the problem, we have $$\ell_+ = \ell_- \frac{n_-}{n_+} = 0.035\,\ell_- \lll \ell_-$$
 
-The operation can be performed, so the approximation
-$$\ell_- \approx \ell_- + \ell_+ = \ell_0 = 0.5\ \mu\text{m} \quad\text{e}\quad \ell_+ \approx 0$$
+Operation is possible; therefore, the approximation $$\ell_- \approx \ell_- + \ell_+ = \ell_0 = 0.5\ \mu\text{m} \quad\text{e}\quad \ell_+ \approx 0$$
 
-In this case, the maximum value of the potential difference shall be $x = 0$
-$$V_g(0) = \frac{qn_-}{2\epsilon}\ell_0^2 = 0.56\ \text{V}$$
+Under such conditions, the maximum value of the potential difference will occur for $x = 0$ $$V_g(0) = \frac{qn_-}{2\epsilon}\ell_0^2 = 0.56\ \text{V}$$
 
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Gauss's Law (metodo)|Gauss's Law]], [[Electric Potential Method (metodo)|Electric Potential Method]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
@@ -693,15 +665,18 @@ $$\operatorname{sen} \alpha_e = \operatorname{sen} \alpha_i \frac{n_i}{n_e}$$
 
 <div class="qlang-split" data-lang="en"></div>
 
-PROBLEM no. 4 – Mirage
+Problem No. 4 – Mirage
 
-Question no. 1.
+Question No. 1.
 
-By dividing the atmosphere into thin homogeneous horizontal layers and repeatedly applying the law of refraction, we have
-$$n_i \operatorname{sen} \alpha_i = n_1 \operatorname{sen} \alpha_1 = n_2 \operatorname{sen} \alpha_2 = \ldots = n_e \operatorname{sen} \alpha_e$$ from which
-$$\operatorname{sen} \alpha_e = \operatorname{sen} \alpha_i \frac{n_i}{n_e}$$
+By dividing the atmosphere into thin homogeneous horizontal layers and repeatedly applying the law of refraction, one obtains $$n_i \operatorname{sen} \alpha_i = n_1 \operatorname{sen} \alpha_1 = n_2 \operatorname{sen} \alpha_2 = \ldots = n_e \operatorname{sen} \alpha_e$$, from which $$\operatorname{sen} \alpha_e = \operatorname{sen} \alpha_i \frac{n_i}{n_e}$$
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Nwgjy1B4t0gfmzcSOomNqmnnaiRSRXtb/view)
+**Topic:** [[Geometric Optics]]
+**Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]], [[Superposition Principle (metodo)|Superposition Principle]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1Nwgjy1B4t0gfmzcSOomNqmnnaiRSRXtb/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Nwgjy1B4t0gfmzcSOomNqmnnaiRSRXtb/view)
 
 
 
@@ -733,13 +708,9 @@ $$\nu = \frac{dn}{dT} = -k\frac{p A}{RT^2} = -\frac{n - 1}{T} = -\frac{0.00027}{
 
 Question No. 2.
 
-The perfect gas state law, in terms of density, is written
-$$\frac{p}{\rho} = \frac{RT}{A}$$
-(mean molecular weight $A$), where
-$$n - 1 = k\frac{p A}{RT} \quad\Rightarrow\quad \frac{k p A}{R} = (n - 1) T$$
+The equation of state of ideal gases, expressed in terms of density, is written as $$\frac{p}{\rho} = \frac{RT}{A}$$ (where $A$ is the average molecular weight), hence $$n - 1 = k\frac{p A}{RT} \quad\Rightarrow\quad \frac{k p A}{R} = (n - 1) T$$
 
-The heat coefficient of variation is
-$$\nu = \frac{dn}{dT} = -k\frac{p A}{RT^2} = -\frac{n - 1}{T} = -\frac{0.00027}{300} \approx -0.90\times10^{-6}\ \text{K}^{-1}$$
+The thermal variation coefficient is $$\nu = \frac{dn}{dT} = -k\frac{p A}{RT^2} = -\frac{n - 1}{T} = -\frac{0.00027}{300} \approx -0.90\times10^{-6}\ \text{K}^{-1}$$
 
 **Topic:** [[Thermodynamics]], [[Geometric Optics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
@@ -787,20 +758,14 @@ $$y'(0) = \left.\frac{2h_0}{d^2}(d - x)\right|_{x=0} = \frac{2h_0}{d} = \frac{h_
 
 Question No. 3.
 
-Consider the radius coming from the farthest point of the visible part of the road: it describes a tangent parabola to the road plane at a point $d$ from the observer.
+Consider the ray that originates from the farthest point of the visible part of the road: it describes a parabola that is tangent to the road plane at a point a distance $d$ from the observer.
 
-The parabola equation is $y = a(d - x)^2$ and for the condition $y(0) = h_0$ we have
-$$y(x) = \frac{h_0}{d^2}(d - x)^2$$
+The equation of the parabola is $y = a(d - x)^2$, and for the condition $y(0) = h_0$, we have $$y(x) = \frac{h_0}{d^2}(d - x)^2$$.
 
-The distance $d$ appears when driving in a position $d_0$ such that
-$$\frac{d_0}{h_0} = \operatorname{tg} \alpha$$
-being
-$$\frac{1}{\operatorname{tg}\alpha} = y'(0)$$
-whereby
-$$y'(0) = \left.\frac{2h_0}{d^2}(d - x)\right|_{x=0} = \frac{2h_0}{d} = \frac{h_0}{d_0} \quad\Rightarrow\quad d = 2d_0 = 400\ \text{m}$$
+The point at distance $d$ instead appears when driving in position $d_0$ such that $$\frac{d_0}{h_0} = \operatorname{tg} \alpha$$ being $$\frac{1}{\operatorname{tg}\alpha} = y'(0)$$, whereby $$y'(0) = \left.\frac{2h_0}{d^2}(d - x)\right|_{x=0} = \frac{2h_0}{d} = \frac{h_0}{d_0} \quad\Rightarrow\quad d = 2d_0 = 400\ \text{m}$$
 
 <!--fig:start-->
-The light beam shall be measured in the direction of the beam.
+**p.8** — Parabolic trajectory of the light ray
 ![[_attachments/NAZ94SOL/NAZ94SOL_p8_f3.png]]
 <!--fig:end-->
 
@@ -836,13 +801,16 @@ $$n(h_0) = n_0\left(1 + \frac{1}{2}\frac{h_0^2}{d_0^2}\right)$$
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem no. 4.
+Question No. 4.
 
-On the ground $\alpha_0 = \pi/2$ and therefore
-$$n(h_0) = n_0/\operatorname{sen} \alpha = n_0\frac{\sqrt{d_0^2 + h_0^2}}{d_0}$$ which, using the condition $h_0 \ll d_0$, can be approximated by
-$$n(h_0) = n_0\left(1 + \frac{1}{2}\frac{h_0^2}{d_0^2}\right)$$
+To the ground $\alpha_0 = \pi/2$ and thus $$n(h_0) = n_0/\operatorname{sen} \alpha = n_0\frac{\sqrt{d_0^2 + h_0^2}}{d_0}$$, which, by exploiting the condition $h_0 \ll d_0$, can be approximated by $$n(h_0) = n_0\left(1 + \frac{1}{2}\frac{h_0^2}{d_0^2}\right)$$
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Nwgjy1B4t0gfmzcSOomNqmnnaiRSRXtb/view)
+**Topic:** [[Geometric Optics]]
+**Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1Nwgjy1B4t0gfmzcSOomNqmnnaiRSRXtb/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Nwgjy1B4t0gfmzcSOomNqmnnaiRSRXtb/view)
 
 
 
@@ -878,16 +846,17 @@ fax: 041–5840462
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem no. 5.
+Question No. 5.
 
-Combining the relations
-$$n(T) = n(T_0) (1 + \nu \Delta T) \quad\text{e}\quad T(h) = T(0) + \theta h$$ we have, for $h = h_0$,
-$$n(h_0) = n_0 (1 + \nu\theta h_0)$$
+By combining the relations $$n(T) = n(T_0) (1 + \nu \Delta T) \quad\text{e}\quad T(h) = T(0) + \theta h$$, for $h = h_0$, one obtains $$n(h_0) = n_0 (1 + \nu\theta h_0)$$
 
-Equating this expression with the one found in point 4., one immediately obtains
-$$\frac{1}{2}\frac{h_0^2}{d_0^2} = \nu\theta h_0 \quad\Rightarrow\quad \theta = \frac{h_0}{2\nu d_0^2} = 19.4\ \text{K m}^{-1}.$$
+By equating this expression with the one found in point 4, $$\frac{1}{2}\frac{h_0^2}{d_0^2} = \nu\theta h_0 \quad\Rightarrow\quad \theta = \frac{h_0}{2\nu d_0^2} = 19.4\ \text{K m}^{-1}.$$ is obtained immediately.
 
-Material produced by the Group
-PROGETTO OLIMPIADI c/o Liceo Scientifico G. Bruno via Baglioni 26, 30173 Venezia Mestre fax: 041–5840462
+Material produced by the PROGETTO OLIMPIADI Group at Liceo Scientifico G. Bruno, via Baglioni 26, 30173 Venezia Mestre, fax: 041–5840462
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Nwgjy1B4t0gfmzcSOomNqmnnaiRSRXtb/view)
+**Topic:** [[Geometric Optics]], [[Thermodynamics]]
+**Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1Nwgjy1B4t0gfmzcSOomNqmnnaiRSRXtb/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Nwgjy1B4t0gfmzcSOomNqmnnaiRSRXtb/view)

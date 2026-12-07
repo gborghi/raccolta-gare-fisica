@@ -77,7 +77,7 @@ Some Physical Constants ($\star$)
 |  |  | $=9.38\times10^2$ | $\text{MeV } c^{-2}$ |
 | Planck constant | $h$ | $6.63\times10^{-34}$ | J s |
 | Universal gas constant | $R$ | $8.31$ | $\text{J mol}^{-1}\,\text{K}^{-1}$ |
-| Avogadro number | $N$ | $6.02\times10^{23}$ | $\text{mol}^{-1}$ |
+| Avogadro's number | $N$ | $6.02\times10^{23}$ | $\text{mol}^{-1}$ |
 | Boltzmann constant | $k$ | $1.381\times10^{-23}$ | $\text{J K}^{-1}$ |
 | Faraday constant | $F$ | $9.65\times10^4$ | $\text{C mol}^{-1}$ |
 | Stefan–Boltzmann constant | $\sigma$ | $5.67\times10^{-8}$ | $\text{W m}^{-2}\,\text{K}^{-4}$ |
@@ -85,20 +85,25 @@ Some Physical Constants ($\star$)
 | Standard acceleration of gravity | $g_0$ | $9.81$ | $\text{m s}^{-2}$ |
 | Standard atmospheric pressure | $p_0$ | $1.013\times10^5$ | Pa |
 | Standard temperature ($0\ ^\circ\text{C}$) | $T_0$ | $273$ | K |
-| Molar volume of an ideal gas at standard conditions ($p_0$, $T_0$) | $V_m$ | $2.24\times10^{-2}$ | $\text{m}^3\,\text{mol}^{-1}$ |
+| Molar volume of an ideal gas under standard conditions ($p_0$, $T_0$) | $V_m$ | $2.24\times10^{-2}$ | $\text{m}^3\,\text{mol}^{-1}$ |
 | Atomic mass unit | $u$ | $1.661\times10^{-27}$ | kg |
 
-Other data that may be needed ($\star$)
+Other data that may be required ($\star$)
 
 | | SYMBOL | VALUE | UNIT |
 |---|---|---|---|
-| Earth radius | $R_T$ | $6.38\times10^3$ | km |
+| Earth's radius | $R_T$ | $6.38\times10^3$ | km |
 | Density of water | $d_a$ | $1.00\times10^3$ | $\text{kg m}^{-3}$ |
 | Specific heat of water | $c_a$ | $4.19\times10^3$ | $\text{J kg}^{-1}\,\text{K}^{-1}$ |
-| Latent heat of fusion of water | $\lambda_f$ | $3.34\times10^5$ | $\text{J kg}^{-1}$ |
-| Latent heat of vaporization of water (at $100\ ^\circ\text{C}$) | $\lambda_v$ | $2.26\times10^6$ | $\text{J kg}^{-1}$ |
+| Heat of fusion of water | $\lambda_f$ | $3.34\times10^5$ | $\text{J kg}^{-1}$ |
+| Heat of vaporization of water (at $100\ ^\circ\text{C}$) | $\lambda_v$ | $2.26\times10^6$ | $\text{J kg}^{-1}$ |
 | Specific heat of ice (at $0\ ^\circ\text{C}$) | $c_g$ | $2.11\times10^3$ | $\text{J kg}^{-1}\,\text{K}^{-1}$ |
 
 ($\star$) Rounded values, with relative error less than $10^{-3}$
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1EuUo3VlcO7zvFS6CfWabeiiLe4Vs3OV4/view)
+**Topic:** [[Newtonian Mechanics]], [[Oscillations & Waves]], [[Thermodynamics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1ZdmbEWRKFji8SO6MnJduxyeuzTpGSaxe/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1EuUo3VlcO7zvFS6CfWabeiiLe4Vs3OV4/view)

@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="F=ma 2021 — Quesito 1" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/ball,object/rod"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="F=ma 2021 — Quesito 1" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/ball,object/rod,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -38,10 +38,8 @@ distance traveled $d$ to the original distance travelled $d_0$?
 
 <div class="qlang-split" data-lang="it"></div>
 
-1. Un giocatore di baseball colpisce una palla con una forza $F$ causando che la palla vola una distanza $d_0$. Se colpisce il
-baseball di nuovo con il doppio della forza iniziale $2F$ nelle stesse condizioni di prima (cioè il
-tempo di contatto tra il pipistrello e la palla rimane lo stesso), quindi qual è il rapporto del nuovo
-Distanza percorsa $d$ alla distanza percorsa originaria $d_0$?
+1. Un giocatore di baseball colpisce una palla da baseball con una forza $F$, facendo sì che la palla voli per una distanza $d_0$. Se colpisce la
+Un altro lancio di baseball con una forza iniziale doppia rispetto a prima, $2F$, nelle stesse identiche condizioni di prima (ossia il tempo di contatto tra la mazza e la palla rimane lo stesso): qual è allora il rapporto tra la nuova distanza percorsa $d$ e la distanza originale percorsa $d_0$?
 - **A.** $\sqrt{2}$
 - **B.** $2$
 - **C.** $2^{3/2}$
@@ -56,7 +54,7 @@ Distanza percorsa $d$ alla distanza percorsa originaria $d_0$?
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="F=ma 2021 — Quesito 2" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/cylinder"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="F=ma 2021 — Quesito 2" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/cylinder,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -81,10 +79,8 @@ mass of the child (to the nearest 10 kg) such that the lilypad doesn’t sink in
 
 <div class="qlang-split" data-lang="it"></div>
 
-2. Un gigantesco lilypad può essere pensato come un cilindro circolare grande, uniforme, di densità $0.6\ \text{g/cm}^3$, spessore
-4 mm e un raggio di 2 m. Il lilypad viene poi posto nel mezzo di un grande lago pieno di acqua di
-densità di $1000\ \text{kg/m}^3$. Se un bambino è posto al centro del lilypad, qual è il massimo possibile
-la massa del bambino (fino ai 10 kg più vicini) in modo tale che il lilypad non affonda nell'acqua?
+2. Una foglia di ninfea gigante può essere considerata come un cilindro circolare, grande, uniforme, di densità $0.6\ \text{g/cm}^3$, spessore
+4 mm, e raggio 2 m. La foglia di ninfea viene poi collocata al centro di un grande lago pieno d'acqua con densità pari a $1000\ \text{kg/m}^3$. Se un bambino viene posto al centro della foglia di ninfea, qual è la massa massima possibile del bambino (arrotondata ai 10 kg più vicini) tale che la foglia di ninfea non affondi nell'acqua?
 - **A.** 20 kg
 - **B.** 30 kg
 - **C.** 40 kg
@@ -99,7 +95,7 @@ la massa del bambino (fino ai 10 kg più vicini) in modo tale che il lilypad non
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="F=ma 2021 — Quesito 3" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/block,object/cart"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="F=ma 2021 — Quesito 3" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/block,object/cart,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -128,14 +124,8 @@ $\mu$
 
 <div class="qlang-split" data-lang="it"></div>
 
-3. Un blocco di massa $m = 10\ \text{kg}$ viene inserito in un carrello di massa di 20 kg, che viene tenuto su un tavolo senza attrito
-come mostrato nell'immagine di seguito. Il coefficiente di attrito tra carrello e blocco è $\mu = 0.3$.
-Inizialmente, entrambi gli oggetti sono in riposo, e al tempo $t = 0$, il carrello viene improvvisamente tirato da qualche forza esterna
-con accelerazione costante $a = 5\ \text{m/s}^2$. Trova la forza non impulsiva massima applicata dal carrello
-sul blocco quando il blocco è a riposo rispetto al carrello. La scelta della risposta potrebbe non essere esatta.
-$a$
-$m$
-$\mu$
+3. Un blocco di massa $m = 10\ \text{kg}$ viene collocato in un carrello di massa 20 kg, che viene mantenuto su un tavolo privo di attrito
+Come mostrato nell'immagine sottostante. Il coefficiente di attrito tra il carrello e il blocco è $\mu = 0.3$. Inizialmente, entrambi gli oggetti sono fermi e, al tempo $t = 0$, il carrello viene improvvisamente tirato da una forza esterna che gli imprime un'accelerazione costante pari a $a = 5\ \text{m/s}^2$. Determinare la forza non impulsiva massima esercitata dal carrello sul blocco quando il blocco è fermo rispetto al carrello. La risposta proposta potrebbe non essere esatta. $a$ $m$ $\mu$
 - **A.** 30 N
 - **B.** 50 N
 - **C.** 100 N
@@ -150,7 +140,7 @@ $\mu$
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="F=ma 2021 — Quesito 4" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/ball"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="F=ma 2021 — Quesito 4" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/ball,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -199,7 +189,7 @@ $d$
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="F=ma 2021 — Quesito 5" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="F=ma 2021 — Quesito 5" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -260,7 +250,7 @@ $v$
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="F=ma 2021 — Quesito 6" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/cylinder,object/inclined-plane"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="F=ma 2021 — Quesito 6" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/cylinder,object/inclined-plane,topic/rotational-dynamics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -288,16 +278,13 @@ the bottom.
 <div class="qlang-split" data-lang="it"></div>
 
 6. Ci sono due rampe che hanno un angolo di $\theta_1$ e $\theta_2$ rispettivamente. La prima rampa ha un coefficiente di
-La frattura è quasi infinita mentre la seconda ha un coefficiente di frattura di 0. Le rampe sono fatte
-di misurazione che abbia la stessa lunghezza orizzontale. Due cilindri di densità e dimensioni uniformi sono
-il tempo di raggiungimento del fondo è misurato come uguale. Sotto questi
-in condizioni di sicurezza, trovare l'angolo $\theta_2$ che riduce al minimo il tempo per la discesa delle rampe.
+Una frizione quasi infinita, mentre il secondo presenta un coefficiente di attrito pari a 0. Le rampe sono realizzate in modo che abbiano la stessa lunghezza orizzontale. Su entrambe le rampe vengono collocati due cilindri di uguale densità uniforme e di uguali dimensioni, e si misura che il tempo per raggiungere il fondo è lo stesso. In queste condizioni, determinare l'angolo $\theta_2$ che minimizza il tempo necessario ai cilindri per scendere lungo le rampe.
 - **A.** $19^\circ$
 - **B.** $21^\circ$
 - **C.** $30^\circ$
 - **D.** $45^\circ$
 - **E.** A causa del coefficiente di attrito infinito nella prima rampa, il primo cilindro non scenderà mai a
-- Il fondo.
+Il fondo.
 
 **Topic:** [[Rotational Dynamics]], [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -307,7 +294,7 @@ in condizioni di sicurezza, trovare l'angolo $\theta_2$ che riduce al minimo il 
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="F=ma 2021 — Quesito 7" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/gear"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="F=ma 2021 — Quesito 7" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/gear,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -348,7 +335,7 @@ torque esterno che agisce sul marciapiede?
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="F=ma 2021 — Quesito 8" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/rope-string"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="F=ma 2021 — Quesito 8" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/rope-string,topic/newtonian-mechanics,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -368,32 +355,31 @@ if the curvature of the rope was big.
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]]
 **Metodi:** [[Symmetry Argument (metodo)|Symmetry Argument]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1In0_PvmPnk8SO0AmrMjXJfpZpp7z4gq9/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-8. Una corda è appesa tra due pali in modo tale che si scende quando è in riposo. Il punto più basso di
-la corda viene afferrata e tirata giù in modo che i lati della corda diventino completamente dritti e
-fare una forma triangolare con i pali. Come è cambiato il centro di massa della corda?
-- **A.** Si è spostata in posizione inferiore.
-- **B.** Si è spostato in posizione inferiore se la curvatura della corda è inizialmente piccola e in posizione superiore
-se la curvatura della corda fosse grande.
-C) Rimane nella stessa posizione.
-(D) Si è spostata in una posizione superiore.
-(E) Si è spostata in posizione superiore se la curvatura della corda è inizialmente piccola e in posizione inferiore
-se la curvatura della corda fosse grande.
+8. Una corda viene sospesa tra due pali in modo che, quando è a riposo, penda verso il basso. Il punto più basso di
+La corda viene afferrata e tirata verso il basso in modo che i suoi lati diventino completamente dritti e formino un triangolo con i pali. In che modo è cambiato il centro di massa della corda?
+- **A.** Si è spostato in una posizione più bassa.
+- **B.** Si è spostato in una posizione più bassa se la curvatura della corda è inizialmente piccola, e in una posizione più alta
+se la curvatura della corda era grande.
+(C) Rimane nella stessa posizione.
+(D) Si è spostato in una posizione più alta.
+(E) Si è spostato in una posizione più alta se la curvatura della corda è inizialmente piccola, e in una posizione più bassa
+se la curvatura della corda era grande.
 
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]]
 **Metodi:** [[Symmetry Argument (metodo)|Symmetry Argument]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1In0_PvmPnk8SO0AmrMjXJfpZpp7z4gq9/view)
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="F=ma 2021 — Quesito 9" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/block,object/cylinder"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="F=ma 2021 — Quesito 9" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/block,object/cylinder,topic/newtonian-mechanics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -434,31 +420,14 @@ $h$
 
 <div class="qlang-split" data-lang="it"></div>
 
-9. Una piccola scatola $A$ è posta su un pavimento con coefficiente di attrito 0,2. $A$ si trova a una distanza di 1 m
-di una casella identica $B$ delle stesse dimensioni. $A$ viene quindi rilasciato a una velocità di 3 m/s verso
-$B$. Supponendo che la collisione sia interamente inelastica, qual è la distanza totale che la scatola percorre da
-posizione iniziale dopo che si ferma?
+9. Una piccola scatola $A$ viene posta su un pavimento con un coefficiente di attrito pari a 0,2. $A$ si trova a una distanza di 1 m.
+Da una scatola identica $B$ dalle stesse dimensioni. $A$ viene poi rilasciata con una velocità di 3 m/s in direzione di $B$. Supponendo che l'urto sia del tutto anelastico, qual è la distanza totale percorsa dalla scatola a partire dalla sua posizione iniziale dopo che si è fermata?
 - **A.** 1.31 m
 - **B.** 1.45 m
 - **C.** 1.63 m
 - **D.** 1.88 m
 - **E.** 1.96 m
-Le seguenti informazioni sono pertinenti per i problemi 10, 11 e 12.
-Un cilindro di neve con raggio iniziale $R$ ruota senza scivolare su una collina alta con pendenza costante. As
-si rotola, la neve si attacca al cilindro e il suo raggio aumenta lentamente. Quantità di prodotti raccolti
-la neve è proporzionale alla distanza percorsa dal cilindro di neve. Considerate le seguenti figure
-che rappresentano unità arbitrarie sull'asse y che saranno specificate in base al problema. (Nota:
-Per il grafico III, la freccia si trova direttamente sopra la linea puntata).
-(I)
-$h$
-(III)
-$h$
-(V)
-$h$
-(II)
-$h$
-(IV)
-$h$
+Le seguenti informazioni sono pertinenti per i problemi 10, 11 e 12. Un cilindro di neve con raggio iniziale $R$ rotola senza slittare giù per un'alta collina a pendenza costante. Durante la rotazione, la neve si attacca al cilindro, facendo aumentare lentamente il suo raggio. La quantità di neve raccolta è proporzionale alla distanza percorsa dal cilindro di neve. Si considerino i seguenti grafici, in cui sull'asse y compaiono unità arbitrarie che saranno specificate in base al problema. (Nota: per il grafico III, la freccia si trova direttamente sopra la linea tratteggiata). (I) $h$ (III) $h$ (V) $h$ (II) $h$ (IV) $h$
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]]
@@ -468,7 +437,7 @@ $h$
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="F=ma 2021 — Quesito 10" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/cylinder"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="F=ma 2021 — Quesito 10" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/cylinder,topic/rotational-dynamics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -507,7 +476,7 @@ Grafici rappresentano la velocità del cilindro se la neve si attacca al cilindr
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="F=ma 2021 — Quesito 11" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/cylinder"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="F=ma 2021 — Quesito 11" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/cylinder,topic/rotational-dynamics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -531,9 +500,8 @@ described above?
 
 <div class="qlang-split" data-lang="it"></div>
 
-11. Se la linea puntata rappresenta la velocità angolare del cilindro, se la neve non è stata appiccicosa, quale di
-i grafici seguenti rappresentano la velocità angolare del cilindro se la neve si attacca al cilindro, come
-come descritto sopra?
+11. Se la linea tratteggiata rappresenta la velocità angolare del cilindro nel caso in cui la neve non fosse appiccicosa, quale di
+I seguenti grafici rappresentano la velocità angolare del cilindro nel caso in cui la neve aderisca al cilindro, come descritto sopra?
 - **A.** Grafico I
 - **B.** Grafico II
 - **C.** Grafico III
@@ -548,7 +516,7 @@ come descritto sopra?
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="F=ma 2021 — Quesito 12" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/ball"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="F=ma 2021 — Quesito 12" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/ball,topic/rotational-dynamics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -573,10 +541,8 @@ the speed of the ball if snow sticks to it?
 
 <div class="qlang-split" data-lang="it"></div>
 
-12. Invece del cilindro, rulliamo una grande palla di neve giù per la collina. Supponiamo che la palla viaggia in linea retta
-la linea e la neve si attaccano solo alle parti della superficie che entrano in contatto con il suolo. Se il punto
-la linea rappresenta la velocità della palla se la neve non è stata appiccicosa, quale dei grafici seguenti rappresenta
-la velocità della palla se la neve si attacca?
+12. Invece del cilindro, facciamo rotolare giù per la collina una grande palla di neve. Si supponga che la palla si muova in linea retta
+La linea e la neve aderiscono solo alle parti della superficie a contatto con il suolo. Se la linea tratteggiata rappresenta la velocità della palla nel caso in cui la neve non fosse appiccicosa, quale dei seguenti grafici rappresenta la velocità della palla nel caso in cui la neve vi aderisca?
 - **A.** Grafico I
 - **B.** Grafico II
 - **C.** Grafico III
@@ -591,7 +557,7 @@ la velocità della palla se la neve si attacca?
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="F=ma 2021 — Quesito 13" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/block,object/inclined-plane"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="F=ma 2021 — Quesito 13" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/block,object/inclined-plane,topic/newtonian-mechanics,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -619,13 +585,8 @@ over)?
 
 <div class="qlang-split" data-lang="it"></div>
 
-13. I libri sono impilati l'uno sull'altro su una scrivania piatta inclinata ad un angolo di $10^\circ$ rispetto alla
-- L'orizzontale. Il coefficiente di attrito tra ogni superficie è $\mu = 0.2$ e si può pensare un libro
-di una dimensione di 10 cm di lunghezza e di larghezza e di 3 cm di spessore. Il primo libro è
-posizionato sulla scrivania con un orientamento arbitrario rispetto alla scrivania. Tutti i libri successivi sono
-il libro precedente è posto esattamente sopra (il piatto risultante deve essere un prisma rettangolare). Che cos'è ?
-il numero massimo di libri che possiamo mettere in piattaforma sulla scrivania (cioè il piatto non scivola o punta
-- E' finita?
+13. I libri sono impilati l'uno sull'altro sopra una scrivania piana inclinata di un angolo di $10^\circ$ rispetto al
+Orizzontale. Il coefficiente di attrito tra ogni superficie è $\mu = 0.2$, e un libro può essere considerato un prisma rettangolo di lunghezza e larghezza 10 cm e spessore 3 cm. Il primo libro viene posto sul tavolo con un orientamento arbitrario rispetto al tavolo. Tutti i libri successivi vengono posti esattamente sopra il libro precedente (la pila risultante dovrebbe essere un prisma rettangolo). Qual è il numero massimo di libri che possiamo impilare stabilmente sul tavolo (ossia la pila non scivola né si ribalta)?
 - **A.** 22
 - **B.** 23
 - **C.** 24
@@ -640,7 +601,7 @@ il numero massimo di libri che possiamo mettere in piattaforma sulla scrivania (
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="F=ma 2021 — Quesito 14" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/block,object/tank-container"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="F=ma 2021 — Quesito 14" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/block,object/tank-container,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -659,16 +620,14 @@ of the soap layer to the thickness of the block.
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Block (object)|Block]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Block (object)|Block]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1In0_PvmPnk8SO0AmrMjXJfpZpp7z4gq9/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-14. Un lavandino è riempito di acqua di densità $1000\ \text{kg/m}^3$. Un piccolo blocco rettangolare di legno di densità uniforme
-Il $600\ \text{kg/m}^3$ viene poi posto sopra questo strato di acqua. Poco dopo, un strato di sapone di piatto con densità
-$250\ \text{kg/m}^3$ viene versato nel lavandino fino a coprire completamente il blocco. Trova il rapporto di spessore
-di uno strato di sapone fino allo spessore del blocco.
+14. Un lavandino viene riempito con acqua di densità $1000\ \text{kg/m}^3$. Un piccolo blocco rettangolare di legno a densità uniforme
+$600\ \text{kg/m}^3$ viene poi collocato sopra questo strato d'acqua. Poco dopo, si versa nel lavandino uno strato di detersivo per piatti con densità $250\ \text{kg/m}^3$ finché non ricopre completamente il blocco. Determina il rapporto tra lo spessore dello strato di detersivo e lo spessore del blocco.
 - **A.** 1/5
 - **B.** 7/15
 - **C.** 8/15
@@ -678,12 +637,12 @@ di uno strato di sapone fino allo spessore del blocco.
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Block (object)|Block]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Block (object)|Block]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1In0_PvmPnk8SO0AmrMjXJfpZpp7z4gq9/view)
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="F=ma 2021 — Quesito 15" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/planet"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="F=ma 2021 — Quesito 15" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/planet,topic/gravitation,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -709,11 +668,8 @@ gravitational constant to be $G = 6.7\times10^{-11}\ \text{N}\cdot\text{m}^2/\te
 
 <div class="qlang-split" data-lang="it"></div>
 
-15. Un pianeta è in grado di espandersi fino a un raggio due volte il suo raggio iniziale. Circa per quale fattore ha
-la pressione nell'atmosfera del pianeta è cambiata? Supponiamo che la massa del pianeta rimanga
-lo stesso prima e dopo l'espansione, e nessuna aria sfugge alla sua atmosfera.
-Prendi l' universale
-costante gravitazionale di $G = 6.7\times10^{-11}\ \text{N}\cdot\text{m}^2/\text{kg}^2$.
+15. Un pianeta può espandersi fino a raggiungere un raggio pari a 2 volte il suo raggio iniziale. Di circa quale fattore è
+La pressione nell'atmosfera del pianeta è cambiata? Si assuma che la massa del pianeta rimanga la stessa prima e dopo l'espansione, e che nessun aria sfugga dalla sua atmosfera. Si assuma che la costante gravitazionale universale sia $G = 6.7\times10^{-11}\ \text{N}\cdot\text{m}^2/\text{kg}^2$.
 - **A.** 1/16
 - **B.** 1/4
 - **C.** 2
@@ -728,7 +684,7 @@ costante gravitazionale di $G = 6.7\times10^{-11}\ \text{N}\cdot\text{m}^2/\text
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="F=ma 2021 — Quesito 16" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="F=ma 2021 — Quesito 16" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -769,7 +725,7 @@ orientamento per il movimento lungo il piano $x-z$. In quale delle seguenti posi
 
 
 
-<span class="atom-split" id="q17" data-atom="q17" data-title="F=ma 2021 — Quesito 17" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica"></span>
+<span class="atom-split" id="q17" data-atom="q17" data-title="F=ma 2021 — Quesito 17" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,topic/newtonian-mechanics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -795,11 +751,8 @@ as point particles.
 
 <div class="qlang-split" data-lang="it"></div>
 
-17. Una nave spaziale ha una massa totale di 500 kg e si muove a una velocità costante di 2 m/s. I passeggeri
-gettare 50 kg di carico dalla nave spaziale tutte contemporaneamente a velocità costante, causando la nave spaziale a
-si muove in un angolo $37^\circ$ rispetto al suo percorso iniziale. Trova la velocità minima del carico nel telaio
-della nave spaziale per ottenere questa correzione del percorso. La nave e il carico possono essere pensati
-come particelle puntate.
+17. Un'astronave ha una massa totale di 500 kg e si muove a una velocità costante di 2 m/s. I passeggeri
+Espelli tutta in una volta, a velocità costante, 50 kg di carico fuori dalla navicella spaziale, facendo sì che la navicella si muova con un angolo di $37^\circ$ rispetto alla sua traiettoria iniziale. Determina la velocità minima del carico nel sistema di riferimento della navicella per ottenere questa correzione di rotta. La nave e il carico possono essere considerati particelle puntiformi.
 - **A.** 8 m/s
 - **B.** 12 m/s
 - **C.** 15 m/s
@@ -814,7 +767,7 @@ come particelle puntate.
 
 
 
-<span class="atom-split" id="q18" data-atom="q18" data-title="F=ma 2021 — Quesito 18" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/wire"></span>
+<span class="atom-split" id="q18" data-atom="q18" data-title="F=ma 2021 — Quesito 18" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/wire,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -845,16 +798,8 @@ $R$
 
 <div class="qlang-split" data-lang="it"></div>
 
-18. Un filo è posizionato in un piano di coordinate bidimensionale che segue l'equazione polare $r(\alpha) = \beta e^{\gamma\alpha}$
-dove $r$ è la distanza dall'origine a un punto del filo e $\alpha$ è l'angolo dall'origine a
-lo stesso punto. Un piccolo pezzo di massa $m$ viene poi messo su questo filo e l'intero sistema viene spostato in
-un vuoto in cui gli effetti della gravità sono trascurabili. La maniglia viene poi spinta a muoversi su questo filo.
-Se la velocità della perla ad un angolo arbitrario $\alpha$ rispetto all'origine e all'asse x è $v$, si trova
-la forza normale vissuta dalla maniglia dal filo. Distanza dall'origine e dalla perla
-in questo momento è data $R$.
-$\alpha$
-$v$
-$R$
+18. Un filo viene collocato in un piano cartesiano bidimensionale e segue l'equazione polare $r(\alpha) = \beta e^{\gamma\alpha}$
+dove $r$ è la distanza dall'origine a un punto sul filo e $\alpha$ è l'angolo dall'origine allo stesso punto. Si colloca quindi su questo filo una piccola perla di massa $m$, e l'intero sistema viene spostato in un vuoto in cui gli effetti della gravità sono trascurabili. La perla viene poi spinta affinché si muova su questo filo. Se la velocità della perla a un angolo arbitrario $\alpha$ rispetto all'origine e all'asse x è $v$, determinare la forza normale esercitata dal filo sulla perla. La distanza dall'origine alla perla in questo istante è data come $R$. $\alpha$ $v$ $R$
 - **A.** $\dfrac{mv^2}{R}\sqrt{1+\gamma^2}$
 - **B.** $\dfrac{mv^2}{R}\sqrt{\beta^2+\gamma^2}$
 - **C.** $\dfrac{\gamma mv^2}{R}\sqrt{1+\gamma^2}$
@@ -869,7 +814,7 @@ $R$
 
 
 
-<span class="atom-split" id="q19" data-atom="q19" data-title="F=ma 2021 — Quesito 19" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/spring,object/block"></span>
+<span class="atom-split" id="q19" data-atom="q19" data-title="F=ma 2021 — Quesito 19" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/spring,object/block,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -895,15 +840,12 @@ become zero. Which of the following statements is always true about the new osci
 
 <div class="qlang-split" data-lang="it"></div>
 
-19. Due masse identiche sono attaccate alla stessa molla e sono collocate in un vuoto nello spazio. Sono
-realizzato per oscillarsi a un tasso di oscillazione $\omega$. Una delle masse perde la sua massa a un ritmo lento e costante
-mentre l'altra massa aumenta la sua massa allo stesso ritmo costante (così la massa totale rimane sempre
-lo stesso). Questo processo avviene per un certo tempo $\tau < t$ dove $t$ è il tempo per una delle masse per
-diventano zero. Quale delle seguenti affermazioni è sempre vera riguardo al nuovo tasso di oscillazione $\Omega$?
+19. Due masse identiche sono collegate allo stesso molo e vengono collocate nel vuoto nello spazio. Esse sono
+Fatto oscillare con una frequenza di oscillazione di $\omega$. Una delle masse perde massa a un tasso costante e lento, mentre l'altra massa aumenta la propria massa allo stesso tasso costante (così la massa totale rimane sempre la stessa). Questo processo dura per un certo periodo $\tau < t$, dove $t$ è il tempo necessario affinché una delle masse diventi zero. Quale delle seguenti affermazioni è sempre vera riguardo alla nuova frequenza di oscillazione $\Omega$?
 - **A.** $\Omega < \omega$
-- **B.** $\Omega > \omega$ per periodi brevi; $\Omega < \omega$ per periodi lunghi.
+- **B.** $\Omega > \omega$ per periodi di tempo brevi; $\Omega < \omega$ per periodi di tempo lunghi.
 - **C.** $\Omega = \omega$
-- **D.** $\Omega < \omega$ per periodi brevi; $\Omega > \omega$ per periodi lunghi.
+- **D.** $\Omega < \omega$ per periodi di tempo brevi; $\Omega > \omega$ per periodi di tempo lunghi.
 - **E.** $\Omega > \omega$
 
 **Topic:** [[Oscillations & Waves]]
@@ -914,7 +856,7 @@ diventano zero. Quale delle seguenti affermazioni è sempre vera riguardo al nuo
 
 
 
-<span class="atom-split" id="q20" data-atom="q20" data-title="F=ma 2021 — Quesito 20" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/planet,object/star"></span>
+<span class="atom-split" id="q20" data-atom="q20" data-title="F=ma 2021 — Quesito 20" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/planet,object/star,topic/gravitation,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -950,26 +892,18 @@ $T$
 
 <div class="qlang-split" data-lang="it"></div>
 
-20. Un pianeta ruota attorno a una stella che ha una massa significativamente maggiore di quella del pianeta.
-Ogni volta che il pianeta completa un periodo, la sua massa è leggermente ridotta. Questo processo continua
-- E' stato ripetuto. Qual è il grafico seguente che rappresenta meglio la dipendenza di massa della stella $M$ da
-periodo del pianeta $T$. Nota: L'asse x corrisponde a una massa che è ancora molto maggiore della massa
-pianeta.
+20. Un pianeta orbita attorno a una stella la cui massa è notevolmente superiore a quella del pianeta.
+Ogni volta che il pianeta completa un periodo, la massa della stella diminuisce leggermente. Questo processo si ripete più volte. Quale dei seguenti grafici rappresenta meglio la dipendenza della massa della stella $M$ dal periodo del pianeta $T$? Nota: l'asse x corrisponde a una massa che è ancora di molto superiore a quella del pianeta.
 (A)
-$M$
-$T$
+$M$ $T$
 (C)
-$M$
-$T$
+$M$ $T$
 (E)
-$M$
-$T$
+$M$ $T$
 (B)
-$M$
-$T$
+$M$ $T$
 (D)
-$M$
-$T$
+$M$ $T$
 
 **Topic:** [[Gravitation]], [[Astrophysics]]
 **Metodi:** [[Kepler's Laws (metodo)|Kepler's Laws]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]]
@@ -979,7 +913,7 @@ $T$
 
 
 
-<span class="atom-split" id="q21" data-atom="q21" data-title="F=ma 2021 — Quesito 21" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/rod,object/rope-string"></span>
+<span class="atom-split" id="q21" data-atom="q21" data-title="F=ma 2021 — Quesito 21" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/rod,object/rope-string,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1013,46 +947,30 @@ A
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rod (object)|Rod]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rod (object)|Rod]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1In0_PvmPnk8SO0AmrMjXJfpZpp7z4gq9/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-21. Su una tavola orizzontale senza attrito si trova una barra uniforme di lunghezza $l = 1\ \text{m}$ e massa $m$. Un leggero, elastico
-un filo di lunghezza rilassata $l_0 = l/\sqrt{3}$ ha le sue estremità attaccate alle estremità dell'asta. Una piccola perla di
-la massa $M = m/2$ è incastrata nel filo e fissata al suo punto medio (la perla non è bloccata al cavo).
-Il filo viene tirato dal suo punto medio lontano dall'asta fino a che ciascuna delle sue due porzioni ha la stessa
-lunghezza come l'asta, come mostrato di seguito. Trova la distanza percorsa dalla perla mentre si accelera, dopo
-il sistema viene rilasciato.
-$m$
-$M$
-$l$
-$l$
-$l$
-Vista panoramica del sistema poco prima del rilascio.
+21. Su un tavolo orizzontale privo di attrito giace una sbarra uniforme di lunghezza $l = 1\ \text{m}$ e massa $m$. Un leggero, elastico
+Il filo a lunghezza rilassata $l_0 = l/\sqrt{3}$ ha le estremità fissate alle estremità della sbarra. Una piccola perla di massa $M = m/2$ è inserita sul filo e fissata al suo punto medio (la perla non è incollata al filo). Il filo viene tirato, dal suo punto medio, allontanandolo dalla sbarra finché ciascuna delle due porzioni del filo non ha la stessa lunghezza della sbarra, come mostrato di seguito. Determina la distanza percorsa dalla perla mentre accelera, dopo che il sistema è stato rilasciato. $m$ $M$ $l$ $l$ $l$ Vista in pianta del sistema subito prima del rilascio.
 - **A.** 0.866 m
 - **B.** 0.106 m
 - **C.** 0.081 m
 - **D.** 0.577 m
 - **E.** 0.244 m
-Le seguenti informazioni sono pertinenti per i problemi 22 e 23.
-Un'agglomeratrice viene inserita in un foro semisferico di raggio $R$ con la superficie interna con un coefficiente di attrito $\mu$. Il cocco è costituito da una grande massa sferica $M$ collegata a un'asta uniforme
-di massa $m$ e lunghezza $2R$. Il lolipop fa un angolo $\theta$ rispetto all'orizzontale e al foro
-Come mostrato sulla foto e il buco è fissato.
-$\theta$
-$R$
-A
+Le seguenti informazioni sono rilevanti per i problemi 22 e 23. Un lecca-lecca viene inserito in una cavità semisferica di raggio $R$, la cui superficie interna ha un coefficiente di attrito pari a $\mu$. Il lecca-lecca è costituito da una grande massa sferica $M$ collegata a una sbarra uniforme di massa $m$ e lunghezza $2R$. Il lecca-lecca forma un angolo $\theta$ rispetto all'orizzontale e rispetto alla cavità, come mostrato nella figura, e la cavità è fissa. $\theta$ $R$ A
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rod (object)|Rod]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rod (object)|Rod]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1In0_PvmPnk8SO0AmrMjXJfpZpp7z4gq9/view)
 
 
 
-<span class="atom-split" id="q22" data-atom="q22" data-title="F=ma 2021 — Quesito 22" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/rod,object/sphere"></span>
+<span class="atom-split" id="q22" data-atom="q22" data-title="F=ma 2021 — Quesito 22" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/rod,object/sphere,topic/newtonian-mechanics,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1091,7 +1009,7 @@ in modo che il lolipop rimanga in posizione?
 
 
 
-<span class="atom-split" id="q23" data-atom="q23" data-title="F=ma 2021 — Quesito 23" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/rod,object/sphere"></span>
+<span class="atom-split" id="q23" data-atom="q23" data-title="F=ma 2021 — Quesito 23" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/rod,object/sphere,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1115,9 +1033,8 @@ the mass $M$ as a function of $\theta$? Neglect any frictional effects.
 
 <div class="qlang-split" data-lang="it"></div>
 
-23. Al punto A, la fine del coso è spostata da una fonte esterna a modulo di velocità costante $|v|$
-lungo la superficie del buco. Qual è l'espressione che meglio rappresenta l'energia cinetica di
-la massa $M$ come funzione di $\theta$? - Non fare attenzione agli effetti di attrito.
+23. Nel punto A, l'estremità del lecca-lecca viene spostata da una sorgente esterna con un modulo di velocità costante pari a $|v|$.
+Lungo la superficie del foro. Quale delle seguenti espressioni rappresenta meglio l'energia cinetica della massa $M$ in funzione di $\theta$? Si trascurino eventuali effetti dovuti all'attrito.
 - **A.** $\dfrac{1}{2}Mv^2 \sin^2\theta$
 - **B.** $Mv^2 \cdot \dfrac{1-\cos\theta}{\cos^2\theta}$
 - **C.** $2Mv^2 \sin^2(\theta/2)$
@@ -1132,7 +1049,7 @@ la massa $M$ come funzione di $\theta$? - Non fare attenzione agli effetti di at
 
 
 
-<span class="atom-split" id="q24" data-atom="q24" data-title="F=ma 2021 — Quesito 24" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/ball"></span>
+<span class="atom-split" id="q24" data-atom="q24" data-title="F=ma 2021 — Quesito 24" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/ball,topic/rotational-dynamics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1158,16 +1075,13 @@ without slipping.
 
 <div class="qlang-split" data-lang="it"></div>
 
-24. Una sfera solida di massa $m$ e di raggio $R$ si trova a riposo su una tabella orizzontale nel campo gravitazionale terrestre.
-A $t = 0$, una forza orizzontale $F$ inizia a spingere la palla da un punto della sua superficie situato ad altezza
-$h$ sopra il terreno, in modo tale che la palla sia impegnata in un solo movimento traslazionale. Dopo $t = t_1$, il
-la forza non viene più applicata. Trova il numero di rotazioni complete che la palla subirà fino a quando non inizierà a rotolare
-senza scivolare.
+24. Una sfera solida di massa $m$ e raggio $R$ è in quiete su un tavolo orizzontale nel campo gravitazionale terrestre.
+In $t = 0$, una forza orizzontale $F$ inizia a spingere la palla, da un punto sulla sua superficie situato a un'altezza $h$ sopra il suolo, in modo che la palla compia un moto puramente traslatorio. Dopo $t = t_1$, la forza non viene più applicata. Determina il numero di rotazioni complete che la palla compirà fino a quando non inizierà a rotolare senza strisciare.
 - **A.** $\dfrac{3Ft_1^2 h^2}{25mR^2(R-h)}$
 - **B.** $\dfrac{5Ft_1^2 h^2}{49mR^2(R-h)}$
 - **C.** $\dfrac{3Ft_1^2 h^2}{50mR^2\pi(R-h)}$
 - **D.** $\dfrac{5Ft_1^2 h^2}{98mR^2\pi(R-h)}$
-- **E.** La palla non comincerà mai a rotolare senza scivolare.
+- **E.** La palla non inizierà mai a rotolare senza slittare.
 
 **Topic:** [[Rotational Dynamics]], [[Newtonian Mechanics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -1177,7 +1091,7 @@ senza scivolare.
 
 
 
-<span class="atom-split" id="q25" data-atom="q25" data-title="F=ma 2021 — Quesito 25" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica"></span>
+<span class="atom-split" id="q25" data-atom="q25" data-title="F=ma 2021 — Quesito 25" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1202,10 +1116,8 @@ average the rate of car flow on both days. What is the uncertainty he should rep
 
 <div class="qlang-split" data-lang="it"></div>
 
-25. Un urbanista decise di condurre un piccolo studio per vedere quanto fosse popolare una certa strada. Lui contava .
-il numero di auto che hanno attraversato la strada in due giorni casuali. Il primo giorno, ha contato
-500 auto in 30 minuti. Il giorno dopo, ha contato 200 auto in 10 minuti. Il progettista della città ha deciso di
-media del flusso di auto in entrambi i giorni. Qual è l'incertezza che dovrebbe segnalare?
+25. Un urbanista decise di condurre un mini-studio per vedere quanto fosse popolare una certa strada. Contò
+Il numero di auto che sono passate sulla strada in due giorni scelti a caso. Il primo giorno, ha contato 500 auto in 30 minuti. Il giorno successivo, ha contato 200 auto in 10 minuti. Il urbanista ha deciso di calcolare la media della portata del flusso di auto nei due giorni. Qual è l'incertezza che dovrebbe riportare?
 - **A.** $\pm 1$ auto/min
 - **B.** $\pm 3$ auto/min
 - **C.** $\pm 5$ auto/min

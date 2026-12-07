@@ -156,7 +156,7 @@ What or what are the defective parts?
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 1992 Locale — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,topic/thermodynamics,argomento/termodinamica,difficolta/4,multidisciplina/multi,object/piston,object/gas,object/droplet"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 1992 Locale — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,topic/thermodynamics,argomento/termodinamica,difficolta/4,multidisciplina/multi,object/piston,object/gas,object/droplet,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -271,7 +271,7 @@ Solo podra utilizar los elementos ofrecidos, papel, lapiz y calculadora. Al fina
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Manometer (object)|Manometer]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Manometer (object)|Manometer]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 
@@ -307,7 +307,7 @@ Potrà utilizzare solo gli elementi offerti, carta, penna e calcolatore. Al term
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Manometer (object)|Manometer]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Manometer (object)|Manometer]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -342,7 +342,7 @@ You can only use the items offered, paper, pen and calculator. At the end of the
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Manometer (object)|Manometer]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Manometer (object)|Manometer]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 
@@ -362,7 +362,7 @@ Determinar el volumen de un cuerpo irregular. Se dispone de: un recipiente gradu
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 
@@ -377,7 +377,7 @@ Determinare il volume di un corpo irregolare. Dispone di: un contenitore graduat
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -391,7 +391,7 @@ Determine the volume of an irregular body. It has a graduated container, a scale
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 
@@ -414,7 +414,7 @@ Calcular la intensidad y direccion de las fuerzas actuantes sobre la pared en lo
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Beam (object)|Beam]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Beam (object)|Beam]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 
@@ -432,7 +432,7 @@ Calcolare l'intensità e la direzione delle forze che agiscono sul muro nei punt
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Beam (object)|Beam]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Beam (object)|Beam]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -449,12 +449,12 @@ Calculate the intensity and direction of the forces acting on the wall at points
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Beam (object)|Beam]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Beam (object)|Beam]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Argentina 1992 Locale — Quesito 7" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Fluidi,topic/fluid-mechanics,argomento/fluidi,difficolta/3,multidisciplina/multi,object/spring,object/tank-container"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="Argentina 1992 Locale — Quesito 7" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Fluidi,topic/fluid-mechanics,argomento/fluidi,difficolta/3,multidisciplina/multi,object/spring,object/tank-container,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -478,7 +478,7 @@ c) Elabore un informe del trabajo realizado, incorporando las posibles represent
 **Topic:** [[Fluid Mechanics]], [[Elasticity & Materials]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Hooke's Law (metodo)|Hooke's Law]], [[Error Propagation (metodo)|Error Propagation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Spring (object)|Spring]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Spring (object)|Spring]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 
@@ -489,7 +489,7 @@ c) Elabore un informe del trabajo realizado, incorporando las posibles represent
 3. Rosario, Santa Fe (esperimento).
 
 Si desidera determinare il peso specifico di un detergente. Per farlo sono disponibili solo i seguenti elementi:
-- una molla
+- una sorgente
 - un'espressione
 - pesanti
 - carta millimetrica
@@ -502,7 +502,7 @@ c) Preparare un rapporto del lavoro svolto, inserendo le possibili rappresentazi
 **Topic:** [[Fluid Mechanics]], [[Elasticity & Materials]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Hooke's Law (metodo)|Hooke's Law]], [[Error Propagation (metodo)|Error Propagation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Spring (object)|Spring]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Spring (object)|Spring]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -525,12 +525,12 @@ The specific weight of a detergent is to be determined. The following elements a
 **Topic:** [[Fluid Mechanics]], [[Elasticity & Materials]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Hooke's Law (metodo)|Hooke's Law]], [[Error Propagation (metodo)|Error Propagation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Spring (object)|Spring]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Spring (object)|Spring]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="Argentina 1992 Locale — Quesito 8" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/newtonian-mechanics,argomento/meccanica,difficolta/2,multidisciplina/multi,object/sphere,object/cylinder"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="Argentina 1992 Locale — Quesito 8" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/newtonian-mechanics,argomento/meccanica,difficolta/2,multidisciplina/multi,object/sphere,object/cylinder,topic/mathematics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -573,28 +573,18 @@ n) Los CV; HP; Kwh y watt empleados. (figura)
 
 <div class="qlang-split" data-lang="it"></div>
 
-**4. General Galarza, Entre Rios - Sfera e Cubo**
+**4. Generale Galarza, Entre Rios - Sfera e cubo**
 
-4. General Galarza, Tra i Rios.
+4. Generale Galarza, Entre Rios.
 
-(i) Si dispone di una sfera di 5 cm di radio sostenuta da un cubo di 20 cm di bordo. Si chiede di calcolare:
+i) Si tiene una sfera di 5 cm di raggio, sostenuta da un cubo con spigolo di 20 cm. Si chiede di calcolare:
 a) Il volume della sfera
-b) L'area laterale e totale del cubo
+b) La superficie laterale e totale del cubo
 c) Il volume del cubo
-(ii) Essendo il cubo $\delta$ $= 20\ g/cm^3$ e $\delta$ sfera $= 15\ g/cm^3$ e l'accelerazione della gravità normale. Calcola:
-d) Masse del cubo e della sfera
-e) Peso specifico di entrambi i corpi
-f) I pesi di ciascun di questi corpi
-(iii) Se 3/4 del volume della sfera è riempita con acqua distillata. Calcola:
-g) La massa della sfera e del liquido
-h) Il volume del liquido
-(i) Restante volume libero
-iv) Se per tre minuti entrambi i corpi hanno un movimento uniformemente accelerato, essendo $Vo = 120\ m/seg$ e $a = 3\ m/seg^2$, calcola:
-j) Vf e spazio percorso
-k) La F nei tre sistemi
-L) L nei tre sistemi
-m) L'Ec, Ep e Em sviluppato e contenuto da entrambi i corpi.
-n) CV; HP; Kwh e watt impiegati. (Figura)
+ii) Essendo la $\delta$ cubo $= 20\ g/cm^3$ e la $\delta$ sfera $= 15\ g/cm^3$, e l'accelerazione di gravità normale. Calcoli:
+d) Le masse del cubo e della sfera
+e) I pesi specifici di entrambi i corpi
+f) I pesi di ciascuno di quei corpi iii) Se i 3/4 del volume della sfera vengono riempiti con acqua distillata. Calcoli: g) La massa della sfera e del liquido h) Il volume del liquido i) Il volume libero rimanente iv) Se entrambi i corpi, per tre minuti, hanno un moto uniformemente accelerato, essendo $Vo = 120\ m/seg$ e la $a = 3\ m/seg^2$, calcoli: j) La Vf e lo spazio percorso k) La F nei tre sistemi l) La L nei tre sistemi m) La Ec, la Ep e l'Em sviluppate e contenute da entrambi i corpi. n) I CV, gli HP, i kWh e i watt impiegati. (figura)
 
 
 <!--fig:start-->
@@ -609,28 +599,18 @@ n) CV; HP; Kwh e watt impiegati. (Figura)
 
 <div class="qlang-split" data-lang="en"></div>
 
-**4. General Galarza, Between Rios - Sphere and Cube**
+**4. General Galarza, Entre Rios - Sphere and Cube**
 
-4. General Galarza, between rivers.
+4. General Galarza, Entre Rios.
 
-(i) A sphere of 5 cm radius is held by a 20 cm edge cube. It is requested to calculate:
-(a) The volume of the sphere
-(b) The lateral and total surface of the cube
-(c) The volume of the cube
-(ii) Being the $\delta$ cube $= 20\ g/cm^3$ and $\delta$ sphere $= 15\ g/cm^3$ and the acceleration of normal gravity. Calculate:
-(d) The masses of the cube and the sphere
-(e) Specific weights of both bodies
-(f) The weights of each of these bodies
-(iii) If 3/4 of the volume of the sphere is filled with distilled water. Calculate:
-(g) The mass of the sphere and liquid
-(h) The volume of the liquid
-(i) The remaining free volume
-(iv) If both bodies have uniformly accelerated motion for three minutes, being $Vo = 120\ m/seg$ and $a = 3\ m/seg^2$, calculate:
-(j) Vf and space travelled
-(k) F in all three systems
-(l) The L in all three systems
-(m) The Ec; Ep and Em developed and contained by both bodies.
-(n) CVs; HP; Kwh and watt employed. (Figure)
+i) There is a sphere with a radius of 5 cm, supported by a cube with an edge length of 20 cm. Calculate:
+a) The volume of the sphere
+b) The lateral and total surface area of the cube
+c) The volume of the cube
+ii) Given that $\delta$ is a cube $= 20\ g/cm^3$ and $\delta$ is a sphere $= 15\ g/cm^3$, and the normal acceleration of gravity. Calculate:
+d) The masses of the cube and the sphere
+e) The specific weights of both bodies
+f) The weights of each of those bodies iii) If three-quarters of the volume of the sphere is filled with distilled water. Calculate: g) The mass of the sphere and of the liquid h) The volume of the liquid i) The remaining free volume iv) If both bodies undergo uniformly accelerated motion for three minutes, with $Vo = 120\ m/seg$ and $a = 3\ m/seg^2$, calculate: j) The Vf and the distance traveled k) The F in the three systems l) The L in the three systems m) The Ec, Ep, and Em developed and contained by both bodies. n) The CV, HP, Kwh, and watts used. (figure)
 
 
 <!--fig:start-->
@@ -663,7 +643,7 @@ Se pide calcular el peso especifico de un trozo de corcho (madera). Se provee de
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 
@@ -681,7 +661,7 @@ Si chiede di calcolare il peso specifico di un pezzo di cork (legno). Fornisce:
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -698,7 +678,7 @@ The specific weight of a piece of cork (wood) is required to be calculated. It s
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 
@@ -719,7 +699,7 @@ Describir de manera clara el procedimiento escogido (parte teorica y experimenta
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 
@@ -735,7 +715,7 @@ Descrivere chiaramente la procedura scelta (parte teorica e parte sperimentale) 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -744,8 +724,13 @@ Descrivere chiaramente la procedura scelta (parte teorica e parte sperimentale) 
 
 6. Neuquen (experimental).
 
-It is required to determine the specific weight of lead. Using the available materials: graduated cylinder, piece of lead and water.
-Describe clearly the chosen procedure (theoretical and experimental part) and evaluate the error of the result.
+It is required to determine the specific weight of lead. Using the available materials—a graduated cylinder, a piece of lead, and water—clearly describe the chosen procedure (theoretical and experimental parts) and assess the error in the result.
+
+**Topic:** [[Fluid Mechanics]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 
 
@@ -792,19 +777,21 @@ Determinare il peso del filo indicando anche l'errore stimato.
 
 <div class="qlang-split" data-lang="en"></div>
 
-**7. Mar del Plata, Buenos Aires (experimental) - Weight of the wire**
+**7. Mar del Plata, Buenos Aires (experimental) - Wire weight**
 
 7. Mar del Plata, Buenos Aires (experimental).
 
-Data:
-- A copper wire whose density is $\rho = 8.97\ gr/cm^3$.
-- A sheet of graph paper whose divisions are every 0.5 cm.
-- A pencil.
-Determine the weight of the wire, also indicating the estimated error.
+Data: - A copper wire with a density of $\rho = 8.97\ gr/cm^3$. - A grid paper sheet with divisions every 0.5 cm. - A pencil. Determine the weight of the wire and also state the estimated error.
+
+**Topic:** [[Order-of-Magnitude Estimation]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Wire (object)|Wire]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="Argentina 1992 Locale — Quesito 12" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Fluidi,topic/fluid-mechanics,argomento/fluidi,difficolta/3,multidisciplina/multi,object/spring,object/tank-container"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="Argentina 1992 Locale — Quesito 12" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Fluidi,topic/fluid-mechanics,argomento/fluidi,difficolta/3,multidisciplina/multi,object/spring,object/tank-container,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -826,7 +813,7 @@ Materiales a utilizar:
 **Topic:** [[Fluid Mechanics]], [[Elasticity & Materials]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Hooke's Law (metodo)|Hooke's Law]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Spring (object)|Spring]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Spring (object)|Spring]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 
@@ -848,7 +835,7 @@ Materiali da utilizzare:
 **Topic:** [[Fluid Mechanics]], [[Elasticity & Materials]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Hooke's Law (metodo)|Hooke's Law]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Spring (object)|Spring]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Spring (object)|Spring]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -869,7 +856,7 @@ Materials to be used:
 **Topic:** [[Fluid Mechanics]], [[Elasticity & Materials]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Hooke's Law (metodo)|Hooke's Law]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Spring (object)|Spring]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Spring (object)|Spring]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 
@@ -913,7 +900,13 @@ Data una figura piana di cartone irregolare, in cui è stato marcato un sistema 
 
 9. Mar del Plata, Buenos Aires (experimental).
 
-Given an irregular flat cardboard figure, on which a reference system with a centimeter scale has been marked, and a plumb line, determine the coordinates of the center of gravity, indicating the estimated error.
+Given an irregular flat cardboard figure on which a reference system with a centimetre scale has been marked, and given a plumb bob, determine the coordinates of the centre of gravity and state the estimated error.
+
+**Topic:** [[Rigid Body Statics]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 
 
@@ -939,19 +932,17 @@ $m1 = 60$ kg; $m2 = 40$ kg; $m3 = 20$ kg. (figura)
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Block (object)|Block]], [[Rope/String (object)|Rope/String]], [[Inclined Plane (object)|Inclined Plane]]
+**Objects:** [[Block (object)|Block]], [[Rope-String (object)|Rope/String]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**10. Capitale federale - Sistema di corpi a corda**
+**10. Capital Federal - Sistema di corpi con corde**
 
-10. Capitale federale.
+10. Capitale Federale.
 
-Per il sistema dei corpi della figura, calcolare la sua accelerazione e la tensione su ogni corda, assumendo sconsiderati gli arruggi. Ripetere il problema se tra ogni corpo e il pavimento c'è un coefficiente di rottura $\mu = 0.1$.
-$m1 = 60$ kg; $m2 = 40$ kg; $m3 = 20$ kg. (Figura)
-(Dati figurati: m2 sopra; m1 a sinistra con $60^\circ$; m3 a destra con $30^\circ$; angolo superiore $15^\circ$.)
+Per il sistema di corpi della figura, calcolare la loro accelerazione e la tensione in ciascuna fune, supponendo trascurabili gli attriti. Ripetere il problema se tra ciascuno dei corpi e il pavimento esiste un coefficiente di attrito $\mu = 0.1$. $m1 = 60$ kg; $m2 = 40$ kg; $m3 = 20$ kg. (figura) (Dati della figura: m2 in alto; m1 a sinistra con $60^\circ$; m3 a destra con $30^\circ$; angolo superiore $15^\circ$.)
 
 
 <!--fig:start-->
@@ -961,18 +952,16 @@ $m1 = 60$ kg; $m2 = 40$ kg; $m3 = 20$ kg. (Figura)
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Block (object)|Block]], [[Rope/String (object)|Rope/String]], [[Inclined Plane (object)|Inclined Plane]]
+**Objects:** [[Block (object)|Block]], [[Rope-String (object)|Rope/String]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-**10. Federal Capital - System of bodies with ropes**
+**10. Capital Federal - Rope Body System**
 
-10. Federal capital.
+10. Capital Federal.
 
-For the body system in the figure, calculate its acceleration and tension on each string, assuming the friction is negligible. Repeat the problem if there is a friction coefficient $\mu = 0.1$ between each body and the floor.
-$m1 = 60$ kg; $m2 = 40$ kg; $m3 = 20$ kg. (Figure)
-(Data figure: m2 above; m1 to the left with $60^\circ$; m3 to the right with $30^\circ$; upper angle $15^\circ$.)
+For the system of bodies shown in the figure, calculate their acceleration and the tension in each rope, assuming friction is negligible. Repeat the problem if there is a coefficient of friction $\mu = 0.1$ between each of the bodies and the floor. $m1 = 60$ kg; $m2 = 40$ kg; $m3 = 20$ kg. (figure) (Figure data: m2 above; m1 on the left with $60^\circ$; m3 on the right with $30^\circ$; upper angle $15^\circ$.)
 
 
 <!--fig:start-->
@@ -982,7 +971,7 @@ $m1 = 60$ kg; $m2 = 40$ kg; $m3 = 20$ kg. (Figure)
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Block (object)|Block]], [[Rope/String (object)|Rope/String]], [[Inclined Plane (object)|Inclined Plane]]
+**Objects:** [[Block (object)|Block]], [[Rope-String (object)|Rope/String]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 
@@ -1026,29 +1015,24 @@ d) Representar en un sistema cartesiano ortogonal sobre las abscisas el tiempo y
 
 <div class="qlang-split" data-lang="it"></div>
 
-**11. Goya, Correnti - Studio di nastri del timer**
+**11. Goya, Corrientes - Studio delle nastri del timer**
 
 11. Goya, Corrientes.
 
-Oggetto della pratica:
-Studiare i movimenti a partire dai registri su due pezzi di nastri del timer. Rappresentarli graficamente. Relazionarli con le formule corrispondenti.
-Sviluppo:
-Il timer è un dispositivo che consiste in un vibratore che stampa punti a intervalli di tempo uguali (per gli effetti pratici, supponiamo gli intervalli di 1 secondo) su una cinta che è fissata su un carrello in movimento. Quindi la distanza tra un punto e un altro indica lo spazio percorso in quell'unità di tempo. Per esempio, i segni equidistanti sul nastro indicano che in ogni unità di tempo il carrello percorre gli stessi spazi.
+Oggetto della prova pratica: Studiare i moti a partire dalle registrazioni su due tratti di nastro del timer. Rappresentarli graficamente. Metterli in relazione con le formule corrispondenti. Svolgimento: Il timer è un apparecchio costituito da un vibratore che imprime dei punti a intervalli di tempo uguali (a fini pratici, supporremo intervalli di 1 secondo) su un nastro fissato a un carrello in movimento. Pertanto, la distanza tra un punto e l'altro indica lo spazio percorso in quell'unità di tempo. Così, ad esempio, le marcature equidistanti sul nastro indicano che, in ogni unità di tempo, il carrello ha percorso spazi uguali.
 
 Primo caso:
-a) Tenendo conto dei marchi registrati, completa il seguente tabella: (figura)
-(Colonne: n; e [cm]; t [s]; e/t [cm/s]. $n^\circ$: numero di misure; e: spazio; t: tempo.)
-Il movimento inizia con "a" e da quel punto si considerano gli spazi percorsi.
-b) Rappresentare graficamente, utilizzando le scale corrispondenti in un sistema cartesiano ortogonale $e = f(t)$. Rappresentare sullo asse delle abscisse il tempo e sullo degli ordinati lo spazio.
-c) Qual è la dimensione della curva ottenuta? Che forma ha? - Che significa? Qual è la formula che deriva da questo movimento? Come si chiama questo movimento?
+a) Tenendo conto dei marchi registrati, completa la seguente tabella: (figura)
+(Colonne: n; e [cm]; t [s]; e/t [cm/s]. $n^\circ$: numero di misurazioni; e: spazio; t: tempo.) Il moto inizia in "a" e da quel punto si considerano gli spazi percorsi.
+b) Rappresentare graficamente, utilizzando le scale corrispondenti in un sistema cartesiano ortogonale $e = f(t)$. Rappresentare sull'asse delle ascisse il tempo e su quello delle ordinate lo spazio.
+c) Che grandezza rappresenta la curva ottenuta? Che forma ha? Che significato ha? Qual è la formula che deriva da quel moto? Come si chiama questo moto?
 
 Secondo caso:
-a) Tenendo conto dei marchi registrati, completa il seguente tabella: (figura)
-(Colonne: n; e [cm]; t [s]; $t^2$ [$s^2$]; e/t [cm/s]; $e/t^2$ [$cm/s^2$].)
-Il movimento inizia con "a" e da quel punto si considerano gli spazi percorsi.
-b) Rappresentare graficamente in un sistema cartesiano ortogonale $e = f(t^2)$ considerando il tempo al quadrato sull'asse delle abscisse e lo spazio su quello delle ordinate.
-c) Qual è la forma della curva ottenuta? - Che significa? Con quale formula si relaziona questo grafico? Come si rivela, secondo i calcoli $e/t^2$? Con quale formula si relaziona questo grafico? Come si chiama questo movimento?
-d) rappresentare in un sistema cartesiano ortogonale l'abcisso del tempo e l'ordinato e/t. Qual è la grandezza della curva ottenuta? Come si fa e cosa significa? Con quale formula si relaziona questo grafico? Come si chiama questo movimento?
+a) Tenendo conto dei marchi registrati, completa la seguente tabella: (figura)
+(Colonne: n; e [cm]; t [s]; $t^2$ [$s^2$]; e/t [cm/s]; $e/t^2$ [$cm/s^2$].) Il moto inizia in "a" e da quel punto si considerano gli spazi percorsi.
+b) Rappresentare graficamente in un sistema cartesiano ortogonale $e = f(t^2)$ considerando il tempo al quadrato sull'asse delle ascisse e lo spazio su quello delle ordinate.
+c) Che forma ha la curva ottenuta? Che significato ha? Con quale formula metti in relazione questo grafico? Come risulta, secondo i calcoli $e/t^2$? Con quale formula metti in relazione questo grafico? Come si denomina questo movimento?
+d) Rappresentare, in un sistema cartesiano ortogonale, il tempo sulle ascisse e e/t sulle ordinate. Quale grandezza rappresenta la curva così ottenuta? Come risulta essere e che cosa significa? Con quale formula si mette in relazione questo grafico? Come si chiama questo moto?
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -1058,29 +1042,24 @@ d) rappresentare in un sistema cartesiano ortogonale l'abcisso del tempo e l'ord
 
 <div class="qlang-split" data-lang="en"></div>
 
-**11. Goya, currents - Tape study of the timer**
+**11. Goya, Corrientes - Study of the timer tapes**
 
-11. Goya, currents.
+11. Goya, Corrientes.
 
-The subject of the practice:
-Study the movements from the records on two pieces of timer tape. To represent them graphically. Relate them to the corresponding formulas.
-The following is the list of the countries:
-A timer is a device consisting of a vibrator that prints points at equal time intervals (for practical purposes, we will assume the 1 second intervals) on a tape that is fixed on a moving cart. Thus the distance between a point and another indicates the space travelled in that unit of time. For example, the equidistant marks on the tape indicate that in each unit of time the cart traveled the same spaces.
+Purpose of the practical exercise: To study the motions based on the records on two pieces of the timer tape. To represent them graphically. To relate them to the corresponding formulas. Procedure: The timer is a device consisting of a vibrator that marks dots at equal time intervals (for practical purposes, we will assume intervals of 1 second) on a tape attached to a moving cart. Therefore, the distance between one dot and the next indicates the distance traveled in that unit of time. Thus, for example, the equally spaced marks on the tape indicate that, in each unit of time, the cart traveled equal distances.
 
 First case:
-(a) In the light of the trade marks registered, complete the following table: (Figure)
-(Columns: n; e [cm]; t [s]; e/t [cm/s]. $n^\circ$: number of measurements; e: space; t: time.)
-The motion begins with "a" and from that point the spaces are considered to be traversed.
-(b) To represent graphically, using the corresponding scales in an orthogonal Cartesian system $e = f(t)$. To represent time on the axis of the abscises and space on the axis of the ordinates.
-(c) What magnitude does the curve obtained represent? What's the shape? What does that mean? What is the resulting formula for that motion? What is the name of this movement?
+a) Taking the trademarks into account, complete the following table: (figure)
+(Columns: n; e [cm]; t [s]; e/t [cm/s]. $n^\circ$: number of measurements; e: distance; t: time.) The motion starts at "a", and from that point the distances traveled are considered.
+b) Represent graphically, using the appropriate scales in an orthogonal Cartesian system $e = f(t)$. Plot time on the abscissa axis and space on the ordinate axis.
+c) What physical quantity does the obtained curve represent? What shape does it have? What does it mean? What is the formula resulting from that motion? What is the name of this motion?
 
 Second case:
-(a) In the light of the trade marks registered, complete the following table: (Figure)
-(Columnas: n; e [cm]; t [s]; $t^2$ [$s^2$]; e/t [cm/s]; $e/t^2$ [$cm/s^2$].)
-The motion begins with "a" and from that point the spaces are considered to be traversed.
-(b) Graphically represent in an orthogonal Cartesian system $e = f(t^2)$ taking time squared over the axis of the abscises and space over the ordered.
-(c) What is the shape of the curve obtained? What does that mean? What formula do you relate this chart to? What is the result, according to the calculations $e/t^2$? What formula do you relate this chart to? What is the name of this movement?
-(d) To represent time on the abscises and on the ordered e/t in an orthogonal Cartesian system. What magnitude does the curve thus obtained represent? What does it mean? What formula do you relate this chart to? What is the name of this movement?
+a) Taking the trademarks into account, complete the following table: (figure)
+(Columns: n; e [cm]; t [s]; $t^2$ [$s^2$]; e/t [cm/s]; $e/t^2$ [$cm/s^2$].) The motion starts at "a", and from that point the distances traveled are considered.
+b) Graphically represent in an orthogonal Cartesian system $e = f(t^2)$, taking time squared on the abscissa axis and space on the ordinate axis.
+c) What shape does the obtained curve have? What does it mean? Which formula do you use to relate this graph? What does it turn out to be according to the calculations $e/t^2$? Which formula do you use to relate this graph? What is this motion called?
+d) Represent, in an orthogonal Cartesian system, time on the abscissas and e/t on the ordinates. What physical quantity does the curve thus obtained represent? What does it turn out to be, and what does it mean? With which formula do you relate this graph? What is this type of motion called?
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -1190,13 +1169,18 @@ a) M' equidista di M' e M'; b) M' equidista di M' e M'; c) M' equidista di M' e 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**13. Navarro, Buenos Aires - Three moving objects M, M', M''**
+**13. Navarro, Buenos Aires - Three mobile elements M, M', M''**
 
 13. Navarro, Buenos Aires.
 
-Two moving objects, M and M', start simultaneously from A toward B, and at that same instant another one, M'', starts from B toward A. The distance AB = 90 km and the speeds of the moving objects are 6 km/h, 5 km/h and 9 km/h respectively.
-Determine graphically and analytically the times at which:
-a) M is equidistant from M' and M''; b) M' is equidistant from M and M''; c) M'' is equidistant from M and M'; d) M crosses paths with M''.
+Two mobile bodies, M and M', start simultaneously from A toward B, and at that same instant another, M'', starts from B toward A. The distance AB = 90 km, and the speeds of the mobile bodies are 6 km/h, 5 km/h, and 9 km/h, respectively. Determine graphically and analytically the times at which:
+a) M is equidistant from M' and M''; b) M' is equidistant from M and M''; c) M'' is equidistant from M and M'; d) M intersects M''.
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 
 
@@ -1367,23 +1351,23 @@ Preparare un rapporto contenente le seguenti voci:
 
 <div class="qlang-split" data-lang="en"></div>
 
-**16. Neuquen (experimental) - Speed in uniform rectilinear motion and coefficient of friction**
+**16. Neuquen (experimental) - MRU speed and friction coefficient**
 
 16. Neuquen (experimental).
 
 a) Measurement of speed in uniform rectilinear motion
 b) Determination of the coefficient of friction.
-For part a), an air track, a measuring tape, and a stopwatch are available. For part b), a track with a wooden block with different surface finishes (acrylic, wood, and leather), weights, a balance, a measuring tape, and a stopwatch.
-Prepare a report containing the following items:
-- Objective of the experiment
-- Description of the equipment
-- Mathematical model used
-- Data collection and processing; error treatment.
-- Observations and conclusions.
+For sub-item a), an air track, a measuring tape, and a stopwatch are available. For sub-item b), a track with a wooden block having different surface finishes (acrylic, wood, and leather), weights, a scale, a measuring tape, and a stopwatch are available. Prepare a report containing the following items: - Objective of the experiment - Description of the equipment - Mathematical model used - Acquisition and processing of data; error treatment. - Observations and conclusions.
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Error Propagation (metodo)|Error Propagation]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Block (object)|Block]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 
 
-<span class="atom-split" id="q21" data-atom="q21" data-title="Argentina 1992 Locale — Quesito 21" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/conservation-of-energy,argomento/meccanica,difficolta/3,multidisciplina/multi,object/pendulum,object/block,object/spring"></span>
+<span class="atom-split" id="q21" data-atom="q21" data-title="Argentina 1992 Locale — Quesito 21" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/conservation-of-energy,argomento/meccanica,difficolta/3,multidisciplina/multi,object/pendulum,object/block,object/spring,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -1580,16 +1564,16 @@ Puede utilizar la aproximacion $g = 10\ m/s^2$ para simplificar los calculos.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**20. Santa Rosa, La Pampa - Cochetta**
+**20. Santa Rosa, La Pampa - Cohete**
 
 20. Santa Rosa, La Pampa.
 
-Un razzo viene lanciato verticalmente verso l'alto con un'accelerazione costante di 5 g per 5". Il carburante finisce e quindi il motore si ferma.
-a) Calcolare l'altezza e la velocità a 5"
+Un razzo viene lanciato verticalmente verso l'alto con un'accelerazione costante di 5 g per 5". Quando il carburante finisce, il motore si ferma.
+a) calcolare l'altezza e la velocità ai 5"
 b) calcolare l'altezza massima raggiunta
-c) realizzare un grafico v-t (velocità in funzione del tempo) per tutto il movimento ascendente.
-d) quanto tempo ci vuole per raggiungere la massima altezza? (trova questo dato dal grafico - non fare più conti)
-L'approccio $g = 10\ m/s^2$ può essere utilizzato per semplificare i calcoli.
+c) Tracciare un grafico v-t (velocità in funzione del tempo) per tutto il moto ascendente.
+d) Quanto tempo impiega per raggiungere l'altezza massima? (ottieni questo dato dal grafico: non fare altri calcoli)
+È possibile utilizzare l'approssimazione $g = 10\ m/s^2$ per semplificare i calcoli.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -1599,16 +1583,22 @@ L'approccio $g = 10\ m/s^2$ può essere utilizzato per semplificare i calcoli.
 
 <div class="qlang-split" data-lang="en"></div>
 
-**20. Santa Rosa, La Pampa - Rocket**
+**20. Santa Rosa, La Pampa - Cohete**
 
 20. Santa Rosa, La Pampa.
 
-A rocket is fired vertically upward with a constant acceleration of 5 g for 5". The fuel runs out and therefore the engine stops.
+A rocket is launched vertically upward with a constant acceleration of 5 g for 5 seconds. The fuel runs out, and therefore the engine shuts down.
 a) calculate the height and velocity at 5"
 b) calculate the maximum height reached
-c) make a v-t graph (velocity as a function of time) for the entire upward motion.
-d) how long does it take to reach the maximum height? (obtain this data from the graph - do not do any more calculations)
-You may use the approximation $g = 10\ m/s^2$ to simplify the calculations.
+c) Draw a v-t graph (velocity as a function of time) for the entire upward motion.
+d) How long does it take to reach the maximum height? (Obtain this value from the graph—don't do any more calculations.)
+You can use the approximation $g = 10\ m/s^2$ to simplify the calculations.
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Projectile (object)|Projectile]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 
 
@@ -1651,13 +1641,19 @@ b) Quanto dura il viaggio?
 
 <div class="qlang-split" data-lang="en"></div>
 
-**21. Ibarreta, Formosa - Formosa-Pirane Bus**
+**21. Ibarreta, Formosa - Formosa-Pirane Colectivo**
 
 21. Ibarreta, Formosa.
 
-A bus leaves Formosa at 0:30 hs. toward Pirane (100 km) at 60 km/h. There it stops for 15 minutes and starts from rest with an acceleration of $200\ km/s^2$ until Fontana (81 km) where it stops for 5 minutes and continues the trip to Ibarreta (202 km from Formosa) at 70 km/h.
-a) What time does it arrive at Ibarreta?
-b) How long does the trip last?
+A bus departs from Formosa at 0:30 a.m. for Pirane (100 km) at 60 km/h. There it stops for 15 minutes, and part of the rest period is spent accelerating at $200\ km/s^2$ until Fontana (81 km), where it stops for 5 minutes and continues the journey to Ibarreta (202 km from Formosa) at 70 km/h.
+a) What time does it arrive in Ibarreta?
+b) How long does the journey take?
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 
 
@@ -1697,26 +1693,17 @@ Escala: 1 cm = 5 segundos; 1 cm = 20 m/seg
 
 <div class="qlang-split" data-lang="it"></div>
 
-**22. General Galarza, Entre Rios - Grafico spazio-tempo**
+**22. Generale Galarza, Entre Rios - Grafico spazio-tempo**
 
-22. General Galarza, Tra i Rios.
+22. Generale Galarza, Entre Rios.
 
-Date le seguenti figure, calcolare: (figura, grafico e-t con punti A,B,C,D,E,F,G,H,I,J)
-a) In quali intervalli di tempo il movimento è uniforme? E perché?
-b) Quanto vale la velocità in questi intervalli di tempo?
-c) Calcolare il valore dell'accelerazione. giustifica la tua risposta.
-d) Indicare sul grafico il percorso spaziale della macchina e calcolare il suo valore.
-e) Indicare quando il movello arriva di nuovo, al punto di partenza del suo movimento perché?
-f) Dove si verifica un'accelerazione negativa? - Lo giustifichi.
-g) Calcolare l'accelerazione in intervalli di tempo con movimento uniformemente variabile.
-h) Indicare sul grafico dove si verifica tale movimento. E perché?
-i) A che punto del grafico si annulla tutta la velocità? giustifica.
-(j) Indicare e giustificare dove raggiunge l'accelerazione e la velocità valori massimi e minimi.
-k) Trovare lo spazio percorso dalla macchina durante i primi 8 secondi.
-L) Cosa è successo ai punti: A-B-C-D-E-F-G-H-I-J? giustifica la tua risposta.
-Scala: 1 cm = 5 secondi; 1 cm = 20 m/sec
-
-
+Dato il seguente grafico, calcolare: (figura, grafico e-t con i punti A,B,C,D,E,F,G,H,I,J)
+a) In quali intervalli di tempo il moto è uniforme? E perché?
+b) Quanto vale la velocità in tali intervalli di tempo?
+c) Calcoli il valore dell'accelerazione. Giustifichi la sua risposta.
+d) Indica nel grafico fornito lo spazio percorso dal mobile e calcola il suo valore.
+e) Indichi in quale momento il mobile ritorna al punto di partenza del suo moto, e perché?
+f) Dove esiste un'accelerazione negativa? Giustificalo. g) Calcolare l'accelerazione in intervalli di tempo con moto uniformemente variato. h) Indica sul grafico dove avviene tale moto. E perché? i) In quale punto del grafico ogni velocità si annulla? Giustifica. j) Dove l'accelerazione e la velocità raggiungono i valori massimi e minimi? Indica e giustifica. k) Trovare lo spazio percorso dal mobile durante i primi 8 secondi. l) Cosa è successo nei punti: A-B-C-D-E-F-G-H-I-J? Giustifica la tua risposta. Scala: 1 cm = 5 secondi; 1 cm = 20 m/s
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Graph Linearization (metodo)|Graph Linearization]]
@@ -1802,6 +1789,8 @@ A trench mortar fires a projectile at an angle of $53^\circ$ above the horizonta
 **Objects:** [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
+
+
 <span class="atom-split" id="q28" data-atom="q28" data-title="Argentina 1992 Locale — Quesito 28" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/newtonian-mechanics,argomento/meccanica,difficolta/3,multidisciplina/mono,object/rope-string"></span>
 
 <div class="qlang-switch" data-default="es"></div>
@@ -1819,7 +1808,7 @@ b) Indique claramente que hipotesis y simplificaciones ha tenido en cuenta para 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 
@@ -1836,7 +1825,7 @@ b) Indicare chiaramente che ipotesi e semplificazioni ha preso in considerazione
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -1852,7 +1841,7 @@ If you tie five pieces of metal along a rope, keep the entire chain suspended ve
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 
@@ -2133,7 +2122,9 @@ A car moves at a constant speed of 30 m/s. If the diameter of the wheels is 120 
 **Objects:** [[Wheel (object)|Wheel]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
-<span class="atom-split" id="q34" data-atom="q34" data-title="Argentina 1992 Locale — Quesito 34" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/newtonian-mechanics,argomento/meccanica,difficolta/3,multidisciplina/mono,object/block,object/rope-string"></span>
+
+
+<span class="atom-split" id="q34" data-atom="q34" data-title="Argentina 1992 Locale — Quesito 34" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/newtonian-mechanics,argomento/meccanica,difficolta/3,multidisciplina/mono,object/block,object/rope-string,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -2154,7 +2145,7 @@ f) todo el trabajo realizado sobre el trineo se transforma en energia cinetica? 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Block (object)|Block]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Block (object)|Block]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 
@@ -2175,7 +2166,7 @@ f) tutto il lavoro svolto sul scheletro si trasforma in energia cinetica? Spiega
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Block (object)|Block]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Block (object)|Block]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -2195,8 +2186,10 @@ f) Does all the work done on the sled get converted into kinetic energy? Explain
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Block (object)|Block]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Block (object)|Block]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
+
+
 
 <span class="atom-split" id="q35" data-atom="q35" data-title="Argentina 1992 Locale — Quesito 35" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/conservation-of-energy,argomento/meccanica,difficolta/3,multidisciplina/mono,object/spring,object/inclined-plane,object/block"></span>
 
@@ -2223,7 +2216,7 @@ En la base de un plano inclinado a 60 grados hay un resorte de $K = 4000$(N/m) y
 
 31. San Nicolas, Buenos Aires.
 
-Alla base di un piano inclinato di 60 gradi c'è una molla di $K = 4000$(N/m) e lunghezza 1.2(M). La forza di attrito tra un corpo e il piano inclinato è di 2(N). L'altezza del piano inclinato è di 18(M). Calcolare la compressione da applicare alla molla per raggiungere la fossa che si trova a 10(M) dalla base del piano inclinato. (figura)
+Alla base di un piano inclinato di 60 gradi c'è una molla di $K = 4000$(N/m) e lunghezza 1.2(M). La forza di rottura tra un corpo e il piano inclinato è di 2(N). L'altezza del piano inclinato è di 18 m. Calcolare la compressione che deve essere esercitata sulla molla per raggiungere il pozzo che si trova a 10 mm) dalla base del piano inclinato. (Figura)
 
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Hooke's Law (metodo)|Hooke's Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -2247,7 +2240,7 @@ At the base of a plane tilted to 60 degrees there is a spring of $K = 4000$(N/m)
 
 
 
-<span class="atom-split" id="q36" data-atom="q36" data-title="Argentina 1992 Locale — Quesito 36" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/rigid-body-statics,argomento/meccanica,difficolta/3,multidisciplina/multi,object/pulley,object/block,object/cylinder"></span>
+<span class="atom-split" id="q36" data-atom="q36" data-title="Argentina 1992 Locale — Quesito 36" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/rigid-body-statics,argomento/meccanica,difficolta/3,multidisciplina/multi,object/pulley,object/block,object/cylinder,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -2278,14 +2271,14 @@ C) Dinamometro suspendido del techo, sosteniendo en agua un cilindro de aluminio
 
 <div class="qlang-split" data-lang="it"></div>
 
-**32. Mar del Plata, Buenos Aires - Lezioni del dinamometro**
+**32. Mar del Plata, Buenos Aires - Letture del dinamometro**
 
 32. Mar del Plata, Buenos Aires.
 
-Per ciascun caso di seguito, calcolare il valore indicato dal dinamometro. In ogni caso, disprezziare la massa delle corde, delle pole e del dinamometro. Disprezzi anche ogni friczione o frattura. (Figura)
-A) Dinamometro orizzontale con 50 Kg appeso da ogni estremità per via di polea.
-B) Dinamometro orizzontale su un tavolo con blocco di 20 Kg e, per una polla, 50 Kg appeso.
-C) Dynamometro sospeso dal tetto, sostenendo in acqua un cilindro di alluminio ($\phi = 0.10$ m diametro; $\delta_{AL} = 2.7\ gr/cm^3$; $\delta_{agua} = 1\ gr/cm^3$; immerso 0,15 m).
+Per ciascuno dei seguenti casi, calcolare il valore che indicherebbe il dinamometro. In tutti i casi, trascurare la massa delle corde, delle pulegge e del dinamometro. Trascurare inoltre ogni attrito o sfregamento. (figura)
+A) Dinamometro orizzontale con 50 kg appesi a ciascuna estremità tramite rispettive pulegge.
+B) Dinamometro orizzontale montato su un tavolo, con un blocco da 20 kg e, tramite una puleggia, 50 kg appesi.
+C) Dinamometro sospeso dal soffitto, che sostiene in acqua un cilindro di alluminio (diametro $\phi = 0.10$ m; $\delta_{AL} = 2.7\ gr/cm^3$; $\delta_{agua} = 1\ gr/cm^3$; immerso per 0,15 m).
 
 
 <!--fig:start-->
@@ -2302,14 +2295,15 @@ C) Dynamometro sospeso dal tetto, sostenendo in acqua un cilindro di alluminio (
 
 <div class="qlang-split" data-lang="en"></div>
 
-**32. Mar del Plata, Buenos Aires - Dynamometer readings**
+**32. Mar del Plata, Buenos Aires - Dynamometer Readings**
 
 32. Mar del Plata, Buenos Aires.
 
-For each of the following cases, calculate the value that the dynamometer will indicate. In all cases neglect the mass of the ropes, the pulleys and the dynamometer. Also neglect all friction or rubbing. (figure)
-A) Horizontal dynamometer with 50 kg hanging from each end by separate pulleys.
-B) Horizontal dynamometer on a table with a 20 kg block and, over a pulley, 50 kg hanging.
-C) Dynamometer suspended from the ceiling, holding in water an aluminum cylinder ($\phi = 0.10$ m diameter; $\delta_{AL} = 2.7\ gr/cm^3$; $\delta_{agua} = 1\ gr/cm^3$; submerged 0.15 m).
+For each of the following cases, calculate the value that the dynamometer would indicate. In all cases, neglect the mass of the ropes, the pulleys, and the dynamometer. Also neglect all friction or rubbing. (figure)
+A) Horizontal dynamometer with 50 kg hanging from each end via separate pulleys.
+B) Horizontal dynamometer on a table, with a 20 kg block and, via a pulley, 50 kg hanging.
+C) A dynamometer suspended from the ceiling, holding an aluminum cylinder in water ($\phi = 0.10$ m in diameter; $\delta_{AL} = 2.7\ gr/cm^3$; $\delta_{agua} = 1\ gr/cm^3$; submerged 0.15 m).
+
 
 <!--fig:start-->
 ![[Cuadernillo_1992_p13_f1.png]]
@@ -2317,9 +2311,15 @@ C) Dynamometer suspended from the ceiling, holding in water an aluminum cylinder
 ![[Cuadernillo_1992_p14_f3.png]]
 <!--fig:end-->
 
+**Topic:** [[Rigid Body Statics]], [[Fluid Mechanics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Pulley (object)|Pulley]], [[Block (object)|Block]], [[Cylinder (object)|Cylinder]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 
-<span class="atom-split" id="q37" data-atom="q37" data-title="Argentina 1992 Locale — Quesito 37" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/newtonian-mechanics,argomento/meccanica,difficolta/2,multidisciplina/mono"></span>
+
+<span class="atom-split" id="q37" data-atom="q37" data-title="Argentina 1992 Locale — Quesito 37" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/newtonian-mechanics,argomento/meccanica,difficolta/2,multidisciplina/mono,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -2364,6 +2364,7 @@ I dati: $v = 1$ (m/s); $h = (1.8$ m; $H = (3.8$ M.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
+**Risposta:** **1.9 m/s** · *risposta dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -2384,10 +2385,11 @@ Datos: $v = 1$ (m/s); $h = (1.8$ m); $H = (3.8$ M).
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
+**Answer:** **1.9 m/s** · *deduced answer, not official*
 
 
 
-<span class="atom-split" id="q38" data-atom="q38" data-title="Argentina 1992 Locale — Quesito 38" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/rotational-dynamics,argomento/meccanica,difficolta/3,multidisciplina/mono,object/disk"></span>
+<span class="atom-split" id="q38" data-atom="q38" data-title="Argentina 1992 Locale — Quesito 38" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/rotational-dynamics,argomento/meccanica,difficolta/3,multidisciplina/mono,object/disk,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -2410,13 +2412,13 @@ b) A que velocidad maxima puede girar sin resbalar
 
 <div class="qlang-split" data-lang="it"></div>
 
-**34. Mercedes, Buenos Aires - Nino in piattaforma rotatoria**
+**34. Mercedes, Buenos Aires - Nino sulla rotatoria**
 
 34. Mercedes, Buenos Aires.
 
-Un bambino di 43,5 kg si trova seduto su una piattaforma orizzontale rotante a 1,22 metri dall'asse di rotazione. Se il coefficiente di rottura statica è di 0,1
-a) Qual è la massima forza laterale disponibile per impedire il riscalzo
-b) A che velocità massima può girare senza scivolare
+Un bambino di 43,5 kg è seduto su una piattaforma orizzontale rotante a una distanza di 1,22 m dall'asse di rotazione. Se il coefficiente di attrito statico è 0,1
+a) Qual è la forza laterale massima disponibile per impedire che scivoli?
+b) A quale velocità massima può ruotare senza slittare?
 
 **Topic:** [[Rotational Dynamics]], [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
@@ -2426,17 +2428,23 @@ b) A che velocità massima può girare senza scivolare
 
 <div class="qlang-split" data-lang="en"></div>
 
-**34. Mercedes, Buenos Aires - Child on a rotating platform**
+**34. Mercedes, Buenos Aires - Nino at the Roundabout**
 
 34. Mercedes, Buenos Aires.
 
-A 43.5 kg child is sitting on a horizontal rotating platform at a distance of 1.22 m from the axis of rotation. If the coefficient of static friction is 0.1
-a) What is the maximum lateral force available to prevent him from slipping
-b) At what maximum speed can it rotate without slipping
+A child weighing 43.5 kg is sitting on a horizontal rotating platform at a distance of 1.22 m from the axis of rotation. If the coefficient of static friction is 0.1
+a) What is the maximum available lateral force to prevent it from slipping?
+b) At what maximum speed can it rotate without slipping?
+
+**Topic:** [[Rotational Dynamics]], [[Newtonian Mechanics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Disk (object)|Disk]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 
 
-<span class="atom-split" id="q39" data-atom="q39" data-title="Argentina 1992 Locale — Quesito 39" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/conservation-of-energy,argomento/meccanica,difficolta/4,multidisciplina/multi,object/block,object/inclined-plane"></span>
+<span class="atom-split" id="q39" data-atom="q39" data-title="Argentina 1992 Locale — Quesito 39" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/conservation-of-energy,argomento/meccanica,difficolta/4,multidisciplina/multi,object/block,object/inclined-plane,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -2527,6 +2535,7 @@ Un motore con un rendimento del 90% è installato su una gru di rendimento pari 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
+**Risposta:** **0,408 m/s** \* · *risposta dubbia: dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -2541,6 +2550,7 @@ A 90% engine is installed on a 40% crane. Knowing that the power supplied is 5 K
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
+**Answer:** **0,408 m/s** \* · *doubtful answer: deduced, not official*
 
 
 
@@ -2575,13 +2585,11 @@ d) Cual es la velocidad con que cae el paquete sobre el camion?
 
 37. Ledesma, Jujuy.
 
-La figura mostra un aereo che vola a 490 metri. con una velocità di 370 km/h, sopra una strada. Per questo si muove un camion, in senso contrario all'aereo. Nel momento rappresentato (che prenderemo come $t = 0$), la distanza tra l'aereo e il camion (misurata orizzontalmente) è di 1,2 Km. Se l'aereo fa cadere un pacchetto per farlo cadere direttamente nella cassa del camion, determinare: (figura, $h = 490$ m, 1,2 Km)
-a) Il tempo di caduta del pacco
-b) Qual è la velocità del camion per farlo?
+La figura mostra un aereo che vola a 490 m di altezza con una velocità di 370 km/h, sopra una strada. Su questa strada si muove un camion, in direzione opposta a quella dell'aereo. Nell'istante rappresentato (che prenderemo come $t = 0$), la distanza tra l'aereo e il camion (misurata orizzontalmente) è di 1,2 km. Se l'aereo lascia cadere un pacco affinché cada proprio nella cassa del camion, determini: (figura, $h = 490$ m, 1,2 km)
+a) Il tempo che impiega il pacco a cadere
+b) Quale deve essere la velocità del camion affinché ciò accada?
 c) Qual è la distanza percorsa dal camion?
-d) A che velocità cade il pacco sul camion?
-
-
+d) Qual è la velocità con cui il pacco cade sul camion?
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -2652,14 +2660,20 @@ c) A che velocità si sta percorrendo il passeggero?
 
 <div class="qlang-split" data-lang="en"></div>
 
-**38. San Juan - Passenger and train**
+**38. San Juan - Passenger and Train**
 
 38. San Juan.
 
-A passenger who regularly takes the train to return home usually arrives at her town's station at 5 pm, exactly at the time when her family's car comes to pick her up. One day she leaves work earlier and takes the train that arrives at the station at 4 pm, so she decides to walk toward the house and immediately sets off along the same route her husband follows. He leaves the house at the usual time, driving at the usual speed of 45 km/h. They meet on the way, they go home at the same speed, and they arrive twelve minutes earlier than usual.
-a) What distance did the passenger walk?
-b) At what time did the spouses meet?
-c) At what speed did the passenger walk?
+A female passenger who regularly takes the train home usually arrives at the station in her hometown at 5 p.m., exactly at the time her husband arrives to pick her up in the family car. One day, she leaves work earlier and takes the train that arrives at the station at 4 p.m.; she then decides to walk home and sets off immediately along the same route her husband takes. He leaves the house at the usual time and drives at the usual speed of 45 km/h. They meet on the way, head home at the same speed, and arrive twelve minutes earlier than usual.
+a) How far did the passenger travel?
+b) What time did the spouses meet?
+c) At what speed is the passenger walking?
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 
 
@@ -2756,14 +2770,14 @@ c) Calcular los valores anteriores para una radio de 1 m.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**40. Capitale federale - Corpo in giro (loop)**
+**40. Capital Federal - Corpo in riccio (loop)**
 
-40. Capitale federale.
+40. Capitale Federale.
 
-Indicare la quota da cui deve essere abbassato il corpo C (Fig. 1) nei seguenti casi: (figura, piano inclinato di altezza $h_c$ che collega con un riso circolare di radius R, angolo $\theta$ in B)
-a) Per evitare che il corpo cadga al punto A
-b) Per che la velocità di passaggio del punto B sia di 10 m/s
-(c) Calcolare i valori precedenti per un raggio di 1 m.
+Trovare l'altezza da cui si deve lasciar cadere il corpo C (fig.) nei seguenti casi: (figura, piano inclinato di altezza $h_c$ che si collega a una spirale circolare di raggio R, angolo $\theta$ in B)
+a) Affinché il corpo non cada quando raggiunge il punto A
+b) Affinché, passando per il punto B, la sua velocità sia di 10 m/s
+c) Calcolare i valori precedenti per un raggio di 1 m.
 
 
 <!--fig:start-->
@@ -2778,14 +2792,14 @@ b) Per che la velocità di passaggio del punto B sia di 10 m/s
 
 <div class="qlang-split" data-lang="en"></div>
 
-**40. The amount of the capital injection shall be calculated as follows:**
+**40. Capital Federal - Loop Body (loop)**
 
-40. Federal capital.
+40. Capital Federal.
 
-Find the height from which the body C (Fig.) should be dropped in the following cases: (Figure, slope plane of height $h_c$ connecting to a circular R-radius ridge, angle $\theta$ in B)
-(a) To prevent the body from falling when it reaches point A
-(b) To have a speed of 10 m/s when passing through point B
-(c) Calculate the above values for a radius of 1 m.
+Find the height from which body C must be dropped (Fig.) in the following cases: (figure, inclined plane of height $h_c$ connecting to a circular loop of radius R, angle $\theta$ at B)
+a) So that the body does not fall when it reaches point A
+b) So that, when passing through point B, its speed is 10 m/s
+c) Calculate the above values for a radius of 1 m.
 
 
 <!--fig:start-->
@@ -2820,7 +2834,7 @@ La particula de la figura de masa = 10 g esta unida al extremo de un hilo y reco
 **Topic:** [[Rotational Dynamics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Conservation Laws (metodo)|Conservation Laws]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Block (object)|Block]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 
@@ -2840,7 +2854,7 @@ La particella della figura di massa = 10 g è legata all'estremità di un filo e
 **Topic:** [[Rotational Dynamics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Conservation Laws (metodo)|Conservation Laws]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Block (object)|Block]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -2859,7 +2873,7 @@ The particle of the mass figure = 10 g is attached to the end of a thread and fo
 **Topic:** [[Rotational Dynamics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Conservation Laws (metodo)|Conservation Laws]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Block (object)|Block]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 
@@ -2956,6 +2970,7 @@ Una scarafaggio di massa $m = 2$ g corre in senso antiorario intorno al bordo di
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Disk (object)|Disk]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
+**Risposta:** **145/26 rad/s ≈ 5,58 rad/s** \* · *risposta dubbia: dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -2975,10 +2990,11 @@ A mass cockroach $m = 2$ g runs counterclockwise around the edge of a disk that 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Disk (object)|Disk]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
+**Answer:** **145/26 rad/s ≈ 5,58 rad/s** \* · *doubtful answer: deduced, not official*
 
 
 
-<span class="atom-split" id="q48" data-atom="q48" data-title="Argentina 1992 Locale — Quesito 48" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/conservation-of-energy,argomento/meccanica,difficolta/4,multidisciplina/multi,object/pendulum,object/block"></span>
+<span class="atom-split" id="q48" data-atom="q48" data-title="Argentina 1992 Locale — Quesito 48" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/conservation-of-energy,argomento/meccanica,difficolta/4,multidisciplina/multi,object/pendulum,object/block,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -3085,7 +3101,7 @@ The impact occurs in such a way that the projectile is embedded in the platform.
 
 
 
-<span class="atom-split" id="q50" data-atom="q50" data-title="Argentina 1992 Locale — Quesito 50" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/conservation-of-energy,argomento/meccanica,difficolta/3,multidisciplina/mono,object/disk,object/spring"></span>
+<span class="atom-split" id="q50" data-atom="q50" data-title="Argentina 1992 Locale — Quesito 50" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/conservation-of-energy,argomento/meccanica,difficolta/3,multidisciplina/mono,object/disk,object/spring,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -3134,7 +3150,7 @@ A disk of mass $m = 1$ kgr is on a horizontal table; in the center of the table 
 
 
 
-<span class="atom-split" id="q51" data-atom="q51" data-title="Argentina 1992 Locale — Quesito 51" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/rotational-dynamics,argomento/meccanica,difficolta/2,multidisciplina/multi,object/planet"></span>
+<span class="atom-split" id="q51" data-atom="q51" data-title="Argentina 1992 Locale — Quesito 51" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/rotational-dynamics,argomento/meccanica,difficolta/2,multidisciplina/multi,object/planet,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -3270,7 +3286,7 @@ Un bloque de masa 200 g descansa sobre otro de masa 800 g. El conjunto es arrast
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Block (object)|Block]], [[Pulley (object)|Pulley]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Block (object)|Block]], [[Pulley (object)|Pulley]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 
@@ -3290,7 +3306,7 @@ Un blocco di massa di 200 g si posa su un altro di massa di 800 g. L'insieme è 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Block (object)|Block]], [[Pulley (object)|Pulley]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Block (object)|Block]], [[Pulley (object)|Pulley]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -3309,7 +3325,7 @@ A block of 200 g rests on another block of 800 g. The assembly is dragged at a c
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Block (object)|Block]], [[Pulley (object)|Pulley]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Block (object)|Block]], [[Pulley (object)|Pulley]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 
@@ -3427,7 +3443,7 @@ A 3 m high hollow cylinder rotates around its axis with uniform motion, at a rat
 
 
 
-<span class="atom-split" id="q56" data-atom="q56" data-title="Argentina 1992 Locale — Quesito 56" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/rotational-dynamics,argomento/meccanica,difficolta/4,multidisciplina/multi,object/cart,object/inclined-plane,object/pulley"></span>
+<span class="atom-split" id="q56" data-atom="q56" data-title="Argentina 1992 Locale — Quesito 56" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/rotational-dynamics,argomento/meccanica,difficolta/4,multidisciplina/multi,object/cart,object/inclined-plane,object/pulley,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -3480,15 +3496,14 @@ c) La forza normale esercitata dal binario sul carrello.
 
 <div class="qlang-split" data-lang="en"></div>
 
-**52. The following conditions shall apply:**
+**52. Salta - Rotating Inclined Rail**
 
-52. Jump in.
+52. Jump.
 
-A 30 tilted rail with the horizontal over which a cart of 2 kg mass can slide without friction at a height $H = 1$m as indicated and is connected by a rope to a second mass, which hangs from the bottom of the rail by means of a pulley. If now the rail is rotated at 400 rpm with respect to a vertical axis, coinciding with the rope it is observed that the second mass is at rest in a vertical direction. (Figure)
-Find out:
-(a) The tension of the rope.
-(b) The value of the mass suspended.
-(c) The normal force exerted by the rail over the wagon.
+There is an inclined rail 30 at 30° to the horizontal, on which a cart of mass 2 kg can slide without friction; the cart is at a height of $H = 1$ m as indicated, and it is also connected by a rope to a second mass that hangs from the lower end of the rail via a pulley. If the rail is now rotated at 400 rpm about a vertical axis coinciding with the rope, it is observed that the second mass is at rest in a vertical direction. (figure) Find:
+a) The tension of the string.
+b) The value of the suspended mass.
+c) The normal force exerted by the rail on the cart.
 
 
 <!--fig:start-->
@@ -3503,7 +3518,7 @@ Find out:
 
 
 
-<span class="atom-split" id="q57" data-atom="q57" data-title="Argentina 1992 Locale — Quesito 57" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Onde e Oscillazioni,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/2,multidisciplina/mono,object/spring"></span>
+<span class="atom-split" id="q57" data-atom="q57" data-title="Argentina 1992 Locale — Quesito 57" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Onde e Oscillazioni,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/2,multidisciplina/mono,object/spring,topic/oscillations-e-waves,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -3524,7 +3539,7 @@ Se aplica una fuerza de 1 Newton, para desplazar 10 cm. de la posicion de equili
 
 <div class="qlang-split" data-lang="it"></div>
 
-**53. Formosa - Massa a molla oscilante**
+**53. Formosa - Massa a primavera oscilante**
 
 53. - È bellissimo.
 
@@ -3552,7 +3567,7 @@ A force of 1 Newton is applied to displace 10 cm. of the equilibrium position a 
 
 
 
-<span class="atom-split" id="q58" data-atom="q58" data-title="Argentina 1992 Locale — Quesito 58" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Onde e Oscillazioni,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/3,multidisciplina/mono,object/spring,object/block"></span>
+<span class="atom-split" id="q58" data-atom="q58" data-title="Argentina 1992 Locale — Quesito 58" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Onde e Oscillazioni,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/3,multidisciplina/mono,object/spring,object/block,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -3578,16 +3593,16 @@ e. Periodo del movimiento
 
 <div class="qlang-split" data-lang="it"></div>
 
-**54. Capitale federale - MAS risorsa orizzontale**
+**54. Capital Federal - MAS molla orizzontale**
 
-54. Capitale federale.
+54. Capitale Federale.
 
-Un corpo di 0,5 kg soggetto a una resorte descrive un semplice movimento armonico su un piano orizzontale. Se l'ampiezza è di 0,1 m e l'energia meccanica totale del sistema è conservata ed è di 0,25J, determinare:
+Un corpo di 0,5 kg soggetto a una molla descrive un moto armonico semplice su un piano orizzontale. Se l'ampiezza è di 0,1 m e l'energia meccanica totale del sistema si conserva ed è pari a 0,25 J, determinare:
 a. Costante elastica della molla
 b. Velocità massima
-c. L'allungamento nel momento in cui l'energia cinetica è la metà dell'energia potenziale elastica
-d. Modulo di velocità quando l'allungamento è di 0,05 m
-e. Periodo di movimento
+c. Allungamento nell'istante in cui l'energia cinetica è la metà dell'energia potenziale elastica
+d. Modulo della velocità quando l'elongazione è di 0,05 m
+e. Periodo del movimento
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Hooke's Law (metodo)|Hooke's Law]]
@@ -3597,16 +3612,16 @@ e. Periodo di movimento
 
 <div class="qlang-split" data-lang="en"></div>
 
-**54. The amount of the capital injection is EUR 10 million.**
+**54. Capital Federal - MAS horizontal spring**
 
-54. Federal capital.
+54. Capital Federal.
 
-A 0.5 kg body subject to a spring describes a simple harmonic movement over a horizontal plane. If the width is 0,1 m and the total mechanical energy of the system is conserved and is 0,25 J, determine:
-a. Elastic spring constant
+A 0.5 kg body attached to a spring undergoes simple harmonic motion on a horizontal plane. If the amplitude is 0.1 m and the total mechanical energy of the system is conserved at 0.25 J, determine:
+a. Spring elastic constant
 b. Maximum speed
-c. Elongation in the instant where the kinetic energy is half the elastic potential energy
-d. Speed module when elongation is 0.05 m
-e. Period of movement
+c. Elongation at the instant when the kinetic energy is half of the elastic potential energy
+d. Modulus of velocity when the elongation is 0.05 m
+e. Period of the motion
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Hooke's Law (metodo)|Hooke's Law]]
@@ -3637,7 +3652,7 @@ En el interior de un recipiente cerrado con agua se pueden liberar pequenas burb
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Bubble (object)|Bubble]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Bubble (object)|Bubble]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 
@@ -3658,7 +3673,7 @@ All'interno di un contenitore chiuso con acqua si possono rilasciare piccole bol
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Bubble (object)|Bubble]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Bubble (object)|Bubble]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -3678,7 +3693,7 @@ Inside a sealed container with water, small air bubbles can be released. Describ
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Bubble (object)|Bubble]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Bubble (object)|Bubble]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 
@@ -3705,7 +3720,7 @@ Un tanque esta lleno de agua hasta una altura "H". Tiene un orificio en una de s
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 
@@ -3727,7 +3742,7 @@ Un serbatoio è pieno di acqua fino a un'altezza "H". Ha un orificio in una dell
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -3748,12 +3763,12 @@ A tank is filled with water to a height of "H". It has a hole in one of its wall
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 
 
-<span class="atom-split" id="q61" data-atom="q61" data-title="Argentina 1992 Locale — Quesito 61" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Fluidi,topic/fluid-mechanics,argomento/fluidi,difficolta/3,multidisciplina/multi,object/spring,object/tank-container"></span>
+<span class="atom-split" id="q61" data-atom="q61" data-title="Argentina 1992 Locale — Quesito 61" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Fluidi,topic/fluid-mechanics,argomento/fluidi,difficolta/3,multidisciplina/multi,object/spring,object/tank-container,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -3776,20 +3791,17 @@ mercurio.......$136\ N/dm^3$.
 **Topic:** [[Fluid Mechanics]], [[Elasticity & Materials]]
 **Metodi:** [[Hooke's Law (metodo)|Hooke's Law]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Spring (object)|Spring]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Spring (object)|Spring]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**57. Rio Segundo, Cordoba - Risorsa in olio e soluzione**
+**57. Rio Segundo, Cordoba - Molla in olio e soluzione**
 
-57. Rio Segundo, Cordoba.
+57. Rio Segundo, Córdoba.
 
-Un corpo di metallo attaccato ad una resorte di costante $k = 50$ N/m. produce un abbreviamento di 8 cm. quando immersi in olio ($\rho = 9\ N/dm^3$). Se il corpo viene immerso in una soluzione sconosciuta, si ottiene un ridimensionamento del resortimento di 11 cm. Identifica la soluzione secondo la tabella allegata. (Figura)
-gasolina........$7\ N/dm^3$.
-Glicerina......$12.4\ N/dm^3$.
-il mercurio.......$136\ N/dm^3$.
+Un corpo metallico collegato a una molla con costante $k = 50$ N/m produce un accorciamento di 8 cm quando viene immerso nell'olio ($\rho = 9\ N/dm^3$.). Quando detto corpo viene immerso in una soluzione sconosciuta, la molla si accorcia di 11 cm. Identifichi la soluzione in base alla tabella allegata. (figura) benzina........$7\ N/dm^3$. Glicerina......$12.4\ N/dm^3$. mercurio.......$136\ N/dm^3$.
 
 
 <!--fig:start-->
@@ -3799,19 +3811,16 @@ il mercurio.......$136\ N/dm^3$.
 **Topic:** [[Fluid Mechanics]], [[Elasticity & Materials]]
 **Metodi:** [[Hooke's Law (metodo)|Hooke's Law]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Spring (object)|Spring]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Spring (object)|Spring]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
 **57. Rio Segundo, Cordoba - Oil and solution spring**
 
-57. Rio Segundo, Cordoba. It's the first one.
+57. Rio Segundo, Cordoba.
 
-A metal body attached to a spring of constant $k = 50$ N/m. The resulting shortening is 8 cm. when immersed in oil ($\rho = 9\ N/dm^3$). When the body is immersed in an unknown solution, the spring shortened by 11 cm. Identify the solution according to the table attached. (Figure)
-gasolina........$7\ N/dm^3$.
-Glycerin is a ...$12.4\ N/dm^3$.
-mercurio.......$136\ N/dm^3$.
+A metal body attached to a spring with a constant of $k = 50$ N/m undergoes a shortening of 8 cm when immersed in oil ($\rho = 9\ N/dm^3$.). When this body is immersed in an unknown solution, the spring shortens by 11 cm. Identify the solution according to the attached table. (figure) gasoline........$7\ N/dm^3$. Glycerin......$12.4\ N/dm^3$. Mercury.......$136\ N/dm^3$.
 
 
 <!--fig:start-->
@@ -3821,7 +3830,7 @@ mercurio.......$136\ N/dm^3$.
 **Topic:** [[Fluid Mechanics]], [[Elasticity & Materials]]
 **Metodi:** [[Hooke's Law (metodo)|Hooke's Law]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Spring (object)|Spring]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Spring (object)|Spring]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 
@@ -3891,7 +3900,7 @@ A que altura debera estar el tanque con respecto a la vereda?
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 
@@ -3907,7 +3916,7 @@ A che altezza dovrebbe essere il serbatoio rispetto al vialetto?
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -3922,7 +3931,7 @@ How high should the tank be with respect to the alley?
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 
@@ -3979,7 +3988,7 @@ The answer above, depends on the shape of the cube? Basically his answer.
 
 
 
-<span class="atom-split" id="q65" data-atom="q65" data-title="Argentina 1992 Locale — Quesito 65" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Fluidi,topic/fluid-mechanics,argomento/fluidi,difficolta/4,multidisciplina/multi,object/block,object/pulley,object/inclined-plane"></span>
+<span class="atom-split" id="q65" data-atom="q65" data-title="Argentina 1992 Locale — Quesito 65" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Fluidi,topic/fluid-mechanics,argomento/fluidi,difficolta/4,multidisciplina/multi,object/block,object/pulley,object/inclined-plane,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -4014,20 +4023,17 @@ h) Peso del cuerpo A
 
 <div class="qlang-split" data-lang="it"></div>
 
-**61. Capitale federale - Globo di idrogeno in equilibrio**
+**61. Capital Federal - Globo di idrogeno in equilibrio**
 
-61. Capitale federale.
+61. Capitale Federale.
 
-La figura mostra un sistema in equilibrio. Se il globolo B è pieno di idrogeno e: $M_{H2} = 10$ kg; $P_{cuerdas} = 9.2$ N; $T_{amb} = 22^\circ$C; $p = 760$ mmHg; $R = 0.082$ (atm.l)/(mol.$^\circ$K); $\alpha_{plano} = 15^\circ$; $\mu_s = 0.25$; $\delta_{aire} = 1.293\ g/dm^3$ CNPT; $g = 9.8\ m/s^2$. (Figura, corpo A su piano inclinato collegato da polemici a pallone B)
-Trovare:
+La figura mostra un sistema in equilibrio. Se il pallone B è pieno di idrogeno e: $M_{H2} = 10$ kg; $P_{cuerdas} = 9.2$ N; $T_{amb} = 22^\circ$C; $p = 760$ mmHg; $R = 0.082$ (atm.l)/(mol.$^\circ$K); $\alpha_{plano} = 15^\circ$; $\mu_s = 0.25$; $\delta_{aire} = 1.293\ g/dm^3$ CNPT; $g = 9.8\ m/s^2$. (figura, corpo A su piano inclinato collegato tramite pulegge al pallone B) Determinare:
 a) Quantità di materia (H2)
 b) Volume di H2
-c) Peso totale Globo+Cordoni
+c) Peso totale Globo+Corda
 d) $\delta_{aire}$ in queste condizioni
-e) Push dell'aria al Globo
-f) Fza. ascendente
-g) Tensione della corda su A
-h) Peso del corpo A
+e) Spinta dell'aria sul globo
+f) Forza ascensionale g) Tensione della fune su A h) Peso del corpo A
 
 
 <!--fig:start-->
@@ -4042,20 +4048,17 @@ h) Peso del corpo A
 
 <div class="qlang-split" data-lang="en"></div>
 
-**61. The amount of the loan is EUR 10 million.**
+**61. Capital Federal - Hydrogen globe in equilibrium**
 
-61. Federal capital.
+61. Capital Federal.
 
-The figure shows a system in balance. If the balloon B is filled with hydrogen and: $M_{H2} = 10$ kg; $P_{cuerdas} = 9.2$ N; $T_{amb} = 22^\circ$C; $p = 760$ mmHg; $R = 0.082$ (atm.l)/(mol.$^\circ$K); $\alpha_{plano} = 15^\circ$; $\mu_s = 0.25$; $\delta_{aire} = 1.293\ g/dm^3$ CNPT; $g = 9.8\ m/s^2$. (Figure, body A on a flat sloping plane connected by pulleys to balloon B)
-Find out:
-(a) Quantity of matter (H2)
-(b) Volume of H2
-(c) Total weight Globo+Cords
-(d) $\delta_{aire}$ under these conditions
-(e) Air thrust into the balloon
-(f) Fza. Ascension
-(g) String tension over A
-(h) Body weight A
+The figure shows a system in equilibrium. If balloon B is filled with hydrogen and: $M_{H2} = 10$ kg; $P_{cuerdas} = 9.2$ N; $T_{amb} = 22^\circ$C; $p = 760$ mmHg; $R = 0.082$ (atm.l)/(mol.$^\circ$K); $\alpha_{plano} = 15^\circ$; $\mu_s = 0.25$; $\delta_{aire} = 1.293\ g/dm^3$ CNPT; $g = 9.8\ m/s^2$. (figure: body A on an inclined plane, connected by pulleys to balloon B) Find:
+a) Amount of substance (H2)
+b) Volume of H2
+c) Total weight of Globe + Cords
+d) $\delta_{aire}$ under these conditions
+e) Air push on the Globe
+f) Ascending force g) Tension in the rope at A h) Weight of body A
 
 
 <!--fig:start-->
@@ -4090,7 +4093,7 @@ Para el medidor de la fig. el cociente entre las areas $S_1$ y $S_2$ es 10 y la 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Continuity Equation (metodo)|Continuity Equation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Manometer (object)|Manometer]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Manometer (object)|Manometer]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 
@@ -4110,7 +4113,7 @@ Per il misuratore di figa. il coefficiente tra le aree $S_1$ e $S_2$ è 10 e la 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Continuity Equation (metodo)|Continuity Equation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Manometer (object)|Manometer]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Manometer (object)|Manometer]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -4129,7 +4132,7 @@ For the fig gauge. The ratio between the areas $S_1$ and $S_2$ is 10 and the hei
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Continuity Equation (metodo)|Continuity Equation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Manometer (object)|Manometer]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Manometer (object)|Manometer]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 
@@ -4224,14 +4227,11 @@ Trovare l'equivalente assoluto.
 
 <div class="qlang-split" data-lang="en"></div>
 
-**64. Comodoro Rivadavia, Chubut - Absolute equivalent of air**
+**64. Comodoro Rivadavia, Chubut - Absolute Air Equivalent**
 
-64. Commodore Rivadavia, Chubut.
+64. Comodoro Rivadavia, Chubut.
 
-Experimenting with 1 kg of air at normal atmospheric pressure shows that:
-If $T_1 = 37.7^\circ$C then $V_1 = 0.88\ m^3$
-If $T_2 = 0^\circ$C then $V_2 = 0.7734\ m^3$
-Find the absolute equivalent.
+When experimenting with 1 kg of air at normal atmospheric pressure, it is observed that: If $T_1 = 37.7^\circ$C, then $V_1 = 0.88\ m^3$; if $T_2 = 0^\circ$C, then $V_2 = 0.7734\ m^3$. Find the absolute equivalent.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]]
@@ -4276,11 +4276,17 @@ Che volume occupiamo a $30^\circ$C, 96 grammi di ossigeno, alla pressione di 1 a
 
 <div class="qlang-split" data-lang="en"></div>
 
-**65. Cordoba, Capital - Volume of oxygen**
+**65. Cordoba, Capital - Oxygen Volume**
 
-65. Cordoba, Capital.
+65. Córdoba, Capital.
 
-What volume do 96 grams of oxygen occupy at $30^\circ$C, at a pressure of 1 atmosphere?
+What volume do 96 grams of oxygen occupy at $30^\circ$C and a pressure of 1 atmosphere?
+
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Gas (object)|Gas]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 
 
@@ -4331,12 +4337,11 @@ Considerare nullo il calore specifico del gas e il recipiente esterno perfettame
 
 <div class="qlang-split" data-lang="en"></div>
 
-**66. Rio Segundo, Cordoba - Gas-filled metal cube**
+**66. Rio Segundo, Cordoba - Metal Cube with Gas**
 
-66. Rio Segundo, Cordoba. It's the first one.
+66. Rio Segundo, Cordoba.
 
-A metal cube (specific heat = 0,031 kcal/kg$^\circ$C and linear dilation coefficient = $29 \times 10^{-4}\ 1/^\circ$C) of 15,0 cm. The gas is pressurized at 1.5 atm. This bucket is immersed in 10.1 m of water at $5^\circ$C; if added to the same 50 l. from water to $90^\circ$C, what is the final pressure that the gas in the metal cube acquires? (Figure)
-Consider zero the specific heat of the gas and the perfectly insulated outer container.
+A metal cube (specific heat = 0.031 kcal/kg$^\circ$C and linear expansion coefficient = $29 \times 10^{-4}\ 1/^\circ$C), 15.0 cm on a side and with a mass of 3 kg, contains a gas inside it that is under a pressure of 1.5 atm. This cube is immersed in 10.1 of water at $5^\circ$C; if 50 L of water at $90^\circ$C were added to it, what would be the final pressure of the gas confined within the metal cube? (figure) Assume the specific heat of the gas is zero and that the external container is perfectly insulated.
 
 
 <!--fig:start-->
@@ -4453,8 +4458,13 @@ Supponendo che l'energia interna passi da 4 kcal/kg a 32 kcal/kg, calcolare la d
 
 68. Navarro, Buenos Aires.
 
-A compressor draws in air at a pressure of 1 atm and with specific weight $1.25\ kg/m^3$ and expels it at a pressure of 5 atm with specific weight $4\ kg/m^3$.
-Assuming that the internal energy went from 4 kcal/kg to 32 kcal/kg, calculate the difference in enthalpy experienced by the mass of air.
+A compressor draws in air at a pressure of 1 atm and with a specific weight of $1.25\ kg/m^3$, and discharges it at a pressure of 5 atm and with a specific weight of $4\ kg/m^3$. Assuming that the internal energy increased from 4 kcal/kg to 32 kcal/kg, calculate the change in enthalpy experienced by the mass of air.
+
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Gas (object)|Gas]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 
 
@@ -4559,7 +4569,7 @@ How many grams of mass should the body have for the final temperature to be $23^
 
 
 
-<span class="atom-split" id="q75" data-atom="q75" data-title="Argentina 1992 Locale — Quesito 75" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Onde e Oscillazioni,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/5,multidisciplina/multi,object/spring,object/capacitor,object/inductor"></span>
+<span class="atom-split" id="q75" data-atom="q75" data-title="Argentina 1992 Locale — Quesito 75" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Onde e Oscillazioni,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/5,multidisciplina/multi,object/spring,object/capacitor,object/inductor,topic/oscillations-e-waves,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -4588,14 +4598,11 @@ La energia cinetica mecanica del sistema electrico es: $E = \frac{1}{2}MI^2 - \f
 
 <div class="qlang-split" data-lang="it"></div>
 
-**71. Formosa - Analogia sistema meccanico e elettrico**
+**71. Formosa - Analogia tra sistema meccanico ed elettrico**
 
-71. - È bellissimo.
+71. Formosa.
 
-Osservando la figura, una sfera di massa M sospesa in un liquido viscoso, attraverso una molla espiral, la lunghezza della molla quando M è a riposo è L0, l'allungamento della molla quando M è a riposo è Y0, e il spostamento rispetto alla posizione di equilibrio è Y'. Supponiamo che l'effetto causato dal liquido sia un'aumento della resistenza viscosa $F = -a.V_Y$, a) il coefficiente di rottura. dimostrare che il sistema meccanico è equivalente al sistema elettrico della figura data. (Figura)
-Nota: l'energia cinetica del sistema meccanico è: $Ec = \frac{1}{2}MV_y^2 - \frac{1}{2}K(Y+Yo) + M.g.Y$
-Vy la velocità all'asse e K: costante della molla.
-L'energia cinetica meccanica del sistema elettrico è: $E = \frac{1}{2}MI^2 - \frac{1}{2}\frac{I^2}{C} + E.I$
+Osservando la figura, una sfera di massa M sospesa in un liquido viscoso mediante una molla a spirale: la lunghezza della molla quando M è in quiete è L0, l'allungamento della molla quando M è in quiete è Y0, e lo spostamento rispetto alla posizione di equilibrio è Y'. Si supponga che l'unico effetto prodotto dal liquido sia una resistenza viscosa $F = -a.V_Y$, essendo a) il coefficiente di attrito. Dimostrare che il sistema meccanico è equivalente al sistema elettrico della figura data. (figura) Nota: l'energia cinetica del sistema meccanico è: $Ec = \frac{1}{2}MV_y^2 - \frac{1}{2}K(Y+Yo) + M.g.Y$ Vy la velocità secondo l'asse y K: costante della molla. L'energia cinetica meccanica del sistema elettrico è: $E = \frac{1}{2}MI^2 - \frac{1}{2}\frac{I^2}{C} + E.I$
 
 
 <!--fig:start-->
@@ -4610,14 +4617,11 @@ L'energia cinetica meccanica del sistema elettrico è: $E = \frac{1}{2}MI^2 - \f
 
 <div class="qlang-split" data-lang="en"></div>
 
-**71. Formosa - Mechanical and electrical system analogy**
+**71. Formosa - Analogy between Mechanical and Electrical Systems**
 
-71. That's great.
+71. Formosa.
 
-Looking at the figure, a sphere of mass M suspended in a viscous liquid, by means of a spiral spring, the length of the spring when M is at rest is L0, the elongation of the spring when M is at rest is Y0, and the displacement with respect to the equilibrium position is Y'. Assume that the only effect caused by the liquid is viscous resistance $F = -a.V_Y$ being a) the coefficient of friction. Demonstrate that the mechanical system is equivalent to the electrical system in the given figure. (Figure)
-Note: the kinetic energy of the mechanical system is: $Ec = \frac{1}{2}MV_y^2 - \frac{1}{2}K(Y+Yo) + M.g.Y$
-Vy the speed according to the axis and K: constant of spring.
-The mechanical kinetic energy of the electrical system is: $E = \frac{1}{2}MI^2 - \frac{1}{2}\frac{I^2}{C} + E.I$
+Observing the figure, a sphere of mass M is suspended in a viscous liquid by means of a helical spring; when M is at rest, the length of the spring is L0, the extension of the spring when M is at rest is Y0, and the displacement relative to the equilibrium position is Y'. Assume that the only effect produced by the liquid is a viscous resistance $F = -a.V_Y$, where a) is the coefficient of friction. Prove that the mechanical system is equivalent to the electrical system shown in the given figure. (figure) Note: the kinetic energy of the mechanical system is: $Ec = \frac{1}{2}MV_y^2 - \frac{1}{2}K(Y+Yo) + M.g.Y$ Vy, where Vy is the velocity along the y-axis, and K is the spring constant. The mechanical kinetic energy of the electrical system is: $E = \frac{1}{2}MI^2 - \frac{1}{2}\frac{I^2}{C} + E.I$
 
 
 <!--fig:start-->
@@ -4632,7 +4636,7 @@ The mechanical kinetic energy of the electrical system is: $E = \frac{1}{2}MI^2 
 
 
 
-<span class="atom-split" id="q76" data-atom="q76" data-title="Argentina 1992 Locale — Quesito 76" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,topic/thermodynamics,argomento/termodinamica,difficolta/3,multidisciplina/multi,object/resistor"></span>
+<span class="atom-split" id="q76" data-atom="q76" data-title="Argentina 1992 Locale — Quesito 76" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,topic/thermodynamics,argomento/termodinamica,difficolta/3,multidisciplina/multi,object/resistor,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -4766,21 +4770,11 @@ Termometro
 
 <div class="qlang-split" data-lang="it"></div>
 
-**74. Neuquen (esperimento) - Calore specifico della sostanza**
+**74. Neuquen (sperimentale) - Calore specifico della sostanza**
 
-74. Neuquen (esperimento).
+74. Neuquen (sperimentale).
 
-Oggetto: Determinare sperimentalmente il calore specifico di una sostanza.
-I materiali:
-Telagopor con copertura
-Un corpo di massa conosciuto
-Due bicchieri di precipitati
-Mechero
-Provetta graduata
-Termodinamica
-1. Armati un dispositivo come indicato nella figura. (Figura)
-2. Calcola analiticamente il valore specifico del materiale.
-3. Descrive chiaramente la procedura scelta (quadro teorico ed sperimentale) e valuta l'errore del risultato, tenendo conto che il $Ce_{Pb} = 0.31$ cal/g.$^\circ$C
+OGGETTO: Determinare sperimentalmente il calore specifico di una sostanza. MATERIALI: Recipiente di polistirolo espanso con coperchio, un corpo di massa nota, due becher, becco Bunsen, provetta graduata, termometro. 1. Montare un dispositivo come indicato nella figura. (figura) 2. Calcolare analiticamente il valore del calore specifico del materiale. 3. Descrivere chiaramente la procedura scelta (quadro teorico ed esperimentale) e valutare l'errore del risultato, tenendo conto che il $Ce_{Pb} = 0.31$ cal/g.$^\circ$C
 
 
 <!--fig:start-->
@@ -4799,21 +4793,18 @@ Termodinamica
 
 74. Neuquen (experimental).
 
-OBJECT: Experimentally determine the specific heat of a substance.
-MATERIALS:
-Styrofoam container with lid
-A body of known mass
-Two beakers
-Burner
-Graduated cylinder
-Thermometer
-1. Set up a device as shown in the figure. (figure)
-2. Analytically calculate the value of the specific heat of the material.
-3. Clearly describe the chosen procedure (theoretical and experimental framework) and evaluate the error of the result, taking into account that $Ce_{Pb} = 0.31$ cal/g.$^\circ$C
+SUBJECT: To experimentally determine the specific heat of a substance. MATERIALS: Styrofoam container with a lid, a body of known mass, two beakers, a Bunsen burner, a graduated cylinder, a thermometer. 1. Assemble a setup as shown in the figure. (figure) 2. Calculate analytically the value of the specific heat of the material. 3. Clearly describe the chosen procedure (theoretical and experimental framework) and evaluate the error in the result, bearing in mind that the $Ce_{Pb} = 0.31$ cal/g.$^\circ$C
+
 
 <!--fig:start-->
 ![[Cuadernillo_1992_p25_f1.png]]
 <!--fig:end-->
+
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Error Propagation (metodo)|Error Propagation]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Calorimeter (object)|Calorimeter]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 
 
@@ -4908,13 +4899,11 @@ Densità della Fede = $7.86(g/cm^3)$
 
 <div class="qlang-split" data-lang="en"></div>
 
-**76. San Nicolas, Buenos Aires - Calorimetry with faith and dilation arendela**
+**76. San Nicolas, Buenos Aires - Calorimeter with Fe washer and expansion**
 
-76. San Nicolas, from Buenos Aires.
+76. San Nicolas, Buenos Aires.
 
-In a calorimeter there are 250 g of water at 17 degrees Celsius. In the Cu 10(g) is inserted, Ce = 0.093(cal/g.C) at 80 degrees, and a Fe arendela of height 1(cm), inner diameter 0.77(cm) and outer diameter 1(cm), Ce Fe = 0.113(cal/g.C). The system's equilibrium temperature is 17.67 degrees. Calculate the inner diameter of the clamp before entering the calorimeter.
-Datos: Coeficiente de dilatacion lineal del Fe = $1.2(1/$C)
-The density of the Fe = $7.86(g/cm^3)$
+In a calorimeter, there are 250 g of water at 17 °C. Into it are placed 10 g of Cu, with Ce = 0.093 cal/g·°C, at 80 °C, and an Fe washer with a height of 1 cm, an inner diameter of 0.77 cm, and an outer diameter of 1 cm, with Ce Fe = 0.113 cal/g·°C. The equilibrium temperature of the system is 17.67 °C. Calculate the inner diameter of the washer before it is placed in the calorimeter. Data: Linear expansion coefficient of Fe = $1.2(1/$C); Density of Fe = $7.86(g/cm^3)$
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
@@ -4954,20 +4943,17 @@ Lf Calor latente de fusion = 80 cal/g
 
 <div class="qlang-split" data-lang="it"></div>
 
-**77. Capitale federale - Miscela ghiaccio-acqua casi**
+**77. Capital Federal - Casi di miscela ghiaccio-acqua**
 
-77. Capitale federale.
+77. Capitale Federale.
 
-In un recipiente adiabatico si mescola una massa m1 di ghiaccio a $-10^\circ$C con una massa m2 di acqua a $40^\circ$C. Calcolare la relazione m1/m2 per ogni possibile caso in cui si possa ottenere il calore termico:
-a. Tutti i ghiacci meno di $0^\circ$C
+In un recipiente adiabatico si mescola una massa m1 di ghiaccio a $-10^\circ$ °C con una massa m2 di acqua a $40^\circ$ °C. Calcolare il rapporto m1/m2 per ciascuno dei casi possibili in cui si possa ottenere l'equilibrio termico:
+a. Tutto il ghiaccio a meno di $0^\circ$°C
 b. Tutto il ghiaccio a $0^\circ$C
-c. Parte liquida e parte ghiacciata
-d. Tutti i liquidi a $0^\circ$C
-e. Tutti i liquidi di $0^\circ$C
-I perditi di calore sono disprezzati.
-c1 Calore specifico del liquido = 1 cal/(g.$^\circ$C)
-Ch Calore specifico del ghiaccio = 0,5 cal/(g.$^\circ$C)
-Lf Calore latente di fusione = 80 cal/g
+c. Parte liquida e parte ghiaccio
+d. Tutto il liquido a $0^\circ$C
+e. Tutti i liquidi a più di $0^\circ$°C
+Se si trascurano le perdite di calore. c1 Calore specifico del liquido = 1 cal/(g.$^\circ$C) ch Calore specifico del ghiaccio = 0.5 cal/(g.$^\circ$C) Lf Calore latente di fusione = 80 cal/g
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
@@ -4977,20 +4963,17 @@ Lf Calore latente di fusione = 80 cal/g
 
 <div class="qlang-split" data-lang="en"></div>
 
-**77. Federal Capital - Ice-water mix cases**
+**77. Capital Federal - Ice-water mixture cases**
 
-77. Federal capital.
+77. Capital Federal.
 
-In an adiabatic container a m1 mass of ice at $-10^\circ$C is mixed with a m2 mass of water at $40^\circ$C. Calculate the relation m1/m2 for each possible case in which the thermal balance can be obtained:
-a. All ice less than $0^\circ$C
-b. All ice to $0^\circ$C
-c. Part liquid and part ice
+In an adiabatic container, a mass m1 of ice at $-10^\circ$°C is mixed with a mass m2 of water at $40^\circ$°C. Calculate the ratio m1/m2 for each of the possible cases in which thermal equilibrium can be achieved:
+a. All ice at less than $0^\circ$°C
+b. All ice at $0^\circ$C
+c. Liquid part and ice part
 d. All liquid at $0^\circ$C
-e. All liquid at $0^\circ$C
-They despise heat losses.
-c1 Calor especifico del liquido = 1 cal/(g.$^\circ$C)
-Ch Specific heat of ice = 0.5 cal/(g.$^\circ$C)
-Lf Latent fusion heat = 80 cal/g
+e. Any liquid above $0^\circ$°C
+Heat losses are neglected. c1 Specific heat of the liquid = 1 cal/(g·$^\circ$C) ch Specific heat of ice = 0.5 cal/(g·$^\circ$C) Lf Latent heat of fusion = 80 cal/g
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
@@ -5077,13 +5060,13 @@ b) el interruptor esta cerrado
 
 <div class="qlang-split" data-lang="it"></div>
 
-**79. Lomas de Zamora, Buenos Aires - Circuito con amperometro e voltometro**
+**79. Lomas de Zamora, Buenos Aires - Circuito con amperometro e voltmetro**
 
-79. Lomas di Zamora, Buenos Aires.
+79. Lomas de Zamora, Buenos Aires.
 
-Qual è l'indicazione di $V_1$ e $A_1$ quando: (figura, A = 2 A con interruttore chiuso; resistenze $2\ \Omega$, $4\ \Omega$, $12\ \Omega$, $1\ \Omega$)
-a) il interruttore è aperto
-b) il interruttore è chiuso
+Quale sarà l'indicazione di $V_1$ e $A_1$ quando: (figura, A = 2 A con l'interruttore chiuso; resistenze $2\ \Omega$, $4\ \Omega$, $12\ \Omega$, $1\ \Omega$)
+a) l'interruttore è aperto
+b) l'interruttore è chiuso
 
 
 <!--fig:start-->
@@ -5098,13 +5081,13 @@ b) il interruttore è chiuso
 
 <div class="qlang-split" data-lang="en"></div>
 
-**79. Lomas de Zamora, Buenos Aires - Circuit with ampere and voltmeter**
+**79. Lomas de Zamora, Buenos Aires - Circuit with Ammeter and Voltmeter**
 
-79. Lomas from Zamora, Buenos Aires.
+79. Lomas de Zamora, Buenos Aires.
 
-What will be the indication of $V_1$ and $A_1$ when: (Figure, A = 2 A with closed switch; resistances $2\ \Omega$, $4\ \Omega$, $12\ \Omega$, $1\ \Omega$)
-(a) the switch is open
-(b) the switch is closed
+What will the indication of $V_1$ and $A_1$ be when: (figure, A = 2 A with the switch closed; resistors $2\ \Omega$, $4\ \Omega$, $12\ \Omega$, $1\ \Omega$)
+a) The switch is open.
+b) The switch is closed
 
 
 <!--fig:start-->
@@ -5773,7 +5756,7 @@ A variable resistance R is connected through a potential difference V that remai
 
 
 
-<span class="atom-split" id="q96" data-atom="q96" data-title="Argentina 1992 Locale — Quesito 96" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Elettromagnetismo,topic/electrostatics,argomento/elettromagnetismo,difficolta/4,multidisciplina/multi,object/point-charge"></span>
+<span class="atom-split" id="q96" data-atom="q96" data-title="Argentina 1992 Locale — Quesito 96" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Elettromagnetismo,topic/electrostatics,argomento/elettromagnetismo,difficolta/4,multidisciplina/multi,object/point-charge,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -5800,12 +5783,11 @@ $Q_1 = 2 \cdot 10^{-4}$ c; $Q_2 = -2 \cdot 10^{-4}$ c; $\Delta V = 12000$ v; $MQ
 
 <div class="qlang-split" data-lang="it"></div>
 
-**92. Salto - carico rotante con tubo isolante**
+**92. Salta - Carica rotante con tubo isolante**
 
-92. Salta. Salta.
+92. Salta.
 
-Si ha una carica $Q_1$ che ruota intorno ad un'altra carica $-Q_2$, con un raggio $r = 1$m. Se si inserisce un tubo come quello riportato in questa figura, in modo che $Q_1$ penetri nel tubo e resti isolato dall'effetto di $Q_2$, a che velocità salti $Q_1$ dal tubo? (Figura)
-$Q_1 = 2 \cdot 10^{-4}$ c; $Q_2 = -2 \cdot 10^{-4}$ c; $\Delta V = 12000$ v; $MQ_1 = 1 \cdot 10^{-3}$ kg.; $l = 2$m
+Se si tiene una carica $Q_1$ ruotando attorno a un'altra carica $-Q_2$, con un raggio di $r = 1$ m. Se si colloca un tubo come quello della figura, in modo che $Q_1$ vi penetri e rimanga isolata dall'effetto di $Q_2$, con quale velocità $Q_1$ uscirà dal tubo? (figura) $Q_1 = 2 \cdot 10^{-4}$ c; $Q_2 = -2 \cdot 10^{-4}$ c; $\Delta V = 12000$ v; $MQ_1 = 1 \cdot 10^{-3}$ kg.; $l = 2$ m
 
 
 <!--fig:start-->
@@ -5820,12 +5802,11 @@ $Q_1 = 2 \cdot 10^{-4}$ c; $Q_2 = -2 \cdot 10^{-4}$ c; $\Delta V = 12000$ v; $MQ
 
 <div class="qlang-split" data-lang="en"></div>
 
-**92. Jump - Load by rotating with insulating tube**
+**92. Salta - Rotating load with insulating tube**
 
-92. Jump in.
+92. Jump.
 
-A charge $Q_1$ is rotated around another charge $-Q_2$, with a radius $r = 1$m. If a tube is placed such as the one in the figure, so that $Q_1$ penetrates the tube and is isolated from the effect of $Q_2$, at what speed does $Q_1$ slide out of the tube? (Figure)
-$Q_1 = 2 \cdot 10^{-4}$ c; $Q_2 = -2 \cdot 10^{-4}$ c; $\Delta V = 12000$ v; $MQ_1 = 1 \cdot 10^{-3}$ kg.; $l = 2$m
+A charge $Q_1$ is rotating around another charge $-Q_2$, with a radius of $r = 1$ m. If a tube like the one in the figure is placed so that $Q_1$ penetrates into it and is isolated from the effect of $Q_2$, at what speed will $Q_1$ emerge from the tube? (figure) $Q_1 = 2 \cdot 10^{-4}$ c; $Q_2 = -2 \cdot 10^{-4}$ c; $\Delta V = 12000$ v; $MQ_1 = 1 \cdot 10^{-3}$ kg.; $l = 2$ m
 
 
 <!--fig:start-->
@@ -5935,15 +5916,15 @@ $\varepsilon = 12$ V; $r = 0.1\ \Omega$; $R_1 = 5\ \Omega$; $R_2 = 15\ \Omega$; 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**94. Neuquen - Circuito con sorgente e resistenze**
+**94. Neuquen - Circuito con sorgente e resistori**
 
-94. Non ci si sente.
+94. Neuquén.
 
-Dato il circuito successivo. (Figura) Trovare:
-a) resistenza equivalente
+Dato il seguente circuito. (figura) Determinare:
+a) la resistenza equivalente
 b) l'intensità di corrente che circola attraverso le resistenze $R_1$ e $R_3$
-(c) la differenza di potenziale tra i punti a e b, b e c, d e e.
-d) la potenza fornita dalla fonte
+c) la differenza di potenziale tra i punti a e b, b e c, d ed e.
+d) la potenza fornita dalla sorgente
 $\varepsilon = 12$ V; $r = 0.1\ \Omega$; $R_1 = 5\ \Omega$; $R_2 = 15\ \Omega$; $R_3 = 15\ \Omega$; $R_4 = 15\ \Omega$
 
 
@@ -5980,6 +5961,8 @@ $\varepsilon = 12$ V; $r = 0.1\ \Omega$; $R_1 = 5\ \Omega$; $R_2 = 15\ \Omega$; 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Resistor (object)|Resistor]], [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
+
+
 
 <span class="atom-split" id="q99" data-atom="q99" data-title="Argentina 1992 Locale — Quesito 99" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Elettromagnetismo,topic/circuits,argomento/elettromagnetismo,difficolta/3,multidisciplina/mono,object/resistor,object/wire"></span>
 
@@ -6068,17 +6051,16 @@ e) Ennumere las posibles causas de error de las mediciones anteriores.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**96. Neuquen (esperimental) - Provare leggi di Kirchhoff**
+**96. Neuquen (sperimentale) - Verifica delle leggi di Kirchhoff**
 
-96. Neuquen (esperimento).
+96. Neuquen (sperimentale).
 
-Verificazione delle leggi di Kirchoff
-Data la seguente circuito: (figura)
-a) Indicare e numerezzare i nodi
-b) Come misurare i correnti entranti e usciti dai nodi?
-c) Eseguire la misurazione. È verificato il $\Sigma I = 0$?
-d) Eseguire le misure necessarie per verificare che la somma ($\Sigma$) delle forze elettomotrici è pari alla somma di scosse di tensione.
-e) Indicare le possibili cause di errore delle misure precedenti.
+Verifica delle leggi di Kirchhoff Dato il seguente circuito: (figura)
+a) Indica ed elenca i nodi.
+b) Come misurerebbe le correnti in entrata e in uscita dai nodi?
+c) Esegua la misurazione. Verifica la $\Sigma I = 0$?
+d) Effettui le misurazioni necessarie per verificare che la somma ($\Sigma$) delle forze elettromotrici sia uguale alla somma delle cadute di tensione.
+e) Elenchi le possibili cause di errore delle misurazioni precedenti.
 
 
 <!--fig:start-->
@@ -6093,21 +6075,27 @@ e) Indicare le possibili cause di errore delle misure precedenti.
 
 <div class="qlang-split" data-lang="en"></div>
 
-**96. Neuquen (experimental) - Verification of Kirchhoff's laws**
+**96. Neuquen (experimental) - Verification of Kirchhoff's Laws**
 
 96. Neuquen (experimental).
 
-Verification of Kirchhoff's laws
-Given the following circuit: (figure)
-a) indicate and number the nodes
-b) How would you measure the currents entering and leaving the nodes?
-c) Carry out the measurement. Is $\Sigma I = 0$ verified?
-d) Carry out the necessary measurements to verify that the sum ($\Sigma$) of electromotive forces is equal to the sum of voltage drops.
-e) Number the possible causes of error in the previous measurements.
+Verification of Kirchhoff's Laws Given the following circuit: (figure)
+a) Indicate and number the nodes
+b) How would you measure the incoming and outgoing currents at the nodes?
+c) Perform the measurement. Is the $\Sigma I = 0$ checked?
+d) Perform the necessary measurements to verify that the sum ($\Sigma$) of electromotive forces is equal to the sum of voltage drops.
+e) List the possible causes of error in the preceding measurements.
+
 
 <!--fig:start-->
 ![[Cuadernillo_1992_p31_f1.png]]
 <!--fig:end-->
+
+**Topic:** [[Circuits]]
+**Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Resistor (object)|Resistor]], [[Battery (object)|Battery]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 
 
@@ -6139,13 +6127,13 @@ Una vez armado el circuito, como procederia para lograr el objetivo propuesto?
 
 <div class="qlang-split" data-lang="it"></div>
 
-**97. Parana, Tra Fiumi - Fonte e tre resistenze**
+**97. Parana, Entre Rios - Fonte e tre resistenze**
 
-97. Parana, tra i fiumi.
+97. Paraná, Entre Ríos.
 
-Una fonte di 56 V viene applicata ad un'associazione di tre resistenze producendo un corrente di 20A. Calcolare il valore della resistenza $R_2$. (Figura, $R_1 = 1\ \Omega$, $R_3 = 2\ \Omega$, $i = 20$ A)
-b) Dispone di una batteria, di una resistenza o di una resistenza, di un voltímetro e di un ampímetro. Che circuito montare per determinare il valore della resistenza?
-Una volta che il circuito è stato armarto, come si procede per raggiungere l'obiettivo proposto?
+Una sorgente di 56 V è applicata a un'associazione di tre resistenze, producendo una corrente di 20 A. Calcolare il valore della resistenza $R_2$. (figura, $R_1 = 1\ \Omega$, $R_3 = 2\ \Omega$, $i = 20$ A)
+b) Dispone di una batteria, di una resistenza o resistor, di un voltmetro e di un amperometro. Quale circuito monterebbe per determinare il valore della resistenza?
+Una volta montato il circuito, come procederesti per raggiungere l'obiettivo proposto?
 
 
 <!--fig:start-->
@@ -6228,12 +6216,11 @@ Descrivere ciò che accade con la carica, la capacità e la differenza di potenz
 
 <div class="qlang-split" data-lang="en"></div>
 
-**98. Cinco Saltos, Rio Negro - Condensers with dielectric**
+**98. Cinco Saltos, Rio Negro - Capacitors with Dielectric**
 
-98. Cinco Saltos, the black river.
+98. Cinco Saltos, Rio Negro.
 
-Two identical capacitors are connected as shown in the figure. A layer of dielectric is inserted between the plates of one of the capacitors while the battery is connected. (Figure)
-Describe what happens with the load, capacity, and potential difference of each capacitor. Basing the answer.
+Two identical capacitors are connected as shown in the figure. A layer of dielectric is inserted between the plates of one of the capacitors while the battery is connected. (figure) Describe what happens to the charge, the capacitance, and the potential difference of each capacitor. Justify the answer.
 
 
 <!--fig:start-->
@@ -6283,11 +6270,17 @@ Due piccole sfere conducenti identiche che hanno rispettivamente cariche $q_1$ e
 
 <div class="qlang-split" data-lang="en"></div>
 
-**99. Rosario, Santa Fe - Two conducting spheres**
+**99. Rosario, Santa Fe - Two Conducting Spheres**
 
 99. Rosario, Santa Fe.
 
-Two small identical conducting spheres having respectively charges $q_1$ and $q_2$, when they are separated by a distance of 0.30m, attract each other with a force of 1 N. If the two small spheres are put in contact and separated again to the same distance, it is found that they repel each other with a force of 0.56 N. Calculate the value of the charges $q_1$ and $q_2$.
+Two small identical conducting spheres carrying charges $q_1$ and $q_2$, respectively, attract each other with a force of 1 N when separated by a distance of 0.30 m. If the two small spheres are brought into contact and then separated again to the same distance, they are found to repel each other with a force of 0.56 N. Calculate the values of the charges $q_1$ and $q_2$.
+
+**Topic:** [[Electrostatics]]
+**Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Conducting Sphere (object)|Conducting Sphere]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 
 
@@ -6561,14 +6554,14 @@ c) Calcular la energia consumida en la resistencia de $6\ \Omega$ durante una ho
 
 <div class="qlang-split" data-lang="it"></div>
 
-**104. Neuquen - Resistenza equivalente tra X e Y**
+**104. Neuquén - Resistenza equivalente tra X e Y**
 
-104. Non ci si sente.
+104. Neuquén.
 
-(Figura, rete di resistenze: $16\ \Omega$, $20\ \Omega$, $16\ \Omega$, $8\ \Omega$, $9\ \Omega$, $18\ \Omega$, $6\ \Omega$ tra i punti X e Y)
+(figura, rete di resistori: $16\ \Omega$, $20\ \Omega$, $16\ \Omega$, $8\ \Omega$, $9\ \Omega$, $18\ \Omega$, $6\ \Omega$ tra i punti X e Y)
 a) Calcolare la resistenza equivalente del circuito della figura tra x e y.
-b) Qual è la differenza di potenziale tra x e a, se l'intensità nella resistenza di $8\ \Omega$ è di 0,5 A?
-c) Calcolare l'energia consumata nella resistenza $6\ \Omega$ per un'ora nelle condizioni di punto b.
+b) Qual è la differenza di potenziale tra x e a, se l'intensità nella resistenza di $8\ \Omega$ è 0,5 A?
+c) Calcolare l'energia consumata nella resistenza di $6\ \Omega$ per un'ora nelle condizioni del punto b.
 
 
 <!--fig:start-->
@@ -6602,6 +6595,8 @@ c) Calculate the energy consumed in the $6\ \Omega$ resistor over one hour under
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
+
+
 
 <span class="atom-split" id="q109" data-atom="q109" data-title="Argentina 1992 Locale — Quesito 109" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Elettromagnetismo,topic/circuits,argomento/elettromagnetismo,difficolta/2,multidisciplina/mono,object/resistor,object/switch"></span>
 
@@ -6656,19 +6651,25 @@ c. Le due chiavi sono chiuse.
 
 <div class="qlang-split" data-lang="en"></div>
 
-**105. San Juan - Resistor network with switches**
+**105. San Juan - Resistance Network with Switches**
 
 105. San Juan.
 
-(figure, resistors of $3\ \Omega$ between A and B with switches $L_1$ and $L_2$)
-Calculate the equivalent resistance between points A and B if:
-a. Both switches (L1 and L2) are open.
-b. One of the switches is closed and the other is open.
-c. Both switches are closed.
+(figure, $3\ \Omega$ resistances between A and B with keys $L_1$ and $L_2$) Calculate the equivalent resistance between points A and B if:
+a. The two switches (L1 and L2) are open.
+b. One of the keys is closed and the other is open.
+c. Both valves are closed.
+
 
 <!--fig:start-->
 ![[Cuadernillo_1992_p33_f1.png]]
 <!--fig:end-->
+
+**Topic:** [[Circuits]]
+**Metodi:** [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Resistor (object)|Resistor]], [[Switch (object)|Switch]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 
 
@@ -6760,7 +6761,13 @@ In un circuito R.L.C. $R = 10\ \Omega$ $L = 5$ mHy e $C = 12.5\ \mu$F. Calcolare
 
 107. Navarro, Buenos Aires.
 
-In an R.L.C. circuit $R = 10\ \Omega$ $L = 5$ mHy and $C = 12.5\ \mu$F. Calculate the resonance frequency and the values of total impedance.
+In an R.L.C. circuit $R = 10\ \Omega$ $L = 5$ mHy and $C = 12.5\ \mu$F. Calculate the resonance frequency and the total impedance values.
+
+**Topic:** [[Circuits]]
+**Metodi:** [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Resistor (object)|Resistor]], [[Inductor (object)|Inductor]], [[Capacitor (object)|Capacitor]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 
 
@@ -6962,13 +6969,17 @@ Al termine del lavoro il partecipante deve presentare un breve rapporto di quant
 
 <div class="qlang-split" data-lang="en"></div>
 
-**111. Mercedes, Buenos Aires (experimental) - Focal length of a converging lens**
+**111. Mercedes, Buenos Aires (experimental) - Focal length of converging lens**
 
 111. Mercedes, Buenos Aires (experimental).
 
-Objective: Determine the focal length of a converging lens.
-Materials: Lens, support, white sheet of paper, screen, candle, graduated ruler - Calculator
-At the end of the work the contestant must hand in a brief report on what was done. The results obtained and the calculation of the errors made.
+Objective: To determine the focal length of a converging lens. Materials: Lens, stand, sheet of white paper, screen, candle, graduated ruler - Calculator. Upon completion of the task, the contestant must submit a brief report on what was done, the results obtained, and the calculation of the errors made.
+
+**Topic:** [[Geometric Optics]]
+**Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Lens (object)|Lens]], [[Screen (object)|Screen]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 
 
@@ -7072,13 +7083,13 @@ Cintura di misura
 
 113. Capital Federal (experimental).
 
-Determine the focal length of a converging lens.
-Elements to use:
-Light source
-Converging lens
-Slide
-Screen
-Tape measure
+Determine the focal length of a converging lens. Elements to be used: light source, converging lens, slide, screen, measuring tape.
+
+**Topic:** [[Geometric Optics]]
+**Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Lens (object)|Lens]], [[Screen (object)|Screen]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
 
 
 
@@ -7250,6 +7261,8 @@ A ray of light strikes the face ab of a crystal prism with refractive index $n_c
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Prism (object)|Prism]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
+
+
 
 <span class="atom-split" id="q121" data-atom="q121" data-title="Argentina 1992 Locale — Quesito 121" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Ottica,topic/geometric-optics,argomento/ottica,difficolta/2,multidisciplina/mono"></span>
 
@@ -7755,7 +7768,7 @@ Materials to be used:
 
 
 
-<span class="atom-split" id="q130" data-atom="q130" data-title="Argentina 1992 Locale — Quesito 130" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Onde e Oscillazioni,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/3,multidisciplina/mono"></span>
+<span class="atom-split" id="q130" data-atom="q130" data-title="Argentina 1992 Locale — Quesito 130" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Onde e Oscillazioni,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/3,multidisciplina/mono,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 

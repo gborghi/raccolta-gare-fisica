@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2011 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/resistor,object/battery"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2011 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/resistor,object/battery,topic/circuits,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -76,25 +76,25 @@ b3) Metti un pezzo di carta (5 cm × 5 cm) davanti all'LDR e indichi il valore l
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Part I  Measurement of the properties of the multimeter and the LDR**
+PART I – MEASUREMENT OF THE PROPERTIES OF THE MULTIMETER AND THE LDR
 
-Place the cables on the multimeter as directed.
+Connect the cables to the multimeter as indicated in the instructions.
 
-(a) **Identification of the multi-meter scales**
+a) **Identification of the multimeter scales**
 
-With the multimeter in hand, transcribe in the resolution book all the scales indicated on the selector for: electric potential difference (V) and electric resistance ($\Omega$).
+With the multimeter in hand, transcribe into the solutions notebook all the ranges indicated on the selector for: electric potential difference (V) and electrical resistance ($\Omega$).
 
-Use the 20 V scale to measure the potential difference at the + and − terminals of an AA battery. Please indicate the value in the resolution book.
+Use a 20 V scale to measure the potential difference across the + and − terminals of an AA battery. Record the value in the solution booklet.
 
-(b) **Measurement of the luminous intensity of the room**
+b) **Measurement of the luminous intensity of the room**
 
-Select the 20 k$\Omega$ scale from the selector. Connect the cables to the LDR.
+Select the 20 k$\Omega$ scale on the selector. Connect the cables to the LDR.
 
-(b1) What is the resistance value read on the display of the multimeter?
+b1) What is the resistance value read on the multimeter display?
 
-(b2) Place your finger on the LDR and check the value on the multimeter.
+b2) Place your finger on the LDR and check the value indicated on the multimeter.
 
-(b3) Place a piece of paper (5 cm × 5 cm) in front of the LDR and indicate the read value on the display for resistance.
+b3) Place a piece of paper (5 cm × 5 cm) in front of the LDR and note the resistance value read on the display.
 
 **Topic:** [[Circuits]], [[Geometric Optics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -104,7 +104,7 @@ Select the 20 k$\Omega$ scale from the selector. Connect the cables to the LDR.
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2011 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/resistor"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2011 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/resistor,topic/geometric-optics,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -140,25 +140,25 @@ Fixe a distância em $d = 5$ cm. Meça o valor de resistência do LDR em funçã
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PARTÍCIO II  METRE DI L'intensità luminosa per l' LED**
+**PARTE II – MISURE DELL'INTENSITÀ LUMINOSA PER IL LED**
 
-Selezionare la scala 20 k$\Omega$ nel selettore del multimetro. Montaggiate su una foglia di carta le configurazioni rappresentate nei diagrammi di a) e b). Metti le batterie AA sul supporto dell'LED per accenderlo.
+Selezionare la scala 20 k$\Omega$ sul selettore del multimetro. Disporre su un foglio di carta le configurazioni rappresentate nei diagrammi degli elementi a) e b). Inserire le pile AA nel supporto del LED per accenderlo.
 
-a) **Messa dell'intensità luminosa a seconda della distanza da LED**
+a) **Misura dell'intensità luminosa in funzione della distanza dal LED**
 
-Misura il valore di resistenza indicato sul display del multimetro in funzione della distanza $d$ (LDRLED). Usa 1 cm come distanza minima e 15 cm come distanza massima. Misura da 1 a 1 cm. Fare una tabella con due colonne nel libretto delle risoluzioni identificando le colonne e lanciando i risultati ottenuti.
+Misuri il valore di resistenza indicato sul display del multimetro in funzione della distanza $d$ (LDR–LED). Utilizzi 1 cm come distanza minima e 15 cm come distanza massima. Effettui misure ogni 1 cm. Prepari, nel quaderno delle risoluzioni, una tabella con due colonne, identificando le colonne e riportando i risultati ottenuti.
 
-b) **Messa della distribuzione angolare di intensità luminosa dell'OLED**
+b) **Misura della distribuzione angolare dell'intensità luminosa del LED**
 
-Fissa la distanza in $d = 5$ cm. Misura il valore di resistenza dell'LDR in funzione di $\theta$ per valori tra $-90°$ e $90°$ (180° in totale). Usare $\theta = 0$ con LDR allineato al LED (solo a quella di un'asse)  misurare a intervalli di 10°. Ora, fissate la distanza in $d = 10$ cm e ripetete la procedura. Fai due tabelle con due colonne nel tuo libretto di risoluzione identificando le colonne e lanciando i risultati ottenuti per le due distanze.
+Fissa la distanza a $d = 5$ cm. Misura il valore di resistenza dell'LDR in funzione di $\theta$ per valori compresi tra $-90°$ e $90°$ (180° in totale). Usa $\theta = 0$ con l'LDR allineato con il LED (sullo stesso asse) — misura a intervalli di 10°. Ora fissa la distanza a $d = 10$ cm e ripeti la procedura. Crea due tabelle con due colonne nel quaderno delle soluzioni, identificando le colonne e riportando i risultati ottenuti per le due distanze.
 
 <!--fig:start-->
 ![[_attachments/OBF2011_F3_2o_exp/OBF2011_F3_2o_exp_p4_f1.png]]
-*Vista superiore: LED e LDR separati da distanza d*
+*Vista superiore: LED e LDR separati da una distanza d*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/OBF2011_F3_2o_exp/OBF2011_F3_2o_exp_p4_f2.png]]
-*Visto superiore: distribuzione angolare con angolo theta*
+*Vista superiore: distribuzione angolare con angolo theta*
 <!--fig:end-->
 
 **Topic:** [[Geometric Optics]], [[Circuits]]
@@ -169,25 +169,25 @@ Fissa la distanza in $d = 5$ cm. Misura il valore di resistenza dell'LDR in funz
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Part II  Light intensity measurements for LEDs**
+PART II – LUMINOUS INTENSITY MEASUREMENTS FOR THE LED
 
-Select the 20 k$\Omega$ scale from the multimeter selector. Mount the configurations shown in the diagrams in points (a) and (b) on a sheet of paper. Put the AA batteries on the LED support to power it up.
+Select the 20 k$\Omega$ scale on the multimeter selector. On a sheet of paper, arrange the setups shown in the diagrams for items a) and b). Place AA batteries in the LED holder to turn the LED on.
 
-(a) **Measurement of the light intensity by distance from the LED**
+a) **Measurement of luminous intensity as a function of distance from the LED**
 
-Measure the resistance value indicated on the display of the multimeter by the distance $d$ (LDRLED). Use 1 cm as minimum distance and 15 cm as maximum distance. Make measurements of 1 in 1 cm. Make a table with two columns in the resolution book identifying the columns and throwing out the results.
+Measure the resistance value indicated on the multimeter display as a function of the distance $d$ (LDR–LED). Use 1 cm as the minimum distance and 15 cm as the maximum distance. Take measurements at 1-cm intervals. In the solutions notebook, create a table with two columns, label the columns, and enter the results obtained.
 
-(b) **Measure of the angular distribution of the light intensity of the LED**
+b) **Measurement of the angular distribution of LED luminous intensity**
 
-Set the distance to $d = 5$ cm. Measure the resistance value of the LDR function $\theta$ for values between $-90°$ and $90°$ (180° in total). Use $\theta = 0$ with the LDR aligned with the LED (on the same axis)  measure at intervals of 10°. Now set the distance to $d = 10$ cm and repeat the procedure. Make two tables with two columns in the resolution book identifying the columns and throwing the results for both distances.
+Fix the distance at $d = 5$ cm. Measure the resistance value of the LDR as a function of $\theta$ for values between $-90°$ and $90°$ (180° in total). Use $\theta = 0$ with the LDR aligned with the LED (on the same axis)—measure at intervals of 10°. Now fix the distance at $d = 10$ cm and repeat the procedure. In the solutions notebook, create two tables with two columns, label the columns, and enter the results obtained for the two distances.
 
 <!--fig:start-->
 ![[_attachments/OBF2011_F3_2o_exp/OBF2011_F3_2o_exp_p4_f1.png]]
-The maximum distance between the LED and LDR shall be at least one metre.
+*Top view: LED and LDR separated by distance d*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/OBF2011_F3_2o_exp/OBF2011_F3_2o_exp_p4_f2.png]]
-The following table shows the results of the calculation of the total value of the underlying assets:
+*Top view: angular distribution with angle theta*
 <!--fig:end-->
 
 **Topic:** [[Geometric Optics]], [[Circuits]]
@@ -198,7 +198,7 @@ The following table shows the results of the calculation of the total value of t
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2011 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/resistor"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2011 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/resistor,topic/geometric-optics,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -241,19 +241,25 @@ La trasmissione di luce attraverso un oggetto è definita come il rapporto tra l
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PART III – TRANSMISSION MEASUREMENTS**
+PART III – TRANSMISSION MEASURES
 
-Return to the diagram used in PART II (item a) and the piece of paper used in PART I.
+Retrieve the diagram used in PART II (item a) and the piece of paper used in PART I.
 
 a) Make $d = 1$ cm. Measure the resistance of the LDR with and without the paper in front of the LED.
 
 b) Make $d = 5$ cm. Measure the resistance of the LDR with and without the paper in front of the LED.
 
-The transmission of light through an object is defined as the ratio between the intensity detected with the object and without the object. Assume that the light intensity at the LDR is inversely proportional to the resistance measured at the LDR. Take into account the ambient light (room) measured in PART I, if necessary.
+The transmission of light through an object is defined as the ratio of the intensity detected with the object present to the intensity detected without the object. Suppose that the light intensity at the LDR is inversely proportional to the resistance measured at the LDR. If necessary, take into account the ambient (room) light measured in PART I.
+
+**Topic:** [[Geometric Optics]], [[Circuits]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Resistor (object)|Resistor]]
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1JmV40EHqEIfv6GyuRLR-8WARWdJMTRVt/view)
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2011 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2011 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/geometric-optics,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 

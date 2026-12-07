@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2014 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/wire,object/screen"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2014 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/wire,object/screen,topic/wave-optics,topic/geometric-optics,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -106,74 +106,122 @@ Construcción del montaje (figura 2):
 
 <div class="qlang-split" data-lang="it"></div>
 
-La prova sperimentale. Diffrazione della luce su un filo.
+**Prova sperimentale. Diffrazione della luce su un filo.**
 
 **Introduzione; obiettivo.**
 
-L'anno 2014 è stato dichiarato Anno internazionale della cristalografia dalle Nazioni Unite, per commemorare il centenario della scoperta della diffrazione dei raggi X da parte di Max von Laue (1912) e l'enunciamento dell'equazione di Bragg (1913). Nel corso di questi 100 anni la diffrazione dei raggi X ha avuto, e continua a svolgere, un ruolo essenziale nello studio e nella determinazione delle strutture cristalline.
+Il 2014 è stato dichiarato dalle Nazioni Unite Anno Internazionale della Cristallografia, per commemorare il centenario della scoperta della diffrazione dei raggi X da parte di Max von Laue (1912) e della formulazione dell'equazione di Bragg (1913). Nel corso di questi 100 anni, la diffrazione dei raggi X ha avuto, e ha ancora, un ruolo essenziale nello studio e nella determinazione delle strutture cristalline.
 
-La diffrazione in una struttura tridimensionale è complessa. Probabilmente è più familiare con la diffrazione della luce in ostacoli più semplici, come la doppia spaccatura dell'esperimento di Young: la luce diffratta in due spazi vicini e paralleli interferisce su uno schermo producendo strisce luminose alternate con altre strisce oscure (strisce di Young).
+La diffrazione in una struttura tridimensionale è complessa. Probabilmente hai maggiore familiarità con la diffrazione della luce su ostacoli più semplici, come la doppia fenditura dell'esperimento di Young: la luce che si diffrange attraverso due fenditure vicine e parallele interferisce su uno schermo, producendo bande luminose alternate a bande oscure (bande di Young).
 
-In questo test sperimentale si osserverà la diffrazione di luce monocromatica (laser) su un filo sottile. L'obiettivo della prova è determinare il diametro del filo.
+In questa prova sperimentale si osserverà la diffrazione della luce monocromatica (laser) su un filo sottile. L'obiettivo della prova è determinare il diametro del filo.
 
-**Materiale.**
-- puntatore laser rosso, a lunghezza d'onda $\lambda = 650\ \text{nm}$.
-- filo di rame, montato su supporto di cartolina (attenzione: deve essere maneggiato con cura per evitare che si pieghi).
-- Metro di carta.
-- Supporto in alluminio.
-- Scala di misura, di carta millimetrica.
-- Carta di cartolina.
-- Ghiacci di vestiti.
-- Fascia adesiva e forbici.
+**Materiale.** - Puntatore laser rosso, con lunghezza d'onda $\lambda = 650\ \text{nm}$. - Filo di rame, montato su un supporto di cartoncino (Attenzione: va maneggiato con cura per evitare che si pieghi). - Metro di carta. - Supporto di alluminio. - Scala di misura, in carta millimetrata. - Foglio di cartoncino. - Mollette per bucato. - Nastro adesivo e forbici.
 
 **Modello teorico.**
 
-Quando un fascio di luce monocromatica collimato incide su un filo cilindrico, a sezione circolare, su uno schermo lontano si osservano una serie di massimi di interferenze/difrazione, separati da minimi zero (Figura 1). Il massimo centrale ha il doppio di larghezza rispetto ai lati, e la sua intensità è molto maggiore.
+Quando un fascio collimato di luce monocromatica incide su un filo cilindrico a sezione circolare, su uno schermo distante si osserva una serie di massimi di interferenza/diffrazione, separati da minimi nulli (figura 1). Il massimo centrale ha una larghezza doppia rispetto a quella dei massimi laterali, e la sua intensità è molto maggiore.
 
-Se la lunghezza d'onda della luce è $\lambda$ e il diametro del filo è $d$, si dimostra che il $m$-minimo di intensità luminosa sullo schermo si trova nella posizione angolare (vedi figura 1) data da
+Se la lunghezza d'onda della luce è $\lambda$ e il diametro del filo è $d$, si dimostra che il minimo di intensità luminosa di ordine $m$ sullo schermo si trova nella posizione angolare (vedi figura 1) data da
 
 $$\sin\alpha_m = \frac{m\lambda}{d}, \quad m = \pm1, \pm2, \pm3\ldots$$
 
-Nel nostro esperimento, i valori degli angoli $\alpha_m$ per i primi minimi sono abbastanza piccoli da soddisfare bene l'approccio
+Nel nostro esperimento, i valori degli angoli $\alpha_m$ relativi ai primi minimi sono sufficientemente piccoli perché l'approssimazione sia ben soddisfatta.
 
 $$\sin\alpha_m \approx \tan\alpha_m \approx \alpha_m = \frac{y_m}{x}$$
 
-dove $x$ è la distanza tra il filo e lo schermo, e $y_m$ è la distanza del $m$-esimo minimo al centro della figura di diffrazione. Con l'approccio precedente, si deduce immediatamente che la distanza tra i minimi simetrici $m$ e $-m$, uno su ogni lato dell'asse del sistema, è
+dove $x$ è la distanza tra il filo e lo schermo, e $y_m$ è la distanza del $m$-esimo minimo dal centro della figura di diffrazione. Con la precedente approssimazione, è immediato dedurre che la distanza tra i minimi simmetrici $m$ e $-m$, uno su ciascun lato dell'asse del sistema, è
 
 $$Y_m = 2y_m = \frac{2m\lambda}{d}\,x \quad (1)$$
 
-In questa prova si determina il valore di $d$ a partire dalle misure di $Y_m$ in funzione di $x$.
+In questa prova si determinerà il valore di $d$ a partire dalle misure di $Y_m$ in funzione di $x$.
 
-**Processo sperimentale.**
+**Procedimento sperimentale.**
 
-Preavvertenze:
-- Questa prova richiede l'uso di un puntatore laser. Devi evitare che il raggi laser entri direttamente in un occhio, tuo o dei tuoi compagni, perché potrebbe causare un danno alla retina.
-- La durata delle batterie del puntatore laser è molto limitata. Pertanto, deve essere acceso solo all'inizio della prova, per verificare che funzioni correttamente, e durante la presa dei dati.
-- Il filo di rame montato sul supporto di cartolina è molto sottile e fragile. Il supporto deve essere maneggiato con cura e non deve in alcun caso essere toccato con le dita.
+Avvertenze preliminari: - Questa prova richiede l'uso di un puntatore laser. È necessario evitare che il fascio laser entri direttamente in un occhio, proprio o dei colleghi, poiché potrebbe causare una lesione della retina. - La durata delle pile del puntatore laser è molto limitata. Pertanto, il puntatore dovrà essere acceso solo all'inizio della prova, per verificare che funzioni correttamente, e durante la raccolta dei dati. - Il filo di rame montato sul supporto di cartoncino è molto sottile e fragile. Il supporto deve essere maneggiato con cura e in nessun caso si deve toccare il filo con le dita.
 
-La costruzione dell'assemblaggio (Figura 2):
-1. Stendete il metro di carta sul tavolo e attaccatelo con un'attaccante.
-2. Costruisci lo schermo fissando con nastro adesivo la scala di carta millimetrica al supporto in alluminio.
-3. Metti il display di carta millimetrica in corrispondenza del marchio di 0 cm del metro di carta, e in posizione trasversale.
-4. Il puntatore laser ha due pulsanti: uno per funzionare come un lanterna di luce bianca e l'altro per il laser stesso. Sosteni il puntatore con due pinze. Uno dei pinzetti deve premere il pulsatore del laser, per tenerlo acceso. Questa ultima pinza deve essere applicata solo immediatamente prima di iniziare le misure per evitare l'esaurimento delle batterie. Le pinze devono essere regolate in modo che il fascio di luce sia approssimativamente parallelo al tavolo.
-5. Posizionare il puntatore sopra il metro di carta, a circa 80 cm dallo schermo, in modo che il fascio di luce incida sulla linea nera centrale della scala a millimetri dello schermo. Questa linea nera serve a evitare l'illuminazione dal massimo centrale di diffrazione e a migliorare la visibilità degli altri massimi, che sono molto meno intensi.
-6. È opportuno posizionare lo schermo di osservazione sotto una viscera fatta di cartolina nera, per evitare che la luce ambientale impedisca l'osservazione della figura di diffrazione.
-7. Collacciate il cartone di supporto del filo con una pinza, in modo che il filo sia verticale.
-8. Inizialmente posizionare il filo a 65 cm dal display ($x = 65\ \text{cm}$) in modo che la luce incida sul filo e si osserva la figura di diffrazione sul display. Aggiusta con attenzione la posizione del filo nel fascio di luce fino a ottenere una figura di diffrazione ben contrastabile e simmetrica rispetto al centro.
+Costruzione del montaggio (figura 2): 1. Stenda il metro di carta sul tavolo e fissatelo con del nastro adesivo. 2. Costruisca lo schermo fissando con del nastro adesivo la scala di carta millimetrata al supporto in alluminio. 3. Posizioni lo schermo di carta millimetrata in corrispondenza del segno dei 0 cm del metro di carta e in posizione trasversale. 4. Il puntatore laser ha due pulsanti: uno per farlo funzionare come torcia a luce bianca e l'altro per il laser propriamente detto. Tenga il puntatore con l'ausilio di due pinze. Una delle pinze deve premere il pulsante del laser per mantenerlo acceso. Quest'ultima pinza va messa solo immediatamente prima di iniziare le misurazioni, per evitare che le pile si esauriscano. Le pinze devono essere regolate in modo che il fascio di luce sia approssimativamente parallelo al tavolo. 5. Posizioni il puntatore sul metro di carta, a circa 80 cm dallo schermo, in modo che il fascio di luce incida sulla linea nera centrale della scala millimetrata dello schermo. Questa linea nera serve a evitare l'abbagliamento dovuto al massimo centrale di diffrazione e a migliorare la visibilità degli altri massimi, che sono molto meno intensi. 6. È opportuno collocare lo schermo di osservazione sotto una visiera fatta con cartoncino nero, per evitare che la luce ambientale renda difficoltosa l'osservazione del pattern di diffrazione. 7. Tenga il cartoncino di supporto del filo con una pinza, in modo che il filo rimanga verticale. 8. Inizialmente posizioni il filo a 65 cm dallo schermo ($x = 65\ \text{cm}$), in modo che la luce incida sul filo metallico e si osservi il pattern di diffrazione sullo schermo. Regoli con cura la posizione del filo nel fascio di luce finché non si ottiene un pattern di diffrazione ben contrastato e simmetrico rispetto al centro.
 
-**Missioni e domande:**
+**Misure e domande:**
 
-1) Misura sullo schermo la distanza $Y_m$ tra i minimi simmetrici $+m$ e $-m$, utilizzando il più alto possibile $m$, cioè utilizzando i due minimi simmetrici più lontani dal centro che osserva con precisione. Ripeti la misurazione della stessa $Y_m$ mettendo il filo a distanza decrescente dallo schermo fino a $x_{\min} = 30\ \text{cm}$. Nota i valori di $x$ e $Y_m$ in una tabella, indicando chiaramente il valore di $m$ utilizzato.
+1) Misuri sullo schermo la distanza $Y_m$ tra i minimi simmetrici $+m$ e $-m$, utilizzando il $m$ più alto possibile, cioè utilizzando i due minimi simmetrici più lontani dal centro che riesce a osservare nitidamente. Ripeta la misura dello stesso $Y_m$ posizionando il filo a distanze decrescenti dallo schermo, fino a $x_{\min} = 30\ \text{cm}$. Annoti i valori di $x$ e $Y_m$ in una tabella, indicando chiaramente il valore di $m$ utilizzato.
 
-2) Rappresenta graficamente su un foglio di carta millimetrica i valori di $Y_m$, ordinati, rispetto a quelli di $x$, in abscissi.
+2) Rappresenta graficamente su un foglio di carta millimetrata i valori di $Y_m$ sulle ordinate in funzione dei valori di $x$ sulle ascisse.
 
-3) Determina la pendenza, $p$, della retta che si adatta meglio a questi punti.
+3) Determina la pendenza, $p$, della retta che meglio si adatta a questi punti.
 
-4) Detrazione del valore del diametro del filo, $d$.
+4) Determini il valore del diametro del filo, $d$.
 
-5) Estimare l'incertezza della pendenza, $\Delta p$, della retta $Y_m(x)$.
+5) Effettui una stima dell'incertezza della pendenza, $\Delta p$, della retta $Y_m(x)$.
 
-6) Considerando il risultato precedente, e inoltre che, secondo i dati del fabbricante, la lunghezza d'onda del laser è $\lambda = (650 \pm 10)\ \text{nm}$, si fa un'estimazione dell'incertezza del diametro del filo, $\Delta d$.
+6) Tenendo conto del risultato precedente, e inoltre considerando che, secondo i dati del produttore, la lunghezza d'onda del laser è $\lambda = (650 \pm 10)\ \text{nm}$, si effettui una stima dell'incertezza del diametro del filo, $\Delta d$.
+
+<!--fig:start-->
+![[_attachments/Pexp-OEF-2014/Pexp-OEF-2014_p1_f1.png]]
+*Pattern di diffrazione sullo schermo proveniente da un filo*
+<!--fig:end-->
+<!--fig:start-->
+![[_attachments/Pexp-OEF-2014/Pexp-OEF-2014_p2_f2.png]]
+*Diagramma della configurazione sperimentale con laser*
+<!--fig:end-->
+
+**Topic:** [[Wave Optics]], [[Geometric Optics]], [[Order-of-Magnitude Estimation]]
+**Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]], [[Graph Linearization (metodo)|Graph Linearization]], [[Error Propagation (metodo)|Error Propagation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Error Propagation (competenza)|Error Propagation]]
+**Objects:** [[Wire (object)|Wire]], [[Screen (object)|Screen]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1dGhA9G9WCqtSPLISu_-6h-EV5uhHMvY4/view)
+
+<div class="qlang-split" data-lang="en"></div>
+
+Experimental test. Light diffraction by a thread.
+
+**Introduction; objective.**
+
+The year 2014 has been declared the International Year of Crystallography by the United Nations, to commemorate the centenary of Max von Laue's discovery of X-ray diffraction (1912) and the formulation of Bragg's equation (1913). Over these 100 years, X-ray diffraction has played, and still plays, an essential role in the study and determination of crystal structures.
+
+Diffraction in a three-dimensional structure is complex. You may be more familiar with the diffraction of light by simpler obstacles, such as the double slit in Young's experiment: light diffracted by two close, parallel slits interferes on a screen, producing bright and dark fringes alternating with one another (Young's fringes).
+
+In this experimental test, the diffraction of monochromatic (laser) light by a thin thread will be observed. The aim of the test is to determine the diameter of the thread.
+
+**Materials.** - Red laser pointer with a wavelength of $\lambda = 650\ \text{nm}$. - Copper wire mounted on a cardboard support (Caution: it must be handled carefully to prevent it from bending). - Paper measuring tape. - Aluminum support. - Measuring scale made of graph paper. - Sheet of cardboard. - Clothespins. - Adhesive tape and scissors.
+
+**Theoretical model.**
+
+When a collimated beam of monochromatic light falls on a cylindrical thread with a circular cross-section, a series of interference/diffraction maxima separated by null minima is observed on a distant screen (Figure 1). The central maximum is twice as wide as the side maxima, and its intensity is much greater.
+
+If the wavelength of the light is $\lambda$ and the diameter of the filament is $d$, it is shown that the $m$th minimum of light intensity on the screen occurs at the angular position (see Figure 1) given by
+
+$$\sin\alpha_m = \frac{m\lambda}{d}, \quad m = \pm1, \pm2, \pm3\ldots$$
+
+In our experiment, the values of the angles $\alpha_m$ for the first minima are small enough for the approximation to hold well.
+
+$$\sin\alpha_m \approx \tan\alpha_m \approx \alpha_m = \frac{y_m}{x}$$
+
+where $x$ is the distance between the filament and the screen, and $y_m$ is the distance from the $m$-th minimum to the center of the diffraction pattern. With the foregoing approximation, it follows immediately that the distance between the symmetric minima $m$ and $-m$, one on each side of the system axis, is
+
+$$Y_m = 2y_m = \frac{2m\lambda}{d}\,x \quad (1)$$
+
+In this test, the value of $d$ will be determined from the measurements of $Y_m$ as a function of $x$.
+
+**Experimental procedure.**
+
+Preliminary warnings: - This test requires the use of a laser pointer. You must prevent the laser beam from entering directly into your own eye or that of your peers, as it could cause retinal damage. - The battery life of the laser pointer is very limited. Therefore, it should only be turned on at the beginning of the test to verify that it is working correctly, and during data collection. - The copper wire mounted on the cardboard support is very thin and fragile. The support must be handled with care, and under no circumstances should the wire be touched with your fingers.
+
+Assembly construction (Figure 2): 1. Spread the paper measuring tape out on the table and secure it with adhesive tape. 2. Construct the screen by securing the millimeter paper scale to the aluminum support with adhesive tape. 3. Place the millimeter paper screen so that it aligns with the 0 cm mark on the paper measuring tape, and position it transversely. 4. The laser pointer has two buttons: one for operating it as a white-light flashlight and the other for the laser itself. Hold the pointer using two clips. One of the clips must press the laser button to keep the laser on. This latter clip should be applied only immediately before starting the measurements to avoid draining the batteries. The clips should be adjusted so that the light beam is approximately parallel to the table. 5. Place the pointer on the paper measuring tape, about 80 cm from the screen, so that the light beam falls on the central black line of the screen's millimeter scale. This black line serves to avoid glare from the central diffraction maximum and to improve the visibility of the other maxima, which are much less intense. 6. It is advisable to place the observation screen under a visor made of black cardboard to prevent ambient light from making it difficult to observe the diffraction pattern. 7. Hold the cardboard support for the thread with a clip so that the thread is vertical. 8. Initially, place the thread 65 cm from the screen ($x = 65\ \text{cm}$) so that the light falls on the wire and the diffraction pattern is observed on the screen. Carefully adjust the position of the thread within the light beam until a well-contrasted diffraction pattern that is symmetric about the center is obtained.
+
+**Measures and questions:**
+
+1) Measure on the screen the distance $Y_m$ between the symmetric minima $+m$ and $-m$, using the highest possible $m$, that is, using the two symmetric minima that are farthest from the center and that you can observe clearly. Repeat the measurement of the same $Y_m$ by placing the thread at decreasing distances from the screen, down to $x_{\min} = 30\ \text{cm}$. Record the values of $x$ and $Y_m$ in a table, clearly indicating the value of $m$ used.
+
+2) Graphically represent, on a graph paper sheet, the values of $Y_m$ on the ordinate axis against the values of $x$ on the abscissa axis.
+
+3) Determine the slope, $p$, of the line that best fits these points.
+
+4) Deduce the value of the thread diameter, $d$.
+
+5) Estimate the uncertainty of the slope, $\Delta p$, of the line $Y_m(x)$.
+
+6) Taking the previous result into account, and also noting that, according to the manufacturer's data, the laser wavelength is $\lambda = (650 \pm 10)\ \text{nm}$, estimate the uncertainty of the wire diameter, $\Delta d$.
 
 <!--fig:start-->
 ![[_attachments/Pexp-OEF-2014/Pexp-OEF-2014_p1_f1.png]]
@@ -189,86 +237,3 @@ La costruzione dell'assemblaggio (Figura 2):
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Error Propagation (competenza)|Error Propagation]]
 **Objects:** [[Wire (object)|Wire]], [[Screen (object)|Screen]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1dGhA9G9WCqtSPLISu_-6h-EV5uhHMvY4/view)
-
-<div class="qlang-split" data-lang="en"></div>
-
-**Experimental Test. Light Diffraction by a Wire.**
-
-**Introduction; Objective.**
-
-The year 2014 has been declared the International Year of Crystallography by the United Nations, to commemorate the centenary of Max von Laue's discovery of X-ray diffraction (1912) and the formulation of Bragg's equation (1913). Over these past 100 years, X-ray diffraction has played—and continues to play—an essential role in the study and determination of crystal structures.
-
-Diffraction by a three-dimensional structure is complex. You are probably more familiar with light diffraction by simpler obstacles, such as the double-slit setup in Young's experiment: light diffracted through two closely spaced, parallel slits interferes on a screen, producing alternating bright and dark fringes (Young's fringes).
-
-In this experimental test, you will observe the diffraction of monochromatic light (laser) by a thin wire. The objective of this test is to determine the diameter of the wire.
-
-**Materials.**
-- Red laser pointer, wavelength $\lambda = 650\ \text{nm}$.
-- Copper wire, mounted on a cardboard holder (Caution: handle carefully to avoid bending it).
-- Paper meter.
-- Aluminum support.
-- Measuring scale, made of millimeter graph paper.
-- Cardboard sheet.
-- Clothespins.
-- Adhesive tape and scissors.
-
-**Theoretical Model.**
-
-When a collimated beam of monochromatic light is incident on a cylindrical wire with circular cross-section, a series of interference/diffraction maxima are observed on a distant screen, separated by null minima (Figure 1). The central maximum is twice as wide as the lateral ones, and its intensity is much greater.
-
-If the wavelength of the light is $\lambda$ and the diameter of the wire is $d$, it can be shown that the angular position (see Figure 1) of the $m$-th intensity minimum on the screen is given by
-
-$$\sin\alpha_m = \frac{m\lambda}{d}, \quad m = \pm1, \pm2, \pm3\ldots$$
-
-In our experiment, the values of the angles $\alpha_m$ for the first minima are sufficiently small so that the approximation
-
-$$\sin\alpha_m \approx \tan\alpha_m \approx \alpha_m = \frac{y_m}{x}$$
-
-holds well, where $x$ is the distance between the wire and the screen, and $y_m$ is the distance from the $m$-th minimum to the center of the diffraction pattern. Using the above approximation, it is immediate to deduce that the distance between the symmetric minima $m$ and $-m$, located on opposite sides of the system's axis, is
-
-$$Y_m = 2y_m = \frac{2m\lambda}{d}\,x \quad (1)$$
-
-In this experiment, the value of $d$ will be determined from measurements of $Y_m$ as a function of $x$.
-
-**Experimental procedure.**
-
-Precautions:
-- This test requires the use of a laser pointer. You must avoid directing the laser beam directly into your eye or that of your colleagues, as it could cause retinal damage.
-- The laser pointer battery life is very limited. Therefore, you should only turn it on at the beginning of the test to verify that it works properly, and during data collection.
-- The copper wire mounted on the cardboard support is very thin and fragile. Handle the support with care, and under no circumstances should you touch the wire with your fingers.
-
-Assembly of the setup (Figure 2):
-1. Unfold the paper meter and secure it to the table with adhesive tape.
-2. Construct the screen by attaching the millimeter paper scale to the aluminum support using adhesive tape.
-3. Position the millimeter paper screen so that it aligns with the 0 cm mark on the paper meter, and place it in a transverse orientation.
-4. The laser pointer has two buttons: one to operate as a white light flashlight, and another for the laser itself. Hold the pointer with two clips. One of the clips must press down on the laser button to keep it turned on. This clip should only be placed immediately before starting measurements, in order to avoid battery depletion. Adjust the clips so that the light beam is approximately parallel to the table.
-5. Position the pointer on the paper meter approximately 80 cm from the screen, so that the light beam strikes the central black line of the millimeter scale on the screen. This black line helps prevent glare from the central diffraction maximum and improves visibility of the other maxima, which are much less intense.
-
-6. It is advisable to place the observation screen under a visor made from black cardboard, in order to prevent ambient light from interfering with the observation of the diffraction pattern.
-
-7. Hold the cardboard support of the wire using a clamp, so that the wire remains vertical.
-
-8. Initially place the wire 65 cm from the screen ($x = 65\ \text{cm}$), so that the light strikes the wire and the diffraction pattern is observed on the screen. Carefully adjust the position of the wire within the light beam until a well-contrasted and symmetric diffraction pattern relative to the center is obtained.
-
-**Measurements and Questions:**
-
-1) Measure on the screen the distance $Y_m$ between the symmetric minima $+m$ and $-m$, using the highest possible $m$, that is, using the two most distant symmetric minima from the center that you can observe clearly. Repeat this measurement of the same $Y_m$ by placing the wire at decreasing distances from the screen, down to $x_{\min} = 30\ \text{cm}$. Record the values of $x$ and $Y_m$ in a table, clearly indicating the value of $m$ used.
-
-2) Plot graphically on millimeter paper the values of $Y_m$, plotted on the ordinate axis, versus those of $x$, plotted on the abscissa axis.
-
-3) Determine the slope, $p$, of the straight line that best fits these points.
-
-4) Deduce the value of the wire diameter, $d$.
-
-5) Make an estimate of the uncertainty in the slope, $\Delta p$, of the straight line $Y_m(x)$.
-
-6) Taking into account the previous result, and additionally that according to manufacturer data, the laser wavelength is $\lambda = (650 \pm 10)\ \text{nm}$, make an estimate of the uncertainty in the wire diameter, $\Delta d$.
-
-<!--fig:start-->
-![[_attachments/Pexp-OEF-2014/Pexp-OEF-2014_p1_f1.png]]
-*Diffraction pattern on screen from wire*
-<!--fig:end-->
-<!--fig:start-->
-![[_attachments/Pexp-OEF-2014/Pexp-OEF-2014_p2_f2.png]]
-*Experimental setup diagram with laser*
-<!--fig:end-->

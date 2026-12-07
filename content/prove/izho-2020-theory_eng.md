@@ -54,29 +54,33 @@ Consider only two specific cases:
 
 **Problema 1 (10,0 punti)**
 
-*Competizione teorica – 10 gennaio 2020 (XVI IZhO). La competizione teorica dura 4 ore e comprende tre domande.*
+*Gara teorica — 10 gennaio 2020 (XVI IZhO). La gara teorica dura 4 ore; ci sono tre domande.*
 
 Questo problema è composto da tre parti indipendenti.
 
 ### Problema 1.1 (4,0 punti)
 
-Un pendolo matematico è posizionato sull’equatore terrestre. Indichiamo con $T_1$ il periodo delle sue oscillazioni a mezzogiorno e con $T_2$ il periodo a mezzanotte. Calcolare la differenza relativa tra questi periodi, espressa come $\varepsilon = \dfrac{T_2 - T_1}{T_1}$. Utilizzare le seguenti approssimazioni e valori numerici: la Terra è considerata una sfera ideale con raggio $r_1 = 6{,}4\cdot10^{3}\ km$; l’orbita terrestre è un cerchio con raggio $r_2 = 1{,}5\cdot10^{8}\ km$ e il suo centro coincide con quello del Sole; l’asse di rotazione della Terra è perpendicolare al piano dell’orbita; l’influenza della Luna e degli altri pianeti viene trascurata; l’accelerazione di gravità ai poli terrestri è $g_0 = 9{,}8\ m/s$; il periodo di rotazione della Terra attorno al proprio asse è di 1 giorno; il periodo di rivoluzione della Terra attorno al Sole è di 1 anno.
+Un pendolo matematico si trova sull'equatore terrestre. Si indichi con $T_1$ il periodo delle sue oscillazioni a mezzogiorno e con $T_2$ quello a mezzanotte. Si determini la differenza relativa di questi periodi $\varepsilon = \dfrac{T_2 - T_1}{T_1}$. Si utilizzino le seguenti approssimazioni e i seguenti valori numerici: la Terra è una sfera ideale di raggio $r_1 = 6{,}4\cdot10^{3}\ km$; l'orbita terrestre è un cerchio di raggio $r_2 = 1{,}5\cdot10^{8}\ km$, con il centro situato nel centro del Sole; l'asse di rotazione della Terra è perpendicolare al piano dell'orbita terrestre; si trascurano l'influenza della Luna e quella degli altri pianeti; l'accelerazione di gravità al polo terrestre è $g_0 = 9{,}8\ m/s$; il periodo di rotazione della Terra attorno al proprio asse è di 1 giorno; il periodo di rivoluzione della Terra attorno al Sole è di 1 anno.
 
 ### Problema 1.2 (3,0 punti)
 
-Lo spazio tra due sfere concentriche ben conduttrici di raggi $a$ e $b > a$ è riempito con una sostanza la cui resistenza specifica dipende esclusivamente dalla distanza dal centro comune delle due sfere. Tra le sfere scorre una corrente elettrica di intensità $I$, tale che la densità volumica delle perdite di calore per effetto Joule nella sostanza sia la stessa in tutti i punti e uguale a $w$. Determinare la densità media della carica spaziale $\rho_Q$ accumulata nello spazio occupato dalla sostanza, dopo un periodo di tempo sufficientemente lungo durante il quale scorre la corrente.
+Lo spazio compreso tra due sfere conduttrici ben conduttrici concentriche di raggi $a$ e $b > a$ è riempito da una sostanza la cui resistività specifica dipende unicamente dalla distanza dal centro comune delle sfere. Tra le sfere scorre una corrente elettrica di intensità $I$, in modo che la densità volumica delle perdite per effetto Joule nella sostanza sia la stessa in tutti i punti ed equivalga a $w$. Determinare la densità media della carica spaziale $\rho_Q$ accumulata nel volume della sostanza per un tempo sufficientemente lungo di flusso della corrente elettrica.
 
 ### Problema 1.3 (3,0 punti)
 
-A distanze uguali di $l = 50\ sm$ tra lo schermo $S$ e lo specchio piatto $M$, viene posizionata una sorgente luminosa piatta e opaca $L$ che emette luce bianca esclusivamente verso lo specchio. I piani dello schermo, dello specchio e della sorgente sono tutti paralleli tra loro. La sorgente ha la forma di una stella a cinque punte inscritta in un cerchio di raggio $r_1$, mentre lo specchio ha la forma di un triangolo regolare inscritto in un cerchio di raggio $r_2$. I centri della sorgente e dello specchio si trovano sullo stesso asse perpendicolare al piano dello schermo. Disegnare una rappresentazione schematica dell’immagine proiettata dalla sorgente sullo schermo, mantenendo la sua orientazione conforme alla figura sottostante. Stimare le dimensioni di tutti gli elementi presenti nell’immagine.
+A distanze uguali di $l = 50\ sm$ tra lo schermo $S$ e lo specchio piatto $M$, viene collocata una sorgente piatta opaca $L$ che emette luce bianca solo in direzione dello specchio. I piani dello schermo, dello specchio e della sorgente sono tutti paralleli tra loro. La sorgente ha la forma di una stella a cinque punte inscritta in un cerchio di raggio $r_1$, mentre lo specchio ha la forma di un triangolo regolare inscritto in un cerchio di raggio $r_2$. I centri della sorgente e dello specchio giacciono sullo stesso asse perpendicolare al piano dello schermo. Disegna un'immagine schematica della sorgente sullo schermo, mantenendo la sua orientazione in accordo con la figura sottostante. Stima le dimensioni di tutti gli elementi dell'immagine.
 
 ![[IZhO-2020-Theory_eng_p2_f1.png]]
 
-Si considerino soltanto due casi specifici:
+Considera solo due casi specifici:
 
 **1.3.1** $r_1 = 1{,}0\ mm$ e $r_2 = 10\ mm$;
 
 **1.3.2** $r_1 = 10\ mm$ e $r_2 = 0{,}1\ mm$.
+
+**Topic:** [[Gravitation]], [[Circuits]], [[Geometric Optics]]
+**Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Gauss's Law (metodo)|Gauss's Law]], [[Ray Tracing (metodo)|Ray Tracing]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 
 
 
@@ -172,80 +176,84 @@ Fluoroketone, sometimes called "dry water", is used to extinguish fires in libra
 
 **Problema 2. Stati di fase e transizioni di fase (10,0 punti)**
 
-A una data pressione, la transizione da uno stato di fase della materia a un altro avviene sempre a una temperatura strettamente definita; tale processo viene chiamato transizione di fase. Ad esempio, il ghiaccio alla pressione atmosferica si scioglie a $0\ ^\circ\mathrm{C}$, quindi quando si fornisce calore, la temperatura del miscuglio di ghiaccio e acqua rimane invariata fino a quando tutto il ghiaccio non si trasforma in acqua.
+A una data pressione, il passaggio da uno stato di fase della materia a un altro avviene sempre a una temperatura rigorosamente definita, e il passaggio stesso è chiamato transizione di fase. Ad esempio, il ghiaccio a pressione atmosferica fonde a $0\ ^\circ\mathrm{C}$, cosicché, quando si fornisce calore, la temperatura della miscela di ghiaccio e acqua rimane invariata finché tutto il ghiaccio non si trasforma in acqua.
 
-In tutti i sottoquesiti proposti di seguito, si consideri che il volume specifico della fase liquida è trascurabile rispetto al volume specifico del vapore saturo, il quale può essere considerato un gas ideale. Si assuma inoltre che la capacità termica dell’acqua liquida sia indipendente dalla temperatura.
+In tutti i sotto-compiti proposti di seguito, si consideri che il volume specifico della fase liquida è trascurabile rispetto al volume specifico del vapore saturo, il quale può essere considerato un gas ideale. Si assuma inoltre che il calore specifico dell'acqua liquida sia indipendente dalla temperatura.
 
-**Costanti fisiche utili**
+*Costanti fisiche utili*
 
 - Costante dei gas $R = 8{,}31\ J/(mol\cdot K)$;
-- Massa molare dell’aria $\mu_{air} = 29{,}0\ g/mol$;
-- Accelerazione di gravità $g = 9{,}81\ m/s^2$.
+- massa molare dell'aria $\mu_{air} = 29{,}0\ g/mol$;
+- accelerazione di gravità $g = 9{,}81\ m/s^2$.
 - Condizioni normali: pressione $P_0 = 1\ atm = 760\ mm\ Hg = 101325\ Pa$; temperatura $T_0 = 273{,}15\ K = 0\ ^\circ\mathrm{C}$.
 
-**Proprietà dell’acqua (H₂O)**
+*Proprietà dell'acqua (H₂O)*
 
-- La massa molare dell’acqua è $\mu_w = 18{,}0\ g/mol$;
-- La densità dell’acqua è $\rho_w = 1{,}00\ g/sm^3$;
-- La densità del ghiaccio è $\rho_i = 0{,}920\ g/sm^3$;
-- Il punto di fusione del ghiaccio a pressione normale è $t_m = 0{,}00\ ^\circ\mathrm{C}$;
-- Il punto di ebollizione dell’acqua a pressione normale è $t_b = 100{,}0\ ^\circ\mathrm{C}$;
-- Il calore specifico dell’acqua è $c_w = 4{,}20\ J/(g\cdot K)$;
-- Il calore specifico della fusione del ghiaccio è $q_i = 334\ J/g$;
-- Il calore specifico dell’evaporazione dell’acqua (a $100\ ^\circ\mathrm{C}$) è $r_w = 2259\ J/g$;
-- L’esponente adiabatico di Poisson per il vapore acqueo è $\gamma = C_P/C_V = 4/3$.
+- Massa molare dell'acqua $\mu_w = 18{,}0\ g/mol$;
+- densità dell'acqua $\rho_w = 1{,}00\ g/sm^3$;
+- densità del ghiaccio $\rho_i = 0{,}920\ g/sm^3$;
+- punto di fusione del ghiaccio a pressione normale $t_m = 0{,}00\ ^\circ\mathrm{C}$;
+- punto di ebollizione dell'acqua a pressione normale $t_b = 100{,}0\ ^\circ\mathrm{C}$;
+- calore specifico dell'acqua $c_w = 4{,}20\ J/(g\cdot K)$;
+- calore specifico di fusione del ghiaccio $q_i = 334\ J/g$;
+- calore specifico di vaporizzazione dell'acqua (a $100\ ^\circ\mathrm{C}$) $r_w = 2259\ J/g$;
+- Esponente adiabatico di Poisson per il vapore acqueo $\gamma = C_P/C_V = 4/3$.
 
-### Calore specifico delle transizioni di fase
+### Calore specifico di transizione di fase
 
-Se una transizione da uno stato di fase all’altro è associata alla liberazione o all’assorbimento di una certa quantità di calore, chiamata calore di transizione, allora tale transizione viene definita transizione di fase di primo ordine. In questo caso, il calore di transizione $q$, per unità di massa, è denominato calore specifico della transizione di fase (fusione, evaporazione, sublimazione).
+Se una transizione da uno stato di fase a un altro è associata al rilascio o all'assorbimento di una certa quantità di calore, detta calore di transizione, allora tale transizione è chiamata transizione di fase di primo ordine. In questo caso, il calore di transizione $q$ per unità di massa è chiamato calore specifico della transizione di fase (fusione, evaporazione, sublimazione).
 
-Poiché la transizione di fase avviene a pressione costante, secondo la prima legge della termodinamica, il calore $q$ viene impiegato per modificare l’energia interna $u$ e per compiere lavoro $A$ contro la pressione esterna costante:
+Poiché la transizione di fase avviene a pressione costante, in base al primo principio della termodinamica, il calore $q$ viene impiegato per modificare l'energia interna $u$ e per compiere il lavoro $A$ contro una pressione esterna costante:
 
 $$q = u_2 - u_1 + A,$$
 
-dove $u_1, u_2$ rappresentano rispettivamente le energie interne specifiche della prima e della seconda fase.
+dove $u_1, u_2$ indica le energie interne specifiche della prima e della seconda fase, rispettivamente.
 
-Durante il processo di fusione (o cristallizzazione), a causa della piccola differenza di densità tra la fase liquida e quella solida, il cambiamento di volume dovuto al passaggio di fase è trascurabile; pertanto, il lavoro $A$ può essere ignorato rispetto al cambiamento nell’energia interna.
+Durante la fusione (cristallizzazione), a causa di una piccola differenza nelle densità delle fasi liquida e solida, la variazione di volume conseguente alla transizione di fase è piccola; pertanto, il lavoro $A$ può essere trascurato rispetto alla variazione dell'energia interna.
 
-**2.1** Stimare quale frazione del calore di evaporazione dell’acqua a $t_b = 100\ ^\circ\mathrm{C}$ viene utilizzata per modificare l’energia interna. Esprimere la risposta in %.
+**2.1** Valuta quanta parte del calore di evaporazione dell'acqua a $t_b = 100\ ^\circ\mathrm{C}$ viene impiegata per modificare l'energia interna. Esprimi la risposta in %.
 
-**2.2** Stimare il calore specifico di vaporizzazione dell’acqua a temperatura ambiente $t = 20{,}0\ ^\circ\mathrm{C}$.
+**2.2** Valutare il calore specifico di vaporizzazione dell'acqua a temperatura ambiente $t = 20{,}0\ ^\circ\mathrm{C}$.
 
-In seguito, si consideri che il calore specifico di vaporizzazione di tutti i liquidi sia indipendente dalla temperatura.
+Di seguito, si considera che il calore specifico di vaporizzazione di tutti i liquidi sia indipendente dalla temperatura.
 
-### La relazione di Clausius–Clapeyron
+### Relazione di Clausius-Clapeyron
 
-Quando la pressione cambia, anche la temperatura del passaggio di fase di primo ordine varia; in altre parole, il passaggio di fase avviene secondo una dipendenza $P(T)$ strettamente definita tra la pressione $P$ e la temperatura $T$ della sostanza in esame. Questa relazione, rappresentata sul piano $(T,P)$, è detta diagramma di fase $(T,P)$; la curva $P(T)$ stessa viene chiamata curva di equilibrio di fase. La relazione di Clausius–Clapeyron fornisce l’inclinazione della curva di equilibrio di fase $P(T)$ nella seguente forma:
+Quando la pressione varia, varia anche la temperatura della transizione di fase di primo ordine, vale a dire che la transizione di fase avviene secondo una dipendenza $P(T)$ rigorosamente definita tra la pressione $P$ e la temperatura $T$ della materia in esame. Questa dipendenza, rappresentata sul piano $(T,P)$, è detta diagramma di fase $(T,P)$, e la curva $P(T)$ stessa è detta curva di equilibrio di fase. La relazione di Clapeyron-Clausius fornisce la pendenza della curva di equilibrio di fase $P(T)$ nella forma seguente:
 
 $$\frac{dP}{dT} = \frac{q}{T(v_2 - v_1)},$$
 
-dove $q$ rappresenta il calore specifico di transizione dalla fase 1, con volume specifico $v_1$, alla fase 2, con volume specifico $v_2$.
+dove $q$ indica il calore specifico di transizione dalla fase 1, con il volume specifico $v_1$, alla fase 2, con il volume specifico $v_2$.
 
-**2.3** Supponendo che la pressione del vapore acqueo saturo alla temperatura $t_b = 100\ ^\circ\mathrm{C}$ sia nota, determinare una dipendenza esplicita tra la pressione del vapore acqueo saturo e la sua temperatura, $P(T)$.
+**2.3** Supponendo che sia nota la pressione del vapore acqueo saturo alla temperatura $t_b = 100\ ^\circ\mathrm{C}$, si ricavi una dipendenza esplicita della pressione del vapore acqueo saturo dalla sua temperatura $P(T)$.
 
-**2.4** Stimare il punto di ebollizione dell’acqua sulla cima più alta del Kazakistan, il monte Khan-Tengri. L’altitudine della vetta del monte Khan-Tengri è $h \approx 7000\ m$ sopra il livello del mare. Si consideri che la temperatura dell’aria all’altitudine sia costante e uguale a $t_0 = 0\ ^\circ\mathrm{C}$.
+**2.4** Valutare il punto di ebollizione dell'acqua al picco più alto del Kazakistan: il monte Khan-Tengri. L'altitudine della cima del monte Khan-Tengri è di $h \approx 7000\ m$ sul livello del mare. La temperatura dell'aria all'altitudine dovrebbe essere considerata costante e pari a $t_0 = 0\ ^\circ\mathrm{C}$.
 
-**2.5** A quale pressione (in atmosfere) si scioglie il ghiaccio alla temperatura di $t = -1{,}00\ ^\circ\mathrm{C}$?
+**2.5** A quale pressione (in atmosfere) il ghiaccio fonde alla temperatura di $t = -1{,}00\ ^\circ\mathrm{C}$?
 
-**2.6** Si sa che i cristalli di ghiaccio iniziano a rompersi se viene applicata una forza in qualsiasi direzione del cristallo, generando una pressione $P > P_{cr} \sim 1000\ atm$. Pertanto, la neve in condizioni di gelo “scricchiola” quando si cammina sopra di essa. Stimare la massima temperatura dell’aria $t_{max}$ alla quale la neve continua comunque a “scricchiolare” sotto il peso del piede.
+**2.6** È noto che i cristalli di ghiaccio iniziano a disgregarsi se si applica una forza lungo una qualsiasi direzione del cristallo per generare una pressione $P > P_{cr} \sim 1000\ atm$. Pertanto, con tempo gelido, la neve "scricchiola" quando si cammina. Si stimi la temperatura massima dell'aria $t_{max}$ alla quale la neve scricchiola ancora quando si cammina.
 
-**2.7** Una mole di vapore acqueo saturo occupa un contenitore e si trova alla temperatura di $t_b = 100\ ^\circ\mathrm{C}$. Il vapore viene riscaldato e, contemporaneamente, il suo volume cambia in modo che rimanga sempre saturo. Trovare la capacità termica molare del vapore in tale processo.
+**2.7** Un mole di vapore acqueo saturo occupa un recipiente e ha la temperatura di $t_b = 100\ ^\circ\mathrm{C}$. Il vapore si riscalda e, contemporaneamente, il suo volume varia in modo che il vapore rimanga saturo in ogni istante. Determinare la capacità termica molare del vapore in tale processo.
 
-### Ebollizione di confine
+### Ebollizione al bordo
 
-L’ebollizione di confine si verifica all’interfaccia tra due liquidi immiscibili. Il punto di ebollizione di confine può variare significativamente rispetto ai punti di ebollizione in volume di ciascun liquido.
+La ebollizione di bordo è l'ebollizione all'interfaccia tra due liquidi immiscibili. Il punto di ebollizione di bordo può differire in modo significativo dai punti di ebollizione in massa di ciascun liquido.
 
-Il tetraclorometano, o «tetracloruro di idrogeno», è un liquido pesante (densità $\rho = 1{,}60\ g/sm^3$) e trasparente con massa molare $\mu = 153{,}8\ g/mol$. A pressione atmosferica normale il tetracloruro di carbonio bolle a una temperatura di $t = 76{,}65\ ^\circ\mathrm{C}$ e praticamente non si scioglie in acqua. Un recipiente con volume $V = 100\ ml$ è riempito per metà di tetracloruro di carbonio e sopra vi si versa la stessa quantità (in volume) di acqua. In questo caso si forma un confine netto tra acqua e tetracloruro di carbonio. Quando il recipiente viene riscaldato uniformemente in una vasca d’acqua, l’ebollizione al confine tra i liquidi inizia alla temperatura $t^* = 66{,}0\ ^\circ\mathrm{C}$, molto più bassa della temperatura di ebollizione in volume di ciascun liquido.
+Il tetraclorometano, o tetracloruro di idrogeno, è un liquido trasparente e pesante (densità $\rho = 1{,}60\ g/sm^3$) con massa molare $\mu = 153{,}8\ g/mol$. A pressione atmosferica normale, il tetracloruro di carbonio bolle a una temperatura di $t = 76{,}65\ ^\circ\mathrm{C}$, mentre praticamente non si scioglie in acqua. Un recipiente di volume $V = 100\ ml$ è riempito per metà con tetracloruro di carbonio, e sopra vi si versa la stessa quantità, in volume, di acqua. In questo caso si forma un chiaro confine tra acqua e tetracloruro di carbonio. Quando il recipiente viene riscaldato uniformemente in un bagno d'acqua, il confine inizia a bollire all'interfaccia tra i liquidi a una temperatura di $t^* = 66{,}0\ ^\circ\mathrm{C}$, che è notevolmente inferiore alla temperatura di ebollizione di ciascun liquido a volume costante.
 
-**2.8** Calcolare il calore specifico di evaporazione del tetracloruro di carbonio, sapendo che la pressione del vapore acqueo saturo al punto di ebollizione di confine è $P_w(t^*) = 196\ mm\ Hg$.
+**2.8** Calcolare il calore specifico di evaporazione del tetracloruro di carbonio, sapendo che la pressione del vapore acqueo saturo al punto di ebollizione limite è $P_w(t^*) = 196\ mm\ Hg$.
 
-**2.9** Determinare la massa di liquido rimasto nel recipiente al momento in cui l’altro liquido sarà completamente evaporato in tale ebollizione di confine.
+**2.9** Determinare la massa del liquido che rimane nel recipiente nel momento in cui, con tale ebollizione al contorno, l'altro liquido è completamente evaporato.
 
-Si consideri un’altra coppia di liquidi immiscibili, acqua e fluorochetone.
+Si consideri un'altra coppia di liquidi immiscibili: acqua e fluorocetone.
 
-Il fluorochetone, talvolta chiamato “acqua secca”, viene utilizzato per estinguere incendi in biblioteche, musei e uffici perché non bagna la carta. Si tratta di un liquido pesante (densità $\rho = 1{,}72\ g/sm^3$), trasparente, con massa molare $\mu = 316\ g/mol$, che praticamente non si scioglie in acqua. Il punto di ebollizione del fluorochetone alla pressione atmosferica è $t_f = 49{,}2\ ^\circ\mathrm{C}$, mentre il suo calore specifico di vaporizzazione è $r = 95{,}0\ J/g$. Se si versa acqua sopra il fluorochetone all’interno dello stesso contenitore, si forma anche un confine netto tra l’acqua e il fluorochetone.
+Il fluorochetone, talvolta chiamato "acqua secca", viene utilizzato per spegnere gli incendi nelle biblioteche, nei musei e negli uffici perché non bagna la carta. È un liquido trasparente e denso (densità $\rho = 1{,}72\ g/sm^3$), con massa molare $\mu = 316\ g/mol$, che praticamente non si scioglie in acqua. Il punto di ebollizione del fluorochetone a pressione atmosferica è $t_f = 49{,}2\ ^\circ\mathrm{C}$, il suo calore specifico di vaporizzazione è $r = 95{,}0\ J/g$. Se si versa acqua sul fluorochetone all'interno del recipiente, si forma anche un chiaro confine tra acqua e fluorochetone.
 
-**2.10** Stimare il punto di ebollizione $t_x$ dei liquidi presenti in questo confine, sapendo che la pressione di vapore saturo dell’acqua al punto di ebollizione in volume del fluorochetone è $P_w(t_f) = 89{,}0\ mm\ Hg$.
+**2.10** Stimare il punto di ebollizione $t_x$ dei liquidi al confine tra acqua e fluorochetoni, se la pressione di vapore saturo dell'acqua, al punto di ebollizione in volume del fluorochetone, è nota e vale $P_w(t_f) = 89{,}0\ mm\ Hg$.
+
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 
 
 
@@ -305,42 +313,42 @@ Find the constants $A_2, B_2$ and $\gamma_2$.
 
 **Problema 3. Anello in un campo magnetico (10,0 punti)**
 
-### Anello carico uniformemente
+### Anello uniformemente carico
 
-Un anello molto sottile di massa $m$ e raggio $r$ è carico uniformemente lungo tutta la sua lunghezza con una carica $q$. Nel momento iniziale, l’anello si trova in posizione orizzontale e viene lasciato andare senza alcuna spinta. Il suo movimento successivo avviene nel campo gravitazionale verticale della Terra, caratterizzato dall’accelerazione di gravità $g$, e nel campo magnetico radiale orizzontale di induzione $B$. Si trascuri la resistenza dell’aria e si assuma che il piano dell’anello rimanga sempre orizzontale.
+Un anello molto sottile di massa $m$ e raggio $r$ è uniformemente carico lungo la propria lunghezza con una carica $q$. All'istante iniziale, l'anello giace orizzontalmente e viene lasciato andare senza alcuna spinta. Il moto successivo dell'anello avviene nel campo gravitazionale verticale della Terra, caratterizzato dall'accelerazione di gravità $g$, e nel campo magnetico radiale orizzontale di induzione $B$. Si trascuri la resistenza dell'aria e si assuma che il piano dell'anello rimanga orizzontale in ogni istante.
 
-**3.1** Determinare la velocità massima del centro di massa dell’anello, $v_{max}$, per l’intero arco di tempo del movimento.
+**3.1** Determina la velocità massima del centro di massa dell'anello $v_{max}$ per l'intera durata del moto.
 
-**3.2** Calcolare l’intervallo di tempo $\Delta t$ trascorso dal momento iniziale del movimento fino al raggiungimento della velocità massima da parte del centro di massa.
+**3.2** Determina l'intervallo di tempo $\Delta t$ trascorso dall'inizio del moto anulare fino al primo raggiungimento, da parte del centro di massa, della velocità massima.
 
-**3.3** Determinare la massima altezza $h_{max}$ di cui scende il centro di massa dell’anello durante l’intero moto.
+**3.3** Determina l'altezza massima $h_{max}$ alla quale il centro di massa dell'anello cade per l'intera durata del moto.
 
-### Anello conduttore
+### Anello conduttivo
 
-Un anello molto sottile di massa $m$ e raggio $r$ è realizzato in un materiale conduttivo la cui resistività è $\rho$ e la cui sezione trasversale è $s \ll r^2$. Nel momento iniziale $t = 0$, l’anello si trova in posizione orizzontale ed è lasciato andare senza alcuna spinta. Il suo movimento successivo avviene nel campo gravitazionale verticale della Terra, caratterizzato dall’accelerazione di gravità $g$, e nel campo magnetico radiale orizzontale di induzione $B$. Si trascuri la resistenza dell’aria e si assuma che il piano dell’anello rimanga sempre orizzontale.
+Un anello molto sottile di massa $m$ e raggio $r$ è realizzato in un materiale conduttore con resistività $\rho$ e area della sezione trasversale $s \ll r^2$. All'istante iniziale $t = 0$, l'anello giace orizzontalmente e viene lasciato andare senza alcuna spinta. Il moto successivo dell'anello avviene nel campo gravitazionale verticale della Terra, caratterizzato dall'accelerazione di gravità $g$, e nel campo magnetico radiale orizzontale di induzione $B$. Si trascuri la resistenza dell'aria e si assuma che il piano dell'anello rimanga orizzontale in ogni istante.
 
-**3.4** Determinare la velocità di regime $v_0$ del centro di massa dell’anello dopo un lasso di tempo sufficientemente lungo.
+**3.4** Determinare la velocità a regime $v_0$ del centro di massa dell'anello dopo che è trascorso un intervallo di tempo sufficientemente lungo.
 
-**3.5** La dipendenza dell’intensità della corrente $I(t)$ nell’anello in funzione del tempo $t$ ha la seguente forma
+**3.5** La dipendenza dell'intensità di corrente $I(t)$ nell'anello dal tempo $t$ ha la seguente forma
 
 $$I(t) = A_1 + B_1\exp(\gamma_1 t).$$
 
-Determinare le costanti $A_1, B_1$ e $\gamma_1$.
+Trova le costanti $A_1, B_1$ e $\gamma_1$.
 
-### Anello conduttore con un taglio
+### Anello conduttivo con un taglio
 
-Un anello molto sottile di massa $m$ e raggio $r$ è realizzato in un materiale conduttivo la cui resistività è $\rho$ e la cui sezione trasversale è $s$. Lungo il raggio dell’anello è stata effettuata un taglio di larghezza $\delta \ll \sqrt{s} \ll r$. Nel momento iniziale $t = 0$, l’anello si trova in posizione orizzontale e viene lasciato andare senza alcuna spinta. Il suo movimento successivo avviene nel campo gravitazionale verticale terrestre, caratterizzato dall’accelerazione di gravità $g$, nonché nel campo magnetico radiale orizzontale di induzione $B$. Si trascuri la resistenza dell’aria e si assuma che il piano dell’anello rimanga sempre orizzontale.
+Un anello molto sottile di massa $m$ e raggio $r$ è costituito da un materiale conduttore con resistività $\rho$ e area della sezione trasversale $s$. Lungo il raggio dell'anello è stata praticata un'intaglio di larghezza $\delta \ll \sqrt{s} \ll r$. Al tempo iniziale $t = 0$ l'anello è in quiete in posizione orizzontale e viene lasciato andare senza alcuna spinta. Il moto successivo dell'anello avviene nel campo gravitazionale verticale della Terra, caratterizzato dall'accelerazione di gravità $g$, e nel campo magnetico radiale orizzontale di induzione $B$. Si trascuri la resistenza dell'aria e si assuma che il piano dell'anello rimanga orizzontale in ogni istante.
 
-**3.6** Determinare l’accelerazione di regime $a_0$ del centro di massa dell’anello dopo un intervallo di tempo sufficientemente lungo.
+**3.6** Determinare l'accelerazione in regime stazionario $a_0$ del centro di massa dell'anello dopo che sia trascorso un intervallo di tempo sufficientemente lungo.
 
-**3.7** La dipendenza dell’intensità della corrente $I(t)$ nell’anello rispetto al tempo $t$ ha la seguente forma
+**3.7** La dipendenza dell'intensità di corrente $I(t)$ nell'anello dal tempo $t$ ha la seguente forma
 
 $$I(t) = A_2 + B_2\exp(\gamma_2 t).$$
 
-Determinare le costanti $A_2, B_2$ e $\gamma_2$.
+Trova le costanti $A_2, B_2$ e $\gamma_2$.
 
-> **Suggerimenti matematici per i problemi teorici.** I seguenti integrali possono rivelarsi utili:
-> $$\int\frac{dx}{ax+b} = \frac{1}{a}\ln|ax+b|,$$
-> $$\int x^n\,dx = \frac{x^{n+1}}{n+1},\ \text{dove } n \text{ è un numero intero},$$
-> $$(1+x)^{\gamma} \approx 1 + \gamma x + \frac{\gamma(\gamma-1)}{2}x^2,\ \text{per } x \ll 1 \text{ e qualsiasi valore di } \gamma.$$
-$$(1+x)^{\gamma}\approx1+\gammax+\frac{\gamma(\gamma-1)}{2}x^2,\\text{for}x\ll1\text{andany}\gamma.$$
+> **Suggerimenti matematici per i problemi teorici.** I seguenti integrali potrebbero essere utili: > $$\int\frac{dx}{ax+b} = \frac{1}{a}\ln|ax+b|,$$ > $$\int x^n\,dx = \frac{x^{n+1}}{n+1},\ \text{where } n \text{ is integer},$$ > $$(1+x)^{\gamma} \approx 1 + \gamma x + \frac{\gamma(\gamma-1)}{2}x^2,\ \text{for } x \ll 1 \text{ and any } \gamma.$$
+
+**Topic:** [[Electromagnetic Induction]], [[Magnetism]]
+**Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Lenz's Law (metodo)|Lenz's Law]], [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]

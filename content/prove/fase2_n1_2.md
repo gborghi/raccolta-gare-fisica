@@ -10,6 +10,11 @@ pdf: gare di altri paesi/Brasile/OBF2025_Provas/fase2_n1.pdf
 cluster: Fisica Moderna
 n_problemi: '8'
 tags:
+  - topic/newtonian-mechanics
+  - topic/oscillations-e-waves
+  - topic/fluid-mechanics
+  - topic/rigid-body-statics
+  - topic/thermodynamics
   - kg/prova
   - anno/2025
   - paese/Brasile

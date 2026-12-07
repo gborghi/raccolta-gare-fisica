@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2026 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/tank-container,object/cylinder"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2026 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/tank-container,object/cylinder,topic/fluid-mechanics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -125,110 +125,75 @@ $$m = 0{,}267\ \text{kg}$$
 **Topic:** [[Fluid Mechanics]], [[Oscillations & Waves]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Cylinder (object)|Cylinder]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1BTnlgeWDC3DbE1PIRHxJvW5Ln1gLnTA8/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-P1. Il piccolo Archimede.
-I tuoi genitori sono di nuovo genitori, e hai visto per mesi come spendono notti senza riposo al
-- Prenditi cura del bambino. Come brava persona, proponi ai tuoi genitori di prendersi un weekend.
-per loro, che accettano, non senza prima lasciarti un elenco dettagliato delle cure del bambino.
-Il momento è arrivato, i tuoi genitori sono andati via e tu devi prenderti cura di tuo fratellino Archimede per un periodo di tempo.
-- La notte. Ti alzi alle tre del mattino con un bambino affamato e la mancanza di sonno fa schifo. Iniziati
-Vedere il mondo con nuovi occhi, è più difficile di quanto pensassi, il tuo cervello non processa, ma sei
-decisi a farlo bene. Secondo le istruzioni che hanno lasciato i tuoi genitori, devi riscaldare un po' al bagno
-Maria, lo introduce in un vassoio pieno di acqua. Parece fácil, pero$\dots$
-Vai al frigorifero e tiri fuori il pozzetto che è in un vassoio di cristallo con una forma cilindrica di 7 cm di diametro
-e 10 cm di altezza. La bilancia è senza batterie, quindi supponi che pesa circa 300 grammi. Prima di iniziare
-Domande: se metto il pozzetto in acqua,
+P1. Il vasetto di Archimede. I tuoi genitori sono appena diventati di nuovo genitori, e da mesi vedi come dedicano notti senza riposo alla cura del neonato. Essendo la brava persona che sei, proponi ai tuoi genitori di prendersi un fine settimana per loro, e loro accettano, non senza prima lasciarti una lista dettagliata delle cure del neonato. È arrivato il momento: i tuoi genitori sono partiti e tocca a te prenderti cura di tuo fratellino Archimede per una notte. Ti alzi alle tre del mattino, con un neonato affamato, e la mancanza di sonno comincia a farsi sentire. Inizi a vedere il mondo con occhi nuovi: è più duro di quanto pensassi, il tuo cervello a malapena elabora, ma sei determinato a farlo bene. Secondo le istruzioni lasciate dai tuoi genitori, devi scaldare un vasetto a bagnomaria, immergendolo in una pentola piena d'acqua. Sembra facile, ma$\dots$ Vai al frigorifero e prendi il vasetto che si trova in un barattolo di vetro di forma cilindrica, con un diametro di 7 cm e un'altezza di 10 cm. La bilancia non ha le pile, quindi supponi che pesi circa 300 g. Prima di iniziare, ti chiedi: Se immergo il vasetto nell'acqua,
 a)
-che volume del vassoio rimarrà al di sopra del livello dell'acqua?
-Continua a leggere e osserva che tua madre ha scritto che devi stare attento a non inserire i tuoi dita nel tuo
-L'acqua che si scaldano, per questo, si consiglia di aumentare la densità dell'acqua aggiungendo sale in modo che il
-Il piccolo si spalanca abbastanza da prenderlo di nuovo senza bruciarsi.
-b) Che densità dovrebbe avere l'acqua salata per far uscire il vassoio 3 cm al di sopra del livello
-dell'acqua?
-Ora sì, hai tutto calcolato e ti prepari a riscaldare l'acqua salata. Hai bisogno che il piccolo galleggi in
-la vasca e la sua base non toccano il fondo della stessa. Se ho una cottura di 16 cm di diametro,
+Quale volume del barattolo rimarrà al di sopra del livello dell'acqua? Continui a leggere e noti che tua madre ha scritto che devi fare attenzione a non infilare le dita nell'acqua bollente; a tal fine, ti consiglia di aumentare la densità dell'acqua aggiungendo sale, in modo che il vasetto sporgano abbastanza da poterlo riprendere senza scottarti.
+b) Quale densità dovrebbe avere l'acqua salata affinché 3 cm del barattolo sporgano al di sopra del livello?
+dell'acqua? Ora sì, hai calcolato tutto e ti appresti a riscaldare l'acqua salata. Devi fare in modo che il pentolino galleggi nella pentola e che la sua base non tocchi il fondo della pentola stessa. Se ho una pentola dal diametro di 16 cm,
 c)
-Qual è il minimo volume di acqua salata che deve avere la vasca per far fluttuare il vascaio e la sua base
-Non toccare il fondo?
-Poiché non hai calcolato correttamente la massa del vaso, il vassoio si estende al di sopra del livello del
-Acqua salata più di quanto pensassi e hai riscaldato l'acqua di troppo, quindi ti dedichi a giocare con il vassoio
-mentre si scalda. Cerchi di fargli un'immersione sotto il suo punto di equilibrio di flottazione.
-d) Che forza verticale devi fare per far scendere il vassoio 2 cm dalla posizione di
-equilibrio?
-Una volta immerso, lo si rilascia e si osserva che descrive un movimento periodico (di ascesa e
-(crescente). Se disprezzamo l'effetto del ruggine del fluido (cioè la sua viscosità),
+Qual è il volume minimo di acqua salata che deve contenere la pentola affinché il barattolo galleggi e la sua base non tocchi il fondo? Poiché non avevi stimato correttamente la massa del vasetto, il barattolo sporge al di sopra del livello dell'acqua salata più di quanto pensassi e hai riscaldato troppa acqua, quindi ti metti a giocare con il barattolo mentre l'acqua si riscalda. Cerchi di immergerlo al di sotto del suo punto di equilibrio di galleggiamento.
+d) Che forza verticale devi applicare affinché il barattolo scenda di 2 cm rispetto alla posizione di
+equilibrio? Una volta immerso, lo lasci andare e osservi che descrive un moto periodico (di salita e discesa). Se trascuriamo l'effetto dell'attrito del fluido (ossia la sua viscosità),
 e)
-Che tipo di movimento fa il piccolo pesce galleggiando nell'acqua? Che espressione userai per ottenere la
-frequenza di oscillazione?
-Si vede che il piccolo fa 10 oscillazioni in 5 secondi.
-f)
-Qual è la massa reale del vasetto?
+Che tipo di moto compie il vasetto galleggiando nell'acqua? Quale espressione useresti per ottenere la frequenza di oscillazione? Osservi che il vasetto compie 10 oscillazioni in 5 secondi. f) Qual è la massa reale del barattolo?
 
-Data: densità dell'acqua dolce $\rho = 1\ \text{g/cm}^3$.
+Dato: densità dell'acqua dolce $\rho = 1\ \text{g/cm}^3$.
 
 P1. Soluzione
-a) Per determinare il volume immerso quando si trova in equilibrio, $V_s$, igualare il pulso che agisce
-sul vassoio con il suo peso.
+a) Per determinare il volume immerso quando galleggia in equilibrio, $V_s$, si uguaglia la spinta che agisce
+sul barattolo con il suo peso.
 
 $$\rho_\text{agua} V_s g = mg \quad\Rightarrow\quad V_s = \frac{m}{\rho_\text{agua}}$$
 
-Il volume di vassoio che esce dall'acqua, $V_e$, sarà dato dalla differenza tra il volume totale,
-$V$, e il volume immerso,
+Il volume del barattolo che emerge dall'acqua, $V_e$, sarà dato dalla differenza tra il volume totale, $V$, e il volume immerso,
 
 $$V_e = V - V_s = \pi r^2 h - \frac{m}{\rho_\text{agua}} = \pi \cdot 0{,}035^2 \cdot 0{,}10 - \frac{0{,}30}{1000} \quad\Rightarrow\quad V_e = 8{,}5\times10^{-5}\ \text{m}^3$$
 
-b) Per superare 3 cm di altezza, deve esserci sotto l'acqua una altezza di vassoio $h_s' = 7$ cm, con
-che il nuovo volume immerso in acqua salata, $V_s'$, è
+b) Affinché sporgano per 3 cm di altezza, sotto l'acqua deve esserci un'altezza del barattolo di $h_s' = 7$ cm, con
+ciò che è il nuovo volume immerso in acqua salata, $V_s'$
 
 $$V_s' = \pi r^2 h_s'$$
 
-La densità dell'acqua salata, $\rho_\text{agua-sal}$, può essere ottenuta eguagliando la spinta e il peso del vassoio,
+La densità dell'acqua salata, $\rho_\text{agua-sal}$, si può ottenere uguagliando la spinta di Archimede e il peso del barattolo,
 
 $$\rho_\text{agua-sal} V_s' g = mg$$
 
 $$\rho_\text{agua-sal} = \frac{m}{V_s'} = \frac{m}{\pi r^2 h_s'} = \frac{0{,}30}{\pi (0{,}035)^2 \cdot 0{,}07} \quad\Rightarrow\quad \rho_\text{agua-sal} = 1{,}11\times10^3\ \text{kg/m}^3$$
 
-(c) Per evitare che il vassoio e la sua base galleggiano, il livello dell'acqua deve essere almeno pari alla
-altezza immersa del vasello in equilibrio. Se il livello minimo di acqua è $H_\text{min} = 7$ cm, il volume
-La quota di cui si tratta è di $\pi r_\text{cacerola}^2 H_\text{min}$, di cui una parte è occupata dal volume
-immerso nel fiume $V_s'$. Il volume minimo di acqua necessario è quindi
+c) Affinché il barattolo galleggi e la sua base non tocchi il fondo, il livello dell'acqua deve essere almeno uguale alla
+Altezza immersa del barattolo in equilibrio. Se il livello minimo dell'acqua è $H_\text{min} = 7$ cm, il volume corrispondente a tale altezza sarebbe $\pi r_\text{cacerola}^2 H_\text{min}$, una parte del quale è occupata dal volume immerso del barattolo $V_s'$. Pertanto, il volume minimo d'acqua necessario è
 
 $$V_\text{agua,min} = \pi r_\text{cacerola}^2 H_\text{min} - V_s' = \pi (0{,}08)^2 \cdot 0{,}07 - 2{,}694\times10^{-4}$$
 
 $$V_\text{agua,min} = 1{,}14\times10^{-3}\ \text{m}^3$$
 
-d) Se il vassoio scende a $\Delta x = 2$ cm $= 0{,}02$ m dalla posizione di equilibrio, la spinta
-aumentare $\Delta E$, proporzionale al volume $\Delta V$ immerso. Per mantenere il vassoio affondato
-profondità (in equilibrio statico), dobbiamo applicare una forza verticale verso il basso uguale a quella
-aumento della spinta,
+d) Se il barattolo scende di una distanza di $\Delta x = 2$ cm $= 0{,}02$ m dalla posizione di equilibrio, la spinta
+Aumenterà di $\Delta E$, in proporzione al volume $\Delta V$ immerso. Per mantenere il barattolo affondato a quella profondità (in equilibrio statico), dobbiamo applicare una forza verticale verso il basso pari a tale incremento di spinta,
 
 $$F = \Delta E = \rho_\text{agua-sal} g \Delta V = \rho_\text{agua-sal} g \cdot A\Delta x = (1{,}11\times10^3)\times9{,}81\times(3{,}85\times10^{-4})\times0{,}02$$
 
 $$F = 0{,}84\ \text{N}$$
 
-e) Quando si lascia scendere il vassoio, la differenza tra peso e spinta agisce come forza di recupero che cerca di
-riportarlo alla posizione di equilibrio. Prendendo $x$ come posizione del vassoio rispetto a tale
-posizione di equilibrio ($x > 0$ verso il basso), la forza di recupero sarà
+e) Quando si lascia andare il barattolo, la differenza tra il peso e la spinta agisce come forza di richiamo che cerca di
+Riportarlo nella posizione di equilibrio. Prendendo $x$ come posizione del barattolo rispetto a detta posizione di equilibrio ($x > 0$ verso il basso), la forza di richiamo sarà
 
 $$F_r = -\rho_\text{agua-sal} g A x \, ,$$
 
-che è proporzionale a $x$ e di senso contrario. Si può verificare che quando il vassoio è uno
-alti $x$ sopra la posizione di equilibrio la forza è diretta verso il basso e ha la stessa
-espressione. Si tratta quindi di una forza proporzionale alla distanza, di forma $F_r = -K x$, che
-produce un Movimento Armonico Semplice (MAS) di frequenza
+che è proporzionale a $x$ e di verso opposto. Si può verificare che, quando il barattolo si trova a un'altezza $x$ al di sopra della posizione di equilibrio, la forza è diretta verso il basso e ha la stessa espressione. Dunque, si tratta di una forza proporzionale alla distanza, della forma $F_r = -K x$, che produce un Movimento Armonico Semplice (MAS) di frequenza
 
 $$\omega = \sqrt{\frac{K}{m}} = \sqrt{\frac{\rho_\text{agua-sal} g A}{m}} \quad\Leftrightarrow\quad f = \frac{\omega}{2\pi} = \frac{1}{2\pi}\sqrt{\frac{\rho_\text{agua-sal} g A}{m}}$$
 
-f) Il vassoio oscilla 10 volte in 5 secondi, quindi
+f) Il barattolo compie 10 oscillazioni in 5 s, quindi
 
 $$f = \frac{10}{5} = 2\ \text{Hz} \, .$$
 
-Sconfiggendo la massa dall'espressione ottenuta nel precedente paragrafo si ottiene che:
+Semplificando l'espressione rispetto alla massa, a partire dall'espressione ottenuta nella sezione precedente, si ottiene che:
 
 $$m = \frac{\rho_\text{agua-sal} g A}{4\pi^2 f^2} = \frac{(1{,}11\times10^3)\times9{,}81\times(3{,}85\times10^{-4})}{4\pi^2 \times 2^2}$$
 
@@ -237,109 +202,74 @@ $$m = 0{,}267\ \text{kg}$$
 **Topic:** [[Fluid Mechanics]], [[Oscillations & Waves]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Cylinder (object)|Cylinder]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1BTnlgeWDC3DbE1PIRHxJvW5Ln1gLnTA8/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-P1. The little Archimedes.
-Your parents just became parents again, and you've been watching them spend nights without rest at the
-Take care of the baby. As a good person, you suggest your parents take a weekend off.
-for them, which they do, not without first leaving you a detailed list of baby care.
-The time has come, your parents are gone and you have to take care of your little brother Archimedes for a while.
-It's the night. You wake up at 3:00 in the morning with a hungry baby, and lack of sleep makes you sick. Starting
-to see the world with new eyes, this is harder than you thought, your brain barely processes it, but you're
-I'm determined to do it right. According to the instructions your parents left, you should heat a pot in the bathroom.
-Mary, putting him in a pot full of water. Parece fácil, pero$\dots$
-You go to the fridge and you take out the pot that's in a cylindrical glass jar 7cm in diameter.
-and 10 cm high. The scale is out of batteries, so you're assuming it weighs about 300 grams. Before you start
-Questions: If I put the pot in water,
+P1. Archimedes's Baby Food Jar. Your parents have just become parents again, and for months you've been watching them devote sleepless nights to caring for the baby. Being the good person you are, you suggest to your parents that they take a weekend to themselves, and they agree—not before leaving you a detailed list of the baby's care instructions. The moment has come: your parents have gone, and it's your turn to look after your little brother Archimedes for one night. You get up at three in the morning with a hungry baby, and the lack of sleep is taking its toll. You start seeing the world with new eyes—this is harder than you thought; your brain can barely process things, but you're determined to do it right. According to the instructions your parents left, you must heat a jar of baby food using a double boiler by placing it in a saucepan filled with water. It seems easy, but$\dots$ You go to the fridge and take out the jar of baby food, which is in a cylindrical glass jar 7 cm in diameter and 10 cm in height. The scale has no batteries, so you assume it weighs about 300 g. Before you start, you ask yourself: If I put the jar of baby food in water,
 a)
-What volume of the jar will remain above water level?
-You keep reading and you notice that your mother wrote that you be careful not to stick your fingers in the
-The water is boiling, so it is recommended to increase the water density by adding salt so that the water is
-Little boy pops out loud enough to catch it again without burning.
-(b) What density would salt water have to have to come out of the jar 3 cm above the level
-of water?
-Now, yes, you've got it all figured out and you're getting ready to heat the salt water. You need the little one floating in
-the pot and its base do not touch the bottom of it. If I have a pottery that's 16 cm in diameter,
+What volume of the jar will remain above the water level? You keep reading and notice that your mother has written that you should be careful not to put your fingers into the boiling water; to that end, she recommends increasing the density of the water by adding salt so that the baby food jar sticks out enough for you to grab it again without burning yourself.
+b) What density would salt water have to have for 3 cm of it to protrude above the level from the jar?
+of water? Now, yes—you've calculated everything, and you're about to heat the salt water. You need the little pot to float in the saucepan, with its base not touching the bottom of the saucepan. If I have a saucepan 16 cm in diameter,
 c)
-What is the minimum amount of salt water the pot must have to make the pot float and its base
-Don't touch the bottom?
-Since you had not correctly estimated the mass of the pot, the jar protrudes above the level of the
-Salt water more than you thought and you've warmed up water too much, so you're playing with the jar.
-while it's warm. You're trying to submerge it below its floating equilibrium point.
-(d) What vertical force do you have to make the jar go down 2 cm from the position of the
-What's the balance?
-Once immersed, you release it and observe it describing a periodic movement (ascent and
-(see also paragraphs 1 and 2). If we disregard the effect of the friction of the fluid (i.e. its viscosity),
+What is the minimum volume of saltwater the pot must contain for the jar to float and its base not to touch the bottom? Since you hadn't estimated the mass of the little pot correctly, the jar sticks out above the saltwater level more than you thought, and you've heated too much water, so you spend your time playing with the jar while it heats up. You try to submerge it below its floating equilibrium point.
+d) What vertical force must you apply for the jar to descend 2 cm relative to the position of
+Equilibrium? Once submerged, you let go of it and observe that it undergoes periodic motion (rising and falling). If we neglect the effect of fluid friction (that is, its viscosity),
 e)
-What kind of movement does the little potato make floating in the water? What expression would you use to get the
-The frequency of oscillation?
-You notice the little one does 10 oscillations in 5 seconds.
-f)
-What's the actual mass of the jar?
+What type of motion does the little jar perform as it floats in the water? Which expression would you use to find the oscillation frequency? You observe that the little jar completes 10 oscillations in 5 seconds. f) What is the actual mass of the jar?
 
-Date: Density of fresh water $\rho = 1\ \text{g/cm}^3$.
+Given: Density of fresh water $\rho = 1\ \text{g/cm}^3$.
 
 P1. Solution
-(a) To determine the volume submerged when floating in equilibrium, $V_s$, the thrust acting is equal
-on the jar with its weight.
+a) To determine the submerged volume when it floats in equilibrium, $V_s$, the buoyant force acting is equated
+On the jar with its weight.
 
 $$\rho_\text{agua} V_s g = mg \quad\Rightarrow\quad V_s = \frac{m}{\rho_\text{agua}}$$
 
-The volume of the jar coming out of the water, $V_e$, shall be given by the difference between the total volume,
-$V$, and the volume submerged,
+The volume of the jar emerging from the water, $V_e$, will be given by the difference between the total volume, $V$, and the submerged volume,
 
 $$V_e = V - V_s = \pi r^2 h - \frac{m}{\rho_\text{agua}} = \pi \cdot 0{,}035^2 \cdot 0{,}10 - \frac{0{,}30}{1000} \quad\Rightarrow\quad V_e = 8{,}5\times10^{-5}\ \text{m}^3$$
 
-(b) For 3 cm high to emerge, a jar height $h_s' = 7$ cm must be underwater, with
-what the new volume submerged in salt water, $V_s'$, is
+b) For them to protrude 3 cm in height, there must be a jar height of $h_s' = 7$ cm underwater, with
+what the new volume immersed in saltwater, $V_s'$, is
 
 $$V_s' = \pi r^2 h_s'$$
 
-The salt water density, $\rho_\text{agua-sal}$, can be obtained by equating the thrust and weight of the jar,
+The density of salt water, $\rho_\text{agua-sal}$, can be obtained by equating the buoyant force and the weight of the jar,
 
 $$\rho_\text{agua-sal} V_s' g = mg$$
 
 $$\rho_\text{agua-sal} = \frac{m}{V_s'} = \frac{m}{\pi r^2 h_s'} = \frac{0{,}30}{\pi (0{,}035)^2 \cdot 0{,}07} \quad\Rightarrow\quad \rho_\text{agua-sal} = 1{,}11\times10^3\ \text{kg/m}^3$$
 
-(c) In order for the jar to float and its base not to touch the bottom, the water level must be at least equal to the water level of the jar.
-The height of the water tank in equilibrium. If the minimum water level is $H_\text{min} = 7$ cm, the volume
-correspondiente a esa altura sería $\pi r_\text{cacerola}^2 H_\text{min}$, una parte del cual está ocupado por el volumen
-Submerged from the jar $V_s'$. The minimum water volume required is therefore
+c) For the jar to float and its base not to touch the bottom, the water level must be at least equal to the
+Submerged height of the jar at equilibrium. If the minimum water level is $H_\text{min} = 7$ cm, the volume corresponding to that height would be $\pi r_\text{cacerola}^2 H_\text{min}$, part of which is occupied by the submerged volume of the jar, $V_s'$. Therefore, the minimum volume of water required is
 
 $$V_\text{agua,min} = \pi r_\text{cacerola}^2 H_\text{min} - V_s' = \pi (0{,}08)^2 \cdot 0{,}07 - 2{,}694\times10^{-4}$$
 
 $$V_\text{agua,min} = 1{,}14\times10^{-3}\ \text{m}^3$$
 
-(d) If the jar descends a distance $\Delta x = 2$ cm $= 0{,}02$ m from the equilibrium position, the thrust shall be
-The amount of the submerged volume shall be increased by $\Delta E$, proportional to the volume of the submerged volume $\Delta V$. To keep the jar sunk that
-In the case of a vertical force downwards equal to that of the
-increased thrust,
+d) If the jar descends a distance of $\Delta x = 2$ cm $= 0{,}02$ m from the equilibrium position, the buoyant force
+It will increase by $\Delta E$, in proportion to the submerged volume $\Delta V$. To keep the jar submerged at that depth (in static equilibrium), we must apply a downward vertical force equal to that increase in buoyant force,
 
 $$F = \Delta E = \rho_\text{agua-sal} g \Delta V = \rho_\text{agua-sal} g \cdot A\Delta x = (1{,}11\times10^3)\times9{,}81\times(3{,}85\times10^{-4})\times0{,}02$$
 
 $$F = 0{,}84\ \text{N}$$
 
-(e) When the jar is released, the difference between the weight and the thrust acts as a recuperative force that tries to
-Put it back in the equilibrium position. Taking $x$ as the position of the jar with respect to the
-The balance position ($x > 0$ downward), the recuperative force shall be
+e) When the jar is released, the difference between the weight and the buoyant force acts as a restoring force that tries to
+Return it to the equilibrium position. Taking $x$ as the position of the jar relative to said equilibrium position ($x > 0$ downward), the restoring force will be
 
 $$F_r = -\rho_\text{agua-sal} g A x \, ,$$
 
-which is proportional to $x$ and vice versa. You can see that when the jar is a
-height $x$ above the equilibrium position the force is directed downwards and has the same
-The expression. So it's a force proportional to distance, in the form of $F_r = -K x$, which is
-It produces a frequency simple harmonic movement (MAS).
+which is proportional to $x$ and acts in the opposite direction. It can be verified that when the jar is at a height $x$ above the equilibrium position, the force is directed downward and has the same expression. Thus, this is a force proportional to the distance, of the form $F_r = -K x$, which produces Simple Harmonic Motion (SHM) with a frequency
 
 $$\omega = \sqrt{\frac{K}{m}} = \sqrt{\frac{\rho_\text{agua-sal} g A}{m}} \quad\Leftrightarrow\quad f = \frac{\omega}{2\pi} = \frac{1}{2\pi}\sqrt{\frac{\rho_\text{agua-sal} g A}{m}}$$
 
-(f) The jar makes 10 oscillations in 5 s, so that
+f) The jar makes 10 oscillations in 5 s, so
 
 $$f = \frac{10}{5} = 2\ \text{Hz} \, .$$
 
-Clearing the mass from the expression obtained in the previous paragraph results in:
+Clearing the mass from the expression obtained in the previous section yields that:
 
 $$m = \frac{\rho_\text{agua-sal} g A}{4\pi^2 f^2} = \frac{(1{,}11\times10^3)\times9{,}81\times(3{,}85\times10^{-4})}{4\pi^2 \times 2^2}$$
 
@@ -348,12 +278,12 @@ $$m = 0{,}267\ \text{kg}$$
 **Topic:** [[Fluid Mechanics]], [[Oscillations & Waves]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Cylinder (object)|Cylinder]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1BTnlgeWDC3DbE1PIRHxJvW5Ln1gLnTA8/view)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2026 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/black-hole,object/star,object/photon"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2026 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/black-hole,object/star,object/photon,topic/gravitation,topic/astrophysics,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -670,6 +600,10 @@ Con l'obiettivo di aumentare la risoluzione dell'EHT, si stanno effettuando prov
 ![[_attachments/2026 37 OAF 2026 PRUEBA TEORICA/2026 37 OAF 2026 PRUEBA TEORICA_p8_f3.png]]
 *Diagramma diametro angolare δ*
 <!--fig:end-->
+**Topic:** [[Gravitation]], [[Astrophysics]], [[Wave Optics]]
+**Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Black Hole (object)|Black Hole]], [[Star (object)|Star]], [[Photon (object)|Photon]]
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -802,10 +736,14 @@ To increase the EHT’s resolution, tests are being conducted using wavelengths 
 ![[_attachments/2026 37 OAF 2026 PRUEBA TEORICA/2026 37 OAF 2026 PRUEBA TEORICA_p8_f3.png]]
 *Angular diameter diagram δ*
 <!--fig:end-->
+**Topic:** [[Gravitation]], [[Astrophysics]], [[Wave Optics]]
+**Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Black Hole (object)|Black Hole]], [[Star (object)|Star]], [[Photon (object)|Photon]]
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2026 — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/sphere,object/capacitor"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2026 — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/sphere,object/capacitor,topic/electrostatics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -1012,132 +950,80 @@ Como indicaba la ayuda, se obtiene una condición de estabilidad independiente d
 
 <div class="qlang-split" data-lang="it"></div>
 
-P3. Nanoparticelle.
-L'uso di nanoparticelle in medicina è sempre più popolare. A causa della loro piccola dimensione, sono
-che possono entrare nelle cellule, e quindi essere utilizzate per una vasta gamma di applicazioni. Per
-per esempio, il trattamento efficace del cancro è uno dei problemi più importanti della medicina moderna,
-dove le terapie convenzionali, come la chemioterapia, hanno un gran numero di effetti
-- La scuola media. L'uso di nanoparticelle apre la possibilità di trattamenti meno invasivi e più specifici.
-In questo contesto, le proprietà delle nanoparticelle sono essenziali per ottenere una terapia efficace,
-La caratterizzazione delle stesse è di grande interesse.
-Immaginiamo che una società abbia prodotto una particella sferica di massa
-$M = 5$ fg ($1\,\text{fg} = 10^{-15}$ g) e ci chiedono di caratterizzarla. L'azienda vuole sapere il suo
-carica elettrica e la sua radio. Per questo, attacchiamo le particelle ad una scheda verticale.
-in un ambiente acquoso e applichiamo una differenza di potenziale $V = 6{,}25$ mV tra
-la stessa e un'altra scheda adiacente, separata dalla prima una distanza
-$L = 10$ cm (figura 1). Le nanoparticelle sono accelerate (con un rasto)
-La piattaforma con più piccolo potenziale è quella con più grande potenziale. È rilevato
-che raggiungono l'altra scheda in un tempo $t = 1\,\text{s}$. Il campo elettrico tra le
-Le targhe sono uniformi.
+P3. Nanoparticelle. L'uso delle nanoparticelle in medicina è sempre più diffuso. Grazie alle loro ridotte dimensioni, sono in grado di penetrare all'interno delle cellule e possono quindi essere impiegate in un'ampia gamma di applicazioni. Ad esempio, il trattamento efficace del cancro è uno dei problemi più importanti della medicina moderna; le terapie convenzionali, come la chemioterapia, comportano un gran numero di effetti collaterali. L'uso delle nanoparticelle apre la possibilità di trattamenti meno invasivi e più specifici. In questo contesto, le proprietà delle nanoparticelle sono essenziali per ottenere una terapia efficace, per cui la loro caratterizzazione è di grande interesse. Immaginiamo che un'azienda abbia prodotto una particella sferica di massa $M = 5$ fg ($1\,\text{fg} = 10^{-15}$ g) e che ci venga chiesto di caratterizzarla. L'azienda desidera conoscere la sua carica elettrica e il suo raggio. A tal fine, facciamo aderire le particelle a una piastra verticale in un mezzo acquoso e applichiamo una differenza di potenziale $V = 6{,}25$ mV tra detta piastra e un'altra piastra adiacente, separata dalla prima di una distanza $L = 10$ cm (figura 1). Le nanoparticelle vengono accelerate (con attrito trascurabile) dalla piastra a potenziale minore verso quella a potenziale maggiore. Si rileva che raggiungono l'altra piastra in un tempo $t = 1\,\text{s}$. Il campo elettrico tra le piastre è uniforme.
 a)
-Che accelerazione hanno subito?
-b) Qual è il loro carico? Indica in unità di carica elementare dell'elettrone.
-Dopo aver fatto l'esperimento, si constata che i mezzi di trasporto
-Le nanoparticelle sono i mezzi salini, contenenti ioni liberi positivi e negativi. Le
-Le nanoparticelle tendono ad essere circondate da un livello di ioni di segno opposto (Figura 2) che finisce per scintillarsi
-il suo carico reale (il suo carico apparente è inferiore al reale). È quindi necessario riprodurre queste condizioni
-nel nostro esperimento. Per questo si ripete l'esperimento in un ambiente salino e si registra un
-tempo $t' = 1{,}118\,\text{s}$.
+Quale accelerazione hanno subito?
+b) Qual è la loro carica? Indicala in unità di carica elementare dell'elettrone.
+Dopo aver eseguito l'esperimento, ci rendiamo conto che i mezzi in cui vengono trasportate le nanoparticelle sono mezzi salini, i quali contengono ioni liberi positivi e negativi. Pertanto, le nanoparticelle tendono a circondarsi di uno strato di ioni di segno opposto (figura 2) che finisce per schermare la loro carica reale (la loro carica apparente è inferiore a quella reale). È quindi necessario riprodurre queste condizioni nel nostro esperimento. A tal fine, si ripete l'esperimento in un mezzo salino e questa volta si registra un tempo $t' = 1{,}118\,\text{s}$.
 c)
-Quante percentuali di carico sono sfiorate?
-Nel loro percorso da una piastra all'altra le nanoparticelle trascineranno quella
-La sua strata di ioni con sé, e quindi il suo raggio in movimento (radio)
-(Hydrodynamic) sarà più grande del reale. Un altro gruppo di ricercatori,
-Usando un microscopio di alta precisione, ha misurato il raggio reale della
-Particolo, risultante $R = 95\ \text{nm}$.
-La concentrazione media di carico che si crea intorno a ciascuna
-il nanoparticolo nel mezzo salino è $\rho = 33500\ e^-/\mu\text{m}^3$.
-d) Qual è lo spessore di carico $\delta$ che circonda la nanoparticella? Qual è la radio idrodinamica che ha la
-Nanoparticella nel mezzo salino?
-Un aspetto cruciale nella produzione di nanoparticelle è determinare la loro stabilità in soluzione, cioè:
-determinare se le nanoparticelle si uniranno tra loro formando aggregati (instabili) o restino separate
-tra loro. Se si tiene conto solo della repulsione elettrostatica[^1], tutte le particelle cariche sarebbero
-stabili, poiché si respingerebbero tra loro. Tuttavia, ci sono una serie di interazioni attraenti deboli,
+Quale percentuale della carica è schermata? Nel loro percorso da una piastra all'altra, le nanoparticelle trascineranno con sé quello strato di ioni e, pertanto, il loro raggio in movimento (raggio idrodinamico) sarà maggiore di quello reale. Un altro gruppo di ricercatori, utilizzando un microscopio ad alta precisione, ha misurato il raggio reale della particella, ottenendo $R = 95\ \text{nm}$. La concentrazione media di carica che si crea attorno a ciascuna nanoparticella nel mezzo salino è $\rho = 33500\ e^-/\mu\text{m}^3$.
+d) Qual è lo spessore di carica $\delta$ che circonda la nanoparticella? Qual è il raggio idrodinamico che ha la
+Nanoparticella nel mezzo salino? Un aspetto cruciale nella fabbricazione delle nanoparticelle è determinarne la stabilità in soluzione, ossia determinare se le nanoparticelle si uniranno tra loro formando aggregati (instabili) oppure rimarranno separate tra loro (stabili). Se si tiene conto solo della repulsione elettrostatica[^1], tutte le particelle cariche sarebbero stabili, poiché si respingerebbero a vicenda. Tuttavia, esiste una serie di interazioni attrattive deboli,
 
-[^1]: La forza di Coulomb tra due cariche $q$ e $q'$ in acqua è 80 volte più piccola di quella nel vuoto.
+[^1]: La forza di Coulomb tra due cariche $q$ e $q'$ in acqua è 80 volte più piccola che nel vuoto.
 
 Figura 1
 
 Figura 2
 
-Le interazioni di Van der Waals (VdW) che si verificano tra ogni tipo di particella e
-molecole, indipendentemente dalla loro carica elettrica. Supponendo che le particelle siano puntuali, la forza
-di VdW è $F_\text{VdW} = B/r^7$, essendo $B = 10^{-14}\ \text{N}\cdot\text{nm}^7$ e $r$ la distanza tra di loro.
-Considera due nanoparticelle con carico spiccato, separate a una distanza $r = 10R$.
+Denominate interazioni di Van der Waals (VdW), che si verificano tra ogni tipo di particelle e molecole, indipendentemente dalla loro carica elettrica. Ipotizzando che le particelle siano puntiformi, la forza di VdW è $F_\text{VdW} = B/r^7$, essendo $B = 10^{-14}\ \text{N}\cdot\text{nm}^7$ e $r$ la distanza tra di esse. Si considerino due nanoparticelle con carica schermata, separate da una distanza $r = 10R$.
 e)
-Si possono considerare stabili?
-f)
-Qual è la distanza limite che si può raggiungere per assicurare la sua stabilità?
-Dopo aver effettuato i calcoli, ci mettiamo eccellenti e pensiamo che le
-Le nanoparticelle non si comportano in modo puntuale. Considerando la dimensione finita della nanoparticella, si
-possono approssimiare le interazioni che regolano la loro stabilità utilizzando le seguenti espressioni:
+Si possono considerare stabili? f) Qual è la distanza limite a cui possono avvicinarsi per garantire la loro stabilità? Dopo aver eseguito i calcoli, diventiamo raffinati e riteniamo che, in realtà, le nanoparticelle non si comportino in modo puntuale. Tenendo conto della dimensione finita della nanoparticella, le interazioni che ne regolano la stabilità possono essere approssimate utilizzando le seguenti espressioni:
 
 $$F_\text{atracción}(r) = \frac{A\cdot R}{12 r^2}$$
 
 $$F_\text{repulsión}(r) = \frac{R\cdot Z}{2 l_D} e^{-\frac{r}{l_D}}$$
 
-In cui ogni magnitudo corrisponde a:
+Dove ciascuna grandezza corrisponde a:
 
-$R$: Radio della particella.
+$R$: Raggio della particella.
 
 $r$: Distanza tra le superfici delle particelle che interagiscono.
 
-$A$: Costante che regola l'intensità delle forze di VdW.
+$A$: Costante che regola l'intensità delle forze di van der Waals.
 
-$Z$: Costante che regola l'intensità delle forze elettrostatiche di respiro.
+$Z$: Costante che regola l'intensità delle forze elettrostatiche di repulsione.
 
-$l_D$: Lunghezza caratteristica di Debye, che dipende dalle condizioni dell'ambiente.
-g)
-Ottenere una condizione che permetta di determinare la stabilità delle nanoparticelle, in base alle
-constantes que regulan las interacciones ($A$, $Z$ y $l_D$)
-Aiuto:
-1. Descrive la condizione di stabilità attraverso una disuguaglianza.
-2. Determina il valore massimo della funzione $r^2 e^{-\frac{r}{l_D}}$ in funzione di
-$r$ (la figura 3 mostra che c'è solo un massimo). Questo ti
-La situazione è stata molto difficile da ottenere.
-se possibile, e infine eliminare la variabile distanza $r$.
-Data: carico dell'elettrone $e = -1{,}6\times10^{-19}\ \text{C}$.
+$l_D$: Lunghezza caratteristica di Debye, che dipende dalle condizioni del mezzo. g) Ottieni una condizione che consenta di determinare la stabilità delle nanoparticelle in funzione delle costanti che regolano le interazioni ($A$, $Z$ e $l_D$). Aiuto: 1. Descrivi la condizione di stabilità mediante una disuguaglianza. 2. Determina il valore massimo della funzione $r^2 e^{-\frac{r}{l_D}}$ in funzione di $r$ (nella figura 3 puoi vedere che c'è un solo massimo). Ciò ti permetterà di ottenere la condizione di stabilità considerando il peggior caso possibile e, infine, di eliminare la variabile distanza $r$. Dato: Carica dell'elettrone $e = -1{,}6\times10^{-19}\ \text{C}$.
 
 Figura 3
 
 P3. Soluzione
-(a) Poiché il campo tra le plache è uniforme, la forza a cui sono sottoposte le plache
-Le nanoparticelle nel loro percorso tra le placche sono costanti, quindi descrivono un movimento
-uniformemente accelerato. Quindi,
+a) Poiché il campo tra le piastre è uniforme, la forza a cui sono sottoposte le
+Le nanoparticelle, nel loro percorso tra le piastre, hanno una velocità costante, per cui descrivono un moto uniformemente accelerato. Pertanto,
 
 $$L = \frac{1}{2} a t^2 \quad\Rightarrow\quad a = \frac{2L}{t^2} = \frac{2\times0{,}1}{1^2} \quad\Rightarrow\quad a = 0{,}2\ \text{m/s}^2$$
 
-b) Il campo elettrico all'interno delle targhe sarà
+b) Il campo elettrico all'interno delle piastre sarà
 
 $$E = \frac{V}{L}$$
 
-La forza che sperimenta la nanoparticella è $F = Q\cdot E$. Applicando la seconda legge di Newton,
+La forza che subisce la nanoparticella è $F = Q\cdot E$. Applicando la seconda legge di Newton,
 
 $$M \cdot a = Q\cdot E = \frac{QV}{L} \quad\Rightarrow\quad Q = \frac{M\cdot a\cdot L}{V} = \frac{5\times10^{-18}\times0{,}2\times0{,}1}{6{,}25\times10^{-3}} = 1{,}6\times10^{-17}\ \text{C}$$
 
-Poiché le nanoparticelle vanno verso la piastra di maggiore potenziale, la carica deve essere di segno negativo,
-Quindi
+Poiché le nanoparticelle si dirigono verso la piastra a potenziale maggiore, la carica deve essere di segno negativo, cosicché
 
 $$Q = -1{,}6\times10^{-17}\ \text{C} = 100\,e^-$$
 
-(c) Operando nello stesso modo di quanto indicato nei paragrafi (a) e (b), l'accelerazione a medio salino si
-data da
+c) Operando nello stesso modo degli articoli a) e b), l'accelerazione in mezzo salino sarà
+dato da
 
 $$a' = \frac{2L}{t'^2} = \frac{2\times0{,}1}{1{,}118^2} = 0{,}16\ \text{m/s}^2$$
 
-e la carica totale sarà
+e il carico totale sarà
 
 $$Q' = -\frac{M\cdot a'\cdot L}{V} = -\frac{5\times10^{-15}\times0{,}16\times0{,}1}{6{,}26\times10^{-3}} = -1{,}28\times10^{-17}\ \text{C} = 80\,e^-$$
 
-La percentuale di carico di spinta sarà
+La percentuale di carico schermato sarà
 
 $$\%Q = \frac{Q - Q'}{Q}\times100 = \frac{100\,e^- - 80\,e^-}{100\,e^-}\times100 \quad\Rightarrow\quad \%Q = 20\ \%$$
 
-d) Il volume del livello di schermatura sarà dato per:
+d) Il volume dello strato di schermatura sarà dato da
 
 $$\Delta V = \frac{4}{3}\pi \left[(R+\delta)^3 - R^3\right]$$
 
-Poiché il carico del livello di schermo è $\Delta Q = Q - Q' = 20\,e^-$, si ha
+Poiché la carica dello strato di schermatura è $\Delta Q = Q - Q' = 20\,e^-$, si ha
 
 $$\Delta Q = \rho\,\Delta V \quad\Rightarrow\quad 20\,e^- = \rho\,\frac{4}{3}\pi \left[(R+\delta)^3 - R^3\right] \quad\Rightarrow$$
 
@@ -1145,55 +1031,48 @@ $$\delta = \sqrt[3]{R^3 + \frac{3}{4\pi\rho}\,20\,e^-} - R = \sqrt[3]{(9{,}5\tim
 
 $$\delta = 5\times10^{-9}\ \text{m} = 5\ \text{nm}$$
 
-La radio idrodinamica sarà
+Il raggio idrodinamico sarà
 
 $$R + \delta = 100\ \text{nm}$$
 
-e) per $r = 10R$ si ha, in unità S.I.,
+e) Per $r = 10R$ si ha, in unità SI,
 
 $$F_\text{VdW} = \frac{B}{r^7} = \frac{10^{-77}}{(10\times9{,}5\times10^{-8})^7} = 1{,}43\times10^{-35}\ \text{N}$$
 
 $$F_C = \frac{k}{80}\frac{Q'^2}{r^2} = \frac{9\times10^9}{80}\frac{(1{,}28\times10^{-17})^2}{(10\times9{,}5\times10^{-8})^2} = 2{,}04\times10^{-14}\ \text{N}$$
 
-Como $F_\text{VdW} \ll F_C$, la fuerza atractiva es mucho menor que la repulsiva, por lo que
-Le nanoparticelle sono stabili.
-f) Per ottenere la distanza limite di avvicinamento, si deve eguagliare la forza di VdW e la forza di
-di cui al punto 1.6.1.
+A Como $F_\text{VdW} \ll F_C$, la forza attrattiva è molto minore di quella repulsiva, per cui le nanoparticelle sono stabili. f) Per ottenere la distanza limite a cui le particelle possono avvicinarsi, si uguagliano la forza di Van der Waals e quella elettrostatica,
 
 $$\frac{B}{r_\text{min}^7} = \frac{k}{80}\frac{Q'^2}{r_\text{min}^2} \quad\Rightarrow$$
 
 $$r_\text{min} = \sqrt[5]{\frac{80B}{k\,Q'^2}} = \sqrt[5]{\frac{80\times10^{-77}}{9\times10^9 \times(1{,}28\times10^{-17})^2}} = 5{,}58\times10^{-11}\ \text{m} = 0{,}0558\ \text{nm} \, .$$
 
-Come $r_\text{min} < R$, le nanoparticelle saranno stabili a qualsiasi distanza.
-(g) Per garantire la stabilità, le forze repulsive devono essere uguali o superiori a quelle di attrazione.
-Come indica l'aiuto 1, si ha una disuguaglianza,
+Come $r_\text{min} < R$, le nanoparticelle saranno stabili a qualsiasi distanza. g) Affinché vi sia stabilità, le forze repulsive devono essere uguali o superiori a quelle attrattive. Come indica l'aiuto 1, si ha una disuguaglianza,
 
 $$\frac{A\cdot R}{12 r^2} \le \frac{R\cdot Z}{2 l_D} e^{-\frac{r}{l_D}}$$
 
-L'espressione è riordinata in modo da poter utilizzare l'aiuto 2,
+Se riorganizzi l'espressione per poter utilizzare l'aiuto 2,
 
 $$\frac{A\cdot l_D}{12 Z} \le r^2 e^{-\frac{r}{l_D}}$$
 
-Si cerca il massimo della funzione della parte destra. Per questo è necessario conoscere la derivata di
-la funzione,
+Se si cerca il massimo della funzione della parte destra. A tal fine, è necessario conoscere la derivata della funzione,
 
 $$\frac{d}{dr}\left(r^2 e^{-\frac{r}{l_D}}\right) = 2r e^{-\frac{r}{l_D}} - \frac{r^2}{l_D} e^{-\frac{r}{l_D}} = \left(2 - \frac{r}{l_D}\right) r e^{-\frac{r}{l_D}}$$
 
-Il valore di $r$ che massimizza l'equazione, $r_\text{max}$, corrisponde al valore in cui si rende zero la derivata.
-Come si vede nel grafico di figura 2, c'è solo un massimo,
+Il valore di $r$ che massimizza l'equazione $r_\text{max}$ corrisponde al valore in cui la derivata si annulla. Come si vede nel grafico della figura 2, c'è un solo massimo,
 
 $$\left(2 - \frac{r_\text{max}}{l_D}\right) r_\text{max}\, e^{-\frac{r_\text{max}}{l_D}} = 0 \quad\Rightarrow\quad 2 - \frac{r_\text{max}}{l_D} = 0 \quad\Rightarrow\quad r_\text{max} = 2 l_D$$
 
-Infine, si sostituisce l'inequità per ottenere la condizione di stabilità,
+Infine, se si sostituisce nell'ineguaglianza per ottenere la condizione di stabilità,
 
 $$\frac{A e^2}{24 l_D Z} \le 1$$
 
-Come indicato dall'aiuto, si ottiene una condizione di stabilità indipendente dalla distanza $r$.
+Come indicava la guida, si ottiene una condizione di stabilità indipendente dalla distanza $r$.
 
 
 <!--fig:start-->
 ![[_attachments/2026 37 OAF 2026 PRUEBA TEORICA/2026 37 OAF 2026 PRUEBA TEORICA_p10_f4.png]]
-*Apparato placcetto verticale parallelo*
+*Apparato a piastre parallele verticali*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2026 37 OAF 2026 PRUEBA TEORICA/2026 37 OAF 2026 PRUEBA TEORICA_p10_f5.png]]
@@ -1201,7 +1080,7 @@ Come indicato dall'aiuto, si ottiene una condizione di stabilità indipendente d
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2026 37 OAF 2026 PRUEBA TEORICA/2026 37 OAF 2026 PRUEBA TEORICA_p11_f6.png]]
-*Grafico funzione r2e^{-r/lD}*
+*Grafico della funzione r²e^{-r/lD}*
 <!--fig:end-->
 
 **Topic:** [[Electrostatics]], [[Newtonian Mechanics]]
@@ -1371,3 +1250,7 @@ As indicated in the hint, one obtains a stability condition independent of dista
 ![[_attachments/2026 37 OAF 2026 PRUEBA TEORICA/2026 37 OAF 2026 PRUEBA TEORICA_p11_f6.png]]
 *Graph of function r²e^{-r/lD}*
 <!--fig:end-->
+**Topic:** [[Electrostatics]], [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Coulomb's Law (metodo)|Coulomb's Law]], [[Electric Potential Method (metodo)|Electric Potential Method]], [[Calculus-Integration (metodo)|Calculus-Integration]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Sphere (object)|Sphere]], [[Capacitor (object)|Capacitor]]

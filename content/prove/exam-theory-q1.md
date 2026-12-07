@@ -13,6 +13,10 @@ tags:
 
 <span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2025 — Teorica — Q1 — Quesito 1" data-tags="kg/prova,paese/International,comp/IPhO,tipo-gara/individuale,livello/internazionale,difficolta/5,multidisciplina/multi,topic/modern-quantum-physics,topic/gravitation,topic/astrophysics,argomento/meccanica,object/atom,object/electron,object/star"></span>
 
+<div class="qlang-switch" data-default="en"></div>
+
+
+
 Theory
 Q1-1
 English (Official)
@@ -182,6 +186,74 @@ Part D
 
 <!--fig:start-->
 **p.4** — Spettro del flusso contro spostamento in frequenza
+![[_attachments/exam-theory-Q1/exam-theory-Q1_p4_f3.png]]
+<!--fig:end-->
+
+<!--fig:start-->
+**p.5** — Curve di rotazione e relazione di Tully-Fisher
+![[_attachments/exam-theory-Q1/exam-theory-Q1_p5_f4.png]]
+<!--fig:end-->
+
+**Topic:** [[Modern-Quantum Physics]], [[Gravitation]], [[Astrophysics]]
+**Metodi:** [[Bohr Model & Quantization (metodo)|Bohr Model & Quantization]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Atom (object)|Atom]], [[Electron (object)|Electron]], [[Star (object)|Star]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1fZhJr1GgNn0Lgvw4AKYKlYSKmSP_onw0/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HENXB2FVaGcLTN46WfrSwZAnBwO-sMEJ/view)
+
+
+<div class="qlang-split" data-lang="it"></div>
+
+Teoria Q1-1 Inglese (Ufficiale) Idrogeno e galassie (10 punti) Questo problema mira a studiare la fisica peculiare delle galassie, come la loro dinamica e la loro struttura. In particolare, spieghiamo come misurare la distribuzione di massa della nostra galassia dall'interno. A tal fine, ci concentreremo sull'idrogeno, il suo componente principale. Nel corso di questo problema utilizzeremo solo $\hbar$, definito come $\hbar = h/2\pi$. Parte A - Introduzione Modello di Bohr Si assume che l'atomo di idrogeno sia costituito da un elettrone non relativistico, di massa $m_e$, che orbita attorno a un protone fisso. In tutta questa parte, si assume che il suo moto avvenga su un'orbita circolare.
+A.1
+Determinare la velocità dell'elettrone $v$ in un'orbita circolare di raggio $r$. 0.2pt Nel modello di Bohr, si assume che il modulo del momento angolare dell'elettrone $L$ sia quantizzato, $L = n\hbar$ dove $n > 0$ è un numero intero. Si definisce $\alpha = \dfrac{e^2}{4\pi\varepsilon_0\hbar c} \approx 7.27\times10^{-3}$.
+A.2
+Dimostra che il raggio di ciascuna orbita è dato da $r_n = n^2 r_1$, dove $r_1$ è chiamato raggio di Bohr. Esprimi $r_1$ in termini di $\alpha$, $m_e$, $c$ e $\hbar$ e calcola il suo valore numerico con 3 cifre significative. Esprimi $v_1$, la velocità sull'orbita di raggio $r_1$, in termini di $\alpha$ e $c$. 0.5pt
+A.3
+Determinare l'energia meccanica $E_n$ dell'elettrone su un'orbita di raggio $r_n$ in termini di $e$, $\varepsilon_0$, $r_1$ e $n$. Determinare $E_1$ nello stato fondamentale in termini di $\alpha$, $m_e$ e $c$. Calcolarne il valore numerico in eV. 0,5 pt Strutture fine e iperfine dell'idrogeno La rara inversione spontanea dello spin dell'elettrone fa sì che, in media, ogni atomo di idrogeno emetta un fotone una volta ogni 10 milioni di anni. Questa emissione funge da tracciante dell'idrogeno nell'universo ed è quindi fondamentale in astrofisica. Studieremo in due fasi la transizione responsabile di questa emissione. Innanzitutto, si consideri l'interazione tra lo spin dell'elettrone e il moto relativo dell'elettrone e del protone. Lavorando nel sistema di riferimento dell'elettrone, il protone orbita attorno all'elettrone a una distanza $r_1$. Ciò produce un campo magnetico $\vec{B}_1$.
+A.4
+Determinare la grandezza $B_1$ di $\vec{B}_1$ nella posizione dell'elettrone in termini di $\mu_0$, $e$, $\alpha$, $c$ e $r_1$. 0.5pt In secondo luogo, lo spin dell'elettrone genera un momento magnetico $\vec{\mathcal{M}}_s$. La sua grandezza è approssimativamente $\mathcal{M}_s = \dfrac{e}{m_e}\hbar$. La struttura fine (F) è legata alla differenza di energia $\Delta E_F$ tra un elettrone con un momento magnetico $\vec{\mathcal{M}}_s$ parallelo a $\vec{B}_1$ e quello di un elettrone con $\vec{\mathcal{M}}_s$ antiparallelo a $\vec{B}_1$. Analogamente, la struttura iperfine (HF) è legata alla differenza di energia $\Delta E_{HF}$, dovuta all'interazione tra i momenti magnetici paralleli e antiparalleli dell'elettrone e del protone. Si sa che è approssimativamente $\Delta E_{HF} \simeq 3.72\,\dfrac{m_e}{m_p}\Delta E_F$, dove $m_p$ è la massa del protone.
+
+Teoria Q1-2 Inglese (Ufficiale)
+A.5
+Esprimi $\Delta E_F$ in funzione di $\alpha$ e $E_1$. Esprimi la lunghezza d'onda $\lambda_{HF}$ di un fotone emesso durante una transizione tra i due stati della struttura iperfine e indicane il valore numerico con due cifre significative. 0.5pt Parte B - Curve di rotazione delle galassie Dati • Kiloparsec: $1\,\text{kpc} = 3.09\times10^{19}$ m • Massa solare: $1\,M_\odot = 1.99\times10^{30}$ kg Consideriamo una galassia sferica centrata attorno a un punto fisso $O$. In un qualsiasi punto $P$, sia $\rho = \rho(P)$ la densità di massa volumica e $\varphi = \varphi(P)$ il potenziale gravitazionale associato (ossia l'energia potenziale per unità di massa). Sia $\rho$ che $\varphi$ dipendono solo da $r = \|\vec{OP}\|$. Il moto di una massa $m$ posta in $P$, dovuto al campo $\varphi$, è confinato in un piano che contiene $O$.
+B.1
+Nel caso di un'orbita circolare, determina la velocità $v_c$ di un oggetto in orbita circolare che passa per $P$ in funzione di $r$ e $\dfrac{d\varphi}{dr}$. 0.2pt La Fig. 1(A) è un'immagine della galassia a spirale NGC 6946 nella banda visibile (dal Telescopio Schulman da 0,8 m presso il Mount Lemmon Sky Center in Arizona). Le piccole ellissi nella Fig. 1(B) mostrano le misurazioni sperimentali di $v_c$ per questa galassia. La regione centrale ($r < 1\,\text{kpc}$) è chiamata bulge. In questa regione, la distribuzione di massa è approssimativamente omogenea. La curva rossa è una previsione per $v_c$ nel caso in cui il sistema fosse omogeneo nel bulge e kepleriano ($\varphi(r) = -\beta/r$ con $\beta > 0$) al di fuori di esso, cioè considerando che la massa totale della galassia è concentrata nel bulge. Fig. 1: galassia NGC 6946: immagine (A) e curva di rotazione (B).
+B.2
+Deduci la massa $M_b$ del rigonfiamento di NGC 6946 dalla curva di rotazione rossa in Fig. 1(B), in unità di masse solari. 0.5pt Il confronto tra il modello kepleriano e i dati sperimentali rende gli astronomi fiduciosi che una parte della massa sia invisibile nell'immagine. Essi suppongono quindi che la densità di massa effettiva della galassia sia data da
+
+Teoria Q1-3 Inglese (Ufficiale) $$\rho_m(r) = \frac{C_m}{r_m^2 + r^2} \quad (1)$$, dove $C_m > 0$ e $r_m > 0$ sono costanti.
+B.3
+Dimostrare che il profilo di velocità $v_{c,m}(r)$, corrispondente alla densità di massa nell'Eq. 1, può essere scritto come $v_{c,m}(r) = \sqrt{k_1 - \dfrac{k_2\cdot\arctan(r/r_m)}{r}}$. Esprimere $k_1$ e $k_2$ in funzione di $C_m$, $r_m$ e $G$. ( Indizi: $\displaystyle\int_0^r \frac{x^2}{a^2 + x^2}\,dx = r - a\arctan(r/a)$, e: $\arctan(x) \simeq x - x^3/3$ per $x \ll 1$. )
+
+Semplifica $v_{c,m}(r)$ quando $r \ll r_m$ e quando $r \gg r_m$. Mostra che, se $r \gg r_m$, la massa $M_m(r)$ incastonata in una sfera di raggio $r$ con la densità di massa data dall'Eq. 1 si semplifica e dipende solo da $C_m$ e $r$. Stima la massa della galassia NGC 6946 effettivamente presente nell'immagine in Fig. 1(A). 1.8pt Parte C - Distribuzione di massa nella nostra galassia Per una galassia a spirale, il modello per l'Eq. 1 viene modificato e di solito si considera che il potenziale gravitazionale sia dato da $\varphi_G(r,z) = \varphi_0 \ln\!\left(\dfrac{r}{r_0}\right)\exp\!\left[-\left(\dfrac{z}{z_0}\right)^2\right]$, dove $z$ è la distanza dal piano galattico (definito da $z = 0$), e $r < r_0$ è ora il raggio assiale e $\varphi_0 > 0$ una costante da determinare. $r_0$ e $z_0$ sono valori costanti.
+C.1
+Trova l'equazione del moto su $z$ per il moto verticale di una massa puntiforme $m$ in tale potenziale, supponendo che $r$ sia costante. Dimostra che, se $r < r_0$, il piano galattico è uno stato di equilibrio stabile, fornendo la frequenza angolare $\omega_0$ delle piccole oscillazioni attorno ad esso. 0.5pt Da qui in poi, poniamo $z = 0$.
+C.2
+Identificare il regime, ovvero $r \gg r_m$ o $r \ll r_m$, in cui il modello dell'Eq. 1 recupera un potenziale della forma $\varphi_G(r,0)$ con una definizione adeguata di $\varphi_0$. In queste condizioni, $v_c(r)$ non dipende più da $r$. Esprimerlo in termini di $\varphi_0$. 0.6pt Pertanto, all'esterno del rigonfiamento, il modulo della velocità $v_c$ non dipende dalla distanza dal centro galattico. Utilizzeremo questo fatto, come fanno gli astronomi, per misurare la distribuzione di massa della galassia dall'interno. Tutti gli oggetti galattici presi in considerazione qui per le osservazioni astronomiche, come stelle o nebulose, sono composti principalmente da idrogeno. All'esterno del rigonfiamento, si assume che essi ruotino su orbite circolari attorno al centro galattico $C$. $S$ è la posizione del Sole e $E$ quella di un dato oggetto galattico che emette nello spettro dell'idrogeno. Nel piano galattico, si considera una linea di vista $SE$ corrispondente all'orientamento di un'osservazione, sul vettore unitario $\hat{u}_v$ (vedi Fig. 2).
+
+Teoria Q1-4 Inglese (Ufficiale) Fig. 2: Geometria della misura Sia $\ell$ la longitudine galattica, che misura l'angolo tra $SC$ e $SE$. La velocità del Sole sulla sua orbita circolare di raggio $R_\odot = 8.00\,\text{kpc}$ è indicata con $\vec{v}_\odot$. Un oggetto galattico in $E$ orbita su un altro cerchio di raggio $R$ con velocità $\vec{v}_E$. Utilizzando l'effetto Doppler sulla linea da 21 cm studiata in precedenza, si può ottenere la velocità radiale relativa $v_{rE/S}$ dell'emettitore $E$ rispetto al Sole $S$: essa è la proiezione di $\vec{v}_E - \vec{v}_\odot$ sulla linea di vista.
+C.3
+Determinare $v_{rE/S}$ in funzione di $\ell$, $R$, $R_\odot$ e $v_\odot$. Poi, esprimere $R$ in funzione di $R_\odot$, $v_\odot$, $\ell$ e $v_{rE/S}$. 0.7pt Utilizzando un radiotelescopio, effettuiamo osservazioni nel piano della nostra galassia verso una longitudine $\ell = 30^\circ$. La banda di frequenza utilizzata contiene la riga a 21 cm, la cui frequenza è $f_0 = 1.42\,\text{GHz}$. I risultati sono riportati nella Fig. 3. Fig. 3: Segnale elettromagnetico in funzione dello spostamento di frequenza, misurato nella banda delle radiofrequenze a $\ell = 30^\circ$ utilizzando EU-HOU RadioAstronomy
+
+Teoria Q1-5 Inglese (Ufficiale)
+C.4
+Nella nostra galassia, $v_\odot = 220\,\text{km}\cdot\text{s}^{-1}$. Determinare i valori della velocità radiale relativa (con 3 cifre significative) e della distanza dal centro galattico (con 2 cifre significative) delle 3 sorgenti osservate nella Fig. 3. Le distanze devono essere espresse come multipli di $R_\odot$. 0.6pt
+C.5
+Nella vista in pianta della nostra galassia (nella casella delle risposte), indica le posizioni delle sorgenti osservate nella Fig. 3. Cosa si potrebbe dedurre da misurazioni ripetute che modificano $\ell$? 0,6 pt Parte D
+
+<!--fig:start-->
+**p.2** — NGC 6946: immagine e curva di rotazione
+![[_attachments/exam-theory-Q1/exam-theory-Q1_p2_f1.png]]
+<!--fig:end-->
+
+<!--fig:start-->
+**p.4** — Geometria della misura
+![[_attachments/exam-theory-Q1/exam-theory-Q1_p4_f2.png]]
+<!--fig:end-->
+
+<!--fig:start-->
+**p.4** — Spettro del flusso vs. spostamento in frequenza
 ![[_attachments/exam-theory-Q1/exam-theory-Q1_p4_f3.png]]
 <!--fig:end-->
 

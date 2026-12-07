@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="USAPhO 2022 — Quesito 1" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,object/rod,object/beam"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="USAPhO 2022 — Quesito 1" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,object/rod,object/beam,topic/rigid-body-statics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -45,11 +45,11 @@ More precisely, consider a horizontal rod. Imagine making a cut somewhere in the
 
 Quando si tiene una matita orizzontale dalla punta, si devono esercitare due tipi di forze: una forza al rialzo per sostenere il peso della matita e una coppia di forze opposte che torsionano la matita per mantenerla in piattaforma. Questo secondo tipo di forza è chiamato il momento di flessione ****.
 
-Prendiamo più precisamente un'asta orizzontale. Immaginate di fare un taglio da qualche parte nel mezzo dell'asta, e pensate al momento di piegatura a quel punto come la coppia che la metà sinistra dell'asta esercita sulla metà destra (o equivalentemente, la coppia che la metà destra esercita sulla metà sinistra), misurata intorno al punto di taglio.
+Prendiamo più precisamente un'asta orizzontale. Immaginate di fare un taglio da qualche parte nel mezzo della asta, e pensate al momento di piegatura a quel punto come la coppia che la metà sinistra dell'asta esercita sulla metà destra (o equivalentemente, la coppia che la metà destra esercita sulla metà sinistra), misurata intorno al punto di taglio.
 
 **(a)** Si consideri un'asta di lunghezza $\ell$ e massa uniforme per unità di lunghezza $\lambda$, tenuta orizzontale. Qual è la grandezza del momento di piega $M$ che si deve esercitare alla fine dell'asta per tenerla orizzontale (cioè il momento di piega alla fine sostenuta)?
 
-**(b)** Ora supponiamo che la stessa asta sia sostenuta alle entrambe le estremità, formando un ponte. I supporti sono semplici (eserciziano solo forze verso l'alto, nessun momento di piegatura). L'asta ha una massa uniforme per unità di lunghezza $\lambda$, lunghezza $\ell$ e può sostenere un momento di piegatura massimo di magnitudo $M_0$ in qualsiasi punto prima di rompersi. Trova il valore massimo di $\lambda$ per il quale il ponte non crolla.
+**(b)** Ora supponiamo che la stessa asta sia sostenuta alle entrambe le estremità, formando un ponte. I supporti sono semplici (eserciziano solo forze verso l'alto, nessun momento di piegatura). La canna ha una massa uniforme per unità di lunghezza $\lambda$, lunghezza $\ell$ e può sostenere un momento di piegatura massimo di magnitudo $M_0$ in qualsiasi punto prima di rompersi. Trova il valore massimo di $\lambda$ per il quale il ponte non crolla.
 
 **(c)** Supponiamo che un supporto sia all'estremità sinistra ($x = 0$) e l'altro sia situato a una distanza $d$ dall'estremità destra (cioè, in posizione $x = \ell - d$), quindi l'estremità destra si sovrasta di una distanza $d$. L'asta ha ancora una volta una massa uniforme per lunghezza unità $\lambda$ e un momento di piegatura massimo tollerato $M_0$. Trova il valore di $d$ (in termini di $\ell$) che massimizza il carico $\lambda$ che il ponte può trasportare senza crollare, e trova il corrispondente massimo $\lambda$.
 
@@ -58,10 +58,11 @@ Prendiamo più precisamente un'asta orizzontale. Immaginate di fare un taglio da
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rod (object)|Rod]], [[Beam (object)|Beam]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1Pj12NcoVQ57QFFgEH9wVu1qWfUUAP7_9/view)
+**Risposta:** **a) λgℓ²/2 · b) λ = 8M₀/(gℓ²) · c) M(x₀) = −λg(x₀²/2 + ℓ²x₀/(2d) − x₀ℓ) (segno convenzionale) · d) d = ℓ/√2**
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="USAPhO 2022 — Quesito 2" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,object/droplet,object/wire"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="USAPhO 2022 — Quesito 2" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,object/droplet,object/wire,topic/electrostatics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -110,10 +111,11 @@ C'è un valore critico della carica, $Q_0$, che fa scendere la goccia in due. Og
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Droplet (object)|Droplet]], [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Pj12NcoVQ57QFFgEH9wVu1qWfUUAP7_9/view)
+**Risposta:** **a) Q₀ = A√(ε₀σR³) con A = 8π√((2^(1/3) − 1)/(2 − 2^(1/3))) ≈ 14.9 (accettato anche il limite di Rayleigh A = 8π) · b) q_n = Q₀/2^((n+1)/2) · c) W ≈ 1.30 × 4πσR² ≈ 16.3 σR²**
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="USAPhO 2022 — Quesito 3" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,object/droplet"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="USAPhO 2022 — Quesito 3" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,object/droplet,topic/geometric-optics,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -162,10 +164,11 @@ Si consideri una goccia di liquido sferica di raggio $r$ con indice di rifrazion
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Droplet (object)|Droplet]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1Pj12NcoVQ57QFFgEH9wVu1qWfUUAP7_9/view)
+**Risposta:** **a) deviazioni θ₁ − θ₂, π − 2θ₂, θ₁ − θ₂; φ(x) = π − 4 arcsen(x/n) + 2 arcsen(x) · b) i) 2π(I₀r²)x₀|dx| · ii) dA = 2πR² sen φ |dφ| · iii) φ′(x₀) = 0 · c) φ₀ = π − 4 arcsen√((4 − n²)/(3n²)) + 2 arcsen√((4 − n²)/3) · d) 1.30° · e) √2 < n < 2 (l'acqua è fuori da questo intervallo)**
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="USAPhO 2022 — Quesito 4" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,object/gas"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="USAPhO 2022 — Quesito 4" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,object/gas,topic/thermodynamics,topic/kinetic-theory"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -244,10 +247,11 @@ La tabella seguente fornisce i valori misurati del secondo coefficiente viriale 
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1Pj12NcoVQ57QFFgEH9wVu1qWfUUAP7_9/view)
+**Risposta:** **a) V_m = 8.23 × 10⁻³ m³/mol (100 K), 2.47 × 10⁻² m³/mol (300 K), 4.94 × 10⁻² m³/mol (600 K) · b) −1.9 %, −0.02 %, +0.04 % · c) B(T) = b − a/(RT) · d) a ≈ 0.18 J·m³/mol², b ≈ 6 × 10⁻⁵ m³/mol · e) T ≳ 50 K**
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="USAPhO 2022 — Quesito 5" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,object/point-charge"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="USAPhO 2022 — Quesito 5" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,object/point-charge,topic/electrostatics,topic/special-relativity"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -288,10 +292,11 @@ Se la carica puntologica è data una piccola velocità lungo l'asse di simmetria
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1Pj12NcoVQ57QFFgEH9wVu1qWfUUAP7_9/view)
+**Risposta:** **a) T = √(16π³ε₀md³/(Qq)) · b) T′ = γT = (1/√(1 − v²/c²))√(16π³ε₀md³/(Qq)) · c) F = −(Q′q′/(4πε₀d³))(1/√(1 − v²/c²))Δx · d) T′ = 2π√(m/k)·(1 − v²/c²)^(−3/4) · e) n = 0 (la carica è invariante)**
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="USAPhO 2022 — Quesito 6" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,object/electron"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="USAPhO 2022 — Quesito 6" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,object/electron,topic/modern-quantum-physics,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -344,3 +349,4 @@ Se $\tau$ può essere regolato liberamente, trovare il valore di $\tau$ (in term
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1Pj12NcoVQ57QFFgEH9wVu1qWfUUAP7_9/view)
+**Risposta:** **a) i) v = Vb sen(pb) · ii) m⋆ = 1/(Vb² cos(pb)) · b) i) v(t) = −Vb sen(eE₀bt), x(t) = (V/(eE₀))(cos(eE₀bt) − 1) · ii) corrente media nulla (oscillazioni di Bloch) · iii) I = ½nAe²E₀Vb²τ · iv) I ∼ nAeVb (per eE₀τb ∼ 1)**

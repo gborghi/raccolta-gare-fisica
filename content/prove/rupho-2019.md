@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Russia 2019 — Quesito 1" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/ball,object/rod"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Russia 2019 — Quesito 1" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/ball,object/rod,topic/rotational-dynamics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -41,18 +41,7 @@ Figure 1: Problem 1
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 1. Su un tavolo orizzontale liscio si trova un manubrio, costituito da due palle di dimensioni puntine che
-le masse $m_1$ e $m_2$ collegate da una luce rigida (la deformazione dell'asta può essere considerata piccola rispetto alla sua
-dimensione) l'asta di lunghezza $L$. Al tempo $t = 0$, una forza orizzontale costante $F$ inizia ad agire sulla sfera di massa
-$m_1$. Il vettore della forza applicata produce sempre lo stesso angolo acuto $\alpha$ con l'asta (vedere figura 1).
-Si consideri che in tale movimento l'accelerazione angolare dell'asta rimane costante. In un certo momento $\tau$
-all'inizio del movimento, l'asta si è rivelata completamente distaccata per un istante (cioè,
-né compresso né esteso.
-1. Trova la velocità angolare $\omega$ della rotazione dell'asta al tempo $\tau$.
-2. Trova l'accelerazione angolare dell'asta $\frac{d\omega}{dt}$.
-3. Qual è l'intervallo temporale $t = \tau$?
-4. Trova l'angolo in cui l'asta ha girato a tempo $t = \tau$.
-Figura 1: Problema 1
+Problema 1. Su un tavolo orizzontale liscio giace un bilanciere, costituito da due sfere puntiformi di masse $m_1$ e $m_2$ collegate da una sbarra rigida leggera (la deformazione della sbarra può essere considerata piccola rispetto alle sue dimensioni) di lunghezza $L$. Al tempo $t = 0$, una forza orizzontale costante $F$ inizia ad agire sulla sfera di massa $m_1$. Il vettore della forza applicata forma sempre lo stesso angolo acuto $\alpha$ con la sbarra (vedi Figura 1). Si consideri che, in tale moto, l'accelerazione angolare della sbarra rimanga costante. In un certo istante $\tau$ a partire dall'inizio del moto, la sbarra si è trovata completamente scarica per un istante (cioè né compressa né tesa). 1. Determinare la velocità angolare $\omega$ della rotazione della sbarra al tempo $\tau$. 2. Determinare l'accelerazione angolare della sbarra $\frac{d\omega}{dt}$. 3. Qual è l'intervallo di tempo $t = \tau$? 4. Determinare l'angolo di cui la sbarra è ruotata al tempo $t = \tau$. Figura 1: Problema 1
 
 **Topic:** [[Rotational Dynamics]], [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -62,7 +51,7 @@ Figura 1: Problema 1
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Russia 2019 — Quesito 2" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/point-charge"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Russia 2019 — Quesito 2" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/point-charge,topic/electrostatics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -82,10 +71,7 @@ to $R$ at all times. Find the total kinetic energy of the particles.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 2. Due piccole particelle con la stessa massa $m$ e cariche opposte $q$ e $-q$ si muovono senza
-attrito lungo stretti canali dritti che si intersecano ad angoli retti situati nel piano orizzontale (vedere
-Figura 2). Nel processo di movimento, la distanza tra le particelle rimane invariata ed è uguale
-a $R$ in ogni momento. Trova l'energia cinetica totale delle particelle.
+Problema 2. Due piccole particelle con la stessa massa $m$ e cariche opposte $q$ e $-q$ si muovono senza attrito lungo stretti canali rettilinei che si intersecano ad angolo retto e sono situati nel piano orizzontale (vedi Figura 2). Durante il moto, la distanza tra le particelle rimane invariata e uguale a $R$ in ogni istante. Determinare l'energia cinetica totale delle particelle.
 
 **Topic:** [[Electrostatics]], [[Newtonian Mechanics]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -95,7 +81,7 @@ a $R$ in ogni momento. Trova l'energia cinetica totale delle particelle.
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Russia 2019 — Quesito 3" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/gas"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Russia 2019 — Quesito 3" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/gas,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -118,13 +104,7 @@ Figure 3: Problem 3
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 3. Nelle note archiviate di Lord Kelvin, la descrizione di un processo ciclico su una quantità fissa
-Il gas ideale monoatomico è stato trovato (vedi figura 3). Di tanto in tanto, l'inchiostro svanì, e le informazioni
-La direzione di alcuni processi è stata persa. Le informazioni su cosa è stato tracciato sull'abcissa
-anche svanito. Ora è noto solo che una delle seguenti quantità è presente sull'asse x: volume,
-la pressione, la temperatura o la densità, e la scala di questa quantità può essere in qualsiasi unità. Il calore molare
-la capacità di gas $C$ è tracciata lungo l'ordinato. Trova la massima efficienza possibile di questo ciclo.
-Figura 3: Problema 3
+Problema 3. Negli appunti archiviati di Lord Kelvin è stata trovata la descrizione di un processo ciclico relativo a una quantità fissa di gas ideale monoatomico (vedi Figura 3). Di tanto in tanto, l'inchiostro sbiadiva e le informazioni sulla direzione di alcuni processi andavano perdute. Sbiadivano anche le informazioni su ciò che veniva riportato sull'ascissa. Ora si sa soltanto che sull'asse x è presente una delle seguenti grandezze: volume, pressione, temperatura o densità, e la scala di questa grandezza può essere espressa in qualsiasi unità. Sull'ordinata viene riportata la capacità termica molare del gas $C$. Determinare l'efficienza massima possibile di questo ciclo. Figura 3: Problema 3
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[Ideal Gas Law (metodo)|Ideal Gas Law]]
@@ -134,7 +114,7 @@ Figura 3: Problema 3
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Russia 2019 — Quesito 4" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Russia 2019 — Quesito 4" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -164,20 +144,7 @@ Figure 4: Problem 4
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 4. Si carica una piastra dielettrica piatta in forma di diamante sottile, con lato $a$ e angolo acuto $60^\circ$
-uniforme con una densità di carica superficiale $\sigma$. Il potenziale in cima all'angolo acuto
-di un'angolazione romba è uguale a $\phi_1$, e il potenziale in cima all'angolo obtuso è $\phi_2$ (vedi primo oggetto in
-Figura 4). La piastra sottile sotto forma di dielettro è tagliata da un triangolo equilaterale $\triangle ABC$ con lato
-$2a$ è caricato con la stessa densità di carica superficiale (come mostrato).
-1. Determinare il potenziale al punto C della piastra triangolare.
-2. Determinare il potenziale al punto D situato nel centro del lato della piastra triangolare.
-Ora il triangolo retto viene rimosso dalla piastra triangolare ABC con lato $a$ (vedi terzo oggetto in
-Figura 4). Chiami questa piastra triangolare "holey".
-3. Determinare il potenziale al punto D della piastra holey.
-4. Determinare il potenziale al punto C della piastra holey.
-Nota:
-Tutte le placche vengono rimosse l'una dall'altra e dagli altri corpi.
-Figura 4: Problema 4
+Problema 4. Una sottile lastra dielettrica piana a forma di rombo, con lato $a$ e angolo acuto $60^\circ$, è caricata uniformemente con una densità di carica superficiale $\sigma$. Il potenziale al vertice dell'angolo acuto del rombo è uguale a $\phi_1$, mentre il potenziale al vertice dell'angolo ottuso è $\phi_2$ (vedi il primo oggetto nella Figura 4). La sottile lastra di forma dielettrica, ricavata da un triangolo equilatero $\triangle ABC$ con lato $2a$, è caricata con la stessa densità di carica superficiale (come mostrato). 1. Determinare il potenziale nel punto C della lastra triangolare. 2. Determinare il potenziale nel punto D, situato a metà del lato della lastra triangolare. Ora il triangolo rettangolo viene rimosso dalla lastra triangolare ABC con lato $a$ (vedi il terzo oggetto nella Figura 4). Chiamare questa lastra triangolare "con foro". 3. Determinare il potenziale nel punto D' della lastra "con foro". 4. Determinare il potenziale nel punto C' della lastra "con foro". Nota: Tutte le lastre sono separate l'una dall'altra e da altri corpi. Figura 4: Problema 4
 
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Electric Potential Method (metodo)|Electric Potential Method]], [[Superposition Principle (metodo)|Superposition Principle]], [[Symmetry Argument (metodo)|Symmetry Argument]]
@@ -187,7 +154,7 @@ Figura 4: Problema 4
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Russia 2019 — Quesito 5" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/resistor,object/wire"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Russia 2019 — Quesito 5" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/resistor,object/wire,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 

@@ -76,7 +76,7 @@ molto più grande di entrambi $a$ e $b$.
 **Topic:** [[Oscillations & Waves]], [[Kinetic Theory]], [[Electromagnetic Induction]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]], [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]], [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Disk (object)|Disk]], [[Gas (object)|Gas]], [[Magnetic Dipole (object)|Magnetic Dipole]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Disk (object)|Disk]], [[Gas (object)|Gas]], [[Magnetic Dipole (object)|Magnetic Dipole]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1uZhemHuXHwNx6rwLBq2dRcMw7zVLWZ05/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1MNeSiw4IIG3TJEnK36uVS4CCAZHpCdty/view)
 
@@ -85,63 +85,25 @@ molto più grande di entrambi $a$ e $b$.
 
 Italian version
 
-1 A Swinging Rope
+1 A swinging rope
 
-A uniform heavy rope of $L$ length is suspended vertically from the ceiling.
-The rope can swing around the
-its equilibrium position with different natural frequencies, which
-saranno indicate da $f_i$ ($i = 1, 2, \dots$) in ordine ascendente.
-The following figure shows the shape of the rope in the first three
-Natural vibration modes obtained by simulation at the
-computer. Note that the horizontal and vertical ladders in the figures are not identical. It can be assumed that the shifting
-The actual side of the rope is much smaller than its
-length (approximation of small widths).
-Figure: Swinging rope profile for the first three frequencies
-Vibration natural ($i = 1, 2, 3$ from left to right)
+A uniform heavy string of length $L$ is suspended vertically from the ceiling. The string can oscillate about its equilibrium position with various natural frequencies, which will be denoted by $f_i$ ($i = 1, 2, \dots$) in ascending order. The following figure shows the shape of the string in the first three natural modes of vibration, as obtained from a computer simulation. Note that the horizontal and vertical scales in the figures are not identical. It may be assumed that the actual lateral displacement of the string is much smaller than its length (small-amplitude approximation). Figure: Profile of the oscillating rope for the first three natural vibration frequencies ($i = 1, 2, 3$ from left to right)
 A) Develop a simplified model that allows you to
-estimate the frequency $f_1$ of the first vibration (frequency
-The rope is the basic unit of the rope. Then calculate approximately $f_1$ for a string of length $L = 1.0\ \text{m}$. Let's say
-che $g = 9.8\ \text{m/s}^2$.
+Estimate the frequency $f_1$ of the first vibration (fundamental frequency) of the string. Then calculate approximately $f_1$ for a string of length $L = 1.0\ \text{m}$. Suppose that $g = 9.8\ \text{m/s}^2$.
 B) Take the necessary readings from the figure to estimate the
-frequenze $f_1$, $f_2$, $f_3$.
+Frequencies $f_1$, $f_2$, $f_3$.
 
-2 Discs in a gas
+2 Disc in a Gas
 
-Consider a thin flat disc of $M$ mass and surface
-Baseline $S$ at initial temperature $T_1$ and initially stationary in
-Absence of gravity in a gas of density $\rho$ at temperature $T_0$
-($T_1 = 1000 T_0$). One of the base surfaces of the disk is covered.
-The heat is then removed from the surface of the water.
-The mass of the gas molecules $m$ reaches
-the temperature of the disc during a single collision with the
-surface area.
-Estimate the initial acceleration $a_0$ and the maximum speed $v_\text{max}$
-The album was released on his next move.
-Assume that the thermal capacity of the disc is of the order of magnitude
-of $N k_B$, where $N$ is the number of atoms contained therein and $k_B$
-The Boltzmann constant and the molar masses of the gas and the
-the material on the disc is of the same order. The length of the
-The mean free path of the molecules (the mean distance traveled by the molecule between two collisions) is much greater
-The size of the disk.
-Trace any edge effects that occur on the edge
-The record.
+Consider a thin flat disk with mass $M$ and base area $S$, at an initial temperature $T_1$ and initially at rest in the absence of gravity within a gas of density $\rho$ at temperature $T_0$ ($T_1 = 1000 T_0$). One of the disk's base surfaces is covered by a thermally insulating layer, while the other surface has excellent thermal contact with the surrounding gas: gas molecules of mass $m$ reach the disk's temperature during a single collision with the surface. Estimate the initial acceleration $a_0$ and the maximum velocity $v_\text{max}$ of the disk during its subsequent motion. Assume that the disk's heat capacity is of order $N k_B$, where $N$ is the number of atoms contained in it and $k_B$ is Boltzmann's constant, and that the molar masses of the gas and of the disk material are of the same order. The mean free path length of the molecules (the average distance traveled by a molecule between two collisions) is much greater than the size of the disk. Neglect any edge effects that occur at the disk's edge.
 
-3 Superconducting mesh
+3 Superconducting Coil
 
-It is considered a mesh made from a superconducting flat sheet by drilling a thick grid of small holes in it.
-Initially the sheet is in a non-superconducting state and a magnetic dipole at the moment of the dipole $m$ is at a
-distance $a$ from the mesh perpendicular to the
-I'm going to wear a shirt. Now the shirt is cooled so it becomes
-The superconductor. Afterwards, the dipole is moved
-perpendicular to the surface of the mesh so that
-its new distance from the mesh shall be $b$. Finding the strength between
-The shirt and the dipolo. The rate of the hole grid is much higher
-small of $a$ and $b$, and the linear size of the sheet is
-molto più grande di entrambi $a$ e $b$.
+Consider a mesh obtained from a flat superconducting sheet by punching a dense grid of small holes in it. Initially, the sheet is in a non-superconducting state, and a magnetic dipole with dipole moment $m$ is at a distance $a$ from the mesh, directed perpendicularly toward the mesh. Now the mesh is cooled so that it becomes superconducting. Subsequently, the dipole is moved perpendicularly to the surface of the mesh so that its new distance from the mesh is $b$. Find the force between the mesh and the dipole. The pitch of the hole grid is much smaller than both $a$ and $b$, and the linear dimension of the sheet is much larger than both $a$ and $b$.
 
 **Topic:** [[Oscillations & Waves]], [[Kinetic Theory]], [[Electromagnetic Induction]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]], [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]], [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Disk (object)|Disk]], [[Gas (object)|Gas]], [[Magnetic Dipole (object)|Magnetic Dipole]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Disk (object)|Disk]], [[Gas (object)|Gas]], [[Magnetic Dipole (object)|Magnetic Dipole]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1uZhemHuXHwNx6rwLBq2dRcMw7zVLWZ05/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1MNeSiw4IIG3TJEnK36uVS4CCAZHpCdty/view)

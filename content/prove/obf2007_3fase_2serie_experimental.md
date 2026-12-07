@@ -9,7 +9,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2007 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,object/rod"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2007 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,object/rod,topic/newtonian-mechanics,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -88,69 +88,69 @@ Com os dados experimentais coletados ($x_{0i}$, $y_{0i}$, $\ell_i$, $L$, $M$, $m
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Descendente Scala di Scala contro il Muro**
+**SCENDO UNA SCALA CONTRO IL MURO**
 
-*(Prova sperimentale per studenti del secondo anno  durata: 2 ore 30 min)*
+*(Prova sperimentale per gli alunni dell'anno 2º — durata: 2 h 30 min)*
 
-Una persona di massa $M$ scende una scala di lunghezza $L$, massa $m$, appoggiata su un muro con angolo di pendenza $\theta$. La stabilità della scala dipende dal coefficiente di attrito statico $\mu_e$ tra la scala e il suolo. Si ritiene che lo scosciamento tra il muro e la scala sia sconsiderato. Le forze che agiscono sulla scala sono: gravità $mg$, peso della persona $Mg$, forza di attrito con il suolo $F_{at}$, forza normale del muro $N_p$ e forza normale del suolo $N_s$.
+Una persona di massa $M$ scende una scala di lunghezza $L$ e massa $m$, appoggiata a un muro con angolo di inclinazione $\theta$. La stabilità della scala dipende dal coefficiente di attrito statico $\mu_e$ tra la scala e il suolo. Si considera trascurabile l'attrito tra il muro e la scala. Le forze che agiscono sulla scala sono: la gravità $mg$, il peso della "persona" $Mg$, la forza di attrito con il suolo $F_{at}$, la forza normale del muro $N_p$ e la forza normale del suolo $N_s$.
 
-Per le direzioni $x$ e $y$:
+Nelle direzioni $x$ e $y$:
 
 $$x:\quad N_p = F_{at} = \mu_e(m+M)g \quad (1)$$
 
 $$y:\quad N_s = (m+M)g$$
 
-Poiché la somma dei momenti rispetto al punto superiore della scala è zero (stagna in equilibrio statico):
+Poiché la somma dei momenti rispetto al punto superiore della scala è nulla (scala in equilibrio statico):
 
 $$-mg\sin\theta\,\frac{L}{2} - Mg\sin\theta\,\ell + F_{at}\cos\theta\,L - N_s\sin\theta\,L = 0 \quad (2)$$
 
-Substituendo (1) per (2) e semplificando si ottiene:
+Sostituendo (1) in (2) e semplificando, si ottiene:
 
 $$\mu_e = \frac{1}{2}\cdot\frac{M}{M+m}\cdot\frac{\ell}{L}\cdot\frac{x_0}{y_0} \quad (3)$$
 
-dove $\ell$ è la posizione della persona lungo la scala (misurata dal piede), $L$ è la lunghezza totale della scala, e $x_0$, $y_0$ sono le coordinate del piede della scala nel momento in cui inizia a scivolare.
+Dove $\ell$ è la posizione della "persona" lungo la scala (misurata a partire dal piede), $L$ è la lunghezza totale della scala, e $x_0$, $y_0$ sono le coordinate del piede della scala nel momento in cui essa inizia a scivolare.
 
 ---
 
 **Materiale sperimentale fornito:**
 
-- un profilo di acciaio galvanizzato in L (similazione del muro verticale);
-- un pezzo di legno rivestito come base (simula il "piano"  due lati: liscio e aspro);
-- Un pezzo di legno con fori come una scala;
-- una ruola ($M = 13{,}6\ \text{g}$) attaccata a un gancio (similazione della persona);
+- Un profilo d'acciaio zincato a L (simula la parete verticale);
+- Un pezzo di legno rivestito come base (simula il "pavimento" — due lati: liscio e ruvido);
+- Un pezzo di legno con dei fori a forma di "scala";
+- Una rondella ($M = 13{,}6\ \text{g}$) legata a un gancio (simula la "persona");
 - Fita crepe;
-- Una riga di 30 centimetri.
+- Una riga da 30 cm.
 
 ---
 
-**Processo sperimentale I:**
+**Procedimento sperimentale I:**
 
-1. Misura con la regola la lunghezza $L$ della "scala" e le lunghezza $\ell_i$ ($i=1,2,3,4$) di ogni foraggio al piede della scala. - Registrate i valori.
+1. Misura con il righello la lunghezza $L$ della "scala" e le lunghezze $\ell_i$ ($i=1,2,3,4$) di ciascun foro alla base della scala. Registra i valori.
 
-2. Mettete il profilo di acciaio galvanizzato simulare un muro verticale e la scheda di legno con il lato liscio **** verso l'alto come "piano". Centralizzare la ruola nel foro superiore della scala e fissarla con una cinta crepe. Aumentare progressivamente l'angolo di pendenza $\theta$ fino a che la scala non perda stabilità e scivola. Segna il punto di piedi della scala e misura $x_0$ e $y_0$ con la regola. Prova più volte; registra il punto definitivo con una matita di graffito.
+2. Posiziona il profilo d'acciaio zincato simulando un muro verticale e la tavola di legno con il lato **liscio** rivolto verso l'alto come "pavimento". Centra la rondella nel foro più alto della "scala" e fissala con nastro adesivo di carta. Aumenta progressivamente l'angolo di inclinazione $\theta$ finché la scala perde stabilità e scivola. Segna il punto alla base della scala e misura $x_0$ e $y_0$ con la riga. Esegui diverse prove; registra il punto definitivo con una matita grafite.
 
-3. Ripeti per i tre fori inferiori, ottenendo quattro coppie $(x_{0i},\, y_{0i})$ con il lato liscio.
+3. Ripeta per i tre fori inferiori, ottenendo quattro coppie $(x_{0i},\, y_{0i})$ con il lato liscio.
 
-4. Spostare la scheda mettendo il lato **acero** in alto e ripetere la procedura ottenendo altri quattro coppie $(x_{0i},\, y_{0i})$.
+4. Gira la placca mettendo il lato **ruvido** rivolto verso l'alto e ripeti la procedura, ottenendo altri quattro coppie $(x_{0i},\, y_{0i})$.
 
 **Dati forniti:**
 
-# Grandezza # Valore #
+| Grandezza | Valore |
 |---|---|
-| Massa da arruela | $M = 13{,}6\ \text{g}$ |
-| Massa da "escada" | $m = 35{,}7\ \text{g}$ |
-| Comprimento da "escada" | $L$ (a medir com a régua) |
-| Distâncias dos furos ao pé | $\ell_1,\, \ell_2,\, \ell_3,\, \ell_4$ (a medir) |
+| Massa della rondella | $M = 13{,}6\ \text{g}$ |
+| Massa della "scala" | $m = 35{,}7\ \text{g}$ |
+| Lunghezza della "scala" | $L$ (da misurare con il righello) |
+| Distanze dei fori dal piede | $\ell_1,\, \ell_2,\, \ell_3,\, \ell_4$ (da misurare) |
 
 ---
 
-**Processo sperimentale II:**
+**Procedimento sperimentale II:**
 
-Con la ruola **appesa** sulla "scala" dal gancio (invece di presa a nastro crepe), ripetere la procedura I per i quattro fori, utilizzando solo il lato liscio **** della base come "piano". Per ogni forato, registrare i valori $x_0$ e $y_0$.
+Con la rondella **appesa** alla "scala" tramite il gancio (invece di essere fissata con nastro adesivo), ripeta la Procedura I per i quattro fori, utilizzando come "pavimento" solo il lato **liscio** della base. Per ogni foro, registri i valori di $x_0$ e $y_0$.
 
 ---
 
-Con i dati sperimentali raccolti ($x_{0i}$, $y_{0i}$, $\ell_i$, $L$, $M$, $m$), utilizzare l'equazione (3) per determinare il coefficiente di attrito statico $\mu_e$ tra scala e terra nei diversi casi (laterale liscio, lato aspro, arruola presa, arruola appesa), e rispondere alle domande nel libretto di risoluzione.
+Con i dati sperimentali raccolti ($x_{0i}$, $y_{0i}$, $\ell_i$, $L$, $M$, $m$), utilizzare l'equazione (3) per determinare il coefficiente di attrito statico $\mu_e$ tra la scala e il pavimento nei diversi casi (lato liscio, lato ruvido, rondella fissata, rondella appesa), e rispondere alle domande nel quaderno delle soluzioni.
 
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -229,4 +229,3 @@ Using the experimental data collected ($x_{0i}$, $y_{0i}$, $\ell_i$, $L$, $M$, $
 **Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1a3aTppkc43qq62IlA7nxMjoo06n5UPu7/view)
-

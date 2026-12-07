@@ -291,265 +291,83 @@ Pendenza della retta per F(x) = A+ Bx:
 
 **Diode**
 
-Experiments
-A2-1
-Italian (Italy)
-Other
-Part A: Determining the exponents (4.5 points)
-A.1 (1.5 pt)
-Table of the data
+Experiment A2-1 Italiano (Italy) Diode Part A: Determine the exponents (4.5 points)
+A.1 (1.5 pts)
+Data Table
 
-Experiments
-A2-2
-Italian (Italy)
-A.1 (c) The following points are added:
+Experiment A2-2 Italian (Italy)
+A.1 (cont.)
 
 γ=
 
 δγ=
 
-Experiments
-A2-3
-Italian (Italy)
-A.1 (c) The following points are added:
-The log-log graph is optional; you have to draw only one graph for this part.
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-2
-3
-4
-5
-6
-7
-8
-9
-10
-2
-3
-4
-5
-6
-7
-8
-9
-10
-1
-2
-3
-4
-5
-6
-7 8 9 10
-2
-3
-4
-5
-6
-7 8 9 10
-2
-3
-4
-5
-6
-7 8 9 10
+Experiment A2-3 Italian (Italy)
+A.1 (cont.)
+The log-log plot is optional; only one plot must be drawn for this part. 1 2 3 4 5 6 7 8 9 10 2 3 4 5 6 7 8 9 10 2 3 4 5 6 7 8 9 10 1 2 3 4 5 6 7 8 9 10 2 3 4 5 6 7 8 9 10 2 3 4 5 6 7 8 9 10
 
-Experiments
-A2-4
-Italian (Italy)
-A.2 (1.5 pt)
-Table of the data
+Experiment A2-4 Italian (Italy)
+A.2 (1.5 pts)
+Data Table
 
-Experiments
-A2-5
-Italian (Italy)
-A.2 (c) The following points are added:
+Experiment A2-5 Italian (Italy)
+A.2 (cont.)
 
 β=
 
 δβ=
 
-Experiments
-A2-6
-Italian (Italy)
-A.2 (c) The following points are added:
-The log-log graph is optional; you have to draw only one graph for this part.
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-2
-3
-4
-5
-6
-7
-8
-9
-10
-2
-3
-4
-5
-6
-7
-8
-9
-10
-1
-2
-3
-4
-5
-6
-7 8 9 10
-2
-3
-4
-5
-6
-7 8 9 10
-2
-3
-4
-5
-6
-7 8 9 10
+Experiment A2-6 Italian (Italy)
+A.2 (cont.)
+The log-log plot is optional; only one plot must be drawn for this part. 1 2 3 4 5 6 7 8 9 10 2 3 4 5 6 7 8 9 10 2 3 4 5 6 7 8 9 10 1 2 3 4 5 6 7 8 9 10 2 3 4 5 6 7 8 9 10 2 3 4 5 6 7 8 9 10
 
-Experiments
-A2-7
-Italian (Italy)
-A.3 (1.5 pt)
-Table of the data
+Experiment A2-7 Italian (Italy)
+A.3 (1.5 pts)
+Data Table
 
-Experiments
-A2-8
-Italian (Italy)
-A.3 (c) The following points are added:
+Experiment A2-8 Italian (Italy)
+A.3 (cont.)
 
 α=
 
 δα=
 
-Experiments
-A2-9
-Italian (Italy)
-A.3 (c) The following points are added:
-The log-log graph is optional; you have to draw only one graph for this part.
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-2
-3
-4
-5
-6
-7
-8
-9
-10
-2
-3
-4
-5
-6
-7
-8
-9
-10
-1
-2
-3
-4
-5
-6
-7 8 9 10
-2
-3
-4
-5
-6
-7 8 9 10
-2
-3
-4
-5
-6
-7 8 9 10
-Paragraph B: Find the G coefficient (1.0 points)
+Experiment A2-9 Italian (Italy)
+A.3 (cont.)
+The log-log plot is optional; only one plot must be drawn for this part. 1 2 3 4 5 6 7 8 9 10 2 3 4 5 6 7 8 9 10 2 3 4 5 6 7 8 9 10 1 2 3 4 5 6 7 8 9 10 2 3 4 5 6 7 8 9 10 2 3 4 5 6 7 8 9 10 Paret B: Find the G coefficient (1.0 point)
 
-Experiments
-A2-10
-Italian (Italy)
+Experiment A2-10 Italian (Italy)
 B.1 (1.0 pt)
 
 G(10) =
 
-δG(10) =
-Part C: Find the additive function F(2.5 points)
+δG(10) = Part C: Find the dimensionless function F (2.5 points)
 
-Experiments
-A2-11
-Italian (Italy)
+Experiment A2-11 Italian (Italy)
 C.1 (0.5 pt)
 
-In each of the following cases, use one of the symbols to identify the variation: $\uparrow aumenta$; $\downarrow$
-decreases;  does not change
+In each of the cases below, use one of the symbols to identify the change: $\uparrow aumenta$; $\downarrow$ decreases; ⟷no change
 
-When R sums up, F:
+When RC increases, F:
 
-When it RECAUNTS, F:
+When RE increases, F:
 
-When it raises, F:
+When L increases, F:
 
-When it comes up, F:
+When Vaumenta, F:
 C.2 (0.5 pt)
-The functions proposed for xin F(x) are shown in the table below; choose the best one:
+The functions proposed for xin F(x) are listed in the table below; choose the best one.
 
-Experiments
-A2-12
-Italian (Italy)
-The following information shall be provided:
-The following information shall be provided:
-RCRE
-LEV
-RC/RE
-RC/V
-RC/LE
-LE/V
+Experiment A2-12 Italian (Italy) RCLE RCV RCRE LEV RC/RE RC/V RC/LE LE/V
 
-Experiments
-A2-13
-Italian (Italy)
-C.3 (1.5 pt)
-Table of dates (if required):
+Experiment A2-13 Italian (Italy)
+C.3 (1.5 pts)
+Data Table (if necessary):
 
-Experiments
-A2-14
-Italian (Italy)
-C.3 (c) The following points are added:
+Experiment A2-14 Italian (Italy)
+C.3 (cont.)
 
-The slope of the straight line for F(x) = A+ Bx:
+Slope of the straight line for F(x) = A + Bx:
 
 **Topic:** [[Circuits]], [[Electrostatics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Error Propagation (metodo)|Error Propagation]]

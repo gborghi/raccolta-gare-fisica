@@ -72,29 +72,29 @@ Qualsiasi effetto di polarizzazione sia nella punta del bilanciere sia sulla sup
 
 <div class="qlang-split" data-lang="en"></div>
 
-### Field Scanning Microscope
+### Field Scanning Microscope (Atomic Scanning Probe Microscope)
 
-Field-scan microscopes (SPM) are powerful tools used in nano-science. In a SPM, a photorevelator receiving the reflected laser beam of light allows to describe the motion of a scalar, as shown in Fig. 3.1. The balance sheet can only move vertically and its vertical shift $z$ can be expressed, in terms of time $t$, by the equation
+Scanning probe microscopes (SPMs) are powerful instruments used in nanosciences. In an SPM, a photodetector that receives the reflected laser beam makes it possible to describe the motion of a cantilever, as shown in Fig. 3.1. The cantilever can move only in the vertical direction, and its vertical displacement $z$ can be expressed, as a function of time $t$, by the equation
 
 $$m\ddot{z} + b\dot{z} + kz = F(t), \quad (3.1)$$
 
-where $m$ is the mass of the balance sheet, $k$ the balance sheet spring constant, $b$ a small coefficient of attenuation such as $b \ll \sqrt{mk}$, and finally $F(t)$ the external driving thrust of the balance sheet produced by the piezoelectric tube.
+where $m$ is the mass of the bar, $k$ is the spring constant of the bar spring, $b$ is a small damping coefficient such that $b \ll \sqrt{mk}$, and finally $F(t)$ is the external guiding force on the bar produced by the piezoelectric tube.
 
 ---
 
-### Part A
+#### Part A
 
-**(a)** [1,5 points] When $F(t) = F_0 \cos(\omega t)$, the function $z(t)$ that satisfies Eq. (3.1) may be written as
+**(a)** [1.5 points] When $F(t) = F_0 \cos(\omega t)$, the function $z(t)$ that satisfies Eq. (3.1) can be written in the form
 
 $$z(t) = A\cos(\omega t - \varphi),$$
 
-where $A > 0$ and $0 \leq \varphi < \pi$. Find the expression of the width $A$ and the tangent $\tan\varphi$ in the function $m$, $b$, $k$, $\omega$ and $F_0$. Get $A$ and determine the $\varphi$ phase when the frequency is resonance $\omega_0 = \sqrt{k/m}$.
+where $A > 0$ and $0 \leq \varphi < \pi$. Find the expressions for the amplitude $A$ and the tangent $\tan\varphi$ in terms of $m$, $b$, $k$, $\omega$, and $F_0$. Obtain $A$ and determine the phase $\varphi$ when the frequency is the resonant frequency $\omega_0 = \sqrt{k/m}$.
 
-The lock-in amplifier shown in Fig. 3.1 multiplies an incoming signal with its own reference signal, $V_R \cos(\omega t)$, and then only releases the continuous component (dc) of the multiplied signal. If the input signal is $V_i \cos(\omega t + \theta_i)$, with $V_R$, $V_i$, $\omega$ and $\theta_i$ all positive constant dates, find the condition that $\omega$ ($> 0$) must satisfy so that a continuous output signal is never cancelled. How can the amplitude of the continuous output signal be expressed at the first frequency found?
+**(b)** [1 point] The lock-in amplifier shown in Fig. 3.1 multiplies an input signal by its own reference signal, $V_R \cos(\omega t)$, and then lets only the direct current (dc) component of the multiplied signal pass. If the input signal is expressed by $V_i \cos(\omega t + \theta_i)$, with $V_R$, $V_i$, $\omega$, and $\theta_i$ all given as positive constants, find the condition that $\omega$ ($> 0$) must satisfy so that a continuous output signal never becomes zero. How can the amplitude of the continuous output signal be expressed at the frequency found earlier?
 
-The input voltage of the lock-in $V_R \cos(\omega t)$ shall be $V_R \cos(\omega t + \psi)$. Applied to the piezoelectric tube, it drives the balancer with a force $F(t) = \alpha V_R \cos(\omega t + \psi)$. The photorevelator then converts the vertical shift of the balance sheet $z$ to a voltage $V_i = c_2 z$, where $\alpha$ and $c_2$ are constant. Find the continuous output signal amplitude expression when $\omega = \omega_0$.
+**(c)** [1.5 points] Passing through the phase shifter, the reference voltage of the lock-in $V_R \cos(\omega t)$ becomes $V_R \cos(\omega t + \psi)$. Applied to the piezoelectric tube, it drives the beam balance with a force $F(t) = \alpha V_R \cos(\omega t + \psi)$. Subsequently, the photodetector converts the vertical displacement $z$ of the beam balance into a voltage $V_i = c_2 z$, where $\alpha$ and $c_2$ are constants. Find the expression for the amplitude of the continuous output signal when $\omega = \omega_0$.
 
-**(d)** [2 points] A small change in the mass of the scalar $\delta m$ moves the resonance frequency by a quantity $\delta\omega_0$. The phase $\varphi$ corresponding to the original resonance frequency $\omega_0$ therefore varies from $\delta\varphi$. Find the mass change $\delta m$ corresponding to the phase change $\delta\varphi = 0{,}01°$, which is a typical resolution in phase measurements. The physical parameters of the balance sheet shall be:
+**(d)** [2 points] A small variation $\delta m$ in the mass of the barbell shifts the resonance frequency by an amount $\delta\omega_0$. Consequently, the phase $\varphi$ corresponding to the original resonance frequency $\omega_0$ changes by $\delta\varphi$. Find the mass variation $\delta m$ that corresponds to the phase variation $\delta\varphi = 0{,}01°$, which represents a typical resolution in phase measurements. The physical parameters of the barbell are:
 
 $$m = 1{,}0 \times 10^{-12}\ \text{kg}, \quad k = 1{,}0\ \text{N/m}, \quad Q = \frac{\sqrt{mk}}{b} = 1{,}0 \times 10^{3}.$$
 
@@ -102,21 +102,21 @@ Use the approximations $\delta\omega_0 \ll \omega_0$ and $b \ll \sqrt{mk}$ when 
 
 ---
 
-### Part B
+#### Part B
 
-From now on we consider the situation where some force generated by the sample, shown in Fig. 3.1, acts on the balance sheet in addition to the external guidance already discussed in Part A.
+From now on, we consider the situation in which some force generated by the specimen shown in Fig. 3.1 acts on the bar, in addition to the external guiding force already discussed in Part A.
 
-**(e)** [1,5 points] Assuming that this additional force $F_{\text{tip}}$ depends only on the distance $h$ between the balance sheet and the sample surface, a new balance sheet position, $h_0$ is obtained. For $h$ values close to $h_0$, we can write
+**(e)** [1.5 points] Assuming that this additional force $F_{\text{tip}}$ depends only on the distance $h$ between the beam and the surface of the specimen, there is a new equilibrium position of the beam, $h_0$. For values of $h$ close to $h_0$, we can write
 
 $$F_{\text{tip}}(h) \approx F_{\text{tip}}(h_0) + \left.\frac{dF_{\text{tip}}}{dh}\right|_{h_0}(h - h_0),$$
 
-where $\dfrac{dF_{\text{tip}}}{dh}\big|_{h_0}$ is constant to the change of $h$. Find the new resonance frequency $\omega_1$ as a function of $\omega_0$, $m$ and $\dfrac{dF_{\text{tip}}}{dh}\big|_{h_0}$.
+where $\dfrac{dF_{\text{tip}}}{dh}\big|_{h_0}$ is constant as $h$ varies. Find the new resonance frequency $\omega_1$ as a function of $\omega_0$, $m$, and $\dfrac{dF_{\text{tip}}}{dh}\big|_{h_0}$.
 
-**(f)** [2,5 points] While the surface scan is performed by moving the sample horizontally, the tip of the scalar with a charge $q$ encounters an electron with a charge $-e$, trapped (located in space) at a certain distance below the surface. During scanning around the electron, the maximum resonance frequency deviation $\Delta\omega_{\max}$ is much smaller than $\omega_0$. When the resonance frequency deviation is maximum, express the distance $d$ of the balance sheet from the trapped electron in terms of $q$, $e$, $k$, $\omega_0$, $\Delta\omega_{\max}$ and the Coulomb constant $k_e$. Calculate $d$ in nm ($1\ \text{nm} = 10^{-9}\ \text{m}$) in the case of $\Delta\omega_{\max} = 4{,}0\ \text{s}^{-1}$. The physical parameters of the balance sheet shall be:
+**(f)** [2.5 points] While surface scanning is being performed by moving the sample horizontally, the tip of the cantilever, which has a charge $q$, encounters an electron with a charge $-e$, trapped (localized in space) at a certain distance below the surface. During the scan around the electron, it is observed that the maximum deviation of the resonance frequency $\Delta\omega_{\max}$ is much smaller than $\omega_0$. When the deviation of the resonance frequency is maximum, express the distance $d$ between the cantilever and the trapped electron in terms of $q$, $e$, $k$, $\omega_0$, $\Delta\omega_{\max}$, and the Coulomb constant $k_e$. Calculate $d$ in nm ($1\ \text{nm} = 10^{-9}\ \text{m}$) in the case where $\Delta\omega_{\max} = 4{,}0\ \text{s}^{-1}$. The physical parameters of the cantilever are:
 
 $$m = 1{,}0 \times 10^{-12}\ \text{kg}, \quad k = 1{,}0\ \text{N/m}.$$
 
-Any polarization effect on both the tip of the scalar and the surface of the sample should be neglected. Note that $k_e = 9{,}0 \times 10^9\ \text{N}\cdot\text{m}^2/\text{C}^2$ and $e = 1{,}6 \times 10^{-19}\ \text{C}$.
+Any polarization effect, whether at the tip of the balance beam or on the surface of the sample, must be disregarded. Note that $k_e = 9{,}0 \times 10^9\ \text{N}\cdot\text{m}^2/\text{C}^2$ and $e = 1{,}6 \times 10^{-19}\ \text{C}$.
 
 **Topic:** [[Wave Optics]], [[Oscillations & Waves]], [[Circuits]]
 **Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]

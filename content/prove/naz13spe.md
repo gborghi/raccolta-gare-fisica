@@ -50,28 +50,15 @@ di appoggiare gli spilli sul bordo superiore degli angolari invece che nell’in
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question No. 1.
-The horizontalness of the strip can be checked with the square or the fixed paper meter segment
-vertical thickness, moving along the entire strip itself.
-The two coils are presented as two rings of unremarkable thickness: the thickness of the moving coil is
-between 1 and 2 mm and that of the fixed coil between 2 and 3 mm. The heights of the centers of the two coils are
-They're about half their thickness.
-The distance may be read directly on the paper meter segment near the two outline coils,
-By detecting the two points at half the thickness. It can also be obtained by measuring the area quotas
-the lower and upper parts of the two coils, read on the square or on the paper meter.
-By placing the fixed coil and the corners directly on the cardboard sheet, and the spindles in two U-shaped carvings, the
-The distance $d$ is $7 \pm 1$ mm.
-Instead, by placing the angles on 3 mm thicknesses, the maximum distance $10\pm1$ mm is obtained. Intermediate distances
-can be obtained by using the appropriate thicknesses, or under the corners, or under the fixed coil if chosen
-The brushes shall be mounted on the upper edge of the corners instead of the inside.
+Question No. 1. The horizontality of the strip can be checked with the small set square or with the paper measuring tape fixed to the vertical spacer, moved along the entire strip itself. The two reels appear as two rings with non-negligible thickness: the thickness of the movable reel is between 1 and 2 mm, and that of the fixed reel is between 2 and 3 mm. The heights of the "centers" of the two reels are respectively at half their thickness. The distance can be read directly on the paper measuring tape brought close to the two facing reels, by visually locating the two points at half the thickness. It can also be obtained by averaging the readings of the lower and upper surfaces of the two reels, taken on the small set square or on the paper measuring tape. By placing the fixed reel and the angle pieces directly on the cardboard sheet, and the pins in the two U-shaped notches, the distance $d$ is $7 \pm 1$ mm. By contrast, by placing the angle pieces on 3-mm spacers, the maximum distance of $10\pm1$ mm is obtained. Intermediate distances can be obtained by using the spacers appropriately, either under the angle pieces or under the fixed reel if the pins are placed on the upper edge of the angle pieces instead of in the notch.
 
 <!--fig:start-->
-**p.2**  Battery, ampere and coil circuit scheme
+**p.2** — Circuit diagram with battery, ammeter, and coils
 ![[_attachments/Naz13Spe/Naz13Spe_p2_f1.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-The test equipment shall be designed to be capable of performing the following:
+**p.3** — Photograph of the arrangement of the experimental setup
 ![[_attachments/Naz13Spe/Naz13Spe_p3_f2.png]]
 <!--fig:end-->
 
@@ -249,119 +236,14 @@ $1\ \text{cm}^2$: $m_1 = (3.39 \pm 0.03) \times 10^{-3}$ g.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem no. 2.
-In the procedures reported as examples, the preliminary operation is to cut out a square or a rectangle of aluminum foil, of known dimensions, and to fold it reducing it to a thin strip. In this way one can easily determine the position of its center of mass. The balance is used as a first-class lever.
-2.1.1
-A square of area $100 \pm 2\ \text{cm}^2$ is cut out of the aluminum foil. It is folded several times along the same side, in half and then in half again, etc., until a strip 10 cm long and about 0.5 cm wide is obtained.
-The staple serving as reference is placed with its center of mass on one of the two segments drawn on the balance. In a position symmetric with respect to the fulcrum, the aluminum strip is placed. Its weight prevails. A length of 1 cm at a time is cut off, corresponding to an area of $10\ \text{cm}^2$, until the weight of the strip is less than that of the staple. Pieces of foil of known area are then added until equilibrium is obtained.
-Table 2.1.1
-Mass of the staple arm
-Area $A$ arm
-Mass $m_1$ of $1\ \text{cm}^2$
-$\mu$ (g)
-$(\text{cm}^2)$ of foil (g)
-$(198 \pm 2) \times 10^{-3}$ a
-$57 \pm 2$ b
-$(3.5 \pm 0.2) \times 10^{-3}$
-$m_1$ is obtained from the equality: $m_1/1\ \text{cm}^2 = \mu/A$, obtained under the assumption that the two arms are equal.
-Assuming $a = b$ entails an error of about 2 %.
-Relative uncertainty on $m_1$: $2/100 + 2/198 + 2/57 = 0.065$; absolute uncertainty: $0.22 \times 10^{-3}$ g .
-2.1.2
-One can take into account the inequality of the two arms by swapping the position of the point and the aluminum sheet, in a kind of "double weighing." Equilibrium is regained with a different area of the sheet.
-Table 2.1.2
-Mass of the point arm
-Area $A$ arm
-Mass $m_1$ of $1\ \text{cm}^2$
-$\mu$ (g)
-$(\text{cm}^2)$ of sheet (g)
-$(198 \pm 2) \times 10^{-3}$ a
-$A_1 = 57 \pm 2$ b
-$(3.3 \pm 0.1) \times 10^{-3}$ b
-$A_2 = 63 \pm 2$ a
-From the two equalities
-$\mu a = (m_1/1\ \text{cm}^2) A_1 b$;
-$\mu b = (m_1/1\ \text{cm}^2)A_2 a$ multiplied member by member, one obtains $m_1/1\ \text{cm}^2 = \mu/\sqrt{A_1 A_2}$.
-Relative uncertainty on $m_1$: $2/198 + 1/2\,(2/57 + 2/63) = 0.0435$; absolute uncertainty: $0.14 \times 10^{-3}$ g .
-2.2.1
-A square aluminum sheet of area $A = 100 \pm 2\ \text{cm}^2$ is folded several times into a rectangular strip. At one end of the beam the point is placed "lying down" so that one of the two parallel sides of the
-"U" grazes its edge.
-— Pag. 1 —
-AIF – Olimpiadi di Fisica 2013
-Gara Nazionale – Prova Sper.: Soluzione – 11 Aprile 2013
-To balance the point, the aluminum strip is made to slide along the beam until equilibrium is found.
-The procedure is repeated by swapping the positions, relative to the fulcrum, of the point and the aluminum strip.
-Table 2.2.1; 2.2.2
-Mass of the point arm
-Area $A$ arm
-Mass $m_1$ of $1\ \text{cm}^2$
-$\mu$ (g)
-(cm)
-$(\text{cm}^2)$ (cm)
-of sheet (g)
-$(198 \pm 2) \times 10^{-3}$
-$b_1 = 11.75 \pm 0.05$
-$100 \pm 2$
-$a_1 = 6.75 \pm 0.05$
-$(3.4 \pm 0.1) \times 10^{-3}$ with (1)
-(procedure 2.2.1)
-$b_2 = 11.90 \pm 0.05$
-$a_2 = 6.90 \pm 0.05$
-$(3.4 \pm 0.1) \times 10^{-3}$ with (2)
-(procedure 2.2.2)
-By multiplying member by member the two equalities of the moments of the weights, one obtains the expression for $m_1$:
-$$m_1 = \frac{1}{100}\,\mu\,\sqrt{\frac{b_1 b_2}{a_1 a_2}} \qquad (1)$$
-Relative uncertainty on $m_1$: $2/100 + 2/198 + 1/2\,(0.05/11.75 + 0.05/11.90 + 0.05/6.75 + 0.05/6.90) = 0.04165$;
-absolute uncertainty: $0.14 \times 10^{-3}$ g.
-2.2.2
-If at the start there is a slight lack of horizontality of the yoke, the moment produced by the weight of the yoke itself must also be taken into account in the calculations. In fact, it represents a systematic error. By setting up the two equilibrium situations as in 2.2.1, working under the same zeroing conditions of the balance, the systematic error can be eliminated by subtracting the two equations describing the equilibrium condition member by member. In this way one obtains:
-$$m_1 = \frac{1}{100}\,\mu\,\frac{b_1 + b_2}{a_1 + a_2} \qquad (2)$$
-Relative uncertainty on $m_1$ :
-$2/100+2/198+(0.05+0.05)/(11.75+11.90)+(0.05+0.05)/(6.75+6.90) = 0.04165$;
-absolute uncertainty: $0.14 \times 10^{-3}$ g.
-2.3.1
-With the point placed 4 cm from the edge, equilibrium is sought using aluminum foil strips of known area $A$ folded into small strips and placed at different distances $x$ from the fulcrum. From the equality of the moments and from the proportionality between the mass of the aluminum foil and the area $A$, the direct proportionality between $x$ and $A^{-1}$ is obtained. From the graph of $x$ as a function of $A^{-1}$ one can calculate the slope $k = xA$ of the straight line that allows finding the mass $m_1$ of $1\ \text{cm}^2$ of the sheet.
-From $\mu b = m_1/(1\ \text{cm}^2)\,Ax$ one obtains: $\mu b = (m_1/1\ \text{cm}^2)\,k$ and therefore $(m_1/1\ \text{cm}^2) = \mu b/k$.
-Table 2.3.1
-Mass of the point
-Arm
-Area $A$
-Arm $x$
-Mass $m_1$ of $1\ \text{cm}^2$
-$\mu$ (g)
-(cm)
-$(\text{cm}^2)$ (cm)
-of sheet (g)
-$44 \pm 2$
-$11.3 \pm 0.1$
-$52 \pm 2$
-$9.3 \pm 0.1$
-$(198 \pm 2) \times 10^{-3}$
-$b = 8.40 \pm 0.05$
-$66 \pm 2$
-$7.5 \pm 0.1$
-$(3.4 \pm 0.2) \times 10^{-3}$
-$84 \pm 2$
-$5.8 \pm 0.1$
-$(3.4 \pm 0.1) \times 10^{-3}$
-$102 \pm 2$
-$4.9 \pm 0.1$
-$130 \pm 2$
-$3.8 \pm 0.1$
-— Pag. 2 —
-AIF – Olimpiadi di Fisica 2013
-Gara Nazionale – Prova Sper.: Soluzione – 11 Aprile 2013
-Grafico 1
-From the graph of the linear regression, $k = 492\ \text{cm}^3$ is obtained; if the sum of the percentage uncertainties on $x$ and on $A$ is associated with it, which is around 4%, the result is:
-Relative uncertainty on $m_1$: $2/198 + 0.05/8.40 + 0.04 = 0.056$;
-absolute uncertainty: $0.19 \times 10^{-3}$ g.
-From the mean half-dispersion of the values of $k$, which is around 2%, the result is:
-Relative uncertainty on $m_1$: $2/198 + 0.05/8.40 + 0.02 = 0.036$;
-absolute uncertainty: $0.12 \times 10^{-3}$ g.
-NOTE.
-The mass of a rectangle of aluminum foil with dimensions $29.0 \pm 0.1$ cm and $30.0 \pm 0.1$ cm, measured with an electronic balance, was found to be equal to $2.95 \pm 0.01$ g. From these measurements, assuming that the thickness is uniform, the mass $m_1$ of
-$1\ \text{cm}^2$ is obtained: $m_1 = (3.39 \pm 0.03) \times 10^{-3}$ g.
+Question No. 2. In the procedures given as examples, the preliminary operation is to cut out a square or a rectangle of aluminum foil with known dimensions and to fold it down to a thin strip. In this way, the position of its center of mass can be determined easily. The balance is used as a first-class lever. 2.1.1 A square of area $100 \pm 2\ \text{cm}^2$ is cut out of the aluminum foil. It is folded several times along the same side—in half and then again in half, and so on—until a strip 10 cm long and about 0.5 cm wide is obtained. The paperclip point serving as a reference is placed with its center of mass on one of the two line segments drawn on the balance. In a position symmetric with respect to the fulcrum, the aluminum strip is placed. The weight of this strip prevails. Pieces 1 cm long at a time, corresponding to an area of $10\ \text{cm}^2$, are cut off until the weight of the strip is less than that of the point. Small pieces of foil of known area are then added until equilibrium is achieved. Table 2.1.1 Mass of the point, arm; Area $A$, arm; Mass $m_1$ of $1\ \text{cm}^2$ $\mu$ (g); $(\text{cm}^2)$ of foil (g); $(198 \pm 2) \times 10^{-3}$ at $57 \pm 2$ b $(3.5 \pm 0.2) \times 10^{-3}$. $m_1$ is obtained from the equality: $m_1/1\ \text{cm}^2 = \mu/A$, obtained under the assumption that the two arms are equal. Assuming $a = b$ entails an error of about 2%. Relative uncertainty on $m_1$: $2/100 + 2/198 + 2/57 = 0.065$; absolute uncertainty: $0.22 \times 10^{-3}$ g. 2.1.2 The inequality of the two arms can be taken into account by swapping the positions of the point and the aluminum foil in a sort of “double weighing.” Equilibrium is re-established with a different area of the foil. Table 2.1.2 Mass of the point, arm; Area $A$, arm; Mass $m_1$ of $1\ \text{cm}^2$ $\mu$ (g); $(\text{cm}^2)$ of foil (g); $(198 \pm 2) \times 10^{-3}$ at $A_1 = 57 \pm 2$ b $(3.3 \pm 0.1) \times 10^{-3}$ b $A_2 = 63 \pm 2$ a. From the two equalities $\mu a = (m_1/1\ \text{cm}^2) A_1 b$; $\mu b = (m_1/1\ \text{cm}^2)A_2 a$, multiplied member by member, $m_1/1\ \text{cm}^2 = \mu/\sqrt{A_1 A_2}$ is obtained. Relative uncertainty on $m_1$: $2/198 + 1/2\,(2/57 + 2/63) = 0.0435$; absolute uncertainty: $0.14 \times 10^{-3}$ g. 2.2.1 A square sheet of aluminum foil of area $A = 100 \pm 2\ \text{cm}^2$ is folded several times into a rectangular strip. At one end of the beam, the point is placed “lying down” so that one of the two parallel sides of the “U” just grazes the edge of the beam. — Page 1 — AIF – Physics Olympiad 2013 National Competition – Experimental Test: Solution – 11 April 2013 To balance the point, the aluminum strip is slid along the beam until equilibrium is found. The procedure is repeated, swapping the positions of the point and the aluminum strip relative to the fulcrum. Table 2.2.1; 2.2.2 Mass of the point Arm Area $A$ Arm Mass $m_1$ of $1\ \text{cm}^2$ $\mu$ (g) (cm) $(\text{cm}^2)$ (cm) of sheet (g) $(198 \pm 2) \times 10^{-3}$ $b_1 = 11.75 \pm 0.05$ $100 \pm 2$ $a_1 = 6.75 \pm 0.05$ $(3.4 \pm 0.1) \times 10^{-3}$ with (1) (procedure 2.2.1) $b_2 = 11.90 \pm 0.05$ $a_2 = 6.90 \pm 0.05$ $(3.4 \pm 0.1) \times 10^{-3}$ with (2) (procedure 2.2.2) By multiplying the two weight-moment equations member by member, the expression for $m_1$ is obtained: $$m_1 = \frac{1}{100}\,\mu\,\sqrt{\frac{b_1 b_2}{a_1 a_2}} \qquad (1)$$ Relative uncertainty in $m_1$: $2/100 + 2/198 + 1/2\,(0.05/11.75 + 0.05/11.90 + 0.05/6.75 + 0.05/6.90) = 0.04165$; absolute uncertainty: $0.14 \times 10^{-3}$ g. 2.2.2 If, at the start, there is a slight lack of horizontality of the beam, the moment produced by the weight of the beam itself must also be taken into account in the calculations. In fact, this represents a systematic error. By realizing the two equilibrium situations as in 2.2.1, working under the same conditions of zeroing the balance, the systematic error can be eliminated by taking the member-by-member difference of the two equations describing the equilibrium condition. In this way, the following is obtained: $$m_1 = \frac{1}{100}\,\mu\,\frac{b_1 + b_2}{a_1 + a_2} \qquad (2)$$ Relative uncertainty in $m_1$: $2/100+2/198+(0.05+0.05)/(11.75+11.90)+(0.05+0.05)/(6.75+6.90) = 0.04165$; absolute uncertainty: $0.14 \times 10^{-3}$ g. 2.3.1 With the point placed 4 cm from the edge, equilibrium is sought using small aluminum foil pieces of known area $A$, folded into strips and placed at different distances $x$ from the fulcrum. From the equality of moments and from the proportionality between the mass of the aluminum foil and the area $A$, the direct proportionality between $x$ and $A^{-1}$ is obtained. From the graph of $x$ as a function of $A^{-1}$, the angular coefficient $k = xA$ of the straight line that makes it possible to find the mass $m_1$ of $1\ \text{cm}^2$ of the sheet can be calculated. From $\mu b = m_1/(1\ \text{cm}^2)\,Ax$, the following is obtained: $\mu b = (m_1/1\ \text{cm}^2)\,k$ and therefore $(m_1/1\ \text{cm}^2) = \mu b/k$. Table 2.3.1 Mass of the point Arm Area $A$ Arm $x$ Mass $m_1$ of $1\ \text{cm}^2$ $\mu$ (g) (cm) $(\text{cm}^2)$ (cm) of sheet (g) $44 \pm 2$ $11.3 \pm 0.1$ $52 \pm 2$ $9.3 \pm 0.1$ $(198 \pm 2) \times 10^{-3}$ $b = 8.40 \pm 0.05$ $66 \pm 2$ $7.5 \pm 0.1$ $(3.4 \pm 0.2) \times 10^{-3}$ $84 \pm 2$ $5.8 \pm 0.1$ $(3.4 \pm 0.1) \times 10^{-3}$ $102 \pm 2$ $4.9 \pm 0.1$ $130 \pm 2$ $3.8 \pm 0.1$ — Page 2 — AIF – Physics Olympiad 2013 National Competition – Trial Test: Solution – 11 April 2013 Graph 1 From the linear regression graph, $k = 492\ \text{cm}^3$ is obtained; if the sum of the percentage uncertainties in $x$ and $A$, which is around 4%, is associated with it, then: Relative uncertainty in $m_1$: $2/198 + 0.05/8.40 + 0.04 = 0.056$; absolute uncertainty: $0.19 \times 10^{-3}$ g. From the mean semi-range of the values of $k$, which is around 2%, the following is obtained: Relative uncertainty in $m_1$: $2/198 + 0.05/8.40 + 0.02 = 0.036$; absolute uncertainty: $0.12 \times 10^{-3}$ g. NOTE. The mass of a rectangular piece of aluminum foil measuring $29.0 \pm 0.1$ cm and $30.0 \pm 0.1$ cm, measured with an electronic balance, was found to be $2.95 \pm 0.01$ g. From these measurements, assuming the thickness is uniform, the mass $m_1$ of $1\ \text{cm}^2$ is obtained: $m_1 = (3.39 \pm 0.03) \times 10^{-3}$ g.
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Citf2EfE8sOWP6CpYR9R-EHf14KXXwcU/view)
+**Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Error Propagation (metodo)|Error Propagation]], [[Graph Linearization (metodo)|Graph Linearization]]
+**Competenze:** [[Error Propagation (competenza)|Error Propagation]], [[Graph Linearization (competenza)|Graph Linearization]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Lever (object)|Lever]]
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1N4XpLvHGTpLVCLxHlPl8WknIrY66GnEe/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Citf2EfE8sOWP6CpYR9R-EHf14KXXwcU/view)
 
 
 
@@ -502,114 +384,19 @@ a 8 % o 6 %.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question no. 3.
-To balance the repulsive force between the coils, the weight samples must be placed on the mark drawn at the center of the movable coil.
-The measurements shown in the table below were obtained with the coils placed at two different distances.
-In the first case, distance $d = 7 \pm 1$ mm, the fixed coil and the angle brackets are resting directly on the cardboard, and the pins are housed in the U-shaped notches of the two angle brackets. In the second case, distance $d = 10 \pm 1$ mm, the only difference is that the angle brackets are placed on 3 mm spacers. $n$ indicates the number of weight samples placed on the balance.
-N.B. the table below also shows the current measurements obtained with attractive force (see
-question 6).
-Table 3–6 (Values relating to questions 3 and 6)
-Distance between the coils $d = 7 \pm 1$ mm
-Distance between the coils $d = 10 \pm 1$ mm
-Current in
-Ratio $I^2/n$ in
-Current in
-Current in
-Ratio $I^2/n$ in
-Current in repulsion repulsion attraction repulsion repulsion attraction n
-$I \pm 0.01$ (A)
-$I^2/n$ $(\text{A}^2)$
-$I \pm 0.01$ (A)
-$I \pm 0.01$ (A)
-$I^2/n$ $(\text{A}^2)$
-$\pm0.01$ (A)
-0
-0.00
-0.00
-0.00
-0.00
-1
-0.17
-0.029
-0.18
-0.18
-0.032
-0.19
-2
-0.23
-0.026
-0.25
-0.25
-0.031
-0.27
-3
-0.28
-0.026
-0.28
-0.30
-0.030
-0.35
-4
-0.31
-0.024
-0.32
-0.36
-0.032
-0.40
-5
-0.36
-0.026
-0.36
-0.42
-0.035
-0.44
-6
-0.39
-0.025
-0.40
-0.45
-0.034
-0.48
-7
-0.44
-0.028
-0.46
-0.49
-0.034
-0.52
-8
-0.46
-0.026
-0.47
-0.53
-0.034
-0.56
-9
-0.48
-0.026
-0.50
-10
-0.50
-0.025
-0.52 see Note 1 see Note 2
-Note 1: Average ratio $k = I^2/n$ : $0.026\ \text{A}^2$ (from linear regression); $0.026\ \text{A}^2$ (from arithmetic mean).
-Note 2: Average ratio $k = I^2/n$ : $0.034\ \text{A}^2$ (from linear regression); $0.033\ \text{A}^2$ (from arithmetic mean).
-— p. 3 —
-AIF – Physics Olympiad 2013
-National Competition – Experimental Test: Solution – 11 April 2013
-Graph 2 shows the trend of $I^2$ as a function of $n$, for the distance of 7 mm.
-Graph 2
-The relationship between $I$ and $n$ is:
-$I^2 = 0.026\ \text{A}^2 n$, or $I = 0.16\ \text{A}\sqrt{n}$ if the distance between the coils is $d = 7 \pm 1$ mm
-$I^2 = 0.034\ \text{A}^2 n$, or $I = 0.18\ \text{A}\sqrt{n}$ if the distance between the coils is $d = 10 \pm 1$ mm
-The maximum half-dispersion of the values of the proportionality constants can be assumed equal to $\pm0.002\ \text{A}^2$, equal to 8 % or 6 %.
+Question No. 3. To balance the repulsive force between the coils, the weight samples must be placed on the mark drawn at the center of the movable coil. The measurements reported in the table below were obtained with the coils positioned at two different distances. In the first case, at a distance of $d = 7 \pm 1$ mm, the fixed coil and the angle brackets were placed directly on the cardboard, and the pins were seated in the U-shaped notches of the two angle brackets. In the second case, at a distance of $d = 10 \pm 1$ mm, the only difference was that the angle brackets were placed on top of 3-mm spacers. $n$ denotes the number of weight samples placed on the balance. N.B. The table below also reports the current measurements obtained with an attractive force (see Question 6). Table 3–6 (Values relating to Questions 3 and 6) Distance between coils $d = 7 \pm 1$ mm Distance between coils $d = 10 \pm 1$ mm Current in Repulsion Ratio $I^2/n$ in Current in Current in Ratio $I^2/n$ in Current in Repulsion Repulsion Attraction Repulsion Repulsion Attraction n $I \pm 0.01$ (A) $I^2/n$ $(\text{A}^2)$ $I \pm 0.01$ (A) $I \pm 0.01$ (A) $I^2/n$ $(\text{A}^2)$ $\pm0.01$ (A) 0 0.00 0.00 0.00 0.00 1 0.17 0.029 0.18 0.18 0.032 0.19 2 0.23 0.026 0.25 0.25 0.031 0.27 3 0.28 0.026 0.28 0.30 0.030 0.35 4 0.31 0.024 0.32 0.36 0.032 0.40 5 0.36 0.026 0.36 0.42 0.035 0.44 6 0.39 0.025 0.40 0.45 0.034 0.48 7 0.44 0.028 0.46 0.49 0.034 0.52 8 0.46 0.026 0.47 0.53 0.034 0.56 9 0.48 0.026 0.50 10 0.50 0.025 0.52 see Note 1 see Note 2 Note 1: Average ratio $k = I^2/n$ : $0.026\ \text{A}^2$ (from linear regression); $0.026\ \text{A}^2$ (from arithmetic mean). Note 2: Average ratio $k = I^2/n$ : $0.034\ \text{A}^2$ (from linear regression); $0.033\ \text{A}^2$ (from arithmetic mean). — Page 3 — AIF – Physics Olympiad 2013 National Competition – Trial Test: Solution – 11 April 2013 Graph 2 shows the variation of $I^2$ as a function of $n$, for a distance of 7 mm. Graph 2 The relationship between $I$ and $n$ is: $I^2 = 0.026\ \text{A}^2 n$, or $I = 0.16\ \text{A}\sqrt{n}$ if the distance between the coils is $d = 7 \pm 1$ mm $I^2 = 0.034\ \text{A}^2 n$, or $I = 0.18\ \text{A}\sqrt{n}$ if the distance between the coils is $d = 10 \pm 1$ mm The maximum semi-spread of the values of the proportionality constants can be taken as equal to $\pm0.002\ \text{A}^2$, which is 8% or 6%.
 
 <!--fig:start-->
 **p.7** — Graph 1: x as a function of 1/A
 ![[_attachments/Naz13Spe/Naz13Spe_p7_f3.png]]
 <!--fig:end-->
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Citf2EfE8sOWP6CpYR9R-EHf14KXXwcU/view)
+**Topic:** [[Magnetism]], [[Electromagnetism]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Coil (object)|Coil]]
+**Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1N4XpLvHGTpLVCLxHlPl8WknIrY66GnEe/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Citf2EfE8sOWP6CpYR9R-EHf14KXXwcU/view)
 
 
 
@@ -673,47 +460,10 @@ $1.85 \times 10^{-3}$
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question No. 4.
-The electrodynamic strength $\vec{F}$ is equal to the total weight of the aluminium sheets needed for
-The balance is obtained
-$F = 2m_1 g\, n$, where $g$ is the gravitational acceleration. Poiche ́ $n = I^2/k$, si ottiene
-$$F = \frac{2m_1 g}{k}\,I^2 \qquad (3)$$
-The distance $d = 7$ mm is
-$F = (2 \cdot 3.39 \times 10^{-6}\ \text{kg} \cdot 9.81\ \text{m}\,\text{s}^{-2})/(0.0258\ \text{A}^2)I^2$, where $F/I^2 = (2.6 \pm 0.3) \times 10^{-3}\ \text{N/A}^2$.
-The distance $d = 10$ mm is
-$F = (2 \cdot 3.39 \times 10^{-6}\ \text{kg} \cdot 9.81\ \text{m}\,\text{s}^{-2})/(0.0342\ \text{A}^2)I^2$, where $F/I^2 = (1.9 \pm 0.2) \times 10^{-3}\ \text{N/A}^2$.
-- I'll take that.
-The theoretical expression for the electrodynamic force intensity $\vec{F}$ can be obtained with some approximation.
-The two coils are parallel and straight.
-The approximation is the better the radius of the
-coil is greater than the distance.
-The magnetic field $B_1$ created by the current $I_1$ in the $N_1$ coil spindles at the distance $d$ is $B_1 = \mu_0 N_1 I_1/(2\pi d)$, where $\mu_0$
-is the magnetic permeability of the vacuum equal to that of the air. The current force $I_2$ in the $N_2$ coil of the mobile coil is
-$F = N_2 I_2 B_1 2\pi r$.
-Substituting the expression $B_1$, and since $I_1 = I_2 = I$ is obtained
-$$F = \mu_0\,\frac{N_1 N_2 r}{d}\,I^2 \qquad (4)$$
-In the case of test coils, $N_1 = 50$; $N_2 = 10$; $r = (2.95 \pm 0.05) \times 10^{-2}$ m; $\mu_0 = 4\pi \times 10^{-7}\ \text{N/A}^2$ With these data, the values are:
-Theoretical constants required in questions 3 and 4 which can be easily calculated using the formulas (3) and (4) are: Table of the table)
-Table 34 (Values for questions 3 and 4)
-d
-(mm)
-7.00
-8.00
-9.00
-10.00
-$I^2/n$ $(\text{A}^2)$
-$2.42 \times 10^{-2}$
-$2.76 \times 10^{-2}$
-$3.11 \times 10^{-2}$
-$3.45 \times 10^{-2}$
-$F/I^2$ $(\text{N/A}^2)$
-$2.65 \times 10^{-3}$
-$2.32 \times 10^{-3}$
-$2.06 \times 10^{-3}$
-$1.85 \times 10^{-3}$
+Question No. 4. By equating the magnitude of the electrodynamic force $\vec{F}$ to the total weight of the aluminum sheets required for equilibrium, one obtains $F = 2m_1 g\, n$, where $g$ is the acceleration due to gravity. Since $n = I^2/k$, one obtains $$F = \frac{2m_1 g}{k}\,I^2 \qquad (3)$$. At a distance of $d = 7$ mm, $F = (2 \cdot 3.39 \times 10^{-6}\ \text{kg} \cdot 9.81\ \text{m}\,\text{s}^{-2})/(0.0258\ \text{A}^2)I^2$ is obtained, from which $F/I^2 = (2.6 \pm 0.3) \times 10^{-3}\ \text{N/A}^2$. At a distance of $d = 10$ mm, $F = (2 \cdot 3.39 \times 10^{-6}\ \text{kg} \cdot 9.81\ \text{m}\,\text{s}^{-2})/(0.0342\ \text{A}^2)I^2$ is obtained, from which $F/I^2 = (1.9 \pm 0.2) \times 10^{-3}\ \text{N/A}^2$. NOTE. With a certain approximation, the theoretical expression for the magnitude of the electrodynamic force $\vec{F}$ can be derived by treating the two coils as two straight, parallel conductors. The better the approximation, the greater the coil radius relative to the distance. The magnetic field $B_1$ produced by the current $I_1$ in the $N_1$ turns of the fixed coil, at a distance $d$, is $B_1 = \mu_0 N_1 I_1/(2\pi d)$, where $\mu_0$ is the magnetic permeability of vacuum, equal to that of air. The force on the current $I_2$ in the $N_2$ turns of the moving coil is $F = N_2 I_2 B_1 2\pi r$. Substituting the expression for $B_1$, and since $I_1 = I_2 = I$, one obtains $$F = \mu_0\,\frac{N_1 N_2 r}{d}\,I^2 \qquad (4)$$. In the case of the coils used in the test, $N_1 = 50$; $N_2 = 10$; $r = (2.95 \pm 0.05) \times 10^{-2}$ m; $\mu_0 = 4\pi \times 10^{-7}\ \text{N/A}^2$. With these data, the theoretical values of the constants required in Questions 3 and 4, which can be easily calculated using formulas (3) and (4), are as follows (see table): Table 3–4 (Values relating to Questions 3 and 4) d (mm) 7.00 8.00 9.00 10.00 $I^2/n$ $(\text{A}^2)$ $2.42 \times 10^{-2}$ $2.76 \times 10^{-2}$ $3.11 \times 10^{-2}$ $3.45 \times 10^{-2}$ $F/I^2$ $(\text{N/A}^2)$ $2.65 \times 10^{-3}$ $2.32 \times 10^{-3}$ $2.06 \times 10^{-3}$ $1.85 \times 10^{-3}$
 
 <!--fig:start-->
-**p.8** — Grafico 2: I quadro in funzione di n
+**p.8** — Chart 2: I as a function of n
 ![[_attachments/Naz13Spe/Naz13Spe_p8_f4.png]]
 <!--fig:end-->
 
@@ -758,19 +508,10 @@ Gara Nazionale – Prova Sper.: Soluzione – 11 Aprile 2013
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question No. 5.
-For the force to be attractive, the current must be the same in both coils.
-The current in the fixed coil can be reversed by switching the connection between the two conductors, battery and angular
-(as shown in the figure below on the left). You can also leave the links as they are and turn the coil
-fixed on a cardboard basis (see. Figure on the right).
-It is more machinably reversed in the current in the moving coil, switching the connection to the two coil angles
-fixed and re-restored.
- Pag. 4 —
-AIF  Physics Olympics 2013
-National competition  Test Hope.: Solution  11 April 2013
+Question No. 5. For the force to be attractive, the current must flow in the same direction in both coils. The current in the fixed coil can be reversed by swapping the connections of the two leads—to the battery and to the angular terminals (as in the figure on the left below). Alternatively, the connections can be left as they are and the fixed coil can be flipped over on the cardboard base (see the figure on the right). Reversing the current in the moving coil by swapping the connections to the two angular terminals of the fixed coil and the rheostat is more cumbersome. — Page 4 — AIF – Physics Olympiad 2013 National Competition – Trial Test: Solution – 11 April 2013
 
 <!--fig:start-->
-The following is the list of the types of electricity generated by the electricity generated by the electricity generated by the electricity generated by the electricity generated by the electricity generated by the electricity generated by the electricity generated by the electricity generated by the electricity generated by the electricity generated by the electricity generated by the electricity generated by the electricity generated by the electricity generated by the electricity generated by the electricity generated by the electricity generated by the electricity generated by the electricity generated by the electricity generated by the electricity generated by the electricity generated by the electricity generated by the electricity generated by the electricity generated electricity generated by the electricity generated electricity generated by the electricity generated electricity generated by electricity generated by electricity.
+**p.9** — Current inversion schemes for attractive force
 ![[_attachments/Naz13Spe/Naz13Spe_p9_f5.png]]
 <!--fig:end-->
 
@@ -848,23 +589,7 @@ la bilancia a mettersi orizzontale.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question No. 7.
-The difficulty arises from the fact that the electrodynamic force increases as the distance between the two coils decreases.
-For deviations from the horizontal equilibrium position, in a normal balance, the sum of the moments of the
-Two side weights is always zero, while the moment of the weight of the yoke $\vec{M}_g \neq 0$ counters the deviation until
-I'm gonna have to get it back to the horizontal after a few swings.
-In our case, with the same deviations, the sum of the two lateral moments is nothing, because the force is the same as the force of the other two sides.
-electrodynamics is a decreasing function of distance. If the moving coil is lifted, the force moment $\vec{M}_e$
-The electrodynamic attractiveness, which would tend to bring it down, decreases by a quantity $\Delta\vec{M}_e$. On the contrary, if
-the moving coil decreases, the momentum $\vec{M}_e$ which tends to lower it even more increases by $\Delta\vec{M}'_e$. Se il
-The time of play prevails on $\left|\Delta\vec{M}_e\right|$ or $\left|\Delta\vec{M}'_e\right|$ the balance returns to horizontal equilibrium, otherwise it is shifted
-More and more.
-The horizontal position of the balance is still stable but in an increasingly small circle at hand
-As the current grows, because the electrodynamic force grows as the current grows, and so they grow.
-also the changes in its timing $\left|\Delta\vec{M}_e\right|$ or $\left|\Delta\vec{M}'_e\right|$.
-The balance can be achieved without special care even in attraction, with one, two or not more
-three aluminium sheets on the balance sheet. You just have to act gently, for example with your finger, to help
-The balance should be horizontal.
+Question No. 7. The difficulty arises from the fact that the electrodynamic force increases as the distance between the two coils decreases. For deviations from the horizontal equilibrium position, in a "normal" balance the sum of the moments of the two side weights is always zero, whereas the moment of the weight of the beam $\vec{M}_g \neq 0$ opposes the deviation until, after a few oscillations, the beam returns to the horizontal. In our case, for the same deviations, the sum of the two side moments is no longer zero, since the electrodynamic force is a decreasing function of the distance. If the moving coil rises, the moment $\vec{M}_e$ of the attractive electrodynamic force, which would tend to bring it back down, decreases by an amount $\Delta\vec{M}_e$. Conversely, if the moving coil lowers, the moment $\vec{M}_e$ that tends to lower it even further increases by $\Delta\vec{M}'_e$. If the moment of the beam prevails over $\left|\Delta\vec{M}_e\right|$ or $\left|\Delta\vec{M}'_e\right|$, the balance returns to the horizontal equilibrium position; otherwise, it deviates from it increasingly. The horizontal position of the balance is still a stable equilibrium position, but within an ever smaller neighbourhood as the current increases, since the electrodynamic force increases as the current increases and therefore the variations in its moment $\left|\Delta\vec{M}_e\right|$ or $\left|\Delta\vec{M}'_e\right|$ also increase. Equilibrium can be achieved without any special measures even in attraction, with one, two, or at most three small aluminum foil pieces on the balance. One only needs to act gently, for example with a finger, to "help" the balance become horizontal.
 
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]], [[Magnetism]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -908,13 +633,11 @@ NOTA BENE
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem no. 8.
-The measurements reported in Table 3–6 (columns 4a and 7a) on p. 3 were obtained with the following method.
-The yoke, loaded with the aluminum sheets, is arranged so that, with zero current, it is horizontal and in slight contact with some spacers placed under it, on the side opposite to that of the coils.
-The current intensity is slowly increased until the yoke begins to lower on the side of the coils, and the current value is read on the ammeter. With this method the current read has a small error in excess. It can be noted in Table 3–6 on p. 3 that the current values in attraction generally exceed the corresponding ones in repulsion. The spacers can also be arranged under the yoke, inside the fixed coil, so that the yoke is horizontal. This must then be loaded with the aluminum sheets. It is prevented with a finger from rising, and the current is slowly increased until it remains in a horizontal position even without the "help" of the finger. The current is then decreased until it begins to detach from the spacer. With this method, more cumbersome than the previous one, the current read has an error in defect.
-Material prepared by the Group
-NOTE WELL
-This material may be used, reproduced, distributed, communicated to the public under the following two conditions: cite the source; do not use the material, even partially, for commercial purposes.
-— p. 5 —
+Question No. 8. The measurements given in Table 3–6 (columns 4a and 7a) on page 3 were obtained using the following method. The arm, loaded with the aluminum foil strips, is positioned so that, with zero current, it is horizontal and in slight contact with some spacers placed beneath it on the side opposite the coils. The current intensity is increased slowly until the arm begins to lower on the coil side, and the current value is read on the ammeter. With this method, the current reading has a small positive error. It can be noted in Table 3–6 on page 3 that, in attraction, the current values generally exceed the corresponding values in repulsion. The spacers can also be placed under the arm, inside the fixed coil, so that the arm is horizontal. The arm is then loaded with the aluminum foil strips. The arm is prevented from rising by a finger, and the current is increased slowly until the arm remains in the horizontal position even without the "aid" of the finger. The current is then decreased until the arm begins to lift off the spacer. With this method, which is more cumbersome than the previous one, the current reading has a negative error. Material prepared by the NOTA BENE Group. This material may be used, reproduced, distributed, and communicated to the public under the following two conditions: citing the source; not using the material, even partially, for commercial purposes. — Page 5 —
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Citf2EfE8sOWP6CpYR9R-EHf14KXXwcU/view)
+**Topic:** [[Magnetism]], [[Newtonian Mechanics]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]], [[Error Propagation (metodo)|Error Propagation]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Coil (object)|Coil]]
+**Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1N4XpLvHGTpLVCLxHlPl8WknIrY66GnEe/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Citf2EfE8sOWP6CpYR9R-EHf14KXXwcU/view)

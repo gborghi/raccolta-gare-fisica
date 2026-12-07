@@ -336,4 +336,8 @@ $\theta_L$
 ![[_attachments/T3-Question-paper-it/T3-Question-paper-it_p1_f1.png]]
 <!--fig:end-->
 
+**Topic:** [[Nuclear & Particle Physics]], [[Thermodynamics]], [[Conservation of Momentum]]
+**Metodi:** [[Mass-Energy Equivalence (metodo)|Mass-Energy Equivalence]], [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Nucleus (object)|Nucleus]], [[Atom (object)|Atom]]
 **Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/18dICVbI-7GWC9rT9SuXaOtmhv6Heorqm/view)

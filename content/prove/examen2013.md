@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2013 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Gravitazione e Astrofisica,object/satellite,object/planet"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2013 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Gravitazione e Astrofisica,object/satellite,object/planet,topic/gravitation,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -44,21 +44,17 @@ Tierra, $M_T = 5{,}98\cdot10^{24}\ \text{kg}$; Radio de la Tierra, $R_T = 6{,}37
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 1 .
+Problema 1:
 
-Un satellite di massa m ruota attorno alla Terra descrivendo un'orbita circolare a
-un'altitudine di $2\cdot10^4$ km sulla superficie.
+Un satellite di massa m orbita attorno alla Terra descrivendo un'orbita circolare a un'altezza di $2\cdot10^4$ km sopra la sua superficie.
 
 a) Determina la velocità orbitale del satellite attorno alla
 Terra.
 
-b) Supponiamo che la velocità del satellite si annulli improvvisamente e
-In un istante, questo si lancia sulla Terra. Calcola
-la velocità con cui il satellite raggiungerebbe la superficie della Terra
-- Sì, è lei stessa. Considerate disprezioso il ruggine dell'aria.
+b) Si supponga che la velocità del satellite venga annullata improvvisamente e
+Istantaneamente, e questo inizia a cadere sulla Terra. Calcoli la velocità con cui il satellite raggiungerebbe la superficie terrestre. Si consideri trascurabile l'attrito dell'aria.
 
-Dati: costante di gravità universale, $G = 6{,}67\cdot10^{-11}\ \text{N m}^2\text{ kg}^{-2}$; massa della
-Tierra, $M_T = 5{,}98\cdot10^{24}\ \text{kg}$; Radio de la Tierra, $R_T = 6{,}37\cdot10^6\ \text{m}$
+Dati: Costante di gravitazione universale, $G = 6{,}67\cdot10^{-11}\ \text{N m}^2\text{ kg}^{-2}$; Massa della Terra, $M_T = 5{,}98\cdot10^{24}\ \text{kg}$; Raggio della Terra, $R_T = 6{,}37\cdot10^6\ \text{m}$
 
 **Topic:** [[Gravitation]], [[Conservation of Energy]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Kepler's Laws (metodo)|Kepler's Laws]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -68,21 +64,17 @@ Tierra, $M_T = 5{,}98\cdot10^{24}\ \text{kg}$; Radio de la Tierra, $R_T = 6{,}37
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem number one:
+Problem 1:
 
-A m-mass satellite orbits the Earth describing a circular orbit to
-a height of $2\cdot10^4$ km above its surface.
+A satellite of mass m orbits the Earth in a circular orbit at an altitude of $2\cdot10^4$ km above its surface.
 
-(a) Determine the satellite's orbital speed around the
+a) Determine the orbital velocity of the satellite around the
 Earth.
 
-(b) Suppose the speed of the satellite suddenly cancels, and
-instantly and this one starts falling on the Earth. Calculate
-The speed at which the satellite would reach the surface of the Earth
-I'm not. Consider the air gnawing despicable.
+b) Suppose that the satellite's velocity suddenly becomes zero and
+Instantly, and it begins to fall toward Earth. Calculate the speed at which the satellite would reach the Earth's surface. Assume air friction to be negligible.
 
-Data: Universal Gravity Constant, $G = 6{,}67\cdot10^{-11}\ \text{N m}^2\text{ kg}^{-2}$; Mass of the
-Tierra, $M_T = 5{,}98\cdot10^{24}\ \text{kg}$; Radio de la Tierra, $R_T = 6{,}37\cdot10^6\ \text{m}$
+Data: Universal Gravitational Constant, $G = 6{,}67\cdot10^{-11}\ \text{N m}^2\text{ kg}^{-2}$; Mass of the Earth, $M_T = 5{,}98\cdot10^{24}\ \text{kg}$; Radius of the Earth, $R_T = 6{,}37\cdot10^6\ \text{m}$
 
 **Topic:** [[Gravitation]], [[Conservation of Energy]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Kepler's Laws (metodo)|Kepler's Laws]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -92,7 +84,7 @@ Tierra, $M_T = 5{,}98\cdot10^{24}\ \text{kg}$; Radio de la Tierra, $R_T = 6{,}37
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2013 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Gravitazione e Astrofisica,object/inclined-plane,object/wire"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2013 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Gravitazione e Astrofisica,object/inclined-plane,object/wire,topic/newtonian-mechanics,topic/oscillations-e-waves,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -214,108 +206,82 @@ ELECTRICIDAD Y MAGNETISMO
 
 Problema 2:
 
-Un corpo viene lanciato da una superficie orizzontale con una velocità iniziale $v_o$ e viene
-si ferma dopo aver percorso 20 metri. Poi viene lanciato lo stesso corpo con lo stesso
-velocità iniziale $v_o$ lungo un piano inclinato $60^\circ$ con la
-orizzontale e si ferma dopo aver percorso 6 m.
-Calcola la velocità iniziale $v_o$ con cui si lancia il corpo e il
-Coefficiente di rottura tra corpo e piano (lo stesso
-su entrambe le superfici)
+Un corpo viene lanciato da una superficie orizzontale con una velocità iniziale $v_o$ e si ferma dopo aver percorso 20 m. Successivamente, lo stesso corpo viene lanciato con la stessa velocità iniziale $v_o$ lungo un piano inclinato $60^\circ$ rispetto all'orizzontale e si ferma dopo aver percorso 6 m. Calcoli la velocità iniziale $v_o$ con cui il corpo viene lanciato e il coefficiente di attrito tra il corpo e il piano (lo stesso in entrambe le superfici).
 
-Data: Gravità $10\ \text{m/s}^2$
+Dato: Gravità $10\ \text{m/s}^2$
 
-DINAMICIA-GRAVITÀ
-XXIII Olimpiadi di Fisica in Spagna
-Fase locale. Cordoba, 18 febbraio 2013
+Dinamica-Gravità, XXIII Olimpiade Spagnola di Fisica, Fase locale. Cordova, 18 febbraio 2013
 
-Nome:
+Cognomi: Nome:
 
-L'esercizio delle domande
+ESERCIZIO SULLE QUESTIONI
 
 Questioni
 
-1. Ragiona se le seguenti affermazioni sono vere o false:
-a) Un oggetto di massa $m_1$ ha bisogno di una velocità di scarico terrestre doppia rispetto a quella che
-occorre un altro oggetto di massa $m_2 = m_1/2$.
-b) Occorre fare più lavoro per posizionare in una stessa orbita un satellite di massa
-$m_1$ che un altro satellite di massa $m_2 = m_1/2$, lanciato dalla superficie terrestre.
+1. Motiva se le seguenti affermazioni sono vere o false:
+a) Un oggetto di massa $m_1$ necessita di una velocità di fuga dalla Terra pari al doppio di quella che
+È necessario un altro oggetto di massa $m_2 = m_1/2$.
+b) Se è necessario svolgere ulteriori lavori per collocare in un'unica orbita un satellite di massa
+$m_1$ un altro satellite di massa $m_2 = m_1/2$, lanciati dalla superficie della Terra.
 
-2. Sapendo che l'accelerazione della gravità in un movimento di caduta libera
-La superficie della Luna è un sesto dell'accelerazione della gravità sulla superficie della Luna.
-La Terra e che il raggio della Luna è circa $0{,}27\ R_T$ (se $R_T$ il raggio è
-terrestre), calcule la relación entre las densidades medias de la Tierra y la Luna $\left(\dfrac{\rho_\text{Luna}}{\rho_\text{Tierra}}\right)$.
+2. Sapendo che l'accelerazione di gravità in un moto di caduta libera nella
+L'accelerazione di gravità sulla superficie della Luna è un sesto di quella sulla superficie della Terra, e il raggio della Luna è approssimativamente $0{,}27\ R_T$ (con $R_T$ che rappresenta il raggio terrestre); calcoli il rapporto tra le densità medie della Terra e della Luna $\left(\dfrac{\rho_\text{Luna}}{\rho_\text{Tierra}}\right)$.
 
-3. Esprimi in modo chiaro e conciso, basando il tuo ragionamento sulla legge di
-Newton, perché tutti i corpi cadono liberamente con la stessa accelerazione nelle
-le vicinanze della superficie terrestre, indipendentemente dalla loro massa, quando la
-La forza di peso che provoca tale caduta è determinata dalla massa.
+3. Spieghi in modo chiaro e conciso, basando il proprio ragionamento sulla legge di
+Newton, perché tutti i corpi cadono liberamente con la stessa accelerazione in prossimità della superficie terrestre, indipendentemente dalla loro massa, quando la forza peso che provoca tale caduta dipende invece dalla massa?
 
-DINAMICIA-GRAVITÀ
-XXIII Olimpiadi di Fisica in Spagna
-Fase locale. Cordoba, 18 febbraio 2013
+Dinamica-Gravità XXIII Olimpiade Spagnola di Fisica Fase locale. Cordova, 18 febbraio 2013
 
-Nome:
+Cognomi: Nome:
 
 Problema:
 
-I punti di una corda, tenuti per le sue estremità, vibrano in base all'equazione
-$\varphi(m) = 5\,\text{sen}(3\pi x)\cos(4\pi t)$, dove x viene
-dato in centimetri e t in secondi.
-a) È una specie di onda? In questo caso
-Indica il tipo di onda e come viene generata. Calcola
-l'equazione delle onde la cui sovrapposizione dà
-Il luogo di quell'onda.
-b) Calcolare la distanza tra due nodi
-consecutive, e tra un nodo e un ventre
-- In seguito.
+I punti di una corda, fissata alle estremità, vibrano secondo l'equazione $\varphi(m) = 5\,\text{sen}(3\pi x)\cos(4\pi t)$, dove x è espresso in centimetri e t in secondi.
+a) Si tratta di qualche tipo di onda? In tal caso
+Indichi il tipo di onda e il modo in cui essa viene generata. Calcoli l'equazione delle onde la cui sovrapposizione dà origine a tale onda.
+b) Calcoli la distanza tra due nodi
+consecutivi, e tra un nodo e un ventre consecutivi.
 c) Determina la velocità di una particella della corda nella posizione $x = 1{,}5$ cm
 quando $t = 9/8$ s.
 
-Domande:
+Questioni:
 
-1. Si ha un'onda sonora che si diffonde nell'aria. Se si riduce a metà il suo
-La frequenza di diffusione è la frequenza di diffusione, la frequenza di diffusione è la frequenza di diffusione, la frequenza di diffusione, la frequenza di diffusione, la frequenza di diffusione, la frequenza di diffusione, la frequenza di diffusione, la frequenza di diffusione, la frequenza di diffusione, la frequenza di diffusione, la frequenza di diffusione, la frequenza di diffusione, la frequenza di diffusione, la frequenza di diffusione, la frequenza di diffusione, la frequenza di diffusione, la frequenza di diffusione, la frequenza di diffusione, la frequenza di diffusione, la frequenza di diffusione, la frequenza di diffusione, la frequenza di diffusione, la frequenza di diffusione, la frequenza di diffusione, la frequenza di diffusione, la frequenza di diffusione, la
-d) l'ampiezza.
+1. Si ha un'onda sonora che si propaga nell'aria. Se si riduce della metà la sua
+Frequenza: spiega cosa succede con: a) il periodo; b) la velocità di propagazione; c) la lunghezza d'onda; d) l'ampiezza.
 
-2. Spiega la differenza tra onde longitudinali e transversali. Esponere un
-esempio di ognuna di esse.
+2. Spieghi la differenza tra onde longitudinali e trasversali. Esponga un
+Esempio di ciascuna di esse.
 
-Vibrazioni e onde
-XXIII Olimpiadi di Fisica in Spagna
-Fase locale. Cordoba, 18 febbraio 2013
+VIBRAZIONI E ONDE XXIII OLIMPIADE SPAGNOLA DI FISICA Fase locale. Cordova, 18 febbraio 2013
 
-Nome:
+Cognomi: Nome:
 
 Problema:
 
-Due fili di conduttori rettilini, molto lunghi e paralleli (A e B) con correnti $I_A = 5$ A
-e $I_B = 3$ Entrambi sono separati nello stesso senso da una distanza di $0{,}2$ m:
+Due fili conduttori rettilinei, molto lunghi e paralleli (A e B), percorsi da correnti di $I_A = 5$ A e $I_B = 3$ A, entrambe nella stessa direzione, sono separati da una distanza di $0{,}2$ m:
 
-a) Calcolare il campo magnetico al punto medio tra i due conduttori (D). Per
-La descrizione di un campo può essere utilizzata con un schema.
+a) Calcoli il campo magnetico nel punto medio tra i due conduttori (D). Per
+Per esprimere il carattere vettoriale di detto campo, si può avvalere di uno schema.
 
-b) Calcola la forza esercitata su un terzo conducente C parallelo a quelli precedenti, e che
-passa attraverso il punto D, di $0{,}5$ m di lunghezza e che attraversa un'intensità di
-corrente, $I_C = 2$ A, in senso diverso da quello dei conducenti precedenti.
+b) Calcoli la forza esercitata su un terzo conduttore C parallelo ai precedenti, e che
+Passa per il punto D, ha una lunghezza di $0{,}5$ m e attraverso di esso circola una intensità di corrente di $I_C = 2$ A in verso diverso da quello dei conduttori precedenti.
 
-Data: $\mu_0 = 4\pi\cdot10^{-7}\ \text{N}\cdot\text{A}^{-2}$
+Dato: $\mu_0 = 4\pi\cdot10^{-7}\ \text{N}\cdot\text{A}^{-2}$
 
-Domande:
+Questioni:
 
-1. Spiegate cosa è il concetto di potenziale elettrostatico in un punto. Haga
-Una rappresentazione del potenziale creato da un carico puntual positivo (asse di
-ordinati) rispetto alla distanza da tale carico (asse di abcissi), supponendo tale carico
-la fonte delle coordinate.
+1. Spieghi in cosa consiste il concetto di potenziale elettrostatico in un punto. Faccia
+Una rappresentazione del potenziale generato da una carica puntiforme positiva (asse delle ordinate) in funzione della distanza da tale carica (asse delle ascisse), supponendo che la carica si trovi nell'origine delle coordinate.
 
-2. Ragiona se le seguenti affermazioni sono vere o false:
+2. Motiva se le seguenti affermazioni sono vere o false:
 
 a) La forza elettromotrice indotta in una spira è proporzionale al flusso magnetico
-che la attraversino.
-b) Il flusso magnetico attraverso una spira collocata in una regione in cui esiste
-un campo magnetico può essere nulla.
-c) Un trasformatore elettrico non può essere utilizzato a corrente continua.
+che la attraversa.
+b) Il flusso magnetico attraverso una spira posta in una regione in cui esiste
+Un campo magnetico può essere nullo.
+c) Un trasformatore elettrico non può essere utilizzato con corrente continua.
 
-L'elettricità e il magnetismo
+ELETTRICITÀ E MAGNETISMO
 
 **Topic:** [[Newtonian Mechanics]], [[Oscillations & Waves]], [[Magnetism]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Biot-Savart Law (metodo)|Biot-Savart Law]], [[Superposition Principle (metodo)|Superposition Principle]]
@@ -327,73 +293,85 @@ L'elettricità e il magnetismo
 
 Problem 2:
 
-A body is launched along a horizontal surface with an initial velocity $v_o$ and comes to rest after traveling 20 m. Subsequently, the same body is launched with the same initial velocity $v_o$ along an inclined plane at an angle $60^\circ$ to the horizontal and comes to rest after traveling 6 m.
-Calculate the initial velocity $v_o$ with which the body is launched and the coefficient of friction between the body and the plane (the same in both surfaces).
+A body is launched from a horizontal surface with an initial velocity $v_o$ and comes to a stop after traveling 20 m. Next, the same body is launched with the same initial velocity $v_o$ along an inclined plane $60^\circ$ relative to the horizontal, and it comes to a stop after traveling 6 m. Calculate the initial velocity $v_o$ with which the body is launched and the coefficient of friction between the body and the plane (the same on both surfaces).
 
 Given: Gravity $10\ \text{m/s}^2$
 
-DYNAMICS-GRAVITY
-XXIII SPANISH PHYSICS OLYMPIAD
-Local Phase. Córdoba, February 18, 2013
+Dynamics-Gravity, 23rd Spanish Physics Olympiad, Local Round. Córdoba, 18 February 2013
 
-Last names: First name:
+Surnames: Given name:
 
-EXERCISE OF QUESTIONS
+QUESTION EXERCISE
 
-Questions
+Issues
 
-1. Determine whether the following statements are true or false:
-a) An object of mass $m_1$ requires a escape velocity from Earth that is twice as large as the escape velocity required by another object of mass $m_2 = m_1/2$.
-b) More work is needed to place a satellite of mass $m_1$ into the same orbit compared to another satellite of mass $m_2 = m_1/2$, both launched from Earth's surface.
+1. Give reasons whether the following statements are true or false:
+a) An object with mass $m_1$ requires an escape velocity from Earth that is twice that of
+It needs another object of mass $m_2 = m_1/2$.
+b) If it is necessary to do more work to place a satellite of mass into the same orbit
+$m_1$ that another satellite with mass $m_2 = m_1/2$, launched from the Earth's surface.
 
-2. Knowing that the acceleration due to gravity in free fall on the Moon’s surface is one-sixth of the acceleration due to gravity on Earth's surface, and that the Moon’s radius is approximately $0{,}27\ R_T$ (where $R_T$ is Earth's radius), calculate the ratio between the average densities of Earth and Moon $\left(\dfrac{\rho_\text{Luna}}{\rho_\text{Tierra}}\right)$.
+2. Knowing that the acceleration due to gravity in a free-fall motion at the
+The surface gravity of the Moon is one-sixth of the acceleration due to gravity at the Earth's surface, and the Moon's radius is approximately $0{,}27\ R_T$ (with $R_T$ being the Earth's radius); calculate the ratio between the mean densities of the Earth and the Moon $\left(\dfrac{\rho_\text{Luna}}{\rho_\text{Tierra}}\right)$.
 
-3. Explain in a clear and concise manner, based on Newton's laws, why all bodies fall freely with the same acceleration near Earth’s surface regardless of their mass, even though the gravitational force causing this fall does depend on mass.
+3. Explain in a clear and concise manner, basing your reasoning on the law of
+Newton, why do all bodies fall freely with the same acceleration near the Earth's surface, regardless of their mass, when the weight force that causes this fall does depend on mass?
 
-DYNAMICS-GRAVITY
-XXIII SPANISH PHYSICS OLYMPIAD
-Local Phase. Córdoba, February 18, 2013
+Dynamics-Gravity, 23rd Spanish Physics Olympiad, Local Round. Córdoba, 18 February 2013
 
-Last names: First name:
-
-Problem:
-
-The points along a string fixed at both ends vibrate according to the equation
-$\varphi(m) = 5\,\text{sen}(3\pi x)\cos(4\pi t)$, where x is given in centimeters and t in seconds.
-a) Is this a type of wave? If so, indicate the type of wave and how it is generated. Determine the equations of the two waves whose superposition produces this wave.
-b) Calculate the distance between two consecutive nodes, and between a node and the next antinode.
-c) Determine the velocity of a particle on the string at position $x = 1{,}5$ cm when $t = 9/8$ s.
-
-Questions:
-
-1. A sound wave propagates through air. If its frequency is halved, explain what happens to: a) the period; b) the propagation speed; c) the wavelength; d) the amplitude.
-
-2. Explain the difference between longitudinal and transverse waves. Provide one example of each.
-
-VIBRATIONS AND WAVES
-XXIII SPANISH PHYSICS OLYMPIAD
-Local Phase. Córdoba, February 18, 2013
-
-Last names: First name:
+Surnames: Given name:
 
 Problem:
 
-Two very long, straight, parallel conducting wires (A and B) carry currents of $I_A = 5$ A and $I_B = 3$ A, respectively, both in the same direction, and are separated by a distance of $0{,}2$ m:
+The points of a string fixed at its ends vibrate according to the equation $\varphi(m) = 5\,\text{sen}(3\pi x)\cos(4\pi t)$, where x is given in centimeters and t in seconds.
+a) Is it some kind of wave? In that case
+Indicate the type of wave and how it is generated. Calculate the equations of the waves whose superposition gives rise to that wave.
+b) Calculate the distance between two nodes
+consecutive, and between a node and a consecutive antinode.
+c) Determine the speed of a particle of the string at the position $x = 1{,}5$ cm.
+when $t = 9/8$ s.
 
-a) Calculate the magnetic field at the midpoint between the two conductors (D). To express the vector nature of this field, you may use a sketch.
+Issues:
 
-b) Calculate the force exerted on a third conductor C, parallel to the previous ones and passing through point D, of length $0{,}5$ m, carrying a current of $I_C = 2$ A in the opposite direction to that of the previous conductors.
+1. There is a sound wave propagating through the air. If its is reduced by half
+Frequency: explain what happens to: a) the period; b) the propagation speed; c) the wavelength; d) the amplitude.
+
+2. Explain the difference between longitudinal and transverse waves. Present a
+An example of each of them.
+
+VIBRATIONS AND WAVES, XXIII Spanish Physics Olympiad, Local Round. Córdoba, 18 February 2013
+
+Surnames: Given name:
+
+Problem:
+
+Two very long, straight, parallel conductors (A and B), carrying currents of $I_A = 5$ A and $I_B = 3$ A respectively, both in the same direction, are separated by a distance of $0{,}2$ m:
+
+a) Calculate the magnetic field at the midpoint between the two conductors (D). For
+To express the vector nature of said field, one may use a diagram.
+
+b) Calculate the force exerted on a third conductor C parallel to the preceding ones, and that
+It passes through point D, has a length of $0{,}5$ m, and carries a current of $I_C = 2$ A in a direction different from that of the preceding conductors.
 
 Given: $\mu_0 = 4\pi\cdot10^{-7}\ \text{N}\cdot\text{A}^{-2}$
 
-Questions:
+Issues:
 
-1. Explain what the concept of electrostatic potential at a point means. Draw a representation of the potential created by a positive point charge (on the y-axis) versus distance from this charge (on the x-axis), assuming the charge is located at the origin of coordinates.
+1. Explain what the concept of electrostatic potential at a point entails. Do
+A representation of the potential created by a positive point charge (ordinate axis) versus the distance from that charge (abscissa axis), assuming the charge is at the origin of coordinates.
 
-2. Reason whether the following statements are true or false:
+2. Explain whether the following statements are true or false:
 
-a) The induced electromotive force in a loop is proportional to the magnetic flux passing through it.
-b) The magnetic flux through a loop placed in a region with a magnetic field can be zero.
-c) An electric transformer cannot be used with direct current.
+a) The electromotive force induced in a loop is proportional to the magnetic flux.
+that crosses it.
+b) The magnetic flux through a loop placed in a region where there exists
+A magnetic field can be zero.
+c) An electrical transformer cannot be used with direct current.
 
 ELECTRICITY AND MAGNETISM
+
+**Topic:** [[Newtonian Mechanics]], [[Oscillations & Waves]], [[Magnetism]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Biot-Savart Law (metodo)|Biot-Savart Law]], [[Superposition Principle (metodo)|Superposition Principle]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Inclined Plane (object)|Inclined Plane]], [[Wire (object)|Wire]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1kK7rp0ZvkhsuZ3XmWyDFZDZVnSOqdcmP/view)

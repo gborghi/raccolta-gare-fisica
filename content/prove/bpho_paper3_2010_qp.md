@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="BPhO 2010 — Quesito 1" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/ball,object/rod"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="BPhO 2010 — Quesito 1" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/ball,object/rod,topic/newtonian-mechanics,topic/rigid-body-statics,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -43,19 +43,19 @@ Calculate the fastest speed it can hit the 'net' without the 'net' toppling over
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Q1(a)**  Problema di rovesciamento della rete nel tennis da tavolo
+**Q1(a)** — Problema del ribaltamento della rete da tennis da tavolo
 
-La figura 1.a.i mostra la vista laterale e la figura 1.a.ii la vista laterale di un nuovo tipo di rete da tavolo. È costituito da un sottile pezzo di legno sostenuto da due barre di piombo di 100 mm di lunghezza. Lo spessore della "rete" è di 5,0 mm, la larghezza delle barre è di 50,0 mm e lo spessore del piombo è di 3,0 mm. La rete è larga 1600 mm e alta 137 mm (visto di fine-tempo). Durante il gioco, una palla colpisce orizzontalmente la parte superiore della rete con il suo centro in linea con la parte superiore della "rete". Supponiamo che la palla non ruota quando colpisce la "rete". La massa di una palla da tennis da tavolo è $2.7 \times 10^{-3}$ kg. La palla rimbalza con il 20% della sua velocità di incidente.
+La Figura 1.a.i mostra la vista laterale e la Figura 1.a.ii la vista frontale di un nuovo tipo di rete da ping pong. Essa consiste in un sottile pezzo di legno sostenuto da due barre di piombo lunghe 100 mm. Lo spessore della "rete" è di 5,0 mm, la larghezza delle barre è di 50,0 mm e lo spessore del piombo è di 3,0 mm. La rete è larga 1600 mm e alta 137 mm (vista frontale). Durante il gioco, una palla colpisce orizzontalmente la parte superiore della rete, con il proprio centro allineato con la parte superiore della "rete". Si assuma che la palla non ruoti al momento dell'impatto con la "rete". La massa di una palla da ping pong è di $2.7 \times 10^{-3}$ kg. La palla rimbalza indietro con il 20% della propria velocità incidente.
 
-Calcolare la velocità più veloce che può colpire la 'rete' senza che la 'rete' si rovesci. Supponiamo che la "rete" e le barre non scivolino sulla superficie del tavolo.
+Calcola la velocità massima con cui può colpire la 'rete' senza farla rovesciare. Si assuma che la 'rete' e le sbarre non scivolino sulla superficie del tavolo.
 
 <!--fig:start-->
 ![[_attachments/BPhO_Paper3_2010_QP/BPhO_Paper3_2010_QP_p2_f1.png]]
-*Vista laterale della rete di tennis da tavolo *
+*Vista di profilo della rete da ping pong*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/BPhO_Paper3_2010_QP/BPhO_Paper3_2010_QP_p2_f2.png]]
-*Vista finale di rete di tennis da tavolo *
+*Vista frontale della rete da ping pong*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]], [[Rotational Dynamics]]
@@ -66,7 +66,7 @@ Calcolare la velocità più veloce che può colpire la 'rete' senza che la 'rete
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="BPhO 2010 — Quesito 2" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="BPhO 2010 — Quesito 2" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,topic/thermodynamics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -123,7 +123,7 @@ Qual è la condizione per l'inizio delle correnti di convezione?
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="BPhO 2010 — Quesito 3" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/cylinder,object/mirror"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="BPhO 2010 — Quesito 3" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/cylinder,object/mirror,topic/fluid-mechanics,topic/rotational-dynamics,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -176,7 +176,7 @@ Quali sono i vantaggi e gli svantaggi di questo tipo di specchio?
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="BPhO 2010 — Quesito 4" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/magnet,object/coil,object/pipe-tube"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="BPhO 2010 — Quesito 4" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/magnet,object/coil,object/pipe-tube,topic/electromagnetic-induction,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -198,7 +198,7 @@ What quantitative and qualitative information can you obtain from the display?
 **Topic:** [[Electromagnetic Induction]], [[Newtonian Mechanics]]
 **Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Lenz's Law (metodo)|Lenz's Law]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Magnet (object)|Magnet]], [[Coil (object)|Coil]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Magnet (object)|Magnet]], [[Coil (object)|Coil]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1dgL9Y_9PEw86jLXEVQJSdASKymZcb3J1/view)
 
 
@@ -220,12 +220,12 @@ Quali informazioni quantitative e qualitative potete ottenere dall'esposizione?
 **Topic:** [[Electromagnetic Induction]], [[Newtonian Mechanics]]
 **Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Lenz's Law (metodo)|Lenz's Law]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Magnet (object)|Magnet]], [[Coil (object)|Coil]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Magnet (object)|Magnet]], [[Coil (object)|Coil]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1dgL9Y_9PEw86jLXEVQJSdASKymZcb3J1/view)
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="BPhO 2010 — Quesito 5" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/diffraction-grating"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="BPhO 2010 — Quesito 5" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/diffraction-grating,topic/wave-optics,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -253,17 +253,17 @@ Find the effective reflection grating spacing and hence estimate the maximum num
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Q1(e)**  CD-ROM come griglia di diffrazione riflessiva
+**Q1(e)** — CD-ROM come reticolo di diffrazione per riflessione
 
-La figura 1.e mostra una foto di un incidente di fascio laser a 90° su un pezzo di CD-ROM. Il laser ha una lunghezza d'onda di 620 nm. Le linee blu puntate indicano le direzioni della luce laser riflessa che colpisce il foglio sulle lunghezza rosse mostrate nella foto.
+La Figura 1.e mostra una foto di un raggio laser incidente a 90° su un pezzo di CD-ROM. Il laser ha una lunghezza d'onda di 620 nm. Le linee blu tratteggiate indicano le direzioni della luce laser riflessa che colpisce la carta nei rettangoli rossi allungati mostrati nella foto.
 
-Trova l'intervallo effettivo di ripiego e quindi stima il numero massimo di bit (1 o 0) che potrebbero essere memorizzati sul CD-ROM.
+Determinare il passo effettivo della reticola di riflessione e, di conseguenza, stimare il numero massimo di bit (1 o 0) che potrebbero essere memorizzati sul CD-ROM.
 
-(Puoi prendere le misure dalla foto.)
+(Puoi effettuare delle misurazioni sulla foto.)
 
 <!--fig:start-->
 ![[_attachments/BPhO_Paper3_2010_QP/BPhO_Paper3_2010_QP_p4_f6.png]]
-*Riflettere laser sulla superficie del CD-ROM*
+*Raggio laser riflesso dalla superficie del CD-ROM*
 <!--fig:end-->
 
 **Topic:** [[Wave Optics]], [[Modern-Quantum Physics]]
@@ -274,7 +274,7 @@ Trova l'intervallo effettivo di ripiego e quindi stima il numero massimo di bit 
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="BPhO 2010 — Quesito 6" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/capacitor,object/inductor,object/coil,object/magnet"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="BPhO 2010 — Quesito 6" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/capacitor,object/inductor,object/coil,object/magnet,topic/circuits,topic/electromagnetism,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -303,19 +303,15 @@ Calculate the energy stored and the average power output if the circuit was brok
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Q1(f)**  Energia immagazzinata nei condensatori e negli induttori; elettromagnetico del LHC
+**Q1(f)** — Energia immagazzinata nei condensatori e negli induttori; elettromagnete dell'LHC
 
-Indicare che l'energia immagazzinata in un condensatore $C$ che immagazzina una carica $Q$ è
-$$U_C = \frac{1}{2}\frac{Q^2}{C} = \frac{1}{2}CV^2$$
-in cui $V$ è la differenza potenziale tra le piastre.
+Dimostrare che l'energia immagazzinata in un condensatore $C$ che immagazzina una carica $Q$ è $$U_C = \frac{1}{2}\frac{Q^2}{C} = \frac{1}{2}CV^2$$, dove $V$ è la differenza di potenziale tra le armature.
 
-Mostrare che l'energia immagazzinata in una bobina è
-$$U_L = \frac{1}{2}LI^2$$
-in cui $I$ è la corrente nella bobina e $L$ è l'inductanza.
+Dimostrare che l'energia immagazzinata in una bobina è $$U_L = \frac{1}{2}LI^2$$, dove $I$ è la corrente nella bobina e $L$ è l'induttanza.
 
-Trova l'energia immagazzinata nell'elettromagnetico del rilevatore CMS del Grande Collider ad Adroni. L'induttanza del grande magnete è $L = 14\ \text{H}$, la corrente normale è $19.5\ \text{kA}$, dando un campo magnetico di intensità a questa corrente di $4.0\ \text{T}$.
+Trova l'energia immagazzinata nell'elettromagnete del rivelatore CMS del Large Hadron Collider. L'induttanza del grande magnete è $L = 14\ \text{H}$, la corrente nominale è $19.5\ \text{kA}$, il che determina un'intensità del campo magnetico, a questa corrente, pari a $4.0\ \text{T}$.
 
-Calcolare l'energia immagazzinata e la potenza media di uscita se il circuito è rotto e la corrente ridotta a zero in 2 ms.
+Calcolare l'energia immagazzinata e la potenza media erogata se il circuito fosse stato aperto e la corrente fosse stata ridotta a zero in 2 ms.
 
 **Topic:** [[Circuits]], [[Electromagnetism]], [[Magnetism]]
 **Metodi:** [[Calculus-Integration (metodo)|Calculus-Integration]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -325,7 +321,7 @@ Calcolare l'energia immagazzinata e la potenza media di uscita se il circuito è
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="BPhO 2010 — Quesito 7" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/star,object/photon"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="BPhO 2010 — Quesito 7" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/star,object/photon,topic/gravitation,topic/geometric-optics,topic/special-relativity"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -363,27 +359,25 @@ Using a simple model, or otherwise, find the angular deflection of the light fro
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Q2(a)**  Lenti gravitazionali e la deflezione della luce da parte del Sole
+**Q2(a)** — Lente gravitazionale e deviazione della luce da parte del Sole
 
-Questa domanda riguarda la materia oscura fredda. La materia oscura fredda colpisce la materia ordinaria solo attraverso l'interazione gravitazionale. Svolterà la luce attraverso l'interazione gravitazionale.
+Questa domanda riguarda la materia oscura fredda. La materia oscura fredda influisce sulla materia ordinaria solo tramite l'interazione gravitazionale. Devierà la luce tramite l'interazione gravitazionale.
 
-Secondo la teoria generale della relatività, il campo gravitazionale del Sole altera l'indice di rifrazione efficace $n$ dello spazio esterno in modo che:
-$$n^2 - 1 = \frac{4a}{r}$$
-dove $a$ è una costante che, per il Sole, assume un valore di $1.48 \times 10^3\ \text{m}$ e $r$ è la distanza al centro del Sole.
+Secondo la teoria della relatività generale, il campo gravitazionale del Sole modifica l'indice di rifrazione effettivo $n$ dello spazio esterno in modo che: $$n^2 - 1 = \frac{4a}{r}$$, dove $a$ è una costante che, per il Sole, assume il valore $1.48 \times 10^3\ \text{m}$, e $r$ è la distanza dal centro del Sole.
 
-Trova il valore dell'indice di rifrazione efficace $n$ vicino alla superficie del Sole.
+Trova il valore dell'indice di rifrazione effettivo $n$ vicino alla superficie del Sole.
 
-Usando un modello semplice, o altrimenti, trovare la deviazione angolare della luce da una stella lontana mentre passa molto vicino al Sole. Disegna un diagramma chiaro del tuo modello.
+Utilizzando un modello semplice o altri metodi, determina la deviazione angolare della luce di una stella distante quando passa molto vicino al Sole. Disegna uno schema chiaro del tuo modello.
 
-(La figura 2.1.a.1 mostra il Sole con l'ambiente circostante ombrato, illustrando l'indice di rifrazione efficace in aumento $n$ a mano a mano che la distanza dal centro del Sole diminuisce. La figura 2.1.a.2 mostra una fotografia scattata durante l'eclissi solare del 1919.)
+(La Figura 2.1.a.1 mostra il Sole con lo spazio circostante ombreggiato, a illustrazione dell'aumento dell'indice di rifrazione efficace $n$ all' diminuire della distanza dal centro del Sole. La Figura 2.1.a.2 mostra una fotografia scattata durante l'eclissi solare del 1919.)
 
 <!--fig:start-->
 ![[_attachments/BPhO_Paper3_2010_QP/BPhO_Paper3_2010_QP_p5_f7.png]]
-*Diagramma di deflezione della luce vicino al Sole*
+*Diagramma della deviazione della luce vicino al Sole*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/BPhO_Paper3_2010_QP/BPhO_Paper3_2010_QP_p5_f8.png]]
-*1919 fotografia di eclissi solare che mostra le posizioni delle stelle*
+*Fotografia dell'eclissi solare del 1919 che mostra le posizioni delle stelle*
 <!--fig:end-->
 
 **Topic:** [[Gravitation]], [[Geometric Optics]], [[Special Relativity]]
@@ -394,7 +388,7 @@ Usando un modello semplice, o altrimenti, trovare la deviazione angolare della l
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="BPhO 2010 — Quesito 8" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/conducting-sphere"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="BPhO 2010 — Quesito 8" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/conducting-sphere,topic/electrostatics,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -426,21 +420,19 @@ Figure 2.b.2 shows an uncharged massive spherical shell. Show that the gravitati
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Q2(b)**  Analogia della legge di Gauss: teoremi della conchiglia elettrica e gravitazionale
+**Q2(b)** — Analogia con la legge di Gauss: teoremi delle gusce elettrico e gravitazionale
 
-La figura 2.b.1 mostra una sfera metallica vuota carica positivamente. Le linee di campo elettrico sono collegate a cariche negative che sono lontane. Indicare che se il campo elettrico $E$ da una carica molto piccola $q$ è dato da
-$$E = \frac{q}{4\pi r^2 \varepsilon_0}$$
-se $\varepsilon_0$ è la costante dielettrica dello spazio libero, il campo elettrico all'interno della sfera è zero.
+La Figura 2.b.1 mostra una sfera metallica cava caricata positivamente. Le linee del campo elettrico sono collegate a cariche negative molto distanti. Dimostrare che, se il campo elettrico $E$ dovuto a una carica molto piccola $q$ è dato da $$E = \frac{q}{4\pi r^2 \varepsilon_0}$$, dove $\varepsilon_0$ è la costante dielettrica del vuoto, allora il campo elettrico all'interno della sfera è nullo.
 
-La figura 2.b.2 mostra un guscio sferico massiccio non caricato. Mostrare che il campo gravitazionale all'interno della sfera a causa della conchiglia massiccia uniforme è anche zero.
+La Figura 2.b.2 mostra una guscio sferico massiccio non carico. Dimostrare che anche il campo gravitazionale all'interno della sfera, dovuto al guscio massiccio uniforme, è nullo.
 
 <!--fig:start-->
 ![[_attachments/BPhO_Paper3_2010_QP/BPhO_Paper3_2010_QP_p6_f9.png]]
-*Sfera vuota carica con linee di campo*
+*Sfera cava carica con linee di campo*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/BPhO_Paper3_2010_QP/BPhO_Paper3_2010_QP_p6_f10.png]]
-*Massa conchiglia sferica non carica*
+*Guscio sferico massiccio e non carico*
 <!--fig:end-->
 
 **Topic:** [[Electrostatics]], [[Gravitation]]
@@ -451,7 +443,7 @@ La figura 2.b.2 mostra un guscio sferico massiccio non caricato. Mostrare che il
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="BPhO 2010 — Quesito 9" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/planet,object/star"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="BPhO 2010 — Quesito 9" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/planet,object/star,topic/gravitation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -486,7 +478,7 @@ Dati: $M_\text{Sun} = 1.99 \times 10^{30}\ \text{kg}$, $R_\text{ES} = 1.50 \time
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="BPhO 2010 — Quesito 10" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/star,object/disk"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="BPhO 2010 — Quesito 10" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/star,object/disk,topic/astrophysics,topic/gravitation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -520,23 +512,21 @@ Is your formula consistent with Figure 2.1.e.1 (the rotation curve of a typical 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Q2(d)**  Corve di rotazione delle galassie e materia oscura
+**Q2(d)** — Curve di rotazione delle galassie e materia oscura
 
-Per eseguire un'analisi matematica della distribuzione delle stelle e della loro velocità angolare in una galassia è opportuno fare un modello matematico semplice della galassia. Il modello consiste in un sottile disco di stelle (Figura 2.d.1.b), dove la densità delle stelle è praticamente costante nell'area centrale. Al di fuori dell'area centrale la massa delle stelle per unità di volume è data da
-$$\rho(r) = \frac{k}{r}$$
-dove $k$ è una costante e $r$ è la distanza dal centro galattico.
+Per effettuare un'analisi matematica della distribuzione delle stelle e della loro velocità angolare in una galassia, è opportuno costruire un semplice modello matematico della galassia. Il modello consiste in un disco sottile di stelle (Figura 2.d.1.b), in cui la densità delle stelle è approssimativamente costante nella regione centrale. All'esterno della regione centrale, la massa di stelle per unità di volume è data da $$\rho(r) = \frac{k}{r}$$, dove $k$ è una costante e $r$ è la distanza dal centro galattico.
 
-Determina una formula che correla le velocità delle stelle con la loro distanza $r$ dal centro della galassia.
+Determina una formula che metta in relazione le velocità delle stelle con la loro distanza $r$ dal centro della galassia.
 
-La formula è coerente con la figura 2.1.e.1 (la curva di rotazione di una tipico galassia a spirale, che mostra la curva prevista (A) e la curva osservata (B), con la differenza attribuita alla materia oscura)?
+La tua formula è coerente con la Figura 2.1.e.1 (la curva di rotazione di una tipica galassia a spirale, che mostra la curva prevista (A) e la curva osservata (B), con la differenza attribuita alla materia oscura)?
 
 <!--fig:start-->
 ![[_attachments/BPhO_Paper3_2010_QP/BPhO_Paper3_2010_QP_p6_f11.png]]
-*Diagramma di modelli di galassie e di dischi a spirale*
+*Diagramma del modello di galassia a spirale e disco*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/BPhO_Paper3_2010_QP/BPhO_Paper3_2010_QP_p6_f12.png]]
-*Curva di rotazione della galassia prevista vs osservata*
+*Curva di rotazione della galassia: prevista vs osservata*
 <!--fig:end-->
 
 **Topic:** [[Astrophysics]], [[Gravitation]], [[Newtonian Mechanics]]

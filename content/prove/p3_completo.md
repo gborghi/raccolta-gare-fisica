@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna · Prova 3 · Onde gravitazionali — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/black-hole,object/photon"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna · Prova 3 · Onde gravitazionali — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/black-hole,object/photon,topic/gravitation,topic/special-relativity,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -49,13 +49,13 @@ donde $G$ es la constante de gravitación universal.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**P3. Ondas gravitacionales**
+**P3. Onde gravitazionali**
 
-L'11 febbraio 2016 la collaborazione aLIGO (advanced Laser Interferometer Gravitational-wave Observatory) ha annunciato al mondo il primo rilevamento diretto di onde gravitazionali, predetto da un secolo dalla Teoria della Relatività Generale di Einstein. Il segnale con il codice GW150914 (Figura 1) era stato rilevato il 14 settembre 2015 negli osservatori di Hanford e Livingston come un'oscillazione di circa 40 Hz di frequenza iniziale, che è aumentata fino a circa 250 Hz in meno di 20 ms. L'analisi del segnale, che ha durato diversi mesi, ha permesso di dedurre che l'onda si era prodotta a più di un miliardo di anni luce dalla Terra durante il processo di fusione di due buchi neri muovendo in orbite spirali, cioè di radio in diminuzione, proprio a causa della perdita di energia dall'emissione di una potente onda gravitazionale (figura 2), fino a quando il sistema è crollato in un unico buco nero di massa apprezibilmente inferiore alla somma delle masse dei due buchi neri originali.
+L'11 febbraio 2016, la collaborazione aLIGO (advanced Laser Interferometer Gravitational-wave Observatory) annunciò al mondo la prima rilevazione diretta delle onde gravitazionali, previste da un secolo dalla Teoria della Relatività Generale di Einstein. Il segnale con il codice GW150914 (figura 1) era stato rilevato il 14 settembre 2015 negli osservatori di Hanford e Livingston come un'oscillazione con una frequenza iniziale di circa 40 Hz, che aumentò fino a circa 250 Hz in meno di 20 ms. L'analisi del segnale, durata diversi mesi, permise di dedurre che l'onda si era prodotta a più di un miliardo di anni luce dalla Terra durante il processo di fusione di due buchi neri che si muovevano su orbite a spirale, cioè a raggio decrescente, proprio a causa della perdita di energia dovuta all'emissione di una potente onda gravitazionale (figura 2), finché il sistema non collassò in un unico buco nero la cui massa era notevolmente inferiore alla somma delle masse dei due buchi neri originali.
 
-Come saprai, un buco nero è un oggetto di enorme massa che crea nel suo ambiente un campo gravitazionale così intenso che nessuna particella, compresi un fotone che viaggia alla velocità della luce $c$, può sfuggire alla sua attrazione se si trova a una distanza dal suo centro inferiore a $R_s$ (radia di Schwarzschild). En primera aproximación, podemos imaginar el agujero negro como una esfera masiva de radio $R_s$.
+Come saprà, un buco nero è un oggetto di massa enorme che crea nel suo ambiente un campo gravitazionale così intenso che nessuna particella, incluso un fotone che viaggia alla velocità della luce $c$, può sfuggire alla sua attrazione se si trova a una distanza dal suo centro inferiore a $R_s$ (raggio di Schwarzschild). In prima approssimazione, possiamo immaginare il buco nero come una sfera massiccia di raggio $R_s$.
 
-**a)** Sosteniendo che la velocità di scarico da $R_s$ è $c$, dimostra che il raggio di Schwarzschild di un buco nero di massa $M$ è
+**a)** Supponendo che la velocità di fuga dalla distanza $R_s$ sia $c$, dimostri che il raggio di Schwarzschild di un buco nero di massa $M$ è
 
 $$R_s = \frac{2GM}{c^2}$$
 
@@ -67,7 +67,7 @@ dove $G$ è la costante di gravitazione universale.
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/P3_completo/P3_completo_p1_f2.png]]
-*Fig. 2 ondate gravitazionali buchi neri in orbita*
+*Fig. 2 onde gravitazionali, buchi neri in orbita*
 <!--fig:end-->
 
 **Topic:** [[Gravitation]], [[Special Relativity]], [[Astrophysics]]
@@ -78,13 +78,13 @@ dove $G$ è la costante di gravitazione universale.
 
 <div class="qlang-split" data-lang="en"></div>
 
-**P3. Ondas gravitacionales**
+**P3. Gravitational Waves**
 
-On 11 February 2016, the collaboration with aLIGO (advanced Laser Interferometer Gravitational-wave Observatory) announced to the world the first direct detection of gravitational waves, predicted a century ago by Einstein's General Theory of Relativity. The signal with the code GW150914 (Figure 1) had been detected on 14 September 2015 at the Hanford and Livingston observatories as a oscillation of about 40 Hz of initial frequency, which increased to about 250 Hz in less than 20 ms. The analysis of the signal, which lasted several months, led to the conclusion that the wave had occurred over a billion light years from Earth during the process of merging two black holes moving in spiral orbits, i.e. of decreasing radius, precisely due to the loss of energy by the emission of a powerful gravitational wave (Figure 2), until the system collapsed into a single black hole of appreciably less mass than the sum of the masses of the original two black holes.
+On February 11, 2016, the aLIGO collaboration (advanced Laser Interferometer Gravitational-wave Observatory) announced to the world the first direct detection of gravitational waves, which had been predicted a century earlier by Einstein's General Theory of Relativity. The signal with the code GW150914 (Figure 1) had been detected on September 14, 2015, at the Hanford and Livingston observatories as an oscillation with an initial frequency of around 40 Hz, which rose to around 250 Hz in less than 20 ms. Analysis of the signal, which took several months, made it possible to deduce that the wave had been produced more than one billion light-years from Earth during the merger of two black holes moving in spiral orbits—that is, orbits of decreasing radius—precisely because of the loss of energy through the emission of a powerful gravitational wave (Figure 2)—until the system collapsed into a single black hole whose mass was considerably less than the sum of the masses of the two original black holes.
 
-As you know, a black hole is an object of enormous mass that creates in its environment a gravitational field so intense that no particle, including a photon traveling at the speed of light $c$, can escape its attraction if it is at a distance from its center less than $R_s$ (Schwarzschild's radius). En primera aproximación, podemos imaginar el agujero negro como una esfera masiva de radio $R_s$.
+As you will know, a black hole is an object of enormous mass that creates in its surroundings a gravitational field so intense that no particle—including a photon traveling at the speed of light $c$—can escape its pull if it is at a distance from its center less than $R_s$ (the Schwarzschild radius). To a first approximation, we can imagine the black hole as a massive sphere with radius $R_s$.
 
-**a)** Providing that the escape velocity from the distance $R_s$ is $c$, show that the Schwarzschild radius of a black hole of mass $M$ is
+**a)** Assuming that the escape velocity from the distance $R_s$ is $c$, prove that the Schwarzschild radius of a black hole with mass $M$ is
 
 $$R_s = \frac{2GM}{c^2}$$
 
@@ -92,7 +92,7 @@ where $G$ is the universal gravitational constant.
 
 <!--fig:start-->
 ![[_attachments/P3_completo/P3_completo_p1_f1.png]]
-*Fig. 1 signals detected GW150914*
+*Fig. 1 GW150914 detected signals*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/P3_completo/P3_completo_p1_f2.png]]
@@ -107,7 +107,7 @@ where $G$ is the universal gravitational constant.
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna · Prova 3 · Onde gravitazionali — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/black-hole"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna · Prova 3 · Onde gravitazionali — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/black-hole,topic/gravitation,topic/newtonian-mechanics,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -146,6 +146,7 @@ In seguito, studiamo il movimento orbitale di due buchi neri di massa uguale $M$
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Black Hole (object)|Black Hole]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1bQHLWur1iwftsF8JIKw7xle5jPKX3jxd/view)
+**Risposta:** **(2GM/R^{3})^{1/2}** · *risposta dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -163,10 +164,11 @@ We will then study the orbital motion of two black holes of equal mass $M$ inter
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Black Hole (object)|Black Hole]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1bQHLWur1iwftsF8JIKw7xle5jPKX3jxd/view)
+**Answer:** **(2GM/R^{3})^{1/2}** · *deduced answer, not official*
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna · Prova 3 · Onde gravitazionali — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/black-hole"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna · Prova 3 · Onde gravitazionali — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/black-hole,topic/gravitation,topic/astrophysics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -215,7 +217,7 @@ Let's do some approximate calculations, when the black holes are close to touchi
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Spagna · Prova 3 · Onde gravitazionali — Quesito 4" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/black-hole"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Spagna · Prova 3 · Onde gravitazionali — Quesito 4" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/black-hole,topic/gravitation,topic/astrophysics,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -258,7 +260,7 @@ Datos: $G = 6{,}67 \times 10^{-11}\ \text{N m}^2/\text{kg}^2$, $c = 3{,}0 \times
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Spagna · Prova 3 · Onde gravitazionali — Quesito 5" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/black-hole"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Spagna · Prova 3 · Onde gravitazionali — Quesito 5" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/black-hole,topic/gravitation,topic/astrophysics,topic/special-relativity"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -313,7 +315,7 @@ The actual orbit is spiral, with a decreasing radius, but estimates can be made 
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Spagna · Prova 3 · Onde gravitazionali — Quesito 6" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/mirror"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Spagna · Prova 3 · Onde gravitazionali — Quesito 6" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/mirror,topic/wave-optics,topic/oscillations-e-waves,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -370,26 +372,32 @@ Data: raggio di un protone $r_p = 0{,}88 \times 10^{-15}\ \text{m}$.
 
 <div class="qlang-split" data-lang="en"></div>
 
-We will now discuss the detection system. A Michelson interferometer has been used, as schematically shown in Figure 4. A laser beam of wavelength $\lambda$ strikes a semi-reflective plate (beam splitter, D) at 45°, where it splits into two beams, 1 and 2, traveling in perpendicular directions. Each beam reflects normally off a plane mirror, E1 and E2, respectively, and returns toward D. Part of beam 1 is reflected while part of beam 2 is transmitted, so that in beam 3 the light waves from beams 1 and 2—having traveled along each arm of the interferometer and returned—are superposed (they interfere). The intensity of the resulting wave depends on the phase difference, $\varphi$, between these two waves. For example, if they superpose in antiphase ($\varphi = \pi$), the resulting intensity $I_3$ is zero (interference minimum). Any small variation in the length of the arms produces a change in the interference state and thus in $I_3$, which is measured by a photodetector, F.
+We will now discuss the detection system. A Michelson interferometer has been used, as schematically shown in Figure 4. A laser beam with wavelength $\lambda$ is incident at 45° on a semi-reflecting plate (beam splitter, D), where it is split into two beams, 1 and 2, which travel in perpendicular directions. Each beam is reflected normally by a plane mirror, E1 and E2, and returns toward D. Part of beam 1 is reflected and part of beam 2 is transmitted, so that in beam 3 the light waves 1 and 2, which have traveled to and fro along each arm of the interferometer, overlap (interfere). The intensity of the resulting wave depends on the phase difference, $\varphi$, between these two waves. For example, if they overlap out of phase ($\varphi = \pi$), the resulting intensity $I_3$ is zero (interference minimum). Any small variation in the lengths of the arms produces a change in the interference state and therefore in $I_3$, which is measured with a photodetector, F.
 
-Continuing with the previous example, if starting from an interference minimum the length of one arm increases by $\lambda/4$, the total path traveled by light in that arm (there and back) increases by $\lambda/2$, so the waves now interfere in phase and a maximum interference occurs. If the length increase were $\lambda/2$, a new zero minimum would be reached in the next interference order relative to the initial one.
+Continuing with the previous example, if, starting from an interference minimum, the length of one of the arms increases by $\lambda/4$, the total path traveled by the light in that arm (go and return) increases by $\lambda/2$, so that the waves come to interfere in phase and an interference maximum is obtained. If the increase in length were $\lambda/2$, a new null minimum would be reached, at the interference order next to the initial one.
 
-In the interferometer at the Livingston observatory, both arms have the same length $L_0 = 4{,}0\ \text{km}$. In Figure 5, a highly exaggerated representation is shown of what happens when a gravitational wave reaches the Earth's surface. These waves periodically contract and stretch spacetime, so that the length $L$ of the interferometer's arms oscillates between $L_0 + A$ and $L_0 - A$, with the particularity that these oscillations are out of phase; that is, when arm 1 reaches its maximum length $L_0 + A$, arm 2 has its minimum length $L_0 - A$, and vice versa.
+In the interferometer at the Livingston Observatory, the two arms have the same length $L_0 = 4{,}0\ \text{km}$. Figure 5 very schematically and highly exaggeratedly illustrates what happens when a gravitational wave reaches the Earth's surface. These waves periodically shorten and lengthen the fabric of spacetime so that the length $L$ of the interferometer arms oscillates between $L_0 + A$ and $L_0 - A$, with the particularity that these oscillations are out of phase—that is, when arm 1 reaches its maximum length $L_0 + A$, arm 2 has its minimum length, $L_0 - A$, and vice versa.
 
-It is common to work in terms of the dimensionless strain (in English), defined as $h = \Delta L / L_0$, where $\Delta L$ is the difference between the lengths of the two arms. This dimensionless quantity $h$ is what appears on the vertical axis of the graph in Figure 1, clearly showing the oscillations of $h$ caused by the arrival of the gravitational wave. The amplitude of this oscillation reaches up to $h_{\max} = 10^{-21}$ when the black holes begin to merge.
+Work is usually carried out in terms of unit strain ("strain" in English), defined as $h = \Delta L / L_0$, where $\Delta L$ is the difference between the lengths of the two arms. This dimensionless quantity $h$ is the one that appears on the vertical axis of the graph in Figure 1, in which the oscillations of $h$ caused by the arrival of the gravitational wave are clearly visible. The amplitude of this oscillation can reach the value $h_{\max} = 10^{-21}$ when the black holes begin to merge.
 
-**f)** Make an estimate of the maximum amplitude of oscillation of the arms of the Livingston interferometer, $A_{\max}$, when it received this signal. Compare your result with the radius of a proton.
+**f)** Estimate the maximum oscillation amplitude of the arms of the Livingston interferometer, $A_{\max}$, when it received this signal. Compare your result with the radius of a proton.
 
-Data: radius of a proton $r_p = 0{,}88 \times 10^{-15}\ \text{m}$.
+Given: radius of a proton $r_p = 0{,}88 \times 10^{-15}\ \text{m}$.
 
 <!--fig:start-->
 ![[_attachments/P3_completo/P3_completo_p2_f4.png]]
 *Fig. 4 Michelson interferometer schematic*
 <!--fig:end-->
 
+**Topic:** [[Wave Optics]], [[Oscillations & Waves]], [[Geometric Optics]]
+**Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Superposition Principle (metodo)|Superposition Principle]], [[Wave Equation (metodo)|Wave Equation]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Mirror (object)|Mirror]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1bQHLWur1iwftsF8JIKw7xle5jPKX3jxd/view)
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Spagna · Prova 3 · Onde gravitazionali — Quesito 7" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/mirror"></span>
+
+<span class="atom-split" id="q07" data-atom="q07" data-title="Spagna · Prova 3 · Onde gravitazionali — Quesito 7" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/mirror,topic/wave-optics,topic/oscillations-e-waves,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -420,21 +428,21 @@ Datos: longitud de onda de la luz láser (Nd-YAG): $\lambda = 1{,}06\ \mu\text{m
 
 <div class="qlang-split" data-lang="it"></div>
 
-La deformazione da rilevare è in pratica così piccola che sono stati necessari straordinari sforzi tecnici per impedirla di essere mascherata dal "ruido" prodotto da microsismi o piccole variazioni termiche.
+La deformazione da rilevare è in pratica così piccola che sono stati necessari sforzi tecnici straordinari per impedire che venga mascherata dal "rumore" prodotto da microsismi o da piccole variazioni termiche.
 
-Per rilevare onde molto deboli è opportuno che $L_0$ sia il più grande possibile. Ma la lunghezza precedentemente indicata, $L_0 = 4{,}0\ \text{km}$, non sarebbe sufficiente in pratica per poter rilevare le onde prodotte dalla maggior parte degli eventi cosmici prevedibili. Per aumentare la lunghezza, si è utilizzato altri specchi all'interno di ciascun braccio, tra il divisore di fasce e lo specchio originale del Michelson (Figura 6). Questi specchi hanno una piccola trasmissione, in modo che, in media, la luce fa un giro di $N = 280$ tra i due specchi di fronte prima di raggiungere di nuovo il divisore di fascio e contribuire all'interferenza nel fascio 3. Questa procedura permette di aumentare la lunghezza effettiva degli bracci del Michelson fino a
+Per poter rilevare onde molto deboli, è opportuno che $L_0$ sia il più grande possibile. Tuttavia, la lunghezza indicata in precedenza, $L_0 = 4{,}0\ \text{km}$, in pratica non sarebbe sufficiente per poter rilevare le onde prodotte dalla maggior parte degli eventi cosmici prevedibili. Per aumentare la lunghezza, si è ricorsi a collocare un altro specchio all'interno di ciascun braccio, tra il divisore di fascio e lo specchio originale di Michelson (figura 6). Questi specchi hanno una piccola trasmittanza, cosicché, in media, la luce compie circa $N = 280$ viaggi di andata e ritorno tra i due specchi affacciati prima di raggiungere di nuovo il divisore di fascio e di contribuire all'interferenza nel fascio 3. Con questa procedura si riesce ad aumentare la lunghezza effettiva dei bracci di Michelson fino a
 
 $$L_{\text{ef}} = N L_0 = 1100\ \text{km}$$
 
-Per concludere, descriveremo l'eccezionale sensibilità dell'apparecchio. La misurazione di un'ampiezza minima $h_{\min} = 10^{-22}$ è stata effettuata in base al grafico di cui alla figura 1.
+Per concludere, caratterizzeremo l'eccezionale sensibilità dell'apparecchio. Osservando il grafico della figura 1, si deduce che il sistema è in grado di rilevare deformazioni non mascherate dal rumore, con un'ampiezza minima di $h_{\min} = 10^{-22}$.
 
-**g)** Esprimere la sensibilità dell'apparecchio in frazioni di ordine interferenziale,
+**g)** Espresse la sensibilità dell'istrumento in frazioni di ordine interferenziale,
 
 $$\frac{\varphi_{\min}}{2\pi}$$
 
-*Aiuto:*Ogni nuovo ordine di interferenza corrisponde a un cambiamento $2\pi$ nella differenza di fase $\varphi$ tra le due onde che si superponono nel fascio 3.
+*Aiuto:* Ogni nuovo ordine interferenziale corrisponde a una variazione $2\pi$ della differenza di fase $\varphi$ tra le due onde che si sovrappongono nel fascio 3.
 
-Data: lunghezza d'onda della luce laser (Nd-YAG): $\lambda = 1{,}06\ \mu\text{m}$.
+Dati: lunghezza d'onda della luce laser (Nd-YAG): $\lambda = 1{,}06\ \mu\text{m}$.
 
 **Topic:** [[Wave Optics]], [[Oscillations & Waves]], [[Geometric Optics]]
 **Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Superposition Principle (metodo)|Superposition Principle]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]]
@@ -444,21 +452,21 @@ Data: lunghezza d'onda della luce laser (Nd-YAG): $\lambda = 1{,}06\ \mu\text{m}
 
 <div class="qlang-split" data-lang="en"></div>
 
-The deformation to be detected is in practice so small that extraordinary technical efforts have been required to prevent it from being masked by the "noise" produced by microsisms or small thermal variations.
+In practice, the deformation to be detected is so small that extraordinary technical efforts have been required to prevent it from being masked by the "noise" produced by microseisms or small thermal variations.
 
-To detect very faint waves, $L_0$ should be as large as possible. But the length above, $L_0 = 4{,}0\ \text{km}$, would not be sufficient in practice to detect the waves produced by most predictable cosmic events. To increase the length, another mirror has been used within each arm, between the beam splitter and the original Michelson mirror (Figure 6). These mirrors have a small transmittance, so that, on average, light makes some $N = 280$ round trip between the two mirrors facing before reaching the beam splitter again and contributing to the interference in beam 3. This procedure increases the effective length of the Michelson's arms to
+To be able to detect very weak waves, it is advisable for $L_0$ to be as large as possible. However, the length indicated earlier, $L_0 = 4{,}0\ \text{km}$, would in practice not be sufficient to detect the waves produced by most predictable cosmic events. To increase the length, another mirror has been placed inside each arm, between the beam splitter and the original Michelson mirror (Figure 6). These mirrors have a small transmittance, so on average the light makes about $N = 280$ round trips between the two facing mirrors before reaching the beam splitter again and contributing to the interference in beam 3. With this procedure, it is possible to increase the effective length of the Michelson arms to
 
 $$L_{\text{ef}} = N L_0 = 1100\ \text{km}$$
 
-Finally, we will characterize the extraordinary sensitivity of the apparatus. The system is capable of detecting distortions, not masked by noise, with a minimum amplitude $h_{\min} = 10^{-22}$, by looking at the graph in Figure 1.
+To conclude, we will characterize the extraordinary sensitivity of the apparatus. By examining the graph in Figure 1, it follows that the system is capable of detecting deformations that are not masked by noise, with a minimum amplitude of $h_{\min} = 10^{-22}$.
 
-**g)** Express the sensitivity of the instrument in fractions of interferential order,
+**g)** Express the sensitivity of the instrument in fractions of interference order,
 
 $$\frac{\varphi_{\min}}{2\pi}$$
 
-*Help:* Each new interference order corresponds to a change $2\pi$ in the phase difference $\varphi$ between the two waves that overlap in beam 3.
+*Help:* Each new interference order corresponds to a change $2\pi$ in the phase difference $\varphi$ between the two waves that superpose in beam 3.
 
-Data: wavelength of the laser light (Nd-YAG): $\lambda = 1{,}06\ \mu\text{m}$.
+Data: wavelength of the Nd-YAG laser light: $\lambda = 1{,}06\ \mu\text{m}$.
 
 **Topic:** [[Wave Optics]], [[Oscillations & Waves]], [[Geometric Optics]]
 **Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Superposition Principle (metodo)|Superposition Principle]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]]

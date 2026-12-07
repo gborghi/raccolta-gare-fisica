@@ -5,12 +5,10 @@ concept_id: topic_kinetic_theory
 tags:
   - graph/topic
 ---
-<img class="concept-icon" src="../static/concept-icons/kinetic-theory.svg" alt="" loading="lazy">
-
 
 
 *Topic* — **363** problemi/quesiti.
 
 ## Problemi e quesiti
 
-<div class="paged-list" data-src="cl/154.json" data-count="361"></div>
+<div class="paged-list" data-src="cl/156.json" data-count="361"></div>

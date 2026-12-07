@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2010 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/sphere,object/inclined-plane"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2010 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/sphere,object/inclined-plane,topic/rotational-dynamics,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -45,17 +45,11 @@ Mida el recorrido de la bola, $s$, y la distancia entre los puntos de apoyo del 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Prova sperimentale: piano inclinato**
+**Prova sperimentale: Piano inclinato**
 
-Si studia la discesa di una sfera di acciaio che ruota senza scivolare su una pista di alluminio a profilo U, inclinata ad un angolo $\alpha$ rispetto all'orizzontale. La sfera percorre una distanza $s$ tra due coppie; le estremità della lastra sono separate da una distanza $L$ (proiezione orizzontale). Il livello $h$ può essere variato girando uno screw di passaggio di roscia $d = 0{,}70\text{ mm}$. Se l'altezza iniziale è $h_0$ e si girano $n$ giri in direzione ascendente, l'altezza è
-$$h_n = h_0 + nd \quad (3)$$
-Per energia, l'accelerazione del centro della sfera quando si gira senza scivolare è
-$$a = \frac{g\,h}{F\,L} \quad (4)$$
-dove $F > 1$ è il fattore geometrico da determinare. L'accelerazione è ottenuta misurando il tempo di discesa $t$ dal riposo:
-$$a = \frac{2s}{t^2} \quad (2)$$
-Data: $g = 9{,}81\text{ m/s}^2$; $d = 0{,}70\text{ mm}$.
+Si studia la discesa di una sfera d'acciaio che rotola senza strisciare lungo una guida in alluminio a profilo a U, inclinata di un angolo $\alpha$ rispetto all'orizzontale. La sfera percorre una distanza $s$ tra due fermi; le estremità della barretta sono distanti $L$ (proiezione orizzontale). Il dislivello $h$ può essere variato ruotando una vite con passo di filettatura $d = 0{,}70\text{ mm}$. Se l'altezza iniziale è $h_0$ e si ruotano $n$ giri in senso ascendente, l'altezza è $$h_n = h_0 + nd \quad (3)$$ Per energia, l'accelerazione del centro della sfera durante la rotazione senza strisciamento è $$a = \frac{g\,h}{F\,L} \quad (4)$$, dove $F > 1$ è il fattore geometrico che si intende determinare. L'accelerazione si ottiene misurando il tempo di discesa $t$ a partire dalla quiete: $$a = \frac{2s}{t^2} \quad (2)$$ Dati: $g = 9{,}81\text{ m/s}^2$; $d = 0{,}70\text{ mm}$.
 
-Misura il percorso della palla, $s$, e la distanza tra i punti di supporto del piano sulla tavola, $L$ (vedere figura 3). Nota i risultati sulla scheda delle risposte.
+Misuri la traiettoria della palla, $s$, e la distanza tra i punti di appoggio del piano sul tavolo, $L$ (vedi figura 3). Annoti i risultati sul foglio delle risposte.
 
 <!--fig:start-->
 ![[_attachments/P-EXPERIMENTAL-OEF-2010/P-EXPERIMENTAL-OEF-2010_p3_f1.png]]
@@ -70,21 +64,15 @@ Misura il percorso della palla, $s$, e la distanza tra i punti di supporto del p
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Experimental test: Inclined plane**
+**Experimental Test: Inclined Plane**
 
-The descent of a steel sphere that rolls without slipping through an aluminium track with a U profile, tilted at an angle $\alpha$ to the horizontal, is studied. The sphere runs a distance $s$ between two tips; the ends of the bar are separated by a distance $L$ (horizontal projection). The $h$ deviation can be varied by rotating a screw passing through the $d = 0{,}70\text{ mm}$ thread. If the starting height is $h_0$ and $n$ turns upwards, the height is
-$$h_n = h_0 + nd \quad (3)$$
-By energy, the acceleration of the center of the sphere when it rolls without sliding is
-$$a = \frac{g\,h}{F\,L} \quad (4)$$
-where $F > 1$ is the geometric factor to be determined. Acceleration is obtained by measuring the descent time $t$ from rest:
-$$a = \frac{2s}{t^2} \quad (2)$$
-Datos: $g = 9{,}81\text{ m/s}^2$; $d = 0{,}70\text{ mm}$.
+The descent of a steel sphere rolling without slipping along a U-shaped aluminum track inclined at an angle $\alpha$ to the horizontal is studied. The sphere travels a distance $s$ between two stops; the ends of the strip are separated by a distance $L$ (horizontal projection). The vertical drop $h$ can be varied by turning a screw with a thread pitch of $d = 0{,}70\text{ mm}$. If the initial height is $h_0$ and $n$ turns are made in the upward direction, the height is $$h_n = h_0 + nd \quad (3)$$. By energy considerations, the acceleration of the sphere's center when rolling without slipping is $$a = \frac{g\,h}{F\,L} \quad (4)$$, where $F > 1$ is the geometric factor to be determined. The acceleration is obtained by measuring the descent time $t$ from rest: $$a = \frac{2s}{t^2} \quad (2)$$ Data: $g = 9{,}81\text{ m/s}^2$; $d = 0{,}70\text{ mm}$.
 
-Measure the ball's path, $s$, and the distance between the support points of the plane on the table, $L$ (see figure 3). Write down the results on the answer sheet.
+Measure the ball's travel, $s$, and the distance between the points at which the plane rests on the table, $L$ (see Figure 3). Record the results on the answer sheet.
 
 <!--fig:start-->
 ![[_attachments/P-EXPERIMENTAL-OEF-2010/P-EXPERIMENTAL-OEF-2010_p3_f1.png]]
-*Plano inclinado: s, h, L*
+*Inclined plane: s, h, L*
 <!--fig:end-->
 
 **Topic:** [[Rotational Dynamics]], [[Newtonian Mechanics]], [[Conservation of Energy]]
@@ -95,7 +83,7 @@ Measure the ball's path, $s$, and the distance between the support points of the
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2010 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/sphere,object/inclined-plane"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2010 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/sphere,object/inclined-plane,topic/rotational-dynamics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -150,7 +138,7 @@ Repeat the previous process by increasing $h$ in successive complete turns of th
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2010 — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2010 — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,topic/rotational-dynamics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -187,7 +175,7 @@ Graphically represent on a millimeter paper the experimental points $a$ (in orde
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Spagna 2010 — Quesito 4" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Spagna 2010 — Quesito 4" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,topic/rotational-dynamics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -224,7 +212,7 @@ Get the slope, $p$, and the ordered at the origin, $c$, of the straight line tha
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Spagna 2010 — Quesito 5" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Spagna 2010 — Quesito 5" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,topic/rotational-dynamics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -246,12 +234,7 @@ $$F = \frac{g\,d}{p\,L}, \qquad h_0 = \frac{c\,L\,F}{g}$$
 
 <div class="qlang-split" data-lang="it"></div>
 
-Considerando le espressioni (3) e (4) della frase,
-$$a(n) = \frac{g}{F\,L}\left(h_0 + n\,d\right)$$
-la pendice e la pendice ordinate all'origine della retta $a$ vs $n$ sono
-$$p = \frac{g\,d}{F\,L}, \qquad c = \frac{g\,h_0}{F\,L}$$
-Detrazione dei valori del fattore geometrico, $F$, e dell'altezza iniziale, $h_0$:
-$$F = \frac{g\,d}{p\,L}, \qquad h_0 = \frac{c\,L\,F}{g}$$
+Tenendo conto delle espressioni (3) e (4) dell'enunciato, $$a(n) = \frac{g}{F\,L}\left(h_0 + n\,d\right)$$ la pendenza e l'ordinata all'origine della retta $a$ vs $n$ sono $$p = \frac{g\,d}{F\,L}, \qquad c = \frac{g\,h_0}{F\,L}$$ Si deducano i valori del fattore geometrico, $F$, e dell'altezza iniziale, $h_0$: $$F = \frac{g\,d}{p\,L}, \qquad h_0 = \frac{c\,L\,F}{g}$$
 
 **Topic:** [[Rotational Dynamics]], [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
@@ -261,12 +244,7 @@ $$F = \frac{g\,d}{p\,L}, \qquad h_0 = \frac{c\,L\,F}{g}$$
 
 <div class="qlang-split" data-lang="en"></div>
 
-Having regard to the words (3) and (4) of the statement,
-$$a(n) = \frac{g}{F\,L}\left(h_0 + n\,d\right)$$
-the slope and the order at the origin of the line $a$ vs $n$ are
-$$p = \frac{g\,d}{F\,L}, \qquad c = \frac{g\,h_0}{F\,L}$$
-Subtract the values of the geometric factor, $F$, and the starting height, $h_0$:
-$$F = \frac{g\,d}{p\,L}, \qquad h_0 = \frac{c\,L\,F}{g}$$
+Taking into account expressions (3) and (4) in the statement, $$a(n) = \frac{g}{F\,L}\left(h_0 + n\,d\right)$$ the slope and the y-intercept of the line $a$ vs $n$ are $$p = \frac{g\,d}{F\,L}, \qquad c = \frac{g\,h_0}{F\,L}$$ Derive the values of the geometric factor, $F$, and the initial height, $h_0$: $$F = \frac{g\,d}{p\,L}, \qquad h_0 = \frac{c\,L\,F}{g}$$
 
 **Topic:** [[Rotational Dynamics]], [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
@@ -276,7 +254,7 @@ $$F = \frac{g\,d}{p\,L}, \qquad h_0 = \frac{c\,L\,F}{g}$$
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Spagna 2010 — Quesito 6" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Spagna 2010 — Quesito 6" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,topic/rotational-dynamics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -322,7 +300,7 @@ $$\Delta_p F = \frac{g\,d}{L}\,\frac{\Delta p}{p^2} = F\,\frac{\Delta p}{p}$$
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Spagna 2010 — Quesito 7" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="Spagna 2010 — Quesito 7" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,topic/rotational-dynamics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -362,7 +340,7 @@ $$\Delta_d F = \frac{g}{p\,L}\,\Delta d = F\,\frac{\Delta d}{d}$$
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="Spagna 2010 — Quesito 8" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="Spagna 2010 — Quesito 8" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,topic/rotational-dynamics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 

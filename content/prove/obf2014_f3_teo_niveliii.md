@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2014 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/block"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2014 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/block,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -33,10 +33,8 @@ aproximadamente, para o pacote cair do carro?
 
 <div class="qlang-split" data-lang="it"></div>
 
-1. Un autista dimentica un piccolo pacchetto di 250 grammi sul tetto della sua auto di 2500 kg e poi,
-partire con la macchina a velocità secondo il grafico qui sotto. I coefficienti di
-la rottura cinetica e la rottura statica tra la macchina e il pacco sono rispettivamente 0,2 e 0,3. Quanto tempo ci vuole,
-Circa, per far cadere il pacco dalla macchina?
+1. Un automobilista dimentica un piccolo pacco da 250 g sul tetto della propria auto da 2500 kg e, quindi,
+La parte si muove insieme al carrello con una velocità secondo il grafico sottostante. Si sa che i coefficienti di attrito cinetico e statico tra il carrello e il pacco sono rispettivamente 0,2 e 0,3. Quanto tempo occorre, approssimativamente, perché il pacco cada dal carrello?
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -46,10 +44,8 @@ Circa, per far cadere il pacco dalla macchina?
 
 <div class="qlang-split" data-lang="en"></div>
 
-1. A driver forgets a small 250-gram package on the roof of his 2,500-pound car and then,
-Start the car at speed as shown in the graph below. It is known that the coefficients of
-the kinetic and static friction between the car and the package are 0,2 and 0,3, respectively. How long does it take,
-About to drop the package from the car?
+1. A driver forgets a small 250 g package on the roof of their 2500 kg car and then
+The car starts moving with a speed according to the graph below. It is known that the coefficients of kinetic and static friction between the car and the package are 0.2 and 0.3, respectively. Approximately how long does it take for the package to fall off the car?
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -59,7 +55,7 @@ About to drop the package from the car?
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2014 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/disk,object/sphere,object/rope-string"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2014 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/disk,object/sphere,object/rope-string,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -88,64 +84,52 @@ prova.
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Gauss's Law (metodo)|Gauss's Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Disk (object)|Disk]], [[Sphere (object)|Sphere]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Disk (object)|Disk]], [[Sphere (object)|Sphere]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/126TjQkVftbX1zZc2xS476q9bibYXfqcM/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-2. Il campo elettrico su un asse (perpendicolare e passando attraverso il centro) di un disco di radius $R$
-a densità di carico $\sigma$ uniformemente caricata a una distanza $x$ dal disco è
+2. Il campo elettrico sull'asse (perpendicolare e passante per il centro) di un disco di raggio $R$
+uniformemente carico con densità di carica $\sigma$ a una distanza $x$ dal disco è
 
 $$E_x=\begin{cases} 2\pi k\sigma\left(1-\dfrac{x}{\sqrt{x^2+R^2}}\right) & \text{se } x>0 \\[2ex] -2\pi k\sigma\left(1-\dfrac{x}{\sqrt{x^2+R^2}}\right) & \text{se } x<0, \end{cases}$$
 
 dove $k$ è la costante di Coulomb.
-(a) Sfruttando l'espressione del campo del disco di cui sopra, determina il campo elettrico di un piano di
-carica.
+(a) Utilizzando l'espressione del campo del disco fornita sopra, determina il campo elettrico di un piano di
+carico.
 
-b) La figura accanto mostra una piccola sfera non conduttrice di carico $+Q$ e massa $m$
-sospeso da un filo isolante di lunghezza $L$ fissato a un punto di un piano
-uniformemente caricato. La sfera è in equilibrio e fa un angolo $\theta$ con un piano.
-Qual è la densità superficiale di carico del piano in funzione di $Q$, $m$ e $\theta$?
+(b) La figura accanto mostra una piccola sfera non conduttrice di carica $+Q$ e di massa $m$
+Sospesa da un filo isolante di lunghezza $L$, fissato in un punto di un piano uniformemente carico. La sfera è in equilibrio e forma un angolo $\theta$ con un piano. Qual è la densità superficiale di carica del piano in funzione di $Q$, $m$ e $\theta$?
 
-Leggi attentamente le istruzioni qui sotto:
-01) Questo test è rivolto esclusivamente agli studenti della terza elementare e la quarta elementare
-- Tecnico. Contiene otto domande. Ogni domanda ha un valore di 10 punti e la prova un totale di 80 punti.
-02) Il Libro delle Risoluzioni contiene istruzioni che devono essere lette con attenzione prima dell'inizio della
-Prova.
+LEGGETE ATTENTAMENTE LE ISTRUZIONI SOTTOSTANTI: 01) Questa prova è destinata esclusivamente agli studenti del 3° anno del liceo e del 4° anno dell'Istruzione Tecnica. Contiene otto quesiti. Ogni quesito vale 10 punti e la prova ha un punteggio totale di 80 punti. 02) Il Quaderno delle Soluzioni contiene istruzioni che devono essere lette attentamente prima dell'inizio della prova.
 
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Gauss's Law (metodo)|Gauss's Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Disk (object)|Disk]], [[Sphere (object)|Sphere]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Disk (object)|Disk]], [[Sphere (object)|Sphere]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/126TjQkVftbX1zZc2xS476q9bibYXfqcM/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-2. The electric field on the axis (perpendicular to and through the centre) of a disc of radius $R$
-uniformly loaded with a load density $\sigma$ at a distance $x$ from the disc is
+2. The electric field on the axis (perpendicular to the disk and passing through its center) of a disk of radius $R$
+uniformly charged with charge density $\sigma$ at a distance $x$ from the disk is
 
 $$E_x=\begin{cases} 2\pi k\sigma\left(1-\dfrac{x}{\sqrt{x^2+R^2}}\right) & \text{se } x>0 \\[2ex] -2\pi k\sigma\left(1-\dfrac{x}{\sqrt{x^2+R^2}}\right) & \text{se } x<0, \end{cases}$$
 
-where $k$ is the Coulomb constant.
-(a) Using the disc field expression given above, determine the electric field of a plane of
+where $k$ is Coulomb's constant.
+(a) Using the expression for the field of the disk given above, determine the electric field of a plane of
 load.
 
-(b) The figure next to it shows a small non-conductive load sphere $+Q$ and mass $m$
-Suspended by an insulating wire of $L$ length attached to a point of a plane
-uniformly loaded. The sphere is in balance and makes an angle $\theta$ with a plane.
-What is the surface load density of the plane in terms of $Q$, $m$ and $\theta$?
+(b) The figure alongside shows a small non-conducting, uncharged sphere $+Q$ with mass $m$
+Suspended by an insulating thread of length $L$ attached at a point on a uniformly charged plane. The sphere is in equilibrium and makes an angle $\theta$ with a plane. What is the surface charge density of the plane as a function of $Q$, $m$, and $\theta$?
 
-Please read the instructions below carefully:
-01) This test is intended exclusively for pupils in the third grade of secondary school and the fourth grade of education.
-I'm a technician. It contains eight questions. Each question is worth 10 points and the proof a total of 80 points.
-The Resolution Book contains instructions which must be read carefully before the start of the
-I'll try that.
+READ THE INSTRUCTIONS BELOW CAREFULLY: 01) This exam is intended exclusively for students in the 3rd year of upper secondary education and the 4th year of technical education. It contains eight questions. Each question is worth 10 points, and the total for the exam is 80 points. 02) The Answer Booklet contains instructions that must be read carefully before the exam begins.
 
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Gauss's Law (metodo)|Gauss's Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Disk (object)|Disk]], [[Sphere (object)|Sphere]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Disk (object)|Disk]], [[Sphere (object)|Sphere]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/126TjQkVftbX1zZc2xS476q9bibYXfqcM/view)
 
 
@@ -190,7 +174,7 @@ be indicated in the question.
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2014 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/rope-string,object/gas,object/piston"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2014 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/rope-string,object/gas,object/piston,topic/oscillations-e-waves,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -230,91 +214,57 @@ $y$,
 **Topic:** [[Oscillations & Waves]], [[Thermodynamics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[Ideal Gas Law (metodo)|Ideal Gas Law]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Gas (object)|Gas]], [[Piston (object)|Piston]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Gas (object)|Gas]], [[Piston (object)|Piston]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/126TjQkVftbX1zZc2xS476q9bibYXfqcM/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-04) La durata di questo esame è di quattro ore e il studente deve rimanere in sala per un minimo di tempo.
-90 minuti. Se necessario:
-$\pi = 3$; costante gravitazionale universale $G=7\times10^{-11}\ \text{m}^3/\text{kg s}^2$;
-$g=10\ \text{m/s}^2$; $c=3\times10^8\ \text{m/s}$; $\cos45^\circ=\text{sen}\,45^\circ=0,7$.
+04) La durata di questa prova è di quattro ore; lo studente deve rimanere in aula per almeno
+Novanta (90) minuti. Usare se necessario: $\pi = 3$; costante gravitazionale universale $G=7\times10^{-11}\ \text{m}^3/\text{kg s}^2$; $g=10\ \text{m/s}^2$; $c=3\times10^8\ \text{m/s}$; $\cos45^\circ=\text{sen}\,45^\circ=0,7$.
 
-3. Per aumentare l'intensità sonora, i produttori di pianini installare due o più corde per
-lo stesso tastiere del pianoforte. Quando si attiva il tasto, un piccolo martello suona e produce
-esattamente la stessa frequenza di vibrazione. Le corde devono quindi essere soggette alla
-la stessa tensione. Supponiamo che la nota 440Hz abbia tre corde identiche. Se la tensione di una
-di una delle due corde diminuisce di 0,45% e di un'altra corde aumenta di 0,45%, che è la frequenza di
-quando si attiva il tasto corrispondente? Scommettere l'interazione tra le corde. Utilizzare
-Approximato $(1\pm x)^n\approx1\pm nx$ a $x\ll1$.
+3. Per aumentare l'intensità sonora, i costruttori di pianoforti installano due o più corde per
+Una stessa tastiera del pianoforte. Quando la tastiera viene premuta, un piccolo martelletto le percuote, producendo esattamente la stessa frequenza di vibrazione. Pertanto, le corde devono essere sottoposte alla stessa tensione. Si supponga che la nota di 440 Hz abbia tre corde identiche. Se la tensione di una di queste corde diminuisce dello 0,45% e quella di un'altra corda aumenta dello 0,45%, qual è la frequenza di battimento quando viene premuta la tastiera corrispondente? Si trascuri l'interazione tra le corde. Si utilizzi l'approssimazione $(1\pm x)^n\approx1\pm nx$ per $x\ll1$.
 
 4. Eduard Rüchardt ha proposto un metodo semplice per misurare il rapporto $\gamma=C_P/C_V$ di un gas ideale, dove
-$C_P$ è la capacità calorifica alla pressione costante e $C_V$ la capacità calorifica al volume costante. A
-la figura accanto mostra schematicamente l'arredamento usato. Il contenitore
-contiene un gas considerato ideale, inizialmente di volume $V_0$, pressione $P_0$
-e sta in equilibrio termico. Il cilindro è di massa $m$, area di
-base $A$, altezza $L$ e è libero di muoversi lungo il recipiente. In posizione
-di equilibrio il peso dell'embolo è pari alla forza esercitata dal gas. O
-l'embolo viene tolto dalla posizione di equilibrio da un piccolo spostamento $y$
-modificando lo stato del gas. Il gas eserciterà una forza sullo stampo
-il sistema di ripristino, che lo fa oscillare a una frequenza caratteristica che
-Dipende da $\gamma$. Supponendo che la trasformazione sia adiabatica e
-e non si considera il frattamento tra la scatola e il recipiente,
-(a) trova la variazione di pressione $\Delta P$. Per questo, usa l'approccio
+$C_P$ è la capacità termica a pressione costante e $C_V$ è la capacità termica a volume costante. La figura accanto mostra schematicamente la disposizione utilizzata. Il recipiente contiene un gas, considerato ideale, inizialmente con volume $V_0$, pressione $P_0$, ed è in equilibrio termico. Il pistone cilindrico ha massa $m$, area di base $A$, altezza $L$ ed è libero di muoversi lungo il recipiente. Nella posizione di equilibrio, il peso del pistone equivale alla forza esercitata dal gas. Il pistone viene allontanato dalla posizione di equilibrio mediante una piccola spostamento $y$, modificando lo stato del gas. Il gas eserciterà sul pistone una forza restauradrice, facendolo oscillare con una frequenza caratteristica che dipende da $\gamma$. Supponendo che la trasformazione sia adiabatica e trascurando l'attrito tra il pistone e il recipiente,
+(a) determini la variazione di pressione $\Delta P$. A tale scopo, utilizzi l'approssimazione
 $(1\pm\Delta V/V)^\gamma\approx1\pm\gamma\Delta V/V$, poiché la variazione relativa del volume è piccola,
-(b) trova la forza di ripristino che agisce nell'embolo mantenendo solo termini di ordine lineare in
+(b) determini la forza di richiamo che agisce sul pistone, mantenendo solo termini di ordine lineare in
 $y$,
-(c) determinare $\gamma$ in funzione del periodo di movimento dell'emblema e dei dati forniti nel problema.
+(c) determinare $\gamma$ in funzione del periodo del movimento del pistone e dei dati forniti nel problema.
 
 **Topic:** [[Oscillations & Waves]], [[Thermodynamics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[Ideal Gas Law (metodo)|Ideal Gas Law]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Gas (object)|Gas]], [[Piston (object)|Piston]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Gas (object)|Gas]], [[Piston (object)|Piston]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/126TjQkVftbX1zZc2xS476q9bibYXfqcM/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-04) The duration of this test is four hours and the student must remain in the classroom for at least
-90 minutes. Use if necessary:
-$\pi = 3$; constante universal gravitacional $G=7\times10^{-11}\ \text{m}^3/\text{kg s}^2$;
-$g=10\ \text{m/s}^2$; $c=3\times10^8\ \text{m/s}$; $\cos45^\circ=\text{sen}\,45^\circ=0,7$.
+04) The duration of this exam is four hours, and the student must remain in the room for at least
+Ninety (90) minutes. Use if necessary: $\pi = 3$; universal gravitational constant $G=7\times10^{-11}\ \text{m}^3/\text{kg s}^2$; $g=10\ \text{m/s}^2$; $c=3\times10^8\ \text{m/s}$; $\cos45^\circ=\text{sen}\,45^\circ=0,7$.
 
-3. To increase sound intensity, piano manufacturers install two or more strings to
-The same piano key. When the key is actuated a small hammer strikes them producing
-Exactly the same frequency of vibration. The rope must therefore be subject to the
-The same tension. Suppose the 440Hz note has three identical strings. If the voltage of a
-The frequency of the two strings decreases by 0,45% and the frequency of the other strings increases by 0,45%.
-When the corresponding key is triggered? Disregard the interaction between the strings. Use the
-aproximação $(1\pm x)^n\approx1\pm nx$ para $x\ll1$.
+3. To increase the sound intensity, piano manufacturers install two or more strings to
+The same piano key. When the key is pressed, a small hammer strikes the strings, producing exactly the same vibration frequency. Therefore, the strings must be subject to the same tension. Suppose the 440 Hz note has three identical strings. If the tension of one of these strings decreases by 0.45% and that of another string increases by 0.45%, what is the beat frequency when the corresponding key is pressed? Ignore the interaction between the strings. Use the approximation $(1\pm x)^n\approx1\pm nx$ for $x\ll1$.
 
-4. Eduard Rüchardt propôs um método simples para se medir a razão $\gamma=C_P/C_V$ de um gás ideal, onde
-$C_P$ is the heat capacity at constant pressure and $C_V$ the heat capacity at constant volume. A
-The next figure shows the arrangement used in a schematic manner. The container
-contains an ideal gas initially with a volume $V_0$, pressure $P_0$
-and it's in thermal equilibrium. The cylindrical bulkhead has a mass $m$, area of
-base $A$, height $L$ and is free to move along the vessel. In position
-The weight of the plunger is equal to the force exerted by the gas. O
-The embolus is removed from the equilibrium position by a small displacement $y$
-changing the state of the gas. The gas will exert a force on the embolism
-The restorer making it oscillate at a characteristic frequency which
-depende de $\gamma$. Assuming the transformation is adiabatic and
-and the friction between the casing and the container is disregarded,
-(a) find the pressure variation $\Delta P$. For this use the approximation
-$(1\pm\Delta V/V)^\gamma\approx1\pm\gamma\Delta V/V$, since the relative variation in volume is small,
-(b) find the restorative force acting on the embolus maintaining only linear terms in the
+4. Eduard Rüchardt proposed a simple method for measuring the ratio $\gamma=C_P/C_V$ of an ideal gas, where
+$C_P$ is the heat capacity at constant pressure, and $C_V$ is the heat capacity at constant volume. The figure beside shows the arrangement used schematically. The vessel contains a gas, regarded as ideal, initially with volume $V_0$ and pressure $P_0$, and it is in thermal equilibrium. The cylindrical piston has mass $m$, base area $A$, and height $L$, and is free to move along the vessel. In the equilibrium position, the weight of the piston equals the force exerted by the gas. The piston is displaced from the equilibrium position by a small displacement $y$, altering the state of the gas. The gas will exert a restoring force on the piston, causing it to oscillate with a characteristic frequency that depends on $\gamma$. Assuming that the transformation is adiabatic and neglecting the friction between the piston and the vessel,
+(a) Find the pressure variation $\Delta P$. To do this, use the approximation
+$(1\pm\Delta V/V)^\gamma\approx1\pm\gamma\Delta V/V$, since the relative change in volume is small,
+(b) find the restoring force acting on the piston, retaining only linear-order terms in
 $y$,
-(c) determine $\gamma$ in function of the time of movement of the hull and the data provided in the problem.
+(c) determine $\gamma$ as a function of the piston's movement period and the data provided in the problem.
 
 **Topic:** [[Oscillations & Waves]], [[Thermodynamics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[Ideal Gas Law (metodo)|Ideal Gas Law]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Gas (object)|Gas]], [[Piston (object)|Piston]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Gas (object)|Gas]], [[Piston (object)|Piston]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/126TjQkVftbX1zZc2xS476q9bibYXfqcM/view)
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2014 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/mirror,object/gear,object/disk"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2014 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/mirror,object/gear,object/disk,topic/geometric-optics,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -343,19 +293,11 @@ determine a velocidade da luz encontrada por Fizeau.
 
 <div class="qlang-split" data-lang="it"></div>
 
-5. La prima misurazione della velocità della luce basata su dati non astronomici è stata effettuata dal
-fisico francese Armand H. L. Fizeau nel 1849. La figura mostra un diagramma semplificato dell'apparecchio
-montato da Fizeau. Una fonte luminosa emette un raggio di luce che passa attraverso un divisore di fascia
-specchio semitransparente. Una parte della luce viene persa e l'altra parte passa tra i denti di un disco
-il dente è riflesso su uno specchio piano posizionato a $L$ dalla gearing. Il fascio
-riflessa nello specchio piano ritorna nello stesso modo ed è osservata in $O$. Il disco, che ha $N$
-i denti vengono quindi messi in rotazione e l'osservatore vede l'immagine intermittente. La velocità
-- Il livello di angolazione aumenta. Per una certa velocità angolare $\omega$
-la luce riflessa è completamente bloccata, cioè nessuna luce arriva all'osservatore.
-- **A.** Determina l'espressione per la velocità della luce in termini di variabili fornite nel testo.
-- **B.** Nell'esperimento di Fizeau il cambio aveva 720 denti, la distanza $L$ era di 8600 m
-e la velocità angolare con cui l'effetto è stato osservato era di 12,5 rotazioni al secondo. In questo caso,
-determina la velocità della luce trovata da Fizeau.
+5. La prima misura della velocità della luce basata su dati non astronomici fu effettuata dal
+Il fisico francese Armand H. L. Fizeau nel 1849. La figura mostra un diagramma semplificato dell'apparecchio montato da Fizeau. Una sorgente luminosa emette un raggio di luce che passa attraverso un divisore di fascio, uno specchio semitrasparente. Parte della luce va persa e l'altra parte passa tra i denti di un disco dentato, venendo riflessa da uno specchio piatto collocato a una distanza $L$ dall'ingranaggio. Il fascio riflesso dallo specchio piatto ritorna per lo stesso percorso ed è osservato in $O$. Il disco, che ha $N$ denti, viene quindi messo in rotazione e l'osservatore vede l'immagine intermittente. Man mano che la velocità angolare aumenta, le interruzioni diminuiscono. Per una certa velocità angolare $\omega$, la luce riflessa viene completamente ostruita, vale a dire che nessuna luce giunge all'osservatore.
+- **A.** Determina l'espressione per la velocità della luce in termini delle variabili fornite nel testo.
+- **B.** Nell'esperimento condotto da Fizeau, l'ingranaggio aveva 720 denti; la distanza $L$ era di 8600 m
+E la velocità angolare a cui l'effetto è stato osservato era di 12,5 rotazioni al secondo. In questo caso, determina la velocità della luce trovata da Fizeau.
 
 **Topic:** [[Geometric Optics]], [[Rotational Dynamics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
@@ -365,19 +307,11 @@ determina la velocità della luce trovata da Fizeau.
 
 <div class="qlang-split" data-lang="en"></div>
 
-5. The first measurement of the speed of light from non-astronomical data was made by the
-French physicist Armand H. L. Fizeau in 1849. The figure shows a simplified diagram of the apparatus
-It was assembled by Fizeau. A light source emits a beam of light that passes through a beam splitter 
-a semi-transparent mirror. Part of the light is lost and the other part goes between the teeth of a disc.
-The gear shall be positioned at a distance $L$ from the gear. The beam
-reflected in the flat mirror returns in the same direction and is observed at $O$. The disc, which has $N$
-The teeth are then put in rotation and the observer sees the intermittent image. As the speed
-angular increases interruptions decrease. For a certain angular speed $\omega$
-the reflected light is completely blocked, meaning no light reaches the observer.
-- **A.** Determine the expression for the speed of light in terms of the variables provided in the text.
-In the experiment conducted by Fizeau the gear had 720 teeth, the distance $L$ was 8600 m
-And the angular velocity at which the effect was observed was 12.5 revolutions per second. In this case,
-determine the speed of light found by Fizeau.
+5. The first measurement of the speed of light based on non-astronomical data was carried out by the
+French physicist Armand H. L. Fizeau in 1849. The figure shows a simplified diagram of the apparatus set up by Fizeau. A light source emits a beam of light that passes through a beam splitter—a semi-transparent mirror. Part of the light is lost, and the other part passes between the teeth of a toothed disk and is reflected by a plane mirror positioned at a distance $L$ from the gear. The beam reflected by the plane mirror returns along the same path and is observed at $O$. The disk, which has $N$ teeth, is then set in rotation, and the observer sees an intermittent image. As the angular velocity increases, the interruptions decrease. At a certain angular velocity $\omega$, the reflected light is completely blocked—that is, no light reaches the observer.
+- **A.** Determine the expression for the speed of light in terms of the variables given in the text.
+- **B.** In the experiment carried out by Fizeau, the gear had 720 teeth, and the distance $L$ was 8600 m
+And the angular velocity at which the effect was observed was 12.5 revolutions per second. In this case, determine the speed of light found by Fizeau.
 
 **Topic:** [[Geometric Optics]], [[Rotational Dynamics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
@@ -387,7 +321,7 @@ determine the speed of light found by Fizeau.
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2014 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/sphere"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2014 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/sphere,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -414,17 +348,8 @@ raio de luz foque no ponto $P$ e retorne paralelamente ao raio incidente?
 
 <div class="qlang-split" data-lang="it"></div>
 
-6. A differenza dei materiali non riflessi che diffondono l'a
-la luce in tutte le direzioni, materiali riflessivi come nastri e
-Le pellicole riflettenti sono costruite per restituire la luce
-direttamente alla sua fonte originale. Questo tipo di materiale
-aiuta a aumentare la visibilità in condizioni di scarsa qualità
-luminosità. all'inizio della produzione di questo tipo di materiale,
-micro-sfere di vetro venivano applicate su un fondo argento.
-Oggi si usa un film riflettente prismatico. La figura
-mostra un raggio di luce che si diffonde nell'aria e incide su una sfera semi-risposta con indice
-di rifrazione $\sqrt{3}$. Qual deve ser a razão entre a distância $h$ ($h\neq0$) e o raio da esfera para que esse
-il raggio di luce focalizza il punto $P$ e ritorna parallelo al raggio incidente?
+6. A differenza dei materiali non riflettenti che diffondono la
+Luce in tutte le direzioni: i materiali riflettenti, come le nastro e le pellicole riflettenti, sono progettati per restituire la luce direttamente alla sua sorgente originale. Questo tipo di materiale aiuta ad aumentare la visibilità in condizioni di scarsa luminosità. All'inizio della produzione di questo tipo di materiale, si applicavano microsfere di vetro su uno sfondo argentato. Oggi si utilizza una pellicola riflettente prismatica. La figura mostra un raggio di luce che si propaga nell'aria e incide su una sfera semi-specchiante con indice di rifrazione $\sqrt{3}$. Quale deve essere il rapporto tra la distanza $h$ ($h\neq0$) e il raggio della sfera affinché questo raggio di luce si focalizzi nel punto $P$ e ritorni parallelamente al raggio incidente?
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -434,17 +359,8 @@ il raggio di luce focalizza il punto $P$ e ritorna parallelo al raggio incidente
 
 <div class="qlang-split" data-lang="en"></div>
 
-6. Unlike non-reflective materials which spread the
-light in all directions, reflective materials such as tapes and
-Reflective films are built to return light.
-directly back to its original source. That kind of material
-helps to increase visibility in poor conditions
-The light. At the beginning of the production of this type of material,
-microspheres of glass were applied to a silver background.
-Nowadays, prismatic reflective film is used. The figure
-It shows a beam of light spreading through the air and impacting a semi-mirrored sphere with an index
-de refração $\sqrt{3}$. Qual deve ser a razão entre a distância $h$ ($h\neq0$) e o raio da esfera para que esse
-raio de luz foque no ponto $P$ e retorne paralelamente ao raio incidente?
+6. Unlike non-reflective materials that scatter the
+Light in all directions—reflective materials such as tapes and reflective films are designed to send light straight back to its original source. This type of material helps increase visibility in low-light conditions. In the early days of producing this type of material, glass microspheres were applied to a silver background. Today, a prismatic reflective film is used. The figure shows a ray of light propagating through air and striking a semi-mirrored sphere with refractive index $\sqrt{3}$. What should the ratio of the distance $h$ ($h\neq0$) to the radius of the sphere be for this ray of light to focus at point $P$ and return parallel to the incident ray?
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -454,7 +370,7 @@ raio de luz foque no ponto $P$ e retorne paralelamente ao raio incidente?
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2014 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/pendulum"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2014 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/pendulum,topic/oscillations-e-waves,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -476,12 +392,8 @@ Dados $\log(0,4) = -0,40$ e $\log(0,90) = -0,046$.
 
 <div class="qlang-split" data-lang="it"></div>
 
-7. Un semplice pendolo di lunghezza $L$ è posto a
-oscillare con un'apertura angolare di $60^\circ$. La massa
-pendolo colpisce un muro dove perde il 10,0% di
-la sua energia. Quante collisioni fa il pendolo con la
-- Un muro?
-I dati $\log(0,4) = -0,40$ e $\log(0,90) = -0,046$.
+7. Un pendolo semplice di lunghezza $L$ viene messo a
+Oscilla con un'apertura angolare di $60^\circ$. La massa pendolare collide con un muro, perdendo il 10,0% della propria energia. Quante collisioni compie il pendolo con il muro? Dati $\log(0,4) = -0,40$ e $\log(0,90) = -0,046$.
 
 **Topic:** [[Oscillations & Waves]], [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
@@ -491,12 +403,8 @@ I dati $\log(0,4) = -0,40$ e $\log(0,90) = -0,046$.
 
 <div class="qlang-split" data-lang="en"></div>
 
-7. A simple pendulum $L$ is placed at the
-oscilar com uma abertura angular de $60^\circ$. The mass
-The pendulum collides with a wall where it loses 10.0% of its
-your energy. How many collisions does the pendulum make with the
-The wall?
-Dados $\log(0,4) = -0,40$ e $\log(0,90) = -0,046$.
+7. A simple pendulum of length $L$ is set to
+Oscillate with an angular opening of $60^\circ$. The pendulum mass collides with a wall, at which point it loses 10.0% of its energy. How many collisions does the pendulum undergo with the wall? Given $\log(0,4) = -0,40$ and $\log(0,90) = -0,046$.
 
 **Topic:** [[Oscillations & Waves]], [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
@@ -506,7 +414,7 @@ Dados $\log(0,4) = -0,40$ e $\log(0,90) = -0,046$.
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2014 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/star,object/planet,object/nucleus"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2014 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/star,object/planet,object/nucleus,topic/nuclear-e-particle-physics,topic/astrophysics,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -534,16 +442,7 @@ massa atômica do He 4,003 u
 <div class="qlang-split" data-lang="it"></div>
 
 8. L'elemento principale presente nel Sole è l'idrogeno. È noto che quando la temperatura di un
-gás de hidrogênio atinge $15.000.000\ ^\circ\text{C}$ iniciam-se reações nucleares que convertem hidrogênio em
-hélio ($4H\to He$) produzindo energia. Si stima che solo il 10% della massa del sole sia in parte
-centrale del Sole dove la temperatura è sufficientemente alta per scatenare la reazione sopra.
-Possiamo avvicinarci al Sole con una sfera di $2,0\times10^{30}\ \text{kg}$ composta da idrogeno. La Terra sta
-una distanza di $1,5\times10^8\ \text{km}$ dal Sole e ogni secondo la sua atmosfera riceve $1400\ \text{J/m}^2$ di energia
-della radiazione solare. Sulla base di questi dati, calcoli il tempo di vita del Sole in secondi.
-Dati:
-massa atomica di H 1,008 u
-massa atomica di He 4,003 u
-1u (unità di massa atomica) = $1,7\times10^{-27}\ \text{kg}$
+Il gas di idrogeno raggiunge $15.000.000\ ^\circ\text{C}$; hanno inizio reazioni nucleari che convertono l'idrogeno in elio ($4H\to He$), producendo energia. Si stima che solo il 10% della massa del Sole si trovi nella parte centrale del Sole, dove la temperatura è sufficientemente alta da innescare la reazione sopra indicata. Possiamo approssimare il Sole con una sfera di $2,0\times10^{30}\ \text{kg}$ composta di idrogeno. La Terra si trova a una distanza di $1,5\times10^8\ \text{km}$ dal Sole e ogni secondo la sua atmosfera riceve $1400\ \text{J/m}^2$ di energia dalla radiazione solare. Sulla base di questi dati, stima la durata di vita del Sole in secondi. Dati: massa atomica dell'H 1,008 u, massa atomica dell'He 4,003 u, 1 u (unità di massa atomica) = $1,7\times10^{-27}\ \text{kg}$
 
 **Topic:** [[Nuclear & Particle Physics]], [[Astrophysics]], [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Mass-Energy Equivalence (metodo)|Mass-Energy Equivalence]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -554,16 +453,7 @@ massa atomica di He 4,003 u
 <div class="qlang-split" data-lang="en"></div>
 
 8. The main element present in the Sun is hydrogen. It is known that when the temperature of a
-The hydrogen gas reaches $15.000.000\ ^\circ\text{C}$ nuclear reactions begin which convert hydrogen into
-The energy efficiency of the helium ($4H\to He$) is determined by the energy efficiency of the helium. It is estimated that only 10% of the mass of the sun is in the
-central to the Sun where the temperature is high enough to trigger the reaction above.
-We can approach the Sun with a sphere of $2,0\times10^{30}\ \text{kg}$ composed of hydrogen. The Earth is
-a distance of $1,5\times10^8\ \text{km}$ from the Sun and every second its atmosphere receives $1400\ \text{J/m}^2$ energy
-The solar radiation. Based on this data, estimate the sun's lifetime in seconds.
-The data:
-H 1,008 u
-He atomic mass of 4,003 u
-1u (unidade de massa atômica) = $1,7\times10^{-27}\ \text{kg}$
+Hydrogen gas reaches $15.000.000\ ^\circ\text{C}$; nuclear reactions begin, converting hydrogen into helium ($4H\to He$) and producing energy. It is estimated that only 10% of the Sun's mass is in the Sun's central region, where the temperature is high enough to trigger the above reaction. We can approximate the Sun as a sphere of $2,0\times10^{30}\ \text{kg}$ made of hydrogen. The Earth is a distance of $1,5\times10^8\ \text{km}$ from the Sun, and each second its atmosphere receives $1400\ \text{J/m}^2$ of energy from solar radiation. Based on these data, estimate the Sun's lifetime in seconds. Data: atomic mass of H 1.008 u, atomic mass of He 4.003 u; 1 u (atomic mass unit) = $1,7\times10^{-27}\ \text{kg}$
 
 **Topic:** [[Nuclear & Particle Physics]], [[Astrophysics]], [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Mass-Energy Equivalence (metodo)|Mass-Energy Equivalence]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]], [[Physical Modeling (metodo)|Physical Modeling]]

@@ -48,6 +48,7 @@ Se $a^x = b^y = c^z$ e $b^2 = ac$, allora $y = ?$ [3]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Apuq2cIK4BBIXimvVUnM3VzmbwlIw9yr/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoSr2009-S.pdf)
 
 
 
@@ -96,6 +97,7 @@ Ciascuna delle figure di seguito raffigura una costellazione. Trova la strana. [
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Apuq2cIK4BBIXimvVUnM3VzmbwlIw9yr/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoSr2009-S.pdf)
 
 
 
@@ -134,6 +136,7 @@ La forza gravitazionale tra due sfere di oro solido uniformi identiche di raggio
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Apuq2cIK4BBIXimvVUnM3VzmbwlIw9yr/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoSr2009-S.pdf)
 
 
 
@@ -172,6 +175,7 @@ Un cubo di rame e un cubo di legno di volume $10^{-3}\ \text{m}^3$ sono inizialm
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Apuq2cIK4BBIXimvVUnM3VzmbwlIw9yr/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoSr2009-S.pdf)
 
 
 
@@ -210,6 +214,7 @@ Se il prodotto di tutti i numeri da 1 a 100 è divisibile da $2^n$, qual è il v
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Apuq2cIK4BBIXimvVUnM3VzmbwlIw9yr/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoSr2009-S.pdf)
 
 
 
@@ -285,6 +290,7 @@ Qual sarà il periodo approssimativo di Chandrayaan in orbita a 100 km sopra la 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Satellite (object)|Satellite]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Apuq2cIK4BBIXimvVUnM3VzmbwlIw9yr/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoSr2009-S.pdf)
 
 
 
@@ -333,6 +339,7 @@ Nella figura seguente, A, B e C sono tre posizioni della fonte luminosa rispetto
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Screen (object)|Screen]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1Apuq2cIK4BBIXimvVUnM3VzmbwlIw9yr/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoSr2009-S.pdf)
 
 
 
@@ -381,6 +388,7 @@ La figura seguente mostra la grafica scheletrica della costellazione di Orione. 
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1Apuq2cIK4BBIXimvVUnM3VzmbwlIw9yr/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoSr2009-S.pdf)
 
 
 
@@ -429,6 +437,7 @@ Trova la distanza focale risultante per il sistema di seguimento in cui il raggi
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1Apuq2cIK4BBIXimvVUnM3VzmbwlIw9yr/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoSr2009-S.pdf)
 
 
 
@@ -471,6 +480,7 @@ Quali delle seguenti osservazioni corrispondono alla affermazione che "Ogni sist
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Spring (object)|Spring]], [[Magnet (object)|Magnet]], [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1Apuq2cIK4BBIXimvVUnM3VzmbwlIw9yr/view)
+**Risposta:** **b, c, d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoSr2009-S.pdf)
 
 
 
@@ -509,6 +519,7 @@ Considera un cilindro sigillato con pistone di massa fissa, senza attrito, in mo
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]], [[Cylinder (object)|Cylinder]], [[Piston (object)|Piston]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1Apuq2cIK4BBIXimvVUnM3VzmbwlIw9yr/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoSr2009-S.pdf)
 
 
 
@@ -547,6 +558,7 @@ In uno dei ritrovamenti veramente rivoluzionari del XX secolo, Howard Carter sco
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1Apuq2cIK4BBIXimvVUnM3VzmbwlIw9yr/view)
+**Risposta:** **c, d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoSr2009-S.pdf)
 
 
 
@@ -585,6 +597,7 @@ Quale dei seguenti fenomeni è / sono utili, per stimare le distanze nell'Univer
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Star (object)|Star]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1Apuq2cIK4BBIXimvVUnM3VzmbwlIw9yr/view)
+**Risposta:** **a, b, d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoSr2009-S.pdf)
 
 
 
@@ -697,7 +710,7 @@ dove $a$, $b$, $c$, $d$ sono integri positivi. Trova $a$, $b$, $c$, $d$. [8]
 **Topic:** [[Mathematics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Sphere (object)|Sphere]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1Apuq2cIK4BBIXimvVUnM3VzmbwlIw9yr/view)
 
 
@@ -713,7 +726,7 @@ Kedar ha inviato un contenitore di marmi da Mumbai a Parag a Pune. Il contenitor
 **Topic:** [[Mathematics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Sphere (object)|Sphere]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1Apuq2cIK4BBIXimvVUnM3VzmbwlIw9yr/view)
 
 

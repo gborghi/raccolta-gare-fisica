@@ -10,6 +10,9 @@ pdf: gare di altri paesi/India/biologia/INBO2019-Question.pdf
 cluster: Meccanica
 n_problemi: '1'
 tags:
+  - topic/conservation-of-energy
+  - topic/rotational-dynamics
+  - topic/oscillations-e-waves
   - kg/prova
   - anno/2019
   - paese/India

@@ -10,6 +10,15 @@ pdf: gare di altri paesi/Germania/Rund1/52_IPhO_2021_1Rd_Aufgaben_Loesungen.pdf
 generator: llm-extracted
 tags:
   - kg/prova
+  - topic/modern-quantum-physics
+  - topic/electromagnetism
+  - topic/gravitation
+  - topic/newtonian-mechanics
+  - topic/circuits
+  - topic/thermodynamics
+  - topic/oscillations-e-waves
+  - topic/wave-optics
+  - topic/fluid-mechanics
 title: '[IPhO-DE 2021 Round 1]'
 ---
 

@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2016 — Teorica — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/newtonian-mechanics,argomento/meccanica,difficolta/5,multidisciplina/multi,object/rod"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2016 — Teorica — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/newtonian-mechanics,argomento/meccanica,difficolta/5,multidisciplina/multi,object/rod,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -71,17 +71,17 @@ The motion of the whole system is confined in the $x$-$y$ plane. The moment of i
 
 <div class="qlang-split" data-lang="it"></div>
 
-### Meccanica di un Lattice Deformabile (Marchi totali: 20)
+### Meccanica di una struttura reticolare deformabile (Punti totali: 20)
 
-Qui studiamo un reticolo deformabile appeso in presenza di gravità, che si comporta come un pendolo fisico deformabile. Ha un solo grado di libertà, cioè un solo modo di deformarsi, e la configurazione è completamente descritta da un angolo $\alpha$. Tali strutture sono state studiate dal famoso fisico James Maxwell nel XIX secolo, e recentemente sono stati scoperti alcuni comportamenti sorprendenti.
+Qui studiamo una struttura reticolare deformabile sospesa in presenza della gravità, che funge da pendolo fisico deformabile. Ha un solo grado di libertà, cioè un solo modo per deformarla, e la configurazione è interamente descritta da un angolo $\alpha$. Tali strutture sono state studiate dal celebre fisico James Maxwell nel XIX secolo, e di recente sono stati scoperti alcuni comportamenti sorprendenti.
 
-Come mostrato alla figura 1, le piastre triangolari identiche $N^2$ (triangolo rosso) sono liberamente inclinate da barre identiche e formano una rete $N \times N$ ($N > 1$). Le articolazioni dei vertici sono segnate da piccoli cerchi. I lati dei triangoli equilaterali e le barre hanno la stessa lunghezza $l$. Le linee tracciate nella figura rappresentano quattro tubi; ogni tubo limita i vertici $N$ (cerchi grigi) sul bordo e i vertici $N$ possono scivolare nel tubo, cioè Il tubo è come una rotaia scorrevole.
+Come mostrato nella figura 1, $N^2$ piastre triangolari identiche (triangolo rosso) sono articolate liberamente tramite aste identiche e formano una $N \times N$ struttura a traliccio ($N > 1$). Le cerniere ai vertici sono indicate da piccoli cerchi. I lati dei triangoli equilateri e le aste hanno la stessa lunghezza $l$. Le linee tratteggiate nella figura rappresentano quattro tubi; ciascun tubo delimita $N$ vertici (cerchi grigi) sul bordo, e i $N$ vertici possono scorrere all'interno del tubo, cioè il tubo è come una guida scorrevole.
 
-I quattro tubi sono collegati in forma di diamante con due angoli fissati a $60^\circ$ e altri due angoli a $120^\circ$ come mostrato alla figura 1. Ogni piastra ha una densità uniforme con massa $M$ e le altre parti del sistema sono senza massa. La configurazione della rete è determinata in modo unico dall'angolo $\alpha$, dove $0^\circ \le \alpha \le 60^\circ$ (vedere gli esempi di angolo diverso $\alpha$ nella figura 1). Il sistema è appeso verticalmente come una "ritina" con il tubo superiore fissato lungo la direzione orizzontale.
+I quattro tubi sono collegati a formare un rombo, con due angoli fissati a $60^\circ$ e gli altri due angoli a $120^\circ$, come mostrato nella Figura 1. Ogni piastra ha una densità uniforme e una massa di $M$, mentre le altre parti del sistema sono prive di massa. La configurazione della struttura reticolare è determinata in modo univoco dall'angolo $\alpha$, dove $0^\circ \le \alpha \le 60^\circ$ (si vedano gli esempi di diversi angoli $\alpha$ nella Figura 1). Il sistema è sospeso verticalmente a mo' di "tenda", con il tubo superiore fissato lungo la direzione orizzontale.
 
-Il sistema di coordinate è mostrato nella figura 2. Il livello zero dell'energia potenziale è definito a $y = 0$. Una piastra triangolare è indicata da una coppia di indici $(m,n)$, dove $m, n = 0, 1, 2, \cdots, N-1$ rappresenta l'ordine nelle direzioni $x$ e $y$ rispettivamente. $A(m,n)$, $B(m,n)$ e $C(m,n)$ indicano le posizioni dei 3 vertici del triangolo $(m,n)$. Il vertice superiore sinistro, $A(0,0)$ (il grande cerchio nero), è fisso.
+Il sistema di coordinate è mostrato nella Figura 2. Il livello zero dell'energia potenziale è definito in $y = 0$. Una piastra triangolare è indicata da una coppia di indici $(m,n)$, dove $m, n = 0, 1, 2, \cdots, N-1$ rappresenta l'ordine rispettivamente nelle direzioni $x$ e $y$. $A(m,n)$, $B(m,n)$ e $C(m,n)$ indicano le posizioni dei 3 vertici del triangolo $(m,n)$. Il vertice in alto a sinistra, $A(0,0)$ (il grande cerchio nero), è fisso.
 
-Il movimento di tutto il sistema è confinato nel piano $x$-$y$. Il momento di inerzia di una piastra triangolare equilaterale uniforme intorno al suo centro di massa è $I = Ml^2/12$. L'accelerazione della caduta libera è $g$. Per indicare rispettivamente l'energia cinetica e l'energia potenziale si utilizza $E_k$ e $E_p$.
+Il moto dell'intero sistema è confinato nel piano $x$-$y$. Il momento d'inerzia di una lamina triangolare equilatera uniforme rispetto al suo centro di massa è $I = Ml^2/12$. L'accelerazione di caduta libera è $g$. Si prega di usare $E_k$ e $E_p$ per indicare rispettivamente l'energia cinetica e l'energia potenziale.
 
 ![[APhO_2016_theory_Q1_p1_f1.png]]
 *Figura 1*
@@ -89,31 +89,31 @@ Il movimento di tutto il sistema è confinato nel piano $x$-$y$. Il momento di i
 ![[APhO_2016_theory_Q1_p2_f1.png]]
 *Figura 2*
 
-**Sezione A:** Quando $N=2$ (come mostrato alla figura 3):
+**Sezione A:** Quando $N=2$ (come mostrato nella figura 3):
 
 ![[APhO_2016_theory_Q1_p2_f2.png]]
 *Figura 3*
 
-Qual è l'energia potenziale $E_p$ del sistema per un angolo generale $\alpha$ quando $N = 2$? *(2 punti) *
+**A1** Qual è l'energia potenziale $E_p$ del sistema per un angolo generico $\alpha$ quando $N = 2$? *(2 punti)*
 
-**A2** Qual è l'angolo di equilibrio $\alpha_0$ del sistema sotto la gravità quando $N = 2$? *(1 punto) *
+**A2** Qual è l'angolo di equilibrio $\alpha_0$ del sistema in presenza di gravità quando $N = 2$? *(1 punto)*
 
-**A3** Il sistema segue una semplice oscillazione armonica sotto una piccola perturbazione dall'equilibrio. Calcolare l'energia cinetica di questo sistema in termini di $\Delta\dot{\alpha} \equiv \mathrm{d}(\Delta\alpha)/\mathrm{d}t$. Calcolare la frequenza di oscillazione $f_k$ quando $N = 2$. *(5 punti) *
+**A3** Il sistema compie un'oscillazione armonica semplice sotto una piccola perturbazione rispetto all'equilibrio. Calcola l'energia cinetica di questo sistema in funzione di $\Delta\dot{\alpha} \equiv \mathrm{d}(\Delta\alpha)/\mathrm{d}t$. Calcola la frequenza di oscillazione $f_k$ quando $N = 2$. *(5 punti)*
 
-**Sezione B:** Per $N$ arbitrario:
+**Sezione B:** Per un arbitrario $N$:
 
-**B1** Qual è l'angolo di equilibrio $\alpha_0^*$ sotto la gravità quando $N$ è arbitrario? *(3 punti) *
+**B1** Qual è l'angolo di equilibrio $\alpha_0^*$ sotto l'azione della gravità quando $N$ è arbitrario? *(3 punti)*
 
-**B2** Considerare il caso in cui $N \to \infty$. In caso di piccola perturbazione dell'angolo $\alpha$, il cambiamento di energia potenziale del sistema è $\Delta E_p \propto N^{\gamma_1}$, l'energia cinetica del sistema è $E_k \propto N^{\gamma_2}$ e la frequenza di oscillazione è $f_k^* \propto N^{\gamma_3}$. Trova i valori di $\gamma_1$, $\gamma_2$ e $\gamma_3$. *(3 punti) *
+**B2** Si consideri il caso in cui $N \to \infty$. Sotto una piccola perturbazione dell'angolo $\alpha$, la variazione dell'energia potenziale del sistema è $\Delta E_p \propto N^{\gamma_1}$, l'energia cinetica del sistema è $E_k \propto N^{\gamma_2}$ e la frequenza di oscillazione è $f_k^* \propto N^{\gamma_3}$. Determinare i valori di $\gamma_1$, $\gamma_2$ e $\gamma_3$. *(3 punti)*
 
-**Sezione C:** Si esercita una forza su uno dei vertici del triangolo $3N^2$ in modo che il sistema si mantenga a $\alpha_m = 60^\circ$.
+**Sezione C:** Su uno dei vertici del triangolo $3N^2$ viene esercitata una forza affinché il sistema si mantenga a $\alpha_m = 60^\circ$.
 
 ![[APhO_2016_theory_Q1_p3_f1.png]]
 *Figura 4*
 
-Quale vertice dovremmo scegliere per ridurre al minimo l'entità di questa forza? *(1 punto) *
+**C1** Quale vertice dovremmo scegliere per minimizzare il modulo di questa forza? *(1 punto)*
 
-**C2** Qual è la direzione e la magnitudine di questa forza minima? Descrivere la direzione in termini di angolo $\theta_F$ definito nella figura 4. *(5 punti) *
+**C2** Quali sono la direzione e l'intensità di questa forza minima? Descrivi la direzione in termini dell'angolo $\theta_F$ definito nella Figura 4. *(5 punti)*
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1himL7gcOG3jHU6iF0WC9bKqGaZjRFrMc/view)
 
@@ -124,7 +124,7 @@ Quale vertice dovremmo scegliere per ridurre al minimo l'entità di questa forza
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="APhO 2016 — Teorica — Quesito 2" data-tags="kg/prova,paese/Asia,comp/APhO,topic/astrophysics,argomento/gravitazione-e-astrofisica,difficolta/5,multidisciplina/multi,object/photon,object/star,object/lens"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="APhO 2016 — Teorica — Quesito 2" data-tags="kg/prova,paese/Asia,comp/APhO,topic/astrophysics,argomento/gravitazione-e-astrofisica,difficolta/5,multidisciplina/multi,object/photon,object/star,object/lens,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -192,57 +192,57 @@ For your information, in 1998, a new type of energy component of our universe is
 
 <div class="qlang-split" data-lang="it"></div>
 
-### L'Universo in espansione (Marchi totali: 20)
+### L'universo in espansione (Punteggio totale: 20)
 
-Il fatto più notevole della cosmologia è che il nostro universo si sta espandendo. Lo spazio si crea continuamente con il passare del tempo. L'espansione dello spazio indica che, quando l'universo si espande, la distanza tra gli oggetti nel nostro universo si espande anche. È conveniente utilizzare il sistema di coordinate $\vec{r} = (x, y, z)$ "comoving" per etichettare i punti nel nostro universo in espansione, in cui la distanza di coordinate $\Delta r = |\vec{r}_2 - \vec{r}_1| = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2 + (z_2 - z_1)^2}$ tra gli oggetti 1 e 2 non cambia. (Qui non presumiamo alcun movimento particolare, cioè: La situazione è illustrata nella figura seguente (la figura ha due dimensioni spaziali, ma il nostro universo ha in realtà tre dimensioni spaziali).
+Il fatto più rilevante in cosmologia è che il nostro universo si sta espandendo. Lo spazio viene creato continuamente con il trascorrere del tempo. L'espansione dello spazio indica che, quando l'universo si espande, anche la distanza tra gli oggetti del nostro universo aumenta. È comodo utilizzare il sistema di coordinate "comoventi" $\vec{r} = (x, y, z)$ per etichettare i punti nel nostro universo in espansione, in cui la distanza di coordinate $\Delta r = |\vec{r}_2 - \vec{r}_1| = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2 + (z_2 - z_1)^2}$ tra gli oggetti 1 e 2 non cambia. (Qui si assume l'assenza di moto peculiare, cioè l'assenza di un moto aggiuntivo di tali oggetti rispetto al moto determinato dall'espansione dell'universo.) La situazione è illustrata nella figura sottostante (la figura ha due dimensioni spaziali, ma il nostro universo ha in realtà tre dimensioni spaziali).
 
 ![[APhO_2016_theory_Q2_p1_f1.png]]
 
-La moderna teoria della cosmologia si basa sulla relatività generale di Einstein. Tuttavia, se si propone una corretta ipotesi, è possibile anche una comprensione semplificata nel quadro della teoria della gravità di Newton. Le seguenti domande riguardano la gravità di Newton.
+La teoria moderna della cosmologia si fonda sulla relatività generale di Einstein. Tuttavia, con opportune ipotesi, è possibile anche una comprensione semplificata nell'ambito della teoria della gravitazione di Newton. Nelle domande seguenti, lavoreremo nell'ambito della gravitazione newtoniana.
 
-Per misurare la distanza fisica, viene introdotto un "fattore di scala" $a(t)$ in modo tale che la distanza fisica $\Delta r_p$ tra i punti di commutazione $\vec{r}_1$ e $\vec{r}_2$ sia
+Per misurare la distanza fisica, si introduce un "fattore di scala" $a(t)$ tale che la distanza fisica $\Delta r_p$ tra i punti comoventi $\vec{r}_1$ e $\vec{r}_2$ sia
 
 $$\Delta r_p = a(t)\Delta r,$$
 
-L'espansione dell'universo implica che $a(t)$ è una funzione crescente del tempo.
+L'espansione dell'universo implica che $a(t)$ sia una funzione crescente del tempo.
 
-Su grandi scale  scale molto più grandi delle galassie e dei loro ammassi  il nostro universo è approssimativamente omogeneo e isotropo. Quindi consideriamo un modello giocattolo del nostro universo, che è pieno di particelle uniformemente distribuite. Ci sono così tante particelle, che le modelliamo come un fluido continuo. Inoltre, presumiamo che il numero di particelle sia conservato.
+Su scale ampie — scale molto maggiori delle galassie e dei loro ammassi — il nostro universo è approssimativamente omogeneo e isotropo. Consideriamo dunque un modello semplificato del nostro universo, riempito da particelle distribuite uniformemente. Le particelle sono così numerose che le modelliamo come un fluido continuo. Inoltre, supponiamo che il numero di particelle sia conservato.
 
-Attualmente, il nostro universo è dominato da materia non relativistica, la cui energia cinetica è trascurabile rispetto alla sua energia di massa. Let $\rho_m(t)$ be the physical energy density (i.e. energia per unità di volume fisico, dominata dall'energia di massa per la materia non relativistica e l'energia potenziale gravitazionale non è contabile come parte della "densità di energia fisica") della materia non relativistica nel tempo $t$. Utilizziamo $t_0$ per indicare il tempo presente.
+Attualmente, il nostro universo è dominato dalla materia non relativistica, la cui energia cinetica è trascurabile rispetto alla sua energia di massa. Sia $\rho_m(t)$ la densità di energia fisica (ossia l'energia per unità di volume fisico; per la materia non relativistica, tale densità è dominata dall'energia di massa, e l'energia potenziale gravitazionale non è conteggiata come parte della "densità di energia fisica") della materia non relativistica al tempo $t$. Utilizziamo $t_0$ per indicare il tempo presente.
 
-**A** Derivare l'espressione di $\rho_m(t)$ al tempo $t$ in termini di $a(t)$, $a(t_0)$ e $\rho_m(t_0)$. *(2 punti) *
+**A** Ricava l'espressione di $\rho_m(t)$ al tempo $t$ in funzione di $a(t)$, $a(t_0)$ e $\rho_m(t_0)$. *(2 punti)*
 
-Oltre alla materia non relativistica, c'è anche una piccola quantità di radiazioni nel nostro universo attuale, che è fatta di particelle senza massa, ad esempio, fotoni. La lunghezza d'onda fisica delle particelle senza massa aumenta con l'espansione dell'universo come $\lambda_p \propto a(t)$. La densità di energia fisica della radiazione deve essere $\rho_r(t)$.
+Oltre alla materia non relativistica, nel nostro universo attuale è presente anche una piccola quantità di radiazione, composta da particelle prive di massa, ad esempio i fotoni. La lunghezza d'onda fisica delle particelle prive di massa aumenta con l'espansione dell'universo secondo $\lambda_p \propto a(t)$. Sia $\rho_r(t)$ la densità energetica fisica della radiazione.
 
-**B** Derivare la densità di energia fisica per la radiazione $\rho_r(t)$ al tempo $t$ in termini di $a(t)$, $a(t_0)$ e $\rho_r(t_0)$. *(2 punti) *
+**B** Deriva la densità di energia fisica della radiazione $\rho_r(t)$ al tempo $t$ in funzione di $a(t)$, $a(t_0)$ e $\rho_r(t_0)$. *(2 punti)*
 
-Considera un gas di fotoni non interagiscono che ha distribuzione di equilibrio termico. In questa situazione, la temperatura del fotone dipende dal tempo come $T(t) \propto [a(t)]^\gamma$.
+Si consideri un gas di fotoni non interagenti che presenta una distribuzione di equilibrio termico. In questa situazione, la temperatura del fotone dipende dal tempo secondo $T(t) \propto [a(t)]^\gamma$.
 
-**C** Calcolare il valore numerico di $\gamma$. *(2 punti) *
+**C** Calcola il valore numerico di $\gamma$. *(2 punti)*
 
-Considera la termodinamica di un tipo di particella X non interagisce. Si noti che l'espansione dello spazio è abbastanza lenta e termicamente isolata in modo tale che l'entropia di X è una costante nel tempo. La densità di energia fisica di X deve essere $\rho_X(t)$, che include energia di massa e energia interna. La pressione fisica deve essere $p_X(t)$.
+Si consideri la termodinamica di un tipo di particelle X non interagenti. Si noti che l'espansione dello spazio è sufficientemente lenta e il sistema è termicamente isolato, cosicché l'entropia di X rimane costante nel tempo. Si indichi con $\rho_X(t)$ la densità di energia fisica di X, che comprende l'energia di massa e l'energia interna. Si indichi con $p_X(t)$ la pressione fisica.
 
-**D** Derivati $\mathrm{d}\rho_X(t)/\mathrm{d}t$ in termini di $a(t)$, $\mathrm{d}a(t)/\mathrm{d}t$, $\rho_X(t)$ e $p_X(t)$. *(4 punti) *
+**D** Deriva $\mathrm{d}\rho_X(t)/\mathrm{d}t$ in funzione di $a(t)$, $\mathrm{d}a(t)/\mathrm{d}t$, $\rho_X(t)$ e $p_X(t)$. *(4 punti)*
 
-Considera una stella $S$. Al momento attuale $t_0$, la stella si trova a una distanza fisica $r_p = a(t_0)r$ da noi, dove $r$ è la distanza di commutazione. Qui ignoriamo il peculiare movimento, cioè Supponiamo che sia la stella che noi seguiamo l'espansione dell'universo senza ulteriore movimento.
+Si consideri una stella $S$. Al tempo attuale $t_0$, la stella si trova a una distanza fisica di $r_p = a(t_0)r$ da noi, dove $r$ è la distanza comovente. Qui si trascura il moto peculiare, cioè si assume che sia la stella sia noi seguano semplicemente l'espansione dell'universo senza un moto aggiuntivo.
 
-La stella emette energia sotto forma di luce a potenza $P_a$, che è isotròpica in ogni direzione. Usiamo un telescopio per osservare la luce delle stelle. Per semplicità, supponiamo che il telescopio possa osservare tutte le frequenze della luce con efficienza del 100%. La superficie della lente del telescopio deve essere $A$.
+La stella emette energia sotto forma di luce con una potenza di $P_a$, isotropa in ogni direzione. Usiamo un telescopio per osservare la sua luce stellare. Per semplicità, si supponga che il telescopio possa osservare tutte le frequenze della luce con un'efficienza del 100%. Sia $A$ l'area della lente del telescopio.
 
-**E** Derivare la potenza ricevuta dal telescopio $P_t$ dalla stella $S$, come funzione di $r$, $A$, $P_a$, il fattore di scala $a(t_e)$ al tempo di emissione della luce stellare $t_e$, e il presente (cioè al momento dell'osservazione) fattore di scala $a(t_0)$. *(4 punti) *
+**E** Deriva la potenza ricevuta dal telescopio $P_t$ proveniente dalla stella $S$, in funzione di $r$, $A$, $P_a$, del fattore di scala $a(t_e)$ al tempo $t_e$ di emissione della luce stellare, e del fattore di scala attuale (ossia al tempo dell'osservazione) $a(t_0)$. *(4 punti)*
 
-Se non ci fosse la gravità, la velocità di espansione dell'universo dovrebbe essere costante. Nel quadro di Newton, questo può essere compreso come che, senza forza, la materia si allontana l'una dall'altra con velocità costante e quindi $\mathrm{d}a(t)/\mathrm{d}t$ è una costante a seconda della condizione iniziale.
+Se non ci fosse la gravità, la velocità di espansione dell'universo dovrebbe essere una costante. Nel quadro newtoniano, ciò può essere inteso nel senso che, in assenza di forze, la materia si allontana semplicemente l'una dall'altra a velocità costante e quindi $\mathrm{d}a(t)/\mathrm{d}t$ è una costante che dipende dalla condizione iniziale.
 
-Consideriamo ora come la gravità di Newton influisce sul fattore di scala $a(t)$, in un universo pieno di materia non relativistica in modo omogeneo e isotropo.
+Consideriamo ora come la gravità di Newton influisca sul fattore di scala $a(t)$, in un universo pieno di materia non relativistica in modo omogeneo e isotropo.
 
 ![[APhO_2016_theory_Q2_p3_f1.png]]
 
-Come illustrato nella figura precedente, supponiamo che C sia il centro del nostro universo (questa ipotesi può essere rimossa nella relatività generale di Einstein, che è al di là del campo di applicazione di questa domanda). Tagliamo la materia in gusci intorno a C. Concentriamoci su una scia sottile (la sfera nella figura precedente) la cui distanza di commutazione dal centro è $r$ (ricordate che questa distanza di commutazione è una costante nel tempo).
+Come illustrato nella figura sopra, supponiamo che C sia il centro del nostro universo (questa ipotesi può essere rimossa nella relatività generale di Einstein, che esula dall'ambito di questa domanda). Suddividiamo la materia in gusci attorno a C. Concentriamoci su un singolo guscio sottile (la sfera nella figura sopra), il cui raggio comovente dal centro è $r$ (si ricordi che questo raggio comovente è una costante nel tempo).
 
-**F** Utilizzare il movimento del guscio per trovare una relazione tra $\mathrm{d}a(t)/\mathrm{d}t$, $a(t)$ e la densità di energia di massa $\rho(t)$. (Nella relazione finale, se si incontra una costante a seconda della condizione iniziale, può essere mantenuta come è.) *(5 punti) *
+**F** Utilizza il moto del guscio per trovare una relazione tra $\mathrm{d}a(t)/\mathrm{d}t$, $a(t)$ e la densità di energia di massa $\rho(t)$. (Nella relazione finale, se incontri una costante che dipende dalla condizione iniziale, puoi lasciarla com'è.) *(5 punti)*
 
-**G** Sulla base del modello descritto nella Parte (F), l'espansione dell'universo è (a) in accelerazione oppure (b) in decelerazione? Scegli tra le lettere a) o b). *(1 punto) *
+**G** Sulla base del modello descritto nella Parte (F), l'espansione dell'universo è (a) in accelerazione oppure (b) in decelerazione? Scegli tra (a) e (b). *(1 punto)*
 
-Per la vostra informazione, nel 1998, è stato scoperto un nuovo tipo di componente energetico del nostro universo. In effetti, modifica la conclusione della parte (G).
+A tua conoscenza, nel 1998 è stato scoperto un nuovo tipo di componente energetica del nostro universo. In realtà, ciò modifica la conclusione nella Parte (G).
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1sC44BEA-0XzMtMm_Mflqs4Hzp645y4Ol/view)
 
@@ -253,7 +253,7 @@ Per la vostra informazione, nel 1998, è stato scoperto un nuovo tipo di compone
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="APhO 2016 — Teorica — Quesito 3" data-tags="kg/prova,paese/Asia,comp/APhO,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/electron"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="APhO 2016 — Teorica — Quesito 3" data-tags="kg/prova,paese/Asia,comp/APhO,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/electron,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -356,92 +356,92 @@ In materials with spin-orbit coupling (spin-spin couplings can be ignored), an e
 
 <div class="qlang-split" data-lang="it"></div>
 
-### Effetti del campo magnetico sui superconduttori (Marchi totali: 20)
+### Effetti del campo magnetico sui superconduttori (Punti totali: 20)
 
-Un elettrone è una particella elementare che porta una carica elettrica e un momento magnetico intrinseco legato al suo momento angolare di spin. A causa delle interazioni di Coulomb, gli elettroni nel vuoto si respingono a vicenda. Tuttavia, in alcuni metalli, la forza netta tra gli elettroni può diventare attrattiva a causa delle vibrazioni della rete. Quando la temperatura del metallo è sufficientemente bassa, inferiore a una certa temperatura critica $T_c$, gli elettroni con momenti opposti e rotazioni opposte possono formare coppie chiamate coppie Cooper. Formando coppie Cooper, ogni elettrone riduce la propria energia di $\Delta$ rispetto a un elettrone in propagazione libera nel metallo, che ha energia $\dfrac{p^2}{2m_e}$, dove $p$ è il momento e $m_e$ è la massa di un elettrone. Le coppie Cooper possono fluire senza resistenza e il metallo diventa un superconduttore.
+Un elettrone è una particella elementare che porta carica elettrica e un momento magnetico intrinseco legato al suo momento angolare di spin. A causa delle interazioni coulombiane, gli elettroni nel vuoto si respingono a vicenda. Tuttavia, in alcuni metalli, la forza netta tra gli elettroni può diventare attrattiva a causa delle vibrazioni del reticolo. Quando la temperatura del metallo è sufficientemente bassa, inferiore a una certa temperatura critica $T_c$, gli elettroni con momenti opposti e spin opposti possono formare coppie chiamate coppie di Cooper. Formando coppie di Cooper, ciascun elettrone riduce la propria energia di $\Delta$ rispetto a un elettrone che si propaga liberamente nel metallo e ha energia $\dfrac{p^2}{2m_e}$, dove $p$ è il momento e $m_e$ è la massa di un elettrone. Le coppie di Cooper possono fluire senza resistenza e il metallo diventa un superconduttore.
 
-Tuttavia, anche a temperature inferiori a $T_c$, la superconduttività può essere distrutta se il superconduttore è sotto l'influenza di un campo magnetico esterno. In questo problema, si scoprirà come coppie Cooper possono essere distrutte da campi magnetici esterni attraverso due effetti.
+Tuttavia, anche a temperature inferiori a $T_c$, la superconduttività può essere distrutta se il superconduttore è sottoposto all'influenza di un campo magnetico esterno. In questo problema, determinerai in che modo i coppie di Cooper possono essere distrutte dai campi magnetici esterni tramite due effetti.
 
-Il primo è chiamato effetto paramagnetico, in cui tutti gli elettroni possono abbassare la loro energia allineando i momenti magnetici elettronici paralleli al campo magnetico invece di formare coppie Cooper con spin opposti.
+Il primo è chiamato effetto paramagnetico, in cui tutti gli elettroni possono abbassare la propria energia allineando i momenti magnetici elettronici parallelamente al campo magnetico, invece di formare coppie di Cooper con spin opposti.
 
-Il secondo è chiamato effetto diamagnetico, in cui aumentare il campo magnetico cambierà il movimento orbitale delle coppie Cooper e aumenterà la loro energia. Quando il campo magnetico applicato è più forte di un valore critico $B_c$, questo aumento di energia diventa superiore a $2\Delta$. Di conseguenza, gli elettroni non preferiscono formare coppie Cooper.
+Il secondo è chiamato effetto diamagnetico: in esso, l'aumento del campo magnetico modifica il moto orbitale delle coppie di Cooper e ne aumenta l'energia. Quando il campo magnetico applicato è più intenso di un valore critico $B_c$, questo aumento di energia diventa superiore a $2\Delta$. Di conseguenza, gli elettroni non hanno la tendenza a formare coppie di Cooper.
 
-Recentemente, è stato scoperto un tipo di superconduttore chiamato superconduttore Ising. Questi superconduttori possono sopravvivere anche quando il campo magnetico applicato è forte come 60 Tesla, paragonabile ai più grandi campi magnetici che possono essere creati nei laboratori. Scoprirai perché i superconduttori Ising possono superare sia gli effetti paramagnetistici che i diamagnetistici dei campi magnetici.
+Di recente è stato scoperto un tipo di superconduttore chiamato superconduttori di Ising. Questi superconduttori possono sopravvivere anche quando il campo magnetico applicato raggiunge i 60 tesla, un valore paragonabile ai campi magnetici più intensi che si possono generare in laboratorio. Determinerai il motivo per cui i superconduttori di Ising possono superare sia gli effetti paramagnetici sia quelli diamagnetici dei campi magnetici.
 
 #### A. Un elettrone in un campo magnetico
 
-Consideriamo un anello con raggio $r$, carica $-e$ e massa $m$. La massa e la densità di carica intorno all'anello sono uniformi (come mostrato alla figura 1).
+Consideriamo un anello con raggio $r$, carica $-e$ e massa $m$. La massa e la densità di carica intorno all'anello sono uniformi (come mostrato nella Figura 1).
 
 ![[APhO_2016_theory_Q3_p2_f1.png]]
 *Figura 1*
 
-**A1** Qual è il momento angolare $\vec{L}$ (magnitude e direzione) di questo anello se l'anello ruota con velocità angolare $\dot{\phi}$? *(2 punti) *
+**A1** Qual è il momento angolare $\vec{L}$ (modulo e direzione) di questo anello se l'anello ruota con velocità angolare $\dot{\phi}$? *(2 punti)*
 
-**A2** La magnitudine del momento magnetico è definita come $|\vec{M}| = IA$, dove $I$ è la corrente e $A$ è l'area dell'anello. Qual è la relazione tra il momento magnetico $\vec{M}$ e il momento angolare $\vec{L}$ dell'anello? *(2 punti) *
+**A2** Il modulo del momento magnetico è definito come $|\vec{M}| = IA$, dove $I$ è la corrente e $A$ è l'area dell'anello. Qual è la relazione tra il momento magnetico $\vec{M}$ e il momento angolare $\vec{L}$ dell'anello? *(2 punti)*
 
-Supponiamo che la direzione normale dell'anello sia $\vec{n}$ e che esso faccia un angolo $\theta$ con il campo magnetico applicato come mostrato alla figura 2.
+Supponiamo che la direzione normale dell'anello sia $\vec{n}$ e che formi un angolo $\theta$ con il campo magnetico applicato, come mostrato nella Figura 2.
 
 ![[APhO_2016_theory_Q3_p2_f2.png]]
 *Figura 2*
 
-**A3** Per l'anello descritto nella parte (A1), qual è l'energia potenziale $U$ di questo anello se l'anello è posizionato in un campo magnetico uniforme $B_z$ che punta nella direzione $z$? Dovresti assumere che l'energia potenziale sia zero quando $\theta = \pi/2$. *(2 punti) *
+**A3** Per l'anello descritto nella Parte (A1), qual è l'energia potenziale $U$ di questo anello se l'anello viene collocato in un campo magnetico uniforme $B_z$ diretto verso la direzione $z$? Si deve supporre che l'energia potenziale sia nulla quando $\theta = \pi/2$. *(2 punti)*
 
-Un elettrone porta una quantità di moto angolare intrinseco, che si chiama spin. Sappiamo che la magnitudine di spin in una particolare direzione è $\dfrac{\hbar}{2}$, dove $\hbar = h/2\pi$ e $h$ è la costante di Planck.
+Un elettrone possiede un momento angolare intrinseco, chiamato spin. Sappiamo che il modulo dello spin in una direzione specifica è $\dfrac{\hbar}{2}$, dove $\hbar = h/2\pi$ e $h$ è la costante di Planck.
 
-**A4** Quali sono i valori dell'energia potenziale $U_\mathrm{up}$ e $U_\mathrm{down}$ per gli elettroni con rotazioni parallele e antiparallelle rispettivamente al campo magnetico applicato? Si prega di esprimere i risultati in termini di magnetone di Bohr $\mu_B = \dfrac{e\hbar}{2m_e} = 5.788\times10^{-5}\ \mathrm{eV\cdot T^{-1}}$ e di forza del campo magnetico $B$. *(1 punto) *
+**A4** Quali sono i valori dell'energia potenziale $U_\mathrm{up}$ e $U_\mathrm{down}$ per elettroni con spin parallelo e antiparallelo rispettivamente rispetto al campo magnetico applicato? Si prega di esprimere i risultati in termini del magnetone di Bohr $\mu_B = \dfrac{e\hbar}{2m_e} = 5.788\times10^{-5}\ \mathrm{eV\cdot T^{-1}}$ e dell'intensità del campo magnetico $B$. *(1 punto)*
 
-**A5** Secondo la meccanica quantistica, le energie potenziali $\tilde{U}_\mathrm{up}$ e $\tilde{U}_\mathrm{down}$ sono il doppio dei valori $U_\mathrm{up}$ e $U_\mathrm{down}$ della parte (A4). Supponendo che il campo magnetico applicato sia 1 Tesla. Qual è l'energia potenziale $\tilde{U}_\mathrm{up}$ e $\tilde{U}_\mathrm{down}$ per un elettrone con spin parallelo e antiparallelo rispettivamente al campo magnetico applicato? Nel resto di questa domanda, per i calcoli è necessario utilizzare le espressioni $\tilde{U}_\mathrm{up}$ e $\tilde{U}_\mathrm{down}$. *(1 punto) *
+**A5** Secondo la meccanica quantistica, l'energia potenziale $\tilde{U}_\mathrm{up}$ e $\tilde{U}_\mathrm{down}$ è il doppio dei valori $U_\mathrm{up}$ e $U_\mathrm{down}$ riscontrati nella Parte (A4). Si assuma che il campo magnetico applicato sia di 1 Tesla. Quali sono l'energia potenziale $\tilde{U}_\mathrm{up}$ e $\tilde{U}_\mathrm{down}$ per un elettrone con spin parallelo e antiparallelo al campo magnetico applicato, rispettivamente? Nel resto di questa domanda, per i tuoi calcoli dovresti utilizzare le espressioni per $\tilde{U}_\mathrm{up}$ e $\tilde{U}_\mathrm{down}$. *(1 punto)*
 
-#### B. Effetto paramagnetico del campo magnetico sulle coppie Cooper
+#### B. Effetto paramagnetico del campo magnetico sulle coppie di Cooper
 
-Nella domanda seguente, consideriamo l'effetto paramagnetico di un campo magnetico esterno sulle coppie Cooper (come mostrato alla figura 3).
+Nella domanda seguente, consideriamo l'effetto paramagnetico di un campo magnetico esterno sulle coppie di Cooper (come mostrato nella Figura 3).
 
-Gli studi teorici dimostrano che nei superconduttori due elettroni con spin opposti possono formare coppie Cooper in modo che l'intero sistema risparmi energia. L'energia della coppia Cooper può essere espressa come $\dfrac{p_1^2}{2m_e} + \dfrac{p_2^2}{2m_e} - 2\Delta$, dove i primi due termini indicano l'energia cinetica della coppia Cooper e l'ultimo termine è l'energia risparmiata per gli elettroni per formare una coppia Cooper. Qui, $\Delta$ è una costante positiva.
+Gli studi teorici mostrano che nei superconduttori due elettroni con spin opposti possono formare coppie di Cooper, cosicché l'intero sistema risparmia energia. L'energia della coppia di Cooper può essere espressa come $\dfrac{p_1^2}{2m_e} + \dfrac{p_2^2}{2m_e} - 2\Delta$, dove i primi due termini indicano l'energia cinetica della coppia di Cooper e l'ultimo termine rappresenta l'energia risparmiata per la formazione di una coppia di Cooper da parte degli elettroni. Qui, $\Delta$ è una costante positiva.
 
 ![[APhO_2016_theory_Q3_p3_f1.png]]
 *Figura 3*
 
-**B1** Supponendo che l'effetto del campo magnetico esterno sia solo sulle spin degli elettroni, non sui movimenti orbiti degli elettroni. Qual è l'energia $E_b$ della coppia Cooper sotto un campo magnetico uniforme $\vec{B} = (B_x, 0, 0)$? Ricordate che gli elettroni che formano una coppia di Cooper devono avere spin opposti. *(1 punto) *
+**B1** Ipotizzando che l'effetto del campo magnetico esterno riguardi solo gli spin degli elettroni e non i moti orbitali degli elettroni. Qual è l'energia $E_b$ della coppia di Cooper in un campo magnetico uniforme $\vec{B} = (B_x, 0, 0)$? Si ricordi che gli elettroni che formano una coppia di Cooper devono avere spin opposti. *(1 punto)*
 
-**B2** In stato normale (non superconduttore), gli elettroni non formano coppie Cooper. Qual è la minima energia $E_b$ per i due elettroni sotto un campo magnetico uniforme in piano $\vec{B} = (B_x, 0, 0)$ che punta nella direzione $x$? Per i calcoli utilizzate le $\tilde{U}_\mathrm{up}$ e $\tilde{U}_\mathrm{down}$ definite nella parte (A5) e ignorate gli effetti del campo magnetico sui movimenti orbiti degli elettroni. *(1 punto) *
+**B2** Nello stato normale (stato non superconduttivo), gli elettroni non formano coppie di Cooper. Qual è la più bassa energia $E_b$ per i due elettroni in presenza di un campo magnetico uniforme nel piano $\vec{B} = (B_x, 0, 0)$ orientato verso la direzione $x$? Si prega di utilizzare nei calcoli i valori $\tilde{U}_\mathrm{up}$ e $\tilde{U}_\mathrm{down}$ definiti nella Parte (A5) e di trascurare gli effetti del campo magnetico sui moti orbitali degli elettroni. *(1 punto)*
 
-A temperatura zero, un sistema favorirà lo stato con la più bassa energia. Qual è il valore critico $B_p$ in termini di $\Delta$, in modo tale che per $|\vec{B}| > B_p$ la superconduttività scompaia? *(1 punto) *
+**B3** A temperatura zero, un sistema tenderà a preferire lo stato a energia più bassa. Qual è il valore critico $B_p$ in termini di $\Delta$, tale che per $|\vec{B}| > B_p$ la superconduttività scomparirà? *(1 punto)*
 
-#### C. Effetto diamanetico del campo magnetico sulle coppie Cooper
+#### C. Effetto diamagnetico del campo magnetico sulle coppie di Cooper
 
-Nella domanda seguente, ignoreremo gli effetti dei campi magnetici sulle spin degli elettroni e consideriamo gli effetti dei campi magnetici esterni sui movimenti orbiti delle coppie Cooper.
+Nella domanda seguente, ignoreremo gli effetti dei campi magnetici sugli spin degli elettroni e considereremo gli effetti dei campi magnetici esterni sui moti orbitali delle coppie di Cooper.
 
-A temperatura zero, la differenza di energia tra lo stato di superconduttore e lo stato normale per un superconduttore in un campo magnetico $\vec{B} = (0, 0, B_z)$ può essere scritta come
+A temperatura zero, la differenza di energia tra lo stato superconduttivo e lo stato normale per un superconduttore in un campo magnetico $\vec{B} = (0, 0, B_z)$ può essere espressa come
 
 $$F = \int_{-\infty}^{+\infty} \psi\left(-\alpha\psi - \frac{\hbar^2}{4m_e}\frac{\mathrm{d}^2\psi}{\mathrm{d}x^2} + \frac{e^2 B_z^2 x^2}{m_e}\psi\right)\mathrm{d}x.$$
 
-Qui $\psi(x)$ è una funzione di posizione $x$ e indipendente da $y$. $\psi^2(x)$ indica la probabilità di trovare una coppia Cooper vicino a $x$. Qui, $\alpha > 0$ è una costante e è correlata all'energia risparmiata dalla formazione di coppie Cooper. I termini secondo e terzo di $F$ sono correlati all'energia cinetica delle coppie Cooper tenendo conto dell'effetto del campo magnetico.
+Qui $\psi(x)$ è una funzione della posizione $x$ e è indipendente da $y$. $\psi^2(x)$ denota la probabilità di trovare una coppia di Cooper vicino a $x$. Qui, $\alpha > 0$ è una costante ed è legata all'energia risparmiata dalla formazione delle coppie di Cooper. Il secondo e il terzo termine in $F$ sono legati all'energia cinetica delle coppie di Cooper, tenendo conto dell'effetto del campo magnetico.
 
-A temperatura zero, il sistema preferisce ridurre al minimo la sua energia $F$. In questo caso, $\psi(x)$ assume la forma $\psi(x) = \left(\dfrac{2\lambda}{\pi}\right)^{\frac{1}{4}} e^{-\lambda x^2}$, con $\lambda > 0$.
+A temperatura zero, il sistema preferisce minimizzare la propria energia $F$. In questo caso, $\psi(x)$ assume la forma $\psi(x) = \left(\dfrac{2\lambda}{\pi}\right)^{\frac{1}{4}} e^{-\lambda x^2}$, con $\lambda > 0$.
 
-**C1** Trova $\lambda$ in termini di $e$, $B_z$ e $\hbar$. *(3 punti) *
+**C1** Determina $\lambda$ in funzione di $e$, $B_z$ e $\hbar$. *(3 punti)*
 
-Le seguenti integrali possono essere utili:
+I seguenti integrali possono essere utili:
 
 $$\int_{-\infty}^{+\infty} e^{-ax^2}\,\mathrm{d}x = \sqrt{\frac{\pi}{a}}, \qquad \int_{-\infty}^{+\infty} x^2 e^{-ax^2}\,\mathrm{d}x = \frac{1}{2a}\sqrt{\frac{\pi}{a}}.$$
 
 Qui $a$ è una costante.
 
-**C2** Calcolare il valore critico di $B_z$ in termini di $\alpha$, quando lo stato di superconduttore non è più energeticamente favorevole. *(2 punti) *
+**C2** Determina il valore critico di $B_z$ in funzione di $\alpha$, al quale lo stato superconduttivo non è più energeticamente favorevole. *(2 punti)*
 
-#### D. Ising dei superconduttori
+#### D. Superconduttori di Ising
 
-Nei materiali con accoppiamento spin-orbita (gli accoppiamenti spin-spin possono essere ignorati), un elettrone con quantità di moto $\vec{p}$ sperimenta un campo magnetico interno $\vec{B}_{1\perp} = (0, 0, -B_z)$. D'altra parte, un elettrone con quantità di moto $-\vec{p}$ sperimenta un campo magnetico opposto $\vec{B}_{2\perp} = (0, 0, B_z)$. Questi campi magnetici interni agiscono solo sulle spin degli elettroni come mostrato nella Figura 4. I superconduttori con questo tipo di campi magnetici interni sono chiamati superconduttori Ising.
+Nei materiali con accoppiamento spin-orbita (gli accoppiamenti spin-spin possono essere ignorati), un elettrone con quantità di moto $\vec{p}$ sperimenta un campo magnetico interno $\vec{B}_{1\perp} = (0, 0, -B_z)$. D'altra parte, un elettrone con quantità di moto $-\vec{p}$ sperimenta un campo magnetico opposto $\vec{B}_{2\perp} = (0, 0, B_z)$. Questi campi magnetici interni agiscono sugli spin degli elettroni solo come mostrato nella Figura 4. I superconduttori con questo tipo di campi magnetici interni sono chiamati superconduttori di Ising.
 
 ![[APhO_2016_theory_Q3_p5_f1.png]]
 
-Figura 4: due elettroni formano una coppia di Cooper. L'elettrone 1 con quantità di moto $\vec{p}$ sperimenta un campo magnetico interno $\vec{B}_{1\perp} = (0, 0, -B_z)$ ma l'elettrone 2 con quantità di moto $-\vec{p}$ sperimenta un campo magnetico opposto $\vec{B}_{2\perp} = (0, 0, B_z)$. I campi magnetici interni sono indicati da frecce a punti.*
+*Figura 4: Due elettroni formano una coppia di Cooper. L'elettrone 1, con quantità di moto $\vec{p}$, subisce il campo magnetico interno $\vec{B}_{1\perp} = (0, 0, -B_z)$, mentre l'elettrone 2, con quantità di moto $-\vec{p}$, subisce un campo magnetico opposto, $\vec{B}_{2\perp} = (0, 0, B_z)$. I campi magnetici interni sono indicati da frecce tratteggiate.*
 
-Quindi qual è l'energia $E_I$ per una coppia di Cooper in un superconduttore Ising? *(1 punto) *
+**D1** Allora, qual è l'energia $E_I$ di una coppia di Cooper in un superconduttore di Ising? *(1 punto)*
 
-**D2** In uno stato normale del materiale con accoppiamento orbitale a spin, quale è l'energia $E_{II}$ per i due elettroni sotto un campo magnetico uniforme a piano $\vec{B}_{\parallel} = (B_x, 0, 0)$? (Qui esiste ancora il campo magnetico interno e perpendicolare a $\vec{B}_{\parallel}$. Dovresti anche ignorare gli effetti del campo magnetico in piano sui movimenti orbiti delle coppie Cooper.
+**D2** Nello stato normale del materiale con accoppiamento spin-orbita, qual è l'energia $E_{II}$ per i due elettroni in presenza di un campo magnetico uniforme nel piano $\vec{B}_{\parallel} = (B_x, 0, 0)$? (Qui il campo magnetico interno esiste ancora ed è perpendicolare a $\vec{B}_{\parallel}$. Si dovrebbero inoltre trascurare gli effetti del campo magnetico nel piano sui moti orbitali delle coppie di Cooper.) *(2 punti)*
 
-**D3** Qual è il valore critico $B_x$ tale che $|\vec{B}_{\parallel}| > B_p$, $E_{II} < E_I$? *(1 punto) *
+**D3** Qual è il valore critico $B_x$ tale che $|\vec{B}_{\parallel}| > B_p$, $E_{II} < E_I$? *(1 punto)*
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1yysN-7dcIdoERiQ59OebgEY_YV8IV3LB/view)
 

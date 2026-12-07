@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="ASOE 2014 — Quesito 1" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/ball"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="ASOE 2014 — Quesito 1" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/ball,topic/conservation-of-momentum,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -52,10 +52,11 @@ Non si può dire senza conoscere la velocità finale della massa del cricket-bal
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/12V4Ao4SGeWoGEX2UpkogRIh51gB1_wn2/view)
+**Risposta:** **C**
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="ASOE 2014 — Quesito 2" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/ball"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="ASOE 2014 — Quesito 2" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/ball,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -94,6 +95,7 @@ prima che il giocatore di cricket catturi la palla, quale delle seguenti afferma
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/12V4Ao4SGeWoGEX2UpkogRIh51gB1_wn2/view)
+**Risposta:** **A**
 
 
 
@@ -138,10 +140,11 @@ che hanno macchie scure che appaiono prima di quelle senza macchie scure. Ha con
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Bubble (object)|Bubble]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/12V4Ao4SGeWoGEX2UpkogRIh51gB1_wn2/view)
+**Risposta:** **B**
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="ASOE 2014 — Quesito 4" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/cart"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="ASOE 2014 — Quesito 4" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/cart,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -172,21 +175,17 @@ because it is in the way of the car.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 4
-Un grosso camion si è rotto sulla strada e viene spinto verso l'uscita più vicina da una piccola macchina come mostrato
-- Qui sotto.
-Mentre l'auto, che spinge ancora il camion, si sta accelerando per raggiungere la velocità di crociera
-a. la forza con cui l'auto spinge sul camion è pari a quella con cui il camion
-spinge indietro l'auto.
-b. la forza con cui l'auto spinge il camion è inferiore a quella con cui il
-Il camion spinge indietro l'auto.
-c. la forza con cui l'auto spinge il camion è superiore a quella con cui il
-Il camion spinge indietro l'auto.
-d. il motore della macchina è in funzione, quindi la macchina spinge contro il camion, ma il motore del camion non è in funzione
-Quindi il camion non può spingere contro l'auto. Il camion viene spinto in avanti semplicemente perché è in
-- La strada della macchina.
-e. né l'auto né il camion esercitano alcuna forza l'uno sull'altro. Il camion viene spinto avanti semplicemente
-Perche' sta in mezzo alla macchina.
+Domanda 4 Un camion di grandi dimensioni si guasta sull'autostrada e viene spinto da un'auto piccola fino all'uscita più vicina, come mostrato di seguito. Mentre l'auto, che continua a spingere il camion, sta accelerando per raggiungere la velocità di crociera
+a. la quantità di forza con cui l'auto spinge il camion è uguale a quella con cui il camion
+spinge all'indietro l'auto.
+b. la forza con cui l'auto spinge il camion è minore di quella con cui il
+Il camion spinge all'indietro contro l'auto.
+c. la quantità di forza con cui l'auto spinge il camion è maggiore di quella con cui il
+Il camion spinge all'indietro contro l'auto.
+d. il motore dell'auto è acceso, quindi l'auto spinge contro il camion, ma il motore del camion non è acceso.
+Quindi il camion non può spingere all'indietro contro l'auto. Il camion viene spinto in avanti semplicemente perché intralcia l'auto.
+e. né l'auto né il camion esercitano alcuna forza l'uno sull'altro. Il camion viene spinto in avanti semplicemente
+Perché intralcia la strada all'auto.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -196,7 +195,7 @@ Perche' sta in mezzo alla macchina.
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="ASOE 2014 — Quesito 5" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/rope-string"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="ASOE 2014 — Quesito 5" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/rope-string,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -218,35 +217,32 @@ Elevator going up at constant speed
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/12V4Ao4SGeWoGEX2UpkogRIh51gB1_wn2/view)
 **Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 5
-Un ascensore viene sollevato su un asciugamano a velocità costante da un cavo in acciaio come mostrato nella figura
-- Qui sotto. Tutti gli effetti di attrito sono trascurabili. In questa situazione, le forze dell'ascensore sono tali che:
-- **A.** la forza verso l'alto del cavo è superiore alla forza di gravità verso il basso.
-- **B.** la forza ascendente del cavo è uguale alla forza gravitazionale discendente.
-- **C.** la forza ascendente del cavo è inferiore alla forza gravitazionale discendente.
-- **D.** la forza ascendente del cavo è superiore alla somma della forza gravitazionale discendente e
-forza verso il basso a causa dell'aria.
-e. nessuna delle cose sopra. (L'ascensore sale perché il cavo viene abbreviato, non perché un
-la forza verso l'alto viene esercitata sull'ascensore dal cavo.)
-cavi in acciaio
-Ascensione a velocità costante
+Domanda 5 Un ascensore viene sollevato all'interno di un pozzo dell'ascensore a velocità costante da un cavo d'acciaio, come mostrato nella figura sottostante. Tutti gli effetti di attrito sono trascurabili. In questa situazione, le forze agenti sull'ascensore sono tali che:
+- **A.** La forza verso l'alto esercitata dal cavo è maggiore della forza di gravità verso il basso.
+- **B.** La forza verso l'alto esercitata dal cavo è uguale alla forza verso il basso della gravità.
+- **C.** La forza verso l'alto esercitata dal cavo è minore della forza verso il basso della gravità.
+- **D.** la forza verso l'alto esercitata dal cavo è maggiore della somma della forza di gravità verso il basso e di a
+Forza verso il basso dovuta all'aria.
+e. nessuna delle precedenti. (L'ascensore sale perché il cavo si sta accorciando, non perché un
+Il cavo esercita una forza verso l'alto sull'ascensore.) cavo d'acciaio L'ascensore sale a velocità costante
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/12V4Ao4SGeWoGEX2UpkogRIh51gB1_wn2/view)
+**Risposta:** **B**
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="ASOE 2014 — Quesito 6" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/block"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="ASOE 2014 — Quesito 6" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/block,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -279,21 +275,17 @@ true?
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 6
-Un asino tira una scatola di legno lungo un terreno piatto e in condizioni di durazione a velocità costante con una forza $\vec{P}$
-(magnitude $P$) come indicato. Nel diagramma, $f$ è la magnitudine della forza di attrito, $N$ è la magnitudine di
-la forza normale e $F_g$ è la magnitudine della forza di gravità. Qual è l'opzione che deve essere
-- E' vero?
+Domanda 6 Un asino trascina una cassa di legno su un terreno piano e irregolare a velocità costante mediante una forza $\vec{P}$ (di intensità $P$), come mostrato. Nel diagramma, $f$ è l'intensità della forza di attrito, $N$ è l'intensità della forza normale e $F_g$ è l'intensità della forza di gravità. Quale delle seguenti opzioni deve essere vera?
 - **A.** $P = f$ e $N = F_g$
 - **B.** $P = f$ e $N > F_g$
 - **C.** $P > f$ e $N < F_g$
 - **D.** $P > f$ e $N = F_g$
-- **E.** nessuna di queste.
+- **E.** nessuna delle precedenti.
 
 
 <!--fig:start-->
 ![[_attachments/2014-asoe-physics-exam/2014-asoe-physics-exam_p4_f1.png]]
-* blocco di formazione con forza N, f, Fg *
+*blocco trascinato con forze N, f, Fg*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]]
@@ -301,10 +293,11 @@ la forza normale e $F_g$ è la magnitudine della forza di gravità. Qual è l'op
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/12V4Ao4SGeWoGEX2UpkogRIh51gB1_wn2/view)
+**Risposta:** **C**
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="ASOE 2014 — Quesito 7" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/block"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="ASOE 2014 — Quesito 7" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/block,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -343,10 +336,11 @@ le seguenti opzioni devono essere vere?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/12V4Ao4SGeWoGEX2UpkogRIh51gB1_wn2/view)
+**Risposta:** **D**
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="ASOE 2014 — Quesito 8" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="ASOE 2014 — Quesito 8" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -387,10 +381,11 @@ Helen e Con hanno mai la stessa velocità?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/12V4Ao4SGeWoGEX2UpkogRIh51gB1_wn2/view)
+**Risposta:** **E**
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="ASOE 2014 — Quesito 9" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="ASOE 2014 — Quesito 9" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -433,7 +428,7 @@ Quale delle seguenti affermazioni descrive meglio come le accelerazioni dei corr
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="ASOE 2014 — Quesito 10" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="ASOE 2014 — Quesito 10" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -461,18 +456,14 @@ question – everyone is different.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 10
-Qual è la migliore stima del volume di un'arancia?
+Domanda 10: Quale dei seguenti è la migliore stima del volume di un'arancia?
 - **A.** $3\times10^{-5}\ \text{m}^3$
 - **B.** $3\times10^{-4}\ \text{m}^3$
 - **C.** $3\times10^{-3}\ \text{m}^3$
 - **D.** $3\times10^{-2}\ \text{m}^3$
 - **E.** $3\times10^{-1}\ \text{m}^3$
 
-PARTE B: Risposte scritte
-Utilizzate il volantino di risposta fornito
-Nota: I tempi suggeriti sono forniti per la sezione B solo come guida generale. Potresti prendere più o meno tempo per
-Domanda: tutti sono diversi.
+SEZIONE B: DOMANDE CON RISPOSTA SCRITTA: UTILIZZARE IL LIBRETTO DELLE RISPOSTE FORNITO Nota: i tempi suggeriti per la sezione B sono indicati solo a titolo orientativo generale. Puoi impiegare più o meno tempo per qualsiasi domanda: ognuno è diverso.
 
 **Topic:** [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]]
@@ -482,7 +473,7 @@ Domanda: tutti sono diversi.
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="ASOE 2014 — Quesito 11" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/tank-container"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="ASOE 2014 — Quesito 11" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/tank-container,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -525,55 +516,38 @@ Use your estimate to comment on whether your answer to part (c) is reasonable.
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Differential Equations (metodo)|Differential Equations]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Error Propagation (competenza)|Error Propagation]], [[Graph Linearization (competenza)|Graph Linearization]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/12V4Ao4SGeWoGEX2UpkogRIh51gB1_wn2/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 11
-Tempo di programmazione: 35 minuti
-Maria è una conoscitrice dei bei tè. Sta preparando il suo nuovo tè con acqua bollente nel suo cilindrico
-la tazza con raggio interno $r = 4\ \text{cm}$ e altezza $h = 10\ \text{cm}$. La sua tazza ha un coperchio per un'isolamento migliore.
-In breve tempo $\Delta t$ la quantità di calore che scorre dal tè viene data da
+Domanda 11 Tempo suggerito: 35 min Maria è un'esperta di tè pregiati. Sta preparando il suo nuovo tè con acqua bollente nella sua tazza cilindrica, avente raggio interno $r = 4\ \text{cm}$ e altezza $h = 10\ \text{cm}$. La sua tazza ha un coperchio per un migliore isolamento termico. In un breve intervallo di tempo $\Delta t$, la quantità di calore che fuoriesce dal tè è data da
 
 $$\Delta Q = \frac{\kappa S(T_\text{tea} - T_\text{room})}{d}\,\Delta t , \quad (1)$$
 
-dove $S$ nella superficie interna della tazza e $d = 5\ \text{mm}$ è lo spessore delle pareti della tazza.
-Quando il calore scorre dal tè, la variazione della sua temperatura $\Delta T$ viene data da
+dove $S$ è l'area della superficie interna della tazza e $d = 5\ \text{mm}$ è lo spessore delle pareti della tazza. Poiché il calore fluisce dal tè, la variazione della sua temperatura $\Delta T$ è data da
 
 $$\Delta Q = m\cdot c\cdot\Delta T , \quad (2)$$
 
-dove $m$ è la massa dell'acqua.
-Dati
-Temperatura dell'acqua bollente: $T_\text{boil} = 100\ ^\circ\text{C}$
-Conducibilità termica della tazza: $\kappa = 1.0\ \text{W}\ \text{m}^{-1}\ \text{K}^{-1}$
-Temperatura ambientale: $T_\text{room} = 25\ ^\circ\text{C}$
-Densità dell'acqua: $\rho = 1000\ \text{kg}\ \text{m}^{-3}$
-Capacità termica specifica dell'acqua: $c = 4180\ \text{J}\ \text{kg}^{-1}\ \text{K}^{-1}$
-Maria versò il suo tè, riempì completamente la tazza e immediatamente impostò il coperchio sulla tazza.
+dove $m$ è la massa dell'acqua. Dati: temperatura dell'acqua bollente: $T_\text{boil} = 100\ ^\circ\text{C}$ conducibilità termica della tazza: $\kappa = 1.0\ \text{W}\ \text{m}^{-1}\ \text{K}^{-1}$ temperatura ambiente: $T_\text{room} = 25\ ^\circ\text{C}$ densità dell'acqua: $\rho = 1000\ \text{kg}\ \text{m}^{-3}$ capacità termica specifica dell'acqua: $c = 4180\ \text{J}\ \text{kg}^{-1}\ \text{K}^{-1}$ Maria versa il suo tè, riempiendo completamente la tazza, e subito mette il coperchio sulla tazza.
 a)
-(i) Trova la temperatura $T_{30}$ del tè di Maria dopo il termine di 30 secondi e compila la prima riga
-della tabella di p. 2 del libretto delle risposte.
-- Completa il resto della tabella a p. 2 del libretto delle risposte.
-Suggerimento: usa le tue risposte da una riga per aiutarti con la prossima riga.
-(iii) Tracciare un grafico di $T_\text{tea}$ vs. tempo su p. 3 del libro di risposte. Include i tempi da 0 s fino a e
-5 minuti compresi.
-- **B.** Trova il tempo necessario per raggiungere $55\ ^\circ\text{C}$ il tè di Maria.
-- **C.** Maria decide di riscaldare il suo tè da $55\ ^\circ\text{C}$ a $70\ ^\circ\text{C}$ con un piccolo riscaldatore da 1,1 kW che mette nel
-- Il tè. Quanto tempo ci vorrà per raggiungere il $70\ ^\circ\text{C}$? Potresti trascurare il flusso di calore del tè.
-d) Estimare l'entità dell'errore nella risposta alla parte c) dovuta alla trascurata corrente di calore fuori dal tè.
-Usa la tua stima per commentare se la tua risposta alla parte (c) è ragionevole.
+(i) Determina la temperatura $T_{30}$ del tè di Maria trascorsi 30 secondi e compila la prima riga della tabella a p. 2 del Quaderno delle risposte. (ii) Completa il resto della tabella a p. 2 del Quaderno delle risposte. Suggerimento: usa le risposte di una riga per aiutarti con la riga successiva. (iii) Traccia un grafico di $T_\text{tea}$ in funzione del tempo a p. 3 del Quaderno delle risposte. Includi i tempi da 0 s fino a 5 min, compresi.
+- **B.** Determina il tempo necessario affinché il tè di Maria raggiunga $55\ ^\circ\text{C}$.
+- **C.** Maria decide di riscaldare di nuovo il proprio tè da $55\ ^\circ\text{C}$ a $70\ ^\circ\text{C}$ con un piccolo riscaldatore da 1,1 kW che colloca all'interno del
+Tè. Quanto tempo ci vorrà perché il tè raggiunga $70\ ^\circ\text{C}$? Puoi trascurare il flusso di calore che esce dal tè.
+d) Stimare la grandezza dell'errore nella tua risposta alla parte (c) dovuto alla trascuratezza del flusso di calore che esce dal tè.
+Utilizza la tua stima per commentare se la tua risposta alla parte (c) è ragionevole.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Differential Equations (metodo)|Differential Equations]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Error Propagation (competenza)|Error Propagation]], [[Graph Linearization (competenza)|Graph Linearization]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/12V4Ao4SGeWoGEX2UpkogRIh51gB1_wn2/view)
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="ASOE 2014 — Quesito 12" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/block,object/spring"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="ASOE 2014 — Quesito 12" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/block,object/spring,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -621,38 +595,20 @@ you marked on your sketch for part (c)(i).
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 12
-Tempo di programmazione: 30 minuti
-Un blocco di massa $m$ si trova contro una sorgente non estesa con costante sorgente $k_1$ su una superficie senza attrito come
-Le informazioni sono riportate in appresso. A breve distanza dal massaggio, si trova una scogliera verticale di altezza $h$ che scende a un
-superficie rugosa con coefficiente di attrito cinetico $\mu_k$.
-Quando viene compresso o esteso, la molla esercita una forza di ripristino
+Domanda 12 Tempo suggerito: 30 min Un blocco di massa $m$ è appoggiato contro una molla non deformata, con costante elastica $k_1$, su una superficie priva di attrito come mostrato di seguito. A breve distanza oltre il blocco, c'è una scogliera verticale alta $h$ che precipita su una superficie ruvida con coefficiente di attrito dinamico $\mu_k$. Quando viene compressa o allungata, la molla esercita una forza di richiamo
 
 $$F = -kx ,$$
 
-in cui $k$ è la costante della molla e $x$ è il cambiamento della lunghezza della molla. L'energia potenziale elastica
-la presenza di una di queste forme di deformazione è data da
+dove $k$ è la costante elastica e $x$ è la variazione di lunghezza della molla. L'energia potenziale elastica immagazzinata nella molla durante questa deformazione è data da
 
 $$U = \frac{1}{2}kx^2 .$$
 
-Il blocco viene spinto contro la molla con spostamento $x_1$ e quindi rilasciato al tempo $t = 0$.
-- **A.** Qual è la velocità del blocco subito dopo aver perso il contatto con la molla?
-- **B.** Dopo aver raggiunto la scogliera, il blocco continua a muoversi attraverso l'aria fino a raggiungere la superficie rugosa
-- Qui sotto. Una volta che colpisce la superficie rugosa, una forza di attrito agisce contro il movimento orizzontale della
-Blocco.
-Sulle assi indicate a p. 4 della scheda del libro delle risposte come funzioni del tempo, a partire dal momento in cui il
-il blocco viene rilasciato e termina quando il blocco è di nuovo a riposo, il
-- energia cinetica,
-- l'energia potenziale gravitazionale;
-- energia potenziale elastica.
-Utilizzare gli stessi assi per tutti e tre gli schizzi e etichettare chiaramente ogni riga.
-c) Una sezione di terreno accidentato a una distanza $d$ dalla scogliera è ridotta liscia (senza attrito) e una sezione di terra
-la seconda molla, con costante $k_2 = 2k_1$ è collocata su di essa, come mostrato di seguito.
-- sugli assi di p. 5 del libro di risposte, disegna la compressione massima del nuovo
-la molla in funzione della compressione massima della molla di lancio. Solo considerare
-le compressioni che causano l'atterraggio del blocco prima della seconda primavera.
-- Trovare un'espressione per la massima compressione possibile della seconda primavera che
-ha segnato sul suo disegno la parte (c) ((i).
+Il blocco viene spinto contro la molla con uno spostamento di $x_1$ e poi rilasciato al tempo $t = 0$.
+- **A.** Qual è la velocità del blocco immediatamente dopo che perde il contatto con la molla?
+- **B.** Dopo aver raggiunto la scogliera, il blocco continua a muoversi nell'aria finché non impatta sulla superficie ruvida.
+sotto. Una volta che urta la superficie ruvida, una forza di attrito agisce in opposizione al moto orizzontale del blocco. Sugli assi forniti a p. 4 del Quaderno delle risposte, disegna, in funzione del tempo, a partire dal momento in cui il blocco viene rilasciato e fino a quando il blocco è di nuovo a riposo, (i) l'energia cinetica, (ii) l'energia potenziale gravitazionale e (iii) l'energia potenziale elastica. Utilizza gli stessi assi per tutti e tre i disegni e etichetta chiaramente ciascuna linea.
+c) Una sezione del terreno accidentato, posta a una distanza di $d$ dal dirupo, viene resa liscia (senza attrito) e una
+La seconda molla, con costante $k_2 = 2k_1$, viene posta su di essa, come mostrato di seguito. (i) Sui assi a p. 5 del Quaderno delle Risposte, traccia la compressione massima della nuova molla in funzione della compressione massima della molla di lancio. Considera solo le compressioni che fanno sì che il blocco atterri prima della seconda molla. (ii) Trova un'espressione per la compressione massima più grande possibile della seconda molla che hai segnato nel tuo disegno per la parte (c)(i).
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Hooke's Law (metodo)|Hooke's Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -662,7 +618,7 @@ ha segnato sul suo disegno la parte (c) ((i).
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="ASOE 2014 — Quesito 13" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/sphere"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="ASOE 2014 — Quesito 13" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/sphere,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -713,36 +669,18 @@ bags.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 13
-Tempo di programmazione: 18 minuti
-Una fabbrica di dolci produce splendenti deliziosi cioccolatini sferici di raggio $r$. - Incapaca i cioccolatini .
-strati disposti come mostrato alla figura 1; ogni strato è impilato direttamente sopra quello di sotto.
-Figura 1: cioccolatini ben imballati.
-La frazione di imballaggio è definita come il rapporto del volume di alcuni oggetti diviso per il volume totale
-di spazio che occupano.
-Quando sono organizzati in modo casuale, i cioccolati hanno una frazione di imballaggio di 0,64.
-a) Trova la frazione di imballaggio dei cioccolatini quando sono accuratamente imballati in strati a piombo con il
-Disposizioni illustrate alla figura 1.
-b) Se il numero di cioccolatini è uguale a quello della figura 1 occupi più spazio quando sono ben imballati o quando
-organizzato casualmente?
-Per vendere i cioccolati la fabbrica li imballa in sacchetti che vengono riempiti attraverso funelli come quello mostrato
-nella figura 2. Quando le sacche sono riempite, i cioccolatini vengono aggiunti in cima al funnel a un tasso medio di 5
-cioccolati al secondo e il livello di cioccolati nella parte superiore del funnel è costante.
+Domanda 13 Tempo suggerito: 18 min Una fabbrica di lecca-lecca produce cioccolatini sferici, lucidi e deliziosi, con raggio $r$. Imballa i cioccolatini in strati disposti come mostrato nella Figura 1; ogni strato è impilato direttamente sopra quello sottostante. Figura 1: Cioccolatini imballati ordinatamente. Il fattore di impacchettamento è definito come il rapporto tra il volume di alcuni oggetti e il volume totale dello spazio che essi occupano. Quando sono disposti in modo casuale, i cioccolatini hanno un fattore di impacchettamento pari a 0,64.
+a) Determina la frazione di impacchettamento dei cioccolatini quando sono imballati ordinatamente in strati sovrapposti con il
+Disposizione mostrata nella Figura 1.
+b) Lo stesso numero di cioccolatini occupa più spazio quando sono imballati ordinatamente come nella Figura 1 o quando
+Disposti in modo casuale? Per vendere le cioccolate, la fabbrica le confeziona in sacchetti che vengono riempiti tramite imbuti come quello mostrato nella Figura 2. Mentre i sacchetti vengono riempiti, le cioccolate vengono aggiunte nella parte superiore dell'imbuto a una velocità media di 5 cioccolate al secondo, e il livello delle cioccolate nella parte superiore dell'imbuto rimane costante.
 c)
-(i) Quanti sacchi di 30 possono essere riempiti al minuto
-attraverso ogni funile?
-(ii) Quanto velocemente i cioccolati saltano fuori dal funnel ?
-- In una borsa?
-(iii) Qual è la velocità media verso il basso dei cioccolati nella parte superiore del funnel?
-$2R$
-$2r$
-Figura 2: Funnel di riempimento
-- Le borse.
+(i) Quante buste da 30 si possono riempire al minuto attraverso ogni imbuto? (ii) Con che velocità i cioccolatini vengono espulsi dall'imbuto all'interno di una busta? (iii) Qual è la velocità media verso il basso dei cioccolatini nella parte superiore dell'imbuto? $2R$ $2r$ Figura 2: Imbuto per riempire le buste.
 
 
 <!--fig:start-->
 ![[_attachments/2014-asoe-physics-exam/2014-asoe-physics-exam_p9_f2.png]]
-*cioccolatini sferici impilati ordinatamente *
+*cioccolatini sferici impilati ordinatamente*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2014-asoe-physics-exam/2014-asoe-physics-exam_p9_f3.png]]
@@ -757,7 +695,7 @@ Figura 2: Funnel di riempimento
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="ASOE 2014 — Quesito 14" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/star,object/black-hole"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="ASOE 2014 — Quesito 14" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/star,object/black-hole,topic/astrophysics,topic/oscillations-e-waves,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -832,55 +770,16 @@ account for most of the mass in the centre of a galaxy.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 14
-Tempo di programmazione: 18 minuti
-I sistemi astrofisici come le galassie (che contengono un gran numero di stelle) sono generalmente molto lontani
-dalla Terra e dal sistema solare, e si allontanano da noi con una velocità relativa $v$. Individualità
-Le stelle possono muoversi rispetto alla galassia; la velocità di questo movimento è nota come la peculiare velocità di movimento.
-velocità. La figura 3 mostra una galassia che si sta allontanando da noi nel suo insieme; le stelle in questa galassia orbitano intorno al suo
-La velocità è molto alta.
-velocità della galassia
-lontano dalla Terra
-velocità peculiare di stella
-relativa alla galassia ospitante
-velocità peculiare di stella
-relativa alla galassia ospitante
-Figura 3: velocità peculiari di una stella in una galassia.
-L'energia proveniente dal peculiare movimento all'interno di una galassia, piuttosto che dal suo movimento generale, è interessante.
-Un modo per misurare la velocità tipica peculiare di una stella, è guardare la diffusione nelle velocità. Il
-La deviazione standard delle velocità particolari è chiamata dispersione della velocità, $\sigma$, e diventa una stima
-della velocità tipica peculiare di una stella.
-a) Il teorema virile applicato a un sistema astrofisico con una massa molto grande $M$ dà che
+Domanda 14 Tempo suggerito: 18 min I sistemi astrofisici, come le galassie (che contengono un gran numero di stelle), sono generalmente molto lontani dalla Terra e dal sistema solare, e si allontanano da noi con una certa velocità relativa $v$. Le singole stelle possono muoversi rispetto alla galassia; la velocità di questo moto è nota come velocità peculiare. La Figura 3 mostra una galassia che si allontana da noi nel suo complesso; le stelle di questa galassia orbitano attorno al suo centro e possiedono velocità peculiari. velocità della galassia rispetto all'allontanamento dalla Terra velocità peculiare di una stella rispetto alla galassia ospite velocità peculiare di una stella rispetto alla galassia ospite Figura 3: Velocità peculiari delle stelle in una galassia. È interessante l'energia derivante dal moto peculiare all'interno di una galassia, piuttosto che dal suo movimento complessivo. Un modo per misurare la velocità peculiare tipica di una stella consiste nel osservare la dispersione delle velocità. La deviazione standard delle velocità peculiari è chiamata dispersione di velocità, $\sigma$, e diventa una stima della velocità peculiare tipica di una stella.
+a) Il teorema del viriale applicato a un sistema astrofisico con massa molto grande $M$ implica che
 
 $$v^2 = \frac{GM}{R} ,$$
 
-dove $v$ è la velocità media di un oggetto in orbita ad un raggio $R$, e $G$ è la gravità universale
-costante. Utilizzare il teorema virile per stimare la massa $M$ di una galassia, dove una popolazione di stelle a
-Il raggio $R$ dal centro della galassia è osservato per avere una dispersione di velocità $\sigma$.
-Quando la fonte di un'onda si avvicina o si ritira da un osservatore, la lunghezza d'onda cambia. Il
-la dimensione di tale variazione è proporzionale alla velocità della fonte. Questo è noto come l'effetto Doppler ed è
-utile nell'astrofisica perché gli elementi emettono luce all'interno di regioni di lunghezza d'onda strette, il che significa che i picchi sono
-osservati negli oggetti  spettri.
-Figura 4: Spettro di emissioni di alfa idrogeno.
+dove $v$ è la velocità media di un oggetto che orbita a un raggio $R$, e $G$ è la costante gravitazionale universale. Si utilizzi il teorema del viriale per stimare la massa $M$ di una galassia, dove si osserva che una popolazione di stelle a un raggio $R$ dal centro della galassia presenta una dispersione di velocità $\sigma$. Quando la sorgente di un'onda si avvicina o si allontana da un osservatore, la lunghezza d'onda cambia. L'entità di questa variazione è proporzionale alla velocità della sorgente. Questo fenomeno è noto come effetto Doppler ed è utile in astrofisica perché gli elementi emettono luce in intervalli ristretti di lunghezze d'onda, il che significa che negli spettri degli oggetti si osservano dei picchi. Figura 4: Spettro di emissione dell'idrogeno alfa.
 b)
-(i) Spiegare, con schizzi, come l'effetto Doppler provoca l'allargamento dell'alfa di idrogeno
-linee di emissione nelle regioni a larghe linee in rapida rotazione delle galassie. Sul diagramma di p. 8 of
-Il libro delle risposte, disegnare come sarebbe il picco alfa idrogeno nella figura 4 se il suo
-La fonte è il gas nella regione a larga linea di una galassia.
-(ii) Spiega quindi come le osservazioni dello spettro possano essere utilizzate per misurare la dispersione della velocità
-di stelle in una galassia.
-La maggior parte delle galassie ha buchi neri supermasivi al centro, che possono essere un miliardo di volte più massivi
-- più del Sole. A volte un evento violento nel buco nero supermassiccio provoca cambiamenti in tutto il
-La regione che ruota rapidamente intorno al centro, chiamata regione a larga linea; questi cambiamenti appaiono qualche tempo dopo.
-Una tecnica chiamata mappatura di reverberazione utilizza il tempo necessario per viaggiare attraverso la linea larga
-la regione per stimare il suo raggio. Il tempo di viaggio della luce $\tau$ è il tempo misurato tra l'osservazione di variazioni di
-la parte anteriore e posteriore della regione. La velocità della luce è $c$ e la velocità di dispersione della
-la regione di linea larga è $\sigma_\text{BLR}$.
+(i) Spiega, con degli schizzi, come l'effetto Doppler provochi l'allargamento delle righe di emissione dell'idrogeno alfa nelle regioni a linee larghe in rapida rotazione delle galassie. Sul diagramma a p. 8 del Quaderno delle risposte, disegna come apparirebbe il picco dell'idrogeno alfa nella Figura 4 se la sua sorgente fosse gas nella regione a linee larghe di una galassia. (ii) Di conseguenza, spiega come le osservazioni degli spettri possano essere utilizzate per misurare la dispersione di velocità delle stelle in una galassia. La maggior parte delle galassie ha buchi neri supermassicci al proprio centro; tali buchi possono essere un miliardo di volte più massicci del Sole. A volte, un evento violento legato al buco nero supermassiccio provoca variazioni in tutta la regione in rapida rotazione attorno al centro, detta regione a linee larghe; tali variazioni si manifestano qualche tempo dopo. Una tecnica chiamata mappatura per reverberazione utilizza il tempo impiegato dalla luce per attraversare la regione a linee larghe al fine di stimarne il raggio. Il tempo di percorrenza della luce $\tau$ è il tempo misurato tra l'osservazione delle variazioni nella parte anteriore e in quella posteriore della regione. La velocità della luce è $c$ e la dispersione di velocità della regione a linee larghe è $\sigma_\text{BLR}$.
 c)
-(i) Trovare un'espressione per il raggio $R_\text{BLR}$ della regione a larga linea.
-(ii) Estimare la massa $M_\text{BH}$ di un buco nero supermassiccio utilizzando la mappatura a reverberazione e la
-Teorema virile. Potreste supporre che i buchi neri supermasivi siano così massivi che
-rappresentano la maggior parte della massa nel centro di una galassia.
+(i) Trova un'espressione per il raggio $R_\text{BLR}$ della regione a linee larghe. (ii) Stima la massa $M_\text{BH}$ di un buco nero supermassiccio utilizzando la mappatura per riverberazione e il teorema viriale. Puoi supporre che i buchi neri supermassicci siano così massicci da costituire la maggior parte della massa al centro di una galassia.
 
 
 <!--fig:start-->
@@ -889,7 +788,7 @@ rappresentano la maggior parte della massa nel centro di una galassia.
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2014-asoe-physics-exam/2014-asoe-physics-exam_p10_f5.png]]
-* spettro emissione idrogeno alfa*
+*spettro di emissione dell'idrogeno alfa*
 <!--fig:end-->
 
 **Topic:** [[Astrophysics]], [[Oscillations & Waves]], [[Gravitation]]

@@ -5,8 +5,6 @@ concept_id: method_small-angle_approximation
 tags:
   - graph/method
 ---
-<img class="concept-icon" src="../static/concept-icons/small-angle-approximation-metodo.svg" alt="" loading="lazy">
-
 
 
 *Method* — **226** problemi/quesiti.

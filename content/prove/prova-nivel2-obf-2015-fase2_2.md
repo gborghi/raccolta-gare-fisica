@@ -12,6 +12,16 @@ pdf: >-
 cluster: Fisica Moderna
 n_problemi: '12'
 tags:
+  - topic/astrophysics
+  - topic/newtonian-mechanics
+  - topic/thermodynamics
+  - topic/fluid-mechanics
+  - topic/geometric-optics
+  - topic/conservation-of-energy
+  - topic/oscillations-e-waves
+  - topic/rotational-dynamics
+  - topic/conservation-of-momentum
+  - topic/rigid-body-statics
   - kg/prova
   - anno/2015
   - paese/Brasile

@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2007 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/magnet,object/pendulum,object/cylinder"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2007 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/magnet,object/pendulum,object/cylinder,topic/magnetism,topic/oscillations-e-waves,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -144,226 +144,232 @@ Emplee como brújula la pareja de imanes B colgada del soporte, como la pareja A
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Prova Sperimentale. Campo magnetico di un magnete e campo magnetico terrestre.**
+**Prova sperimentale. Campo magnetico di un magnete e campo magnetico terrestre.**
 
 **Obiettivi**
 
-Come ben sa, il campo gravitazionale creato da una particella diminuisce con il quadrato della distanza. Ma sa con quale potenza della distanza diminuisce il campo magnetico creato da un magnete? Nella prima parte di questa prova si determinerà sperimentalmente come è dipendente tale grandezza. Nella seconda parte si otterrà l'intensità del campo magnetico terrestre e il momento magnetico del magnete utilizzato.
+Come ben sa, il campo gravitazionale generato da una particella decresce con il quadrato della distanza. Ma sa con quale potenza della distanza decresce il campo magnetico generato da un magnete? Nella prima parte di questa prova si determinerà sperimentalmente quale sia questa dipendenza. Nella seconda parte si otterranno l'intensità del campo magnetico terrestre e il momento magnetico del magnete utilizzato.
 
 **Materiali**
 
-- Quattro magneti uguali.
-- Carta con trasportatore di angoli stampato.
-- Righello.
-- Bastoncino di legno.
+- Quattro magneti identici.
+- Foglio con trasportatore di angoli stampato.
+- Regola.
+- Stuzzicadenti di legno.
 - Nastro adesivo.
 - Forbici.
-- Filo.
-- Cilindro di PVC.
-- Barra di PVC.
+- Hilo.
+- Cilindro in PVC.
+- Barra in PVC.
 - Gomma da cancellare.
 - Cronometro.
 
 **Montaggio**
 
-a) Innanzitutto si deve costruire una bussola, che indicherà la direzione del campo magnetico. A tale scopo si utilizzeranno due magneti cilindrici, collegati longitudinalmente e appesi mediante un filo a un supporto realizzato con un tubo e una barra di PVC, come indicato nella Figura 1. In seguito chiameremo "A" questa coppia di magneti.
+a) Innanzitutto, bisogna montare una bussola, che indicherà la direzione del campo magnetico. A tal fine, si useranno due magneti cilindrici, uniti longitudinalmente e sospesi tramite un filo a un supporto costruito con un tubo e una barra di PVC, come indicato nella figura 1. D'ora in poi, chiameremo "A" questa coppia di magneti.
 
-Fissare il filo alla barra con un pezzo di nastro adesivo e appenderne la coppia A all’altro estremo, pizzicando il filo tra i due. L'altezza della bussola rispetto al tavolo può essere regolata ruotando la barra di PVC per avvolgere o svolgere il filo.
+Fissate il filo alla barra con un pezzo di nastro adesivo e appendete gli magneti A all'altra estremità, pizzicando il filo tra i due magneti. L'altezza della bussola rispeto al tavolo può essere regolata ruotando la barra di PVC per avvolgere o svolgere il filo.
 
-Per poter misurare con il goniometro la direzione della bussola, fissi sotto i magneti A un bastoncino lungo, tagliato alla lunghezza opportuna e ben allineato con l'asse di simmetria dei magneti.
+Per poter misurare sul trasportatore la direzione della bussola, fissi sotto i magneti A uno stuzzicadenti lungo, tagliato alla lunghezza appropriata e ben allineato con l'asse di simmetria dei magneti.
 
-b) Posizionare sul tavolo il foglio con il goniometro stampato e la bussola con il suo supporto in modo che:
-- La bussola sia il più lontana possibile dalla struttura di ferro del tavolo. Allontanare anche l'altra coppia di magneti in modo che non influiscano sull'orientazione della bussola.
-- L'asse di rotazione della bussola (il filo) sia esattamente sopra il centro del goniometro.
-- La direzione N-S indicata dalla bussola (direzione del bastoncino) coincida con la linea 0°-180° del goniometro.
-- Il bastoncino rimanga vicino al goniometro, senza toccarlo.
-- Una volta ben allineato il sistema, è consigliabile fissare i suoi elementi al tavolo con nastro adesivo per evitare spostamenti accidentali.
+b) Posiziona sul tavolo il foglio con il trasportatore stampato e la bussola con il suo supporto in modo che:
+- Tenere la bussola il più lontano possibile dalla struttura di ferro del tavolo. Allontanare anche l'altra coppia di magneti, in modo che non influenzino l'orientamento della bussola.
+- L'asse di rotazione della bussola (il filo) si trovi esattamente sopra il centro del trasportatore.
+- La direzione N-S indicata dalla bussola (direzione dello stuzzicadenti) deve coincidere con la linea 0°-180° del trasportatore angolare.
+- Il stuzzicadenti resti vicino al trasportatore, senza arrivare a sfiorarlo.
+- Una volta allineato correttamente il sistema, è consigliabile fissarne i componenti al tavolo con del nastro adesivo per evitare che si spostino accidentalmente.
 
-c) Infine, allineare longitudinalmente gli altri due magneti (in seguito coppia "B") e fissarli con nastro adesivo alla gomma da cancellare (figura 2), in modo che la loro altezza sia simile a quella dei magneti della bussola. Per agevolare le misurazioni successive, è utile disegnare sulla gomma delle linee che si incrocino nel punto medio dei magneti, come mostrato in figura 2.
+c) Infine, allineate longitudinalmente gli altri due magneti (d'ora in poi la coppia "B") e incollateli con del nastro adesivo alla gomma da cancellare (figura 2), in modo che la loro altezza sia simile a quella dei magneti della bussola. Per facilitare le misurazioni successive, è opportuno disegnare sulla gomma delle linee che si incrocino nel punto medio dei magneti, come mostrato nella figura 2.
 
 **Procedimento sperimentale**
 
-Con il montaggio precedente, la bussola è inizialmente orientata nella direzione della componente orizzontale del campo magnetico terrestre (direzione N–S). Se si posizionano perpendicolarmente (direzione E–O) la coppia di magneti B, la bussola ruota fino a orientarsi nella direzione del campo magnetico totale, somma di quello terrestre e di quello prodotto dai magneti B.
+Con il montaggio precedente, la bussola è inizialmente orientata nella direzione della componente orizzontale del campo magnetico terrestre (direzione N–S). Se la coppia di magneti B viene disposta perpendicolarmente (direzione E–O), la bussola ruota fino a orientarsi nella direzione del campo magnetico totale, somma del campo terrestre e del campo prodotto dai magneti B.
 
-Nella prima parte di questo esperimento si misurerà la deviazione angolare della bussola avvicinando gradualmente la coppia di magneti B e, a partire da queste misure, si determinerà come decresce con la distanza il campo magnetico da essa generato.
+Nella prima parte di questa prova sperimentale si misurerà la deviazione angolare della bussola avvicinando gradualmente la coppia di magneti B e, a partire da queste misurazioni, si determinerà in che modo il campo magnetico da essi generato decresca con la distanza.
 
-Nella seconda parte, si misurerà il periodo delle oscillazioni torsionali della bussola, ora costituita dalla coppia di magneti B, in presenza del campo terrestre, e si determinerà il valore di tale campo (della sua componente orizzontale) e del momento magnetico di questa coppia di magneti.
+Nella seconda parte, si misurerà il periodo delle oscillazioni torsionali della bussola, ora costituita dalla coppia di magneti B, in presenza del campo terrestre, e si determineranno il valore di tale campo (della sua componente orizzontale) e il momento magnetico di questa coppia di magneti.
 
-**Prima Parte. Dipendenza con la distanza del campo magnetico di un magnete**
+**Prima Parte. Dipendenza dalla distanza del campo magnetico di un magnete**
 
-Il campo magnetico prodotto da un magnete cilindrico in un punto del suo asse di simmetria ha direzione parallela all'asse, e il suo modulo può essere espresso, in punti lontani rispetto alle dimensioni del magnete, nella forma
+Il campo magnetico prodotto da un magnete cilindrico in un punto del suo asse di simmetria ha la direzione di tale asse, e il suo modulo può essere espresso, in punti distanti rispetto alle dimensioni del magnete, nella forma
 
 $$B_m = \frac{\mu_0}{2\pi} \frac{m}{r^n}$$
 
-dove $m$ è detto momento magnetico del magnete, che ne caratterizza la "potenza", $r$ è la distanza dal centro del magnete e $n$ è un numero intero positivo che vogliamo determinare sperimentalmente.
+dove $m$ è il cosiddetto momento magnetico dell'immagine, che ne caratterizza la "potenza", $r$ è la distanza dal centro dell'immagine e $n$ è un numero intero positivo che vogliamo determinare sperimentalmente.
 
 Dato: $\mu_0 = 4\pi \times 10^{-7}\,\text{N/A}^2$
 
-Con la geometría del nostro montaggio, il campo $B_m$ prodotto dalla coppia di magneti B, orientati nella direzione E–O, è perpendicolare alla componente orizzontale del campo terrestre, $B_H$, in modo che la bussola si orienti a un angolo $\theta$ rispetto alla direzione N–S dato da (vedi figura 3)
+Con la geometria del nostro montaggio, il campo $B_m$ prodotto dalla coppia di magneti B, orientati nella direzione E–O, è perpendicolare alla componente orizzontale del campo terrestre, $B_H$, cosicché la bussola si orienta con un angolo $\theta$ rispetto alla direzione N–S data da (vedi la figura 3)
 
 $$\tan\theta = \frac{\mu_0}{2\pi} \frac{m}{B_H\, r^n} \quad (1)$$
 
-1) Misurare la deviazione angolare della bussola per valori di $r$ compresi tra 20 cm e 40 cm, con intervalli di 2 cm.
+1) Misura la deviazione angolare della bussola per valori di $r$ compresi tra 20 cm e 40 cm, a intervalli di 2 cm.
 
-Per evitare errori sistematici dovuti a piccoli errori di allineamento, è consigliabile misurare le deviazioni angolari nei due sensi opposti, $\theta_1$ e $\theta_2$, ottenute ruotando i magneti B in un senso o nell'altro rispetto alla direzione E–O, in modo da invertire il verso di $B_m$. Si prenda come valore per $\theta$ la media di queste due deviazioni.
+Per evitare errori sistematici dovuti a piccoli errori di allineamento, è opportuno misurare le deviazioni angolari in direzioni opposte, $\theta_1$ e $\theta_2$, ottenute orientando i magneti B in un senso o nell'altro rispetto alla direzione E–O, in modo che venga invertito il verso di $B_m$. Adotti come valore per $\theta$ la media di queste due deviazioni.
 
-Suggerimento: tracciare segni trasversali sulla linea lunga della croce stampata sul foglio, alle distanze $r$ in cui si effettueranno le misure. Tali segni sono facili da allineare con i segni precedentemente realizzati sulla gomma, che indicano il punto medio della coppia B di magneti.
+Suggerimento: tracciate linee trasversali sulla linea lunga della croce stampata sul foglio, alle distanze $r$ a cui effettuerete le misurazioni. Queste linee sono facili da allineare con i segni precedentemente praticati sulla gomma, i quali indicano il punto medio della coppia B di magneti.
 
-A partire da queste misure, costruire la seguente tabella, riservando l'ultima colonna per il punto 5:
+Partendo da queste misure, costruisci la seguente tabella, riservando l'ultima colonna per la sezione 5:
 
 | $r$ | $\theta_1$ | $\theta_2$ | $\theta$ | $\tan\theta$ | $\ln(\tan\theta)$ | $\ln(r)$ | $1/r^n$ |
 |---|---|---|---|---|---|---|---|
 | ... | | | | | | | |
 
-2) Trasformare l'equazione (1) e dimostrare che ci si può attendere una dipendenza lineare tra $\ln(\tan\theta)$ e $\ln(r)$.
+2) Trasformi l'equazione (1) e dimostri che ci si può aspettare una dipendenza lineare tra $\ln(\tan\theta)$ e $\ln(r)$.
 
-3) Rappresentare graficamente i punti sperimentali $\ln(\tan\theta)$, in ordinata, rispetto a $\ln(r)$, in ascissa.
+3) Rappresentare graficamente i punti sperimentali $\ln(\tan\theta)$, sulle ordinate, in funzione di $\ln(r)$, sulle ascisse.
 
-4) Dopo aver effettuato l'adattamento a una retta di questi punti, determinare il valore di $n$. Si tenga presente che $n$ deve essere un numero intero, quindi si deve approssimare il valore ottenuto all'intero più vicino.
+4) A partire dall'adattamento di questi punti a una linea retta, determini il valore di $n$. Si tenga presente che $n$ deve essere un numero intero, pertanto si deve approssimare il valore ottenuto all'intero più vicino.
 
-5) Completare l'ultima colonna della tabella del punto 1 con i valori di $1/r^n$.
+5) Compili l'ultima colonna della tabella della sezione 1 con i valori di $1/r^n$.
 
-6) Rappresentare graficamente i punti $\tan\theta$ rispetto a $1/r^n$.
+6) Rappresenta graficamente i punti $\tan\theta$ in funzione di $1/r^n$.
 
-7) A partire dalla rappresentazione precedente, tenendo conto dell'equazione (1), determinare il valore di $m/B_H$.
+7) A partire dalla rappresentazione precedente e tenendo conto dell'equazione (1), determini il valore di $m/B_H$.
 
-**Seconda parte. Determinazione di $B_H$ e di $m$.**
+**Seconda Parte. Determinazione di $B_H$ e di $m$.**
 
-Nel precedente punto è stato determinato il valore del rapporto $m/B_H$. Nella presente seconda parte si determinerà il valore del prodotto $m \cdot B_H$ a partire dal periodo di oscillazione di questa coppia di magneti appesi a un filo, formando una bussola. Una volta noti i valori di $m/B_H$ e $m \cdot B_H$, si otterranno quelli di $m$ e di $B_H$.
+Nella sezione precedente è stato determinato il valore del quoziente $m/B_H$. In questa seconda parte si determinerà il valore del prodotto $m \cdot B_H$ a partire dal periodo di oscillazione di questa coppia di magneti sospesi a un filo, a formare una bussola. Una volta note le valori di $m/B_H$ e $m \cdot B_H$, si otterranno quelli di $m$ e $B_H$.
 
-In presenza del campo magnetico terrestre, la nostra bussola indica in equilibrio la direzione N-S. Se le viene impartito un piccolo impulso angolare (nel senso di torcere il filo del quale sono appesi i magneti), essa oscilla attorno alla direzione di equilibrio. Questo sistema oscillante costituisce un pendolo torsionale. Il momento delle forze che tende a riportare la bussola nella sua orientazione di equilibrio è dovuto all'interazione tra il campo magnetico terrestre (componente orizzontale), $B_H$, e il momento magnetico della bussola, $m$. Trascurando l'effetto di richiamo dovuto alla torsione del filo, si dimostra che il periodo $T$ delle piccole oscillazioni torsionali della bussola è
+In presenza del campo magnetico terrestre, la nostra bussola, in equilibrio, indica la direzione N–S. Se le si impartisce una piccola impulsione angolare (nel senso di torcere il filo da cui pendono gli magneti), oscilla attorno alla direzione di equilibrio. Questo sistema oscillante costituisce un pendolo di torsione. La coppia di forze che tende a riportare la bussola nella sua orientazione di equilibrio è dovuta all'interazione tra il campo magnetico terrestre (componente orizzontale), $B_H$, e il momento magnetico della bussola, $m$. Trascurando il piccolo effetto di richiamo dovuto alla torsione del filo, si dimostra che il periodo $T$ delle piccole oscillazioni torsionali della bussola è
 
 $$T = 2\pi\sqrt{\frac{I}{m B_H}} \quad (2)$$
 
-dove $I$ è il momento d'inerzia della bussola. Questa grandezza rappresenta l'inerzia di un corpo nel cambiare il suo moto rotatorio. Dipende dalla massa del corpo e dalla sua distribuzione rispetto all'asse di rotazione. Se il corpo è un cilindro retto di massa $M$, lunghezza $L$ e raggio $R$, che ruota rispetto a un asse perpendicolare all'asse principale di simmetria e passante per il suo punto medio (come nel nostro caso), il valore di $I$ si ottiene nella forma
+dove $I$ è il momento d'inerzia della bussola. Questa grandezza rappresenta l'inerzia di un oggetto a modificare il proprio moto di rotazione. Dipende dalla massa dell'oggetto e dalla sua distribuzione rispetto all'asse di rotazione. Se il corpo è un cilindro retto di massa $M$, lunghezza $L$ e raggio $R$, che ruota rispetto a un asse perpendicolare all'asse principale di simmetria e passante per il punto medio (come nel nostro caso), il valore di $I$ si ottiene nella forma
 
 $$I = \frac{MR^2}{4} + \frac{ML^2}{12}$$
 
-Utilizzate come bussola la coppia di magneti B appesa al supporto, come la coppia A nella prima parte ma senza il bastoncino. Allontanate i magneti A in modo che non influiscano sulla misura.
+Usi come bussola la coppia di magneti B appesa al supporto, come la coppia A nella prima parte ma senza lo stecchino. Allontani i magneti A affinché non influenzino la misurazione.
 
-8) Calcolare il momento d'inerzia della bussola rispetto all'asse di rotazione indicato, $I$. Dati relativi a ciascuno dei due magneti: massa $M_i = 3{,}10\,\text{g}$, raggio $R_i = 7{,}5\,\text{mm}$, lunghezza $L_i = 30{,}0\,\text{mm}$.
+8) Calcola il momento d'inerzia della bussola rispetto all'asse di rotazione indicato, $I$. Dati di ciascuno dei due magneti: massa $M_i = 3{,}10\,\text{g}$, raggio $R_i = 7{,}5\,\text{mm}$, lunghezza $L_i = 30{,}0\,\text{mm}$.
 
-9) Misurare il periodo $T$ delle oscillazioni torsionali della bussola. Per migliorare la precisione della misura, misurare il tempo di almeno 10 oscillazioni complete.
+9) Misuri il periodo $T$ delle oscillazioni torsionali della bussola. Per migliorare la precisione della misura, misuri il tempo di almeno 10 oscillazioni complete.
 
-10) A partire dai risultati dei punti 7 e 9 e dalla formula (2), determinare i valori del momento magnetico $m$ della coppia di magneti B e della componente orizzontale del campo magnetico terrestre $B_H$.
+10) A partire dai risultati delle sezioni 7 e 9 e dalla formula (2), determini i valori del momento magnetico $m$ della coppia di magneti B e della componente orizzontale del campo magnetico terrestre $B_H$.
 
 <!--fig:start-->
 ![[_attachments/P-EXPERIMENTAL-OEF-2007/P-EXPERIMENTAL-OEF-2007_p1_f1.png]]
-*Fig. 1: compass pendulum on PVC support*
+*Fig. 1: pendolo della bussola su supporto in PVC*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/P-EXPERIMENTAL-OEF-2007/P-EXPERIMENTAL-OEF-2007_p2_f2.png]]
-*Fig. 2: magnet pair B on eraser with cross marks*
+*Fig. 2: coppia di magneti B sull'gomma con segni a croce*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/P-EXPERIMENTAL-OEF-2007/P-EXPERIMENTAL-OEF-2007_p2_f3.png]]
-*Fig. 3: compass deviation angle theta, BH and Bm vectors*
+*Fig. 3: angolo di deviazione della bussola theta, vettori BH e Bm*
 <!--fig:end-->
+
+**Topic:** [[Magnetism]], [[Oscillations & Waves]], [[Rotational Dynamics]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Magnet (object)|Magnet]], [[Pendulum (object)|Pendulum]], [[Cylinder (object)|Cylinder]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X7tPIpPb7bwLLg0JD8bB1T7W9RXdQqjp/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Experimental test. Magnetic field of a magnet and the Earth's magnetic field.**
+Experimental Test. Magnetic Field of a Magnet and the Earth's Magnetic Field.
 
 **Objectives**
 
-As you know, the gravitational field created by a particle decreases with the square of the distance. But do you know how far away the magnetic field created by a magnet decreases? In the first part of this test, we will experimentally determine what this dependence is like. In the second part, the intensity of the earth's magnetic field and the magnetic moment of the magnet used are obtained.
+As you are well aware, the gravitational field created by a particle decreases with the square of the distance. But do you know to what power of the distance the magnetic field created by a magnet decreases? In the first part of this test, this dependence will be determined experimentally. In the second part, the strength of the Earth's magnetic field and the magnetic moment of the magnet used will be obtained.
 
 **Materials**
 
 - Four identical magnets.
-- Paper with a printed angle conveyor.
-- It's a rule.
-- A wooden stick.
-- It's the tape.
-- You scissors.
-- I'm going to get it.
-- It's a PVC cylinder.
-- It's a PVC bar.
-- Rubber to wipe.
-- It's a timekeeper.
+- Paper with a printed protractor.
+- Rule.
+- Wooden toothpick.
+- Adhesive tape.
+- Scissors.
+- Thread.
+- PVC cylinder.
+- PVC bar.
+- Eraser.
+- Stopwatch.
 
-**Setup**
+Assembly
 
-(a) First, a compass must be mounted, which will indicate the direction of the magnetic field. For this purpose two cylindrical magnets, connected longitudinally and suspended by a thread of a support constructed with a pipe and a PVC bar, as indicated in Figure 1 shall be used. From now on, we'll call this pair of magnets "A".
+a) First of all, a compass must be assembled; it will indicate the direction of the magnetic field. To this end, two cylindrical magnets will be used, joined lengthwise and suspended by a thread from a support made of a PVC tube and a PVC rod, as shown in Figure 1. Hereafter, we will call this pair of magnets "A".
 
-Stick the thread to the bar with a piece of adhesive tape and hang the A magnets at the other end, pinching the thread between the two. The height of the compass on the table can be adjusted by rotating the PVC bar to roll or unroll thread.
+Attach the thread to the bar with a piece of adhesive tape and hang magnets A at the other end, pinching the thread between the two magnets. The height of the compass above the table can be adjusted by turning the PVC rod to wind or unwind the thread.
 
-To measure the direction of the compass in the conveyor, place under the A magnets a long pole, cut to the appropriate length and well aligned with the magnet symmetry axis.
+To be able to measure the compass direction on the protractor, hold a long toothpick beneath magnets A; the toothpick should be cut to the appropriate length and well aligned with the symmetry axis of the magnets.
 
-(b) Place the paper with the printed conveyor and the compass with its support on the table so that:
-- The compass is as far away from the iron structure of the table as possible. Also, remove the other pair of magnets so they don't influence the orientation of the compass.
-- The rotation axis of the compass (the wire) is exactly above the centre of the conveyor.
-- The N-S direction marked by the compass (stick direction) corresponds to the conveyor line 0°-180°.
-- The stick is near the transporter, without even being rubbed.
-- Once the system is properly aligned, it is advisable to attach its elements to the table with tape to prevent them from accidentally moving.
+b) Place on the table the paper with the printed protractor and the compass with its stand so that:
+- Keep the compass as far away as possible from the table's iron structure. Also move the other pair of magnets away so that they do not affect the compass's orientation.
+- The compass's axis of rotation (the thread) should be exactly above the center of the protractor.
+- The N-S direction indicated by the compass (the direction of the toothpick) should coincide with the 0°-180° line of the protractor.
+- The pin should be close to the carrier without actually touching it.
+- Once the system is properly aligned, it is advisable to secure its components to the table with adhesive tape to prevent them from moving accidentally.
 
-c) Finally, a longitudinally the other two magnets (hereinafter pair 'B') and pegels with rubber tape to be erased (Figure 2), so that their height is similar to that of the compass magnets. To facilitate subsequent measurements, lines should be drawn on the rubber that cross the centre of the magnets, as shown in Figure 2.
+c) Finally, place the other two magnets lengthwise (hereinafter referred to as pair "B") and tape them to the eraser (Figure 2) so that their height is similar to that of the magnets in the compass. To make subsequent measurements easier, it is advisable to draw some lines on the eraser that intersect at the midpoint of the magnets, as shown in Figure 2.
 
-**Experimental procedure**
+**Experimental Procedure**
 
-With the previous assembly, the compass is initially oriented in the direction of the horizontal component of the Earth's magnetic field (direction NS). If the pair of magnets B is placed perpendicular (EO direction), the compass rotates until it is oriented in the direction of the total magnetic field, sum of the ground and the magnetic field produced by the magnets B.
+With the previous assembly, the compass is initially oriented in the direction of the horizontal component of the Earth's magnetic field (the N–S direction). If the pair of magnets B is placed perpendicularly (in the E–W direction), the compass rotates until it aligns with the direction of the total magnetic field—the sum of the Earth's magnetic field and the field produced by magnets B.
 
-In the first part of this experimental test, the angular deviation of the compass will be measured by gradually approaching the pair of B magnets and, from these measurements, it will be determined how the magnetic field they create decreases with distance.
+In the first part of this experimental test, the angular deviation of the compass will be measured as the pair of magnets B is gradually brought closer, and from these measurements it will be determined how the magnetic field they generate decreases with distance.
 
-In the second part, the period of the torsional oscillations of the compass, now formed by the pair of magnets B, in the presence of the earth's field will be measured, and the value of that field (of its horizontal component) and the magnetic moment of this pair of magnets will be determined.
+In the second part, the period of the torsional oscillations of the compass—now constituted by the pair of magnets B—will be measured in the presence of the Earth's magnetic field, and the value of this field (of its horizontal component) and of the magnetic moment of this pair of magnets will be determined.
 
-**Primera Parte. Dependence on magnetic field distance of a magnet**
+Part One: Dependence of a Magnet's Magnetic Field on Distance
 
-The magnetic field produced by a cylindrical magnet at a point on its axis of symmetry carries the direction of that axis, and its modulus can be expressed, at points farther away from the magnitude of the magnet, as
+The magnetic field produced by a cylindrical magnet at a point on its symmetry axis is directed along that axis, and its magnitude can be expressed, at points far relative to the size of the magnet, in the form
 
 $$B_m = \frac{\mu_0}{2\pi} \frac{m}{r^n}$$
 
-where $m$ is the magnetic moment of the magnet, which characterizes its "power", $r$ is the distance to the center of the magnet and $n$ is a positive integer that we want to determine experimentally.
+where $m$ is the so-called magnetic moment of the magnet, which characterizes its "power", $r$ is the distance to the center of the magnet, and $n$ is a positive integer that we want to determine experimentally.
 
-Dato: $\mu_0 = 4\pi \times 10^{-7}\,\text{N/A}^2$
+Given: $\mu_0 = 4\pi \times 10^{-7}\,\text{N/A}^2$
 
-With the geometry of our assembly, the field $B_m$ produced by the pair of magnets B, oriented in the EO direction, is perpendicular to the horizontal component of the ground, $B_H$, so that the compass is oriented at an angle $\theta$ with the NS direction given by (see Figure 3)
+With the geometry of our assembly, the field $B_m$ produced by the pair of magnets B, oriented in the E–O direction, is perpendicular to the horizontal component of the Earth's field, $B_H$, so that the compass aligns at an angle $\theta$ to the N–S direction, as given (see Figure 3).
 
 $$\tan\theta = \frac{\mu_0}{2\pi} \frac{m}{B_H\, r^n} \quad (1)$$
 
-1) Measure the angular deviation of the compass for values $r$ between 20 cm and 40 cm, at intervals of 2 cm.
+1) Measure the angular deviation of the compass for $r$ values between 20 cm and 40 cm, at 2 cm intervals.
 
-To avoid systematic errors due to small alignment errors, it is appropriate to measure the angular deviations in opposite directions, $\theta_1$ and $\theta_2$, obtained by orienting B magnets in one direction or another over the EO direction, so as to reverse the direction of $B_m$. Take as value for $\theta$ the mean of these two deviations.
+To avoid systematic errors caused by small alignment errors, it is advisable to measure the angular deviations in opposite directions, $\theta_1$ and $\theta_2$, obtained by orienting magnets B in one direction or the other relative to the E–O direction, so that the direction of $B_m$ is reversed. Take the average of these two deviations as the value for $\theta$.
 
-Suggestion: draw cross-sections over the long line of the cross printed on paper, at the distances $r$ at which the measurements will be made. These strokes are easy to align with previously made marks on the rubber, which mark the middle point of the B pair of magnets.
+Suggestion: draw transverse marks on the long line of the cross printed on the paper, at the distances $r$ at which you will take the measurements. These marks are easy to align with the marks previously made on the rubber, which mark the midpoint of magnet pair B.
 
-On the basis of these measures, construct the following table, reserving the last column for paragraph 5:
+Based on these measurements, construct the following table, reserving the last column for Section 5:
 
 | $r$ | $\theta_1$ | $\theta_2$ | $\theta$ | $\tan\theta$ | $\ln(\tan\theta)$ | $\ln(r)$ | $1/r^n$ |
 |---|---|---|---|---|---|---|---|
 | ... | | | | | | | |
 
-2) Transform equation (1) and prove that a linear dependence between $\ln(\tan\theta)$ and $\ln(r)$ is to be expected.
+2) Transform equation (1) and demonstrate that a linear dependence between $\ln(\tan\theta)$ and $\ln(r)$ is to be expected.
 
-3) Graphically represent the experimental points $\ln(\tan\theta)$, in order, versus $\ln(r)$, in abscesses.
+3) Graphically represent the experimental points $\ln(\tan\theta)$ on the ordinate axis against $\ln(r)$ on the abscissa axis.
 
-4) From the adjustment to a straight line of these points, determine the value of $n$. Note that $n$ must be an integer, so the resulting value must be approximated to the nearest integer.
+4) Based on fitting a straight line to these points, determine the value of $n$. Note that $n$ must be an integer, so you must round the obtained value to the nearest integer.
 
-5) Complete the last column of the table in paragraph 1 with the values of $1/r^n$.
+5) Complete the last column of the table in Section 1 with the values of $1/r^n$.
 
-6) Graphically represents the points $\tan\theta$ versus $1/r^n$.
+6) Graphically represent the points $\tan\theta$ versus $1/r^n$.
 
-7) From the above representation, and taking into account equation (1), determine the value of $m/B_H$.
+7) Based on the preceding representation and taking equation (1) into account, determine the value of $m/B_H$.
 
-**Segunda Parte. Determination of $B_H$ and $m$.**
+Part Two. Determination of $B_H$ and $m$.
 
-The value of the $m/B_H$ coefficient has been determined in the previous paragraph. In this second part the value of the product $m \cdot B_H$ shall be determined from the period of oscillation of this magnet pair suspended from a thread, forming a compass. Once the values of $m/B_H$ and $m \cdot B_H$ are known, the values of $m$ and $B_H$ shall be obtained.
+In the previous section, the value of the quotient $m/B_H$ was determined. In this second part, the value of the product $m \cdot B_H$ will be determined from the oscillation period of this pair of magnets suspended by a thread, forming a compass. Once the values of $m/B_H$ and $m \cdot B_H$ are known, the values of $m$ and $B_H$ will be obtained.
 
-In the presence of the earth's magnetic field, our compass marks the NS direction in balance. If given a small angular impulse (in the sense of twisting the thread from which the magnets hang), it oscillates around the direction of equilibrium. This oscillating system constitutes a torsion pendulum. The pair of forces that tend to drive the compass to its equilibrium orientation is due to the interaction between the Earth's magnetic field (horizontal component), $B_H$, and the compass's magnetic moment, $m$. Disregarding the small recovery effect due to the torsion of the thread, it is shown that the $T$ period of small torsional oscillations of the compass is
+In the presence of the Earth's magnetic field, our compass, when in equilibrium, indicates the N–S direction. If it is given a small angular impulse (in the direction of twisting the thread from which the magnets hang), it oscillates about the equilibrium direction. This oscillating system constitutes a torsion pendulum. The torque that tends to bring the compass to its equilibrium orientation arises from the interaction between the Earth's magnetic field (horizontal component), $B_H$, and the magnetic moment of the compass, $m$. Neglecting the small restoring effect due to the torsion of the thread, it is shown that the period $T$ of small torsional oscillations of the compass is
 
 $$T = 2\pi\sqrt{\frac{I}{m B_H}} \quad (2)$$
 
-where $I$ is the moment of inertia of the compass. This magnitude represents the inertia of an object to change its rotational motion. It depends on the mass of the object and its distribution with respect to the rotation axis. If the body is a straight cylinder of mass $M$, length $L$ and radius $R$, rotating with respect to an axis perpendicular to the main axis of symmetry by the middle point (as in our case), the value of $I$ is obtained by the formula
+where $I$ is the moment of inertia of the compass. This quantity represents an object's inertia against changes in its rotational motion. It depends on the object's mass and on how the mass is distributed relative to the axis of rotation. If the body is a right circular cylinder with mass $M$, length $L$, and radius $R$, rotating about an axis perpendicular to the principal symmetry axis and passing through the midpoint (as in our case), the value of $I$ is obtained in the form
 
 $$I = \frac{MR^2}{4} + \frac{ML^2}{12}$$
 
-Use the pair of B magnets hanging from the support as a compass, like the pair A in the first part but without the pole. Remove the A magnets so they don't affect the measurement.
+Use the pair of magnets B suspended from the support as a compass, like pair A in the first part but without the toothpick. Move magnets A away so that they do not affect the measurement.
 
-8) Calculate the compass moment of inertia with respect to the indicated axis of rotation, $I$. Data from each of the two magnets: mass $M_i = 3{,}10\,\text{g}$, radius $R_i = 7{,}5\,\text{mm}$, length $L_i = 30{,}0\,\text{mm}$.
+8) Calculate the moment of inertia of the compass about the indicated axis of rotation, $I$. Data for each of the two magnets: mass $M_i = 3{,}10\,\text{g}$, radius $R_i = 7{,}5\,\text{mm}$, length $L_i = 30{,}0\,\text{mm}$.
 
-9) Measure the $T$ period of torsional oscillations of the compass. To improve the accuracy of the measurement, measure the time of at least 10 complete oscillations.
+9) Measure the period $T$ of the torsional oscillations of the compass. To improve the accuracy of the measurement, measure the time for at least 10 complete oscillations.
 
-10) From the results of paragraphs 7 and 9 and formula (2), determine the values of the magnetic moment $m$ of the B magnet pair and the horizontal component of the earth magnetic field $B_H$.
+10) Based on the results of Sections 7 and 9 and on formula (2), determine the values of the magnetic moment $m$ of the pair of magnets B and of the horizontal component of the Earth's magnetic field $B_H$.
 
 <!--fig:start-->
 ![[_attachments/P-EXPERIMENTAL-OEF-2007/P-EXPERIMENTAL-OEF-2007_p1_f1.png]]

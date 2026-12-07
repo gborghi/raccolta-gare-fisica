@@ -9,7 +9,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2006 · Fase 2 · 8ª serie — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2006 · Fase 2 · 8ª serie — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,topic/newtonian-mechanics,topic/thermodynamics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -64,7 +64,7 @@ The first films produced on film (photographic plastic film) were made from a se
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2006 · Fase 2 · 8ª serie — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2006 · Fase 2 · 8ª serie — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -97,6 +97,7 @@ Qual è la temperatura del laboratorio su scala Celsius? L'intero esperimento è
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1B0fUj0TGx516z2pFUd1-Yi2juSP2lvaL/view)
+**Risposta:** **40°C** · *risposta dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -111,10 +112,11 @@ What's the temperature in the lab on the Celsius scale? The entire experiment wa
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1B0fUj0TGx516z2pFUd1-Yi2juSP2lvaL/view)
+**Answer:** **40°C** · *deduced answer, not official*
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2006 · Fase 2 · 8ª serie — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2006 · Fase 2 · 8ª serie — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -178,7 +180,7 @@ Consider a helium gas balloon to which a small chair that drives a man is attach
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2006 · Fase 2 · 8ª serie — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2006 · Fase 2 · 8ª serie — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -239,7 +241,7 @@ where $m$ is the mass, $c$ is the specific heat and $\Delta T$ is the temperatur
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2006 · Fase 2 · 8ª serie — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2006 · Fase 2 · 8ª serie — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -318,7 +320,7 @@ From the information in the chart, determine:
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2006 · Fase 2 · 8ª serie — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2006 · Fase 2 · 8ª serie — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -379,7 +381,7 @@ Write the time equation $x(t)$ describing the body movement in each of the time 
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2006 · Fase 2 · 8ª serie — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2006 · Fase 2 · 8ª serie — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,topic/newtonian-mechanics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -412,6 +414,7 @@ Sapendo che la velocità media reale dell'auto era $v_{\text{real}} = 100\,\text
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1B0fUj0TGx516z2pFUd1-Yi2juSP2lvaL/view)
+**Risposta:** **1/9** · *risposta dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -426,10 +429,11 @@ Knowing that the actual average speed of the car was $v_{\text{real}} = 100\,\te
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1B0fUj0TGx516z2pFUd1-Yi2juSP2lvaL/view)
+**Answer:** **1/9** · *deduced answer, not official*
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2006 · Fase 2 · 8ª serie — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,object/projectile"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2006 · Fase 2 · 8ª serie — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,object/projectile,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 

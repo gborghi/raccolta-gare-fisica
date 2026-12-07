@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OPhO 2020 — Invitational — Quesito 1" data-tags="kg/prova,paese/International,comp/OPhO,topic/newtonian-mechanics,argomento/meccanica,difficolta/5,multidisciplina/mono,object/block,object/cart,object/wheel"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OPhO 2020 — Invitational — Quesito 1" data-tags="kg/prova,paese/International,comp/OPhO,topic/newtonian-mechanics,argomento/meccanica,difficolta/5,multidisciplina/mono,object/block,object/cart,object/wheel,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -68,7 +68,7 @@ Un ragazzino mette la sua auto giocattolo al centro sul tavolo della parte b. Cr
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OPhO 2020 — Invitational — Quesito 2" data-tags="kg/prova,paese/International,comp/OPhO,topic/gravitation,argomento/gravitazione-e-astrofisica,difficolta/5,multidisciplina/multi,object/mirror,object/star,object/disk"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OPhO 2020 — Invitational — Quesito 2" data-tags="kg/prova,paese/International,comp/OPhO,topic/gravitation,argomento/gravitazione-e-astrofisica,difficolta/5,multidisciplina/multi,object/mirror,object/star,object/disk,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -119,7 +119,7 @@ Molte ricerche sono state fatte sulla possibilità di usare le vele solari per r
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OPhO 2020 — Invitational — Quesito 3" data-tags="kg/prova,paese/International,comp/OPhO,topic/electromagnetism,argomento/elettromagnetismo,difficolta/5,multidisciplina/multi,object/wire,object/electron,object/cylinder"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OPhO 2020 — Invitational — Quesito 3" data-tags="kg/prova,paese/International,comp/OPhO,topic/electromagnetism,argomento/elettromagnetismo,difficolta/5,multidisciplina/multi,object/wire,object/electron,object/cylinder,topic/special-relativity"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -174,7 +174,7 @@ Disegna un grafico qualitativo del percorso fisico che l'elettrone percorre, ins
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OPhO 2020 — Invitational — Quesito 4" data-tags="kg/prova,paese/International,comp/OPhO,topic/rotational-dynamics,argomento/meccanica,difficolta/5,multidisciplina/mono,object/cylinder,object/projectile"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OPhO 2020 — Invitational — Quesito 4" data-tags="kg/prova,paese/International,comp/OPhO,topic/rotational-dynamics,argomento/meccanica,difficolta/5,multidisciplina/mono,object/cylinder,object/projectile,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -227,7 +227,7 @@ Un cilindro vuoto di massa $M$ e di raggio $R$ si posa su una superficie orizzon
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OPhO 2020 — Invitational — Quesito 5" data-tags="kg/prova,paese/International,comp/OPhO,topic/mathematics,argomento/metodi-trasversali,difficolta/5,multidisciplina/multi,object/spring"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OPhO 2020 — Invitational — Quesito 5" data-tags="kg/prova,paese/International,comp/OPhO,topic/mathematics,argomento/metodi-trasversali,difficolta/5,multidisciplina/multi,object/spring,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -262,25 +262,23 @@ $$\frac{a_1 + a_2 + \cdots + a_n}{n} \le \sqrt{\frac{a_1^2 + a_2^2 + \cdots + a_
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Fisica matematica (18 pts)**
+**Fisica Matematica (18 punti)**
 
-Lo studio della matematica ha quasi sempre aperto la strada allo sviluppo di nuove idee in fisica. La meccanica newtoniana non poteva essere possibile senza inventare il calcolo, e la relatività generale non poteva esistere senza un pesante sviluppo dei tensori. Tuttavia, ci sono numerosi casi in cui la comprensione fisica ha aperto la strada alla matematica.
+Lo studio della matematica ha quasi sempre spianato la strada allo sviluppo di nuove idee in fisica. La meccanica newtoniana non sarebbe stata possibile senza l'invenzione preliminare del calcolo infinitesimale, e la relatività generale non avrebbe potuto esistere senza un notevole sviluppo nel campo dei tensori. Tuttavia, vi sono numerosi casi in cui l'intuizione fisica ha spianato la strada alla matematica.
 
-Forse il più notevole sarebbe il problema di Brachistochrone, che chiede il percorso che porta alla discesa più veloce influenzata dalla gravità tra due punti dati. Mentre è risolvibile attraverso il calcolo delle variazioni, Newton ha proposto una soluzione più facile modellare il percorso della luce attraverso un mezzo con un indice variabile di rifrazione. Qui potete leggere di questo problema e della sua storia affascinante.
+Forse il più notevole sarebbe il problema della brachistocrona, che chiede di determinare il percorso che, sotto l'influenza della gravità, consente la discesa più rapida tra due punti dati. Sebbene il problema sia risolvibile tramite il calcolo delle variazioni, Newton propose una soluzione più semplice modellando il percorso della luce attraverso un mezzo con indice di rifrazione variabile. Puoi leggere di questo problema e della affascinante storia che vi sta dietro qui.
 
-Non si tratta di questo problema specifico, ma piuttosto di molti problemi di matematica breve che possono essere rappresentati con un analogo fisico. Per ricevere punti, è necessario utilizzare la struttura fisica suggerita.
+Non ci occuperemo di questo problema specifico, bensì di molteplici problemi matematici brevi che possono essere rappresentati con un analogo fisico. Per ottenere punti, devi utilizzare la configurazione fisica suggerita.
 
-**(a) (4 pts)** Mostra che per i valori piccoli di $x$, abbiamo
-$$\cos(x) = 1 - \frac{x^2}{2}.$$
-*Settatura fisica: * Considera un piccolo oggetto in movimento in cerchio.
+**(a) (4 punti)** Dimostrare che, per valori piccoli di $x$, si ha
+$$\cos(x) = 1 - \frac{x^2}{2}.$$ *Configurazione fisica:* Si consideri un piccolo oggetto che si muove lungo una circonferenza.
 
-**(b) (8 punti)** Una scala di lunghezza $\ell$ con spessore $0.3\ \text{m}$ viene trasportata intorno a un angolo retto dove i due corridoi che la portano hanno una larghezza $3\ \text{m}$ e $5\ \text{m}$. Qual è la lunghezza massima della scala in modo tale da poterla trasportare con successo?
+**(b) (8 punti)** Una scala di lunghezza $\ell$ e spessore $0.3\ \text{m}$ viene trasportata attorno a un angolo retto, dove i due corridoi che vi conducono hanno larghezzze pari a $3\ \text{m}$ e $5\ \text{m}$. Qual è la lunghezza massima della scala tale che essa possa essere trasportata con successo attraverso l'angolo?
 
-*Configurazione fisica:* Considerare la scala come una molla compressa che può espandersi liberamente solo nella sua direzione longitudinale. Non assumere esplicitamente derivati. Invece, considera un equilibrio tra forza e coppia. Potresti o non potresti aver bisogno di risolvere un'equazione numericamente.
+*Configurazione fisica:* Si consideri la scala come una molla compressa che può espandersi liberamente solo nella propria direzione longitudinale. Non si calcolino esplicitamente le derivate. Si consideri invece un bilancio di forze/coppie. Potrebbe essere necessario o meno risolvere numericamente un'equazione.
 
 **(c) (6 punti)** Dimostra la disuguaglianza AM-QM:
-$$\frac{a_1 + a_2 + \cdots + a_n}{n} \le \sqrt{\frac{a_1^2 + a_2^2 + \cdots + a_n^2}{n}}$$
-*Configurazione fisica:* Progettazione di circuiti e confronta qualitativamente (o in altro modo) le loro quantità misurabili.
+$$\frac{a_1 + a_2 + \cdots + a_n}{n} \le \sqrt{\frac{a_1^2 + a_2^2 + \cdots + a_n^2}{n}}$$ *Configurazione fisica:* Progetta uno o più circuiti e confronta tra loro, in modo qualitativo (o in altro modo), le loro grandezze misurabili.
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1HpqqTEvnGzk6C-RB8XBZY5UCOspJek2D/view)
 **Topic:** [[Mathematics]], [[Newtonian Mechanics]]
@@ -290,7 +288,7 @@ $$\frac{a_1 + a_2 + \cdots + a_n}{n} \le \sqrt{\frac{a_1^2 + a_2^2 + \cdots + a_
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="OPhO 2020 — Invitational — Quesito 6" data-tags="kg/prova,paese/International,comp/OPhO,topic/gravitation,argomento/gravitazione-e-astrofisica,difficolta/5,multidisciplina/multi,object/planet,object/pendulum,object/disk"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="OPhO 2020 — Invitational — Quesito 6" data-tags="kg/prova,paese/International,comp/OPhO,topic/gravitation,argomento/gravitazione-e-astrofisica,difficolta/5,multidisciplina/multi,object/planet,object/pendulum,object/disk,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -341,7 +339,7 @@ Un angolo di equilibrio corrisponde all'angolo rispetto alla verticale dove c'è
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="OPhO 2020 — Invitational — Quesito 7" data-tags="kg/prova,paese/International,comp/OPhO,topic/kinetic-theory,argomento/termodinamica,difficolta/5,multidisciplina/multi,object/gas"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="OPhO 2020 — Invitational — Quesito 7" data-tags="kg/prova,paese/International,comp/OPhO,topic/kinetic-theory,argomento/termodinamica,difficolta/5,multidisciplina/multi,object/gas,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -388,37 +386,35 @@ For each, explain qualitatively why this must be true.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Statistiche di Boltzmann (24 pts)**
+**Statistica di Boltzmann (24 punti)**
 
-In questo problema, esploreremo la statistica di Boltzmann e la useremo per costruire modelli simili per particelle quantistiche come bosoni e fermioni.
+In questo problema, esploreremo la statistica di Boltzmann e la utilizzeremo per costruire modelli simili per le particelle quantistiche, come i bosoni e i fermioni.
 
-**(a) (8 pts)** Considerate che l'energia di una molecola gassosa nello spazio è data da
-$$E = E_0(|x|^r + |y|^r + |z|^r)$$
-se le coordinate della molecola sono rappresentate da $(x, y, z)$, $E_0$ è una costante con unità appropriate e $r$ è un numero reale non negativo. Il sistema è in equilibrio termico con un serbatoio di temperatura $T$. Calcolare esplicitamente utilizzando metodi statistici appropriati, l'energia media di un sistema termodinamico costituito da tali molecole gassose, tenendo conto della distribuzione di Maxwell-Boltzmann. Analizzare il risultato e fornire un argomento qualitativo a sostegno di esso.
+**(a) (8 punti)** Si consideri che l'energia di una molecola gassosa nello spazio sia data da
+$$E = E_0(|x|^r + |y|^r + |z|^r)$$, dove le coordinate della molecola sono rappresentate da $(x, y, z)$, $E_0$ è una costante con unità di misura appropriate, e $r$ è un numero reale non negativo. Il sistema è in equilibrio termico con un serbatoio a temperatura $T$. Calcola esplicitamente, utilizzando metodi statistici appropriati, l'energia media di un sistema termodinamico costituito da tali molecole gassose, tenendo conto della distribuzione di Maxwell-Boltzmann. Analizza il tuo risultato e fornisci un'argomentazione qualitativa a supporto di esso.
 
-Se non è familiare con la soluzione di questa parte, prova prima la parte (b).
+*Suggerimento:* Se non hai familiarità con il modo di risolvere questa parte, prova prima la parte (b).
 
-**(b) (6 punti)** Considerate un caso specifico in cui
-$$E = E_0(x^2 + y^2 + z^2)$$
-esclusi i casi in cui $|x|, |y|, |z| < 2$ e le particelle possono esistere solo a valori interi di $x, y, z$. Se il sistema è ancora in equilibrio termico a una temperatura $T$, calcolare l'energia media.
+**(b) (6 punti)** Si consideri un caso specifico in cui
+$$E = E_0(x^2 + y^2 + z^2)$$, salvo nei casi in cui $|x|, |y|, |z| < 2$ e le particelle possono esistere solo per valori interi di $x, y, z$. Se il sistema è ancora in equilibrio termico a una temperatura $T$, calcolare l'energia media.
 
-**(c) (6 pts)** In questo sistema, ci sono due particelle. Qual è la probabilità che almeno una di queste particelle sia in stato di base (energia è zero) se:
+**(c) (6 punti)** In questo sistema, ci sono due particelle. Qual è la probabilità che almeno una di queste particelle si trovi nello stato fondamentale (l'energia è zero) se:
 
-- le due particelle sono distinte.
+(i) Le due particelle sono distinte.
 
-- Le due particelle sono bosoni identici.
+(ii) Le due particelle sono bosoni identici.
 
-- Le due particelle sono fermioni identici (i fermioni seguono il principio di esclusione di Pauli).
+(iii) Le due particelle sono fermioni identici (i fermioni obbediscono al principio di esclusione di Pauli).
 
-Per ciascuna delle parti, supponete che non ci siano altre interazioni (ad esempio elettromagnetiche) e basatevi soprattutto su un argomento statistico.
+Per ciascuna delle parti, si supponga che non vi siano altre interazioni (ad esempio, l'elettromagnetismo) e ci si concentri principalmente su un argomento statistico.
 
-**(d) (4 punti)** Indicare le probabilità nella parte (c) dal massimo al minimo quando la temperatura è
+**(d) (4 punti)** Classifica le probabilità della parte (c) in ordine decrescente quando la temperatura è
 
-- elevato
+(i) alto
 
-- basso
+(ii) basso
 
-Per ciascuno di loro, spiegate qualitativamente perché questo deve essere vero.
+Per ciascuno, spiega qualitativamente perché ciò deve essere vero.
 
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1HpqqTEvnGzk6C-RB8XBZY5UCOspJek2D/view)
 **Topic:** [[Kinetic Theory]], [[Modern-Quantum Physics]]
@@ -428,7 +424,7 @@ Per ciascuno di loro, spiegate qualitativamente perché questo deve essere vero.
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="OPhO 2020 — Invitational — Quesito 8" data-tags="kg/prova,paese/International,comp/OPhO,topic/astrophysics,argomento/gravitazione-e-astrofisica,difficolta/5,multidisciplina/multi,object/star,object/planet"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="OPhO 2020 — Invitational — Quesito 8" data-tags="kg/prova,paese/International,comp/OPhO,topic/astrophysics,argomento/gravitazione-e-astrofisica,difficolta/5,multidisciplina/multi,object/star,object/planet,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -491,53 +487,49 @@ where $n$ is the $n$th shell from the centre of the planet and $T_0$ is an appro
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Radiamento (40 pts)**
+**Radiazione (40 punti)**
 
-Il Premio Nobel di Fisica 2019 è stato assegnato per aver fornito una nuova comprensione della struttura e della storia dell'universo e per aver scoperto per la prima volta un pianeta che orbita intorno a una stella di tipo solare al di fuori del nostro sistema solare.
+Il Premio Nobel per la Fisica 2019 è stato assegnato per aver fornito una nuova comprensione della struttura e della storia dell'universo, e per la prima scoperta di un pianeta in orbita attorno a una stella di tipo solare al di fuori del nostro sistema solare.
 
-Fin dai tempi antichi, gli esseri umani hanno ipotizzato se ci siano mondi come il nostro, con punti di vista all'estremo espressi migliaia di anni fa. Nei tempi moderni, la possibilità di osservare pianeti che orbitano intorno ad altre stelle che non il Sole è stata proposta più di 50 anni fa, e è diventata una teoria vasto e sempre in espansione per rendere l'evoluzione dell'universo più chiara per noi che mai. Nel 1995 fu fatta la prima scoperta di un pianeta al di fuori del nostro sistema solare, un esoplaneta che orbita attorno a una stella di tipo solare. Questa scoperta ha messo in discussione le nostre idee su questi strani mondi e ha portato a una rivoluzione nell'astronomia. I più di 4.000 esopianeti conosciuti sono sorprendenti per la loro ricchezza di forme, poiché la maggior parte di questi sistemi planetari non assomigliano a nulla al nostro, con il Sole e i suoi pianeti. Queste scoperte hanno portato i ricercatori a sviluppare nuove teorie sui processi fisici responsabili della nascita dei pianeti.
+Fin dall'antichità, gli esseri umani hanno speculato sull'esistenza di mondi simili al nostro, e i punti di vista estremi su tale questione sono stati espressi migliaia di anni fa. Nell'epoca moderna, più di 50 anni fa fu proposta la possibilità di osservare pianeti in orbita attorno a stelle diverse dal Sole, e tale possibilità si è trasformata in una teoria vasta e in continua espansione, volta a rendere l'evoluzione dell'universo più chiara per noi che mai. Nel 1995 fu effettuata la primissima scoperta di un pianeta al di fuori del nostro sistema solare, un esopianeta, in orbita attorno a una stella di tipo solare. Questa scoperta mise in discussione le nostre idee su questi mondi strani e portò a una rivoluzione in astronomia. I più di 4.000 esopianeti noti sorprendono per la ricchezza delle loro forme, poiché la maggior parte di questi sistemi planetari non assomiglia affatto al nostro, con il Sole e i suoi pianeti. Queste scoperte hanno indotto i ricercatori a sviluppare nuove teorie sui processi fisici responsabili della nascita dei pianeti.
 
-(Tatto dal riassunto del Premio Nobel di Fisica 2019, e dalla scienza popolare e dalle opinioni scientifiche dei Laureati.)
+(Tratto dal riassunto del Premio Nobel per la Fisica 2019 e dalle visioni scientifiche e divulgative dei vincitori.)
 
-In questo problema, analizziamo e creiamo un modello per un sistema di due corpi celesti fittizi: un esoplaneta e una stella di tipo solare. Salvo indicazione contraria, si considera che i due corpi siano esclusivamente influenzati dalla gravità reciproca e ruotino intorno al loro baricentro. Nelle tre parti che seguono, modelleremo la fisica di una stella, del modello stella-planeta e del pianeta rispettivamente.
+In questo problema, analizziamo e creiamo un modello per un sistema costituito da due corpi celesti fittizi: un esopianeta e una stella di tipo solare. Salvo diversa indicazione, si consideri che i due corpi siano soggetti esclusivamente all'influenza gravitazionale reciproca e ruotino attorno al loro baricentro. Nelle tre parti che seguono, modelleremo rispettivamente la fisica di una stella, quella del modello stella-pianeta e quella del pianeta.
 
 ### Parte A
 
-La stella, con massa $M_s = 2M_\odot$ (duplicato della massa del nostro Sole) e raggio $R_\odot$ utilizza reazioni di fusione nucleare per fornire pressione contro la gravità e la pressione di degenerazione degli elettroni, in modo da mantenere l'equilibrio idrostatico nella stella. Finché l'equilibrio idrostatico è conservato, si dice che la stella sia in "sequenza principale". Tuttavia, una volta che l'energia delle reazioni che si verificano nel suo nucleo inizia a esaurirsi, gli strati esterni della stella si gonfiano e formano un gigante rosso. Il nucleo della stella (che ha un raggio $R_c$) inizia a restringere, diventando caldo e denso; la temperatura del nucleo sale a oltre 100 miliardi di gradi, e la pressione delle interazioni protoni-protoni nel nucleo supera quella della gravità, causando il nucleo a ritirarsi dal cuore della stella in un'onda di shock esplosiva. In uno degli eventi più spettacolari dell'universo, lo shock spinge il materiale lontano dalla stella in una tremenda esplosione chiamata supernova. Il materiale spinge nello spazio interstellare.
+La stella, con massa $M_s = 2M_\odot$ (il doppio della massa del nostro Sole) e raggio $R_\odot$, utilizza reazioni di fusione nucleare per fornire pressione a contrasto della gravità e pressione di degenerazione elettronica, al fine di mantenere l'equilibrio idrostatico all'interno della stella. Finché l'equilibrio idrostatico viene preservato, si dice che la stella si trovi nella "sequenza principale". Tuttavia, una volta che l'energia derivante dalle reazioni che avvengono nel suo nucleo inizia a esaurirsi, gli strati esterni della stella si gonfiano, formando una gigante rossa. Il nucleo della stella (con raggio $R_c$) inizia a contrarsi, diventando caldo e denso; la temperatura del nucleo sale oltre i 100 miliardi di gradi, e la pressione derivante dalle interazioni protone-protone nel nucleo supera quella gravitazionale, facendo sì che il nucleo venga espulso dal cuore della stella sotto forma di un'onda d'urto esplosiva. In uno degli eventi più spettacolari dell'Universo, l'onda d'urto proietta il materiale lontano dalla stella in un'enorme esplosione chiamata supernova. Il materiale viene espulso nello spazio interstellare.
 
-Essendo di tipo solare, questa stella ha la stessa reazione a catena di fusione nucleare protone-protone come il nostro Sole: essenzialmente, si tratta di conversione di quattro protoni (massa di un protone è $m_P$) in 1 nucleo He con massa $m_{He}$. Si dice che la stella abbia una "vita stabile" finché è nella sua "sequenza principale". L'energia emessa dalla stella che passa attraverso una sfera di raggio $r$ per unità di tempo è $P(r)$, costante nel tempo e sulla superficie della sfera immaginaria di raggio $r$. La densità dell'esoplaneta con raggio $r_E$ è una costante, $\rho$, e orbita attorno alla stella in un'orbita circolare di raggio $r_{SE}$. Lasciare in assenza gli effetti di convezione nella stella.
+Essendo di tipo solare, questa stella presenta la stessa catena di reazioni di fusione nucleare protone-protone del nostro Sole: in sostanza, si tratta della conversione di quattro protoni (la massa di un protone è $m_P$) in un nucleo di elio 1 con massa $m_{He}$. Si dice che la stella abbia una "durata di vita stabile" finché si trova nella sua "sequenza principale". L'energia emessa dalla stella che attraversa una sfera di raggio $r$ per unità di tempo è $P(r)$, costante nel tempo e sulla superficie della sfera immaginaria di raggio $r$. La densità dell'esopianeta di raggio $r_E$ è una costante, $\rho$, e l'esopianeta orbita attorno alla stella in un'orbita circolare di raggio $r_{SE}$. Si trascurino gli eventuali effetti convettivi all'interno della stella.
 
-**(( (4 pts)** Trattando la stella di tipo solare come un corpo nero perfetto, si stima la temperatura della superficie della stella $T_\odot$ (presumendo in equilibrio termico) integrando su tutte le frequenze utilizzando la distribuzione di Planck per la densità energetica (definita come energia per unità di volume per un dato intervallo di frequenza $(\nu, \nu + d\nu)$:
-$$u(\nu)\,d\nu = \frac{8\pi h \nu^3}{c^3} \frac{d\nu}{\left(e^{\frac{h\nu}{kT_\odot}} - 1\right)}$$
-dove le costanti $h$ e $k$ hanno il loro significato usuale. Solo per questa parte, si noti che il flusso di energia dalla stella verso l'esoplaneta è $J_0$. È possibile utilizzare $T_\odot$ come temperatura superficiale nelle parti successive.
+**(a) (4 punti)** Trattando la stella di tipo solare come un corpo nero perfetto, stimare la temperatura della superficie della stella $T_\odot$ (supposta in equilibrio termico) integrando su tutte le frequenze mediante la distribuzione di Planck per la densità di energia (definita come l'energia per unità di volume per un dato intervallo di frequenza $(\nu, \nu + d\nu)$:
+$$u(\nu)\,d\nu = \frac{8\pi h \nu^3}{c^3} \frac{d\nu}{\left(e^{\frac{h\nu}{kT_\odot}} - 1\right)}$$, dove le costanti $h$ e $k$ hanno il loro significato abituale. Solo per questa parte, si noti che il flusso energetico proveniente dalla stella sull'esopianeta è $J_0$. Nelle parti successive, si può utilizzare $T_\odot$ come temperatura superficiale.
 
-**(b) (8 pts)** Estimare un'espressione per, durante la sequenza principale della stella:
+**(b) (8 punti)** Stimare un'espressione per, durante la sequenza principale della stella:
 
-- il numero di protoni fusi insieme al secondo.
+(i) il numero di protoni che vengono fusi insieme al secondo.
 
-- la durata stabile della stella, supponendo che la massa $\eta = 1\%$ della stella possa subire fusione nucleare. Il cambiamento della temperatura o della dimensione della stella è insignificante. Supponiamo che l'unica fusione sia tra i protoni.
+(ii) la vita stabile della stella, supponendo che una massa stellare di $\eta = 1\%$ possa sottoporsi a fusione nucleare. La variazione della temperatura o delle dimensioni della stella è trascurabile. Si assuma che l'unica fusione sia quella tra protoni.
 
-**(c) (8 pts)** Trova il gradiente di temperatura $dT(r)/dr$ della stella in funzione della distanza radiale $r$ dal centro, tale da $R_c \le r \le R_\odot$ se la stella è nella sua sequenza principale o in equilibrio idrostatico. Ignorare qualsiasi effetto di pressione quantomeccanica come la pressione di degenerazione degli elettroni, e assumere che la pressione della radiazione elettromagnetica è molto maggiore di qualsiasi altra pressione. - Dichiara tutte le ipotesi.
+**(c) (8 punti)** Determinare il gradiente termico $dT(r)/dr$ della stella in funzione della distanza radiale $r$ dal centro, in modo che $R_c \le r \le R_\odot$ se la stella si trova sulla sequenza principale o è in equilibrio idrostatico. Trascurare eventuali effetti di pressione di natura quantomeccanica, come la pressione di degenerazione elettronica, e supporre che la pressione dovuta alla radiazione elettromagnetica sia molto maggiore di qualsiasi altra pressione. Enunciare tutte le ipotesi.
 
-**(d) (1 pts)** Qual è la temperatura a $r = R_c$, lo strato più esterno del nucleo?
+**(d) (1 pt)** Qual è la temperatura in $r = R_c$, lo strato più esterno del nucleo?
 
-Dall'esperimento, è stato scoperto che il gradiente di temperatura della stella è in realtà
-$$\frac{dT(r)}{dr} = -\frac{9kGM_\odot c\,P(r)}{128\pi^2 \sigma r^2 T^3}$$
-Qui il modulo di $k$ è uno e ha le dimensioni appropriate. Per quale valore di $P(R_\odot)$ ($P_r$ valutato alla superficie della stella) finirà la sequenza principale della stella, portando alla formazione di una supernova?
+**(e) (2 punti)** Dagli esperimenti è emerso che il gradiente termico della stella è in realtà
+$$\frac{dT(r)}{dr} = -\frac{9kGM_\odot c\,P(r)}{128\pi^2 \sigma r^2 T^3}$$ Qui il modulo di $k$ è uno e ha le dimensioni appropriate. Per quale valore di $P(R_\odot)$ ($P_r$ valutato sulla superficie della stella) terminerà la sequenza principale della stella, portando alla formazione di una supernova?
 
 ### Parte B
 
-In questa parte analizzeremo gli effetti della radiazione proveniente dalla stella sull'esoplaneta. Supponiamo solo la radiazione del corpo nero proveniente dalla stella dell'esoplaneta. Nessuna luce viene assorbita nella regione tra la superficie della stella e l'esoplaneta.
+In questa parte, analizzeremo gli effetti della radiazione proveniente dalla stella sull'esopianeta. Si assuma che sulla superficie dell'esopianeta giunga soltanto la radiazione di corpo nero emessa dalla stella. Nessuna luce viene assorbita nella regione compresa tra la superficie della stella e quella dell'esopianeta.
 
-**(f) (5 punti)** La distanza tra la stella e l'esoplaneta è $r_{SE}$. Per questa parte, supponiamo che la superficie dell'esoplaneta abbia una riflessione costante e uniforme $\gamma$. Qual è la forza esercitata dalla radiazione proveniente dalla stella sull'esoplaneta? Per che la forza gravitazionale dell'esoplaneta possa bilanciare completamente la forza di radiazione, quanto deve essere grande il raggio di radius dell'esoplaneta $r_E$? Commenta i risultati e la loro fattibilità.
+**(f) (5 punti)** La distanza tra la stella e l'esopianeta è $r_{SE}$. Per questa parte, si assuma che la superficie dell'esopianeta abbia una riflettanza costante e uniforme pari a $\gamma$. Qual è la forza esercitata dalla radiazione della stella sull'esopianeta? Affinché la forza gravitazionale dell'esopianeta bilanci completamente la forza di radiazione, quale deve essere il raggio dell'esopianeta $r_E$? Commenta i tuoi risultati e la loro fattibilità.
 
 ### Parte C
 
-**(g) (2 pt)** Trova la temperatura $T_E$ della superficie più esterna del pianeta, presumendo costante su tutta la superficie a partire da (a). Supponiamo che la superficie del pianeta sia un corpo nero perfetto.
+**(g) (2 pt)** Determina la temperatura $T_E$ della superficie più esterna del pianeta, supposta costante sull'intera superficie in base a quanto ottenuto in (a). Si assuma che la superficie del pianeta sia un corpo nero perfetto.
 
-**(h) (10 pts)** Modellare l'esoplaneta da comporre di gusci concentriche $N$ spaziate uniformemente sul volume del pianeta. Tra le gusci c'è un peculiare tipo di rocce tettoniche spesse che non permettono l'emissione, la riflessione o l'assorbimento di energia. Tuttavia, può verificarsi l'assorbimento o l'emissione di energia da radiazione. La emissività di tutti i gusci è uguale a $\varepsilon$, costante e uniforme su una superficie. Tuttavia, può verificarsi riflessione, emissione e assorbimento di qualsiasi energia dovuta alle radiazioni provenienti dalle gusci. Supponiamo che anche tutti gli effetti di conduttività e convezione siano trascurabili. La temperatura dell'esoplaneta in funzione di $r$ è rappresentata da
-$$T(r) = T_0\left(1 - \frac{n}{10N}\right)$$
-dove $n$ è la $n$th guscio dal centro del pianeta e $T_0$ è una costante appropriata calcolata dalla parte precedente (che è sconosciuta, il che significa che è necessario rispondere in tutte le variabili calcolate prima). Calcolare l'energia termica totale dovuta alla radiazione che cade sul guscio più esterna per unità di tempo. Il pianeta è mantenuto in uno stato di equilibrio termico; questo viene fatto da un materiale atmosferico che consente una frazione ($\beta$, che è sconosciuta) di energia proveniente dalla stella che cade sull'esoplaneta. Questo materiale assorbe solo una frazione dell'energia che riceve dalla stella. Non assumere tali effetti per nessuna delle altre parti, poiché sono destinate a essere calcoli grezzi del calcolo effettivo. Inoltre calcolare $\beta$.
+**(h) (10 punti)** Modellizzare l'esopianeta come composto da $N$ gusci concentrici distribuiti a intervalli uguali nell'intero volume del pianeta. Tra i gusci si trova un tipo peculiare di rocce tettoniche spesse, le quali non consentono alcuna emissione, riflessione o assorbimento di energia. Tuttavia, può verificarsi l'assorbimento o l'emissione di energia radiante. L'emissività di tutti i gusci è la stessa e pari a $\varepsilon$, costante e uniforme su una superficie. Tuttavia, possono verificarsi riflessione, emissione e assorbimento di qualsiasi energia dovuta alla radiazione proveniente dai gusci. Si assuma che anche tutti gli effetti di conduzione e convezione siano trascurabili. La temperatura dell'esopianeta in funzione di $r$ è rappresentata da $$T(r) = T_0\left(1 - \frac{n}{10N}\right)$$, dove $n$ è il $n$-esimo guscio a partire dal centro del pianeta e $T_0$ è una costante appropriata calcolata dalla parte precedente (che è sconosciuta, il che significa che occorre rispondere utilizzando qualsiasi variabile calcolata in precedenza). Calcolare l'energia termica totale dovuta alla radiazione che incide sul guscio più esterno per unità di tempo. Il pianeta è mantenuto in uno stato di equilibrio termico; ciò viene realizzato mediante un materiale atmosferico che consente il passaggio di una frazione ($\beta$, sconosciuta) dell'energia proveniente dalla stella e incidente sull'esopianeta. Questo materiale assorbe solo una frazione dell'energia che riceve dalla stella. NON si assumano tali effetti per nessuna delle altre parti, poiché queste sono intese come stime approssimate del calcolo effettivo. Calcolare inoltre $\beta$.
 
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1HpqqTEvnGzk6C-RB8XBZY5UCOspJek2D/view)
 **Topic:** [[Astrophysics]], [[Thermodynamics]]
@@ -547,7 +539,7 @@ dove $n$ è la $n$th guscio dal centro del pianeta e $T_0$ è una costante appro
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="OPhO 2020 — Invitational — Quesito 9" data-tags="kg/prova,paese/International,comp/OPhO,topic/thermodynamics,argomento/termodinamica,difficolta/5,multidisciplina/mono,object/gas,object/cylinder,object/piston"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="OPhO 2020 — Invitational — Quesito 9" data-tags="kg/prova,paese/International,comp/OPhO,topic/thermodynamics,argomento/termodinamica,difficolta/5,multidisciplina/mono,object/gas,object/cylinder,object/piston,topic/kinetic-theory"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -606,7 +598,7 @@ Trova l'ora in cui cambia la pressione della parete di fronte al pistone. Inoltr
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="OPhO 2020 — Invitational — Quesito 10" data-tags="kg/prova,paese/International,comp/OPhO,topic/magnetism,argomento/elettromagnetismo,difficolta/5,multidisciplina/mono,object/magnetic-dipole,object/coil,object/solenoid"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="OPhO 2020 — Invitational — Quesito 10" data-tags="kg/prova,paese/International,comp/OPhO,topic/magnetism,argomento/elettromagnetismo,difficolta/5,multidisciplina/mono,object/magnetic-dipole,object/coil,object/solenoid,topic/electromagnetic-induction"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 

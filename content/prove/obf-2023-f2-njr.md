@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2023 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2023 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,topic/geometric-optics,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -37,13 +37,7 @@ apresentar quantas cores diferentes?
 
 <div class="qlang-split" data-lang="it"></div>
 
-- Quesito 1.
-Un bambino indossa una camicia che, quanto illuminata,
-in luce bianca, presenta un schema di liste in colori
-giallo, bianco, nero e blu, come riportato al lato.
-Se questo bambino entra in una stanza illuminata da una
-luce monocromatica blu, il colore standard delle liste sarà
-quanti colori diversi presentano?
+Domanda 1. Un bambino indossa una camicetta che, quando è illuminata da luce bianca, presenta un motivo a righe nei colori giallo, bianco, nero e blu, come mostrato nella figura accanto. Se questo bambino entra in una stanza illuminata da luce monocromatica blu, quante colori diversi presenterà il motivo cromatico delle righe?
 
 **Topic:** [[Geometric Optics]], [[Wave Optics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Superposition Principle (metodo)|Superposition Principle]]
@@ -54,24 +48,17 @@ quanti colori diversi presentano?
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question number one.
-A child wears a blouse that, as bright as it is,
-by white light, it shows a pattern of lists in colours
-yellow, white, black and blue, as shown next to it.
-If this child enters a room lit by a
-blue monochrome light, the color pattern of the lists will
-How many different colors do you have?
+Question 1. A child is wearing a blouse that, when illuminated by white light, displays a striped pattern in yellow, white, black, and blue, as shown in the figure beside. If this child enters a room illuminated by monochromatic blue light, how many different colors will the striped pattern have?
 
 **Topic:** [[Geometric Optics]], [[Wave Optics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Superposition Principle (metodo)|Superposition Principle]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ZeSfaBFHgTX6cyGMxAl7TAfHEW8tlMYh/view)
-**Answer:** **2**
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2023 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2023 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -93,12 +80,7 @@ da corrida para chegar na linha final junto com a tartaruga?
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quesito 2. Immaginate una favola in cui un coniglio e una tartaruga si disputano una gara.
-La tartaruga è persistente e percorre l'intero percorso di 600 metri a velocità scalare
-(velocità) VT medio = 1,20 m/s. Supponiamo che il coniglio, per tripudiare la tartaruga, corra con
-velocità media di VC,1 = 0,60 m/s dall'inizio della gara fino al momento in cui la tartaruga raggiunge
-- Mezzo percorso. Con quale velocità media VC,2, in m/s, il coniglio deve correre la tappa finale
-della corsa per arrivare alla fine con la tartaruga?
+Domanda 2. Immagina una favola in cui un coniglio e una tartaruga gareggiano in una corsa. La tartaruga è tenace e percorre tutto il tragitto di 600 m con una velocità scalare (rapidità) media VT = 1,20 m/s. Supponi che il coniglio, per deridere la tartaruga, corra con una rapidità media di VC,1 = 0,60 m/s dall'inizio della corsa fino all'istante in cui la tartaruga raggiunge la metà del percorso. Con quale rapidità media VC,2, in m/s, deve correre il coniglio nella fase finale della corsa per arrivare al traguardo insieme alla tartaruga?
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -108,12 +90,7 @@ della corsa per arrivare alla fine con la tartaruga?
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question two. Imagine a fable in which a rabbit and a turtle compete in a race.
-The turtle is persistent and travels the entire 600 m trajectory at a climbing speed
-(speed) mean VT = 1,20 m/s. Suppose the rabbit, to tripudiate the turtle, runs with
-average VC speed,1 = 0,60 m/s from the start of the race until the turtle hits
-halfway through. At what average VC speed,2, in m/s, the rabbit must run the final stage
-The race to the finish line with the turtle?
+Question 2. Imagine a fable in which a hare and a tortoise race. The tortoise is persistent and covers the entire 600 m course at an average scalar speed (speed) of VT = 1.20 m/s. Suppose that, to mock the tortoise, the hare runs at an average speed of VC,1 = 0.60 m/s from the start of the race until the moment the tortoise reaches half of the course. At what average speed VC,2, in m/s, must the hare run the final leg of the race in order to reach the finish line at the same time as the tortoise?
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -123,7 +100,7 @@ The race to the finish line with the turtle?
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2023 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2023 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -144,11 +121,7 @@ treinamento de André conforme medida em seu relógio?
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 3. André è un atleta che andrà a una mezza maratona. In uno dei suoi allenamenti
-ha percorso una distanza di 4,8 km a velocità costante di 18,0 km/h, con passaggi
-de 1,20 m. Uno dei parametri importanti della formazione è la cadenza dei passati, che
-Il numero di passi al minuto è indicato nel suo orologio di allenamento. Qual è la cadenza del
-- La formazione di André come misura nel suo orologio?
+Domanda 3. André è un atleta che parteciperà a una mezza maratona. Durante uno dei suoi allenamenti ha percorso una distanza di 4,8 km a una velocità costante di 18,0 km/h, con passi di 1,20 m. Uno dei parametri importanti dell'allenamento è la cadenza dei passi, che sul suo orologio da allenamento è data dal numero di passi al minuto. Qual è la cadenza dell'allenamento di André, come misurata sul suo orologio?
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -158,11 +131,7 @@ Il numero di passi al minuto è indicato nel suo orologio di allenamento. Qual �
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question three. André is an athlete who will be competing in a half marathon. In one of his training sessions he
-travelled a distance of 4.8 km at a constant speed of 18.0 km/h, with passes
-de 1,20 m. One of the important parameters of training is the cadence of past events, which is the
-In your training clock, it's given by the number of steps per minute. What is the rate of
-And Andrew's training as measured on his watch?
+Question 3. André is an athlete who is going to compete in a half-marathon. During one of his training sessions, he covered a distance of 4.8 km at a constant speed of 18.0 km/h, with strides of 1.20 m. One of the important parameters of the training is stride cadence, which, on his training watch, is given as the number of steps per minute. What is André's training cadence as measured by his watch?
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -172,7 +141,7 @@ And Andrew's training as measured on his watch?
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2023 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/block,object/tank-container"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2023 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/block,object/tank-container,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -185,7 +154,7 @@ um recipiente contendo água pura. Quantos cubos irão afundar?
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Block (object)|Block]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Block (object)|Block]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ZeSfaBFHgTX6cyGMxAl7TAfHEW8tlMYh/view)
 **Risposta:** **2**
 
@@ -199,7 +168,7 @@ un contenitore contenente acqua pura. Quanti cubetti affonderanno?
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Block (object)|Block]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Block (object)|Block]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ZeSfaBFHgTX6cyGMxAl7TAfHEW8tlMYh/view)
 **Risposta:** **2**
 
@@ -212,13 +181,12 @@ a container containing pure water. How many cubes are going down?
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Block (object)|Block]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Block (object)|Block]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ZeSfaBFHgTX6cyGMxAl7TAfHEW8tlMYh/view)
-**Answer:** **2**
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2023 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2023 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -238,10 +206,7 @@ duração total da viagem?
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quinta domanda. La distanza tra la città di Belo Horizonte, capitale di Minas Gerais, e São Paulo,
-La capitale di São Paulo è di 594 km. Un autobus fa questo viaggio in 7 ore e 25 minuti oltre
-due fermate di 25 minuti. Qual è la velocità media del bus in km/h, considerando la
-durata totale del viaggio?
+Domanda 5. La distanza tra la città di Belo Horizonte, capoluogo del Minas Gerais, e San Paolo, capoluogo di San Paolo, è di 594 km. Un autobus percorre questo tragitto in 7 ore e 25 minuti, oltre a due soste di 25 minuti ciascuna. Qual è la velocità media dell'autobus, in km/h, considerando la durata totale del viaggio?
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -251,10 +216,7 @@ durata totale del viaggio?
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question five. The distance between the city of Belo Horizonte, capital of Minas Gerais, and São Paulo,
-The capital of São Paulo is 594 km. A bus makes this journey in 7 hours and 25 minutes and
-Two 25-minute stops. What is the average bus speed in km/h, given the
-the total duration of the journey?
+Question 5. The distance between Belo Horizonte, the capital of Minas Gerais, and São Paulo, the capital of São Paulo, is 594 km. A bus covers this route in 7 hours and 25 minutes, plus two stops totaling 25 minutes. What is the average speed of the bus, in km/h, considering the total duration of the trip?
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -264,7 +226,7 @@ the total duration of the journey?
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2023 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/mirror"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2023 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/mirror,topic/geometric-optics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -288,13 +250,9 @@ Considere que sua mão se aproxima do espelho com uma velocidade de 10,0 cm/s.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quesito 6. Immaginate di essere di fronte a uno specchio piatto. Un specchio piatto sembra
-con una finestra che separa il mondo reale dal mondo immaginario. Quando si avvicina il suo
-La sua immagine della mano si avvicina anche a lui. Nota che la distanza da
-mano allo specchio è sempre uguale alla distanza dall'immagine della mano allo specchio.
-Considera che la tua mano si avvicina allo specchio a una velocità di 10,0 cm/s.
-A che velocità, in centimetri/s, l'immagine della tua mano si avvicina allo specchio?
-- **B.** A che velocità, in centimetri/s, si avvicina l'immagine della mano alla mano?
+Domanda 6. Immagina di trovarti di fronte a uno specchio piano. Uno specchio piano assomiglia a una finestra che separa il mondo reale dal mondo delle immagini. Quando avvicini la mano allo specchio, anche l'immagine della tua mano si avvicina allo specchio. Nota che la distanza dalla tua mano allo specchio è sempre uguale alla distanza dall'immagine della tua mano allo specchio. Supponi che la tua mano si avvicini allo specchio con una velocità di 10,0 cm/s.
+- **A.** Con quale velocità, in cm/s, l'immagine della tua mano si avvicina allo specchio?
+- **B.** Con quale velocità, in cm/s, l'immagine della tua mano si avvicina alla tua mano?
 3
 
 **Topic:** [[Geometric Optics]], [[Newtonian Mechanics]]
@@ -305,13 +263,9 @@ A che velocità, in centimetri/s, l'immagine della tua mano si avvicina allo spe
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question number six. Imagine that you are standing in front of a flat mirror. A flat mirror looks like
-With a window separating the real world from the imagined world. When you get closer to your
-The image of your hand is also approaching it. Note that distance from your
-hand to mirror is always equal to the distance from the image of your hand to the mirror.
-Consider that your hand is approaching the mirror at a speed of 10.0 cm/s.
-- How fast, in cm/s, does the image of your hand approach the mirror?
-- **B.** How fast, in cm/s, does the image of your hand approach your hand?
+Question 6. Imagine that you are in front of a plane mirror. A plane mirror is like a window that separates the real world from the world of images. When you bring your hand closer to the mirror, the image of your hand also moves closer to it. Note that the distance from your hand to the mirror is always equal to the distance from the image of your hand to the mirror. Suppose your hand approaches the mirror at a speed of 10.0 cm/s.
+- **A.** At what speed, in cm/s, does the image of your hand approach the mirror?
+- **B.** At what speed, in cm/s, does the image of your hand approach your hand?
 3
 
 **Topic:** [[Geometric Optics]], [[Newtonian Mechanics]]
@@ -322,7 +276,7 @@ Consider that your hand is approaching the mirror at a speed of 10.0 cm/s.
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2023 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/lever"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2023 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/lever,topic/rigid-body-statics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -354,22 +308,7 @@ destacando o ponto de apoio e as forças aplicada e resistente.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quesito 7.
-La figura accanto mostra un massatore di lattine
-di refrigerante. Il dispositivo può essere fissato,
-per esempio, sul muro. In questo modo è possibile
-raccogliere la lata senza molto sforzo semplicemente
-tirando giù la leva.
-A seconda della posizione relativa del punto di supporto, del punto di resistenza e del punto di applicazione
-La forza delle leve può essere classificata in tre tipi:
-1. interfixe (punto di supporto nel mezzo della leva).
-2. Interpotente (punto di applicazione della forza nel mezzo della leva).
-3. Interresistente (punto di resistenza nel mezzo della leva).
-Qual è il numero del tipo di leva usato nel massaggiatore di scatola? (Inserire la seguente:
-casella di risposta con 1 se interfixa, 2 se interpotente o 3 se interresistente.)
-Nella figura allegata, giustificare la risposta con una figura schematica che mostra:
-il funzionamento del dispositivo. Per esempio, fate un diagramma delle forze applicate alla leva.
-evidenziando il punto di supporto e le forze applicate e resistenti.
+Domanda 7. La figura accanto mostra uno schiaccialattine per lattine di bibite gassate. Il dispositivo può essere fissato, ad esempio, al muro. In questo modo è possibile schiacciare la lattina senza troppo sforzo semplicemente tirando la leva verso il basso. A seconda della posizione relativa del fulcro, del punto di resistenza e del punto di applicazione della forza, le leve possono essere classificate in tre tipi: 1. interfissa (fulcro al centro della leva). 2. interpotente (punto di applicazione della forza al centro della leva). 3. inter-resistente (punto di resistenza al centro della leva). Quale numero corrisponde al tipo della leva utilizzata nello schiaccialattine? (Inserisci 1 nella casella di risposta se è interfissa, 2 se è interpotente oppure 3 se è inter-resistente.) Nella figura da allegare, motiva la tua risposta mediante una figura schematica che mostri il funzionamento del dispositivo. Ad esempio, traccia il diagramma delle forze applicate alla leva, evidenziando il fulcro e le forze applicata e resistente.
 
 **Topic:** [[Rigid Body Statics]], [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
@@ -379,22 +318,7 @@ evidenziando il punto di supporto e le forze applicate e resistenti.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question seven.
-The figure next to it shows a can harvester
-of soda. The device can be fixed,
-For example, on the wall. This way it is possible
-Pick up the can without much effort simply
-pulling the lever down.
-Depending on the relative position of the support point, the resistance point and the application point
-The following shall be added to the list of the following:
-1. Interface (support point in the middle of the lever).
-2. Interpolar (point of application of force in the middle of the lever).
-3. Inter-resistant (resistance point in the middle of the lever).
-What is the type number for the lever used in the can manifold? (Full the following
-a response box with 1 if interfused, 2 if interpolated or 3 if inter-resistant.)
-In the figure to be annexed, justify your answer by a schematic figure showing
-the operation of the device. For example, make a diagram of the forces applied to the lever,
-highlighting the support point and the applied and resistant forces.
+Question 7. The figure beside shows a soda can crusher. The device can be mounted, for example, on a wall. In this way, the can can be crushed with little effort simply by pulling the lever downward. Depending on the relative positions of the fulcrum, the resistance point, and the point of application of force, levers can be classified into three types: 1. interfix (fulcrum in the middle of the lever). 2. interpotent (point of application of force in the middle of the lever). 3. inter-resistant (resistance point in the middle of the lever). What number corresponds to the type of lever used in the can crusher? (Fill in the answer box with 1 if it is interfix, 2 if it is interpotent, or 3 if it is inter-resistant.) In the figure to be attached, justify your answer with a schematic diagram showing how the device works. For example, draw a diagram of the forces acting on the lever, highlighting the fulcrum and the applied force and the resistance force.
 
 **Topic:** [[Rigid Body Statics]], [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
@@ -404,7 +328,7 @@ highlighting the support point and the applied and resistant forces.
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2023 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/piston,object/cylinder"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2023 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/piston,object/cylinder,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -457,31 +381,10 @@ Sapendo che i cilindri accoppiati ai pistoni A e B hanno rispettivamente raggi r
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question eight.
-Em
-One
-workshop
-used
-um
-device
-hydraulic to lift some parts.
-The device consists of two pistons which are
-The oil is then added to the fuel tank and the fuel tank is then filled with oil.
-Figure, off scale, next to it. Oil may be
-as the transmitting and multiplying agent
-the force of the intensity FA applied to the piston A
-It's used to lift a lot more weight.
-heavy (greater than FA) that is placed
-on platform B.
-Whereas the cylinders connected to the pistons A and B have radii rA = 10,0 cm respectively
-and rB = 60,0 cm, determine the height change $\Delta h$ of platform B in cm when the cylinder is
-The low of 15.5 centimeters.
-(Oil can be considered an incompressible substance, that is, it has a constant density.)
-4
+Question 8. In a workshop, a hydraulic device is used to lift some parts. The device consists of two pistons connected to cylinders that are in communication and filled with oil, as illustrated in the adjacent, not-to-scale figure. The oil can be regarded as the agent that transmits and multiplies the force of magnitude FA applied to piston A; this force is used to lift a much heavier load (with a weight greater than FA) placed on platform B. Given that the cylinders connected to pistons A and B have radii rA = 10.0 cm and rB = 60.0 cm, respectively, determine the change in height $\Delta h$ of platform B, in cm, when cylinder A descends by 45.0 cm. (The oil can be considered an incompressible substance, that is, it has a constant density.) 4
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Continuity Equation (metodo)|Continuity Equation]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Piston (object)|Piston]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ZeSfaBFHgTX6cyGMxAl7TAfHEW8tlMYh/view)
-**Answer:** **1.25 cm**

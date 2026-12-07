@@ -12,7 +12,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2024 · Prova sperimentale · Pendolo elastico — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/spring,object/pendulum"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2024 · Prova sperimentale · Pendolo elastico — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/spring,object/pendulum,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -52,7 +52,7 @@ $\Delta l$, from which the value of g can be obtained. (one point)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2024 · Prova sperimentale · Pendolo elastico — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/spring,object/pipe-tube"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2024 · Prova sperimentale · Pendolo elastico — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/spring,object/pipe-tube,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -68,43 +68,35 @@ longitud, $l_0$, comprendida entre los dos extremos del muelle (figura 4b).
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Spring (object)|Spring]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Spring (object)|Spring]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1NlRO_Jpx4pJ8u-pNuRjKF7j4iejwH8Qt/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-2. Costruisci il dispositivo sperimentale. Per questo, iniziare con il molo e il tubo di plastica nella
-puntino, come mostrato in figura 4a. Prendi con la stretta l'estremità della punta che ha il
-La struttura è stata riposta in un'ottica di plastica sul bordo del tavolo, cercando di far stare in alto le muffe parallele che sono accanto a
-la testa della punta, e appendere il molo facendo riposare la sua estremità su una delle muffe.
-Colpisci il supporto per le arende all'estremità libera del molo. Poi valutate attentamente la
-lunghezza $l_0$, compresa tra le due estremità del molo (Figura 4b).
+2. Costruisca il dispositivo sperimentale. A tale scopo, inizi collocando la molla e il tubo di plastica nella
+Punta, come mostrato nella figura 4a. Fissare con la morsa l'estremità della punta che presenta la parte in plastica sul bordo del tavolo, facendo in modo che le tacche parallele presenti accanto alla testa della punta rimangano rivolte verso l'alto, e appendere la molla facendo poggiare la sua estremità su una delle tacche. Appendere il supporto per le rondelle all'estremità libera della molla. Successivamente, misurare con cura la lunghezza, $l_0$, compresa tra le due estremità della molla (figura 4b).
 
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Spring (object)|Spring]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Spring (object)|Spring]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1NlRO_Jpx4pJ8u-pNuRjKF7j4iejwH8Qt/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-2. Build the experimental device. For this purpose, start by placing the dock and the plastic tube in the
-point, as shown in Figure 4a. Hold the end of the tip that has the
-The table's edge is covered with plastic, making sure that the parallel bars next to the table are held upwards.
-the head of the tip, and hang the pier resting its end on one of the moorings.
-Hang the anchorage for the free end of the pier. Then carefully measure the
-length, $l_0$, between the two ends of the dock (Figure 4b).
+2. Build the experimental setup. To do this, start by placing the spring and the plastic tube in the
+Tip, as shown in Figure 4a. Use the clamp to secure the end of the tip that has the plastic on the edge of the table, making sure that the parallel notches next to the tip head face upward, and suspend the spring with its end resting on one of the notches. Hang the washer holder from the free end of the spring. Then carefully measure the length, $l_0$, between the two ends of the spring (Figure 4b).
 
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Spring (object)|Spring]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Spring (object)|Spring]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1NlRO_Jpx4pJ8u-pNuRjKF7j4iejwH8Qt/view)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2024 · Prova sperimentale · Pendolo elastico — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/spring,object/pendulum"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2024 · Prova sperimentale · Pendolo elastico — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/spring,object/pendulum,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -152,32 +144,10 @@ en la medida en caso de no haber podido medir
 
 <div class="qlang-split" data-lang="it"></div>
 
-3. Inizia l'esperimento scagliando il supporto e
-inserendo 3 arandele (Figura 4c). Mida
-la nuova lunghezza del molo, $l$, si spostano
-leggero il supporto con le arandele in
-direzione verticale e misurazione del tempo, $t_k$, di 20
-oscillazioni elastiche, osservando il movimento
-in direzione dell'asse Y (Figura 5a). Fate due o
-tre misure per ottenere un valore medio. A
-Poi fermare l'oscillazione elastica,
-spostare leggermente il molo con i pesi della
-direzione verticale e cronometro tempo, $t_p$, di
-20 oscillazioni pendolari, osservando il
-movimento dall'alto, nella direzione dell'asse Z
-(Figura 5b). Continua l'esperimento aggiungendo:
-un'ulteriore scatola per ogni determinazione, fino a
-Finire con 12 arende.
-Trasmettere i risultati sperimentali ottenuti
-a una tabella come la seguente, in
-che le colonne vuote sono riservate
-Le funzioni di $T_k$ e di $\Delta l$ ottenute nel
-il paragrafo 1. In caso di risonanza, nota
-con $t_k$ e $t_p$ il numero di oscillazioni utilizzato
-in misura in caso di incapacità di misurare
-20. (5 punti)
+3. Avvii l'esperimento staccando il supporto e
+Inserendo in esso 3 rondelle (figura 4c). Misuri la nuova lunghezza della molla, $l$, sposti leggermente il supporto con le rondelle in direzione verticale e misuri il tempo, $t_k$, di 20 oscillazioni elastiche, osservando il moto nella direzione dell'asse Y (figura 5a). Esegua due o tre misure per ottenere un valore medio. Successivamente, fermi l'oscillazione elastica, sposti leggermente la molla con i pesi nella direzione verticale e cronometri il tempo, $t_p$, di 20 oscillazioni pendolari, osservando il moto dall'alto, nella direzione dell'asse Z (figura 5b). Prosegua l'esperimento aggiungendo un'altra rondella in ciascuna determinazione, fino a concludere con 12 rondelle. Trasferisca i risultati sperimentali ottenuti in una tabella come quella mostrata di seguito, in cui le colonne vuote sono riservate alle funzioni di $T_k$ e di $\Delta l$ che ha ottenuto nella sezione 1. Nel caso della risonanza, annoti accanto a $t_k$ e $t_p$ il numero di oscillazioni utilizzato nella misura nel caso in cui non sia stato possibile misurare 20. (5 punti)
 
-| Nº de arandelas | $t_k$ / s (20 osc) | $T_k$ / s | $l$ / m | $\Delta l = (l - l_0)$ / m | $t_p$ / s (20 osc) | $T_p$ / s | $T_p / T_k$ |
+| N. di rondelle | $t_k$ / s (20 osc) | $T_k$ / s | $l$ / m | $\Delta l = (l - l_0)$ / m | $t_p$ / s (20 osc) | $T_p$ / s | $T_p / T_k$ |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 0 | - | - | $l_0$ | - | - | - | - |
 | 3 | | | | | | | |
@@ -193,32 +163,10 @@ in misura in caso di incapacità di misurare
 
 <div class="qlang-split" data-lang="en"></div>
 
-3. Start the experiment by unleashing the support and
-the number of the test chemical (s) and the number of test chemical (s) used (s) I mean,
-the new length of the dock, $l$, moves
-slightly support with the arandelas in
-vertical direction and time measurement, $t_k$, of 20
-elastic oscillations, observing the movement
-in the direction of the Y axis (Figure 5a). Do two or
-three measures to obtain an average value. A
-Then stop the elastic oscillation,
-Move the dock slightly with the weights of the
-vertical direction and timing, $t_p$, of
-20 pendulum oscillations, observing the
-movement from above, in the direction of the Z axis
-(Figure 5b) Continue the experiment by adding
-one more claw in each determination, up to
-Finish with 12 scissors.
-Transpose the experimental results obtained
-to a table as shown below, in
-which the empty columns are reserved for
-The functions of $T_k$ and $\Delta l$ obtained in the
-the following paragraphs: In the case of the resonance, note
-next to $t_k$ and $t_p$ the number of oscillations used
-to the extent that it has not been able to measure
-20. (five points)
+3. Start the experiment by unhooking support e
+Insert 3 washers into it (Figure 4c). Measure the new length of the spring, $l$; slightly displace the support with the washers in the vertical direction and measure the time, $t_k$, for 20 elastic oscillations, observing the motion in the Y-axis direction (Figure 5a). Take two or three measurements to obtain an average value. Next, stop the elastic oscillation; slightly displace the spring with the weights in the vertical direction and time the duration, $t_p$, of 20 pendulum oscillations, observing the motion from above in the Z-axis direction (Figure 5b). Continue the experiment by adding one more washer in each measurement, until you end up with 12 washers. Transfer the experimental results obtained to a table like the one shown below, in which the empty columns are reserved for the $T_k$ and $\Delta l$ functions that you obtained in Section 1. In the case of resonance, next to $t_k$ and $t_p$, record the number of oscillations used in the measurement if you were unable to measure 20. (5 points)
 
-| Nº de arandelas | $t_k$ / s (20 osc) | $T_k$ / s | $l$ / m | $\Delta l = (l - l_0)$ / m | $t_p$ / s (20 osc) | $T_p$ / s | $T_p / T_k$ |
+| No. of washers | $t_k$ / s (20 osc) | $T_k$ / s | $l$ / m | $\Delta l = (l - l_0)$ / m | $t_p$ / s (20 osc) | $T_p$ / s | $T_p / T_k$ |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 0 | - | - | $l_0$ | - | - | - | - |
 | 3 | | | | | | | |
@@ -234,7 +182,7 @@ to the extent that it has not been able to measure
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Spagna 2024 · Prova sperimentale · Pendolo elastico — Quesito 4" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/spring,object/pendulum"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Spagna 2024 · Prova sperimentale · Pendolo elastico — Quesito 4" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/spring,object/pendulum,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -255,11 +203,8 @@ la longitud L para este caso. (2 puntos)
 
 <div class="qlang-split" data-lang="it"></div>
 
-4. Per un determinato numero di arende il dispositivo entra in risonanza. Noterà che spostando
-Il molo verticalmente, dopo qualche oscillazione elastica, si separa dal molo verticale e inizia a
-pendolare. Poi succede il contrario, le oscillazioni pendolari scompaiono e riescono a comparire.
-le oscillazioni elastiche. Nota il numero di arandela per cui si dà questa situazione di risonanza e misura
-L'allungamento L per questo caso. (2 punti)
+4. Per un numero determinato di rondelle, il dispositivo entra in risonanza. Noterà che, spostando
+Verticalmente, la molla, dopo alcune oscillazioni elastiche, si allontana dalla verticale e inizia a oscillare come un pendolo. Successivamente accade il contrario: le oscillazioni pendolari scompaiono e ricompaiono le oscillazioni elastiche. Annoti il numero di rondelle per cui si verifica questa situazione di risonanza e misuri la lunghezza L in questo caso. (2 punti)
 
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -269,11 +214,8 @@ L'allungamento L per questo caso. (2 punti)
 
 <div class="qlang-split" data-lang="en"></div>
 
-4. For a given number of arandelas the device is in resonance. You'll notice that when you move
-The vertical dock, after a few elastic oscillations, separates from the vertical and begins to
-I'm going to hang. Then the opposite happens, the pendulum oscillations disappear and they appear again.
-the elastic oscillations. Write down the number of arandelas for which this resonance and size situation is given.
-the length L for this case. (two points)
+4. For a certain number of washers, the device goes into resonance. You will observe that when shifting
+When the spring is displaced vertically, after a few elastic oscillations, it deviates from the vertical and begins to pendulum-swing. Next, the opposite occurs: the pendulum oscillations disappear and the elastic oscillations reappear. Record the number of washers for which this resonance situation occurs, and measure the length L for this case. (2 points)
 
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -283,7 +225,7 @@ the length L for this case. (two points)
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Spagna 2024 · Prova sperimentale · Pendolo elastico — Quesito 5" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/spring"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Spagna 2024 · Prova sperimentale · Pendolo elastico — Quesito 5" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/spring,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -323,7 +265,7 @@ It's better suited. (three points)
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Spagna 2024 · Prova sperimentale · Pendolo elastico — Quesito 6" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/spring"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Spagna 2024 · Prova sperimentale · Pendolo elastico — Quesito 6" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/spring,topic/oscillations-e-waves,topic/newtonian-mechanics,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -360,7 +302,7 @@ It's better suited. (three points)
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Spagna 2024 · Prova sperimentale · Pendolo elastico — Quesito 7" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/spring"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="Spagna 2024 · Prova sperimentale · Pendolo elastico — Quesito 7" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/spring,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -400,7 +342,7 @@ It's better suited. (three points)
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="Spagna 2024 · Prova sperimentale · Pendolo elastico — Quesito 8" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/spring,object/pendulum"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="Spagna 2024 · Prova sperimentale · Pendolo elastico — Quesito 8" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/spring,object/pendulum,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -427,6 +369,7 @@ espressione (5). (punto 1)
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Spring (object)|Spring]], [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1NlRO_Jpx4pJ8u-pNuRjKF7j4iejwH8Qt/view)
+**Risposta:** **2**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -438,10 +381,11 @@ The following is the list of the following: (a) the number of days
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Spring (object)|Spring]], [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1NlRO_Jpx4pJ8u-pNuRjKF7j4iejwH8Qt/view)
+**Answer:** **2**
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="Spagna 2024 · Prova sperimentale · Pendolo elastico — Quesito 9" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/spring"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="Spagna 2024 · Prova sperimentale · Pendolo elastico — Quesito 9" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/spring,topic/oscillations-e-waves,topic/newtonian-mechanics,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -462,11 +406,8 @@ comparada con la masa de una arandela). (2 puntos)
 
 <div class="qlang-split" data-lang="it"></div>
 
-9. Con il valore di n trovato e, tenendo conto delle equazioni (2) e (4), determinare k in funzione di L, di g
-e della massa, $m_\text{res}$, che è sospesa dal molo quando si dà questa condizione, e calcola il suo valore numerica
-sapendo che la massa di una scatola è di 10,2 g (come la misura di lunghezza $l_0$ è stata effettuata con il supporto di
-spandeli sospesi dal molo, non si tiene conto ora della loro massa, che d'altra parte è piccola,
-(comparato con la massa di una fionda). (2 punti)
+9. Con il valore di n trovato e, tenendo conto delle equazioni (2) e (4), determini k in funzione di L e di g
+e della massa, $m_\text{res}$, che è sospesa alla molla quando si verifica questa condizione, e calcoli il suo valore numerico sapendo che la massa di una rondella è 10,2 g (poiché la misura della lunghezza $l_0$ è stata effettuata con il supporto delle rondelle sospeso alla molla, ora non si terrà conto della sua massa, che d'altronde è piccola rispetto alla massa di una rondella). (2 punti)
 
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]], [[Elasticity & Materials]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Hooke's Law (metodo)|Hooke's Law]], [[Conservation Laws (metodo)|Conservation Laws]]
@@ -476,11 +417,8 @@ spandeli sospesi dal molo, non si tiene conto ora della loro massa, che d'altra 
 
 <div class="qlang-split" data-lang="en"></div>
 
-9. With the value of n found and taking into account equations (2) and (4), determine k as a function of L, of g
-and the mass, $m_\text{res}$, which is suspended from the dock when this condition is given, and calculate its numerical value
-Knowing that the mass of a claw is 10,2 g (as measured by length $l_0$ was made with the support of
-hanging harandals from the dock, will not now be taken into account its mass, which is otherwise small,
-(compared to the mass of a cork). (two points)
+9. Using the value of n found and taking equations (2) and (4) into account, determine k as a function of L and g.
+and of the mass, $m_\text{res}$, which is suspended from the spring when this condition is met, and calculate its numerical value knowing that the mass of one washer is 10.2 g (since the length $l_0$ was measured with the washer holder suspended from the spring, its mass will not be taken into account now; moreover, it is small compared with the mass of one washer). (2 points)
 
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]], [[Elasticity & Materials]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Hooke's Law (metodo)|Hooke's Law]], [[Conservation Laws (metodo)|Conservation Laws]]
@@ -490,7 +428,7 @@ hanging harandals from the dock, will not now be taken into account its mass, wh
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="Spagna 2024 · Prova sperimentale · Pendolo elastico — Quesito 10" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/spring,object/pendulum"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="Spagna 2024 · Prova sperimentale · Pendolo elastico — Quesito 10" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/spring,object/pendulum,topic/oscillations-e-waves,topic/newtonian-mechanics,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -572,16 +510,16 @@ $$k = \frac{4\times6{,}12\times10^{-2}\times9{,}80}{0{,}123}\cdot\frac{\text{kg}
 
 <div class="qlang-split" data-lang="it"></div>
 
-Prova sperimentale  Determinazione di g e condizione di risonanza di un pendolo elastico  RISOLUZIONE
+Prova sperimentale — Determinazione di g e condizione di risonanza di un pendolo elastico — RISOLUZIONE
 
-1) Squadratando l'equazione $T_k = 2\pi\sqrt{\dfrac{\Delta l}{g}}$ si ottiene $T_k^2 = \dfrac{4\pi^2}{g}\Delta l$.
-La rappresentazione grafica di $T_k^2$ rispetto a $\Delta l$ è una linea retta di pendenza $\dfrac{4\pi^2}{g}$.
+1) Elevando al quadrato l'equazione $T_k = 2\pi\sqrt{\dfrac{\Delta l}{g}}$, si ottiene $T_k^2 = \dfrac{4\pi^2}{g}\Delta l$.
+La rappresentazione grafica di $T_k^2$ in funzione di $\Delta l$ è una linea retta con pendenza $\dfrac{4\pi^2}{g}$.
 
 2) La lunghezza del molo è $l_0 = 5{,}8\ \text{cm} = 0{,}058\ \text{m}$.
 
 3)
 
-| Nº de arandelas | $t_k$ / s (20 osc) | $T_k$ / s | $l$ / m | $\Delta l = (l - l_0)$ / m | $T_k^2$ / s² | $\Delta l = (l - l_0)$ / m | $t_p$ / s (20 osc) | $T_p$ / s | $T_p / T_k$ |
+| N. di rondelle | $t_k$ / s (20 osc) | $T_k$ / s | $l$ / m | $\Delta l = (l - l_0)$ / m | $T_k^2$ / s² | $\Delta l = (l - l_0)$ / m | $t_p$ / s (20 osc) | $T_p$ / s | $T_p / T_k$ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 0 | - | - | 0,058 | 0,000 | - | 0,000 | - | - | - |
 | 3 | 5,20 | 0,260 | 0,073 | 0,015 | 0,068 | 0,015 | 12,86 | 0,643 | 2,47 |
@@ -595,11 +533,11 @@ La rappresentazione grafica di $T_k^2$ rispetto a $\Delta l$ è una linea retta 
 | 11 | 9,46 | 0,473 | 0,113 | 0,055 | 0,224 | 0,055 | 14,80 | 0,740 | 1,56 |
 | 12 | 9,92 | 0,496 | 0,118 | 0,060 | 0,246 | 0,060 | 15,24 | 0,762 | 1,54 |
 
-4) La risonanza viene effettuata con 6 arandele e per questa situazione, $L = 12{,}3\ \text{cm}$.
+4) La risonanza si verifica con 6 rondelle e, per questa situazione, $L = 12{,}3\ \text{cm}$.
 
-5) (Grafica: punti A e B sulla retta.)
+5) (Rappresentazione grafica: i punti A e B sulla retta.)
 
-6) Scegliendo due punti della retta, A e B, sufficientemente separati, si ottiene:
+6) Scegliendo due punti della retta, A e B, sufficientemente distanti, si ha:
 
 $$p = \frac{T_B^2 - T_A^2}{\Delta l_B - \Delta l_A} = \frac{0{,}27 - 0{,}02}{0{,}066 - 0{,}004}\ \frac{\text{s}^2}{\text{m}} = 4{,}03\ \text{s}^2\cdot\text{m}^{-1}$$
 
@@ -619,15 +557,15 @@ $$\Delta g = g\,\frac{\Delta p}{p} = 9{,}80\times\frac{0{,}08}{4{,}03}\ \text{m}
 
 $$g \pm \Delta g = (9{,}80 \pm 0{,}19)\ \text{m}\cdot\text{s}^{-2}$$
 
-8) Come la risonanza si produce con 6 arandele e, in tal caso, si ottengono:
+8) Poiché la risonanza si verifica con 6 rondelle e, in tal caso, vale che:
 
 $$\frac{T_p}{T_k} = 1{,}97$$
 
-il valore ricercato è:
+Il valore cercato è:
 
 $$n = 2$$
 
-9) Tenendo conto delle equazioni (2) e (4) per la condizione di risonanza, è necessario:
+9) Tenendo conto delle equazioni (2) e (4) per la condizione di risonanza, si ha che:
 
 $$\frac{T_p}{T_k} = \frac{\sqrt{L/g}}{\sqrt{m_\text{res}/k}} = 2 \quad\Rightarrow\quad \frac{kL}{m_\text{res}\,g} = 4 \quad\Rightarrow\quad k = \frac{4\,m_\text{res}\,g}{L}$$
 
@@ -635,7 +573,7 @@ Sapendo che:
 
 $$m_\text{res} = 6\times10{,}2\ \text{g} = 61{,}2\ \text{g};\quad g = 9{,}80\ \text{m}\cdot\text{s}^{-2};\quad L = 12{,}3\ \text{cm}$$
 
-il valore della costante elastica del molo è:
+Il valore della costante elastica della molla è:
 
 $$k = \frac{4\times6{,}12\times10^{-2}\times9{,}80}{0{,}123}\cdot\frac{\text{kg}\cdot\text{m}\cdot\text{s}^{-2}}{\text{m}} = 19{,}5\ \text{N}\cdot\text{m}^{-1}$$
 
@@ -647,34 +585,34 @@ $$k = \frac{4\times6{,}12\times10^{-2}\times9{,}80}{0{,}123}\cdot\frac{\text{kg}
 
 <div class="qlang-split" data-lang="en"></div>
 
-Experimental test  Determination of g and resonance condition of an elastic pendulum  RESOLUTION
+Experimental Test — Determination of g and the Resonance Condition of an Elastic Pendulum — RESOLUTION
 
-1) By squaring the equation $T_k = 2\pi\sqrt{\dfrac{\Delta l}{g}}$, we get $T_k^2 = \dfrac{4\pi^2}{g}\Delta l$.
-The graph representation of $T_k^2$ versus $\Delta l$ is a straight line of slope $\dfrac{4\pi^2}{g}$.
+1) Squaring the equation $T_k = 2\pi\sqrt{\dfrac{\Delta l}{g}}$ yields $T_k^2 = \dfrac{4\pi^2}{g}\Delta l$.
+The graphical representation of $T_k^2$ versus $\Delta l$ is a straight line with slope $\dfrac{4\pi^2}{g}$.
 
-2) The length of the dock is $l_0 = 5{,}8\ \text{cm} = 0{,}058\ \text{m}$.
+2) The length of the quay is $l_0 = 5{,}8\ \text{cm} = 0{,}058\ \text{m}$.
 
 3)
 
-| Nº de arandelas | $t_k$ / s (20 osc) | $T_k$ / s | $l$ / m | $\Delta l = (l - l_0)$ / m | $T_k^2$ / s² | $\Delta l = (l - l_0)$ / m | $t_p$ / s (20 osc) | $T_p$ / s | $T_p / T_k$ |
+| No. of washers | $t_k$ / s (20 osc) | $T_k$ / s | $l$ / m | $\Delta l = (l - l_0)$ / m | $T_k^2$ / s² | $\Delta l = (l - l_0)$ / m | $t_p$ / s (20 osc) | $T_p$ / s | $T_p / T_k$ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 0 | - | - | 0,058 | 0,000 | - | 0,000 | - | - | - |
-| 3 | 5,20 | 0,260 | 0,073 | 0,015 | 0,068 | 0,015 | 12,86 | 0,643 | 2,47 |
-| 4 | 5,87 | 0,294 | 0,078 | 0,020 | 0,086 | 0,020 | 12,90 | 0,645 | 2,19 |
-| 5 | 6,51 | 0,326 | 0,083 | 0,025 | 0,106 | 0,025 | 13,70 | 0,685 | 2,10 |
-| 6 | 7,11 | 0,356 | 0,088 | 0,030 | 0,127 | 0,030 | 14,01 | 0,701 | 1,97 |
-| 7 | 7,63 | 0,382 | 0,093 | 0,035 | 0,146 | 0,035 | 14,23 | 0,712 | 1,86 |
-| 8 | 8,16 | 0,408 | 0,098 | 0,040 | 0,166 | 0,040 | 14,37 | 0,719 | 1,76 |
-| 9 | 8,61 | 0,431 | 0,103 | 0,045 | 0,186 | 0,045 | 14,50 | 0,725 | 1,68 |
-| 10 | 9,07 | 0,454 | 0,108 | 0,050 | 0,206 | 0,050 | 14,69 | 0,735 | 1,62 |
-| 11 | 9,46 | 0,473 | 0,113 | 0,055 | 0,224 | 0,055 | 14,80 | 0,740 | 1,56 |
-| 12 | 9,92 | 0,496 | 0,118 | 0,060 | 0,246 | 0,060 | 15,24 | 0,762 | 1,54 |
+| 0 | - | - | 0.058 | 0.000 | - | 0.000 | - | - | - |
+| 3 | 5.20 | 0.260 | 0.073 | 0.015 | 0.068 | 0.015 | 12.86 | 0.643 | 2.47 |
+| 4 | 5.87 | 0.294 | 0.078 | 0.020 | 0.086 | 0.020 | 12.90 | 0.645 | 2.19 |
+| 5 | 6.51 | 0.326 | 0.083 | 0.025 | 0.106 | 0.025 | 13.70 | 0.685 | 2.10 |
+| 6 | 7.11 | 0.356 | 0.088 | 0.030 | 0.127 | 0.030 | 14.01 | 0.701 | 1.97 |
+| 7 | 7.63 | 0.382 | 0.093 | 0.035 | 0.146 | 0.035 | 14.23 | 0.712 | 1.86 |
+| 8 | 8.16 | 0.408 | 0.098 | 0.040 | 0.166 | 0.040 | 14.37 | 0.719 | 1.76 |
+| 9 | 8.61 | 0.431 | 0.103 | 0.045 | 0.186 | 0.045 | 14.50 | 0.725 | 1.68 |
+| 10 | 9.07 | 0.454 | 0.108 | 0.050 | 0.206 | 0.050 | 14.69 | 0.735 | 1.62 |
+| 11 | 9.46 | 0.473 | 0.113 | 0.055 | 0.224 | 0.055 | 14.80 | 0.740 | 1.56 |
+| 12 | 9.92 | 0.496 | 0.118 | 0.060 | 0.246 | 0.060 | 15.24 | 0.762 | 1.54 |
 
-4) Resonance is achieved with 6 screws and for this situation, $L = 12{,}3\ \text{cm}$.
+4) Resonance occurs with 6 washers, and for this situation, $L = 12{,}3\ \text{cm}$.
 
-5) (Graphic representation: points A and B on the straight.)
+5) (Graphical representation: points A and B on the line.)
 
-6) By choosing two points of the straight line, A and B, sufficiently separated, you have:
+6) By choosing two points on the line, A and B, that are sufficiently far apart, we have:
 
 $$p = \frac{T_B^2 - T_A^2}{\Delta l_B - \Delta l_A} = \frac{0{,}27 - 0{,}02}{0{,}066 - 0{,}004}\ \frac{\text{s}^2}{\text{m}} = 4{,}03\ \text{s}^2\cdot\text{m}^{-1}$$
 
@@ -694,15 +632,15 @@ $$\Delta g = g\,\frac{\Delta p}{p} = 9{,}80\times\frac{0{,}08}{4{,}03}\ \text{m}
 
 $$g \pm \Delta g = (9{,}80 \pm 0{,}19)\ \text{m}\cdot\text{s}^{-2}$$
 
-8) As the resonance is produced with 6 arandelas and, in this case, it is fulfilled that:
+8) Since resonance occurs with 6 washers and, in that case, the following holds:
 
 $$\frac{T_p}{T_k} = 1{,}97$$
 
-the value sought is:
+The value sought is:
 
 $$n = 2$$
 
-9) Taking into account equations (2) and (4) for the resonance condition, it is necessary to:
+9) Taking equations (2) and (4) for the resonance condition into account, it follows that:
 
 $$\frac{T_p}{T_k} = \frac{\sqrt{L/g}}{\sqrt{m_\text{res}/k}} = 2 \quad\Rightarrow\quad \frac{kL}{m_\text{res}\,g} = 4 \quad\Rightarrow\quad k = \frac{4\,m_\text{res}\,g}{L}$$
 
@@ -710,7 +648,7 @@ Knowing that:
 
 $$m_\text{res} = 6\times10{,}2\ \text{g} = 61{,}2\ \text{g};\quad g = 9{,}80\ \text{m}\cdot\text{s}^{-2};\quad L = 12{,}3\ \text{cm}$$
 
-the value of the dock elastic constant is:
+The value of the spring's elastic constant is:
 
 $$k = \frac{4\times6{,}12\times10^{-2}\times9{,}80}{0{,}123}\cdot\frac{\text{kg}\cdot\text{m}\cdot\text{s}^{-2}}{\text{m}} = 19{,}5\ \text{N}\cdot\text{m}^{-1}$$
 

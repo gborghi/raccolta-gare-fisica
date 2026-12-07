@@ -120,6 +120,7 @@ Scegli la frase corretta.
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **C**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -160,6 +161,7 @@ Un pollo appena uscito cresce fino a diventare un maschio o una femmina completa
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **A**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -210,6 +212,7 @@ Durante un'attività estesa si accumula acido lattico nei muscoli. Questo potreb
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **A**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -266,6 +269,7 @@ Quali reazioni rappresentano nutrizioni autotrofe?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **D**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -324,6 +328,7 @@ Gli animali I  IV più probabilmente potrebbero essere rispettivamente:
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **D**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -374,6 +379,7 @@ Erano le 3.30 del pomeriggio quando Ajay arrivò al cinema dopo 20 minuti a pied
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **B**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -414,6 +420,7 @@ In caso di insufficienza renale, si raccomanda dialisi con reni artificiali. Un 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **A**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -462,6 +469,7 @@ Un ricercatore ha centrifugato il sangue umano a bassa velocità per separare i 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **C**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -516,6 +524,7 @@ Una delle azioni dell'ormone tiroideo è quella di aumentare il tasso di metabol
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **B**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -556,6 +565,7 @@ Considerate una situazione ipotetica in cui la massa dei neutroni nell'argon è 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Atom (object)|Atom]], [[Nucleus (object)|Nucleus]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **D**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -596,6 +606,7 @@ Un cucchiaino di campione di sale comune pesa circa 0,5 g. Contiene il 40% di so
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **B**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -616,7 +627,7 @@ An LPG gas cylinder regularly used in the household contains a mixture of butane
 **Topic:** [[Organic Chemistry]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
 **Risposta:** **B**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
@@ -634,8 +645,9 @@ Un cilindro di gas a gas naturale a LPG regolarmente utilizzato nella casa conti
 **Topic:** [[Organic Chemistry]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **B**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -676,6 +688,7 @@ In un laboratorio di chimica, uno studente ha trovato una bottiglia etichettata 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **D**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -716,6 +729,7 @@ Il grafico che indica la relazione tra le variabili $P$ e $V$ per un gas ideale 
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **D**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -756,6 +770,7 @@ La posizione di alcuni metalli nella serie elettrochimica in carattere elettropo
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **D**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -796,6 +811,7 @@ Un composto bianco P si dissolve nell'acqua e l'elettricità viene trasmessa att
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **A**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -844,6 +860,7 @@ Quando corretamente bilanciato con l'insieme più semplice di coefficienti di nu
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **D**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -884,6 +901,7 @@ Una reazione di disproporzione si verifica con un'ossidazione e una riduzione si
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **C**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -924,6 +942,7 @@ Alcuni metalli, quando riscaldati, conferiscono colori molto brillanti come ross
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **C**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -964,6 +983,7 @@ Una particella si sta spostando con un'accelerazione uniforme di magnitudo $a$. 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **B**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -1018,6 +1038,7 @@ Scegli la frase corretta.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **D**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -1058,6 +1079,7 @@ Una pietra di massa $m$ cade da un'altezza $h$ su terreno fangoso morbido e affo
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **C**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -1108,6 +1130,7 @@ Un filo di lunghezza $L$ e resistenza $R$ ha una sezione trasversale uniforme. S
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Wire (object)|Wire]], [[Galvanometer (object)|Galvanometer]], [[Battery (object)|Battery]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **B**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -1148,6 +1171,7 @@ Un specchio concavo di lunghezza focale $f$ e di diametro $d$ ($d \ll f$) è ten
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **D**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -1195,7 +1219,7 @@ The total number of images of the object formed by the mirrors will be:
 
 <div class="qlang-split" data-lang="it"></div>
 
-Due specchi OA e OB formano tra loro un angolo di 50°. Un oggetto C è posto sulla bisettrice dell'angolo AOB.
+Due specchi OA e OB formano tra loro un angolo di 50°. Un oggetto C è collocato sulla bisettrice dell'angolo AOB.
 
 ```tikz
 \begin{document}
@@ -1214,7 +1238,7 @@ Due specchi OA e OB formano tra loro un angolo di 50°. Un oggetto C è posto su
 \end{document}
 ```
 
-Il numero totale di immagini dell'oggetto formate dagli specchi è:
+Il numero totale di immagini dell'oggetto formate dagli specchi sarà:
 
 - (A) 5
 - (B) 6
@@ -1226,6 +1250,7 @@ Il numero totale di immagini dell'oggetto formate dagli specchi è:
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **D**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -1246,7 +1271,7 @@ A 420.0 W heater is used to raise the temperature of water flowing through a tub
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
 **Risposta:** **B**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
@@ -1264,8 +1289,9 @@ Un riscaldatore da 420,0 W viene utilizzato per aumentare di 5.0 °C la temperat
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **B**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -1306,6 +1332,7 @@ Si consideriamo due arrangiamenti di resistori $N$ identici, uno in parallelo e 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Resistor (object)|Resistor]], [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **C**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -1346,6 +1373,7 @@ La luce bianca proveniente da una fonte estesa lontana è incidente su una lente
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Lens (object)|Lens]], [[Screen (object)|Screen]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **D**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -1396,6 +1424,7 @@ Nell'esperimento di Rutherford, la grafica corretta per il numero ($N$) di parti
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Nucleus (object)|Nucleus]], [[Particle Beam (object)|Particle Beam]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **A**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -1475,64 +1504,60 @@ d. Increase in leaf weight to stem weight ratio in X as compared to Y.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Sezione B (analisi)** [9 MARCHE]
+**Sezione B (analitica)** [9 PUNTI]
 
-In un esperimento, uno studente ha esposto i piantine di una specie vegetale a due diverse condizioni di luce:
+In un esperimento, uno studente ha esposto le piantine di una specie vegetale a due condizioni luminose diverse:
 
-i. Sole piena
-ii. Ombra (50% del sole pieno).
+i. Pieno sole ii. Ombra (50% del pieno sole).
 
-Supponiamo che tutte le condizioni restanti siano le stesse per entrambi i gruppi. Le piante di entrambi i gruppi sono state raccolte alla fine di 6 settimane e sono stati misurati vari parametri. Il valore medio di ciascun parametro è indicato nella tabella.
+Si assuma che tutte le condizioni rimanenti siano uguali per entrambi i gruppi. Le piante di entrambi i gruppi sono state raccolte alla fine di 6 settimane e sono stati misurati vari parametri. Il valore medio di ciascun parametro è riportato nella tabella.
 
- Parametro  Sole  Ombra 
+| Parametro | Sole | Ombra |
 |---|---|---|
-♬ Area di foglia (cm2) ♬ 42 ♬ 24 ♬
-♬ Peso di foglia ♬ 0.126 ♬ 0.061 ♬
-# Il peso della stella # # 0.283 # 0.138 #
-♬ Peso radicale ♬ 0.239 ♬ 0.089 ♬
-➡️Il peso totale ➡️G ➡️0.648 ➡️0.288 ➡️
+| Superficie fogliare (cm²) | 42 | 24 |
+| Peso delle foglie (g) | 0.126 | 0.061 |
+| Peso del fusto (g) | 0.283 | 0.138 |
+| Peso delle radici (g) | 0.239 | 0.089 |
+| Peso totale (g) | 0.648 | 0.288 |
 
 Uno studente ha formulato le seguenti ipotesi:
 
-IMPORTANZA 1: Le piante coltivate al sole mostrano una crescita più elevata rispetto alla crescita delle radici rispetto alle piante coltivate all'ombra.
+**Ipotesi 1:** Le piante coltivate al sole presenteranno una crescita dei germogli maggiore rispetto alla crescita delle radici, rispetto alle piante coltivate all'ombra.
 
-(A) Quali dei seguenti rapporti possono aiutare a testare l'ipotesi 1? [1,5 MARC]
+(A) Quale dei seguenti rapporti può aiutare a verificare l'ipotesi 1? [1,5 PUNTI]
 
-a. Peso delle foglie / peso della radice
-b. Area delle foglie / peso delle foglie
-c. (Peso di foglia + peso della trame) / peso della radice
-d. Peso del tronco / peso della radice
+a. Peso delle foglie / peso delle radici
+b. Superficie fogliare / peso delle foglie
+c. (Peso delle foglie + Peso del fusto) / Peso delle radici
+d. Peso dello stelo / peso della radice
 
-B) Calcolare i valori dei rapporti per le piante a sole e ombra in base all'opzione selezionata a)
+(B) Calcolare i valori dei rapporti per le piante soleggiate e quelle ombreggiate in base all'opzione selezionata in (A).
 
-(i) Valore del rapporto ottenuto per le piante al sole:
-ii) Valore del rapporto ottenuto per le piante in condizioni di ombra:
+(i) Valore del rapporto ottenuto per le piante esposte al sole: ________ [1,5 PUNTI] (ii) Valore del rapporto ottenuto per le piante in condizioni di ombra: ________ [1,5 PUNTI]
 
-(C) Metti una croce (X) contro la dichiarazione corretta. [1,5 MARC]
+(C) Segna con una croce (X) l'affermazione corretta. [1,5 PUNTI]
 
-i) I valori ottenuti in (B) supportano l' ipotesi 1:
-ii) I valori ottenuti a) non supportano l' ipotesi 1:
+(i) I valori ottenuti in (B) supportano l'Ipotesi 1: ________ (ii) I valori ottenuti in (B) non supportano l'Ipotesi 1: ________
 
-I fogli prodotti dalle piante in condizioni ombrose saranno più spessi di quelli prodotti in condizioni soleggiate. [1,5 MARC]
+**Ipotesi 2:** Le foglie prodotte dalle piante in condizioni di ombra saranno più spesse di quelle prodotte in condizioni di pieno sole. [1,5 PUNTI]
 
-(D) Quale dei seguenti rapporti può aiutare a testare l'ipotesi 2?
+(D) Quale dei seguenti rapporti può aiutare a verificare l'ipotesi 2?
 
-a. Peso delle foglie / area delle foglie
-b. Area delle foglie / peso di colpo
-c. Peso delle foglie / peso totale delle piante
-d. Peso di colpo / peso totale della pianta
+a. Peso delle foglie / area fogliare
+b. Area fogliare / peso dei germogli
+c. Peso delle foglie / peso totale della pianta
+d. Peso del germoglio / peso totale della pianta
 
-(E) In un altro esperimento la crescita delle piante è stata studiata in due condizioni (sotto sufficiente luce in entrambe): [1.5 MARCHE]
+(E) In un altro esperimento, si è studiato la crescita delle piante in due condizioni (in entrambe, con luce sufficiente): [1,5 PUNTI]
 
-I) Condizione X: l'acqua è fornita in quantità sufficienti necessarie per una crescita normale.
-(II) Condizione Y: viene fornito il 50% della quantità di acqua richiesta.
+(I) Condizione X: l'acqua viene fornita in quantità sufficiente per la crescita normale. (II) Condizione Y: viene fornito il 50% della quantità richiesta di acqua.
 
 Quali sarebbero i risultati attesi?
 
-a. Aumento del peso delle foglie rispetto al peso del tronco in Y rispetto a X.
+a. Aumento del rapporto tra il peso delle foglie e il peso dello stelo in Y rispetto a X.
 b. Diminuzione dello spessore delle foglie in Y rispetto a X.
-c. Diminuzione del peso di colpo rispetto al peso della radice di Y rispetto a X.
-d. Aumento del peso delle foglie rispetto al peso del tronco in X rispetto a Y.
+c. Diminuzione del rapporto tra il peso dei germogli e il peso delle radici in Y rispetto a X.
+d. Aumento del rapporto tra il peso delle foglie e il peso dello stelo in X rispetto a Y.
 
 **Topic:** [[Biology]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -1596,11 +1621,11 @@ Doctor then gave Rajesh 100 g glucose to eat and tested his urine and blood samp
 
 <div class="qlang-split" data-lang="it"></div>
 
-- Non è vero.
+[12 PUNTI]
 
-Rajesh è andato da un dottore per controllare il suo livello di glucosio nel sangue. Il medico ha usato un reagente incolore che si trasforma in rosa in presenza di glucosio. Più il glucosio è concentrato, maggiore è l'intensità del colore. Questa intensità del colore può essere quantificata con uno strumento "colorimetro". La tabella seguente fornisce le letture del colorimetro per quattro concentrazioni standard di glucosio.
+Rajesh è andato dal medico per controllare il livello di glucosio nel sangue. Il medico ha utilizzato un reagente incolore che diventa rosa in presenza di glucosio. Maggiore è la concentrazione di glucosio, maggiore è l'intensità del colore. Questa intensità del colore può essere quantificata utilizzando uno strumento chiamato "colorimetro". La tabella seguente riporta le letture del colorimetro per quattro concentrazioni standard di glucosio.
 
-♬ mg% ♬ Leggere ♬
+| mg% | Lettura |
 |---|---|
 | 20 | 0.15 |
 | 40 | 0.29 |
@@ -1609,29 +1634,29 @@ Rajesh è andato da un dottore per controllare il suo livello di glucosio nel sa
 
 Si noti che tutti i valori di lettura del colorimetro superiori a 0,05 sono considerati positivi.
 
-Il campione di sangue di Rajesh ha mostrato una lettura di 0,75. Si presenta un grafico standard dei valori di OD rispetto alla concentrazione di glucosio.
+Il campione di sangue di Rajesh ha mostrato un valore di 0,75. Viene fornito un grafico standard dei valori di OD in funzione della concentrazione di glucosio.
 
 <!--fig:start-->
-**Quesito 32**
+**Domanda 32**
 ![[INJSO2019-Question_p18_f1.png]]
 <!--fig:end-->
 
-(A) Qual è la concentrazione molare di glucosio nel sangue di Rajesh? Mostra l'estrapolazione nel grafico e i calcoli nella casella. - Non è vero.
+(A) Qual è la concentrazione molare del glucosio nel sangue di Rajesh? Mostra l'estrapolazione nel grafico e i calcoli nella casella. [3 PUNTI]
 
-Il medico poi diede a Rajesh 100 g di glucosio da mangiare e testò i suoi campioni di urina e sangue a intervalli di 30, 60, 90 e 120 minuti. Le letture del colorimetro erano le seguenti:
+Il dottore ha poi dato a Rajesh 100 g di glucosio da mangiare e ha analizzato i suoi campioni di urina e di sangue a intervalli di 30, 60, 90 e 120 minuti. Le letture nel colorimetro sono state le seguenti:
 
-♬ Min ♬ Leggere per campione di sangue ♬ Leggere per campione di urina ♬
+| Min | Lettura per campione di sangue | Lettura per campione di urina |
 |---|---|---|
 | 30 | 0.55 | 0.03 |
 | 60 | 0.75 | 0.15 |
 | 90 | 1.0 | 0.25 |
 | 120 | 1.2 | 0.35 |
 
-(B) Grafici di grafica della concentrazione di glucosio nel sangue e nelle urine rispetto al tempo nella carta grafica data nella scheda di risposta. - Non è vero.
+(B) Traccia, sul foglio delle risposte, nei riquadri grafici forniti, i grafici della concentrazione di glucosio nel sangue e nelle urine in funzione del tempo. [3 PUNTI]
 
-(C) Qual è la concentrazione di glucosio (in mg%) nel sangue che raggiunge il nefrone a 80 minuti? [2 MARCHE]
+(C) Qual è la concentrazione di glucosio (in mg%) nel sangue che raggiunge il nefrone a 80 min? [2 PUNTI]
 
-(D) Qual è la concentrazione di glucosio al di sopra della quale i reni iniziano a rimuoverla nelle urine? 4 MARCHE
+(D) Qual è la concentrazione di glucosio al di sopra della quale i reni iniziano a eliminarlo con le urine? [4 PUNTI]
 
 **Topic:** [[Biology]]
 **Metodi:** [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -1691,11 +1716,11 @@ c) Partial removal of component Z.
 
 <div class="qlang-split" data-lang="it"></div>
 
-[9 MARCHE]
+[9 PUNTI]
 
-Considera un ecosistema autosufficiente composto da tre componenti X, Y e Z, installato in un laboratorio per diverse settimane. Durante un periodo di osservazione di 26 giorni, è stato disturbato dall'intervento umano in un determinato giorno. Le dimensioni della popolazione dei tre componenti durante questo periodo sono riportate in tabella.
+Si consideri un ecosistema autosostenuto costituito da tre componenti, X, Y e Z, allestito in laboratorio per diverse settimane. Durante un periodo di osservazione di 26 giorni, l'ecosistema è stato perturbato da un intervento umano in un giorno specifico. Di seguito è riportata in tabella la dimensione della popolazione dei tre componenti durante questo periodo.
 
-∙ Day Component X Component Y Component Z ∙
+| Giorno | Componente X | Componente Y | Componente Z |
 |---|---|---|---|
 | 1 | 10 | 40 | 200 |
 | 4 | 11 | 42 | 220 |
@@ -1707,22 +1732,20 @@ Considera un ecosistema autosufficiente composto da tre componenti X, Y e Z, ins
 | 23 | 0 | 30 | 30 |
 | 26 | 0 | 15 | 150 |
 
-(A) Assegna l'alfabeto corretto a ciascuno dei seguenti componenti: [1.5 MARCHE ciascuno]
+(A) Assegna l'alfabeto dei componenti corretto a ciascuno dei seguenti: [1,5 PUNTI ciascuno]
 
-i. Produttore primario _____
-ii. Erbivora _____
-iii. Carnivoro _____
+i. Produttore primario _____ ii. Erbivoro _____ iii. Carnivoro _____
 
-B) La biomassa media di un produttore è di 0,0060 g e di un erbivoro di 0,0025 g. Sfruttando le dimensioni della popolazione al giorno 1, calcolare il trasferimento di energia sotto forma di biomassa (in %) dai produttori agli erbivori presenti nell'ecosistema. - Non è vero.
+(B) La biomassa media di un produttore è 0,0060 g e quella di un erbivoro è 0,0025 g. Utilizzando le dimensioni delle popolazioni del giorno 1, calcola il trasferimento di energia sotto forma di biomassa (in %) dai produttori agli erbivori che avviene nell'ecosistema. [3 PUNTI]
 
-C) Indicare il giorno e l'attività che ha disturbato l'equilibrio dell'ecosistema. [0,5 + 1 MARCHE]
+(C) Indicare il giorno e l'attività più probabile che ha perturbato l'equilibrio dell'ecosistema. [0,5 + 1 PUNTO]
 
 Giorno: ____ Attività: ____
 
-Opzioni di attività:
-a) Rimozione della componente X.
-b) Aggiunta della componente Y.
-c) Rimozione parziale della componente Z.
+Opzioni per l'attività:
+a) Rimozione del componente X.
+b) Aggiunta del componente Y.
+c) Rimozione parziale del componente Z.
 
 **Topic:** [[Biology]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -1770,26 +1793,25 @@ $$\_\_\,\text{KMnO}_4 + \_\_\,\text{H}_2\text{C}_2\text{O}_4 + \_\_\,\text{H}_2\
 
 <div class="qlang-split" data-lang="it"></div>
 
-[13,5 MARCHE]
+[13,5 PUNTI]
 
-La pioggia acida è un termine che si riferisce alla pioggia con un pH inferiore a quello della pioggia naturale. Monumenti storici costruiti con materiali diversi come il ferro rivestito di strati di $\text{CaCO}_3$ e $\text{Na}_2\text{SO}_4$ possono essere danneggiati dalla pioggia acida. La pioggia acida può portare alla discarica di questo cappotto. Un campione di questo tipo di rivestimento è stato portato in laboratorio per essere analizzato. Il peso del campione è stato di 0,626 g.
+La pioggia acida è un termine che indica la pioggia con un pH inferiore a quello della pioggia naturale. I monumenti storici costruiti con vari materiali, come il ferro rivestito da strati di $\text{CaCO}_3$ e $\text{Na}_2\text{SO}_4$, possono subire danni a causa della pioggia acida. La pioggia acida può provocare la desquamazione di questo rivestimento. Un campione di tale rivestimento è stato portato in laboratorio per essere analizzato. Il peso del campione era di 0,626 g.
 
-L' analista ha aggiunto il campione all' acido ossalico acquoso e ha completamente precipitato il calcio come ossalo di calcio ($\text{CaC}_2\text{O}_4$). Il precipitato di ossalo di calcio ottenuto è stato quindi dissolto in acido solforico e l'acido ossalico ($\text{H}_2\text{C}_2\text{O}_4$) formato è stato titolato con una soluzione standard $\text{KMnO}_4$. Per la titolazione dell' acido ossalico è stato necessario 17,8 ml di soluzione di 0,1 M $\text{KMnO}_4$.
+L'analista ha aggiunto il campione all'acido ossalico acquoso e ha precipitato completamente il calcio sotto forma di ossalato di calcio ($\text{CaC}_2\text{O}_4$). Il precipitato di ossalato di calcio ottenuto è stato poi sciolto in acido solforico e l'acido ossalico ($\text{H}_2\text{C}_2\text{O}_4$) formatosi è stato titolato con una soluzione standard di $\text{KMnO}_4$. La titolazione dell'acido ossalico ha richiesto 17,8 mL di soluzione di $\text{KMnO}_4$ 0,1 M.
 
-(A) Equilibrare l'equazione per la reazione di titolazione tra $\text{KMnO}_4$ e $\text{H}_2\text{C}_2\text{O}_4$. (Solo la risposta completamente corretta riceverà i segni.)
+(A) Bilancia l'equazione della reazione di titolazione tra $\text{KMnO}_4$ e $\text{H}_2\text{C}_2\text{O}_4$. (Sarà assegnato il punteggio solo a una risposta del tutto corretta.) [3,5 PUNTI]
 
 $$\_\_\,\text{KMnO}_4 + \_\_\,\text{H}_2\text{C}_2\text{O}_4 + \_\_\,\text{H}_2\text{SO}_4 \rightarrow \_\_\,\text{K}_2\text{SO}_4 + \_\_\,\text{MnSO}_4 + \_\_\,\text{H}_2\text{O} + \_\_\,\text{CO}_2$$
 
-(B) Identificare l'agente ossidante e l'agente riduttore nella reazione. [1.5 MARCHE ciascuna]
+(B) Identificare l'agente ossidante e l'agente riducente nella reazione. [1,5 punti ciascuno]
 
-(i) _________ è un agente ossidante.
-(ii) _________ è un agente riduttore.
+(i) _________ è un agente ossidante. (ii) _________ è un agente riducente.
 
-(C) Calcolare il numero di mole di acido ossalico reagito con il $\text{KMnO}_4$. - Non è vero.
+(C) Calcola il numero di moli di acido ossalico reagito con il $\text{KMnO}_4$. [3 PUNTI]
 
-D) Calcolare la massa (in g) di $\text{CaCO}_3$ nel campione originale. [2 MARCHE]
+(D) Calcola la massa (in g) di $\text{CaCO}_3$ nel campione originale. [2 PUNTI]
 
-(E) Trova la percentuale (%) di $\text{Na}_2\text{SO}_4$ presente nel campione originale. [2 MARCHE]
+(E) Determina la percentuale (%) di $\text{Na}_2\text{SO}_4$ presente nel campione originale. [2 PUNTI]
 
 **Topic:** [[Chemistry]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -1832,21 +1854,21 @@ $$q_{\text{water}} = \text{?}$$
 
 <div class="qlang-split" data-lang="it"></div>
 
-[6 MARCHE]
+[6 PUNTI]
 
-La seguente reazione acido-base viene eseguita in un collaio termico:
+La seguente reazione acido-base viene condotta in una borraccia termica:
 
 $$\text{H}^+(\text{aq}) + \text{OH}^-(\text{aq}) \rightarrow \text{H}_2\text{O}(\text{l})$$
 
-La temperatura di 90 g di acqua sale da 29 °C a 30.5 °C quando 0,010 mol di $\text{H}^+$ viene ripreso con 0,010 mol di $\text{OH}^-$.
+Quando 0,010 mole di $\text{H}^+$ reagiscono con 0,010 mole di $\text{OH}^-$, la temperatura di 90 g di acqua aumenta da 29 °C a 30.5 °C.
 
-Calcolo: [4 MARCHE]
+Calcola: [4 PUNTI]
 
-A) Il calore assorbito dall'acqua. [2 MARCHE]
+(A) Il calore assorbito dall'acqua. [2 PUNTI]
 
 $$q_{\text{water}} = \text{?}$$
 
-(B) Il calore si è evoluto durante la reazione di 17 g $\text{OH}^-$ con 1 g $\text{H}^+$. [2 MARCHE]
+(B) Calore sviluppato durante la reazione di 17 g di $\text{OH}^-$ con 1 g di $\text{H}^+$. [2 PUNTI]
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]]
@@ -1867,11 +1889,15 @@ $$q_{\text{water}} = \text{?}$$
 
 The molecular formula of a gaseous compound is to be determined. This compound is found to be composed of 85.7% by mass carbon and 14.3% by mass hydrogen. Its density is 2.28 g L$^{-1}$ at 300 K and 1 atm pressure. From the given data,
 
-- **A.** Calculate the number of moles of carbon atoms present in 100 g of compound. [2 MARKS]
-- **B.** Calculate the number of moles of hydrogen atoms present in 100 g of compound. [2 MARKS]
-- **C.** The empirical formula of the compound is: ________________ [1 MARK]
-- **D.** Moles/litre of the compound at NTP = _______________ [2 MARKS]
-- **E.** Empirical formula units = ________ [2 MARKS]
+(A) Calculate the number of moles of carbon atoms present in 100 g of compound. [2 MARKS]
+
+(B) Calculate the number of moles of hydrogen atoms present in 100 g of compound. [2 MARKS]
+
+(C) The empirical formula of the compound is: ________________ [1 MARK]
+
+(D) Moles/litre of the compound at NTP = _______________ [2 MARKS]
+
+(E) Empirical formula units = ________ [2 MARKS]
 
 (F) Molecular formula: ______________ [1.5 MARKS]
 
@@ -1885,21 +1911,21 @@ The molecular formula of a gaseous compound is to be determined. This compound i
 
 <div class="qlang-split" data-lang="it"></div>
 
-[10.5 MARCHE]
+[10,5 PUNTI]
 
-La formula molecolare di un composto gassoso deve essere determinata. Questo composto è composto da 85,7% di carbonio di massa e 14,3% di idrogeno di massa. La sua densità è di 2,28 g L$^{-1}$ a 300 K e a 1 atm di pressione. Dati dati,
+Si deve determinare la formula molecolare di un composto gassoso. Si riscontra che questo composto è costituito per l'85,7% in massa da carbonio e per il 14,3% in massa da idrogeno. La sua densità è di 2,28 g L$^{-1}$ a 300 K e a una pressione di 1 atm. Dai dati forniti,
 
-(A) Calcolare il numero di mole di atomi di carbonio presenti in 100 g di composto. [2 MARCHE]
+(A) Calcola il numero di moli di atomi di carbonio presenti in 100 g di composto. [2 PUNTI]
 
-B) Calcolare il numero di mole di atomi di idrogeno presenti in 100 g di composto. [2 MARCHE]
+(B) Calcola il numero di moli di atomi di idrogeno presenti in 100 g di composto. [2 PUNTI]
 
-(C) La formula empirica del composto è: ________________ [1 MARCO]
+(C) La formula empirica del composto è: ________________ [1 PUNTO]
 
-D) Mol/litro del composto a NTP = _______________ [2 MARCHE]
+(D) Moli/litro del composto a NTP = _______________ [2 PUNTI]
 
-(E) Unità di formula empirica = ________ [2 MARCHE]
+(E) Unità di formula empirica = ________ [2 PUNTI]
 
-F) Formula molecolare: ______________ [1.5 MARCHE]
+(F) Formula molecolare: ______________ [1,5 PUNTI]
 
 **Topic:** [[Organic Chemistry]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]]
@@ -2004,31 +2030,31 @@ Speed of sound in air: _________________
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Graph Linearization (metodo)|Graph Linearization]], [[Wave Equation (metodo)|Wave Equation]]
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.23](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-[18 MARC]
+[18 PUNTI]
 
-L'esperimento del tubo di risonanza viene comunemente eseguito per determinare la velocità del suono. La struttura sperimentale è la seguente. Un tubo vuoto aperto alle entrambe le estremità può essere abbassato in modo appropriato nell'acqua all'interno di un vaso come mostrato nella figura. Un altoparlante a frequenza variabile è tenuto appena sopra l'estremità superiore del tubo.
+L'esperimento del tubo di risonanza viene comunemente eseguito per determinare la velocità del suono. La disposizione sperimentale è la seguente: un tubo cavo aperto alle due estremità può essere calato opportunamente nell'acqua all'interno di un barattolo, come mostrato nella figura. Un altoparlante a frequenza variabile viene tenuto appena sopra l'estremità superiore del tubo.
 
-Le onde sonore del altoparlante possono entrare nel tubo dall'alto. Quando si alza o abbassa gradualmente il tubo nell'acqua, si osserva che quando una certa lunghezza è al di sopra del livello dell'acqua, un suono forte è udibile a causa della risonanza. La lunghezza del tubo sopra l'acqua in questa posizione è registrata come $L$. Secondo la teoria se $\lambda$ è la lunghezza d'onda del suono allora
+Le onde sonore provenienti dall'altoparlante possono entrare nel tubo dalla parte superiore. Sollevando o abbassando gradualmente il tubo nell'acqua, si osserva che, quando una certa lunghezza si trova al di sopra del livello dell'acqua, a causa della risonanza si percepisce un suono forte. La lunghezza del tubo al di sopra dell'acqua in questa posizione viene registrata come $L$. Secondo la teoria, se $\lambda$ è la lunghezza d'onda del suono, allora
 
 $$\frac{\lambda}{4} = L + e$$
 
-dove $e$ è la correzione finale data da $e = 0.3d$ ($d$ = diametro interno del tubo).
+dove $e$ è la correzione di estremità fornita da $e = 0.3d$ ($d$ = diametro interno del tubo).
 
 <!--fig:start-->
 **Quesito 38**
 ![[INJSO2019-Question_p23_f1.png]]
 <!--fig:end-->
 
-Una data configurazione di questo esperimento utilizza un tubo di diametro interno di 5,0 cm. I valori di $L$ registrati per le diverse frequenze sono riportati di seguito.
+Una data configurazione di questo esperimento utilizza un tubo con diametro interno di 5,0 cm. I valori di $L$ registrati per diverse frequenze sono quelli riportati di seguito.
 
-| No. | Frequency $f$ (Hz) | $L$ (cm) |
+| N. | Frequenza $f$ (Hz) | $L$ (cm) |
 |---|---|---|
 | 1 | 400 | 19.9 |
 | 2 | 500 | 16.0 |
@@ -2036,22 +2062,21 @@ Una data configurazione di questo esperimento utilizza un tubo di diametro inter
 | 4 | 1000 | 7.5 |
 | 5 | 1250 | 5.1 |
 
-(A) Scegliere le variabili $X$ e $Y$ adeguate per produrre un grafico lineare appropriato che può essere utilizzato per determinare la velocità del suono. Indicare queste variabili nella scheda delle risposte. 4 MARCHE
+(A) Scegli le variabili appropriate $X$ e $Y$ per ottenere un grafico lineare adatto, che possa essere utilizzato per determinare la velocità del suono. Indica queste variabili nel foglio delle risposte. [4 PUNTI]
 
-(i) Variabile sull'asse x ($X$): _____
-(ii) Variabile sull'asse y ($Y$): _____
+(i) Variabile sull'asse x ($X$): _____ (ii) Variabile sull'asse y ($Y$): _____
 
-(B) Compila la tabella di dati utilizzata per tracciare il grafico. [2 MARCHE]
+(B) Compila la tabella dei dati utilizzata per tracciare il grafico. [2 PUNTI]
 
-(C) Utilizzare il foglio grafico per produrre un grafico lineare appropriato. [9 MARCHE]
+(C) Utilizzare il foglio dei grafici per produrre un grafico lineare adeguato. [9 PUNTI]
 
-(D) Determina la velocità del suono utilizzando il grafico tracciato. - Non è vero.
+(D) Determina la velocità del suono utilizzando il grafico tracciato. [3 PUNTI]
 
 Velocità del suono nell'aria: _________________
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Graph Linearization (metodo)|Graph Linearization]], [[Wave Equation (metodo)|Wave Equation]]
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.23](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)

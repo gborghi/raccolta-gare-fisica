@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="PLANCKS 2022 — UK&amp;Ireland Preliminary — Quesito 1" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/astrophysics,argomento/gravitazione-e-astrofisica,difficolta/4,multidisciplina/multi,object/mirror,object/star,object/photon"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="PLANCKS 2022 — UK&amp;Ireland Preliminary — Quesito 1" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/astrophysics,argomento/gravitazione-e-astrofisica,difficolta/4,multidisciplina/multi,object/mirror,object/star,object/photon,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -65,44 +65,41 @@ State any assumptions you have made to get to your answer.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**La soluzione del motore stellare**
+**La Soluzione del Motore Stellare**
 
-*An emergency meeting has been called, and your team has been summoned to the Omega Threat Level Situation Room.*
+*È stata convocata una riunione d'emergenza e la tua squadra è stata chiamata nella Sala Operativa per la Situazione di Livello di Minaccia Omega.*
 
-Una scoperta scioccante è stata fatta. Tra 100 milioni di anni una stella straniera colpirà con la vostra e distruggerà la vostra civiltà. Sapete che c'è una 'zona sicura' a cinque anni luce e decidete che la migliore via d'azione è spostare la stella, piuttosto che lasciare la stazione. Il governo accetta di permetterti di costruire un dispositivo che muova la stella, ma vuole che i costi e l'impatto sulla vita quotidiana della civiltà restino il più bassi possibili.
+È stata fatta una scoperta scioccante: tra 100 milioni di anni, una stella aliena entrerà in collisione con la tua stella e distruggerà la tua civiltà. Sai che a cinque anni luce di distanza c'è una "zona sicura" e decidi che la linea d'azione migliore è spostare la stella, invece di lasciare la stazione. Il governo accetta di permetterti di costruire un dispositivo che sposterà la stella, ma vuole che anche i costi e l'impatto sulla vita quotidiana della civiltà rimangano il più bassi possibile.
 
-Il dispositivo userà la quantità di moto dei fotoni stellari per muovere la stella e a sua volta la vostra civiltà. Il dispositivo sarà realizzato con *riflettori*, un materiale riflettente ultra-sottile, che il tuo team formerà in uno specchio parabolico e posizionerà a una distanza $d_m$ dalla stella. Quando i fotoni colpiranno lo specchio, saranno riflessi con impartito quantità di moto, colpendo e lasciando la superficie.
+Il dispositivo utilizzerà la quantità di moto impressa dai fotoni stellari per spostare la stella e, a sua volta, la vostra civiltà. Il dispositivo sarà costituito da *riflettori*, un materiale riflettente ultratenue, che la vostra squadra modellerà in uno specchio parabolico e posizionerà a una distanza di $d_m$ dalla stella. Quando i fotoni colpiranno lo specchio, verranno riflessi dopo aver impresso quantità di moto, colpiranno la superficie e la lasceranno.
 
-Il tuo team chiama il dispositivo * grande-brillante-movente-stella-inatore* (o sulla Terra un *Shkadov propulsor *), è uno statito che significa che non orbiterà intorno alla stella ma rimarrà in una posizione fissa (a causa di un equilibrio di gravità e pressione della radiazione).
+La tua squadra battezza il dispositivo *big-shiny-moving-star-inator* (o, sulla Terra, *propulsore di Škadov*); si tratta di una statite, il che significa che non entrerà in orbita attorno alla stella ma rimarrà in una posizione fissa (grazie all'equilibrio tra gravità e pressione di radiazione).
 
 Dati utili:
 
-- lunghezza d'onda di spettro di picco di mirtillo, $\lambda_{\text{max}} = 450$ nm
-- massa di mirtillo, $M = 4 \times 10^{31}$ kg
-- raggio di mirtillo, $R = 1.75 \times 10^{10}$ m
-- Distanza da mirtillo a statite, $d_m = 2 \times 10^{10}$ m
-- costante di Stefan-Boltzmann, $\sigma = 5.6704 \times 10^{-8}\ \text{Wm}^{-2}\text{K}^{-4}$
+- Lunghezza d'onda dello spettro di picco dei mirtilli, $\lambda_{\text{max}} = 450$ nm
+- Massa del mirtillo, $M = 4 \times 10^{31}$ kg
+- Raggio di Blueberry, $R = 1.75 \times 10^{10}$ m
+- Distanza tra il mirtillo e lo statite, $d_m = 2 \times 10^{10}$ m
+- Costante di Stefan-Boltzmann, $\sigma = 5.6704 \times 10^{-8}\ \text{Wm}^{-2}\text{K}^{-4}$
 - Legge di Wein, $\lambda_{\text{max}} T_{\text{eff}} = 2.898 \times 10^{-3}\ \text{m K}$
 - Un anno luce $= 9.46 \times 10^{15}$ m
-- One million years $= 3.1536 \times 10^{13}$ s
+- Un milione di anni $= 3.1536 \times 10^{13}$ s
 
-L'area superficiale di un tappo sferico è data da $A = 2\pi d_m h$, dove $h$ è l'altezza (o la profondità) dello specchio.
+L'area superficiale di un segmento sferico è data da $A = 2\pi d_m h$, dove $h$ è l'altezza (o la profondità) dello specchio.
 
 ![[PLANCKS_2022_prelim_p3_f1.png]]
 
-**(a) (8 marchi)** Esaminare la superficie del * grande e luminoso in movimento stella-inatore * che:
+**(a) (8 punti)** Calcola l'area superficiale del *big-shiny-moving-star-inator* che:
 
-- **i) (7 marks)** soddisfa i criteri del governo.
-- **(ii) (1 punto)** richiederebbe il tempo di viaggio più breve.
+- **(i) (7 punti)** soddisfa i criteri del governo.
+- **(ii) (1 punto)** richiederebbe il tempo più breve per il viaggio.
 
-Indicate le ipotesi che avete formulato per arrivare alla vostra risposta.
+Indicate eventuali ipotesi che abbiate formulato per giungere alla vostra risposta.
 
-> Il * grande e luminoso stella-inatore in movimento* è uno statite: rimarrà in posizione fissa piuttosto che orbitare attorno alla stella.
-> La pressione radiologica è indicata di seguito,
-> $$\langle P_{radiation} \rangle = \begin{cases} \dfrac{I}{c} & \text{Perfect absorber} \\[2mm] \dfrac{2I}{c} & \text{Perfect reflector,} \end{cases}$$
-> dove $I$ è l'intensità allo specchio (fluo) e $c$ è la velocità della luce.
+> Il *big-shiny-moving-star-inator* è uno statite: rimarrà in una posizione fissa anziché orbitare attorno alla stella. > La pressione di radiazione è indicata di seguito, > $$\langle P_{radiation} \rangle = \begin{cases} \dfrac{I}{c} & \text{Perfect absorber} \\[2mm] \dfrac{2I}{c} & \text{Perfect reflector,} \end{cases}$$ > dove $I$ è l'intensità sullo specchio (flusso) e $c$ è la velocità della luce.
 
-**(b) (2 punti)** Mostra che la posizione del * grande e luminoso-movente star-inator* non influenzerà la sua capacità di essere statita.
+**(b) (2 punti)** Dimostra che la posizione del *big-shiny-moving-star-inator* non influenzerà la sua capacità di essere una statite.
 
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1udBtAGYw7bUaIajuVbxr9ivlevPWuS0v/view)
 **Topic:** [[Astrophysics]], [[Gravitation]]
@@ -112,7 +109,7 @@ Indicate le ipotesi che avete formulato per arrivare alla vostra risposta.
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="PLANCKS 2022 — UK&amp;Ireland Preliminary — Quesito 2" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/conservation-of-momentum,argomento/meccanica,difficolta/4,multidisciplina/multi"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="PLANCKS 2022 — UK&amp;Ireland Preliminary — Quesito 2" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/conservation-of-momentum,argomento/meccanica,difficolta/4,multidisciplina/multi,topic/special-relativity"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -159,7 +156,7 @@ Un altro gruppo di scienziati di Cheesecake sta studiando una strategia diversa 
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="PLANCKS 2022 — UK&amp;Ireland Preliminary — Quesito 3" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/electrostatics,argomento/elettromagnetismo,difficolta/4,multidisciplina/multi,object/electron"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="PLANCKS 2022 — UK&amp;Ireland Preliminary — Quesito 3" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/electrostatics,argomento/elettromagnetismo,difficolta/4,multidisciplina/multi,object/electron,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -222,7 +219,7 @@ Dati utili:
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="PLANCKS 2022 — UK&amp;Ireland Preliminary — Quesito 4" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/fluid-mechanics,argomento/fluidi,difficolta/4,multidisciplina/multi,object/tank-container"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="PLANCKS 2022 — UK&amp;Ireland Preliminary — Quesito 4" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/fluid-mechanics,argomento/fluidi,difficolta/4,multidisciplina/multi,object/tank-container,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -252,40 +249,40 @@ For all tasks, you may need the volume of a spherical cap formula (refer to figu
 **Topic:** [[Fluid Mechanics]], [[Thermodynamics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Ricarica con Hemisphere Hydrodynamics**
+**Rifornimento di carburante con l'idrodinamica dell'emisfero**
 
-Sei stato portato dal dipartimento di ingegneria per vedere i funelli utilizzati per rifornire le navette della stazione. Incontri il tuo amico Tigger che ha già messo le sue mutande arancione (che sono sempre coperte da macchie di grasso orizzontale nere).*
+> *Il dipartimento di ingegneria ti ha fatto intervenire per esaminare gli imbuti utilizzati per rifornire di carburante gli shuttle della stazione. Ti incontri con il tuo amico Tigger, che si è già messo la sua tuta arancione (sempre coperta di macchie di grasso nere e orizzontali).*
 
-Tigger ha deciso di imparare l'idrodinamica, giocando con un funnel semisferico. Il funile ha un raggio interno $R$, massa $m$ e può essere riempito di un liquido di densità $\rho$.
+Tigger ha deciso di studiare un po' di idrodinamica giocando con un imbuto semisférico. L'imbuto ha un raggio interno $R$, una massa $m$ e può essere riempito con un liquido di densità $\rho$.
 
-Per tutte le attività, è possibile che sia necessario il volume di una formula di tappo sferica (per le notazioni si veda la figura 4):
+Per tutti i compiti, potrebbe esserti necessaria la formula per il volume di un segmento sferico (per le notazioni, si veda la figura 4):
 
-- in termini di raggio di sfera e altezza del tappo $V = \frac{\pi h^2}{3}(3R - h)$;
-- in termini di raggio e altezza del tappo $V = \frac{1}{6}\pi h(3a^2 + h^2)$.
+- in termini di raggio della sfera e altezza del cappello $V = \frac{\pi h^2}{3}(3R - h)$;
+- in termini di raggio e altezza della calotta $V = \frac{1}{6}\pi h(3a^2 + h^2)$.
 
 ![[PLANCKS_2022_prelim_p7_f1.png]]
 *figura 1, figura 2, figura 3, figura 4*
 
-**(a) (4 marchi)** Tigger pone il funnel a testa in giù su una base di gomma, quindi la connessione tra il bordo del funnel e la superficie è ermetica. Attraverso il buco in cima, Tigger versò il liquido, misurando il volume totale. In un certo momento, la pressione idrostatica spinge l'imbranaggio e il liquido inizia a perdere. Indicare il volume totale del liquido $V$ quando ciò accade. Supponiamo che questo volume sia strettamente inferiore al volume totale del funnel. Si riferisce alla figura 1.
+**(a) (4 punti)** Tigger posiziona il imbuto capovolto su una base di gomma, cosicché la connessione tra il bordo del imbuto e la superficie sia ermetica. Attraverso il foro nella parte superiore, Tigger versa il liquido all'interno, misurando il volume totale. A un certo punto, la pressione idrostatica spinge il imbuto verso l'alto e il liquido inizia a fuoriuscire. Determina il volume totale del liquido $V$ nel momento in cui ciò accade. Si assuma che tale volume sia strettamente inferiore al volume totale del imbuto. Fai riferimento alla figura 1.
 
-**(b) (4 punti)** Un altro esperimento eseguito da Tigger è circa il funnel a metà piena che ruota con una velocità angolare costante $\omega$. Il tuo compito è trovare l'equazione di una superficie libera di liquido che è formata dall'equilibrio tra forze idrostatiche e centrifugate. Poiché il sistema è assimetrico, è sufficiente trovare il livello di liquido $z$ come funzione della coordinata radial $r$. Si riferisce alla figura 2.
+**(b) (4 punti)** Un altro esperimento eseguito da Tigger riguarda l'imbuto mezzo pieno che ruota con velocità angolare costante $\omega$. Il tuo compito è trovare l'equazione della superficie libera del liquido, che si forma per l'equilibrio tra le forze idrostatiche e quelle centrifughe. Poiché il sistema è assialmente simmetrico, è sufficiente determinare il livello del liquido $z$ in funzione della coordinata radiale $r$. Fai riferimento alla figura 2.
 
-**c) (2 punti)** Nell'ultimo esperimento, Tigger ha riscaldato l'intero funnel con il riscaldatore di potenza $P$. Il tuo compito è scoprire che il livello del liquido diminuirà nel tempo. Per semplicità, si può presumere che il liquido sia a temperatura di ebollizione e che il calore di massa unitario dell'evaporazione sia $q$. Si riferisce alla figura 3.
+**(c) (2 punti)** Nell'ultimo esperimento, Tigger ha riscaldato l'intero imbuto con il riscaldatore di potenza $P$. Il tuo compito è determinare in che modo il livello del liquido diminuirà nel tempo. Per semplicità, puoi supporre che il liquido sia alla sua temperatura di ebollizione e che il calore latente di evaporazione per unità di massa sia $q$. Fai riferimento alla figura 3.
 
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1udBtAGYw7bUaIajuVbxr9ivlevPWuS0v/view)
 **Topic:** [[Fluid Mechanics]], [[Thermodynamics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="PLANCKS 2022 — UK&amp;Ireland Preliminary — Quesito 5" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/4,multidisciplina/mono,object/spring,object/block"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="PLANCKS 2022 — UK&amp;Ireland Preliminary — Quesito 5" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/4,multidisciplina/mono,object/spring,object/block,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -366,69 +363,61 @@ Find the value of $\lambda_4$.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Semplice materasso armonico**
+Materassi armonici semplici
 
-Il team di manutenzione della stazione spaziale ha bisogno del vostro aiuto, hanno avuto lamentele sui materassi dei locali. Essi vorrebbero che tu studiasse come le diverse combinazioni di molla influenzino la bobina dei materassi.*
+> Il team di manutenzione della stazione spaziale ha bisogno del tuo aiuto: sono arrivate lamentele riguardo ai materassi degli alloggi. Vorrebbero che tu studiassi in che modo diverse combinazioni di molle influenzano l'elasticità dei materassi.
 
-Questa domanda riguarda le oscillazioni di una singola particella di massa $m$, che si muove su un piano orizzontale liscio sotto l'azione di due o più molle perfette. Ogni molla obbedisce alla legge di Hooke con rigidità $k$ e ha lunghezza naturale $l_0$. In tutti i diagrammi, il sistema si trova nella sua posizione di equilibrio.
+Questa domanda riguarda le oscillazioni di una singola particella, di massa $m$, che si muove su un tavolo orizzontale liscio sotto l'azione di due o più molle perfette. Ogni molla obbedisce alla legge di Hooke con rigidità $k$ e ha lunghezza naturale $l_0$. In tutti i diagrammi, il sistema si trova nella sua posizione di equilibrio.
 
-Per il sistema che comprende solo una molla con movimento nella direzione $x$, come mostrato alla figura 1,
+Per il sistema costituito da una sola molla con moto nella direzione $x$, come mostrato nella figura 1,
 
 ![[PLANCKS_2022_prelim_p8_f1.png]]
-*Figura 1: Sistema a massa solare di molla.*
+*Figura 1: Sistema a molla-massa singolo.*
 
-il periodo $\tau$ è, in termini di $k$ e $m$, dato da:
+Il periodo, $\tau$, è, in termini di $k$ e $m$, dato da
 
 $$\tau = 2\pi\sqrt{\frac{m}{k}}.$$
 
-Le seguenti parti ti chiedono di ottenere il termine appropriato, $\tau_i$, nella forma
+Nelle parti seguenti vi viene chiesto di ottenere il periodo appropriato, $\tau_i$, nella forma
 
 $$\tau_i = \lambda_i \tau.$$
 
-In ogni caso la posizione di equilibrio è definita dalla lunghezza $L$ con $L > l_0$.
+In ogni caso, la posizione di equilibrio è definita dalla lunghezza $L$ con $L > l_0$.
 
-**(a) (2 punti)** Considerate il sistema con due molla come mostrato nella figura 2.
+**(a) (2 punti)** Si consideri il sistema con due molle come mostrato nella figura 2.
 
 ![[PLANCKS_2022_prelim_p8_f2.png]]
-*Figura 2: Sistema con due mollacci lungo la direzione di movimento.*
+*Figura 2: Sistema con due molle lungo la direzione del moto.*
 
 Trova il valore di $\lambda_1$.
 
-> Per le altre parti, si devono considerare oscillazioni * di piccola ampiezza * nella direzione appropriata $x$, ovvero $|x|/L \ll 1$. Potresti trovare conveniente scrivere $X = x/L$ e valutare le distanze corrette al primo ordine in $X$, ovvero ignorare i termini $X^2$ e superiori, e poi scrivere l'equazione di movimento appropriata.
+> Per le parti rimanenti, dovresti considerare oscillazioni di *piccola ampiezza* nella direzione appropriata $x$, cioè $|x|/L \ll 1$. Potrebbe esserti comodo scrivere $X = x/L$ e valutare le distanze con accuratezza al primo ordine in $X$, cioè trascurare i termini $X^2$ e di ordine superiore, e poi scrivere l'equazione del moto appropriata.
 
-**(b) (3 punti)** Questa parte comprende due molle, come mostrato alla figura 3.
+**(b) (3 punti)** Questa parte riguarda due molle, come mostrato nella figura 3.
 
 ![[PLANCKS_2022_prelim_p9_f1.png]]
-*Figura 3: Sistema con due molla perpendicolare alla direzione di movimento.*
+*Figura 3: Sistema con due molle perpendicolari alla direzione del moto.*
 
 Trova il valore di $\lambda_2$.
 
-**c) (2 punti)** Il risultato di questa sezione può essere utile nelle sezioni (iv) e (v).
+**(c) (2 punti)** Potresti trovare il risultato di questa sezione utile nelle sezioni (iv) e (v).
 
 ![[PLANCKS_2022_prelim_p9_f2.png]]
 *Figura 4: (a) Definizione di $l_1$, $l_2$, $\alpha$ e $\beta$; (b) forze $F_1$ e $F_2$.*
 
-> La situazione mostrata alla figura 4 ((a) mostra un punto, P, a distanza *small*, $x$, dal punto E. - Lo spettacolo:
-> *O*
-> $$l_1 = L\left(1 + X\cos\theta\right) + \mathcal{O}(X^2) \quad \text{and} \quad \cos\alpha = \cos\theta + X\left(1 - \cos^2\theta\right) + \mathcal{O}(X^2).$$
-> *Or*
-> $$l_2 = L\left(1 - X\cos\theta\right) + \mathcal{O}(X^2) \quad \text{and} \quad \cos\beta = \cos\theta + X\left(\cos^2\theta - 1\right) + \mathcal{O}(X^2).$$
-> Si supponga di avere un sistema simmetrico di molle tali che il moto avvenga sempre lungo la direzione $x$, come mostrato nella figura 4. Due di tali molle sono illustrate nelle figure 4(a) e (b). Utilizzando i risultati sopra, si dimostri che il modulo della forza in ciascuna molla è dato, al primo ordine, da
-> $$F_1 = F_2 = kx\cos\theta$$
-> e che la forza di tensione, $F_1$, e la forza di compressione, $F_2$, producono un componente combinato di primo ordine nella direzione $x$
-> $$-2kx\cos^2\theta.$$
+La situazione mostrata nella figura 4(a) presenta un punto, P, a una *piccola* distanza, $x$, dal punto E. Dimostrare: > *Oppure* > $$l_1 = L\left(1 + X\cos\theta\right) + \mathcal{O}(X^2) \quad \text{and} \quad \cos\alpha = \cos\theta + X\left(1 - \cos^2\theta\right) + \mathcal{O}(X^2).$$ > *Oppure* > $$l_2 = L\left(1 - X\cos\theta\right) + \mathcal{O}(X^2) \quad \text{and} \quad \cos\beta = \cos\theta + X\left(\cos^2\theta - 1\right) + \mathcal{O}(X^2).$$ > Si supponga di avere un sistema simmetrico di molle tali che il moto avvenga sempre lungo la direzione $x$, come mostrato nella figura 4. Due di tali molle sono mostrate nelle figure 4(a) e (b). Utilizzando i risultati precedenti, dimostrare che il modulo della forza in ciascuna molla è dato, al primo ordine, da > $$F_1 = F_2 = kx\cos\theta$$ > e che la forza di trazione, $F_1$, e la forza di compressione, $F_2$, producono una componente combinata al primo ordine nella direzione $x$ > $$-2kx\cos^2\theta.$$
 
-**(d) (2 marchi)** Questa parte comprende quattro molle lungo le diagonali di un quadrato, ABCD, come mostrato alla figura 5.
+**(d) (2 punti)** Questa parte riguarda quattro molle disposte lungo le diagonali di un quadrato, ABCD, come mostrato nella figura 5.
 
 ![[PLANCKS_2022_prelim_p10_f1.png]]
 *Figura 5: Sistema con quattro molle lungo le diagonali di un quadrato.*
 
 Trova il valore di $\lambda_3$.
 
-**(e) (1 segno)** Questa parte finale comprende sei molle disposte in forma esagonale regolare, ABCDEF, come mostrato alla figura 6.
+**(e) (1 punto)** Questa parte finale riguarda sei molle disposte a formare un esagono regolare, ABCDEF, come mostrato nella figura 6.
 
 ![[PLANCKS_2022_prelim_p11_f1.png]]
-*Figura 6: Sistema con sei mollacci in un esagono regolare.*
+*Figura 6: Sistema con sei molle disposte a esagono regolare.*
 
 Trova il valore di $\lambda_4$.
 
@@ -440,7 +429,7 @@ Trova il valore di $\lambda_4$.
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="PLANCKS 2022 — UK&amp;Ireland Preliminary — Quesito 6" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/4,multidisciplina/multi"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="PLANCKS 2022 — UK&amp;Ireland Preliminary — Quesito 6" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/4,multidisciplina/multi,topic/oscillations-e-waves,topic/mathematics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -506,22 +495,22 @@ The parameter $A$ is typically determined by experiments.
 
 **La Danza delle Lucciole**
 
-> *Una squadra di biologi sulla stazione spaziale sta faticando a comprendere i pattern che osserva nelle lucciole presenti nel loro laboratorio. Spetta a voi, in qualità di fisici, dimostrare la vostra superiorità rispetto ai biologi e indagare sulla sincronizzazione delle lucciole.*
+> *Una squadra di biologi sulla stazione spaziale sta faticando a comprendere i pattern che osserva nelle lucciole presenti nel loro laboratorio. Spetta a voi, in qualità di fisici, dimostrare ai biologi di essere superiori e indagare la sincronizzazione delle lucciole.*
 
-Le luci di fuoco sono uno degli esempi più spettacolari di sincronizzazione nella natura. I maschi si radunano sugli alberi e si accendono e si spegnevano in unisono di notte per attirare le femmine.
+Le lucciole offrono uno degli esempi più spettacolari di sincronizzazione in natura. Di notte, i maschi di lucciola si radunano sugli alberi e lampeggiano all'unisono, accendendosi e spegnendosi, per attirare le femmine di lucciola.
 
-Un modello semplice di sincronizzazione del ritmo lampeggiante delle luci di fuoco in risposta agli stimoli può essere dato come segue. La fase $\theta(t)$ deve essere la fase del ritmo lampeggiante della volpe da fuoco, con $\theta = 0$ l'istante in cui viene emesso un lampeggio. Supponiamo che, in assenza di stimoli esterni, la volpe di fuoco attraversare questo ciclo a una frequenza costante $\omega$, in modo che $\dot\theta = \omega$, dove $\dot\theta = d\theta/dt$.
+Un modello semplice di sincronizzazione del ritmo di lampeggio delle lucciole in risposta agli stimoli può essere esposto come segue. Sia $\theta(t)$ la fase del ritmo di lampeggio della lucciola, con $\theta = 0$ che rappresenta l'istante in cui viene emesso un lampo. Si supponga che, in assenza di stimoli esterni, la lucciola percorra questo ciclo con una frequenza costante $\omega$, cosicché $\dot\theta = \omega$, dove $\dot\theta = d\theta/dt$.
 
-Ora supponiamo che esista uno stimolo periodico esterno la cui fase $\Theta$ soddisfa la stessa equazione differenziale ma una frequenza diversa $\Omega$, cioè
+Ora supponiamo che esista uno stimolo periodico esterno la cui fase $\Theta$ soddisfi la stessa equazione differenziale ma abbia una frequenza diversa $\Omega$, cioè
 
 $$
 \dot\Theta = \Omega, \tag{1}
 $$
 
-quando $\Omega = 0$ è quando il flash dello stimolo esterno è acceso. Questo stimolo può essere, per esempio: un'altra volpe di fuoco, o persino una luce artificiale LED. Possiamo modellare la risposta della volpe a questo stimolo come segue:
+dove $\Omega = 0$ corrisponde al momento in cui il lampo dello stimolo esterno è attivo. Questo stimolo può essere, ad esempio, un'altra lucciola, oppure persino una luce LED artificiale. Possiamo modellare la risposta della lucciola a questo stimolo come segue:
 
-- Se lo stimolo è avanti nel ciclo, allora supponiamo che la volpe si accelera nel tentativo di sincronizzare.
-- Al contrario, la volpe tenta di rallentare se lo stimolo è in ritardo (cioè la volpe di fuoco lampeggia troppo presto).
+- Se lo stimolo è in anticipo nel ciclo, allora supponiamo che la lucciola acceleri nel tentativo di sincronizzarsi.
+- Al contrario, la lucciola cerca di rallentare se lo stimolo è alle spalle (cioè se la lucciola lampeggia troppo presto).
 
 Un modello semplice che incorpora queste ipotesi è
 
@@ -529,29 +518,29 @@ $$
 \dot\theta = \omega + A\sin(\Theta - \theta), \quad A > 0. \tag{2}
 $$
 
-In caso di $\Theta$ è preceduto da $\theta$, ovvero $\Theta - \theta \in (0,\pi)$, la volpe di fuoco accelera ($\dot\theta > \omega$). Il parametro $A$ è chiamato * resistenza alla reazione* della volpe da fuoco, che misura la capacità della volpe da fuoco di modificare la sua frequenza istantanea.
+Chiaramente, se $\Theta$ è davanti a $\theta$, cioè $\Theta - \theta \in (0,\pi)$, allora la lucciola accelera ($\dot\theta > \omega$). Il parametro $A$ è chiamato *intensità di reazione* della lucciola, e misura la capacità della lucciola di modificare la propria frequenza istantanea.
 
-Diciamo che la lucciola è stata **sincronizzata** dallo stimolo se riesce a eguagliare con successo la frequenza dello stimolo.
+Si dice che la lucciola sia stata **sincronizzata** dallo stimolo se riesce a eguagliare con successo la frequenza dello stimolo.
 
-**(a) (1 segno)** Definendo due quantità senza dimensioni $\tau$ (tempo senza dimensioni) e $\mu$, costruire un'equazione differenziale *single* per una funzione $\phi$ che descriva la dinamica di sincronizzazione data dal modello di cui sopra.
+**(a) (1 punto)** Definendo due grandezze adimensionali $\tau$ (tempo adimensionale) e $\mu$, costruire un'unica equazione differenziale per una funzione $\phi$ che descriva la dinamica di sincronizzazione fornita dal modello sopra indicato.
 
-Qual è la quantità $\phi$? **(Insigno:** due parole)
+Qual è la quantità di $\phi$? **(Suggerimento:** due parole)
 
-**(b) (2 marchi)** Segnare i diagrammi di fase ($\phi', \phi$), dove $\phi' = d\phi/d\tau$ per i tre casi: (i) $\mu = 0$, (ii) $0 < \mu < 1$ e (iii) $\mu > 1$. Sulla parte $x$ di ciascun diagramma, disegnare una freccia a destra se $\phi' > 0$ e a sinistra se $\phi' < 0$. Quindi, dimostrare che per questi punti fissi, uno dei quali è stabile, (ii) ha un punto fisso stabile e uno instabile, mentre (iii) non ha alcun punto fisso.
+**(b) (2 punti)** Disegna gli schemi delle fasi ($\phi', \phi$), dove $\phi' = d\phi/d\tau$ per i tre casi: (i) $\mu = 0$, (ii) $0 < \mu < 1$ e (iii) $\mu > 1$. Sull'asse $x$ di ciascuno schema, traccia una freccia verso destra se $\phi' > 0$ e verso sinistra quando $\phi' < 0$. Pertanto, dimostra che, per questi punti fissi, uno dei quali è stabile, il caso (ii) presenta un punto fisso stabile e uno instabile, mentre il caso (iii) non presenta alcun punto fisso.
 
-**(c) (1 segno)** Utilizzare i risultati finora per sostenere che per $\mu = 0$ la mosca di fuoco infine lampeggia * contemporaneamente*.
+**(c) (1 punto)** Utilizzando i risultati finora ottenuti, si dimostri che, per $\mu = 0$, alla fine le lucciole lampeggeranno *simultaneamente*.
 
-**(d) (1 punto)** In senso simile alla parte (c), sostenere che per $\mu \in (0,1)$ la mosca di fuoco sarà *fase bloccata * allo stimolo. La risposta dovrebbe spiegare perché il termine "blocco di fase" è usato in questo regime e la natura del blocco di fase stesso.
+**(d) (1 punto)** Nello stesso spirito della parte (c), argomenta che, per $\mu \in (0,1)$, la lucciola sarà *phase-locked* rispetto allo stimolo. La tua risposta deve spiegare perché in questo regime si usa il termine "phase-locking" e qual è la natura dello stesso phase-locking.
 
-**(e) (1 segno)** Per $\mu > 1$, si dice che la volpe di fuoco sia * a deriva di fase * rispetto allo stimolo. Tuttavia, la deriva di fase non è uniforme. Quando è la deriva di fase, la più veloce e la più lenta in termini di fasi della volpe e dello stimolo?
+**(e) (1 punto)** Per $\mu > 1$, si dice che la lucciola sia *derivata in fase* rispetto allo stimolo. Tuttavia, la deriva di fase non è uniforme. Quando la deriva di fase è massima e quando è minima in termini delle fasi della lucciola e dello stimolo?
 
-**(f) (2 punti)** Il modello fa una previsione verificabile e specifica. Indicare che il range di intrattenimento ****, che è il range di frequenza del lampeggiamento della volpe da fuoco per il quale può essere intrattenuto, è dato da
+**(f) (2 punti)** Il modello formula previsioni specifiche e verificabili. Dimostra che l'**intervallo di sincronizzazione**, ossia l'intervallo di frequenze del lampeggiare della lucciola per cui questa può essere sincronizzata, è dato da
 
 $$\omega - A \leq \Omega \leq \omega + A.$$
 
-Il parametro $A$ è determinato tipicamente da esperimenti.
+Il parametro $A$ viene di solito determinato tramite esperimenti.
 
-**(g) (2 marchi)** Per $\mu > 1$ calcolare il periodo di deriva di fase $T$, che è il tempo necessario per il fulmine dello stimolo e della mosca di fuoco di nuovo contemporaneamente (ma non si sincronizzano mai). Pertanto, spiegare fisicamente perché questo periodo è poco definito o dovrebbe essere considerato come infinito per $\mu \in [0,1)$.
+**(g) (2 punti)** Per $\mu > 1$, calcola il periodo della deriva di fase $T$, che è il tempo necessario affinché lo stimolo e la lucciola lampeggino di nuovo simultaneamente (ma non si sincronizzano mai). Pertanto, spiega fisicamente perché questo periodo è mal definito o dovrebbe essere considerato infinito per $\mu \in [0,1)$.
 
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1udBtAGYw7bUaIajuVbxr9ivlevPWuS0v/view)
 **Topic:** [[Oscillations & Waves]], [[Mathematics]]
@@ -561,7 +550,7 @@ Il parametro $A$ è determinato tipicamente da esperimenti.
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="PLANCKS 2022 — UK&amp;Ireland Preliminary — Quesito 7" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/geometric-optics,argomento/ottica,difficolta/4,multidisciplina/multi"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="PLANCKS 2022 — UK&amp;Ireland Preliminary — Quesito 7" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/geometric-optics,argomento/ottica,difficolta/4,multidisciplina/multi,topic/mathematics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -588,21 +577,23 @@ Il parametro $A$ è determinato tipicamente da esperimenti.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Flessione della luce in un piano**
+**Deviazione della luce in un piano**
 
-> *Una delle preoccupazioni legate al movimento della stazione spaziale è che potrebbe finire in un buco nero e trasportarci in una realtà diversa che esiste soltanto in due dimensioni. Dato che le preoccupazioni aumentano, ti è stato chiesto di indagare come si comporterebbe la luce in questo mondo a due dimensioni.*
->
-> Immagina di vivere in un mondo (a due dimensioni) dove l'indice di rifrazione varia in funzione dell'altezza:
-> $$n(y) = \sqrt{1 + e^{-y/2}}$$
-> Una persona in questo mondo si trova nell'origine ($x = 0, y = 0$) e dirige un raggio luminoso verso $45^\circ$ in direzione verticale verso l'alto.
+> *Una delle preoccupazioni legate allo spostamento della stazione spaziale è che questa potrebbe finire in un buco nero e trasportarci in una realtà diversa che esiste solo in due dimensioni. Con le preoccupazioni che crescono, ti è stato affidato il compito di indagare come si comporterebbe la luce in questo mondo bidimensionale.* > > Immagina di vivere in un mondo (bidimensionale) in cui l'indice di rifrazione varia in funzione dell'altezza: > $$n(y) = \sqrt{1 + e^{-y/2}}$$ > Una persona in questo mondo si trova all'origine ($x = 0, y = 0$) e proietta verso l'alto un raggio di luce diretto verso $45^\circ$.
 
-**(a) (9 punti)** Determina l’equazione del percorso del raggio luminoso. (Suggerimento: la luce si muove sempre lungo il cammino che richiede il minor tempo.)
+**(a) (9 punti)** Determina l'equazione del percorso del raggio di luce. (Suggerimento: la luce percorre sempre il cammino che richiede il minor tempo.)
 
-**(b) (1 punto)** Traccia il percorso del raggio luminoso.
+**(b) (1 punto)** Traccia la traiettoria del raggio di luce.
+
+**Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1udBtAGYw7bUaIajuVbxr9ivlevPWuS0v/view)
+**Topic:** [[Geometric Optics]], [[Mathematics]]
+**Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Differential Equations (metodo)|Differential Equations]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** —
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="PLANCKS 2022 — UK&amp;Ireland Preliminary — Quesito 8" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/magnetism,argomento/elettromagnetismo,difficolta/4,multidisciplina/multi,object/magnetic-dipole"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="PLANCKS 2022 — UK&amp;Ireland Preliminary — Quesito 8" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/magnetism,argomento/elettromagnetismo,difficolta/4,multidisciplina/multi,object/magnetic-dipole,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -637,25 +628,21 @@ Calculate the mean force between the dipoles in the $z$ direction to leading ord
 
 <div class="qlang-split" data-lang="it"></div>
 
-Un giorno di spa magnetico
+**Una Giornata di Benessere Magnetico alla Spa**
 
-I ricercatori di Cheesecake stanno sviluppando il concetto di un motore a base di magneti super-efficienti. Per questi scopi, studiano un'interazione di dipolo-dipolo magnetico in un ambiente caldo.*
->
-> Supponiamo che $\mathbf{m}_1$ e $\mathbf{m}_2$ siano due momenti di dipole classici, separati da un vettore $\mathbf{r}$. L'energia potenziale dell'interazione dipolo-dipolo è
-> $$V(\mathbf{r}) = \frac{\mu_0}{4\pi r^3}\left[\mathbf{d}_1 \cdot \mathbf{d}_2 - 3(\mathbf{d}_1 \cdot \hat{\mathbf{r}})(\mathbf{d}_2 \cdot \hat{\mathbf{r}})\right]$$
-> dove $r = |\mathbf{r}|$ e $\hat{\mathbf{r}} = \mathbf{r}/r$.
+> *I ricercatori di Cheesecake stanno sviluppando il concetto di un motore a base magnetica super efficiente. A tal fine, studiano un'interazione magnetica tra dipoli in un ambiente caldo.* > > Si supponga che $\mathbf{m}_1$ e $\mathbf{m}_2$ siano due momenti di dipolo classici, separati da un vettore $\mathbf{r}$. L'energia potenziale derivante dall'interazione tra i dipoli è > $$V(\mathbf{r}) = \frac{\mu_0}{4\pi r^3}\left[\mathbf{d}_1 \cdot \mathbf{d}_2 - 3(\mathbf{d}_1 \cdot \hat{\mathbf{r}})(\mathbf{d}_2 \cdot \hat{\mathbf{r}})\right]$$ > dove $r = |\mathbf{r}|$ e $\hat{\mathbf{r}} = \mathbf{r}/r$.
 
-**(a) (2 punti)** Parametrizzando i vettori $\mathbf{d}_1$ e $\mathbf{d}_2$ nelle coordinate polari sferiche $(d_i, \theta_i, \phi_i)$ nel modo usuale e scegliendo un sistema di coordinate in cui $\mathbf{r}$ è nella direzione $z$, dimostrare che il potenziale può essere parametrizzato come
+**(a) (2 punti)** Parametrizzando i vettori $\mathbf{d}_1$ e $\mathbf{d}_2$ in coordinate polari sferiche $(d_i, \theta_i, \phi_i)$ nel modo consueto e scegliendo un sistema di coordinate in cui $\mathbf{r}$ è nella direzione $z$, dimostrare che il potenziale può essere parametrizzato come
 
 $$V(r) = \frac{\mu_0 d_1 d_2}{4\pi r^3}\left(\sin\theta_1 \sin\theta_2 \cos(\phi_1 - \phi_2) - 2\cos\theta_1 \cos\theta_2\right).$$
 
-**(b) (7 marchi)** Supponiamo che i dipoli siano entrambi in equilibrio termico con un bagno termico a temperatura $T$, e consideriamo il limite di temperatura elevata dove
+**(b) (7 punti)** Supponiamo che entrambi i dipoli siano in equilibrio termico con un bagno termico a temperatura $T$, e si consideri il limite di temperatura elevata in cui
 
 $$\lambda = \frac{\mu_0 d_1 d_2}{4\pi r^3 k_B T} \ll 1$$
 
-Calcolare la forza media tra i dipoli nella direzione $z$ all'ordine di conduzione in $\lambda$. Questa forza è attraente o repulsiva?
+Calcola la forza media tra i dipoli nella direzione $z$ al primo ordine in $\lambda$. Questa forza è attrattiva o repulsiva?
 
-**(c) (1 segno)** Nella stessa limitazione di cui sopra, spiegare perché la forza media nelle direzioni perpendicolari sarà zero.
+**(c) (1 punto)** Nello stesso limite di cui sopra, spiega perché la forza media nelle direzioni perpendicolari sarà nulla.
 
 **Fonte:** [Testo (PDF) — p.15](https://drive.google.com/file/d/1udBtAGYw7bUaIajuVbxr9ivlevPWuS0v/view)
 **Topic:** [[Magnetism]], [[Thermodynamics]]
@@ -665,7 +652,7 @@ Calcolare la forza media tra i dipoli nella direzione $z$ all'ordine di conduzio
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="PLANCKS 2022 — UK&amp;Ireland Preliminary — Quesito 9" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/fluid-mechanics,argomento/fluidi,difficolta/4,multidisciplina/multi,object/droplet"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="PLANCKS 2022 — UK&amp;Ireland Preliminary — Quesito 9" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/fluid-mechanics,argomento/fluidi,difficolta/4,multidisciplina/multi,object/droplet,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -716,7 +703,7 @@ In questo compito non si prevede che si conoscano espressioni esatte per la forz
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="PLANCKS 2022 — UK&amp;Ireland Preliminary — Quesito 10" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/4,multidisciplina/mono"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="PLANCKS 2022 — UK&amp;Ireland Preliminary — Quesito 10" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/4,multidisciplina/mono,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 

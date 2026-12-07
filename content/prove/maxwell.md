@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Russia · Distribuzione di Maxwell — Quesito 1" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Termodinamica"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Russia · Distribuzione di Maxwell — Quesito 1" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Termodinamica,topic/kinetic-theory"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -44,9 +44,7 @@ $$I_5 = \int_0^\infty x^5 e^{-ax^2}\,dx = \frac{1}{a^3} \quad (16)$$
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 1
-Fare gli integrali di cui alla sezione 2.
-Da ora in poi, puoi usare le seguenti integrali:
+Problema 1 Calcola gli integrali forniti nella Sezione 2. D'ora in poi, puoi utilizzare i seguenti integrali:
 
 $$I_0 = \int_0^\infty e^{-ax^2}\,dx = \frac{1}{2}\sqrt{\frac{\pi}{a}} \quad (11)$$
 
@@ -68,7 +66,7 @@ $$I_5 = \int_0^\infty x^5 e^{-ax^2}\,dx = \frac{1}{a^3} \quad (16)$$
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Russia · Distribuzione di Maxwell — Quesito 2" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Termodinamica,object/gas"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Russia · Distribuzione di Maxwell — Quesito 2" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Termodinamica,object/gas,topic/kinetic-theory"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -103,7 +101,7 @@ $$\langle v\rangle \left\langle \frac{1}{v}\right\rangle = \frac{4}{\pi}$$
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Russia · Distribuzione di Maxwell — Quesito 3" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Termodinamica,object/gas"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Russia · Distribuzione di Maxwell — Quesito 3" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Termodinamica,object/gas,topic/kinetic-theory"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -140,7 +138,7 @@ Trova le costanti $a$ e $b$.
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Russia · Distribuzione di Maxwell — Quesito 4" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Termodinamica,object/gas"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Russia · Distribuzione di Maxwell — Quesito 4" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Termodinamica,object/gas,topic/kinetic-theory,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -185,7 +183,7 @@ Poi trovare le costanti $a$, $b$ e $c$.
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Russia · Distribuzione di Maxwell — Quesito 5" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Termodinamica,object/gas,object/tank-container"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Russia · Distribuzione di Maxwell — Quesito 5" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Termodinamica,object/gas,object/tank-container,topic/kinetic-theory,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -200,7 +198,7 @@ Hint: First try a simplified problem then try to generalize your result.
 **Topic:** [[Kinetic Theory]], [[Thermodynamics]]
 **Metodi:** [[Statistical Averaging (metodo)|Statistical Averaging]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1FtoyvpwS8oCQJa2aWxiNL2hRYY5XyMke/view)
 
 
@@ -215,12 +213,12 @@ Suggerimento: prima prova un problema semplificato e poi prova a generalizzare i
 **Topic:** [[Kinetic Theory]], [[Thermodynamics]]
 **Metodi:** [[Statistical Averaging (metodo)|Statistical Averaging]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1FtoyvpwS8oCQJa2aWxiNL2hRYY5XyMke/view)
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Russia · Distribuzione di Maxwell — Quesito 6" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Termodinamica,object/gas"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Russia · Distribuzione di Maxwell — Quesito 6" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Termodinamica,object/gas,topic/kinetic-theory,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -249,10 +247,11 @@ e temperatura $T$.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1FtoyvpwS8oCQJa2aWxiNL2hRYY5XyMke/view)
+**Risposta:** **nkT** · *risposta dedotta, non ufficiale*
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Russia · Distribuzione di Maxwell — Quesito 7" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Termodinamica,object/gas,object/tank-container"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="Russia · Distribuzione di Maxwell — Quesito 7" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Termodinamica,object/gas,object/tank-container,topic/kinetic-theory,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -272,33 +271,29 @@ Assume that none of the atoms flow back.
 **Topic:** [[Kinetic Theory]], [[Thermodynamics]]
 **Metodi:** [[Statistical Averaging (metodo)|Statistical Averaging]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Conservation of Energy (metodo)|Conservation of Energy]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1FtoyvpwS8oCQJa2aWxiNL2hRYY5XyMke/view)
 **Risposta:** **4/3** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 7
-Un gas monoatomo ideale sta perdendo dal recipiente termicamente isolato nel vuoto attraverso
-Un piccolo buco, molto più piccolo del percorso medio libero del gas. Supponendo la teoria di Maxwell
-distribuzione della velocità per gli atomi, calcolare il parametro $\gamma$, che è definito come il
-rapporto tra l'energia cinetica media delle molecole di gas al di fuori del recipiente e la media
-energia oh il gas all'interno della nave:
+Problema 7 Un gas monoatomico ideale fuoriesce da un recipiente termicamente isolato nel vuoto attraverso un foro minuscolo, molto più piccolo del libero cammino medio del gas. Supponendo che gli atomi seguano la distribuzione delle velocità di Maxwell, calcolare il parametro $\gamma$, definito come il rapporto tra l'energia cinetica media delle molecole di gas all'esterno del recipiente e l'energia media del gas all'interno del recipiente:
 
 $$\gamma = \frac{\langle E_\text{outside}\rangle}{\langle E_\text{inside}\rangle}$$
 
-Supponiamo che nessuno degli atomi torni indietro.
+Si assuma che nessuno degli atomi rifluisca.
 
 **Topic:** [[Kinetic Theory]], [[Thermodynamics]]
 **Metodi:** [[Statistical Averaging (metodo)|Statistical Averaging]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Conservation of Energy (metodo)|Conservation of Energy]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1FtoyvpwS8oCQJa2aWxiNL2hRYY5XyMke/view)
+**Risposta:** **4/3** · *risposta dedotta, non ufficiale*
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="Russia · Distribuzione di Maxwell — Quesito 8" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Termodinamica,object/gas,object/particle-beam,object/tank-container"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="Russia · Distribuzione di Maxwell — Quesito 8" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Termodinamica,object/gas,object/particle-beam,object/tank-container,topic/kinetic-theory,topic/thermodynamics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -512,53 +507,34 @@ For the solution of OPhO problem 7 check this Aops forum
 **Topic:** [[Kinetic Theory]], [[Thermodynamics]], [[Conservation of Energy]]
 **Metodi:** [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]], [[Conservation Laws (metodo)|Conservation Laws]], [[Ideal Gas Law (metodo)|Ideal Gas Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Gas (object)|Gas]], [[Particle Beam (object)|Particle Beam]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Particle Beam (object)|Particle Beam]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1FtoyvpwS8oCQJa2aWxiNL2hRYY5XyMke/view)
 **Risposta:** **μv_0^2/(4R)** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 8
-Un recipiente termicamente isolato con pareti sottili ha un piccolo foro su uno dei suoi lati. Questo
-recipiente era inizialmente vuoto, sotto vuoto. Un sottile fascio di molecole che si muovono con uguale
-velocità $v_0$ è diretto verso il foro del recipiente in una direzione perpendicolare alla superficie
-del foro. (Le frecce indicano le molecole di gas.)
-$v_0$
-Determina la temperatura del gas $T$ all'interno del recipiente dopo un lungo periodo di tempo.
-La massa molare del gas è $\mu$.
+Problema 8 Un recipiente termicamente isolato, con pareti sottili, presenta un piccolo foro su uno dei suoi lati. Inizialmente il recipiente era vuoto e in condizioni di vuoto. Un sottile fascio di molecole che si muovono tutte con la stessa velocità $v_0$ viene indirizzato verso il foro del recipiente in una direzione perpendicolare alla superficie del foro. (Le frecce indicano le molecole di gas.) $v_0$ Determinare la temperatura del gas $T$ all'interno del recipiente dopo un lungo intervallo di tempo. La massa molare del gas è $\mu$.
 
-3.4
-Problemi più difficili
-Prova questi problemi:
-• 2020 OPhO Invitational Round Problem 7
-• 2002 APhO Problem 3
-• 2015 APhO Problem 2(b)
-• 2019 APhO Problem 2B
+3.4 Problemi più difficili Prova questi problemi: • Problema 7 del Turno Invitationale dell'OPhO 2020 • Problema 3 dell'APhO 2002 • Problema 2(b) dell'APhO 2015 • Problema 2B dell'APhO 2019
 
-Soluzioni
-Soluzione 1
-1. Quindi il primo integrale è l'equazione 6. Per farlo dobbiamo semplicemente sostituire $u^2 = \dfrac{\alpha v^2}{2}$
-e $du = dv\sqrt{\dfrac{\alpha}{2}}$. Quindi l'integrale diventa
+Soluzioni Soluzione 1 1. Quindi il primo integrale è l'equazione 6. Per farlo, dobbiamo semplicemente sostituire $u^2 = \dfrac{\alpha v^2}{2}$ e $du = dv\sqrt{\dfrac{\alpha}{2}}$. Quindi l'integrale diventa
 
 $$C\sqrt{\frac{2}{\alpha}}\int_{-\infty}^{\infty} e^{-u^2}\,du = 1.$$
 
-E questo è l'integrale gaussiano che è uguale a $\sqrt{\pi}$. Quindi la costante è
+E questa è l'integrale gaussiano, che è uguale a $\sqrt{\pi}$. Quindi la costante è
 
 $$\sqrt{\frac{\alpha}{2\pi}}$$
 
-2. Il secondo integrale è l'equazione 9.
+2. La seconda integrale è l'equazione 9.
 
 $$\langle v^2\rangle = \sqrt{\frac{\alpha}{2\pi}}\int_{-\infty}^{\infty} v_x^2 \exp\left(-\frac{\alpha v_x^2}{2}\right) dv_x$$
 
-Questo si può fare usando l'integrazione per parti. Quindi vogliamo derivare $v_x$ e
-integrare l'altra parte
+Questo può essere fattibile usando l'integrazione per parti. Quindi vogliamo derivare $v_x$ e integrare l'altra parte.
 
 $$
 \begin{array}{ccc}
- & D & I \\
-+ & v_x & v_x e^{-\frac{\alpha v_x^2}{2}} \\
-- & 1 & -\frac{1}{\alpha} e^{-\frac{\alpha v_x^2}{2}}
+& D & I \\ + & v_x & v_x e^{-\frac{\alpha v_x^2}{2}} \\ - & 1 & -\frac{1}{\alpha} e^{-\frac{\alpha v_x^2}{2}}
 \end{array}
 $$
 
@@ -566,145 +542,120 @@ Quindi l'integrale diventa
 
 $$-\frac{v_x}{2\alpha} e^{-\frac{\alpha v_x^2}{2}}\Bigg|_{-\infty}^{\infty} + \frac{1}{2\alpha}\int_{-\infty}^{\infty} e^{-\frac{\alpha v_x^2}{2}}\,dv_x$$
 
-Il primo termine si annulla a causa dell'esponenziale. Il secondo termine è lo stesso dell'integrale 1. Quindi,
-complessivamente, eseguendo gli stessi passaggi otteniamo
+Il primo termine scompare a causa dell'esponenziale. Il secondo termine è uguale all'integrale 1. Quindi, ripetendo gli stessi passaggi, otteniamo
 
 $$\langle v_x^2\rangle = \sqrt{\frac{\alpha}{2\pi}}\sqrt{\frac{2\pi}{\alpha^3}} = \frac{1}{\alpha}$$
 
-3. Il terzo integrale è l'equazione 10. Possiamo usare lo stesso metodo per questo, ma questa volta
-deriveremo $v^2$. Quindi
+3. Il terzo integrale è l'equazione 10. Possiamo usare lo stesso metodo per questo, ma questa volta noi
+sarà un diverso $v^2$. Quindi
 
 $$
 \begin{array}{ccc}
- & D & I \\
-+ & v^2 & v\exp\left(-\frac{mv^2}{2kT}\right) \\
-- & 2v & -\frac{kT}{m}\exp\left(-\frac{mv^2}{2kT}\right)
+& D & I \\ + & v^2 & v\exp\left(-\frac{mv^2}{2kT}\right) \\ - & 2v & -\frac{kT}{m}\exp\left(-\frac{mv^2}{2kT}\right)
 \end{array}
 $$
 
-Come nell'integrale due, il primo termine si annulla a causa dell'esponenziale e ci resta
+Lo stesso dell'integrale: il primo termine scompare a causa dell'esponenziale e ci rimane
 
 $$\int_0^\infty \frac{kT}{m}\,2v\exp\left(-\frac{mv^2}{kT}\right) dv$$
 
-Quindi se sostituiamo $u = \dfrac{mv^2}{kT}$ otteniamo
+Quindi, se sostituiamo $u = \dfrac{mv^2}{kT}$, otteniamo
 
 $$\int_0^\infty 2\left(\frac{kT}{m}\right)^2 e^{-u}\,du = 2\left(\frac{kT}{m}\right)^2$$
 
-Complessivamente
+Complessivo
 
 $$\langle v\rangle = 4\pi\left(\frac{m}{2\pi kT}\right)^{3/2} \cdot 2\left(\frac{kT}{m}\right)^2 = \sqrt{\frac{8kT}{\pi m}}$$
 
-Soluzione 2
-Per questo problema dobbiamo semplicemente trovare $\left\langle \dfrac{1}{v}\right\rangle$
-Quindi, per definizione
+Soluzione 2 Per questo problema dobbiamo solo trovare $\left\langle \dfrac{1}{v}\right\rangle$ Quindi, per definizione
 
 $$\left\langle \frac{1}{v}\right\rangle = \int_0^\infty \frac{f(v)}{v}\,dv = 4\pi\left(\frac{m}{2\pi kT}\right)^{3/2}\int_0^\infty v\exp\left(-\frac{mv^2}{2kT}\right) dv$$
 
-usando l'integrale 12 fornito otteniamo che
+Utilizzando l'integrale 12 fornito, otteniamo che
 
 $$\left\langle \frac{1}{v}\right\rangle = 4\pi\left(\frac{m}{2\pi kT}\right)^{3/2}\frac{kT}{m} = \sqrt{\frac{2m}{\pi kT}}$$
 
 E $\langle v\rangle = \sqrt{\dfrac{8kT}{\pi m}}$ è noto, quindi se li moltiplichiamo otteniamo $\dfrac{4}{\pi}$
 
-Soluzione 3
-La distribuzione di Maxwell originale è
+Soluzione 3: la distribuzione originale di Maxwell è
 
 $$f(v)\,dv = 4\pi v^2\left(\frac{m}{2\pi kT}\right)^{3/2}\exp\left(-\frac{mv^2}{2kT}\right) dv$$
 
-Per la trasformazione dobbiamo avere
+Per la trasformazione, dobbiamo avere
 
 $$F(E)\,dE = f(v)\,dv \implies F(E)\,dE = f(v)\,\frac{dv}{dE}\,dE$$
 
-Possiamo trovarne la derivata per definizione $E = \dfrac{mv^2}{2} \implies \dfrac{dE}{dv} = mv$ Quindi $F(E)\,dE$ è
+Possiamo trovare la sua derivata per definizione $E = \dfrac{mv^2}{2} \implies \dfrac{dE}{dv} = mv$ Quindi $F(E)\,dE$ è
 
 $$F(E)\,dE = 4\pi v^2\left(\frac{m}{2\pi kT}\right)^{3/2}\exp\left(-\frac{mv^2}{2kT}\right)\left(\frac{1}{mv}\right) dE = \frac{2}{\sqrt{\pi}(kT)^{3/2}}\sqrt{E}\exp\left(-\frac{E}{kT}\right) dE$$
 
-Oppure
+O
 
 $$a = \frac{2}{\sqrt{\pi}(kT)^{3/2}} \qquad b = \frac{1}{2}$$
 
-Soluzione 4
-La nuova distribuzione della lunghezza d'onda di de Broglie deve soddisfare la condizione
+Soluzione 4: la nuova distribuzione della lunghezza d'onda di de Broglie deve soddisfare la condizione
 
 $$f(v)\,dv = -F(\lambda)\,d\lambda \implies -f(v)\,\frac{dv}{d\lambda}\,d\lambda$$
 
-Per definizione $\dfrac{d\lambda}{dv} = -\dfrac{h}{mv^2}$ Combinando le equazioni e sostituendo il parametro $v = \dfrac{h}{m\lambda}$ si ottiene
+Per definizione, $\dfrac{d\lambda}{dv} = -\dfrac{h}{mv^2}$ Combinando le equazioni e sostituendo il parametro $v = \dfrac{h}{m\lambda}$ si ottiene
 
 $$F(\lambda)\,d\lambda = \frac{2}{\sqrt{\pi}}\frac{h^3}{\lambda^4 (mkT)^{3/2}}\exp\left(-\frac{h^2}{2mkT\lambda^2}\right) d\lambda$$
 
-oppure
+o
 
 $$a = \frac{2}{\sqrt{\pi}}\frac{h^3}{(mkT)^{3/2}} \qquad b = 4 \qquad c = \frac{h^2}{2mkT}$$
 
-Soluzione 5
-Come dice il suggerimento, guardiamo prima al problema semplificato. Assumiamo che tutte le molecole
-dall'origine si muovano con velocità $v$ in forma cilindrica e in un'unica direzione $\theta$ con la normale
-alla parete
-Fase 1
-Poi, durante l'intervallo di tempo $\Delta t$, solo le molecole con altezza $v\Delta t$ possono colpire la parete. Il
-numero di molecole che possono colpire sarà
+Soluzione 5 Come dice l'indizio, diamo prima un'occhiata al problema semplificato. Supponiamo che tutte le molecole provenienti dall'origine si muovano con velocità $v$ in forma cilindrica e in un'unica direzione $\theta$, con la normale della parete, Fase 1. Poi, durante l'intervallo di tempo $\Delta t$, solo le molecole con altezza $v\Delta t$ possono impattare contro la parete. Il numero di molecole che potranno impattare sarà
 
 $$N_1 = n\Delta V = nv\Delta t\,S\cos\theta$$
 
-dove $S\cos\theta$ è l'area della sezione trasversale di quel fascio.
-Fase 2
-Ora mediamo questo con la distribuzione di Maxwell. L'intervallo della velocità è $[0;\infty]$, l'angolo
-polare $[0;2\pi]$, l'angolo azimutale è $\left[0;\dfrac{\pi}{2}\right]$. Ora
+Dove $S\cos\theta$ è l'area della sezione trasversale di quella trave. Fase 2: ora mediamo questo con la distribuzione di Maxwell. L'intervallo di velocità è $[0;\infty]$, l'angolo polare è $[0;2\pi]$, l'angolo azimutale è $\left[0;\dfrac{\pi}{2}\right]$. Ora
 
 $$N_c = \sum nSv\cos\theta\,\Delta t\left(v^2\left(\frac{m}{2\pi kT}\right)^{3/2}\exp\left(-\frac{mv^2}{2kT}\right)\sin\theta\,d\theta\,d\phi\,dv\right)$$
 
 $$= nS\Delta t\left(\frac{m}{2\pi kT}\right)^{3/2}\int_0^\infty v^3\exp\left(-\frac{mv^2}{2kT}\right) dv\int_0^{\pi/2}\cos\theta\sin\theta\,d\theta\int_0^{2\pi} d\phi$$
 
-Usando l'integrale 14 fornito
+Utilizzando l'integrale 14 fornito
 
 $$N_c = nS\Delta t\left(\frac{m}{2\pi kT}\right)^{3/2}\cdot\left(\frac{1}{2}\frac{(2kT)^2}{m^2}\right)\frac{1}{2}\cdot 2\pi$$
 
-Quindi, cancellando i termini, otteniamo una stima accurata del numero di collisioni per un gas ideale
-con temperatura $T$
+Quindi, semplificando i termini, otteniamo una stima accurata del numero di collisioni per un gas ideale con temperatura $T$, che è
 
 $$N_c = n\sqrt{\frac{kT}{2\pi m}}S\Delta t$$
 
-Soluzione 6
-Quindi possiamo considerare lo scenario nella figura 4 per il problema semplificato. Sappiamo quindi che
-la pressione sarà $P = 2mnv^2\cos^2\theta$ dalla dimostrazione del lemma 1.
-Mediamola con la distribuzione di Maxwell.
+Soluzione 6: quindi possiamo considerare lo scenario della figura 4 per il problema semplificato. Sappiamo dunque che la pressione sarà $P = 2mnv^2\cos^2\theta$, in base alla dimostrazione del lemma 1. Calcoliamone la media con la distribuzione di Maxwell.
 
 $$P = \sum 2mnv^2\cos^2\theta\cdot\left(v^2\left(\frac{m}{2\pi kT}\right)^{3/2}\exp\left(-\frac{mv^2}{2kT}\right)\sin\theta\,d\theta\,d\phi\,dv\right)$$
 
 $$= 2mn\left(\frac{m}{2\pi kT}\right)^{3/2}\int_0^\infty v^4\exp\left(-\frac{mv^2}{2kT}\right) dv\int_0^{\pi/2}\cos^2\theta\sin\theta\,d\theta\int_0^{2\pi} d\phi$$
 
-Qui possiamo usare l'integrale 15 e ottenere il risultato:
+Qui possiamo utilizzare l'integrale 15 e ottenere il risultato:
 
 $$P = 2mn\left(\frac{m}{2\pi kT}\right)^{3/2}\cdot\left(\frac{3\sqrt{\pi}}{8}\left(\frac{5kT}{m}\right)^{5/2}\right)\cdot\frac{1}{3}2\pi = nkT$$
 
-Soluzione 7
-L'energia cinetica media all'interno del contenitore è
+Soluzione 7: l'energia cinetica media all'interno del contenitore è
 
 $$\langle E_\text{inside}\rangle = \frac{3}{2}kT$$
 
-secondo il lemma 1, oppure puoi calcolarla con
+secondo il lemma 1 oppure puoi calcolarlo mediante
 
 $$\langle E_\text{inside}\rangle = \int_0^\infty \frac{mv^2}{2}f(v)\,dv$$
 
-Per l'esterno del recipiente possiamo calcolarla come negli altri problemi.
-Consideriamo uno scenario
-semplice in cui tutte le molecole hanno la stessa velocità e si muovono nella stessa direzione.
-In questo caso il numero di molecole che escono sarà
+Per l'esterno del recipiente, possiamo calcolarlo come negli altri problemi. Si consideri uno scenario semplice in cui tutte le molecole hanno la stessa velocità e si muovono nella stessa direzione. In questo caso, il numero di molecole che vanno all'esterno sarà
 
 $$N_\text{out} = nvS\cos\theta\,\Delta t$$
 
-Ora mediamo questa energia e questo numero di molecole con la distribuzione di Maxwell. Abbiamo
-ricavato il numero di molecole in precedenza. È
+Ora facciamo la media di questa energia e del numero di molecole con la distribuzione di Maxwell. In precedenza abbiamo ricavato il numero di molecole. Esso è
 
 $$N_\text{out} = n\sqrt{\frac{kT}{2\pi m}}S\Delta t$$
 
-Quindi, applicando un approccio simile per $E_\text{out}$
+Quindi, applico un approccio simile per $E_\text{out}$
 
 $$E_\text{out} = \sum \frac{mv^2}{2}nvS\cos\theta\,\Delta t\left(v^2\left(\frac{m}{2\pi kT}\right)^{3/2}\exp\left(-\frac{mv^2}{2kT}\right)\sin\theta\,d\theta\,d\phi\,dv\right)$$
 
 $$= \frac{mnS\Delta t}{2}\left(\frac{m}{2\pi kT}\right)^{3/2}\int_0^\infty v^5\exp\left(-\frac{mv^2}{2kT}\right) dv\int_0^{\pi/2}\cos\theta\sin\theta\,d\theta\int_0^{2\pi} d\phi$$
 
-Usando l'integrale 16 si ottiene
+Utilizzando l'integrale 16 si ottiene
 
 $$E_\text{out} = nS\Delta t\,2kT\sqrt{\frac{kT}{2\pi m}}$$
 
@@ -720,11 +671,11 @@ Il nostro risultato finale è
 
 $$\frac{\langle E_\text{outside}\rangle}{\langle E_\text{inside}\rangle} = \frac{4}{3}$$
 
-Nota
-Per la soluzione del problema 7 di OPhO consulta questo forum Aops
+Note: per la soluzione del problema 7 dell'OPhO, consultare questo forum di Aops.
 
 **Topic:** [[Kinetic Theory]], [[Thermodynamics]], [[Conservation of Energy]]
 **Metodi:** [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]], [[Conservation Laws (metodo)|Conservation Laws]], [[Ideal Gas Law (metodo)|Ideal Gas Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Gas (object)|Gas]], [[Particle Beam (object)|Particle Beam]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Particle Beam (object)|Particle Beam]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1FtoyvpwS8oCQJa2aWxiNL2hRYY5XyMke/view)
+**Risposta:** **μv_0^2/(4R)** · *risposta dedotta, non ufficiale*

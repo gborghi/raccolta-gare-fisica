@@ -5,8 +5,6 @@ concept_id: method_faraday's_law_of_induction
 tags:
   - graph/method
 ---
-<img class="concept-icon" src="../static/concept-icons/faradays-law-of-induction-metodo.svg" alt="" loading="lazy">
-
 
 
 *Method* — **290** problemi/quesiti.

@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2008 — Teorica — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/fluid-mechanics,argomento/fluidi,difficolta/5,multidisciplina/multi,object/bubble,object/tank-container"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2008 — Teorica — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/fluid-mechanics,argomento/fluidi,difficolta/5,multidisciplina/multi,object/bubble,object/tank-container,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -107,106 +107,100 @@ Consider water boiling in a flat-bottomed cylinder glass teakettle at normal atm
 **Topic:** [[Fluid Mechanics]], [[Thermodynamics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Bubble (object)|Bubble]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Bubble (object)|Bubble]], [[Tank-Container (object)|Tank/Container]]
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Ceremonia del tè e fisica delle bolle**
+**Cerimonia del tè e fisica delle bolle**
 
-La cerimonia del tè è tradizionale in Asia. Uno degli importanti passi nella preparazione del tè è l'ebollizione dell'acqua dolce quando le bolle appaiono all'interno. Le bolle sono familiari dalla vita quotidiana e occupano un ruolo importante nella fisica, chimica, medicina e tecnologia. Tuttavia, il loro comportamento è spesso sorprendente e inaspettato e, in molti casi, ancora incomprensibile.
+La cerimonia del tè è tradizionale in Asia. Uno dei passaggi importanti nella preparazione del tè è il bollore dell'acqua fresca, quando all'interno compaiono delle bolle. Le bolle sono familiari nella vita quotidiana e svolgono un ruolo importante in fisica, chimica, medicina e tecnologia. Tuttavia, il loro comportamento è spesso sorprendente e inaspettato e, in molti casi, non è ancora compreso.
 
-A temperatura ambiente l'acqua pura è satura di gas. Con l'aumento della temperatura, l'eccesso di pressione del gas sciolto $P_{gb}$ aumenta, l'aria sciolta viene liberata e le bolle d'aria ( **ABs**) appaiono al fondo e alle pareti della cella di teacotta (Fig. 2). Per l'acqua pura la umidità è sufficiente e un AB rappresenta una sfera troncata con raggio $R_{ab}$ e con base non umida con raggio $r_{ab} << R_{ab}$. Al caldo più elevato, le AB si espandono e raggiungendo determinate dimensioni possono distaccarsi dal fondo (Fig. 3), che si estende fino alla superficie dell'acqua e si scoppe lì. Le bolle di vapore ( **VBs**) si presentano quando la temperatura dell' acqua in fondo raggiunge il valore critico $T_{cr}^b = T_{cr0}^b = 100\,^{\circ}C$ al quale la pressione del vapore saturo supera la pressione esterna. La produzione di vapore aumenta dieci volte, i VB si espandono e si staccano dal basso. Il VB può essere considerato costituito solo da vapore. Se l'acqua viene riscaldata abbastanza, la rivolta VB continua a gonfiarsi, raggiunge la superficie e esplode. Altrimenti, l'acqua non si riscalderà abbastanza negli strati superiori e uscirà da un forte gradiente di temperatura verticale. Per raggiungere livelli relativamente freddi di acqua, il VB crolla nel volume dell'acqua (Fig. 4). Ciò provoca la degasione indotta - forti oscillazioni e una notevole quantità di aria dissoluta viene rilasciata sotto forma di bolle d'aria microscopiche ( **MAB**). Questo può generare vibrazioni a ultrasuoni.
+A temperatura ambiente, l'acqua pura è satura di gas. Con l'aumentare della temperatura, la pressione in eccesso del gas disciolto $P_{gb}$ aumenta, l'aria disciolta viene liberata e bolle d'aria (**ABs**) compaiono sul fondo e sulle pareti del bollitore (Fig. 2). Per l'acqua pura, la bagnabilità è sufficiente e un'AB rappresenta una sfera troncata con raggio $R_{ab}$ e con base non bagnata di raggio $r_{ab} << R_{ab}$. Con ulteriore riscaldamento, le ABs si espandono e, raggiungendo determinate dimensioni, possono staccarsi dal fondo (Fig. 3), risalire fino alla superficie dell'acqua e scoppiare lì. Le bolle di vapore (**VBs**) compaiono quando la temperatura dell'acqua sul fondo raggiunge il valore critico $T_{cr}^b = T_{cr0}^b = 100\,^{\circ}C$, al quale la pressione del vapore saturo supera la pressione esterna. La produzione di vapore aumenta di dieci volte, le VBs si espandono e si staccano dal fondo. Si può considerare che una VB sia costituita esclusivamente da vapore. Se l'acqua viene riscaldata sufficientemente, le VB in risalita continuano a gonfiarsi, raggiungono la superficie e scoppiano. Altrimenti, nelle strati superiori l'acqua non viene riscaldata a sufficienza e sussiste un forte gradiente di temperatura verticale. Raggiungendo gli strati relativamente freddi dell'acqua, le VB collassano all'interno del volume d'acqua (Fig. 4). Ciò provoca la degassazione indotta: si generano forti oscillazioni e una quantità considerevole di aria disciolta viene rilasciata sotto forma di bolle d'aria microscopiche (**MAB**). Ciò può generare vibrazioni ultrasoniche.
 
-Le principali fasi dell'evoluzione delle bolle durante il processo di ebollizione sono:
-- l'aspetto e la crescita di AB al fondo e alle pareti, la loro trasmutazione in VB;
-- il distacco e la rivolta del VB, la loro scomparsa nel volume dell'acqua o sulla superficie;
-- l'apparenza di MAB nel volume dell'acqua e la loro ripresa in superficie.
+Le fasi principali dell'evoluzione delle bolle durante il processo di ebollizione sono: - la comparsa e la crescita delle AB sul fondo e sulle pareti, la loro trasformazione in VB; - il distacco e la risalita delle VB, la loro scomparsa nel volume d'acqua o in superficie; - la comparsa delle MAB nel volume d'acqua e la loro risalita verso la superficie.
 
-Questa descrizione teorica è in buona accordo con gli esperimenti moderni. In particolare, è stato eseguito un interessante esperimento di analisi del rumore (**NAE**, Ural State University, Ekaterinburg) per l'acqua bollente. I microfoni altamente sensibili collegati ad amplificatori a banda larga e collegati a una cella elettrica hanno rilevato tre origini principali di rumore:
+Questa descrizione teorica è in buon accordo con gli esperimenti moderni. In particolare, è stato condotto un interessante esperimento di analisi del rumore (**NAE**, Università Statale degli Urali, Ekaterinburg) relativo all'acqua in ebollizione. Microfoni altamente sensibili collegati ad amplificatori a banda larga e applicati a una teiera elettrica hanno rilevato tre fonti principali di rumore:
 
-1. Distaccamenti di AB dal fondo prima di bollire (generizzare oscillazioni a $\nu_1 \sim 100$ Hz);
-2. I VB si riversano nel volume dell'acqua (generizzano oscillazioni con $\nu_2 \sim 1$ kHz);
-3. Le apparizioni di MAB sotto la superficie dell'acqua (generizzano oscillazioni da $\nu_3 \sim 35$ kHz a 60 kHz).
+1. I distaccamenti ABs dal fondo prima dell'ebollizione (generano oscillazioni con $\nu_1 \sim 100$ Hz);
+2. I VB collassano nel volume d'acqua (generano oscillazioni con $\nu_2 \sim 1$ kHz);
+3. Le comparsa del MAB sotto la superficie dell'acqua (generano oscillazioni con $\nu_3 \sim 35$ kHz fino a 60 kHz).
 
-### Indizi
+### Suggerimenti
 
-È noto che una piccola bolla si alza lungo un percorso rettilineare e si osserva un flusso laminare - l'acqua scorre facilmente e stratificatamente (vedere figura 1). Quindi, la formula di Stokes descrive la forza di dissipazione per una particella che si muove a bassa velocità $v_{slow}$:
-$$ F_d = 6\pi\eta_w R_b v_{slow} $$
+**1)** È ben noto che una piccola bolla sale lungo una traiettoria rettilinea e si osserva un flusso laminare: l'acqua scorre agevolmente e a strati (vedi Fig.1). Inoltre, la formula di Stokes descrive la forza dissipativa per una particella che si muove con una velocità lenta $v_{slow}$: $$ F_d = 6\pi\eta_w R_b v_{slow} $$
 
-In contrasto con questa immagine, quando le bolle relativamente grandi si alzano alla superficie, disturbano l'acqua circostante; dietro si trovano buche di cavitazione e si osserva il flusso turbolento (vedi Figura 1). In questo caso una parte dell'energia cinetica di una bolla di sollevamento si trasferisce nel lavoro di dissipazione.
+A differenza di questa immagine, quando bolle relativamente grandi risalgono in superficie, queste perturbano l'acqua circostante; dietro di esse compaiono cavità di cavitazione e si osserva un flusso turbolento (vedi Fig. 1). In questo caso, una parte dell'energia cinetica di una bolla in risalita si trasforma in lavoro dissipativo.
 
 <!--fig:start-->
 ![[APhO_2008_theory_Q1_p2_f1.png]]
-*Fig. 1. Tipo di flusso laminare e turbolento per le bolle d'aria in aumento nell'acqua.*
+*Fig. 1. Tipi di flusso laminare e turbolento per le bolle d'aria che salgono nell'acqua.*
 <!--fig:end-->
 
-Quando la superficie del liquido ha una forma convexa (concava) appare una forza di tensione superficiale dovuta all'interazione molecolare vicino al bordo. Questa pressione può quindi essere data con la formula
-$$ \Delta P = \frac{2\sigma}{R} $$
-se $\sigma$ è il coefficiente di tensione superficiale (unità = N/m), la forza che arriva all'unità di lunghezza della superficie, $R$ è il raggio di curvatura della superficie.
+**2)** Quando la superficie del liquido ha una forma convessa (concava), in prossimità del bordo compare una forza di tensione superficiale dovuta all'interazione molecolare. Questa pressione può poi essere espressa dalla formula $$ \Delta P = \frac{2\sigma}{R} $$, dove $\sigma$ è il coefficiente di tensione superficiale (unità = N/m), cioè la forza per unità di lunghezza della superficie, e $R$ è il raggio di curvatura della superficie.
 
-**3)** Quando si tratta di un processo breve con durata caratteristica "$\tau$", il suo valore inverso può essere considerato come una frequenza caratteristica $\nu = \dfrac{1}{\tau}$. Utilizzare questa definizione per calcolare le frequenze del rumore.
+**3)** Quando si ha a che fare con un processo breve avente un tempo di durata caratteristico "$\tau$", il suo valore inverso può essere considerato come una frequenza caratteristica $\nu = \dfrac{1}{\tau}$. Utilizzare questa definizione per calcolare le frequenze del rumore.
 
 ### Dati utili
 
 - $P_a = 1.016 \cdot 10^5$ [Pa] - pressione atmosferica,
-- $\rho_w = 10^3$ [kg / m3] - densità dell'acqua,
-- $\rho_{vapor} = 0.017$ [kg / m3] - densità di vapore a T = 293 K; ($\zeta = 0.596$ [kg / m3] a T = 373 K)
+- $\rho_w = 10^3$ [kg / m³] - densità dell'acqua,
+- $\rho_{vapor} = 0.017$ [kg / m³] - densità del vapore a T = 293 K; ($\zeta = 0.596$ [kg / m³] a T = 373 K)
 - $P_{vapor} = 0.023 \cdot 10^5$ [Pa] - pressione di vapore a T = 293 K; ($1.016 \cdot 10^5$ [Pa] a T = 373 K)
-- $g = 9.81$ [m/s2] - accelerazione della gravità,
-- $\mu_{air} = 0.029$ [kg / mole] - peso molecolare dell'aria,
-- $R = 8.31$ [J / mole · K] - costante universale del gas,
+- $g = 9.81$ [m/s²] - accelerazione di gravità,
+- $\mu_{air} = 0.029$ [kg/mol] - peso molecolare dell'aria,
+- $R = 8.31$ [J / mole · K] - la costante universale dei gas,
 - $\sigma = 0.0725$ [N / m] - coefficiente di tensione superficiale dell'acqua,
 - $\eta_w = 0.3 \cdot 10^{-3}$ [Pa · s] - coefficiente di viscosità dell'acqua,
-- H = 10 cm  Atteggiamento dell'acqua in teakettle.
+- H = 10 cm — Livello dell'acqua nella teiera.
 
 <!--fig:start-->
 ![[APhO_2008_theory_Q1_p3_f2.png]]
-*Fig. 2. Bolle in teacettle.*
+*Fig. 2. Bolle nella teiera.*
 <!--fig:end-->
 
 <!--fig:start-->
 ![[APhO_2008_theory_Q1_p3_f3.png]]
-*Fig. 3. Bubble d'aria che si stacca dal fondo.*
+*Fig. 3. Bolla d'aria che si stacca dal fondo.*
 <!--fig:end-->
 
 <!--fig:start-->
 ![[APhO_2008_theory_Q1_p3_f4.png]]
-*Fig. 4. La bolla di vapore si sta crollando.
+*Fig. 4. Collasso di una bolla di vapore.*
 <!--fig:end-->
 
-### Domande (totalmente 10 punti)
+### Domande (totale 10 punti)
 
-Considera l'acqua che bolle in una cella di vetro a cilindro a fondo piatto a pressione atmosferica normale. Il fondo della caldaia si riscalda uniformemente e esiste un gradiente verticale di temperatura, le bolle appaiono ed evolvono (Fig.2).
+Si consideri l'acqua che bolle in una teiera di vetro cilindrica dal fondo piatto, a pressione atmosferica normale. Il fondo della teiera si riscalda in modo uniforme e esiste un gradiente di temperatura verticale; compaiono delle bolle che si evolvono (Fig. 2).
 
-**Q1.** Scrivere la condizione di pressione della crescita di un AB nel volume dell'acqua ad altezza **h** = H, quando H è il livello della superficie dell'acqua nel calciatore. Utilizzare la condizione che la pressione interna debba essere superiore a quella esterna. Scribire le disuguaglianze $2\pi r_{ab} >> P_{vapor} \pi r_{ab}^2$, [* in termini di $P_a$, $P_v$, $R_{ab}$, $\rho$, $g$, $\sigma$, h, H* (1.0 punto)
+**Q1.** Scrivi la condizione di pressione per la crescita di un AB nel volume d'acqua a quota **h** = H, quando H è il livello della superficie dell'acqua nella caldaia. Usa la condizione secondo cui la pressione interna deve essere maggiore di quella esterna. Scrivi la disuguaglianza $2\pi r_{ab} >> P_{vapor} \pi r_{ab}^2$, [*in termini di $P_a$, $P_v$, $R_{ab}$, $\rho$, $g$, $\sigma$, h, H*] (1,0 punto)
 
-**Q2.** Scrivere per un AB la condizione di umidità del distacco dal fondo della cella di teacchetto (Fig.3). Si tiene conto della relazione $r_{ab} << R_{ab}$, [* in termini di $r_{ab}$, $R_{ab}$, $\rho$, $\sigma$* (1,5 punti)
+**Q2.** Per un AB, scrivi la condizione di bagnabilità per il distacco dal fondo della teiera (Fig.3). Tieni conto della relazione $r_{ab} << R_{ab}$, [*in termini di $r_{ab}$, $R_{ab}$, $\rho$, $\sigma$*] (1,5 punti)
 
-**Q3.** Considerare un AB con raggio $R_a$ in fondo alla cucitura. Mentre l'acqua viene bollita, la bolla si satura di vapore e aumenta il suo raggio. Scrivere il rapporto $\xi \equiv m_{air} / m_{vapor}$ delle masse dell'aria e del vapore saturo all'interno della bolla a una determinata temperatura T. Calcolare il rapporto a temperatura ambiente T = 20 °C ($R_a = 0.5$ mm) e al punto di ebollizione T = 100 °C ($R_a = 1$ mm). [*in termini di $\mu_{air}$, T, $P_a$, $P_{vapor}$, $R_a$, $\rho$, $\rho_v$, $\sigma$, H* (1,5 punti)
+**Q3.** Si consideri una bolla AB con raggio $R_a$ sul fondo del bollitore. Mentre l'acqua bolle, la bolla si satura di vapore e il suo raggio aumenta. Si scriva il rapporto $\xi \equiv m_{air} / m_{vapor}$ tra le masse dell'aria e del vapore saturo all'interno della bolla a una data temperatura T. Si calcoli il rapporto a temperatura ambiente T = 20 °C ($R_a = 0.5$ mm) e al punto di ebollizione, a T = 100 °C ($R_a = 1$ mm). [*in termini di $\mu_{air}$, T, $P_a$, $P_{vapor}$, $R_a$, $\rho$, $\rho_v$, $\sigma$, H*] (1,5 punti)
 
-**Q4.** Attraverso i dati NAE e la legge di Newton, si stima il raggio di AB distaccato dal fondo e sollevato a distanza $R_{ac}$ (Fig.3). Supponiamo che la massa aggiunta (tenendo conto dello strato di acqua circostante) di AB sia la metà della bolla d'acqua analogo. (1,0 punti)
+**Q4.** Utilizzando i dati NAE e la legge di Newton, stimare il raggio dell'AB distaccatosi dal fondo e sollevatosi di una distanza $R_{ac}$ (Fig.3). Si assuma che la massa aggiuntiva (tenendo conto dello strato d'acqua circostante) dell'AB sia pari alla metà di quella di una bolla d'acqua analoga. (1,0 punto)
 
-**Q5.** Scrivi il raggio di fondazione di un AB poco prima dell'insurrezione, quando il "collo" di connessione è molto stretto (vedi figura 3). [* in termini di $R_{ab}$, $\rho$, $\sigma$ *] Calcolale utilizzando il raggio trovato in Q4. (1,5 punti)
+**Q5.** Scrivi il raggio della fondazione di una AB subito prima della sollevazione, quando il "collo" di collegamento è molto stretto (vedi Fig.3). [*in termini di $R_{ab}$, $\rho$, $\sigma$*] Calcolalo utilizzando il raggio trovato in Q4. (1,5 punti)
 
-**Q6.** Usando i dati NAE, si stima il raggio di VB in collasso (Fig.4) supponendo che la pressione radial sia di circa **3kPa** durante questo processo. 1,2 punti)
+**Q6.** Utilizzando i dati NAE, stimare il raggio del VB in collasso (Fig.4) supponendo che, durante questo processo, la pressione radiale sia pari a circa **3 kPa**. (1,2 punti)
 
-**Q7.** Usando dati precedenti per un tipico AB, usando la legge di Stokes di un flusso laminare. [*in termini di $R_{ab}$, $\rho_w$, $\eta_w$*] Estimare il tempo di sollevazione per H = 10 cm. (0,6 punti)
+**Q7.** Utilizzando i dati precedenti relativi all'AB tipico e la legge di Stokes per un flusso laminare. [*in termini di $R_{ab}$, $\rho_w$, $\eta_w$*] Stimare il tempo di risalita per H = 10 cm. (0,6 punti)
 
-**Q8.** Scrivere la velocità apparente per VB tipico utilizzando la legge di Stokes di un flusso laminare. [*in termini di $R_{ab}$, $\rho_w$, $\eta_w$*] Estimare il tempo di sollevazione per H = 10 cm. 1,2 punti)
+**Q8.** Scrivi la velocità apparente per VB tipico utilizzando la legge di Stokes per un flusso laminare. [*in termini di $R_{ab}$, $\rho_w$, $\eta_w$*] Stima il tempo di risalita per H = 10 cm. (1,2 punti)
 
-**Q9.** Scrivere la velocità media dell'altezza di VB con tipo turbolento di flusso [* in termini di $R_{ab}$, $\rho_w$, $\eta_w$*] Estimare il tempo di sollevazione per H = 10 cm. 1,2 punti)
+**Q9.** Scrivi la velocità media dell'innalzamento di VB con un tipo di flusso turbolento [*in termini di $R_{ab}$, $\rho_w$, $\eta_w$*]. Stimare il tempo di sollevamento per H = 10 cm. (1,2 punti)
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1b-hts8Wr_kM0yi2o1LW40D85Ngqmm5U3/view)
 
 **Topic:** [[Fluid Mechanics]], [[Thermodynamics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Bubble (object)|Bubble]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Bubble (object)|Bubble]], [[Tank-Container (object)|Tank/Container]]
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="APhO 2008 — Teorica — Quesito 2" data-tags="kg/prova,paese/Asia,comp/APhO,topic/electrostatics,argomento/elettromagnetismo,difficolta/5,multidisciplina/multi,object/point-charge,object/atom"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="APhO 2008 — Teorica — Quesito 2" data-tags="kg/prova,paese/Asia,comp/APhO,topic/electrostatics,argomento/elettromagnetismo,difficolta/5,multidisciplina/multi,object/point-charge,object/atom,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -275,58 +269,52 @@ Experimental data for the lattice constant $r_0$ and the dissociation energy $E_
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Cristallo ionico, potenziale di tipo Yukawa e principio di Pauli**
+Cristallo ionico, potenziale di tipo Yukawa e principio di Pauli
 
-Gli atomi di molti elementi chimici hanno una energia di ionizzazione molto bassa e perdono facilmente gli elettroni esterni. Al contrario, gli atomi di altri elementi accettano facilmente gli elettroni. Presi in un unico volume, questi ioni positivi e negativi possono combinarsi in strutture ioniche stabili. Molti solidi presentano una struttura cristallina, in cui gli atomi sono disposti in schemi periodici estremamente regolari. In un cristallo ideale la stessa unità strutturale di base si ripete attraverso lo spazio.
+Gli atomi di molti elementi chimici possiedono un'energia di ionizzazione molto bassa e perdono facilmente gli elettroni esterni. Viceversa, gli atomi di altri elementi accettano facilmente gli elettroni. Raccolti in un unico volume, questi ioni positivi e negativi possono combinarsi formando strutture ioniche stabili. Molti solidi presentano una struttura cristallina, in cui gli atomi sono disposti secondo schemi periodici estremamente regolari. In un cristallo ideale, la stessa unità strutturale di base si ripete nello spazio.
 
 <!--fig:start-->
 ![[APhO_2008_theory_Q2_p1_f1.png]]
-*Fig.1  La rete cubica centrata sul viso del cloruro di sodio (NaCl). L'intervallo della rete tra i centri atomici è costante ed è dato dal parametro $r_0$.*
+*Fig.1 — La struttura reticolare cubica a facce centrate del cloruro di sodio (NaCl). La distanza reticolare tra i centri atomici è costante e viene data dal parametro $r_0$.*
 <!--fig:end-->
 
-Il contributo principale all'energia di legame di un cristallo ionico è dato dall'energia potenziale elettrostatica degli ioni.
+Il contributo principale all'energia di legame di un cristallo ionico è fornito dall'energia potenziale elettrostatica degli ioni.
 
-L'interazione elettrica che agisce tra due cariche puntate $q_1$ e $q_2$ in posizione a distanza R è ben definita dal potenziale di Coulomb:
-$$ V_C(R) = k\,\frac{q_1 q_2}{R} $$
-dove $k = 1/4\pi\varepsilon_0 \approx 9 \cdot 10^9$ [N · m2 / C2] è la costante di Coulomb. Una forza negativa implica una forza attraente. La forza è diretta lungo la linea che unisce le due cariche. Per i cristalli NaCl entrambi i tipi di ioni hanno la carica unitaria $\pm e$ e si dovrebbe anche tenere conto di molti altri vicini che agiscono sull'ion scelto. Tenendo conto di tutti gli ioni positivi e negativi in un cristallo di dimensioni infinite si ottiene l'energia potenziale **attraente** $V_{att}(r) = \alpha \cdot V_C(r)$, dove $r$ è la distanza tra i vicini più vicini e $\alpha = 1.74756$ è la costante Madelung [*E. Madelung, fisico. Zs, 19 (1918) p542*] e utilizzato per determinare l'energia di un singolo ione in un cristallo.
+L'interazione elettrica che agisce tra due cariche puntiformi $q_1$ e $q_2$ poste a distanza R è ben definita dal potenziale di Coulomb: $$ V_C(R) = k\,\frac{q_1 q_2}{R} $$, dove $k = 1/4\pi\varepsilon_0 \approx 9 \cdot 10^9$ [N · m² / C²] è la costante di Coulomb. Una forza negativa implica una forza attrattiva. La forza è diretta lungo la retta che congiunge le due cariche. Nel caso dei cristalli di NaCl, entrambi i tipi di ioni hanno carica unitaria $\pm e$, e si dovrebbero inoltre tenere in conto molti altri vicini che agiscono sull'ione scelto. Tenendo conto di tutti gli ioni positivi e negativi in un cristallo di dimensioni infinite, si ottiene l'energia potenziale **attrattiva** $V_{att}(r) = \alpha \cdot V_C(r)$, dove $r$ è la distanza tra i vicini più prossimi e $\alpha = 1.74756$ è la costante di Madelung [*E. Madelung, Phys. Zs, 19 (1918) p542*], utilizzata per determinare l'energia di un singolo ione in un cristallo.
 
-Lungo l'energia potenziale attraente dovrebbe esserci un'energia potenziale **rifulsiva** a causa del principio di esclusione di Pauli e della sovrapposizione di conchiglie elettroniche in una rete cristallina. A differenza della parte attraente del tipo Coulomb, l'energia potenziale repulsiva è di corto raggio.
+Lungo l'energia potenziale attrattiva dovrebbe esserci un'energia potenziale **repulsiva** dovuta al principio di esclusione di Pauli e al sovrapporsi degli gusci elettronici in una struttura reticolare cristallina. A differenza della componente attrattiva di tipo coulombiano, l'energia potenziale repulsiva ha una portata molto breve.
 
-Ci sono due modelli diversi per descrivere il potenziale repulsivo.
+Esistono due modelli diversi per descrivere il potenziale repulsivo.
 
-**Modello #1.** Un'approssimazione ragionevole del potenziale repulsivo è una funzione esponenziale:
-$$ V_{rep}(r) = \lambda \cdot e^{-r/\rho}, \qquad (\lambda, \rho > 0) $$
-che descrive l'interazione di repulsione di uno di questi ioni con l'intera reticola di cristallo. Qui $\lambda$ è la forza di accoppiamento e $\rho$ rappresenta il parametro di gamma.
+**Modello n. 1.** Una approssimazione ragionevole del potenziale repulsivo è una funzione esponenziale: $$ V_{rep}(r) = \lambda \cdot e^{-r/\rho}, \qquad (\lambda, \rho > 0) $$, che descrive l'interazione repulsiva dell'ione selezionato con l'intera struttura reticolare cristallina. Qui $\lambda$ è l'intensità di accoppiamento e $\rho$ rappresenta il parametro di portata.
 
-**Modello #2.** Un'altra buona approssimazione del potenziale repulsivo è una potenza inversa
-$$ V_{rep}(r) = b/r^n, \qquad (b > 0) $$
-dove $b$ è la forza di accoppiamento e $n$ è un numero intero superiore a 1 (esponente Born). Questi parametri tengono conto della repulsione con cristalli interi.
+**Modello n. 2.** Un'altra buona approssimazione del potenziale repulsivo è una potenza inversa $$ V_{rep}(r) = b/r^n, \qquad (b > 0) $$, dove $b$ è l'intensità di accoppiamento e $n$ è un numero intero maggiore di 1 (l'esponente di Born). Questi parametri tengono conto della repulsione con i cristalli interi.
 
-Ovviamente, i parametri fisici e i potenziali del modello dipendono dal tipo di reticola di cristallo.
+Ovviamente, i parametri fisici e i potenziali del modello dipendono dal tipo di reticolo cristallino.
 
-I dati sperimentali per la costante della reticola $r_0$ e l'energia di dissociazione $E_{\infty}$ (necessaria per spezzare la reticola in ioni separati) sono riportati nella tabella 1 per alcuni cristalli ionici a temperatura e pressione normali.
+I dati sperimentali relativi alla costante reticolare $r_0$ e all'energia di dissociazione $E_{\infty}$ (necessaria per scomporre il reticolo in ioni separati) sono riportati nella Tabella 1 per alcuni cristalli ionici a temperatura e pressione normali.
 
-*Tabella 1  Proprietà dei cristalli di sale con struttura NaCl [C. Kittel, "Introduzione alla fisica dello stato solido", N.Y., Wiley (1976) p.92] (in un mole ci sono i numeri di ioni o atomi di Avogadro).*
+*Tabella 1 — Proprietà dei cristalli di sale con struttura NaCl [C. Kittel, "Introduction to Solid State Physics", N.Y., Wiley (1976), p. 92] (in un mole vi sono tante coppie di ioni o atomi quanti sono i numeri di Avogadro).*
 
-| Crystal | $r_0$ [nm] | $E_{\infty}$ [kJ / mole] |
-|---------|-----------|--------------------------|
-# NaCl # 0.282 - 764.4
-# # La vita # # 0.214 # -1014.0 #
-# # RbBr # 0.345 # -638.8 #
+| Cristallo | $r_0$ [nm] | $E_{\infty}$ [kJ / mole] |
+|-----------|-----------|--------------------------|
+| NaCl      | 0.282     | −764.4                   |
+| LiF       | 0.214     | −1014.0                  |
+| RbBr      | 0.345     | −638.8                   |
 
-### Domande (totalmente 10 punti)
+### Domande (totale 10 punti)
 
-**Q1.** Scrivi il potenziale di Coulomb $V_{cr}(r)$ per un ione situato al centro della reticola cubica nella figura. 1. Lasciate che interagisca solo con i vicini più vicini (a distanza fino a $r = \sqrt{3}r_0$) di una griglia cristallina. Trova la costante Madelung $\alpha_c$ corrispondente a questa approssimazione. (1,5 punti)
+**Q1.** Scrivi il potenziale di Coulomb $V_{cr}(r)$ per uno ione collocato al centro della rete cubica in Fig. 1. Supponi che interagisca solo con i vicini più prossimi (a distanza non superiore a $r = \sqrt{3}r_0$, inclusa) di una rete cristallina. Determina la costante di Madelung $\alpha_c$ corrispondente a questa approssimazione. (1,5 punti)
 
-**Q2.** Con il modello #1, calcolare l'energia potenziale netta per ione $V_1(r)$. Determinare la sua equazione di equilibrio per $r = r_0$ e annotare l'energia potenziale netta $V_1(r_0)$ [* in termini di $\alpha, r_0, \rho, \lambda$*. Utilizzare la costante Madelung esatta $\alpha$. (1,5 punti)
+**Q2.** Utilizzando il Modello n. 1, scrivi l'energia potenziale netta per ione $V_1(r)$. Determina la sua equazione di equilibrio per $r = r_0$ e scrivi l'energia potenziale netta $V_1(r_0)$ [*in funzione di $\alpha, r_0, \rho, \lambda$*]. Usa la costante di Madelung esatta $\alpha$. (1,5 punti)
 
-**Q3.** Attraverso dati sperimentali, calcolare il parametro di gamma $\rho$. Utilizzare $N_A = 6.022 \cdot 10^{23}$ [1 / mole]. (2,0 punti)
+**Q3.** Utilizzando i dati sperimentali, stimare il parametro di range $\rho$. Utilizzare $N_A = 6.022 \cdot 10^{23}$ [1 / mole]. (2,0 punti)
 
-**Q4.** Con il modello #2 si registra l'energia potenziale netta $V_2(r)$ per ione. Determinare la sua posizione di equilibrio $r = r_0$ e annotare l'energia potenziale netta $V_2(r_0)$. Utilizzare la costante Madelung esatta $n$. [* in termini di $\alpha, r_0, n$*] (2,0 punti)
+**Q4.** Utilizzando il Modello n. 2, scrivete l'energia potenziale netta $V_2(r)$ per ione. Determinatene la posizione di equilibrio $r = r_0$ e scrivete l'energia potenziale netta $V_2(r_0)$. Utilizzate la costante di Madelung esatta $n$. [*in termini di $\alpha, r_0, n$*] (2,0 punti)
 
-**Q5.** Attraverso dati sperimentali (da cui figura la tabella 1) si stima l' esponente Born $n$ per NaCl. Estimare le proporzioni dell'interazione di Coulomb e dell'esclusione di Pauli (parte repulsiva) nell'intera energia potenziale netta nello stato di equilibrio? (1,5 punti)
+**Q5.** Utilizzando i dati sperimentali (tratti dalla Tabella 1), stimare l'esponente di Born $n$ per il NaCl. Stimare le proporzioni dell'interazione coulombiana e di quella di esclusione di Pauli (parte repulsiva) nell'intera energia potenziale netta nello stato di equilibrio? (1,5 punti)
 
-**Q6.** L'energia di ionizzazione (requisita per estrarre un elettrone da un atomo) dell'atomo Na è +**5.14 eV**, l'affinità elettronica (requisita per ricevere un elettrone ad un atomo) dell'atomo Cl è −**3.61 eV**. Calcolare l'energia di legame totale (che contiene un atomo all'interno della griglia) per atomo nel cristallo NaCl. Il risultato sperimentale è $E_{exp} = -3.28$ [eV]. [*in termini di eV*] Utilizzare la conversione che: 1 [eV] = $1.602 \cdot 10^{-19}$ [J]. (1,5 punti)
+**Q6.** L'energia di ionizzazione (necessaria per estrarre un elettrone da un atomo) dell'atomo di Na è di +**5.14 eV**, l'affinità elettronica (necessaria per far accogliere un elettrone da un atomo) dell'atomo di Cl è di −**3.61 eV**. Stimare l'energia di legame totale (che trattiene un atomo all'interno del reticolo) per atomo nel cristallo di NaCl. Il risultato sperimentale è $E_{exp} = -3.28$ [eV]. [*in termini di eV*] Utilizzare la conversione secondo cui: 1 [eV] = $1.602 \cdot 10^{-19}$ [J]. (1.5 punti)
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1BxZ3dBOc0RrMOulbsDjt1XnmUzHiAEYh/view)
 
@@ -337,7 +325,7 @@ I dati sperimentali per la costante della reticola $r_0$ e l'energia di dissocia
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="APhO 2008 — Teorica — Quesito 3" data-tags="kg/prova,paese/Asia,comp/APhO,topic/special-relativity,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/point-charge"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="APhO 2008 — Teorica — Quesito 3" data-tags="kg/prova,paese/Asia,comp/APhO,topic/special-relativity,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/point-charge,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -426,78 +414,78 @@ Find the following quantities and express them in terms of $v, \theta$, and $t$.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Come è un oggetto superluminale?
+**Come appare un oggetto superluminale?**
 
-Un corpo può muoversi più velocemente della luce? La risposta è "No" se l'oggetto si muove nel vuoto. Ma la risposta può essere "Sì", se si tratta della velocità di fase della luce in un mezzo otticamente denso con un indice di rifrazione di $n$ ($n = c/u$, dove $u$ è la velocità della luce nel mezzo, e $c$ è la velocità della luce nel vuoto).
+Un corpo può muoversi più velocemente della velocità della luce? La risposta è "No" se l'oggetto si muove nel vuoto. Ma la risposta può essere "Sì" se si considera la velocità di fase della luce in un mezzo otticamente denso con indice di rifrazione pari a $n$ ($n = c/u$, dove $u$ è la velocità della luce nel mezzo e $c$ è la velocità della luce nel vuoto).
 
-Diciamo che un corpo è superluminale, se $u < v < c$, dove $v$ è la velocità del corpo. Uno degli esempi ben noti del corpo superluminale è una particella carica che genera radiazioni di Cherenkov.
+Diciamo che un corpo è superluminale se $u < v < c$, dove $v$ è la velocità del corpo. Uno degli esempi ben noti di corpo superluminale è una particella carica che genera radiazione Cherenkov.
 
-Durante tutto il problema si tratta di un corpo superluminario di velocità costante $v$ in un mezzo ottico senza dispersione. $u$ è la velocità della luce nel mezzo.
+Nel corso del problema, tratteremo un corpo superluminale a velocità costante $v$ in un mezzo ottico privo di dispersione. $u$ è la velocità della luce nel mezzo.
 
 Per semplicità, introduciamo una notazione $\gamma = \dfrac{1}{\sqrt{1 - (v/c)^2}}$ e un angolo $\theta$ dato da $\cos\theta = u/v$ e $\tan\theta = \sqrt{\dfrac{v^2}{u^2} - 1}$.
 
-### 1. Particelle superluminali irradianti
+### 1. Particella superluminale radiante
 
-Come mostrato nella figura 1, una particella irradiante si muove lungo l'asse $x$ con una velocità costante $v$ ($v > u$).
+Come mostrato nella Fig.1, una particella radiante si muove lungo l'asse $x$ con una velocità costante $v$ ($v > u$).
 
 Un osservatore $M$ si trova alla distanza $d$ dall'asse $x$.
 
-Scegliamo il punto più vicino all'osservatore come punto $O$, l'origine sull'asse $x$. Il tempo in cui la particella effettivamente passa sopra il punto $x = 0$ è considerato $t = 0$.
+Scegliamo il punto più vicino all'osservatore come punto $O$, l'origine sull'asse $x$. Il tempo in cui la particella passa effettivamente sopra il punto $x = 0$ è considerato $t = 0$.
 
 <!--fig:start-->
 ![[APhO_2008_theory_Q3_p1_f1.png]]
 *Figura 1*
 <!--fig:end-->
 
-**(1)** Supponiamo che la luce irradiata al momento dato $t'$ sia osservata al momento $t$. Esprimere $t$ in termini di $d, t', u$ e $v$. (1,0 punti)
+**(1)** Supponiamo che la luce irradiata all'istante dato $t'$ venga osservata all'istante $t$. Esprimi $t$ in funzione di $d, t', u$ e $v$. (1,0 punto)
 
-**(2)** Al tempo $t = t_0$, l'osservatore vede per la prima volta la particella in posizione $x'_0$. Trova la posizione apparente $x'_0$ e il tempo osservato $t_0$ per questa prima comparsa in termini di $d, v$ e $\theta$. (2,0 punti)
+**(2)** Al tempo $t = t_0$, l'osservatore vede per la prima volta la particella nella posizione $x'_0$. Determinare la posizione apparente $x'_0$ e il tempo osservato $t_0$ per questa prima apparizione in termini di $d, v$ e $\theta$. (2,0 punti)
 
-**(3)** Trova la posizione apparente delle particelle $x'$ per un dato tempo $t$. Scrivi la tua risposta in termini di $v, \theta, t$ e $t_0$. (2,0 punti)
+**(3)** Determina la posizione apparente $x'$ della particella per un qualsiasi istante dato $t$. Esprimi la risposta in termini di $v, \theta, t$ e $t_0$. (2,0 punti)
 
-**(4)** Trova la velocità apparente (s) $v'(t)$ della particella per un dato tempo $t$. Scrivi la tua risposta in termini di $v, \theta, t$ e $t_0$. (1,0 punti)
+**(4)** Determina la (le) velocità apparente(i) $v'(t)$ della particella per un qualsiasi istante dato $t$. Esprimi la risposta in termini di $v, \theta, t$ e $t_0$. (1,0 punto)
 
-**(5)** Trova la velocità apparente (s) $v'$ della prima comparsa della particella. (0,2 punti)
+**(5)** Determina la/e velocità apparente/i $v'$ della prima comparsa della particella. (0,2 punti)
 
-**(6)** Trova la velocità apparente (s) $v'$ della particella a distanze infinite dall'origine, $O$. Scrivi la tua risposta in termini di $v$ e $u$. (0,2 punti)
+**(6)** Determina la (le) velocità apparente(i) $v'$ della particella a distanze infinite dall'origine, $O$. Esprimi la risposta in termini di $v$ e $u$. (0,2 punti)
 
-**(7)** Segnare il grafico della velocità apparente $v'$ contro il tempo $t$, indicando chiaramente i valori asimptotici della velocità apparente. (1,0 punti)
+**(7)** Disegna lo schema del grafico della velocità apparente $v'$ in funzione del tempo $t$, indicando chiaramente i valori asintotici della velocità apparente. (1,0 punto)
 
-**(8)** Una velocità apparente può superare la velocità della luce nel vuoto, ovvero $v' > c$? (0,2 punti)
+**(8)** Una velocità apparente può superare la velocità della luce nel vuoto, cioè $v' > c$? (0,2 punti)
 
-### 2. Obbiettivo lineare irradiante
+### 2. Oggetto lineare irradiante
 
-Considera un oggetto lineare che irradia luce e si muove lungo l'asse $x$. La lunghezza dell'oggetto lineare è $L$ nel quadro del resto dell'oggetto.
+Si consideri un oggetto lineare che irradia luce e si muove lungo l'asse $x$. La lunghezza dell'oggetto lineare è di $L$ nel sistema di riferimento a riposo dell'oggetto.
 
 #### A. Movimento parallelo
 
-In questa sezione, supponiamo che l'oggetto lineare radiante si muova longitudinalmente lungo l'asse $x$ come mostrato nella figura 2.
+In questa sezione, si assume che l'oggetto lineare irradiante si muova longitudinalmente lungo l'asse $x$, come mostrato nella Fig. 2.
 
 <!--fig:start-->
 ![[APhO_2008_theory_Q3_p2_f2.png]]
 *Figura 2*
 <!--fig:end-->
 
-**(9)** Determinare l'intervallo temporale di apparenza completa dell'intero oggetto lineare dalla prima apparenza del suo punto di fronte. Scrivi la tua risposta in termini di $L, \gamma$ e $v$. (0,3 punti)
+**(9)** Determina l'intervallo di tempo compreso tra la prima comparsa del punto frontale dell'oggetto lineare e la comparsa completa dell'intero oggetto lineare. Esprimi la risposta in termini di $L, \gamma$ e $v$. (0,3 punti)
 
-**(10)** Determina la lunghezza apparente dell'oggetto al momento della sua completa comparsa. Scrivi la tua risposta in termini di $d, L, \theta$ e $\gamma$. (0,4 punti)
+**(10)** Determina la lunghezza o le lunghezze apparenti dell'oggetto nel momento della sua comparsa completa. Esprimi la risposta in termini di $d, L, \theta$ e $\gamma$. (0,4 punti)
 
 #### B. Movimento perpendicolare
 
-In questa sezione, supponiamo che l'oggetto lineare radiante si muova perpendicolare lungo l'asse $x$ come mostrato in Figura 3. L'osservatore deve essere situato all'origine dell'asse $x$ ($d = 0$). L'oggetto è simmetrico rispetto all'asse $x$.
+In questa sezione, si assume che l'oggetto lineare irradiante si muova perpendicolarmente lungo l'asse $x$, come mostrato nella Fig.3. Si supponga che l'osservatore si trovi all'origine dell'asse $x$ ($d = 0$). L'oggetto è simmetrico rispetto all'asse $x$.
 
 <!--fig:start-->
 ![[APhO_2008_theory_Q3_p3_f3.png]]
 *Figura 3*
 <!--fig:end-->
 
-**(11)** Mostra che per un dato tempo $t$, la forma apparente di questo oggetto è un'ellisse o parti di un'ellisse. (0,7 punti)
+**(11)** Dimostrare che, per un tempo dato $t$, la forma apparente di questo oggetto è un'ellisse o parti di un'ellisse. (0,7 punti)
 
-Trova le seguenti quantità e esprimele in termini di $v, \theta$ e $t$.
+Trova le seguenti grandezze ed esprimile in termini di $v, \theta$ e $t$.
 
-**(12)** Trova la posizione $x_c$ del centro di simmetria dell'ellisse per un dato tempo $t$ in termini di $v, \theta$ e $t$. (0,5 punti)
+**(12)** Determina la posizione $x_c$ del centro di simmetria dell'ellisse per un tempo dato $t$ in funzione di $v, \theta$ e $t$. (0,5 punti)
 
-**(13)** Determinare le lunghezze degli assi semi-maggiori e semi-minori dell'ellisse per un determinato tempo $t$ in termini di $v, \theta$ e $t$. (0,5 punti)
+**(13)** Determinare le lunghezze dei semiassi maggiore e minore dell'ellisse per un tempo dato $t$ in termini di $v, \theta$ e $t$. (0,5 punti)
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1C5ZfU7uEbq9oSWj2tSev-t7iZK8-b29W/view)
 

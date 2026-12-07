@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2006 · Fase 2 · 3ª serie — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/rod"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2006 · Fase 2 · 3ª serie — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/rod,topic/newtonian-mechanics,topic/rigid-body-statics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -37,14 +37,10 @@ impede o início do escorregamento da escada.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 01  Una scala ha $3{,}0\ \text{m}$ di lunghezza, massa $15\ \text{kg}$ e centro
-di massa $1{,}5\ \text{m}$ delle estremità. Disposto orizzontalmente sul pavimento,
-un pittore, per usarla, la solleva e la penetra sul muro formando un angolo $\alpha$ di
-$53^\circ$ con il pavimento, come mostrato. Il muro è perfettamente liscio, ma il pavimento non
-deve consentire la scorciatura della scala. In queste condizioni, calcola:
-- **A.** il valore del lavoro svolto dal pittore per posizionarlo sul muro;
-- **B.** il valore minimo per il coefficiente di attrito statico tra scala e pavimento che
-impedisce l'inizio della scogliera.
+Domanda 01 – Una scala ha una lunghezza di $3{,}0\ \text{m}$, una massa di $15\ \text{kg}$ e il centro di massa a $1{,}5\ \text{m}$ dalle estremità. Essendo disposta orizzontalmente sul pavimento, un imbianchino, per usarla, la solleva e la appoggia al muro formando con il pavimento un angolo di $\alpha$ pari a $53^\circ$, come mostrato. Il muro è perfettamente liscio, ma il pavimento non deve permettere lo scivolamento della scala. In queste condizioni, calcola:
+- **A.** o valore del lavoro svolto dal pittore per posizionarla sul muro;
+- **B.** o valore minore per il coefficiente di attrito statico tra la scala e il pavimento che
+Impedisce l'inizio dello scivolamento della scala.
 
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]], [[Conservation of Energy]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -54,14 +50,10 @@ impedisce l'inizio della scogliera.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 01  A ladder has $3{,}0\ \text{m}$ length, mass of $15\ \text{kg}$ and centre
-The mass of the extremities $1{,}5\ \text{m}$. Being horizontally laid on the floor,
-a painter, to use it, lifts it up and slopes it against the wall forming an angle $\alpha$ of
-$53^\circ$ com o chão, como mostrado. The wall is perfectly smooth but the floor is not
-must allow the ladder to slide. Under these conditions, calculate:
-- **A** the value of the work done by the painter to place it on the wall;
-- **B.** the lowest value for the static friction coefficient between the ladder and the floor which
-prevents the start of the ladder slide.
+Question 01 – A ladder has a length of $3{,}0\ \text{m}$, a mass of $15\ \text{kg}$, and its centre of mass is at $1{,}5\ \text{m}$ from the ends. When placed horizontally on the floor, a painter, in order to use it, lifts it and leans it against a wall, forming an angle of $\alpha$ $53^\circ$ with the floor, as shown. The wall is perfectly smooth, but the floor must not allow the ladder to slip. Under these conditions, calculate:
+- **A.** the value of the work done by the painter to position it on the wall;
+- **B.** or the smallest value for the coefficient of static friction between the ladder and the floor that
+Prevents the start of the ladder's sliding.
 
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]], [[Conservation of Energy]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -71,7 +63,7 @@ prevents the start of the ladder slide.
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2006 · Fase 2 · 3ª serie — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/ball,object/rope-string"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2006 · Fase 2 · 3ª serie — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/ball,object/rope-string,topic/newtonian-mechanics,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -88,45 +80,37 @@ Nestas condições, determine:
 **Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Ball (object)|Ball]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Ball (object)|Ball]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1h3Y64o79usgMxYHyzWYPxVwBcqAc9AUJ/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il dispositivo rappresentato è costituito da un asse che gira con una
-velocità angolare costante $\omega$ che ha fissato, attraverso fili uguali, flessibili
-e inestensibili, due palle di massa $1\ \text{kg}$ ciascuna. Per un determinato
-la velocità, l'angolo $\alpha$ è uguale a $37^\circ$ e il raggio di tragitto circolare è $0{,}2\ \text{m}$.
-In tali condizioni, determina:
-- **A.** il valore della forza di trazione $T$ cui è sottoposta una delle fili;
-- **B.** il valore della velocità angolare $\omega$.
+Domanda 02 - Il dispositivo rappresentato è costituito da un asse che ruota con una velocità angolare costante $\omega$, al quale sono fissate, mediante fili uguali, flessibili e inestensibili, due sfere di massa $1\ \text{kg}$ ciascuna. A una certa velocità, l'angolo $\alpha$ è uguale a $37^\circ$ e il raggio della traiettoria circolare è di $0{,}2\ \text{m}$. In queste condizioni, determina:
+- **A.** il valore della forza di trazione $T$ a cui è sottoposto uno dei fili;
+- **B.** o valore della velocità angolare $\omega$.
 
 **Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Ball (object)|Ball]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Ball (object)|Ball]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1h3Y64o79usgMxYHyzWYPxVwBcqAc9AUJ/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 02 - The device represented consists of an axis rotating with a
-a constant angular speed $\omega$ having fixed, by means of equal wires, flexible
-and non-extensed, two balls with a mass of $1\ \text{kg}$ each. For a given
-speed, angle $\alpha$ is equal to $37^\circ$ and radius of circular path $0{,}2\ \text{m}$.
-In these conditions, determine:
-- **A.** the value of the traction force $T$ to which one of the wires is subjected;
-- **B.** the value of the angular velocity $\omega$.
+Question 02 - The device shown consists of a shaft that rotates with a constant angular velocity $\omega$, to which two balls, each of mass $1\ \text{kg}$, are attached by means of identical, flexible, inextensible strings. At a given speed, the angle $\alpha$ is equal to $37^\circ$, and the radius of the circular path is $0{,}2\ \text{m}$. Under these conditions, determine:
+- **A.** the value of the tensile force $T$ to which one of the wires is subjected;
+- **B.** The value of the angular velocity $\omega$.
 
 **Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Ball (object)|Ball]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Ball (object)|Ball]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1h3Y64o79usgMxYHyzWYPxVwBcqAc9AUJ/view)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2006 · Fase 2 · 3ª serie — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/battery,object/resistor,object/galvanometer"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2006 · Fase 2 · 3ª serie — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/battery,object/resistor,object/galvanometer,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -150,14 +134,9 @@ quatro terminais de ligação separados angularmente de $\pi/2$ radianos. Calcul
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quesito 03 - La figura mostra un generatore di forza elettromotrice ideale $E$
-pari a $12\ \text{V}$, un voltometro $V$, anche ideale, e un anello di graffito che presenta
-Sezione costante e resistività non nulle, in modo che un suo
-Se il segmento corrispondente ad un arco di $\pi/2$ radiani ha una resistenza pari,
-a $10\ \Omega$. Questo anello è collegato agli altri elementi del circuito attraverso
-quattro terminali di collegamento angolari separati da $\pi/2$ radiani. Calcola:
-- **A.** il valore della resistenza equivalente tra $A$ e $B$ dell'anello di graffito;
-- **B.** il valore della tensione indicato dal voltometro.
+Domanda 03 - Nella figura sono rappresentati un generatore ideale di forza elettromotrice $E$ uguale a $12\ \text{V}$, un voltmetro $V$, anch'esso ideale, e un anello di grafite che presenta sezione costante e una resistività non nulla, in modo tale che un suo segmento corrispondente a un arco di $\pi/2$ radianti abbia una resistenza uguale a $10\ \Omega$. Tale anello è collegato agli altri elementi del circuito tramite quattro morsetti di collegamento separati angolarmente di $\pi/2$ radianti. Calcola:
+- **A.** il valore della resistenza equivalente tra $A$ e $B$ dell'anello di grafite;
+- **B.** o valore della tensione indicata dal voltmetro.
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
@@ -167,14 +146,9 @@ quattro terminali di collegamento angolari separati da $\pi/2$ radiani. Calcola:
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 03 - The figure shows an ideal electromotive force generator $E$
-equal to $12\ \text{V}$, an $V$ voltmeter, also ideal, and a graphite ring showing
-The following is a list of the types of products used in the manufacture of the product:
-segment corresponding to an arc of $\pi/2$ radians has equal strength
-a $10\ \Omega$. This ring is connected to the rest of the circuit by
-four angularly separated connection terminals of $\pi/2$ radians. Calculate:
-- **A.** the value of the resistance equivalent between $A$ and $B$ of the graphite ring;
-- **B.** the voltage value indicated by the voltmeter.
+Question 03 - The figure shows an ideal electromotive force generator $E$ equal to $12\ \text{V}$, an also ideal voltmeter $V$, and a graphite ring with a constant cross-section and non-zero resistivity, such that a segment of the ring corresponding to an arc of $\pi/2$ radians has a resistance equal to $10\ \Omega$. This ring is connected to the other elements of the circuit via four connection terminals spaced at an angular separation of $\pi/2$ radians. Calculate:
+- **A.** the value of the equivalent resistance between $A$ and $B$ of the graphite ring;
+- **B.** the value of the voltage indicated by the voltmeter.
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
@@ -184,7 +158,7 @@ four angularly separated connection terminals of $\pi/2$ radians. Calculate:
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2006 · Fase 2 · 3ª serie — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/lens"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2006 · Fase 2 · 3ª serie — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/lens,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -210,16 +184,11 @@ imagem da vela formada pela lente $L_2$.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quesito 04 - Due obiettivi convergenti $L_1$ e $L_2$ di distanza
-focali uguali rispettivamente a $8\ \text{cm}$ e $5\ \text{cm}$ sono montati
-come indicato. Ricevere raggi luminosi da una
-se la vela si trova a $10\ \text{cm}$ della lente $L_1$ e se la condizione che
-devono attraversare sequenzialmente entrambi i lenti,
-Calcola:
-a) la distanza, contata a partire da $L_1$, in cui l'immagine di
-la vela si forma attraverso il primo lente;
-b) la distanza, contata a partire da $L_2$, in cui si trova la
-immagine della vela formata dal lente $L_2$.
+Domanda 04 - Due lenti convergenti $L_1$ e $L_2$, con distanze focali rispettivamente uguali a $8\ \text{cm}$ e $5\ \text{cm}$, sono montate come indicato. Ricevendo raggi luminosi provenienti da una candela posta a $10\ \text{cm}$ dalla lente $L_1$, e imponendo la condizione che tali raggi debbano attraversare in sequenza entrambe le lenti, calcolare:
+a) a distanza, misurata a partire da $L_1$, in cui l'immagine della
+Il fascio si forma attraversando la prima lente;
+b) la distanza, misurata a partire da $L_2$, in cui si trova la
+Immagine della candela formata dalla lente $L_2$.
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Ray Tracing (metodo)|Ray Tracing]]
@@ -229,16 +198,11 @@ immagine della vela formata dal lente $L_2$.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 04 - Two converging lenses $L_1$ and $L_2$ of distances
-focais respectivamente iguais a $8\ \text{cm}$ e $5\ \text{cm}$ são montadas
-as indicated. Receiving light rays from a
-the lamp located at $10\ \text{cm}$ of the $L_1$ lens and the condition that
-They must pass through both lenses sequentially,
-calculate:
-(a) the distance, from $L_1$, at which the image of the
-the sail is formed when passing through the first lens;
-(b) the distance, from $L_2$, at which the
-image of the candle formed by the $L_2$ lens.
+Question 04 - Two converging lenses $L_1$ and $L_2$ with focal lengths equal to $8\ \text{cm}$ and $5\ \text{cm}$, respectively, are mounted as indicated. Given that light rays come from a candle located at a distance $10\ \text{cm}$ from lens $L_1$ and that the condition is imposed that the rays must pass sequentially through both lenses, calculate:
+a) the distance, measured from $L_1$, at which the image of the
+The halo forms when passing through the first lens;
+b) the distance, measured from $L_2$, at which the
+Image of the candle formed by the lens $L_2$.
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Ray Tracing (metodo)|Ray Tracing]]
@@ -248,7 +212,7 @@ image of the candle formed by the $L_2$ lens.
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2006 · Fase 2 · 3ª serie — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2006 · Fase 2 · 3ª serie — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -276,18 +240,11 @@ reservatório, com que freqüência estas ondas chegarão nesta parede?
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 05 - Con un bastone, un bambino batte
-in acqua di un serbatoio a intervalli regolari di 2
-Secondi, causando ondulazioni le cui croste sono
-separadas umas das outras em aproximadamente $40\ \text{cm}$
-e che attraversano la superficie dell'acqua fino all'estremità
-di cui si tratta, quando sono ammortizzate.
-Si chiede:
-a) quale è la velocità di diffusione dell'onda in
+Domanda 05 - Mediante un'asta, un ragazzo colpisce l'acqua di un serbatoio a intervalli regolari di 2 secondi, provocando increspature le cui creste sono distanziate l'una dall'altra di circa $40\ \text{cm}$ e che percorrono la superficie dell'acqua fino all'estremità del serbatoio, dove vengono smorzate. Si chiede:
+a) qual è la velocità di propagazione dell'onda nella
 superficie dell'acqua?
-b) se il bambino batte con il bastone allo stesso ritmo, ma
-spostandola a $5\ \text{cm/s}$ in collisione con un muro del
-Con quale frequenza queste onde arriveranno a questo muro?
+b) se il ragazzo colpisce con il bastoncino allo stesso ritmo, ma
+Muovendo-a a $5\ \text{cm/s}$ verso una parete del serbatoio, con quale frequenza queste onde raggiungeranno questa parete?
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
@@ -297,18 +254,11 @@ Con quale frequenza queste onde arriveranno a questo muro?
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 05 - With a wand, a boy strikes
-in the water of a reservoir at regular intervals of 2
-Seconds, causing ripples whose crests are
-separadas umas das outras em aproximadamente $40\ \text{cm}$
-and that they travel through the surface of the water to the end
-the reservoir when they are then amortized.
-You ask yourself:
-(a) the speed of propagation of the wave in the
-surface of the water?
-(b) if the boy is striking the stick at the same pace, but
-Moving it to $5\ \text{cm/s}$ against a wall of the
-How often will these waves reach this wall?
+Question 05 - Using a rod, a boy strikes the water in a reservoir at regular intervals of 2 seconds, creating ripples whose crests are spaced approximately $40\ \text{cm}$ apart and which travel across the water surface to the end of the reservoir, where they are damped. The question is:
+a) What is the wave propagation speed in the
+water surface?
+b) if the boy strikes with the rod at the same rhythm, but
+Moving it to $5\ \text{cm/s}$ toward a wall of the tank, how frequently will these waves reach this wall?
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
@@ -318,7 +268,7 @@ How often will these waves reach this wall?
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2006 · Fase 2 · 3ª serie — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/pipe-tube,object/ball"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2006 · Fase 2 · 3ª serie — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/pipe-tube,object/ball,topic/conservation-of-energy,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -355,35 +305,37 @@ Considerando o calor específico do chumbo como $0{,}03\ \text{cal} \cdot \text{
 **Topic:** [[Conservation of Energy]], [[Thermodynamics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Ball (object)|Ball]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1h3Y64o79usgMxYHyzWYPxVwBcqAc9AUJ/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quesito 06 - Considerando che J (joule) e cal (caloria) sono unità utilizzate per esprimere valori di energia, è possibile stabilire una relazione tra esse (tale relazione è denominata equivalente meccanico del calore). Ciò può essere fatto mediante la realizzazione di esperimenti in cui avvenga la conversione di una forma di energia usualmente espressa in joule in un'altra forma i cui valori di energia coinvolti sono abitualmente espressi in caloria.
-Usando un tubo termicamente isolante, palline di piombo, due tappi (uno forato) e un termometro, si può realizzare uno di questi esperimenti. Esso consiste nel mettere le palline di piombo nel tubo, chiudere le sue estremità, determinare la temperatura delle palline prima dell'inizio dell'esperienza (mettendo il termometro in contatto con esse attraverso il tappo forato) e invertire il tubo rapidamente e successivamente in modo che le palline di piombo cadano da un'estremità all'altra. In questo modo, facciamo sì che l'energia potenziale gravitazionale delle palline venga convertita in calore, poiché, cadendo, esse urtano l'una contro l'altra e realizzano continue collisioni anelastiche tra loro.
-Infine, dopo un determinato numero di inversioni del tubo, allo stesso modo di prima, cioè introducendo il termometro attraverso il tappo forato, si può verificare che vi è stato un piccolo aumento della temperatura del piombo.
-In un esperimento realizzato secondo quanto descritto, è stato usato un tubo che aveva una lunghezza utile interna (lunghezza del tubo meno la dimensione dei tappi) pari a $50\ \text{cm}$. Mantenendo verticale il tubo e essendovi state collocate $200\ \text{g}$ di palline di piombo, esse hanno raggiunto un'altezza di $10\ \text{cm}$ al suo interno.
-La temperatura iniziale misurata era di $20\ ^\circ\text{C}$ e, dopo aver realizzato 50 inversioni con il tubo, il termometro ha indicato $21{,}5\ ^\circ\text{C}$ per la nuova temperatura delle palline.
-Considerando il calore specifico del piombo come $0{,}03\ \text{cal} \cdot \text{g}^{-1} \cdot {}^\circ\text{C}^{-1}$ calcola, con i dati del problema,
-- **A.** in joule, l'energia dissipata dagli urti tra le palline di piombo dopo le 50 inversioni;
+Domanda 06 - Considerando che J (joule) e cal (caloria) sono unità utilizzate per esprimere valori di energia, è possibile stabilire una relazione tra esse (tale relazione è denominata equivalente meccanico del calore). Ciò può essere fatto eseguendo esperimenti in cui si verifichi la conversione di una forma di energia solitamente espressa in joule in un'altra forma i cui valori di energia coinvolti sono abitualmente espressi in caloria. Utilizzando un tubo isolante termico, delle palline di piombo, due tappi (uno forato) e un termometro, si può eseguire uno di questi esperimenti. Esso consiste nel mettere le palline di piombo nel tubo, chiudere le sue estremità, determinare la temperatura delle palline prima dell'inizio dell'esperimento (mettendo il termometro a contatto con esse attraverso il tappo forato) e capovolgere rapidamente e ripetutamente il tubo in modo che le palline di piombo cadano da un'estremità all'altra. In questo modo facciamo sì che l'energia potenziale gravitazionale delle palline venga convertita in calore, poiché, cadendo, esse si scontrano tra loro e subiscono continue collisioni anelastiche tra di loro. Infine, dopo un certo numero di capovolgimenti del tubo, allo stesso modo di prima, cioè introducendo il termometro attraverso il tappo forato, si può verificare che c'è stato un piccolo aumento della temperatura del piombo. In un esperimento condotto come descritto, si è utilizzato un tubo che aveva una lunghezza utile interna (lunghezza del tubo meno le dimensioni dei tappi) pari a $50\ \text{cm}$. Mantenendo il tubo verticale e mettendovi $200\ \text{g}$ palline di piombo, queste hanno raggiunto, all'interno del tubo, un'altezza di $10\ \text{cm}$. La temperatura iniziale misurata è stata di $20\ ^\circ\text{C}$ e, dopo aver eseguito 50 capovolgimenti del tubo, il termometro ha indicato $21{,}5\ ^\circ\text{C}$ per la nuova temperatura delle palline. Considerando il calore specifico del piombo pari a $0{,}03\ \text{cal} \cdot \text{g}^{-1} \cdot {}^\circ\text{C}^{-1}$, calcoli, con i dati del problema,
+- **A.** in joule, l'energia dissipata dalle collisioni tra le palline di piombo dopo le 50 inversioni;
 - **B.** in joule, il valore di 1 caloria (equivalente meccanico del calore).
+
+**Topic:** [[Conservation of Energy]], [[Thermodynamics]]
+**Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Ball (object)|Ball]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1h3Y64o79usgMxYHyzWYPxVwBcqAc9AUJ/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 06 - Considering that J (joule) and cal (calorie) are units used to express energy values, it is possible to establish a relationship between them (this relationship is called the mechanical equivalent of heat). This can be done by carrying out experiments in which there is conversion of one form of energy usually expressed in joules to another form whose energy values involved are habitually expressed in calories.
-Using a thermally insulating tube, lead balls, two stoppers (one with a hole) and a thermometer, one of these experiments can be carried out. It consists of placing the lead balls in the tube, closing its ends, determining the temperature of the balls before the start of the experiment (by placing the thermometer in contact with them through the holed stopper) and inverting the tube quickly and successively so that the lead balls fall from one end to the other. In this way, we cause the gravitational potential energy of the balls to be converted into heat, since, as they fall, they hit one another and undergo continuous inelastic collisions among themselves.
-Finally, after a certain number of inversions of the tube, in the same way as before, that is, by inserting the thermometer through the holed stopper, one can verify that there was a small increase in the temperature of the lead.
-In an experiment carried out as described, a tube was used that had a useful internal length (length of the tube minus the size of the stoppers) equal to $50\ \text{cm}$. Keeping the tube vertical and placing $200\ \text{g}$ of lead pellets in it, they reached a height of $10\ \text{cm}$ inside it.
-The initial temperature measured was $20\ ^\circ\text{C}$ and, after performing 50 inversions with the tube, the thermometer registered $21{,}5\ ^\circ\text{C}$ for the new temperature of the pellets.
-Considering the specific heat of lead as $0{,}03\ \text{cal} \cdot \text{g}^{-1} \cdot {}^\circ\text{C}^{-1}$ calculate, with the data of the problem,
-- **A.** in joules, the energy dissipated by the collisions between the lead pellets after the 50 inversions;
+Question 06 - Given that J (joule) and cal (calorie) are units used to express energy values, it is possible to establish a relationship between them (this relationship is called the mechanical equivalent of heat). This can be done by carrying out experiments in which one form of energy, usually expressed in joules, is converted into another form whose energy values are normally expressed in calories. Using a thermally insulating tube, lead balls, two stoppers (one perforated), and a thermometer, one can carry out one of these experiments. It consists of placing the lead balls in the tube, sealing its ends, determining the temperature of the balls before the experiment begins (by placing the thermometer in contact with them through the perforated stopper), and rapidly and repeatedly inverting the tube so that the lead balls fall from one end to the other. In this way, we cause the gravitational potential energy of the balls to be converted into heat, since, as they fall, they strike one another and undergo continuous inelastic collisions among themselves. Finally, after a certain number of inversions of the tube, in the same way as before—that is, by inserting the thermometer through the perforated stopper—it can be observed that there has been a small increase in the temperature of the lead. In an experiment carried out as described, a tube was used whose internal effective length (the length of the tube minus the size of the stoppers) was equal to $50\ \text{cm}$. With the tube kept vertical and $200\ \text{g}$ lead balls placed in it, the balls reached a height of $10\ \text{cm}$ inside the tube. The initial temperature measured was $20\ ^\circ\text{C}$, and after 50 inversions of the tube, the thermometer indicated $21{,}5\ ^\circ\text{C}$ for the new temperature of the balls. Taking the specific heat of lead as $0{,}03\ \text{cal} \cdot \text{g}^{-1} \cdot {}^\circ\text{C}^{-1}$, calculate, using the data from the problem,
+- **A.** in joules, the energy dissipated by collisions between the lead pellets after 50 inversions;
 - **B.** in joules, the value of 1 calorie (mechanical equivalent of heat).
 
+**Topic:** [[Conservation of Energy]], [[Thermodynamics]]
+**Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Ball (object)|Ball]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1h3Y64o79usgMxYHyzWYPxVwBcqAc9AUJ/view)
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2006 · Fase 2 · 3ª serie — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/resistor,object/battery"></span>
+
+<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2006 · Fase 2 · 3ª serie — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/resistor,object/battery,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -407,12 +359,7 @@ infinita entre seus terminais). Nessas condições, calcule:
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quesito 07 - Costruttori per operare a tensione $120\ \text{V}$ e
-per scaricare una potenza $60\ \text{W}$, tre lampadine, i cui filamenti
-presentano un comportamento considerato lineare (ohmico), formano il circuito
-come mostrato nella figura. Quando i terminali $A$ e $B$ si collegano a una fonte di tensione
-igual a $120\ \text{V}$, verificou-se que a lâmpada $L_3$ estava “queimada” (resistência
-infinito tra i suoi terminali). In queste condizioni, calcola:
+Domanda 07 - Costruite ciascuna per funzionare a una tensione di $120\ \text{V}$ e per dissipare una potenza di $60\ \text{W}$, tre lampadine, i cui filamenti presentano un comportamento considerato lineare (ohmico), formano il circuito mostrato nella figura. Collegando i terminali $A$ e $B$ a una sorgente di tensione pari a $120\ \text{V}$, si è constatato che la lampadina $L_3$ era “bruciata” (resistenza infinita tra i suoi terminali). In queste condizioni, calcolare:
 - **A.** l'intensità di corrente elettrica $i_1$ nella lampada $L_1$.
 - **B.** la potenza dissipata dalla lampada $L_2$.
 
@@ -424,13 +371,8 @@ infinito tra i suoi terminali). In queste condizioni, calcola:
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 07 - Each constructed to operate under a voltage of $120\ \text{V}$ and
-for discharge of a power of $60\ \text{W}$, three lamps, the filaments of which are
-have a behaviour considered linear (ohmic), form the circuit
-as shown in the figure. When the terminals $A$ and $B$ are connected to a voltage source
-If the lamp $120\ \text{V}$ was burned, the lamp $L_3$ was found to be burned (resistance to
-infinite between its terminals). Under these conditions, calculate:
-- **A** the electric current intensity $i_1$ in the bulb $L_1$.
+Question 07 - Three lamps, each designed to operate at a voltage of $120\ \text{V}$ and to dissipate a power of $60\ \text{W}$, and whose filaments exhibit behavior considered linear (ohmic), form the circuit shown in the figure. When terminals $A$ and $B$ were connected to a voltage source equal to $120\ \text{V}$, it was found that lamp $L_3$ was "burned out" (infinite resistance between its terminals). Under these conditions, calculate:
+- **A.** the electric current intensity $i_1$ in the lamp $L_1$.
 - **B.** the power dissipated by the lamp $L_2$.
 
 **Topic:** [[Circuits]]
@@ -441,7 +383,7 @@ infinite between its terminals). Under these conditions, calculate:
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2006 · Fase 2 · 3ª serie — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/spring"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2006 · Fase 2 · 3ª serie — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/spring,topic/conservation-of-energy,topic/newtonian-mechanics,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -466,15 +408,10 @@ da máxima aceleração a que o jovem fica submetido.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 08 - Un giovane di massa $100\ \text{kg}$ attaccato dalle gambe a un cavo
-Elastico, si solleva dal paracadute di un ponte (A) per praticare il bungee jump.
-La superficie del fiume si trova $70\ \text{m}$ sotto il paracadute del ponte. Il cavo
-con un'altezza non deformata pari a $40\ \text{m}$ e una costante
-di tensione di $300\ \text{N/m}$.
-- **A.** Calcola la lunghezza massima raggiunta dal cavo a rallentamento.
-- **B.** Se la massima accelerazione desiderata dai responsabili del giocattolo è
-pari a $30\ \text{m/s}^2$ (3g) verificare se questo valore è superato calcolando il valore
-di massima accelerazione a cui il giovane è sottoposto.
+Domanda 08 - Un giovane di massa $100\ \text{kg}$, fissato per le caviglie a un cavo elastico, si stacca dal parapetto di un ponte (A) per praticare il "bungee jumping". La superficie del fiume si trova $70\ \text{m}$ al di sotto del parapetto del ponte. Il cavo elastico ha una lunghezza a riposo pari a $40\ \text{m}$ e una costante elastica pari a $300\ \text{N/m}$.
+- **A.** Calcoli la lunghezza massima raggiunta dal cavo elastico.
+- **B.** Se la massima accelerazione desiderata dai responsabili del gioco è
+uguale a $30\ \text{m/s}^2$ (3g): verificare se questo valore viene superato calcolando il valore della massima accelerazione a cui il giovane è sottoposto.
 
 **Topic:** [[Conservation of Energy]], [[Newtonian Mechanics]], [[Elasticity & Materials]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Hooke's Law (metodo)|Hooke's Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -484,15 +421,10 @@ di massima accelerazione a cui il giovane è sottoposto.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 08 - A young man of $100\ \text{kg}$ mass attached by his ankles to a cable
-The first step is to use a flexible, elastic, loose bridge overhead to practice bungee jump.
-The river surface is $70\ \text{m}$ below the bridge's parapet. The cable
-a length of $40\ \text{m}$ and a constant
-elástica igual a $300\ \text{N/m}$.
-- **A.** Calculate the maximum length reached by the rope.
-- **B.** If the maximum acceleration desired by the toy controllers is
-equal to $30\ \text{m/s}^2$ (3g) check whether this value is exceeded by calculating the value
-the maximum acceleration to which the young person is subjected.
+Question 08 - A young person with a mass of $100\ \text{kg}$, with their ankles secured to an elastic cable, lets go of the railing of a bridge (A) to go bungee jumping. The surface of the river is $70\ \text{m}$ below the bridge railing. The elastic cable has an unstretched length of $40\ \text{m}$ and an elastic constant of $300\ \text{N/m}$.
+- **A.** Calculate the greatest length reached by the elastic cable.
+- **B.** If the maximum acceleration desired by those responsible for the ride is
+equal to $30\ \text{m/s}^2$ (3g); check whether this value is exceeded by calculating the value of the maximum acceleration to which the young person is subjected.
 
 **Topic:** [[Conservation of Energy]], [[Newtonian Mechanics]], [[Elasticity & Materials]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Hooke's Law (metodo)|Hooke's Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]

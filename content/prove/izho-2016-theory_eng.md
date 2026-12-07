@@ -50,17 +50,17 @@ Two spheres with the radii $r$ and $R$ ($r < R$) with the common center divide t
 
 **Problema 1 (10,0 punti)**
 
-*Competizione teorica – 15 gennaio 2016 (XII IZhO). La competizione teorica dura 4 ore; ci sono tre problemi.*
+*Gara teorica — 15 gennaio 2016 (XII IZhO). La gara teorica dura 4 ore; ci sono tre problemi.*
 
 Questo problema è composto da tre parti indipendenti.
 
 ### Problema 1A (4,0 punti)
 
-Un pianeta omogeneo di raggio $R$ non possiede atmosfera e non ruota. Una pietra viene lanciata dalla superficie del pianeta con un angolo $\alpha$ rispetto all’orizzontale con velocità $v_0$, uguale alla velocità orbitale alla superficie del pianeta. Determinare l’altezza massima raggiunta dalla pietra al di sopra della superficie del pianeta. A quale distanza dal punto di lancio, misurata lungo la superficie del pianeta, la pietra ricadrà sulla superficie?
+Un pianeta omogeneo di raggio $R$ non ha atmosfera e non ruota. Una pietra viene lanciata dalla superficie del pianeta con una velocità $v_0$, pari alla velocità orbitale alla superficie del pianeta, formando un angolo $\alpha$ con l'orizzontale. Determinare l'altezza massima raggiunta dalla pietra sopra la superficie del pianeta. A quale distanza dal punto di lancio, misurata lungo la superficie del pianeta, la pietra colpirà la superficie?
 
 ### Problema 1B (3,0 punti)
 
-Una mole di un gas ideale monatomico subisce un processo il cui grafico nelle coordinate $VT$ si trova interamente su una retta. Determinare la capacità termica del gas nel punto $A$, equidistante dai punti di intersezione della linea del processo con gli assi delle coordinate.
+Una mole di un gas ideale monatomico compie un processo il cui diagramma in coordinate $VT$ giace interamente su una retta. Determinare la capacità termica del gas nel punto $A$, equidistante dai punti di intersezione della retta del processo con gli assi coordinati.
 
 ![[IZhO-2016-Theory_eng_p2_f1.png]]
 
@@ -68,7 +68,11 @@ Una mole di un gas ideale monatomico subisce un processo il cui grafico nelle co
 
 ![[IZhO-2016-Theory_eng_p2_f2.png]]
 
-Due sfere di raggi $r$ e $R$ ($r < R$), con centro comune, dividono lo spazio in tre regioni. L’interno della sfera più piccola è carico uniformemente con una densità di carica volumetrica pari a $-\rho$, la regione compresa tra le due sfere è carica uniformemente con una densità di carica volumetrica pari a $+\rho$, mentre all’esterno della sfera più grande non vi è alcuna carica. Determinare il rapporto tra i raggi $R/r$ per cui il potenziale nel centro di simmetria del sistema è uguale al potenziale all’infinito.
+Due sfere con raggi $r$ e $R$ ($r < R$), aventi il centro in comune, dividono lo spazio in tre domini. L'interno della sfera piccola è uniformemente carico con densità di carica volumica $-\rho$, il dominio compreso tra le sfere è uniformemente carico con densità di carica volumica $+\rho$, e all'esterno della sfera più grande non c'è carica. Determinare il rapporto dei raggi $R/r$ per cui il potenziale nel centro di simmetria del sistema è uguale al potenziale all'infinito.
+
+**Topic:** [[Newtonian Mechanics]], [[Thermodynamics]], [[Electrostatics]]
+**Metodi:** [[Kepler's Laws (metodo)|Kepler's Laws]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Gauss's Law (metodo)|Gauss's Law]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 
 
 
@@ -168,84 +172,81 @@ A bottle is completely filled with water, sealed tightly with the cork and turne
 
 **Problema 2. Equilibrio in termini di energia potenziale (10,0 punti)**
 
-Uno dei principi più noti della fisica generale è che ogni sistema tende a ridurre la propria energia potenziale, e la posizione di equilibrio stabile corrisponde allo stato in cui tale valore è minimo.
+Uno dei principi ampiamente noti della fisica generale è che ogni sistema tende a ridurre la propria energia potenziale, e la posizione di equilibrio stabile corrisponde allo stato in cui tale energia assume il valore minimo.
 
-In questo problema viene studiata l’interazione tra il liquido e la superficie solida. Per descrivere questa interazione vengono introdotti i seguenti parametri:
+In questo problema si studia l'interazione tra il liquido e la superficie solida. Per descrivere tale interazione, vengono introdotti i seguenti parametri:
 
-- $\sigma_0$ è la tensione superficiale all’interfaccia tra il liquido e l’aria;
-- $\sigma_1$ è la tensione superficiale all’interfaccia tra il liquido e la sostanza solida;
-- $\sigma_2$ è la tensione superficiale all’interfaccia tra la sostanza solida e l’aria;
-- $\theta$ è l’angolo di contatto (angolo di bagnabilità).
+- $\sigma_0$ è la tensione superficiale all'interfaccia tra il liquido e l'aria;
+- $\sigma_1$ è la tensione superficiale all'interfaccia tra il liquido e il solido;
+- $\sigma_2$ è la tensione superficiale all'interfaccia tra il solido e l'aria;
+- $\theta$ è l'angolo di contatto (angolo di bagnabilità).
 
 ![[IZhO-2016-Theory_eng_p2_f3.png]]
 
-I valori $\sigma_0$, $\sigma_1$, $\sigma_2$ indicano l’energia superficiale per unità di area di contatto tra i due mezzi.
+I valori $\sigma_0$, $\sigma_1$, $\sigma_2$ indicano l'energia superficiale per unità di area di contatto tra i mezzi.
 
-In tutte le parti del problema, si usino i seguenti valori numerici relativi all’acqua:
+In tutte le parti del problema, utilizzare i seguenti valori numerici per l'acqua:
 
 - la tensione superficiale $\sigma_0 = 0{,}072\ \dfrac{\mathrm{N}}{\mathrm{m}}$;
-- l’angolo di contatto $\theta = 20^{\circ}$;
+- l'angolo di contatto $\theta = 20^{\circ}$;
 - la densità di massa $\rho = 1{,}0\cdot10^{3}\ \dfrac{\mathrm{kg}}{\mathrm{m^3}}$;
-- l’accelerazione di gravità $g = 9{,}8\ \dfrac{\mathrm{m}}{\mathrm{s^2}}$.
+- l'accelerazione di gravità $g = 9{,}8\ \dfrac{\mathrm{m}}{\mathrm{s^2}}$.
 
-### 1. Introduzione (1,0 punto)
+### 1. Introduzione (1,0 punti)
 
-**1.** [1,0 punto] Dimostrare che la variazione dell’energia superficiale all’interfaccia liquido-solido si calcola come
+**1.** [1,0 punti] Dimostra che la variazione dell'energia superficiale all'interfaccia liquido-solido si ottiene come
 
 $$\Delta U_s = -\sigma_0 \cos\theta\, \Delta S, \qquad (1)$$
 
-dove $\Delta S$ rappresenta la variazione dell’area di contatto tra il liquido e il solido.
+dove $\Delta S$ indica la variazione dell'area di contatto tra il liquido e il solido.
 
-### 2. L’acqua in un tubo cilindrico verticale (2,0 punti)
+### 2. Acqua in un tubo cilindrico verticale (2,0 punti)
 
-Il tubo aperto, con raggio interno $R = 1{,}0\ \mathrm{mm}$, viene abbassato verticalmente in modo che la sua estremità inferiore tocchi la superficie dell’acqua.
+Il tubo aperto con raggio interno $R = 1{,}0\ \mathrm{mm}$ viene abbassato verticalmente in modo che la sua estremità inferiore tocchi la superficie dell'acqua.
 
-Supponiamo che il livello dell’acqua all’interno del tubo si trovi a una certa altezza $h$, che non corrisponde necessariamente al suo valore di equilibrio.
+Sia il livello dell'acqua nel tubo a una certa altezza $h$, che non corrisponde necessariamente al suo valore di equilibrio.
 
 ![[IZhO-2016-Theory_eng_p3_f4.png]]
 
-**2.1** [0,5 punti] Trovare la formula per il cambiamento dell’energia superficiale del sistema $\Delta U_S$ che corrisponde a un piccolo aumento del livello dell’acqua $\Delta h$ nel tubo.
+**2.1** [0,5 punti] Trovare la formula per la variazione dell'energia superficiale del sistema $\Delta U_S$ che corrisponde a un ulteriore piccolo innalzamento del livello dell'acqua $\Delta h$ nel tubo.
 
-**2.2** [0,5 punti] Trovare la formula per il cambiamento dell’energia potenziale $\Delta U_G$ del liquido nel campo gravitazionale che corrisponde a un piccolo aumento del livello dell’acqua $\Delta h$ nel tubo.
+**2.2** [0,5 punti] Trova la formula per la variazione dell'energia potenziale $\Delta U_G$ del liquido nel campo gravitazionale che corrisponde a un ulteriore piccolo innalzamento del livello dell'acqua $\Delta h$ nel tubo.
 
-**2.3** [1,0 punti] Utilizzando il principio dell’energia potenziale minima, trovare la formula per l’altezza dell’acqua nel tubo $h_0$ nella posizione di equilibrio. Calcolarne il valore numerico utilizzando le quantità fornite sopra.
+**2.3** [1,0 punti] Utilizzando il principio dell'energia potenziale minima, determina la formula per l'altezza dell'acqua nel tubo $h_0$ nella posizione di equilibrio. Calcola il suo valore numerico a partire dalle grandezze fornite sopra.
 
 ### 3. Acqua in un tubo conico verticale (4,0 punti)
 
-Un lungo tubo conico viene immerso verticalmente nell’acqua in modo che la sua estremità inferiore tocchi la superficie dell’acqua. Il raggio interno della base inferiore del tubo è pari a $R = 1\ \mathrm{mm}$, mentre il raggio interno della base superiore è quasi nullo. Le pareti del tubo formano un angolo $\alpha$ rispetto alla verticale.
+Un lungo tubo conico viene abbassato verticalmente nell'acqua in modo che la sua estremità inferiore tocchi la superficie dell'acqua. Il raggio interno del tubo alla sua base inferiore è pari a $R = 1{,}0\ \mathrm{mm}$, mentre il suo raggio interno alla base superiore è prossimo a zero. Le pareti del tubo formano un angolo $\alpha$ con la verticale.
 
-**Nota:** Nella seguente analisi si ignora qualsiasi variazione dell’energia superficiale all’interfaccia tra il liquido e l’aria.
+**Note:** nel seguito, trascurare qualsiasi variazione dell'energia di superficie all'interfaccia tra il liquido e l'aria.
 
-Si supponga che il livello dell’acqua nel tubo sia a un’altezza $h$, che non corrisponde necessariamente al suo valore di equilibrio.
+Sia il livello dell'acqua nel tubo a una certa altezza $h$, che non corrisponde necessariamente al suo valore di equilibrio.
 
 ![[IZhO-2016-Theory_eng_p3_f5.png]]
 
-**3.1** [0,5 punti] Trovare la formula per il cambiamento dell’energia superficiale del sistema $\Delta U_S$ che corrisponde a un piccolo aumento del livello dell’acqua $\Delta h$ nel tubo.
+**3.1** [0,5 punti] Determina la formula per la variazione dell'energia di superficie del sistema $\Delta U_S$ che corrisponde a un ulteriore piccolo innalzamento del livello dell'acqua $\Delta h$ nel tubo.
 
-**3.2** [0,5 punti] Trovare la formula per il cambiamento dell’energia potenziale $\Delta U_G$ del liquido nel campo gravitazionale che corrisponde a un piccolo aumento del livello dell’acqua $\Delta h$ nel tubo.
+**3.2** [0,5 punti] Trova la formula per la variazione dell'energia potenziale $\Delta U_G$ del liquido nel campo gravitazionale che corrisponde a un ulteriore piccolo innalzamento del livello dell'acqua $\Delta h$ nel tubo.
 
-**3.3** [1,0 punti] Trovare l’equazione che determina l’altezza dell’acqua nel tubo in posizione di equilibrio e riscriverla in termini di $\sigma_0, \theta, \alpha$ e del valore di $h_0$ trovato in 2.3.
+**3.3** [1,0 punti] Trova l'equazione che determina l'altezza dell'acqua nel tubo in posizione di equilibrio e riscrivila in termini di $\sigma_0, \theta, \alpha$ e del valore di $h_0$ trovato in 2.3.
 
-**3.4** [1,0 punti] Si supponga che l’angolo sia $\alpha = 1{,}0\times10^{-2}\ \mathrm{rad}$. Il tubo è parzialmente riempito d’acqua fino a un certo livello $H$. Trovare la dipendenza dell’altezza massima del livello dell’acqua nel tubo in funzione di $H$.
+**3.4** [1,0 punti] Sia $\alpha = 1{,}0\times10^{-2}\ \mathrm{rad}$ un angolo. Il tubo è parzialmente riempito d'acqua fino a un certo livello $H$. Determinare la dipendenza dell'altezza massima del livello dell'acqua nel tubo in funzione di $H$.
 
-**3.5** [1,0 punti] Indicare l’intervallo di angoli $\alpha$ (con i relativi valori numerici) per cui l’acqua riempie completamente il tubo.
+**3.5** [1,0 punti] Specificare l'intervallo di angoli $\alpha$ (indicandone i valori numerici) per cui l'acqua riempie completamente il tubo.
 
-### 4. Fuoriuscita dell’acqua (3,0 punti)
+### 4. Deflusso dell'acqua (3,0 punti)
 
-Una bottiglia è completamente piena d’acqua, chiusa ermeticamente con il tappo e capovolta. Nel tappo sono praticati due fori rotondi identici di raggio $R$.
+Una bottiglia è completamente piena d'acqua, sigillata ermeticamente con il tappo di sughero e capovolta. Nel tappo di sughero vengono praticati due fori circolari identici, di raggio $R$.
 
-**4.1** [3,0 punti] A quale valore minimo del raggio dei fori l’acqua inizierà a fuoriuscire dalla bottiglia?
+**4.1** [3,0 punti] A quale valore minimo del raggio del foro l'acqua fuoriuscirà dalla bottiglia?
 
-> **Suggerimenti matematici**
-> Una superficie convessa di dimensioni abbastanza piccole può essere approssimativamente descritta dalla funzione
-> $$z = h\left(1 - \frac{r^2}{R^2}\right),$$
-> dove $R$ rappresenta il raggio del rigonfiamento e $h$ la sua altezza, con l’ipotesi che $h \ll R$.
-> L’area della parte sferica del rigonfiamento può essere calcolata come
-> $$S = \pi\left(R^2 + h^2\right),$$
-> mentre la sua energia potenziale nel campo gravitazionale è data da
-> $$U = \frac{\pi R^2 h^2}{6}\,\rho g.$$
+> **Suggerimenti matematici** > Una superficie convessa di forma sferica, piuttosto piccola, può essere descritta approssimativamente mediante una funzione > $$z = h\left(1 - \frac{r^2}{R^2}\right),$$ > dove $R$ indica il raggio della protuberanza, con $h$ che ne rappresenta l'altezza, in modo che $h \ll R$. > Poi, trascurando gli ordini superiori, l'area della parte sferica della protuberanza risulta essere > $$S = \pi\left(R^2 + h^2\right),$$ > e la sua energia potenziale nel campo gravitazionale si ricava come > $$U = \frac{\pi R^2 h^2}{6}\,\rho g.$$
 
 ![[IZhO-2016-Theory_eng_p4_f6.png]]
+
+**Topic:** [[Fluid Mechanics]], [[Thermodynamics]]
+**Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Bernoulli's Equation (metodo)|Bernoulli's Equation]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 
 
 
@@ -294,30 +295,34 @@ Let a source provide a constant voltage with a small portion of alternating volt
 
 **Problema 3. Condensatore non lineare (10,0 punti)**
 
-Il circuito elettrico contiene una sorgente di tensione $U_0$ collegata in serie con la resistenza $R = 1\,\mathrm{k\Omega}$ e un condensatore non lineare, la cui capacità dipende dalla tensione applicata ed è rappresentata graficamente nella figura sottostante.
+Il circuito elettrico contiene la sorgente di tensione $U_0$ collegata in serie con la resistenza $R = 1{,}00\ \mathrm{k\Omega}$ e il condensatore non lineare, la cui capacità dipende dalla tensione ai suoi capi ed è rappresentata graficamente nella figura sottostante.
 
-**Nota:** *Per risolvere questo problema potrebbe essere necessario utilizzare il foglio di carta quadrettato fornito sotto la figura.*
+**Note:** *per risolvere questo problema, potrebbe essere necessario utilizzare un foglio di carta quadrettata fornito sotto il grafico,*
 
 ![[IZhO-2016-Theory_eng_p5_f7.png]]
 
 <!-- Kepler: la pagina 6 del PDF è solo un foglio di carta quadrettata per i grafici; non riprodotta. -->
 
-**1.** [0,75 punti] Si assuma che $U_0 = 5\ \mathrm{V}$. Determinare la carica del condensatore che si accumula sulle sue piastre dopo un periodo di tempo sufficientemente lungo.
+**1.** [0,75 punti] Si supponga che $U_0 = 5{,}0\ \mathrm{V}$. Determinare la carica del condensatore che compare sulle sue armature dopo un intervallo di tempo sufficientemente lungo.
 
-Si supponga che al momento iniziale la carica del condensatore sia zero e che la sorgente di tensione fornisca $U_0 = 10\ \mathrm{V}$. Dal grafico si evince che la capacità del condensatore a questa tensione tende all’infinito, cioè $C(10\ \mathrm{V}) = \infty$.
+Si supponga che all'istante iniziale la carica del condensatore sia nulla e che la sorgente di tensione fornisca $U_0 = 10\ \mathrm{V}$. Dal grafico si evince che, a questa tensione, la capacità del condensatore tende all'infinito, cioè $C(10\ \mathrm{V}) = \infty$.
 
-**2.** [0,25 punti] Quanto tempo è necessario perché un condensatore venga caricato fino alla tensione di $U_0 = 10\ \mathrm{V}$?
+**2.** [0,25 punti] Quanto tempo occorre perché un condensatore venga caricato fino alla tensione $U_0 = 10\ \mathrm{V}$?
 
-**3.** [3,0 punti] Determinare il momento temporale $t$ in cui la carica del condensatore è uguale a $q = 4\ \mu\mathrm{Cl}$.
+**3.** [3,0 punti] Determina l'istante temporale $t$ in cui la carica del condensatore è uguale a $q = 4{,}0\ \mu\mathrm{Cl}$.
 
-**4.** [0,5 punti] Calcolare l’intervallo di tempo $\Delta t$ durante il quale la carica del condensatore aumenta da $q_0 = 4\ \mu\mathrm{Cl}$ a $q = 8\ \mu\mathrm{Cl}$.
+**4.** [0,5 punti] Determina l'intervallo di tempo $\Delta t$ in cui la carica del condensatore aumenta da $q_0 = 4{,}0\ \mu\mathrm{Cl}$ a $q = 8{,}0\ \mu\mathrm{Cl}$.
 
-**5.** [0,5 punti] Determinare la carica del condensatore al momento temporale $t_0 = 3\ \mathrm{ms}$.
+**5.** [0.5 punti] Determina la carica del condensatore nell'istante $t_0 = 3{,}0\ \mathrm{ms}$.
 
-Si supponga che una sorgente fornisca una tensione costante con una piccola componente di tensione alternata, tale che $U_0 = U + \delta U \sin\omega t = [5{,}000 + 0{,}100 \sin\omega t]\ \mathrm{V}$, dove $\omega = 2500\ \mathrm{rad/s}$. Dopo un periodo di tempo sufficientemente lungo, nel circuito si stabiliscono oscillazioni elettriche di tensione e corrente.
+Si faccia sì che una sorgente fornisca una tensione costante con una piccola porzione di tensione alternata tale che $U_0 = U + \delta U \sin\omega t = [5{,}000 + 0{,}100 \sin\omega t]\ \mathrm{V}$, dove $\omega = 2500\ \mathrm{rad/s}$. Dopo un intervallo di tempo sufficientemente lungo, nel circuito si instaurano oscillazioni elettriche di tensione e corrente.
 
-**6.** [0,5 punti] Qual è la differenza di fase $\varphi$ tra le oscillazioni di tensione sul condensatore e quelle sul resistore?
+**6.** [0,5 punti] Qual è la differenza di fase $\varphi$ tra le oscillazioni di tensione ai capi del condensatore e quelle ai capi della resistenza?
 
-**7.** [4,0 punti] Determinare la dipendenza della corrente elettrica nel circuito $I(t)$ in funzione del tempo.
+**7.** [4,0 punti] Determina la dipendenza della corrente elettrica nel circuito $I(t)$ in funzione del tempo.
 
-**8.** [0,5 punti] Calcolare la tensione sul condensatore $U_C(t)$ in funzione del tempo.
+**8.** [0,5 punti] Determina la tensione ai capi del condensatore $U_C(t)$ in funzione del tempo.
+
+**Topic:** [[Circuits]], [[Electrostatics]]
+**Metodi:** [[Differential Equations (metodo)|Differential Equations]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]

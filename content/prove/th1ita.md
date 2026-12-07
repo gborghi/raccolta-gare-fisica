@@ -245,3 +245,7 @@ Hint: There are at least two different ways to solve the problem:
 **p.2** — Charge near a grounded sphere
 ![[_attachments/th1ITA/th1ITA_p2_f2.png]]
 <!--fig:end-->
+**Topic:** [[Electrostatics]], [[Oscillations & Waves]], [[Conservation of Energy]]
+**Metodi:** [[Electric Potential Method (metodo)|Electric Potential Method]], [[Coulomb's Law (metodo)|Coulomb's Law]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Point Charge (object)|Point Charge]], [[Conducting Sphere (object)|Conducting Sphere]], [[Pendulum (object)|Pendulum]]

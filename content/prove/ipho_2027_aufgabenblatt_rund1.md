@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2027 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Gravitazione e Astrofisica"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2027 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Gravitazione e Astrofisica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -61,7 +61,7 @@ Hai già 30 punti. Allora, cosa stai aspettando?
 Problema 1 (10 punti)
 Sulla scala
 Tutti a bordo, approvati per il decollo, e poi è già in corso. Il diagramma mostra i valori misurati dei tre sensori di accelerazione, registrati con l'app "phyphox" durante un decollo di un aereo e successivamente smidati, come funzione di tempo. L'aereo iniziò a rotolare da un punto di sosta e lo smartphone giaceva su un sedile.
-1.a) Quale dei grafici fornisce l'accelerazione nella direzione della pista? Utilizzando i dati del diagramma, determina approssimativamente la velocità di stacco $v_r$ dell'aeromobile durante questa procedura di decollo.
+1.a) Stato quale dei grafici dà l'accelerazione nella direzione della pista. Usando i dati del diagramma, approximately determine the lift-off speed $v_r$ of the aircraft during this takeoff procedure.
 Tutto va bene! Per il fortunatamente raro caso in cui, durante il decollo di un aereo multi-motore, si verifichi un problema con un motore, una velocità di abortito $v_1$ è definita per motivi di sicurezza. Se un motore fa failli a una velocità $v \leq v_1$, il takeoff è abortito; a $v > v_1$ il takeoff è continuato nonostante il fallimento del motore.
 Il tasso di aborto $v_1$ e la lunghezza della pista devono soddisfare le seguenti condizioni:
 
@@ -71,7 +71,7 @@ ii. La lunghezza della pista deve essere sufficiente per raggiungere $v_1$ con t
 Ora considerate un aereo di massa $m$ con due motori, ognuno dei quali produce una forza di spinta $F_T$. The braking system produces a constant braking force $F_B$. Se non è possibile, la forza di frenata $F_B$ deve essere negligente.
 1.b) Per condizioni i. e ii., determinare un'espressione per la lunghezza minima richiesta di pista $s_i$ e $s_{ii}$, rispettivamente, come funzione dei parametri dati.
 Per una particolare scelta di $v_1$, la lunghezza minimale richiesta per soddisfare entrambe le condizioni diventa minima.
-1.c) Determinare questo valore di $v_1$ e la lunghezza minima della pista $s_\text{min}$ per il decollo di un Airbus A320 con i seguenti valori:
+1.c) Determine this value of $v_1$ and the minimum runway length $s_\text{min}$ for a takeoff of an Airbus A320 with the values:
 $m = 75\ \text{t}$, $F_T = 118\ \text{kN}$, $F_B = 100\ \text{kN}$ e $v_r = 75\ \text{m s}^{-1}$.
 
 **Topic:** [[Newtonian Mechanics]]
@@ -82,7 +82,7 @@ $m = 75\ \text{t}$, $F_T = 118\ \text{kN}$, $F_B = 100\ \text{kN}$ e $v_r = 75\ 
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2027 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Gravitazione e Astrofisica,object/membrane"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2027 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Gravitazione e Astrofisica,object/membrane,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -134,7 +134,7 @@ $a / \text{m s}^{-2}$
 
 Problema 2 (10 punti)
 Attraverso
-Sfruttando un pulsante di lana o una pelliccia sintetica, la sottile membrana di gomma di un pallone può essere caricata elettrostaticamente. Il pallone carico può quindi, come mostrato nella foto, aderire a un soffitto. In seguito, si consideri un pallone sferico pieno d'aria il cui guscio ha una massa di $m = 2{,}7\ \text{g}$ ed è caricato in modo omogeneo con una carica di $q = -4{,}0 \cdot 10^{-7}\ \text{C}$. Il pallone è tenuto contro il soffitto e rimane attaccato senza cadere.
+Sfruttando il pulsante di lana o una pelliccia sintetica, la membrana di gomma sottile di un pallone può essere caricata elettrostaticamente. Il pallone carico può quindi, come mostrato nella foto, aderire a un soffitto. In the following, considerate un pallone sferico pieno di aria il cui guscio ha una massa di $m = 2{,}7\ \text{g}$ e è caricato omogeneo con una carica $q = -4{,}0 \cdot 10^{-7}\ \text{C}$. Il pallone è tenuto contro il soffitto e rimane attaccato senza cadere.
 2. (a) Spiegare qualitativamente perché il pallone si attacca al soffitto.
 Per semplicità, supponiamo che il soffitto sia conduttore e sia fondato separatamente da un sottile strato isolante di superficie.
 2.b) Informati del metodo di carica dell'immagine. Usando questo metodo, schizzi e giustificare il corso delle linee di campo elettrico nella regione tra il pallone e il soffitto.
@@ -175,7 +175,7 @@ $a / \text{m s}^{-2}$
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2027 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Gravitazione e Astrofisica,object/sphere,object/photon"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2027 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Gravitazione e Astrofisica,object/sphere,object/photon,topic/geometric-optics,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -205,7 +205,7 @@ Eroe in posto
 I raggi laser possono essere usati per esercitare forze su particelle microscopiche. Il funzionamento di un pinzetto ottico, che viene utilizzato per esempio nello studio dei sistemi biologici, è basato su questo fenomeno. Nel 2018 Arthur Ashkin è stato premiato con il Premio Nobel di Fisica, tra le altre cose per il suo lavoro su questa tecnica. Per le particelle che sono significativamente più grandi della lunghezza d'onda della luce laser utilizzata, l'effetto di forza può essere compreso attraverso la refrazione dei raggi luminosi.
 Considerare una sfera polimerica trasparente e fissa con radius $r = 12{,}0\ \mu\text{m}$ e indice refraettivo $n = 1{,}40$. Un fascio laser colpisce la sfera, come illustrato nella figura, a una distanza $d = 6{,}0\ \mu\text{m}$ dall'asse centrale indicato. Supponiamo che non si rifletta luce.
 3.a) Disegnare il percorso del fascio laser mentre passa attraverso la sfera polimerica e determinare l'angolo $\theta$ da cui il fascio laser è deflected dalla sua direzione originale.
-Si consideri un fotone del fascio laser con modulo della quantità di moto $p$, deviato dalla sfera polimerica. A causa della rifrazione, la quantità di moto cambia direzione, ma il suo modulo, a buona approssimazione, si conserva.
+Consider a photon of the laser beam with momentum magnitude $p$ that is deflected by the polymer sphere. A causa della rifrazione, la quantità di moto cambia direzione, ma il suo modulo, a buona approssimazione, si conserva.
 3.b) Determina i risultati dei cambiamenti dei componenti di impulso lungo la direzione originale di propagazione e perpendicolare a essa.
 La sfera polimerica è ora irradiata alla posizione indicata con un laser di lunghezza d'onda $\lambda = 530\ \text{nm}$ e una potenza di $P = 1{,}0\ \text{W}$.
 3.c) Determinare le forze che agiscono sulla sfera polimerica a causa della refrazione della luce laser, lungo la direzione originale di propagazione e perpendicolare a essa.
@@ -218,7 +218,7 @@ La sfera polimerica è ora irradiata alla posizione indicata con un laser di lun
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="IPhO 2027 — Quesito 4" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Gravitazione e Astrofisica,object/tank-container,object/wire"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="IPhO 2027 — Quesito 4" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Gravitazione e Astrofisica,object/tank-container,object/wire,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -320,107 +320,18 @@ The addresses of the state representatives, who coordinate the conduct of the fi
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Wire (object)|Wire]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ytusmXXSEtLOYUvBLRUYRMVwogT7_xuK/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 4 (10 punti)
-Emptied out
-Poke un piccolo buco nella parte inferiore del muro laterale di una bottiglia di plastica piena di acqua e non si chiude. L'acqua scorre quindi dalla bottiglia in un jet, come nella foto adiacente. La forma del jet d'acqua cambia con il livello di riempimento dell'acqua nella bottiglia.
-4.a) Determina sperimentalmente la velocità $v$ con cui il getto d'acqua esce dalla bottiglia. Descrivi come procedi per determinare $v$ e riporta i valori misurati per almeno 10 valori diversi dell'altezza $h$ della superficie dell'acqua nella bottiglia rispetto al foro.
-4.b) Mostra che $v_\text{th} = \sqrt{2 g h}$ rappresenta un limite superiore teorico per la velocità di uscita.
-4.c) Produci un grafico adatto per confrontare i risultati delle tue misurazioni con il limite superiore teorico. Valuta come le velocità determinate sperimentalmente corrispondano al massimo teoricamente atteso.
-4.d) Indicare almeno due ragioni fisiche che possono essere responsabili di possibili deviazioni tra la previsione teorica e i risultati sperimentali. Giustificare qualitativamente come questi influenzino i risultati.
-Problema minore (10 punti)
-Long line
-Le linee ad alta tensione sono utilizzate per trasportare energia elettrica su lunghe distanze. Lo sketch mostra la sezione trasversale di una linea semplice ad alta tensione. Il conduttore interno è un cavo di acciaio e i sei conduttori che si trovano all'esterno sono in alluminio. Il diametro di ciascun cavo individuale è $d = 1{,}5\ \text{cm}$ e la lunghezza della linea ad alta tensione è denotata da $L$.
-Il cavo in acciaio è importante per la stabilità meccanica ma è meno adatto per la conduzione elettrica, poiché la resistività di acciaio, $\rho_\text{St} = 1{,}5 \cdot 10^{-7}\ \Omega\,\text{m}$, è significativamente superiore a quella di alluminio, $\rho_\text{Al} = 2{,}7 \cdot 10^{-8}\ \Omega\,\text{m}$.
-Si indichi con $R$ la resistenza della linea ad alta tensione. Se il cavo centrale d'acciaio viene rimosso, questa resistenza aumenta di $\Delta R = 6{,}1 \cdot 10^{-4}\ \Omega$.
-Determine la lunghezza $L$ della linea ad alta tensione.
-r
-n
-Radiodiffusione
-d
-Fabbricazione di acciaio
-Al
-Al
-Al
-Al
-Al
-Al
-d
-Sketch della sfera polimerica con raggi laser.
-Sketch di sezione trasversale di una linea ad alta tensione.
-Registrare ora a
-www.ipho.info
-www.ipho.info
-per il
-La concorrenza!
-Physics at its peak at the PhysicsOlimpico
-La PhysicsOlympiade in Germania è per tutti gli studenti che amano la fisica e hanno un gusto per problemi teorici complicati e esperimenti eccitanti. Oltre alla concorrenza, ci sono anche grandi opportunità per approfondire le conoscenze, incontrare altre persone entusiaste della fisica e sperimentare la scienza insieme.
-La PhysicsOlympiade in Germania è parte delle ScienceOlympiades, coordinate dall'Istituto Leibniz per la Scienza e la Matematica di Kiel (IPN) in collaborazione con i ministeri dell'istruzione degli stati federali e finanziate dal BMBFSFJ. Per i migliori cinque, la competizione conduce dopo quattro round all'International Physics Olympiad (IPhO), che si tiene ogni anno in un paese diverso. Il paese ospite per l'IPhO 2027 non è ancora stato determinato.
-L'entrata con il primo round
-Nel primo round delle Olimpiadi di Fisica in Germania, i quattro problemi su questo foglio di problemi devono essere risolti da soli e come compiti per l'inizio di settembre 2026. I partecipanti che, dopo le vacanze estive, non sono ancora al secondo-to-last grade level possono guadagnare un bonus di punti con il problema junior.
-Ulteriori informazioni sulle regole, procedure e scadenze sono disponibili su www.ipho.info.
-1° turno per l'IPhO 2027: la procedura in sintesi
-1
-2
-3
-4
-5
-Fase di correzione
-Inizio 1 aprile 2026
-Settembre 2026
-Docenti
-Studenti
-Inizio del primo round
-Raggiungere studenti interessati
-Register &
-Sign up
-Support with material & with questions
-Guardando i problemi e raccogliendo idee
-Register &
-Sign up
-Correcting based on the model solution
-Codice personale
-a studenti
-Lavorare sui problemi del primo round
-Submission of the work
-Data di scadenza: 7 settembre
-Feedback on results in ottobre
-Submission to the teacher (Sottomessione al maestro)
-Entrare i risultati e inviare il lavoro
-Data di scadenza: 25 settembre
-1
-2
-3
-4
-5
-Registrazione e periodo di lavoro
-Aprile inizio di settembre 2026
-I docenti possono anche organizzare altre date a loro discrezione, purché sia soddisfatto il deadline per la comunicazione dei risultati del 25 settembre 2026.
-Cosa succede dopo?
-Chi raggiunge almeno 30 punti nel primo round viene invitato al secondo round, che è scritto come un esame. Dopo di che seguono, con il round nazionale e la finale, la terza e la quarta fasi della competizione, ciascuna come eventi di una settimana in un sito di ricerca in Germania.
-In ogni round ci sono materiali per l'apprendimento e la formazione. Inoltre, una varietà di offerte, come i seminari Orpheus, offrono opportunità per ampliare i propri orizzonti e scambiare idee con altre persone entusiaste della fisica.
-- Curioso? Allora entra! Auguriamo a tutti gli studenti e agli insegnanti supervisioni molti successi alla fisicaOlimpiade e molto divertimento con i problemi!
-Domande?
-Il team della PhysicsOlympiade all'IPN e i rappresentanti dello stato sono felici di aiutarvi.
-Contact for the competition management
-FisicaOlimpiade $\cdot$ IPN
-Strada Olshausen. 62 $\cdot$ 24118 chil
-ipho@scienceolympiaden.de
-0431 880-5120 or -5387
-La copertina è stata scattata dal FotoAG del centro di ricerca studentesco della scuola superiore di Werner-Heisenberg a Heide.
-Internazionale
+Problema 4 (10 punti) Svuotamento: praticare un piccolo foro nella parte inferiore della parete laterale di una bottiglia di plastica piena d'acqua e non chiusa a vite. L'acqua fuoriesce quindi dalla bottiglia a getto, come nella foto accanto. La forma del getto d'acqua varia in funzione del livello dell'acqua all'interno della bottiglia. 4.a) Determina sperimentalmente la velocità $v$ con cui il getto d'acqua esce dalla bottiglia. Indica come procedi per determinare $v$ e utilizza valori misurati per almeno 10 valori diversi dell'altezza $h$ della superficie dell'acqua all'interno della bottiglia rispetto al foro. 4.b) Dimostra che $v_\text{th} = \sqrt{2 g h}$ rappresenta un limite superiore teorico per la velocità di deflusso. 4.c) Costruisci un grafico adeguato per confrontare i tuoi risultati sperimentali con il limite superiore teorico. Valuta quanto bene le velocità determinate sperimentalmente corrispondono al massimo atteso teoricamente. 4.d) Indica almeno due ragioni fisiche che potrebbero essere responsabili di eventuali scostamenti tra la previsione teorica e i risultati sperimentali. Giustifica qualitativamente in che modo queste influenzano i risultati. Problema junior (10 punti) Linea lunga: le linee ad alta tensione vengono utilizzate per trasportare energia elettrica su lunghe distanze. Lo schizzo mostra la sezione trasversale di una semplice linea ad alta tensione. Il conduttore interno è un cavo d'acciaio, e i sei conduttori disposti all'esterno sono di alluminio. Il diametro di ciascuno dei singoli cavi è $d = 1{,}5\ \text{cm}$, e la lunghezza della linea ad alta tensione è indicata con $L$. Il cavo d'acciaio è importante per la stabilità meccanica, ma è meno adatto alla conduzione elettrica, poiché la resistività dell'acciaio, $\rho_\text{St} = 1{,}5 \cdot 10^{-7}\ \Omega\,\text{m}$, è notevolmente superiore a quella dell'alluminio, $\rho_\text{Al} = 2{,}7 \cdot 10^{-8}\ \Omega\,\text{m}$. Indica con $R$ la resistenza della linea ad alta tensione. Se il cavo d'acciaio centrale viene rimosso, questa resistenza aumenta di $\Delta R = 6{,}1 \cdot 10^{-4}\ \Omega$. Determina la lunghezza $L$ della linea ad alta tensione. r n Raggi laser d Acciaio Al Al Al Al Al Al d Schizzo della sfera polimerica con raggio laser. Schizzo della sezione trasversale di una linea ad alta tensione. Iscriviti ora su www.ipho.info www.ipho.info per la competizione! La fisica al suo apice alla PhysikOlympiade. La PhysikOlympiade in Germania è rivolta a tutti gli studenti a cui piace la fisica e che hanno interesse per problemi teorici insidiosi nonché per esperimenti entusiasmanti. Oltre alla competizione vera e propria, ci sono anche ottime opportunità per approfondire le conoscenze, incontrare altre persone appassionate di fisica e vivere insieme l'esperienza della scienza. L'Olimpiade di Fisica in Germania fa parte delle Olimpiadi delle Scienze, coordinate dall'Istituto Leibniz per l'Educazione Scientifica e Matematica di Kiel (IPN) in collaborazione con i ministeri dell'istruzione dei Länder e finanziate dal BMBFSFJ. Per i migliori cinque, dopo quattro turni la competizione porta all'Olimpiade Internazionale di Fisica (IPhO), che si tiene ogni anno in un paese diverso. Il paese ospitante dell'IPhO 2027 non è ancora stato deciso. L'iscrizione al 1° turno. Nel 1° turno dell'Olimpiade di Fisica in Germania, i quattro problemi presenti in questo foglio dei problemi devono essere risolti individualmente e come compito a casa entro l'inizio di settembre 2026. I partecipanti che, dopo le vacanze estive, non sono ancora all'penultimo anno di corso possono ottenere un bonus di punti con il problema junior. Ulteriori informazioni sulle regole, sulla procedura e sulle scadenze sono disponibili su www.ipho.info. 1° turno per l'IPhO 2027 – la procedura in sintesi 1 2 3 4 5 Fase di correzione Inizio 1° aprile 2026 settembre 2026 Insegnanti Studenti Inizio del 1° turno Contatto con gli studenti interessati Registrazione e iscrizione Supporto con materiali e con domande Esame dei problemi e raccolta di idee Registrazione e iscrizione Correzione basata sulla soluzione modello Codice personale per gli studenti Lavoro sui problemi del 1° turno Invio del lavoro Scadenza 7 settembre *) Feedback sui risultati in ottobre Invio all'insegnante Inserimento dei risultati e invio del lavoro Scadenza 25 settembre 1 2 3 4 5 Periodo di registrazione e di lavoro aprile–inizio di settembre 2026 *) Gli insegnanti possono anche stabilire altre date a propria discrezione, purché venga rispettata la scadenza per la comunicazione dei risultati, fissata al 25 settembre 2026. Cosa succede dopo? Chi raggiunge almeno 30 punti nel 1° turno è invitato al secondo turno, che si svolge sotto forma di esame scritto. Successivamente, con il turno nazionale e il turno finale, seguono la terza e la quarta fase della competizione, ciascuna sotto forma di evento della durata di una settimana presso un centro di ricerca in Germania. In ogni turno sono disponibili materiali per l'apprendimento e l'addestramento. Inoltre, una varietà di iniziative, come i seminari Orpheus, offre l'opportunità di ampliare i propri orizzonti e di scambiare idee con altre persone appassionate di fisica. Curiosi? Allora partecipate! Auguriamo a tutti gli studenti e agli insegnanti supervisori un grande successo nell'Olimpiade di Fisica e tanto divertimento con i problemi! Domande? Il team dell'Olimpiade di Fisica presso l'IPN e i rappresentanti dei Länder saranno lieti di aiutare. Contatto per la gestione della competizione PhysikOlympiade $\cdot$ IPN Olshausenstr. 62 $\cdot$ 24118 Kiel ipho@scienceolympiaden.de 0431 880-5120 o -5387 La foto di copertina è stata scattata dal FotoAG del centro di ricerca studentesca del Werner-Heisenberg-Gymnasium di Heide. Internazionale
 
-Olimpiada di fisica
-Contact for the state representatives
-Gli indirizzi dei rappresentanti statali che coordinano la condotta dei primi due round negli Stati federali possono essere trovati su www.ipho.info.
+Contatto per le Olimpiadi di Fisica per i rappresentanti statali Gli indirizzi dei rappresentanti statali, che coordinano lo svolgimento dei primi due turni nei Länder, sono disponibili su www.ipho.info.
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Wire (object)|Wire]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ytusmXXSEtLOYUvBLRUYRMVwogT7_xuK/view)

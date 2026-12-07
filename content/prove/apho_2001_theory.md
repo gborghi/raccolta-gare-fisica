@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2001 - Teorica - Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,cluster/Gravitazione e Astrofisica,topic/gravitation,argomento/gravitazione-e-astrofisica,difficolta/5,multidisciplina/multi,object/planet,object/satellite"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2001 - Teorica - Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,cluster/Gravitazione e Astrofisica,topic/gravitation,argomento/gravitazione-e-astrofisica,difficolta/5,multidisciplina/multi,object/planet,object/satellite,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -88,61 +88,60 @@ $$\frac{1}{\sqrt{r^2 + s^2 + 2rx}} \approx \frac{1}{r} - \frac{x}{r^2} + \frac{3
 
 Quando la Luna diventerà un satellite sincrono?
 
-Il periodo di rotazione della Luna intorno al suo asse è attualmente lo stesso del suo periodo di rivoluzione intorno alla Terra in modo che lo stesso lato della Luna sia sempre rivolto verso la Terra. L'uguaglianza di questi due periodi è probabilmente avvenuta a causa delle azioni delle forze delle maree nel lungo periodo della storia del sistema Terra-Luna.
+Attualmente, il periodo di rotazione della Luna attorno al proprio asse è uguale al suo periodo di rivoluzione attorno alla Terra, cosicché la stessa faccia della Luna è sempre rivolta verso la Terra. Si presume che l'uguaglianza di questi due periodi sia sorta a causa dell'azione delle forze di marea nel corso della lunga storia del sistema Terra-Luna.
 
-Tuttavia, il periodo di rotazione della Terra intorno al suo asse è attualmente più breve del periodo di rivoluzione della Luna. Di conseguenza, le forze di marea lunare continuano ad agire in un modo che tende a rallentare la velocità di rotazione della Terra e a allontanare la Luna stessa dalla Terra.
+Tuttavia, al momento il periodo di rotazione della Terra attorno al proprio asse è più breve del periodo di rivoluzione della Luna. Di conseguenza, le forze di marea lunari continuano ad agire in modo tale da tendere a rallentare la velocità di rotazione della Terra e a spingere la Luna stessa sempre più lontano dalla Terra.
 
-In questa domanda, siamo interessati a ottenere una stima di quanto tempo ci vorrà ancora per il periodo di rotazione della Terra per diventare uguale al periodo di rivoluzione della Luna. La Luna diventerà quindi un satellite sincrono, apparendo come un oggetto fisso nel cielo e visibile solo agli osservatori sul lato della Terra rivolto alla Luna. Vogliamo anche scoprire quanto tempo ci vorrà per la Terra per completare una rotazione quando i due periodi sono uguali.
+In questa domanda, ci interessa ottenere una stima di quanto tempo ci vorrà in più affinché il periodo di rotazione della Terra diventi uguale al periodo di rivoluzione della Luna. La Luna diventerà allora un satellite sincrono, apparirà come un oggetto fisso nel cielo e sarà visibile solo dagli osservatori situati sul lato della Terra rivolto verso la Luna. Vogliamo inoltre scoprire quanto tempo ci vorrà affinché la Terra compia una rotazione quando i due suddetti periodi saranno uguali.
 
-Due sistemi di coordinate rettangolari a destra sono adottati come cornici di riferimento. I tre assi di coordinate di questi due sistemi sono paralleli l'uno all'altro e normali al piano orbitale della Luna.
+Vengono adottati due sistemi di coordinate rettangolari destrorsi come sistemi di riferimento. Gli assi delle terze coordinate di questi due sistemi sono paralleli tra loro e normali al piano orbitale della Luna.
 
-- (I) Il primo quadro, chiamato quadro CM, è un quadro inerziale con la sua origine situata al centro di massa $C$ del sistema Terra-Luna.
-- (II) Il secondo telaio, chiamato telaio $xyz$, ha la sua origine fissa al centro $O$ della Terra. Il suo asse $z$ coincide con l'asse di rotazione della Terra. Il suo asse $x$ è lungo la linea che collega i centri della Luna e della Terra e punta nella direzione del vettore unitario $\hat{r}$ come mostrato nella figura. 1a. La Luna rimane sempre sull'asse negativo $x$ in questo quadro.
+- (I) Il primo sistema di riferimento, detto sistema di riferimento CM, è un sistema di riferimento inerziale il cui origine è posta nel centro di massa $C$ del sistema Terra-Luna.
+- (II) Il secondo sistema di riferimento, chiamato sistema di riferimento $xyz$, ha l'origine fissata nel centro $O$ della Terra. Il suo asse $z$ coincide con l'asse di rotazione della Terra. Il suo asse $x$ è disposto lungo la retta che congiunge i centri della Luna e della Terra, e punta nella direzione del vettore unitario $\hat{r}$ come mostrato nella Fig. 1a. In questo sistema di riferimento, la Luna rimane sempre sull'asse $x$ negativo.
 
-Nota che le distanze in Figura. 1a non sono stati elaborati in scala. Le frecce curve mostrano le direzioni della rotazione della Terra e della rivoluzione della Luna. La distanza Terra-Luna è indicata da $r$.
+Si noti che le distanze in Fig. 1a non sono riportate in scala. Le frecce curve indicano le direzioni della rotazione terrestre e del moto di rivoluzione lunare. La distanza Terra-Luna è indicata con $r$.
 
 <!--fig:start-->
 ![[_attachments/APhO_2001_theory/APhO_2001_theory_q01_f1.png]]
 <!--fig:end-->
 
-I dati seguenti sono riportati:
+Vengono forniti i seguenti dati:
 
-- (a) Attualmente la distanza tra la Luna e la Terra è $r_0 = 3.85 \times 10^{8}\ \text{m}$ e aumenta a un ritmo di 0,038 m all'anno.
-- (b) Il periodo di rivoluzione della Luna è attualmente $T_M = 27.322$ giorni.
+- (a) Attualmente, la distanza tra la Luna e la Terra è di $r_0 = 3.85 \times 10^{8}\ \text{m}$ e aumenta a un tasso di 0,038 m all'anno.
+- (b) Attualmente, il periodo di rivoluzione della Luna è di $T_M = 27.322$ giorni.
 - (c) La massa della Luna è $M = 7.35 \times 10^{22}\ \text{kg}$.
 - (d) Il raggio della Luna è $R_M = 1.74 \times 10^{6}\ \text{m}$.
-- (e) Il periodo di rotazione della Terra è attualmente $T_E = 23.933$ ore.
+- (e) Attualmente, il periodo di rotazione della Terra è di $T_E = 23.933$ ore.
 - (f) La massa della Terra è $M_E = 5.97 \times 10^{24}\ \text{kg}$.
 - (g) Il raggio della Terra è $R_E = 6.37 \times 10^{6}\ \text{m}$.
 - (h) La costante gravitazionale universale è $G = 6.67259 \times 10^{-11}\ \text{N}\cdot\text{m}^2/\text{kg}^2$.
 
-Le seguenti ipotesi possono essere prese quando si rispondono alle domande:
+Nel rispondere alle domande, si possono fare le seguenti ipotesi:
 
 - (i) Il sistema Terra-Luna è isolato dal resto dell'universo.
-- (ii) L'orbita della Luna intorno alla Terra è circolare.
+- (ii) L'orbita della Luna attorno alla Terra è circolare.
 - (iii) L'asse di rotazione della Terra è perpendicolare al piano orbitale della Luna.
-- (iv) Se la Luna è assente e la Terra non ruota, la distribuzione di massa della Terra è sferica e il raggio di radio della Terra è $R_E$.
-- (v) Per la Terra o la Luna, il momento di inerzia $I$ su qualsiasi asse che attraversa il suo centro è quello di una sfera uniforme di massa $M$ e di raggio $R$, cioè $I = \frac{2}{5}MR^2$.
-- (vi) L'acqua intorno alla Terra è stazionaria nel quadro $xyz$.
+- (iv) Se la Luna è assente e la Terra non ruota, allora la distribuzione di massa della Terra è sfericamente simmetrica e il raggio della Terra è $R_E$.
+- (v) Per la Terra o la Luna, il momento d'inerzia $I$ rispetto a qualsiasi asse passante per il suo centro è quello di una sfera uniforme di massa $M$ e raggio $R$, cioè $I = \frac{2}{5}MR^2$.
+- (vi) L'acqua intorno alla Terra è ferma nel sistema di riferimento $xyz$.
 
 Rispondi alle seguenti domande:
 
-- (1) Per quanto riguarda il centro di massa $C$, qual è il valore corrente del momento angolare totale $L$ del sistema Terra-Luna?
-- (2) Quando il periodo di rotazione della Terra e il periodo di rivoluzione della Luna diventano uguali, quale è la durata di una rotazione della Terra? Nota la risposta come $T$ e esprimila in unità di oggi. È necessaria solo una soluzione approssimativa per poter utilizzare metodi iterativi.
-- (3) Considerare la Terra come una sfera solida rotante coperta da uno strato superficiale di acqua e supporre che, mentre la Luna si muove attorno alla Terra, lo strato idrico sia stazionario nel quadro $xyz$. In un modello, si prendono in considerazione le forze di attrito tra la sfera solida rotante e lo strato idrico. Si presume che la Terra solida che ruota più velocemente trascinerà le maree lunari lungo il percorso in modo che la linea che collega le protuberanze di marea sia ad un angolo $\delta$ con l'asse $x$, come mostrato nella figura. 1b. Di conseguenza, le forze di marea lunare che agiscono sulla Terra eserciteranno una coppia $\Gamma$ di circa $O$ per rallentare la rotazione della Terra.
+- (1) Rispetto al centro di massa $C$, qual è il valore attuale del momento angolare totale $L$ del sistema Terra-Luna?
+- (2) Quando il periodo di rotazione della Terra e il periodo di rivoluzione della Luna diventano uguali, qual è la durata di una rotazione della Terra? Indica la risposta come $T$ ed esprimetela in unità di giorno attuale. È richiesta solo una soluzione approssimata, così da poter utilizzare metodi iterativi.
+- (3) Si consideri la Terra come una sfera solida in rotazione ricoperta da uno strato superficiale d'acqua e si supponga che, mentre la Luna si muove attorno alla Terra, lo strato d'acqua sia fermo nel sistema di riferimento $xyz$. In un modello, si tengono conto delle forze di attrito tra la sfera solida in rotazione e lo strato d'acqua. Si assume che la Terra solida, ruotando più velocemente, trascini con sé le maree lunari in modo che la retta che congiunge le protuberanze mareali formi un angolo $\delta$ con l'asse $x$, come mostrato nella Fig. 1b. Di conseguenza, le forze di marea lunare che agiscono sulla Terra eserciteranno una coppia $\Gamma$ attorno a $O$ per rallentare la rotazione della Terra.
 
-Si presume che l'angolo $\delta$ sia costante e indipendente dalla distanza Terra-Luna $r$ fino a quando non scompare quando la rivoluzione della Luna è sincrona con la rotazione della Terra in modo che le forze di attrito non esistano più. La coppia $\Gamma$ si esaurisce quindi con la distanza Terra-Luna e è proporzionale a $r^{-6}$.
+Si assume che l'angolo $\delta$ sia costante e indipendente dalla distanza Terra-Luna $r$, finché non svanisce quando la rivoluzione della Luna diventa sincrona con la rotazione della Terra, cosicché le forze di attrito non esistano più. Pertanto, la coppia di torsione $\Gamma$ varia in proporzione alla distanza Terra-Luna ed è proporzionale a $r^{-6}$.
 
-Secondo questo modello, quando la rotazione della Terra e la rivoluzione della Luna avranno lo stesso periodo? Indicare la risposta come $t_f$ e esprimere in unità dell'anno in corso.
+Secondo questo modello, quando la rotazione della Terra e la rivoluzione della Luna avranno lo stesso periodo? Indica la risposta come $t_f$ ed esprimetela in unità dell'anno corrente.
 
 <!--fig:start-->
 ![[_attachments/APhO_2001_theory/APhO_2001_theory_q01_f2.png]]
 <!--fig:end-->
 
-Le seguenti formule matematiche possono essere utili per rispondere alle domande:
+Le seguenti formule matematiche potrebbero essere utili per rispondere alle domande:
 
-(M1) Per $0 \leq s < r$ e $x = s\cos\theta$:
-$$\frac{1}{\sqrt{r^2 + s^2 + 2rx}} \approx \frac{1}{r} - \frac{x}{r^2} + \frac{3x^2 - s^2}{2r^3} + \cdots$$
+(M1) Per $0 \leq s < r$ e $x = s\cos\theta$: $$\frac{1}{\sqrt{r^2 + s^2 + 2rx}} \approx \frac{1}{r} - \frac{x}{r^2} + \frac{3x^2 - s^2}{2r^3} + \cdots$$
 
 (M2) Se $a \neq 0$ e $\displaystyle \frac{d\omega}{dt} = b\,\omega^{1-a}$, allora $\omega^{a}(t') - \omega^{a}(t) = (t' - t)\,a\,b$.
 
@@ -154,7 +153,7 @@ $$\frac{1}{\sqrt{r^2 + s^2 + 2rx}} \approx \frac{1}{r} - \frac{x}{r^2} + \frac{3
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="APhO 2001 - Teorica - Quesito 2" data-tags="kg/prova,paese/Asia,comp/APhO,cluster/Elettromagnetismo,topic/electromagnetism,argomento/elettromagnetismo,difficolta/5,multidisciplina/multi,object/point-charge,object/rod"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="APhO 2001 - Teorica - Quesito 2" data-tags="kg/prova,paese/Asia,comp/APhO,cluster/Elettromagnetismo,topic/electromagnetism,argomento/elettromagnetismo,difficolta/5,multidisciplina/multi,object/point-charge,object/rod,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -207,43 +206,39 @@ Suppose initially the center of mass of the dipole is at rest at the origin, $\v
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Movimento di un dipolo elettrico in un campo magnetico**
+**Moto di un dipolo elettrico in un campo magnetico**
 
-In presenza di un campo magnetico costante e uniforme $\vec{B}$, il movimento traslazionale di un sistema di cariche elettriche è accoppiato al suo movimento di rotazione. Di conseguenza, le leggi di conservazione del momento e della componente del momento angolare lungo la direzione di $\vec{B}$ sono modificate dalla forma abituale. Questo è illustrato in questo problema considerando il movimento di un dipolo elettrico costituito da due particelle di massa uguale $m$ e carica $q$ e $-q$ rispettivamente ($q > 0$). Le due particelle sono collegate da una rigida asta isolante di lunghezza $\ell$, la cui massa può essere trascurata. Il $\vec{r}_1$ deve essere il vettore di posizione della particella con carica $q$, $\vec{r}_2$ quella dell'altra particella e $\vec{\ell} = \vec{r}_1 - \vec{r}_2$. Denotare per $\vec{\omega}$ la velocità angolare della rotazione intorno al centro di massa del dipolo. Detona rispettivamente $\vec{r}_{CM}$ e $\vec{v}_{CM}$ la posizione e i vettori di velocità del centro di massa. Gli effetti relativistici e gli effetti delle radiazioni elettromagnetiche possono essere trascurati.
+In presenza di un campo magnetico costante e uniforme $\vec{B}$, il moto traslatorio di un sistema di cariche elettriche è accoppiato al suo moto rotazionale. Di conseguenza, le leggi di conservazione della quantità di moto e della componente del momento angolare lungo la direzione di $\vec{B}$ vengono modificate rispetto alla forma abituale. Ciò è illustrato in questo problema considerando il moto di un dipolo elettrico costituito da due particelle di massa uguale $m$ e portanti rispettivamente le cariche $q$ e $-q$ ($q > 0$). Le due particelle sono collegate da un'asta rigida isolante di lunghezza $\ell$, la cui massa può essere trascurata. Sia $\vec{r}_1$ il vettore posizione della particella avente carica $q$, $\vec{r}_2$ quello dell'altra particella e $\vec{\ell} = \vec{r}_1 - \vec{r}_2$. Si indichi con $\vec{\omega}$ la velocità angolare della rotazione attorno al centro di massa del dipolo. Si indichino con $\vec{r}_{CM}$ e $\vec{v}_{CM}$ rispettivamente il vettore posizione e il vettore velocità del centro di massa. Gli effetti relativistici e gli effetti della radiazione elettromagnetica possono essere trascurati.
 
-Si noti che la forza magnetica che agisce su una particella di carica $q$ e la velocità $\vec{v}$ è $q\,\vec{v} \times \vec{B}$, dove il prodotto incrociato di due vettori $\vec{A}_1 \times \vec{A}_2$ è definito, in termini di componenti $x, y, z$ dei vettori, da:
+Si noti che la forza magnetica che agisce su una particella di carica $q$ e velocità $\vec{v}$ è $q\,\vec{v} \times \vec{B}$, dove il prodotto vettoriale di due vettori $\vec{A}_1 \times \vec{A}_2$ è definito, in termini delle componenti $x, y, z$ dei vettori, da
 
-$$(\vec{A}_1 \times \vec{A}_2)_x = (\vec{A}_1)_y (\vec{A}_2)_z - (\vec{A}_1)_z (\vec{A}_2)_y,$$
-$$(\vec{A}_1 \times \vec{A}_2)_y = (\vec{A}_1)_z (\vec{A}_2)_x - (\vec{A}_1)_x (\vec{A}_2)_z,$$
-$$(\vec{A}_1 \times \vec{A}_2)_z = (\vec{A}_1)_x (\vec{A}_2)_y - (\vec{A}_1)_y (\vec{A}_2)_x.$$
+$$(\vec{A}_1 \times \vec{A}_2)_x = (\vec{A}_1)_y (\vec{A}_2)_z - (\vec{A}_1)_z (\vec{A}_2)_y,$$ $$(\vec{A}_1 \times \vec{A}_2)_y = (\vec{A}_1)_z (\vec{A}_2)_x - (\vec{A}_1)_x (\vec{A}_2)_z,$$ $$(\vec{A}_1 \times \vec{A}_2)_z = (\vec{A}_1)_x (\vec{A}_2)_y - (\vec{A}_1)_y (\vec{A}_2)_x.$$
 
-Si noti che
+Tieni presente che
 
-$$\vec{A}_1 \times \vec{A}_2 = -\,\vec{A}_2 \times \vec{A}_1$$
-$$\vec{A}_1 \cdot (\vec{A}_2 \times \vec{A}_3) = (\vec{A}_1 \times \vec{A}_2) \cdot \vec{A}_3$$
-$$\vec{A}_1 \times (\vec{A}_2 \times \vec{A}_3) = (\vec{A}_1 \cdot \vec{A}_3)\,\vec{A}_2 - (\vec{A}_1 \cdot \vec{A}_2)\,\vec{A}_3$$
+$$\vec{A}_1 \times \vec{A}_2 = -\,\vec{A}_2 \times \vec{A}_1$$ $$\vec{A}_1 \cdot (\vec{A}_2 \times \vec{A}_3) = (\vec{A}_1 \times \vec{A}_2) \cdot \vec{A}_3$$ $$\vec{A}_1 \times (\vec{A}_2 \times \vec{A}_3) = (\vec{A}_1 \cdot \vec{A}_3)\,\vec{A}_2 - (\vec{A}_1 \cdot \vec{A}_2)\,\vec{A}_3$$
 
-per tutti e tre i vettori $\vec{A}_1$, $\vec{A}_2$ e $\vec{A}_3$. L'applicazione ripetuta delle prime due formule di cui sopra può essere utile per derivare la legge in questione sulla conservazione.
+Per qualsiasi tre vettori $\vec{A}_1$, $\vec{A}_2$ e $\vec{A}_3$. L'applicazione ripetuta delle prime due formule sopra indicate può essere utile per ricavare la legge di conservazione in questione.
 
-In seguito, $\vec{B}$ deve essere nella direzione $z$.
+Di seguito, si ponga che $\vec{B}$ sia nella direzione $z$.
 
 ## (1) Leggi di conservazione
 
-- a) Scrivere le equazioni di movimento del centro di massa del dipolo e della rotazione intorno al centro di massa calcolando la forza totale e la coppia totale rispetto al centro di massa che agisce sul dipolo.
-- (b) L'equazione di movimento per il centro di massa, ottenete la forma modificata della legge di conservazione per il momento totale. Denotare il corrispondente quantitativo conservato modificato con $\vec{P}$. Scrivere un'espressione in termini di $\vec{v}_{CM}$ e $\vec{\omega}$ per l'energia conservata $E$.
-- (c) Il momento angolare è costituito da due parti. Una parte è dovuta al movimento del centro di massa e l'altra alla rotazione intorno al centro di massa. Dalla forma modificata della legge di conservazione per il momento totale e l'equazione di movimento della rotazione intorno al centro di massa, dimostrare che la quantità $J$ come definita da
+- (a) Scrivere le equazioni del moto del centro di massa del dipolo e quelle della rotazione attorno al centro di massa, calcolando la forza totale e il momento torcente totale rispetto al centro di massa che agiscono sul dipolo.
+- (b) A partire dall'equazione del moto del centro di massa, si ottenga la forma modificata della legge di conservazione della quantità di moto totale. Si denoti con $\vec{P}$ la corrispondente grandezza conservata modificata. Si scriva un'espressione, in termini di $\vec{v}_{CM}$ e $\vec{\omega}$, per l'energia conservata $E$.
+- (c) Il momento angolare è costituito da due parti. Una parte è dovuta al moto del centro di massa, l'altra alla rotazione attorno al centro di massa. A partire dalla forma modificata della legge di conservazione della quantità di moto totale e dall'equazione del moto della rotazione attorno al centro di massa, dimostrare che la grandezza $J$, così come definita da
 
 $$J = \left(\vec{r}_{CM} \times \vec{P} + I\,\vec{\omega}\right) \cdot \hat{B}$$
 
-- è conservato.
+viene conservato.
 
-## (2) Movimento in piano perpendicolare a $\vec{B}$
+## (2) Moto in un piano perpendicolare a $\vec{B}$
 
-Supponiamo che inizialmente il centro di massa del dipolo sia a riposo all'origine, $\vec{\ell}$ punti nella direzione $x$ e la velocità angolare iniziale del dipolo sia $\omega_0\,\hat{z}$ ($\hat{z}$ è il vettore unitario nella direzione $z$).
+Supponiamo che inizialmente il centro di massa del dipolo sia fermo nell'origine, che $\vec{\ell}$ sia orientato nella direzione $x$ e che la velocità angolare iniziale del dipolo sia $\omega_0\,\hat{z}$ ($\hat{z}$ è il vettore unitario nella direzione $z$).
 
-- a) Se la magnitudine di $\omega_0$ è inferiore a un valore critico $\omega_c$, il dipolo non farà una rotazione completa rispetto al suo centro di massa. Trova $\omega_c$.
+- (a) Se il modulo di $\omega_0$ è minore di un valore critico $\omega_c$, il dipolo non compirà una rotazione completa rispetto al proprio centro di massa. Determina $\omega_c$.
 - (b) Per un $\omega_0 > 0$ generale, qual è la distanza massima $d_m$ nella direzione $x$ che il centro di massa può raggiungere?
-- (c) Qual è la tensione sull'asta? Esprimere come funzione della velocità angolare $\omega$.
+- (c) Qual è la tensione sull'asta? Esprimetela in funzione della velocità angolare $\omega$.
 
 **Topic:** [[Electromagnetism]], [[Newtonian Mechanics]]
 **Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Conservation Laws (metodo)|Conservation Laws]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
@@ -253,7 +248,7 @@ Supponiamo che inizialmente il centro di massa del dipolo sia a riposo all'origi
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="APhO 2001 - Teorica - Quesito 3" data-tags="kg/prova,paese/Asia,comp/APhO,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/electron,object/atom"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="APhO 2001 - Teorica - Quesito 3" data-tags="kg/prova,paese/Asia,comp/APhO,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/electron,object/atom,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -307,44 +302,44 @@ Assume the total energy of an atom vibrating in the direction of the surface nor
 
 <div class="qlang-split" data-lang="it"></div>
 
-## Vibrazioni termiche degli atomi di superficie
+## Vibrazioni termiche degli atomi superficiali
 
-Questa domanda considera le vibrazioni termiche degli atomi di superficie in un cristallo metallico elementare con una struttura di rete cubica ($fcc$) centrata sulla faccia. La cellula cubica unità di una rete $fcc$ è composta da un atomo in ogni angolo e da un atomo al centro di ogni faccia della cellula cubica, come mostrato nella figura. 3a. Per il cristallo in esame, si utilizzano $(a, 0, 0)$, $(0, a, 0)$ e $(0, 0, a)$ per rappresentare le posizioni dei tre atomi sugli assi $x$, $y$ e $z$ della sua cella. La costante della rete $a$ è uguale a 3,92 Angstrom (cioè La lunghezza di ciascun lato del cubo è di 3,92 Angstrom).
+Questa domanda considera le vibrazioni termiche degli atomi di superficie in un cristallo metallico elementare con struttura reticolare cubica a facce centrate ($fcc$). La cella cubica unitaria di un reticolo $fcc$ è costituita da un atomo in ciascun vertice e da un atomo al centro di ciascuna faccia della cella cubica, come mostrato nella Fig. 3a. Per il cristallo in esame, utilizziamo $(a, 0, 0)$, $(0, a, 0)$ e $(0, 0, a)$ per rappresentare le posizioni dei tre atomi sugli assi $x$, $y$ e $z$ della sua cella. La costante reticolare $a$ è pari a 3,92 angstrom (ossia la lunghezza di ciascun lato del cubo è di 3,92 angstrom).
 
 <!--fig:start-->
 ![[_attachments/APhO_2001_theory/APhO_2001_theory_Q3_p1_f1.png]]
 *Fig. 3a*
 <!--fig:end-->
 
-- (1) Il cristallo è tagliato in modo tale che il piano contenente ABCD diventi una superficie di confine e viene scelto per fare esperimenti di diffrazione elettronica a bassa energia. Un fascio di elettroni collimato con energia cinetica di 64,0 eV si incide su questo piano superficiale ad un angolo di incidenza $\phi_0$ di $15.0^\circ$. Si noti che l'angolo di incidenza $\phi_0$ è l'angolo tra il fascio di elettroni incidentale e la normalità del piano superficiale. Il piano contenente $\overline{AC}$ e la norma del piano superficiale è il piano di incidenza. Per semplicità, supponiamo che tutti gli elettroni incidenti siano scatenati solo dagli atomi superficiali sul livello superiore.
+- (1) Il cristallo è tagliato in modo tale che il piano contenente ABCD diventi una superficie di bordo e venga scelto per condurre esperimenti di diffrazione di elettroni a bassa energia. Un fascio collimato di elettroni con energia cinetica di 64,0 eV incide su questo piano superficiale con un angolo d'incidenza $\phi_0$ pari a $15.0^\circ$. Si noti che l'angolo d'incidenza $\phi_0$ è l'angolo tra il fascio di elettroni incidente e la normale al piano superficiale. Il piano che contiene $\overline{AC}$ e la normale al piano superficiale è il piano d'incidenza. Per semplicità, si assume che tutti gli elettroni incidenti siano retrodiffusi unicamente dagli atomi superficiali dello strato più esterno.
 - (a) Qual è la lunghezza d'onda delle onde di materia degli elettroni incidenti?
-- (b) Se un rilevatore è installato per rilevare gli elettroni che non lasciano il piano di incidenza dopo essere stati diffratti, a quali angoli con la normale superficie saranno osservabili questi elettroni diffratti?
+- (b) Se un rilevatore è configurato per rilevare gli elettroni che, dopo la diffrazione, non abbandonano il piano d'incidenza, a quali angoli rispetto alla normale alla superficie saranno osservabili questi elettroni diffratti?
 
-- (2) Supponiamo che i movimenti termali e vibrazionali degli atomi superficiali siano armonici. L'ampiezza delle vibrazioni aumenta con l'aumento della temperatura. La diffrazione elettronica a bassa energia fornisce un modo per misurare l'ampiezza media delle vibrazioni. L'intensità $I$ del fascio diffratto è proporzionale al numero di elettroni sparsi al secondo. Il rapporto tra l'intensità $I$ e il spostamento $u(t)$ degli atomi superficiali è dato da
+- (2) Si assuma che i moti vibrazionali termici degli atomi superficiali siano armonici semplici. L'ampiezza della vibrazione aumenta all'aumentare della temperatura. La diffrazione degli elettroni a bassa energia offre un modo per misurare l'ampiezza media della vibrazione. L'intensità $I$ del fascio diffratto è proporzionale al numero di elettroni dispersi al secondo. La relazione tra l'intensità $I$ e lo spostamento $u(t)$ degli atomi superficiali è data da
 
 $$I = I_0 \exp\!\left\{-\left\langle \left[(\vec{k}-\vec{k}_0)\cdot \vec{u}(t)\right]^2 \right\rangle \right\} \qquad (1)$$
 
-In Eq.(1), $I$ e $I_0$ sono rispettivamente le intensità a temperatura $T$ e zero assoluto. $\vec{k}_0$ e $\vec{k}$ sono vettori d'onda di elettroni incidenti e di elettroni diffratti, rispettivamente. Le cornette angolari $\langle\ \rangle$ sono utilizzate per indicare la media nel tempo. Si noti che la relazione tra il vettore d'onda $\vec{k}$ e il momento $\vec{p}$ di una particella è $\vec{k} = 2\pi \vec{p}/h$, dove $h$ è la costante di Planck.
+Nell'Eq.(1), $I$ e $I_0$ sono le intensità a temperatura $T$ e a zero assoluto, rispettivamente. $\vec{k}_0$ e $\vec{k}$ sono i vettori d'onda dell'elettrone incidente e dell'elettrone diffratto, rispettivamente. Le parentesi angolari $\langle\ \rangle$ sono usate per indicare la media nel tempo. Si noti che la relazione tra il vettore d'onda $\vec{k}$ e la quantità di moto $\vec{p}$ di una particella è $\vec{k} = 2\pi \vec{p}/h$, dove $h$ è la costante di Planck.
 
-Per misurare le ampiezze di vibrazione degli atomi superficiali di un cristallo metallico, un fascio di elettroni collimato con energia cinetica di 64,0 eV incide su una superficie del cristallo ad un angolo di incidenza di $15.0^\circ$. Il rilevatore è configurato per misurare gli elettroni riflessi specolarmente. Solo elettroni dispersi in modo elastico vengono rilevati. La figura mostra un grafico di $\ln(I/I_0)$ rispetto alla temperatura $T$. 3b.
+Per misurare le ampiezze delle vibrazioni degli atomi superficiali di un cristallo metallico, un fascio elettronico collimato con energia cinetica di 64,0 eV incide sulla superficie di un cristallo con un angolo di incidenza di $15.0^\circ$. Il rivelatore è predisposto per misurare gli elettroni riflessi specularmente. Vengono rilevati solo gli elettroni diffusi elasticamente. Un grafico di $\ln(I/I_0)$ in funzione della temperatura $T$ è mostrato nella Fig. 3b.
 
-Supponiamo che l'energia totale di un atomo che vibra nella direzione della superficie normale sia data da $k_B T$, dove $k_B$ è la costante di Boltzmann.
+Si assuma che l'energia totale di un atomo che vibra nella direzione della normale alla superficie sia data da $k_B T$, dove $k_B$ è la costante di Boltzmann.
 
-- a) Calcolare la frequenza di vibrazione nella direzione della superficie normale per gli atomi di superficie.
-- b) Calcolare il spostamento radice-media quadrata, cioè il valore di $(\langle u_x^2 \rangle)^{1/2}$, nella direzione della superficie normale per gli atomi di superficie a 300 K.
+- (a) Calcolare la frequenza di vibrazione nella direzione della normale alla superficie per gli atomi superficiali.
+- (b) Calcolare lo spostamento quadratico medio, cioè il valore di $(\langle u_x^2 \rangle)^{1/2}$, nella direzione della normale alla superficie per gli atomi superficiali a 300 K.
 
 <!--fig:start-->
 ![[_attachments/APhO_2001_theory/APhO_2001_theory_Q3_p2_f2.png]]
-*Fig. 3b: grafica di $\ln(I/I_0)$ contro temperatura $T$.*
+*Fig. 3b: grafico di $\ln(I/I_0)$ in funzione della temperatura $T$.*
 <!--fig:end-->
 
-## I seguenti dati sono forniti:
+## Vengono forniti i seguenti dati:
 
 - Peso atomico del metallo $M = 195.1$
 - Costante di Boltzmann $k_B = 1.38 \times 10^{-23}$ J/K
-- massa di elettrone $m_e = 9.11 \times 10^{-31}$ kg
-- carico di elettrone $e = 1.60 \times 10^{-19}$ C
-- Costante di Planck $h = 6.63 \times 10^{-34}$ J-s
+- Massa dell'elettrone $m_e = 9.11 \times 10^{-31}$ kg
+- Carica dell'elettrone $e = 1.60 \times 10^{-19}$ C
+- Costante di Planck $h = 6.63 \times 10^{-34}$ J·s
 
 **Topic:** [[Modern-Quantum Physics]], [[Oscillations & Waves]]
 **Metodi:** [[de Broglie Relation (metodo)|de Broglie Relation]], [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]

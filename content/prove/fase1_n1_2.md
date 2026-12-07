@@ -10,6 +10,17 @@ pdf: gare di altri paesi/Brasile/OBF2025_Provas/fase1_n1.pdf
 cluster: Termodinamica
 n_problemi: '20'
 tags:
+  - topic/conservation-of-energy
+  - topic/newtonian-mechanics
+  - topic/oscillations-e-waves
+  - topic/astrophysics
+  - topic/gravitation
+  - topic/rigid-body-statics
+  - topic/conservation-of-momentum
+  - topic/thermodynamics
+  - topic/fluid-mechanics
+  - topic/modern-quantum-physics
+  - topic/wave-optics
   - kg/prova
   - anno/2025
   - paese/Brasile

@@ -68,11 +68,11 @@ L'asse terrestre è inclinato di $23°27'$ rispetto alla normale al piano dell'o
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Asse terrestre**
+Earth's axis
 
-The Earth's axis is tilted $23°27'$ from the normal to the plane of orbit. Two identical solar panels are placed parallel to the Earth's surface, one at the equator and one at the north pole. At noon on the summer solstice, what is the ratio of solar power received from the equator panel to that received from the north pole panel? Note: Any influence due to the earth's atmosphere is ignored and the Sun is assumed to be far enough away to consider parallels to its rays reaching Earth.
+The Earth's axis is inclined by $23°27'$ relative to the normal to the orbital plane. Two identical solar panels are positioned parallel to the Earth's surface, one at the equator and one at the North Pole. At noon on the summer solstice, what is the ratio of the solar power received by the panel at the equator to that received by the panel at the North Pole? Note: neglect any influence due to the Earth's atmosphere, and assume that the Sun is far enough away that its rays reaching Earth can be considered parallel.
 
-*Unità di misura:* adimensionale. *Precisione richiesta:* $0.5\%$.
+*Unit of measurement:* dimensionless. *Required precision:* $0.5\%$.
 
 **Topic:** [[Astrophysics]], [[Geometric Optics]]
 **Metodi:** [[Vector Decomposition (metodo)|Vector Decomposition]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -179,12 +179,17 @@ Un'enorme navicella spaziale ha la forma di un cilindro cavo di raggio $1.00\ \t
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Astronaut juggler**
+Juggling Astronaut
 
-An enormous spacecraft has the shape of a hollow cylinder of radius $1.00\ \text{km}$ and rotates about its axis at an angular velocity such that an astronaut standing on the wall feels an acceleration equal to $g$. An astronaut in such a position throws a small ball upward with a speed of $10.0\ \text{m/s}$. The ball lands on the floor of the spacecraft in a position different from the one in which the astronaut is. How far must he walk, at minimum, to reach the ball?
+A huge spacecraft is shaped like a hollow cylinder with radius $1.00\ \text{km}$ and rotates about its axis at an angular velocity such that an astronaut standing on the wall experiences an acceleration equal to $g$. An astronaut in that position throws a ball upward with a speed of $10.0\ \text{m/s}$. The ball lands on the floor of the spacecraft at a position different from where the astronaut is. What is the minimum distance the astronaut must walk to reach the ball?
 
 *Unit of measurement:* m. *Required precision:* $0.5\%$.
 
+**Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Ball (object)|Ball]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1JmbiUk4Kt2bJ4K49BIpjgIc4tBqbzvhZ/view)
 **Answer:** **1.35634 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
 
 
@@ -223,6 +228,8 @@ Suppose that the Earth's atmosphere is composed of $N$ identical molecules, each
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1JmbiUk4Kt2bJ4K49BIpjgIc4tBqbzvhZ/view)
 **Answer:** **44.02185** · [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
+
+
 
 <span class="atom-split" id="q07" data-atom="q07" data-title="GaS 2023 Qualifica Teorica — Problema 7" data-tags="nazione/italia,tipo-gara/squadre,livello/qualifica,difficolta/2,multidisciplina/mono,topic/circuits,argomento/meccanica,object/resistor"></span>
 
@@ -399,19 +406,24 @@ Superman tenta di bere l'acqua di un lago usando una cannuccia lunga più di $2\
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1JmbiUk4Kt2bJ4K49BIpjgIc4tBqbzvhZ/view)
 **Risposta:** **10.33227 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Superman and the straw**
+Superman and the Straw
 
-Superman tries to drink the water of a lake using a straw longer than $2\ \text{km}$, but he fails. What is, at most, the height above the lake level reached by the water in the straw?
+Superman tries to drink water from a lake using a straw more than $2\ \text{km}$ long, but he can't succeed. What is the maximum height above the lake's surface that the water in the straw can reach?
 
 *Unit of measurement:* m. *Required precision:* $0.5\%$.
 
+**Topic:** [[Fluid Mechanics]]
+**Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1JmbiUk4Kt2bJ4K49BIpjgIc4tBqbzvhZ/view)
 **Answer:** **10.33227 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
 
 
@@ -431,7 +443,7 @@ All'interno di un tubo verticale di altezza $h$ e raggio $R \ll h$ viene lasciat
 **Topic:** [[Conservation of Momentum]], [[Conservation of Energy]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Ball (object)|Ball]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1JmbiUk4Kt2bJ4K49BIpjgIc4tBqbzvhZ/view)
 **Risposta:** **6.95041** · [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
 
@@ -447,9 +459,11 @@ Inside a vertical tube of height $h$ and radius $R \ll h$, a ball of mass $M$ is
 **Topic:** [[Conservation of Momentum]], [[Conservation of Energy]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Ball (object)|Ball]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1JmbiUk4Kt2bJ4K49BIpjgIc4tBqbzvhZ/view)
 **Answer:** **6.95041** · [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
+
+
 
 <span class="atom-split" id="q13" data-atom="q13" data-title="GaS 2023 Qualifica Teorica — Problema 13" data-tags="nazione/italia,tipo-gara/squadre,livello/qualifica,difficolta/2,multidisciplina/bi,topic/rotational-dynamics,topic/gravitation,argomento/meccanica,object/planet"></span>
 
@@ -481,6 +495,8 @@ The Little Prince, with mass $50\ \text{kg}$, lives on a uniform spherical aster
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1JmbiUk4Kt2bJ4K49BIpjgIc4tBqbzvhZ/view)
 **Answer:** **1.92178** · [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
+
+
 
 <span class="atom-split" id="q14" data-atom="q14" data-title="GaS 2023 Qualifica Teorica — Problema 14" data-tags="nazione/italia,tipo-gara/squadre,livello/qualifica,difficolta/2,multidisciplina/mono,topic/thermodynamics,argomento/meccanica,object/gas,object/piston,object/tank-container"></span>
 
@@ -516,7 +532,7 @@ Uno scienziato americano ha sintetizzato un nuovo gas e ne vuole studiare le pro
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Curve Fitting (metodo)|Curve Fitting]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Unit Conversion (competenza)|Unit Conversion]]
-**Objects:** [[Gas (object)|Gas]], [[Piston (object)|Piston]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Piston (object)|Piston]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1JmbiUk4Kt2bJ4K49BIpjgIc4tBqbzvhZ/view)
 **Risposta:** **1.53640** · [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
 
@@ -551,6 +567,6 @@ An American scientist has synthesized a new gas and wants to study its thermodyn
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Curve Fitting (metodo)|Curve Fitting]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Unit Conversion (competenza)|Unit Conversion]]
-**Objects:** [[Gas (object)|Gas]], [[Piston (object)|Piston]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Piston (object)|Piston]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1JmbiUk4Kt2bJ4K49BIpjgIc4tBqbzvhZ/view)
 **Answer:** **1.53640** · [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)

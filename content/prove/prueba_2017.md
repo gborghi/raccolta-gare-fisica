@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 2017 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/gas,object/pipe-tube"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 2017 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/gas,object/pipe-tube,topic/thermodynamics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -93,171 +93,117 @@ calcule la velocidad (en cm/s) del flujo de aire en el conducto.
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Continuity Equation (metodo)|Continuity Equation]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Unit Conversion (competenza)|Unit Conversion]]
-**Objects:** [[Gas (object)|Gas]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Gas (object)|Gas]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1SFr3vYpYyMtKTUuqk0A6etAaOzDvzN-1/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 1
-Calore umano
+Problema 1 Calore Umano
 
-Secondo la Guida alimentare 2017 dell'Organizzazione mondiale della sanità, un essere
-L'uomo adulto dovrebbe consumare 2000 Kcal al giorno. In un modo o nell'altro, tutta quell'energia
-finisce per essere caldo e trasmesso all'ambiente circostante.
+Secondo la Guida alimentare 2017 dell'Organizzazione mondiale della sanità, un essere umano adulto dovrebbe consumare 2000 kcal al giorno. In un modo o nell'altro, tutta questa energia finisce per essere trasformata in calore e trasferita all'ambiente circostante.
 
-Supponendo che un essere umano adulto consuma quante calorie al giorno,
+Supponendo che un essere umano adulto consumi tale quantità di calorie al giorno,
 
-a) calcolare la potenza termica (in W) trasmessa, per l'ambiente circostante, da tale essere
-- Un uomo adulto.
+a) calcola la potenza termica (in W) ceduta all'ambiente circostante da quell'essere
+essere umano adulto.
 
-Secondo i manuali di costruzione, il flusso di calore $q$
-per unità di area (in $\text{W/m}^2$), attraverso un muro di
-spessore $d$, espresso come
+Secondo i manuali di costruzione, il flusso di calore $q$ per unità di area (in $\text{W/m}^2$), attraverso un muro di spessore $d$, si esprime come
 
 $$q = (T_i - T_e)\,\lambda/d,$$
 
-dove $T_i$ è la temperatura interna, $T_e$ è la temperatura
-exterior y $\lambda$ es el coeficiente de conductividad térmica del
-materiale.
-Un flusso positivo è interpretato come calore che esce attraverso
-Il muro, e un negativo come calore che entra.
+dove $T_i$ è la temperatura interna, $T_e$ è la temperatura esterna e $\lambda$ è il coefficiente di conducibilità termica del materiale. Un flusso positivo va interpretato come calore che esce attraverso il muro, e uno negativo come calore che entra.
 
-Supponiamo che la classe di una scuola rurale sia un parallelepied di 3 m di altezza, 5 m di altezza.
-Larghezza e lunghezza di 8 m, le pareti sono di mattoni ($\lambda = 0{,}56\ \text{W m}^{-1}\,^\circ\text{C}^{-1}$) di 30 cm di
-La spessura del calore attraverso il pavimento e il tetto può essere disprezzata, e che il
-Il flusso di calore attraverso le porte e le finestre è lo stesso di se fossero parte delle
-- Le mura. Supponiamo anche che in classe ci siano 20 studenti (equivalenti a uno ogni uno).
-L'adulto e l'insegnante, e che ciascuno di loro consuma le calorie raccomandate per il ciclo di vita.
-la guida alimentare. Se la temperatura esterna è costante, dopo un certo periodo di tempo
-relativamente breve, la temperatura all'interno della classe raggiungerà uno stato
-stazionario, cioè non cambierà più con il tempo.
+Si supponga che l'aula di una scuola rurale sia un parallelepipedo alto 3 m, largo 5 m e lungo 8 m, che i muri siano in mattoni ($\lambda = 0{,}56\ \text{W m}^{-1}\,^\circ\text{C}^{-1}$) spessi 30 cm, che il flusso di calore attraverso il pavimento e il soffitto possa essere trascurato, e che il flusso di calore attraverso porte e finestre sia lo stesso che se facessero parte dei muri. Si supponga inoltre che nell'aula ci siano 20 alunni (ciascuno equivalente a un adulto) e un'insegnante, e che ciascuno consumi la quantità di calorie raccomandata dalla Guida Alimentare. Se la temperatura esterna è costante, dopo un tempo relativamente breve la temperatura all'interno dell'aula raggiungerà uno stato stazionario, vale a dire che non cambierà più nel tempo.
 
-b) Calcolare la temperatura all'interno della classe una volta raggiunto lo stato di stazionarietà,
-considerando i casi in cui la temperatura esterna è $0\ ^\circ\text{C}$, $10\ ^\circ\text{C}$, $20\ ^\circ\text{C}$,
-$30\ ^\circ\text{C}$ y $40\ ^\circ\text{C}$.
+b) Calcoli la temperatura all'interno dell'aula una volta raggiunto lo stato stazionario,
+Considerando i casi in cui la temperatura esterna è di $0\ ^\circ\text{C}$, $10\ ^\circ\text{C}$, $20\ ^\circ\text{C}$, $30\ ^\circ\text{C}$ e $40\ ^\circ\text{C}$.
 
-In una giornata con temperatura esterna $0\ ^\circ\text{C}$, e nelle stesse condizioni di (b),
-si desidera mantenere l'interno della classe a una temperatura $20\ ^\circ\text{C}$.
+In una giornata con una temperatura esterna di $0\ ^\circ\text{C}$, e nelle stesse condizioni del punto (b), si intende mantenere l'interno dell'aula a una temperatura di $20\ ^\circ\text{C}$.
 
-c) Calcolare la potenza termico (in W) da fornire a un riscaldatore per
-mantenere tale temperatura interna.
+c) Calcoli la potenza termica (in W) che deve erogare un riscaldatore per
+Mantenere detta temperatura interna.
 
-In una giornata con temperatura esterna $40\ ^\circ\text{C}$, e nelle stesse condizioni di (b),
-si desidera mantenere l'interno della classe a una temperatura $20\ ^\circ\text{C}$.
+In una giornata con una temperatura esterna di $40\ ^\circ\text{C}$, e nelle stesse condizioni del punto (b), si intende mantenere l'interno dell'aula a una temperatura di $20\ ^\circ\text{C}$.
 
-d) Calcolare la potenza termico (in W) da fornire da un condizionatore d'aria
-per mantenere tale temperatura interna.
+d) Calcoli la potenza termica (in W) che deve fornire un condizionatore d'aria
+per mantenere detta temperatura interna.
 
-Ora supponiamo che l'energia ottenuta dal metabolismo dei cibi proviene dalla
-reazione
+Ora supponga che l'energia ottenuta dal metabolismo degli alimenti provenga dalla reazione
 
 $$\text{C}_6\text{H}_{12}\text{O}_6 + 6\,\text{O}_2 \to 6\,\text{CO}_2 + 6\,\text{H}_2\text{O} + E \quad (1)$$
 
-Questa reazione indica che per ogni mol di glucosio ($\text{C}_6\text{H}_{12}\text{O}_6$) sono necessari 6 mol di glucosio.
-Oggene molecolare ($\text{O}_2$), che viene preso dall'aria e che durante questa reazione viene rilasciato
-263 Kcal di energia ($E$).
+Questa reazione indica che per ogni mole di glucosio ($\text{C}_6\text{H}_{12}\text{O}_6$) sono necessarie 6 mole di ossigeno molecolare ($\text{O}_2$), prelevato dall'aria, e che durante questa reazione vengono rilasciate 263 Kcal di energia ($E$).
 
-e) Calcolare quante molli di ossigeno dell'aria un essere umano consuma ogni giorno.
+e) Calcoli quanti moli di ossigeno presente nell'aria consuma un essere umano ogni giorno.
 
-Sapendo che un mol d'aria è composto da 0,78 mol di azoto molecolare,
-0,21 mol di $\text{O}_2$ e 0,01 mol di argone e supponendo l'aria come gas ideale
-diametrico,
+Sapendo che un mole di aria è composto da 0,78 moli di azoto molecolare, 0,21 moli di $\text{O}_2$ e 0,01 moli di argon, e supponendo che l'aria sia un gas ideale diatomico,
 
-f) calcolare il flusso d'aria in l/h (a pressione di 1 atm) che deve entrare nella classe del
-(b) per soddisfare questa domanda di $\text{O}_2$.
+f) Calcoli la portata d'aria in l/h (a una pressione di 1 atm) che deve entrare nell'aula del punto (b) per soddisfare questa richiesta di $\text{O}_2$.
 
-g) se l'aria del punto (f) entra attraverso un tubo cilindrico di 100 mm di diametro,
-Calcolare la velocità (in cm/s) del flusso d'aria nel conducto.
+g) Se l'aria del punto (f) entra attraverso un condotto cilindrico di 100 mm di diametro, calcoli la velocità (in cm/s) del flusso d'aria nel condotto.
 
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Continuity Equation (metodo)|Continuity Equation]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Unit Conversion (competenza)|Unit Conversion]]
-**Objects:** [[Gas (object)|Gas]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Gas (object)|Gas]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1SFr3vYpYyMtKTUuqk0A6etAaOzDvzN-1/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-The problem is 1
-Human heat
+Problem 1: Human Heat
 
-According to the World Health Organization's 2017 Food Guide, a human being
-An adult human should consume 2,000 Kcal per day. One way or another, all that energy
-It is then converted into heat and transmitted to the surrounding environment.
+According to the 2017 World Health Organization Food Guide, an adult human should consume 2000 kcal per day. One way or another, all that energy ends up being converted into heat and transferred to the surrounding environment.
 
-Assuming an adult human consumes that much calories per day,
+Assuming that an adult human being consumes that number of calories per day,
 
-(a) calculate the thermal power (in W) delivered to the surrounding environment by that being
-adult human.
+a) Calculate the thermal power (in W) delivered to the surrounding medium by that being
+Adult human.
 
-According to the construction manuals, the heat flow $q$
-per unit area (in $\text{W/m}^2$), through a wall of
-thickness $d$, expressed as
+According to construction manuals, the heat flux $q$ per unit area (in $\text{W/m}^2$), through a wall of thickness $d$, is expressed as
 
 $$q = (T_i - T_e)\,\lambda/d,$$
 
-where $T_i$ is the internal temperature, $T_e$ is the temperature
-exterior y $\lambda$ es el coeficiente de conductividad térmica del
-the material.
-A positive flow is interpreted as heat coming out through
-And one negative as heat enters.
+where $T_i$ is the indoor temperature, $T_e$ is the outdoor temperature, and $\lambda$ is the thermal conductivity coefficient of the material. A positive flow is interpreted as heat leaving through the wall, and a negative flow as heat entering.
 
-Suppose the classroom of a rural school is a 3 m high, 5 m high,
-wide and 8 m long, the walls are of brick ($\lambda = 0{,}56\ \text{W m}^{-1}\,^\circ\text{C}^{-1}$) of 30 cm
-thickness, that the heat flow through the floor and ceiling can be neglected, and that the
-The heat flow through doors and windows is the same as if they were part of the
-walls. Suppose there are 20 pupils in the classroom (equivalent to one each).
-The number of calories consumed by each adult (or adult) and a teacher (or teacher) is the recommended number of calories consumed by each adult.
-The food guide. If the outside temperature is constant, after a while
-relatively short, the temperature inside the classroom will reach a state of
-stationary, which means it won't change over time.
+Suppose that a classroom in a rural school is a rectangular parallelepiped 3 m high, 5 m wide, and 8 m long; that the walls are made of brick ($\lambda = 0{,}56\ \text{W m}^{-1}\,^\circ\text{C}^{-1}$) 30 cm thick; that the heat flow through the floor and the ceiling can be neglected; and that the heat flow through doors and windows is the same as if they were part of the walls. Also suppose that there are 20 students in the classroom (each equivalent to one adult) and one teacher, and that each of them consumes the number of calories recommended by the Dietary Guidelines. If the outdoor temperature is constant, after a relatively short time the temperature inside the classroom will reach a steady state—that is, it will no longer change over time.
 
-(b) Calculate the temperature inside the classroom once stationary status is reached;
-having regard to the cases where the outside temperature is $0\ ^\circ\text{C}$, $10\ ^\circ\text{C}$, $20\ ^\circ\text{C}$,
-$30\ ^\circ\text{C}$ y $40\ ^\circ\text{C}$.
+b) Calculate the temperature inside the classroom once the steady state has been reached,
+Considering the cases where the outdoor temperature is $0\ ^\circ\text{C}$, $10\ ^\circ\text{C}$, $20\ ^\circ\text{C}$, $30\ ^\circ\text{C}$, and $40\ ^\circ\text{C}$.
 
-On a day with an outside temperature of $0\ ^\circ\text{C}$, and under the same conditions as point (b),
-the interior of the classroom is to be maintained at $20\ ^\circ\text{C}$.
+On a day with an outdoor temperature of $0\ ^\circ\text{C}$, and under the same conditions as in point (b), it is desired to maintain the interior of the classroom at a temperature of $20\ ^\circ\text{C}$.
 
-(c) Calculate the thermal power (in W) to be delivered by a heater to
-maintain this indoor temperature.
+c) Calculate the thermal power (in W) that a heater must deliver to
+Maintain said indoor temperature.
 
-On a day with an outside temperature of $40\ ^\circ\text{C}$, and under the same conditions as point (b),
-the interior of the classroom is to be maintained at $20\ ^\circ\text{C}$.
+On a day with an outdoor temperature of $40\ ^\circ\text{C}$, and under the same conditions as in point (b), it is desired to maintain the interior of the classroom at a temperature of $20\ ^\circ\text{C}$.
 
-(d) Calculate the thermal power (in W) to be delivered by an air conditioner
-to maintain this internal temperature.
+d) Calculate the thermal power (in W) that an air conditioner must deliver.
+to maintain said indoor temperature.
 
-It is therefore necessary to establish the principle of subsidiarity.
-reaction
+Now suppose that the energy obtained from food metabolism comes from the reaction
 
 $$\text{C}_6\text{H}_{12}\text{O}_6 + 6\,\text{O}_2 \to 6\,\text{CO}_2 + 6\,\text{H}_2\text{O} + E \quad (1)$$
 
-This reaction indicates that 6 moles of glucose are needed per mole of glucose ($\text{C}_6\text{H}_{12}\text{O}_6$).
-Molecular oxygen ($\text{O}_2$), which is taken from the air and released during this reaction
-263 Kcal de energía ($E$).
+This reaction indicates that for each mole of glucose ($\text{C}_6\text{H}_{12}\text{O}_6$), 6 moles of molecular oxygen ($\text{O}_2$) are required; this oxygen is drawn from the air, and 263 kcal of energy ($E$) are released during this reaction.
 
-(e) Calculate how many moles of oxygen an individual consumes from the air each day.
+e) Calculate how many moles of oxygen from the air a human being consumes each day.
 
-Knowing that one mole of air is made up of 0.78 mole of molecular nitrogen,
-0,21 moles of $\text{O}_2$ and 0,01 moles of Argon and assuming air as an ideal gas
-the diatomic,
+Knowing that one mole of air consists of 0.78 moles of molecular nitrogen, 0.21 moles of $\text{O}_2$, and 0.01 moles of argon, and assuming that air is a diatomic ideal gas,
 
-(f) calculate the air flow in l/h (at 1 atm pressure) to enter the classroom of the
-(b) to meet this demand for $\text{O}_2$.
+f) Calculate the air flow rate in l/h (at a pressure of 1 atm) that must enter the classroom from point (b) to meet this demand of $\text{O}_2$.
 
-(g) If the air from point (f) enters through a cylindrical tube 100 mm in diameter,
-calculate the velocity (in cm/s) of the air flow in the duct.
+g) If the air from point (f) enters through a cylindrical duct with a diameter of 100 mm, calculate the velocity (in cm/s) of the air flow in the duct.
 
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Continuity Equation (metodo)|Continuity Equation]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Unit Conversion (competenza)|Unit Conversion]]
-**Objects:** [[Gas (object)|Gas]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Gas (object)|Gas]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1SFr3vYpYyMtKTUuqk0A6etAaOzDvzN-1/view)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 2017 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/droplet,object/capacitor,object/electron,object/coil"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 2017 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/droplet,object/capacitor,object/electron,object/coil,topic/electrostatics,topic/newtonian-mechanics,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -356,85 +302,51 @@ g) A partir del gráfico de la figura 3, determine la constante de proporcionali
 
 Problema 2
 
-Nota: Prendere l'accelerazione della gravità come $g = 9{,}8\ \text{m s}^{-2}$.
+Nota: prendere l'accelerazione di gravità pari a $g = 9{,}8\ \text{m s}^{-2}$.
 
-1ra. Parte
-Robert Millikan e Hervey Fletcher nel 1909 fecero uno degli esperimenti più
-Le cose più importanti della fisica del XX secolo. Questi ricercatori hanno ottenuto, con le loro misurazioni,
-Per determinare la carica elettrica di un elettrone, si è misurata la velocità di gocce di
-olio, elettricamente caricato, in presenza o in assenza di un campo elettrico
-Uniforme.
-Nei loro esperimenti, mettevano gocce di olio dentro una camera formata da due
-di piastrelle metalliche parallele e orizzontali, separate da una distanza $d = 10$ mm. - Quelli
-le schede, erano collegate a una fonte di tensione come schematizzato nella figura 1.
-Per generare le gocce di olio elettricamente cariche, i ricercatori hanno usato
-un spruzzatore.
+1ª Parte Robert Millikan e Hervey Fletcher condussero, nel 1909, uno degli esperimenti più rilevanti della fisica del XX secolo. Questi ricercatori, con le loro misurazioni, riuscirono a determinare la carica elettrica di un elettrone; a tal fine, misurarono la velocità di gocce d'olio cariche elettricamente in presenza e in assenza di un campo elettrico uniforme. Nei loro esperimenti, collocavano gocce d'olio all'interno di una camera formata da due piastre metalliche parallele e orizzontali, distanti $d = 10$ mm. Tali piastre erano collegate a una sorgente di tensione, come schematizzato nella figura 1. Per generare le gocce d'olio cariche elettricamente, i ricercatori utilizzavano un nebulizzatore.
 
-Figura 1. Stigma del dispositivo di Millikan e Fletcher.
+Figura 1. Schema del dispositivo di Millikan e Fletcher.
 
-Se supponiamo che le gocce siano sfere che sono cariche negativamente, è possibile
-determinare la carica di un elettrone misurando la carica elettrica di tali gocce.
+Se si considerano le goccioline come sfere cariche negativamente, è possibile determinare la carica di un elettrone misurando la carica elettrica di tali goccioline.
 
-Poiché le gocce sono molto piccole, occorre tenere conto dell'effetto dell'aria
-- di quelle stesse. Cioè, le gocce si muovono in un fluido (aria) che esercita, oltre
-La forza di attrito, a causa della viscosità dell'aria, ha un
-Il senso opposto al movimento della goccia e il suo modulo è proporzionale alla sua velocità.
+Poiché le gocce sono molto piccole, è necessario tenere conto dell'effetto dell'aria su di esse. Vale a dire che le gocce si muovono in un fluido (l'aria) che, oltre alla spinta, esercita una forza di attrito dovuta alla viscosità dell'aria; questa forza ha verso opposto a quello del moto della goccia e il suo modulo è proporzionale alla sua velocità.
 
 Per un corpo sferico, la forza di attrito è data da,
 
 $$F_D = -6\,\pi\, r\, \eta\, v$$
 
-dove $\eta$ è la viscosità del fluido e $r$ è il raggio della goccia.
-Per l'aria, $\eta = 1{,}8\times10^{-5}\ \text{Pa s}^{-1}$.
+dove $\eta$ è la viscosità del fluido e $r$ è il raggio della goccia. Per l'aria, $\eta = 1{,}8\times10^{-5}\ \text{Pa s}^{-1}$.
 
-Poiché la forza di attrito si oppone al movimento, si arriva a una situazione in cui la forza di attrito si oppone al movimento.
-l'accelerazione della goccia è zero e raggiunge (la goccia) una velocità costante chiamata
-velocità terminale.
-Nella situazione che stiamo affrontando, si assume che i movimenti orizzontali siano
-che la goccia fa solo un movimento verticale.
+Poiché la forza di attrito si oppone al moto, si arriva a una situazione in cui l'accelerazione della goccia è nulla e la goccia raggiunge una velocità costante detta velocità terminale. Nella situazione che stiamo considerando, si assume che i moti orizzontali siano trascurabili, vale a dire che la goccia compie solo un moto verticale.
 
-Per il caso in cui la tensione applicata alle schede è zero, si osserva che un goccio cade
-con velocità terminale $v_1 = 0{,}095\ \text{cm s}^{-1}$.
-a) Sviluppa un diagramma del corpo isolato della goccia di olio.
+Nel caso in cui la tensione applicata alle piastre sia nulla, si osserva che una goccia cade con velocità terminale $v_1 = 0{,}095\ \text{cm s}^{-1}$.
+a) Tracciare un diagramma del corpo libero della goccia d'olio.
 
 b) Sapendo che l'olio ha una densità $\rho = 0{,}92\ \text{g cm}^{-3}$ e che la densità del
-se l'aria è $\rho_a = 0{,}0013\ \text{g cm}^{-3}$, determina il raggio $r$ della goccia di olio.
+aire es $\rho_a = 0{,}0013\ \text{g cm}^{-3}$, determina il raggio $r$ della goccia d'olio.
 
-Se si applica una tensione di 5000 V alle schede, si osserva che, la stessa goccia del punto
-anterior, se mueve hacia arriba con una velocidad terminal $v_2 = 0{,}010\ \text{cm s}^{-1}$.
+Se si applica una tensione di 5000 V alle placche, si osserva che la stessa goccia del punto precedente si muove verso l'alto con una velocità terminale $v_2 = 0{,}010\ \text{cm s}^{-1}$.
 
-c) Determina il campo elettrico generato tra le schede.
+c) Determina il campo elettrico generato tra le piastre.
 
-d) Rendi un diagramma del corpo isolato della goccia di olio per questo caso.
+d) Per questo caso, tracci il diagramma del corpo libero della goccia d'olio.
 
-e) Determina il carico $q$ della goccia di olio.
+e) Determina la carica $q$ della goccia d'olio.
 
-Parte 2
-Prima delle ricerche di Millikan e Fletcher, Thompson realizzò, nel 1897, un
-esperimento in cui è stato possibile determinare il rapporto tra la carica ($e$) e la massa dell'elettrone
-($m_e$), denominato carico specifico ($\varepsilon$). Per questo, ha misurato la deviazione che i cittadini subiscono
-gli elettroni mentre si muovono in un campo magnetico.
+2ª Parte Prima delle ricerche di Millikan e Fletcher, nel 1897 Thompson condusse un esperimento in cui riuscì a determinare il rapporto tra la carica ($e$) e la massa dell'elettrone ($m_e$), denominato rapporto carica/massa specifico ($\varepsilon$). A tal fine, misurò la deviazione subita dagli elettroni mentre si muovono in un campo magnetico.
 
-Attualmente, per determinare la carica specifica dell'elettrone, si utilizza il Tubo di
-Raggio elettronico filipforme. In questo dispositivo, gli elettroni vengono generati da emissione
-Termionici e accelerati da un potenziale elettrico $U$, quindi in una regione
-in cui esiste un campo magnetico uniforme generato da un sistema di bobine
-di Helmholtz. Un schema del dispositivo può essere visto nella figura 2.
+Attualmente, per determinare la carica specifica dell'elettrone, si utilizza il Tubo a Raggi Elettronici Filiformi. In questo dispositivo, gli elettroni vengono generati per emissione termoionica e accelerati da un potenziale elettrico $U$, per poi entrare in una regione in cui è presente un campo magnetico uniforme generato mediante un sistema di bobine di Helmholtz. Uno schema del dispositivo può essere osservato nella figura 2.
 
-Figura 2 Schema del tubo di raggi elettronici filiforme.
+Figura 2. Schema del Tubo a Raggi Elettronici Filiforme.
 
-f) Scrivi un'espressione per la velocità degli elettroni al punto A, del
-Fig. 2, in termini di carico specifico dell'elettrone $\varepsilon$ e potenziale $U$.
+f) Scriva un'espressione per la velocità degli elettroni nel punto A della figura 2, in termini della carica specifica dell'elettrone $\varepsilon$ e del potenziale $U$.
 
-Il campo magnetico $\vec{B}$ generato da una coppia di bobine di Helmholtz è proporzionale alla
-corrente $I$ che circola attraverso le stesse, cioè $B = k I$. Utilizzando le misure della
-Magnitudine del campo magnetico generato dalle bobine di Helmholtz e del corrente
-che circola attraverso di loro, è stato fatto il grafico di figura 3.
+Il campo magnetico $\vec{B}$ generato da una coppia di bobine di Helmholtz è proporzionale alla corrente $I$ che vi circola, cioè $B = k I$. Utilizzando le misurazioni dell'intensità del campo magnetico generato dalle bobine di Helmholtz e della corrente che vi circola, è stato realizzato il grafico della figura 3.
 
-Figura 3 Magnitud del campo magnetico a seconda del corrente
-che circola attraverso le bobine di Helmholtz.
+Figura 3. Intensità del campo magnetico in funzione della corrente che scorre nelle bobine di Helmholtz.
 
-g) Sulla base del grafico di figura 3, determinare la costante di proporzionalità $k$.
+g) A partire dal grafico della figura 3, determini la costante di proporzionalità $k$.
 
 **Topic:** [[Electrostatics]], [[Newtonian Mechanics]], [[Magnetism]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -446,85 +358,51 @@ g) Sulla base del grafico di figura 3, determinare la costante di proporzionalit
 
 Problem 2
 
-Note: Take the acceleration of gravity as $g = 9{,}8\ \text{m s}^{-2}$.
+Note: Take the acceleration due to gravity as $g = 9{,}8\ \text{m s}^{-2}$.
 
-1ra. Part of the
-In 1909, Robert Millikan and Hervey Fletcher conducted one of the most
-The first two are the most important pieces of 20th century physics. These researchers achieved, with their measurements,
-The electric charge of an electron was determined by measuring the velocity of droplets of
-Oil, electrically charged, in the presence or absence of an electric field
-uniform.
-In their experiments, they put drops of oil inside a chamber made up of two
-parallel and horizontal metal plates, separated by a distance $d = 10$ mm. Those
-The electricity supply is the electrical energy supply.
-To generate electrically charged oil droplets, the researchers used
-a sprayer.
+1st Part In 1909, Robert Millikan and Hervey Fletcher carried out one of the most significant experiments in 20th-century physics. Through their measurements, these researchers were able to determine the electric charge of an electron; to do so, they measured the velocity of electrically charged oil droplets in the presence and absence of a uniform electric field. In their experiments, they placed oil droplets inside a chamber formed by two parallel, horizontal metal plates separated by a distance of $d = 10$ mm. Those plates were connected to a voltage source, as schematically shown in Figure 1. To generate the electrically charged oil droplets, the researchers used a sprayer.
 
-Figure 1 is shown. Sketch of the Millikan and Fletcher device.
+Figure 1. Schematic of the Millikan and Fletcher apparatus.
 
-If we assume the droplets as spheres that are negatively charged, it is possible
-determine the charge of an electron by measuring the electric charge of such droplets.
+If we assume that the droplets are negatively charged spheres, it is possible to determine the charge of an electron by measuring the electric charge of these droplets.
 
-Since the droplets are very small, the effect of air must be taken into account.
-about the same. That is, the droplets move in a fluid (air) that exerts, plus
-The force of friction due to the viscosity of the air, this force has a
-The direction of the droplet is opposite to the movement of the droplet and its modulus is proportional to its velocity.
+Since the droplets are very small, it is necessary to take into account the effect of air on them. That is, the droplets move through a fluid (air) which, in addition to buoyancy, exerts a frictional force due to the viscosity of the air; this force acts in the opposite direction to the droplet's motion, and its magnitude is proportional to the droplet's velocity.
 
-For a spherical body, the force of friction is given by,
+For a spherical body, the frictional force is given by,
 
 $$F_D = -6\,\pi\, r\, \eta\, v$$
 
-where $\eta$ is the viscosity of the fluid and $r$ is the radius of the drop.
-For air, $\eta = 1{,}8\times10^{-5}\ \text{Pa s}^{-1}$.
+where $\eta$ is the viscosity of the fluid and $r$ is the radius of the droplet. For air, $\eta = 1{,}8\times10^{-5}\ \text{Pa s}^{-1}$.
 
-As the friction force opposes the motion, a situation is reached where the force of friction is
-The acceleration of the drop is zero and it reaches (the drop) a constant velocity called
-terminal speed.
-In the situation we are discussing, it is assumed that horizontal movements are
-The drop makes only one vertical movement.
+Since the frictional force opposes the motion, a situation is reached in which the droplet's acceleration is zero and the droplet attains a constant speed called the terminal velocity. In the scenario we are considering, it is assumed that horizontal motions are negligible—that is, the droplet undergoes only vertical motion.
 
-For the case where the voltage applied to the plates is zero, a drop is observed
-with terminal speed $v_1 = 0{,}095\ \text{cm s}^{-1}$.
-(a) Draw a body diagram of the oil drop.
+In the case where the voltage applied to the plates is zero, it is observed that a droplet falls with a terminal velocity of $v_1 = 0{,}095\ \text{cm s}^{-1}$.
+a) Draw a free-body diagram of the oil droplet.
 
-(b) Knowing that the oil has a density $\rho = 0{,}92\ \text{g cm}^{-3}$ and that the density of the oil is
-The air is $\rho_a = 0{,}0013\ \text{g cm}^{-3}$, determine the radius $r$ of the oil drop.
+b) Knowing that the oil has a density of $\rho = 0{,}92\ \text{g cm}^{-3}$ and that the density of the
+The area is $\rho_a = 0{,}0013\ \text{g cm}^{-3}$; determine the radius $r$ of the oil droplet.
 
-If a voltage of 5000 V is applied to the plates, and it is observed that the same drop of the point
-The vehicle is moving upwards at a terminal speed $v_2 = 0{,}010\ \text{cm s}^{-1}$.
+If a voltage of 5000 V is applied to the plates, and it is observed that the same droplet from the previous point moves upward with a terminal velocity of $v_2 = 0{,}010\ \text{cm s}^{-1}$.
 
-(c) Determine the electric field generated between the plates.
+c) Determine the electric field generated between the plates.
 
-(d) Draw a body diagram of the oil drop for this case.
+d) Draw a free-body diagram of the oil droplet for this case.
 
-(e) Determine the $q$ load of the oil drop.
+e) Determine the load $q$ of the oil droplet.
 
-Part 2 of the Directive
-Prior to the investigations of Millikan and Fletcher, Thompson conducted, in 1897, a
-experiment where he was able to determine the ratio of the charge ($e$) to the mass of the electron
-($m_e$), called specific load ($\varepsilon$). To this end, he measured the deviation suffered by the
-electrons as they move in a magnetic field.
+Part 2: Prior to the investigations of Millikan and Fletcher, in 1897 Thompson carried out an experiment in which he was able to determine the relationship between the charge ($e$) and the mass of the electron ($m_e$), a relationship known as the specific charge ($\varepsilon$). To this end, he measured the deflection experienced by electrons as they moved in a magnetic field.
 
-Currently, the tube of electron is used to determine the specific charge of the electron.
-Electronic beam with a beam of filament. In this device, electrons are generated by emission
-Thermo- and accelerated by an electric potential $U$, then entering a region
-where a uniform magnetic field is generated by a coil system
-The first is Helmholtz. A diagram of the device can be seen in Figure 2.
+At present, the Filiform Electron Beam Tube is used to determine the specific charge of the electron. In this device, electrons are generated by thermionic emission and accelerated by an electric potential $U$, after which they enter a region where a uniform magnetic field is produced by a Helmholtz coil system. A schematic diagram of the device can be seen in Figure 2.
 
-Figure two. Sketch of the Filiform Electronic Ray Tube.
+Figure 2. Schematic of the Filiform Electron Beam Tube.
 
-(f) Write an expression for the velocity of the electrons in point A, of the
-Figure 2, in terms of the electron specific charge $\varepsilon$ and the potential $U$.
+f) Write an expression for the speed of the electrons at point A in Figure 2, in terms of the specific charge of the electron $\varepsilon$ and the potential $U$.
 
-The magnetic field $\vec{B}$ generated by a pair of Helmholtz coils is proportional to the
-current $I$ circulating through them, i.e. $B = k I$. Using measurements of the
-magnitude of the magnetic field, generated by Helmholtz coils, and current
-And the graph of the circle is shown in Figure 3.
+The magnetic field $\vec{B}$ generated by a pair of Helmholtz coils is proportional to the current $I$ flowing through the coils, that is, $B = k I$. Using measurements of the magnitude of the magnetic field generated by the Helmholtz coils and of the current flowing through them, the graph in Figure 3 was produced.
 
-Figure 3 is shown. Magnetic field magnitude in relation to current
-It's moving through Helmholtz's coils.
+Figure 3. Magnitude of the magnetic field as a function of the current flowing through the Helmholtz coils.
 
-(g) From the graph in Figure 3, determine the proportionality constant $k$.
+g) Using the graph in Figure 3, determine the proportionality constant $k$.
 
 **Topic:** [[Electrostatics]], [[Newtonian Mechanics]], [[Magnetism]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -534,7 +412,7 @@ It's moving through Helmholtz's coils.
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 2017 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/planet,object/star,object/slit,object/screen,object/lens"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 2017 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/planet,object/star,object/slit,object/screen,object/lens,topic/gravitation,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -742,268 +620,173 @@ segundas doble rendijas $d_2$ y el ancho de las rendijas $a_2$. En la di
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 3
-Opposizione Planetaria
+Problema 3 Opposizione Planetaria
 
-Il 21 agosto scorso si è verificato un fenomeno astronomico che è stato divulgato dalla stampa come l'“Eclissi del Secolo”. Alcuni giornali hanno persino riportato che il peso delle persone sulla Terra sarebbe stato influenzato. Questa notizia ci ha fatto pensare… e se facessimo un problema di Astronomia e interazione gravitazionale?
+Lo scorso 21 agosto si è verificato un fenomeno astronomico che sulla stampa è stato reso noto come l'“Eclissi del Secolo”. Alcuni giornali hanno persino riferito che il peso delle persone sulla Terra sarebbe stato influenzato. Questa notizia ci ha fatto riflettere… E se elaborassimo un problema di astronomia e interazione gravitazionale?
 
-In Astronomia, si definisce Opposizione il fenomeno in cui due astri si trovano, rispetto alla Terra, in due punti del cielo diametralmente opposti. La figura 1 mostra Marte in Opposizione al Sole.
+In astronomia, l'opposizione è il fenomeno per cui due corpi celesti si trovano, rispetto alla Terra, in due punti del cielo diametralmente opposti. La figura 1 mostra Marte in opposizione al Sole.
 
-Figura 1: Marte in Opposizione al Sole
+Figura 1: Marte in opposizione al Sole
 
-Nel corso di questo problema, faremo uso delle leggi di Keplero e della legge di interazione gravitazionale di Newton. Le Leggi di Keplero sono
+Nel corso di questo problema, faremo uso delle leggi di Keplero e della legge dell'interazione gravitazionale di Newton. Le leggi di Keplero sono
 
-Prima legge
-Tutti i pianeti si muovono attorno al Sole descrivendo orbite ellittiche.
-Il Sole si trova in uno dei fuochi dell'ellisse.
+1ª Legge: Tutti i pianeti si muovono attorno al Sole descrivendo orbite ellittiche. Il Sole si trova in uno dei fuochi dell'ellisse.
 
-Seconda legge
-Il raggio vettore che unisce un pianeta e il Sole spazza aree uguali in tempi uguali.
+Seconda legge: il raggio vettore che unisce un pianeta al Sole descrive aree uguali in tempi uguali.
 
-Terza Legge
-Vale che per tutti i pianeti, il rapporto tra il periodo di rivoluzione al quadrato e il semiasse maggiore dell'ellisse al cubo rimane costante. Cioè:
+Terza Legge: vale che, per tutti i pianeti, il rapporto tra il quadrato del periodo di rivoluzione e il cubo del semiasse maggiore dell'ellisse rimane costante. Cioè:
 
 $$\frac{T^2}{a^3} = C$$
 
-Dove $T$ è il periodo orbitale (tempo che impiega a fare un giro attorno al
-Sole), $a$ è la distanza media del pianeta dal Sole e $C$ la costante di proporzionalità.
+Dove $T$ è il periodo orbitale (il tempo che impiega per compiere un giro attorno al Sole), $a$ è la distanza media del pianeta dal Sole e $C$ è la costante di proporzionalità.
 
-Nota: nel nostro problema, considereremo che le orbite siano circolari e i fuochi dell'ellisse coincidano con il centro del cerchio. Inoltre le orbite dei pianeti considerati sono situate in uno stesso piano.
+Nota: nel nostro problema, considereremo le orbite circolari e i fuochi dell'ellisse coincidenti con il centro del cerchio. Inoltre, le orbite dei pianeti considerati si trovano nello stesso piano.
 
-Risolvere i seguenti punti:
+Risolva i seguenti punti:
 
-a) Se l'ultima volta che Marte è stato in Opposizione al sole è avvenuta il 22 maggio
-2016, quando avverrà la prossima Opposizione al sole?
+a) Se l'ultima volta che Marte è stato in opposizione al Sole, ciò è avvenuto il 22 maggio di
+2016, quando avverrà la prossima opposizione al Sole?
 
 b) Qual è il raggio dell'orbita del pianeta Marte?
 
-c) Qual è il suo peso sulla superficie di Marte di un astronauta che sulla Terra pesa
-700 N?
-(non tenere conto degli effetti dovuti alla rotazione dei pianeti sui propri assi).
+c) Qual è il peso, sulla superficie di Marte, di un astronauta che sulla Terra pesa
+700 N? (non si tengano in considerazione gli effetti dovuti alla rotazione dei pianeti attorno al proprio asse).
 
-Supponete che, essendo Marte in Opposizione al sole, l'astronauta si trovi nel punto
-P della Figura 1.
+Si supponga che, con Marte in opposizione al Sole, l'astronauta si trovi nel punto P della Figura 1.
 
-d) Qual è la variazione che il suo peso subisce a causa della massima prossimità della Terra rispetto a Marte?
+d) Qual è la variazione che subisce nel suo peso a causa della massima vicinanza?
+della Terra rispetto a Marte?
 
 Dati utili per il problema
 
-Massa di Marte: $6{,}39\times10^{23}\ \text{kg}$
-Periodo orbitale di Marte: 687 giorni
-Periodo orbitale della Terra: 365 giorni
-Massa della Terra: $5{,}972\times10^{24}\ \text{kg}$
-Massa del Sole: $1{,}989\times10^{30}\ \text{kg}$
-Raggio della Terra: 6371 km
-Raggio di Marte: 3390 km
-Velocità della luce: $300000\ \text{km s}^{-1}$
-Costante universale di gravitazione: $G = 6{,}674\times10^{-11}\ \dfrac{\text{N m}^2}{\text{kg}^2}$
+Massa di Marte: $6{,}39\times10^{23}\ \text{kg}$ Periodo orbitale di Marte: 687 giorni Periodo orbitale della Terra: 365 giorni Massa della Terra: $5{,}972\times10^{24}\ \text{kg}$ Massa del Sole: $1{,}989\times10^{30}\ \text{kg}$ Raggio della Terra: 6371 km Raggio di Marte: 3390 km Velocità della luce: $300000\ \text{km s}^{-1}$ Costante universale di gravitazione: $G = 6{,}674\times10^{-11}\ \dfrac{\text{N m}^2}{\text{kg}^2}$
 
-Prova Sperimentale - Livello 1
+Prova Sperimentale - 1st Level
 
-Interferenza da una Doppia Fenditura
+Interferenza da doppia fenditura
 
-Obiettivo Generale
-Verificare sperimentalmente la natura ondulatoria della luce mediante l'osservazione del pattern di interferenza generato da una doppia fenditura.
+Obiettivo generale: verificare sperimentalmente la natura ondulatoria della luce osservando il pattern di interferenza generato da una doppia fenditura.
 
-Introduzione
-Nel 1801 Thomas Young realizzò un esperimento di ottica, il cui risultato può essere spiegato solo considerando che la luce si comporta come un'onda, in contrapposizione alla teoria tradizionale che sosteneva che la luce fosse formata da una corrente di fini particelle.
-Per realizzare l'esperimento, Young utilizzò una sorgente di luce monocromatica, cioè di un solo e determinato colore. Fece incidere la luce proveniente da questa sorgente su una lamina non trasparente che aveva una fenditura sottile, unico luogo attraverso cui la luce poteva passare. Dopo essere passata attraverso questa fenditura, la luce incise su un'altra lamina non trasparente che aveva due fenditure sottili e molto vicine tra loro, come mostrato nella Figura
-1. Grande fu la sorpresa di Young quando osservò che la luce captata su uno schermo, cioè la luce che "emanava" dalle due fenditure, produceva un pattern di frange chiare e scure.
+Introduzione Nel 1801 Thomas Young condusse un esperimento di ottica, il cui risultato può essere spiegato solo supponendo che la luce si comporti come un'onda, in contrasto con la teoria tradizionale secondo cui la luce era costituita da un flusso di particelle sottili. Per condurre l'esperimento, Young utilizzò una sorgente di luce monocromatica, cioè di un unico colore determinato. Fece incidere la luce proveniente da questa sorgente su una lamina non trasparente dotata di una fenditura sottile, unico punto attraverso cui la luce poteva passare. Dopo essere passata attraverso questa fenditura, la luce incise su un'altra lamina non trasparente che presentava due fenditure sottili e molto vicine tra loro, come mostrato nella Figura 1. Fu grande la sorpresa di Young quando osservò che la luce raccolta su uno schermo, cioè la luce che "emanava" dalle due fenditure, produceva un motivo di bande chiare e scure.
 
-Interpretazione
-Per poter interpretare questi risultati, Young dovette supporre un comportamento ondulatorio della luce:
- La luce si comporta come un'onda, la cui lunghezza d'onda associata è legata al colore della luce che si osserva. Cioè, il colore rosso ha una lunghezza d'onda diversa da quella del giallo o del verde.
- La luce emerge dalle fenditure come onde cilindriche, cioè ha fronti d'onda cilindrici (Figura 1).
- I fronti d'onda che incidono sulla lamina con la doppia fenditura emergono con la stessa fase, vale a dire: le onde sono coerenti.
- Le differenze di fase tra due onde sono legate alla differenza tra le distanze che hanno percorso.
- Le onde che "partono" da ciascuna fenditura della seconda lamina (doppia fenditura)
-percorrono distanze diverse fino a raggiungere i punti sullo schermo, per cui arrivano a ogni punto con fasi diverse.
-Figura 1
-Frange luminose
-Frange scure
-Schermo
-Lamina con una fenditura
-Lamina con due fenditure
-Sorgente di luce
- Sovrapponendosi, cioè: sommando onde con fasi diverse si produce una figura di interferenza (figura di frange luminose e scure).
+Interpretazione Per poter interpretare questi risultati, Young dovette ipotizzare un comportamento ondulatorio della luce: la luce si comporta come un'onda, la cui lunghezza d'onda associata è legata al colore della luce osservata. Ciò significa che il colore rosso ha una lunghezza d'onda diversa da quella del giallo o da quella del verde. La luce emerge dalle fenditure come onde cilindriche, vale a dire che ha fronti d'onda cilindrici (Figura 1). I fronti d'onda che incidono sulla lamina con la doppia fenditura emergono con la stessa fase, cioè: le onde sono coerenti. Le differenze di fase tra due onde sono legate alla differenza tra le distanze che hanno percorso. Le onde che "partono" da ciascuna fenditura della seconda lamina (doppia fenditura) percorrono distanze diverse fino a raggiungere i punti sullo schermo, per cui arrivano a ciascun punto con fasi diverse. Figura 1 Frange luminose Frange scure Schermo Lama con una fenditura Lama con due fenditure Sorgente luminosa Sovrapponendosi, cioè sommando onde con fasi diverse, si produce un pattern di interferenza (pattern di frange luminose e scure).
 
-Analisi
-Nella Figura 2 è mostrata schematicamente la disposizione geometrica dell'esperimento e la differenza $\Delta$ tra le distanze che i fronti d'onda percorrono fino a raggiungere un punto di uno schermo molto lontano.
+Analisi Nella Figura 2 è mostrata in modo schematico la disposizione geometrica dell'esperimento e la differenza $\Delta$ tra le distanze percorse dai fronti d'onda fino a raggiungere un punto di uno schermo molto lontano.
 
-La condizione di molto lontana è necessaria per trattare i raggi che raggiungono lo schermo come raggi quasi paralleli e facilitare i calcoli matematici. Così, si può considerare che la differenza di "cammino percorso" $\Delta$ tra i raggi che emergono da una fenditura e quelli che emergono dall'altra fenditura è:
-$$\Delta = d\sin\theta$$
-Dove $d$ è la distanza di separazione tra le fenditure e $\theta$ è l'angolo che posiziona il punto considerato sullo schermo.
-Per non dover mettere uno schermo lontano, si usa di solito una lente "sottile", mediante la quale si ottiene che i raggi paralleli convergano nel fuoco della stessa, dove
-Figura 2
-$\Delta$ d
+La condizione di grande lontananza è necessaria per trattare i raggi che raggiungono lo schermo come raggi quasi paralleli e per facilitare i calcoli matematici. Così, si può considerare che la differenza di “percorso percorso” $\Delta$ tra i raggi che emergono da una fenditura e quelli che emergono dall'altra fenditura sia: $$\Delta = d\sin\theta$$ Dove $d$ è la distanza di separazione tra le fenditure e $\theta$ è l'angolo che posiziona il punto considerato sullo schermo. Per non dover collocare uno schermo lontano, di solito si usa una lente “sottile”, mediante la quale si riesce a far convergere i raggi paralleli nel fuoco della lente stessa, dove Figura 2 $\Delta$ d
 
-Zona ingrandita
-Raggi "quasi" paralleli
-$\Delta$
+Zona ampliata Raggi “quasi” paralleli $\Delta$
 
-d si trova lo schermo. O realizzare questo esperimento usando il nostro occhio, sistema "cornea-cristallino", come lente e la nostra retina come schermo. Se mettiamo la doppia fenditura molto vicina al nostro occhio, possiamo schematizzare la situazione come mostrato nella Figura
-3.
+d si colloca lo schermo. Oppure si può eseguire questo esperimento utilizzando il nostro occhio, il sistema “corneacristallino”, come lente e la nostra retina come schermo. Se mettiamo la doppia fenditura molto vicino al nostro occhio, possiamo schematizzare la situazione come mostrato nella Figura 3.
 
-Come indicato nella figura 3 si percepiranno i raggi che raggiungono la nostra retina, come provenienti da frange luminose situate nello stesso piano in cui si trova la sorgente di luce. Per esempio, sembreranno "provenire" dal punto P' situato a una distanza $y$ dall'asse orizzontale e sul piano in cui si trova la sorgente di luce e con un'inclinazione $\theta$.
-Se l'angolo $\theta$ è piccolo (minore di $15^\circ$) si può considerare:
-$$\Delta \cong d\,\mathrm{tg}\,\theta \cong d\,\frac{y}{D}$$
+Come indicato nella figura 3, i raggi che raggiungono la nostra retina saranno percepiti come provenienti da strisce luminose situate nello stesso piano in cui si trova la sorgente luminosa. Ad esempio, sembreranno “provenire” dal punto P’ situato a una distanza $y$ dall'asse orizzontale e sul piano in cui si trova la sorgente luminosa, con un'inclinazione $\theta$. Se l'angolo $\theta$ è piccolo (minore di $15^\circ$), si può considerare: $$\Delta \cong d\,\mathrm{tg}\,\theta \cong d\,\frac{y}{D}$$
 
-In questo caso, considerando la differenza di cammino "percorso" dai raggi originati in ciascuna fenditura e considerando $\theta$ piccoli, la posizione delle regioni luminose (massimi di interferenza) sarà data da:
-$$y_m = \frac{m\,\lambda\,D}{d}$$ dove $\lambda$ è la lunghezza d'onda della luce che incide sulla doppia fenditura e $m$ è il numero d'ordine del massimo considerato. Ovvero: $m = 0$ (centrale e coincidente con la sorgente di luce),
-$m = \pm1$ (prime frange: a destra e a sinistra di quella centrale), $m = \pm2$ (seconde frange) e così via.
+In questo caso, considerando la differenza di percorso "percorso" dei raggi originati da ciascuna fenditura e considerando $\theta$ piccoli, la posizione delle regioni luminose (massimi di interferenza) sarà data da: $$y_m = \frac{m\,\lambda\,D}{d}$$, dove $\lambda$ è la lunghezza d'onda della luce che incide sulla doppia fenditura e $m$ è l'ordine del massimo considerato. Cioè: $m = 0$ (centrale e coincidente con la sorgente luminosa), $m = \pm1$ (prime frange: a destra e a sinistra di quella centrale), $m = \pm2$ (seconde frange) e così via.
 
-Pattern di frange visualizzato
+Motivo a strisce visualizzato
 
-Figura 3
-$\theta$
-D e
-Retina
-Cornea- Cristallino
-P'
-Sorgente di luce
-Pattern di frange visualizzato
-Occhio
+Figura 3 $\theta$ D y Retina Cornea-Cristallino P’ Fonte di luce Pattern di frange visualizzato Occhio
 
-Nota: Nell'analisi svolta non è stato considerato il fenomeno della diffrazione, il quale fa sì che l'intensità delle regioni luminose non sia la stessa e che svaniscano man mano che aumenta l'ordine del massimo considerato.
+Nota: Nell'analisi effettuata non è stato considerato il fenomeno di diffrazione, il quale fa sì che l'intensità delle regioni luminose non sia la stessa e che queste svaniscano man mano che aumenta l'ordine del massimo considerato.
 
-Proposta Sperimentale
+Proposta sperimentale
 
 Elementi disponibili
 
- Diapositive con doppie fenditure. È stata scritta la separazione tra le prime doppie fenditure $d_1$ e la larghezza delle fenditure $a_1$ e, inoltre, la separazione tra le seconde doppie fenditure $d_2$ e la larghezza delle fenditure $a_2$. Nella di
+Diapositive con doppie fessure. Ha indicato la distanza tra le prime doppie fessure $d_1$ e la larghezza delle fessure $a_1$, nonché la distanza tra le seconde doppie fessure $d_2$ e la larghezza delle fessure $a_2$. Nella di
+
+**Topic:** [[Gravitation]], [[Wave Optics]]
+**Metodi:** [[Kepler's Laws (metodo)|Kepler's Laws]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]], [[Slit (object)|Slit]], [[Screen (object)|Screen]], [[Lens (object)|Lens]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1SFr3vYpYyMtKTUuqk0A6etAaOzDvzN-1/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 3
-Planetary Opposition
+Problem 3 Planetary Opposition
 
-Last August 21, an astronomical phenomenon occurred that was reported in the press as the "Eclipse of the Century." Some newspapers even reported that people's weight on Earth would be affected. This news made us think... what if we make a problem about Astronomy and gravitational interaction?
+Last August 21, an astronomical phenomenon occurred that was publicized in the press as the "Eclipse of the Century." Some newspapers even reported that people's weight on Earth would be affected. This news made us think… what if we created a problem involving astronomy and gravitational interaction?
 
-In Astronomy, Opposition is the phenomenon in which two celestial bodies are, relative to Earth, at two diametrically opposite points in the sky. Figure 1 shows Mars in Opposition to the Sun.
+In astronomy, opposition refers to the phenomenon in which two celestial bodies, relative to Earth, are located at two diametrically opposite points in the sky. Figure 1 shows Mars in opposition to the Sun.
 
 Figure 1: Mars in Opposition to the Sun
 
-Throughout this problem, we will use Kepler's laws and Newton's law of gravitational interaction. Kepler's Laws are
+Throughout this problem, we will use Kepler's laws and Newton's law of gravitational interaction. Kepler's laws are
 
-First law
-All planets move around the Sun describing elliptical orbits.
-The Sun is located at one of the foci of the ellipse.
+First Law: All planets move around the Sun in elliptical orbits. The Sun lies at one of the foci of the ellipse.
 
-Second law
-The radius vector joining a planet and the Sun sweeps out equal areas in equal times.
+Second Law: The radius vector joining a planet and the Sun sweeps out equal areas in equal times.
 
-Third Law
-It holds that for all planets, the ratio between the square of the period of revolution and the cube of the semimajor axis of the ellipse remains constant. That is:
+Third Law: It holds that, for all planets, the ratio of the square of the orbital period to the cube of the semi-major axis of the ellipse remains constant. That is:
 
 $$\frac{T^2}{a^3} = C$$
 
-Where $T$ is the orbital period (time it takes to complete one revolution around the
-Sun), $a$ is the mean distance of the planet from the Sun and $C$ the constant of proportionality.
+Where $T$ is the orbital period (the time it takes to complete one orbit around the Sun), $a$ is the planet's mean distance from the Sun, and $C$ is the proportionality constant.
 
-Note: in our problem, we will consider that the orbits are circular and the foci of the ellipse coincide at the center of the circle. Furthermore, the orbits of the planets considered are located in the same plane.
+Note: In our problem, we will assume that the orbits are circular and that the foci of the ellipse coincide with the center of the circle. Furthermore, the orbits of the planets under consideration lie in the same plane.
 
 Solve the following points:
 
-a) If the last time Mars was in Opposition to the sun occurred on May 22, 2016, when will the next Opposition to the sun occur?
+a) If the last time Mars was in opposition to the Sun was on May 22 of
+2016, when will the next solar eclipse occur?
 
 b) What is the radius of the orbit of the planet Mars?
 
-c) What is the weight on the surface of Mars of an astronaut who weighs 700 N on Earth?
-(do not take into account effects due to the rotation of the planets on their own axes).
+c) What is the weight on the surface of Mars of an astronaut who weighs on Earth
+700 N? (do not take into account effects due to the rotation of the planets on their own axes).
 
-Assume that, with Mars in Opposition to the sun, the astronaut is at point P of Figure 1.
+Suppose that, with Mars in opposition to the Sun, the astronaut is at point P in Figure 1.
 
-d) What is the change experienced in his weight due to the maximum proximity of the Earth with respect to Mars?
+d) What change does its weight undergo due to the maximum proximity?
+of the Earth relative to Mars?
 
 Useful data for the problem
 
-Mass of Mars: $6{,}39\times10^{23}\ \text{kg}$
-Orbital period of Mars: 687 days
-Orbital period of the Earth: 365 days
-Mass of the Earth: $5{,}972\times10^{24}\ \text{kg}$
-Mass of the Sun: $1{,}989\times10^{30}\ \text{kg}$
-Radius of the Earth: 6371 km
-Radius of Mars: 3390 km
-Speed of light: $300000\ \text{km s}^{-1}$
-Universal constant of gravitation: $G = 6{,}674\times10^{-11}\ \dfrac{\text{N m}^2}{\text{kg}^2}$
+Mass of Mars: $6{,}39\times10^{23}\ \text{kg}$ Orbital period of Mars: 687 days Orbital period of Earth: 365 days Mass of Earth: $5{,}972\times10^{24}\ \text{kg}$ Mass of the Sun: $1{,}989\times10^{30}\ \text{kg}$ Radius of Earth: 6371 km Radius of Mars: 3390 km Speed of light: $300000\ \text{km s}^{-1}$ Universal gravitational constant: $G = 6{,}674\times10^{-11}\ \dfrac{\text{N m}^2}{\text{kg}^2}$
 
-Experimental Test - Level 1
+Experimental Test - 1st Level
 
-Double-Slit Interference
+Interference by a Double Slit
 
-General Objective
-Experimentally verify the wave nature of light by observing the interference pattern generated by a double slit.
+General Objective: To experimentally verify the wave nature of light by observing the interference pattern produced by a double slit.
 
-Introduction
-In 1801 Thomas Young performed an optics experiment, whose result can only be explained by considering that light behaves as a wave, as opposed to the traditional theory that held that light was made up of a stream of fine particles.
-To perform the experiment, Young used a source of monochromatic light, that is, of a single and specific color. He made the light coming from this source strike a non-transparent plate that had a thin slit, the only place through which the light could pass. After passing through this slit, the light struck another non-transparent plate that had two thin slits very close to each other, as shown in Figure
-1. Young was greatly surprised when he observed that the light captured on a screen, that is, the light that "emanated" from the two slits, produced a pattern of bright and dark fringes.
+Introduction In 1801, Thomas Young conducted an optics experiment whose result can be explained only by assuming that light behaves like a wave, as opposed to the traditional theory that held that light consisted of a stream of tiny particles. To carry out the experiment, Young used a monochromatic light source—that is, a source of a single, specific color. He directed the light from this source onto an opaque plate that had a narrow slit, the only place through which the light could pass. After passing through this slit, the light fell on another opaque plate that had two narrow slits very close to each other, as shown in Figure 1. Young was greatly surprised when he observed that the light captured on a screen—that is, the light "emanating" from the two slits—produced a pattern of bright and dark bands.
 
-Interpretation
-In order to interpret these results, Young had to assume a wave-like behavior of light:
- Light behaves as a wave, whose associated wavelength is related to the color of the light that is observed. That is, red light has a different wavelength from that of yellow or green.
- Light emerges from the slits as cylindrical waves, that is, it has cylindrical wavefronts (Figure 1).
- The wavefronts that strike the plate with the double slit emerge with the same phase, that is: the waves are coherent.
- The phase differences between two waves is related to the difference between the distances they have traveled.
- The waves that "start" from each slit of the second plate (double slit)
-travel different distances until reaching the points on the screen, so they arrive at each point with different phases.
-Figure 1
-Bright fringes
-Dark fringes
-Screen
-Plate with one slit
-Plate with two slits
-Light source
- When they overlap, that is: when waves with different phases are added, an interference pattern is produced (a pattern of bright and dark fringes).
+Interpretation To be able to interpret these results, Young had to assume a wave-like behavior of light: light behaves like a wave whose associated wavelength is related to the color of the light observed. That is, red light has a different wavelength from that of yellow or green light. Light emerges from the slits as cylindrical waves—that is, it has cylindrical wave fronts (Figure 1). The wave fronts incident on the double-slit plate emerge in phase; in other words, the waves are coherent. The phase difference between two waves is related to the difference between the distances they have traveled. The waves that "emerge" from each slit of the second plate (the double slit) travel different distances before reaching points on the screen, so they arrive at each point with different phases. Figure 1 Bright fringes Dark fringes Screen Single-slit plate Double-slit plate Light source When they superpose—that is, when waves with different phases add together—an interference pattern is produced (a pattern of bright and dark fringes).
 
-Analysis
-Figure 2 schematically shows the geometric arrangement of the experiment and the difference $\Delta$ between the distances traveled by the wavefronts until reaching a point on a very distant screen.
+Analysis: Figure 2 schematically shows the geometric arrangement of the experiment and the difference $\Delta$ between the distances traveled by the wave fronts until they reach a point on a very distant screen.
 
-The very distant condition is necessary to treat the rays that reach the screen as nearly parallel rays and to facilitate the mathematical calculations. Thus, it can be considered that the difference in "path traveled" $\Delta$ between the rays that emerge from one slit and those that emerge from the other slit is:
-$$\Delta = d\sin\theta$$
-Where $d$ is the separation distance between the slits and $\theta$ is the angle that positions the considered point on the screen.
-In order not to have to place a distant screen, a "thin" lens is usually used, by means of which the parallel rays are made to converge at its focus, where
-Figure 2
-$\Delta$ d
+The very distant condition is necessary to treat the rays that reach the screen as nearly parallel rays and to facilitate the mathematical calculations. Thus, the difference in “path traveled” $\Delta$ between the rays emerging from one slit and those emerging from the other slit can be considered to be: $$\Delta = d\sin\theta$$ where $d$ is the separation distance between the slits and $\theta$ is the angle that positions the point under consideration on the screen. To avoid having to use a distant screen, a “thin” lens is usually employed; by means of this lens, parallel rays are made to converge at its focal point, where Figure 2 $\Delta$ d
 
-Enlarged zone
-"Almost" parallel rays
-$\Delta$
+Enlarged zone: “Almost” parallel rays $\Delta$
 
-d the screen is located. Or perform this experiment using our eye, the "corneacrystalline" system, as a lens and our retina as a screen. If we place the double slit very close to our eye, we can schematize the situation as shown in Figure
-3.
+d is where the screen is located. Or carry out this experiment using our eye—the "cornea-lens" system—as a lens and our retina as a screen. If we place the double slit very close to our eye, we can schematize the situation as shown in Figure 3.
 
-As indicated in figure 3, the rays that reach our retina will be perceived as coming from bright fringes located in the same plane where the light source is found. For example, they will appear to "come" from point P' located at a distance $y$ from the horizontal axis and on the plane where the light source is located and with an inclination $\theta$.
-If the angle $\theta$ is small (less than $15^\circ$) it can be considered:
-$$\Delta \cong d\,\mathrm{tg}\,\theta \cong d\,\frac{y}{D}$$
+As indicated in Figure 3, the rays that reach our retina will be perceived as coming from bright bands located in the same plane as the light source. For example, they will appear to "come from" point P', which is at a distance $y$ from the horizontal axis and lies on the plane containing the light source, and which has an inclination of $\theta$. If the angle $\theta$ is small (less than $15^\circ$), one can consider: $$\Delta \cong d\,\mathrm{tg}\,\theta \cong d\,\frac{y}{D}$$
 
-In this case, considering the path difference "traveled" by the rays originating from each slit and considering small $\theta$, the position of the bright regions (interference maxima) will be given by:
-$$y_m = \frac{m\,\lambda\,D}{d}$$ where $\lambda$ is the wavelength of the light incident on the double slit and $m$ is the order number of the maximum considered. That is: $m = 0$ (central and coincident with the light source),
-$m = \pm1$ (first fringes: to the right and to the left of the central one), $m = \pm2$ (second fringes) and so on.
+In this case, considering the "path length" difference traveled by the rays originating at each slit and considering $\theta$ small, the positions of the bright regions (interference maxima) will be given by: $$y_m = \frac{m\,\lambda\,D}{d}$$, where $\lambda$ is the wavelength of the light incident on the double slit and $m$ is the order number of the maximum under consideration. That is: $m = 0$ (central and coinciding with the light source), $m = \pm1$ (first fringes: to the right and to the left of the central one), $m = \pm2$ (second fringes), and so on.
 
-Visualized fringe pattern
+Stripe pattern visualized
 
-Figure 3
-$\theta$
-D and
-Retina
-Cornea- Lens
-P’
-Light source
-Visualized fringe pattern
-Eye
+Figure 3 $\theta$ D y Retina Cornea-Lens P’ Light source Visualized fringe pattern Eye
 
-Note: In the analysis carried out, the diffraction phenomenon has not been considered, which causes the intensity of the bright regions not to be the same and to fade as the order of the maximum considered increases.
+Note: In the analysis carried out, the diffraction phenomenon has not been taken into account; this phenomenon means that the intensities of the bright regions are not the same and that they fade as the order of the maximum considered increases.
 
 Experimental Proposal
 
 Available elements
 
- Slides with double slits. The separation between the first double slits $d_1$ and the width of the slits $a_1$ have been written, and also the separation between the second double slits $d_2$ and the width of the slits $a_2$. In the di
+Slides with double slits. The separation between the first double slits $d_1$ and the slit width $a_1$ has been written, as has the separation between the second double slits $d_2$ and the slit width $a_2$. In the di
+
+**Topic:** [[Gravitation]], [[Wave Optics]]
+**Metodi:** [[Kepler's Laws (metodo)|Kepler's Laws]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]], [[Slit (object)|Slit]], [[Screen (object)|Screen]], [[Lens (object)|Lens]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1SFr3vYpYyMtKTUuqk0A6etAaOzDvzN-1/view)
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Argentina 2017 — Quesito 4" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/gas,object/pipe-tube"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Argentina 2017 — Quesito 4" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/gas,object/pipe-tube,topic/thermodynamics,topic/fluid-mechanics,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -1111,227 +894,141 @@ eléctrico, a una tensión (r.m.s.) de 220 V.
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]], [[Circuits]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Continuity Equation (metodo)|Continuity Equation]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Unit Conversion (competenza)|Unit Conversion]]
-**Objects:** [[Gas (object)|Gas]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Gas (object)|Gas]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1SFr3vYpYyMtKTUuqk0A6etAaOzDvzN-1/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 1
-Calore umano
+Problema 1 Calore Umano
 
-Secondo la Guida alimentare 2017 dell'Organizzazione mondiale della sanità, un essere
-L'uomo adulto dovrebbe consumare 2000 Kcal al giorno. In un modo o nell'altro, tutta quell'energia
-finisce per essere caldo e trasmesso all'ambiente circostante.
+Secondo la Guida alimentare 2017 dell'Organizzazione mondiale della sanità, un essere umano adulto dovrebbe consumare 2000 kcal al giorno. In un modo o nell'altro, tutta quell'energia finisce per essere trasformata in calore e trasferita all'ambiente circostante.
 
-Supponendo che un essere umano adulto consuma quante calorie al giorno,
+Supponendo che un essere umano adulto consumi tale quantità di calorie al giorno,
 
-a) calcolare la potenza termica (in W) trasmessa, per l'ambiente circostante, da tale essere
-- Un uomo adulto.
+a) calcoli la potenza termica (in W) ceduta all'ambiente circostante da quell'essere
+essere umano adulto.
 
-Secondo i manuali di costruzione, il flusso di calore $q$
-per unità di area (in $\text{W/m}^2$), attraverso un muro di
-spessore $d$, espresso come
+Secondo i manuali di costruzione, il flusso di calore $q$ per unità di area (in $\text{W/m}^2$), attraverso un muro di spessore $d$, si esprime come
 
 $$q = (T_i - T_e)\,\lambda/d,$$
 
-dove $T_i$ è la temperatura interna, $T_e$ è la temperatura
-exterior y $\lambda$ es el coeficiente de conductividad térmica del
-materiale.
-Un flusso positivo è interpretato come calore che esce attraverso
-Il muro, e un negativo come calore che entra.
+dove $T_i$ è la temperatura interna, $T_e$ è la temperatura esterna e $\lambda$ è il coefficiente di conducibilità termica del materiale. Un flusso positivo viene interpretato come calore che esce attraverso il muro, e uno negativo come calore che entra.
 
-Supponiamo che la classe di una scuola rurale sia un parallelepied di 3 m di altezza, 5 m di altezza.
-Larghezza e lunghezza di 8 m, le pareti sono di mattoni ($\lambda = 0{,}56\ \text{W m}^{-1}\,^\circ\text{C}^{-1}$) di 30 cm di
-La spessura del calore attraverso il pavimento e il tetto può essere disprezzata, e che il
-Il flusso di calore attraverso le porte e le finestre è lo stesso di se fossero parte delle
-- Le mura. Supponiamo anche che in classe ci siano 20 studenti (equivalenti a uno ogni uno).
-L'adulto e l'insegnante, e che ciascuno di loro consuma le calorie raccomandate per il ciclo di vita.
-la guida alimentare. Se la temperatura esterna è costante, dopo un certo periodo di tempo
-relativamente breve, la temperatura all'interno della classe raggiungerà uno stato
-stazionario, cioè non cambierà più con il tempo.
+Si supponga che l'aula di una scuola rurale sia un parallelepipedo alto 3 m, largo 5 m e lungo 8 m, che i muri siano di mattoni ($\lambda = 0{,}56\ \text{W m}^{-1}\,^\circ\text{C}^{-1}$) spessi 30 cm, che il flusso di calore attraverso il pavimento e il soffitto possa essere trascurato, e che il flusso di calore attraverso porte e finestre sia lo stesso che se facessero parte dei muri. Si supponga inoltre che nell'aula ci siano 20 alunni (ciascuno equivalente a un adulto) e un'insegnante, e che ciascuno consumi la quantità di calorie raccomandata dalla Guida alimentare. Se la temperatura esterna è costante, dopo un tempo relativamente breve la temperatura all'interno dell'aula raggiungerà uno stato stazionario, vale a dire che non cambierà più nel tempo.
 
-b) Calcolare la temperatura all'interno della classe una volta raggiunto lo stato di stazionarietà,
-considerando i casi in cui la temperatura esterna è $0\ ^\circ\text{C}$, $10\ ^\circ\text{C}$, $20\ ^\circ\text{C}$,
-$30\ ^\circ\text{C}$ y $40\ ^\circ\text{C}$.
+b) Calcoli la temperatura all'interno dell'aula una volta raggiunto lo stato stazionario,
+Considerando i casi in cui la temperatura esterna è di $0\ ^\circ\text{C}$, $10\ ^\circ\text{C}$, $20\ ^\circ\text{C}$, $30\ ^\circ\text{C}$ e $40\ ^\circ\text{C}$.
 
-In una giornata con temperatura esterna $0\ ^\circ\text{C}$, e nelle stesse condizioni di (b),
-si desidera mantenere l'interno della classe a una temperatura $20\ ^\circ\text{C}$.
+In una giornata con una temperatura esterna di $0\ ^\circ\text{C}$, e nelle stesse condizioni del punto (b), si intende mantenere l'interno dell'aula a una temperatura di $20\ ^\circ\text{C}$.
 
-c) Calcolare la potenza termico (in W) da fornire a un riscaldatore per
-mantenere tale temperatura interna.
+c) Calcoli la potenza termica (in W) che deve erogare un riscaldatore per
+Mantenere detta temperatura interna.
 
-In una giornata con temperatura esterna $40\ ^\circ\text{C}$, e nelle stesse condizioni di (b),
-si desidera mantenere l'interno della classe a una temperatura $20\ ^\circ\text{C}$.
+In una giornata con una temperatura esterna di $40\ ^\circ\text{C}$, e alle stesse condizioni del punto (b), si intende mantenere l'interno dell'aula a una temperatura di $20\ ^\circ\text{C}$.
 
-d) Calcolare la potenza termico (in W) da fornire da un condizionatore d'aria
-per mantenere tale temperatura interna.
+d) Calcoli la potenza termica (in W) che deve fornire un condizionatore d'aria
+per mantenere detta temperatura interna.
 
-Ora supponiamo che l'energia ottenuta dal metabolismo dei cibi proviene dalla
-reazione
-$$\text{C}_6\text{H}_{12}\text{O}_6 + 6\,\text{O}_2 \to 6\,\text{CO}_2 + 6\,\text{H}_2\text{O} + E \quad (1)$$
+Ora supponga che l'energia ottenuta dal metabolismo degli alimenti provenga dalla reazione $$\text{C}_6\text{H}_{12}\text{O}_6 + 6\,\text{O}_2 \to 6\,\text{CO}_2 + 6\,\text{H}_2\text{O} + E \quad (1)$$
 
-Questa reazione indica che per ogni mol di glucosio ($\text{C}_6\text{H}_{12}\text{O}_6$) sono necessari 6 mol di glucosio.
-Oggene molecolare ($\text{O}_2$), che viene preso dall'aria e che durante questa reazione viene rilasciato
-263 Kcal di energia ($E$).
+Questa reazione indica che per ogni mole di glucosio ($\text{C}_6\text{H}_{12}\text{O}_6$) sono necessarie 6 mole di ossigeno molecolare ($\text{O}_2$), prelevato dall'aria, e che durante questa reazione vengono rilasciate 263 Kcal di energia ($E$).
 
-e) Calcolare quante molli di ossigeno dell'aria un essere umano consuma ogni giorno.
+e) Calcoli quanti moli di ossigeno presente nell'aria consuma un essere umano ogni giorno.
 
-Sapendo che un mol d'aria è composto da 0,78 mol di azoto molecolare,
-0,21 mol di $\text{O}_2$ e 0,01 mol di argone e supponendo l'aria come gas ideale
-diametrico,
+Sapendo che un mole di aria è composto da 0,78 moli di azoto molecolare, 0,21 moli di $\text{O}_2$ e 0,01 moli di argon, e supponendo che l'aria sia un gas ideale diatomico,
 
-f) calcolare il flusso d'aria in l/h (a pressione di 1 atm) che deve entrare nella classe del
-(b) per soddisfare questa domanda di $\text{O}_2$.
+f) Calcoli la portata d'aria in l/h (a una pressione di 1 atm) che deve entrare nell'aula del punto (b) per soddisfare questa richiesta di $\text{O}_2$.
 
-g) se l'aria del punto (f) entra attraverso un tubo cilindrico di 100 mm di diametro,
-Calcolare la velocità (in cm/s) del flusso d'aria nel conducto.
+g) Se l'aria del punto (f) entra attraverso un condotto cilindrico di 100 mm di diametro, calcoli la velocità (in cm/s) del flusso d'aria nel condotto.
 
-h) Se l'aria del punto (f) entra alla temperatura esterna, calcola quanto deve essere
-aumentare la potenza termico del riscaldatore di punto (c) e quanto deve
-aumentare la temperatura dell'aria condizionata di punto (d) per mantenere la
-temperatura desiderata.
+h) Se l'aria del punto (f) entra alla temperatura esterna, calcoli di quanto deve aumentare la potenza termica del riscaldatore del punto (c) e di quanto deve aumentare quella dell'aria condizionata del punto (d), per mantenere la temperatura desiderata.
 
-Supponiamo che il riscaldatore di punto (c) sia di tiro scalo, e bruci gas naturale
-(metano) con ossigeno dell'aria esterna in reazione
-$$\text{CH}_4 + 2\,\text{O}_2 \to \text{CO}_2 + 2\,\text{H}_2\text{O} + E \quad (2)$$
+Si supponga che il riscaldatore del punto (c) sia a tiraggio bilanciato e che bruci gas naturale (metano) con ossigeno dell'aria esterna nella reazione $$\text{CH}_4 + 2\,\text{O}_2 \to \text{CO}_2 + 2\,\text{H}_2\text{O} + E \quad (2)$$
 
-Questa reazione indica che per ogni mol di metano ($\text{CH}_4$) sono necessari due mol di
-L'ossigeno molecolare ($\text{O}_2$) e 210 Kcal di energia ($E$) vengono rilasciati.
-Supponiamo che il gas naturale sia un gas ideale e sia fornito a una pressione di 1,02 atm
-alla temperatura esterna.
+Questa reazione indica che per ogni mole di metano ($\text{CH}_4$) sono necessarie due mole di ossigeno molecolare ($\text{O}_2$) e vengono rilasciate 210 Kcal di energia ($E$). Si supponga che il gas naturale sia un gas ideale e venga fornito a una pressione di 1,02 atm alla temperatura esterna.
 
-i) Calcolare quanti metri cubi di gas naturale per ora consumano questo riscaldatore
-per soddisfare i requisiti di cui al punto (h).
+i) Calcoli quanti metri cubi di gas naturale all'ora consuma questo riscaldatore per soddisfare i requisiti del punto (h).
 
-Supponiamo che il riscaldatore di punto (c) sia elettrico e sia alimentato da una
-centrale termoelettrica, che brucia metano come descritto nella reazione (2). In questo
-In questo caso, il 35% del calore rilasciato nella reazione si trasforma in energia elettrica che è
-Il caldo viene trasmesso senza perdite al riscaldatore, che lo converte in calore per effetto Joule.
-Supponiamo che questo riscaldatore elettrico non perda calore all'esterno.
+Supponga ora che il riscaldatore del punto (c) sia elettrico e sia alimentato da una centrale termoelettrica che brucia metano come descritto nella reazione (2). In questo caso, il 35% del calore liberato nella reazione viene convertito in energia elettrica, la quale viene trasmessa senza perdite al riscaldatore; quest'ultimo la converte in calore per effetto Joule. Supponga che questo riscaldatore elettrico non disperda calore all'esterno.
 
-j) Calcolare quanti metri cubi di gas naturale per ora consumano la centrale per
-che il riscaldatore elettrico possa soddisfare i requisiti di (h).
+j) Calcoli quanti metri cubi di gas naturale all'ora consuma l'impianto affinché il riscaldatore elettrico possa soddisfare i requisiti del punto (h).
 
-k) Calcolare l'intensità (in A) del corrente elettrica fornita al riscaldatore
-di una velocità di velocità di un po' di più di 100 V,
+k) Calcoli l'intensità (in A) della corrente elettrica fornita all'elemento riscaldante elettrico, a una tensione (r.m.s.) di 220 V.
 
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]], [[Circuits]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Continuity Equation (metodo)|Continuity Equation]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Unit Conversion (competenza)|Unit Conversion]]
-**Objects:** [[Gas (object)|Gas]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Gas (object)|Gas]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1SFr3vYpYyMtKTUuqk0A6etAaOzDvzN-1/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-The problem is 1
-Human heat
+Problem 1: Human Heat
 
-According to the World Health Organization's 2017 Food Guide, a human being
-An adult human should consume 2,000 Kcal per day. One way or another, all that energy
-It is then converted into heat and transmitted to the surrounding environment.
+According to the 2017 World Health Organization Food Guide, an adult human should consume 2000 kcal per day. One way or another, all that energy ends up being converted into heat and transferred to the surrounding environment.
 
-Assuming an adult human consumes that much calories per day,
+Assuming that an adult human being consumes that number of calories per day,
 
-(a) calculate the thermal power (in W) delivered to the surrounding environment by that being
-adult human.
+a) Calculate the thermal power (in W) delivered to the surrounding medium by that being
+Adult human.
 
-According to the construction manuals, the heat flow $q$
-per unit area (in $\text{W/m}^2$), through a wall of
-thickness $d$, expressed as
+According to construction manuals, the heat flux $q$ per unit area (in $\text{W/m}^2$), through a wall of thickness $d$, is expressed as
 
 $$q = (T_i - T_e)\,\lambda/d,$$
 
-where $T_i$ is the internal temperature, $T_e$ is the temperature
-exterior y $\lambda$ es el coeficiente de conductividad térmica del
-the material.
-A positive flow is interpreted as heat coming out through
-And one negative as heat enters.
+where $T_i$ is the indoor temperature, $T_e$ is the outdoor temperature, and $\lambda$ is the thermal conductivity coefficient of the material. A positive flow is interpreted as heat leaving through the wall, and a negative flow as heat entering.
 
-Suppose the classroom of a rural school is a 3 m high, 5 m high,
-wide and 8 m long, the walls are of brick ($\lambda = 0{,}56\ \text{W m}^{-1}\,^\circ\text{C}^{-1}$) of 30 cm
-thickness, that the heat flow through the floor and ceiling can be neglected, and that the
-The heat flow through doors and windows is the same as if they were part of the
-walls. Suppose there are 20 pupils in the classroom (equivalent to one each).
-The number of calories consumed by each adult (or adult) and a teacher (or teacher) is the recommended number of calories consumed by each adult.
-The food guide. If the outside temperature is constant, after a while
-relatively short, the temperature inside the classroom will reach a state of
-stationary, which means it won't change over time.
+Suppose that a classroom in a rural school is a rectangular parallelepiped 3 m high, 5 m wide, and 8 m long; that the walls are made of brick ($\lambda = 0{,}56\ \text{W m}^{-1}\,^\circ\text{C}^{-1}$) 30 cm thick; that the heat flow through the floor and the ceiling can be neglected; and that the heat flow through doors and windows is the same as if they were part of the walls. Also suppose that there are 20 students in the classroom (each equivalent to an adult) and one teacher, and that each of them consumes the number of calories recommended by the Dietary Guide. If the outdoor temperature is constant, after a relatively short period of time the temperature inside the classroom will reach a steady state—that is, it will no longer change over time.
 
-(b) Calculate the temperature inside the classroom once stationary status is reached;
-having regard to the cases where the outside temperature is $0\ ^\circ\text{C}$, $10\ ^\circ\text{C}$, $20\ ^\circ\text{C}$,
-$30\ ^\circ\text{C}$ y $40\ ^\circ\text{C}$.
+b) Calculate the temperature inside the classroom once the steady state has been reached,
+Considering the cases where the outdoor temperature is $0\ ^\circ\text{C}$, $10\ ^\circ\text{C}$, $20\ ^\circ\text{C}$, $30\ ^\circ\text{C}$, and $40\ ^\circ\text{C}$.
 
-On a day with an outside temperature of $0\ ^\circ\text{C}$, and under the same conditions as point (b),
-the interior of the classroom is to be maintained at $20\ ^\circ\text{C}$.
+On a day with an outdoor temperature of $0\ ^\circ\text{C}$, and under the same conditions as in point (b), it is desired to maintain the interior of the classroom at a temperature of $20\ ^\circ\text{C}$.
 
-(c) Calculate the thermal power (in W) to be delivered by a heater to
-maintain this indoor temperature.
+c) Calculate the thermal power (in W) that a heater must deliver to
+Maintain said indoor temperature.
 
-On a day with an outside temperature of $40\ ^\circ\text{C}$, and under the same conditions as point (b),
-the interior of the classroom is to be maintained at $20\ ^\circ\text{C}$.
+On a day with an outdoor temperature of $40\ ^\circ\text{C}$, and under the same conditions as in point (b), it is desired to maintain the interior of the classroom at a temperature of $20\ ^\circ\text{C}$.
 
-(d) Calculate the thermal power (in W) to be delivered by an air conditioner
-to maintain this internal temperature.
+d) Calculate the thermal power (in W) that an air conditioner must deliver.
+to maintain said indoor temperature.
 
-It is therefore necessary to establish the principle of subsidiarity.
-reaction
-$$\text{C}_6\text{H}_{12}\text{O}_6 + 6\,\text{O}_2 \to 6\,\text{CO}_2 + 6\,\text{H}_2\text{O} + E \quad (1)$$
+Now suppose that the energy obtained from food metabolism comes from the reaction $$\text{C}_6\text{H}_{12}\text{O}_6 + 6\,\text{O}_2 \to 6\,\text{CO}_2 + 6\,\text{H}_2\text{O} + E \quad (1)$$
 
-This reaction indicates that 6 moles of glucose are needed per mole of glucose ($\text{C}_6\text{H}_{12}\text{O}_6$).
-Molecular oxygen ($\text{O}_2$), which is taken from the air and released during this reaction
-263 Kcal de energía ($E$).
+This reaction indicates that for each mole of glucose ($\text{C}_6\text{H}_{12}\text{O}_6$), 6 moles of molecular oxygen ($\text{O}_2$) are required; this oxygen is drawn from the air, and 263 kcal of energy ($E$) is released during this reaction.
 
-(e) Calculate how many moles of oxygen an individual consumes from the air each day.
+e) Calculate how many moles of oxygen from the air a human being consumes each day.
 
-Knowing that one mole of air is made up of 0.78 mole of molecular nitrogen,
-0,21 moles of $\text{O}_2$ and 0,01 moles of Argon and assuming air as an ideal gas
-the diatomic,
+Knowing that one mole of air consists of 0.78 moles of molecular nitrogen, 0.21 moles of $\text{O}_2$, and 0.01 moles of argon, and assuming that air is a diatomic ideal gas,
 
-(f) calculate the air flow in l/h (at 1 atm pressure) to be entered into the classroom of the
-(b) to meet this demand for $\text{O}_2$.
+f) Calculate the air flow rate in l/h (at a pressure of 1 atm) that must enter the classroom from point (b) to meet this demand of $\text{O}_2$.
 
-(g) If the air from point (f) enters through a cylindrical tube 100 mm in diameter,
-calculate the velocity (in cm/s) of the air flow in the duct.
+g) If the air from point (f) enters through a cylindrical duct with a diameter of 100 mm, calculate the velocity (in cm/s) of the air flow in the duct.
 
-(h) If the air in point (f) enters the outside temperature, calculate how much
-increase the thermal power of the heater in point (c) and how much
-increase the air conditioner of point (d) to maintain the
-the desired temperature.
+h) If the air at point (f) enters at the outdoor temperature, calculate by how much the heating power of the heater at point (c) must be increased, and by how much that of the air conditioner at point (d) must be increased, in order to maintain the desired temperature.
 
-Suppose the heater in point (c) is of a balanced design and burns natural gas
-(methane) with oxygen from outside air in the reaction
-$$\text{CH}_4 + 2\,\text{O}_2 \to \text{CO}_2 + 2\,\text{H}_2\text{O} + E \quad (2)$$
+Suppose that the heater at point (c) is a balanced-draft heater and burns natural gas (methane) with oxygen from outside air in the reaction $$\text{CH}_4 + 2\,\text{O}_2 \to \text{CO}_2 + 2\,\text{H}_2\text{O} + E \quad (2)$$
 
-This reaction indicates that for each mole of methane ($\text{CH}_4$) two moles of methane are needed.
-Molecular oxygen ($\text{O}_2$) and 210 Kcal of energy ($E$) are released.
-Suppose natural gas is an ideal gas and is supplied at a pressure of 1.02 atm
-the outside temperature.
+This reaction indicates that for each mole of methane ($\text{CH}_4$), two moles of molecular oxygen ($\text{O}_2$) are required and 210 kcal of energy ($E$) is released. Assume that natural gas is an ideal gas and is supplied at a pressure of 1.02 atm at the outdoor temperature.
 
-(i) Calculate how many cubic meters of natural gas per hour this heater consumes
-to meet the requirements of point (h).
+i) Calculate how many cubic metres of natural gas per hour this heater consumes to meet the requirements of point (h).
 
-Suppose the heater at point (c) is electric and is powered by a
-thermoelectric power plant, which burns methane as described in the reaction (2). In this
-In this case, 35% of the heat released in the reaction is converted to electrical energy which is
-The heat is transferred to the heater without loss, which converts it to Joule heat.
-Suppose this electric heater doesn't lose heat outside.
+Now suppose that the heater at point (c) is electric and is powered by a thermoelectric power plant that burns methane as described in reaction (2). In this case, 35% of the heat released in the reaction is converted into electrical energy that is transmitted losslessly to the heater; the heater converts this energy into heat by the Joule effect. Suppose that this electric heater does not lose heat to the outside.
 
-(j) Calculate how many cubic meters of natural gas per hour the power plant consumes for
-the electric heater can meet the requirements of point (h).
+j) Calculate how many cubic meters of natural gas per hour the plant consumes so that the electric heater can meet the requirements of point (h).
 
-k) Calculate the intensity (in A) of the electric current supplied to the heater
-Electrical, at a voltage (r.m.s.) of 220 V.
+k) Calculate the current (in A) supplied to the electric heater at an RMS voltage of 220 V.
 
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]], [[Circuits]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Continuity Equation (metodo)|Continuity Equation]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Unit Conversion (competenza)|Unit Conversion]]
-**Objects:** [[Gas (object)|Gas]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Gas (object)|Gas]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1SFr3vYpYyMtKTUuqk0A6etAaOzDvzN-1/view)
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Argentina 2017 — Quesito 5" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/droplet,object/capacitor,object/electron,object/coil"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Argentina 2017 — Quesito 5" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/droplet,object/capacitor,object/electron,object/coil,topic/electrostatics,topic/magnetism,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -1450,105 +1147,63 @@ j) Determine el valor de la masa de un electrón $m_e$.
 
 Problema 2
 
-Nota: Prendere l'accelerazione della gravità come $g = 9{,}8\ \text{m s}^{-2}$.
+Nota: considerare l'accelerazione di gravità pari a $g = 9{,}8\ \text{m s}^{-2}$.
 
-1ra. Parte
-Robert Millikan e Hervey Fletcher nel 1909 fecero uno degli esperimenti più
-Le cose più importanti della fisica del XX secolo. Questi ricercatori hanno ottenuto, con le loro misurazioni,
-Per determinare la carica elettrica di un elettrone, si è misurata la velocità di gocce di
-olio, elettricamente caricato, in presenza o in assenza di un campo elettrico
-Uniforme.
-Nei loro esperimenti, mettevano gocce di olio dentro una camera formata da due
-di piastrelle metalliche parallele e orizzontali, separate da una distanza $d = 10$ mm. - Quelli
-le schede, erano collegate a una fonte di tensione come schematizzato nella figura 1.
-Per generare le gocce di olio elettricamente cariche, i ricercatori hanno usato
-un spruzzatore.
+1ª Parte Robert Millikan e Hervey Fletcher condussero, nel 1909, uno degli esperimenti più rilevanti della fisica del XX secolo. Questi ricercatori, con le loro misurazioni, riuscirono a determinare la carica elettrica di un elettrone; a tal fine, misurarono la velocità di gocce d'olio cariche elettricamente in presenza e in assenza di un campo elettrico uniforme. Nei loro esperimenti, collocavano gocce d'olio all'interno di una camera formata da due piastre metalliche parallele e orizzontali, distanti $d = 10$ mm. Tali piastre erano collegate a una sorgente di tensione, come schematizzato nella figura 1. Per generare le gocce d'olio cariche elettricamente, i ricercatori utilizzavano un nebulizzatore.
 
-Figura 1. Stigma del dispositivo di Millikan e Fletcher.
+Figura 1. Schema del dispositivo di Millikan e Fletcher.
 
-Se supponiamo che le gocce siano sfere che sono cariche negativamente, è possibile
-determinare la carica di un elettrone misurando la carica elettrica di tali gocce.
+Se si considerano le goccioline come sfere cariche negativamente, è possibile determinare la carica di un elettrone misurando la carica elettrica di tali goccioline.
 
-Poiché le gocce sono molto piccole, occorre tenere conto dell'effetto dell'aria
-- di quelle stesse. Cioè, le gocce si muovono in un fluido (aria) che esercita, oltre
-La forza di attrito, a causa della viscosità dell'aria, ha un
-Il senso opposto al movimento della goccia e il suo modulo è proporzionale alla sua velocità.
+Poiché le gocce sono molto piccole, è necessario tenere conto dell'effetto dell'aria su di esse. Vale a dire che le gocce si muovono in un fluido (l'aria) che, oltre alla spinta, esercita una forza di attrito dovuta alla viscosità dell'aria; questa forza ha verso opposto a quello del moto della goccia e il suo modulo è proporzionale alla sua velocità.
 
 Per un corpo sferico, la forza di attrito è data da,
 
 $$F_D = -6\,\pi\, r\, \eta\, v$$
 
-dove $\eta$ è la viscosità del fluido e $r$ è il raggio della goccia.
-Per l'aria, $\eta = 1{,}8\times10^{-5}\ \text{Pa s}^{-1}$.
+dove $\eta$ è la viscosità del fluido e $r$ è il raggio della goccia. Per l'aria, $\eta = 1{,}8\times10^{-5}\ \text{Pa s}^{-1}$.
 
-Poiché la forza di attrito si oppone al movimento, si arriva a una situazione in cui la forza di attrito si oppone al movimento.
-l'accelerazione della goccia è zero e raggiunge (la goccia) una velocità costante chiamata
-velocità terminale.
-Nella situazione che stiamo affrontando, si assume che i movimenti orizzontali siano
-che la goccia fa solo un movimento verticale.
+Poiché la forza di attrito si oppone al moto, si giunge a una situazione in cui l'accelerazione della goccia è nulla e la goccia raggiunge una velocità costante detta velocità terminale. Nella situazione che stiamo considerando, si assume che i moti orizzontali siano trascurabili, vale a dire che la goccia compie un solo moto verticale.
 
-Per il caso in cui la tensione applicata alle schede è zero, si osserva che un goccio cade
-con velocità terminale $v_1 = 0{,}095\ \text{cm s}^{-1}$.
-a) Sviluppa un diagramma del corpo isolato della goccia di olio.
+Nel caso in cui la tensione applicata alle piastre sia nulla, si osserva che una goccia cade con velocità terminale $v_1 = 0{,}095\ \text{cm s}^{-1}$.
+a) Tracciare un diagramma del corpo libero della goccia d'olio.
 
 b) Sapendo che l'olio ha una densità $\rho = 0{,}92\ \text{g cm}^{-3}$ e che la densità del
-se l'aria è $\rho_a = 0{,}0013\ \text{g cm}^{-3}$, determina il raggio $r$ della goccia di olio.
+aire es $\rho_a = 0{,}0013\ \text{g cm}^{-3}$, determina il raggio $r$ della goccia d'olio.
 
-Se si applica una tensione di 5000 V alle schede, si osserva che, la stessa goccia del punto
-anterior, se mueve hacia arriba con una velocidad terminal $v_2 = 0{,}010\ \text{cm s}^{-1}$.
+Se si applica una tensione di 5000 V alle piastre, si osserva che la stessa goccia del punto precedente si muove verso l'alto con una velocità terminale $v_2 = 0{,}010\ \text{cm s}^{-1}$.
 
-c) Determina il campo elettrico generato tra le schede.
+c) Determina il campo elettrico generato tra le piastre.
 
-d) Rendi un diagramma del corpo isolato della goccia di olio per questo caso.
+d) Per questo caso, tracci il diagramma del corpo libero della goccia d'olio.
 
-e) Determina il carico $q$ della goccia di olio.
+e) Determina la carga $q$ della goccia d'olio.
 
-Parte 2
-Prima delle ricerche di Millikan e Fletcher, Thompson realizzò, nel 1897, un
-esperimento in cui è stato possibile determinare il rapporto tra la carica ($e$) e la massa dell'elettrone
-($m_e$), denominato carico specifico ($\varepsilon$). Per questo, ha misurato la deviazione che i cittadini subiscono
-gli elettroni mentre si muovono in un campo magnetico.
+2ª Parte Prima delle ricerche di Millikan e Fletcher, nel 1897 Thompson condusse un esperimento in cui riuscì a determinare il rapporto tra la carica ($e$) e la massa dell'elettrone ($m_e$), denominato rapporto carica/massa ($\varepsilon$). A tal fine, misurò la deviazione subita dagli elettroni mentre si muovono in un campo magnetico.
 
-Attualmente, per determinare la carica specifica dell'elettrone, si utilizza il Tubo di
-Raggio elettronico filipforme. In questo dispositivo, gli elettroni vengono generati da emissione
-Termionici e accelerati da un potenziale elettrico $U$, quindi in una regione
-in cui esiste un campo magnetico uniforme generato da un sistema di bobine
-di Helmholtz. Un schema del dispositivo può essere visto nella figura 2.
+Attualmente, per determinare la carica specifica dell'elettrone, si utilizza il Tubo a Raggi Elettronici Filiformi. In questo dispositivo, gli elettroni vengono generati per emissione termoionica e accelerati da un potenziale elettrico $U$, per poi entrare in una regione in cui è presente un campo magnetico uniforme generato mediante un sistema di bobine di Helmholtz. Uno schema del dispositivo può essere osservato nella figura 2.
 
-Figura 2 Schema del tubo di raggi elettronici filiforme.
+Figura 2. Schema del tubo a raggio elettronico filiforme.
 
-f) Scrivi un'espressione per la velocità degli elettroni al punto A, del
-Fig. 2, in termini di carico specifico dell'elettrone $\varepsilon$ e potenziale $U$.
+f) Scriva un'espressione per la velocità degli elettroni nel punto A, della figura 2, in termini della carica specifica dell'elettrone $\varepsilon$ e del potenziale $U$.
 
-Il campo magnetico $\vec{B}$ generato da una coppia di bobine di Helmholtz è proporzionale alla
-corrente $I$ che circola attraverso le stesse, cioè $B = k I$. Utilizzando le misure della
-Magnitudine del campo magnetico generato dalle bobine di Helmholtz e del corrente
-che circola attraverso di loro, è stato fatto il grafico di figura 3.
+Il campo magnetico $\vec{B}$ generato da una coppia di bobine di Helmholtz è proporzionale alla corrente $I$ che vi circola, cioè $B = k I$. Utilizzando le misurazioni dell'intensità del campo magnetico generato dalle bobine di Helmholtz e della corrente che vi circola, è stato realizzato il grafico della figura 3.
 
-Figura 3 Magnitud del campo magnetico a seconda del corrente
-che circola attraverso le bobine di Helmholtz.
+Figura 3. Intensità del campo magnetico in funzione della corrente che circola nelle bobine di Helmholtz.
 
-g) Sulla base del grafico di figura 3, determinare la costante di proporzionalità $k$.
+g) A partire dal grafico della figura 3, determina la costante di proporzionalità $k$.
 
-Nel campo magnetico, si osserva che gli elettroni effettuano un movimento circolare
-Uniforme di radio $R = 4$ cm, come illustrato in figura 2, quando il potenziale di
-L'accelerazione è $U = 300$ V e il corrente che circola attraverso le bobine di Helmholtz è
-$I = 2{,}15$ A.
+Nel campo magnetico, si osserva che gli elettroni compiono un moto circolare uniforme di raggio $R = 4$ cm, come schematizzato nella figura 2, quando il potenziale di accelerazione è $U = 300$ V e la corrente che scorre nelle bobine di Helmholtz è $I = 2{,}15$ A.
 
 h) Determina la carica specifica degli elettroni.
 
-Riplicando l'esperimento di Millikan e Fletcher (1a. Parte) sono state ottenute le seguenti:
-valori per il carico di tre gocce diverse,
+Ripetendo l'esperimento di Millikan e Fletcher (1ª Parte), si sono ottenuti i seguenti valori per la carica di tre gocce diverse,
 
-$$q_1 = -9{,}63\times10^{-19}\ \text{C}$$
-$$q_2 = -4{,}78\times10^{-19}\ \text{C}$$
-$$q_3 = -1{,}28\times10^{-18}\ \text{C}$$
+$$q_1 = -9{,}63\times10^{-19}\ \text{C}$$ $$q_2 = -4{,}78\times10^{-19}\ \text{C}$$ $$q_3 = -1{,}28\times10^{-18}\ \text{C}$$
 
-i) sapendo che le cariche misurate sono multipli interi della carica dell'elettrone,
-che è $q = n\,e$, dove $n$ è un intero più grande di zero, determina il
-Valore della carica dell'elettrone a partire da questi valori misurati.
+i) Sapendo che le cariche misurate sono multipli interi della carica dell'elettrone, vale a dire che $q = n\,e$, dove $n$ è un numero intero maggiore di zero, determini il valore della carica dell'elettrone a partire da questi valori misurati.
 
-j) Determina il valore di massa di un elettrone $m_e$.
+j) Determinare il valore della massa di un elettrone $m_e$.
 
 **Topic:** [[Electrostatics]], [[Magnetism]], [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -1560,105 +1215,63 @@ j) Determina il valore di massa di un elettrone $m_e$.
 
 Problem 2
 
-Note: Take the acceleration of gravity as $g = 9{,}8\ \text{m s}^{-2}$.
+Note: Take the acceleration due to gravity as $g = 9{,}8\ \text{m s}^{-2}$.
 
-1ra. Part of the
-In 1909, Robert Millikan and Hervey Fletcher conducted one of the most
-The first two are the most important pieces of 20th century physics. These researchers achieved, with their measurements,
-The electric charge of an electron was determined by measuring the velocity of droplets of
-Oil, electrically charged, in the presence or absence of an electric field
-uniform.
-In their experiments, they put drops of oil inside a chamber made up of two
-parallel and horizontal metal plates, separated by a distance $d = 10$ mm. Those
-The electricity supply is the electrical energy supply.
-To generate electrically charged oil droplets, the researchers used
-a sprayer.
+1st Part: In 1909, Robert Millikan and Hervey Fletcher carried out one of the most significant experiments in 20th-century physics. Through their measurements, these researchers were able to determine the electric charge of an electron; to do so, they measured the velocity of electrically charged oil droplets in the presence and absence of a uniform electric field. In their experiments, they placed oil droplets inside a chamber formed by two parallel, horizontal metal plates separated by a distance of $d = 10$ mm. Those plates were connected to a voltage source, as schematically shown in Figure 1. To generate the electrically charged oil droplets, the researchers used a sprayer.
 
-Figure 1 is shown. Sketch of the Millikan and Fletcher device.
+Figure 1. Schematic of the Millikan and Fletcher device.
 
-If we assume the droplets as spheres that are negatively charged, it is possible
-determine the charge of an electron by measuring the electric charge of such droplets.
+If we assume that the droplets are negatively charged spheres, it is possible to determine the charge of an electron by measuring the electric charge of these droplets.
 
-Since the droplets are very small, the effect of air must be taken into account.
-about the same. That is, the droplets move in a fluid (air) that exerts, plus
-The force of friction due to the viscosity of the air, this force has a
-The direction of the droplet is opposite to the movement of the droplet and its modulus is proportional to its velocity.
+Since the droplets are very small, it is necessary to take into account the effect of air on them. That is, the droplets move through a fluid (air) which, in addition to buoyancy, exerts a frictional force due to the viscosity of the air; this force acts in the opposite direction to the droplet's motion, and its magnitude is proportional to the droplet's velocity.
 
-For a spherical body, the force of friction is given by,
+For a spherical body, the frictional force is given by,
 
 $$F_D = -6\,\pi\, r\, \eta\, v$$
 
-where $\eta$ is the viscosity of the fluid and $r$ is the radius of the drop.
-For air, $\eta = 1{,}8\times10^{-5}\ \text{Pa s}^{-1}$.
+where $\eta$ is the viscosity of the fluid and $r$ is the radius of the droplet. For air, $\eta = 1{,}8\times10^{-5}\ \text{Pa s}^{-1}$.
 
-As the friction force opposes the motion, a situation is reached where the force of friction is
-The acceleration of the drop is zero and it reaches (the drop) a constant velocity called
-terminal speed.
-In the situation we are discussing, it is assumed that horizontal movements are
-The drop makes only one vertical movement.
+Since the frictional force opposes the motion, a situation is reached in which the droplet's acceleration is zero and the droplet attains a constant velocity called the terminal velocity. In the scenario we are considering, it is assumed that horizontal motions are negligible—that is, the droplet undergoes only vertical motion.
 
-For the case where the voltage applied to the plates is zero, a drop is observed
-with terminal speed $v_1 = 0{,}095\ \text{cm s}^{-1}$.
-(a) Draw a body diagram of the oil drop.
+In the case where the voltage applied to the plates is zero, it is observed that a droplet falls with a terminal velocity of $v_1 = 0{,}095\ \text{cm s}^{-1}$.
+a) Draw a free-body diagram of the oil droplet.
 
-(b) Knowing that the oil has a density $\rho = 0{,}92\ \text{g cm}^{-3}$ and that the density of the oil is
-The air is $\rho_a = 0{,}0013\ \text{g cm}^{-3}$, determine the radius $r$ of the oil drop.
+b) Knowing that the oil has a density of $\rho = 0{,}92\ \text{g cm}^{-3}$ and that the density of the
+The area is $\rho_a = 0{,}0013\ \text{g cm}^{-3}$; determine the radius $r$ of the oil droplet.
 
-If a voltage of 5000 V is applied to the plates, and it is observed that the same drop of the point
-The vehicle is moving upwards at a terminal speed $v_2 = 0{,}010\ \text{cm s}^{-1}$.
+If a voltage of 5000 V is applied to the plates, and it is observed that the same droplet from the previous point moves upward with a terminal velocity of $v_2 = 0{,}010\ \text{cm s}^{-1}$.
 
-(c) Determine the electric field generated between the plates.
+c) Determine the electric field generated between the plates.
 
-(d) Draw a body diagram of the oil drop for this case.
+d) Draw a free-body diagram of the oil droplet for this case.
 
-(e) Determine the $q$ load of the oil drop.
+e) Determine the load $q$ of the oil droplet.
 
-Part 2 of the Directive
-Prior to the investigations of Millikan and Fletcher, Thompson conducted, in 1897, a
-experiment where he was able to determine the ratio of the charge ($e$) to the mass of the electron
-($m_e$), called specific load ($\varepsilon$). To this end, he measured the deviation suffered by the
-electrons as they move in a magnetic field.
+Part 2: Prior to the investigations of Millikan and Fletcher, in 1897 Thompson carried out an experiment in which he was able to determine the relationship between the charge ($e$) and the mass of the electron ($m_e$), known as the specific charge ($\varepsilon$). To this end, he measured the deflection experienced by electrons as they moved in a magnetic field.
 
-Currently, the tube of electron is used to determine the specific charge of the electron.
-Electronic beam with a beam of filament. In this device, electrons are generated by emission
-Thermo- and accelerated by an electric potential $U$, then entering a region
-where a uniform magnetic field is generated by a coil system
-The first is Helmholtz. A diagram of the device can be seen in Figure 2.
+At present, the Filiform Electron Beam Tube is used to determine the specific charge of the electron. In this device, electrons are generated by thermionic emission and accelerated by an electric potential $U$, after which they enter a region where a uniform magnetic field is produced by a Helmholtz coil system. A schematic diagram of the device can be seen in Figure 2.
 
-Figure two. Sketch of the Filiform Electronic Ray Tube.
+Figure 2. Schematic of the Filiform Electron Beam Tube.
 
-(f) Write an expression for the velocity of the electrons in point A, of the
-Figure 2, in terms of the electron specific charge $\varepsilon$ and the potential $U$.
+f) Write an expression for the speed of the electrons at point A in Figure 2, in terms of the specific charge of the electron $\varepsilon$ and the potential $U$.
 
-The magnetic field $\vec{B}$ generated by a pair of Helmholtz coils is proportional to the
-current $I$ circulating through them, i.e. $B = k I$. Using measurements of the
-magnitude of the magnetic field, generated by Helmholtz coils, and current
-And the graph of the circle is shown in Figure 3.
+The magnetic field $\vec{B}$ generated by a pair of Helmholtz coils is proportional to the current $I$ flowing through the coils, that is, $B = k I$. Using measurements of the magnitude of the magnetic field generated by the Helmholtz coils and of the current flowing through them, the graph in Figure 3 was produced.
 
-Figure 3 is shown. Magnetic field magnitude in relation to current
-It's moving through Helmholtz's coils.
+Figure 3. Magnitude of the magnetic field as a function of the current flowing through the Helmholtz coils.
 
-(g) From the graph in Figure 3, determine the proportionality constant $k$.
+g) Using the graph in Figure 3, determine the proportionality constant $k$.
 
-In the magnetic field, electrons are observed to make a circular motion
-uniform radius $R = 4$ cm, as outlined in Figure 2, when the potential of
-The acceleration is $U = 300$ V and the current circulating through the Helmholtz coils is
-$I = 2{,}15$ A.
+In the magnetic field, it is observed that the electrons undergo uniform circular motion with a radius of $R = 4$ cm, as schematically illustrated in Figure 2, when the acceleration potential is $U = 300$ V and the current flowing through the Helmholtz coils is $I = 2{,}15$ A.
 
-(h) Determine the specific charge of the electrons.
+h) Determine the specific charge of electrons.
 
-Replicating the Millikan and Fletcher experiment (1st. Part) obtained the following:
-values for the load of three different drops,
+By replicating the Millikan and Fletcher experiment (Part 1), the following values were obtained for the charge of three different droplets,
 
-$$q_1 = -9{,}63\times10^{-19}\ \text{C}$$
-$$q_2 = -4{,}78\times10^{-19}\ \text{C}$$
-$$q_3 = -1{,}28\times10^{-18}\ \text{C}$$
+$$q_1 = -9{,}63\times10^{-19}\ \text{C}$$ $$q_2 = -4{,}78\times10^{-19}\ \text{C}$$ $$q_3 = -1{,}28\times10^{-18}\ \text{C}$$
 
-(i) Knowing that the measured charges are integers multiple of the electron charge,
-i.e. $q = n\,e$ where $n$ is an integer greater than zero, determine the
-the value of the electron charge from these measured values.
+i) Given that the measured charges are integer multiples of the electron charge—that is, $q = n\,e$, where $n$ is an integer greater than zero—determine the value of the electron charge from these measured values.
 
-(j) Determine the mass value of an electron $m_e$.
+j) Determine the value of the mass of an electron $m_e$.
 
 **Topic:** [[Electrostatics]], [[Magnetism]], [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -1668,7 +1281,7 @@ the value of the electron charge from these measured values.
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Argentina 2017 — Quesito 6" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/planet,object/star,object/mirror,object/slit"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Argentina 2017 — Quesito 6" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/planet,object/star,object/mirror,object/slit,topic/gravitation,topic/astrophysics,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -1860,182 +1473,84 @@ longitud de onda diferente a la del amarillo o a la del verde.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 3
-Opposizione planetaria
+Problema 3 Opposizione Planetaria
 
-Il 21 agosto scorso si è verificato un fenomeno astronomico che si è reso noto all'interno della
-La stampa come l'Eclipse del Secolo. Alcuni giornali hanno anche riferito che il peso di
-le persone sulla Terra sarebbero state colpite. Questa notizia ci ha fatto pensare:
-- Facciamo un problema di astronomia e interazione gravitazionale?
+Lo scorso 21 agosto si è verificato un fenomeno astronomico che sulla stampa è stato reso noto come l'“Eclissi del Secolo”. Alcuni giornali hanno persino riferito che il peso delle persone sulla Terra sarebbe stato influenzato. Questa notizia ci ha fatto riflettere… E se elaborassimo un problema di astronomia e interazione gravitazionale?
 
-In astronomia, si chiama Opposizione al fenomeno in cui due stelle si incontrano
-si trovano, rispetto alla Terra, in due punti del cielo diametralmente opposti. La
-La figura 1 mostra Marte in opposizione al Sole.
+In astronomia, si definisce opposizione il fenomeno per cui due corpi celesti si trovano, rispetto alla Terra, in due punti del cielo diametralmente opposti. La figura 1 mostra Marte in opposizione al Sole.
 
 Figura 1: Marte in opposizione al Sole
 
-In questo problema, faremo uso delle leggi di Kepler e della legge di
-Interazione gravitazionale di Newton. Le leggi di Kepler sono
+Nel corso di questo problema, faremo uso delle leggi di Keplero e della legge dell'interazione gravitazionale di Newton. Le leggi di Keplero sono
 
-Prima legge
-Tutti i pianeti si muovono attorno al Sole descrivendo orbite elliptiche.
-Il Sole si trova in uno dei foci dell'ellipse.
+Prima legge: tutti i pianeti si muovono attorno al Sole descrivendo orbite ellittiche. Il Sole si trova in uno dei fuochi dell'ellisse.
 
-Seconda legge
-La radio-vettrice che unisce un pianeta e il Sole spazia le stesse aree allo stesso tempo.
+Seconda legge: il raggio vettore che unisce un pianeta al Sole descrive aree uguali in tempi uguali.
 
-Terza legge
-Si realizza che per tutti i pianeti, il rapporto tra il periodo di rivoluzione al
-La quadrata e la semiezza maggiore dell'ellipse al cubo rimangono costanti. Questo è:
+Terza Legge: vale che, per tutti i pianeti, il rapporto tra il quadrato del periodo di rivoluzione e il cubo del semiasse maggiore dell'ellisse rimane costante. Cioè:
 
 $$\frac{T^2}{a^3} = C$$
 
-Dove $T$ è il periodo orbitale (tempo necessario per girare intorno al
-Sol), $a$ è la distanza media del pianeta dal Sole e $C$ la costante di
-Proporzionalità.
+Dove $T$ è il periodo orbitale (il tempo che impiega per compiere un giro attorno al Sole), $a$ è la distanza media del pianeta dal Sole e $C$ è la costante di proporzionalità.
 
-Nota: nel nostro problema, consideriamo che le orbite sono circolari e i foci di
-L'ellipse coincide con il centro del cerchio. In aggiunta alle orbite dei paneti
-Le parti considerate sono situate nello stesso piano.
+Nota: nel nostro problema, considereremo le orbite circolari e i fuochi dell'ellisse coincidenti con il centro del cerchio. Inoltre, le orbite dei pianeti considerati si trovano nello stesso piano.
 
-Risolvi i seguenti punti:
+Risolva i seguenti punti:
 
-a) Se l'ultima volta che Marte è stato in opposizione al sole, è avvenuto il 22 maggio
-2016, quando si verificherà la prossima opposizione al sole?
-Qual è il raggio di orbita del pianeta Marte?
-Qual è il peso sulla superficie di Marte di un astronauta che pesa sulla Terra?
-700 N?
-(non tiene conto degli effetti dovuti alla rotazione dei pianeti sui loro
-aumenti di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di veloc
+a) Se l'ultima volta che Marte è stato in opposizione al Sole, ciò è avvenuto il 22 maggio di
+2016, quando avverrà la prossima opposizione al Sole?
+- **B.** Qual è il raggio dell'orbita del pianeta Marte?
+- **C.** Qual è il peso, sulla superficie di Marte, di un astronauta che sulla Terra pesa
+700 N? (non si tengano in considerazione gli effetti dovuti alla rotazione dei pianeti attorno al proprio asse).
 
-Supponiamo che Marte sia in opposizione al sole, l'astronauta si trovi al punto
-P della figura 1.
-d) Qual è il cambiamento di peso che si prova a causa della massima vicinanza
+Si supponga che, con Marte in opposizione al Sole, l'astronauta si trovi nel punto P della Figura 1.
+d) Qual è la variazione che subisce nel suo peso a causa della massima vicinanza?
 della Terra rispetto a Marte?
 
-Giove, il pianeta più grande del nostro sistema solare, è un pianeta gassoso. Il suo periodo di
-La rotazione intorno al suo asse è la più piccola di tutte le corrispondenti ai pianeti
-di un'area del sistema solare (meno di 10 ore). Si deve chiarire che, essendo gassoso, ha diverse caratteristiche:
-velocità a diverse latitudini.
+Giove, il più grande pianeta del nostro sistema solare, è un pianeta gassoso. Il suo periodo di rotazione attorno al proprio asse è il più breve tra quelli di tutti i pianeti del sistema solare (è inferiore a 10 ore). Va precisato che, essendo gassoso, presenta velocità diverse a latitudini diverse.
 
-D'altra parte, lo spettro di radiazioni provenienti da Giove, che raggiunge la Terra, è
-praticamente identico al Sole; cioè funziona come uno specchio rotante per la luce
-- Il sole. Ogni 13 mesi Giove si trova in opposizione al Sole, che è un buon
-La velocità di un'onda di velocità di un'onda di velocità di un'onda di velocità di un'onda di velocità di un'onda di velocità di un'onda di velocità di un'onda di velocità di un'onda di velocità di un'onda di velocità di un'onda di velocità di un'onda di velocità di un'onda di velocità di velocità di un'onda di velocità di velocità di un'onda di velocità di velocità di un'onda di velocità di velocità di una volta di una volta di un'onda di velocità di velocità di velocità di un'onda di velocità di velocità di velocità di una volta di una volta di un'onda di velocità di velocità di velocità di una volta di una volta di una volta di un anno di velocità di velocità di velocità di velocità di una volta di un anno di velocità di velocità di velocità di velocità di una volta di un anno di velocità di velocità di velocità di velocità di una volta di una volta di un anno di un anno di distanza di un anno di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza di distanza.
-rotazione.
+D'altra parte, lo spettro di radiazione proveniente da Giove, che giunge sulla Terra, è praticamente identico a quello del Sole; in altre parole, Giove funziona come uno "specchio rotante" per la luce solare. Ogni tredici mesi Giove si trova in opposizione al Sole, il che costituisce una buona occasione per effettuare misurazioni su di esso; in particolare, per misurare la sua velocità di rotazione.
 
-Per effettuare le misurazioni della velocità di rotazione di Giove, si utilizza l'effetto
-Doppler; cioè la variazione della lunghezza d'onda a causa del movimento della fonte.
+Per effettuare le misurazioni della velocità di rotazione di Giove, si utilizza l'effetto Doppler; vale a dire, la variazione della lunghezza d'onda dovuta al moto della sorgente.
 
-Se una fonte che emette a una lunghezza d'onda $\lambda$ si sposta a una velocità $v$ la
-la lunghezza d'onda che un osservatore a riposo $\lambda'$ percepirà soddisferà
-$$\frac{\Delta\lambda}{\lambda} = \pm\frac{v}{c} \quad (1)$$
-dove $\Delta\lambda = \lambda' - \lambda$ è la velocità di lunghezza d'onda, $c$ è la velocità di luce e
-$\lambda$ è la lunghezza d'onda della radiazione misurata in laboratorio in riposo. Segno (+)
-corrisponde alla situazione in cui la fonte si allontana dall'osservatore e il segno (−)
-corrisponde alla situazione in cui la fonte si avvicina all'osservatore.
+Se una sorgente che emette a una lunghezza d'onda $\lambda$ si sposta a una velocità $v$, la lunghezza d'onda che un osservatore in quiete $\lambda'$ percepirà soddisferà la relazione $$\frac{\Delta\lambda}{\lambda} = \pm\frac{v}{c} \quad (1)$$, dove $\Delta\lambda = \lambda' - \lambda$ è lo spostamento della lunghezza d'onda, $c$ è la velocità della luce e $\lambda$ è la lunghezza d'onda della radiazione misurata in un laboratorio in quiete. Il segno (+) corrisponde alla situazione in cui la sorgente si allontana dall'osservatore, mentre il segno (−) corrisponde alla situazione in cui la sorgente si avvicina all'osservatore.
 
-Supponiamo che da una fonte F venga emessa luce a lunghezza d'onda che incide e si
-riflette su uno specchio perfetto che si muove a velocità $v$ (Figura 2).
+Si supponga che da una sorgente F venga emessa luce di lunghezza d'onda che incide e si riflette su uno specchio perfetto che si muove con velocità $v$ (Figura 2).
 
-Figura 2: Radiazione su uno specchio in movimento allontanandosi dalla fonte.
-v
-Specchio
-Fate di luce incidente
-Fate luce riflessa
-F
-Considerando che il movimento dello specchio è lungo la direzione x e l'incidenza
-Il raggio è normale per il stesso:
+Figura 2: Radiazione su uno specchio in movimento che si allontana dalla sorgente. v Specchio Fascio di luce incidente Fascio di luce riflessa F Supponendo che il movimento dello specchio avvenga lungo la direzione x e che l'incidenza del raggio sia normale allo specchio:
 
-e) calcolare la variazione della lunghezza d'onda ($\Delta\lambda$) della radiazione, quando si riflette nel
-specchio in movimento.
+e) calcola la variazione nella lunghezza d'onda ($\Delta\lambda$) della radiazione, quando viene riflessa sull'
+Specchio in movimento.
 
-Ricordate che, secondo il postulato della relatività, la velocità della luce è la velocità della luce.
-per ogni osservatore. Supponiamo inoltre che la velocità dello specchio
-E' molto bassa rispetto alla velocità della luce.
+Si ricordi che, secondo il postulato della relatività, la velocità della luce è la stessa per ogni osservatore. Supporremo inoltre che la velocità dello specchio sia molto bassa rispetto alla velocità della luce.
 
-La figura 3 mostra lo spettro di radiazioni provenienti da Giove, preso al
-alti dell'equatore. Si osservano due linee spettrali leggermente inclinate e ben
-di cui sopra: Anche, si osservano
-due linee perfettamente verticali, di origine terrestre, corrispondenti al vapore di
-L'acqua della nostra atmosfera (T1 e T2).
+Nella figura 3 è mostrato lo spettro di radiazione proveniente da Giove, rilevato all'altezza del suo equatore. Si osservano due righe spettrali leggermente inclinate e ben marcate, che corrispondono a un doppietto del sodio (Na1 e Na2). Si osservano inoltre due righe perfettamente verticali, di origine terrestre, corrispondenti al vapore acqueo della nostra atmosfera (T1 e T2).
 
-Figura 3: Spettro del pianeta Giove a quota dell'equatore
+Figura 3: Spettro del pianeta Giove rilevato all'altezza del suo equatore
 
-La lieve inclinazione sulle linee Na1 e Na2 è dovuta alla rotazione di Giove. L'altezza
-di onde di radiazione provenienti dal bordo A, che si allontanano da un osservatore
-Terra, cresce. Il rischio di questo tipo di radiazioni è che il livello di radiazione di cui si tratta sia di un livello di radiazione che di una
-un osservatore terrestre, diminuisce. Vedi figura 4.
+La lieve inclinazione nelle linee Na1 e Na2 è dovuta alla rotazione di Giove. La lunghezza d'onda della radiazione proveniente dal bordo A, che "si allontana" da un osservatore terrestre, aumenta. D'altra parte, la radiazione proveniente dal bordo B, che "si avvicina" a un osservatore terrestre, diminuisce. Vedere la figura 4.
 
-Figura 4: Rappresentazione schematica della spazia dello spettometro
-Equatore di Giove.
+Figura 4: Rappresentazione schematica della fenditura dello spettrometro orientata verso l'equatore di Giove.
 
-Borda A
-S
-N
-Borda B
+Bordo A S N Bordo B
 
-Borda A
-Ecuador
-Borda B
-Due volte il
-Considerando che il punto (e) precedente ha calcolato che
-Le linee del doppio di sodio hanno una lunghezza d'onda $\lambda_{Na1} = 588{.}995$ nm e $\lambda_{Na2} = 589{.}592$ nm e che la differenza di lunghezza d'onda tra la radiazione proveniente dal
-per le due linee, il bordo A e il bordo B sono $8{,}96\times10^{-2}$ nm:
+Bordo A Ecuador Bordo B Doppietto del Tenendo presente quanto calcolato nel punto precedente (e) e che è stato determinato che le righe del doppietto del sodio hanno una lunghezza d'onda di $\lambda_{Na1} = 588{.}995$ nm e $\lambda_{Na2} = 589{.}592$ nm e che la differenza di lunghezza d'onda tra la radiazione proveniente dal bordo A e quella proveniente dal bordo B, per entrambe le righe, è di $8{,}96\times10^{-2}$ nm:
 
-f) determinare la velocità di rotazione di Giove.
+f) determini la velocità di rotazione di Giove.
 
-Per risolvere questo punto può essere utile anche l'espressione (1).
+Per risolvere questo punto, anche l'espressione (1) può esserle utile.
 
 Dati utili per il problema
 
-Massa di Marte: $6{,}39\times10^{23}\ \text{kg}$
-Periodo orbitale di Marte: 687 giorni
-Periodo orbitale della Terra: 365 giorni
-Massa della Terra: $5{,}972\times10^{24}\ \text{kg}$
-Massa del Sole: $1{,}989\times10^{30}\ \text{kg}$
-Radiosfera della Terra: 6371 km
-Radio di Marte: 3390 km
-Velocità della luce: $300000\ \text{km s}^{-1}$
-Costante universale di gravità: $G = 6{,}674\times10^{-11}\ \dfrac{\text{N m}^2}{\text{kg}^2}$
+Massa di Marte: $6{,}39\times10^{23}\ \text{kg}$ Periodo orbitale di Marte: 687 giorni Periodo orbitale della Terra: 365 giorni Massa della Terra: $5{,}972\times10^{24}\ \text{kg}$ Massa del Sole: $1{,}989\times10^{30}\ \text{kg}$ Raggio della Terra: 6371 km Raggio di Marte: 3390 km Velocità della luce: $300000\ \text{km s}^{-1}$ Costante universale di gravitazione: $G = 6{,}674\times10^{-11}\ \dfrac{\text{N m}^2}{\text{kg}^2}$
 
-Prova sperimentale - Livello 2
+Prova Sperimentale - 2nd Level
 
-Interferenza da una doppia rendija
-Obiettivo generale
-Verificare sperimentalmente la natura ondulatoria della luce mediante l'osservazione
-di interferenza generata da una doppia spazia.
+Interferenza da doppia fenditura Obiettivo generale Verificare sperimentalmente la natura ondulatoria della luce osservando il pattern di interferenza generato da una doppia fenditura.
 
-Introduzione
-Nel 1801 Thomas Young eseguì un esperimento di ottica, il cui risultato è stato
-La luce si comporta come un'onda, al contrario della luce.
-La teoria tradizionale che sosteneva che la luce fosse costituita da un flusso di fine
-particelle.
-Per eseguire l'esperimento, Young ha utilizzato una fonte di luce monocromatica, cioè
-un colore unico e determinato. Alla luce proveniente da questa fonte, la fece incidere su una
-una lamina non trasparente che aveva una scintilla sottile, l'unico posto attraverso il quale poteva passare
-la luce. Dopo aver attraversato questa spaccatura, la luce si è incentrata su un'altra lamina non trasparente.
-che aveva due sottili spazzature molto vicine, come si vede nella figura
-1. Grande fu la sorpresa di Young quando osservò che la luce catturata su una
-la luce che emanava dalle due spacie, produceva un modello di strisce
-luminosi e scuri.
+Introduzione Nel 1801 Thomas Young condusse un esperimento di ottica, il cui risultato può essere spiegato solo supponendo che la luce si comporti come un'onda, in contrapposizione alla teoria tradizionale secondo cui la luce era formata da un flusso di particelle sottili. Per condurre l'esperimento, Young utilizzò una sorgente di luce monocromatica, vale a dire di un solo colore determinato. Fece incidere la luce proveniente da questa sorgente su una lamina non trasparente dotata di una fenditura sottile, unico punto attraverso cui la luce poteva passare. Dopo essere passata attraverso questa fenditura, la luce incise su un'altra lamina non trasparente dotata di due fenditure sottili e molto vicine tra loro, come mostrato nella Figura 1. Fu grande la sorpresa di Young quando osservò che la luce raccolta su uno schermo, cioè la luce che "emergeva" dalle due fenditure, produceva un motivo di bande chiare e scure.
 
-Figura 1
-Fette lucenti
-Fette scure
-Scattoli
-Laminata con una
-spazzola
-Laminata con due
-scaglie
-Fonte di luce
-Interpretazione
-Per poter interpretare questi risultati, Young ha dovuto supporre un comportamento
-di onde di luce:
-La luce si comporta come un'onda, la cui lunghezza d'onda associata è
-è legato al colore della luce osservata. Cioè, il colore rosso ha un
-lunghezza d'onda diversa da quella del giallo o del verde.
-La luce emerge dalle spacie come onde cilindriche
+Figura 1 Fasce luminose Fasce scure Schermo Lamina con una fenditura Lamina con due fenditure Sorgente luminosa Interpretazione Per poter interpretare questi risultati, Young dovette ipotizzare un comportamento ondulatorio della luce: la luce si comporta come un'onda, la cui lunghezza d'onda associata è legata al colore della luce osservata. Vale a dire che il colore rosso ha una lunghezza d'onda diversa da quella del giallo o da quella del verde. La luce emerge dalle fenditure come onde cilindr
 
 **Topic:** [[Gravitation]], [[Astrophysics]], [[Wave Optics]]
 **Metodi:** [[Kepler's Laws (metodo)|Kepler's Laws]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]]
@@ -2045,127 +1560,87 @@ La luce emerge dalle spacie come onde cilindriche
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 3
-Planetary Opposition
+Problem 3: Planetary Opposition
 
-Last August 21, an astronomical phenomenon occurred that was reported in the press as the "Eclipse of the Century." Some newspapers even reported that people's weight on Earth was going to be affected. This news made us think... what if we make a problem about Astronomy and gravitational interaction?
+On August 21 last, an astronomical phenomenon occurred that was publicized in the press as the "Eclipse of the Century." Some newspapers even reported that people's weight on Earth would be affected. This news made us think… what if we created a problem involving astronomy and gravitational interaction?
 
-In Astronomy, Opposition is the phenomenon in which two celestial bodies are, relative to Earth, at two diametrically opposite points in the sky. Figure 1 shows Mars in Opposition to the Sun.
+In astronomy, opposition refers to the phenomenon in which two celestial bodies, relative to Earth, are located at two diametrically opposite points in the sky. Figure 1 shows Mars in opposition to the Sun.
 
 Figure 1: Mars in Opposition to the Sun
 
-Throughout this problem, we will use Kepler's laws and Newton's law of gravitational interaction. Kepler's Laws are
+Throughout this problem, we will make use of Kepler's laws and Newton's law of gravitational interaction. Kepler's laws are
 
-First law
-All planets move around the Sun describing elliptical orbits.
-The Sun is located at one of the foci of the ellipse.
+First Law: All planets move around the Sun in elliptical orbits. The Sun lies at one of the foci of the ellipse.
 
-Second law
-The radius vector joining a planet and the Sun sweeps out equal areas in equal times.
+Second Law: The radius vector joining a planet and the Sun sweeps out equal areas in equal times.
 
-Third Law
-It holds that for all planets, the ratio between the square of the period of revolution and the cube of the semimajor axis of the ellipse remains constant. That is:
+Third Law: It holds that, for all planets, the ratio of the square of the orbital period to the cube of the semi-major axis of the ellipse remains constant. That is:
 
 $$\frac{T^2}{a^3} = C$$
 
-Where $T$ is the orbital period (time it takes to complete one revolution around the
-Sun), $a$ is the mean distance of the planet from the Sun and $C$ the constant of proportionality.
+Where $T$ is the orbital period (the time it takes to complete one orbit around the Sun), $a$ is the planet's mean distance from the Sun, and $C$ is the constant of proportionality.
 
-Note: in our problem, we will consider that the orbits are circular and the foci of the ellipse coincide at the center of the circle. Furthermore, the orbits of the planets considered are located in the same plane.
+Note: In our problem, we will assume that the orbits are circular and that the foci of the ellipse coincide with the center of the circle. Furthermore, the orbits of the planets under consideration lie in the same plane.
 
 Solve the following points:
 
-a) If the last time Mars was in Opposition to the sun occurred on May 22,
-2016, when will the next Opposition to the sun occur?
+a) If the last time Mars was in opposition to the Sun was on May 22,
+2016, when will the next opposition of the Sun occur?
 - **B.** What is the radius of the orbit of the planet Mars?
-- **C.** What is the weight on the surface of Mars of an astronaut who on Earth weighs
-700 N?
-(do not take into account effects due to the rotation of the planets on their own axes).
+- **C.** What is the weight on the surface of Mars of an astronaut who weighs on Earth
+700 N? (do not take into account effects due to the rotation of the planets on their own axes).
 
-Assume that, with Mars in Opposition to the sun, the astronaut is at point
-P of Figure 1.
-d) What is the change experienced in his weight due to the maximum proximity of the Earth with respect to Mars?
+Suppose that, with Mars in opposition to the Sun, the astronaut is at point P in Figure 1.
+d) What change does its weight undergo due to the maximum proximity?
+of the Earth relative to Mars?
 
-Jupiter, the largest planet in our solar system, is a gaseous planet. Its rotation period, around its axis, is the shortest among all those corresponding to the planets of the solar system (it is less than 10 h). It should be clarified that, because it is gaseous, it has different speeds at different latitudes.
+Jupiter, the largest planet in our solar system, is a gas giant. Its period of rotation about its axis is the shortest of all the planets in the solar system (it is less than 10 hours). It should be noted that, being a gas giant, it has different rotational speeds at different latitudes.
 
-On the other hand, the radiation spectrum coming from Jupiter, which reaches the Earth, is practically identical to that of the Sun; that is, it works as a "rotating mirror" for sunlight. Every thirteen months Jupiter is in Opposition to the Sun, which is a good occasion to carry out measurements on it; in particular, to measure its rotation speed.
+On the other hand, the radiation spectrum from Jupiter that reaches Earth is practically identical to that of the Sun; that is, Jupiter acts as a "rotating mirror" for sunlight. Every thirteen months, Jupiter is in opposition to the Sun, which provides a good opportunity to take measurements of Jupiter—in particular, to measure its rate of rotation.
 
-To carry out the measurements of Jupiter's rotation speed, the Doppler effect is used; that is, the variation of the wavelength due to the motion of the source.
+To measure Jupiter's rotational speed, the Doppler effect is used—that is, the change in wavelength caused by the motion of the source.
 
-If a source that emits at a wavelength $\lambda$ moves at a speed $v$, the wavelength perceived by an observer at rest $\lambda'$ will satisfy
-$$\frac{\Delta\lambda}{\lambda} = \pm\frac{v}{c} \quad (1)$$ where $\Delta\lambda = \lambda' - \lambda$ is the wavelength shift, $c$ is the speed of light and
-$\lambda$ is the wavelength of the radiation measured in a laboratory at rest. The (+) sign
-corresponds to the situation in which the source moves away from the observer and the (−) sign
-corresponds to the situation in which the source moves toward the observer.
+If a source emitting at a wavelength $\lambda$ moves at a speed $v$, the wavelength perceived by a stationary observer $\lambda'$ will satisfy $$\frac{\Delta\lambda}{\lambda} = \pm\frac{v}{c} \quad (1)$$, where $\Delta\lambda = \lambda' - \lambda$ is the wavelength shift, $c$ is the speed of light, and $\lambda$ is the wavelength of the radiation measured in a stationary laboratory. The (+) sign corresponds to the situation in which the source moves away from the observer, and the (−) sign corresponds to the situation in which the source moves toward the observer.
 
-Suppose that from a source F light of wavelength is emitted that strikes and is reflected on a perfect mirror that moves with speed $v$ (Figure 2).
+Suppose that light of a certain wavelength is emitted from a source F, falls on a perfect mirror moving with velocity $v$, and is reflected from that mirror (Figure 2).
 
-Figure 2: Radiation on a mirror moving away from the source.
-v
-Mirror
-Incident light beam
-Reflected light beam
-F
-Considering that the motion of the mirror is along the x direction and the incidence of the ray is normal to it:
+Figure 2: Radiation on a mirror moving away from the source. v Mirror Incident light beam Reflected light beam F Assuming that the mirror moves along the x-direction and that the ray is incident normally on the mirror:
 
-e) calculate the variation in the wavelength ($\Delta\lambda$) of the radiation upon reflecting from the moving mirror.
+e) calculate the variation in the wavelength ($\Delta\lambda$) of the radiation when it is reflected on the
+Moving mirror.
 
-Remember that, according to the postulate of relativity, the speed of light is the same for every observer. We will also assume that the speed of the mirror is very low compared with the speed of light.
+Remember that, according to the postulate of relativity, the speed of light is the same for all observers. We will further assume that the speed of the mirror is very low compared with the speed of light.
 
-Figure 3 shows the radiation spectrum coming from Jupiter, taken at the height of its equator. Two spectral lines are observed, slightly tilted and well marked, which correspond to a Sodium doublet (Na1 and Na2). Also, two perfectly vertical lines are observed, of terrestrial origin, corresponding to the water vapor of our atmosphere (T1 and T2).
+Figure 3 shows the radiation spectrum from Jupiter, recorded at the level of its equator. Two slightly inclined and well-defined spectral lines are observed; these correspond to a sodium doublet (Na1 and Na2). Also observed are two perfectly vertical lines of terrestrial origin, corresponding to water vapor in our atmosphere (T1 and T2).
 
-Figure 3: Spectrum of the planet Jupiter taken at the height of its equator
+Figure 3: Spectrum of the planet Jupiter taken at the level of its equator
 
-The slight tilt in the Na1 and Na2 lines is due to the rotation of Jupiter. The wavelength of the radiation coming from edge A, which is "moving away" from a terrestrial observer, increases. On the other hand, the radiation coming from edge B, which is "approaching" a terrestrial observer, decreases. See figure 4.
+The slight tilt in the Na1 and Na2 lines is due to Jupiter's rotation. The wavelength of radiation coming from edge A, which is "receding" from an observer on Earth, increases. On the other hand, the wavelength of radiation coming from edge B, which is "approaching" an observer on Earth, decreases. See Figure 4.
 
-Figure 4: Schematic representation of the spectrometer slit pointing at the equator of Jupiter.
+Figure 4: Schematic representation of the spectrometer slit pointing toward Jupiter's equator.
 
-Edge A
-S
-N
-Edge B
+Edge A S N Edge B
 
-Edge A
-Ecuador
-Edge B
-Doublet of
-Bearing in mind what was calculated in the previous point (e) and that it has been determined that the lines of the sodium doublet have a wavelength of $\lambda_{Na1} = 588{.}995$ nm and $\lambda_{Na2} = 589{.}592$ nm and that the difference in wavelength between the radiation coming from edge A and that coming from edge B, for both lines, is $8{,}96\times10^{-2}$ nm:
+Edge A Ecuador Edge B Sodium Doublet, bearing in mind what was calculated in the preceding point (e) and that it has been determined that the lines of the sodium doublet have wavelengths of $\lambda_{Na1} = 588{.}995$ nm and $\lambda_{Na2} = 589{.}592$ nm, and that the wavelength difference between the radiation from edge A and that from edge B, for both lines, is $8{,}96\times10^{-2}$ nm:
 
-f) determine the rotation speed of Jupiter.
+f) Determine the rotational speed of Jupiter.
 
-To solve this point, expression (1) may also be useful to you.
+To resolve this point, expression (1) may also be useful to you.
 
 Useful data for the problem
 
-Mass of Mars: $6{,}39\times10^{23}\ \text{kg}$
-Orbital period of Mars: 687 days
-Orbital period of Earth: 365 days
-Mass of Earth: $5{,}972\times10^{24}\ \text{kg}$
-Mass of the Sun: $1{,}989\times10^{30}\ \text{kg}$
-Radius of Earth: 6371 km
-Radius of Mars: 3390 km
-Speed of light: $300000\ \text{km s}^{-1}$
-Universal gravitational constant: $G = 6{,}674\times10^{-11}\ \dfrac{\text{N m}^2}{\text{kg}^2}$
+Mass of Mars: $6{,}39\times10^{23}\ \text{kg}$ Orbital period of Mars: 687 days Orbital period of Earth: 365 days Mass of Earth: $5{,}972\times10^{24}\ \text{kg}$ Mass of the Sun: $1{,}989\times10^{30}\ \text{kg}$ Radius of Earth: 6371 km Radius of Mars: 3390 km Speed of light: $300000\ \text{km s}^{-1}$ Universal gravitational constant: $G = 6{,}674\times10^{-11}\ \dfrac{\text{N m}^2}{\text{kg}^2}$
 
 Experimental Test - Level 2
 
-Double-Slit Interference
-General Objective
-Experimentally verify the wave nature of light by observing the interference pattern generated by a double slit.
+Double-Slit Interference General Objective: To experimentally verify the wave nature of light by observing the interference pattern produced by a double slit.
 
-Introduction
-In 1801 Thomas Young performed an optics experiment, whose result can only be explained by considering that light behaves as a wave, as opposed to the traditional theory that held that light was made up of a stream of fine particles.
-To perform the experiment, Young used a source of monochromatic light, that is, of a single and specific color. He made the light coming from this source strike a non-transparent plate that had a thin slit, the only place through which the light could pass. After passing through this slit, the light struck another non-transparent plate that had two thin slits very close to each other, as shown in Figure
-1. Young was greatly surprised when he observed that the light captured on a screen, that is, the light that "emanated" from the two slits, produced a pattern of bright and dark fringes.
+Introduction In 1801, Thomas Young carried out an optics experiment whose result can be explained only by assuming that light behaves like a wave, as opposed to the traditional theory that held that light consisted of a stream of tiny particles. To conduct the experiment, Young used a monochromatic light source—that is, a source of a single, specific color. He directed the light from this source onto an opaque plate that had a narrow slit, the only place through which the light could pass. After passing through this slit, the light fell on another opaque plate that had two narrow slits very close to each other, as shown in Figure 1. Young was greatly surprised when he observed that the light captured on a screen—that is, the light "emanating" from the two slits—produced a pattern of bright and dark bands.
 
-Figure 1
-Bright fringes
-Dark fringes
-Screen
-Plate with one slit
-Plate with two slits
-Light source
-Interpretation
-In order to interpret these results, Young had to assume a wave-like behavior of light:
- Light behaves as a wave, whose associated wavelength is related to the color of the light that is observed. That is, the color red has a different wavelength from that of yellow or that of green.
- The light emerges from the slits as cylindrical waves
+Figure 1 Bright fringes Dark fringes Screen Slit plate Two-slit plate Light source Interpretation To interpret these results, Young had to assume a wave-like behavior of light: Light behaves like a wave, whose associated wavelength is related to the color of the light observed. That is, red light has a different wavelength from that of yellow or green light. Light emerges from the slits as cylindrical waves
+
+**Topic:** [[Gravitation]], [[Astrophysics]], [[Wave Optics]]
+**Metodi:** [[Kepler's Laws (metodo)|Kepler's Laws]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]], [[Mirror (object)|Mirror]], [[Slit (object)|Slit]]
+**Fonte:** [Testo (PDF) — p.15](https://drive.google.com/file/d/1SFr3vYpYyMtKTUuqk0A6etAaOzDvzN-1/view)

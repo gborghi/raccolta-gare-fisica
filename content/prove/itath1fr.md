@@ -50,28 +50,27 @@ Esprimere i coefficienti $\alpha$ e $\beta$ in funzione di $m$, $g$, $\chi$, $d$
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Problema teorico n. 1  Driving at "Ping-Pong"**
+Theoretical Problem No. 1 — "Ping-Pong" Conduction
 
-A flat capacitor has circular frames, with a radius $R$ and separated by a distance $d$, with $d \ll R$, as shown in Figure 1. 1.1(a). The upper plate is kept at an electrical potential $V$, *constant*, while the lower plate is grounded. Next a thin, small disk, with a mass of $m$, radius $r$ ($\ll R, d$) and thickness $t$ ($\ll r$), is supported in the centre of the lower plate, as shown in Fig. 1.1(b).
+A parallel-plate capacitor has circular plates of radius $R$, separated by a distance $d$, with $d \ll R$, as shown in Fig. 1.1(a). The upper plate is maintained at an electric potential $V$, *constant*, while the lower plate is grounded. Subsequently, a thin, small disk with mass $m$, radius $r$ ($\ll R, d$), and thickness $t$ ($\ll r$) is placed on the center of the lower plate, as shown in Fig. 1.1(b).
 
-The vacuum between the plates is made, which has a dielectric constant $\varepsilon_0$; both the plates and the disc are perfect conductors; all effects at the edges of an electrostatic nature can be neglected. The inductance of the entire circuit and the relativistic effects can certainly be ignored. The distortion effects on the electric field produced by the charge on the disc can also be neglected.
+A vacuum is created between the plates, and this vacuum has a dielectric constant of $\varepsilon_0$; both the plates and the disk are perfect conductors; all electrostatic edge effects can be neglected. The inductance of the entire circuit and relativistic effects can certainly be ignored. The distortion effects on the electric field produced by the charge on the disk can also be neglected.
 
-**(a)** [1.2 points] Before inserting the disc into the capacitor, calculate the electrostatic force $F_p$ between the *plate*, which are spaced between them $d$, as shown in Fig. 1.1(a).
+**(a)** [1.2 points] Before inserting the disk into the capacitor, calculate the electrostatic force $F_p$ between the *plates*, which are $d$ apart, as shown in Fig. 1.1(a).
 
-**(b)** [0.8 points] After the disc has been rested above the bottom plate, the electrical charge $q$ that goes on the disc in Fig. 1.1(b) depends on the electrical potential $V$ according to the $q = \chi V$ ratio. Esprimere $\chi$ in funzione di $r$, $d$ ed $\varepsilon_0$.
+**(b)** [0.8 points] After the disk has been placed on the lower plate, the electric charge $q$ that goes to the disk in Fig. 1.1(b) depends on the electric potential $V$ according to the relation $q = \chi V$. Express $\chi$ in terms of $r$, $d$, and $\varepsilon_0$.
 
-**(c)** [0.5 points] The parallel plates of the capacitor lie perpendicular to a uniform gravitational field of $g$ intensity. To lift the disc, initially stationary, the electric potential applied to the upper plate must be increased beyond a threshold value $V_{\text{th}}$. Ricavare $V_{\text{th}}$ in funzione di $m$, $g$, $d$ e $\chi$.
+**(c)** [0.5 points] The parallel plates of the capacitor lie perpendicular to a uniform gravitational field of magnitude $g$. To lift the initially stationary disk, it is necessary to increase the electric potential applied to the upper plate beyond a threshold value $V_{\text{th}}$. Derive $V_{\text{th}}$ as a function of $m$, $g$, $d$, and $\chi$.
 
-**(d)** [2.3 points] In the case of $V > V_{\text{th}}$, the disc shall make an up-and-down motion between the two plates. (Assuming that the disc moves only vertically * without any lateral oscillation*.) The impacts between the disc and the plates are anelastic and are characterized by a return coefficient $\eta \equiv (v_{\text{dopo}}/v_{\text{prima}})$, where $v_{\text{prima}}$ and $v_{\text{dopo}}$ are the disc speeds immediately before and immediately after the single impact respectively. The plates shall be fixed in their positions. The speed of the disc * immediately after * the lower plate impact reaches a value $v_s$ characteristic of a 'stationary state' and depends on $V$ as follows:
-$$v_s = \sqrt{\alpha V^2 + \beta}. \quad (1.1)$$
-The coefficients $\alpha$ and $\beta$ are expressed as a function of $m$, $g$, $\chi$, $d$ and $\eta$. Assume that the entire surface of the disc touches the plate uniformly and simultaneously so that in each collision the full charge exchange occurs instantaneously.
+**(d)** [2.3 points] If $V > V_{\text{th}}$, the disk moves up and down between the two plates. (Assume that the disk moves only vertically *without any lateral swaying*.) The impacts between the disk and the plates are inelastic and are characterized by a coefficient of restitution $\eta \equiv (v_{\text{dopo}}/v_{\text{prima}})$, where $v_{\text{prima}}$ and $v_{\text{dopo}}$ are respectively the velocities of the disk immediately before and immediately after the single impact. The plates are securely fixed in their positions. The velocity of the disk *immediately after* the impact with the lower plate reaches a value $v_s$ characteristic of a "steady state" and depending on $V$ as follows:
+$$v_s = \sqrt{\alpha V^2 + \beta}. \quad (1.1)$$ Express the coefficients $\alpha$ and $\beta$ in terms of $m$, $g$, $\chi$, $d$, and $\eta$. Assume that the entire surface of the disk contacts the plate uniformly and simultaneously, so that in each collision the complete charge exchange occurs instantaneously.
 
-**(e)** [2.2 points] After the system has reached the stationary state, the time-mediated electric current, $I$, flowing through the capacitor plates can be approximated by the ratio $I = \mathcal{Y} V^2$, in which case $qV \gg mgd$. The coefficient $\mathcal{Y}$ is expressed as a function of $m$, $\chi$, $d$ and $\eta$.
+**(e)** [2.2 points] After the system has reached the steady state, the time-averaged electric current, $I$, flowing through the capacitor plates can be approximated by the relation $I = \mathcal{Y} V^2$, in the case where $qV \gg mgd$. Express the coefficient $\mathcal{Y}$ in terms of $m$, $\chi$, $d$, and $\eta$.
 
-**(f)** [3 points] When the applied electrical potential $V$ is decreased (extremely slowly), there is a critical value of the potential, $V_c$, below which the electrical charge will stop flowing through the plates. Express $V_c$ and the corresponding electric current $I_c$ as a function of $m$, $g$, $\chi$, $d$ and $\eta$. By comparing $V_c$ with the value discussed in (c) of the electric potential threshold for the disc's rise, $V_{\text{th}}$, draw an approximate graph of the characteristic function $I$-$V$, where $V$ was first increased and then decreased in the range between $V = 0$ and $V = 3V_{\text{th}}$.
+**(f)** [3 points] When the applied electric potential $V$ is decreased (extremely slowly), there exists a critical potential value, $V_c$, below which the electric charge will cease to flow through the plates. Express $V_c$ and the corresponding electric current $I_c$ in terms of $m$, $g$, $\chi$, $d$, and $\eta$. By comparing $V_c$ with the value discussed in (c) for the threshold electric potential for the disk's upward motion, $V_{\text{th}}$, draw an approximate graph of the characteristic function $I$-$V$ in the case where $V$ is first increased and then decreased over the interval between $V = 0$ and $V = 3V_{\text{th}}$.
 <!--fig:start-->
 ![[_attachments/ITATH1FR/ITATH1FR_p1_f1.png]]
-*Flat capacitor with inserted conductor disc*
+Parallel-plate capacitor with an inserted conducting disk
 <!--fig:end-->
 
 **Topic:** [[Electrostatics]], [[Circuits]], [[Newtonian Mechanics]]

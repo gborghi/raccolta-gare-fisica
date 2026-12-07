@@ -52,6 +52,7 @@ L'ingestione, la digestione, l'assorbimento, l'assimilazione e l'escesso sono i 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
 
 
@@ -102,6 +103,7 @@ C'è un servizio di autobus regolare tra Pune e Mumbai (180 km di distanza) ogni
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
 
 
@@ -144,6 +146,7 @@ Arun sta elettrolizzando una soluzione acquosa leggermente acida contenente una 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
 
 
@@ -186,6 +189,7 @@ Il vettore $\vec{C}$ è il risultato dei vettori $\vec{A}$ e $\vec{B}$. Selezion
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
 
 
@@ -228,6 +232,7 @@ Una soluzione incolore del composto "A" dà precipitazione bianca, "B", quando t
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
 
 
@@ -270,6 +275,7 @@ Per superare la scarsità di acqua, la maggior parte delle città urbane in Indi
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
 
 
@@ -322,6 +328,7 @@ IV. Tali satelliti devono essere posizionati verticalmente sopra l'equatore.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Satellite (object)|Satellite]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
 
 
@@ -378,6 +385,7 @@ Quale di queste dichiarazioni è la combinazione più corretta?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
 
 
@@ -428,6 +436,7 @@ III. Il La corrente costante fluirà per un periodo molto breve.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cylinder (object)|Cylinder]], [[Disk (object)|Disk]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
 
 
@@ -470,6 +479,7 @@ Per una lente concava di lunghezza focale è *f*. In termini di *f*, la separazi
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
 
 
@@ -512,6 +522,7 @@ Il seguente è un esempio ipotetico. Nei boschi di un continente, i galli della 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
 
 
@@ -558,6 +569,7 @@ La densità dell'aria a STP è
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
 
 
@@ -600,6 +612,7 @@ Sahita ha estratto 100 cm3 di soluzione acquosa di perossido di idrogeno da frig
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
 
 
@@ -642,6 +655,7 @@ I pesi di una palla di metallo registrati nell'aria, nell'acqua e in un liquido 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
 
 
@@ -688,6 +702,7 @@ $$2\,\text{Pb(NO}_3)_2 \xrightarrow{\Delta} 2\text{PbO} + 4\text{NO}_2 + \text{O
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
 
 
@@ -822,6 +837,7 @@ Due specchi piani sono tenuti con le loro superfici riflettenti inclinate a 100�
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
 
 
@@ -868,6 +884,7 @@ I. NH4NO3 II. NH4ClO3 III. (NH4) 2Cr2O7 IV. (NH4) 2SO4
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
 
 
@@ -910,6 +927,7 @@ Una stella è vista sorgere da Kolkata (23.5° N, 92° E) alle 19:00 IST, a che 
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
 
 
@@ -962,6 +980,7 @@ IV. 75 ml di acido (M/5) e 25 ml di alcalino (M/5).
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
 
 
@@ -1004,6 +1023,7 @@ Le "cellule principali" dello stomaco secernono l'acido cloridrico. Considerate 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
 
 
@@ -1058,6 +1078,7 @@ Quali delle affermazioni sopra citate sono/sono corrette?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
 
 
@@ -1079,7 +1100,7 @@ A piece of ice, with a stone (denser than water) embedded inside, is kept in a v
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
 **Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
@@ -1098,8 +1119,9 @@ Un pezzo di ghiaccio, con una pietra (più densa di acqua) inserita all'interno,
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
 
 
@@ -1156,6 +1178,7 @@ Identificare la natura delle soluzioni A, B, C e D.
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
 
 
@@ -1177,7 +1200,7 @@ Miska combined one litre oxygen gas and one litre hydrogen gas by applying an el
 **Topic:** [[Chemistry]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
 **Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
@@ -1196,8 +1219,9 @@ Miska ha combinato un litro di gas ossigeno e un litro di gas idrogeno applicand
 **Topic:** [[Chemistry]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
 
 
@@ -1254,6 +1278,7 @@ VI. Cuticule spessa
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
 
 
@@ -1318,6 +1343,7 @@ Riduzione del gruppo sanguigno di Landsteiner (Landst.).
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
 
 
@@ -1360,6 +1386,7 @@ L'evaporazione dell'acqua (sweet) è un meccanismo essenziale per mantenere la t
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
 
 
@@ -1489,43 +1516,7 @@ Scrivere un'equazione equilibrata per la reazione termita?
 
 <!--fig:start-->
 **Quesito 32**
-
-
-<figure class="tikz-fig">
-<!-- This file was generated by dvisvgm 3.2.2 -->
-<svg version='1.1' xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='213.77952pt' height='74.699374pt' viewBox='-64.31662 -68.01764 213.77952 74.699374'>
-<defs>
-<path id='g1-46' d='M1.912827-.52802C1.912827-.816936 1.673724-1.05604 1.384807-1.05604S.856787-.816936 .856787-.52802S1.09589 0 1.384807 0S1.912827-.239103 1.912827-.52802Z'/>
-<path id='g1-80' d='M2.261519-3.148194H3.945205C5.140722-3.148194 6.216687-3.955168 6.216687-4.951432C6.216687-5.927771 5.230386-6.804483 3.865504-6.804483H.348692V-6.495641H.587796C1.354919-6.495641 1.374844-6.386052 1.374844-6.027397V-.777086C1.374844-.418431 1.354919-.308842 .587796-.308842H.348692V0C.697385-.029888 1.43462-.029888 1.8132-.029888S2.938979-.029888 3.287671 0V-.308842H3.048568C2.281445-.308842 2.261519-.418431 2.261519-.777086V-3.148194ZM2.231631-3.407223V-6.097136C2.231631-6.425903 2.251557-6.495641 2.719801-6.495641H3.606476C5.190535-6.495641 5.190535-5.439601 5.190535-4.951432C5.190535-4.483188 5.190535-3.407223 3.606476-3.407223H2.231631Z'/>
-<path id='g1-81' d='M3.20797-.159402C2.669988-.358655 1.554172-1.085928 1.554172-3.377335C1.554172-5.967621 2.948941-6.774595 3.865504-6.774595C4.83188-6.774595 6.1868-5.917808 6.1868-3.377335C6.1868-2.600249 6.067248-1.195517 5.011208-.418431C4.79203-.976339 4.473225-1.474471 3.88543-1.474471C3.377335-1.474471 3.068493-1.046077 3.068493-.637609C3.068493-.368618 3.198007-.179328 3.20797-.159402ZM4.752179-.259029C4.41345-.069738 4.094645-.029888 3.875467-.029888C3.367372-.029888 3.287671-.488169 3.287671-.637609C3.287671-.926526 3.496887-1.255293 3.88543-1.255293C4.423412-1.255293 4.64259-.836862 4.752179-.259029ZM5.160648-.069738C6.336239-.597758 7.183064-1.872976 7.183064-3.377335C7.183064-5.409714 5.678705-7.023661 3.865504-7.023661C2.082192-7.023661 .557908-5.429639 .557908-3.377335C.557908-1.364882 2.062267 .219178 3.875467 .219178C4.184309 .219178 4.533001 .159402 4.821918 .069738C4.971357 1.016189 5.110834 1.932752 6.03736 1.932752C7.053549 1.932752 7.242839 .607721 7.242839 .099626C7.242839 0 7.242839-.109589 7.13325-.109589C7.043587-.109589 7.033624-.029888 7.023661 .069738C6.963885 .607721 6.545455 .9066 6.117061 .9066C5.648817 .9066 5.399751 .56787 5.160648-.069738Z'/>
-<path id='g0-70' d='M3.01868-3.237858H3.985056C4.732254-3.237858 4.811955-3.078456 4.811955-2.789539C4.811955-2.719801 4.811955-2.600249 4.742217-2.30137C4.722291-2.251557 4.712329-2.211706 4.712329-2.191781C4.712329-2.11208 4.772105-2.072229 4.83188-2.072229C4.931507-2.072229 4.931507-2.102117 4.98132-2.281445L5.529265-4.443337C5.559153-4.552927 5.559153-4.572852 5.559153-4.60274C5.559153-4.622665 5.539228-4.712329 5.439601-4.712329S5.330012-4.662516 5.290162-4.503113C5.080946-3.726027 4.851806-3.5467 4.004981-3.5467H3.098381L3.73599-6.07721C3.825654-6.425903 3.835616-6.465753 4.273973-6.465753H5.589041C6.814446-6.465753 7.043587-6.136986 7.043587-5.369863C7.043587-5.140722 7.043587-5.100872 7.013699-4.83188C6.993773-4.702366 6.993773-4.682441 6.993773-4.652553C6.993773-4.60274 7.023661-4.533001 7.113325-4.533001C7.222914-4.533001 7.232877-4.592777 7.252802-4.782067L7.452055-6.505604C7.481943-6.774595 7.43213-6.774595 7.183064-6.774595H2.30137C2.102117-6.774595 2.002491-6.774595 2.002491-6.575342C2.002491-6.465753 2.092154-6.465753 2.281445-6.465753C2.650062-6.465753 2.929016-6.465753 2.929016-6.286426C2.929016-6.246575 2.929016-6.22665 2.879203-6.047323L1.564134-.777086C1.464508-.388543 1.444583-.308842 .657534-.308842C.488169-.308842 .37858-.308842 .37858-.119552C.37858 0 .498132 0 .52802 0C.816936 0 1.554172-.029888 1.843088-.029888C2.171856-.029888 2.998755 0 3.327522 0C3.417186 0 3.536737 0 3.536737-.18929C3.536737-.268991 3.476961-.288917 3.476961-.298879C3.447073-.308842 3.427148-.308842 3.198007-.308842C2.978829-.308842 2.929016-.308842 2.67995-.328767C2.391034-.358655 2.361146-.398506 2.361146-.52802C2.361146-.547945 2.361146-.607721 2.400996-.757161L3.01868-3.237858Z'/>
-</defs>
-<g id='page1'>
-<path d='M-63.63674 6.183594H148.96476' stroke='#000' fill='none' stroke-width='.99628'/>
-<path d='M-6.941406 6.183594V-33.5H44.08206V6.183594Z' stroke='#000' fill='none' stroke-width='.99628'/>
-<g transform='matrix(1 0 0 1 9.39955 -5.10017)'>
-<use x='-6.94124' y='6.1841' xlink:href='#g1-46'/>
-<use x='-4.173832' y='6.1841' xlink:href='#g1-80'/>
-</g>
-<path d='M44.08206 6.183594V-67.5195H106.44576V6.183594Z' stroke='#000' fill='none' stroke-width='.99628' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 65.60884 -37.25)'>
-<use x='-6.94124' y='6.1841' xlink:href='#g1-46'/>
-<use x='-4.173832' y='6.1841' xlink:href='#g1-81'/>
-</g>
-<path d='M-52.29684-56.1797H-36.82814' stroke='#000' fill='none' stroke-width='.99628' stroke-miterlimit='10'/>
-<path d='M-33.87113-56.179708L-37.92972-57.71877L-36.57816-56.179708L-37.92972-54.64065Z'/>
-<path d='M-33.87113-56.179708L-37.92972-57.71877L-36.57816-56.179708L-37.92972-54.64065Z' stroke='#000' fill='none' stroke-width='.99628' stroke-miterlimit='10'/>
-<path d='M-60.80074-24.9961H-12.26953' stroke='#000' fill='none' stroke-width='.99628' stroke-miterlimit='10'/>
-<path d='M-8.3594-24.996135L-13.83597-27.06645L-12.02347-24.996135L-13.83597-22.92582Z'/>
-<path d='M-8.3594-24.996135L-13.83597-27.06645L-12.02347-24.996135L-13.83597-22.92582Z' stroke='#000' fill='none' stroke-width='.99628' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 -57.75396 -39.1163)'>
-<use x='-6.94124' y='6.1841' xlink:href='#g0-70'/>
-</g>
-</g>
-</svg>
-</figure>
-
-
+![[injso2016-Q_p13_f1.png]]
 <!--fig:end-->
 
 **B.** A student of mass 75 kg rides a bicycle of mass 25 kg. The student has a habit of standing on the paddle, one leg at a time, so that the force of his weight drives the bicycle. Distance between the top and the bottom positions of the pedal is 20 cm. Ratio of the paddle wheel (bigger) and the gear (or the rear wheel) is 10. Radius of the rear wheel of the cycle is 50 cm. the student takes 6 seconds for one full pedal (both the legs) and spends only that much energy so that the cycle runs continuously with constant velocity.
@@ -1553,43 +1544,7 @@ Scrivere un'equazione equilibrata per la reazione termita?
 
 <!--fig:start-->
 **Quesito 32**
-
-
-<figure class="tikz-fig">
-<!-- This file was generated by dvisvgm 3.2.2 -->
-<svg version='1.1' xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='213.77952pt' height='74.699374pt' viewBox='-64.31662 -68.01764 213.77952 74.699374'>
-<defs>
-<path id='g1-46' d='M1.912827-.52802C1.912827-.816936 1.673724-1.05604 1.384807-1.05604S.856787-.816936 .856787-.52802S1.09589 0 1.384807 0S1.912827-.239103 1.912827-.52802Z'/>
-<path id='g1-80' d='M2.261519-3.148194H3.945205C5.140722-3.148194 6.216687-3.955168 6.216687-4.951432C6.216687-5.927771 5.230386-6.804483 3.865504-6.804483H.348692V-6.495641H.587796C1.354919-6.495641 1.374844-6.386052 1.374844-6.027397V-.777086C1.374844-.418431 1.354919-.308842 .587796-.308842H.348692V0C.697385-.029888 1.43462-.029888 1.8132-.029888S2.938979-.029888 3.287671 0V-.308842H3.048568C2.281445-.308842 2.261519-.418431 2.261519-.777086V-3.148194ZM2.231631-3.407223V-6.097136C2.231631-6.425903 2.251557-6.495641 2.719801-6.495641H3.606476C5.190535-6.495641 5.190535-5.439601 5.190535-4.951432C5.190535-4.483188 5.190535-3.407223 3.606476-3.407223H2.231631Z'/>
-<path id='g1-81' d='M3.20797-.159402C2.669988-.358655 1.554172-1.085928 1.554172-3.377335C1.554172-5.967621 2.948941-6.774595 3.865504-6.774595C4.83188-6.774595 6.1868-5.917808 6.1868-3.377335C6.1868-2.600249 6.067248-1.195517 5.011208-.418431C4.79203-.976339 4.473225-1.474471 3.88543-1.474471C3.377335-1.474471 3.068493-1.046077 3.068493-.637609C3.068493-.368618 3.198007-.179328 3.20797-.159402ZM4.752179-.259029C4.41345-.069738 4.094645-.029888 3.875467-.029888C3.367372-.029888 3.287671-.488169 3.287671-.637609C3.287671-.926526 3.496887-1.255293 3.88543-1.255293C4.423412-1.255293 4.64259-.836862 4.752179-.259029ZM5.160648-.069738C6.336239-.597758 7.183064-1.872976 7.183064-3.377335C7.183064-5.409714 5.678705-7.023661 3.865504-7.023661C2.082192-7.023661 .557908-5.429639 .557908-3.377335C.557908-1.364882 2.062267 .219178 3.875467 .219178C4.184309 .219178 4.533001 .159402 4.821918 .069738C4.971357 1.016189 5.110834 1.932752 6.03736 1.932752C7.053549 1.932752 7.242839 .607721 7.242839 .099626C7.242839 0 7.242839-.109589 7.13325-.109589C7.043587-.109589 7.033624-.029888 7.023661 .069738C6.963885 .607721 6.545455 .9066 6.117061 .9066C5.648817 .9066 5.399751 .56787 5.160648-.069738Z'/>
-<path id='g0-70' d='M3.01868-3.237858H3.985056C4.732254-3.237858 4.811955-3.078456 4.811955-2.789539C4.811955-2.719801 4.811955-2.600249 4.742217-2.30137C4.722291-2.251557 4.712329-2.211706 4.712329-2.191781C4.712329-2.11208 4.772105-2.072229 4.83188-2.072229C4.931507-2.072229 4.931507-2.102117 4.98132-2.281445L5.529265-4.443337C5.559153-4.552927 5.559153-4.572852 5.559153-4.60274C5.559153-4.622665 5.539228-4.712329 5.439601-4.712329S5.330012-4.662516 5.290162-4.503113C5.080946-3.726027 4.851806-3.5467 4.004981-3.5467H3.098381L3.73599-6.07721C3.825654-6.425903 3.835616-6.465753 4.273973-6.465753H5.589041C6.814446-6.465753 7.043587-6.136986 7.043587-5.369863C7.043587-5.140722 7.043587-5.100872 7.013699-4.83188C6.993773-4.702366 6.993773-4.682441 6.993773-4.652553C6.993773-4.60274 7.023661-4.533001 7.113325-4.533001C7.222914-4.533001 7.232877-4.592777 7.252802-4.782067L7.452055-6.505604C7.481943-6.774595 7.43213-6.774595 7.183064-6.774595H2.30137C2.102117-6.774595 2.002491-6.774595 2.002491-6.575342C2.002491-6.465753 2.092154-6.465753 2.281445-6.465753C2.650062-6.465753 2.929016-6.465753 2.929016-6.286426C2.929016-6.246575 2.929016-6.22665 2.879203-6.047323L1.564134-.777086C1.464508-.388543 1.444583-.308842 .657534-.308842C.488169-.308842 .37858-.308842 .37858-.119552C.37858 0 .498132 0 .52802 0C.816936 0 1.554172-.029888 1.843088-.029888C2.171856-.029888 2.998755 0 3.327522 0C3.417186 0 3.536737 0 3.536737-.18929C3.536737-.268991 3.476961-.288917 3.476961-.298879C3.447073-.308842 3.427148-.308842 3.198007-.308842C2.978829-.308842 2.929016-.308842 2.67995-.328767C2.391034-.358655 2.361146-.398506 2.361146-.52802C2.361146-.547945 2.361146-.607721 2.400996-.757161L3.01868-3.237858Z'/>
-</defs>
-<g id='page1'>
-<path d='M-63.63674 6.183594H148.96476' stroke='#000' fill='none' stroke-width='.99628'/>
-<path d='M-6.941406 6.183594V-33.5H44.08206V6.183594Z' stroke='#000' fill='none' stroke-width='.99628'/>
-<g transform='matrix(1 0 0 1 9.39955 -5.10017)'>
-<use x='-6.94124' y='6.1841' xlink:href='#g1-46'/>
-<use x='-4.173832' y='6.1841' xlink:href='#g1-80'/>
-</g>
-<path d='M44.08206 6.183594V-67.5195H106.44576V6.183594Z' stroke='#000' fill='none' stroke-width='.99628' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 65.60884 -37.25)'>
-<use x='-6.94124' y='6.1841' xlink:href='#g1-46'/>
-<use x='-4.173832' y='6.1841' xlink:href='#g1-81'/>
-</g>
-<path d='M-52.29684-56.1797H-36.82814' stroke='#000' fill='none' stroke-width='.99628' stroke-miterlimit='10'/>
-<path d='M-33.87113-56.179708L-37.92972-57.71877L-36.57816-56.179708L-37.92972-54.64065Z'/>
-<path d='M-33.87113-56.179708L-37.92972-57.71877L-36.57816-56.179708L-37.92972-54.64065Z' stroke='#000' fill='none' stroke-width='.99628' stroke-miterlimit='10'/>
-<path d='M-60.80074-24.9961H-12.26953' stroke='#000' fill='none' stroke-width='.99628' stroke-miterlimit='10'/>
-<path d='M-8.3594-24.996135L-13.83597-27.06645L-12.02347-24.996135L-13.83597-22.92582Z'/>
-<path d='M-8.3594-24.996135L-13.83597-27.06645L-12.02347-24.996135L-13.83597-22.92582Z' stroke='#000' fill='none' stroke-width='.99628' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 -57.75396 -39.1163)'>
-<use x='-6.94124' y='6.1841' xlink:href='#g0-70'/>
-</g>
-</g>
-</svg>
-</figure>
-
-
+![[injso2016-Q_p13_f1.png]]
 <!--fig:end-->
 
 **B.** Un studente di massa 75 kg guida una bicicletta di massa 25 kg. Lo studente ha l'abitudine di stare in piedi sulla paga, una gamba alla volta, in modo che la forza del suo peso guidi la bicicletta. La distanza tra la parte superiore e la parte inferiore del pedale è di 20 cm. Il rapporto tra la ruota di padella (più grande) e il cambio (o la ruota posteriore) è di 10. Il raggio di radius della ruota posteriore del ciclo è di 50 cm. lo studente richiede 6 secondi per un pedale completo (entrambe le gambe) e spende solo quella quantità di energia in modo che il ciclo corra continuamente a velocità costante.
@@ -1686,29 +1641,28 @@ In 1883, Theodor W. Engelmann carried out an experiment to determine which wavel
 
 <div class="qlang-split" data-lang="it"></div>
 
-Nel 1883, Theodor W. Engelmann eseguì un esperimento per determinare quali lunghezze d'onda di luce sono più efficaci nel guidare la fotosintesi. Illuminò un'alga filamentosa con luce bianca che era stata passata attraverso un prisma rifrettante, espongono diversi segmenti di alghe a diverse lunghezze d'onda di luce. Ha usato batteri aerobici che si concentrano vicino a una fonte di ossigeno che indicava diversi tassi di rilascio di O2. L'immagine qui sotto illustra il risultato dell'esperimento.
+Nel 1883, Theodor W. Engelmann condusse un esperimento per determinare quali lunghezze d'onda della luce fossero le più efficaci nel stimolare la fotosintesi. Illuminò un'alga filamentosa con luce bianca fatta passare attraverso un prisma di rifrazione, esponendo segmenti diversi dell'alga a lunghezze d'onda della luce differenti. Utilizzò batteri aerobi che si concentravano vicino a una fonte di ossigeno, il che indicava tassi diversi di rilascio di O₂. L'immagine sottostante illustra il risultato dell'esperimento.
 
 <!--fig:start-->
-**Quesito 34**
+**Domanda 34**
 ![[injso2016-Q_p14_f1.png]]
 <!--fig:end-->
 
-**I)** Dalla figura di cui sopra quale delle seguenti lunghezze d'onda (nm) di luce guida il tasso di fotosintesi più alto:
-I) 400 (ii) ~425 (iii) 500 (iv) ~550 (v) 600 (vi) ~680 (vii) 700
+**I)** Nella figura sopra riportata, quale/i delle seguenti lunghezze d'onda (nm) della luce determina/determinano il tasso più elevato di fotosintesi: (i) 400 (ii) ~425 (iii) 500 (iv) ~550 (v) 600 (vi) ~680 (vii) 700
 
-**II)** Quali colori dello spettro sono assorbiti nelle lunghezze d'onda scelte nella risposta sopra?
+**II)** Quali colori dello spettro vengono assorbiti alle lunghezze d'onda da te scelte nella risposta sopra?
 
-Quale pigmento nelle foglie assorbe i colori della risposta a (B) sopra?
+**III)** Quale pigmento nelle foglie assorbe i colori indicati nella risposta a (B) sopra?
 
-Le foglie delle piante sono di colore verde perché i pigmenti nelle foglie sono di luce viola blu e rossa e di luce verde. **[Scegli tra assorbimento e trasmissione per riempire il vuoto. Indicare solo l'opzione corretta nell'ordine corretto nella scheda di risposta.]**
+**IV)** Le foglie delle piante appaiono di colore verde perché i pigmenti presenti nelle foglie ___________ la luce viola-blu e la luce rossa e ___________ la luce verde. **[Scegli tra assorbire e trasmettere per compilare gli spazi vuoti. Fornisci solo l'opzione corretta, nell'ordine corretto, sul tuo foglio delle risposte.]**
 
-**V)** La fotosintesi può verificarsi alla luce rossa? Si/No
+**V)** La fotosintesi può avvenire alla luce rossa? Sì/No
 
-Perché i batteri che rilevano l'ossigeno sono stati utilizzati in questo esperimento? Rispondi con l'aiuto di un'equazione chimica che rappresenta la fotosintesi.
+**VI)** Perché nell'esperimento sono stati utilizzati batteri sensibili all'ossigeno? Rispondi facendo riferimento a un'equazione chimica che rappresenti la fotosintesi.
 
-La capacità di un pigmento di assorbire varie lunghezze d'onda di luce può essere misurata con uno strumento chiamato ___________ **. Inserire solo l'opzione corretta nella scheda di risposta].**
+**VII)** La capacità di un pigmento di assorbire varie lunghezze d'onda della luce può essere misurata con uno strumento chiamato ___________ **[compila lo spazio vuoto. Indica solo l'opzione corretta nel tuo foglio delle risposte].**
 
-[Total = 5 marchi]
+[Totale = 5 punti]
 
 **Topic:** [[Biology]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -1929,6 +1883,7 @@ Due proiettili vengono sparati simultaneamente dal livello del suolo con la stes
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.17](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **50 m/s** · *risposta dedotta, non ufficiale*
 
 
 
@@ -2068,54 +2023,41 @@ Every experiment should have controls. A control can be positive or negative. Ne
 **Topic:** [[Biology]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.19](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Durante lo studio dei fattori che influenzano la germinazione, Lata ha utilizzato 4 tubi P, Q, R e S. I semi di grama verde sono stati sottoposti a condizioni diverse come descritto di seguito
+Durante lo studio dei fattori che influenzano la germinazione, Lata ha utilizzato 4 provette, P, Q, R e S. I semi di fagiolo mungo sono stati sottoposti a condizioni diverse, come descritto di seguito.
 
 <!--fig:start-->
 **Quesito 41**
 ![[injso2016-Q_p19_f1.png]]
 <!--fig:end-->
 
-P- I semi immersi in acqua venivano conservati su una lana di cotone umida e messi in un tubo con acqua. Il tubo è stato chiuso con lana di cotone scivolata e mantenuto a 25°C
-Q- Lo stesso sistema di cui sopra (P), ma in tubo conservato a 4°C
-R- I semi immersi in acqua sono stati conservati su una lana di cotone umida e collocati in un tubo con Pyrogallol invece di acqua. Il pirogallole rimuove l'ossigeno. Il tubo è stato chiuso con un blocco di legno e mantenuto a 25°C
-S- semi secchi conservati su lana di cotone secca, conservati a 25°C senza aggiunta di acqua.
+P- I semi ammollati in acqua sono stati tenuti su ovatta umida e posti in un tubo contenente acqua. Il tubo è stato chiuso con ovatta allentata e conservato a 25°C Q- Stessa disposizione di cui sopra (P), ma il tubo è stato conservato a 4°C R- I semi ammollati in acqua sono stati tenuti su ovatta umida e posti in un tubo contenente pirogallolo al posto dell'acqua. Il pirogallolo rimuove l'ossigeno. Il tubo è stato chiuso ermeticamente con un blocco di legno e conservato a 25°C S- I semi secchi sono stati tenuti su ovatta asciutta, conservati a 25°C senza aggiungere acqua.
 
-Ogni esperimento dovrebbe avere dei controlli. Un controllo può essere positivo o negativo. Il controllo negativo è una condizione in cui il fenomeno (germinazione di semi in questo esempio) non è previsto mentre nel controllo positivo il fenomeno è previsto per il parametro in esame.
+Ogni esperimento dovrebbe prevedere dei controlli. Un controllo può essere positivo o negativo. Il controllo negativo è una condizione in cui non ci si aspetta che il fenomeno (in questo esempio, la germinazione dei semi) si verifichi, mentre nel controllo positivo ci si aspetta che il fenomeno si verifichi rispetto al parametro sottoposto a test.
 
-(Per le domande I-V, inserire solo il numero corretto della scelta nella scheda di risposta.)
+(Per le domande da I a V, indica sul foglio delle risposte solo il numero dell'opzione corretta.)
 
-**I)** Quale tubo avrà la frequenza di germinazione più alta
-(i) P (ii) Q (iii) R (iv) S
+**I)** Quale tubo avrà la frequenza di germinazione più alta: (i) P (ii) Q (iii) R (iv) S
 
-Quale tubo serve come controllo positivo?
-(i) P (ii) Q (iii) R (iv) S
+**II)** Quale provetta funge da controllo positivo? (i) P (ii) Q (iii) R (iv) S
 
-**III)** Quale tubo funziona come controllo negativo dell' ossigeno?
-(i) P (ii) Q (iii) R (iv) S
+**III)** Quale tubo funge da controllo negativo per l'ossigeno? (i) P (ii) Q (iii) R (iv) S
 
-In questo esperimento, quale dei seguenti fattori (s) influisce sulla germinazione?
-- solo O2 e H2O
-- Solo CO2 e Pirogallolo
-- O2, H2O e temperatura
-(iv) Solo H2O
+**IV)** Nell'esperimento sopra descritto, l'influenza di quale/i dei seguenti fattori sulla germinazione viene testata? (i) Solo O₂ e H₂O (ii) Solo CO₂ e pirogallolo (iii) O₂, H₂O e temperatura (iv) Solo H₂O
 
-**V)** Che cosa è più probabile che accada alla frequenza di germinazione nel tubo R se il blocco di legno viene sostituito con lana di cotone sciolta?
-(i) Nessuna variazione della frequenza di germinazione
-- Aumento della frequenza di germinazione
-- diminuzione della frequenza di germinazione
+**V)** Qual è l'esito più probabile per la frequenza di germinazione nel tubo R se il blocco di legno viene sostituito con ovatta smossa? (i) Nessuna variazione della frequenza di germinazione (ii) Aumento della frequenza di germinazione (iii) Diminuzione della frequenza di germinazione
 
-[Total = 5 marchi]
+[Totale = 5 punti]
 
 **Topic:** [[Biology]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.19](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
 
 
@@ -2180,50 +2122,30 @@ Pick the correct options given below to fill the blanks in the following stateme
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il nefrone è un'unità di base del rene che è costituito dalla capsula di Bowman, tubule convolto proximale, ciclo di Henle e tubule convolto distale. Il tubule convolto proximale assorbe una grande quantità di acqua, glucosio, altri elementi essenziali dal filtro, ma ancora circa 180 litri di filtro passano attraverso il ciclo di Henle al giorno, di cui solo 1  2 litri vengono gettati fuori dal corpo sotto forma di urina concentrata. Pertanto, il ciclo di Henle svolge un ruolo cruciale nel riassorbimento dell'acqua e dei sali. Il loop di Henle si trova nella parte medulare del rene e consiste di arti discendenti e ascendenti. La montante ha pareti più spesse che non sono impermebili all'acqua. È un fattore importante per la creazione di gradienti di concentrazione lungo tutto il ciclo. Il filtro che entra nel circuito ha una concentrazione di 300 unità e continua a cambiare come mostrato nella figura a causa del processo di riassorbimento. Studiate il diagramma e risponda alle seguenti domande.
+Il nefrone è l'unità di base del rene ed è costituito dalla capsula di Bowman, dal tubulo contorto prossimale, dall'ansa di Henle e dal tubulo contorto distale. Il tubulo contorto prossimale assorbe la maggior parte dell'acqua, del glucosio e di altri elementi essenziali dal filtrato, ma ogni giorno circa 180 litri di filtrato passano comunque attraverso l'ansa di Henle, e di questi solo 1–2 litri vengono eliminati dal corpo sotto forma di urina concentrata. Pertanto, l'ansa di Henle svolge un ruolo cruciale nel riassorbimento di acqua e sali. L'ansa di Henle si trova nella parte midollare del rene ed è composta da un ramo discendente e da un ramo ascendente. Il ramo ascendente ha pareti più spesse, non permeabili all'acqua. Esso rappresenta un fattore importante per la creazione di un gradiente di concentrazione lungo tutta l'ansa. Il filtrato che entra nell'ansa ha una concentrazione di 300 unità e continua a variare, come mostrato nella figura, a causa del processo di riassorbimento. Studia il diagramma e rispondi alle seguenti domande.
 
 <!--fig:start-->
 **Quesito 42**
 ![[injso2016-Q_p21_f1.png]]
 <!--fig:end-->
 
-(Per le domande I-V, inserire solo il numero di opzione corretto nella scheda di risposta.)
+(Per le domande da I a V, indica sul foglio delle risposte solo il numero dell'opzione corretta.)
 
-**I)** La concentrazione di filtro aumenta mentre passa attraverso il tubo discendente a causa della riassorbimento di _________ nel fluido interstiziale:
-(i) NaCl
-(ii) Acqua
-- acidi amini
-(iv) Glucosio
+**I)** La concentrazione del filtrato aumenta man mano che scorre verso il basso nel tubulo discendente, a causa della riassorbzione di _________ nel liquido interstiziale: (i) NaCl (ii) Acqua (iii) Amminoacidi (iv) Glucosio
 
-**II)** Nel tubule ascendente il filtratto mostra una diminuzione della concentrazione quando raggiunge il tubule distal convolto. Questo è dovuto a:
-- il trasporto attivo di acqua dal fluido interstiziale al tubo ascendente.
-- il trasporto attivo dei sali dal tubo ascendente al fluido interstiziale.
-- il trasporto passivo dei sali dal fluido interstiziale al tubo ascendente.
-- il trasporto passivo di acqua dal fluido interstiziale al tubule ascendente.
+**II)** Nel tubulo ascendente, il filtrato mostra una diminuzione della concentrazione man mano che raggiunge il tubulo contorto distale. Ciò è dovuto a: (i) trasporto attivo dell'acqua dal liquido interstiziale al tubulo ascendente; (ii) trasporto attivo dei sali dal tubulo ascendente al liquido interstiziale; (iii) trasporto passivo dei sali dal liquido interstiziale al tubulo ascendente; (iv) trasporto passivo dell'acqua dal liquido interstiziale al tubulo ascendente.
 
-**III)** In un animale "X", il loop di Henle è più breve della lunghezza normale. Il risultato sarebbe:
-- Escluderà una quantità minore di urina concentrata.
-- Escluderà la stessa quantità di urina senza alcuna differenza.
-- Escluderà una grande quantità di urina diluita.
-(iv) Escluderà una minor quantità di urina diluita.
+**III)** In un animale 'X', l'ansa di Henle è più corta del normale. Il risultato sarebbe: (i) Espellerà una quantità inferiore di urina concentrata. (ii) Espellerà la stessa quantità di urina, senza alcuna differenza. (iii) Espellerà una grande quantità di urina diluita. (iv) Espellerà una quantità inferiore di urina diluita.
 
-**IV)** Qual è il probabile habitat di tale animale "X"?
-(i) Acqua
-(ii) Deserto caldo e arido
-(iii) Polari
-(iv) Paesi di pascoli
+**IV)** Qual è l'habitat probabile di un animale 'X' del genere? (i) Acquatico (ii) Deserto caldo e arido (iii) Polare (iv) Praterie
 
-**V)** Un rene artificiale è un dispositivo per rimuovere i prodotti di scarto azoto dal sangue durante la dialisi. Il dispositivo contiene tubi sospesi in un serbatoio pieno di liquido di dialisi. Il sangue del paziente passa attraverso questi tubi. Durante questo passaggio, i rifiuti del sangue passano nel liquido di dialisi.
-Scegliere le opzioni corrette indicate di seguito per riempire i vuoti nella seguente dichiarazione:
+**V)** Un rene artificiale è un dispositivo per rimuovere i prodotti di scarto azotati dal sangue durante la dialisi. Il dispositivo contiene tubi sospesi in una vasca riempita di liquido dializzante. Il sangue del paziente viene fatto passare attraverso questi tubi. Durante questo passaggio, i prodotti di scarto presenti nel sangue passano nel liquido dializzante. Seleziona le opzioni corrette tra quelle indicate di seguito per compilare gli spazi vuoti nella seguente affermazione:
 
-"I tubi del rene artificiale sono ___________, mentre il liquido di dialisi è __________ al sangue. I rifiuti del sangue passano nel liquido di dialisi attraverso il trasporto di ______________".
+I tubi del rene artificiale sono ___________, mentre il liquido dializzante è __________ rispetto al sangue. I prodotti di scarto del sangue passano nel liquido dializzante mediante trasporto ______________.
 
-- semipermeable, isotoniche, passive
-- permeabili, ipotonici, attivi
-- permeabili, isotonici, passivi
-- semipermeable, hypotonic, attivo
+(i) semipermeabile, isotonico, passivo (ii) permeabile, ipotonico, attivo (iii) permeabile, isotonico, passivo (iv) semipermeabile, ipotonico, attivo
 
-[Total = 5 marchi]
+[Totale = 5 punti]
 
 **Topic:** [[Biology]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]

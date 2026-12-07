@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="WoPhO 2012 — Quesito 1" data-tags="kg/prova,paese/International,comp/WoPhO,topic/electrostatics,argomento/elettromagnetismo,difficolta/5,multidisciplina/multi,object/conducting-sphere"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="WoPhO 2012 — Quesito 1" data-tags="kg/prova,paese/International,comp/WoPhO,topic/electrostatics,argomento/elettromagnetismo,difficolta/5,multidisciplina/multi,object/conducting-sphere,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -68,47 +68,46 @@ where $\mathbf{E}_+$ and $\mathbf{E}_-$ are the electric fields immediately abov
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Ballone elettrostatico**  Data limite 31 marzo 2012
+**Pallone elettrostatico** — Scadenza: 31 marzo 2012
 
-In questa domanda esamineremo vari aspetti di una macchina volante aerostatica ipotetica che chiameremo **pallone elettrostatico**. L'idea è quella di prendere una pellicola metallica elettricamente conduttiva e di formarla in una sfera di raggio $R$ (si consideri che la pellicola sia essenzialmente priva di peso e possieda una resistenza strutturale sufficiente). Quindi evacuare completamente e, per bilanciare la pressione atmosferica, caricare il pallone con una carica elettrostatica appropriata $Q$. La forza di galleggiamento deriverà dal principio di Archimede, come avviene con un normale pallone a aria calda, e la macchina sarà in grado di trasportare un carico utile di massa $M$.
+In questa domanda esamineremo vari aspetti di un'ipotetica macchina volante aerostatica che chiameremo **pallone elettrostatico**. L'idea è prendere una lamina metallica conduttrice di elettricità e modellarla in una sfera di raggio $R$ (si consideri la lamina sostanzialmente priva di peso e dotata di resistenza strutturale sufficiente). Poi la si evacua completamente e, per equilibrare la pressione atmosferica, si carica il pallone con una carica elettrostatica adeguata $Q$. La forza di galleggiamento sorgerà dal principio di Archimede, proprio come accade con un pallone a aria calda convenzionale, e la macchina potrà trasportare un carico utile di massa $M$.
 
 ### Problemi
 
-*Per ottenere i voti completi, fornire un ragionamento conciso delle risposte.*
+*Per ottenere il punteggio pieno, fornisci una motivazione concisa per le tue risposte.*
 
-**1.** Per un palloncino di raggio $R$ e carica totale $Q$, trovare
+**1.** Per un pallone aerostatico di raggio $R$ e carica totale $Q$, determina
 
-- a) la carica superficiale $\sigma$,
-- b) il campo elettrico $\mathbf{E}(r)$ in tutto lo spazio,
+- (a) la carica superficiale $\sigma$,
+- (b) il campo elettrico $\mathbf{E}(r)$ in tutto lo spazio,
 - (c) il potenziale $V$ rispetto all'infinito,
-- d) l'energia $W$ necessaria per caricare la sfera.
+- (d) l'energia $W$ necessaria per caricare la sfera.
 
-Prendi la permisione dell'aria circostante per essere unita'.
+Si assuma pari a uno la permittività dell'aria circostante.
 
-**2.** Trova quale carica superficiale $\sigma$ controbilancerà esattamente la pressione atmosferica $P$. Potete procedere come segue:
+**2.** Determina quale carica superficiale $\sigma$ controbilancerà esattamente la pressione atmosferica $P$. Puoi procedere come segue:
 
-- (a) Considerare un piccolo contratto su una superficie conduttiva generalmente carica. Mostra che il campo elettrico effettivo che agisce sul patch è
-$$\mathbf{E}_{\text{effective}} = \tfrac{1}{2}(\mathbf{E}_+ + \mathbf{E}_-)$$
-dove $\mathbf{E}_+$ e $\mathbf{E}_-$ sono i campi elettrici immediatamente sopra e sotto la superficie conduttrice, rispettivamente. (*Signore:* trattare separatamente il campo elettrico prodotto dalla piccola lamina e quello prodotto da tutte le altre cariche.)
-- (b) Trova il $\sigma$ necessario affinché la forza elettrostatica in espansione bilanci la pressione atmosferica in contrazione.
+- (a) Si consideri una piccola porzione di una superficie conduttrice carica generale. Si dimostri che il campo elettrico efficace che agisce sulla porzione è
+$$\mathbf{E}_{\text{effective}} = \tfrac{1}{2}(\mathbf{E}_+ + \mathbf{E}_-)$$, dove $\mathbf{E}_+$ e $\mathbf{E}_-$ sono i campi elettrici immediatamente al di sopra e al di sotto della superficie conduttrice, rispettivamente. (*Suggerimento:* trattare separatamente il campo elettrico prodotto dalla piccola porzione e quello prodotto da tutte le altre cariche.)
+- (b) Determina quale valore deve avere $\sigma$ affinché la forza elettrostatica espansiva bilanci la pressione atmosferica contrattiva.
 
-**3.** Si terrà conto che l'aria ha una conductività piccola ma non zero $s$ (l'inverso della resistività $\rho = 1/s$), che provoca la scarica del palloncino nel tempo.
+**3.** Ora terremo conto del fatto che l'aria ha una conduttività $s$ piccola ma diversa da zero (l'inverso della resistività $\rho = 1/s$), il che fa sì che il pallone si scarichi nel tempo.
 
-- (a) Se il pallone è inizialmente carico di $Q_0$ e viene lasciato senza supervisione, si deve individuare come la sua carica si evolverà nel tempo $Q = Q(t)$.
-- (b) Supponiamo di installare un caricabatterie che compensa lo scarico dovuto all'aria e mantiene la carica costante a $Q_0$. How much power $\Pi$ will it consume? Esprimere come funzione del raggio di ballo $R$ solo.
+- (a) Se il pallone viene inizialmente caricato con $Q_0$ e lasciato incustodito, determina come la sua carica evolverà nel tempo $Q = Q(t)$.
+- (b) Supponiamo di installare un caricatore che compensi la scarica dovuta all'aria e mantenga la carica costante a $Q_0$. Quanta potenza $\Pi$ consumerà? Esprimetela come funzione del solo raggio del pallone $R$.
 
-**4.** L'intero scopo del palloncino è quello di trasportare un carico utile di massa $M$ (in questo problema si trascura la massa del palloncino stesso). Trova come le seguenti quantità dipendono da $M$:
+**4.** Lo scopo principale del pallone è trasportare un carico utile di massa $M$ (in questo problema si trascuri la massa del pallone stesso). Determina in che modo le seguenti grandezze dipendono da $M$:
 
-- a) carico totale $Q$,
-- b) energia $W$ [si riferisce al problema 1.(d) ]
+- (a) carica totale $Q$,
+- (b) energia $W$ [vedi Problema 1.(d)],
 - (c) potenza $\Pi$ [Problema 3.(b)].
 
-**5.** Considerate un palloncino a aria calda convenzionale. Supponiamo che sia sferica. Un bruciatore di gas riscalda l'aria, in modo che la sua densità diminuisca all'interno del palloncino e la forza di Archimede fornisca la flottabilità. Utilizzare ragionamenti fisici e considerazioni pratiche per stimare come la potenza del bruciatore richiesto dipenda dal carico utile di massa $M$. Supponiamo che il volume di massa $M$ non contribuisca alla forza di galleggiamento. Commenta su quale tipo di tecnologia sia più adatta al volo. Qualsiasi risposta valida sarà riconosciuta.
+**5.** Si consideri un pallone aerostatico convenzionale. Si supponga che sia sferico. Un bruciatore a gas riscalda l'aria, cosicché la sua densità diminuisce all'interno del pallone e la spinta di Archimede fornisce la spinta di galleggiamento. Utilizzando ragionamenti fisici e considerazioni pratiche, si stimi in che modo la potenza richiesta del bruciatore dipenda dal carico utile di massa $M$. Si supponga che il volume di massa $M$ non contribuisca alla spinta di galleggiamento. Si commenti quale tipo di tecnologia sia più adatto al volo. Qualsiasi risposta sensata sarà valutata positivamente.
 
-**6.** In practice one can expect the electrostatic balloon to be not perfectly hermetic. Di conseguenza, il vuoto all'interno si riempirà lentamente di aria proveniente dall'atmosfera. Possiamo modellare la situazione immaginando che nel palloncino ci siano piccoli buchi con una superficie totale $S \ll R^2$. Supponiamo che il volume di massa $M$ non contribuisca alla forza di galleggiamento.
+**6.** In pratica, ci si può aspettare che il pallone elettrostatico non sia perfettamente ermetico. Di conseguenza, il vuoto all'interno verrà lentamente riempito d'aria proveniente dall'atmosfera. Possiamo modellizzare la situazione immaginando che all'interno del pallone ci siano minuscoli fori con un'area superficiale totale di $S \ll R^2$. Si supponga che il volume della massa $M$ non contribuisca alla forza di galleggiamento.
 
-- (a) La pressione atmosferica deve essere $P_1$ e la pressione all'interno del palloncino $P_2 \ll P_1$. Trova la velocità del gas $v_2$ quando entra nel palloncino attraverso un piccolo buco sulla superficie. La temperatura dell'atmosfera è $T_1$, l'indice adiabatico $\gamma$, la massa molare $\mu$. [*Signature:* Utilizzare l'equazione di Bernoulli (conservazione dell'energia per un elemento fluido). Supponiamo che il gas scorra abbastanza velocemente da non avere tempo di scambiare calore con l'ambiente circostante.]
-- (b) Installiamo una pompa che mantiene la pressione del palloncino a $P_2 \ll P_1$. Trova la potenza consumata da tale pompa e esprimala come funzione del carico utile $M$. Supponiamo che la dimensione del buco della pompa sia uguale a $S$ e $P_2 = 0$.
+- (a) Sia $P_1$ la pressione atmosferica e $P_2 \ll P_1$ la pressione all'interno del pallone. Determina la velocità del gas $v_2$ quando esso entra nel pallone attraverso un piccolissimo foro sulla superficie. La temperatura dell'atmosfera è $T_1$, l'indice adiabatico è $\gamma$, la massa molare è $\mu$. [*Suggerimenti:* Utilizza l'equazione di Bernoulli (conservazione dell'energia per un elemento di fluido). Supponi che il gas fluisca abbastanza rapidamente da non avere il tempo di scambiare calore con l'ambiente circostante.]
+- (b) Installiamo una pompa che mantiene la pressione del pallone a $P_2 \ll P_1$. Determinate la potenza assorbita da tale pompa ed esprimetela in funzione del carico utile $M$. Si assuma che le dimensioni del foro della pompa siano uguali a $S$ e a $P_2 = 0$.
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1vkOYfsWdZb1tfUYxUg5-Y6APhgxmmnSj/view)
 **Topic:** [[Electrostatics]], [[Fluid Mechanics]]
@@ -118,7 +117,7 @@ dove $\mathbf{E}_+$ e $\mathbf{E}_-$ sono i campi elettrici immediatamente sopra
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="WoPhO 2012 — Quesito 2" data-tags="kg/prova,paese/International,comp/WoPhO,topic/rotational-dynamics,argomento/meccanica,difficolta/5,multidisciplina/mono,object/wheel"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="WoPhO 2012 — Quesito 2" data-tags="kg/prova,paese/International,comp/WoPhO,topic/rotational-dynamics,argomento/meccanica,difficolta/5,multidisciplina/mono,object/wheel,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -196,68 +195,66 @@ $$\frac{d^2}{dt^2}\theta = \omega\frac{d\omega}{d\theta}$$
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Coppi carichi su cintura di trasporto**  Data limite 31 marzo 2012
+**Telaio caricato su nastro trasportatore** — Scadenza: 31 marzo 2012
 
-Un cerchio carico è costituito da un "carico" o massa puntaria $m$, inserito in un cerchio rigido con massa $M$ e raggio $R$. L'anello è su una cintura di trasporto orizzontale piatta. Al tempo $t$, il carico sottolinea un angolo $\theta$ con la verticale mentre le coordinate orizzontali e verticali del centro $C$ del cerchio sono rispettivamente $X$ e $Y$.
+Un anello caricato è costituito da un 'carico' o massa puntiforme $m$, incastonato in un anello rigido di massa $M$ e raggio $R$. L'anello si trova su un nastro trasportatore orizzontale e piatto. Al tempo $t$, il carico forma un angolo $\theta$ con la verticale, mentre le coordinate orizzontale e verticale del centro $C$ dell'anello sono rispettivamente $X$ e $Y$.
 
-In questo problema supponiamo che l'orlo non si incline e sia sempre nello stesso piano verticale. L'accelerazione gravitazionale è $g$.
+In questo problema, si assuma che l'anello non si inclini e rimanga sempre nello stesso piano verticale. L'accelerazione di gravità è $g$.
 
-Per le derivate di qualsiasi funzione $f$ si utilizzano le seguenti convenzioni:
-$$\dot{f} \equiv \frac{df}{dt} \qquad \text{and} \qquad f' \equiv \frac{df}{d\theta}$$
+Utilizza le seguenti convenzioni per le derivate di qualsiasi funzione $f$: $$\dot{f} \equiv \frac{df}{dt} \qquad \text{and} \qquad f' \equiv \frac{df}{d\theta}$$
 
 ![[WoPhO_2012_Q2_p1_f1.png]]
 
 ### Parte 1. Calcoli preliminari
 
-Per quanto riguarda la parte 1, supponiamo che l'orlo sia sempre in contatto con la cintura trasportatrice e che $X$ e $\theta$ siano indipendenti (cioè: non assumono alcuna limitazione come la condizione di non scivolare, ecc.).
+Per la Parte 1, si assuma che l'anello sia sempre a contatto con il nastro trasportatore e che $X$ e $\theta$ siano indipendenti (ossia non si assuma alcun vincolo come, ad esempio, una condizione di non slittamento, ecc.).
 
-**1.A. Accelerazione:** Esprimere le componenti orizzontali e verticali, $a_x$ e $a_y$, dell'accelerazione del carico nel telaio di laboratorio in termini di $R$, $\ddot{X}$, $\theta$, $\dot{\theta}$ e $\ddot{\theta}$.
+**1.A. Accelerazione:** Esprimi le componenti orizzontale e verticale, $a_x$ e $a_y$, dell'accelerazione del carico nel sistema di riferimento del laboratorio in funzione di $R$, $\ddot{X}$, $\theta$, $\dot{\theta}$ e $\ddot{\theta}$.
 
-**1.B. Energia:** Utilizzare la convenzione che l'energia potenziale gravitazionale del cerchio carico è zero quando il carico è al fondo. Esprimere l'energia meccanica totale, $E$, del cerchio carico in termini di $M$, $m$, $g$, $R$, $\theta$, $\dot{\theta}$ e $\dot{X}$.
+**1.B. Energia:** Si adotti la convenzione secondo cui l'energia potenziale gravitazionale dell'anello caricato è nulla quando il carico si trova nel punto più basso. Si esprima l'energia meccanica totale, $E$, dell'anello caricato in funzione di $M$, $m$, $g$, $R$, $\theta$, $\dot{\theta}$ e $\dot{X}$.
 
-### Parte 2. Oscillazione su una cintura di trasporto stazionario
+### Parte 2. Oscillazione su un nastro trasportatore fermo
 
-Per la parte 2, supponiamo che la cintura di trasporto sia in riposo. Se il cerchio carico viene spostato in un angolo piccolo dalla verticale e rilasciato dal riposo il sistema oscilla.
+Per la Parte 2, si supponga che il nastro trasportatore sia fermo. Se al cerchio carico viene impresso un piccolo spostamento angolare rispetto alla verticale e il cerchio viene lasciato partire da fermo, il sistema oscillerà.
 
-**2.A. Periodo in cui l'attrito è trascurabile:** Supponendo che l'attrito sia trascurabile, determinare il periodo della piccola oscillazione, $T_A$ del cerchio carico.
+**2.A. Periodo in cui l'attrito è trascurabile:** Supponendo che l'attrito sia trascurabile, determina il periodo dell'oscillazione piccola, $T_A$, dell'anello caricato.
 
-**2.B. Periodo in cui l'orlo non scivola:** Supponendo che l'attrito sia sufficientemente elevato per garantire che non vi sia un scivolo, determinare il periodo di piccola oscillazione, $T_B$ dell'orlo carico.
+**2.B. Intervallo di tempo in cui l'anello non scivola:** Supponendo che l'attrito sia sufficientemente elevato da garantire l'assenza di scorrimento, determinare l'intervallo di tempo di piccola oscillazione, $T_B$, dell'anello caricato.
 
-### Parte 3. Orientazioni angolari stabili su una cintura di trasporto accelerata
+### Parte 3. Orientamenti angolari stabili su un nastro trasportatore in accelerazione
 
-Per quanto riguarda la parte 3, supponiamo quanto segue:
+Per la Parte 3, si assuma quanto segue:
 
-- L'orlo carico viene posizionato sulla cintura trasportatrice al momento $t = 0$ e inizialmente $\dot{\theta} = \dot{X} = X = 0$.
-- La velocità in qualsiasi punto della cintura è data da $v = Kt$, dove $K$ è una costante di proporzionalità.
+- L'anello caricato viene posizionato sul nastro trasportatore al tempo $t = 0$ e inizialmente $\dot{\theta} = \dot{X} = X = 0$.
+- La velocità in qualsiasi punto della cinghia è data da $v = Kt$, dove $K$ è una costante di proporzionalità.
 
-Se l'orlo carico viene posizionato sulla cintura trasportatrice a $t = 0$ con valori iniziali accuratamente scelti di $\theta$, allora manterrà un'orientamento angolare stabile purché $K/g$, $\mu_s$, $\mu_k$ e $m/M$ soddisfino le condizioni appropriate  presumiamo che tali condizioni siano soddisfatte solo nella parte 3.
+Se l'anello caricato viene collocato sul nastro trasportatore a $t = 0$ con valori iniziali di $\theta$ scelti con cura, allora manterrà un orientamento angolare stabile a condizione che $K/g$, $\mu_s$, $\mu_k$ e $m/M$ soddisfino condizioni appropriate — si assuma che tali condizioni siano soddisfatte solo nella Parte 3.
 
-**3.A.** Determinare l'angolo di orientamento stabile $\theta = \alpha_1$ come funzione di $m/M$ quando $m/M \geq 7$, $\mu_k = \sqrt{3}/3$, $K = \sqrt{3}g$ e $\mu_s = 1.0$.
+**3.A.** Determinare l'angolo di orientamento stabile $\theta = \alpha_1$ in funzione di $m/M$ quando $m/M \geq 7$, $\mu_k = \sqrt{3}/3$, $K = \sqrt{3}g$ e $\mu_s = 1.0$.
 
-**3.B.** Determinare l'angolo di orientamento stabile $\theta = \alpha_2$ come funzione di $m/M$ quando $m/M \geq 7$, $\mu_k = \sqrt{3}/3$, $K = \sqrt{3}g$ e $\mu_s = 2.0$.
+**3.B.** Determinare l'angolo di orientamento stabile $\theta = \alpha_2$ in funzione di $m/M$ quando $m/M \geq 7$, $\mu_k = \sqrt{3}/3$, $K = \sqrt{3}g$ e $\mu_s = 2.0$.
 
-### Parte 4. Oscillazione, rotazione e scivolamento su una cintura di trasporto accelerante
+### Parte 4. Oscillazione, rotazione e scivolamento su un nastro trasportatore in accelerazione
 
-Per quanto riguarda la parte 4, supponiamo quanto segue:
+Per la Parte 4, si presupponga quanto segue:
 
 - $M = m$
-- L'orlo carico viene posizionato sulla cintura trasportatrice al momento $t = 0$ e inizialmente $\dot{\theta} = \dot{X} = \theta = X = 0$.
-- La velocità in qualsiasi punto della cintura è data da $v = Kt$, dove $K$ è una costante positiva.
-- Lasciate $\omega \equiv \dfrac{d}{dt}\theta$.
+- L'anello caricato viene posizionato sul nastro trasportatore al tempo $t = 0$ e inizialmente $\dot{\theta} = \dot{X} = \theta = X = 0$.
+- La velocità in qualsiasi punto della cinghia è data da $v = Kt$, dove $K$ è una costante positiva.
+- Sia $\omega \equiv \dfrac{d}{dt}\theta$.
 
-**4.A.** Quando il coefficiente di attrito statico è estremamente elevato (come presumerebbero qui), possono verificarsi due tipi di movimento:
+**4.A.** Quando il coefficiente di attrito statico è estremamente elevato (come si assumerà qui), possono verificarsi due tipi di moto:
 
-- **Typ A:** L' arco carico subisce oscillazioni angolari per sempre e non scivola mai.
-- **Typ B:** L' arco carico completa almeno una rotazione senza scivolare.
+- **Tipo A:** L'anello caricato compie oscillazioni angolari per sempre e non scivola mai.
+- **Tipo B:** L'anello caricato compie almeno una rotazione senza scivolare.
 
-(4.A.1) **Typ A Motion.** Per la parte 4.A.1, supponiamo che l'orlo carico sia osservato sottoporsi a Motion di tipo A e che il spostamento angolare massimo del carico sia osservato come $\theta_{\text{maximum}} \equiv \beta = 30^\circ$. Riduzione di un'espressione algebrica per $K/g$ in termini di $\beta$ e determinazione del suo valore numerico.
+(4.A.1) **Movimento di tipo A.** Per la Parte 4.A.1, si supponga che l'anello caricato venga osservato mentre compie un Movimento di tipo A e che lo spostamento angolare massimo del carico risulti essere $\theta_{\text{maximum}} \equiv \beta = 30^\circ$. Si ricavi un'espressione algebrica per $K/g$ in funzione di $\beta$ e si determini il suo valore numerico.
 
-(4.A.1) **Tip B Motion.** Quando $K/g$ supera un valore soglia $\gamma$, il cerchio carico subisce un movimento di tipo B. Determinare il valore numerico di $\gamma$ a due cifre significative.
+(4.A.1) **Movimento di tipo B.** Quando $K/g$ supera il valore soglia $\gamma$, l'anello caricato subisce un movimento di tipo B. Determinare il valore numerico di $\gamma$ con due cifre significative.
 
-**4.B. Mozione scorrevole.** Ora supponiamo che il valore di $K/g$ sia lo stesso del valore che ti è stato chiesto di calcolare nella parte 4.A.1, ma questa volta non supponiamo che il coefficiente di attrito statico sia estremamente alto. Quando il coefficiente di attrito statico è inferiore a un valore soglia $\mu_{s,0}$, l'anello carico non subirà movimento di tipo A perché scivolerà. Determinare il valore numerico di $\mu_{s,0}$ a due cifre significative.
+**4.B. Movimento di scorrimento.** Ora si supponga che il valore di $K/g$ sia uguale al valore che ti è stato chiesto di calcolare nella Parte 4.A.1, ma questa volta non si supponga che il coefficiente di attrito statico sia estremamente elevato. Quando il coefficiente di attrito statico è inferiore a un valore soglia $\mu_{s,0}$, l'anello caricato non subirà il moto di tipo A perché scivolerà. Determina il valore numerico di $\mu_{s,0}$ con due cifre significative.
 
-*Signore: *
-$$\frac{d^2}{dt^2}\theta = \omega\frac{d\omega}{d\theta}$$
+*Suggerimento:* $$\frac{d^2}{dt^2}\theta = \omega\frac{d\omega}{d\theta}$$
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/13IAkDC1Ixd6-TmW1159UlB6DZlHlSSUO/view)
 **Topic:** [[Rotational Dynamics]], [[Oscillations & Waves]]
@@ -267,7 +264,7 @@ $$\frac{d^2}{dt^2}\theta = \omega\frac{d\omega}{d\theta}$$
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="WoPhO 2012 — Quesito 3" data-tags="kg/prova,paese/International,comp/WoPhO,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/atom,object/electron,object/nucleus,object/photon"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="WoPhO 2012 — Quesito 3" data-tags="kg/prova,paese/International,comp/WoPhO,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/atom,object/electron,object/nucleus,object/photon,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -369,88 +366,77 @@ In a particular experiment an ampoule containing molecular hydrogen is illuminat
 
 **La molecola di Bohr** — Scadenza: 30 aprile 2012
 
-Nel 1913 Niels Bohr pubblicò il suo famoso modello dell'atomo di idrogeno spiegando per la prima volta la formula di Rydberg per lo spettro di emissioni dell'idrogeno atomico. Secondo il modello di Bohr, l'elettrone nell'atomo di idrogeno ruota intorno al nucleo carico positivamente lungo una delle orbite 'stazionarie' consentite soddisfacendo la condizione:
-$$
-L = n\frac{h}{2\pi}, \tag{1}
-$$
-dove $L$ è il momento angolare dell'elettrone, $n = 1, 2, \ldots$ è un numero intero positivo e $h = 6.626 \times 10^{-34}\ \text{J·s}$ è la costante di Planck. Per semplificazione, utilizzeremo anche la costante di Planck $\hbar = 1.055 \times 10^{-34}\ \text{J·s}$ "ridotta". La condizione di quantizzazione (1) potrebbe quindi essere riscritta sotto la forma:
-$$
-L = n\hbar. \tag{2}
-$$
+Nel 1913 Niels Bohr pubblicò il suo celebre modello dell'atomo di idrogeno, spiegando per la prima volta la formula di Rydberg per lo spettro di emissione dell'idrogeno atomico. Secondo il modello di Bohr, l'elettrone nell'atomo di idrogeno ruota attorno al nucleo carico positivamente lungo una delle orbite 'stazionarie' consentite, soddisfacendo la condizione: $$ L = n\frac{h}{2\pi}, \tag{1} $$, dove $L$ è il momento angolare dell'elettrone, $n = 1, 2, \ldots$ è un numero intero positivo e $h = 6.626 \times 10^{-34}\ \text{J·s}$ è la costante di Planck. Per semplicità, utilizzeremo anche la costante di Planck 'ridotta' $\hbar = 1.055 \times 10^{-34}\ \text{J·s}$. Pertanto, la condizione di quantizzazione (1) potrebbe essere riscritta nella forma: $$ L = n\hbar. \tag{2} $$
 
 ![[WoPhO_2012_Q3_p1_f1.png]]
-**Figura 1:** Orbit elettroniche stazionarie per diverse molecole come suggerito da Niels Bohr nel 1913.
+**Figura 1:** Orbite elettroniche stazionarie per diverse molecole, come suggerito da Niels Bohr nel 1913.
 
-Ispirato all'accordo tra le previsioni teoriche del suo modello e i dati sperimentali per l'atomo di idrogeno, Niels Bohr ha tentato di applicare il concetto di orbita stazionaria a sistemi più complessi come atomi e molecole a molti elettroni. La figura 1 rappresenta uno sketch originale di Niels Bohr di possibili orbite di elettroni stazionari in un certo numero di molecole. Per i modelli molecolari suggeriti, tuttavia, Bohr non osservò un accurato accordo con i dati sperimentali riguardanti le distanze tra i protoni atomici e le energie di legame molecolare.
+Ispirato dalla corrispondenza tra le previsioni teoriche del proprio modello e i dati sperimentali relativi all'atomo di idrogeno, Niels Bohr ha tentato di applicare il concetto di orbita stazionaria a sistemi più complessi, come gli atomi a molti elettroni e le molecole. La Figura 1 rappresenta uno schizzo originale di Niels Bohr relativo a possibili orbite elettroniche stazionarie in diverse molecole. Per i modelli molecolari proposti, tuttavia, Bohr non osservò una corrispondenza precisa con i dati sperimentali riguardanti le distanze tra i protoni atomici e le energie di legame molecolare.
 
-L'interesse per il modello molecolare di Bohr, tuttavia, è risvegliato dopo una serie di recenti pubblicazioni che mostrano che c'è una maggiore varietà di orbite stazionarie nella molecola di idrogeno di quanto originariamente suggerito da Niels Bohr. È stato dimostrato che utilizzando diversi set di orbite il modello di Bohr fornisce un metodo non richiesto dal punto di vista computazionale per un calcolo approssimativo delle proprietà molecolari. In questo problema si esamineranno alcune caratteristiche fisiche della molecola di idrogeno come previsto dal modello originale di Bohr.
+L'interesse per il modello molecolare di Bohr, tuttavia, è riemerso dopo una serie di pubblicazioni recenti che hanno mostrato come nella molecola di idrogeno esista una varietà maggiore di orbite stazionarie rispetto a quanto inizialmente suggerito da Niels Bohr. È stato dimostrato che, utilizzando insiemi diversi di orbite, il modello di Bohr fornisce un metodo poco oneroso dal punto di vista computazionale per il calcolo approssimato delle proprietà molecolari. In questo problema si andranno a indagare alcune caratteristiche fisiche della molecola di idrogeno così come previste dal modello originale di Bohr.
 
-### Descrizione del modello di Bohr per la molecola H2
+### Descrizione del modello di Bohr per la molecola di H₂
 
-Nella figura 2 è mostrato uno schizzo dettagliato del modello della molecola di idrogeno proposto da Niels Bohr. I due protoni ($p^+$) sono separati da una distanza $R$. I due elettroni ($e^-$) ruotano con la stessa velocità angolare intorno alla stessa orbita circolare, che è perpendicolare e divide la linea che collega i due protoni. Le distanze tra elettroni e protoni sono indicate da $r$ e il raggio dell'orbita circolare da $\rho$.
+Nella Figura 2 è mostrato uno schizzo dettagliato del modello della molecola di idrogeno proposto da Niels Bohr. I due protoni ($p^+$) sono separati da una distanza $R$. I due elettroni ($e^-$) ruotano con la stessa velocità angolare attorno alla stessa orbita circolare, che è perpendicolare alla retta che congiunge i due protoni e la biseca. Le distanze elettrone-protone sono indicate con $r$, e il raggio dell'orbita circolare con $\rho$.
 
 ![[WoPhO_2012_Q3_p2_f2.png]]
-**Figura 2:** Una rappresentazione schematica del modello di Bohr per la molecola di idrogeno. Sono mostrate tutte le distanze pertinenti.
+**Figura 2:** Una rappresentazione schematica del modello di Bohr per la molecola di idrogeno. Sono mostrate tutte le distanze rilevanti.
 
 Si presume che:
 
-Gli elettroni si muovono secondo le leggi di Newton.
-- La condizione di quantizzazione (2) è soddisfatta da ciascun elettrone.
+- Gli elettroni si muovono secondo le leggi newtoniane della dinamica.
+- La condizione di quantizzazione (2) è soddisfatta da ciascuno degli elettroni.
 - Gli elettroni si trovano sullo stesso diametro dell'orbita circolare.
 
-### Lista delle costanti fisiche disponibili
+### Elenco delle costanti fisiche disponibili
 
-- carica elettrica elementare: $e = 1.602 \times 10^{-19}\ \text{C}$
+- Carica elettrica elementare: $e = 1.602 \times 10^{-19}\ \text{C}$
 - Costante di Coulomb: $k = \dfrac{1}{4\pi\epsilon_0} = 8.988 \times 10^{9}\ \text{N·m}^2/\text{C}^2$
-- Permissibilità elettrica del vuoto: $\epsilon_0 = 8.854 \times 10^{-12}\ \text{F/m}$
+- Permittività elettrica del vuoto: $\epsilon_0 = 8.854 \times 10^{-12}\ \text{F/m}$
 - Costante di Planck ridotta: $\hbar = \dfrac{h}{2\pi} = 1.055 \times 10^{-34}\ \text{J·s}$
 - Massa dell'elettrone: $m_e = 9.109 \times 10^{-31}\ \text{kg}$
 - Massa del protone: $m_p = 1.673 \times 10^{-27}\ \text{kg}$
 - Velocità della luce: $c = 2.998 \times 10^{8}\ \text{m/s}$
 
-### Parte 1. Molcole di H2 in equilibrio
+### Parte 1. Molecola di H₂ in equilibrio
 
-In questo compito supponiamo che i due protoni siano a riposo nelle loro posizioni di equilibrio.
+In questo compito, si assume che i due protoni siano fermi nelle loro posizioni di equilibrio.
 
-**1.A.** Calcolare i rapporti $r/R$ e $\rho/R$ per una molecola con protoni in equilibrio.
+**1.A.** Calcola i rapporti $r/R$ e $\rho/R$ per una molecola con protoni in equilibrio.
 
-**1.B.** Derivare un'espressione per l'energia elettrica potenziale $E_p$ della molecola in termini di distanza internucleare $R$ e delle costanti fisiche disponibili.
+**1.B.** Deriva un'espressione per l'energia potenziale elettrica $E_p$ della molecola in funzione della distanza internucleare $R$ e delle costanti fisiche disponibili.
 
-**1.C.** Calcolare il rapporto $E_k/E_p$ tra l'energia cinetica totale degli elettroni e l'energia potenziale della molecola a condizione che i protoni siano in posizione di equilibrio.
+**1.C.** Calcola il rapporto $E_k/E_p$ tra l'energia cinetica totale degli elettroni e l'energia potenziale della molecola, supponendo che i protoni si trovino nelle posizioni di equilibrio.
 
-**1.D.** Derivare un'espressione per la distanza minima $R_0$ tra i protoni in equilibrio in termini di costanti fornite. Calcolare il valore numerico di $R_0$.
+**1.D.** Deriva un'espressione per la distanza minima $R_0$ tra protoni in equilibrio in termini delle costanti fornite. Calcola il valore numerico di $R_0$.
 
-L'energia di legame $E_b$ di una molecola è definita come l'energia minima necessaria per dissociare la molecola in atomi elettricamente neutrali separati da una distanza infinita tra loro.
+L'energia di legame $E_b$ di una molecola è definita come l'energia minima necessaria per dissociare la molecola in atomi elettricamente neutri separati da una distanza infinita l'uno dall'altro.
 
-**1.E.** Calcolare l'energia di legame $E_b$ della molecola di idrogeno come previsto dal modello di Bohr. Si può usare l'energia di ionizzazione dell'atomo di idrogeno, $E_I = 13.606\ \text{eV}$.
+**1.E.** Calcola l'energia di legame $E_b$ della molecola di idrogeno, come previsto dal modello di Bohr. Puoi utilizzare l'energia di ionizzazione dell'atomo di idrogeno, $E_I = 13.606\ \text{eV}$.
 
-### Parte 2. Molcole di H2 in vibrazione
+### Parte 2. Molecola di H₂ vibrante
 
-In pratica i nuclei atomici di una molecola non sono a riposo ma vibranti intorno alle loro posizioni di equilibrio. Queste vibrazioni persistono anche a temperature vicine a $0\ \text{K}$ a causa della natura quantistica del movimento atomico. Pertanto, poiché la temperatura tende a $0\ \text{K}$, l'energia e l'ampiezza delle vibrazioni atomiche tendono a valori minimi specifici.
+In pratica, i nuclei atomici all'interno di una molecola non sono in quiete, ma vibrano attorno alle proprie posizioni di equilibrio. Queste vibrazioni persistono anche a temperature prossime a $0\ \text{K}$, a causa della natura quantistica del moto atomico. Pertanto, quando la temperatura tende a $0\ \text{K}$, l'energia e l'ampiezza delle vibrazioni atomiche tendono a valori minimi specifici.
 
-Poiché i protoni sono molto più pesanti degli elettroni, le velocità degli elettroni in una molecola sono di diversi ordini di grandezza superiori alle velocità nucleari. Per questo motivo, nella fisica molecolare si assume che in ogni momento del tempo gli elettroni si muovono lungo orbite stazionarie corrispondenti alle posizioni istantanee dei protoni come se questi ultimi fossero in riposo. Secondo questa approssimazione l'energia potenziale effettiva $E$ della molecola di idrogeno (non include l'energia cinetica dei protoni) è una funzione della distanza istantanea $R$ tra i protoni. L'energia potenziale efficace della molecola quando gli atomi sono a una distanza infinita è considerata zero. Non è possibile derivare un'espressione esatta per la funzione $E(R)$ anche nel quadro del modello di Bohr. Invece, questa funzione può essere approssimata da diverse espressioni, la cui applicabilità è giustificata su base sperimentale. In questo compito adotteremo la cosiddetta funzione di Morse:
-$$
-E(R) = D\left(e^{2\alpha(1-R/R_0)} - 2e^{\alpha(1-R/R_0)}\right) \tag{3}
-$$
-dove $D$ e $\alpha$ sono costanti positive.
+Poiché i protoni sono molto più pesanti degli elettroni, le velocità degli elettroni all'interno di una molecola sono superiori di diversi ordini di grandezza rispetto alle velocità dei nuclei. Per questo motivo, in fisica molecolare si assume che, in ogni istante, gli elettroni si muovano lungo orbite stazionarie corrispondenti alle posizioni istantanee dei protoni, come se questi ultimi fossero fermi. Secondo questa approssimazione, l'energia potenziale effettiva $E$ della molecola di idrogeno (non comprende l'energia cinetica dei protoni) è una funzione della distanza istantanea $R$ tra i protoni. Si assume che l'energia potenziale effettiva della molecola, quando gli atomi sono a distanza infinita, sia pari a zero. Non è possibile ricavare un'espressione esatta per la funzione $E(R)$ neppure nell'ambito del modello di Bohr. Invece, questa funzione può essere approssimata mediante diverse espressioni, la cui applicabilità è giustificata sulla base di dati sperimentali. In questo compito adotteremo la cosiddetta funzione di Morse: $$ E(R) = D\left(e^{2\alpha(1-R/R_0)} - 2e^{\alpha(1-R/R_0)}\right) \tag{3} $$, dove $D$ e $\alpha$ sono costanti positive.
 
-*Ricerca: * Se non si calcola $R_0$ e $E_b$ nei punti (1D) e (1E), utilizzare in questo compito i seguenti valori: $R_0 = 0.6\ \text{Å}$ e $E_b = 3.0\ \text{eV}$.
+*Nota:* Se non hai calcolato $R_0$ e $E_b$ nei punti (1D) e (1E), in questo compito utilizza invece i seguenti valori: $R_0 = 0.6\ \text{Å}$ e $E_b = 3.0\ \text{eV}$.
 
-**2.A.** Segna qualitativamente un grafico della funzione Morse. Indicare sul grafico la distanza di equilibrio $R_0$ tra i protoni e l'energia di legame $E_b$ della molecola.
+**2.A.** Disegna qualitativamente il grafico della funzione di Morse. Indica sul grafico la distanza di equilibrio $R_0$ tra i protoni e l'energia di legame $E_b$ della molecola.
 
 **2.B.** Scrivi una relazione tra la costante $D$ e l'energia di legame $E_b$.
 
-Considereremo le vibrazioni dei protoni nella molecola H2 in un quadro di riferimento in cui il centro molecolare di massa è a riposo. Supponiamo che i spostamenti dei protoni dalle loro posizioni di equilibrio siano molto più piccoli della distanza $R_0$.
+Consideriamo le vibrazioni dei protoni nella molecola H₂ in un sistema di riferimento in cui il centro di massa della molecola è fermo. Si assuma che gli spostamenti dei protoni dalle loro posizioni di equilibrio siano molto minori della distanza $R_0$.
 
-**2.C.** Derivare un'espressione per la frequenza lineare $\nu_{\text{vib}}$ di vibrazione della molecola di idrogeno in termini di $\alpha$, $R_0$, $E_b$ e della massa dei protoni $m_p$.
+**2.C.** Ricava un'espressione per la frequenza lineare $\nu_{\text{vib}}$ di vibrazione della molecola di idrogeno in funzione di $\alpha$, $R_0$, $E_b$ e della massa del protone $m_p$.
 
-Una delle tecniche sperimentali utilizzate per misurare la frequenza delle oscillazioni molecolari è conosciuta come spettroscopia Raman. Secondo la meccanica quantistica, ogni sistema che vibra con una frequenza $\nu_{\text{vib}}$ può scambiare energia solo in quanti discreti $h\nu_{\text{vib}}$. La dispersione di Raman è un processo in cui un fotone incidente di una lunghezza d'onda specifica $\lambda_i$ interagisce con una molecola e trasferisce a essa un quantum di energia vibrazionale. Di conseguenza, il fotone si disperde con una lunghezza d'onda $\lambda_s$ maggiore della lunghezza d'onda iniziale $\lambda_i$. Nel processo di Raman l'energia trasformata in movimento traslazionale e rotazionale della molecola è di diversi ordini di magnitudo inferiore all'energia trasferita alla vibrazione.
+Una delle tecniche sperimentali utilizzate per misurare la frequenza delle oscillazioni molecolari è nota come spettroscopia Raman. Secondo la meccanica quantistica, ogni sistema che oscilla con una frequenza $\nu_{\text{vib}}$ può scambiare energia solo in quanti discreti $h\nu_{\text{vib}}$. La diffusione Raman è un processo in cui un fotone incidente di una lunghezza d'onda specifica $\lambda_i$ interagisce con una molecola e le trasferisce un quanto di energia vibrazionale. Di conseguenza, il fotone si disperde con una lunghezza d'onda $\lambda_s$ maggiore della lunghezza d'onda iniziale $\lambda_i$. Nel processo Raman, l'energia trasformata in moto traslatorio e rotatorio della molecola è di diversi ordini di grandezza inferiore all'energia trasferita alla vibrazione.
 
-In un esperimento particolare, un'ampolla contenente idrogeno molecolare viene illuminata con una luce monocromatica di lunghezza d'onda $\lambda_i = 514\ \text{nm}$. È stato stabilito che l'ampolla produce una luce scatenata debole con una lunghezza d'onda $\lambda_s = 664\ \text{nm}$.
+In un esperimento particolare, un'ampolla contenente idrogeno molecolare viene illuminata con una luce monocromatica di lunghezza d'onda $\lambda_i = 514\ \text{nm}$. È stato accertato che dall'ampolla proviene una debole luce diffusa di lunghezza d'onda $\lambda_s = 664\ \text{nm}$.
 
-**2.D.** Calcolare numericamente $\nu_{\text{vib}}$ e determinare il valore della costante $\alpha$ nella funzione Morse.
+**2.D.** Calcola numericamente $\nu_{\text{vib}}$ e determina il valore della costante $\alpha$ nella funzione di Morse.
 
-**2.E.** Fare una stima di ordine di magnitudine dell'ampiezza minima possibile $A_{\min}$ delle vibrazioni dei protoni nella molecola di idrogeno.
+**2.E.** Fai una stima dell'ordine di grandezza dell'ampiezza minima possibile $A_{\min}$ delle vibrazioni dei protoni nella molecola di idrogeno.
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1LFEOdOc6-bEMmfkqFim6oFbzaCBH9E1t/view)
 **Topic:** [[Modern-Quantum Physics]], [[Oscillations & Waves]]
@@ -460,7 +446,7 @@ In un esperimento particolare, un'ampolla contenente idrogeno molecolare viene i
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="WoPhO 2012 — Quesito 4" data-tags="kg/prova,paese/International,comp/WoPhO,topic/thermodynamics,argomento/termodinamica,difficolta/5,multidisciplina/multi,object/gas"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="WoPhO 2012 — Quesito 4" data-tags="kg/prova,paese/International,comp/WoPhO,topic/thermodynamics,argomento/termodinamica,difficolta/5,multidisciplina/multi,object/gas,topic/kinetic-theory"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -536,66 +522,56 @@ Let the porosity (a ratio of the volume of pores to the total body volume) be $\
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Capacità termico di solido poroso umido**  Termine 30 aprile 2012
+**Capacità termica del solido poroso umido** — Scadenza: 30 aprile 2012
 
-Quando sono fabbricati o utilizzati, i corpi solidi porosi possono essere esposti all'umidità che penetra nei loro pori sotto forma di acqua difficile da rimuovere. In questo problema, si chiede di esaminare l'influenza del contenuto di umidità sulle proprietà termiche dei solidi porosi.
+Durante la fabbricazione o in uso, i corpi solidi porosi possono essere esposti a umidità che penetra nei loro pori sotto forma di acqua difficile da rimuovere. In questo problema, ti si chiede di indagare l'influenza del contenuto di umidità sulle proprietà termiche dei solidi porosi.
 
-Il solido poroso considerato nel problema contiene solo pori chiusi con una piccola quantità di acqua (Fig. 1). Un volume di acqua liquida è insignificante rispetto a quello del poro. L'acqua è in equilibrio con la fase di vapore. Per semplicità, i pori sono considerati privi di qualsiasi altro gas. Anche l'espansione del calore dei pori può essere trascurata.
+Il solido poroso considerato nel problema contiene solo pori chiusi, all'interno dei quali è presente una piccola quantità d'acqua (Fig. 1). Il volume dell'acqua liquida è trascurabile rispetto a quello del poro. L'acqua è in equilibrio con la fase vapore. Per semplicità, si assume che i pori siano privi di qualsiasi altro gas. Anche la dilatazione termica del poro può essere trascurata.
 
 ![[WoPhO_2012_Q4_p1_f1.png]]
-**Figura 1:** solido poroso e poroso singolo.
+**Figura 1:** Solido poroso e singolo poro.
 
-### Parte 1. Contenuto delle porche
+### Parte 1. Contenuti dei pori
 
-Per cominciare, consideriamo i processi che coinvolgono un liquido e vapore in un solo poro. La quantità di acqua liquida con massa $m_{W0}$ deve essere nel porone del volume $V$. La pressione di vapore saturazione è $p_0$, la temperatura è $T_0$. La massa molare dell'acqua è $M$, la capacità termico specifica è $c_W$, il calore specifico di evaporazione è $L$. La capacità di calore molare del vapore a volume costante è $3R$. Supponiamo che la capacità di calore specifica, la capacità di calore specifica di evaporazione e la capacità di calore molare del vapore non dipendano dalla temperatura e dalla pressione.
+Per cominciare, si considerino i processi che coinvolgono un liquido e un vapore all'interno di un unico poro. Si supponga che una quantità di acqua liquida avente massa $m_{W0}$ si trovi nel poro di volume $V$. La pressione di vapore saturo è $p_0$, la temperatura è $T_0$. La massa molare dell'acqua è $M$, la capacità termica specifica è $c_W$, il calore specifico di evaporazione è $L$. La capacità termica molare a volume costante del vapore è $3R$. Si assuma che la capacità termica specifica, il calore specifico di evaporazione e la capacità termica molare del vapore non dipendano dalla temperatura e dalla pressione.
 
-**1.A.** Trova la massa del vapore $m_{S0}$ nel poro.
+**1.A.** Determina la massa del vapore $m_{S0}$ nel poro.
 
-Il riscaldamento fa evaporare una frazione dell'acqua e aumenta il contenuto di vapore nei pori. La pressione di vapore saturazione dipende dalla temperatura come segue:
-$$
-p = p_0\, e^{\frac{ML}{R}\left(\frac{1}{T_0} - \frac{1}{T}\right)}, \tag{1}
-$$
-dove $p_0$ è la pressione a temperatura $T_0$.
+Al riscaldamento, una frazione dell'acqua evapora e il contenuto di vapore nei pori aumenta. La pressione di vapore saturo dipende dalla temperatura nel modo seguente: $$ p = p_0\, e^{\frac{ML}{R}\left(\frac{1}{T_0} - \frac{1}{T}\right)}, \tag{1} $$, dove $p_0$ è la pressione alla temperatura $T_0$.
 
-La variazione della pressione del vapore saturo vicino a una superficie curva dell'acqua può essere trascurata.
+La variazione della pressione di vapore saturo in prossimità di una superficie curva dell'acqua può essere trascurata.
 
-**1.B.** How do the masses of vapour and liquid water depend on temperature ($m_W(T)$ and $m_S(T)$)?
+**1.B.** In che modo le masse del vapore e dell'acqua liquida dipendono dalla temperatura ($m_W(T)$ e $m_S(T)$)?
 
-La massa del vapore deve essere pari a $m_S$ a una certa temperatura $T$. La temperatura del contenuto dei pori aumenta da $T$ a $T + \Delta T$.
+Si ponga la massa del vapore uguale a $m_S$ a una certa temperatura $T$. La temperatura del contenuto dei pori aumenta da $T$ a $T + \Delta T$.
 
-**1.C.** Considerando che il cambiamento di temperatura è piccolo ($\Delta T/T \ll 1$), annotare l'espressione per il cambiamento di massa del vapore ($\Delta m_S(T)$).
+**1.C.** Considerando piccola la variazione di temperatura ($\Delta T/T \ll 1$), scrivi l'espressione per la variazione di massa del vapore ($\Delta m_S(T)$).
 
-*Signore.* Utilizzare le seguenti approssimazioni valide per $x \ll 1$:
-$$
-e^x \approx 1 + x \qquad \text{and} \qquad (1+x)^\alpha \approx 1 + \alpha x. \tag{2}
-$$
+*Suggerimento.* Usa le seguenti approssimazioni valide per $x \ll 1$: $$ e^x \approx 1 + x \qquad \text{and} \qquad (1+x)^\alpha \approx 1 + \alpha x. \tag{2} $$
 
-**1.D.** In che modo la capacità termica $C_P(T)$ del contenuto dei pori dipende dalla temperatura? Supponiamo che l'acqua non evapori completamente.
+**1.D.** In che modo la capacità termica $C_P(T)$ del contenuto dei pori dipende dalla temperatura? Si assuma che l'acqua non evapori completamente.
 
-A temperatura $T_0 = 3.0 \times 10^2\ \text{K}$, la pressione di vapore saturazione è $P_0 = 3.5\ \text{kPa}$ e l'acqua liquida occupa $\delta = 0.3\ \%$ del volume dei pori. La massa molare dell'acqua è $M = 18 \times 10^{-3}\ \text{kg/mole}$, la densità è $\rho_w = 9.5 \times 10^2\ \text{kg/m}^3$, la capacità termico specifica è $c_w = 4.2 \times 10^3\ \text{J/K·mole}$ e il calore specifico di evaporazione è $L = 2.3 \times 10^6\ \text{J/kg}$. Costante universale del gas è $R = 8.3\ \text{J/K·mole}$. Supponiamo che la densità non dipenda dalla temperatura e dalla pressione.
+Alla temperatura $T_0 = 3.0 \times 10^2\ \text{K}$, la pressione di vapore saturo è $P_0 = 3.5\ \text{kPa}$ e l'acqua liquida occupa $\delta = 0.3\ \%$ del volume dei pori. La massa molare dell'acqua è $M = 18 \times 10^{-3}\ \text{kg/mole}$, la densità è $\rho_w = 9.5 \times 10^2\ \text{kg/m}^3$, il calore specifico è $c_w = 4.2 \times 10^3\ \text{J/K·mole}$ e il calore specifico di evaporazione è $L = 2.3 \times 10^6\ \text{J/kg}$. La costante universale dei gas è $R = 8.3\ \text{J/K·mole}$. Si assuma che la densità non dipenda dalla temperatura e dalla pressione.
 
-**1.E.** At what temperature $T_1$ will water completely evaporate? Puoi calcolare il valore della temperatura numericamente.
+**1.E.** A quale temperatura $T_1$ l'acqua evaporerà completamente? Puoi calcolare numericamente il valore della temperatura.
 
-**1.F.** Estimare i valori di tutti i termini nell'espressione per la capacità termico del contenuto di pori $C_P(T)$. Scrivere l'espressione per $C_P(T)$ che conserva solo le due sommand più significative. Qual è il significato fisico di questi termini?
+**1.F.** Stimare i valori di tutti i termini nell'espressione per la capacità termica del contenuto poroso $C_P(T)$. Scrivere l'espressione per $C_P(T)$ mantenendo solo i due addendi più significativi. Qual è il significato fisico di questi termini?
 
-Definitiamo la capacità termico specifica del contenuto dei pori come rapporto tra la capacità termico del contenuto dei pori e la massa del contenuto dei pori:
-$$
-c_p = \frac{C_p}{m_W + m_S} \tag{3}
-$$
+Definiamo la capacità termica specifica del contenuto dei pori come il rapporto tra la capacità termica del contenuto dei pori e la massa del contenuto dei pori: $$ c_p = \frac{C_p}{m_W + m_S} \tag{3} $$
 
-**1.G.** Calcolare i valori della capacità termica specifica dei porosi a $T = T_0$, $T \to T_1$ e $T > T_1$.
+**1.G.** Calcolare i valori della capacità termica specifica per i contenuti dei pori a $T = T_0$, $T \to T_1$ e $T > T_1$.
 
-### Parte 2. Fossido poroso
+### Parte 2. Solido poroso
 
-In questa parte, si dovrebbe risolvere il problema tenendo conto delle proprietà del corpo poroso.
+In questa parte, dovresti risolvere il problema tenendo conto delle proprietà del corpo poroso.
 
-La porosità (il rapporto tra il volume dei pori e il volume totale del corpo) deve essere $\xi = 2/3$. La densità di una parte dello scheletro corporeo è $\rho_S = 6.0 \times 10^2\ \text{kg/m}^3$ e la sua capacità termico specifica è $C_S = 4.0 \times 10^2\ \text{J/kg·K}$. Le condizioni iniziali per il contenuto dei pori sono le stesse di quelle della parte 1: $\delta = 0.30\ \%$, $T_0 = 3.0 \times 10^2\ \text{K}$ e $p_0 = 3.5\ \text{kPa}$.
+Sia $\xi = 2/3$ la porosità (il rapporto tra il volume dei pori e il volume totale del corpo). La densità della porzione scheletrica di un corpo è $\rho_S = 6.0 \times 10^2\ \text{kg/m}^3$ e la sua capacità termica specifica è $C_S = 4.0 \times 10^2\ \text{J/kg·K}$. Le condizioni iniziali per il contenuto dei pori sono le stesse della parte 1: $\delta = 0.30\ \%$, $T_0 = 3.0 \times 10^2\ \text{K}$ e $p_0 = 3.5\ \text{kPa}$.
 
-**2.A.** Scrivere l'espressione per la capacità termico specifica $c(T)$ del solido poroso umido.
+**2.A.** Scrivere l'espressione per la capacità termica specifica $c(T)$ del solido poroso umido.
 
-**2.B.** Trovare valori numerici della capacità termica specifica di solido poroso a $T = T_0$, $T \to T_1$ e $T > T_1$.
+**2.B.** Determinare i valori numerici della capacità termica specifica del solido poroso a $T = T_0$, $T \to T_1$ e $T > T_1$.
 
-**2.C.** Tracciare la capacità termico specifica rispetto alla temperatura per $T \in (T_0;\ T > T_1)$.
+**2.C.** Tracciare il grafico della capacità termica specifica in funzione della temperatura per $T \in (T_0;\ T > T_1)$.
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/13ttaPg6ARGIg_XvSpBQ_-Lo8HxjO0WnN/view)
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
@@ -605,7 +581,7 @@ La porosità (il rapporto tra il volume dei pori e il volume totale del corpo) d
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="WoPhO 2012 — Quesito 5" data-tags="kg/prova,paese/International,comp/WoPhO,topic/geometric-optics,argomento/ottica,difficolta/5,multidisciplina/multi,object/droplet"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="WoPhO 2012 — Quesito 5" data-tags="kg/prova,paese/International,comp/WoPhO,topic/geometric-optics,argomento/ottica,difficolta/5,multidisciplina/multi,object/droplet,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -676,61 +652,58 @@ $$\frac{d}{dx}\arcsin(x) = \frac{1}{\sqrt{1-x^2}}$$
 
 <div class="qlang-split" data-lang="it"></div>
 
-**L'arcobaleno**  Data limite 31 maggio 2012
+**L'Arcobaleno** — Scadenza: 31 maggio 2012
 
-L'arcobaleno è uno spettacolare spettacolo del fenomeno della dispersione. Ci sono molte belle storie sull'arcobaleno, ma qui vedremo l'arcobaleno dal punto di vista della fisica. Dopo la pioggia, ci sono ancora un sacco di piccole gocce d'acqua nell'aria. Se il sole appare da dietro le nuvole in questo momento, allora l'arcobaleno può essere formato dalla luce solare refrattata e riflessa da queste piccole gocce d'acqua. Le goccioline d'acqua nell'aria possono avere forme diverse. Solo gocce di acqua sferiche contribuiscono alla formazione dell'arcobaleno. Quando cade attraverso l'aria, la forma di una goccia d'acqua dipende dalla sua dimensione. Durante questo processo, la tensione superficiale dell'acqua tende a ridurre al minimo la superficie della goccia e a rendere la goccia sferica, ma allo stesso tempo, il peso della goccia e la forza resistente all'aria fanno deformare la goccia dall'aspetto sferica. La tensione superficiale predominante nelle piccole goccioline d'acqua, quindi le piccole goccioline d'acqua sono sferiche. Per le gocce d'acqua più grandi, il peso della goccia e la forza resistente all'aria sono più forti della tensione superficiale, quindi le gocce d'acqua più grandi non sono sferiche.
+L'arcobaleno è uno spettacolo straordinario del fenomeno della dispersione. Esistono molti racconti meravigliosi sull'arcobaleno, ma qui lo considereremo dal punto di vista della fisica. Subito dopo la pioggia, nell'aria ci sono ancora moltissime minuscole goccioline d'acqua. Se in quel momento il sole compare da dietro le nuvole, allora l'arcobaleno può formarsi grazie alla luce solare rifratta e riflessa da queste minuscole goccioline d'acqua. Le goccioline d'acqua presenti nell'aria possono avere forme diverse. Solo le goccioline d'acqua sferiche contribuiscono alla formazione dell'arcobaleno. Durante la caduta attraverso l'aria, la forma di una gocciolina d'acqua dipende dalle sue dimensioni. In quel processo, la tensione superficiale dell'acqua tende a ridurre al minimo la superficie della gocciolina e a renderla sferica, ma allo stesso tempo il peso della gocciolina e la forza di resistenza dell'aria fanno sì che la gocciolina d'acqua si deformi rispetto alla forma sferica. Nelle goccioline d'acqua più piccole prevale la tensione superficiale, perciò le goccioline d'acqua più piccole sono sferiche. Per le goccioline d'acqua più grandi, il peso della gocciolina e la forza di resistenza dell'aria sono più forti della tensione superficiale; pertanto, le goccioline d'acqua più grandi non sono sferiche.
 
 ![[WoPhO_2012_Q5_p1_f1.png]]
 **Figura 1:** L'arcobaleno
 
 ### Parte 1. Il diametro massimo di una goccia d'acqua sferica
 
-Considerate ora una goccia di acqua sferica che cade nell'aria a una velocità costante. La forza resistente all'aria in ogni punto della superficie della goccia d'acqua è tangente alla superficie. Per semplificare l'analisi, presumiamo che la forza resistente all'aria sia distribuita in modo omogeneo su tutta la superficie della goccia d'acqua sferica (Fig. 2).
+Si consideri ora una goccia d'acqua sferica che cade nell'aria con velocità costante. La forza di resistenza dell'aria in ciascun punto della superficie della goccia d'acqua è tangente alla superficie. Per semplificare l'analisi, si assume che la forza di resistenza dell'aria sia distribuita in modo omogeneo su tutta la superficie della goccia d'acqua sferica (Fig. 2).
 
-**1.A.** Calcolare la forza resistente all'aria per unità di superficie della goccia d'acqua $f$. Esprimere il risultato in termini di densità dell'acqua $\rho$, accelerazione gravitazionale $g$ e di diametro della goccia d'acqua $D$.
+**1.A.** Calcola la forza di resistenza dell'aria per unità di superficie della goccia d'acqua $f$. Esprimi il risultato in termini della densità dell'acqua $\rho$, dell'accelerazione di gravità $g$ e del diametro della goccia d'acqua $D$.
 
 ![[WoPhO_2012_Q5_p2_f2.png]]
-**Figura 2:** La forza resistente all'aria sulla superficie di una goccia d'acqua.
+**Figura 2:** La forza di resistenza dell'aria sulla superficie di una goccia d'acqua.
 
 ![[WoPhO_2012_Q5_p2_f3.png]]
-**Figura 3:** La componente orizzontale $F_a$ della forza resistente all'aria e la componente orizzontale $F_t$ della forza di tensione superficiale che agisce su un quarto della sfera nella parte inferiore della goccia d'acqua.
+**Figura 3:** La componente orizzontale $F_a$ della forza di resistenza dell'aria e la componente orizzontale $F_t$ della forza di tensione superficiale che agisce su un quarto della sfera nella parte inferiore della goccia d'acqua.
 
-**1.B.** Calcolare la componente orizzontale $F_a$ della forza resistente all'aria che agisce su un quarto della sfera nella parte inferiore della goccia d'acqua come mostrato nella figura. 3. Esprimere il risultato in termini di $\rho$, $g$ e $D$.
+**1.B.** Calcola la componente orizzontale $F_a$ della forza di resistenza dell'aria che agisce su un quarto della sfera nella parte inferiore della goccia d'acqua, come mostrato nella Fig. 3. Esprimi il risultato in termini di $\rho$, $g$ e $D$.
 
-**1.C.** Calcolare la componente orizzontale $F_t$ della forza di tensione superficiale che agisce su un quarto della sfera nella parte inferiore della goccia d'acqua come mostrato nella figura. 3. Esprimere il risultato in termini di coefficiente di tensione superficiale dell'acqua $\sigma$ e $D$.
+**1.C.** Calcolare la componente orizzontale $F_t$ della forza di tensione superficiale che agisce su un quarto della sfera nella parte inferiore della goccia d'acqua, come mostrato in Fig. 3. Esprimere il risultato in termini del coefficiente di tensione superficiale dell'acqua $\sigma$ e $D$.
 
-**1.D.** Quando $F_t \gg F_a$ le gocce d'acqua sono sferiche. Usando $F_t \geq 100 F_a$ come condizione per le gocce d'acqua sferiche, si trova il diametro massimo di una goccia d'acqua sferica $D_M$. ($\sigma = 7.5 \times 10^{-2}\ \text{N/m}$, $\rho = 1.0 \times 10^3\ \text{kg/m}^3$, $g = 9.8\ \text{m/s}^2$)
+**1.D.** Quando $F_t \gg F_a$, le gocce d'acqua sono sferiche. Utilizzando $F_t \geq 100 F_a$ come condizione per le gocce d'acqua sferiche, determina il diametro massimo di una goccia d'acqua sferica $D_M$. ($\sigma = 7.5 \times 10^{-2}\ \text{N/m}$, $\rho = 1.0 \times 10^3\ \text{kg/m}^3$, $g = 9.8\ \text{m/s}^2$)
 
 ### Parte 2. Rifrazione e riflessione dei raggi luminosi in una goccia d'acqua sferica
 
-**2.A.** Considerate un raggio di luce che viene refrattato nella goccia d'acqua, poi riflettuto una volta nella goccia d'acqua e infine refrattato nell'aria, come mostrato nella figura. 4. $\alpha$ è l'angolo centrale del punto di incidenza. Trova l'angolo $\theta$ tra il raggio riflesso e la direzione inversa del raggio incidente. Esprimere il risultato in termini di $\alpha$ e indice di rifrazione dell'acqua $n$.
+**2.A.** Si consideri un raggio di luce che viene rifratto all'interno della goccia d'acqua, poi riflesso una volta all'interno della goccia d'acqua e infine rifratto nell'aria, come mostrato nella Fig. 4. $\alpha$ è l'angolo centrale del punto d'incidenza. Si determini l'angolo $\theta$ tra il raggio riflesso e la direzione opposta al raggio incidente. Si esprima il risultato in funzione di $\alpha$ e dell'indice di rifrazione dell'acqua $n$.
 
 ![[WoPhO_2012_Q5_p3_f4.png]]
-**Figura 4:** Rifrazione e riflessione dei raggi luminosi in una goccia d'acqua sferica.
+**Figura 4:** Rifrazione e riflessione dei raggi di luce in una goccia d'acqua sferica.
 
-**2.B.** Supponiamo che la luce incidente sia una luce parallela con un'intensità ottica (potenza ottica per sezione unità) uguale a $I_0$. Trova la distribuzione angolare di potenza ottica della luce riflessa
-$$J(\theta) = \lim_{\substack{\Delta\theta\to 0 \\ \Delta\varphi\to 0}} \frac{\Delta P}{\Delta\theta\,\Delta\varphi},$$
-in cui $\Delta P$ è la potenza ottica all'interno di un piccolo intervallo angolare $\Delta\varphi\,\Delta\theta$ intorno a una determinata direzione (Fig. 5). Esprimete il risultato in termini di $\alpha$, $n$, $I_0$, il diametro della goccia d'acqua $D$, la trasmissione da aria ad acqua $T_1$, la trasmissione da acqua ad aria $T_2$, la riflettività nella goccia d'acqua $R$.
+**2.B.** Si supponga che la luce incidente sia una luce parallela con un'intensità ottica (potenza ottica per unità di sezione) pari a $I_0$. Determinare la distribuzione angolare della potenza ottica della luce riflessa $$J(\theta) = \lim_{\substack{\Delta\theta\to 0 \\ \Delta\varphi\to 0}} \frac{\Delta P}{\Delta\theta\,\Delta\varphi},$$, dove $\Delta P$ è la potenza ottica all'interno di un piccolo intervallo angolare $\Delta\varphi\,\Delta\theta$ attorno a una data direzione (Fig. 5). Esprimere il risultato in termini di $\alpha$, $n$, $I_0$, del diametro della goccia d'acqua $D$, della trasmittanza dall'aria all'acqua $T_1$, della trasmittanza dall'acqua all'aria $T_2$, della riflettività all'interno della goccia d'acqua $R$.
 
 ![[WoPhO_2012_Q5_p3_f5.png]]
 **Figura 5:** La distribuzione angolare della potenza della luce riflessa.
 
-**2.C.** Per le luci monocromatiche con lunghezza d'onda $\lambda = 550\ \text{nm}$ calcolare l'angolo $\theta_M$ in cui si verifica il massimo per $J(\theta)$ e il valore massimo $J(\theta_M)$ di $J(\theta)$. L'indice di rifrazione dell'acqua a $\lambda = 550\ \text{nm}$ è $n_g = 1.3342$.
+**2.C.** Per le luci monocromatiche con lunghezza d'onda $\lambda = 550\ \text{nm}$, calcolare l'angolo $\theta_M$ al quale si verifica il massimo di $J(\theta)$, nonché il valore massimo $J(\theta_M)$ di $J(\theta)$. L'indice di rifrazione dell'acqua a $\lambda = 550\ \text{nm}$ è $n_g = 1.3342$.
 
-**2.D.** Supponiamo che la luce incidente sia luce bianca che contenga tutte le onde ottiche con la lunghezza d'onda entro la gamma $390\ \text{nm} - 780\ \text{nm}$, con uguali intensità. Segnare l'intensità dello spettro della luce solare in funzione della lunghezza d'onda, riflessa lungo la direzione $\theta = \theta_M$, e indicare valori speciali sulla curva.
+**2.D.** Si supponga che la luce incidente sia luce bianca contenente tutte le onde ottiche con lunghezza d'onda compresa nell'intervallo $390\ \text{nm} - 780\ \text{nm}$, con intensità uguali. Disegni lo schema dell'intensità dello spettro della luce solare in funzione della lunghezza d'onda, riflessa lungo la direzione $\theta = \theta_M$, e indichi i valori particolari sulla curva.
 
 ### Parte 3. Caratteristiche di base dell'arcobaleno
 
-**3.A.** Le onde elettromagnetiche con la lunghezza d'onda tra $390\ \text{nm} - 780\ \text{nm}$ sono luci visibili. L'indice di rifrazione dell'acqua è $n_v = 1.3439$ a $\lambda = 390\ \text{nm}$ e $n_r = 1.3316$ a $\lambda = 780\ \text{nm}$. Il diametro angolare del sole è $\delta = 0.5^\circ$. Calcolare il raggio angolare $\theta_0$ e la larghezza angolare $\Delta\theta$ dell'arcobaleno. Supponendo che il sole sia proprio dietro l'osservatore.
+**3.A.** Le onde elettromagnetiche con lunghezza d'onda compresa tra $390\ \text{nm} - 780\ \text{nm}$ sono luci visibili. L'indice di rifrazione dell'acqua è $n_v = 1.3439$ a $\lambda = 390\ \text{nm}$, e $n_r = 1.3316$ a $\lambda = 780\ \text{nm}$. Il diametro angolare del Sole è $\delta = 0.5^\circ$. Calcolare il raggio angolare $\theta_0$ e l'ampiezza angolare $\Delta\theta$ dell'arcobaleno. Supponendo che il Sole si trovi proprio dietro l'osservatore.
 
-La luce solare riflessa è diffratta anche dalle goccioline d'acqua. Il modello di diffrazione risultante da una goccia d'acqua è lo stesso del modello di diffrazione risultante da un'apertura circolare con lo stesso diametro della goccia. Se il raggio angolare del modello di diffrazione risultante da una goccia d'acqua è maggiore della larghezza angolare dell'arcobaleno, la luce solare riflessa da questa goccia d'acqua non contribuisce alla formazione dell'arcobaleno. Calcolare il diametro $d_m$ della goccia d'acqua più piccola che possa contribuire alla formazione dell'arcobaleno.
+**3.B.** La luce solare riflessa viene inoltre diffratta dalle goccioline d'acqua. Il pattern di diffrazione prodotto da una gocciolina d'acqua è identico al pattern di diffrazione prodotto da un'apertura circolare avente lo stesso diametro della gocciolina. Se il raggio angolare del pattern di diffrazione prodotto da una gocciolina d'acqua è maggiore dell'ampiezza angolare dell'arcobaleno, allora la luce solare riflessa da questa gocciolina d'acqua non contribuisce alla formazione dell'arcobaleno. Calcola il diametro $d_m$ della gocciolina d'acqua più piccola che possa contribuire alla formazione dell'arcobaleno.
 
-Se l'altitudine del fondo delle nuvole è stata $800\ \text{m}$ durante la pioggia, calcolare il tempo massimo $T_M$ dopo che la pioggia è smesso, le goccioline d'acqua che possono contribuire alla formazione dell'arcobaleno possono essere ancora trovate ad altitudini superiori a $200\ \text{m}$. (La viscosità dell'aria è $\eta = 1.8 \times 10^{-5}\ \text{Pa·s}$).
+**3.C.** Se durante la pioggia l'altitudine della base delle nuvole era di $800\ \text{m}$, calcolare il tempo massimo $T_M$ dopo la fine della pioggia: a quote superiori a $200\ \text{m}$ si possono ancora trovare goccioline d'acqua in grado di contribuire alla formazione dell'arcobaleno. (La viscosità dell'aria è $\eta = 1.8 \times 10^{-5}\ \text{Pa·s}$).
 
-Un pomeriggio, l'arcobaleno apparve in una certa posizione. Se la lunghezza della giornata è stata $14$ ore per quel giorno, calcolare il tempo massimo $T_r$ (in ore) in cui l'arcobaleno può essere visto in quel pomeriggio.
+**3.D.** Un pomeriggio, l'arcobaleno apparve in un certo luogo. Se la durata del giorno fu di $14$ ore quel giorno, calcola il tempo massimo $T_r$ (in ore) durante il quale l'arcobaleno poté essere visto quel pomeriggio.
 
-*Formula utile: *
-$$\frac{d}{dx}\arcsin(x) = \frac{1}{\sqrt{1-x^2}}$$
+*Formula utile:* $$\frac{d}{dx}\arcsin(x) = \frac{1}{\sqrt{1-x^2}}$$
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1dFGCoco633D5k2sIj3q4OiSWrKNWK1qg/view)
 **Topic:** [[Geometric Optics]], [[Wave Optics]]
@@ -740,7 +713,7 @@ $$\frac{d}{dx}\arcsin(x) = \frac{1}{\sqrt{1-x^2}}$$
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="WoPhO 2012 — Quesito 6" data-tags="kg/prova,paese/International,comp/WoPhO,topic/fluid-mechanics,argomento/fluidi,difficolta/5,multidisciplina/multi,object/tank-container"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="WoPhO 2012 — Quesito 6" data-tags="kg/prova,paese/International,comp/WoPhO,topic/fluid-mechanics,argomento/fluidi,difficolta/5,multidisciplina/multi,object/tank-container,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -831,101 +804,96 @@ Let us explore this drawback effect by the following model. Assume that we put a
 **Topic:** [[Fluid Mechanics]], [[Oscillations & Waves]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Tsunami**  Data limite 31 maggio 2012
+**Tsunami** — Scadenza: 31 maggio 2012
 
-**Constanti:**
-- Accelerazione gravitazionale: $g = 9.8\ \text{m/s}^2$
-- densità dell'acqua: $\rho = 1000\ \text{kg/m}^3$
+**Costanti:** - Accelerazione di gravità: $g = 9.8\ \text{m/s}^2$ - Densità dell'acqua: $\rho = 1000\ \text{kg/m}^3$
 
-Il tsunami è un enorme fenomeno di onde oceaniche generato da un improvviso spostamento dell'acqua a causa dell'attività sismica oceanica (terremoto). Lo tsunami è estremamente devastante per la popolazione umana che vive nella regione costiera. Gli esempi recenti sono lo tsunami dell'Oceano Indiano (2004) e lo tsunami del Tohoku-Giappone (2011) che hanno richiesto rispettivamente 230.000 e 15.000 vite.
+Lo tsunami è un enorme fenomeno ondoso oceanico generato da uno spostamento improvviso dell'acqua dovuto all'attività sismica (terremoti) oceanica. Lo tsunami è estremamente devastante per la popolazione umana che vive nelle regioni costiere. Esempi recenti sono lo tsunami dell'Oceano Indiano (2004) e lo tsunami del Tohoku in Giappone (2011), che hanno causato rispettivamente fino a 230.000 e 15.000 vittime.
 
-In questo problema esploreremo le basi fisiche del tsunami che ci aiuteranno a comprendere alcune delle sue caratteristiche fondamentali e a diffondere alcune conoscenze che potrebbero salvare vite in caso di catastrofe. In questo problema useremo alcuni dati stimati del tsunami dell'Oceano Indiano del 2004 prodotto da un terremoto al largo della costa di Sumatra, in Indonesia come mostrato di seguito.
+In questo problema esploreremo la fisica di base degli tsunami, che ci aiuterà ad apprezzare alcune delle loro caratteristiche fondamentali e a diffondere alcune conoscenze potenzialmente salvavita in caso di una simile calamità. In questo problema utilizzeremo alcuni dati stimati relativi allo tsunami dell'Oceano Indiano del 2004, generato da un terremoto al largo della costa di Sumatra, in Indonesia, come mostrato di seguito.
 
 ![[WoPhO_2012_Q6_p1_f1.png]]
-**Figura 1:** (a-c) La sequenza di un evento tsunami. d) La struttura delle onde del tsunami dell'Oceano Indiano del 2004. L'onda rossa viaggia verso ovest e l'onda blu verso est. Cassa puntata: area effettiva $L \times W$ per l'onda iniziale di tsunami generata lungo la linea di rottura (vedi domanda 1).
+**Figura 1:** (a-c) La sequenza di un evento tsunami. (d) La struttura d'onda dello tsunami dell'Oceano Indiano del 2004. L'onda rossa si propaga verso ovest e quella blu verso est. Riquadro tratteggiato: area efficace $L \times W$ per l'onda tsunami iniziale generata lungo la linea di faglia (vedi Domanda 1).
 
 ### Parte 1. Energia dello tsunami
 
-La rottura sismica del fondo oceanico sposta improvvisamente un grande corpo d'acqua sopra di esso lungo la linea di rottura come mostrato nella Figura 1. Questo eccesso di acqua si disperderà come onde di tsunami che si propagano principalmente a sinistra e a destra. Fate un modello semplice del corpo d'acqua in eccesso con sezione trasversale triangolare come mostrato alla Figura 2. Il spostamento iniziale dell'acqua è $h = 5\ \text{m}$ che copre una grande area di linea di rottura di $L = 1400\ \text{km}$ e larghezza $W = 150\ \text{km}$. (Ricorda che $h$ è realmente in metro, molto piccolo rispetto a $L$ e $W$).
+La rottura sismica del fondale oceanico sposta improvvisamente, lungo la linea di faglia, una grande massa d'acqua situata al di sopra di esso, come mostrato nella Figura 1. Questa massa d'acqua in eccesso si dissiperà sotto forma di onde tsunami che si propagheranno principalmente verso sinistra e verso destra. Costruiamo un modello semplice della massa d'acqua in eccesso, con sezione trasversale triangolare, come mostrato nella Figura 2. Lo spostamento iniziale dell'acqua è di $h = 5\ \text{m}$ e interessa una vasta porzione della linea di faglia, pari a $L = 1400\ \text{km}$, con una larghezza di $W = 150\ \text{km}$. (Si noti che $h$ è effettivamente espresso in metri, ed è molto piccolo rispetto a $L$ e $W$).
 
 ![[WoPhO_2012_Q6_p2_f2.png]]
-**Figura 2:** Un modello del spostamento iniziale di un'onda di tsunami.
+**Figura 2:** Un modello dello spostamento iniziale di un'onda tsunami.
 
-**1.A.** Calculate the excess energy that will be dissipated as tsunami! Supponiamo che questo eccesso di acqua sia in riposo subito dopo l'evento sismico.
+**1.A.** Calcola l'energia in eccesso che verrà dissipata sotto forma di tsunami! Supponi che questa massa d'acqua in eccesso sia in quiete subito dopo l'evento sismico.
 
-**1.B.** Compare this energy with the Hiroshima atomic bomb that equals to 12500 tons of TNT explosion. Una tonnellata di esplosione di TNT produce $4.2 \times 10^9\ \text{J}$ di energia.
+**1.B.** Confronta questa energia con la bomba atomica di Hiroshima, equivalente all'esplosione di 12500 tonnellate di TNT. L'esplosione di una tonnellata di TNT produce $4.2 \times 10^9\ \text{J}$ di energia.
 
 ### Parte 2. Velocità dello tsunami
 
-L'onda tsunami, nell'oceano aperto, ha una piccola ampiezza ($a \sim 5\ \text{m}$), lunghezza d'onda estremamente lunga ($\lambda \sim 100\ \text{km}$) e viaggia su un oceano molto profondo ($d \sim 5\ \text{km}$). Pertanto, sorprendentemente, i tsunami possono essere considerati "onde di acqua poco profonda" dove $a \ll d \ll \lambda$. Qui la velocità dello tsunami (o velocità di fase) è data come:
-$$
-v = \sqrt{gd} \tag{1}
-$$
+L'onda tsunami, in pieno oceano, ha piccola ampiezza ($a \sim 5\ \text{m}$), lunghezza d'onda estremamente elevata ($\lambda \sim 100\ \text{km}$) e si propaga in un oceano molto profondo ($d \sim 5\ \text{km}$). Pertanto, sorprendentemente, l'onda tsunami può essere considerata un'"onda in acque basse" in cui $a \ll d \ll \lambda$. Qui la velocità dell'onda tsunami (o velocità di fase) è data da: $$ v = \sqrt{gd} \tag{1} $$
 
-Facciamo una derivazione molto semplice della velocità dello tsunami utilizzando un modello semplice di una mezza onda di tsunami, con un modello di serbatoio d'acqua come mostrato di seguito. L'acqua si muove avanti e indietro da sinistra a destra, data una lieve squilibrio iniziale di altezza. In questo modo l'altezza $a$ oscilla nel tempo. Supponiamo che la larghezza del serbatoio d'acqua sia metà della lunghezza d'onda dell'onda di tsunami $\lambda$. La lunghezza del serbatoio d'acqua è $L$. Nota: per l'onda di tsunami (acqua bassa) supponiamo: $a \ll d \ll \lambda$.
+Facciamo una derivazione molto semplice della velocità dello tsunami utilizzando un modello semplice di mezza onda di tsunami, con un modello a vasca d'acqua come mostrato di seguito. L'acqua oscilla avanti e indietro da sinistra a destra a causa di un leggero squilibrio iniziale di altezza. Pertanto, l'altezza $a$ oscillerà nel tempo. Supponiamo che la larghezza della vasca d'acqua sia pari alla metà della lunghezza d'onda dell'onda di tsunami $\lambda$. La lunghezza della vasca d'acqua è $L$. Nota: per l'onda di tsunami (acque basse), assumiamo: $a \ll d \ll \lambda$.
 
 ![[WoPhO_2012_Q6_p3_f3.png]]
-**Figura 3:** Modello di serbatoio d'acqua di un'onda di tsunami per stimare la sua velocità d'onda.
+**Figura 3:** Modello a serbatoio d'acqua di un'onda tsunami per stimare la sua velocità d'onda.
 
-**2.A.** Scrivere la velocità orizzontale dell'elemento acqua come funzione della posizione orizzontale $x$, $a$ e/o della sua derivata. Suggerimento: la velocità al bordo del serbatoio d'acqua è zero.
+**2.A.** Scrivi la velocità orizzontale dell'elemento d'acqua in funzione della posizione orizzontale $x$, $a$ e/o della sua derivata. Suggerimento: la velocità sul bordo del serbatoio d'acqua è nulla.
 
-**2.B.** Esprimere l'energia cinetica e potenziale totale del sistema in termini di $a$ e/o derivata!
+**2.B.** Esprimi l'energia cinetica e potenziale totale del sistema in funzione di $a$ e/o della sua derivata!
 
-**2.C.** Mostri che il sistema presenta un semplice oscillatore armonico. Calcolare il periodo di oscillazione $T$ dell'acqua!
+**2.C.** Dimostra che il sistema presenta un oscillatore armonico semplice. Calcola il periodo di oscillazione $T$ dell'acqua!
 
 ![[WoPhO_2012_Q6_p4_f4.png]]
-**Figura 4:** Un sistema di allarme tsunami in una zona costiera.
+**Figura 4:** Un sistema di allerta tsunami in un'area costiera.
 
-**2.D.** Lo tsunami spostano l'onda con lunghezza d'onda $\lambda$ in un periodo di tempo $T$. La velocità d'onda o "velocità di fase" è data come: $v = \lambda/T$. Indicare che: $v \propto \sqrt{gd}$ ($\propto$ significa proporzionale a).
+**2.D.** Lo tsunami sposta un'onda con lunghezza d'onda $\lambda$ in un intervallo di tempo $T$. La velocità dell'onda, o "velocità di fase", è data da: $v = \lambda/T$. Dimostrare che: $v \propto \sqrt{gd}$ ($\propto$ significa proporzionale a).
 
-### Parte 3. Sistema di avvertimento tsunami
+### Parte 3. Sistema di allerta tsunami
 
-Utilizzare l'equazione di velocità del tsunami come indicato in Eq. Uno sopra.
+Utilizzare l'equazione della velocità dello tsunami così come fornita nell'Eq. 1 sopra.
 
-**3.A.** Calcolare la velocità e il periodo medio dello tsunami nell'oceano indiano con profondità $d = 4000\ \text{m}$ e lunghezza d'onda $\lambda = 100\ \text{km}$. Quale oggetto si sta muovendo vicino a questa velocità? (bicicletta, auto, aereo aerei passeggeri?).
+**3.A.** Calcola la velocità media e il periodo dello tsunami nell'Oceano Indiano con profondità $d = 4000\ \text{m}$ e una lunghezza d'onda lunga di $\lambda = 100\ \text{km}$. Quale oggetto si muove a una velocità prossima a quella? (bicicletta, auto, aereo di linea passeggeri?).
 
-**3.B.** Viene installato un sistema di allarme per tsunami vicino a una regione costiera con un profilo del fondo marino che può essere modellato come mostrato nella figura 4: una profondità costante seguita da una regione di profondità che diminuisce linearmente. Abbiamo una boa di avvertimento per i tsunami che può rilevare un'onda di tsunami a $t = 0$. Calcola il tempo $\Delta t$ in cui lo tsunami colpirà la terraferma!
+**3.B.** Un sistema di allerta tsunami è installato vicino a una regione costiera il cui profilo del fondale marino può essere modellato come mostrato nella Figura 4: una profondità costante seguita da una zona in cui la profondità diminuisce linearmente. Abbiamo una boa di allerta tsunami in grado di rilevare il fronte d'onda di uno tsunami a $t = 0$. Calcola il tempo $\Delta t$ in cui lo tsunami colpirà la terraferma!
 
-### Parte 4. Caratteristiche dei tsunami sull'impatto sulla terra
+### Parte 4. Caratteristiche degli tsunami all'impatto con la terraferma
 
-Nell'oceano dove la profondità del fondo marino è costante (regione I) le onde di tsunami hanno un'altezza caratteristica $h$ e arrivano sulla terra con un aumento lineare del fondo oceanico (regione II).
+Nell'oceano, dove la profondità del fondale marino è costante (regione I), le onde tsunami hanno un'altezza caratteristica di $h$ e raggiungono la terraferma dove il fondale marino aumenta linearmente (regione II).
 
 ![[WoPhO_2012_Q6_p5_f5.png]]
-**Figura 5:** Caratteristiche dei tsunami sull'impatto sul suolo.
+**Figura 5:** Caratteristiche dello tsunami all'impatto con la terraferma.
 
-**4.A.** Investigare cosa accade all'altezza delle onde di tsunami $h$ quando si schianta a terra. Esprimere la relazione di $h$ come funzione di profondità $d$. L'epoca dell'onda tsunami è costante ovunque.
+**4.A.** Indaga su ciò che accade all'altezza dell'onda tsunami $h$ quando si infrange sulla terraferma. Esprimi la relazione di $h$ in funzione della profondità $d$. Suggerimento: il periodo dell'onda tsunami è costante ovunque.
 
-**4.B.** Segna l'onda di tsunami mentre si avvicina alla terraferma.
+**4.B.** Disegna lo schizzo dell'onda di tsunami mentre si avvicina alla terraferma.
 
-**4.C.** Estimare l'altezza dell'onda di tsunami che si schianta verso la costa di Aceh (Sumatra, Indonesia) con una profondità finale di $2\ \text{m}$ (prima delle pause d'onda) provenienti dall'oceano indiano con un'altezza di onda iniziale di $5\ \text{m}$ e una profondità di $4000\ \text{m}$. Commenta le sue scoperte per spiegare l'effetto devastante dello tsunami.
+**4.C.** Stimare l'altezza dell'onda tsunami che si infrange sulla costa di Aceh (Sumatra, Indonesia), con profondità finale di $2\ \text{m}$ (prima che l'onda si franga), proveniente dall'Oceano Indiano con altezza iniziale dell'onda di $5\ \text{m}$ e profondità di $4000\ \text{m}$. Commentare il risultato ottenuto per spiegare l'effetto devastante dello tsunami.
 
-Parte 5. Effetto di riduzione dei tsunami
+### Parte 5. Effetto dello svantaggio Tsunami
 
-Un segno di avvertimento precoce del tsunami in arrivo è l'"effetto di ritiro" quando l'acqua del mare vicino alla spiaggia si allontana significativamente per centinaia di metri e per circa la metà del periodo di tsunami (circa pochi minuti). Un osservatore può essere attratto dalla spiaggia esposta senza essere consapevole del pericolo imminente. (Nel tsunami dell'Oceano Indiano del 2004 un ragazzino turistico in Thailandia salvò la vita di molti perché apprese di questo effetto a scuola.)
+Un primo segnale d'allarme dello tsunami in arrivo è l'"effetto di ritiro", in cui l'acqua marina vicino alla spiaggia si ritira in modo significativo per centinaia di metri e per circa metà del periodo dello tsunami (circa qualche minuto). Un osservatore può essere attirato verso la spiaggia esposta senza essere consapevole del pericolo imminente. (Durante lo tsunami dell'Oceano Indiano del 2004, un piccolo ragazzo turista in Thailandia salvò molte vite perché aveva appreso di questo effetto a scuola.)
 
-Esploriamo questo effetto svantaggio con il modello seguente. Supponiamo di mettere una boia di prova $B$ sulla superficie dell'acqua che traccia la particella d'acqua lì. Si noti che ci sono due movimenti: primo è il movimento ciclico su e giù con un periodo $T = v_0/\lambda$ dove $v_0$ è la velocità di fase dell'onda, e secondo: il movimento orizzontale perché la boia è trascinata dall'onda in movimento, ma con la velocità inferiore alla velocità di fase dell'onda $v_0$. Per quindi tracciare la traiettoria della boia $B$ possiamo utilizzare un modello Yo-Yo che ruota con periodo $T$ ma il centro si muove a velocità inferiore a $v_0$.
+Esploriamo l'effetto di questo svantaggio mediante il seguente modello. Supponiamo di collocare sulla superficie dell'acqua una boa di prova $B$ che seguirà la particella d'acqua presente in quel punto. Si noti che ci sono due movimenti: il primo è un movimento ciclico di salita e discesa con periodo $T = v_0/\lambda$, dove $v_0$ è la velocità di fase dell'onda; il secondo è il movimento orizzontale, poiché la boa viene trascinata dall'onda progressiva, ma con una velocità inferiore alla velocità di fase dell'onda $v_0$. Pertanto, per seguire la traiettoria della boa $B$, possiamo utilizzare un modello Yo-Yo che ruota con periodo $T$, ma il cui centro si muove con una velocità inferiore a $v_0$.
 
 ![[WoPhO_2012_Q6_p6_f6.png]]
-**Figura 6:** (a) Modello di boia di prova e (b) Modello di yo-yo per indagare sull'"effetto di avversità dei tsunami".
+**Figura 6:** (a) Un modello di boa di prova e (b) Un modello a yo-yo per studiare l'"effetto svantaggio dello tsunami".
 
-**5.A.** Segnare la traiettoria della boia $B$ in funzione della distanza in cui i rulli "Yo-Yo" ruotano.
+**5.A.** Disegna la traiettoria della boa $B$ in funzione della distanza mentre il "Yo-Yo" rotola.
 
-**5.B.** Fate notare la vostra osservazione che spiega l'effetto "retro" dello tsunami!
+**5.B.** Evidenzia la tua osservazione che spiega l'effetto "svantaggio" dello tsunami!
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1Fg8wX-m614W1wynmUBQsSsQ9irwd8n1w/view)
 **Topic:** [[Fluid Mechanics]], [[Oscillations & Waves]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="WoPhO 2012 — Quesito 7" data-tags="kg/prova,paese/International,comp/WoPhO,topic/electromagnetic-induction,argomento/elettromagnetismo,difficolta/5,multidisciplina/multi,object/magnet,object/pipe-tube,object/ball"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="WoPhO 2012 — Quesito 7" data-tags="kg/prova,paese/International,comp/WoPhO,topic/electromagnetic-induction,argomento/elettromagnetismo,difficolta/5,multidisciplina/multi,object/magnet,object/pipe-tube,object/ball,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -950,7 +918,7 @@ A solid ball magnet (with uniform permanent magnetization $M_0$) of mass $m$ and
 **Topic:** [[Electromagnetic Induction]], [[Magnetism]]
 **Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Lenz's Law (metodo)|Lenz's Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Differential Equations (metodo)|Differential Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Magnet (object)|Magnet]], [[Pipe/Tube (object)|Pipe/Tube]], [[Ball (object)|Ball]]
+**Objects:** [[Magnet (object)|Magnet]], [[Pipe-Tube (object)|Pipe/Tube]], [[Ball (object)|Ball]]
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -974,11 +942,11 @@ Un magnete a sfera solida (con una magnetizzazione permanente uniforme $M_0$) di
 **Topic:** [[Electromagnetic Induction]], [[Magnetism]]
 **Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Lenz's Law (metodo)|Lenz's Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Differential Equations (metodo)|Differential Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Magnet (object)|Magnet]], [[Pipe/Tube (object)|Pipe/Tube]], [[Ball (object)|Ball]]
+**Objects:** [[Magnet (object)|Magnet]], [[Pipe-Tube (object)|Pipe/Tube]], [[Ball (object)|Ball]]
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="WoPhO 2012 — Quesito 8" data-tags="kg/prova,paese/International,comp/WoPhO,topic/special-relativity,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/mirror,object/lens,object/star"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="WoPhO 2012 — Quesito 8" data-tags="kg/prova,paese/International,comp/WoPhO,topic/special-relativity,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/mirror,object/lens,object/star,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1037,49 +1005,46 @@ Assume the star is a perfect blackbody so that light from the star's interior ca
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Image relative**  Data limite 30 giugno 2012
+**Immagini relativistiche** — Scadenza: 30 giugno 2012
 
-Come dice il vecchio proverbio, "vedere è credere", e poiché vedere dipende dalla luce, ciò che vediamo dipende fortemente dalla natura della luce. Questi seguenti problemi mirano ad indagare sulle peculiarità della visione alla luce della teoria della relatività, in particolare quelle derivanti dall'effetto del tempo di viaggio non zero della luce.
+Come recita il vecchio proverbio, "vedere per credere", e poiché vedere dipende dalla luce, ciò che vediamo dipende in larga misura dalla natura della luce. I seguenti problemi mirano a indagare le peculiarità della visione alla luce della teoria della relatività, in particolare quelle che derivano dall'effetto del tempo di percorrenza della luce, diverso da zero.
 
-### Parte 1. Cammere
+### Parte 1. Telecamere
 
-**1.A.** Uno specchio perfettamente riflesso si muove a velocità relativistica $v$ in una direzione normale al piano della sua superficie. In un certo momento, un raggio di luce stretta colpisce lo specchio ad un angolo di incidenza $\alpha$. Determinare l'angolo di riflessione $\beta$ del fascio e mostrare che nel limite di angoli piccoli, il rapporto tra $\alpha$ e $\beta$ è dato da
-$$
-\frac{\alpha}{\beta} = \frac{c+v}{c-v} \tag{1}
-$$
+**1.A.** Uno specchio perfettamente riflettente si muove a una velocità relativistica $v$ in una direzione perpendicolare al piano della sua superficie. In un certo istante, un fascio di luce stretto incide sullo specchio con un angolo di incidenza $\alpha$. Determina l'angolo di riflessione $\beta$ del fascio e dimostra che, nel limite di angoli piccoli, il rapporto tra $\alpha$ e $\beta$ è dato da $$ \frac{\alpha}{\beta} = \frac{c+v}{c-v} \tag{1} $$
 
 ![[WoPhO_2012_Q8_p1_f1.png]]
 
-**1.B.** Considerate una visualizzazione semplificata della formazione di immagini in una fotocamera, in cui tale dispositivo funziona catturando la luce da un oggetto e proiettandola su uno schermo. Se l'oggetto è lontano, la luce da esso si focalizzerà ovviamente al punto focale dell'obiettivo della fotocamera.
+**1.B.** Si consideri una visione semplificata della formazione dell'immagine in una macchina fotografica, in cui tale dispositivo funziona catturando la luce proveniente da un oggetto e proiettandola su uno schermo. Se l'oggetto è lontano, la luce proveniente da esso verrebbe ovviamente focalizzata nel punto focale dell'obiettivo della macchina fotografica.
 
 ![[WoPhO_2012_Q8_p2_f2.png]]
 
-Si può facilmente dimostrare che la dimensione dell'immagine formata sullo schermo della fotocamera, per un oggetto di dimensioni $H$ a distanza $L$ dalla fotocamera, è data da $h = Hf/L$.
+È facile dimostrare che le dimensioni dell'immagine formata sullo schermo della telecamera, per un oggetto di dimensioni $H$ a una distanza $L$ dalla telecamera, sono date da $h = Hf/L$.
 
-Supponiamo ora che la fotocamera si avvicini all'oggetto a una velocità relativistica $v$ mentre prende rapidamente una fotografia; supponiamo che la distanza tra la fotocamera e l'oggetto sia ancora $L$.
+Supponiamo ora che la fotocamera si stia avvicinando all'oggetto a una velocità relativistica $v$ mentre scatta rapidamente una fotografia; si assuma che la distanza tra la fotocamera e l'oggetto sia ancora $L$.
 
-- a) Come sarà l'immagine sullo schermo della fotocamera in movimento (più grande o più piccolo) rispetto al caso originale in cui la fotocamera è in riposo?
-- (b) A che velocità cambierà l'altezza dell'immagine sullo schermo in questo istante?
+- (a) Come apparirà l'immagine sullo schermo della telecamera in movimento (più grande o più piccola) rispetto al caso originale in cui la telecamera è ferma?
+- (b) Con quale velocità varia in questo istante l'altezza dell'immagine sullo schermo?
 
-Una fotocamera con capacità di registrazione video, larghezza $D$, lunghezza focale $f$ e un orologio fissato davanti si muove relativisticamente con velocità $v$ verso uno specchio piano perfettamente riflesso come mostrato nella figura seguente.
+**1.C.** Una telecamera dotata di capacità di registrazione video, con larghezza $D$, lunghezza focale dell'obiettivo $f$ e un orologio fissato sul davanti, si muove in modo relativistico con velocità $v$ verso uno specchio piano perfettamente riflettente, come mostrato nella figura sottostante.
 
 ![[WoPhO_2012_Q8_p2_f3.png]]
 
-- a) In un certo momento, la telecamera si trova a una distanza $L$ dallo specchio nel quadro di riposo dello specchio. Determinare il tasso di variazione della larghezza dell'immagine della fotocamera, come registrato dalla fotocamera stessa, data la $L \gg d$.
-- (b) In quel momento un osservatore che si muove insieme alla macchina fotografica osserva che la differenza tra la lettura dell'orologio della macchina fotografica e l'orologio dell'immagine è di $A$ secondi e che la velocità di ticchatura di un orologio è $B$ volte più veloce dell'altro. Con queste informazioni, si trova la distanza tra la fotocamera e lo specchio come si vede nella cornice del resto dello specchio, dato che $A > 0$ e $B > 1$.
-- (c) Mostra che nel momento in cui la fotocamera raggiunge lo specchio, sia il suo orologio che l'immagine mostreranno lo stesso orario.
+- (a) In un certo istante, nella cornice di quiete dello specchio, la telecamera si trova a una distanza $L$ dallo specchio. Determinare la velocità di variazione della larghezza dell'immagine della telecamera, così come registrata dalla stessa telecamera, sapendo che $L \gg d$.
+- (b) In quel momento, un osservatore che si muove insieme alla telecamera osserva che la differenza tra la lettura dell'orologio della telecamera e quella dell'orologio dell'immagine è di $A$ secondi e che la velocità di ticchettio di un orologio è $B$ volte maggiore di quella dell'altro. Utilizzando queste informazioni, determina la distanza tra la telecamera e lo specchio così come appare nel sistema di riferimento a riposo dello specchio, sapendo che $A > 0$ e $B > 1$.
+- (c) Dimostra che, nel momento in cui la telecamera raggiunge lo specchio, sia il suo orologio sia l'orologio della sua immagine indicheranno la stessa ora.
 
-### Parte 2. Le stelle in espansione
+### Parte 2. Stelle in espansione
 
-Una stella perfettamente sferica di classe spettrale G ha inizialmente un raggio $R_0$. All'improvviso, un evento cataclismico a $t = 0$ nel quadro di riposo della stella fa sì che inizi a espandersi a un ritmo relativistico costante $dR/dt = v$. Un osservatore sulla Terra, a una distanza $L \gg R$ dalla stella, sta osservando questo strano fenomeno. Il telaio terrestre può essere trattato come un telaio inerziale.
+Una stella perfettamente sferica di classe spettrale G ha inizialmente un raggio di $R_0$. All'improvviso, un evento cataclismatico che si verifica a $t = 0$ nel sistema di riferimento a riposo della stella fa sì che questa inizi a espandersi a una velocità relativistica costante di $dR/dt = v$. Un osservatore sulla Terra, a una distanza di $L \gg R$ dalla stella, sta osservando questo strano fenomeno. Il sistema di riferimento terrestre può essere trattato come un sistema di riferimento inerziale.
 
 ![[WoPhO_2012_Q8_p3_f4.png]]
 
-**2.A.** Determinare la dimensione angolare apparente della stella in funzione del tempo, $\theta(t)$, come osservato dall'osservatore. Suggerimento: potrebbe essere una buona idea tracciare questa funzione.
+**2.A.** Determina la dimensione angolare apparente della stella in funzione del tempo, $\theta(t)$, così come appare all'osservatore. Suggerimento: potrebbe essere una buona idea tracciare il grafico di questa funzione.
 
-Quando la stella raggiunge un certo raggio di $R_m$, la sua luce si spegne improvvisamente. Descrivere, qualitativamente e quantitativamente, la forma della stella osservata dall'osservatore, dal momento in cui il raggio raggiunge $R_m$, e in avanti fino all'eternità.
+**2.B.** Quando la stella raggiunge un certo raggio $R_m$, la sua luce si spegne improvvisamente. Descrivi, sia qualitativamente sia quantitativamente, la forma della stella così come appare all'osservatore, a partire dal momento in cui il raggio della stella raggiunge $R_m$ e in poi, per l'eternità.
 
-Supponiamo che la stella sia un corpo nero perfetto, in modo che la luce dall'interno della stella non possa raggiungere l'osservatore sulla Terra.
+Si assuma che la stella sia un corpo nero perfetto, in modo che la luce proveniente dall'interno della stella non possa raggiungere l'osservatore sulla Terra.
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/11h8FmcpV3fLCEz0oGfzM5plhZ9Df3KkW/view)
 **Topic:** [[Special Relativity]], [[Geometric Optics]]
@@ -1089,7 +1054,7 @@ Supponiamo che la stella sia un corpo nero perfetto, in modo che la luce dall'in
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="WoPhO 2012 — Quesito 9" data-tags="kg/prova,paese/International,comp/WoPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/5,multidisciplina/multi,object/pipe-tube"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="WoPhO 2012 — Quesito 9" data-tags="kg/prova,paese/International,comp/WoPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/5,multidisciplina/multi,object/pipe-tube,topic/oscillations-e-waves,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1143,52 +1108,52 @@ Spectrogram Plot for Part II:
 **Topic:** [[Oscillations & Waves]], [[Fluid Mechanics]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Continuity Equation (metodo)|Continuity Equation]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Rivogare acqua in un tubo**  Scadenza 31 luglio 2012
+**Versare acqua in un tubo** — Scadenza: 31 luglio 2012
 
 ### Parte 1.
 
-Un flusso costante di acqua proveniente da una valvola di tubo riempie lentamente un tubo cilindrico relativamente sottile di altezza $l_0 = 1\ \text{m}$ e di superficie di base $A = 1.26 \times 10^{-3}\ \text{m}^2$. Mentre il tubo si riempie di acqua, un microfono registra il suono che viene prodotto. Lo spettrogramma del segnale sonoro registrato rivela l'evoluzione temporale delle frequenze audibili più importanti man mano che il livello dell'acqua nel tubo sale. I dettagli sono illustrati nei seguenti schemi:
+Un flusso costante d'acqua proveniente da una valvola di tubazione riempie lentamente un tubo cilindrico relativamente slanciato, alto $l_0 = 1\ \text{m}$ e con area di base $A = 1.26 \times 10^{-3}\ \text{m}^2$. Mentre il tubo viene riempito d'acqua, un microfono registra il suono che si produce. Lo spettrogramma del segnale sonoro registrato rivela l'evoluzione nel tempo delle frequenze udibili predominanti man mano che il livello dell'acqua nel tubo sale. I dettagli sono illustrati negli schemi seguenti:
 
 ![[WoPhO_2012_Q9_p1_f1.png]]
 
-Sulla base delle informazioni disponibili sull'impianto e dei dati forniti, determinare stime numeriche ragionevolmente affidabili per le seguenti quantità:
+Sulla base delle informazioni disponibili sulla configurazione e dei dati forniti, determina stime numeriche ragionevolmente affidabili per le seguenti grandezze:
 
-**1.A.** la velocità sonora $c_s$ in condizioni atmosferiche locali (unità: m/s)
+**1.A.** la velocità del suono $c_s$ nelle condizioni atmosferiche locali (unità: m/s)
 
-**1.B.** il flusso di corrente d'acqua $\dot{V}_0$ nel tubo (unità: m3/s)
+**1.B.** la portata del flusso d'acqua $\dot{V}_0$ all'interno del tubo (unità: m³/s)
 
-Ai fini dell'analisi e dei calcoli, una versione più ampia del diagramma di spettrogramma di cui sopra è riportata di seguito (pagina 4 del documento di esame originale).
+Al fine di agevolare l'analisi e i calcoli, di seguito viene fornita una versione ingrandita del grafico dello spettrogramma sopra riportato (pagina 4 del compito d'esame originale).
 
 ### Parte 2.
 
-In un'altra occasione, un esperimento simile viene eseguito in condizioni e impostazioni leggermente diverse. Un flusso di acqua costante riempie lentamente un tubo cilindrico relativamente sottile di altezza $l_0 = 1\ \text{m}$ e di superficie di base $A = 1.26 \times 10^{-3}\ \text{m}^2$, ma questa volta il lato del tubo ha un piccolo buco in una certa posizione. Ancora una volta, un microfono registra il suono che viene prodotto mentre il tubo viene riempito di acqua. L'accelerazione gravitazionale è $g = 9.8\ \text{m/s}^2$. Le impostazioni e le tracce dello spettroogramma risultanti sono riportate nelle schemiche di seguito:
+In un'altra occasione, si esegue un esperimento simile in condizioni e con impostazioni leggermente diverse. Un flusso costante d'acqua riempie lentamente un tubo cilindrico relativamente snello, alto $l_0 = 1\ \text{m}$ e con area di base $A = 1.26 \times 10^{-3}\ \text{m}^2$, ma questa volta il fianco del tubo presenta un piccolo foro in un punto determinato. Ancora una volta, un microfono registra il suono prodotto mentre il tubo si riempie d'acqua. L'accelerazione di gravità è $g = 9.8\ \text{m/s}^2$. Le impostazioni e le tracce dello spettrogramma risultanti sono mostrate negli schemi sottostanti:
 
 ![[WoPhO_2012_Q9_p2_f2.png]]
 
-Sulla base delle informazioni disponibili sull'impianto e dei dati forniti, determinare stime numeriche ragionevolmente affidabili per le seguenti quantità:
+Sulla base delle informazioni disponibili sulla configurazione e dei dati forniti, determina stime numeriche ragionevolmente affidabili per le seguenti grandezze:
 
-**2.A.** la velocità sonora $c_s$ in condizioni atmosferiche locali (unità: m/s)
+**2.A.** la velocità del suono $c_s$ nelle condizioni atmosferiche locali (unità: m/s)
 
-**2.B.** il flusso di corrente d'acqua $\dot{V}_0$ nel tubo (unità: m3/s)
+**2.B.** la portata del flusso d'acqua $\dot{V}_0$ all'interno del tubo (unità: m³/s)
 
-**2.C.** l'altezza $h_0$ in cui si trova il buco (unità: m)
+**2.C.** l'altezza $h_0$ in cui si trova il foro (unità: m)
 
-**2.D.** la superficie $\delta A$ del buco (unità: m2)
+**2.D.** l'area $\delta A$ del foro (unità: m²)
 
-Nota: Ignorare l' effetto della vena contracta (cioè diametro di contrazione) nel getto di acqua che scorre dal buco quando il livello dell'acqua è superiore alla posizione del buco.
+*Nota:* Si ignori l'effetto della vena contratta (ossia la contrazione del diametro) nel getto d'acqua che fuoriesce dal foro quando il livello dell'acqua è superiore alla posizione del foro.
 
-#### # Piu' grandi grafici di spettrogrammi
+#### Grafici dello spettrogramma più grandi
 
-Spettro di spettro per la parte I:
+Grafico dello spettrogramma per la Parte I:
 
 ![[WoPhO_2012_Q9_p4_f3.png]]
 
-Spettro di spettro della parte II:
+Grafico dello spettrogramma per la Parte II:
 
 ![[WoPhO_2012_Q9_p5_f4.png]]
 
@@ -1196,11 +1161,11 @@ Spettro di spettro della parte II:
 **Topic:** [[Oscillations & Waves]], [[Fluid Mechanics]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Continuity Equation (metodo)|Continuity Equation]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="WoPhO 2012 — Quesito 10" data-tags="kg/prova,paese/International,comp/WoPhO,topic/gravitation,argomento/gravitazione-e-astrofisica,difficolta/5,multidisciplina/mono,object/planet,object/satellite,object/star"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="WoPhO 2012 — Quesito 10" data-tags="kg/prova,paese/International,comp/WoPhO,topic/gravitation,argomento/gravitazione-e-astrofisica,difficolta/5,multidisciplina/mono,object/planet,object/satellite,object/star,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1268,58 +1233,50 @@ In this part you should take account of the Earth and Moon orbiting around their
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Tides**  Termine del 31 luglio 2012
+**Tides** — Scadenza: 31 luglio 2012
 
-La forza gravitazionale della Luna è comunemente nota per essere tra le principali ragioni per i cambiamenti ciclici del livello del mare, o maree. In questo problema, si chiede di determinare una forma della superficie dell'acqua oceanica e un'altezza delle maree. Per stimare l'influenza della Luna, basta considerare il modello più semplice di un sistema Terra-Luna (parte 1). Una descrizione dettagliata e corretta deve basarsi su un modello più sofisticato (parte 2).
+È noto che la forza gravitazionale della Luna è tra le principali cause delle variazioni cicliche del livello del mare, ovvero delle maree. In questo problema, ti viene chiesto di determinare la forma della superficie dell'acqua oceanica e l'altezza della marea. Per stimare l'influenza della Luna, sarà sufficiente considerare il modello più semplice del sistema Terra-Luna (parte 1). Una descrizione dettagliata e corretta dovrà basarsi su un modello più sofisticato (parte 2).
 
-Gli unici oggetti considerati nel problema sono la Terra e la Luna. L'influenza del Sole e del resto dei pianeti del sistema solare sarà trascurata (ad eccezione della domanda 2.G, in cui viene considerato il sistema Terra-Sol). Supponiamo anche che la superficie terrestre sia completamente coperta da acqua e il fondo oceanico non impedisca il movimento dell'acqua. Dovresti risolvere il problema in termini di potenziale gravitazionale.
+Gli unici corpi celesti presi in considerazione nel problema sono la Terra e la Luna. Si trascurerà l'influenza del Sole e del resto dei pianeti del sistema solare (tranne che per la domanda 2.G, in cui si considera il sistema Terra-Sole). Si assuma inoltre che la superficie terrestre sia completamente ricoperta d'acqua e che il fondo oceanico non ostacoli il movimento dell'acqua. Si dovrà risolvere il problema in termini di potenziale gravitazionale.
 
-Il potenziale del campo gravitazionale è il rapporto tra l'energia potenziale di un punto materiale inserito nel campo gravitazionale e la massa del punto. È analogo al potenziale elettrico. Il potenziale gravitazionale della massa puntaria $m$ a distanza $r$ da essa è:
-$$
-\varphi = -\frac{Gm}{r} + \text{const} \tag{1}
-$$
-dove $G = 6.67 \times 10^{-11}\ \text{N·m}^2/\text{s}^2$ è costante gravitazionale.
+Il potenziale del campo gravitazionale è il rapporto tra l'energia potenziale di un punto materiale collocato nel campo gravitazionale e la massa del punto. È analogo al potenziale elettrico. Il potenziale gravitazionale della massa puntiforme $m$ a una distanza $r$ da essa è: $$ \varphi = -\frac{Gm}{r} + \text{const} \tag{1} $$, dove $G = 6.67 \times 10^{-11}\ \text{N·m}^2/\text{s}^2$ è la costante gravitazionale.
 
-La costante arbitraria è governata dalle condizioni della normalizzazione potenziale. Il valore della costante non conta, quindi, mentre si risolve il problema, si possono eliminare tutte le costanti dalle espressioni per il potenziale gravitazionale.
+La costante arbitraria è soggetta alle condizioni della normalizzazione potenziale. Il valore della costante non ha importanza, perciò, durante la risoluzione del problema, si possono omettere tutte le costanti dalle espressioni del potenziale gravitazionale.
 
 ![[WoPhO_2012_Q10_p1_f1.png]]
 **Figura 1:** Terra e Luna.
 
-**Parametri del sistema Terra-Luna:**
-- Massa terrestre: $M_E = 6.0 \times 10^{24}\ \text{kg}$
-- Massa lunare: $M_M = 7.4 \times 10^{22}\ \text{kg}$
-- Radio terrestre: $R_E = 6.4 \times 10^{6}\ \text{m}$
-- Distanza Terra-Luna: $R_{EM} = 3.8 \times 10^{8}\ \text{m}$
+**Parametri del sistema Terra-Luna:** - Massa della Terra: $M_E = 6.0 \times 10^{24}\ \text{kg}$ - Massa della Luna: $M_M = 7.4 \times 10^{22}\ \text{kg}$ - Raggio della Terra: $R_E = 6.4 \times 10^{6}\ \text{m}$ - Distanza Terra-Luna: $R_{EM} = 3.8 \times 10^{8}\ \text{m}$
 
 ### Parte 1. Modello più semplice
 
-Nel modello più semplice, la rivoluzione della Terra e della Luna intorno al baricentro e la loro rotazione intorno agli assi sono trascurate. Supponiamo che la Luna e la Terra siano fisse e che la distanza tra i loro centri sia $R_{EM}$ (fig. 1).
+Nel modello più semplice, si trascurano la rivoluzione della Terra e della Luna attorno al baricentro e la loro rotazione attorno agli assi. Si assuma che la Luna e la Terra siano fisse e che la distanza tra i loro centri sia $R_{EM}$ (fig. 1).
 
-**1.A.** Scrivere le espressioni per i potenziali gravitazionali $\varphi_E(r)$ e $\varphi_M(r, \theta)$ del campo creato rispettivamente dalla Terra e dalla Luna in un punto $A$ situato vicino alla superficie terrestre a una distanza $r$ dal suo centro e ad un angolo $\theta$ dalla linea Terra-Luna (fig. 1).
+**1.A.** Scrivere le espressioni dei potenziali gravitazionali $\varphi_E(r)$ e $\varphi_M(r, \theta)$ del campo creato rispettivamente dalla Terra e dalla Luna in un punto $A$ situato vicino alla superficie terrestre, a una distanza $r$ dal centro della Terra e con un angolo $\theta$ rispetto alla linea Terra-Luna (fig. 1).
 
-**1.B.** Usando l'approssimazione $(1+x)^\alpha \approx 1 + \alpha x$, annotare l'espressione per il potenziale risultante: $\varphi(r, \theta) = \varphi_E(r) + \varphi_M(r, \theta)$. Scartate tutte le costanti.
+**1.B.** Utilizzando l'approssimazione $(1+x)^\alpha \approx 1 + \alpha x$, scrivi l'espressione del potenziale risultante: $\varphi(r, \theta) = \varphi_E(r) + \varphi_M(r, \theta)$. Ignora tutte le costanti.
 
-La superficie dell'acqua oceanica è equipotenziale. Quali punti della superficie terrestre corrispondono ai livelli minimi e massimi di acqua? Segna una forma della superficie dell'acqua, indica la posizione della Luna sul tuo disegno.
+**1.C.** La superficie dell'acqua oceanica è equipotenziale. Quali punti sulla superficie terrestre corrispondono ai livelli minimo e massimo dell'acqua? Disegna uno schizzo della forma della superficie dell'acqua e indica sulla tua bozza la posizione della Luna.
 
-**1.D.** L'altezza delle maree è la metà della differenza tra i segni massimi e minimi del livello dell'acqua. Calcola il valore dell'altezza delle maree.
+**1.D.** L'altezza di marea è pari alla metà della differenza tra i livelli massimo e minimo del livello dell'acqua. Calcola il valore dell'altezza di marea.
 
 ### Parte 2. Modello più sofisticato e corretto
 
-In questa parte si dovrebbe tenere conto della Terra e della Luna che orbitano attorno al loro baricentro. Negliziare come prima della rotazione della Terra intorno al suo asse.
+In questa parte si dovrebbe tenere conto del fatto che la Terra e la Luna orbitano attorno al loro baricentro. Come prima, si trascuri la rotazione della Terra attorno al proprio asse.
 
-**2.A.** Supponendo che la Terra e la Luna si muovano in orbite circolari, si trova la distanza $d$ tra il centro della Terra e il baricentro del sistema Terra-Luna. Trova la velocità angolare $\omega$ della rotazione del sistema. Esprimere $d$ e $\omega$ in termini di parametri del sistema Terra-Luna.
+**2.A.** Ipotizzando che la Terra e la Luna si muovano su orbite circolari, determina la distanza $d$ tra il centro della Terra e il baricentro del sistema Terra-Luna. Determina la velocità angolare $\omega$ della rotazione del sistema. Esprimi $d$ e $\omega$ in funzione dei parametri del sistema Terra-Luna.
 
-**2.B.** Nella cornice di riferimento rotante c'è una forza centrifugata. Questa forza può essere presa in considerazione introducendo un potenziale centrifugo $\varphi_C$. Esprimere il potenziale centrifugo in termini sia della distanza $x$ all'asse di rotazione che della velocità angolare $\omega$.
+**2.B.** Nel sistema di riferimento rotante è presente una forza centrifuga. Si può tener conto di questa forza introducendo un potenziale centrifugo $\varphi_C$. Esprimi il potenziale centrifugo in funzione sia della distanza $x$ dall'asse di rotazione sia della velocità angolare $\omega$.
 
-**2.C.** Scrivere l'espressione per il potenziale centrifugo $\varphi_C(r, \theta)$ nel punto $A$ (fig. 1). Come prima, scaricare tutte le costanti.
+**2.C.** Scrivi l'espressione del potenziale centrifugo $\varphi_C(r, \theta)$ nel punto $A$ (fig. 1). Come prima, scarta tutte le costanti.
 
-**2.D.** Scrivi l'espressione per il potenziale totale, $\varphi(r, \theta) = \varphi_E(r) + \varphi_M(r, \theta) + \varphi_C(r, \theta)$. Quando si scrive $\varphi_M(r, \theta)$, si utilizza l'approssimazione $(1+x)^\alpha \approx 1 + \alpha x + \dfrac{\alpha(\alpha-1)}{2}x^2$ per mantenere la dipendenza dall'angolo $\theta$.
+**2.D.** Scrivi l'espressione per il potenziale totale, $\varphi(r, \theta) = \varphi_E(r) + \varphi_M(r, \theta) + \varphi_C(r, \theta)$. Quando scrivi $\varphi_M(r, \theta)$, usa l'approssimazione $(1+x)^\alpha \approx 1 + \alpha x + \dfrac{\alpha(\alpha-1)}{2}x^2$ per mantenere la dipendenza dall'angolo $\theta$.
 
-**2.E.** Quali punti della superficie terrestre corrispondono ai livelli minimi e massimi di acqua? Segna una forma della superficie dell'acqua; indica la posizione della Luna sul tuo disegno.
+**2.E.** Quali punti sulla superficie terrestre corrispondono ai livelli minimo e massimo dell'acqua? Disegna uno schizzo della forma della superficie dell'acqua; indica sulla tua bozza la posizione della Luna.
 
-**2.F.** Calcolare il valore dell'altezza delle maree.
+**2.F.** Calcolare il valore dell'altezza della marea.
 
-**2.G.** Considera il sistema a due corpi Terra-Sol. Calcola il valore dell'altezza delle maree causata dal Sole. La massa solare: $M_s = 2.0 \times 10^{30}\ \text{kg}$. Distanza tra la Terra e il Sole: $R_{ES} = 1.5 \times 10^{11}\ \text{m}$.
+**2.G.** Si consideri il sistema a due corpi Terra-Sole. Calcolare il valore dell'altezza delle maree causata dal Sole. Massa del Sole: $M_s = 2.0 \times 10^{30}\ \text{kg}$. Distanza tra la Terra e il Sole: $R_{ES} = 1.5 \times 10^{11}\ \text{m}$.
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1EOo1j7UvWE7qsjKh1yuSb_Y5n-ptlicL/view)
 **Topic:** [[Gravitation]], [[Newtonian Mechanics]]

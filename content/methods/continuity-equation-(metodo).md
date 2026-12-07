@@ -5,8 +5,6 @@ concept_id: method_continuity_equation
 tags:
   - graph/method
 ---
-<img class="concept-icon" src="../static/concept-icons/continuity-equation-metodo.svg" alt="" loading="lazy">
-
 
 
 *Method* — **184** problemi/quesiti.

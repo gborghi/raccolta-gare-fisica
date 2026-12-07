@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Nordic-Baltic 2025 — Quesito 1" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,object/ball,object/rod"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Nordic-Baltic 2025 — Quesito 1" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,object/ball,object/rod,topic/oscillations-e-waves,topic/elasticity-e-materials,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -68,54 +68,19 @@ with which the centre of mass of the dumbbell departs from the wall.
 
 <div class="qlang-split" data-lang="it"></div>
 
-1. FLOYING DUMBBELL (10 punti)  Jaan Kalda.
-In questo problema, studieremo la dinamica di un manubrio costituito da due acciai
-sfere, ciascuna con raggio $r = 1$ cm, collegate
-con un'asta di acciaio di diametro $d = 1$ mm e
-lunghezza $l = 10$ cm, in assenza di gravità.
-Salvo indicazioni diverse, supponiamo che l'acciaio sia
-Perfettamente elastica. È possibile semplificare i calcoli supponendo $l \gg r$.
-I) (2 punti) Dato che il modulo del Young è
-di acciaio è $Y = 2 \times 10^{11}$ Pa e la densità
-di acciaio è $\rho = 7800\ \text{kg m}^{-3}$, determinare il
-periodo $T$ di oscillazioni longitudinali libere di
-Il dumbbell. (Non considerare oscillazioni
-con onde in piedi nell'asta dove il
-Il modulo di Young è il rapporto tra la tensione di un materiale (forza per
-area) alla sua tensione (deformazione relativa).
-ii) (2 punti) Calcolare il tempo di impatto $\tau$ quando
-una palla di acciaio rimbalza da una parete di acciaio.
-iii) (2 punti) Il manubrio si muove verso un
-di acciaio con velocità $\vec{v} = -v\hat{x}$, con il suo asse
-perpendicolare alla parete, e rimbalza indietro.
-Qui, $\hat{x}$ indica un vettore unitario lungo l'asse
-perpendicolare alla parete. Sfoglio di come il $x$‐
-composizione $v_x$ della velocità della palla anteriore (la
-la palla che colpisce la parete) dipende da
-- Il tempo.
-iv) (2 punti) Ora, il manubrio si muove verso una parete in acciaio con velocità $\vec{v} = -v\hat{x}$ come
-prima, ma il suo asse forma un angolo $\alpha$ con la
-$x$-asse. L'interazione della palla anteriore con
-il muro dipende qualitativamente dall'angolo $\alpha$,
-con una transizione da un tipo di interazione
-per un altro che si verifica a $\alpha = \alpha_0$. Determinazione
-il valore di $\alpha_0$. Suggerimento: $\min\left(\dfrac{\sin x}{x}\right) \approx -0.217$.
-V) (2 punti) Sulla base delle ipotesi del
-attività precedenti, lasciamo $\alpha > \alpha_0$. Inoltre, supponiamo che, mentre l'acciaio è altamente elastico, è
-non infinitamente così: qualsiasi oscillazione eccitata in
-l'asta decadrà quando la palla posteriore
-colpisce il muro. Determina la velocità
-con cui il centro di massa del manubrio si allontana dal muro.
+1. MANUBRIO VOLANTE (10 punti) — Jaan Kalda.
+In questo problema, studieremo la dinamica di un bilanciere costituito da due sfere d'acciaio, ciascuna di raggio $r = 1$ cm, collegate da una barra d'acciaio di diametro $d = 1$ mm e lunghezza $l = 10$ cm, in assenza di gravità. Salvo diversa indicazione, si assuma che l'acciaio sia perfettamente elastico. Si può semplificare il calcolo assumendo $l \gg r$. i) (2 punti) Dato che il modulo di Young dell'acciaio è $Y = 2 \times 10^{11}$ Pa e la densità dell'acciaio è $\rho = 7800\ \text{kg m}^{-3}$, determinare il periodo $T$ delle oscillazioni longitudinali libere del bilanciere. (Non si considerino le oscillazioni con onde stazionarie nella barra in cui le sfere restano quasi ferme.) Il modulo di Young è il rapporto tra la tensione (forza per unità di area) di un materiale e la sua deformazione (deformazione relativa). ii) (2 punti) Stimare il tempo d'impatto $\tau$ quando una sfera d'acciaio rimbalza contro un muro d'acciaio. iii) (2 punti) Il bilanciere si muove verso un muro d'acciaio con velocità $\vec{v} = -v\hat{x}$, con il proprio asse perpendicolare al muro, e rimbalza indietro. Qui, $\hat{x}$ denota un versore lungo l'asse perpendicolare al muro. Disegnare uno schizzo di come la componente $v_x$ lungo $x$ della velocità della sfera anteriore (la sfera che collide con il muro) dipenda dal tempo. iv) (2 punti) Ora il bilanciere si muove verso un muro d'acciaio con velocità $\vec{v} = -v\hat{x}$ come prima, ma il suo asse forma un angolo $\alpha$ con l'asse $x$. L'interazione della sfera anteriore con il muro dipende qualitativamente dall'angolo $\alpha$, con una transizione da un tipo di interazione all'altro che avviene a $\alpha = \alpha_0$. Determinare il valore di $\alpha_0$. Suggerimento: $\min\left(\dfrac{\sin x}{x}\right) \approx -0.217$. v) (2 punti) Nelle ipotesi del compito precedente, si ponga $\alpha > \alpha_0$. Inoltre, si assuma che, sebbene l'acciaio sia altamente elastico, non lo sia all'infinito: qualsiasi oscillazione eccitata nella barra sarà smorzata entro il momento in cui la sfera posteriore collide con il muro. Determinare la velocità con cui il centro di massa del bilanciere si allontana dal muro.
 
 **Topic:** [[Oscillations & Waves]], [[Elasticity & Materials]], [[Newtonian Mechanics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Wave Equation (metodo)|Wave Equation]], [[Stress-Strain Analysis (metodo)|Stress-Strain Analysis]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]], [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1I-AiUSsO1fW0tJ5pkmSRP5QbFpcYj91J/view)
+**Risposta:** **i) T = (4π/d)√(2ρrl/(3Y)) ≈ 0.64 ms · ii) τ ∼ 2r√(ρ/Y) ≈ 4 µs · iii) v_x passa di colpo da −v a +v all'urto; poi varia sinusoidalmente da +v a −v in un tempo T/2; secondo urto: torna a +v e resta costante (il manubrio si allontana con velocità v) · iv) α₀ = arctg √0.217 ≈ 25° · v) v sen² α**
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Nordic-Baltic 2025 — Quesito 2" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,object/cylinder,object/piston,object/gas"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Nordic-Baltic 2025 — Quesito 2" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,object/cylinder,object/piston,object/gas,topic/thermodynamics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -187,71 +152,27 @@ temperature $T = 110\ ^\circ\text{C}$ and $r = 3\%$.
 
 <div class="qlang-split" data-lang="it"></div>
 
-2. Evaporazione (7 punti)  Jaan Kalda.
-Per le attività successive, il grafico
-mostra come la densità del vapore idrico saturo in $\text{g m}^{-3}$ dipende dalla temperatura in
-$^\circ\text{C}$.
+2. EVAPORAZIONE (7 punti) — Jaan Kalda.
+Per i compiti successivi, il grafico mostra come la densità del vapore acqueo saturo in $\text{g m}^{-3}$ dipenda dalla temperatura in $^\circ\text{C}$.
 
-(Asse verticali $\rho$ in $\text{g/m}^3$: 0, 100, 200, 300, 400, 500, 600, 700, 800. Asse orizzontale $T$ in $^\circ\text{C}$: 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, 95, 100, 105.)
+(Asse verticale $\rho$ in $\text{g/m}^3$: 0, 100, 200, 300, 400, 500, 600, 700, 800. Asse orizzontale $T$ in $^\circ\text{C}$: 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, 95, 100, 105.)
 
-Potete anche utilizzare le seguenti caratteristiche dell'acqua.
-Capacità termico specifica $c = 4200\ \text{J kg}^{-1}\text{K}^{-1}$; calore latente di vaporizzazione
-$L = 2260\ \text{kJ kg}^{-1}$; densità $\rho = 1000\ \text{kg m}^{-3}$;
-massa molare di acqua $\mu = 18\ \text{g mol}^{-1}$. Tu...
-può anche assumere che il vapore d'acqua si comporti come
-un gas ideale. La costante universale del gas è
-$R = 8.31\ \text{J mol}^{-1}\text{K}^{-1}$.
-(i) (2 punti) Un cilindro contiene una certa
-quantità di acqua a temperatura $T_0 = 90\ ^\circ\text{C}$,
-- Vedi la figura. L'area trasversale di
-il pistone è $S = 1\ \text{dm}^2$. Qual è la forza di trazione minima necessaria per spostare il pistone? La pressione dell'aria circostante è
-$p_0 = 100$ kPa.
+Puoi anche utilizzare le seguenti caratteristiche dell'acqua: capacità termica specifica $c = 4200\ \text{J kg}^{-1}\text{K}^{-1}$; calore latente di vaporizzazione $L = 2260\ \text{kJ kg}^{-1}$; densità $\rho = 1000\ \text{kg m}^{-3}$; massa molare dell'acqua $\mu = 18\ \text{g mol}^{-1}$. Puoi inoltre supporre che il vapore acqueo si comporti come un gas ideale. La costante universale dei gas è $R = 8.31\ \text{J mol}^{-1}\text{K}^{-1}$. i) (2 punti) Un cilindro contiene una certa quantità d'acqua alla temperatura $T_0 = 90\ ^\circ\text{C}$, vedi la figura. L'area della sezione trasversale del pistone è $S = 1\ \text{dm}^2$. Qual è la forza di trazione minima necessaria per muovere il pistone? La pressione dell'aria circostante è $p_0 = 100$ kPa.
 
-(Figura: cilindro con H2O e 1 atm.)
+(Figura: cilindro con H₂O e 1 atm.)
 
-ii) (2 punti) Se il pistone viene tirato in modo tale che
-si spostano di $a = 3$ dm, l'acqua si raffredda a
-temperatura di $T_1 = 89\ ^\circ\text{C}$; qual è la massa
-dell'acqua sotto il pistone?
-L'evaporazione dell'acqua ha un effetto di raffreddamento
-la cui intensità dipende dall'umidità relativa e dall'intensità di convezione dell'aria.
-Tuttavia, sembra che una volta una dinamica
-l'equilibrio termico è raggiunto, la temperatura di equilibrio di una superficie bagnata dipende
-La temperatura dell'aria è limitata a un livello di umidità relativa e non dipende dalla
-velocità di convezione (fino a quando la convezione
-non è troppo debole). Questo è così perché i due
-i processi concorrenti che determinano lo stato di equilibrio dipendono entrambi dallo spessore
-di strato superficiale laminare (non turbolento)
-Proprio allo stesso modo. In quanto segue
-utilizzeremo le seguenti ipotesi. (a)
-Sopra una superficie bagnata (come un nudo sudore)
-La pelle), è uno strato con un flusso laminare di
-un certo spessore $d$. b) Sopra il laminato
-strato, il flusso turbolento circostante mantiene
-una temperatura costante $T$ e un'umidità relativa $r$, entrambi uguali ai rispettivi valori nell'aria circostante. (c)
-Fluo di calore da sotto la superficie umida (es.
-La presenza di un'acide di acido di nitrogeno (in particolare, per via della pelle) può essere trascurata. d) il
-la conducibilità termico dell'aria $\kappa = 30\ \text{mW m}^{-1}\text{K}^{-1}$
-a $T = 70\ ^\circ\text{C}$ (non si considera la dipendenza dalla temperatura) e la diffusività delle molecole di acqua nell'aria $D = 26\ \text{mm}^2\text{s}^{-1}$. - Non si tratta di
-dipendenza di $D$ dalla temperatura. Nota
-che il flusso di particelle (numero netto di molecole che attraversano un'intersezione in $y$–$z$-piano
-per secondo e per superficie trasversale) può essere
-si trova come $J = D\dfrac{dn}{dx}$, dove $n$ indica il
-densità di numero (numero di molecole per
-volume).
-iii) (3 punti) Determinare la temperatura di
-sudorazione della pelle umana in una sauna se l'aria
-temperatura $T = 110\ ^\circ\text{C}$ e $r = 3\%$.
+ii) (2 punti) Se il pistone viene tirato in modo che si sposti di $a = 3$ dm, l'acqua si raffredda fino a raggiungere una temperatura di $T_1 = 89\ ^\circ\text{C}$; qual è la massa dell'acqua sotto il pistone? L'evaporazione dell'acqua ha un effetto refrigerante la cui intensità dipende dall'umidità relativa e dall'intensità della convezione dell'aria. Sembra però che, una volta raggiunto un equilibrio termico dinamico, la temperatura di equilibrio di una superficie bagnata dipenda solo dall'umidità relativa e dalla temperatura dell'aria, e non dalla velocità di convezione (purché la convezione non sia troppo debole). Ciò accade perché i due processi competitivi che determinano lo stato di equilibrio dipendono entrambi dallo spessore dello strato superficiale laminare (non turbolento) esattamente nello stesso modo. Nel seguito utilizzeremo le seguenti ipotesi. (a) Sopra una superficie bagnata (come una pelle nuda che suda), vi è uno strato a flusso laminare di uno spessore determinato $d$. (b) Sopra lo strato laminare, il flusso turbolento circostante mantiene una temperatura costante $T$ e un'umidità relativa costante $r$, entrambe uguali ai rispettivi valori nel volume dell'aria circostante. (c) Il flusso di calore proveniente da sotto la superficie bagnata (ad esempio attraverso la pelle) può essere trascurato. (d) La conduttività termica dell'aria $\kappa = 30\ \text{mW m}^{-1}\text{K}^{-1}$ a $T = 70\ ^\circ\text{C}$ (si trascuri la dipendenza dalla temperatura), e la diffusività delle molecole d'acqua nell'aria $D = 26\ \text{mm}^2\text{s}^{-1}$. Si trascuri la dipendenza di $D$ dalla temperatura. Si noti che il flusso di particelle (numero netto di molecole che attraversano una sezione trasversale nel piano $y$–$z$ al secondo e per unità di area della sezione trasversale) può essere calcolato come $J = D\dfrac{dn}{dx}$, dove $n$ denota la densità numerica (numero di molecole per unità di volume). iii) (3 punti) Determinare la temperatura della pelle umana sudata in una sauna se la temperatura dell'aria è $T = 110\ ^\circ\text{C}$ e $r = 3\%$.
 
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Graph Linearization (competenza)|Graph Linearization]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cylinder (object)|Cylinder]], [[Piston (object)|Piston]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1I-AiUSsO1fW0tJ5pkmSRP5QbFpcYj91J/view)
+**Risposta:** **i) p₁ = ρRT₀/µ ≈ 70 kPa (ρ ≈ 420 g/m³); F = S(p₀ − p₁) ≈ 300 N · ii) m = ρ₁SaL/(c(T₀ − T₁)) ≈ 650 g (ρ₁ ≈ 405 g/m³) · iii) ρ(T_s) = rρ(T) + κ(T − T_s)/(DL): dall'intersezione con la curva T_s ≈ 41.5 °C (accettato 36-47 °C)**
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Nordic-Baltic 2025 — Quesito 3" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,object/nucleus,object/gas"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Nordic-Baltic 2025 — Quesito 3" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,object/nucleus,object/gas,topic/nuclear-e-particle-physics,topic/conservation-of-momentum,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -313,61 +234,19 @@ $R = 8.31\ \text{J mol}^{-1}\text{K}^{-1}$.
 
 <div class="qlang-split" data-lang="it"></div>
 
-3. REACTORI NUCLERI (6 punti)  Topi
-Lind, non è così. Per mantenere una reazione a catena in un nucleare a neutroni termici moderno
-Il reattore uno ha bisogno di tre cose: 1. nucleare
-combustibile (es. g. U235), 2. Moderatore (es. g. acqua)
-e 3. liquido di raffreddamento. Nella maggior parte dei casi il moderatore
-agisce anche come liquido di raffreddamento. Neutroni rilasciati
-di una fissione termica di U235 hanno una media
-energia cinetica di circa $E_0 = 2$ MeV.
-Tuttavia, i neutroni che sono così veloci sono inefficienti nel scatenare la fissione di U235: i neutroni devono essere rallentati a una media
-energia cinetica di $E_f = 0.025$ eV. In quanto segue, giustificare perché si possono utilizzare approssimazioni non relativistiche, a meno che non sia esplicitamente indicato
-- altrimenti.
-i) (1 punto) L'energia residuale dei neutroni
-$m_n c^2 = 940$ MeV, costante di Boltzmann
-$k_B = 1.38 \times 10^{-23}\ \text{J K}^{-1}$, e il principio elementare
-carico $e = 1.602 \times 10^{-19}$ C. Qual è la velocità richiesta dei neutroni, i. e. la velocità di
-i neutroni con energia cinetica $E_f$? Che cos'è
-temperatura $T_f$ di un gas neutrone in cui il
-l'energia cinetica media dei neutroni è $E_f$?
-(ii) (1 punto) Qual è la velocità iniziale dei neutroni, i. e. la velocità dei neutroni con energia
-$E_0$?
-(iii) (2,5 punti) Da un'impresa completamente non
-La relazione del Consiglio, che ha presentato il suo parere, ha
-massa degli atomi del moderatore per rallentare
-i neutroni veloci il più efficientemente possibile? If
-la massa degli atomi del moderatore sarebbe stata
-$M = 135 m_n$, quante collisioni con tali
-atomi a una temperatura molto inferiore a $T_f$
-un neutrone veloce ha bisogno di sperimentare
-rallentare da $E_0$ a $E_f$? Supponiamo che tutto
-le collisioni sono elastiche e centrali.
-I) 1,5 punti) combustibile nucleare, ovvero U235, is
-di cui al punto 1.6.3
-con gas di elio fino a $p_0 = 2.5$ MPa. Durante l'operazione, mentre U235 continua a fissionare
-all'interno delle barre di combustibile, si accumula
-gas all'interno delle barre. Con un prodotto non invasivo
-misurazione ad ultrasuoni possiamo misurare
-che la pressione del gas all'interno della barra, dopo che è stata estratta dal nucleo,
-è $p = 6.5$ MPa. Supponendo che il gas rilasciato all'interno delle barre sia completamente di xenone
-l'isotopo $^{135}_{54}\text{Xe}$ e che il volume iniziale del gas
-scende da $V_0 = 18\ \text{cm}^3$ a $V = 9\ \text{cm}^3$
-a causa del gonfiore dei granelli di combustibile, come
-Molti mole di xenone vengono rilasciati dalla fissione? Qual è il rapporto dell'elio con il xenone?
-all'interno della barra? Le misure sono state fatte
-a $T_0 = 20\ ^\circ\text{C}$; costante universale del gas
-$R = 8.31\ \text{J mol}^{-1}\text{K}^{-1}$.
+3. REATTORI NUCLEARI (6 punti) — Topi
+Lind. Per mantenere una reazione a catena in un reattore nucleare moderno a neutroni termici, occorrono tre cose: 1. combustibile nucleare (ad es. U235), 2. moderatore (ad es. acqua) e 3. refrigerante. Nella maggior parte dei casi, il moderatore funge anche da refrigerante. I neutroni rilasciati da una fissione termica dell'U235 hanno un'energia cinetica media di circa $E_0 = 2$ MeV. Tuttavia, i neutroni così veloci sono inefficienti nel innescare la fissione dell'U235: i neutroni devono essere rallentati fino a raggiungere un'energia cinetica media di $E_f = 0.025$ eV. Nel seguito, giustifica perché si possono usare approssimazioni non relativistiche, salvo diversa istruzione esplicita. i) (1 punto) L'energia a riposo dei neutroni è $m_n c^2 = 940$ MeV, la costante di Boltzmann è $k_B = 1.38 \times 10^{-23}\ \text{J K}^{-1}$ e la carica elementare è $e = 1.602 \times 10^{-19}$ C. Qual è la velocità richiesta dei neutroni, cioè la velocità dei neutroni con energia cinetica $E_f$? Qual è la temperatura $T_f$ di un gas di neutroni in cui l'energia cinetica media dei neutroni è $E_f$? ii) (1 punto) Qual è la velocità iniziale dei neutroni, cioè la velocità dei neutroni con energia $E_0$? iii) (2,5 punti) Da un punto di vista del tutto non relativistico, quale dovrebbe essere la massa degli atomi del moderatore per rallentare i neutroni veloci nel modo più efficiente possibile? Se la massa degli atomi del moderatore fosse $M = 135 m_n$, quante collisioni con tali atomi, a una temperatura molto inferiore a $T_f$, dovrebbe subire un neutrone veloce per rallentare da $E_0$ a $E_f$? Si assuma che tutte le collisioni siano elastiche e centrali. iv) (1,5 punti) Il combustibile nucleare, cioè l'U235, è inserito all'interno di barre metalliche e viene pressurizzato con gas elio fino a $p_0 = 2.5$ MPa. Durante il funzionamento, poiché l'U235 continua a fissionarsi all'interno delle barre di combustibile, all'interno delle barre si accumula gas. Con una misurazione ultrasonica non invasiva possiamo rilevare che la pressione del gas all'interno della barra, dopo che questa è stata infine estratta dal nocciolo, è di $p = 6.5$ MPa. Supponendo che il gas rilasciato all'interno delle barre sia composto interamente dall'isotopo di xenon $^{135}_{54}\text{Xe}$ e che il volume iniziale del gas diminuisca da $V_0 = 18\ \text{cm}^3$ a $V = 9\ \text{cm}^3$ a causa del rigonfiamento dei pastiglie di combustibile, quanti moli di xenon vengono rilasciati per fissione? Qual è il rapporto tra elio e xenon all'interno della barra? Le misurazioni vengono effettuate a $T_0 = 20\ ^\circ\text{C}$; la costante universale dei gas è $R = 8.31\ \text{J mol}^{-1}\text{K}^{-1}$.
 
 **Topic:** [[Nuclear & Particle Physics]], [[Conservation of Momentum]], [[Thermodynamics]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Nucleus (object)|Nucleus]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1I-AiUSsO1fW0tJ5pkmSRP5QbFpcYj91J/view)
+**Risposta:** **i) v_f = √(2E_f/m) ≈ 2.2 × 10³ m/s ≪ c; T_f ≈ 193 K con E_f = (3/2)k_BT (la soluzione ufficiale segnala un refuso nel testo: 0.025 eV è la moda, che darebbe 290 K) · ii) v₀ ≈ 2.0 × 10⁷ m/s ≪ c · iii) M = m_n; con M = 135 m_n servono N = ½ ln(E_f/E₀)/ln((M − m_n)/(M + m_n)) ≈ 614 urti · iv) n_Xe ≈ 5.5 × 10⁻³ mol; n_He/n_Xe ≈ 3.3**
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Nordic-Baltic 2025 — Quesito 4" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,object/resistor,object/battery,object/wire"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Nordic-Baltic 2025 — Quesito 4" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,object/resistor,object/battery,object/wire,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -402,34 +281,19 @@ reaches 1 mA).
 
 <div class="qlang-split" data-lang="it"></div>
 
-4. BOSSA NERA (12 punti)  Eero Uustalu.
-Strumenti: una scatola nera con giallo e blu
-di piombo, due multimetri, una fonte di tensione (che
-è collegato in serie con una resistenza per il limite
-la corrente massima), fili, schede di grafico
-- La carta. Nella scatola nera ci sono tre diodi e una resistenza.
-Ti è permesso collegare il circuito
-alla fonte di alimentazione solo attraverso il piombo giallo con resistore integrato (cioè
-già connesso alla fonte di alimentazione)!
-Per ciascuna serie di misure, anche
-disegna il circuito usato!
-i) (4 punti) Determina il circuito elettrico
-dentro la scatola nera.
-(ii) (2 punti) Determinare la resistenza della
-resistore.
-iii) (6 punti) Determinare le tensioni di apertura
-di tutti i diodi (in cui il corrente
-raggiunge 1 mA).
+4. BLACK BOX (12 punti) — Eero Uustalu.
+Strumenti: una scatola nera con un conduttore giallo e uno blu, due multimetri, una sorgente di tensione (collegata in serie con una resistenza per limitare la corrente massima), fili, fogli di carta millimetrata. All'interno della scatola nera ci sono tre diodi e una resistenza. È consentito collegare il proprio circuito alla sorgente di alimentazione solo tramite il conduttore giallo dotato di una resistenza integrata (già collegata alla sorgente di alimentazione)! Per ciascuna serie di misurazioni, disegnare anche il circuito utilizzato! i) (4 punti) Determinare il circuito elettrico all'interno della scatola nera. ii) (2 punti) Determinare la resistenza della resistenza. iii) (6 punti) Determinare le tensioni di accensione di tutti i diodi (quelle a cui la corrente raggiunge 1 mA).
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
 **Objects:** [[Resistor (object)|Resistor]], [[Battery (object)|Battery]], [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1I-AiUSsO1fW0tJ5pkmSRP5QbFpcYj91J/view)
+**Risposta:** **i) un diodo D1 da solo nel verso inverso; nel verso diretto un diodo D2 a soglia bassa in serie al resistore R e, in parallelo, un diodo D3 a soglia più alta (≈ 4.3 V) (in parallelo al solo R o alla serie D2 + R: entrambe accettate) · ii) R ≈ 1008 Ω · iii) per la scatola della gara: V1 ≈ 3.00 V, V2 ≈ 1.76 V, V3 ≈ 2.71 V (configurazione reale; 4.47 V nell'altra), tolleranza ±10 %**
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Nordic-Baltic 2025 — Quesito 5" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,object/projectile,object/ball"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Nordic-Baltic 2025 — Quesito 5" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,object/projectile,object/ball,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -466,24 +330,8 @@ The free fall acceleration is $g = 9.8\ \text{m s}^{-2}$.
 
 <div class="qlang-split" data-lang="it"></div>
 
-5. L'EPPU LEINONEN.
-i) (2 punti) Un drone parte dall'origine al
-riposare e accelerare orizzontalmente con un'accelerazione $g$ nella direzione $+x$. Simultaneamente, una palla viene lanciata dal punto con
-le coordinate $(x,y) = (-h, -h)$. Che cos'è
-velocità iniziale minima che la palla deve colpire
-Il drone? L'accelerazione di caduta libera $g$ è anti-
-parallelo all'asse $y$‐.
-ii) (4 punti) Si lancia una pietra dal punto $S$
-(visto nella figura seguente) con un'iniziativa
-velocità $v$. Un ragazzo al punto $B$ vuole colpire il
-la pietra in mezzo all'aria lanciando una palla contemporaneamente con il rilascio della pietra. Vuole
-utilizzare la velocità minima possibile $u$ che permetterà
-Permettere alla palla di colpire la pietra in mezzo all'aria.
-Dopo aver calcolato la traiettoria della pietra, determina la traiettoria ottimale per la palla
-e lo getta secondo il suo calcolo.
-Il punto di collisione $C$ è indicato nella figura. Utilizzando la scala fornita e necessaria
-le misure della figura, trovare le velocità iniziali $v$ della pietra e $u$ della palla.
-L'accelerazione della caduta libera è $g = 9.8\ \text{m s}^{-2}$.
+5. LANCIO (6 punti) — Eppu Leinonen.
+i) (2 punti) Un drone parte dall'origine da fermo e accelera orizzontalmente con un'accelerazione $g$ nella direzione $+x$. Simultaneamente, una palla viene lanciata dal punto di coordinate $(x,y) = (-h, -h)$. Qual è la velocità iniziale minima di cui la palla ha bisogno per colpire il drone? L'accelerazione di gravità $g$ è antiparallela all'asse $y$. ii) (4 punti) Una pietra viene lanciata dal punto $S$ (mostrato nella figura sottostante) con una velocità iniziale $v$. Un ragazzo, nel punto $B$, desidera colpire la pietra a mezz'aria lanciando una palla simultaneamente al lancio della pietra. Vuole utilizzare la velocità minima possibile $u$ che consenta comunque alla palla di colpire la pietra a mezz'aria. Dopo aver calcolato la traiettoria della pietra, determina la traiettoria ottimale della palla e la lancia secondo i suoi calcoli. Il punto di impatto $C$ è mostrato nella figura. Utilizzando la scala fornita e le misurazioni necessarie ricavate dalla figura, determina le velocità iniziali $v$ della pietra e $u$ della palla. L'accelerazione di gravità è $g = 9.8\ \text{m s}^{-2}$.
 
 (Figura: punti $S$, $C$, $B$; scala $10$ m.)
 
@@ -492,10 +340,11 @@ L'accelerazione della caduta libera è $g = 9.8\ \text{m s}^{-2}$.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Projectile (object)|Projectile]], [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1I-AiUSsO1fW0tJ5pkmSRP5QbFpcYj91J/view)
+**Risposta:** **i) v_min = 2√(gh) (accettata anche l'interpretazione con accelerazione (g, −g): v = √((1 + √2)gh)) · ii) v ≈ 12.3 m/s, u ≈ 10.9 m/s**
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Nordic-Baltic 2025 — Quesito 6" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,object/beam"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Nordic-Baltic 2025 — Quesito 6" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,object/beam,topic/fluid-mechanics,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -523,27 +372,19 @@ above water?
 
 <div class="qlang-split" data-lang="it"></div>
 
-6. PIRDS (4 punti)  Jaan Kalda.
-Un raggio omogeneo lungo e sottile con
-spessore uniforme e sezione quadrata
-galleggia orizzontalmente in acqua con la sua superficie superiore parallela alla superficie dell'acqua. Un uccello
-Il fascio di terra si atterrà su un'estremità del fascio e, di conseguenza, il fascio affonda in modo che il bordo del fascio di terra sia
-La faccia superiore sul lato dell'uccello è esattamente al
-Altizza pari alla superficie dell'acqua, mentre al
-l'altra estremità del fascio la faccia inferiore non
-alza sopra l'acqua. Qual è il massimo
-numero di tali uccelli che questo raggio può contenere
-sopra l'acqua?
+6. UCCELLI (4 punti) — Jaan Kalda.
+Una trave lunga e sottile, omogenea, di spessore uniforme e con sezione trasversale quadrata, galleggia orizzontalmente nell'acqua con la sua superficie superiore parallela alla superficie dell'acqua. Un uccello si posa su un'estremità della trave e, di conseguenza, la trave affonda in modo che il bordo della faccia superiore sul lato dell'uccello si trovi esattamente alla stessa altezza della superficie dell'acqua, mentre all'altra estremità della trave la faccia inferiore non emerge sopra l'acqua. Qual è il numero massimo di uccelli di questo tipo che questa trave può sostenere al di sopra dell'acqua?
 
 **Topic:** [[Fluid Mechanics]], [[Rigid Body Statics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Beam (object)|Beam]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1I-AiUSsO1fW0tJ5pkmSRP5QbFpcYj91J/view)
+**Risposta:** **4 uccelli**
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Nordic-Baltic 2025 — Quesito 7" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,object/rod"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="Nordic-Baltic 2025 — Quesito 7" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,object/rod,topic/magnetism,topic/rotational-dynamics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -579,35 +420,19 @@ possible value for $t$ and express the corresponding value of $v$ in terms of $m
 
 <div class="qlang-split" data-lang="it"></div>
 
-7. RED CARGED (6 punti)  Jaan Kalda.
-Una barra di massa $m$ porta una carica $q$; entrambe le
-la carica e la massa sono distribuite in modo omogeneo su tutta la sua lunghezza $l$. Il sistema
-è in un campo magnetico di forza omogeneo
-$B$, parallelo all'asse $z$- mentre l'asta è
-nel piano $x$–$y$-. Non si possono fare niente, tranne che...
-per la forza Lorentz. Una fine dell'asta è
-Verniciato in rosso, e l'altro blu.
-(i) (2 punti) Considerare il caso in cui l'asta
-ruota attorno al suo centro di massa. Che cosa ?
-deve essere la velocità angolare $\omega$ per la forza di tensione meccanica al centro dell'asta
-- Per essere zero?
-(ii) (4 punti) Considerate ora un caso in cui l'estremità blu dell'asta è inizialmente all'origine
-($x = y = 0$), e la parte rossa alla $x = l$. Il
-la velocità iniziale di fine blu è zero mentre il rosso
-la velocità della fine è $v$, parallela all'asse $y$. Si gira
-che dopo un certo tempo $t$, la fine rossa
-passa attraverso l'origine. Trova il più piccolo
-valore possibile per $t$ ed esprimere il valore corrispondente di $v$ in termini di $m$, $q$ e $l$.
+7. ASTA CARICA (6 punti) — Jaan Kalda.
+Un'asta di massa $m$ porta una carica $q$; sia la carica sia la massa sono distribuite omogeneamente su tutta la sua lunghezza $l$. Il sistema si trova in un campo magnetico omogeneo di intensità $B$, parallelo all'asse $z$, mentre l'asta giace nel piano $x$–$y$. Si trascurino tutte le forze tranne la forza di Lorentz. Un'estremità dell'asta è dipinta di rosso e l'altra di blu. i) (2 punti) Si consideri il caso in cui l'asta ruoti attorno al proprio centro di massa. Quale dovrebbe essere la velocità angolare $\omega$ affinché la forza di tensione meccanica al centro dell'asta sia nulla? ii) (4 punti) Si consideri ora il caso in cui inizialmente l'estremità blu dell'asta si trovi all'origine ($x = y = 0$) e l'estremità rossa si trovi in $x = l$. La velocità iniziale dell'estremità blu è nulla, mentre la velocità dell'estremità rossa è $v$, parallela all'asse $y$. Si scopre che, dopo un certo tempo $t$, l'estremità rossa passa per l'origine. Si determini il valore minimo possibile di $t$ e si esprima il corrispondente valore di $v$ in funzione di $m$, $q$ e $l$.
 
 **Topic:** [[Magnetism]], [[Rotational Dynamics]], [[Newtonian Mechanics]]
 **Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1I-AiUSsO1fW0tJ5pkmSRP5QbFpcYj91J/view)
+**Risposta:** **i) ω = qB/m · ii) t_min = 2πm/(qB) (un periodo di ciclotrone), v = qBl/(2m)**
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="Nordic-Baltic 2025 — Quesito 8" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,object/star"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="Nordic-Baltic 2025 — Quesito 8" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,object/star,topic/astrophysics,topic/gravitation,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -689,81 +514,23 @@ vi) (2 points) How long ago did the perturbation occur?
 
 <div class="qlang-split" data-lang="it"></div>
 
-8. FASE SPIRAL (9 punti)  Taavet Kalda.
-Qui studieremo il movimento della Via Lattea .
-stelle nel quartiere solare in direzione dell'asse $z$, i. e. perpendicolare a
-il piano galattico. Per i nostri scopi, noi
-può modellare il campo gravitazionale galattico come creato da una densità di massa continua $\rho$
-(che rappresenta le masse delle stelle, oscure)
-La materia, il gas, la polvere interstellare, ecc.) e supponiamo che questa massa costituisca uno specchio infinito.
-piastra simmetrica, i. e. $\rho \equiv \rho(z)$ e $\rho(z) = \rho(-z)$ è indipendente da $x$ e $y$. Durante il problema, potreste presumere che ciascuna delle due
-l'energia totale della stella viene conservata per tutto il periodo di tempo considerato. Gravitazione
-costante $G = 6.67 \times 10^{-11}\ \text{m}^3\text{kg}^{-1}\text{s}^{-2} = 4.30 \times 10^{-3}\ \text{pc}\ M_\odot^{-1}\ (\text{km/s})^2$.
-(i) (1 punto) Supponendo che la densità di massa
-è costante sullo spessore della piastra. i.e.
-$\rho(z) = \rho_0$, qual è l'accelerazione $a_z$ di un
-stella a una distanza $z$ dal piano medio?
-ii) (0,5 punti) Considerate una stella che inizia con
-velocità di zero a una distanza di $z = a$ dal
-- piano medio. Con quale periodo inizia ad oscillarsi intorno al piano medio?
-In realtà, la densità diminuisce con la crescita
-$|z|$. La misurazione della densità è stata una grande sfida a causa dei contributi dell'oscurità.
-e altre materie difficili da vedere. Ecco, noi.
-Considerare un metodo innovativo di fare
-it. Considerate le distribuzioni delle stelle in
-il nostro quartiere sul piano di fase $z$–$v_z$,
-dove ogni stella è un punto con coordinate
-$(v_z, z)$; $v_z$ indica il componente $z$ della stella
-velocità e $z$  la coordinata verticale. Inizialmente, questi punti erano distribuiti quasi omogenei, ma qualche tempo fa, la Galassia Lattea
-Way è stato disturbato esternamente, probabilmente da
-una galassia nana passante; questo ha mescolato il
-Le posizioni e le velocità delle stelle, creando un
-regione di sovra-densità a forma di barra. Quando si muove all'interno di tale regione a forma di barra da
-Il valore di energia totale per
-La massa delle stelle è aumentata in modo monotono. - Sono finita .
-Con il tempo, questa regione di sovra-densità ha iniziato a "svolgere", a causa dei periodi di oscillazione delle stelle.
-in piano verticale a seconda della loro ampiezza di oscillazione $z_m$, e si è evoluta in una spirale
-La foto che segue (Antoja et al. 2018, Natura
-561, 360). Un'osservazione che devi fare
-L'esplorazione di seguito è che l'ordine delle stelle
-Le energie lungo la spirale oggi rimangono
-lo stesso che era al momento della perturbazione.
-Il periodo di oscillazione delle stelle dipende da
-l'ampiezza $z_m$ perché la gravità
-potenziale (energia potenziale per massa)
-$\Phi(z)$ non è parabolico. In tal caso, il
-Il periodo può essere approssimativamente riscontrato sostituendo il reale $\Phi(z)$ con un $k z^2$ corrispondente $\Phi(z)$
-at $z = z_m$, i. e. con $k = \Phi(z_m)/z_m^2$.
+8. FASE SPIRALE (9 punti) — Taavet Kalda.
+Qui studieremo il moto delle stelle della Via Lattea nell'intorno solare in direzione dell'asse $z$, cioè perpendicolarmente al piano galattico. Ai nostri fini, possiamo modellizzare il campo gravitazionale galattico come generato da una densità di massa continua $\rho$ (che tiene conto delle masse delle stelle, della materia oscura, del gas, della polvere interstellare, ecc.), e supporre che questa massa formi una lastra infinita simmetrica speculare, cioè che $\rho \equiv \rho(z)$ e $\rho(z) = \rho(-z)$ siano indipendenti da $x$ e $y$. Nel corso dell'intero problema, si può supporre che l'energia totale di ciascuna stella sia conservata per tutto l'intervallo temporale considerato. Costante gravitazionale $G = 6.67 \times 10^{-11}\ \text{m}^3\text{kg}^{-1}\text{s}^{-2} = 4.30 \times 10^{-3}\ \text{pc}\ M_\odot^{-1}\ (\text{km/s})^2$. i) (1 punto) Supponendo che la densità di massa sia costante lungo lo spessore della lastra, cioè $\rho(z) = \rho_0$, qual è l'accelerazione $a_z$ di una stella a una distanza $z$ dal piano medio? ii) (0,5 punti) Si consideri una stella che parte con velocità nulla a una distanza di $z = a$ dal piano medio. Con quale periodo inizia a oscillare attorno al piano medio? In realtà, la densità diminuisce all'aumentare di $|z|$. Misurare la densità è stato un grande problema a causa dei contributi della materia oscura e di altra materia difficile da osservare. Qui consideriamo un metodo rivoluzionario per farlo. Si considerino le distribuzioni delle stelle nel nostro intorno sul piano di fase $z$–$v_z$, dove ciascuna stella è un punto con coordinate $(v_z, z)$; $v_z$ denota la componente $z$ della velocità della stella, e $z$ la coordinata verticale. Inizialmente, questi punti erano distribuiti in modo quasi omogeneo, ma qualche tempo fa la Via Lattea fu perturbata dall'esterno, probabilmente da una galassia nana di passaggio; ciò rimescolò le posizioni e le velocità delle stelle, creando una regione di sovradensità a forma di barra. Muovendosi all'interno di quella regione a forma di barra dal centro verso la periferia, l'energia totale per unità di massa delle stelle aumentava monotonicamente. Col tempo, questa regione di sovradensità iniziò a "avvolgersi", poiché i periodi di oscillazione delle stelle nel piano verticale dipendevano dalla loro ampiezza di oscillazione $z_m$, e evolse in una spirale raffigurata di seguito (Antoja et al. 2018, Nature 561, 360). Un'osservazione che occorre sfruttare di seguito è che l'ordinamento delle stelle in base alle energie lungo la spirale oggi è lo stesso che era al tempo della perturbazione. Il periodo di oscillazione delle stelle dipende dall'ampiezza $z_m$ perché il potenziale gravitazionale (l'energia potenziale per unità di massa) $\Phi(z)$ non è parabolico. In tal caso, il periodo può essere determinato approssimativamente sostituendo il vero $\Phi(z)$ con un $k z^2$ che corrisponda a $\Phi(z)$ in $z = z_m$, cioè con $k = \Phi(z_m)/z_m^2$.
 
-(Grafico: a livello orizzontale $z$ in kpc da $-1.5$ a $1.5$; a livello verticale $v_z$ in km/s da $-60$ a $60$.)
+(Grafico: asse orizzontale $z$ in kpc da $-1.5$ a $1.5$; asse verticale $v_z$ in km/s da $-60$ a $60$.)
 
-iii) (2,5 punti) Ai punti di intersezione di
-la spirale con $v_z = 0$, calcolare $\Phi(z)$ interpolatando i dati in modo lineare, se del caso;
-Il progetto di ricerca è stato sviluppato in modo da fornire un'esperienza di
-Guo et al. 2024, ApJ, 960, 133).
-iv) (1 punto) Supponendo che la densità di massa
-è quasi costante per $|z| \leq 0.3$ kpc, che è
-la densità di massa vicino a $z = 0$?
-v) (2 punti) La materia oscura è una forma "invisibile"
-di materia che interagisce solo con la gravità. In
-generale, si scopre che la materia oscura si forma
-aloni che si estendono significativamente più lontano di
-strutture di materia visibile. Supponendo che
-la densità della materia oscura non varia significativamente nel volume di interesse e che
-Comincia a dominare lontano dalla galassia
-piano, da circa $z = 0.7$ kpc, stimare la
-densità locale di materia oscura $\rho_\text{DM}$.
-vi) (2 punti) Da quanto tempo si è verificato il disturbo?
+iii) (2,5 punti) Nei punti di intersezione della spirale con $v_z = 0$, calcolare $\Phi(z)$ interpolando linearmente i dati ove opportuno; tracciare i risultati ottenuti (questo segue l'analisi di Guo et al. 2024, ApJ, 960, 133). iv) (1 punto) Supponendo che la densità di massa sia quasi costante per $|z| \leq 0.3$ kpc, qual è la densità di massa vicino a $z = 0$? v) (2 punti) La materia oscura è una forma di materia "invisibile" che interagisce solo gravitazionalmente. In generale, si osserva che la materia oscura forma halos che si estendono notevolmente oltre le strutture della materia visibile. Supponendo che la densità della materia oscura non vari in modo significativo all'interno del volume di interesse e che essa inizi a dominare a grande distanza dal piano galattico, a partire da circa $z = 0.7$ kpc, stimare la densità locale di materia oscura $\rho_\text{DM}$. vi) (2 punti) Quanto tempo fa si è verificata la perturbazione?
 
 **Topic:** [[Astrophysics]], [[Gravitation]], [[Oscillations & Waves]]
 **Metodi:** [[Gauss's Law (metodo)|Gauss's Law]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]]
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1I-AiUSsO1fW0tJ5pkmSRP5QbFpcYj91J/view)
+**Risposta:** **i) a_z = −4πGρ₀z · ii) T = √(π/(Gρ₀)) · iii) Φ(z): 0.27 kpc → 180, 0.39 → 330, 0.54 → 530, 0.72 → 800, 0.97 → 1200, 1.34 → 1800 km²/s² · iv) ρ₀ = Φ(z₁)/(2πGz₁²) ≈ 6.1 × 10⁻²¹ kg/m³ ≈ 0.090 M⊙/pc³ · v) ρ_DM ≈ 7.7 × 10⁻²² kg/m³ ≈ 0.011 M⊙/pc³, circa 13 % · vi) circa 620 Myr fa (1.9 × 10¹⁶ s)**
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="Nordic-Baltic 2025 — Quesito 9" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,object/resistor"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="Nordic-Baltic 2025 — Quesito 9" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,object/resistor,topic/thermodynamics,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -814,43 +581,12 @@ of silicon rubber pads (neglect their heat capacitance).
 
 <div class="qlang-split" data-lang="it"></div>
 
-9. HOT PLATE (12 punti)  Jaan Kalda.
-Strumenti: resistenza $R = 220$ $\Omega$
-montati in un angolo di una piastra di plastica in schiuma
-(la superficie superiore del resistore è dipinta in nero), un
-alimentazione (sulla alimentazione, letture diverse dalla tensione non sono affidabili!), due
-piastrelle di alluminio $40\ \text{mm} \times 40\ \text{mm}$ identiche
-che differiscono solo per il loro rivestimento: uno è lucidato, l'altro è nero anodizzato e può essere
-presunto corpo nero, 4 tappe di gomma di silicone di spessore $t = 0.8$ mm, una tazza di schiuma
-con acqua calda, pinzette, orologio fermo,
-termometro infrarosso (premere due volte il pulsante)
-e prendere una lettura), fogli di carta grafica
-e tessuti di carta per la pulizia. Si noti che
-per la radiazione termica, si può presumere che l'acqua sia anche un corpo nero.
-Non applicare tensioni superiori a $U = 15$ V alla resistenza, poiché ciò porterà a un
-Fusione della plastica schiuma! Ti prego, prendila.
-Coppe di schiuma con cura e non romperle
-(non ne avrai uno di riserva)!
-i) (3 punti) Determinare l'emissività
-(potenza di radiazione termica relativa a una
-corpo) della piastra di alluminio lucidata. - Insignia:
-I termometri infrarossi misurano la temperatura tramite potenza di radiazione termica (assumendo che
-è calibrato per oggetti con emissività del 100%);
-entro le pertinenti fasce di temperatura, questa
-la relazione può essere approssimata come lineare,
-ii) (3 punti) Determinare il coefficiente di trasferimento di calore tra la superficie superiore del nero
-piastra e aria di alluminio (i.e. e. il coefficiente
-di proporzionalità tra la dissipazione del calore
-potenza e la differenza di temperatura) che
-comprende sia il calore conduttivo che quello radiativo
-- Trasferimento.
-iii) (2 punti) Determinare la capacità termico di
-una piastra di metallo.
-iv) (4 punti) Determinare la conduttività termico
-di cuscinetti di gomma di silicio (non si deve considerare la loro capacità termico).
+9. PIASTRA CALDA (12 punti) — Jaan Kalda.
+Strumenti: un resistore con resistenza $R = 220$ $\Omega$ montato in un angolo di una lastra di plastica espansa (la superficie superiore del resistore è verniciata di nero), un alimentatore (sull'alimentatore, le letture diverse dalla tensione non sono affidabili!), due lastre di alluminio identiche $40\ \text{mm} \times 40\ \text{mm}$ che differiscono solo per il rivestimento: una è lucidata, l'altra è anodizzata di nero e si può considerare un corpo nero, 4 cuscinetti di gomma siliconica dello spessore di $t = 0.8$ mm, una tazza di schiuma con acqua calda, pinzette, un cronometro, un termometro a infrarossi (premere il pulsante due volte e prendere una lettura), fogli di carta millimetrata e fazzoletti di carta per pulire. Si noti che, per la radiazione termica, anche l'acqua può essere considerata un corpo nero. Non applicare al resistore tensioni superiori a $U = 15$ V, poiché ciò causerà la fusione della plastica espansa! Si prega di maneggiare con cura le tazze di schiuma e di non romperle (non ne riceverete una di ricambio)! i) (3 punti) Determinare l'emissività (potenza di radiazione termica rispetto a un corpo nero) della lastra di alluminio lucidata. Suggerimento: i termometri a infrarossi misurano la temperatura tramite la potenza di radiazione termica (si supponga che siano calibrati per oggetti con emissività del 100%); nell'ambito degli intervalli di temperatura rilevanti, questa relazione può essere approssimata come lineare. ii) (3 punti) Determinare il coefficiente di trasferimento di calore tra la superficie superiore della lastra di alluminio nera e l'aria (ossia il coefficiente di proporzionalità tra la potenza di dissipazione del calore e la differenza di temperatura), includendo sia il trasferimento di calore per conduzione sia quello per radiazione. iii) (2 punti) Determinare la capacità termica di una lastra metallica. iv) (4 punti) Determinare la conduttanza termica dei cuscinetti di gomma siliconica (si trascuri la loro capacità termica).
 
 **Topic:** [[Thermodynamics]], [[Circuits]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1I-AiUSsO1fW0tJ5pkmSRP5QbFpcYj91J/view)
+**Risposta:** **valori della soluzione ufficiale (sperimentale): i) ε ≈ 0.06 ± 0.01 · ii) H ≈ 37.8 mW/K (h ≈ 23.6 W m⁻² K⁻¹) · iii) C ≈ 16.5 J/K · iv) κ ≈ 0.066 W m⁻¹ K⁻¹**

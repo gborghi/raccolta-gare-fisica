@@ -10,6 +10,11 @@ pdf: gare di altri paesi/Spagna/Samanca-locali/2019 solucioness_2019.pdf
 cluster: Gravitazione e Astrofisica
 n_problemi: '3'
 tags:
+  - topic/gravitation
+  - topic/newtonian-mechanics
+  - topic/conservation-of-momentum
+  - topic/conservation-of-energy
+  - topic/oscillations-e-waves
   - kg/prova
   - anno/2019
   - paese/Spagna

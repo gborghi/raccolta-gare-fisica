@@ -9,7 +9,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2006 · Fase 3 · 2ª serie · Sperimentale — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,object/lever"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2006 · Fase 3 · 2ª serie · Sperimentale — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,object/lever,topic/rigid-body-statics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -176,53 +176,53 @@ Antes de montar, marque no travessão (a lápis) pontos a $5\ \text{cm}$, $10\ \
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Esperimento: Condizioni di equilibrio**
+**Esperimento: Condizioni di Equilibrio**
 
 ### Introduzione
 
-Immaginate un'albero in cui due bambini giocano, uno da ogni lato. Anche con masse (e quindi pesi) diverse, possono, se vogliono, mantenere la gangora a riposo orizzontale. Per questo è necessario posizionarli adeguatamente rispetto all'asse di rotazione della gangora. Questa è un'applicazione pratica delle condizioni di equilibrio del corpo rigido: per mantenere un corpo in equilibrio, il risultato delle forze che agiscono su di esso deve essere nullo e il risultato dei momenti statici ai quali è sottoposto deve anche essere nullo.
+Immagina un'altalena su cui stanno giocando due bambini, uno su ciascun lato. Anche con masse (e di conseguenza pesi) diverse, se vogliono riescono a mantenere l'altalena in equilibrio orizzontale e ferma. Per farlo, devono posizionarsi adeguatamente rispetto all'asse di rotazione dell'altalena. Questa è un'applicazione pratica delle condizioni di equilibrio del corpo rigido: affinché un corpo rimanga in equilibrio, la risultante delle forze che agiscono su di esso deve essere nulla e anche la risultante dei momenti statici a cui il corpo è sottoposto deve essere nulla.
 
-Lo stato di movimento di traslazione o di riposo di una particella cambia quando la forza che agisce su di essa è diversa da zero. A sua volta, lo stato di movimento di rotazione o di riposo di un corpo rigido cambia quando il risultato dei momenti statici delle forze che agiscono su di esso è diverso da zero. L'agente di questo cambiamento di rotazione è il momento statico di una forza  grandezza fisica associata alle modifiche delle caratteristiche del movimento di rotazione che questa forza è in grado di provocare in un corpo.
+Lo stato di moto traslatorio o di quiete di una particella cambia quando la risultante delle forze che agiscono su di essa è diversa da zero. A sua volta, lo stato di moto rotatorio o di quiete di un corpo rigido cambia quando la risultante dei momenti statici delle forze che agiscono su di esso è diversa da zero. L'agente di questa variazione della rotazione è il momento statico di una forza: una grandezza fisica associata alle modificazioni delle caratteristiche del moto rotatorio che tale forza è in grado di provocare in un corpo.
 
-Il momento risultante è ottenuto dalla somma di tutti i momenti  anti-orari (considerati positivi) e orari (considerati negativi)  ai quali il corpo è sottoposto. Quando il momento risultante è nullo, il corpo rimane in equilibrio di rotazione. Se il risultato delle forze attive è anche zero, il corpo sarà in equilibrio di traduzione.
+Il momento risultante si ottiene sommando tutti i momenti — antiorari (considerati positivi) e orari (considerati negativi) — a cui il corpo è sottoposto. Quando il momento risultante è nullo, il corpo è in equilibrio rotazionale. Se anche la risultante delle forze agenti è nulla, il corpo sarà in equilibrio traslazionale.
 
 ### Obiettivi
 
-- **I**  Verificare le condizioni di equilibrio di un corpo rigido.
-- **II**  Determinare il peso di una barra (traversazione).
+- **I** — Verificare le condizioni di equilibrio di un corpo rigido.
+- **II** — Determinare il peso di una barra (traversa).
 
-# # # Materiale #
+### Materiale
 
 - 2 basi (1)
-- 2 stelle (2)
-- 2 porci borboleta (3)
-- 2 colpi (4)
-- 1 appenditore (5)
-- 1 passaggio (6)
+- 2 aste (2)
+- 2 dadi a farfalla (3)
+- 2 artigli (4)
+- 1 pendurador (5)
+- 1 travessão (6)
 - 3 ganci di peso $0{,}04\ \text{N}$ ciascuno (7)
-- 10 ruole metalliche (8)
-- 1 riga millimetrica di $30\ \text{cm}$ (9)
+- 10 rondelle metalliche (8)
+- 1 riga millimetrata di $30\ \text{cm}$ (9)
 - 1 dinamometro di $1\ \text{N}$ (10)
 
-# # # Montaggio #
+### Montaggio
 
-Mettete due set di base-fast-fist. Prendi le bacche alle basi con le porche motone e prendi le clavi sulla parte superiore delle bacche.
+Montare due assiemi base-asta-garra. Fissare le aste alle basi con le dadi a farfalla e fissare le garrre alla parte superiore delle aste.
 
-**Calibrazione del dinamometro:** Pender la dinamometro alla gratta con la scala a vista. Aggiusta il "zero" del dinamometro con il forfait di regolazione con l'istrumento in verticale  il tracciato di zero deve coincidere con l'inizio del tubo metallico. La scala va fino a circa $1\ \text{N}$, con divisioni di $0{,}01\ \text{N}$.
+**Taratura del dinamometro:** Appendere il dinamometro alla morsa con la scala all'altezza degli occhi. Regolare lo "zero" del dinamometro tramite la vite di regolazione con l'istrumento in posizione verticale: la tacca zero deve coincidere con l'inizio del tubo metallico. La scala arriva fino a circa $1\ \text{N}$, con divisioni di $0{,}01\ \text{N}$.
 
-**Convenzione:** Guardando l'assemblaggio davanti, si chiama **lato 1** quello che è a sinistra e **lato 2** quello che è a destra della stanga centrale.
+**Convenzione:** Guardando l'assemblaggio di fronte, si denomina **lato 1** quello che si trova a sinistra e **lato 2** quello che si trova a destra dell'asta centrale.
 
 ---
 
-### Procedura sperimentale I  Determinazione dei pesi delle ruole
+### Procedimento Sperimentale I — Determinazione dei pesi delle rondelle
 
-1. Usa un set di base-fasti-fasti. Inserisci l'anello superiore del dinamometro nella gratta.
-2. Identificare ciascuna delle rubriche scrivendo con una matita $A_1,\, A_2,\, \ldots,\, A_{10}$.
-3. Sospendere ogni rotella con il dinamometro e registrare i loro pesi in **Table 1**.
+1. Utilizzare un insieme base-asta-morsa. Incastrare l'anello superiore del dinamometro nella morsa.
+2. Identifichi ciascuna delle rondelle scrivendo, con la matita, $A_1,\, A_2,\, \ldots,\, A_{10}$.
+3. Sospenda ogni rondella con il dinamometro e registri i rispettivi pesi nella **Tabella 1**.
 
-**Table 1**
+**Tabella 1**
 
-# La strada # Il peso # La strada # Il peso #
+| Rondella   | Peso (N) | Rondella    | Peso (N) |
 |-----------|----------|------------|----------|
 | $A_1$     |          | $A_6$      |          |
 | $A_2$     |          | $A_7$      |          |
@@ -230,103 +230,100 @@ Mettete due set di base-fast-fist. Prendi le bacche alle basi con le porche moto
 | $A_4$     |          | $A_9$      |          |
 | $A_5$     |          | $A_{10}$   |          |
 
-> Responda, no Caderno de Resoluções, a **Questão 1**.
+> Risponda, nel Quaderno delle Soluzioni, alla **Domanda 1**.
 
 ---
 
-### Procedura sperimentale II  Equilibrio di momenti statici
+### Procedimento sperimentale II — Equilibrio dei momenti statici
 
-1. Togli il dinamometro. Mettete il pendolo sulla ciglia e sospendete il passaggio attraverso il foro centrale ****.
-2. Metti due ganci sulla traversata, uno sul lato 1 e l'altro sul lato 2.
-3. Appendi **due ruole** sul gancio del lato 1 e **tre ruole** sul gancio del lato 2. Nota i codici in tabella 2.
-4. Svolgere gli anelli fino a che la traversata sia in equilibrio orizzontale.
-5. Con la regola, misurare (in millimetro) le distanze $d_1$ (manche lato 1 del foro centrale) e $d_2$ (manche lato 2 del foro centrale). Registra in metri nella tabella 2.
-6. Altere le quantità di ruole come indicato e ripetere i passi 4 e 5.
+1. Rimuovere il dinamometro. Sulla morsa, posizionare il sospensore e appendere la trave trasversale tramite il **foro centrale**.
+2. Posiziona due ganci sull'asta trasversale, uno sul lato 1 e l'altro sul lato 2.
+3. Appendere **due rondelle** al gancio del lato 1 e **tre rondelle** al gancio del lato 2. Annotare i codici nella Tabella 2.
+4. Sposta i ganci finché la trave non raggiunge l'equilibrio orizzontale.
+5. Con il righello, misura (al millimetro) le distanze $d_1$ (gancio lato 1 al foro centrale) e $d_2$ (gancio lato 2 al foro centrale). Registra i valori in metri nella Tabella 2.
+6. Modificare le quantità di rondelle come indicato e ripetere i passaggi 4 e 5.
 
-**Table 2**
+**Tabella 2**
 
-| Sequência | $n_1$ (lado 1) | Códigos lado 1 | $d_1\ (\text{m})$ | $n_2$ (lado 2) | Códigos lado 2 | $d_2\ (\text{m})$ |
+| Sequenza | $n_1$ (lato 1) | Codici lato 1 | $d_1\ (\text{m})$ | $n_2$ (lato 2) | Codici lato 2 | $d_2\ (\text{m})$ |
 |-----------|----------------|----------------|-------------------|----------------|----------------|-------------------|
 | 1         | 2              |                |                   | 3              |                |                   |
 | 2         | 1              |                |                   | 4              |                |                   |
 
-> Responda, no Caderno de Resoluções, a **Questão 2**.
+> Risponda, nel Quaderno delle Soluzioni, alla **Domanda 2**.
 
 ---
 
-### Procedura sperimentale III  Determinazione del peso del passaggio
+### Procedimento Sperimentale III — Determinazione del peso della trave trasversale
 
-> **Definizioni:**
-> $$\text{Diferença} = \lvert \text{valor de referência} - \text{valor obtido} \rvert$$
-> $$\text{Diferença relativa} = \frac{\text{Diferença}}{\text{valor de referência}}$$
-> $$\text{Diferença relativa percentual} = \text{Diferença relativa} \times 100\%$$
+> **Definizioni:** > $$\text{Diferença} = \lvert \text{valor de referência} - \text{valor obtido} \rvert$$ > $$\text{Diferença relativa} = \frac{\text{Diferença}}{\text{valor de referência}}$$ > $$\text{Diferença relativa percentual} = \text{Diferença relativa} \times 100\%$$
 
-1. Togli le ruole e gli anelli del passaggio. Sospende il passaggio attraverso il foro **situato a destra del foro centrale**. Metti un gancio sul lato due.
-2. Appendi **due righe** sul gancio e lascia il passaggio in equilibrio orizzontale.
-3. Misura la distanza $d_2$ dal gancio all'asse di rotazione e registra nella Tabella 3.
-4. Ripeti con **tre righe** e poi con **quattro righe**.
+1. Rimuovere le rondelle e i ganci dalla trave trasversale. Sospendere la trave trasversale tramite il **foro situato a destra del foro centrale**. Inserire un gancio sul lato 2.
+2. Appendi **due rondelle** all'uncino e lascia la barra trasversale in equilibrio orizzontale.
+3. Misura la distanza $d_2$ dal gancio all'asse di rotazione e registrala nella Tabella 3.
+4. Ripeta con **tre rondelle** e poi con **quattro rondelle**.
 
-**Table 3**
+**Tabella 3**
 
- Sequenza  Qtd. arruelas | Códigos | $P_2\ (\text{N})$ | $d_2\ (\text{m})$ |
+| Sequenza | Qtd. rondelle | Codici | $P_2\ (\text{N})$ | $d_2\ (\text{m})$ |
 |-----------|---------------|---------|-------------------|-------------------|
 | 1         | 2             |         |                   |                   |
 | 2         | 3             |         |                   |                   |
 | 3         | 4             |         |                   |                   |
 
-5. Togli il gancio e le ruole e pesate il passo con il dinamometro. Indicare il valore ottenuto $T_\text{DIN}$:
+5. Rimuovere il gancio e le rondelle e pesare la trave trasversale con il dinamometro. Denominare il valore ottenuto $T_\text{DIN}$:
 
 $$T_\text{DIN} = \underline{\hspace{2.5cm}}\ \text{N}$$
 
-> Responda, no Caderno de Resoluções, a **Questão 3**.
+> Risponda, nel Quaderno delle Soluzioni, alla **Domanda 3**.
 
 ---
 
-### Procedura sperimentale IV  Verificazione della condizione di equilibrio della traduzione
+### Procedimento Sperimentale IV — Verifica della condizione di equilibrio traslatorio
 
-*(Usa dois conjuntos base-haste-garra. O gancho preso à haste fica no **lado 1**; o gancho preso ao dinamômetro fica no **lado 2**.)*
+*(Utilizzare due set base-asta-gancio. Il gancio fissato all'asta si trova sul **lato 1**; il gancio fissato al dinamometro si trova sul **lato 2**.)*
 
-Prima di montare, segna sullo striscio (la matita) i punti $5\ \text{cm}$, $10\ \text{cm}$ e $15\ \text{cm}$ del foro centrale su entrambi i lati.
+Prima di montare, segni sul traverso (a matita) i punti a $5\ \text{cm}$, $10\ \text{cm}$ e $15\ \text{cm}$ del foro centrale, su entrambi i lati.
 
-1. Incolla l'anello superiore del dinamometro nella gratta di uno degli assi.
-2. Mettete un gancio in fondo al dinamometro per sospendere il passaggio.
-3. Mettete anche un gancio nella gara mobile dell'altro gruppo.
-4. Suspendete la traversata per i due ganci.
-5. Posizionare (e mantenere) il gancio dal lato **1** al $d_1 = 5\ \text{cm}$ del foro centrale.
-6. Posicione o gancho do **lado 2** (ligado ao dinamômetro) a $d_2 = 5\ \text{cm}$; ajuste as garras até o travessão ficar horizontal e registre $F_\text{DIN}$ na Tabela 4.
-7. Ripeti con $d_2 = 10\ \text{cm}$ e $d_2 = 15\ \text{cm}$.
+1. Incastrare l'anello superiore del dinamometro nella morsa di uno dei gruppi.
+2. Nella parte inferiore del dinamometro, montare un gancio per sospendere la trave trasversale.
+3. Sull'artiglio mobile dell'altro insieme, monta anch'esso un gancio.
+4. Sospenda la sospensione o il trattino tramite i due ganci.
+5. Posizioni (e mantieni) il gancio del **lato 1** a $d_1 = 5\ \text{cm}$ dal foro centrale.
+6. Posiziona la pinza del **lato 2** (collegata al dinamometro) a $d_2 = 5\ \text{cm}$; regola le ganasce finché la barra trasversale non risulta orizzontale e registra $F_\text{DIN}$ nella Tabella 4.
+7. Ripeta con $d_2 = 10\ \text{cm}$ e $d_2 = 15\ \text{cm}$.
 
-**Table 4**
+**Tabella 4**
 
-| Sequência | $d_1\ (\text{m})$ | $d_2\ (\text{m})$ | $F_\text{DIN}\ (\text{N})$ |
+| Sequenza | $d_1\ (\text{m})$ | $d_2\ (\text{m})$ | $F_\text{DIN}\ (\text{N})$ |
 |-----------|-------------------|-------------------|---------------------------|
 | 1         | 0,050             | 0,050             |                           |
 | 2         | 0,050             | 0,100             |                           |
 | 3         | 0,050             | 0,150             |                           |
 
-> Responda, no Caderno de Resoluções, a **Questão 4**.
+> Risponda, nel Quaderno delle Soluzioni, alla **Domanda 4**.
 
 ---
 
-### Procedura sperimentale V  Verificazione della condizione di equilibrio di rotazione
+### Procedimento Sperimentale V — Verifica della condizione di equilibrio di rotazione
 
-*(Sema montaggio della procedura IV  due set di base-fasti-garra.) *
+*(Stessa configurazione della Procedura IV — due assiemi base-asta-morsetto.)*
 
-1. Posizionare (e mantenere) gli anelli dei lati 1 e 2 al $10\ \text{cm}$ del foro centrale.
-2. Aggiusta le maniche fino a che la traversata non sia in equilibrio orizzontale. Registra $F_\text{DIN}$ in tabella 5 (sequenza 1,0 rubriche).
-3. Mettete un terzo gancio $d_A = 5\ \text{cm}$ a sinistra del gancio collegato al dinamometro. In questo nuovo gancio appendere le rubelle $A_1$ e $A_2$. (*Nota: nella tabella 5 la sequenza 2 indica 3 rubriche  verificare con il Calcolo delle Risoluzioni.*)
-4. Aggiusta le maniche per un nuovo equilibrio orizzontale. Registra $F_\text{DIN}$ (sequenza 2).
-5. Aggiungi le rubriche $A_3$ e $A_4$ allo stesso gancio e ripeti l'aggiustamento. Registra $F_\text{DIN}$ (sequenza 3).
+1. Posizioni (e mantieni) i ganci dei lati 1 e 2 a $10\ \text{cm}$ dal foro centrale.
+2. Regoli le ganasce finché la trave non raggiunge l'equilibrio orizzontale. Registri $F_\text{DIN}$ nella Tabella 5 (sequenza 1, 0 rondelle).
+3. Posizionare un terzo gancio a $d_A = 5\ \text{cm}$ a sinistra del gancio collegato al dinamometro. A questo nuovo gancio, appendere le rondelle $A_1$ e $A_2$. (*Nota: nella Tabella 5, la sequenza 2 indica 3 rondelle — verificare con il Quaderno delle Soluzioni.*)
+4. Regoli le ganasce per il nuovo equilibrio orizzontale. Registri $F_\text{DIN}$ (sequenza 2).
+5. Aggiunga le rondelle $A_3$ e $A_4$ allo stesso gancio e ripeta la regolazione. Registri $F_\text{DIN}$ (sequenza 3).
 
-**Table 5**
+**Tabella 5**
 
- Sequenza  Qtd. arruelas no gancho central | $F_\text{DIN}\ (\text{N})$ |
-|-----------|---------------------------------|---------------------------|
-| 1         | 0                               |                           |
-| 2         | 3                               |                           |
-| 3         | 6                               |                           |
+| Sequenza | Quantità di rondelle sull'uncino centrale | $F_\text{DIN}\ (\text{N})$ |
+|-----------|-------------------------------------------|---------------------------|
+| 1         | 0                                         |                           |
+| 2         | 3                                         |                           |
+| 3         | 6                                         |                           |
 
-> Responda, no Caderno de Resoluções, a **Questão 5**.
+> Risponda, nel Quaderno delle Soluzioni, alla **Domanda 5**.
 
 **Topic:** [[Rigid Body Statics]], [[Newtonian Mechanics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -490,4 +487,3 @@ Before assembly, mark points a $5\ \text{cm}$, $10\ \text{cm}$, and $15\ \text{c
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Error Propagation (competenza)|Error Propagation]]
 **Objects:** [[Lever (object)|Lever]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1ETuFqpbkllPgIOKf1fVYjniqOsU1oc6P/view)
-

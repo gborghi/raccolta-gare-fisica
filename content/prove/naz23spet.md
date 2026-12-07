@@ -145,123 +145,100 @@ utilizzato.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Q.1
-[40 p.]
-By acting on the power meter it measures the current intensity i and voltage V of the LED heads and
-the corresponding R-resistance value of the photoresistors (after screening). Effects
-an appropriate number of measurements for values of such as 10 mA < i < 100 mA. Express the intensity of
-current in mA; voltage in V and resistance in kΩ. Table showing the measures obtained and description
-the manner in which you decided to set the step of the measures.
-To define, in terms of resistance R, a magnitude $\Phi$ which is a good indicator of the light power
-The LEDs are two things. The first is that the light is evenly distributed within the
-The light cone that comes out of the LED and therefore its intensity decreases with the inverse of the square of the distance
-From the top: h indicating the height of the light cone at the point where the LLDR is located, it follows that $\Phi \propto1/h2$. La
-The second is that, limited to the range of R values achieved in Q1, the relationship between the two quantities is
-is of reverse proportionality: $\Phi \propto1/R$. If both hypotheses are valid then it must be
-1/R = k/h2
-(1)
-The validity of (1) must be verified! If the test results are positive, $\Phi$ = 1/R can be defined as an indicator.
-the power of the light emitted by the LED.
-The geometrical characteristics of the cone of light emitted by the LED are determined by the optical properties
-the parts which constitute the device and, consequently, the position of the cone top does not coincide
-necessarily with a point that belongs to the LED. Therefore, the h height of the light cone that involves the LDR does not
-can be measured directly. The distance d between the two rubber bearings can be easily measured.
-on which LEDs and LDRs are mounted (see Fig.6). The ratio of the height h of the light cone to the distance d is
-h = d + D, whereas D is a distance that depends on the LED's optics and the working conditions of the photoresistors
-used.
+Q.1 [40 pts] By adjusting the potentiometer, take measurements of the current i and the voltage V across the LED, as well as the corresponding value of the photoresistor resistance R (after using shielding). Take a suitable number of measurements for values of i such that 10 mA < i < 100 mA. Express the current in mA, the voltage in V, and the resistance in kΩ. Tabulate the measurements obtained and describe how you decided to set the measurement step. To define, in terms of the resistance R, a quantity $\Phi$ that is a good indicator of the power of the light emitted by the LED, two hypotheses are put forward. The first is that the light is uniformly distributed within the light cone emerging from the LED and that, therefore, its intensity decreases with the inverse square of the distance from the vertex: if h denotes the height of the light cone at the point where the LDR is located, then it follows that $\Phi \propto1/h2$. The second is that, within the range of R values achieved in Q1, the relationship between the two quantities is an inverse proportion: $\Phi \propto1/R$. If both hypotheses are valid, then 1/R = k/h2 (1) must hold. The validity of (1) must be verified! If the verification yields a positive result, then $\Phi$ = 1/R can be defined as an indicator of the power of the light radiated by the LED. The geometric characteristics of the light cone emitted by the LED are determined by the optical properties of the parts that make up the device and, consequently, the position of the vertex of the cone does not necessarily coincide with a point belonging to the LED. Therefore, the height h of the light cone that falls on the LDR cannot be measured directly. However, the distance d between the two rubber supports on which the LED and the LDR are mounted can be measured easily (see Fig. 6). The relationship between the height h of the light cone and the distance d is h = d + D, where D is a distance that depends on the optics of the LED and on the operating conditions of the photoresistor used.
 
 <!--fig:start-->
-The following table shows the results of the calculations:
+**p.3** — Fig.1a Actual LED with electrodes
 ![[_attachments/Naz23SpeT/Naz23SpeT_p3_f1.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-The LED shall be designed to be capable of operating at a temperature of at least 30 °C.
+**p.3** — Fig.1b: electrical symbol of the LED
 ![[_attachments/Naz23SpeT/Naz23SpeT_p3_f2.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-The following table shows the characteristics of the LED:
+**p.3** — Fig.1c LED characteristic curve
 ![[_attachments/Naz23SpeT/Naz23SpeT_p3_f3.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-The manufacturer shall ensure that the manufacturer is able to provide the necessary information to the manufacturer.
+**p.3** — Fig.2a actual LDR photoresistor
 ![[_attachments/Naz23SpeT/Naz23SpeT_p3_f4.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-The following table shows the number of units of the LDR:
+**p.3** — Fig.2b: electrical symbol of the LDR
 ![[_attachments/Naz23SpeT/Naz23SpeT_p3_f5.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-The value of the underlying assets shall be calculated on the basis of the following data:
+**p.4** — Fig.3a actual potentiometer
 ![[_attachments/Naz23SpeT/Naz23SpeT_p4_f6.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-The following table shows the results of the calculations:
+**p.4** — Fig.3b potentiometer cursor rotation
 ![[_attachments/Naz23SpeT/Naz23SpeT_p4_f7.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-The following table shows the results of the calculations:
+**p.4** — Fig.3c voltage divider schematic
 ![[_attachments/Naz23SpeT/Naz23SpeT_p4_f8.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-The following table shows the results of the tests:
+**p.4** — Fig.3d diagram of resistances RAC RBC
 ![[_attachments/Naz23SpeT/Naz23SpeT_p4_f9.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-The following table shows the total number of banana spikes in the Union:
+**p.4** — Fig.4a banana plug connection
 ![[_attachments/Naz23SpeT/Naz23SpeT_p4_f10.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-The following table shows the results of the analysis of the results of the studies:
+**p.4** — Fig.4b banana plug connection
 ![[_attachments/Naz23SpeT/Naz23SpeT_p4_f11.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-The following table shows the results of the analysis of the results of the studies:
+**p.4** — Fig.4c banana plug connection
 ![[_attachments/Naz23SpeT/Naz23SpeT_p4_f12.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-The following table shows the results of the tests:
+**p.5** — Fig.5a LED assembly on rubber
 ![[_attachments/Naz23SpeT/Naz23SpeT_p5_f13.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-The following conditions shall apply:
+**p.5** — Fig.5b: LDR mounting on rubber
 ![[_attachments/Naz23SpeT/Naz23SpeT_p5_f14.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-The following table shows the total number of units of the manufacturer's manufacturer's product:
+**p.6** — Fig.7 complete working circuit
 ![[_attachments/Naz23SpeT/Naz23SpeT_p6_f16.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-The following table shows the number of cases of the case:
+**p.6** — Fig.8a strip of cardboard with folds
 ![[_attachments/Naz23SpeT/Naz23SpeT_p6_f17.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.6**  Fig.8b carton strip with folds
+**p.6** — Fig.8b cardboard strip with folds
 ![[_attachments/Naz23SpeT/Naz23SpeT_p6_f18.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-The following table shows the number of units in the vehicle:
+**p.6** — Fig.8c shielding mounted on the bench
 ![[_attachments/Naz23SpeT/Naz23SpeT_p6_f19.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-The manufacturer shall ensure that the manufacturer is able to provide the manufacturer with the necessary information and that the manufacturer is able to provide the manufacturer with the necessary information and that the manufacturer is able to provide the manufacturer with the necessary information and that the manufacturer is able to provide the manufacturer with the necessary information and that the manufacturer is able to provide the manufacturer with the necessary information and that the manufacturer is able to provide the necessary information and that the manufacturer is able to provide the necessary information and that the manufacturer is able to provide the necessary information and that the manufacturer is able to provide the necessary information.
+**p.6** — Fig.8d shielding mounted on the bench
 ![[_attachments/Naz23SpeT/Naz23SpeT_p6_f20.png]]
 <!--fig:end-->
 
@@ -302,15 +279,10 @@ e dichiara i valori ottenuti di D e k.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Q.2
-[72 p.]
-Describe and design a protocol to verify the validity of (1) and measure the distance D and
-the constant k. Declare the value of the electric current used to carry out the measurements. The reasons for this
-The choice. The construction of a graph is expressly required. Table showing the measures taken
-and declares the values of D and k.
+Q.2 [72 pts] Design and describe a protocol suitable for verifying the validity of (1) and for measuring the distance D and the constant k. State the value of the electric current i used to carry out the measurements. Justify the choice. The construction of a graph is expressly required. Tabulate the measurements carried out and state the values obtained for D and k.
 
 <!--fig:start-->
-The following table shows the results of the tests:
+**p.5** — Fig.6 optical bench with distance d
 ![[_attachments/Naz23SpeT/Naz23SpeT_p5_f15.png]]
 <!--fig:end-->
 
@@ -390,13 +362,7 @@ Gara Nazionale – 13 Aprile 2023 Prova Sperimentale
 
 <div class="qlang-split" data-lang="en"></div>
 
-Q.4
-[12 p.]
-For each value of P previously calculated, calculate the corresponding $\rho$ ratio. Reporting
-The results are completed by completing the table constructed in Q3. Finally, build the graph $\rho$ = f(P).
- Page 7 of 8 
-The European Commission has also adopted a number of measures to combat the spread of the virus.
-National competition  13 April 2023 Experimental Test
+Q.4 [12 pts] For each value of P calculated earlier, calculate the corresponding value of the ratio $\rho$. Report the results by completing the table constructed in Q3. Finally, construct the graph $\rho$ = f(P). — Page 7 of 8 — AIF – Physics Championships 2023 National Competition – 13 April 2023 Experimental Test
 
 **Topic:** [[Circuits]], [[Geometric Optics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -429,11 +395,7 @@ ritieni che sia verificato e calcola le costanti a e b.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Q.5
-[34 p.]
-Build a graph to see if the empirical equation $\Phi$ = (aP)/(P 3/2 + b) agrees with the
-The following points shall be added: Declares the extremes of the P-value range for which the agreement
-consider that it is verified and calculate constants a and b.
+Q.5 [34 pts] Construct a graph to verify whether the empirical equation $\Phi$ = (aP)/(P^(3/2) + b) agrees with the experimental points. State the limits of the interval of power values P for which you consider the agreement to be verified, and calculate the constants a and b.
 
 **Topic:** [[Circuits]], [[Geometric Optics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Curve Fitting (metodo)|Curve Fitting]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -470,15 +432,7 @@ condizioni: citare la fonte; non usare il materiale, nemmeno parzialmente, per f
 
 <div class="qlang-split" data-lang="en"></div>
 
-Q.6
-[12 p.]
-Using the empirical equation introduced in Q5, calculates the value of the power P for which $\Phi$ assumes
-The maximum value.
-Material prepared by the Group
-Good note .
-You can use, reproduce, distribute, communicate this material to the public to the following two
-Conditions: citing the source; not using the material, even partially, for commercial purposes.
- Page 8 of 8 
+Q.6 [12 pts] Using the empirical equation introduced in Q5, calculate the value of the power P for which $\Phi$ attains its maximum value. Material prepared by the Group NOTA BENE This material may be used, reproduced, distributed, and communicated to the public under the following two conditions: cite the source; do not use the material, even partially, for commercial purposes. — Page 8 of 8 —
 
 **Topic:** [[Circuits]], [[Geometric Optics]]
 **Metodi:** [[Calculus-Integration (metodo)|Calculus-Integration]], [[Physical Modeling (metodo)|Physical Modeling]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]

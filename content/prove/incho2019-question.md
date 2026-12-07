@@ -10,6 +10,11 @@ pdf: gare di altri paesi/India/chimica/INChO2019-Question.pdf
 cluster: Termodinamica
 n_problemi: '5'
 tags:
+  - topic/conservation-of-energy
+  - topic/thermodynamics
+  - topic/electrostatics
+  - topic/nuclear-e-particle-physics
+  - topic/magnetism
   - kg/prova
   - anno/2019
   - paese/India

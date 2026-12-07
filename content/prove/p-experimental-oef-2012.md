@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2012 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,object/photon,object/battery"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2012 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,object/photon,object/battery,topic/modern-quantum-physics,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -87,59 +87,49 @@ Restableciendo cada vez el potenciómetro a su posición inicial, repita la medi
 
 **Prova sperimentale. Costante di Planck e comportamento di un LED**
 
-**Objective.** Si costruirà un circuito elettrico per alimentare LED di diversi colori e ottenere un valore approssimativo della costante di Planck. Inoltre, per uno di questi LED, si determinerà il valore di una caratteristica costante chiamata fattore di idealità.
+**Obiettivo.** Si costruirà un circuito elettrico per alimentare LED di colori diversi e ottenere un valore approssimativo della costante di Planck. Inoltre, per uno di questi LED, si determinerà il valore di una costante caratteristica chiamata fattore di idealità.
 
-**Materiali.**
-- Cinque LED di diversi colori.
-- Pietra a 9 V.
-- Potenziometro e resistenza di protezione.
-- Due pollimetri con sonde e quattro pinze (coccodrilli).
-- Regola di connessione.
-- Scratch.
+**Materiali.** - Cinque LED di colori diversi. - Pila da 9 V. - Potenziometro e resistenza di protezione. - Due multimetri con sonde e quattro pinze a coccodrillo. - Morsettiera. - Cacciavite.
 
-**Modello teorico.** Un LED (Light-Emitting Diode) è un dispositivo optoelettronica che emette luce quando un corrente elettrica $I$ circola attraverso di esso. Per circolare questo flusso è necessario che la differenza di potenziale tra i suoi terminali, $V$, sia superiore a un certo valore limite, $V_0$.
+**Modello teorico.** Un LED (Light-Emitting Diode) è un dispositivo optoelettronico che emette luce quando attraverso di esso circola una corrente elettrica $I$. Affinché questa corrente circoli, è necessario che la differenza di potenziale tra i suoi terminali, $V$, sia superiore a un certo valore soglia, $V_0$.
 
-In sostanza, un LED è un semiconduttore in cui gli elettroni si trovano a livelli di energia molto vicini che formano bande. La banda di valenza è quella a più bassa energia, che è normalmente piena di elettroni. C'è un'altra banda, con energia superiore e contenente pochi elettroni, chiamata banda di conduzione. Entrambe le bande sono separate da una banda proibita, di energia $E$.
+In sostanza, un LED è un semiconduttore in cui gli elettroni si trovano in livelli energetici molto vicini che formano bande. Quella a energia minore è la banda di valenza, che normalmente è piena di elettroni. Esiste un'altra banda, a energia superiore e contenente pochi elettroni, chiamata banda di conduzione. Entrambe le bande sono separate da una banda proibita, di energia $E$.
 
-Per un elettrone da valenza a conduzione eccitare deve assorbire almeno un'energia $E = qV_0$, dove $q$ è la carica elementare (valore assoluto della carica dell'elettrone). Questa energia viene fornita dalla batteria che alimenta il circuito con il LED.
+Affinché un elettrone possa essere eccitato dalla banda di valenza a quella di conduzione, deve assorbire almeno un'energia $E = qV_0$, dove $q$ è la carica elementare (il valore assoluto della carica dell'elettrone). Questa energia è fornita dalla batteria che alimenta il circuito con il LED.
 
-Quando l'elettrone viene decessato e ritorna nella banda di valenza viene emesso un fotone di energia $E = h\nu$, dove $h$ è la costante di Planck e $\nu$ la frequenza della radiazione emessa. Pertanto, con questo modello semplificato si potrebbe aspettarsi di raggiungere l'eguaglianza $qV_0 = h\nu$. In pratica, si trova questa relazione lineare tra $V_0$ e $\nu$, ma con un termine indipendente, $C$, approssimativamente costante, che non può essere giustificata con questo modello, cioè
+Quando l'elettrone si de-eccita e ritorna nella banda di valenza, viene emesso un fotone di energia $E = h\nu$, dove $h$ è la costante di Planck e $\nu$ è la frequenza della radiazione emessa. Pertanto, con questo modello semplificato, ci si aspetterebbe che valesse l'uguaglianza $qV_0 = h\nu$. In pratica, si riscontra questa relazione lineare tra $V_0$ e $\nu$, ma con un termine noto indipendente, $C$, approssimativamente costante, che non può essere giustificato con questo modello, cioè
 
 $$V_0 \approx \frac{h}{q}\nu + C \quad (1)$$
 
-Per i tipi di scarico di corrente di $V$ superiore a $V_0$, il flusso $I$ aumenta in modo esponenziale, in
+D'altra parte, per $V$ superiore a $V_0$, la corrente $I$ aumenta in modo approssimativamente esponenziale, nella forma
 
 $$I \approx I_s \, e^{\frac{qV}{\eta kT}} \quad (2)$$
 
-dove $I_s$ è il cosiddetto corrente di saturazione, $k$ la costante di Boltzmann, $T$ la temperatura assoluta e $\eta$ è definita come fattore di idealità del LED.
+dove $I_s$ è la cosiddetta corrente di saturazione, $k$ è la costante di Boltzmann, $T$ è la temperatura assoluta e $\eta$ è noto come fattore di idealità del LED.
 
-**Dati:**
-- Temperatura ambiente: $T = (295 \pm 3)\,\text{K}$
-- Carga elementare: $q = 1{,}60 \times 10^{-19}\,\text{C}$
-- Velocità della luce nel vuoto: $c = 3{,}00 \times 10^{8}\,\text{m/s}$
-- Costante di Boltzmann: $k = 1{,}38 \times 10^{-23}\,\text{J/K}$
+**Dati:** - Temperatura ambiente: $T = (295 \pm 3)\,\text{K}$ - Carico elementare: $q = 1{,}60 \times 10^{-19}\,\text{C}$ - Velocità della luce nel vuoto: $c = 3{,}00 \times 10^{8}\,\text{m/s}$ - Costante di Boltzmann: $k = 1{,}38 \times 10^{-23}\,\text{J/K}$
 
-**1° parte. Determinazione di $h$.**
+**1ª parte. Determinazione di $h$.**
 
-**1.a)** Collegare il LED infrarosso (capsula oscura) al rubricatore. Collegare la pila e aumentare la tensione di alimentazione del LED, girando il potenziometro in senso orario, fino a che circola un corrente di $0{,}010\,\text{mA}$. Supponiamo che, in queste circostanze, la tensione indicata dal voltímetro sia circa la tensione di soglia per questo diodo, $V_0$. Scrivi il tuo valore.
+**1.a)** Collegare il LED infrarosso (capsula scura) alla barra di collegamento. Collegare la pila e aumentare la tensione di alimentazione del LED ruotando il potenziometro in senso orario, finché non circola una corrente di $0{,}010\,\text{mA}$. Si supporrà che, in queste condizioni, la tensione indicata dal voltmetro sia approssimativamente la tensione di soglia per questo diodo, $V_0$. Annotare il suo valore.
 
-Ristabilire ogni volta il potenziometro alla sua posizione iniziale, ripete la misura di $V_0$ per gli altri quattro LED: rosso, giallo, blu e viola. Trasferisci le tue misure nella tabella 1, che indica la lunghezza d'onda di emissione di ciascun LED. Per calcolare la frequenza $\nu$, ricordate che $\nu = c/\lambda$, dove $c$ è la velocità della luce nel vuoto e $\lambda$ la lunghezza d'onda.
+Riportando ogni volta il potenziometro nella sua posizione iniziale, ripeta la misura di $V_0$ per gli altri quattro LED: rosso, giallo, blu e viola. Trasferisca le sue misure nella Tabella 1, in cui è indicata la lunghezza d'onda di emissione di ciascun LED. Per calcolare la frequenza $\nu$, ricordi che $\nu = c/\lambda$, dove $c$ è la velocità della luce nel vuoto e $\lambda$ è la lunghezza d'onda.
 
 | LED | $\lambda$ (nm) | $\nu$ (Hz) | $V_0$ (V) |
 |-----------|---------------|------------|----------|
-# Il nostro gruppo è il gruppo di ricerca # # il gruppo di ricerca # # il gruppo di ricerca # # il gruppo di ricerca # # il gruppo di ricerca # # il gruppo di ricerca # # il gruppo di ricerca # # il gruppo di ricerca # # il gruppo di ricerca # il gruppo di ricerca # il gruppo di ricerca # il gruppo di ricerca # il gruppo di ricerca # il gruppo di ricerca # il gruppo di ricerca # il gruppo di ricerca # il gruppo di ricerca # il gruppo di ricerca # il gruppo di ricerca # il gruppo di ricerca # il gruppo di ricerca # il gruppo di ricerca # il gruppo di ricerca # il gruppo di ricerca # il gruppo di ricerca # il gruppo di ricerca # il gruppo di ricerca # il gruppo di ricerca # il gruppo di ricerca # # il gruppo di ricerca # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # #
-# Rossa # 632 #
-# Giallo # 593 # # Giallo # 593 #
-# Azzurro # 464 #
-# Viola # 405 #
+| Infrarosso | 938 | | |
+| Rosso | 632 | | |
+| Giallo | 593 | | |
+| Blu | 464 | | |
+| Viola | 405 | | |
 
 <!--fig:start-->
 ![[_attachments/P-EXPERIMENTAL-OEF-2012/P-EXPERIMENTAL-OEF-2012_p1_f1.png]]
-*LED symbol and circuit diagram*
+*Simbolo del LED e schema del circuito*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/P-EXPERIMENTAL-OEF-2012/P-EXPERIMENTAL-OEF-2012_p1_f2.png]]
-*Band diagram semiconduttore LED*
+*Diagramma delle bande di un semiconduttore LED*
 <!--fig:end-->
 
 **Topic:** [[Modern-Quantum Physics]], [[Circuits]]
@@ -203,7 +193,9 @@ Each time, reset the potentiometer to its initial position and repeat the measur
 **Objects:** [[Photon (object)|Photon]], [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1RRCLWFu6H3pcgcKqHwFIVZsww5tathI5/view)
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2012 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni"></span>
+
+
+<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2012 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -240,7 +232,7 @@ Each time, reset the potentiometer to its initial position and repeat the measur
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2012 — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2012 — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -277,7 +269,7 @@ Each time, reset the potentiometer to its initial position and repeat the measur
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Spagna 2012 — Quesito 4" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Spagna 2012 — Quesito 4" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -320,7 +312,7 @@ Whereas according to equation (1) the slope of the straight $V_0$ vs $\nu$ is $p
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Spagna 2012 — Quesito 5" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Spagna 2012 — Quesito 5" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -357,7 +349,7 @@ Whereas according to equation (1) the slope of the straight $V_0$ vs $\nu$ is $p
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Spagna 2012 — Quesito 6" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Spagna 2012 — Quesito 6" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -394,7 +386,7 @@ Whereas according to equation (1) the slope of the straight $V_0$ vs $\nu$ is $p
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Spagna 2012 — Quesito 7" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,object/battery,object/resistor"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="Spagna 2012 — Quesito 7" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,object/battery,object/resistor,topic/circuits,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -449,11 +441,11 @@ Gira il potenziometro in senso antiorario fino alla fine del percorso e collega 
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following information shall be provided: Determination of the ideal factor, $\eta$.
+**Part 2. Determination of the ideality factor, $\eta$.**
 
-Turn the power meter counterclockwise until the end of your tour and connect the red LED to the control. Select the 2 V scale on the voltmeter. Connect the battery and increase the power voltage until the amp indicates again an intensity of $0{,}010\,\text{mA}$.
+Turn the potentiometer counterclockwise to the end of its travel and connect the red LED to the terminal strip. On the voltmeter, select the 2 V range. Connect the battery and increase the supply voltage until the ammeter again indicates a current of $0{,}010\,\text{mA}$.
 
-**2.a)** Starting from the previous situation, increase the feed voltage at regular intervals of approximately $0{,}02\,\text{V}$, successively, to a maximum value of $1{,}70\,\text{V}$. Note in each case the values of $V$ and $I$ in Table 2. In this table, you have an empty column for any magnitude derived from the previous ones that you need in the next section.
+**2.a)** Starting from the previous situation, successively increase the supply voltage at regular intervals of approximately $0{,}02\,\text{V}$, up to a maximum value of $1{,}70\,\text{V}$. In each case, record the values of $V$ and $I$ in Table 2. This table has an empty column for some derived quantity from the preceding ones that you will need in the next section.
 
 | $V$ (V) | $I$ (A) | | |
 |---------|---------|---|---|
@@ -462,7 +454,7 @@ Turn the power meter counterclockwise until the end of your tour and connect the
 
 <!--fig:start-->
 ![[_attachments/P-EXPERIMENTAL-OEF-2012/P-EXPERIMENTAL-OEF-2012_p2_f3.png]]
-The following is the list of the main characteristics of the LED:
+*I-V characteristic curve of LED*
 <!--fig:end-->
 
 **Topic:** [[Circuits]], [[Modern-Quantum Physics]]
@@ -473,7 +465,7 @@ The following is the list of the main characteristics of the LED:
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="Spagna 2012 — Quesito 8" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="Spagna 2012 — Quesito 8" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,topic/circuits,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -510,6 +502,7 @@ dove $I_s$ è il corrente di saturazione, $k$ la costante di Boltzmann, $T$ la t
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1RRCLWFu6H3pcgcKqHwFIVZsww5tathI5/view)
+**Risposta:** **1,78**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -526,10 +519,11 @@ where $I_s$ is the saturation current, $k$ the Boltzmann constant, $T$ the absol
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1RRCLWFu6H3pcgcKqHwFIVZsww5tathI5/view)
+**Answer:** **1,78**
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="Spagna 2012 — Quesito 9" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="Spagna 2012 — Quesito 9" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,topic/circuits,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 

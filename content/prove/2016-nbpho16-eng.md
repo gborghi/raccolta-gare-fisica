@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Nordic-Baltic 2016 — Quesito 1" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Gravitazione e Astrofisica"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Nordic-Baltic 2016 — Quesito 1" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Gravitazione e Astrofisica,topic/conservation-of-energy,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -62,37 +62,13 @@ t (s)
 
 <div class="qlang-split" data-lang="it"></div>
 
-1. Consumo di carburante (5 punti)  Jaan
-Calda, non è così.
-Il grafico dato (una copia più grande è su
-un foglio extra) mostra il consumo di carburante di un'auto
-come funzione del tempo. È noto che l'auto
-ha iniziato a spostarsi da un segmento stradale orizzontale
-con accelerazione iniziale $a_0 = 5\ \text{m/s}^2$. A tempo debito
-$t_1 = 11$ s, la strada era orizzontale e il conducente
-con controllo di crociera a velocità costante
-$v_0 = 90$ km/h. Poco dopo, l'auto cominciò a salire su una collina. Quanto alto era il più alto
-punto sulla strada sopra quella collina, rispetto al
-altezza a $t_1$? Supponiamo che l'efficienza della
-La macchina era costante in ogni momento. Nota: tra
-secondi 2 e 10, ci sono state ascese.
-e/o discese sulla strada.
-consumo di carburante (L/100 km)
-t (s)
-25
-20
-15
-10
-5
-0
-10
-20
-30
+1. CONSUMO DI CARBURANTE (5 punti) — Jaan
+Kalda. Il grafico fornito (una copia più grande si trova su un foglio aggiuntivo) mostra il consumo di carburante di un'auto in funzione del tempo. Si sa che l'auto ha iniziato a muoversi da un tratto di strada orizzontale con un'accelerazione iniziale $a_0 = 5\ \text{m/s}^2$. Al tempo $t_1 = 11$ s, la strada era orizzontale e l'autista ha attivato il cruise control per mantenere una velocità costante di $v_0 = 90$ km/h. Poco dopo, l'auto ha iniziato a salire su una collina. A che altezza si trovava il punto più alto della strada sopra quella collina, rispetto all'altezza al tempo $t_1$? Si assuma che l'efficienza dell'auto sia rimasta costante in ogni momento. Nota: tra il 2° e il 10° secondo, sulla strada potrebbero esserci stati tratti in salita e/o in discesa. consumo di carburante (L/100 km) t (s) 25 20 15 10 5 0 10 20 30
 
 
 <!--fig:start-->
 ![[_attachments/2016 NBPhO16-eng/2016 NBPhO16-eng_p1_f1.png]]
-*consumo carburante in funzione del tempo*
+*consumo di carburante in funzione del tempo*
 <!--fig:end-->
 
 **Topic:** [[Conservation of Energy]], [[Newtonian Mechanics]]
@@ -100,10 +76,11 @@ t (s)
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1cNA1EGNA-mfv0r6eZ1pPqzhsDPNaI-RG/view)
+**Risposta:** **h ≈ 14 m**
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Nordic-Baltic 2016 — Quesito 2" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Gravitazione e Astrofisica,object/photon"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Nordic-Baltic 2016 — Quesito 2" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Gravitazione e Astrofisica,object/photon,topic/wave-optics,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -137,33 +114,19 @@ is painted.
 
 <div class="qlang-split" data-lang="it"></div>
 
-2. PLOTA DI VISO (10 punti)  Rasmus Kisel
-e Mihkel Heidelberg.
-Luce da un laser con
-una lunghezza d'onda di $\lambda$ e una potenza di $P$ si affacciano perpendicularmente su una sottile piastra di vetro di spessore
-$a = (100.25\lambda)/n$ in cui $n$ è l'indice di rifrazione del vetro. Il coefficiente di riflessione del
-le superfici di vetro sono $r$, che può essere interpretata come
-la probabilità che un fotone si rifletta da
-una singola superficie di vetro.
-i) (2 punti) Calcolare la forza $F_a$ applicata alla
-il vetro con la luce laser quando il lato incidentale di
-Il vetro è dipinto completamente nero.
-ii) (3 punti) Calcolare la forza $F_b$ applicata alla
-il vetro con la luce laser quando il lato opposto di
-Il vetro è dipinto completamente nero.
-iii) (5 punti) Calcolare la forza $F_c$ applicata alla
-vetro con la luce laser quando nessuno dei lati
-- E' dipinto.
+2. PIASTRA DI VETRO (10 punti) — Rasmus Kisel
+e Mihkel Heidelberg. La luce di un laser con lunghezza d'onda $\lambda$ e potenza $P$ incide perpendicolarmente su una sottile lastra di vetro di spessore $a = (100.25\lambda)/n$, dove $n$ è l'indice di rifrazione del vetro. Il coefficiente di riflessione delle superfici del vetro è $r$, che può essere interpretato come la probabilità che un fotone venga riflesso da una singola superficie del vetro. i) (2 punti) Calcolare la forza $F_a$ esercitata sulla lastra di vetro dalla luce laser quando il lato d'incidenza della lastra è dipinto interamente di nero. ii) (3 punti) Calcolare la forza $F_b$ esercitata sulla lastra di vetro dalla luce laser quando il lato opposto della lastra è dipinto interamente di nero. iii) (5 punti) Calcolare la forza $F_c$ esercitata sulla lastra di vetro dalla luce laser quando nessuno dei due lati è dipinto.
 
 **Topic:** [[Wave Optics]], [[Modern-Quantum Physics]]
 **Metodi:** [[Photon Energy Relation (metodo)|Photon Energy Relation]], [[Superposition Principle (metodo)|Superposition Principle]], [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Photon (object)|Photon]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1cNA1EGNA-mfv0r6eZ1pPqzhsDPNaI-RG/view)
+**Risposta:** **i) F_a = P/c · ii) F_b = (1 + r)P/c · iii) F_c = 8Pr/(c(1 + r)²)**
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Nordic-Baltic 2016 — Quesito 3" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Gravitazione e Astrofisica,object/rope-string,object/pipe-tube"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Nordic-Baltic 2016 — Quesito 3" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Gravitazione e Astrofisica,object/rope-string,object/pipe-tube,topic/oscillations-e-waves,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -214,7 +177,7 @@ modulus of steel is constant in temperature.
 **Topic:** [[Oscillations & Waves]], [[Thermodynamics]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1cNA1EGNA-mfv0r6eZ1pPqzhsDPNaI-RG/view)
 **Risposta:** **i) campane tubolari f ≈ 330.04 Hz (variazione trascurabile); organo f ≈ 341 Hz; chitarra f ≈ 325 Hz · ii) campane e chitarra invariate; l'organo sale a f ≈ 1.7 f₀ ≈ 561 Hz**
 
@@ -222,45 +185,18 @@ modulus of steel is constant in temperature.
 <div class="qlang-split" data-lang="it"></div>
 
 3. MUSICA (8 punti) — Lasse Frantti.
+Una band composta da tre fisici è in tour. La band suona musica world progressive ed è dotata di una chitarra elettrica, un organo a canne e campane tubolari in acciaio. Il loro primo concerto si tiene al Tavastiaclub di Helsinki, dove accordano i loro strumenti prima dello spettacolo. L'aria è piacevolmente secca e la temperatura è di 25 gradi Celsius. i) (6,5 punti) Il loro secondo concerto si tiene in Libia, dove la temperatura è di 45 gradi Celsius. I loro strumenti sono scordati a causa del caldo torrido, ma tutta l'attrezzatura per l'accordatura è rimasta a casa. Di quanto sono scordati? Stimare la variazione udibile rispetto all'accordatura originale di 330 Hz per tutti e tre gli strumenti. ii) (1,5 punti) Il tour si conclude con un concerto privato in una clinica pneumologica. La temperatura nella sala di trattamento è di 25 gradi, ma al posto dell'aria la stanza è piena di una miscela di elio e aria (eliox). In che modo ciò influisce sul suono udibile prodotto dai tre strumenti? Velocità del suono nell'aria $v_a = 331.3\ \text{m/s}\ \sqrt{1 + \dfrac{t(^\circ\text{C})}{273.15}}$ Velocità del suono nell'eliox $v_t = 1.7 v_a$ Calore specifico dell'acciaio 450 J/kg $\cdot$ K Densità dell'acciaio $7900\ \text{kg/m}^3$ Punto di fusione dell'acciaio $1540\ ^\circ\text{C}$ Conduttività termica dell'acciaio 50 W/mK Modulo di Young dell'acciaio 200 GPa Coefficiente di dilatazione termica (acciaio) $12.0 \times 10^{-6}\ \text{K}^{-1}$ Potenza dell'amplificatore della chitarra 500 W Diametro della corda E della chitarra 0,30 mm Lunghezza libera della corda E 65 cm Frequenza della corda E 330 Hz Si possono trascurare gli effetti della temperatura sul corpo della chitarra. L'intonazione della corda della chitarra è determinata dalla frequenza dell'onda stazionaria trasversale sulla corda. L'intonazione dell'organo a canne è determinata dalla frequenza dell'onda stazionaria longitudinale dell'aria nella canna. L'intonazione della campana tubolare è determinata dall'onda stazionaria trasversale del tubo (in acciaio). Dove è possibile, si può ricorrere all'analisi dimensionale. Si assuma che il modulo di Young dell'acciaio sia costante al variare della temperatura.
 
-Un gruppo composto da tre fisici è in tour. Il gruppo suona musica progressiva world e si avvale di una chitarra elettrica, un organo a canne e campane tubolari in acciaio. Il loro primo concerto ha luogo al Tavastiaclub di Helsinki, dove si accordano prima dello spettacolo. L’aria è comodamente asciutta e la temperatura è di 25 gradi Celsius.
-
-i) (6,5 punti) Il loro secondo concerto ha luogo in Libia, dove la temperatura è di 45 gradi Celsius. I loro strumenti sono sintonizzati male a causa del caldo torrido, ma tutti gli strumenti di accordatura sono rimasti a casa. Quanto sono fuori tempo? Stimare il cambiamento udibile nella frequenza iniziale di 330 Hz per ciascuno dei tre strumenti.
-
-ii) (1,5 punti) Il tour si conclude con un concerto privato in una clinica polmonare. La temperatura nella stanza di trattamento è di 25 gradi, ma al posto dell’aria la stanza è riempita da un miscuglio di elio e aria (heliox). Come influisce questo sulla sonorità udibile prodotta dai tre strumenti?
-
-Velocità del suono nell’aria
-$v_a = 331.3\ \text{m/s}\ \sqrt{1 + \dfrac{t(^\circ\text{C})}{273.15}}$
-
-Velocità del suono nell’elio ossigeno (heliox)
-$v_t = 1.7 v_a$
-
-Calore specifico dell’acciaio 450 J/kg $\cdot$ K
-
-Densità dell’acciaio $7900\ \text{kg/m}^3$
-
-Punto di fusione dell’acciaio $1540\ ^\circ\text{C}$
-
-Conducibilità termica dell’acciaio 50 W/mK
-
-Modulo di Young dell’acciaio 200 GPa
-
-Coefficiente di dilatazione termica (acciaio)
-$12.0 \times 10^{-6}\ \text{K}^{-1}$
-
-Potenza dell’amplificatore della chitarra 500 W
-
-Diametro della corda E della chitarra 0,30 mm
-
-Lunghezza libera della corda E 65 cm
-
-Frequenza della corda E 330 Hz
-Puoi trascurare gli effetti della temperatura sul corpo della chitarra. Il tono della corda della chitarra è determinato dalla frequenza delle onde stazionarie trasversali sulla corda della chitarra. Il tono dell'organo a canne è determinato dalla frequenza delle onde stazionarie longitudinali dell'aria all'interno della canna. Il tono del campanello tubolare è determinato dalla frequenza delle onde stazionarie trasversali del tubo (in acciaio). Puoi utilizzare l'analisi dimensionale dove possibile.
-Si assuma che il modulo di Young dell'acciaio sia costante in temperatura.
+**Topic:** [[Oscillations & Waves]], [[Thermodynamics]]
+**Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
+**Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Pipe-Tube (object)|Pipe/Tube]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1cNA1EGNA-mfv0r6eZ1pPqzhsDPNaI-RG/view)
+**Risposta:** **i) campane tubolari f ≈ 330.04 Hz (variazione trascurabile); organo f ≈ 341 Hz; chitarra f ≈ 325 Hz · ii) campane e chitarra invariate; l'organo sale a f ≈ 1.7 f₀ ≈ 561 Hz**
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Nordic-Baltic 2016 — Quesito 4" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Gravitazione e Astrofisica,object/resistor,object/capacitor,object/switch"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Nordic-Baltic 2016 — Quesito 4" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Gravitazione e Astrofisica,object/resistor,object/capacitor,object/switch,topic/circuits,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -357,85 +293,21 @@ that the resistance of the lamp is unchanged.
 
 <div class="qlang-split" data-lang="it"></div>
 
-4. DIMMER (9 punti)  Siim Ainsaar.
-A
-dimmer per il controllo della luminosità dell'illuminazione
-è costituito da un reostato, un condensatore, un diacastro e un
-Triac, collegato come nei schemi.
-$\sim U, f$
-R
-C
-I
-U
-$U_d$
-$U_b$
-$-U_d$
-$-U_b$
-$I_b$
-:
-Un diacetta
-è un componente il cui comportamento
-è determinato dal diagramma di tensione-corente
-- come mostrato sopra. Un triacco
-, d'altra parte, può
-essere considerato come un interruttore controllato da corrente 
-si esaminano i seguenti schemi equivalenti.
-porta
-anodo 1
-anodo 2
-$\approx$
-porta
-anodo 1
-anodo 2
-$K_t$
-$R_t$
-Il interruttore $K_t$ è aperto finché la corrente
-attraverso il cancello del triacco rimane sotto la soglia
-corrente $I_t$; si chiude quando la corrente soglia
-viene applicata (in entrambe le direzioni) e rimane chiusa
-mentre un corrente fluisce attraverso il interruttore $K_t$
-(la corrente di portata è irrilevante fino al passaggio
-si apre di nuovo).
-i) (3 punti) Supponiamo che la resistenza $R_t$ sia
-grande abbastanza da permettere alla carica di attraversare
-Il diaco può essere trascurato. Lascia che l' approvvigionamento sinusoidale
-tensione ha un valore massimo di $U$ e una frequenza di $f$; il reostato deve essere impostato sulla resistenza
-$R$ e la capacità del condensatore è $C$. Trova il
-il valore massimo della tensione $U_C$ sul condensatore e il suo spostamento di fase $\phi$ rispetto al
-tensione di alimentazione.
-(ii) (2 punti) Quali disuguaglianze devono essere soddisfatte
-per le tensioni caratteristiche dei diacs $U_b$ e $U_d$,
-la corrente soglia $I_t$ e la resistenza alla porta $R_t$
-per garantire che quando il diacco comincia a condurre
-(mentre la tensione del condensatore aumenta),
-Il triacco inizierebbe immediatamente a dirigere?
-Si può presumere che $I_b < I_t$ e che i diacs
-la tensione a corrente $I_t$ è $U_d$.
-$t_0$
-t
-$U_l$
-iii) (2 punti) La tensione $U_l$ della lampada è la seguente:
-la trama sopra. Supponiamo che l'ipotesi
-di parte i) e l'ineguaglianza della parte ii). Trova
-il tempo $t_0$ durante il quale la tensione della lampada è
-- E' zero.
-iv) (2 punti) Esprimere attraverso $t_0$ e $f$, quante
-volte la potenza media della lampada è inferiore a
-di lampada senza lampadine, supponendo
-che la resistenza della lampada non sia cambiata.
+4. DIMMER (9 punti) — Siim Ainsaar.
+Un dimmer per controllare la luminosità dell'illuminazione è costituito da un reostato, un condensatore, un diac e un triac, collegati come negli schemi. $\sim U, f$ R C I U $U_d$ $U_b$ $-U_d$ $-U_b$ $I_b$ : Un diac è un componente il cui comportamento è determinato dal diagramma tensione-corrente mostrato sopra. Un triac, d'altra parte, può essere considerato un interruttore comandato dalla corrente: si osservino i seguenti schemi equivalenti. gate anodo 1 anodo 2 $\approx$ gate anodo 1 anodo 2 $K_t$ $R_t$ L'interruttore $K_t$ è aperto finché la corrente che passa attraverso il gate del triac rimane al di sotto della corrente di soglia $I_t$; si chiude quando viene applicata la corrente di soglia (in entrambe le direzioni) e rimane chiuso finché una corrente scorre attraverso l'interruttore $K_t$ (la corrente di gate è irrilevante finché l'interruttore non si riapre). i) (3 punti) Si supponga che la resistenza $R_t$ sia sufficientemente grande da poter trascurare la carica che passa attraverso il diac. Si assuma che la tensione di alimentazione sinusoidale abbia un valore massimo di $U$ e una frequenza di $f$; che il reostato sia impostato sulla resistenza $R$ e che la capacità del condensatore sia $C$. Si determini il valore massimo della tensione $U_C$ ai capi del condensatore e il suo sfasamento $\phi$ rispetto alla tensione di alimentazione. ii) (2 punti) Quale disuguaglianza devono soddisfare le tensioni caratteristiche del diac $U_b$ e $U_d$, la corrente di soglia del triac $I_t$ e la resistenza di gate $R_t$ per garantire che, quando il diac inizia a condurre (mentre la tensione ai capi del condensatore aumenta), anche il triac inizi immediatamente a condurre? Si può assumere che $I_b < I_t$ e che la tensione del diac alla corrente $I_t$ sia $U_d$. $t_0$ t $U_l$ iii) (2 punti) La tensione $U_l$ ai capi della lampada segue il grafico sopra riportato. Si supponga che valgano l'ipotesi della parte i) e la disuguaglianza della parte ii). Si determini il tempo $t_0$ durante il quale la tensione ai capi della lampada è nulla. iv) (2 punti) Esprimere, in funzione di $t_0$ e $f$, di quante volte la potenza media della lampada è inferiore a quella di una lampada senza dimmer, supponendo che la resistenza della lampada rimanga invariata.
 
 
 <!--fig:start-->
 ![[_attachments/2016 NBPhO16-eng/2016 NBPhO16-eng_p1_f2.png]]
-*condizione di circuito di attenuazione della curva I-V *
+*circuito dimmer con diac e curva I-V*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2016 NBPhO16-eng/2016 NBPhO16-eng_p1_f3.png]]
-* schemi equivalenti con e anodi *
+*schemi equivalenti del triac con gate e anodi*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2016 NBPhO16-eng/2016 NBPhO16-eng_p1_f4.png]]
-* tensione sul lampada nel tempo *
+*tensione U_l sulla lampada nel tempo*
 <!--fig:end-->
 
 **Topic:** [[Circuits]], [[Electromagnetism]]
@@ -443,10 +315,11 @@ che la resistenza della lampada non sia cambiata.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Resistor (object)|Resistor]], [[Capacitor (object)|Capacitor]], [[Switch (object)|Switch]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1cNA1EGNA-mfv0r6eZ1pPqzhsDPNaI-RG/view)
+**Risposta:** **i) U_C = U/√(1 + (2πfRC)²), sfasamento φ = −arctg(2πfRC) · ii) R_t I_t < U_b − U_d · iii) t₀ = [arcsen(U_b/U_C) − φ]/(2πf) · iv) r = 1 − 2ft₀ + sen(4πft₀)/(2π)**
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Nordic-Baltic 2016 — Quesito 5" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Gravitazione e Astrofisica,object/screen"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Nordic-Baltic 2016 — Quesito 5" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Gravitazione e Astrofisica,object/screen,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -474,27 +347,18 @@ and do not direct it to the eyes of others!
 
 <div class="qlang-split" data-lang="it"></div>
 
-5.
-CANDY WRAPPER (6 punti)
- Eero
-Uustalu.
-Misurare lo spessore $d$ del caramello
-- Involucro, stima l'incertezza.
-Equipaggiamento:
-Candy, due matite esagonali, bande di gomma,
-verde $\lambda$ = laser da 532 nm, nastro di misura, schermo,
-- Si', fermati. Avvertimento: non guardare il raggio laser
-e non dirigerla agli occhi degli altri!
+5. INVOLUCRO DI CARAMELLA (6 punti) — Eero Uustalu. Misura lo spessore $d$ dell'involucro di caramella e stima l'incertezza. Attrezzatura: caramella, due matite esagonali, elastici, laser verde $\lambda$ = 532 nm, nastro metrico, schermo, supporto. Avvertenza: non guardare direttamente il fascio laser e non puntarlo negli occhi degli altri!
 
 **Topic:** [[Wave Optics]]
 **Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Error Propagation (competenza)|Error Propagation]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** [[Screen (object)|Screen]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1cNA1EGNA-mfv0r6eZ1pPqzhsDPNaI-RG/view)
+**Risposta:** **valore della soluzione ufficiale (sperimentale): d = NλL/(Aa) ≈ 25 µm, Δd ≈ 4.5 µm**
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Nordic-Baltic 2016 — Quesito 6" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Gravitazione e Astrofisica,object/point-charge"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Nordic-Baltic 2016 — Quesito 6" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Gravitazione e Astrofisica,object/point-charge,topic/electrostatics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -535,29 +399,13 @@ the ring. Given an initial $v_0$, determine the position where the particle come
 
 <div class="qlang-split" data-lang="it"></div>
 
-1. L'AUTOR: Andrea (Sette punti)
-Isacsson.
-Particella puntalistica di massa $m$ e
-carica $q$ è libera di scivolare senza attrito lungo un
-un anello circolare orizzontale fisso con raggio $r$. Nel
-piano dell'anello, un'altra carica $Q$ viene inserita in un
-posizione fissa, a una distanza $d$ dal centro di
-l'anello, con $d < r$ (vedere figura).
-I) (3 punti) La particella sull'anello riceve un
-velocità iniziale $v_0$. Calcolare la sua velocità $v$ come
-funzione dell'angolo $\phi$, $v(\phi)$.
-ii) (2 punti) Quanta è la forza dell'anello
-sulla particella, come funzione dell'angolo $\phi$?
-iii) (2 punti) La frizione viscosa può essere modellata
-con una forza diretta contro la velocità, con un
-grandezza proporzionale alla velocità, ovvero $|F_f| = m\gamma v$, dove $\gamma$ è una costante positiva. Supponiamo che
-questo tipo di forza di attrito agisce sulla particella su
-- L'anello. Date le prime $v_0$, determinare la posizione in cui la particella si posa a riposo.
+1. CARICA SU UN ANELLO (7 punti) — Andreas
+Isacsson. Una particella puntiforme di massa $m$ e carica $q$ può scorrere liberamente, senza attrito, lungo un anello circolare orizzontale fisso di raggio $r$. Nel piano dell'anello, un'altra carica $Q$ è posta in una posizione fissa, a una distanza $d$ dal centro dell'anello, con $d < r$ (vedi figura). i) (3 punti) Alla particella sull'anello viene impressa una velocità iniziale $v_0$. Calcolare la sua velocità $v$ in funzione dell'angolo $\phi$, $v(\phi)$. ii) (2 punti) Quanto vale la forza esercitata dall'anello sulla particella, in funzione dell'angolo $\phi$? iii) (2 punti) L'attrito viscoso può essere modellato mediante una forza diretta in opposizione alla velocità, di intensità proporzionale alla velocità, cioè $|F_f| = m\gamma v$, dove $\gamma$ è una costante positiva. Si supponga che questo tipo di forza d'attrito agisca sulla particella sull'anello. Dato un iniziale $v_0$, determinare la posizione in cui la particella si ferma.
 
 
 <!--fig:start-->
 ![[_attachments/2016 NBPhO16-eng/2016 NBPhO16-eng_p2_f5.png]]
-* annello circolare con cariche q e Q *
+*anello circolare con cariche q e Q*
 <!--fig:end-->
 
 **Topic:** [[Electrostatics]], [[Newtonian Mechanics]]
@@ -565,10 +413,11 @@ questo tipo di forza di attrito agisce sulla particella su
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1cNA1EGNA-mfv0r6eZ1pPqzhsDPNaI-RG/view)
+**Risposta:** **i) v(φ)² = v₀² + C/√(r² + d²) − C/√(r² + d² + 2rd sen φ), con C = Qq/(2πε₀m) · ii) F_n = mv²/r + mC(r + d sen φ)/(2(r² + d² + 2rd sen φ)^(3/2)) · iii) si ferma nel punto dell'anello più lontano da Q se qQ > 0 (più vicino se qQ < 0)**
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Nordic-Baltic 2016 — Quesito 7" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Gravitazione e Astrofisica,object/gas"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="Nordic-Baltic 2016 — Quesito 7" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Gravitazione e Astrofisica,object/gas,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -621,41 +470,13 @@ T/K
 
 <div class="qlang-split" data-lang="it"></div>
 
-2. HELIUM (6 punti)  Jaan Toots. L'elio liquido viene raffreddato a bassa pressione vaporizzando
-e pompare il gas. Il calore di vaporizzazione dell'elio è $\lambda = 22$ kJ $\text{kg}^{-1}$, che si
-- Non è un'idea. Il calore specifico della
-Il grafico mostra il liquido $c(T)$ (una copia più grande)
-è su un foglio extra). Che frazione del liquido
-L'elio deve vaporizzare per raffreddare il liquido rimanente da $T_0 = 4.1$ K a $T_1 = 2.3$ K?
-0
-1
-2
-3
-4
-5
-6
-7
-8
-2.2
-2.4
-2.6
-2.8
-3
-3.2
-3.4
-3.6
-3.8
-4
-4.2
-4.4
-4.6
-$c/\text{kJ}\,\text{kg}^{-1}\,\text{K}^{-1}$
-T/K
+2. ELIO (6 punti) — Jaan Toots. L'elio liquido viene raffreddato a bassa pressione mediante vaporizzazione.
+e pompando via il gas. Il calore latente di vaporizzazione dell'elio è $\lambda = 22$ kJ $\text{kg}^{-1}$, che si può considerare costante. Il calore specifico del liquido $c(T)$ è mostrato nel grafico (una copia più grande è su un foglio aggiuntivo). Che frazione dell'elio liquido deve vaporizzare per raffreddare il resto del liquido da $T_0 = 4.1$ K a $T_1 = 2.3$ K? 0 1 2 3 4 5 6 7 8 2.2 2.4 2.6 2.8 3 3.2 3.4 3.6 3.8 4 4.2 4.4 4.6 $c/\text{kJ}\,\text{kg}^{-1}\,\text{K}^{-1}$ T/K
 
 
 <!--fig:start-->
 ![[_attachments/2016 NBPhO16-eng/2016 NBPhO16-eng_p2_f6.png]]
-* calori specifici elio liquido c) T) *
+*calore specifico elio liquido c(T)*
 <!--fig:end-->
 
 **Topic:** [[Thermodynamics]]
@@ -663,10 +484,11 @@ T/K
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1cNA1EGNA-mfv0r6eZ1pPqzhsDPNaI-RG/view)
+**Risposta:** **circa 0.21 (21 %)**
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="Nordic-Baltic 2016 — Quesito 8" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Gravitazione e Astrofisica,object/spring,object/ball,object/pendulum"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="Nordic-Baltic 2016 — Quesito 8" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Gravitazione e Astrofisica,object/spring,object/ball,object/pendulum,topic/oscillations-e-waves,topic/gravitation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -705,38 +527,19 @@ simple harmonic oscillation? Why/why not?
 
 <div class="qlang-split" data-lang="it"></div>
 
-3. Oscillazioni (7 punti)  Lasse Frantti.
-i) (2 punti) Una palla di acciaio (massa $m = 1$ kg) è attaccata ad una molla verticale ideale. Questo causa la
-la molla si allunga di $x = 5$ cm. La sfera è poi
-pulled down by $s = 10$ cm from its equilibrium
-puntare e rilasciare, che porta ad una oscillazione.
-Qual è la lunghezza di un pendolo di massa puntaria per avere le stesse piccole oscillazioni
-- Come questo sistema?
-ii) (2 punti)
-Un buco è perforato diametralmente
-attraverso un asteroide sferico. Un astronauta cade
-Una pietra nel buco per vedere cosa succede. - Spettacolo
-che la pietra inizia ad oscillare in modo armonico
-- E' un po' più tardi.
-iii) (2 punti) Volete inviare un pacco al vostro
-amico all'altra estremità del buco perforato. Tu...
-può lanciare il pacco orizzontalmente (circond
-l'asteroide) o gettarlo nel buco. Da dove?
-E' piu' veloce?
-iv) (1 punto) viene lanciata una palla perfettamente elastica
-su una tavola orizzontale a partire da un'altezza $h = 50$ cm.
-Calcola il periodo di rimbalzo. La mozione a
-una semplice oscillazione armonica? Perché?
+3. OSCILLAZIONI (7 punti) — Lasse Frantti.
+i) (2 punti) Una sfera d'acciaio (massa $m = 1$ kg) è collegata a una molla verticale ideale. Ciò fa sì che la molla si allunghi di $x = 5$ cm. La sfera viene poi tirata verso il basso di $s = 10$ cm rispetto al suo punto di equilibrio e lasciata andare, il che dà origine a un'oscillazione. Quale dovrebbe essere la lunghezza di un pendolo puntiforme affinché abbia lo stesso periodo di piccole oscillazioni di questo sistema? ii) (2 punti) Attraverso un asteroide sferico viene praticato un foro diametrale. Un astronauta lascia cadere una pietra nel foro per vedere cosa succede. Dimostra che la pietra inizia a oscillare armonicamente avanti e indietro nel foro. iii) (2 punti) Vuoi spedire un pacco al tuo amico all'altra estremità del foro praticato. Puoi lanciare il pacco orizzontalmente (attorno all'asteroide) oppure lasciarlo cadere nel foro. Quale modalità è più rapida? iv) (1 punto) Una palla perfettamente elastica viene lasciata cadere su un tavolo orizzontale da un'altezza di $h = 50$ cm. Stimare il periodo dei rimbalzi. Questo moto è un'oscillazione armonica semplice? Perché sì/perché no?
 
 **Topic:** [[Oscillations & Waves]], [[Gravitation]], [[Newtonian Mechanics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Spring (object)|Spring]], [[Ball (object)|Ball]], [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1cNA1EGNA-mfv0r6eZ1pPqzhsDPNaI-RG/view)
+**Risposta:** **i) l = mg/k = x = 5 cm · ii) dimostrazione (forza ∝ −distanza dal centro) · iii) i due tempi sono uguali · iv) T = 2√(2h/g) ≈ 0.6 s; non è un moto armonico**
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="Nordic-Baltic 2016 — Quesito 9" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Gravitazione e Astrofisica,object/ball,object/planet"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="Nordic-Baltic 2016 — Quesito 9" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Gravitazione e Astrofisica,object/ball,object/planet,topic/newtonian-mechanics,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -784,47 +587,19 @@ the steel ball can still be approximated as a parabola.
 
 <div class="qlang-split" data-lang="it"></div>
 
-4. DEFECTIONE SULLA CAUSA (8 punti) 
-Mihkel Kree.
-Immaginate un pozzo di mina verticale di
-altezza $h = 100$ m all'equatore. Considerate un
-palla di acciaio in caduta libera, rilasciata dalla parte superiore del
-il filo, e trascurare la resistenza dell'aria (friczione).
-Non sorprende, a causa della rotazione della Terra,
-la palla raggiungerà il fondo dell'albero a
-punto che è leggermente diverso dal punto di
-la proiezione verticale del luogo di rilascio. Lascia che
-noi indichiamo la distanza tra questi punti da
-$\Delta x$. (Nota storica: la corretta espressione per
-$\Delta x$ è stato calcolato per la prima volta da Laplace in modo indipendente
-e Gauss nel 1803.)
-i) (1 punto) Calcolare la differenza di velocità $\Delta v$ di
-il capo del fusto e il fondo del fusto
-come osservato in un quadro di riferimento assoluto e non rotante.
-ii) (1 punto) Ignorando la rotazione della Terra,
-ma presumendo che la palla di acciaio sia rilasciata con
-una velocità orizzontale iniziale $\Delta v$ vista dal
-il fondo dell'albero, calcola il spostamento orizzontale $\Delta x_0$ della palla d'acciaio al momento in cui essa
-raggiunge il fondo.
-Ovviamente la risposta trovata in ii) non è fisicamente corretta, perché abbiamo trascurato la rotazione
-di terra e, di conseguenza, dei Coriolis
-- La forza. Fortunatamente, l'espressione corretta può ancora essere
-La forza di Coriolis non è stata integrata (anche se Laplace e Gauss lo hanno fatto).
-iii) (6 punti) Considerando che la palla di acciaio cadente è in orbita kepleriana e tenendo conto della sua
-la curvatura della Terra, trovare il vero valore di
-il spostamento orizzontale $\Delta x$. Suggerimento: utilizzare approssimative appropriate per valori piccoli e notare che
-il segmento piccolo dell'ellisse corrispondente alla caduta di
-la palla d'acciaio può ancora essere approssimata come parabola.
+4. DEFLUSSIONE IN CADUTA (8 punti) —
+Mihkel Kree. Immagina un pozzo minerario verticale di altezza $h = 100$ m all'equatore. Considera una sfera d'acciaio in caduta libera, rilasciata dalla sommità del pozzo, e trascuriamo la resistenza dell'aria (l'attrito). Non sorprende che, a causa della rotazione della Terra, la sfera raggiunga il fondo del pozzo in un punto leggermente diverso dal punto corrispondente alla proiezione verticale del luogo di rilascio. Indichiamo con $\Delta x$ la distanza tra questi punti. (Nota storica: l'espressione corretta per $\Delta x$ fu calcolata per la prima volta in modo indipendente da Laplace e Gauss nel 1803.) i) (1 punto) Calcola la differenza di velocità $\Delta v$ tra la sommità e il fondo del pozzo, osservate in un sistema di riferimento assoluto e non rotante. ii) (1 punto) Trascurando la rotazione della Terra, ma supponendo che la sfera d'acciaio venga rilasciata con una velocità orizzontale iniziale $\Delta v$, misurata dal fondo del pozzo, calcola lo spostamento orizzontale $\Delta x_0$ della sfera d'acciaio al momento in cui raggiunge il fondo. Ovviamente, la risposta ottenuta in ii) non è fisicamente corretta, perché abbiamo trascurato la rotazione della Terra e, di conseguenza, la forza di Coriolis. Fortunatamente, si può comunque trovare l'espressione corretta senza integrare la forza di Coriolis (anche se Laplace e Gauss lo fecero). iii) (6 punti) Considerando che la sfera d'acciaio in caduta si trova su un'orbita kepleriana e tenendo conto della curvatura della Terra, determina il valore reale dello spostamento orizzontale $\Delta x$. Suggerimento: usa approssimazioni appropriate per valori piccoli e osserva che il piccolo tratto di ellisse corrispondente alla caduta della sfera d'acciaio può comunque essere approssimato con una parabola.
 
 **Topic:** [[Newtonian Mechanics]], [[Gravitation]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[Kepler's Laws (metodo)|Kepler's Laws]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Ball (object)|Ball]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1cNA1EGNA-mfv0r6eZ1pPqzhsDPNaI-RG/view)
+**Risposta:** **i) Δv = ωh ≈ 7.3 mm/s · ii) Δx = ωh√(2h/g) ≈ 33 mm · iii) Δx = (2/3)ωh√(2h/g) ≈ 22 mm**
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="Nordic-Baltic 2016 — Quesito 10" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Gravitazione e Astrofisica,object/resistor,object/wire"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="Nordic-Baltic 2016 — Quesito 10" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Gravitazione e Astrofisica,object/resistor,object/wire,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -862,30 +637,12 @@ source with the ammeter, you will blow the fuse.
 
 <div class="qlang-split" data-lang="it"></div>
 
-5. Cassa nera (10 punti)  Mihkel Heidelberg
-e Jaan Kalda. La scatola nera ha tre terminali.
-fili: blu, nero e bianco e contiene
-due resistenti con resistenze $R_1 < R_2 < 1$ k$\Omega$
-e una sola dioda Zener in qualche disposizione.
-Nei intervalli di tensione che stiamo utilizzando, il diodo Zener si comporta come un diodo regolare  conduce corrente bene quando la tensione viene applicata nel
-direzione, e conduce poco quando la tensione viene applicata nella direzione inversa. - Si tratta di un'unica soluzione.
-Diodo Zener, perché ha una corrente di perdita superiore fino a 1 mA quando la tensione viene applicata in direzione inversa. Si può trascurare la resistenza interna del voltometro in tutti i ranghi e della
-Ammetro nei ranghi di 40 mA e 400 mA. Il
-resistenza interna dell'ampilometro nel 400 $\mu\text{A}$
-e le gamme 4000 $\mu\text{A}$ sono $R_A = 100$ $\Omega$.
-i) (2 punti) Disegnare il circuito elettrico che è all'interno della scatola nera. Motivare la soluzione con
-misurazioni.
-ii) (4 punti) Misurare le resistenze $R_1$ e $R_2$,
-- valutare le incertezze.
-iii) (4 punti) Misurare e disegnare la curva di tensione di corrente della dioda Zener nella scatola nera,
-utilizzare il maggior numero possibile di punti dati diversi.
-Attrezzature: scatola nera, fonte di tensione a corrente continua,
-- Multimetro.
-Non irritare Eero abbattersi la tensione
-- Con l'ampilometro, farete saltare il fusibile.
+5. BLACK BOX (10 punti) — Mihkel Heidelberg
+e Jaan Kalda. La scatola nera ha tre fili di terminazione: "blu", "nero" e "bianco", e contiene due resistori con resistenze $R_1 < R_2 < 1$ k$\Omega$ e un unico diodo Zener disposto in qualche modo. Nell'intervallo di tensioni che stiamo utilizzando, il diodo Zener si comporta come un diodo normale: conduce bene la corrente quando la tensione viene applicata in direzione diretta, e conduce poco quando la tensione viene applicata in direzione inversa. Utilizziamo un diodo Zener perché presenta una corrente di dispersione maggiore, fino a 1 mA, quando la tensione viene applicata in direzione inversa. Si può trascurare la resistenza interna del voltmetro in tutti gli intervalli e quella dell'amperometro negli intervalli da 40 mA e 400 mA. La resistenza interna dell'amperometro negli intervalli da 400 $\mu\text{A}$ e da 4000 $\mu\text{A}$ è $R_A = 100$ $\Omega$. i) (2 punti) Disegnare il circuito elettrico che si trova all'interno della scatola nera. Motivare la propria soluzione con le misure. ii) (4 punti) Misurare le resistenze $R_1$ e $R_2$, stimare le incertezze. iii) (4 punti) Misurare e disegnare la curva corrente-tensione del diodo Zener all'interno della scatola nera, utilizzando il maggior numero possibile di punti dati diversi. Attrezzatura: scatola nera, sorgente di tensione continua, multimetro. Non far arrabbiare Eero cortocircuitando la sorgente di tensione con l'amperometro: farai saltare il fusibile.
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Resistor (object)|Resistor]], [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1cNA1EGNA-mfv0r6eZ1pPqzhsDPNaI-RG/view)
+**Risposta:** **valori della soluzione ufficiale (sperimentale): i) stella: diodo verso il terminale bianco, R₁ verso il nero, R₂ verso il blu · ii) R₁ = 196 ± 7 Ω, R₂ = 491 ± 22 Ω · iii) curva I-V con punti (697 mV; 1.80 mA), (732 mV; 4.33 mA), (760 mV; 5.86 mA), (1536 mV; 90.9 µA), (1541 mV; 81.2 µA), (1569 mV; 85.3 µA)**

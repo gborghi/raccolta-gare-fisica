@@ -172,147 +172,43 @@ f(2) $\approx1.75$ . Di conseguenza, il tempo impiegato dal magnete per cadere a
 **Topic:** [[Thermodynamics]], [[Electromagnetic Induction]], [[Circuits]]
 **Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Graph Linearization (competenza)|Graph Linearization]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Magnet (object)|Magnet]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Magnet (object)|Magnet]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/16yhRuI2jX6QMR5wSbR1kgZ8_Evq1G8Tt/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Jzwu5_-Nj1XrRSKoY-XNJV2RWk5ry0Rs/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-Experiments
-Q2-1
-Italian (Italy)
-The Wiedemann-Franz law
-In metals, heat is transmitted mainly by electrons. For this reason, the conductivity of the
-thermal and electrical conductivity are connected. The relationship between these two greatness is well known.
-The law of Wiedemann-Franz.
-In this experiment, the aim is to measure the thermal and electrical properties of different materials with
-a reasonably high accuracy. In Part A we measure the electrical conductivity of copper, brass and aluminium. In Part B we will measure the thermal conductivity of copper. In Part C we measure the specific heat of copper. In Part D we will measure the thermal conductivity of brass and aluminium. Finally, in Part E, we will check that our results are in accordance with the general law
-which binds these amounts to the metals we've considered.
+Experiment Q2-1 Italiano (Italy) The Wiedemann-Franz Law In metals, heat is primarily carried by electrons. For this reason, thermal conductivity and electrical conductivity are related. The relationship linking these two quantities is known as the Wiedemann-Franz law. In this experiment, the aim is to measure the thermal and electrical properties of various materials with reasonably high accuracy. In Part A, we will measure the electrical conductivity of copper, brass, and aluminum. In Part B, we will measure the thermal conductivity of copper. In Part C, we will measure the specific heat of copper. In Part D, we will measure the thermal conductivity of brass and aluminum. Finally, in Part E, we will verify that our results are consistent with the general law relating these quantities in the metals we have considered.
 
-In this experiment, no error calculation is required.
-It is noted that in Parts B and D there is a phase requiring a 15 minute wait. All the
-procedure taking it into account.
-The following information shall be provided:
-Do not connect any unauthorised cable or instrument directly to the 220 V/25 A network outlet. È
-Only supplied power supplies are allowed to be connected to the power supply, without the power supplies being
-the amendments.
-Other materials
-Figure 1
-1. The branch. Cylindrical tube, length 200,0 mm, inner diameter 6,0 mm, outer diameter 20,0 mm
-2. I'm going to get it. Cylindrical tube, length 200,0 mm, inner diameter 6,0 mm, outer diameter 19,0 mm
+In this experiment, no error calculations are required. Note that in parts B and D there is a stage requiring a 15-minute wait. Plan all procedures taking this into account. Safety regulations: Do not connect any unauthorized cable or instrument directly to the 220 V/25 A mains socket. Only the supplied power supplies may be connected to the mains socket, and they must not be modified. Materials Figure 1 1. Copper. Cylindrical tube, length 200.0 mm, inner diameter 6.0 mm, outer diameter 20.0 mm 2. Brass. Cylindrical tube, length 200.0 mm, inner diameter 6.0 mm, outer diameter 19.0 mm
 
-Experiments
-Q2-2
-Italian (Italy)
-3. - It's aluminum. Cylindrical tube, length 200,0 mm, inner diameter 6,0 mm, outer diameter 20,0
-mm
-4. A small permanent magnet with a mass of 1.2 g.
-5. A water container (a pencil used for preparing a local dish)
-called Jachun, an Israeli sweet). The pot lid shall be equipped with a
-heat inside and a screw outside. 4 litres of natural water are supplied
-(two two-litre bottles)
-6. Bar #1. Copper rod, of a diameter of 20,0 mm, with temperature sensors connected to
-a cable and a heater connected to the red cables (Figure 2.a). The red cables must be connected
-the DC power supply (point 15 below) by means of a circuit. The bar is covered with a material
-It's foamy black and insulating.
-7. Barrette number two. Other, of a width of not more than 20 mm, of a width of not more than 30 mm
-connected to a cable and a heater connected to red wires (Figure 2.b). The red cables must be
-connected to the DC power supply (point 15 below) by means of a circuit. The bar is covered with a
-black foaming material and insulating material.
-8. Heat-insulating closure cap
-9. 12 V DC power supply for the digital interface
-10. It's a digital interface. This interface shows the values recorded by 8 temperature sensors (thermometers) simultaneously and the time, see the instructions below. This device comes
-It's also used as a timekeeper.
-11. Cables for connecting the temperature sensors of the bar to the digital interface
-12. I'm going to go back. The voltmeter selector shall be set to 20 V DC (continuous current). See ?
-figure 3.
-13. I'm going to get a meter. The amperometer shall be set to 10 DC (continuous current) amperes. See ?
-figure 3.
-14. Electrical wires
-15. 9 V DC power for the heater with banana connectors.
-Attention
-1. Only supplies supplied with standard AC spindle are permitted to be connected to the power supply.
-It is strictly prohibited to connect insulated cables or other appliances to the power supply and may cause
-serious damage to objects and people.
-2. Do not dip the bars in the water.
+Experiment Q2-2 Italiano (Italy) 3. Aluminum. Cylindrical tube, length 200.0 mm, inner diameter 6.0 mm, outer diameter 20.0 mm. 4. A small permanent magnet with a mass of 1.2 g. 5. A container for water (this is a small pot used to prepare a local dish called "Jachun," an Israeli dessert). The pot lid has a heat exchanger on the inner side and a screw on the outer side. Four liters of natural water are provided (two 2-liter bottles). 6. Bar #1. Copper bar, 20.0 mm in diameter, equipped with temperature sensors connected to a cable and a heater connected to the red wires (Figure 2.a). The red wires must be connected to the DC power supply (item 15 below) via a circuit. The bar is covered with a black, insulating foam material. 7. Bar #2. Composite-material bar, 20.0 mm in diameter, equipped with temperature sensors connected to a cable and a heater connected to the red wires (Figure 2.b). The red wires must be connected to the DC power supply (item 15 below) via a circuit. The bar is covered with a black, insulating foam material. 8. Thermally insulating closure cap. 9. 12 V DC power supply for the digital interface. 10. Digital interface. This interface displays the values recorded by 8 temperature sensors (thermometers) simultaneously, as well as the time; see the instructions below. This device is also used as a stopwatch. 11. Cables for connecting the bar's temperature sensors to the digital interface. 12. Voltmeter. The voltmeter selector must be set to 20 V DC (direct current). See Figure 3. 13. Ammeter. The ammeter must be set to 10 amperes DC (direct current). See Figure 3. 14. Electrical wires. 15. 9 V DC power supply for the heater with banana plugs. WARNING 1. Only the supplied power supplies equipped with a standard AC plug may be connected to the power outlet. It is strictly forbidden to connect insulated cables or other devices to the power outlet; serious damage to objects and people may result. 2. Do not immerse the bars in water.
 
-Experiments
-Q2-3
-Italian (Italy)
-Figure 2.a. Schema of the Barret #1.
-The distances shall be provided in mm with an accuracy of 0,1 mm.
-(A) Heater connected to red wires. (B) Bar of copper. (C) Eight temperature sensors represented by a header such as that shown in Figure (D) Threaded for the mail screw
-on the lid of the water container.
-Figure 2.b. Diagram of Rod 2.
-The distances shall be provided in mm with an accuracy of 0,1 mm.
-(A) Heater connected to red wires. (B) Bar of copper. (C) Eight temperature sensors represented by a height like that shown in the figure. (D) Filed for life
-placed on the lid of the water container. (E) Brass rod. (F) Aluminum rod.
-Figure 3 is shown. Amper and voltmeter.
-(1) Position of the selector on 10A as for the experiment. (2) Entrance terminals of the amperometer.
-(3) Position of the selector at 20 V as for the experiment. (4) Entry terminals for
-The voltmeter.
+Experiment Q2-3 Italiano (Italy) Figure 2.a. Diagram of Bar #1. Distances are given in mm with a precision of 0.1 mm.
+(A) Heater connected to the red wires. (B) Copper bar. (C) Eight temperature sensors represented by a notch like the one shown in figure (D). (D) Threaded hole for the screw in place
+On the lid of the water container. Figure 2.b. Diagram of Bar 2. The distances are given in mm with an accuracy of 0.1 mm.
+(A) Heater connected to the red wires. (B) Copper bar. (C) Eight temperature sensors represented by a notch like the one shown in the figure. (D) Threaded hole for the screw
+Placed on the lid of the water container. (E) Brass bar. (F) Aluminum bar. Figure 3. Ammeter and voltmeter. (1) Selector set to 10 A as in the experiment. (2) Input terminals of the ammeter. (3) Selector set to 20 V as in the experiment. (4) Input terminals for the voltmeter.
 
-Experiments
-Q2-4
-Italian (Italy)
-Use of the digital interface
-Connect the interface to its 12 V DC power supply.
-The digital interface has two modes of operation: a timer and a thermometer. When the sensor cables are connected to the interface, the interface will automatically switch to thermometer mode. When the cables are disconnected, the interface automatically switches to timer mode and the screen
-shows the expression Timer mode.
-In thermometer mode:
-• Hold the red button for 3 seconds to turn the timer to zero.
-• Press the red button briefly to lock the value shown on the display (the interface continues to measure the time spent even if it does not show it).
-• Press the red button again to resume the live temperature display
-and time
-In time-switched mode:
-• Press the red button to start the timer.
-• Press the red button again to stop the timer.
-• Press the red button again to turn the timer to zero.
-The digital interface must be calibrated for each bar before its first use. The thermometers used in the experiment are not all exactly the same. Consequently, when the bar is
-In thermal equilibrium, you want to calibrate the thermometers so that they all mark the same temperature. For
-To make this happen, connect one end of the cable for temperature sensors to the bar; press and hold the red button while the other end of the cable is connected to the interface. Disconnection
-The interface from the power supply or temperature sensors does not re-calibrate.
-ATTENTION: calibrate before connecting the bar to the water or water container
-Heating system for internal supply. This ensures that the barrel temperature is uniform.
-during the calibration.
-In case of problems with the digital interface, disconnecting it and reconnecting it to the power supply may be useful. The interface does not lose calibration in the disconnection and reconnection process.
+Experiment Q2-4 Italiano (Italy) Use of the Digital Interface Connect the interface to its 12 V DC power supply. The digital interface has 2 operating modes: timer and thermometer. When the sensor cables are connected to the interface, the interface will automatically switch to thermometer mode. When the cables are disconnected, the interface automatically switches to timer mode, and the screen displays the message "Timer mode". In thermometer mode: • Press and hold the red button for 3 seconds to reset the timer. • Press the red button briefly to freeze the value shown on the display (the interface continues to measure elapsed time even though it does not display it). • Press the red button again to resume displaying the live temperature and time. In timer mode: • Press the red button to start the timer. • Press the red button again to stop the timer. • Press the red button once more to reset the timer. The digital interface must be calibrated for each bar before its first use. The thermometers used in the experiment are not all exactly the same. Therefore, when the bar is in thermal equilibrium, you want to calibrate the thermometers so that they all indicate the same temperature. To achieve this, connect one end of the temperature sensor cable to the bar; press and hold the red button while connecting the other end of the cable to the interface. Disconnecting the interface from the power supply or from the temperature sensors does not reset the calibration. WARNING: perform the calibration before connecting the bar to the water container or to the internal heater power supply. This ensures that the bar's temperature is uniform during calibration. If you encounter problems with the digital interface, it may help to disconnect it from the power supply and reconnect it. The interface does not lose its calibration during the disconnection and reconnection process.
 
-Experiments
-Q2-5
-Italian (Italy)
-Figure 4 is shown. The following information is provided:
-(A) 12 V DC power supply cable. (B) Multifunctional red pulse. (C) Cable for the
-temperature sensors. (1-8) Celsius reading of the values recorded by the 8 sensors of the
-temperature, sorted by row.
-Part A: Electrical conductivity of copper, aluminium and brass (1.5 points)
-Theoretical premises
-When a permanent magnet falls into a conductive cylindrical tube, a force acts on it
-dissipative due to the induced eddy currents. Consequently, the magnet reaches a speed
-The limit. In this situation the speed limit can be expressed as:
-I'm not sure.
-8πmga2
-μ2
-0(πr2mM)2σwf( da)
-.
-(1)
-where the mass of the magnet is σ is the electrical conductivity of the tube material, i.e. the inner radius of the tube.
-The magnetic field and height of the magnet, respectively,
-where the thickness of the tube wall and f(d) is a scale factor. In this case, $a\approx rm$, d= $2rm\approx2ae$
-f(2) $\approx1.75$ . As a result, the time taken by the magnet to fall attract
+Experiment Q2-5 Italian (Italy) Figure 4. Digital Interface
+(A) Cable for the 12 V DC power supply. (B) Red multifunction button. (C) Cable for the
+Temperature sensors. (1-8) Reading, in degrees Celsius, of the values recorded by the 8 temperature sensors, arranged in rows. Part A: Electrical conductivity of copper, aluminum, and brass (1.5 points) Theoretical preliminaries When a permanent magnet falls inside a cylindrical conducting tube, a dissipative force due to induced eddy currents acts on it. Consequently, the magnet reaches a terminal velocity. In this situation, the terminal velocity can be expressed as: vlimite= 8πmga2 μ2 0(πr2mM)2σwf( da) . (1) where m is the mass of the magnet, σ is the electrical conductivity of the tube material, a is the inner radius of the tube, r and d are respectively the radius and height of the magnet, M is the magnetization of the magnet, w is the wall thickness of the tube, and f( da) is a scale factor. In this case, $a\approx rm$, d= $2rm\approx2ae$ f(2) $\approx1.75$ . Consequently, the time taken by the magnet to fall attra
 
 <!--fig:start-->
-**p.1**  Photographs of metallic materials and bars
+**p.1** — Photo of materials and metal bars
 ![[_attachments/exam-experiment-Q2-italiano/exam-experiment-Q2-italiano_p1_f1.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.3** — Diagram of Rod number one
+**p.3** — Diagram of Bar Number One
 ![[_attachments/exam-experiment-Q2-italiano/exam-experiment-Q2-italiano_p3_f2.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.3** — Diagram of Rod number two
+**p.3** — Diagram of Bar Number Two
 ![[_attachments/exam-experiment-Q2-italiano/exam-experiment-Q2-italiano_p3_f3.png]]
 <!--fig:end-->
 
@@ -322,18 +218,18 @@ f(2) $\approx1.75$ . As a result, the time taken by the magnet to fall attract
 <!--fig:end-->
 
 <!--fig:start-->
-**p.5** — Digital interface
+**p.5** — Digital Interface
 ![[_attachments/exam-experiment-Q2-italiano/exam-experiment-Q2-italiano_p5_f5.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.6**  Barrel and container apparatus
+**p.6** — Bar and container assembly
 ![[_attachments/exam-experiment-Q2-italiano/exam-experiment-Q2-italiano_p6_f6.png]]
 <!--fig:end-->
 
 **Topic:** [[Thermodynamics]], [[Electromagnetic Induction]], [[Circuits]]
 **Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Graph Linearization (competenza)|Graph Linearization]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Magnet (object)|Magnet]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Magnet (object)|Magnet]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/16yhRuI2jX6QMR5wSbR1kgZ8_Evq1G8Tt/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Jzwu5_-Nj1XrRSKoY-XNJV2RWk5ry0Rs/view)

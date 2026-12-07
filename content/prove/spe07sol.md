@@ -533,441 +533,208 @@ Facendo il conto con coefficiente angolare massimo B0 e poi co
 
 <div class="qlang-split" data-lang="en"></div>
 
-**n-esima spira**
-
-1
-Responsibilities and Results
-
-When it's suspended, it springs
-The toy stretches out for his
-the same weight and for that
-The following information shall be provided:
-The following are the main features of the
-The individual spirals decrease
-From top to bottom
-decrease in weight
-the force of traction. When the
-The spring is discharged the spires more in
-low, about a dozen, remain
-The two are joined without stretching.1
-
-It's better to count the spires first.
-The first is to deform the latter to make the
-Hook, as recommended
-in the text; one can appreciate up to
-a quarter or a fifth of a spire.
-Total number of spires
-It'll be used to find the mass of the spring.
-
-- Experimentally, the function $\Delta y$ = f (n) is obtained, where $\Delta y$ is the length taken vertically by the single
-n-eighth discharge spring, and n is the number of underlying spires (see Figure 1).
-When the spring is suspended, the end point of the hook should be on the same vertical as the start of the first spindle, if
-He wants to have a whole number of expired expirations. On the paper meter fixed to the reel, which hangs vertically along the
-If the spinning is in contact with the spins, the position y of each individual spinning is read, or rather the position of the point of each spinning that
-It is aligned with the starting point of the first, for example where it is detached from the supporting reel, or with a
-other point chosen as a reference. You read the y-positions of the exhaust spring's spires. The figure suggests that
-The number of spires from the bottom and including the one that is deformed and whose $“\Delta y”$ is under consideration in the n spires. $\Delta y$
-The length of the spire is expressed as the length of the spire plus its thickness.
-Table I shows some results for a spring of mass 103,62 g (measured by weight) and 87,5 spires. It was appreciated by the
-It's a millimeter.
-The graph of the elongations of a single spire can be constructed according to the underlying spires. Il
-The spring's behavior seems very regular, but the spots are a little bit missing, also because you can't
-appreciate variations in length $\Delta y$ less than 0,5 mm. However, the graph appears clearly straight and you can
-ricavare l’equazione $\Delta y$ = A0 + B0 n. It's much more convenient to get a linear regression with the calculator.
-The straight graph for the discharge spring does not pass through the source, and crosses the axis of the axis at a point corresponding to
-Not a ten-horse. In fact, the lower spires of the spring do not deform by their weight. The equation
-The number of lines of the line expresses the physical relationship between number of turns and elongation only by n> no. For n $\leq$ no, with the formula si
-They would get negative or zero values, whereas in reality each $\Delta y$ corresponds to the single thickness s of a spire (s = spring length)
-/ total number of spires)
-The function $\Delta y$ = f (n) is: for 0 < n $\leq$ n0, $\Delta y$ = s; for n0 < n $\leq$ nmax, $\Delta y$ = A0 + B0 n
-
-Example: n0 = 11; spring length = 50 mm, total number of spires = 87,5; s = 0,57 mm
-For 0 < n $\leq$ 11, $\Delta y$ = 0,57 mm
-for 11 < n $\leq$ nmax, $\Delta y$ = A0 + B0 n , with A0 = -3,72 mm $\approx$ - 3,7 mm , B0 = 0,332 mm (manual chart)
-A0 = - 2,56 mm $\approx$ -2,6 mm , B0 = 0,301 mm (by calculator)
-
-The term with greater uncertainty is A0.
-
-1 In the manufacture of some springs, all the spires are re-worked so that the ends are joined to the ends of the spires.
-Other things: so, to unwind the spires, you need a certain force, which in slang is called force of pretence. In this case,
-Whatever its origin, this precompression force is equal to the weight of a dozen spires.
-Notwithstanding the provisions of this Article,
-N-third spiral
-Metro of
-paper
-Figure 1
-Other axes
-y
-
-2
-Table I
-
-with weight: mass of 12 round 1 = 38,2 g; mass of 12 round 2 = 42,7 g; mass of spring = 103,62 g
-Number n
-di
-Breathing
-y
-Downloading
-(mm)
-y
-(round1)
-(mm)
-y
-(round 2)
-(mm)
-
-$\Delta y$
-- It's off.
-(mm)
-$\Delta y$
-(Rounds 1)
-(mm)
-$\Delta y$
-(Rounds 2)
-(mm)
-
-Uncertainty (mm)
-$\pm$ 0,5
-$\pm$ 0,5
-$\pm$ 0,5
-
-$\pm$ 1
-$\pm$ 1
-$\pm$ 1
-51
-0
-0
-0
-
-50
-10
-21
-22
-
-10
-21
-22
-
-49
-23,5
-43,5
-45,5
-
-13,5
-22,5
-23,5
-
-48
-35,5
-64
-67
-
-12
-20,5
-21,5
-
-47
-47
-84
-89
-
-11,5
-20
-22
-
-46
-58
-104
-110
-
-11
-20
-21
-
-45
-69
-124
-130
-
-11
-20
-20
-
-44
-80
-143
-151
-
-11
-19
-21
-
-43
-89,5
-162
-170,5
-
-9,5
-19
-19,5
-
-42
-99
-180,5
-190
-
-9,5
-18,5
-19,5
-
-41
-109
-200
-210
-
-10
-19,5
-20
-
-40
-118,5
-218
-230
-
-9,5
-18
-20
-
-39
-127
-235
-248,5
-
-8,5
-17
-18,5
-
-38
-136
-253
-267
-
-9
-18
-18,5
-
-37
-144
-271
-286
-
-8
-18
-19
-
-36
-153
-288
-304
-
-9
-17
-18
-
-35
-160
-304
-321,5
-
-7
-16
-17,5
-
-34
-168
-321
-339,5
-
-8
-17
-18
-
-33
-176
-338
-357
-
-8
-17
-17,5
-
-32
-183
-353,5
-374
-
-7
-15,5
-17
-
-31
-189,5
-369
-391
-
-6,5
-15,5
-17
-
-30
-196
-385
-408
-
-6,5
-16
-17
-
-29
-203
-400,5
-424
-
-7
-15,5
-16
-
-28
-208
-415
-439
-
-5
-14,5
-15
-
-27
-213,5
-429
-455
-
-5,5
-14
-16
-
-26
-219,5
-444
-471
-
-6
-15
-16
-
-25
-224,5
-458
-486
-
-5
-14
-15
+nth turn
+
+1 Answers and Results
+
+When suspended, the toy spring stretches under its own weight and under the weight of any washers used as a load; the extensions of the individual coils decrease from top to bottom as the weight acting as the tensile force decreases. When the spring is unloaded, the lowest coils—about ten in number—remain in contact with one another without stretching.1
+
+It is advisable to count the turns before deforming the last one to form the hook, as recommended in the text; it is possible to resolve up to 1⁄4 or 1/5 of a turn. The total number of turns will then be used to determine the mass of the spring.
+
+- Determine experimentally the function $\Delta y$ = f (n), where $\Delta y$ is the length assumed in the vertical direction by the single
+The n-th coil of the unloaded spring, and n is the number of coils below it (see Figure 1). When the spring is suspended, the end point of the hook should lie on the same vertical line as the starting point of the first coil, if an integer number of coils is to be suspended. On the paper scale attached to the ruler, which hangs vertically along the spring in contact with the coils, the position y of each individual coil is read—or more precisely, the position of the point on each coil that is aligned with the starting point of the first coil, for example where the first coil leaves the support ruler, or with another point chosen as a reference. The positions y of the coils of the unloaded spring are read. The figure suggests numbering the coils from the bottom and including among the n coils also the coil that deforms and whose $“\Delta y”$ is under examination. $\Delta y$ represents the elongation of the coil plus its thickness. Table I gives some results for a spring with a mass of 103.62 g (measured with a balance) and 87.5 coils. Measurements were made to a resolution of 1⁄2 millimetre. One can proceed by plotting the elongations of a single coil as a function of the number of coils below it. The spring's behaviour seems very regular, but the points are somewhat scattered, also because variations in the length $\Delta y$ smaller than 0.5 mm cannot be detected. Nevertheless, the graph appears clearly linear, and from it the equation $\Delta y$ = A0 + B0 n can be derived. It is much more convenient to obtain a linear regression using a calculator. The straight-line graph for the unloaded spring does not pass through the origin and crosses the abscissa axis at a point corresponding to no coils (about ten coils). In fact, the lowest coils of the spring do not deform under the effect of their own weight. The equation of the straight line expresses the physical relationship between the number of coils and the elongation only for n > no. For n $\leq$ no, the formula would yield negative or zero values, whereas in reality each $\Delta y$ corresponds to the thickness s of a single coil only (s = spring length / total number of coils). The function $\Delta y$ = f(n) is: for 0 < n $\leq$ n0, $\Delta y$ = s; for n0 < n $\leq$ nmax, $\Delta y$ = A0 + B0 n
+
+Example: n0 = 11; spring length = 50 mm, total number of coils = 87.5; s = 0.57 mm for 0 < n $\leq$ 11, $\Delta y$ = 0.57 mm for 11 < n $\leq$ nmax, $\Delta y$ = A0 + B0 n, with A0 = -3.72 mm $\approx$ -3.7 mm, B0 = 0.332 mm (from manual graph) A0 = -2.56 mm $\approx$ -2.6 mm, B0 = 0.301 mm (from calculator)
+
+The term with the greatest uncertainty is A0.
+
+1 In the manufacturing process of some springs, all the coils are "re-twisted" so that they remain joined to one another; therefore, a certain force is required to separate the coils—a force that, in technical jargon, is called the pre-tension force. In this case, whatever its origin, this pre-compression force is equivalent to the weight of about ten coils. n coils n-th coil Paper ruler Figure 1 y-axis
+
+2 Table I
+
+With a balance: mass of 12 washers 1 = 38.2 g; mass of 12 washers 2 = 42.7 g; spring mass = 103.62 g Number n of turns y Discharge (mm) y (washers1) (mm) y (washers2) (mm)
+
+$\Delta y$ discharge. (mm) $\Delta y$ (washers 1) (mm) $\Delta y$ (washers 2) (mm)
+
+Uncertainty (mm) $\pm$ 0.5 $\pm$ 0.5 $\pm$ 0.5
+
+$\pm$ 1 $\pm$ 1 $\pm$ 1 51 0 0 0
+
+50 10 21 22
+
+10 21 22
+
+49 23,5 43,5 45,5
+
+13,5 22,5 23,5
+
+48 35,5 64 67
+
+12 20,5 21,5
+
+47 47 84 89
+
+11,5 20 22
+
+46 58 104 110
+
+11 20 21
+
+45 69 124 130
+
+11 20 20
+
+44 80 143 151
+
+11 19 21
+
+43 89,5 162 170,5
+
+9,5 19 19,5
+
+42 99 180,5 190
+
+9,5 18,5 19,5
+
+41 109 200 210
+
+10 19,5 20
+
+40 118,5 218 230
+
+9,5 18 20
+
+39 127 235 248,5
+
+8,5 17 18,5
+
+38 136 253 267
+
+9 18 18,5
+
+37 144 271 286
+
+8 18 19
+
+36 153 288 304
+
+9 17 18
+
+35 160 304 321,5
+
+7 16 17,5
+
+34 168 321 339,5
+
+8 17 18
+
+33 176 338 357
+
+8 17 17,5
+
+32 183 353,5 374
+
+7 15,5 17
+
+31 189,5 369 391
+
+6,5 15,5 17
+
+30 196 385 408
+
+6,5 16 17
+
+29 203 400,5 424
+
+7 15,5 16
+
+28 208 415 439
+
+5 14,5 15
+
+27 213,5 429 455
+
+5,5 14 16
+
+26 219,5 444 471
+
+6 15 16
+
+25 224,5 458 486
+
+5 14 15
 
 24
 
-471
-500
+471 500
 
-13
-14
+13 14
 
 23
 
-485
-515
+485 515
 
-14
-15
+14 15
 
 22
 
-498
-529
+498 529
 
-13
-14
+13 14
 
 21
 
-511
-543
+511 543
 
-13
-14
+13 14
 
 20
 
-523
-556,5
+523 556,5
 
-12
-13,5
+12 13,5
 
 19
 
-536
-570
+536 570
 
-13
-13,5
+13 13,5
 
 18
 
-549
-584
+549 584
 
-13
-14
+13 14
 
 17
 
-560
-596,5
+560 596,5
 
-11
-12,5
+11 12,5
 
 16
 
-571
-608,5
+571 608,5
 
-11
-12
+11 12
 
 15
 
-582,5
-621,5
+582,5 621,5
 
-11,5
-13
+11,5 13
 
 14
 
-594
-633,5
+594 633,5
 
-11,5
-12
+11,5 12
 
 13
 
-604
-645
+604 645
 
-10
-11,5
+10 11,5
 
 12
 
@@ -981,63 +748,41 @@ $\pm$ 1
 
 11,5
 
-Determine the mass of the spring with the least possible uncertainty.
-Example of results for a spring of mass 103,62 g (measured by weight), and 87,5 spires. It's been appreciated a millimeter.
+Determine the mass of the spring with the smallest possible uncertainty. Example of results for a spring with a mass of 103.62 g (measured with a scale) and 87.5 turns. A half millimetre was read.
 
-The following procedure (I):
+Procedure (I):
 
-From the y positions the lengths $\Delta y$ (= elongation + thickness) of each individual spire or of groups of spires are obtained
-consecutive (e.g. 5 turns) both for the unloaded spring and for the spring loaded with 12 washers. Using the same axes, the
+From the y positions, the lengths $\Delta y$ (= extension + thickness) of each individual coil turn, or of small groups of consecutive turns (e.g., 5 turns), are obtained for both the unloaded spring and the spring loaded with 12 washers. They are constructed with the same axes the
 
-3
-two graphs of length $\Delta y$ according to the number n of underlying spires and the figure suggests how to count these
-ultime, così da avere lunghezze $\Delta y$ crescenti al crescere di n. By grouping multiple spires (e.g. 5) a minor is obtained
-scattering of the dots. The two graphs are straight and (almost) parallel to each other.
-The spring does not appear to be hysterical; it can be assumed that at the same length as a single spiral or a group of spirals
-the force of traction on the spire is the same. For each elongation value, between the two corresponding spire numbers
-So there's a difference in the two graphs, which is the same everywhere if the graphs are parallel, and that expresses the number of spins that
-They weigh like the twelve swords. The spires all look the same in shape, size and material, and so by the number of spires,
-The total of the springs is easily collected as the whole spring weighs.
+Two graphs of the lengths $\Delta y$ as a function of the number n of underlying turns, and the figure suggests how to count these turns so that the lengths $\Delta y$ increase as n increases. By grouping several turns (e.g., 5), one obtains less scatter of the points. The two graphs are straight lines and are (approximately) parallel to each other. The spring does not appear to exhibit hysteresis; one may assume that, for the same elongation of a single turn or of a group of turns, the tensile force on the turn is the same. For each elongation value, there is a difference between the two corresponding turn counts in the two graphs; if the graphs are parallel, this difference is the same everywhere and represents the number of turns that weigh as much as the twelve washers. The turns all appear identical in shape, size, and material; therefore, from the total number of turns in the spring, one can easily determine how much the entire spring weighs.
 
-Example2 with type 1 roundings.
-The weight of the round 1 = 38,2 $\pm$ 0,1 g; total number of spires = 87,5 $\pm$ 0,25 spires
-From the manual graph $(\Delta y$ vs n) : n discharge - n load = 30 $\pm$ 2 spires
-The weight of the spring = 38,2 $\cdot$ 87,5 / 30 = 111,42 g
-Uncertainty % = 0,26% + 0,29% + 6,67% = 7,22% of the mass of the spring = 111 $\pm$ 7 g
+Example 2 with the washers of “type 1”. Washer mass 1 = 38.2 $\pm$ 0.1 g; total number of turns = 87.5 $\pm$ 0.25 turns. From the manual graphs $(\Delta y$ vs n): n discharge - n charge = 30 $\pm$ 2 turns. Spring mass value = 38.2 $\cdot$ 87.5 / 30 = 111.42 g. Uncertainty % = 0.26% + 0.29% + 6.67% = 7.22%. Spring mass = 111 $\pm$ 7 g.
 
-From the overall length graphs of 5 consecutive spires in function of n, the uncertainty of the value of (n discharge - n charge)
-decreases and so does the mass:
-n scarica - n carica = 31,8 $\pm$ 0,6 spire massa molla = 105 $\pm$ 2 g
+From the graphs of the total length of 5 consecutive turns as a function of n, the uncertainty in the value of (n discharge - n charge) decreases, and so does the uncertainty in the mass: n discharge - n charge = 31.8 $\pm$ 0.6 turns, spring mass = 105 $\pm$ 2 g
 
-Or with the calculator, you do the two linear regressions of $\Delta y$ as a function of n. From the coefficients of the relations $\Delta y$ = A1
-+ B1 n and $\Delta y$ = A0 + B0 n , with spring load and discharge, the difference between the n axes can be obtained at $\Delta y$. Il
-The result is unique if the lines are parallel, that is, if B1 = B0.
+Alternatively, using a calculator, one can perform the two linear regressions of $\Delta y$ as a function of n. From the coefficients of the relationships $\Delta y$ = A1 + B1 n and $\Delta y$ = A0 + B0 n, with the spring loaded and unloaded, one can derive the difference between the n-values for equal $\Delta y$. The result is unique if the lines are parallel, that is, if B1 = B0.
 
-I'll give you an example.
-Spring unloaded : A0 = -2.5627 ; B0 = 0.30115
-Loaded bag with type 1: A1 = 6,8088; B1 = 0,28864
-(Low load with type 2 and type 3 swirls; A2 = 7,9126; B2 = 0,2880; A3 = 7,157; B3 = 0,3037)
+Example. Unloaded spring: A0 = -2.5627; B0 = 0.30115. Loaded spring with type 1 washers: A1 = 6.8088; B1 = 0.28864 (Loaded spring with type 2 and 3 washers; A2 = 7.9126; B2 = 0.2880; A3 = 7.157; B3 = 0.3037)
 
-The two angular coefficients B are slightly different for charge and not.
-By calculating with the maximum angular coefficient B0 and then co
+The two angular coefficients B turn out to be slightly different for the spring under load and for the spring not under load. If you calculate using the maximum angular coefficient B0 and then co
 
 <!--fig:start-->
-**p.1** — Molla giocattolo sospesa con metro e spire
+**p.1** — Suspended toy spring with ruler and coils
 ![[_attachments/spe07sol/spe07sol_p1_f1.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.3**  Extension chart according to the number of spires
+**p.3** — Graph of elongation versus number of turns
 ![[_attachments/spe07sol/spe07sol_p3_f2.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.4**  Graph of positions y by spires
+**p.4** — Graph of position y as a function of turns
 ![[_attachments/spe07sol/spe07sol_p4_f3.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.4** — Schema allungamento complessivo contro numero rondelle
+**p.4** — Overall elongation vs. number of washers
 ![[_attachments/spe07sol/spe07sol_p4_f4.png]]
 <!--fig:end-->
 

@@ -347,4 +347,3 @@ For most of the time, each nanoparticle is surrounded by vapor rather than by wa
 **Objects:** [[Sphere (object)|Sphere]], [[Electron (object)|Electron]], [[Bubble (object)|Bubble]], [[Capacitor (object)|Capacitor]], [[Inductor (object)|Inductor]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1WVeZUkOxA16L_egWhQ-0GOCMTmyGWssm/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/181XaRk8rlzLuC3eafGZXvO2xQi54tabZ/view)
-

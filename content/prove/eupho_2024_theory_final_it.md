@@ -59,6 +59,7 @@ b) (2 pts) Sketch the graph $v_e(\mu)$. Indicate important features of the graph
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Disk (object)|Disk]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1QjyGeBFDM5eoUEYaJrA3_BUgQ4o2ke5m/view)
+**Answer:** **a) if πμ ≤ ln(3/2) the puck slides along the whole wall: v_e = v₀ e^(−πμ); if πμ > ln(3/2) it starts rolling without sliding: v_e = 2v₀/3 · b) v_e decreases exponentially from v₀ (μ = 0) down to 2v₀/3 at μ_c = ln(3/2)/π ≈ 0.13, then stays constant at 2v₀/3**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1YajXufatDXH1sR7i0og17hCBislwDjOi/view)
 
 
@@ -113,6 +114,7 @@ b) (5 pts) At a given instant, Alice can see a number of gifts moving away from 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1QjyGeBFDM5eoUEYaJrA3_BUgQ4o2ke5m/view)
+**Answer:** **a) (i) l_B = 16cΔt₀/37 ≈ 0.432 cΔt₀ (gift speed v_B = 35c/37); (ii) Δt₁ = l_B/v_B = 16Δt₀/35 · b) N_outgoing/N_incoming = 18**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1YajXufatDXH1sR7i0og17hCBislwDjOi/view)
 
 

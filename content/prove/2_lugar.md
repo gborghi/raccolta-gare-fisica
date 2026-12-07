@@ -10,6 +10,8 @@ pdf: gare di altri paesi/Brasile/2006-2011/2_lugar.pdf
 cluster: Meccanica
 n_problemi: '1'
 tags:
+  - topic/newtonian-mechanics
+  - topic/astrophysics
   - kg/prova
   - anno/2006
   - paese/Brasile

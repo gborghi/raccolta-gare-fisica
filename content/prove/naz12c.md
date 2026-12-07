@@ -55,25 +55,25 @@ Si supponga ora di collocare un rivelatore, cioè un dispositivo che conta le pa
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Scattering elastico tra sfere** (Punti 100)
+Elastic scattering between spheres (100 points)
 
-Immaginiamo una sfera rigida, di raggio $R$, vincolata a restare fissa. It is surrounded by a beam of identical particles, also spherical and rigid, each with a radius $r$ and mass $m$. Le particelle hanno tutte la stessa velocità $\vec{v}$ cosicché non si urtano mai. Suppose the collisions between the bouncing particles and those of the accidental beam are negligible. The speed is large enough to allow for the consideration of straight trajectories, both before and after impact. The impact with the fixed sphere is perfectly elastic, and there are no tangential forces between the spheres in the impact.
+Let us imagine a rigid sphere of radius $R$, constrained to remain stationary. A beam consisting of a large number of identical particles strikes this sphere; the particles are also spherical and rigid, each having radius $r$ and mass $m$. All the particles have the same velocity $\vec{v}$, so they never collide with one another. Suppose also that collisions between the rebounding particles and those in the incident beam are negligible. The velocity is large enough that the trajectories can be regarded as straight lines both before and after the collision. The collisions with the fixed sphere are perfectly elastic, and no tangential forces act between the spheres during the collision.
 
-Consider the dimensions shown in the figure: $b$, called the 'impact parameter', and $\theta$, the angle formed between the direction of origin of the incident beam and the direction of the diffuse particle.
+Consider the quantities shown in the figure: $b$, called the "impact parameter", and $\theta$, the angle formed between the direction from which the incident beam comes and the direction of the scattered particle.
 
-1. Find the relation between $b$ and the angle $\theta$, that is, find the function $b(\theta)$.
+1. Find the relationship between $b$ and the angle $\theta$, that is, find the function $b(\theta)$.
 
-The beam has a circular cross section whose radius is much greater than the radius $r$ of the particles and also greater than the radius $R$ of the fixed sphere. The intensity of the beam, i.e. the number of particles affecting the unit of surface perpendicular to the beam, in the unit of time, shall be indicated by $I$ and $I$ shall be assumed to be uniform and constant.
+The beam has a circular cross-section whose radius is much greater than the radius $r$ of the particles and also greater than the radius $R$ of the fixed sphere. Let $I$ denote the beam intensity, that is, the number of particles that strike, per unit time, a unit area oriented perpendicular to the beam; assume that $I$ is uniform and constant.
 
-2. The number of diffuse particles $dn_d(\theta)$ in the unit time is given at an angle between $\theta$ and $\theta + d\theta$. For what value of $\theta$ does the $dn_d(\theta)/d\theta$ function have the maximum?
+2. Find the number $dn_d(\theta)$ of scattered particles per unit time, with an angle between $\theta$ and $\theta + d\theta$. For which value of $\theta$ does the function $dn_d(\theta)/d\theta$ attain its maximum?
 
-Now suppose we place a detector, that is, a device that counts balls in transit through a certain surface, at a distance $D$ from the fixed sphere and at an angle $\theta$ from the incident beam. Assume that the sensitive area of the detector is a square that is obviously arranged perpendicular to the direction from which the diffuse particles come. The side of the square, $\ell$, is much larger than the $R$ and $r$ radii and at the same time much smaller than $D$: $r, R \ll \ell \ll D$. Note that in Figure 2 the scale is very small compared to Figure 1.
+Suppose now that a detector—that is, a device that counts the balls passing through a certain surface—is placed at a distance $D$ from the fixed sphere and at an angle $\theta$ relative to the incident beam. Suppose that the sensitive area of the detector is a square, which is obviously oriented perpendicular to the direction from which the scattered particles come. Let the side of the square, $\ell$, be much greater than the radii $R$ and $r$ and at the same time much smaller than $D$: $r, R \ll \ell \ll D$. Note that in Figure 2 the scale is much reduced compared with Figure 1.
 
-3. The detector count rate, $n_r$, i.e. the number of counts in the unit time, is calculated.
+3. Calculate the detector count rate, $n_r$, that is, the number of counts per unit time.
 
-4. How does the count rate depend on the area of the detector's sensitive region? For which angle $\theta$ does the count rate have the maximum value? How does $n_r$ depend on $D$?
+4. How does the count rate depend on the area of the sensitive region of the detector? At what angle $\theta$ does the count rate reach its maximum value? How does $n_r$ depend on $D$?
 
-5. Consider a time interval $\Delta t$ long enough to affect a very large number of particles on the fixed sphere. What is the average value of the force that particles exert on the sphere?
+5. Consider a time interval $\Delta t$ that is long enough for a very large number of particles to impinge on the fixed sphere. What is the average value of the force exerted by the particles on the sphere?
 
 <!--fig:start-->
 ![[_attachments/Naz12C/Naz12C_p1_f1.png]]
@@ -89,6 +89,7 @@ Now suppose we place a detector, that is, a device that counts balls in transit 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Sphere (object)|Sphere]], [[Ball (object)|Ball]], [[Particle Beam (object)|Particle Beam]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1J-FBhe8va-0iaOoY_3f9TV6qaqzrg_B4/view)
+**Answer:** **1) b = (R + r) sin(θ/2) · 2) dn_d = ½ Iπ(R + r)² sin θ dθ · 3) n_r = I(R + r)²ℓ/(4D²) · 4) proportional to the sensitive area and to 1/D², independent of θ: the sphere scatters like an isotropic source · 5) ⟨F⟩ = Iπ(R + r)² m v**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1vuc0nT_XQn2pfXwhJxskKqshPjf8tj0S/view)
 
 
@@ -135,31 +136,31 @@ I risultati per i due barattoli sono mostrati nel grafico riprodotto nella pagin
 
 <div class="qlang-split" data-lang="en"></div>
 
-The radiation balance of the material is measured in the following way:
+**Radiation–Matter Equilibrium** (100 Points)
 
-You may have often noticed that an object exposed to the sun warms up very quickly, especially if it is dark in color. To investigate the phenomenon, the following simple experiment was conducted:
+You will often have noticed that an object exposed to sunlight heats up very rapidly, especially if it is dark in color. To investigate the phenomenon, the following simple experiment was carried out:
 
-- two identical cylindrical vessels, with a thin metallic side wall painted outwardly in black and white paint, respectively, were exposed under identical lighting conditions to the light of a filament lamp illuminating its side surface;
-- temperatures were recorded every 5 seconds by a thermometric sensor, which was placed in contact with the inner surface of each bottle on the side of the illuminated part; the data were collected in real time by a calculator through an appropriate interface;
-- after some time, when the temperatures of the two bottles appeared to have stabilized, the lamp was turned off and turned off, while the online temperature recording continued until the temperatures showed that they had stabilized again.
+- Two identical cylindrical jars, each having a thin metal side wall painted on the outside with black paint and white paint respectively, were exposed, under identical lighting conditions, to the light of an incandescent filament lamp that illuminated their side surfaces;
+- The temperatures were recorded every 5 s by a temperature sensor placed in contact with the inner surface of each jar on the side of the illuminated portion; the data were collected in real time by a computer via an appropriate interface;
+- After some time, when the temperatures of the two jars appeared to have roughly stabilized, the lamp was turned off and moved away, while online recording of the temperatures continued until the temperatures indicated that they had stabilized again.
 
-The results for the two bottles are shown in the graph shown on the following page.
+The results for the two jars are shown in the graph reproduced on the following page.
 
-1. The temperature trend shall be carefully examined for each barrel in relation to time and the relevant temperature and time values shall be reported on the summary sheet with an accuracy of 1°C and 10 s respectively. In particular:
-- the ambient temperature, assumed to be uniform, initial $T_{ai}$ and final $T_{af}$,
-- the equilibrium temperature of the light bulb on $T_{eq}$,
-- the half-life temperatures for both phases, i.e. the temperature $T^{[1/2]}_{risc}$ which is halfway between $T_{ai}$ and $T_{eq}$, and the temperature $T^{[1/2]}_{raff}$ which is halfway between the temperature at the time the cooling phase begins and $T_{af}$,
-- the corresponding $\tau_{risc}$ and $\tau_{raff}$ halving times which run until the temperature becomes the temperature of halving in each phase, starting from the time when the temperature actually starts to rise or fall respectively.
+1. For each jar, carefully examine the temperature trend as a function of time, and record the relevant temperature and time values on the summary sheet with accuracies of 1°C and 10 s, respectively. In particular:
+- the ambient temperature, assumed to be uniform, with initial value $T_{ai}$ and final value $T_{af}$,
+- the equilibrium temperature with the lamp on $T_{eq}$,
+- The half-way temperatures for both phases, namely the temperature $T^{[1/2]}_{risc}$ that is halfway between $T_{ai}$ and $T_{eq}$, and the temperature $T^{[1/2]}_{raff}$ that is halfway between the temperature at the moment when the cooling phase begins and $T_{af}$,
+- The corresponding half-life times $\tau_{risc}$ and $\tau_{raff}$, which elapse until the temperature reaches the half-life temperature in each phase, starting from the moment when the temperature actually begins to rise or, respectively, to fall.
 
-2. An expression of the total energy exchange in the unit of time and, introducing appropriate coefficients of proportionality for conduction and irradiation, of the corresponding temperature change shall therefore be written. The coefficients introduced are clearly defined and the expression of the function describing the temperature trend over time, starting from the moment the cooling begins, is obtained. For clarity, please indicate the coefficient for conduction $c$ and the coefficient for irradiation $\beta$.
+2. Therefore, write an expression for the total energy exchange per unit time and, by introducing appropriate proportionality coefficients for conduction and radiation, for the corresponding temperature change. Clearly define the coefficients introduced and derive the expression for the function describing how the temperature varies over time, starting from the instant at which cooling begins. For clarity, please denote the coefficient relating to conduction with the letter $c$ and the one relating to radiation with the letter $\beta$.
 
 It may be helpful to remember that $\int dx/x = \ln x$.
 
-3. The ratio of the half-life $\tau_{raff}$ of the two barrels in terms of the coefficients introduced for conduction and irradiation respectively shall be written and the numerical value given.
+3. Write the ratio of the half-life values $\tau_{raff}$ of the two jars in terms of the coefficients introduced respectively for conduction and radiation, and give its numerical value.
 
-4. The expression of the total energy exchange in the unit time and the corresponding temperature change is written. The equilibrium temperature shall be expressed in terms of the coefficients introduced in point 2 and the term due to the absorption of the energy radiated by the lamp, defined by an appropriate absorption coefficient of that energy.
+4. Write the expression for the total energy exchange per unit time and for the corresponding temperature change. Express the equilibrium temperature in terms of the coefficients introduced in point 2 and of the term due to the absorption of the energy radiated by the lamp, defined by means of an appropriate absorption coefficient for that energy.
 
-5. Using the data extracted from the graph and the calculated ratios between the various coefficients introduced, the ratio of the radiation absorption coefficients in the black and white bottle is estimated. Recalling that for the same body, the absorption coefficients are equal to those of radiation emission, the ratio of energy lost by conduction to that lost by radiation is estimated in each barrel.
+5. Using the data extracted from the graph and the ratios calculated among the various coefficients introduced, estimate the ratio between the radiation absorption coefficients in the black jar and the white jar. Recalling that, for the same body, the absorption coefficients are equal to the radiation emission coefficients, estimate, in each jar, the ratio between the energy lost by conduction and the energy lost by radiation.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Differential Equations (metodo)|Differential Equations]]
@@ -254,4 +255,5 @@ Consider, henceforth, that $R$ is completely negligible and therefore directly $
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Coil (object)|Coil]], [[Magnet (object)|Magnet]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1J-FBhe8va-0iaOoY_3f9TV6qaqzrg_B4/view)
+**Answer:** **1) α = 2β · 2) RI + L dI/dt = πa²αB₀ v(t) · 3) with R = 0, dΦ/dt = 0: Φ = πa²B₀(1 − αz) + LI is constant · 4) I(t) = (παB₀a²/L) z(t) · 5) F_z = −kz with k = 4π²β²B₀²a⁴/L; mz̈ = −kz − mg: harmonic oscillator, T = √(mL)/(βB₀a²) · 6) z(t) = z₀(1 − cos ωt), z₀ = −mgL/(4π²β²B₀²a⁴) · 7) |I_max| = mg/(πβB₀a²), at the lowest position z_min = 2z₀**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1vuc0nT_XQn2pfXwhJxskKqshPjf8tj0S/view)

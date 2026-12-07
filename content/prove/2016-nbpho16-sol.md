@@ -10,6 +10,15 @@ pdf: gare di altri paesi/Nordic-Baltic/all/2016 NBPhO16-sol.pdf
 cluster: Meccanica
 n_problemi: '5'
 tags:
+  - topic/newtonian-mechanics
+  - topic/conservation-of-energy
+  - topic/wave-optics
+  - topic/oscillations-e-waves
+  - topic/modern-quantum-physics
+  - topic/thermodynamics
+  - topic/elasticity-e-materials
+  - topic/circuits
+  - topic/electrostatics
   - kg/prova
   - anno/2016
   - paese/Nordic-Baltic

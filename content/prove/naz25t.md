@@ -85,37 +85,20 @@ mostrare che non può mai essere uguale a uno.
 
 <div class="qlang-split" data-lang="en"></div>
 
-P1 Ps = Positronium
-100 points
-The positron is the antiparticle of the electron: it has the same mass as the electron, but opposite electric charge; together with the electron it can form a "bound state" called positronium, similar to the hydrogen atom. Positronium(1), like the hydrogen atom, is held together by the Coulomb attraction force.
-For a classical system of two particles, the total non-relativistic energy $E$ can be obtained as the sum of the translational energy of the system, due to the motion of the center of mass (CM), and the internal energy $E_\text{int}$, due to the relative motion of the particles and the potential energy associated with their interaction.
-1. Show that the total energy of a system of two charged particles with masses $m_1$ and $m_2$ and charges $q_1$ and $q_2$ can be written, in terms of the velocity $\vec{v}_\text{CdM}$ of the CM and the relative velocity $\vec{v}_r$ of the two particles, as
+P1 Ps = Positronium 100 points The positron is the antiparticle of the electron: it has the same mass as the electron but an opposite electric charge; together with the electron, it can form a "bound state" called positronium, which is similar to the hydrogen atom. Positronium(1), like the hydrogen atom, is held together by the Coulomb attraction force. For a classical two-particle system, the non-relativistic total energy $E$ can be obtained as the sum of the system's translational energy, due to the motion of the center of mass (CdM), and the internal energy $E_\text{int}$, due to the relative motion of the particles and the potential energy associated with their interaction. 1. Show that the total energy of a two-particle system with masses $m_1$ and $m_2$ and charges $q_1$ and $q_2$ can be written, in terms of the velocity $\vec{v}_\text{CdM}$ of the CdM and the relative velocity $\vec{v}_r$ of the two particles, as
 
 $$E = \frac{1}{2}Mv_\text{CdM}^2 + \frac{1}{2}\mu v_r^2 + \frac{1}{4\pi\varepsilon_0}\frac{q_1 q_2}{r},$$
 
-where $M$ is the total mass and $\mu = m_1 m_2/M$ is called the reduced mass of the system.
-In atomic and nuclear physics it is convenient to use the electronvolt (eV) and its multiples as the unit of energy and the $\text{MeV}/c^2$ as the unit of mass. The atomic mass unit is $u = 931{.}5\ \text{MeV}/c^2$.
-2. Calculate the reduced mass of hydrogen and that of positronium, expressing them with four significant figures in the suggested units. Assume that the orbit of the electron around the proton in hydrogen or around the positron in positronium is circular and derive the relation between the radius of the orbit and the magnitude of the internal energy.
-According to non-relativistic quantum mechanics, the internal energy of the ground state of a system consisting of a positive particle with electric charge $e$ and a negative one with charge $-e$ is given by $E_\text{int} = -\dfrac{\mu e^4}{8h^2\varepsilon_0^2}$.
-3. Calculate the internal energy of the ground state of positronium. Using the classical relation derived above, calculate the radius to be associated with a positronium in the ground state.
-Unlike the hydrogen atom, positronium is unstable, because the electron and the positron can annihilate, transforming all their energy into photon energy. This process is intrinsically relativistic.
-Positronium in the ground state has a mean lifetime of $1{.}24 \times 10^{-10}$ s; the most probable annihilation is that into two photons.
-4. Calculate, in the COM reference frame, the energy of each photon emitted in the decay of positronium and the angle between the emission directions of the photons themselves.
-The positron is not stably present in our electron-rich world, but it can be produced thanks to the decays $\beta^+$ of some unstable isotopes, such as for example the isotope $^{18}$F of fluorine which decays into $^{18}$O, a positron and an electron neutrino: $^{18}\text{F} \to {}^{18}\text{O} + e^+ + \nu_e$ . The masses of $^{18}$F and $^{18}$O are respectively $18{.}000937$ u and $17{.}999161$ u while the mass of the neutrino is negligible.
-We now want to analyze the characteristics of the positron emitted in the decay of a fluorine nucleus at rest, in particular its minimum and maximum energy.
-5. Calculate the minimum value of the energy of the positron produced in the decay.
-6. Show that, in the decay of fluorine, the kinetic energy of the oxygen is negligible compared to its rest energy.
-CONTINUES $\Rightarrow$ (1)
-Positronium can exist in two states of different spin: the singlet state ($S = 0$) called para-positronium, in which the spin of the electron and of the positron are antiparallel, and the triplet state ($S = 1$) which takes the name of ortho-positronium. In this problem the para-positronium is discussed.
+where $M$ is the total mass and $\mu = m_1 m_2/M$ is called the reduced mass of the system. In atomic and nuclear physics, it is convenient to use the electronvolt (eV) and its multiples as the unit of energy and the $\text{MeV}/c^2$ as the unit of mass. The atomic mass unit has a value of $u = 931{.}5\ \text{MeV}/c^2$. 2. Calculate the reduced mass of hydrogen and that of positronium, expressing them with four significant figures in the suggested units. Assume that the electron's orbit around the proton in hydrogen or around the positron in positronium is circular, and derive the relationship between the orbital radius and the magnitude of the internal energy. According to non-relativistic quantum mechanics, the internal energy of the ground state of a system consisting of a positive particle with electric charge $e$ and a negative particle with charge $-e$ is given by $E_\text{int} = -\dfrac{\mu e^4}{8h^2\varepsilon_0^2}$. 3. Calculate the internal energy of the ground state of positronium. Using the classical relationship derived above, calculate the radius to be associated with positronium in its ground state. Unlike the hydrogen atom, positronium is unstable because the electron and the positron can annihilate, with all of their energy being converted into photon energy. This process is intrinsically relativistic. Positronium in its ground state has a mean lifetime of $1{.}24 \times 10^{-10}$ s; the most probable annihilation is into two photons. 4. In the center-of-mass frame, calculate the energy of each photon emitted in the decay of positronium and the angle between the directions of emission of the photons themselves. The positron is not stably present in our electron-rich world, but it can be produced through $\beta^+$ decays of certain unstable isotopes, such as the $^{18}$F isotope of fluorine, which decays into $^{18}$O, a positron, and an electron neutrino: $^{18}\text{F} \to {}^{18}\text{O} + e^+ + \nu_e$. The masses of $^{18}$F and $^{18}$O are $18{.}000937$ u and $17{.}999161$ u, respectively, while the mass of the neutrino is negligible. We now wish to analyze the characteristics of the positron emitted in the decay of a fluorine nucleus at rest, in particular its minimum and maximum energies. 5. Calculate the minimum value of the energy of the positron produced in the decay. 6. Show that, in the decay of fluorine, the kinetic energy of the oxygen nucleus is negligible compared with its rest energy. CONTINUED $\Rightarrow$ (1) Positronium can exist in two states with different spins: the singlet state ($S = 0$), called para-positronium, in which the spins of the electron and the positron are antiparallel, and the triplet state ($S = 1$), which is called ortho-positronium. This problem deals with para-positronium.
 
-This means that the speed of the oxygen is much less than $c$, hence it is non-relativistic; for its kinetic energy and its momentum the classical expressions can be used. Moreover, the maximum value of the energy of the emitted positron is obtained when the neutrino is emitted with negligible energy.
-7. Calculate the maximum value of the energy of the positron emitted in the decay, having shown that the kinetic energy of the oxygen is negligible compared with the relativistic energy of the positron.
-Positronium is not found in nature, but is produced artificially by making an electron and a positron collide:
-under the usual experimental conditions, the electron can be considered at rest, while the positron can have even high speed.
-In the largely prevalent case, the positronium forms almost at rest and the two photons produced in the annihilation therefore have the characteristics deduced in point 4. Now we want to examine the very different properties of the photons produced in the annihilation of a positronium in motion, possibly relativistic.
-8. Show that the directions of the photons produced in the annihilation of a positronium in motion are not collinear, except in one particular case. In this particular case, denoting by $v$ the magnitude of the velocity of the positronium, determine an expression for the ratio between the energies of the two photons produced, in terms of $\beta = v/c$, and show that it can never be equal to one.
+This means that the speed of the oxygen is much less than $c$, so it is non-relativistic; classical expressions can be used for its kinetic energy and its momentum. Moreover, the maximum value of the energy of the emitted positron is obtained when the neutrino is emitted with negligible energy. 7. Calculate the maximum value of the energy of the positron emitted in the decay, having shown that the kinetic energy of the oxygen is negligible compared with the relativistic energy of the positron. Positronium does not occur in nature but is produced artificially by colliding an electron and a positron: under usual experimental conditions, the electron can be regarded as at rest, while the positron may have even a high speed. In the vast majority of cases, positronium is formed almost at rest, and therefore the two photons produced in the annihilation have the characteristics deduced in point 4. Now we wish to examine the quite different properties of the photons produced in the annihilation of a positronium atom that is in motion—possibly relativistically. 8. Show that the directions of the photons produced in the annihilation of a moving positronium atom are not collinear, except in a particular case. In this particular case, let $v$ be the magnitude of the velocity of the positronium atom; determine an expression for the ratio of the energies of the two photons produced, in terms of $\beta = v/c$, and show that this ratio can never be equal to one.
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/15vD1RuN1-E9EIGPKyAOa9LyyiI0ZJ4Pw/view)
+**Topic:** [[Modern-Quantum Physics]], [[Special Relativity]], [[Nuclear & Particle Physics]]
+**Metodi:** [[Bohr Model & Quantization (metodo)|Bohr Model & Quantization]], [[Coulomb's Law (metodo)|Coulomb's Law]], [[Mass-Energy Equivalence (metodo)|Mass-Energy Equivalence]], [[Relativistic Energy-Momentum (metodo)|Relativistic Energy-Momentum]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Significant Figures (competenza)|Significant Figures]]
+**Objects:** [[Electron (object)|Electron]], [[Photon (object)|Photon]], [[Nucleus (object)|Nucleus]], [[Atom (object)|Atom]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/11ktdta7VcNjGZxqMzD8oVzUj1Zd3UwIo/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/15vD1RuN1-E9EIGPKyAOa9LyyiI0ZJ4Pw/view)
 
 
 
@@ -170,40 +153,7 @@ puntiforme posta al centro della sfera; la dimostrazione qui non è richiesta.
 
 <div class="qlang-split" data-lang="en"></div>
 
-P2
-A magnetic pool
-The following points shall be added:
-Two dielectric spheres of radius $r$ and mass $m$, uniformly charged, placed in the
-a uniform magnetic field region $\vec{B}$ oriented towards the positive side of the $z$ axis.
-Fixed a system of orthogonal Cartesian axes $(x, y, z)$, the spheres slide without rotating horizontally
-liscio $(x, y)$, perpendicolare al campo magnetico.
-The sphere A is moving $\vec{v}$ along the axis $x$, in a positive direction, as soon as the sphere B hits,
-The collision is central and elastic.
-The same initial conditions apply to two different cases.
-First case: the sphere A has a negative charge $-q$ and the sphere B a charge $+q$; furthermore the speed module
-The magnetic field intensity of the sphere A and the magnetic field intensity are such that electrostatic interaction can be neglected.
-1. Determine the speed of the sphere B immediately after the collision.
-2. After having made the necessary physical considerations, show geometrically, starting from a graphic representation, that after some time $\Delta t$ the two spheres collide again; determine the position of the
-centre of the B-sphere near the second impact, the $\Delta t$ interval and verify that it is still a collision
-The central.
-3. Whereas, in the event of a collision, the point of collision coincides with the centre of mass of the system
-(CdM), determining the shape and direction of the average speed of the CdM of the spheres between the first and third
-I'm going to hit you.
-[It can be found that the same result would be found considering any pair of impacts.]
-Secondly, both spheres have a charge of $q > 0$ and electrostatic interaction is no longer negligible.
-4. Write the system CdM motion equation.
-Whether $P_i$ (with $i = 1, 2, 3 \ldots$) the point at which the surfaces of the two spheres are in contact with the distant of $i$-exima
-The collision.
-5. Show that any two points $P_j$ and $P_k$ are chosen, their distance is always less than or equal to a value
-$D$ and determine $D$.
-Assessment of the initial hypothesis: one wonders whether such a pool can be achieved. Referring to the first
-In both cases, it is considered that billiard balls are spheres of radius $r \approx 3$ cm, mass $m \approx 200$ g and can be
-move at a speed $v \approx 3\ \text{m s}^{-1}$; then assume that the load on each ball is $q \approx 100$ nC.
-6. What value should the magnetic field intensity be for the hypothesis in the first case to be satisfied?
-7. What size should the pool be to make the first collisions?
-(2)
-For the spherical symmetry of the charge distribution and the fact that the sphere does not roll, the charge can be thought of as
-The point is placed at the centre of the sphere; the demonstration is not required here.
+P2 A Magnetic Billiard Table Points 100 Consider two dielectric spheres of radius $r$ and mass $m$, uniformly charged(2), placed in a region of uniform magnetic field $\vec{B}$ directed in the positive sense of the $z$ axis. With an orthogonal Cartesian coordinate system $(x, y, z)$ fixed, the spheres slide without rotating on the smooth horizontal plane $(x, y)$, which is perpendicular to the magnetic field. Sphere A is moving with velocity $\vec{v}$ along the $x$ axis in the positive direction at the instant it collides with sphere B, while B is practically at rest at the origin of coordinates; the collision is central and elastic. Under these same initial conditions, two different cases are examined. First case: sphere A has a negative charge $-q$ and sphere B has a charge $+q$; moreover, the magnitude of sphere A's velocity and the strength of the magnetic field are such that the electrostatic interaction can be neglected. 1. Determine the velocity of sphere B immediately after the collision. 2. After making the necessary physical considerations, show geometrically, starting from a graphical representation, that after a time $\Delta t$ the two spheres collide again; determine the position of the center of sphere B at the instant of the second collision, the interval $\Delta t$, and verify that this is still a central collision. 3. Bearing in mind that at the instant of a collision the point of impact coincides with the center of mass of the system (CdM), determine the magnitude and direction of the average velocity of the CdM of the spheres between the first and third collisions. [It can be verified that the same result would be obtained by considering any pair of collisions.] Second case: both spheres have charge $q > 0$, and the electrostatic interaction is no longer negligible. 4. Write the equation of motion of the CdM of the system. Let $P_i$ (with $i = 1, 2, 3 \ldots$) be the point at which the surfaces of the two spheres are in contact at the instant of the $i$-th collision. 5. Show that, whatever two points $P_j$ and $P_k$ are chosen, their distance is always less than or equal to a value $D$, and determine $D$. Evaluation of the initial hypothesis: the question arises as to whether such a billiard table can be realized. Referring to the first of the two cases, consider that billiard balls are spheres of radius $r \approx 3$ cm, mass $m \approx 200$ g, and can move at a speed $v \approx 3\ \text{m s}^{-1}$; suppose further that the charge on each ball has a magnitude of $q \approx 100$ nC. 6. What value should the magnetic field strength have for the hypothesis given in the first case to be satisfied? 7. What minimum dimensions should the billiard table have in order to allow the first collisions to occur? (2) Due to the spherical symmetry of the charge distribution and the fact that the sphere does not roll, the charge can be regarded as a point charge located at the center of the sphere; no proof is required here.
 
 **Topic:** [[Magnetism]], [[Conservation of Momentum]], [[Electrostatics]]
 **Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Conservation Laws (metodo)|Conservation Laws]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -303,4 +253,8 @@ Finally the roller, still connected to the spring, is launched with velocity $v_
 ![[_attachments/Naz25T/Naz25T_p4_f1.png]]
 <!--fig:end-->
 
+**Topic:** [[Rotational Dynamics]], [[Oscillations & Waves]], [[Newtonian Mechanics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Hooke's Law (metodo)|Hooke's Law]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Spring (object)|Spring]]
 **Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/15vD1RuN1-E9EIGPKyAOa9LyyiI0ZJ4Pw/view)

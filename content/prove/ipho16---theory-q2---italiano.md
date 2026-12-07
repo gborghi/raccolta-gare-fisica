@@ -40,7 +40,7 @@ Trovare il valore dei parametri $I_0$ e $R_{\text{int}}$.
 
 <div class="qlang-split" data-lang="en"></div>
 
-**A.1** Using the graph (Figure 1), it determines the $R_{on}$ resistance of the $X$ element in the upper branch of the characteristic curve $I-V$, and $R_{off}$ in the lower branch, respectively.
+**A.1** Using the graph (Figure 1), determine the resistance $R_{on}$ of element $X$ in the upper branch of the characteristic curve $I-V$, and $R_{off}$ in the lower branch, respectively.
 
 The intermediate branch is described by the equation
 
@@ -50,7 +50,7 @@ Find the values of the parameters $I_0$ and $R_{\text{int}}$.
 
 <!--fig:start-->
 ![[_attachments/IPhO16 - Theory Q2 - Italiano/IPhO16 - Theory Q2 - Italiano_p2_f1.png]]
-The following table shows the characteristics of the measurement of the measurement of the measurement of the measurement of the measurement of the measurement of the measurement of the measurement of the measurement of the measurement of the measurement of the measurement of the measurement of the measurement of the measurement of the measurement of the measurement of the measurement of the measurement of the measurement of the measurement of the measurement of the measurement of the measurement of the measurement of the measurement of the measurement of the measurement of the measurement of the measurement of the measurement of the measurement of the measurement of the measurement of the measurement of the measurement of the measurement.
+*I-V characteristic curve of nonlinear element X*
 <!--fig:end-->
 
 **Topic:** [[Circuits]], [[Electrostatics]]
@@ -339,6 +339,10 @@ Draw a sketch of the graph of the current $I_X(t)$ passing through the nonlinear
 *Voltage of the generator as a function of time*
 <!--fig:end-->
 
+**Topic:** [[Circuits]], [[Oscillations & Waves]]
+**Metodi:** [[Differential Equations (metodo)|Differential Equations]], [[Physical Modeling (metodo)|Physical Modeling]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Battery (object)|Battery]]
 **Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Ceup2ygIG6iTWFdE8OlJsb-p8yHg3xj5/view)
 
 

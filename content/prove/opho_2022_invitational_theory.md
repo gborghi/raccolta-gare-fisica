@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OPhO 2022 — Invitational Theory — Quesito 1" data-tags="kg/prova,paese/International,comp/OPhO,topic/thermodynamics,argomento/termodinamica,difficolta/5,multidisciplina/multi,object/gas,object/tank-container"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OPhO 2022 — Invitational Theory — Quesito 1" data-tags="kg/prova,paese/International,comp/OPhO,topic/thermodynamics,argomento/termodinamica,difficolta/5,multidisciplina/multi,object/gas,object/tank-container,topic/kinetic-theory"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -40,7 +40,7 @@ Under the assumptions made by part (b), Zed's device violates the second law of 
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
 **Metodi:** [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]], [[Statistical Averaging (metodo)|Statistical Averaging]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]], [[Ideal Gas Law (metodo)|Ideal Gas Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -68,11 +68,11 @@ Secondo le ipotesi di parte b, il dispositivo di Zed viola la seconda legge dell
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
 **Metodi:** [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]], [[Statistical Averaging (metodo)|Statistical Averaging]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]], [[Ideal Gas Law (metodo)|Ideal Gas Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OPhO 2022 — Invitational Theory — Quesito 2" data-tags="kg/prova,paese/International,comp/OPhO,topic/rotational-dynamics,argomento/meccanica,difficolta/5,multidisciplina/mono,object/disk"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OPhO 2022 — Invitational Theory — Quesito 2" data-tags="kg/prova,paese/International,comp/OPhO,topic/rotational-dynamics,argomento/meccanica,difficolta/5,multidisciplina/mono,object/disk,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -127,7 +127,7 @@ Il disco viene poi spostato su una superficie speciale con piccoli bump di altez
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OPhO 2022 — Invitational Theory — Quesito 3" data-tags="kg/prova,paese/International,comp/OPhO,topic/special-relativity,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/block,object/projectile"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OPhO 2022 — Invitational Theory — Quesito 3" data-tags="kg/prova,paese/International,comp/OPhO,topic/special-relativity,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/block,object/projectile,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -182,7 +182,7 @@ Secondo la meccanica classica (Newtonian), cosa succede al razzo? Si muove?
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OPhO 2022 — Invitational Theory — Quesito 4" data-tags="kg/prova,paese/International,comp/OPhO,topic/kinetic-theory,argomento/termodinamica,difficolta/5,multidisciplina/multi,object/gas,object/tank-container"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OPhO 2022 — Invitational Theory — Quesito 4" data-tags="kg/prova,paese/International,comp/OPhO,topic/kinetic-theory,argomento/termodinamica,difficolta/5,multidisciplina/multi,object/gas,object/tank-container,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -204,7 +204,7 @@ A cubical box of mass $M$ and side length $L$ sits on a horizontal, frictionless
 **Topic:** [[Kinetic Theory]], [[Thermodynamics]]
 **Metodi:** [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]], [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Statistical Averaging (metodo)|Statistical Averaging]], [[Ideal Gas Law (metodo)|Ideal Gas Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -225,11 +225,11 @@ Una scatola cubica di massa $M$ e lunghezza laterale $L$ si trova su un piano or
 **Topic:** [[Kinetic Theory]], [[Thermodynamics]]
 **Metodi:** [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]], [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Statistical Averaging (metodo)|Statistical Averaging]], [[Ideal Gas Law (metodo)|Ideal Gas Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OPhO 2022 — Invitational Theory — Quesito 5" data-tags="kg/prova,paese/International,comp/OPhO,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/atom"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OPhO 2022 — Invitational Theory — Quesito 5" data-tags="kg/prova,paese/International,comp/OPhO,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/atom,topic/mathematics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -422,53 +422,53 @@ where $\hat{\mathcal{H}} = \begin{pmatrix} E_0 & 0 \\ 0 & E_1 \end{pmatrix}$.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**T5: Calcolo quantistico**
+**T5: Informatica quantistica**
 
-In questo problema imparerai i fondamenti dei computer quantistici, nonché la fisica di come possono essere costruiti! Abbiamo cercato di fornire tutte le informazioni di base necessarie, ma se ritieni che qualche parte sia mancante o poco chiara, compila il modulo per i chiarimenti.
+In questo problema, imparerai i fondamenti dei computer quantistici, nonché la fisica che spiega come si possano costruire! Abbiamo cercato di fornire tutte le informazioni di base necessarie, ma se ritieni che qualche parte manchi o non sia chiara, compila il modulo per le chiarificazioni.
 
 ### Introduzione
 
-I fisici usano la notazione bra-ket per descrivere i vettori nei sistemi quantistici. Quando si usa un vettore $\vec{v}$ per descrivere uno stato quantistico, si può usare il ket, scritto come $|v\rangle$. Entrambe le notazioni seguenti sono equivalenti:
+I fisici utilizzano la notazione a parentesi per descrivere i vettori nei sistemi quantistici. Quando si usa un vettore $\vec{v}$ per descrivere uno stato quantistico, si può utilizzare il ket, scritto come $|v\rangle$. Entrambe le notazioni riportate di seguito sono equivalenti:
 
 $$\vec{v} = \begin{pmatrix} v_1 \\ v_2 \end{pmatrix} \quad\rightarrow\quad |v\rangle = \begin{pmatrix} v_1 \\ v_2 \end{pmatrix}$$
 
-Il bra, d'altra parte, è il trasposto coniugato del ket $\langle v| = (|v\rangle)^\dagger$. Dati due vettori $|v\rangle$ e $|w\rangle$, il bra-ket $\langle v|w\rangle = |v\rangle \cdot |w\rangle$ è il prodotto interno dei due vettori. Questa notazione sarà usata in tutto questo problema.
+Il bra, d'altra parte, è la trasposta coniugata del ket $\langle v| = (|v\rangle)^\dagger$. Dati due vettori $|v\rangle$ e $|w\rangle$, il braket $\langle v|w\rangle = |v\rangle \cdot |w\rangle$ è il prodotto scalare di entrambi i vettori. Questa notazione sarà utilizzata per tutto il problema.
 
-In qualsiasi dispositivo digitale, l'informazione è comunicata tramite 0 e 1, ovvero il codice binario. Le unità più semplici di questa informazione sono chiamate bit. Analogamente a un bit, il qubit può essere rappresentato come una combinazione lineare di due stati ortogonali: quantum-0 e quantum-1, che tipicamente sono $|0\rangle$ e $|1\rangle$. Qui,
+In qualsiasi dispositivo digitale, le informazioni vengono trasmesse tramite 0 e 1, ovvero il codice binario. Le unità più semplici di queste informazioni sono chiamate bit. Similmente a un bit, il qubit può essere rappresentato come una combinazione lineare di due stati ortogonali: quantum-0 e quantum-1, che di solito sono $|0\rangle$ e $|1\rangle$. Qui,
 
 $$|0\rangle = \begin{pmatrix} 1 \\ 0 \end{pmatrix}, \quad \text{and} \quad |1\rangle = \begin{pmatrix} 0 \\ 1 \end{pmatrix}.$$
 
-Tipicamente, scriviamo lo stato di un singolo qubit come
+Di solito, scriviamo lo stato di un singolo qubit come
 
 $$|\Psi\rangle = a\,|0\rangle + b\,|1\rangle,$$
 
 dove $a, b \in \mathbb{C}$, e $\langle \Psi | \Psi \rangle = 1$.
 
-**(a) (1 pt.)** Un qubit è preparato nello stato $a\,|0\rangle + b\,|1\rangle$.
+**(a) (1 pt.)** Un qubit viene preparato nello stato $a\,|0\rangle + b\,|1\rangle$.
 
 &nbsp;&nbsp;&nbsp;&nbsp;**(i)** Qual è la probabilità di misurare il qubit nello stato $|0\rangle$?
 
 &nbsp;&nbsp;&nbsp;&nbsp;**(ii)** Qual è la probabilità di misurare il qubit nello stato $|-\rangle = |0\rangle - |1\rangle$?
 
-*Suggerimento: se sei ancora confuso riguardo alla misurazione (è complicata!), dai un'occhiata a questo articolo di qiskit. Puoi ignorare tutte le parti con il codice, le riserveremo agli studenti di informatica che partecipano a OCSO.*
+*Suggerimento: se hai ancora delle difficoltà con le misurazioni (è complicato!), dai un'occhiata a questo articolo su Qiskit. Puoi ignorare tutte le parti con il codice; le terremo da parte per gli studenti di informatica che scrivono OCSO.*
 
-Una porta quantistica applica un operatore unitario a uno stato quantistico. L'applicazione di un operatore (talvolta chiamato porta) a uno stato di qubit può essere rappresentata nel diagramma qui sotto.
+Una porta quantistica applica un operatore unitario a uno stato quantistico. L'applicazione di un operatore (talvolta noto come porta) a uno stato di qubit può essere rappresentata nel diagramma sottostante.
 
 ![[OPhO_2022_Invitational_Theory_p8_f1.png]]
 
-dove $\hat{U}$ è un unitario locale poiché agisce solo su un singolo qubit. Esistono cinque porte importanti:
+Dove $\hat{U}$ è un'unitaria locale, poiché agisce solo su un singolo qubit. Ci sono cinque porte importanti:
 
 $$I = \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}, \quad X = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}, \quad Y = \begin{pmatrix} 0 & -i \\ i & 0 \end{pmatrix}, \quad Z = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}, \quad H = \begin{pmatrix} 1 & 1 \\ 1 & -1 \end{pmatrix}$$
 
-Qui, $I, X, Y, Z$ formano le quattro matrici di Pauli e $H$ è nota come porta di Hadamard, che useremo più avanti quando parleremo di entanglement.
+Qui, $I, X, Y, Z$ costituiscono le quattro matrici di Pauli, e $H$ è noto come porta di Hadamard, che utilizzeremo più avanti quando parleremo dell'entanglement.
 
-Per esempio, se $|\Psi\rangle = 0.6\,|0\rangle + 0.8\,|1\rangle$ e applichiamo la porta $X = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$, otteniamo
+Ad esempio, se $|\Psi\rangle = 0.6\,|0\rangle + 0.8\,|1\rangle$ e si applica la porta $X = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$, si ottiene
 
 $$X|\Psi\rangle = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}\begin{pmatrix} 0.6 \\ 0.8 \end{pmatrix} = \begin{pmatrix} 0.8 \\ 0.6 \end{pmatrix} = 0.8\,|0\rangle + 0.6\,|1\rangle.$$
 
-**(b) (1 pt.)** Un qubit è preparato nello stato $|\Psi\rangle = a\,|0\rangle + b\,|1\rangle$. Qual è la probabilità di misurare il qubit $\hat{U}|\Psi\rangle$ nello stato $|0\rangle$? Esprimi la tua risposta in termini di $a$, $b$ e delle proprietà dell'unitario $\hat{U}$.
+**(b) (1 pt.)** Un qubit viene preparato nello stato $|\Psi\rangle = a\,|0\rangle + b\,|1\rangle$. Qual è la probabilità di misurare il qubit $\hat{U}|\Psi\rangle$ nello stato $|0\rangle$? Esprimi la risposta in termini di $a$, $b$ e delle proprietà dell'operatore unitario $\hat{U}$.
 
-Il cuore dell'informazione quantistica risiede in ciò che possiamo fare con più di un singolo qubit. Se un qubit ha due dimensioni ($|0\rangle$ e $|1\rangle$), allora un sistema a due qubit può essere rappresentato in quattro dimensioni. Per un sistema a due qubit, lo stato può essere scritto come $a_0\,|00\rangle + a_1\,|01\rangle + a_2\,|10\rangle + a_3\,|11\rangle$, dove $|00\rangle, |01\rangle, |10\rangle, |11\rangle$ possono essere visti come i "vettori di base". Se abbiamo due qubit indipendenti, cioè $|\Psi_1\rangle = a\,|0\rangle + b\,|1\rangle$ e $|\Psi_2\rangle = c\,|0\rangle + d\,|1\rangle$, possiamo rappresentare il loro stato combinato usando il prodotto tensoriale, cioè
+Il cuore dell'informazione quantistica risiede in ciò che possiamo fare con più di un singolo qubit. Se un qubit ha due dimensioni ($|0\rangle$ e $|1\rangle$), allora un sistema a due qubit può essere rappresentato in quattro dimensioni. Per un sistema a due qubit, lo stato può essere scritto come $a_0\,|00\rangle + a_1\,|01\rangle + a_2\,|10\rangle + a_3\,|11\rangle$, dove $|00\rangle, |01\rangle, |10\rangle, |11\rangle$ può essere considerato come i "vettori di base". Se abbiamo due qubit indipendenti, cioè $|\Psi_1\rangle = a\,|0\rangle + b\,|1\rangle$ e $|\Psi_2\rangle = c\,|0\rangle + d\,|1\rangle$, possiamo rappresentare il loro stato combinato utilizzando il prodotto tensoriale, cioè
 
 $$\begin{aligned} |\Psi\rangle &= |\Psi_1\rangle \otimes |\Psi_2\rangle \\ &= (a\,|0\rangle + b\,|1\rangle) \otimes (c\,|0\rangle + d\,|1\rangle) \\ &= ac\,|00\rangle + ad\,|01\rangle + bc\,|10\rangle + bd\,|11\rangle. \end{aligned}$$
 
@@ -476,29 +476,29 @@ Qui, possiamo vedere che
 
 $$|00\rangle = |0\rangle \otimes |0\rangle = \begin{pmatrix} 1 \\ 0 \\ 0 \\ 0 \end{pmatrix}, \quad |01\rangle = |0\rangle \otimes |1\rangle = \begin{pmatrix} 0 \\ 1 \\ 0 \\ 0 \end{pmatrix}, \quad |10\rangle = |1\rangle \otimes |0\rangle = \begin{pmatrix} 0 \\ 0 \\ 1 \\ 0 \end{pmatrix}, \quad |11\rangle = |1\rangle \otimes |1\rangle = \begin{pmatrix} 0 \\ 0 \\ 0 \\ 1 \end{pmatrix}$$
 
-Nota che non ogni stato a due qubit può essere scritto come prodotto tensoriale. Quando questo accade, diciamo che sono entangled. Possiamo determinare immediatamente se uno stato è entangled calcolando la sua concorrenza, definita da
+Si noti che non ogni stato a due qubit può essere scritto come prodotto tensoriale. Quando ciò accade, si dice che gli stati sono intrecciati. Possiamo determinare immediatamente se uno stato è intrecciato calcolandone la concorrenza, definita da
 
 $$C = 2|a_0 a_3 - a_1 a_2|.$$
 
-Se $C = 0$, allora i due qubit sono separati e il sistema è separabile. Se $C = 1$, il sistema è massimamente entangled, come
+Se $C = 0$, allora i due qubit sono separati e il sistema è separabile. Se $C = 1$, il sistema è massimamente intrecciato, come
 
 $$\frac{1}{\sqrt{2}}|00\rangle + \frac{1}{\sqrt{2}}|11\rangle.$$
 
-Fisicamente, questo significa che una misurazione di un qubit porta direttamente a un "collasso" dell'altro qubit (questo è l'esempio classico mostrato nei media di divulgazione scientifica). Nota che $0 \le C \le 1$.
+Dal punto di vista fisico, ciò significa che una misurazione di un qubit porta direttamente a un "collasso" dell'altro qubit (questo è l'esempio classico mostrato nei media divulgativi). Si noti che $0 \le C \le 1$.
 
-Possiamo modificare la concorrenza usando un'operazione di controllo. Per esempio,
+Possiamo modificare la concorrenza utilizzando un'operazione di controllo. Ad esempio,
 
 ![[OPhO_2022_Invitational_Theory_p9_f1.png]]
 
-esegue la porta CNOT. L'unitario $X$ è applicato a $|b\rangle$ se $|a\rangle = 1$, altrimenti non viene fatto nulla. Cioè, abbiamo:
+Esegue la porta CNOT. L'unitario $X$ viene applicato a $|b\rangle$ se $|a\rangle = 1$, altrimenti non si fa nulla. Cioè, abbiamo:
 
 $$\begin{aligned} |00\rangle &\mapsto |00\rangle \\ |01\rangle &\mapsto |01\rangle \\ |10\rangle &\mapsto |11\rangle \\ |11\rangle &\mapsto |10\rangle. \end{aligned}$$
 
-La porta CNOT è un esempio di unitario globale, poiché agisce su più di un qubit. Gli unitari globali per i sistemi a 2 qubit possono essere scritti come una matrice $4 \times 4$. Per esempio, possiamo scrivere
+La porta CNOT è un esempio di unitario globale, poiché agisce su più di un qubit. Gli unitari globali per i sistemi a 2 qubit possono essere espressi come una matrice $4 \times 4$. Ad esempio, possiamo scrivere
 
 $$\text{CNOT} = \begin{pmatrix} 1 & 0 & 0 & 0 \\ 0 & 1 & 0 & 0 \\ 0 & 0 & 0 & 1 \\ 0 & 0 & 1 & 0 \end{pmatrix},$$
 
-dove $|00\rangle, \dots, |11\rangle$ formano i 4 vettori di base standard. Possiamo combinare unitari locali e globali per creare stati entangled. Per esempio, considera il seguente circuito:
+dove $|00\rangle, \dots, |11\rangle$ formano i 4 vettori di base standard. Possiamo combinare unitari locali e globali per creare stati intrecciati. Ad esempio, si consideri il seguente circuito:
 
 ![[OPhO_2022_Invitational_Theory_p10_f1.png]]
 
@@ -510,91 +510,91 @@ Dopo aver applicato la porta CNOT, lo stato diventa:
 
 $$|\Psi_{\text{out}}\rangle = \begin{pmatrix} 1 & 0 & 0 & 0 \\ 0 & 1 & 0 & 0 \\ 0 & 0 & 0 & 1 \\ 0 & 0 & 1 & 0 \end{pmatrix}\begin{pmatrix} \frac{1}{\sqrt{2}} \\ 0 \\ \frac{1}{\sqrt{2}} \\ 0 \end{pmatrix} = \begin{pmatrix} \frac{1}{\sqrt{2}} \\ 0 \\ 0 \\ \frac{1}{\sqrt{2}} \end{pmatrix} = \frac{1}{\sqrt{2}}|00\rangle + \frac{1}{\sqrt{2}}|11\rangle.$$
 
-Nota che possiamo evitare la moltiplicazione matriciale in quest'ultimo passaggio osservando cosa fa CNOT su ciascun termine di $|\Psi_{\text{middle}}\rangle$. CNOT non avrà effetto su $\frac{1}{\sqrt{2}}|00\rangle$ poiché il primo qubit è $|0\rangle$. CNOT avrà effetto su $\frac{1}{\sqrt{2}}|10\rangle$ poiché il primo qubit è un $|1\rangle$, quindi capovolgerà il secondo qubit in un $|1\rangle$, dandoci la mappa $\frac{1}{\sqrt{2}}|10\rangle \mapsto \frac{1}{\sqrt{2}}|11\rangle$.
+Si noti che in quest'ultimo passaggio possiamo evitare la moltiplicazione di matrici osservando cosa fa CNOT su ciascun termine di $|\Psi_{\text{middle}}\rangle$. CNOT non avrà alcun effetto su $\frac{1}{\sqrt{2}}|00\rangle$ poiché il primo qubit è $|0\rangle$. CNOT avrà un effetto su $\frac{1}{\sqrt{2}}|10\rangle$ poiché il primo qubit è un $|1\rangle$, quindi capovolgerà il secondo qubit in un $|1\rangle$, fornendoci la mappa $\frac{1}{\sqrt{2}}|10\rangle \mapsto \frac{1}{\sqrt{2}}|11\rangle$.
 
 **(c) (1 pt.)** Costruisci un circuito quantistico in cui lo stato di ingresso è $|00\rangle$ e lo stato di uscita è
 
 $$\frac{i}{\sqrt{2}}(|0\rangle - |1\rangle)$$
 
-usando solo le porte $X, Y, Z, H, \text{CNOT}$.
+Utilizzando solo porte $X, Y, Z, H, \text{CNOT}$.
 
 ### Teletrasporto quantistico
 
-Il teletrasporto quantistico è il trasferimento dello stato quantistico di un qubit a un altro (non del qubit fisico effettivo) usando una risorsa entangled condivisa e due bit classici di informazione. Viene eseguito usando il seguente circuito.
+Il teletrasporto quantistico è il trasferimento dello stato quantistico di un qubit a un altro (non del qubit fisico effettivo) mediante una risorsa intrecciata condivisa e due bit classici di informazione. Viene eseguito utilizzando il seguente circuito.
 
 ![[OPhO_2022_Invitational_Theory_p10_f2.png]]
 
-La porta di misura misura il qubit (restituisce uno 0 o un 1) e il filo più spesso rappresenta il fatto che l'informazione che scorre attraverso questo filo è un bit classico.
+La porta di misura misura il qubit (restituisce oppure 0 oppure 1) e il filo più largo rappresenta il fatto che l'informazione che fluisce attraverso questo filo è un bit classico.
 
-**(d) (1 pt.)** Verifica che il circuito sopra teletrasporti effettivamente il qubit dal ramo superiore al ramo inferiore analizzando il caso specifico di $\alpha = \beta = \frac{1}{\sqrt{2}}$.
+**(d) (1 p.)** Verifica che il circuito sopra descritto teletrasporti effettivamente il qubit dal ramo superiore a quello inferiore, esaminando il caso specifico di $\alpha = \beta = \frac{1}{\sqrt{2}}$.
 
-**(e) (3 pts.)** Dopo che la prima operazione è stata eseguita sul ramo C, il ramo viene portato a grandissima distanza dagli altri due rami. Facendo così, sembra che possiamo creare una comunicazione più veloce della luce durante il processo di teletrasporto, cosa che è impossibile! Spiega perché non c'è contraddizione. Giustifica rigorosamente.
+**(e) (3 punti)** Dopo che la prima operazione è stata eseguita sul ramo C, il ramo viene portato a una distanza molto grande dagli altri due rami. Agendo in tal modo, sembra che si possa creare una comunicazione più veloce della luce durante il processo di teletrasporto, il che è impossibile! Spiega perché non c'è alcuna contraddizione. Giustifica rigorosamente.
 
-Possiamo analizzare questo eseguendo la moltiplicazione matriciale, ma usare un approccio basato sui circuiti è molto più pulito. Per farlo, dobbiamo usare il Teorema di Griffiths-Niu.
+Possiamo analizzare questo effettuando una moltiplicazione di matrici, ma utilizzare un approccio basato sui circuiti è molto più pulito. Per farlo, dobbiamo impiegare il Teorema di Griffiths-Niu.
 
-**(f) (2 pts.)** I seguenti circuiti, secondo il Teorema di Griffiths-Niu, sono equivalenti:
+**(f) (2 punti)** I seguenti circuiti, secondo il teorema di Griffiths-Niu, sono equivalenti:
 
 ![[OPhO_2022_Invitational_Theory_p11_f1.png]]
 
-Dimostra il Teorema di Griffiths-Niu.
+Dimostra il teorema di Griffiths-Niu.
 
-Usando questo teorema, possiamo ridisegnare il nostro circuito come:
+Utilizzando questo teorema, possiamo ridisegnare il nostro circuito come segue:
 
 ![[OPhO_2022_Invitational_Theory_p11_f2.png]]
 
-**(g) (1 pts.)** Per una porta control-Z, non importa quale ramo sia il controllo. In altre parole,
+**(g) (1 pt.)** Per una porta control-Z, non importa quale ramo sia il controllo. In altre parole,
 
 ![[OPhO_2022_Invitational_Theory_p11_f3.png]]
 
 Dimostra questa relazione.
 
-Usando il problema precedente, possiamo capovolgere la porta control-Z. Poi, usando l'identità $Z = HXH$, possiamo ridurla ulteriormente:
+Utilizzando il problema sopra indicato, possiamo invertire il gate control-Z. Poi, utilizzando l'identità $Z = HXH$, possiamo ridurlo ulteriormente:
 
 ![[OPhO_2022_Invitational_Theory_p11_f4.png]]
 
-Poiché $H^2 = I$, possiamo semplificare la parte superiore. Inoltre, possiamo introdurre un'altra CNOT tra il primo e il secondo ramo.
+Da quando c'è $H^2 = I$, possiamo semplificare la parte superiore. Inoltre, possiamo introdurre un altro CNOT tra il primo e il secondo ramo.
 
 ![[OPhO_2022_Invitational_Theory_p11_f5.png]]
 
-Ci è stato permesso di introdurre questa porta CNOT poiché $XH|0\rangle = H|0\rangle$. Questo in realtà lo rende più facile usando il problema seguente:
+Ci è stato permesso di introdurre questa porta CNOT a partire da $XH|0\rangle = H|0\rangle$. In realtà, questo rende più semplice l'utilizzo del seguente problema:
 
-**(h) (2 pts.)** Dimostra che i due circuiti sottostanti sono equivalenti.
+**(h) (2 punti)** Dimostra che i due circuiti seguenti sono equivalenti.
 
 ![[OPhO_2022_Invitational_Theory_p12_f1.png]]
 
-Usando questa sostituzione, otteniamo:
+Utilizzando questa sostituzione, otteniamo:
 
 ![[OPhO_2022_Invitational_Theory_p12_f2.png]]
 
-Possiamo ora introdurre un'altra porta CNOT, che non fa nulla poiché C sarà sempre $|0\rangle$.
+Ora possiamo introdurre un'altra porta CNOT, che non fa nulla poiché C sarà sempre $|0\rangle$.
 
 ![[OPhO_2022_Invitational_Theory_p12_f3.png]]
 
-Tre porte CNOT alternate sono equivalenti alla porta SWAP, quindi possiamo scrivere:
+Tre porte CNOT alternate equivalgono alla porta SWAP, quindi possiamo scrivere:
 
 ![[OPhO_2022_Invitational_Theory_p12_f4.png]]
 
-dove vediamo chiaramente uno scambio che avviene tra il ramo superiore e quello inferiore!
+Dove vediamo chiaramente uno scambio che avviene tra il ramo superiore e quello inferiore!
 
-### Costruire computer quantistici
+### Costruzione di computer quantistici
 
-Secondo il fisico teorico David P. Divencenzo, ci sono cinque criteri necessari (ma non necessariamente sufficienti) per costruire un computer quantistico:
+Secondo il fisico teorico David P. Divencenzo, per costruire un computer quantistico occorrono cinque criteri necessari (ma non necessariamente sufficienti):
 
 - Un qubit ben caratterizzato.
 - La capacità di inizializzare i qubit.
-- Tempi di decoerenza lunghi e rilevanti.
+- Tempi di decoerenza lunghi e pertinenti.
 - Un "insieme universale" di porte quantistiche.
 - La capacità di misurare i qubit.
 
-In questa sezione, ci concentreremo su come creare qubit e come creare un insieme universale di porte quantistiche. Considera due livelli energetici $E_1, E_0$ come gli stati di qubit $|1\rangle, |0\rangle$ rispettivamente. Assumi che
+In questa sezione, ci concentreremo su come possiamo creare qubit e su come possiamo creare un insieme universale di porte quantistiche. Si considerino due livelli energetici $E_1, E_0$ come gli stati del qubit $|1\rangle, |0\rangle$ rispettivamente. Si supponga che
 
 $$E_1 = \frac{1}{2}\hbar\omega, \qquad E_0 = -\frac{1}{2}\hbar\omega.$$
 
-Assumi inoltre che lo stato del qubit vari nel tempo, nella forma:
+Si assuma inoltre che lo stato del qubit vari nel tempo, nella forma:
 
 $$|\Psi(t)\rangle = A(t)\,|0\rangle + B(t)\,|1\rangle.$$
 
-**(i) (14 pts.)** Usando l'impostazione precedente, mostra come possiamo implementare le porte quantistiche $X, Y, Z$. *Suggerimento:* l'Equazione di Schrödinger ci dice
+**(i) (14 punti)** Utilizzando la configurazione sopra indicata, mostra come possiamo implementare le porte quantistiche $X, Y, Z$. *Suggerimento:* L'equazione di Schrödinger ci dice
 
 $$i\hbar\frac{\partial}{\partial t}|\Psi(t)\rangle = \hat{\mathcal{H}}|\Psi(t)\rangle,$$
 

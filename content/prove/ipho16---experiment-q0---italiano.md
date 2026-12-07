@@ -59,31 +59,17 @@ Per alimentare il generatore di segnali, collega il pacco di batterie al connett
 
 <div class="qlang-split" data-lang="en"></div>
 
-The test shall be carried out in accordance with the following conditions:
+**Experiment E-I: Electrical Conductivity in Two Dimensions** (10 points)
 
-The E-I and E-II experiments have some common ground. The two experiments share the same power and signal generator, but with different configurations.
+Experiments E-I and E-II share some of their equipment. Among the various items they have in common, the two experiments use the same power supply and signal generator, but with different configurations.
 
-**Material common to both experiments (Figure 1):**
-1. Battery pack with USB cable
-2. Adjustable signal generator powered by battery pack
-3. Small screw
-4. Ten cabins with crocodile connector
-5. Six caps with 4 mm spines
-6. Two digital multimeters
+**Material common to both experiments (Figure 1):** 1. Battery pack with USB cable 2. Adjustable signal generator powered by the battery pack 3. Small screwdriver 4. Ten leads with alligator clips 5. Six leads with 4 mm plugs 6. Two digital multimeters
 
-**Signal generator (Figure 2)  Parts and functions:**
-1. USB connector for powering the signal generator
-2. Speakers' terminals (used only in E-II)
-3. Power meter (variable resistor) for adjusting the voltage while maintaining it constant (to be used in E-I only)
-4. Power meter (variable resistor) for adjusting the amplitude of the speaker (to be used only in E-II)
-5. Continuous voltage output socket (to be used in E-I only)
-6. Output socket for monitoring the amplitude of the speaker oscillations (to be used only in E-II)
-7. Grounded
-8. Switch to activate and deactivate the output to the speaker terminals and the output to monitor the amplitude of the vibrations of the speaker
+**Signal Generator (Figure 2) — Parts and Functions:** 1. USB connector for powering the signal generator 2. Speaker terminals (used only in E-II) 3. Potentiometer (variable resistor) for adjusting the voltage while keeping it constant (to be used only in E-I) 4. Potentiometer (variable resistor) for adjusting the speaker amplitude (to be used only in E-II) 5. DC voltage output jack (to be used only in E-I) 6. Output jack for monitoring the amplitude of the speaker's oscillations (to be used only in E-II) 7. Ground jack 8. Switch for enabling and disabling the output to the speaker terminals and the output for monitoring the amplitude of the speaker's oscillations
 
-To power the signal generator, connect the battery pack to the USB connector of the signal generator (1) using the USB cable. Note that to go from one end of the range of the potentiometer to the other, several turns are needed. Potentiometers have no mechanical stops at the end of their range.
+To power the signal generator, connect the battery pack to the signal generator's USB connector (1) using the USB cable. Note that many turns are required to move from one end of the potentiometer's range to the other. The potentiometers have no mechanical stops at the ends of their range.
 
-**Digital multimeters:** Digital multimeters may be used for current and voltage measurements. Always connect the two ends to the sockets called $\text{"VmA}\Omega\text{"}$ and $\text{"GND"}$. Choose whether to make current or voltage measurements and the range of measurement by rotating the selector.
+**Digital multimeters:** Digital multimeters can be used to measure current and voltage. Always connect the two ends to the terminals labeled $\text{"VmA}\Omega\text{"}$ and $\text{"GND"}$. Choose whether to measure current or voltage, and select the measurement range by turning the selector.
 
 
 <!--fig:start-->
@@ -144,32 +130,28 @@ Attenzione: quando apri la scatola, non sollevare l'altoparlante dal cilindro di
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Experiment E-II: Jumping beads  a model for phase transitions and instabilities** (10 points)
+**Experiment E-II: Jumping Beads — a Model for Phase Transitions and Instabilities** (10 points)
 
-The E-I and E-II experiments have some common ground. The two experiments share the same power and signal generator, but with different configurations.
+Experiments E-I and E-II share some of their equipment. Among the various components they have in common, the two experiments use the same power supply and signal generator, but with different configurations.
 
-Attention: when opening the box, do not lift the speaker from the plastic cylinder attached to the membrane.
+Warning: when you open the box, do not lift the speaker off the plastic cylinder attached to the diaphragm.
 
-**Signal generator (Figure 2)  Parts relevant to E-II:**
-- Speaker terminals (2): to be used only in E-II
-- A power meter for adjusting the amplitude of the speaker (4): to be used only in E-II
-- Output valve for monitoring the amplitude of the speaker oscillations (6): to be used only in E-II
-- Switch (8): to activate and deactivate the output at the speaker terminals and the output to monitor the amplitude of the speaker oscillations
+**Signal Generator (Figure 2) — parts relevant to E-II:** - Speaker terminals (2): to be used only in E-II - Potentiometer for adjusting the speaker amplitude (4): to be used only in E-II - Output jack for monitoring the amplitude of the speaker oscillations (6): to be used only in E-II - Switch (8): for enabling and disabling the output to the speaker terminals and the output for monitoring the amplitude of the speaker oscillations
 
-**Digital multimeters:** Digital multimeters may be used for current and voltage measurements. Always connect the two ends to the sockets called $\text{"VmA}\Omega\text{"}$ and $\text{"GND"}$. Choose whether to make current or voltage measurements and the range of measurement by rotating the selector.
+**Digital multimeters:** Digital multimeters can be used to measure current and voltage. Always connect the two ends to the terminals labeled $\text{"VmA}\Omega\text{"}$ and $\text{"GND"}$. Choose whether to measure current or voltage, and select the measurement range by turning the selector.
 
 <!--fig:start-->
 ![[_attachments/IPhO16 - Experiment Q0 - Italiano/IPhO16 - Experiment Q0 - Italiano_p3_f1.png]]
-*Common material for both experiments*
+*Material common to both experiments*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/IPhO16 - Experiment Q0 - Italiano/IPhO16 - Experiment Q0 - Italiano_p4_f2.png]]
-*Part and connection signal generator*
+*Signal Generator - Parts and Connections*
 <!--fig:end-->
 
 <!--fig:start-->
 ![[_attachments/IPhO16 - Experiment Q0 - Italiano/IPhO16 - Experiment Q0 - Italiano_p4_f3.png]]
-The manufacturer shall ensure that the manufacturer is able to provide the manufacturer with the necessary information and that the manufacturer is able to provide the manufacturer with the necessary information.
+E-II Speaker Terminal Signal Generator
 <!--fig:end-->
 
 **Topic:** [[Oscillations & Waves]], [[Thermodynamics]]

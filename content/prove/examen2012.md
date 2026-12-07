@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2012 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/satellite,object/planet"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2012 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/satellite,object/planet,topic/gravitation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -43,20 +43,17 @@ $R_T = 6370\ \text{Km}$
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 1 .
+Problema 1:
 
-La Stazione Spaziale Internazionale si trova a 400 km dalla superficie di
-la Terra. Rispondi ragionevolmente alle seguenti domande:
+La Stazione Spaziale Internazionale si trova a 400 km sopra la superficie della Terra. Rispondi in modo motivato alle seguenti domande:
 
-- **A.** Qual è l'accelerazione di caduta libera (gravità) di un oggetto in quel luogo?
-- **B.** Se tale stazione descrive un'orbita circolare attorno alla Terra, quanto
-Quanto tempo ci vuole per girare intorno alla sua orbita?
+- **A.** Qual è l'accelerazione di caduta libera (gravità) di un oggetto in tale luogo?
+- **B.** Questa stazione descrive un'orbita circolare attorno alla Terra; quanto
+Il tempo impiega molto a compiere un giro attorno alla propria orbita?
 
-Dati:
-$G = 6{,}67\cdot10^{-11}\ \text{N}\cdot\text{m}^2/\text{Kg}^2$
+Dati: $G = 6{,}67\cdot10^{-11}\ \text{N}\cdot\text{m}^2/\text{Kg}^2$
 
-$M_T = 6\cdot10^{24}\ \text{Kg}$
-$R_T = 6370\ \text{Km}$
+$M_T = 6\cdot10^{24}\ \text{Kg}$ $R_T = 6370\ \text{Km}$
 
 **Topic:** [[Gravitation]], [[Newtonian Mechanics]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Kepler's Laws (metodo)|Kepler's Laws]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -89,7 +86,7 @@ $R_T = 6370\ \text{Km}$
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2012 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/pulley,object/rope-string,object/point-charge,object/electron"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2012 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/pulley,object/rope-string,object/point-charge,object/electron,topic/newtonian-mechanics,topic/oscillations-e-waves,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -210,7 +207,7 @@ ELECTRICIDAD Y MAGNETISMO
 **Topic:** [[Newtonian Mechanics]], [[Oscillations & Waves]], [[Electrostatics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Wave Equation (metodo)|Wave Equation]], [[Coulomb's Law (metodo)|Coulomb's Law]], [[Electric Potential Method (metodo)|Electric Potential Method]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pulley (object)|Pulley]], [[Rope/String (object)|Rope/String]], [[Point Charge (object)|Point Charge]], [[Electron (object)|Electron]]
+**Objects:** [[Pulley (object)|Pulley]], [[Rope-String (object)|Rope/String]], [[Point Charge (object)|Point Charge]], [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1Dyp9tFsHLXjm0dHxED65bE1ic5WCo8yS/view)
 
 
@@ -218,201 +215,182 @@ ELECTRICIDAD Y MAGNETISMO
 
 Problema 2:
 
-Il sistema della figura. Inizialmente a riposo, viene messo in movimento sotto la
-azione della forza F, modulo 1370 N. All'interno della cabina di massa $m_2 =
-100\ \text{kg}$ hay una maleta de masa $m_3 = 10\ \text{kg}$. Il coefficiente di rottura tra la
-la massa $m_1$ e la superficie orizzontale è $\mu = 0{,}2$. Massa $m_1 = 30\ \text{kg}$, massa di
-La polla e la corda sono disprezzo. Calcola:
-- **A.** Accelerazione del sistema e tensione della corda.
-- **B.** La forza di contatto tra la massa $m_3$ e il suolo della cabina.
+Il sistema della figura. Inizialmente in quiete, viene messo in movimento sotto l'azione della forza F, di modulo 1370 N. All'interno della cabina di massa $m_2 = 100\ \text{kg}$ c'è una valigia di massa $m_3 = 10\ \text{kg}$. Il coefficiente di attrito tra la massa $m_1$ e la superficie orizzontale è $\mu = 0{,}2$. La massa $m_1 = 30\ \text{kg}$, le masse della puleggia e della corda sono trascurabili. Calcola:
+- **A.** L'accelerazione del sistema e la tensione della corda.
+- **B.** La forza di contatto tra la massa $m_3$ e il pavimento della cabina.
 
-DINAMICIA-GRAVITÀ
-L'esercizio delle domande
+Dinamica-Gravità Esercizio di domande
 
 Questioni
 
 1. Dimostra che l'energia totale di un satellite che descrive un'orbita circolare è
-pari alla metà della sua energia gravitazionale potenziale.
+uguale alla metà della sua energia potenziale gravitazionale.
 
-2. Ragionevolmente deduce l'espressione della velocità di scarico di un proiettile che si
-lancia verso l'alto dalla superficie terrestre.
+2. Deduci in modo ragionato l'espressione della velocità di fuga di un proiettile che si
+Viene lanciato verso l'alto dalla superficie della Terra.
 
-3. Due blocchi in contatto, di massa $m_1$ e $m_2$, possono essere scivolati senza ruggine su
-un tavolo orizzontale. Un'impulsione costante (F) è esercitata sul blocco di massa $m_1$
-che induce un movimento dell'insieme, come indicato nella figura:
-c) Disegna, mediante un diagramma, tutte le forze a cui è sottoposto
-ciascuno dei blocchi, indicando il suo valore in base alla massa, alla gravità e
-l'accelerazione dell'insieme dei due blocchi.
-d) Quali sono le forze di azione e reazione tra i blocchi corrispondenti
-alla terza legge di Newton?
-XXIII Olimpiadi di Fisica in Spagna
-Fase locale. Córdoba, 22 febbraio 2012
+3. Due blocchi a contatto, di masse $m_1$ e $m_2$, possono scorrere senza attrito su
+Un tavolo orizzontale. Se si applica una forza costante (F) al blocco di massa $m_1$, la quale induce un moto dell'insieme, come indicato nella figura:
+c) Disegna, tramite un diagramma, tutte le forze a cui è sottoposto.
+Ciascuno dei blocchi, indicandone il valore in funzione della massa, della gravità e dell'accelerazione dell'insieme dei due blocchi.
+d) Quali sono le forze di azione e reazione tra i blocchi, corrispondenti
+alla terza legge di Newton? XXIII OLIMPIADE SPAGNOLA DI FISICA Fase locale. Cordova, 22 febbraio 2012
 
-Nome:
+Cognomi: Nome:
 
 Problema:
 
-Un'onda armonica trasversale si sposta in direzione dell'asse X in direzione
-positivo e ha una larghezza di 2 cm, una lunghezza d'onda di 4 cm e una frequenza
-de 8 Hz. Determina:
+Un'onda armonica trasversale si propaga nella direzione dell'asse X in verso positivo e ha un'ampiezza di 2 cm, una lunghezza d'onda di 4 cm e una frequenza di 8 Hz. Determinate:
 
-- **A.** velocità di diffusione dell'onda
-- **B.** fase iniziale, sapendo che per x = 0 e t = 0 l'allungamento è $y = -2$ cm
+- **A.** la velocità di propagazione dell'onda
+- **B.** la fase iniziale, sapendo che per x = 0 e t = 0 l'elongazione è $y = -2$ cm
 - **C.** l'espressione matematica che rappresenta l'onda.
-- **D.** la distanza minima di separazione tra due particelle dell'asse X oscillanti
-Rati di ritardo $\pi/3$.
-
-Domande:
-
-1. In un semplice movimento armonico:
-a) In quali istanti e posizioni le energie cinetiche e potenziali sono uguali?
-per un cellulare che descrive un semplice movimento armonico?
-b) Quando l'allungamento è pari a metà della larghezza, quale frazione della larghezza è
-L'energia totale corrisponde all'energia cinetica e quale frazione al potenziale?
-
-2. Scrivi l'espressione matematica di un'onda armonica unidimensionale come una
-funzione di x (distanza) e t (tempo) e contenente le magnitudini indicate in
-ogni paragrafo seguente:
-- **A.** frequenza angolare w e velocità di diffusione v.
-- **B.** periodo T e lunghezza d'onda $\lambda$.
-- **C.** frequenza angolare w e numero d'onda k.
-- **D.** Spiegate perché è una funzione doppiamente periodica.
-
-Vibrazioni e onde
-XXIII Olimpiadi di Fisica in Spagna
-Fase locale. Córdoba, 22 febbraio 2012
-
-Nome:
-
-Problema:
-
-Due particelle con uguali carichi positivi di $4\times10^{-6}$ C occupano due vertici
-A e B consecutive di un quadrato di 1 m laterale (vedi disegno). Risponde alle
-le seguenti questioni:
-
-- **A.** Desegna le forze che agiscono su ogni carico e determina il suo valore.
-- **B.** Calcola il campo elettrostatico al centro del quadrato.
-- **C.** Raziona come varia il campo elettrostatico tra i punti A e B e rappresenta
-la variazione graficamente in funzione della distanza dal punto A.
-i) C'è un punto in cui il campo è zero? Se sì, quale è
-La sua posizione?
-(ii) È anche nullo il potenziale elettrostatico al punto (o punti) in cui si
-- annulla il campo?
-
-d) Calcola il lavoro necessario per spostare un carico $5\times10^{-7}$ C dal
-Vertice C fino al centro del quadrato. Questo risultato dipende dal percorso
-seguita dalla carica?
-
-Data: $K_e = 9\times10^9$ $\text{N}\cdot\text{m}^2\cdot\text{C}^{-2}$
+- **D.** la distanza minima di separazione tra due particelle dell'asse X che oscillano
+sfasate $\pi/3$ rad.
 
 Questioni:
 
-1. Un elettrone, un protone e un atomo di elio penetrano una zona dello spazio nel
-che esiste un campo magnetico uniforme in direzione perpendicolare alla velocità
-di particelle. Desegna il percorso che seguirebbe ciascuna delle particelle e
-indica su quale di esse si esercita maggiore forza.
+1. In un moto armonico semplice:
+a) In quali istanti e posizioni le energie cinetica e potenziale sono uguali?
+para un cellulare che descrive un moto armonico semplice?
+b) Quando l'elongazione è pari alla metà dell'ampiezza, che frazione della
+L'energia totale corrisponde all'energia cinetica, e che frazione corrisponde a quella potenziale?
 
-2. Ragiona se le seguenti affermazioni sono vere o false:
+2. Scriva l'espressione matematica di un'onda armonica unidimensionale come una
+funzione di x (distanza) e t (tempo) e che contenga le grandezze indicate in ciascuna delle seguenti sottosezioni:
+- **A.** frequenza angolare w e velocità di propagazione v.
+- **B.** periodo T e lunghezza d'onda $\lambda$.
+- **C.** frequenza angolare w e numero d'onda k.
+- **D.** Spieghi perché è una funzione doppiamente periodica.
 
-a) La forza elettromotrice indotta in uno spirale è proporzionale al flusso
+VIBRAZIONI E ONDE XXIII OLIMPIADE SPAGNOLA DI FISICA Fase locale. Cordova, 22 febbraio 2012
+
+Cognomi: Nome:
+
+Problema:
+
+Due particelle con cariche positive uguali di $4\times10^{-6}$ C occupano due vertici consecutivi A e B di un quadrato di lato 1 m (vedi disegno). Rispondi alle seguenti domande:
+
+- **A.** Disegna le forze che agiscono su ciascun carico e determina il loro valore.
+- **B.** Calcola il campo elettrostatico al centro del quadrato.
+- **C.** Ragiona su come varia il campo elettrostatico tra i punti A e B e rappresenta
+Graficamente, tale variazione in funzione della distanza dal punto A. i) Esiste un punto in cui il campo è nullo? In caso affermativo, qual è la sua posizione? ii) È nullo anche il potenziale elettrostatico in quel punto (o in quei punti) in cui il campo si annulla?
+
+d) Calcola il lavoro necessario per spostare una carica di $5\times10^{-7}$ C da il
+Dal vertice C al centro del quadrato. Questo risultato dipende dalla traiettoria seguita dalla carica?
+
+Dati: $K_e = 9\times10^9$ $\text{N}\cdot\text{m}^2\cdot\text{C}^{-2}$
+
+Questioni:
+
+1. Un elettrone, un protone e un atomo di elio penetrano in una zona dello spazio in una
+Che esiste un campo magnetico uniforme in direzione perpendicolare alla velocità delle particelle. Disegna la traiettoria che seguirebbe ciascuna delle particelle e indica su quale di esse si esercita una forza maggiore.
+
+2. Motiva se le seguenti affermazioni sono vere o false:
+
+a) La forza elettromotrice indotta in una spira è proporzionale al flusso
 magnetico che la attraversa.
-b) Il flusso magnetico attraverso una spira collocata in una regione in cui
-se esiste un campo magnetico può essere nulla.
-c) Un trasformatore elettrico non può essere utilizzato a corrente continua.
-A
-B
-C
-D
-x
-y
+b) Il flusso magnetico attraverso una spira posta in una regione in cui
+Esiste un campo magnetico che può essere nullo.
+c) Un trasformatore elettrico non può essere utilizzato con corrente continua.
+A B C D x y
 
-L'elettricità e il magnetismo
+ELETTRICITÀ E MAGNETISMO
 
 **Topic:** [[Newtonian Mechanics]], [[Oscillations & Waves]], [[Electrostatics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Wave Equation (metodo)|Wave Equation]], [[Coulomb's Law (metodo)|Coulomb's Law]], [[Electric Potential Method (metodo)|Electric Potential Method]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pulley (object)|Pulley]], [[Rope/String (object)|Rope/String]], [[Point Charge (object)|Point Charge]], [[Electron (object)|Electron]]
+**Objects:** [[Pulley (object)|Pulley]], [[Rope-String (object)|Rope/String]], [[Point Charge (object)|Point Charge]], [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1Dyp9tFsHLXjm0dHxED65bE1ic5WCo8yS/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
 Problem 2:
 
-The system in the figure. Initially at rest, it is set in motion under the action of the force F, of magnitude 1370 N. Inside the cabin of mass $m_2 =
-100\ \text{kg}$ there is a suitcase of mass $m_3 = 10\ \text{kg}$. The coefficient of friction between the mass $m_1$ and the horizontal surface is $\mu = 0{,}2$. The mass $m_1 = 30\ \text{kg}$, the masses of the pulley and of the rope are negligible. Calculate:
-- **A.** The acceleration of the system and the tension of the rope.
-- **B.** The contact force between the mass $m_3$ and the floor of the cabin.
+The system shown in the figure. Initially at rest, it is set in motion under the action of force F, whose magnitude is 1370 N. Inside the cabin of mass $m_2 = 100\ \text{kg}$, there is a suitcase of mass $m_3 = 10\ \text{kg}$. The coefficient of friction between mass $m_1$ and the horizontal surface is $\mu = 0{,}2$. Mass $m_1 = 30\ \text{kg}$, as well as the masses of the pulley and the rope, are negligible. Calculate:
+- **A.** The acceleration of the system and the tension in the rope.
+- **B.** The contact force between the mass $m_3$ and the cabin floor.
 
- DYNAMICS-GRAVITY
-EXERCISE OF QUESTIONS
+Dynamics-Gravity Question Exercise
 
-Questions
+Issues
 
-1. Show that the total energy of a satellite describing a circular orbit is equal to half of its gravitational potential energy.
+1. Prove that the total energy of a satellite in a circular orbit is
+equal to half of its gravitational potential energy.
 
-2. Deduce with reasoning the expression for the escape velocity of a projectile launched upward from the surface of the Earth.
+2. Reasonably deduce the expression for the escape velocity of a projectile that is
+It is launched upward from the Earth's surface.
 
-3. Two blocks in contact, of masses $m_1$ and $m_2$, can slide without friction on a horizontal table. A constant force (F) is exerted on the block of mass $m_1$ which induces a motion of the system, as indicated in the figure:
-c) Draw, by means of a diagram, all the forces to which each of the blocks is subjected, indicating their value as a function of the mass, gravity and the acceleration of the system of the two blocks.
-d) What are the action and reaction forces between the blocks, corresponding to Newton's third law?
-XXIII SPANISH PHYSICS OLYMPIAD
-Local phase. Córdoba, February 22, 2012
+3. Two blocks in contact, with masses $m_1$ and $m_2$, can slide without friction on
+A horizontal table. A constant force (F) is applied to the block of mass $m_1$, causing the assembly to move, as shown in the figure:
+c) Using a diagram, draw all the forces acting on it.
+Each of the blocks, indicating its value in terms of mass, gravity, and the acceleration of the assembly of the two blocks.
+d) What are the action and reaction forces between the blocks, corresponding
+to Newton's third law? 23rd Spanish Physics Olympiad, Local Round. Córdoba, 22 February 2012
 
-Surnames: Name:
+Surnames: Given name:
 
 Problem:
 
-A transverse harmonic wave travels in the direction of the X axis in the positive sense and has an amplitude of 2 cm, a wavelength of 4 cm and a frequency of 8 Hz. Determine:
+A transverse harmonic wave propagates in the positive direction along the X-axis and has an amplitude of 2 cm, a wavelength of 4 cm, and a frequency of 8 Hz. Determine:
 
-- **A.** the propagation speed of the wave
-- **B.** the initial phase, knowing that for x = 0 and t = 0 the displacement is $y = -2$ cm
+- **A.** the wave propagation speed
+- **B.** the initial phase, knowing that for x = 0 and t = 0 the elongation is $y = -2$ cm
 - **C.** the mathematical expression that represents the wave.
-- **D.** the minimum separation distance between two particles on the X axis that oscillate out of phase by $\pi/3$ rad.
+- **D.** the minimum separation distance between two oscillating particles on the X-axis
+Out of phase $\pi/3$ rad.
 
-Questions:
+Issues:
 
-1. In a simple harmonic motion:
-a) At what instants and positions are the kinetic and potential energies equal for a body that describes a simple harmonic motion?
-b) When the displacement is equal to half the amplitude, what fraction of the total energy corresponds to the kinetic energy and what fraction to the potential energy?
+1. In simple harmonic motion:
+a) At what instants and positions do the kinetic and potential energies become equal?
+for a mobile body undergoing simple harmonic motion?
+b) When the elongation equals half the amplitude, what fraction of the
+What fraction of the total energy corresponds to kinetic energy, and what fraction to potential energy?
 
-2. Write the mathematical expression of a one-dimensional harmonic wave as a function of x (distance) and t (time) and that contains the magnitudes indicated in each of the following sections:
-- **A.** angular frequency w and propagation speed v.
+2. Write the mathematical expression for a one-dimensional harmonic wave as a
+a function of x (distance) and t (time), containing the quantities indicated in each of the following subsections:
+- **A.** angular frequency w and propagation velocity v.
 - **B.** period T and wavelength $\lambda$.
-- **C.** angular frequency w and wave number k.
+- **C.** Angular frequency w and wave number k.
 - **D.** Explain why it is a doubly periodic function.
 
-VIBRATIONS AND WAVES
-XXIII SPANISH PHYSICS OLYMPIAD
-Local phase. Córdoba, February 22, 2012
+VIBRATIONS AND WAVES, XXIII Spanish Physics Olympiad, Local Round. Córdoba, 22 February 2012
 
-Surnames: Name:
+Surnames: First name:
 
 Problem:
 
-Two particles with equal positive charges of $4\times10^{-6}$ C occupy two consecutive vertices A and B of a square with a side of 1 m (see the drawing). Answer the following questions:
+Two particles with equal positive charges of $4\times10^{-6}$ C occupy two consecutive vertices A and B of a square with a side length of 1 m (see the diagram). Answer the following questions:
 
-- **A.** Draw the forces acting on each charge and determine their value.
+- **A.** Draw the forces acting on each charge and determine their magnitude.
 - **B.** Calculate the electrostatic field at the center of the square.
-- **C.** Explain how the electrostatic field varies between points A and B and represent this variation graphically as a function of the distance to point A.
-i) Is there any point at which the field is zero? If so, what is its position?
-ii) Is the electrostatic potential also zero at that point (or points) at which the field vanishes?
+- **C.** Reason how the electrostatic field varies between points A and B, and represent it
+Graphically, this variation as a function of the distance from point A. i) Is there any point at which the field is zero? If so, what is its position? ii) Is the electrostatic potential also zero at that point (or those points) where the field vanishes?
 
-d) Calculate the work required to move a charge of $5\times10^{-7}$ C from vertex C to the center of the square. Does this result depend on the path followed by the charge?
+d) Calculate the work required to move a charge of $5\times10^{-7}$ C from the
+From vertex C to the center of the square. Does this result depend on the path taken by the charge?
 
 Data: $K_e = 9\times10^9$ $\text{N}\cdot\text{m}^2\cdot\text{C}^{-2}$
 
-Questions:
+Issues:
 
-1. An electron, a proton, and a helium atom enter a region of space in which there is a uniform magnetic field in a direction perpendicular to the velocity of the particles. Draw the trajectory that each of the particles would follow and indicate on which of them a greater force is exerted.
+1. An electron, a proton, and a helium atom enter a region of space at the
+That there is a uniform magnetic field directed perpendicular to the velocity of the particles. Draw the path that each of the particles would follow, and indicate which of them experiences a greater force.
 
-2. Explain whether the following statements are true or false:
+2. Reason whether the following statements are true or false:
 
-a) The electromotive force induced in a loop is proportional to the magnetic flux passing through it.
-b) The magnetic flux through a loop placed in a region where a magnetic field exists can be zero.
+a) The electromotive force induced in a loop is proportional to the flux.
+Magnetic field that passes through it.
+b) The magnetic flux through a loop placed in a region where
+A magnetic field may exist and may be zero.
 c) An electrical transformer cannot be used with direct current.
-A
-B
-C
-D x y
+A B C D x y
 
 ELECTRICITY AND MAGNETISM
+
+**Topic:** [[Newtonian Mechanics]], [[Oscillations & Waves]], [[Electrostatics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Wave Equation (metodo)|Wave Equation]], [[Coulomb's Law (metodo)|Coulomb's Law]], [[Electric Potential Method (metodo)|Electric Potential Method]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Pulley (object)|Pulley]], [[Rope-String (object)|Rope/String]], [[Point Charge (object)|Point Charge]], [[Electron (object)|Electron]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1Dyp9tFsHLXjm0dHxED65bE1ic5WCo8yS/view)

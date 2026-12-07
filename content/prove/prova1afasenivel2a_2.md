@@ -12,6 +12,10 @@ pdf: >-
 cluster: Meccanica
 n_problemi: '16'
 tags:
+  - topic/newtonian-mechanics
+  - topic/conservation-of-momentum
+  - topic/fluid-mechanics
+  - topic/geometric-optics
   - kg/prova
   - anno/2016
   - paese/Brasile

@@ -50,27 +50,22 @@ equivalenti),
 
 <div class="qlang-split" data-lang="en"></div>
 
-1. Measurement and sampling sheet containing:
-(a) Constant voltage source +9 V and -9 V (two terminals are available for each value)
+1. Measurement and sampling form containing:
+(a) Constant voltage source of +9 V and -9 V (for each value, two terminals are available
 equivalent),
-(b) Two land-equivalent terminals,
+(b) Two equivalent earth terminals,
 (c) Two equivalent terminals for the capacitor,
 (d) Capacitor selection switch (can be set to C1 or C2),
-(e) Low input current voltmeter (in the board),
-(f) Thermostat with heater and temperature sensor (in the card),
-(g) Samples C1 and C2 capacitors,
-(h) LED connected to a constant current source and voltmeter,
-(i) Reset pulse,
-(j) USB power port,
-(k) It carries 6 PIN data for connection to the tablet.
+(e) Low-input-current voltmeter (on the board),
+(f) Thermostat with heater and temperature sensor (on the board), (g) Reference capacitors C1 and C2, (h) LED connected to a constant-current source and a voltmeter, (i) Reset button, (j) USB power port, (k) 6-pin data port for connection to the tablet.
 
 <!--fig:start-->
 ![[_attachments/exam-experiment-G1-italiano/exam-experiment-G1-italiano_p2_f1.png]]
-*test sheet with labelled components*
+*experimental sheet with labeled components*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/exam-experiment-G1-italiano/exam-experiment-G1-italiano_p2_f2.png]]
-*voltmeter circuit with NTC and resistance*
+*voltmeter circuit with NTC and resistor*
 <!--fig:end-->
 
 **Topic:** [[Electrostatics]], [[Circuits]], [[Thermodynamics]]
@@ -283,31 +278,15 @@ Per trasferire sul tablet i valori misurati sulla scheda:
 
 <div class="qlang-split" data-lang="en"></div>
 
-7. Thermometer (available in the exam room).
-Experiment
-G1-2
-Italiano (Italy)
-The thermostat temperature is measured using an NTC thermistor (Negative Temperature Coefficient), whose resistance depends on the absolute temperature T (in Kelvin) according to:
-R(T) = R₀e^(B/T),  (1)
-where B = 3500 K, and R₀ is a constant to be determined from the known ambient temperature before activating the heater. The value of this constant is required for both experiments. The thermostat temperature can be controlled by adjusting the heating current (via the app).
-After changing the heating current, wait until the system reaches a stable temperature. On the other hand, it is assumed that thermal equilibrium among components (capacitors, NTC, and LED) is established "instantaneously" with no significant delay.
+7. Thermometer (available in the examination room).
+Experiment G1-2 Italiano (Italy) The thermostat temperature is measured using an NTC (Negative Temperature Coefficient) thermistor; its resistance depends on the absolute temperature T (in Kelvin) as follows: R(T) = R0eB/T, (1) B = 3500 K, and R0 is a constant that must be determined from the known ambient temperature before the heating is activated. The value of this constant is required for both experiments. The thermostat temperature can be controlled by modifying the heating current (via the app). After modifying the heating current, it is necessary to wait for the system to reach a stable temperature. On the other hand, it is assumed that thermal equilibrium among the components (capacitors, NTC, and LED) occurs "instantaneously" with no significant delay. Experiment G1-3 Italiano (Italy) To ensure more stable thermal conditions, a layer of insulating material was placed over the thermostat and pressed onto it by means of a small plastic plate held by two screws. Attention: Avoid damaging the board and the wire connectors on it; make sure to connect everything correctly without applying excessive force. Liquids do not mix well with electronics, so be careful when handling liquids (such as drinking water) near the experimental setup. Do not accidentally spit on it. Experiment G1-4 Italiano (Italy) IPhO 2021 Experiments App User Manual The IPhO 2021 Experiments software can be launched from the tablet's home screen (or from the app list, accessible by swiping up from the bottom of the screen) by tapping the IPhO icon. To transfer the values measured on the board to the tablet:
 
-Experiment
-G1-3
-Italiano (Italy)
-To ensure more stable thermal conditions, an insulating layer has been placed above the thermostat and pressed firmly onto it using a plastic plate secured by two screws.
-Warning:
-Avoid damaging the circuit board and cable connectors; ensure all connections are made correctly without excessive force.
-Liquids do not mix well with electronics, so exercise caution when handling liquids (such as drinking water) near the experimental setup. Do not accidentally spit on it.
-
-Experiment
-G1-4
-Italiano (Italy)
-User Manual for the IPhO 2021 Experiments App
-The IPhO 2021 Experiments software can be launched from the tablet's home screen (or from the app list, accessible by swiping upward from the bottom of the screen) by tapping the IPhO icon.
-To transfer the measured values from the data sheet to the tablet:
-
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1XQJ924hStEhE452AhCosejFW74UsiSbM/view)
+**Topic:** [[Thermodynamics]], [[Electrostatics]], [[Circuits]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]], [[Graph Linearization (metodo)|Graph Linearization]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Resistor (object)|Resistor]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1CsJbrdP30O1QAvjAXvNhsmNAQGI2Q2Ts/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1XQJ924hStEhE452AhCosejFW74UsiSbM/view)
 
 
 
@@ -350,27 +329,27 @@ To transfer the measured values from the data sheet to the tablet:
 
 <div class="qlang-split" data-lang="en"></div>
 
-1. Power the card via a USB charger;
+1. Power the card using a USB charger;
 
 <!--fig:start-->
 ![[_attachments/exam-experiment-G1-italiano/exam-experiment-G1-italiano_p5_f4.png]]
-*app main window with numbered controls*
+*main application window with numbered controls*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/exam-experiment-G1-italiano/exam-experiment-G1-italiano_p7_f5.png]]
-The following information is provided by the manufacturer:
+*Sweep measurement settings window*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/exam-experiment-G1-italiano/exam-experiment-G1-italiano_p8_f6.png]]
-The following table shows the following information:
+*keyboard custom function input*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/exam-experiment-G1-italiano/exam-experiment-G1-italiano_p9_f7.png]]
-*graphic display saved measurements*
+*View of the graph of saved measurements*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/exam-experiment-G1-italiano/exam-experiment-G1-italiano_p9_f8.png]]
-*graph with coordinates selected point*
+*graph with coordinates of selected point*
 <!--fig:end-->
 
 **Topic:** [[Circuits]]
@@ -532,110 +511,8 @@ L’asse può essere scelto toccando le etichette degli assi esistenti (aree del
 
 <div class="qlang-split" data-lang="en"></div>
 
-3. confirm USB access and press the card reset button within 10 seconds of the app
-He's asking you to.
-Please note: if at any time
-•
- the card stops responding and does not return any measurements (even in Check)
-the measurement mode is not used,
-•
- the heating / current of the LED does not change (the voltage of the thermistor does not change)
-the LED is switched on and the LED is not switched on even at the maximum current of the LED),
-Press the RESET button on the card and run step 3 confirm the USB access...
-If that 's not enough:
-• exit the app by double-taping the Back button,
-• disconnect the card,
-• re-open the app,
-• reconnect the sheet and perform step 3 as described above.
-Experiments
-G1-5
-Italian (Italy)
-The controls and fields are (numbers will be used as references below):
-The main window of the app.
-• 1 - A measurement session is started by touching this switch. Touch it again and it stops.
-• 2 - When this switch is selected, the screen displays the measurement values in real time.
-• 3 - Open the settings
-• 4 - Display a brief summary of the settings.
-• 5 - Title of the measure to be saved or deleted.
-• 6 - Save a newly measured or selected measurement by a new name.
-• 7 - Remove the selected measure.
-• 8 - Select a previously saved measurement.
-• 9, 10, 11 - Text fields for manually entering heating current values (9), current
-The LEDs shall be used for the purpose of the measurement of the current pulse. The empty values are 0. tL (current pulse duration)
-LED) = 0 means constant direct current.
-• 12, 13, 14 - Courses to change the corresponding values (the current of the LED changes exponentially!).
-• 15 - Open the editor of the functions.
-• 16, 17, 18 - Select variables or functions for the columns of the measurement table.
-Experiments
-G1-6
-Italian (Italy)
-• 19 - Area of the table of measures.
-• 20 - Manually calculate the measurements in a graph.
-• 21, 22 - Minimum and maximum limits of the X axis (can be entered manually by pressing the
-the recalculator button).
-• 23, 24 - Minimum and maximum limits of the Y axis.
-• 25, 27 - Select the Y and X axes of the graph.
-• 26 - Select the measures to be traced on the chart.
-• 28 - Area of the chart.
-• BB - The Back button of the Android operating system (tap twice to close the app).
-Set a measurement of the I-V scan curve
-Additional LED controls are available for LAB 2 by tapping the settings (3) button of the window
-The principal. In the window that opens, select:
-• LAB 2 or ANY LAB in the Mostra controls for.
-• activate the Measure sweep option.
-Other settings are:
-• Minimum... and Major current of scanning measurement set the
-the initial and last values of the LED current during the scan measurement.
-• Number of measurement steps of the sweep indicates how many measurement steps will be taken.
-• choose  Increase current according to geometric progression if you want the current to increase exponentially.
-• select Push current  and set Light current pulse if desired
-Each value is measured using a limited time pulse of the LED current.
-For example, if the number of steps is 51, Agrees current geometrically is turned off, the
-The LED current shall change from 0 mA to 50 mA respectively, the LED current during the measurement shall be 0
-mA, 1 mA, .. 49 mA e 50 mA.
-Now you can start measuring the I-V curve after you've returned to the main window by pressing the button.
-- Get back in the car.
-Experiments
-G1-7
-Italian (Italy)
-The following information shall be provided:
-The function modification window is opened by pressing the main window button (15).
-The functions created can accept some of the variables (and their derivatives) measured directly on the
-The card.
-They 're:
-• differences in potential (in V):
- uC - the selected capacitor (C1 or C2);
- uT - the thermistor;
- uL - to the LED;
-• their time-to-time derivatives (dy/dt) (in V/s):
- duc
- duT
- two
-• current (in mA):
- iL - to the LED (in mA);
- iH - heating current (in mA);
-• time t (in s).
-Experiments
-G1-8
-Italian (Italy)
-You can also enter a custom function using these variables and mathematical functions (using support buttons or a standard Android keyboard) of your choice and save it by pressing the green + button. The saved functions can be used as a graph axis or as a
-columns of the measuring table. The pencil button selects the existing functions. The selected functions
-can be removed by pressing the red x button.
-For numbers both the usual decimal formats are acceptable (e.g. The scientific format (e.g.
-2.502e+1).
-• * is a multiplication operator,
-• / is the division operator,
-• ̂ is the power lift operator.
-Experiments
-G1-9
-Italian (Italy)
-View of measurements
-The finished measurement can be saved by entering its name in the field (5) of the main window and pressing the nearby green + (6) button. The raw measurement data is saved, and can be
-The following information is provided for in the table below: The saved measurements can be displayed on the chart by tapping
-The area near the angle of the graph (26).
-E you can perform an overview/enlarge the chart and, if you touch it at the exact point, the nearest point of measurement (if there are no measurement points near the point touched) or the
-point itself and its displayed coordinates.
-The axis can be selected by touching the labels of existing axes (area of graph 25 and 27).
+3. Confirm USB access and press the reset button on the board within 10 seconds of when the app
+asks you to do it. Warning: if at some point • – the board stops responding and does not return any measurement (neither in 'Check state' nor in Measurement mode), • – the heating / the LED current does not change (the thermistor voltage does not change and the LED does not light up even at maximum LED current), press the RESET button on the board and perform step 3 "confirm USB access..." If that is not enough: • exit the app by tapping the Back button twice, • disconnect the board, • open the app again, • reconnect the board and perform the above step 3. Experiment G1-5 Italian (Italy) The controls and fields are (the numbers will be used as references later): The main app window. • 1 - Tapping this switch starts a measurement session. Tapping it again stops it. • 2 - When this switch is selected, the screen shows real-time measurement values. • 3 - Opens the settings • 4 - Displays a brief summary of the settings. • 5 - Title of the measurement to be saved or deleted. • 6 - Saves a newly measured or selected measurement under a new name. • 7 - Deletes the selected measurement. • 8 - Selects a previously saved measurement. • 9, 10, 11 - Text fields for manually entering the heating current values (9), LED current (10), and LED current pulse duration (11). Empty values mean 0. tL (LED current pulse duration) = 0 means constant direct current. • 12, 13, 14 - Sliders for changing the corresponding values (the LED current changes exponentially!). • 15 - Opens the function editor. • 16, 17, 18 - Select variables or functions for the columns of the measurement table. Experiment G1-6 Italian (Italy) • 19 - Measurement table area. • 20 - Recalculates measurements manually in a graph. • 21, 22 - Minimum and maximum limits of the X-axis (can be entered manually and then the recalculation button can be tapped). • 23, 24 - Minimum and maximum limits of the Y-axis. • 25, 27 - Select the Y and X axes of the graph. • 26 - Select the measurements to plot on the graph. • 28 - Graph area. • BB - The Back button of the Android operating system (tap twice to close the app). Setting up a scan I-V curve measurement. Additional LED controls are available for LAB 2 by tapping the settings button (3) in the main window. In the window that opens, select: • "LAB 2" or "ANY LAB" in the "Show controls for" section. • Enable the "Sweep measurement" option. Other settings are: • "Minimum..." and "Maximum sweep measurement current" set the initial value and the final value of the LED current during sweep measurement, respectively. • "Number of sweep measurement steps" indicates how many measurement steps will be performed. • Choose "Increase current according to geometric progression" if you want the current to increase exponentially. • Choose "Set pulsed current" and set "Current pulse width" if you want each value to be measured using a time-limited pulse of LED current. For example, if the number of steps is 51, "Increase current according to geometric progression" is off, and the LED current changes from 0 mA to 50 mA, then during measurement the LED current will be 0 mA, 1 mA, ..., 49 mA, and 50 mA. Now you can start measuring the I-V curve after returning to the main window by pressing the Back button. Experiment G1-7 Italian (Italy) Function editing: Tapping button (15) in the main window opens the function editing window. The functions created can accept some of the variables (and their derivatives) measured directly on the board. These are: • potential differences (in V): – uC - across the selected capacitor (C1 or C2); – uT - across the thermistor; – uL - across the LED; • their time derivatives (dy/dt) (in V/s): – duC – duT – duL • currents (in mA): – iL - through the LED (in mA); – iH - heating current (in mA); • time t (in s). Experiment G1-8 Italian (Italy) You can enter a custom function using these variables and mathematical functions of your choice (using support buttons or a standard Android keyboard) and save it by subsequently pressing the green + button. Saved functions can be used as graph axes or as columns in the measurement table. The pencil button selects existing functions. Selected functions can be deleted by pressing the red x button. For numbers, both the usual decimal format (e.g., 25.02) and scientific notation (e.g., 2.502e+1) are acceptable. • * is the multiplication operator, • / is the division operator, • ̂ is the exponentiation operator. Experiment G1-9 Italiano (Italy) Measurement Display The completed measurement can be saved by entering its name in field (5) of the main window and pressing the nearby green + button (6). The raw measurement data are saved and can later be displayed on any other axis. Saved measurements can be displayed on the graph by touching the area near the corner of the graph (26). You can pan/zoom the graph, and if you touch it at the exact point, the nearest measurement point will be marked (if no measurement points are near the point touched), or the point itself will be marked and its coordinates displayed. The axis can be selected by touching the labels of the existing axes (graph areas 25 and 27).
 
 **Topic:** [[Circuits]], [[Electrostatics]], [[Thermodynamics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Physical Modeling (metodo)|Physical Modeling]]

@@ -49,6 +49,8 @@ b. Ora modellare il monovolume come una barra uniforme di lunghezza $h$, dove $h
 **Objects:** [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) - p.3](https://drive.google.com/file/d/11HjwugtFZYe6-XAKdzVRCWnuVVNPmLq5/view)
 
+**Risposta:** **a) ω = √((g/R) tan θ) · b) ω = √((g/R) tan θ · (1 − (2h/(3R)) sin θ)⁻¹)**
+
 
 
 <span class="atom-split" id="q02" data-atom="q02" data-title="USAPhO 2014 - Quesito 2" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Termodinamica,topic/thermodynamics,argomento/termodinamica,difficolta/4,multidisciplina/mono,object/heat-engine"></span>
@@ -101,9 +103,11 @@ c. Una stanza tipica ha un valore di $k = 173$ W/$^\circ$C. Se la temperatura es
 **Objects:** [[Heat Engine (object)|Heat Engine]]
 **Fonte:** [Testo (PDF) - p.4](https://drive.google.com/file/d/11HjwugtFZYe6-XAKdzVRCWnuVVNPmLq5/view)
 
+**Risposta:** **a) Q_L/t = P·T_L/(T_H − T_L) · b) T_L = T_H − (x/2)(√(1 + 4T_H/x) − 1), con x = P/k · c) P = k(ΔT)²/T_L = 130 W (da convertire in kelvin)**
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="USAPhO 2014 - Quesito 3" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Fisica Moderna,topic/special-relativity,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/projectile"></span>
+
+<span class="atom-split" id="q03" data-atom="q03" data-title="USAPhO 2014 - Quesito 3" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Fisica Moderna,topic/special-relativity,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/projectile,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -137,29 +141,30 @@ b. A rocket ship far from any gravitational mass is accelerating in the positive
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quando si studiano problemi di special relativity spesso è la distanza invariante $\Delta s$ tra due eventi che è più importante, dove $\Delta s$ è definita da
+Quando si studiano i problemi della relatività ristretta, spesso è la distanza invariante $\Delta s$ tra due eventi ad avere la massima importanza, dove $\Delta s$ è definita da
 
 $$(\Delta s)^2 = (c\Delta t)^2 - \left[(\Delta x)^2 + (\Delta y)^2 + (\Delta z)^2\right]$$
 
-dove $c = 3 \times 10^8$ m/s è la velocità della luce. (Si sta usando la convenzione usata da Einstein.)
+dove $c = 3 \times 10^8$ m/s è la velocità della luce. (Stiamo utilizzando la convenzione adottata da Einstein.)
 
-a. Considerare il movimento di un proiettile lanciato con velocità iniziale $v_0$ all'angolo di $\theta_0$ sopra l'orizzontale. Supponiamo che $g$, l'accelerazione della caduta libera, sia costante per il movimento del proiettile.
+a. Si consideri il moto di un proiettile lanciato con velocità iniziale $v_0$ con un angolo di $\theta_0$ rispetto all'orizzontale. Si assuma che $g$, l'accelerazione di gravità, sia costante per il moto del proiettile.
 
-  i. Derivare un'espressione per la distanza invariante del proiettile come funzione del tempo $t$ misurato dal lancio, supponendo che venga lanciato a $t = 0$. Esprimere la risposta come funzione di una o tutte le $\theta_0$, $v_0$, $c$, $g$ e $t$.
+i. Deriva un'espressione per la distanza invariante del proiettile in funzione del tempo $t$, misurata a partire dal lancio, supponendo che venga lanciato a $t = 0$. Esprimi la risposta in funzione di uno o tutti i seguenti: $\theta_0$, $v_0$, $c$, $g$ e $t$.
 
-  ii. Il raggio di curvatura della traiettoria di un oggetto può essere stimato supponendo che la traiettoria sia parte di un cerchio, determinando la distanza tra i punti di fine e misurando l'altezza massima sopra la linea retta che collega i punti di fine. Supponendo che intendiamo "distanza invariante" come definito in precedenza, trovare il raggio di curvatura della traiettoria del proiettile come funzione di alcuni o tutti $\theta_0$, $v_0$, $c$ e $g$. Supponiamo che il proiettile atterri allo stesso livello da cui è stato lanciato, e supponiamo che il movimento non sia relativistico, quindi $v_0 \ll c$, e si possono trascurare termini con $v/c$ rispetto ai termini senza.
+ii. Il raggio di curvatura della traiettoria di un oggetto può essere stimato supponendo che la traiettoria faccia parte di un cerchio, determinando la distanza tra i punti finali e misurando l'altezza massima rispetto alla retta che congiunge i punti finali. Supponendo che con "distanza invariante" si intenda quella definita sopra, determina il raggio di curvatura della traiettoria del proiettile in funzione di uno qualsiasi o di tutti gli elementi $\theta_0$, $v_0$, $c$ e $g$. Supponi che il proiettile atterri allo stesso livello da cui è stato lanciato e supponi che il moto non sia relativistico, quindi $v_0 \ll c$, e puoi trascurare i termini che contengono $v/c$ rispetto a quelli che non li contengono.
 
-b. Una nave missilistica lontana da qualsiasi massa gravitazionale accelera nella direzione positiva $x$ a un ritmo costante $g$, misurato da qualcuno all'interno della nave. L'astronauta Fred, alla fine destra del razzo, punta un puntatore laser verso un alieno alla fine sinistra del razzo. Le due sono separate da una distanza $d$ tale che $dg \ll c^2$; si possono ignorare in modo sicuro i termini del modulo $(dg/c^2)^2$.
+b. Un'astronave a razzo, lontana da qualsiasi massa gravitazionale, sta accelerando nella direzione $x$ positiva con un'accelerazione costante pari a $g$, secondo le misurazioni di una persona all'interno dell'astronave. L'astronauta Fred, all'estremità destra del razzo, punta un puntatore laser verso un alieno all'estremità sinistra del razzo. I due sono separati da una distanza $d$ tale che $dg \ll c^2$; si possono tranquillamente trascurare i termini della forma $(dg/c^2)^2$.
 
-  i. Segna un grafico del movimento di Fred e dell'alieno sul diagramma spazio-tempo fornito nella scheda di risposta. Il grafico non è destinato a essere disegnato su scala. Si noti che $t$ e $x$ sono invertiti da un grafico tradizionale. Supponiamo che il razzo abbia velocità $v = 0$ al tempo $t = 0$ e sia situato alla posizione $x = 0$. Indicare chiaramente eventuali asintot e le pendici di questi asintot.
+i. Disegna uno schizzo del grafico del moto sia di Fred sia dell'alieno sul diagramma spazio-tempo fornito nel foglio delle risposte. Il grafico non deve essere disegnato in scala. Si noti che $t$ e $x$ sono invertiti rispetto a un grafico tradizionale. Si assuma che il razzo abbia velocità $v = 0$ al tempo $t = 0$ e si trovi nella posizione $x = 0$. Indica chiaramente eventuali asintoti e le pendenze di tali asintoti.
 
-  ii. Se la frequenza del puntatore laser misurata da Fred è $f_1$, determinare la frequenza del puntatore laser osservata dall'alieno. È ragionevole supporre che $f_1 \gg c/d$.
+ii. Se la frequenza del puntatore laser misurata da Fred è $f_1$, determina la frequenza del puntatore laser osservata dall'alieno. È ragionevole supporre che $f_1 \gg c/d$.
 
 **Topic:** [[Special Relativity]] [[Newtonian Mechanics]]
 **Metodi:** [[Lorentz Transformation (metodo)|Lorentz Transformation]] [[Kinematic Equations (metodo)|Kinematic Equations]] [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]] [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) - p.4](https://drive.google.com/file/d/11HjwugtFZYe6-XAKdzVRCWnuVVNPmLq5/view)
+**Risposta:** **a) i) s² = (c² − v₀²)t² + g v₀ sin θ₀ t³ − ¼ g²t⁴ · ii) R ≈ s²/(8 z_max) = c²/g · b) i) grafico spazio-tempo: le due curve (Fred e alieno) sono iperboli con lo stesso asintoto di pendenza 1 (ct in funzione di x); la distanza tra le due curve tende a zero per la contrazione delle lunghezze · ii) f_Alien/f_Fred = τ/Δt ≈ 1 + gh/c², cioè f_Alien ≈ f₁(1 + gh/c²) (la soluzione ufficiale scrive h invece di d per refuso)**
 
 
 
@@ -241,9 +246,11 @@ iii. Determinare il potenziale elettrico a $x = a$.
 **Objects:** [[Point Charge (object)|Point Charge]] [[Conducting Sphere (object)|Conducting Sphere]]
 **Fonte:** [Testo (PDF) - p.5](https://drive.google.com/file/d/11HjwugtFZYe6-XAKdzVRCWnuVVNPmLq5/view)
 
+**Risposta:** **a) i) E = q/(4πε₀b²) · ii) grafico di |E| lungo x: E = q/(4πε₀r²) per r < a, E = 0 per a < r < b, E = q/(4πε₀r²) per r > b · iii) V(a) = V(b) = q/(4πε₀b) · iv) grafico di V: V ∝ 1/r per r > b, costante = q/(4πε₀b) tra a e b, curva 1/r traslata per r < a · b) i) E = q/(4πε₀b²) · ii) grafico di |E|: per r > b come una carica puntiforme all'origine; E = 0 nel guscio; dentro il campo diverge in x = 2a/3 ed è maggiore in x = a che in x = −a · iii) V(a) = q/(4πε₀b) · iv) grafico di V: ∝ 1/r fuori; costante tra a e b; dentro diverge in x = 2a/3 · v) figura: linee di campo radiali simmetriche fuori dal guscio, nulle nel guscio, non uniformi dentro e perpendicolari al conduttore dove terminano**
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="USAPhO 2014 - Quesito 5" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,topic/conservation-of-momentum,argomento/meccanica,difficolta/5,multidisciplina/mono,object/block,object/ball"></span>
+
+<span class="atom-split" id="q05" data-atom="q05" data-title="USAPhO 2014 - Quesito 5" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,topic/conservation-of-momentum,argomento/meccanica,difficolta/5,multidisciplina/mono,object/block,object/ball,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -285,9 +292,11 @@ b. Ora consideriamo l'attrito. La palla ha un momento di inerzia $I = \frac{2}{5
 **Objects:** [[Block (object)|Block]] [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) - p.7](https://drive.google.com/file/d/11HjwugtFZYe6-XAKdzVRCWnuVVNPmLq5/view)
 
+**Risposta:** **a) t = t₁ + t₂ = (2v₀/g)√(β/(1 + β))·(β/(β − 1)), valido per β > 1 (per β ≤ 1 la palla non torna) · b) h = v₄²/(2g) = (v₀²/(2g))·(25/49)·β/(1 + β), con v₄ = v₂/(1 + 2/5)**
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="USAPhO 2014 - Quesito 6" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Elettromagnetismo,topic/electromagnetism,argomento/elettromagnetismo,difficolta/5,multidisciplina/multi,object/wire"></span>
+
+<span class="atom-split" id="q06" data-atom="q06" data-title="USAPhO 2014 - Quesito 6" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Elettromagnetismo,topic/electromagnetism,argomento/elettromagnetismo,difficolta/5,multidisciplina/multi,object/wire,topic/special-relativity"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -322,7 +331,7 @@ c. An infinitely long wire on the $z$ axis is composed of positive charges with 
   iii. Now consider an observer moving with speed $v$ parallel to the $z$ axis so that the negative charges appear to be at rest. There is a symmetry between the electric and magnetic fields such that a variation to your answer to part b can be applied to the magnetic field in this part. You will need to change the multiplicative constant to something dimensionally correct and reverse the sign. Use this fact to find and describe the electric field measured by the moving observer, and comment on your result. (Some familiarity with special relativity can help you verify the direction of your result, but is not necessary to obtain the correct answer.)
 
 **Topic:** [[Electromagnetism]] [[Special Relativity]]
-**Metodi:** [[Gauss's Law (metodo)|Gauss's Law]] [[Ampere's Law (metodo)|Ampere's Law]] [[Lorentz Transformation (metodo)|Lorentz Transformation]] [[Superposition Principle (metodo)|Superposition Principle]]
+**Metodi:** [[Gauss's Law (metodo)|Gauss's Law]] [[Ampère's Law (metodo)|Ampere's Law]] [[Lorentz Transformation (metodo)|Lorentz Transformation]] [[Superposition Principle (metodo)|Superposition Principle]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]] [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) - p.7](https://drive.google.com/file/d/11HjwugtFZYe6-XAKdzVRCWnuVVNPmLq5/view)
@@ -360,7 +369,9 @@ c. Un filo infinitamente lungo sull'asse $z$ è composto da cariche positive con
 iii. Ora, consideriamo un osservatore che si muove a velocità $v$ parallela all'asse $z$ in modo che le cariche negative sembrino essere a riposo. C'è una simmetria tra i campi elettrici e magnetici tale che una variazione della tua risposta alla parte b può essere applicata al campo magnetico in questa parte. Dovrai cambiare la costante moltiplicativa in qualcosa di dimensionalmente corretto e invertire il segno. Utilizzate questo fatto per trovare e descrivere il campo elettrico misurato dall'osservatore in movimento e commentate il risultato. (Qualche familiarità con la relatività speciale può aiutarti a verificare la direzione del tuo risultato, ma non è necessario per ottenere la risposta corretta.)
 
 **Topic:** [[Electromagnetism]] [[Special Relativity]]
-**Metodi:** [[Gauss's Law (metodo)|Gauss's Law]] [[Ampere's Law (metodo)|Ampere's Law]] [[Lorentz Transformation (metodo)|Lorentz Transformation]] [[Superposition Principle (metodo)|Superposition Principle]]
+**Metodi:** [[Gauss's Law (metodo)|Gauss's Law]] [[Ampère's Law (metodo)|Ampere's Law]] [[Lorentz Transformation (metodo)|Lorentz Transformation]] [[Superposition Principle (metodo)|Superposition Principle]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]] [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) - p.7](https://drive.google.com/file/d/11HjwugtFZYe6-XAKdzVRCWnuVVNPmLq5/view)
+
+**Risposta:** **a) i) E = (σ/2ε₀)·ẑ sopra il foglio, −(σ/2ε₀)·ẑ sotto · ii) stesso campo del punto i) · iii) B = (µ₀σv/2)·(−ŷ) sopra, (µ₀σv/2)·(+ŷ) sotto · iv) stesso campo del punto i) · v) B = 0 sopra e sotto il foglio · b) i) E′ = E · ii) B′ = −(1/c²) v × E = (v/c²)(E_y x̂ − E_x ŷ) · c) i) E = 0 fuori dal filo · ii) B = µ₀λv/(2πr), tangenziale, in senso orario guardando lungo −ẑ (corrente nella direzione −ẑ) · iii) E′ = v × B, radiale verso l'esterno, di modulo E′ = vµ₀λv/(2πr) = λv²/(2πε₀rc²)**

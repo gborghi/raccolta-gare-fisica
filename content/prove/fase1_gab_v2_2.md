@@ -10,6 +10,7 @@ pdf: gare di altri paesi/Brasile/OBF2024_Provas/fase1_gab_v2.pdf
 cluster: Meccanica
 n_problemi: '1'
 tags:
+  - topic/newtonian-mechanics
   - kg/prova
   - anno/2024
   - paese/Brasile

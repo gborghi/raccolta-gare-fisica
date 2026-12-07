@@ -10,6 +10,13 @@ pdf: gare di altri paesi/Spagna/Samanca-locali/2013 soluciones_12_13.pdf
 cluster: Meccanica
 n_problemi: '3'
 tags:
+  - topic/newtonian-mechanics
+  - topic/electrostatics
+  - topic/conservation-of-energy
+  - topic/gravitation
+  - topic/astrophysics
+  - topic/fluid-mechanics
+  - topic/thermodynamics
   - kg/prova
   - anno/2013
   - paese/Spagna

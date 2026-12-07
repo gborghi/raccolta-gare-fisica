@@ -80,53 +80,57 @@ c) (2 punti) Trovare la forza orizzontale necessaria per spostare la piastra.
 
 <div class="qlang-split" data-lang="en"></div>
 
-**T1: Thermal lens (10 pts)**
+Theoretical problems. Language: Italian
 
-When an intense laser beam falls onto a semitransparent plate, the transmitted light can self-focus to a point behind the plate due to the inhomogeneous heating of the material. This effect, known as thermal lensing, is observed in materials whose index of refraction increases with temperature, characterized by a positive thermo-optic coefficient $\gamma = \dfrac{dn}{dT}$.
+T1: Thermal Lenses (10 points)
 
-A semitransparent disk with radius $a = 15.0\ \text{mm}$, thickness $b = 0.2\ \text{mm}$ and optical absorption coefficient $A = 0.1$ is composed of a material having thermal conductivity $k = 0.3\ \text{W}\,\text{m}^{-1}\,\text{K}^{-1}$ and thermo-optic coefficient $\gamma = 2.5\cdot10^{-4}\ \text{K}^{-1}$. The outer rim of the disk is thermally connected to a circular metallic holder (not shown in the figure) maintained at a constant temperature $T_h = 20\ ^\circ\text{C}$. A parallel laser beam of radius $\sigma = 0.5\ \text{mm}$ and power $P_L = 20\ \text{mW}$ is incident normally onto the center of the disk. The intensity distribution is homogeneous across the cross-section of the beam.
+When an intense laser beam falls on a semitransparent plate, the transmitted light can automatically (on its own) focus to a point behind the plate due to non-uniform heating of the material. This effect, known as "thermal lensing", is observed in materials whose refractive index increases with temperature and which are characterized by a positive thermo-optic coefficient $\gamma = \dfrac{dn}{dT}$.
 
-a) (2 pts) Sketch a qualitative graph of the temperature profile $T(r)$, where $r$ denotes the distance from the axis of the beam. Indicate clearly on the graph the illuminated region $0 \leq r \leq \sigma$ and the outer region $\sigma \leq r \leq a$.
+A semi-transparent disk with radius $a = 15{.}0\ \text{mm}$, thickness $b = 0{.}2\ \text{mm}$, and optical absorption coefficient $A = 0{.}1$ is made of a material that has thermal conductivity $k = 0{.}3\ \text{W}\,\text{m}^{-1}\,\text{K}^{-1}$ and thermo-optic coefficient $\gamma = 2{.}5\cdot10^{-4}\ \text{K}^{-1}$.
 
-b) (4 pts) In the vicinity of the center of the disk, the temperature profile can be represented by a quadratic function $T(r) = T_c + m r^2$. Calculate the parameters $T_c$ and $m$.
+The outer edge of the disk is thermally connected to a circular metal support (not shown in the figure) maintained at a constant temperature $T_h = 20\ ^\circ\text{C}$. A parallel laser beam with radius $\sigma = 0{.}5\ \text{mm}$ and power $P_L = 20\ \text{mW}$ strikes the center of the disk normally. The intensity distribution is uniform across the entire beam cross-section.
 
-c) (4 pts) Show that the beam is focused in one point and find the distance $f$ from this point to the disk. If you failed to obtain $T_c$ and $m$ in part b), you may use them as parameters in your final answer.
+a) (2 points) Draw a qualitative graph of the temperature profile $T(r)$, where $r$ denotes the distance from the beam axis. Clearly indicate on the graph the illuminated region $0 \leq r \leq \sigma$ and the outer region $\sigma \leq r \leq a$.
 
-Do not consider the thermal expansion of the disk. Neglect the thermal radiation and the heat exchange between the disk and the surrounding air. Assume that the index of refraction of air is $n_\text{air} = 1$.
+b) (4 points) In the points near the center of the disk, the temperature profile can be represented by a quadratic function $T(r) = T_c + m r^2$. Calculate the parameters $T_c$ and $m$.
+
+c) (4 points) Show that the beam is focused at a point and find the distance $f$ of this point from the disk. If you cannot find $T_c$ and $m$ in b), you may leave them indicated as parameters in the final answer.
+
+Do not consider the thermal expansion of the disk. Neglect thermal radiation and the heat exchange between the disk and the surrounding air. Assume that the refractive index of air is $n_\text{air} = 1$.
+
+T2: Brick Between Two Floors (10 points)
+
+A small brick is compressed between two parallel planes in the absence of gravitational force. The planes are perpendicular to the $z$ axis. The lower plane moves with constant velocity $u_1$ along the $x$ axis, while the upper plane moves with constant velocity $u_2$ along the $y$ axis.
+
+Initially, the brick is at rest. The coefficient of kinetic friction between the brick and each plane is the same.
+
+a) (4 points) Find the velocity of the brick $v_\infty$ in the condition $u_1 = u_2$ after a long period of time.
+
+b) (6 points) Find the velocity of the brick $v_\infty$ after a long period of time for $u_1 \neq u_2$.
+
+T3: Plate Between the Magnets (10 points)
+
+Two identical, long, cylindrical magnets with radius $R$ are close to each other and share the same vertical axis of symmetry. The two magnets have the same polarity. Consequently, the magnetic field in the gap between the magnets is directed toward the $+z$ direction (see figure) and is uniform with a flux density of $B$. The magnetic field outside the slit is zero. A large non-magnetic metal plate is placed in the air gap and moved with a constant horizontal velocity of $v$ in the $+y$ direction. The thickness of the plate is $\delta$, and the resistivity of the metal is $\varrho$.
+
+a) (3 points) Draw the shape of the streamlines in the metal plate at a given instant. Indicate the axes on your sketch.
+
+b) (5 points) Find and plot the current density inside the plate along a line parallel to the $y$ axis that intersects the symmetry axis of the magnets.
+
+c) (2 points) Find the horizontal force required to move the plate.
 
 <!--fig:start-->
+**p.1** — Laser beam through a semi-transparent disk
 ![[_attachments/eupho23_th_ITA/eupho23_th_ITA_p1_f1.png]]
-*Thermal lens: laser beam focused by the heated disk*
 <!--fig:end-->
 
-**T2: Brick between two planes (10 pts)**
-
-A small brick is squeezed between two parallel planes in zero gravity. The planes are perpendicular to the $z$-axis. The lower plane is moving with constant velocity $u_1$ along the $x$-axis, whilst the upper one is moving with constant velocity $u_2$ along the $y$-axis.
-
-Initially, the brick is at rest. The coefficient of kinetic friction between the brick and each plane is identical.
-
-a) (4 pts) Find the speed of the brick $v_\infty$ after a long time for $u_1 = u_2$.
-
-b) (6 pts) Find the speed of the brick $v_\infty$ after a long time for $u_1 \neq u_2$.
-
 <!--fig:start-->
+**p.1** — Brick between Two Moving Planes
 ![[_attachments/eupho23_th_ITA/eupho23_th_ITA_p1_f2.png]]
-*Brick between two moving planes*
 <!--fig:end-->
 
-**T3: Plate between magnets (10 pts)**
-
-Two identical long, cylindrical rod magnets of radius $R$ are close to each other and share the same vertical symmetry axis. The polarity of the two magnets is the same. As a result, the magnetic field in the air gap between the magnets is directed towards the $+z$ direction (see figure) and uniform with flux density $B$. The magnetic field outside the gap is zero. A horizontal large non-magnetic metal plate is placed in the air gap and moved with constant horizontal velocity $v$ in $+y$-direction. The thickness of the plate is $\delta$, the resistivity of the metal is $\varrho$.
-
-a) (3 pts) Sketch the shape of current streamlines in the metal plate at a given time. Indicate the axes on your sketch.
-
-b) (5 pts) Find and plot the current density inside the plate along a line parallel to the $y$ axis intersecting the symmetry axis of the magnets.
-
-c) (2 pts) Find the horizontal force required to move the plate.
-
 <!--fig:start-->
+**p.1** — Cylindrical magnets with metal plate
 ![[_attachments/eupho23_th_ITA/eupho23_th_ITA_p1_f3.png]]
-*Metal plate moving between two cylindrical magnets*
 <!--fig:end-->
 
 **Topic:** [[Thermodynamics]], [[Geometric Optics]], [[Newtonian Mechanics]], [[Electromagnetic Induction]]

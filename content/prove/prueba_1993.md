@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 1993 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/gas"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 1993 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/gas,topic/fluid-mechanics,topic/thermodynamics,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -77,48 +77,39 @@ $g = 9{,}8\ \text{m/s}^2$
 
 <div class="qlang-split" data-lang="it"></div>
 
-PROBLEMA 1: Un rischio di fuga.
+PROBLEMA 1: UNA FUGA PERICOLOSA.
 
-Alla fine del secolo scorso, un funzionario della corte britannica abbandonò le sue funzioni portando
-Ho portato con me quattro lingotti d'oro, di 10 kg ciascuno, che appartenevano al tesoro reale. Il suo piano
-Il suo progetto era di attraversare il canale della Mancha usando un pallone aereo (aereo caldo). La massa
-Il volume di aria del globo, compreso il sistema di riscaldamento e la canastella, era di 100 Kg e il volume di aria
-contenuto, quando tale contenuto è gonfiato, di $1.200\ \text{m}^3$. Il giorno della fuga la temperatura ambientale era di
-$T_a = 288{,}16\ \text{K}$ ($15^\circ$C) e il sistema di riscaldamento gli ha permesso di riscaldare l'aria del pallone fino a $333{,}16\ \text{K}$
-($16^\circ$C).
+Alla fine del secolo scorso, un funzionario della corte britannica abbandonò i propri compiti portando con sé quattro lingotti d'oro, ciascuno del peso di 10 kg, che appartenevano al tesoro reale. Il suo piano prevedeva di attraversare la Manica utilizzando un pallone aerostatico (a aria calda). La massa del pallone, inclusi il sistema di riscaldamento e il cestello, era di 100 kg, e il volume dell'aria contenuta, quando il pallone era gonfiato, era di $1.200\ \text{m}^3$. Il giorno della fuga, la temperatura ambiente era di $T_a = 288{,}16\ \text{K}$ ($15^\circ$°C) e il sistema di riscaldamento gli permetteva di riscaldare l'aria del pallone fino a $333{,}16\ \text{K}$ ($16^\circ$°C).
 
-a) Calcolare la forza netta sul pallone (senza passeggeri e carico), sapendo che la densità del
-L'aria a livello di terra cambia con la temperatura a seconda dell'espressione.
+a) Calcoli la forza risultante sul pallone (senza passeggero né carico), sapendo che la densità del
+L'aria a livello del suolo varia con la temperatura secondo l'espressione.
 
 $$\delta(T) = \delta_0\,\frac{T_a}{T}$$
 
-b) Il peso dell'uomo era di 75 kg.
-- Risignare qualcuno?
+b) La massa dell'uomo era di 75 kg; è riuscito a fuggire con tutti i lingotti d'oro o ha dovuto
+Rassegnare qualcuno/qualcuni?
 
-c) Dimostra la validità dell'espressione di cui al punto a) considerando l'aria come gas
-Ideale.
+c) Dimostri la validità dell'espressione fornita nel punto a) considerando l'aria come un gas.
+ideale.
 
 d) Supponendo che:
 
-(i) la pressione atmosferica cambia con l'altezza $h$ in conformità dell'espressione
-$$P(h) = P_0 (1 - \alpha h)$$
-(ii) la temperatura ambiente rimanga costante a tutti i livelli di volo.
+i) la pressione atmosferica vari con l'altitudine $h$ secondo l'espressione $$P(h) = P_0 (1 - \alpha h)$$ ii) la temperatura ambiente rimanga costante a ogni livello di volo.
 
-(iii) l'aria può essere considerata come un gas ideale.
+iii) L'aria può essere considerata un gas ideale.
 
-Calcola la quota fino a cui è salito il pallone.
+Calcoli l'altezza raggiunta dal pallone.
 
-e) Mentre ero a metà strada, sul canale della Mancha, si verificò un disastro nel
-sistema di riscaldamento che ha prodotto una diminuzione di 5 K della temperatura dell'aria del globo. ¿A
-- Che cosa ha fatto l'ufficiale per restare in aria?
+e) Quando era a metà strada, sopra la Manica, si verificò un guasto nel
+Sistema di riscaldamento che ha provocato una diminuzione di 5 K della temperatura dell'aria all'interno del pallone. A che altezza sarebbe sceso? Il funzionario avrebbe dovuto fare qualcosa per restare in aria?
 
 Dati:
 
-$\delta_0 = 1{,}2256\ \text{Kg/m}^3$ (densità dell'aria a $15^\circ$ C e a livello di terra)
+$\delta_0 = 1{,}2256\ \text{Kg/m}^3$ (densità dell'aria a $15^\circ$ °C e al livello del suolo)
 
 $R = 8{,}314$ Joule/(mol K)
 
-massa di un mol di aria $= 2{,}7453\times10^{-2}$ kg.
+Massa di un mole di aria $= 2{,}7453\times10^{-2}$ kg.
 
 $\alpha = 7{,}24\times10^{-5}$ l/m
 
@@ -180,7 +171,9 @@ $g = 9{,}8\ \text{m/s}^2$
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1C0pzxfjdpF-_W8GgPG4BmRUaeWZtXhl7/view)
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 1993 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica"></span>
+
+
+<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 1993 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -224,22 +217,17 @@ $g = 9{,}8\ \text{m/s}^2$
 
 <div class="qlang-split" data-lang="it"></div>
 
-PROBLEMA 2: Un gioco interessante.
+PROBLEMA 2: UN GIOCO INTERESSANTE.
 
-Un posto del "Cordoba Shopping Center" aveva un gioco consistente su un pista, con "lomo di
-"un'ascia" e rampie, come illustrato nella figura. Il gioco consisteva nel lanciare un tessuto da A, di tale tipo.
-Così sarebbe rimasta intrappolata nel pozzo del CD. Un giocatore dotato di conoscenze fisiche, ispirato a
-il gioco, ha deciso di fare alcuni calcoli come quelli che vengono richiesti di seguito, supponendo il tracciato senza
-ragionamento, tranne nel segmento HG:
+In un'area del "Córdoba Shopping Center" c'era un gioco costituito da una pista, con una gobba e delle rampe, come schematizzato nella figura. Il gioco consisteva nel lanciare un disco da A in modo che rimanesse intrappolato nella fossa CD. Un giocatore con conoscenze di fisica, ispirato dal gioco, decise di effettuare alcuni calcoli come quelli richiesti di seguito, supponendo la pista priva di attrito, tranne nel tratto HG:
 
-a) Qual è la velocità minima con cui il tessuto deve essere lanciato, da A, per superare
+a) Qual è la velocità minima con cui si dovrà lanciare il disco da A affinché superi
 il punto C?
-b) Qual è la velocità massima con cui il tessuto deve partire da A per essere
-Sempre in contatto con il tracciato? (cioè non vola; se si allontana dalla pista il giocatore perde).
+b) Qual è la velocità massima con cui il disco dovrà partire da A affinché sia
+Sempre a contatto con la pista? (cioè, non deve volare; se il giocatore si stacca dalla pista, perde).
 
-(c) Qual è la massima forza di ragionamento che può agire sul tessuto, tra i punti
-H e G, in modo che, dopo aver superato C senza che il giocatore abbia perso, ritorni direttamente al punto
-C?.
+c) Qual è la forza di ragionamento massima che può agire sul tappo, tra i punti
+H y G, affinché, dopo essere passati per C senza che il giocatore abbia perso, si torni esattamente al punto C?
 
 Dati (figura):
 
@@ -291,7 +279,9 @@ $g = 9{,}8\ \text{m/s}^2$
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1C0pzxfjdpF-_W8GgPG4BmRUaeWZtXhl7/view)
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 1993 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/battery,object/resistor,object/switch,object/wire,object/coil"></span>
+
+
+<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 1993 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/battery,object/resistor,object/switch,object/wire,object/coil,topic/circuits,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -378,77 +368,69 @@ programable. Al finalizar el trabajo deberá entregar un informe que incluya los
 
 <div class="qlang-split" data-lang="it"></div>
 
-PROBLEMA 3: Un circuito elettrico di emergenza.
+PROBLEMA 3: UN CIRCUITO ELETTRICO DI EMERGENZA.
 
-Una batteria di 12V e 45Ampere-ora (con resistenza interna $0{,}05\ \Omega$) è disponibile per:
-mettere in piedi un circuito di emergenza per una casa rurale. Il circuito include due lampade da 40W
-(per il salotto e una stanza), uno di 25W per il bagno e uno di 60W per l'esterno. Tutti
-Queste lampade sono per una tensione nominale di 12W. Si dispone anche di interruttori e di
-il cavo necessario.
+Se si dispone di una batteria da 12 V e 45 ampere-ora (con resistenza interna di $0{,}05\ \Omega$) per montare un circuito di emergenza per un'abitazione rurale. Il circuito comprende due lampade da 40 W (per la sala da pranzo e una camera), una da 25 W per il bagno e una da 60 W per l'esterno. Tutte queste lampade sono previste per una tensione nominale di 12 W. Si dispone inoltre degli interruttori e del cavo necessario.
 
-1) Disegna (schimaticamente) il circuito corrispondente a questa casa.
+1) Disegni (in modo schematico) il circuito corrispondente a questa casa.
 
 2) Qual è la resistenza nominale di ciascuna lampada?
 
-Per le domande seguenti, supponga che la resistenza di ciascuna lampada sia pari al suo valore nominale.
+Per le domande seguenti, si supponga che la resistenza di ciascuna lampada sia uguale al suo valore nominale.
 
-3) Nel circuito schematizzato al punto 1), che corrente circola per ogni lampada
-quando sono tutte accese?
+3) Nel circuito schematizzato al punto 1), quale corrente circola attraverso ciascuna lampada?
+Quando si trovano tutte accese?
 
-4) Supponiamo che ci sia almeno una lampada accesa. Calcola le resistenze
-- Il massimo e il minimo del circuito.
+4) Supponga che ci sia almeno una lampada accesa. Quindi, calcoli le resistenze.
+Valore massimo e minimo del circuito.
 
-5) Ancora una volta, con almeno una lampada accesa, qual è il minimo tempo di
-durata della batteria e il massimo.
+5) Ancora una volta, con almeno una lampada accesa, qual è il tempo minimo di
+Durata della batteria? E il massimo?
 
-6) Supponiamo che vogliamo illuminare molti ambienti usando la stessa batteria prima
-di cui sopra e lampade da 40W (12V) di cui sono disponibili tutte le lampade necessarie. Quanti?
-In questo modo, si può accendere l'ambiente senza sovraccaricare il circuito.
-di linea a meno di 10 V).
+6) Ora supponga di voler illuminare molti ambienti utilizzando la stessa batteria di prima.
+menzionata e lampade da 40 W (12 V), di cui si dispone in numero sufficiente alle esigenze. Quanti ambienti si potrebbero illuminare senza sovraccaricare il circuito? (ossia senza che la differenza di potenziale della linea scenda sotto i 10 V).
 
-Prova sperimentale.
+PROVA SPERIMENTALE.
 
-E può essere usato anche come ommetro.
+...E PUÒ ESSERE UTILIZZATO ANCHE COME OHMMETRO.
 
-OBJETTI: Misurare valori di resistenza con il minor errore possibile.
+OBIETTIVI: Misurare i valori delle resistenze con il minor errore possibile.
 
-Con gli elementi forniti, disegna e attrezzi un dispositivo adatto a tale scopo. Ricorda
-Il campo magnetico terrestre.
+Con gli elementi forniti, progetti e assembli un dispositivo adatto a tale scopo. Tenga presente il campo magnetico terrestre.
 
-Elementi:
+ELEMENTI:
 
-- Una compassa.
+- Una bussola.
 
-- Una bobina di 100 giri.
+- Una bobina da 100 spire.
 
-- Una pila a 1,5 V.
+- Una pila da 1,5 V.
 
-- Due resistenze di valori noti.
+- Due resistenze con valori noti.
 
-- Tre resistenze di valori sconosciuti (da misurare).
+- Tre resistenze di valore sconosciuto (da misurare).
 
-- Un zócalo di connessione.
+- Una base di connessione.
 
-- Cable.
+- Cavi.
 
-- Una regola, carta millimetrica e nastri.
+- Una riga, carta millimetrata e nastro adesivo.
 
-RICERICI:
+REQUISITI:
 
-Può utilizzare solo gli elementi forniti, carta, penna o penna e calcolatore non
-programmabile. Al termine del lavoro, deve presentare un rapporto che include i seguenti punti:
+Potrà utilizzare solo gli elementi forniti: carta, matita o penna e calcolatrice non programmabile. Al termine del lavoro, dovrà consegnare una relazione che includa i seguenti punti:
 
 - Descrizione del metodo sperimentale utilizzato.
 
 - Sviluppo del principio di funzionamento dell'apparecchio progettato.
 
-- Valori ottenuti dalle misurazioni effettuate.
+- Valori ottenuti nelle misurazioni effettuate.
 
 - Fonti di errore e analisi di come influenzano il risultato finale.
 
-- Risultato finale della richiesta.
+- Risultato finale di quanto richiesto.
 
-- Commenti che vuoi fare.
+- Commenti che desidera fare.
 
 **Topic:** [[Circuits]], [[Magnetism]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -527,4 +509,3 @@ You may only use the provided materials—paper, a pencil or pen, and a non-prog
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** [[Battery (object)|Battery]], [[Resistor (object)|Resistor]], [[Switch (object)|Switch]], [[Wire (object)|Wire]], [[Coil (object)|Coil]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1C0pzxfjdpF-_W8GgPG4BmRUaeWZtXhl7/view)
-

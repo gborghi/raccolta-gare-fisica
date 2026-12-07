@@ -119,97 +119,33 @@ ILED(U20 mA, 40 ∘C) =
 
 <div class="qlang-split" data-lang="en"></div>
 
-Experiments
-A2-1
-Italian (Italy)
-The following information shall be provided:
-Part A. The value of the product shall be the value of the product concerned.
-A.1 (2.5 pt)
-Report the ILED_pulsate (ULED_pulsate, T) ratio to room temperature and at 40, 60, and 80
-$^{\circ}C$ (pressed mode) on millimeter paper:
+Experiment A2-1 Italian (Italy) Light Emitting Diode (LED) (10 points) Part A. Volt-Ampere Characteristic for Different Temperatures (5.0 points)
+A.1 (2.5 pts)
+Plot the relationship ILED_pulsato(ULED_pulsato, T) at ambient temperature and at 40, 60, and 80 $^{\circ}C$ (pulsed mode) on graph paper:
 A.2 (1.0 pt)
-Complete the table with the corresponding values of ULED_pulsate(ILED_pulsate, T):
-Temperature
-Environmental policy
-$^{\circ}C$
-40 $^{\circ}C$
-60 $^{\circ}C$
-80 $^{\circ}C$
-3 mA
-10 mA
-20 mA
-40 mA
+Fill in the table with the corresponding values of ULED_pulsato(ILED_pulsato, T): "Ambient temperature" $^{\circ}C$ 40 $^{\circ}C$ 60 $^{\circ}C$ 80 $^{\circ}C$ 3 mA 10 mA 20 mA 40 mA
 
-Experiments
-A2-2
-Italian (Italy)
+Experiment A2-2 Italian (Italy)
 
-Experiments
-A2-3
-Italian (Italy)
-A.3 (1.5 pt)
-It shows the main points of ULED_pulsate, T) (A.2) on millimeter paper. Use one .
-Linear graph approximation to determine $\Delta U(I$)
-$\Delta T$:
-Linear graph approximation:
-The following information shall be provided:
-3 mA
-10 mA
-20 mA
-40 mA
-$\Delta U(I$)
-$\Delta T$
+Experiment A2-3 Italian (Italy)
+A.3 (1.5 pts)
+Plot the main points of ULED_pulsato(ILED_pulsato, T) (A.2) on graph paper. Use a graphical linear approximation to determine $\Delta U(I$) $\Delta T$: Graphical linear approximation: ILED 3 mA 10 mA 20 mA 40 mA $\Delta U(I$) $\Delta T$
 
-Experiments
-A2-4
-Italian (Italy)
-Part B. Measurement of the Volt-Ampere characteristic of the LED per power current
-The following points are added:
-B.1 (1.5 pt)
-The following table shows the ILED_continuous (ULED_continuous) relationship at room temperature (continuous mode)
-on paper in millimetres:
-Complete the table with the corresponding values:
-The following information shall be provided:
-3 mA
-10 mA
-20 mA
-40 mA
-The following information shall be provided:
-$\Delta U$
-TJ
-The following information shall be provided:
+Experiment A2-4 Italiano (Italy) Part B. Measurement of the Volt-Ampere characteristic of the LED for direct supply current (3.5 points)
+B.1 (1.5 pts)
+Plot the ILED_continua(ULED_continua) relationship at ambient temperature (continuous mode) on graph paper: Fill in the table with the corresponding values: ILED 3 mA 10 mA 20 mA 40 mA ULED $\Delta U$ TJ TPCB
 
-Experiments
-A2-5
-Italian (Italy)
+Experiment A2-5 Italian (Italy)
 B.2 (0.5 pt)
-The following information shall be provided:
-3 mA
-10 mA
-20 mA
-40 mA
-dI
-dU
-B.3 (1.5 pt)
-Reported in graph $\Delta T(P$) on millimeter paper:
-Complete the table with the corresponding values:
-The following information shall be provided:
-3 mA
-10 mA
-20 mA
-40 mA
-$\Delta T$
-Resistenza termica lineare del LED $\Delta T$
-P:
+ILED 3 mA 10 mA 20 mA 40 mA dI dU
+B.3 (1.5 pts)
+Plot $\Delta T(P$) on graph paper: Fill in the table with the corresponding values: ILED 3 mA 10 mA 20 mA 40 mA $\Delta T$ Linear thermal resistance of the LED $\Delta T$ P:
 
-Experiments
-A2-6
-Italian (Italy)
-Part C. Calculation of the LED drift current caused by temperature (1.5 points))
-C.1 (1.5 pt)
-The following is the list of the following:
+Experiment A2-6 Italiano (Italy) Part C. Calculation of the LED drift current caused by temperature (1.5 points)
+C.1 (1.5 pts)
+ILED(U20 mA, 0 °C) =
 
-The following conditions shall apply:
+ILED(U20 mA, 40 °C) =
 
 **Topic:** [[Circuits]], [[Thermodynamics]], [[Electrostatics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Physical Modeling (metodo)|Physical Modeling]]

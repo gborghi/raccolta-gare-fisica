@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="ASOE 2012 Locale Quiz — Quesito 1" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="ASOE 2012 Locale Quiz — Quesito 1" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,topic/newtonian-mechanics,topic/thermodynamics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -32,6 +32,12 @@ tags:
 
 <div class="qlang-split" data-lang="en"></div>
 
-*(Australian Science Olympiad Exam — Physics, 2012. Selection exam, $12$ pages, in English: a section of multiple-choice questions followed by extended-response problems covering mechanics, thermodynamics, waves, electromagnetism, and modern physics.)*
+*(Australian Science Olympiad Exam — Physics, 2012. Australian selection exam, $12$ pages, in English: a multiple-choice section followed by extended-answer problems covering mechanics, thermodynamics, waves, electromagnetism, and modern physics.)*
 
-> ⚠️ Extractable text not available from PDF (Type3 font / scanned image) and cannot be transcribed in this session due to image reading limit. Open the source at the indicated pages for complete problem statements. No physics has been invented.
+> ⚠️ Text cannot be extracted from the PDF (Type3 font / scan) and cannot be transcribed in this session due to the image-reading limit. Open the source at the indicated pages for the complete statements. No physics has been invented.
+
+**Topic:** [[Newtonian Mechanics]], [[Thermodynamics]], [[Oscillations & Waves]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1yVGYEMs-96Tknq8dRAi98za5mduZ8Xei/view)

@@ -12,6 +12,15 @@ pdf: >-
 cluster: Termodinamica
 n_problemi: '12'
 tags:
+  - topic/fluid-mechanics
+  - topic/order-of-magnitude-estimation
+  - topic/thermodynamics
+  - topic/geometric-optics
+  - topic/newtonian-mechanics
+  - topic/conservation-of-energy
+  - topic/conservation-of-momentum
+  - topic/rigid-body-statics
+  - topic/oscillations-e-waves
   - kg/prova
   - anno/2016
   - paese/Brasile

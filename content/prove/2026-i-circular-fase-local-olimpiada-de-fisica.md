@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2026 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2026 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,topic/oscillations-e-waves,topic/magnetism,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -99,80 +99,50 @@ Departamento de Física de la Universidad de Jaén
 
 Campus Las Lagunillas, s/n. Edificio A3 – Telefono 953 21 27 82 – 23071 -JAÉN
 
-José Juan López García
-Dipartimento di Fisica
-Scuola Politecnica Superiore (A3‐036)
-UNIVERSITÀ DI JAÉN, 23071, JAÉN
-Fax: +34 953 21 28 38 jjgarcia@ujaen.es
+José Juan López García Dipartimento di Fisica Scuola Politecnica Superiore (A3-036) UNIVERSITÀ DI JAÉN, 23071, JAÉN Fax: +34 953 21 28 38 jjgarcia@ujaen.es
 
-All’attenzione del responsabile del Dipartimento di Fisica e Chimica
-Jaén, 1 dicembre 2025
+All'attenzione del responsabile del Dipartimento di Fisica e Chimica, Jaén, 1° dicembre 2025
 
-Caro amico e collega,
+Caro amico e compagno:
 
-Ti scrivo in queste date, come negli anni precedenti, per chiederti nuovamente il tuo impegno e collaborazione affinché i tuoi studenti partecipino alla Olimpiade di Fisica.
-La data della fase locale si terrà presso la nostra Università il prossimo 12 febbraio 2026, giovedì, dalle ore 10:00 alle ore 12:00, nell’aula 1 dell’edificio A4 del Campus Las Lagunillas dell'Università di Jaén.
-Il programma per la prova riguarderà i blocchi di Gravitazione, Oscillazioni e Onde ed Elettromagnetismo. È inoltre importante rivedere i contenuti del primo anno del Bachillerato relativi a Cinematica, Dinamica e Lavoro ed Energia, sia dal punto di vista teorico che applicativo in problemi. Nella prova sarà inoltre incluso un esercizio in cui, a partire dalla rappresentazione grafica di dati, gli studenti dovranno ricavare alcuni risultati e valutare errori, cercando di simulare in qualche modo la prova sperimentale prevista nella Fase Nazionale (in questo caso non si effettuerà l’esperimento; verranno forniti solo i dati). Si allega come ALLEGATO un esempio di tale esercizio.
-Ogni Centro può presentare un massimo di quattro studenti, pertanto, se ci sono più studenti interessati a partecipare, dovrà essere effettuata una selezione preliminare da parte del Centro stesso.
-
-Per iscriversi alla fase locale, il docente responsabile deve compilare, entro il 3 febbraio 2026, il modulo disponibile al seguente link:
-https://forms.gle/X3unR1MBNmW2buxi6
-
-Nel suddetto modulo si richiedono, in primo luogo, i dati del Centro, del docente responsabile e il numero di studenti che il centro presenterà. Successivamente, è necessario inserire i dati di ciascuno degli studenti partecipanti: nome, cognome, codice fiscale (DNI), indirizzo email e numero di telefono per il contatto, nonché l'autorizzazione firmata da parte dei tutori legali che viene allegata alla presente circolare in formato pdf. È fondamentale raccogliere tutte le informazioni prima di avviare il processo di iscrizione, poiché è obbligatorio inserire tutti i dati; il modulo non consente di salvare parzialmente le informazioni e ritornarvi successivamente, e ogni Centro può inviare un solo modulo.
+Ti scrivo in questo periodo, come negli anni precedenti, per chiederti di nuovo il tuo impegno e la tua collaborazione affinché tu partecipi, insieme ai tuoi alunni, all'Olimpiade di Fisica. La data di svolgimento della fase locale sarà presso la nostra Università il prossimo 12 febbraio 2026, giovedì, dalle 10:00 alle 12:00, nell'aula 1 dell'edificio A4 del Campus de las Lagunillas dell'Università di Jaén. Il programma d'esame corrisponderà ai moduli di Gravitazione, Vibrazioni e Onde, ed Elettromagnetismo. È inoltre importante ripassare i contenuti del primo anno del Bachillerato relativi alla Cinematica, alla Dinamica e al Lavoro ed Energia, sia sotto l'aspetto teorico sia per quanto riguarda l'applicazione ai problemi. Nella sessione d'esame sarà proposto anche un esercizio in cui, partendo dalla rappresentazione grafica dei dati, si dovranno ottenere alcuni risultati e errori, cercando in qualche modo di simulare la prova sperimentale prevista nella Fase Nazionale (nel nostro caso l'esperimento non sarà eseguito; verranno forniti solo i dati). In ALLEGATO è riportato un esempio di questo esercizio. Ogni Istituto potrà presentare un massimo di quattro alunni; pertanto, se vi saranno altri alunni interessati a partecipare, l'Istituto dovrà effettuare una selezione preliminare. Per iscriversi alla fase locale, il docente responsabile deve compilare, entro il 3 febbraio 2026, il modulo disponibile al link: https://forms.gle/X3unR1MBNmW2buxi6. In detto modulo vengono richiesti, in primo luogo, i dati dell'Istituto, quelli del docente responsabile e il numero di alunni che l'Istituto presenterà. Successivamente, occorre inserire i dati di ciascuno degli alunni partecipanti: nome, cognome, DNI, email e numero di telefono di contatto, nonché l'autorizzazione firmata dei tutori legali, allegata alla presente circolare in formato PDF. È importante raccogliere tutte le informazioni prima di avviare la procedura di iscrizione, poiché è obbligatorio inserire tutti i dati; il modulo non consente di salvare i dati inseriti e di rimandare l'invio a un momento successivo, e ogni Istituto può inviare un solo modulo.
 
 Campus Las Lagunillas, s/n. Edificio A3 – Telefono 953 21 27 82 – 23071 -JAÉN
 
-Anche se al momento non è ancora stata pubblicata una comunicazione ufficiale da parte della RSEF, sembra che la Fase Nazionale si svolgerà a Saragozza tra il 10 e il 13 aprile 2026. Ti prego, in questo senso, di comunicare agli alunni che parteciperanno il loro impegno, nella misura del possibile, a raggiungere almeno la fine del processo, ossia la Fase Nazionale.
+Sebbene non ci siano ancora comunicazioni ufficiali da parte della RSEF, sembra che la Fase Nazionale si terrà a Saragozza tra il 10 e il 13 aprile 2026. A questo proposito, ti chiederei di discutere con gli alunni che parteciperanno del loro impegno, per quanto possibile, a portare avanti il percorso fino alla fine, almeno fino alla Fase Nazionale. Intendo avere pronti, nei giorni successivi allo svolgimento della prova, i risultati e la classifica per medaglie, al fine di avere il tempo di rivedere, con gli studenti selezionati per la fase nazionale — in date che concorderemo già con voi — alcuni aspetti della prova sperimentale che possano aiutare ad affrontare la parte pratica della Fase Nazionale. Tutte le informazioni relative all'Olimpiade (deliberazioni ufficiali, circolari, norme statutarie, programmi d'esame, ecc.) sono disponibili sul sito web della RSEF (https://rsef.es/olimpiada-espanola-de-fisica). Le informazioni relative alla Fase Locale di Jaén si trovano in: https://www.ujaen.es/estudios/acceso-y-matricula/de-interes-para-centros-de-educacionsecundaria/olimpiadas https://www.ujaen.es/departamentos/fisica/ponencia-de-fisica Infine, ti ricordo che, come materiale di supporto, sarà consentito utilizzare solo una calcolatrice non programmabile; durante l'esame sarà vietato l'uso di qualsiasi dispositivo elettronico.
 
-Ho intenzione di avere i risultati e il classificatore delle medaglie redatti nei giorni successivi allo svolgimento della prova, al fine di poter disporre del tempo necessario per rivedere con gli studenti selezionati per la Fase Nazionale – in date che concorderemo con voi – alcuni aspetti della prova sperimentale, che potranno essere d’aiuto per affrontare la parte pratica della Fase Nazionale.
+Nella speranza di poter contare sulla tua partecipazione, ti saluta distintamente
 
-Tutte le informazioni relative all’Olimpiade (risoluzioni ufficiali, circolari, norme statutarie, programmi, ecc.) sono disponibili sul sito web della RSEF (https://rsef.es/olimpiada-espanola-de-fisica). L’informazione relativa alla Fase Locale di Jaén si trova in: https://www.ujaen.es/estudios/acceso-y-matricula/de-interes-para-centros-de-educacionsecundaria/olimpiadas https://www.ujaen.es/departamentos/fisica/ponencia-de-fisica
+Firmato: José Juan López García, Dipartimento di Fisica dell'Università di Jaén
 
-Infine, ti ricordo che come materiale di supporto sarà consentito soltanto l’uso di una calcolatrice non programmabile, essendo proibito durante la prova qualsiasi altro dispositivo elettronico.
-
-Aspettando di poter contare sulla tua partecipazione, ti saluta cordialmente
-
-Firmato: José Juan López García
-Dipartimento di Fisica dell’Università di Jaén
+**Topic:** [[Oscillations & Waves]], [[Magnetism]], [[Gravitation]]
+**Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Wave Equation (metodo)|Wave Equation]], [[Superposition Principle (metodo)|Superposition Principle]], [[Ampère's Law (metodo)|Ampère's Law]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1n0utDKBxyJofmKOixWoRTV8R9cQ8Ovuu/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Campus Las Lagunillas, s/n. Building A3 – Phone: +34 953 21 27 82 – 23071 - JAÉN
+Campus Las Lagunillas, s/n. Building A3 – Telephone 953 21 27 82 – 23071 -JAÉN
 
-José Juan López García
-Department of Physics
-School of Polytechnic Engineering (A3‐036)
-UNIVERSITY OF JAÉN, 23071, JAÉN
-Fax: +34 953 21 28 38 jjgarcia@ujaen.es
+José Juan López García Department of Physics Higher Polytechnic School (A3-036) UNIVERSITY OF JAÉN, 23071, JAÉN Fax: +34 953 21 28 38 jjgarcia@ujaen.es
 
-To the Head of the Department of Physics and Chemistry
-Jaén, December 1, 2025
+To the Head of the Department of Physics and Chemistry, Jaén, 1 December 2025
 
 Dear friend and colleague:
 
-I am writing to you at this time, as in previous years, to kindly request your continued effort and collaboration in involving your students in the Physics Olympiad.
-The local phase of the competition will be held at our University on Thursday, February 12, 2026, from 10:00 a.m. to 12:00 p.m., in Room 1 of Building A4 on the Las Lagunillas Campus of the University of Jaén.
-The exam syllabus will cover the topics on Gravitation, Oscillations and Waves, and Electromagnetism. Additionally, it is essential to review the first-year Bachillerato content on Kinematics, Dynamics, and Work and Energy—both from a theoretical standpoint and in solving problems.
-An exercise will also be included in the exam that requires students to extract results and uncertainties from a graphical representation of data, attempting to simulate in some way the experimental test used in the National Phase (in our case, no actual experiment will be performed; only data will be provided). An example of this exercise is attached as an ANEXO.
-Each center may nominate up to four students; therefore, if more students are interested in participating, a preliminary selection must be carried out by the respective center.
+I am writing to you at this time, as in previous years, to once again ask for your efforts and cooperation in taking part, together with your students, in the Physics Olympiad. The local round will be held at our University next Thursday, 12 February 2026, from 10:00 a.m. to 12:00 p.m., in Classroom 1 of Building A4 at the Las Lagunillas Campus of the University of Jaén. The syllabus for the test will cover the topics in the Gravitation, Vibrations and Waves, and Electromagnetism sections. It is also important to review the first-year Baccalaureate content on Kinematics, Dynamics, and Work and Energy, both in theoretical terms and in terms of application to problems. The exam will also include an exercise in which, starting from a graphical representation of data, participants must obtain certain results and errors, in an attempt to simulate, in some way, the experimental test used in the National Round (in our case, the experiment will not be carried out; only the data will be provided). An example of this exercise is attached as an ANNEX. Each school may enter a maximum of four students; therefore, if there are more students interested in taking part, the school will have to carry out an initial selection. To register for the local round, the responsible teacher must complete, before 3 February 2026, the form available at the link: https://forms.gle/X3unR1MBNmW2buxi6. The form first requests the school's details, the responsible teacher's details, and the number of students the school will enter. Next, the details of each participating student must be entered: first name, surnames, DNI, email address, and contact telephone number, together with the signed authorization from the legal guardians, which is attached to this circular in PDF format. It is important to gather all the information before starting the registration process, since all the data must be entered; the form does not allow the entered data to be saved and the submission left for later, and each school may submit only one form.
 
-To register for the local phase, the responsible teacher must complete the form available at the following link before February 3, 2026:
-https://forms.gle/X3unR1MBNmW2buxi6
+Campus Las Lagunillas, s/n. Building A3 – Telephone 953 21 27 82 – 23071 -JAÉN
 
-In this form, first the center's information, the responsible teacher’s details, and the number of students the center will submit must be provided. Next, information for each participating student must be entered: name, surname, DNI, email address, contact phone number, and the signed authorization from legal guardians attached to this circular in PDF format. It is crucial to gather all information prior to starting the registration process, as it is mandatory to enter all data; the form does not allow saving partially completed entries or resuming later, and each center may submit only one form.
+Although there is still no official communication from the RSEF, it seems that the National Phase will be held in Zaragoza from 10 to 13 April 2026. In this regard, I would ask you to discuss with the students who will take part their commitment, as far as possible, to see the process through to the end—at least to the National Phase. I intend to have the results and the classification medal table prepared in the days following the test, so as to have time to review, with the students selected for the National Phase—on dates that we will confirm with you—certain aspects of the experimental test that could help them tackle the practical part of the National Phase. All information relating to the Olympiad (official resolutions, circulars, statutory rules, syllabi, etc.) can be found on the RSEF website (https://rsef.es/olimpiada-espanola-de-fisica). Information relating to the Local Phase in Jaén can be found at: https://www.ujaen.es/estudios/acceso-y-matricula/de-interes-para-centros-de-educacionsecundaria/olimpiadas https://www.ujaen.es/departamentos/fisica/ponencia-de-fisica Finally, I remind you that as supporting material, only a non-programmable calculator will be permitted, and the use of any electronic device will be prohibited during the exam.
 
-Campus Las Lagunillas, s/n. Building A3 – Phone: +34 953 21 27 82 – 23071 -JAÉN
+Looking forward to your participation, we send our best regards.
 
-Although there is still no official communication from the RSEF, it appears that the National Phase will be held in Zaragoza between April 10 and 13, 2026. I kindly ask you to discuss with the students who will participate their commitment, as far as possible, to go through the entire process, at least up to the National Phase.
+Signed: José Juan López García, Department of Physics, University of Jaén
 
-My intention is to have the results and classification medal table prepared in the days following the examination, so as to allow time for reviewing with the students selected for the National Phase—dates of which we will confirm with you—certain aspects of the experimental test that may help them prepare for the practical part of the National Phase.
-
-All information regarding the Olympiad (official resolutions, circulars, statutes, syllabi, etc.) can be found on the RSEF website (https://rsef.es/olimpiada-espanola-de-fisica).). Information regarding the Jaén Local Phase is available at:
-https://www.ujaen.es/estudios/acceso-y-matricula/de-interes-para-centros-de-educacionsecundaria/olimpiadas https://www.ujaen.es/departamentos/fisica/ponencia-de-fisica
-
-Finally, I remind you that only a non-programmable calculator will be allowed as supporting material; the use of any electronic device during the exam is strictly prohibited.
-
-Looking forward to your participation, I remain sincerely yours,
-
-Signed: José Juan López García
-Department of Physics, University of Jaén
+**Topic:** [[Oscillations & Waves]], [[Magnetism]], [[Gravitation]]
+**Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Wave Equation (metodo)|Wave Equation]], [[Superposition Principle (metodo)|Superposition Principle]], [[Ampère's Law (metodo)|Ampère's Law]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1n0utDKBxyJofmKOixWoRTV8R9cQ8Ovuu/view)

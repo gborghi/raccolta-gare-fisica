@@ -263,6 +263,9 @@ Requirements
 ![[_attachments/ExperimentalProblem1ITA/ExperimentalProblem1ITA_p3_f3.png]]
 <!--fig:end-->
 
+**Topic:** [[Elasticity & Materials]], [[Newtonian Mechanics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1PVhdUqC_xyQa8pOd-VuRZ2vterJ1Ugqr/view)
 
 
@@ -315,6 +318,10 @@ Error analysis of the result is not required.
 ![[_attachments/ExperimentalProblem1ITA/ExperimentalProblem1ITA_p2_f2.png]]
 <!--fig:end-->
 
+**Topic:** [[Elasticity & Materials]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Curve Fitting (competenza)|Curve Fitting]]
+**Objects:** [[Cylinder (object)|Cylinder]]
 **Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1PVhdUqC_xyQa8pOd-VuRZ2vterJ1Ugqr/view)
 
 

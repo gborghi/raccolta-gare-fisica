@@ -5,8 +5,6 @@ concept_id: method_approximation_&_series_expansion
 tags:
   - graph/method
 ---
-<img class="concept-icon" src="../static/concept-icons/approximation-series-expansion-metodo.svg" alt="" loading="lazy">
-
 
 
 *Method* — **629** problemi/quesiti.

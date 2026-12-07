@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="BPhO 2011 — Quesito 2" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/resistor"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="BPhO 2011 — Quesito 2" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/resistor,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -61,23 +61,23 @@ Determine:
 
 **Q2**
 
-a) Nel circuito seguente, determinare la differenza di potenziale $V_{AB}$ tra A e B nella figura 2.a.
+(a) Nel circuito sottostante, determina la differenza di potenziale $V_{AB}$ tra A e B nella Figura 2.a.
 
 [6]
 
-b) La rete di cui alla figura 2.b è composta da otto resistori di 3,00 Ω. Le correnti $i_1, \dots, i_8$, nei bracci del circuito sono indicate. A e B sono collegate ad una fonte di tensione.
+(b) La rete di Figura 2.b è costituita da otto resistori da 3,00 Ω. Sono indicati le correnti $i_1, \dots, i_8$ negli rami del circuito. A e B sono collegati a una sorgente di tensione.
 
-Determinazione:
+Determinare:
 
-- la simmetria, le relazioni tra correnti.
+(i) Utilizzando la simmetria, le relazioni tra le correnti.
 
-(ii) Invertendo il pd attraverso AB, ulteriori relazioni tra le correnti.
+(ii) Invertendo la pd ai capi di AB, ulteriori relazioni tra le correnti.
 
-(iii) Quali punti del circuito hanno lo stesso potenziale.
+(iii) Quali punti del circuito sono allo stesso potenziale.
 
 (iv) La resistenza, $R_{AB}$, tra AB.
 
-(v) Cosa si può dedurre sul potenziale di O?
+(v) Cosa si può dedurre riguardo al potenziale in O?
 
 [14]
 
@@ -98,7 +98,7 @@ Determinazione:
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="BPhO 2011 — Quesito 3" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/calorimeter,object/particle-beam,object/photon"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="BPhO 2011 — Quesito 3" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/calorimeter,object/particle-beam,object/photon,topic/thermodynamics,topic/newtonian-mechanics,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -185,7 +185,7 @@ Una lampadina elettrica emette 20 W di radiazioni uniformemente in tutte le dire
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="BPhO 2011 — Quesito 4" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/projectile"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="BPhO 2011 — Quesito 4" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/projectile,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -256,7 +256,7 @@ b) Un'auto, di massa $m$, attraversa un ponte parabolico di lunghezza orizzontal
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="BPhO 2011 — Quesito 5" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/wire,object/block"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="BPhO 2011 — Quesito 5" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/wire,object/block,topic/oscillations-e-waves,topic/newtonian-mechanics,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -301,30 +301,29 @@ For $z$ much smaller than unity the approximation $(1 + z)^n \approx 1 + nz + \d
 
 **Q5**
 
-a) Un filo orizzontale tenso, a tensione zero, ha una lunghezza $2L$ e una costante elastica $k$. Una massa $M$ è attaccata al suo punto medio O e il sistema è permesso di raggiungere l'equilibrio. Il filo è esteso di un importo $2y_e$, molto inferiore a $2L$; O è spostato verticalmente di un importo $x_e$, e il filo è ad un angolo $\theta$ (Figura 5.a).
+(a) Un filo orizzontale teso, con tensione nulla, ha lunghezza $2L$ e costante elastica $k$. Una massa $M$ è fissata al suo punto medio O e il sistema è lasciato raggiungere l'equilibrio. Il filo viene allungato di una quantità $2y_e$, molto inferiore a $2L$; O viene spostato verticalmente di una quantità $x_e$, e il filo forma un angolo $\theta$ (Figura 5.a).
 
-(i) Derivare, utilizzando il teorema di Pitagora, la relazione approssimativa
-$$\left(\frac{x_e}{L}\right)^2 = 2\frac{y_e}{L}$$
+(i) Deriva, utilizzando il teorema di Pitagora, la relazione approssimata $$\left(\frac{x_e}{L}\right)^2 = 2\frac{y_e}{L}$$
 
-ii) Determinare il spostamento di equilibrio $x_e$, in termini di $M$, $L$ e $k$.
-
-[10]
-
-b) Se la massa $M$ viene rilasciata dalla sua posizione di riposo iniziale, con il filo orizzontale:
-
-(i) Indicare la sua equazione di movimento in termini di coordinate verticali, $x$.
-
-(ii) Scrivere un'espressione per l'energia cinetica della massa in termini di $x$.
-
-- Riduzione del valore massimo di $x$, $x_m$.
+(ii) Determinare lo spostamento di equilibrio $x_e$ in funzione di $M$, $L$ e $k$.
 
 [10]
 
-Per $z$ molto più piccolo dell'unità si può applicare l'approssimazione $(1 + z)^n \approx 1 + nz + \dots$.
+(b) Se la massa $M$ viene lasciata libera dalla sua posizione iniziale di riposo, con il filo orizzontale:
+
+(i) Esprimi la sua equazione del moto in termini della coordinata verticale, $x$.
+
+(ii) Scrivi un'espressione per l'energia cinetica della massa in termini di $x$.
+
+(iii) Dedurre il valore massimo di $x$, $x_m$.
+
+[10]
+
+Per $z$ molto minore di uno, si può applicare l'approssimazione $(1 + z)^n \approx 1 + nz + \dots$.
 
 <!--fig:start-->
 ![[_attachments/BPhO_Paper2_2011_S2/BPhO_Paper2_2011_S2_p7_f3.png]]
-*Figura 5.a: massa su filo orizzontale allungato*
+*Figura 5.a: massa su un filo orizzontale teso*
 <!--fig:end-->
 
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]], [[Elasticity & Materials]]
@@ -335,7 +334,7 @@ Per $z$ molto più piccolo dell'unità si può applicare l'approssimazione $(1 +
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="BPhO 2011 — Quesito 6" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/mirror,object/droplet"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="BPhO 2011 — Quesito 6" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/mirror,object/droplet,topic/geometric-optics,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -412,7 +411,7 @@ c) Spiegare qualitativamente come un arcobaleno viene prodotto da gocce d'acqua 
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="BPhO 2011 — Quesito 7" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/photon,object/electron"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="BPhO 2011 — Quesito 7" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/photon,object/electron,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -495,7 +494,7 @@ Tracciare un grafico e dedurre:
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="BPhO 2011 — Quesito 8" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/satellite,object/planet"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="BPhO 2011 — Quesito 8" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/satellite,object/planet,topic/gravitation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 

@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2019 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Gravitazione e Astrofisica,object/planet,object/satellite"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2019 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Gravitazione e Astrofisica,object/planet,object/satellite,topic/gravitation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -45,22 +45,17 @@ Constante de gravitación universal $G = 6{,}67\cdot10^{-11}\ \text{N m}^2\,\tex
 
 <div class="qlang-split" data-lang="it"></div>
 
-1. La nave Leonese Errante si posa sul misterioso pianeta NOA. Di quel pianeta
-Sappiamo che:
-- Una pietra di $2{,}5$ kg lanciata al suolo a $12\ \text{m s}^{-1}$ ritorna al suolo
-en 8 s;
-- La circonferenza di NOA all'equatore è $2\cdot10^5$ km;
-- Il pianeta non ha atmosfera.
-- **A.** Qual è la gravità sulla superficie del pianeta?
-- **B.** Che massa ha NOA?
+1. La nave Leonés Errante atterra sul misterioso pianeta NOA. Da detto pianeta
+Sappiamo che: - Una pietra di $2{,}5$ kg lanciata verso l'alto dal suolo a $12\ \text{m s}^{-1}$ ritorna al suolo in 8 s; - La circonferenza di NOA all'equatore è di $2\cdot10^5$ km; - Il pianeta non ha atmosfera.
+- **A.** Qual è l'accelerazione di gravità sulla superficie del pianeta?
+- **B.** Qual è la massa di NOA?
 - **C.** Determina la densità del pianeta
-- **D.** Se il Leonese Errante è posto in orbita circolare a 30 000 km dalla superficie
-Da NOA, quanto tempo ci vorrà per girare completamente il pianeta?
-(e) Se si decide di raddoppiare il raggio di orbita, si determina l'energia necessaria per
-portarlo in nuova orbita.
+- **D.** Se il Leonés Errante viene collocato in un'orbita circolare a 30.000 km sopra la superficie
+de NOA, quanto tempo ci vorrà per compiere un giro completo intorno al pianeta?
+e) Se si decide di raddoppiare il raggio della sua orbita, determini l'energia necessaria per
+Portarlo nella nuova orbita.
 
-Dati:
-Costante di gravità universale $G = 6{,}67\cdot10^{-11}\ \text{N m}^2\,\text{kg}^{-2}$
+Dati: Costante di gravitazione universale $G = 6{,}67\cdot10^{-11}\ \text{N m}^2\,\text{kg}^{-2}$
 
 **Topic:** [[Gravitation]], [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Kepler's Laws (metodo)|Kepler's Laws]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -70,22 +65,17 @@ Costante di gravità universale $G = 6{,}67\cdot10^{-11}\ \text{N m}^2\,\text{kg
 
 <div class="qlang-split" data-lang="en"></div>
 
-1. The Leonese Wandering ship is docked on the mysterious planet NOA. From that planet
-We know that:
-- A stone of $2{,}5$ kg thrown up from the ground to $12\ \text{m s}^{-1}$ returns to the ground
-en 8 s;
-- The circumference of NOA at the equator is $2\cdot10^5$ km;
-- The planet has no atmosphere.
-- **A.** ¿Cuál es la gravedad en la superficie del planeta?
-- **B** What mass does NOA have?
+1. The ship Leonés Errante lands on the mysterious planet NOA. From said planet
+We know that: - A stone weighing $2{,}5$ kg, thrown upward from the ground at $12\ \text{m s}^{-1}$, returns to the ground in 8 s; - The circumference of NOA at the equator is $2\cdot10^5$ km; - The planet has no atmosphere.
+- **A.** What is the gravity at the planet's surface?
+- **B.** What is NOA's mass?
 - **C.** Determine the density of the planet
-- **D.** If the Wandering Leone is placed in a circular orbit at 30 000 km above the surface
-How long will it take to complete a complete orbit around the planet?
-(e) If you decide to change the radius of your orbit twice, determine the energy required to
+- **D.** If the Wandering Leonian is placed in a circular orbit 30,000 km above the surface
+From NOA, how long will it take to complete one full orbit around the planet?
+e) If it is decided to double the radius of its orbit, determine the energy required to
 Take it to the new orbit.
 
-The data:
-Constante de gravitación universal $G = 6{,}67\cdot10^{-11}\ \text{N m}^2\,\text{kg}^{-2}$
+Data: Universal gravitational constant $G = 6{,}67\cdot10^{-11}\ \text{N m}^2\,\text{kg}^{-2}$
 
 **Topic:** [[Gravitation]], [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Kepler's Laws (metodo)|Kepler's Laws]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -95,7 +85,7 @@ Constante de gravitación universal $G = 6{,}67\cdot10^{-11}\ \text{N m}^2\,\tex
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2019 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Gravitazione e Astrofisica,object/rod,object/rope-string"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2019 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Gravitazione e Astrofisica,object/rod,object/rope-string,topic/rotational-dynamics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -116,53 +106,47 @@ Aceleración de la gravedad $g = 9{,}8\ \text{m s}^{-2}$
 **Topic:** [[Rotational Dynamics]], [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rod (object)|Rod]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rod (object)|Rod]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/17tvcPGB2WE4gmGUkvTC8AG4T8qOEPBXj/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-2. Un corpo $0{,}25$ kg si attacca alle estremità
-di una verticale di $0{,}8$ m di altezza, mediante
-due corde di $0{,}5$ m di lunghezza ciascuna. Calcola:
-a) La velocità angolare minima a cui deve girare
-la canna per mantenere il corpo in
-equilibrio con le due corde tense.
-b) La tensione su ogni corda quando l'insieme
-si gira a velocità angolare di $8\ \text{rad s}^{-1}$.
+2. Un corpo di $0{,}25$ kg viene tenuto per le estremità
+di una sbarra verticale alta $0{,}8$ m, mediante due corde ciascuna lunga $0{,}5$ m. Calcoli:
+a) La velocità angolare minima con cui deve ruotare
+L'asta affinché il corpo rimanga in equilibrio con le due corde tese.
+b) La tensione in ciascuna corda quando l'insieme
+Gira a una velocità angolare di $8\ \text{rad s}^{-1}$.
 
-Dati:
-Accelerazione gravitatoria $g = 9{,}8\ \text{m s}^{-2}$
+Dati: Accelerazione di gravità $g = 9{,}8\ \text{m s}^{-2}$
 
 **Topic:** [[Rotational Dynamics]], [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rod (object)|Rod]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rod (object)|Rod]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/17tvcPGB2WE4gmGUkvTC8AG4T8qOEPBXj/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-2. A body of $0{,}25$ kg is attached to the ends
-a vertical rod of $0{,}8$ m in height, by
-two strings of $0{,}5$ m length each. Calculate:
-(a) The minimum angular speed at which it must turn
-The rod so that the body stays in
-balance with the two strings.
-(b) The tension on each string when the set
-rotates at an angular speed of $8\ \text{rad s}^{-1}$.
+2. A body of $0{,}25$ kg is held at its ends
+from a vertical rod $0{,}8$ m in height, by means of two ropes each $0{,}5$ m long. Calculate:
+a) The minimum angular velocity at which it must rotate
+The rod so that the body remains in balance with the two taut strings.
+b) The tension in each string when the assembly
+It rotates at an angular velocity of $8\ \text{rad s}^{-1}$.
 
-The data:
-Aceleración de la gravedad $g = 9{,}8\ \text{m s}^{-2}$
+Data: Acceleration due to gravity $g = 9{,}8\ \text{m s}^{-2}$
 
 **Topic:** [[Rotational Dynamics]], [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rod (object)|Rod]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rod (object)|Rod]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/17tvcPGB2WE4gmGUkvTC8AG4T8qOEPBXj/view)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2019 — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Gravitazione e Astrofisica,object/spring"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2019 — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Gravitazione e Astrofisica,object/spring,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -191,19 +175,17 @@ valor de la constante del resorte?
 
 <div class="qlang-split" data-lang="it"></div>
 
-3. Le figure rappresentano la variazione della posizione e, di un punto di una corda,
-vibrante in funzione del tempo, t, e della sua distanza, x, all'origine, rispettivamente.
-a) Determina il valore di amplitudine (A), lunghezza d'onda $(\lambda)$, periodo (T) e
-La stabilità di fase $(\delta)$ del movimento della corda, se la sua equazione d'onda è di
-tipo $y = A\,\text{sen}\,(kx - \omega t + \delta)$
-- **B.** Calcola la velocità (v) di diffusione dell'onda.
-- **C.** Qual è la differenza di fase tra due punti della corda separati tra loro
+3. Nelle figure è rappresentata la variazione della posizione, y, di un punto di una corda
+vibrante in funzione del tempo, t, e della sua distanza, x, dall'origine, rispettivamente.
+a) Determina il valore dell'ampiezza (A), della lunghezza d'onda $(\lambda)$, del periodo (T) e della
+costante di fase $(\delta)$ del moto della corda, se la sua equazione d'onda è del tipo $y = A\,\text{sen}\,(kx - \omega t + \delta)$
+- **B.** Calcoli la velocità (v) di propagazione dell'onda.
+- **C.** Qual è la differenza di fase tra due punti della corda separati tra loro?
 4,3 m?
-d) Calcola anche la velocità massima con cui si muove il punto centrale della
-- La corda.
-e) Spiegare quale dei due grafici potrebbe essere la rappresentazione di un M.a.s. (per
-(es. di una massa di 3 kg collegata ad una sorgente). In tal caso, quale sarebbe il
-Valore della costante di primavera?
+d) Calcoli inoltre la velocità massima con cui si muove il punto centrale della
+corda.
+e) Spieghi quale delle due grafiche potrebbe rappresentare un m.a.s. (per
+ad esempio, di una massa di 3 kg accoppiata a una molla). In tal caso, quale sarebbe il valore della costante della molla?
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Hooke's Law (metodo)|Hooke's Law]]
@@ -213,19 +195,17 @@ Valore della costante di primavera?
 
 <div class="qlang-split" data-lang="en"></div>
 
-3. The figures represent the variation in position and, from a point on a string, the
-Vibrant based on time, t, and its distance, x, to the origin, respectively.
-(a) Determine the value of the amplitude (A), the wavelength $(\lambda)$, the period (T) and the
-The phase constant $(\delta)$ of the rope motion if its wave equation is
-tipo $y = A\,\text{sen}\,(kx - \omega t + \delta)$
-- **B.** Calculate the speed (v) of wave propagation.
-- **C.** What is the phase difference between two points on the string separated from each other
+3. The figures show the variation of the position y of a point on a string.
+vibrant as a function of time, t, and of its distance, x, from the origin, respectively.
+a) Determine the value of the amplitude (A), the wavelength $(\lambda)$, the period (T), and the
+phase constant $(\delta)$ of the string's motion, if its wave equation is of the type $y = A\,\text{sen}\,(kx - \omega t + \delta)$
+- **B.** Calculate the wave propagation speed (v).
+- **C.** What is the phase difference between two points on the string that are separated from each other?
 4,3 m?
-(d) Also calculate the maximum speed at which the centre of the vehicle is moving.
-The rope.
-(e) Explain which of the two graphs could be the representation of an M.a.s. (for
-For example, a 3 kg mass coupled to a spring). In that case, what would be the
-The value of the spring constant?
+d) Also calculate the maximum speed at which the central point of the moves
+string.
+e) Explain which of the two graphs could represent a simple harmonic motion (by
+for example, of a mass of 3 kg attached to a spring). In that case, what would the value of the spring constant be?
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Hooke's Law (metodo)|Hooke's Law]]
@@ -235,7 +215,7 @@ The value of the spring constant?
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Spagna 2019 — Quesito 4" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Gravitazione e Astrofisica,object/wire,object/electron"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Spagna 2019 — Quesito 4" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Gravitazione e Astrofisica,object/wire,object/electron,topic/magnetism,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -275,30 +255,18 @@ Sentido de propagación
 
 <div class="qlang-split" data-lang="it"></div>
 
-4. Per un filo rettilineo molto lungo circola un corrente di 12 A. Il filo definisce l'asse Z di
-Le coordinate sono molto diverse, e la corrente fluisce in senso positivo. Un elettrone è situato
-all'asse Y a una distanza di $3{,}0$ cm.
+4. Attraverso un filo rettilineo molto lungo circola una corrente di 12 A. Il filo definisce l'asse Z di
+coordinate e la corrente fluisce nel verso positivo. Un elettrone si trova sull'asse Y a una distanza di $3{,}0$ cm.
 
-Calcolare il vettore di accelerazione istantanea che sperimenta tale elettrone se:
-- **A.** È in riposo.
-- **B.** La sua velocità è $1\ \text{m s}^{-1}$ in base alla direzione positiva dell'asse Y.
-- **C.** La sua velocità è $1\ \text{m s}^{-1}$ in base alla direzione positiva dell'asse Z.
-- **D.** La sua velocità è $1\ \text{m s}^{-1}$ in direzione positiva dell'asse X.
+Calcoli il vettore dell'accelerazione istantanea che subisce detto elettrone se:
+- **A.** Si trova in quiete.
+- **B.** La sua velocità è di $1\ \text{m s}^{-1}$ secondo la direzione positiva dell'asse Y.
+- **C.** La sua velocità è di $1\ \text{m s}^{-1}$ secondo la direzione positiva dell'asse Z.
+- **D.** La sua velocità è di $1\ \text{m s}^{-1}$ secondo la direzione positiva dell'asse X.
 
-Dati:
-Carga di elettrone $q_e = 1{,}6\cdot10^{-19}$ C
-Massa di elettrone $m_e = 9{,}1\cdot10^{-31}$ kg
-Permeabilità magnetica del vuoto $\mu_0 = 4\pi\cdot10^{-7}\ \text{N A}^{-2}$
+Dati: Carica dell'elettrone $q_e = 1{,}6\cdot10^{-19}$ C Massa dell'elettrone $m_e = 9{,}1\cdot10^{-31}$ kg Permeabilità magnetica del vuoto $\mu_0 = 4\pi\cdot10^{-7}\ \text{N A}^{-2}$
 
-y (cm)
-t (s)
-0,2
-4 s
-y (cm)
-x (m)
-0,2
-2 m
-Sentimento di diffusione
+y (cm) t (s) 0,2 4 s y (cm) x (m) 0,2 2 m Direzione di propagazione
 
 **Topic:** [[Magnetism]], [[Electromagnetism]]
 **Metodi:** [[Biot-Savart Law (metodo)|Biot-Savart Law]], [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -308,30 +276,18 @@ Sentimento di diffusione
 
 <div class="qlang-split" data-lang="en"></div>
 
-4. A 12A current flows through a very long straight line. The thread defines the Z-axis of
-coordinates and the current is flowing in the positive direction. An electron is located
-at the Y axis at a distance of $3{,}0$ cm.
+4. A current of 12 A flows through a very long straight wire. The wire defines the Z-axis of
+Coordinates, and the current flows in the positive direction. An electron is located on the Y-axis at a distance of $3{,}0$ cm.
 
-Calculate the instantaneous acceleration vector experienced by that electron if:
-- **A.** He is at rest.
-- **B.** Its speed is $1\ \text{m s}^{-1}$ according to the positive direction of the Y axis.
-- **C.** Its speed is $1\ \text{m s}^{-1}$ according to the positive direction of the Z axis.
-- **D.** Its speed is $1\ \text{m s}^{-1}$ according to the positive direction of the X-axis.
+Calculate the instantaneous acceleration vector experienced by said electron if:
+- **A.** It is at rest.
+- **B.** Its velocity is $1\ \text{m s}^{-1}$ in the positive direction of the Y-axis.
+- **C.** Its velocity is $1\ \text{m s}^{-1}$ in the positive direction of the Z-axis.
+- **D.** Its velocity is $1\ \text{m s}^{-1}$ in the positive direction of the X-axis.
 
-The data:
-The electron charge $q_e = 1{,}6\cdot10^{-19}$ C
-The mass of the electron $m_e = 9{,}1\cdot10^{-31}$ kg
-Magnetic permeability of the vacuum $\mu_0 = 4\pi\cdot10^{-7}\ \text{N A}^{-2}$
+Data: Electron charge $q_e = 1{,}6\cdot10^{-19}$ C, Electron mass $m_e = 9{,}1\cdot10^{-31}$ kg, Magnetic permeability of vacuum $\mu_0 = 4\pi\cdot10^{-7}\ \text{N A}^{-2}$
 
-y (cm)
-t (s)
-0,2
-4 s
-y (cm)
-x (m)
-0,2
-2 m
-Sense of spread
+y (cm) t (s) 0.2 4 s y (cm) x (m) 0.2 2 m Direction of propagation
 
 **Topic:** [[Magnetism]], [[Electromagnetism]]
 **Metodi:** [[Biot-Savart Law (metodo)|Biot-Savart Law]], [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Vector Decomposition (metodo)|Vector Decomposition]]

@@ -53,9 +53,11 @@ b) Quanto tempo ci vuole per raggiungere il limite della regione se inizia con l
 **Objects:** [[Point Charge (object)|Point Charge]] [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) - p.1](https://drive.google.com/file/d/1Cl-xqrrthVYiTk_2R_ig0HV3WrJg6MFh/view)
 
+**Risposta:** **a) K₀ = −qQ/(8πε₀R) · b) t = (π/2)·√(4πε₀mR³/(−qQ))**
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="USAPhO 2008 Quarterfinal - Quesito 2" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,topic/rotational-dynamics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/ball"></span>
+
+<span class="atom-split" id="q02" data-atom="q02" data-title="USAPhO 2008 Quarterfinal - Quesito 2" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,topic/rotational-dynamics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/ball,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -97,9 +99,11 @@ b) Per quale valore di $\beta$ la palla inizia immediatamente a rotolare senza s
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) - p.1](https://drive.google.com/file/d/1Cl-xqrrthVYiTk_2R_ig0HV3WrJg6MFh/view)
 
+**Risposta:** **a) v_f = 5J(1 + β)/(7m) · b) β = 2/5**
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="USAPhO 2008 Quarterfinal - Quesito 3" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,topic/newtonian-mechanics,argomento/meccanica,difficolta/5,multidisciplina/mono,object/block"></span>
+
+<span class="atom-split" id="q03" data-atom="q03" data-title="USAPhO 2008 Quarterfinal - Quesito 3" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,topic/newtonian-mechanics,argomento/meccanica,difficolta/5,multidisciplina/mono,object/block,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -141,9 +145,11 @@ b) Supponiamo che il blocco circonda la pista esattamente una volta prima di fer
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) - p.2](https://drive.google.com/file/d/1Cl-xqrrthVYiTk_2R_ig0HV3WrJg6MFh/view)
 
+**Risposta:** **a) dE/dθ = −µ(2E + mgr) · b) v₀ = √(gr(e^(4πµ) − 1))**
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="USAPhO 2008 Quarterfinal - Quesito 4" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,topic/newtonian-mechanics,argomento/meccanica,difficolta/5,multidisciplina/mono"></span>
+
+<span class="atom-split" id="q04" data-atom="q04" data-title="USAPhO 2008 Quarterfinal - Quesito 4" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,topic/newtonian-mechanics,argomento/meccanica,difficolta/5,multidisciplina/mono,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -176,3 +182,4 @@ Due perle, ciascuna di massa $m$, possono scivolare liberamente su un cerchio ri
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]] [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** -
 **Fonte:** [Testo (PDF) - p.2](https://drive.google.com/file/d/1Cl-xqrrthVYiTk_2R_ig0HV3WrJg6MFh/view)
+**Risposta:** **3/2** · *risposta dedotta, non ufficiale*

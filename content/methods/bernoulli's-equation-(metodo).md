@@ -5,8 +5,6 @@ concept_id: method_bernoulli's_equation
 tags:
   - graph/method
 ---
-<img class="concept-icon" src="../static/concept-icons/bernoullis-equation-metodo.svg" alt="" loading="lazy">
-
 
 
 *Method* — **211** problemi/quesiti.

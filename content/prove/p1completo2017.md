@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2017 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Fisica Moderna,object/ball"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2017 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Fisica Moderna,object/ball,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -74,7 +74,7 @@ Determine (based on $h_0$, $v$, $g$ and $\varepsilon$) for the flat surface:
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2017 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Fisica Moderna,object/ball"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2017 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Fisica Moderna,object/ball,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -147,7 +147,7 @@ Determine analytically and calculate:
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2017 — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Fisica Moderna,object/ball"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2017 — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Fisica Moderna,object/ball,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -212,27 +212,33 @@ P1.- Soluzione
 
 3. A section of the staircase
 
-We now consider one segment of the cathedral stairs in Girona, specifically the first one, which has 33 steps. We analyze the ball's descent under the previous condition of one bounce per step, from the launch point to the maximum height reached after the first rebound on the lower landing.
+We now turn to considering one of the flights of stairs in the Cathedral of Girona—specifically, the first one, which has 33 steps. We examine the ball's descent, under the earlier condition that it bounces once per step, from the launch point to the maximum height reached after the first bounce on the lower landing.
 
 Calculate:
 
-f) The total time, $t_\text{total}$, taken for the described descent.
+f) The total time, $t_\text{total}$, spent descending as indicated.
 
-g) The mechanical energy dissipated per unit mass, $\Delta E/m$, during the described descent.
+g) The mechanical energy of the ball dissipated per unit mass, $\Delta E/m$, during the indicated descent.
 
-Parts (c) to (e) referred to an infinite staircase, requiring precise launch conditions. The staircase we are considering is finite, allowing for some imprecision or tolerance. Suppose $s = 0$ and suppose we increase the velocity $v$ calculated in part (d) by an amount $\Delta v$.
+Sections c) to e) referred to an infinite staircase, which requires precise launch conditions. The staircase in question is finite, which allows for a certain degree of imprecision or tolerance. Suppose $s = 0$ and that we increase the velocity $v$ calculated in section d) by an amount $\Delta v$.
 
-h) Determine the maximum relative increase that can be made to the initial launch velocity, $\Delta v_\text{max}/v$, so that the ball does not skip any step during the complete descent of this segment.
+h) Determine the maximum relative increase that the initial launch speed, $\Delta v_\text{max}/v$, can have so that the ball does not skip any step while descending the entire section.
 
-To add a bit of atmosphere to the end of the problem, we enter the fictional world of Game of Thrones. One of the characters located on the first landing strikes the ball with their foot, and it rolls along the ground until reaching the edge of the first step with the initial velocity $v$ from previous parts.
+To provide a little context for the end of the problem, we step into the fictional world of Game of Thrones. One of the characters located on the first landing kicks the ball, and the ball rolls along the floor to the edge of the first step with the initial velocity $v$ from the previous sections.
 
-i) Make an approximate sketch of the trajectory during the descent down the first few steps.
+i) Make a rough sketch of the path during the descent down the first few steps.
 
-P1. SOLUTION
+P1.- SOLUTION
+
+**Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Ball (object)|Ball]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1J4DCpwDCrHVltH_9DJKrbcfwHrrpAlAq/view)
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Spagna 2017 — Quesito 4" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Fisica Moderna,object/ball"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Spagna 2017 — Quesito 4" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Fisica Moderna,object/ball,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -275,7 +281,7 @@ $$\begin{cases} mgh_0 + \dfrac{1}{2}mv^2 = \dfrac{1}{2}m(u_0^2 + v^2) \\[4pt] mg
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Spagna 2017 — Quesito 5" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Fisica Moderna,object/ball"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Spagna 2017 — Quesito 5" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Fisica Moderna,object/ball,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -316,29 +322,29 @@ $$x_n = \frac{2vu_n}{g} \quad\rightarrow\quad \boxed{x_n = 2v\sqrt{\frac{2h_0}{g
 
 <div class="qlang-split" data-lang="it"></div>
 
-a) Tenendo conto del rapporto tra velocità verticali prima e dopo l'impatto, dato nell'equazione (1) della frase, è immediato ottenere le altezze richieste:
+a) Tenendo conto della relazione tra le velocità verticali prima e dopo l'urto, fornita dall'equazione (1) dell'enunciato, è immediato ottenere le altezze richieste:
 
 $$2gh_1 = u_1^2 = \varepsilon^2 u_0^2 = \varepsilon^2\, 2gh_0 \quad\rightarrow\quad \boxed{h_1 = \varepsilon^2 h_0} \quad (3)$$
 
-Applicando la stessa idea al rimbalzo di prima, e ai precedenti:
+Applicando la stessa idea al rimbalzo ennesimo e a quelli precedenti:
 
 $$h_n = \varepsilon^2 h_{n-1} = \varepsilon^2\left(\varepsilon^2 h_{n-2}\right) = \ldots = \left(\varepsilon^2\right)^n h_0 \quad\rightarrow\quad \boxed{h_n = \varepsilon^{2n} h_0}$$
 
-b) Tra barca e barca, la palla segue un percorso parabolico, composto da un movimento orizzontale a velocità costante $v$ e da un movimento verticale a velocità costante $g$ rivolto verso il basso. Dall'equazione (1) sappiamo che le velocità verticali della palla, a valore assoluto, appena prima di $u_{n-1}$, e appena dopo, $u_n$, della botte $n$ soddisfano:
+b) Tra un rimbalzo e l'altro, la palla segue una traiettoria parabolica, risultante della composizione di un moto orizzontale con velocità costante $v$ e di un moto verticale con accelerazione costante $g$ diretta verso il basso. Dall'equazione (1) sappiamo che le velocità verticali della palla, in valore assoluto, immediatamente prima, $u_{n-1}$, e immediatamente dopo, $u_n$, del rimbalzo $n$ soddisfano:
 
 $$u_n = \varepsilon u_{n-1} = \ldots = \varepsilon^n u_0$$
 
-dove la velocità verticale appena prima del primo botto, equazione (2), è
+da cui la velocità verticale immediatamente prima del primo rimbalzo, equazione (2), è
 
 $$u_0 = \sqrt{2gh_0}$$
 
-La portata orizzontale di una traccia parabola è
+La portata orizzontale di una traiettoria parabolica è
 
 $$x = \frac{2vu}{g}$$
 
-dove $v$ e $u$ sono rispettivamente le velocità iniziali orizzontali e verticali.
+dove $v$ e $u$ sono rispettivamente le velocità iniziali orizzontale e verticale.
 
-La distanza orizzontale tra il primo e il seguente è quindi:
+Pertanto, la distanza orizzontale percorsa tra il bote ennesimo e il successivo risulta:
 
 $$x_n = \frac{2vu_n}{g} \quad\rightarrow\quad \boxed{x_n = 2v\sqrt{\frac{2h_0}{g}}\,\varepsilon^n} \quad (4)$$
 
@@ -350,29 +356,29 @@ $$x_n = \frac{2vu_n}{g} \quad\rightarrow\quad \boxed{x_n = 2v\sqrt{\frac{2h_0}{g
 
 <div class="qlang-split" data-lang="en"></div>
 
-(a) Taking into account the ratio of vertical speeds before and after the impact given in equation (1) of the statement, the heights requested are immediately obtained:
+a) Taking into account the relationship between the vertical velocities before and after the collision, as given in equation (1) of the statement, it is immediate to obtain the required heights:
 
 $$2gh_1 = u_1^2 = \varepsilon^2 u_0^2 = \varepsilon^2\, 2gh_0 \quad\rightarrow\quad \boxed{h_1 = \varepsilon^2 h_0} \quad (3)$$
 
-Applying the same idea to the rebound on the first, and the previous ones:
+Applying the same idea to the nth rebound and to the preceding ones:
 
 $$h_n = \varepsilon^2 h_{n-1} = \varepsilon^2\left(\varepsilon^2 h_{n-2}\right) = \ldots = \left(\varepsilon^2\right)^n h_0 \quad\rightarrow\quad \boxed{h_n = \varepsilon^{2n} h_0}$$
 
-(b) Between boat and boat, the ball follows a parabolic path, composed of a horizontal motion with constant speed $v$ and a vertical motion with constant acceleration $g$ directed downwards. From equation (1), we know that the vertical velocities of the ball, at absolute value, just before $u_{n-1}$, and just after, $u_n$, of the boot $n$ meet:
+b) Between bounces, the ball follows a parabolic trajectory, which is a combination of horizontal motion with constant velocity $v$ and vertical motion with constant acceleration $g$ directed downward. From equation (1), we know that the vertical velocities of the ball, in absolute value, just before, $u_{n-1}$, and just after, $u_n$, the bounce $n$ satisfy:
 
 $$u_n = \varepsilon u_{n-1} = \ldots = \varepsilon^n u_0$$
 
-where the vertical velocity just before the first boat, equation (2), is
+where the vertical velocity immediately before the first bounce, equation (2), is
 
 $$u_0 = \sqrt{2gh_0}$$
 
-The horizontal range of a parabolic path is
+The horizontal range of a parabolic trajectory is
 
 $$x = \frac{2vu}{g}$$
 
-where $v$ and $u$ are the initial horizontal and vertical speeds, respectively.
+where $v$ and $u$ are the initial horizontal and vertical velocities, respectively.
 
-The horizontal distance travelled between the bottom and bottom of the boat is therefore:
+Therefore, the horizontal distance traveled between the nth bounce and the next one is:
 
 $$x_n = \frac{2vu_n}{g} \quad\rightarrow\quad \boxed{x_n = 2v\sqrt{\frac{2h_0}{g}}\,\varepsilon^n} \quad (4)$$
 
@@ -384,7 +390,7 @@ $$x_n = \frac{2vu_n}{g} \quad\rightarrow\quad \boxed{x_n = 2v\sqrt{\frac{2h_0}{g
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Spagna 2017 — Quesito 6" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Fisica Moderna,object/ball"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Spagna 2017 — Quesito 6" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Fisica Moderna,object/ball,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -423,29 +429,29 @@ Nota: Si $s \neq 0$ sigue ocurriendo el movimiento periódico descrito siempre q
 
 <div class="qlang-split" data-lang="it"></div>
 
-2. La condizione di discesa imposta richiede un movimento periodico. Ciò implica che: 1) la massima altezza raggiunta su una scalinata dietro la barca deve essere la stessa per tutte le barche e 2) la palla deve spostarsi in orizzontale tra barca e barca a distanza pari alla traccia di una scalinata.
+2. La condizione imposta di discesa indefinita richiede un movimento periodico. Ciò implica che: 1) l'altezza massima raggiunta sopra un gradino dopo il rimbalzo deve essere la stessa per tutti i rimbalzi, e 2) la palla deve spostarsi orizzontalmente tra un rimbalzo e l'altro di una distanza pari all'impronta di un gradino.
 
-c) La palla cade da una altezza $h_0$ sulla traccia di un'ostazione, scappa e sale fino alla altezza $h_1$ indicata in (3), rispetto al livello di quella stazione. Ma per il livello successivo, situato a una distanza $H$ sotto, l'altezza deve essere $h_0$. Pertanto, deve essere rispettato:
+c) La pelota cade da un'altezza $h_0$ sulla impronta di un gradino, rimbalza e risale fino all'altezza $h_1$ indicata in (3), rispetto al livello di quel gradino. Ma rispetto al gradino successivo, situato a una distanza $H$ più in basso, l'altezza deve essere $h_0$. Pertanto, deve valere:
 
 $$h_0 = h_1 + H = \varepsilon^2 h_0 + H \quad\rightarrow\quad \boxed{h_0 = \frac{H}{1 - \varepsilon^2}}, \qquad \boxed{h_0 = 36{,}6\ \text{cm}}$$
 
-d) Poiché il movimento è periodico, il spostamento orizzontale tra barca e barca è pari alla somma della distanza orizzontale percorsa in discesa (da $h_0$) e della distanza orizzontale percorsa in ascensione (fino a $h_0 - H$). Considerando che le rotte sono paraboliche, queste distanze sono:
+d) Poiché il moto è periodico, lo spostamento orizzontale tra un salto e l'altro è uguale alla somma della distanza orizzontale percorsa in una discesa (da $h_0$) e della distanza orizzontale percorsa in una salita (fino a $h_0 - H$). Tenendo conto che le traiettorie sono paraboliche, queste distanze sono:
 
 $$x_d = \sqrt{\frac{2h_0 v^2}{g}}, \qquad x_a = \sqrt{\frac{2(h_0 - H)v^2}{g}} = \sqrt{\frac{2(\varepsilon^2 h_0)v^2}{g}} = \varepsilon x_d$$
 
-La somma di entrambi deve corrispondere esattamente alla larghezza della impronta:
+La somma di entrambe deve coincidere esattamente con la larghezza dell'impronta:
 
 $$L = x_d + x_a = v\sqrt{\frac{2h_0}{g}}(1 + \varepsilon) = v\sqrt{\frac{2H(1+\varepsilon)}{g(1-\varepsilon)}}$$
 
-Quindi, la velocità con cui deve essere lanciato il pallone è
+Pertanto, la velocità con cui la palla deve essere lanciata è
 
 $$\boxed{v = L\sqrt{\frac{g(1-\varepsilon)}{2H(1+\varepsilon)}}}, \qquad \boxed{v = 0{,}92\ \text{m/s}}$$
 
-e) Se la palla viene lanciata sul bordo del primo gradino ($s = 0$), la distanza $d$ richiesta è il spostamento orizzontale della palla durante un'ascesa, cioè:
+e) Se la palla viene lanciata sopra il bordo del primo gradino ($s = 0$), la distanza $d$ richiesta è lo spostamento orizzontale della palla durante una discesa, cioè:
 
 $$d = x_d = v\sqrt{\frac{2h_0}{g}} = L\sqrt{\frac{g(1-\varepsilon)}{2H(1+\varepsilon)}}\sqrt{\frac{2H}{g(1-\varepsilon^2)}} \quad\rightarrow\quad \boxed{d = \frac{L}{1+\varepsilon}}, \qquad \boxed{d = 25{,}1\ \text{cm}}$$
 
-Nota: se $s \neq 0$ continua a verificarsi il movimento periodico descritto sempre che il lancio sia effettuato da una posizione iniziale, sia a sinistra che a destra del bordo dello scafo, così $s \leq L - d_{s=0} = 18{,}9\ \text{cm}$.
+Nota: Se $s \neq 0$, il movimento periodico descritto continua a verificarsi ogni volta che il lancio viene effettuato da una posizione iniziale, sia a sinistra sia a destra del bordo del gradino, in modo tale che $s \leq L - d_{s=0} = 18{,}9\ \text{cm}$.
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]], [[Conservation of Energy (metodo)|Conservation of Energy]]
@@ -455,29 +461,29 @@ Nota: se $s \neq 0$ continua a verificarsi il movimento periodico descritto semp
 
 <div class="qlang-split" data-lang="en"></div>
 
-2. The imposed condition of indefinite descent requires a periodic movement. This implies that: 1) the maximum height reached on a ladder behind the boat must be the same for all boats, and 2) the ball must be moved horizontally between the boat and the boat a distance equal to the footprint of a ladder.
+2. The imposed condition of indefinite descent requires periodic motion. This means that: 1) the maximum height reached above a step after a bounce must be the same for all bounces, and 2) between bounces, the ball must move horizontally a distance equal to the footprint of a step.
 
-(c) The ball falls from a height $h_0$ above the footprint of a step, boots and rises to the height $h_1$ given in (3), with respect to the level of that step. But for the next step, located a distance $H$ below, the height must be $h_0$. It must therefore be complied with:
+c) The ball falls from a height $h_0$ onto the tread of a step, bounces, and rises to the height $h_1$ given in (3), relative to the level of that step. But relative to the next step, which is located a distance $H$ below, the height must be $h_0$. Therefore, the following must hold:
 
 $$h_0 = h_1 + H = \varepsilon^2 h_0 + H \quad\rightarrow\quad \boxed{h_0 = \frac{H}{1 - \varepsilon^2}}, \qquad \boxed{h_0 = 36{,}6\ \text{cm}}$$
 
-(d) Since the movement is periodic, the horizontal displacement between boat and boat is equal to the sum of the horizontal distance travelled on a descent (from $h_0$) and the horizontal distance travelled on a ascent (up to $h_0 - H$). Given that the trajectories are parabolic, these distances are:
+d) Since the motion is periodic, the horizontal displacement between one boat and the next equals the sum of the horizontal distance traveled during a descent (from $h_0$) and the horizontal distance traveled during an ascent (to $h_0 - H$). Given that the trajectories are parabolic, these distances are:
 
 $$x_d = \sqrt{\frac{2h_0 v^2}{g}}, \qquad x_a = \sqrt{\frac{2(h_0 - H)v^2}{g}} = \sqrt{\frac{2(\varepsilon^2 h_0)v^2}{g}} = \varepsilon x_d$$
 
-The sum of both must match exactly the width of the fingerprint:
+The sum of both must exactly match the width of the footprint:
 
 $$L = x_d + x_a = v\sqrt{\frac{2h_0}{g}}(1 + \varepsilon) = v\sqrt{\frac{2H(1+\varepsilon)}{g(1-\varepsilon)}}$$
 
-So the speed at which the ball must be thrown is
+Therefore, the speed at which the ball must be thrown is
 
 $$\boxed{v = L\sqrt{\frac{g(1-\varepsilon)}{2H(1+\varepsilon)}}}, \qquad \boxed{v = 0{,}92\ \text{m/s}}$$
 
-(e) If the ball is thrown over the edge of the first step ($s = 0$), the distance $d$ required is the horizontal movement of the ball during descent, i.e.:
+e) If the ball is thrown over the edge of the first step ($s = 0$), the requested distance $d$ is the horizontal displacement of the ball during a descent, that is:
 
 $$d = x_d = v\sqrt{\frac{2h_0}{g}} = L\sqrt{\frac{g(1-\varepsilon)}{2H(1+\varepsilon)}}\sqrt{\frac{2H}{g(1-\varepsilon^2)}} \quad\rightarrow\quad \boxed{d = \frac{L}{1+\varepsilon}}, \qquad \boxed{d = 25{,}1\ \text{cm}}$$
 
-Note: If the periodic motion described in $s \neq 0$ continues to occur whenever the launch is made from an initial position, both to the left and right of the edge of the ladder, such that $s \leq L - d_{s=0} = 18{,}9\ \text{cm}$.
+Note: If $s \neq 0$, the described periodic motion continues to occur whenever the throw is made from an initial position both to the left and to the right of the edge of the step, such that $s \leq L - d_{s=0} = 18{,}9\ \text{cm}$.
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]], [[Conservation of Energy (metodo)|Conservation of Energy]]
@@ -487,7 +493,7 @@ Note: If the periodic motion described in $s \neq 0$ continues to occur whenever
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Spagna 2017 — Quesito 7" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Fisica Moderna,object/ball"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="Spagna 2017 — Quesito 7" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Fisica Moderna,object/ball,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -540,43 +546,43 @@ i) Si proyectamos la trayectoria estudiada anteriormente ($h_0 = 36{,}6\ \text{c
 
 <div class="qlang-split" data-lang="it"></div>
 
-3. Scesa da 33 gradini.
+3. Discesa del tratto di 33 gradini.
 
-f) I punti estremisti del movimento indicato delimitano un numero intero di rimbalzi, 33, quindi il tempo richiesto è 33 volte il tempo di volo di ciascuno. Ma è anche il tempo investito nel percorre la distanza orizzontale di 33 latitudini di scala con la velocità iniziale $v$:
+f) Gli estremi del moto indicato delimitano un numero intero di rimbalzi, 33, per cui il tempo richiesto è pari a 33 volte il tempo di volo di ciascun rimbalzo. Ma è anche il tempo impiegato a percorrere la distanza orizzontale pari a 33 volte la larghezza di un gradino con la velocità iniziale $v$:
 
 $$t_\text{total} = \frac{33L}{v} \quad\rightarrow\quad \boxed{t_\text{total} = 15{,}8\ \text{s}}$$
 
-g) La velocità della palla è la stessa (velocità verticale zero e velocità orizzontale $v$) nei punti iniziali e finali della discesa descritta. Quindi l'energia cinetica non cambia. Tuttavia, tra questi stessi punti la palla scende a una altezza $33H$, in modo che la perdita di energia potenzialmente gravitazionale in tutto il tratto sia $33mgH$. L'energia meccanica persa per unità di massa è
+g) La velocità della palla è la stessa (velocità verticale nulla e velocità orizzontale $v$) nei punti iniziale e finale della discesa descritta. Pertanto, l'energia cinetica non cambia. Tuttavia, tra gli stessi punti la palla scende di un'altezza $33H$, cosicché la perdita di energia potenziale gravitazionale sull'intero tratto è $33mgH$. L'energia meccanica persa, per unità di massa, è
 
 $$\Delta E/m = 33gH, \qquad \boxed{\Delta E/m = 51{,}7\ \text{J/kg}}$$
 
-Lo stesso risultato viene ottenuto considerando la perdita di energia cinetica in ogni barca:
+Si giunge allo stesso risultato considerando la perdita di energia cinetica in ogni rimbalzo:
 
 $$\Delta E = \frac{1}{2}m u_0^2 - \frac{1}{2}m u_1^2 = \frac{1}{2}m u_0^2(1-\varepsilon^2) = mgh_0(1-\varepsilon^2) = mgH$$
 
-h) Variazione della velocità orizzontale, $v' = v \pm \Delta v$, la distanza $d$ dalla parte di ogni gradino non rimane più costante, ma aumenta o diminuisce gradualmente e arriverà un momento in cui la palla salterà una delle scale o darà due botte sulla stessa scala.
+h) Variando la velocità orizzontale, $v' = v \pm \Delta v$, la distanza $d$ dalla tabica di ogni gradino non rimane più costante, ma aumenta o diminuisce gradualmente, e arriverà un momento in cui la palla salterà uno dei gradini oppure farà due rimbalzi sullo stesso gradino.
 
-In ogni successiva sbalzo, il punto di impatto di ogni gradino si sposta avanti o indietro, rispetto al precedente, una distanza
+Nei rimbalzi successivi, il punto d'impatto su ciascun gradino si sposta in avanti o all'indietro rispetto a quello precedente di una distanza
 
 $$\Delta d = \pm \Delta v\, T$$
 
-dove $T = L/v$ è il tempo di volo tra barca e barca. La frase chiede solo un aumento della velocità, anche se vedremo che il risultato è lo stesso se proponiamo un calo.
+dove $T = L/v$ è il tempo di volo tra un rimbalzo e l'altro. L'enunciato chiede solo un aumento della velocità, sebbene vedremo che il risultato è lo stesso se ipotizziamo una diminuzione.
 
-Il massimo aumento di velocità per evitare che la palla salti nessuna delle 33 scale che formano il tratto, corrisponde alla situazione in cui essa rimbalza proprio sul bordo dell'ultima scala dopo aver percorso orizzontalmente 32 impronte, cioè:
+L'aumento massimo di velocità affinché la palla non salti nessuno dei 33 gradini che compongono il tratto corrisponde alla situazione in cui essa rimbalza esattamente sul bordo dell'ultimo gradino dopo aver percorso orizzontalmente 32 impronte, cioè:
 
 $$32\Delta d_\text{max} = L - d$$
 
 $$\Delta v_\text{max} = \frac{\Delta d_\text{max}}{T} = \frac{L - d}{32T} = \frac{L - L/(1+\varepsilon)}{32L/v} \quad\rightarrow\quad \boxed{\frac{\Delta v_\text{max}}{v} = \frac{1}{32}\frac{\varepsilon}{1+\varepsilon}}, \qquad \boxed{\frac{\Delta v_\text{max}}{v} = 0{,}0134\ (1{,}34\%)}$$
 
-Allo stesso modo, il massimo ridimensionamento della velocità per evitare che la palla rimbalzi due volte nello stesso scafo sarà imposto dalla condizione:
+In modo analogo, la massima riduzione della velocità affinché la palla non arrivi a rimbalzare due volte sullo stesso gradino sarà imposta dalla condizione:
 
 $$32\Delta d_\text{max} = s_\text{max} = v\sqrt{\frac{2(h_0 - H)}{g}}$$
 
 $$\Delta v_\text{max} = \frac{\Delta d_\text{max}}{T} = \frac{1}{32}\frac{1}{(1+\varepsilon)}\sqrt{\frac{g}{2h_0}}\,v\sqrt{\frac{2(h_0 - H)}{g}} \quad\rightarrow\quad \frac{\Delta v_\text{max}}{v} = \frac{1}{32}\frac{\varepsilon}{1+\varepsilon}$$
 
-Nota: È di grande interesse studiare anche la tolleranza alle condizioni iniziali di altezza, cioè la variazione massima di $h_0$ in modo che la palla non salti le scale o rimbalzi più di una volta in nessuna.
+Nota: È di grande interesse studiare anche la tolleranza alle condizioni iniziali dell'altezza, cioè la variazione massima di $h_0$ affinché la palla non salti i gradini né rimbalzi più di una volta su nessuno di essi.
 
-i) Se proiettiamo la traccia studiata prima ($h_0 = 36{,}6\ \text{cm}$, $d = 25{,}1\ \text{cm}$) su una scala immaginaria sollevata $20{,}6\ \text{cm}$, possiamo disegnare la nuova traccia quando la palla arriva sul suolo (Figura 3). Considerando che
+i) Se proiettiamo la traiettoria studiata in precedenza ($h_0 = 36{,}6\ \text{cm}$, $d = 25{,}1\ \text{cm}$) su un gradino fittizio sollevato di $20{,}6\ \text{cm}$, possiamo disegnare la nuova traiettoria quando la palla arriva sul pavimento (figura 3). Tenendo conto che
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
@@ -586,43 +592,43 @@ i) Se proiettiamo la traccia studiata prima ($h_0 = 36{,}6\ \text{cm}$, $d = 25{
 
 <div class="qlang-split" data-lang="en"></div>
 
-3. Down the 33-step section.
+3. Descent of the section with 33 steps.
 
-(f) The end points of the indicated movement delimit an integer number of bouts, 33, so that the time required is 33 times the flight time of each. But it's also the time spent travelling the horizontal distance of 33 steps width with the initial speed $v$:
+f) The extreme points of the indicated motion define a whole number of bounces, 33; therefore, the requested time is 33 times the flight time for each bounce. But it is also the time taken to cover the horizontal distance of 33 step widths at the initial velocity $v$:
 
 $$t_\text{total} = \frac{33L}{v} \quad\rightarrow\quad \boxed{t_\text{total} = 15{,}8\ \text{s}}$$
 
-(g) The speed of the ball is the same (zero vertical speed and horizontal speed $v$) at the starting and end points of the descent described. Therefore, the kinetic energy does not change. However, between those same points the ball descends a height $33H$, so that the loss of gravitational potential energy throughout the stretch is $33mgH$. The mechanical energy lost per unit mass is
+g) The speed of the ball is the same (zero vertical speed and horizontal speed $v$) at the initial and final points of the descent described. Therefore, the kinetic energy does not change. However, between those same points, the ball descends a height $33H$, so the loss of gravitational potential energy over the entire section is $33mgH$. The mechanical energy lost per unit mass is
 
 $$\Delta E/m = 33gH, \qquad \boxed{\Delta E/m = 51{,}7\ \text{J/kg}}$$
 
-The same result is obtained by considering the loss of kinetic energy in each boat:
+The same result is obtained by considering the loss of kinetic energy in each bounce:
 
 $$\Delta E = \frac{1}{2}m u_0^2 - \frac{1}{2}m u_1^2 = \frac{1}{2}m u_0^2(1-\varepsilon^2) = mgh_0(1-\varepsilon^2) = mgH$$
 
-h) When the horizontal speed changes, $v' = v \pm \Delta v$, the distance $d$ to the partition of each step no longer remains constant, but increases or decreases gradually and there will come a time when the ball will jump one of the steps or hit two boats on the same step.
+h) When the horizontal speed $v' = v \pm \Delta v$ varies, the distance $d$ to the riser of each step no longer remains constant; instead, it gradually increases or decreases, and there will come a point at which the ball will skip one of the steps or will bounce twice on the same step.
 
-In successive bounces, the impact point on each step moves forward or backward, relative to the previous one, a distance from the first step.
+In the successive bounces, the point of impact on each step shifts forward or backward relative to the previous one by a distance
 
 $$\Delta d = \pm \Delta v\, T$$
 
-where $T = L/v$ is the flight time between boat and boat. The statement asks only for an increase in speed, although we will see that the result is the same if we propose a decrease.
+where $T = L/v$ is the flight time between launches. The statement asks only about an increase in speed, although we will see that the result is the same if we assume a decrease.
 
-The maximum speed increase so that the ball does not jump any of the 33 steps that form the section, corresponds to the situation where the ball bounces just at the edge of the last step after crossing 32 tracks horizontally, i.e.:
+The maximum increase in speed at which the ball does not skip any of the 33 steps that make up the section corresponds to the situation in which the ball bounces exactly on the edge of the last step after traveling horizontally for 32 footprints, that is:
 
 $$32\Delta d_\text{max} = L - d$$
 
 $$\Delta v_\text{max} = \frac{\Delta d_\text{max}}{T} = \frac{L - d}{32T} = \frac{L - L/(1+\varepsilon)}{32L/v} \quad\rightarrow\quad \boxed{\frac{\Delta v_\text{max}}{v} = \frac{1}{32}\frac{\varepsilon}{1+\varepsilon}}, \qquad \boxed{\frac{\Delta v_\text{max}}{v} = 0{,}0134\ (1{,}34\%)}$$
 
-Similarly, the maximum decrease in speed so that the ball does not bounce twice on the same step will be imposed by the condition:
+Similarly, the maximum reduction in speed such that the ball does not manage to bounce twice on the same step will be dictated by the condition:
 
 $$32\Delta d_\text{max} = s_\text{max} = v\sqrt{\frac{2(h_0 - H)}{g}}$$
 
 $$\Delta v_\text{max} = \frac{\Delta d_\text{max}}{T} = \frac{1}{32}\frac{1}{(1+\varepsilon)}\sqrt{\frac{g}{2h_0}}\,v\sqrt{\frac{2(h_0 - H)}{g}} \quad\rightarrow\quad \frac{\Delta v_\text{max}}{v} = \frac{1}{32}\frac{\varepsilon}{1+\varepsilon}$$
 
-Note: It is also of great interest to study the tolerance to the initial height conditions, i.e. the maximum variation of $h_0$ so that the ball does not jump steps or bounce more than once in any one.
+Note: It is also of great interest to study the tolerance of the height to initial conditions—that is, the maximum variation in $h_0$ such that the ball neither skips any steps nor bounces more than once on any step.
 
-i) If we project the trajectory studied above ($h_0 = 36{,}6\ \text{cm}$, $d = 25{,}1\ \text{cm}$) onto a fictitious raised ladder $20{,}6\ \text{cm}$, we can draw the new trajectory when the ball reaches the ground (Figure 3). Given that
+i) If we project the trajectory studied earlier ($h_0 = 36{,}6\ \text{cm}$, $d = 25{,}1\ \text{cm}$) onto a fictitious step raised by $20{,}6\ \text{cm}$, we can draw the new trajectory when the ball arrives along the ground (Figure 3). Taking into account that
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
@@ -632,7 +638,7 @@ i) If we project the trajectory studied above ($h_0 = 36{,}6\ \text{cm}$, $d = 2
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="Spagna 2017 — Quesito 8" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Fisica Moderna,object/ball"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="Spagna 2017 — Quesito 8" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Fisica Moderna,object/ball,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 

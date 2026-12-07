@@ -48,6 +48,7 @@ Se $a^x = b^y = c^z$ e $b^2 = ac$, allora $y = ?$ [3]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Z5SXql5m7d1MwWjdz8DszE3SdCy7YcWI/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2009-S.pdf)
 
 
 
@@ -96,6 +97,7 @@ Ciascuna delle figure di seguito raffigura una costellazione. Trova la strana. [
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Z5SXql5m7d1MwWjdz8DszE3SdCy7YcWI/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2009-S.pdf)
 
 
 
@@ -134,6 +136,7 @@ La forza gravitazionale tra due identiche sfere d'oro solide uniformi di raggio 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Z5SXql5m7d1MwWjdz8DszE3SdCy7YcWI/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2009-S.pdf)
 
 
 
@@ -172,6 +175,7 @@ Un cubo di rame e un cubo di legno della stessa dimensione sono inizialmente a t
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Z5SXql5m7d1MwWjdz8DszE3SdCy7YcWI/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2009-S.pdf)
 
 
 
@@ -210,6 +214,7 @@ Se il prodotto di tutti i numeri da 1 a 100 è divisibile da $2^n$, qual è il v
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Z5SXql5m7d1MwWjdz8DszE3SdCy7YcWI/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2009-S.pdf)
 
 
 
@@ -229,7 +234,7 @@ A repairman on the T.V. tower finds his water bottle leaking at the rate of 5 ml
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Z5SXql5m7d1MwWjdz8DszE3SdCy7YcWI/view)
 **Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2009-S.pdf)
 
@@ -246,8 +251,9 @@ Un riparatore al TV. La torre trova la sua bottiglia di acqua che scorre a una v
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Z5SXql5m7d1MwWjdz8DszE3SdCy7YcWI/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2009-S.pdf)
 
 
 
@@ -286,6 +292,7 @@ In quale delle seguenti città, la tua ombra sarà la più breve, il 15 giugno? 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Z5SXql5m7d1MwWjdz8DszE3SdCy7YcWI/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2009-S.pdf)
 
 
 
@@ -334,6 +341,7 @@ Nella figura seguente, A, B e C sono tre posizioni della fonte luminosa rispetto
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Screen (object)|Screen]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1Z5SXql5m7d1MwWjdz8DszE3SdCy7YcWI/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2009-S.pdf)
 
 
 
@@ -382,6 +390,7 @@ Quale di queste rappresenta il grafico corretto della velocità-tempo per una pa
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1Z5SXql5m7d1MwWjdz8DszE3SdCy7YcWI/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2009-S.pdf)
 
 
 
@@ -410,34 +419,35 @@ radius of the piston $A = 1.0$ cm and radius of piston $B = 1.5$ cm. A 30.0 gm o
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Piston (object)|Piston]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Piston (object)|Piston]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1Z5SXql5m7d1MwWjdz8DszE3SdCy7YcWI/view)
 **Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Due tubi di vetro riempiti di acqua sono tenuti verticali e collegati da un tubo di plastica come mostrato nella figura. Le pistonate sono montate in modo tale che
+Due tubi di vetro pieni d'acqua sono tenuti in posizione verticale e collegati da un tubo di plastica, come mostrato nella figura. Sui pistoni sono montate delle vaschette in modo tale che
 
 $$(\text{weight of the piston} + \text{pan})_A = (\text{weight of the piston} + \text{pan})_B$$
 
-il raggio del pistone $A = 1.0$ cm e il raggio del pistone $B = 1.5$ cm. In parte B si aggiunge una massa di 30,0 gm, quale è la massa necessaria in parte A per bilanciare 30,0 gm in parte B? [3]
+Raggio del pistone $A = 1.0$ cm e raggio del pistone $B = 1.5$ cm. Nel piatto B si aggiungono 30.0 g di massa; qual è la massa necessaria nel piatto A per bilanciare 30.0 g nel piatto B? [3]
 
 <!--fig:start-->
-**Quesito 10**
+**Domanda 10**
 ![[inaoJr2009-Q_p4_f3.png]]
 <!--fig:end-->
 
-- (a) 67.5 gm
-- (b) 30.0 gm
-- (c) 13.3 gm
-- (d) 24.0 gm
+- (a) 67,5 g
+- (b) 30,0 g
+- (c) 13,3 g
+- (d) 24,0 g
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Piston (object)|Piston]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Piston (object)|Piston]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1Z5SXql5m7d1MwWjdz8DszE3SdCy7YcWI/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2009-S.pdf)
 
 
 
@@ -480,6 +490,7 @@ Quali delle seguenti osservazioni corrispondono alla affermazione che "Ogni sist
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Spring (object)|Spring]], [[Magnet (object)|Magnet]], [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1Z5SXql5m7d1MwWjdz8DszE3SdCy7YcWI/view)
+**Risposta:** **b, c, d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2009-S.pdf)
 
 
 
@@ -518,6 +529,7 @@ In uno dei ritrovamenti veramente rivoluzionari del XX secolo, Howard Carter sco
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1Z5SXql5m7d1MwWjdz8DszE3SdCy7YcWI/view)
+**Risposta:** **c, d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2009-S.pdf)
 
 
 
@@ -556,6 +568,7 @@ C'è un servizio di autobus regolare tra Pune e Mumbai (180 km di distanza) ogni
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1Z5SXql5m7d1MwWjdz8DszE3SdCy7YcWI/view)
+**Risposta:** **a, b, c, d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2009-S.pdf)
 
 
 
@@ -594,6 +607,7 @@ Quale delle seguenti affermazioni è utile per stimare le distanze nell'Universo
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Star (object)|Star]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1Z5SXql5m7d1MwWjdz8DszE3SdCy7YcWI/view)
+**Risposta:** **a, b, d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2009-S.pdf)
 
 
 

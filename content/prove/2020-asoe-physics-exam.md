@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="ASOE 2020 — Quesito 1" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="ASOE 2020 — Quesito 1" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -56,7 +56,7 @@ l'accelerazione del corpo aumenta di $9.8\ \text{m/s}^2$ ogni secondo.
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="ASOE 2020 — Quesito 2" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/planet,object/satellite"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="ASOE 2020 — Quesito 2" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/planet,object/satellite,topic/newtonian-mechanics,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -101,7 +101,7 @@ Non c'è forza di reazione in questa situazione, poiché gli oggetti non sono in
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="ASOE 2020 — Quesito 3" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/resistor"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="ASOE 2020 — Quesito 3" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/resistor,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -140,29 +140,18 @@ origin.
 
 <div class="qlang-split" data-lang="it"></div>
 
-3.
-Tanh sta facendo un esperimento per misurare la resistenza di una resistenza misteriosa non identificata. Lei...
-conosce che la differenza potenziale tra una resistenza è data da $V = IR$ dove $I$ è la corrente
-la resistenza del resistore è $R$. Ha un'alimentazione variabile, un
-un voltometro (per misurare la differenza di potenziale) e un ammetro (per misurare la corrente). Il metodo migliore
-per il suo uso:
+3. Tanh sta conducendo un esperimento per misurare la resistenza di un resistore misterioso non contrassegnato. Sa che la differenza di potenziale ai capi di un resistore è data da $V = IR$, dove $I$ è la corrente che attraversa il resistore e $R$ è la resistenza del resistore. Dispone di un alimentatore variabile, di un voltmetro (per misurare la differenza di potenziale) e di un amperometro (per misurare la corrente). Il metodo migliore da utilizzare per lei è:
 
-A. Utilizzare una differenza di potenziale fissa (V) e misurare la corrente (I) attraverso la resistenza.
-Metti questa coppia di valori nell'equazione per calcolare R.
-B. Utilizzare due valori diversi di differenza potenziale (V) e misurare la corrente (I)
-attraverso la resistenza per ciascuna. Mettiamo queste due coppie di valori nell'equazione e
-media dei risultati.
-C. Utilizzare almeno tre valori diversi di differenza potenziale (V) e misurare il
-corrente (I) attraverso la resistenza per ciascuna. Metti queste coppie di valori nell'equazione
-e la media dei risultati.
-D. Utilizzare almeno tre valori diversi di differenza potenziale (V) e misurare il
-corrente (I) attraverso la resistenza per ciascuna. Tracciare un grafico di V vs I e trovare il valore di
-R dal gradiente di una linea che si adatta meglio ai dati.
+A. Utilizzare una differenza di potenziale fissa (V) e misurare la corrente (I) che attraversa il resistore.
+Inserisci questa coppia di valori nell'equazione per calcolare R.
+B. Utilizzare due valori diversi della differenza di potenziale (V) e misurare la corrente (I).
+attraverso il resistore per ciascuno. Inserisci queste due coppie di valori nell'equazione e calcola la media dei risultati.
+C. Utilizzare almeno tre valori diversi della differenza di potenziale (V) e misurare la
+corrente (I) che passa attraverso il resistore per ciascuno. Inserisci queste coppie di valori nell'equazione e calcola la media dei risultati.
+D. Utilizzare almeno tre valori diversi della differenza di potenziale (V) e misurare la
+Corrente (I) che passa attraverso il resistore per ciascuno. Traccia un grafico di V in funzione di I e determina il valore di R a partire dalla pendenza di una retta di miglior adattamento per i dati.
 E.
-Utilizzare almeno tre valori diversi di differenza potenziale (V) e misurare il
-corrente (I) attraverso la resistenza per ciascuna. Tracciare un grafico di V vs I e trovare il valore di
-R dal gradiente di una linea che si adatta meglio ai dati che passa anche attraverso il
-origine.
+Utilizza almeno tre valori diversi di differenza di potenziale (V) e misura la corrente (I) che attraversa il resistore per ciascuno di essi. Traccia un grafico di V in funzione di I e determina il valore di R a partire dalla pendenza di una retta di miglior adattamento per i dati, che passi anche per l'origine.
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
@@ -172,7 +161,7 @@ origine.
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="ASOE 2020 — Quesito 4" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="ASOE 2020 — Quesito 4" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -217,7 +206,7 @@ E.
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="ASOE 2020 — Quesito 5" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="ASOE 2020 — Quesito 5" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -249,15 +238,11 @@ $\text{kg}^{1/2}/\text{h}^{1/2}$
 
 <div class="qlang-split" data-lang="it"></div>
 
-5.
-La quantità di cioccolato che Kate consuma al giorno è data da
+5. La quantità di cioccolato che Kate consuma in un giorno è data da
 
 $$C = 0.05\ \text{kg} + \sum_i T_i A_i^2$$
 
-Se $i$ è il numero di persone fastidiose con cui Kate deve affrontare nel corso della giornata, $\sum_i$ significa che si aggiunge
-una copia di $T_i A_i^2$ per ciascuna persona. $T_i$ è la quantità di tempo misurata in ore che Kate trascorre
-con la persona fastidiosa e $A_i$ è il fattore di fastidio della persona fastidiosa. Cosa sono
-le unità del fattore di fastidio, $A$?
+Dove $i$ è il numero di persone fastidiose con cui Kate deve avere a che fare in un giorno, $\sum_i$ significa che si aggiunge una copia di $T_i A_i^2$ per ciascuna di queste persone. $T_i$ è la quantità di tempo, misurata in ore, che Kate trascorre con la i-esima persona fastidiosa, e $A_i$ è il “fattore di fastidio” della i-esima persona fastidiosa. Quali sono le unità di misura del fattore di fastidio, $A$?
 
 - **A.** kg
 - **B.** kg/s
@@ -274,7 +259,7 @@ $\text{kg}^{1/2}/\text{h}^{1/2}$
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="ASOE 2020 — Quesito 6" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="ASOE 2020 — Quesito 6" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -302,11 +287,7 @@ $2.55\ \text{m}^2 \pm 0.02\ \text{m}^2$
 
 <div class="qlang-split" data-lang="it"></div>
 
-6.
-Jason farà una camicia per sua madre per la festa della madre. Il modello richiede $2.5\ \text{m}^2$ di
-tessuto, quindi Jason chiede 1,7 metri di tessuto che è largo 1,5 metri. Quando torna a casa, le misure
-un pezzo di larghezza di 1,50 m ma lunghezza di 1,66 m. Il suo nastro di misura ha un'incertezza di 1 cm.
-Che roba ha Jason?
+6. Jason sta per confezionare una blusa per sua madre in occasione della Festa della Mamma. Il modello richiede $2.5\ \text{m}^2$ di tessuto, perciò Jason chiede 1,7 m di tessuto largo 1,5 m. Quando torna a casa, misura questo pezzo e scopre che è largo 1,50 m ma lungo solo 1,66 m. Il suo metro a nastro ha un'incertezza di 1 cm. Quanto tessuto ha Jason?
 
 - **A.** $2.49\ \text{m}^2 \pm 0.01\ \text{m}^2$
 - **B.** $2.49\ \text{m}^2 \pm 0.02\ \text{m}^2$
@@ -323,7 +304,7 @@ $2.55\ \text{m}^2 \pm 0.02\ \text{m}^2$
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="ASOE 2020 — Quesito 7" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/block,object/cart"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="ASOE 2020 — Quesito 7" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/block,object/cart,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -350,17 +331,14 @@ None – no force is required
 
 <div class="qlang-split" data-lang="it"></div>
 
-7.
-Trish sta spostando scatole di carta fotocopiata su un carrello. La parte superiore del carrello è piatta e una scatola siede
-su di esso come mostrato. Trish spinge il carrello, accelerandolo a sinistra, come mostrato. Che forza, se esistono, è
-- che fa accelerare la scatola? Ignora la resistenza dell'aria.
+7. Trish sta spostando, su un carrello, delle scatole di carta per fotocopie. La superficie superiore del carrello è piana e una scatola vi è appoggiata, come mostrato. Trish spinge il carrello, facendolo accelerare verso sinistra, come mostrato. Quale forza, se ce n'è una, sta facendo accelerare la scatola? Si trascuri la resistenza dell'aria.
 
 - **A.** Forza applicata
 - **B.** Forza di attrito
 - **C.** Forza gravitazionale
 - **D.** Forza normale
 E.
-Nessuna forza
+Nessuno – non è richiesta alcuna forza
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -370,7 +348,7 @@ Nessuna forza
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="ASOE 2020 — Quesito 8" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/block,object/cart"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="ASOE 2020 — Quesito 8" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/block,object/cart,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -407,7 +385,7 @@ che fa muovere la scatola a velocità costante? Ignora la resistenza dell'aria.
 A.
 Forza applicata
 B.
-Forza di attrito
+Forza di frizione
 C.
 Forza gravitazionale
 D.
@@ -423,7 +401,7 @@ Nessuna forza
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="ASOE 2020 — Quesito 9" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/ball"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="ASOE 2020 — Quesito 9" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/ball,topic/conservation-of-energy,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -451,8 +429,7 @@ C.
 
 <div class="qlang-split" data-lang="it"></div>
 
-9.
-Una palla viene tenuta a un certo'altezza sopra un pavimento. Viene quindi rilasciata e cade sul pavimento. Se si può trascurare la resistenza dell'aria, quale dei cinque grafici qui sotto (etichettati A. a E., sottostanti ciascun grafico) rappresenta correttamente l'energia potenziale gravitazionale $E_g$ della palla in funzione del tempo?
+9. Una palla viene tenuta a una certa altezza sopra il pavimento. Poi viene lasciata andare e cade sul pavimento. Se si può trascurare la resistenza dell'aria, quale dei cinque grafici sottostanti (contrassegnati con A.–E. sotto ciascun grafico) rappresenta correttamente l'energia potenziale gravitazionale $E_g$ della palla in funzione del tempo?
 
 A.
 
@@ -462,9 +439,15 @@ B.
 E.
 C.
 
+**Topic:** [[Conservation of Energy]], [[Newtonian Mechanics]]
+**Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Ball (object)|Ball]]
+**Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1TcKp3zaiJaFbHYFlHzaYZoUYtybs3e1M/view)
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="ASOE 2020 — Quesito 10" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica"></span>
+
+<span class="atom-split" id="q10" data-atom="q10" data-title="ASOE 2020 — Quesito 10" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -517,10 +500,8 @@ The acceleration due to gravity is $g = 9.80\ \text{m s}^{-2}$.
 
 <div class="qlang-split" data-lang="it"></div>
 
-10. Una macchina sta viaggiando a 120 km/h, quando il conducente vede un branco di mucche sulla strada e si schianta
-- I freni. Le prestazioni dei freni dell'auto sono tali che l'auto si ferma a distanza D
-- Metri. Supponendo che l'accelerazione dell'auto sotto frenata sia indipendente dalla velocità dell'auto,
-quale distanza richiederebbe l'auto per fermarsi se invece viaggiasse a 40 km/h?
+10. Un'auto viaggia a 120 km/h, quando l'autista vede una mandria di mucche sulla strada davanti a sé e preme a fondo il
+I freni. Le prestazioni dei freni dell'auto sono tali che l'auto si ferma in una distanza di D metri. Supponendo che l'accelerazione dell'auto in frenata sia indipendente dalla velocità dell'auto, quale distanza occorrerebbe all'auto per fermarsi se viaggiasse invece a 40 km/h?
 
 A.
 D/9 metri
@@ -533,27 +514,19 @@ D/3 metri
 E.
 D metri
 
-Sezione B: Quanto veloce puoi sparare quel stufato?
+Sezione B: Quanto velocemente riesci a sparare quel stufato?
 
-Bobbie ha costruito una macchina che siede su una panchina di cucina per servire automaticamente il cibo sui piatti. It
-spara il cibo lateralmente sulle piastre. Purtroppo era pieno di stufato troppo liquido .
-E ha sparato il guisotto sul pavimento, facendo un grande casino. Questo è mostrato nella foto qui sotto:
+Bobbie ha costruito una macchina che si colloca su un piano di lavoro della cucina per servire automaticamente il cibo nei piatti. La macchina espelle il cibo di lato sui piatti. Purtroppo era stata riempita con un certo stufato troppo liquido, e ha sparato lo stufato sul pavimento, creando un gran disordine. Ciò è mostrato nella foto qui sotto:
 
-Le seguenti equazioni si applicano al movimento con accelerazione costante:
+Le seguenti equazioni si applicano al moto con accelerazione costante:
 
-$$v = u + at$$
-$$s = ut + \tfrac{1}{2}at^2$$
-$$v^2 = u^2 + 2as$$
+$$v = u + at$$ $$s = ut + \tfrac{1}{2}at^2$$ $$v^2 = u^2 + 2as$$
 
-Le variabili delle equazioni di cui sopra sono:
+Le variabili nelle equazioni sopra riportate sono:
 
-$t$ il tempo di un periodo iniziale
-$v$ velocità dell'oggetto in tempo $t$
-$u$ velocità iniziale dell'oggetto
-$s$ il spostamento dall'ubicazione iniziale dell'oggetto
-$a$ l'accelerazione dell'oggetto
+$t$ il tempo trascorso a partire da un certo istante iniziale $v$ la velocità dell'oggetto all'istante $t$ $u$ la velocità iniziale dell'oggetto $s$ lo spostamento rispetto alla posizione iniziale dell'oggetto $a$ l'accelerazione dell'oggetto
 
-L'accelerazione dovuta alla gravità è $g = 9.80\ \text{m s}^{-2}$.
+L'accelerazione di gravità è $g = 9.80\ \text{m s}^{-2}$.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -563,7 +536,7 @@ L'accelerazione dovuta alla gravità è $g = 9.80\ \text{m s}^{-2}$.
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="ASOE 2020 — Quesito 11" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/projectile"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="ASOE 2020 — Quesito 11" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/projectile,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -608,35 +581,32 @@ Numerical value for maximum speed of the mess shot across the room $v_\text{max}
 
 <div class="qlang-split" data-lang="it"></div>
 
-11. Rispondete alle seguenti domande e ricordatevi di includere unità con ciascuna delle vostre numeriche
-risposte. Quando viene chiesto di stimare i valori, utilizzare le conoscenze generali e le informazioni contenute nel
-La domanda è di scegliere un valore ragionevole. Ci sono una serie di risposte accettabili.
+11. Si prega di rispondere alle seguenti domande e di ricordare di includere le unità di misura con ciascuno dei propri valori numerici.
+Risposte. Quando ti viene chiesto di stimare dei valori, usa le tue conoscenze generali e le informazioni presenti nella domanda per scegliere un valore ragionevole. Esiste un intervallo di risposte accettabili.
 
-- Stima l'altezza della panchina. $h =$
+Stima l'altezza della panca. $h =$
 
-Estimare l'intervallo di distanze orizzontali del disordine sul pavimento dal bordo della panchina.
+Stima l'intervallo delle distanze orizzontali del disordine sul pavimento dal bordo della panca.
 
 $d_1 =$
 
-to $d_2 =$
+a $d_2 =$
 
-Calcolare la distanza percorsa dal disordine dal punto da cui viene al pavimento.
+Stima la distanza percorsa dal disordine dal punto da cui proviene fino al pavimento.
 
-Distanza verticale $y =$
+distanza verticale $y =$
 
-gamma orizzontale di distanze $x_1 =$
+intervallo orizzontale di distanze $x_1 =$
 
-to $x_2 =$
+a $x_2 =$
 
-Indicare l'espressione del tempo per il disastro di cadere a terra in termini di variabili definite
-sopra (valori di cui è stato chiesto di stimare) e costanti fisiche: $t =$
+Dai un'espressione per il tempo che occorre affinché il disordine cada a terra in funzione delle variabili definite sopra (i cui valori ti è stato chiesto di stimare) e delle costanti fisiche: $t =$
 
-Calcolo numerico del tempo per la caduta del caos a terra, comprese le unità $t =$
+Stima numerica del tempo necessario affinché il pasticcio cada a terra, con le unità $t =$
 
-Espressione per la velocità massima del colpo di disastro attraverso la stanza in termini di variabili definite
-sopra (valori di cui è stato chiesto di stimare) e costanti fisiche: $v_\text{max} =$
+Espressione per la velocità massima con cui il disordine viene scagliato attraverso la stanza, in termini delle variabili definite sopra (i cui valori ti è stato chiesto di stimare) e delle costanti fisiche: $v_\text{max} =$
 
-Valore numerico per la velocità massima del colpo di calamità attraverso la stanza $v_\text{max} =$
+Valore numerico della velocità massima del colpo di mess attraverso la stanza $v_\text{max} =$
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -646,7 +616,7 @@ Valore numerico per la velocità massima del colpo di calamità attraverso la st
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="ASOE 2020 — Quesito 12" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/projectile"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="ASOE 2020 — Quesito 12" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/projectile,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -666,10 +636,8 @@ be most relevant.
 
 <div class="qlang-split" data-lang="it"></div>
 
-12. Il disordine sul terreno era diffuso su una serie di distanze dalla panchina. Discutete alcuni fattori
-che possono causare una diffusione nelle distanze percorse dal disastro, e utilizzare l'immagine per
-Le stime quantitative (che mostrano la tua logica) della gamma di variazioni dei fattori che considera
-essere più rilevanti.
+12. Il disordine a terra si estendeva su una serie di distanze dalla panchina. Discutete alcuni fattori.
+Ciò potrebbe determinare una dispersione nelle distanze percorse dal disordine, e si può utilizzare l'immagine per effettuare stime quantitative (mostrando la propria logica) dell'intervallo di variazione dei fattori che si ritengono più rilevanti.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
@@ -679,7 +647,7 @@ essere più rilevanti.
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="ASOE 2020 — Quesito 13" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/projectile"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="ASOE 2020 — Quesito 13" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/projectile,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -738,7 +706,7 @@ Sezione C: Guardare i laghi
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="ASOE 2020 — Quesito 14" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/mirror"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="ASOE 2020 — Quesito 14" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/mirror,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -771,7 +739,7 @@ si forma la luce di strada nel lago mostrato di seguito.
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="ASOE 2020 — Quesito 15" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/mirror"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="ASOE 2020 — Quesito 15" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/mirror,topic/geometric-optics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -806,7 +774,7 @@ Il risultato è un'immagine estesa della luce stradale.
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="ASOE 2020 — Quesito 16" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/mirror"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="ASOE 2020 — Quesito 16" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/mirror,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -837,7 +805,7 @@ in riflessione all'osservatore. Disegna le vie di luce per spiegare il tuo ragio
 
 
 
-<span class="atom-split" id="q17" data-atom="q17" data-title="ASOE 2020 — Quesito 17" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/mirror"></span>
+<span class="atom-split" id="q17" data-atom="q17" data-title="ASOE 2020 — Quesito 17" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/mirror,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -868,15 +836,11 @@ Section D: Viral variation
 
 17.
 
-L'immagine sopra mostra una serata tranquilla vicino a un lago. Un passeggero rilassato ha catturato l'immagine sopra
-- Stavo vicino al lago. La vista del lago e del cielo a destra mostra quello che ha visto il camminatore.
+L'immagine sopra mostra una serata tranquilla sulle rive di un lago. Un passeggiatore rilassato ha scattato l'immagine sopra stando vicino al lago. La vista del lago e del cielo a destra mostra ciò che il passeggiatore ha visto.
 
-Nella foto di cui sopra, la parte superiore del telaio è a circa 50 m dalla riva e il fondo del telaio
-A soli 3 metri dalla riva.
+Nell'immagine sopra, la parte superiore del telaio dista circa 50 m dalla riva, mentre la parte inferiore del telaio ne dista solo circa 3 m.
 
-Usando la tua comprensione delle parti precedenti, disegna un diagramma che mostra i raggi di luce che spiega
-come le bande ordinarie arancione/rosata possono apparire ad una certa distanza. Potresti scriverne un po '
-parole che sostengano la tua risposta. Disegna il diagramma di seguito.
+Avvalendoti della comprensione acquisita nelle parti precedenti, disegna uno schema che mostri i raggi di luce e spieghi come potrebbero apparire le bande regolari arancioni/rosa fino a una certa distanza. Puoi scrivere alcune parole a sostegno della tua risposta. Disegna lo schema qui sotto.
 
 Sezione D: Variazione virale
 
@@ -888,7 +852,7 @@ Sezione D: Variazione virale
 
 
 
-<span class="atom-split" id="q18" data-atom="q18" data-title="ASOE 2020 — Quesito 18" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/rope-string"></span>
+<span class="atom-split" id="q18" data-atom="q18" data-title="ASOE 2020 — Quesito 18" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/rope-string,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -939,63 +903,50 @@ Tension, which measures how tightly the string is pulled.
 **Topic:** [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Radioactive Decay Law (metodo)|Radioactive Decay Law]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Graph Linearization (competenza)|Graph Linearization]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.16](https://drive.google.com/file/d/1TcKp3zaiJaFbHYFlHzaYZoUYtybs3e1M/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-18. Il livello di infezione virale in un particolare fluido corporeo è chiamato carico virale e misurato in copie
-di virus per mililitro. Nei virus respiratori è comune misurare il carico virale nel liquido.
-- Al fondo del naso. In una tipica infezione virale di una persona che non ha immunità a un virus, il
-La carica virale inizia ad aumentare fino a quando il sistema immunitario risponde fortemente, poi raggiunge i picchi e diminuisce a
-un tasso proporzionale al numero di copie del virus rimanenti, poiché l'organismo si libera delle
-- l'infezione. I tassi di aumento e diminuzione e il tempo di risposta del sistema immunitario dipendono da
-sul tipo di virus.
+18. Il livello di infezione virale in un determinato fluido corporeo è chiamato carica virale e viene misurato in copie.
+del virus per millilitro. Nei virus respiratori, è comune misurare il carico virale nel fluido presente nella parte posteriore del naso. In una tipica infezione virale in una persona che non ha immunità nei confronti di un virus, il carico virale aumenta inizialmente finché il sistema immunitario non risponde in modo vigoroso, poi raggiunge il picco e diminuisce a una velocità proporzionale al numero di copie del virus rimanenti, mentre l'organismo si libera dell'infezione. Le velocità di aumento e di diminuzione, nonché il tempo necessario al sistema immunitario per rispondere, dipendono dal tipo di virus.
 
-In un particolare virus si scopre che il virus si copiò nel liquido nella parte posteriore del naso inizialmente
-si riproduce, quindi ogni copia diventa due copie, ogni 6 ore. Questa replicazione continua per due giorni
-dopo l' infezione senza alcun rallentamento dovuto alla risposta immunitaria. Il giorno 3, il carico virale raggiunge il picco di 1.
-milioni di copie/ml quando il sistema immunitario inizia a rispondere al virus. Il giorno 4, il carico virale ha
-La produzione di prodotti di base è stata ridotta leggermente a 900.000 copie/ml e continua a diminuire a un ritmo proporzionale alla produzione di prodotti di base.
-carico virale, raggiungendo 300.000 copie/ml al giorno 7.
+In un virus particolare si osserva che il virus replicato nel fluido situato nella parte posteriore del naso si replica inizialmente, cosicché ogni copia diventa due copie ogni 6 ore. Questa replicazione prosegue per due giorni dopo l'infezione senza alcun rallentamento dovuto alla risposta immunitaria. Il 3° giorno, il carico virale raggiunge il picco di 1 milione di copie/ml mentre il sistema immunitario inizia a rispondere al virus. Il 4° giorno, il carico virale è diminuito leggermente, arrivando a 900.000 copie/ml, e poi continua a diminuire a una velocità proporzionale al carico virale, raggiungendo 300.000 copie/ml il 7° giorno.
 
-Sineografia del carico virale nel tempo tra 1 e 14 giorni dopo l'infezione per questo particolare virus.
+Traccia uno schizzo della carica virale nel tempo, tra il 1° e il 14° giorno dopo l'infezione, per questo specifico virus.
 
-Sezione E: onde su una corda
+Sezione E: Onde su una corda
 
-In questa domanda si considera come indagare la velocità di impulsi d'onda su una corda con un fisso
-Finire.
+In questa domanda considererai come indagare la velocità degli impulsi d'onda su una corda con un'estremità fissa.
 
-Alcune definizioni di parole che possono aiutarti a rispondere a questa domanda sulle onde sono:
+Alcune definizioni di parole che potrebbero aiutarti a rispondere a questa domanda sulle onde sono:
 
-Amplitude: l'altezza massima di un'onda o di un'impulso.
+Ampiezza: l'altezza massima di un'onda o di un impulso.
 
-Frequenza: numero di picchi che superano un punto al secondo.
-Misurato in $\text{Hz} = \text{s}^{-1}$.
+Frequenza: il numero di picchi che attraversano un punto al secondo. Misurata in $\text{Hz} = \text{s}^{-1}$.
 
-Lunghezza d'onda: la distanza tra due picchi di un'onda.
+Lunghezza d'onda: la distanza tra due creste di un'onda.
 
-Per una particolare stringa con un fine fisso, sono da considerare quattro variabili:
+Per una particolare stringa con una fine fissa, ci sono quattro variabili da considerare:
 
-L'ampiezza, che rappresenta l'altezza massima del polso.
+L'ampiezza, che rappresenta l'altezza massima dell'impulso.
 
-La larghezza del polso, che rappresenta il tempo tra l'inizio e la fine del polso.
+La larghezza d'impulso, che rappresenta la durata del tempo compreso tra l'inizio e la fine dell'impulso.
 
-Damping, che rappresenta la quantità di energia perduta mentre il pulso si propaga, che riduce il suo
-amplitude overtime.
+L'ammortamento rappresenta la quantità di energia persa durante la propagazione dell'impulso, il quale nel tempo vede diminuire la propria ampiezza.
 
-Tensione, che misura quanto strettamente si tira la corda.
+La tensione, che misura quanto strettamente è tirata la corda.
 
 **Topic:** [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Radioactive Decay Law (metodo)|Radioactive Decay Law]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Graph Linearization (competenza)|Graph Linearization]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.16](https://drive.google.com/file/d/1TcKp3zaiJaFbHYFlHzaYZoUYtybs3e1M/view)
 
 
 
-<span class="atom-split" id="q19" data-atom="q19" data-title="ASOE 2020 — Quesito 19" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/rope-string"></span>
+<span class="atom-split" id="q19" data-atom="q19" data-title="ASOE 2020 — Quesito 19" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/rope-string,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1018,35 +969,33 @@ speed was the best you could do.
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Physical Modeling (metodo)|Physical Modeling]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.17](https://drive.google.com/file/d/1TcKp3zaiJaFbHYFlHzaYZoUYtybs3e1M/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-19. Come si può misurare la velocità di un impulso mantenendo le quattro variabili sopra costante.
+19. Come si potrebbe misurare la velocità di un impulso, mantenendo costanti le quattro variabili sopra indicate?
 
-Le misure che ti avrebbero fatto.
+Le tue misurazioni sarebbero state effettuate.
 
-Una descrizione di come utilizzare l'attrezzatura, come regole, timer e una linea di riferimento
-per effettuare le misure.
+Una descrizione di come utilizzeresti l'attrezzatura, come regole, timer e una linea di riferimento, per effettuare le misurazioni.
 
-Una spiegazione del motivo per cui si sceglie di utilizzare l'apparecchio in questo modo.
+Una spiegazione del motivo per cui si sceglierebbe di utilizzare l'attrezzatura in quel modo.
 
-Come calcolare la velocità del polso dalle tue misurazioni.
+Come calcoleresti la velocità dell'impulso a partire dalle tue misurazioni.
 
-Le risposte migliori includono spiegazioni su come si possa assicurare che il proprio valore per la
-La velocità era il meglio che potevi fare.
+Le risposte migliori includeranno spiegazioni su come ti saresti assicurato che il tuo valore per la velocità fosse il migliore che potessi ottenere.
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Physical Modeling (metodo)|Physical Modeling]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.17](https://drive.google.com/file/d/1TcKp3zaiJaFbHYFlHzaYZoUYtybs3e1M/view)
 
 
 
-<span class="atom-split" id="q20" data-atom="q20" data-title="ASOE 2020 — Quesito 20" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/rope-string"></span>
+<span class="atom-split" id="q20" data-atom="q20" data-title="ASOE 2020 — Quesito 20" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/rope-string,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1085,13 +1034,14 @@ END OF EXAM
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Physical Modeling (metodo)|Physical Modeling]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.18](https://drive.google.com/file/d/1TcKp3zaiJaFbHYFlHzaYZoUYtybs3e1M/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-20. Spiega come determinare come la velocità di propagazione di un'impulso dipenda da una delle tre variabili:
+20. Spiega come determinare in che modo la velocità di propagazione di un impulso dipende da uno dei tre
+variabili
 
 ampiezza
 
@@ -1099,18 +1049,24 @@ larghezza dell'impulso
 
 tensione
 
-e spiega perché è più difficile determinare con precisione come la velocità di propagazione di un'impulso dipenda dall’ammortamento.
+E spiega anche perché è più difficile determinare con precisione in che modo la velocità di propagazione di un impulso dipenda dall'attenuazione.
 
 Includi le seguenti informazioni nella tua risposta:
 
-Le misurazioni che effettueresti e in che modo queste potrebbero differire tra la variazione dell’ammortamento e di una delle altre variabili.
+Le misurazioni che effettueresti e il modo in cui potrebbero differire tra diversi livelli di smorzamento e uno delle altre variabili.
 
-Una descrizione di come useresti attrezzature, quali righe, cronometri e una linea di riferimento, per effettuare le misurazioni, se tale procedura differisca da quella del punto (a).
+Una descrizione di come utilizzeresti le attrezzature, come righelli, timer e una linea di riferimento, per effettuare le misurazioni, qualora ciò differisca dalla parte (a).
 
-Un’esplicazione del perché avresti scelto di effettuare le misurazioni come descritto.
+Una spiegazione del motivo per cui si sceglierebbe di effettuare le misurazioni come si è descritto.
 
-Come determineresti la relazione tra le variabili della velocità di propagazione delle onde.
+Come determineresti la relazione tra le variabili della velocità di propagazione dell'onda.
 
-Spiega perché è più difficile determinare con precisione la relazione tra l’ammortamento e la velocità di propagazione delle onde.
+Spiega perché è più difficile determinare con precisione la relazione tra smorzamento e velocità di propagazione dell'onda.
 
 FINE DELL'ESAME
+
+**Topic:** [[Oscillations & Waves]]
+**Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Physical Modeling (metodo)|Physical Modeling]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Rope-String (object)|Rope/String]]
+**Fonte:** [Testo (PDF) — p.18](https://drive.google.com/file/d/1TcKp3zaiJaFbHYFlHzaYZoUYtybs3e1M/view)

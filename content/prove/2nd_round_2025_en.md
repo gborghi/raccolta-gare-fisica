@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Svizzera 2025 — Quesito 1" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Svizzera 2025 — Quesito 1" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -58,7 +58,7 @@ F) CHF 30000 -
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Svizzera 2025 — Quesito 2" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/planet"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Svizzera 2025 — Quesito 2" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/planet,topic/newtonian-mechanics,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -99,7 +99,7 @@ Fogg e Passepartout hanno accettato la sfida di girare il globo. Hanno scelto di
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Svizzera 2025 — Quesito 3" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/spring"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Svizzera 2025 — Quesito 3" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/spring,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -150,7 +150,7 @@ Qual è la configurazione di cui sopra con la rigidità equivalente $k_{eq}$ pi�
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Svizzera 2025 — Quesito 4" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/spring"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Svizzera 2025 — Quesito 4" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/spring,topic/newtonian-mechanics,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -176,7 +176,7 @@ Globi has decided to fly to the moon. He would like to visit the extraterrestria
 
 **Domanda 1.4 (MC)**
 
-Globi ha deciso di volare sulla Luna. Vorrebbe far visita agli extraterrestri che si suppone vivano sulla Luna. Poiché naturalmente non vuole presentarsi a mani vuote, ha deciso di portare con sé una ruota di formaggio svizzero. Visto che vuole dividerla in modo equo, porta con sé anche una bilancia a molla. La bilancia è tarata sulla Terra, e la costante gravitazionale sulla Luna è circa sei volte inferiore a quella sulla Terra. Cosa scopre quando pesa la ruota di formaggio sulla Luna?
+Globi ha deciso di volare sulla luna. Vorrebbe visitare gli extraterrestri che dovrebbero vivere sulla luna. Poiché naturalmente non vuole venire senza nulla, ha deciso di portare con sé una ruota di formaggio svizzero. Visto che vuole dividerla in modo equo, porta con sé anche una bilancia a molla. La scala è calibrata sulla Terra e la costante gravitazionale sulla Luna è circa sei volte più piccola di quella terrestre. Cosa scopre quando pesa la ruota del formaggio sulla luna?
 
 - **A** Niente. Le scale mostrano lo stesso peso della terra.
 Le scale mostrano circa sei volte il peso terrestre.
@@ -191,7 +191,7 @@ Le scale mostrano circa un sesto del peso terrestre.
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Svizzera 2025 — Quesito 5" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Svizzera 2025 — Quesito 5" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -236,7 +236,7 @@ Sei in una spedizione su un sottomarino sulla luna di Saturno Titano che ha lagh
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Svizzera 2025 — Quesito 6" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Svizzera 2025 — Quesito 6" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,topic/conservation-of-momentum,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -277,7 +277,7 @@ Una noce di cocco con velocità costante esplode e si divide in 3 pezzi che vola
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Svizzera 2025 — Quesito 7" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/wheel"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="Svizzera 2025 — Quesito 7" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/wheel,topic/rotational-dynamics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -322,7 +322,7 @@ F) La moto cambia la velocità di traslazione orizzontale a causa della conserva
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="Svizzera 2025 — Quesito 8" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/mirror"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="Svizzera 2025 — Quesito 8" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/mirror,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -363,7 +363,7 @@ Come abbiamo imparato nel primo round, una persona di altezza $h$ ha bisogno sol
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="Svizzera 2025 — Quesito 9" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/lens"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="Svizzera 2025 — Quesito 9" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/lens,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -414,7 +414,7 @@ La figura mostra una lente convexa sottile. 1. La distanza dell'oggetto dalla le
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="Svizzera 2025 — Quesito 10" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/slit"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="Svizzera 2025 — Quesito 10" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/slit,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -455,7 +455,7 @@ Data una fessura unidimensionale di larghezza $l = 3\,\text{mm}$, qual è la sep
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="Svizzera 2025 — Quesito 11" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/heat-engine"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="Svizzera 2025 — Quesito 11" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/heat-engine,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -496,7 +496,7 @@ La domanda 1.11 (MC)
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="Svizzera 2025 — Quesito 12" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="Svizzera 2025 — Quesito 12" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,topic/fluid-mechanics,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -537,7 +537,7 @@ Alice usa un cubo di ghiaccio per raffreddare il suo bicchiere d'acqua. Appena d
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="Svizzera 2025 — Quesito 13" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/gas"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="Svizzera 2025 — Quesito 13" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/gas,topic/thermodynamics,topic/kinetic-theory"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -582,7 +582,7 @@ Le gomme svolgono un ruolo essenziale nella Formula 1. La pressione dei pneumati
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="Svizzera 2025 — Quesito 14" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/tank-container,object/gas"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="Svizzera 2025 — Quesito 14" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/tank-container,object/gas,topic/thermodynamics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -600,7 +600,7 @@ A lit candle stands in a basin filled with water up to half the height of the ca
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Gas (object)|Gas]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1RiVQtRXIYxZq_F0-0vbSjMOtpHd62pvz/view)
 
 
@@ -618,12 +618,12 @@ Una candela accesa si trova in un pozzo pieno di acqua fino alla metà dell'alte
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Gas (object)|Gas]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1RiVQtRXIYxZq_F0-0vbSjMOtpHd62pvz/view)
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="Svizzera 2025 — Quesito 15" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/resistor"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="Svizzera 2025 — Quesito 15" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/resistor,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -674,7 +674,7 @@ Guarda il circuito in Fig. 1. Tra quali resistenti scorre la corrente più picco
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="Svizzera 2025 — Quesito 16" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="Svizzera 2025 — Quesito 16" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,topic/electrostatics,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -715,7 +715,7 @@ In quale situazione è il rischio più elevato di essere colpito e ferito da ful
 
 
 
-<span class="atom-split" id="q17" data-atom="q17" data-title="Svizzera 2025 — Quesito 17" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/planet"></span>
+<span class="atom-split" id="q17" data-atom="q17" data-title="Svizzera 2025 — Quesito 17" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/planet,topic/gravitation,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -756,7 +756,7 @@ La velocità di fuga della Terra per una particella di massa $m = 1\,\text{kg}$ 
 
 
 
-<span class="atom-split" id="q18" data-atom="q18" data-title="Svizzera 2025 — Quesito 18" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/sphere,object/conducting-sphere"></span>
+<span class="atom-split" id="q18" data-atom="q18" data-title="Svizzera 2025 — Quesito 18" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/sphere,object/conducting-sphere,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -799,7 +799,7 @@ Considerate due sfere, ciascuna con la stessa carica totale $q$. Una sfera è un
 
 
 
-<span class="atom-split" id="q19" data-atom="q19" data-title="Svizzera 2025 — Quesito 19" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/tank-container"></span>
+<span class="atom-split" id="q19" data-atom="q19" data-title="Svizzera 2025 — Quesito 19" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/tank-container,topic/electromagnetic-induction,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -817,7 +817,7 @@ Chef Clara wants to heat her food as quickly as possible. She decides to use her
 **Topic:** [[Electromagnetic Induction]], [[Circuits]]
 **Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1RiVQtRXIYxZq_F0-0vbSjMOtpHd62pvz/view)
 
 
@@ -835,12 +835,12 @@ La chef Clara vuole riscaldare il suo cibo il prima possibile. Decide di usare l
 **Topic:** [[Electromagnetic Induction]], [[Circuits]]
 **Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1RiVQtRXIYxZq_F0-0vbSjMOtpHd62pvz/view)
 
 
 
-<span class="atom-split" id="q20" data-atom="q20" data-title="Svizzera 2025 — Quesito 20" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/tank-container"></span>
+<span class="atom-split" id="q20" data-atom="q20" data-title="Svizzera 2025 — Quesito 20" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/tank-container,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -858,7 +858,7 @@ It is known that it is possible to break a wine glass with the right sound. What
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1RiVQtRXIYxZq_F0-0vbSjMOtpHd62pvz/view)
 
 
@@ -876,12 +876,12 @@ It is known that it is possible to break a wine glass with the right sound. What
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1RiVQtRXIYxZq_F0-0vbSjMOtpHd62pvz/view)
 
 
 
-<span class="atom-split" id="q21" data-atom="q21" data-title="Svizzera 2025 — Quesito 21" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/rope-string"></span>
+<span class="atom-split" id="q21" data-atom="q21" data-title="Svizzera 2025 — Quesito 21" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/rope-string,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -904,7 +904,7 @@ The picture shows a stationary wave on a string between two walls at time $t = 0
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1RiVQtRXIYxZq_F0-0vbSjMOtpHd62pvz/view)
 
 
@@ -927,12 +927,12 @@ L'immagine mostra un'onda stazionaria su una corda tra due muri al tempo $t = 0\
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1RiVQtRXIYxZq_F0-0vbSjMOtpHd62pvz/view)
 
 
 
-<span class="atom-split" id="q22" data-atom="q22" data-title="Svizzera 2025 — Quesito 22" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/tank-container,object/rope-string,object/pulley"></span>
+<span class="atom-split" id="q22" data-atom="q22" data-title="Svizzera 2025 — Quesito 22" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/tank-container,object/rope-string,object/pulley,topic/fluid-mechanics,topic/newtonian-mechanics,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -986,66 +986,64 @@ iii. (1.5 pts) Calculate the average power needed during the acceleration phase.
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]], [[Thermodynamics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Differential Equations (metodo)|Differential Equations]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Rope/String (object)|Rope/String]], [[Pulley (object)|Pulley]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Rope-String (object)|Rope/String]], [[Pulley (object)|Pulley]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1RiVQtRXIYxZq_F0-0vbSjMOtpHd62pvz/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Problema lungo 2.1: Strépy-Thieu Boat Lift** (16 punti)
+**Problema lungo 2.1: Imbarcadero elevatore di Strépy-Thieu** (16 punti)
 
-L'elevatore navale Strépy-Thieu è un'infrastruttura navale per collegare due canali in Belgio. È costituito da due cassonne indipendenti, contropesi, che possono contenere ciascuna una grande barca di 1350 tonnellate. Nota: i valori numerici di questo problema sono stati adattati e non riflettono interamente la realtà.
+L'impianto di sollevamento delle barche di Strépy-Thieu è un'infrastruttura navale volta a collegare due canali in Belgio. È costituito da due cassoni indipendenti contrappesati, ciascuno dei quali può contenere una grande chiatta da 1350 tonnellate. Nota: i valori numerici in questo problema sono stati adattati e non riflettono interamente la realtà.
 
-**Parte A. Statici**
+**Parte A. Statica**
 
-Un caisson ha dimensioni interne di $112\,\text{m}\times12\,\text{m}$ e una profondità d'acqua di $4\,\text{m}$. È sospeso da 112 cavi di sospensione e da 32 cavi di controllo.
+Un cassone ha dimensioni interne di $112\,\text{m}\times12\,\text{m}$ e una profondità dell'acqua di $4\,\text{m}$. È sospeso da 112 cavi di sospensione e 32 cavi di controllo.
 
-i. (1 pt) Qual è la massa totale dell'acqua all'interno del caisson quando non c'è barca?
+i. (1 pto) Qual è la massa totale dell'acqua all'interno del cassone quando non c'è alcuna imbarcazione?
 
-ii. (1 pt) Sapendo che un caisson vuoto pesa 3000 t e che i contrappesi corrispondono esattamente alla massa totale del caisson completo, calcolare la tensione $T$ in ciascuno dei cavi (= forza trasportata da ciascuno dei cavi). Si può presumere che tutti i cavi abbiano la stessa tensione.
+ii. (1 pt) Sapendo che un cassone vuoto pesa 3000 t e che i contrappesi corrispondono esattamente alla massa totale del cassone pieno, calcola la tensione $T$ in ciascuno dei cavi (= la forza sostenuta da ciascun cavo). Puoi supporre che tutti i cavi siano soggetti alla stessa tensione.
 
-iii. (1,5 pts) L'ascensore è progettato per trasportare imbarcazioni fino a 1350 tonnellate. Calcola il volume di acqua che lascia il caisson quando una barca entra in esso. Spiegate il risultato. Supponiamo che il livello dell'acqua rimanga costante.
+iii. (1,5 punti) L'ascensore navale è progettato per trasportare imbarcazioni fino a 1350 t. Calcola il volume d'acqua che esce dal cassone quando un'imbarcazione di tale portata vi entra. Spiega il tuo risultato. Supponi che il livello dell'acqua rimanga costante.
 
-iv. (2 punti) Il caisson ha una porta su ciascuna estremità (stretta) che si estende su tutta la sezione trasversale dell'acqua. Calcola la forza con cui l'acqua spinge su ogni porta.
+iv. (2 punti) Il cassone ha una porta a ciascuna estremità (stretta), e ciascuna porta si estende per tutta la sezione trasversale dell'acqua. Calcola la forza con cui l'acqua spinge su ciascuna porta.
 
-**Parte B. Dinamica**
+**Parte B. Dinamiche**
 
-i. (1 pt) I cavi di controllo possono sopportare una tensione massima di 600 kN. Calcolare l'accelerazione massima possibile prima che i cavi si rompano.
+i. (1 pt) I cavi di controllo possono sopportare una tensione massima di 600 kN. Calcola l'accelerazione massima possibile prima che i cavi si rompano.
 
-ii. (1 pt) Descrivere la variazione $\delta F_N$ nella forza normale (del cavo sul cilindro) causata da un piccolo cambiamento $\delta\varphi$ dell'angolo spazzato dal cavo. Supponiamo che il cavo abbia una tensione $T_\text{Load}$ e utilizziamo le semplificazioni appropriate.
+ii. (1 pt) Descrivere la variazione $\delta F_N$ della forza normale (esercitata dal cavo sul cilindro) causata da una piccola variazione $\delta\varphi$ dell'angolo descritto dal cavo. Si assuma che sul cavo agisca una tensione $T_\text{Load}$ e si utilizzino semplificazioni appropriate.
 
-iii. (3 punti) Sulla base del risultato precedente, come dipende la variazione della tensione per angolo $\frac{dT_\text{Load}}{d\varphi}(\varphi)$ dalla tensione e dalla attrito? Indicare quale $T_\text{Load}(\varphi)$ deve essere quando $\varphi = 0$. Questa è ora un'equazione differenziale. Non devi risolverlo.
+iii. (3 punti) Utilizzando il risultato precedente, in che modo la variazione della tensione per piccolo angolo $\frac{dT_\text{Load}}{d\varphi}(\varphi)$ dipende dalla tensione e dall'attrito? Indica cosa deve essere $T_\text{Load}(\varphi)$ quando $\varphi = 0$. Ora si tratta di un'equazione differenziale. Non è necessario risolverla.
 
 $$T_\text{Load} = T_\text{Hold}\cdot e^{\mu\varphi} \quad (B.1)$$
 
-iv. (2 punti) Calcolare il numero minimo di giri necessari per ogni cavo di controllo per raggiungere l'accelerazione massima senza che il cavo scivoli. Il coefficiente di attrito dell'acciaio sullo acciaio è di 0,78.
+iv. (2 punti) Calcolare il numero minimo di avvolgimenti necessari per ciascun cavo di comando al fine di poter raggiungere l'accelerazione massima senza che il cavo slitti. Il coefficiente di attrito acciaio-acciaio è 0,78.
 
-**C. Parte C. Energia**
+**Parte C. Energetica**
 
-L'ascensore ha una velocità massima di $0.2\,\text{m}\cdot\text{s}^{-1}$ e un'altezza di $73.15\,\text{m}$. È alimentato da motori elettrici, che possono anche essere utilizzati come generatori per rallentare. L'efficienza di questi motori è minore quando utilizzati come generatori:
-$$\eta_\text{generator} = 0.7\,\eta_\text{motor} \quad (C.1)$$
-Puoi trascurare la dissipazione di energia a causa dell'attrito per questa parte.
+L'ascensore ha una velocità massima di $0.2\,\text{m}\cdot\text{s}^{-1}$ e un'altezza di $73.15\,\text{m}$. È azionato da motori elettrici, i quali possono essere utilizzati anche come generatori per rallentarlo. L'efficienza di questi motori è inferiore quando vengono usati come generatori: $$\eta_\text{generator} = 0.7\,\eta_\text{motor} \quad (C.1)$$ Per questa parte, puoi trascurare la dissipazione di energia dovuta all'attrito.
 
-i. (1 pt) Calcolare l'energia totale necessaria per una salita del caisson.
+i. (1 punto) Calcola l'energia totale effettivamente necessaria per una salita del cassone.
 
-ii. (1 pt) Che massa d'acqua potremmo portare a bollire con questa energia? L'acqua inizia a $18^\circ\text{C}$ e ha una capacità termico specifica di $c = 4.18\,\text{kJ}\cdot\text{K}^{-1}\cdot\text{kg}^{-1}$.
+ii. (1 pt) Quale massa d'acqua potremmo portare a ebollizione con questa energia? L'acqua parte da $18^\circ\text{C}$ e ha una capacità termica specifica di $c = 4.18\,\text{kJ}\cdot\text{K}^{-1}\cdot\text{kg}^{-1}$.
 
-iii. (1,5 punti) Calcolare la potenza media necessaria durante la fase di accelerazione. Si può supporre che il cambiamento di accelerazione sia istantaneo e che usiamo solo la metà dell'accelerazione massima per mantenere un margine di sicurezza.
+iii. (1,5 punti) Calcola la potenza media necessaria durante la fase di accelerazione. Puoi supporre che la variazione di accelerazione sia istantanea e che si utilizzi solo metà dell'accelerazione massima per mantenere un margine di sicurezza.
 
 <!--fig:start-->
 ![[_attachments/2nd_round_2025_en/2nd_round_2025_en_p12_f5.png]]
-*Vista schematica del caisson con contrapesi*
+*Vista schematica di una cassa di fondazione con contrappesi*
 <!--fig:end-->
 
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]], [[Thermodynamics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Differential Equations (metodo)|Differential Equations]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Rope/String (object)|Rope/String]], [[Pulley (object)|Pulley]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Rope-String (object)|Rope/String]], [[Pulley (object)|Pulley]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1RiVQtRXIYxZq_F0-0vbSjMOtpHd62pvz/view)
 
 
 
-<span class="atom-split" id="q23" data-atom="q23" data-title="Svizzera 2025 — Quesito 23" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/capacitor,object/mirror"></span>
+<span class="atom-split" id="q23" data-atom="q23" data-title="Svizzera 2025 — Quesito 23" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/capacitor,object/mirror,topic/wave-optics,topic/electrostatics,topic/electromagnetic-induction"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1106,51 +1104,45 @@ ii. (1 pt) What is the value of the fraction $\dfrac{V_1}{V_2}$?
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Problema lungo 2.2: cristalli liquidi** (16 punti)
+**Problema lungo 2.2: Cristalli liquidi** (16 punti)
 
-Alcune finestre degli aerei possono regolare la loro trasparenza utilizzando la tecnologia dei cristalli liquidi, che controlla la quantità di luce che passa attraverso. Questo viene effettuato regolaendo la polarizzazione della luce che attraversa. La polarizzazione indica la direzione di oscillazione del campo elettrico della luce (che è un'onda elettromagnetica). La polarizzazione è sempre perpendicolare alla direzione di propagazione. Se la luce con intensità $I$ passa attraverso un polarizzatore lineare, l'intensità luminosa trasmessa $I_t$ è generalmente data da
-$$I_t = I\cos^2(\alpha) \quad (1)$$
-dove $\alpha$ è l'angolo tra la direzione di polarizzazione della luce in entrata e l'asse di trasmissione del secondo polarizzatore.
+Alcune finestrature degli aerei possono regolare la propria trasparenza mediante la tecnologia dei cristalli liquidi, che controlla quanta luce passa. Ciò avviene regolando la polarizzazione della luce che passa. La polarizzazione indica la direzione di oscillazione del campo elettrico della luce (che è un'onda elettromagnetica). La polarizzazione è sempre perpendicolare alla direzione di propagazione. Se una luce di intensità $I$ passa attraverso un polarizzatore lineare, l'intensità $I_t$ della luce trasmessa è generalmente data da $$I_t = I\cos^2(\alpha) \quad (1)$$, dove $\alpha$ è l'angolo tra la direzione di polarizzazione della luce incidente e l'asse di trasmissione del secondo polarizzatore.
 
-**Parte A. Sketch del sistema**
+**Parte A. Schizzo del sistema**
 
-In primo luogo, la luce passa attraverso un polarizzatore lineare statico. Poi, la luce passa attraverso uno strato di cristallo liquido che cambia la polarizzazione della luce da un angolo $\Delta\varphi$. Nel suo stato di base (senza campo), il cristallo liquido ruota la polarizzazione con un angolo $\Delta\varphi_0$. Quando viene applicato un campo elettrico, l'angolo di rotazione diminuisce. Infine, la luce passa attraverso un secondo polarizzatore lineare posizionato a una distanza $d$ e allineato ad un angolo $\theta = 90^\circ$ rispetto al primo.
+Innanzitutto, la luce passa attraverso un polarizzatore lineare statico. Poi, la luce passa attraverso uno strato di cristalli liquidi che modifica la polarizzazione della luce di un angolo $\Delta\varphi$. Nel suo stato fondamentale (senza campo), il cristallo liquido ruota la polarizzazione di un angolo $\Delta\varphi_0$. Quando viene applicato un campo elettrico, l'angolo di rotazione diminuisce. Infine, la luce passa attraverso un secondo polarizzatore lineare collocato a una distanza $d$ e allineato con un angolo $\theta = 90^\circ$ rispetto al primo.
 
-i. (2 punti) Sniciare il sistema, etichettare la distanza tra i filtri e inserire un'etichetta per l'intensità in ogni fase.
+i. (2 punti) Disegna uno schizzo del sistema, etichetta la distanza tra i filtri e inserisci un'etichetta per l'intensità in ciascuna fase.
 
-ii. (1 p) Descrivi con le tue parole lo stato di polarizzazione della luce in arrivo.
+ii. (1 pt) Descrivi a parole tue lo stato di polarizzazione della luce in ingresso.
 
-iii. (1 p) Descrivi con le tue parole lo stato di polarizzazione della luce uscente.
+iii. (1 pt) Descrivi a parole tue lo stato di polarizzazione della luce in uscita.
 
 **Parte B. Comportamento del condensatore**
 
-Lo strato di cristallo liquido ha uno spessore di $d = 5\,\mu\text{m}$ e una tensione massima applicata di $V_\text{max} = 12\,\text{V}$. La relativa permissività del cristallo liquido è $\varepsilon_r = 10$.
+Lo strato di cristalli liquidi ha uno spessore di $d = 5\,\mu\text{m}$ e una tensione applicata massima di $V_\text{max} = 12\,\text{V}$. La permittività relativa dei cristalli liquidi è $\varepsilon_r = 10$.
 
-i. (2 punti) Calcolare la resistenza del campo elettrico $E_\text{max}$ tra i due polarizzatori attraverso lo strato di cristallo liquido quando viene applicata la tensione massima.
+i. (2 punti) Calcolare l'intensità del campo elettrico $E_\text{max}$ tra i due polarizzatori, attraverso lo strato di cristallo liquido, quando viene applicata la tensione massima.
 
-ii. (1 pt) Determinare la capacità $C$ di una superficie $0.125\,\text{m}^2$ dello strato di cristallo liquido.
+ii. (1 punto) Determina la capacità $C$ di un'area $0.125\,\text{m}^2$ dello strato di cristalli liquidi.
 
-**C. Parte C. Regolazione dell'intensità**
+**Parte C. Regolazione dell'intensità**
 
-L'angolo $\alpha$ è determinato da:
-$$\alpha = \theta - \Delta\varphi \quad (C.1)$$
-se la variazione di polarizzazione $\Delta\varphi$ dipende dalla tensione applicata:
-$$\Delta\varphi = \Delta\varphi_0\left(1 - \frac{V}{V_\text{max}}\right) \quad (C.2)$$
-in cui $V_\text{max} = 12\,\text{V}$ elimina completamente la rotazione di polarizzazione.
+L'angolo $\alpha$ è determinato da: $$\alpha = \theta - \Delta\varphi \quad (C.1)$$, dove la variazione di polarizzazione $\Delta\varphi$ dipende dalla tensione applicata: $$\Delta\varphi = \Delta\varphi_0\left(1 - \frac{V}{V_\text{max}}\right) \quad (C.2)$$, dove $V_\text{max} = 12\,\text{V}$ elimina completamente la rotazione di polarizzazione.
 
-i. (2 punti) Qual è l'intensità luminosa $I_{LC}$ dopo il primo polarizzatore lineare rispetto all'intensità della luce in entrata $I_0$?
+i. (2 punti) Qual è l'intensità luminosa $I_{LC}$ dopo il primo polarizzatore lineare rispetto all'intensità della luce in ingresso $I_0$?
 
-ii. (1 pt) Si desidera avere una finestra con massima trasparenza. Se siete liberi di scegliere il valore di $\Delta\varphi_0 \in (0, 2\pi)$, a quale valore lo imposterete?
+ii. (1 pt) Vuoi avere una finestra con la massima trasparenza. Se sei libero di scegliere il valore di $\Delta\varphi_0 \in (0, 2\pi)$, a quale valore lo imposterai?
 
-iii. (3 punti) Calcolare la tensione $V_1$ da applicare per ridurre l'intensità della luce trasmessa del 70% rispetto alla luce in entrata.
+iii. (3 punti) Calcola la tensione $V_1$ che deve essere applicata per ridurre l'intensità della luce trasmessa del 70% rispetto alla luce in ingresso.
 
-**Parte D. Screens di calcolatore**
+**Parte D. Schermate della calcolatrice**
 
-La stessa tecnologia viene utilizzata nei display di molte calcolatrici. L'unica differenza concettuale è che un specchio è posto su un lato dell'impianto. La luce attraversa il sistema due volte.
+La stessa tecnologia viene utilizzata nei display di molte calcolatrici. L'unica differenza concettuale è che su un lato dell'impianto viene collocato uno specchio. Di conseguenza, la luce attraversa il sistema due volte.
 
-i. (2 punti) In questo caso, quale tensione $V_2$ deve essere applicata per ridurre l'intensità del 70% rispetto alla luce in entrata?
+i. (2 punti) In questo caso, quale tensione $V_2$ va applicata per ridurre l'intensità del 70% rispetto alla luce in ingresso?
 
-ii. (1 pt) Qual è il valore della frazione $\dfrac{V_1}{V_2}$?
+ii. (1 pto) Qual è il valore della frazione $\dfrac{V_1}{V_2}$?
 
 **Topic:** [[Wave Optics]], [[Electrostatics]], [[Electromagnetic Induction]]
 **Metodi:** [[Superposition Principle (metodo)|Superposition Principle]], [[Electric Potential Method (metodo)|Electric Potential Method]], [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]]
@@ -1160,7 +1152,7 @@ ii. (1 pt) Qual è il valore della frazione $\dfrac{V_1}{V_2}$?
 
 
 
-<span class="atom-split" id="q24" data-atom="q24" data-title="Svizzera 2025 — Quesito 24" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/resistor,object/galvanometer,object/capacitor"></span>
+<span class="atom-split" id="q24" data-atom="q24" data-title="Svizzera 2025 — Quesito 24" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/resistor,object/galvanometer,object/capacitor,topic/circuits,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1229,58 +1221,51 @@ v. (0.5 pts) Now calculate the deflection angle for the following values:
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Problema lungo 2.3: Voltmeter** (16 punti)
+**Problema lungo 2.3: Voltmetro** (16 punti)
 
-Un voltmeter è un dispositivo che viene utilizzato per misurare le tensioni in un circuito elettrico.
+Un voltmetro è un dispositivo utilizzato per misurare le tensioni in un circuito elettrico.
 
-**Parte A. Tensioni calcolatrici**
+**Parte A. Calcolare le tensioni**
 
-Considerate il circuito di Fig. A.1 con tensione applicata $V_0 = 10\,\text{V}$ e resistori $R_1 = 10\,\text{M}\Omega$, $R_2 = 500\,\text{k}\Omega$, $R_3 = 750\,\text{k}\Omega$ (in cui $R_2$ e $R_3$ sono parallele tra loro e $R_1$ è in serie con tale combinazione).
+Si consideri il circuito in Fig. A.1 con tensione applicata $V_0 = 10\,\text{V}$ e resistori $R_1 = 10\,\text{M}\Omega$, $R_2 = 500\,\text{k}\Omega$, $R_3 = 750\,\text{k}\Omega$ (dove $R_2$ e $R_3$ sono in parallelo tra loro, e $R_1$ è in serie con tale combinazione).
 
-i. (2 punti) Calcolare le tensioni $U_1$, $U_2$ e $U_3$ sulle rispettive resistenze $R_1$, $R_2$ e $R_3$.
+i. (2 punti) Calcolare le tensioni $U_1$, $U_2$ e $U_3$ ai capi delle rispettive resistenze $R_1$, $R_2$ e $R_3$.
 
-ii. (1 pt) Ora consideriamo il circuito con solo $R_1$ e $R_2$ in serie (Fig. A.2) per due diversi sistemi di prova A e B:
-- $R_1^{(A)} = 10\,\text{k}\Omega$ e $R_2^{(A)} = 50\,\text{k}\Omega$
-- $R_1^{(B)} = 10\,\text{M}\Omega$ e $R_2^{(B)} = 50\,\text{M}\Omega$
+ii. (1 pt) Ora si consideri il circuito con solo $R_1$ e $R_2$ in serie (Fig. A.2) per due diverse configurazioni di prova A e B: - $R_1^{(A)} = 10\,\text{k}\Omega$ e $R_2^{(A)} = 50\,\text{k}\Omega$ - $R_1^{(B)} = 10\,\text{M}\Omega$ e $R_2^{(B)} = 50\,\text{M}\Omega$
 
-Calcolare la tensione $U_2$ attraverso la resistenza $R_2$ per entrambe le disposizioni A e B.
+Calcola la tensione $U_2$ ai capi della resistenza $R_2$ per entrambe le configurazioni A e B.
 
-iii. (1,5 pts) Cosa è notevole della tensione calcolata $U_2$ in entrambe le modalità di prova A e B? Spiega matematicamente perché è così.
+iii. (1,5 punti) Che cosa si nota riguardo alla tensione calcolata $U_2$ in entrambe le configurazioni di prova A e B? Spiega matematicamente perché ciò accade.
 
-**Parte B. Resistenza interna di un voltmeter**
+**Parte B. Resistenza interna di un voltmetro**
 
-i. (2 punti) Disegnare un disegno di come collegare un voltmeter al circuito in Figura. A.2 per misurare la tensione su $R_2$. Datemi le ragioni per la vostra scelta.
+i. (2 punti) Disegna uno schizzo che mostri come collegare un voltmetro al circuito della Fig. A.2 per misurare la tensione ai capi di $R_2$. Motiva la tua scelta.
 
-ii. (3 punti) In un esperimento, sono state ricreate entrambe le disposizioni di prova e la tensione attraverso $R_2$ è stata misurata con lo stesso voltmeter, ottenendo:
+ii. (3 punti) In un esperimento, sono state ricreate entrambe le configurazioni di prova e la tensione ai capi di $R_2$ è stata misurata con lo stesso voltmetro, ottenendo:
 - A) $\tilde{U}_2^A = 8.33\,\text{V}$
 - B) $\tilde{U}_2^B = 7.14\,\text{V}$
 
-Calcolare la resistenza interna $R_i$ del voltometro.
+Calcolare la resistenza interna $R_i$ del voltmetro.
 
-iii. (1 pt) Che cosa dovrebbe applicarsi alla resistenza interna $R_i$ rispetto alla resistenza che si desidera misurare per misure precise?
+iii. (1 pt) Rispetto alla resistenza che si vuole misurare, quale valore dovrebbe avere la resistenza interna $R_i$ per effettuare misurazioni precise?
 
-**C. Parte C. L'elettroscopio**
+**Parte C. Elettroscopio**
 
-Un voltometro analogo può essere rappresentato con un elettroscopo come mostrato nella figura. C.1. L'elettroscopo è costituito da due piastre con cariche $Q$ e $-Q$ di superficie $A$ e da un puntatore conduttore collegato a una piastra che può ruotare liberamente. Il puntatore ha una piccola carica positiva $q$ e massa $m$, entrambe concentrate alla sua punta. Il campo elettrico $E$ tra le piastre è omogeneo.
+Un voltmetro analogico può essere rappresentato utilizzando un elettroscopio, come mostrato nella Fig. C.1. L'elettroscopio è costituito da due piastre con cariche $Q$ e $-Q$, di area $A$, e da un indice conduttore fissato a una delle piastre, il quale può ruotare liberamente. L'indice presenta una piccola carica positiva $q$ e una massa $m$, entrambe concentrate all'estremità dell'indice. Il campo elettrico $E$ tra le piastre è omogeneo.
 
-i. (0.5 punti) Spiega perché il puntatore si muove.
+i. (0,5 punti) Spiega perché il puntatore si muove.
 
-ii. (1 p) Quale condizione deve essere soddisfatta se il puntatore non si muove più in direzione tangenziale? Descrivi con l'aiuto di uno schizzo.
+ii. (1 pt) Quale condizione deve essere soddisfatta se il puntatore non si muove più in direzione tangenziale? Descrivila facendo ricorso a uno schizzo.
 
-iii. (2 punti) Dal punto di equilibrio della direzione tangenziale, calcolare l'angolo di deviazione $\alpha$ come funzione delle forze presenti.
+iii. (2 punti) A partire dalla condizione di equilibrio per la direzione tangenziale, calcolare l'angolo di deflessione $\alpha$ in funzione delle forze presenti.
 
-iv. (1,5 punti) Calcolare la forza elettrica della punta come funzione delle cariche $Q$ sulla targa, della carica $q$ sulla punta e della superficie della targa $A$.
+iv. (1,5 punti) Calcolare la forza elettrica agente sulla punta in funzione delle cariche $Q$ sulla piastra, della carica $q$ sulla punta e dell'area della piastra $A$.
 
-v. (0,5 punti) Calcola ora l'angolo di deflessione per i seguenti valori:
-- $m = 200\,\text{g}$
-- $q = 0.001\,\mu\text{C}$
-- $Q = 30\,\mu\text{C}$
-- $A = 1.5\,\text{dm}^2$
-- $\varepsilon = \varepsilon_0$
+v. (0,5 punti) Ora calcola l'angolo di deviazione per i seguenti valori: - $m = 200\,\text{g}$ - $q = 0.001\,\mu\text{C}$ - $Q = 30\,\mu\text{C}$ - $A = 1.5\,\text{dm}^2$ - $\varepsilon = \varepsilon_0$
 
 <!--fig:start-->
 ![[_attachments/2nd_round_2025_en/2nd_round_2025_en_p15_f6.png]]
-*Elettroscopio con piastre e puntatori carichi *
+*Elettroscopio con piastre cariche e indice*
 <!--fig:end-->
 
 **Topic:** [[Circuits]], [[Electrostatics]]

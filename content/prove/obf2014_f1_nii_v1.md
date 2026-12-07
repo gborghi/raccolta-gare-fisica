@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2014 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2014 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -50,7 +50,7 @@ P1
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2014 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/gear,object/disk,object/gas"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2014 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/gear,object/disk,object/gas,topic/rotational-dynamics,topic/thermodynamics,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -237,87 +237,85 @@ Ar $n_\text{ar} = 1$
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following text relates to questions 16 to 21.
+The following text refers to questions 16 to 21.
 
-A wind turbine, or wind generator, is capable of converting the kinetic energy of the displacement of air mass (wind) into electrical energy. Although it is a fairly old concept, this type of equipment has become quite popular in the modern world for generating electricity from a renewable energy source. Theoretical calculations show that the power produced by the wind blowing at $v$ and perpendicular to an area region $A$ is given by $P = A\rho v^3/2$. Not all the energy supplied by air movement can be converted to electricity by the wind turbine. The ratio between the energy supplied and the energy produced is called efficiency. For the questions referred to in this text, consider that the density of the air is $1{,}2\ \text{kg/m}^3$, the efficiency of the turbine is 60% and the length of each propeller is 50 m.
+A wind turbine, or aerogenerator, is capable of converting the kinetic energy of the movement of a mass of air (wind) into electrical energy. Although it is a fairly old concept, this type of equipment has become quite popular in the modern world because it generates electricity from a renewable energy source. Theoretical calculations show that the power produced by wind blowing at a speed of $v$ and perpendicularly to an area of $A$ is given by $P = A\rho v^3/2$. Not all of the energy supplied by the movement of the air can be converted into electrical energy by the aerogenerator. The ratio between the energy supplied and the energy produced is called efficiency. For the questions to which this text refers, assume that the density of air is $1{,}2\ \text{kg/m}^3$, the turbine efficiency is 60%, and the length of each propeller blade is 50 m.
 
-16. The figure next to it shows the anemometer, installed in a wind turbine, used to measure wind speed. If the anemometer is $R = 60\ \text{cm}$ and it makes 250 revolutions in a minute, what is the wind speed?
+16. The figure alongside shows the anemometer, installed on a wind turbine, used to measure wind speed. If the anemometer has $R = 60\ \text{cm}$ and makes 250 revolutions in one minute, what is the wind speed?
 - **A.** 5,0 m/s
 - **B.** 8,0 m/s
 - **C.** 10 m/s
 - **D.** 12 m/s
 - **E.** 15 m/s
 
-17. The electrical generator of a wind turbine must operate at high speeds. Thus, many wind turbines have a gear system installed on their body to multiply the speed of the rotor axis. That system is positioned in the gearbox. The figure shows a simple transmission system. To double the speed of the generator shaft we must:
-- **A** connect the rotor axis at A and the generator axis at B with radius A twice the radius B.
-- **B** connect the rotor axis in B and the generator axis in A with radius A twice the radius of B.
-- **C** connect the rotor axis at A and the generator axis at B with the radius of B four times the radius of A.
-- **D** connect the rotor axis at B and the generator axis at A with the radius of B four times the radius of A.
-- **E.** necessarily use three gears
+17. The electrical generator of a wind turbine must operate at high speeds. Therefore, many wind turbines have a gear system installed in their nacelle to multiply the speed of the rotor shaft. This system is located in the gearbox. The figure shows a simple transmission system. To double the speed of the generator shaft, we must:
+- **A.** Connect the rotor shaft at A and the generator shaft at B, with the radius at A being twice the radius at B.
+- **B.** Connect the rotor shaft at B and the generator shaft at A, with the radius at A being twice the radius at B.
+- **C.** Connect the rotor shaft at A and the generator shaft at B, with the radius at B being four times the radius at A.
+- **D.** connect the rotor shaft at B and the generator shaft at A, with the radius at B being four times the radius at A.
+- **E.** Must use three gears
 
-18. Suppose gear A has a constant angular acceleration of $4\ \text{rad/s}^2$ and is triple the radius of gear B. If the gear B is initially rotating at 20 rad/s, determine the angular speed of the gear B after 2 s.
-- **A** 44,0 rad/s
-- **B** 48,3 rad/s
-- **C** 32,0 rad/s
-- **D** 24,0 rad/s
-- **E** 5,7 rad/s
+18. Suppose gear A has a constant angular acceleration of $4\ \text{rad/s}^2$ and three times the radius of gear B. If gear B is initially rotating at 20 rad/s, determine the angular velocity of gear B after 2 s.
+- **A.** 44.0 rad/s
+- **B.** 48.3 rad/s
+- **C.** 32.0 rad/s
+- **D.** 24.0 rad/s
+- **E.** 5.7 rad/s
 
-19. Assuming the wind turbine in the text is capable of producing 6000 J of electrical energy, what is the kinetic energy of the air particles entering the frontal region of the propeller?
+19. Assuming that the wind turbine described in the text is capable of producing 6000 J of electrical energy, what is the kinetic energy of the air particles entering the region in front of the blades?
 - **A.** 60 kJ
 - **B.** 50 kJ
 - **C.** 30 kJ
 - **D.** 20 kJ
 - **E.** 10 kJ
 
-20. During a wind guster the propellers of a wind turbine are accelerated at an angular acceleration of $0{,}45\ \text{rad/s}^2$. What is the speed of a point on the end of the propeller after it completes 2 turns if the initial angular speed is 5 rad/s?
+20. During a gust of wind, the blades of a wind turbine are accelerated with an angular acceleration of $0{,}45\ \text{rad/s}^2$. What is the speed of a point at the tip of the blade after the blade has completed 2 revolutions, if the initial angular velocity is 5 rad/s?
 - **A.** 200 m/s
 - **B.** 350 m/s
 - **C.** 300 m/s
 - **D.** 250 m/s
 - **E.** 200 m/s
 
-21. A constant complaint from residents near wind farms has been the level of low frequency noise caused by turbines mainly in areas where other types of noise are absent. A wind turbine manufacturer shall ensure that at a distance of 300 m one of its large turbines generates less than 50 dB, comparing this noise level with the noise produced by an air conditioner or refrigerator. What is the noise level when a second turbine like this is installed? Suppose the dwellings are approximately equal to the two turbines.
+21. A constant complaint from residents living near wind farms has been the level of low-frequency noise produced by the turbines, especially in areas where other types of noise are absent. A wind turbine manufacturer guarantees that, at a distance of 300 m, one of its large turbines produces less than 50 dB, comparing this noise level to the noise produced by an air conditioner or a refrigerator. What will the noise level be when a second such turbine is installed? Assume that the residences are approximately equidistant from the two turbines.
 - **A.** 100 dB
 - **B.** 87 dB
 - **C.** 65 dB
 - **D.** 56 dB
 - **E.** 53 dB
 
-The following text relates to questions 22 and 23.
+The following text refers to questions 22 and 23.
 
-Some renewable energy sources such as wind and solar have very large energy potential, but because they are subject to uncontrollable factors the energy supply may not be stable and subject to variability. As important as increasing the efficiency of energy conversion machines are the storage systems of that energy. Since the wind does not blow continuously and the sun does not shine every day in the same way, some mechanisms must be developed to store energy and supply this variability. One way to store mechanical energy, which can be converted into electrical energy, is through flywheels. Basically a flywheel consists of a rotor that spins at high speed. A modern flywheel uses carbon fiber materials and the rotors rotate in vacuum around an axis that is supported by magnetic levitation to avoid losses through friction. If the power generation is high, you can use some of that energy to turn the rotor. As energy is needed to supply certain variations in the generation, the rotational kinetic energy of the rotor can be converted into electrical energy.
+Some renewable energy sources, such as wind and solar, have very great energy potential; however, because they are subject to uncontrollable factors, the energy supply may not be stable and may be subject to variability. As important as increasing the efficiency of energy conversion machines are the systems for storing such energies. Since the wind does not blow continuously and the sun does not shine in the same way every day, some mechanisms must be developed to store energy and compensate for this variability. One way to store mechanical energy, which can be converted into electrical energy, is through flywheels. Basically, a flywheel consists of a rotor that spins at high speed. A modern flywheel uses carbon-fiber materials, and the rotors spin in a vacuum around an axis that is supported by magnetic levitation to avoid losses due to friction. If energy generation is high, some of this energy can be used to make the rotor spin. When energy is needed to compensate for certain variations in generation, the rotational kinetic energy of the rotor can be converted into electrical energy.
 
-22. A flywheel rotates on a bearing which exerts a constant resistance torque of 12 Nm. An external torque of 36 Nm operates on the flywheel for 15 seconds, increasing the angular speed from zero to 60 rad/s. Calculate how long it takes the flywheel to reach rest.
+22. A flywheel rotates in a bearing that exerts a constant resistive torque of 12 Nm. An external torque of 36 Nm acts on the flywheel for 15 s, causing its angular velocity to increase from zero to 60 rad/s. Calculate how long it takes for the flywheel to come to rest.
 - **A.** 35 s
 - **B.** 45 s
 - **C.** 60 s
 - **D.** 90 s
 - **E.** 105 s
 
-23. A flywheel can be used to prevent the waste of kinetic energy when a vehicle brakes. Some experts suggest that about 50% of the initial kinetic energy of a 2,500-kg vehicle could be stored when it slows down its speed by 12 m/s until rest. Assuming that this flywheel is a disc with a radius of 0.60 m, a thickness of 0.10 m and made of steel, with a density of $7{,}4\times10^3\ \text{kg/m}^3$, what angular velocity in rad/s should it have to reach the data suggested by the expert? Date: the moment of inertia of a disk of radius $R$ and mass $m$ is $mR^2/2$.
+23. A flywheel can be used to prevent the waste of kinetic energy when a vehicle brakes. Some experts suggest that about 50% of the initial kinetic energy of a 2500 kg vehicle could be stored as the vehicle slows from 12 m/s to rest. Assuming this flywheel is a disk with a radius of 0.60 m, a thickness of 0.10 m, and made of steel with a density of $7{,}4\times10^3\ \text{kg/m}^3$, what angular velocity in rad/s should it have to achieve the values suggested by the expert? Given: the moment of inertia of a disk with radius $R$ and mass $m$ is $mR^2/2$.
 - **A.** 5
 - **B.** 10
 - **C.** 15
 - **D.** 20
 - **E.** 25
 
-24. Another way to store energy is to use the extra energy produced to pump high-pressure gas into a large tank. When stored energy is needed, it is enough to release compressed gas and produce electricity through turbines. Some countries are using empty geological structures like abandoned mines or large caves for storage. How much energy can be stored in a chamber of $500000\ \text{m}^3$ volume if air is compressed from $1\times10^5\ \text{Pa}$ to $50\times10^5\ \text{Pa}$ at constant temperature? Consider air as the ideal gas.
+24. Another way to store energy is to use surplus generated energy to pump gas at high pressure into a large tank. When the stored energy is needed, simply release the compressed gas and generate electricity using turbines. Some countries are using empty geological structures such as abandoned mines or large caverns for storage. What quantity of energy can be stored in a chamber of volume $500000\ \text{m}^3$ if air is compressed from $1\times10^5\ \text{Pa}$ to $50\times10^5\ \text{Pa}$ at constant temperature? Treat air as an ideal gas.
 - **A.** $2{,}5\times10^4 \ln(50)$ GJ
 - **B.** $2{,}5\times10^2 \ln(50)$ MJ
 - **C.** $2{,}5\times10^7 \ln(50)$ kJ
 - **D.** $2{,}5\times10^5 \ln(50)$ GJ
 - **E.** $2{,}5\times10^5 \ln(50)$ MJ
 
-25. Semiconductor materials such as silicon are used in the manufacture of photovoltaic cells. To minimize the reflection of sunlight, cells are usually covered with a transparent film. The figure shows the profile of one of these cells and the respective refractive indices of the materials used. For a wavelength of 600 nm, what is the smallest thickness of the film that will produce the least reflection?
+25. Semiconductor materials, such as silicon, are used in the manufacture of photovoltaic cells. To minimize the reflection of sunlight, the cells are usually covered with a transparent film. The figure shows the profile of one of these cells and the respective refractive indices of the materials used. For a wavelength of 600 nm, what is the smallest thickness of the film that will produce the lowest reflection?
 - **A.** 800 nm
 - **B.** 400 nm
 - **C.** 300 nm
 - **D.** 100 nm
 - **E.** 50 nm
 
-Filme $n_F = 1{,}50$
-Si $n_\text{Si} = 3{,}50$
-Ar $n_\text{ar} = 1$
+Films $n_F = 1{,}50$ Si $n_\text{Si} = 3{,}50$ Ar $n_\text{ar} = 1$
 
 **Topic:** [[Rotational Dynamics]], [[Thermodynamics]], [[Wave Optics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]]

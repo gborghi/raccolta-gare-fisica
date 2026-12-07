@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Brasile 2016 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Elettromagnetismo,object/battery"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Brasile 2016 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Elettromagnetismo,object/battery,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -50,7 +50,7 @@ tags:
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Brasile 2016 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Elettromagnetismo,object/resistor"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Brasile 2016 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Elettromagnetismo,object/resistor,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -96,7 +96,7 @@ The multi-meter. (two points)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Brasile 2016 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Elettromagnetismo,object/resistor,object/battery"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Brasile 2016 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Elettromagnetismo,object/resistor,object/battery,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -136,7 +136,7 @@ designating as Rvar1 the nearest to the battery and Rvar2 the farthest. (two poi
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Brasile 2016 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Elettromagnetismo,object/resistor,object/battery"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Brasile 2016 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Elettromagnetismo,object/resistor,object/battery,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -182,7 +182,7 @@ In a figure. (four points)
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Brasile 2016 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Elettromagnetismo,object/resistor,object/battery,object/wire"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Brasile 2016 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Elettromagnetismo,object/resistor,object/battery,object/wire,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -209,17 +209,10 @@ P-1 e P-3. Todos os circuitos doravante devem ser iniciados a partir do ponto P-
 
 <div class="qlang-split" data-lang="it"></div>
 
-5. Determinare il valore di tensione e corrente nel resistore con un multimetro. 5 punti)
-Dopo le misure, inserire il multimetro nella posizione di "OFF" e togliere la resistenza
-Fissa e/o filo conduttore del circuito, conservato nel sacchetto di plastica.
+5. Determinare il valore della tensione e della corrente nel resistore con un multimetro. (5 punti)
+Dopo le misurazioni, metti il multimetro in posizione “OFF”, cioè spento, e rimuovi il resistore fisso e/o il filo conduttore dal circuito, riponendoli nel sacchetto di plastica.
 
-SEGLIO 2: (25 punti)
-In tutti i circuiti che utilizzano una fonte di tensione in genere viene posto un resistore in
-serie con fonte denominata resistore protettivo Rp, per la protezione della fonte e del circuito. No
-In caso di batterie un circuito corto senza l'utilizzo di Rp può scaricare le batterie in alcuni
-Minuti.
-Nel nostro caso, useremo uno dei resistori fissi come Rp mettendolo tra i punti
-P-1 e P-3. Tutti i circuiti successivi devono essere avviati dal punto P-3.
+FASE 2: (25 punti) In tutti i circuiti che utilizzano in generale una sorgente di tensione, viene inserita in serie alla sorgente una resistenza denominata resistenza di protezione Rp, per proteggere la sorgente e il circuito. Nel caso delle pile, un cortocircuito senza l'uso di Rp può scaricare le pile in pochi minuti. Nel nostro caso, utilizzeremo una delle resistenze fisse come Rp, collocandola tra i punti P-1 e P-3. D'ora in poi, tutti i circuiti devono essere avviati a partire dal punto P-3.
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -229,17 +222,10 @@ P-1 e P-3. Tutti i circuiti successivi devono essere avviati dal punto P-3.
 
 <div class="qlang-split" data-lang="en"></div>
 
-5. Determine the voltage and current value in the resistor with a multimeter. (five points)
-After measuring, place the multimeter in the off position and remove the resistor.
-the circuit board's fixed and/or conductive wire, stored in the plastic bag.
+5. Determine the voltage and current across the resistor using a multimeter. (5 points)
+After taking the measurements, set the multimeter to the “OFF” position to turn it off, and remove the fixed resistor and/or the conducting wire from the circuit, storing them in the plastic bag.
 
-The following points shall be added:
-In all circuits using a voltage source, a resistor is usually placed in the
-series with source, called Rp protection resistor, for protection of source and circuit. No
-In the case of batteries a short circuit without the use of Rp can discharge the batteries in some
-- I'll be right back.
-In our case, we're going to use one of the fixed resistors like Rp by placing it between the points
-P-1 e P-3. All circuits from now on shall be started from point P-3.
+STAGE 2: (25 points) In all circuits that use a voltage source in general, a resistor is placed in series with the source; this resistor, called the protection resistor Rp, serves to protect the source and the circuit. In the case of batteries, a short circuit without using Rp can discharge the batteries in a few minutes. In our case, we will use one of the fixed resistors as Rp, placing it between points P-1 and P-3. From now on, all circuits must be started from point P-3.
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -249,7 +235,7 @@ P-1 e P-3. All circuits from now on shall be started from point P-3.
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Brasile 2016 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Elettromagnetismo,object/resistor,object/battery"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Brasile 2016 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Elettromagnetismo,object/resistor,object/battery,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -271,12 +257,8 @@ potencial (ddp) de 2,50 V como saídas A e B. (15 pontos)
 
 <div class="qlang-split" data-lang="it"></div>
 
-6. La teoria di Thevenin dice che dati una fonte con tensione di uscita Vo e un insieme
-di resistenti, possiamo sempre sistemare in qualche modo questi resistenti, in modo che
-ottenere una nuova fonte di tensione più bassa con una resistenza equivalente. Descrivi un
-circuito, mantenendo la resistenza Rp, e aggiungendo un altro resistore
-nuova fonte a tensione di uscita di 2,50 V. Definiremo le uscite della differenza di
-potenza (ddp) di 2,50 V come uscite A e B. 15 punti)
+6. La teoria di Thevenin afferma che, dato un generatore con tensione di uscita Vo e un insieme
+Per quanto riguarda i resistori, possiamo sempre sistemare in qualche modo questi resistori, in modo da ottenere una nuova sorgente di tensione più bassa con un resistore equivalente. Descriva un circuito, mantenendo il resistore Rp e aggiungendo un altro resistore o altri resistori per ottenere una nuova sorgente con una tensione di uscita di 2,50 V. Definiamo le uscite della differenza di potenziale (ddp) di 2,50 V come uscite A e B. (15 punti)
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
@@ -286,12 +268,8 @@ potenza (ddp) di 2,50 V come uscite A e B. 15 punti)
 
 <div class="qlang-split" data-lang="en"></div>
 
-6. Thevenin's theory says that given a source with output voltage Vo and a set
-We can always sort of sort of put these resistors together, so that
-obtain a new lower voltage source with equivalent resistance. Describe one
-circuit, keeping the resistor Rp, and adding another resistor s) to obtain a
-new source with an output voltage of 2,50 V. Let's define the outputs of the difference of
-DDP of 2,50 V as outputs A and B. (Fifteen points)
+6. Thevenin's theorem states that given a source with output voltage Vo and a set
+For resistors, we can always arrange these resistors in some way so as to obtain a new, lower-voltage source with an equivalent resistor. Describe a circuit that retains resistor Rp and adds one or more other resistors to obtain a new source with an output voltage of 2.50 V. Let us define the 2.50 V potential difference outputs as outputs A and B. (15 points)
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
@@ -301,7 +279,7 @@ DDP of 2,50 V as outputs A and B. (Fifteen points)
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Brasile 2016 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Elettromagnetismo,object/resistor"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="Brasile 2016 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Elettromagnetismo,object/resistor,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -325,14 +303,10 @@ certa resistência interna Ri, colocar um resistor variável ligado nas saídas 
 
 <div class="qlang-split" data-lang="it"></div>
 
-7. Monta il circuito che hai proposto e metti il circuito in una figura che mostra le
-uscite A e B. Qual è il valore possibile della resistenza equivalente? Misura e scrivi
-volta di uscita AB e confronta con il risultato ottenuto nella precedente voce. (cfr.
-Dopo le misure, inserire il multimetro nella posizione di "OFF".
+7. Monta o circuito proposto da te e colloca il circuito in una figura che mostri le
+Uscite A e B. Qual è il possibile valore della resistenza equivalente? Misura e annota la tensione di uscita AB e confrontala con il risultato ottenuto nel punto precedente. (10 punti) Dopo le misurazioni, porta il multimetro in posizione “OFF”, spento.
 
-Fase 3: (35 punti)
-Considerando che le uscite A e B sono ora uscite da una nuova fonte di 2,50 V, con una
-una certa resistenza interna Ri, inserire una resistenza variabile collegata alle uscite AB.
+FASE 3: (35 punti) Considerando che le uscite A e B sono ora uscite di una nuova sorgente da 2,50 V, con una certa resistenza interna Ri, collegare un resistore variabile alle uscite AB.
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -342,14 +316,10 @@ una certa resistenza interna Ri, inserire una resistenza variabile collegata all
 
 <div class="qlang-split" data-lang="en"></div>
 
-7. Mount the circuit you have proposed and place the circuit in a figure showing the
-Exits A and B. What is the possible value of the equivalent resistor? Measure and write the
-the output voltage AB and compare with the result obtained in the previous item. (Figure 1)
-After measuring, place the multimeter in the off position.
+7. Assemble the circuit you proposed and place the circuit in a figure showing the
+Outputs A and B. What is the possible value of the equivalent resistor? Measure and record the output voltage AB, and compare it with the result obtained in the previous item. (10 points) After the measurements, set the multimeter to “OFF” to turn it off.
 
-Stage 3: (35 points)
-Whereas the A and B outputs are now outputs from a new 2.50 V source, with a
-A certain internal resistance Ri, put a variable resistor connected to the AB outputs.
+STAGE 3: (35 points) Assuming that outputs A and B are now outputs of a new 2.50 V source with a certain internal resistance Ri, connect a variable resistor across outputs A and B.
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -359,7 +329,7 @@ A certain internal resistance Ri, put a variable resistor connected to the AB ou
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="Brasile 2016 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Elettromagnetismo,object/resistor"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="Brasile 2016 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Elettromagnetismo,object/resistor,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -405,7 +375,7 @@ current applied to the resistor. Get a table with voltage change
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="Brasile 2016 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Elettromagnetismo,object/resistor,object/wire"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="Brasile 2016 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Elettromagnetismo,object/resistor,object/wire,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -460,7 +430,7 @@ Stage 4: (25 points)
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="Brasile 2016 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Elettromagnetismo,object/resistor,object/battery"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="Brasile 2016 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Elettromagnetismo,object/resistor,object/battery,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -493,10 +463,8 @@ il massimo che la potenza può raggiungere. 15 punti)
 
 <div class="qlang-split" data-lang="en"></div>
 
-10. Whereas, according to Thevenin's theorem, the new source may be
-characterised by an electromotive force source Vi and internal resistance Ri
-equation that relates the power supplied to resistor, Rv, Vi and Ri and determines the value
-maximum power that can be achieved. (Fifteen points)
+10. Considering, in accordance with Thevenin's Theorem, that the new source can be
+Characterized by an electromotive force source Vi and internal resistance Ri, obtain the equation relating the power delivered to the resistor, Rv, Vi, and Ri, and determine the maximum value that the power can attain. (15 points)
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -506,7 +474,7 @@ maximum power that can be achieved. (Fifteen points)
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="Brasile 2016 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Elettromagnetismo,object/resistor,object/wire"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="Brasile 2016 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Elettromagnetismo,object/resistor,object/wire,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -574,58 +542,20 @@ operações mais comuns.
 
 <div class="qlang-split" data-lang="it"></div>
 
-11. Discussione dei risultati ottenuti attraverso l'analisi dei risultati di punto 10, grafico di punto 9 e
-i valori dei resistori utilizzati per ottenere la nuova fonte. (cfr.
-Dopo le misure, inserire il multimetro nella posizione OFF disattivata e rimuovere il
-resistore fisso e/o filo conduttore del circuito stampato, conservati nel sacchetto
-- La plastica. Togliete tutti i fili dei poli collegati.
+11. Discuta i risultati ottenuti tramite l'analisi dei risultati del punto 10, del grafico del punto 9 e
+I valori delle resistenze utilizzate per ottenere la nuova sorgente. (10 punti) Dopo le misurazioni, portare il multimetro in posizione “OFF”, cioè spento, e rimuovere la resistenza fissa e/o il filo conduttore dal circuito stampato, riponendoli nel sacchetto di plastica. Rimuovere tutti i fili dai poli collegati.
 
-Algarismo significativo
-Reguli
-i.
-Gli errori delle misure sono rappresentati con un'algarismo significativo. Altri prodotti
-Quando questo algarismo significativo è il numero 1 o 2, usiamo due algarismi.
-significativi.
-ii.
-La posizione dell'ultimo valore significativo del valore principale deve essere definita dal
-il valore dell'errore ottenuto. Non ha senso di un numero inferiore al valore dell'errore. Quindi,
-il valore principale deve sempre avere la sua ultima cifra significativa nella stessa casa del
-l'ultimo significativo algarismo dell'errore.
-iii.
-Il valore principale e il suo errore devono essere sempre nella stessa potenza e unità.
-iv.
-Gli errori che si leggono direttamente sugli strumenti o che sono stati forniti dal fabbricante sono scritti
-con un solo algarismo significativo, a meno che non venga con 2 algarismi scritti in
-strumento.
-v.
-Per arrotondamento: da 0,000 a 0,499 si mantiene l'ultimo algarismo significativo.
-Da 0,500 a 0,999 aggiungiamo un'unità all'ultimo algarismo significativo.
-vi.
-Il numero zero posto a sinistra del valore principale o dell'errore non è un'algoritmo
-significativo, ma messo a destra è un'algoritma significativa del numero.
-7°.
-Per il calcolo, abbiamo lavorato su tutti i numeri disponibili nel
-strumento, ma la rappresentazione finale deve sempre obbedire alle regole di cui sopra.
+Cifre significative REGOLE i. Gli errori delle misure sono rappresentati con una cifra significativa. Salvo quando questa cifra significativa sia il numero 1 o 2, si utilizzano due cifre significative. ii. La posizione dell'ultima cifra significativa del valore principale deve essere determinata dal valore dell'errore ottenuto. Non ha senso un numero inferiore al valore dell'errore. Pertanto, il valore principale deve avere sempre la propria ultima cifra significativa nello stesso ordine di grandezza dell'ultima cifra significativa dell'errore. iii. Il valore principale e il suo errore devono sempre avere la stessa potenza e la stessa unità. iv. Gli errori letti direttamente sugli strumenti, oppure forniti dal produttore, vengono scritti con una sola cifra significativa, salvo che siano presenti 2 cifre scritte sullo strumento. v. Per l'arrotondamento: da 0,000 a 0,499 si mantiene l'ultima cifra significativa; da 0,500 a 0,999 si aggiunge un'unità all'ultima cifra significativa. vi. Il numero zero collocato a sinistra del valore principale o dell'errore non è una cifra significativa, ma se è collocato a destra è una cifra significativa del numero. vii. Ai fini del calcolo, si lavora con tutti i numeri disponibili sullo strumento, ma la rappresentazione finale deve sempre rispettare le regole sopra indicate.
 
-Propagazione degli errori in calcolo matematico
+Propagazione degli errori in un calcolo matematico
 
-Quando si ottiene una misura sperimentale, si avrà sempre l'impegno del
-errore di misura. Quando si calcola con queste misure si ottiene una propagazione di queste misure.
-errori e il risultato deve essere rappresentato con un errore.
+Quando otteniamo una qualsiasi misura sperimentale, c'è sempre il coinvolgimento dell'errore di misura. Quando effettuiamo calcoli con queste misure, si ha una propagazione di tali errori, e anche il risultato deve essere rappresentato con un errore.
 
-Se abbiamo due misure del tipo, x $\pm \Delta x$, e y $\pm \Delta y$, e facciamo un'operazione
-Qualsiasi matematica, il risultante f(x,y) avrà anche un errore $\Delta f(x,y$). Il valore di errore $\Delta f(x,y$)
-può essere ottenuto dall'equazione:
-7
+Se avremo due misure di tipo x $\pm \Delta x$ e y $\pm \Delta y$, e eseguiremo un'operazione matematica qualsiasi, il risultato f(x,y) avrà anch'esso un errore $\Delta f(x,y$). Il valore dell'errore $\Delta f(x,y$) può essere ottenuto mediante l'equazione: 7
 
-$\Delta f(x,y$) = [(
-df
-dx)2(Δx)2 + (
-df
-dy)2(Δy)2]1/2
+$\Delta f(x,y$) = [( df dx)2(Δx)2 + ( df dy)2(Δy)2]1/2
 
-Per un calcolo rapido e semplice, vi presentiamo un elenco di formule per
-operazioni più comuni.
+Per un calcolo rapido e semplificato, di seguito presentiamo un elenco di formule per le operazioni più comuni.
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]]
@@ -635,58 +565,20 @@ operazioni più comuni.
 
 <div class="qlang-split" data-lang="en"></div>
 
-11. Discuss the results obtained by analysing the results of item 10, item 9 chart and
-the values of the resistors used to obtain the new source. (Figure 1)
-After measuring, place the multimeter in the off position and remove the
-a fixed resistor and/or a conductive wire of the printed circuit board, stored in the bag
-plastic. Remove all wires from the connected poles.
+11. Discuss the results obtained through analysis of the results of item 10, the graph of item 9, and
+The values of the resistors used to obtain the new power supply. (10 points) After the measurements, set the multimeter to “OFF” (turn it off), remove the fixed resistor and/or the conductor wire from the printed circuit board, and store them in the plastic bag. Remove all wires from the connected poles.
 
-Significant Figures
-The following rules shall apply:
-i.
-The errors in the measures are represented by a significant algarism. Other than
-When this significant algebra is numbers 1 or 2, we use two algebra.
-significantly.
-ii.
-The position of the last significant key figure shall be defined by the
-the value of the error obtained. It doesn't mean a number less than the value of the error. So, what's the point?
-the principal value must always have its last significant algarism in the same house as the
-The last significant error algebra.
-(iii) the following:
-The principal value and its error must always be in the same power and unit.
-iv.
-Errors read directly on the instruments, or provided by the manufacturer, are written
-only with a significant algebra, unless you come with 2 algebra written in
-The instrument.
-v.
-For rounding: from 0.000 to 0.499, the last significant figure is maintained.
-From 0.500 to 0.999 we add one unit to the last significant algebra.
-vi.
-The zero number placed to the left of the main value or error is not an algebra
-significant, but placed on the right is a significant number algebra.
-the following points are added:
-For the purpose of calculating, we work with all the figures available in the
-instrument, but the final representation must always obey the rules above.
+Significant Figures RULES i. Measurement errors are represented with one significant figure. Except when this significant figure is 1 or 2, we use two significant figures. ii. The position of the last significant figure of the main value must be determined by the value of the obtained error. A number smaller than the error value makes no sense. Therefore, the main value must always have its last significant figure in the same decimal place as the last significant figure of the error. iii. The main value and its error must always be in the same power of ten and in the same unit. iv. Errors read directly from instruments, or provided by the manufacturer, are written with only one significant figure, unless two figures are written on the instrument. v. For rounding: from 0.000 to 0.499, the last significant figure is retained. From 0.500 to 0.999, we add one unit to the last significant figure. vi. A zero placed to the left of the main value or of the error is not a significant figure, but a zero placed to the right is a significant figure of the number. vii. For calculation purposes, we work with all the numbers available on the instrument, but the final representation must always comply with the rules above.
 
 Propagation of errors in a mathematical calculation
 
-When we get any experimental measurement, we will always have the involvement of the
-measurement error. When we perform calculations with these measurements, we will have a propagation of these
-errors and the result must also be represented by an error.
+When we obtain any experimental measurement, measurement error will always be involved. When we perform calculations with these measurements, these errors will propagate, and the result must also be expressed with an error.
 
-If we have two measurements of the type, x $\pm \Delta x$, and y $\pm \Delta y$, and we do an operation
-In any mathematics, the resulting f(x,y) will also have an error $\Delta f(x,y$). The error value $\Delta f(x,y$)
-can be obtained by equation:
-7
+If we have two measurements of the type x $\pm \Delta x$ and y $\pm \Delta y$, and we perform any mathematical operation, the resulting f(x,y) will also have an error $\Delta f(x,y$). The value of the error $\Delta f(x,y$) can be obtained from the equation: 7
 
-$\Delta f(x,y$) = [(
-df
-dx)2(Δx)2 + (
-df
-dy)2(Δy)2]1/2
+$\Delta f(x,y$) = [( df dx)2(Δx)2 + ( df dy)2(Δy)2]1/2
 
-For a quick and simple calculation, we present below a list of formulae for
-more common operations.
+For a quick and simplified calculation, we present below a list of formulas for the most common operations.
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]]

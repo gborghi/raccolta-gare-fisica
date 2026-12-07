@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2020 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/tank-container,object/bubble"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2020 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/tank-container,object/bubble,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -50,49 +50,28 @@ Code: Code
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Bubble (object)|Bubble]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Bubble (object)|Bubble]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1s177_CI0-6JKTkZHhfKpHXtxrCvEPfNt/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 1 Ice cube in a glass (problema MC)
-(cfr.
-In tre bicchieri pieni d'acqua, un cubo di ghiaccio flotta in ciascuno.
-Il cubo di ghiaccio in vetro 1 ha una bolla d'aria all'interno, il ghiaccio
-in glass 2 ha un core di acqua liquida, e in glass 3
-flotta su un cubo di ghiaccio con un nucleo di alluminio.
-Cosa si può dire dei livelli d'acqua nei bicchieri
-immediatamente dopo che i cubetti di ghiaccio si sono sciolti?
-1
-2
-3
-Figura 1: Sketch non su scala dei cubetti di ghiaccio galleggianti
-con inclusioni.
-A. Il livello di acqua in vetro 1 è aumentato; quelli negli altri bicchieri sono invariati.
-B Il livello di acqua in vetro 3 è diminuito; quelli negli altri bicchieri sono invariati.
-C I livelli di acqua nei bicchieri 1 e 3 sono aumentati; quello in bicchiere 2 è invariato.
-D I livelli di acqua in tutti i bicchieri sono invariati.
-Answer section
-Calcoli e spiegazioni
-Corretta risposta:
-51° IPhO 2020 - 2° round exam
-Codice: Codice
+Problema 1 Cubetto di ghiaccio in un bicchiere (problema MC) (5 punti). In tre bicchieri pieni d'acqua, in ciascuno galleggia un cubetto di ghiaccio. Il cubetto di ghiaccio nel bicchiere 1 contiene una bolla d'aria all'interno, il cubetto di ghiaccio nel bicchiere 2 ha un nucleo di acqua liquida, e nel bicchiere 3 galleggia un cubetto di ghiaccio con un nucleo di alluminio. Cosa si può dire dei livelli dell'acqua nei bicchieri subito dopo che i cubetti di ghiaccio si sono sciolti? 1 2 3 Figura 1: Schizzo non in scala dei cubetti di ghiaccio galleggianti con inclusioni. A Il livello dell'acqua nel bicchiere 1 è salito; quelli negli altri bicchieri non sono cambiati. B Il livello dell'acqua nel bicchiere 3 è sceso; quelli negli altri bicchieri non sono cambiati. C I livelli dell'acqua nei bicchieri 1 e 3 sono saliti; quello nel bicchiere 2 non è cambiato. D I livelli dell'acqua in tutti i bicchieri non sono cambiati. Sezione delle risposte Calcoli e spiegazioni Risposta corretta: 51st IPhO 2020 - 2nd Round exam Codice: Codice
 
 <!--fig:start-->
 ![[_attachments/51_IPhO_2020_2Rd_Aufgaben/51_IPhO_2020_2Rd_Aufgaben_p2_f1.png]]
-*Three glasses with ice cubes*
+*Tre bicchieri con cubetti di ghiaccio*
 <!--fig:end-->
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Bubble (object)|Bubble]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Bubble (object)|Bubble]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1s177_CI0-6JKTkZHhfKpHXtxrCvEPfNt/view)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2020 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/prism"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2020 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/prism,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -137,34 +116,11 @@ Code: Code
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 2 Rifrazione della luce (problema MC)
-(cfr.
-Un raggio di luce colpisce, come mostrato al fianco,
-un'arrangimento di due blocchi di vetro di dimensioni uguali costruiti
-perpendicolare l'uno all'altro, e è refratto
-Entro il primo blocco. Il
-l'indice di refraczione del vetro è di 1.5. Al di fuori
-I blocchi sono aria.
-Quale dei seguenti estratti di figure mostra
-il percorso del raggio di luce refratto dopo di esso
-Esce dal secondo blocco?
-Il percorso del raggio di luce all'interno del blocco è
-non mostrato, e la linea dashed indica il
-Il percorso del raggio di luce non rifratto.
-$45^\circ$
-A
-B
-C
-D
-Answer section
-Calcoli e spiegazioni
-Corretta risposta:
-51° IPhO 2020 - 2° round exam
-Codice: Codice
+Problema 2: Rifrazione della luce (problema a scelta multipla) (5 punti) Un raggio di luce incide, come mostrato accanto, su un insieme di due blocchi di vetro di uguali dimensioni disposti perpendicolarmente l'uno all'altro, e viene rifratto all'ingresso nel primo blocco. L'indice di rifrazione del vetro è 1,5. All'esterno dei blocchi c'è aria. Quale dei seguenti frammenti di figure mostra il percorso del raggio di luce rifratto dopo che è uscito dal secondo blocco? Il percorso del raggio di luce all'interno del blocco non è mostrato, e la linea tratteggiata indica il percorso del raggio di luce non rifratto. $45^\circ$ A B C D Sezione delle risposte Calcoli e spiegazioni Risposta corretta: 51ª IPhO 2020 - 2° turno esame Codice: Codice
 
 <!--fig:start-->
 ![[_attachments/51_IPhO_2020_2Rd_Aufgaben/51_IPhO_2020_2Rd_Aufgaben_p3_f2.png]]
-*Refrazione della luce attraverso prismi di vetro, scelte A-D*
+*Rifrazione della luce attraverso prismi di vetro, opzioni A-D*
 <!--fig:end-->
 
 **Topic:** [[Geometric Optics]]
@@ -175,7 +131,7 @@ Codice: Codice
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2020 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/pendulum,object/ball,object/rope-string"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2020 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/pendulum,object/ball,object/rope-string,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -224,7 +180,7 @@ Code: Code
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pendulum (object)|Pendulum]], [[Ball (object)|Ball]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Ball (object)|Ball]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1s177_CI0-6JKTkZHhfKpHXtxrCvEPfNt/view)
 
 
@@ -271,10 +227,14 @@ Codice: Codice
 ![[_attachments/51_IPhO_2020_2Rd_Aufgaben/51_IPhO_2020_2Rd_Aufgaben_p4_f4.png]]
 *Four pendulum positions A-D*
 <!--fig:end-->
+**Topic:** [[Oscillations & Waves]]
+**Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Ball (object)|Ball]], [[Rope-String (object)|Rope/String]]
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="IPhO 2020 — Quesito 4" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/diffraction-grating,object/screen"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="IPhO 2020 — Quesito 4" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/diffraction-grating,object/screen,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -341,56 +301,11 @@ Code: Code
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 4 Interferenza (problema MC)
-(cfr.
-In un esperimento, la luce laser monocromatica cade perpendicolare su una griglia ottica con 300 linee per
-mm. Behind the grating, il pattern di interferenza è osservato su uno schermo. La distanza dal
-la dimensione della rete è molto grande rispetto all'entità del modello di interferenza.
-Il
-immagini a grayscale
-Al fianco
-show
-La
-interferenza
-modello
-Prodotto
-sullo schermo
-quando
-2
-di laser
-con
-differente
-lunghezze d'onda
-ma
-Altrimenti
-identica
-Setting di sperimentazione
-sono utilizzati.
-Il
-lunghezza d'onda
-of
-La
-luce
-emettuto dal
-first laser
-is 650 nm.
-Figura 3: Patterns di interferenza sullo schermo per una lunghezza d'onda
-di 650 nm (top) e di una seconda lunghezza d'onda sconosciuta (bottom).
-Le immagini mostrano la stessa sezione dello schermo.
-Qual è la lunghezza d'onda della luce laser emessa dal secondo laser?
-A circa 450 nm
-B circa 530 nm
-C circa 610 nm
-D circa 690 nm
-Answer section
-Calcoli e spiegazioni
-Corretta risposta:
-51° IPhO 2020 - 2° round exam
-Codice: Codice
+Problema 4 Interferenza (problema a scelta multipla) (5 punti). In un esperimento, una luce laser monocromatica incide perpendicolarmente su un reticolo ottico con 300 linee per mm. Dietro il reticolo, il pattern di interferenza viene osservato su uno schermo. La distanza tra lo schermo e il reticolo è molto grande rispetto all'estensione del pattern di interferenza. Le immagini in scala di grigi accanto mostrano i pattern di interferenza prodotti sullo schermo quando si utilizzano due laser con lunghezze d'onda diverse ma con un montaggio sperimentale altrimenti identico. La lunghezza d'onda della luce emessa dal primo laser è 650 nm. Figura 3: Pattern di interferenza sullo schermo per una lunghezza d'onda di 650 nm (in alto) e per una seconda lunghezza d'onda sconosciuta (in basso). Le immagini mostrano la stessa porzione dello schermo. Qual è la lunghezza d'onda della luce laser emessa dal secondo laser? A circa 450 nm B circa 530 nm C circa 610 nm D circa 690 nm Sezione delle risposte Calcoli e spiegazioni Risposta corretta: 51ª IPhO 2020 - 2º turno esame Codice: Codice
 
 <!--fig:start-->
 ![[_attachments/51_IPhO_2020_2Rd_Aufgaben/51_IPhO_2020_2Rd_Aufgaben_p5_f5.png]]
-*Due schemi di interferenza su uno schermo*
+*Due figure di interferenza su uno schermo*
 <!--fig:end-->
 
 **Topic:** [[Wave Optics]]
@@ -401,7 +316,7 @@ Codice: Codice
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="IPhO 2020 — Quesito 5" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/nucleus"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="IPhO 2020 — Quesito 5" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/nucleus,topic/nuclear-e-particle-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -606,10 +521,14 @@ Codice: Codice
 ![[_attachments/51_IPhO_2020_2Rd_Aufgaben/51_IPhO_2020_2Rd_Aufgaben_p6_f6.png]]
 *Three graphs of radioactive activity vs time*
 <!--fig:end-->
+**Topic:** [[Nuclear & Particle Physics]]
+**Metodi:** [[Radioactive Decay Law (metodo)|Radioactive Decay Law]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Nucleus (object)|Nucleus]]
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="IPhO 2020 — Quesito 6" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/resistor"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="IPhO 2020 — Quesito 6" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/resistor,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -659,54 +578,7 @@ Code: Code
 *I-V graph of a diode*
 <!--fig:end-->
 <!--fig:start-->
-
-
-<figure class="tikz-fig">
-<!-- This file was generated by dvisvgm 3.2.2 -->
-<svg version='1.1' xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='113.78521pt' height='86.588883pt' viewBox='-68.01566 -64.842435 113.78521 86.588883'>
-<defs>
-<path id='g0-73' d='M3.726027-6.03736C3.815691-6.396015 3.845579-6.495641 4.632628-6.495641C4.871731-6.495641 4.951432-6.495641 4.951432-6.684932C4.951432-6.804483 4.841843-6.804483 4.801993-6.804483C4.513076-6.804483 3.775841-6.774595 3.486924-6.774595C3.188045-6.774595 2.460772-6.804483 2.161893-6.804483C2.092154-6.804483 1.96264-6.804483 1.96264-6.60523C1.96264-6.495641 2.052304-6.495641 2.241594-6.495641C2.660025-6.495641 2.929016-6.495641 2.929016-6.306351C2.929016-6.256538 2.929016-6.236613 2.909091-6.146949L1.564134-.777086C1.474471-.408468 1.444583-.308842 .657534-.308842C.428394-.308842 .33873-.308842 .33873-.109589C.33873 0 .458281 0 .488169 0C.777086 0 1.504359-.029888 1.793275-.029888C2.092154-.029888 2.82939 0 3.128269 0C3.20797 0 3.327522 0 3.327522-.18929C3.327522-.308842 3.247821-.308842 3.028643-.308842C2.849315-.308842 2.799502-.308842 2.600249-.328767C2.391034-.348692 2.351183-.388543 2.351183-.498132C2.351183-.577833 2.371108-.657534 2.391034-.727273L3.726027-6.03736Z'/>
-<path id='g0-82' d='M3.73599-6.117061C3.795766-6.356164 3.825654-6.455791 4.014944-6.485679C4.104608-6.495641 4.423412-6.495641 4.622665-6.495641C5.330012-6.495641 6.435866-6.495641 6.435866-5.50934C6.435866-5.17061 6.276463-4.483188 5.88792-4.094645C5.628892-3.835616 5.100872-3.516812 4.204234-3.516812H3.088418L3.73599-6.117061ZM5.17061-3.387298C6.176837-3.606476 7.362391-4.303861 7.362391-5.310087C7.362391-6.166874 6.465753-6.804483 5.160648-6.804483H2.321295C2.122042-6.804483 2.032379-6.804483 2.032379-6.60523C2.032379-6.495641 2.122042-6.495641 2.311333-6.495641C2.331258-6.495641 2.520548-6.495641 2.689913-6.475716C2.86924-6.455791 2.958904-6.445828 2.958904-6.316314C2.958904-6.276463 2.948941-6.246575 2.919054-6.127024L1.58406-.777086C1.484433-.388543 1.464508-.308842 .67746-.308842C.498132-.308842 .408468-.308842 .408468-.109589C.408468 0 .52802 0 .547945 0C.826899 0 1.524284-.029888 1.803238-.029888S2.789539 0 3.068493 0C3.148194 0 3.267746 0 3.267746-.199253C3.267746-.308842 3.178082-.308842 2.988792-.308842C2.620174-.308842 2.34122-.308842 2.34122-.488169C2.34122-.547945 2.361146-.597758 2.371108-.657534L3.028643-3.297634H4.214197C5.120797-3.297634 5.300125-2.739726 5.300125-2.391034C5.300125-2.241594 5.220423-1.932752 5.160648-1.703611C5.090909-1.424658 5.001245-1.05604 5.001245-.856787C5.001245 .219178 6.196762 .219178 6.326276 .219178C7.173101 .219178 7.521793-.787049 7.521793-.926526C7.521793-1.046077 7.412204-1.046077 7.402242-1.046077C7.312578-1.046077 7.292653-.976339 7.272727-.9066C7.023661-.169365 6.595268 0 6.366127 0C6.03736 0 5.967621-.219178 5.967621-.607721C5.967621-.916563 6.027397-1.424658 6.067248-1.743462C6.087173-1.882939 6.107098-2.072229 6.107098-2.211706C6.107098-2.978829 5.439601-3.287671 5.17061-3.387298Z'/>
-<path id='g0-85' d='M6.326276-5.758406C6.425903-6.166874 6.60523-6.465753 7.402242-6.495641C7.452055-6.495641 7.571606-6.505604 7.571606-6.694894C7.571606-6.704857 7.571606-6.804483 7.442092-6.804483C7.113325-6.804483 6.764633-6.774595 6.425903-6.774595S5.718555-6.804483 5.389788-6.804483C5.330012-6.804483 5.210461-6.804483 5.210461-6.60523C5.210461-6.495641 5.310087-6.495641 5.389788-6.495641C5.957659-6.485679 6.067248-6.276463 6.067248-6.057285C6.067248-6.027397 6.047323-5.877958 6.03736-5.84807L5.140722-2.291407C4.801993-.956413 3.656289-.089664 2.660025-.089664C1.982565-.089664 1.444583-.52802 1.444583-1.384807C1.444583-1.404732 1.444583-1.723537 1.554172-2.161893L2.520548-6.03736C2.610212-6.396015 2.630137-6.495641 3.35741-6.495641C3.616438-6.495641 3.696139-6.495641 3.696139-6.694894C3.696139-6.804483 3.58655-6.804483 3.556663-6.804483C3.277709-6.804483 2.560399-6.774595 2.281445-6.774595C1.992528-6.774595 1.285181-6.804483 .996264-6.804483C.916563-6.804483 .806974-6.804483 .806974-6.60523C.806974-6.495641 .896638-6.495641 1.085928-6.495641C1.105853-6.495641 1.295143-6.495641 1.464508-6.475716C1.643836-6.455791 1.733499-6.445828 1.733499-6.316314C1.733499-6.256538 1.62391-5.838107 1.564134-5.608966L1.344956-4.732254C1.255293-4.343711 .777086-2.460772 .737235-2.271482C.667497-1.992528 .667497-1.843088 .667497-1.693649C.667497-.478207 1.574097 .219178 2.620174 .219178C3.875467 .219178 5.110834-.9066 5.439601-2.221669L6.326276-5.758406Z'/>
-<path id='g1-49' d='M2.336239-4.435367C2.336239-4.623661 2.322291-4.630635 2.127024-4.630635C1.680697-4.191283 1.046077-4.184309 .760149-4.184309V-3.93325C.927522-3.93325 1.387796-3.93325 1.771357-4.128518V-.571856C1.771357-.341719 1.771357-.251059 1.073973-.251059H.808966V0C.934496-.006974 1.792279-.027895 2.050311-.027895C2.266501-.027895 3.145205-.006974 3.29863 0V-.251059H3.033624C2.336239-.251059 2.336239-.341719 2.336239-.571856V-4.435367Z'/>
-<path id='g1-50' d='M3.521793-1.26924H3.284682C3.263761-1.115816 3.194022-.704359 3.103362-.63462C3.047572-.592777 2.510585-.592777 2.412951-.592777H1.129763C1.862017-1.241345 2.106102-1.436613 2.524533-1.764384C3.040598-2.175841 3.521793-2.608219 3.521793-3.270735C3.521793-4.11457 2.782565-4.630635 1.889913-4.630635C1.025156-4.630635 .439352-4.02391 .439352-3.382316C.439352-3.02665 .739228-2.991781 .808966-2.991781C.976339-2.991781 1.17858-3.110336 1.17858-3.361395C1.17858-3.486924 1.129763-3.731009 .767123-3.731009C.983313-4.226152 1.457534-4.379577 1.785305-4.379577C2.48269-4.379577 2.84533-3.835616 2.84533-3.270735C2.84533-2.66401 2.412951-2.182814 2.189788-1.931756L.509091-.27198C.439352-.209215 .439352-.195268 .439352 0H3.312578L3.521793-1.26924Z'/>
-</defs>
-<g id='page1'>
-<path d='M-67.81641-48.273436H-53.0742M-37.2031-48.273436H-22.4609H-4.3203M27.4297-48.273436H45.5703' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-37.2031-48.273436L-53.0742-58.19531V-38.35156Z' stroke='#000' fill='none' stroke-width='.797' stroke-miterlimit='10'/>
-<path d='M-37.2031-38.35156V-58.19531' stroke='#000' fill='none' stroke-width='.797' stroke-miterlimit='10'/>
-<path d='M-4.3203-54.22656H27.4297V-42.32031H-4.3203Z' stroke='#000' fill='none' stroke-width='.797' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 73.35411 -9.7653)'>
-<use x='-67.815698' y='-48.272652' xlink:href='#g0-82'/>
-<use x='-60.251168' y='-46.778271' xlink:href='#g1-50'/>
-</g>
-<path d='M-67.81641-48.273436V-22.7617H-26.9961M4.7539-22.7617H45.5703V-48.273436' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-26.9961-28.7148H4.7539V-16.8086H-26.9961Z' stroke='#000' fill='none' stroke-width='.797' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 50.6766 15.7466)'>
-<use x='-67.815698' y='-48.272652' xlink:href='#g0-82'/>
-<use x='-60.251168' y='-46.778271' xlink:href='#g1-49'/>
-</g>
-<path d='M-67.81641-48.273436V8.4219H-57.7539M-43.8633 8.4219H-33.8008' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-57.7539 8.4219L-46.6406 1.4766' stroke='#000' fill='none' stroke-width='.797' stroke-miterlimit='10'/>
-<path d='M-57.7539 .0859C-54.7773 .0859-52.0234 1.6758-50.5352 4.2539C-49.832 5.4766-49.4531 6.8398-49.4219 8.2188' stroke='#000' fill='none' stroke-width='.797' stroke-miterlimit='10' stroke-linejoin='bevel'/>
-<path d='M-49.921877 11.269533C-49.613283 9.988277-49.007818 7.675781-47.785162 6.167972C-49.257813 7.410157-50.292972 7.371094-51.667977 6.019533C-50.558597 7.617189-50.132819 9.968751-49.921877 11.269533Z'/>
-<path d='M-33.8008 8.4219H-.0664M11.8398 8.4219H45.5703V-48.273436' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M7.8516 8.4219H11.8398M3.9219 8.4219H-.0664' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M7.8516 2.4688V14.375M3.9219-3.4844V20.3281' stroke='#000' fill='none' stroke-width='.797' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 69.75737 40.38013)'>
-<use x='-67.815698' y='-48.272652' xlink:href='#g0-85'/>
-</g>
-<path d='M14.3906 8.4219H-2.3906' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-4.886718 8.421877L-1.3125 9.76563L-2.488278 8.421877L-1.3125 7.07422Z'/>
-<path d='M-4.886718 8.421877L-1.3125 9.76563L-2.488278 8.421877L-1.3125 7.07422Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 69.70381 70.0191)'>
-<use x='-67.815698' y='-48.272652' xlink:href='#g0-73'/>
-</g>
-</g>
-</svg>
-</figure>
-
-
+![[_attachments/51_IPhO_2020_2Rd_Aufgaben/51_IPhO_2020_2Rd_Aufgaben_p7_f8.png]]
 *Circuit with diode and resistors*
 <!--fig:end-->
 
@@ -719,98 +591,14 @@ Code: Code
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 6 Diodi e resistori (problema MC)
-(cfr.
-Un diodo è un componente elettronico che, in una vista semplificata, agisce in una direzione, il
-direzione inversa, come un isolante completo. In
-La direzione opposta, la direzione avanzata, il diodo permette quasi nessun passaggio di corrente fino a una certa tensione.
-Above this voltage, tuttavia, afferma
-Approximativamente come un conduttore ideale.
-Nel circuito mostrato qui sotto,
-a diodo (
-) e due resistori con valori di resistenza $R_1$ e $R_2$ sono installati. The graph alongside shows
-i valori misurati del corrente $I$ nel circuito come funzione del voltage applicato
-$U$.
-0,5
-1,0
-1,5
-2,0
-2
-4
-6
-8
-10
-12
-$U$ / V
-$I$ / mA
-$R_2$
-$R_1$
-$I$
-$U$
-Quali valori di resistenza corrispondono meglio ai valori misurati mostrati?
-A $R_1 = 220\ \Omega$ e $R_2 = 670\ \Omega$
-B $R_1 = 220\ \Omega$ e $R_2 = 330\ \Omega$
-C $R_1 = 470\ \Omega$ e $R_2 = 220\ \Omega$
-D $R_1 = 470\ \Omega$ e $R_2 = 150\ \Omega$
-Answer section
-Calcoli e spiegazioni
-Corretta risposta:
-51° IPhO 2020 - 2° round exam
-Codice: Codice
+Problema 6 Diodo e resistori (problema MC) (5 punti) Un diodo è un componente elettronico che, in una visione semplificata, in una direzione, la direzione inversa, si comporta come un isolante perfetto. Nell'altra direzione, la direzione diretta, il diodo non lascia passare quasi nessuna corrente fino a un certo valore di tensione. Al di sopra di questa tensione, tuttavia, si comporta approssimativamente come un conduttore ideale. Nel circuito mostrato di seguito sono installati un diodo ( ) e due resistori con valori di resistenza $R_1$ e $R_2$. Il grafico accanto mostra i valori misurati della corrente $I$ nel circuito in funzione della tensione applicata $U$. 0,5 1,0 1,5 2,0 2 4 6 8 10 12 $U$ / V $I$ / mA $R_2$ $R_1$ $I$ $U$ Quali valori di resistenza corrispondono meglio ai valori misurati mostrati? A $R_1 = 220\ \Omega$ e $R_2 = 670\ \Omega$ B $R_1 = 220\ \Omega$ e $R_2 = 330\ \Omega$ C $R_1 = 470\ \Omega$ e $R_2 = 220\ \Omega$ D $R_1 = 470\ \Omega$ e $R_2 = 150\ \Omega$ Sezione delle risposte Calcoli e spiegazioni Risposta corretta: 51st IPhO 2020 - 2nd Round exam Codice: Codice
 
 <!--fig:start-->
 ![[_attachments/51_IPhO_2020_2Rd_Aufgaben/51_IPhO_2020_2Rd_Aufgaben_p7_f7.png]]
-*I-V grafico di un diodo*
+*Grafico I-V di una diodo*
 <!--fig:end-->
 <!--fig:start-->
-
-
-<figure class="tikz-fig">
-<!-- This file was generated by dvisvgm 3.2.2 -->
-<svg version='1.1' xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='113.78521pt' height='86.588883pt' viewBox='-68.01566 -64.842435 113.78521 86.588883'>
-<defs>
-<path id='g0-73' d='M3.726027-6.03736C3.815691-6.396015 3.845579-6.495641 4.632628-6.495641C4.871731-6.495641 4.951432-6.495641 4.951432-6.684932C4.951432-6.804483 4.841843-6.804483 4.801993-6.804483C4.513076-6.804483 3.775841-6.774595 3.486924-6.774595C3.188045-6.774595 2.460772-6.804483 2.161893-6.804483C2.092154-6.804483 1.96264-6.804483 1.96264-6.60523C1.96264-6.495641 2.052304-6.495641 2.241594-6.495641C2.660025-6.495641 2.929016-6.495641 2.929016-6.306351C2.929016-6.256538 2.929016-6.236613 2.909091-6.146949L1.564134-.777086C1.474471-.408468 1.444583-.308842 .657534-.308842C.428394-.308842 .33873-.308842 .33873-.109589C.33873 0 .458281 0 .488169 0C.777086 0 1.504359-.029888 1.793275-.029888C2.092154-.029888 2.82939 0 3.128269 0C3.20797 0 3.327522 0 3.327522-.18929C3.327522-.308842 3.247821-.308842 3.028643-.308842C2.849315-.308842 2.799502-.308842 2.600249-.328767C2.391034-.348692 2.351183-.388543 2.351183-.498132C2.351183-.577833 2.371108-.657534 2.391034-.727273L3.726027-6.03736Z'/>
-<path id='g0-82' d='M3.73599-6.117061C3.795766-6.356164 3.825654-6.455791 4.014944-6.485679C4.104608-6.495641 4.423412-6.495641 4.622665-6.495641C5.330012-6.495641 6.435866-6.495641 6.435866-5.50934C6.435866-5.17061 6.276463-4.483188 5.88792-4.094645C5.628892-3.835616 5.100872-3.516812 4.204234-3.516812H3.088418L3.73599-6.117061ZM5.17061-3.387298C6.176837-3.606476 7.362391-4.303861 7.362391-5.310087C7.362391-6.166874 6.465753-6.804483 5.160648-6.804483H2.321295C2.122042-6.804483 2.032379-6.804483 2.032379-6.60523C2.032379-6.495641 2.122042-6.495641 2.311333-6.495641C2.331258-6.495641 2.520548-6.495641 2.689913-6.475716C2.86924-6.455791 2.958904-6.445828 2.958904-6.316314C2.958904-6.276463 2.948941-6.246575 2.919054-6.127024L1.58406-.777086C1.484433-.388543 1.464508-.308842 .67746-.308842C.498132-.308842 .408468-.308842 .408468-.109589C.408468 0 .52802 0 .547945 0C.826899 0 1.524284-.029888 1.803238-.029888S2.789539 0 3.068493 0C3.148194 0 3.267746 0 3.267746-.199253C3.267746-.308842 3.178082-.308842 2.988792-.308842C2.620174-.308842 2.34122-.308842 2.34122-.488169C2.34122-.547945 2.361146-.597758 2.371108-.657534L3.028643-3.297634H4.214197C5.120797-3.297634 5.300125-2.739726 5.300125-2.391034C5.300125-2.241594 5.220423-1.932752 5.160648-1.703611C5.090909-1.424658 5.001245-1.05604 5.001245-.856787C5.001245 .219178 6.196762 .219178 6.326276 .219178C7.173101 .219178 7.521793-.787049 7.521793-.926526C7.521793-1.046077 7.412204-1.046077 7.402242-1.046077C7.312578-1.046077 7.292653-.976339 7.272727-.9066C7.023661-.169365 6.595268 0 6.366127 0C6.03736 0 5.967621-.219178 5.967621-.607721C5.967621-.916563 6.027397-1.424658 6.067248-1.743462C6.087173-1.882939 6.107098-2.072229 6.107098-2.211706C6.107098-2.978829 5.439601-3.287671 5.17061-3.387298Z'/>
-<path id='g0-85' d='M6.326276-5.758406C6.425903-6.166874 6.60523-6.465753 7.402242-6.495641C7.452055-6.495641 7.571606-6.505604 7.571606-6.694894C7.571606-6.704857 7.571606-6.804483 7.442092-6.804483C7.113325-6.804483 6.764633-6.774595 6.425903-6.774595S5.718555-6.804483 5.389788-6.804483C5.330012-6.804483 5.210461-6.804483 5.210461-6.60523C5.210461-6.495641 5.310087-6.495641 5.389788-6.495641C5.957659-6.485679 6.067248-6.276463 6.067248-6.057285C6.067248-6.027397 6.047323-5.877958 6.03736-5.84807L5.140722-2.291407C4.801993-.956413 3.656289-.089664 2.660025-.089664C1.982565-.089664 1.444583-.52802 1.444583-1.384807C1.444583-1.404732 1.444583-1.723537 1.554172-2.161893L2.520548-6.03736C2.610212-6.396015 2.630137-6.495641 3.35741-6.495641C3.616438-6.495641 3.696139-6.495641 3.696139-6.694894C3.696139-6.804483 3.58655-6.804483 3.556663-6.804483C3.277709-6.804483 2.560399-6.774595 2.281445-6.774595C1.992528-6.774595 1.285181-6.804483 .996264-6.804483C.916563-6.804483 .806974-6.804483 .806974-6.60523C.806974-6.495641 .896638-6.495641 1.085928-6.495641C1.105853-6.495641 1.295143-6.495641 1.464508-6.475716C1.643836-6.455791 1.733499-6.445828 1.733499-6.316314C1.733499-6.256538 1.62391-5.838107 1.564134-5.608966L1.344956-4.732254C1.255293-4.343711 .777086-2.460772 .737235-2.271482C.667497-1.992528 .667497-1.843088 .667497-1.693649C.667497-.478207 1.574097 .219178 2.620174 .219178C3.875467 .219178 5.110834-.9066 5.439601-2.221669L6.326276-5.758406Z'/>
-<path id='g1-49' d='M2.336239-4.435367C2.336239-4.623661 2.322291-4.630635 2.127024-4.630635C1.680697-4.191283 1.046077-4.184309 .760149-4.184309V-3.93325C.927522-3.93325 1.387796-3.93325 1.771357-4.128518V-.571856C1.771357-.341719 1.771357-.251059 1.073973-.251059H.808966V0C.934496-.006974 1.792279-.027895 2.050311-.027895C2.266501-.027895 3.145205-.006974 3.29863 0V-.251059H3.033624C2.336239-.251059 2.336239-.341719 2.336239-.571856V-4.435367Z'/>
-<path id='g1-50' d='M3.521793-1.26924H3.284682C3.263761-1.115816 3.194022-.704359 3.103362-.63462C3.047572-.592777 2.510585-.592777 2.412951-.592777H1.129763C1.862017-1.241345 2.106102-1.436613 2.524533-1.764384C3.040598-2.175841 3.521793-2.608219 3.521793-3.270735C3.521793-4.11457 2.782565-4.630635 1.889913-4.630635C1.025156-4.630635 .439352-4.02391 .439352-3.382316C.439352-3.02665 .739228-2.991781 .808966-2.991781C.976339-2.991781 1.17858-3.110336 1.17858-3.361395C1.17858-3.486924 1.129763-3.731009 .767123-3.731009C.983313-4.226152 1.457534-4.379577 1.785305-4.379577C2.48269-4.379577 2.84533-3.835616 2.84533-3.270735C2.84533-2.66401 2.412951-2.182814 2.189788-1.931756L.509091-.27198C.439352-.209215 .439352-.195268 .439352 0H3.312578L3.521793-1.26924Z'/>
-</defs>
-<g id='page1'>
-<path d='M-67.81641-48.273436H-53.0742M-37.2031-48.273436H-22.4609H-4.3203M27.4297-48.273436H45.5703' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-37.2031-48.273436L-53.0742-58.19531V-38.35156Z' stroke='#000' fill='none' stroke-width='.797' stroke-miterlimit='10'/>
-<path d='M-37.2031-38.35156V-58.19531' stroke='#000' fill='none' stroke-width='.797' stroke-miterlimit='10'/>
-<path d='M-4.3203-54.22656H27.4297V-42.32031H-4.3203Z' stroke='#000' fill='none' stroke-width='.797' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 73.35411 -9.7653)'>
-<use x='-67.815698' y='-48.272652' xlink:href='#g0-82'/>
-<use x='-60.251168' y='-46.778271' xlink:href='#g1-50'/>
-</g>
-<path d='M-67.81641-48.273436V-22.7617H-26.9961M4.7539-22.7617H45.5703V-48.273436' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-26.9961-28.7148H4.7539V-16.8086H-26.9961Z' stroke='#000' fill='none' stroke-width='.797' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 50.6766 15.7466)'>
-<use x='-67.815698' y='-48.272652' xlink:href='#g0-82'/>
-<use x='-60.251168' y='-46.778271' xlink:href='#g1-49'/>
-</g>
-<path d='M-67.81641-48.273436V8.4219H-57.7539M-43.8633 8.4219H-33.8008' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-57.7539 8.4219L-46.6406 1.4766' stroke='#000' fill='none' stroke-width='.797' stroke-miterlimit='10'/>
-<path d='M-57.7539 .0859C-54.7773 .0859-52.0234 1.6758-50.5352 4.2539C-49.832 5.4766-49.4531 6.8398-49.4219 8.2188' stroke='#000' fill='none' stroke-width='.797' stroke-miterlimit='10' stroke-linejoin='bevel'/>
-<path d='M-49.921877 11.269533C-49.613283 9.988277-49.007818 7.675781-47.785162 6.167972C-49.257813 7.410157-50.292972 7.371094-51.667977 6.019533C-50.558597 7.617189-50.132819 9.968751-49.921877 11.269533Z'/>
-<path d='M-33.8008 8.4219H-.0664M11.8398 8.4219H45.5703V-48.273436' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M7.8516 8.4219H11.8398M3.9219 8.4219H-.0664' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M7.8516 2.4688V14.375M3.9219-3.4844V20.3281' stroke='#000' fill='none' stroke-width='.797' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 69.75737 40.38013)'>
-<use x='-67.815698' y='-48.272652' xlink:href='#g0-85'/>
-</g>
-<path d='M14.3906 8.4219H-2.3906' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-4.886718 8.421877L-1.3125 9.76563L-2.488278 8.421877L-1.3125 7.07422Z'/>
-<path d='M-4.886718 8.421877L-1.3125 9.76563L-2.488278 8.421877L-1.3125 7.07422Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 69.70381 70.0191)'>
-<use x='-67.815698' y='-48.272652' xlink:href='#g0-73'/>
-</g>
-</g>
-</svg>
-</figure>
-
-
+![[_attachments/51_IPhO_2020_2Rd_Aufgaben/51_IPhO_2020_2Rd_Aufgaben_p7_f8.png]]
 *Circuito con diodo e resistori*
 <!--fig:end-->
 
@@ -822,7 +610,7 @@ Codice: Codice
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="IPhO 2020 — Quesito 7" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/rod"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="IPhO 2020 — Quesito 7" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/rod,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -864,32 +652,17 @@ that it is easy to follow but not unnecessarily long. So, for example, if you us
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 7 Conduzione del calore (problema a scelta multipla)
-(5 punti)
+Problema 7 Conduzione termica (problema a scelta multipla) (5 punti) Le estremità di tre barre metalliche circolari, realizzate con lo stesso materiale, sono ciascuna mantenute a temperature costanti. Per le barre sono noti i seguenti dati: Barra I - diametro: $2{,}0\ \text{cm}$, lunghezza: $20\ \text{cm}$, temperature delle estremità della barra: $50\ ^\circ\text{C}$ e $20\ ^\circ\text{C}$; Barra II - diametro: $3{,}0\ \text{cm}$, lunghezza: $50\ \text{cm}$, temperature delle estremità della barra: $60\ ^\circ\text{C}$ e $30\ ^\circ\text{C}$; Barra III - diametro: $4{,}0\ \text{cm}$, lunghezza: $80\ \text{cm}$, temperature delle estremità della barra: $70\ ^\circ\text{C}$ e $40\ ^\circ\text{C}$. In che rapporto stanno tra loro le potenze termiche trasferite attraverso le barre per conduzione termica, $P_\text{I}$, $P_\text{II}$ e $P_\text{III}$ (si può supporre che tutte le potenze siano positive)? A $P_\text{I} < P_\text{II} = P_\text{III}$ B $P_\text{I} = P_\text{II} < P_\text{III}$ C $P_\text{II} < P_\text{I} = P_\text{III}$ D $P_\text{III} < P_\text{II} < P_\text{I}$ Sezione delle risposte Calcoli e spiegazioni Risposta corretta: 51ª IPhO 2020 - 2º turno d'esame Codice: Codice Problemi lunghi Lavora sugli altri tre problemi seguenti analogamente nelle caselle a loro dedicate. A differenza dei problemi a scelta multipla, non vengono fornite opzioni di risposta. Descrivi il tuo metodo di soluzione in modo che sia facile da seguire ma non eccessivamente lungo. Quindi, ad esempio, se utilizzi la legge di conservazione dell'energia, scrivila brevemente.
 
-Gli estremi di tre bacchette metalliche cilindriche realizzate con lo stesso materiale sono mantenuti a temperature costanti. Sono noti i seguenti dati per le bacchette:
-Bacchetta I – diametro: $2{,}0\ \text{cm}$, lunghezza: $20\ \text{cm}$, temperature degli estremi: $50\ ^\circ\text{C}$ e $20\ ^\circ\text{C}$
-Bacchetta II – diametro: $3{,}0\ \text{cm}$, lunghezza: $50\ \text{cm}$, temperature degli estremi: $60\ ^\circ\text{C}$ e $30\ ^\circ\text{C}$
-Bacchetta III – diametro: $4{,}0\ \text{cm}$, lunghezza: $80\ \text{cm}$, temperature degli estremi: $70\ ^\circ\text{C}$ e $40\ ^\circ\text{C}$
-
-Come si relazionano tra loro le potenze termiche trasferite attraverso le bacchette per conduzione termica, $P_\text{I}$, $P_\text{II}$ e $P_\text{III}$ (si può assumere che tutte le potenze siano positive)?
-
-A $P_\text{I} < P_\text{II} = P_\text{III}$
-B $P_\text{I} = P_\text{II} < P_\text{III}$
-C $P_\text{II} < P_\text{I} = P_\text{III}$
-D $P_\text{III} < P_\text{II} < P_\text{I}$
-
-Sezione risposta
-Calcoli e spiegazioni
-Risposta corretta:
-51ª Olimpiade Fisica Internazionale 2020 - Prova del secondo turno
-Codice: Codice
-Problemi lunghi
-Lavora sui seguenti tre problemi nello stesso modo, utilizzando gli spazi appositi. A differenza dei problemi a scelta multipla, non sono fornite opzioni di risposta. Descrivi il metodo risolutivo in modo chiaro ma non eccessivamente lungo. Ad esempio, se utilizzi la legge di conservazione dell'energia, menzionala brevemente.
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Rod (object)|Rod]]
+**Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1s177_CI0-6JKTkZHhfKpHXtxrCvEPfNt/view)
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="IPhO 2020 — Quesito 8" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/lens"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="IPhO 2020 — Quesito 8" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/lens,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -937,38 +710,7 @@ Code: Code
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 8 Lenti a rivestimento
-(17 pag.)
-In produzione di lenti ottiche, queste sono spesso fornite con un rivestimento sottile per
-Riduce le riflessioni in determinati ranghi di lunghezza d'onda.
-Considerate un obiettivo fatto di materiale con un indice di refraczione di 1,40. È da essere rivestito con un
-rivestimento, quanto più sottile possibile, di un materiale trasparente con indice di refraczione 1.24, per ridurre al minimo le riflessioni ad incidenza normale di luce con una lunghezza d'onda di 500 nm.
-8. (a) Determine quanto deve essere spessa questa copertura per ridurre al minimo l'intensità del rilassato
-- No, non è chiaro. (cfr.
-Quando la luce cade perpendicularmente su una transizione da un mezzo con indice refraettivo $n_A$ a uno con
-Indice di refrazione $n_B$, a frazione
-$$R_{A\to B} = \left(\frac{n_B - n_A}{n_B + n_A}\right)^2$$
-di intensità della luce in arrivo è riflessa. Poiché le frazioni riflesse sono molto piccole nelle condizioni indicate, è sufficiente considerare solo le singole riflessioni.
-8.b) Compare l'intensità della luce riflessa in totale al lente rivestita alla data lunghezza d'onda
-con l'intensità della luce che è riflessa a un non rivestito
-- Il mio corpo è un'arma. Per fare questo, calcolare il rapporto di queste intensità. (7 punti)
-Nonostante il rivestimento descritto, l'intensità della luce riflessa è piccola ma
-Non zero.
-8.c) Indica e motiva in che modo si dovrebbe modificare il rivestimento per ottenere in misura significativa
-migliore effetto anti-riflessione alla lunghezza d'onda considerata. (cfr.
-Answer section
-8.a)
-Calcoli e spiegazioni
-Risultato per lo spessore richiesto del rivestimento:
-51° IPhO 2020 - 2° round exam
-Codice: Codice
-8.b)
-Calcoli e spiegazioni
-Risultato per il rapporto delle intensità:
-8.c)
-Calcoli e spiegazioni
-51° IPhO 2020 - 2° round exam
-Codice: Codice
+Problema 8 Lente rivestita (17 punti) Nella produzione di lenti ottiche, queste sono spesso dotate di un sottile rivestimento al fine di ridurre le riflessioni in determinati intervalli di lunghezze d'onda. Si consideri una lente realizzata in un materiale con indice di rifrazione pari a 1,40. La lente deve essere rivestita con un rivestimento, il più sottile possibile, di un materiale trasparente con indice di rifrazione 1,24, al fine di minimizzare le riflessioni all'incidenza normale di luce avente lunghezza d'onda 500 nm. 8.a) Determinare quanto deve essere spesso questo rivestimento per minimizzare l'intensità della luce riflessa. (5 punti) Quando la luce incide perpendicolarmente su una transizione da un mezzo con indice di rifrazione $n_A$ a uno con indice di rifrazione $n_B$, una frazione $$R_{A\to B} = \left(\frac{n_B - n_A}{n_B + n_A}\right)^2$$ dell'intensità della luce incidente viene riflessa. Poiché le frazioni riflesse sono molto piccole nelle condizioni date, è sufficiente considerare solo le riflessioni singole. 8.b) Confrontare l'intensità della luce riflessa complessivamente dalla lente rivestita alla lunghezza d'onda data con l'intensità della luce riflessa da una lente non rivestita. A tal fine, calcolare il rapporto tra queste intensità. (7 punti) Nonostante il rivestimento descritto, l'intensità della luce riflessa è piccola ma non nulla. 8.c) Indicare e giustificare come si dovrebbe modificare il rivestimento per ottenere un effetto antiriflesso notevolmente migliore alla lunghezza d'onda considerata. (5 punti) Risposta alla sezione 8.a) Calcoli e spiegazioni Risultato per lo spessore richiesto del rivestimento: 51ª IPhO 2020 - Esame del 2° turno Codice: Codice 8.b) Calcoli e spiegazioni Risultato per il rapporto tra le intensità: 8.c) Calcoli e spiegazioni 51ª IPhO 2020 - Esame del 2° turno Codice: Codice
 
 **Topic:** [[Wave Optics]]
 **Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Superposition Principle (metodo)|Superposition Principle]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -978,7 +720,7 @@ Codice: Codice
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="IPhO 2020 — Quesito 9" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/wheel"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="IPhO 2020 — Quesito 9" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/wheel,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1082,12 +824,16 @@ Codice: Codice
 
 <!--fig:start-->
 ![[_attachments/51_IPhO_2020_2Rd_Aufgaben/51_IPhO_2020_2Rd_Aufgaben_p11_f9.png]]
-*Foto del veicolo Blackbird a propulsione eolica*
+*Photo of the wind-powered Blackbird vehicle*
 <!--fig:end-->
+**Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
+**Metodi:** [[Conservation Laws (metodo)|Conservation Laws]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Wheel (object)|Wheel]]
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="IPhO 2020 — Quesito 10" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/nucleus,object/gas"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="IPhO 2020 — Quesito 10" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/nucleus,object/gas,topic/nuclear-e-particle-physics,topic/thermodynamics,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1193,96 +939,7 @@ Graph
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 10 Fusione nucleare
-(22 pag.)
-La fusione nucleare controllata potrebbe in futuro contribuire in modo significativo all'approvvigionamento energetico
-e è quindi molto studiato in fisica del plasma.
-In questo articolo, si intende studiare la fusione o fusione di nuclei dei due isotopi di idrogeno.
-diuterium ($^2\text{H}$) e tritium ($^3\text{H}$). Come prodotti della fusione, un nucleo di elio
-$^4\text{He}$ e un neutrone $^1\text{n}$ sono formati. La reazione può essere rappresentata come
-$${}^2\text{H} + {}^3\text{H} \to {}^4\text{He} + {}^1\text{n} + E .$$
-Qui, $E$ denota l'energia rilasciata nella fusione sotto forma di energia cinetica. Il
-rest masses of the particles and nuclei sono:
-Il nucleo di deuterio:
-$m_D = 3{,}344\,494 \cdot 10^{-27}\ \text{kg}$
-Tritium nucleus:
-$m_T = 5{,}008\,268 \cdot 10^{-27}\ \text{kg}$
-nucleo di elio:
-$m_\text{He} = 6{,}646\,477 \cdot 10^{-27}\ \text{kg}$
-Neutron:
-$m_n = 1{,}674\,927 \cdot 10^{-27}\ \text{kg}$
-10. (a) Calcolare l'energia $E$ rilasciata in una singola fusione nucleare dalla reazione sopra indicata. Determine le frazioni di energia attribuite rispettivamente al nucleo di elio e al neutrone,
-$E_\text{He}$ e $E_n$, per il caso che l'energia cinetica iniziale degli isotopi di idrogeno sia trascurabile. Give your results in the unit MeV, with $1\ \text{MeV} \approx 1{,}602\,177 \cdot 10^{-13}\ \text{J}$.
-(8,0 pts.)
-Per la reazione di fusione che deve avvenire, i nuclei di idrogeno devono arrivare abbastanza vicino
-- insieme. Questo può essere ottenuto riscaldando un gas inizialmente elettricamente neutro di questi
-Isotopi a temperature molto elevate. Il gas è quindi completamente ionizzato e
-Si chiama plasma.
-10.b) Estimare quanto alta deve essere la temperatura del plasma almeno, in modo che i nuclei di idrogeno possano venire insieme a una distanza di meno di $10^{-14}\ \text{m}$ e quindi a
-La reazione di fusione diventa possibile. Per questo, supponiamo che tutti i nuclei di un isotopo si muovano con il
-- La stessa velocità. (4,0 p.)
-In realtà, la velocità dei nuclei non è identica per tutti i nuclei. Perché
-Alcuni nuclei hanno più energia cinetica di altri, la fusione nucleare può già essere installata a
-- le temperature inferiori. In questo caso, considerate un plasma che è costituito da parti uguali.
-di deuterium e tritium nuclei con una densità di particelle di $n = 1{,}0 \cdot 10^{20}\ \text{m}^{-3}$ ciascuno.
-Sia $T = 1{,}0 \cdot 10^8\ \text{K}$ la temperatura del plasma.
-Per mantenere il plasma a queste alte temperature e quindi mantenere la fusione nucleare per un periodo più lungo, le perdite energetiche del plasma devono essere compensate.
-I neutroni elettricamente neutri rilasciati nella fusione lasciano il plasma molto rapidamente
-e la loro energia cinetica non è più disponibile al plasma. Inoltre, le perdite energetiche si verificano attraverso la radiazione e il trasporto. Il totale di perdita risultante $P_V$ del
-il plasma può essere espresso mediante l'energia termica interna del plasma $U$ e il cosiddetto
-energia confinement time $\tau$ as
-$$P_V = \frac{U}{\tau} .$$
-51° IPhO 2020 - 2° round exam
-Codice: Codice
-Potete presumere che il plasma si appoggia a una buona approssimazione come un gas ideale, e per
-il tempo di confinamento energetico utilizzare il valore $\tau = 1{,}0\ \text{s}$.
-Gli elio nuclei prodotti nella fusione, d'altra parte, rimangono nel plasma e la loro energia cinetica
-Il plasma è caldo. Il potere di riscaldamento $P_H$ è una funzione del tasso di reazione nucleare $r$, cioè La
-media di reazioni di fusione per unità di tempo e volume, il volume plasmatico $V$ e
-il motore di energia $E_\text{He}$ dei nuclei di elio, e è
-$$P_H = r\, E_\text{He}\, V .$$
-10.c) Determina il mean nuclear reaction rate density $r$ per il plasma a temperatura costante. Si noti che il plasma elettricamente neutro, oltre agli ioni,
-contiene elettroni. (4,0 p.)
-Per l'uso tecnico della fusione nucleare, oltre a mantenere la temperatura è anche necessario limitare il plasma spazialmente per il più lungo possibile. Per compensare il
-La pressione plasmatica e quindi la concentrazione plasmatica sono limitate, un campo magnetico viene applicato. Il
-La pressione prodotta da questo campo può, in una stima semplificata, essere espressa dalla densità del flusso magnetico $B$ e $\mu_0$ (numerical factors that arise may be set to 1).
-10.d) Stimare quanto deve essere grande la densità di flusso magnetico $B$ per confinare il plasma descritto.
-(6,0 p.p.)
-Answer section
-10.a)
-Calcoli e spiegazioni
-51° IPhO 2020 - 2° round exam
-Codice: Codice
-Calcoli e spiegazioni (continuato)
-Result for the kinetic energies:
-10.b)
-Calcoli e spiegazioni
-Risultato per la temperatura del plasma:
-51° IPhO 2020 - 2° round exam
-Codice: Codice
-10.c)
-Calcoli e spiegazioni (continuato)
-Risultato per la densità media del tasso di reazione nucleare:
-10.d)
-Calcoli e spiegazioni
-Result for the magnetic flux density:
-51° IPhO 2020 - 2° round exam
-Codice: Codice
-Ulteriori fogli di lavoro
-51° IPhO 2020 - 2° round exam
-Codice: Codice
-Ulteriori fogli di lavoro
-51° IPhO 2020 - 2° round exam
-Codice: Codice
-Ulteriori fogli di lavoro
-51° IPhO 2020 - 2° round exam
-Codice: Codice
-Ulteriori fogli di lavoro
-51° IPhO 2020 - 2° round exam
-Codice: Codice
-Ulteriori fogli di lavoro
-Grafico
-Grafico
+Problema 10 Fusione nucleare (22 punti) In futuro, la fusione nucleare controllata potrebbe dare un contributo importante all'approvvigionamento energetico e per questo è oggetto di intense ricerche in fisica del plasma. Di seguito si deve studiare la coalescenza o fusione dei nuclei dei due isotopi dell'idrogeno, deuterio ($^2\text{H}$) e trizio ($^3\text{H}$). Come prodotti della fusione si formano un nucleo di elio $^4\text{He}$ e un neutrone $^1\text{n}$. La reazione può essere rappresentata come $${}^2\text{H} + {}^3\text{H} \to {}^4\text{He} + {}^1\text{n} + E .$$. Qui, $E$ indica l'energia rilasciata nella fusione sotto forma di energia cinetica. Le masse a riposo delle particelle e dei nuclei sono: nucleo di deuterio: $m_D = 3{,}344\,494 \cdot 10^{-27}\ \text{kg}$; nucleo di trizio: $m_T = 5{,}008\,268 \cdot 10^{-27}\ \text{kg}$; nucleo di elio: $m_\text{He} = 6{,}646\,477 \cdot 10^{-27}\ \text{kg}$; neutrone: $m_n = 1{,}674\,927 \cdot 10^{-27}\ \text{kg}$. 10.a) Calcolare l'energia $E$ rilasciata in una singola fusione nucleare mediante la reazione sopra indicata. Determinare le frazioni dell'energia attribuite rispettivamente al nucleo di elio e al neutrone, $E_\text{He}$ e $E_n$, nel caso in cui l'energia cinetica iniziale degli isotopi dell'idrogeno sia trascurabile. Esprimere i risultati in MeV, con $1\ \text{MeV} \approx 1{,}602\,177 \cdot 10^{-13}\ \text{J}$. (8,0 punti) Affinché la reazione di fusione abbia luogo, i nuclei di idrogeno devono avvicinarsi abbastanza. Ciò si può ottenere riscaldando a temperature molto elevate un gas inizialmente elettricamente neutro costituito da questi isotopi. Il gas risulta allora completamente ionizzato e viene chiamato plasma. 10.b) Stimare quale debba essere almeno la temperatura del plasma affinché i nuclei di idrogeno possano avvicinarsi fino a una distanza inferiore a $10^{-14}\ \text{m}$ e così la reazione di fusione diventi possibile. A tal fine, si assuma che tutti i nuclei di uno stesso isotopo si muovano con la stessa velocità. (4,0 punti) In realtà, la velocità dei nuclei non è identica per tutti i nuclei. Poiché alcuni nuclei possiedono più energia cinetica di altri, la fusione nucleare può già iniziare a temperature più basse. Di seguito si consideri un plasma costituito in parti uguali da nuclei di deuterio e di trizio, ciascuno con densità numerica di particelle pari a $n = 1{,}0 \cdot 10^{20}\ \text{m}^{-3}$. Si ponga la temperatura del plasma uguale a $T = 1{,}0 \cdot 10^8\ \text{K}$. Per mantenere il plasma a queste alte temperature e quindi sostenere la fusione nucleare per un periodo più lungo, le perdite energetiche del plasma devono essere compensate. I neutroni elettricamente neutri rilasciati nella fusione abbandonano molto rapidamente il plasma e la loro energia cinetica non è più disponibile per il plasma. Inoltre, si verificano perdite di energia per irradiazione e trasporto. La potenza totale di perdita risultante $P_V$ del plasma può essere espressa mediante l'energia termica interna del plasma $U$ e il cosiddetto tempo di confinamento energetico $\tau$ come $$P_V = \frac{U}{\tau} .$$ 51ª IPhO 2020 - 2ª prova d'esame Codice: Codice Si può supporre che il plasma si comporti, con buona approssimazione, come un gas ideale e, per il tempo di confinamento energetico, si utilizzi il valore $\tau = 1{,}0\ \text{s}$. I nuclei di elio prodotti nella fusione, d'altra parte, rimangono nel plasma e la loro energia cinetica riscalda il plasma. La potenza di riscaldamento $P_H$ è una funzione della densità del tasso di reazione nucleare $r$, cioè del numero medio di reazioni di fusione per unità di tempo e di volume, del volume del plasma $V$ nonché dell'energia cinetica $E_\text{He}$ dei nuclei di elio, ed è $$P_H = r\, E_\text{He}\, V .$$ 10.c) Determinare la densità media del tasso di reazione nucleare $r$ per il plasma a temperatura costante. Si noti che il plasma, nel suo complesso elettricamente neutro, oltre agli ioni contiene anche elettroni. (4,0 pt) Per l'utilizzo tecnico della fusione nucleare, oltre a mantenere la temperatura, è inoltre necessario confinare lo spazialmente il plasma per il maggior tempo possibile. Per compensare la pressione del plasma e quindi confinare il plasma, si applica un campo magnetico. La pressione prodotta da questo campo può, in una stima semplificata, essere espressa mediante la densità di flusso magnetico $B$ e $\mu_0$ (i fattori numerici che ne derivano possono essere posti uguali a 1). 10.d) Stimare quanto deve essere grande la densità di flusso magnetico $B$ per confinare il plasma descritto. (6,0 pt) Risposta alla sezione 10.a) Calcoli e spiegazioni 51ª IPhO 2020 - 2ª prova d'esame Codice: Codice Calcoli e spiegazioni (continuazione) Risultato per le energie cinetiche: 10.b) Calcoli e spiegazioni Risultato per la temperatura del plasma: 51ª IPhO 2020 - 2ª prova d'esame Codice: Codice 10.c) Calcoli e spiegazioni (continuazione) Risultato per la densità media del tasso di reazione nucleare: 10.d) Calcoli e spiegazioni Risultato per la densità di flusso magnetico: 51ª IPhO 2020 - 2ª prova d'esame Codice: Codice Foglio di lavoro aggiuntivo 51ª IPhO 2020 - 2ª prova d'esame Codice: Codice Foglio di lavoro aggiuntivo 51ª IPhO 2020 - 2ª prova d'esame Codice: Codice Foglio di lavoro aggiuntivo 51ª IPhO 2020 - 2ª prova d'esame Codice: Codice Foglio di lavoro aggiuntivo 51ª IPhO 2020 - 2ª prova d'esame Codice: Codice Foglio di lavoro aggiuntivo Grafico Grafico
 
 **Topic:** [[Nuclear & Particle Physics]], [[Thermodynamics]], [[Magnetism]]
 **Metodi:** [[Mass-Energy Equivalence (metodo)|Mass-Energy Equivalence]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]]

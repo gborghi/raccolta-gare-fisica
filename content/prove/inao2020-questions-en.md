@@ -180,39 +180,39 @@ where $d$ is measured in parsec (pc). By convention, the faintest stars visible 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Consideriamo tre stelle A, B e C. È stato osservato che
+Consideriamo tre stelle, A, B e C. È stato osservato che
 
-- Come visto dalla stella B, la stella A è appena visibile ad occhio nudo.
-- Come visto dalla stella C, la stella B è appena visibile ad occhio nudo.
-- Come visto dalla stella A, la stella C è a malapena visibile ad occhio nudo.
+- Vista dalla stella B, la stella A è appena visibile a occhio nudo,
+- Vista dalla stella C, la stella B è appena visibile a occhio nudo,
+- Vista dalla stella A, la stella C è appena visibile a occhio nudo,
 
-Indichiamo la distanza tra stella A e stella B come $d_1$, e la distanza tra stella B e C come $d_2$ e stella C e A come $d_3$.
+Indichiamo con $d_1$ la distanza tra la stella A e la stella B, con $d_2$ la distanza tra la stella B e la stella C, e con $d_3$ la distanza tra la stella C e la stella A.
 
-Magnitude assoluta della stella A, cioè $M_A = 2.00$ mag e quella della stella B è $M_B = 3.00$ mag. (Per una spiegazione del sistema di magnitudine, vedi il riquadro seguente.)
+La magnitudine assoluta della stella A, cioè $M_A = 2.00$ mag, e quella della stella B è $M_B = 3.00$ mag. (Per una spiegazione del sistema delle magnitudini, vedere il riquadro qui sotto.)
 
-a) (4 punti) Trova le distanze $d_1$ e $d_2$.
+(a) (4 punti) Determina le distanze $d_1$ e $d_2$.
 
-b) (5 punti) Trova l'intervallo (in magnitudini) in cui deve appartenere la magnitudine assoluta $M_C$ in modo da consentire la configurazione sopra descritta.
+(b) (5 punti) Determina l'intervallo (in magnitudini) a cui deve appartenere la magnitudine assoluta $M_C$ affinché la configurazione sopra descritta sia consentita.
 
-(c) (3 punti) Se $M_C = 4.00$ mag, trovare l'angolo più grande $\gamma$ in questo triangolo stellare.
+(c) (3 punti) Se $M_C = 4.00$ mag, determina il più grande angolo $\gamma$ in questo triangolo stellare.
 
-(d) (6 punti) Mostra che se cambiamo i valori delle tre magnitudini assolute in modo che le loro differenze rimangano le stesse, gli angoli del triangolo non cambieranno.
+(d) (6 punti) Dimostra che, se modifichiamo i valori delle tre magnitudini assolute in modo che le loro differenze rimangano uguali, gli angoli del triangolo non cambieranno.
 
-Una nota sul sistema di magnitudine:
+Nota sul sistema di magnitudo:
 
-La luminosità di una stella come vista da alcuni osservatori dipende dalla distanza dell'osservatore dalla stella e dalla luminosità intrinseca della stella (ignorando qualsiasi assorbimento nello spazio intermedio).
+La luminosità di una stella, così come appare a un certo osservatore, dipende dalla distanza dell'osservatore dalla stella nonché dalla luminosità intrinseca della stella (ignorando qualsiasi assorbimento nello spazio interposto).
 
-In astronomia, la luminosità di una stella, come osservata da alcuni osservatori, è misurata in termini di "magnitù apparente" ($m$). Per due stelle (1 e 2) con flussi $f_1$ e $f_2$ rispettivamente, le loro magnitudini apparenti $m_1$ e $m_2$ sono correlate da:
+In astronomia, la luminosità di una stella, così come appare a un certo osservatore, viene misurata in termini della sua 'magnitudine apparente' ($m$). Per due stelle (1 e 2) con flussi rispettivamente pari a $f_1$ e $f_2$, le loro magnitudini apparenti $m_1$ e $m_2$ sono legate da
 
 $$m_1 - m_2 = -2.5 \times \log_{10}\left(\frac{f_1}{f_2}\right)$$
 
-La magnitudine assoluta ($M$) di una qualsiasi stella è la sua magnitudine apparente, se la stella era esattamente a 10 pc dall'osservatore. Pertanto, $M$ dipende solo dalla luminosità intrinseca della stella.
+La magnitudine assoluta ($M$) di qualsiasi stella è la sua magnitudine apparente qualora la stella si trovasse esattamente a 10 pc dall'osservatore. Pertanto, $M$ dipende unicamente dalla luminosità intrinseca della stella.
 
-Il rapporto tra $m$ e $M$ è dato come segue:
+La relazione tra $m$ e $M$ è data da,
 
 $$m - M = -5 + 5 \log_{10}(d)$$
 
-in cui $d$ è misurato in parsec (pc). Per convenzione, alle stelle più deboli visibili a occhio nudo, in condizioni di visione ideali, è stata assegnata una magnitudine apparente di $m = +6.0$ mag.
+dove $d$ è misurato in parsec (pc). Per convenzione, alle stelle più deboli visibili a occhio nudo, in condizioni di osservazione ideali, è stata assegnata una magnitudine apparente di $m = +6.0$ mag.
 
 **Topic:** [[Astrophysics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -251,7 +251,7 @@ Un cannone estremamente potente è posizionato orizzontalmente al polo nord (a l
 
 (a) (3 punti) Qual è il periodo di orbita di questa palla di cannone?
 
-(b) (10 punti) Traccia sulla carta la traiettoria della palla di cannone (latitudine ($\phi$) rispetto a L'indicazione di un'area di longitudine ($\lambda$) su un grafico regolare indicato nella scheda delle risposte. La traccia dovrebbe corrispondere a un'orbita completa.
+(b) (10 marks) Plot the trajectory of the cannonball (latitude ($\phi$) vs. L'indicazione di un'area di longitudine ($\lambda$) su un grafico regolare indicato nella scheda delle risposte. La trama dovrebbe corrispondere a una orbita completa.
 
 (c) (7 punti) Il secondo grafico della scheda di risposta è una parte di un grande grafico di proiezione polare che ha archi concentrici intorno al centro come latitudini e linee radiali come lungitudini. Defini la scala appropriata e mostra il percorso della pallina di cannone su questo grafico dal momento in cui viene sparata fino al momento in cui attraversa l'equatore.
 
@@ -354,30 +354,30 @@ Note: You may assume the box in the answersheet has a linear angular scale along
 
 <div class="qlang-split" data-lang="it"></div>
 
-La foto di seguito è stata scattata il 24 dicembre 2019 da un luogo in India, mostrando la mezzaluna vicino all'orizzonte (la linea orizzontale tracciata segna l'orizzonte del luogo). Il campo di vista (FOV) dell'immagine è $60^\circ$.
+L'immagine sottostante è stata scattata il 24° dicembre 2019, da qualche luogo in India, e mostra la falce di Luna vicino all'orizzonte (la linea tratteggiata orizzontale indica l'orizzonte del luogo). Il campo visivo (FOV) dell'immagine è $60^\circ$.
 
 <!--fig:start-->
-**Quesito 7**
+**Domanda 7**
 ![[INAO2020-Questions-en_p4_f1.png]]
 <!--fig:end-->
 
-Figura 1: Immagine negativa di un certo pezzo del cielo il 24 dicembre 2019
+Figura 1: Immagine negativa di una certa porzione di cielo il 24 dicembre 2019
 
-Nota: le immagini stampate sono invertite a colori, ovvero Le parti luminose dell'immagine sembrano nere e le parti scure sembrano bianche. Quindi, i punti neri sono stelle e pianeti e la mezzaluna oscura è in realtà la mezzaluna luminosa della luna.
+Nota: le immagini stampate sono invertite a colori, cioè le parti chiare dell'immagine appaiono nere e le parti scure appaiono bianche. Pertanto, i punti neri sono stelle e pianeti, e la falce scura è in realtà la falce luminosa della Luna.
 
-(a) (5 punti) In quale delle seguenti occasioni si può essere scattata questa foto? Di' una giustificazione per la tua risposta.
+(a) (5 punti) In quale dei seguenti momenti potrebbe essere stata scattata questa foto? Motiva la tua risposta.
 
-Le ore 18:00, 22:00, 01:00, 05:00
+18:00, 22:00, 01:00, 05:00
 
-b) (5 punti) Scrivi i nomi delle costellazioni presenti nell'immagine del cielo.
+(b) (5 punti) Scrivi i nomi delle costellazioni presenti nell'immagine del cielo.
 
-(c) (1 segno) La mappa include anche un pianeta. Segna il pianeta sulla mappa con un cerchio e etichettalo come "P".
+(c) (1 punto) La mappa include anche un pianeta. Segna il pianeta sulla mappa con un cerchio e etichettalo come "P".
 
-(d) (5 punti) Nella scheda di risposta è riportata un'immagine zoomata del semiluno. Su questa immagine segna le indicazioni approssimative dei punti cardinali. [Est-Ovest-Nord-Sud]
+(d) (5 punti) Nel foglio delle risposte è riportata un'immagine ingrandita della falce di Luna. Su questa immagine, segna le direzioni approssimative dei punti cardinali. [Est-Ovest-Nord-Sud]
 
-Nota: Si può supporre che la casella della scheda di risposte abbia una scala angolare lineare lungo l'orizzonte.
+Nota: si può supporre che la casella nel foglio delle risposte abbia una scala angolare lineare lungo l'orizzonte.
 
-e) (4 punti) Trova la latitudine approssimativa del luogo.
+(e) (4 punti) Determina la latitudine approssimativa del luogo.
 
 **Topic:** [[Astrophysics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]

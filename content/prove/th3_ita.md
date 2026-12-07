@@ -137,115 +137,11 @@ Trovare Lcr ed esprimerlo in funzione di $Zext,\alpha ,\gamma$ ,e, L,S. (0.5 pun
 
 <div class="qlang-split" data-lang="en"></div>
 
-Theoretical competition. Tuesday, 15 July 2014 1/3
-Problem no. 3. The simplest model of discharge in a gas (10 points)
-The physical phenomenon of electric current flowing into a gas is called discharge into a gas. There are many
-types of discharges in a gas, including incandescent discharge in a lamp, arc discharge in
-The welding process and the well-known phenomenon of discharge of electric particles between clouds and ground
-It's called lightning.
-Part A. Discharge in a non-self-supporting gas (4.8 points)
-In this part of the problem, the type of discharge in a gas is studied and is called self-sustaining discharge in a gas. In order to maintain this type of discharge in operation permanently, it is necessary to have
-an external ionizer which creates Zext pairs of ions, ionized once, and free electrons per unit of
-volume and time units.
-When an external ionizer is put into operation, the number of electrons and ions begins to
-I'm going to grow up. The unlimited increase in the density of the number of electrons and ions in the gas is prevented by the
-Recombination process in which a free electron recombines with an ion to form an atom
-Neutral. The number of Zrec recombination events occurring in gas per unit volume and per unit volume of
-Time is given by the report
-Zrec=r ne ni
-where r is a constant called the recombination coefficient and n and n are respectively the
-density of the number of electrons and density of the number of ions.
-Suppose that the external ionizer is started at time t=0 and that the density of the number
-The initial free electrons and ions in the gas are both equal to zero. In addition, the density of the number
-The electron ne (t) depends on the time t as follows:
-the value of the product concerned shall be the sum of the values of the product concerned.
-where n0,a and b are constants and tanh x is the hyperbolic tangent of x .
-A1
-Find the expression for the quantities n0, a, b and express them as functions of Zext and r. (1.8 points)
-It is now assumed that two external ionizers are available. When only the first external ionizer comes in
-When the gas is put into operation, the density of the free electrons in the gas reaches its equilibrium value of
-$ne1=12\cdot10$
-10cm
-$-3$. When only the second is put into operation, the density of the number of
-free electrons reach its equilibrium value of $ne2=16\cdot10$
-10cm
-$-3$.
-A2
-Find the density of the number of free electrons in equilibrium when both ionizers
-The external equipment is simultaneously operational. (0.6 points)
-- Watch your step! The following part assumes that the external ionizer is kept in operation for a
-The process of conversion is therefore not dependent on the
-I've been here since the dawn of time. In addition, the electric field produced by the load carriers is completely neglected.
-The gas is assumed to completely fill a pipe where there are two parallel conducting plates of
-Area S separated from each other by a distance $L\ll\sqrt{}S$. Between the plates is a U voltage that creates a field
-electrical in the space between the two plates. It is assumed that the density of the number of both carriers
-The electrical load remains almost constant throughout the tube.
-It is assumed that, due to the electric field E, both electrons (indicated by the e-pole) and ions
-(indicated by footnote i) gain a speed v of the same order of magnitude, equal to
-$v=\beta E$
-where $\beta$ is a constant called the electrical charge mobility.
-A3
-Express the electric current flowing through the tube as a function of U,b,L,S,Zext,r and where
-the latter is the elementary charge. (1.7 points)
-A4
-Find the resistivity $\rho gas$ of the gas for sufficiently small values of the applied electrical voltage
+Theoretical competition. Tuesday, 15 July 2014 1/3 Problem No. 3. The simplest gas discharge model (10 points). The physical phenomenon of an electric current flowing through a gas is called gas discharge. There are many types of gas discharges, including the incandescence discharge in a lamp, the arc discharge in the welding process, and the well-known phenomenon of the discharge of electric particles between clouds and the ground, which is called lightning. Part A. Non-self-sustained gas discharge (4.8 points). In this part of the problem, the type of gas discharge called non-self-sustained gas discharge is studied. To keep this type of discharge operating permanently, an external ionizer is required; this ionizer creates Zext ion pairs, once-ionized, and free electrons per unit volume and per unit time. When an external ionizer is switched on, the number of electrons and ions begins to increase. The unlimited growth of the number density of electrons and ions in the gas is prevented by the recombination process, in which a free electron recombines with an ion to form a neutral atom. The number of recombination events Zrec occurring in the gas per unit volume and per unit time is given by the relation Zrec=r ne ni, where r is a constant called the recombination coefficient, and ne and ni represent respectively the number density of electrons and the number density of ions. Suppose the external ionizer is switched on at time t=0 and that the initial number densities of free electrons and ions in the gas are both equal to zero. Furthermore, the number density of electrons ne(t) depends on time t as follows: ne(t)=n0+a tanh bt, where n0, a, and b are constants and tanh x represents the hyperbolic tangent of x. A1 Find the expressions for the quantities n0, a, and b, and express them in terms of Zext and r. (1.8 points) Now assume that two external ionizers are available. When only the first external ionizer is switched on, the number density of free electrons in the gas reaches its equilibrium value of $ne1=12\cdot10$ 10cm $-3$. When, on the other hand, only the second ionizer is switched on, the number density of free electrons reaches its equilibrium value of $ne2=16\cdot10$ 10cm $-3$. A2 Find the density of the number of free electrons ne at equilibrium when both external ionizers are switched on simultaneously. (0.6 points) Attention! In the following part, it is assumed that the external ionizer is kept in operation for a long period of time such that all processes have become steady-state and thus do not depend on time. Furthermore, the electric field produced by the charge carriers is completely neglected. Assume that the gas completely fills a tube containing two parallel conducting plates of area S separated from each other by a distance $L\ll\sqrt{}S$. Between the plates there is a voltage U that creates an electric field in the space between the two plates. Assume that the number density of both electric charge carriers remains approximately constant throughout the entire tube. Assume that, due to the electric field E, both the electrons (denoted by the subscript e) and the ions (denoted by the subscript i) acquire a velocity v of the same order of magnitude, equal to $v=\beta E$, where $\beta$ is a constant called the mobility of electric charge. A3 Express the electric current I flowing in the tube as a function of U, b, L, S, Zext, r, and e, where the latter is the elementary charge. (1.7 points) A4 Find the resistivity $\rho gas$ of the gas for sufficiently small values of the applied electric voltage
 
-Theoretical competition. Tuesday, 15 July 2014 2/3
-And then we can express it as a function of b, L, Zext, r and e. (0.7 points)
+Theoretical competition. Tuesday, 15 July 2014 2/3 and express it in terms of b, L, Zext, r, and e. (0.7 points)
 
-Theoretical competition. Tuesday, 15 July 2014 3/3
-Part B. Discharge in a self-supporting gas (5.2 points)
-In this part of the problem, the ignition of discharge in a self-sustaining gas is considered to show how the electric current flowing through the pipe becomes self-sustaining.
-- Watch your step! In this part it is assumed that the external ionizer continues to operate at the same
-The electric field due to the load carriers is neglected so that the electric field is
-The same can be said of the pipe; it is also assumed that the recombining process can be
-I'm completely ignored.
-For discharge in a self-supporting gas there are two
-important processes that have not been considered
-I've been here before. The first process is the issuance of a
-The secondary electron and the second process is the formation of
-It's an electron avalanche. The emission of an electron
-secondary occurs when an ion hits the electrode
-negative, called a cathode, with the result that an electron
-It is released from the cathode and moves towards the
-The positive electrode, called anode. The ratio of the number
-The secondary electrons emitted in the unit of time and the
-number of ions ̇N i that hit the cathode in the unit time
-This is called the secondary electron emission coefficient and is $\gamma=$ ̇N e/ ̇Ni. Instead, training is
-The electron avalanche is explained as follows. The electric field accelerates the free electrons which are
-As a result, they acquire enough kinetic energy to ionize the gas atoms when they are
-They hit. The result is that the number of free electrons moving toward the anode increases so that the
-significant along the way. This process is described by the Townsend coefficient, $\alpha$, which is the
-The number of electrons in the electron is increased by the movement of N and electrons that have
-a distance of dl, i.e.
-d N e
-dl $=\alpha$ N e.
-The total electric current I considered in any section of the gas pipe shall be formed by the
-Electric current of ions I i(x) and electric current of electrons I and (x) which, in the stationary state,
-The coordinates are the same as the coordinates of the two coordinates. Electricity from the
-Electrons I and (x) vary along the x-axis according to the formula
-I e (x )=C1e
-A1 x+ A2,
-where A1, A2, C1 are constants.
-B1
-Find the constants A1, A2 and express them as a function of $Zext,\alpha$ ,and ,L,S. (two points)
-The electric current due to ions will vary along the ax ax axis based on the formula
-I i(x )=C2+B1e
-B2 x,
-where B1, B2, C2 are constants.
-B2
-Find the constants B1, B2 and express them as a function of $Zext,\alpha$ ,e ,L,S,C1. (0.6 points)
-B3
-Write the condition that is satisfied by I i(x) when x=L. (Documents and documents)
-B4
-Write the condition that is satisfied by I i(x) and I e (x) when x=0. (0.6 points)
-B5
-Find the total electric current I and express it as a function of $Zext,\alpha ,\gamma$ ,e,L,S. It is assumed that
-It should be kept finished.
-The Townsend coefficient $\alpha$ is constant. When the length of the tube gets bigger
-The external ionizer can be turned off and the discharge becomes self-sustaining.
-B6
-Find Lcr and express it as a function of $Zext,\alpha ,\gamma$ ,e, L,S. (0.5 points)
+Theoretical competition. Tuesday, 15 July 2014 3/3 Part B. Self-sustained gas discharge (5.2 points). In this part of the problem, the ignition of a self-sustained gas discharge is considered in order to show how the electric current flowing in the tube becomes self-sustained. Attention! In this part, assume that the external ionizer continues to operate at the same Zext regime and that the electric field due to charge carriers is neglected so that the electric field can be considered uniform along the tube; furthermore, assume that the recombination process can be completely neglected. For a self-sustained gas discharge, there are two important processes that have not been considered previously. The first process is the emission of a secondary electron, and the second process is the formation of an electron avalanche. Secondary electron emission occurs when an ion strikes the negative electrode, called the cathode, with the result that an electron is released from the cathode and starts moving toward the positive electrode, called the anode. The ratio of the number of secondary electrons ̇N e emitted per unit time to the number of ions ̇N i striking the cathode per unit time is called the secondary electron emission coefficient and equals $\gamma=$ ̇N e/ ̇Ni. The formation of the electron avalanche, on the other hand, is explained as follows. The electric field accelerates the free electrons, which consequently acquire sufficient kinetic energy to ionize the gas atoms when they strike them. As a result, the number of free electrons moving toward the anode increases significantly along the path. This process is described by the Townsend coefficient, $\alpha$, which characterizes the increase d Ne in the number of electrons produced by the displacement of N e electrons over a distance dl, that is, d N e dl $=\alpha$ N e. The total electric current I considered in any cross-section of the gas tube is made up of the ion current I i( x ) and the electron current I e (x ); in the steady state, these currents depend on the coordinate x, which is defined in the preceding figure. The electron current I e ( x ) varies along the x-axis according to the formula I e (x )=C1e A1 x+ A2, where A1, A2, C1 are constants. B1 Find the constants A1, A2 and express them in terms of $Zext,\alpha$, e, L, S. (2 points) The electric current due to the ions Ii(x) varies along the x-axis according to the formula Ii(x) = C2 + B1 e^{B2 x}, where B1, B2, C2 are constants. B2 Find the constants B1, B2 and express them in terms of $Zext,\alpha$, e, L, S, C1. (0.6 points) B3 Write the condition satisfied by Ii(x) when x = L. (0.3 points) B4 Write the condition satisfied by Ii(x) and Ie(x) when x = 0. (0.6 points) B5 Find the total electric current I and express it in terms of $Zext,\alpha ,\gamma$, e, L, S. Assume that it remains finite. (1.2 points) Consider the Townsend coefficient $\alpha$ to be constant. When the length of the tube becomes greater than a certain critical value, i.e. L > Lcr, the external ionizer can be switched off and the discharge becomes self-sustained. B6 Find Lcr and express it in terms of $Zext,\alpha ,\gamma$, e, L, S. (0.5 points)
 
 **Topic:** [[Electrostatics]], [[Circuits]], [[Electromagnetism]]
 **Metodi:** [[Differential Equations (metodo)|Differential Equations]], [[Conservation Laws (metodo)|Conservation Laws]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]

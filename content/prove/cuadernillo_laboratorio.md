@@ -68,19 +68,9 @@ Esercizi
 
 <div class="qlang-split" data-lang="en"></div>
 
-Determining the thickness and grassiness of a sheet of paper
+Determine the thickness and basis weight of a sheet of paper
 
-Proposal 1
-The task
-Determine the thickness and grassiness of a sheet of paper.
-Available items
-- 50 sheets of the same paper.
-- Weigh it.
-- It's a rule.
-The procedure
-Based on the available evidence, propose and implement a method for
-determine the thickness and grassiness of a sheet of paper.
-Exercises
+Proposal 1 Task: Determine the thickness and basis weight of a sheet of paper. Available items: - 50 identical sheets of paper. - A balance. - A ruler. Procedure: Based on the available items, propose and implement a method for determining the thickness and basis weight of a sheet of paper. EXERCISES
 
 8
 
@@ -127,67 +117,37 @@ Confeccione un histograma con los valores de N obtenidos.
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Statistical Averaging (metodo)|Statistical Averaging]], [[Error Propagation (metodo)|Error Propagation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1-MEjB1NFR3ThjbvH48C9yMIwWe8sNdjn/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Determare la densità e la densità apparente della lente**
+**Determinare la densità e la densità apparente della lenticchia**
 
-Proposta 2
-Tese
-Determinare la densità e la densità apparente della lente.
-Elementi disponibili
-- Lenticchie.
-- Sbalza.
-- Conosciuto volume.
-- Ricevitore di laurea.
-Procedura
-Inrace, con un numero noto di lenticchie (N), contenitore di volume
-Il numero di lenticchie è stato determinato in base alla massa di lenticchie (m). Metti nel recipiente
-gradito una quantità di acqua e rivolgete le lenticchie in esso. Assicurati
-- che tutte le lenti siano immerse e che il volume dei mis-
-più (V).
-Ripeti la procedura almeno 50 volte.
-Sulla base delle misure effettuate, determinare:
-- la densità apparente della lente (ρa = m / Va).
+Proposta 2 Compito: determinare la densità e la densità apparente delle lenticchie. Elementi disponibili: - Lenticchie. - Bilancia. - Recipiente di volume noto. - Recipiente graduato. Procedimento: inserisca nel recipiente di volume noto (Va) un numero noto di lenticchie (N) e determini la massa delle lenticchie (m). Versi una quantità d'acqua nel recipiente graduato e vi versi dentro le lenticchie. Si assicuri che tutte le lenticchie siano sommerse e determini il loro volume (V). Ripeta il procedimento almeno 50 volte. A partire dalle misurazioni effettuate, determini: - la densità apparente delle lenticchie (ρa = m / Va).
 
-9
-- la densità della lente (ρ = m / V).
-- la massa di una lente.
-- il volume di una lente.
-Configuri un istogramma con i valori di N ottenuti.
+9 - la densità della lenticchia (ρ = m / V ). - la massa di una lenticchia. - il volume di una lenticchia. Costruisca un istogramma con i valori di N ottenuti.
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Statistical Averaging (metodo)|Statistical Averaging]], [[Error Propagation (metodo)|Error Propagation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1-MEjB1NFR3ThjbvH48C9yMIwWe8sNdjn/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Determine the density and the apparent density of the lentil**
+Determine the density and the apparent density of the lentil
 
-Proposal 2
-Task
-Determine the density and the apparent density of the lentil.
-Available elements
-- Lentils.
-- Balance.
-- Container of known volume.
-- Graduated container.
-Procedure
-Level, with a known number of lentils (N), the container of known volume (Va) and determine the mass of lentils (m). Place an amount of water in the graduated container and pour the lentils into it. Make sure that all the lentils are submerged and determine their volume (V).
-Repeat the procedure at least 50 times.
-From the measurements made, determine:
--the apparent density of the lentil (ρa = m / Va).
+Proposal 2 Task: Determine the density and the apparent density of the lentil. Available items: lentils; a balance; a container of known volume; a graduated container. Procedure: Fill the container of known volume (Va) with a known number of lentils (N) and determine the mass of the lentils (m). Place a quantity of water in the graduated container and pour the lentils into it. Ensure that all the lentils are submerged and determine their volume (V). Repeat the procedure at least 50 times. Based on the measurements taken, determine: the apparent density of the lentil (ρa = m / Va).
 
-9
--the density of the lentil (ρ = m / V ).
--the mass of one lentil.
--the volume of one lentil.
-Prepare a histogram with the values of N obtained.
+9 - the density of a lentil (ρ = m / V). - the mass of a lentil. - the volume of a lentil. Create a histogram using the N values obtained.
+
+**Topic:** [[Fluid Mechanics]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Statistical Averaging (metodo)|Statistical Averaging]], [[Error Propagation (metodo)|Error Propagation]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1-MEjB1NFR3ThjbvH48C9yMIwWe8sNdjn/view)
 
 
 
@@ -217,7 +177,7 @@ determine el material de los mismos.
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1-MEjB1NFR3ThjbvH48C9yMIwWe8sNdjn/view)
 
 
@@ -225,50 +185,28 @@ determine el material de los mismos.
 
 **Determinare la densità di un corpo e del suo materiale**
 
-Proposta 3
-Tese
-Determinare la densità di un corpo e il suo materiale.
-Elementi disponibili
-- Corpi di geometria semplice.
-- Regola.
-- Sbalza.
-- Ricevitore di laurea.
-Procedura
-Sulla base degli elementi disponibili, proporre e attuare un metodo per
-determinare la densità dei corpi. Sulla base dei risultati ottenuti,
+Proposta 3 Compito: determinare la densità di un corpo e del suo materiale. Elementi disponibili: corpi di geometria semplice; riga; bilancia; recipiente graduato. Procedura: sulla base degli elementi disponibili, proponga e attui un metodo per determinare la densità dei corpi. Sulla base dei risultati ottenuti,
 
-10
-determinare il materiale di tali materiali.
+10 determinare il materiale degli stessi.
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1-MEjB1NFR3ThjbvH48C9yMIwWe8sNdjn/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Determine the density of a body and its material**
+Determine the density of a body and of its material
 
-Proposal 3
-The task
-Determine the density of a body and its material.
-Available items
-- Simple geometrical bodies.
-- It's a rule.
-- Weigh it.
-- Graduate receiver.
-The procedure
-Based on the available evidence, propose and implement a method for
-Determine the density of the bodies. Based on the results obtained,
+Proposal 3 Task: Determine the density of a body and of its material. Available items: bodies with simple geometry; a ruler; a balance; a graduated container. Procedure: Based on the available items, propose and implement a method for determining the density of the bodies. Based on the results obtained,
 
-10
-determine the material of the same.
+10 Determine the material of the same.
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1-MEjB1NFR3ThjbvH48C9yMIwWe8sNdjn/view)
 
 
@@ -303,66 +241,36 @@ del agua (1 g m-3) y del alcohol etílico (0.7 g m-3).
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1-MEjB1NFR3ThjbvH48C9yMIwWe8sNdjn/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Construire un densimetro**
+**Costruire un densimetro**
 
-Proposta 4
-Tese
-Costruire un densimetro.
-Elementi disponibili
-- Quelli che ho in mano.
-- Alcol.
-- L'acqua.
-Procedura
-Un densimetro è un strumento di misura che
-La densità relativa dei liquidi è determinata da un determinante.
-La massa e il volume dei prodotti non sono calcolati prima.
-- Si', signore. Normalmente è di vetro e consiste in
-un cilindro vuoto con un bulbo pesante alla fine per
-che può fluttuare in posizione verticale.
+Proposta 4 Compito: costruire un densimetro. Elementi disponibili - Quelli che si hanno a portata di mano. - Alcol. - Acqua. Procedimento: un densimetro è uno strumento di misura che serve a determinare la densità relativa dei liquidi senza dover prima calcolarne la massa e il volume. Normalmente è fatto di vetro e consiste in un cilindro cavo con un bulbo pesante all'estremità, in modo che possa galleggiare in posizione verticale.
 
-11
-Fate un densimetro per misurare la densità di liquidi tra la densità
-di acqua (1 g m-3) e di alcol etilico (0,7 g m-3).
+11 Costruisci un densimetro per misurare la densità dei liquidi compresa tra la densità dell'acqua (1 g m-3) e quella dell'alcol etilico (0,7 g m-3).
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1-MEjB1NFR3ThjbvH48C9yMIwWe8sNdjn/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Constructing a density meter**
+**Build a densitometer**
 
-Proposal 4
-The task
-Build a density meter.
-Available items
-- The ones I have on hand.
-- Alcohol, you know.
-- It's water.
-The procedure
-A densimeter is a measuring instrument that
-It is used to determine the relative density of liquids.
-The two are not necessarily calculated in advance.
-- What? It is normally made of glass and consists of
-a hollow cylinder with a heavy bulb at the end to
-which can float in a vertical position.
+Proposal 4 Task: Build a hydrometer. Available items: whatever you have on hand; alcohol; water. Procedure: A hydrometer is a measuring instrument used to determine the relative density of liquids without first having to calculate their mass and volume. It is normally made of glass and consists of a hollow cylinder with a heavy bulb at one end so that it can float in an upright position.
 
-11
-Make a densimeter to measure fluid density between densities
-water (1 g m-3) and ethyl alcohol (0.7 g m-3).
+11 Build a hydrometer to measure the density of liquids between the density of water (1 g m-3) and that of ethyl alcohol (0.7 g m-3).
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1-MEjB1NFR3ThjbvH48C9yMIwWe8sNdjn/view)
 
 
@@ -421,63 +329,25 @@ cae”, realice mediciones con hojas apiladas.
 
 **Il volo di un foglio di carta**
 
-Proposta 5
-Il volo di un foglio di carta
-La forza di resistenza (F) che un corpo subisce quando si muove con velocità (v)
-all'interno di un fluido (per esempio aria) è diretta naturalmente in senso contrario al movimento e dipende dalla velocità del corpo. Un modello per questa dipendenza è,
-F = c vγ dove c e γ sono costanti che dipendono dalla forma del corpo e dalla natura del fluido.
-Compito
-Proporre e implementare un metodo per determinare i valori di c e γ per la caduta di fogli di carta nell'aria.
+Proposta 5: Il volo di un foglio di carta. La forza di resistenza (F) che un corpo subisce quando si muove con velocità (v) all'interno di un fluido (ad esempio l'aria) è naturalmente diretta in verso opposto al moto e dipende dalla velocità del corpo. Un modello per questa dipendenza è F = c vγ, dove c e γ sono costanti che dipendono dalla forma del corpo e dalla natura del fluido. Compito: proporre e implementare un metodo per determinare i valori di c e γ per la caduta dei fogli di carta nell'aria.
 
-12
-Elementi disponibili
-- Fogli (A4)
-- Cronometro
-- Righello
-- Metro a nastro
-Suggerimento
-Per ottenere che l'assetto di caduta sia costante, procedere nel modo seguente:
-- Piegare il foglio in modo che si marcino le diagonali e le mediane (forma di croce) del foglio (vedi figura). Mediante queste marche cercare di dare al foglio una forma leggermente non piana e con punta, in modo da poter supporre che l'area effettiva rimanga quella del foglio.
-- Lasciar cadere i fogli con la “punta” verso il basso e determinare la velocità terminale alla quale cade in aria ferma. Per cambiare la massa del “foglio che cade”, effettuare misurazioni con fogli sovrapposti.
+12 elementi disponibili - Fogli (A4) - Cronometro - Righello - Metro a nastro. Suggerimento: per ottenere un atteggiamento di caduta costante, procedere come segue: - Piegare il foglio in modo da segnare le diagonali e le mediane del foglio (a forma di croce) (vedi figura). Con questi segni, cercare di dare al foglio una forma leggermente non piana e appuntita, in modo da poter supporre che l'area effettiva rimanga quella del foglio. - Lasciare cadere i fogli con la “punta” rivolta verso il basso e determinare la velocità terminale con cui cade in aria ferma. Per modificare la massa “del foglio che cade”, effettuare misurazioni con fogli impilati.
 
 13
 
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Curve Fitting (metodo)|Curve Fitting]], [[Graph Linearization (metodo)|Graph Linearization]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Projectile (object)|Projectile]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1-MEjB1NFR3ThjbvH48C9yMIwWe8sNdjn/view)
+
 <div class="qlang-split" data-lang="en"></div>
 
-The flight of a sheet of paper
+**The Flight of a Sheet of Paper**
 
-Proposal 5
-The flight of a sheet of paper
-The force of resistance (F) a body suffers when moving at speed (v)
-In the body of a fluid (e.g. air) it is naturally directed to the
-It is the opposite of motion and depends on the speed of the body. A fashion-
-The thing about this dependency is,
-F = c vγ
-where c and γ are constants that depend on the shape of the body and the
-the turbidity of the fluid.
-The task
-Propose and implement a method for determining the values of c and γ for
-The falling of paper in the air.
+Proposal 5: The Flight of a Sheet of Paper. The resistive force (F) experienced by a body moving at speed (v) through a fluid (for example, air) is naturally directed opposite to the direction of motion and depends on the body's speed. One model for this dependence is F = c vγ, where c and γ are constants that depend on the shape of the body and the nature of the fluid. Task: Propose and implement a method for determining the values of c and γ for the fall of sheets of paper through the air.
 
-12
-Available items
-- Sheets (A4)
-- The time-meter
-- The rule .
-- The tape measure
-Suggestion
-To make the falling attitude consistent, proceed to the following:
-method:
-- Fold the sheet so that the di-
-The agonal and median (cross-shaped) sides of the
-the sheet (see figure). By means of these marks try to
-Give the leaf a slightly flat shape and with
-point, so that we can assume that the area
-The effective is still the leaf.
-- Drop the leaves with the tip down and
-determine the terminal speed at which it falls in
-It's a quiet air. To change the mass of the leaf that
-fall, make measurements with stacked leaves.
+12 Elements Available - Sheets (A4) - Stopwatch - Ruler - Measuring Tape Suggestion To achieve a constant falling attitude, proceed as follows: - Fold the sheet so that the diagonals and medians of the sheet are marked (forming a cross) (see figure). Using these marks, try to give the sheet a slightly non-flat shape with a point, so that you can assume the effective area remains that of the sheet. - Let the sheets fall with the “point” downward and determine the terminal velocity at which it falls in still air. To change the mass of “the falling sheet,” take measurements with stacked sheets.
 
 13
 
@@ -528,7 +398,7 @@ Piense como se podría implementar un método para el agua.
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Curve Fitting (metodo)|Curve Fitting]], [[Error Propagation (metodo)|Error Propagation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1-MEjB1NFR3ThjbvH48C9yMIwWe8sNdjn/view)
 
 
@@ -536,66 +406,29 @@ Piense como se podría implementar un método para el agua.
 
 **Determinare il coefficiente di dilatazione volumetrica assoluta di un liquido**
 
-Proposta 6
-Tese
-Determinare il coefficiente di dilatazione volumetrica assoluta di un liquido.
-Elementi scaricabili
-- Cose di vetro.
-- Il riscaldamento.
-- Olio da cucina.
--Gli ice.
-- Un marcatore indelebile.
-- Regola
-Procedura
-Sfruttando i dati disponibili, determinare il coefficiente di dilatazione
-volume assoluto dell'olio di cucina a temperatura.
-1. Fa un'analisi teorica della situazione problematica
-2. Implementare un metodo per determinare il coefficiente di dilatazione
-volumetrica del liquido.
+Proposta 6 Compito: determinare il coefficiente di dilatazione volumica assoluta di un liquido. Elementi disponibili: contenitori di vetro, apparecchio riscaldante, olio da cucina, ghiaccio, pennarello indelebile, righello. Procedura: utilizzando gli elementi disponibili, determini il coefficiente di dilatazione volumica assoluta dell'olio da cucina in funzione della temperatura. 1. Effettui un'analisi teorica della situazione problematica. 2. Implementi un metodo per determinare il coefficiente di dilatazione volumica del liquido.
 
-14
-Nota:
-Supponiamo che il coefficiente di dilatazione volumetrica con la tem-
-peratura del vetro dei recipienti utilizzati (= 10-5 °C-1).
-Raccomandazioni
-Se si effettua il riscaldamento in bagno Maria, ricordate che il fondo del recipiente
-che sta riscaldando non deve toccare il recipiente che riceve la fiamma diretta-
-- Mi sta mentendo.
-Sfida
-Pensate a come si potrebbe implementare un metodo per l'acqua.
+14 Nota: Si supponga noto il coefficiente di dilatazione volumetrica in funzione della temperatura del vetro dei recipienti utilizzati (= 10-5 °C-1). Raccomandazioni: se si effettua il riscaldamento a bagnomaria, ricordare che il fondo del recipiente che si sta riscaldando non deve toccare il recipiente che riceve direttamente la fiamma. Sfida: pensare a come si potrebbe implementare un metodo per l'acqua.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Curve Fitting (metodo)|Curve Fitting]], [[Error Propagation (metodo)|Error Propagation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1-MEjB1NFR3ThjbvH48C9yMIwWe8sNdjn/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Determining the absolute volumetric expansion coefficient of a liquid**
+Determine the absolute volumetric expansion coefficient of a liquid
 
-Proposal 6
-Task
-Determine the absolute volumetric expansion coefficient of a liquid.
-Available elements
-- Glass containers.
-- Heating apparatus.
-- Cooking oil.
-- Ice.
-- Indelible marker.
-- Ruler
-Procedure
-Using the available elements, determine the absolute volumetric expansion coefficient of cooking oil with temperature.
-1. Carry out a theoretical analysis of the problem situation
-2. Implement a method to determine the volumetric expansion coefficient of the liquid.
+Proposal 6 Task: Determine the absolute volumetric expansion coefficient of a liquid. Available items: glass containers; heating apparatus; cooking oil; ice; permanent marker; ruler. Procedure: Using the available items, determine the absolute volumetric expansion coefficient of the cooking oil as a function of temperature. 1. Conduct a theoretical analysis of the problem situation. 2. Implement a method to determine the volumetric expansion coefficient of the liquid.
 
-14
-Note:
-Assume the volumetric expansion coefficient with temperature of the glass of the containers used is known (= 10-5 °C-1).
-Recommendations
-If you heat in a water bath, remember that the bottom of the container you are heating must not touch the container that receives the flame directly.
-Challenge
-Think about how a method could be implemented for water.
+14 Note: Assume that the volumetric expansion coefficient of the glass of the containers used, at the glass temperature, is known (= 10-5 °C-1). Recommendations: If you heat using a water bath, remember that the bottom of the container you are heating must not touch the container that receives the flame directly. Challenge: Think about how a method for water could be implemented.
+
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Curve Fitting (metodo)|Curve Fitting]], [[Error Propagation (metodo)|Error Propagation]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1-MEjB1NFR3ThjbvH48C9yMIwWe8sNdjn/view)
 
 
 
@@ -662,23 +495,17 @@ Supponiamo che usi acqua distillata.
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Determining the latent heat of fusion of ice**
+Determine the latent heat of fusion of ice
 
-Proposal 7
-Task
-Determine the latent heat of fusion of ice.
-Available elements
-- Liquid water (as much as needed).
-- Ice (at a temperature below 0°C, as much as needed).
+Proposal 7 Task: Determine the latent heat of fusion of ice. Available items: - Liquid water (all that is needed). - Ice (at a temperature lower than 0°C, all that is needed).
 
-15
-- Apparatus for heating water.
-- Containers (as many as needed)
-- Graduated container for measuring volumes (calibrated at room temperature)
-Procedure
-Using the listed elements, implement a method to determine the latent heat of fusion of ice.
-Recommendations
-Assume that you are using distilled water.
+15 - Apparatus for heating water. - Containers (all necessary) - Graduated container for measuring volumes (calibrated at room temperature) Procedure: Using the listed items, implement a method to determine the latent heat of fusion of ice. Recommendations: Assume that you are using distilled water.
+
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Error Propagation (metodo)|Error Propagation]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Calorimeter (object)|Calorimeter]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1-MEjB1NFR3ThjbvH48C9yMIwWe8sNdjn/view)
 
 
 
@@ -711,64 +538,36 @@ determinar el índice de refracción del agua y del aceite
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1-MEjB1NFR3ThjbvH48C9yMIwWe8sNdjn/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Determinare l'indice di refraczione dei liquidi**
+**Determinazione dell'indice di rifrazione dei liquidi**
 
-Proposta 8
-Tese
-Determinare l'indice di refraczione dei liquidi.
-Elementi disponibili
-- Ricevente
+Proposta 8 Compito: determinare l'indice di rifrazione dei liquidi. Elementi disponibili - Recipiente
 
-16
-- Trasportatore
-- Regola
-- Fabbricazioni di fiocco
-- Telgopor
-- Foglie bianche
-- L'olio
-- L'acqua
-Procedura
-Utilizzando gli stivali come oggetti, progetta e implementa esperimenti per
-determinare l'indice di refraczione dell'acqua e dell'olio
+16 - Trasportatore - Regolo - Spilli - Polistirolo espanso - Fogli bianchi - Olio - Acqua Procedimento Utilizzando gli spilli come oggetti, progetti e realizzi esperimenti per determinare l'indice di rifrazione dell'acqua e dell'olio
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1-MEjB1NFR3ThjbvH48C9yMIwWe8sNdjn/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following is the list of the parameters of the measurement of the liquid refractive index:
+Determination of the refractive index of liquids
 
-Proposal for a Council Regulation
-The task
-Determine the refractive index of liquids.
-Available items
-- The receiver
+Proposal 8 Task: Determine the refractive index of liquids. Available items - Container
 
-16
-- The transporter .
-- The rule .
-- The pins
-- Telgopor
-- White leaves
-- Oil
-- Water
-The procedure
-Using pins as objects, design and implement experiments to
-determining the refractive index of water and oil
+16 - Transporter - Ruler - Pins - Styrofoam - White sheets - Oil - Water Procedure: Using the pins as objects, design and carry out experiments to determine the refractive index of water and oil
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1-MEjB1NFR3ThjbvH48C9yMIwWe8sNdjn/view)
 
 
@@ -827,44 +626,13 @@ opuesto.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Construire un elettroscopo**
+**Costruire un elettroscopio**
 
-Proposta 9
-Tese
-Costruire un elettroscopo.
-Elementi disponibili
-- Quelli che ho in mano.
+Proposta 9 Compito: costruire un elettroscopio. Elementi disponibili: quelli che hai a portata di mano.
 
-17
-Procedura
-L'elettroscopo è un strumento che si
-utilizza per determinare se un corpo è
-carico e il segno del carico che ha.
-L'elettroscopo è costituito da un bastone
-metallo verticale che ha una sfera nella
-parte superiore e all'estremità opposta due
-di ferro, di ferro o di ferro, di ferro o di ferro, di ferro o di ferro, di ferro o di ferro, di ferro o di ferro, di ferro o di ferro, di ferro o di ferro, di ferro o di ferro, di ferro o di ferro, di ferro o di ferro, di ferro o di ferro, di ferro o di ferro, di ferro o di ferro, di ferro o di ferro, di ferro o di ferro, di ferro o di ferro, di ferro o di ferro, di ferro o di ferro, di ferro o di ferro, di ferro o di ferro, di ferro o di ferro o di ferro, di ferro o di ferro o di ferro, di ferro o di ferro o di ferro, di ferro o di ferro o di ferro, di ferro o di ferro o di ferro, di ferro o di ferro o di ferro, di ferro o di ferro o di ferro o di ferro, di ferro o di ferro o di ferro, di ferro o di ferro o di ferro o di ferro, di ferro o di ferro o di ferro o di ferro, di ferro o di ferro o di ferro o di ferro, di ferro o di ferro o di ferro o di ferro, di ferro o di ferro o di ferro o di ferro, di ferro o di ferro o di ferro, di ferro o di ferro o di ferro, di ferro o di ferro, di ferro o di ferro o di ferro, di ferro o di ferro, di ferro o di ferro, di ferro o di ferro, di ferro o di ferro o di ferro, di ferro, di ferro, di ferro o di ferro, di ferro, di ferro o di ferro, di ferro, di
-Gatti. La bacchetta è sostenuta nella parte
-di una superficie superiore a una scatola di vetro trasparente
-con una struttura di rame in contatto con
-terra. Appostando un oggetto carico alla...
-La ferrata, induce carico sul bastone e sulle
-foglie. Poiché le foglie hanno uguale carico, si rivolgono, si separano.
-La dose, la sua separazione è una misura della quantità di carico. La forza di
-la repulsione elettrostatica si bilancia con il peso delle foglie. Se si allontana l'ob-
-Gettando la sfera, le lastre, perdendo la polarizzazione, tornano in posizione.
-- Normalmente.
-Se l'oggetto caricato tocca la sfera, parte della carica viene trasferita all'elettronica.
-copio e lo stesso viene caricato. Se si conosce il segno del carico trasferito,
+17 Procedimento L'elettroscopio è uno strumento che si utilizza per determinare se un corpo è carico e il segno della carica che possiede. L'elettroscopio è costituito da una barra metallica verticale che presenta una sfera nella parte superiore e, all'estremità opposta, due lamine d'oro o di alluminio molto sottili. La barra è sostenuta nella parte superiore di una scatola di vetro trasparente con una struttura di rame collegata a terra. Avvicinando un oggetto carico alla sfera, si induce una carica nella barra e nelle lamine. Poiché le lamine hanno cariche dello stesso segno, si respingono e si allontanano l'una dall'altra; la loro separazione costituisce una misura della quantità di carica. La forza di repulsione elettrostatica viene equilibrata dal peso delle lamine. Allontanando l'oggetto dalla sfera, le lamine, perdendo la polarizzazione, tornano alla loro posizione normale. Se l'oggetto carico tocca la sfera, parte della carica viene trasferita all'elettroscopio e quest'ultimo rimane carico. Se si conosce il segno della carica trasferita,
 
-18
-il segno di carico elettrico di un altro oggetto può essere determinato avvicinandolo
-- Sulla sfera. Se le laminate si separano significa che l'oggetto è caricato con
-lo stesso tipo di carica che ha l'elettroscopo. Altrimenti, se si riuniscono, l'ob-
-Il jet e l'elettroscopo hanno un carico con segni opposti.
-- Fate un elettroscopo e usate lo stesso per determinare due oggetti che
-carichi, per effetto triboelettrico (per frottatura), con carichi di segno
-Opposto.
+18 Si può determinare il segno della carica elettrica di un altro oggetto avvicinandolo alla sfera. Se le lamelle si separano, ciò significa che l'oggetto è carico con lo stesso tipo di carica dell'elettroscopio. Altrimenti, se si avvicinano, l'oggetto e l'elettroscopio hanno cariche di segno opposto. - Costruisca un elettroscopio e lo utilizzi per individuare due oggetti che, per effetto triboelettrico (per attrito), si caricano con cariche di segno opposto.
 
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -874,44 +642,13 @@ Opposto.
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Building an electroscope**
+**Build an electroscope**
 
-Proposal 9
-The task
-Build an electroscope.
-Available items
-- The ones I have on hand.
+Proposal 9 Task: Build an electroscope. Available components – whatever you have on hand.
 
-17
-The procedure
-The electroscope is an instrument that is used to
-It is used to determine whether a body is
-loaded and the sign of the load it carries.
-The electroscope consists of a rod
-vertical metal that has a sphere on the
-the upper and opposite ends two
-Plates of gold or of aluminium of a width of <== 600 mm,
-The cats. The rod is held in the part
-Other, of a kind used for the manufacture of glassware
-with a copper frame in contact with
-the earth. When you bring a loaded object closer to the es-
-The weight of the rod and the weight of the rod is
-Sheets of paper. Since the sheets have the same load, they repel, they separate...
-The amount of the load is measured by the dose, and the separation is a measure of the load quantity. The force of
-The electrostatic repulsion is balanced by the weight of the leaves. If the object is removed,
-The sphere jet, the sheets, when they lose polarization, return to their position.
-It's normal.
-If the charged object touches the sphere, some of the charge is transferred to the electron.
-I copy and it's loaded. If the sign of the transferred load is known,
+17 Procedure The electroscope is an instrument used to determine whether a body is charged and the sign of the charge it carries. The electroscope consists of a vertical metal rod with a sphere at its upper end and, at the opposite end, two very thin gold or aluminum leaves. The rod is supported at the top of a transparent glass case with a copper frame connected to earth. When a charged object is brought near the sphere, charge is induced in the rod and in the leaves. Since the leaves carry charge of the same sign, they repel each other and separate; their separation is a measure of the amount of charge. The electrostatic repulsive force is balanced by the weight of the leaves. If the object is moved away from the sphere, the leaves, losing their polarization, return to their normal position. If the charged object touches the sphere, part of the charge is transferred to the electroscope, and the electroscope becomes charged. If the sign of the transferred charge is known,
 
-18
-The electrical charge sign of another object can be determined by approximating it.
-into the sphere. If the laminates separate, it means that the object is loaded with
-The same kind of charge as the electroscope. Otherwise, if they are combined, the
-jet and electroscope have charge with opposite signals.
-- Make an electroscope and use it to determine two objects that are
-They are loaded by triboelectric effect (frotted) with sign loads
-The opposite.
+18, the sign of the electric charge of another object can be determined by bringing the object close to the sphere. If the leaves separate, it means that the object is charged with the same type of charge as the electroscope. Otherwise, if the leaves come together, the object and the electroscope have charges of opposite signs. - Build an electroscope and use it to identify two objects that become charged, by triboelectric effect (by rubbing), with charges of opposite signs.
 
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -997,7 +734,7 @@ Available items
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="Argentina allenamento · Quaderno di laboratorio — Quesito 11" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/elasticity-and-materials,argomento/meccanica,difficolta/2,multidisciplina/mono,object/spring"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="Argentina allenamento · Quaderno di laboratorio — Quesito 11" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/elasticity-and-materials,argomento/meccanica,difficolta/2,multidisciplina/mono,object/spring,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -1050,19 +787,19 @@ Elementi disponibili
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Determining the spring constant of a rubber band**
+Determine the elastic constant of an elastic band
 
-Proposal 11
-Task
-Determine the spring constant of a rubber band at room temperature. Build a balance.
-Available items
-- Rubber band.
-- Calibrated weights.
-- Ruler.
+Proposal 11 Task: Determine the elastic constant of an elastic band at room temperature. Build a balance. Available items: - Elastic band. - Calibrated weights. - Ruler.
 
 20
 
 21
+
+**Topic:** [[Elasticity & Materials]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Hooke's Law (metodo)|Hooke's Law]], [[Graph Linearization (metodo)|Graph Linearization]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Spring (object)|Spring]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1-MEjB1NFR3ThjbvH48C9yMIwWe8sNdjn/view)
 
 
 
@@ -1099,21 +836,14 @@ SITUACIONES PROBLEMÁTICAS
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Cefficiente di rottura statica e densità**
+**Coefficiente di attrito statico e densità**
 
-Situazione 1
-Per ciascun compito si deve compiere una breve relazione che contiene i seguenti punti:
+Situazione 1 Per ogni compito, redigere una breve relazione che comprenda i seguenti punti:
 a) Obiettivo
 b) Descrizione del metodo di misurazione (schema).
 c) Valori misurati (tabelle, grafici, ecc.).
 d) Risultato.
-Consigna 1
-Determina il coefficiente di ruggine statico tra una regola e una
-gomma.
-Consigna 2
-Determina la densità di un foglio di carta (utilizzare fogli di carta)
-di massa per metro quadrato conosciuto, ad esempio 70 gr/m2).
-SITUATIONS PROBLEMATIche
+Istruzione 1: determina il coefficiente di attrito statico tra un righello e una gomma. Istruzione 2: determina la densità di un foglio di carta (utilizza fogli di carta con massa per metro quadrato nota, ad esempio 70 g/m²). SITUAZIONI PROBLEMATICHE
 
 22
 
@@ -1125,21 +855,14 @@ SITUATIONS PROBLEMATIche
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Static friction coefficient and density**
+Coefficient of static friction and density
 
-Situation 1
-For each task, prepare a brief report containing the following points:
-(a) Objective
-(b) Description of the measurement method (scheme).
-(c) Measured values (tables, charts, etc.).
-(d) Result
-Consigna 1
-Determine the static friction coefficient between a rule and a
-It's rubber.
-Consignment 2
-Determine the density of a sheet of paper (use sheets of paper)
-of mass per square metre known, e.g. 70 gr/m2).
-Problematic situations
+Situation 1 For each task, prepare a brief report consisting of the following points:
+a) Objective
+b) Description of the measurement method (diagram).
+c) Measured values (tables, graphs, etc.).
+d) Result.
+Task 1: Determine the coefficient of static friction between a ruler and an eraser. Task 2: Determine the density of a sheet of paper (use sheets of paper with a known mass per square meter, for example 70 g/m²). PROBLEMATIC SITUATIONS
 
 22
 
@@ -1220,121 +943,49 @@ pararla con el valor que indica el termómetro áulico.
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Gas (object)|Gas]], [[Manometer (object)|Manometer]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Manometer (object)|Manometer]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1-MEjB1NFR3ThjbvH48C9yMIwWe8sNdjn/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Construzione di un termometro a gas**
+**Costruzione di un termometro a gas**
 
-Situazione 2
-Costruzione di termometro a gas
-Obiettivo
-Costruire un termometro a gas utilizzando elementi facilmente accessibili.
-Breve descrizione
-Un termometro a gas usa come sostanza termometrica un gas. Il Principe
-La funzione di un'unità di gas è che se una determinata quantità di gas è
-Conclusa in un recinto di volume V1, a una pressione P1 e a un temperatore
-Torra T1, viene messa in contatto con un corpo a una temperatura T2, con cui
-raggiunge l'equilibrio termico, subisce un cambiamento di pressione e volume
-(P2 e V2) (vedi figura).
-Supponendo che si tratti di un gas ideale, la variazione di pressione, volume e
-la temperatura soddisfa l'equazione di stato dei gas ideali:
-P V = n R T
-dove P è la pressione del gas, n il numero di molli di gas, V il volume che
-occupi e T la temperatura a cui si trova.
-Quindi, per un numero di molli di gas costante ideale, si ottengono i rapporti
+Situazione 2 Costruzione di un termometro a gas Obiettivo Costruire un termometro a gas utilizzando elementi di facile reperibilità. Breve descrizione Un termometro a gas utilizza un gas come sostanza termometrica. Il principio di funzionamento consiste nel fatto che, se una determinata quantità di gas racchiusa in un contenitore di volume V1, a pressione P1 e a temperatura T1, viene posta a contatto con un corpo a temperatura T2, con il quale raggiunge l'equilibrio termico, subisce una variazione di pressione e di volume (P2 e V2) (vedi figura). Supponendo che si tratti di un gas ideale, la variazione di pressione, volume e temperatura soddisfarà l'equazione di stato dei gas ideali: P V = n R T, dove P è la pressione del gas, n è il numero di moli di gas, V è il volume che esso occupa e T è la temperatura a cui si trova. Pertanto, per un numero costante di moli di gas ideale, vale la relazione
 
-23
-tra le variabili termodinamiche corrispondenti allo stato (1) e allo stato
-do (2):
-Per il caso della figura si risponde che:
-Dove Patm è la pressione atmosferica (1,013 105 Pa), ρ è la densità dell'acqua
-(1,0 g cm-3), g è l'accelerazione della gravità (9,80 m s-2), A è la sezione
-il tubo, h1 e h2 con i livelli di acqua in ogni stato.
-Le conclusioni sono state state state:
-- il numero di persone
-Consigna 1
-Realizzare la costruzione di un dispositivo simile a quello riportato nella figura.
-È importante che il sistema non abbia perdite (usando cera, plastica,
+23 tra le variabili termodinamiche corrispondenti allo stato (1) e allo stato (2): Nel caso della figura, vale che: Dove Patm è la pressione atmosferica (1,013 105 Pa), ρ è la densità dell'acqua (1,0 g cm-3), g è l'accelerazione di gravità (9,80 m s-2), A è la sezione trasversale del tubetto, h1 e h2 sono i livelli dell'acqua in ciascuno stato. Con le considerazioni precedenti, si può giungere alla seguente approssimazione: Compito 1 Realizzare la costruzione di un dispositivo simile a quello della figura. È importante riuscire a far sì che il sistema non abbia “perdite” (utilizzando cera, plas-
 
-24
-il gas, ecc.); cioè non modificare la quantità di gas in clandestinità.
-Elementi che possono risultare utili
-• Un recipiente con copertura (frasco sterile per analisi)
-• Una sorbetta o un tubo fino
-• Plastilina (pacco piccolo)
-• Candela di cera e fosforoV solo sotto la supervisione del procuratore
-- Fessore!
-• Acqua
-• Scaldabagno di acquaV solo sotto la supervisione del professore!
-• Acqua con ghiaccio
-• termometro aulico
-• regola
-• Fascia adesiva di carta (fina)
-• Lapicera (può essere di inchiostro indelebile)
-Consigna 2
-Per effettuare il calibrazione del dispositivo per funzionare come termometro
-tra 0°C e 40°C. Questa calibrazione può essere effettuata con un punto fisso o con
-due valori di temperatura noti.
+24 tilina, ecc.); vale a dire che la quantità di gas racchiusa nell'ambiente non cambi. Elementi che possono risultare utili • Un recipiente con coperchio (barattolo sterile per analisi) • Un sorbetto o un tubetto sottile • Plasticina (pacchetto piccolo) • Candela di cera e fiammiferiV solo sotto la supervisione dell'insegnante! • Acqua • Riscaldatore d'acquaV solo sotto la supervisione dell'insegnante! • Acqua con ghiaccio • Termometro da aula • Righello • Nastro adesivo di carta (sottile) • Penna (può essere a inchiostro indelebile) Istruzione 2 Eseguire la calibrazione del dispositivo affinché funzioni come termometro tra 0°C e 40°C. Questa calibrazione può essere effettuata con un punto fisso o con due valori di temperatura noti.
 
-25
-Consigna 3
-Determinazione della temperatura ambiente con il termometro costruito e con il
-fermarla con il valore indicato dal termometro aulico.
+25 Istruzione 3: determinare la temperatura ambiente con il termometro costruito e confrontarla con il valore indicato dal termometro d'aula.
 
 26
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Gas (object)|Gas]], [[Manometer (object)|Manometer]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Manometer (object)|Manometer]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1-MEjB1NFR3ThjbvH48C9yMIwWe8sNdjn/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Construction of a gas thermometer**
-
-Situation 2
 Construction of a gas thermometer
-Objective
-Construct a gas thermometer using easily accessible elements.
-Brief description
-A gas thermometer uses a gas as the thermometric substance. The operating principle lies in the fact that if a certain amount of gas enclosed in a chamber of volume V1, at a pressure P1 and at a temperature T1, is put in contact with a body at a temperature T2, with which it reaches thermal equilibrium, it undergoes a change in pressure and volume (P2 and V2) (see figure).
-Assuming that it is an ideal gas, the change in pressure, volume and temperature will comply with the ideal gas equation of state:
-P V = n R T where P is the pressure of the gas, n the number of moles of gas, V the volume it occupies and T the temperature at which it is found.
-Thus, for a constant number of moles of ideal gas, the relation is satisfied
 
-23 between the thermodynamic variables corresponding to state (1) and state (2):
-For the case in the figure, the following will hold:
-Where Patm is the atmospheric pressure (1.013 105 Pa), ρ is the density of water (1.0 g cm-3), g is the acceleration due to gravity (9.80 m s-2), A is the cross-sectional area of the small tube, h1 and h2 are the water levels in each state.
-With the above considerations, the following approximation can be reached:
-Task 1
-Build a device similar to the one in the figure.
-It is important to ensure that the system has no "leaks" (using wax, plas-
+Scenario 2: Construction of a Gas Thermometer Objective: To construct a gas thermometer using readily available components. Brief Description: A gas thermometer uses a gas as the thermometric substance. Its operating principle is that if a given quantity of gas confined within a container of volume V1, at pressure P1 and temperature T1, comes into contact with a body at temperature T2 and reaches thermal equilibrium with that body, the gas undergoes a change in pressure and volume (P2 and V2) (see figure). Assuming the gas is an ideal gas, the changes in pressure, volume, and temperature will satisfy the ideal gas equation of state: P V = n R T, where P is the pressure of the gas, n is the number of moles of gas, V is the volume occupied by the gas, and T is the temperature at which the gas is found. Thus, for a constant number of moles of ideal gas, the relationship holds
 
-24 ticine, etc.); that is, that the amount of gas enclosed in the chamber does not change.
-Items that may be useful
-• A container with a lid (sterile jar for analysis)
-• A straw or thin tube
-• Plasticine (small package)
-• Wax candle (candle) and matchesV only under the teacher's supervision!
-• Water
-• Water heaterV only under the teacher's supervision!
-• Water with ice
-• Classroom thermometer
-• Ruler
-• Paper tape (thin)
-• Pen (may be indelible ink)
-Task 2
-Calibrate the device so that it works as a thermometer between 0°C and 40°C. This calibration can be done with one fixed point or with two known temperature values.
+23 among the thermodynamic variables corresponding to state (1) and state (2): In the case of the figure, the following will hold: where Patm is the atmospheric pressure (1.013 × 10^5 Pa), ρ is the density of water (1.0 g cm^-3), g is the acceleration due to gravity (9.80 m s^-2), A is the cross-sectional area of the small tube, and h1 and h2 are the water levels in each state. With the foregoing considerations, the following approximation can be arrived at: Task 1: Construct a device similar to that in the figure. It is important to ensure that the system has no "losses" (using wax, plas-
 
-25
-Task 3
-Determine the ambient temperature with the constructed thermometer and compare it with the value indicated by the classroom thermometer.
+24 tilina, etc.); that is, the amount of gas enclosed in the chamber must not change. Items that may be useful • A container with a lid (sterile jar for analysis) • A straw or thin tube • Plasticine (small pack) • Wax candle and matchesV only under the teacher's supervision! • Water • Water heaterV only under the teacher's supervision! • Water with ice • Classroom thermometer • Ruler • Paper adhesive tape (thin) • Pen (may be an indelible-ink pen) Task 2 Calibrate the device so that it functions as a thermometer between 0°C and 40°C. This calibration can be carried out using a fixed point or two known temperature values.
+
+25 Task 3: Determine the ambient temperature using the constructed thermometer and compare it with the value indicated by the classroom thermometer.
 
 26
+
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Gas (object)|Gas]], [[Manometer (object)|Manometer]], [[Tank-Container (object)|Tank/Container]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1-MEjB1NFR3ThjbvH48C9yMIwWe8sNdjn/view)
 
 
 
@@ -1500,152 +1151,43 @@ das).
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Electroiman, bruciola e legge 1/x3 di un dipolo magnetico**
+Elettromagnete, bussola e legge 1/x3 di un dipolo magnetico
 
-Situazione 3
-Obiettivi
-- Costruire un elettromagneto.
-- Costruire una compassa.
-- Verificare se il modulo di campo di induzione si comporta
-Magnetico prodotto da un dipolo magnetico sull'asse del dipolo magnetico,
-risponde a una legge del tipo 1/x3.
-Breve descrizione
-Un elettromagnetico è un dispositivo per ottenere un campo di
-Induzione magnetica B. Una configurazione normale consiste in un clavo di
-rro (o qualsiasi altro materiale ferromagnetico) su cui è stato ripiegato un
-numero di giri di filo di rame (vedere figura 1).
-Quando la bobina è collegata a una fonte di tensione, il corrente elettrica
-che circola attraverso di essa produce un campo di induzione magnetica. Campo B
-che si ottiene con un elettromagneto dipende dalla configurazione geomagnetica
-Metrica utilizzata; nel caso descritto sopra (chiave e bobina) è simile a quello
-di un dipolo magnetico.
+Situazione 3 Obiettivi - Costruire un elettromagnete. - Costruire una bussola. - Verificare se il comportamento del modulo del campo di induzione magnetica prodotto da un dipolo magnetico sull'asse dello stesso segue una legge del tipo 1/x3. Breve descrizione Un elettromagnete è un dispositivo mediante il quale si ottiene un campo di induzione magnetica B. Una configurazione usuale consiste in un chiodo di ferro (o di qualche altro materiale ferromagnetico) sul quale sono state avvolte un certo numero di spire di filo di rame (vedi figura 1). Quando la bobina viene collegata a una sorgente di tensione, la corrente elettrica che vi circola produce un campo di induzione magnetica. Il campo B ottenuto mediante un elettromagnete dipende dalla configurazione geometrica utilizzata; nel caso di quella descritta sopra (chiodo e bobina), è simile a quello di un dipolo magnetico.
 
-27
-Figura 1
-Il modulo del campo di induzione magnetica, B, prodotto da un dipolo mag-
-Il modulo Pm è un modulo di linea di linea con il modulo di direzione del dipolo e con un
-per x, è dato:
-La direzione del vettore di campo di induzione magnetica in questo caso è quella del
-L'asse x.
-Una compassa è un strumento per determinare la
-reczione nord-sud (N-S) sulla superficie terrestre; in generale, può essere usato
-Per determinare la direzione, a un determinato punto, di un campo di in-
-qualsiasi conduzione magnetica. Consiste in un aglio magnetico che può
+27 Figura 1 Il modulo del campo di induzione magnetica, B, prodotto da un dipolo magnetico di modulo Pm lungo la direzione dell'asse del dipolo e a una distanza x, è dato da: In questo caso, la direzione del vettore campo di induzione magnetica è quella dell'asse x. Una bussola è uno strumento mediante il quale si può determinare la direzione nord-sud (N-S) sulla superficie terrestre; in generale, si può usare per determinare la direzione, in un punto determinato, di un qualsiasi campo di induzione magnetica. Consiste in un ago magnetizzato che può
 
-28
-girare liberamente, orientandosi così nella direzione del campo di induzione
-Magnetico.
-Figura 2
-Consigna 1
-a) Costruire un elettromagneto simile a quello di cui alla figura 1,
-con una bobina di almeno 30 giri di filo.
+28 ruota liberamente, per cui si orienta nella direzione del campo di induzione magnetica. Figura 2 Istruzione 1
+a) Realizzare la costruzione di un elettromagnete simile a quello della figura 1,
+con una bobina di almeno 30 spire di filo.
 b) Verificare il funzionamento! Descrivere la procedura utilizzata.
-Elementi che possono risultare utili
-- Un chiodo lungo circa 5 centimetri.
-- fine fili di rame (filamenti di fili elettrici, fili di fiocco di rame)
-di ferro, ecc.), circa 1 m.
-- Fascia adesiva di carta.
-- Cable conduttori per le connessioni elettriche.
-- Batteria di 1,5 V (possibile tipo A e nuova).
+Elementi che possono risultare utili - Un chiodo lungo circa 5 cm. - Filo di rame sottile (fili di cavi elettrici, filo smaltato di bobine, ecc.), circa 1 m. - Nastro adesivo di carta. - Cavi conduttori per collegamenti elettrici. - Pila da 1,5 V (se possibile, tipo A e nuova).
 
-29
-Nota:
-È importante che le rotte di filo che si rotolano non si tagliino.
-circolano tra loro, non con il chiodo. Per questo, in caso di non uso di alam-
-Se il cui prodotto è stato smaltito, si consiglia di coprire il chiodo con un isolante (cintura di
-La produzione di fili di fili di fiocco è stata effettuata con un numero di fili di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco di fiocco.
-non sono separati tra loro.
-Consigna 2
-a) Costruire una compassa simile a quella di cui alla figura 2.
+29 Nota: È importante che le spire di filo avvolte non vadano in cortocircuito tra loro né con il chiodo. A tal fine, se non si utilizza filo smaltato, si raccomanda di coprire il chiodo con un materiale isolante (nastro di carta o carta) e di fare attenzione che le spire di filo siano e rimangano separate tra loro. Istruzione 2
+a) Realizzare la costruzione di una bussola simile a quella della figura 2.
 b) Verificare il funzionamento! Descrivere la procedura utilizzata.
-Elementi che possono risultare utili
-- un coperchio o un recipiente di scarsa profondità e non metallico (per esempio:
-con un'apertura di flacone sterile per analisi).
-- Un pinne magnetizzato.
-- Un pezzo di carta .
-- L'acqua.
-Nota: Magnetizzare la pinna utilizzando l'elettromagnetico. Per questo compito è necessario
-la testa del pince sopra la testa del chiodo/nucleo dell'elec-
-Troimán (con l'ultimo in funzione).
+Elementi che possono risultare utili - Un coperchio o un recipiente poco profondo e non metallico (ad esempio, il coperchio di un barattolo sterile per analisi). - Un spillo magnetizzato. - Un pezzettino di carta - Acqua. Note: Magnetizzi lo spillo utilizzando l'elettromagnete. Per questo compito, deve appoggiare la testa dello spillo sulla testa del chiodo/nucleo dell'elettromagnete (con quest'ultimo in funzione).
 
-30
-È importante che la ago possa ruotare liberamente; per questo, utilizzare un
-un pezzo di carta per sistemarla, che fluttuerà su una superficie
-dell'acqua. Né l'ago né la barca (papillone) devono toccare il bordo di
-la cucina.
-Consigna 3
-- Verificare che il modulo del campo di induzione magnetica B sia
-La velocità dell'asse dell'elettromagnetico varia con la distanza di un dipolo
-magnetico, questo è:
-Elementi che possono risultare utili
-- La compassa costruita.
-- L'elettromagneto costruito.
-- Foglie bianche.
-- Papero millimetrico.
-- Regola.
-- Una penna.
+30 È importante che l'ago possa ruotare liberamente; a tal fine, utilizzi un pezzettino di carta per appoggiarlo: esso galleggerà sulla superficie dell'acqua. Né l'ago né la barchetta (il pezzettino di carta) devono toccare il bordo della vaschetta. Compito 3 - Verificare che il modulo del campo di induzione magnetica B lungo l'asse dell'elettromagnete vari con la distanza come quello di un dipolo magnetico, cioè: Elementi che possono risultare utili - La bussola costruita. - L'elettromagnete costruito. - Fogli bianchi. - Carta millimetrata. - Righello. - Matita.
 
-31
-Per effettuare la verifica, inserite l'asse dell'elettromagnetico perpendicolare al
-Il campo magnetico terrestre e su un piano parallelo alla superficie terrestre.
-In questo modo, la presenza del campo di elettromagneto sommato vettoriale
-La mente terrestre produrrà un deviamento della ago rispetto alla direzione
-Il settore della pesca è stato sviluppato nel corso del periodo di tre anni. Il tangente trigonometrico dell'angolo (α) tra l'ago
-e la direzione nord-sud è proporzionale al campo di induzione magnetica pro-
-- Sotto l'elettroimano. Determina la tangente di α per differenti distanze
-C'è un'espressione di x tra l'elettromagneto e l'ago della compassa.
-Procedura suggerita
-a) appoggia la scheda su un'estremità di una foglia di carta di tale tipo;
-il lato corto sia allineato all'indirizzo N-S. Collacciate.
-con un'adesiva, il foglio alla tavola e il marchio sulla foglia
-Ritorno la cucina della compassa.
-b) Segna un retto che contiene l'ago e un retto perpendicolare
-Colla che passa attraverso il centro dell'ago e sia parallela al lato lungo
-di pagina (indirizzo E-O). Il punto di intersezione è l'origine del
-sistema di coordinate da utilizzare.
-c) appoggia l'elettromagnetico sulla linea E-O, a una distanza x dal centro
-Trova il ago e accendi. Verificare che la ago si riorienti e
+31 Paragrafo: per effettuare la verifica, posizionare l'asse dell'elettromagnete perpendicolarmente al campo magnetico terrestre e su un piano parallelo alla superficie terrestre. In questo modo, la presenza del campo dell'elettromagnete, sommata vettorialmente a quello terrestre, produrrà una deviazione dell'ago rispetto alla direzione nord-sud (N-S). La tangente trigonometrica dell'angolo (α) tra l'ago e la direzione nord-sud è proporzionale al campo di induzione magnetica prodotto dall'elettromagnete. Determinare la tangente di α per diverse distanze x tra l'elettromagnete e l'ago della bussola. Procedura suggerita
+a) Appoggi la "bussola" su un'estremità di un foglio di carta in modo ta-
+Nera, in modo che il lato corto risulti allineato con la direzione N-S. Incolla il foglio al tavolo con del nastro adesivo e traccia sul foglio il contorno della coppa della bussola.
+b) Tracci una retta che "contenga" l'ago e una retta perpendi-
+Assicurarsi che passi per il centro dell'ago e sia parallela al lato lungo della lama (direzione E-O). Il punto di intersezione è l'origine del sistema di coordinate che sarà utilizzato.
+c) Appoggi l'elettromagnete sulla linea E-O, a una distanza x dal cen-
+Trova l'ago e accendilo. Verifica che l'ago si riorienti e
 
-32
-segna la posizione dell'elettromagnetico.
-Figura 3
-d) Tracciare una retta che contiene l'ago. Per questo supporta la regola
-sulla cucina nella direzione dell'ago (non commettere errori di pa-
-- Smettila di spegnere l'elettromagnetico, segna la retta sulla carta.
+32 indica la posizione dell'elettromagnete. Figura 3
+d) Tracciate una retta che "contenga" l'ago. A tale scopo, appoggiate il righello.
+Sopra la vaschetta, nella direzione dell'ago (non commettere errori di parallasse), scollega l'elettromagnete e traccia la retta sul foglio.
 e) A partire dai cateti (h e h*) del triangolo determinato dalla retta
 
-33
-(b) e (d) e un bordo della foglia, determinare il tempo di
-persone dell'angolo tra la direzione dell'ago in presenza dell'elettromane
-e l'indirizzo N-S.
-Figura 4
-f) Contiene in una tabella i valori di tg α e di x corrispondenti.
+33 tra la traccia in b) e la traccia in d) e un bordo del foglio, determini la tangente dell'angolo tra la direzione dell'ago in presenza dell'elettromagnete e la direzione N-S. Figura 4 f) Riporti in una tabella i valori di tg α e di x corrispondenti.
 
-34
-Ripete la procedura di c), d), e) e f) per le diverse posizioni (x) del
-- Un elettromagnetico.
-g) Fate un grafico (1/x3 vs tg α). Verificare che il comportamento sia lineare
-Al, in tal caso, aggiusta una retta.
-Raccomandazioni
-- Utilizzare nel compasso un livello di acqua del 5 mm al di sopra del
-La misurazione della superficie del foglio di carta, per considerare che l'ago magneto e il
-L'asse dell'elettromagnetico sono nello stesso piano.
-- Neppure la ago neppure il papillone devono toccare il bordo del cubo.
-ta.
-- Per determinare la direzione della ago, usa la regola come guida e
-traccia la retta che contiene l'ago sulla base.
-- Misura le distanze dalla testa del chiodo al centro del...
-file e lasciateli stabili sul foglio di base.
-- Tieni la pila lontana dalla compassa per tutto l'esperimento.
-- Usa cavi di connessione all'elettromagnetico abbastanza lunghi.
-- Smettila di attaccare la pila dopo ogni misurazione.
-- Lavoro su un tavolo che non ha parti ferromagnetiche, o con
-l'elettromagnetico e la compassa abbastanza lontani da tali parti.
+34 Ripeta la procedura di c), d), e) e f) per diverse posizioni (x) dell'elettromagnete. g) Tracci un grafico (1/x3 vs tg α). Verifichi se il comportamento è lineare; in tal caso, adatti una retta. Raccomandazioni - Nella bussola, utilizzi un livello dell'acqua dell'ordine di 5 mm sopra il livello del foglio di carta, per considerare che l'ago magnetizzato e l'asse dell'elettromagnete si trovino nello stesso piano. - Né l'ago né il conetto (pezzetto di carta) devono toccare il bordo della vaschetta. - Per determinare la direzione dell'ago, utilizzi la riga come guida e tracci la retta che "contiene" l'ago sul foglio di base. - Misuri le distanze dalla testa del chiodo al centro dell'spillo e le lasci segnate sul foglio di base. - Mantenga la pila lontana dalla bussola per tutta la durata dell'esperimento. - Utilizzi cavi di collegamento all'elettromagnete sufficientemente lunghi. - Scolleghi la pila dopo ogni misurazione. - Lavori su un tavolo privo di parti ferromagnetiche, oppure con l'elettromagnete e la bussola sufficientemente lontani da tali parti.
 
-35
-- Dopo ogni misura, verificate che l'ago della compassa sia in posizione...
-Il punto di partenza è il punto di partenza.
-- (Das)
+35 - Dopo ogni misurazione, verificare che l'ago della bussola si trovi nella posizione originale (con il centro all'origine delle coordinate).
 
 **Topic:** [[Magnetism]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -1655,92 +1197,49 @@ Il punto di partenza è il punto di partenza.
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Electromagnet, compass and 1/x3 law of a magnetic dipole**
+Electromagnet, compass, and the 1/x³ law of a magnetic dipole
 
-Situation 3
-Objectives
-- Build an electromagnet.
-- Build a compass.
-- Verify whether the behavior of the magnitude of the magnetic induction field produced by a magnetic dipole on its axis follows a law of the type 1/x3.
-Brief description
-An electromagnet is a device by means of which a magnetic induction field B is obtained. A usual configuration consists of an iron nail (or some other ferromagnetic material) on which a certain number of turns of copper wire has been wound (see figure 1).
-When the coil is connected to a voltage source, the electric current flowing through it produces a magnetic induction field. The field B obtained by means of an electromagnet depends on the geometric configuration used; in the case described above (nail and coil) it is similar to that of a magnetic dipole.
+Scenario 3 Objectives - Build an electromagnet. - Build a compass. - Verify whether the behavior of the magnitude of the magnetic induction field produced by a magnetic dipole along the dipole's axis follows a law of the 1/x³ type. Brief Description An electromagnet is a device used to obtain a magnetic induction field B. A common configuration consists of an iron nail (or some other ferromagnetic material) around which a certain number of turns of copper wire have been wound (see Figure 1). When the coil is connected to a voltage source, the electric current flowing through it produces a magnetic induction field. The field B obtained by means of an electromagnet depends on the geometric configuration used; in the case of the one described above (nail and coil), it is similar to that of a magnetic dipole.
 
-27
-Figure 1
-The magnitude of the magnetic induction field, B, produced by a magnetic dipole of magnitude Pm along the direction of the dipole axis and at a distance x, is given by:
-The direction of the magnetic induction field vector in this case is that of the x-axis.
-A compass is an instrument by means of which the north-south (N-S) direction can be determined on the Earth's surface; in general, it can be used to determine the direction, at a given point, of any magnetic induction field. It consists of a magnetized needle that can
+27 Figure 1 The magnitude of the magnetic induction field, B, produced by a magnetic dipole of magnitude Pm along the dipole axis direction and at a distance x is given by: In this case, the direction of the magnetic induction field vector is that of the x-axis. A compass is an instrument by which the north-south (N-S) direction on the Earth's surface can be determined; in general, it can be used to determine the direction, at a given point, of any magnetic induction field. It consists of a magnetized needle that can
 
-28 rotate freely, so it orients itself in the direction of the magnetic induction field.
-Figure 2
-Task 1
-a) Carry out the construction of an electromagnet similar to the one in Figure 1, with a coil of at least 30 turns of wire.
+28 rotates freely, so it aligns in the direction of the magnetic induction field. Figure 2 Task 1
+a) Construct an electromagnet similar to the one in Figure 1,
+With a coil of at least 30 turns of wire.
 b) Verify its operation! Describe the procedure used.
-Elements that may be useful
-- A nail about 5 cm long.
-- Thin copper wire (threads from electrical cables, enameled wire from coils, etc.), approximately 1 m.
-- Paper adhesive tape.
-- Conductive cables for electrical connections.
-- 1.5 V battery (if possible type A and new).
+Potentially useful items - A nail about 5 cm long. - Fine copper wire (electrical cable strands, enameled wire from coils, etc.), about 1 m. - Paper adhesive tape. - Conductive wires for electrical connections. - A 1.5 V battery (preferably type A and new).
 
-29
-Note:
-It is important that the turns of wire that are wound do not short-circuit with each other or with the nail. For this, if enameled wire is not used, it is recommended to cover the nail with an insulator (paper tape or paper) and to ensure that the turns of wire are and remain separated from each other.
-Instruction 2
-a) Carry out the construction of a compass similar to the one in figure 2.
+29 Note: It is important that the wire turns being wound do not short-circuit with each other or with the nail. To this end, if enameled wire is not used, it is recommended to cover the nail with an insulating material (paper tape or paper) and to ensure that the wire turns are and remain separated from one another. Task 2
+a) Construct a compass similar to the one in Figure 2.
 b) Verify its operation! Describe the procedure used.
-Elements that may be useful
-- A shallow, non-metallic lid or container (for example, the lid of a sterile jar for analysis).
-- A magnetized pin.
-- A small piece of paper
-- Water.
-Notes: Magnetize the pin using the electromagnet. For this task, you must rest the head of the pin on the head of the nail/core of the electromagnet (with the latter in operation).
+Useful items - A lid or a shallow, non-metallic container (for example, the lid of a sterile jar for analysis). - A magnetized pin. - A small piece of paper - Water. Notes: Magnetize the pin using the electromagnet. For this task, you must place the head of the pin on the head of the nail/core of the electromagnet (with the latter in operation).
 
-30
-It is important that the needle can rotate freely; for this, use a small piece of paper to seat it, which will float on a water surface. Neither the needle nor the little boat (small paper) should touch the edge of the container.
-Instruction 3
-- Verify that the magnitude of the magnetic induction field B along the axis of the electromagnet varies with distance like that of a magnetic dipole, that is:
-Elements that may be useful
-- The compass constructed.
-- The electromagnet constructed.
-- Blank sheets.
-- Graph paper.
-- Ruler.
-- Pencil.
+30 It is important that the needle can rotate freely; to achieve this, use a small piece of paper to support it—the paper will float on a water surface. Neither the needle nor the little boat (the small piece of paper) must touch the edge of the tray. Task 3 - Verify that the magnitude of the magnetic induction field B along the axis of the electromagnet varies with distance in the same way as that of a magnetic dipole, that is: Elements that may be useful - The compass that has been built. - The electromagnet that has been built. - Blank sheets of paper. - Graph paper. - Ruler. - Pencil.
 
-31
-To carry out the verification, place the axis of the electromagnet perpendicular to the Earth's magnetic field and on a plane parallel to the Earth's surface.
-In this way, the presence of the electromagnet's field added vectorially to the Earth's field will produce a deflection of the needle with respect to the north-south (N-S) direction. The trigonometric tangent of the angle (α) between the needle and the north-south direction is proportional to the magnetic induction field produced by the electromagnet. Determine the tangent of α for different distances x between the electromagnet and the compass needle.
-Suggested procedure
-a) Place the "compass" on one end of a sheet of paper in such a way that the short side is aligned with the N-S direction. Tape the sheet to the table and mark on the sheet the outline of the compass housing.
-b) Mark a line that "contains" the needle and a perpendicular line that passes through the center of the needle and is parallel to the long side of the sheet (E-W direction). The point of intersection is the origin of the coordinate system that will be used.
-c) Place the electromagnet on the E-W line, at a distance x from the center of the needle, and turn it on. Verify that the needle reorients and
+31 To perform the verification, position the axis of the electromagnet perpendicular to the Earth's magnetic field and on a plane parallel to the Earth's surface. In this way, the presence of the electromagnet's field, when vectorially added to the Earth's field, will cause the needle to deviate from the north-south (N-S) direction. The trigonometric tangent of the angle (α) between the needle and the north-south direction is proportional to the magnetic flux density produced by the electromagnet. Determine the tangent of α for different distances x between the electromagnet and the compass needle. Suggested procedure
+a) Place the "compass" on one end of a sheet of paper in such a ma-
+Make sure the short side is aligned with the N-S direction. Using adhesive tape, stick the sheet to the table and mark the outline of the compass bowl on the sheet.
+b) Mark a line that "contains" the needle and a perpendicular line-
+Ensure that it passes through the center of the needle and is parallel to the long side of the blade (E-W direction). The point of intersection is the origin of the coordinate system to be used.
+c) Place the electromagnet on the E-O line, at a distance x from the cen-
+Turn the needle and turn it on. Verify that the needle reorients and
 
-32 mark the position of the electromagnet.
-Figure 3
-d) Draw a straight line that "contains" the needle. To do this, rest the ruler on the tray in the direction of the needle (do not make parallax errors), disconnect the electromagnet, mark the line on the paper.
-e) From the legs (h and h*) of the triangle determined by the line
+32 marks the position of the electromagnet. Figure 3
+d) Draw a straight line that "contains" the needle. To do this, place the ruler against it.
+On the trough, in the direction of the needle (do not make parallax errors), disconnect the electromagnet, and mark the straight line on the paper.
+e) Starting from the legs (h and h*) of the triangle determined by the line
 
-33 drawn in b) and by the one drawn in d) and an edge of the sheet, determine the tangent of the angle between the direction of the needle in the presence of the electromagnet and the N-S direction.
-Figure 4
-f) Record in a table the corresponding values of tg α and of x.
+Using the line drawn in b) and the line drawn in d), and an edge of the sheet, determine the tangent of the angle between the direction of the needle in the presence of the electromagnet and the N-S direction. Figure 4 f) Record the corresponding values of tg α and x in a table.
 
-34
-Repeat the procedure from c), d), e) and f), for different positions (x) of the electromagnet.
-g) Make a graph (1/x3 vs tan α). Verify whether the behavior is linear; if so, fit a straight line.
-Recommendations
-- Use a water level on the compass of about 5 mm above the level of the sheet of paper, so that the magnetized needle and the axis of the electromagnet are considered to be in the same plane.
-- Neither the needle nor the small boat (little paper) should touch the edge of the tray.
-- To determine the direction of the needle, use the ruler as a guide and draw the straight line that "contains" the needle on the base paper.
-- Measure the distances from the head of the nail to the center of the pin and leave them marked on the base paper.
-- Keep the battery away from the compass throughout the experiment.
-- Use connecting wires to the electromagnet that are sufficiently long.
-- Disconnect the battery after each measurement.
-- Work on a table that does not have ferromagnetic parts, or with the electromagnet and the compass sufficiently far from such parts.
+34 Repeat the procedure of c), d), e), and f) for different positions (x) of the electromagnet. g) Plot a graph (1/x3 vs tg α). Check whether the behavior is linear; if so, fit a straight line. Recommendations - On the compass, use a water level such that the water surface is about 5 mm above the level of the sheet of paper, so that the magnetized needle and the axis of the electromagnet can be considered to lie in the same plane. - Neither the needle nor the little paper boat should touch the edge of the tray. - To determine the direction of the needle, use the ruler as a guide and draw on the base paper the straight line that "contains" the needle. - Measure the distances from the head of the nail to the center of the pin and mark them on the base paper. - Keep the battery away from the compass throughout the experiment. - Use connection cables to the electromagnet that are long enough. - Disconnect the battery after each measurement. - Work on a table that has no ferromagnetic parts, or keep the electromagnet and the compass sufficiently far away from such parts.
 
-35
-- After each measurement, verify that the compass needle is located in the original position (with the center at the origin of coordinates).
+35 - After each measurement, verify that the compass needle is in its original position (with its center at the origin of coordinates).
+
+**Topic:** [[Magnetism]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Solenoid (object)|Solenoid]], [[Magnetic Dipole (object)|Magnetic Dipole]], [[Battery (object)|Battery]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1-MEjB1NFR3ThjbvH48C9yMIwWe8sNdjn/view)
 
 
 
@@ -1830,111 +1329,45 @@ dad aparente (abscisa)”.
 
 **Determinazione dell'angolo di riposo dei materiali granulari**
 
-Situazione 4
-Determinazione dell'angolo di riposo dei materiali granulari.
-Elementi disponibili
-- Acrilico (custodia per CD).
-- Nastro adesivo di carta.
-- Un pennarello (possibilmente indelebile).
-- Una riga, goniometro.
-- Fogli bianchi, matita.
-- Un taglierino o coltello (per tagliare le alette di acrilico). Ricordare che il suo uso è pericoloso e bisogna prestare la massima attenzione; se possibile questo compito deve essere supervisionato dal docente.
-- Un piccolo imbuto di plastica o di carta.
-- Sale fino, medio (da griglia) e grosso.
+Situazione 4 Determinazione dell'angolo di riposo dei materiali granulari. Elementi disponibili: - Acrilico (custodia per CD). - Nastro adesivo di carta. - Un pennarello (preferibilmente indelebile). - Una riga, un goniometro. - Fogli bianchi, una matita. - Un taglierino o un coltello (per tagliare le linguette di acrilico). Ricordare che il loro uso è pericoloso e occorre prestare la massima attenzione; se possibile, questo compito deve essere supervisionato dall'insegnante. - Un piccolo imbuto di plastica o di carta. - Sale fine, medio-fine (da griglia) e grosso.
 
-36
-- Zucchero.
-- Bilancia (opzionale).
-Consegna 1
-- Montare l'apparecchio di misura (cella di Hele-Shaw).
-Procedimento
-1. Smontare la custodia del CD, conservando solo le facce trasparenti (vedi figura 1).
-Figura 1
+36 - Zucchero. - Bilancia (opzionale). Istruzione 1 - Assemblare l'apparecchio di misurazione (celletta di Hele-Shaw). Procedura 1. Smontare la scatola dei CD, tenendo solo le facce trasparenti (vedere la figura 1). Figura 1
 
-37
-2. Con il taglierino, facendo pressione, tagliare le alette di acrilico che si trovano al suo interno (quelle che sostenevano la plastica su cui è appoggiato il CD).
-3. Tagliare la striscia delle piastre che corrisponde alle alette dove si trovano le "cerniere" della custodia. Questo compito è difficile e può essere pericoloso, chiedere la consulenza del professore.
-4. Unire entrambe le piastre, come se si dovesse rimontare la custodia. Fissarla e sigillare i bordi (tranne l'apertura) con il nastro adesivo di carta (vedi figura 2).
-Figura 2
+37 2. Con la trincetta, esercitando pressione, tagli le linguette in acrilico che si trovano all'interno (quelle che tenevano il plastica su cui poggia il CD). 3. Tagli la striscia delle piastre corrispondente alle linguette in corrispondenza delle "cerniere" della scatola. Questo compito è difficile e può essere pericoloso; chieda il parere dell'insegnante. 4. Unisca le due piastre, come se stesse rimontando la scatola. Fissi la struttura e sigilli i bordi (tranne l'apertura) con il nastro adesivo di carta (vedi figura 2). Figura 2
 
-38
-Quesito 2
-- Determinare l'angolo di riposo di materiali granulari.
-Procedimento
-Determinare l'angolo di riposo del sale fino.
-5. Caricare la "cella" con sale fino (mediante l'imbuto) fino a circa la metà della sua altezza (vedere figura 3a).
-6. Senza che se ne perda il contenuto, ruotare la cella fino a ottenere che si formi una superficie piana orizzontale (vedere figura 3b).
-7. Riportare la cella nella posizione di lavoro, ruotandola delicatamente. (vedere figura 3c).
-8. Determinare l'angolo di riposo del sale fino.
-9. Ripetere questo procedimento almeno 10 volte.
+38 Istruzione 2 - Determinare l'angolo di riposo dei materiali granulari. Procedura: determinare l'angolo di riposo del sale fine. 5. Caricare la "celletta" con sale fine (tramite l'imbuto) fino a circa metà della sua altezza (vedi figura 3a). 6. Senza far fuoriuscire il contenuto, ruotare la celletta finché non si forma una superficie piana orizzontale (vedi figura 3b). 7. Riportare la celletta nella posizione di lavoro, ruotandola delicatamente (vedi figura 3c). 8. Determinare l'angolo di riposo del sale fine. 9. Ripetere questa procedura almeno 10 volte.
 
-39
-Quesito 3
-- Determinare l'angolo di riposo del sale semigrosso (da griglia), del sale grosso e dello zucchero.
-Quesito 4
-- Determinare la densità apparente di ciascuno dei "sali" usati e, inoltre, quella dello zucchero.
-10. Riempire con sale un recipiente di volume noto.
-11. Determinare la massa di sale impiegata per riempire il recipiente.
-12. Calcolare la densità apparente dei materiali granulari che ha usato (sale, ecc.).
-Quesito 5
-- Realizzare un grafico "angolo di riposo (ordinata) rispetto alla densità apparente (ascissa)".
+39 Istruzione 3 - Determinare l'angolo di riposo del sale a grana fine (da griglia), del sale grosso e dello zucchero. Istruzione 4 - Determinare la densità apparente di ciascuno dei "sali" utilizzati e anche quella dello zucchero. 10. Riempire con il sale un recipiente di volume noto. 11. Determinare la massa di sale impiegata per riempire il recipiente. 12. Calcolare la densità apparente dei materiali granulari utilizzati (sale, ecc.). Istruzione 5 - Realizzare un grafico "angolo di riposo (ordinata) in funzione della densità apparente (ascissa)".
 
 40
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Statistical Averaging (metodo)|Statistical Averaging]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1-MEjB1NFR3ThjbvH48C9yMIwWe8sNdjn/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Determination of the angle of repose of granular materials**
+Determination of the angle of repose of granular materials
 
-Situation 4
-Determination of the angle of repose of granular materials.
-Available elements
-- Acrylic (CD case).
-- Paper adhesive tape.
-- A marker (preferably indelible).
-- A ruler, protractor.
-- Blank sheets, pencil.
-- A utility knife or knife (to cut the acrylic tabs). Re- member that its use is dangerous and you must take the utmost care; if possible this task should be supervised by the teacher.
-- A small plastic or paper funnel.
-- Fine, medium (grill) and coarse salt.
+Scenario 4: Determination of the angle of repose of granular materials. Available items: acrylic (CD case); paper adhesive tape; a marker (preferably indelible); a ruler and a protractor; blank sheets and a pencil; a utility knife or a knife (to cut the acrylic tabs). Remember that using it is dangerous and you must take the utmost care; if possible, this task should be supervised by the instructor; a small plastic or paper funnel; fine, medium-fine (grill-seasoning), and coarse salt.
 
-36
-- Sugar.
-- Scale (optional).
-Instruction 1
-- Assemble the measuring device (Hele-Shaw cell).
-Procedure
-1. Disassemble the CD case, keeping only the transparent faces (see figure 1).
-Figure 1
+36 - Sugar. - Balance (optional). Task 1 - Assemble the measuring apparatus (Hele-Shaw cell). Procedure 1. Disassemble the CD case, keeping only the transparent faces (see Figure 1). Figure 1
 
-37
-2. With the utility knife, applying pressure, cut the acrylic tabs inside it (the ones that held the plastic on which the CD rests).
-3. Cut the strip of the plates that corresponds to the tabs where the "hinges" of the case are. This task is difficult and can be dangerous, ask the teacher for advice.
-4. Join both plates, as if you were going to reassemble the case. Secure it and seal the edges (except the mouth) with the paper adhesive tape (see figure 2).
-Figure 2
+37 2. Using the utility knife and applying pressure, cut the acrylic tabs inside it (the ones that held the plastic on which the CD rests). 3. Cut the strip of the plates corresponding to the tabs where the box's "hinges" are located. This task is difficult and may be dangerous; seek the teacher's advice. 4. Join the two plates together as if you were reassembling the box. Secure it and seal the edges (except the opening) with the paper adhesive tape (see Figure 2). Figure 2
 
-38
-Task 2
-- Determine the angle of repose of granular materials.
-Procedure
-Determine the angle of repose of fine salt.
-5. Load the "cell" with fine salt (using the funnel) to approximately half its height (see figure 3a).
-6. Without losing its contents, rotate the cell until a flat horizontal surface is formed (see figure 3b).
-7. Return the cell to the working position, rotating it gently. (see figure 3c).
-8. Determine the angle of repose of the fine salt.
-9. Repeat this procedure at least 10 times.
+38 Instruction 2 - Determine the angle of repose of granular materials. Procedure: Determine the angle of repose of fine salt. 5. Fill the "cell" with fine salt (using the funnel) to approximately half of its height (see Figure 3a). 6. Without losing its contents, rotate the cell until a flat horizontal surface is formed (see Figure 3b). 7. Return the cell to the working position by rotating it gently (see Figure 3c). 8. Determine the angle of repose of the fine salt. 9. Repeat this procedure at least 10 times.
 
-39
-Task 3
-- Determine the angle of repose of medium-fine salt (grill salt), coarse salt and sugar.
-Task 4
-- Determine the apparent density of each of the "salts" used and also that of the sugar.
-10. Fill a container of known volume with salt.
-11. Determine the mass of salt used to fill the container.
-12. Calculate the apparent density of the granular materials you used (salt, etc.).
-Task 5
-- Prepare a graph "angle of repose (ordinate) versus apparent density (abscissa)".
+39 Task 3 - Determine the angle of repose of fine table salt (grill salt), coarse salt, and sugar. Task 4 - Determine the bulk density of each of the "salts" used and also that of sugar. 10. Fill a container of known volume with salt. 11. Determine the mass of salt used to fill the container. 12. Calculate the bulk density of the granular materials you used (salt, etc.). Task 5 - Prepare a graph of "angle of repose (ordinate) versus bulk density (abscissa)".
 
 40
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Statistical Averaging (metodo)|Statistical Averaging]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1-MEjB1NFR3ThjbvH48C9yMIwWe8sNdjn/view)
 
 
 
@@ -2035,85 +1468,23 @@ pendiente con la que se ha puesto la chapa).
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Studiare la potenza calorica di una vela**
+**Studiare la potenza termica di una candela**
 
-Situazione 5
-Obiettivo
-- Studiare la potenza calorica di una candela.
-Breve descrizione
-Una candela è un cilindro di cera con
-un pavillo sull'asse per poterlo
-In questo caso, la
-combustione della cera irradiare luce e
-caldo.
-La fiamma della candela ha diversi
-temperature (vedi figura 1) e radiazioni
-calore e luce in tutte le direzioni. Senza
-Tuttavia, il meccanismo di
-La temperatura è molto alta, il calore fluisce principalmente
-in direzione verticale (all'interno del
-- punta la fiamma).
-Il flusso di calore emesso dalla candela in
-la direzione del suo orizzonte verticale può essere studiata mediante il dispositivo che
+Situazione 5 Obiettivo - Studiare la potenza termica di una candela. Breve descrizione Una candela è un cilindro di cera con uno stoppino sull'asse, in modo che possa essere accesa e, a seguito della combustione della cera, irradia luce e calore. La fiamma della candela ha temperature diverse (vedi figura 1) e irradia calore e luce in tutte le direzioni. Tuttavia, per effetto del meccanismo di convezione, il calore fluisce principalmente in direzione verticale (verso la direzione in cui punta la fiamma). Il flusso di calore emesso dalla candela in direzione del suo asse (verticale) può essere studiato mediante il dispositivo che
 
-41
-La figura 2 è illustrata. El
-La stessa consiste in un cubito di
-ghiaccio appoggiato su una lastra
-metallo sottile, che è leggero...
-mente inclinata. Sotto
-la lamiera e in coincidenza con
-un'asse che passa attraverso il centro del
-Il cesto si pone la candela. La lampada
-- E' a un po' di distanza da questa...
-- La mia. Al di là
-Sotto la lamina si trova una
-Seringa graduata, senza embolio e
-con l'estremità fine (dove va la
-- il punto di riferimento è il punto di riferimento
-- (Sono stato inserito da un test).
-Acqua prodotta dalla fusione
-La produzione di ghiaccio viene raccolta in
-La circolazione della spina è determinata.
-- Va bene. Determinando che va in fun-
-La temperatura del ghiaccio (80 cal/g) è la temperatura del ghiaccio latente.
+41 è schematizzato nella figura 2. Esso consiste in un cubetto di ghiaccio, appoggiato su una sottile lamiera metallica leggermente inclinata. Sotto la lamiera e in corrispondenza di un asse che passa per il centro del cubetto viene collocata la candela. La fiamma di quest'ultima si trova a una distanza d dalla lamiera. All'estremità inferiore della lamiera è posta una siringa graduata, senza stantuffo e con l'estremità sottile (quella in cui va l'ago) tappata (potrebbe essere sostituita da una provetta). L'acqua prodotta dallo scioglimento del ghiaccio viene raccolta nella siringa e ne viene determinato il volume Va. Determinando Va in funzione del tempo (t) e conoscendo il calore latente del ghiaccio (80 cal/g), si può
 
-42
-Calcolare la quantità di energia per unità di tempo (potenza) che ha portato
-Gente di ghiaccio proveniente dalla vela.
-Consigne
-(a) Indicare alcune delle ipotesi che sono state fatte nel corso della
-la cui scrittura non è stata espressamente espressa. Alcune
-che coinvolgono la lamiera e si relazionano alle sue dimensioni. O-
-dopo che sono correlati alla temperatura ambiente, al ghiaccio, al
-acqua.
-b) Misura la temperatura ambiente.
+42 stimare la quantità di energia per unità di tempo (potenza) che è giunta al ghiaccio proveniente dalla candela. Istruzioni
+a) Enunci alcune delle ipotesi formulate nella des-
+descrizione precedente e che non sono state enunciate esplicitamente. Alcune riguardano la lamiera e sono collegate alle sue dimensioni. Altre sono collegate alla temperatura dell'ambiente, del ghiaccio e dell'acqua.
+b) Misuri la temperatura ambiente.
 c) Implementare il dispositivo proposto.
-d) Misura l'apporto di calore proveniente dall'ambiente. Determina se è
-disprezzabile o meno.
-e) eseguire le misure di Va in base a t per almeno tre
-distanze di lampada-placca (d) diverse. Ogni set deve essere
-composto da non meno di dieci coppie (t, Va).
-f) Fare un grafico t vs massa di ghiaccio fuso, corrispondente a ciascuna
-Distanza d. Verificare se il comportamento è approssimativo
-Neal, in tal caso, aggiusta una retta.
-g) Sulla base dei grafici precedenti, stima la potenza (P) ricevuta da
+d) Misuri il contributo termico proveniente dall'ambiente. Determini se è
+Disprezzabile o no.
+e) Esegua le misurazioni di Va in funzione di t per almeno tre
+Distanze lamiera-fiamma (d) diverse. Ogni insieme deve essere composto da non meno di dieci coppie (t, Va). f) Tracciare un grafico di t in funzione della massa di ghiaccio fuso, corrispondente a ciascuna distanza d. Verificare se il comportamento è approssimativamente lineare; in tal caso, adattare una retta. g) A partire dai grafici precedenti, stimare la potenza (P) ricevuta da
 
-43
-il coperchio di ghiaccio in ogni caso.
-h) Presenta questi risultati in un grafico (d vs P). - Escludete queste re-
-Sulla base di un valore di d=0 si determina un valore PM.
-Elementi che possono risultare utili
-- Sciacche metalliche sottili (spessore spregevole).
-- Coperte di ghiaccio (almeno 3).
-- Plastilina (per evitare che il ghiaccio scivoli a causa della
-la pendenza con cui è stata messa la lamiera).
-- Vela (marchio Ranchera o di qualità equivalente).
-- Regola, carta millimetrica o quadrata, penna.
-- Seringa graduata di 10ml o più.
-- Un cronometro.
-- supporti, pinze di legno (tipo di pinze per appendere i vestiti).
-- Ricevitori per l'acqua.
+43 cubetti di ghiaccio in ogni caso. h) Presenti questi risultati in un grafico (d vs P). Estrapoli questi risultati al valore d=0 e determini un valore PM. Elementi che possono risultare utili - Lamiera metallica sottile (spessore trascurabile). - Cubetti di ghiaccio (almeno 3). - Plasticina (per evitare che il ghiaccio scivoli a causa della pendenza con cui è stata disposta la lamiera). - Candela (marca Ranchera o di qualità equivalente). - Righello, carta millimetrata o a quadretti, matita. - Siringa graduata da 10 ml o più. - Cronometro. - Supporti, mollette di legno (del tipo di quelle per appendere il bucato). - Recipienti per l'acqua.
 
 44
 
@@ -2125,43 +1496,31 @@ la pendenza con cui è stata messa la lamiera).
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Studying the heat output of a candle**
+Study the heat output of a candle
 
-Situation 5
-Objective
-- Study the heat output of a candle.
-Brief description
-A candle is a cylinder of wax with a wick on the axis so that it can be lit and, as a result of the combustion of the wax, radiate light and heat.
-The flame of the candle has different temperatures (see figure 1) and radiates heat and light in all directions. However, due to the convection mechanism, heat mainly flows in the vertical direction (toward where the flame points).
-The heat flow emitted by the candle in the direction of its axis (vertical) can be studied by means of the device that
+Scenario 5 Objective - To study the caloric power of a candle. Brief description: A candle is a cylinder of wax with a wick along its axis so that it can be lit and, as a result of the combustion of the wax, emit light and heat. The candle flame has different temperatures (see Figure 1) and radiates heat and light in all directions. However, due to the convection mechanism, heat flows mainly in the vertical direction (toward where the flame points). The heat flow emitted by the candle in the direction of its axis (vertically) can be studied using the device that
 
-41 is outlined in figure 2. It consists of an ice cube, resting on a thin metal plate, which is slightly inclined. Below the plate and coinciding with an axis that passes through the center of the cube, the candle is placed. The flame of the latter is at a distance d from the plate. At the lower end of the plate there is a graduated syringe, without a plunger and with the narrow end (where the needle goes) capped (it could be replaced by a test tube).
-The water produced by the melting of the ice is collected in the syringe and its volume Va is determined. By determining Va as a function of time (t) and knowing the latent heat of ice (80cal/g), one can
+41 is schematically illustrated in Figure 2. It consists of an ice cube resting on a thin metal plate that is slightly inclined. Below the plate and aligned with an axis passing through the center of the ice cube, the candle is placed. The flame of the candle is at a distance d from the plate. At the lower end of the plate, a graduated syringe is positioned; it has no plunger, and its narrow end (the end where the needle would go) is blocked (it could be replaced by a graduated cylinder). The water produced by the melting of the ice is collected in the syringe, and its volume Va is determined. By determining Va as a function of time (t) and knowing the latent heat of ice (80 cal/g), one can
 
-42 estimate the amount of energy per unit time (power) that has reached the ice from the candle.
-Instructions
-a) State some of the hypotheses that have been made in the previous description and that have not been explicitly stated. Some that involve the plate and are related to its dimensions. Others that are related to the temperature of the environment, of the ice, of the water.
+42 Estimate the amount of energy per unit time (power) that has reached the ice from the candle. Instructions
+a) State some of the hypotheses that have been made in the des-
+Previous description and those that have not been stated explicitly. Some involve the sheet metal and relate to its dimensions. Others relate to the temperature of the ambient air, of the ice, and of the water.
 b) Measure the ambient temperature.
-c) Set up the proposed device.
-d) Measure the heat input coming from the environment. Determine whether it is negligible or not.
-e) Carry out the measurements of Va as a function of t for at least three different plate-flame distances (d). Each set must consist of no fewer than ten pairs (t, Va).
-f) Make a graph of t vs mass of melted ice, corresponding to each distance d. Verify whether the behavior is approximately linear; in that case fit a straight line.
-g) From the previous graphs estimate the power (P) received by
+c) Implement the proposed device.
+d) Measure the heat input coming from the environment. Determine whether it is
+Despicable or not.
+e) Perform measurements of Va as a function of t for at least three
+Different sheet-to-flame distances (d). Each set must consist of no fewer than ten (t, Va) pairs. f) Plot t versus mass of melted ice for each distance d. Check whether the behavior is approximately linear; if so, fit a straight line. g) From the preceding graphs, estimate the power (P) received by
 
-43 the ice cube in each case.
-h) Present these results in a graph (d vs P). Extrapolate these results to the value d=0 and determine a value PM.
-Items that may be useful
-- Thin metal sheet (negligible thickness).
-- Ice cubes (at least 3).
-- Plasticine (to prevent the ice from sliding as a consequence of the slope at which the sheet has been placed).
-- Candle (Ranchera brand or equivalent quality).
-- Ruler, graph paper or squared paper, pencil.
-- Graduated syringe of 10 ml or more.
-- Stopwatch.
-- Supports, wooden clothespins (type of clothespins used for hanging clothes).
-- Containers for water.
+43 ice cubes in each case. h) Present these results in a graph (d vs P). Extrapolate these results to the value d=0 and determine a PM value. Items that may be useful: - Thin metal sheet (negligible thickness). - Ice cubes (at least 3). - Plasticine (to prevent the ice from sliding as a result of the slope at which the sheet has been placed). - Candle (Ranchera brand or equivalent quality). - Ruler, graph paper or grid paper, pencil. - Graduated syringe of 10 ml or more. - Stopwatch. - Supports, wooden clips (of the type used as clothespins). - Containers for water.
 
 44
+
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Conservation of Energy (metodo)|Conservation of Energy]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Calorimeter (object)|Calorimeter]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1-MEjB1NFR3ThjbvH48C9yMIwWe8sNdjn/view)
 
 
 
@@ -2272,110 +1631,52 @@ Tel.: 0351-5353701 (int. 41361) - Correo electrónico: oaf@famaf.unc.edu.ar
 
 **Fotometria - fotometro di Bunsen**
 
-Situazione 6
-Fotometria
-La fotometria è la parte della fisica che si occupa di determinare le intensità delle sorgenti luminose.
-Un fotometro è uno strumento che si utilizza per determinare l'intensità della luce emessa da una sorgente. In generale, si effettua il confronto con l'intensità emessa da una sorgente campione.
-Il Fotometro di Bunsen consiste in un allestimento sperimentale come quello indicato nella figura.
+Situazione 6 Fotometria La fotometria è la parte della fisica che si occupa di determinare le intensità delle sorgenti luminose. Un fotometro è uno strumento utilizzato per determinare l'intensità della luce emessa da una sorgente. In generale, si effettua il confronto con l'intensità emessa da una sorgente campione. Il fotometro di Bunsen consiste in un apparato sperimentale come quello indicato nella figura.
 
-45
-Tra le sorgenti di luce, sulla linea che le unisce, si colloca un telaio che sostiene un foglio di carta sul quale c'è una macchia d'olio. Mediante due specchi disposti in modo opportuno si possono osservare simultaneamente entrambi i lati della macchia (entrambi i lati del foglio). Dal confronto visivo dell'aspetto di ciascun lato della macchia si può determinare quale sia il lato che riceve maggiore illuminazione.
-Avvicinando o allontanando dalla macchia la sorgente incognita (di intensità Ix), è possibile determinare il suo rapporto di intensità con la sorgente di intensità nota (Ic) situata a una distanza dc dalla macchia. Si tratta di misurare la distanza per la quale entrambi i lati del foglio sono ugualmente illuminati (dx); cioè, quando entrambi i lati del foglio presentano lo stesso aspetto. Determinando la quantità dx, è possibile utilizzare l'equazione (1) per calcolare il quoziente tra l'intensità Ix della sorgente incognita e l'intensità Ic della sorgente nota.
-Elementi disponibili
-- Sorgente di luce nota
-- Sorgente di luce incognita
+45 Tra le sorgenti luminose, sulla linea che le unisce, si colloca un telaio che sorregge un foglio di carta su cui è presente una macchia d'olio. Mediante due specchi disposti in modo adeguato, è possibile osservare simultaneamente entrambi i lati della macchia (entrambi i lati del foglio). Dal confronto visivo dell'aspetto di ciascun lato della macchia si può determinare quale sia il lato che riceve la maggiore illuminazione. Avvicinando o allontanando dalla macchia la sorgente sconosciuta (di intensità Ix), è possibile determinare il suo rapporto di intensità con la sorgente di intensità nota (Ic), posta a una distanza dc dalla macchia. Si tratta di misurare la distanza per cui entrambi i lati della carta sono illuminati in modo uguale (dx); vale a dire, quando entrambi i lati della carta presentano lo stesso aspetto. Determinando il valore di dx, è possibile utilizzare l'equazione (1) per calcolare il rapporto tra l'intensità Ix della sorgente sconosciuta e l'intensità Ic della sorgente nota. Elementi disponibili - Sorgente luminosa nota - Sorgente luminosa sconosciuta
 
-46
-- Metro a nastro
-- Nastro di carta
-- Plastilina
-- Carta
-- Olio
-- Bastoncini di gelato
-- Specchi
-Svolgimento del lavoro
-Si consideri nota l'intensità di una delle due sorgenti fornite.
-Identificare questa sorgente mediante un'etichetta.
-a) Utilizzando soltanto gli elementi forniti, realizzare un fotometro di Bunsen. Schematizzare il progetto etichettando ciascuno degli elementi che lo compongono.
-b) Effettuare le misurazioni necessarie per determinare il rapporto tra l'intensità luminosa della sorgente incognita e l'intensità luminosa della sorgente nota. Riportare i risultati in una tabella e indicare il valore di intensità determinato.
+46 - Nastro metrico - Nastro di carta - Plasticina - Carta - Olio - Bastoncini per gelato - Specchi Svolgimento del lavoro Si consideri nota l'intensità di una delle due sorgenti fornite. Si identifichi questa sorgente mediante un'etichetta.
+a) Utilizzando soltanto gli elementi forniti, implementi un fotò-
+Metro di Bunsen. Schematizzatelo su un disegno, etichettando ciascuno degli elementi che lo compongono.
+b) Effettui le misurazioni necessarie per determinare il quoziente tra
+L'intensità luminosa della sorgente sconosciuta e l'intensità luminosa della sorgente nota. Trasferisca i suoi risultati in una tabella e riporti il valore dell'intensità determinato.
 
 47
-A. Maiztegui, J. Sábato, Introducción a la Física, Editorial Kapeluz.
-A. Maiztegui, R. Gleiser, Introducción a las mediciones de laboratorio. Editorial Kapeluz, 1980.
-R. Serway, Física, Tomo 1 y 2, Editorial Mc Graw Hill.
-R. Resnick, D. Halliday, K. Krane, Física, Volumen 1, 4ta. edición, Editorial
-CECSA.
-Sears, Zemansky, Young & Freedman, Física, 12da. edición, Editorial Addison-Wesley (Pearson Educación).
-S. Pérez, C. Schürrer, G. Stutz. Trabajos de Física. Análisis de Datos e Incertidumbres en Física Experimental. FaMAF, 2011.
--
--
--
--
--
--
--
-BIBLIOGRAFÍA SUGERIDA
+A. Maiztegui, J. Sábato, Introduzione alla Fisica, Editorial Kapeluz.
+A. Maiztegui, R. Gleiser, Introduzione alle misurazioni di laboratorio. Edi-
+torial Kapeluz, 1980. R. Serway, Fisica, Tomo 1 e 2, Editorial Mc Graw Hill. R. Resnick, D. Halliday, K. Krane, Fisica, Volume 1, 4ª edizione, Editorial CECSA. Sears, Zemansky, Young & Freedman, Fisica, 12ª edizione, Editorial Addison-Wesley (Pearson Educación). S. Pérez, C. Schürrer, G. Stutz. Lavori di Fisica. Analisi dei Dati e Incertezze nella Fisica Sperimentale. FaMAF, 2011. - - - - - - BIBLIOGRAFIA SUGGERITA
 
-L'Olimpiade Argentina di Fisica (OAF) promuove la partecipazione di docenti e studenti in un'attività scientifica extrascolastica, che pur avendo aspetti competitivi, non persegue come fine la competizione. Si intende che la OAF è un compito extrascolastico nel senso che viene proposta dall'esterno della scuola, ma la sua preparazione e il suo sviluppo devono servire come un elemento in più nelle attività in aula di Fisica.
-Una caratteristica principale dell'Olimpiade di Fisica è la sua decentralizzazione: in diverse regioni del paese, scuole e docenti partecipano all'organizzazione con totale indipendenza e senza competere tra le regioni, ciascuna entro le proprie possibilità e al proprio livello. Si parte da ogni singolo istituto educativo (dirigenti, professori, studenti), per poi condividere esperienze con altre scuole in competizioni più ampie, fino ad arrivare all'istanza nazionale.
-Un'altra caratteristica molto importante è la natura stessa della Fisica che rende imprescindibile che le prove abbiano una parte carta e penna e anche una parte sperimentale, nella quale il processo di misurazione è centrale.
-Olimpiade Argentina di Fisica
-Facoltà di Matematica, Astronomia e Fisica - Università Nazionale di Córdoba
-Medina Allende s/n - Città Universitaria - 5000 - Córdoba - Argentina
-Tel.: 0351-5353701 (int. 41361) - Posta elettronica: oaf@famaf.unc.edu.ar
+L'Olimpiade Argentina di Fisica (OAF) promuove la partecipazione di docenti e studenti a un'attività scientifica extrascolastica che, pur avendo aspetti competitivi, non ha come fine la competizione. Si intende che l'OAF è un'attività extrascolastica nel senso che viene proposta dall'esterno della scuola, ma la sua preparazione e il suo svolgimento devono fungere da ulteriore elemento nelle attività in classe di Fisica. Una caratteristica principale dell'Olimpiade di Fisica è la sua decentralizzazione: in diverse regioni del Paese, scuole e docenti partecipano all'organizzazione con totale indipendenza e senza competere tra le regioni, ciascuna secondo le proprie possibilità e al proprio livello. Si parte da ciascuna istituzione scolastica individualmente (dirigenti, insegnanti, alunni), per poi condividere esperienze con altre scuole in competizioni più ampie, fino ad arrivare alla fase nazionale. Un'altra caratteristica molto importante è la natura stessa della Fisica, che rende indispensabile che le prove comprendano una parte scritta e una parte sperimentale, nella quale il processo di misura è centrale. Olimpiade Argentina di Fisica Facoltà di Matematica, Astronomia e Fisica - Università Nazionale di Córdoba Medina Allende s/n - Città Universitaria - 5000 - Córdoba - Argentina Tel.: 0351-5353701 (int. 41361) - Email: oaf@famaf.unc.edu.ar
+
+**Topic:** [[Geometric Optics]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Screen (object)|Screen]], [[Mirror (object)|Mirror]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1-MEjB1NFR3ThjbvH48C9yMIwWe8sNdjn/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Photometry - Bunsen photometer**
+Photometry - Bunsen photometer
 
-Situation 6
-Photometry
-Photometry is the branch of physics that deals with determining the intensities of light sources.
-A photometer is an instrument used to determine the intensity of the light emitted by a source. In general, a comparison is made with the intensity emitted by a standard source.
-The Bunsen photometer consists of an experimental setup such as the one shown in the figure.
+Situation 6 Photometry Photometry is the branch of physics concerned with determining the intensities of light sources. A photometer is an instrument used to determine the intensity of light emitted by a source. Generally, a comparison is made with the intensity emitted by a standard source. The Bunsen photometer consists of an experimental setup such as that shown in the figure.
 
-45
-Among the light sources, on the line joining them, a frame is placed that supports a sheet of paper on which there is an oil stain. By means of two mirrors arranged in a suitable way, both sides of the stain (both sides of the sheet) can be observed simultaneously. From the visual comparison of the appearance of each side of the stain, it is possible to determine which side is receiving greater illumination.
-By moving the unknown source (of intensity Ix) closer to or farther from the stain, it is possible to determine its intensity ratio with the known-intensity source (Ic) located at a distance dc from the stain. The goal is to measure the distance for which both sides of the paper are equally illuminated (dx); that is, when both sides of the paper present the same appearance. By determining the quantity dx, it is possible to use equation (1) to calculate the quotient between the intensity Ix of the unknown source and the intensity Ic of the known source.
-Available elements
-- Known light source
-- Unknown light source
+45 Among the light sources, on the line joining them, a frame is placed supporting a sheet of paper bearing an oil stain. Using two mirrors arranged appropriately, both sides of the stain (both sides of the sheet) can be observed simultaneously. By visually comparing the appearance of each side of the stain, it is possible to determine which side is receiving the greater illumination. By moving the unknown source (of intensity Ix) closer to or farther from the stain, it is possible to determine its intensity ratio relative to the known-source (of intensity Ic) located at a distance dc from the stain. The aim is to measure the distance at which both sides of the paper are equally illuminated (dx); that is, when both sides of the paper have the same appearance. Once the value of dx has been determined, equation (1) can be used to calculate the ratio of the intensity Ix of the unknown source to the intensity Ic of the known source. Available elements - Known light source - Unknown light source
 
-46
-- Measuring tape
-- Paper tape
-- Modeling clay
-- Paper
-- Oil
-- Ice cream sticks
-- Mirrors
-Work development
-Consider the intensity of one of the two provided sources as known.
-Identify this source by means of a label.
-a) Using only the provided elements, implement a Bunsen photometer. Draw a schematic of its design, labeling each of the elements that compose it.
-b) Carry out the necessary measurements to determine the ratio between the light intensity of the unknown source and the light intensity of the known source. Record your results in a table and report the determined intensity value.
+46 - Measuring tape - Paper tape - Plasticine - Paper - Oil - Ice cream sticks - Mirrors Work Procedure: Consider the intensity of one of the two provided sources as known. Identify this source with a label.
+a) Using only the provided elements, implement a photo-
+Bunsen meter. Sketch its design, labeling each of the components that make it up.
+b) Perform the necessary measurements to determine the quotient between
+The light intensity of the unknown source and the light intensity of the known source. Transfer your results to a table and report the determined intensity value.
 
 47
-A. Maiztegui, J. Sábato, Introducción a la Física, Editorial Kapeluz.
-A. Maiztegui, R. Gleiser, Introducción a las mediciones de laboratorio. Editorial Kapeluz, 1980.
-R. Serway, Física, Tomo 1 y 2, Editorial Mc Graw Hill.
-R. Resnick, D. Halliday, K. Krane, Física, Volumen 1, 4th edition, Editorial
-CECSA.
-Sears, Zemansky, Young & Freedman, Física, 12th edition, Editorial Addison-Wesley (Pearson Educación).
-S. Pérez, C. Schürrer, G. Stutz. Trabajos de Física. Análisis de Datos e Incertidumbres en Física Experimental. FaMAF, 2011.
--
--
--
--
--
--
--
-SUGGESTED BIBLIOGRAPHY
+A. Maiztegui, J. Sábato, Introduction to Physics, Kapeluz Publishing House.
+A. Maiztegui, R. Gleiser, Introduction to Laboratory Measurements. Edi-
+Torial Kapeluz, 1980. R. Serway, Physics, Volumes 1 and 2, McGraw Hill Publishing. R. Resnick, D. Halliday, K. Krane, Physics, Volume 1, 4th edition, CECSA Publishing. Sears, Zemansky, Young & Freedman, Physics, 12th edition, Addison-Wesley Publishing (Pearson Educación). S. Pérez, C. Schürrer, G. Stutz. Physics Projects. Data Analysis and Uncertainties in Experimental Physics. FaMAF, 2011. - - - - - - SUGGESTED BIBLIOGRAPHY
 
-The Argentine Physics Olympiad (OAF) promotes the participation of teachers and students in an extracurricular scientific activity, which although it has competitive aspects, does not pursue competition as its goal. It is understood that the OAF is an extracurricular task in the sense that it is proposed from outside the school, but its preparation and development should serve as one more element in Physics classroom activities.
-A main characteristic of the Physics Olympiad is its decentralization: in different regions of the country, schools and teachers participate in the organization with total independence and without competing among regions, each one within its possibilities and at its own level. It starts from each educational establishment individually (administrators, teachers, students), to then share experiences with other schools in more comprehensive competitions, until reaching the national instance.
-Another very important characteristic is the very nature of Physics, which makes it essential that the tests have a pencil-and-paper part and also an experimental part, in which the measurement process is central.
-Argentine Physics Olympiad
-Faculty of Mathematics, Astronomy and Physics - National University of Córdoba
-Medina Allende s/n - University City - 5000 - Córdoba - Argentina
-Tel.: 0351-5353701 (ext. 41361) - Email: oaf@famaf.unc.edu.ar
+The Argentine Physics Olympiad (OAF) promotes the participation of teachers and students in an extracurricular scientific activity that, although it has competitive aspects, does not aim at competition as its goal. The OAF is understood to be an extracurricular undertaking in the sense that it is proposed from outside the school, but its preparation and implementation should serve as one more element in classroom physics activities. A main characteristic of the Physics Olympiad is its decentralization: in different regions of the country, schools and teachers participate in the organization with complete independence and without competing between regions; each region acts within its own capabilities and at its own level. The process begins at each individual educational institution (administrators, teachers, students), then experiences are shared with other schools in broader competitions, culminating in the national stage. Another very important characteristic is the very nature of physics, which makes it essential for the tests to include a pen-and-paper component as well as an experimental component in which the measurement process is central. Argentine Physics Olympiad, Faculty of Mathematics, Astronomy and Physics - National University of Córdoba, Medina Allende s/n - University City - 5000 - Córdoba - Argentina, Tel.: 0351-5353701 (ext. 41361) - Email: oaf@famaf.unc.edu.ar
+
+**Topic:** [[Geometric Optics]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Screen (object)|Screen]], [[Mirror (object)|Mirror]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1-MEjB1NFR3ThjbvH48C9yMIwWe8sNdjn/view)

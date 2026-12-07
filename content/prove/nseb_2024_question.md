@@ -10,6 +10,14 @@ pdf: gare di altri paesi/India/biologia/NSEB_2024_Question.pdf
 generator: llm-retranscribed
 tags:
   - kg/prova
+  - topic/newtonian-mechanics
+  - topic/conservation-of-energy
+  - topic/thermodynamics
+  - topic/fluid-mechanics
+  - topic/order-of-magnitude-estimation
+  - topic/kinetic-theory
+  - topic/modern-quantum-physics
+  - topic/electrostatics
 fuori_corpus: 'true'
 fuori_corpus_motivo: non-fisica (biologia)
 title: India 2024 · NSEB

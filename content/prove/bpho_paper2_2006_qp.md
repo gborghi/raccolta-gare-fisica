@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="BPhO 2006 Locale Round 1 — Quesito 1" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/block,object/battery,object/resistor,object/rod,object/rope-string"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="BPhO 2006 Locale Round 1 — Quesito 1" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/block,object/battery,object/resistor,object/rod,object/rope-string,topic/newtonian-mechanics,topic/circuits,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -55,7 +55,7 @@ Domanda compulsoria, con brevi quesiti indipendenti:
 **Topic:** [[Newtonian Mechanics]], [[Circuits]], [[Oscillations & Waves]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Superposition Principle (metodo)|Superposition Principle]], [[Ray Tracing (metodo)|Ray Tracing]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]], [[Conservation Laws (metodo)|Conservation Laws]], [[Mass-Energy Equivalence (metodo)|Mass-Energy Equivalence]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
-**Objects:** [[Block (object)|Block]], [[Battery (object)|Battery]], [[Resistor (object)|Resistor]], [[Rod (object)|Rod]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Block (object)|Block]], [[Battery (object)|Battery]], [[Resistor (object)|Resistor]], [[Rod (object)|Rod]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1eJRVEYiIEYmYmLL-bah9C0ueQoxXqdK_/view)
 
 
@@ -102,10 +102,14 @@ Mandatory question, with brief independent sub-questions:
 (i) Explain, using a diagram, how light is transmitted along the fiber with minimal intensity loss.
 (ii) What are the limitations on possible light paths?
 m) An automobile starts from rest at $t=0$ and travels with constant acceleration $a_1$ for a time $t_1$. From $t_1$ to $t_2$, it travels at constant velocity $u$. After $t_2$, a deceleration of initial magnitude $a_2$ is applied, which decreases linearly to zero at time $t_3$ when the automobile comes to a stop. Draw the graphs: (i) acceleration versus time; (ii) velocity versus time; (iii) distance versus time.
+**Topic:** [[Newtonian Mechanics]], [[Circuits]], [[Oscillations & Waves]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Superposition Principle (metodo)|Superposition Principle]], [[Ray Tracing (metodo)|Ray Tracing]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]], [[Conservation Laws (metodo)|Conservation Laws]], [[Mass-Energy Equivalence (metodo)|Mass-Energy Equivalence]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Block (object)|Block]], [[Battery (object)|Battery]], [[Resistor (object)|Resistor]], [[Rod (object)|Rod]], [[Rope-String (object)|Rope/String]]
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="BPhO 2006 Locale Round 1 — Quesito 2" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="BPhO 2006 Locale Round 1 — Quesito 2" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,topic/oscillations-e-waves,topic/newtonian-mechanics,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -134,32 +138,29 @@ d) Indicare graficamente come l'intensità $I$ del segnale ricevuto in $R$ varia
 
 <div class="qlang-split" data-lang="en"></div>
 
-A small sound transmitter $T$ radiates uniformly in all directions and has four times the power of each of the two similar transmitters $S_1$ and $S_2$, located at distance $l = 0{,}25\ \text{m}$ on both sides of $T$ along a north-south line. $T$ is connected so as to be $180^\circ$ out of phase with $S_1$ and $S_2$. All three transmitters emit a signal at frequency $200\ \text{kHz}$. A small receiver $R$ is placed at distance $d = 10{,}0\ \text{m}$ east of $T$ and slowly moved further east; in general, at distance $x$ from $T$, with $x \geq 10{,}0\ \text{m}$. The speed of sound is $330\ \text{m/s}$.
+A small sound transmitter $T$ radiates uniformly in all directions and with four times the power of each of the two similar transmitters $S_1$ and $S_2$, which are positioned at a distance $l = 0{,}25\ \text{m}$ on both sides of $T$, along a north-south line. $T$ is connected so as to be at $180^\circ$ out of phase with $S_1$ and $S_2$. All three transmitters emit a signal at $200\ \text{kHz}$. A small receiver $R$ is placed at a distance $d = 10{,}0\ \text{m}$ east of $T$ and is moved slowly eastward; in general, at a distance $x$ from $T$, with $x \geq 10{,}0\ \text{m}$. The speed of sound is $330\ \text{m/s}$.
 
 a)
-- (i) How does the intensity $I$ of a simple point sound source vary with distance $r$ from the source?
+- (i) How does the intensity $I$ of a simple point sound source vary with the distance $r$ from the source?
 - (ii) Show that the path difference $p = S_1 R - TR$ is approximately given by $p = \dfrac{1}{32\,x}$, for $x \geq 10$.
 
-b) When all transmitters are turned on, determine the condition for the signal intensity at $R$ to be:
-(i) a maximum;
-(ii) a minimum;
-(iii) where these maxima and minima occur;
-(iv) draw the variation of intensity $I$ as a function of $x$, for $x \geq 10$, with all transmitters on.
+b) When all transmitters are on, determine the condition under which the signal intensity at $R$ is: (i) a maximum; (ii) a minimum; (iii) where do these maxima and minima occur? (iv) plot the variation of intensity $I$ as a function of $x$, for $x \geq 10$, with all transmitters on.
 
-c) At positions of maximum signal intensity, determine by what factor the received power decreases when the following transmitters are turned off:
-(i) $S_1$ and $S_2$;
-(ii) $T$.
-Explain your reasoning.
+c) At the positions of maximum signal intensity, the following transmitters are off: (i) $S_1$ and $S_2$; (ii) $T$. Determine, with an explanation, by what factor the received power decreases in each case.
 
-d) Indicate graphically how the signal intensity $I$ received at $R$ varies with $x$ when:
-(i) $T$ is off;
-(ii) $S_2$ is off.
+d) Graphically indicate how the intensity $I$ of the signal received in $R$ varies with $x$ when: (i) $T$ is off; (ii) $S_2$ is off.
 
-*Note:* $(1+y)^{1/2} \approx 1 + \tfrac12 y$ for $y \ll 1$.
+*Note:* $(1+y)^{1/2} \approx 1 + \tfrac12 y$ per $y \ll 1$.
+
+**Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]], [[Wave Optics]]
+**Metodi:** [[Superposition Principle (metodo)|Superposition Principle]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Graph Linearization (competenza)|Graph Linearization]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1eJRVEYiIEYmYmLL-bah9C0ueQoxXqdK_/view)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="BPhO 2006 Locale Round 1 — Quesito 3" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/battery,object/resistor"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="BPhO 2006 Locale Round 1 — Quesito 3" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/battery,object/resistor,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -213,10 +214,14 @@ c) (i) Calculate the power dissipated in resistor $4{,}0\ \Omega$.
 
 d) (i) What changes, if any, are required in the solutions to (b)(i) if the batteries are replaced by a.c. sources with, respectively, amplitudes of $6{,}0\ \text{V}$ and $2{,}0\ \text{V}$ and a common phase and angular frequency $\omega$?
 (ii) Comment on the case in which the a.c. voltage sources in (i) differ in phase by $\pi$.
+**Topic:** [[Circuits]]
+**Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Superposition Principle (metodo)|Superposition Principle]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Battery (object)|Battery]], [[Resistor (object)|Resistor]]
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="BPhO 2006 Locale Round 1 — Quesito 4" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/ball,object/spring"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="BPhO 2006 Locale Round 1 — Quesito 4" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/ball,object/spring,topic/conservation-of-momentum,topic/conservation-of-energy,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -250,26 +255,30 @@ b) Considerare il moto successivo di $A$ e $B$ nel loro sistema del centro di ma
 
 <div class="qlang-split" data-lang="en"></div>
 
-Two identical balls $A$ and $B$, each of mass $m$, are connected by a massless spring with spring constant $k$. They are at rest on a smooth horizontal surface. A third ball $C$, of mass $M$ and velocity $V_0$, collides with $B$. All balls are constrained to move along a straight line.
+Two identical balls $A$ and $B$, each of mass $m$, are connected by a massless spring with spring constant $k$. They are at rest on a smooth horizontal surface. A ball $C$, of mass $M$ and velocity $V_0$, strikes $B$. All the balls are constrained to move along a straight line.
 
 <!--fig:start-->
 ![[_attachments/BPhO_Paper2_2006_QP/BPhO_Paper2_2006_QP_p8_f5.png]]
 *Figure 4.1 — balls $A$ and $B$ (mass $m$) connected by a spring, ball $C$ (mass $M$) approaching with velocity $V_0$*
 <!--fig:end-->
 
+
 a)
-(i) Write the energy and momentum conservation equations for the collision, in which immediately after impact, the velocities of the balls are $V_A$, $V_B$ and $V_C$ in the direction of $V_0$.
-(ii) Verify, by substitution into the equations, that there are two solutions:
-$$V_C = V_0,\quad V_B = 0,\quad V_A = 0$$ and
-$$V_C = \frac{M - m}{M + m}V_0,\quad V_B = \frac{2M}{M + m}V_0,\quad V_A = 0.$$
-(iii) Why must the first solution be rejected? Explain why $V_A = 0$.
-(iv) Deduce, after the collision, the velocity of the center of mass of the system composed of $A$ and $B$.
+- (i) Write the energy and momentum equations for the collision in which, immediately after the impact, the velocities of the balls are $V_A$, $V_B$, and $V_C$ in the direction of $V_0$.
+- (ii) By substituting into the equations, verify that there are two solutions:
+$$V_C = V_0,\quad V_B = 0,\quad V_A = 0$$ and $$V_C = \frac{M - m}{M + m}V_0,\quad V_B = \frac{2M}{M + m}V_0,\quad V_A = 0.$$ - (iii) Why must the first solution be rejected? Explain why $V_A = 0$. - (iv) Derive the velocity, after the collision, of the centre of mass of the system consisting of $A$ and $B$.
 
-b) Consider the subsequent motion of $A$ and $B$ in their center-of-mass frame. Assume that their displacements, in the center-of-mass frame, from their initial positions right after impact are given by $x = A\sin\omega t$, where $x$ is measured along the direction of the center of mass, $A$ is the amplitude, $\omega$ the angular frequency, and $t$ is time measured from the instant of collision. Determine: (i) $\omega$; (ii) $A$; (iii) write the position of $B$ and $x_B$ in the laboratory frame coordinates, measured from the instant of collision.
+b) Consider the subsequent motion of $A$ and $B$ in their centre-of-mass system. Assume that their displacements, in the centre-of-mass system, about the initial positions after the impact are given by $x = A\sin\omega t$, where $x$ is measured in the direction of the centre of mass, $A$ is the amplitude, $\omega$ is the angular frequency, and $t$ is the time measured from the instant of the collision. Determine: (i) $\omega$; (ii) $A$; (iii) write the position of $B$, $x_B$, in the laboratory coordinate system, measured from the instant of the collision.
+
+**Topic:** [[Conservation of Momentum]], [[Conservation of Energy]], [[Oscillations & Waves]]
+**Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Ball (object)|Ball]], [[Spring (object)|Spring]]
+**Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1eJRVEYiIEYmYmLL-bah9C0ueQoxXqdK_/view)
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="BPhO 2006 Locale Round 1 — Quesito 5" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/resistor"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="BPhO 2006 Locale Round 1 — Quesito 5" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/resistor,topic/newtonian-mechanics,topic/nuclear-e-particle-physics,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -303,28 +312,34 @@ Spiegare come, da un grafico, si potrebbe: (i) verificare che i dati della Tabel
 
 <div class="qlang-split" data-lang="en"></div>
 
-a) *[Table 5.1(a)]* In an experiment to determine the self-heating of a platinum resistance thermometer, current values $I$ and voltage readings $V$ (Table 5.1(a)) were copied from a laboratory notebook. The uncertainties in $V$ are on the order of $1\ \mu\text{V}$, and the values of $I$ were measured with much higher accuracy.
+a) *[Table 5.1(a)]* In an experiment to determine the self-heating of a platinum resistance thermometer, the current values $I$ and voltage values $V$ (Table 5.1(a)) were transcribed from a laboratory notebook. The uncertainties on $V$ are of the order of $1\ \mu\text{V}$, and the values of $I$ had considerably greater accuracy.
 
 | $I$/mA | 2 | 3 | 4 | 5 | 6 |
 |---|---|---|---|---|---|
 | $V$/$\mu$V | 2201 | 3302 | 4428 | 5514 | 6624 |
 
 - (i) Identify and explain any anomalous results in Table 5.1(a).
-- (ii) What should be done regarding this?
-- (iii) Show graphically that the resistance $R$ of the thermometer increases linearly with $I^2$ due to self-heating.
-- (iv) Determine the parameters, and their accuracy, that define the relationship between $R$ and $I^2$. Explicitly give the equation relating $R$ and $I^2$.
+- (ii) What should be done in this regard?
+- (iii) Graphically demonstrate that the resistance $R$ of the thermometer increases linearly with $I^2$ due to self-heating.
+- (iv) Determine the parameters, and their accuracy, that determine the relationship between $R$ and $I^2$. Explicitly state the equation relating $R$ and $I^2$.
 
-b) *[Table 5.1(b)]* An atmospheric nuclear explosion produces a spherical fireball of radius $R(t)$ at time $t$ after detonation. The constant energy $E$ released at that instant depends on $R$, $t$ and $\rho$, where $\rho$ is the atmospheric density. The relationship among these parameters is $E = \rho R^\alpha t^{-2}$, where $\alpha$ and $\rho$ are constants.
+b) *[Table 5.1(b)]* The explosion of an atomic bomb in the atmosphere produces a spherical fireball with a radius of $R(t)$ at time $t$ after the detonation. The constant energy $E$ released at that instant depends on $R$, $t$, and $\rho$, where $\rho$ is the density of the atmosphere. The relationship among these parameters is $E = \rho R^\alpha t^{-2}$, where $\alpha$ and $\rho$ are constants.
 
-| $t$/ms | 0,24 | 0,66 | 1,22 | 4,61 | 15,00 |
+| $t$/ms | 0.24 | 0.66 | 1.22 | 4.61 | 15.00 |
 |---|---|---|---|---|---|
-| $R$/m | 19,9 | 31,9 | 41,0 | 67,3 | 106,5 |
+| $R$/m | 19.9 | 31.9 | 41.0 | 67.3 | 106.5 |
 
-Explain how, from a graph, one could: (i) verify that the data in Table 5.1(b) satisfy this relation; (ii) deduce the relationship between $E$ and $\rho$; (iii) obtain the value of $\alpha$ from the graph. Determine the theoretical value of $\alpha$ obtained by equating units or dimensions in the equation.
+Explain how, from a graph, one could: (i) verify that the data in Table 5.1(b) satisfy this relationship; (ii) deduce the relationship between $E$ and $\rho$; (iii) obtain the value of $\alpha$ from the graph. Determine the theoretical value of $\alpha$ obtained by equating units or dimensions in the equation.
+
+**Topic:** [[Newtonian Mechanics]], [[Nuclear & Particle Physics]], [[Order-of-Magnitude Estimation]]
+**Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Error Propagation (competenza)|Error Propagation]]
+**Objects:** [[Resistor (object)|Resistor]]
+**Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1eJRVEYiIEYmYmLL-bah9C0ueQoxXqdK_/view)
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="BPhO 2006 Locale Round 1 — Quesito 6" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/particle-beam,object/nucleus"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="BPhO 2006 Locale Round 1 — Quesito 6" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/particle-beam,object/nucleus,topic/nuclear-e-particle-physics,topic/electrostatics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -365,35 +380,41 @@ c)
 
 <div class="qlang-split" data-lang="en"></div>
 
-a) A uniform parallel beam of alpha particles, with number density $\rho$ and velocity $u$, each consisting of two protons and two neutrons, travels along the $z$ axis. Consider a plane perpendicular to the $z$ axis, composed of concentric circles centered on the $z$ axis, with radius $nt$, where constant $t$ is the radial distance between adjacent circles and $n$ is an integer ($0, 1, 2, 3, \dots$).
+a) A uniform parallel beam of alpha particles, with a number per unit volume of $\rho$ and a velocity of $u$, each consisting of two protons and two neutrons, travels along the $z$ axis. Consider a plane perpendicular to the $z$ axis, composed of concentric circles centered on the $z$ axis and having a radius of $nt$, where the constant $t$ is the radial distance between adjacent circles and $n$ is an integer ($0, 1, 2, 3, \dots$).
 
 <!--fig:start-->
 ![[_attachments/BPhO_Paper2_2006_QP/BPhO_Paper2_2006_QP_p10_f6.png]]
-*Figure 6.1 — beam of alpha particles directed along the $z$ axis onto a plane with concentric rings*
+*Figure 6.1 — alpha particle beam directed along the $z$ axis onto a plane with concentric rings*
 <!--fig:end-->
 
-- (i) Determine the number $N$ of alpha particles per second that pass through a ring between the $n$-th and $(n+1)$-th circle.
+- (i) Determine the number $N$ of alpha particles per second that pass through a ring between the $n$th and $(n+1)$th circles.
 - (ii) Draw the graph of $N$ as a function of $n$.
 
-b) The alpha particle beam encounters a fixed gold nucleus along the $z$ axis, consisting of $79$ protons and $118$ neutrons.
+b) The alpha particle beam encounters a *stationary* gold nucleus along the $z$ axis; the nucleus consists of $79$ protons and $118$ neutrons.
 
 <!--fig:start-->
 ![[_attachments/BPhO_Paper2_2006_QP/BPhO_Paper2_2006_QP_p10_f7.png]]
-*Figure 6.2 — three alpha particles incident on a fixed gold nucleus along the $z$ axis*
+*Figure 6.2 — three alpha particles incident on a stationary gold nucleus along the $z$ axis*
 <!--fig:end-->
 
 - (i) Draw the trajectories of the three alpha particles indicated in Figure 6.2.
 - (ii) Why are relatively few particles scattered at large angles?
-- (iii) What is the maximum angle through which a particle can be scattered?
-- (iv) Why do the bound electrons, orbiting around the gold nucleus, have negligible influence on the trajectories of the alpha particles?
+- (iii) What is the maximum angle through which a particle is scattered?
+- (iv) Why do bound electrons orbiting the gold nucleus have a negligible influence on the trajectories of alpha particles?
 
 c)
-(i) Determine the distance of closest approach $r_1$ of an alpha particle to the nucleus.
-(ii) If the gold nucleus is free to move and initially at rest, what is the velocity of an alpha particle *relative* to the gold nucleus at the distance of closest approach $r_2$? Determine $r_2$ in this case. *(Assume that the masses of neutron and proton are both equal to $m$.)*
+- (i) Determine the distance of closest approach $r_1$ of an alpha particle to the nucleus.
+- (ii) If the gold nucleus is free to move and is initially at rest, what is the velocity of an alpha particle *relative to* the gold nucleus at the distance of closest approach $r_2$? Determine $r_2$ in this case. *(Assume that the masses of the neutron and the proton are both equal to $m$.)*
+
+**Topic:** [[Nuclear & Particle Physics]], [[Electrostatics]], [[Conservation of Energy]]
+**Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Coulomb's Law (metodo)|Coulomb's Law]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Particle Beam (object)|Particle Beam]], [[Nucleus (object)|Nucleus]]
+**Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1eJRVEYiIEYmYmLL-bah9C0ueQoxXqdK_/view)
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="BPhO 2006 Locale Round 1 — Quesito 7" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/projectile"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="BPhO 2006 Locale Round 1 — Quesito 7" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/projectile,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -418,12 +439,18 @@ c) Determinare il lavoro fatto *sulla* massa durante il suo moto: (i) dalla posi
 
 <div class="qlang-split" data-lang="en"></div>
 
-a) A projectile of mass $m$ is launched vertically upward with initial velocity $v$. Calculate: (i) the maximum height $H$ reached; (ii) the time $T$ taken to return to the ground.
+a) A projectile with mass $m$ is launched vertically upward with velocity $v$. Calculate: (i) the maximum height $H$ reached; (ii) the time $T$ taken to return to the ground.
 
 b) A horizontal wind exerts a horizontal force on the projectile of $\alpha mg$, where $\alpha$ is a constant. The projectile has initial vertical and horizontal velocity components of $v$ and $u$, respectively; $u$ is taken in the same direction as the wind.
-- (i) What is the resultant force acting on the mass?
+- (i) What is the resultant force on the mass?
 - (ii) Determine the horizontal range $R$ of the projectile.
-- (iii) Sketch the trajectory, indicating any axis of symmetry and giving its direction.
-- (iv) Under what initial condition, with the wind present, will the trajectory be a straight line? Give the elevation of this trajectory.
+- (iii) Draw the trajectory, indicating any axis of symmetry and giving its direction.
+- (iv) Under which initial condition, with wind present, will the trajectory be a straight line? Give the elevation of this trajectory.
 
-c) Determine the work done *on* the mass during its motion: (i) from the initial position to maximum height in the case of a straight-line trajectory; (ii) for the general trajectory, from launch to return to ground.
+c) Determine the work done *on* the mass during its motion: (i) from the initial position to the maximum height in the case of a straight-line trajectory; (ii) for the general trajectory, from launch to return to the ground.
+
+**Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
+**Metodi:** [[Vector Decomposition (metodo)|Vector Decomposition]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Projectile (object)|Projectile]]
+**Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1eJRVEYiIEYmYmLL-bah9C0ueQoxXqdK_/view)

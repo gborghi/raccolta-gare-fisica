@@ -309,4 +309,8 @@ What is the main source of error in measuring C2(9 V)? Write down the measuremen
 ![[_attachments/exam-experiment-Q1-italiano_2/exam-experiment-Q1-italiano_2_p1_f1.png]]
 <!--fig:end-->
 
+**Topic:** [[Circuits]], [[Electrostatics]], [[Thermodynamics]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Differential Equations (metodo)|Differential Equations]], [[Graph Linearization (metodo)|Graph Linearization]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Error Propagation (competenza)|Error Propagation]]
+**Objects:** [[Capacitor (object)|Capacitor]], [[Resistor (object)|Resistor]], [[Switch (object)|Switch]]
 **Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1XQJ924hStEhE452AhCosejFW74UsiSbM/view)

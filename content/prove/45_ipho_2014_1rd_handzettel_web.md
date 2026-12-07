@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2014 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Ottica"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2014 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Ottica,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -52,7 +52,7 @@ Problema 1 (10 punti)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2014 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Ottica,object/cylinder,object/rod,object/capacitor,object/spring"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2014 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Ottica,object/cylinder,object/rod,object/capacitor,object/spring,topic/rotational-dynamics,topic/rigid-body-statics,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -132,69 +132,16 @@ problem.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 2 (10 punti)
-2014
-Registrarsi a www.ipho.info
-Contatto
-Segretariato
-Lulu Hoffmeister
-Tel.: 04 31 / 8 80-53 87
-Fax: 04 31 / 8 80-31 48
-E-mail: segretariat@ipho.info
-Gestione della concorrenza
-Dr. Stefan Petersen
-Tel.: 04 31 / 8 80-51 20
-E-mail: petersen@ipho.info
-IPN • Olshausenstr. 62 • D-24118 Kiel
-Una questione di appeso
-Quando si tratta di appendere i rulli di carta igienica,
-Le opinioni differiscono. Alcuni
-appendere in modo che il fine loose
-appeso giù davanti, ma molti anche fare
-Il contrario. La questione si pone
-Quanto a quale disposizione richiede meno forza per estrarre la carta.
-Per questo, un modello semplificato
-può essere considerato, in cui il roll di massa m è, come disegnato nel
-Figure, treated as a solid cylinder of radius R
-che è fissato al muro da un bastone di lunghezza L. Il rollo può ruotare liberamente intorno al suo asse cilindrico.
-Il coefficiente massimo di attrito statica tra il carta
-e il muro è denotato da $\mu$.
-Determina la forza minima con cui uno deve tirare il carta dritto in ogni delle due arrangiamenti di sospensione
-Così la carta si allontana. Stato quale
-Il sistema di imposizione è quindi più favorevole.
-Mostra che possono verificarsi situazioni in cui persino
-Il carta igienica più forte deve strapparsi quando si tenta di sfiorare. Stato
-Le condizioni in cui questo caso sfavorevole si verifica e brevemente spiegare perché questo non accade così spesso in
-- Pratica.
-Il problema 4 (15 punti)
-Sensore airbag
-I sensori di accelerazione sono usati per attivare l'airbag. Un semplice
-Il sensore consiste, come mostrato nel
-Figure, di tre
-piattaforme parallele di area
-A, che sono collegate insieme per formare un sistema di condensatore.
-La middle plate di
-Mass m can move between
-I due fissati esterni
-- Non è così. È rotto da due identici, isolati
-molle di costante elastica k. Le molle sono
-Non sono stressati quando il disco è nel mezzo.
+Problema 2 (10 punti) 2014 Registrazione su www.ipho.info Contatto: Segreteria Lulu Hoffmeister Tel.: 04 31 / 8 80-53 87 Fax: 04 31 / 8 80-31 48 E-mail: sekretariat@ipho.info Gestione della competizione Dr. Stefan Petersen Tel.: 04 31 / 8 80-51 20 E-mail: petersen@ipho.info IPN • Olshausenstr. 62 • D-24118 Kiel Una questione di appeso Quando si tratta di appendere i rotoli di carta igienica, le opinioni divergono. Alcuni li appendono in modo che l'estremità libera penda verso il davanti, ma molti fanno anche il contrario. Sorge la domanda di quale disposizione richieda una forza minore per srotolare la carta. A tal fine, si può considerare un modello semplificato in cui il rotolo di carta igienica di massa m, come schematizzato nella figura, viene trattato come un cilindro solido di raggio R fissato al muro da un'asta di lunghezza L. Il rotolo può ruotare liberamente attorno al proprio asse cilindrico. Il coefficiente massimo di attrito statico tra la carta e il muro è indicato con $\mu$. Determina la forza minima con cui si deve tirare la carta verso il basso in linea retta in ciascuna delle due disposizioni di appeso affinché la carta si srotoli. Indica quindi quale disposizione di appeso è più vantaggiosa. Dimostra che possono verificarsi situazioni in cui persino la carta igienica più resistente deve strapparsi quando si cerca di srotolarla. Indica le condizioni in cui si verifica questo caso sfavorevole e spiega brevemente perché nella pratica ciò non accade così di frequente. Problema 4 (15 punti) Sensore dell'airbag I sensori di accelerazione vengono utilizzati per attivare l'airbag. Un sensore semplice è costituito, come mostrato nella figura, da tre piastre parallele di area A, collegate tra loro a formare un sistema capacitivo. La piastra centrale, di massa m, può muoversi tra le due piastre esterne fisse. Viene frenata da due molle identiche e isolate, aventi costante elastica k. Le molle sono a riposo quando la piastra si trova al centro.
 a) Indicare la distanza massima x di cui la piastra centrale
-è deflected quando il veicolo in movimento
-è improvvisamente frenato con una costante accelerazione a.
-b) Determine quanto grande deve essere la capacità aggiuntiva C,
-se l' airbag richiede una voltage
-$U_C = 0{,}15\ \text{V}$ to trigger and this is to happen at an acceleration of
-$10\ \text{m}\,\text{s}^{-2}$. Usare i valori
-$d = 1{,}0\ \text{cm}$, $A = 250\ \text{cm}^2$, $m = 50\ \text{g}$, $k = 5{,}0\cdot10^2\ \text{N}\,\text{m}^{-1}$ e
-$U = 12\ \text{V}$.
-La forza che le plate esercitano l'una sull'altra a causa dei loro carichi non deve essere presa in considerazione in questo
-- Non è un problema.
+Viene deviato quando il veicolo in movimento viene frenato bruscamente con un'accelerazione costante a.
+b) Determina quanto deve essere grande la capacità aggiuntiva C,
+Se l'airbag richiede una tensione $U_C = 0{,}15\ \text{V}$ per attivarsi e ciò deve avvenire a un'accelerazione di $10\ \text{m}\,\text{s}^{-2}$, utilizzare i valori $d = 1{,}0\ \text{cm}$, $A = 250\ \text{cm}^2$, $m = 50\ \text{g}$, $k = 5{,}0\cdot10^2\ \text{N}\,\text{m}^{-1}$ e $U = 12\ \text{V}$. In questo problema non si deve tenere conto della forza che le piastre esercitano l'una sull'altra a causa delle loro cariche.
 
 
 <!--fig:start-->
 ![[_attachments/45_IPhO_2014_1Rd_Handzettel_web/45_IPhO_2014_1Rd_Handzettel_web_p2_f2.png]]
-*grafico temperatura vs tempo raffreddamento *
+*grafico temperatura vs tempo raffreddamento*
 <!--fig:end-->
 
 **Topic:** [[Rotational Dynamics]], [[Rigid Body Statics]], [[Circuits]]
@@ -205,7 +152,7 @@ La forza che le plate esercitano l'una sull'altra a causa dei loro carichi non d
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2014 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Ottica,object/resistor"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2014 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Ottica,object/resistor,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -474,258 +421,16 @@ Information on the four selection rounds for the 45th IPhO 2014
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 3 (15 punti)
-Un capelli caldi
-Le ragazze americane Sofia e Grace scambiano esperienze di viaggio: "Il mese scorso, durante il mio viaggio a Parigi, il mio asciugatore di capelli si è bruciato", riporta Grace. Sofia pensa
-che questo è stato probabilmente dovuto alla maggiore tensione di corrente europea
-di 230 V rispetto alla volta di
-120 V, come in America, e decide di prendere precauzioni per il suo arrivo
-viaggio in Europa. She fits a series resistor between
-il punto di accesso e il secchiatore, così che a casa il secchiatore di capelli prende solo
-metà della sua potenza. Non prima che arrivasse in Europa
-...
-Indica come è probabile che prosegua la storia dell'asciugacapelli.
-e giustificare questo fisicamente.
-Problema minore (10 punti)
-Rondo 1
-Quando? Registration is open from
-Aprile 2013. I termini di presentazione sono:
-in estate e si possono trovare all'IPhO
-sito web.
-- Chi? Studianti interessati che, nel
-2013/2014 anno scolastico, frequentare una educazione generale
-scuola tedesca e
-sono nati dopo il 30 giugno 1994.
-- Dove? I problemi sono risolti come
-- I compiti. Tu metti il tuo lavoro a
-il tuo insegnante di soggetto
-- La correzione.
-Come? Quattro problemi
-da tutti gli aspetti della fisica sono da risolvere. Il
-soluzioni possono essere scritte a mano o
-su un computer
-e dovrebbe essere comprensibile ma non troppo lungo.
-I libri di testo possono essere utilizzati purché le fonti siano citate. Formulare che appaiono nel standard
-I libri di testo non hanno bisogno di essere
-derivati. Solo
-Il lavoro individuale è permesso. Qualsiasi persona che, nel
-2013/14 anno scolastico, non è ancora raggiunto
-il livello di grado second-to-last
-È possibile ottenere un bonus di punti tramite l'ulteriore
-- Il problema junior.
-Cosa puoi vincere?
-I partecipanti ricevono un certificato di partecipazione o un diploma.
-Rondo 2
-Quando? Settembre a ottobre 2013.
-- Chi? I problemi sono pubblicati alla fine di
-Agosto sul sito IPhO
-e inviato a tutti i vincitori del primo round.
-Successful candidates from middle-school physics competitions or
-Gioventù ricerca può quindi
-- Prendi parte.
-- Dove? Tu risolvi i problemi di
-Home and send your work (a casa e mandare il lavoro)
-per correzione, non corretto, per il vostro stato
-rappresentativo entro il 30 ottobre
-2013. # E ' più tardi #
-Reviewed once again at the IPN.
-Come? I problemi di fisica teorica e sperimentale devono essere risolti. Questi sono
-più esigente di quanto non sia stato il primo
-- Rondo. Altrimenti lo stesso
-Le regole si applicano.
-Cosa puoi vincere?
-Tutti i partecipanti ricevono un
-diploma con una scheda di valutazione. Il
-circa 50 Best sono invitati al terzo
-- Rondo.
-I rappresentanti statali coordinano il corso dei primi due round negli singoli stati federali.
-Sono le vostre persone di contatto fino al terzo round.
-Round 3
-Quando? 1 - 7 febbraio 2014.
-- Chi? Il 50° migliore del secondo round.
-- Dove? Il terzo round si svolge come un seminario di una settimana presso la DLR_School_
-- Lavoratore di Gottingen.
-Come? Il compito ora è lavorare su due
-I test teorici e i due esperimenti senza riferimento alla letteratura.
-Nel pomeriggio ci sono seminari e escursioni.
-Cosa puoi vincere?
-Tutti i partecipanti ricevono,
-In aggiunta a un book voucher e
-a subscription, a diploma
-con una scheda di valutazione.
-Young talents are offered the
-l'opportunità di partecipare alla
-Olimpiada europea della scienza
-(EUSO), una competizione di team scientifico.
-Round 4
-Quando? Espected 22-27 aprile 2014.
-- Chi? Il 15° migliore del terzo round.
-- Dove? Per il quarto round
-I partecipanti sono invitati a una settimana
-Centro di ricerca.
-Come? Qui gli esami teorici e sperimentali sono di nuovo sul programma. To
-preparare l'IPhO,
-seminari di problemi
-sono erodi
-Le domande di cui trattasi sono specificamente orientate a domande tipiche di IPhO.
-Cosa puoi vincere?
-I cinque più riusciti non solo
-Ma con questo round, passate anche attraverso il processo di selezione.
-per la Fondazione per gli studi della lingua tedesca
-Popolare. Per gli altri ci sono,
-oltre a un premio in contanti di 500
-Euro, cioè viaggi e stage di lingua. Inoltre, il tedesco
-Società fisica premi
-di cui al capitolo
-Student Prize to the team members.
-Baden-Württemberg
-OStR Fabian Bühler
-Centro di ricerca per studenti
-Sud-Württemberg
-- Gutenbergstr. - Cosa? 18
-88348 Bad Saulgau
-baden-wuerttemberg@ipho.info
-Baviera
-StD Richard Reindl
-La scuola superiore di Werdenfels
-Strada meteorologica 30
-82467 Chiese di Partenza di Garmisch
-bayern@ipho.info
-Berlino
-- Dott. Ingo Wilken
-Scuola di scuola superiore
-Rudower Str. 184
-12351 Berlino
-berlin@ipho.info
-Brandenburg
-Fagioli di legno
-Carl Friedrich-Gauß-Gymnasium
-Str. Friedrich-Ebert 52
-15234 Francoforte (Oder)
-Brandenburg@ipho.info
-Bremeno
-OStR Peter Weinhold
-Lloyd's High School
-Strada Grazer . 61
-27568 Bremerhaven
-Bremen@ipho.info
-L'Agenzia europea
-OStR Carsten Reich
-Liceo Heidberg
-Fritz-Schumacher Avenue 200
-22417 Amburgo
-hamburg@ipho.info
-Hesse
-StR Jörg Steiper
-Scuola Albert-Schweitzer
-Centro di ricerca per studenti di Nordhessen
-Str. Cologne 89
-34119 Casella
-hessen@ipho.info
-Mecklenburg-Vorpommern
-PD Dr. Heidi legno di legno
-Università di Rostock
-Istituzione di fisica
-Piazza universitaria 3
-18051 Rostock
-Mecklenburg-vorpommern@ipho.info
-La Germania
-OStR Dirk Brockmann-Behnsen
-Cammino di croce
-30171 Hannover
-e il Prof. Dr. Gunnari Friege
-IDMP Università di Hannover
-Giardini balenici 1
-30167 Hannover
-niedersachsen@ipho.info
-R.N.R. Arnsberg
-LRSD Thomas Daub
-Regione di Arnsberg
-Laurentiusstraße 1
-59821 Arnsberg
-nrw-arnsberg@ipho.info
-NRW Detmold
-StD Peter Goldschule e
-StD Stefan Blumenthal
-Regione Detmold
-Consulenza fisica
-Via Leopold 13-15
-32756 Detmold
-nrw-detmold@ipho.info
-NRW Düsseldorf
-LRSD Norbert Stirba
-Regione di Düsseldorf
-Al Bonneshof 35
-40474 Düsseldorf
-nrw-duesseldorf@ipho.info
-Cologne, Repubblica federale di Germania
-StD Dieter Stauder
-Centro di formazione degli insegnanti scolastici Bonn
-Godesberger Allee 136
-53175 Bonn
-nrw-koeln@ipho.info
-Rinascimento
-LRSD Klaus Dingemann e
-Reinhard Beer
-Municipalità di Munster
-Albrecht-Thaer Str. 9
-48147 campioni
-nrw-muenster@ipho.info
-Rinasco-Pfalz
-OStR Christoph Holtwiesche
-Rabanus-Maurus
-117° Codice di onore 2
-55118 Maggiore
-Rheinland-pfalz@ipho.info
-Saarland
-Dr. Doris Simon
-La scuola di Teodor-Heuss
-Via di chieri 4
-66280 Sulzbach
-saarland@ipho.info
-Sassonia
-Gioias, il capo della polizia
-La scuola superiore di Wilhelm-Ostwald
-Strada Willi-Bredel. 15
-04279 Leipzig
-Sachsen@ipho.info
-Sassonia-Annault
-Lutz Bothendorf
-La scuola superiore di Werner von Siemens
-Strada Stendal . 10
-39106 Magdeburgo
-Sachsen-anhalt@ipho.info
-Schleswig-Holstein
-OStR Stefan Burzin
-La scuola superiore di Werner-Heisenberg
-Via Rosa 41
-25746 Pagano
-Schleswig-holstein@ipho.info
-Turin
-Bernd Danno
-Carl Zeiss High School
-Scuola speciale con
-- La matematica e la tecnologia. Direzione
-Strada Erich-Kuithan. 7
-07743 Jena
-thueringen@ipho.info
-Addresses of the State Representatives
-The Front mostra una fotografia di lana di acciaio in fiamme di Lucas-Raphael Müller, un
-partecipante al concorso di selezione per l'IPhO 2013. Clearly visible are the approximately
-I percorsi di volo parabolici delle scintille.
-Hai fatto grandi foto da te che hanno qualcosa a che fare con la fisica? Allora mandateci
-la tua foto con una breve spiegazione a info@ipho.info. Per le migliori immagini c'è un
-premio e la possibilità che la foto venga stampata su uno dei prossimi poster dell'IPhO.
-Informazioni sui quattro round di selezione per il 45° IPhO 2014
+Problema 3 (15 punti) Una pettinatura calda Le ragazze americane Sofia e Grace scambiano esperienze di viaggio: "Durante il mio viaggio a Parigi il mese scorso, il mio asciugacapelli si è bruciato", riferisce Grace. Sofia ritiene che ciò sia probabilmente dovuto alla tensione di rete europea più alta, pari a 230 V, rispetto alla tensione di 120 V usuale negli USA, e decide di prendere delle precauzioni per il suo prossimo viaggio in Europa. Collega una resistenza in serie tra la presa e l'asciugacapelli, in modo che a casa l'asciugacapelli assorba solo metà della sua potenza. Appena arrivata in Europa... Indica come è probabile che prosegua la storia dell'asciugacapelli e giustifica fisicamente tale previsione. Problema junior (10 punti) Round 1 Quando? Le iscrizioni sono aperte da aprile 2013. Le scadenze per la consegna sono in estate e si possono trovare sul sito web dell'IPhO. Chi? Studenti interessati che, nell'anno scolastico 2013/2014, frequentino una scuola tedesca di istruzione generale e siano nati dopo il 30.06.1994. Dove? I problemi vengono risolti come compiti a casa. Si consegna il proprio lavoro all'insegnante della materia affinché lo corregga. Come? Bisogna risolvere quattro problemi riguardanti tutti i rami della fisica. Le soluzioni possono essere scritte a mano o al computer e devono essere comprensibili ma non eccessivamente lunghe. Si possono usare i libri di testo, a condizione di citare le fonti. Non è necessario ricavare le formule presenti nei libri di testo standard. È ammesso solo il lavoro individuale. Chi, nell'anno scolastico 2013/14, non ha ancora raggiunto il penultimo livello scolastico, può ottenere un bonus di punti tramite il problema junior aggiuntivo. Cosa si può vincere? I partecipanti ricevono un attestato di partecipazione o un diploma. Round 2 Quando? Da settembre a ottobre 2013. Chi? I problemi vengono pubblicati alla fine di agosto sul sito web dell'IPhO e inviati a tutti i vincitori del primo round. Possono partecipare anche i candidati che hanno avuto successo nelle competizioni di fisica delle scuole medie o a Jugend Forscht. Dove? Ancora una volta, si risolvono i problemi a casa e si invia il proprio lavoro, non corretto, al rappresentante statale entro il 30 ottobre 2013, affinché lo corregga. Successivamente sarà riesaminato un'ultima volta presso l'IPN. Come? Bisogna lavorare su problemi di fisica teorica ed esperimentale. Questi sono più impegnativi rispetto al primo round. Per il resto valgono le stesse regole. Cosa si può vincere? Tutti i partecipanti ricevono un diploma con una scheda di valutazione. I circa 50 migliori vengono invitati al terzo round. I rappresentanti statali coordinano lo svolgimento dei primi due round nei singoli Länder. Sono i vostri referenti fino al terzo turno. Turno 3: quando? Dal 1° al 7 febbraio 2014. Chi? I circa 50 migliori del secondo turno. Dove? Il terzo turno si svolge come seminario della durata di una settimana presso il DLR_School_ Lab Göttingen. Come? Ora il compito è lavorare su due prove teoriche e due prove sperimentali senza letteratura di riferimento. Nel pomeriggio si tengono seminari ed escursioni. Cosa si può vincere? Tutti i partecipanti ricevono, oltre a un buono libro e un abbonamento, un diploma con una scheda di valutazione. Ai giovani talenti viene offerta l'opportunità di partecipare all'Olimpiade Europea di Scienze (EUSO), una competizione di squadra scientifica. Turno 4: quando? Previsto dal 22 al 27 aprile 2014. Chi? I 15 migliori del terzo turno. Dove? Per il quarto turno, i partecipanti vengono invitati per una settimana presso un centro di ricerca. Come? Anche in questo caso sono previste prove teoriche e sperimentali. Per prepararsi all'IPhO, si tengono seminari sui problemi specificamente orientati alle tipiche domande dell'IPhO. Cosa si può vincere? I cinque più brillanti non solo costituiscono la squadra olimpica, ma con questo turno superano anche il processo di selezione per la Studienstiftung des deutschen Volkes. Per gli altri, oltre a un premio in denaro di 500 euro, ci sono anche viaggi linguistici e tirocini. Inoltre, la Deutsche Physikalische Gesellschaft conferisce il proprio premio per gli studenti ai membri della squadra. Baden-Württemberg OStR Fabian Bühler Schülerforschungszentrum Südwürttemberg Gutenbergstr. 18 88348 Bad Saulgau baden-wuerttemberg@ipho.info Baviera StD Richard Reindl Werdenfels-Gymnasium Wettersteinstraße 30 82467 Garmisch-Partenkirchen bayern@ipho.info Berlino StD Dr. Ingo Wilken Lise-Meitner-Schule Rudower Str. 184 12351 Berlino berlin@ipho.info Brandeburgo Reiner Bohn Carl-Friedrich-Gauß-Gymnasium Friedrich-Ebert-Str. 52 15234 Frankfurt(Oder) brandenburg@ipho.info Brema OStR Peter Weinhold Lloyd Gymnasium Grazer Str. 61 27568 Bremerhaven bremen@ipho.info Amburgo OStR Carsten Reich Gymnasium Heidberg Fritz-Schumacher-Allee 200 22417 Amburgo hamburg@ipho.info Assia StR Jörg Steiper Albert-Schweitzer-Schule Schülerforschungszentrum Nordhessen Kölnische Str. 89 34119 Kassel hessen@ipho.info Meclemburgo-Pomerania Anteriore PD Dr. Heidi Reinholz Universität Rostock Institut für Physik Universitätsplatz 3 18051 Rostock mecklenburg-vorpommern@ipho.info Bassa Sassonia OStR Dirk Brockmann-Behnsen Krausenstraße 39 30171 Hannover e Prof. Dr. Gunnar Friege IDMP Universität Hannover Welfengarten 1 30167 Hannover niedersachsen@ipho.info NRW Arnsberg LRSD Thomas Daub Bezirksregierung Arnsberg Laurentiusstraße 1 59821 Arnsberg nrw-arnsberg@ipho.info NRW Detmold StD Peter Goldkuhle e StD Stefan Blumenthal Bezirksregierung Detmold Fachberatung Physik Leopoldstraße 13-15 32756 Detmold nrw-detmold@ipho.info NRW Düsseldorf LRSD Norbert Stirba Bezirksregierung Düsseldorf Am Bonneshof 35 40474 Düsseldorf nrw-duesseldorf@ipho.info NRW Köln StD Dieter Stauder Zentrum für schulpraktische Lehrerausbildung Bonn Godesberger Allee 136 53175 Bonn nrw-koeln@ipho.info NRW Münster LRSD Klaus Dingemann e Reinhard Beer Bezirksregierung Münster Albrecht-Thaer-Str. 9 48147 Münster nrw-muenster@ipho.info Rheinland-Pfalz OStR Christoph Holtwiesche Rabanus-Maurus-Gymnasium 117er Ehrenhof 2 55118 Mainz rheinland-pfalz@ipho.info Saarland Dr. Doris Simon Theodor-Heuss-Gymnasium Quierschieder Weg 4 66280 Sulzbach saarland@ipho.info Sachsen Joachim Brucherseifer Wilhelm-Ostwald-Gymnasium Willi-Bredel-Str. 15 04279 Leipzig sachsen@ipho.info Sachsen-Anhalt Lutz Bothendorf Werner-von-Siemens Gymnasium Stendaler Str. 10 39106 Magdeburg sachsen-anhalt@ipho.info Schleswig-Holstein OStR Stefan Burzin Werner-Heisenberg-Gymnasium Rosenstraße 41 25746 Heide schleswig-holstein@ipho.info Thüringen Bernd Schade Carl-Zeiss-Gymnasium Spezialschule mit math.-naturw.-techn. Richtung Erich-Kuithan-Str. 7 07743 Jena thueringen@ipho.info Indirizzi dei rappresentanti statali La copertina mostra una fotografia della lana d'acciaio in fiamme, scattata da Lucas-Raphael Müller, partecipante al concorso di selezione per l'IPhO 2013. Sono chiaramente visibili le traiettorie di volo delle scintille, approssimativamente paraboliche. Hai scattato tu stesso delle belle fotografie che hanno a che fare con la fisica? Allora inviaci la tua foto con una breve spiegazione all'indirizzo info@ipho.info. Per le migliori foto è previsto un premio e c'è la possibilità che la foto venga stampata su uno dei prossimi poster dell'IPhO. Informazioni sui quattro turni di selezione per la 45ª IPhO 2014
 
 
 <!--fig:start-->
 ![[_attachments/45_IPhO_2014_1Rd_Handzettel_web/45_IPhO_2014_1Rd_Handzettel_web_p3_f3.png]]
-* sensore airbag: circuito con condensatore e molle *
+*sensore airbag: circuito con condensatore e molla*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/45_IPhO_2014_1Rd_Handzettel_web/45_IPhO_2014_1Rd_Handzettel_web_p3_f4.png]]
-*cilindro appeso a parete con angolo e forze*
+*cilindro sospeso a parete con angolo e forze*
 <!--fig:end-->
 
 **Topic:** [[Circuits]]

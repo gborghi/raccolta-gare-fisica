@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2010 — Sperimentale — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/4,multidisciplina/multi,object/magnet,object/mirror"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2010 — Sperimentale — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/4,multidisciplina/multi,object/magnet,object/mirror,topic/oscillations-e-waves,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -194,169 +194,167 @@ Fig. I-C-1. Magnet $M_A$ is located beneath the intersection of the two lines ma
 
 ### Componenti sperimentali
 
-**Sett-C per componenti comuni:**
+**Set-C per i componenti comuni:**
 
- etichettare gli articoli  quantità 
+| Etichetta | Elementi | Quantità |
 |---|---|---|
-♬ C-A ♬ Track ottico 60 cm ♬ 1
-# C-B # Clamps ottiche #
-➡️C-C-# Diodo laser collimato ➡️
-♬ C-D-# ♬ Generatore d'onda sinistra
-| C-E-# | Variable resistor ($5\ \text{k}\Omega$) | 1 |
-♬ C-F-# Collegare i fili ♬ 4 ♬
-♬ C-F-6 ♬ Componente stand ♬ 1 ♬
-♬ C-G ♬ Regola ♬ 1 ♬
+| C-A | Traccia ottica (60 cm) | 1 |
+| C-B | Morsetti ottici | 4 |
+| C-C-# | Diodo laser collimato (CLD) | 1 |
+| C-D-# | Generatore di onde sinusoidali (onda sinusoidale, uscita DC 5V) | 1 |
+| C-E-# | Resistore variabile ($5\ \text{k}\Omega$) | 1 |
+| C-F-# | Fili di collegamento | 4 |
+| C-F-6 | Supporto per componenti | 1 |
+| C-G | Righello | 1 |
 
-Nota: "#" è il numero di serie del componente. Questo numero è per l'uso dell'esaminatore.
+Nota: "#" è il numero di serie del componente. Questo numero è destinato all'uso dell'esaminatore.
 
-![Componenti comuni di Set-C](../_attaccamenti/APhO_2010_exp/APhO_2010_exp_Q1_p1_f1.png)
+![Componenti comuni di Set-C](../_attachments/APhO_2010_exp/APhO_2010_exp_Q1_p1_f1.png)
 
-**Sett-I per l'esperimento-I:**
+**Set-I per l'Esperimento-I:**
 
- etichettare gli articoli  quantità 
+| Etichetta | Articoli | Quantità |
 |---|---|---|
-♬ I-H-# ♬ Black box su una traduzione in 1D ♬
-| I-I-# | Brass reed attached to a driving box* | 1 |
-♬ I-J ♬ schermo per la misurazione dell'ampiezza ♬ 1
-♬ I-K-# ♬ Slider verticale (con una regola e un magnete) ♬ 1 ♬
+| I-H-# | Scatola nera su una tavola da traslazione 1-D | 1 |
+| I-I-# | Lamella in ottone fissata a una scatola di azionamento* | 1 |
+| I-J | Schermo per la misura dell'ampiezza | 1 |
+| I-K-# | Scorrevole verticale (con riga e magnete) | 1 |
 
-\*The brass reed with a fixed end inside a box is attached to a piezo driven by an AC voltage.
+*La lamella in ottone con un'estremità fissa all'interno di una scatola è collegata a un piezoelemento azionato da una tensione alternata.
 
-![Componenti del set-I](../_attaccamenti/APhO_2010_exp/APhO_2010_exp_Q1_p2_f1.png)
+![Componenti del Set-I](../_attachments/APhO_2010_exp/APhO_2010_exp_Q1_p2_f1.png)
 
-**Instruzioni per il generatore di onde sinologiche:**
+**Istruzioni per il generatore di onde sinusoidali:**
 
-- Il pulsante di alimentazione, non mostrato nella foto, è sul lato destro dello strumento.
-- Il "Panel di visualizzazione" mostra la frequenza dell'onda sinusa di uscita.
-- Usa il connettore BNC "Sine Wave" per fornire una tensione sinusa.
-- Utilizzare i connettori banani "5 V DC" per fornire una tensione costante di 5 V.
-- La frequenza dell'onda sinusa può essere modificata girando il pulsante "FREQUENCY", più veloce per l'aggiustamento grosso e più lento per l'aggiustamento fine. Ignora le etichette fine e grossolane accanto al pulsante "FREQUENCY".
-- L'ampiezza della tensione sinusale può essere regolata girando il pulsante "AMPL ADJ".
-- Il pulsante " RISET " può essere premuto per resettare la frequenza a 0,00 Hz.
+- Il pulsante di accensione, non visibile nella foto, si trova sul lato destro dello strumento.
+- Il "Pannello di visualizzazione" mostra la frequenza dell'onda sinusoidale in uscita.
+- Utilizzare il connettore BNC "Sine Wave" per fornire una tensione a onda sinusoidale.
+- Utilizzare i connettori banana "5V DC" per fornire una tensione costante di 5V.
+- La frequenza dell'onda sinusoidale può essere modificata ruotando la manopola "FREQUENCY": ruotandola più rapidamente si effettua la regolazione grossolana, mentre ruotandola più lentamente si effettua la regolazione fine. Ignorare le etichette "fine" e "grossolana" accanto alla manopola "FREQUENCY".
+- L'ampiezza della tensione della sinusoide può essere regolata ruotando la manopola "AMPL ADJ".
+- È possibile premere il pulsante "RESET" per riportare la frequenza a 0,00 Hz.
 
-![Panel di generatore di onde](../_attaccamenti/APhO_2010_exp/APhO_2010_exp_Q1_p3_f1.png)
+![Pannello del generatore di onde sinusoidali](../_attachments/APhO_2010_exp/APhO_2010_exp_Q1_p3_f1.png)
 
-**Sett II per l'esperimento-II:**
+**Set-II per Esperimento-II:**
 
- etichettare gli articoli  quantità 
+| Etichetta | Articoli | Quantità |
 |---|---|---|
-♬ II-L-# Uncollimated laser diode (ULD) ♬ 1 ♬
-♬ II-M ♬ Tenitori per ULD ♬ 1
-♬ II-P-# ♬ Polarizzatore con indicatore ♬
-♬ II-Q-# Polarizzatore (PR1) ♬ 1 ♬
-➡️ II-R ➡️ Tenere per PR1 e PR2 ➡️ 1
-♬ Il filtro di luce ♬
-♬ II-U ♬ Filtri leggeri ♬ 4 ♬
-♬ II-V ♬ Scattoli di visualizzazione del fascio ♬ 1 ♬
-♬ II-W-# Fotoconduttore (PC) ♬ 1 ♬
-∙ 2X ∙ Multimetro digitale ∙ 1
-♬ II-Y ♬ Multimetro digitale ♬ 1
+| II-L-# | Diodo laser non collimato (ULD) | 1 |
+| II-M | Supporti per ULD | 1 |
+| II-P-# | Polarizzatore con indicatore (PR2) | 1 |
+| II-Q-# | Polarizzatore (PR1) | 1 |
+| II-R | Supporto per PR1 e PR2 | 1 |
+| II-T | Supporto per filtro luminoso | 1 |
+| II-U | Filtri luminosi | 4 |
+| II-V | Scatola di osservazione del fascio (schermo) | 1 |
+| II-W-# | Fotoconduttore (PC) | 1 |
+| II-X | Multimetro digitale | 1 |
+| II-Y | Multimetro digitale | 1 |
 
-Non sono utilizzati i punti II-L-#, II-M e II-V.
+Gli elementi II-L-#, II-M e II-V non sono utilizzati.
 
-**Instruzioni per il multimetro digitale:**
+**Istruzioni per il multimetro digitale:**
 
-- Puoi accendere o spegnere il multimetro digitale premendo il pulsante di alimentazione.
-- Per le misure di tensione e resistenza utilizzare le entrate "V$\Omega$" e "COM".
-- Utilizzare le entrate "mA" e "COM" per le piccole misurazioni di corrente.
-- Utilizzare il quadrante di funzione per selezionare la funzione e la gamma di misura adeguate. "V" è per la misura della tensione, "A" è per la misura della corrente e "$\Omega$" è per la misura della resistenza.
-- Non premere il pulsante "RITERARE", che fermerà la lettura del display e fermerà la funzione di misurazione. Puoi rilasciarlo premendo di nuovo il pulsante.
+- Puoi accendere o spegnere il multimetro digitale premendo il pulsante di accensione.
+- Utilizzare gli ingressi "V$\Omega$" e "COM" per le misurazioni di tensione e resistenza.
+- Utilizzare le prese "mA" e "COM" per le misurazioni di correnti piccole.
+- Utilizzare la manopola delle funzioni per selezionare la funzione e l'intervallo di misura appropriati. "V" è per la misurazione della tensione, "A" è per la misurazione della corrente e "$\Omega$" è per la misurazione della resistenza.
+- Non premere il pulsante "HOLD", che manterrà fisso il valore visualizzato e disattiverà la funzione di misurazione. È possibile rilasciarlo premendo di nuovo il pulsante.
 
-L'esperimento I. Sonda di forza magnetica
+### Esperimento I. Sonda della forza magnetica
 
 **Introduzione**
 
-Come mostrato nella figura. I-1, l'estremità libera di una canna può oscillarsi in direzione verticale quando è guidata da una forza oscillante esterna, e la sua frequenza è determinata dal conducente esterno. Se tracciamo la potenza media dissipata nella canna vibratrice, che ha determinati meccanismi di attenuazione, come funzione di frequenza, possiamo trovare una potenza massima dissipata a una certa frequenza chiamata frequenza di risonanza $f_R$, come illustrato nella figura. I-2. La nitidezza della risonanza è descritta dal fattore di qualità $Q$ come:
+Come mostrato in Fig. I-1, l'estremità libera di una lamina può oscillare nella direzione verticale quando è sollecitata da una forza oscillatoria esterna, e la sua frequenza è determinata dall'attuatore esterno. Se tracciamo il grafico della potenza media dissipata nella lamina vibrante, la quale presenta determinati meccanismi di smorzamento, in funzione della frequenza, possiamo individuare una potenza dissipata massima a una certa frequenza detta frequenza di risonanza $f_R$, come illustrato in Fig. I-2. La prontezza della risonanza è descritta dal fattore di qualità $Q$ come:
 
 $$Q = \frac{f_R}{\Delta f}$$
 
-dove $\Delta f$ è la larghezza completa alla metà massima della curva $P_{av}$–$f$, come mostrato nella figura. I-2, i.e. $\Delta f = f_2 - f_1$ con $f_1$ e $f_2$ corrispondenti a $\dfrac{P_{max}}{2}$ sul lato inferiore e sul lato superiore della frequenza di risonanza rispettivamente.
+dove $\Delta f$ è la larghezza a mezza altezza massima della curva $P_{av}$–$f$, come mostrato nella Fig. I-2, cioè $\Delta f = f_2 - f_1$ con $f_1$ e $f_2$ corrispondenti rispettivamente a $\dfrac{P_{max}}{2}$ sul lato inferiore e sul lato superiore della frequenza di risonanza.
 
-- Non è vero. I-1. Una canna vibrante.](../_attaccamenti/APhO_2010_exp/APhO_2010_exp_Q1_p6_f1.png)
+![Fig. I-1. Una lamina vibrante.](../_attachments/APhO_2010_exp/APhO_2010_exp_Q1_p6_f1.png)
 
-Fig. - Cosa? I-1. Una canna vibrante.
+Fig. I-1. Una lamina vibrante.
 
-- Non è vero. I-2. Indice della potenza media dissipata rispetto alla frequenza di guida.](../_attaccamenti/APhO_2010_exp/APhO_2010_exp_Q1_p6_f2.png)
+![Fig. I-2. Grafico della potenza dissipata media in funzione della frequenza di pilotaggio.](../_attachments/APhO_2010_exp/APhO_2010_exp_Q1_p6_f2.png)
 
-Fig. - Cosa? I-2. Tracciato della potenza media dissipata rispetto alla frequenza di guida.
+Fig. I-2. Grafico della potenza dissipata media in funzione della frequenza di pilotaggio.
 
-Oltre alla forza motrice oscillante, se l'estremità libera della canna è sottoposta a una forza uniforme, la frequenza di risonanza, l'ampiezza e il fattore di qualità rimangono gli stessi. D'altra parte, sotto una forza non uniforme, molte proprietà della canna vibrante, come la frequenza di risonanza $f_R$, l'ampiezza massima $A$ e il fattore di qualità $Q$, possono variare con la posizione della sua estremità libera.
+Oltre alla forza motrice oscillante, se l'estremità libera della lamina è sottoposta a una forza uniforme, la sua frequenza di risonanza, l'ampiezza e il fattore di qualità rimangono invariati. D'altra parte, sotto l'azione di una forza non uniforme, molte proprietà della lamina vibrante, come la frequenza di risonanza $f_R$, l'ampiezza massima $A$ e il fattore di qualità $Q$, possono variare in funzione della posizione della sua estremità libera.
 
-In questo esperimento, un piccolo magnete aderito all'estremità libera della canna serve come punta di sonda come mostrato in Figura. I-3, mentre un magnete bersaglio sotto il magnete di punta produce un campo magnetico non uniforme ed esercita una forza non uniforme sul magnete di punta. Quando la punta di magnete si avvicina al magnete bersaglio sotto con lo stesso polo opposto l'uno all'altro, allora la forza repulsiva diventa più forte. La frequenza di risonanza $f_R$ della canna varia quindi con la distanza tra il magnete di punta e il magnete di destinazione. La frequenza di risonanza aumenta con la diminuzione della distanza di separazione tra i due magneti respingenti. Tuttavia, quando si sposta orizzontalmente il magnete di punta dal magnete di destinazione come mostrato nella figura. I-4, potrebbe percepire una debole forza di attrazione a una certa distanza. La frequenza di risonanza si sposta a valori inferiori quando la forza non uniforme è attraente. Utilizziamo questa proprietà, che la frequenza di risonanza della canna dipende sensibilmente dalla separazione tra il magnete di punta e il magnete di obiettivo, per individuare i magneti nascosti all'interno di una scatola nera.
+In questo esperimento, un piccolo magnete attaccato all'estremità libera della lamina funge da punta di sonda, come mostrato nella Fig. I-3, mentre un magnete bersaglio situato sotto il magnete della punta genera un campo magnetico non uniforme e esercita una forza non uniforme sul magnete della punta. Quando il magnete della punta si avvicina al magnete bersaglio sottostante con poli uguali rivolti l'uno verso l'altro, la forza repulsiva diventa più intensa. Pertanto, la frequenza di risonanza $f_R$ della lamina varia in funzione della distanza tra il magnete della punta e il magnete bersaglio. La frequenza di risonanza aumenta all'aumentare della forza repulsiva, cioè al diminuire della distanza di separazione tra i due magneti repulsivi. Tuttavia, quando si sposta orizzontalmente il magnete della punta allontanandolo dal magnete bersaglio, come mostrato nella Fig. I-4, a una certa distanza esso può percepire una debole forza attrattiva. La frequenza di risonanza si sposta verso valori inferiori quando la forza non uniforme è attrattiva. Utilizzeremo questa proprietà, ossia il fatto che la frequenza di risonanza della lamina dipende in modo sensibile dalla distanza di separazione tra il magnete della punta e il magnete bersaglio, per localizzare i magneti nascosti all'interno di una scatola nera.
 
-- Non è vero. I-3. In prossimità di un polo di un magnete obiettivo, il campo magnetico non è uniforme.](../_attaccamenti/APhO_2010_exp/APhO_2010_exp_Q1_p7_f1.png)
+![Fig. I-3. Vicino a un polo di un magnete bersaglio, il campo magnetico è non uniforme.](../_attachments/APhO_2010_exp/APhO_2010_exp_Q1_p7_f1.png)
 
-Fig. - Cosa? I-3. Vicino a un polo di un magnete obiettivo, il campo magnetico non è uniforme.
+Fig. I-3. In prossimità di un polo di un magnete bersaglio, il campo magnetico è non uniforme.
 
-- Non è vero. I-4. Movere un magnete a punta orizzontale può causare la percezione di una forza attraente o repulsiva.](../_attaccamenti/APhO_2010_exp/APhO_2010_exp_Q1_p7_f2.png)
+![Fig. I-4. Spostando orizzontalmente un magnete di punta, è possibile che esso percepisca una forza attrattiva o repulsiva.](../_attachments/APhO_2010_exp/APhO_2010_exp_Q1_p7_f2.png)
 
-Fig. - Cosa? I-4. Movere un magnete orizzontale può far sì che percepisca una forza di attrazione o di respiro.
+Fig. I-4. Spostando orizzontalmente un magnete di punta, è possibile che esso percepisca una forza attrattiva o repulsiva.
 
-**Procedimenti sperimentali**
+**Procedure sperimentali**
 
-L'analisi degli errori non è richiesta in nessuna parte dell'esperimento I.
+Nessuna parte dell'Esperimento I richiede l'analisi degli errori.
 
-- Esplosione. I-A. Misura della frequenza di risonanza
+#### Esp. I-A. Misurazione della frequenza di risonanza
 
-Prendere attentamente fuori i componenti sperimentali da Set-C e Set-I e montare l'apparecchio sperimentale come mostrato nella figura. I-A-1. La schematica è mostrata nella figura. I-A-2. Collegare la fonte di tensione 5V-DC alla scatola laser (C-C-#). Collegare l'uscita oscillante del generatore di onde sinusoide alla casella di guida della canna di ottone (I-I-#). Accendi l'alimentazione e fissa la tensione di uscita del generatore di onde sinusoide. Dirigere il fascio laser nello specchio alla fine libera del canale di ottone in modo che il punto del fascio riflesso sullo schermo (I-J) possa essere utilizzato per determinare l'ampiezza vibratoria del canale.
+Estraete con cura i componenti sperimentali dal Set-C e dal Set-I, e allestite l'apparato sperimentale come mostrato nella Fig. I-A-1. Il grafico schematico è riportato nella Fig. I-A-2. Collegate la sorgente di tensione 5 V CC alla scatola del laser (C-C-#). Collegate l'uscita oscillante del generatore di onde sinusoidali alla scatola di pilotaggio della lamina di ottone (I-I-#). Accendete l'alimentazione e fissate la tensione di uscita del generatore di onde sinusoidali. Indirizzate il fascio laser verso lo specchio all'estremità libera della lamina di ottone, in modo che la macchia del fascio riflesso sullo schermo (I-J) possa essere utilizzata per determinare l'ampiezza delle vibrazioni della lamina.
 
-Attenzione:
-1. Prima di utilizzare la canna di ottone (I-I-#) per le misurazioni sperimentali, togliere attentamente la copertina protetta da carta. La frequenza di risonanza della canna di ottone è molto sensibile alla sua forma e qualsiasi deformazione della canna durante l'esperimento può dare un risultato inexacto.
-2. Non guardare direttamente il raggio laser, che può danneggiare gli occhi.
+Attenzione: 1. Rimuovere con cura la copertura protettiva di carta prima di utilizzare la linguetta di ottone (I-I-#) per le misurazioni sperimentali. La frequenza di risonanza della linguetta di ottone è molto sensibile alla sua forma, e qualsiasi deformazione della linguetta durante l'esperimento potrebbe produrre un risultato impreciso. 2. Non guardare direttamente il fascio laser, poiché può danneggiare gli occhi.
 
-- Non è vero. I-A-1. Impostazione sperimentale per la ricerca della frequenza di risonanza.](../_attaccamenti/APhO_2010_exp/APhO_2010_exp_Q1_p8_f1.png)
+![Fig. I-A-1. Configurazione sperimentale per determinare la frequenza di risonanza.](../_attachments/APhO_2010_exp/APhO_2010_exp_Q1_p8_f1.png)
 
-Fig. - Cosa? I-A-1. Impostazione sperimentale per la ricerca della frequenza di risonanza.
+Fig. I-A-1. Configurazione sperimentale per determinare la frequenza di risonanza.
 
-- Non è vero. I-A-2. La trama schematica di Fig. I-A-1.](../_attaccamenti/APhO_2010_exp/APhO_2010_exp_Q1_p9_f1.png)
+![Fig. I-A-2. Il grafico schematico della Fig. I-A-1.](../_attachments/APhO_2010_exp/APhO_2010_exp_Q1_p9_f1.png)
 
-Fig. - Cosa? I-A-2. La trama schematica di Fig. I-A-1.
+Fig. I-A-2. Il grafico schematico della Fig. I-A-1.
 
-**(1)** Misurare l'ampiezza $A$ del punto del fascio laser oscillante modificando la frequenza del generatore di onde sinusoide. Registrare l'ampiezza misurata come funzione di frequenza nella tabella di dati della scheda di risposta. *(0,8 punti) *
+**(1)** Misura l'ampiezza $A$ della macchia del fascio laser oscillante variando la frequenza del generatore di onde sinusoidali. Registra l'ampiezza misurata in funzione della frequenza nella tabella dei dati presente sul foglio delle risposte. *(0,8 punti)*
 
-**(2)** Fare un grafico corretto su una delle carte grafiche fornite per determinare la frequenza di risonanza $f_{RO}$ e il fattore di qualità $Q$. Inoltre, registrare i $f_{RO}$ e $Q$ ottenuti nei spazi vuoti appropriati sulla scheda delle risposte. *(1,2 punti) *
+**(2)** Traccia un grafico appropriato su uno dei fogli a grafico forniti per determinare la frequenza di risonanza $f_{RO}$ e il fattore di qualità $Q$. Registra inoltre i valori ottenuti $f_{RO}$ e $Q$ negli appositi spazi vuoti sul foglio delle risposte. *(1,2 punti)*
 
-- Esplosione. I-B. Frequenza di risonanza contro la forza esterna
+#### Esp. I-B. Frequenza di risonanza in funzione della forza esterna
 
-In questa parte dell'esperimento, viene studiata la frequenza di risonanza sotto l'influenza di una forza non uniforme. La forza non uniforme è fornita da un piccolo magnete di calibrazione metallica cilindrica di 3 mm $M_C$ fissato su un schematico verticale (I-K-#) con il suo polo N puntato verso l'alto. Il magnete di punta $M_T$, aderito all'estremità libera della canna oscillante, ha il suo polo N che punta verso il basso. Gli assi dei poli di entrambi i magneti devono essere allineati lungo la stessa linea verticale.
+In questa parte dell'esperimento, si indaga la frequenza di risonanza sotto l'influenza di una forza non uniforme. La forza non uniforme è fornita da un piccolo magnete di calibrazione metallico cilindrico di 3 mm $M_C$, fissato su uno scorritore verticale (I-K-#) con il polo N rivolto verso l'alto. Il magnete di punta $M_T$, aderente all'estremità libera della linguetta oscillante, ha il polo N rivolto verso il basso. Gli assi dei poli di entrambi i magneti devono essere allineati lungo la stessa linea verticale.
 
-Si può organizzare l'esperimento come mostrato nella figura. I-B-1. La schematica è mostrata nella figura. I-B-2.
+Configurare l'esperimento come mostrato in Fig. I-B-1. Il grafico schematico è mostrato in Fig. I-B-2.
 
-- Non è vero. I-B-1. Impostazione sperimentale per la determinazione della relazione di frequenza di risonanza con la distanza nominale tra due magneti.](../_attaccamenti/APhO_2010_exp/APhO_2010_exp_Q1_p10_f1.png)
+![Fig. I-B-1. Configurazione sperimentale per determinare la relazione tra la frequenza di risonanza e la distanza nominale tra due magneti.](../_attachments/APhO_2010_exp/APhO_2010_exp_Q1_p10_f1.png)
 
-Fig. - Cosa? I-B-1. Impostazione sperimentale per la determinazione della relazione di frequenza di risonanza con la distanza nominale tra due magneti, $M_C$ e $M_T$.
+Fig. I-B-1. Configurazione sperimentale per determinare la relazione tra la frequenza di risonanza e la distanza nominale tra due magneti, $M_C$ e $M_T$.
 
-- Non è vero. I-B-2. La trama schematica di Fig. I-B-1.](../_attaccamenti/APhO_2010_exp/APhO_2010_exp_Q1_p10_f2.png)
+![Fig. I-B-2. Il grafico schematico della Fig. I-B-1.](../_attachments/APhO_2010_exp/APhO_2010_exp_Q1_p10_f2.png)
 
-Fig. - Cosa? I-B-2. La trama schematica di Fig. I-B-1.
+Fig. I-B-2. Il grafico schematico della Fig. I-B-1.
 
-**(1)** Sulla scala del schematico verticale, leggere la posizione $z_0$ del piano inferiore del magnete di punta $M_T$ senza l'interazione di $M_C$ spostandosi correttamente $M_C$ lontano da $M_T$. Registrare la misura $z_0$ nella tabella dei dati. *(0,2 punti) *
+**(1)** Sulla scala del cursore verticale, leggi la posizione $z_0$ del piano inferiore per il magnete di punta $M_T$, in assenza dell'interazione di $M_C$, spostando adeguatamente $M_C$ lontano da $M_T$. Registra il valore misurato $z_0$ nella tabella dei dati. *(0,2 punti)*
 
-**(2)** Aggiusta la posizione del magnete $M_C$ per essere proprio sotto $M_T$. Gli assi dei poli di entrambi i magneti devono essere allineati lungo la stessa linea verticale. Determinare la posizione $z$ del piano superiore del polo N di $M_C$. Calcolare la distanza nominale $d$ definendo $d = z_0 - z$. Registrare $z$ e $d$ nella tabella dati. (Nota: la separazione di equilibrio tra i due magneti non è la stessa di $d$ perché i due magneti si respingono a vicenda.)
+**(2)** Regola la posizione del magnete $M_C$ in modo che si trovi esattamente sotto $M_T$. Gli assi dei poli di entrambi i magneti devono essere allineati lungo la stessa linea verticale. Determina la posizione $z$ del piano superiore del polo N di $M_C$. Calcola la distanza nominale $d$ definendo $d = z_0 - z$. Registra $z$ e $d$ nella tabella dei dati. (Nota: la separazione di equilibrio tra i due magneti non è uguale a $d$ perché i due magneti si respingono.)
 
-**(3)** Determinare la frequenza di risonanza $f_R$ per la distanza $d$ regolare la frequenza del generatore di onde sinusoide fino a raggiungere l'ampiezza massima, il tracciamento di amplitudine contro frequenza non è necessario per determinare $f_R$ di ogni distanza $d$. Registrare la frequenza di risonanza determinata $f_R$ nella tabella dei dati.
+**(3)** Determinare la frequenza di risonanza $f_R$ per la distanza $d$ regolando la frequenza del generatore di onde sinusoidali finché non si raggiunge l'ampiezza massima; non è necessario tracciare un grafico dell'ampiezza in funzione della frequenza per determinare $f_R$ di ciascuna distanza $d$. Registrare nella tabella dei dati la frequenza di risonanza determinata $f_R$.
 
-**(4)** Cambiare la posizione verticale del magnete $M_C$ e ripetere i passaggi (2) e (3) per un certo numero di misurazioni di distanze diverse $d$ e della corrispondente frequenza di risonanza $f_R$. *(1,2 punti) *
+**(4)** Modificare la posizione verticale del magnete $M_C$ e ripetere le fasi (2) e (3) per un certo numero di misurazioni con distanze diverse $d$ e la frequenza di risonanza corrispondente $f_R$. *(1,2 punti)*
 
-**(5)** Tracciare un grafico di $f_R$ come funzione di distanza $d$ utilizzando una carta grafica. Guidando con gli occhi, tracciate la linea migliore attraverso i punti dati. *(1,2 punti) *
+**(5)** Traccia un grafico di $f_R$ in funzione della distanza $d$ su carta millimetrata. A occhio, traccia la retta migliore passante per i punti dati. *(1,2 punti)*
 
-**(6)** Definire $\Delta f_R = f_R - f_{RO}$ e tracciare $\ln(\Delta f_R)$ come funzione di $d$ utilizzando un'altra carta grafica. Guidando con gli occhi, tracciate la linea migliore attraverso i punti dati. *(1,0 punti) *
+**(6)** Definisci $\Delta f_R = f_R - f_{RO}$ e traccia il grafico di $\ln(\Delta f_R)$ in funzione di $d$ utilizzando un altro foglio millimetrato. Guidandoti a occhio, traccia la retta migliore passante per i punti dati. *(1,0 punti)*
 
-- Esplosione. I-C. Trovare le posizioni e le profondità dei magneti all'interno di una scatola nera
+#### Esp. I-C. Determinazione delle posizioni e delle profondità dei magneti all'interno di una scatola nera
 
-Sono entrati due magneti $M_A$ e $M_B$ nella scatola nera (I-H-#) che è fissata su uno stadio traslazionale 1D. I poli N di entrambi i magneti sono puntati verso l'alto. Magnete $M_A$ e $M_B$ e $M_C$ utilizzati in Exp. I-B sono molto vicini in dimensioni, forma e proprietà magnetiche. Le profondità dei magneti $M_A$ e $M_B$ possono essere diverse. Il magnete $M_A$ si trova all'incrocio delle due linee segnate sulla superficie superiore della scatola nera. Il magnete $M_B$ si trova da qualche parte lungo la linea più lunga come mostrato nella figura. I-C-1. La distanza orizzontale tra i magneti $M_A$ e $M_B$ è indicata da $\overline{AB}$.
+Ci sono due magneti, $M_A$ e $M_B$, sepolti nella scatola nera (I-H-#) fissata su una piattaforma di traslazione 1D. I poli N di entrambi i magneti sono rivolti verso l'alto. I magneti $M_A$ e $M_B$, nonché $M_C$, utilizzati nell'Exp. I-B, sono molto simili per dimensioni, forma e proprietà magnetiche. Le profondità dei magneti $M_A$ e $M_B$ possono essere diverse. Il magnete $M_A$ si trova all'intersezione delle due linee tracciate sulla superficie superiore della scatola nera. Il magnete $M_B$ si trova da qualche parte lungo la linea più lunga, come mostrato nella Fig. I-C-1. La distanza orizzontale tra i magneti $M_A$ e $M_B$ è indicata con $\overline{AB}$.
 
-- Non è vero. I-C-1. Magnete $M_A$ si trova sotto l'intersezione delle due linee.](../_attaccamenti/APhO_2010_exp/APhO_2010_exp_Q1_p11_f1.png)
+![Fig. I-C-1. Il magnete $M_A$ si trova sotto l'intersezione delle due rette.](../_attachments/APhO_2010_exp/APhO_2010_exp_Q1_p11_f1.png)
 
-Fig. - Cosa? I-C-1. Il magnete $M_A$ si trova sotto l'intersezione delle due linee segnate sulla superficie superiore, mentre il magnete $M_B$ si trova da qualche parte lungo la linea più lunga.
+Fig. I-C-1. Il magnete $M_A$ è situato sotto l'intersezione delle due linee tracciate sulla superficie superiore, mentre il magnete $M_B$ si trova da qualche parte lungo la linea più lunga.
 
-**(1)** Sulla scala del schematico verticale, leggere la posizione $z_0$ (in questa parte, $z_0$ può essere diversa dalla $z_0$ di Exp. I-B) del piano inferiore del magnete di punta $M_T$ senza l'interazione dei magneti all'interno della scatola nera. Sulla scala del cartone scivolante verticale, leggere la posizione $z_{box}$ del piano superiore della scatola nera. Registrare $z_0$ e $z_{box}$ sulla scheda delle risposte. *(0,2 punti) *
+**(1)** Sulla scala del cursore verticale, leggi la posizione $z_0$ (in questa parte, $z_0$ può essere diversa da $z_0$ nell'Exp. I-B) del piano inferiore per il magnete di punta $M_T$, senza l'interazione tra i magneti all'interno della scatola nera. Sulla scala del cursore verticale, leggi la posizione $z_{box}$ del piano superiore della scatola nera. Registra $z_0$ e $z_{box}$ sul foglio delle risposte. *(0,2 punti)*
 
-**(2)** Spostare la scatola nera lungo la linea più lunga e osservare la variazione della frequenza di risonanza $f_R$ del canna per trovare la posizione di $M_B$. Registrare le distanze misurate $y$ e le loro corrispondenti frequenze di risonanza $f_R$ nella tabella dati. *(1,4 punti) *
+**(2)** Sposta la scatola nera lungo la linea più lunga e osserva la variazione della frequenza di risonanza $f_R$ della linguetta per individuare la posizione di $M_B$. Registra le distanze misurate $y$ e le corrispondenti frequenze di risonanza $f_R$ nella tabella dei dati. *(1,4 punti)*
 
-**(3)** Inserire $f_R$ come funzione di $y$ su una carta grafica per determinare la posizione del magnete $M_B$. Segnalare le posizioni dei magneti $M_A$ e $M_B$ sull'asse $y$ del grafico e scrivere il valore di $\overline{AB}$ sulla scheda di risposta. *(1,2 punti) *
+**(3)** Rappresenta graficamente $f_R$ in funzione di $y$ su carta millimetrata per determinare la posizione dell'imane $M_B$. Segna sulle ascisse $y$ del tuo grafico le posizioni degli imani $M_A$ e $M_B$, e scrivi sul foglio delle risposte il valore di $\overline{AB}$. *(1,2 punti)*
 
-**(4)** Determina le profondità $d_A$ e $d_B$ dei magneti $M_A$ e $M_B$ dalla superficie superiore della scatola nera utilizzando i risultati di Exp. I-B. Scrivere i valori di $d_A$ e $d_B$ sulla scheda delle risposte. *(1,6 punti) *
+**(4)** Determina le profondità $d_A$ e $d_B$ dei magneti $M_A$ e $M_B$ rispetto alla superficie superiore della scatola nera, utilizzando i risultati dell'Exp. I-B. Scrivi i valori di $d_A$ e $d_B$ sul foglio delle risposte. *(1,6 punti)*
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/19HHuYSy0G8SUJqM1aPkXqd9n6_9erRdC/view)
 **Topic:** [[Oscillations & Waves]], [[Magnetism]]
@@ -366,7 +364,7 @@ Fig. - Cosa? I-C-1. Il magnete $M_A$ si trova sotto l'intersezione delle due lin
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="APhO 2010 — Sperimentale — Quesito 2" data-tags="kg/prova,paese/Asia,comp/APhO,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/4,multidisciplina/multi,object/photon,object/electron"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="APhO 2010 — Sperimentale — Quesito 2" data-tags="kg/prova,paese/Asia,comp/APhO,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/4,multidisciplina/multi,object/photon,object/electron,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -474,98 +472,98 @@ The task of this part is to characterize the relative light intensity versus the
 
 <div class="qlang-split" data-lang="it"></div>
 
-Esperimento II. Comprendere i laser semiconduttori
+### Esperimento II. Comprensione dei laser a semiconduttore
 
-Lo scopo di questo esperimento è quello di esplorare le caratteristiche di base dei laser semiconduttori. Misureremo e calcoleremo la frazione della polarizzazione lineare del raggio laser collimato utilizzando un paio di polarizzatori e un fotoconduttore. Infine, determineremo il valore massimo dell'aumento di potenza per incremento corrente del laser collimato.
+Lo scopo di questo esperimento è esplorare le caratteristiche di base dei laser a semiconduttore. Misureremo e calcoleremo la frazione di polarizzazione lineare del fascio laser collimato utilizzando una coppia di polarizzatori e un fotoconduttore. Infine, determineremo il valore massimo dell'aumento di potenza per incremento di corrente del fascio laser collimato.
 
-Attenzione: non guardare direttamente il raggio laser, che può danneggiare gli occhi!!
+**Avvertenza di sicurezza:** Non guardare direttamente il raggio laser, che può danneggiare gli occhi!!
 
-**Descrizione di sfondo**
+**Descrizione del contesto**
 
-Il fotoconduttore, il dispositivo di rilevamento della luce di questo esperimento, è costituito da semiconduttore, che ha un intervallo di banda di $E_G = (E_C - E_V)$ (vedi figura 1. II-1). Quando l'energia dei fotoni incidenti è maggiore di quella del gap di banda, i fotoni possono essere assorbiti dal semiconduttore per creare elettroni e fori liberi. La densità dei vettori di carica, compresi elettroni e fori, aumenta quindi, così come la conducibilità del materiale. In questo esperimento, la resistenza (l'inverso della conduttività) viene misurata utilizzando un multimetro.
+Il fotoconduttore, il dispositivo sensibile alla luce impiegato in questo esperimento, è costituito da un semiconduttore con un band gap di $E_G = (E_C - E_V)$ (vedi Fig. II-1). Quando l'energia dei fotoni incidenti è maggiore di quella del band gap, i fotoni possono essere assorbiti dal semiconduttore, generando elettroni e lacune liberi. La densità dei portatori di carica, inclusi elettroni e lacune, aumenta di conseguenza, e aumenta anche la conduttività del materiale. In questo esperimento, la resistenza (l'inverso della conduttanza) viene misurata utilizzando un multimetro.
 
-- Non è vero. II-1. Diagramma schematico di una coppia di fori elettronici generata da un singolo fotone in un semiconduttore.](../_attaccamenti/APhO_2010_exp/APhO_2010_exp_Q2_p1_f1.png)
+![Fig. II-1. Diagramma schematico di una coppia elettrone-lacuna generata da un singolo fotone in un semiconduttore.](../_attachments/APhO_2010_exp/APhO_2010_exp_Q2_p1_f1.png)
 
-Fig. - Cosa? II-1. Diagramma schematico di una coppia di fori elettronici generata da un singolo fotone in un semiconduttore. ($E_V$ = Valence Band Edge; $E_G$ = Gap di energia; $E_C$ = Edge di banda di condotta.)
+Fig. II-1. Diagramma schematico di una coppia elettrone-lacuna generata da un singolo fotone in un semiconduttore. ($E_V$ = Bordo della banda di valenza; $E_G$ = Gap energetico; $E_C$ = Bordo della banda di conduzione.)
 
-Nel laser semiconduttore, il dispositivo emettente luce in questo esperimento, come la fonte esterna inietta elettroni e fori nel dispositivo, possono combinarsi per emettere fotoni come mostrato schematicamente nella figura. II-2. Idealmente, la combinazione di un paio di elettroni e di buchi può generare un fotone. Realmente, ci sono anche processi non irradiativi attraverso i quali una coppia di buchi elettronici ricombina senza generare un fotone. Quindi il numero di fotoni generati non è uguale al numero di coppie di fori elettronici ricombinati. Il numero frazionario medio di fotoni generati da una coppia di fori elettronici è chiamato efficienza quantistica.
+Nel laser a semiconduttore, il dispositivo emettitore di luce utilizzato in questo esperimento, quando la sorgente esterna inietta elettroni e lacune nel dispositivo, questi possono ricombinarsi emettendo fotoni, come mostrato schematicamente nella Fig. II-2. Idealmente, la ricombinazione di una coppia di elettrone e lacuna può generare un fotone. In pratica, esistono anche processi non radiativi attraverso i quali una coppia elettrone-lacuna si ricombina senza generare un fotone. Pertanto, il numero di fotoni generati non è uguale al numero di coppie elettrone-lacuna ricombinate. Il numero frazionario medio di fotoni generati da una coppia elettrone-lacuna è chiamato efficienza quantica.
 
-- Non è vero. II-2. Schematico di un singolo fotone generato da una coppia di fori elettronici combinata in un semiconduttore.](../_attaccamenti/APhO_2010_exp/APhO_2010_exp_Q2_p2_f1.png)
+![Fig. II-2. Diagramma schematico di un singolo fotone generato da una coppia elettrone-lacuna ricombinatasi in un semiconduttore.](../_attachments/APhO_2010_exp/APhO_2010_exp_Q2_p2_f1.png)
 
-Fig. - Cosa? II-2. Diagramma schematico di un singolo fotone generato da una coppia di fori elettronici combinata in un semiconduttore. ($E_C$ = bordo della banda di condotta; $E_V$ = bordo della banda di valenza; $E_G$ = distanza energetica.)
+Fig. II-2. Diagramma schematico di un singolo fotone generato da una coppia elettrone-lacuna ricombinata in un semiconduttore. ($E_C$ = Bordo della banda di conduzione; $E_V$ = Bordo della banda di valenza; $E_G$ = Gap energetico.)
 
-Il laser semiconduttore può emettere un raggio di luce monocromatico, parzialmente polarizzato e coerente. La luce parzialmente polarizzata è composta da due parti  linearmente polarizzata e non polarizzata. L'intensità luminosa dovuta alla prima è indicata da $J_p$ e all'altra da $J_u$. Quando la luce parzialmente polarizzata incide su un polarizzatore, la trasmissione della parte polarizzata lineare dipende dall'angolo tra la sua direzione polarizzata e la direzione del polarizzatore. Ma per la parte non polarizzata, una porzione costante è consentita di passare attraverso il polarizzatore ed è indipendente dall'angolo.
+Il laser a semiconduttore può emettere un fascio di luce monocromatico, parzialmente polarizzato e coerente. La luce parzialmente polarizzata è composta da due parti: una polarizzata linearmente e l'altra non polarizzata. L'intensità luminosa dovuta alla prima è indicata con $J_p$, mentre quella dovuta all'altra è indicata con $J_u$. Quando la luce parzialmente polarizzata incide su un polarizzatore, la trasmittanza della parte polarizzata linearmente dipende dall'angolo tra la sua direzione di polarizzazione e la direzione del polarizzatore. Per la parte non polarizzata, invece, una frazione costante può passare attraverso il polarizzatore ed è indipendente dall'angolo.
 
-Esperimenti e procedure
+### Esperimenti e procedure
 
-- Esplosione. II-A. Risposta alla luce del fotoconduttore
+#### Esp. II-A. Risposta alla luce del fotoconduttore
 
-La fonte luminosa utilizzata in questa parte dovrebbe essere la dioda laser collimata (CLD). Utilizzare il diagramma di circuito mostrato nella figura. IIA-1 per fornire corrente per il CLD. I simboli utilizzati in Figura. IIA-1 sono elencati nella tabella IIA-1.
+La sorgente luminosa utilizzata in questa parte dovrebbe essere il diodo laser collimato (CLD). Utilizzare lo schema di circuito mostrato nella Fig. IIA-1 per fornire corrente al CLD. I simboli utilizzati nella Fig. IIA-1 sono elencati nella Tabella IIA-1.
 
-- Non è vero. IIA-1. Diagramma di circuito utilizzato per il CLD.](../_attaccamenti/APhO_2010_exp/APhO_2010_exp_Q2_p3_f1.png)
+![Fig. IIA-1. Diagramma del circuito utilizzato per il CLD.](../_attachments/APhO_2010_exp/APhO_2010_exp_Q2_p3_f1.png)
 
-Fig. - Cosa? IIA-1. Diagramma di circuito utilizzato per il CLD.
+Fig. IIA-1. Schema di circuito utilizzato per il CLD.
 
-**Tabella IIA-1. I simboli utilizzati in Fig. IIA-1**
+**Tabella IIA-1. Simboli utilizzati nella Fig. IIA-1**
 
-♬ Dispositivi ♬ Diodo laser collimato ♬ Potenza di 5V DC ♬ Resistori variabili ♬ Ammetro (Multimetro) ♬
+| Dispositivi | Diodo laser collimato | Alimentazione a 5 V cc | Resistori variabili | Amperometro (multimetro) |
 |---|---|---|---|---|
-# # Taglio C-C-# # C-D-# # C-E-# # II-X, II-Y #
+| Etichetta | C-C-# | C-D-# | C-E-# | II-X, II-Y |
 
-Operare il CLD con la corrente massima. L'intensità laser è rilevata da un fotoconduttore (PC). Quando si illumina un PC, la conduttività aumenta con l'intensità della luce. Dovresti ridurre al minimo l'effetto di luce ambientale. In questo esperimento, misuriamo la resistenza, che è l'inverso della conduttività. L'intensità della luce laser che raggiunge il PC può essere variata utilizzando i polarizzatori o i filtri forniti. I simboli di altri componenti ottici sono riportati nella tabella IIA-2. La polarizzazione parziale della luce laser può essere osservata utilizzando l'impostazione sperimentale riportata nella figura. IIA-2.
+Azionare il CLD con la corrente massima. L'intensità del laser viene rilevata da un fotoconduttore (PC). Quando si illumina un PC, la conduttanza aumenta con l'intensità della luce. Si dovrebbe ridurre al minimo l'effetto della luce ambientale. In questo esperimento, si misura effettivamente la resistenza, che è l'inverso della conduttanza. L'intensità della luce laser che raggiunge il PC può essere variata utilizzando i polarizzatori o i filtri forniti. I simboli degli altri componenti ottici sono riportati nella Tabella IIA-2. La polarizzazione parziale della luce laser può essere osservata utilizzando la configurazione sperimentale mostrata nella Fig. IIA-2.
 
-**Tabella IIA-2. I simboli dei componenti ottici.**
+**Tabella IIA-2. Simboli dei componenti ottici.**
 
- Dispositivi  Diodo Laser Collimato  Polarizzatori  Fotoconduttore  Filtro luce 
+| Dispositivi | Diodo laser collimato | Polarizzatori | Fotoconduttore | Filtro luminoso |
 |---|---|---|---|---|
- Simbolo etichetta  L  P1, P2  PC  F (Optional) 
-# Il taglio C-C-# # II-P-#, II-Q-# # II-W-#
+| Etichetta simbolo | L | P1, P2 | PC | F (Opzionale) |
+| Etichetta | C-C-# | II-P-#, II-Q-# | II-W-# | II-U |
 
-- Non è vero. IIA-2. L'impiego di un'unità di controllo di controllo è stato effettuato in base al metodo di controllo.
+![Fig. IIA-2. Configurazione sperimentale per la preparazione.](../_attachments/APhO_2010_exp/APhO_2010_exp_Q2_p4_f1.png)
 
-Fig. - Cosa? IIA-2. La preparazione è stata organizzata in modo sperimentale.
+Fig. IIA-2. Configurazione sperimentale per la preparazione.
 
-Per la rotazione P1, si deve osservare che la resistenza PC varia. Aggiusta P1 in modo che la resistenza del PC raggiunga il minimo. Se la resistenza minima osservata si verifica in un intervallo, ad esempio $10^\circ$ o superiore all'angolo di rotazione di P1, allora il PC è saturo. In questo caso, è necessario utilizzare un filtro luminoso (s) per evitare la saturazione del PC vicino all'intensità massima della luce.
+Ruotando P1, si dovrebbe osservare che la resistenza del PC varia. Regolare P1 in modo che la resistenza del PC raggiunga un minimo. Se il minimo di resistenza osservato si verifica in un intervallo, diciamo di $10^\circ$ o superiore, dell'angolo di rotazione di P1, allora il PC è saturo. In questo caso, si dovrebbero utilizzare filtri luminosi per evitare la saturazione del PC vicino all'intensità luminosa massima.
 
-Rettifica la posizione P1 secondo la descrizione del paragrafo precedente. Caratterizzare la conduttività del PC rispetto all'intensità relativa della luce dopo l'impostazione sperimentale mostrata nella figura. IIA-3.
+Correggi la posizione P1 secondo la descrizione del paragrafo precedente. Caratterizza la conduttanza del PC in funzione dell'intensità luminosa relativa, seguendo la configurazione sperimentale mostrata nella Fig. IIA-3.
 
-- Non è vero. IIA-3. Configurazione sperimentale per la caratterizzazione del PC.](../_attaccamenti/APhO_2010_exp/APhO_2010_exp_Q2_p5_f1.png)
+![Fig. IIA-3. Configurazione sperimentale per la caratterizzazione del PC.](../_attachments/APhO_2010_exp/APhO_2010_exp_Q2_p5_f1.png)
 
-Fig. - Cosa? IIA-3. Configurazione sperimentale per la caratterizzazione del PC.
+Fig. IIA-3. Configurazione sperimentale per la caratterizzazione del PC.
 
-**(1)** Definire $\theta_P$ come angolo relativo tra gli assi di polarizzazione di P1 e P2. Variando l'angolo $\theta_P$ da $0^\circ$ a $180^\circ$ in passo $5^\circ$. Registrare la resistenza misurata del PC e $\theta_P$ nella tabella dei dati. Trasformare i valori di resistenza del PC misurati in valori di conduttività e registrarli nella tabella dati. Non è necessaria alcuna analisi degli errori. *(1,2 punti) *
+**(1)** Definire $\theta_P$ come l'angolo relativo tra gli assi di polarizzazione di P1 e P2. Variando l'angolo $\theta_P$ da $0^\circ$ a $180^\circ$ a passi di $5^\circ$. Registrare nella tabella dei dati la resistenza del PC misurata e $\theta_P$. Trasformare i valori misurati della resistenza del PC in valori di conduttanza e registrarli nella tabella dei dati. Non è richiesta alcuna analisi degli errori. *(1,2 punti)*
 
-**(2)** Tracciare i valori di conduttività del PC come funzione di $\theta_P$ su una carta grafica. Non è necessaria alcuna analisi degli errori. *(1,2 punti) *
+**(2)** Rappresenta graficamente i valori della conduttanza del PC in funzione di $\theta_P$ su carta millimetrata. Non è richiesta alcuna analisi degli errori. *(1,2 punti)*
 
-- Esplosione. II-B. La frazione della luce laser polarizzata lineare
+#### Exp. II-B. La frazione di luce laser polarizzata linearmente
 
-La fonte luminosa utilizzata in questa parte deve essere la dioda laser collimata (CLD) con una corrente di 15 mA proveniente dalla alimentazione di corrente continua. Il compito di questa parte è determinare la frazione $\beta$ della luce laser polarizzata linearmente utilizzando l'impostazione di cui alla figura. IIA-2, che è la stessa sezione precedente. Non è richiesta alcuna analisi degli errori in questa parte.
+La sorgente luminosa utilizzata in questa parte dovrebbe essere il diodo laser collimato (CLD) con una corrente di 15 mA proveniente dall'alimentatore a corrente continua. Il compito in questa parte è determinare la frazione $\beta$ della luce laser che risulta polarizzata linearmente, utilizzando la configurazione di fig. IIA-2, che è identica a quella della sezione precedente. In questa parte non è richiesta alcuna analisi degli errori.
 
 $$\beta = \frac{J(\text{Linearly Polarized})}{J(\text{Unpolarized}) + J(\text{Linearly Polarized})} = \frac{J_{max} - J_{min}}{J_{max} + J_{min}}$$
 
-$J_{max}$ e $J_{min}$ sono l'intensità massima e minima di luce rilevata dal PC durante la rotazione di P1.
+$J_{max}$ e $J_{min}$ sono l'intensità luminosa massima e minima rilevata dal PC durante la rotazione di P1.
 
-- Non è vero. IIA-2. L'impiego di un'unità di controllo di controllo è stato effettuato in base al metodo di controllo.
+![Fig. IIA-2. Configurazione sperimentale per la preparazione.](../_attachments/APhO_2010_exp/APhO_2010_exp_Q2_p6_f1.png)
 
-Fig. - Cosa? IIA-2. La preparazione è stata organizzata in modo sperimentale.
+Fig. IIA-2. Configurazione sperimentale per la preparazione.
 
-**(1)** Trovare i valori massimi e minimi della resistenza PC ($R_{max}$ e $R_{min}$) rotando P1 $360^\circ$. Trasformare $R_{max}$ e $R_{min}$ in valori minimi e massimi di conduttività del PC $C_{min}$ e $C_{max}$. Registrare i dati nella tabella dati. *(0,8 punti) *
+**(1)** Determina i valori massimo e minimo della resistenza PC ($R_{max}$ e $R_{min}$) ruotando P1 $360^\circ$. Trasforma $R_{max}$ e $R_{min}$ nei valori minimo e massimo della conduttanza PC $C_{min}$ e $C_{max}$. Registra i dati nella tabella dei dati. *(0,8 punti)*
 
-**(2)** Utilizzando la conduttività contro $\theta_P$ grafico in Exp. II-A-(2) per determinare le intensità relative $J_{max}$ e $J_{min}$ corrispondenti a $C_{max}$ e $C_{min}$. Scrivi il risultato sulla scheda delle risposte. *(1,6 punti) *
+**(2)** Utilizzando il grafico della conduttanza in funzione di $\theta_P$ nell'Exp. II-A-(2) per determinare le intensità relative $J_{max}$ e $J_{min}$ corrispondenti a $C_{max}$ e $C_{min}$. Scrivere il risultato sul foglio delle risposte. *(1,6 punti)*
 
-**(3)** Calcolare $\beta$ e scrivere il risultato sulla scheda delle risposte. *(0,2 punti) *
+**(3)** Calcola $\beta$ e scrivi il risultato sul foglio delle risposte. *(0,2 punti)*
 
-- Esplosione. II-C. L'efficienza quantistica differenziale della dioda laser collimata
+#### Esp. II-C. L'efficienza quantica differenziale del diodo laser collimato
 
-Il compito di questa parte è quello di caratterizzare l'intensità relativa della luce rispetto alla corrente attraverso il diodo laser collimato (CLD) e determinare l'efficienza quantistica differenziale $\eta$, che sarà definita di seguito. Controllare la corrente di CLD nell'intervallo tra 5 mA e 20 mA. Assicurarsi che il PC non sia saturo quando la corrente è vicina a 20 mA. Per evitare la saturazione possono essere utilizzati filtri o polarizzatori.
+Il compito di questa parte è caratterizzare l'intensità luminosa relativa in funzione della corrente che attraversa il diodo laser collimato (CLD) e determinare l'Efficienza Quantica Differenziale $\eta$, che sarà definita di seguito. Controllare la corrente del CLD nell'intervallo compreso tra 5 mA e 20 mA. Assicurarsi che il PC non sia saturo quando la corrente è prossima a 20 mA. Si possono utilizzare filtri o polarizzatori per evitare la saturazione.
 
-**(1)** Controlla la corrente CLD e misura i valori di resistenza PC corrispondenti. Registrare i dati nella tabella dati. Trasforma i dati e disegna la conduttività del PC contro la corrente CLD su una carta grafica. Non è necessaria alcuna analisi degli errori. *(1,3 punti) *
+**(1)** Controlla la corrente CLD e misura i corrispondenti valori di resistenza PC. Registra i dati nella tabella dei dati. Trasforma i tuoi dati e traccia la conduttanza PC in funzione della corrente CLD su carta millimetrata. Non è richiesta alcuna analisi degli errori. *(1,3 punti)*
 
-**(2)** Sulla base del grafico di passo (1), scegliere una regione ($\Delta I \sim 3$ mA) incentrata intorno alla pendice massima. Utilizzando il grafico di conduttività contro $\theta_P$ nella parte II-A-(2), trasforma e registra i dati di questa regione nella tabella del passo (1) in intensità relativa della luce ($J$). Tracciare l'intensità relativa della luce ($J$) rispetto alla corrente CLD ($I$) su una carta grafica. Non è necessaria alcuna analisi degli errori. *(0,8 punti) *
+**(2)** Sulla base del grafico della fase (1), scegliere una regione ($\Delta I \sim 3$ mA) centrata attorno alla pendenza massima. Utilizzando il grafico della conduttanza in funzione di $\theta_P$ presente nella Parte II-A-(2), trasformare e registrare i dati di questa regione nella tabella della fase (1) in intensità luminosa relativa ($J$). Rappresentare graficamente l'intensità luminosa relativa ($J$) in funzione della corrente CLD ($I$) su carta millimetrata. Non è richiesta alcuna analisi degli errori. *(0,8 punti)*
 
-**(3)** Si presume che la potenza radiante massima del CLD sia esattamente $P_{max} = 3.0$ mW. Estrazione della pendenza massima dal grafico in fase (2) e trasferimento al valore di $G \equiv \dfrac{\Delta P_{max}}{\Delta I}$, che è il rapporto massimo tra l'aumento della potenza radiante e l'aumento della corrente di ingresso. Scrivi la tua analisi e il valore calcolato $G$ sulla scheda delle risposte. Calcolare l'errore di $G$. Non include l'errore di $P_{max}$. Scrivi la tua analisi e il valore calcolato $\Delta G$ sulla scheda delle risposte. *(2,0 punti) *
+**(3)** Si assume che la potenza radiante massima del CLD sia esattamente $P_{max} = 3.0$ mW. Estrai la pendenza massima dal grafico dello step (2) e trasferiscila al valore di $G \equiv \dfrac{\Delta P_{max}}{\Delta I}$, che rappresenta il rapporto massimo tra l'incremento della potenza radiante e l'incremento della corrente di ingresso. Scrivi la tua analisi e il valore calcolato $G$ sul foglio delle risposte. Stima l'errore di $G$. Non includere l'errore di $P_{max}$. Scrivi la tua analisi e il valore calcolato $\Delta G$ sul foglio delle risposte. *(2,0 punti)*
 
-**(4)** L'efficienza quantistica è uguale alla probabilità che un fotone venga generato per ogni elettrone iniettato. Da una particolare corrente di bias del laser, un piccolo incremento di elettroni iniettati causerebbe un corrispondente incremento di fotoni. L'efficienza quantistica differenziale $\eta$ è definita come il rapporto tra l'aumento del numero di fotoni e l'aumento del numero di elettroni iniettati. Determina il $\eta$ della tua DCC utilizzando il valore di $G$ ottenuto nella fase (3). Scrivi la tua analisi e il valore calcolato $\eta$ sulla scheda delle risposte. Calcolare l'errore di $\eta$. Scrivi la tua analisi e il valore calcolato $\Delta\eta$ sulla scheda delle risposte. (Lenghe d'onda laser = 650 nm. Costante di Planck = $6.63 \times 10^{-34}\ \text{J}\cdot\text{s}$. Velocità della luce = $3.0 \times 10^{8}\ \text{m/s}$.) *(0,9 punti) *
+**(4)** L'efficienza quantica è pari alla probabilità che, per ogni elettrone iniettato, venga generato un fotone. A partire da una particolare corrente di polarizzazione del laser, un piccolo incremento del numero di elettroni iniettati produrrebbe un incremento corrispondente del numero di fotoni. L'efficienza quantica differenziale $\eta$ è definita come il rapporto tra l'incremento del numero di fotoni e l'incremento del numero di elettroni iniettati. Determina $\eta$ del tuo CLD utilizzando il valore di $G$ ottenuto nella fase (3). Scrivi l'analisi e il valore calcolato $\eta$ sul foglio delle risposte. Stima l'errore di $\eta$. Scrivi l'analisi e il valore calcolato $\Delta\eta$ sul foglio delle risposte. (Lunghezza d'onda del laser = 650 nm. Costante di Planck = $6.63 \times 10^{-34}\ \text{J}\cdot\text{s}$. Velocità della luce = $3.0 \times 10^{8}\ \text{m/s}$.) *(0,9 punti)*
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/18hGZEiCFfniXxRYxdc87AWE8QqKoAbgP/view)
 **Topic:** [[Modern-Quantum Physics]], [[Wave Optics]]

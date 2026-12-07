@@ -10,6 +10,13 @@ pdf: gare di altri paesi/Spagna/Samanca-locali/2016 soluciones_2016.pdf
 cluster: Termodinamica
 n_problemi: '3'
 tags:
+  - topic/rigid-body-statics
+  - topic/fluid-mechanics
+  - topic/newtonian-mechanics
+  - topic/electrostatics
+  - topic/conservation-of-energy
+  - topic/oscillations-e-waves
+  - topic/geometric-optics
   - kg/prova
   - anno/2016
   - paese/Spagna

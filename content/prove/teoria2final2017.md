@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Brasile 2017 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Elettromagnetismo,object/wheel,object/cylinder"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Brasile 2017 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Elettromagnetismo,object/wheel,object/cylinder,topic/rotational-dynamics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -33,10 +33,7 @@ de um cilindro de raio R. Determine o período de oscilação do aro considerand
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 1 (25 punti).
-Un aro di massa m e di raggio r può girare senza scivolare su una superficie interna
-di un cilindro di raggi R. Determina il periodo di oscillazione dell'arco considerando un
-angolo iniziale $\theta_0$ piccolo.
+Domanda 1 (25 punti). Un anello di massa m e raggio r può ruotare senza strisciare su una superficie interna di un cilindro di raggio R. Determina il periodo di oscillazione dell'anello considerando un angolo iniziale $\theta_0$ piccolo.
 
 **Topic:** [[Rotational Dynamics]], [[Oscillations & Waves]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
@@ -59,7 +56,7 @@ of a cylinder of radius R. Determine the period of swing of the ring by consider
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Brasile 2017 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Elettromagnetismo"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Brasile 2017 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Elettromagnetismo,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -83,14 +80,7 @@ $L = 70\ \text{m}$; $R = 10\ \text{m}$; $v_0 = 72\ \text{Km/h}$; densidade do ar
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 2 (25 punti).
-Un hangar di aereo con una forma semicilindrica di lunghezza L e raggio R è
-sottoposto a un vento perpendicolare al suo asse, come mostrato nella figura seguente.
-Considerando che la velocità del vento lontano è $v_0$ e laminare, determinare la forza
-esercitato in questo hangar se la porta all'ingresso, punto A della figura, è
-completamente aperta.
-Data: Equazione della superficie equipotenziale di velocità: $\phi = -v_0\left(r + \dfrac{R^2}{r}\right)\cos\theta$
-$L = 70\ \text{m}$; $R = 10\ \text{m}$; $v_0 = 72\ \text{Km/h}$; densità dell'aria $\rho = 1{,}2\ \text{Kg/m}^3$
+Domanda 2 (25 punti). Un hangar per aerei a forma semicilindrica, di lunghezza L e raggio R, è sottoposto a un vento perpendicolare al suo asse, come mostrato nella figura sottostante. Supponendo che la velocità del vento a distanza sia $v_0$ e che il flusso sia laminare, determinare la forza esercitata su questo hangar se la porta situata all'ingresso, nel punto A della figura, è completamente aperta. Dati: equazione della superficie equipotenziale di velocità: $\phi = -v_0\left(r + \dfrac{R^2}{r}\right)\cos\theta$ $L = 70\ \text{m}$; $R = 10\ \text{m}$; $v_0 = 72\ \text{Km/h}$; densità dell'aria $\rho = 1{,}2\ \text{Kg/m}^3$
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Physical Modeling (metodo)|Physical Modeling]], [[Calculus-Integration (metodo)|Calculus-Integration]]
@@ -100,14 +90,7 @@ $L = 70\ \text{m}$; $R = 10\ \text{m}$; $v_0 = 72\ \text{Km/h}$; densità dell'a
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 2 (25 points).
-An aircraft hangar with a semicylindrical shape of L length and R radius is
-subjected to a wind perpendicular to its axis, as shown in the figure below.
-Whereas the distant wind speed is $v_0$ and laminating, determine the force
-Exercised in this hangar if the door at the entrance, point A of the figure, is
-completely open.
-Data: Equation of the equivalent surface of speed: $\phi = -v_0\left(r + \dfrac{R^2}{r}\right)\cos\theta$
-$L = 70\ \text{m}$; $R = 10\ \text{m}$; $v_0 = 72\ \text{Km/h}$; densidade do ar $\rho = 1{,}2\ \text{Kg/m}^3$
+Question 2 (25 points). An aircraft hangar with a semicylindrical shape, length L and radius R, is subjected to wind perpendicular to its axis, as shown in the figure below. Assuming that the far-field wind velocity is $v_0$ and that the flow is laminar, determine the force exerted on this hangar if the door at the entrance, point A in the figure, is fully open. Data: Equation of the velocity equipotential surface: $\phi = -v_0\left(r + \dfrac{R^2}{r}\right)\cos\theta$ $L = 70\ \text{m}$; $R = 10\ \text{m}$; $v_0 = 72\ \text{Km/h}$; air density $\rho = 1{,}2\ \text{Kg/m}^3$
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Physical Modeling (metodo)|Physical Modeling]], [[Calculus-Integration (metodo)|Calculus-Integration]]
@@ -117,7 +100,7 @@ $L = 70\ \text{m}$; $R = 10\ \text{m}$; $v_0 = 72\ \text{Km/h}$; densidade do ar
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Brasile 2017 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Elettromagnetismo,object/solenoid"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Brasile 2017 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Elettromagnetismo,object/solenoid,topic/electromagnetic-induction,topic/magnetism,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -144,17 +127,12 @@ em que a solenoide atinge dobro do valor inicial? (20 pontos)
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 3 (25 punti).
-Per un solenoide di 1 m di lunghezza con 2000 spirale di 10 cm di diametro
-passa un corrente costante di 1A. In un certo istante, il solenoide si estende in
-direzione della lunghezza a velocità costante di 40 cm/s. La tensione applicata al
-il solenoide è variato per mantenere il corrente costante. Chiedi se:
-Data: permeabilità del vuoto $\mu_0 = 4\pi\times10^{-7}\ \text{H/m}$
+Domanda 3 (25 punti). Attraverso un solenoide lungo 1 m, con 2000 spire di 10 cm di diametro, passa una corrente costante di 1 A. In un certo istante, il solenoide si allunga nella direzione della lunghezza con una velocità costante di 40 cm/s. La tensione applicata al solenoide viene variata per mantenere costante la corrente. Si chiede se: Dato: permeabilità del vuoto $\mu_0 = 4\pi\times10^{-7}\ \text{H/m}$
 
 a) Qual è il valore del campo magnetico indotto all'interno del solenoide prima di
-- Stretching? 5 punti)
-b) Qual è la variazione della differenza di potenziale applicata al solenoide al momento
-quando il solenoide raggiunge il doppio del valore iniziale? (cfr.
+stretching? (5 punti)
+b) Quale sarà la variazione della differenza di potenziale applicata al solenoide in quel momento?
+In quale punto la solenoide raggiunge il doppio del valore iniziale? (20 punti)
 
 **Topic:** [[Electromagnetic Induction]], [[Magnetism]], [[Circuits]]
 **Metodi:** [[Ampère's Law (metodo)|Ampère's Law]], [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
@@ -164,17 +142,12 @@ quando il solenoide raggiunge il doppio del valore iniziale? (cfr.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 3 (25 points).
-For a solenoid 1 m long with 2000 spires 10 cm in diameter
-It passes a constant current of 1A. At a certain moment, the solenoid extends into the
-direction of the length at a constant speed of 40 cm/s. The voltage applied to the
-Solenoid is varied to maintain the current constant. Ask if you 're
-Dado: permeabilidade do vácuo $\mu_0 = 4\pi\times10^{-7}\ \text{H/m}$
+Question 3 (25 points). A constant current of 1 A flows through a solenoid 1 m long with 2000 turns and a diameter of 10 cm. At a certain instant, the solenoid stretches along its length at a constant speed of 40 cm/s. The voltage applied to the solenoid is varied to keep the current constant. The question is whether: Given: permeability of free space $\mu_0 = 4\pi\times10^{-7}\ \text{H/m}$
 
-(a) What is the value of the induced magnetic field inside the solenoid before
-- What? (five points)
-(b) What will be the change in the potential difference applied to the solenoid at the time
-where the solenoid reaches twice the initial value? (A) the number of points
+a) What is the value of the induced magnetic field inside the solenoid before
+Stretching? (5 points)
+b) What will be the variation of the potential difference applied to the solenoid at that moment?
+At which point does the solenoid reach twice the initial value? (20 points)
 
 **Topic:** [[Electromagnetic Induction]], [[Magnetism]], [[Circuits]]
 **Metodi:** [[Ampère's Law (metodo)|Ampère's Law]], [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
@@ -184,7 +157,7 @@ where the solenoid reaches twice the initial value? (A) the number of points
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Brasile 2017 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Elettromagnetismo,object/lens"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Brasile 2017 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Elettromagnetismo,object/lens,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -227,33 +200,23 @@ frequência, refrata sempre mais que o vermelho.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 4 (25 punti).
-Un pesce di lunghezza L è situato a profondità p in acqua di indice di refrazione n se
-avvicinandosi a una persona che lo osserva da un'altezza h e lo vede sotto un angolo $\theta$ .
+Domanda 4 (25 punti). Un pesce di lunghezza L si trova alla profondità p in acqua di indice di rifrazione n e si sta avvicinando a una persona che lo osserva da un'altezza h e lo vede con un angolo $\theta$.
 
-a) Dov'è il pesce? Indicare le sue coordinate estreme usando lo schema di Fig. 1.
-Considerare $n_\text{ar} = 1$ (05 punti)
+a) Dov'è il pesce? Indichi le sue coordinate estreme utilizzando lo schema della Fig.1.
+Considera $n_\text{ar} = 1$ (05 punti)
 
 Figura 1: Schema iniziale per determinare la posizione del pesce.
 
-b) Dov'è l'immagine del pesce che l'osservatore vede? (cfr.
-Suggerimento: Fig. 2, che mostra il tracciato dei raggi, è di un caso paraxial e solo
-che è un'introduzione al problema. Non può fare approssimazioni paracostiche: utilizzare come base
-Fig. 3. Chiama a il diametro di apertura dell'occhio.
+b) Dove si trova l'immagine del pesce che l'osservatore vede? (10 punti)
+Dica: la Fig. 2, che mostra il tracciato dei raggi, si riferisce a un caso parassiale ed è solo introduttiva al problema. Non può fare approssimazioni parassiali: utilizzi come base la Fig. 3. Chiami a il diametro di apertura dell'occhio.
 
-Figura 2: Immagine di un pesce in acqua per il caso paraxial. L'apertura del cristallino del
-L'occhio è la superficie che riceve i raggi che formano l'immagine. n è l'indice di refrazione
-dell'acqua.
+Figura 2: Immagine di un pesce nell'acqua per il caso parassiale. L'apertura del cristallino dell'occhio è la superficie che riceve i raggi che formano l'immagine. n è l'indice di rifrazione dell'acqua.
 
-Figura 3: Schema per determinare la posizione dell'immagine non paracciale del pesce.
-c) La profondità della dispersione spettrale generata dalla refrazione potrebbe coprire la
-immagine del pesce? (vedi Figura 4). Indicare la procedura e fare un'estimazione per un
-L'angolo di osservazione $45^\circ$. Valori dell'indice di refrazione dell'acqua: rosso: 1,332
-Azzurro: 1,340 (10 punti).
+Figura 3: Schema per determinare la posizione dell'immagine non parassiale del pesce.
+c) A quale profondità la dispersione spettrale generata dalla rifrazione potrebbe coprire la
+Immagine del pesce? (vedi Fig. 4). Indichi la procedura e faccia una stima per un angolo di osservazione di $45^\circ$. Valori dell'indice di rifrazione dell'acqua: Rosso: 1,332 Blu: 1,340 (10 punti).
 
-Figura 4: Il valore di refrazione a seconda della lunghezza d'onda, abbiamo la dispersione
-dei raggi di luce che uscivano dal pesce, creando molteplici immagini. Il blu, per avere più
-frequenza, si fretta sempre più del rosso.
+Figura 4: Il valore della rifrazione dipende dalla lunghezza d'onda; si ha così la dispersione dei raggi di luce che escono dal pesce, con la creazione di immagini multiple. Il blu, avendo una frequenza maggiore, si rifrange sempre di più del rosso.
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
@@ -263,21 +226,26 @@ frequenza, si fretta sempre più del rosso.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 4 (25 points).
-A fish of length L is at depth p in water with refractive index n, approaching a person who observes it from height h and sees it at angle $\theta$.
+Question 4 (25 points). A fish of length L is at depth p in water with refractive index n, approaching a person who observes it from a height h and sees it at angle $\theta$.
 
-a) Where is the fish? Indicate its extreme coordinates using the diagram in Fig. 1.
+a) Where is the fish? Indicate its extreme coordinates using the scheme in Fig. 1.
 Consider $n_\text{ar} = 1$ (05 points)
 
-Figure 1: Initial diagram for determining the fish's position.
+Figure 1: Initial diagram for determining the position of the fish.
 
 b) Where is the image of the fish that the observer sees? (10 points)
-Hint: Figure 2, which shows ray tracing for the paraxial case, is only introductory and not suitable for approximation. Do not use paraxial approximations: instead, base your analysis on Figure 3. Let a denote the aperture diameter of the eye.
+Tip: Fig. 2, which shows the ray tracing, is for a paraxial case and is only introductory to the problem. You cannot use paraxial approximations: use Fig. 3 as the basis. Call the diameter of the eye's aperture a.
 
-Figure 2: Image of a fish in water for the paraxial case. The aperture of the lens (crystalline) is the surface receiving rays that form the image. n is the refractive index of water.
+Figure 2: Image of a fish in water for the paraxial case. The aperture of the eye's lens is the surface that receives the rays forming the image. n is the refractive index of water.
 
-Figure 3: Diagram for determining the non-paraxial image position of the fish.
+Figure 3: Diagram for determining the position of the non-paraxial image of the fish.
+c) At what depth could the spectral dispersion generated by refraction cover the
+Image of the fish? (see Fig. 4). Specify the procedure and provide an estimate for an observation angle of $45^\circ$. Refractive index values for water: Red: 1.332, Blue: 1.340 (10 points).
 
-c) At what depth could spectral dispersion caused by refraction cover the image of the fish? (See Figure 4). Describe the procedure and make an estimate for an observation angle of $45^\circ$. Water refractive index values: Red: 1.332, Blue: 1.340 (10 points).
+Figure 4: The value of refraction depends on wavelength; we have the dispersion of the light rays emerging from the fish, creating multiple images. Blue, having a higher frequency, is always refracted more than red.
 
-Figure 4: Refraction value depending on wavelength leads to dispersion of light rays emerging from the fish, creating multiple images. Blue light, having higher frequency, always refracts more than red.
+**Topic:** [[Geometric Optics]]
+**Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Lens (object)|Lens]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ccljs7Uaa4eYRiZT3f4U7LJFoZ1ijLBT/view)

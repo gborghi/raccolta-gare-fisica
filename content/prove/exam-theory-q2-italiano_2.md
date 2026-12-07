@@ -178,154 +178,52 @@ date nella formulazione del problema.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Theory
-Q2-1
-Italian (Italy)
-The following table shows the results of the calculations:
-Consider an R-ray metal ring, uniformly loaded with total q load. The ring is a toroid.
-a width of $2a\ll R$. This thickness can be overlooked in parts A, B, C, and E. The xy plan
-coincides with the plane of the ring, while the z axis is perpendicular to it, as shown in Figure 1.
-In Parts A and B it may be necessary to use the formula (Taylor series development)
-(1 + $x)ε\approx1$ + εx+ 1
-$2ε(ε-1)x2$, when $x\ll1$.
-Figure 1 is shown. A ring loaded with R-rays.
-Part A. The electrostatic potential on the ring axis. (a) the number of days
+Theory Q2-1 Italian (Italy) Electrostatic Lenses (10 points) Consider a metallic ring of radius R, uniformly charged with total charge q. The ring is a hollow toroid of thickness $2a\ll R$. This thickness may be neglected in parts A, B, C, and E. The xy plane coincides with the plane of the ring, while the z-axis is perpendicular to it, as shown in Figure 1. In parts A and B, it may be necessary to use the formula (Taylor series expansion) (1 + $x)ε\approx1$ + εx+ 1 $2ε(ε-1)x2$, when $x\ll1$. Figure 1. A charged ring of radius R. Part A. The electrostatic potential on the axis of the ring. (1 point)
 A.1
-Calculate the electrostatic potential $\Phi(z$) along the axis of the ring at a distance
-The data set is the same as the data set.
-0.3pt
+Calculate the electrostatic potential $\Phi(z$) along the axis of the ring at a distance z from its center (point A in Figure 1). 0.3pt
 A.2
-Calculate the electrostatic potential $\Phi(z$) at the first non-constant order in z,
-assumendo $z\ll R$.
-0.4pt
+Calculate the electrostatic potential $\Phi(z$) to first order, non-constant in z, assuming $z\ll R$. 0.4pt
 A.3
-An electron (charging mass me $-e$) is placed in point A (Figure 1, $z\ll R$). What
-Is it the expression of the force acting on the electron? From the expression of force
-determines the qin sign so that the resulting motor corresponds to a motor
-The oscillating force. The electron in motion does not affect the charge distribution
-On the ring.
-0.2pt
+An electron (mass me, charge $-e$) is placed at point A (Figure 1, $z\ll R$). What is the expression for the force acting on the electron? From the expression for the force, determine the sign of q so that the resulting motion corresponds to oscillatory motion. The moving electron does not affect the charge distribution on the ring. 0.2pt
 A.4
-What is the angular frequency of these harmonic oscillations?
-0.1pt
-Part B. Electrostatic potential in the plane of the ring (1.7 points)
-In this part of the problem you'll have to analyze the potential $\Phi(r$ in the ring plane (z=0) for $r\ll R$
-(point B in Figure 1). The first non-constant order in electrostatic potential is given by $\Phi(r$) $\approx$
-q(α+ βr2).
+What is the angular frequency ω of these harmonic oscillations? 0.1 pt Part B. Electrostatic potential in the plane of the ring (1.7 points) In this part of the problem, you will have to analyze the potential $\Phi(r$) in the plane of the ring (z= 0) for $r\ll R$ (point B in Figure 1). To first order, non-constant in ril, the electrostatic potential is given by $\Phi(r$) $\approx$ q(α+ βr2).
 
-Theory
-Q2-2
-Italian (Italy)
+Theory Q2-2 Italian (Italy)
 B.1
-Determine the expression for β. You may need the series development of
-Taylor provided earlier.
-1.5pt
+Determine the expression for β. You might need the Taylor series expansion provided earlier. 1.5pt
 B.2
-An electron is placed in point B (Figure 1, $r\ll R$). What is the expression of the
-The force acting on the electron? The force is expressed by the sign of
-The resulting motion is a oscillating motion. The electron
-The movement does not affect the distribution of the load on the ring.
-0.2pt
-Part C. The focal length of the idealized electrostatic lens: instantaneous charging process (2.3 points)
-You want to build a device to focus electrons  an electrostatic lens. Consider the
-The following diagram. The ring is positioned perpendicular to the z axis as shown in Figure 2. We have a source that allows for non-relativistic electron packs on demand. Kinetic energy
-of these electrons is E=mv2/2 (see velocity) and they are emitted from the source at a perfectly determined instant. The system is programmed so that the ring is charged at zero for most
-The electrons are at a distance of less than
-$d/2(d\ll R$) from the plane of the ring (grey shaded region in Figure 2, called active region).
-In Part C we will assume that the charging and discharging processes are instantaneous and that the electric field is
-fill the space just as instantly. We will also ignore the influence of magnetic fields and assume that the velocity of the electrons in the direction is constant. The electron in motion
-does not affect the distribution of load on the ring.
-Figure two. It's a model of an electrostatic lens.
+An electron is placed at point B (Figure 1, $r\ll R$). What is the expression for the force acting on the electron? From the expression for the force, determine the sign of q so that the resulting motion corresponds to oscillatory motion. The moving electron does not affect the charge distribution on the ring. 0.2pt Part C. The focal length of the idealized electrostatic lens: instantaneous charging process (2.3 points) We wish to construct a device for focusing electrons—an electrostatic lens. Consider the following schematic. The ring is positioned perpendicular to the z-axis as shown in Figure 2. We have a source that can deliver packets of non-relativistic electrons on demand. The kinetic energy of these electrons is E = mv²/2 (v is the speed), and they are emitted from the source at a perfectly defined instant. The system is programmed so that the ring has zero charge for most of the time but is charged with a charge q when the electrons are at a distance less than $d/2(d\ll R$ from the plane of the ring (the region shaded gray in Figure 2, called the "active region"). In Part C, we will assume that the charging and discharging processes are instantaneous and that the electric field "fills the space" just as instantaneously. We will also neglect the influence of magnetic fields and assume that the velocity of the electrons in the z-direction is constant. The moving electron does not affect the charge distribution on the ring. Figure 2. A model of an electrostatic lens.
 C.1
-Determine the focal length of this lens. Assume that $f\gg d$. Express the
-your result in terms of the constant β of application B.1 and other quantities
-Notes. Assume that before reaching the active region the package motion
-The electron is parallel to the axis z and $r\ll R$. The sign of q should be
-selected so that the lens converges.
-1.3pt
-In reality the source of electrons is located on the zad axis a distance b> f from the center of the ring.
-Note that electrons no longer move parallel to the axis before reaching the
+Determine the focal length f of this lens. Assume that $f\gg d$. Express your result in terms of the constant β from question B.1 and other known quantities. Assume that, before reaching the "active region", the motion of the electron packet is parallel to the z-axis and that $r\ll R$. The sign of q should be chosen so that the lens is converging. 1.3pt In reality, the electron source is positioned on the z-axis at a distance b > f from the center of the ring. Take into account the fact that the electrons no longer move parallel to the z-axis before reaching
 
-Theory
-Q2-3
-Italian (Italy)
-the active region, but are emitted from a point source at an angle $γ\ll1$ rad relative to the axis
-z. The electrons are focused at a point far from the centre of the ring.
+Theory Q2-3 Italiano (Italy) the "active region", but they are emitted by a point source at an angle of $γ\ll1$ rad relative to the z-axis. The electrons are focused at a point located at a distance c from the center of the ring.
 C.2
-Find the c. Express your answer in terms of the constant β of question B.1 and
-of other known quantities.
-0.8pt
+Find c. Express your answer in terms of the constant β from question B.1 and other known quantities. 0.8 pt
 C.3
-Equation of the conjugate points
-1
-b+ 1
-c= 1
-f
-Are you satisfied with the electrostatic lenses? Answer by explicitly calculating
-1/b+ 1/c.
-0.2pt
-The following is the list of the following: The ring as a condenser (3 points)
-The model we considered was idealized and we assumed that the ring would be loaded
-I'm going to get it right away. In reality the charging process is not instantaneous because the ring is a condenser
-with a finite capacity C. In this part, we're going to study the properties of this capacitor. They could
-You need the following integers:
-$\int dx$
-sin x= $-ln$ ∣cos x+ 1
-without x
-+ const
-e
-$\int$
-dx
-$\sqrt{}$
-1 + x2 = ln ∣x+ $\sqrt{}1$ + x2∣+ const.
+Is the equation for conjugate points, 1/b + 1/c = 1/f, satisfied by electrostatic lenses? Answer by explicitly calculating 1/b + 1/c. 0.2 pt Part D. The Ring as a Capacitor (3 points) The model considered earlier was idealized, and we assumed that the ring is charged instantaneously. In reality, the charging process is not instantaneous because the ring is a capacitor with a finite capacitance C. In this part, we will study the properties of this capacitor. You may need the following integrals: $\int dx$ sin x = $-ln$ ∣cos x + 1 sin x ∣ + const and $\int$ dx $\sqrt{}$ 1 + x2 = ln ∣x + $\sqrt{}1$ + x2∣ + const.
 D.1
-Calculate the capacity of the ring. Consider the ring to be finite in width.
-2ama recalls that $a\ll R$.
-2.0pt
-When the electrons reach the  active region the ring is connected to a difference generator of
-The potential for V0 (Figure 3). When the electrons pass the active region the ring is put to the ground.
-The resistance of the contact is R0 and the resistance of the ring itself can be neglected.
-Figure 3 is shown. The process of charging the electrostatic lens.
+Calculate the capacitance C of the ring. Consider that the ring has a finite width 2a, and remember that $a\ll R$. 2.0pt When the electrons reach the “active region,” the ring is connected to a potential difference generator V0 (Figure 3). When the electrons pass beyond the “active region,” the ring is grounded. The contact resistance is R0, and the resistance of the ring itself can be neglected. Figure 3. Charging process of the electrostatic lens.
 
-Theory
-Q2-4
-Italian (Italy)
+Theory Q2-4 Italian (Italy)
 D.2
-Determine the dependence on the time of charge on the ring, q(t), and draw a
-This is a diagram of this addiction. The distance t=0 is the distance
-where electrons pass through the plane of the ring. What is the charge on the q0 ring?
-When the absolute value q(t) is maximum? The capacity of the ring is C
-You must use the true expression found in D.1).
-Note: The polarity shown in Figure 3 is for illustrative purposes only. Il
-The sign should be chosen so that the lens converges.
-1.0pt
-Part E. The focal length of a more realistic lens: non-instant loading process (2
-(point)
-In this part of the problem, we will consider the behaviour of a more realistic lens. Here we'll overlook the thickness of ring 2 again and assume that the electrons travel parallel to the axis.
-before reaching the active region. The process of loading the ring is no longer instantaneous.
+Determine the time dependence of the charge on the ring, q(t), and sketch a schematic graph of this dependence. The instant t = 0 corresponds to the instant at which the electrons cross the plane of the ring. What is the charge on the ring, q0, when the absolute value of q(t) is maximum? The capacitance of the ring is C (that is, you do not need to use the actual expression found in D.1). Note: the polarity indicated in Figure 3 is shown for illustrative purposes only. The sign should be chosen so that the lens is converging. 1.0 pt Part E. Focal length of a more realistic lens: non-instantaneous charging process (2 points) In this part of the problem, we will consider the behavior of a more realistic lens. Here, we will again neglect the thickness of the ring 2ae and assume that the electrons travel parallel to the z-axis before reaching the "active region". However, the charging process of the ring is no longer instantaneous.
 E.1
-Find the focal length of the lens. Assume that $f/v\gg R0C$, but d/ve R0C
-They're the same order of magnitude. Please state your answer in terms of
-the β constant of part B and other known quantities.
-1.7pt
+Find the focal length f of the lens. Assume that $f/v\gg R0C$, but d/ve R0C are of the same order of magnitude. Express your answer in terms of the constant β from part B and other known quantities. 1.7pt
 E.2
-You will see that the result for each factor is similar to that obtained in Part C, while the
-Quantity is replaced by qef. Find the expression of qef in terms of quantities
-The problem is not solved.
-0.3pt
+You will see that the result for fè is similar to that obtained in part C, while the quantity qè is replaced by qeff. Find the expression for qeff in terms of the quantities given in the problem statement. 0.3pt
 
 <!--fig:start-->
-**p.1**  R-beam ring with axles
+**p.1** — Loaded ring of radius R with axes
 ![[_attachments/exam-theory-Q2-italiano_2/exam-theory-Q2-italiano_2_p1_f1.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.2** — Modello di lente elettrostatica con raggi
+**p.2** — Model of an electrostatic lens with rays
 ![[_attachments/exam-theory-Q2-italiano_2/exam-theory-Q2-italiano_2_p2_f2.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.3** — Processo di carica della lente
+**p.3** — Lens charging process
 ![[_attachments/exam-theory-Q2-italiano_2/exam-theory-Q2-italiano_2_p3_f3.png]]
 <!--fig:end-->
 

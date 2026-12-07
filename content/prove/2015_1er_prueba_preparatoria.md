@@ -12,7 +12,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 2015 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,object/projectile"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 2015 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,object/projectile,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -103,70 +103,60 @@ $$[0;\, 6128.571]\ \text{m}$$
 Problema 1:
 a.
 
-Sistema di coordinate in posizione del navetto nemico con $x_M=2500$ m posizione della nave
-montagna, $y_M=1800$ m altezza della montagna e $x_E=2800$ m posizione della costa orientale dell'isola.
-$\theta=45^{\circ}$ è l'angolo di lancio.
+Sistema di coordinate nella posizione della nave nemica con $x_M=2500$ m posizione della montagna, $y_M=1800$ m altezza della montagna e $x_E=2800$ m posizione della costa orientale dell'isola. $\theta=45^{\circ}$ è l'angolo di tiro.
 
-$$a_x= 0$$
-$$a_y= -g= -10\ \text{m}\,\text{s}^{-2}$$
+$$a_x= 0$$ $$a_y= -g= -10\ \text{m}\,\text{s}^{-2}$$
 
-$$v_x(t) = v_0 \cos\theta = \frac{\sqrt{2}}{2} v_0 = 0.7071\,v_0$$
-$$v_y(t) = v_0 \operatorname{sen}\theta -gt= \frac{\sqrt{2}}{2} v_0 -10\ \text{m}\,\text{s}^{-2}t= 0.7071\,v_0 -10\ \text{m}\,\text{s}^{-2}t$$
+$$v_x(t) = v_0 \cos\theta = \frac{\sqrt{2}}{2} v_0 = 0.7071\,v_0$$ $$v_y(t) = v_0 \operatorname{sen}\theta -gt= \frac{\sqrt{2}}{2} v_0 -10\ \text{m}\,\text{s}^{-2}t= 0.7071\,v_0 -10\ \text{m}\,\text{s}^{-2}t$$
 
-$$x(t) = v_0 \cos\theta\, t= \frac{\sqrt{2}}{2} v_0 t= 0.7071\,v_0 t$$
-$$y(t) = v_0 \operatorname{sen}\theta\, t-\frac{1}{2} gt^2 = \frac{\sqrt{2}}{2} v_0 t-5\ \text{m}\,\text{s}^{-2}t^2 = 0.7071\,v_0 t-5\ \text{m}\,\text{s}^{-2}t^2$$
+$$x(t) = v_0 \cos\theta\, t= \frac{\sqrt{2}}{2} v_0 t= 0.7071\,v_0 t$$ $$y(t) = v_0 \operatorname{sen}\theta\, t-\frac{1}{2} gt^2 = \frac{\sqrt{2}}{2} v_0 t-5\ \text{m}\,\text{s}^{-2}t^2 = 0.7071\,v_0 t-5\ \text{m}\,\text{s}^{-2}t^2$$
 
 b.
 
-Como $x= v_0\cos(\theta)t$ entonces,
+Como $x= v_0\cos(\theta)t$ allora,
 
 $$t= \frac{x}{v_0\cos(\theta)}$$
 
-Sostituendo $t$ da $y(t)$
+Sostituendo $t$ in $y(t)$
 
 $$y(x) = \tan\theta\, x-\frac{gx^2}{2v_0^2\cos(\theta)^2} = x-\frac{10\ \text{m}\,\text{s}^2}{v_0^2}x^2$$
 
-c. Poiché $v_0 = 720$ km $\text{h}^{-1}$ = 200 m $\text{s}^{-1}$ allora,
+c. Poiché $v_0 = 720$ km $\text{h}^{-1}$ = 200 m $\text{s}^{-1}$, allora,
 
 $$y(x) = x-2.5 \times 10^{-4}\ \text{m}^{-2}\, x^2$$
 
-Per superare la montagna, il proiettile deve essere in orario che:
+Affinché il proiettile superi la montagna, è necessario che la traiettoria soddisfi che,
 
 $$y_M> y(x_M)$$
 
-Come $y(x_M) = 937.5$ m $< 1800$ m $= y_M$ il proiettile non supera la montagna e colpisce una
-altezza (rispetto al livello dell'acqua) di 937,5 m.
+A Como $y(x_M) = 937.5$ m $< 1800$ m $= y_M$ il proiettile non supera la montagna e impatta a un'altezza (rispetto al livello dell'acqua) di 937,5 m.
 
-d. La velocità minima $v_\text{min}$ necessaria per il proiettile è quella in cui il proiettile
-percorso complesso,
+d. La velocità minima $v_\text{min}$ necessaria affinché il proiettile sia quella in cui la
+la traiettoria soddisfa,
 
 $$y_M= x_M-\frac{g}{v_\text{min}^2}x_M^2$$
 
-La chiusura ottiene che
+Semplificando, si ottiene che
 
 $$v_\text{min}= \sqrt{\frac{gx_M^2}{x_M-y_M}} = 298.807\ \text{m}\,\text{s}^{-1}$$
 
-e. La distanza più vicina alla costa orientale che un proiettile può colpire è data
-per le radici del percorso ottenuto utilizzando la velocità minima determinata nel
-punto precedente,
+e. La distanza minima dalla riva orientale a cui un proiettile può impattare è data
+per le radici della traiettoria ottenuta utilizzando la velocità minima determinata nel punto precedente,
 
 $$y(x) = x-\frac{g}{v_\text{min}^2}x^2 = x\left(1-\frac{g}{v_\text{min}^2}x\right) = x(1-1.12 \times 10^{-4}x)$$
 
-Le radici $x_1$ e $x_2$ sono:
+Le radici $x_1$ e $x_2$ sono
 
-$$x_1 = 0\ \text{m}$$
-$$x_2 = 8928.571\ \text{m}$$
+$$x_1 = 0\ \text{m}$$ $$x_2 = 8928.571\ \text{m}$$
 
-$x_1$ corrisponde alla posizione della nave nemico e $x_2$ alla distanza a cui il proiettile
-colpisce l'acqua.
-Quindi il range di distanza misurato dalla riva orientale è,
+$x_1$ corrisponde alla posizione della nave nemica e $x_2$ alla distanza a cui il proiettile impatta nell'acqua. Quindi l'intervallo di distanza misurato a partire dalla riva est è,
 
 $$[0;\, 6128.571]\ \text{m}$$
 
 
 <!--fig:start-->
 ![[_attachments/2015_1er_prueba_preparatoria/2015_1er_prueba_preparatoria_p2_f1.png]]
-*barco, isola, montagna 1800m, traiettoria*
+*barca, isola, montagna 1800 m, traiettoria*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2015_1er_prueba_preparatoria/2015_1er_prueba_preparatoria_p15_f8.png]]
@@ -181,77 +171,67 @@ $$[0;\, 6128.571]\ \text{m}$$
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem number one:
+Problem 1:
 a.
 
-Coordinate system in enemy ship position with $x_M=2500$ m position
-mountain, $y_M=1800$ m mountain height and $x_E=2800$ m position of the east coast of the island.
-$\theta=45^{\circ}$ is the angle of shooting.
+Coordinate system at the position of the enemy ship, with $x_M=2500$ m being the position of the mountain, $y_M=1800$ m being the height of the mountain, and $x_E=2800$ m being the position of the eastern coast of the island. $\theta=45^{\circ}$ is the firing angle.
 
-$$a_x= 0$$
-$$a_y= -g= -10\ \text{m}\,\text{s}^{-2}$$
+$$a_x= 0$$ $$a_y= -g= -10\ \text{m}\,\text{s}^{-2}$$
 
-$$v_x(t) = v_0 \cos\theta = \frac{\sqrt{2}}{2} v_0 = 0.7071\,v_0$$
-$$v_y(t) = v_0 \operatorname{sen}\theta -gt= \frac{\sqrt{2}}{2} v_0 -10\ \text{m}\,\text{s}^{-2}t= 0.7071\,v_0 -10\ \text{m}\,\text{s}^{-2}t$$
+$$v_x(t) = v_0 \cos\theta = \frac{\sqrt{2}}{2} v_0 = 0.7071\,v_0$$ $$v_y(t) = v_0 \operatorname{sen}\theta -gt= \frac{\sqrt{2}}{2} v_0 -10\ \text{m}\,\text{s}^{-2}t= 0.7071\,v_0 -10\ \text{m}\,\text{s}^{-2}t$$
 
-$$x(t) = v_0 \cos\theta\, t= \frac{\sqrt{2}}{2} v_0 t= 0.7071\,v_0 t$$
-$$y(t) = v_0 \operatorname{sen}\theta\, t-\frac{1}{2} gt^2 = \frac{\sqrt{2}}{2} v_0 t-5\ \text{m}\,\text{s}^{-2}t^2 = 0.7071\,v_0 t-5\ \text{m}\,\text{s}^{-2}t^2$$
+$$x(t) = v_0 \cos\theta\, t= \frac{\sqrt{2}}{2} v_0 t= 0.7071\,v_0 t$$ $$y(t) = v_0 \operatorname{sen}\theta\, t-\frac{1}{2} gt^2 = \frac{\sqrt{2}}{2} v_0 t-5\ \text{m}\,\text{s}^{-2}t^2 = 0.7071\,v_0 t-5\ \text{m}\,\text{s}^{-2}t^2$$
 
 b.
 
-Como $x= v_0\cos(\theta)t$ entonces,
+As $x= v_0\cos(\theta)t$ then,
 
 $$t= \frac{x}{v_0\cos(\theta)}$$
 
-Substituting $t$ for $y(t)$
+Replacing $t$ in $y(t)$
 
 $$y(x) = \tan\theta\, x-\frac{gx^2}{2v_0^2\cos(\theta)^2} = x-\frac{10\ \text{m}\,\text{s}^2}{v_0^2}x^2$$
 
-c. Since $v_0 = 720$ km $\text{h}^{-1}$ = 200 m $\text{s}^{-1}$ then,
+c. Since $v_0 = 720$ km $\text{h}^{-1}$ = 200 m $\text{s}^{-1}$, then,
 
 $$y(x) = x-2.5 \times 10^{-4}\ \text{m}^{-2}\, x^2$$
 
-For the projectile to overcome the mountain, the trajectory must meet the following criteria:
+For the projectile to clear the mountain, it is necessary that the trajectory satisfy that,
 
 $$y_M> y(x_M)$$
 
-As $y(x_M) = 937.5$ m $< 1800$ m $= y_M$ the projectile does not overrun the mountain and hits a
-height (in respect of water level) of 937.5 m.
+As $y(x_M) = 937.5$ m $< 1800$ m $= y_M$, the projectile does not clear the mountain and strikes at an altitude (above the water level) of 937.5 m.
 
-d. The minimum speed $v_\text{min}$ required for the projectile is that at which the projectile is
-trajectory is fulfilled,
+d. The minimum speed $v_\text{min}$ required for the projectile is the one at which the
+trajectory is satisfied,
 
 $$y_M= x_M-\frac{g}{v_\text{min}^2}x_M^2$$
 
-Clearing you get that
+Clearing gives that
 
 $$v_\text{min}= \sqrt{\frac{gx_M^2}{x_M-y_M}} = 298.807\ \text{m}\,\text{s}^{-1}$$
 
-e. The closest distance to the east bank to which a projectile can strike is given
-The roots of the trajectory obtained using the minimum speed determined at the
-previous point,
+e. The closest distance to the eastern shore at which a projectile can impact is given
+by the roots of the trajectory obtained using the minimum speed determined at the previous point,
 
 $$y(x) = x-\frac{g}{v_\text{min}^2}x^2 = x\left(1-\frac{g}{v_\text{min}^2}x\right) = x(1-1.12 \times 10^{-4}x)$$
 
 The roots $x_1$ and $x_2$ are
 
-$$x_1 = 0\ \text{m}$$
-$$x_2 = 8928.571\ \text{m}$$
+$$x_1 = 0\ \text{m}$$ $$x_2 = 8928.571\ \text{m}$$
 
-$x_1$ corresponds to the position of the enemy ship and $x_2$ to the distance at which the projectile is
-It impacts the water.
-So the range of distance measured from the east bank is,
+$x_1$ corresponds to the position of the enemy ship, and $x_2$ to the distance at which the projectile hits the water. Therefore, the range of distance measured from the east shore is,
 
 $$[0;\, 6128.571]\ \text{m}$$
 
 
 <!--fig:start-->
 ![[_attachments/2015_1er_prueba_preparatoria/2015_1er_prueba_preparatoria_p2_f1.png]]
-*barco, isola, montagna 1800m, traiettoria*
+*boat, island, 1800m mountain, trajectory*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2015_1er_prueba_preparatoria/2015_1er_prueba_preparatoria_p15_f8.png]]
-*sistema di coordinate per proiettile*
+*projectile coordinate system*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]]
@@ -262,7 +242,7 @@ $$[0;\, 6128.571]\ \text{m}$$
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 2015 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,object/block,object/rope-string,object/pulley,object/inclined-plane"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 2015 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,object/block,object/rope-string,object/pulley,object/inclined-plane,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -335,17 +315,17 @@ $$\mu_d= \frac{F_R}{N}= \frac{T-m_2(a+ g\sin 30)}{m_2g\cos 30}= \frac{1}{\sqrt{3
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Block (object)|Block]], [[Rope/String (object)|Rope/String]], [[Pulley (object)|Pulley]], [[Inclined Plane (object)|Inclined Plane]]
+**Objects:** [[Block (object)|Block]], [[Rope-String (object)|Rope/String]], [[Pulley (object)|Pulley]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.17](https://drive.google.com/file/d/1PP1RurRAc-dPxWGq0ro8-XcZjOLM_i45/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 2:
+Problema 2:
 a.
 
 b.
-Corpo uno.
+Corpo 1°.
 
 $$\vec{T}_1 + \vec{P}_1 = m_1\vec{a}_1$$
 
@@ -357,31 +337,26 @@ Corpo 2.
 
 $$\vec{T}_2 + \vec{P}_2 + \vec{F}_R + \vec{N} = m_2\vec{a}_2$$
 
-Secondo il sistema di coordinate scelto per il corpo 2
-In direzione x)
-$$T_2 -F_R-m_2g\sin 30 = m_2a$$
-In indirizzo e)
-$$N-m_2g\cos 30 = 0$$
+Secondo il sistema di coordinate scelto per il corpo 2, nella direzione x) $$T_2 -F_R-m_2g\sin 30 = m_2a$$, nella direzione y) $$N-m_2g\cos 30 = 0$$
 
-Poiché la corda non ha massa e non c'è attrito nelle pollice,
+Poiché la fune non ha massa e non c'è attrito nelle pulegge,
 
 $$T_1 = T_2 = T$$
 
 c.
-Della equazione di movimento del corpo 1
+Dall'equazione del moto del corpo 1
 
 $$T= m_1(g-a) = 48\ \text{N}$$
 
 d.
-dell'equazione di movimento nella direzione x) del corpo 2
+Dell'equazione del moto nella direzione x) del corpo 2
 
 $$F_R= T-m_2(a+ g\sin 30) = 20\ \text{N}$$
 
-e. Come
+e. Como
 $$F_R= \mu_d N$$
 
-dell'equazione di movimento in direzione y) del corpo 2
-$$N= m_2g\cos 30$$
+Dell'equazione del moto nella direzione y) del corpo 2 $$N= m_2g\cos 30$$
 
 Poi
 
@@ -390,25 +365,25 @@ $$\mu_d= \frac{F_R}{N}= \frac{T-m_2(a+ g\sin 30)}{m_2g\cos 30}= \frac{1}{\sqrt{3
 
 <!--fig:start-->
 ![[_attachments/2015_1er_prueba_preparatoria/2015_1er_prueba_preparatoria_p3_f2.png]]
-*blocchi collegati da fune il suo pianoforte inclinato 30°*
+*blocchi collegati da fune su piano inclinato 30°*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2015_1er_prueba_preparatoria/2015_1er_prueba_preparatoria_p13_f6.png]]
-*diagrafo corpo libero Corpo 1 (soluzione) *
+*diagramma corpo libero Cuerpo 1 (soluzione)*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2015_1er_prueba_preparatoria/2015_1er_prueba_preparatoria_p13_f7.png]]
-*diagrafo corpo libero Corpo 2 (soluzione) *
+*diagramma corpo libero Cuerpo 2 (soluzione)*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2015_1er_prueba_preparatoria/2015_1er_prueba_preparatoria_p17_f9.png]]
-*diagrafo corpo libero entrambi i blocchi*
+*diagramma di corpo libero, entrambi i blocchi*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Block (object)|Block]], [[Rope/String (object)|Rope/String]], [[Pulley (object)|Pulley]], [[Inclined Plane (object)|Inclined Plane]]
+**Objects:** [[Block (object)|Block]], [[Rope-String (object)|Rope/String]], [[Pulley (object)|Pulley]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.17](https://drive.google.com/file/d/1PP1RurRAc-dPxWGq0ro8-XcZjOLM_i45/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -429,11 +404,7 @@ Body 2.
 
 $$\vec{T}_2 + \vec{P}_2 + \vec{F}_R + \vec{N} = m_2\vec{a}_2$$
 
-According to the coordinate system chosen for body 2
-In the x direction)
-$$T_2 -F_R-m_2g\sin 30 = m_2a$$
-In the y direction)
-$$N-m_2g\cos 30 = 0$$
+According to the coordinate system chosen for body 2, in the x-direction) $$T_2 -F_R-m_2g\sin 30 = m_2a$$, in the y-direction) $$N-m_2g\cos 30 = 0$$
 
 Since the rope has no mass and there is no friction in the pulleys,
 
@@ -445,40 +416,46 @@ From the equation of motion of body 1
 $$T= m_1(g-a) = 48\ \text{N}$$
 
 d.
-From the equation of motion in the x direction) of body 2
+From the equation of motion in the x-direction for body 2
 
 $$F_R= T-m_2(a+ g\sin 30) = 20\ \text{N}$$
 
-e. Since
+e. Como
 $$F_R= \mu_d N$$
 
-From the equation of motion in the y direction) of body 2
-$$N= m_2g\cos 30$$
+From the equation of motion in the y-direction for body 2 $$N= m_2g\cos 30$$
 
 Then
 
 $$\mu_d= \frac{F_R}{N}= \frac{T-m_2(a+ g\sin 30)}{m_2g\cos 30}= \frac{1}{\sqrt{3}}$$
 
+
 <!--fig:start-->
 ![[_attachments/2015_1er_prueba_preparatoria/2015_1er_prueba_preparatoria_p3_f2.png]]
-*blocks connected by a rope on a 30° inclined plane*
+*blocks connected by a cable on an inclined plane 30°*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2015_1er_prueba_preparatoria/2015_1er_prueba_preparatoria_p13_f6.png]]
-*free-body diagram Body 1 (solution)*
+*Bodyweight exercise diagram Cuerpo 1 (solution)*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2015_1er_prueba_preparatoria/2015_1er_prueba_preparatoria_p13_f7.png]]
-*free-body diagram Body 2 (solution)*
+*Bodyweight exercise diagram Cuerpo 2 (solution)*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2015_1er_prueba_preparatoria/2015_1er_prueba_preparatoria_p17_f9.png]]
-*free-body diagram of both blocks*
+*bodyweight exercise diagram, both blocks*
 <!--fig:end-->
 
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Block (object)|Block]], [[Rope-String (object)|Rope/String]], [[Pulley (object)|Pulley]], [[Inclined Plane (object)|Inclined Plane]]
+**Fonte:** [Testo (PDF) — p.17](https://drive.google.com/file/d/1PP1RurRAc-dPxWGq0ro8-XcZjOLM_i45/view)
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 2015 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,object/block,object/spring"></span>
+
+<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 2015 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,object/block,object/spring,topic/conservation-of-energy,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -650,30 +627,27 @@ a. L'energia iniziale del sistema è
 
 $$E_0 = \frac{1}{2} mv^2 + mgh_1 = 4\,\text{J}$$
 
-Per la conservazione dell'energia
-$$E_A= \frac{1}{2} mv_A^2 + mgh_2 = 4\,\text{J}$$
+Per la conservazione dell'energia $$E_A= \frac{1}{2} mv_A^2 + mgh_2 = 4\,\text{J}$$
 
 $$v_A= 5\ \text{m}\,\text{s}^{-1}$$
 
-b. Per conservare l'energia, quando la risorsa è stata completamente compressa deve essere rispettata
-che
-$$E_R= \frac{1}{2} k_1x^2 + mgh_2 = 4\,\text{J}$$
+b. Per la conservazione dell'energia, quando la molla è stata compressa completamente, si deve verificare
+che $$E_R= \frac{1}{2} k_1x^2 + mgh_2 = 4\,\text{J}$$
 
 $$x= 0.2\ \text{m}$$
 
-c. Per conservare l'energia, la velocità del blocco nella loma è uguale
-ma in direzione contraria alla velocità iniziale,
+c. Per la conservazione dell'energia, la velocità del blocco sulla salita ha la stessa intensità.
+ma in direzione opposta alla velocità iniziale,
 
 $$v= 4\ \text{m}\,\text{s}^{-1}$$
 
-d. Per conservazione dell'energia fino al punto B
+d. Per la conservazione dell'energia fino al punto B
 
 $$E_B= \frac{1}{2} mv_B^2 = 4\,\text{J}$$
 
 $$v_B= 6.325\ \text{m}\,\text{s}^{-1}$$
 
-Tra i punti B e C c'è un rottura dinamico che non consente di conservare l'energia in quel punto.
-- La trama. Il modulo della forza di rottura è,
+Tra i punti B e C c'è attrito dinamico, per cui l'energia non si conserva in quel tratto. Il modulo della forza d'attrito è,
 
 $$F_R= \mu_d N= \mu_d mg$$
 
@@ -686,28 +660,25 @@ $$W= E_C-E_B= \frac{1}{2} mv_C^2 -4\,\text{J}$$
 $$v_C= 5.196\ \text{m}\,\text{s}^{-1}$$
 
 e.
-L'energia viene conservata da C fino alla primavera e dalla primavera fino a C. Passando per il tratto
-Tra i punti C e B, il blocco perde la stessa energia -1.3J che quando ha percorso il
-la prima volta, quindi al punto B l'energia del blocco è,
+L'energia si conserva da C fino alla molla e dalla molla a C. Passando per il tratto tra i punti C e B, il blocco perde la stessa energia, -1,3 J, che aveva perso quando ha percorso il tratto la prima volta; pertanto, nel punto B l'energia del blocco è,
 
 $$E_B= 4\,\text{J}-1.3\,\text{J}-1.3\,\text{J}= 1.4\,\text{J}$$
 
-L'energia minima per raggiungere l'elevazione $h_1$ è:
+L'energia minima per raggiungere l'elevazione $h_1$ è,
 
 $$E_\text{min}= mgh_1 = 2.4\,\text{J}$$
 
-Il blocco non raggiunge quindi l'elevazione $h_1$. L'altezza $h$ a cui raggiunge il blocco è,
+Pertanto, il blocco non raggiunge l'elevazione $h_1$. L'altezza $h$ a cui arriva il blocco è,
 
 $$E_B= mgh= 1.4\,\text{J}$$
 
 $$h= 0.7\ \text{m}$$
 
-Prova sperimentale
-Pagina di risposte.
+Prova Sperimentale Foglio delle risposte.
 
-Punti da uno a sette. Per ogni misurazione: 1,50 p.
+Punti da 1 a 7. Per ogni misurazione: 1,50 punti.
 
-#Medizione #D [cm] #D [cm] #D [cm] #D [cm] #D [cm] #M [g]
+| #Medición | D [cm] | d [cm] | D' [cm] | d' [cm] | M [g] |
 |---|---|---|---|---|---|
 | 1 | 1.8 | 12.2 | 4.1 | 9.9 | 18.7 |
 | 2 | 1.6 | 10.4 | 3.5 | 8.5 | 19.4 |
@@ -720,12 +691,11 @@ Punti da uno a sette. Per ogni misurazione: 1,50 p.
 | 9 | 0.8 | 5.2 | 1.8 | 4.2 | 18.2 |
 | 10 | 0.7 | 4.3 | 1.5 | 3.5 | 18.8 |
 
-Sotto il punto:
-$$M= \bar{M} \pm \frac{s}{\sqrt{10}}= 18.7 \pm 0.1\ \text{g}$$
+Punto 8: 5,00 punti $$M= \bar{M} \pm \frac{s}{\sqrt{10}}= 18.7 \pm 0.1\ \text{g}$$
 
-SOLUCIONE
+SOLUZIONE
 
-#Medizione #D [cm] #D [cm] #D [cm] #D [cm] #D [cm] #M [g]
+| #Medición | D [cm] | d [cm] | D' [cm] | d' [cm] | M [g] |
 |---|---|---|---|---|---|
 | 1 | 1.8 | 12.2 | 4.1 | 9.9 | 18.7 |
 | 2 | 1.6 | 10.4 | 3.5 | 8.5 | 19.4 |
@@ -738,8 +708,7 @@ SOLUCIONE
 | 9 | 0.8 | 5.2 | 1.8 | 4.2 | 18.2 |
 | 10 | 0.7 | 4.3 | 1.5 | 3.5 | 18.8 |
 
-Le distanze sono misurate con 1 mm di incertezza e la massa dell'acqua con 0,2 g se:
-la siringa ha 5 suddivisioni per ogni $\text{cm}^3$
+Le distanze vengono misurate con un'incertezza di 1 mm e la massa dell'acqua con 0,2 g se la siringa ha 5 suddivisioni per ogni $\text{cm}^3$
 
 $$\bar{M} = \sum_i M_i= 18.73\ \text{g}$$
 
@@ -747,8 +716,7 @@ $$s= \sqrt{\frac{\sum_i(M_i-\bar{M})^2}{N}}= 0.36 \quad \text{con } N = 10$$
 
 $$M= \bar{M} \pm \frac{s}{\sqrt{10}}= 18.7 \pm 0.1\ \text{g}$$
 
-Un'altra opzione è associare un'incertezza uguale alla larghezza dell'intervallo di massa
-- di cui al punto 2. In questo caso:
+Un'altra opzione è associare un'incertezza pari alla larghezza dell'intervallo di masse determinate divisa per 2. In questo caso:
 
 $$\varepsilon= \frac{M_\text{max}-M_\text{min}}{2}= 0.6\ \text{g}$$
 
@@ -756,7 +724,7 @@ $$M= 18.7 \pm 0.6\ \text{g}$$
 
 
 <!--fig:start-->
-*blocco la sua loma con due molle R1 e R2*
+*blocco su loma con due molle R1 e R2*
 <!--fig:end-->
 
 **Topic:** [[Conservation of Energy]], [[Newtonian Mechanics]]
@@ -765,40 +733,40 @@ $$M= 18.7 \pm 0.6\ \text{g}$$
 **Objects:** [[Block (object)|Block]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.19](https://drive.google.com/file/d/1PP1RurRAc-dPxWGq0ro8-XcZjOLM_i45/view)
 
-## Figurare
+## Figure
 
-## Figurare
+## Figure
 
-## Figurare
+## Figure
 
-## Figurare
+## Figure
 
-## Figurare
+## Figure
 
-## Figurare
+## Figure
 
-## Figurare
+## Figure
 
-## Figurare
+## Figure
 
-## Figurare
+## Figure
 
-## Figurare
+## Figure
 
-## Figurare
+## Figure
 
-## Figurare
+## Figure
 
-## Figurare
+## Figure
 
-## Figurare
+## Figure
 
 <!--fig:start-->
-**p.9**  bilanciamento a bracci con peso (Figura 1)
+**p.9** — bilancia a bracci con pesi (Figura 1)
 <!--fig:end-->
 
 <!--fig:start-->
-**p.9**  regola il bordo della tavola con tappeto (Figura 2)
+**p.9** — regola su bordo tavolo con tapita (Figura 2)
 <!--fig:end-->
 
 <div class="qlang-split" data-lang="en"></div>
@@ -809,17 +777,17 @@ a. The initial energy of the system is
 
 $$E_0 = \frac{1}{2} mv^2 + mgh_1 = 4\,\text{J}$$
 
-By conservation of energy
-$$E_A= \frac{1}{2} mv_A^2 + mgh_2 = 4\,\text{J}$$
+By conservation of energy $$E_A= \frac{1}{2} mv_A^2 + mgh_2 = 4\,\text{J}$$
 
 $$v_A= 5\ \text{m}\,\text{s}^{-1}$$
 
-b. By conservation of energy, when the spring was fully compressed it must hold that
-$$E_R= \frac{1}{2} k_1x^2 + mgh_2 = 4\,\text{J}$$
+b. By conservation of energy, when the spring is fully compressed, the following must hold
+that $$E_R= \frac{1}{2} k_1x^2 + mgh_2 = 4\,\text{J}$$
 
 $$x= 0.2\ \text{m}$$
 
-c. By conservation of energy, the velocity of the block on the hill has the same magnitude but opposite direction to the initial velocity,
+c. By conservation of energy, the block's speed on the slope has the same magnitude.
+but in the opposite direction to the initial velocity,
 
 $$v= 4\ \text{m}\,\text{s}^{-1}$$
 
@@ -829,11 +797,11 @@ $$E_B= \frac{1}{2} mv_B^2 = 4\,\text{J}$$
 
 $$v_B= 6.325\ \text{m}\,\text{s}^{-1}$$
 
-Between points B and C there is dynamic friction, so energy is not conserved in that stretch. The magnitude of the friction force is,
+Between points B and C, there is kinetic friction, so energy is not conserved over that segment. The magnitude of the frictional force is,
 
 $$F_R= \mu_d N= \mu_d mg$$
 
-The energy loss is,
+The loss of energy is,
 
 $$W= -F_R L= -\mu_d mgL= -1.3\,\text{J}$$
 
@@ -842,26 +810,25 @@ $$W= E_C-E_B= \frac{1}{2} mv_C^2 -4\,\text{J}$$
 $$v_C= 5.196\ \text{m}\,\text{s}^{-1}$$
 
 e.
-Energy is conserved from C to the spring and from the spring to C. When passing through the stretch between points C and B, the block loses the same energy -1.3J as when it traveled the stretch the first time, so at point B the energy of the block is,
+Energy is conserved from C to the spring and from the spring to C. As it passes through the section between points C and B, the block loses the same energy, -1.3 J, as it did when it traversed the section the first time; therefore, at point B, the block's energy is,
 
 $$E_B= 4\,\text{J}-1.3\,\text{J}-1.3\,\text{J}= 1.4\,\text{J}$$
 
-The minimum energy to reach the elevation $h_1$ is,
+The minimum energy required to reach the elevation $h_1$ is,
 
 $$E_\text{min}= mgh_1 = 2.4\,\text{J}$$
 
-Therefore, the block does not reach the elevation $h_1$. The height $h$ at which the block arrives is,
+Therefore, the block does not reach the elevation $h_1$. The height $h$ that the block reaches is,
 
 $$E_B= mgh= 1.4\,\text{J}$$
 
 $$h= 0.7\ \text{m}$$
 
-Experimental Test
-Answer sheet.
+Experimental Test Answer Sheet.
 
-Points 1 to 7. For each measurement: 1.50 points.
+Points 1 to 7. Per measurement: 1.50 pts.
 
-| #Measurement | D [cm] | d [cm] | D' [cm] | d' [cm] | M [g] |
+| #Medición | D [cm] | d [cm] | D' [cm] | d' [cm] | M [g] |
 |---|---|---|---|---|---|
 | 1 | 1.8 | 12.2 | 4.1 | 9.9 | 18.7 |
 | 2 | 1.6 | 10.4 | 3.5 | 8.5 | 19.4 |
@@ -874,12 +841,11 @@ Points 1 to 7. For each measurement: 1.50 points.
 | 9 | 0.8 | 5.2 | 1.8 | 4.2 | 18.2 |
 | 10 | 0.7 | 4.3 | 1.5 | 3.5 | 18.8 |
 
-Item 8: 5.00 points.
-$$M= \bar{M} \pm \frac{s}{\sqrt{10}}= 18.7 \pm 0.1\ \text{g}$$
+Point 8: 5.00 pts. $$M= \bar{M} \pm \frac{s}{\sqrt{10}}= 18.7 \pm 0.1\ \text{g}$$
 
 SOLUTION
 
-| #Measurement | D [cm] | d [cm] | D' [cm] | d' [cm] | M [g] |
+| #Medición | D [cm] | d [cm] | D' [cm] | d' [cm] | M [g] |
 |---|---|---|---|---|---|
 | 1 | 1.8 | 12.2 | 4.1 | 9.9 | 18.7 |
 | 2 | 1.6 | 10.4 | 3.5 | 8.5 | 19.4 |
@@ -892,7 +858,7 @@ SOLUTION
 | 9 | 0.8 | 5.2 | 1.8 | 4.2 | 18.2 |
 | 10 | 0.7 | 4.3 | 1.5 | 3.5 | 18.8 |
 
-The distances are measured with an uncertainty of 1 mm and the mass of water with 0.2 g if the syringe has 5 subdivisions for each $\text{cm}^3$
+Distances are measured with an uncertainty of 1 mm, and the mass of water with an uncertainty of 0.2 g if the syringe has 5 subdivisions per $\text{cm}^3$.
 
 $$\bar{M} = \sum_i M_i= 18.73\ \text{g}$$
 
@@ -900,16 +866,23 @@ $$s= \sqrt{\frac{\sum_i(M_i-\bar{M})^2}{N}}= 0.36 \quad \text{con } N = 10$$
 
 $$M= \bar{M} \pm \frac{s}{\sqrt{10}}= 18.7 \pm 0.1\ \text{g}$$
 
-Another option is to associate an uncertainty equal to the width of the interval of determined masses divided by 2. In this case:
+Another option is to associate an uncertainty equal to half the width of the interval of determined masses. In this case:
 
 $$\varepsilon= \frac{M_\text{max}-M_\text{min}}{2}= 0.6\ \text{g}$$
 
 $$M= 18.7 \pm 0.6\ \text{g}$$
 
+
 <!--fig:start-->
-*block on the incline with two springs R1 and R2*
+*block on a ramp with two springs R1 and R2*
 <!--fig:end-->
 
+**Topic:** [[Conservation of Energy]], [[Newtonian Mechanics]]
+**Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Statistical Averaging (metodo)|Statistical Averaging]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Error Propagation (competenza)|Error Propagation]]
+**Objects:** [[Block (object)|Block]], [[Spring (object)|Spring]]
+**Fonte:** [Testo (PDF) — p.19](https://drive.google.com/file/d/1PP1RurRAc-dPxWGq0ro8-XcZjOLM_i45/view)
+
 ## Figure
 
 ## Figure
@@ -939,9 +912,9 @@ $$M= 18.7 \pm 0.6\ \text{g}$$
 ## Figure
 
 <!--fig:start-->
-**p.9** — balance with arms and weights (Figure 1)
+**p.9** — bilancia a bracci con pesi (Figura 1)
 <!--fig:end-->
 
 <!--fig:start-->
-**p.9** — ruler on table edge with small cap (Figure 2)
+**p.9** — regola su bordo tavolo con tapita (Figura 2)
 <!--fig:end-->

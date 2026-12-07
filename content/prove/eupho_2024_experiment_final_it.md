@@ -79,15 +79,15 @@ For the more elastic rubber ball, determine the fraction of kinetic energy which
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Task E.2 — Piezoelectric properties (10.0 pts)**
+**Task E.2 — Piezoelectric Properties (10.0 points)**
 
-**a)** Measure the capacitance $C$ of the capacitor (Fig. 3b). *(2.0 pts)*
+**a)** Measure the capacitance $C$ of the capacitor (Fig. 3b). *(2.0 points)*
 
-**b)** The metallic plates on the sides of the piezo element also act as a capacitor. Find the capacitance $C_p$ of the piezo element. *(2.5 pts)*
+**b)** The metal plates on the sides of the piezoelectric element also act as a capacitor. Find the capacitance $C_p$ of the piezoelectric element. *(2.5 points)*
 
-**c)** Measure and plot how the voltage between the plates of the piezo element depends on the total perpendicular force, which is evenly distributed over the surface of the piezo via its wooden cover plate. For low forces, the dependence is linear; find the slope $\beta$ in this regime. *(4.0 pts)*
+**c)** Measure and plot how the voltage between the plates of the piezoelectric element depends on the total perpendicular force, which is distributed uniformly over the surface of the piezoelectric device through its wooden cover plate. For small forces, the dependence is linear; find the slope $\beta$ in this regime. *(4.0 points)*
 
-**d)** The molecules of the crystals can only have polarizations lower than a certain critical value. Find the maximal (saturation) voltage of the piezo, the pressure $p_{\text{sat}}$ at saturation and the maximal surface density $\sigma_{\max}$ of the charge on the surface of the piezo element. *(1.5 pts)*
+**d)** The molecules in crystals can have only polarizations below a certain critical value. Find the maximum (saturation) voltage of the piezoelectric device, the pressure $p_{\text{sat}}$ at saturation, and the maximum surface charge density $\sigma_{\max}$ on the surface of the piezoelectric element. *(1.5 points)*
 
 <!--fig:start-->
 ![[_attachments/EuPhO_2024_experiment_final_IT/EuPhO_2024_experiment_final_IT_p3_f1.png]]

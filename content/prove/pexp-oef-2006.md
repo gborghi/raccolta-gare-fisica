@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2006 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/coil,object/magnet,object/battery,object/resistor,object/pulley,object/wire"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2006 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/coil,object/magnet,object/battery,object/resistor,object/pulley,object/wire,topic/circuits,topic/electromagnetic-induction,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -130,30 +130,30 @@ Combinando las pesas del modo apropiado se puede conseguir una serie de masas cr
 
 **Obiettivo e fondamento.**
 
-Si tratta di determinare alcune caratteristiche di un piccolo motore a corrente continua, del tipo di quelli utilizzati nei giocattoli.
+Si tratta di determinare alcune caratteristiche di un piccolo motore a corrente continua, del tipo di quelli utilizzati nel settore dei giocattoli.
 
-Un motore a corrente continua è, fondamentalmente, una bobina di filo conduttore avvolta attorno a un asse, che interagisce con un campo magnetico prodotto da un magnete o da un'altra bobina ausiliaria. Mediante un generatore (per es., una batteria), si fa passare una corrente elettrica continua attraverso la bobina. La sua interazione con il campo magnetico consiste in un sistema di forze sull'asse e, quindi, su ciò che è meccanicamente collegato ad esso (il carico del motore), facendolo ruotare.
+Un motore a corrente continua è, fondamentalmente, una bobina di filo conduttore avvolta attorno a un albero, che interagisce con un campo magnetico prodotto da un magnete o da un'altra bobina ausiliaria. Mediante un generatore (ad esempio, una batteria), si fa passare una corrente elettrica continua attraverso la bobina. La sua interazione con il campo magnetico consiste in un sistema di forze sull'albero e, quindi, su ciò che è meccanicamente collegato ad esso (il carico del motore), facendolo ruotare.
 
-Dal punto di vista energetico, il motore riceve energia elettrica mediante la corrente che si fa passare attraverso la bobina, e compie lavoro meccanico mediante la rotazione del suo asse. Tuttavia, una parte dell'energia si dissipa per effetto Joule nel filo con cui è costruita la bobina.
+Dal punto di vista energetico, il motore riceve energia elettrica tramite la corrente che viene fatta passare nella bobina e compie lavoro meccanico mediante la rotazione del proprio albero. Tuttavia, una parte dell'energia si dissipa per effetto Joule nel filo con cui è costruita la bobina.
 
-Mentre il fondamento teorico è semplice, la realizzazione pratica è soggetta a una grande quantità di vincoli, tra cui la geometria dell'insieme, per ottimizzare le sue caratteristiche, in particolare il suo rendimento energetico.
+Mentre il fondamento teorico è semplice, la realizzazione pratica è soggetta a un gran numero di condizionanti, tra cui la geometria dell'insieme, al fine di ottimizzarne le caratteristiche, in particolare l'efficienza energetica.
 
 **Materiali forniti.**
 
 - Motore a corrente continua.
-- Puleggia per il motore (si inserisce a pressione sull'asse del motore). Il suo diametro è di $6{,}0 \pm 0{,}1$ mm.
-- Portapile per le due pile. Fascetta per fissare il motore.
+- Puleggia per il motore (si inserisce a pressione sull'albero del motore). Il suo diametro è di $6{,}0 \pm 0{,}1$ mm.
+- Supporto per le due batterie. Flangia per fissare il motore.
 - 3 resistenze da 15 $\Omega$.
 - 4 pinze per le sonde dei multimetri.
 - Listello lungo di legno.
-- Squadra metallica per fissare il listello.
-- Morsetto per fissare la squadra al tavolo.
+- Squadra metallica per fissare la listella.
+- Sergente per fissare il squadro al tavolo.
 - Filo di 0,1 mm di diametro.
-- Rondelle (si usano come pesi). Le quattro rondelle hanno una massa di $11{,}6$ g, e la piccola, di $5{,}9$ g.
-- Metro a nastro.
+- Rondelle (se vengono usate come pesi). Le quattro rondelle hanno una massa complessiva di $11{,}6$ g, e quella piccola ha una massa di $5{,}9$ g.
+- Cinta metrica.
 - Cronometro.
 - 2 multimetri.
-- Graffetta.
+- Clip.
 - 2 pile da 1,5 V.
 - 3 pinze metalliche.
 - Forbici.
@@ -162,58 +162,58 @@ Mentre il fondamento teorico è semplice, la realizzazione pratica è soggetta a
 
 **Determinazione della resistenza interna, $R$, del motore.**
 
-Se al motore non si lascia ruotare si comporta come una resistenza, $R$, corrispondente al filo che forma l'avvolgimento. Poiché il valore di $R$ è piccolo, la misura diretta di questa resistenza con il tester può dare un errore apprezzabile. Per questo, è conveniente un procedimento basato sull'effettuare diverse misure di intensità e tensione in un circuito che include il motore.
+Se il motore non può essere fatto girare, si comporta come una resistenza, $R$, corrispondente al filo che forma l'avvolgimento. Poiché il valore di $R$ è piccolo, la misura diretta di questa resistenza con il multimetro può dare un errore apprezzabile. Pertanto, è opportuno adottare una procedura basata sulla rilevazione di più misure di intensità e tensione in un circuito che include il motore.
 
-**Modalità operativa (Circuito II).**
+**Modalità di funzionamento (Circuito II).**
 
-Il motore si alimenta con una batteria, collegandolo in serie con un conduttore di resistenza $R_{\text{ext}}$. Con diversi valori di $R_{\text{ext}}$, si ottengono diverse intensità nel motore; a tal fine si utilizza, in ciascun caso, una combinazione diversa (in serie o in parallelo) di 3 resistenze da 15 $\Omega$, avvolgendone i terminali. Per ogni valore di $R_{\text{ext}}$ si misurano l'intensità e la tensione nel motore, tenendo fermo l'asse del motore per impedirgli di ruotare.
+Il motore è alimentato da una batteria, collegandolo in serie con un conduttore di resistenza $R_{\text{ext}}$. Con valori diversi di $R_{\text{ext}}$, si ottengono correnti diverse nel motore; a tal fine, in ogni caso, si utilizza una combinazione diversa (in serie o in parallelo) di 3 resistenze da 15 $\Omega$, per cui si avvolgono i loro terminali. Per ogni valore di $R_{\text{ext}}$ si misurano la corrente e la tensione nel motore, tenendo fermo l'albero del motore per impedirne la rotazione.
 
 **Misure.**
 
-1. Compila una tabella di valori $R_{\text{ext}}$, $V$ e $I$ corrispondente alle misure effettuate nel circuito precedente. Poiché il motore bloccato si comporta come una resistenza, la legge di Ohm permette di calcolarne il valore, $R$.
+1. Elabori una tabella dei valori $R_{\text{ext}}$, $V$ e $I$ corrispondenti alle misure effettuate nel circuito precedente. Poiché il motore bloccato si comporta come una resistenza, la legge di Ohm consente di calcolarne il valore, $R$.
 
-2. Realizza la rappresentazione grafica $V$–$I$.
+2. Tracciare la rappresentazione grafica $V$–$I$.
 
-3. A partire da essa, calcola il valore della resistenza $R$.
+3. A partire da essa, calcoli il valore della resistenza $R$.
 
 ---
 
 **Relazione tra la forza controelettromotrice $\varepsilon'$ e la velocità angolare $\omega$ del motore.**
 
-Quando un motore ruota, oltre all'effetto principale (la forza di interazione elettromagnetica), si ha un effetto secondario inseparabile dal precedente: una bobina (molte spire accoppiate) che ruota in un campo magnetico produce una forza elettromotrice (fem) indotta che, secondo la legge di Faraday-Lenz, si oppone al passaggio della corrente. Per questo motivo, nei motori si parla di forza controelettromotrice, che si indica con il simbolo $\varepsilon'$.
+Quando un motore ruota, oltre all'effetto principale (la forza di interazione elettromagnetica), si ha un effetto secondario inscindibile dal precedente: una bobina (molte spire accoppiate) che ruota in un campo magnetico produce una forza elettromotrice (fem) indotta che, secondo la legge di Faraday-Lenz, si oppone al passaggio della corrente. Per questa ragione, nei motori si parla di forza controelettromotrice, indicata con il simbolo $\varepsilon'$.
 
-Secondo lo schema del Circuito III, la tensione $V$ tra i terminali del motore soddisfa:
+Secondo lo schema del Circuito III, la tensione $V$ tra i morsetti del motore soddisfa:
 
 $$V = \varepsilon' + IR$$
 
-**Modalità operativa.**
+**Modalità di funzionamento.**
 
-- Si definisce preliminarmente l'altezza $h$ a cui il motore solleverà il carico, e si annota questo valore.
-- Si appendono diversi pesi al filo e, chiudendo il circuito, il motore ruota, avvolge il filo e solleva il peso di un'altezza $h$.
+- Si definisce in anticipo l'altezza $h$ a cui il motore solleverà il carico, e si annota questo valore.
+- Se si appendono pesi diversi al filo e, chiudendo il circuito, il motore gira, avvolge il filo e solleva il peso di un'altezza $h$.
 
 **Misure.**
 
-Combinando i pesi in modo appropriato si può ottenere una serie di masse crescenti $m$ (si può ignorare la massa della graffetta).
+Combinando i pesi nel modo appropriato, si può ottenere una serie di masse crescenti $m$ (si può ignorare la massa della clip).
 
-4. Compila una tabella con i valori della massa impiegati e, per ciascuno di essi, con le misure ottenute di:
-   - (a) il tempo impiegato a salire l'altezza $h$;
-   - (b) la tensione $V$ ai terminali del motore;
-   - (c) l'intensità $I$ che circola.
+4. Creare una tabella con i valori della massa utilizzati e, per ciascuno di essi, con le misure ottenute da:
+- (a) il tempo che impiega a salire l'altezza $h$;
+- (b) la tensione $V$ ai morsetti del motore;
+- (c) l'intensità $I$ che circola.
 
-   È conveniente misurare separatamente (ripetendo il sollevamento) il tempo, e la tensione e l'intensità. Si suggerisce di prendere 5 misure del tempo per ciascun peso. Per l'intensità e la tensione, 3 misure sono sufficienti.
+È opportuno misurare separatamente (ripetendo l'innalzamento) il tempo, la tensione e l'intensità. Si suggerisce di effettuare 5 misurazioni del tempo per ogni peso. Per l'intensità e la tensione, 3 misurazioni sono sufficienti.
 
 **Calcoli e grafici.**
 
-5. La tabella va completata calcolando, per ciascuna delle masse utilizzate, i corrispondenti valori di:
-   - la forza controelettromotrice $\varepsilon'$,
-   - la velocità $v$ con cui si solleva il peso (che si supporrà costante durante ogni salita),
-   - l'errore $\Delta v$ sulla velocità,
-   - la velocità angolare $\omega = 2v/d$ (dove $d = 6{,}0$ mm è il diametro della puleggia),
-   - l'errore $\Delta\omega$ sulla velocità angolare.
+5. La tabella deve essere completata calcolando, per ciascuna delle masse utilizzate, i corrispondenti valori di:
+- la forza controelettromotrice $\varepsilon'$,
+- la velocità $v$ con cui si solleva il peso (che si supporrà costante durante ogni sollevamento),
+- l'errore $\Delta v$ nella velocità,
+- la velocità angolare $\omega = 2v/d$ (dove $d = 6{,}0$ mm è il diametro della puleggia),
+- l'errore $\Delta\omega$ nella velocità angolare.
 
-6. Realizza la rappresentazione grafica $\varepsilon'$–$\omega$. A partire da essa, determina la costante di proporzionalità $k$ tale che $\varepsilon' = k\omega$, e calcola il suo errore.
+6. Tracciate la rappresentazione grafica $\varepsilon'$–$\omega$. A partire da essa, determinate la costante di proporzionalità $k$ tale che $\varepsilon' = k\omega$, e calcolate il suo errore.
 
-7. Calcola la potenza meccanica utile $P_{\text{mec}} = mgv$ e la potenza elettrica totale $P_{\text{elec}} = VI$ per ogni massa. Determina il rendimento energetico $\eta = P_{\text{mec}}/P_{\text{elec}}$ in funzione della massa e commenta i risultati.
+7. Calcoli la potenza meccanica utile $P_{\text{mec}} = mgv$ e la potenza elettrica totale $P_{\text{elec}} = VI$ per ogni massa. Determini l'efficienza energetica $\eta = P_{\text{mec}}/P_{\text{elec}}$ in funzione della massa e commenti i risultati.
 
 <!--fig:start-->
 ![[_attachments/Pexp-OEF-2006/Pexp-OEF-2006_p2_f1.png]]
@@ -232,102 +232,102 @@ Combinando i pesi in modo appropriato si può ottenere una serie di masse cresce
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Experimental test  Characteristics of a small engine.**
+**Experimental Test — Characteristics of a Small Motor.**
 
-**Objective and background.**
+**Objective and rationale.**
 
-It is a question of determining some characteristics of a small DC motor, of the type used in toy trade.
+The aim is to determine certain characteristics of a small direct-current motor of the type used in toys.
 
-A DC motor is basically a conductive wire coil rolled around an axis, which interacts with a magnetic field produced by a magnet or other auxiliary coil. A generator (e.g. battery) is used to transmit a continuous electric current through the coil. Its interaction with the magnetic field consists of a system of forces on the axis and, therefore, on what is mechanically attached to it (the motor's load), making it spin.
+A direct-current motor is, basically, a coil of conducting wire wound around a shaft, and it interacts with a magnetic field produced by a magnet or another auxiliary coil. Using a generator (e.g., a battery), a direct electric current is passed through the coil. Its interaction with the magnetic field results in a system of forces acting on the shaft and, therefore, on whatever is mechanically attached to it (the motor load), causing it to rotate.
 
-From an energy standpoint, the motor receives electrical energy by the current passed through the coil, and performs mechanical work by rotating its axis. However, some energy is dissipated by Joule effect on the thread with which the coil is constructed.
+From an energy standpoint, the motor receives electrical energy through the current passed through the coil and performs mechanical work via the rotation of its shaft. However, some energy is dissipated by Joule heating in the wire of which the coil is made.
 
-While the theoretical basis is simple, practical realization is subject to a large number of conditions, including the geometry of the set, to optimize its characteristics, especially its energy performance.
+While the theoretical foundation is simple, the practical implementation is subject to a large number of constraints, including the geometry of the assembly, in order to optimize its characteristics, especially its energy performance.
 
-**Materials provided.**
+**Materials supplied.**
 
-- It's a direct current engine.
-- Motor pulley (pressurised on the motor axle). Its diameter is $6{,}0 \pm 0{,}1$ mm.
-- Bring batteries for both batteries. Brake to hold the engine.
+- DC motor.
+- Pulley for the motor (it is pressed onto the motor shaft). Its diameter is $6{,}0 \pm 0{,}1$ mm.
+- Battery holder for the two batteries. Flange for securing the motor.
 - 3 resistors of 15 $\Omega$.
-- Four clamps for the multimeter probes.
-- Long wooden bar.
-- Metal squad to hold the bar.
-- Sergeant to hold the squad to the table.
-- A thread of 0.1 mm diameter.
-- Cut them (used as weights). The four arandelas have a mass of $11{,}6$ g, and the smaller one, of $5{,}9$ g.
-- It's a tape recorder.
-- It's a timekeeper.
-- Two millimeters.
-- The clip.
-- Two 1.5 V batteries.
-- Three metallic tweezers.
-- You scissors.
+- 4 clips for multimeter probes.
+- Long wooden strip.
+- Metal square for holding the strip in place.
+- Sergeant to secure the square to the table.
+- Thread with a diameter of 0.1 mm.
+- Washers (used as weights). The four washers have a mass of $11{,}6$ g, and the small one has a mass of $5{,}9$ g.
+- Measuring tape.
+- Stopwatch.
+- 2 multimeters.
+- Clip.
+- 2 batteries of 1.5 V.
+- 3 metal pliers.
+- Scissors.
 
 ---
 
-**Determination of the internal resistance, $R$, of the engine.**
+Determination of the internal resistance, $R$, of the motor.
 
-If the engine is not allowed to turn it behaves as a resistance, $R$, corresponding to the wire forming the coil. Since the value of $R$ is small, the direct measurement of this resistance with the polymer can give an appreciable error. Therefore, a procedure based on taking several measurements of intensity and voltage in a circuit including the engine is appropriate.
+If the motor is not allowed to rotate, it behaves like a resistor, $R$, corresponding to the wire that forms the winding. Since the value of $R$ is small, a direct measurement of this resistance with a multimeter may yield a noticeable error. Therefore, a procedure based on taking several measurements of current and voltage in a circuit that includes the motor is advisable.
 
-**Modo de operación (Circuito II).**
+**Operating mode (Circuit II).**
 
-The engine is powered by a battery, which is connected in series with a resistance driver $R_{\text{ext}}$. With different values of $R_{\text{ext}}$, different intensities are obtained in the engine; for this purpose, a different combination (in series or in parallel) of 3 resistors of 15 $\Omega$ is used in each case, for which their terminals are rolled. For each $R_{\text{ext}}$ value the engine intensity and voltage shall be measured by holding the engine shaft to prevent it from turning.
+The motor is powered by a battery, with the motor connected in series with a resistor of $R_{\text{ext}}$. With different values of $R_{\text{ext}}$, different currents are obtained in the motor; for this purpose, a different combination (series or parallel) of 3 resistors of 15 $\Omega$ is used in each case, and their terminals are wired for this purpose. For each value of $R_{\text{ext}}$, the current and voltage in the motor are measured while the motor shaft is held to prevent it from rotating.
 
-**Medidas.**
+**Measurements.**
 
-1. Make a table of values $R_{\text{ext}}$, $V$ and $I$ corresponding to the measurements made in the previous circuit. Since the locked motor behaves like a resistor, Ohm's law allows its value, $R$, to be calculated.
+1. Create a table of values $R_{\text{ext}}$, $V$, and $I$ corresponding to the measurements taken in the previous circuit. Since the locked motor behaves like a resistor, Ohm's law can be used to calculate its value, $R$.
 
-2. Haga la representación gráfica $V$–$I$.
+2. Produce the graphical representation $V$–$I$.
 
-3. From it, calculate the resistance $R$.
+3. From it, calculate the value of the resistance $R$.
 
 ---
 
-**Relation between the anti-electromagnetic force $\varepsilon'$ and the angular speed $\omega$ of the engine.**
+Relationship between the back electromotive force $\varepsilon'$ and the angular velocity $\omega$ of the motor.
 
-When a motor rotates, in addition to the main effect (the electromagnetic interaction force), there is an inseparable side effect from the previous one: a coil (many spirals coupled) rotating in a magnetic field produces an induced electromotive force (fem) that, according to Faraday-Lenz law, opposes the current passage. For this reason, the motors speak of counter-electromotive force, designated by the symbol $\varepsilon'$.
+When a motor rotates, in addition to the main effect (the electromagnetic interaction force), there is a secondary effect inseparable from the former: a coil (many coupled turns) rotating in a magnetic field generates an induced electromotive force (emf) which, according to Faraday-Lenz's law, opposes the flow of current. For this reason, in motors one speaks of back electromotive force, denoted by the symbol $\varepsilon'$.
 
-According to the Circuit III scheme, the voltage $V$ between the engine terminals is:
+According to the Circuit III diagram, the voltage $V$ between the motor terminals satisfies:
 
 $$V = \varepsilon' + IR$$
 
-**Modo de operación.**
+**Operating mode.**
 
-- The height $h$ to which the engine will lift the load is defined in advance and this value is noted.
-- Different weights are hung from the thread and, when the circuit is closed, the motor turns, rolls the thread and lifts the weight to a height $h$.
+- The height $h$ to which the motor will lift the load is defined in advance, and this value is recorded.
+- Different weights are hung from the string, and when the circuit is closed, the motor rotates, winds the string, and lifts the weight by a height of $h$.
 
-**Medidas.**
+**Measurements.**
 
-Combining weights appropriately can result in a series of increasing masses $m$ (clip mass can be ignored).
+By combining the weights in the appropriate way, a series of increasing masses $m$ can be obtained (the mass of the clip can be ignored).
 
-4. Make a table with the values of the mass used and, for each of them, the measurements obtained from:
-- (a) the time it takes to rise to the height $h$;
-- (b) the $V$ voltage at the engine terminals;
-- (c) the intensity $I$ circulating.
+4. Create a table with the mass values used and, for each of them, with the measurements obtained from:
+- (a) the time it takes for the height $h$ to rise;
+- (b) the voltage $V$ at the motor terminals;
+- (c) the intensity $I$ that flows.
 
-It is advisable to measure separately (repeating the elevation) the time, and the voltage and intensity. It is suggested to take 5 time measurements for each weigh. For intensity and tension, three measures are enough.
+It is advisable to measure time, tension, and intensity separately (repeating the elevation). It is suggested to take 5 measurements of time for each weight. For intensity and tension, 3 measurements are sufficient.
 
-**Calculations and charts.**
+**Calculations and graphs.**
 
-5. The table shall be completed by calculating, for each of the masses used, the corresponding values of:
-- the counter-electromagnetic force $\varepsilon'$,
-- the speed $v$ at which the weight is lifted (which shall be assumed to be constant during each lift),
-- the $\Delta v$ error in speed,
-- angular velocity $\omega = 2v/d$ (where $d = 6{,}0$ mm is the diameter of the pole),
-- the $\Delta\omega$ error at the angular velocity.
+5. The table must be completed by calculating, for each of the masses used, the corresponding values of:
+- the back electromotive force $\varepsilon'$,
+- the velocity $v$ at which the weight is lifted (which will be assumed to be constant during each lift),
+- the error $\Delta v$ in speed,
+- the angular velocity $\omega = 2v/d$ (where $d = 6{,}0$ mm is the diameter of the pulley),
+- the error $\Delta\omega$ in angular velocity.
 
-6. Haga la representación gráfica $\varepsilon'$–$\omega$. From this, determine the proportionality constant $k$ such as $\varepsilon' = k\omega$ and calculate its error.
+6. Draw the graphical representation $\varepsilon'$–$\omega$. From it, determine the proportionality constant $k$ such that $\varepsilon' = k\omega$, and calculate its error.
 
-7. Calculate the useful mechanical power $P_{\text{mec}} = mgv$ and the total electrical power $P_{\text{elec}} = VI$ for each mass. Determine the energy efficiency $\eta = P_{\text{mec}}/P_{\text{elec}}$ by mass and comment on the results.
+7. Calculate the useful mechanical power $P_{\text{mec}} = mgv$ and the total electrical power $P_{\text{elec}} = VI$ for each mass. Determine the energy efficiency $\eta = P_{\text{mec}}/P_{\text{elec}}$ as a function of mass and comment on the results.
 
 <!--fig:start-->
 ![[_attachments/Pexp-OEF-2006/Pexp-OEF-2006_p2_f1.png]]
-*Circuito II: voltmeter, ammeter, Rext, motor*
+*Circuit II: voltmeter, ammeter, Rext, motor*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/Pexp-OEF-2006/Pexp-OEF-2006_p4_f2.png]]
-*Circuito III: generator, motor, R, ε'*
+*Circuit III: generator, motor, R, ε'*
 <!--fig:end-->
 
 **Topic:** [[Circuits]], [[Electromagnetic Induction]], [[Conservation of Energy]]

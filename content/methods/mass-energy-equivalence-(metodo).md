@@ -5,8 +5,6 @@ concept_id: method_mass-energy_equivalence
 tags:
   - graph/method
 ---
-<img class="concept-icon" src="../static/concept-icons/mass-energy-equivalence-metodo.svg" alt="" loading="lazy">
-
 
 
 *Method* — **118** problemi/quesiti.

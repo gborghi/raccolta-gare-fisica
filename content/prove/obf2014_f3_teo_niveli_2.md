@@ -12,6 +12,9 @@ pdf: >-
 cluster: Onde e Oscillazioni
 n_problemi: '8'
 tags:
+  - topic/newtonian-mechanics
+  - topic/oscillations-e-waves
+  - topic/gravitation
   - kg/prova
   - anno/2014
   - paese/Brasile

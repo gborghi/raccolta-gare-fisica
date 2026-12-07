@@ -10,6 +10,9 @@ pdf: gare di altri paesi/Spagna/Jaen/2021 Problema 2 perseverance resuelto.pdf
 cluster: Onde e Oscillazioni
 n_problemi: '1'
 tags:
+  - topic/gravitation
+  - topic/newtonian-mechanics
+  - topic/astrophysics
   - kg/prova
   - anno/2021
   - paese/Spagna

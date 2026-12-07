@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Brasile 2006 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/cart,object/spring,object/inclined-plane"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Brasile 2006 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/cart,object/spring,object/inclined-plane,topic/elasticity-e-materials,topic/newtonian-mechanics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -44,21 +44,21 @@ e) Determine o coeficiente linear com o respectivo erro experimental. O que sign
 
 <div class="qlang-split" data-lang="it"></div>
 
-L'esperimento n. 1: Determinazione della costante elastica della molla. (punto 40)
+**Esperimento n. 1: Determinazione della costante elastica della molla. (40 punti)**
 
-In questo esperimento si intende verificare una legge fisica utilizzando un carrello di massa $m_c$ bloccato da una mola di costante elastica $k$ su un rampa di legno a variabile inclinazione. Usando la legge di Hooke e diversi angoli di inclinazione della rampa, fai un grafico dell'inclinazione e dell'allungamento della molla. Tutti i valori misurati e/o i risultati delle misure devono essere inseriti con i rispettivi errori di misura.
+In questo esperimento si intende verificare una legge fisica utilizzando un carrello di massa $m_c$ vincolato da una molla di costante elastica $k$ su una rampa di legno a inclinazione variabile. Utilizzando la legge di Hooke e diversi angoli di inclinazione della rampa, traccia un grafico dell'inclinazione e dell'allungamento della molla. Tutti i valori misurati e/o i risultati delle misurazioni devono essere riportati insieme ai rispettivi errori di misura.
 
-**Dati:** $g = 9{,}79 \text{ m/s}^2$, massa del carrello $m_c$ stampato su ciascun carrello (considerate questi valori esatti).
+**Dadi:** $g = 9{,}79 \text{ m/s}^2$, massa del carrello $m_c$ stampata su ogni carrello (si considerino questi valori esatti).
 
-a) Ottenere un'equazione delle forze in equilibrio, un'allungamento di riposo della molla e un'altezza $h$ del tocco per la rallentamento del rampa. (05)
+a) Ottenga l'equazione delle forze nella condizione di equilibrio, l'allungamento a riposo della molla e l'altezza $h$ del ceppo per l'innalzamento della rampa. (05)
 
-b) Una tabella di dati contenente spostamento della mola, cateto adiacente, angolo e seno dell'angolo. (10)
+b) Una tabella di dati contenente lo spostamento della molla, il cateto adiacente, l'angolo e il seno dell'angolo. (10)
 
-c) Fare un grafico e verificare se l'equazione ottenuta in (a) è vera. (10)
+c) Traccia un grafico e verifica se l'equazione ottenuta nel punto (a) è vera. (10)
 
-d) Scrivere il coefficiente angolare con il relativo valore di errore. Ottieni il valore della costante elastica della molla. (10)
+d) Scriva il coefficiente angolare con il corrispondente valore dell'errore. Ottenga il valore della costante elastica della molla. (10)
 
-e) Determina il coefficiente lineare con il relativo errore sperimentale. Il che significa un coefficiente lineare diverso da zero. (05)
+e) Determina il coefficiente lineare con il relativo errore sperimentale. Cosa significa un coefficiente lineare diverso da zero? (05)
 
 **Topic:** [[Elasticity & Materials]], [[Newtonian Mechanics]], [[Oscillations & Waves]]
 **Metodi:** [[Hooke's Law (metodo)|Hooke's Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Graph Linearization (metodo)|Graph Linearization]], [[Error Propagation (metodo)|Error Propagation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -68,21 +68,21 @@ e) Determina il coefficiente lineare con il relativo errore sperimentale. Il che
 
 <div class="qlang-split" data-lang="en"></div>
 
-The test is not a test. 1: Determination of the elastic constant of the spring. The amount of the loan shall be calculated on the basis of the following:
+**Experiment No. 1: Determination of the Spring Constant. (40 points)**
 
-In this experiment, a physical law is to be verified using a mass cart $m_c$ attached to a constant elastic spring $k$ on a variable-slope wooden ramp. Using Hooke's law and different ramp slope angles, make a graph of the spring's slope and elongation. All measured values and/or results of measurements shall be entered with their measurement errors.
+In this experiment, the aim is to verify a physical law using a cart of mass $m_c$ attached by a spring with spring constant $k$ on a wooden ramp with variable inclination. Using Hooke's law and different ramp inclination angles, plot a graph of the inclination and the spring elongation. All measured values and/or measurement results must be presented together with their respective measurement errors.
 
-**Data:** $g = 9{,}79 \text{ m/s}^2$, mass of cart $m_c$ printed on each cart (consider these exact values).
+**Data:** $g = 9{,}79 \text{ m/s}^2$, mass of the cart $m_c$ printed on each cart (consider these values exact).
 
-(a) Obtain a balance force equation, spring rest elongation, and ramp lifting touch height $h$. (05)
+a) Obtain the force equation under equilibrium conditions, the spring's resting elongation, and the height $h$ of the stub for ramp lifting. (05)
 
-(b) A data table containing the displacement of the spring, adjacent catheter, angle and sine of the angle. (10)
+b) A data table containing spring displacement, adjacent side, angle, and sine of the angle. (10)
 
-(c) Draw a graph and check whether the equation obtained in item (a) is true. (10)
+c) Draw a graph and check whether the equation obtained in item (a) is true. (10)
 
-(d) Write the angular coefficient with the respective error value. Get the value of the elastic constant of the spring. (10)
+d) Write the slope with its corresponding error value. Obtain the value of the spring's elastic constant. (10)
 
-(e) Determine the linear coefficient with the respective experimental error. Which means a linear coefficient other than zero. (05)
+e) Determine the linear coefficient along with its corresponding experimental error. What does a linear coefficient different from zero mean? (05)
 
 **Topic:** [[Elasticity & Materials]], [[Newtonian Mechanics]], [[Oscillations & Waves]]
 **Metodi:** [[Hooke's Law (metodo)|Hooke's Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Graph Linearization (metodo)|Graph Linearization]], [[Error Propagation (metodo)|Error Propagation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]

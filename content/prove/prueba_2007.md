@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 2007 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/lens,object/sphere"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 2007 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/lens,object/sphere,topic/geometric-optics,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -128,105 +128,39 @@ a $-20\ ^\circ\text{C}$?
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 1: trasmissione a fibra ottica
+Problema 1: Trasmissione tramite fibre ottiche
 
-I moderni sistemi di comunicazione fanno uso di alcuni dei loro
-tracciati, di fibre ottiche. Queste sono fibre molto sottili che sono costituite da
-un núcleo de vidrio, de unos $50\ \mu\text{m}$ de diámetro, envuelto por un
-rivestimento in vetro di indice di refraczione inferiore a quello del nucleo, e un
-diametro esterno di $120\ \mu\text{m}$. Il principio fisico che sta alla base della
-La diffusione della luce all'interno di una fibra ottica è nel fatto che le
-raggi luminosi che incidono sull'interfaccia tra il nucleo e il rivestimento
-Vittura con un angolo (rispetto alla normalità dell'interfaccia) superiore a un valore
-crítico $\theta_c$, son totalmente reflejados (ver figura 1). Così, un fulmine che soddisfa
-la condizione si diffonde all'interno della fibra ottica, dopo successive
-riflessioni interne totali. Questa riflessione totale fa perdere
-le energie del raggio lungo la fibra, sono praticamente scarsa.
-Il valore dell'angolo critico $\theta_c$ dipende dall'indice di refraczione del materiale
-che compone il nucleo, $n_1$, e l'indice di refraczione del rivestimento
-di vetro, $n_2$, mediante la formula:
+I moderni sistemi di comunicazione utilizzano, in alcune delle loro sezioni, le fibre ottiche. Queste sono fibre molto sottili costituite da un nucleo di vetro, di diametro pari a circa $50\ \mu\text{m}$, avvolto da un rivestimento vetroso a indice di rifrazione inferiore a quello del nucleo e con diametro esterno pari a $120\ \mu\text{m}$. Il principio fisico alla base della propagazione della luce all'interno di una fibra ottica risiede nel fatto che i raggi luminosi che incidono sull'interfaccia tra il nucleo e il rivestimento vetroso con un angolo (rispetto alla normale all'interfaccia) maggiore di un valore critico $\theta_c$ vengono riflessi totalmente (vedi figura 1). Così, un raggio che soddisfi questa condizione si propagherà all'interno della fibra ottica, dopo successive riflessioni interne totali. Questa riflessione totale fa sì che le perdite energetiche del raggio lungo la fibra siano praticamente trascurabili. Il valore dell'angolo critico $\theta_c$ dipende dall'indice di rifrazione del materiale che costituisce il nucleo, $n_1$, e dall'indice di rifrazione del rivestimento vetroso, $n_2$, secondo la formula:
 
 $$\operatorname{sen}\theta_c = \frac{n_2}{n_1}$$
 
-Figura 1
-Fabbricazione di fibre ottiche
+Figura 1 Sezione trasversale di una fibra ottica
 
-Per focalizzare la luce proveniente da un laser all'interno della fibra ottica si
-utilizza un obiettivo a sfera, situato su una delle estremità della fibra ottica,
-tra questo e il laser (Figura 2).
+Per focalizzare la luce proveniente da un laser all'interno della fibra ottica, si utilizza una lente sferica, posta a uno degli estremi della fibra ottica, tra questa e il fascio laser (figura 2).
 
-Figura 2
-Connessione lente a sfera-figura ottica (Figura non su scala)
+Figura 2 Insieme lente sferica-fibra ottica (Figura non in scala)
 
-La lente a sfera è una sfera di rubino o zaffiro di radio $R$ e indice di refraczione
-$n$.
+La lente bola è una sfera di rubino o di zaffiro con raggio $R$ e indice di rifrazione $n$.
 
-a) Per un raggio luminoso che si diffonde parallelo all'asse $X$ (vedere figura 3)
-che incide sulla lente a sfera da sinistra ad un'altezza $d$,
-misura dall'asse $X$,
-Calcolare la distanza dal punto di intersezione del raggio sull'asse $X$
-(indicato con la lettera P in figura 3), misurato dal centro O di
-la sfera.
-Supponiamo che il raggio incidente si diffonda vicino all'asse $X$, cioè
-$d \ll R$. Si noti che se un angolo ($\varphi$, misurato in radiani) è
-piccolo, il seno di quell'angolo ($\operatorname{sen}\varphi$) può avvicinarsi al valore
-di angolo ($\operatorname{sen}\varphi \approx \varphi$).
+a) Per un raggio luminoso che si propaga parallelamente all'asse $X$ (vedi figura 3)
+e che incide sulla lente sferica da sinistra a un'altezza $d$, misurata dall'asse $X$; calcoli la distanza del punto di intersezione del raggio sull'asse $X$ (indicato con la lettera P nella figura 3), misurata dal centro O della sfera. Si supponga che il raggio incidente si propaghi in prossimità dell'asse $X$, cioè $d \ll R$. Si tenga presente che, se un angolo ($\varphi$, misurato in radianti) è piccolo, il seno di tale angolo ($\operatorname{sen}\varphi$) può essere approssimato dal valore dell'angolo ($\operatorname{sen}\varphi \approx \varphi$).
 
-Figura 3 (Figura non a scala)
-Fibra ottica
-Fai un laser
-Lenti a palla
-P
-d
-X
-n
-O
-R
+Figura 3 (Figura non in scala) Fibra ottica Fascio laser Lente sferica P d X n O R
 
-Formula utile: TEOREMA DEL SENO: In un triangolo arbitrario la relazione
-tra il seno dell'angolo compreso tra due dei loro lati e la lunghezza del
-lato opposto, ha lo stesso valore qualunque sia la coppia angolare
-Opposto.
+Formula utile: TEOREMA DEI SENI: In un triangolo qualsiasi, il rapporto tra il seno dell'angolo compreso tra due dei suoi lati e la lunghezza del lato opposto ha lo stesso valore, qualunque sia la coppia angolo–lato opposto.
 
-b) È necessario che il raggio di luce incida sull'interfaccia nucleo-rivestimento con un angolo superiore al valore critico. C'è un
-Valore massimo dell'angolo di incidenza del fascio dall'aria (vedere
-1) per il quale, al di là di tale valore, non è possibile
-diffusione del raggio all'interno della fibra ottica. Il seno di quell'angolo
-massimo, $\theta_A$, riceve il nome di apertura numerica, $A_N$:
+b) È necessario che il raggio di luce incida sull'interfaccia nucleo-rivestimento con un angolo maggiore del valore critico. Esiste un
+Valore massimo dell'angolo di incidenza del fascio proveniente dall'aria (vedi figura 1), oltre il quale non è possibile la propagazione del raggio all'interno della fibra ottica. Il seno di tale angolo massimo, $\theta_A$, prende il nome di apertura numerica, $A_N$:
 
 $$A_N = \operatorname{sen}\theta_A$$
 
-Calcola l'apertura numerica per una fibra ottica il cui nucleo è
-costruito con un materiale di indice di rifrazione $n_1 = 1{,}500$
-mentre l'indice di refraczione del rivestimento è
-$n_2 = 1{,}470$.
+Calcolare l'apertura numerica per una fibra ottica il cui nucleo è realizzato con un materiale a indice di rifrazione $n_1 = 1{,}500$, mentre l'indice di rifrazione del rivestimento vitreo è $n_2 = 1{,}470$.
 
-c) Il valore massimo della distanza $d$, $d_\text{max}$, che deve essere indicato dalle
-raggi provenienti dal laser sulla lente palla, in modo che i raggi
-Le fibre ottiche delle lenti possono diffondersi nella fibra ottica delle
-Le caratteristiche indicate nel punto precedente sono indicate dalla
-espressione
-$$d_\text{max} = k R,$$
-dove $k$ è una costante che dipende solo dagli indici di
-la refraczione della palla e della fibra ottica.
-Trova l'espressione $k$ in termini di indici di refraczione
-della palla, del nucleo e del rivestimento.
-Considera che tra la lente a sfera e la fibra ottica c'è aria; che il
-l'indice di refraczione della lente è $n = 1{,}517$ e il suo diametro è $R =
-0{,}30\ \text{mm}$. Supponiamo di nuovo che i raggi si diffondano vicino al
-eje, de tal forma que se puede hacer la aproximación ($\operatorname{sen}\varphi \approx \varphi$).
+c) Il valore massimo della distanza $d$, $d_\text{max}$, alla quale devono incidere i
+I raggi provenienti dal laser sulla lente sferica, affinché i raggi emergenti dalla lente possano propagarsi nella fibra ottica dalle caratteristiche indicate nel punto precedente, è dato dall'espressione $$d_\text{max} = k R,$$, dove $k$ è una costante che dipende soltanto dagli indici di rifrazione della sfera e della fibra ottica. Trovi l'espressione di $k$ in termini degli indici di rifrazione della sfera, del nucleo e del rivestimento. Si consideri che tra la lente sferica e la fibra ottica c'è aria; che l'indice di rifrazione della lente è $n = 1{,}517$ e che il suo diametro è $R = 0{,}30\ \text{mm}$. Si supponga nuovamente che i raggi si propaghino vicino all'asse, in modo tale da poter effettuare l'approssimazione ($\operatorname{sen}\varphi \approx \varphi$).
 
-d) In molte situazioni pratiche i sistemi di telecomunicazione per
-Le fibre ottiche devono operare in condizioni ambientali estreme.
-Supponiamo che la larghezza del fascio del raggio laser sia regolata
-il valore dell'apertura numerica del sistema di lente a sfera ottica quando esso opera a $30\ ^\circ\text{C}$.
-Supponiamo che il laser e la fibra ottica non subiscano alterazioni con il
-cambiamento di temperatura, ma lo fa la lente-bola. Il coefficiente di
-dilatazione termico del materiale con cui è fabbricata la lente palla
-è $\lambda = 8{,}4\times10^{-5}\ (^\circ\text{C})^{-1}$ e il suo raggio a $30\ ^\circ\text{C}$ è $R = 0{,}30\ \text{mm}$.
-Che frazione del fascio viene persa, dal punto di vista della
-diffusione all'interno della fibra, quando il sistema viene operato
-a $-20\ ^\circ\text{C}$?
+d) In molte situazioni pratiche, i sistemi di telecomunicazione per
+Le fibre ottiche devono funzionare in condizioni ambientali estreme. Si supponga che la larghezza del fascio del raggio laser sia regolata esattamente al valore dell'apertura numerica del sistema lente sferica-fibra ottica, quando questo funziona a $30\ ^\circ\text{C}$. Si supponga che il fascio laser e la fibra ottica non subiscano alterazioni con la variazione di temperatura, ma che la lente sferica sì. Il coefficiente di dilatazione termica del materiale con cui è realizzata la lente sferica è $\lambda = 8{,}4\times10^{-5}\ (^\circ\text{C})^{-1}$ e il suo raggio a $30\ ^\circ\text{C}$ è $R = 0{,}30\ \text{mm}$. Quale frazione del fascio si perde, dal punto di vista della propagazione all'interno della fibra, quando il sistema viene fatto funzionare a $-20\ ^\circ\text{C}$?
 
 **Topic:** [[Geometric Optics]], [[Thermodynamics]]
 **Metodi:** [[Ray Tracing (metodo)|Ray Tracing]], [[Snell's Law (metodo)|Snell's Law]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -236,61 +170,49 @@ a $-20\ ^\circ\text{C}$?
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 1: Optical fiber transmission
+Problem 1: Optical Fiber Transmission
 
-Modern communication systems make use, in some of their sections, of optical fibers. These are very thin fibers consisting of a glass core, about $50\ \mu\text{m}$ in diameter, surrounded by a glass cladding with a refractive index lower than that of the core, and an outer diameter of $120\ \mu\text{m}$. The physical principle underlying the propagation of light inside an optical fiber lies in the fact that light rays incident on the interface between the core and the glass cladding at an angle (with respect to the normal to the interface) greater than a critical value $\theta_c$ are totally reflected (see figure 1). Thus, a ray satisfying this condition will propagate inside the optical fiber through successive total internal reflections. This total reflection makes the energy losses of the ray along the fiber practically negligible.
-The value of the critical angle $\theta_c$ depends on the refractive index of the material making up the core, $n_1$, and on the refractive index of the glass cladding, $n_2$, through the formula:
+Modern communication systems use optical fibers in some part of their transmission path. These are very thin fibers consisting of a glass core with a diameter of about $50\ \mu\text{m}$, surrounded by a glass cladding with a refractive index lower than that of the core and an outer diameter of $120\ \mu\text{m}$. The physical principle underlying the propagation of light within an optical fiber lies in the fact that light rays incident on the interface between the core and the glass cladding at an angle (relative to the normal to the interface) greater than a critical value $\theta_c$ are totally reflected (see Figure 1). Thus, a ray that satisfies this condition will propagate within the optical fiber after successive total internal reflections. This total reflection means that the energy losses of the ray along the fiber are practically negligible. The value of the critical angle $\theta_c$ depends on the refractive index of the material composing the core, $n_1$, and on the refractive index of the glass cladding, $n_2$, according to the formula:
 
 $$\operatorname{sen}\theta_c = \frac{n_2}{n_1}$$
 
-Figure 1
-Cross section of an optical fiber
+Figure 1 Cross-section of an optical fiber
 
-To focus the light coming from a laser into the optical fiber, a ball lens is used, located at one of the ends of the optical fiber, between it and the laser beam (figure 2).
+To focus the light coming from a laser into the optical fiber, a ball lens is used; it is positioned at one end of the optical fiber, between the fiber and the laser beam (Figure 2).
 
-Figure 2
-Ball lens-optical fiber assembly (Figure not to scale)
+Figure 2 Ball-optical fiber lens assembly (Figure not to scale)
 
-The ball lens is a ruby or sapphire sphere with radius $R$ and refractive index
-$n$.
+The lenticular ball is a ruby or sapphire sphere with radius $R$ and refractive index $n$.
 
-a) For a light ray that propagates parallel to the axis $X$ (see figure 3)
-and that strikes the ball lens from the left at a height $d$, measured from the axis $X$, calculate the distance of the intersection point of the ray on the axis $X$ (indicated with the letter P in figure 3), measured from the center O of the sphere.
-Assume that the incident ray propagates close to the axis $X$, that is
-$d \ll R$. Keep in mind that if an angle ($\varphi$, measured in radians) is small, the sine of that angle ($\operatorname{sen}\varphi$) can be approximated by the value of the angle ($\operatorname{sen}\varphi \approx \varphi$).
+a) For a light ray propagating parallel to the $X$ axis (see Figure 3)
+And which strikes the spherical lens from the left at a height $d$, measured from the axis $X$; calculate the distance from the center O of the sphere to the point where the ray intersects the axis $X$ (indicated by the letter P in Figure 3). Assume that the incident ray propagates near the axis $X$, that is, $d \ll R$. Keep in mind that if an angle ($\varphi$, measured in radians) is small, the sine of that angle ($\operatorname{sen}\varphi$) can be approximated by the value of the angle ($\operatorname{sen}\varphi \approx \varphi$).
 
-Figure 3 (Figure not to scale)
-Optical fiber
-Laser beam
-Ball lens
-P d
-X n
-O
-R
+Figure 3 (Figure not to scale) Optical fiber Laser beam Ball lens P d X n O R
 
-Useful formula: LAW OF SINES: In an arbitrary triangle the ratio between the sine of the angle between two of its sides and the length of the opposite side has the same value whatever the angle–opposite side pair.
+Useful formula: SINE THEOREM: In any triangle, the ratio of the sine of the angle included between two of its sides to the length of the opposite side has the same value regardless of which pair of angle and opposite side is considered.
 
-b) It is necessary that the light ray strikes the core-cladding interface with an angle greater than the critical value. There exists a maximum value of the incidence angle of the beam from the air (see figure 1), beyond which the propagation of the ray inside the optical fiber is not possible. The sine of that maximum angle, $\theta_A$, is called the numerical aperture, $A_N$:
+b) It is necessary for the light ray to strike the core-cladding interface at an angle greater than the critical value. There is a
+The maximum value of the beam's angle of incidence from air (see Figure 1), beyond which the propagation of the ray within the optical fiber is not possible. The sine of that maximum angle, $\theta_A$, is called the numerical aperture, $A_N$:
 
 $$A_N = \operatorname{sen}\theta_A$$
 
-Calculate the numerical aperture for an optical fiber whose core is made of a material with refractive index $n_1 = 1{,}500$ while the refractive index of the glass cladding is
-$n_2 = 1{,}470$.
+Calculate the numerical aperture for an optical fiber whose core is made of a material with a refractive index of $n_1 = 1{,}500$, while the refractive index of the glass cladding is $n_2 = 1{,}470$.
 
-c) The maximum value of the distance $d$, $d_\text{max}$, at which the rays coming from the laser must strike the ball lens, so that the rays emerging from the lens can propagate in the optical fiber with the characteristics indicated in the previous point, is given by the expression
-$$d_\text{max} = k R,$$ where $k$ is a constant that depends only on the refractive indices of the ball and of the optical fiber.
-Find the expression for $k$ in terms of the refractive indices of the ball, the core and the cladding.
-Consider that between the ball lens and the optical fiber there is air; that the refractive index of the lens is $n = 1{,}517$ and that its diameter is $R =
-0{,}30\ \text{mm}$. Again assume that the rays propagate close to the axis, in such a way that the approximation ($\operatorname{sen}\varphi \approx \varphi$) can be made.
+c) The maximum value of the distance $d$, $d_\text{max}$, at which the must impinge
+The quantity governing the rays coming from the laser onto the ball lens, so that the rays emerging from the lens can propagate in the optical fiber with the characteristics indicated in the previous point, is given by the expression $$d_\text{max} = k R,$$, where $k$ is a constant that depends only on the refractive indices of the ball and of the optical fiber. Find the expression for $k$ in terms of the refractive indices of the ball, the core, and the cladding. Assume that there is air between the ball lens and the optical fiber; that the refractive index of the lens is $n = 1{,}517$ and that its diameter is $R = 0{,}30\ \text{mm}$. Again, assume that the rays propagate near the axis, such that the approximation ($\operatorname{sen}\varphi \approx \varphi$) can be made.
 
-d) In many practical situations, fiber-optic telecommunication systems must operate under extreme environmental conditions.
-Assume that the beam width of the laser beam is adjusted precisely to the value of the numerical aperture of the ball-lens–optical-fiber system when it operates at $30\ ^\circ\text{C}$.
-Assume that the laser beam and the optical fiber do not undergo alterations with temperature change, but the ball lens does. The coefficient of thermal expansion of the material from which the ball lens is made is $\lambda = 8{,}4\times10^{-5}\ (^\circ\text{C})^{-1}$ and its radius at $30\ ^\circ\text{C}$ is $R = 0{,}30\ \text{mm}$.
-What fraction of the beam is lost, from the point of view of propagation inside the fiber, when the system is made to operate at $-20\ ^\circ\text{C}$?
+d) In many practical situations, telecommunication systems by
+Optical fibers must operate under extreme environmental conditions. Suppose the width of the laser beam is set precisely to the value of the numerical aperture of the ball-lens-optical-fiber system when the system operates at $30\ ^\circ\text{C}$. Suppose the laser beam and the optical fiber do not change with temperature variation, but the ball lens does. The coefficient of thermal expansion of the material from which the ball lens is made is $\lambda = 8{,}4\times10^{-5}\ (^\circ\text{C})^{-1}$, and its radius at $30\ ^\circ\text{C}$ is $R = 0{,}30\ \text{mm}$. What fraction of the beam is lost, from the standpoint of propagation within the fiber, when the system is made to operate at $-20\ ^\circ\text{C}$?
+
+**Topic:** [[Geometric Optics]], [[Thermodynamics]]
+**Metodi:** [[Ray Tracing (metodo)|Ray Tracing]], [[Snell's Law (metodo)|Snell's Law]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Lens (object)|Lens]], [[Sphere (object)|Sphere]]
+**Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1uha2jP7_H8asxTy3Gngq_a6BCzLHDQum/view)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 2007 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/galvanometer,object/resistor,object/battery,object/switch"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 2007 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/galvanometer,object/resistor,object/battery,object/switch,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -373,73 +295,37 @@ podemos considerar que las mediciones de $R_X$ son indistinguibles.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 2: Un ottometro casato
+Problema 2: Un ohmmetro fatto in casa
 
-Con gli elementi disponibili nel suo laboratorio, elencati di seguito, Edelmiro
-ha armarto il circuito che mostra la figura. Questo circuito, che noi chiamiamo
-Il metrico casato è utile per misurare le resistenze ceramiche. Per questo è
-è necessario collegare la resistenza il cui valore ($R_x$) si desidera determinare tra:
-i punti C e D del circuito. La chiave L è necessaria per ottenere l'inserimento di
-zero per il metro. In caso di misurazione la chiave L deve rimanere
-- Si', è aperta.
+Con gli elementi disponibili nel suo laboratorio, elencati qui sotto, Edelmiro ha assemblato il circuito mostrato nella figura. Questo circuito, che chiamiamo ohmmetro casalingo, è utile per misurare le resistenze ceramiche. A tal fine, è necessario collegare tra i punti C e D del circuito la resistenza il cui valore ($R_x$) si vuole determinare. L'interruttore L è necessario per effettuare lo zero dell'ohmmetro. In condizioni di misura, l'interruttore L deve rimanere aperto.
 
 Elementi utilizzati:
 
-- Un microampielitro A di resistenza interna $r = 2{,}5\ \text{k}\Omega$. La scala
-è diviso in 100 parti uguali e il valore massimo corrisponde a $i_m
-= 50\ \mu\text{A}$; quindi, se il corrente che circola attraverso il microampielitore
-è $i_a$ e la lettura di esso corrisponde alla divisione $n$, se si ottengono che
-$i_a = i_m (n/100)$.
-- Una pila di forza elettromotrice $E = 1{,}5\ \text{V}$. La resistenza interna di
-la pila è dispregiata.
-- resistenza di $R = 20\ \text{k}\Omega$.
-- resistenza $R_V$ che può variare tra $0$ e $15\ \text{k}\Omega$.
+- Un microamperometro A con resistenza interna $r = 2{,}5\ \text{k}\Omega$. La scala
+È divisa in 100 parti uguali e il valore massimo corrisponde a $i_m = 50\ \mu\text{A}$; quindi, se la corrente che circola nel microamperometro è $i_a$ e la lettura dello stesso corrisponde alla divisione $n$, vale $i_a = i_m (n/100)$. - Una pila con forza elettromotrice $E = 1{,}5\ \text{V}$. La resistenza interna della pila è trascurabile. - Una resistenza di valore $R = 20\ \text{k}\Omega$. - Una resistenza $R_V$ che può essere variata tra $0$ e $15\ \text{k}\Omega$.
 
 La resistenza da misurare è indicata con $R_X$.
 
 Domande:
 
-a) Indicare l'espressione della resistenza equivalente del circuito del
-Ohmetro, con la chiave L aperta.
+a) Dia l'espressione della resistenza equivalente del circuito del
+óhmetro, con la chiave L aperta.
 
-D
-L
-RX
-RV
-A
-R
-E
-C
+D L RX RV A R E C
 
-b) Determina il valore di $R_V$ per il quale il microampielitore
-Indicare $i_m = 50\ \mu\text{A}$, quando la chiave L viene chiusa a breve termine
-punti C e D. Questa operazione è chiamata messa a zero del
-- Un metro.
-c) Naturalmente, la pila riduce la sua forza elettromotrice con l'uso.
-Determina il valore minimo di $E$ per il quale si può inserire in
-0 il óhmetro, variando il valore di $R_V$ (come è stato fatto al punto
+b) Determina il valore di $R_V$ per cui il microamperometro
+Indica $i_m = 50\ \mu\text{A}$ quando l'interruttore L si chiude, cortocircuitando i punti C e D. Questa operazione è denominata azzeramento dell'ohmmetro.
+c) Naturalmente, la pila diminuisce la propria forza elettromotrice con l'uso.
+Determinare il valore minimo di $E$ per il quale si può portare a zero l'ohmmetro, variando il valore di $R_V$ (come è stato fatto nel punto
 b).
-d) Il rapporto tra il valore di $R_X$ e la lettura $n$ del micro-ampielitro,
-quando $R_X$ è intercambiabile tra C e D con la chiave L (logicamente)
-aperta, è data da
+d) La relazione tra il valore di $R_X$ e la lettura $n$ del microamperometro,
+Quando $R_X$ viene inserito tra C e D con la chiave L (logicamente) aperta, è dato da
 
 $$R_X = \left(\frac{100}{n} - 1\right) R_0$$
 
-Trova l'espressione di $R_0$ in termini di $R$, $r$, $E$ e $i_m$.
-Per $E = 1{,}5\ \text{V}$ è $R_0 = 21{,}86\ \text{k}\Omega$. In particolare, qual è il valore di
-$R_X$ per $n = 60$?.
-e) Indicare un'espressione per l'errore di valutazione ($|\Delta R_X|$) di un
-misurazione di $R_X$, corrispondente a media divisione della scala
-($|\Delta n| = \tfrac{1}{2}$), per qualsiasi $n$. Calcola il valore di questo errore per $n
-= 60$.
-f) Supponiamo che la pila abbia abbassato il valore di $E$ da $1{,}5\ \text{V}$ a $1{,}3\ \text{V}$.
-Calcolare il valore di $R_X$ corrispondente a $n = 60$ (Per $E = 1{,}3\ \text{V}$ è
-$R_0 = 22{,}13\ \text{k}\Omega$).
-Compare il valore ottenuto in questa misurazione con il valore precedente (
-$n = 60$ per $E = 1{,}5\ \text{V}$).
-Spiegare se la misurazione è affidabile in base al risultato
-di cui al punto (e). In altre parole, se per lo stesso valore di $n$, con $E$ diverso,
-Si può considerare che le misurazioni di $R_X$ sono indistingubili.
+Trovi l'espressione di $R_0$ in termini di $R$, $r$, $E$ e $i_m$. Per $E = 1{,}5\ \text{V}$ vale $R_0 = 21{,}86\ \text{k}\Omega$. In particolare, qual è il valore di $R_X$ per $n = 60$?
+e) Dia un'espressione per l'errore di valutazione ($|\Delta R_X|$) di una
+Misurazione di $R_X$, corrispondente a metà divisione della scala ($|\Delta n| = \tfrac{1}{2}$), per qualsiasi $n$. Calcoli il valore di questo errore per $n = 60$. f) Si supponga che la pila abbia ridotto il valore di $E$ da $1{,}5\ \text{V}$ a $1{,}3\ \text{V}$. Calcoli il valore di $R_X$ corrispondente a $n = 60$ (per $E = 1{,}3\ \text{V}$ è $R_0 = 22{,}13\ \text{k}\Omega$). Confronti il valore ottenuto in questa misurazione con il valore precedente ($n = 60$ per $E = 1{,}5\ \text{V}$). Spieghi se la misurazione è affidabile in base al risultato del punto e). Vale a dire, se per lo stesso valore di $n$, con $E$ diverso, possiamo considerare che le misurazioni di $R_X$ siano indistinguibili.
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Error Propagation (metodo)|Error Propagation]]
@@ -449,73 +335,37 @@ Si può considerare che le misurazioni di $R_X$ sono indistingubili.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 2: A home-made meter
+Problem 2: A Homemade Ohmmeter
 
-With the items available in his workshop, listed below, Edelmiro
-He set up the circuit shown in the figure. This circuit, which we call
-The home meters are useful for measuring ceramic resistance. That's what it's for.
-the resistance ($R_x$) to be determined between
-the C and D points of the circuit. The L key is necessary to achieve the placement of the
-0 of the ohm. In a measuring situation the L key must remain
-It's open.
+Using the components available in his workshop, listed below, Edelmiro assembled the circuit shown in the figure. This circuit, which we call a homemade ohmmeter, is useful for measuring ceramic resistors. To do this, the resistor whose value ($R_x$) is to be determined must be connected between points C and D of the circuit. Switch L is needed to zero the ohmmeter. During measurement, switch L must remain open.
 
 Elements used:
 
-- A micro-amplimeter A with internal resistance $r = 2{,}5\ \text{k}\Omega$. The scale
-It's divided into 100 equal parts and the maximum value is $i_m.
-= 50\ \mu\text{A}$; then, if the current circulating through the micro-ampire
-is $i_a$ and the reading thereof corresponds to the division $n$, if
-$i_a = i_m (n/100)$.
-- A battery of electromotive force $E = 1{,}5\ \text{V}$. The internal resistance of
-The pile is despicable.
-- A resistance of $R = 20\ \text{k}\Omega$ value.
-- A resistance $R_V$ which can vary between $0$ and $15\ \text{k}\Omega$.
+- A microammeter A with internal resistance $r = 2{,}5\ \text{k}\Omega$. The scale
+It is divided into 100 equal parts, and the maximum value corresponds to $i_m = 50\ \mu\text{A}$; then, if the current flowing through the microammeter is $i_a$ and its reading corresponds to division $n$, then $i_a = i_m (n/100)$ holds. - A cell with an electromotive force of $E = 1{,}5\ \text{V}$. The internal resistance of the cell is negligible. - A resistor with a value of $R = 20\ \text{k}\Omega$. - A resistor $R_V$ whose value can be varied between $0$ and $15\ \text{k}\Omega$.
 
 The resistance to be measured is indicated by $R_X$.
 
 Questions:
 
-(a) Express the equivalent resistance of the circuit of the
-Ohm, with the L key open.
+a) Give the expression for the equivalent resistance of the circuit of the
+ohmmeter, with switch L open.
 
-D
-L
-RX
-RV
-A
-R
-E
-C
+D L RX RV A R E C
 
-(b) Determine the value of $R_V$ for which the micro-amplimeter
-indicate $i_m = 50\ \mu\text{A}$, when the L key is closed by short circuit
-points C and D. This operation is called zeroing the
-I'm going to go.
-(c) Naturally, the battery decreases its electromotive force with use.
-Determine the minimum value of $E$ for which it can be placed in
-0 the ohm, varying the value of $R_V$ (as done at point
+b) Determine the value of $R_V$ for which the microammeter
+Indicate $i_m = 50\ \mu\text{A}$ when switch L is closed, short-circuiting points C and D. This operation is called zeroing the ohmmeter.
+c) Naturally, the battery's electromotive force decreases with use.
+Determine the minimum value of $E$ for which the ohmmeter can be zeroed by varying the value of $R_V$ (as was done in the point
 b).
-(d) The ratio of the value of $R_X$ to the reading of $n$ of the micro-amplimeter,
-when $R_X$ is interchanged between C and D with the L key (logically)
-open, is given by
+d) The relationship between the value of $R_X$ and the reading $n$ of the microammeter,
+When $R_X$ is interposed between C and D with the key L (logically) open, it is given by
 
 $$R_X = \left(\frac{100}{n} - 1\right) R_0$$
 
-Find the expression of $R_0$ in terms of $R$, $r$, $E$ and $i_m$.
-For $E = 1{,}5\ \text{V}$ it is $R_0 = 21{,}86\ \text{k}\Omega$. In particular, what is the value of
-$R_X$ para $n = 60$?.
-(e) Give an expression for the error of assessment ($|\Delta R_X|$) of a
-measurement of $R_X$, corresponding to the half-division of the scale
-($|\Delta n| = \tfrac{1}{2}$), for any $n$. Calculate the value of this error for $n
-= 60$.
-(f) Suppose the stack decreased the value of $E$ from $1{,}5\ \text{V}$ to $1{,}3\ \text{V}$.
-Calculate the value of $R_X$ for $n = 60$ (For $E = 1{,}3\ \text{V}$ is
-$R_0 = 22{,}13\ \text{k}\Omega$).
-Compare the value obtained in this measurement with the previous value (
-$n = 60$ para $E = 1{,}5\ \text{V}$).
-Explain whether the measurement is reliable according to the result
-of point (e). That is, if for the same value of $n$, with $E$ different,
-We can consider the measurements of $R_X$ indistinguishable.
+Find the expression for $R_0$ in terms of $R$, $r$, $E$, and $i_m$. For $E = 1{,}5\ \text{V}$, it is $R_0 = 21{,}86\ \text{k}\Omega$. In particular, what is the value of $R_X$ for $n = 60$?
+e) Give an expression for the appraisal error ($|\Delta R_X|$) of a
+Measurement of $R_X$, corresponding to half a division of the scale ($|\Delta n| = \tfrac{1}{2}$), for any $n$. Calculate the value of this error for $n = 60$. f) Suppose the battery reduced the value of $E$ from $1{,}5\ \text{V}$ to $1{,}3\ \text{V}$. Calculate the value of $R_X$ corresponding to $n = 60$ (For $E = 1{,}3\ \text{V}$, it is $R_0 = 22{,}13\ \text{k}\Omega$). Compare the value obtained in this measurement with the previous value ($n = 60$ for $E = 1{,}5\ \text{V}$). Explain whether the measurement is reliable according to the result of point e). That is, if, for the same value of $n$, with a different $E$, we can consider the measurements of $R_X$ to be indistinguishable.
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Error Propagation (metodo)|Error Propagation]]
@@ -525,7 +375,7 @@ We can consider the measurements of $R_X$ indistinguishable.
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 2007 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/atom,object/photon"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 2007 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/atom,object/photon,topic/modern-quantum-physics,topic/conservation-of-momentum,topic/kinetic-theory"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -622,85 +472,39 @@ $k = 1.38\times10^{-23}\ \text{J/K}$
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 3: Melasi ottici
+Problema 3: Melasse ottiche
 
-Nel 1995 un gruppo di ricercatori dell'Università del Colorado
-(USA) ha ottenuto, per la prima volta, una condensazione di Bosse-Einstein
-raffreddando atomi di rubidio ($^{87}\text{Rb}$) a temperature estremamente basse ($1
-- Non è vero.
+Nel 1995, un gruppo di ricercatori dell'Università del Colorado (Stati Uniti) riuscì, per la prima volta, a ottenere una condensazione di Bose-Einstein raffreddando atomi di rubidio ($^{87}\text{Rb}$) a temperature estremamente basse ($1 \times10^{-7}\ \text{K}$).
 
-Come hanno potuto farsi così freddo? Il primo passo nel raffreddamento è stato l'uso di
-La seconda fase è quella che viene
-Conosce il nome di trappola magnetica.
+Come hanno potuto raffreddare così tanto? Il primo passo nel raffreddamento è stato l'uso della tecnica chiamata raffreddamento laser, e il secondo passo è ciò che è noto con il nome di trappola magnetica.
 
-In questo problema ci occupiamo della prima tecnica, cioè la
-raffreddamento laser.
+In questo problema ci occupiamo della prima tecnica, ossia il raffreddamento laser.
 
-Interpretando la luce in termini di fotoni (particelle di massa zero che
-La capacità di trasportazione di energia, tempo lineare, è un processo di assorbimento di energia.
-Un fotone da parte di un atomo può essere interpretato come un colpo tra il
-il fotone e l'atomo. L'applicazione di questa idea è quella che viene utilizzata per fare
-più lento agli atomi gassosi, cioè li raffreddare.
+Interpretando alla luce dei fotoni (particelle a massa nulla che trasportano, oltre all'energia, quantità di moto), il processo di assorbimento di un fotone da parte di un atomo può essere interpretato come una collisione tra il fotone e l'atomo. L'applicazione di questa idea è quella che si utilizza per rendere più lenti gli atomi gassosi, cioè per raffreddarli.
 
-Per mostrare come si ottiene questo effetto, consideriamo gli atomi di un gas,
-come quelli rappresentati in figura 1a, in una sola direzione,
-mentre vengono irradiati da entrambi i lati da raggi laser con una
-frequenza ($\nu_L$) di valore inferiore a poco alla "frequenza di risonanza"
-atomica ($\nu_A$), cioè il valore necessario per essere assorbito da questi atomi
-(Figura 1b).
+Per mostrare come si ottiene questo effetto, consideriamo atomi di un gas, come quelli rappresentati nella Figura 1a, che si muovono in un'unica direzione mentre vengono irraggiati da entrambi i lati da raggi laser con una frequenza ($\nu_L$) il cui valore è leggermente inferiore alla "frequenza di risonanza" atomica ($\nu_A$), cioè al valore necessario affinché siano assorbiti da questi atomi (Figura 1b).
 
 Figura 1a
 
-Figura 1b
-Frequenza
-Assorbimento
-$\nu_L$
-$\nu_A$
-$\nu_L + \nu_\text{Doppler}$
-$\nu_L - \nu_\text{Doppler}$
+Figura 1b Frequenza di assorbimento $\nu_L$ $\nu_A$ $\nu_L + \nu_\text{Doppler}$ $\nu_L - \nu_\text{Doppler}$
 
-Gli atomi, mentre sono in movimento, trovano aumentato il valore della
-frequenza dei fotoni che viaggiano in direzione opposta a loro e diminuita
-La frequenza dei fotoni che viaggiano nella stessa direzione (questo fenomeno
-è noto come effetto Doppler). Quindi, dato che la frequenza utilizzata è
-Se il livello di risonanza è inferiore, gli atomi hanno maggiori probabilità di
-assorbire fotoni che viaggiano in direzione opposta a loro che fotoni che
-viaggiano nella stessa direzione (Figura 1b). Quindi, quando un atomo assorbe
-un fotone, oltre a rimanere in uno stato eccitato, subirà un calo
-di momento lineare preferibilmente nella direzione di movimento. Dopo
-un tempo caratteristico $\tau$, l'atomo emetterà spontaneamente un fotone in
-una direzione arbitraria che ritorna al suo stato fondamentale. Dopo
-In alcuni casi di questo tipo di eventi di assorbimento-emissione ci sarà un cambiamento non nullo di
-momento lineare dell'atomo a causa dell'assorbimento, mentre il cambiamento
-La produzione di gas è una delle principali cause di questo fenomeno.
-una distribuzione angolare isotropico, cioè si verifica in tutte le direzioni.
-Con coppie di laser lungo i tre assi coordinati si ottiene il
-frenata in tre direzioni, cioè il raffreddamento del gas atomico.
-Dato il simile effetto di frenata che gli atomi subiscono a causa della
-la luce laser con una forza viscosa, questo sistema è chiamato "mesola ottica".
+Gli atomi, essendo in movimento, riscontrano un aumento del valore della frequenza dei fotoni che viaggiano in direzione opposta a loro e una diminuzione della frequenza dei fotoni che viaggiano nella stessa direzione (questo fenomeno è noto come effetto Doppler). Pertanto, poiché la frequenza utilizzata è inferiore a quella di risonanza, gli atomi avranno una probabilità maggiore di assorbire fotoni che viaggiano in direzione opposta a loro rispetto a fotoni che viaggiano nella stessa direzione (Figura 1b). Allora, quando un atomo assorbe un fotone, oltre a rimanere in uno stato eccitato, subirà una diminuzione della quantità di moto prevalentemente nella direzione del moto. Dopo un tempo caratteristico $\tau$, l'atomo emetterà spontaneamente un fotone in una direzione arbitraria, tornando al proprio stato fondamentale. Dopo diversi di questi eventi di assorbimento-emissione, ci sarà una variazione non nulla della quantità di moto dell'atomo dovuta all'assorbimento, mentre la variazione dovuta all'emissione spontanea si media a zero, poiché tale emissione ha una distribuzione angolare isotropa, cioè avviene in tutte le direzioni. Con coppie di laser lungo i tre assi coordinati si ottiene la decelerazione nelle tre direzioni, vale a dire il raffreddamento del gas atomico. Data la somiglianza tra la forza di decelerazione subita dagli atomi a causa della luce laser e una forza viscosa, questo sistema è chiamato "melassa ottica".
 
-Considerando quanto precede e limitando il caso a quello di un movimento
-Unidimensionalmente:
+Tenendo conto di quanto esposto e limitando il caso a quello di un moto unidimensionale:
 
-a) Calcolare il cambiamento nel modulo di velocità di un atomo di
-rubidio di massa $1.42\times10^{-25}\ \text{kg}$ quando assorbe un fotone da un laser
-di lunghezza d'onda $\lambda = 780\ \text{nm}$.
-(Il momento lineare di un fotone di lunghezza d'onda $\lambda$ è dato da $h/\lambda$; $h$
-è la costante di Planck)
+a) Calcoli la variazione del modulo della velocità di un atomo di
+Il rubidio di massa $1.42\times10^{-25}\ \text{kg}$ quando assorbe un fotone proveniente da un laser con lunghezza d'onda $\lambda = 780\ \text{nm}$. (La quantità di moto di un fotone con lunghezza d'onda $\lambda$ è data da $h/\lambda$; $h$ è la costante di Planck)
 
 b) Supponendo che un atomo di rubidio assorba un fotone ogni $\tau = 27
-\times10^{-9}\ \text{s}$, dare il valore del rapporto tra la forza di frenata della luce e la forza di frenata della luce
-forza di gravità.
+\times10^{-9}\ \text{s}, fornisce il valore del rapporto tra la forza frenante dovuta alla luce e la forza di gravità.
 
-c) Calcolare il tempo necessario per fermare un atomo di rubidio che
-si trova a temperatura ambiente ($T = 300\ \text{K}$).
-Considera il gas rubidio come un gas ideale monoatomo.
+c) Calcoli il tempo necessario per fermare un atomo di rubidio che
+Si trova a temperatura ambiente ($T = 300\ \text{K}$). Si consideri il gas di rubidio come un gas ideale monoatomico.
 
-d) Determina la temperatura minima a cui un gas può essere raffreddato
+d) Determina la temperatura minima a cui si può raffreddare un gas
 di atomi di rubidio con questo metodo.
 
-Costanti utili: $h = 6.626\times10^{-34}\ \text{Js}$
-$g = 10\ \text{m/s}^2$
+Costanti utili: $h = 6.626\times10^{-34}\ \text{Js}$ $g = 10\ \text{m/s}^2$
 
 $k = 1.38\times10^{-23}\ \text{J/K}$
 
@@ -753,4 +557,3 @@ $k = 1.38\times10^{-23}\ \text{J/K}$
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Atom (object)|Atom]], [[Photon (object)|Photon]]
 **Fonte:** [Testo (PDF) — p.16](https://drive.google.com/file/d/1uha2jP7_H8asxTy3Gngq_a6BCzLHDQum/view)
-

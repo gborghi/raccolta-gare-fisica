@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2024 · Prova 3 · Oscillatore elettromagnetico — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Termodinamica,object/battery,object/rod"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2024 · Prova 3 · Oscillatore elettromagnetico — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Termodinamica,object/battery,object/rod,topic/circuits,topic/electromagnetic-induction,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -61,33 +61,33 @@ g) Obtenga la aceleración de la barra causada por el campo magnético y, en el 
 
 **P3. Oscillatore elettromagnetico**
 
-Il circuito mostrato nella figura contiene due binari metallici paralleli separati da una distanza $d$, che sono collegati su un tavolo orizzontale non conduttore. Ogni rail ha una lunghezza $2L$, una resistenza elettrica totale $r$ e la sua resistività è uniforme lungo il rail. I suoi estremi sono collegati alle due batterie ideali (senza resistenza interna) della figura, di forza elettromotrice $E$ ciascuna, mediante cavi di resistenza scarsa.
+Il circuito mostrato nella figura contiene due binari metallici paralleli distanti $d$, fissati su un tavolo orizzontale non conduttore. Ogni binario ha una lunghezza $2L$, una resistenza elettrica totale $r$ e la sua resistività è uniforme lungo il binario. Le loro estremità sono collegate alle due batterie ideali (senza resistenza interna) della figura, ciascuna con forza elettromotrice $E$, tramite cavi di resistenza trascurabile.
 
 a) Determina l'intensità che circola nel circuito.
 
-Si colloca ora sopra i binari e perpendicolare a essi la barra metallica omogenea $HG$ (rossa nella figura), di massa $m$ e resistenza $R$, in modo da poter scivolare lungo i binari senza attrito. I circuiti $AHGD$ e $HCFG$ e i nodi $H$ e $G$ saranno studiati.
+Ora si colloca sopra i binari e perpendicolarmente ad essi la barra metallica omogenea $HG$ (di colore rosso nella figura), di massa $m$ e resistenza $R$, in modo tale che possa scorrere lungo i binari senza attrito. Successivamente si studieranno i circuiti $AHGD$ e $HCFG$, e i nodi $H$ e $G$.
 
-b) Dimostra che quando la barra $HG$ è al centro, a una distanza $L$ di $AD$ (cioè con $x = 0$), l'intensità $I_2$ che circola attraverso la barra viene annullata.
+b) Dimostri che, quando la barra $HG$ si trova al centro, a una distanza $L$ da $AD$ (ossia con $x = 0$), l'intensità $I_2$ che vi circola si annulla.
 
-c) Determina le resistenze $R_{AH}$ e $R_{DG}$ del circuito $AHGD$, nonché $R_{HC}$ e $R_{GF}$ del circuito $HCFG$, quando la barra è spostata a distanza $L + x$ di $AD$.
+c) Determinare le resistenze $R_{AH}$ e $R_{DG}$ del circuito $AHGD$, nonché le $R_{HC}$ e $R_{GF}$ del circuito $HCFG$, quando la barra è spostata di una distanza $L + x$ da $AD$.
 
-d) Ottenere l'intensità $I_2$ nel caso in cui la barra sia spostata a distanza $L + x$ di $AD$.
+d) Ottenga l'intensità $I_2$ nel caso in cui la barra sia spostata di una distanza $L + x$ di $AD$.
 
-e) Mostrare che per $(x/L)^2$ scarsa l'intensità $I_2$ è proporzionale al spostamento $x$, $I_2 = cx$, e determinare la costante $c$ in funzione di $E$, $r$, $R$ e $L$.
+e) Dimostri che, per $(x/L)^2$ trascurabile, l'intensità $I_2$ è proporzionale allo spostamento $x$, $I_2 = cx$, e determini la costante $c$ in funzione di $E$, $r$, $R$ e $L$.
 
-Ora viene applicato un campo magnetico uniforme $\vec{B}$ perpendicolare al piano del circuito (indicando fuori dalla carta come esempio nella figura).
+Se ora si applica un campo magnetico uniforme $\vec{B}$ perpendicolare al piano del circuito (puntando verso l'esterno del foglio, come esempio nella figura).
 
-f) Indicare l'effetto del campo magnetico $\vec{B}$ sulla barra quando: (i) punta fuori dalla carta come nella figura e (ii) punta dentro.
+f) Indichi l'effetto del campo magnetico $\vec{B}$ sulla barra quando questo: i) punta verso l'esterno del foglio come nella figura, e ii) quando punta verso l'interno.
 
-g) Ottenere l'accelerazione della barra causata dal campo magnetico e, nel caso di piccole oscillazioni, determinare il suo periodo. Lavorare con l'espressione generica $I_2 = cx$ se non ha ottenuto il valore di $c$ in paragrafo e).
+g) Ottenga l'accelerazione della barra causata dal campo magnetico e, nel caso in cui si verifichino piccole oscillazioni, determini il loro periodo. Lavori con l'espressione generica $I_2 = cx$ se non ha ottenuto il valore di $c$ nella sezione e).
 
 <!--fig:start-->
 ![[_attachments/P3_OsciladorEM/P3_OsciladorEM_p1_f1.png]]
-*Circuito con due rails e batterie*
+*Circuito con due binari e batterie*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/P3_OsciladorEM/P3_OsciladorEM_p1_f2.png]]
-*Circuito con sliding conducting bar HG*
+*Circuito con barra conduttrice scorrevole HG*
 <!--fig:end-->
 
 **Topic:** [[Circuits]], [[Electromagnetic Induction]], [[Oscillations & Waves]]
@@ -98,27 +98,27 @@ g) Ottenere l'accelerazione della barra causata dal campo magnetico e, nel caso 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**P3. The following table shows the results of the calculations:**
+**P3. Electromagnetic Oscillator**
 
-The circuit shown in the figure contains two parallel metal rails separated by a distance $d$, which are held on a non-conducting horizontal table. Each rail has a length $2L$, a total electrical resistance $r$ and its resistance is uniform throughout the rail. Its ends are connected to the two ideal batteries (without internal resistance) of the figure, of electromotive force $E$ each, by means of scornful resistance cables.
+The circuit shown in the figure contains two parallel metal rails spaced apart by a distance $d$; the rails are supported on a non-conducting horizontal table. Each rail has a length of $2L$, a total electrical resistance of $r$, and its resistivity is uniform along the rail. The ends of the rails are connected to the two ideal batteries (with no internal resistance) shown in the figure—each having an electromotive force of $E$—by wires of negligible resistance.
 
-(a) Determine the intensity of the circuit.
+a) Determine the current flowing through the circuit.
 
-The homogeneous metal bar $HG$ (red in figure) of mass $m$ and resistance $R$ is now placed above the rails and perpendicular to them, so that it can slide along the rails without friction. The following circuits $AHGD$ and $HCFG$ and the nodes $H$ and $G$ shall be studied.
+The homogeneous metal bar $HG$ (red in the figure), with mass $m$ and resistance $R$, is now placed on top of the rails and perpendicular to them, in such a way that it can slide along the rails without friction. Next, circuits $AHGD$ and $HCFG$, and nodes $H$ and $G$, will be studied.
 
-(b) Demonstrate that when the $HG$ bar is in the centre, at a distance $L$ from $AD$ (i.e. with $x = 0$), the $I_2$ intensity circulating through it is cancelled.
+b) Prove that when the bar $HG$ is at the center, at a distance $L$ from $AD$ (that is, with $x = 0$), the intensity $I_2$ flowing through it becomes zero.
 
-(c) Determine the $R_{AH}$ and $R_{DG}$ resistance of the $AHGD$ circuit as well as the $R_{HC}$ and $R_{GF}$ resistance of the $HCFG$ circuit when the bar is moved a distance $L + x$ of $AD$.
+c) Determine the resistances $R_{AH}$ and $R_{DG}$ of circuit $AHGD$, as well as the $R_{HC}$ and $R_{GF}$ of circuit $HCFG$, when the bar is displaced a distance $L + x$ from $AD$.
 
-(d) Get the intensity $I_2$ in the case where the bar is moved a distance $L + x$ of $AD$.
+d) Obtain the intensity $I_2$ in the case where the bar is displaced by a distance $L + x$ of $AD$.
 
-(e) Show that for $(x/L)^2$ negligible the intensity $I_2$ is proportional to the displacement $x$, $I_2 = cx$, and determine the constant $c$ based on $E$, $r$, $R$ and $L$.
+e) Show that, for negligible $(x/L)^2$, the intensity $I_2$ is proportional to the displacement $x$, $I_2 = cx$, and determine the constant $c$ in terms of $E$, $r$, $R$, and $L$.
 
-A uniform magnetic field $\vec{B}$ perpendicular to the plane of the circuit is now applied (pointing out of the paper as an example in the figure).
+A uniform magnetic field $\vec{B}$ is now applied perpendicular to the plane of the circuit (pointing out of the page as an example in the figure).
 
-(f) Indicate the effect of the magnetic field $\vec{B}$ on the bar when it: (i) points outwards from the paper as shown in the figure, and (ii) points inwards.
+f) Indicate the effect of the magnetic field $\vec{B}$ on the bar when it: i) points out of the page as in the figure, and ii) points into the page.
 
-(g) Find the acceleration of the bar caused by the magnetic field and, in the event of small oscillations, determine its period. Work with the generic expression $I_2 = cx$ if you did not obtain the value of $c$ in paragraph (e).
+g) Obtain the acceleration of the bar caused by the magnetic field and, if small oscillations occur, determine their period. Use the general expression $I_2 = cx$ if you did not obtain the value of $c$ in part e).
 
 <!--fig:start-->
 ![[_attachments/P3_OsciladorEM/P3_OsciladorEM_p1_f1.png]]

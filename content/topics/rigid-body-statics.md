@@ -5,12 +5,10 @@ concept_id: topic_rigid_body_statics
 tags:
   - graph/topic
 ---
-<img class="concept-icon" src="../static/concept-icons/rigid-body-statics.svg" alt="" loading="lazy">
 
 
-
-*Topic* — **623** problemi/quesiti.
+*Topic* — **618** problemi/quesiti.
 
 ## Problemi e quesiti
 
-<div class="paged-list" data-src="cl/163.json" data-count="618"></div>
+<div class="paged-list" data-src="cl/165.json" data-count="613"></div>

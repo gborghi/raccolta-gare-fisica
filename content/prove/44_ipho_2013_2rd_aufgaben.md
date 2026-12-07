@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2013 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Onde e Oscillazioni,object/resistor,object/inductor,object/capacitor"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2013 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Onde e Oscillazioni,object/resistor,object/inductor,object/capacitor,topic/circuits,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -91,12 +91,16 @@ Si può assumere che i componenti siano ideali e che gli elementi in tutte le sc
 
 <!--fig:start-->
 ![[_attachments/44_IPhO_2013_2Rd_Aufgaben/44_IPhO_2013_2Rd_Aufgaben_p2_f1.png]]
-*schemi dei circuiti per le tre scatole nere*
+*circuit diagrams for the three black boxes*
 <!--fig:end-->
+**Topic:** [[Circuits]], [[Oscillations & Waves]]
+**Metodi:** [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Resistor (object)|Resistor]], [[Inductor (object)|Inductor]], [[Capacitor (object)|Capacitor]]
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2013 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Onde e Oscillazioni,object/tank-container,object/cylinder"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2013 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Onde e Oscillazioni,object/tank-container,object/cylinder,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -157,7 +161,7 @@ a). (1.5 points)
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Cylinder (object)|Cylinder]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1oMNWrXTt1c_ABRz_XMJ7-ngVw5AYCNz9/view)
 
 
@@ -200,10 +204,14 @@ Determinare l'altezza massima raggiunta dal liquido inferiore durante questo pro
 ![[_attachments/44_IPhO_2013_2Rd_Aufgaben/44_IPhO_2013_2Rd_Aufgaben_p3_f2.png]]
 *cylindrical glass with rotating liquid*
 <!--fig:end-->
+**Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
+**Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Cylinder (object)|Cylinder]]
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2013 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Onde e Oscillazioni,object/droplet,object/sphere"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2013 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Onde e Oscillazioni,object/droplet,object/sphere,topic/thermodynamics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -294,80 +302,18 @@ state the sources used.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 3
-Torri di scatto
-(25 punti)
-La produzione di pallottole di piombo per le munizioni da cannone fu un processo molto laborioso, fino all'inizio del XIX secolo l'uso di cosiddette torri da sparo per la produzione prevalse,
-con cui una grande quantità di palle potrebbe essere prodotta in un breve tempo. Il principio operativo
-di una torre da fuoco è relativamente semplice. Nella parte superiore della torre il piombo è riscaldato fino a quando non si scioglie.
-Il liquido è versato attraverso una sette. Mentre cade nella torre, spherical lead droplets formate a causa di superficie
-Tensione: queste si raffreddano e solidificano durante la caduta. Al basso
-Finite la torre, i pioli di piombo sono intrappolati in un bacino d'acqua. In questo problema
-Si deve stimare l'altezza di caduta di una torre necessaria per produrre un certo tipo di lead shot.
-Il raffreddamento dei pellet durante la caduta può verificarsi tramite convezione, conduzione termico o radiazione.
-Il flusso di calore $P_{K+W}$ dei pellet prodotti da convezione e conduzione può essere
-essere modellato dalla relazione
-$$P_{K+W} = \alpha\,A\,(T - T_0) \,,$$
-dove $A$ indica l'area di superficie dei pellet, $T$ dà la temperatura dei pellet e $T_0$ è il
-temperatura ambientale. Il fattore $\alpha$ è il cosiddetto (mean) coefficiente di trasferimento di calore,
-che, contrariamente alla conductività termico $\lambda$, non è una costante materiale ma dipende dalla prevalente
-condizioni per lo scambio di calore. Per caratterizzare il coefficiente di trasferimento di calore si può usare il numero di nuclei dimensionless $Nu$, che dà il rapporto di quanto sopra
-calore di corrente per la media di potenza di conduzione del calore su una lunghezza $L$ per la stessa superficie e
-differenze di temperatura. Così
-$$Nu = \frac{P_{K+W}}{P_W} = \frac{\alpha\,A\,(T - T_0)}{\dfrac{\lambda\,A\,(T - T_0)}{L}} = \frac{\alpha\,L}{\lambda} \,.$$
-La lunghezza $L$ è una lunghezza caratteristica della configurazione data. Per il caso dei pelleti di piombo in aria questo corrisponde al diametro $D$ dei pelleti. Il numero di Nusselt permette quindi
-comparato di trasferimento di calore tra configurazioni mutuamente simili. Per molte situazioni esistono formule empiriche per calcolare il numero di Nusselt. Per la sfera con aria che scorre intorno a esso
-si può usare la seguente relazione determinata sperimentalmente:
-$$Nu = 0{,}37 \left( \frac{\rho_\text{Luft}\,v\,D}{\eta_\text{Luft}} \right)^{\tfrac{3}{5}} \,.$$
-Qui $v$ indica la velocità della sfera relativa all'aria. $\rho_\text{Luft}$ and $\eta_\text{Luft}$ give the density
-e la viscosità dinamica dell'aria.
-Per lavorare sui problemi utilizzare i seguenti dati:
-sono da produrre pelleti di lead con un diametro di $D = 4{,}0\ \text{mm}$. Il
-Lead è inizialmente riscaldato a appena sopra la temperatura di fusione. Potete presumere che il
-Le gocce di lead assumono immediatamente una forma sferica. I granuli che cadono nel bacino d'acqua all'estremità inferiore della torre di scarico dovrebbero avere una temperatura appena inferiore alla temperatura di bolli dell'acqua
-per evitare un'eccessiva formazione di vapore. La temperatura ambiente è costante e
-pari a $T_0 = 20\ ^\circ\text{C}$. Inoltre, non c'è alcun flusso d'aria presente nella torre.
-44° IPhO 2013 - Problemi del secondo round
-a) Sostengono che il trasporto del calore dai pellet di piombo ai dintorni si verifica principalmente
-convezione. (6 punti)
-La caduta dei granelli è rallentata da attrito d'aria, in modo che dopo qualche tempo la velocità del
-i pellets si avvicinano a velocità terminale costante $v_f$. Figura 2 dà
-il rapporto, per i pellet utilizzati, della velocità di caduta istantanea $v$
-con riguardo all'aria circostante alla velocità terminale, come funzione del tempo.
-Fig. 2: Grafico del rapporto della velocità di caduta istantanea $v$ di un pellet di lead alla velocità terminale $v_f$ come funzione di tempo.
-b) Estimare il minimo necessario di altezza di cascata per la torre e lo stato descritto
-Dopo che si è avvicinati a distanza, i pellet si solidificano. Questo non è un
-Esatto calcolo, ma circa l'approssimazione del risultato sensibilmente e il più possibile. Stato
-le approssimative che avete fatto. (12 punti)
-Per ridurre l'altezza della torre di caduta, si può soffiare aria nella torre da sotto.
-c) Estimare che velocità di vento dovrebbe essere presente nella torre di scarico per ridurre il
-- La minima distanza necessaria per caso. Per questo, supponiamo che tutti i
-L'aria della torre si muove verso l'alto a velocità costante. 7 punti)
-Per il problema si possono utilizzare i seguenti dati:
-Accelerazione gravitazionale sulla Terra
-$g = 9{,}81\ \text{m s}^{-2}$
-Densità di lead
-$\rho_\text{Pb} = 11\,340\ \text{kg m}^{-3}$
-Temperatura di fusione di lead
-$T_\text{Pb} = 601\ \text{K}$
-Specific heat capacity of lead
-$c_\text{Pb} = 131\ \text{J kg}^{-1}\,\text{K}^{-1}$
-Specific heat of fusion of lead
-$\kappa_\text{Pb} = 23{,}4\ \text{kJ kg}^{-1}$
-Densità di aria
-$\rho_\text{Luft} = 1{,}29\ \text{kg m}^{-3}$
-Condutività termica dell'aria
-$\lambda_\text{Luft} = 2{,}6 \cdot 10^{-2}\ \text{W m}^{-1}\,\text{K}^{-1}$
-Viscosità dinamica dell'aria
-$\eta_\text{Luft} = 1{,}7 \cdot 10^{-5}\ \text{Pa s}$
-I valori possono essere presunti costanti. Se avete bisogno di ulteriori dati, per favore
-state the sources used.
-44° IPhO 2013 - Problemi del secondo round
+Problema 3 Torre per pallettoni (25 punti) La produzione di pallettoni di piombo per munizioni da fucile a canna liscia era un processo molto laborioso, finché all'inizio del XIX secolo non prevalse l'uso delle cosiddette torri per pallettoni per la produzione, con le quali si poteva produrre una grande quantità di pallettoni in poco tempo. Il principio di funzionamento di una torre per pallettoni è relativamente semplice. Nella parte superiore della torre, il piombo viene riscaldato fino a farlo fondere. Il piombo liquido viene versato attraverso un setaccio. Mentre cadono all'interno della torre, per effetto della tensione superficiale si formano gocce sferiche di piombo; queste si raffreddano e solidificano durante la caduta. All'estremità inferiore della torre, i pallettoni di piombo vengono raccolti in una vasca d'acqua. In questo problema si deve stimare l'altezza di caduta di una torre necessaria per produrre un certo tipo di pallettone di piombo. Il raffreddamento dei pallettoni durante la caduta può avvenire per convezione, conduzione termica o irradiazione. Il flusso termico $P_{K+W}$ dei pallettoni prodotto per convezione e conduzione termica può essere modellato mediante la relazione $$P_{K+W} = \alpha\,A\,(T - T_0) \,,$$, dove $A$ indica l'area superficiale dei pallettoni, $T$ rappresenta la temperatura dei pallettoni e $T_0$ è la temperatura ambiente. Il fattore $\alpha$ è il cosiddetto coefficiente di trasferimento termico (medio) che, a differenza della conducibilità termica $\lambda$, non è una costante del materiale ma dipende dalle condizioni prevalenti dello scambio termico. Per caratterizzare il coefficiente di trasferimento termico si può utilizzare il numero di Nusselt adimensionale $Nu$, che esprime il rapporto tra il suddetto flusso termico e la potenza media di conduzione termica su una lunghezza $L$, per la stessa area superficiale e la stessa differenza di temperatura. Pertanto $$Nu = \frac{P_{K+W}}{P_W} = \frac{\alpha\,A\,(T - T_0)}{\dfrac{\lambda\,A\,(T - T_0)}{L}} = \frac{\alpha\,L}{\lambda} \,.$$ La lunghezza $L$ è una lunghezza caratteristica della configurazione data. Nel caso dei pallettoni di piombo nell'aria, questa corrisponde al diametro $D$ dei pallettoni. Il numero di Nusselt consente quindi il confronto del trasferimento termico tra configurazioni mutuamente simili. Per molte situazioni esistono formule empiriche per calcolare il numero di Nusselt. Per la sfera attorno alla quale scorre l'aria, si può utilizzare la seguente relazione determinata sperimentalmente: $$Nu = 0{,}37 \left( \frac{\rho_\text{Luft}\,v\,D}{\eta_\text{Luft}} \right)^{\tfrac{3}{5}} \,.$$ Qui $v$ indica la velocità della sfera rispetto all'aria. $\rho_\text{Luft}$ e $\eta_\text{Luft}$ rappresentano la densità e la viscosità dinamica dell'aria. Per lavorare sui problemi, utilizzare i seguenti dati: nella torre per pallettoni da esaminare si devono produrre pallettoni di piombo con un diametro di $D = 4{,}0\ \text{mm}$. Il piombo viene inizialmente riscaldato appena al di sopra della temperatura di fusione. Si può supporre che le gocce di piombo assumano immediatamente una forma sferica. I pellet che cadono nella vasca d'acqua situata all'estremità inferiore della torre di caduta dovrebbero avere una temperatura appena inferiore a quella di ebollizione dell'acqua, al fine di evitare una formazione eccessiva di vapore. La temperatura ambiente è costante e pari a $T_0 = 20\ ^\circ\text{C}$. Inoltre, all'interno della torre non è presente alcun flusso d'aria. 44ª IPhO 2013 - Problemi del 2° Turno
+a) Dimostrare che il trasporto di calore dai granuli di piombo verso l'ambiente circostante avviene principalmente
+tramite convezione. (6 punti) La caduta dei pallini è rallentata dall'attrito con l'aria, cosicché dopo un certo tempo la velocità dei pallini si avvicina a una velocità terminale costante $v_f$. La Figura 2 riporta, per i pallini utilizzati, il rapporto tra la velocità istantanea di caduta $v$ rispetto all'aria circostante e la velocità terminale, in funzione del tempo. Fig. 2: Grafico del rapporto tra la velocità istantanea di caduta $v$ di un pallino di piombo e la velocità terminale $v_f$, in funzione del tempo.
+b) Stimare l'altezza di caduta minima necessaria per la torre di colata descritta e indicare lo stato
+Dopo quale distanza di caduta approssimativa i granuli si solidificano. Non si tratta di un calcolo esatto, ma di approssimare il risultato in modo ragionevole e nel miglior modo possibile. Indica le approssimazioni che hai effettuato. (12 punti) Per ridurre l'altezza della torre di caduta, si può soffiare aria nella torre dal basso.
+c) Stimare quale velocità del vento dovrebbe esserci nella torre di caduta per ridurre la
+Ridurre di metà la distanza minima di caduta necessaria. A tal fine, si supponga che tutto l'aria nella torre si muova verso l'alto con velocità costante. (7 punti) Per il problema, si possono utilizzare i seguenti dati: accelerazione di gravità sulla Terra $g = 9{,}81\ \text{m s}^{-2}$ densità del piombo $\rho_\text{Pb} = 11\,340\ \text{kg m}^{-3}$ temperatura di fusione del piombo $T_\text{Pb} = 601\ \text{K}$ capacità termica specifica del piombo $c_\text{Pb} = 131\ \text{J kg}^{-1}\,\text{K}^{-1}$ calore specifico di fusione del piombo $\kappa_\text{Pb} = 23{,}4\ \text{kJ kg}^{-1}$ densità dell'aria $\rho_\text{Luft} = 1{,}29\ \text{kg m}^{-3}$ conducibilità termica dell'aria $\lambda_\text{Luft} = 2{,}6 \cdot 10^{-2}\ \text{W m}^{-1}\,\text{K}^{-1}$ viscosità dinamica dell'aria $\eta_\text{Luft} = 1{,}7 \cdot 10^{-5}\ \text{Pa s}$ I valori si possono considerare costanti. Qualora fossero necessari ulteriori dati, si prega di indicare le fonti utilizzate. 44ª IPhO 2013 - Problemi del 2º Turno
 
 
 <!--fig:start-->
 ![[_attachments/44_IPhO_2013_2Rd_Aufgaben/44_IPhO_2013_2Rd_Aufgaben_p5_f3.png]]
-*grafico di v/vf come funzione di tempo*
+*grafico di v/vf in funzione del tempo*
 <!--fig:end-->
 
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
@@ -378,7 +324,7 @@ state the sources used.
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="IPhO 2013 — Quesito 4" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Onde e Oscillazioni,object/cylinder"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="IPhO 2013 — Quesito 4" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Onde e Oscillazioni,object/cylinder,topic/elasticity-e-materials,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -483,3 +429,7 @@ Descrivi in modo chiaro e comprensibile le tue considerazioni teoriche, i montag
 ![[_attachments/44_IPhO_2013_2Rd_Aufgaben/44_IPhO_2013_2Rd_Aufgaben_p6_f5.png]]
 *elastic cylinder twisted by angle alpha*
 <!--fig:end-->
+**Topic:** [[Elasticity & Materials]], [[Fluid Mechanics]]
+**Metodi:** [[Stress-Strain Analysis (metodo)|Stress-Strain Analysis]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Error Propagation (competenza)|Error Propagation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Cylinder (object)|Cylinder]]

@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OPhO 2021 — Open — Quesito 1" data-tags="kg/prova,paese/International,comp/OPhO,topic/newtonian-mechanics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/cart,object/inclined-plane"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OPhO 2021 — Open — Quesito 1" data-tags="kg/prova,paese/International,comp/OPhO,topic/newtonian-mechanics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/cart,object/inclined-plane,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -71,7 +71,7 @@ Un piccolo autovettore da giocattoli scende su tre rampe con la stessa altezza e
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OPhO 2021 — Open — Quesito 3" data-tags="kg/prova,paese/International,comp/OPhO,topic/rotational-dynamics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/cart,object/inclined-plane"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OPhO 2021 — Open — Quesito 3" data-tags="kg/prova,paese/International,comp/OPhO,topic/rotational-dynamics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/cart,object/inclined-plane,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -178,7 +178,7 @@ In kN, qual è la forza sperimentata dall'asta $CD$? Esprimere un numero positiv
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="OPhO 2021 — Open — Quesito 6" data-tags="kg/prova,paese/International,comp/OPhO,topic/electromagnetism,argomento/elettromagnetismo,difficolta/4,multidisciplina/multi,object/block,object/inclined-plane"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="OPhO 2021 — Open — Quesito 6" data-tags="kg/prova,paese/International,comp/OPhO,topic/electromagnetism,argomento/elettromagnetismo,difficolta/4,multidisciplina/multi,object/block,object/inclined-plane,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -211,7 +211,7 @@ In kN, qual è la forza sperimentata dall'asta $CD$? Esprimere un numero positiv
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="OPhO 2021 — Open — Quesito 7" data-tags="kg/prova,paese/International,comp/OPhO,topic/thermodynamics,argomento/termodinamica,difficolta/4,multidisciplina/multi"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="OPhO 2021 — Open — Quesito 7" data-tags="kg/prova,paese/International,comp/OPhO,topic/thermodynamics,argomento/termodinamica,difficolta/4,multidisciplina/multi,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -300,7 +300,7 @@ where $\alpha$, $\beta$, $\gamma$, and $\delta$ are all dimensionless constants.
 **Topic:** [[Kinetic Theory]]
 **Metodi:** [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]], [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Statistical Averaging (metodo)|Statistical Averaging]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -316,11 +316,11 @@ dove $\alpha$, $\beta$, $\gamma$ e $\delta$ sono tutte costanti senza dimensioni
 **Topic:** [[Kinetic Theory]]
 **Metodi:** [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]], [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Statistical Averaging (metodo)|Statistical Averaging]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="OPhO 2021 — Open — Quesito 10" data-tags="kg/prova,paese/International,comp/OPhO,topic/newtonian-mechanics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/ball"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="OPhO 2021 — Open — Quesito 10" data-tags="kg/prova,paese/International,comp/OPhO,topic/newtonian-mechanics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/ball,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -353,7 +353,7 @@ Pico-Pico 1. Poncho è un giocatore molto bravo del leggendario gioco di carneva
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="OPhO 2021 — Open — Quesito 11" data-tags="kg/prova,paese/International,comp/OPhO,topic/newtonian-mechanics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/ball"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="OPhO 2021 — Open — Quesito 11" data-tags="kg/prova,paese/International,comp/OPhO,topic/newtonian-mechanics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/ball,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -578,7 +578,7 @@ La lunghezza della carta appesa è $\ell = 30\,\text{cm}$ e il raggio interno de
 
 
 
-<span class="atom-split" id="q18" data-atom="q18" data-title="OPhO 2021 — Open — Quesito 18" data-tags="kg/prova,paese/International,comp/OPhO,topic/rotational-dynamics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/rod,object/rope-string"></span>
+<span class="atom-split" id="q18" data-atom="q18" data-title="OPhO 2021 — Open — Quesito 18" data-tags="kg/prova,paese/International,comp/OPhO,topic/rotational-dynamics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/rod,object/rope-string,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -592,7 +592,7 @@ La lunghezza della carta appesa è $\ell = 30\,\text{cm}$ e il raggio interno de
 **Topic:** [[Rotational Dynamics]], [[Conservation of Energy]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rod (object)|Rod]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rod (object)|Rod]], [[Rope-String (object)|Rope/String]]
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -605,11 +605,11 @@ La lunghezza della carta appesa è $\ell = 30\,\text{cm}$ e il raggio interno de
 **Topic:** [[Rotational Dynamics]], [[Conservation of Energy]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rod (object)|Rod]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rod (object)|Rod]], [[Rope-String (object)|Rope/String]]
 
 
 
-<span class="atom-split" id="q19" data-atom="q19" data-title="OPhO 2021 — Open — Quesito 19" data-tags="kg/prova,paese/International,comp/OPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/4,multidisciplina/multi,object/rod,object/rope-string"></span>
+<span class="atom-split" id="q19" data-atom="q19" data-title="OPhO 2021 — Open — Quesito 19" data-tags="kg/prova,paese/International,comp/OPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/4,multidisciplina/multi,object/rod,object/rope-string,topic/oscillations-e-waves,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -623,12 +623,12 @@ La lunghezza della carta appesa è $\ell = 30\,\text{cm}$ e il raggio interno de
 **Topic:** [[Oscillations & Waves]], [[Rotational Dynamics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rod (object)|Rod]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rod (object)|Rod]], [[Rope-String (object)|Rope/String]]
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Suspended Rod - 2.** Un'artigliatura uniforme di lunghezza $l$ e massa $m$ è collegata a un filo di lunghezza $2l$ di massa trascurabile e è sospesa dal soffitto in equilibrio. L'asta viene poi leggermente spinta in un punto del corpo. La frequenza stabile più elevata di oscillazioni del sistema è data da $\beta\sqrt{\dfrac{g}{l}}$. Determina $\beta$.
+**Suspended Rod - 2.** Un'artigliatura uniforme di lunghezza $l$ e massa $m$ è collegata a un filo di lunghezza $2l$ di massa trascurabile e è sospesa dal soffitto in equilibrio. La canna viene poi leggermente spinta in un punto del corpo. La frequenza stabile più elevata di oscillazioni del sistema è data da $\beta\sqrt{\dfrac{g}{l}}$. Determina $\beta$.
 
 ![[_attachments/OPhO_2021_Open/OPhO_2021_Open_p19_f19.png]]
 
@@ -636,11 +636,11 @@ La lunghezza della carta appesa è $\ell = 30\,\text{cm}$ e il raggio interno de
 **Topic:** [[Oscillations & Waves]], [[Rotational Dynamics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rod (object)|Rod]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rod (object)|Rod]], [[Rope-String (object)|Rope/String]]
 
 
 
-<span class="atom-split" id="q20" data-atom="q20" data-title="OPhO 2021 — Open — Quesito 20" data-tags="kg/prova,paese/International,comp/OPhO,topic/rigid-body-statics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/rod"></span>
+<span class="atom-split" id="q20" data-atom="q20" data-title="OPhO 2021 — Open — Quesito 20" data-tags="kg/prova,paese/International,comp/OPhO,topic/rigid-body-statics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/rod,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -667,7 +667,7 @@ Una scala retta $AB$ di massa $m = 1\,\text{kg}$ è posizionata quasi verticalme
 
 
 
-<span class="atom-split" id="q21" data-atom="q21" data-title="OPhO 2021 — Open — Quesito 21" data-tags="kg/prova,paese/International,comp/OPhO,topic/rotational-dynamics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/rod"></span>
+<span class="atom-split" id="q21" data-atom="q21" data-title="OPhO 2021 — Open — Quesito 21" data-tags="kg/prova,paese/International,comp/OPhO,topic/rotational-dynamics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/rod,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -696,7 +696,7 @@ Due scale dritte $AB$ e $CD$, ciascuna di lunghezza $1\,\text{m}$, sono posizion
 
 
 
-<span class="atom-split" id="q22" data-atom="q22" data-title="OPhO 2021 — Open — Quesito 22" data-tags="kg/prova,paese/International,comp/OPhO,topic/electrostatics,argomento/elettromagnetismo,difficolta/4,multidisciplina/multi,object/capacitor"></span>
+<span class="atom-split" id="q22" data-atom="q22" data-title="OPhO 2021 — Open — Quesito 22" data-tags="kg/prova,paese/International,comp/OPhO,topic/electrostatics,argomento/elettromagnetismo,difficolta/4,multidisciplina/multi,object/capacitor,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -729,7 +729,7 @@ Due scale dritte $AB$ e $CD$, ciascuna di lunghezza $1\,\text{m}$, sono posizion
 
 
 
-<span class="atom-split" id="q23" data-atom="q23" data-title="OPhO 2021 — Open — Quesito 23" data-tags="kg/prova,paese/International,comp/OPhO,topic/nuclear-and-particle-physics,argomento/fisica-moderna,difficolta/4,multidisciplina/multi,object/photon,object/electron"></span>
+<span class="atom-split" id="q23" data-atom="q23" data-title="OPhO 2021 — Open — Quesito 23" data-tags="kg/prova,paese/International,comp/OPhO,topic/nuclear-and-particle-physics,argomento/fisica-moderna,difficolta/4,multidisciplina/multi,object/photon,object/electron,topic/nuclear-e-particle-physics,topic/special-relativity"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -791,20 +791,17 @@ $$\mathbf{v} = \nabla\Phi = \frac{\partial\Phi}{\partial r}\,\hat{r} + \frac{1}{
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Cilindro a rotazione.** Adithya ha un cilindro solido di massa $M = 10\,\text{kg}$, raggio $R = 0.08\,\text{m}$ e altezza $H = 0.20\,\text{m}$. Sta eseguendo un test in una camera sulla Terra su una distanza di $d = 200\,\text{m}$ come mostrato di seguito. Supponiamo che la lunghezza fisica della camera sia molto maggiore di $d$ (cioè: la camera si estende a destra e sinistra della zona di prova). La camera è riempita di un fluido ideale con densità uniforme $\rho = 700\,\text{kg/m}^3$. Il cilindro di Adithya viene lanciato con velocità lineare $v = 10\,\text{m/s}$ e ruota contro il senso dell'orologio con velocità angolare $\omega$. Adithya nota che il cilindro continua su un percorso orizzontale fino alla fine della camera. Trova la velocità angolare $\omega$. Non trascurare le forze dovute alle differenze di pressione dei fluidi. Si noti che il diagramma presenta una vista laterale della camera (cioè: La gravità è orientata verso il basso rispetto al diagramma).
+**Cilindro rotante.** Adithya ha un cilindro solido di massa $M = 10\,\text{kg}$, raggio $R = 0.08\,\text{m}$ e altezza $H = 0.20\,\text{m}$. Sta conducendo un test in una camera sulla Terra su una distanza di $d = 200\,\text{m}$, come mostrato di seguito. Si assuma che la lunghezza fisica della camera sia molto maggiore di $d$ (ossia che la camera si estenda ampiamente a sinistra e a destra dell'area di prova). La camera è riempita di un fluido ideale con densità uniforme $\rho = 700\,\text{kg/m}^3$. Il cilindro di Adithya viene lanciato con velocità lineare $v = 10\,\text{m/s}$ e ruota in senso antiorario con velocità angolare $\omega$. Adithya osserva che il cilindro prosegue lungo una traiettoria orizzontale fino alla fine della camera. Determinare la velocità angolare $\omega$. Non trascurare le forze dovute alle differenze di pressione del fluido. Si noti che il diagramma mostra una vista laterale della camera (ossia la gravità è orientata verso il basso rispetto al diagramma).
 
 ![[_attachments/OPhO_2021_Open/OPhO_2021_Open_p24_f24.png]]
 
-Supponiamo quanto segue sulla configurazione e sul fluido ideale:
-- il flusso di fluido è costante nel quadro del centro di massa del cilindro
-- il liquido ideale è incompressibile, irrotativo e ha zero viscosità
-- la velocità angolare del cilindro è approssimativamente costante durante il suo successivo movimento
+Si assumano le seguenti condizioni riguardo alla configurazione e al fluido ideale: - il flusso del fluido è stazionario nel sistema di riferimento del centro di massa del cilindro - il fluido ideale è incomprimibile, irrotazionale e ha viscosità nulla - la velocità angolare del cilindro è approssimativamente costante durante il suo moto successivo
 
-Suggerimento: per un cilindro uniforme di raggio $R$ che ruota in senso contrario all'orologio a velocità angolare $\omega$ situato in un fluido ideale con velocità di flusso $u$ a destra lontano dal cilindro, il potenziale di velocità $\Phi$ è dato da:
+Suggerimento: per un cilindro uniforme di raggio $R$ che ruota in senso antiorario con velocità angolare $\omega$, situato in un fluido ideale con velocità di flusso $u$ verso destra a grande distanza dal cilindro, il potenziale di velocità $\Phi$ è dato da
 
 $$\Phi(r, \theta) = u r \cos\theta + \frac{u R^2}{r}\cos\theta + \frac{\Gamma\theta}{2\pi}$$
 
-dove $(r, \theta)$ è il sistema di coordinate polari con origine al centro del cilindro. $\Gamma$ è la circolazione ed è uguale a $2\pi R^2 \omega$. La velocità del fluido è data da
+dove $(r, \theta)$ è il sistema di coordinate polari con origine nel centro del cilindro. $\Gamma$ è la circolazione ed è uguale a $2\pi R^2 \omega$. La velocità del fluido è data da
 
 $$\mathbf{v} = \nabla\Phi = \frac{\partial\Phi}{\partial r}\,\hat{r} + \frac{1}{r}\frac{\partial\Phi}{\partial\theta}\,\hat{\theta}.$$
 
@@ -858,7 +855,7 @@ $$\mathbf{v} = \nabla\Phi = \frac{\partial\Phi}{\partial r}\,\hat{r} + \frac{1}{
 **Topic:** [[Kinetic Theory]]
 **Metodi:** [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]], [[Statistical Averaging (metodo)|Statistical Averaging]], [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]]
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -869,11 +866,11 @@ $$\mathbf{v} = \nabla\Phi = \frac{\partial\Phi}{\partial r}\,\hat{r} + \frac{1}{
 **Topic:** [[Kinetic Theory]]
 **Metodi:** [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]], [[Statistical Averaging (metodo)|Statistical Averaging]], [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]]
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 
 
 
-<span class="atom-split" id="q27" data-atom="q27" data-title="OPhO 2021 — Open — Quesito 27" data-tags="kg/prova,paese/International,comp/OPhO,topic/electromagnetism,argomento/elettromagnetismo,difficolta/4,multidisciplina/mono,object/wire,object/coil"></span>
+<span class="atom-split" id="q27" data-atom="q27" data-title="OPhO 2021 — Open — Quesito 27" data-tags="kg/prova,paese/International,comp/OPhO,topic/electromagnetism,argomento/elettromagnetismo,difficolta/4,multidisciplina/mono,object/wire,object/coil,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -976,7 +973,7 @@ Quindi, illuminiamo una fonte di luce monocromatica e coerente di lunghezza d'on
 
 
 
-<span class="atom-split" id="q30" data-atom="q30" data-title="OPhO 2021 — Open — Quesito 30" data-tags="kg/prova,paese/International,comp/OPhO,topic/fluid-mechanics,argomento/fluidi,difficolta/4,multidisciplina/multi,object/planet"></span>
+<span class="atom-split" id="q30" data-atom="q30" data-title="OPhO 2021 — Open — Quesito 30" data-tags="kg/prova,paese/International,comp/OPhO,topic/fluid-mechanics,argomento/fluidi,difficolta/4,multidisciplina/multi,object/planet,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1003,7 +1000,7 @@ Quindi, illuminiamo una fonte di luce monocromatica e coerente di lunghezza d'on
 
 
 
-<span class="atom-split" id="q31" data-atom="q31" data-title="OPhO 2021 — Open — Quesito 31" data-tags="kg/prova,paese/International,comp/OPhO,topic/magnetism,argomento/elettromagnetismo,difficolta/4,multidisciplina/mono,object/solenoid,object/magnetic-dipole"></span>
+<span class="atom-split" id="q31" data-atom="q31" data-title="OPhO 2021 — Open — Quesito 31" data-tags="kg/prova,paese/International,comp/OPhO,topic/magnetism,argomento/elettromagnetismo,difficolta/4,multidisciplina/mono,object/solenoid,object/magnetic-dipole,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1100,7 +1097,7 @@ Supponiamo che le dimensioni dei solenoidi siano molto più piccole del raggio d
 
 
 
-<span class="atom-split" id="q34" data-atom="q34" data-title="OPhO 2021 — Open — Quesito 34" data-tags="kg/prova,paese/International,comp/OPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/4,multidisciplina/multi,object/ball"></span>
+<span class="atom-split" id="q34" data-atom="q34" data-title="OPhO 2021 — Open — Quesito 34" data-tags="kg/prova,paese/International,comp/OPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/4,multidisciplina/multi,object/ball,topic/oscillations-e-waves,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1135,7 +1132,7 @@ Suggerimento: La superficie della palla oscilla "endendendo" invece di "stendere
 
 
 
-<span class="atom-split" id="q35" data-atom="q35" data-title="OPhO 2021 — Open — Quesito 35" data-tags="kg/prova,paese/International,comp/OPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/4,multidisciplina/multi,object/ball"></span>
+<span class="atom-split" id="q35" data-atom="q35" data-title="OPhO 2021 — Open — Quesito 35" data-tags="kg/prova,paese/International,comp/OPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/4,multidisciplina/multi,object/ball,topic/oscillations-e-waves,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 

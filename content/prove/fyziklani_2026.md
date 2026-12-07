@@ -53,6 +53,7 @@ Considera un bicchiere cilindrico di raggio interno $R = 3.0\,\mathrm{cm}$ e un 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cylinder (object)|Cylinder]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.3](https://fyziklani.org/download/2026/solutions.pdf#page=3) · [Soluzione ufficiale (PDF) — p.3](https://fyziklani.org/download/2026/solutions.pdf#page=3)
+![[Fyziklani_2026_PAA_sol1.png]]
 
 
 
@@ -96,6 +97,7 @@ Un tram turistico T3 Coupé dotato di motori turbo sfreccia per le strade a velo
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Projectile (object)|Projectile]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.3](https://fyziklani.org/download/2026/solutions.pdf#page=3) · [Soluzione ufficiale (PDF) — p.4](https://fyziklani.org/download/2026/solutions.pdf#page=4)
+![[Fyziklani_2026_PAB_sol1.png]]
 
 
 
@@ -139,6 +141,7 @@ Un coniglio e un pesce gareggiano: il coniglio corre e il pesce nuota. Partono n
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://fyziklani.org/download/2026/solutions.pdf#page=4) · [Soluzione ufficiale (PDF) — p.4](https://fyziklani.org/download/2026/solutions.pdf#page=4)
+![[Fyziklani_2026_PAC_sol1.png]]
 
 
 
@@ -182,6 +185,7 @@ Lego ha fatto un brutto sogno: si trovava in mezzo a una mandria di cavalli in c
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://fyziklani.org/download/2026/solutions.pdf#page=5) · [Soluzione ufficiale (PDF) — p.5](https://fyziklani.org/download/2026/solutions.pdf#page=5)
+![[Fyziklani_2026_PAD_sol1.png]]
 
 
 
@@ -218,6 +222,8 @@ The guillotine has a blade of mass $m$ that slides along the grooves of two vert
 
 La ghigliottina ha una lama di massa $m$ che, cadendo, scorre nelle scanalature di due montanti verticali affacciati. Il coefficiente di attrito tra lama e montanti è $k$ e la forza tra ciascun montante e la lama è $F$. Per tagliare la testa serve un'energia $E$. Determina l'altezza minima della ghigliottina tenendo conto dell'energia dissipata per attrito.
 
+![[Fyziklani_2026_PAE_sol2.png]]
+
 **Risposta:** $h = \dfrac{E}{mg - 2kF}$
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -227,6 +233,7 @@ La ghigliottina ha una lama di massa $m$ che, cadendo, scorre nelle scanalature 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.5](https://fyziklani.org/download/2026/solutions.pdf#page=5) · [Soluzione ufficiale (PDF) — p.5](https://fyziklani.org/download/2026/solutions.pdf#page=5)
+![[Fyziklani_2026_PAE_sol1.png]]
 
 
 
@@ -263,6 +270,8 @@ We have a pile of nachos and a big bowl of dip. The nachos have the shape of an 
 
 Abbiamo un mucchio di nachos e una grande ciotola di salsa. I nachos hanno la forma di un triangolo equilatero di lato $a = 5.2\,\mathrm{cm}$. Di quale percentuale consumeremo più salsa intingendo i nachos tenendoli per un vertice anziché per il punto medio di un lato? In entrambi i casi teniamo i nachos in modo che le dita restino pulite, lasciando non intinta una lunghezza $h = 0.62\,\mathrm{cm}$. Supponi che si raccolga uno strato di salsa di spessore costante. Trascura lo spessore dei nachos.
 
+![[Fyziklani_2026_PAF_sol2.png]]
+
 **Risposta:** $\approx 32\,\%$ in più
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -272,10 +281,11 @@ Abbiamo un mucchio di nachos e una grande ciotola di salsa. I nachos hanno la fo
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://fyziklani.org/download/2026/solutions.pdf#page=6) · [Soluzione ufficiale (PDF) — p.6](https://fyziklani.org/download/2026/solutions.pdf#page=6)
+![[Fyziklani_2026_PAF_sol1.png]]
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Fyziklání 2026 — Problema 7" data-tags="kg/prova,paese/Repubblica Ceca,comp/Fyziklani,nazione/repubblica-ceca,tipo-gara/squadre,livello/internazionale,difficolta/2,multidisciplina/mono,topic/nuclear-and-particle-physics,argomento/fisica-moderna,object/nucleus"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="Fyziklání 2026 — Problema 7" data-tags="kg/prova,paese/Repubblica Ceca,comp/Fyziklani,nazione/repubblica-ceca,tipo-gara/squadre,livello/internazionale,difficolta/2,multidisciplina/mono,topic/nuclear-and-particle-physics,argomento/fisica-moderna,object/nucleus,topic/nuclear-e-particle-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -315,6 +325,7 @@ La centrale nucleare di Temelín ha una potenza termica $P = 6.2\,\mathrm{GW}$. 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** [[Nucleus (object)|Nucleus]]
 **Fonte:** [Testo (PDF) — p.7](https://fyziklani.org/download/2026/solutions.pdf#page=7) · [Soluzione ufficiale (PDF) — p.7](https://fyziklani.org/download/2026/solutions.pdf#page=7)
+![[Fyziklani_2026_PAG_sol1.png]]
 
 
 
@@ -339,7 +350,7 @@ A firefighter is extinguishing a fire by continuously spraying the surroundings 
 **Topic:** [[Newtonian Mechanics]], [[Fluid Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Continuity Equation (metodo)|Continuity Equation]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Projectile (object)|Projectile]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Projectile (object)|Projectile]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.8](https://fyziklani.org/download/2026/solutions.pdf#page=8) · [Soluzione ufficiale (PDF) — p.8](https://fyziklani.org/download/2026/solutions.pdf#page=8)
 
 
@@ -356,8 +367,9 @@ Un vigile del fuoco spegne un incendio spruzzando con continuità un getto d'acq
 **Topic:** [[Newtonian Mechanics]], [[Fluid Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Continuity Equation (metodo)|Continuity Equation]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Projectile (object)|Projectile]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Projectile (object)|Projectile]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.8](https://fyziklani.org/download/2026/solutions.pdf#page=8) · [Soluzione ufficiale (PDF) — p.8](https://fyziklani.org/download/2026/solutions.pdf#page=8)
+![[Fyziklani_2026_PAH_sol1.png]]
 
 
 
@@ -398,6 +410,8 @@ Cercando un regalo romantico per la sua ragazza Julka prima di San Valentino, Vl
 
 ![[Fyziklani_2026_PBA_fig1.png]]
 
+![[Fyziklani_2026_PBA_sol2.png]]
+
 **Risposta:** $\rho = \dfrac{8M_\mathrm{F} + 4M_\mathrm{Ca}}{N_A a^3} \approx 3\,181\,\mathrm{kg\,m^{-3}}$
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -407,6 +421,7 @@ Cercando un regalo romantico per la sua ragazza Julka prima di San Valentino, Vl
 **Competenze:** [[Significant Figures (competenza)|Significant Figures]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** [[Atom (object)|Atom]]
 **Fonte:** [Testo (PDF) — p.8](https://fyziklani.org/download/2026/solutions.pdf#page=8) · [Soluzione ufficiale (PDF) — p.8](https://fyziklani.org/download/2026/solutions.pdf#page=8)
+![[Fyziklani_2026_PBA_sol1.png]]
 
 
 
@@ -443,6 +458,8 @@ Imagine a cylindrical glass of height $h$ and base diameter $d$. Suppose that it
 
 Immagina un bicchiere cilindrico di altezza $h$ e diametro di base $d$. Supponi che il suo centro di massa si trovi a metà dell'asse. Qual è il coefficiente minimo di attrito statico con il piano d'appoggio necessario perché sia possibile ribaltare il bicchiere spingendolo solo lateralmente? La spinta può essere applicata in qualsiasi punto, ma solo orizzontalmente.
 
+![[Fyziklani_2026_PBB_sol2.png]]
+
 **Risposta:** $f = \dfrac{d}{2h}$
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -452,6 +469,7 @@ Immagina un bicchiere cilindrico di altezza $h$ e diametro di base $d$. Supponi 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.9](https://fyziklani.org/download/2026/solutions.pdf#page=9) · [Soluzione ufficiale (PDF) — p.9](https://fyziklani.org/download/2026/solutions.pdf#page=9)
+![[Fyziklani_2026_PBB_sol1.png]]
 
 
 
@@ -495,6 +513,7 @@ Una moneta metallica di densità $\rho = 2\,580\,\mathrm{kg\,m^{-3}}$, raggio $r
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Disk (object)|Disk]]
 **Fonte:** [Testo (PDF) — p.10](https://fyziklani.org/download/2026/solutions.pdf#page=10) · [Soluzione ufficiale (PDF) — p.10](https://fyziklani.org/download/2026/solutions.pdf#page=10)
+![[Fyziklani_2026_PBC_sol1.png]]
 
 
 
@@ -519,7 +538,7 @@ Duty calls, so Marek grabs it, ties it to a rope of length $l = 3.0\,\mathrm{m}$
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Projectile (object)|Projectile]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Projectile (object)|Projectile]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.10](https://fyziklani.org/download/2026/solutions.pdf#page=10) · [Soluzione ufficiale (PDF) — p.11](https://fyziklani.org/download/2026/solutions.pdf#page=11)
 
 
@@ -536,8 +555,9 @@ Il dovere chiama, così Marek lo afferra, lo lega a una corda di lunghezza $l = 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Projectile (object)|Projectile]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Projectile (object)|Projectile]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.10](https://fyziklani.org/download/2026/solutions.pdf#page=10) · [Soluzione ufficiale (PDF) — p.11](https://fyziklani.org/download/2026/solutions.pdf#page=11)
+![[Fyziklani_2026_PBD_sol1.png]]
 
 
 
@@ -581,6 +601,7 @@ Anička tiene il gatto di Schrödinger in una scatola chiusa e inizialmente asse
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://fyziklani.org/download/2026/solutions.pdf#page=11) · [Soluzione ufficiale (PDF) — p.12](https://fyziklani.org/download/2026/solutions.pdf#page=12)
+![[Fyziklani_2026_PBE_sol1.png]]
 
 
 
@@ -617,6 +638,8 @@ Consider a solid homogeneous sphere of radius $r$ and mass $m$ rolling inside a 
 
 Considera una sfera piena omogenea di raggio $r$ e massa $m$ che rotola all'interno di una cavità cilindrica di raggio interno $R = 3r$. La cavità ha l'asse parallelo al piano orizzontale e l'accelerazione di gravità $g$ è verticale. Per qualche giro le perdite di energia sono trascurabili e la sfera rotola senza strisciare. Il rapporto tra la velocità della sfera nel punto più basso del moto, $v_1$, e quella nel punto più alto, $v_2$, è $v_1 = 7v_2/4 = 1.75\,v_2$. Qual è la velocità massima $v_\mathrm{max}$ raggiunta dalla sfera? Esprimi il risultato con una formula che contenga solo i parametri $m$, $g$ e $r$.
 
+![[Fyziklani_2026_PBF_sol2.png]]
+
 **Risposta:** $v_\mathrm{max} = v_1 = \sqrt{280\,gr/33}$ (indipendente da $m$)
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -626,6 +649,7 @@ Considera una sfera piena omogenea di raggio $r$ e massa $m$ che rotola all'inte
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Sphere (object)|Sphere]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.12](https://fyziklani.org/download/2026/solutions.pdf#page=12) · [Soluzione ufficiale (PDF) — p.12](https://fyziklani.org/download/2026/solutions.pdf#page=12)
+![[Fyziklani_2026_PBF_sol1.png]]
 
 
 
@@ -662,6 +686,8 @@ We would like to grab a large ball with one hand and hold it underneath. Let us 
 
 Vogliamo afferrare un pallone grande con una mano e tenerlo da sotto. Modelliamo la situazione così: abbiamo $N = 5$ dita, quindi possiamo agire in $N$ punti. Il coefficiente di attrito tra un dito e il pallone è $f = 0.53$. Le dita sono disposte simmetricamente attorno al polo del pallone, che nel campo gravitazionale punta verso l'alto. Qual è il minimo angolo zenitale (cioè quanto vicino al polo) che dobbiamo scegliere per riuscire ancora a tenere il pallone? La massa del pallone è $550\,\mathrm{g}$ e la forza normale che un dito può esercitare sul pallone è $5.6\,\mathrm{N}$.
 
+![[Fyziklani_2026_PBG_sol2.png]]
+
 **Risposta:** $\alpha \approx 72^\circ$
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -671,10 +697,11 @@ Vogliamo afferrare un pallone grande con una mano e tenerlo da sotto. Modelliamo
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Ball (object)|Ball]], [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.13](https://fyziklani.org/download/2026/solutions.pdf#page=13) · [Soluzione ufficiale (PDF) — p.13](https://fyziklani.org/download/2026/solutions.pdf#page=13)
+![[Fyziklani_2026_PBG_sol1.png]]
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="Fyziklání 2026 — Problema 16" data-tags="kg/prova,paese/Repubblica Ceca,comp/Fyziklani,nazione/repubblica-ceca,tipo-gara/squadre,livello/internazionale,difficolta/2,multidisciplina/multi,topic/thermodynamics,topic/elasticity-and-materials,argomento/termodinamica,object/cylinder"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="Fyziklání 2026 — Problema 16" data-tags="kg/prova,paese/Repubblica Ceca,comp/Fyziklani,nazione/repubblica-ceca,tipo-gara/squadre,livello/internazionale,difficolta/2,multidisciplina/multi,topic/thermodynamics,topic/elasticity-and-materials,argomento/termodinamica,object/cylinder,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -705,7 +732,6 @@ David once woke up with a strange dream: he wanted to fit a bolt with outer diam
 
 Una volta David si è svegliato da uno strano sogno: voleva infilare un bullone di diametro esterno $d_2 = 18.0\,\mathrm{mm}$ in un dado di diametro interno $d_1 = 12.0\,\mathrm{mm}$, entrambi misurati a temperatura ambiente $t_\mathrm{amb} = 20.0\,^\circ\mathrm{C}$. Per riuscirci ha comprato una caraffa di azoto liquido a temperatura $T_{\mathrm{N_2}} = 77.0\,\mathrm{K}$ e vi ha immerso il bullone. A quale temperatura termodinamica deve scaldare il dado perché si possano avvitare? Trascura dilatazione e contrazione delle filettature. Il coefficiente di dilatazione termica di entrambi gli oggetti è $\alpha = 345\cdot 10^{-6}\,\mathrm{K^{-1}}$ e lo supponiamo indipendente dalla temperatura.
 
-$t_\mathrm{room}=20.0\,^\circ\mathrm{C}$
 **Risposta:** $T_\mathrm{dado} \approx 1\,420\,\mathrm{K}$
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -715,10 +741,11 @@ $t_\mathrm{room}=20.0\,^\circ\mathrm{C}$
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.14](https://fyziklani.org/download/2026/solutions.pdf#page=14) · [Soluzione ufficiale (PDF) — p.15](https://fyziklani.org/download/2026/solutions.pdf#page=15)
+![[Fyziklani_2026_PBH_sol1.png]]
 
 
 
-<span class="atom-split" id="q17" data-atom="q17" data-title="Fyziklání 2026 — Problema 17" data-tags="kg/prova,paese/Repubblica Ceca,comp/Fyziklani,nazione/repubblica-ceca,tipo-gara/squadre,livello/internazionale,difficolta/3,multidisciplina/mono,topic/nuclear-and-particle-physics,argomento/fisica-moderna,object/atom"></span>
+<span class="atom-split" id="q17" data-atom="q17" data-title="Fyziklání 2026 — Problema 17" data-tags="kg/prova,paese/Repubblica Ceca,comp/Fyziklani,nazione/repubblica-ceca,tipo-gara/squadre,livello/internazionale,difficolta/3,multidisciplina/mono,topic/nuclear-and-particle-physics,argomento/fisica-moderna,object/atom,topic/nuclear-e-particle-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -758,6 +785,7 @@ Nel film *Avengers: Infinity War* il cattivo Thanos riduce in polvere metà degl
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Atom (object)|Atom]]
 **Fonte:** [Testo (PDF) — p.15](https://fyziklani.org/download/2026/solutions.pdf#page=15) · [Soluzione ufficiale (PDF) — p.15](https://fyziklani.org/download/2026/solutions.pdf#page=15)
+![[Fyziklani_2026_PCA_sol1.png]]
 
 
 
@@ -796,6 +824,8 @@ Paťo was driving a car uphill along a long, straight, empty road with a constan
 
 Paťo guidava in salita lungo una strada lunga, rettilinea e deserta, con inclinazione costante $\alpha = 3.8^\circ$. All'improvviso ha sentito uno strano rumore, ha guardato nello specchietto e gli si è gelato il sangue: la ruota posteriore della sua auto rotolava dietro il veicolo. L'auto però ha proseguito come se nulla fosse, così ha cominciato a pensare a cosa fare con la ruota. Fermarla a mano sarebbe pericoloso, quindi ha deciso di aspettarla nel punto in cui si sarebbe fermata. A che distanza dal punto di distacco si ferma la ruota? Considera la ruota un cilindro rigido omogeneo di massa $m = 21\,\mathrm{kg}$ e raggio $r = 32\,\mathrm{cm}$. Subito dopo il distacco la ruota aveva velocità tangenziale $v = 90\,\mathrm{km\,h^{-1}}$ e ha rotolato senza strisciare lungo il percorso rettilineo dell'auto fino a fermarsi. La ruota è inoltre frenata, in verso opposto al moto, da una forza resistente di modulo $kF_N$ applicata nel centro di massa, dove $k = 2.4\cdot 10^{-2}$ è un coefficiente di proporzionalità e $F_N$ è la forza normale esercitata dalla strada sulla ruota. Trascura ogni deformazione della ruota.
 
+![[Fyziklani_2026_PCB_sol2.png]] ![[Fyziklani_2026_PCB_sol3.png]]
+
 **Risposta:** $s = \dfrac{3v^2}{4g(\sin\alpha + k\cos\alpha)} \approx 0.53\,\mathrm{km}$
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -805,6 +835,7 @@ Paťo guidava in salita lungo una strada lunga, rettilinea e deserta, con inclin
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Wheel (object)|Wheel]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.16](https://fyziklani.org/download/2026/solutions.pdf#page=16) · [Soluzione ufficiale (PDF) — p.16](https://fyziklani.org/download/2026/solutions.pdf#page=16)
+![[Fyziklani_2026_PCB_sol1.png]]
 
 
 
@@ -841,6 +872,8 @@ The Wien filter is a device used to select from a beam of charged particles only
 
 Il filtro di Wien è un dispositivo che seleziona, da un fascio di particelle cariche, solo quelle con una determinata velocità. È formato da due piastre parallele tra le quali c'è un campo elettrico uniforme di modulo $E$, insieme a un campo magnetico uniforme di modulo $B$ perpendicolare al campo elettrico. Il fascio entra nella regione tra le piastre con velocità perpendicolare a entrambi i campi. Per dati valori di $E$ e $B$, con quale velocità le particelle attraversano il filtro senza alcuna variazione della direzione del moto?
 
+![[Fyziklani_2026_PCC_sol2.png]]
+
 **Risposta:** $v = E/B$
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -850,6 +883,7 @@ Il filtro di Wien è un dispositivo che seleziona, da un fascio di particelle ca
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Particle Beam (object)|Particle Beam]]
 **Fonte:** [Testo (PDF) — p.18](https://fyziklani.org/download/2026/solutions.pdf#page=18) · [Soluzione ufficiale (PDF) — p.18](https://fyziklani.org/download/2026/solutions.pdf#page=18)
+![[Fyziklani_2026_PCC_sol1.png]]
 
 
 
@@ -886,6 +920,8 @@ Imagine a sink in the shape of a hollow cylinder with a radius $r$. At one point
 
 Immagina un lavandino a forma di cilindro cavo di raggio $r$. In un punto del bordo inferiore esce un getto d'acqua che ricade esattamente al centro del fondo del lavandino. L'acqua raggiunge un'altezza massima $h$ sopra il fondo. Qual è la velocità angolare massima con cui possiamo far ruotare il lavandino, insieme all'ugello, attorno all'asse del cilindro senza che l'acqua colpisca la parete del cilindro?
 
+![[Fyziklani_2026_PCD_sol2.png]]
+
 **Risposta:** $\omega = \sqrt{\dfrac{g}{8h}}$
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -895,10 +931,11 @@ Immagina un lavandino a forma di cilindro cavo di raggio $r$. In un punto del bo
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Projectile (object)|Projectile]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.19](https://fyziklani.org/download/2026/solutions.pdf#page=19) · [Soluzione ufficiale (PDF) — p.19](https://fyziklani.org/download/2026/solutions.pdf#page=19)
+![[Fyziklani_2026_PCD_sol1.png]]
 
 
 
-<span class="atom-split" id="q21" data-atom="q21" data-title="Fyziklání 2026 — Problema 21" data-tags="kg/prova,paese/Repubblica Ceca,comp/Fyziklani,nazione/repubblica-ceca,tipo-gara/squadre,livello/internazionale,difficolta/3,multidisciplina/mono,topic/oscillations-and-waves,argomento/onde-e-oscillazioni"></span>
+<span class="atom-split" id="q21" data-atom="q21" data-title="Fyziklání 2026 — Problema 21" data-tags="kg/prova,paese/Repubblica Ceca,comp/Fyziklani,nazione/repubblica-ceca,tipo-gara/squadre,livello/internazionale,difficolta/3,multidisciplina/mono,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -938,6 +975,7 @@ Il Titanic naviga a velocità $v = 45.0\,\mathrm{km\,h^{-1}}$ verso un iceberg q
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.20](https://fyziklani.org/download/2026/solutions.pdf#page=20) · [Soluzione ufficiale (PDF) — p.20](https://fyziklani.org/download/2026/solutions.pdf#page=20)
+![[Fyziklani_2026_PCE_sol1.png]]
 
 
 
@@ -978,6 +1016,8 @@ Martin voleva liberarsi degli aghi di un albero di Natale facendolo ruotare atto
 
 ![[Fyziklani_2026_PCF_fig1.png]]
 
+![[Fyziklani_2026_PCF_sol2.png]]
+
 **Risposta:** $E_k = \tfrac12 (I_p + I_d)\,\omega^2 \approx 27.5\,\mathrm{J}$
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -987,10 +1027,11 @@ Martin voleva liberarsi degli aghi di un albero di Natale facendolo ruotare atto
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Disk (object)|Disk]], [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.20](https://fyziklani.org/download/2026/solutions.pdf#page=20) · [Soluzione ufficiale (PDF) — p.20](https://fyziklani.org/download/2026/solutions.pdf#page=20)
+![[Fyziklani_2026_PCF_sol1.png]]
 
 
 
-<span class="atom-split" id="q23" data-atom="q23" data-title="Fyziklání 2026 — Problema 23" data-tags="kg/prova,paese/Repubblica Ceca,comp/Fyziklani,nazione/repubblica-ceca,tipo-gara/squadre,livello/internazionale,difficolta/3,multidisciplina/multi,topic/oscillations-and-waves,topic/newtonian-mechanics,argomento/onde-e-oscillazioni,object/block"></span>
+<span class="atom-split" id="q23" data-atom="q23" data-title="Fyziklání 2026 — Problema 23" data-tags="kg/prova,paese/Repubblica Ceca,comp/Fyziklani,nazione/repubblica-ceca,tipo-gara/squadre,livello/internazionale,difficolta/3,multidisciplina/multi,topic/oscillations-and-waves,topic/newtonian-mechanics,argomento/onde-e-oscillazioni,object/block,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1023,6 +1064,8 @@ A body of mass $m = 100\,\mathrm{g}$ is placed on a plate that undergoes harmoni
 
 Un corpo di massa $m = 100\,\mathrm{g}$ è appoggiato su un piano che compie oscillazioni armoniche nel proprio piano con pulsazione $\omega$ e ampiezza $A = 3.0\,\mathrm{cm}$. Qual è il valore limite di $\omega$ oltre il quale il piano comincia a scivolare sotto il corpo? Il coefficiente di attrito tra corpo e piano è $f = 0.60$.
 
+![[Fyziklani_2026_PCG_sol2.png]]
+
 **Risposta:** $\omega = \sqrt{fg/A} \approx 14\,\mathrm{rad\,s^{-1}}$
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -1032,6 +1075,7 @@ Un corpo di massa $m = 100\,\mathrm{g}$ è appoggiato su un piano che compie osc
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.21](https://fyziklani.org/download/2026/solutions.pdf#page=21) · [Soluzione ufficiale (PDF) — p.21](https://fyziklani.org/download/2026/solutions.pdf#page=21)
+![[Fyziklani_2026_PCG_sol1.png]]
 
 
 
@@ -1075,6 +1119,7 @@ Qual è il flusso del campo elettrico attraverso una faccia di un icosaedro rego
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.22](https://fyziklani.org/download/2026/solutions.pdf#page=22) · [Soluzione ufficiale (PDF) — p.22](https://fyziklani.org/download/2026/solutions.pdf#page=22)
+![[Fyziklani_2026_PCH_sol1.png]]
 
 
 
@@ -1111,6 +1156,8 @@ Consider a voltage source $U = 250\,\mathrm{V}$ and a resistor whose resistance 
 
 Considera un generatore di tensione $U = 250\,\mathrm{V}$ e un resistore la cui resistenza varia con la temperatura secondo $R(T) = R_0(1 + \alpha\Delta T)$, dove $R_0 = 5.0\,\Omega$ è la resistenza a temperatura ambiente, $\alpha = 4.9\cdot 10^{-3}\,\mathrm{K^{-1}}$ è il coefficiente termico della resistenza e $\Delta T$ è la differenza tra la temperatura del resistore e quella ambiente. Supponi che il resistore sia più caldo dell'ambiente di $\Delta T = \beta P$, dove $P$ è la potenza dissipata nel resistore e $\beta = 1.5\cdot 10^{-2}\,\mathrm{K\,W^{-1}}$. Qual è la corrente a regime?
 
+![[Fyziklani_2026_PDA_sol2.png]]
+
 **Risposta:** $I = \dfrac{\sqrt{R_0^2 + 4R_0\alpha\beta U^2} - R_0}{2R_0\alpha\beta U} \approx 32\,\mathrm{A}$
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -1120,6 +1167,7 @@ Considera un generatore di tensione $U = 250\,\mathrm{V}$ e un resistore la cui 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.22](https://fyziklani.org/download/2026/solutions.pdf#page=22) · [Soluzione ufficiale (PDF) — p.22](https://fyziklani.org/download/2026/solutions.pdf#page=22)
+![[Fyziklani_2026_PDA_sol1.png]]
 
 
 
@@ -1156,6 +1204,8 @@ Two identical smooth spheres with radii $r = 10\,\mathrm{cm}$ lie at rest on a h
 
 Due sfere lisce identiche di raggio $r = 10\,\mathrm{cm}$ sono ferme su un tavolo orizzontale, con i centri a distanza $d = 30\,\mathrm{cm}$. Una terza sfera identica arriva da lontano con velocità $v = 1.0\,\mathrm{m\,s^{-1}}$ lungo l'asse del segmento che congiunge i loro centri. Tutti gli urti sono istantanei e perfettamente elastici. Quale sarà la velocità della sfera incidente dopo gli urti? Dai un risultato positivo se prosegue nel verso originale e negativo se torna indietro.
 
+![[Fyziklani_2026_PDB_sol2.png]]
+
 **Risposta:** $v_1 = v\,\dfrac{d^2 - 8r^2}{24r^2 - d^2} \approx 0.067\,\mathrm{m\,s^{-1}}$
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -1165,6 +1215,7 @@ Due sfere lisce identiche di raggio $r = 10\,\mathrm{cm}$ sono ferme su un tavol
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.23](https://fyziklani.org/download/2026/solutions.pdf#page=23) · [Soluzione ufficiale (PDF) — p.23](https://fyziklani.org/download/2026/solutions.pdf#page=23)
+![[Fyziklani_2026_PDB_sol1.png]]
 
 
 
@@ -1201,6 +1252,8 @@ Consider a classic Watt governor consisting of a vertical axis to which two mass
 
 Considera un classico regolatore di Watt: un asse verticale al quale sono incernierati liberamente, in un unico snodo comune, due bracci di massa trascurabile lunghi $l = 30.0\,\mathrm{cm}$. Alle estremità dei bracci sono fissati piccoli pesi sferici di massa $m = 100\,\mathrm{g}$. Quando l'asse comincia a ruotare, i bracci si sollevano per effetto della forza centrifuga. Nel nostro caso i pesi hanno inoltre cariche identiche $q = 2.00\,\mu\mathrm{C}$ e tutto il sistema è immerso in un campo magnetico uniforme di modulo ipotetico $B = 750\,\mathrm{kT}$ diretto lungo l'asse. Con quale velocità angolare minima $\omega$ i bracci possono aprirsi fino a un angolo $2\vartheta = 90.0^\circ$?
 
+![[Fyziklani_2026_PDC_sol2.png]]
+
 **Risposta:** $|\omega| \approx 2.15\,\mathrm{rad\,s^{-1}}$
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -1210,6 +1263,7 @@ Considera un classico regolatore di Watt: un asse verticale al quale sono incern
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Point Charge (object)|Point Charge]], [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.24](https://fyziklani.org/download/2026/solutions.pdf#page=24) · [Soluzione ufficiale (PDF) — p.24](https://fyziklani.org/download/2026/solutions.pdf#page=24)
+![[Fyziklani_2026_PDC_sol1.png]]
 
 
 
@@ -1257,6 +1311,7 @@ La nonna ha sentito parlare della forza di Coriolis e, viaggiando in treno da Pr
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.26](https://fyziklani.org/download/2026/solutions.pdf#page=26) · [Soluzione ufficiale (PDF) — p.26](https://fyziklani.org/download/2026/solutions.pdf#page=26)
+![[Fyziklani_2026_PDD_sol1.png]]
 
 
 
@@ -1293,6 +1348,8 @@ Jan Neruda is fed up with his old straw mattress. Instead of gradually scatterin
 
 Jan Neruda ne ha abbastanza del suo vecchio pagliericcio. Invece di disperderlo a poco a poco dalle gambe dei pantaloni durante le passeggiate, decide di appallottolarlo in una piccola palla di massa $m = 20\,\mathrm{kg}$ e di lanciarla nella Moldava con una catapulta fatta in casa, dalla sua abitazione in via Konviktská n. 30. Il fiume si trova a distanza $L = 250\,\mathrm{m}$ e i $13/15$ centrali della traiettoria sono ostruiti da case alte $h = 18\,\mathrm{m}$, che deve scavalcare. Resta da scegliere una molla abbastanza rigida per la catapulta. Qual è la costante elastica minima necessaria se la catapulta consente un allungamento massimo $x = 1.25\,\mathrm{m}$? La catapulta può sparare con qualsiasi angolo.
 
+![[Fyziklani_2026_PDE_sol2.png]]
+
 **Risposta:** $k \approx 32\,\mathrm{kN\,m^{-1}}$
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -1302,6 +1359,7 @@ Jan Neruda ne ha abbastanza del suo vecchio pagliericcio. Invece di disperderlo 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Projectile (object)|Projectile]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.26](https://fyziklani.org/download/2026/solutions.pdf#page=26) · [Soluzione ufficiale (PDF) — p.27](https://fyziklani.org/download/2026/solutions.pdf#page=27)
+![[Fyziklani_2026_PDE_sol1.png]]
 
 
 
@@ -1338,6 +1396,8 @@ In the deepest abyss of Hell, in the very ninth circle, Lucifer himself with thr
 
 Nell'abisso più profondo dell'Inferno, proprio nel nono cerchio, Lucifero con le sue tre facce è conficcato al centro di una distesa ghiacciata e tiene un traditore in ciascuna bocca. Attorno a lui, sul ghiaccio, è tracciato un pentacolo: una circonferenza di raggio $R$ in cui è inscritta una stella regolare a cinque punte. In tre dei vertici della stella si trova una carica $Q$ e in tre delle intersezioni della stella una carica $q$ dello stesso segno. Quanto deve valere il rapporto $Q/q$ perché il campo elettrico al centro del pentacolo, dove si trova Lucifero, sia nullo?
 
+![[Fyziklani_2026_PDF_sol2.png]]
+
 **Risposta:** $Q/q = (\tan 72^\circ\cos 54^\circ + \sin 54^\circ)^2 \approx 6.85$
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -1347,6 +1407,7 @@ Nell'abisso più profondo dell'Inferno, proprio nel nono cerchio, Lucifero con l
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.28](https://fyziklani.org/download/2026/solutions.pdf#page=28) · [Soluzione ufficiale (PDF) — p.28](https://fyziklani.org/download/2026/solutions.pdf#page=28)
+![[Fyziklani_2026_PDF_sol1.png]]
 
 
 
@@ -1383,6 +1444,8 @@ Consider a bead of mass $m$ sliding freely on a wire in the shape of a parabolic
 
 Considera una perlina di massa $m$ che scorre liberamente su un filo a forma di parabola $y = ax^2$ in un campo gravitazionale uniforme. Il filo ruota attorno al proprio asse (“l'asse $y$”), parallelo a $\boldsymbol{g}$. Quale deve essere la velocità angolare $\omega$ perché la perlina non scivoli lungo la parabola, qualunque sia la sua posizione?
 
+![[Fyziklani_2026_PDG_sol2.png]]
+
 **Risposta:** $\omega = \sqrt{2ga}$
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -1392,6 +1455,7 @@ Considera una perlina di massa $m$ che scorre liberamente su un filo a forma di 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.29](https://fyziklani.org/download/2026/solutions.pdf#page=29) · [Soluzione ufficiale (PDF) — p.29](https://fyziklani.org/download/2026/solutions.pdf#page=29)
+![[Fyziklani_2026_PDG_sol1.png]]
 
 
 
@@ -1434,6 +1498,8 @@ Quando attraversa la strada di corsa, Lego a volte se la cava per un soffio; sta
 
 ![[Fyziklani_2026_PDH_fig1.png]]
 
+![[Fyziklani_2026_PDH_sol2.png]] ![[Fyziklani_2026_PDH_sol3.png]]
+
 **Risposta:** $v_L = \dfrac{v\,y}{\sqrt{y^2 + a^2}}$
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -1443,10 +1509,11 @@ Quando attraversa la strada di corsa, Lego a volte se la cava per un soffio; sta
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.30](https://fyziklani.org/download/2026/solutions.pdf#page=30) · [Soluzione ufficiale (PDF) — p.30](https://fyziklani.org/download/2026/solutions.pdf#page=30)
+![[Fyziklani_2026_PDH_sol1.png]]
 
 
 
-<span class="atom-split" id="q33" data-atom="q33" data-title="Fyziklání 2026 — Problema 33" data-tags="kg/prova,paese/Repubblica Ceca,comp/Fyziklani,nazione/repubblica-ceca,tipo-gara/squadre,livello/internazionale,difficolta/4,multidisciplina/mono,topic/special-relativity,topic/nuclear-and-particle-physics,argomento/fisica-moderna"></span>
+<span class="atom-split" id="q33" data-atom="q33" data-title="Fyziklání 2026 — Problema 33" data-tags="kg/prova,paese/Repubblica Ceca,comp/Fyziklani,nazione/repubblica-ceca,tipo-gara/squadre,livello/internazionale,difficolta/4,multidisciplina/mono,topic/special-relativity,topic/nuclear-and-particle-physics,argomento/fisica-moderna,topic/nuclear-e-particle-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1483,6 +1550,8 @@ Un kaone con energia totale $E_K = 500\,\mathrm{MeV}$ decade in due pioni identi
 
 *Suggerimento:* conosci certamente la celebre relazione $E = mc^2$. Si può anche scrivere nella forma $E = \sqrt{m_0^2c^4 + p^2c^2}$, dove $m_0$ è la massa a riposo. Sfruttala.
 
+![[Fyziklani_2026_PEA_sol2.png]]
+
 **Risposta:** $\cos\alpha = \dfrac{E_K^2 - 2m_K^2 + 4m_\pi^2}{E_K^2 - 4m_\pi^2}$, $\alpha \approx 168^\circ$
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -1492,6 +1561,7 @@ Un kaone con energia totale $E_K = 500\,\mathrm{MeV}$ decade in due pioni identi
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.32](https://fyziklani.org/download/2026/solutions.pdf#page=32) · [Soluzione ufficiale (PDF) — p.32](https://fyziklani.org/download/2026/solutions.pdf#page=32)
+![[Fyziklani_2026_PEA_sol1.png]]
 
 
 
@@ -1520,7 +1590,7 @@ Consider three steel spheres, each with a mass of $m = 300\,\mathrm{g}$, attache
 **Topic:** [[Electrostatics]], [[Rigid Body Statics]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
-**Objects:** [[Sphere (object)|Sphere]], [[Rope/String (object)|Rope/String]], [[Point Charge (object)|Point Charge]]
+**Objects:** [[Sphere (object)|Sphere]], [[Rope-String (object)|Rope/String]], [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.33](https://fyziklani.org/download/2026/solutions.pdf#page=33) · [Soluzione ufficiale (PDF) — p.33](https://fyziklani.org/download/2026/solutions.pdf#page=33)
 
 
@@ -1530,6 +1600,8 @@ Consider three steel spheres, each with a mass of $m = 300\,\mathrm{g}$, attache
 
 Considera tre sfere d'acciaio, ciascuna di massa $m = 300\,\mathrm{g}$, appese a fili di massa trascurabile lunghi $L = 75\,\mathrm{cm}$. Gli altri estremi dei fili sono legati in un unico punto. Ogni sfera ha carica $q = 5.0\,\mu\mathrm{C}$. Quando tutto il sistema è appeso al punto in cui sono uniti i fili, qual è l'area del triangolo orizzontale formato dalle sfere? Puoi risolvere il problema in modo approssimato o numerico.
 
+![[Fyziklani_2026_PEB_sol2.png]] ![[Fyziklani_2026_PEB_sol3.png]]
+
 **Risposta:** $S \approx 0.13\,\mathrm{m^2}$
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -1537,8 +1609,9 @@ Considera tre sfere d'acciaio, ciascuna di massa $m = 300\,\mathrm{g}$, appese a
 **Topic:** [[Electrostatics]], [[Rigid Body Statics]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
-**Objects:** [[Sphere (object)|Sphere]], [[Rope/String (object)|Rope/String]], [[Point Charge (object)|Point Charge]]
+**Objects:** [[Sphere (object)|Sphere]], [[Rope-String (object)|Rope/String]], [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.33](https://fyziklani.org/download/2026/solutions.pdf#page=33) · [Soluzione ufficiale (PDF) — p.33](https://fyziklani.org/download/2026/solutions.pdf#page=33)
+![[Fyziklani_2026_PEB_sol1.png]]
 
 
 
@@ -1577,6 +1650,8 @@ In the movie *Despicable Me*, the main character Gru shrinks the Moon and steals
 
 Nel film *Cattivissimo me* il protagonista Gru rimpicciolisce la Luna e la ruba. Immagina che, invece di rubarla, Gru l'abbia soltanto rimpicciolita istantaneamente in modo che il rapporto tra la nuova massa e quella originale sia $m/M = 4/5$, conservando direzione e modulo della sua quantità di moto totale e lasciandola in orbita attorno alla Terra. Quale sarebbe il suo nuovo periodo orbitale $\tau$? Supponi che la Luna orbiti attorno alla Terra su una traiettoria circolare di raggio $R = 3.844\cdot 10^{8}\,\mathrm{m}$ e che la massa della Luna sia molto minore di quella della Terra.
 
+![[Fyziklani_2026_PEC_sol2.png]] ![[Fyziklani_2026_PEC_sol3.png]]
+
 **Risposta:** $a = \tfrac{16}{7}R$, $\tau \approx 94.9$ giorni
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -1586,6 +1661,7 @@ Nel film *Cattivissimo me* il protagonista Gru rimpicciolisce la Luna e la ruba.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]], [[Satellite (object)|Satellite]]
 **Fonte:** [Testo (PDF) — p.35](https://fyziklani.org/download/2026/solutions.pdf#page=35) · [Soluzione ufficiale (PDF) — p.35](https://fyziklani.org/download/2026/solutions.pdf#page=35)
+![[Fyziklani_2026_PEC_sol1.png]]
 
 
 
@@ -1629,10 +1705,11 @@ Per evitare che la luce si rifletta sugli occhiali (cosa che, per esempio, sta m
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.38](https://fyziklani.org/download/2026/solutions.pdf#page=38) · [Soluzione ufficiale (PDF) — p.38](https://fyziklani.org/download/2026/solutions.pdf#page=38)
+![[Fyziklani_2026_PED_sol1.png]]
 
 
 
-<span class="atom-split" id="q37" data-atom="q37" data-title="Fyziklání 2026 — Problema 37" data-tags="kg/prova,paese/Repubblica Ceca,comp/Fyziklani,nazione/repubblica-ceca,tipo-gara/squadre,livello/internazionale,difficolta/4,multidisciplina/multi,topic/oscillations-and-waves,topic/rotational-dynamics,argomento/onde-e-oscillazioni,object/rod,object/pendulum"></span>
+<span class="atom-split" id="q37" data-atom="q37" data-title="Fyziklání 2026 — Problema 37" data-tags="kg/prova,paese/Repubblica Ceca,comp/Fyziklani,nazione/repubblica-ceca,tipo-gara/squadre,livello/internazionale,difficolta/4,multidisciplina/multi,topic/oscillations-and-waves,topic/rotational-dynamics,argomento/onde-e-oscillazioni,object/rod,object/pendulum,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1665,6 +1742,8 @@ Consider two rods of length $l = 15\,\mathrm{cm}$, each suspended by one of its 
 
 Considera due aste di lunghezza $l = 15\,\mathrm{cm}$, ciascuna sospesa per un estremo e libera di ruotare attorno al punto di sospensione. I punti di sospensione sono alla stessa altezza, a distanza $l$ l'uno dall'altro, e gli estremi liberi delle aste sono collegati da una terza asta, anch'essa lunga $l$. Tutte e tre le aste hanno massa $m = 300\,\mathrm{g}$. Qual è il periodo delle piccole oscillazioni se mettiamo in moto il sistema nel piano in cui giacciono le aste? Il sistema si trova in un campo gravitazionale di accelerazione $g$.
 
+![[Fyziklani_2026_PEE_sol2.png]]
+
 **Risposta:** $T = 2\pi\sqrt{\dfrac{5l}{6g}}$
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -1674,6 +1753,7 @@ Considera due aste di lunghezza $l = 15\,\mathrm{cm}$, ciascuna sospesa per un e
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rod (object)|Rod]], [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.38](https://fyziklani.org/download/2026/solutions.pdf#page=38) · [Soluzione ufficiale (PDF) — p.38](https://fyziklani.org/download/2026/solutions.pdf#page=38)
+![[Fyziklani_2026_PEE_sol1.png]]
 
 
 
@@ -1717,6 +1797,7 @@ Immagina di trovarti dentro una sfera cava di raggio pari al raggio del Sole $R_
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Sphere (object)|Sphere]], [[Photon (object)|Photon]]
 **Fonte:** [Testo (PDF) — p.40](https://fyziklani.org/download/2026/solutions.pdf#page=40) · [Soluzione ufficiale (PDF) — p.40](https://fyziklani.org/download/2026/solutions.pdf#page=40)
+![[Fyziklani_2026_PEF_sol1.png]]
 
 
 
@@ -1753,6 +1834,8 @@ Jack Sparrow is sailing into a harbor with velocity $v_0$ on a leaking boat. Wat
 
 Jack Sparrow entra in porto con velocità $v_0$ su una barca che fa acqua. L'acqua entra nella barca con portata costante $Q$; il volume totale della barca è $V$ e la sua massa, pirata compreso, è $m_0$. Per ora Jack contrasta l'infiltrazione con un secchio, ma per salvare la sua aura da pirata intende smettere a un certo momento e lasciare che la barca arrivi per inerzia al molo, dove affonderà. A che distanza dal molo deve smettere di usare il secchio? Trascura le forze resistenti.
 
+![[Fyziklani_2026_PEG_sol2.png]]
+
 **Risposta:** $d = \dfrac{m_0 v_0}{Q\rho}\ln\dfrac{V\rho}{m_0}$
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -1762,6 +1845,7 @@ Jack Sparrow entra in porto con velocità $v_0$ su una barca che fa acqua. L'acq
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.40](https://fyziklani.org/download/2026/solutions.pdf#page=40) · [Soluzione ufficiale (PDF) — p.40](https://fyziklani.org/download/2026/solutions.pdf#page=40)
+![[Fyziklani_2026_PEG_sol1.png]]
 
 
 
@@ -1798,6 +1882,8 @@ Archimedes is said to have constructed a machine made of polished copper mirrors
 
 Si racconta che Archimede abbia costruito, per difendere Siracusa, una macchina di specchi di rame lucidato destinata a incendiare le navi nemiche. Immagina una macchina del genere, formata da una lastra di rame piegata a forma di parabola di equazione $\eta = \pi\xi^2$, dove $\pi$ è un parametro. Possiamo regolare il valore del parametro $\pi$, e quindi la focalizzazione dello “specchio”, girando una manovella. La rotazione della manovella è legata linearmente al parametro da $\pi = \alpha\vartheta + \vartheta_0$, dove $\vartheta$ è la rotazione della manovella in radianti e $\alpha = 2.0\cdot 10^{-5}\,\mathrm{m^{-1}\,rad^{-1}}$. La nave deve essere tenuta sotto mira, cioè nel fuoco della parabola. La nave si avvicina di moto rettilineo uniforme con velocità $\nu = 15\,\mathrm{km\,h^{-1}}$ e all'istante $\tau_0 = 0$ è sotto mira alla distanza $\varphi_0 = 1.0\,\mathrm{km}$. Con quale velocità angolare dobbiamo girare la manovella all'istante $\tau = 3.0\,\mathrm{min}$ perché la nave resti sotto mira?
 
+![[Fyziklani_2026_PEH_sol2.png]]
+
 **Risposta:** $\omega = \dfrac{\nu}{4\alpha(\varphi_0 - \nu\tau)^2} \approx 0.83\,\mathrm{rad\,s^{-1}}$
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -1807,6 +1893,7 @@ Si racconta che Archimede abbia costruito, per difendere Siracusa, una macchina 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.42](https://fyziklani.org/download/2026/solutions.pdf#page=42) · [Soluzione ufficiale (PDF) — p.42](https://fyziklani.org/download/2026/solutions.pdf#page=42)
+![[Fyziklani_2026_PEH_sol1.png]]
 
 
 
@@ -1843,6 +1930,8 @@ Marek wants to build a skyscraper at the latitude $\varphi = 15^\circ$ that reac
 
 Marek vuole costruire alla latitudine $\varphi = 15^\circ$ un grattacielo che arrivi alle stelle. Quanto dovrebbe essere alto per rallentare la rotazione terrestre dell'$1\,\%$? Considera la Terra una sfera omogenea di massa $M$, che la costruzione non modifica, perché Marek prende la massa da un buco bianco. Supponi che la massa dell'edificio sia inizialmente ferma e che sia proprio la sua messa in rotazione a rallentare la Terra. Supponi inoltre che il grattacielo sia sufficientemente sottile, omogeneo e di massa $m = 33\cdot 10^{-4}\,M$.
 
+![[Fyziklani_2026_PFA_sol2.png]]
+
 **Risposta:** $l \approx 1\,800\,\mathrm{km}$
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -1852,10 +1941,11 @@ Marek vuole costruire alla latitudine $\varphi = 15^\circ$ un grattacielo che ar
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]], [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.43](https://fyziklani.org/download/2026/solutions.pdf#page=43) · [Soluzione ufficiale (PDF) — p.43](https://fyziklani.org/download/2026/solutions.pdf#page=43)
+![[Fyziklani_2026_PFA_sol1.png]]
 
 
 
-<span class="atom-split" id="q42" data-atom="q42" data-title="Fyziklání 2026 — Problema 42" data-tags="kg/prova,paese/Repubblica Ceca,comp/Fyziklani,nazione/repubblica-ceca,tipo-gara/squadre,livello/internazionale,difficolta/4,multidisciplina/multi,topic/oscillations-and-waves,topic/rotational-dynamics,argomento/onde-e-oscillazioni,object/pulley,object/spring,object/rope-string"></span>
+<span class="atom-split" id="q42" data-atom="q42" data-title="Fyziklání 2026 — Problema 42" data-tags="kg/prova,paese/Repubblica Ceca,comp/Fyziklani,nazione/repubblica-ceca,tipo-gara/squadre,livello/internazionale,difficolta/4,multidisciplina/multi,topic/oscillations-and-waves,topic/rotational-dynamics,argomento/onde-e-oscillazioni,object/pulley,object/spring,object/rope-string,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1878,7 +1968,7 @@ Consider a homogeneous pulley of mass $m$ in the shape of a disk with radius $r$
 **Topic:** [[Oscillations & Waves]], [[Rotational Dynamics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pulley (object)|Pulley]], [[Spring (object)|Spring]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pulley (object)|Pulley]], [[Spring (object)|Spring]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.44](https://fyziklani.org/download/2026/solutions.pdf#page=44) · [Soluzione ufficiale (PDF) — p.44](https://fyziklani.org/download/2026/solutions.pdf#page=44)
 
 
@@ -1888,6 +1978,8 @@ Consider a homogeneous pulley of mass $m$ in the shape of a disk with radius $r$
 
 Considera una carrucola omogenea di massa $m$ a forma di disco di raggio $r$. La appendiamo al soffitto in modo che da un lato la fune sia fissata direttamente al soffitto e dall'altro tramite una molla di costante elastica $k$. Tiriamo la carrucola leggermente verso il basso rispetto alla posizione di equilibrio. Qual è il periodo delle piccole oscillazioni? Supponi che la carrucola non slitti sulla fune.
 
+![[Fyziklani_2026_PFB_sol2.png]]
+
 **Risposta:** $T = 2\pi\sqrt{\dfrac{3m}{8k}}$
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -1895,8 +1987,9 @@ Considera una carrucola omogenea di massa $m$ a forma di disco di raggio $r$. La
 **Topic:** [[Oscillations & Waves]], [[Rotational Dynamics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pulley (object)|Pulley]], [[Spring (object)|Spring]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pulley (object)|Pulley]], [[Spring (object)|Spring]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.44](https://fyziklani.org/download/2026/solutions.pdf#page=44) · [Soluzione ufficiale (PDF) — p.44](https://fyziklani.org/download/2026/solutions.pdf#page=44)
+![[Fyziklani_2026_PFB_sol1.png]]
 
 
 
@@ -1933,6 +2026,8 @@ Three motorcyclists Pepa, Vojta, and Marek, along with their motorcycles, are po
 
 Tre motociclisti, Pepa, Vojta e Marek, con le loro moto, si trovano ai vertici di un triangolo equilatero di lato $a$. All'istante $t = 0$ cominciano contemporaneamente a inseguirsi con velocità $v_0$: Pepa insegue Vojta, Vojta insegue Marek e Marek insegue Pepa. Non vogliono però scontrarsi a tutta velocità, quindi più si avvicinano più rallentano: la loro velocità è direttamente proporzionale alla distanza reciproca, $v(l) = (l/a)\,v_0$. Quanto tempo occorre perché la distanza tra Vojta e Marek si riduca a $x$ (con $x < a$)?
 
+![[Fyziklani_2026_PFC_sol2.png]]
+
 **Risposta:** $t = \dfrac{2a}{3v_0}\ln\dfrac{a}{x}$
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -1942,6 +2037,7 @@ Tre motociclisti, Pepa, Vojta e Marek, con le loro moto, si trovano ai vertici d
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.45](https://fyziklani.org/download/2026/solutions.pdf#page=45) · [Soluzione ufficiale (PDF) — p.45](https://fyziklani.org/download/2026/solutions.pdf#page=45)
+![[Fyziklani_2026_PFC_sol1.png]]
 
 
 
@@ -1968,7 +2064,7 @@ Let us consider a cup in the shape of a hollow cone without a base, of height $h
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Calculus-Integration (metodo)|Calculus-Integration]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.47](https://fyziklani.org/download/2026/solutions.pdf#page=47) · [Soluzione ufficiale (PDF) — p.47](https://fyziklani.org/download/2026/solutions.pdf#page=47)
 
 
@@ -1978,6 +2074,8 @@ Let us consider a cup in the shape of a hollow cone without a base, of height $h
 
 Considera un bicchiere a forma di cono cavo senza base, di altezza $h$ e angolo di apertura $\alpha$. Lo riempiamo fino all'orlo con un liquido di densità $\rho$. Poiché un bicchiere così starebbe in piedi male con il vertice in basso, lo capovolgiamo rapidamente e lo appoggiamo sul tavolo senza versare nemmeno una goccia. Quale forza di spinta (verso l'alto) agisce sul bicchiere? Il liquido al vertice, dentro il cono, è a pressione atmosferica.
 
+![[Fyziklani_2026_PFD_sol2.png]]
+
 **Risposta:** $F = \tfrac{2}{3}\pi\rho g\tan^2\!\tfrac{\alpha}{2}\,h^3$
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -1985,8 +2083,9 @@ Considera un bicchiere a forma di cono cavo senza base, di altezza $h$ e angolo 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Calculus-Integration (metodo)|Calculus-Integration]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.47](https://fyziklani.org/download/2026/solutions.pdf#page=47) · [Soluzione ufficiale (PDF) — p.47](https://fyziklani.org/download/2026/solutions.pdf#page=47)
+![[Fyziklani_2026_PFD_sol1.png]]
 
 
 
@@ -2023,6 +2122,8 @@ Marek has a thin thermally insulating spherical shell of radius $R$ and mass $M$
 
 Marek ha un sottile guscio sferico termicamente isolante, di raggio $R$ e massa $M$, pieno d'acqua. Mette in rotazione la sfera mantenendo ferma l'acqua al suo interno. La sfera comincia a rallentare per l'interazione con l'acqua e, dopo molto tempo, Marek trova che la temperatura all'interno è aumentata di $\Delta T$. A quale velocità angolare aveva portato la sfera? Supponi che l'acqua abbia densità costante $\rho$ e calore specifico $c_v$. A causa dell'attrito, che riscalda anche l'acqua, il momento angolare non si conserva.
 
+![[Fyziklani_2026_PFE_sol2.png]]
+
 **Risposta:** $\omega = 2\sqrt{\dfrac{\pi R\rho c_v\Delta T}{M}}$
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -2032,6 +2133,7 @@ Marek ha un sottile guscio sferico termicamente isolante, di raggio $R$ e massa 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.48](https://fyziklani.org/download/2026/solutions.pdf#page=48) · [Soluzione ufficiale (PDF) — p.48](https://fyziklani.org/download/2026/solutions.pdf#page=48)
+![[Fyziklani_2026_PFE_sol1.png]]
 
 
 
@@ -2072,6 +2174,8 @@ Considera un'asta omogenea posta verticalmente sulla superficie terrestre. Quant
 
 *Suggerimento:* può esserti utile l'approssimazione $\ln(1 + x) \approx x - x^2/2 + x^3/3$, valida per $x$ piccolo.
 
+![[Fyziklani_2026_PFF_sol2.png]]
+
 **Risposta:** $L \approx 6.2\,\mathrm{km}$
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -2081,6 +2185,7 @@ Considera un'asta omogenea posta verticalmente sulla superficie terrestre. Quant
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Rod (object)|Rod]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.49](https://fyziklani.org/download/2026/solutions.pdf#page=49) · [Soluzione ufficiale (PDF) — p.49](https://fyziklani.org/download/2026/solutions.pdf#page=49)
+![[Fyziklani_2026_PFF_sol1.png]]
 
 
 
@@ -2117,6 +2222,8 @@ Vlado bought a new lamp, but as is often the case these days, new devices come o
 
 Vlado ha comprato una lampada nuova ma, come spesso accade oggi, i nuovi apparecchi hanno solo il cavo e nessun alimentatore. Vlado ha a disposizione un alimentatore da $U = 24\,\mathrm{V}$, ma la tensione nominale della lampada è $U_L = 12\,\mathrm{V}$. Decide quindi di collegarla all'alimentatore tramite un potenziometro montato come partitore di tensione. Supponi che la lampada assorba una potenza $P_L = 12\,\mathrm{W}$. Vlado tiene al pianeta e vuole che il rendimento dell'intero sistema sia almeno $\eta = 40\,\%$. Calcola la resistenza totale del potenziometro per cui nel circuito scorre la corrente massima.
 
+![[Fyziklani_2026_PFG_sol2.png]]
+
 **Risposta:** $R \approx 57.6\,\Omega \approx 58\,\Omega$
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -2126,6 +2233,7 @@ Vlado ha comprato una lampada nuova ma, come spesso accade oggi, i nuovi apparec
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.50](https://fyziklani.org/download/2026/solutions.pdf#page=50) · [Soluzione ufficiale (PDF) — p.50](https://fyziklani.org/download/2026/solutions.pdf#page=50)
+![[Fyziklani_2026_PFG_sol1.png]]
 
 
 
@@ -2169,6 +2277,7 @@ David guardava perpendicolarmente una bolla di sapone (per semplicità supponi c
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Bubble (object)|Bubble]], [[Membrane (object)|Membrane]]
 **Fonte:** [Testo (PDF) — p.51](https://fyziklani.org/download/2026/solutions.pdf#page=51) · [Soluzione ufficiale (PDF) — p.52](https://fyziklani.org/download/2026/solutions.pdf#page=52)
+![[Fyziklani_2026_PFH_sol1.png]]
 
 
 
@@ -2216,6 +2325,7 @@ Marek ha due coni di altezza $h$ e angolo di apertura $\alpha$ incollati per le 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.53](https://fyziklani.org/download/2026/solutions.pdf#page=53) · [Soluzione ufficiale (PDF) — p.53](https://fyziklani.org/download/2026/solutions.pdf#page=53)
+![[Fyziklani_2026_PGA_sol1.png]]
 
 
 
@@ -2259,10 +2369,11 @@ Considera una lastra di vetro di spessore $d$ contenente un colorante scuro che 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.54](https://fyziklani.org/download/2026/solutions.pdf#page=54) · [Soluzione ufficiale (PDF) — p.54](https://fyziklani.org/download/2026/solutions.pdf#page=54)
+![[Fyziklani_2026_PGB_sol1.png]]
 
 
 
-<span class="atom-split" id="q51" data-atom="q51" data-title="Fyziklání 2026 — Problema 51" data-tags="kg/prova,paese/Repubblica Ceca,comp/Fyziklani,nazione/repubblica-ceca,tipo-gara/squadre,livello/internazionale,difficolta/5,multidisciplina/multi,topic/thermodynamics,topic/elasticity-and-materials,argomento/termodinamica,object/disk"></span>
+<span class="atom-split" id="q51" data-atom="q51" data-title="Fyziklání 2026 — Problema 51" data-tags="kg/prova,paese/Repubblica Ceca,comp/Fyziklani,nazione/repubblica-ceca,tipo-gara/squadre,livello/internazionale,difficolta/5,multidisciplina/multi,topic/thermodynamics,topic/elasticity-and-materials,argomento/termodinamica,object/disk,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -2295,6 +2406,8 @@ Pepa has always wanted to live as a 2D being on a disk. After a lot of time and 
 
 Pepa ha sempre desiderato vivere come un essere bidimensionale su un disco. Dopo molto tempo e fatica ci è finalmente riuscito. Per festeggiare decide di misurare il raggio del disco su cui vive con un righello bidimensionale di alluminio che giace nello stesso piano del disco. Pepa però ha un amico malvagio, Vojta, invidioso del suo successo, che ha messo il suo mondo su un fornello in modo che la temperatura del disco diminuisca esponenzialmente con la distanza dal centro secondo $t(r) = t_p + A e^{-kr}$, da $t_\mathrm{max} = 160\,^\circ\mathrm{C}$ al centro a $t_\mathrm{min} = 60\,^\circ\mathrm{C}$ al bordo del disco, dove $t_p = 20\,^\circ\mathrm{C}$ è la temperatura ambiente. Di quanto (in percentuale) il raggio misurato da Pepa sarà più corto del raggio vero del disco misurato da Vojta? Supponi che il righello di Vojta sia perfettamente rigido, mentre quello di Pepa ha coefficiente di dilatazione termica costante $\alpha = 2.4\cdot 10^{-5}\,\mathrm{K^{-1}}$ e misura correttamente alla temperatura ambiente $t_p$.
 
+![[Fyziklani_2026_PGC_sol2.png]]
+
 **Risposta:** $\dfrac{R - R'}{R} = \ln\dfrac{1 + \alpha(t_\mathrm{min} - t_p)}{1 + \alpha(t_\mathrm{max} - t_p)} \Big/ \ln\dfrac{t_\mathrm{min} - t_p}{t_\mathrm{max} - t_p} \approx 0.19\,\%$
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -2304,6 +2417,7 @@ Pepa ha sempre desiderato vivere come un essere bidimensionale su un disco. Dopo
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Disk (object)|Disk]]
 **Fonte:** [Testo (PDF) — p.54](https://fyziklani.org/download/2026/solutions.pdf#page=54) · [Soluzione ufficiale (PDF) — p.55](https://fyziklani.org/download/2026/solutions.pdf#page=55)
+![[Fyziklani_2026_PGC_sol1.png]]
 
 
 
@@ -2332,7 +2446,7 @@ Consider a hollow rectangular cuboid with a base of side lengths $a = 50.0\,\mat
 **Topic:** [[Rigid Body Statics]], [[Fluid Mechanics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Sphere (object)|Sphere]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Sphere (object)|Sphere]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.56](https://fyziklani.org/download/2026/solutions.pdf#page=56) · [Soluzione ufficiale (PDF) — p.56](https://fyziklani.org/download/2026/solutions.pdf#page=56)
 
 
@@ -2344,6 +2458,8 @@ Considera un parallelepipedo rettangolo cavo con base di lati $a = 50.0\,\mathrm
 
 ![[Fyziklani_2026_PGD_fig1.png]]
 
+![[Fyziklani_2026_PGD_sol2.png]]
+
 **Risposta:** $W \approx 59.5\,\mathrm{J}$ (angolo limite $\varphi_M \approx 58.2^\circ$)
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -2351,8 +2467,9 @@ Considera un parallelepipedo rettangolo cavo con base di lati $a = 50.0\,\mathrm
 **Topic:** [[Rigid Body Statics]], [[Fluid Mechanics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Sphere (object)|Sphere]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Sphere (object)|Sphere]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.56](https://fyziklani.org/download/2026/solutions.pdf#page=56) · [Soluzione ufficiale (PDF) — p.56](https://fyziklani.org/download/2026/solutions.pdf#page=56)
+![[Fyziklani_2026_PGD_sol1.png]]
 
 
 
@@ -2379,7 +2496,7 @@ Consider a so-called multimode optical fiber in which an LED serves as the light
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Statistical Averaging (metodo)|Statistical Averaging]], [[Calculus-Integration (metodo)|Calculus-Integration]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Photon (object)|Photon]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Photon (object)|Photon]]
 **Fonte:** [Testo (PDF) — p.58](https://fyziklani.org/download/2026/solutions.pdf#page=58) · [Soluzione ufficiale (PDF) — p.58](https://fyziklani.org/download/2026/solutions.pdf#page=58)
 
 
@@ -2389,6 +2506,8 @@ Consider a so-called multimode optical fiber in which an LED serves as the light
 
 Considera una cosiddetta fibra ottica multimodale in cui la sorgente di luce che trasporta l'informazione è un LED. Il diodo si trova al centro di un tubo di diametro $D = 62.5\,\mu\mathrm{m}$ e indice di rifrazione $n = 1.48$ ed emette luce in modo isotropo (ugualmente in tutte le direzioni). Per semplicità supponi che il tubo sia circondato da aria e che l'intero collegamento ottico sia lungo $l = 1.00\,\mathrm{km}$. Calcola il valore medio dei tempi di arrivo, all'estremità del cavo, dei raggi di luce emessi nello stesso istante. Considera solo i raggi che arrivano a destinazione.
 
+![[Fyziklani_2026_PGE_sol2.png]]
+
 **Risposta:** $\langle t\rangle = \dfrac{n^2 l}{c(n-1)}\ln n \approx 5.97\,\mu\mathrm{s}$
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -2396,8 +2515,9 @@ Considera una cosiddetta fibra ottica multimodale in cui la sorgente di luce che
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Statistical Averaging (metodo)|Statistical Averaging]], [[Calculus-Integration (metodo)|Calculus-Integration]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Photon (object)|Photon]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Photon (object)|Photon]]
 **Fonte:** [Testo (PDF) — p.58](https://fyziklani.org/download/2026/solutions.pdf#page=58) · [Soluzione ufficiale (PDF) — p.58](https://fyziklani.org/download/2026/solutions.pdf#page=58)
+![[Fyziklani_2026_PGE_sol1.png]]
 
 
 
@@ -2434,6 +2554,8 @@ There is a mixture of two gases in a vacuum chamber at low pressure – nitrogen
 
 In una camera a vuoto, a bassa pressione, c'è una miscela di due gas, azoto e monossido di carbonio, in parte ionizzati. In uno spettrometro di massa i gas si identificano dal rapporto carica/massa. La massa molecolare relativa dei due gas è però molto simile, circa $M = 28$, e il nostro spettrometro non ha risoluzione sufficiente per distinguerli. Alcune particelle sono ionizzate due volte, e questo dà un segnale nella posizione $M = 14$. Il rapporto tra la sezione d'urto di doppia ionizzazione e quella di ionizzazione singola è $0.015$ per il CO e $0.090$ per l'$\mathrm{N_2}$. Il rapporto tra la sezione d'urto di prima ionizzazione dell'$\mathrm{N_2}$ e quella del CO è $0.83$. Vogliamo ricavare le concentrazioni dei due gas dall'intensità del segnale rivelato nelle due posizioni. Il segnale si misura come corrente amplificata degli ioni che colpiscono il rivelatore. Abbiamo rivelato $I_{28} = 210\,\mu\mathrm{A}$ nella posizione di massa molecolare 28 e $I_{14} = 10.5\,\mu\mathrm{A}$ nella posizione 14. Determina il rapporto tra le concentrazioni di monossido di carbonio e di azoto. Non considerare le loro interazioni reciproche.
 
+![[Fyziklani_2026_PGF_sol2.png]]
+
 **Risposta:** $p_\mathrm{CO}/p_{\mathrm{N_2}} \approx 5.4$
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -2443,6 +2565,7 @@ In una camera a vuoto, a bassa pressione, c'è una miscela di due gas, azoto e m
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
 **Objects:** [[Gas (object)|Gas]], [[Particle Beam (object)|Particle Beam]]
 **Fonte:** [Testo (PDF) — p.59](https://fyziklani.org/download/2026/solutions.pdf#page=59) · [Soluzione ufficiale (PDF) — p.60](https://fyziklani.org/download/2026/solutions.pdf#page=60)
+![[Fyziklani_2026_PGF_sol1.png]]
 
 
 
@@ -2481,6 +2604,8 @@ You have surely experienced walking out of a dimly lit building and suddenly bei
 
 Ti sarà certamente capitato di uscire da un edificio poco illuminato e di essere improvvisamente abbagliato dal Sole. Calcola la forza esercitata dal Sole sulla Terra a causa della sua radiazione. Supponi che la superficie terrestre sia interamente coperta d'acqua, per cui una frazione $\alpha = 0.31$ di tutta la radiazione incidente viene riflessa perfettamente dalla superficie, mentre il resto viene assorbito.
 
+![[Fyziklani_2026_PGG_sol2.png]] ![[Fyziklani_2026_PGG_sol3.png]]
+
 **Risposta:** $F = \dfrac{L_\odot R_\oplus^2}{4cr^2} \approx 5.8\cdot 10^{8}\,\mathrm{N}$ (indipendente dall'albedo)
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -2490,10 +2615,11 @@ Ti sarà certamente capitato di uscire da un edificio poco illuminato e di esser
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]], [[Photon (object)|Photon]]
 **Fonte:** [Testo (PDF) — p.61](https://fyziklani.org/download/2026/solutions.pdf#page=61) · [Soluzione ufficiale (PDF) — p.61](https://fyziklani.org/download/2026/solutions.pdf#page=61)
+![[Fyziklani_2026_PGG_sol1.png]]
 
 
 
-<span class="atom-split" id="q56" data-atom="q56" data-title="Fyziklání 2026 — Problema 56" data-tags="kg/prova,paese/Repubblica Ceca,comp/Fyziklani,nazione/repubblica-ceca,tipo-gara/squadre,livello/internazionale,difficolta/5,multidisciplina/multi,topic/electrostatics,topic/oscillations-and-waves,argomento/elettromagnetismo,object/point-charge"></span>
+<span class="atom-split" id="q56" data-atom="q56" data-title="Fyziklání 2026 — Problema 56" data-tags="kg/prova,paese/Repubblica Ceca,comp/Fyziklani,nazione/repubblica-ceca,tipo-gara/squadre,livello/internazionale,difficolta/5,multidisciplina/multi,topic/electrostatics,topic/oscillations-and-waves,argomento/elettromagnetismo,object/point-charge,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -2526,6 +2652,8 @@ Kubo tried to create a trap for charged particles. For this purpose, he took a t
 
 Kubo ha provato a costruire una trappola per particelle cariche. Ha preso un anello sottile, carico uniformemente, di raggio $R = 1.0\,\mathrm{cm}$ e densità lineare di carica $\lambda = 9.0\cdot 10^{-6}\,\mathrm{C\,m^{-1}}$, e ha posto al suo centro una particella carica con carica specifica $q/m = 5.2\cdot 10^{8}\,\mathrm{C\,kg^{-1}}$. Nella direzione perpendicolare al piano dell'anello questa era purtroppo solo una posizione di equilibrio instabile, quindi ha spostato leggermente la particella dal centro solo nel piano dell'anello. Determina il periodo del moto iniziale della particella attorno al centro dell'anello.
 
+![[Fyziklani_2026_PGH_sol2.png]]
+
 **Risposta:** $T = 4\pi R\sqrt{\dfrac{m\varepsilon_0}{q\lambda}} \approx 5.5\,\mathrm{ns}$
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -2535,6 +2663,7 @@ Kubo ha provato a costruire una trappola per particelle cariche. Ha preso un ane
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.63](https://fyziklani.org/download/2026/solutions.pdf#page=63) · [Soluzione ufficiale (PDF) — p.63](https://fyziklani.org/download/2026/solutions.pdf#page=63)
+![[Fyziklani_2026_PGH_sol1.png]]
 
 
 
@@ -2571,6 +2700,8 @@ We have a point mass on an inclined plane with a variable slope in a homogeneous
 
 Abbiamo un punto materiale su un piano inclinato a pendenza variabile, in un campo gravitazionale uniforme. L'angolo $\alpha$ tra il piano e l'orizzontale viene aumentato lentamente fino al valore $\alpha_1$, in corrispondenza del quale il punto materiale comincia a muoversi. In seguito l'angolo $\alpha$ diminuisce con continuità con velocità angolare $\omega = 1^\circ\,\mathrm{s^{-1}}$, in modo che l'asse di rotazione del piano passi per il punto materiale. Quale distanza lungo il piano inclinato percorre il punto materiale tra le sue due posizioni di quiete? Il coefficiente di attrito statico è $f_s = 0.65$ e quello di attrito dinamico è $f_d = 0.51$.
 
+![[Fyziklani_2026_PHA_sol2.png]]
+
 **Risposta:** $x \approx 27.7\,\mathrm{m}$
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -2580,6 +2711,7 @@ Abbiamo un punto materiale su un piano inclinato a pendenza variabile, in un cam
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.65](https://fyziklani.org/download/2026/solutions.pdf#page=65) · [Soluzione ufficiale (PDF) — p.65](https://fyziklani.org/download/2026/solutions.pdf#page=65)
+![[Fyziklani_2026_PHA_sol1.png]]
 
 
 
@@ -2616,6 +2748,8 @@ We place a conducting, uncharged sphere of radius $R = 7.5\,\mathrm{cm}$ into a 
 
 Poniamo una sfera conduttrice scarica di raggio $R = 7.5\,\mathrm{cm}$ in un campo elettrico uniforme di intensità $E = 333\,\mathrm{V\,m^{-1}}$. Determina il modulo massimo del campo elettrico nella regione.
 
+![[Fyziklani_2026_PHB_sol2.png]]
+
 **Risposta:** $E_\mathrm{max} = 3E = 999\,\mathrm{V\,m^{-1}}$ (sulla superficie, indipendente da $R$)
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -2625,6 +2759,7 @@ Poniamo una sfera conduttrice scarica di raggio $R = 7.5\,\mathrm{cm}$ in un cam
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Conducting Sphere (object)|Conducting Sphere]]
 **Fonte:** [Testo (PDF) — p.67](https://fyziklani.org/download/2026/solutions.pdf#page=67) · [Soluzione ufficiale (PDF) — p.67](https://fyziklani.org/download/2026/solutions.pdf#page=67)
+![[Fyziklani_2026_PHB_sol1.png]]
 
 
 

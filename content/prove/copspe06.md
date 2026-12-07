@@ -115,30 +115,21 @@ Senigallia
 
 **Zanichelli editore**
 
-1.
-On each sheet, write your name and surname at the top left.
-2.
-On each page (sheet)
-write clearly at the top right:
-{ the page numbering, starting from
-1;
-{ the total number of pages used.
+1. On each sheet, write your first name and last name in the top left corner. 2. On each page (sheet), clearly write in the top right corner: { the page numbers, starting from 1; { the total number of pages used.
 
- Zanichelli editore
+Zanichelli Publishers
 
-The
-National
-Competition
+National Gara L
 
-is realized
+Realized
 
-with the support of
-Ministry of Education, University and Research
-Municipality of
-Senigallia
-Scientific High School
-\E.
-Medi" of
-Senigallia
+with the support of the Ministry of Education, of the Universit
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/16ZKloqdGV9KbLJDyiTUBsdiZUyRuG0d_/view)
+a e della Ri er a Com une di Senigallia Li eo S ien ti o \E. Medi" di Senigallia
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1aIs9MtfCniTEp-LqkUfobmyyO4hMYlAE/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/16ZKloqdGV9KbLJDyiTUBsdiZUyRuG0d_/view)

@@ -12,6 +12,8 @@ pdf: >-
 cluster: Meccanica
 n_problemi: '1'
 tags:
+  - topic/rotational-dynamics
+  - topic/conservation-of-energy
   - kg/prova
   - anno/2021
   - paese/Spagna

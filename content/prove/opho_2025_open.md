@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OPhO 2025 — Open — Quesito 1" data-tags="kg/prova,paese/International,comp/OPhO,topic/special-relativity,argomento/fisica-moderna,difficolta/4,multidisciplina/mono,object/electron"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OPhO 2025 — Open — Quesito 1" data-tags="kg/prova,paese/International,comp/OPhO,topic/special-relativity,argomento/fisica-moderna,difficolta/4,multidisciplina/mono,object/electron,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -69,7 +69,7 @@ tags:
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OPhO 2025 — Open — Quesito 3" data-tags="kg/prova,paese/International,comp/OPhO,topic/rotational-dynamics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/cylinder,object/wheel"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OPhO 2025 — Open — Quesito 3" data-tags="kg/prova,paese/International,comp/OPhO,topic/rotational-dynamics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/cylinder,object/wheel,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -91,6 +91,7 @@ tags:
 MSK1/> Due portali rettangolari identici sono disposti orizzontalmente in una camera impermeabile in modo che non possa sfuggire acqua. Una ruota idrica cilindrica solida con massa $m = 10\ \mathrm{kg}$ e raggio $R$ è montata in modo tale che il suo asse orizzontale sia a metà strada tra i due portali. Ogni paga della ruota si estende a una piccola distanza $r \ll R$ e la ruota è posizionata in modo che, quando una paga è orizzontale, si adatta interamente tra i portali e si allinea esattamente con le aperture del portale. L'acqua che entra in un portale viene trasportata istantaneamente alla posizione corrispondente dell'altro portale e esce con la stessa velocità che aveva all'ingresso. I portali non interagiscono con la ruota idrica. Al momento $t = 0$, una lastra orizzontale di acqua di massa $m$, inizialmente a riposo, viene rilasciata direttamente sotto il portale superiore. Determinare l'energia della ruota dopo $5929$ minuti.
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1XNUYuh0_1VRk85vL4MNn2Zs8aHhknH7b/view)
+**Risposta:** **1.35·10¹³ J** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 **Topic:** [[Rotational Dynamics]], [[Conservation of Momentum]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -113,7 +114,7 @@ MSK1/> Due portali rettangolari identici sono disposti orizzontalmente in una ca
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -121,11 +122,12 @@ MSK1/> Due portali rettangolari identici sono disposti orizzontalmente in una ca
 **Fibra ottica.** Un laser che emette luce a lunghezza d'onda in vuoto $\lambda = 1\ \mu\mathrm{m}$ è accoppiato a una fibra ottica dritta di indice di rifrazione $n = 1.5$, raggio $r = 0.1\ \mathrm{mm}$ e lunghezza $l = 100\ \mathrm{m}$. Il laser trasmette periodicamente impulsi di larghezza molto ristretta. Trova la frequenza massima di trasmissione dell'impulso che possa garantire che il ricevitore all'altra estremità della fibra possa distinguere tra gli impulsi senza interferenze.
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1XNUYuh0_1VRk85vL4MNn2Zs8aHhknH7b/view)
+**Risposta:** **4·10⁶ Hz** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 
 
 
@@ -147,7 +149,14 @@ MSK1/> Due portali rettangolari identici sono disposti orizzontalmente in una ca
 
 <div class="qlang-split" data-lang="it"></div>
 
-**GPS cosmologico.** In un futuro in cui l'umanità viaggia al di fuori della nostra galassia, i satelliti GPS sono distribuiti nell'ammasso locale e oltre per soddisfare le esigenze di navigazione dei viaggiatori intergalattici. Un viaggiatore nella galassia di Andromeda, a $2.5$ milioni di anni luce di distanza, si collega a un satellite nella Via Lattea. Calcolare l'errore assoluto nella distanza segnalata dal satellite causato dall'espansione dell'universo. La costante di Hubble è $2.27 \times 10^{-18}\ \mathrm{s^{-1}}$, e fornisce una velocità cosmologica $v = H_0 d$ lontano dall'osservatore.
+**GPS cosmologico.** In un futuro in cui l'umanità viaggia al di fuori della nostra galassia, i satelliti GPS sono sparsi in tutta il Gruppo Locale e oltre per soddisfare le esigenze di navigazione dei viaggiatori intergalattici. Un viaggiatore nella galassia di Andromeda, distante $2.5$ milioni di anni luce, si collega a un satellite nella Via Lattea. Calcola l'errore assoluto nella distanza riportata dal satellite causato dall'espansione dell'universo. La costante di Hubble è $2.27 \times 10^{-18}\ \mathrm{s^{-1}}$, e essa determina una velocità cosmologica $v = H_0 d$ in allontanamento dall'osservatore.
+
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1XNUYuh0_1VRk85vL4MNn2Zs8aHhknH7b/view)
+
+**Topic:** [[Astrophysics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[Calculus-Integration (metodo)|Calculus-Integration]]
+**Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Satellite (object)|Satellite]]
 
 
 
@@ -173,6 +182,7 @@ MSK1/> Due portali rettangolari identici sono disposti orizzontalmente in una ca
 **Gattola d'acqua.** Trova l'altezza massima di una goccia d'acqua su un tavolo piatto. La densità dell'acqua è $\rho = 1000\ \mathrm{kg/m^3}$ e la tensione superficiale tra acqua e aria è $\gamma = 7.28 \cdot 10^{-2}\ \mathrm{N/m}$. Supponiamo che le tensioni superficiali tra il tavolo e l'aria o l'acqua siano $0$.
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1XNUYuh0_1VRk85vL4MNn2Zs8aHhknH7b/view)
+**Risposta:** **3.85 mm** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -181,7 +191,7 @@ MSK1/> Due portali rettangolari identici sono disposti orizzontalmente in una ca
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="OPhO 2025 — Open — Quesito 7" data-tags="kg/prova,paese/International,comp/OPhO,topic/newtonian-mechanics,argomento/meccanica,difficolta/4,multidisciplina/multi,object/rod,object/planet"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="OPhO 2025 — Open — Quesito 7" data-tags="kg/prova,paese/International,comp/OPhO,topic/newtonian-mechanics,argomento/meccanica,difficolta/4,multidisciplina/multi,object/rod,object/planet,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -203,6 +213,7 @@ MSK1/> Due portali rettangolari identici sono disposti orizzontalmente in una ca
 **Un atto di bilanciamento.** Una matita di densità e lunghezza uniformi $\ell = 10\ \mathrm{cm}$ è orientata verticalmente e un pivot senza attrito viene posto a una distanza $d$ al di sotto del punto medio della matita. La matita viene poi lasciata andare. Trova il massimo $d$ in modo che la matita rimanga stabile. Ignorare tutte le forze eccetto le forze gravitazionali e la forza normale dal pivot. Trattare la Terra come sferica simmetrica con raggio $6378\ \mathrm{km}$.
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1XNUYuh0_1VRk85vL4MNn2Zs8aHhknH7b/view)
+**Risposta:** **3.92·10⁻¹⁰ m** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 **Topic:** [[Newtonian Mechanics]], [[Gravitation]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
@@ -233,7 +244,7 @@ You may treat the air, and all of its components, as an ideal diatomic gas. The 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Gas (object)|Gas]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Gas (object)|Gas]]
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -254,7 +265,7 @@ Si può trattare l'aria e tutti i suoi componenti come un gas diatomico ideale. 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Gas (object)|Gas]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Gas (object)|Gas]]
 
 
 
@@ -271,7 +282,7 @@ Si può trattare l'aria e tutti i suoi componenti come un gas diatomico ideale. 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Droplet (object)|Droplet]], [[Gas (object)|Gas]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Droplet (object)|Droplet]], [[Gas (object)|Gas]]
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -283,7 +294,7 @@ Si può trattare l'aria e tutti i suoi componenti come un gas diatomico ideale. 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Droplet (object)|Droplet]], [[Gas (object)|Gas]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Droplet (object)|Droplet]], [[Gas (object)|Gas]]
 
 
 
@@ -344,7 +355,7 @@ Ad esempio, se il cubo di ghiaccio 2 si scioglie prima e il cubo di ghiaccio 4 s
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="OPhO 2025 — Open — Quesito 11" data-tags="kg/prova,paese/International,comp/OPhO,topic/electrostatics,argomento/elettromagnetismo,difficolta/4,multidisciplina/mono,object/disk"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="OPhO 2025 — Open — Quesito 11" data-tags="kg/prova,paese/International,comp/OPhO,topic/electrostatics,argomento/elettromagnetismo,difficolta/4,multidisciplina/mono,object/disk,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -373,7 +384,7 @@ Ad esempio, se il cubo di ghiaccio 2 si scioglie prima e il cubo di ghiaccio 4 s
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="OPhO 2025 — Open — Quesito 12" data-tags="kg/prova,paese/International,comp/OPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/4,multidisciplina/mono,object/ball,object/rod,object/spring"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="OPhO 2025 — Open — Quesito 12" data-tags="kg/prova,paese/International,comp/OPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/4,multidisciplina/mono,object/ball,object/rod,object/spring,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -402,7 +413,7 @@ Ad esempio, se il cubo di ghiaccio 2 si scioglie prima e il cubo di ghiaccio 4 s
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="OPhO 2025 — Open — Quesito 13" data-tags="kg/prova,paese/International,comp/OPhO,topic/conservation-of-momentum,argomento/meccanica,difficolta/4,multidisciplina/mono,object/disk,object/wedge"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="OPhO 2025 — Open — Quesito 13" data-tags="kg/prova,paese/International,comp/OPhO,topic/conservation-of-momentum,argomento/meccanica,difficolta/4,multidisciplina/mono,object/disk,object/wedge,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -435,7 +446,7 @@ Ad esempio, se il cubo di ghiaccio 2 si scioglie prima e il cubo di ghiaccio 4 s
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="OPhO 2025 — Open — Quesito 14" data-tags="kg/prova,paese/International,comp/OPhO,topic/conservation-of-energy,argomento/meccanica,difficolta/4,multidisciplina/mono,object/rope-string,object/pulley"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="OPhO 2025 — Open — Quesito 14" data-tags="kg/prova,paese/International,comp/OPhO,topic/conservation-of-energy,argomento/meccanica,difficolta/4,multidisciplina/mono,object/rope-string,object/pulley,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -448,7 +459,7 @@ Ad esempio, se il cubo di ghiaccio 2 si scioglie prima e il cubo di ghiaccio 4 s
 **Topic:** [[Conservation of Energy]], [[Newtonian Mechanics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Differential Equations (metodo)|Differential Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Pulley (object)|Pulley]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Pulley (object)|Pulley]]
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -460,11 +471,11 @@ Ad esempio, se il cubo di ghiaccio 2 si scioglie prima e il cubo di ghiaccio 4 s
 **Topic:** [[Conservation of Energy]], [[Newtonian Mechanics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Differential Equations (metodo)|Differential Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Pulley (object)|Pulley]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Pulley (object)|Pulley]]
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="OPhO 2025 — Open — Quesito 15" data-tags="kg/prova,paese/International,comp/OPhO,topic/electromagnetic-induction,argomento/elettromagnetismo,difficolta/4,multidisciplina/mono,object/magnet,object/wire"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="OPhO 2025 — Open — Quesito 15" data-tags="kg/prova,paese/International,comp/OPhO,topic/electromagnetic-induction,argomento/elettromagnetismo,difficolta/4,multidisciplina/mono,object/magnet,object/wire,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -567,7 +578,7 @@ e che la forza magnetica che agisce su un monopolio magnetico è $\vec{F} = \dfr
 
 
 
-<span class="atom-split" id="q18" data-atom="q18" data-title="OPhO 2025 — Open — Quesito 18" data-tags="kg/prova,paese/International,comp/OPhO,topic/nuclear-and-particle-physics,argomento/fisica-moderna,difficolta/4,multidisciplina/multi,object/disk,object/nucleus,object/electron"></span>
+<span class="atom-split" id="q18" data-atom="q18" data-title="OPhO 2025 — Open — Quesito 18" data-tags="kg/prova,paese/International,comp/OPhO,topic/nuclear-and-particle-physics,argomento/fisica-moderna,difficolta/4,multidisciplina/multi,object/disk,object/nucleus,object/electron,topic/nuclear-e-particle-physics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -596,7 +607,7 @@ e che la forza magnetica che agisce su un monopolio magnetico è $\vec{F} = \dfr
 
 
 
-<span class="atom-split" id="q19" data-atom="q19" data-title="OPhO 2025 — Open — Quesito 19" data-tags="kg/prova,paese/International,comp/OPhO,topic/thermodynamics,argomento/termodinamica,difficolta/4,multidisciplina/multi,object/disk"></span>
+<span class="atom-split" id="q19" data-atom="q19" data-title="OPhO 2025 — Open — Quesito 19" data-tags="kg/prova,paese/International,comp/OPhO,topic/thermodynamics,argomento/termodinamica,difficolta/4,multidisciplina/multi,object/disk,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -654,7 +665,7 @@ Un disco in libera rotazione di raggio $R$, fatto di ghiaccio al punto di fusion
 
 
 
-<span class="atom-split" id="q21" data-atom="q21" data-title="OPhO 2025 — Open — Quesito 21" data-tags="kg/prova,paese/International,comp/OPhO,topic/electrostatics,argomento/elettromagnetismo,difficolta/4,multidisciplina/multi,object/capacitor,object/spring"></span>
+<span class="atom-split" id="q21" data-atom="q21" data-title="OPhO 2025 — Open — Quesito 21" data-tags="kg/prova,paese/International,comp/OPhO,topic/electrostatics,argomento/elettromagnetismo,difficolta/4,multidisciplina/multi,object/capacitor,object/spring,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -681,7 +692,7 @@ Un disco in libera rotazione di raggio $R$, fatto di ghiaccio al punto di fusion
 
 
 
-<span class="atom-split" id="q22" data-atom="q22" data-title="OPhO 2025 — Open — Quesito 22" data-tags="kg/prova,paese/International,comp/OPhO,topic/nuclear-and-particle-physics,argomento/fisica-moderna,difficolta/4,multidisciplina/multi,object/nucleus,object/electron"></span>
+<span class="atom-split" id="q22" data-atom="q22" data-title="OPhO 2025 — Open — Quesito 22" data-tags="kg/prova,paese/International,comp/OPhO,topic/nuclear-and-particle-physics,argomento/fisica-moderna,difficolta/4,multidisciplina/multi,object/nucleus,object/electron,topic/nuclear-e-particle-physics,topic/kinetic-theory"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -708,7 +719,7 @@ Un disco in libera rotazione di raggio $R$, fatto di ghiaccio al punto di fusion
 
 
 
-<span class="atom-split" id="q23" data-atom="q23" data-title="OPhO 2025 — Open — Quesito 23" data-tags="kg/prova,paese/International,comp/OPhO,topic/rotational-dynamics,argomento/meccanica,difficolta/4,multidisciplina/multi,object/inclined-plane"></span>
+<span class="atom-split" id="q23" data-atom="q23" data-title="OPhO 2025 — Open — Quesito 23" data-tags="kg/prova,paese/International,comp/OPhO,topic/rotational-dynamics,argomento/meccanica,difficolta/4,multidisciplina/multi,object/inclined-plane,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -793,7 +804,7 @@ Inserisci il valore positivo in secondi per il margine di vittoria se la tartaru
 
 
 
-<span class="atom-split" id="q26" data-atom="q26" data-title="OPhO 2025 — Open — Quesito 26" data-tags="kg/prova,paese/International,comp/OPhO,topic/geometric-optics,argomento/ottica,difficolta/4,multidisciplina/multi,object/prism"></span>
+<span class="atom-split" id="q26" data-atom="q26" data-title="OPhO 2025 — Open — Quesito 26" data-tags="kg/prova,paese/International,comp/OPhO,topic/geometric-optics,argomento/ottica,difficolta/4,multidisciplina/multi,object/prism,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -820,7 +831,7 @@ Inserisci il valore positivo in secondi per il margine di vittoria se la tartaru
 
 
 
-<span class="atom-split" id="q27" data-atom="q27" data-title="OPhO 2025 — Open — Quesito 27" data-tags="kg/prova,paese/International,comp/OPhO,topic/newtonian-mechanics,argomento/meccanica,difficolta/4,multidisciplina/multi,object/spring"></span>
+<span class="atom-split" id="q27" data-atom="q27" data-title="OPhO 2025 — Open — Quesito 27" data-tags="kg/prova,paese/International,comp/OPhO,topic/newtonian-mechanics,argomento/meccanica,difficolta/4,multidisciplina/multi,object/spring,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -847,7 +858,7 @@ Inserisci il valore positivo in secondi per il margine di vittoria se la tartaru
 
 
 
-<span class="atom-split" id="q28" data-atom="q28" data-title="OPhO 2025 — Open — Quesito 28" data-tags="kg/prova,paese/International,comp/OPhO,topic/mathematics,argomento/metodi-trasversali,difficolta/4,multidisciplina/multi,object/sphere"></span>
+<span class="atom-split" id="q28" data-atom="q28" data-title="OPhO 2025 — Open — Quesito 28" data-tags="kg/prova,paese/International,comp/OPhO,topic/mathematics,argomento/metodi-trasversali,difficolta/4,multidisciplina/multi,object/sphere,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -874,7 +885,7 @@ Inserisci il valore positivo in secondi per il margine di vittoria se la tartaru
 
 
 
-<span class="atom-split" id="q29" data-atom="q29" data-title="OPhO 2025 — Open — Quesito 29" data-tags="kg/prova,paese/International,comp/OPhO,topic/magnetism,argomento/elettromagnetismo,difficolta/4,multidisciplina/multi,object/cylinder,object/magnet"></span>
+<span class="atom-split" id="q29" data-atom="q29" data-title="OPhO 2025 — Open — Quesito 29" data-tags="kg/prova,paese/International,comp/OPhO,topic/magnetism,argomento/elettromagnetismo,difficolta/4,multidisciplina/multi,object/cylinder,object/magnet,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -932,7 +943,7 @@ Inserisci il valore positivo in secondi per il margine di vittoria se la tartaru
 
 
 
-<span class="atom-split" id="q31" data-atom="q31" data-title="OPhO 2025 — Open — Quesito 31" data-tags="kg/prova,paese/International,comp/OPhO,topic/electromagnetism,argomento/elettromagnetismo,difficolta/4,multidisciplina/multi,object/wire,object/coil"></span>
+<span class="atom-split" id="q31" data-atom="q31" data-title="OPhO 2025 — Open — Quesito 31" data-tags="kg/prova,paese/International,comp/OPhO,topic/electromagnetism,argomento/elettromagnetismo,difficolta/4,multidisciplina/multi,object/wire,object/coil,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -963,7 +974,7 @@ La magnitudine del campo elettrico è $E = 1000\ \mathrm{V/m}$. Supponiamo che l
 
 
 
-<span class="atom-split" id="q32" data-atom="q32" data-title="OPhO 2025 — Open — Quesito 32" data-tags="kg/prova,paese/International,comp/OPhO,topic/nuclear-and-particle-physics,argomento/fisica-moderna,difficolta/4,multidisciplina/multi,object/gas,object/nucleus"></span>
+<span class="atom-split" id="q32" data-atom="q32" data-title="OPhO 2025 — Open — Quesito 32" data-tags="kg/prova,paese/International,comp/OPhO,topic/nuclear-and-particle-physics,argomento/fisica-moderna,difficolta/4,multidisciplina/multi,object/gas,object/nucleus,topic/nuclear-e-particle-physics,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -992,7 +1003,7 @@ La magnitudine del campo elettrico è $E = 1000\ \mathrm{V/m}$. Supponiamo che l
 
 
 
-<span class="atom-split" id="q33" data-atom="q33" data-title="OPhO 2025 — Open — Quesito 33" data-tags="kg/prova,paese/International,comp/OPhO,topic/thermodynamics,argomento/termodinamica,difficolta/4,multidisciplina/multi,object/bubble,object/gas"></span>
+<span class="atom-split" id="q33" data-atom="q33" data-title="OPhO 2025 — Open — Quesito 33" data-tags="kg/prova,paese/International,comp/OPhO,topic/thermodynamics,argomento/termodinamica,difficolta/4,multidisciplina/multi,object/bubble,object/gas,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1021,7 +1032,7 @@ La magnitudine del campo elettrico è $E = 1000\ \mathrm{V/m}$. Supponiamo che l
 
 
 
-<span class="atom-split" id="q34" data-atom="q34" data-title="OPhO 2025 — Open — Quesito 34" data-tags="kg/prova,paese/International,comp/OPhO,topic/thermodynamics,argomento/termodinamica,difficolta/4,multidisciplina/multi,object/gas"></span>
+<span class="atom-split" id="q34" data-atom="q34" data-title="OPhO 2025 — Open — Quesito 34" data-tags="kg/prova,paese/International,comp/OPhO,topic/thermodynamics,argomento/termodinamica,difficolta/4,multidisciplina/multi,object/gas,topic/earth-e-environmental-science"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1048,7 +1059,7 @@ Dopo un impatto di un asteroide nel mezzo di un grande oceano, si sta formando u
 
 
 
-<span class="atom-split" id="q35" data-atom="q35" data-title="OPhO 2025 — Open — Quesito 35" data-tags="kg/prova,paese/International,comp/OPhO,topic/electromagnetism,argomento/elettromagnetismo,difficolta/4,multidisciplina/multi,object/particle-beam"></span>
+<span class="atom-split" id="q35" data-atom="q35" data-title="OPhO 2025 — Open — Quesito 35" data-tags="kg/prova,paese/International,comp/OPhO,topic/electromagnetism,argomento/elettromagnetismo,difficolta/4,multidisciplina/multi,object/particle-beam,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 

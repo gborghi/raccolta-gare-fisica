@@ -11,6 +11,12 @@ cluster: Meccanica
 n_problemi: '3'
 generator: llm-extracted
 tags:
+  - topic/electromagnetism
+  - topic/special-relativity
+  - topic/newtonian-mechanics
+  - topic/fluid-mechanics
+  - topic/wave-optics
+  - topic/geometric-optics
   - kg/prova
   - anno/2016
   - paese/Germany

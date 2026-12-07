@@ -38,7 +38,7 @@ Find $\Delta T_f$ in terms of the other given parameters.
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Differential Equations (metodo)|Differential Equations]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Calculus-Integration (metodo)|Calculus-Integration]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Gas (object)|Gas]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) - p.3](https://drive.google.com/file/d/1Lf2Ev0WsHOoQnrjoSLCZTTZJ8XIBhlJk/view)
 **Risposta:** **ΔT_f = ΔT_i(2/(1 + α) − 1), con α = κl/(d v h c)**
 
@@ -47,27 +47,28 @@ Find $\Delta T_f$ in terms of the other given parameters.
 
 ## Domanda A1
 
-Il flusso di calore attraverso un materiale può essere descritto mediante la conducibilità termica $\kappa$. Se le due facce di una lastra di materiale con conducibilità termico $\kappa$, superficie $A$ e spessore $d$ sono tenute a temperature diverse di $\Delta T$, la potenza termico $P$ trasferita attraverso la lastra è
+Il flusso di calore attraverso un materiale può essere descritto tramite la conducibilità termica $\kappa$. Se le due facce di una lastra di materiale con conducibilità termica $\kappa$, area $A$ e spessore $d$ vengono mantenute a temperature che differiscono di $\Delta T$, la potenza termica $P$ trasferita attraverso la lastra è
 
 $$P = \frac{\kappa A \, \Delta T}{d}.$$
 
-Lo scambio di calore è un dispositivo che trasmette il calore tra un fluido caldo e un fluido freddo; sono comuni nelle applicazioni industriali come centrali elettriche e sistemi di riscaldamento. L'eschangitore di calore mostrato di seguito è costituito da due tubi rettangolari di lunghezza $l$, larghezza $w$ e altezza $h$. I tubi sono separati da una parete di metallo di spessore $d$ e di conduttività termica $\kappa$. Originariamente il fluido caldo scorre attraverso il tubo inferiore a una velocità $v$ da destra a sinistra, e originariamente il fluido freddo scorre attraverso il tubo superiore nella direzione opposta (da sinistra a destra) alla stessa velocità. La capacità termico per unità di volume di entrambi i fluidi è $c$.
+Uno scambiatore di calore è un dispositivo che trasferisce calore tra un fluido caldo e un fluido freddo; tali dispositivi sono comuni nelle applicazioni industriali, come le centrali elettriche e i sistemi di riscaldamento. Lo scambiatore di calore mostrato di seguito è costituito da due tubi rettangolari di lunghezza $l$, larghezza $w$ e altezza $h$. I tubi sono separati da una parete metallica di spessore $d$ e con conducibilità termica $\kappa$. Inizialmente, il fluido caldo scorre attraverso il tubo inferiore a una velocità $v$ da destra verso sinistra, e inizialmente il fluido freddo scorre attraverso il tubo superiore nella direzione opposta (da sinistra verso destra) alla stessa velocità. La capacità termica per unità di volume di entrambi i fluidi è $c$.
 
-Il liquido caldo entra nello scambiatore di calore ad una temperatura superiore a quella del liquido freddo; la differenza tra le temperature dei liquidi che entrano è $\Delta T_i$. Quando i fluidi usciranno dallo scambiatore di calore, la differenza è stata ridotta a $\Delta T_f$. (È possibile che il fluido uscente, originariamente freddo, abbia una temperatura superiore a quella del fluido uscente originariamente caldo, nel qual caso $\Delta T_f < 0$.)
+Il fluido caldo entra nello scambiatore di calore a una temperatura superiore a quella del fluido freddo; la differenza tra le temperature dei fluidi in ingresso è $\Delta T_i$. Quando i fluidi escono dallo scambiatore di calore, la differenza si è ridotta a $\Delta T_f$. (È possibile che il fluido originariamente freddo in uscita abbia una temperatura superiore a quella del fluido originariamente caldo in uscita; in tal caso, $\Delta T_f < 0$.)
 
 <!--fig:start-->
 ![[_attachments/2013_USAPhO/2013_USAPhO_q01_f1.png]]
 <!--fig:end-->
 
-Supponiamo che la temperatura di ciascun tubo dipenda solo dalla posizione longitudinale e consideriamo il trasferimento di calore solo a causa della conduzione nel metallo e a causa del movimento a granellamento del fluido. Secondo le ipotesi di questo problema, mentre la temperatura di ogni fluido varia lungo la lunghezza dello scambio, la differenza di temperatura attraverso la parete è la stessa ovunque. Non devi provarlo.
+Si assuma che la temperatura in ciascun tubo dipenda solo dalla posizione lungo l'asse longitudinale, e si consideri il trasferimento di calore dovuto unicamente alla conduzione nel metallo e al movimento globale del fluido. Nelle ipotesi di questo problema, mentre la temperatura di ciascun fluido varia lungo la lunghezza dello scambiatore, la differenza di temperatura attraverso la parete è la stessa ovunque. Non è necessario dimostrarlo.
 
-Trova $\Delta T_f$ in termini di altri parametri dati.
+Trova $\Delta T_f$ in funzione degli altri parametri forniti.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Differential Equations (metodo)|Differential Equations]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Calculus-Integration (metodo)|Calculus-Integration]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Gas (object)|Gas]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) - p.3](https://drive.google.com/file/d/1Lf2Ev0WsHOoQnrjoSLCZTTZJ8XIBhlJk/view)
+**Risposta:** **ΔT_f = ΔT_i(2/(1 + α) − 1), con α = κl/(d v h c)**
 
 
 
@@ -113,9 +114,11 @@ b. Espressioni derivate per l'accelerazione lineare dell'oggetto lungo la rampa 
 **Objects:** [[Inclined Plane (object)|Inclined Plane]], [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) - p.4](https://drive.google.com/file/d/1Lf2Ev0WsHOoQnrjoSLCZTTZJ8XIBhlJk/view)
 
+**Risposta:** **a) tan θ_c = µ(1 + 1/β) · b) i) a = g sin θ/(1 + β) · ii) a = g(sin θ − µ cos θ)**
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="USAPhO 2013 - Quesito 3" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Fisica Moderna,topic/special-relativity,argomento/fisica-moderna,difficolta/4,multidisciplina/multi,object/particle-beam"></span>
+
+<span class="atom-split" id="q03" data-atom="q03" data-title="USAPhO 2013 - Quesito 3" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Fisica Moderna,topic/special-relativity,argomento/fisica-moderna,difficolta/4,multidisciplina/multi,object/particle-beam,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -195,6 +198,8 @@ continua a resistere.
 **Objects:** [[Particle Beam (object)|Particle Beam]]
 **Fonte:** [Testo (PDF) - p.4](https://drive.google.com/file/d/1Lf2Ev0WsHOoQnrjoSLCZTTZJ8XIBhlJk/view)
 
+**Risposta:** **a) B = 2πm/(qT_½) = 4.85 mT · b) la frazione di muoni che decadono in ogni orbita resta la stessa (un mezzo): il periodo diventa γT_½ ma per la dilatazione dei tempi metà dei muoni decade in γT_½**
+
 
 
 <span class="atom-split" id="q04" data-atom="q04" data-title="USAPhO 2013 - Quesito 4" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Fluidi,topic/fluid-mechanics,argomento/fluidi,difficolta/4,multidisciplina/mono,object/tank-container"></span>
@@ -216,7 +221,7 @@ Water has a density of $1.00\ \mathrm{g/mL}$; the density of air is negligible, 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) - p.5](https://drive.google.com/file/d/1Lf2Ev0WsHOoQnrjoSLCZTTZJ8XIBhlJk/view)
 **Risposta:** **ρ_olio = ρ_acqua·ΔV_w/ΔV_o = (1.00 g/mL)(143 mL)/(186 mL) = 0.77 g/mL**
 
@@ -236,12 +241,14 @@ L'acqua ha una densità di $1.00\ \mathrm{g/mL}$; la densità dell'aria è trasc
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) - p.5](https://drive.google.com/file/d/1Lf2Ev0WsHOoQnrjoSLCZTTZJ8XIBhlJk/view)
 
+**Risposta:** **ρ_olio = ρ_acqua·ΔV_w/ΔV_o = (1.00 g/mL)(143 mL)/(186 mL) = 0.77 g/mL**
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="USAPhO 2013 - Quesito 5" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,topic/conservation-of-energy,argomento/meccanica,difficolta/5,multidisciplina/mono,object/wheel,object/cart"></span>
+
+<span class="atom-split" id="q05" data-atom="q05" data-title="USAPhO 2013 - Quesito 5" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,topic/conservation-of-energy,argomento/meccanica,difficolta/5,multidisciplina/mono,object/wheel,object/cart,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -317,6 +324,8 @@ b. Rispondi alle domande precedenti per il caso di vento.
 **Objects:** [[Wheel (object)|Wheel]], [[Cart (object)|Cart]]
 **Fonte:** [Testo (PDF) - p.7](https://drive.google.com/file/d/1Lf2Ev0WsHOoQnrjoSLCZTTZJ8XIBhlJk/view)
 
+**Risposta:** **a) con il vento a favore: il moto più veloce del vento è possibile, come sostenuto; la potenza è trasferita dalle ruote all'elica; v = v_w/α · b) controvento: il moto è possibile; la potenza è trasferita dall'elica alle ruote; v = v_w(1/α − 1)**
+
 
 
 <span class="atom-split" id="q06" data-atom="q06" data-title="USAPhO 2013 - Quesito 6" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Elettromagnetismo,topic/electromagnetism,argomento/elettromagnetismo,difficolta/5,multidisciplina/mono,object/capacitor,object/solenoid,object/wire"></span>
@@ -351,7 +360,7 @@ c. A long solenoid of radius $R$ has $N$ turns of wire per unit length. The sole
 - iii. Compute the Poynting vector, draw its direction on a diagram, and verify that it agrees with the rate of energy transfer.
 
 **Topic:** [[Electromagnetism]]
-**Metodi:** [[Ampere's Law (metodo)|Ampere's Law]], [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Gauss's Law (metodo)|Gauss's Law]]
+**Metodi:** [[Ampère's Law (metodo)|Ampere's Law]], [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Gauss's Law (metodo)|Gauss's Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Capacitor (object)|Capacitor]], [[Solenoid (object)|Solenoid]], [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) - p.7](https://drive.google.com/file/d/1Lf2Ev0WsHOoQnrjoSLCZTTZJ8XIBhlJk/view)
@@ -370,8 +379,8 @@ $$\vec{S} = \frac{1}{\mu_0} \vec{E} \times \vec{B}.$$
 
 In ogni parte di questo problema, l'ultima sottoparte ti chiede di verificare che il tasso di trasferimento di energia sia conforme alla formula per il vettore di Poynting. Pertanto, non è opportuno utilizzare la formula per il vettore di Poynting prima dell'ultima sottoparte!
 
-a. Una lunga asta cilindrica isolante ha un raggio $R$ e una densità di carica di volume uniforme $\rho$. Un campo elettrico esterno uniforme $E$ esiste nella direzione del suo asse. L'asta si muove nella direzione del suo asse a velocità $v$.
-- i. Qual è la potenza per unità di lunghezza $P$ fornita all'asta?
+a. Una lunga asta cilindrica isolante ha un raggio $R$ e una densità di carica di volume uniforme $\rho$. Un campo elettrico esterno uniforme $E$ esiste nella direzione del suo asse. La canna si muove nella direzione del suo asse a velocità $v$.
+- i. Qual è la potenza per unità di lunghezza $P$ fornita alla asta?
 - ii. Qual è il campo magnetico $B$ sulla superficie dell'asta? Disegna la direzione su un diagramma.
 - III. Calcolare il vettore di Poynting, disegnare la sua direzione su un diagramma e verificare che sia conforme al tasso di trasferimento di energia.
 
@@ -386,7 +395,9 @@ c. Un solenoide lungo di raggio $R$ ha $N$ giri di filo per unità di lunghezza.
 - III. Calcolare il vettore di Poynting, disegnare la sua direzione su un diagramma e verificare che sia conforme al tasso di trasferimento di energia.
 
 **Topic:** [[Electromagnetism]]
-**Metodi:** [[Ampere's Law (metodo)|Ampere's Law]], [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Gauss's Law (metodo)|Gauss's Law]]
+**Metodi:** [[Ampère's Law (metodo)|Ampere's Law]], [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Gauss's Law (metodo)|Gauss's Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Capacitor (object)|Capacitor]], [[Solenoid (object)|Solenoid]], [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) - p.7](https://drive.google.com/file/d/1Lf2Ev0WsHOoQnrjoSLCZTTZJ8XIBhlJk/view)
+
+**Risposta:** **a) i) P = πR²lρEv, per unità di lunghezza πR²ρEv · ii) B = ½µ₀Rρv (circonferenziale, regola della mano destra) · iii) S = ½RρvE, diretto verso l'interno; potenza per unità di lunghezza 2πRS = πR²ρvE, in accordo · b) i) P = IQd/(ε₀πR²) · ii) B = µ₀I/(2πR) (circonferenziale) · iii) S = IQ/(2ε₀π²R³), verso l'interno; P = 2πRdS = IQd/(ε₀πR²), in accordo · c) i) potenza per unità di lunghezza = µ₀N²πR²I dI/dt · ii) E = ½µ₀NR dI/dt (circonferenziale, per la legge di Lenz) · iii) S = ½µ₀N²RI dI/dt, verso l'asse; 2πRS = µ₀N²πR²I dI/dt, in accordo**

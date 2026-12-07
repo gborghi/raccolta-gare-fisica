@@ -10,6 +10,12 @@ pdf: gare di altri paesi/India/chimica/INChO2023-Question.pdf
 cluster: Termodinamica
 n_problemi: '5'
 tags:
+  - topic/thermodynamics
+  - topic/modern-quantum-physics
+  - topic/astrophysics
+  - topic/nuclear-e-particle-physics
+  - topic/geometric-optics
+  - topic/fluid-mechanics
   - kg/prova
   - anno/2023
   - paese/India

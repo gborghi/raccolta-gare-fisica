@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OPhO 2025 — Invitational Part II — Quesito 1" data-tags="kg/prova,paese/International,comp/OPhO,topic/newtonian-mechanics,argomento/meccanica,difficolta/4,multidisciplina/multi,object/ball"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OPhO 2025 — Invitational Part II — Quesito 1" data-tags="kg/prova,paese/International,comp/OPhO,topic/newtonian-mechanics,argomento/meccanica,difficolta/4,multidisciplina/multi,object/ball,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -67,45 +67,45 @@ Your task is to find the following quantities, with uncertainties, to the highes
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Questione sperimentale [15 punti]  Conoscenza della palla [15 punti]**
+**Domanda sperimentale [15 punti] — Conoscenza delle palline [15 punti]**
 
-Lionel si ritrova su un pianeta sconosciuto, con solo una telecamera molto precaria e una palla da calcio sferica con lui. Sente che l'aria è strana e che la gravità lo è anche, quindi decide di usare le sue abilità e inizia a calciare la palla e a registrare la traiettoria che fa con la sua fotocamera. Il calcio ha un raggio di $r = 11$ centimetri e una massa di $m = 430$ grammi. Il coefficiente di resistenza deve essere $C_d = 0.47$. Nonostante la sua grande abilità, Lionel è ancora umano; quindi, ci sarà un certo incertezza nella velocità, angolo e velocità angolare che impartisce alla palla.
+Lionel si ritrova su un pianeta sconosciuto, con sé solo una telecamera molto precaria a frequenza di fotogrammi fissa e un pallone da calcio sferico. Sente che l'aria è strana e che anche la gravità lo è, così decide di mettere a frutto le proprie capacità, comincia a calciare il pallone e a registrare con la telecamera la traiettoria che questo descrive. Il pallone da calcio ha un raggio di $r = 11$ centimetri e una massa di $m = 430$ grammi. Sia $C_d = 0.47$ il coefficiente di resistenza dell'aria. Nonostante la sua grande abilità, Lionel è pur sempre umano; pertanto, ci sarà una certa incertezza nella velocità, nell'angolo e nella velocità angolare che imprime al pallone.
 
-Le seguenti equazioni determinano le forze sperimentate da una palla che viaggia nell'aria:
+Le seguenti equazioni determinano le forze subite da una palla che si muove nell'aria:
 
 $$\vec{F}_{\text{drag}} = -\frac{1}{2}\rho C_d A v^2 \,\hat{v}$$
 
 $$\vec{F}_{\text{Magnus}} = K r\, \vec{\omega} \times \vec{v}$$
 
-dove $\rho$ è la densità dell'aria, $A$ è l'area di sezione trasversale della palla, $\vec{v}$ è la velocità della palla, $\vec{\omega}$ è la velocità angolare della palla e $K$ è il coefficiente di forza Magnus. La decelerazione angolare sentita dalla palla è data da
+dove $\rho$ è la densità dell'aria, $A$ è l'area della sezione trasversale della palla, $\vec{v}$ è la velocità della palla, $\vec{\omega}$ è la velocità angolare della palla e $K$ è il coefficiente della forza di Magnus. La decelerazione angolare percepita dalla palla è data da
 
 $$\dot{\omega} = -B\omega v.$$
 
-**Esplanamento del programma di simulazione.** I file eseguibili sono presenti in questa cartella Google Drive. Selezionare la cartella che corrisponde al sistema operativo del computer. Per Linux e Windows, scarica semplicemente il file eseguibile ("magnus.bin" o "magnus.exe", rispettivamente) all'interno. Per MacOS scaricare il file "magnus.zip", quindi fare doppio clic per creare il file "magnus sim.dist". Fare clic a destra su "magnus sim.dist" e selezionare "Mostra contenuti del pacchetto" per rivelare il contenuto della cartella; all'interno, individuare il file eseguibile "magnus". Non eliminare nessun altro file del pacchetto!
+**Spiegazione del programma di simulazione.** I file eseguibili si trovano in questa cartella di Google Drive. Selezionare la cartella corrispondente al sistema operativo del proprio computer. Per Linux e Windows, basta scaricare il file eseguibile ("magnus.bin" o "magnus.exe", rispettivamente) all'interno della cartella. Per MacOS, scaricare il file "magnus.zip", quindi fare doppio clic su di esso per creare il file "magnus sim.dist". Fare clic con il tasto destro su "magnus sim.dist" e selezionare "Mostra contenuto pacchetto" per visualizzare il contenuto della cartella; all'interno, individuare il file eseguibile "magnus". Non eliminare nessuno degli altri file presenti nel pacchetto!
 
-Fai doppio clic sull'esecuttable per eseguire. Potrebbe essere necessario disabilitare temporaneamente il software locale per bloccare il malware. Su MacOS, se il computer blocca l'apertura dell'esecutable, navigare alle impostazioni di sistema e andare a Privacy & Security. Sotto la sicurezza, dovrebbe esserci una notifica che "magnus" sta cercando di essere aperto; fare clic su "Permettere comunque" o "Apri comunque".
+Fai doppio clic sull'eseguibile per avviarlo. Potrebbe essere necessario disabilitare temporaneamente il software locale di blocco del malware. Su MacOS, se il computer blocca l'apertura dell'eseguibile, accedi alle Impostazioni di Sistema e vai in Privacy e Sicurezza. Sotto Sicurezza, dovrebbe esserci una notifica che indica che "magnus" sta cercando di aprirsi; fai clic su "Consenti comunque" o "Apri comunque".
 
-Si prega di notare che l'esecutable può richiedere alcuni minuti per caricare. Ti chiederà di ottenere le seguenti quantità:
+Si prega di notare che l'eseguibile potrebbe impiegare qualche istante per caricarsi. Vi chiederà le seguenti grandezze:
 
-- velocità iniziale $v_0$ in m/s, limitata all'intervallo $[5\text{ m/s}, 40\text{ m/s}]$; l'incertezza in $v_0$ è dell'ordine $0.5$ m/s.
-- angolo di lancio iniziale $\theta_0$ in gradi, limitato solo a $\theta_0$ positivo; l'incertezza di $\theta_0$ è di ordine $0.5^\circ$.
-- velocità angolare iniziale $\omega_0$ in rad/s, limitata all'intervallo $[-400\text{ rad/s}, 400\text{ rad/s}]$; l'incertezza in $\omega_0$ è dell'ordine $1$ rad/s. Nella simulazione sono consentite solo velocità angolari perpendicolari alla traiettoria. La velocità angolare iniziale $\omega$ è positiva quando la palla viene sottospinta e negativa quando la palla viene sopra spinta.
-- Il nome desiderato del file di testo di uscita, come "output.txt".
+- Velocità iniziale $v_0$ in m/s, limitata all'intervallo $[5\text{ m/s}, 40\text{ m/s}]$; l'incertezza di $v_0$ è dell'ordine di $0.5$ m/s.
+- Angolo iniziale di lancio $\theta_0$ in gradi, limitato ai soli valori positivi $\theta_0$; l'incertezza in $\theta_0$ è dell'ordine di $0.5^\circ$.
+- La velocità angolare iniziale $\omega_0$, in rad/s, è limitata all'intervallo $[-400\text{ rad/s}, 400\text{ rad/s}]$; l'incertezza di $\omega_0$ è dell'ordine di $1$ rad/s. Nella simulazione sono ammesse solo le velocità angolari perpendicolari alla traiettoria. La velocità angolare iniziale $\omega$ è positiva quando alla palla viene impresso un effetto sottorotazione e negativa quando alla palla viene impresso un effetto sopra-rotazione.
+- Il nome desiderato del file di testo di output, ad esempio "output.txt".
 
-L'esecutable vi fornirà quindi la posizione in cui il file di uscita è stato salvato. Se hai problemi a trovare il file di uscita, incolla la posizione della cartella del file nella barra URL del tuo archivista (in Mac Finder, usa Cmd+Shift+G).
+Il file eseguibile ti fornirà poi l'ubicazione in cui è stato salvato il file di output. Se hai difficoltà a trovare il file di output, incolla l'ubicazione della cartella del file nella barra degli indirizzi del tuo esplora file (in Finder su Mac, usa Cmd+Shift+G).
 
-Il file di testo di uscita contengono i punti dati $(x, y)$ della traiettoria della palla che la fotocamera cattura, in ordine cronologico. L'esecutable ti chiederà se vuoi eseguire di nuovo la simulazione.
+Il file di testo di output conterrà i punti dati $(x, y)$ della traiettoria della palla ripresa dalla telecamera, in ordine cronologico. L'eseguibile ti chiederà poi se desideri eseguire di nuovo la simulazione.
 
-Se lo desideri, puoi anche usare questo quaderno Jupyter per tracciare la traiettoria. Fare una copia del libro di appunti e copiare il testo del file di uscita nella parte indicata del codice del libro di appunti.
+Se lo desideri, puoi anche utilizzare questo notebook Jupyter per tracciare la traiettoria. Crea una copia del notebook e copia il testo del file di output nella parte indicata del codice del notebook.
 
-Il vostro compito è trovare le seguenti quantità, con incertezza, con la massima precisione che si può. Fornire tutti i dati, le tabelle, i grafici e/o le quantità intermedi utilizzate.
+Il tuo compito è determinare le seguenti grandezze, con le relative incertezze, con la massima precisione di cui sei capace. Fornisci tutti i dati, le tabelle, i grafici e/o le grandezze intermedie che utilizzi.
 
-- velocità del vento $v_w$ [2 pts]
-- densità dell'aria $\rho$ [2,6 pts]
-- accelerazione gravitazionale $g$ [2,6 pts]
-- frequenza fotovoltaica della fotocamera $r_c$ in Hz [0,8 pt]
-- Coefficiente di forza Magnus $K$ [3 punti]
-- coefficiente di inerzia $B$ [4 punti]
+- velocità del vento $v_w$ [2 punti]
+- densità dell'aria $\rho$ [2,6 punti]
+- accelerazione di gravità $g$ [2.6 pts]
+- frequenza dei fotogrammi della telecamera $r_c$ in Hz [0.8 pt]
+- Coefficiente di forza di Magnus $K$ [3 punti]
+- coefficiente inerziale $B$ [4 punti]
 
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1YFayR75SoYhFVdJsM4uGZ07CjneMTQvb/view)
 
@@ -116,7 +116,7 @@ Il vostro compito è trovare le seguenti quantità, con incertezza, con la massi
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OPhO 2025 — Invitational Part II — Quesito 2" data-tags="kg/prova,paese/International,comp/OPhO,topic/newtonian-mechanics,argomento/meccanica,difficolta/4,multidisciplina/multi,object/wedge,object/block,object/photon,object/gas,object/spinning-top"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OPhO 2025 — Invitational Part II — Quesito 2" data-tags="kg/prova,paese/International,comp/OPhO,topic/newtonian-mechanics,argomento/meccanica,difficolta/4,multidisciplina/multi,object/wedge,object/block,object/photon,object/gas,object/spinning-top,topic/special-relativity"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -178,51 +178,51 @@ Consider two identical, always stationary, spheres A and B. Sphere A is much far
 
 <div class="qlang-split" data-lang="it"></div>
 
-Teoria Domanda 4 [5 punti]  Paradossi [5 punti, 0,5 punti ciascuno]
+**Domanda teorica 4 [5 punti] — Paradossi [5 punti, 0,5 punti ciascuno]**
 
-La fisica è talvolta molto contraria all'intuizione. Qui sotto, verrà fornito un certo numero di scenari che sembrano implicare una certa contraddizione nelle leggi della fisica. In questa relazione, vorrei dire che il Parlamento europeo ha deciso di non fare altro che dare un'occhiata alla situazione.
+La fisica a volte è estremamente controintuitiva. Di seguito ti verranno presentati diversi scenari che sembrano implicare una certa contraddizione nelle leggi della fisica. Nella tua soluzione, ti preghiamo di illustrare come risolvi questi apparenti paradossi.
 
-**Energia e una Cunega**
+**Energia e una cuneo**
 
-Considera una ciglia fissa rivolta a destra di altezza $h$. Trascurare l'attrito, la resistenza dell'aria e gli effetti di rotazione. Un blocco viene posto sulla parte superiore della cucina e scivola giù. In fondo alla cuccia c'è un bisello che consente al blocco di mantenere la sua velocità quando raggiunge il suolo e si muove orizzontalmente a destra. La velocità finale del blocco è $v$.
+Si consideri una cuneo fisso rivolto verso destra, di altezza $h$. Si trascurino l'attrito, la resistenza dell'aria e gli effetti rotazionali. Un blocco viene collocato sulla sommità del cuneo e scivola lungo di esso. Alla base del cuneo è presente una superficie inclinata che consente al blocco di mantenere la propria velocità quando raggiunge il suolo e si muove orizzontalmente verso destra. La velocità finale del blocco è $v$.
 
-Ora consideriamo la situazione in un quadro diverso, uno che si muove a destra con velocità $v$ rispetto al quadro di laboratorio. Inizialmente, il blocco si muove a sinistra con velocità $v$ e ha un'energia potenziale gravitazionale positiva. In stato finale, il blocco è stazionario e ha energia potenziale gravitazionale zero (relativa al suolo). Dove è andata l'energia?
+Ora considera la situazione in un sistema di riferimento diverso, che si muove verso destra con velocità $v$ rispetto al sistema di riferimento del laboratorio. Inizialmente, il blocco si muove verso sinistra con velocità $v$ e possiede un'energia potenziale gravitazionale positiva. Nello stato finale, il blocco è fermo e ha energia potenziale gravitazionale nulla (rispetto al suolo). Dove è finita l'energia?
 
-**Legge e magneti**
+**Fogli e magneti**
 
-Considerate un foglio finito di metallo conduttore che si muove nella direzione $x$ e che punta normalmente nella direzione $z$, parallelo a un campo magnetico uniforme. Un FEM si forma nella direzione $y$ della scheda. Ora, considerate che il telaio si muove insieme al foglio; tutto è statico e non si formano EMF. - Perché? - Perché?
+Si consideri una lamina finita di metallo conduttore che si muove nella direzione $x$ e la cui normale è orientata nella direzione $z$, parallelamente a un campo magnetico uniforme. Sulla lamina si genererà una forza elettromotrice nella direzione $y$. Ora si consideri il sistema di riferimento che si muove insieme alla lamina; tutto è statico e non si generano forze elettromotrici. Perché?
 
-**Erri nel monte**
+**Errori nell'ascensore**
 
-L'esempio classico del principio di equivalenza nel libro di testo afferma che nel campo gravitazionale della Terra di forza $g$ e in un ascensore nello spazio libero che accelera verso l'alto a $g$, un fotone che viaggia orizzontalmente attraverso una distanza $l$ cadrà entrambe una distanza verticale di $\dfrac{gl^2}{2c^2}$. In realtà, questo è sbagliato; il fotone cadrà tre volte più di una distanza sulla Terra. - Perché? - Perché? Come si può conciliare questo con il principio di equivalenza?
+L'esempio classico del principio di equivalenza presente nel libro di testo afferma che, nel campo gravitazionale terrestre di intensità $g$ e in un ascensore nello spazio libero che accelera verso l'alto con accelerazione $g$, un fotone che si muove orizzontalmente percorrendo una distanza $l$ subirà entrambi una caduta verticale di distanza $\dfrac{gl^2}{2c^2}$. In realtà, ciò è errato: sulla Terra il fotone subirà una caduta pari a tre volte tale distanza. Perché? Come si può conciliare questo con il principio di equivalenza?
 
-**Gas di divisione**
+**Gas divisivo**
 
-Considera un gas diatomico costituito da molecole di due atomi identici, ciascuna di massa $m$, a una temperatura $T$. Supponiamo che una quantità di energia appena superiore all'energia di legame del gas sia stata iniettata nel sistema in modo che il legame si spezzi delicatamente senza fornire alcuna energia cinetica aggiuntiva agli atomi. Prima della rottura del legame ogni molecola viaggiava a una velocità rms di $\sqrt{\dfrac{3kT}{2m}}$. Dopo la rottura del legame gli atomi viaggiano a circa la stessa velocità quindi la velocità rms è la stessa ma la massa della specie è dimezzata, quindi la temperatura è anche dimezzata. Qual è il difetto di questa discussione?
+Si consideri un gas diatomico costituito da molecole formate da due atomi identici, ciascuno di massa $m$, a una temperatura $T$. Si supponga di iniettare nel sistema una quantità di energia appena superiore all'energia di legame del gas, in modo che il legame si spezzi dolcemente senza trasferire alcuna energia cinetica aggiuntiva agli atomi. Prima della rottura del legame, ciascuna molecola si muoveva con una velocità quadratica media di $\sqrt{\dfrac{3kT}{2m}}$. Dopo la rottura del legame, gli atomi si muovono a una velocità approssimativamente uguale, per cui la velocità quadratica media rimane la stessa, ma la massa della specie si è dimezzata; di conseguenza, anche la temperatura si è dimezzata. Qual è il difetto di questo ragionamento?
 
 **Condensatore di capacità**
 
-Considerate un blocco rettangolare di conduttore in un forte campo elettrico uniforme perpendicolare a una delle facce del conduttore. Il conduttore deve avere un spessore $d$; le due facce finiscono con densità di carica superficiale $\epsilon_0 E d$ di cariche opposte, dove $E$ è la resistenza del campo elettrico. La forza attraente delle cariche opposte dall'altra parte del conduttore si annulla con la forza sulle cariche dal campo $E$ e quindi il blocco non subisce alcuna tensione di trazione. In alternativa, osservate che il campo elettrico è assente all'interno del conduttore e eseguite un'analisi virtuale del lavoro; invece, sembra che ci sia una forza di trazione sul blocco! Qual è la forza reale sul blocco, e come si possono conciliare questi approcci?
+Si consideri un blocco rettangolare di conduttore inserito in un campo elettrico uniforme e intenso, perpendicolare a una delle facce del conduttore. Sia $d$ lo spessore del conduttore; le due facce assumono densità di carica superficiale $\epsilon_0 E d$ con cariche opposte, dove $E$ è l'intensità del campo elettrico. La forza attrattiva dovuta alle cariche opposte sull'altro lato del conduttore si annulla con la forza esercitata sulle cariche dal campo $E$; pertanto il blocco non subisce alcuna sollecitazione a trazione. In alternativa, si osservi che all'interno del conduttore il campo elettrico è assente e si conduca un'analisi del lavoro virtuale; sembra invece che sul blocco agisca una forza di trazione! Qual è la forza effettiva che agisce sul blocco, e come si possono conciliare questi approcci?
 
-**L'incisione solare**
+**Macchia solare**
 
-È noto che si può usare una lente di ingrandimento o un'altra lente per focalizzare la luce solare su un piccolo punto per riscaldarlo. Concentrandosi su un punto sufficientemente isolato, sembra che possiamo riscaldare il materiale al di sopra della temperatura della superficie del Sole; ciò violerebbe la seconda legge della termodinamica trasferendo energia da una regione a temperatura inferiore a una regione a temperatura superiore. Perché non possiamo farlo? (Signore: c'è una risposta comune che potresti pensare di conoscere. In realtà, non è la storia completa.)
+È ben noto che si può usare una lente d'ingrandimento o un'altra lente per concentrare la luce solare su un punto piccolo al fine di riscaldarlo. Concentrando una quantità sufficiente di luce solare su un punto sufficientemente ben isolato, sembra che possiamo riscaldare il materiale al di sopra della temperatura della superficie del Sole; ciò violerebbe la seconda legge della termodinamica, trasferendo energia da una regione a temperatura inferiore a una regione a temperatura superiore. Perché non possiamo farlo? (Suggerimento: esiste una risposta comune che potresti pensare di conoscere. In realtà, non è tutta la storia.)
 
 **Spinny Spin**
 
-Considerate una cima che ruota e quasi verticale. Sappiamo che la parte superiore si accenderà intorno all'asse verticale e, in assenza di attrito, non cadrà. Ora, consideriamo il telaio rotativo dove la velocità angolare è uguale a quella della parte superiore. La parte superiore sembra quasi fermata in questo quadro, ma non cade. Come si può spiegare questo in una cornice rotante?
+Si consideri una trottola che sta girando ed è quasi in posizione verticale. Sappiamo che la trottola precesserà attorno all'asse verticale e, in assenza di attrito, non cadrà. Ora si consideri il sistema di riferimento rotante in cui la velocità angolare è uguale a quella della trottola. In questo sistema di riferimento, la trottola appare quasi ferma, ma non cade. Come si può spiegare questo nel sistema di riferimento rotante?
 
-Spinny Spinny Spinny Spin
+**Spinny Spinny Spin**
 
-Dimostra quantitativamente perché la maggior parte delle strutture dell'universo assume la forma di dischi.
+Dimostra quantitativamente perché la maggior parte delle strutture nell'universo assume la forma di dischi.
 
-Paradox gemello circolare
+**Paradosso dei gemelli circolare**
 
-Supponiamo che l'universo abbia una geometria chiusa, cioè E' la superficie di una 3 sfere. Alice rimane sulla Terra mentre Bob parte in una nave spaziale in una direzione casuale. Dopo un tempo abbastanza lungo, Bob si mostrerà ad avvicinarsi alla Terra dall'altro lato, supponendo di aver viaggiato in linea retta. Bob non ha accelerato durante l'intero viaggio e Alice e Bob sperimentano la stessa curvatura nello spazio-tempo come l'universo è isotropo. Quale gemello sarà più vecchio quando si incontreranno di nuovo? - Spiegami.
+Supponiamo che l'universo avesse una geometria chiusa, cioè che fosse la superficie di una 3-sfera. Alice rimane sulla Terra mentre Bob parte a bordo di un'astronave in una direzione casuale. Dopo un tempo sufficientemente lungo, Bob apparirà avvicinandosi alla Terra dall'altro lato, supponendo che abbia viaggiato in linea retta. Bob non ha accelerato durante tutto il viaggio, e Alice e Bob sperimentano la stessa curvatura dello spaziotempo poiché l'universo è isotropo. Quale dei due gemelli è più vecchio quando si ritrovano? Spiega.
 
 **Occlusività**
 
-Considerate due sfere identiche, sempre stazionarie, A e B. La sfera A è molto più lontana della sfera B, eppure la dimensione angolare della sfera A è più grande della dimensione angolare della sfera B. Dimostra quantitativamente come questo possa essere il caso.
+Si considerino due sfere identiche, sempre immobili, A e B. La sfera A è molto più lontana della sfera B, eppure la dimensione angolare della sfera A è maggiore di quella della sfera B. Dimostrare quantitativamente come ciò possa verificarsi.
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1YFayR75SoYhFVdJsM4uGZ07CjneMTQvb/view)
 

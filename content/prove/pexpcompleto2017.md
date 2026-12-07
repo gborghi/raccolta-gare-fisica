@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2017 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/pendulum,object/wire"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2017 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/pendulum,object/wire,topic/elasticity-e-materials,topic/oscillations-e-waves,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -100,76 +100,76 @@ La ecuación (1) indica que se espera $T$ proporcional a $L^{1/2}$. Imagine ahor
 
 <div class="qlang-split" data-lang="it"></div>
 
-La prova sperimentale. Determinazione del modulo di taglio del rame.
+**Prova sperimentale. Determinazione del modulo di taglio del rame.**
 
 **Obiettivo**
 
-Il modulo di taglio (chiamato anche di taglio, di rigidità o di elasticità transversale) è una costante di ogni materiale elastico che caratterizza la deformazione che il materiale subisce quando viene sottoposto a uno sforzo di taglio, cioè applicato in direzione tangente alla superficie su cui agisce.
+Il modulo di taglio (chiamato anche modulo di taglio, modulo di rigidità o modulo di elasticità trasversale) è una costante di ciascun materiale elastico che caratterizza la deformazione subita dal materiale quando è sottoposto a uno sforzo di taglio, cioè applicato in direzione tangente alla superficie su cui agisce.
 
-L'obiettivo principale di questa prova è determinare sperimentalmente il modulo di taglio del rame a partire da misure del periodo di oscillazione di un pendolo di torsione, formato da un filo cilindrico di rame dal quale viene sospesa una pinza metallica (figura 1).
+L'obiettivo principale di questa prova è determinare sperimentalmente il modulo di taglio del rame a partire dalle misure del periodo di oscillazione di un pendolo di torsione costituito da un filo cilindrico di rame dal quale è sospesa una rondella metallica (figura 1).
 
-**Materiale** (vedere figura 2)
+**Materiale** (vedi la figura 2)
 
-- Un palo di legno.
-- Pinta metallica.
-- Cintura adesiva.
-- Filo di rame di sezione circolare. Diametro: $D = (0{,}395 \pm 0{,}003)$ mm.
-- Faglielo. La sua massa, $M$, è indicata su una etichetta all'interno della borsa.
+- Stecchino di legno.
+- Pinza metallica.
+- Nastro adesivo.
+- Filo di rame a sezione circolare. Diametro: $D = (0{,}395 \pm 0{,}003)$ mm.
+- Rondella. La massa, $M$, è indicata su un'etichetta all'interno del sacchetto.
 - Metro di carta.
-- Un cronometro.
+- Cronometro.
 - Calibro.
 
 **Modello teorico**
 
-Per le piccole deformazioni torsionarie del filo, è dimostrato che il periodo di oscillazione di un pendolo di torsione, $T$, è dato da
+Se si dimostra che, per piccole deformazioni torsionali del filo, il periodo di oscillazione di un pendolo torsionale, $T$, è dato da
 
 $$T = 2\pi \sqrt{\frac{8\,I\,L}{\pi\,G\,R^4}} \quad (1)$$
 
-dove $L$ è la lunghezza del filo, $R$ il raggio della sezione, $G$ il modulo di taglio del materiale del filo e $I$ il momento di inerzia della pinza rispetto ad un asse diametrale. Se il grosso della ragglia è piccolo rispetto ai suoi raggi, $I$ viene dato da
+dove $L$ è la lunghezza del filo, $R$ è il raggio della sua sezione, $G$ è il modulo di taglio del materiale del filo e $I$ è il momento d'inerzia della rondella rispetto a un asse diametrale. Supposto che lo spessore della rondella sia piccolo rispetto ai suoi raggi, $I$ è dato da
 
 $$I = \frac{M}{4}\left(r_1^2 + r_2^2\right) \quad (2)$$
 
-dove $M$ è la massa della ghiandola, e $r_1$ e $r_2$ sono i suoi raggi interni ed esterni (figura 1).
+dove $M$ è la massa della rondella, e $r_1$ e $r_2$ sono i suoi raggi interno ed esterno (figura 1).
 
-**Processo sperimentale**
+**Procedimento sperimentale**
 
 *Determinazione di $I$.*
 
-1) Misurare con il calibro i diametri interni ed esterni della catena. Calcola il suo momento di inerzia. (2 p.)
+1) Misura con il calibro i diametri interno ed esterno della rondella. Calcola il suo momento d'inerzia. (2 p.)
 
-2) Estimare l'incertezza del momento di inerzia, $\Delta I$. Supponiamo che l'incertezza di $M$ sia $\Delta M = 0{,}01$ g. (2 p.)
+2) Effettui una stima dell'incertezza del momento d'inerzia, $\Delta I$. Si supponga che l'incertezza di $M$ sia $\Delta M = 0{,}01$ g. (2 p.)
 
 *Determinazione di $G$.*
 
-Attenzione: il filo del pendolo da costruire deve essere retto e verticale, quindi deve essere particolarmente attento a non piegare il filo. Ho fissato sul tavolo il metro di carta, con la cinta adesiva. Metti anche sul tavolo il bastone di legno, in modo che il bordo salga fuori per circa un centimetro. Con un piccolo nodo, attacca la catena ad una estremità del filo di rame. Il nodo deve essere posto il più vicino possibile al bordo della pinza. Assicurarsi che, quando si sospende la fionda, essa rimanga in un piano verticale. Sosteni il filo con la pinza e appendi il pendolo, passando il bastone attraverso i fori della pinza (figura 3). Adatta la lunghezza del filo, $L$, al massimo valore consentito dall'altezza del tavolo, senza che la pinza tocchi il suolo. Estendere il pendolo sul metro e misurare la lunghezza del filo, $L$.
+Attenzione: il filo del pendolo che si sta per costruire deve risultare dritto e verticale, perciò bisogna prestare particolare attenzione a evitare che il filo si pieghi. Fissa sul tavolo il metro di carta con del nastro adesivo. Fissa sul tavolo anche il bastoncino di legno in modo che sporga di qualche centimetro dal bordo. Con un piccolo nodo, lega la rondella a un'estremità del filo di rame. Il nodo deve trovarsi il più vicino possibile al bordo della rondella. Assicurati che, quando la rondella viene sospesa al filo, questa si trovi in un piano verticale. Tieni il filo con la pinza e appendi il pendolo facendo passare il bastoncino attraverso i fori della pinza (figura 3). Regola la lunghezza del filo, $L$, al valore massimo consentito dall'altezza del tavolo, senza che la rondella tocchi il pavimento. Stendi il pendolo sul metro e misura la lunghezza del filo, $L$.
 
-3) Misura il periodo $T$ delle oscillazioni torsionali del pendolo. Ripeti il processo per valori $L$ in calo, fino a circa 25 cm. Presenta i risultati in una tabella. (2 p.)
+3) Misuri il periodo $T$ delle oscillazioni torsionali del pendolo. Ripeta il processo per valori di $L$ decrescenti, fino a circa 25 cm. Presenti i risultati in una tabella. (2 p.)
 
-In base all'equazione (1), si prevede una dipendenza lineare tra $T^2$ e $L$.
+Secondo l'equazione (1), ci si aspetta una dipendenza lineare tra $T^2$ e $L$.
 
-4) Rappresenta in forma grafica su carta millimetrica i punti corrispondenti a tale dipendenza. (3 p.)
+4) Rappresenti graficamente su carta millimetrata i punti corrispondenti a questa dipendenza. (3 p.)
 
-5) Determina la pendenza, $p$, della retta che meglio si adatta a tali punti. (2 p.)
+5) Determina la pendenza, $p$, della retta che meglio si adatta a quei punti. (2 p.)
 
-6) Detrazione del valore del modulo di taglio del rame, $G$. (2 p.)
+6) Determini il valore del modulo di taglio del rame, $G$. (2 p.)
 
-Per una stima dell'incertezza di questo modulo, $\Delta G$, occorrono tre fonti di errore: radius del filo, momento di inerzia e pendizione della retta regolata.
+Per stimare l'incertezza di questo modulo, $\Delta G$, si dovrebbero considerare tre fonti di errore: il raggio del filo, il momento d'inerzia e la pendenza della retta di adattamento.
 
-7) Supponendo che la fonte di incertezza dominante sia quella del raggio del filo, si fa una stima di $\Delta G$. (3 p.)
+7) Supponendo che la fonte di incertezza dominante sia quella relativa al raggio del filo, fornisca una stima di $\Delta G$. (3 p.)
 
-*Controlla della dipendenza $T(L)$.*
+*Verifica della dipendenza $T(L)$.*
 
-L'equazione (1) indica che $T$ è atteso proporzionale a $L^{1/2}$. Immaginate ora di non conoscere questa dipendenza, e di sollevare l'ipotesi $T = K L^n$, dove $K$ è una costante e $n$ è un numero sconosciuto, che si aspetta razionale semplice (intero, semimetro…).
+L'equazione (1) indica che ci si aspetta che $T$ sia proporzionale a $L^{1/2}$. Immagini ora di non conoscere questa dipendenza e di formulare l'ipotesi $T = K L^n$, dove $K$ è una costante e $n$ è un numero sconosciuto, che si ritiene essere un numero razionale semplice (intero, semintero…).
 
-8) Sulla base del suo set di dati sperimentali e del grafico che ritiene opportuno, verificare che l'esponente appropriato sia $n = 1/2$. (4 p.)
+8) Partendo dalla propria serie di dati sperimentali e dal grafico che ritiene opportuno, verifichi che l'esponente adeguato sia $n = 1/2$. (4 p.)
 
 <!--fig:start-->
 ![[_attachments/Pexpcompleto2017/Pexpcompleto2017_p1_f1.png]]
-*Pendolo a torsione con copper wire e washer*
+*Pendolo di torsione con filo di rame e rondella*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/Pexpcompleto2017/Pexpcompleto2017_p2_f2.png]]
-*Settatura di materiale sperimentale overview*
+*Panoramica dei materiali per la configurazione sperimentale*
 <!--fig:end-->
 
 **Topic:** [[Elasticity & Materials]], [[Oscillations & Waves]], [[Rotational Dynamics]]
@@ -180,68 +180,68 @@ L'equazione (1) indica che $T$ è atteso proporzionale a $L^{1/2}$. Immaginate o
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Experimental test. Determination of the copper cutting module.**
+Experimental test. Determination of the shear modulus of copper.
 
 **Objective**
 
-The cutting module (also called cutting, rigidity or transverse elasticity) is a constant of each elastic material that characterizes the deformation that the material undergoes when subjected to cutting stress, i.e. applied in a tangent direction to the surface on which it acts.
+The shear modulus (also called the modulus of shear, stiffness modulus, or transverse elasticity modulus) is a constant of each elastic material that characterizes the deformation experienced by the material when it is subjected to a shear stress—that is, a stress applied in the direction tangent to the surface on which it acts.
 
-The main objective of this test is to experimentally determine the copper shear module from measurements of the oscillation period of a torsion pendulum, formed by a cylindrical copper thread from which a metal clamp is suspended (Figure 1).
+The main objective of this experiment is to determine experimentally the shear modulus of copper from measurements of the oscillation period of a torsion pendulum consisting of a cylindrical copper wire from which a metal washer is suspended (Figure 1).
 
-**Material** (véase la figura 2)
+**Material** (see Figure 2)
 
-- A wooden stick.
-- It's a metallic pin.
-- It's the tape.
-- Circular section copper thread. Diámetro: $D = (0{,}395 \pm 0{,}003)$ mm.
-- Scratch it. Its mass, $M$, is indicated on a label inside the bag.
-- It's a paper subway.
-- It's a timekeeper.
-- It's a caliber.
+- Wooden stick.
+- Metal pliers.
+- Adhesive tape.
+- Copper wire with a circular cross-section. Diameter: $D = (0{,}395 \pm 0{,}003)$ mm.
+- Washer. Its mass, $M$, is indicated on a label inside the bag.
+- Paper meter.
+- Stopwatch.
+- Caliber.
 
-**Theoretical model**
+Theoretical Model
 
-It is shown that for small torsional deformations of the yarn, the oscillation period of a torsion pendulum, $T$, is given by
+It is shown that, for small torsional deformations of the wire, the oscillation period of a torsion pendulum, $T$, is given by
 
 $$T = 2\pi \sqrt{\frac{8\,I\,L}{\pi\,G\,R^4}} \quad (1)$$
 
-where $L$ is the length of the thread, $R$ the radius of its section, $G$ the cutting modulus of the thread material and $I$ the moment of inertia of the blade with respect to a diameter axis. Assuming the thickness of the claw is small compared to its radii, $I$ is given by
+where $L$ is the length of the thread, $R$ is the radius of its cross-section, $G$ is the shear modulus of the thread material, and $I$ is the moment of inertia of the washer about a diametral axis. Assuming that the thickness of the washer is small compared with its radii, $I$ is given by
 
 $$I = \frac{M}{4}\left(r_1^2 + r_2^2\right) \quad (2)$$
 
-where $M$ is the mass of the claw, and $r_1$ and $r_2$ are its inner and outer radii (Figure 1).
+where $M$ is the mass of the washer, and $r_1$ and $r_2$ are its inner and outer radii (Figure 1).
 
 **Experimental procedure**
 
-*Determinación de $I$.*
+*Determination of $I$.*
 
-1) Measure the internal and external diameters of the screw with the caliber. Calculate its moment of inertia. (2 p.)
+1) Measure the inner and outer diameters of the washer with a caliper. Calculate its moment of inertia. (2 pts.)
 
-2) Estimate the uncertainty of the moment of inertia, $\Delta I$. Suppose the uncertainty of $M$ is $\Delta M = 0{,}01$ g. (2 p.)
+2) Estimate the uncertainty of the moment of inertia, $\Delta I$. Assume that the uncertainty of $M$ is $\Delta M = 0{,}01$ g. (2 pts.)
 
-*Determinación de $G$.*
+*Determination of $G$.*
 
-Attention: The thread of the pendulum to be built must be straight and vertical, so you must take special care not to bend the thread. I fixed the paper meter on the table, with tape. And I set the wooden staff upon the table, so that the edge of the table should be a few inches. With a small knot, tie the scythe to one end of the copper thread. The knot must be kept as close as possible to the edge of the screw. Make sure that when you suspend the threaded clamp, it remains in a vertical plane. Hold the thread with the tweezers and hang the pendulum, passing the stick through the tweezers holes (Figure 3). Adjust the length of the thread, $L$, to the maximum height of the table, without the screw touching the ground. Extend the pendulum over the meter and measure the length of the thread, $L$.
+Attention: The string of the pendulum to be constructed must be straight and vertical; therefore, you must take special care to prevent the string from bending. Secure the paper meter tape to the table with adhesive tape. Also secure the wooden stick to the table so that it protrudes a few centimeters beyond the edge. Tie the washer to one end of the copper string with a small knot. The knot should be as close as possible to the edge of the washer. Make sure that, when the washer is suspended from the string, it lies in a vertical plane. Hold the string with the clamp and hang the pendulum by passing the stick through the holes in the clamp (Figure 3). Adjust the string length, $L$, to the maximum value allowed by the height of the table, without the washer touching the floor. Lay the pendulum out along the meter tape and measure the string length, $L$.
 
-3) Measure the $T$ period of torsional oscillations of the pendulum. Repeat the process for decreasing $L$ values, up to about 25 cm. Present your results in a table. (2 p.)
+3) Measure the period $T$ of the pendulum's torsional oscillations. Repeat the process for decreasing values of $L$, down to about 25 cm. Present your results in a table. (2 pts.)
 
 According to equation (1), a linear dependence between $T^2$ and $L$ is expected.
 
-4) Graphically represent the points corresponding to this dependence on a millimeter paper. (3 p.)
+4) Graphically represent on graph paper the points corresponding to this relationship. (3 pts.)
 
-5) Determine the slope, $p$, of the straight line that best fits those points. (2 p.)
+5) Determine the slope, $p$, of the straight line that best fits those points. (2 pts.)
 
-6) Subtract the value of the copper cutting module, $G$. (2 p.)
+6) Derive the value of the shear modulus of copper, $G$. (2 pts.)
 
-To estimate the uncertainty of this module, $\Delta G$, three sources of error should be considered: thread radius, moment of inertia and slope of the straight line.
+To estimate the uncertainty of this module, $\Delta G$, one would have to consider three sources of error: the radius of the thread, the moment of inertia, and the slope of the fitted line.
 
-7) Assuming that the source of the dominant uncertainty is the thread radius, make an estimate of $\Delta G$. (3 p.)
+7) Assuming that the dominant source of uncertainty is that related to the thread radius, estimate $\Delta G$. (3 pts.)
 
-*Comprobación de la dependencia $T(L)$.*
+*Verification of the dependency $T(L)$.*
 
-Equation (1) indicates that $T$ is expected to be proportional to $L^{1/2}$. Now imagine that you don't know this dependence, and you propose the $T = K L^n$ hypothesis, where $K$ is a constant and $n$ is an unknown number, which is expected to be a simple rational number (entire, semitero…).
+Equation (1) indicates that $T$ is expected to be proportional to $L^{1/2}$. Now imagine that you do not know this dependence and that you put forward the hypothesis $T = K L^n$, where $K$ is a constant and $n$ is an unknown number that is expected to be a simple rational number (an integer, a half-integer, etc.).
 
-8) On the basis of your experimental data set and the chart you consider appropriate, check that the appropriate exponent is $n = 1/2$. (4 p.)
+8) Using your experimental data set and the graph you deem appropriate, verify that the appropriate exponent is $n = 1/2$. (4 pts.)
 
 <!--fig:start-->
 ![[_attachments/Pexpcompleto2017/Pexpcompleto2017_p1_f1.png]]
@@ -249,7 +249,7 @@ Equation (1) indicates that $T$ is expected to be proportional to $L^{1/2}$. Now
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/Pexpcompleto2017/Pexpcompleto2017_p2_f2.png]]
-*Experimental setup materials overview*
+*Overview of experimental setup materials*
 <!--fig:end-->
 
 **Topic:** [[Elasticity & Materials]], [[Oscillations & Waves]], [[Rotational Dynamics]]

@@ -10,6 +10,8 @@ pdf: gare di altri paesi/Brasile/OBF2015_Provas_Experimentais/OIFProvaExp2.pdf
 cluster: Meccanica
 n_problemi: '1'
 tags:
+  - topic/magnetism
+  - topic/electromagnetism
   - kg/prova
   - anno/2015
   - paese/Brasile

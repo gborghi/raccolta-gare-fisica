@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2016 — Sperimentale — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/wave-optics,argomento/ottica,difficolta/4,multidisciplina/mono,object/mirror,object/diffraction-grating,object/screen"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2016 — Sperimentale — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/wave-optics,argomento/ottica,difficolta/4,multidisciplina/mono,object/mirror,object/diffraction-grating,object/screen,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -221,114 +221,114 @@ The incident angle of the electron beam to the surface of the ZnSe sample is $\t
 
 <div class="qlang-split" data-lang="it"></div>
 
-### Figure di diffrazione ottica riflessa da strutture unidimensionali
+### Pattern di diffrazione ottica riflessi da strutture unidimensionali
 
-**(Punteggio totale: 12)**
+**(Punti totali: 12)**
 
 #### Introduzione
 
-Questo esperimento si basa su una recente scoperta di un fenomeno di diffrazione di elettroni ad alta energia riflessi da una superficie nanostrutturata di seleniuro di zinco (ZnSe) che non solo presenta una modulazione unidimensionale (1D) non uniforme su scala nanometrica, ma presenta anche una spaziatura reticolare atomica periodica lungo l'orientazione della nanostruttura 1D (*Nanotechnology*, **20** (21), 215607 (2009)).
+Questo esperimento si basa su una recente scoperta di un fenomeno di diffrazione di elettroni ad alta energia riflessi da una superficie di seleniuro di zinco (ZnSe) nanostrutturata, la quale non solo presenta una modulazione non uniforme monodimensionale (1D) su scala nanometrica, ma ha anche un passo del reticolo atomico periodico lungo l'orientamento della nanostruttura 1D (*Nanotechnology*, **20** (21), 215607 (2009)).
 
-La Figura 1 mostra l'immagine in sezione trasversale della superficie nanostrutturata di ZnSe ricoperta con uno strato di Au, mentre il riquadro è un'immagine della sua superficie senza la copertura di Au.
+La Figura 1 mostra l'immagine in sezione trasversale della superficie di ZnSe nanostrutturata, ricoperta da uno strato di Au, mentre l'inserzione è un'immagine della sua superficie senza il rivestimento di Au.
 
-> *Figura 1: Un'immagine in sezione trasversale della superficie nanostrutturata di ZnSe ricoperta con uno strato di Au, mentre il riquadro è un'immagine della sua superficie senza la copertura di Au.*
+> *Figura 1: Un'immagine in sezione trasversale della superficie di ZnSe nanostrutturata, ricoperta da uno strato di Au, mentre l'inserzione mostra un'immagine della sua superficie senza il rivestimento di Au.*
 
 #### Obiettivo
 
-In questo esperimento, esplorerete l'analogia ottica di questo fenomeno per campioni con struttura 1D su scala micrometrica.
+In questo esperimento, esplorerai l'analogia ottica di questo fenomeno per campioni con struttura 1D su scala micrometrica.
 
-#### Elenco dell'apparecchiatura e degli strumenti
+#### Elenco di apparecchiature e strumenti
 
-| # | Oggetto |
+| # | Articolo |
 |---|------|
 | [1] | 4 graffette |
 | [2] | Diodo laser |
-| [3] | Pacco batterie con interruttore on/off |
+| [3] | Batteria con interruttore on/off |
 | [4] | Piattaforma ottica con disco rotante, scala angolare e supporto per diodo laser |
-| [5] | Lampada LED |
-| [6] | Scatola dei campioni contenente i Campioni da 1 a 5 |
+| [5] | Lampada a LED |
+| [6] | Cassetta dei campioni contenente i campioni da 1 a 5 |
 | [7] | 3 viti per la tavola di osservazione |
-| [8] | Foro stenopeico (pinhole) |
+| [8] | Foro stenopeico |
 | [9] | Cacciavite a testa piatta |
 | [10] | Tavola di osservazione |
 | [11] | Foglio di allineamento |
-| [12] | Carte millimetrate |
+| [12] | Fogli a quadretti |
 | [13] | Righello da 30 cm |
 
-*(Le Figure 3–8 mostrano immagini dell'apparecchiatura e degli strumenti principali: la tavola di osservazione, la piattaforma ottica con disco rotante, la scala angolare e il supporto per diodo laser, il foro stenopeico, il diodo laser con uscita di 0,5 mW a lunghezza d'onda di 650 nm (Classe II), la scatola dei campioni contenente i campioni etichettati da 1 a 5, e il foglio di allineamento.)*
+*(Le figure da 3 a 8 mostrano immagini dell'apparato e degli strumenti principali: la tavola di osservazione, la piattaforma ottica con disco rotante, la scala angolare e il supporto per il diodo laser, il foro stenopeico, il diodo laser con potenza di uscita di 0,5 mW a una lunghezza d'onda di 650 nm (Classe II), la scatola dei campioni contenente campioni etichettati da 1 a 5, e il foglio di allineamento.)*
 
-#### Setup sperimentale
+#### Configurazione sperimentale
 
-![Figure 9: setup](../_attachments/APhO_2016_exp/APhO_2016_exp_Q1_p3_f1.png)
+![Figura 9: configurazione](../_attachments/APhO_2016_exp/APhO_2016_exp_Q1_p3_f1.png)
 
-> *Figura 9: Il setup utilizzato in questo esperimento. Mostra come devono essere assemblati la tavola di osservazione, il campione in esame, la piattaforma ottica con disco rotante e il diodo laser. L'angolo $\phi$ è l'angolo di rotazione del campione. L'angolo $\theta$ è l'angolo di incidenza del fascio laser rispetto alla superficie del campione.*
+> *Figura 9: La configurazione utilizzata in questo esperimento. Qui si mostra come dovrebbero essere assemblati il pannello di osservazione, il campione in prova, la piattaforma ottica con disco rotante e il diodo laser. L'angolo $\phi$ è l'angolo di rotazione del campione. L'angolo $\theta$ è l'angolo di incidenza del fascio laser rispetto alla superficie del campione.*
 
-#### Note aggiuntive per gli oggetti nella scatola dei campioni
+#### Note aggiuntive per gli articoli nella scatola campione
 
-- Tutti i campioni utilizzati in questo esperimento hanno forma quadrata con dimensioni di $1.5\ \text{cm} \times 1.5\ \text{cm}$. Sono tutti etichettati da 1 a 5 su un lato di ciascun portacampione.
-- Tutti i portacampioni hanno dimensioni di $2.0\ \text{cm} \times 2.0\ \text{cm}$ con un punto di riferimento contrassegnato da un triangolo inciso vicino al centro di un bordo.
-- Prima di posizionare ciascun campione al centro del disco rotante, si deve assicurarsi che la punta della freccia sul disco rotante punti al segno di $0°$ della scala angolare. Quando si posiziona un nuovo campione, cercare di allinearlo con la marcatura quadrata sul disco rotante della piattaforma. La posizione del campione a $\phi = 0°$ (si riferisce solo ai Campioni da 2 a 5) è definita quando il punto di riferimento è allineato con e rivolto verso il segno di $0°$ sulla scala angolare.
+- Tutti i campioni utilizzati in questo esperimento hanno forma squadrata e dimensioni pari a $1.5\ \text{cm} \times 1.5\ \text{cm}$. Su un lato di ciascun supporto per campioni, tutti i campioni sono contrassegnati con i numeri da 1 a 5.
+- Tutti i portacampioni hanno dimensioni di $2.0\ \text{cm} \times 2.0\ \text{cm}$, con un punto di riferimento indicato da un triangolo inciso vicino al centro di un bordo.
+- Prima di posizionare ciascun campione al centro del disco rotante, assicurarsi che la punta della freccia sul disco rotante sia rivolta verso il segno $0°$ della scala angolare. Quando si posiziona un nuovo campione, cercare di allinearlo con il segno quadrato sul disco rotante della piattaforma. La posizione del campione in $\phi = 0°$ (si riferisce solo ai campioni da 2 a 5) è definita quando il punto di riferimento è allineato con il segno $0°$ sulla scala angolare e è rivolto verso di esso.
 
 | Campione | Descrizione dei campioni |
 |--------|----------------------------|
 | 1 | Uno specchio piano. |
-| 2 | Una piastra d'acciaio con scanalature graffiate rettilinee parallele a due bordi con spaziatura non uniforme. |
-| 3 | Un reticolo regolare con la spaziatura tra scanalature adiacenti pari ad $a$, la costante reticolare. |
-| 4 | Simile al Campione 2, ma con scanalature graffiate a spaziatura non uniforme orientate con un angolo $\phi^{*}$ rispetto alla retta che congiunge i segni di $0°$ e $180°$ sulla scala angolare del disco rotante. |
-| 5 | Una piastra d'acciaio che non solo presenta scanalature graffiate rettilinee con spaziatura non uniforme, ma presenta anche scanalature pre-realizzate con spaziatura adiacente uguale $b$. Queste scanalature pre-realizzate giacciono perpendicolarmente alle scanalature graffiate rettilinee con spaziatura non uniforme. |
+| 2 | Una piastra d'acciaio con solchi di graffiatura rettilinei paralleli a due bordi, con spaziatura non uniforme. |
+| 3 | Una griglia regolare in cui la spaziatura tra solchi adiacenti è pari a $a$, la costante di griglia. |
+| 4 | Simile al Campione 2, ma con solchi di graffiatura a spaziatura non uniforme, orientati con un angolo di $\phi^{*}$ rispetto alla linea che unisce le tacche $0°$ e $180°$ sulla scala angolare del disco rotante. |
+| 5 | Una piastra d'acciaio che non solo presenta solchi di graffiatura rettilinei con spaziatura non uniforme, ma anche solchi preformati con spaziatura adiacente uguale a $b$. Questi solchi preformati sono disposti perpendicolarmente ai solchi di graffiatura rettilinei a spaziatura non uniforme. |
 
-#### Precauzioni di sicurezza e avvertenze generali
+#### Precauzioni di sicurezza e consigli generali
 
-1. **Attenzione: non fissare direttamente il fascio laser!!**
-2. Spegnere il diodo laser quando non è in uso per evitare un inutile consumo della batteria.
-3. Tenere sempre i campioni in posizione eretta. Evitare qualsiasi contatto con la superficie dei campioni.
-4. Tenere sempre i bordi del portacampione con le mani quando si trasferiscono i campioni.
+1. **Attenzione: non fissare direttamente il raggio laser!!**
+2. Spegni il diodo laser quando non è in uso per evitare un consumo inutile della batteria.
+3. Mantenere sempre i campioni in posizione verticale. Evitare qualsiasi contatto con la superficie dei campioni.
+4. Quando si trasferiscono i campioni, tenere sempre i bordi del portacampioni con le mani.
 
-#### Regolazioni / procedure iniziali
+#### Regolazioni/procedure iniziali
 
-1. Costruire il setup sperimentale come mostrato nella Figura 9. La tavola di osservazione può essere fissata al disco rotante usando le tre viti, come mostrato nella Figura 10.
-2. Montare il diodo laser sul supporto per diodo laser. *[Nota: non stringere eccessivamente la vite gialla quando si fissa il diodo laser al supporto; altrimenti il diodo laser potrebbe danneggiarsi.]*
+1. Costruire il setup sperimentale come mostrato nella Figura 9. La tavola di osservazione può essere fissata al disco rotante tramite le tre viti, come mostrato nella Figura 10.
+2. Montare il diodo laser sul supporto del diodo laser. *[Nota: non serrare eccessivamente la vite gialla quando si fissa il diodo laser al supporto; altrimenti il diodo laser potrebbe danneggiarsi.]*
 3. Collegare il pacco batterie al diodo laser come mostrato nella Figura 11.
-4. Attaccare un pezzo di carta alla tavola di osservazione per osservare la luce emessa dal diodo laser, poi regolare l'apertura del diodo laser usando un cacciavite a testa piatta per ottenere una macchia di fascio di circa 1 mm di diametro.
-5. Collocare il diodo laser nel supporto per diodo laser in modo che la sua testa sporga di circa 5-10 mm dal supporto.
-6. Attaccare il foro stenopeico fornito al diodo laser come mostrato nella Figura 12, così che la dimensione della macchia del fascio possa essere ulteriormente ridotta.
-7. Questo esperimento richiede che la proiezione orizzontale del fascio laser sia allineata con i segni di $0°$ e $180°$ sulla scala angolare e che il fascio laser colpisca il centro del campione in studio. Ciò si può ottenere regolando la posizione e l'angolo di inclinazione del supporto per diodo laser con le viti come mostrato nella Figura 13. *(La vite 'A' consente di variare l'altezza del fascio laser. La vite 'B' consente di inclinare il fascio laser. Le viti 'C' e 'D' consentono di regolare orizzontalmente il supporto per diodo laser.)*
+4. Fissa un foglio di carta alla bacheca di osservazione per osservare la luce emessa dal diodo laser, quindi regola l'apertura del diodo laser utilizzando un cacciavite a testa piatta per ottenere un punto luminoso del fascio di circa 1 mm di diametro.
+5. Collocare il diodo laser nel supporto per diodi laser in modo che la sua estremità anteriore sporgano dal supporto di circa 5-10 mm.
+6. Fissare il foro stenopeico fornito al diodo laser come mostrato nella Figura 12, in modo che le dimensioni della macchia del fascio possano essere ulteriormente ridotte.
+7. Questo esperimento richiede che la proiezione orizzontale del raggio laser sia allineata con i segni $0°$ e $180°$ sulla scala angolare e che il raggio laser colpisca il centro del campione in esame. Ciò si può ottenere regolando la posizione e l'angolo di inclinazione del supporto del diodo laser mediante le viti, come mostrato nella Figura 13. *(La vite 'A' consente di variare l'altezza del raggio laser. La vite 'B' consente di inclinare il raggio laser. Le viti 'C' e 'D' consentono di regolare orizzontalmente il supporto del diodo laser.)*
 
 #### Esperimento
 
-##### Parte A: Allineamento del setup
+##### Parte A: Allineamento della configurazione
 
-Costruire il setup sperimentale in base alla Figura 9. Si noti che la distanza $D$ tra la tavola di osservazione e il centro del disco rotante è stata fissata a 15 cm. Collocare il Campione 1 al centro del disco rotante seguendo la procedura descritta nelle note aggiuntive per gli oggetti nella scatola dei campioni. Attaccare il foglio di allineamento alla tavola di osservazione con l'asse $x$ coincidente con il bordo superiore della barra angolare che sostiene la tavola di osservazione (ciò si può fare ripiegando all'indietro la porzione di carta sotto l'asse $x$ marcato). L'asse $x$ è definito in questo modo perché il setup sperimentale è progettato in modo che le superfici di tutti i campioni posti sul disco rotante siano allineate con il bordo superiore di questa barra angolare. Inoltre, l'origine dell'asse $x$ deve essere allineata con il segno di $180°$ sulla scala angolare. In questo esperimento, l'angolo di incidenza $\theta$ del fascio laser è fissato a un certo valore. Regolare l'altezza e l'angolo di inclinazione del diodo laser in modo che il fascio laser colpisca il centro del Campione 1 e la macchia del fascio laser riflesso si sovrapponga alla "macchia di ordine zero" contrassegnata sul foglio di allineamento.
+Costruire il setup sperimentale in base alla Figura 9. Si noti che la distanza $D$ tra la tavola di osservazione e il centro del disco rotante è stata fissata a 15 cm. Posizionare il Campione 1 al centro del disco rotante seguendo la procedura descritta nelle note aggiuntive relative agli articoli presenti nella scatola dei campioni. Fissare il foglio di allineamento alla tavola di osservazione in modo che l'asse $x$ coincida con il bordo superiore della barra angolare che sostiene la tavola di osservazione (ciò si può fare piegando all'indietro la parte della carta situata al di sotto dell'asse $x$ segnato). L'asse $x$ è definito in questo modo perché il setup sperimentale è progettato in modo che le superfici di tutti i campioni posti sul disco rotante siano allineate con il bordo superiore di questa barra angolare. Inoltre, l'origine dell'asse $x$ deve essere allineata con il segno $180°$ sulla scala angolare. In questo esperimento, l'angolo di incidenza $\theta$ del fascio laser è fissato a un valore determinato. Regolare l'altezza e l'angolo di inclinazione del diodo laser in modo che il fascio laser colpisca il centro del Campione 1 e che la macchia del fascio laser riflesso coincida con la "macchia di ordine zero" segnata sul foglio di allineamento.
 
-**A1** *(0,6 punti)* — Misurare l'altezza della "macchia di ordine zero" $h$, dall'origine dell'asse $x$. Determinare l'angolo di incidenza $\theta$ del fascio laser a partire da $D$ e $h$. Scrivere i valori di $h$ in cm e $\theta$ in gradi con tre cifre significative nella tabella corrispondente del foglio delle risposte.
+**A1** *(0,6 punti)* — Misura l'altezza del "punto di ordine zero" $h$, a partire dall'origine dell'asse $x$. Determina l'angolo di incidenza $\theta$ del fascio laser a partire da $D$ e $h$. Riporta i valori di $h$ in cm e di $\theta$ in gradi con tre cifre significative nella tabella corrispondente del foglio delle risposte.
 
-##### Parte B: Figure di diffrazione dal Campione 2
+##### Parte B: Pattern di diffrazione del Campione 2
 
-Sostituire il Campione 1 con il Campione 2 con il punto di riferimento sul portacampione allineato con e rivolto verso il segno di $0°$, in cui la direzione delle scanalature graffiate a spaziatura non uniforme del Campione 2 è parallela alla proiezione orizzontale del fascio laser. L'angolo di rotazione $\phi$ del campione può essere regolato ruotando il disco rotante e letto dalla scala angolare.
+Sostituire il Campione 1 con il Campione 2, con il punto di riferimento sul portacampione allineato con il segno $0°$ e rivolto verso di esso, in cui la direzione delle scanalature di graffiatura non uniformemente spaziate del Campione 2 è parallela alla proiezione orizzontale del raggio laser. L'angolo di rotazione $\phi$ del campione può essere regolato ruotando il disco rotante e letto sulla scala angolare.
 
-Attaccare una carta millimetrata alla tavola di osservazione. Assicurarsi che l'asse inferiore della carta millimetrata coincida con il bordo superiore della barra angolare che sostiene la tavola di osservazione (ciò si può fare ripiegando all'indietro la porzione di carta sotto il suo asse inferiore). Inoltre, l'origine dell'asse $x$ deve essere allineata con il segno di $180°$ sulla scala angolare.
+Fissa un foglio a quadretti alla tavola di osservazione. Assicurati che l'asse orizzontale inferiore del foglio a quadretti coincida con il bordo superiore della barra angolare che sostiene la tavola di osservazione (ciò si può ottenere piegando all'indietro la parte del foglio situata al di sotto del suo asse orizzontale inferiore). Inoltre, l'origine dell'asse $x$ deve essere allineata con il segno $180°$ sulla scala angolare.
 
-**B1** *(0,8 punti)* — Registrare le figure di diffrazione sulla carta millimetrata per $\phi = 0°, 30°, 60°$ e $90°$ del disco rotante e scrivere il corrispondente angolo di rotazione $\phi$ accanto a ciascuna figura. Scrivere "# 2" in cima a questa carta millimetrata.
+**B1** *(0,8 punti)* — Registra i diagrammi di diffrazione sul foglio a quadretti per $\phi = 0°, 30°, 60°$ e $90°$ del disco rotante e scrivi accanto a ciascun diagramma l'angolo di rotazione corrispondente $\phi$. Scrivi "# 2" in cima a questo foglio a quadretti.
 
-##### Parte C: Figure di diffrazione dal Campione 3
+##### Parte C: Pattern di diffrazione del Campione 3
 
-Gli esperimenti in questo e nei prossimi compiti vi aiuteranno a comprendere la fisica alla base delle figure di diffrazione osservate nel Compito (B1). Rimuovere il Campione 2 dal disco rotante e sostituirlo con il Campione 3 con il punto di riferimento sul portacampione allineato con e rivolto verso il segno di $0°$. Per la posizione di partenza del Campione 3 (cioè $\phi = 0°$), la direzione delle linee del reticolo è parallela alla proiezione orizzontale del fascio laser.
+Gli esperimenti di questo e del prossimo compito ti aiuteranno a comprendere la fisica alla base dei pattern di diffrazione osservati nel compito (B1). Rimuovi il Campione 2 dal disco rotante e sostituiscilo con il Campione 3, facendo sì che il punto di riferimento sul supporto del campione sia allineato con il segno $0°$ e rivolto verso di esso. Per la posizione iniziale del Campione 3 (ossia $\phi = 0°$), la direzione delle linee del reticolo è parallela alla proiezione orizzontale del fascio laser.
 
-Attaccare una carta millimetrata alla tavola di osservazione. Assicurarsi che l'asse inferiore della carta millimetrata coincida con il bordo superiore della barra angolare che sostiene la tavola di osservazione, come descritto nella Parte (B). Inoltre, l'origine dell'asse $x$ deve essere allineata con il segno di $180°$ sulla scala angolare.
+Fissa un foglio a quadretti alla tavola di osservazione. Assicurati che l'asse inferiore del foglio a quadretti coincida con il bordo superiore della barra angolare che sostiene la tavola di osservazione, come descritto nella Parte (B). Inoltre, l'origine dell'asse $x$ deve essere allineata con il segno $180°$ sulla scala angolare.
 
-**C1** *(0,8 punti)* — Segnare i centri delle macchie di diffrazione dal Campione 3 per $\phi = 0°, 30°, 60°$ e $90°$ sulla carta millimetrata e scrivere il corrispondente angolo di rotazione $\phi$ accanto a ciascuna figura. Scrivere "# 3" in cima a questa carta millimetrata.
+**C1** *(0,8 punti)* — Segna sui fogli a quadretti i centri delle macchie di diffrazione del Campione 3 per $\phi = 0°, 30°, 60°$ e $90°$, e scrivi accanto a ciascun pattern l'angolo di rotazione corrispondente $\phi$. Scrivi "# 3" in cima a questo foglio a quadretti.
 
-Dopo aver completato i Compiti (B1) e (C1), dovreste aver capito che le figure di diffrazione riflesse dal Campione 2 sono continue mentre quelle dal Campione 3 sono discrete. La ragione è che, poiché la spaziatura tra le scanalature graffiate rettilinee vicine del Campione 2 è non uniforme, esso è come un reticolo la cui costante reticolare copre vari valori. Perciò le sue figure di diffrazione seguono le forme generali delle figure di diffrazione di un reticolo regolare (come quelle del Campione 3), tuttavia le macchie di diffrazione si allargano e formano le figure continue osservate.
+Dopo aver completato i compiti (B1) e (C1), dovresti esserti reso conto che i pattern di diffrazione riflessi del Campione 2 sono continui, mentre quelli del Campione 3 sono discreti. Il motivo è che, poiché la spaziatura tra le scanalature rettilinee parallele vicine del Campione 2 non è uniforme, esso è simile a un reticolo la cui costante di reticolo assume vari valori. Pertanto, i suoi pattern di diffrazione seguono le forme generali dei pattern di diffrazione di un reticolo regolare (come quelli del Campione 3); tuttavia, i punti di diffrazione si allargano e formano i pattern continui osservati.
 
-##### Parte D: Teoria alla base delle figure di diffrazione riflesse dal Campione 3
+##### Parte D: Teoria alla base dei pattern di diffrazione riflessi del Campione 3
 
-L'origine delle figure di diffrazione riflesse da un reticolo regolare come il Campione 3 può essere compresa con l'ottica ondulatoria. In questo esperimento, definiamo il sistema di coordinate $x$-$y$-$z$ con l'origine al centro del campione come mostrato nella Figura 14.
+L'origine dei pattern di diffrazione riflessi da un reticolo regolare come il Campione 3 può essere compresa con l'ottica ondulatoria. In questo esperimento, definiamo il sistema di coordinate $x$-$y$-$z$ con l'origine al centro del campione, come mostrato nella Figura 14.
 
-![Figure 14: coordinate system](../_attachments/APhO_2016_exp/APhO_2016_exp_Q1_p8_f2.png)
+![Figura 14: sistema di coordinate](../_attachments/APhO_2016_exp/APhO_2016_exp_Q1_p8_f2.png)
 
-> *Figura 14: La definizione del sistema di coordinate $x$-$y$-$z$ usato in questo compito, in cui $\phi$ è l'angolo di rotazione del campione, con la tavola di osservazione perpendicolare all'asse $z$.*
+> *Figura 14: La definizione del sistema di coordinate $x$-$y$-$z$ utilizzato in questo compito, in cui $\phi$ è l'angolo di rotazione del campione, con la tavola di osservazione perpendicolare all'asse $z$.*
 
-Usando l'ottica ondulatoria, si possono ricavare le seguenti equazioni per le figure di diffrazione riflesse dal Campione 3,
+Utilizzando l'ottica ondulatoria, si possono ricavare le seguenti equazioni per i pattern di diffrazione riflessi del Campione 3,
 
 $$
 y^{2} = \frac{(D\cos\phi + x\sin\phi)^{2}}{\cos^{2}\theta\,\cos^{2}\phi} - x^{2} - D^{2} \tag{1}
@@ -338,81 +338,81 @@ $$
 x = \frac{D\,m\lambda\cos\phi}{a\cos\theta - m\lambda\sin\phi} , \tag{2}
 $$
 
-dove $\lambda$ è la lunghezza d'onda del fascio laser incidente e $m$ è il numero d'ordine della diffrazione. Si possono prevedere le coordinate $x$ e $y$ delle macchie di diffrazione in funzione di $\phi$ usando le Equazioni (1) e (2), il che può essere dimostrato essere coerente con le figure osservate registrate nel Compito (C1).
+dove $\lambda$ è la lunghezza d'onda del fascio laser incidente e $m$ è il numero d'ordine della diffrazione. È possibile prevedere le coordinate $x$ e $y$ dei punti di diffrazione in funzione di $\phi$ utilizzando le equazioni (1) e (2), le quali si può dimostrare essere coerenti con i pattern osservati registrati nel compito (C1).
 
-In base alle Equazioni (1) e (2), le macchie di diffrazione per $\phi = 90°$ dovrebbero giacere lungo l'asse $y$ a $x = 0$ con le loro coordinate $y$ espresse dalla seguente equazione:
+Sulla base delle equazioni (1) e (2), i punti di diffrazione per $\phi = 90°$ dovrebbero trovarsi lungo l'asse $y$ in $x = 0$, con le loro coordinate $y$ espresse dalla seguente equazione:
 
 $$
 y = D\sqrt{\frac{a^{2}}{(a\cos\theta - m\lambda)^{2}} - 1} \tag{3}
 $$
 
-**D1** *(0,9 punti)* — L'Equazione (3) può essere riordinata per ottenere un'equazione di secondo grado per la costante reticolare $a$ del Campione 3, come
+**D1** *(0,9 punti)* — L'equazione (3) può essere riorganizzata per ottenere un'equazione quadratica per la costante di reticolo $a$ del Campione 3, come
 
 $$
 A a^{2} + B a + C = 0. \tag{4}
 $$
 
-Ricavare le espressioni per $A$, $B$ e $C$. Inserire i risultati nella tabella corrispondente del foglio delle risposte.
+Deriva le espressioni per $A$, $B$ e $C$. Inserisci i tuoi risultati nella tabella corrispondente del foglio delle risposte.
 
-**D2** *(1,8 punti)* — Risolvendo questa equazione di secondo grado e usando i valori misurati di $y$ delle macchie di diffrazione per il Campione 3 a $\phi = 90°$ (vedi Compito (C1)), insieme ai valori noti di $D$, $\theta$ e $\lambda$, determinare la costante reticolare $a$ del Campione 3 in metri con tre cifre significative per ciascun ordine di diffrazione dal 1° ordine ($m = 1$) fino al 6° ordine ($m = 6$). *[Suggerimenti: questi ordini corrispondono alle sei macchie sopra la macchia di ordine zero.]* Inserire i risultati nella tabella corrispondente del foglio delle risposte.
+**D2** *(1,8 punti)* — Risolvendo questa equazione quadratica e utilizzando i valori misurati di $y$ dei punti di diffrazione per il Campione 3 a $\phi = 90°$ (vedi Compito (C1)), insieme ai valori noti di $D$, $\theta$ e $\lambda$, determina la costante di reticolo $a$ del Campione 3 in metri, con tre cifre significative, per ciascun ordine di diffrazione a partire dal 1st Order ($m = 1$) fino al 6th Order ($m = 6$). *[Suggerimenti: questi ordini corrispondono ai sei punti sopra il punto dell'ordine zero.]* Inserisci i tuoi risultati nella tabella corrispondente del foglio delle risposte.
 
-**D3** *(0,8 punti)* — Calcolare la media per la costante reticolare $a$ in metri con tre cifre significative e l'errore standard della media. Inserire i risultati nella tabella corrispondente del foglio delle risposte.
+**D3** *(0,8 punti)* — Calcolare la media della costante di reticolo $a$ in metri con tre cifre significative e l'errore standard della media. Inserire i risultati nella tabella corrispondente presente nel foglio delle risposte.
 
-##### Parte E: Determinazione dell'angolo incognito $\phi^{*}$ per il Campione 4
+##### Parte E: Determinazione dell'angolo sconosciuto $\phi^{*}$ per il Campione 4
 
-Sostituire il Campione 3 con il Campione 4 con il punto di riferimento sul portacampione allineato con e rivolto verso il segno di $0°$. Nel collocare il Campione 4 sul disco rotante, il lato del suo portacampione vicino al punto di riferimento deve essere perpendicolare al fascio laser.
+Sostituire il Campione 3 con il Campione 4, con il punto di riferimento sul supporto del campione allineato con il segno $0°$ e rivolto verso di esso. Quando si posiziona il Campione 4 sul disco rotante, il lato del suo supporto del campione più vicino al punto di riferimento deve essere perpendicolare al fascio laser.
 
-Attaccare una carta millimetrata sulla tavola di osservazione. Assicurarsi che l'asse inferiore della carta millimetrata coincida con il bordo superiore della barra angolare che sostiene la tavola di osservazione (ciò si può fare ripiegando all'indietro la porzione di carta sotto il suo asse inferiore). Inoltre, l'origine dell'asse $x$ deve essere allineata con il segno di $180°$ sulla scala angolare.
+Fissa un foglio a quadretti sulla tavola di osservazione. Assicurati che l'asse orizzontale inferiore del foglio a quadretti coincida con il bordo superiore della barra angolare che sostiene la tavola di osservazione (ciò si può ottenere piegando all'indietro la porzione di foglio situata al di sotto del suo asse orizzontale inferiore). Inoltre, l'origine dell'asse $x$ deve essere allineata con il segno $180°$ sulla scala angolare.
 
-**E1** *(0,6 punti)* — Lungo la curva di diffrazione continua del Campione 4 proiettata sulla carta millimetrata, misurare le coordinate $y$ in cm per dieci punti a partire da $x = -1.0$ cm fino a $3.5$ cm con un passo di $0.5$ cm. Inserire i risultati nella tabella corrispondente del foglio delle risposte.
+**E1** *(0,6 punti)* — Lungo la curva diffratta continua del Campione 4 proiettata sulla carta millimetrata, misura le coordinate $y$ in cm per dieci punti, a partire da $x = -1.0$ cm fino a $3.5$ cm, con un passo di $0.5$ cm. Inserisci i tuoi risultati nella tabella corrispondente presente nel foglio delle risposte.
 
-**E2** *(1,6 punti)* — In base all'Eq. (1) data nel Compito (D), costruire un'equazione lineare nella forma
+**E2** *(1,6 punti)* — Sulla base dell'Eq. (1) fornita nel Compito (D), costruire un'equazione lineare nella forma di
 
 $$
 M(y, x, D, \theta) = I(D) + S(\phi^{*})\,x . \tag{5}
 $$
 
-Determinare le forme funzionali per $M(y, x, D, \theta)$, $I(D)$ e $S(\phi^{*})$. Riportare in grafico $M$ in funzione di $x$, usando i dati registrati in E1. Determinare l'angolo incognito $\phi^{*}$ in gradi a partire da questo grafico. Scrivere tutte le forme funzionali e il valore di $\phi^{*}$ nella tabella corrispondente del foglio delle risposte.
+Determinare le forme funzionali per $M(y, x, D, \theta)$, $I(D)$ e $S(\phi^{*})$. Tracciare il grafico di $M$ in funzione di $x$, utilizzando i dati registrati in E1. Determinare l'angolo sconosciuto $\phi^{*}$ in gradi a partire da questo grafico. Scrivere tutte le forme funzionali e il valore di $\phi^{*}$ nella tabella corrispondente del foglio delle risposte.
 
-##### Parte F: Figure di diffrazione dal Campione 5
+##### Parte F: Pattern di diffrazione del Campione 5
 
-Sostituire il Campione 4 con il Campione 5 con il punto di riferimento sul portacampione allineato con e rivolto verso il segno di $0°$. La geometria del Campione 5 è mostrata nella Figura 15. Per la posizione di partenza del Campione 5, la direzione delle scanalature graffiate a spaziatura non uniforme è parallela alla proiezione orizzontale del fascio laser.
+Sostituire il Campione 4 con il Campione 5, con il punto di riferimento sul portacampione allineato con il segno $0°$ e rivolto verso di esso. La geometria del Campione 5 è mostrata nella Figura 15. Per la posizione iniziale del Campione 5, la direzione delle scanalature di graffiatura a spaziatura non uniforme è parallela alla proiezione orizzontale del fascio laser.
 
-Attaccare una carta millimetrata alla tavola di osservazione. Assicurarsi che l'asse inferiore della carta millimetrata coincida con il bordo superiore della barra angolare che sostiene la tavola di osservazione (ciò si può fare ripiegando all'indietro la porzione di carta sotto il suo asse inferiore). Inoltre, l'origine dell'asse $x$ deve allinearsi con il segno di $180°$ sulla scala angolare.
+Fissa un foglio a quadretti alla tavola di osservazione. Assicurati che l'asse orizzontale inferiore del foglio a quadretti coincida con il bordo superiore della barra angolare che sostiene la tavola di osservazione (ciò si può ottenere piegando all'indietro la porzione di foglio situata al di sotto del suo asse orizzontale inferiore). Inoltre, l'origine dell'asse $x$ deve allinearsi con il segno $180°$ sulla scala angolare.
 
-![Figure 15: Sample 5 structure](../_attachments/APhO_2016_exp/APhO_2016_exp_Q1_p10_f3.png)
+![Figura 15: Struttura del campione 5](../_attachments/APhO_2016_exp/APhO_2016_exp_Q1_p10_f3.png)
 
-> *Figura 15: La struttura del Campione 5, dove le scanalature graffiate sono a spaziatura non uniforme e le scanalature pre-realizzate sono a spaziatura uniforme. La spaziatura adiacente tra le scanalature pre-realizzate è $b$.*
+> *Figura 15: La struttura del Campione 5, in cui le scanalature da graffio hanno spaziatura non uniforme e le scanalature preformate hanno spaziatura uniforme. La distanza tra scanalature preformate adiacenti è $b$.*
 
-**F1** *(0,8 punti)* — Registrare le figure di diffrazione osservate per $\phi = 0°, 30°, 60°$ e $90°$ su carte millimetrate separate per ciascun valore di $\phi$. In cima a ciascuna carta millimetrata, riportare '#5' e il corrispondente valore di $\phi$. Ci si aspetta di poter osservare più di 10 ordini di diffrazione. Tuttavia, si richiede di registrare solo tre ordini relativamente più luminosi su ciascuna carta millimetrata.
+**F1** *(0,8 punti)* — Registra i diagrammi di diffrazione osservati per $\phi = 0°, 30°, 60°$ e $90°$ su fogli di carta millimetrata separati per ciascun valore di $\phi$. In cima a ciascun foglio di carta millimetrata, scrivi '#5' e il corrispondente valore di $\phi$. Ci si aspetta che tu possa osservare più di 10 ordini di diffrazione. Tuttavia, su ciascun foglio di carta millimetrata devi registrare solo tre ordini relativamente più luminosi.
 
-La struttura del Campione 5 può essere considerata come una combinazione del Campione 2 e del Campione 3, dove le scanalature pre-realizzate a spaziatura uniforme sono disposte perpendicolarmente alle scanalature graffiate con spaziatura non uniforme. Questa è un'analogia ottica del nano-reticolo descritto nell'introduzione.
+La struttura campione del Campione 5 può essere considerata una combinazione del Campione 2 e del Campione 3, in cui le scanalature predefinite uniformemente spaziate sono disposte perpendicolarmente alle scanalature di graffio a spaziatura non uniforme. Si tratta di un'analogia ottica della nanorete descritta nell'introduzione.
 
-**F2** *(1,6 punti)* — Con questa comprensione, stimare la spaziatura $b$ in metri delle scanalature pre-realizzate a spaziatura uniforme del Campione 5 usando la figura di diffrazione registrata per $\phi = 0°$ dal Compito (F1). Inserire il valore di $b$ nel foglio delle risposte.
+**F2** *(1,6 punti)* — Con questa premessa, stima, in metri, la spaziatura $b$ delle scanalature prefabbricate equispaziate del Campione 5, utilizzando il pattern di diffrazione registrato per $\phi = 0°$ dell'Attività (F1). Inserisci il valore di $b$ nel foglio delle risposte.
 
-*[Si noti che nella stima del valore di $b$, si richiede di considerare solo i dati misurati del primo ordine di diffrazione e il valore stimato di $b$ deve essere arrotondato a tre cifre significative.]*
+*[Si noti che, nel stimare il valore di $b$, è richiesto di considerare soltanto i dati misurati del primo ordine di diffrazione, e che l'$b$ stimato deve essere arrotondato per eccesso a tre cifre significative.]*
 
-##### Parte G: Determinazione della spaziatura dei piani reticolari per lo ZnSe
+##### Parte G: Determinazione dell'intervallo tra i piani reticolari per ZnSe
 
-Come menzionato nell'introduzione, il fenomeno di cui sopra fu scoperto per la prima volta sulle figure di diffrazione di elettroni ad alta energia riflessi (RHEED) di una superficie nanostrutturata di ZnSe. Tale superficie presenta una modulazione unidimensionale (1D) su scala nanometrica con separazione spaziale non uniforme, oltre a presentare piani reticolari atomici periodici perpendicolari a queste nano-scanalature. La Figura 16 mostra la figura RHEED di una tale superficie nanostrutturata di ZnSe quando il fascio elettronico è perpendicolare alle nano-scanalature con spaziatura non uniforme *(Suggerimento: rispetto ai piani reticolari atomici periodici, tale condizione corrisponde a $\phi = 0°$)*.
+Come menzionato nell'introduzione, il fenomeno sopra descritto è stato scoperto per la prima volta nei pattern di diffrazione di elettroni a alta energia da riflessione (RHEED) di una superficie di ZnSe nanostrutturata. Tale superficie presenta una modulazione unidimensionale (1D) su scala nanometrica con separazione spaziale non uniforme, oltre ad avere piani reticolari atomici periodici perpendicolari a queste nano-solcature. La Figura 16 mostra il pattern RHEED di tale superficie di ZnSe nanostrutturata quando il fascio elettronico è perpendicolare alle nano-solcature a spaziatura non uniforme *(Suggerimento: rispetto ai piani reticolari atomici periodici, tale condizione corrisponde a $\phi = 0°$)*.
 
-Si noti che la spaziatura delle strisce in questa figura, che può essere misurata usando la scala fornita sotto la figura RHEED, corrisponde esattamente alla figura di diffrazione effettiva proiettata sullo schermo a fluorescenza (un'analogia della tavola di osservazione usata in questo esperimento).
+Si noti che la spaziatura delle striature in questa figura, che può essere misurata utilizzando la scala fornita sotto il pattern RHEED, corrisponde esattamente al pattern di diffrazione effettivo proiettato sullo schermo fluorescente (un'analogia della tavola di osservazione utilizzata in questo esperimento).
 
-![Figure 16: RHEED pattern](../_attachments/APhO_2016_exp/APhO_2016_exp_Q1_p11_f4.png)
+![Figura 16: Pattern RHEED](../_attachments/APhO_2016_exp/APhO_2016_exp_Q1_p11_f4.png)
 
-> *Figura 16: La figura di diffrazione di elettroni ad alta energia riflessi (RHEED) da una superficie nanostrutturata di ZnSe, quando il fascio elettronico è perpendicolare alle nano-scanalature con spaziatura non uniforme.*
+> *Figura 16: Il pattern di diffrazione di elettroni ad alta energia per riflessione (RHEED) proveniente da una superficie nanostrutturata di ZnSe, quando il fascio elettronico è perpendicolare alle nano-solcature con spaziatura non uniforme.*
 
-Nel rilevare la figura di diffrazione mostrata nella Figura 16, la tensione di accelerazione del cannone elettronico fu impostata a $V = 13{,}000$ volt. La corrispondente lunghezza d'onda $\lambda$ degli elettroni ad alta energia incidenti al centro della superficie del campione può essere calcolata con
+Durante l'acquisizione del pattern di diffrazione mostrato nella Figura 16, la tensione di accelerazione del cannone elettronico è stata impostata a $V = 13{,}000$ volt. La lunghezza d'onda corrispondente $\lambda$ degli elettroni ad alta energia incidenti sul centro della superficie del campione può essere calcolata mediante
 
 $$
 \lambda = \frac{12.247 \times 10^{-10}}{\sqrt{V(1 + 10^{-6}V)}}\ [\text{m}], \tag{6}
 $$
 
-dove si è tenuto conto dell'effetto relativistico.
+dove è stato tenuto conto dell'effetto relativistico.
 
-L'angolo di incidenza del fascio elettronico sulla superficie del campione di ZnSe è $\theta \approx 0°$ e la distanza tra lo schermo a fluorescenza e la macchia di incidenza degli elettroni sulla superficie nanostrutturata di ZnSe è $D = 26$ cm.
+L'angolo di incidenza del fascio elettronico rispetto alla superficie del campione di ZnSe è $\theta \approx 0°$, e la distanza tra lo schermo fluorescente e il punto di impatto degli elettroni sulla superficie di ZnSe nano-strutturata è $D = 26$ cm.
 
-**G1** *(1,7 punti)* — Per il campione di ZnSe, in base alla Figura 16 e alle condizioni sperimentali fornite sopra, determinare la spaziatura $a^{*}$ dei piani reticolari atomici periodici che sono perpendicolari alle nano-scanalature con spaziatura non uniforme, in metri con tre cifre significative. Inserire il risultato nella tabella corrispondente del foglio delle risposte.
+**G1** *(1,7 punti)* — Per il campione di ZnSe, sulla base della Figura 16 e delle condizioni sperimentali indicate sopra, determina la distanza interplanare $a^{*}$ dei piani atomici reticolari periodici perpendicolari alle nano-scanalature a spaziatura non uniforme, in metri e con tre cifre significative. Inserisci il risultato nella tabella corrispondente del foglio delle risposte.
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1iY2I3aZLTksf-Rc-HncIvT48c73EQCqD/view)
 **Topic:** [[Wave Optics]], [[Modern-Quantum Physics]]
@@ -424,7 +424,7 @@ L'angolo di incidenza del fascio elettronico sulla superficie del campione di Zn
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="APhO 2016 — Sperimentale — Quesito 2" data-tags="kg/prova,paese/Asia,comp/APhO,topic/wave-optics,argomento/ottica,difficolta/4,multidisciplina/mono,object/screen"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="APhO 2016 — Sperimentale — Quesito 2" data-tags="kg/prova,paese/Asia,comp/APhO,topic/wave-optics,argomento/ottica,difficolta/4,multidisciplina/mono,object/screen,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -528,94 +528,94 @@ where $I_1$ and $I_2$ are the intensities of beams 1 and 2, respectively, $k = \
 
 <div class="qlang-split" data-lang="it"></div>
 
-### Fase di riflessione Sflitto del metallo
+### Spostamento di fase della riflessione del metallo
 
-**(Total marchi: 8,0)**
+**(Punteggio totale: 8,0)**
 
 #### Introduzione
 
-È noto che i materiali naturali hanno indici di rifrazione ($n$) più grandi di quelli del vuoto ($n > n_0 = 1$). Tuttavia, i meta-materiali (materiali artificiali con strutture su nano-scala) possono presentare fenomeni esotici, come la rifrazione negativa che può essere spiegata considerando l'indice di rifrazione efficace negativo. In generale, l'indice di rifrazione di un materiale, ad esempio metallo, può essere anche un numero complesso quando c'è assorbimento della luce.
+È noto che i materiali naturali hanno indici di rifrazione ($n$) maggiori di quello del vuoto ($n > n_0 = 1$). Tuttavia, i metamateriali (materiali artificiali con strutture su scala nanometrica) possono presentare fenomeni esotici, come la rifrazione negativa, che può essere spiegata considerando un indice di rifrazione effettivo negativo. In generale, l'indice di rifrazione di un materiale, ad esempio un metallo, può anche essere un numero complesso quando c'è assorbimento della luce.
 
-Un metodo semplice per studiare l'indice di rifrazione complesso è misurare il cambiamento di fase $\phi$ quando un fascio di luce si riflette dalla superficie di un materiale. Nell'ottica, il cambiamento di fase dovuto alla riflessione da una superficie è importante per molte applicazioni, specialmente quelle nelle misurazioni olografiche.
+Un metodo semplice per studiare l'indice di rifrazione complesso consiste nel misurare lo spostamento di fase $\phi$ quando un fascio di luce viene riflesso dalla superficie di un materiale. In ottica, lo spostamento di fase dovuto alla riflessione da una superficie è importante per molte applicazioni, in particolare per quelle relative alle misurazioni olografiche.
 
-Per il vetro ordinario, il cambiamento di fase di riflessione per l'incidenza normale è $180°$ (o $\pi$ in radiano). Tuttavia, $\phi$ può assumere valori diversi per i metalli, a seconda dell'assorbimento dei metalli. La misurazione delle fasi in ottica è impegnativa e richiede una precisione elevata. Sono state sviluppate molte tecniche o metodi sofisticati per le misurazioni di fasi ottiche. Tuttavia, sono troppo complesse per essere applicate agli studenti del liceo. Qui, introduciamo un approccio semplice e economico.
+Per il vetro comune, lo spostamento di fase della riflessione per incidenza normale è $180°$ (oppure $\pi$ in radianti). Tuttavia, $\phi$ può assumere valori diversi per i metalli, a seconda delle loro assorbanze. La misurazione della fase in ottica è impegnativa e richiede un'elevata precisione. Sono state sviluppate molte tecniche o metodi sofisticati per le misurazioni della fase ottica. Tuttavia, sono troppo complicati per essere implementati dagli studenti delle scuole superiori. Qui presentiamo un approccio semplice ed economico.
 
 #### Obiettivo
 
-Per studiare il cambiamento di fase della luce riflessa dalla superficie di Titanio (Ti) utilizzando l'interferometria laser Fabry-Perot.
+Per studiare lo spostamento di fase della luce riflessa dalla superficie del titanio (Ti) mediante interferometria laser di Fabry-Perot.
 
-#### Lista degli apparecchi
+#### Elenco degli apparecchi
 
-# # Item # # # E' un'operazione di grande successo.
+| # | Articolo |
 |---|------|
-| [1] | Laser diode |
-♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬  ♬    ♬     ♬                                                                                                                                                                                                                                                                                                         
-♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬  ♬  ♬   ♬    ♬                                                                                                                                                                                                                                                                                                                
-| [4] | Sample holder with two paper clips |
-♬ 5 fili con connettori a banana ♬
-Il multimetro digitale.
-#7 Casella di campioni con uno stellato di Fabry-Perot rivestito di Titanio con numero specifico di campione #
-# Che ti fa venire il tuo nome #
-♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬ ♬  ♬  ♬  ♬    ♬                                                                                                                                                                                                                                                               
-# # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # #
+| [1] | Diodo laser |
+| [2] | Pacchetto batterie con batterie per il diodo laser |
+| [3] | Viti con testa a calotta bianca per il portacampione |
+| [4] | Portacampione con due fermagli |
+| [5] | Cavi con connettori a banana |
+| [6] | Multimetro digitale |
+| [7] | Cassetta dei campioni con un etalon Fabry-Perot rivestito in titanio (Ti), con numero di campione specifico |
+| [8] | Cacciavite a testa piatta |
+| [9] | Piattaforma ottica con disco rotante, supporto rilevatore a piattaforma girevole, scala angolare fissa e supporto per diodo laser |
+| [10] | Lampada a LED |
 
-*(Le figure 29 mostrano l'apparecchio: il diodo laser con una potenza di 0,5 mW a una lunghezza d'onda di 650 nm (Classe II); il pacchetto batterie con batterie $2 \times 1.5$ V AA e plug di uscita per il diodo laser; il tenitore campione con due clip di carta; il multimetro digitale e i fili con connettori di banana; la casella campione e un etalon di Fabry-Perot (FP) rivestito di Ti; il driver per viti a testa piatta per regolare la dimensione del fascio del diodo laser; la piattaforma ottica costituita da un disco rotativo, un tenitore per il rilevamento di turntable, un tenitore per la scala angolare fissa e una diodo laser; e la lampada LED per lettura e scrittura.) *
+*(Le figure da 2 a 9 mostrano l'apparato: il diodo laser con una potenza di uscita di 0,5 mW a una lunghezza d'onda di 650 nm (Classe II); il pacco batterie con batterie AA da $2 \times 1.5$ V e la spina di uscita per il diodo laser; il portacampione con due graffette; il multimetro digitale e i cavi con connettori a banana; la scatola del campione e un etalone Fabry-Perot (FP) rivestito di Ti; il cacciavite a testa piatta per regolare le dimensioni del fascio del diodo laser; la piattaforma ottica composta da un disco rotante, un supporto del rilevatore per piatto girevole, una scala angolare fissa e un supporto per il diodo laser; e la lampada a LED per leggere e scrivere.)*
 
-##### Teoria
+#### Teoria
 
-Considerate un'etichetta Fabry-Perot (FP) ideale per il divario d'aria, come mostrato alla figura 10. L'etalon è costituito da una piastra di vetro spessa superiore (con indice di rifrazione $n_g$) e da una piastra di campione inferiore (con indice di rifrazione $n_s$) che si inserisce un gap di aria sottile ($L \sim 5$ micron) tra le due parti.
+Si consideri un etalon Fabry-Perot (FP) a intercapedine d'aria ideale, come mostrato nella Figura 10. L'etalon è costituito da una piastra di vetro spessa superiore (con indice di rifrazione $n_g$) e da una piastra campione inferiore (con indice di rifrazione $n_s$), che racchiudono tra loro una sottile intercapedine d'aria ($L \sim 5$ micron).
 
-![Figura 10: Fabry-Perot etalon](../_attaccamenti/APhO_2016_exp/APhO_2016_exp_Q2_p4_f1.png)
+![Figura 10: Etalone di Fabry-Perot](../_attachments/APhO_2016_exp/APhO_2016_exp_Q2_p4_f1.png)
 
-> *Figura 10: riflessi luminosi di un'etalonia Fabry-Perot ideale per il divario atmosferico, costituita da una piastra di vetro superiore e da una piastra di campione inferiore.*
+> *Figura 10: Riflessioni della luce da un etalon Fabry-Perot a intercapedine d'aria ideale, costituito da una piastra di vetro superiore e da una piastra campione inferiore.*
 
-Usiamo un approccio di interferenza a due raggi per modellare l'etalon di distanza dell'aria. Un raggio di luce (raggio 0) che si verifica sulla piastra superiore del vetro, trascurando il riflesso dall'interfaccia vetro-aria del vetro superiore, si riflette parzialmente (raggio 1) e si trasmette parzialmente (rifratto) all'interfaccia vetro-aria. Il fascio trasmesso (rifrattato) viene poi riflettuto all'interfaccia campione di aria e quindi trasmesso (rifrattato) attraverso la piastra di vetro superiore, che è etichettata come fascio 2 mostrato nella figura 10. Per il fascio 2, il riflesso all'interfaccia campione di aria rileva un ulteriore spostamento di fase $\phi_s$ mentre non vi è alcun spostamento di fase ad altre interfacce. L'intensità di luce riflessa $I(\theta)$ risultante per l'angolo di incidenza $\theta$ è la sovrapposizione dei fasci 1 e 2 data da:
+Utilizziamo un'approssimazione a interferenza a due fasci per modellizzare l'etalon a interstizio d'aria. Un fascio luminoso (fascio 0) che incide sulla lastra di vetro superiore, trascurando la riflessione all'interfaccia aria-vetro della lastra di vetro superiore, viene in parte riflesso (fascio 1) e in parte trasmesso (rifratto) all'interfaccia vetro-aria. Il fascio trasmesso (rifratto) viene poi riflesso all'interfaccia aria-campione e successivamente trasmesso (rifratto) attraverso la lastra di vetro superiore, che è indicata come fascio 2 mostrato nella Figura 10. Per il fascio 2, la riflessione all'interfaccia aria-campione acquisisce uno spostamento di fase aggiuntivo $\phi_s$, mentre alle altre interfacce non vi è alcuno spostamento di fase. L'intensità risultante della luce riflessa $I(\theta)$ per l'angolo d'incidenza $\theta$ è la sovrapposizione dei fasci 1 e 2 data da:
 
 $$
 I(\theta) = I_1 + I_2 + 2\sqrt{I_1 I_2}\,\cos(2kL\cos\theta + \phi_s) , \tag{1}
 $$
 
-se $I_1$ e $I_2$ sono rispettivamente le intensità dei fasci 1 e 2, $k = \dfrac{2\pi}{\lambda}$ è il numero d'onda e $\lambda$ è la lunghezza d'onda della luce incidentale. L'equazione (1) presenta picchi e minimi di intensità come funzione dell'angolo di incidenza $\theta$ per lunghezza d'onda fissa $\lambda$ e spaziamento tra gli spazi d'aria $L$. In questo esperimento, fissa la direzione di polarizzazione della luce incidente e trascura gli effetti di polarizzazione quando il fascio è riflesso/rifrattato alle interfacce. Inoltre, la piastra di campione inferiore dell'etalon FP è un'immagine di vetro rivestita di titanio (Ti).
+dove $I_1$ e $I_2$ sono le intensità dei fasci 1 e 2, rispettivamente, $k = \dfrac{2\pi}{\lambda}$ è il numero d'onda e $\lambda$ è la lunghezza d'onda della luce incidente. L'equazione (1) presenta picchi e avvallamenti di intensità in funzione dell'angolo d'incidenza $\theta$, per lunghezza d'onda fissa $\lambda$ e distanza tra le fessure d'aria $L$. In questo esperimento, fissiamo la direzione di polarizzazione della luce incidente e trascuriamo gli effetti di polarizzazione quando il fascio viene riflesso/rifratto alle interfacce. Inoltre, utilizziamo una lastra di vetro rivestita di titanio (Ti) come lastra campione inferiore dell'etalone FP.
 
-#### Procedure preparatorie / adeguamenti
+#### Procedure/regolazioni preparatorie
 
-1. Se avete scelto di fare prima l'esperimento E1, ricordatevi di rimuovere la scheda di osservazione e anche il foro del pin per E1 prima di assemblare l'apparecchio per questo esperimento E2.
-2. **Caution: non guardare direttamente alla luce laser del diodo laser!!**
-3. Installare il diodo laser nel buco circolare del tenitore laser come mostrato alla figura 11. Attaccare la dioda laser con lo strumento a vite gialle. Assicurarsi che il corpo della testa laser sia orizzontale con l' etichetta gialla allegata (vedi figura 2 diodo laser con l' etichetta gialla) rivolto verso l' alto (per impostare la polarizzazione della luce laser nella direzione verticale). *[Nota: non stringere troppo la vite (piantata in giallo) del tenitore laser; altrimenti danneggerà il diodo laser!]*
-4. Collegare il pacchetto batterie al diodo laser come mostrato nella figura 11 e accendere il diodo laser.
-5. È opportuno che il diodo laser formino un punto di fascio di circa 1 mm di diametro a una distanza di 20 cm. Per verificare la dimensione del fascio, posizionare un pezzo di carta a circa 20 cm dal diodo laser e osservare la dimensione del punto del fascio laser emesso dal diodo laser. Riguardare l'apertura della dioda laser utilizzando un driver a vite a testa piatta per ottenere una dimensione di punto di circa 1 mm di diametro se necessario.
-6. Collegare con il multimetro i terminali di uscita del fotodettor montato sul dettatore con cura utilizzando i fili elettrici come mostrato alla figura 12. Il fotodettore è un fotodiodo collegato in parallelo con una resistenza in modo tale che la corrente prodotta dal fotodiodo quando illuminato con luce possa essere registrata misurando la tensione attraverso la resistenza.
-7. Raggiustare la posizione della diodo laser in modo che il fascio laser spara orizzontalmente sopra il segno $0°$ della scala angolare, attraversando il centro del disco rotativo e colpisce direttamente il rilevatore posizionato al segno $180°$ della scala angolare (come mostrato alla figura 13). È possibile accendere il multimetro per monitorare l'intensità (in termini di tensione) del fascio laser per ottenere una condizione ottimale. *[Nota: Ricordati di spegnere la dioda laser quando hai finito con questo passo!]*
-8. Monta il tenitore del campione sul disco rotativo sulla piattaforma ottica utilizzando gli viti a colori bianchi come mostrato alla figura 14.
-9. In seguito montare l'etalon rivestito di Ti con il numero del campione (qui #50) verticalmente al tenitore del campione utilizzando le due clip di carta, in modo che la piastra di vetro inferiore del campione sia in contatto con la superficie della parete del tenitore come mostrato alla figura 15.
-10. Accendi il diodo laser e regola la posizione verticale dell'etalon in modo che il fascio laser si spara nella zona centrale della striscia Ti superiore o inferiore dell'etalon e si rifletta sul fotodettor come mostrato alla figura 15. In seguito, la posizione del fotodettor è regolata per il segnale massimo (in termini di tensione misurata dal multimetro). Inoltre, è necessario regolare la posizione del tenitore del campione utilizzando due viti a colori bianchi in modo tale che la striscia Ti ruota con lo stesso asse del disco rotativo, ovvero. sono coassiali.
-11. Ora ruotare il tenitore del campione insieme all'etalon rivestito di Ti in modo che il fascio laser faccia un angolo di incidenza $\theta$ rispetto alla normalità della superficie del campione indicata dalla scala angolare. Poi spostare il fotodetettore ad un angolo di circa $2\theta$ e regolare la posizione angolare del fotodetettore per ottenere un segnale massimo dal multimetro. Dopo aver completato tutti i passaggi/procedure di cui sopra, la configurazione è ora pronta per l'esperimento.
+1. Se hai scelto di eseguire per primo l'esperimento E1, ricorda di rimuovere la tavola di osservazione e anche il foro per il perno relativo a E1 prima di assemblare l'apparecchiatura per questo esperimento E2.
+2. **ATTENZIONE: NON GUARDARE DIRETTAMENTE LA LUCE LASER DEL DIODE LASER!!**
+3. Inserire il diodo laser nel foro circolare del supporto del laser, come mostrato nella Figura 11. Fissare il diodo laser utilizzando la vite con testa gialla. Assicurarsi che il corpo della testa laser sia orizzontale con l'etichetta gialla applicata (vedere la Figura 2, il diodo laser con l'etichetta gialla) rivolta verso l'alto (per impostare la polarizzazione della luce laser nella direzione verticale). *[Nota: non serrare eccessivamente la vite (con testa gialla) del supporto del laser; altrimenti si danneggerà il diodo laser!]*
+4. Collegare il pacco batterie al diodo laser come mostrato nella Figura 11 e accendere il diodo laser.
+5. È auspicabile che il diodo laser formi una macchia del fascio di circa 1 mm di diametro a una distanza di 20 cm. Per verificare le dimensioni del fascio, posizionare un foglio di carta a circa 20 cm dal diodo laser e osservare le dimensioni della macchia del fascio laser emesso dal diodo laser. Se necessario, regolare l'apertura del diodo laser utilizzando un cacciavite a testa piatta per ottenere una macchia di circa 1 mm di diametro.
+6. Collegare CON CURA i morsetti di uscita del fotodetettore pre-montato sul supporto del fotodetettore al multimetro, utilizzando i fili elettrici come mostrato nella Figura 12. Il fotodetettore è una fotodiodo collegata in parallelo a una resistenza, in modo che la corrente prodotta dalla fotodiodo quando viene illuminata possa essere registrata misurando la tensione ai capi della resistenza.
+7. Regola la posizione del diodo laser in modo che il fascio laser sia emesso orizzontalmente sopra il segno $0°$ della scala angolare, attraversi il centro del disco rotante e colpisca direttamente il rilevatore posizionato sul segno $180°$ della scala angolare (come mostrato nella Figura 13). Puoi accendere il multimetro per monitorare l'intensità (espressa in tensione) del fascio laser al fine di ottenere una condizione ottimale. *[Nota: Ricorda di spegnere il diodo laser al termine di questa fase!]*
+8. Montare il portacampione sul disco rotante della piattaforma ottica utilizzando le viti con testa di colore bianco come mostrato nella Figura 14.
+9. Successivamente, montare l'etalon rivestito in Ti, con il numero del campione (qui #250) rivolto verso l'alto, sul portacampioni utilizzando i due fermagli per carta forniti, in modo che la piastra di vetro inferiore del campione sia a contatto con la superficie della parete del portacampioni, come mostrato nella Figura 15.
+10. Accendi il diodo laser e regola la posizione verticale dell'etalon in modo che il fascio laser colpisca la zona centrale della striscia di Ti superiore o inferiore dell'etalon e venga riflesso sul fotodetettore come mostrato nella Figura 15. Successivamente, regola la posizione del fotodetettore per ottenere il segnale massimo (in termini di tensione misurata dal multimetro). Inoltre, devi regolare la posizione del portacampione utilizzando le due viti con tappo bianco in modo che la striscia di Ti ruoti attorno allo stesso asse del disco rotante, cioè in modo che siano coassiali.
+11. Ora ruotare il portacampione insieme all'etalon rivestito di Ti montato, in modo che il fascio laser formi un angolo d'incidenza $\theta$ rispetto alla normale alla superficie del campione, come indicato sulla scala angolare. Quindi spostare il fotodetettore a un angolo di circa $2\theta$ e regolare la posizione angolare del fotodetettore per ottenere un segnale massimo dal multimetro. Dopo aver completato tutte le fasi/procedure sopra indicate, la configurazione è ora pronta per l'esperimento.
 
-*Nota: Tutti i valori numerici e le risposte devono avere tre cifre significative.*
+*Nota: tutti i valori numerici e le risposte devono avere tre cifre significative.*
 
-L'esperimento
+#### L'Esperimento
 
-**Tasco 1** *(1,0 marchi)*  Misurare l'intensità di riflessione dell'etalon rivestito di Ti in termini di tensione in funzione dell'angolo di incidenza a passi angolari sufficientemente fini, a partire da $\sim 4°$ in modo che vengano registrati il maggior numero possibile di picchi di intensità. Immettere i dati nella tabella E2_1.
+**Compito 1** *(1,0 punti)* — Misura l'intensità di riflessione dell'etalon rivestito in Ti in termini di tensione in funzione dell'angolo d'incidenza, con passi angolari sufficientemente piccoli, partendo da $\sim 4°$ in modo da registrare il maggior numero possibile di picchi d'intensità. Inserisci i tuoi dati nella Tabella E2_1.
 
-**Tasco 2** *(1,0 segni)*  Per ridurre gli errori derivanti dall'allineamento errato del fascio laser rispetto al portatore del campione e anche rispetto alla scala angolare della piattaforma ottica, effettuare misure simili per gli angoli incidenti dall'altra parte del segno $0°$ della scala angolare girando prima il campione verso il lato opposto del segno $0°$ della scala angolare e spostando il fotodettor di conseguenza per misurare l'intensità del fascio laser riflesso. Immettere i dati nella tabella E2_2.
+**Compito 2** *(1,0 punti)* — Al fine di ridurre gli errori derivanti dal disallineamento del fascio laser rispetto al portacampioni e anche rispetto alla scala angolare della piattaforma ottica, effettuare misurazioni analoghe per gli angoli d'incidenza sull'altro lato del segno $0°$ della scala angolare, ruotando per prima cosa il campione in modo che sia rivolto verso il lato opposto del segno $0°$ della scala angolare e spostando poi di conseguenza il fotodetettore per misurare l'intensità del fascio laser riflesso. Inserire i propri dati nella Tabella E2_2.
 
-**Tasco 3** *(0,9 marchi)*  Tracciare l'intensità della riflessione in funzione dell'angolo di incidenza su una carta grafica utilizzando i dati registrati nella tabella E2_1 e etichettare il grafico come "Grafica E2_1". Tracciare un grafico simile per i dati della tabella E2_2 su carta grafica diversa e etichettare il grafico come "Grafico E2_2". Indicare la variazione dell'intensità di riflessione disegnando una curva liscia che corrisponde ai punti di dati del grafico E2_1 e del grafico E2_2.
+**Compito 3** *(0,9 punti)* — Rappresenta l'intensità di riflessione in funzione dell'angolo d'incidenza su un foglio di carta millimetrata utilizzando i dati registrati nella Tabella E2_1 e intitola il grafico 'Grafico E2_1'. Traccia un grafico analogo per i dati della Tabella E2_2 su un foglio di carta millimetrata diverso e intitola il grafico 'Grafico E2_2'. Mostra la variazione dell'intensità di riflessione tracciando una curva regolare che passi per i punti dati sia nel Grafico E2_1 sia nel Grafico E2_2.
 
-**Tasco 4** *(0,2 punti)*  Identificare i picchi dell'intensità di riflessione e etichettarli con numeri sequenziali di picchi nei grafici E2_1 e E2_2, a partire dal picco con l'angolo di incidenza più grande.
+**Compito 4** *(0,2 punti)* — Identificare i picchi dell'intensità di riflessione e contrassegnarli con numeri di picco sequenziali nei grafici E2_1 ed E2_2, partendo dal picco con l'angolo d'incidenza più grande.
 
-**Tasco 5** *(0,3 punti)*  Derivare la condizione per i picchi di intensità di riflessione in termini di $L$, $\theta$, $\phi_s$, $\lambda$ utilizzando l'equazione (1). Etichettare questa condizione come equazione (2).
+**Compito 5** *(0,3 punti)* — Deriva la condizione per i picchi di intensità della riflessione in termini di $L$, $\theta$, $\phi_s$, $\lambda$ utilizzando l'Equazione (1). Denomina questa condizione Equazione (2).
 
-**Tasco 6** *(0,4 marchi)*  Scegli una funzione adatta di $X(\theta)$, come nuova variabile indipendente tale che i picchi di intensità di riflessione nei grafici E2_1 e E2_2 siano spaziati uniformemente in un grafico di intensità di riflessione vs $X(\theta)$. Calcolare quindi i valori corrispondenti di $X(\theta)$ e inserirli, come nuova colonna, nelle tabelle E2_1 e E2_2.
+**Compito 6** *(0,4 punti)* — Scegli una funzione adatta di $X(\theta)$, da considerare come nuova variabile indipendente, in modo che i picchi dell'intensità di riflessione nei grafici E2_1 ed E2_2 siano equispaziati in un grafico dell'intensità di riflessione in funzione di $X(\theta)$. Calcola poi i corrispondenti valori di $X(\theta)$ e inseriscili, come nuova colonna, nelle tabelle E2_1 ed E2_2.
 
-**Tasco 7** *(0,6 punti)*  Costruire la tabella E2_3 costituita dal numero di picco e dall'angolo di incidenza corrispondente per i dati delle tabelle E2_1 e E2_2. È possibile etichettarli rispettivamente con le indicazioni LHS (laterale sinistra) e RHS (laterale destro), ovvero: $\theta_{\text{LHS}}$ e $\theta_{\text{RHS}}$. In seguito, per ogni picco di intensità di riflessione corrispondente, calcolare i valori medi di $\theta_{\text{LHS}}$ e $\theta_{\text{RHS}}$, etichettare la media come $|\theta|_{\text{avg}}$ e $X(|\theta|_{\text{avg}})$ e inserire i risultati come nuove colonne nella tabella E2_3. *[Nota: i numeri di picco nelle tabelle E2_1 e E2_2 possono essere diversi. Assicurati di abbinare i picchi corrispondenti ottenuti dai grafici E2_1 e E2_2.]*
+**Compito 7** *(0,6 punti)* — Costruire la Tabella E2_3 contenente il numero del picco e l'angolo di incidenza corrispondente per i dati presenti nelle Tabelle E2_1 ed E2_2. È possibile etichettarli rispettivamente con le notazioni LHS (lato sinistro) e RHS (lato destro), cioè $\theta_{\text{LHS}}$ e $\theta_{\text{RHS}}$. Successivamente, per ciascun picco di intensità di riflessione abbinato, calcolare i valori medi di $\theta_{\text{LHS}}$ e $\theta_{\text{RHS}}$, etichettare i valori medi come $|\theta|_{\text{avg}}$ e $X(|\theta|_{\text{avg}})$ e inserire i risultati come nuove colonne nella Tabella E2_3. *[Nota: I numeri dei picchi nelle Tabelle E2_1 ed E2_2 possono essere diversi. Assicurarsi di abbinare i picchi corrispondenti ottenuti dai Grafici E2_1 ed E2_2.]*
 
-**Tasco 8** *(0,6 punti)*  Disegnare un grafico su una carta grafica separata per mostrare la relazione tra il numero di picco vs. $X(|\theta|_{\text{avg}})$. Etichettare questo grafico come "Grafico E2_3".
+**Compito 8** *(0,6 punti)* — Traccia un grafico su un foglio di carta millimetrata separato per mostrare la relazione tra il numero di picchi e $X(|\theta|_{\text{avg}})$. Etichetta questo grafico come "Grafico E2_3".
 
-**Tasco 9** *(0,4 punti)*  Disegnare una linea retta attraverso tutti i punti dati del grafico E2_3 e quindi determinare la pendenza e l'intersezione $y$ di questa linea. *[Nota: verrà accettato anche un approccio grafico e non è richiesta l'analisi degli errori.]*
+**Compito 9** *(0,4 punti)* — Traccia una linea retta che passi per tutti i punti dati nel Grafico E2_3 e poi determina la pendenza e l'intercetta con l'$y$ di questa linea. *[Nota: sarà accettato anche un approccio grafico e non è richiesta l'analisi degli errori.]*
 
-**Tasco 10** *(1.2 punti) *  Riscrivere l'equazione (2) derivata dalla Tarea 5 per dare un'espressione dell'ordine di interferenza $m$ e della funzione $X(|\theta|_{\text{avg}})$ ottenuta dalla Tarea 6. Etichettare questa equazione come equazione (3a). In base all'equazione (3a), scrivere l'espressione di $m$ in termini di $L$, $\lambda$ e $|\theta|_{\text{avg}}$ come equazione (3b). Quindi, esprimere la fase di riflessione normalizzata $\phi_{s,n} = \phi_s / 2\pi$ in termini di $L$, $\lambda$ e $|\theta|_{\text{avg}}$ come equazione (3c). Scrivere l'intervallo di $\phi_{s,n}$. Determinare quindi i valori di $m$ per i picchi dai risultati ottenuti nell'attività 7 e inserirli come nuova colonna nella tabella E2_3.
+**Compito 10** *(1,2 punti)* — Riscrivi l'Equazione (2) ricavata nel Compito 5 in modo da ottenere un'espressione dell'ordine di interferenza $m$ e della funzione $X(|\theta|_{\text{avg}})$ ottenuta nel Compito 6. Denomina questa equazione Equazione (3a). A partire dall'Equazione (3a), scrivi l'espressione di $m$ in funzione di $L$, $\lambda$ e $|\theta|_{\text{avg}}$ come Equazione (3b). Di conseguenza, esprimi la fase di riflessione normalizzata $\phi_{s,n} = \phi_s / 2\pi$ in funzione di $L$, $\lambda$ e $|\theta|_{\text{avg}}$ come Equazione (3c). Scrivi l'intervallo di $\phi_{s,n}$. Poi determina i valori di $m$ per i picchi a partire dai risultati ottenuti nel Compito 7 e inseriscili come nuova colonna nella Tabella E2_3.
 
-**Tasco 11** *(1,4 punti) *  Trama $m$ vs. $X(|\theta|_{\text{avg}})$ sul grafico E2_3, cioè lo stesso grafico per la grafica di numero picco vs. $X(|\theta|_{\text{avg}})$. Tracciare una linea attraverso tutti i punti dati per questa trama. Determina quindi l'intervallo tra aria e spazio $L$ dell'etalon e anche la fase di riflessione $\phi_s$ del Ti. *[Nota: Ancora una volta, la soluzione grafica è accettabile e non è richiesta l'analisi degli errori.]*
+**Compito 11** *(1,4 punti)* — Rappresenta graficamente $m$ in funzione di $X(|\theta|_{\text{avg}})$ sul grafico E2_3, cioè lo stesso grafico della rappresentazione grafica del numero di picchi in funzione di $X(|\theta|_{\text{avg}})$. Traccia una linea che passi per tutti i punti dati di questa rappresentazione grafica. Da ciò determina la distanza dell'interstizio d'aria $L$ dell'etalone e anche la fase di riflessione $\phi_s$ del Ti. *[Nota: Ancora una volta, è accettabile una soluzione grafica e non è richiesta l'analisi degli errori.]*
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1NgIb_CVUxGNfoD2Q2qizCAKq4rxOcqcz/view)
 **Topic:** [[Wave Optics]], [[Oscillations & Waves]]

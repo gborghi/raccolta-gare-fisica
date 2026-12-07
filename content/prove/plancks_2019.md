@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="PLANCKS 2019 — Odense — Quesito 1" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/thermodynamics,argomento/termodinamica,difficolta/5,multidisciplina/multi,object/gas"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="PLANCKS 2019 — Odense — Quesito 1" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/thermodynamics,argomento/termodinamica,difficolta/5,multidisciplina/multi,object/gas,topic/chemistry"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -76,55 +76,53 @@ Determine the coverage $\Theta$ for multilayer adsorption.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Adsorzione mono e multilivello**
+**Adsorbimento monostrato e multistrato**
 
-L'assorbimento di molecole dalla fase gasosa e su una superficie solida rappresenta una classe importante di problemi nella fisica superficiale. Per modellare il processo, si fanno di solito alcune ipotesi:
+L'adsorbimento di molecole dalla fase gassosa su una superficie solida rappresenta una classe importante di problemi nella fisica delle superfici. Per modellare il processo, di solito si formulano alcune ipotesi:
 
-1. La superficie ha un numero finito di identici siti di adsorzione in cui le molecole possono adsorbirsi.
-2. Le molecole adsorbate non interagiscono.
+1. La superficie presenta un numero finito di siti di adsorbimento identici, nei quali le molecole possono adsorbirsi.
+2. Le molecole adsorbite non interagiscono.
 3. Il legame è reversibile.
 
-Prima consideriamo l'adsorzione per formare un mono strato sulla superficie. Cioè, la formazione di strati multi-layer non è consentita. Qui $N_0$ è il numero di siti superficiali vuoti e $N_1$ è il numero di siti occupati. La pressione parziale dell'adsorbato nella fase a gas è $p$. La costante di velocità per l'adsorzione è $k_a$ e la costante di velocità per la desorzione è $k_d$. La costante di equilibrio è $K = k_a/k_d$.
+Innanzitutto si considera l'adsorbimento per formare un monostrato sulla superficie. Vale a dire che non è consentita la formazione di multilayer. Qui $N_0$ è il numero di siti superficiali vuoti e $N_1$ è il numero di siti occupati. La pressione parziale dell'adsorbato in fase gassosa è $p$. La costante di velocità dell'adsorbimento è $k_a$ e la costante di velocità della desorbzione è $k_d$. La costante di equilibrio è $K = k_a/k_d$.
 
 ![[PLANCKS_2019_p1_f1.png]]
-*Adsorzione monolivello (isoterma di Langmuir).*
+*Adsorbimento monostrato (isoterma di Langmuir).*
 
 ![[PLANCKS_2019_p1_f2.png]]
-*Adsorzione multicolore (isoterma BET). *
+*Adsorbimento multistrato (isoterma di BET).*
 
-Il tasso di adsorzione è: $r_a = k_a p N_0$
-Il tasso di desorzione è: $r_d = k_d N_1$
+La velocità di adsorbimento è: $r_a = k_a p N_0$ La velocità di desorbimento è: $r_d = k_d N_1$
 
-**(a, 2 punti)** Supponiamo che l'adsorzione abbia raggiunto l'equilibrio. Derivare un'espressione per la copertura superficiale monolivello $\Theta$ in termini di $K$ e $p$. Si noti che $\Theta$ è definito come la frazione di siti superficiali occupati dagli adsorbati:
+**(a, 2 punti)** Si supponga che l'adsorbimento abbia raggiunto l'equilibrio. Si ricavi un'espressione per la copertura superficiale a monostrato $\Theta$ in funzione di $K$ e $p$. Si noti che $\Theta$ è definito come la frazione di siti superficiali occupati dagli adsorbati:
 
 $$\Theta = \frac{N_1}{N_{\text{sites}}}$$
 
-dove $N_{\text{ad}}$ è il numero di siti superficiali che contengono adsorbati e $N_{\text{sites}}$ è il numero totale di siti superficiali.
+dove $N_{\text{ad}}$ è il numero di siti superficiali che presentano adsorbati e $N_{\text{sites}}$ è il numero totale di siti superficiali.
 
-**(b, 2 punti)** Che cos'è $\Theta$ nelle situazioni limitanti di pressione alta e bassa $p$? Qual è la pressione caratteristica $p_{1/2}$ quando la metà delle zone superficiali sono occupate?
+**(b, 2 punti)** Che cos'è $\Theta$ nelle situazioni limite di alte e basse pressioni $p$? Qual è la pressione caratteristica $p_{1/2}$ a cui la metà dei siti superficiali è occupata?
 
-Successivamente consideriamo la situazione in cui le molecole adsorbenti possono formare multistrati sulla superficie.[^1] Definiamo $N_i$ come il numero di siti superficiali che presentano esattamente $i$ adsorbati. Si utilizzano le stesse ipotesi (1-3) di cui sopra. Inoltre, supponiamo che: le costanti di velocità ($k'_a$ e $k'_d$) per l'adsorbimento e la desorbimento nel livello superiore della superficie; (1) determinino la costante di equilibrio $K' = k'_a/k'_d$ per questi livelli superiori e descrivano le interazioni adsorbato-adsorbato. Per descrivere le interazioni adsorbato-adsorbato, definiamo quindi due nuove costanti di velocità $k'_a$ e $k'_d$. La costante di equilibrio per le interazioni adsorbato-adsorbato è $K' = k'_a/k'_d$.
+Successivamente, consideriamo la situazione in cui le molecole adsorbenti possono formare multistrati sulla superficie.[^1] Definiamo $N_i$ come il numero di siti superficiali che presentano esattamente $i$ adsorbati. Si utilizzano le stesse ipotesi (1-3) di quelle sopra indicate. Inoltre, supponiamo che: le costanti cinetiche ($k'_a$ e $k'_d$) per l'adsorbimento e il desorbimento nello strato superiore della superficie; (1) determinino la costante di equilibrio $K' = k'_a/k'_d$ per questi strati superiori e descrivano le interazioni tra adsorbati. Definiamo pertanto due nuove costanti cinetiche, $k'_a$ e $k'_d$, per descrivere le interazioni tra adsorbati. La costante di equilibrio per le interazioni tra adsorbati è $K' = k'_a/k'_d$.
 
-[^1]: Il modello per l'adsorzione multicolline è chiamato isoterma BET dopo Stephen Brunauer, Paul Hugh Emmett ed Edward Teller: "Adsorzione di gas in strati multimolecolari", J. Am. - Chimica. - Soc. 1938, 60(2) pp 309-319. DOI = 10,1021/ja01269a023
+[^1]: Il modello per l'adsorbimento multistrato è chiamato isoterma BET, dal nome di Stephen Brunauer, Paul Hugh Emmett ed Edward Teller: "Adsorption of Gases in Multimolecular Layers", J. Am. Chem. Soc. 1938, 60(2) pp 309-319. DOI = 10.1021/ja01269a023
 
-**(c, 2 punti)** Utilizzando un argomento ricorrente si mostra che $N_i$ può essere scritto in termini di $N_0$. Indicare specificamente che per $i > 1$:
+**(c, 2 punti)** Utilizzando un argomento ricorsivo, dimostra che $N_i$ può essere espresso in termini di $N_0$. Dimostra in particolare che per $i > 1$:
 
 $$N_i = c(K'p)^i N_0 = c z^i N_0$$
 
 dove abbiamo definito $z = K'p$.
 
-**(d, 2 punti)** Successivamente ci interessa trovare la copertura superficiale $\Theta$ per l'adsorzione a più strati, dove $\Theta = \frac{N_{\text{ad}}}{N_{\text{sites}}}$, con la definizione a più strati di $N_{\text{ad}}$. Per l'adsorzione a più strati, il numero totale di molecole adsorbite è indicato come:
+**(d, 2 punti)** Successivamente, siamo interessati a determinare la copertura superficiale $\Theta$ per l'adsorbimento multilivello, dove $\Theta = \frac{N_{\text{ad}}}{N_{\text{sites}}}$, con la definizione multilivello di $N_{\text{ad}}$. Per l'adsorbimento multilivello, il numero totale di molecole adsorbite è dato da:
 
 $$N_{\text{ad}} = N_1 + 2N_2 + 3N_3 + \ldots = \sum_{i=1}^{\infty} i N_i$$
 
-Il numero totale di siti superficiali è la somma di siti che hanno tutti i possibili numeri di strati (compresi i siti vuoti):
+Il numero totale di siti superficiali è la somma dei siti che presentano tutti i possibili numeri di strati (inclusi i siti vuoti):
 
 $$N_{\text{sites}} = N_0 + N_1 + N_2 + N_3 + \ldots = \sum_{i=0}^{\infty} N_i$$
 
-Trova le espressioni per $N_{\text{ad}}$ e $N_{\text{sites}}$ per l'adsorzione a più strati.
-Determinare la copertura $\Theta$ per l'adsorzione a più strati.
+Trova le espressioni per $N_{\text{ad}}$ e $N_{\text{sites}}$ nell'adsorbimento a più strati. Determina il grado di copertura $\Theta$ nell'adsorbimento a più strati.
 
-**(e, 2 punti)** Date un'interpretazione fisica delle quantità $K'$ e $z$.
+**(e, 2 punti)** Fornisci un'interpretazione fisica delle grandezze $K'$ e $z$.
 
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1xKKsuEJdOfO3yw8ACv5XdQhhEeZe6OMX/view)
 **Topic:** [[Thermodynamics]], [[Chemistry]]
@@ -134,7 +132,7 @@ Determinare la copertura $\Theta$ per l'adsorzione a più strati.
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="PLANCKS 2019 — Odense — Quesito 2" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/photon,object/mirror"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="PLANCKS 2019 — Odense — Quesito 2" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/photon,object/mirror,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -235,39 +233,39 @@ c) *(1 point)* How does the Hong-Ou-Mandel dip fit together with the statement t
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Quantum Optics**
+**Ottica quantistica**
 
-Il comportamento quantistico della luce può essere osservato in esperimenti di ottica estremamente semplici, con probabilmente il più semplice essere un singolo fascio splitter. Una conseguenza importante della quantizzazione della luce è che singoli quanti di luce - i fotoni - non possono semplicemente essere divisi a metà in un fascio lineare. La meccanica quantistica invece descrive le probabilità di ogni singolo fotone che emerge da una delle uscite del fascio. Questo è e già porta a risultati osservabili che rivelano le statistiche quantistiche dei fotoni e ci permette di comprendere l'interferometro classico di Mach-Zehnder in termini di fotoni singoli.
+Il comportamento quantistico della luce può essere osservato in esperimenti ottici estremamente semplici, tra i quali probabilmente il più semplice è costituito da un unico divisore di fascio. Una conseguenza importante della quantizzazione della luce è che i singoli quanti di luce, cioè i fotoni, non possono semplicemente essere divisi a metà in un divisore di fascio lineare. La meccanica quantistica, invece, descrive le probabilità che ciascun singolo fotone emerga da una delle uscite del divisore di fascio. Ciò è già sufficiente a produrre risultati osservabili che rivelano la statistica quantistica dei fotoni e ci permettono di comprendere l'interferometro di Mach-Zehnder classico in termini di singoli fotoni.
 
-### Esercizio 1: Il classico splitter di fasce
+### Esercizio 1: Il divisore di fascio classico
 
-Un fascio di scissione è semplicemente uno specchio parzialmente riflettente, in cui ciascuna delle due porte di ingresso è suddivisa in una parte trasmessa e una parte riflessa, come mostrato nella figura. Consideramo un splitter di fascio senza perdite con input classici $E_1$ e $E_3$. Le uscite sono quindi date da
+Un divisore di fascio è semplicemente uno specchio parzialmente riflettente, in cui ciascuna delle due porte di ingresso viene suddivisa in una parte trasmessa e una riflessa, come mostrato nella figura. Consideriamo un divisore di fascio privo di perdite con ingressi classici $E_1$ e $E_3$. Le uscite sono quindi date da
 
 $$
 E_2 = RE_1 + TE_3,\qquad E_4 = TE_1 + RE_3,\tag{1}
 $$
 
-se $E_i$ sono le amplitudini (complese) dei campi di luce di ingresso e di uscita, $R$ è il coefficiente di riflessione e $T$ il coefficiente di trasmissione.
+dove $E_i$ sono le ampiezze (complesse) dei campi luminosi di ingresso e di uscita, $R$ è il coefficiente di riflessione e $T$ il coefficiente di trasmissione.
 
 ![[PLANCKS_2019_p2_f1.png]]
 
-La conservazione dell'energia richiede che $|E_1|^2 + |E_3|^2 = |E_2|^2 + |E_4|^2$. Si noti che qui consideriamo le intensità, mentre i coefficienti di riflessione e trasmissione sono definiti rispetto alle amplitudini del campo.
+La conservazione dell'energia richiede che $|E_1|^2 + |E_3|^2 = |E_2|^2 + |E_4|^2$. Si noti che qui si considerano le intensità, mentre i coefficienti di riflessione e di trasmissione sono definiti in relazione alle ampiezze del campo.
 
-a) *(1 punto) * Mostra che il risparmio energetico per un solo campo luminoso di ingresso (cioè $|E_3| = 0$) porta a $|R|^2 + |T|^2 = 1$.
+a) *(1 punto)* Dimostrare che la conservazione dell'energia, nel caso di un unico campo luminoso in ingresso (ossia $|E_3| = 0$), porta a $|R|^2 + |T|^2 = 1$.
 
-b) *(1 punto) * Mostra che il caso di uguali resistenze di campo su entrambi gli input (cioè $E_1 = E_3 = E$) porta alla condizione $RT^* + TR^* = 0$.
+b) *(1 punto)* Dimostrare che il caso in cui le intensità di campo sono uguali su entrambi gli ingressi (ossia $E_1 = E_3 = E$) porta alla condizione $RT^* + TR^* = 0$.
 
-c) *(1 punto) * Mostra che la condizione di cui sopra conduce a un ulteriore spostamento di fase di $\pi/2$ tra i campi dei componenti trasmessi e riflessi.
+c) *(1 punto)* Dimostrare che la condizione sopra indicata comporta uno spostamento di fase aggiuntivo pari a $\pi/2$ tra i campi delle componenti trasmessa e riflessa.
 
-### Esercizio 2: Il fascio QM in notazione di frenatura
+### Esercizio 2: Il divisore di fascio QM in notazione a parentesi di bra-ket
 
-Ora consideriamo il caso in cui l'input nel fascio di scissione sono singoli fotoni. Due fonti di fotoni, A e B, emettono fotoni nelle rispettive modalità di ingresso del fascio di scissione e due rilevatori, C e D, rilevano i fotoni nelle rispettive modalità di uscita. Poiché i fotoni non interagiscono e sono indipendenti l'uno dall'altro, dobbiamo assegnare a ciascun fotone $j$ un singolo vettore di stato $|x\rangle_j$ dove il loro stato $x$ esprime la modalità X in cui si trova. The overall state for $n$ incoming photons in mode A would thus be
+Ora consideriamo il caso in cui gli ingressi dello splitter di fascio siano fotoni singoli. Due sorgenti di fotoni, A e B, emettono fotoni nei rispettivi modi di ingresso dello splitter di fascio, e due rivelatori, C e D, rilevano i fotoni nei rispettivi modi di uscita. Poiché i fotoni non interagiscono tra loro e sono indipendenti l'uno dall'altro, dobbiamo assegnare a ciascun fotone $j$ un vettore di stato individuale $|x\rangle_j$, in cui il loro stato $x$ esprime il modo X in cui esso si trova. Lo stato complessivo per $n$ fotoni in ingresso nel modo A sarebbe dunque
 
 $$
 |\psi^{(n)}\rangle = |a\rangle_1 |a\rangle_2 \cdots |a\rangle_n,\tag{1}
 $$
 
-mentre uno stato con fotone 1 in modalità A e fotone 2 in modalità B sarebbe
+mentre uno stato con il fotone 1 nello stato A e il fotone 2 nello stato B sarebbe
 
 $$
 |\psi^{(2)}\rangle = |a\rangle_1 |b\rangle_2,\tag{2}
@@ -279,7 +277,7 @@ $$
 |\psi^{(2)}\rangle = |b\rangle_1 |a\rangle_2.\tag{3}
 $$
 
-Il scartatore del fascio trasmette o riflette ogni singolo fotone, con i coefficienti di riflessione e trasmissione che determinano ora la probabilità di ogni risultato. Per un splitter a fascio 50/50 senza perdite, la uscita per i fotoni singoli emessi in modalità A e B, descritta rispettivamente da $|a\rangle$ e $|b\rangle$, è
+Il divisore di fascio trasmette o riflette ciascun singolo fotone, e ora i coefficienti di riflessione e di trasmissione determinano la probabilità di ciascun esito. Nel caso di un divisore di fascio 50/50 privo di perdite, l'uscita per i singoli fotoni emessi nei modi A e B, descritti rispettivamente da $|a\rangle$ e $|b\rangle$, è
 
 $$
 |a\rangle \xrightarrow{BS} \frac{1}{\sqrt{2}} (|c\rangle + i|d\rangle),\tag{4}
@@ -289,37 +287,37 @@ $$
 |b\rangle \xrightarrow{BS} \frac{1}{\sqrt{2}} (i|c\rangle + |d\rangle).\tag{5}
 $$
 
-I fattori di $i = \sqrt{-1}$ provengono dal cambiamento di fase indotto sui fotoni riflessi che avete dimostrato nell'ultimo esercizio.
+I fattori di $i = \sqrt{-1}$ derivano dallo spostamento di fase indotto sui fotoni riflessi, che hai dimostrato nell'ultimo esercizio.
 
 ![[PLANCKS_2019_p2_f2.png]]
 
-a) *(2 punti) * Per gli stati di input seguenti calcolare lo stato di uscita e le probabilità di eventi specifici di rilevamento:
-- a) Un singolo fotone in modalità A: $|\psi^{(1)}\rangle = |a\rangle$. Qual è la probabilità di rilevare il fotone sul contatore C? E sul bancone D?
-- (b) Due fotoni in modalità A: $|\psi^{(2)}\rangle = |a\rangle_1 |a\rangle_2$. Qual è la probabilità di rilevare entrambi i fotoni sul contatore C? Sul bancone D? Qual è la probabilità di rilevare un fotone su ogni contatore?
+a) *(2 punti)* Per i seguenti stati di ingresso, calcolare lo stato di uscita e le probabilità di eventi di rilevamento specifici:
+- (a) Un singolo fotone nello stato modale A: $|\psi^{(1)}\rangle = |a\rangle$. Qual è la probabilità di rilevare il fotone sul contatore C? E sul contatore D?
+- (b) Due fotoni nello stato A: $|\psi^{(2)}\rangle = |a\rangle_1 |a\rangle_2$. Qual è la probabilità di rilevare entrambi i fotoni sul contatore C? Sul contatore D? Qual è la probabilità di rilevare un fotone su ciascun contatore?
 
-b) *(2 punti) * Considerare i seguenti stati di ingresso con un fotone in ogni modalità di ingresso:
-- a) due fotoni distinguibili $|\psi^{(2)}\rangle = |a\rangle_1 |b\rangle_2$;
-- b) due fotoni bosonici indistinguibili $|\psi^{(2)}\rangle = \frac{1}{\sqrt{2}}(|a\rangle_1 |b\rangle_2 + |b\rangle_1 |a\rangle_2)$;
-- c) una sovrapposizione di due fotoni "fermionici" $|\psi^{(2)}\rangle = \frac{1}{\sqrt{2}}(|a\rangle_1 |b\rangle_2 - |b\rangle_1 |a\rangle_2)$.
+b) *(2 punti)* Si considerino i seguenti stati in ingresso, con un fotone in ciascuna modalità di ingresso:
+- (a) due fotoni distinguibili $|\psi^{(2)}\rangle = |a\rangle_1 |b\rangle_2$;
+- (b) due fotoni bosonici indistinguibili $|\psi^{(2)}\rangle = \frac{1}{\sqrt{2}}(|a\rangle_1 |b\rangle_2 + |b\rangle_1 |a\rangle_2)$;
+- (c) una sovrapposizione di due fotoni 'fermionici' $|\psi^{(2)}\rangle = \frac{1}{\sqrt{2}}(|a\rangle_1 |b\rangle_2 - |b\rangle_1 |a\rangle_2)$.
 
-Calcolare lo stato di uscita per ogni stato di input e determinare le probabilità di rilevare entrambi i fotoni sul rilevatore C, sia sul rilevatore D, che un fotone su ciascun rilevatore.
+Calcola lo stato di uscita per ciascuno stato di ingresso e determina le probabilità di rilevare entrambi i fotoni sul rivelatore C, entrambi sul rivelatore D e un fotone su ciascun rivelatore.
 
-Esercizio 3: esperimento Hong-Ou-Mandel
+### Esercizio 3: esperimento di Hong-Ou-Mandel
 
-L'esperimento che avete discusso nell'esercizio precedente è stato eseguito per la prima volta da Hong, Ou e Mandel nel 1987. Come mostrato nella figura, lasciano due fotoni, uno in ogni modalità di ingresso, sul fascio.
+L'esperimento di cui avete discusso nell'esercizio precedente fu eseguito per la prima volta da Hong, Ou e Mandel nel 1987. Come mostrato nella figura, essi fecero incidere sul divisore di fascio due fotoni, uno in ciascuna modalità di ingresso.
 
 ![[PLANCKS_2019_p2_f3.png]]
-*Figure 1: Left: Schematic of the Hong-Ou-Mandel experiment. Destra: Piatto della prima osservazione del dip di Hong-Ou-Mandel (C. K. Hong, Z. Y. Ou, e L. Mandel, fisico. Il reverendo. Lett. 59, 2044, 1987).*
+*Figura 1: A sinistra: schema dell'esperimento di Hong-Ou-Mandel. A destra: grafico della prima osservazione del minimo di Hong-Ou-Mandel (C. K. Hong, Z. Y. Ou e L. Mandel, Phys. Rev. Lett. 59, 2044, 1987).*
 
-L'esperimento aveva un parametro aggiuntivo, vale a dire la distanza tra la fonte A e il fascio. Ciò permise di cambiare il tempo relativo di arrivo dei due fotoni sul fascio. Nel grafico originale dei dati, mostrato nella figura, questo corrisponde a quello che è mostrato sull'asse x. Una posizione del fascio di scissione di poco più di 300 $\mu m$ significava che i fotoni arrivarono esattamente nello stesso momento, mentre un cambiamento di questa posizione avrebbe spostato l'orario di arrivo. Un parente prima o dopo di quello della fonte B. Con questa configurazione, potrebbero misurare la probabilità di rilevare una coincidenza tra i fotoni in funzione della lunghezza del ritardo (equivalente al tempo di ritardo). La coincidenza significa che un fotone è rilevato su ogni rilevatore contemporaneamente.
+L'esperimento aveva un parametro aggiuntivo, ossia la distanza tra la sorgente A e il divisore di fascio. Ciò permetteva di modificare il tempo di arrivo relativo dei due fotoni sul divisore di fascio. Nel grafico originale dei loro dati, mostrato nella figura, ciò corrisponde a quanto rappresentato sull'asse x. Una posizione del divisore di fascio di poco superiore a 300 $\mu m$ significava che i fotoni arrivavano esattamente nello stesso istante, mentre una variazione di questa posizione avrebbe spostato il tempo di arrivo, rendendolo relativamente precedente o successivo a quello proveniente dalla sorgente B. Con questa configurazione, potevano misurare la probabilità di rilevare una coincidenza tra i fotoni in funzione della lunghezza del ritardo (equivalente al tempo di ritardo). Per coincidenza si intende che su ciascun rivelatore viene rilevato un fotone contemporaneamente.
 
-Come si può vedere nella figura il numero di questo esperimento di coincidenza fotonica mostra un forte calo quando i fotoni arrivano entro una certa finestra temporale. Questo è ora conosciuto come Hong-Ou-Mandel dip.
+Come si può vedere nella figura, il numero di questo esperimento di coincidenza dei fotoni presenta un forte abbassamento quando i fotoni arrivano entro una certa finestra temporale. Oggi questo fenomeno è noto come abbassamento di Hong-Ou-Mandel.
 
-a) *(1 punto) * Considerate il risultato sperimentale riportato nella figura. Cosa ci dice la diminuzione osservata delle coincidenze sulle statistiche quantistiche dei fotoni quando si confrontano con i risultati degli esercizi 1 b) e 2 b)?
+a) *(1 punto)* Si consideri il risultato sperimentale mostrato nella figura. Cosa indica il calo osservato nelle coincidenze riguardo alla statistica quantistica dei fotoni, quando lo si confronta con i risultati ottenuti negli esercizi 1 b) e 2 b)?
 
-b) *(1 punto) * L'esperimento Hong-Ou-Mandel è oggi utilizzato come importante strumento nell'ottica quantistica, ad esempio per determinare la qualità degli emettitori monofotonici. In tali esperimenti, viene utilizzata solo una singola fonte, con il primo fotone inviato all'input A che viene ritardato, ad esempio. in una lunga fibra ottica, in modo che coincida con il secondo fotone (dalla stessa fonte) inviato all'input B. Ancora una volta, questo ritardo relativo è variabile come nell'esperimento originale, e un calo è misurato in funzione del tempo di ritardo. Cosa pensi che decida la larghezza (in tempo - o distanza come nel diagramma sopra) di questo dip?
+b) *(1 punto)* Oggigiorno l'esperimento Hong-Ou-Mandel è utilizzato come strumento importante in ottica quantistica, ad esempio per determinare la qualità degli emettitori di singoli fotoni. In tali esperimenti si utilizza una sola sorgente: il primo fotone inviato all'ingresso A viene ritardato, ad esempio in una lunga fibra ottica, in modo che coincida con il secondo fotone (della stessa sorgente) inviato all'ingresso B. Ancora una volta, questo ritardo relativo viene variato come nell'esperimento originale, e si misura un minimo in funzione del tempo di ritardo. Secondo te, cosa determina l'ampiezza (in tempo, oppure in distanza come nel grafico sopra) di questo minimo?
 
-c) *(1 punto) * Come si adatta la dip di Hong-Ou-Mandel alla dichiarazione che i fotoni sono particelle non interagiscono?
+c) *(1 punto)* In che modo la dip Hong-Ou-Mandel si concilia con l'affermazione secondo cui i fotoni sono particelle non interagenti?
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1xKKsuEJdOfO3yw8ACv5XdQhhEeZe6OMX/view)
 **Topic:** [[Modern-Quantum Physics]], [[Wave Optics]]
@@ -329,7 +327,7 @@ c) *(1 punto) * Come si adatta la dip di Hong-Ou-Mandel alla dichiarazione che i
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="PLANCKS 2019 — Odense — Quesito 3" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/electron,object/nucleus"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="PLANCKS 2019 — Odense — Quesito 3" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/electron,object/nucleus,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -392,7 +390,7 @@ quando le possibili interazioni di dipolo-dipolo e di scambio nel sistema di spi
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="PLANCKS 2019 — Odense — Quesito 4" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/special-relativity,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/planet,object/star"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="PLANCKS 2019 — Odense — Quesito 4" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/special-relativity,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/planet,object/star,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -451,7 +449,7 @@ in cui $\alpha = 1$ corrisponde al risultato classico.
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="PLANCKS 2019 — Odense — Quesito 5" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/thermodynamics,argomento/termodinamica,difficolta/5,multidisciplina/multi"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="PLANCKS 2019 — Odense — Quesito 5" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/thermodynamics,argomento/termodinamica,difficolta/5,multidisciplina/multi,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -520,59 +518,59 @@ This is now known as the Joule effect.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Polimi e gomma**
+**Polimeri e gomma**
 
-Nel seguente esercizio, introdurremo la fisica statistica delle molecole di polimeri e la useremo per fare previsioni per la relazione forza-estensione per una fascia di gomma. Una molecola polimerica è una catena lineare di monomeri. La gomma è un materiale in cui un gran numero di polimeri sono collegati chimicamente in una molecola grande.
+Nell'esercizio seguente introdurremo la fisica statistica delle molecole polimeriche e la utilizzeremo per formulare previsioni sulla relazione tra forza ed allungamento per un elastico. Una molecola polimerica è una catena lineare di monomeri. La gomma è un materiale in cui un gran numero di polimeri è reticolato chimicamente per formare una singola molecola di grandi dimensioni.
 
-### Esercizio 1: tirare fuori una singola molecola di polimero
+### Esercizio 1: Tirare una singola molecola polimerica
 
-Possiamo modellare una molecola di polimero come una camminata casuale composta da passi $N$ di lunghezza $b$ ciascuno. Diciamo che una estremità del polimero inizia all'origine del nostro sistema di coordinate, quindi la probabilità di trovare l'altra estremità del polimero a $\mathbf{R} = (x, y, z)$ viene data dalla distribuzione di Gaussian
+Possiamo modellare una molecola polimerica come una camminata aleatoria composta da $N$ passi, ciascuno di lunghezza $b$. Supponiamo che un'estremità del polimero parta dall'origine del nostro sistema di coordinate; allora la probabilità di trovare l'altra estremità del polimero in $\mathbf{R} = (x, y, z)$ è data dalla distribuzione gaussiana.
 
 $$P(x, y, z; N) = \left(\frac{3}{2\pi N b^2}\right)^{\frac{3}{2}} \exp\left(-\frac{3(x^2 + y^2 + z^2)}{2 N b^2}\right)$$
 
-1. *(1 punto) * Espressioni derivate per l'estensione media quadrata 1D e 3D, ovvero i momenti $\langle x^2 \rangle$ e $\langle R^2 \rangle = \langle x^2 + y^2 + z^2 \rangle$.
+1. *(1 punto)* Deriva le espressioni per l'estensione quadratica media in 1D e in 3D, cioè i momenti $\langle x^2 \rangle$ e $\langle R^2 \rangle = \langle x^2 + y^2 + z^2 \rangle$.
 
-2. *(1 punto) * Calcolare la dimensione spaziale media (distanza radice-media quadrata radice-fine) e confrontarla con la lunghezza del contorno del polimero $L = bN$. Quest'ultimo è la lunghezza massima che possiamo tirare il polimero. Per il poliisoprene (gomma sintetica) i numeri tipici sono $N = 20000$ e $b = 8\,\text{Å}$.
+2. *(1 punto)* Calcola la dimensione spaziale media (la radice quadrata della media dei quadrati della distanza dalla radice all'estremità) e confrontala con la lunghezza del contorno del polimero $L = bN$. Quest'ultima è la lunghezza massima a cui possiamo allungare il polimero. Per il poliisoprene (gomma sintetica), i valori tipici sono $N = 20000$ e $b = 8\,\text{Å}$.
 
-Immaginate di eseguire un esperimento AFM, dove abbiamo fissato una estremità del nostro polimero su un substrato e l'altra estremità del polimero sul cantilever AFM, in modo da controllare il vettore end-to-end $\mathbf{R}$. Allo stesso tempo, possiamo misurare la forza $F(\mathbf{R})$ che il polimero genera sul cantilever. In un senso fisico statisticamente il parametro è definito da $\mathbf{R}$, mentre la probabilità contenuta all'interno è quindi $P(x, y, z)$. Perché la probabilità (fino a una normalizzazione) è il numero di stati, che ha esattamente la distanza di fine a fine specificata.
+Immagina di condurre un esperimento di AFM, in cui fissiamo un'estremità del nostro polimero su un substrato e l'altra estremità del polimero sula leva dell'AFM, in modo da controllare il vettore estremità-estremità $\mathbf{R}$. Simultaneamente, possiamo misurare la forza $F(\mathbf{R})$ che il polimero genera sulla leva. In senso fisico-statistico, il parametro è definito da $\mathbf{R}$, mentre la probabilità contenuta all'interno è poi $P(x, y, z)$. Poiché la probabilità (a meno di una normalizzazione) è il numero di stati che hanno esattamente la distanza estremità-estremità specificata.
 
-3. *(1 punto) * Derivare un'espressione per l'energia libera (Helmholtz) $A(\mathbf{R})$. Negliziona l'energia interna $U$, nonché tutti i termini indipendenti da $\mathbf{R}$. Infine, mostrare la forza del polimero è entropico e viene data da
+3. *(1 punto)* Deriva un'espressione per l'energia libera (di Helmholtz) $A(\mathbf{R})$. Trascura l'energia interna $U$, nonché tutti i termini indipendenti da $\mathbf{R}$. Infine, mostra che la forza del polimero è entropica e che è data da
 
 $$F(\mathbf{R}) = \frac{3kT}{Nb^2}\mathbf{R}.$$
 
 ### Esercizio 2: Densità di energia libera di deformazione
 
-Supponiamo che il processo di collegamento si svolga nello stato non deformato. Per modellarlo, supponiamo che tutti i fili della rete siano formati con distanze da estremità $\mathbf{R} = (x, y, z)$ campionati dalla distribuzione gaussiana $P(x, y, z; N_x)$, dove la semplicità che supponiamo tutti i fili della rete sono il numero di passi $N_x$.
+Si assume che il processo di reticolazione avvenga nello stato non deformato. Per modellarlo, si assume che tutti i filamenti della rete siano formati con distanze testa-coda $\mathbf{R} = (x, y, z)$ campionate dalla distribuzione gaussiana $P(x, y, z; N_x)$; per semplicità, si assume che tutti i filamenti della rete abbiano il numero di passi $N_x$.
 
-Quando di seguito deformiamo il materiale, presumiamo che ogni stringa subisca una deformazione afina omogenea tale che il vettore end-to-end $(x, y, z)$ sia trasformato in $(\lambda_x x, \lambda_y y, \lambda_z z)$. Ma i monomeri interni del polimero rimangono liberi di muoversi. Inoltre, poiché la gomma è incompressibile, tutte le deformazioni conservano il volume. Supponendo che tirare arbitrariamente nella direzione x, allora i rapporti di equazione sono semplicemente dati da $\lambda_x = \lambda$, e $\lambda_y = \lambda_z = \lambda^{-\frac{1}{2}}$.
+Quando successivamente deformiamo il materiale, supponiamo che ciascun filamento subisca una deformazione affine omogenea tale che il vettore estremo-estremo $(x, y, z)$ venga trasformato in $(\lambda_x x, \lambda_y y, \lambda_z z)$. Tuttavia, i monomeri interni nel polimero restano liberi di muoversi. Inoltre, poiché la gomma è incompressibile, tutte le deformazioni conservano il volume. Supponendo di tirare arbitrariamente nella direzione x, allora i rapporti delle equazioni sono semplicemente dati da $\lambda_x = \lambda$ e $\lambda_y = \lambda_z = \lambda^{-\frac{1}{2}}$.
 
-1. *(1 punto) * Utilizzare la distanza intermedia quadrata di un filo deformato $\langle \lambda_x^2 x^2 + \lambda_y^2 y^2 + \lambda_z^2 z^2 \rangle$ utilizzando i risultati dell'esercizio precedente. (Signore: le medie nello stato deformato sono semplicemente le stesse dello stato non deformato.) Usa il valore per il modulo di taglio $\mu = \rho_x kT$, dove $\rho_x$ è il numero di fili per unità di volume, che è il raggio Schwarzschild nel caso dei buchi neri non rotanti. Esprimere la risposta in termini di densità $\rho_s$ e modulo di taglio. Per il poliisoprene (gomma sintetica) i valori tipici: $M_0 = 113\,\text{g/mol}$ e ogni filamento è costituito da passi $N_x = 44$. Supponiamo che il materiale sia a temperatura ambiente.
+1. *(1 punto)* Utilizzare la distanza estremo-estremo quadratica media di un filamento deformato $\langle \lambda_x^2 x^2 + \lambda_y^2 y^2 + \lambda_z^2 z^2 \rangle$ servendosi dei risultati dell'esercizio precedente. (Suggerimento: le medie nello stato deformato sono semplicemente uguali a quelle nello stato non deformato.) Utilizzare il valore del modulo di taglio $\mu = \rho_x kT$, dove $\rho_x$ è il numero di filamenti per unità di volume, che nel caso dei buchi neri non rotanti corrisponde al raggio di Schwarzschild. Esprimere la risposta in termini della densità $\rho_s$ e del modulo di taglio. Per il poli-isoprene (gomma sintetica), i valori tipici sono $M_0 = 113\,\text{g/mol}$, e ciascun filamento è costituito da $N_x = 44$ passi. Si assume che il materiale sia a temperatura ambiente.
 
-### Esercizio 3: Estensione forzata per una banda gommata
+### Esercizio 3: Forza-allungamento per un elastico
 
-La forza $F(\lambda)$ che abbiamo richiesto per tirare la fascia di gomma per mantenere una lunghezza $L_n(\lambda)$ o equivalente estensione $\lambda$ è
+La forza $F(\lambda)$ che abbiamo richiesto per tirare l'elastico al fine di mantenere una lunghezza $L_n(\lambda)$ o, equivalentemente, una deformazione $\lambda$ è
 
 $$F(\lambda) = \frac{d(V f(\lambda))}{d L_n(\lambda)}$$
 
-dove $V$ indica il volume della fascia gommata e la densità di energia libera è $f(\lambda) = L_x \mathbf{R}$, l'energia per unità di volume. Poi la relazione $L_n(\lambda)$ per una lunghezza $L_{x1}$ è la lunghezza non deformata e $L_n(\lambda)$ è la lunghezza deformata.
+Dove $V$ denota il volume dell'elastico, e la densità di energia libera è $f(\lambda) = L_x \mathbf{R}$, l'energia per unità di volume. Allora la relazione $L_n(\lambda)$ per una lunghezza $L_{x1}$ è la lunghezza non deformata e $L_n(\lambda)$ è la lunghezza deformata.
 
-1. *(1 punto) * Trovare la relazione forza-estensione considerando un modello isotropo incompressibile. Allo stesso modo, una coppia di questo tipo può essere creata spontaneamente con un costo energetico Eq(7) per ogni difetto.
+1. *(1 punto)* Determina la relazione forza-allungamento considerando un modello isotropo e incomprimibile. Analogamente, una tale coppia può formarsi spontaneamente con un costo energetico Eq(7) per ogni difetto.
 
-2. *(1 punto) * Derivare un'espressione per l'energia libera di tale coppia di difetti e trovare la temperatura sopra la quale le coppie di difetti si dissociano spontaneamente.
+2. *(1 punto)* Deriva un'espressione per l'energia libera di una tale coppia di difetti e determina la temperatura al di sopra della quale le coppie di difetti si separano spontaneamente.
 
-3. *(1 punto) * Molti esperimenti mostrano la disgregazione della forza $+1$ e $-1$. La forza topologica totale del sistema è quindi zero e i due difetti possono dissociarsi. Allo stesso modo, una coppia di questo tipo può essere creata spontaneamente con un costo energetico Eq(7) per ogni difetto. (NB. Supponiamo di essere lontani dal limite di grande regime di deformazione.)
+3. *(1 punto)* Molti esperimenti mostrano il distacco della forza $+1$ e di quella $-1$. La forza topologica totale del sistema è quindi nulla e i due difetti possono separarsi. Analogamente, una tale coppia può essere creata spontaneamente con un costo energetico Eq(7) per ciascun difetto. (NB: si assuma di trovarsi lontano dal limite del regime delle grandi deformazioni.)
 
-Le considerazioni di cui sopra per un singolo punto di difetto possono essere facilmente generalizzate a un sistema multi-defetti, dove le soluzioni di difetto possono essere aggiunte e così possono essere i loro punti di forza. Un esempio è riportato nella figura 4.
+Le considerazioni sopra esposte per un singolo difetto puntiforme possono essere facilmente generalizzate a un sistema a più difetti, in cui le soluzioni relative ai difetti possono essere sommate, così come le loro intensità. Un esempio è mostrato nella Figura 4.
 
-Niente limita i difetti a un posto particolare della rete, quindi sono liberi di muoversi.
+Nulla confina i difetti in un punto specifico della reticolatura, quindi possono muoversi liberamente.
 
-4. *(1 punto) * Calcolare l'entropia traslazionale di un singolo difetto.
+4. *(1 punto)* Calcolare l'entropia traslazionale di un singolo difetto.
 
-Ora, consideriamo un paio di difetti di forza $+1$ e $-1$. La forza topologica totale del sistema è quindi zero e i due difetti possono dissociarsi. Allo stesso modo, una coppia di questo tipo può essere creata spontaneamente con un costo energetico Eq(7) per ogni difetto.
+Ora, si consideri una coppia di difetti di resistenza $+1$ e $-1$. La resistenza topologica totale del sistema è quindi nulla e i due difetti possono separarsi. Analogamente, una tale coppia può essere creata spontaneamente con un costo energetico Eq(7) per ciascun difetto.
 
-5. *(1 punto) * Derivare un'espressione per l'energia libera di tale coppia di difetti e trovare la temperatura sopra la quale le coppie di difetti si dissociano spontaneamente.
+5. *(1 punto)* Deriva un'espressione per l'energia libera di una tale coppia di difetti e determina la temperatura al di sopra della quale le coppie di difetti si separano spontaneamente.
 
-Questo è ora noto come effetto Joule.
+Ora è noto come effetto Joule.
 
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1xKKsuEJdOfO3yw8ACv5XdQhhEeZe6OMX/view)
 **Topic:** [[Thermodynamics]], [[Elasticity & Materials]]
@@ -582,7 +580,7 @@ Questo è ora noto come effetto Joule.
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="PLANCKS 2019 — Odense — Quesito 6" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/thermodynamics,argomento/termodinamica,difficolta/5,multidisciplina/multi"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="PLANCKS 2019 — Odense — Quesito 6" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/thermodynamics,argomento/termodinamica,difficolta/5,multidisciplina/multi,topic/mathematics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -674,82 +672,82 @@ Kosterlitz and Thouless (1973) argued that above this temperature the spontaneou
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Trasmissione di fase topologica nel modello 2D YX**
+Transizione di fase topologica nel modello YX bidimensionale
 
-Nel 2016 il Premio Nobel per la Fisica è stato assegnato a tre fisici britannici John Kosterlitz, David Thouless e Duncan Haldane per il loro lavoro sulle fasi topologiche della materia e le transizioni di fase topologiche, che hanno avuto un grande impatto su molti settori della fisica. In questo esercizio passeremo attraverso alcune semplici considerazioni in un contesto meccanico statistico per illuminare alcune caratteristiche delle transizioni di fase topologiche. I difetti topologici nei sistemi fisici emergono come strutture puntologiche o a corda nello stato "ordinato" a bassa temperatura di sistemi che possiedono una simmetria continua, ad esempio. Ferromagneti, cristalli liquidi nematici, liquidi magnetici e superconduttori. I difetti topologici rilevanti dipendono dalla simmetria e dalla dimensione dello spazio, ma gli esempi più semplici si trovano nei ferromagneti 2D. Il modello simmetrico standard O(2) del ferromagnetismo su una rete 2D regolare (modello XY) assume la forma
+Nel 2016 il Premio Nobel per la Fisica è stato assegnato a tre fisici britannici, John Kosterlitz, David Thouless e Duncan Haldane, per il loro lavoro sulle fasi topologiche della materia e sulle transizioni di fase topologiche, che hanno avuto un impatto rilevante su molti ambiti della fisica. In questo esercizio esamineremo alcune semplici considerazioni in un contesto di meccanica statistica al fine di chiarire alcune caratteristiche delle transizioni di fase topologiche. I difetti topologici nei sistemi fisici emergono come strutture puntiformi o a forma di stringa nello stato "ordinato" a bassa temperatura dei sistemi dotati di simmetria continua, ad esempio ferromagneti, cristalli liquidi nematici, fluidi magnetici e superconduttori. I difetti topologici rilevanti dipendono dalla simmetria e dalla dimensione dello spazio, ma gli esempi più semplici si trovano nei ferromagneti bidimensionali. Il modello standard di ferromagnetismo con simmetria O(2) su una rete regolare bidimensionale (modello XY) assume la forma
 
 $$
 \mathcal{H} = -\frac{J}{2}\sum_{\langle ij \rangle} \vec{S}_i \vec{S}_j,\tag{2}
 $$
 
-se ogni sito della reticola $i = 1, \ldots, N$ è dotato della variabile $\vec{S}_i = (\cos(\theta_i), \sin(\theta_i)) \in S^1$, $\theta_i$ è l'angolo tra $\vec{S}_i$ e l'asse x. $J > 0$ è la forza di accoppiamento vicina più vicina.
+dove ogni sito del reticolo $i = 1, \ldots, N$ è dotato della variabile $\vec{S}_i = (\cos(\theta_i), \sin(\theta_i)) \in S^1$, $\theta_i$ è l'angolo tra $\vec{S}_i$ e l'asse x. $J > 0$ è l'intensità di accoppiamento tra i vicini più prossimi.
 
-**Problema 1:** *2 punti* Mostra che a basse temperature Eq.(2) può essere approssimato con un modello continuo
+**Problema 1:** *2 punti* Dimostrare che a basse temperature l'Eq.(2) può essere approssimata mediante un modello continuo.
 
 $$
 \mathcal{H} \approx \frac{K}{2}\frac{1}{a} = \frac{K}{2}\int d^2x \partial_\mu \theta(x)\partial_\mu \theta(x),\tag{3}
 $$
 
-dove $\vec{x} = (x_1, x_2)$ e $\partial_\mu \theta = \frac{\partial \theta}{\partial x_\mu}, \mu = 1, 2$. $A$ è l'area, $z$ è il numero di coordinamento della reticola e $K = \frac{J}{a}$, dove $z$ è un fattore geometrico di unità di ordine a seconda della reticola considerata. Inoltre, Eq.(3) ha un limite di distanza breve $a$ che è l'intervallo della rete.
+dove $\vec{x} = (x_1, x_2)$ e $\partial_\mu \theta = \frac{\partial \theta}{\partial x_\mu}, \mu = 1, 2$. $A$ è l'area, $z$ è il numero di coordinazione del reticolo e $K = \frac{J}{a}$, dove $z$ è un fattore geometrico dell'ordine dell'unità che dipende dal reticolo considerato. Inoltre, l'Eq.(3) presenta un cut-off a breve distanza $a$, che è il parametro reticolare.
 
-**Problema 2:** *2 punti * Verificare che le configurazioni energetiche più favorevoli del campo angolare $\theta(\vec{x})$ a basse temperature rispettino:
+**Problema 2:** *2 punti* Verificare che le configurazioni energeticamente più favorevoli del campo angolare $\theta(\vec{x})$ a basse temperature soddisfino:
 
 $$
 \partial_\mu \partial_\mu \theta(x) = \nabla^2 \theta(x) = 0\tag{4}
 $$
 
-Come $\theta(\vec{x})$ obbedire all'equazione 2D Laplace, - è un campo armonica. $\theta = \text{constant}$ è chiaramente una soluzione di Eq.(4), coerente con le nostre aspettative a $T = 0$. Mostra $N$ è possibile vogliamo in generale aspettarsi che il campo angolare associato $\theta$ lungo una curva chiusa $C$ obbedire
+Poiché $\theta(\vec{x})$ soddisfano l'equazione di Laplace in 2D, - si tratta di un campo armonico. $\theta = \text{constant}$ è chiaramente una soluzione dell'Eq.(4), in linea con la nostra aspettativa in $T = 0$. Dimostrare che $N$ è possibile: in generale, vogliamo aspettarci che il campo angolare associato $\theta$ lungo una curva chiusa $C$ soddisfi
 
 $$\oint_C d\theta = \oint_C \partial_\mu \theta dx_\mu = 2\pi q,\qquad q \in \mathbb{Z}$$
 
-Se $q = 0$, $\theta(\vec{x})$ è regolare (analisi) all'interno della curva $C$. Se $q \neq 0$ c'è almeno un punto singolare (non analitico) di $\theta(\vec{x})$ all'interno di $C$. $q$ è chiamato indice topologico o forza, che è la proprietà analitica. Supponiamo che $q$ si trovi all'origine (circondando Origo (0,0)). Si può convincersi in generale di questo considerando un difetto in un particolare luogo della griglia, in modo che siano liberi di muoversi. Usando le coordinate polari abbiamo $x = r\cos\phi$, $y = r\sin\phi$ e $\nabla^2\theta(\vec{x}) = 0$ ... In queste coordinate abbiamo $\nabla\theta = \frac{\partial\theta}{\partial r}\hat{r} + \frac{1}{r}\frac{\partial\theta}{\partial\phi}\hat{\phi}$, dove
+Se $q = 0$, $\theta(\vec{x})$ è regolare (analitico) all'interno della curva $C$. Se $q \neq 0$, all'interno di $C$ vi è almeno un punto singolare (non analitico) di $\theta(\vec{x})$. $q$ è chiamato indice topologico o intensità, che è la proprietà analitica. Supponiamo che $q$ sia situato all'origine (circondando Origo (0,0)). In generale, si può convincersi di ciò considerando un difetto in un punto specifico del reticolo, cosicché essi sono liberi di muoversi. Utilizzando le coordinate polari, abbiamo $x = r\cos\phi$, $y = r\sin\phi$ e $\nabla^2\theta(\vec{x}) = 0$ ... In queste coordinate, abbiamo $\nabla\theta = \frac{\partial\theta}{\partial r}\hat{r} + \frac{1}{r}\frac{\partial\theta}{\partial\phi}\hat{\phi}$, dove
 
 $$\vec{e}_\phi = (-\sin(\phi), \cos(\phi))\quad\text{and}\quad \nabla^2\theta(x) = \frac{\partial^2\theta}{\partial r^2} + \frac{1}{r}\frac{\partial\theta}{\partial r} + \frac{1}{r^2}\frac{\partial^2\theta}{\partial\phi^2}.$$
 
-**Problema 3:** *1 punto * Mostra che
+**Problema 3:** *1 punto* Dimostra che
 
 $$
 \theta(x_1, x_2) = \theta_0 + q\phi(x_1, x_2) = \theta_0 + q\tan^{-1}(x_2/x_1)\tag{6}
 $$
 
-è una soluzione di Eq.(3) in $\mathbb{R}^2/0$ che soddisfa Eq.(5).
+È una soluzione dell'Eq.(3) in $\mathbb{R}^2/0$ che soddisfa l'Eq.(5).
 
-Le texture risultanti di $\vec{S}$ sono indicate nella figura 2 per $\theta_0 = 0$ e $q = -1, 1, 2$.
+Le texture risultanti di $\vec{S}$ sono mostrate nella Figura 2 per $\theta_0 = 0$ e $q = -1, 1, 2$.
 
 ![[PLANCKS_2019_p6_f1.png]]
-*Figura 2: Esempi di tessuti per difetti con resistenza: $q = -1, 1, 2$ rispettivamente.*
+*Figura 2: Esempi di texture per difetti con intensità: $q = -1, 1, 2$ rispettivamente.*
 
-**Problema 4:** *1 punto* Nella figura 3 è mostrata la texture associata a due difetti punti. Qual è la forza dei due difetti?
+**Problema 4:** *1 punto* Nella Figura 3 è mostrata la texture associata a due difetti puntiformi. Qual è l'intensità dei due difetti?
 
-L'energia associata a queste texture difettose simili a particelle:
+L'energia associata a queste texture di difetto simili a particelle:
 
 $$
 \mathcal{H} = \frac{K}{2}\int_0^R \int_0^{2\pi} r\, dr\, d\phi (\nabla\theta)^2 = \pi q^2 K \ln(R/a)\tag{7}
 $$
 
-in cui $R$ rappresenta la dimensione del sistema, ovvero $\pi R^2 = A$.
+dove $R$ rappresenta la dimensione del sistema, cioè $\pi R^2 = A$.
 
 ![[PLANCKS_2019_p6_f2.png]]
-*Figura 3: Tessuti per altri due difetti.*
+*Figura 3: Texture per altri 2 difetti.*
 
-**Problema 5:** *1 punto * Valutare l' autoenergia di un difetto di forza $q$. (i.e. Mostrami l'equ. 7 contiene) e spiegare perché i difetti $|q| = 1$ dominano il sistema.
+**Problema 5:** *1 punto* Valuta l'autoenergia di un difetto di intensità $q$. (Cioè, dimostra che la eq. 7 vale) e spiega perché così tanti difetti $|q| = 1$ dominano il sistema.
 
-Le considerazioni di cui sopra per un singolo punto di difetto possono essere facilmente generalizzate a un sistema multi-defetti, dove le soluzioni di difetto possono essere aggiunte e così possono essere i loro punti di forza. Un esempio è riportato nella figura 4.
+Le considerazioni sopra esposte per un singolo difetto puntuale possono essere facilmente generalizzate a un sistema a più difetti, in cui le soluzioni relative ai difetti possono essere sommate, così come le loro intensità. Un esempio è mostrato nella Figura 4.
 
 ![[PLANCKS_2019_p6_f3.png]]
-Figura 4: campo $(\cos(\phi(x_1, x_2)), \sin(\phi(x_1, x_2)))$ per $\phi(x_1, x_2) = \frac{\pi}{2} + \tan^{-1}((x_2 + 12)/(x_1 + 10)) - 3\tan^{-1}((x_2 + 5)/(x_1 - 13)) + 2\tan^{-1}((x_2 - 1)/(x_1 - 10))$.*
+*Figura 4: campo $(\cos(\phi(x_1, x_2)), \sin(\phi(x_1, x_2)))$ per $\phi(x_1, x_2) = \frac{\pi}{2} + \tan^{-1}((x_2 + 12)/(x_1 + 10)) - 3\tan^{-1}((x_2 + 5)/(x_1 - 13)) + 2\tan^{-1}((x_2 - 1)/(x_1 - 10))$.*
 
-Niente limita i difetti ad un posto particolare della griglia, quindi sono liberi di muoversi.
+Nulla confina i difetti in un punto specifico del reticolo, quindi possono muoversi liberamente.
 
-**Problema 6:** *1 punto * Calcola l'entropia traslazionale di un singolo difetto.
+**Problema 6:** *1 punto* Calcolare l'entropia traslazionale di un singolo difetto.
 
-Ora, consideriamo un paio di difetti di forza $+1$ e $-1$. La forza topologica totale del sistema è quindi zero e i due difetti possono dissociarsi. Allo stesso modo, una coppia di questo tipo può essere creata spontaneamente con un costo energetico Eq(7) per ogni difetto.
+Ora, si consideri una coppia di difetti di intensità $+1$ e $-1$. La forza topologica totale del sistema è quindi nulla e i due difetti possono separarsi. Analogamente, una tale coppia può essere creata spontaneamente con un costo energetico Eq(7) per ciascun difetto.
 
-**Problema 7:** *2 punti* Derivare un'espressione per l'energia libera di una simile coppia di difetti e trovare la temperatura sopra la quale le coppie di difetti si dissociano spontaneamente.
+**Problema 7:** *2 punti* Deriva un'espressione per l'energia libera di una tale coppia di difetti e determina la temperatura al di sopra della quale le coppie di difetti si separano spontaneamente.
 
-Kosterlitz e Thouless (1973) sostenevano che al di sopra di questa temperatura la creazione spontanea e la proliferazione dei difetti porteranno a un completo disordine del sistema e a una transizione di fase di ordine infinito.
+Kosterlitz e Thouless (1973) sostennero che, al di sopra di questa temperatura, la creazione spontanea e la proliferazione di difetti condurranno a un completo disordine del sistema e a una transizione di fase dell'ordine infinita.
 
-**Non è un problema:** *0 punti* Cosa significa per una transizione essere un ordine infinito?
+**Nessun problema:** *0 punti* Cosa significa che una transizione è di ordine infinito?
 
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1xKKsuEJdOfO3yw8ACv5XdQhhEeZe6OMX/view)
 **Topic:** [[Thermodynamics]], [[Mathematics]]
@@ -759,7 +757,7 @@ Kosterlitz e Thouless (1973) sostenevano che al di sopra di questa temperatura l
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="PLANCKS 2019 — Odense — Quesito 7" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/nuclear-particle-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/electron"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="PLANCKS 2019 — Odense — Quesito 7" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/nuclear-particle-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/electron,topic/nuclear-e-particle-physics,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -850,35 +848,35 @@ where $\mu$ and $\lambda$ are real parameters of the Higgs potential and $\phi$ 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Mehcanismo di Higgs**
+**Meccanismo di Higgs**
 
-Una forza a lungo raggio come la forza elettromagnetica è mediata da bosoni di misura senza massa. Una forza come la forza debole è di breve raggio e la sua forza diminuisce esponenzialmente con la distanza. I bosoni di misura medianti sono massicci. Mentre la forza elettromagnetica è collegata al potenziale di Coulomb, la forza debole può essere derivata dal potenziale di Yukawa
+Una forza a lungo raggio come la forza elettromagnetica è mediata da bosoni di gauge privi di massa. Una forza come la forza debole è a corto raggio e la sua intensità diminuisce esponenzialmente con la distanza. I bosoni di gauge mediatori sono dotati di massa. Mentre la forza elettromagnetica è legata al potenziale di Coulomb, la forza debole può essere ricavata dal potenziale di Yukawa.
 
 $$
 V^{Yuk}(r) = \frac{e^{-\frac{r}{r_0}}r}{4\pi r}\tag{8}
 $$
 
-dove $M$ è la massa del bosone di misura mediante. Il potenziale di Yukawa è la soluzione dell'equazione di Klein-Gordon per un potenziale scalare con una fonte puntuale all'origine.
+dove $M$ è la massa del bosone di gauge mediato. Il potenziale di Yukawa è la soluzione dell'equazione di Klein-Gordon per un potenziale scalare con una sorgente puntiforme all'origine.
 
-Il meccanismo di Higgs consente di introdurre masse per i bosoni di misura senza distruggere la simmetria di misura sottostante.
+Il meccanismo di Higgs consente di introdurre masse per i bosoni di gauge senza distruggere la simmetria di gauge sottostante.
 
-Il meccanismo può essere illustrato osservando l'esempio di un superconduttore. Un campo elettromagnetico che entra in un superconduttore viene represso esponenzialmente. Questo effetto è il cosiddetto effetto Meißner-Ochsenfeld.
+Il meccanismo può essere illustrato considerando l'esempio di un superconduttore. Un campo elettromagnetico che penetra in un superconduttore viene soppresso in modo esponenziale. Questo effetto è il cosiddetto effetto Meißner-Ochsenfeld.
 
-La relazione tra un campo magnetico $\vec{B}$ e la densità di corrente superconduttrice $\vec{j}_s$ è data dall'equazione di Londra:
+La relazione tra un campo magnetico $\vec{B}$ e la densità di corrente superconduttiva $\vec{j}_s$ è data dall'equazione di London:
 
 $$
 \nabla \times \vec{j}_s = -\frac{(2e)^2 n_s}{m_s c}\vec{B}\tag{9}
 $$
 
-dove $n_s = \frac{1}{2}n_e$ è la densità numerica delle coppie Cooper $n_e$, la densità numerica degli elettroni associati alla superconduttura. La massa di una coppia di Cooper è indicata da $m_s = 2m_e$ e $m_e$ è la massa dell'elettrone.
+dove $n_s = \frac{1}{2}n_e$ è la densità numerica delle coppie di Cooper $n_e$, la densità numerica degli elettroni associati alla superconduttività. La massa di una coppia di Cooper è indicata con $m_s = 2m_e$ e $m_e$ è la massa dell'elettrone.
 
-a) *(2 punti) * Supponiamo una cassa statica con
+a) *(2 punti)* Si assuma un caso statico con
 
 $$
 \frac{\partial \vec{E}}{\partial t} = 0\tag{10}
 $$
 
-e utilizzare le equazioni di Maxwell (in unità SI) per derivare
+e utilizzare le equazioni di Maxwell (in unità SI) per ricavare
 
 $$
 \nabla^2 \vec{B} = \frac{\mu_0 (2e)^2 n_s}{m_s c}\vec{B}\tag{11}
@@ -886,45 +884,45 @@ $$
 
 dove $\lambda$ è la profondità di penetrazione.
 
-b) *(3 punti) * Supponiamo un campo magnetico in direzione z con il suo valore assoluto a seconda di $x$, $\vec{B} = B(x)\vec{e}_z$, e troviamo una soluzione all'equazione differenziale risultante da Eq. (11) con la condizione di limite che $\vec{B}$ scompare per $x \to \infty$.
+b) *(3 punti)* Si assuma un campo magnetico nella direzione z il cui valore assoluto dipende da $x$ e $\vec{B} = B(x)\vec{e}_z$, e si determini una soluzione dell'equazione differenziale che deriva dall'Eq. (11) con la condizione al contorno secondo cui $\vec{B}$ tende a zero per $x \to \infty$.
 
-c) *(1 punto) * Confronta il dato potenziale Yukawa e la soluzione trovata per il campo $\vec{B}$ e indovina una relazione tra la lunghezza di penetrazione $\lambda$ e la massa $M$.
+c) *(1 punto)* Confronta il potenziale di Yukawa dato e la soluzione trovata per il campo $\vec{B}$, e ipotizza una relazione tra la lunghezza di penetrazione $\lambda$ e la massa $M$.
 
-d) *(3 punti) * Mostra che il potenziale vettoriale $\vec{A}$ con $\vec{B} = \nabla \times \vec{A}$ nel calibro di Coulomb ($\nabla \cdot \vec{A} = 0$) è soddisfatto
+d) *(3 punti)* Dimostrare che il potenziale vettore $\vec{A}$ con $\vec{B} = \nabla \times \vec{A}$ nel gauge di Coulomb ($\nabla \cdot \vec{A} = 0$) soddisfa
 
 $$
 -\nabla^2 \vec{A} = \mu_0 \vec{j}_s\tag{12}
 $$
 
-Ora, usando le conoscenze di prima mostrano che l'equazione di Proca indipendente dal tempo per un campo vettoriale massiccio,
+Ora, utilizzando le conoscenze acquisite in precedenza, dimostra che l'equazione di Proca indipendente dal tempo per un campo vettoriale massivo,
 
 $$
 \left[-\nabla^2 + \mu_0 \left(\frac{c}{4}M\right)^2\right]\vec{A} = 0,\tag{13}
 $$
 
-è soddisfatto assumendo un calibro appropriato (indicate cosa scegli). Nota: Questa procedura può essere eseguita anche per il caso di tempo-dipendente in cui il potenziale vettoriale soddisfa l'equazione d'onda inomogenea
+Si soddisfa assumendo un calibro appropriato (specificare la scelta effettuata). Osservazione: questa procedura può essere applicata anche al caso dipendente dal tempo in cui il potenziale vettore soddisfa l'equazione d'onda non omogenea.
 
 $$
 \left[\frac{1}{c^2}\frac{\partial^2}{\partial t^2} - \nabla^2\right]\vec{A} = \vec{j}_s,\tag{14}
 $$
 
-che corrisponde ai fotoni con massa.
+che corrisponde al fatto che i fotoni abbiano massa.
 
-e) *(2 punti) * Nel quadro del meccanismo di Higgs, si presume che vi sia un campo di vuoto che sopprime esponenzialmente il campo di lunghezza di campo principale della forza debole, analogamente a quello che accade nel campo di gamma di immagine principale della forza elettromagnetica. I bosoni $W$ e $Z$ hanno masse "efficaci".
+e) *(2 punti)* Nel quadro del meccanismo di Higgs, si assume l'esistenza di un campo del vuoto che sopprime in modo esponenziale il campo a lungo raggio, in linea di principio, della forza debole, in modo analogo a quanto accade nel campo a raggio d'immagine principale della forza elettromagnetica. I bosoni $W$ e $Z$ hanno masse "effettive".
 
-In unità naturali ($\hbar = c = \mu_0 = 1$), possiamo scrivere la corrente $\vec{j}$ nel caso di bosone di misura massiccia con il campo di misura $\vec{A}$ come
+In unità naturali ($\hbar = c = \mu_0 = 1$), possiamo scrivere la corrente $\vec{j}$ nel caso del bosone di gauge massivo con il campo di gauge $\vec{A}$ come
 
 $$
 \vec{j} = -g^2 v^2 \vec{A}\tag{16}
 $$
 
-in cui $g$ è la forza di accoppiamento e $v$ è il minimo (vacuo) del potenziale
+dove $g$ è l'intensità di accoppiamento e $v$ è il minimo (a vuoto) del potenziale
 
 $$
 V = \mu v^2 + \lambda v^4,\qquad \lambda > 0\tag{17}
 $$
 
-dove $\mu$ e $\lambda$ sono parametri reali del potenziale di Higgs e $\phi$ è il campo di Higgs. Quale condizione deve soddisfare $\mu^2$ affinché esista un $v$ non nullo? Qual è la massa misurata del bosone di misura? (Si possono usare relazioni utili in precedenza per collegare le due immagini, quella della massa e quella della corrente superficiale.)
+dove $\mu$ e $\lambda$ sono parametri reali del potenziale di Higgs e $\phi$ è il campo di Higgs. Quale condizione deve soddisfare $\mu^2$ affinché esista un $v$ non nullo? Qual è la massa misurata del bosone di gauge? (Puoi utilizzare relazioni che sono state utili in precedenza per mettere in relazione i due quadri, quello della massa e quello della corrente di superficie.)
 
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1xKKsuEJdOfO3yw8ACv5XdQhhEeZe6OMX/view)
 **Topic:** [[Nuclear & Particle Physics]], [[Electromagnetism]]
@@ -934,7 +932,7 @@ dove $\mu$ e $\lambda$ sono parametri reali del potenziale di Higgs e $\phi$ è 
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="PLANCKS 2019 — Odense — Quesito 8" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/astrophysics,argomento/gravitazione-e-astrofisica,difficolta/5,multidisciplina/multi,object/black-hole"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="PLANCKS 2019 — Odense — Quesito 8" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/astrophysics,argomento/gravitazione-e-astrofisica,difficolta/5,multidisciplina/multi,object/black-hole,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -970,22 +968,22 @@ In this problem, we will explore the recently unveiled image of the black hole M
 
 **Immagine del buco nero**
 
-In questo problema, esploreremo l'immagine recentemente svelata del buco nero M87*, registrata dalla collaborazione con l'Event Horizon Telescope.
+In questo problema, esploreremo l'immagine del buco nero M87*, resa nota di recente, registrata dalla collaborazione Event Horizon Telescope.
 
-1. *(2 punti) * Utilizzi la meccanica newtonica, insieme alle informazioni che la velocità della luce in un "limit di velocità" universale, per derivare il raggio di un buco nero. Non usare la Relatività Speciale o Generale qui.
+1. *(2 punti)* Utilizza la meccanica newtoniana, insieme all'informazione secondo cui la velocità della luce costituisce un "limite di velocità" universale, per ricavare il raggio di un buco nero. Qui non utilizzare la relatività ristretta né quella generale.
 
-Confronta il risultato corretto della Relatività Generale, che dice che nelle coordinate radiali (cosiddette coordinate di Schwarzschild), il raggio di un buco nero di massa $M$ è dato da $r_{\text{Sch}} = \frac{2GM}{c^2}$, dove $G = 7 \cdot 10^{-11}\,m^3/kg^2$ è la costante di Newton, e $c = 3 \cdot 10^8\,m/s$ è la velocità della luce. Potete fornire un argomento per cui il vostro risultato, anche se utilizza ipotesi errate, dà circa la risposta corretta? (suggetta: potrebbe essere utile pensare alle unità per trovare una risposta.)
+Confrontalo con il risultato corretto della relatività generale, secondo cui in coordinate radiali (le cosiddette coordinate di Schwarzschild), il raggio di un buco nero di massa $M$ è dato da $r_{\text{Sch}} = \frac{2GM}{c^2}$, dove $G = 7 \cdot 10^{-11}\,m^3/kg^2$ è la costante di Newton e $c = 3 \cdot 10^8\,m/s$ è la velocità della luce. Riesci a fornire un argomento per spiegare perché il tuo risultato, pur facendo uso di ipotesi errate, dia una risposta approssimativamente corretta? (Suggerimento: potrebbe essere utile riflettere sulle unità di misura per trovare una risposta.)
 
-2. *(1 punto) * Il buco nero ha un "ombra" (regione oscura al centro dell'immagine) perché "trampa" la luce all'interno del suo orizzonte degli eventi, che è il raggio Schwarzschild nel caso di buchi neri non rotanti.
+2. *(1 punto)* Il buco nero ha un'"ombra" (una regione scura al centro dell'immagine) perché "intrappola" la luce all'interno del proprio orizzonte degli eventi, che nel caso dei buchi neri non rotanti corrisponde al raggio di Schwarzschild.
 
-Spiegare l'esistenza di un anello di luce (la regione luminosa intorno all'ombra), basandosi sull'effetto che gli oggetti compatti massicci agiscono come "lenti gravitazionali", cioè piegano la luce. Nella vostra spiegazione, tenga conto che l'orizzonte (per $r = r_s$ per un buco nero non in rotazione) agisce come la superficie di un oggetto (per cui assorbe la luce - non è una superficie in cui i raggi luminosi rimangono costanti $r$.
+Spiega l'esistenza di un anello luminoso (la regione brillante intorno all'ombra) sulla base dell'effetto per cui gli oggetti compatti massicci agiscono come "lenti gravitazionali", cioè deviano la luce. Nella tua spiegazione, tieni conto che l'orizzonte (per $r = r_s$ in un buco nero non rotante) agisce come la superficie di un oggetto (quindi assorbe la luce: non è una superficie in cui i raggi di luce mantengono costante l'$r$).
 
-3. *(1 punto) * Per stimare le dimensioni dell'ombra del buco nero, è necessaria l'informazione sulla massa di M87*. Dalle informazioni attualmente disponibili è approssimativamente $M_{M87} = 6.5 \times 10^9 M_{\odot}$, dove $M_{\odot}$ è la massa del sole, che è $M_{\odot} = 2 \times 10^{30}$. Infine, si tiene conto delle informazioni che l'EHT osserva a una lunghezza d'onda di $\lambda \approx 1\,\text{mm}$ e che per un telescopio di dimensioni $L$ la risoluzione che può raggiungere è data da $\lambda/L$. Discutere il risultato in considerazione del fatto che l'EHT utilizza effettivamente una collezione di telescopi, situati al Polo Sud, in Sud America, Nord America e Europa.
+3. *(1 punto)* Per stimare le dimensioni dell'ombra del buco nero, è necessaria l'informazione sulla massa di M87*. Dai dati attualmente disponibili, essa è approssimativamente $M_{M87} = 6.5 \times 10^9 M_{\odot}$, dove $M_{\odot}$ è la massa del Sole, pari a $M_{\odot} = 2 \times 10^{30}$. Infine, si tenga conto del fatto che l'EHT osserva a una lunghezza d'onda di $\lambda \approx 1\,\text{mm}$ e che, per un telescopio con diametro dello specchio di $L$, la risoluzione che può raggiungere è data da $\lambda/L$. Discutete il vostro risultato alla luce del fatto che l'EHT utilizza in realtà una rete di telescopi situati al Polo Sud, in Sud America, in Nord America e in Europa.
 
-4. *(2 punti) * L'osservazione dell'ombra di un buco nero fornisce un modo senza precedenti di testare la teoria della relatività generale (GR) di Einstein, perché osservare l'ombra e confrontarla con le previsioni di GR mette alla prova la gravità nel cosiddetto "regime di campo forte". Pensate a un modo per quantificare questo e confrontate con quanto è "forte" la gravità nel sistema solare, dove esistono già molti test di osservazione della Relatività Generale. (Per un confronto più approssimativo, potrebbe essere utile usare il raggio del sole, $r_\odot \approx 7 \cdot 10^8\,m$.)
+4. *(2 punti)* Osservare l'ombra di un buco nero offre un modo senza precedenti per mettere alla prova la teoria della relatività generale (GR) di Einstein, poiché osservare l'ombra e confrontarla con le previsioni della GR consente di mettere alla prova la gravità nel cosiddetto "regime a campo forte". Pensa a un modo per quantificare questo aspetto e confrontalo con la "forza" della gravità nel Sistema Solare, dove esistono già molti test osservativi della relatività generale. (Per un confronto approssimativo, potrebbe essere utile usare il raggio del Sole, $r_\odot \approx 7 \cdot 10^8\,m$.)
 
 ![[PLANCKS_2019_p8_f1.png]]
-*Figura 5: Immagine di M87\*, Event Horizon Telescope Collaboration (The Astrophysical Journal Letters,875,L1(17pp), 2019 aprile 10).*
+*Figura 5: Immagine di M87\*, Event Horizon Telescope Collaboration (The Astrophysical Journal Letters, 875, L1 (17 pp), 10 aprile 2019).*
 
 **Fonte:** [Testo (PDF) — p.16](https://drive.google.com/file/d/1xKKsuEJdOfO3yw8ACv5XdQhhEeZe6OMX/view)
 **Topic:** [[Astrophysics]], [[Gravitation]]
@@ -995,7 +993,7 @@ Spiegare l'esistenza di un anello di luce (la regione luminosa intorno all'ombra
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="PLANCKS 2019 — Odense — Quesito 9" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/electron"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="PLANCKS 2019 — Odense — Quesito 9" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/electron,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1046,29 +1044,29 @@ La superficie di Fermi di un materiale è data da
 
 $$\varepsilon(\mathbf{k}) = \hbar^2\left(\frac{k_x^2 + k_y^2}{m^*} + \frac{k_z^2}{2m^*}\right)$$
 
-dove $m^*$ e $2m^*$ sono masse efficaci e $\mathbf{k} = (k_x, k_y, k_z)$ è il vettore d'onda dell'elettrone.
+dove $m^*$ e $2m^*$ sono le masse efficaci e $\mathbf{k} = (k_x, k_y, k_z)$ è il vettore d'onda dell'elettrone.
 
-Consideramo un elettrone sulla superficie di Fermi nel punto $\mathbf{k}^0 = (k_x^0, k_y^0, k_z^0)$.
+Consideriamo un elettrone sulla superficie di Fermi nel punto $\mathbf{k}^0 = (k_x^0, k_y^0, k_z^0)$.
 
-a) *(1 punto) * Determina il vettore di velocità per l'elettrone $\mathbf{v} = \frac{1}{\hbar}\nabla_\mathbf{k}\varepsilon(\mathbf{k})$ ($\nabla_k$ è il gradiente rispetto a $\mathbf{v}$).
+a) *(1 punto)* Determina il vettore velocità per l'elettrone $\mathbf{v} = \frac{1}{\hbar}\nabla_\mathbf{k}\varepsilon(\mathbf{k})$ ($\nabla_k$ essendo il gradiente rispetto a $\mathbf{v}$).
 
-Si applica un campo elettrico $\mathbf{E} = (E, 0, 0)$.
+Viene applicato un campo elettrico $\mathbf{E} = (E, 0, 0)$.
 
-b) *(2 punti) * Determina la direzione e la magnitudine dell'accelerazione dell'elettrone.
+b) *(2 punti)* Determina la direzione e il modulo dell'accelerazione dell'elettrone.
 
-Ora la direzione del campo elettrico viene cambiata a $\mathbf{E} = \left(\frac{E}{\sqrt{2}}, 0, \frac{E}{\sqrt{2}}\right)$.
+Ora la direzione del campo elettrico viene modificata in $\mathbf{E} = \left(\frac{E}{\sqrt{2}}, 0, \frac{E}{\sqrt{2}}\right)$.
 
-c) *(2 punti) * Determinare la nuova direzione e la nuova magnitudine dell'accelerazione dell'elettrone.
+c) *(2 punti)* Determina la nuova direzione e l'entità dell'accelerazione dell'elettrone.
 
-Ora il campo elettrico $\mathbf{E} = \mathbf{0}$ e viene sostituito da un campo magnetico $\mathbf{B} = (B, 0, 0)$.
+Ora il campo elettrico $\mathbf{E} = \mathbf{0}$ viene sostituito da un campo magnetico $\mathbf{B} = (B, 0, 0)$.
 
-D) *(3 punti) * Dimostra che
+d) *(3 punti)* Dimostrare che
 
 $$\frac{dk_x}{dt} = 0\;;\quad \frac{dk_y}{dt} = -\omega_1 dk_z;\quad \frac{dk_z}{dt} = \omega_2 dk_y$$
 
-e determinare $\omega_1$ e $\omega_2$.
+e determina $\omega_1$ e $\omega_2$.
 
-e) *(2 punti) * Indicare dal risultato di d) che l'elettrone oscilla in un piano perpendicolare a $\mathbf{B}$ e determinare la frequenza dell'oscillazione.
+e) *(2 punti)* A partire dal risultato di d), dimostra che l'elettrone oscilla in un piano perpendicolare a $\mathbf{B}$ e determina la frequenza dell'oscillazione.
 
 **Fonte:** [Testo (PDF) — p.18](https://drive.google.com/file/d/1xKKsuEJdOfO3yw8ACv5XdQhhEeZe6OMX/view)
 **Topic:** [[Modern-Quantum Physics]], [[Magnetism]]
@@ -1078,7 +1076,7 @@ e) *(2 punti) * Indicare dal risultato di d) che l'elettrone oscilla in un piano
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="PLANCKS 2019 — Odense — Quesito 10" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/thermodynamics,argomento/termodinamica,difficolta/5,multidisciplina/mono"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="PLANCKS 2019 — Odense — Quesito 10" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/thermodynamics,argomento/termodinamica,difficolta/5,multidisciplina/mono,topic/mathematics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1138,44 +1136,41 @@ $c$ Specific heat capacity, $J\,\text{kg}^{-1}\,K^{-1}$
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Front di congelazione**
+**Fronte freddo**
 
-In questo problema consideriamo il congelamento dell'acqua in un lago. Quando la temperatura scende abbastanza l'acqua inizia a congelare e vogliamo studiare l'espesso del ghiaccio con il tempo.
+In questo problema consideriamo il congelamento dell'acqua in un lago. Quando la temperatura scende abbastanza, l'acqua inizia a congelare e vogliamo studiare l'andamento dello spessore del ghiaccio nel tempo.
 
-Lo spessore del ghiaccio è controllato dalla velocità con cui il flusso di calore attraverso il ghiaccio rimuove il calore latente rilasciato durante la solidificazione. Supponiamo che l'intero corpo d'acqua abbia una temperatura costante di $0\,^\circ\text{C}$, mentre l'aria sopra il fronte di congelamento è a una temperatura costante $T_\infty$ e che la temperatura di congelamento, $T_m$, e la distribuzione della temperatura nel ghiaccio siano lineari. La temperatura della superficie è costante, $T_0$. Al tempo $t$ il fronte di congelamento è a distanza, $X(t)$.
+Lo spessore del ghiaccio è controllato dalla velocità con cui il flusso di calore che attraversa il ghiaccio rimuove il calore latente rilasciato durante la solidificazione. Si assume che l'intero corpo d'acqua abbia una temperatura costante pari a $0\,^\circ\text{C}$, mentre l'aria sopra il fronte di congelamento abbia una temperatura costante pari a $T_\infty$, e che la temperatura di congelamento, $T_m$, e la distribuzione della temperatura nel ghiaccio siano lineari. La temperatura in superficie è costante, $T_0$. Al tempo $t$, il fronte di congelamento si trova a una distanza di $X(t)$.
 
-(a) * 2 punti* Ottenere un'espressione per il tasso di rilascio di calore latente della transizione liquido-solido.
+(a) *2 punti* Ottenere un'espressione per la velocità di rilascio del calore latente della transizione liquido-solido.
 
-b) *2 punti* Utilizzi la legge della conduzione termico per ottenere un'espressione per la velocità di flusso del calore attraverso il ghiaccio.
+(b) *2 punti* Utilizzare la legge della conduzione termica per ottenere un'espressione per la portata di calore che attraversa il ghiaccio.
 
-c) *3 punti* Indicano quindi che la posizione del fronte di congelamento è data da
+(c) *3 punti* Di conseguenza, dimostrare che la posizione del fronte di congelamento è data da
 
 $$
 X(t) = \sqrt{2Kt}\tag{18}
 $$
 
-e trovare una formula per la costante K.
+e trova una formula per la costante K.
 
-Esiste una soluzione analitica per questo modello
+Per questo modello esiste una soluzione analitica.
 
 $$X(t) = 2\lambda\sqrt{\alpha t}$$
 
-dove $\alpha = \frac{k}{\rho c}$ e $\lambda$ è la soluzione dell'equazione trascendentale
+dove $\alpha = \frac{k}{\rho c}$ e $\lambda$ sono la soluzione dell'equazione trascendente
 
 $$\lambda e^{\lambda^2}\text{erf}(\lambda) = \frac{c(T_m - T_0)}{L\sqrt{\pi}}\qquad\text{with}\qquad \text{erf}(\lambda) = \frac{2}{\sqrt{\pi}}\int_0^\lambda e^{-u^2}\,du$$
 
-(d) *2 punti* Utilizzare un approssimativo di primo ordine per trovare un'espressione per $\lambda^2$ e dimostrare che questo porta anche all'approssimamento (18).
+(d) *2 punti* Utilizzare un'approssimazione del primo ordine per trovare un'espressione per $\lambda^2$ e dimostrare che ciò porta anche all'approssimazione (18).
 
-E) *1 punto* Questo problema è definito in termini di congelamento dell'acqua, quanto sarebbe appropriato come primo modello di solidificazione dell'acciaio fuso?
+(e) *1 punto* Questo problema è formulato in termini di congelamento dell'acqua: quanto sarebbe appropriato come primo modello per la solidificazione dell'acciaio fuso?
 
 **Parametri**
 
-$k$ Conduttività termica, $W\,m^{-1}\,K^{-1}$
-$L$ Calore latente specifico della fusione, $J\,\text{kg}^{-1}$
-$\rho$ Densità, $\text{kg}\,m^{-3}$
-$c$ Capacità termico specifica, $J\,\text{kg}^{-1}\,K^{-1}$
+$k$ Conduttività termica, $W\,m^{-1}\,K^{-1}$ $L$ Calore latente specifico di fusione, $J\,\text{kg}^{-1}$ $\rho$ Densità, $\text{kg}\,m^{-3}$ $c$ Calore specifico, $J\,\text{kg}^{-1}\,K^{-1}$
 
-♬ Valori (in unità SI) ♬ ghiaccio ♬ acciaio ♬
+| Valori (in unità SI) | ghiaccio | acciaio |
 |---|---|---|
 | $T_m$ | 273 | 1650 |
 | $\rho$ | 900 | 7900 |

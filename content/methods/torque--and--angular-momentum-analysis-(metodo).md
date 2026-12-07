@@ -5,8 +5,6 @@ concept_id: method_torque_&_angular_momentum_analysis
 tags:
   - graph/method
 ---
-<img class="concept-icon" src="../static/concept-icons/torque-angular-momentum-analysis-metodo.svg" alt="" loading="lazy">
-
 
 
 *Method* — **1208** problemi/quesiti.

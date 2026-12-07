@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2019 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/battery,object/resistor"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2019 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/battery,object/resistor,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -58,7 +58,7 @@ Aiuta il maestro e indica come devono essere assemblati i pezzi del puzzle. Gius
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2019 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/star,object/mirror"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2019 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/star,object/mirror,topic/astrophysics,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -139,7 +139,7 @@ I
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2019 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2019 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -184,7 +184,7 @@ Determina la direzione del vento e la velocità del vento.
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="IPhO 2019 — Quesito 4" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/sphere"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="IPhO 2019 — Quesito 4" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/sphere,topic/fluid-mechanics,topic/elasticity-e-materials,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -247,53 +247,16 @@ e
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 4 (10 punti)
-Il piacere di succhiare dolci
-L'esperienza ci dice che un dolce si dissolve lentamente nella bocca quando viene assorbito. Ma come esattamente cambia la dimensione di un dolce nel tempo? Considerare un dolce sferica di composizione omogenea che giace in una grande quantità di liquido.
-a) Usando ipotesi appropriate, giustificare che il diametro del dolce cambia linearmente con il "sucking time" quando si dissolve.
-Dovresti anche indagare sul comportamento della dissoluzione sperimentalmente. Per fare questo, ottenere alcuni dolci che sono più sferici possibile e di composizione omogenea.
-b) Metti uno dei dolci in un vascello abbastanza grande di acqua e indagare come la sua dimensione cambia nel tempo fino a quando non si è completamente dissolto. Descrivere la vostra configurazione sperimentale e disegnare una tabella di valori misurati per il diametro del dolce come funzione di tempo*.
-c) Produci un grafico del diametro del dolce come funzione di tempo e controlla fino a che punto il comportamento lineare atteso può essere confermato sperimentalmente. In tal modo, indicare possibili fonti di errore nelle vostre misurazioni.
-La forma del dolce cambierà durante la dissoluzione, quindi devi averne il diametro appropriatamente.
-Problema minore (10 punti)
-Torri di Tokyo
-La Torre di Tokyo, un bel punto di riferimento della capitale giapponese Tokyo, è una torre in acciaio alta circa 333 metri con una massa totale di circa 4000 t.
-a) Estimare quanto la altezza della Torre di Tokyo varia nel corso di un anno, e giustificare la tua stima.
-Un ambizioso hobbyist costruisce un modello realistico della Torre di Tokyo su una scala di 1:100. In questo modo, utilizza gli stessi materiali utilizzati nell'originale.
-b) Determina la massa del modello. Inoltre, si deve indicare il rapporto delle pressioni che il modello e l'originale esercitano sul terreno.
-N
-O
-S
-W
-Foto della Torre di Tokyo.
-Immagine delle navi viste da sopra.
-sciencesolymppiaden.de
-Mostra il tuo talento!
-Chi è l'IPhO mirato?
-Alunni e studenti
-Se sei un allievo o studente, l'IPhO e la PhysicsOlympicade in Germania ti offrono molte opportunità per impegnarti intensamente con le domande di fisica, per sperimentare la fisica come una disciplina scientifica eccitante, per testare i tuoi limiti e, non ultimo, per incontrare persone interessanti.
-Per prepararsi ai round di competizione ci sono materiali di apprendimento e problemi di formazione che ti aiuteranno a approfondire le tue conoscenze e capacità di risoluzione dei problemi. Ai seminari di Orpheus incontrerai anche molti altri giovani entusiasti di fisica.
-Anche se non arrivi ai due round finali, è quindi utile partecipare. Inoltre, semplicemente passare il primo round è già un risultato speciale e una vera distinzione. Allora, prendi il cuore!
-Docenti
-Come insegnante, puoi usare i problemi della competizione di selezione per offrire una sfida agli studenti che sono particolarmente capaci o interessati alla fisica e per incoraggiarli a impegnarsi più profondamente con argomenti di fisica. L'IPhO può quindi servire come strumento di sostegno individuale. I problemi del primo round in particolare non sono solo adatti al meglio in una classe di ultimo anno. Piuttosto, si scopre che l'impegno precoce con i problemi della concorrenza è un importante elemento di costruzione per la partecipazione successiva e, incidentalmente, può anche essere molto divertente. Quindi incoraggi i tuoi alunni a presentare soluzioni anche a problemi individuali, perché solo coloro che non partecipano possono perdere.
-Scuole
-Incoraggiando la partecipazione a competizioni, le scuole possono accentuare il loro profilo e utilizzare questi, nel senso di arricchimento, come complemento delle offerte della scuola. Le competizioni forniscono ambienti di apprendimento diversificati e differenziati per gli studenti partecipanti. Nel campo delle materie STEM, le Olimpiadi rappresentano, almeno nei prossimi round, una competizione rivolta a giovani particolarmente motivati e ad alto rendimento. Tuttavia, partecipare ai round di entrata è non solo utile ma può anche contribuire a una motivazione duratura per i temi STEM. In molti stati federali, comunque, la partecipazione può essere riconosciuta come un'academic achievement speciale o come un topic/seminar paper for the Abitur by your pupils.
-Interessato in più di fisica?
-L'IPhO è uno dei sei concorsi scientifici nazionali per gli alunni organizzati dall'IPN  the ScienceOlympics. Oltre alle competizioni di selezione per le Olimpiadi internazionali in Biologia (IBO), Chimica (IChO) e Fisica (IPhO), queste includono l'International JuniorScienceOlympiad (IJSO), l'European Science Olympiad (EUSO) e la Federal Environment Competition (BUW). Insieme si rivolge agli studenti dall'inizio della scuola secondaria inferiore fino alla fine dei loro anni di scuola e, con una stretta rete, offre la possibilità di supporto duraturo per abilità e interessi scientifici.
-Ulteriori informazioni sono disponibili su www.scienceolympiaden.de.
-Cari studenti, cari genitori,
-Cari insegnanti,
-Chi non vorrebbe vincere l'oro olimpico almeno una volta? La possibilità di farlo non è riservata agli atleti eccezionali. I giovani che sono entusiasti di biologia, chimica e fisica possono misurare i loro punti di forza alle ScienceOlympics e vincere medaglie. Una meravigliosa opportunità per gli studenti di sperimentare il fascino delle scienze naturali.
-Ogni anno circa 10.000 studenti a livello nazionale dalla quinta elementare in poi si iscrivono ai concorsi scientifici organizzati dall'Istituto Leibniz per l'istruzione scientifica e matematica e al concorso federale per l'ambiente. Problemi eccitanti e difficili li attendono, con cui possono scoprire e sviluppare ulteriormente i loro talenti.
-La Germania ha bisogno di questi talenti scientifici. Il progresso scientifico e tecnico è in rapida espansione. Non possiamo prevedere il futuro, ma possiamo plasmarlo. E chi sa molto di biologia, chimica, fisica e ambiente ha le migliori opportunità di prendere parte attiva a formarlo. Ecco perché il Ministero federale dell'Educazione e della Ricerca si è impegnato per molti anni ad aiutare i giovani a scoprire il mondo delle scienze naturali. Per esempio, supportiamo varie competizioni per studenti e giovani su argomenti STEM: matematica, informatica, scienze naturali e tecnologia.
-È utile partecipare alle competizioni. Invito gli studenti, ma anche gli insegnanti e i genitori a scoprire insieme a noi le ScienceOlympics e il Federal Environment Competition, e vi auguro grande successo e piacere nel farlo.
-Prof. Dr. Johanna Wanka
-Ministro federale dell'istruzione e della ricerca
-Cari studenti, cari insegnanti, cari genitori,
-Le ScienceOlympiades sono un'ottima opportunità per testare, promuovere e dimostrare il talento scientifico  anche più intensamente e indipendentemente di quanto spesso sia possibile nelle lezioni regolari.
-Concorsi come i ScienceOlympics supportano i nostri alunni a sviluppare e sviluppare ulteriormente i loro doni individuali. Li motivano a raggiungere risultati eccezionali. Ma anche che la partecipazione da sola è già meritevole, indipendentemente dal risultato personale. La Conferenza permanente dei ministri dell'istruzione e degli affari culturali raccomanda quindi con piacere la partecipazione ai vari concorsi delle ScienceOlympics. Migliaia di studenti già partecipano anno dopo anno.
-Per la futura vitalità di un paese, il sostegno degli studenti ad alto rendimento è indispensabile. Pertanto,
-e
+Problema 4 (10 punti) Il piacere di succhiare le caramelle L'esperienza ci insegna che una caramella si scioglie lentamente in bocca mentre viene succhiata. Ma in che modo esatto varia nel tempo la dimensione di una caramella? Si consideri una caramella sferica di composizione omogenea posta in una grande quantità di liquido.
+a) Utilizzando ipotesi appropriate, giustifica il fatto che il diametro della caramella varia linearmente con il "tempo di succhiamento" man mano che si scioglie.
+Dovresti inoltre indagare sperimentalmente il comportamento di dissoluzione. A tal fine, procurati alcuni dolciumi il più possibile sferici e di composizione omogenea.
+b) Colloca uno dei dolcetti in un recipiente piuttosto grande pieno d'acqua e osserva come varia la sua dimensione nel tempo finché non si è sciolto completamente. Descrivi la tua configurazione sperimentale e redigi una tabella dei valori misurati del diametro del dolcetto in funzione del tempo*.
+c) Produce un grafico del diametro del dolce in funzione del tempo e verifica in che misura il comportamento lineare atteso può essere confermato sperimentalmente. Nel farlo, indica le possibili fonti di errore nelle tue misurazioni.
+*La forma del dolce cambierà durante la dissoluzione, quindi bisogna calcolare opportunamente la media del diametro. Problema per livello junior (10 punti) Torre di Tokyo La Torre di Tokyo, noto punto di riferimento della capitale giapponese, Tokyo, è una torre d'acciaio alta circa 333 m e con una massa totale di circa 4000 t.
+a) Stima di quanto varia, nel corso di un anno, l'altezza della Torre di Tokyo, e motiva la tua stima.
+Un appassionato ambizioso costruisce un modello realistico della Torre di Tokyo in scala 1:100. Nel farlo, utilizza gli stessi materiali impiegati nell'originale.
+b) Determina la massa del modello. Inoltre, indica il rapporto tra le pressioni che il modello e l'originale esercitano sul suolo.
+N O S W Foto della Tokyo Tower. Immagine delle navi vista dall'alto. scienceolympiaden.de Mostra il tuo talento! A chi si rivolge l'IPhO? Alunni e studenti. Se sei un alunno o uno studente, l'IPhO e la PhysikOlympiade in Germania ti offrono molte opportunità per confrontarti intensamente con le questioni di fisica, per vivere la fisica come una disciplina scientifica entusiasmante, per mettere alla prova i tuoi limiti e, non da ultimo, per incontrare persone interessanti. Per prepararti ai turni di gara, sono disponibili materiali di studio e problemi di allenamento che ti aiutano ad approfondire le tue conoscenze e le tue capacità di risoluzione dei problemi. Ai seminari Orpheus incontrerai anche molti altri giovani appassionati di fisica. Anche se non raggiungi gli ultimi due turni, quindi, partecipare vale la pena. Inoltre, il semplice superamento del primo turno è già un risultato speciale e un vero riconoscimento. Quindi, coraggio! Insegnanti. In qualità di insegnante, puoi utilizzare i problemi della gara di selezione per proporre una sfida agli alunni particolarmente capaci o interessati alla fisica e per incoraggiarli ad approfondire gli argomenti di fisica. L'IPhO può quindi fungere da strumento di sostegno individuale. In particolare, i problemi del primo turno non sono adatti solo ai migliori di una classe dell'ultimo anno. Anzi, si è visto che confrontarsi presto con i problemi della gara è un elemento fondamentale per una partecipazione di successo in seguito e, tra l'altro, può anche essere molto divertente. Quindi, incoraggia pure i tuoi alunni a inviare soluzioni anche per singoli problemi: solo chi non partecipa può perdere. Scuole. Incoraggiando la partecipazione alle gare, le scuole possono affinare il proprio profilo e utilizzarle, in senso di arricchimento, come complemento all'offerta formativa della scuola. Le gare offrono agli alunni partecipanti ambienti di apprendimento vari e differenziati. Nel campo delle materie STEM, le Olimpiadi rappresentano, almeno nei turni successivi, una competizione rivolta a giovani particolarmente motivati e di alto rendimento. Tuttavia, anche la partecipazione ai turni preliminari non è solo utile, ma può anche contribuire a una motivazione duratura per gli argomenti STEM. Tra l'altro, in molti Länder i tuoi alunni possono far riconoscere la partecipazione come un risultato accademico speciale oppure come elaborato di materia/seminario per l'Abitur. Ti interessa qualcosa di più della sola fisica? L'IPhO è una delle sei competizioni scientifiche nazionali per alunni organizzate dall'IPN: le ScienceOlympiaden. Oltre alle competizioni di selezione per le Olimpiadi internazionali di Biologia (IBO), di Chimica (IChO) e di Fisica (IPhO), queste comprendono l'International Junior Science Olympiad (IJSO), l'European Science Olympiad (EUSO) e la Federal Environment Competition (BUW). Insieme, si rivolgono agli alunni dall'inizio della scuola secondaria di primo grado fino alla conclusione del loro percorso scolastico e, grazie a una stretta rete di collaborazione, offrono la possibilità di un sostegno duraturo per le capacità e gli interessi scientifici. Ulteriori informazioni sono disponibili su www.scienceolympiaden.de. Cari alunni, cari genitori, cari insegnanti, chi non vorrebbe vincere almeno una volta l'oro olimpico? L'opportunità di farlo non è riservata agli atleti eccezionali. I giovani appassionati di biologia, chimica e fisica possono mettere alla prova le proprie capacità alle ScienceOlympiaden e vincere medaglie. Un'occasione meravigliosa per gli alunni di sperimentare il fascino delle scienze naturali. Ogni anno, in tutta la Germania, circa 10.000 alunni a partire dalla quinta classe si iscrivono alle competizioni scientifiche organizzate dal Leibniz-Institut für Wissenschaftsdidaktik und Mathematikbildung e alla Federal Environment Competition. Li attendono problemi avvincenti e insidiosi, con i quali possono scoprire e sviluppare ulteriormente i propri talenti. La Germania ha bisogno di questi talenti scientifici. Il progresso scientifico e tecnico sta accelerando rapidamente. Non possiamo prevedere il futuro, ma possiamo plasmarlo. E chi sa molto di biologia, chimica, fisica e ambiente ha le migliori opportunità di partecipare attivamente a tale plasmamento. Per questo motivo, da molti anni il Ministero federale dell'Istruzione e della Ricerca si impegna ad aiutare i giovani a scoprire il mondo delle scienze naturali. Ad esempio, sosteniamo varie competizioni per alunni e giovani su tematiche STEM: matematica, informatica, scienze naturali e tecnologia. Vale la pena di partecipare alle competizioni. Invito gli alunni, ma anche gli insegnanti e i genitori, a scoprire le ScienceOlympiaden e la Federal Environment Competition insieme a noi, e vi auguro molto successo e piacere in questa attività. Prof.ssa Dr.ssa Johanna Wanka, Ministra federale dell'Istruzione e della Ricerca. Cari alunni, cari insegnanti, cari genitori, le ScienceOlympiaden rappresentano un'ottima opportunità per mettere alla prova, coltivare e dimostrare il talento scientifico, in modo ancora più intenso e autonomo di quanto sia spesso possibile nelle lezioni ordinarie. Competizioni come le ScienceOlympiaden sostengono i nostri alunni nell'esprimere e sviluppare ulteriormente i loro talenti individuali. Li motivano a raggiungere risultati eccezionali. Ma trasmettono anche il messaggio che la sola partecipazione è già di per sé un valore, indipendentemente dal risultato personale. La Conferenza permanente dei ministri dell'Istruzione e degli Affari culturali raccomanda pertanto con piacere la partecipazione alle varie competizioni delle ScienceOlympiaden. Migliaia di alunni vi partecipano già di anno in anno. Per la sostenibilità futura di un Paese, il sostegno agli alunni di alto rendimento è indispensabile. Pertanto e
 
 **Topic:** [[Fluid Mechanics]], [[Elasticity & Materials]], [[Thermodynamics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Differential Equations (metodo)|Differential Equations]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]

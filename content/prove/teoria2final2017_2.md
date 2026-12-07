@@ -10,6 +10,15 @@ pdf: gare di altri paesi/Brasile/OBF2017_Provas/Teoria2Final2017.pdf
 cluster: Elettromagnetismo
 n_problemi: '4'
 tags:
+  - topic/rotational-dynamics
+  - topic/oscillations-e-waves
+  - topic/newtonian-mechanics
+  - topic/fluid-mechanics
+  - topic/electromagnetic-induction
+  - topic/magnetism
+  - topic/circuits
+  - topic/geometric-optics
+  - topic/wave-optics
   - kg/prova
   - anno/2017
   - paese/Brasile

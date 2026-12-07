@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Brasile 2024 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Brasile 2024 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -39,10 +39,7 @@ para chegar?
 
 <div class="qlang-split" data-lang="it"></div>
 
-- Quesito 1. Uno studente di fisica osserva che sua madre guida a velocità costanti di circa 80 km/h. Quando la macchina passa su una targa che indica che il destino
-E' a 20 chilometri di distanza, stima l'intervallo di tempo rimanente del viaggio. Sapendo che
-il percorso è libero fino alla fine del viaggio, quanto tempo circa, in minuti, manca
-- Per arrivare?
+Domanda 1. Uno studente di fisica osserva che sua madre guida a una velocità approssimativamente costante di 80 km/h. Quando l'auto passa davanti a un cartello che indica che la destinazione è a 20 km di distanza, egli stima l'intervallo di tempo rimanente del viaggio. Sapendo che il percorso è libero fino al termine del viaggio, quanti minuti mancano all'incirca per arrivare?
 - **A.** 10
 - **B.** 15
 - **C.** 25
@@ -54,13 +51,11 @@ il percorso è libero fino alla fine del viaggio, quanto tempo circa, in minuti,
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Risposta:** **B**
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question number one. A physics student observes that his mother drives at an approximate constant speed of 80 km/h. When the car goes through a sign indicating that the destination
-He's 20 kilometers away, he estimates the time interval remaining for the trip. Knowing that
-The route is free until the end of the journey, how long approximately, in minutes, is left
-to get there?
+Question 1. A physics student observes that their mother is driving at an approximately constant speed of 80 km/h. When the car passes a sign indicating that the destination is 20 km away, the student estimates the remaining duration of the trip. Given that the route is clear until the end of the trip, how many minutes, approximately, are left until arrival?
 - **A.** 10
 - **B.** 15
 - **C.** 25
@@ -72,10 +67,11 @@ to get there?
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Answer:** **B**
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Brasile 2024 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Brasile 2024 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -102,11 +98,7 @@ Celsius?
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quesito 2. Una persona che viaggiava negli Stati Uniti sospettava di avere la febbre e aveva bisogno di
-misurare la temperatura corporea. Ha trovato solo termometri su scala Fahrenheit, dove
-le temperature di fusione e di scaldamento dell'acqua sono rispettivamente $32\ ^\circ\text{F}$ e $212\ ^\circ\text{F}$. Quando si misura
-la sua temperatura è stata $100{,}5\ ^\circ\text{F}$. Qual è il valore di questa temperatura, in gradi
-- Celsia?
+Domanda 2. Una persona in viaggio negli Stati Uniti sospettava di avere la febbre e ha dovuto misurarsi la temperatura corporea. Ha trovato solo termometri in scala Fahrenheit, in cui le temperature di fusione ed ebollizione dell'acqua sono rispettivamente $32\ ^\circ\text{F}$ e $212\ ^\circ\text{F}$. Misurandosi la temperatura, ha ottenuto $100{,}5\ ^\circ\text{F}$. Qual è, approssimativamente, il valore di questa temperatura in gradi Celsius?
 - **A.** 37
 - **B.** 38
 - **C.** 39
@@ -118,14 +110,11 @@ la sua temperatura è stata $100{,}5\ ^\circ\text{F}$. Qual è il valore di ques
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Risposta:** **B**
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question two. A person traveling to the US suspected that he had a fever and needed
-measure your body temperature. He only found thermometers on the Fahrenheit scale, where
-The water melting and boiling temperatures are $32\ ^\circ\text{F}$ and $212\ ^\circ\text{F}$ respectively. When measuring
-its temperature was $100{,}5\ ^\circ\text{F}$. What is the value of this temperature, approximately, in degrees
-- What?
+Question 2. A person traveling to the USA suspected they had a fever and needed to measure their body temperature. They could only find thermometers on the Fahrenheit scale, where the melting and boiling points of water are $32\ ^\circ\text{F}$ and $212\ ^\circ\text{F}$, respectively. When they measured their temperature, they got $100{,}5\ ^\circ\text{F}$. What is the approximate value of this temperature in degrees Celsius?
 - **A.** 37
 - **B.** 38
 - **C.** 39
@@ -137,10 +126,11 @@ its temperature was $100{,}5\ ^\circ\text{F}$. What is the value of this tempera
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Answer:** **B**
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Brasile 2024 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Brasile 2024 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -179,12 +169,11 @@ Domanda 3. Una barca parte da un molo e naviga 2 km verso est, poi 4 km verso
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question three. A boat part of a dockyard and sails two kilometers east, then four kilometers to
-North, then five kilometers west. What distance, in km, is it from
-Docking room?
+Question 3. A motorboat departs from a dock and travels 2 km east, then 4 km north, then 5 km west. Approximately how many kilometers is it from the dock?
 - **A.** 3
 - **B.** 4
 - **C.** 5
@@ -196,10 +185,11 @@ Docking room?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Answer:** **C**
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Brasile 2024 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Brasile 2024 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -225,10 +215,7 @@ depois de ter atingido os lados. A velocidade da onda, em m/s, é aproximadament
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quattro. Uma pessoa lança uma pedra em uma piscina quadrada de lado $L = 6{,}00\ \text{m}$ com
-acqua inizialmente tranquilla. La pietra cade verticalmente nel centro della piscina e provoca un
-onde circolari che si diffondono sulla superficie dell'acqua. L'onda raggiunge i vertici della piscina in 0,5 secondi
-dopo aver colpito i lati. La velocità d'onda, in m/s, è approssimativamente:
+Domanda 4. Una persona lancia una pietra in una piscina quadrata con lato $L = 6{,}00\ \text{m}$, con acqua inizialmente calma. La pietra cade verticalmente al centro della piscina e genera un'onda circolare che si propaga sulla superficie dell'acqua. L'onda raggiunge i vertici della piscina 0,5 s dopo aver raggiunto i lati. La velocità dell'onda, in m/s, è approssimativamente:
 - **A.** 1,2
 - **B.** 2,0
 - **C.** 2,4
@@ -240,13 +227,11 @@ dopo aver colpito i lati. La velocità d'onda, in m/s, è approssimativamente:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question four. Uma pessoa lança uma pedra em uma piscina quadrada de lado $L = 6{,}00\ \text{m}$ com
-Initially calm water. The stone falls vertically in the center of the pool and causes a
-a circular wave that spreads over the surface of the water. The wave reaches the peaks of the pool 0.5 s
-After you hit the sides. The speed of the wave in m/s is approximately:
+Question 4. A person throws a stone into a square pool with side $L = 6{,}00\ \text{m}$, where the water is initially still. The stone falls vertically to the center of the pool and creates a circular wave that propagates across the water surface. The wave reaches the corners of the pool 0.5 s after it reaches the sides. The speed of the wave, in m/s, is approximately:
 - **A.** 1,2
 - **B.** 2,0
 - **C.** 2,4
@@ -258,10 +243,11 @@ After you hit the sides. The speed of the wave in m/s is approximately:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Answer:** **C**
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Brasile 2024 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Brasile 2024 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -299,56 +285,39 @@ As afirmações verdadeiras são:
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quinta domanda.
-L'asfalto è un solido o un fluido ad alta viscosità? Per risolvere
-che nel 1927 Thomas Parnell ha fatto un campione di
-asfalto riscaldato in un funile lacratto (chiuso a fondo) e
-L'ha lasciato in riposo per tre anni. Poi ha rimosso la lacera per fargli
-Potrebbe fluire. L'esperimento continua a funzionare. La figura al
-Il lato del 1990, è stato estratto due anni dopo che la settima goccia è caduta.
-Considerate le seguenti affermazioni sull'esperimento:
-Fonte: John Mainstone, University of
-Queensland
-1. Il riscaldamento iniziale dell'asfalto è necessario per ottenere gocciollamento a un certo punto dopo l'apertura del laccio.
-2. L'asfato riscaldato è liquido e il suo flusso attraverso il funile è impedito dal laccio.
-3. Se l'asfalto fosse molto più viscoso a temperatura ambiente, il tempo di
-l'alloggio in fondo al recipiente e l'effettivo inizio dell'esperimento potrebbe essere molto inferiore
-che tre anni.
-Le affermazioni vere sono:
-- **A** tutti
+Domanda 5. L'asfalto è un solido o un fluido ad alta viscosità? Per risolvere questa domanda, nel 1927 Thomas Parnell versò un campione di asfalto riscaldato in un imbuto sigillato (chiuso in basso) e lo lasciò a riposo per 3 anni. Successivamente, rimosse il sigillo affinché potesse fluire. L'esperimento è ancora in corso. La figura accanto, del 1990, fu scattata due anni dopo che la settima goccia fu caduta. Si considerino le seguenti affermazioni riguardo all'esperimento: fonte: John Mainstone, University of Queensland 1. Il riscaldamento iniziale dell'asfalto è necessario affinché, in qualche momento dopo l'apertura del sigillo, si verifichi la gocciolatura. 2. L'asfalto riscaldato è liquido e il suo flusso attraverso l'imbuto è impedito dal sigillo. 3. Se la viscosità dell'asfalto a temperatura ambiente fosse molto minore, il tempo necessario per l'assestamento sul fondo del recipiente e per l'inizio effettivo dell'esperimento potrebbe essere molto inferiore a 3 anni. Le affermazioni vere sono:
+- **A.** tutte
 - **B.** solo 1 e 2
 - **C.** solo 1 e 3
-- **D** solo 2 e 3
-- **E** nessuna
+- **D.** solo 2 e 3
+- **E.** nessuna
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Risposta:** **D**
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 5.
-Is asphalt a solid or a high-viscosity fluid? To address this question, in 1927 Thomas Parnell poured a sample of heated asphalt into a sealed funnel (closed at the bottom) and let it rest for 3 years. Afterwards, he removed the seal to allow flow. The experiment is still ongoing. The figure above, taken in 1990, was photographed two years after the seventh drop fell.
-
-Consider the following statements about the experiment:
-source: John Mainstone, University of Queensland
-
-1. The initial heating of the asphalt is necessary for dripping to occur at some point after opening the seal.
-2. The heated asphalt is liquid, and its flow through the funnel is prevented by the seal.
-3. If the asphalt's viscosity at room temperature were significantly lower, the time required for settling at the bottom of the container and the actual start of the experiment could be much less than 3 years.
-
-The true statements are:
-- **A.** all of them
+Question 5. Is asphalt a solid or a high-viscosity fluid? To address this question, in 1927 Thomas Parnell poured a sample of heated asphalt into a sealed funnel (closed at the bottom) and left it undisturbed for 3 years. Then he removed the seal so that the asphalt could flow. The experiment is still ongoing. The figure alongside, from 1990, was taken two years after the seventh drop fell. Consider the following statements about the experiment: source: John Mainstone, University of Queensland 1. The initial heating of the asphalt is necessary for dripping to occur at some point after the seal is removed. 2. The heated asphalt is liquid, and its flow through the funnel is prevented by the seal. 3. If the viscosity of the asphalt at room temperature were much lower, the time required for it to settle at the bottom of the container and for the experiment to actually begin could be much less than 3 years. The true statements are:
+- **A.** all
 - **B.** only 1 and 2
 - **C.** only 1 and 3
 - **D.** only 2 and 3
 - **E.** none
 
+**Topic:** [[Fluid Mechanics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Answer:** **D**
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Brasile 2024 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica"></span>
+
+<span class="atom-split" id="q06" data-atom="q06" data-title="Brasile 2024 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -376,12 +345,7 @@ Sejam $\mu_A$, $\mu_M$ e $\mu_O$ suas respectivas viscosidades, podemos dizer qu
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quesito 6. La viscosità di un fluido (liquido o gas) è una proprietà che caratterizza
-la sua resistenza al flusso. Più viscoso, meno fluido scorre. Il problema
-In precedenza, abbiamo visto che l'asfalto è un liquido di alta viscosità, perché ci vuole molto tempo per
-Scavare attraverso un funile. Questa proprietà è associata alla grossazza del fluido. Considerate
-la sua esperienza quotidiana con l'acqua, il miele di api (o mela di cana) e l'olio commestibile.
-Se $\mu_A$, $\mu_M$ e $\mu_O$ hanno rispettive viscosità, possiamo dire che:
+Domanda 6. La viscosità di un fluido (liquido o gassoso) è una proprietà che ne caratterizza la resistenza al flusso. Più un fluido è viscoso, meno scorre. Nel problema precedente abbiamo visto che l'asfalto è un liquido di viscosità altissima, poiché impiega molto tempo a scorrere attraverso un imbuto. Popolarmente, questa proprietà viene associata alla consistenza del fluido. Si consideri la propria esperienza quotidiana con l'acqua, il miele d'api (o la melassa di canna) e l'olio commestibile. Siano $\mu_A$, $\mu_M$ e $\mu_O$ le rispettive viscosità; possiamo dire che:
 - **A.** $\mu_A < \mu_M < \mu_O$
 - **B.** $\mu_A < \mu_O < \mu_M$
 - **C.** $\mu_O < \mu_M < \mu_A$
@@ -393,15 +357,11 @@ Se $\mu_A$, $\mu_M$ e $\mu_O$ hanno rispettive viscosità, possiamo dire che:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Risposta:** **B**
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question number six. The viscosity of a fluid (liquid or gas) is a property characteristic of
-its resistance to leakage. The more viscous, the less fluid it leaks. In the Trouble
-As we have seen before, asphalt is a very viscous liquid, because it takes a long time to
-I'm going through a funnel. Popularly, this property is associated with fluid thickness. Consider
-their daily experience with water, honey (or cane molasses) and edible oil.
-If $\mu_A$, $\mu_M$ and $\mu_O$ have their respective viscosities, we can say that:
+Question 6. The viscosity of a fluid (liquid or gas) is a property that characterizes its resistance to flow. The more viscous a fluid is, the less it flows. In the previous problem, we saw that asphalt is a liquid of extremely high viscosity, since it takes a long time to flow through a funnel. Popularly, this property is associated with the thickness of the fluid. Consider your everyday experience with water, bee honey (or cane molasses), and edible oil. Let $\mu_A$, $\mu_M$, and $\mu_O$ be their respective viscosities; we can say that:
 - **A.** $\mu_A < \mu_M < \mu_O$
 - **B.** $\mu_A < \mu_O < \mu_M$
 - **C.** $\mu_O < \mu_M < \mu_A$
@@ -413,10 +373,11 @@ If $\mu_A$, $\mu_M$ and $\mu_O$ have their respective viscosities, we can say th
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Answer:** **B**
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Brasile 2024 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="Brasile 2024 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -442,10 +403,7 @@ não é uma de suas unidades fundamentais, como, por exemplo, são o metro (m), 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quesito 7. Ogni giorno, abbiamo contatto con diverse unità di energia: joule, calorie,
-Quilowattora e BTU. Il joule (J) è la unità di energia nel Sistema Internazionale (SI), ma
-non è una delle sue unità fondamentali, come per esempio sono il metro (m), il chilogrammo
-(kg) e il secondo (s). In termini di queste unità fondamentali, 1 J è equivalente a:
+Domanda 7. Quotidianamente entriamo in contatto con varie unità di energia: joule, caloria, chilowattora e BTU. Il joule (J) è l'unità di energia nel Sistema Internazionale (SI), ma non è una delle sue unità fondamentali, come lo sono, ad esempio, il metro (m), il chilogrammo (kg) e il secondo (s). In termini di queste unità fondamentali, 1 J equivale a:
 - **A.** $\text{kg}\cdot\text{m}^2/\text{s}^3$
 - **B.** $\text{kg}\cdot\text{m}/\text{s}^2$
 - **C.** $\text{kg}\cdot\text{m}^2/\text{s}^2$
@@ -457,13 +415,11 @@ non è una delle sue unità fondamentali, come per esempio sono il metro (m), il
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question seven. Every day we come into contact with several units of energy: joule, calorie,
-kilowatt-hour and BTU. The joule (J) is the unit of energy in the International System (SI), but
-is not one of its fundamental units, as for example are the metre (m), the kilogram
-(kg) and the second (s). In terms of these fundamental units, 1 J is equivalent to:
+Question 7. Every day, we come into contact with various units of energy: the joule, the calorie, the kilowatt-hour, and the BTU. The joule (J) is the unit of energy in the International System of Units (SI), but it is not one of its base units—units such as the metre (m), the kilogram (kg), and the second (s) are base units, for example. In terms of these base units, 1 J is equivalent to:
 - **A.** $\text{kg}\cdot\text{m}^2/\text{s}^3$
 - **B.** $\text{kg}\cdot\text{m}/\text{s}^2$
 - **C.** $\text{kg}\cdot\text{m}^2/\text{s}^2$
@@ -475,10 +431,11 @@ is not one of its fundamental units, as for example are the metre (m), the kilog
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Answer:** **C**
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="Brasile 2024 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="Brasile 2024 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -514,20 +471,7 @@ do brinquedo sobre o carpete?
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 8.
-Un scavatore di giocattoli a motore è
-spostandosi su un pavimento liscio verso
-che si limita a una zona di pavimento carpetato. Ao
-invece di ruote, il giocattolo ha tappe
-a rotaia (come un carro da guerra) e per
-Per fare una curva bisogna cambiare velocità
-di rivestimento relativo tra le tappe. La figura
-rappresenta l'istante in cui il giocattolo (T),
-Dopo aver percorso la traiettoria S, è in procinto di spostarsi sul tappeto (representato
-in verde). Considerando che il contatto della tappa con la tappa rotante fa sì che si
-Si muove più lentamente, come il numero della curva
-puntata che meglio rappresenta la trajectoria
-Il giocattolo sul tappeto?
+Domanda 8. Una scavatrice giocattolo motorizzata si sta spostando su un pavimento liscio in direzione obliqua verso una zona di pavimento rivestito di moquette. Invece delle ruote, il giocattolo ha dei cingoli (come un carro armato) e, per curvare, è necessario modificare la velocità di rotazione relativa tra i cingoli. La figura rappresenta l'istante in cui il giocattolo (T), dopo aver percorso la traiettoria S, sta per muoversi sulla moquette (rappresentata in verde). Considerando che il contatto della moquette con il cingolo fa sì che questo si muova più lentamente, qual è il numero della curva tratteggiata che rappresenta meglio la traiettoria del giocattolo sulla moquette?
 - **A.** 1
 - **B.** 2
 - **C.** 3
@@ -539,23 +483,11 @@ Il giocattolo sul tappeto?
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Risposta:** **B**
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question eight.
-A motorized toy digger is
-moving on a smooth floor in the direction
-It's a flat area. Ao
-Instead of wheels, the toy has mattresses.
-rolling stock (as a war tank) and for
-You have to change the speed to make a curve.
-of a relative rolling capacity between the rails. The figure
-represents the moment when the toy (T),
-having traveled the S trajectory, is about to move over the carpet (represented
-in green). Whereas contact of the carpet with the treadmill causes it to
-Move more slowly, as the number of the curve
-the point that best represents the trajectory
-The toy on the carpet?
+Question 8. A motorized toy excavator is moving across a smooth floor at an oblique angle toward an area of carpeted floor. Instead of wheels, the toy has tracks (like a tank), and to turn, it is necessary to change the relative rolling speed between the tracks. The figure shows the instant when the toy (T), having traveled along path S, is about to move onto the carpet (shown in green). Assuming that contact between the carpet and the track causes the track to move more slowly, which number corresponds to the dashed curve that best represents the toy's path on the carpet?
 - **A.** 1
 - **B.** 2
 - **C.** 3
@@ -567,10 +499,11 @@ The toy on the carpet?
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Answer:** **B**
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="Brasile 2024 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/planet,object/satellite"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="Brasile 2024 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/planet,object/satellite,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -615,6 +548,7 @@ I fenomeni che influenzano il regime delle maree descritto sono:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]], [[Satellite (object)|Satellite]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Risposta:** **B**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -635,10 +569,11 @@ The above phenomena that influence the described tidal regime are:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]], [[Satellite (object)|Satellite]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Answer:** **B**
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="Brasile 2024 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/inclined-plane,object/block"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="Brasile 2024 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/inclined-plane,object/block,topic/conservation-of-energy,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -666,12 +601,7 @@ para realizar a tarefa diretamente ou pelo plano inclinado e que não haja forç
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quessione 10. Una persona vuole sollevare un peso $P$ di una altezza $h$. Lui può fare
-Questo è fatto direttamente (movimento verticale) o usando un piano inclinato. In questo caso, applicare un
-forza lungo il piano inclinato di intensità $F$ per una distanza $d$ fino a quando la carica sale
-fino a un'altezza $h$ ($d > h$). Considera che $W_1$ e $W_2$ sono rispettivamente le energie necessarie
-per svolgere il compito direttamente o per piano inclinato e che non vi siano forze dissipatorie
-(spacciati) Considerando quanto precede, indicare l'alternativa corretta.
+Domanda 10. Una persona vuole sollevare un carico di peso $P$ da un'altezza $h$. Può farlo direttamente (movimento verticale) oppure utilizzando un piano inclinato. In questo caso, applica una forza lungo il piano inclinato di intensità $F$ per una distanza $d$ finché il carico sale fino a un'altezza $h$ ($d > h$). Si consideri che $W_1$ e $W_2$ siano rispettivamente le energie necessarie per svolgere il compito direttamente o tramite il piano inclinato, e che non vi siano forze dissipative (attriti). Considerato quanto esposto, segnare l'alternativa corretta.
 - **A.** $F < P$ e $W_1 < W_2$.
 - **B.** $F < P$ e $W_1 = W_2$.
 - **C.** $F < P$ e $W_1 > W_2$.
@@ -683,15 +613,11 @@ per svolgere il compito direttamente o per piano inclinato e che non vi siano fo
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Inclined Plane (object)|Inclined Plane]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Risposta:** **B**
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question number ten. A person wants to lift a load of $P$ weight of a height $h$. He can do
-This is done directly (vertical movement) or using an inclined plane. In this case, apply a
-force along the inclined plane of intensity $F$ by a distance $d$ until the load rises
-up to a height $h$ ($d > h$). Consider that $W_1$ and $W_2$ are respectively the required energies
-to perform the task directly or on the slope and there are no dissipative forces
-(scoffs) Considering the above, indicate the correct alternative.
+Question 10. A person wants to lift a load weighing $P$ from a height of $h$. They can do this directly (vertical motion) or by using an inclined plane. In the latter case, they apply a force along the inclined plane with a magnitude of $F$ over a distance of $d$ until the load rises to a height of $h$ ($d > h$). Suppose that $W_1$ and $W_2$ are, respectively, the energies required to carry out the task directly or via the inclined plane, and that there are no dissipative forces (frictions). Given the above, select the correct option.
 - **A.** $F < P$ e $W_1 < W_2$.
 - **B.** $F < P$ e $W_1 = W_2$.
 - **C.** $F < P$ e $W_1 > W_2$.
@@ -703,10 +629,11 @@ to perform the task directly or on the slope and there are no dissipative forces
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Inclined Plane (object)|Inclined Plane]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Answer:** **B**
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="Brasile 2024 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="Brasile 2024 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -737,53 +664,39 @@ placas de metal e plástico, podemos afirmar que:
 
 <div class="qlang-split" data-lang="it"></div>
 
-- Quesito 11.
-In un laboratorio a temperatura ambiente controllata ci sono due placche.
-Quadrati che sono stati appoggiati a un banco di legno da tempo.
-Una delle
-Le placche sono di metallo e l'altra di plastica. Uno studente di fisica tende rapidamente i suoi dita
-La piastra di metallo e poi quella di plastica, e ha la sensazione che quella di metallo sia più fredda. Poi,
-Su ogni piastra si pone un cubo di ghiaccio di massa uguale e si osserva che il ghiaccio si scioglie di più
-velocemente sulla targa di metallo. Sejam $T_m$ e $T_p$, respectivamente, as temperaturas iniciais das
-le lastre di metallo e di plastica, possiamo affermare che:
-- **A** $T_m = T_p$ e il metallo è un migliore conduttore di calore rispetto al plastica.
-- **B.** $T_m = T_p$ e o plástico é melhor condutor de calor que o metal.
-- **C** $T_m < T_p$ e il metallo è un migliore conduttore di calore rispetto al plastica.
-- **D.** $T_m < T_p$ e o plástico é melhor condutor de calor que o metal.
-- **E.** $T_m > T_p$ e o metal é melhor condutor de calor que o plástico.
+Domanda 11. In un laboratorio con temperatura ambiente controllata, ci sono due piastre quadrate che da parecchio tempo sono appoggiate su un banco da lavoro di legno. Una delle piastre è di metallo e l'altra è di plastica. Uno studente di fisica appoggia rapidamente le dita sulla piastra di metallo e poi su quella di plastica e ha la sensazione che quella di metallo sia più fredda. Successivamente, su ciascuna piastra pone un cubetto di ghiaccio della stessa massa e osserva che il ghiaccio si scioglie più rapidamente sulla piastra di metallo. Siano $T_m$ e $T_p$, rispettivamente, le temperature iniziali delle piastre di metallo e di plastica; possiamo affermare che:
+- **A.** $T_m = T_p$ e il metallo è un migliore conduttore di calore rispetto alla plastica.
+- **B.** $T_m = T_p$ E il plastica è un migliore conduttore di calore rispetto al metallo.
+- **C.** $T_m < T_p$ e il metallo è un migliore conduttore di calore rispetto alla plastica.
+- **D.** $T_m < T_p$ E il plastica è un migliore conduttore di calore rispetto al metallo.
+- **E.** $T_m > T_p$ e il metallo è un migliore conduttore di calore rispetto alla plastica.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Risposta:** **A**
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question number 11.
-In a controlled room temperature lab there are two plates
-squares that have been supported for a long time on a wooden bench.
-One of the
-The plates are metal and the other is plastic. A physics student quickly bends his fingers
-You get the metal plate and then the plastic plate and you get the feeling that the metal plate is colder. Then,
-On each plate, you put a cube of ice of the same mass and you notice that the ice melts more.
-quickly on the metal plate. Sejam $T_m$ e $T_p$, respectivamente, as temperaturas iniciais das
-metal and plastic plates, we can state that:
-- **A** $T_m = T_p$ and metal is a better heat conductor than plastic.
-- **B.** $T_m = T_p$ e o plástico é melhor condutor de calor que o metal.
-- **C** $T_m < T_p$ and metal is better conductor of heat than plastic.
-- **D.** $T_m < T_p$ e o plástico é melhor condutor de calor que o metal.
-- **E** $T_m > T_p$ and metal is better conductor of heat than plastic.
+Question 11. In a laboratory with controlled room temperature, there are two square plates that have been resting on a wooden bench for quite some time. One of the plates is made of metal and the other is made of plastic. A physics student quickly touches the metal plate with their fingers and then touches the plastic plate, and has the sensation that the metal plate is colder. Afterwards, the student places a cube of ice of the same mass on each plate and observes that the ice melts more quickly on the metal plate. Let $T_m$ and $T_p$ be the initial temperatures of the metal and plastic plates, respectively; we can assert that:
+- **A.** $T_m = T_p$ and metal is a better conductor of heat than plastic.
+- **B.** $T_m = T_p$ And plastic is a better conductor of heat than metal.
+- **C.** $T_m < T_p$ And metal is a better conductor of heat than plastic.
+- **D.** $T_m < T_p$ And plastic is a better conductor of heat than metal.
+- **E.** $T_m > T_p$ And metal is a better conductor of heat than plastic.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Answer:** **A**
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="Brasile 2024 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="Brasile 2024 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,topic/thermodynamics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -816,57 +729,39 @@ As assertivas verdadeiras são:
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 12. Un giorno d'estate uno studente di fisica ha riempito un bicchiere di acqua e con
-- Un paio di cubetti di ghiaccio. Il bicchiere era inizialmente secco e a temperatura ambiente e si è riempito
-attentamente, senza versare, fino al bordo. Inoltre, si è assicurata che nessun cubo
-Il ghiaccio che ha toccato il fondo del bicchiere.
-Dopo qualche istante, ha notato che il bicchiere
-accumulava gocce d'acqua all'esterno e parte del ghiaccio si era fonduta. Considerate le
-le seguenti affermazioni sulla situazione descritta.
-1. C'è stata una condensazione dell'umidità dell'aria nell'esterno del bicchiere.
-2. Il ghiaccio fonduto ha alzato il livello dell'acqua e ha provocato il suo scorrere attraverso il bordo del bicchiere.
-3. L'acqua ha ceduto calore per la fusione del ghiaccio.
-Le vere affermazioni sono:
-- **A** solo 1;
+Domanda 12. In una giornata estiva, una studentessa di fisica riempì un bicchiere d'acqua e con alcuni cubetti di ghiaccio. Inizialmente il bicchiere era asciutto e alla temperatura ambiente, e fu riempito con cura, senza versare nulla, fino all'orlo. Inoltre, si assicurò che nessun cubetto di ghiaccio toccasse il fondo del bicchiere. Dopo qualche istante, osservò che sul lato esterno del bicchiere si formavano gocce d'acqua e che parte del ghiaccio si era sciolta. Si considerino le seguenti affermazioni riguardo alla situazione descritta. 1. Si è verificata la condensazione dell'umidità dell'aria sulla parte esterna del bicchiere. 2. Il ghiaccio sciolto ha innalzato il livello dell'acqua e ha provocato il suo traboccamento oltre l'orlo del bicchiere. 3. L'acqua ha ceduto calore per la fusione del ghiaccio. Le affermazioni vere sono:
+- **A.** solo 1;
 - **B.** solo 2;
 - **C.** solo 1 e 3;
 - **D.** solo 2 e 3;
-- tutti i moneti.
+- **E.** tutte.
 
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 12 On a summer's day, a physics student filled a glass with water and
-A few ice cubes. The glass was initially dry and at room temperature and was filled
-carefully, without spilling, to the edge. Besides, she made sure that no cube
-I'd be touching the bottom of the glass.
-After a few moments, she noticed that the glass
-It was accumulating droplets of water on the outside and that part of the ice had melted. Consider the following:
-the following assertions on the situation described.
-1. There was condensation of the air moisture on the outside of the glass.
-2. The melted ice raised the water level and caused it to flow through the edge of the glass.
-3. Water gave off heat to melt the ice.
-The true assertions are:
-- **A** only 1;
-- **B** only 2;
+Question 12. On a summer day, a physics student filled a glass with water and some ice cubes. The glass was initially dry and at room temperature, and it was carefully filled to the brim without spilling. Furthermore, she made sure that no ice cube touched the bottom of the glass. After a few moments, she observed that water droplets were forming on the outside of the glass and that some of the ice had melted. Consider the following statements about the situation described. 1. Moisture from the air condensed on the outside of the glass. 2. The melted ice raised the water level and caused the water to overflow over the rim of the glass. 3. The water released heat to melt the ice. The true statements are:
+- **A.** only 1;
+- **B.** only 2;
 - **C.** only 1 and 3;
-- **D** only 2 and 3;
-- All of them.
+- **D.** only 2 and 3;
+- **E.** all.
 
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Answer:** **C**
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="Brasile 2024 — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/wheel"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="Brasile 2024 — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/wheel,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -895,13 +790,7 @@ correspondentes grandezas para as rodas externas. É correto afirmar que:
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 13.
-Una macchina sta girando a sinistra su una strada.
-Considerate
-che le ruote della macchina stanno girando senza scivolare e la macchina mantiene la sua velocità di scala
-(velocità) costante durante la curva. Se $\omega_i$ e $\alpha_i$ rispettivamente, la velocità e l'accelerazione
-le angolazioni delle ruote interne (più vicine al centro di curvatura della strada) e $\omega_e$ e $\alpha_e$ le
-le dimensioni corrispondenti alle ruote esterne. È corretto affermare che:
+Domanda 13. Un'automobile sta percorrendo una curva a sinistra su una strada. Si consideri che le ruote dell'automobile girano senza slittare e che l'automobile mantiene costante la sua velocità scalare (la celerità) durante la curva. Siano $\omega_i$ e $\alpha_i$, rispettivamente, la velocità angolare e l'accelerazione angolare delle ruote interne (quelle più vicine al centro di curvatura della strada), e siano $\omega_e$ e $\alpha_e$ le grandezze corrispondenti per le ruote esterne. È corretto affermare che:
 - **A.** $\omega_i < \omega_e$ e $\alpha_i < \alpha_e$.
 - **B.** $\omega_i > \omega_e$ e $\alpha_i > \alpha_e$.
 - **C.** $\omega_i = \omega_e$ e $\alpha_i = \alpha_e = 0$.
@@ -913,16 +802,11 @@ le dimensioni corrispondenti alle ruote esterne. È corretto affermare che:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Wheel (object)|Wheel]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Risposta:** **D**
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question number 13.
-A car is making a left turn on a road.
-Consider
-The wheels of the car are spinning without slipping and the car keeps its speed climbing
-(speed) constant during the curve. The speed and acceleration shall be $\omega_i$ and $\alpha_i$ respectively
-angles of the inner wheels (nearest to the road centre of curvature) and $\omega_e$ and $\alpha_e$
-the corresponding dimensions for the outer wheels. It is correct to state that:
+Question 13. A car is turning left on a road. Suppose the car's wheels are rotating without slipping and the car maintains a constant scalar speed during the turn. Let $\omega_i$ and $\alpha_i$ be, respectively, the angular velocity and angular acceleration of the inner wheels (the ones closest to the center of curvature of the road), and let $\omega_e$ and $\alpha_e$ be the corresponding quantities for the outer wheels. It is correct to state that:
 - **A.** $\omega_i < \omega_e$ e $\alpha_i < \alpha_e$.
 - **B.** $\omega_i > \omega_e$ e $\alpha_i > \alpha_e$.
 - **C.** $\omega_i = \omega_e$ e $\alpha_i = \alpha_e = 0$.
@@ -934,10 +818,11 @@ the corresponding dimensions for the outer wheels. It is correct to state that:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Wheel (object)|Wheel]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Answer:** **D**
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="Brasile 2024 — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/droplet"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="Brasile 2024 — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/droplet,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -968,19 +853,12 @@ observador.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quattro.
-Un arcobaleno è un fenomeno ottico causato dall'incidenza
-della luce solare in goccioline d'acqua sospese in aria. O
-fenomeno che si verifica quando il sole è dietro e sopra
-osservatore, con il sole a bassa altitudine angolare (fine
-o l'inizio della giornata) e con le goccioline di acqua davanti al
-osservatore.
-Considerando i fenomeni ottici all'interno delle goccioline, la migliore spiegazione per la formazione dell'arcobaleno descritta nel testo è:
-- **A.** la refrazione provoca la dispersione e la deviazione della luce verso l'osservatore.
-- **B.** la riflessione provoca la dispersione e la deviazione della luce verso l'osservatore.
-- **C.** la refrazione causa la dispersione della luce e la trasmissione devia la luce verso l'osservatore.
-- **D.** la refrazione causa la dispersione della luce e la riflessione totale devi la luce verso l'osservatore.
-- **E.** la trasmissione causa la dispersione della luce e la riflessione totale devi la luce verso il
+Domanda 14. Un arcobaleno è un fenomeno ottico causato dall'incidenza della luce solare su goccioline d'acqua sospese nell'aria. Il fenomeno si verifica ogni volta che il Sole si trova dietro e sopra l'osservatore, con il Sole a bassa altezza angolare (alla fine o all'inizio della giornata) e con le goccioline d'acqua davanti all'osservatore. Considerando i fenomeni ottici all'interno delle goccioline, la migliore spiegazione per la formazione dell'arcobaleno descritto nel testo è:
+- **A.** La rifrazione provoca la dispersione e la deviazione della luce verso l'osservatore.
+- **B.** La riflessione provoca la dispersione e la deviazione della luce verso l'osservatore.
+- **C.** La rifrazione causa la dispersione della luce, e la trasmissione devia la luce in direzione dell'osservatore.
+- **D.** La rifrazione causa la dispersione della luce, mentre la riflessione totale devia la luce verso l'osservatore.
+- **E.** La trasmissione causa la dispersione della luce, e la riflessione totale devia la luce in direzione del
 osservatore.
 
 **Topic:** [[Geometric Optics]]
@@ -988,33 +866,28 @@ osservatore.
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Droplet (object)|Droplet]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Risposta:** **D**
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question number fourteen.
-A rainbow is an optical phenomenon caused by incidence
-from sunlight to water droplets suspended in the air. O
-This phenomenon occurs whenever the Sun is behind and above the Sun.
-Observer with the Sun at low angular altitude (end
-or early in the day) and with the water droplets in front of the
-The observer.
-Considering the optical phenomena inside the droplets, the best explanation for the rainbow formation described in the text is:
-- **A.** refraction causes the light to disperse and diverge towards the observer.
-- **B.** reflection causes the light to be scattered and deflected towards the observer.
-- **C.** refraction causes the light to disperse and the transmission deflects the light towards the observer.
-- **D.** refraction causes the light to disperse and total reflection diverts the light towards the observer.
-- **E.** transmission causes the light to disperse and the total reflection diverts the light towards the
-The observer.
+Question 14. A rainbow is an optical phenomenon caused by the incidence of sunlight on water droplets suspended in the air. The phenomenon occurs whenever the Sun is behind and above the observer, with the Sun at a low angular altitude (late in the day or early in the day) and with the water droplets in front of the observer. Considering the optical phenomena inside the droplets, the best explanation for the formation of the rainbow described in the text is:
+- **A.** Refraction causes the dispersion and deflection of light toward the observer.
+- **B.** Reflection causes the dispersion and deflection of light toward the observer.
+- **C.** Refraction causes the dispersion of light, and transmission deflects light toward the observer.
+- **D.** Refraction causes the dispersion of light, and total reflection deflects light toward the observer.
+- **E.** Transmission causes the scattering of light, and total reflection deflects light toward the
+observer.
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Droplet (object)|Droplet]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Answer:** **D**
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="Brasile 2024 — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/tank-container"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="Brasile 2024 — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/tank-container,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1038,60 +911,46 @@ ambiente no qual as fotos foram tiradas?
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
 **Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quesito 15.
-Un bicchiere parzialmente pieno di acqua e colorante
-può essere usato come un prumo rudimentare. Guardando il livello dell'acqua, con la bottiglia a riposo,
-si può determinare la direzione verticale. Le figure del
-Il lato mostra foto che sono state prese dalla bottiglia
-a riposo in diverse posizioni. - Le foto
-Le frecce sono state sovrapposte. Quali delle frecce indicano:
-Approximativamente, la direzione verticale e sopra il
-ambiente in cui le foto sono state scattate?
-- **A** solo 2 e 4.
-- **B** solo 2 e 5.
+Domanda 15. Una bottiglia parzialmente piena d'acqua e di colorante può essere usata come piombino rudimentale. Osservando il livello dell'acqua, con la bottiglia in quiete, si può determinare la direzione verticale. Le figure accanto mostrano fotografie scattate della bottiglia in quiete in posizioni diverse. Sulle fotografie sono state sovrapposte delle frecce. Quali delle frecce indicano, approssimativamente, la direzione verticale e verso l'alto dell'ambiente in cui sono state scattate le fotografie?
+- **A.** solo 2 e 4.
+- **B.** solo 2 e 5.
 - **C.** solo 3 e 4.
-- **D** solo 12 e 3.
+- **D.** solo 1, 2 e 3.
 - **E.** solo 1, 3 e 4.
 
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Risposta:** **E**
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question number 15.
-A bottle partially filled with water and dye
-It can be used as a rudimentary plum. Looking at the water level, with the bottle at rest,
-the vertical direction can be determined. The figures in the
-Side shows pictures that were taken from the bottle
-resting in different positions. About the photos
-They've overlaid arrows. Which arrows indicate,
-approximately the vertical direction and up the
-the environment in which the photos were taken?
-- **A** only 2 and 4.
-- **B** only 2 and 5.
-- **C** only 3 and 4.
-- **D** only 12 and 3.
-- **E** only 1, 3 and 4.
+Question 15. A bottle partially filled with water and dye can be used as a rudimentary plumb line. By observing the water level when the bottle is at rest, one can determine the vertical direction. The figures alongside show photographs taken of the bottle at rest in different positions. Arrows have been superimposed on the photographs. Which of the arrows approximately indicate the vertical direction and the upward direction in the environment in which the photographs were taken?
+- **A.** only 2 and 4.
+- **B.** only 2 and 5.
+- **C.** only 3 and 4.
+- **D.** only 1, 2, and 3.
+- **E.** only 1, 3, and 4.
 
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Answer:** **E**
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="Brasile 2024 — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/cylinder,object/rope-string,object/lever"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="Brasile 2024 — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/cylinder,object/rope-string,object/lever,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1119,26 +978,14 @@ www.water-right.com/homeownerresources/how-does-a-well-work
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Cylinder (object)|Cylinder]], [[Rope/String (object)|Rope/String]], [[Lever (object)|Lever]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Rope-String (object)|Rope/String]], [[Lever (object)|Lever]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
 **Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quesito 16.
-La figura mostra un problema manuale. Questo dispositivo era
-utilizzato per ottenere acqua da pozzi prima dell'invenzione delle pompe idrauliche. Il problema è composto da:
-due semplici macchine: una leva e una ruota e un asse.
-Si noti che il giro del cilindro orizzontale fa sì che la
-Se la corda si arronda e solleva il bucato che è bloccato nell'altra
-- L'estremità. Considerate un pozzo con una profondità
-di $h = 6\ \text{m}$ e un cilindro di raggio $r = 10\ \text{cm}$.
-Quanto tempo, in s, una persona impiega per alzare un
-balda d'acqua se si fa un giro completo sulla maniglia a
-ogni 4 secondi.
-Fonte:
-www.water-right.com/homeownerresources/how-does-a-well-work
+Domanda 16. La figura mostra una verricello manuale. Questo dispositivo era piuttosto utilizzato per estrarre acqua dai pozzi prima dell'invenzione delle pompe idrauliche. Il verricello è composto da due macchine semplici: una leva e una ruota e asse. Si noti che la rotazione del cilindro orizzontale fa sì che la corda si avvolga e sollevi il secchio fissato all'altra estremità. Si consideri un pozzo con una profondità di $h = 6\ \text{m}$ e un verricello con un cilindro di raggio $r = 10\ \text{cm}$. Quanto tempo, in s, impiega una persona a sollevare un secchio d'acqua se compie una rotazione completa della manovella ogni 4 s? Fonte: www.water-right.com/homeownerresources/how-does-a-well-work
 - **A.** 12
 - **B.** 20
 - **C.** 40
@@ -1148,30 +995,29 @@ www.water-right.com/homeownerresources/how-does-a-well-work
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Cylinder (object)|Cylinder]], [[Rope/String (object)|Rope/String]], [[Lever (object)|Lever]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Rope-String (object)|Rope/String]], [[Lever (object)|Lever]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 16.
-The figure shows a manual windlass. This device was widely used to draw water from wells before the invention of hydraulic pumps. The windlass consists of two simple machines: a lever and a wheel-and-axle system.
-
-Note that the rotation of the horizontal cylinder causes the rope to wind around it and lift the bucket attached to the other end. Consider a well with depth $h = 6\ \text{m}$ and a windlass with cylinder radius $r = 10\ \text{cm}$.
-
-How long, in seconds, does it take a person to lift a bucket of water if they make one complete turn of the handle every 4 seconds?
-
-Source:
-www.water-right.com/homeownerresources/how-does-a-well-work
-
+Question 16. The figure shows a manual windlass. This device was widely used to draw water from wells before the invention of hydraulic pumps. The windlass consists of two simple machines: a lever and a wheel and axle. Note that the rotation of the horizontal cylinder causes the rope to wind up and lifts the bucket attached to the other end. Consider a well with a depth of $h = 6\ \text{m}$ and a windlass with a cylinder of radius $r = 10\ \text{cm}$. How many seconds does it take for a person to lift a bucket of water if they turn the crank one full revolution every 4 s? Source: www.water-right.com/homeownerresources/how-does-a-well-work
 - **A.** 12
 - **B.** 20
 - **C.** 40
 - **D.** 60
 - **E.** 80
 
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Rope-String (object)|Rope/String]], [[Lever (object)|Lever]]
+**Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Answer:** **C**
 
 
-<span class="atom-split" id="q17" data-atom="q17" data-title="Brasile 2024 — Quesito 17" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/lever,object/cylinder"></span>
+
+<span class="atom-split" id="q17" data-atom="q17" data-title="Brasile 2024 — Quesito 17" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/lever,object/cylinder,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1199,12 +1045,7 @@ balde em equilíbrio estático?
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 17. Riconsiderate il problema della questione precedente con cilindro di raggio $r = 10$
-cm e una maniglia con una canna di lunghezza $L = 30\ \text{cm}$. La canna della manivela è la
-un pezzo che collega l'asse di rotazione del turbato al tubo dove la persona applica la forza necessaria per
-- Azionarlo. Supponiamo che una persona interrompa l'ascensione di un vascello di acqua di massa totale
-de 12 kg. Qual è la forza minima, in N, che la persona deve applicare alla maniglia per sostenere il
-un bucato in equilibrio statico?
+Domanda 17. Si consideri di nuovo il verricello della domanda precedente, con un cilindro di raggio $r = 10$ cm e una manovella con una leva di lunghezza $L = 30\ \text{cm}$. La leva della manovella è il componente che collega l'asse di rotazione del verricello al tubo in cui la persona applica la forza necessaria per azionarlo. Si supponga che una persona interrompa la salita di un secchio d'acqua con massa totale di 12 kg. Qual è la forza minima, in N, che la persona deve applicare alla manovella per sostenere il secchio in equilibrio statico?
 - **A.** 20
 - **B.** 40
 - **C.** 60
@@ -1216,15 +1057,11 @@ un bucato in equilibrio statico?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Lever (object)|Lever]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Risposta:** **B**
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question number 17. Consider again the problem of the previous question with radius cylinder $r = 10$
-cm and a handle with a length of $L = 30\ \text{cm}$. The handle rod is the
-piece that connects the rotation shaft of the trough to the tube where the person applies the force necessary to
-I'm going to start it. Suppose a person stops climbing a bucket of water with full mass
-de 12 kg. What is the minimum force, in N, that a person must apply to the crank to support the
-bucket in static equilibrium?
+Question 17. Consider again the winch from the previous question, with a cylinder of radius $r = 10$ cm and a crank with a rod of length $L = 30\ \text{cm}$. The crank rod is the part that connects the winch's rotation axis to the tube where the person applies the force needed to operate the winch. Suppose a person halts the ascent of a bucket of water with a total mass of 12 kg. What is the smallest force, in N, that the person must apply to the crank to hold the bucket in static equilibrium?
 - **A.** 20
 - **B.** 40
 - **C.** 60
@@ -1236,10 +1073,11 @@ bucket in static equilibrium?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Lever (object)|Lever]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Answer:** **B**
 
 
 
-<span class="atom-split" id="q18" data-atom="q18" data-title="Brasile 2024 — Quesito 18" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/lens"></span>
+<span class="atom-split" id="q18" data-atom="q18" data-title="Brasile 2024 — Quesito 18" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/lens,topic/geometric-optics,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1272,23 +1110,16 @@ energia luminosa absorvida e a temperatura do papel atingirem seus respectivos l
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 18.
-In caso di emergenza, un lucchetto (lente di aumento) può essere utilizzato per
-Usato per accendere un fuoco in un giorno sole. Considerate una situazione in cui i raggi solari
-incidono perpendicularmente al piano della lente. Se il foglio è posizionato a una certa distanza dalla lente, si verifica:
-la formazione di un cerchio luminoso di luce al centro della
-ombra della luccia (vedere figura). Dopo un po' di tempo, il
-il carta viene bruciata. Considerando questa situazione,
-è corretto affermare che:
-(a) La luccia moltiplica l'energia solare incidente e l'incendio del foglio si verifica quando l'energia
-la luce assorbita raggiunge un limite.
-- **B.** La luccia moltiplica l'energia solare incidente e l'incendio del carta si verifica quando la temperatura del carta raggiunge un limite.
-- **C.** La lupa concentra (focalizza) l'energia solare incidente e l'incendio del foglio si verifica quando
-l'energia luminosa assorbita raggiunge un limite.
-(d) La luccia concentra (focalizza) l'energia solare incidente e l'incendio del foglio si verifica quando
-la temperatura della carta raggiunge un limite.
-(e) La luccia concentra (focalizza) l'energia solare incidente e l'incendio del foglio si verifica quando la luce si accende.
-la luce assorbita e la temperatura del foglio raggiungono i loro limiti.
+Domanda 18. In caso di emergenza, una lente d'ingrandimento può essere usata per accendere un falò in una giornata soleggiata. Si consideri una situazione in cui i raggi solari incidono perpendicolarmente al piano della lente d'ingrandimento. Se la carta viene posizionata a una certa distanza dalla lente d'ingrandimento, al centro dell'ombra della lente si forma un cerchio luminoso di luce (vedi figura). Dopo qualche tempo, la carta prende fuoco. Considerando questa situazione, è corretto affermare che:
+(a) La lente moltiplica l'energia solare incidente, e l'ignizione della carta avviene quando l'energia
+La luce assorbita raggiunge una soglia.
+- **B.** La lupa moltiplica l'energia solare incidente, e l'ignizione della carta avviene quando la temperatura della carta raggiunge una soglia.
+- **C.** Una lente concentra (focalizza) l'energia solare incidente e l'ignizione della carta avviene quando
+che l'energia luminosa assorbita raggiunga una soglia.
+(d) Una lente concentra (focalizza) l'energia solare incidente, e l'accensione della carta avviene quando
+Quando la temperatura della carta raggiunge una soglia.
+(e) Una lente concentra (focalizza) l'energia solare incidente e l'ignizione della carta avviene quando la
+l'energia luminosa assorbita e la temperatura della carta raggiungano i rispettivi limiti.
 
 **Topic:** [[Geometric Optics]], [[Thermodynamics]]
 **Metodi:** [[Ray Tracing (metodo)|Ray Tracing]], [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]]
@@ -1298,23 +1129,16 @@ la luce assorbita e la temperatura del foglio raggiungono i loro limiti.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question number 18.
-In case of emergency a magnifying glass (growth lens) can be used to
-It's used to light a fire on a sunny day. Consider a situation where the sun's rays
-They are perpendicular to the plane of the lens. If the paper is positioned at a certain distance from the magnifying glass, it occurs
-The formation of a bright circle of light at the center of the
-shadow of the magnifying glass (see figure). After some time, the
-paper is burned. In view of this situation,
-it is correct to state that:
-(a) The magnifying glass multiplies the incident solar energy and the ignition of the paper occurs when the energy is
-absorbed light reaching a threshold.
-The magnifying glass multiplies the incident solar energy and the paper ignites when the paper temperature reaches a threshold.
-- **C.** The magnifying glass concentrates (focuses) the incident solar energy and the paper ignites when the light is turned on.
+Question 18. In an emergency, a magnifying glass (magnification lens) can be used to start a fire on a sunny day. Consider a situation in which the sun's rays fall perpendicularly to the plane of the magnifying glass. If the paper is placed at a certain distance from the magnifying glass, a bright circle of light forms at the center of the magnifying glass's shadow (see figure). After some time, the paper catches fire. Given this situation, it is correct to state that:
+(a) A magnifying glass multiplies the incident solar energy, and the paper ignites when the energy
+Absorbed luminous flux reaching a threshold.
+- **B.** A magnifying lens multiplies the incident solar energy, and the paper ignites when its temperature reaches a threshold.
+- **C.** A magnifying glass concentrates (focuses) the incident solar energy, and the paper ignites when
 The absorbed light energy reaches a threshold.
-(d) The magnifying glass concentrates (focuses) the incident solar energy and the paper ignites when
-the temperature of the paper reaches a threshold.
-(e) The magnifying glass concentrates (focuses) the incident solar energy and the ignition of the paper occurs when the
-absorbed light energy and the paper temperature reach their respective thresholds.
+(d) A magnifying lens concentrates (focuses) the incident solar energy, and the paper ignites when
+The temperature of the paper reaches a threshold.
+(e) A magnifying lens concentrates (focuses) the incident solar energy, and the paper ignites when the
+the absorbed light energy and the paper temperature reach their respective thresholds.
 
 **Topic:** [[Geometric Optics]], [[Thermodynamics]]
 **Metodi:** [[Ray Tracing (metodo)|Ray Tracing]], [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]]
@@ -1324,7 +1148,7 @@ absorbed light energy and the paper temperature reach their respective threshold
 
 
 
-<span class="atom-split" id="q19" data-atom="q19" data-title="Brasile 2024 — Quesito 19" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/projectile"></span>
+<span class="atom-split" id="q19" data-atom="q19" data-title="Brasile 2024 — Quesito 19" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/projectile,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1350,10 +1174,7 @@ parafuso é $V_f/2$. É correto afirmar que:
 
 <div class="qlang-split" data-lang="it"></div>
 
-- Quesito 19. Un chiodo si sgancia dal alto di un vetro di un edificio di $h$ e cade
-sotto l'esclusiva azione della gravità. Ele atinge o solo no instante $t_f$ com velocidade $V_f$. Che siano
-$t_a$ il momento in cui lo scalo è a un'altezza $h/2$ e $t_b$ il momento in cui la velocità del
-il parafuso è $V_f/2$. È corretto affermare che:
+Domanda 19. Una vite si stacca dalla sommità di una grondaia di un edificio alto $h$ e cade sotto l'azione esclusiva della gravità. Raggiunge il suolo nell'istante $t_f$ con velocità $V_f$. Siano $t_a$ l'istante in cui la vite si trova a un'altezza $h/2$ e $t_b$ l'istante in cui la velocità della vite è $V_f/2$. È corretto affermare che:
 - **A.** $t_b = t_a$ e $t_b = t_f/2$.
 - **B.** $t_b = t_a$ e $t_b < t_f/2$.
 - **C.** $t_b = t_a$ e $t_b > t_f/2$.
@@ -1365,20 +1186,27 @@ il parafuso è $V_f/2$. È corretto affermare che:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Risposta:** **D**
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 19. A screw detaches from the top edge of a building of height $h$ and falls under the exclusive action of gravity. It hits the ground at time $t_f$ with velocity $V_f$. Let
-$t_a$ be the instant when the screw is at height $h/2$ and $t_b$ the instant when the screw's velocity is $V_f/2$. It is correct to state that:
-- **A.** $t_b = t_a$ and $t_b = t_f/2$.
-- **B.** $t_b = t_a$ and $t_b < t_f/2$.
-- **C.** $t_b = t_a$ and $t_b > t_f/2$.
-- **D.** $t_b < t_a$ and $t_b = t_f/2$.
-- **E.** $t_b > t_a$ and $t_b = t_f/2$.
+Question 19. A screw comes loose from the top of the eaves of a building of height $h$ and falls under the sole action of gravity. It reaches the ground at time $t_f$ with velocity $V_f$. Let $t_a$ be the instant at which the screw is at a height $h/2$, and let $t_b$ be the instant at which the screw's velocity is $V_f/2$. It is correct to state that:
+- **A.** $t_b = t_a$ e $t_b = t_f/2$.
+- **B.** $t_b = t_a$ e $t_b < t_f/2$.
+- **C.** $t_b = t_a$ e $t_b > t_f/2$.
+- **D.** $t_b < t_a$ e $t_b = t_f/2$.
+- **E.** $t_b > t_a$ e $t_b = t_f/2$.
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Projectile (object)|Projectile]]
+**Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Answer:** **D**
 
 
 
-<span class="atom-split" id="q20" data-atom="q20" data-title="Brasile 2024 — Quesito 20" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/ball,object/spring"></span>
+<span class="atom-split" id="q20" data-atom="q20" data-title="Brasile 2024 — Quesito 20" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/ball,object/spring,topic/conservation-of-energy,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1418,25 +1246,8 @@ As afirmativas verdadeiras são:
 
 <div class="qlang-split" data-lang="it"></div>
 
-- Quessione 20.
-La gomma è un materiale che immagazzina energia potenziale elastica quando
-distorta in modo analogo a una mola. Considerate una piccola palla di gomma che è
-abbandonata dal riposo su un pavimento rigido. La figura rappresenta la palla durante l'impatto con
-Il pavimento. L'impatto (quick of the ball) non è istantaneo, ma dura un intervallo
-di tempo $\tau$ dell'ordine dei millisecondi. Nella figura, $t_i$ è l'istante in cui la palla tocca il pavimento
-con velocità $\vec{V}_i$ verso il basso. A $t_i \leq t \leq t_i + \tau/2$ la palla si compresse sul suolo. Em
-approssimativamente $t_i + \tau/2$ la deformazione della palla è massima e la velocità del suo centro di
-massa è nulla. All'intervallo $t_i + \tau/2 < t < t_f$, la palla si estende. Em $t_f$ ela volta à sua forma
-la velocità del suo centro di massa diventa $\vec{V}_f$ in alto.
-Considerando che la velocità dopo il collaggio è leggermente inferiore a prima, cioè $|\vec{V}_f| =
-0{,}95\,|\vec{V}_i|$, analizzare le seguenti affermazioni:
-1. L'intervallo $t_i < t < t_i + \tau/2$ è prevalentemente di conversione di energia cinetica in
-energia potenziale elastica.
-2. Il pavimento rigido accumula l'energia necessaria per lanciare la palla di nuovo in alto.
-3. Il sistema non è conservatore. Ogni colpissione della palla con il pavimento è parte dell'energia meccanica.
-si trasforma in energia termica.
-Le affermazioni vere sono:
-- **A** solo 1;
+Domanda 20. La gomma è un materiale che immagazzina energia potenziale elastica quando viene deformata in modo analogo a una molla. Si consideri una piccola palla di gomma lasciata cadere da ferma su un pavimento rigido. La figura rappresenta la palla durante l'urto con il pavimento. L'urto (il rimbalzo della palla), pur essendo rapido, non è istantaneo: dura un intervallo di tempo $\tau$ dell'ordine dei millisecondi. Nella figura, $t_i$ è l'istante in cui la palla tocca il pavimento con una velocità $\vec{V}_i$ rivolta verso il basso. Da $t_i \leq t \leq t_i + \tau/2$ la palla si comprime contro il suolo. In circa $t_i + \tau/2$ la deformazione della palla è massima e la velocità del suo centro di massa è nulla. Nell'intervallo $t_i + \tau/2 < t < t_f$ la palla si distende. In $t_f$ essa torna alla sua forma originale e la velocità del suo centro di massa diventa $\vec{V}_f$ rivolta verso l'alto. Considerando che la rapidità dopo l'urto è leggermente inferiore a quella precedente, cioè $|\vec{V}_f| = 0{,}95|\vec{V}_i|$, analizzare le seguenti affermazioni: 1. Nell'intervallo $t_i < t < t_i + \tau/2$ avviene prevalentemente la conversione dell'energia cinetica in energia potenziale elastica. 2. Il pavimento rigido accumula l'energia necessaria per lanciare di nuovo la palla verso l'alto. 3. Il sistema non è conservativo. A ogni urto della palla con il pavimento, una parte dell'energia meccanica viene trasformata in energia termica. Le affermazioni vere sono:
+- **A.** solo 1;
 - **B.** solo 2;
 - **C.** solo 3;
 - **D.** solo 1 e 2;
@@ -1447,19 +1258,20 @@ Le affermazioni vere sono:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Risposta:** **E**
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 20.
-Rubber is a material that stores elastic potential energy when deformed in a manner analogous to a spring. Consider a small rubber ball that is released from rest onto a rigid floor. The figure represents the ball during the collision with the floor. The collision (the ball's bounce), although fast, is not instantaneous; it lasts a time interval $\tau$ on the order of milliseconds. In the figure, $t_i$ is the instant at which the ball touches the floor with velocity $\vec{V}_i$ downward. From $t_i \leq t \leq t_i + \tau/2$ the ball compresses against the ground. At approximately $t_i + \tau/2$ the deformation of the ball is maximum and the velocity of its center of mass is zero. In the interval $t_i + \tau/2 < t < t_f$, the ball extends. At $t_f$ it returns to its original shape and the velocity of its center of mass becomes $\vec{V}_f$ upward.
-Considering that the speed after the collision is slightly less than before, that is, $|\vec{V}_f| =
-0{,}95|\vec{V}_i|$, analyze the following statements:
-1. In the interval $t_i < t < t_i + \tau/2$ there is predominantly conversion of kinetic energy into elastic potential energy.
-2. The rigid floor accumulates the energy necessary to launch the ball upward again.
-3. The system is not conservative. With each collision of the ball with the floor, part of the mechanical energy is transformed into thermal energy.
-The true statements are:
+Question 20. Rubber is a material that stores elastic potential energy when deformed in a manner analogous to a spring. Consider a small rubber ball that is released from rest onto a rigid floor. The figure shows the ball during its collision with the floor. The collision (the ball's bounce) is, despite being rapid, not instantaneous; it lasts for a time interval $\tau$ on the order of milliseconds. In the figure, $t_i$ is the instant at which the ball touches the floor with a downward velocity $\vec{V}_i$. From $t_i \leq t \leq t_i + \tau/2$, the ball compresses against the ground. At approximately $t_i + \tau/2$, the ball's deformation is maximum and its center-of-mass velocity is zero. During the interval $t_i + \tau/2 < t < t_f$, the ball expands. At $t_f$, it returns to its original shape, and its center-of-mass velocity becomes $\vec{V}_f$ upward. Assuming that the speed after the collision is slightly less than before, namely $|\vec{V}_f| = 0{,}95|\vec{V}_i|$, analyze the following statements: 1. During the interval $t_i < t < t_i + \tau/2$, there is predominantly conversion of kinetic energy into elastic potential energy. 2. The rigid floor accumulates the energy needed to launch the ball back upward. 3. The system is not conservative. With each collision of the ball with the floor, part of the mechanical energy is converted into thermal energy. The true statements are:
 - **A.** only 1;
 - **B.** only 2;
 - **C.** only 3;
 - **D.** only 1 and 2;
 - **E.** only 1 and 3;
+
+**Topic:** [[Conservation of Energy]], [[Elasticity & Materials]]
+**Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Ball (object)|Ball]], [[Spring (object)|Spring]]
+**Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Answer:** **E**

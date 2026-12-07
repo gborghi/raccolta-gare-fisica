@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2006 · Fase 1 · 3ª serie — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/mirror"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2006 · Fase 1 · 3ª serie — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/mirror,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -74,15 +74,13 @@ La sequenza corretta è data da:
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1jSh6kbg4EMe8z-l0okHGfGXi-TzGPCmZ/view)
+**Risposta:** **E**
 
 <div class="qlang-split" data-lang="en"></div>
 
-01) The diagram represents two flat mirrors $E_1$ and $E_2$ perpendicular to each other, a point source of light positioned at point A and the path trace of two light rays 1 and 2 contained in a plane perpendicular to the mirrors. Mark with V the true propositions or with F the false propositions.
+01) The diagram shows two plane mirrors $E_1$ and $E_2$ perpendicular to each other, a point-like light source located at point A, and the path of two light rays 1 and 2 lying in a plane perpendicular to the mirrors. Mark the true propositions with V and the false ones with F.
 
-(ii) The intersection between rays 2 and 4 in no way prevents their free passage.
-(b) Point B marks the position of the virtual image of the object in A.
-() Rays 5 and 6 have the intersection point C, image, for $E_2$, of the object in B.
-() Rays 5 and 6 are coplanar to each other
+( ) The intersection of rays 2 and 4 in no way impedes their free path. ( ) Point B marks the position of the virtual image of the object at A. ( ) Rays 5 and 6 intersect at point C, which is, for $E_2$, the image of the object at B. ( ) Rays 5 and 6 are coplanar with each other
 
 The correct sequence is given by:
 
@@ -102,10 +100,11 @@ The correct sequence is given by:
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1jSh6kbg4EMe8z-l0okHGfGXi-TzGPCmZ/view)
+**Answer:** **E**
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2006 · Fase 1 · 3ª serie — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2006 · Fase 1 · 3ª serie — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -142,6 +141,7 @@ The correct sequence is given by:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1jSh6kbg4EMe8z-l0okHGfGXi-TzGPCmZ/view)
+**Risposta:** **A**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -158,10 +158,11 @@ The correct sequence is given by:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1jSh6kbg4EMe8z-l0okHGfGXi-TzGPCmZ/view)
+**Answer:** **A**
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2006 · Fase 1 · 3ª serie — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/block,object/inclined-plane"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2006 · Fase 1 · 3ª serie — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/block,object/inclined-plane,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -206,6 +207,7 @@ In tale situazione si può affermare che:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1jSh6kbg4EMe8z-l0okHGfGXi-TzGPCmZ/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -226,10 +228,11 @@ In this respect, it can be stated that:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1jSh6kbg4EMe8z-l0okHGfGXi-TzGPCmZ/view)
+**Answer:** **C**
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2006 · Fase 1 · 3ª serie — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2006 · Fase 1 · 3ª serie — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/wave-optics,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -266,6 +269,7 @@ In this respect, it can be stated that:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1jSh6kbg4EMe8z-l0okHGfGXi-TzGPCmZ/view)
+**Risposta:** **E**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -282,10 +286,11 @@ In this respect, it can be stated that:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1jSh6kbg4EMe8z-l0okHGfGXi-TzGPCmZ/view)
+**Answer:** **E**
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2006 · Fase 1 · 3ª serie — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2006 · Fase 1 · 3ª serie — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/fluid-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -326,6 +331,7 @@ In realtà, quando si alza, il pallone ha la sua energia potenziale gravitaziona
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1jSh6kbg4EMe8z-l0okHGfGXi-TzGPCmZ/view)
+**Risposta:** **D**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -344,10 +350,11 @@ In fact, when the balloon rises, its gravitational potential energy is reduced b
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1jSh6kbg4EMe8z-l0okHGfGXi-TzGPCmZ/view)
+**Answer:** **D**
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2006 · Fase 1 · 3ª serie — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/pendulum,object/electron"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2006 · Fase 1 · 3ª serie — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/pendulum,object/electron,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -402,7 +409,7 @@ In fact, when the balloon rises, its gravitational potential energy is reduced b
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2006 · Fase 1 · 3ª serie — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/heat-engine"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2006 · Fase 1 · 3ª serie — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/heat-engine,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -439,10 +446,11 @@ In fact, when the balloon rises, its gravitational potential energy is reduced b
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Heat Engine (object)|Heat Engine]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1jSh6kbg4EMe8z-l0okHGfGXi-TzGPCmZ/view)
+**Risposta:** **A**
 
 <div class="qlang-split" data-lang="en"></div>
 
-07) Admit the existence of a completely enclosed room and that it does not allow heat to be exchanged with the outside. Since its interior is at 25°C, one student suggested, to "cool the environment", that a refrigerator be placed inside this enclosure and remain connected with its door fully open. The total thermal capacity of this room and everything inside it can be considered to be equal to 60 kJ/°C and the refrigerator has an electrical power consumption equal to 400 W. For cooling, the refrigerator takes out 200 J of thermal energy per second. After five minutes the temperature of this room will be at a theoretical value of:
+07) Assume that there exists a completely sealed room that does not allow heat to be exchanged with the outside. Since its interior is at 25°C, a student suggested, in order to "cool the environment," that a refrigerator be placed inside this room and left running with its door fully open. The total heat capacity of this room, including everything inside it, can be taken as equal to 60 kJ/°C, and the refrigerator has an electrical power consumption of 400 W. For cooling to occur, the refrigerator removes 200 J of thermal energy per second. After 5 min, the temperature of this room will have a theoretical value equal to:
 
 - **A.** 27°C
 - **B.** 26°C
@@ -455,10 +463,11 @@ In fact, when the balloon rises, its gravitational potential energy is reduced b
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Heat Engine (object)|Heat Engine]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1jSh6kbg4EMe8z-l0okHGfGXi-TzGPCmZ/view)
+**Answer:** **A**
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2006 · Fase 1 · 3ª serie — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2006 · Fase 1 · 3ª serie — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -495,6 +504,7 @@ In fact, when the balloon rises, its gravitational potential energy is reduced b
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1jSh6kbg4EMe8z-l0okHGfGXi-TzGPCmZ/view)
+**Risposta:** **B**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -511,10 +521,11 @@ In fact, when the balloon rises, its gravitational potential energy is reduced b
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1jSh6kbg4EMe8z-l0okHGfGXi-TzGPCmZ/view)
+**Answer:** **B**
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2006 · Fase 1 · 3ª serie — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/cart"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2006 · Fase 1 · 3ª serie — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/cart,topic/newtonian-mechanics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -561,6 +572,7 @@ In fact, when the balloon rises, its gravitational potential energy is reduced b
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cart (object)|Cart]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1jSh6kbg4EMe8z-l0okHGfGXi-TzGPCmZ/view)
+**Risposta:** **B**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -582,10 +594,11 @@ In fact, when the balloon rises, its gravitational potential energy is reduced b
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cart (object)|Cart]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1jSh6kbg4EMe8z-l0okHGfGXi-TzGPCmZ/view)
+**Answer:** **B**
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2006 · Fase 1 · 3ª serie — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/disk"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2006 · Fase 1 · 3ª serie — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/disk,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -622,6 +635,7 @@ In fact, when the balloon rises, its gravitational potential energy is reduced b
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Disk (object)|Disk]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1jSh6kbg4EMe8z-l0okHGfGXi-TzGPCmZ/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -638,10 +652,11 @@ In fact, when the balloon rises, its gravitational potential energy is reduced b
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Disk (object)|Disk]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1jSh6kbg4EMe8z-l0okHGfGXi-TzGPCmZ/view)
+**Answer:** **C**
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2006 · Fase 1 · 3ª serie — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/gas"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2006 · Fase 1 · 3ª serie — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/gas,topic/oscillations-e-waves,topic/kinetic-theory"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -682,6 +697,7 @@ I termini utilizzati sono rispettivamente:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1jSh6kbg4EMe8z-l0okHGfGXi-TzGPCmZ/view)
+**Risposta:** **A**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -700,10 +716,11 @@ The terms used are respectively:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1jSh6kbg4EMe8z-l0okHGfGXi-TzGPCmZ/view)
+**Answer:** **A**
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2006 · Fase 1 · 3ª serie — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2006 · Fase 1 · 3ª serie — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -740,6 +757,7 @@ The terms used are respectively:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1jSh6kbg4EMe8z-l0okHGfGXi-TzGPCmZ/view)
+**Risposta:** **E**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -756,10 +774,11 @@ The terms used are respectively:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1jSh6kbg4EMe8z-l0okHGfGXi-TzGPCmZ/view)
+**Answer:** **E**
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="OBF 2006 · Fase 1 · 3ª serie — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/lever"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="OBF 2006 · Fase 1 · 3ª serie — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/lever,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -808,6 +827,7 @@ La pressione minima che taglia un determinato filo da schiacciamento è pari a $
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Lever (object)|Lever]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1jSh6kbg4EMe8z-l0okHGfGXi-TzGPCmZ/view)
+**Risposta:** **D**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -830,10 +850,11 @@ The minimum pressure cutting a particular wire by crushing is $1,3 \times 10^9$ 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Lever (object)|Lever]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1jSh6kbg4EMe8z-l0okHGfGXi-TzGPCmZ/view)
+**Answer:** **D**
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="OBF 2006 · Fase 1 · 3ª serie — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/gas"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="OBF 2006 · Fase 1 · 3ª serie — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/gas,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -892,26 +913,25 @@ Solo che non è corretto:
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1jSh6kbg4EMe8z-l0okHGfGXi-TzGPCmZ/view)
+**Risposta:** **B**
 
 <div class="qlang-split" data-lang="en"></div>
 
-14) Analyze the statements made regarding the phases of carbon dioxide (carbon gas) from the phase diagram of this substance that is represented.
+14) Analyze the statements made regarding the phases of carbon dioxide (carbonic gas) based on the phase diagram of this substance that is shown.
 
-I - Placing $\text{CO}_2$ to −90°C in an open container at sea level and 20°C, it will melt, moving to the liquid phase when it reaches the temperature of −78°C.
-In an environment where the pressure is equal to 5 atm and the temperature is equal to 0°C, $\text{CO}_2$ shall be in the gas phase.
-III - By compressing $\text{CO}_2$ to 40°C from the pressure of 1 atm to 80 atm it will always maintain its gaseous phase.
+I - When $\text{CO}_2$ a −90°C is placed in an open container at sea level and at 20°C, it will melt and transition to the liquid phase when it reaches a temperature of −78°C. II - In an environment where the pressure is 5 atm and the temperature is 0°C, the $\text{CO}_2$ will be in the gaseous phase. III - When $\text{CO}_2$ at 40°C is compressed from a pressure of 1 atm to 80 atm, it will always remain in its gaseous phase.
 
-Only the following statement is correct:
+Only the statement(s) below is/are correct:
 
 - **A.** I
-- **B** II and III
-- **C** III
-- **D.** I e II
+- **B.** II and III
+- **C.** III
+- **D.** I and II
 - **E.** II
 
 <!--fig:start-->
 ![[_attachments/OBF2006_1Fase_3serie_prova/OBF2006_1Fase_3serie_prova_p4_f4.png]]
-The following table shows the results of the calculation of the CO2 emissions from the production of the product:
+*Phase diagram of CO2*
 <!--fig:end-->
 
 **Topic:** [[Thermodynamics]]
@@ -919,10 +939,11 @@ The following table shows the results of the calculation of the CO2 emissions fr
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1jSh6kbg4EMe8z-l0okHGfGXi-TzGPCmZ/view)
+**Answer:** **B**
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="OBF 2006 · Fase 1 · 3ª serie — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/mirror"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="OBF 2006 · Fase 1 · 3ª serie — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/mirror,topic/geometric-optics,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -985,6 +1006,7 @@ IV - Il studente non sentirà freddo se il ghiaccio è al posto della fiamma per
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1jSh6kbg4EMe8z-l0okHGfGXi-TzGPCmZ/view)
+**Risposta:** **D**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -1014,10 +1036,11 @@ The following table shows the results of the calculation of the total value of t
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1jSh6kbg4EMe8z-l0okHGfGXi-TzGPCmZ/view)
+**Answer:** **D**
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="OBF 2006 · Fase 1 · 3ª serie — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="OBF 2006 · Fase 1 · 3ª serie — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1066,6 +1089,7 @@ Questa non è corretta, non è affermativa:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1jSh6kbg4EMe8z-l0okHGfGXi-TzGPCmZ/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -1088,10 +1112,11 @@ This is not correct and is not affirmative
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1jSh6kbg4EMe8z-l0okHGfGXi-TzGPCmZ/view)
+**Answer:** **C**
 
 
 
-<span class="atom-split" id="q17" data-atom="q17" data-title="OBF 2006 · Fase 1 · 3ª serie — Quesito 17" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q17" data-atom="q17" data-title="OBF 2006 · Fase 1 · 3ª serie — Quesito 17" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1130,6 +1155,7 @@ A partire da tale osservazione e prendendo la velocità di diffusione del suono 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1jSh6kbg4EMe8z-l0okHGfGXi-TzGPCmZ/view)
+**Risposta:** **A**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -1147,10 +1173,11 @@ From this observation and taking the speed of propagation of sound as 340 m/s, t
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1jSh6kbg4EMe8z-l0okHGfGXi-TzGPCmZ/view)
+**Answer:** **A**
 
 
 
-<span class="atom-split" id="q18" data-atom="q18" data-title="OBF 2006 · Fase 1 · 3ª serie — Quesito 18" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q18" data-atom="q18" data-title="OBF 2006 · Fase 1 · 3ª serie — Quesito 18" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1189,6 +1216,7 @@ Le espressioni che completano correttamente le lacune sono rispettivamente:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1jSh6kbg4EMe8z-l0okHGfGXi-TzGPCmZ/view)
+**Risposta:** **E**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -1206,10 +1234,11 @@ The expressions correctly filling the gaps are respectively:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1jSh6kbg4EMe8z-l0okHGfGXi-TzGPCmZ/view)
+**Answer:** **E**
 
 
 
-<span class="atom-split" id="q19" data-atom="q19" data-title="OBF 2006 · Fase 1 · 3ª serie — Quesito 19" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/pendulum"></span>
+<span class="atom-split" id="q19" data-atom="q19" data-title="OBF 2006 · Fase 1 · 3ª serie — Quesito 19" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/pendulum,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1246,6 +1275,7 @@ The expressions correctly filling the gaps are respectively:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1jSh6kbg4EMe8z-l0okHGfGXi-TzGPCmZ/view)
+**Risposta:** **E**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -1262,10 +1292,11 @@ The expressions correctly filling the gaps are respectively:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1jSh6kbg4EMe8z-l0okHGfGXi-TzGPCmZ/view)
+**Answer:** **E**
 
 
 
-<span class="atom-split" id="q20" data-atom="q20" data-title="OBF 2006 · Fase 1 · 3ª serie — Quesito 20" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/electron"></span>
+<span class="atom-split" id="q20" data-atom="q20" data-title="OBF 2006 · Fase 1 · 3ª serie — Quesito 20" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/electron,topic/electrostatics,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 

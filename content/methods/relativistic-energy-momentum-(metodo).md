@@ -5,8 +5,6 @@ concept_id: method_relativistic_energy-momentum
 tags:
   - graph/method
 ---
-<img class="concept-icon" src="../static/concept-icons/relativistic-energy-momentum-metodo.svg" alt="" loading="lazy">
-
 
 
 *Method* — **148** problemi/quesiti.

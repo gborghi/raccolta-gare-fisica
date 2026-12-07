@@ -5,8 +5,6 @@ concept_id: method_differential_equations
 tags:
   - graph/method
 ---
-<img class="concept-icon" src="../static/concept-icons/differential-equations-metodo.svg" alt="" loading="lazy">
-
 
 
 *Method* — **524** problemi/quesiti.

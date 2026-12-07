@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Brazil 2011 — Quesito 1" data-tags="kg/prova,paese/Brazil,comp/Brazil,cluster/Meccanica,object/sphere,object/rod,object/rope-string"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Brazil 2011 — Quesito 1" data-tags="kg/prova,paese/Brazil,comp/Brazil,cluster/Meccanica,object/sphere,object/rod,object/rope-string,topic/newtonian-mechanics,topic/rotational-dynamics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -55,54 +55,45 @@ the result in terms of m, g, v_0, a and $\alpha$. (3.5 marks)
 **Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]], [[Conservation of Momentum]]
 **Metodi:** [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Sphere (object)|Sphere]], [[Rod (object)|Rod]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Sphere (object)|Sphere]], [[Rod (object)|Rod]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1Vt6q_4oK7nF9dDvTlnGE_3B5_ie5u-Za/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-1.
-Collizione rigida del corpo
+1. Collisione di corpi rigidi
 
-Una piccola sfera di massa m e di raggio r si schianta con l'estremità B di un lungo
-bar omogeneo di massa M=4m e lunghezza b=9a, come mostrato nella figura.
+Una piccola sfera di massa m e raggio r collide con l'estremità distante B di una lunga barra omogenea di massa M=4m e lunghezza b=9a, come mostrato nella figura.
 
-Considerate che la collisione è elastica, che il coefficiente di attrito tra le
-la sfera e la barra è $\mu=0.6$ e che l'angolo tra la velocità iniziale v_0 della
-sfera e l'asse della barra è $\alpha$, come mostrato nella figura.
+Si consideri che l'urto è elastico, che il coefficiente di attrito tra la sfera e la barra è $\mu=0.6$ e che l'angolo tra la velocità iniziale v_0 della sfera e l'asse della barra è $\alpha$, come mostrato nella figura.
 
-a) Determinare, in termini di m, v_0 e $\alpha$, il valore degli impulsi J e K provenienti dal
-sfera sulla barra, rispettivamente nelle direzioni y e x. Qual è l'angolo formato
-tra l'asse della barra e la velocità della sfera immediatamente dopo il
-- Una collisione? Qual è la condizione di $\alpha$ in modo che la sfera si muova verso l'alto dopo il
-- Una collisione? (3 punti)
+a) Determina, in funzione di m, v_0 e $\alpha$, il valore degli impulsi J e K a partire dal
+sfera sull'asta, rispettivamente nelle direzioni y e x. Qual è l'angolo formato tra l'asse dell'asta e la velocità della sfera immediatamente dopo la collisione? Qual è la condizione di $\alpha$ affinché la sfera si muova verso l'alto dopo la collisione? (3 punti)
 
-b) Determinare la velocità angolare $\omega_e$ della sfera dopo la collisione in termini di
-V_0, r e $\alpha$. 1, 5 punti)
+b) Determina la velocità angolare $\omega_e$ della sfera dopo la collisione in termini di
+v_0, r e $\alpha$. (1,5 punti)
 
-c) Determina la velocità angolare $\omega$ e la velocità del centro di massa v_cm di
-- Il bar subito dopo la collisione. Esprimere i risultati in termini di v_0, b e $\alpha$. (2
-(Marchi)
+c) Determinare la velocità angolare $\omega$ e la velocità del centro di massa v_cm di
+la barra subito dopo la collisione. Esprimi i risultati in termini di v_0, b e $\alpha$. (2 punti)
 
-d) Determina immediatamente la tensione T della corda (di lunghezza a) che tiene la barra
-dopo la collisione con la sfera. L'accelerazione gravitazionale locale è g. Espresso
-il risultato in termini di m, g, v_0, a e $\alpha$. 3,5 marchi)
+d) Determina immediatamente la tensione T nella fune (di lunghezza a) che sorregge la barra.
+dopo la collisione con la sfera. L'accelerazione di gravità locale è g. Esprimi il risultato in termini di m, g, v_0, a e $\alpha$. (3,5 punti)
 
 
 <!--fig:start-->
 ![[_attachments/Brazil-TST-2011/Brazil-TST-2011_p1_f1.png]]
-Sfera che colpisce barra appesa, angolo
+*Sfera che colpisce la barra sospesa, angolo α*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]], [[Conservation of Momentum]]
 **Metodi:** [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Sphere (object)|Sphere]], [[Rod (object)|Rod]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Sphere (object)|Sphere]], [[Rod (object)|Rod]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1Vt6q_4oK7nF9dDvTlnGE_3B5_ie5u-Za/view)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Brazil 2011 — Quesito 2" data-tags="kg/prova,paese/Brazil,comp/Brazil,cluster/Meccanica,object/sphere,object/point-charge"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Brazil 2011 — Quesito 2" data-tags="kg/prova,paese/Brazil,comp/Brazil,cluster/Meccanica,object/sphere,object/point-charge,topic/fluid-mechanics,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -257,10 +248,14 @@ Osservazione: Campo vettoriale espresso nel sistema cartesiano:
 ![[_attachments/Brazil-TST-2011/Brazil-TST-2011_p3_f2.png]]
 *Sfera in fluido con linee di flusso*
 <!--fig:end-->
+**Topic:** [[Fluid Mechanics]], [[Electrostatics]]
+**Metodi:** [[Gauss's Law (metodo)|Gauss's Law]], [[Coulomb's Law (metodo)|Coulomb's Law]], [[Superposition Principle (metodo)|Superposition Principle]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Sphere (object)|Sphere]], [[Point Charge (object)|Point Charge]]
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Brazil 2011 — Quesito 3" data-tags="kg/prova,paese/Brazil,comp/Brazil,cluster/Meccanica,object/photon"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Brazil 2011 — Quesito 3" data-tags="kg/prova,paese/Brazil,comp/Brazil,cluster/Meccanica,object/photon,topic/special-relativity,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -301,29 +296,18 @@ If necessary, use:
 
 <div class="qlang-split" data-lang="it"></div>
 
-3. Rocket relativistico
+3. Razzo relativistico
 
-A) (Caso classico) Considerate un razzo libero da forze esterne. Ha una velocità iniziale .
-V_i e massa iniziale m_i. Supponiamo che esci il carburante a una velocità costante u, relativa
-al razzo, nella direzione opposta alla velocità iniziale. Calcolare la velocità di
-il razzo in funzione della sua massa. 2 punti)
+a) (Caso classico) Si consideri un razzo libero da forze esterne. Esso ha una velocità iniziale
+v_i e massa iniziale m_i. Si supponga che il razzo espella carburante a velocità costante u, rispetto al razzo, nella direzione opposta a quella della velocità iniziale. Calcolare la velocità del razzo in funzione della sua massa. (2 punti)
 
-b) Ora, supponiamo che il razzo possa raggiungere velocità relativistiche. Supponiamo che, come nel
-La domanda precedente, che non ci sono forze esterne sul razzo. Supponiamo che il
-la massa iniziale del razzo è
-, che il razzo è espulso a una costante
-velocità U rispetto al razzo e che parte dal riposo.
+b) Ora, supponiamo che il razzo possa raggiungere velocità relativistiche. Supponiamo, come in il
+domanda precedente: che non agiscano forze esterne sul razzo. Si supponga che la massa propria iniziale del razzo sia , che il razzo venga espulso con una velocità costante u rispetto al razzo e che parta da fermo.
 
-Calcolare la velocità del razzo, come osservato da un osservatore stazionario, esterno al
-il razzo, in funzione della massa corretta del razzo. (4 punti)
+Calcola la velocità del razzo, così come viene osservata da un osservatore fermo esterno al razzo, in funzione della massa propria del razzo. (4 punti)
 
-c) Ora consideriamo che il razzo è spostato da fotoni, cioè, invece di espellere combustibile,
-espone fotoni di frequenza f_0 (rispetto ad un osservatore nel razzo). Lascia che
- be
-la massa iniziale del razzo. Calcolare dv/dn, dove v è la velocità del razzo
-e n è il numero di fotoni emessi dal razzo, come funzione di v, n,
-e
-le necessarie costanti fisiche. (4 punti)
+c) Ora si consideri che il razzo è spinto dai fotoni, vale a dire che, invece di espellere carburante,
+Esso espelle fotoni di frequenza f_0 (rispetto a un osservatore all'interno del razzo). Sia m_0 la massa iniziale del razzo. Calcolare dv/dn, dove v è la velocità del razzo e n è il numero di fotoni emessi dal razzo, in funzione di v, n e delle costanti fisiche necessarie. (4 punti)
 
 Se necessario, utilizzare:
 

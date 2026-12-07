@@ -68,38 +68,44 @@ ed esprimi $\Delta N_{\mathrm{opt}}$ solamente in funzione di $V$, $\phi$, $\the
 
 **Theoretical Problem No. 1: Gravity in a Neutron Interferometer**
 
-**Physical Situation** Consider the situation of the famous experiment carried out by Collela, Overhauser, and Werner using a neutron interferometer, but with the experimental apparatus simplified so that beam splitters and mirrors in the interferometer are considered ideal. The experiment investigates the effects of gravitational attraction on the de Broglie wavelength of neutrons.
+**Physical situation** Let us consider the setup of the famous experiment carried out by Collela, Overhauser, and Werner using a neutron interferometer; however, the experimental apparatus is idealized to such an extent that the beam splitters and mirrors of the interferometer are regarded as perfect. The experiment investigates the effects of gravitational attraction on the de Broglie wavelength of neutrons.
 
-The schematic representation of this interferometer, analogous to that of an optical interferometer, is shown in Figure 1a. Neutrons enter the interferometer through the IN port and follow the two paths shown. The neutrons are detected at either of the two output ports, OUT1 or OUT2. The two paths enclose a surface shaped like a rhombus, typically with an area of several cm².
+The schematic representation of this interferometer, analogous to that of an optical interferometer, is shown in Figure 1a. Neutrons enter the interferometer through the IN port and follow the two paths shown. Neutrons are detected at each of the two output ports, OUT1 or OUT2. The two paths enclose a rhomboid-shaped surface that typically has an area of a few square centimeters.
 
-The de Broglie wavelengths of the neutrons (typically on the order of approximately $10^{-10}$ m) interfere such that, when the plane of the interferometer is horizontal, all neutrons emerge from the OUT1 output port; however, when the interferometer is rotated by an angle $\phi$ around the direction of the incident neutron beam (Figure 1b), a redistribution of neutrons between the two output ports OUT1 and OUT2 is observed, depending on the angle $\phi$.
+The de Broglie wavelengths of the neutrons (typically on the order of about $10^{-10}$ m) interfere in such a way that, when the plane of the interferometer is horizontal, all the neutrons emerge from the OUT1 output port; but when the interferometer is rotated through an angle $\phi$ about the direction of the incident neutron beam (Figure 1b), a redistribution of the neutrons between the two output ports, OUT1 and OUT2, is observed as a function of the angle $\phi$.
 
-**Geometry** For $\phi = 0$ the interferometer plane is horizontal; for $\phi = \pi/2$ the plane is vertical with the output ports located above the rotation axis.
+**Geometry** For $\phi = 0$, the interferometer plane is horizontal; for $\phi = \pi/2$, the plane is vertical, with the exit ports above the axis of rotation.
 
 **1.1** (1.0) What is the area $A$ of the rhombus enclosed by the two paths of the interferometer? Express $A$ in terms of $a$ and $\phi$.
 
-**1.2** (1.0) What is the height $h$ of the OUT1 output port above the horizontal plane of the rotation axis? Express $h$ in terms of $a$, $\phi$ and $\theta$.
+**1.2** (1.0) What is the height $h$ of the exit door OUT1 above the horizontal plane of the rotation axis? Express $h$ in terms of $a$, $\phi$, and $\theta$.
 
-**Optical path** The optical path length $N_{\mathrm{opt}}$ (a number) is the ratio between the geometric path length (a distance) and the wavelength $\lambda$. If $\lambda$ varies along the path, $N_{\mathrm{opt}}$ is obtained by integrating $\lambda^{-1}$ along the path.
+**Optical path** The optical path $N_{\mathrm{opt}}$ (a number) is the ratio of the geometric length of the path (a distance) to the wavelength $\lambda$. If $\lambda$ varies along the path, $N_{\mathrm{opt}}$ is obtained by integrating $\lambda^{-1}$ along the path.
 
-**1.3** (3.0) What is the difference $\Delta N_{\mathrm{opt}}$ between the optical path lengths of the two paths when the interferometer has been rotated by an angle $\phi$? Express your answer in terms of $a$, $\phi$ and $\theta$, the neutron mass $M$, the de Broglie wavelength $\lambda_0$ of the incident neutrons, the gravitational acceleration $g$ and Planck's constant $h$.
+**1.3** (3.0) What is the difference $\Delta N_{\mathrm{opt}}$ between the optical paths of the two routes when the interferometer has been rotated through an angle $\phi$? Express your answer in terms of $a$, $\phi$, and $\theta$, the mass $M$ of the neutron, the de Broglie wavelength $\lambda_0$ of the incident neutrons, the gravitational acceleration $g$, and Planck's constant $h$.
 
-**1.4** (1.0) Introduce the volume parameter $$V = \frac{2\pi M^2 g \lambda_0 a^2}{h^2}$$ and express $\Delta N_{\mathrm{opt}}$ solely in terms of $V$, $\phi$, $\theta$ and $a$. Determine the numerical value of $V$ for the case when $M = 1.675 \times 10^{-27}\,\mathrm{kg}$, $g = 9.800\,\mathrm{m\,s^{-2}}$ and $h = 6.626 \times 10^{-34}\,\mathrm{J\,s}$.
+**1.4** (1.0) Introduce the volume parameter $$V = \frac{2\pi M^2 g \lambda_0 a^2}{h^2}$$ and express $\Delta N_{\mathrm{opt}}$ solely in terms of $V$, $\phi$, $\theta$, and $a$. Determine the numerical value of $V$ in the case of $M = 1.675 \times 10^{-27}\,\mathrm{kg}$, $g = 9.800\,\mathrm{m\,s^{-2}}$, and $h = 6.626 \times 10^{-34}\,\mathrm{J\,s}$.
 
-**1.5** (2.0) How many cycles – from a high-intensity condition to a low-intensity one and back to a high-intensity one – are completed at the OUT1 port when $\phi$ increases from $0$ to $\pi/2$?
+**1.5** (2.0) How many cycles—from a high-intensity situation to a low-intensity one and back to a high-intensity one—are completed at the OUT1 port when $\phi$ increases from $0$ to $\pi/2$?
 
 **Experimental Data** The interferometer in a real experiment was characterized by $a = 3.600\,\mathrm{cm}$ and $\lambda_0 = 1.419\,\mathrm{\AA}$, and 19.00 complete cycles were observed.
 
 **1.6** (1.0) What is the value of $V\,a^2$ in this experiment?
 
-**1.7** (1.0) If in another experiment of the same type, using neutrons with $\lambda_0 = 0.2000\,\mathrm{nm}$, 30.00 complete cycles are observed, what is the value of area $A$?
+**1.7** (1.0) If, in another experiment of the same type in which neutrons with $\lambda_0 = 0.2000\,\mathrm{nm}$ are used, 30.00 complete cycles are observed, what is the value of the area $A$?
 
-**Hint:** If $\phi = \pi/2$, then $\sin\phi$ can be replaced by $\cos\theta$.
+**Suggestion:** If $\phi = \pi/2$, $\sin\phi$ can be replaced with $\cos\theta$.
 <!--fig:start-->
 ![[_attachments/IPhO-37.Th1_final_ITA/IPhO-37.Th1_final_ITA_p1_f1.png]]
-*Neutron interferometer Figure 1a*
+*Neutron Interferometer Figure 1a*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/IPhO-37.Th1_final_ITA/IPhO-37.Th1_final_ITA_p1_f2.png]]
-*Rotated interferometer by φ Figure 1b*
+*Interferometer rotated by φ, Figure 1b*
 <!--fig:end-->
+
+**Topic:** [[Modern-Quantum Physics]], [[Gravitation]], [[Oscillations & Waves]]
+**Metodi:** [[de Broglie Relation (metodo)|de Broglie Relation]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Wave Equation (metodo)|Wave Equation]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Mirror (object)|Mirror]], [[Particle Beam (object)|Particle Beam]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1vDwfEVB5xsTUMvNZQ0HYXyy_m3Bfx66Q/view)

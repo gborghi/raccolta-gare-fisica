@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="WoPhO 2013 — Quesito 1" data-tags="kg/prova,paese/International,comp/WoPhO,topic/electromagnetic-induction,argomento/elettromagnetismo,difficolta/5,multidisciplina/mono,object/coil,object/magnetic-dipole"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="WoPhO 2013 — Quesito 1" data-tags="kg/prova,paese/International,comp/WoPhO,topic/electromagnetic-induction,argomento/elettromagnetismo,difficolta/5,multidisciplina/mono,object/coil,object/magnetic-dipole,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -68,47 +68,45 @@ which is a dimensionless number between 0 and 1.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Motore di induzione**  Scadenza 1 aprile 2013
+**Motore a induzione** — Scadenza: 1° aprile 2013
 
-I motori ad induzione (o asincroni) sono i motori elettrici più semplici e affidabili. Sono alimentate da corrente alternata e non contengono commutatori, anelli di scivolamento o spazzole. Sono costituiti da statore e rotore (cfr. figura 1. 1). Lo statore è un insieme fisso di bobine che produce un campo magnetico rotante nel piano perpendicolare all'asse del motore. Il rotore è solo una gabbia, cioè un insieme di circuiti metallici chiusi attaccati all'asse del motore. Il campo magnetico rotante prodotto dallo statore induce corrente elettrica nei circuiti della gabbia, che si comportano come dipoli magnetici e interagiscono con il campo esterno dello statore. Di conseguenza, viene esercitato un coppia sul rotore e comincia a girare.
+I motori a induzione (o asincroni) sono i motori elettrici più semplici e affidabili. Sono alimentati a corrente alternata e non contengono commutatori, anelli collettori né spazzole. Sono costituiti da uno statore e da un rotore (vedi fig. 1). Lo statore è un insieme fisso di avvolgimenti che genera un campo magnetico rotante nel piano perpendicolare all'asse del motore. Il rotore è semplicemente una gabbia, cioè un insieme di anelli metallici chiusi fissati all'asse del motore. Il campo magnetico rotante prodotto dallo statore induce una corrente elettrica negli anelli della gabbia, i quali si comportano come dipoli magnetici e interagiscono con il campo esterno dello statore. Di conseguenza, sul rotore viene esercitata una coppia e il rotore inizia a ruotare.
 
 ![[WoPhO_2013_Q1_p1_f1.png]]
-**Figura 1:** La struttura di un motore ad induzione.
+**Figura 1:** La struttura di un motore a induzione.
 
-In un modello semplificato (cfr. figura 2) supponiamo che il vettore di induzione magnetica $\mathbf{B}$ prodotto dallo statore ruota nel piano $x$–$y$ a una velocità angolare costante $\Omega$, e abbia una magnitudine costante $B$. L'asse del rotore è nella direzione $z$. Si presume che il rotore sia una bobina piatta di superficie $A$, numero di avvolgimento $N$, resistenza ohmica $R$ e auto-induzione $L$. Il vettore $\mathbf{n}$ perpendicolare a questa bobina ruota anche nel piano $x$–$y$.
+In un modello semplificato (vedi fig. 2), si assume che il vettore di induzione magnetica $\mathbf{B}$ prodotto dallo statore ruoti nel piano $x$–$y$ con velocità angolare costante $\Omega$ e abbia modulo costante $B$. L'asse del rotore è nella direzione $z$. Si assume che il rotore sia una bobina piana di area $A$, con numero di spire $N$, resistenza ohmica $R$ e autoinduttanza $L$. Il vettore $\mathbf{n}$ perpendicolare a questa bobina ruota anch'esso nel piano $x$–$y$.
 
 ![[WoPhO_2013_Q1_p1_f2.png]]
 **Figura 2:** Il modello semplificato, visto dall'asse $z$.
 
-**operazione stazionaria**
+**Funzionamento a regime**
 
-In primo luogo studiamo il funzionamento stazionario del motore, quando la sua velocità angolare $\omega$ e la coppia $T$ sono costanti. Come vedremo, quando il motore è caricato, la sua velocità angolare $\omega$ diventa inferiore a $\Omega$. È conveniente caratterizzare questo spostamento con lo scivolamento
-$$s = \frac{\Omega-\omega}{\Omega},$$
-che è un numero senza dimensioni tra 0 e 1.
+Innanzitutto studiamo il funzionamento a regime del motore, quando la sua velocità angolare $\omega$ e la coppia $T$ sono costanti. Come vedremo, quando il motore è caricato, la sua velocità angolare $\omega$ diventa inferiore a $\Omega$. È conveniente caratterizzare questa variazione con lo slittamento $$s = \frac{\Omega-\omega}{\Omega},$$, che è un numero adimensionale compreso tra 0 e 1.
 
-**Funzionamento stazionario a piccole cariche**
+**Funzionamento a regime a carico ridotto**
 
-**a.** Supponiamo che il carico sia piccolo, quindi la scorregazione $s \ll 1$. Determinare la media temporale della coppia $T$ esercitata dal motore in funzione della scorregazione $s$. (Utilizzare ragionamenti ragionevoli per trascurare.)
+**a.** Si supponga che il carico sia piccolo, quindi lo scorrimento è $s \ll 1$. Si determini la media temporale della coppia $T$ esercitata dal motore in funzione dello scorrimento $s$. (Si adottino trascurazioni ragionevoli.)
 
-**operazione stazionaria a carico arbitrario**
+**Funzionamento a regime a carico arbitrario**
 
-**b.** Determinare la coppia media $T$ come funzione di un valore di scorrimento arbitrario $s$ tra 0 e 1.
+**b.** Determina la coppia media $T$ in funzione di un valore arbitrario di slittamento $s$ compreso tra 0 e 1.
 
-**c.** Supponiamo che $\dfrac{L\Omega}{R} = 10$. Segnare il grafico della funzione $T(s)$.
+**c.** Si supponga che $\dfrac{L\Omega}{R} = 10$. Disegna lo schizzo del grafico della funzione $T(s)$.
 
-**d.** Trova la coppia massima di stazionariato $T_{\max}$ e la corrispondente scorciatura $s_0$.
+**d.** Determinare la coppia stazionaria massima $T_{\max}$ e lo slittamento corrispondente $s_0$.
 
-**Eficienza**
+**Efficienza**
 
-**e.** Determinare l'efficienza $\eta$ del motore in funzione del slittamento $s$. (Supponiamo che non ci sia perdita di energia a causa di attrito, radiazioni.)
+**e.** Determina l'efficienza $\eta$ del motore in funzione dello slittamento $s$. (Si assuma che non vi siano perdite di energia dovute all'attrito o alla radiazione.)
 
 **Stabilità**
 
-**f.** Supponiamo che il motore sia collegato a un equipaggiamento (carico) che ha caratteristiche lineari $T_l(\omega)$, quindi per una velocità angolare stazionaria $\omega$ è necessaria una coppia $T_l(\omega) = K\omega$, dove $K$ è una costante positiva. Determinare graficamente i punti di funzionamento stabili e instabili del grafico $T(s)$ ottenuto nella questione c) per diversi $K$-s.
+**f.** Si supponga che il motore sia collegato a un'attrezzatura (carico) che presenta caratteristiche lineari $T_l(\omega)$; pertanto, per una velocità angolare di rotazione costante $\omega$, è necessario un momento torcente $T_l(\omega) = K\omega$, dove $K$ è una costante positiva. Determinare graficamente i punti di funzionamento stabili e instabili sul grafico $T(s)$ ottenuto nella questione c) per diversi valori di $K$.
 
-**Slip negativo**
+**Scivolamento negativo**
 
-**g.** I valori di scivolamento negativi hanno significato fisico? Se sì, cosa? Se no, perché?
+**g.** I valori negativi dello scorrimento hanno un qualche significato fisico? Se sì, quale? Se no, perché?
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1xKgaeCM6kHUqrEabigR4XIPoIZW7eyO1/view)
 **Topic:** [[Electromagnetic Induction]], [[Electromagnetism]]
@@ -118,7 +116,7 @@ che è un numero senza dimensioni tra 0 e 1.
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="WoPhO 2013 — Quesito 2" data-tags="kg/prova,paese/International,comp/WoPhO,topic/rotational-dynamics,argomento/meccanica,difficolta/5,multidisciplina/mono,object/sphere,object/inclined-plane"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="WoPhO 2013 — Quesito 2" data-tags="kg/prova,paese/International,comp/WoPhO,topic/rotational-dynamics,argomento/meccanica,difficolta/5,multidisciplina/mono,object/sphere,object/inclined-plane,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -179,51 +177,51 @@ Now assume that the two-ball body is at rest on the inclined plane such that the
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Costruzione a due palle**
+Corpo a due sfere
 
-Due sfere uniformi 1 e 2 di radii $R_1 = 2.00$ cm e $R_2 = 4.00$ cm sono realizzate rispettivamente dallo stesso materiale della densità di massa $\rho = 1.50 \times 10^3\ \text{kg/m}^3$. Sono strettamente incollati insieme per formare un corpo rigido come mostrato alla figura 1. In questo problema dovrete studiare vari tipi di movimenti di quel corpo rigido chiamato corpo a due palle.
+Due sfere uniformi 1 e 2, con raggi rispettivamente pari a $R_1 = 2.00$ cm e $R_2 = 4.00$ cm, sono realizzate con lo stesso materiale avente densità di massa $\rho = 1.50 \times 10^3\ \text{kg/m}^3$. Vengono incollate saldamente tra loro per formare un corpo rigido, come mostrato nella Figura 1. In questo problema dovrai esaminare vari tipi di moto di tale corpo rigido, denominato corpo a due sfere.
 
 ![[WoPhO_2013_Q2_p1_f1.png]]
-**Figura 1:** Corpo a due palle riposato sulla superficie piatta orizzontale.
+**Figura 1:** Corpo a due sfere in quiete sulla superficie orizzontale piana.
 
-**parte A**
+**Parte A**
 
-**A1** Trova la distanza $x_0$ dal centro di massa del corpo a due palle al centro della palla 1. *(0,4 punti) *
+**A1** Trova la distanza $x_0$ dal centro di massa del corpo formato da due sfere al centro della sfera 1. *(0,4 punti)*
 
-**A2** Trova il momento di inerzia $I_\parallel$ del corpo a due palle intorno all'asse che attraversa i centri delle palle. *(0,6 punti) *
+**A2** Determina il momento d'inerzia $I_\parallel$ del corpo a due sfere rispetto all'asse che passa per i centri delle sfere. *(0,6 punti)*
 
-**A3** Trova il momento di inerzia $I_\perp$ del corpo a due palle intorno all'asse che passa attraverso il suo centro di massa e va perpendicolare alla linea che collega i centri delle palle. *(1,0 punti) *
+**A3** Determina il momento d'inerzia $I_\perp$ del corpo a due sfere rispetto all'asse che passa per il suo centro di massa e è perpendicolare alla retta che congiunge i centri delle sfere. *(1,0 punti)*
 
-> **Avvertimento!** Per risolvere le seguenti parti di questo problema è desiderabile derivare risposte analitiche alle domande. Per semplificare l'espressione, utilizzare $r \equiv R_1/R_2$. Tuttavia, se questo è difficile, è possibile calcolare e fornire valori numerici solo per ogni passo della soluzione.
+> **Attenzione!** Nella risoluzione delle seguenti parti di questo problema, è auspicabile ricavare risposte analitiche alle domande. Utilizza $r \equiv R_1/R_2$ per semplificare l'espressione. Tuttavia, se trovi questa operazione difficile, puoi calcolare e fornire soltanto valori numerici per ciascun passaggio della tua soluzione.
 
 **Parte B**
 
-Il corpo a due palle deve essere posizionato sulla superficie orizzontale piatta come mostrato alla figura 2. La palla più piccola è proprio sotto quella più grande in modo tale che la linea che collega i centri delle due palle è rigorosamente perpendicolare alla superficie. È ovvio che una tale posizione di equilibrio è instabile e una svolta casuale insignificante metterà il corpo a due palle in movimento a causa della gravità la cui accelerazione è $g = 9.80\ \text{m/s}^2$.
+Si ponga il corpo a due sfere sulla superficie orizzontale piana come mostrato nella Figura 2. La sfera più piccola si trova esattamente sotto quella più grande, in modo che la retta che congiunge i centri delle due sfere sia strettamente perpendicolare alla superficie. È evidente che una tale posizione di equilibrio è instabile e che una deviazione casuale trascurabile metterà in moto il corpo a due sfere per effetto della gravità, con un'accelerazione pari a $g = 9.80\ \text{m/s}^2$.
 
 ![[WoPhO_2013_Q2_p2_f2.png]]
-**Figura 2:** Pozizione iniziale del corpo a due palle per la parte B.
+**Figura 2:** Posizione iniziale del corpo a due sfere per la Parte B.
 
-**B1** Supponiamo che l'attrito tra la palla inferiore e la superficie sia così forte che non ci sia sempre scivolamento. Trova le velocità dei centri delle palle nel momento giusto prima che la palla più grande colpisca il terreno. Disegna uno schema con le velocità raffigurate dei centri delle palle. *(1,5 punti) *
+**B1** Si assuma che l'attrito tra la sfera inferiore e la superficie sia così intenso che non vi sia alcuno scivolamento in nessun istante. Determinare le velocità dei centri delle sfere nel momento immediatamente precedente all'impatto della sfera più grande con il suolo. Disegnare uno schizzo con le velocità dei centri delle sfere così indicate. *(1,5 punti)*
 
-**B2** Supponiamo ora che non ci sia affrettamento tra la sfera inferiore e la superficie. Trova le velocità dei centri delle palle nel momento giusto prima che la palla più grande colpisca il terreno. Disegna uno schema con le velocità raffigurate dei centri delle palle. *(2,5 punti) *
+**B2** Supponi ora che non vi sia alcun attrito tra la sfera inferiore e la superficie. Determina le velocità dei centri delle sfere nel momento immediatamente precedente all'impatto della sfera più grande con il suolo. Disegna uno schizzo in cui siano rappresentate le velocità dei centri delle sfere. *(2,5 punti)*
 
 **Parte C**
 
-Il corpo a due palle deve essere posizionato su un piano inclinato fissato ad un angolo $\alpha = 30^\circ$ contro l'orizzontale. Al momento iniziale, la linea che collega le palle che toccano i punti della superficie è esattamente parallela al bordo inferiore del piano inclinato come mostrato alla figura 3. In questa parte si presume che l'attrito tra le palle e la superficie sia così forte che non ci sia scivolamento in ogni momento. Il corpo a due palle viene rilasciato.
+Si ponga il corpo a due sfere su un piano inclinato inclinato di un angolo $\alpha = 30^\circ$ rispetto all'orizzontale. All'istante iniziale, la retta che congiunge i punti di contatto delle sfere con la superficie è esattamente parallela al bordo inferiore del piano inclinato, come mostrato nella Figura 3. In questa Parte si assuma che l'attrito tra le sfere e la superficie sia così intenso da non verificarsi alcuno scivolamento in nessun istante. Il corpo a due sfere viene lasciato libero.
 
 ![[WoPhO_2013_Q2_p3_f3.png]]
-**Figura 3:** Pozizione iniziale del corpo a due palle per le parti C1-C2.
+**Figura 3:** Posizione iniziale del corpo a due sfere per le parti C1-C2.
 
-**C1** Trova le velocità massime dei centri delle palle. *(2,0 punti) *
+**C1** Determina le velocità massime dei centri delle sfere. *(2,0 punti)*
 
-**C2** Trova l'accelerazione angolare del corpo a due palle quando le velocità dei centri delle palle sono massime. *(1,2 punti) *
+**C2** Determina l'accelerazione angolare del corpo a due sfere quando le velocità dei centri delle sfere sono massime. *(1,2 punti)*
 
-Ora supponiamo che il corpo a due palle sia a riposo sul piano inclinato in modo tale che la linea che collega i punti di tocco delle palle con la superficie sia esattamente perpendicolare al bordo inferiore del piano inclinato come mostrato nella Figura 4.
+Ora si supponga che il corpo a due sfere sia in quiete sul piano inclinato in modo tale che la retta che congiunge i punti di contatto delle sfere con la superficie sia esattamente perpendicolare al bordo inferiore del piano inclinato, come mostrato nella Figura 4.
 
 ![[WoPhO_2013_Q2_p3_f4.png]]
-**Figura 4:** Pozizione di equilibrio iniziale del corpo a due palle per la parte C3.
+**Figura 4:** Posizione di equilibrio iniziale del corpo a due sfere per la Parte C3.
 
-**C3** Trova la frequenza angolare delle piccole oscillazioni del corpo a due palle attorno alla posizione di equilibrio mostrata nella figura 4. *(0,8 punti) *
+**C3** Determina la frequenza angolare delle piccole oscillazioni del corpo a due sfere attorno alla posizione di equilibrio mostrata nella Figura 4. *(0,8 punti)*
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1vOQzrjCEB9DI5oKAhqWLwHuwbV2h_sU9/view)
 **Topic:** [[Rotational Dynamics]], [[Conservation of Energy]]
@@ -233,7 +231,7 @@ Ora supponiamo che il corpo a due palle sia a riposo sul piano inclinato in modo
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="WoPhO 2013 — Quesito 3" data-tags="kg/prova,paese/International,comp/WoPhO,topic/magnetism,argomento/elettromagnetismo,difficolta/5,multidisciplina/mono,object/planet,object/magnetic-dipole,object/point-charge"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="WoPhO 2013 — Quesito 3" data-tags="kg/prova,paese/International,comp/WoPhO,topic/magnetism,argomento/elettromagnetismo,difficolta/5,multidisciplina/mono,object/planet,object/magnetic-dipole,object/point-charge,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -291,48 +289,41 @@ If the mirror point lies not far from the surface of the Earth the proton collid
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Particelle nella magnetosfera**  Data limite: 3 aprile 2013
+**Particelle nella magnetosfera** — Scadenza: 3 aprile 2013
 
-La Terra è un sistema magnetico molto interessante. La Terra è spesso approssimata come un enorme dipolo magnetico e quindi il suo campo magnetico non è uniforme. A causa di questa non uniformità ci sono alcune zone nella magnetosfera in cui le particelle cariche vengono intrappolate. Queste zone sono conosciute come cinture di Van Allen e le particelle all'interno di esse hanno tre movimenti principali: rotazione intorno a ogni linea di campo magnetico (mozione di giro), movimento lungo la linea di campo (mozione di rimbalzo) e rotazione delle linee intorno all'asse magnetico della Terra (ignorato in questa domanda).
+La Terra è un sistema magnetico molto interessante. La Terra viene spesso approssimata come un enorme dipolo magnetico e, pertanto, il suo campo magnetico non è uniforme. A causa di questa non uniformità, nella magnetosfera ci sono alcune zone in cui le particelle cariche rimangono intrappolate. Queste zone sono note come cinture di Van Allen e le particelle al loro interno compiono tre movimenti principali: la rotazione attorno a ciascuna linea di campo magnetico (movimento giroscopico), il movimento lungo la linea di campo (movimento di rimbalzo) e la rotazione delle linee attorno all'asse magnetico della Terra (trascurata in questa domanda).
 
 ![[WoPhO_2013_Q3_p1_f1.png]]
 
-A causa dei primi due movimenti, le particelle viaggiano lungo un percorso elicottero intorno alle linee di campo. Un parametro chiave per definire tale movimento è l'angolo di ritiro $\alpha$, che è il rapporto tra la linea di campo perpendicolare e la velocità parallela:
-$$
-\tan \alpha = \frac{v_\perp}{v_\parallel} \tag{1}
-$$
+A causa dei primi due movimenti, le particelle si spostano lungo una traiettoria elicoidale attorno alle linee di campo. Un parametro chiave per definire tale movimento è l'angolo di passo $\alpha$, che rappresenta il rapporto tra le componenti della velocità perpendicolare e parallela rispetto alla linea di campo: $$ \tan \alpha = \frac{v_\perp}{v_\parallel} \tag{1} $$
 
 ![[WoPhO_2013_Q3_p1_f2.png]]
 
-### 1. Corso intorno alle linee di campo
+### 1. Percorso attorno alle linee di campo
 
-Il modulo del momento di dipolo magnetico terrestre è $M_E = 8.05 \times 10^{22}\ \text{A m}^2$. Il campo magnetico terrestre può essere espresso in coordinate sferiche in funzione della latitudine $\lambda$ e della distanza $r$ dal centro del pianeta:
-$$
-\vec{B} = \frac{\mu_0}{4\pi}\frac{M_E}{r^3}\left(-2\sin\lambda\,\vec{u}_r + \cos\lambda\,\vec{u}_\lambda\right) \tag{2}
-$$
-dove $u_r$ e $u_\lambda$ sono vettori unitari che puntano rispettivamente verso le direzioni radial e polare, con simmetria azimutare. Tuttavia, ai nostri fini sarà utile esprimere il valore del modulo di campo lungo una delle linee di campo. Queste linee seguono l'equazione $r = r_{Eq}\cos^2\lambda$ dove $r_{Eq}$ è la distanza dalla linea al centro della Terra all'equatore. Inoltre, la distanza $r_{Eq}$ può essere espressa anche come funzione del parametro $L = \dfrac{r_{Eq}}{R_E}$. Con questa notazione, possiamo identificare una linea di campo con il parametro $L$.
+Il modulo del momento di dipolo magnetico della Terra è $M_E = 8.05 \times 10^{22}\ \text{A m}^2$. Il campo magnetico terrestre può essere espresso in coordinate sferiche in funzione della latitudine $\lambda$ e della distanza $r$ dal centro del pianeta: $$ \vec{B} = \frac{\mu_0}{4\pi}\frac{M_E}{r^3}\left(-2\sin\lambda\,\vec{u}_r + \cos\lambda\,\vec{u}_\lambda\right) \tag{2} $$, dove $u_r$ e $u_\lambda$ sono vettori unitari orientati rispettivamente nella direzione radiale e in quella polare, con simmetria azimutale. Tuttavia, ai nostri fini sarà utile esprimere il valore del modulo del campo lungo una delle linee di campo. Queste linee seguono l'equazione $r = r_{Eq}\cos^2\lambda$, dove $r_{Eq}$ è la distanza dalla linea al centro della Terra all'equatore. Inoltre, la distanza $r_{Eq}$ può essere espressa anche in funzione del parametro $L = \dfrac{r_{Eq}}{R_E}$. Con questa notazione, possiamo identificare una linea di campo mediante il parametro $L$.
 
-**(a)** Determina il modulo del campo magnetico $B$ lungo una linea di campo come funzione delle variabili $\lambda$ e $L$. Il campo magnetico della superficie terrestre all'equatore è $B_E$. *(1,5 punti) *
+**(a)** Determinare il modulo del campo magnetico $B$ lungo una linea di campo in funzione delle variabili $\lambda$ e $L$. Il campo magnetico sulla superficie della Terra all'equatore è $B_E$. *(1,5 punti)*
 
-**(b)** Calcolare la girofrequenza $\omega_g$ e il giroradio $r_g$ del percorso dei protoni intorno a una linea di campo come funzione di $\alpha$, $\lambda$, $L$ e la sua energia cinetica $W$. *(2,0 punti) *
+**(b)** Calcolare la girofrequenza $\omega_g$ e il giroraggio $r_g$ della traiettoria dei protoni attorno a una linea di campo in funzione di $\alpha$, $\lambda$, $L$ e della loro energia cinetica $W$. *(2,0 punti)*
 
-### 2. Punti specchi
+### 2. Punti speculari
 
-Quando un protone ruota intorno a una linea di campo genera un momento magnetico che rimane costante lungo il suo percorso. Quando il protone raggiunge una certa latitudine $\lambda_m$ la velocità parallela diventa zero e la particella inizia il suo percorso verso l'indietro. Questa latitudine è conosciuta come il punto specchio.
+Quando un protone ruota attorno a una linea di campo, genera un momento magnetico che rimane costante lungo il suo percorso. Quando il protone raggiunge una certa latitudine $\lambda_m$, la velocità parallela diventa nulla e la particella inizia a percorrere il suo cammino all'indietro. Questa latitudine è nota come punto specchio.
 
-**(a)** Determina il momento magnetico $\mu$ creato da un protone quando ruota attorno a una linea di campo magnetico come funzione di $L$, $W$ e l'angolo di ritiro di una particella all'equatore $\alpha_{Eq}$. *(0,8 punti) *
+**(a)** Determinare il momento magnetico $\mu$ generato da un protone quando ruota attorno a una linea di campo magnetico in funzione di $L$, $W$ e dell'angolo di beccheggio di una particella all'equatore $\alpha_{Eq}$. *(0,8 punti)*
 
-**(b)** Determina la relazione tra la latitudine $\lambda_m$ e $\alpha_{Eq}$ del punto specchio. Calcolare numericamente il suo valore quando $\alpha_{Eq} = 30^\circ$. *(2,0 punti) *
+**(b)** Determina la relazione tra le latitudini del punto speculare $\lambda_m$ e $\alpha_{Eq}$. Calcola il suo valore numerico quando $\alpha_{Eq} = 30^\circ$. *(2,0 punti)*
 
-### 3. Collizione delle particelle
+### 3. Collisione delle particelle
 
-Se il punto specchio si trova non lontano dalla superficie terrestre il protone si schianta con le particelle dell'atmosfera. Questa distanza è piccola rispetto al raggio terrestre ($R_E = 6400$ km), quindi presumerebbe che le particelle si collassino quando il punto specchio è nella superficie terrestre.
+Se il punto speculare non è lontano dalla superficie della Terra, il protone collide con le particelle dell'atmosfera. Questa distanza è piccola rispetto al raggio terrestre ($R_E = 6400$ km), perciò supporremo che le particelle collidano quando il punto speculare si trova sulla superficie della Terra.
 
-**(a)** Determina l'angolo di passo equatoriale minimo $\alpha_l$, al di sotto del quale un protone colpirebbe con la superficie terrestre in funzione di $L$. *(1,2 punti) *
+**(a)** Determinare l'angolo di beccheggio equatoriale minimo $\alpha_l$, al di sotto del quale un protone colliderebbe con la superficie della Terra in funzione di $L$. *(1,2 punti)*
 
-**(b)** Determina il tempo necessario per un protone per completare un intero ciclo di movimento di rimbalzo tra i punti specchi, con $\alpha_{Eq} = 30^\circ$, $W = 10.0$ MeV e $L = 5.0$. *(1,2 punti) *
+**(b)** Determina il tempo necessario a un protone per completare un intero ciclo del moto a rimbalzo tra i punti specchio, con $\alpha_{Eq} = 30^\circ$, $W = 10.0$ MeV e $L = 5.0$. *(1,2 punti)*
 
-**(c)** Calcolare la lunghezza del percorso elicottero del protone in un intero ciclo, tenendo conto dei due movimenti che abbiamo considerato in questo problema. *(0,8 punti) *
+**(c)** Calcola la lunghezza della traiettoria elicoidale del protone in un ciclo completo, tenendo conto dei due moti che abbiamo considerato in questo problema. *(0,8 punti)*
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/16VTyd8E4Uy1Rv-0mbvJKi5GIcU6HcrmU/view)
 **Topic:** [[Magnetism]], [[Electromagnetism]]
@@ -342,7 +333,7 @@ Se il punto specchio si trova non lontano dalla superficie terrestre il protone 
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="WoPhO 2013 — Quesito 4" data-tags="kg/prova,paese/International,comp/WoPhO,topic/kinetic-theory,argomento/termodinamica,difficolta/5,multidisciplina/multi,object/gas,object/planet,object/atom"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="WoPhO 2013 — Quesito 4" data-tags="kg/prova,paese/International,comp/WoPhO,topic/kinetic-theory,argomento/termodinamica,difficolta/5,multidisciplina/multi,object/gas,object/planet,object/atom,topic/earth-e-environmental-science"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -411,59 +402,47 @@ Jeans escape is not the only atmospheric escape process and there are also other
 
 <div class="qlang-split" data-lang="it"></div>
 
-L'evaporazione atmosferica da parte di Jeans escape F. Romero, J. Medina e A. Gimeno
+**Evaporazione atmosferica tramite fuga di Jeans** — Creatori del problema: J. F. Romero, J. Medina e A. Gimeno
 
-L'evasione termica atmosferica è un processo in cui piccole molecole di gas raggiungono velocità sufficientemente alte per sfuggire al campo gravitazionale della Terra e raggiungere lo spazio esterno. Le particelle in un gas si collidono tra loro a causa della loro energia termica. Queste collisioni accelereranno e rallenteranno costantemente le particelle, variando continuamente la loro velocità. Le particelle potrebbero accelerare fino a raggiungere la cosiddetta velocità di fuga e lasciare l'atmosfera. Questo processo, noto come fuga di jeans, è critico per la formazione e il mantenimento o l'evaporazione dell'atmosfera di un pianeta. Si ritiene che abbia svolto un ruolo importante nella perdita di acqua dalle atmosfere di Venere e Marte, a causa della loro velocità di fuga inferiore.
+La fuga termica atmosferica è un processo in cui le piccole molecole gassose raggiungono velocità sufficientemente elevate da sfuggire al campo gravitazionale della Terra e raggiungere lo spazio esterno. Le particelle di un gas collidono tra loro a causa della loro energia termica. Queste collisioni accelerano e decelerano continuamente le particelle, facendo variare in modo continuo la loro velocità. Le particelle possono essere accelerate fino a raggiungere la cosiddetta velocità di fuga e a lasciare l'atmosfera. Questo processo, noto come fuga di Jeans, è fondamentale per la formazione e il mantenimento, oppure per l'evaporazione, dell'atmosfera di un pianeta. Si ritiene che abbia svolto un ruolo importante nella perdita di acqua dalle atmosfere di Venere e Marte, a causa della minore velocità di fuga di questi pianeti.
 
-In questo problema quantificheremo la dispersione (collizioni tra particelle di gas) e il tasso di perdita di idrogeno nell'atmosfera terrestre. La distribuzione di modulo e velocità di direzione delle molecole di un gas di massa $m$ e a temperatura $T$ è data dalla distribuzione di Maxwellian:
-$$
-f(v)\,d^3v = \left(\frac{m}{2\pi kT}\right)^{\frac{3}{2}} \exp\left(-\frac{mv^2}{2kT}\right) v^2 \sin(\theta)\, dv\,d\theta\,d\varphi \tag{1}
-$$
-dove $d^3v$ è il differenziale di velocità. In coordinate sferiche è espressa come $d^3v = v^2 \sin(\theta)\, dv\,d\theta\,d\varphi$.
+In questo problema quantificheremo la diffusione (le collisioni tra le particelle gassose) e la velocità di perdita di idrogeno nell'atmosfera terrestre. Il modulo e la direzione della distribuzione delle velocità delle molecole di un gas di massa $m$ e a una temperatura $T$ sono dati dalla distribuzione di Maxwell: $$ f(v)\,d^3v = \left(\frac{m}{2\pi kT}\right)^{\frac{3}{2}} \exp\left(-\frac{mv^2}{2kT}\right) v^2 \sin(\theta)\, dv\,d\theta\,d\varphi \tag{1} $$, dove $d^3v$ è il differenziale di velocità. In coordinate sferiche, essa si esprime come $d^3v = v^2 \sin(\theta)\, dv\,d\theta\,d\varphi$.
 
 ![[WoPhO_2013_Q4_p1_f1.png]]
 **Figura 1:** Illustrazione schematica della coordinata sferica.
 
-Pertanto, a qualsiasi temperatura ci possono essere sempre alcune molecole la cui velocità è maggiore della velocità di fuga. Una molecola situata nella parte inferiore dell'atmosfera non sarebbe, in generale, in grado di fuggire nello spazio esterno anche se la sua velocità è maggiore della velocità limite perché presto colliderebbe con altre molecole, perdendo una grande parte della sua energia. Per poter fuggire, queste molecole devono essere ad una certa altezza tale che la densità sia così bassa che la loro probabilità di collisione sia trascurabile. La regione dell'atmosfera in cui si soddisfa questa condizione si chiama esosfera e il suo confine inferiore, che separa la zona densa dall'esosfera, si chiama esobasi. La temperatura all'esobasi è di circa 1000 K.
+Pertanto, a qualsiasi temperatura, ci possono sempre essere alcune molecole la cui velocità è superiore alla velocità di fuga. In generale, una molecola situata nella parte inferiore dell'atmosfera non sarebbe in grado di sfuggire verso lo spazio esterno, anche se la sua velocità fosse superiore alla velocità limite, poiché ben presto colliderebbe con altre molecole, perdendo gran parte della propria energia. Per poter sfuggire, queste molecole devono trovarsi a una certa altezza tale che la densità sia così bassa che la loro probabilità di collisione sia trascurabile. La regione dell'atmosfera in cui questa condizione è soddisfatta è chiamata esosfera, e il suo limite inferiore, che separa la zona densa dall'esosfera, è chiamato esobase. La temperatura all'esobase è di circa 1000 K.
 
-### 1. Altezze di esobasi
+### 1. Altezza dell'exobase
 
-L'esobasi è definita come l'altezza sopra la quale una particella in movimento radialmente verso l'esterno subirà in media meno di una collisione di ritorno. Ciò significa che il percorso libero medio deve essere uguale all'altezza della scala, che è definita come l'altezza in cui la densità dell'atmosfera è $\frac{1}{e}$ inferiore a quella della superficie terrestre ($R_E = 6.37 \times 10^6$ m). Il percorso libero medio $\lambda$ è la distanza media percorsa da una particella in movimento in un gas (che consideriamo ideale) tra due collisioni consecutive e questo può essere espresso con la seguente equazione:
-$$
-\lambda(h) = \frac{1}{\sigma\, n_V(h)}, \tag{2}
-$$
-dove $\sigma$ è l'area di sezione incrociata effettiva per l'atomo di idrogeno-atmosfera di collisione $\sigma = 2 \times 10^{-19}\ \text{m}^2$ e $n_V$ è il numero di molecole per unità di volume. La densità dell'atmosfera diminuisce esponenzialmente dall'altitudine di 250 km:
-$$
-P(h) = P_{Ref}\exp\left(-\frac{(h - h_{Ref})}{H}\right), \tag{3}
-$$
-dove sappiamo che ad un'altitudine di 250 km, la pressione è di 21 $\mu$Pa. $H$ è l'altezza della scala e il suo valore è $H = 60$ km.
+L'exobase è definita come l'altezza al di sopra della quale una particella che si muove radialmente verso l'esterno subirà in media meno di una collisione di retrodiffusione. Ciò significa che il cammino libero medio deve essere uguale all'altezza di scala, definita come l'altezza alla quale la densità dell'atmosfera è $\frac{1}{e}$ più bassa rispetto a quella alla superficie terrestre ($R_E = 6.37 \times 10^6$ m). Il cammino libero medio $\lambda$ è la distanza media percorsa da una particella in movimento in un gas (che consideriamo ideale) tra due collisioni consecutive, e può essere espresso dalla seguente uguaglianza: $$ \lambda(h) = \frac{1}{\sigma\, n_V(h)}, \tag{2} $$, dove $\sigma$ è l'area di sezione trasversale efficace per la collisione tra l'atomo di idrogeno e l'atmosfera $\sigma = 2 \times 10^{-19}\ \text{m}^2$, e $n_V$ è il numero di molecole per unità di volume. La densità dell'atmosfera diminuisce in modo esponenziale a partire dall'altitudine di 250 km: $$ P(h) = P_{Ref}\exp\left(-\frac{(h - h_{Ref})}{H}\right), \tag{3} $$, dove sappiamo che a un'altitudine di 250 km la pressione è 21 $\mu$ Pa. $H$ è l'altezza di scala, e il suo valore è $H = 60$ km.
 
-**(a)** Determinare la media di percorso libero delle particelle d'aria $\lambda$ ad un'altitudine di 250 km. *(0,8 punti) *
+**(a)** Determinare la lunghezza media del libero cammino delle particelle d'aria $\lambda$ all'altitudine di 250 km. *(0,8 punti)*
 
-**(b)** Determina l'altezza dell'esobasi $h_{EB}$. *(1,2 punti) *
+**(b)** Determina l'altezza dell'exobase $h_{EB}$. *(1,2 punti)*
 
-### 2. Fluxo di fuga atmosferica
+### 2. Flusso di fuga atmosferica
 
-Le particelle nell'esobasi con velocità sufficiente verso l'esterno sfuggiranno all'attrazione gravitazionale.
+Le particelle presenti nell'esobase con una velocità verso l'esterno sufficiente sfuggiranno all'attrazione gravitazionale.
 
-**(a)** Supponendo una distribuzione maxwelliana, determinare la probabilità che un atomo di idrogeno abbia una velocità superiore alla velocità di fuga nell'esobasi. *(2,0 punti) *
+**(a)** Ipotizzando una distribuzione di Maxwell, determina la probabilità che un atomo di idrogeno abbia una velocità superiore alla velocità di fuga all'exobase. *(2,0 punti)*
 
-**(b)** Determinare il flusso di atomi di idrogeno (numero di particelle per unità di area e per unità di tempo) $\Phi$ che sfuggiranno all'atmosfera, sapendo che la concentrazione di atomi di idrogeno nell'esobasi è $n_H = 10^{11}\ \text{m}^{-3}$. Fai attenzione alle dimensioni. *(2,0 punti) *
+**(b)** Determina il flusso di atomi di idrogeno (numero di particelle per unità di area e per unità di tempo) $\Phi$ che sfuggirà all'atmosfera, sapendo che la concentrazione di atomi di idrogeno all'esobase è $n_H = 10^{11}\ \text{m}^{-3}$. Fai attenzione alle dimensioni. *(2,0 punti)*
 
 ![[WoPhO_2013_Q4_p3_f2.png]]
-**Figura 2:** Diagramma che mostra le diverse zone dell'atmosfera. Nell'esosfera, le particelle con velocità sufficientemente elevate possono lasciare l'atmosfera.
+**Figura 2:** Diagramma che mostra le diverse zone dell'atmosfera. Nell'esosfera, le particelle con velocità sufficientemente elevate possono abbandonare l'atmosfera.
 
 ### 3. Evaporazione dell'atmosfera
 
-L'escapamento termico atmosferico è uno dei processi che spiegano perché alcuni gas sono presenti nell'atmosfera e altri no. Attualmente la pressione atmosferica è di circa $P_0 = 10^5$ Pa e una frazione di $\chi_H = 5.5 \times 10^{-5}\%$ delle molecole atmosferiche sono molecole di idrogeno. Quando queste molecole raggiungono una certa altezza (più bassa di $h_{EB}$) si dividono in due atomi a causa della radiazione solare. La concentrazione di atomi di idrogeno nell'esobasi può essere considerata costante nel tempo.
+La perdita termica nell'atmosfera è uno dei processi che spiegano perché alcuni gas sono presenti nell'atmosfera e altri no. Attualmente la pressione atmosferica è di circa $P_0 = 10^5$ Pa e una frazione pari a $\chi_H = 5.5 \times 10^{-5}\%$ delle molecole dell'atmosfera è costituita da molecole di idrogeno. Quando queste molecole raggiungono una certa altezza (inferiore a $h_{EB}$), a causa della radiazione solare si scindono in due atomi. La concentrazione di atomi di idrogeno nell'esobase può essere considerata costante nel tempo.
 
-**(a)** Sapendo che la massa molare media dell'atmosfera è $M_{Atm} = 29\ \frac{\text{gr}}{\text{mol}}$, si stima il numero $N_H$ di atomi di idrogeno presenti nell'atmosfera terrestre. Supponiamo che la gravità vicino alla superficie terrestre sia $9.5\ \frac{\text{m}}{\text{s}^2}$. *(1 punti) *
+**(a)** Sapendo che la massa molare media dell'atmosfera è $M_{Atm} = 29\ \frac{\text{gr}}{\text{mol}}$, stima il numero $N_H$ di atomi di idrogeno presenti nell'atmosfera terrestre. Si assuma che la gravità vicino alla superficie terrestre sia $9.5\ \frac{\text{m}}{\text{s}^2}$. *(1 punto)*
 
-Scopri quanto tempo ci vorrebbe per la metà dell'atomo di idrogeno per sfuggire all'atmosfera terrestre. *(1,5 punti) *
+**(b)** Determina quanto tempo occorrerebbe affinché metà degli atomi di idrogeno sfuggisse all'atmosfera terrestre. *(1,5 punti)*
 
-**(c)** Trova anche questa volta per gli atomi di elio sulla Terra, sapendo che la loro concentrazione nell'esobasi è $n_{He} = 2.5 \times 10^{12}\ \text{m}^{-3}$. Gli atomi di elio sono i $5 \times 10^{-4}\%$ dell'atmosfera. *(1,5 punti) *
+**(c)** Trova anche questa volta il valore per gli atomi di elio sulla Terra, sapendo che la loro concentrazione nell'exobase è $n_{He} = 2.5 \times 10^{12}\ \text{m}^{-3}$. Gli atomi di elio sono il $5 \times 10^{-4}\%$ dell'atmosfera. *(1,5 punti)*
 
-L'escapamento di jeans non è l'unico processo di fuga atmosferica e ci sono anche altre reazioni sulla superficie della Terra che possono produrre gas atmosferici. Tuttavia, questi calcoli dovrebbero mostrare la differenza di ordine di grandezza della fuga di diversi gas.
+La fuga di Jeans non è l'unico processo di fuga atmosferica, e sulla superficie della Terra ci sono anche altre reazioni che possono produrre gas atmosferici. Tuttavia, questi calcoli dovrebbero mostrare la differenza in ordini di grandezza della fuga dei diversi gas.
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/19PXiN6nf7jSLFM4FqM2qYZM20NOlMec1/view)
 **Topic:** [[Kinetic Theory]], [[Earth & Environmental Science]]
@@ -473,7 +452,7 @@ L'escapamento di jeans non è l'unico processo di fuga atmosferica e ci sono anc
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="WoPhO 2013 — Quesito 5" data-tags="kg/prova,paese/International,comp/WoPhO,topic/electrostatics,argomento/elettromagnetismo,difficolta/5,multidisciplina/multi,object/point-charge,object/rod"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="WoPhO 2013 — Quesito 5" data-tags="kg/prova,paese/International,comp/WoPhO,topic/electrostatics,argomento/elettromagnetismo,difficolta/5,multidisciplina/multi,object/point-charge,object/rod,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -553,68 +532,68 @@ In this part the peculiarity of the circular motion around the dipole is analyze
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Movimento nel campo elettrostatico di un dipolo**
+**Moto nel campo elettrostatico di un dipolo**
 
-La caratterizzazione del movimento di oggetti punti, quando vengono applicate sia forze radiali che tangenziali, è solitamente piuttosto complicata e richiede strumenti matematici avanzati. Tuttavia, alcuni sistemi come il movimento di una carica puntaria vicino a un dipolo elettrico, che hanno un campo elettrostatico molto specifico, forniscono risultati interessanti, anche per il caso in cui non si conservi un momento angolare. Supponiamo che gli effetti relativistici e delle radiazioni elettromagnetiche possano essere trascurati, a meno che non sia indicato diversamente.
+La caratterizzazione del moto di un oggetto puntiforme, quando vengono applicate sia forze radiali sia forze tangenziali, è di solito piuttosto complicata e richiede strumenti matematici avanzati. Tuttavia, alcuni sistemi, come il moto di una carica puntiforme in prossimità di un dipolo elettrico, i quali presentano un campo elettrostatico molto specifico, forniscono risultati interessanti, anche nel caso in cui il momento angolare non sia conservato. Si assuma che gli effetti relativistici e quelli dovuti alla radiazione elettromagnetica possano essere trascurati, salvo diversa indicazione.
 
 ### 1. Movimento del dipolo
 
-Iniziare con un caso, in cui un piccolo oggetto carico a punto con una carica $+Q$ è fissato alla tabella. Il centro del dipolo è fissato alla distanza $L$ dall'oggetto carico (vedere figura 1). Il dipolo è costituito da due piccole palle identiche attaccate alla piccola e rigida canna con una lunghezza $d$, $d \ll L$, in modo da poter ignorare il momento di inerzia. Ciascuna delle palle ha una massa $m$ e ha carica $+q$ e $-q$. Il dipolo può ruotare intorno al suo centro in un piano parallelo alla superficie della tavola liscia.
+Si consideri il caso in cui un oggetto puntiforme di piccole dimensioni, dotato di carica $+Q$, è fissato al tavolo. Il centro del dipolo è fissato a una distanza $L$ dall'oggetto carico (vedi Figura 1). Il dipolo è costituito da due sfere identiche di piccole dimensioni, fissate a una sbarretta rigida e minuscola di lunghezza $d$, $d \ll L$, in modo che il momento d'inerzia possa essere trascurato. Ciascuna sfera ha massa $m$ e cariche $+q$ e $-q$. Il dipolo può ruotare attorno al proprio centro in un piano parallelo alla superficie del tavolo liscio.
 
 ![[WoPhO_2013_Q5_p1_f1.png]]
 **Figura 1:** Rappresentazione schematica del sistema utilizzato nella sezione 1.1.
 
-**1.** Calcolare il periodo delle piccole oscillazioni $T$ del dipolo intorno al suo asse di equilibrio stabile nel campo elettrostatico dell'oggetto carico.
+**1.** Calcolare il periodo delle piccole oscillazioni $T$ del dipolo attorno al proprio asse di equilibrio stabile nel campo elettrostatico dell'oggetto carico.
 
-Ora, il dipolo si muove liberamente attorno all'oggetto carico, che è ancora attaccato alla tavola. Il dipolo viene lanciato con una velocità iniziale $u$, come mostrato alla figura 2. I parametri del sistema sono scelti in modo tale che il periodo di oscillazione del dipolo nel campo elettrostatico dell'oggetto fisso sia sufficientemente grande da supporre che il dipolo sia sempre orientato lungo la linea tra il dipolo e l'oggetto carico.
+Ora il dipolo si muove liberamente attorno all'oggetto carico, che è ancora fissato al tavolo. Il dipolo viene lanciato con una velocità iniziale $u$, come mostrato nella Figura 2. I parametri del sistema sono scelti in modo tale che il periodo di oscillazione del dipolo nel campo elettrostatico dell'oggetto fisso sia sufficientemente grande da permettere di assumere che il dipolo sia sempre orientato lungo la linea che congiunge il dipolo e l'oggetto carico.
 
-**2.** Determinare la magnitudine delle componenti tangentili $v_{t1}$ e normali $v_{n1}$ della velocità del dipolo in termini di $Q$, $q$, $m$, $d$, $u$, $L$ e $r$. ($r$ è la distanza dal centro del dipolo all'oggetto carico).
+**2.** Determina il modulo delle componenti tangenziale $v_{t1}$ e normale $v_{n1}$ della velocità del dipolo in funzione di $Q$, $q$, $m$, $d$, $u$, $L$ e $r$. ($r$ è la distanza dal centro del dipolo all'oggetto carico).
 
-Per avvicinare il dipolo all'oggetto carico, la sua velocità iniziale deve essere inferiore a un certo valore critico $u < v_{cr}$.
+Affinché il dipolo si avvicini all'oggetto carico, la sua velocità iniziale dovrebbe essere inferiore a un certo valore critico $u < v_{cr}$.
 
 **3.** Trova questa velocità iniziale critica $v_{cr}$.
 
-**4.** Descrivere la traiettoria della massa centrale del dipolo nel caso in cui il dipolo venga lanciato con la velocità iniziale critica $v_{cr}$, tenendo conto di un tempo molto lungo (si verificano effetti di radiazione).
+**4.** Disegna la traiettoria del centro di massa del dipolo nel caso in cui il dipolo venga lanciato con la velocità iniziale critica $v_{cr}$, considerando un intervallo di tempo molto lungo (si manifestano gli effetti della radiazione).
 
 ![[WoPhO_2013_Q5_p2_f2.png]]
-**Figura 2:** Vista superiore della cassa, quando il dipolo si muove intorno al corpo carico fissato. (Non a scala)
+**Figura 2:** Vista in pianta del contenitore, quando il dipolo si muove attorno al corpo carico fissato. (Non in scala)
 
-Supponiamo che si applichi la condizione $u < v_{cr}$ e che gli effetti delle radiazioni siano molto piccoli.
+Si supponga che venga applicata la condizione $u < v_{cr}$ e che gli effetti delle radiazioni siano molto piccoli.
 
-**5.** Quanto tempo $t_1$ è necessario per ridurre la distanza tra il dipolo e il corpo carico alla metà della distanza originale?
+**5.** Quanto tempo $t_1$ è necessario per ridurre a metà della distanza iniziale la distanza tra il dipolo e il corpo carico?
 
-### 2. Movimento intorno al dipolo fisso
+### 2. Moto attorno al dipolo fisso
 
-In questa parte, analizzare una situazione in cui non si conserva una quantità di moto angolare. Il sistema è lo stesso della parte precedente, con l'unica differenza che il dipolo è fisso e il piccolo oggetto carico con una massa $2m$ si sta muovendo intorno al dipolo. Il campo elettrostatico del dipolo è più facile da descrivere nel sistema polare di coordinate, che è definito con la distanza $r$ dal centro del dipolo e l'angolo $\theta$ contato in senso contro orologio, come mostrato nella figura 3.
+In questa parte, analizza una situazione in cui il momento angolare non è conservato. Il sistema è lo stesso della parte precedente, con l'unica differenza che il dipolo è fisso e il piccolo oggetto carico di massa $2m$ si muove attorno al dipolo. Il campo elettrostatico del dipolo è più facile da descrivere nel sistema di coordinate polari, definito mediante la distanza $r$ dal centro del dipolo e l'angolo $\theta$ misurato in senso antiorario, come mostrato nella Figura 3.
 
 ![[WoPhO_2013_Q5_p2_f3.png]]
-**Figura 3:** Il sistema analizzato nella parte 2. (La direzione del vettore $E_n$ e $E_t$ potrebbe essere sbagliata)
+**Figura 3:** Il sistema analizzato nella Parte 2. (La direzione dei vettori $E_n$ e $E_t$ potrebbe essere errata)
 
-**1.** Determina il potenziale elettrostatico $\phi$ a una distanza $r \gg d$ dal dipolo, come funzione di $\theta$.
+**1.** Determinare il potenziale elettrostatico $\phi$ a una distanza $r \gg d$ dal dipolo, in funzione di $\theta$.
 
-**2.** Trova i componenti del campo elettrico $E_n$ e $E_\tau$ in termini di $r$, $\theta$, $q$ e $d$.
+**2.** Determina le componenti del campo elettrico $E_n$ e $E_\tau$ in funzione di $r$, $\theta$, $q$ e $d$.
 
-**3.** Qual è la coppia applicata all'oggetto in movimento che conta dal centro del dipolo quando l'oggetto è a distanza $r$ e angolo $\theta$ dal dipolo?
+**3.** Quale coppia di torsione viene applicata all'oggetto in movimento, misurata a partire dal centro del dipolo, quando l'oggetto si trova alla distanza $r$ e all'angolo $\theta$ dal dipolo?
 
-**4.** Determina la componente tangenziale della velocità $v_{\tau 2}$ dell'oggetto carico come funzione delle coordinate $r$ e $\theta$. *Signore: * $\dfrac{d\theta}{dt} = \omega$ velocità angolare.
+**4.** Determina la componente tangenziale della velocità $v_{\tau 2}$ dell'oggetto carico in funzione delle coordinate $r$ e $\theta$. *Suggerimento:* $\dfrac{d\theta}{dt} = \omega$ velocità angolare.
 
-**5.** Calcolare la componente normale della velocità $v_{n2}$ dell'oggetto in movimento.
+**5.** Calcola la componente normale della velocità $v_{n2}$ dell'oggetto in movimento.
 
 Ora è il momento di confrontare i risultati con la prima parte.
 
-**6.** Trova il tempo $t_2$ per ridurre la distanza tra il dipolo e il corpo carico a $L/2$.
+**6.** Determina il tempo $t_2$ necessario per ridurre a $L/2$ la distanza tra il dipolo e il corpo carico.
 
-### 3. Movimento circolare
+### 3. Moto circolare
 
-In questa parte viene analizzata la peculiarità del movimento circolare intorno al dipolo. Inizialmente, il sistema è lo stesso della parte 2, con l'eccezione che l'oggetto carico è collegato al centro del dipolo con una slitta rigida di isolamento di lunghezza $L$. Questa canna ruota facilmente attorno all'asse, che è perpendicolare alla superficie della tavola. Pertanto, l'oggetto carico si muove intorno al dipolo lungo una traiettoria circolare con raggio $L$.
+In questa parte si analizza la particolarità del moto circolare attorno al dipolo. Inizialmente, il sistema è lo stesso della Parte 2, con l'eccezione che l'oggetto carico è collegato al centro del dipolo mediante una sbarra isolante, rigida e leggera, di lunghezza $L$. Questa sbarra ruota agevolmente attorno all'asse perpendicolare alla superficie del tavolo. Pertanto, l'oggetto carico si muove attorno al dipolo lungo una traiettoria circolare di raggio $L$.
 
-Qual è la velocità massima e minima dell'oggetto carico $v_{\max}$ e $v_{\min}$ durante il movimento circolare intorno al dipolo?
+**1.** Quali sono la velocità massima e minima dell'oggetto carico $v_{\max}$ e $v_{\min}$ durante il moto circolare attorno al dipolo?
 
-**2.** Derivare un'espressione per la forza $N$ che agisce dall'oggetto in movimento sulla canna in termini di $m$, $L$, $Q$, $q$, $d$ e $u$.
+**2.** Deriva un'espressione per la forza $N$ che agisce dall'oggetto in movimento sulla sbarra in funzione di $m$, $L$, $Q$, $q$, $d$ e $u$.
 
-Con quale velocità iniziale $u_c$ dovrebbe essere lanciato l'oggetto carico, in modo che si muova intorno al dipolo lungo una traiettoria circolare, anche senza la canna rigida?
+**3.** Con quale velocità iniziale $u_c$ si dovrebbe lanciare l'oggetto carico, affinché si muova attorno al dipolo lungo una traiettoria circolare, anche senza l'asta rigida?
 
-**4.** Segnare l'orbita dell'oggetto carico per la situazione descritta in 3 dopo un lungo periodo di tempo (gli effetti delle radiazioni influenzano il movimento).
+**4.** Disegna lo schizzo dell'orbita dell'oggetto carico per la situazione descritta al punto 3 dopo molto tempo (gli effetti della radiazione hanno il loro impatto sul moto).
 
 **Matematica utile:** $\displaystyle\int \frac{x\,dx}{\sqrt{A-x^2}} = -\sqrt{A-x^2} + C$, dove $A$ e $C$ sono alcune costanti.
 
@@ -626,7 +605,7 @@ Con quale velocità iniziale $u_c$ dovrebbe essere lanciato l'oggetto carico, in
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="WoPhO 2013 — Quesito 6" data-tags="kg/prova,paese/International,comp/WoPhO,topic/circuits,argomento/elettromagnetismo,difficolta/5,multidisciplina/mono,object/capacitor,object/wire"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="WoPhO 2013 — Quesito 6" data-tags="kg/prova,paese/International,comp/WoPhO,topic/circuits,argomento/elettromagnetismo,difficolta/5,multidisciplina/mono,object/capacitor,object/wire,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -657,7 +636,7 @@ I bordi di un dodecaedro sono costituiti da fili di resistenza elettrica trascur
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="WoPhO 2013 — Quesito 7" data-tags="kg/prova,paese/International,comp/WoPhO,topic/rotational-dynamics,argomento/meccanica,difficolta/5,multidisciplina/mono"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="WoPhO 2013 — Quesito 7" data-tags="kg/prova,paese/International,comp/WoPhO,topic/rotational-dynamics,argomento/meccanica,difficolta/5,multidisciplina/mono,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -688,7 +667,7 @@ Un anello omogeneo si trova orizzontalmente su due binari paralleli identici. La
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="WoPhO 2013 — Quesito 8" data-tags="kg/prova,paese/International,comp/WoPhO,topic/wave-optics,argomento/ottica,difficolta/5,multidisciplina/mono,object/bubble,object/tank-container,object/lens"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="WoPhO 2013 — Quesito 8" data-tags="kg/prova,paese/International,comp/WoPhO,topic/wave-optics,argomento/ottica,difficolta/5,multidisciplina/mono,object/bubble,object/tank-container,object/lens,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -714,7 +693,7 @@ In the figure below, the taken photos are placed side by side and indicated by n
 **Topic:** [[Wave Optics]], [[Geometric Optics]]
 **Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Ray Tracing (metodo)|Ray Tracing]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Bubble (object)|Bubble]], [[Tank/Container (object)|Tank/Container]], [[Lens (object)|Lens]]
+**Objects:** [[Bubble (object)|Bubble]], [[Tank-Container (object)|Tank/Container]], [[Lens (object)|Lens]]
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -739,11 +718,11 @@ Nella figura seguente, le foto sono posizionate fianco a fianco e indicate con i
 **Topic:** [[Wave Optics]], [[Geometric Optics]]
 **Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Ray Tracing (metodo)|Ray Tracing]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Bubble (object)|Bubble]], [[Tank/Container (object)|Tank/Container]], [[Lens (object)|Lens]]
+**Objects:** [[Bubble (object)|Bubble]], [[Tank-Container (object)|Tank/Container]], [[Lens (object)|Lens]]
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="WoPhO 2013 — Quesito 9" data-tags="kg/prova,paese/International,comp/WoPhO,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/photon"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="WoPhO 2013 — Quesito 9" data-tags="kg/prova,paese/International,comp/WoPhO,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/photon,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -777,24 +756,20 @@ In recent experiments [^1], it has been reported that such LED-s have been const
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Diodo di emissioni luminose ad alta efficienza** (idea di Mihkel Heidelberg)
+**Diodo emettitore di luce ad alta efficienza** (idea fornita da Mihkel Heidelberg)
 
-**Introduzione.** Rispetto alle normali lampadine, i diodi emettenti luce (LED) offrono un'efficienza di illuminazione molto elevata. La ragione è che la distribuzione di energia spettrale delle lampade ordinarie è vicina alla radiazione del corpo nero, nel qual caso si può dire che i fotoni sono in equilibrio termico con il corpo nero. Quindi, l'energia totale irradiata da un corpo nero per unità di area, tempo e intervallo di frequenza unitario è data dalla legge di Planck
-$$I = \frac{2\pi h}{c^2}\frac{\nu^3}{e^{h\nu/kT}-1},$$
-dove $\nu$ è la frequenza, $h = 6.626 \times 10^{-34}\ \text{J}\cdot\text{s}$ la costante di Planck, $c = 2.997 \times 10^8\ \text{m/s}$ la velocità della luce, $k = 1.38 \times 10^{-23}\ \text{J}\cdot\text{K}^{-1}$ la costante di Boltzmann e $T$ la temperatura; si noti che
-$$\int_0^\infty I\,d\nu = \sigma T^4,$$
-dove $\sigma = 5.678 \times 10^{-8}\ \text{W}\cdot\text{m}^{-2}\cdot\text{K}^{-4}$ è la costante di Stefan-Boltzmann. Con una radiazione del corpo nero, molta energia viene sprecata irradiando luce invisibile. Nel frattempo, i LED possono essere costruiti in modo che irradiino quasi solo luce visibile.
+**Introduzione.** Rispetto alle comuni lampadine, i diodi emettitori di luce (LED) offrono un'efficienza luminosa molto elevata. Il motivo è che la distribuzione spettrale dell'energia delle lampade comuni è prossima a quella della radiazione del corpo nero; in tal caso si può affermare che i fotoni sono in equilibrio termico con il corpo nero. Allora, l'energia totale irraggiata da un corpo nero per unità di area, per unità di tempo e per intervallo di frequenza unitario è data dalla legge di Planck $$I = \frac{2\pi h}{c^2}\frac{\nu^3}{e^{h\nu/kT}-1},$$, dove $\nu$ è la frequenza, $h = 6.626 \times 10^{-34}\ \text{J}\cdot\text{s}$ la costante di Planck, $c = 2.997 \times 10^8\ \text{m/s}$ la velocità della luce, $k = 1.38 \times 10^{-23}\ \text{J}\cdot\text{K}^{-1}$ la costante di Boltzmann e $T$ la temperatura; si noti che $$\int_0^\infty I\,d\nu = \sigma T^4,$$, dove $\sigma = 5.678 \times 10^{-8}\ \text{W}\cdot\text{m}^{-2}\cdot\text{K}^{-4}$ è la costante di Stefan-Boltzmann. Nella radiazione del corpo nero, una grande quantità di energia viene sprecata irraggiando luce non visibile. Nel frattempo, i LED possono essere realizzati in modo da irraggiare quasi esclusivamente luce visibile.
 
-In recenti esperimenti [^1] è stato riportato che sono stati costruiti LED con efficienza superiore al 100%. In questo caso l'efficienza è definita come il rapporto tra l'energia luminosa irradiata e l'energia elettrica consumata.
+In esperimenti recenti [^1], è stato riportato che sono stati realizzati LED di tale tipo con un'efficienza superiore al 100%. Qui l'efficienza è definita come il rapporto tra l'energia luminosa irradiata e l'energia elettrica consumata.
 
-**Problema.** Sulla base di approssimazioni ragionevoli, si può trovare l'efficienza teoricamente più elevata possibile di un LED supponendo che:
+**Problema.** Sulla base di approssimazioni ragionevoli, determina qual è, in teoria, l'efficienza massima possibile di un LED, supponendo che:
 
-- **(a)** il LED ha un dissipatore di calore che viene mantenuto a temperatura ambiente $T_0 = 293$ K (attraverso uno scambio di calore abbastanza rapido con il mezzo circostante);
+- **(a)** il LED dispone di un dissipatore di calore mantenuto alla temperatura ambiente di $T_0 = 293$ K (tramite uno scambio termico sufficientemente rapido con il mezzo circostante);
 - **(b)** il LED emette luce a lunghezze d'onda inferiori a $\lambda_0 = 700$ nm;
-- **(b)** la superficie della parte che emette la luce del LED è $S = 1\ \text{mm}^2$;
+- **(b)** l'area superficiale della parte emettitrice di luce del LED è $S = 1\ \text{mm}^2$;
 - **(c)** la potenza di emissione luminosa del LED è $P = 1\ \mu\text{W}$.
 
-[^1]: P. Santhanam et al, *Diodi di emissione luminosa termoelettrica operanti al di sopra dell'efficienza di unità *, fis. Il reverendo. Lett. **108**, 097403 (2012).
+[^1]: P. Santhanam et al., *Thermoelectrically Pumped Light-Emitting Diodes Operating above Unity Efficiency*, Phys. Rev. Lett. **108**, 097403 (2012).
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1EJES27gLvgk6jYwOZzllgHDNwr_XvXpE/view)
 **Topic:** [[Modern-Quantum Physics]], [[Thermodynamics]]
@@ -804,7 +779,7 @@ In recenti esperimenti [^1] è stato riportato che sono stati costruiti LED con 
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="WoPhO 2013 — Quesito 10" data-tags="kg/prova,paese/International,comp/WoPhO,topic/magnetism,argomento/elettromagnetismo,difficolta/5,multidisciplina/mono"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="WoPhO 2013 — Quesito 10" data-tags="kg/prova,paese/International,comp/WoPhO,topic/magnetism,argomento/elettromagnetismo,difficolta/5,multidisciplina/mono,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 

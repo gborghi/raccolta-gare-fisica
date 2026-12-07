@@ -5,8 +5,6 @@ concept_id: method_interference_&_diffraction_analysis
 tags:
   - graph/method
 ---
-<img class="concept-icon" src="../static/concept-icons/interference-diffraction-analysis-metodo.svg" alt="" loading="lazy">
-
 
 
 *Method* — **372** problemi/quesiti.

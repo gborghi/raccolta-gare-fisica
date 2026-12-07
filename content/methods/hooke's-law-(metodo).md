@@ -5,8 +5,6 @@ concept_id: method_hooke's_law
 tags:
   - graph/method
 ---
-<img class="concept-icon" src="../static/concept-icons/hookes-law-metodo.svg" alt="" loading="lazy">
-
 
 
 *Method* — **601** problemi/quesiti.

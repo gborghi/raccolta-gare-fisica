@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OPhO 2023 — Open — Quesito 1" data-tags="kg/prova,paese/International,comp/OPhO,topic/newtonian-mechanics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/disk"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OPhO 2023 — Open — Quesito 1" data-tags="kg/prova,paese/International,comp/OPhO,topic/newtonian-mechanics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/disk,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -50,7 +50,7 @@ Ora, considerate uno scenario in cui una moneta con densità uniforme e larghezz
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OPhO 2023 — Open — Quesito 2" data-tags="kg/prova,paese/International,comp/OPhO,topic/rotational-dynamics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/disk"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OPhO 2023 — Open — Quesito 2" data-tags="kg/prova,paese/International,comp/OPhO,topic/rotational-dynamics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/disk,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -147,7 +147,7 @@ Ora, considerate uno scenario in cui una moneta con densità uniforme e larghezz
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OPhO 2023 — Open — Quesito 5" data-tags="kg/prova,paese/International,comp/OPhO,topic/biology,argomento/biologia,difficolta/4,multidisciplina/multi"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OPhO 2023 — Open — Quesito 5" data-tags="kg/prova,paese/International,comp/OPhO,topic/biology,argomento/biologia,difficolta/4,multidisciplina/multi,topic/mathematics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -318,7 +318,7 @@ Nota: Come i problemi di relatività standard, stiamo assumendo osservatori inte
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="OPhO 2023 — Open — Quesito 10" data-tags="kg/prova,paese/International,comp/OPhO,topic/newtonian-mechanics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/ball"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="OPhO 2023 — Open — Quesito 10" data-tags="kg/prova,paese/International,comp/OPhO,topic/newtonian-mechanics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/ball,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -395,30 +395,30 @@ Let's consider a smooth ball with a radius of $0.2$ m and a mass of $0.1$ kg dro
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Stragg 2.** In generale, possiamo descrivere la traggere quadratica su un oggetto con la seguente legge di forza:
+**Resistenza aerodinamica 2.** In generale, possiamo descrivere la resistenza aerodinamica quadratica agente su un oggetto mediante la seguente legge della forza:
 
 $$F_D = \frac{1}{2}C_D \rho A v^2$$
 
-se $A$ è l'area trasversale dell'oggetto esposto al flusso d'aria, $v$ è la velocità dell'oggetto in un fluido e $C_D$ è il coefficiente di resistenza, una quantità senza dimensioni che varia in base alla forma.
+dove $A$ è l'area della sezione trasversale dell'oggetto esposto al flusso d'aria, $v$ è la velocità dell'oggetto in un fluido e $C_D$ è il coefficiente di resistenza, una grandezza adimensionale che varia in base alla forma.
 
-Un'altra quantità utile da conoscere è il numero di Reynold, una quantità senza dimensioni che aiuta a prevedere i modelli di flusso dei fluidi. È data dalla formula:
+Un'altra grandezza utile da conoscere è il numero di Reynolds, una grandezza adimensionale che aiuta a prevedere i regimi di flusso dei fluidi. È dato dalla formula:
 
 $$\mathrm{Re} = \frac{\rho v L}{\mu}$$
 
-dove $\rho$ è la densità del fluido circostante, $\mu$ è la viscosità dinamica del fluido e $L$ è un parametro di lunghezza di riferimento che varia a seconda di ogni oggetto. Per una sfera liscia $^1$ che viaggia in un fluido, il suo diametro serve come parametro di lunghezza di riferimento.
+dove $\rho$ è la densità del fluido circostante, $\mu$ è la viscosità dinamica del fluido e $L$ è un parametro di lunghezza di riferimento che varia in base a ciascun oggetto. Per una sfera liscia$^1$ che si muove all'interno di un fluido, il suo diametro funge da parametro di lunghezza di riferimento.
 
 ![[_attachments/OPhO_2023_Open/OPhO_2023_Open_p6_f1.png]]
-*Un grafico logaritmico di $C_D$ vs Re di una sfera dal Centro di Ricerca Glenn della NASA.*
+*Un grafico logaritmico di $C_D$ in funzione di Re per una sfera del NASA Glenn Research Center.*
 
-La relazione tra il coefficiente di resistenza e il numero di Reynold è di grande importanza. A causa della complessità della dinamica dei fluidi, i dati empirici sono comunemente utilizzati, come illustrato nella figura sopra. In particolare, la cifra indica una significativa diminuzione del coefficiente di resistenza intorno a $\mathrm{Re} \approx 4 \times 10^5$. Questo fenomeno, noto come la crisi di trazione, si verifica quando una sfera passa dal flusso laminare al flusso turbolento, con conseguente ampia trazione e alta trazione. La tabella del link seguente presenta un intervallo di $C_d$ rispetto ai valori Re di una sfera liscia.
+La relazione tra il coefficiente di resistenza e il numero di Reynolds riveste notevole importanza. A causa della complessità della dinamica dei fluidi, si ricorre comunemente a dati empirici, come mostrato nella figura fornita sopra. In particolare, la figura indica una diminuzione significativa del coefficiente di resistenza intorno a $\mathrm{Re} \approx 4 \times 10^5$. Questo fenomeno, noto come crisi della resistenza, si verifica quando una sfera passa da un flusso laminare a uno turbolento, con la conseguenza di una scia ampia e di una resistenza elevata. La tabella nel link sottostante presenta un intervallo di valori di $C_d$ in funzione di Re per una sfera liscia.
 
-> $^1$ che significa superficie liscia.
+> $^1$ che indica una superficie liscia.
 
 Tabella Desmos: https://www.desmos.com/calculator/wmpkg5wnt0
 
-Consideriamo una palla liscia con un raggio di $0.2$ m e una massa di $0.1$ kg caduta in aria con una densità costante di $\rho = 1.255$ kg/m$^3$. Si scopre che a velocità di 5 m/s, il numero di palla di Reynold è $3.41 \cdot 10^5$. Se la palla viene abbassata dal riposo, si avvicina a una velocità terminale *stabile * $v_1$. Se la palla viene abbassata verso il basso con velocità sufficiente, subirà turbolenze e si avvicinerà a una velocità terminale * stabile * $v_2$. Trova $\Delta v = v_2 - v_1$. Ignorare le velocità terminali trovate per i numeri Reynold inferiori ad un ordine di magnitudine $10^{-1}$.
+Consideriamo una sfera liscia con raggio di $0.2$ m e massa di $0.1$ kg, lasciata cadere nell'aria avente densità costante pari a $\rho = 1.255$ kg/m$^3$. Si riscontra che, a una velocità di 5 m/s, il numero di Reynolds della sfera è $3.41 \cdot 10^5$. Se la sfera viene lasciata cadere partendo da ferma, si avvicina a una velocità terminale *stabile* pari a $v_1$. Se la sfera viene lasciata cadere verso il basso con una velocità sufficiente, subirà turbolenza e si avvicinerà a una velocità terminale *stabile* pari a $v_2$. Determinare $\Delta v = v_2 - v_1$. Si ignorino eventuali velocità terminali riscontrate per numeri di Reynolds inferiori a un ordine di grandezza pari a $10^{-1}$.
 
-Nota: Questo problema è altamente idealizzato in quanto presuppone che l'atmosfera abbia un'aria di densità e temperatura costanti. In realtà, questo non è vero!
+**Note:** Questo problema è fortemente idealizzato, poiché presuppone che l'atmosfera sia composta da aria a densità e temperatura costanti. In realtà, non è così!
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1AzC04XO3yuIJfwh29MHplPFZRakVGyoT/view)
 **Risposta:** **4.98 m/s**
@@ -428,13 +428,13 @@ Nota: Questo problema è altamente idealizzato in quanto presuppone che l'atmosf
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Sphere (object)|Sphere]]
 
-> *Le seguenti informazioni si applicano ai due seguenti problemi.* La foto mostra una ruota di un'auto a 4 ruote di peso 1200 kg. La pressione assoluta all'interno del pneumatico è $3.0 \times 10^5$ Pa. La pressione atmosferica è $1.0 \times 10^5$ Pa. Supponiamo che la gomma abbia una "rigidità" trascurabile (cioè: un modulo di Sheer negligibilmente basso rispetto al modulo di Young).
+> *The following information applies for the next two problems.* Pictured is a wheel from a 4-wheeled car of weight 1200kg. The absolute pressure inside the tire is $3.0 \times 10^5$ Pa. Atmospheric pressure is $1.0 \times 10^5$ Pa. Assume the rubber has negligible "stiffness" (i.e. a negligibly low Sheer modulus compared to its Young's modulus).
 
 ![[_attachments/OPhO_2023_Open/OPhO_2023_Open_p7_f1.png]]
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="OPhO 2023 — Open — Quesito 12" data-tags="kg/prova,paese/International,comp/OPhO,topic/elasticity-and-materials,argomento/meccanica,difficolta/4,multidisciplina/mono,object/wheel"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="OPhO 2023 — Open — Quesito 12" data-tags="kg/prova,paese/International,comp/OPhO,topic/elasticity-and-materials,argomento/meccanica,difficolta/4,multidisciplina/mono,object/wheel,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -463,7 +463,7 @@ Nota: Questo problema è altamente idealizzato in quanto presuppone che l'atmosf
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="OPhO 2023 — Open — Quesito 13" data-tags="kg/prova,paese/International,comp/OPhO,topic/elasticity-and-materials,argomento/meccanica,difficolta/4,multidisciplina/mono,object/wheel"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="OPhO 2023 — Open — Quesito 13" data-tags="kg/prova,paese/International,comp/OPhO,topic/elasticity-and-materials,argomento/meccanica,difficolta/4,multidisciplina/mono,object/wheel,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -507,7 +507,7 @@ Nota: Questo problema è altamente idealizzato in quanto presuppone che l'atmosf
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Sphere (object)|Sphere]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Sphere (object)|Sphere]], [[Tank-Container (object)|Tank/Container]]
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -519,7 +519,7 @@ Nota: Questo problema è altamente idealizzato in quanto presuppone che l'atmosf
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Sphere (object)|Sphere]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Sphere (object)|Sphere]], [[Tank-Container (object)|Tank/Container]]
 
 
 
@@ -552,7 +552,7 @@ Nota: Questo problema è altamente idealizzato in quanto presuppone che l'atmosf
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="OPhO 2023 — Open — Quesito 16" data-tags="kg/prova,paese/International,comp/OPhO,topic/rotational-dynamics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/sphere,object/beam"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="OPhO 2023 — Open — Quesito 16" data-tags="kg/prova,paese/International,comp/OPhO,topic/rotational-dynamics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/sphere,object/beam,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -653,7 +653,7 @@ Sotto il peso della tavola, la sfera inizia a rotolare senza scivolare sul pavim
 
 
 
-<span class="atom-split" id="q19" data-atom="q19" data-title="OPhO 2023 — Open — Quesito 19" data-tags="kg/prova,paese/International,comp/OPhO,topic/electromagnetism,argomento/elettromagnetismo,difficolta/4,multidisciplina/mono,object/sphere"></span>
+<span class="atom-split" id="q19" data-atom="q19" data-title="OPhO 2023 — Open — Quesito 19" data-tags="kg/prova,paese/International,comp/OPhO,topic/electromagnetism,argomento/elettromagnetismo,difficolta/4,multidisciplina/mono,object/sphere,topic/electromagnetic-induction"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -680,7 +680,7 @@ Sotto il peso della tavola, la sfera inizia a rotolare senza scivolare sul pavim
 
 
 
-<span class="atom-split" id="q20" data-atom="q20" data-title="OPhO 2023 — Open — Quesito 20" data-tags="kg/prova,paese/International,comp/OPhO,topic/astrophysics,argomento/gravitazione-e-astrofisica,difficolta/4,multidisciplina/multi,object/star,object/photon,object/gas"></span>
+<span class="atom-split" id="q20" data-atom="q20" data-title="OPhO 2023 — Open — Quesito 20" data-tags="kg/prova,paese/International,comp/OPhO,topic/astrophysics,argomento/gravitazione-e-astrofisica,difficolta/4,multidisciplina/multi,object/star,object/photon,object/gas,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -707,7 +707,7 @@ Sotto il peso della tavola, la sfera inizia a rotolare senza scivolare sul pavim
 
 
 
-<span class="atom-split" id="q21" data-atom="q21" data-title="OPhO 2023 — Open — Quesito 21" data-tags="kg/prova,paese/International,comp/OPhO,topic/newtonian-mechanics,argomento/meccanica,difficolta/4,multidisciplina/multi"></span>
+<span class="atom-split" id="q21" data-atom="q21" data-title="OPhO 2023 — Open — Quesito 21" data-tags="kg/prova,paese/International,comp/OPhO,topic/newtonian-mechanics,argomento/meccanica,difficolta/4,multidisciplina/multi,topic/mathematics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -746,7 +746,7 @@ Quando il bambino è in posizione $(x, y) = (L, 0)$, qual è la magnitudine dell
 
 
 
-<span class="atom-split" id="q22" data-atom="q22" data-title="OPhO 2023 — Open — Quesito 22" data-tags="kg/prova,paese/International,comp/OPhO,topic/newtonian-mechanics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/wheel"></span>
+<span class="atom-split" id="q22" data-atom="q22" data-title="OPhO 2023 — Open — Quesito 22" data-tags="kg/prova,paese/International,comp/OPhO,topic/newtonian-mechanics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/wheel,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -754,49 +754,7 @@ Quando il bambino è in posizione $(x, y) = (L, 0)$, qual è la magnitudine dell
 
 **Tricycle.** A boy is riding a tricycle across along a sidewalk that is parallel to the $x$-axis. This tricycle contains three identical wheels with radius 0.5 m. The front wheel is free to rotate while the last two wheels are parallel to each other and to the main body of the tricycle. See the diagram.
 
-
-
-<figure class="tikz-fig">
-<!-- This file was generated by dvisvgm 3.2.2 -->
-<svg version='1.1' xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='170.878796pt' height='110.125415pt' viewBox='-68.015691 -64.910503 170.878796 110.125415'>
-<defs>
-<path id='g0-49' d='M2.929016-6.37609C2.929016-6.615193 2.929016-6.635118 2.699875-6.635118C2.082192-5.997509 1.205479-5.997509 .886675-5.997509V-5.688667C1.085928-5.688667 1.673724-5.688667 2.191781-5.947696V-.787049C2.191781-.428394 2.161893-.308842 1.265255-.308842H.946451V0C1.295143-.029888 2.161893-.029888 2.560399-.029888S3.825654-.029888 4.174346 0V-.308842H3.855542C2.958904-.308842 2.929016-.418431 2.929016-.787049V-6.37609Z'/>
-<path id='g0-109' d='M1.09589-3.427148V-.757161C1.09589-.308842 .986301-.308842 .318804-.308842V0C.667497-.009963 1.175592-.029888 1.444583-.029888C1.703611-.029888 2.221669-.009963 2.560399 0V-.308842C1.892902-.308842 1.783313-.308842 1.783313-.757161V-2.590286C1.783313-3.626401 2.49066-4.184309 3.128269-4.184309C3.755915-4.184309 3.865504-3.646326 3.865504-3.078456V-.757161C3.865504-.308842 3.755915-.308842 3.088418-.308842V0C3.437111-.009963 3.945205-.029888 4.214197-.029888C4.473225-.029888 4.991283-.009963 5.330012 0V-.308842C4.662516-.308842 4.552927-.308842 4.552927-.757161V-2.590286C4.552927-3.626401 5.260274-4.184309 5.897883-4.184309C6.525529-4.184309 6.635118-3.646326 6.635118-3.078456V-.757161C6.635118-.308842 6.525529-.308842 5.858032-.308842V0C6.206725-.009963 6.714819-.029888 6.983811-.029888C7.242839-.029888 7.760897-.009963 8.099626 0V-.308842C7.581569-.308842 7.332503-.308842 7.32254-.607721V-2.510585C7.32254-3.367372 7.32254-3.676214 7.013699-4.034869C6.874222-4.204234 6.545455-4.403487 5.967621-4.403487C5.13076-4.403487 4.692403-3.805729 4.523039-3.427148C4.383562-4.293898 3.646326-4.403487 3.198007-4.403487C2.470735-4.403487 2.002491-3.975093 1.723537-3.35741V-4.403487L.318804-4.293898V-3.985056C1.016189-3.985056 1.09589-3.915318 1.09589-3.427148Z'/>
-</defs>
-<g id='page1'>
-<path d='M-67.617186 44.816407V-40.2266H102.4646V44.816407Z' stroke='#000' fill='none' stroke-width='.79701'/>
-<path d='M-50.3789-54.3984H14.3594' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-52.87499-54.398416L-49.304676-53.05467L-50.48046-54.398416L-49.304676-55.74607Z'/>
-<path d='M-52.87499-54.398416L-49.304676-53.05467L-50.48046-54.398416L-49.304676-55.74607Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M16.85545-54.398416L13.285134-55.74607L14.46092-54.398416L13.285134-53.05467Z'/>
-<path d='M16.85545-54.398416L13.285134-55.74607L14.46092-54.398416L13.285134-53.05467Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 41.3046 -103.0903)'>
-<use x='-67.616449' y='44.814915' xlink:href='#g0-49'/>
-<use x='-59.314235' y='44.814915' xlink:href='#g0-109'/>
-</g>
-<path d='M20.4883-54.3984H85.2266' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M17.99216-54.398416L21.562469-53.05467L20.38669-54.398416L21.562469-55.74607Z'/>
-<path d='M17.99216-54.398416L21.562469-53.05467L20.38669-54.398416L21.562469-55.74607Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M87.72262-54.398416L84.15231-55.74607L85.32809-54.398416L84.15231-53.05467Z'/>
-<path d='M87.72262-54.398416L84.15231-55.74607L85.32809-54.398416L84.15231-53.05467Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 112.1716 -103.0903)'>
-<use x='-67.616449' y='44.814915' xlink:href='#g0-49'/>
-<use x='-59.314235' y='44.814915' xlink:href='#g0-109'/>
-</g>
-<path d='M-53.4414-48.7305V-54.3984' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M17.4258-48.7305V-54.3984' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M88.2926-48.7305V-54.3984' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-44.9375-11.8789H-19.4258' stroke='#000' fill='none' stroke-width='1.99255' stroke-miterlimit='10'/>
-<path d='M-44.9375 16.4688H-19.4258' stroke='#000' fill='none' stroke-width='1.99255' stroke-miterlimit='10'/>
-<path d='M23.0938 2.293C23.0938-.8359 20.5547-3.375 17.4258-3.375C14.293-3.375 11.7539-.8359 11.7539 2.293C11.7539 5.4258 14.293 7.9648 17.4258 7.9648C20.5547 7.9648 23.0938 5.4258 23.0938 2.293Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M11.7539 2.293H23.0938' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M17.4258 7.9648V-3.375' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M54.2736 12.2148L74.1176-7.625' stroke='#000' fill='none' stroke-width='1.99255' stroke-miterlimit='10'/>
-</g>
-</svg>
-</figure>
-
-
+![[_attachments/OPhO_2023_Open/OPhO_2023_Open_p9_f2.png]]
 
 The front wheel is rotating at a constant angular speed of $\omega = 3$ rad/s. The child is controlling the tricycle such that the front wheel is making an angle of $\theta(t) = 0.15\sin((0.1 \text{ rad/s})t)$ with the main body of the tricycle. Determine the maximum lateral acceleration in m/s$^2$. Assume a massless frame. The marked plus sign implies CoM. The degree is in radians.
 
@@ -811,49 +769,7 @@ The front wheel is rotating at a constant angular speed of $\omega = 3$ rad/s. T
 
 Un ragazzo sta guidando una tricicletta lungo un marciapiede parallelo all'asse $x$. Questo triciclo contiene tre ruote identiche con raggio di 0,5 m. La ruota anteriore è libera di rotazione mentre le ultime due ruote sono parallele tra loro e al corpo principale del triciclo. Guarda il diagramma.
 
-
-
-<figure class="tikz-fig">
-<!-- This file was generated by dvisvgm 3.2.2 -->
-<svg version='1.1' xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='170.878796pt' height='110.125415pt' viewBox='-68.015691 -64.910503 170.878796 110.125415'>
-<defs>
-<path id='g0-49' d='M2.929016-6.37609C2.929016-6.615193 2.929016-6.635118 2.699875-6.635118C2.082192-5.997509 1.205479-5.997509 .886675-5.997509V-5.688667C1.085928-5.688667 1.673724-5.688667 2.191781-5.947696V-.787049C2.191781-.428394 2.161893-.308842 1.265255-.308842H.946451V0C1.295143-.029888 2.161893-.029888 2.560399-.029888S3.825654-.029888 4.174346 0V-.308842H3.855542C2.958904-.308842 2.929016-.418431 2.929016-.787049V-6.37609Z'/>
-<path id='g0-109' d='M1.09589-3.427148V-.757161C1.09589-.308842 .986301-.308842 .318804-.308842V0C.667497-.009963 1.175592-.029888 1.444583-.029888C1.703611-.029888 2.221669-.009963 2.560399 0V-.308842C1.892902-.308842 1.783313-.308842 1.783313-.757161V-2.590286C1.783313-3.626401 2.49066-4.184309 3.128269-4.184309C3.755915-4.184309 3.865504-3.646326 3.865504-3.078456V-.757161C3.865504-.308842 3.755915-.308842 3.088418-.308842V0C3.437111-.009963 3.945205-.029888 4.214197-.029888C4.473225-.029888 4.991283-.009963 5.330012 0V-.308842C4.662516-.308842 4.552927-.308842 4.552927-.757161V-2.590286C4.552927-3.626401 5.260274-4.184309 5.897883-4.184309C6.525529-4.184309 6.635118-3.646326 6.635118-3.078456V-.757161C6.635118-.308842 6.525529-.308842 5.858032-.308842V0C6.206725-.009963 6.714819-.029888 6.983811-.029888C7.242839-.029888 7.760897-.009963 8.099626 0V-.308842C7.581569-.308842 7.332503-.308842 7.32254-.607721V-2.510585C7.32254-3.367372 7.32254-3.676214 7.013699-4.034869C6.874222-4.204234 6.545455-4.403487 5.967621-4.403487C5.13076-4.403487 4.692403-3.805729 4.523039-3.427148C4.383562-4.293898 3.646326-4.403487 3.198007-4.403487C2.470735-4.403487 2.002491-3.975093 1.723537-3.35741V-4.403487L.318804-4.293898V-3.985056C1.016189-3.985056 1.09589-3.915318 1.09589-3.427148Z'/>
-</defs>
-<g id='page1'>
-<path d='M-67.617186 44.816407V-40.2266H102.4646V44.816407Z' stroke='#000' fill='none' stroke-width='.79701'/>
-<path d='M-50.3789-54.3984H14.3594' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-52.87499-54.398416L-49.304676-53.05467L-50.48046-54.398416L-49.304676-55.74607Z'/>
-<path d='M-52.87499-54.398416L-49.304676-53.05467L-50.48046-54.398416L-49.304676-55.74607Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M16.85545-54.398416L13.285134-55.74607L14.46092-54.398416L13.285134-53.05467Z'/>
-<path d='M16.85545-54.398416L13.285134-55.74607L14.46092-54.398416L13.285134-53.05467Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 41.3046 -103.0903)'>
-<use x='-67.616449' y='44.814915' xlink:href='#g0-49'/>
-<use x='-59.314235' y='44.814915' xlink:href='#g0-109'/>
-</g>
-<path d='M20.4883-54.3984H85.2266' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M17.99216-54.398416L21.562469-53.05467L20.38669-54.398416L21.562469-55.74607Z'/>
-<path d='M17.99216-54.398416L21.562469-53.05467L20.38669-54.398416L21.562469-55.74607Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M87.72262-54.398416L84.15231-55.74607L85.32809-54.398416L84.15231-53.05467Z'/>
-<path d='M87.72262-54.398416L84.15231-55.74607L85.32809-54.398416L84.15231-53.05467Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 112.1716 -103.0903)'>
-<use x='-67.616449' y='44.814915' xlink:href='#g0-49'/>
-<use x='-59.314235' y='44.814915' xlink:href='#g0-109'/>
-</g>
-<path d='M-53.4414-48.7305V-54.3984' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M17.4258-48.7305V-54.3984' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M88.2926-48.7305V-54.3984' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-44.9375-11.8789H-19.4258' stroke='#000' fill='none' stroke-width='1.99255' stroke-miterlimit='10'/>
-<path d='M-44.9375 16.4688H-19.4258' stroke='#000' fill='none' stroke-width='1.99255' stroke-miterlimit='10'/>
-<path d='M23.0938 2.293C23.0938-.8359 20.5547-3.375 17.4258-3.375C14.293-3.375 11.7539-.8359 11.7539 2.293C11.7539 5.4258 14.293 7.9648 17.4258 7.9648C20.5547 7.9648 23.0938 5.4258 23.0938 2.293Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M11.7539 2.293H23.0938' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M17.4258 7.9648V-3.375' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M54.2736 12.2148L74.1176-7.625' stroke='#000' fill='none' stroke-width='1.99255' stroke-miterlimit='10'/>
-</g>
-</svg>
-</figure>
-
-
+![[_attachments/OPhO_2023_Open/OPhO_2023_Open_p9_f2.png]]
 
 La ruota anteriore ruota a una velocità angolare costante di $\omega = 3$ rad/s. Il bambino sta controllando il triciclo in modo tale che la ruota anteriore faccia un angolo di $\theta(t) = 0.15\sin((0.1 \text{ rad/s})t)$ con il corpo principale del triciclo. Determinare l'accelerazione laterale massima in m/s$^2$. Supponiamo un quadro senza massa. Il segno più indicato indica la CoM. Il grado è in radiani.
 
@@ -865,7 +781,7 @@ La ruota anteriore ruota a una velocità angolare costante di $\omega = 3$ rad/s
 
 
 
-<span class="atom-split" id="q23" data-atom="q23" data-title="OPhO 2023 — Open — Quesito 23" data-tags="kg/prova,paese/International,comp/OPhO,topic/thermodynamics,argomento/termodinamica,difficolta/4,multidisciplina/multi,object/pipe-tube,object/gas"></span>
+<span class="atom-split" id="q23" data-atom="q23" data-title="OPhO 2023 — Open — Quesito 23" data-tags="kg/prova,paese/International,comp/OPhO,topic/thermodynamics,argomento/termodinamica,difficolta/4,multidisciplina/multi,object/pipe-tube,object/gas,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -881,7 +797,7 @@ Find the power at which the thermoacoustic heat pump emits heat.
 **Topic:** [[Thermodynamics]], [[Oscillations & Waves]]
 **Metodi:** [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Gas (object)|Gas]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Gas (object)|Gas]]
 
 > *The following information applies for the next two problems.* For your mass spectroscopy practical you are using an apparatus consisting of a solenoid enclosed by a uniformly charged hollow cylinder of charge density $\sigma = 50$ μC/m$^2$ and radius $r_0 = 7$ cm. There exists an infinitesimal slit of insular material between the cylinder and solenoid to stop any charge transfer. Also, assume that there is no interaction between the solenoid and the cylinder, and that the magnetic field produced by the solenoid can be easily controlled to a value of $B_0$.
 >
@@ -900,7 +816,7 @@ Trova la potenza con cui la pompa termicoacustica emette il calore.
 **Topic:** [[Thermodynamics]], [[Oscillations & Waves]]
 **Metodi:** [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Gas (object)|Gas]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Gas (object)|Gas]]
 
 > *Le seguenti informazioni si applicano ai due seguenti problemi.* Per la pratica di spettroscopia di massa si utilizza un apparecchio costituito da un solenoide chiuso da un cilindro vuoto uniformemente caricato di densità di carica $\sigma = 50$ μC/m$^2$ e di raggio $r_0 = 7$ cm. Esiste una fessura infinitesimale di materiale isolante tra il cilindro e il solenoide per fermare qualsiasi trasferimento di carica. Inoltre, supponiamo che non vi sia alcuna interazione tra il solenoide e il cilindro e che il campo magnetico prodotto dal solenoide possa essere facilmente controllato a un valore di $B_0$.
 >
@@ -908,7 +824,7 @@ Trova la potenza con cui la pompa termicoacustica emette il calore.
 
 
 
-<span class="atom-split" id="q24" data-atom="q24" data-title="OPhO 2023 — Open — Quesito 24" data-tags="kg/prova,paese/International,comp/OPhO,topic/electromagnetism,argomento/elettromagnetismo,difficolta/4,multidisciplina/mono,object/electron"></span>
+<span class="atom-split" id="q24" data-atom="q24" data-title="OPhO 2023 — Open — Quesito 24" data-tags="kg/prova,paese/International,comp/OPhO,topic/electromagnetism,argomento/elettromagnetismo,difficolta/4,multidisciplina/mono,object/electron,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -935,7 +851,7 @@ Trova la potenza con cui la pompa termicoacustica emette il calore.
 
 
 
-<span class="atom-split" id="q25" data-atom="q25" data-title="OPhO 2023 — Open — Quesito 25" data-tags="kg/prova,paese/International,comp/OPhO,topic/electromagnetism,argomento/elettromagnetismo,difficolta/4,multidisciplina/multi,object/electron"></span>
+<span class="atom-split" id="q25" data-atom="q25" data-title="OPhO 2023 — Open — Quesito 25" data-tags="kg/prova,paese/International,comp/OPhO,topic/electromagnetism,argomento/elettromagnetismo,difficolta/4,multidisciplina/multi,object/electron,topic/mathematics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -974,7 +890,7 @@ I valori specifici della funzione di errore possono essere calcolati su desmos.
 
 
 
-<span class="atom-split" id="q26" data-atom="q26" data-title="OPhO 2023 — Open — Quesito 26" data-tags="kg/prova,paese/International,comp/OPhO,topic/circuits,argomento/elettromagnetismo,difficolta/4,multidisciplina/multi,object/battery,object/resistor"></span>
+<span class="atom-split" id="q26" data-atom="q26" data-title="OPhO 2023 — Open — Quesito 26" data-tags="kg/prova,paese/International,comp/OPhO,topic/circuits,argomento/elettromagnetismo,difficolta/4,multidisciplina/multi,object/battery,object/resistor,topic/mathematics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1007,7 +923,7 @@ MSK1/> Per qualsiasi rete di circuiti realizzata in batterie e resistenti, se co
 
 
 
-<span class="atom-split" id="q27" data-atom="q27" data-title="OPhO 2023 — Open — Quesito 27" data-tags="kg/prova,paese/International,comp/OPhO,topic/biology,argomento/biologia,difficolta/4,multidisciplina/multi"></span>
+<span class="atom-split" id="q27" data-atom="q27" data-title="OPhO 2023 — Open — Quesito 27" data-tags="kg/prova,paese/International,comp/OPhO,topic/biology,argomento/biologia,difficolta/4,multidisciplina/multi,topic/mathematics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1041,25 +957,24 @@ where $U$ is the rate of chemotherapy drug administrated to the patient body. Le
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Il conto alla rovescia finale.** Un modello della dinamica di un tumore canceroso in presenza di una chemioterapia a basso dosaggio è costituito da tre variabili non negative $(P, Q, R)$, in cui $P$ rappresenta la dimensione del tumore, $Q$ rappresenta la capacità portante (normalizzata) della rete vascolare del tumore e $R$ rappresenta l'attività locale (normalizzata) del sistema immunitario:
+**Il Conto alla Rovescia Finale.** Un modello della dinamica del tumore canceroso in condizioni di chemioterapia a basso dosaggio è costituito da tre variabili non negative $(P, Q, R)$, in cui $P$ rappresenta la dimensione del tumore canceroso, $Q$ rappresenta la capacità di carico (normalizzata) della rete vascolare tumorale, e $R$ rappresenta l'attività locale (normalizzata) del sistema immunologico:
 
 $$
 \begin{aligned}
-\frac{\mathrm{d}}{\mathrm{d}t}P &= \xi P \ln\frac{Q}{P} - \theta P R - \varphi_1 P C \;, \\
-\frac{\mathrm{d}}{\mathrm{d}t}Q &= bP - \left(\mu + dP^{2/3}\right)Q - \varphi_2 QC \;, \\
-\frac{\mathrm{d}}{\mathrm{d}t}R &= \alpha\left(P - \beta P^2\right)R + \gamma - \delta R + \varphi_3 RC \;.
+\frac{\mathrm{d}}{\mathrm{d}t}P &= \xi P \ln\frac{Q}{P} - \theta P R - \varphi_1 P C \;, \\ \frac{\mathrm{d}}{\mathrm{d}t}Q &= bP - \left(\mu + dP^{2/3}\right)Q - \varphi_2 QC \;, \\ \frac{\mathrm{d}}{\mathrm{d}t}R &= \alpha\left(P - \beta P^2\right)R + \gamma - \delta R + \varphi_3 RC \;.
 \end{aligned}
 $$
 
-Qui $C$ è la concentrazione locale dell'agente chemioterapico nel sito del tumore, che possiamo assumere segua un semplice modello farmacocinetico:
+Qui, $C$ è la concentrazione locale dell'agente chemioterapico nel sito tumorale, concentrazione che possiamo supporre segua un semplice modello farmacocinetico:
 
 $$\frac{\mathrm{d}}{\mathrm{d}t}C = -\frac{1}{\tau}C + U \;,$$
 
-dove $U$ è il tasso di somministrazione del farmaco chemioterapico al corpo del paziente. Assumiamo un tasso $U$ costante e trattiamolo come un ulteriore parametro del modello. Tutti gli altri simboli non menzionati sono parametri costanti positivi, i cui valori possono essere misurati e dipendono dal particolare tipo di tumore e di trattamento. In totale vi sono 14 parametri: un grado di complessità così elevato è molto comune nei modelli biofisici. Per ogni insieme di parametri possono esistere molti possibili stati stazionari, che possono essere associati a vari livelli di malignità. Qual è il numero massimo di dimensioni tumorali stazionarie non nulle (includendo sia quelle stabili sia quelle instabili) per un insieme di parametri in questo modello? **Per questo problema puoi inviare la tua risposta una sola volta.**
+dove $U$ è il tasso di somministrazione del farmaco chemioterapico al corpo del paziente. Supponiamo un tasso invariabile $U$ e trattiamolo come un altro parametro del modello. Tutti gli altri simboli non menzionati sono parametri costanti positivi, i cui valori possono essere misurati e dovrebbero dipendere dai tipi specifici di cancro e dai trattamenti. In totale, ci sono 14 parametri: un grado di complessità così elevato è molto comune nei modelli biofisici. Per ogni insieme di parametri, possono esistere molti stati stazionari possibili, che possono essere associati a vari livelli di malignità. Qual è il numero massimo di dimensioni tumorali stazionarie non nulle (inclusi sia gli stati stabili sia quelli instabili) per un insieme di parametri in questo modello? **Per questo problema, puoi inviare la tua risposta una sola volta.**
 
 ![[_attachments/OPhO_2023_Open/OPhO_2023_Open_p11_f1.png]]
 
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1AzC04XO3yuIJfwh29MHplPFZRakVGyoT/view)
+**Risposta:** **3** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 **Topic:** [[Biology]], [[Mathematics]]
 **Metodi:** [[Differential Equations (metodo)|Differential Equations]], [[Physical Modeling (metodo)|Physical Modeling]], [[Symmetry Argument (metodo)|Symmetry Argument]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -1067,7 +982,7 @@ dove $U$ è il tasso di somministrazione del farmaco chemioterapico al corpo del
 
 
 
-<span class="atom-split" id="q28" data-atom="q28" data-title="OPhO 2023 — Open — Quesito 28" data-tags="kg/prova,paese/International,comp/OPhO,topic/electromagnetic-induction,argomento/elettromagnetismo,difficolta/4,multidisciplina/multi,object/cart,object/magnet,object/pipe-tube"></span>
+<span class="atom-split" id="q28" data-atom="q28" data-title="OPhO 2023 — Open — Quesito 28" data-tags="kg/prova,paese/International,comp/OPhO,topic/electromagnetic-induction,argomento/elettromagnetismo,difficolta/4,multidisciplina/multi,object/cart,object/magnet,object/pipe-tube,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1092,23 +1007,23 @@ $$\int_{-\infty}^{\infty}\frac{u^2 \mathrm{d}u}{(1 + u^2)^5} = \frac{5\pi}{128}.
 **Topic:** [[Electromagnetic Induction]], [[Newtonian Mechanics]]
 **Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Lenz's Law (metodo)|Lenz's Law]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Cart (object)|Cart]], [[Magnet (object)|Magnet]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Cart (object)|Cart]], [[Magnet (object)|Magnet]], [[Pipe-Tube (object)|Pipe/Tube]]
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Cariche magnetiche.** Due carrozzi, ognuno di una massa di 300 g, sono fissati per muoversi su una pista orizzontale. Come mostrato nella figura, il primo carrello ha un forte, minuscolo magnete permanente di momento dipolo $0.5$ A·m$^2$ attaccato, che è allineato lungo l'asse della pista che punta verso l'altro carrello. Il secondo carrello è collegato a un tubo di rame di raggio 7 mm, spessore 0,5 mm, resistività $1.73 \cdot 10^{-8} \Omega$m e lunghezza 30 cm. Le masse del magnete e della bobina sono trascurabili rispetto alla massa dei carri. Nel momento in cui il suo magnete entra attraverso l'estremità destra del tubo di rame, la velocità del primo carrello è di 0,3 m/s e la distanza tra le due estremità di ciascun carrello è di 50 cm, trovare la distanza minima raggiunta tra i due carrelli a due estremità (in cm). Durante la pista, i carri hanno un coefficiente di attrito statico efficace (cioè, che sarebbe come se non avessero ruote) di 0,01. Lascia perdere l'auto-induzione del tubo di rame.
+**Carrelli magnetici.** Due carrelli, ciascuno con una massa di 300 g, sono vincolati a muoversi su un binario orizzontale. Come mostrato nella figura, al primo carrello è fissato un piccolo e potente magnete permanente con momento di dipolo $0.5$ A·m$^2$, allineato lungo l'asse del binario in direzione dell'altro carrello. Al secondo carrello è fissato un tubo di rame con raggio di 7 mm, spessore di 0,5 mm, resistività $1.73 \cdot 10^{-8} \Omega$m e lunghezza di 30 cm. Le masse del magnete e della bobina sono trascurabili rispetto alla massa dei carrelli. Nel momento in cui il magnete del primo carrello entra dall'estremità destra del tubo di rame, la velocità del primo carrello è di 0,3 m/s e la distanza tra le due estremità di ciascun carrello è di 50 cm; determinare la distanza minima raggiunta tra i due carrelli, misurata tra le loro estremità (in cm). Sul binario, i carrelli subiscono un coefficiente effettivo di attrito statico (ossia quello che si avrebbe se non avessero le ruote) pari a 0,01. Si trascuri l'autoinduttanza del tubo di rame.
 
 ![[_attachments/OPhO_2023_Open/OPhO_2023_Open_p12_f1.png]]
-*Una foto della configurazione dei due carrelli. Il rettangolo nero rappresenta il magnete mentre il rettangolo oro rappresenta il tubo di rame.*
+*Un'immagine della configurazione a due carrelli. Il rettangolo nero rappresenta il magnete, mentre il rettangolo dorato rappresenta il tubo di rame.*
 
-**Suggetta 1:** Il campo magnetico dovuto a un dipolo di momento $\vec\mu$, in una posizione $\vec r$ lontana dal dipolo può essere scritto come
+**Suggerimento 1:** Il campo magnetico generato da un dipolo di momento $\vec\mu$, a una distanza $\vec r$ dal dipolo, può essere espresso come
 
 $$\vec B = \frac{\mu_0}{4\pi}\frac{(3\hat r(\hat r \cdot \vec\mu) - \vec\mu)}{r^3}\hat r$$
 
 dove $\hat r$ è il vettore unitario nella direzione di $\vec r$.
 
-**Suggerimento 2:** Potrebbe essere utile la seguente identità matematica:
+**Suggerimento 2:** La seguente identità matematica potrebbe essere utile:
 
 $$\int_{-\infty}^{\infty}\frac{u^2 \mathrm{d}u}{(1 + u^2)^5} = \frac{5\pi}{128}.$$
 
@@ -1116,11 +1031,11 @@ $$\int_{-\infty}^{\infty}\frac{u^2 \mathrm{d}u}{(1 + u^2)^5} = \frac{5\pi}{128}.
 **Topic:** [[Electromagnetic Induction]], [[Newtonian Mechanics]]
 **Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Lenz's Law (metodo)|Lenz's Law]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Cart (object)|Cart]], [[Magnet (object)|Magnet]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Cart (object)|Cart]], [[Magnet (object)|Magnet]], [[Pipe-Tube (object)|Pipe/Tube]]
 
 
 
-<span class="atom-split" id="q29" data-atom="q29" data-title="OPhO 2023 — Open — Quesito 29" data-tags="kg/prova,paese/International,comp/OPhO,topic/electrostatics,argomento/elettromagnetismo,difficolta/4,multidisciplina/multi,object/planet"></span>
+<span class="atom-split" id="q29" data-atom="q29" data-title="OPhO 2023 — Open — Quesito 29" data-tags="kg/prova,paese/International,comp/OPhO,topic/electrostatics,argomento/elettromagnetismo,difficolta/4,multidisciplina/multi,object/planet,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1141,6 +1056,7 @@ $$\int_{-\infty}^{\infty}\frac{u^2 \mathrm{d}u}{(1 + u^2)^5} = \frac{5\pi}{128}.
 In un lontano futuro, la Terra ha ricevuto un'enorme quantità di carica a causa degli esperimenti nefasti di Mad Scientist eciIA. In particolare, la carica totale sulla Terra è $Q = 1.0 \times 10^{11}$ C (comparare questo con la corrente $5 \times 10^5$ C). Calcolare l'altezza massima di una "montagna" sulla Terra che ha una base circolare di diametro $w = 1.0$ km, se ha la forma di un settore sferico. Si può supporre che $h_{\max} \ll w$. La resistenza alla trazione della roccia è di 10 MPa.
 
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1AzC04XO3yuIJfwh29MHplPFZRakVGyoT/view)
+**Risposta:** **≈ 115 m (stima)** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 **Topic:** [[Electrostatics]], [[Elasticity & Materials]]
 **Metodi:** [[Gauss's Law (metodo)|Gauss's Law]], [[Stress-Strain Analysis (metodo)|Stress-Strain Analysis]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -1148,7 +1064,7 @@ In un lontano futuro, la Terra ha ricevuto un'enorme quantità di carica a causa
 
 
 
-<span class="atom-split" id="q30" data-atom="q30" data-title="OPhO 2023 — Open — Quesito 30" data-tags="kg/prova,paese/International,comp/OPhO,topic/newtonian-mechanics,argomento/meccanica,difficolta/4,multidisciplina/multi"></span>
+<span class="atom-split" id="q30" data-atom="q30" data-title="OPhO 2023 — Open — Quesito 30" data-tags="kg/prova,paese/International,comp/OPhO,topic/newtonian-mechanics,argomento/meccanica,difficolta/4,multidisciplina/multi,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1183,7 +1099,7 @@ in cui si considerano $\epsilon = 0.12$ e $\gamma = 0.05$. Qui la più piccola e
 
 
 
-<span class="atom-split" id="q31" data-atom="q31" data-title="OPhO 2023 — Open — Quesito 31" data-tags="kg/prova,paese/International,comp/OPhO,topic/electrostatics,argomento/elettromagnetismo,difficolta/4,multidisciplina/multi,object/pendulum,object/ball,object/capacitor"></span>
+<span class="atom-split" id="q31" data-atom="q31" data-title="OPhO 2023 — Open — Quesito 31" data-tags="kg/prova,paese/International,comp/OPhO,topic/electrostatics,argomento/elettromagnetismo,difficolta/4,multidisciplina/multi,object/pendulum,object/ball,object/capacitor,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1214,7 +1130,7 @@ Follin dà poi alla palla una carica di 0,15 nC. Supponendo che la carica sia di
 
 
 
-<span class="atom-split" id="q32" data-atom="q32" data-title="OPhO 2023 — Open — Quesito 32" data-tags="kg/prova,paese/International,comp/OPhO,topic/electrostatics,argomento/elettromagnetismo,difficolta/4,multidisciplina/multi,object/pendulum,object/conducting-sphere,object/capacitor"></span>
+<span class="atom-split" id="q32" data-atom="q32" data-title="OPhO 2023 — Open — Quesito 32" data-tags="kg/prova,paese/International,comp/OPhO,topic/electrostatics,argomento/elettromagnetismo,difficolta/4,multidisciplina/multi,object/pendulum,object/conducting-sphere,object/capacitor,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1270,6 +1186,7 @@ Follin dà poi alla palla una carica di 0,15 nC. Supponendo che la carica sia di
 **Man In The Mirror 1.** Qual è l'indice di rifrazione relativo del prisma per quella particolare lunghezza d'onda $\lambda$ rispetto all'ambiente esterno, dato che $\alpha = 70°$.
 
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1AzC04XO3yuIJfwh29MHplPFZRakVGyoT/view)
+**Risposta:** **1.54** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
@@ -1277,7 +1194,7 @@ Follin dà poi alla palla una carica di 0,15 nC. Supponendo che la carica sia di
 
 
 
-<span class="atom-split" id="q34" data-atom="q34" data-title="OPhO 2023 — Open — Quesito 34" data-tags="kg/prova,paese/International,comp/OPhO,topic/geometric-optics,argomento/ottica,difficolta/4,multidisciplina/multi,object/prism,object/mirror"></span>
+<span class="atom-split" id="q34" data-atom="q34" data-title="OPhO 2023 — Open — Quesito 34" data-tags="kg/prova,paese/International,comp/OPhO,topic/geometric-optics,argomento/ottica,difficolta/4,multidisciplina/multi,object/prism,object/mirror,topic/mathematics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1304,7 +1221,7 @@ Follin dà poi alla palla una carica di 0,15 nC. Supponendo che la carica sia di
 
 
 
-<span class="atom-split" id="q35" data-atom="q35" data-title="OPhO 2023 — Open — Quesito 35" data-tags="kg/prova,paese/International,comp/OPhO,topic/biology,argomento/biologia,difficolta/4,multidisciplina/multi"></span>
+<span class="atom-split" id="q35" data-atom="q35" data-title="OPhO 2023 — Open — Quesito 35" data-tags="kg/prova,paese/International,comp/OPhO,topic/biology,argomento/biologia,difficolta/4,multidisciplina/multi,topic/mathematics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1333,20 +1250,21 @@ where $\tau$ is the timescale of recovery, $\gamma$ is the consumption, and $\la
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Funiculì, Funiculà.** Il campo-drive è un meccanismo di locomozione analogo al generale relativistico warp-drive. In questo meccanismo, una particella attiva sale continuamente il gradiente di campo generato dalla sua stessa influenza sull'ambiente in modo che la particella possa avviarsi in un movimento costante non a velocità zero. Considerate un campo-drive in un ambiente unidimensionale (l'asse O$x$), in cui la posizione della particella al tempo $t$ è data da $X(t)$ e la sua velocità istantanea deriva da:
+**Funiculì, Funiculà.** Il campo-propulsore è un meccanismo di locomozione analogo al warp-propulsore della relatività generale. In questo meccanismo, una particella attiva scala continuamente il gradiente di campo generato dalla propria influenza sull'ambiente, in modo che la particella possa autoavviarsi verso un moto a velocità costante e diversa da zero. Si consideri un campo-propulsore in un ambiente unidimensionale (l'asse O$x$), in cui la posizione della particella al tempo $t$ è data da $X(t)$ e la sua velocità istantanea deriva da:
 
 $$\frac{\mathrm{d}}{\mathrm{d}t}X(t) = \kappa\left.\frac{\partial}{\partial x}R(x, t)\right|_{x=X(t)} \;,$$
 
-in cui $\kappa$ è chiamato il coefficiente guida e $R(x, t)$ è il valore di campo in questo spazio. Si noti che l'operazione $\ldots|_{x=X(t)}$ significa che è necessario calcolare la parte in $\ldots$ prima, quindi sostituire $x$ con $X(t)$. Per esempio biologico, la particella attiva può essere una cellula, il campo può essere la concentrazione di nutrienti e la strategia di salire sul gradiente può essere la chemiotassia. La cellula consuma il nutriente e risponde anche alla concentrazione locale di sostanze nutritive, biasing il suo movimento verso la direzione in cui la concentrazione aumenta di più. Se il nutriente non è diffuso e si recupera sempre localmente (ad esempio: Se la secrezione di una superficie è di 0, la sua dinamica può essere approssimata:
+In cui $\kappa$ è chiamato coefficiente guida e $R(x, t)$ è il valore del campo in questo spazio. Si noti che l'operazione $\ldots|_{x=X(t)}$ significa che si deve calcolare prima la parte in $\ldots$, poi sostituire $x$ con $X(t)$. Come esempio biologico, la particella attiva può essere una cellula, il campo può essere la concentrazione di nutrienti e la strategia di risalita del gradiente può essere la chemiotassi. La cellula consuma il nutriente e risponde anche alla concentrazione locale di nutrienti, orientando il proprio movimento verso la direzione in cui la concentrazione aumenta di più. Se il nutriente non è diffusivo e si ripristina sempre localmente (ad esempio tramite una secrezione superficiale) al valore che abbiamo definito come 0, allora la sua dinamica può di solito essere approssimata da:
 
 $$\frac{\partial}{\partial t}R(x, t) = -\frac{1}{\tau}R(x, t) - \gamma\exp\left\{-\frac{[x - X(t)]^2}{2\lambda^2}\right\} \;,$$
 
-se $\tau$ è la scala di tempo di recupero, $\gamma$ è il consumo e $\lambda$ è il raggio di influenza caratteristico. Prima di inoculare la cellula nell'ambiente, $R = 0$ ovunque e in qualsiasi momento. Qual è il più piccolo coefficiente di guida $\kappa$ (in $\mu$m$^2$/s) per l'apertura del campo di azionamento, se i parametri sono $\tau = 50$s, $\gamma = 1$s$^{-1}$ e $\lambda = 10\mu$m.
+dove $\tau$ è la scala temporale del recupero, $\gamma$ è il consumo e $\lambda$ è il raggio caratteristico di influenza. Prima di inoculare la cellula nell'ambiente, $R = 0$ ovunque in ogni momento. Qual è il più piccolo coefficiente guida $\kappa$ (in $\mu$m$^2$/s) affinché emerga l'azionamento di campo, se i parametri sono $\tau = 50$s, $\gamma = 1$s$^{-1}$ e $\lambda = 10\mu$m?
 
 ![[_attachments/OPhO_2023_Open/OPhO_2023_Open_p14_f1.png]]
-*Il titolo di questo problema significa "funicolare su, funicolare giù". *
+*Il titolo di questo problema significa "funicolare su, funicolare giù".*
 
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1AzC04XO3yuIJfwh29MHplPFZRakVGyoT/view)
+**Risposta:** **0.04 μm²/s** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale; la chiave ufficiale riporta l'unità «μm/s»: refuso*
 **Topic:** [[Biology]], [[Mathematics]]
 **Metodi:** [[Differential Equations (metodo)|Differential Equations]], [[Physical Modeling (metodo)|Physical Modeling]], [[Calculus-Integration (metodo)|Calculus-Integration]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]

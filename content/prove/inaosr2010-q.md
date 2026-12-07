@@ -48,6 +48,7 @@ Visto dalla Terra, le stelle sembrano luccicare, mentre i pianeti non perché,
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Star (object)|Star]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1YbZaaO78WFSHIDm7KdY4L6Bb7Z59Fray/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoSr2010-S.pdf)
 
 
 
@@ -90,6 +91,7 @@ Quanti cubetti non hanno un lato dipinto? [3]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1YbZaaO78WFSHIDm7KdY4L6Bb7Z59Fray/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoSr2010-S.pdf)
 
 
 
@@ -128,6 +130,7 @@ Quanti cubetti hanno esattamente due lati dipinti? [3]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1YbZaaO78WFSHIDm7KdY4L6Bb7Z59Fray/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoSr2010-S.pdf)
 
 
 
@@ -166,6 +169,7 @@ Se si dovesse tagliare il cubo originale (di dimensioni 5 unità a ciascun lato)
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1YbZaaO78WFSHIDm7KdY4L6Bb7Z59Fray/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoSr2010-S.pdf)
 
 
 
@@ -204,6 +208,7 @@ It is easier to balance on a faster bicycle moving along a straight line than a 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Wheel (object)|Wheel]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1YbZaaO78WFSHIDm7KdY4L6Bb7Z59Fray/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoSr2010-S.pdf)
 
 
 
@@ -242,6 +247,7 @@ In una bella giornata di sole a Chennai, Akshay vide un aereo di caccia superson
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1YbZaaO78WFSHIDm7KdY4L6Bb7Z59Fray/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoSr2010-S.pdf)
 
 
 
@@ -280,6 +286,7 @@ Se si tiene una lente di ingrandimento di 10 cm di lunghezza focale sotto la luc
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1YbZaaO78WFSHIDm7KdY4L6Bb7Z59Fray/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoSr2010-S.pdf)
 
 
 
@@ -318,6 +325,7 @@ Durante un terremoto, un centro di monitoraggio terremoto ha osservato che le on
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1YbZaaO78WFSHIDm7KdY4L6Bb7Z59Fray/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoSr2010-S.pdf)
 
 
 
@@ -356,6 +364,7 @@ Una certa persona soprannominata "Enthu" ha incontrato una scala automatica (cio
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1YbZaaO78WFSHIDm7KdY4L6Bb7Z59Fray/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoSr2010-S.pdf)
 
 
 
@@ -394,6 +403,7 @@ Due stelle di massa $M$ e $3M$ si girano rispettivamente, in orbite circolari vi
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1YbZaaO78WFSHIDm7KdY4L6Bb7Z59Fray/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoSr2010-S.pdf)
 
 
 
@@ -415,7 +425,7 @@ If we throw a ball in a shallow water tank, propagation velocity of ripples on t
 **Topic:** [[Fluid Mechanics]], [[Oscillations & Waves]]
 **Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Ball (object)|Ball]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Ball (object)|Ball]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1YbZaaO78WFSHIDm7KdY4L6Bb7Z59Fray/view)
 **Risposta:** **a, b, c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoSr2010-S.pdf)
 
@@ -434,8 +444,9 @@ Se lanciamo una palla in un serbatoio di acqua poco profonda, la velocità di pr
 **Topic:** [[Fluid Mechanics]], [[Oscillations & Waves]]
 **Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Ball (object)|Ball]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Ball (object)|Ball]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1YbZaaO78WFSHIDm7KdY4L6Bb7Z59Fray/view)
+**Risposta:** **a, b, c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoSr2010-S.pdf)
 
 
 
@@ -474,6 +485,7 @@ Amit decise di sperimentare una palla di cannone facendola vuota e riempendola d
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]], [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1YbZaaO78WFSHIDm7KdY4L6Bb7Z59Fray/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoSr2010-S.pdf)
 
 
 
@@ -512,6 +524,7 @@ Nel progresso dell'astronomia nel corso degli anni, troviamo diversi esempi di s
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1YbZaaO78WFSHIDm7KdY4L6Bb7Z59Fray/view)
+**Risposta:** **a, b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoSr2010-S.pdf)
 
 
 
@@ -550,6 +563,7 @@ Due semplici pendole sono appese vicine l'una all'altra su un supporto sottile e
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1YbZaaO78WFSHIDm7KdY4L6Bb7Z59Fray/view)
+**Risposta:** **a, b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoSr2010-S.pdf)
 
 
 
@@ -585,11 +599,11 @@ An alien civilisation on a star far far away came to know about the Astronomy Ol
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Sezione C (domande analitiche, 50 punti totali)**
+**Sezione C (domande analitiche, 50 punti in totale)**
 
-Una civiltà aliena su una stella lontana ha saputo dell'esame di Olimpiada Astronomica e ha voluto testare l'intelligenza degli studenti. Hanno inviato i seguenti due messaggi segreti codificati. - Li decodifichi.
+Una civiltà aliena situata su una stella molto, molto lontana venne a conoscenza dell'Esame delle Olimpiadi di Astronomia e volle mettere alla prova l'intelligenza degli studenti. Inviò i seguenti due messaggi segreti cifrati. Decifrali.
 
-(a) [5] In primo luogo, un messaggio pittorico in bianco e nero. Lo trasmettevano sulle onde radio sotto forma di uno e zero. Scopri cosa dice la foto.
+(a) [5] Per primo c'è un messaggio iconografico in bianco e nero. Lo hanno trasmesso tramite onde radio sotto forma di uni e zeri. Scopri cosa dice l'immagine.
 
 ```
 00000 00000 00000 00000 00000 00000 11111 01100 00100 00100 00011
@@ -598,9 +612,9 @@ Una civiltà aliena su una stella lontana ha saputo dell'esame di Olimpiada Astr
 01001 11000 00000 00000 00000 00000 00000 000
 ```
 
-(b) [5] Sorprendentemente, gli alieni sono anche abili in inglese e il seguente messaggio codificato è in realtà una frase in lingua inglese. Nella scheda delle risposte, scrivete la frase codificata e anche il vero significato di ogni alfabeto del codice.
+(b) [5] Sorprendentemente, anche gli alieni padroneggiano l'inglese, e il seguente messaggio codificato è in realtà una frase in lingua inglese. Sul foglio delle risposte, scrivi la frase codificata e anche il vero significato di ciascuna lettera dell'alfabeto nel codice.
 
-"Infine, se si tratta di un'attività di formazione professionale, si deve presentare una domanda di formazione professionale per la formazione professionale.
+Su tpmwf l'operazione qsfwjpvt tvcrvftujpo uijol pg l'input nfttbhf tfou cz il risultato bsfdjcp ufmftdpqf up bmjfot.
 
 **Topic:** [[Mathematics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -635,7 +649,7 @@ Una civiltà aliena su una stella lontana ha saputo dell'esame di Olimpiada Astr
 
 <div class="qlang-split" data-lang="it"></div>
 
-[8] Nella seguente tabella, la prima colonna riporta vari fenomeni / strumenti ottici e la riga superiore riporta vari effetti ottici che possono aiutare a spiegarli. Nel foglio delle risposte, spunta il o gli effetti corretti coinvolti in ciascun fenomeno nelle righe appropriate.
+[8] Nella tabella seguente, la prima colonna elenca vari fenomeni/instrumenti ottici, mentre la riga in alto elenca vari effetti ottici che possono aiutare a spiegarli. Nel foglio delle risposte, segna con una crocetta l'effetto o gli effetti corretti coinvolti in ciascun fenomeno, nelle righe appropriate.
 
 | Fenomeno / Strumento | Riflessione interna apprezzabile | Rifrazione | Diffusione | Dispersione | Riflessione |
 | --- | --- | --- | --- | --- | --- |
@@ -644,6 +658,12 @@ Una civiltà aliena su una stella lontana ha saputo dell'esame di Olimpiada Astr
 | Arcobaleno | | | | | |
 | Specchio convesso liscio | | | | | |
 | Lente concava spessa | | | | | |
+
+**Topic:** [[Geometric Optics]], [[Wave Optics]]
+**Metodi:** [[Ray Tracing (metodo)|Ray Tracing]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Mirror (object)|Mirror]], [[Lens (object)|Lens]]
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1YbZaaO78WFSHIDm7KdY4L6Bb7Z59Fray/view)
 
 
 
@@ -775,7 +795,7 @@ In all cases, mark the significant points on the graph and give their coordinate
 **Topic:** [[Fluid Mechanics]], [[Geometric Optics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Block (object)|Block]], [[Spring (object)|Spring]], [[Mirror (object)|Mirror]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Block (object)|Block]], [[Spring (object)|Spring]], [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1YbZaaO78WFSHIDm7KdY4L6Bb7Z59Fray/view)
 
 
@@ -803,5 +823,5 @@ In tutti i casi, segna i punti significativi del grafico e indica le loro coordi
 **Topic:** [[Fluid Mechanics]], [[Geometric Optics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Block (object)|Block]], [[Spring (object)|Spring]], [[Mirror (object)|Mirror]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Block (object)|Block]], [[Spring (object)|Spring]], [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1YbZaaO78WFSHIDm7KdY4L6Bb7Z59Fray/view)

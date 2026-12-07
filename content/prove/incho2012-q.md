@@ -10,6 +10,13 @@ pdf: gare di altri paesi/India/chimica/incho2012-Q.pdf
 cluster: Fisica Moderna
 n_problemi: '6'
 tags:
+  - topic/nuclear-e-particle-physics
+  - topic/astrophysics
+  - topic/special-relativity
+  - topic/modern-quantum-physics
+  - topic/thermodynamics
+  - topic/gravitation
+  - topic/geometric-optics
   - kg/prova
   - anno/2012
   - paese/India

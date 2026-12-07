@@ -118,80 +118,67 @@ Se una sostanza solida cristallina viene scaldata fino allo stato liquido e poi 
 
 **A. Differential Thermometric Method**
 
-To measure temperature, in this experiment silicon diodes under forward bias (i.e., conducting) are used as temperature sensors. If the current flowing through the diode is constant, the voltage drop across the diode depends on temperature according to the relation
+To measure temperature, this experiment uses silicon diodes under forward bias—that is, in conduction—as temperature sensors. If the current flowing through the diode is constant, the voltage drop across the diode depends on temperature according to the relationship
 
 $$V(T) = V(T_0) + \alpha\,(T - T_0) \quad (1)$$
 
-where $V(T)$ and $V(T_0)$ are respectively the voltage drop across the diode at temperature $T$ and at ambient temperature $T_0$ (measured in °C), and $\alpha$ is the diode's voltage temperature coefficient. The difference between the two temperatures can be determined by measuring the difference in voltage drops across the two diodes. The difference in voltage drops, called **differential voltage**, can be measured with high precision; thus, the temperature difference can also be determined with high precision. This method is called the **differential thermometric method**.
+where $V(T)$ and $V(T_0)$ are respectively the voltage drop across the diode at temperature $T$ and at ambient temperature $T_0$ (measured in °C), and $\alpha$ is the temperature coefficient of the diode voltage. The differences between the two temperatures can be measured by measuring the difference in voltage drop across the two diodes. The difference in voltage drops, called the **differential voltage**, can be measured with great precision; therefore, the temperature difference can also be determined with great precision. This method is called the **differential thermometric method**.
 
-Figure 1 shows a schematic of the electrical circuit with diodes used in this experiment. Diodes D1 and D2 are forward-biased by a 9 V battery through two resistors R1 and R2 of 10 kΩ. This circuit maintains approximately constant current through the two diodes.
+Figure 1 schematically shows the diode circuit used in this experiment. Diodes D1 and D2 are forward-biased by a 9 V battery through two 10 kΩ resistors, R1 and R2. This circuit keeps the current through the two diodes approximately constant.
 
-If the temperature of diode D1 is $T_1$ and that of D2 is $T_2$, from equation (1) we obtain:
+If the temperature of diode D1 is $T_1$ and that of D2 is $T_2$, then from equation (1) we have:
 
-$$V_1 = V(T_0) + \alpha\,(T_1 - T_0)$$
-$$V_2 = V(T_0) + \alpha\,(T_2 - T_0)$$
+$$V_1 = V(T_0) + \alpha\,(T_1 - T_0)$$ $$V_2 = V(T_0) + \alpha\,(T_2 - T_0)$$
 
-The differential voltage is given by
+Differential voltage
 
 $$\Delta V = V_1 - V_2 = \alpha\,(T_1 - T_2) \quad (3)$$
 
 where $\alpha \approx -2{,}0\;\mathrm{mV/°C}$. By measuring the differential voltage $\Delta V$, the temperature difference can be determined.
 
-To bias the diodes, the box with the circuit shown in Figure 2 is used. The box contains two 10 kΩ resistors and measures the differential voltage $\Delta V$ between diodes D1 and D2.
+To polarize the diodes, the box containing the circuit shown in Figure 2 is used. The box contains the two 10 kΩ resistors and measures the differential voltage $\Delta V$ between diodes D1 and D2.
 
-**B. Part 1: Finding the melting temperature of a crystalline substance**
+**B. Part 1: Finding the Melting Temperature of a Crystalline Substance**
 
-When a solid crystalline substance is heated until it reaches the liquid state and then allowed to cool, it solidifies at a temperature $T_f$, called the **melting temperature** or freezing point of the substance. The goal of this experiment is to determine the melting (freezing) temperature $T_f$ of a pure crystalline substance, with $T_f$ between 50 °C and 70 °C, using both the traditional method and the differential thermal analysis technique. The amount of substance used in this experiment is approximately 20 mg.
+If a crystalline solid substance is heated to the liquid state and then allowed to cool, it solidifies at a temperature $T_f$, called the **melting temperature** or the solidification point of the substance. The purpose of this experiment is to determine the melting (solidification) temperature $T_f$ of a pure crystalline substance, with $T_f$ ranging between 50 °C and 70 °C, using both the traditional method and the differential thermometric method. The amount of substance used in this experiment is about 20 mg.
 
-**Equipment and materials:**
-
-1. The heat source is a 20 W halogen lamp.
-2. The dishes are placed on a bakelite plate with a square hole, through which a steel plate is fixed; two small ferrite magnets are attached to this steel plate.
-3. Two small steel dishes, each with a silicon diode soldered onto it. One dish is used as reference, the other for the sample. Each dish is placed on a magnet.
-4. Two digital multimeters are used as voltmeters. In the voltage measurement function, the multimeter has an uncertainty of ±2 on the last digit.
-5. The box containing the circuit shown in Figure 2.
-6. A 9 V battery.
-7. Electrical wires.
-8. A test tube containing approximately 20 mg of the substance to be studied.
-9. A stopwatch.
-10. A calculator.
-11. Graph paper.
+**Equipment and materials:** 1. The heat source is a 20 W halogen lamp. 2. The small plates are placed on a bakelite plate with a square hole; a small steel plate is fixed at the position of this hole; on this steel plate there are two small ferrite magnets. 3. Two small steel plates, each with a silicon diode welded to it. One plate is used as a reference, the other for the sample. Each plate is placed on a magnet. 4. Two digital multimeters are used as voltmeters. In voltage-measurement mode, the multimeter has an uncertainty of ±2 on the last digit. 5. The box containing the circuit shown in Figure 2. 6. A 9 V battery. 7. Electrical wires. 8. A small test tube containing about 20 mg of the substance to be studied. 9. A stopwatch. 10. A calculator. 11. Graph paper.
 
 **Experiment:**
 
-**1.** The magnets are positioned symmetrically on the steel plate. The reference dish and the sample dish (empty) are placed on the magnets. Position the dish holder above the lamp. Connect all components so that the voltage drop across diode D2, i.e., $V_\mathrm{samp}$, and the differential voltage $\Delta V$ can be measured.
+**1.** The magnets are placed in two symmetrical positions on the steel plate. The reference pan and the empty sample pan are placed on the magnets. Place the pan support above the lamp. Connect the various components so that the voltage drop across diode D2, i.e., $V_\mathrm{samp}$, and the differential voltage $\Delta V$ can be measured.
 
-**1.1.** Measure the ambient temperature $T_0$ and the voltage drop $V_\mathrm{samp,0}$ across diode D2 attached to the sample dish, at ambient temperature $T_0$.
+**1.1.** Measure the ambient temperature $T_0$ and the voltage drop $V_\mathrm{samp,0}$ across diode D2 mounted on the specimen platen, at the ambient temperature $T_0$.
 
-**1.2.** Calculate the voltage drops $V_{50}$, $V_{70}$, and $V_{80}$ across the measurement diode, expected at temperatures 50 °C, 70 °C, and 80 °C, respectively.
+**1.2.** Calculate the voltage drops $V_{50}$, $V_{70}$, $V_{80}$ across the measuring diode, at the temperatures 50 °C, 70 °C, and 80 °C, respectively.
 
-**2.** While both trays are still empty, now turn on the lamp. Observe the evolution of $V_\mathrm{samp}$. When the temperature of the sample tray reaches $T_\mathrm{samp} \sim 80\;°C$, turn off the lamp.
+**2.** While both dishes are still empty, turn on the lamp now. Monitor the evolution of $V_\mathrm{samp}$. When the temperature of the sample dish reaches $T_\mathrm{samp} \sim 80\;°C$, turn off the lamp.
 
-**2.1.** Wait until $T_\mathrm{samp} \sim 70\;°C$, then record in a table the values of $V_\mathrm{samp}$ and $\Delta V$ every 10 s or 20 s, as the steel tray cools down. Stop taking measurements when the temperature of the tray drops to $T_\mathrm{samp} \sim 50\;°C$.
+**2.1.** Wait for $T_\mathrm{samp} \sim 70\;°C$, and then record the values of $V_\mathrm{samp}$ and $\Delta V$ in a table every 10 s or 20 s while the steel disc cools. When the temperature of the disc drops to $T_\mathrm{samp} \sim 50\;°C$, stop taking measurements.
 
-**2.2.** On the provided graph paper, plot a graph of $V_\mathrm{samp}$ versus time $t$ (Graph 1).
+**2.2.** On the graph paper provided, plot a graph of $V_\mathrm{samp}$ as a function of time $t$ (Graph 1).
 
-**2.3.** On the provided graph paper, plot a graph of $\Delta V$ versus $V_\mathrm{samp}$ (Graph 2).
+**2.3.** On the graph paper provided, plot a graph of $\Delta V$ against $V_\mathrm{samp}$ (Graph 2).
 
-**3.** Place the substance from the test tube into the sample tray. Repeat the experiment exactly as described in the previous section 2.
+**3.** Place the substance contained in the small test tube into the sample dish. Repeat the experiment exactly as indicated in the previous section 2.
 
-**3.1.** Enter into a table the data related to $V_\mathrm{samp}$ and $\Delta V$ as functions of time $t$.
+**3.1.** The data relating to $V_\mathrm{samp}$ and $\Delta V$ as a function of time $t$ shall be set out in a table.
 
-**3.2.** On the provided graph paper, plot a graph of $V_\mathrm{samp}$ versus time $t$ (Graph 3).
+**3.2.** On the graph paper provided, plot a graph of $V_\mathrm{samp}$ as a function of time $t$ (Graph 3).
 
-**3.3.** On the provided graph paper, plot a graph of $\Delta V$ versus $V_\mathrm{samp}$ (Graph 4).
+**3.3.** On the graph paper provided, plot a graph of $\Delta V$ as a function of $V_\mathrm{samp}$ (Graph 4).
 
-**4.** By comparing the graphs obtained in sections 2 and 3, determine the melting temperature of the substance.
+**4.** By comparing the graphs obtained in the previous Sections 2 and 3, determine the melting temperature of the substance.
 
-**4.1.** Using the traditional method to find $T_f$: by comparing the plots of $V_\mathrm{samp}$ versus $t$ obtained in sections 3 and 2 (Graph 3 and Graph 1), mark on Graph 3 the point at which the substance solidifies, and determine the value of $V_\mathrm{samp}$ corresponding to this point; let it be $V_f$. Then determine the melting temperature $T_f$ of the substance and give an estimate of its uncertainty.
+**4.1.** Using the traditional method to find $T_f$: by comparing the graphs of $V_\mathrm{samp}$ as a function of $t$ obtained in Sections 3 and 2 (Graph 3 and Graph 1), mark on Graph 3 the point at which the substance solidifies and find the value of $V_\mathrm{samp}$ corresponding to this point; let this be $V_f$. Then find the melting temperature $T_f$ of the substance and provide an estimate of its uncertainty.
 
-**4.2.** Using the differential thermometric method to find $T_f$: by comparing the plots of $\Delta V$ versus $V_\mathrm{samp}$ obtained in sections 3 and 2 (Graph 4 and Graph 2), mark on Graph 4 the point at which the substance solidifies, and determine the corresponding value $V_f$. Then determine the melting temperature $T_f$ of the substance.
+**4.2.** Using the differential thermometric method for $T_f$: by comparing the graphs of $\Delta V$ as a function of $V_\mathrm{samp}$ obtained in Sections 3 and 2 (Graph 4 and Graph 2), mark on Graph 4 the point at which the substance solidifies and determine the corresponding value of $V_f$. Then determine the melting temperature $T_f$ of the substance.
 
-**4.3.** Starting from measurement and instrumental uncertainties, calculate the uncertainty on $T_f$ obtained via the differential thermometric method. Write down the uncertainty calculations, and finally write the value of $T_f$ together with its uncertainty.
+**4.3.** Starting from measurement and instrumental uncertainties, calculate the uncertainty on $T_f$ obtained by the differential thermometric method. Write out the uncertainty calculations and, in conclusion, state the value of $T_f$ together with its uncertainty.
 
 <!--fig:start-->
 ![[_attachments/Problema_sperimentale/Problema_sperimentale_p2_f1.png]]
-*Figure 1: diodes D1 D2 circuit*
+*Figure 1: D1 D2 diode circuit*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/Problema_sperimentale/Problema_sperimentale_p3_f2.png]]
@@ -199,10 +186,15 @@ When a solid crystalline substance is heated until it reaches the liquid state a
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/Problema_sperimentale/Problema_sperimentale_p4_f3.png]]
-*Figures 3–5: lamp sample plates*
+*Figure 3-5: lamp sample targets*
 <!--fig:end-->
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1qFLQuEAdHxmOKPVH4dfFEH55DBQcnCC0/view)
+**Topic:** [[Thermodynamics]], [[Circuits]], [[Electrostatics]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]], [[Graph Linearization (metodo)|Graph Linearization]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Error Propagation (competenza)|Error Propagation]]
+**Objects:** [[Resistor (object)|Resistor]], [[Battery (object)|Battery]], [[Magnet (object)|Magnet]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1NRIR9Vay0pM7kKbGAKl-JZu9F4p0bp6t/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1qFLQuEAdHxmOKPVH4dfFEH55DBQcnCC0/view)
 
 
 
@@ -314,96 +306,85 @@ dove $\Delta T_0$ è la differenza di temperatura quando $t = 0$ (istante in cui
 
 <div class="qlang-split" data-lang="en"></div>
 
-**DIFERENTIAL THERMOMETRIC METHOD  Part 2: Determining the performance of a solar cell illuminated by a filament lamp**
+**DIFFERENTIAL THERMOMETRIC METHOD — Part 2: Determining the Efficiency of a Solar Cell Illuminated by an Incandescent Lamp**
 
-The purpose of the experiment is to determine the **yield** of a solar cell illuminated by an incandescent lamp. Performance is defined as the ratio of the electrical power that the solar cell can supply to an external circuit to the total radiant power received from the cell. The yield depends on the spectrum of the incident radiation. In this experiment, the incident radiation on the cell is that of a halogen incandescent lamp.
+The purpose of the experiment is to determine the **efficiency** of a solar cell illuminated by an incandescent lamp. Efficiency is defined as the ratio of the electrical power that the solar cell can deliver to an external circuit to the total radiant power received by the cell. Efficiency depends on the spectrum of the incident radiation. In this experiment, the radiation incident on the cell is that from a halogen incandescent lamp.
 
-In order to determine the solar cell performance, the **irradiance** $E$ at a point below the lamp, at a distance $d$ from the lamp in the vertical direction, and the maximum power $P_\mathrm{max}$ of the solar cell when placed at this point shall be measured. In this experiment, $d = 12\;\mathrm{cm}$ (Figure 6). The irradiance $E$ is defined as:
+In order to determine the efficiency of the solar cell, one must measure the **irradiance** $E$ at a point located beneath the lamp, at a distance $d$ from the lamp along the vertical direction, and the maximum power $P_\mathrm{max}$ of the solar cell when it is placed at this point. In this experiment, $d = 12\;\mathrm{cm}$ (Figure 6). The irradiance $E$ is defined as:
 
 $$E = \frac{\Phi}{A}$$
 
-where $\Phi$ is the radiant flow (radiant power) and $A$ is the area of the illuminated surface.
+where $\Phi$ is the radiant flux (radiant power) and $A$ is the area of the illuminated surface.
 
-**Apparato e materiali:**
-1. The light source is a 20W halogen lamp.
-2. The radiation detector is a copper cone, whose inner surface has been blackened with soot (Figure 7). The cone is considered a perfect black body. The measuring diode (D2) is positioned near the detector, so that its temperature is equal to that of the cone. The reference diode shall be placed in the inner wall of the box. The overall thermal capacity of the detector (the measuring cone and diode) is $C$. The detector is covered with a very thin layer of polypropylene.
-3. A box with an electrical circuit as shown in Figure 2.
-4. A piece of solar cell fixed to a plastic box (Figure 8). The cell area includes the metallic linking strips.
-5. Two digital multimeters.
-6. A nine-volt battery.
-7. Variable electrical resistance.
-8. A timepiece.
-9. A reel with 1 mm dividers.
-10. Electrical wires.
-11. It's a graphic novel.
+**Apparatus and materials:** 1. The light source is a 20 W halogen lamp. 2. The radiation detector is a hollow copper cone whose inner surface has been blackened with soot (Figure 7). The cone is regarded as a perfect black body. The measuring diode (D2) is positioned near the detector so that its temperature is equal to that of the cone. The reference diode is placed on the inner side of the box wall. The total heat capacity of the detector (the cone and the measuring diode) is $C$. The detector is covered with a very thin layer of polypropylene. 3. A box with an electrical circuit as shown in Figure 2. 4. A small solar cell fixed on a plastic box (Figure 8). The area of the cell includes the metal connecting strips. 5. Two digital multimeters. 6. A 9 V battery. 7. A variable electrical resistor. 8. A stopwatch. 9. A ruler with 1 mm divisions. 10. Electrical cables. 11. Graph paper.
 
-**Principio fisico del rivelatore:**
+**Physical principle of the detector:**
 
-When the detector receives energy from the radiation, it warms up. At the same time, the detector loses its thermal energy due to thermal conduction, convection, irradiation. The radiant energy received by the detector in a time interval $dt$ is equal to the sum of the energy required to increase the temperature of the detector and the energy transferred from the detector to the surrounding environment:
+When the detector receives energy from radiation, it heats up. At the same time, the detector loses its thermal energy through thermal conduction, convection, and radiation. The radiant energy received by the detector over a time interval $dt$ is equal to the sum of the energy required to raise the detector's temperature and the energy transferred from the detector to the surrounding environment:
 
 $$E \cdot A_\mathrm{cone}\,dt = C\,d(\Delta T) + \delta Q \quad (5)$$
 
-where $C$ is the thermal capacity of the detector and the diode, $d(\Delta T)$ is the temperature increase and $\delta Q$ is the heat transferred. When the temperature difference between the detector and the surrounding environment $\Delta T$ is small, it can be assumed that the heat $\delta Q$ transferred from the detector to the surrounding environment in the time interval $dt$ is approximately proportional to $\Delta T$:
+where $C$ is the thermal capacity of the detector and the diode, $d(\Delta T)$ is the temperature increase, and $\delta Q$ is the heat transferred. When the temperature difference between the detector and the surrounding environment $\Delta T$ is small, it can be assumed that the heat $\delta Q$ transferred from the detector to the surrounding environment during the time interval $dt$ is approximately proportional to $\Delta T$:
 
 $$\delta Q = \kappa\,\Delta T\,dt \quad (6)$$
 
-When the radiation is turned off, the differential equation becomes
+When the irradiation is switched off, the differential equation becomes
 
 $$C\,\frac{d(\Delta T)}{dt} = -\kappa\,\Delta T$$
 
-and the temperature difference $\Delta T$ varies over time according to the formula:
+And the temperature difference $\Delta T$ varies with time according to the formula:
 
 $$\Delta T(t) = \Delta T_0\,e^{-t/\tau} \quad (7)$$
 
-where $\Delta T_0$ is the temperature difference between $t = 0$ (immediately after measurement starts) and $\tau = C/\kappa$.
+where $\Delta T_0$ is the temperature difference when $t = 0$ (the instant at which the measurement begins) and $\tau = C/\kappa$.
 
-**Esperimento:**
+**Experiment:**
 
-**1.** Determinare la temperatura della stanza $T_0$.
+**1.** Determine the temperature of the room $T_0$.
 
-**2.** Install an electrical circuit comprising diode sensors, the circuit board and multimeters to measure the temperature of the detector.
+**2.** Assemble an electrical circuit comprising the diode sensors, the box containing the circuit, and the multimeters, in order to measure the temperature of the detector.
 
-**2.1.** Place the detector under the light source, at a distance of $d = 12\;\mathrm{cm}$ from the lamp. The lamp is off. Note the change in $\Delta T$ by sampling at intervals of 10 s for about 2 minutes and determine the value of $\kappa/C$ in the equation (6).
+**2.1.** Place the detector beneath the light source, at a distance of $d = 12\;\mathrm{cm}$ from the lamp. The lamp shall be off. Record the variation of $\Delta T$ for about 2 minutes, sampling at 10-s intervals, and determine the value of $\kappa/C$ in equation (6).
 
-**2.2.** Turn on the lamp to illuminate the detector. Every 1015 s, write the value of $\Delta V$ in the table. After two minutes, turn off the lamp.
+**2.2.** Turn on the lamp to illuminate the detector. Every 10–15 s, record the value of $\Delta V$ in the table. After 2 minutes, turn off the lamp.
 
-**2.3.** Remove the detector from the lamp. Then follow the change of $\Delta V$ over the next 2 minutes. Every 1015 s, write the value of $\Delta V$ in the table.
+**2.3.** Move the detector away from the lamp. Then, over the next 2 minutes, monitor the variation of $\Delta V$. Every 10–15 s, record the value of $\Delta V$ in the table.
 
-**3.** Draw a graph in a coordinate system $x$-$y$, appropriately choosing the variables $x$ and $y$, to show that after the lamp is turned off, equation (7) is satisfied.
+**3.** Produce a graph in the $x$-$y$ coordinate system, choosing the variables $x$ and $y$ appropriately, to show that, after the lamp is switched off, equation (7) is satisfied.
 
 **3.1.** Write the expressions for the variables $x$ and $y$.
 
-**3.2.** To construct a graph of $y$ as a function of $x$ (Graph 5).
+**3.2.** Construct a graph of $y$ as a function of $x$ (Graph 5).
 
 **3.3.** From the graph, determine the value of $\tau$.
 
-**4.** Draw a graph in a coordinate system $x$-$y$, selecting the variables $x$ and $y$ appropriately, to show that when the detector is lit, equation (5) is satisfied.
+**4.** Produce a graph in an $x$-$y$ coordinate system, choosing the variables $x$ and $y$ appropriately, to show that when the detector is illuminated, equation (5) is satisfied.
 
 **4.1.** Write the expressions for the variables $x$ and $y$.
 
-**4.2.** Constructing a graph of $y$ as a function of $x$ (Graph 6).
+**4.2.** Construct a graph of $y$ as a function of $x$ (Graph 6).
 
-**4.3.** Determinare l'irradianza $E$ all'apertura del rivelatore.
+**4.3.** Determine the irradiance $E$ at the detector aperture.
 
-**5.** Place the solar cell in the same position as the radiation detector. Connect the solar cell to an appropriate electrical circuit including the multimeter and a variable electrical resistance that is used to change the charge of the cell circuit. Measure the current in the circuit and the voltage on the cell for different values of the variable resistance.
+**5.** Place the solar cell in the same position where the radiation detector was placed. Connect the solar cell to an appropriate electrical circuit comprising a multimeter and a variable electrical resistor used to change the load on the cell's circuit. Measure the current in the circuit and the voltage across the cell for different values of the variable resistor.
 
 **5.1.** Draw a diagram of the circuit used in this measurement.
 
-**5.2.** Ruotando la manopola della resistenza variabile, annotare i valori della corrente $I$ e della tensione $V$ per ciascuna posizione della manopola.
+**5.2.** By turning the knob of the variable resistor, record the values of current $I$ and voltage $V$ for each position of the knob.
 
-**5.3.** Build a graph of the power of the cell, which is supplied to the load, according to the current passing through the cell (Graph 7).
+**5.3.** Construct a graph of the power supplied to the load by the cell as a function of the current flowing through the cell (Graph 7).
 
-**5.4.** Get the maximum power $P_\mathrm{max}$ of the cell from the graph and estimate its uncertainty.
+**5.4.** Derive the maximum power $P_\mathrm{max}$ of the cell from the graph and estimate its uncertainty.
 
-**5.5.** Write the expression of the cell yield corresponding to the maximum power obtained. Calculate its value and uncertainty.
+**5.5.** Write the expression for the cell efficiency corresponding to the extracted maximum power. Calculate its value and its uncertainty.
 <!--fig:start-->
 ![[_attachments/Problema_sperimentale/Problema_sperimentale_p8_f4.png]]
-*Figura 6-7: rivelatore cono rame lampada*
+*Figure 6-7: copper cone lamp detector*
 <!--fig:end-->
 
 <!--fig:start-->
 ![[_attachments/Problema_sperimentale/Problema_sperimentale_p12_f5.png]]
-*Figura 8: cella solare su scatola plastica*
+*Figure 8: solar cell on a plastic box*
 <!--fig:end-->
 
 **Topic:** [[Thermodynamics]], [[Circuits]], [[Electromagnetism]]

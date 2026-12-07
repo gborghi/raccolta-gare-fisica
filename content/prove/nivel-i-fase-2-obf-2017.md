@@ -9,7 +9,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2017 · Fase 2 · Livello I — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2017 · Fase 2 · Livello I — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -40,6 +40,7 @@ La massa di un solido cubico omogeneo, di bordo $1\ \text{m}$, è distribuita un
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1xDaG1US7R_BRbiUxQagmqyXVvjGwkzd9/view)
+**Risposta:** **1,25 kg** · *risposta dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -53,10 +54,11 @@ The mass of a homogeneous cubic solid with an edge $1\ \text{m}$ is evenly distr
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1xDaG1US7R_BRbiUxQagmqyXVvjGwkzd9/view)
+**Answer:** **1,25 kg** · *deduced answer, not official*
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2017 · Fase 2 · Livello I — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2017 · Fase 2 · Livello I — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -102,7 +104,7 @@ The following figure shows the motion graph of two particles $A$ and $B$, in a r
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2017 · Fase 2 · Livello I — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,object/block,object/inclined-plane"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2017 · Fase 2 · Livello I — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,object/block,object/inclined-plane,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -135,7 +137,7 @@ La figura seguente mostra un blocco abbandonato dalla parte superiore di un pian
 
 <div class="qlang-split" data-lang="en"></div>
 
-The figure below shows an abandoned block from the top of a slope plane $30°$, sliding smoothly to the base. Along the descent there are two sensors $S_1$ and $S_2$, which are activated at the exact moment the body is abandoned, recording the moment the block passes under the vertical support containing the sensors. It is known that at the beginning of the block movement the sensors had zero indication and that after the block movement the sensor $S_1$ recorded $1\ \text{s}$ and the sensor $S_2$ recorded $3\ \text{s}$. Determine the distance $D$, in metres, between the sensors.
+The figure below shows a block that is released from the top of an inclined plane $30°$ and slides without friction to the base. Along the descent, there are two sensors $S_1$ and $S_2$; these are activated at the exact moment the body is released, recording the instant at which the block passes beneath the vertical of the support containing the sensors. It is known that at the start of the block's motion the sensors read zero, and that after the block's motion the sensor $S_1$ recorded $1\ \text{s}$ and the sensor $S_2$ recorded $3\ \text{s}$. Determine the distance $D$, in meters, between the sensors.
 
 
 ---
@@ -148,7 +150,7 @@ The figure below shows an abandoned block from the top of a slope plane $30°$, 
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2017 · Fase 2 · Livello I — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,object/block,object/rope-string"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2017 · Fase 2 · Livello I — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,object/block,object/rope-string,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -164,7 +166,7 @@ Um caminhão se desloca em MRU (Movimento Retilíneo Uniforme) sobre uma estrada
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Block (object)|Block]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Block (object)|Block]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1xDaG1US7R_BRbiUxQagmqyXVvjGwkzd9/view)
 
 
@@ -180,7 +182,7 @@ Un camion si muove in MRU (Movimento Retilineo Uniforme) su una strada piana e o
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Block (object)|Block]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Block (object)|Block]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1xDaG1US7R_BRbiUxQagmqyXVvjGwkzd9/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -195,12 +197,12 @@ A truck moves in a MRU (Uniform Retinal Movement) on a flat, horizontal road. A 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Block (object)|Block]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Block (object)|Block]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1xDaG1US7R_BRbiUxQagmqyXVvjGwkzd9/view)
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2017 · Fase 2 · Livello I — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2017 · Fase 2 · Livello I — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -245,6 +247,7 @@ In lavori scientifici, la fisica utilizza unità del Sistema Internazionale basa
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1xDaG1US7R_BRbiUxQagmqyXVvjGwkzd9/view)
+**Risposta:** **4,66 J/B** · *risposta dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -265,8 +268,11 @@ In scientific works, physics uses units from the International System based on t
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1xDaG1US7R_BRbiUxQagmqyXVvjGwkzd9/view)
+**Answer:** **4,66 J/B** · *deduced answer, not official*
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2017 · Fase 2 · Livello I — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,object/cart"></span>
+
+
+<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2017 · Fase 2 · Livello I — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,object/cart,topic/conservation-of-energy,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -297,6 +303,7 @@ Un carrello, di massa $500\ \text{g}$, si muoveva su una superficie piana e oriz
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cart (object)|Cart]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1xDaG1US7R_BRbiUxQagmqyXVvjGwkzd9/view)
+**Risposta:** **8 m/s** \* · *risposta dubbia: dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -310,10 +317,11 @@ A cart, $500\ \text{g}$ in mass, was moving on a flat, horizontal surface at a c
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cart (object)|Cart]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1xDaG1US7R_BRbiUxQagmqyXVvjGwkzd9/view)
+**Answer:** **8 m/s** \* · *doubtful answer: deduced, not official*
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2017 · Fase 2 · Livello I — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2017 · Fase 2 · Livello I — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -359,7 +367,7 @@ Consider two thermometers, one graduated in Celsius ($°\text{C}$) and one gradu
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2017 · Fase 2 · Livello I — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,object/planet"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2017 · Fase 2 · Livello I — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,object/planet,topic/gravitation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -384,6 +392,7 @@ Il campo gravitazionale di un corpo celeste è la regione dello spazio che lo ci
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1xDaG1US7R_BRbiUxQagmqyXVvjGwkzd9/view)
+**Risposta:** **60 m** · *risposta dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -394,3 +403,4 @@ The gravitational field of a celestial body is the region of space that surround
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1xDaG1US7R_BRbiUxQagmqyXVvjGwkzd9/view)
+**Answer:** **60 m** · *deduced answer, not official*

@@ -289,158 +289,61 @@ mezzo) è collocato ad una piccola distanza d dal primo mezzo, co
 
 **Singapore**
 
-37th International Physics Olympiad
-Singapore
-8–17 July 2006
-Experimental Competition
-Wednesday, 12 July 2006
+37th International Physics Olympiad, Singapore, 8–17 July 2006, Experimental Round, Wednesday, 12 July 2006
 
-Experimental Competition Page 2
-List of Components
+Experimental Competition Page 2 List of Components Component Label Quantity Component Label Quantity Microwave source 1 Grating in a black box 1 Microwave receiver 1 Goniometer 1 Source/receiver support 2 Prism support 1 Digital multimeter 1 Rotating table 1 Voltage power supply for the source 1 Lens/reflector support 1 Plate used as a "thin lamina" 1 Plano-convex lens 1 Reflector (silvered metal plate) 1 Wax prism 2 Beam splitter (blue Perspex) 1 Blu-Tack (plasticine) 1 pack Vernier caliper (supplied separately) 30 cm ruler (supplied separately)
 
-| Label | Component             | Quantity | Label | Component                  | Quantity |
-|-------|------------------------|----------|-------|-----------------------------|----------|
-| MW    | Microwave source       | 1        | B     | Black-box diffraction grating | 1        |
-| RX    | Microwave receiver      | 1        | G     | Protractor                  | 1        |
-| S     | Source/receiver stand   | 2        | P     | Prism support               | 1        |
-| DMM   | Digital multimeter      | 1        | R     | Rotating platform           | 1        |
-| PS    | Source power supply     | 1        | L     | Lens/reflectors support     | 1        |
-| T     | Thin plate (used as "thin film") | 1 | C     | Convex plano-lens           | 1        |
-| M     | Metallic silvered reflector (mirror) | 1 | W     | Wax prisms                  | 2        |
-| B     | Beam splitter (blue Perspex) | 1   | Tack  | Blue-Tack (plasticine)      | 1 pack   |
-|       | Vernier caliper         | (supplied separately) |     | 30 cm ruler                 | (supplied separately) |
+Experimental Competition Page 3 Precautions:
 
-Experimental Competition Page 3
-Safety Precautions:
+The output power of the microwave source is well within safe limits. However, when the source is on, avoid looking directly into its funnel from close range.
 
-The microwave source output power is well within safe limits. However, avoid looking directly into the source horn at close range when it is operating.
+Do not open the box containing the grid.
 
-Do not open the box containing the diffraction grating.
+The wax prisms (used in Part 3) are fragile. Warnings:
 
-The wax prisms (used in Part 3) are fragile.
+It is important to note that the output signal of the microwave receiver
 
-Warnings:
+(ELECTRIC CURRENT) is proportional to the AMPLITUDE of the microwaves
 
-It is important to note that the microwave receiver output signal (ELECTRIC CURRENT) is proportional to the AMPLITUDE of the microwaves.
+.
 
-Always set the receiver to “LO gain” (low gain).
+Always use the receiver set to "LO gain" (low gain).
 
 Do not change the multimeter scale during data collection.
 
-Keep unused components of the experiment far away to minimize interference.
+Place the components of the experiment you are not using far away to minimize interference.
 
-In all your diagrams, always use component labels (, , $,\dots$) to identify the components themselves.
+In all your drawings, always use the component labels (, , $,\dots$) to identify the components themselves.
 
-Experimental Competition Page 4
-The digital multimeter should be used with the two leads connected as shown in this photo. In this experiment, you must set the dial to the current range corresponding to “2m”.
+Experimental Competition Page 4 The digital multimeter should be used with the two leads connected as shown in this photo. In this experiment, you must set the knob to the current position corresponding to “2m”. Red Lead Black Lead
 
-Red Lead
-Black Lead
+Experimental Competition Page 5 Part One: Michelson Interferometer 1.1. Introduction In a Michelson interferometer, a beam splitter directs an incident electromagnetic (EM) wave along two different paths and then recombines the wave after reflection, so that the waves overlap and form an interference pattern. Figure 1.1 illustrates the schematic arrangement of a Michelson interferometer. An incident wave travels from the source to the receiver along two different paths. These two waves overlap and interfere in the receiver. The signal intensity in the receiver depends on the phase difference between the two waves, which can be varied by changing the optical path difference. Reflectors Beam splitter Transmitter Receiver Reflectors Beam splitter Transmitter Receiver 1.2. List of Components 1) Microwave source with support 2) Microwave receiver with support 3) Goniometer 4) 2 reflectors: a reflector with support and a thin plate used as a reflector 5) Beam splitter with a rotating plane used as a support 6) Digital multimeter 1.3. Objective: Determination of the Microwave Wavelength [2 points] Figure 1.1: Schematic drawing of a Michelson interferometer. Beam splitter Receiver Source Reflectors
 
-Experimental Competition Page 5
-First Part: Michelson Interferometer
+Experimental Competition Page 6 Using only the experimental components listed in Section 1.2, assemble an experiment with a Michelson interferometer to determine the wavelength in air of the microwave. Record your data and determine the wavelength with such precision that its uncertainty is $\leq$ 0.02 cm. Note that the “thin plate” is partially transmissive; therefore, be careful not to position yourself or move behind it, as this could affect your results. Part Two: Interference with the “Thin Plate” 2.1. Introduction An electromagnetic wave beam incident on a thin plate of dielectric material splits into two beams, as shown in Figure 2.1. Beam A is reflected from the upper surface of the thin plate, while beam B is reflected from the lower surface of the plate. The superposition of beams A and B produces the so-called “thin-plate interference.” A B
 
-1.1. Introduction
-In a Michelson interferometer, a beam splitter directs an incident electromagnetic wave (EM) along two different paths, then recombines them after reflection so that they overlap and interfere, producing an interference pattern. Figure 1.1 illustrates the schematic of a Michelson interferometer. An incident wave travels from the source to the receiver along two different paths. These two waves overlap and interfere at the receiver. The signal intensity at the receiver depends on the phase difference between the two waves, which can be varied by changing the optical path length difference.
+t n A B
 
-Reflectors
-Beam splitter
-Transmitter
-Receiver
-Reflectors
-Beam splitter
-Transmitter
-Receiver
+t n Figure 2.1: Schematic diagram of interference with the thin plate. The difference in the optical path lengths of beams A and B leads to interference that can be constructive or destructive. The intensity I of the resulting wave depends on the optical path difference between the two interfering beams. This difference in
 
-1.2. List of Components
-1) Microwave source with support stand
-2) Microwave receiver with support stand
-3) Goniometer
-4) 2 reflectors: one reflector with support and a thin plate used as a reflector
-5) Beam splitter with rotating plane, used as support
-6) Digital multimeter
+Experimental Competition Page 7 The optical path, in turn, depends on the angle of incidence, , of the incident beam, on the wavelength of the radiation, on the thickness t, and on the refractive index n of the thin lamina. Thus, the refractive index n of the thin plate can be determined from a graph $I-\theta1$, using the values of t and . 2.2. List of components: 1) Microwave source with support 2) Microwave receiver with support 3) Plano-convex lens with support 4) Goniometer 5) Rotating table 6) Digital multimeter 7) Polymer plate used as a "thin sheet" 8) Vernier caliper 2.3. Objective: Determination of the refractive index of the polymer plate [6 points] 1) Derive the expressions for constructive and destructive interference, respectively, as functions of , t, and n. [1 point] 2) Using only the experimental components listed in Section 2.2, set up an experiment to measure the current signal output from receiver S as a function of the angle of incidence $\theta1$ over the interval from $40^{\circ}$ to $75^{\circ}$. Draw a schematic diagram of the experimental setup you used, clearly showing the angles of incidence and reflection and the position of the lamina on the rotating plane. Mark all components with the labels given on page 2. Table and your data. Plot the receiver output signal S as a function of the angle of incidence $\theta1$ on a graph. Determine precisely the angles corresponding to constructive interference and destructive interference. [3 points] 3) Assuming that the refractive index of air is 1.00, determine the interference order m and the refractive index n of the polymer plate. Transfer the values of m and n to the answer sheet.
 
-1.3. Objective: Determination of the microwave wavelength [2 points]
-Figure 1.1: Schematic diagram of a Michelson interferometer.
-Beam splitter
-Receiver
-Source
-Reflectors
-
-Experimental Competition Page 6
-Using only the experimental components listed in Section 1.2, assemble an experiment with a Michelson interferometer to determine the wavelength in air of the microwave. Report your data and determine the result with a precision such that its uncertainty is $\leq$ 0.02 cm.
-Note that the "thin film" is partially transmissive, so be careful not to position yourself or move behind it, as this could affect your results.
-
-Second Part: Interference with the "Thin Film"
-2.1. Introduction
-An incident electromagnetic wave beam striking a thin film made of a dielectric material splits into two beams, as shown in Figure 2.1. Beam A is reflected from the upper surface of the thin film, while beam B is reflected from the lower surface. The superposition of beams A and B produces what is known as
-“thin-film interference.”
-
-A
-B
-
-t n
-A
-B
-
-t n
-Figure 2.1: Schematic diagram of interference with the thin film.
-The difference in optical path lengths between beams A and B leads to interference that can be constructive or destructive. The intensity I of the resulting wave depends on the optical path difference between the two interfering beams. This path difference
-
-Experimental Competition Page 7 The optical path length, in turn, depends on the angle of incidence, , of the incident beam, on the wavelength of the radiation, on the thickness t and on the refractive index n of the thin film. Therefore, the refractive index n of the thin film can be determined from a graph $I-\theta1$, using the values of t and .
-
-2.2. List of components
-1) Microwave source with support
-2) Microwave receiver with support
-3) Plano-convex lens with support
-4) Goniometer
-5) Rotating plane
-6) Digital multimeter
-7) Polymer plate used as "thin film"
-8) Vernier caliper
-
-2.3. Objective: Determination of the refractive index of the polymer plate
-[6 points]
-
-1) Derive the expressions for constructive and destructive interference in terms of , t, and n.
-[1 point]
-
-2) Using only the experimental components listed in Section 2.2, set up an experiment to measure the output current signal from receiver S as a function of the angle of incidence $\theta1$ in the range from $40^{\circ}$ to $75^{\circ}$. Draw a schematic diagram of the experimental setup you used, clearly indicating the angles of incidence and reflection and the position of the thin film on the rotating plane. Label all components with the identifiers given on page 2. Tabulate your data.
-Plot on a graph the receiver output signal S as a function of the incidence angle $\theta1$. Accurately determine the angles corresponding to constructive and destructive interference.
-[3 points]
-
-3) Assuming the refractive index of air is 1.00, determine the interference order m and the refractive index n of the polymer slab. Record the values of m and n on the answer sheet.
-[1.5 points]
-
-4) Perform an error analysis of your results and estimate the uncertainty in n. Write down the value of the uncertainty in n on the answer sheet.
-[0.5 points]
+Experimental Competition Page 8 [1.5 points] 4) Analyze the errors in your results and estimate the uncertainty of n. Write the value of the uncertainty of n on the answer sheet. [0.5 points]
 
 Warnings:
 
-The lens should be placed in front of the microwave source with its flat surface facing the source, to obtain a nearly parallel beam of microwaves. The distance between the flat surface of the lens and the opening of the source funnel should be 3 cm.
+The lens should be placed in front of the microwave source with its flat surface facing the source in order to obtain a beam of nearly parallel microwaves. The distance between the flat surface of the lens and the aperture of the source's horn should be 3 cm.
 
-For better results, maximize the distance between the source and the receiver.
+To achieve better results, maximize the distance between the source and the receiver.
 
-The fact that the microwave emitted by the source is not perfectly plane may produce some extra peaks in the observed graph. Between $40^{\circ}$ and $75^{\circ}$, one maximum and one minimum are due to interference.
+The fact that the microwave emitted by the source is not perfectly planar can produce some extra peaks in the observed graph. In the interval between $40^{\circ}$ and $75^{\circ}$, only one maximum and only one minimum are due to interference. Part Three: Damped Total Reflection 3.1. Introduction The phenomenon of total internal reflection (TIR) can occur when a plane wave travels from an optically denser medium to a less dense one. However, at the interface, instead of TIR—as predicted in the geometric optics approximation—the incident wave actually penetrates the second medium and travels a certain distance parallel to the interface before returning into the denser medium (see Figure 3.1). This effect can be described by a displacement D of the reflected ray, known as the Goos-Hänchen shift.
 
-Third Part: Evanescent Total Reflection
+Experimental Competition Page 9 Prism Air n1 n2 1 D d n1 1 D n1 n2 Prism Prism Air Transmitter Receiver z
 
-3.1. Introduction
-The phenomenon of total internal reflection (TIR) occurs when a plane wave travels from an optically denser medium to a less dense one. However, at the interface, instead of TIR expected in geometric optics approximation, actually the incident wave penetrates into the second medium and propagates for a certain distance parallel to the interface before returning back into the denser medium (see Figure 3.1). This effect can be described by a shift D of the reflected ray, known as the Goos-Hänchen shift.
+If another medium with refractive index n1 (that is, made of the same material as the first medium) is placed at a small distance d from the first medium, co
 
-Experimental Competition Page 9
-Prism
-Air n1 n2
-1
-D d n1
-1
-D n1 n2
-Prism
-Prism
-Air
-Transmitter
-Receiver z
-
-If another medium with refractive index n1 (i.e., made of the same material as the first medium) is placed at a small distance d from the first medium, then
-
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1G2k2d9i3b2cQzB2B9OfHoxo1BO6IZpOk/view)
+**Topic:** [[Wave Optics]], [[Oscillations & Waves]], [[Geometric Optics]]
+**Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Superposition Principle (metodo)|Superposition Principle]], [[Snell's Law (metodo)|Snell's Law]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Error Propagation (competenza)|Error Propagation]]
+**Objects:** [[Lens (object)|Lens]], [[Prism (object)|Prism]], [[Mirror (object)|Mirror]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1A5RUEoxeTpyA_LCK1n0XyPi1_ni-TWcq/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1G2k2d9i3b2cQzB2B9OfHoxo1BO6IZpOk/view)

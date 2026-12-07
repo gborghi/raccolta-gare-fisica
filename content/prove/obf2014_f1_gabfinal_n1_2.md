@@ -12,6 +12,14 @@ pdf: >-
 cluster: ''
 n_problemi: '20'
 tags:
+  - topic/order-of-magnitude-estimation
+  - topic/thermodynamics
+  - topic/conservation-of-energy
+  - topic/fluid-mechanics
+  - topic/electromagnetic-induction
+  - topic/electromagnetism
+  - topic/newtonian-mechanics
+  - topic/modern-quantum-physics
   - kg/prova
   - anno/2014
   - paese/Brasile
@@ -30,11 +38,11 @@ A Empresa de Pesquisa Energética (EPE), ligada ao Ministério de Minas e Energi
 
 **Questão 1.** Qual é a unidade de energia no sistema internacional de medidas (SI)?
 
-- **A.** British thermal unit (Btu)
-- **B.** watt (W)
-- **C.** watt-hora (W-h)
-- **D.** joule (J)
-- **E.** caloria (cal)
+(A) British thermal unit (Btu)
+(B) watt (W)
+(C) watt-hora (W-h)
+(D) joule (J)
+(E) caloria (cal)
 
 <!--fig:start-->
 ![[_attachments/OBF2014_F1_Gabfinal_N1_2/OBF2014_F1_Gabfinal_N1_2_p2_f1.png]]
@@ -50,11 +58,11 @@ A Empresa de Pesquisa Energética (EPE), ligada ao Ministério de Minas e Energi
 
 **Questão 2.** Qual das alternativas apresenta apenas fontes de energias consideradas renováveis?
 
-- **A.** sol, gás natural, biomassa
-- **B.** ondas do mar, carvão mineral, vento
-- **C.** sol, urânio, rios e lagos
-- **D.** marés, biocombustíveis, calor da Terra
-- **E.** biomassa, maré, urânio
+(A) sol, gás natural, biomassa
+(B) ondas do mar, carvão mineral, vento
+(C) sol, urânio, rios e lagos
+(D) marés, biocombustíveis, calor da Terra
+(E) biomassa, maré, urânio
 
 **Topic:** [[Thermodynamics]], [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -65,11 +73,11 @@ A Empresa de Pesquisa Energética (EPE), ligada ao Ministério de Minas e Energi
 
 **Questão 3.** Estime qual é a porcentagem de energia total oferecida que provém da biomassa.
 
-- **A.** 4%
-- **B.** 9%
-- **C.** 16%
-- **D.** 25%
-- **E.** 30%
+(A) 4%
+(B) 9%
+(C) 16%
+(D) 25%
+(E) 30%
 
 **Topic:** [[Order-of-Magnitude Estimation]], [[Thermodynamics]]
 **Metodi:** [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -80,11 +88,11 @@ A Empresa de Pesquisa Energética (EPE), ligada ao Ministério de Minas e Energi
 
 **Questão 4.** Qual das alternativas abaixo mais se aproxima do número de barris de petróleo que deveriam ser usados para gerar a quantidade de energia produzida em Itaipu em 2012? Dados: volume de um barril de petróleo $\approx$ 160 L e densidade do petróleo $\approx$ 0,8 kg/L.
 
-- **A.** $7\times10^2$
-- **B.** $7\times10^5$
-- **C.** $7\times10^7$
-- **D.** $7\times10^{10}$
-- **E.** $7\times10^{15}$
+(A) $7\times10^2$
+(B) $7\times10^5$
+(C) $7\times10^7$
+(D) $7\times10^{10}$
+(E) $7\times10^{15}$
 
 **Topic:** [[Order-of-Magnitude Estimation]], [[Conservation of Energy]]
 **Metodi:** [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
@@ -95,11 +103,11 @@ A Empresa de Pesquisa Energética (EPE), ligada ao Ministério de Minas e Energi
 
 **Questão 5.** Nem todas as turbinas de Itaipu funcionam ao mesmo tempo. Quantas turbinas operando ininterruptamente seriam necessárias para gerar toda a energia produzida em Itaipu em 2012? Considere 100% de eficiência.
 
-- **A.** 19
-- **B.** 16
-- **C.** 13
-- **D.** 10
-- **E.** 7
+(A) 19
+(B) 16
+(C) 13
+(D) 10
+(E) 7
 
 **Topic:** [[Conservation of Energy]], [[Fluid Mechanics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -110,11 +118,11 @@ A Empresa de Pesquisa Energética (EPE), ligada ao Ministério de Minas e Energi
 
 **Questão 6.** A geração de energia elétrica nas usinas hidrelétricas baseia-se no fenômeno da ________________________. A água retida por enormes barragens escoa através de tubulações e atinge as pás das turbinas, fazendo-as girar. A ______________________ transforma-se em energia elétrica. Assinale a alternativa que completa corretamente as lacunas do trecho acima.
 
-- **A.** conservação da energia mecânica; energia térmica
-- **B.** dissipação da energia mecânica; energia cinética
-- **C.** conservação da energia mecânica; energia potencial gravitacional
-- **D.** indução eletromagnética; energia mecânica
-- **E.** indução eletromagnética; energia térmica
+(A) conservação da energia mecânica; energia térmica
+(B) dissipação da energia mecânica; energia cinética
+(C) conservação da energia mecânica; energia potencial gravitacional
+(D) indução eletromagnética; energia mecânica
+(E) indução eletromagnética; energia térmica
 
 **Topic:** [[Conservation of Energy]], [[Electromagnetic Induction]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]]
@@ -125,11 +133,11 @@ A Empresa de Pesquisa Energética (EPE), ligada ao Ministério de Minas e Energi
 
 **Questão 7.** Pilhas ou baterias que compramos no supermercado convertem energia ____________ em eletricidade.
 
-- **A.** eólica
-- **B.** térmica
-- **C.** química
-- **D.** magnética
-- **E.** hidráulica
+(A) eólica
+(B) térmica
+(C) química
+(D) magnética
+(E) hidráulica
 
 **Topic:** [[Electromagnetism]], [[Conservation of Energy]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -140,11 +148,11 @@ A Empresa de Pesquisa Energética (EPE), ligada ao Ministério de Minas e Energi
 
 **Questão 8.** _____________ é combustível alternativo e renovável produzido a partir de gordura animal ou vegetal.
 
-- **A.** Etanol
-- **B.** GNV
-- **C.** Gasolina
-- **D.** Hidrogênio
-- **E.** Biodiesel
+(A) Etanol
+(B) GNV
+(C) Gasolina
+(D) Hidrogênio
+(E) Biodiesel
 
 **Topic:** [[Thermodynamics]], [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -159,11 +167,11 @@ Uma turbina eólica, ou aerogerador, é capaz de converter a energia cinética d
 
 **Questão 9.** Qual dos gráficos abaixo melhor descreve a potência em função da velocidade?
 
-- **A.** gráfico linear crescente
-- **B.** gráfico côncavo crescente (tipo $v^2$)
-- **C.** gráfico cúbico crescente (tipo $v^3$)
-- **D.** gráfico decrescente
-- **E.** gráfico constante
+(A) gráfico linear crescente
+(B) gráfico côncavo crescente (tipo $v^2$)
+(C) gráfico cúbico crescente (tipo $v^3$)
+(D) gráfico decrescente
+(E) gráfico constante
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
@@ -174,11 +182,11 @@ Uma turbina eólica, ou aerogerador, é capaz de converter a energia cinética d
 
 **Questão 10.** Qual é a energia cinética total que o vento fornece em 1 hora? (Use os dados do texto das questões 9–12.)
 
-- **A.** 4,0 GJ
-- **B.** 4,0 MJ
-- **C.** 10 MJ
-- **D.** 40 kJ
-- **E.** 1,0 kJ
+(A) 4,0 GJ
+(B) 4,0 MJ
+(C) 10 MJ
+(D) 40 kJ
+(E) 1,0 kJ
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -189,11 +197,11 @@ Uma turbina eólica, ou aerogerador, é capaz de converter a energia cinética d
 
 **Questão 11.** Qual é a potência gerada pelo aerogerador? (Use os dados do texto das questões 9–12.)
 
-- **A.** 100 W
-- **B.** 1,0 kW
-- **C.** 2,0 kW
-- **D.** 1,0 MW
-- **E.** 0,6 MW
+(A) 100 W
+(B) 1,0 kW
+(C) 2,0 kW
+(D) 1,0 MW
+(E) 0,6 MW
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -204,11 +212,11 @@ Uma turbina eólica, ou aerogerador, é capaz de converter a energia cinética d
 
 **Questão 12.** Existe uma previsão de que essa turbina eólica possa gerar energia elétrica para aproximadamente 100 residências. Neste caso, quantas residências seriam atendidas se a velocidade do vento dobrasse e o comprimento de cada hélice reduzisse à metade sem perda de eficiência?
 
-- **A.** 25
-- **B.** 50
-- **C.** 100
-- **D.** 200
-- **E.** 400
+(A) 25
+(B) 50
+(C) 100
+(D) 200
+(E) 400
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
@@ -223,11 +231,11 @@ A energia solar média por unidade de tempo por unidade de área que atinge a su
 
 **Questão 13.** Qual(is) processo(s) de transmissão de calor está(ão) envolvido(s) neste sistema?
 
-- **A.** somente radiação
-- **B.** radiação e convecção
-- **C.** radiação, convecção e condução
-- **D.** convecção e condução
-- **E.** somente condução
+(A) somente radiação
+(B) radiação e convecção
+(C) radiação, convecção e condução
+(D) convecção e condução
+(E) somente condução
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
@@ -238,11 +246,11 @@ A energia solar média por unidade de tempo por unidade de área que atinge a su
 
 **Questão 14.** A Central Hidroelétrica de Itaipu gerou em 2012 100000 GWh de energia elétrica. Vamos supor que um dispositivo quadrado colocado sobre a superfície da Terra pudesse converter toda energia solar que incide sobre ele em energia elétrica. Qual seria o comprimento do lado do quadrado para produzir no período de 1 ano toda quantidade de energia elétrica gerada em Itaipu em 2012? *(Questão anulada.)*
 
-- **A.** 300 m
-- **B.** 3 km
-- **C.** 30 km
-- **D.** 300 km
-- **E.** 3000 km
+(A) 300 m
+(B) 3 km
+(C) 30 km
+(D) 300 km
+(E) 3000 km
 
 **Topic:** [[Order-of-Magnitude Estimation]], [[Conservation of Energy]]
 **Metodi:** [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
@@ -253,11 +261,11 @@ A energia solar média por unidade de tempo por unidade de área que atinge a su
 
 **Questão 15.** A cada segundo a Terra recebe aproximadamente $1{,}7\times10^{17}$ J de energia do sol. Qual das alternativas abaixo melhor descreve o processo de transferência dessa energia?
 
-- **A.** condução
-- **B.** convecção
-- **C.** radiação
-- **D.** evaporação
-- **E.** sublimação
+(A) condução
+(B) convecção
+(C) radiação
+(D) evaporação
+(E) sublimação
 
 **Topic:** [[Thermodynamics]], [[Electromagnetism]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -268,11 +276,11 @@ A energia solar média por unidade de tempo por unidade de área que atinge a su
 
 **Questão 16.** Como é conhecido o efeito que converte energia solar em energia elétrica em materiais semicondutores?
 
-- **A.** joule
-- **B.** térmico
-- **C.** fotossíntese
-- **D.** fotovoltaico
-- **E.** acústico
+(A) joule
+(B) térmico
+(C) fotossíntese
+(D) fotovoltaico
+(E) acústico
 
 **Topic:** [[Modern-Quantum Physics]], [[Electromagnetism]]
 **Metodi:** [[Photon Energy Relation (metodo)|Photon Energy Relation]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -289,11 +297,11 @@ III. quilograma metro$^2$/segundo$^3$
 
 É correto dizer que:
 
-- **A.** apenas I é unidade de potência
-- **B.** apenas I e II são unidades de potência
-- **C.** apenas I e III são unidades de potência
-- **D.** apenas III é unidade de potência
-- **E.** I, II e III são unidades de potência
+(A) apenas I é unidade de potência
+(B) apenas I e II são unidades de potência
+(C) apenas I e III são unidades de potência
+(D) apenas III é unidade de potência
+(E) I, II e III são unidades de potência
 
 **Topic:** [[Newtonian Mechanics]], [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]]
@@ -304,11 +312,11 @@ III. quilograma metro$^2$/segundo$^3$
 
 **Questão 18.** Que potência média é requerida para acelerar um carro de 1800 kg do repouso até 36 km/h em 10 s?
 
-- **A.** 100 kW
-- **B.** 900 kW
-- **C.** 18 kW
-- **D.** 90 kW
-- **E.** 9 kW
+(A) 100 kW
+(B) 900 kW
+(C) 18 kW
+(D) 90 kW
+(E) 9 kW
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -323,11 +331,11 @@ Em um processo de conversão de energia, o diagrama de Sankey mostra de maneira 
 
 **Questão 19.** Que porcentagem da energia é perdida por atrito no gerador?
 
-- **A.** 20%
-- **B.** 10%
-- **C.** 6%
-- **D.** 30%
-- **E.** 60%
+(A) 20%
+(B) 10%
+(C) 6%
+(D) 30%
+(E) 60%
 
 **Topic:** [[Conservation of Energy]], [[Thermodynamics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -338,11 +346,11 @@ Em um processo de conversão de energia, o diagrama de Sankey mostra de maneira 
 
 **Questão 20.** Qual é a eficiência deste aerogerador? (Use o diagrama de Sankey da questão 19.)
 
-- **A.** 30%
-- **B.** 60%
-- **C.** 9%
-- **D.** 6%
-- **E.** 90%
+(A) 30%
+(B) 60%
+(C) 9%
+(D) 6%
+(E) 90%
 
 **Topic:** [[Conservation of Energy]], [[Thermodynamics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Physical Modeling (metodo)|Physical Modeling]]

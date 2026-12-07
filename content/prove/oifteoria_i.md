@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Brasile 2006 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/ball,object/rope-string,object/pendulum"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Brasile 2006 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/ball,object/rope-string,object/pendulum,topic/newtonian-mechanics,topic/conservation-of-energy,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -32,7 +32,7 @@ trajetória indicada pela linha tracejada. Qual é a velocidade da bola:
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]], [[Oscillations & Waves]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Ball (object)|Ball]], [[Rope/String (object)|Rope/String]], [[Pendulum (object)|Pendulum]]
+**Objects:** [[Ball (object)|Ball]], [[Rope-String (object)|Rope/String]], [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1upsdMax_ZLmwZ2a3q7_K2Gmvw_Pp4Z-_/view)
 
 
@@ -51,7 +51,7 @@ la tragittoria indicata dalla linea tracciata. Qual è la velocità della palla:
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]], [[Oscillations & Waves]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Ball (object)|Ball]], [[Rope/String (object)|Rope/String]], [[Pendulum (object)|Pendulum]]
+**Objects:** [[Ball (object)|Ball]], [[Rope-String (object)|Rope/String]], [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1upsdMax_ZLmwZ2a3q7_K2Gmvw_Pp4Z-_/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -69,12 +69,12 @@ trajectory indicated by the traced line. What is the speed of the ball:
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]], [[Oscillations & Waves]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Ball (object)|Ball]], [[Rope/String (object)|Rope/String]], [[Pendulum (object)|Pendulum]]
+**Objects:** [[Ball (object)|Ball]], [[Rope-String (object)|Rope/String]], [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1upsdMax_ZLmwZ2a3q7_K2Gmvw_Pp4Z-_/view)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Brasile 2006 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Brasile 2006 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -109,25 +109,11 @@ Condutividade térmica do chumbo e gelo: $36$ e $1{,}6\ \text{W/m}\cdot{}^\circ\
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 2 (25 punti).
-Un cubo di ghiaccio $10\ \text{kg}$ a $0\ ^\circ\text{C}$ deve essere fonduto con il piombo liquido a $327\ ^\circ\text{C}$. Per questo, essendo
-il volume di ghiaccio superiore a quello di piombo deve essere precedentemente creato una cavità cubica nel
-ghiaccio per l'inserimento del piombo.
-a) Calcolare il volume e l'orlo di questa cavità in modo da poter fondere esattamente il ghiaccio
-La produzione di acqua e di piombo solido è di $0\ ^\circ\text{C}$. Supponiamo che l'insieme
-può essere all'interno di un contenitore perfettamente isolante con una copertura che si
-chiude dopo aver messo il piombo liquido. Per evitare che il ghiaccio si fusi mentre si scava
-Il ghiaccio è $-10\ ^\circ\text{C}$ durante questo processo, ma viene poi messo $0\ ^\circ\text{C}$ prima di
-iniettare il piombo nella cavità cubica. (10)
-b) La conducibilità termico del ghiaccio è bassa rispetto al piombo, e a causa della pressione del
-Il piombo, prima di tutto, deve fondere la parte di ghiaccio che è sotto questo. Fate delle ipotesi ragionevoli
-per semplificare il calcolo e stimare quanto tempo il piombo si affonda, perforando il ghiaccio
-fino a che non si ottiene contatto con la base isolante del recipiente. (15)
-Densità di piombo e ghiaccio: $11300$ e $920\ \text{kg/m}^3$
-Calore specifico di piombo e ghiaccio: $130$ e $2100\ \text{J/kg}\cdot{}^\circ\text{C}$
-Calore latente o di fusione del piombo e del ghiaccio: $24500$ e $334000\ \text{J/kg}$
-Temperatura di fusione del piombo e del ghiaccio: $327$ e $0\ ^\circ\text{C}$
-Conduzione termico del piombo e del ghiaccio: $36$ e $1{,}6\ \text{W/m}\cdot{}^\circ\text{C}$
+Domanda 2 (25 punti). Un cubo di ghiaccio di $10\ \text{kg}$ a $0\ ^\circ\text{C}$ sarà fuso con piombo liquido a $327\ ^\circ\text{C}$. A tal fine, poiché il volume del ghiaccio è maggiore di quello del piombo, si dovrà creare preliminarmente una cavità cubica nel ghiaccio per inserire il piombo.
+a) Calcoli il volume e il lato di questa cavità in modo da riuscire a fondere esattamente il ghiaccio
+Tutto, con l'acqua e il piombo solido a $0\ ^\circ\text{C}$ come risultato. Si supponga che l'intero insieme possa trovarsi all'interno di un recipiente perfettamente isolante dotato di un coperchio che si chiude dopo aver introdotto il piombo liquido. Per evitare la fusione del ghiaccio mentre lo si scava, il ghiaccio è a $-10\ ^\circ\text{C}$ durante questo processo, ma subito dopo si pone $0\ ^\circ\text{C}$ prima di iniettare il piombo nella cavità cubica. (10)
+b) La conducibilità termica del ghiaccio è bassa rispetto a quella del piombo, e a causa della pressione del
+Il piombo fonde per primo la parte di ghiaccio che si trova al di sotto di esso. Formuli ipotesi ragionevoli per semplificare il calcolo e stimi in quanto tempo il piombo affonda, perforando completamente il ghiaccio fino a entrare in contatto con la base isolante del recipiente. (15) Densità del piombo e del ghiaccio: $11300$ e $920\ \text{kg/m}^3$ Calore specifico del piombo e del ghiaccio: $130$ e $2100\ \text{J/kg}\cdot{}^\circ\text{C}$ Calore di fusione o calore latente del piombo e del ghiaccio: $24500$ e $334000\ \text{J/kg}$ Temperatura di fusione del piombo e del ghiaccio: $327$ e $0\ ^\circ\text{C}$ Conduttività termica del piombo e del ghiaccio: $36$ e $1{,}6\ \text{W/m}\cdot{}^\circ\text{C}$
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Physical Modeling (metodo)|Physical Modeling]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
@@ -137,25 +123,11 @@ Conduzione termico del piombo e del ghiaccio: $36$ e $1{,}6\ \text{W/m}\cdot{}^\
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 2 (25 points).
-A cube of ice $10\ \text{kg}$ to $0\ ^\circ\text{C}$ shall be melted with liquid lead $327\ ^\circ\text{C}$. For this, since
-The volume of ice greater than that of lead must be made a cubic cavity in the
-ice for inserting lead.
-(a) Calculate the volume and edge of the cavity so that the ice can be melted exactly
-The resulting water and solid lead to $0\ ^\circ\text{C}$. Suppose that the whole set
-It may be contained in a perfectly insulating container with a lid that
-closes after placing the liquid lead. To prevent ice from melting while excavating
-the ice, the same is $-10\ ^\circ\text{C}$ during this process, but it is soon put to $0\ ^\circ\text{C}$ before
-Inject the lead into the cubic cavity. (10)
-(b) The thermal conductivity of the ice is low relative to lead, and due to the pressure of the
-Lead, if you melt the part of the ice that's under this one first. Make reasonable assumptions
-To simplify the calculation and estimate how long lead sinks, drilling the ice
-completely until contact with the container's insulating base. (15)
-Lead and ice density: $11300$ and $920\ \text{kg/m}^3$
-Lead and ice specific heat: $130$ and $2100\ \text{J/kg}\cdot{}^\circ\text{C}$
-Heat of fusion or latent of lead and ice: $24500$ and $334000\ \text{J/kg}$
-Lead and ice melting temperature: $327$ and $0\ ^\circ\text{C}$
-Heat conductivity of lead and ice: $36$ and $1{,}6\ \text{W/m}\cdot{}^\circ\text{C}$
+Question 2 (25 points). An ice cube measuring from $10\ \text{kg}$ to $0\ ^\circ\text{C}$ will be melted with liquid lead at $327\ ^\circ\text{C}$. For this, since the volume of the ice is greater than that of the lead, a cubic cavity must first be made in the ice to insert the lead.
+a) Calculate the volume and the edge length of this cavity so as to melt the ice exactly.
+Done, leaving water and solid lead at $0\ ^\circ\text{C}$ as the result. Suppose the entire assembly can be placed inside a perfectly insulating container with a lid that is closed after the liquid lead has been placed in. To prevent the ice from melting while the ice is being excavated, the ice is at $-10\ ^\circ\text{C}$ during this process, but $0\ ^\circ\text{C}$ is then placed shortly thereafter, before the lead is injected into the cubic cavity. (10)
+b) The thermal conductivity of ice is low compared to that of lead, and due to the pressure of the
+Lead: the part of the ice beneath it melts first. Make reasonable assumptions to simplify the calculation and estimate how long it takes for the lead to sink, piercing through the ice completely until it contacts the insulating base of the container. (15) Densities of lead and ice: $11300$ and $920\ \text{kg/m}^3$ Specific heats of lead and ice: $130$ and $2100\ \text{J/kg}\cdot{}^\circ\text{C}$ Heat of fusion or latent heat of lead and ice: $24500$ and $334000\ \text{J/kg}$ Melting temperatures of lead and ice: $327$ and $0\ ^\circ\text{C}$ Thermal conductivities of lead and ice: $36$ and $1{,}6\ \text{W/m}\cdot{}^\circ\text{C}$
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Physical Modeling (metodo)|Physical Modeling]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
@@ -165,7 +137,7 @@ Heat conductivity of lead and ice: $36$ and $1{,}6\ \text{W/m}\cdot{}^\circ\text
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Brasile 2006 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/screen,object/slit"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Brasile 2006 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/screen,object/slit,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -189,14 +161,9 @@ posicionados ao longo do eixo em qualquer posição entre a fonte e o anteparo. 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 3 (20 punti)
-Considera una fonte luminosa omogenea a forma di croce, con $10\ \text{cm}$ di altezza e $10\ \text{cm}$ di larghezza
-Vogliamo formare su un anteprocesso situato a un metro di distanza, un'immagine di una croce.
-di $20\ \text{cm}$ di altezza e $5\ \text{cm}$ di larghezza senza l'uso di lenti. Per questo, usiamo due diaframmi o
-iris di forma rettangolare con una larghezza fissa e un'altezza variabile. Questi diaframmi possono essere
-posizionati lungo l'asse in qualsiasi posizione tra la fonte e l'anticipo. Determina:
-- **A.** Il posizionamento dei due diaframmi rispetto alla fonte in forma di croce. (10)
-- **B.** La altezza o l'apertura dei due diaframmi. (10)
+Domanda 3 (20 punti) Si consideri una sorgente luminosa omogenea a forma di croce, con altezza $10\ \text{cm}$ e larghezza $10\ \text{cm}$; si vuole formare su uno schermo situato a un metro di distanza un'immagine di una croce con altezza $20\ \text{cm}$ e larghezza $5\ \text{cm}$, senza l'uso di lenti. A tal fine, si utilizzano due diaframmi o iridi di forma rettangolare, con larghezza fissa e altezza variabile. Questi diaframmi possono essere posizionati lungo l'asse in qualsiasi posizione tra la sorgente e lo schermo. Determinare:
+- **A.** La posizione dei due diaframmi rispetto alla sorgente a forma di croce. (10)
+- **B.** L'altezza o l'apertura dei due diaframmi. (10)
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Ray Tracing (metodo)|Ray Tracing]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -206,14 +173,9 @@ posizionati lungo l'asse in qualsiasi posizione tra la fonte e l'anticipo. Deter
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 3 (20 points)
-Consider a uniform cross-shaped light source with $10\ \text{cm}$ height and $10\ \text{cm}$ width
-We want to form on a frontal view located one meter away, an image of a cross.
-of $20\ \text{cm}$ in height and $5\ \text{cm}$ in width without the use of lenses. For this, we use two diaphragms or
-a rectangular iris with a fixed width and variable height. These diaphragms can be
-positioned along the axle in any position between the source and the front. Determine:
-- **A.** The positioning of the two diaphragms with respect to the cross-shaped source. (10)
-- **B.** The height or aperture of the two diaphragms. (10)
+Question 3 (20 points) Consider a homogeneous cross-shaped light source with height $10\ \text{cm}$ and width $10\ \text{cm}$; we want to form, on a screen located one meter away, an image of a cross with height $20\ \text{cm}$ and width $5\ \text{cm}$ without using lenses. To this end, we use two rectangular apertures or irises with a fixed width and a variable height. These apertures can be positioned along the axis at any location between the source and the screen. Determine:
+- **A.** The positioning of the two diaphragms relative to the cross-shaped source. (10)
+- **B.** The height or opening of the two diaphragms. (10)
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Ray Tracing (metodo)|Ray Tracing]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -223,7 +185,7 @@ positioned along the axle in any position between the source and the front. Dete
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Brasile 2006 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/photon,object/electron,object/nucleus"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Brasile 2006 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/photon,object/electron,object/nucleus,topic/modern-quantum-physics,topic/special-relativity,topic/nuclear-e-particle-physics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -258,25 +220,7 @@ $1\ \text{eV} = 1{,}602\times10^{-19}\ \text{J}$
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 4 (30 punti)
-In un decadimento radiativo, il nucleo atomico emette radiazioni chiamate alfa, beta e gamma. A
-Le radiazioni gamma sono fotoni ad alta energia che, quando interagiscono con il materiale che compone il rilevatore,
-può subire tre tipi di interazione, denominati effetto fotoelettrico, produzione di par di elettrone
-Positrone, e diffusione Compton. Nel 1923 è stato dimostrato che i fotoni portano quantità di moto e
-energia quantificata. Usando il rapporto massa-energia di Einstein $E = mc^2$ e la quantificazione della
-la energia fotonica $E = h\nu$, e sapendo che la fonte di radiazione $^{137}$Cs che ha una media vita $30{,}17$ anni
-e emette $\gamma = 661{,}6\ \text{keV}$ di radiazioni gamma, determinare:
-1 Equazione di conservazione dell'energia e della quantità di moto nell'interazione tra radiazione gamma ed elettrone.
-(05)
-2  Relazione tra gamma incidentale e diffusa in massa dell'elettrone e angolo di
-diffusione. (10)
-3  Qual è l'angolo di diffusione in cui si ottiene la massima energia possibile dall'elettrone, e quale è il
-il suo valore? (05)
-4  Qual è la velocità dell'elettrone sparso in questa condizione considerando l'effetto relativistico? (10)
-Dati:
-Massa di elettrone $= 9{,}11\times10^{-31}\ \text{kg}$
-Velocità della luce $= 3{,}00\times10^{8}\ \text{m/s}$
-$1\ \text{eV} = 1{,}602\times10^{-19}\ \text{J}$
+Domanda 4 (30 punti) In un decadimento radioattivo, il nucleo atomico emette radiazioni denominate alfa, beta e gamma. La radiazione gamma è costituita da fotoni ad alta energia che, interagendo con il materiale che compone il rivelatore, possono subire tre tipi di interazione, denominati effetto fotoelettrico, produzione di coppia elettrone-positrone e scattering Compton. Nel 1923 si dimostrò che i fotoni trasportano quantità di moto ed energia quantizzata. Utilizzando la relazione massa-energia di Einstein $E = mc^2$ e la quantizzazione dell'energia del fotone $E = h\nu$, e sapendo che la sorgente radioattiva $^{137}$Cs ha un'emivita di $30{,}17$ anni ed emette radiazione gamma di $\gamma = 661{,}6\ \text{keV}$, determinare: 1 – Equazione di conservazione dell'energia e della quantità di moto nell'interazione della radiazione gamma con l'elettrone. (05) 2 – Relazione tra il fotone incidente e quello diffuso in termini della massa dell'elettrone e dell'angolo di scattering. (10) 3 – Qual è l'angolo di scattering per cui si ottiene la massima energia possibile dell'elettrone, e qual è il suo valore? (05) 4 – Qual è la velocità dell'elettrone diffuso in queste condizioni, tenendo conto dell'effetto relativistico? (10) Dati: massa dell'elettrone $= 9{,}11\times10^{-31}\ \text{kg}$, velocità della luce $= 3{,}00\times10^{8}\ \text{m/s}$ $1\ \text{eV} = 1{,}602\times10^{-19}\ \text{J}$
 
 **Topic:** [[Modern-Quantum Physics]], [[Special Relativity]], [[Nuclear & Particle Physics]]
 **Metodi:** [[Conservation Laws (metodo)|Conservation Laws]], [[Relativistic Energy-Momentum (metodo)|Relativistic Energy-Momentum]], [[Photon Energy Relation (metodo)|Photon Energy Relation]]
@@ -286,25 +230,7 @@ $1\ \text{eV} = 1{,}602\times10^{-19}\ \text{J}$
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 4 (30 points)
-In a radiative decay, the atomic nucleus emits radiation called alpha, beta, and gamma. A
-gamma radiation are high energy photons, which when interacting with the material that makes up the detector
-can undergo three types of interaction, called photoelectric effect, electron pair production
-Positrone, and Compton spread. In 1923 it was shown that photons carry momentum and
-quantified energy. Using the Einstein mass-energy ratio $E = mc^2$ and quantizing the
-The photon energy $E = h\nu$, and it is known that the radiative source $^{137}$Cs which has a half-life of $30{,}17$ years
-and emits gamma radiation of $\gamma = 661{,}6\ \text{keV}$, to determine:
-1  Equation of energy and momentum conservation in gamma radiation interaction with electron.
-(05)
-2  Ratio between the incident and scattered range in terms of electron mass and the angle of incidence
-The spread. (10)
-3  What is the angle of propagation at which the electron gets the most energy possible, and what is the
-What's your value? (05)
-4  What is the velocity of the electron scattered in this condition considering the relativistic effect? (10)
-The data:
-The mass of the electron $= 9{,}11\times10^{-31}\ \text{kg}$
-Velocidade da luz $= 3{,}00\times10^{8}\ \text{m/s}$
-$1\ \text{eV} = 1{,}602\times10^{-19}\ \text{J}$
+Question 4 (30 points) In radioactive decay, the atomic nucleus emits radiation called alpha, beta, and gamma radiation. Gamma radiation consists of high-energy photons which, when interacting with the material that makes up the detector, can undergo three types of interaction: the photoelectric effect, electron-positron pair production, and Compton scattering. In 1923, it was shown that photons carry momentum and quantized energy. Using Einstein's mass-energy relation $E = mc^2$ and the quantization of photon energy $E = h\nu$, and knowing that the radioactive source $^{137}$Cs has a half-life of $30{,}17$ years and emits gamma radiation of $\gamma = 661{,}6\ \text{keV}$, determine: 1 – The equation for conservation of energy and momentum in the interaction of gamma radiation with an electron. (05) 2 – The relationship between the incident and scattered gamma photons in terms of the electron mass and the scattering angle. (10) 3 – What is the scattering angle at which the maximum possible electron energy is obtained, and what is its value? (05) 4 – What is the speed of the scattered electron under this condition, taking relativistic effects into account? (10) Data: Electron mass $= 9{,}11\times10^{-31}\ \text{kg}$ Speed of light $= 3{,}00\times10^{8}\ \text{m/s}$ $1\ \text{eV} = 1{,}602\times10^{-19}\ \text{J}$
 
 **Topic:** [[Modern-Quantum Physics]], [[Special Relativity]], [[Nuclear & Particle Physics]]
 **Metodi:** [[Conservation Laws (metodo)|Conservation Laws]], [[Relativistic Energy-Momentum (metodo)|Relativistic Energy-Momentum]], [[Photon Energy Relation (metodo)|Photon Energy Relation]]

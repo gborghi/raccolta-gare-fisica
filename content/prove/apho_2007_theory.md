@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2007 - Teorica - Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,cluster/Meccanica,topic/rotational-dynamics,argomento/meccanica,difficolta/5,multidisciplina/mono,object/sphere"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2007 - Teorica - Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,cluster/Meccanica,topic/rotational-dynamics,argomento/meccanica,difficolta/5,multidisciplina/mono,object/sphere,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -48,27 +48,27 @@ Assume at time $t = 0$, the sphere is kept at rest, the line $CD$ makes an angle
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Problema teorico 1 - Rotolamento avanti e indietro di una sfera piena di liquidi (10 punti)**
+**Problema teorico 1 - Rotolamento avanti e indietro di una sfera riempita di liquido (10 punti)**
 
-Considerate una sfera piena di liquido che rotola avanti e indietro al fondo di una ciotola sferica. Cioè, la sfera sta cambiando periodicamente la sua direzione traslazionale e rotazionale. A causa della viscosità del liquido all'interno, il movimento della sfera sarebbe molto complicato e difficile da gestire. Tuttavia, un modello semplificato presentato qui sarebbe utile per risolvere tale problema.
+Si consideri una sfera riempita di liquido che rotola avanti e indietro sul fondo di una vasca sferica. Vale a dire che la sfera cambia periodicamente la propria direzione di traslazione e di rotazione. A causa della viscosità del liquido all'interno, il moto della sfera sarebbe molto complicato e difficile da gestire. Tuttavia, un modello semplificato presentato qui sarebbe utile per risolvere un problema di questo tipo.
 
-Supponiamo che un guscio sferico rigido e sottile di raggio $r$ e massa $m$ sia completamente riempito di una sostanza liquida di massa $M$, denominata $W$. $W$ ha una proprietà unica tale da comportarsi di solito come un liquido ideale (cioè La temperatura di un'acqua di calore di 10 °C è inferiore a 10 °C, mentre la temperatura di calore di 1 °C è inferiore a 10 °C. Inoltre, questa influenza non dà luogo a alcuna forza o coppia che esercitino sulla sfera. Questo guscio sferico riempito di liquido (di seguito "la sfera") dovrebbe rotolare avanti e indietro in fondo a una ciotola sferica di raggio $R$ ($R > r$) senza alcun scivolamento relativo, come mostrato nella figura. Supponendo che la sfera si muova solo nel piano verticale (cioè nel piano della figura), si prega di studiare il movimento della sfera per i seguenti tre casi:
+Si supponga che una guscio sferico sottile e rigido, di raggio $r$ e massa $m$, sia completamente riempito di una certa sostanza liquida di massa $M$, indicata come $W$. $W$ possiede una proprietà tale per cui di norma si comporta come un liquido ideale (ossia privo di qualsiasi viscosità), mentre in risposta a una qualche influenza esterna speciale (come un campo elettrico) transita immediatamente allo stato solido mantenendo lo stesso volume; e, una volta rimossa l'influenza applicata, lo stato liquido si ripristina immediatamente. Inoltre, tale influenza non genera alcuna forza né alcun momento torcente agenti sulla sfera. Si supponga che questo guscio sferico riempito di liquido (per comodità, d'ora in poi chiamato "la sfera") rotoli avanti e indietro sul fondo di una vaschetta sferica di raggio $R$ ($R > r$), senza alcuno scorrimento relativo, come mostrato nella figura. Si supponga che la sfera si muova solo nel piano verticale (vale a dire nel piano della figura); si studi il moto della sfera nei seguenti tre casi:
 
 <!--fig:start-->
 ![[_attachments/APhO_2007_theory/APhO_2007_theory_q01_f1.png]]
 <!--fig:end-->
 
-**1.** $W$ si comporta come in stato solido ideale, mentre $W$ contatta la parete interna del guscio sferico così strettamente che possono essere prese come sfera solida in tutto il raggio $r$ con un brusco cambiamento di densità nell'interfaccia tra la parete interna del guscio e $W$.
+**1.** $W$ si comporta come nello stato solido ideale, mentre $W$ entra in contatto con la parete interna della calotta sferica in modo così stretto che si può considerare una sfera solida nel suo insieme, di raggio $r$, con un brusco cambiamento di densità attraverso l'interfaccia tra la parete interna della calotta e $W$.
 
-**(1)** Calcolare l'inerzia di rotazione $I$ della sfera rispetto all'asse che attraversa il suo centro $C$. (Si chiede di indicare i passaggi dettagliati.) (1.0 punti)
+**(1)** Calcola il momento d'inerzia di rotazione $I$ della sfera rispetto all'asse che passa per il suo centro $C$. (Ti si chiede di mostrare i passaggi dettagliati.) (1,0 punti)
 
-**(2)** Calcolare il periodo $T_1$ della sfera che va avanti e indietro con una piccola ampiezza senza scivolare in fondo alla tazza sferica. (2,5 punti)
+**(2)** Calcola il periodo $T_1$ della sfera che rotola avanti e indietro con piccola ampiezza senza strisciare sul fondo della vasca sferica. (2,5 punti)
 
-**2.** $W$ si comporta come un liquido ideale senza attrito tra $W$ e il guscio sferico. Calcolare il periodo $T_2$ della sfera che va avanti e indietro con una piccola ampiezza senza scivolare in fondo alla ciotola sferica. (2,5 punti)
+**2.** $W$ si comporta come un fluido ideale privo di attrito tra $W$ e la calotta sferica. Calcolare il periodo $T_2$ della sfera che rotola avanti e indietro con piccola ampiezza senza strisciare sul fondo della vasca sferica. (2,5 punti)
 
-**3.** $W$ transiti tra stato solido ideale e stato liquido ideale.
+**3.** $W$ transita tra lo stato solido ideale e lo stato liquido ideale.
 
-Supponiamo che al tempo $t = 0$, la sfera sia tenuta in riposo, la linea $CD$ fa un angolo $\theta_0$ ($\theta_0 \ll 1$ rad) con la linea di piombo $OD$, dove $D$ è il centro della ciotola sferica. La sfera si trova nel punto $A_0$ nella parete interna della ciotola, come mostrato nella figura. Se rilasci la sfera, comincia a rotolare a sinistra. Durante il movimento della sfera da $A_0$ alla sua posizione di equilibrio $O$, $W$ si comporta come liquido ideale. Nel momento in cui la sfera passa attraverso il punto $O$, $W$ cambia improvvisamente in stato solido e si attacca saldamente alla parete interna del guscio della sfera fino a quando la sfera raggiunge la posizione più alta sinistra $A_0'$. Una volta che la sfera raggiunge $A_0'$, $W$ cambia improvvisamente di nuovo allo stato liquido. Poi, la sfera ruota a destra; e $W$ cambia improvvisamente in stato solido e si attacca saldamente al muro interno del guscio sferico di nuovo quando la sfera passa attraverso la posizione di equilibrio $O$. Quando la sfera raggiunge la posizione più alta giusta $A_1$, $W$ torna a diventare liquida. Poi l'intero cerchio si ripete una volta dopo l'altra. La sfera ruota periodicamente a destra e a sinistra, ma con l'ampiezza angolare diminuita di volta in volta. La direzione di movimento della sfera è indicata con frecce curve nella figura, insieme alle parole "solide" e "liquido" che mostrano lo stato corrispondente di $W$. Si presume che durante tale processo di rotolamento avanti e indietro, non si verifichi alcun scivolo relativo tra la sfera e la parete interna della ciotola (o, in alternativa, il fondo della ciotola può fornire abbastanza attrito come necessario). Calcolare il periodo $T_3$ della sfera che ruota a destra e a sinistra e l'ampiezza angolare $\theta_n$ del centro della sfera, vale a dire l'angolo che la linea $CD$ fa con la linea verticale $OD$ quando la sfera raggiunge la posizione più alta a destra $A_n$ per la $n$-tima volta (solo $A_2$ è mostrato nella figura). (4,0 punti)
+Si supponga che al tempo $t = 0$ la sfera sia mantenuta in quiete, che la retta $CD$ formi un angolo $\theta_0$ ($\theta_0 \ll 1$ rad) con la verticale di livello $OD$, dove $D$ è il centro della vasca sferica. La sfera è a contatto con la parete interna della vasca nel punto $A_0$, come mostrato nella figura. Si lasci andare la sfera: essa inizia a rotolare verso sinistra partendo da ferma. Durante il moto della sfera da $A_0$ alla sua posizione di equilibrio $O$, $W$ si comporta come un liquido ideale. Nel momento in cui la sfera passa per il punto $O$, $W$ passa improvvisamente allo stato solido e aderisce saldamente alla parete interna della guscio sferico finché la sfera non raggiunge la posizione più alta a sinistra $A_0'$. Una volta che la sfera raggiunge $A_0'$, $W$ torna improvvisamente allo stato liquido. Poi la sfera rotola verso destra; e $W$ passa improvvisamente allo stato solido e aderisce di nuovo saldamente alla parete interna del guscio sferico quando la sfera passa per la posizione di equilibrio $O$. Quando la sfera raggiunge la posizione più alta a destra $A_1$, $W$ passa nuovamente allo stato liquido. Poi l'intero ciclo si ripete di continuo. La sfera rotola periodicamente verso destra e verso sinistra, ma con ampiezza angolare decrescente di volta in volta. La direzione del moto della sfera è indicata da frecce curve nella figura, insieme alle parole "solido" e "liquido" che mostrano lo stato corrispondente di $W$. Si assume che, durante tale processo di rotolamento avanti e indietro, non si verifichi alcuno scorrimento relativo tra la sfera e la parete interna della vasca (oppure, in alternativa, il fondo della vasca può fornire l'attrito necessario in quantità sufficiente). Calcolare il periodo $T_3$ del rotolamento della sfera verso destra e verso sinistra, e l'ampiezza angolare $\theta_n$ del centro della sfera, cioè l'angolo che la retta $CD$ forma con la retta verticale $OD$ quando la sfera raggiunge per la $n$-esima volta la posizione più alta a destra $A_n$ (nella figura è mostrato solo $A_2$). (4,0 punti)
 
 **Topic:** [[Rotational Dynamics]], [[Newtonian Mechanics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -78,7 +78,7 @@ Supponiamo che al tempo $t = 0$, la sfera sia tenuta in riposo, la linea $CD$ fa
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="APhO 2007 - Teorica - Quesito 2" data-tags="kg/prova,paese/Asia,comp/APhO,cluster/Ottica,topic/geometric-optics,argomento/ottica,difficolta/5,multidisciplina/multi,object/lens,object/sphere"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="APhO 2007 - Teorica - Quesito 2" data-tags="kg/prova,paese/Asia,comp/APhO,cluster/Ottica,topic/geometric-optics,argomento/ottica,difficolta/5,multidisciplina/multi,object/lens,object/sphere,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -177,45 +177,45 @@ By immersing a number of small dielectric particles inside a fluid of low-viscos
 
 ## 2A. Proprietà ottiche di un materiale insolito (7 punti)
 
-Le proprietà ottiche di un mezzo sono determinate dalla sua relativa permitabilità ($\epsilon$) e dalla relativa permeabilità ($\mu$). Per i materiali convenzionali come l'acqua o il vetro, che sono di solito otticamente trasparenti, sia il loro $\epsilon$ che il loro $\mu$ sono positivi, e il fenomeno di rifrazione conforme alla legge di Snell si verifica quando la luce dell'aria colpisce obliquamente la superficie di tali sostanze. Nel 1964, uno scienziato russo V. Veselago ha rigorosamente dimostrato che un materiale con simultaneamente $\epsilon$ e $\mu$ negativi avrebbe mostrato molte proprietà ottiche sorprendenti e anche incredibili. All'inizio del 21° secolo, tali materiali ottici insoliti furono dimostrati con successo in alcuni laboratori. Oggi lo studio di tali materiali ottici insoliti è diventato un campo di ricerca scientifica di frontiera. Risolvendo diversi problemi in quanto segue, si può ottenere una certa comprensione di base delle proprietà ottiche fondamentali di tali materiali insoliti.
+Le proprietà ottiche di un mezzo sono determinate dalla sua permittività relativa ($\epsilon$) e dalla sua permeabilità relativa ($\mu$). Per i materiali convenzionali come l'acqua o il vetro, che di solito sono otticamente trasparenti, sia la $\epsilon$ sia la $\mu$ di tali materiali sono positive, e il fenomeno della rifrazione che obbedisce alla legge di Snell si verifica quando la luce proveniente dall'aria incide obliquamente sulla superficie di sostanze di questo tipo. Nel 1964, lo scienziato russo V. Veselago dimostrò rigorosamente che un materiale con $\epsilon$ e $\mu$ entrambe negative simultaneamente avrebbe mostrato molte proprietà ottiche sorprendenti e persino incredibili. All'inizio del XXI secolo, tali materiali ottici insoliti furono dimostrati con successo in alcuni laboratori. Oggi lo studio di tali materiali ottici insoliti è diventato un campo di ricerca scientifica all'avanguardia. Risolvendo diversi problemi nel seguito, potrai acquisire una comprensione di base delle proprietà ottiche fondamentali di tali materiali insoliti.
 
-Si deve notare che un materiale con simultaneamente negativo $\epsilon$ e $\mu$ possiede la seguente proprietà importante. Quando un'onda luminosa si propaga in avanti all'interno di tale mezzo per una distanza $\Delta$, la fase dell'onda luminosa diminuirà, piuttosto che aumentare, una quantità di $\sqrt{\epsilon\mu}\,k\Delta$ come accade in un mezzo convenzionale con simultaneamente $\epsilon$ e $\mu$ positivi. Qui, la radice positiva viene sempre presa quando si applica il calcolo della radice quadrata, mentre $k$ è il vettore d'onda della luce. Nella domanda seguente, presumiamo che sia la relativa permissività che la permeabilità dell'aria siano uguali a 1.
+Si deve notare che un materiale con $\epsilon$ e $\mu$ negativi simultaneamente possiede la seguente importante proprietà. Quando un'onda luminosa si propaga in avanti all'interno di un tale mezzo per una distanza $\Delta$, la fase dell'onda luminosa diminuirà anziché aumentare di un ammontare pari a $\sqrt{\epsilon\mu}\,k\Delta$, a differenza di quanto accade in un mezzo convenzionale con $\epsilon$ e $\mu$ positivi simultaneamente. Qui, quando si applica il calcolo della radice quadrata, si sceglie sempre la radice positiva, mentre $k$ è il vettore d'onda della luce. Nelle domande elencate di seguito, si assume che sia la permittività relativa sia la permeabilità relativa dell'aria siano uguali a 1.
 
 **1.**
 
-**(1)** Secondo la proprietà descritta sopra, supponendo che un fascio luminoso colpisca dall'aria la superficie di un materiale così insolito con relativa permissività $\epsilon < 0$ e relativa permeabilità $\mu < 0$, si dimostra che la direzione del fascio luminoso rifraccato raffigurata nella figura. Il 2-1 è ragionevole. 1,2 punti)
+**(1)** Secondo la proprietà descritta sopra, supponendo che un raggio di luce incida, provenendo dall'aria, sulla superficie di un materiale così insolito con permittività relativa $\epsilon < 0$ e permeabilità relativa $\mu < 0$, dimostrare che la direzione del raggio di luce rifratto rappresentato nella Fig. 2-1 è ragionevole. (1,2 punti)
 
 <!--fig:start-->
 ![[_attachments/APhO_2007_theory/APhO_2007_theory_q02_f1.png]]
 *Fig. 2-1*
 <!--fig:end-->
 
-**(2)** Per la figura. 2-1, indicare la relazione tra l'angolo di rifrazione $\theta_r$ (angolo che il fascio rifraccato fa con la normalità dell'interfaccia tra aria e materiale) e l'angolo di incidenza $\theta_i$. (0,8 punti)
+**(2)** Per la Fig. 2-1, mostrare la relazione tra l'angolo di rifrazione $\theta_r$ (l'angolo che il raggio rifratto forma con la normale all'interfaccia tra l'aria e il materiale) e l'angolo di incidenza $\theta_i$. (0,8 punti)
 
-**(3)** Supponendo che un fascio luminoso colpisca dal materiale insolito all'interfaccia tra esso e l'aria, dimostrare che la direzione del fascio luminoso rifraccato raffigurata nella figura. 2-2 e' ragionevole. 1,2 punti)
+**(3)** Ipotizzando che un raggio di luce incida, provenendo dal materiale insolito, sull'interfaccia tra tale materiale e l'aria, dimostra che la direzione del raggio di luce rifratto rappresentato nella Fig. 2-2 è ragionevole. (1,2 punti)
 
 <!--fig:start-->
 ![[_attachments/APhO_2007_theory/APhO_2007_theory_q02_f2.png]]
 *Fig. 2-2*
 <!--fig:end-->
 
-**(4)** Per la figura. 2-2, indicare la relazione tra l'angolo di rifrazione $\theta_r$ (angolo che il fascio rifraccato fa con la normalità dell'interfaccia tra due supporti) e l'angolo di incidenza $\theta_i$. (0,8 punti)
+**(4)** Per la Fig. 2-2, mostrare la relazione tra l'angolo di rifrazione $\theta_r$ (l'angolo che il raggio rifratto forma con la normale all'interfaccia tra due mezzi) e l'angolo di incidenza $\theta_i$. (0,8 punti)
 
-**2.** Come mostrato nella figura. 2-3, una lastra di spessore $d$, realizzata in un materiale ottico insolito con $\epsilon = \mu = -1$, viene collocata in aria, con una sorgente luminosa puntata situata davanti alla lastra separata da una distanza di $\tfrac{3}{4}d$. Disegnare con precisione i diagrammi dei raggi dei tre raggi luminosi irradiati dalla fonte di punto. (Signature: in condizioni indicate in questo problema, non si verificerebbe alcun riflesso all'interfaccia tra aria e materiale insolito). 1,0 punti)
+**2.** Come mostrato nella Fig. 2-3, una lastra di spessore $d$, realizzata con un materiale ottico insolito avente $\epsilon = \mu = -1$, è collocata nell'aria, con una sorgente luminosa puntiforme posta davanti alla lastra a una distanza di $\tfrac{3}{4}d$. Disegnare con precisione i diagrammi dei raggi per i tre raggi luminosi emessi dalla sorgente puntiforme. (Suggerimenti: nelle condizioni indicate in questo problema, non si verificherebbe alcuna riflessione all'interfaccia tra l'aria e il materiale insolito). (1,0 punti)
 
 <!--fig:start-->
 ![[_attachments/APhO_2007_theory/APhO_2007_theory_q02_f3.png]]
 *Fig. 2-3*
 <!--fig:end-->
 
-**3.** Come mostrato nella figura. 2-4, una cavità di risonanza della piastra parallela è formata da due piastre parallele tra loro e separate da una distanza $d$. Opticamente una delle piastre, indicata come piastra 1 nella figura. 2-4, è idealmente riflettente (riflettività pari al 100%), e l'altra, indicata dalla piastra 2, è parzialmente riflettente (ma con una riflettività elevata). Supponiamo che le onde di luce a piano siano irradiate da una fonte situata vicino alla piastra 1, allora tali onde di luce sono moltiplicate riflesse dalle due piastre all'interno della cavità. Poiché il piatto 2 non è otticamente riflettente, alcune onde luminose usciranno dal piatto 2 ogni volta che il fascio luminoso lo raggiunge (ragio 1, 2, 3, come mostrato nella figura. 2-4), mentre alcune onde di luce saranno riflettute da esso. Se queste onde di luce sono in fase, interferiranno fra loro in modo costruttivo, portando a risonanza. Supponiamo che l'onda luminosa guadagni una fase di $\pi$ per riflessione in una delle due placche. Ora inserciamo una lastra di spessore $0.4d$ (visto come la zona ombrata nella figura. 2-4), realizzato in un materiale ottico insolito con $\epsilon = \mu = -0.5$, nella cavità parallela alle due lastre. Lo spazio restante è pieno di aria all'interno della cavità. Consideriamo solo la situazione in cui l'onda di luce viaggia lungo la direzione perpendicolare alle placche (il diagramma dei raggi raffigurato in Figura. 2-4 è solo uno schematico), calcolare tutte le lunghezze d'onda che soddisfano la condizione di risonanza di tale cavità. (Insigni: in questa condizione non si verificerebbe alcun riflesso nelle interfacce tra aria e materiale insolito). 1,0 punti)
+**3.** Come mostrato nella Fig. 2-4, una cavità di risonanza a piastre parallele è formata da due piastre parallele tra loro e separate da una distanza $d$. Dal punto di vista ottico, una delle piastre, indicata come Piastra 1 nella Fig. 2-4, è idealmente riflettente (la riflettanza è pari al 100%), mentre l'altra, indicata come Piastra 2, è parzialmente riflettente (ma con una riflettanza elevata). Supponiamo che onde luminose piane siano emesse da una sorgente situata vicino alla Piastra 1; tali onde luminose vengono riflesse più volte dalle due piastre all'interno della cavità. Poiché, dal punto di vista ottico, la Piastra 2 non è idealmente riflettente, ogni volta che il fascio luminoso la raggiunge, alcune onde luminose fuoriescono dalla Piastra 2 (raggio 1, 2, 3, come mostrato nella Fig. 2-4), mentre alcune onde luminose vengono da essa riflesse. Se queste onde luminose sono in fase, interferiscono tra loro in modo costruttivo, dando luogo a risonanza. Assumiamo che l'onda luminosa acquisisca una fase di $\pi$ per riflessione su ciascuna delle due piastre. Ora inseriamo nella cavità, parallelamente alle due piastre, una lastra di spessore $0.4d$ (rappresentata come area ombreggiata nella Fig. 2-4), realizzata con un materiale ottico insolito avente $\epsilon = \mu = -0.5$. Lo spazio rimanente all'interno della cavità è riempito d'aria. Consideriamo solo la situazione in cui l'onda luminosa si propaga lungo la direzione perpendicolare alle piastre (il diagramma dei raggi raffigurato nella Fig. 2-4 è solo schematico) e calcoliamo tutte le lunghezze d'onda che soddisfano la condizione di risonanza di tale cavità. (Suggerimenti: nelle condizioni qui indicate, non si verificherebbe alcuna riflessione alle interfacce tra l'aria e il materiale insolito). (1,0 punti)
 
 <!--fig:start-->
 ![[_attachments/APhO_2007_theory/APhO_2007_theory_q02_f4.png]]
 *Fig. 2-4*
 <!--fig:end-->
 
-Un cilindro infinitamente lungo di raggio $R$, realizzato con un materiale ottico insolito con $\epsilon = \mu = -1$, è posto in aria, la sua sezione trasversale nel piano $XOY$ è mostrata nella figura. 2-5 con il centro situato sull'asse $Y$. Supponiamo che una sorgente laser situata sull'asse $X$ (la posizione della sorgente è descritta con la sua coordinata $x$) emetta una luce laser stretta lungo la direzione $Y$. Indicare la gamma di $x$, per la quale il segnale luminoso emesso dalla fonte luminosa non può raggiungere il piano di ricezione infinito dall'altro lato del cilindro. 1,0 punti)
+**4.** Un cilindro di lunghezza infinita, avente raggio $R$ e realizzato in un materiale ottico insolito con $\epsilon = \mu = -1$, è collocato nell'aria; la sua sezione trasversale nel piano $XOY$ è mostrata nella Fig. 2-5, con il centro situato sull'asse $Y$. Si supponga che una sorgente laser posta sull'asse $X$ (la posizione della sorgente è descritta dalla sua coordinata $x$) emetta un fascio laser stretto lungo la direzione $Y$. Si determini l'intervallo di $x$ per cui il segnale luminoso emesso dalla sorgente luminosa non può raggiungere il piano ricevitore infinito situato dall'altra parte del cilindro. (1,0 punti)
 
 <!--fig:start-->
 ![[_attachments/APhO_2007_theory/APhO_2007_theory_q02_f5.png]]
@@ -224,33 +224,33 @@ Un cilindro infinitamente lungo di raggio $R$, realizzato con un materiale ottic
 
 ## 2B. Sfere dielettriche all'interno di un campo elettrico esterno (3 punti)
 
-Immergendo una serie di piccole particelle dielettriche all'interno di un fluido di bassa viscosità, si può ottenere il sistema risultante come sospensione. Quando viene applicato un campo elettrico esterno al sistema, le particelle dielettriche sospese saranno polarizzate con i momenti di dipole elettrici indotti. In un periodo molto breve, queste particelle polarizzate si aggregano attraverso interazioni dipolari in modo che la viscosità effettiva dell'intero sistema aumenta significativamente (il sistema risultante può essere considerato circa come un solido). Questo tipo di transizione di fase è chiamato "effetto elettorreeologico", e un tale sistema è chiamato "fluido elettorreeologico" corrispondentemente. Tale effetto può essere applicato nella pratica alla fabbricazione di dispositivi di frenata, poiché il tempo di risposta di una tale transizione di fase è inferiore di diversi ordini di grandezza rispetto al meccanismo convenzionale. Risolvendo diversi problemi di seguito, si ottiene un quadro semplificato per comprendere il meccanismo intrinseco della transizione elettrorheologica.
+Immergendo un certo numero di piccole particelle dielettriche in un fluido a bassa viscosità, si può ottenere il sistema risultante sotto forma di sospensione. Quando sul sistema viene applicato un campo elettrico esterno, le particelle dielettriche in sospensione si polarizzano, sviluppando momenti di dipolo elettrico indotti. In un intervallo di tempo molto breve, queste particelle polarizzate si aggregano tra loro mediante interazioni dipolari, cosicché la viscosità efficace dell'intero sistema aumenta in modo significativo (il sistema risultante può essere considerato approssimativamente come un solido). Questo tipo di transizione di fase è chiamato "effetto elettroreologico", e un sistema del genere è di conseguenza chiamato "fluido elettroreologico". Un effetto del genere può essere applicato in pratica per realizzare dispositivi di frenatura, poiché il tempo di risposta di tale transizione di fase è più breve di diversi ordini di grandezza rispetto a quello dei meccanismi convenzionali. Risolvendo diversi problemi nel seguito, vi viene fornita una rappresentazione semplificata per comprendere il meccanismo intrinseco della transizione elettroreologica.
 
-Quando ci sono molte sfere dielettriche identiche di raggio $a$ immerse all'interno del fluido, presumiamo che il momento di dipole di ciascuna sfera $\vec{p}$, sia indotto esclusivamente dal campo esterno $\vec{E}_0$, indipendente da qualsiasi altra sfera (Nota: $p = |\vec{p}|$).
+**1.** Quando all'interno del fluido sono immerse molte sfere dielettriche identiche di raggio $a$, si assume che il momento di dipolo di ciascuna sfera $\vec{p}$ sia indotto esclusivamente dal campo esterno $\vec{E}_0$, indipendentemente da qualsiasi altra sfera (Nota: $p = |\vec{p}|$).
 
-**(1)** Quando due piccole sfere dielettriche identiche esistono all'interno del fluido e contattano tra loro, mentre la linea che collega i loro centri fa un angolo $\theta$ con la direzione del campo esterno (vedi Figura. 2-6), scrivere l'espressione dell'energia di interazione dipolo-dipolo tra le due piccole sfere dielettriche in contatto, in termini di $p$, $a$ e $\theta$. (Nota: nei vostri calcoli ogni sfera dielettrica polarizzata può essere considerata come un dipolo elettrico situato al centro della sfera) (0,5 punti)
+**(1)** Quando all'interno del fluido esistono due piccole sfere dielettriche identiche che sono a contatto tra loro, e la retta che congiunge i loro centri forma un angolo $\theta$ con la direzione del campo esterno (vedi Fig. 2-6), scrivere l'espressione dell'energia dell'interazione dipolo-dipolo tra le due piccole sfere dielettriche a contatto, in termini di $p$, $a$ e $\theta$. (Nota: nei calcoli, ciascuna sfera dielettrica polarizzata può essere considerata un dipolo elettrico collocato al centro della sfera) (0,5 punti)
 
 <!--fig:start-->
 ![[_attachments/APhO_2007_theory/APhO_2007_theory_q02_f6.png]]
 *Fig. 2-6*
 <!--fig:end-->
 
-**(2)** Calcolare le energie di interazione di dipole-dipolo per le tre configurazioni mostrate nella figura. 2-7. (0,75 punti)
+**(2)** Calcolare le energie di interazione dipolo-dipolo per le tre configurazioni mostrate nella Fig. 2-7. (0,75 punti)
 
 <!--fig:start-->
 ![[_attachments/APhO_2007_theory/APhO_2007_theory_q02_f7.png]]
 *Fig. 2-7*
 <!--fig:end-->
 
-**(3)** Indicare quale configurazione del sistema sia la più stabile. (0,25 punti) (Nota: nei tuoi calcoli ogni sfera dielettrica polarizzata può essere vista come un dipolo elettrico situato al centro della sfera, e l'energia dell'interazione dipolo-dipolo può essere espressa in termini di $p$ e $a$.)
+**(3)** Identifica quale configurazione del sistema è la più stabile. (0,25 punti) (Nota: nei tuoi calcoli, ogni sfera dielettrica polarizzata può essere considerata un dipolo elettrico collocato al centro della sfera, e l'energia dell'interazione dipolo-dipolo può essere espressa in termini di $p$ e $a$.)
 
-**2.** Nel caso in cui all'interno del fluido esistano tre sfere identiche, basandosi sulla stessa ipotesi della domanda 1,
+**2.** Nel caso in cui all'interno del fluido esistano tre sfere identiche, sulla base della stessa ipotesi adottata nella domanda 1,
 
-**(1)** calcola le energie di interazione di dipole-dipole per le tre configurazioni mostrate nella figura. 2-8; (0,9 punti)
+**(1)** Calcolare le energie di interazione dipolo-dipolo per le tre configurazioni mostrate nella Fig. 2-8; (0,9 punti)
 
-**(2)** identificare quale configurazione del sistema sia la più stabile; (0,3 punti)
+**(2)** identificare quale configurazione del sistema è la più stabile; (0,3 punti)
 
-**(3)** identificare quale configurazione del sistema sia la più instabile. (0,3 punti) (Nota: nei tuoi calcoli ogni sfera dielettrica polarizzata può essere vista come un dipolo elettrico situato al centro della sfera, e l'energia dell'interazione dipolo-dipolo può essere espressa in termini di $p$ e $a$.)
+**(3)** Identificare quale configurazione del sistema è la più instabile. (0,3 punti) (Nota: nei calcoli, ciascuna sfera dielettrica polarizzata può essere considerata un dipolo elettrico situato al centro della sfera, e l'energia dell'interazione dipolo-dipolo può essere espressa in termini di $p$ e $a$.)
 
 <!--fig:start-->
 ![[_attachments/APhO_2007_theory/APhO_2007_theory_q02_f8.png]]
@@ -265,7 +265,7 @@ Quando ci sono molte sfere dielettriche identiche di raggio $a$ immerse all'inte
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="APhO 2007 - Teorica - Quesito 3" data-tags="kg/prova,paese/Asia,comp/APhO,cluster/Fisica Moderna,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/mono,object/electron,object/photon"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="APhO 2007 - Teorica - Quesito 3" data-tags="kg/prova,paese/Asia,comp/APhO,cluster/Fisica Moderna,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/mono,object/electron,object/photon,topic/special-relativity"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -334,15 +334,15 @@ Parameters: Static energy of the electron $E_0 = m c^2 = 0.511\ \text{MeV}$, Pla
 
 <div class="qlang-split" data-lang="it"></div>
 
-## 3A. Contribuzione media di ciascun elettrone al calore specifico del gas elettronico libero a volume costante (5 punti)
+## 3A. Contributo medio di ciascun elettrone al calore specifico del gas di elettroni liberi a volume costante (5 punti)
 
-Secondo la fisica classica gli elettroni di conduttività nei metalli costituiscono un gas elettronico libero come un gas ideale. In equilibrio termico la loro energia media si riferisce alla temperatura, quindi contribuiscono al calore specifico. Il contributo medio di ciascun elettrone al calore specifico del gas elettronico libero a volume costante è definito come
+**1.** Secondo la fisica classica, gli elettroni di conduzione nei metalli costituiscono un gas di elettroni liberi analogo a un gas ideale. In equilibrio termico, la loro energia media è legata alla temperatura; pertanto, essi contribuiscono al calore specifico. Il contributo medio di ciascun elettrone al calore specifico del gas di elettroni liberi a volume costante è definito come
 
 $$c_V = \left(\frac{d\bar{E}}{dT}\right)_V$$
 
-dove $\bar{E}$ è l'energia media di ogni elettrone. Tuttavia, il valore del calore specifico a volume costante è costante, indipendente dalla temperatura. Calcolare $\bar{E}$ e il contributo medio di ogni elettrone al calore specifico a volume costante $c_V$. 1,0 punti)
+dove $\bar{E}$ è l'energia media di ciascun elettrone. Tuttavia, il valore del calore specifico a volume costante è una costante, indipendente dalla temperatura. Si calcolino per favore $\bar{E}$ e il contributo medio di ciascun elettrone al calore specifico a volume costante $c_V$. (1,0 punti)
 
-**2.** Sperimentale è stato dimostrato che il calore specifico degli elettroni di conduttività a volume costante nei metalli dipende dalla temperatura, e il valore sperimentale a temperatura ambiente è di circa due ordini di magnitudo inferiore alla sua controparte classica. Questo perché gli elettroni obbediscono alle statistiche quantistiche piuttosto che alle statistiche classiche. Secondo la teoria quantistica, per un materiale metallico la densità degli stati di elettroni di conduttività (il numero di stati elettronici per unità di volume e per unità di energia) è proporzionale alla radice quadrata di energia elettronica $E$, quindi il numero di stati $dN$ all'interno della gamma di energia $E \to E + dE$ per un metallo di volume $V$ può essere scritto come
+**2.** Sperimentalmente è stato dimostrato che il calore specifico degli elettroni di conduzione a volume costante nei metalli dipende dalla temperatura, e il valore sperimentale a temperatura ambiente è inferiore di circa due ordini di grandezza rispetto al corrispondente valore classico. Ciò è dovuto al fatto che gli elettroni obbediscono alla statistica quantistica anziché a quella classica. Secondo la teoria quantistica, per un materiale metallico la densità di stati degli elettroni di conduzione (il numero di stati elettronici per unità di volume e per unità di energia) è proporzionale alla radice quadrata dell'energia degli elettroni $E$; quindi il numero di stati $dN$ nell'intervallo di energia $E \to E + dE$ per un metallo di volume $V$ può essere espresso come
 
 $$dN = C\,V\,\sqrt{E}\;dE$$
 
@@ -352,41 +352,41 @@ La probabilità che lo stato di energia $E$ sia occupato da un elettrone è
 
 $$f(E) = \frac{1}{e^{(E - E_F)/(k_B T)} + 1}$$
 
-dove $k_B = 1.381 \times 10^{-23}$ J K $^{-1}$ è la costante di Boltzmann e $T$ è la temperatura assoluta, mentre $E_F$ è chiamato livello di Fermi. Di solito a temperatura ambiente $E_F$ è di circa diversi eV per i materiali metallici (1 eV $= 1.602 \times 10^{-19}$ J). $f(E)$ è chiamata funzione di distribuzione Fermi mostrata schematicamente nella figura seguente.
+dove $k_B = 1.381 \times 10^{-23}$ J K$^{-1}$ è la costante di Boltzmann e $T$ è la temperatura assoluta, mentre $E_F$ è chiamato livello di Fermi. Di solito, a temperatura ambiente, $E_F$ è dell'ordine di diversi eV per i materiali metallici (1 eV $= 1.602 \times 10^{-19}$ J). $f(E)$ è chiamata funzione di distribuzione di Fermi, mostrata schematicamente nella figura sottostante.
 
 <!--fig:start-->
 ![[_attachments/APhO_2007_theory/APhO_2007_theory_q03_f1.png]]
 <!--fig:end-->
 
-**(1)** Calcolare $c_V$ a temperatura ambiente secondo $f(E)$. 3,5 punti)
+**(1)** Si prega di calcolare $c_V$ a temperatura ambiente secondo $f(E)$. (3,5 punti)
 
-**(2)** Fornite una ragionevole spiegazione per la deviazione del risultato classico da quello della teoria quantistica. (0,5 punti)
+**(2)** Si prega di fornire una spiegazione ragionevole per la discrepanza tra il risultato classico e quello della teoria quantistica. (0,5 punti)
 
-Nota: nel vostro calcolo la variazione del livello di Fermi $E_F$ con la temperatura potrebbe essere trascurata, cioè supponiamo che $E_F = E_{F0}$, $E_{F0}$ sia il livello di Fermi a 0 K. Nel frattempo la funzione di distribuzione di Fermi potrebbe essere semplificata come una funzione lineare in discesa entro un intervallo di energia di $2k_B T$ intorno a $E_F$, altrimenti o 0 o 1, cioè.
+Nota: nel tuo calcolo, la variazione del livello di Fermi $E_F$ con la temperatura poteva essere trascurata, cioè si poteva assumere che $E_F = E_{F0}$, $E_{F0}$ fosse il livello di Fermi a 0 K. Nel frattempo, la funzione di distribuzione di Fermi poteva essere semplificata come una funzione decrescente linearmente all'interno di un intervallo energetico di $2k_B T$ intorno a $E_F$; altrimenti, valeva oppure 0 oppure 1, cioè
 
 $$f(E) \approx \begin{cases} 1, & E < E_F - k_B T \\ \dfrac{1}{2} - \dfrac{E - E_F}{2 k_B T}, & E_F - k_B T \le E \le E_F + k_B T \\ 0, & E > E_F + k_B T \end{cases}$$
 
-A temperatura ambiente $k_B T \ll E_F$, il calcolo può essere quindi semplificato di conseguenza. Nel frattempo, il numero totale di elettroni può essere calcolato a 0 K.
+A temperatura ambiente $k_B T \ll E_F$, pertanto il calcolo può essere semplificato di conseguenza. Nel frattempo, il numero totale di elettroni può essere calcolato a 0 K.
 
-## 3B. La dispersione inversa di Compton (5 punti)
+## 3B. La diffusione Compton inversa (5 punti)
 
-Con una collisione con un elettrone di alta energia relativistica, un fotone può ottenere energia dall'elettrone di alta energia, cioè l'energia e la frequenza del fotone aumentano a causa della collisione. Questa è la cosiddetta dispersione inversa di Compton. Questo tipo di fenomeno è di grande importanza nell'astrofisica, ad esempio, fornisce un meccanismo importante per la produzione di raggi X e $\gamma$ nel spazio.
+A seguito di una collisione con un elettrone relativistico ad alta energia, un fotone può ricevere energia dall'elettrone ad alta energia; in altre parole, a causa della collisione, l'energia e la frequenza del fotone aumentano. Questo è il cosiddetto scattering Compton inverso. Un fenomeno di questo tipo è di grande importanza in astrofisica: ad esempio, fornisce un meccanismo importante per la produzione di raggi X e di raggi $\gamma$ nello spazio.
 
-**1.** Un elettrone ad alta energia di energia totale $E$ (la sua energia cinetica è superiore all'energia statica) e un fotone a bassa energia (la sua energia $h\nu_0$ è inferiore all'energia statica di un elettrone) di frequenza $\nu_0$ si muovono in direzioni opposte e si collidono. Come mostrato nella figura di seguito, la collisione disperde il fotone, facendo muovere il fotone disperso in direzione che fa un angolo $\theta$ con la sua direzione incidentale originale (l'elettrone disperso non è mostrato nella figura). Calcolare l'energia del fotone sparso, espressa in $E$, $h\nu_0$, $\theta$ e l'energia statica $E_0 = m c^2$ dell'elettrone. Indicare il valore di $\theta$, al quale il fotone disperso ha l'energia massima, e il valore di questa energia massima. (4,4 punti)
+**1.** Un elettrone ad alta energia con energia totale $E$ (la sua energia cinetica è superiore all'energia a riposo) e un fotone a bassa energia (la sua energia $h\nu_0$ è inferiore all'energia a riposo di un elettrone), con frequenza $\nu_0$, si muovono in direzioni opposte e collidono tra loro. Come mostrato nella figura sottostante, la collisione diffonde il fotone, facendo sì che il fotone diffuso si muova lungo una direzione che forma un angolo $\theta$ con la sua direzione di incidenza originale (l'elettrone diffuso non è mostrato nella figura). Calcola l'energia del fotone diffuso, espressa in termini di $E$, $h\nu_0$, $\theta$ e dell'energia a riposo $E_0 = m c^2$ dell'elettrone. Indica il valore di $\theta$ per cui il fotone diffuso ha l'energia massima, e il valore di tale energia massima. (2,4 punti)
 
 <!--fig:start-->
 ![[_attachments/APhO_2007_theory/APhO_2007_theory_q03_f2.png]]
 <!--fig:end-->
 
-**2.** Supponiamo che l'energia $E$ dell'elettrone incidente sia molto superiore alla sua energia statica $E_0$, che può essere mostrata come $E = \gamma E_0,\ \gamma \gg 1$, e che l'energia del fotone incidente sia molto inferiore a $E_0/\gamma$, mostrare l'espressione approssimativa dell'energia massima del fotone sparso. Prendendo $\gamma = 200$ e la lunghezza d'onda del fotone visibile incidente $\lambda = 500\ \text{nm}$, calcolare l'energia massima approssimativa e la lunghezza d'onda corrispondente del fotone sparso. 1,2 punti)
+**2.** Si supponga che l'energia $E$ dell'elettrone incidente sia molto superiore alla sua energia statica $E_0$, che può essere espressa come $E = \gamma E_0,\ \gamma \gg 1$, e che l'energia del fotone incidente sia molto inferiore a $E_0/\gamma$; si mostri l'espressione approssimata dell'energia massima del fotone diffuso. Prendendo $\gamma = 200$ e la lunghezza d'onda del fotone di luce visibile incidente $\lambda = 500\ \text{nm}$, si calcolino l'energia massima approssimata e la lunghezza d'onda corrispondente del fotone diffuso. (1,2 punti)
 
 Parametri: energia statica dell'elettrone $E_0 = m c^2 = 0.511\ \text{MeV}$, costante di Planck $h = 6.63 \times 10^{-34}\ \text{J}\cdot\text{s}$ e $h c = 1.24 \times 10^{3}\ \text{eV}\cdot\text{nm}$, dove $c$ è la velocità della luce nel vuoto.
 
 **3.**
 
-**(1)** Un elettrone di alta energia relativistica di energia totale $E$ e un fotone si muovono in direzioni opposte e si collidono tra loro. Mostra l'energia del fotone incidente, di cui il fotone può ottenere l'energia massima dall'elettrone incidente. Calcolare l'energia del fotone disperso in questo caso. (0,7 punti)
+**(1)** Un elettrone relativistico ad alta energia, con energia totale $E$, e un fotone si muovono in direzioni opposte e collidono tra loro. Determina l'energia del fotone incidente, dal quale il fotone può acquisire l'energia massima proveniente dall'elettrone incidente. Calcola l'energia del fotone diffuso in questo caso. (0,7 punti)
 
-Un elettrone di alta energia relativistica di energia totale $E$ e un fotone, in movimento rispettivamente in direzioni perpendicolari, collidono tra loro. Mostra l'energia del fotone incidente, di cui il fotone può ottenere l'energia massima dall'elettrone incidente. Calcolare l'energia del fotone disperso in questo caso. (0,7 punti)
+**(2)** Un elettrone relativistico ad alta energia, con energia totale $E$, e un fotone, che si muovono rispettivamente in direzioni perpendicolari, entrano in collisione. Determina l'energia del fotone incidente, dal quale il fotone diffuso può acquisire l'energia massima proveniente dall'elettrone incidente. Calcola l'energia del fotone diffuso in questo caso. (0,7 punti)
 
 **Topic:** [[Modern-Quantum Physics]], [[Special Relativity]]
 **Metodi:** [[Statistical Averaging (metodo)|Statistical Averaging]], [[Relativistic Energy-Momentum (metodo)|Relativistic Energy-Momentum]], [[Mass-Energy Equivalence (metodo)|Mass-Energy Equivalence]], [[Photon Energy Relation (metodo)|Photon Energy Relation]]

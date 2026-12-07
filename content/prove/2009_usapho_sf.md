@@ -32,7 +32,7 @@ c. Relate $\mathcal{E}$ to the current $I$, the resistivity $\rho$, and the dime
 d. The current at $t = 0$ is $I_0$. What is the current $I(t)$ for $t > 0$?
 
 **Topic:** [[Electromagnetic Induction]]
-**Metodi:** [[Ampere's Law (metodo)|Ampere's Law]], [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Differential Equations (metodo)|Differential Equations]]
+**Metodi:** [[Ampère's Law (metodo)|Ampere's Law]], [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Differential Equations (metodo)|Differential Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Solenoid (object)|Solenoid]]
 **Fonte:** [Testo (PDF) - p.3](https://drive.google.com/file/d/1fF-I-4RNfVcgJsn8P2rlcZeXa9AZa7YN/view)
@@ -56,14 +56,16 @@ c. Relazionare $\mathcal{E}$ alla corrente $I$, alla resistività $\rho$ e alle 
 d. La corrente a $t = 0$ è $I_0$. Qual è la corrente $I(t)$ per $t > 0$?
 
 **Topic:** [[Electromagnetic Induction]]
-**Metodi:** [[Ampere's Law (metodo)|Ampere's Law]], [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Differential Equations (metodo)|Differential Equations]]
+**Metodi:** [[Ampère's Law (metodo)|Ampere's Law]], [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Differential Equations (metodo)|Differential Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Solenoid (object)|Solenoid]]
 **Fonte:** [Testo (PDF) - p.3](https://drive.google.com/file/d/1fF-I-4RNfVcgJsn8P2rlcZeXa9AZa7YN/view)
 
+**Risposta:** **a) B = µ₀I/l · b) E = −(πµ₀r²/l)·dI/dt · c) E = Iρ·2πr/(l·d) · d) I(t) = I₀e^(−αt), con α = 2ρ/(µ₀rd)**
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="USAPhO 2009 Semifinal - Quesito 2" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Fisica Moderna,topic/nuclear-and-particle-physics,argomento/fisica-moderna,difficolta/4,multidisciplina/mono,object/nucleus"></span>
+
+<span class="atom-split" id="q02" data-atom="q02" data-title="USAPhO 2009 Semifinal - Quesito 2" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Fisica Moderna,topic/nuclear-and-particle-physics,argomento/fisica-moderna,difficolta/4,multidisciplina/mono,object/nucleus,topic/nuclear-e-particle-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -160,6 +162,8 @@ Questo problema è stato adattato da un problema di francese in Meccanica di New
 **Objects:** [[Star (object)|Star]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) - p.3](https://drive.google.com/file/d/1fF-I-4RNfVcgJsn8P2rlcZeXa9AZa7YN/view)
 
+**Risposta:** **T_p/T_s = 1/(2√2)**
+
 
 
 <span class="atom-split" id="q04" data-atom="q04" data-title="USAPhO 2009 Semifinal - Quesito 4" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Termodinamica,topic/thermodynamics,argomento/termodinamica,difficolta/4,multidisciplina/mono,object/piston,object/gas"></span>
@@ -208,9 +212,11 @@ b. Qual è la lunghezza $L$ in questo caso? Esprimere la risposta in termini di 
 **Objects:** [[Piston (object)|Piston]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) - p.4](https://drive.google.com/file/d/1fF-I-4RNfVcgJsn8P2rlcZeXa9AZa7YN/view)
 
+**Risposta:** **a) E_max = (5P₀/2 + P_atm − (7/2)·P_atm^(2/7)·P₀^(5/7))·V₀ · b) L = (V₀/A)·(P₀/P_atm)^(5/7)**
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="USAPhO 2009 Semifinal - Quesito 5" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,topic/conservation-of-momentum,argomento/meccanica,difficolta/5,multidisciplina/mono,object/ball"></span>
+
+<span class="atom-split" id="q05" data-atom="q05" data-title="USAPhO 2009 Semifinal - Quesito 5" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,topic/conservation-of-momentum,argomento/meccanica,difficolta/5,multidisciplina/mono,object/ball,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -251,6 +257,8 @@ Potete presentare i risultati come decimali, ma ricordate che non è consentito 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) - p.6](https://drive.google.com/file/d/1fF-I-4RNfVcgJsn8P2rlcZeXa9AZa7YN/view)
+
+**Risposta:** **l_max = 14.08·h, raggiunto per cos 2α = (√33 − 1)/8 = 0.593, cioè α = 0.468 rad = 26.8°**
 
 
 
@@ -307,3 +315,5 @@ d. Qual è il campo elettrico vicino al dipolo B prodotto dal dipolo A? Continua
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) - p.7](https://drive.google.com/file/d/1fF-I-4RNfVcgJsn8P2rlcZeXa9AZa7YN/view)
+
+**Risposta:** **a) U = (q²/(4πε₀))·(−2/r + 2/√(r² + d²)) · b) U ≈ −p²/(4πε₀r³) · c) F = −3p²/(4πε₀r⁴) (il segno negativo indica una forza attrattiva, diretta lungo la retta che congiunge i dipoli) · d) E ≈ p/(4πε₀r³), diretto approssimativamente verso il basso**

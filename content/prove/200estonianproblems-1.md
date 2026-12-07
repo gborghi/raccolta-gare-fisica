@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 1" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/tank-container"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 1" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/tank-container,topic/newtonian-mechanics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -26,7 +26,7 @@ A hole with an area of $S$ has been made in the bottom of a half-liter bottle. T
 **Topic:** [[Newtonian Mechanics]], [[Fluid Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1dLddqRMa-IlT8QIdk0C3W43I1JlkqAB9/view)
 
 
@@ -39,12 +39,12 @@ A hole with an area of $S$ has been made in the bottom of a half-liter bottle. T
 **Topic:** [[Newtonian Mechanics]], [[Fluid Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1dLddqRMa-IlT8QIdk0C3W43I1JlkqAB9/view)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 2" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/projectile"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 2" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/projectile,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -75,7 +75,7 @@ Cheburashka è seduto sul tetto dell'ultimo vagone del treno e sta gettando noci
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 3" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 3" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -106,7 +106,7 @@ Una vettura con velocità $v = 90$ km/h si sposta attraverso una curva di raggio
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 4" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/inclined-plane"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 4" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/inclined-plane,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -137,7 +137,7 @@ La pista di salto di sci è situata su una pendice con un angolo di $\alpha$. La
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 5" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/sphere"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 5" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/sphere,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -166,10 +166,11 @@ Juku ha trovato una roccia emisfera che si appicciava dal terreno. Misurando la 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1dLddqRMa-IlT8QIdk0C3W43I1JlkqAB9/view)
+**Risposta:** **1/√3** · *risposta dedotta, non ufficiale*
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 6" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/inclined-plane"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 6" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/inclined-plane,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -189,13 +190,20 @@ The time it took a kid to sledge down from an evenly sloped hill of height $h = 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**P6 Slittino**
+**P6 Slitta**
 
-Il tempo impiegato da un bambino per scendere con lo slittino lungo una collina con pendenza uniforme di altezza $h = 2.0$ m è stato di $t = 3.0$ s. Qual era l'angolo minimo di inclinazione $\alpha$ della collina, supponendo che il bambino partisse da fermo?
+Il tempo impiegato da un bambino per scendere in slittino da una collina con pendenza uniforme alta $h = 2.0$ m è stato di $t = 3.0$ s. Qual era l'angolo di inclinazione minimo $\alpha$ della collina se il bambino ha iniziato a scendere in slittino partendo da fermo?
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Inclined Plane (object)|Inclined Plane]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1dLddqRMa-IlT8QIdk0C3W43I1JlkqAB9/view)
+**Risposta:** **arcsin(2√5/21) ≈ 12°** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 7" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/ball"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 7" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/ball,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -236,7 +244,7 @@ Madis studiò un'archipazione audio di una palla che rimbalzava con un programma
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 8" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 8" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -279,7 +287,7 @@ Non tenere conto della resistenza all'aria.
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 9" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/pipe-tube,object/ball,object/membrane"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 9" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/pipe-tube,object/ball,object/membrane,topic/newtonian-mechanics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -290,69 +298,14 @@ Non tenere conto della resistenza all'aria.
 Pictured below is a so-called vacuum cannon. To load it, a ball meant for ammunition is put into the left end of the vacuum cannon. Next, both ends of the tube are covered with an easily rupturing airproof membrane, for example foil, and then the air is pumped out of the tube. The vacuum cannon is now ready for firing. For firing, the membrane on the left is intentionally ruptured. As a result the ball starts to charge towards the right end of the tube. If the tube is long enough the ball ruptures the membrane on the right end and is fired out of the tube. Let us say that the diameter of the ball is equal to the inner diameter of the tube $d = 4.0$ cm, the ball's mass is $m = 24$ g and before the firing the ball is positioned at a distance $l = 150$ cm from the right end of the tube. What is the speed of the ball directly before rupturing the membrane on the right? Air pressure is $P_0 = 100$ kPa. Do not account for friction.
 
 <!--fig:start-->
-
-
-<figure class="tikz-fig">
-<!-- This file was generated by dvisvgm 3.2.2 -->
-<svg version='1.1' xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='213.39471pt' height='84.640071pt' viewBox='-67.605505 -64.690772 213.39471 84.640071'>
-<defs>
-<path id='g0-108' d='M2.570361-6.804483C2.570361-6.814446 2.570361-6.914072 2.440847-6.914072C2.211706-6.914072 1.484433-6.834371 1.225405-6.814446C1.145704-6.804483 1.036115-6.794521 1.036115-6.60523C1.036115-6.495641 1.135741-6.495641 1.285181-6.495641C1.763387-6.495641 1.77335-6.405978 1.77335-6.326276L1.743462-6.127024L.488169-1.145704C.458281-1.036115 .438356-.966376 .438356-.806974C.438356-.239103 .876712 .109589 1.344956 .109589C1.673724 .109589 1.92279-.089664 2.092154-.448319C2.271482-.826899 2.391034-1.404732 2.391034-1.424658C2.391034-1.524284 2.30137-1.524284 2.271482-1.524284C2.171856-1.524284 2.161893-1.484433 2.132005-1.344956C1.96264-.697385 1.77335-.109589 1.374844-.109589C1.075965-.109589 1.075965-.428394 1.075965-.56787C1.075965-.806974 1.085928-.856787 1.135741-1.046077L2.570361-6.804483Z'/>
-<path id='g1-80' d='M2.261519-3.148194H3.945205C5.140722-3.148194 6.216687-3.955168 6.216687-4.951432C6.216687-5.927771 5.230386-6.804483 3.865504-6.804483H.348692V-6.495641H.587796C1.354919-6.495641 1.374844-6.386052 1.374844-6.027397V-.777086C1.374844-.418431 1.354919-.308842 .587796-.308842H.348692V0C.697385-.029888 1.43462-.029888 1.8132-.029888S2.938979-.029888 3.287671 0V-.308842H3.048568C2.281445-.308842 2.261519-.418431 2.261519-.777086V-3.148194ZM2.231631-3.407223V-6.097136C2.231631-6.425903 2.251557-6.495641 2.719801-6.495641H3.606476C5.190535-6.495641 5.190535-5.439601 5.190535-4.951432C5.190535-4.483188 5.190535-3.407223 3.606476-3.407223H2.231631Z'/>
-<path id='g1-84' d='M6.635118-6.744707H.547945L.358655-4.503113H.607721C.747198-6.107098 .896638-6.435866 2.400996-6.435866C2.580324-6.435866 2.839352-6.435866 2.938979-6.41594C3.148194-6.37609 3.148194-6.266501 3.148194-6.03736V-.787049C3.148194-.448319 3.148194-.308842 2.102117-.308842H1.703611V0C2.11208-.029888 3.128269-.029888 3.58655-.029888S5.070984-.029888 5.479452 0V-.308842H5.080946C4.034869-.308842 4.034869-.448319 4.034869-.787049V-6.03736C4.034869-6.236613 4.034869-6.37609 4.214197-6.41594C4.323786-6.435866 4.592777-6.435866 4.782067-6.435866C6.286426-6.435866 6.435866-6.107098 6.575342-4.503113H6.824408L6.635118-6.744707Z'/>
-<path id='g1-98' d='M1.713574-3.755915V-6.914072L.278954-6.804483V-6.495641C.976339-6.495641 1.05604-6.425903 1.05604-5.937733V0H1.305106C1.315068-.009963 1.39477-.14944 1.663761-.617684C1.8132-.388543 2.231631 .109589 2.968867 .109589C4.154421 .109589 5.190535-.86675 5.190535-2.15193C5.190535-3.417186 4.214197-4.403487 3.078456-4.403487C2.30137-4.403487 1.872976-3.935243 1.713574-3.755915ZM1.743462-1.135741V-3.188045C1.743462-3.377335 1.743462-3.387298 1.853051-3.5467C2.241594-4.104608 2.789539-4.184309 3.028643-4.184309C3.476961-4.184309 3.835616-3.92528 4.07472-3.5467C4.333748-3.138232 4.363636-2.570361 4.363636-2.161893C4.363636-1.793275 4.343711-1.195517 4.054795-.747198C3.845579-.438356 3.466999-.109589 2.929016-.109589C2.480697-.109589 2.122042-.348692 1.882939-.71731C1.743462-.926526 1.743462-.956413 1.743462-1.135741Z'/>
-<path id='g1-101' d='M1.115816-2.510585C1.175592-3.995019 2.012453-4.244085 2.351183-4.244085C3.377335-4.244085 3.476961-2.899128 3.476961-2.510585H1.115816ZM1.105853-2.30137H3.88543C4.104608-2.30137 4.134496-2.30137 4.134496-2.510585C4.134496-3.496887 3.596513-4.463263 2.351183-4.463263C1.195517-4.463263 .278954-3.437111 .278954-2.191781C.278954-.856787 1.325031 .109589 2.470735 .109589C3.686177 .109589 4.134496-.996264 4.134496-1.185554C4.134496-1.285181 4.054795-1.305106 4.004981-1.305106C3.915318-1.305106 3.895392-1.24533 3.875467-1.165629C3.526775-.139477 2.630137-.139477 2.530511-.139477C2.032379-.139477 1.633873-.438356 1.404732-.806974C1.105853-1.285181 1.105853-1.942715 1.105853-2.30137Z'/>
-<path id='g1-109' d='M1.09589-3.427148V-.757161C1.09589-.308842 .986301-.308842 .318804-.308842V0C.667497-.009963 1.175592-.029888 1.444583-.029888C1.703611-.029888 2.221669-.009963 2.560399 0V-.308842C1.892902-.308842 1.783313-.308842 1.783313-.757161V-2.590286C1.783313-3.626401 2.49066-4.184309 3.128269-4.184309C3.755915-4.184309 3.865504-3.646326 3.865504-3.078456V-.757161C3.865504-.308842 3.755915-.308842 3.088418-.308842V0C3.437111-.009963 3.945205-.029888 4.214197-.029888C4.473225-.029888 4.991283-.009963 5.330012 0V-.308842C4.662516-.308842 4.552927-.308842 4.552927-.757161V-2.590286C4.552927-3.626401 5.260274-4.184309 5.897883-4.184309C6.525529-4.184309 6.635118-3.646326 6.635118-3.078456V-.757161C6.635118-.308842 6.525529-.308842 5.858032-.308842V0C6.206725-.009963 6.714819-.029888 6.983811-.029888C7.242839-.029888 7.760897-.009963 8.099626 0V-.308842C7.581569-.308842 7.332503-.308842 7.32254-.607721V-2.510585C7.32254-3.367372 7.32254-3.676214 7.013699-4.034869C6.874222-4.204234 6.545455-4.403487 5.967621-4.403487C5.13076-4.403487 4.692403-3.805729 4.523039-3.427148C4.383562-4.293898 3.646326-4.403487 3.198007-4.403487C2.470735-4.403487 2.002491-3.975093 1.723537-3.35741V-4.403487L.318804-4.293898V-3.985056C1.016189-3.985056 1.09589-3.915318 1.09589-3.427148Z'/>
-<path id='g1-112' d='M1.713574-3.745953V-4.403487L.278954-4.293898V-3.985056C.986301-3.985056 1.05604-3.92528 1.05604-3.486924V1.175592C1.05604 1.62391 .946451 1.62391 .278954 1.62391V1.932752C.617684 1.92279 1.135741 1.902864 1.39477 1.902864C1.663761 1.902864 2.171856 1.92279 2.520548 1.932752V1.62391C1.853051 1.62391 1.743462 1.62391 1.743462 1.175592V-.498132V-.587796C1.793275-.428394 2.211706 .109589 2.968867 .109589C4.154421 .109589 5.190535-.86675 5.190535-2.15193C5.190535-3.417186 4.224159-4.403487 3.108344-4.403487C2.331258-4.403487 1.912827-3.965131 1.713574-3.745953ZM1.743462-1.135741V-3.35741C2.032379-3.865504 2.520548-4.154421 3.028643-4.154421C3.755915-4.154421 4.363636-3.277709 4.363636-2.15193C4.363636-.946451 3.666252-.109589 2.929016-.109589C2.530511-.109589 2.15193-.308842 1.882939-.71731C1.743462-.926526 1.743462-.936488 1.743462-1.135741Z'/>
-<path id='g1-117' d='M3.895392-.787049V.109589L5.330012 0V-.308842C4.632628-.308842 4.552927-.37858 4.552927-.86675V-4.403487L3.088418-4.293898V-3.985056C3.785803-3.985056 3.865504-3.915318 3.865504-3.427148V-1.653798C3.865504-.787049 3.387298-.109589 2.660025-.109589C1.823163-.109589 1.783313-.577833 1.783313-1.09589V-4.403487L.318804-4.293898V-3.985056C1.09589-3.985056 1.09589-3.955168 1.09589-3.068493V-1.574097C1.09589-.797011 1.09589 .109589 2.610212 .109589C3.16812 .109589 3.606476-.169365 3.895392-.787049Z'/>
-</defs>
-<g id='page1'>
-<path d='M-67.207-34.304706H145.3907' stroke='#000' fill='none' stroke-width='.79701'/>
-<path d='M-67.207-22.968706H145.3907' stroke='#000' fill='none' stroke-width='.79701' stroke-miterlimit='10'/>
-<path d='M-67.207-34.304706V-22.968706' stroke='#000' fill='none' stroke-width='.79701' stroke-miterlimit='10'/>
-<path d='M-45.6641-28.636706C-45.6641-32.707006-48.9648-36.007806-53.0352-36.007806C-57.1055-36.007806-60.4062-32.707006-60.4062-28.636706S-57.1055-21.265606-53.0352-21.265606C-48.9648-21.265606-45.6641-24.566406-45.6641-28.636706Z' fill='#b9b9b9'/>
-<path d='M-45.6641-28.636706C-45.6641-32.707006-48.9648-36.007806-53.0352-36.007806C-57.1055-36.007806-60.4062-32.707006-60.4062-28.636706S-57.1055-21.265606-53.0352-21.265606C-48.9648-21.265606-45.6641-24.566406-45.6641-28.636706Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-57.2891-22.968706V-.289062' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-48.7852-22.968706V-.289062' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-55.0195-20.132806V-8.273436' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-55.019531-4.51172C-54.90625-4.97657-54.269531-7.00391-53.57422-8.273441H-56.46484C-55.769531-7.00391-55.132812-4.97657-55.019531-4.51172Z'/>
-<path d='M-55.019531-4.51172C-54.90625-4.97657-54.269531-7.00391-53.57422-8.273441H-56.46484C-55.769531-7.00391-55.132812-4.97657-55.019531-4.51172Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-51.0508-20.132806V-8.273436' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-51.05076-4.51172C-50.937478-4.97657-50.30076-7.00391-49.60545-8.273441H-52.49607C-51.80076-7.00391-51.164041-4.97657-51.05076-4.51172Z'/>
-<path d='M-51.05076-4.51172C-50.937478-4.97657-50.30076-7.00391-49.60545-8.273441H-52.49607C-51.80076-7.00391-51.164041-4.97657-51.05076-4.51172Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-65.793 19.550794V-.289062H-37.4453V19.550794Z' stroke='#000' fill='none' stroke-width='.79701' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 16.688 12.356906)'>
-<use x='-81.382271' y='-.290506' xlink:href='#g1-80'/>
-<use x='-74.602124' y='-.290506' xlink:href='#g1-117'/>
-<use x='-69.067307' y='-.290506' xlink:href='#g1-109'/>
-<use x='-60.765081' y='-.290506' xlink:href='#g1-112'/>
-</g>
-<g transform='matrix(1 0 0 1 110.8216 -10.714094)'>
-<use x='-81.382271' y='-.290506' xlink:href='#g1-84'/>
-<use x='-75.017241' y='-.290506' xlink:href='#g1-117'/>
-<use x='-69.482424' y='-.290506' xlink:href='#g1-98'/>
-<use x='-63.670858' y='-.290506' xlink:href='#g1-101'/>
-</g>
-<path d='M-39.9492-54.148406H140.8087' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-43.71092-54.148484C-43.24607-54.035202-41.21873-53.398484-39.949198-52.70317V-55.5938C-41.21873-54.90239-43.24607-54.261765-43.71092-54.148484Z'/>
-<path d='M-43.71092-54.148484C-43.24607-54.035202-41.21873-53.398484-39.949198-52.70317V-55.5938C-41.21873-54.90239-43.24607-54.261765-43.71092-54.148484Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M144.56999-54.148484C144.10905-54.261765 142.0778-54.90239 140.808268-55.5938V-52.70317C142.0778-53.398484 144.10905-54.035202 144.56999-54.148484Z'/>
-<path d='M144.56999-54.148484C144.10905-54.261765 142.0778-54.90239 140.808268-55.5938V-52.70317C142.0778-53.398484 144.10905-54.035202 144.56999-54.148484Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 128.8111 -57.486194)'>
-<use x='-81.382271' y='-.290506' xlink:href='#g0-108'/>
-</g>
-<path d='M-44.5312-34.304706V-54.148406' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10' stroke-dasharray='2.98883 2.98883'/>
-</g>
-</svg>
-</figure>
-
-
+![[_attachments/200EstonianProblems-1/200EstonianProblems-1_p7_f2.png]]
 *Vacuum cannon diagram with pump*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]], [[Fluid Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Ball (object)|Ball]], [[Membrane (object)|Membrane]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Ball (object)|Ball]], [[Membrane (object)|Membrane]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1dLddqRMa-IlT8QIdk0C3W43I1JlkqAB9/view)
 **Risposta:** **√(5000π) ≈ 125 m/s** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
@@ -364,74 +317,20 @@ Pictured below is a so-called vacuum cannon. To load it, a ball meant for ammuni
 Nella foto qui sotto c'è un cosiddetto cannone a vuoto. Per caricarla, una palla destinata alle munizioni viene messa nella parte sinistra del cannone a vuoto. Successivamente, entrambe le estremità del tubo sono coperte da una membrana a prova d'aria facilmente rotta, ad esempio una pellicola, e poi l'aria viene pompata fuori dal tubo. Il cannone a vuoto è pronto per il fuoco. Per il fuoco, la membrana sinistra viene intenzionalmente rotta. Di conseguenza, la palla inizia a caricare verso l'estremità destra del tubo. Se il tubo è abbastanza lungo la palla rompe la membrana alla fine destra e viene sparata fuori dal tubo. Diciamo che il diametro della palla è uguale al diametro interno del tubo $d = 4.0$ cm, la massa della palla è $m = 24$ g e prima del tiro la palla è posizionata a una distanza $l = 150$ cm dalla fine destra del tubo. Qual è la velocità della palla prima di rompere la membrana a destra? La pressione dell'aria è $P_0 = 100$ kPa. Non considerare il frattamento.
 
 <!--fig:start-->
-
-
-<figure class="tikz-fig">
-<!-- This file was generated by dvisvgm 3.2.2 -->
-<svg version='1.1' xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='213.39471pt' height='84.640071pt' viewBox='-67.605505 -64.690772 213.39471 84.640071'>
-<defs>
-<path id='g0-108' d='M2.570361-6.804483C2.570361-6.814446 2.570361-6.914072 2.440847-6.914072C2.211706-6.914072 1.484433-6.834371 1.225405-6.814446C1.145704-6.804483 1.036115-6.794521 1.036115-6.60523C1.036115-6.495641 1.135741-6.495641 1.285181-6.495641C1.763387-6.495641 1.77335-6.405978 1.77335-6.326276L1.743462-6.127024L.488169-1.145704C.458281-1.036115 .438356-.966376 .438356-.806974C.438356-.239103 .876712 .109589 1.344956 .109589C1.673724 .109589 1.92279-.089664 2.092154-.448319C2.271482-.826899 2.391034-1.404732 2.391034-1.424658C2.391034-1.524284 2.30137-1.524284 2.271482-1.524284C2.171856-1.524284 2.161893-1.484433 2.132005-1.344956C1.96264-.697385 1.77335-.109589 1.374844-.109589C1.075965-.109589 1.075965-.428394 1.075965-.56787C1.075965-.806974 1.085928-.856787 1.135741-1.046077L2.570361-6.804483Z'/>
-<path id='g1-80' d='M2.261519-3.148194H3.945205C5.140722-3.148194 6.216687-3.955168 6.216687-4.951432C6.216687-5.927771 5.230386-6.804483 3.865504-6.804483H.348692V-6.495641H.587796C1.354919-6.495641 1.374844-6.386052 1.374844-6.027397V-.777086C1.374844-.418431 1.354919-.308842 .587796-.308842H.348692V0C.697385-.029888 1.43462-.029888 1.8132-.029888S2.938979-.029888 3.287671 0V-.308842H3.048568C2.281445-.308842 2.261519-.418431 2.261519-.777086V-3.148194ZM2.231631-3.407223V-6.097136C2.231631-6.425903 2.251557-6.495641 2.719801-6.495641H3.606476C5.190535-6.495641 5.190535-5.439601 5.190535-4.951432C5.190535-4.483188 5.190535-3.407223 3.606476-3.407223H2.231631Z'/>
-<path id='g1-84' d='M6.635118-6.744707H.547945L.358655-4.503113H.607721C.747198-6.107098 .896638-6.435866 2.400996-6.435866C2.580324-6.435866 2.839352-6.435866 2.938979-6.41594C3.148194-6.37609 3.148194-6.266501 3.148194-6.03736V-.787049C3.148194-.448319 3.148194-.308842 2.102117-.308842H1.703611V0C2.11208-.029888 3.128269-.029888 3.58655-.029888S5.070984-.029888 5.479452 0V-.308842H5.080946C4.034869-.308842 4.034869-.448319 4.034869-.787049V-6.03736C4.034869-6.236613 4.034869-6.37609 4.214197-6.41594C4.323786-6.435866 4.592777-6.435866 4.782067-6.435866C6.286426-6.435866 6.435866-6.107098 6.575342-4.503113H6.824408L6.635118-6.744707Z'/>
-<path id='g1-98' d='M1.713574-3.755915V-6.914072L.278954-6.804483V-6.495641C.976339-6.495641 1.05604-6.425903 1.05604-5.937733V0H1.305106C1.315068-.009963 1.39477-.14944 1.663761-.617684C1.8132-.388543 2.231631 .109589 2.968867 .109589C4.154421 .109589 5.190535-.86675 5.190535-2.15193C5.190535-3.417186 4.214197-4.403487 3.078456-4.403487C2.30137-4.403487 1.872976-3.935243 1.713574-3.755915ZM1.743462-1.135741V-3.188045C1.743462-3.377335 1.743462-3.387298 1.853051-3.5467C2.241594-4.104608 2.789539-4.184309 3.028643-4.184309C3.476961-4.184309 3.835616-3.92528 4.07472-3.5467C4.333748-3.138232 4.363636-2.570361 4.363636-2.161893C4.363636-1.793275 4.343711-1.195517 4.054795-.747198C3.845579-.438356 3.466999-.109589 2.929016-.109589C2.480697-.109589 2.122042-.348692 1.882939-.71731C1.743462-.926526 1.743462-.956413 1.743462-1.135741Z'/>
-<path id='g1-101' d='M1.115816-2.510585C1.175592-3.995019 2.012453-4.244085 2.351183-4.244085C3.377335-4.244085 3.476961-2.899128 3.476961-2.510585H1.115816ZM1.105853-2.30137H3.88543C4.104608-2.30137 4.134496-2.30137 4.134496-2.510585C4.134496-3.496887 3.596513-4.463263 2.351183-4.463263C1.195517-4.463263 .278954-3.437111 .278954-2.191781C.278954-.856787 1.325031 .109589 2.470735 .109589C3.686177 .109589 4.134496-.996264 4.134496-1.185554C4.134496-1.285181 4.054795-1.305106 4.004981-1.305106C3.915318-1.305106 3.895392-1.24533 3.875467-1.165629C3.526775-.139477 2.630137-.139477 2.530511-.139477C2.032379-.139477 1.633873-.438356 1.404732-.806974C1.105853-1.285181 1.105853-1.942715 1.105853-2.30137Z'/>
-<path id='g1-109' d='M1.09589-3.427148V-.757161C1.09589-.308842 .986301-.308842 .318804-.308842V0C.667497-.009963 1.175592-.029888 1.444583-.029888C1.703611-.029888 2.221669-.009963 2.560399 0V-.308842C1.892902-.308842 1.783313-.308842 1.783313-.757161V-2.590286C1.783313-3.626401 2.49066-4.184309 3.128269-4.184309C3.755915-4.184309 3.865504-3.646326 3.865504-3.078456V-.757161C3.865504-.308842 3.755915-.308842 3.088418-.308842V0C3.437111-.009963 3.945205-.029888 4.214197-.029888C4.473225-.029888 4.991283-.009963 5.330012 0V-.308842C4.662516-.308842 4.552927-.308842 4.552927-.757161V-2.590286C4.552927-3.626401 5.260274-4.184309 5.897883-4.184309C6.525529-4.184309 6.635118-3.646326 6.635118-3.078456V-.757161C6.635118-.308842 6.525529-.308842 5.858032-.308842V0C6.206725-.009963 6.714819-.029888 6.983811-.029888C7.242839-.029888 7.760897-.009963 8.099626 0V-.308842C7.581569-.308842 7.332503-.308842 7.32254-.607721V-2.510585C7.32254-3.367372 7.32254-3.676214 7.013699-4.034869C6.874222-4.204234 6.545455-4.403487 5.967621-4.403487C5.13076-4.403487 4.692403-3.805729 4.523039-3.427148C4.383562-4.293898 3.646326-4.403487 3.198007-4.403487C2.470735-4.403487 2.002491-3.975093 1.723537-3.35741V-4.403487L.318804-4.293898V-3.985056C1.016189-3.985056 1.09589-3.915318 1.09589-3.427148Z'/>
-<path id='g1-112' d='M1.713574-3.745953V-4.403487L.278954-4.293898V-3.985056C.986301-3.985056 1.05604-3.92528 1.05604-3.486924V1.175592C1.05604 1.62391 .946451 1.62391 .278954 1.62391V1.932752C.617684 1.92279 1.135741 1.902864 1.39477 1.902864C1.663761 1.902864 2.171856 1.92279 2.520548 1.932752V1.62391C1.853051 1.62391 1.743462 1.62391 1.743462 1.175592V-.498132V-.587796C1.793275-.428394 2.211706 .109589 2.968867 .109589C4.154421 .109589 5.190535-.86675 5.190535-2.15193C5.190535-3.417186 4.224159-4.403487 3.108344-4.403487C2.331258-4.403487 1.912827-3.965131 1.713574-3.745953ZM1.743462-1.135741V-3.35741C2.032379-3.865504 2.520548-4.154421 3.028643-4.154421C3.755915-4.154421 4.363636-3.277709 4.363636-2.15193C4.363636-.946451 3.666252-.109589 2.929016-.109589C2.530511-.109589 2.15193-.308842 1.882939-.71731C1.743462-.926526 1.743462-.936488 1.743462-1.135741Z'/>
-<path id='g1-117' d='M3.895392-.787049V.109589L5.330012 0V-.308842C4.632628-.308842 4.552927-.37858 4.552927-.86675V-4.403487L3.088418-4.293898V-3.985056C3.785803-3.985056 3.865504-3.915318 3.865504-3.427148V-1.653798C3.865504-.787049 3.387298-.109589 2.660025-.109589C1.823163-.109589 1.783313-.577833 1.783313-1.09589V-4.403487L.318804-4.293898V-3.985056C1.09589-3.985056 1.09589-3.955168 1.09589-3.068493V-1.574097C1.09589-.797011 1.09589 .109589 2.610212 .109589C3.16812 .109589 3.606476-.169365 3.895392-.787049Z'/>
-</defs>
-<g id='page1'>
-<path d='M-67.207-34.304706H145.3907' stroke='#000' fill='none' stroke-width='.79701'/>
-<path d='M-67.207-22.968706H145.3907' stroke='#000' fill='none' stroke-width='.79701' stroke-miterlimit='10'/>
-<path d='M-67.207-34.304706V-22.968706' stroke='#000' fill='none' stroke-width='.79701' stroke-miterlimit='10'/>
-<path d='M-45.6641-28.636706C-45.6641-32.707006-48.9648-36.007806-53.0352-36.007806C-57.1055-36.007806-60.4062-32.707006-60.4062-28.636706S-57.1055-21.265606-53.0352-21.265606C-48.9648-21.265606-45.6641-24.566406-45.6641-28.636706Z' fill='#b9b9b9'/>
-<path d='M-45.6641-28.636706C-45.6641-32.707006-48.9648-36.007806-53.0352-36.007806C-57.1055-36.007806-60.4062-32.707006-60.4062-28.636706S-57.1055-21.265606-53.0352-21.265606C-48.9648-21.265606-45.6641-24.566406-45.6641-28.636706Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-57.2891-22.968706V-.289062' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-48.7852-22.968706V-.289062' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-55.0195-20.132806V-8.273436' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-55.019531-4.51172C-54.90625-4.97657-54.269531-7.00391-53.57422-8.273441H-56.46484C-55.769531-7.00391-55.132812-4.97657-55.019531-4.51172Z'/>
-<path d='M-55.019531-4.51172C-54.90625-4.97657-54.269531-7.00391-53.57422-8.273441H-56.46484C-55.769531-7.00391-55.132812-4.97657-55.019531-4.51172Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-51.0508-20.132806V-8.273436' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-51.05076-4.51172C-50.937478-4.97657-50.30076-7.00391-49.60545-8.273441H-52.49607C-51.80076-7.00391-51.164041-4.97657-51.05076-4.51172Z'/>
-<path d='M-51.05076-4.51172C-50.937478-4.97657-50.30076-7.00391-49.60545-8.273441H-52.49607C-51.80076-7.00391-51.164041-4.97657-51.05076-4.51172Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-65.793 19.550794V-.289062H-37.4453V19.550794Z' stroke='#000' fill='none' stroke-width='.79701' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 16.688 12.356906)'>
-<use x='-81.382271' y='-.290506' xlink:href='#g1-80'/>
-<use x='-74.602124' y='-.290506' xlink:href='#g1-117'/>
-<use x='-69.067307' y='-.290506' xlink:href='#g1-109'/>
-<use x='-60.765081' y='-.290506' xlink:href='#g1-112'/>
-</g>
-<g transform='matrix(1 0 0 1 110.8216 -10.714094)'>
-<use x='-81.382271' y='-.290506' xlink:href='#g1-84'/>
-<use x='-75.017241' y='-.290506' xlink:href='#g1-117'/>
-<use x='-69.482424' y='-.290506' xlink:href='#g1-98'/>
-<use x='-63.670858' y='-.290506' xlink:href='#g1-101'/>
-</g>
-<path d='M-39.9492-54.148406H140.8087' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-43.71092-54.148484C-43.24607-54.035202-41.21873-53.398484-39.949198-52.70317V-55.5938C-41.21873-54.90239-43.24607-54.261765-43.71092-54.148484Z'/>
-<path d='M-43.71092-54.148484C-43.24607-54.035202-41.21873-53.398484-39.949198-52.70317V-55.5938C-41.21873-54.90239-43.24607-54.261765-43.71092-54.148484Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M144.56999-54.148484C144.10905-54.261765 142.0778-54.90239 140.808268-55.5938V-52.70317C142.0778-53.398484 144.10905-54.035202 144.56999-54.148484Z'/>
-<path d='M144.56999-54.148484C144.10905-54.261765 142.0778-54.90239 140.808268-55.5938V-52.70317C142.0778-53.398484 144.10905-54.035202 144.56999-54.148484Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 128.8111 -57.486194)'>
-<use x='-81.382271' y='-.290506' xlink:href='#g0-108'/>
-</g>
-<path d='M-44.5312-34.304706V-54.148406' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10' stroke-dasharray='2.98883 2.98883'/>
-</g>
-</svg>
-</figure>
-
-
+![[_attachments/200EstonianProblems-1/200EstonianProblems-1_p7_f2.png]]
 *Diagramma di cannone a vuoto con pompa*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]], [[Fluid Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Ball (object)|Ball]], [[Membrane (object)|Membrane]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Ball (object)|Ball]], [[Membrane (object)|Membrane]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1dLddqRMa-IlT8QIdk0C3W43I1JlkqAB9/view)
+**Risposta:** **√(5000π) ≈ 125 m/s** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 10" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/ball,object/inclined-plane,object/projectile"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 10" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/ball,object/inclined-plane,object/projectile,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -472,7 +371,7 @@ Una palla di gomma viene sparata da un cannone da giocattoli in modo che la pall
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 11" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/rope-string"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 11" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/rope-string,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -485,7 +384,7 @@ Eero and Oleg compete in a tug of war so that during the whole competition the r
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1dLddqRMa-IlT8QIdk0C3W43I1JlkqAB9/view)
 
 
@@ -498,12 +397,12 @@ Eero e Oleg si competono in un tirocinio di guerra in modo che durante tutta la 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1dLddqRMa-IlT8QIdk0C3W43I1JlkqAB9/view)
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 12" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/inclined-plane"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 12" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/inclined-plane,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -544,7 +443,7 @@ Juss trovò una collina per Fastelavn (una tradizione di carnevale e festa nell'
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 13" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/rope-string,object/spring"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 13" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/rope-string,object/spring,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -557,7 +456,7 @@ An alpinist with a mass of $m = 75$ kg is fastened to an elastic rope with a len
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Hooke's Law (metodo)|Hooke's Law]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Spring (object)|Spring]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1dLddqRMa-IlT8QIdk0C3W43I1JlkqAB9/view)
 **Risposta:** **(14375/8)g ≈ 1,8·10⁴ N/m** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
@@ -571,12 +470,13 @@ Un alpinista di massa $m = 75$ kg è fissato a una corda elastica di $L = 6$ m d
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Hooke's Law (metodo)|Hooke's Law]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Spring (object)|Spring]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1dLddqRMa-IlT8QIdk0C3W43I1JlkqAB9/view)
+**Risposta:** **(14375/8)g ≈ 1,8·10⁴ N/m** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 14" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 14" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,topic/newtonian-mechanics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -605,10 +505,11 @@ Juku con una massa $m = 60$ kg e suo padre Juhan con una massa $M = 90$ kg decis
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1dLddqRMa-IlT8QIdk0C3W43I1JlkqAB9/view)
+**Risposta:** **11√70 s** · *risposta dedotta, non ufficiale*
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 15" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/inclined-plane"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 15" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/inclined-plane,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -639,7 +540,7 @@ Juku vuole attraversare un fiume ricoperto di ghiaccio su una slitta. Si parte d
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 16" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/inclined-plane"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 16" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/inclined-plane,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -668,10 +569,11 @@ Una macchina guida su una strada, il cambiamento di altezza della strada per lun
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1dLddqRMa-IlT8QIdk0C3W43I1JlkqAB9/view)
+**Risposta:** **14 m/s** · *risposta dedotta, non ufficiale*
 
 
 
-<span class="atom-split" id="q17" data-atom="q17" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 17" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/projectile,object/planet"></span>
+<span class="atom-split" id="q17" data-atom="q17" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 17" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/projectile,object/planet,topic/newtonian-mechanics,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -700,10 +602,11 @@ Juku calcolatore durante una lezione di scuola che l'altezza massima di una pall
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Projectile (object)|Projectile]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1dLddqRMa-IlT8QIdk0C3W43I1JlkqAB9/view)
+**Risposta:** **1280/3 km** · *risposta dedotta, non ufficiale*
 
 
 
-<span class="atom-split" id="q18" data-atom="q18" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 18" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/pendulum"></span>
+<span class="atom-split" id="q18" data-atom="q18" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 18" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/pendulum,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -732,10 +635,11 @@ Un pendolo fatto di una corda e di un peso si oscilla in modo tale che, nella po
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1dLddqRMa-IlT8QIdk0C3W43I1JlkqAB9/view)
+**Risposta:** **4** · *risposta dedotta, non ufficiale*
 
 
 
-<span class="atom-split" id="q19" data-atom="q19" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 19" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/wheel,object/gear"></span>
+<span class="atom-split" id="q19" data-atom="q19" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 19" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/wheel,object/gear,topic/newtonian-mechanics,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -768,10 +672,11 @@ Qual è l'angolo massimo di inclinazione $\alpha$ di una montagna in modo da pot
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Wheel (object)|Wheel]], [[Gear (object)|Gear]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1dLddqRMa-IlT8QIdk0C3W43I1JlkqAB9/view)
+**Risposta:** **arcsin(2mr₁r₃/(π(m+M)r₂r₄))** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale; il risultato finale ufficiale stampa 2πmr₁r₃/((M+m)r₂r₄), in contrasto con la sua stessa equazione: refuso*
 
 
 
-<span class="atom-split" id="q20" data-atom="q20" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 20" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/tank-container"></span>
+<span class="atom-split" id="q20" data-atom="q20" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 20" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/tank-container,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -786,7 +691,7 @@ There is a liquid in a truck's crate of height $H$, the liquid's surface height 
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1dLddqRMa-IlT8QIdk0C3W43I1JlkqAB9/view)
 
 
@@ -801,12 +706,12 @@ Nota: il camion accelera uniformemente, grazie al quale il liquido non si sta sp
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1dLddqRMa-IlT8QIdk0C3W43I1JlkqAB9/view)
 
 
 
-<span class="atom-split" id="q21" data-atom="q21" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 21" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/cart"></span>
+<span class="atom-split" id="q21" data-atom="q21" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 21" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/cart,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -847,7 +752,7 @@ La pista di una macchina da gioco è mostrata nella figura. L'auto parte da una 
 
 
 
-<span class="atom-split" id="q22" data-atom="q22" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 22" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/pipe-tube"></span>
+<span class="atom-split" id="q22" data-atom="q22" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 22" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/pipe-tube,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -865,7 +770,7 @@ In the figure below there is a photo of a water spurt flowing out of a horizonta
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1dLddqRMa-IlT8QIdk0C3W43I1JlkqAB9/view)
 
 
@@ -883,12 +788,12 @@ Nella figura seguente è riportata una foto di un pulsante d'acqua che scorre da
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1dLddqRMa-IlT8QIdk0C3W43I1JlkqAB9/view)
 
 
 
-<span class="atom-split" id="q23" data-atom="q23" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 23" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/projectile"></span>
+<span class="atom-split" id="q23" data-atom="q23" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 23" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/projectile,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -917,10 +822,11 @@ In un campo di tiro interno un bersaglio viene colpito con un fucile, la velocit
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1dLddqRMa-IlT8QIdk0C3W43I1JlkqAB9/view)
+**Risposta:** **8,6 cm** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 
 
-<span class="atom-split" id="q24" data-atom="q24" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 24" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/cylinder"></span>
+<span class="atom-split" id="q24" data-atom="q24" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 24" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/cylinder,topic/newtonian-mechanics,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -961,7 +867,7 @@ Un cilindro di massa $m$ e di raggio $R$ si scivola su un piano con velocità $v
 
 
 
-<span class="atom-split" id="q25" data-atom="q25" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 25" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica"></span>
+<span class="atom-split" id="q25" data-atom="q25" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 25" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,topic/newtonian-mechanics,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -990,10 +896,11 @@ Un camion guida a velocità uniforme su una rotonda di raggio $R$. Trova la velo
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1dLddqRMa-IlT8QIdk0C3W43I1JlkqAB9/view)
+**Risposta:** **sqrt(g*R*l/(2*h))** · *risposta dedotta, non ufficiale*
 
 
 
-<span class="atom-split" id="q26" data-atom="q26" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 26" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/photon,object/atom"></span>
+<span class="atom-split" id="q26" data-atom="q26" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 26" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/photon,object/atom,topic/modern-quantum-physics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1022,10 +929,11 @@ La molecola di cloro, che si muove a velocità $v = 600$ m/s, assorbe un fotone 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Photon (object)|Photon]], [[Atom (object)|Atom]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1dLddqRMa-IlT8QIdk0C3W43I1JlkqAB9/view)
+**Risposta:** **4,0·10⁻¹⁹ J (2,5 eV)** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 
 
-<span class="atom-split" id="q27" data-atom="q27" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 27" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/lever,object/block"></span>
+<span class="atom-split" id="q27" data-atom="q27" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 27" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/lever,object/block,topic/rotational-dynamics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1056,7 +964,7 @@ In una estremità dello swing, a una lunghezza $l_1$ dall'asse di rotazione dell
 
 
 
-<span class="atom-split" id="q28" data-atom="q28" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 28" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/atom,object/electron"></span>
+<span class="atom-split" id="q28" data-atom="q28" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 28" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/atom,object/electron,topic/modern-quantum-physics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1085,10 +993,11 @@ Qual è la più piccola energia cinetica $K_0$ di un protone libero in grado di 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Atom (object)|Atom]], [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1dLddqRMa-IlT8QIdk0C3W43I1JlkqAB9/view)
+**Risposta:** **6,25 keV** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 
 
-<span class="atom-split" id="q29" data-atom="q29" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 29" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/pipe-tube"></span>
+<span class="atom-split" id="q29" data-atom="q29" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 29" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/pipe-tube,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1106,7 +1015,7 @@ A water pipe with a length $L$ is fixed to a wall so that it can freely rotate o
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1dLddqRMa-IlT8QIdk0C3W43I1JlkqAB9/view)
 
 
@@ -1124,12 +1033,12 @@ Un tubo d'acqua di lunghezza $L$ è fissato a una parete in modo che possa girar
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1dLddqRMa-IlT8QIdk0C3W43I1JlkqAB9/view)
 
 
 
-<span class="atom-split" id="q30" data-atom="q30" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 30" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/rod,object/ball"></span>
+<span class="atom-split" id="q30" data-atom="q30" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 30" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/rod,object/ball,topic/rotational-dynamics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1158,10 +1067,11 @@ Una barra di riposo iniziale di massa $M$ e lunghezza $L$ è appesa al soffitto 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rod (object)|Rod]], [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1dLddqRMa-IlT8QIdk0C3W43I1JlkqAB9/view)
+**Risposta:** **L√(M/(3 m_1))** · *risposta dedotta, non ufficiale*
 
 
 
-<span class="atom-split" id="q31" data-atom="q31" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 31" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica"></span>
+<span class="atom-split" id="q31" data-atom="q31" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 31" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1196,7 +1106,7 @@ Un ciclista di massa $m = 100$ kg si sposta senza pedalare su una collina con un
 
 
 
-<span class="atom-split" id="q32" data-atom="q32" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 32" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/spring,object/ball"></span>
+<span class="atom-split" id="q32" data-atom="q32" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 32" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/spring,object/ball,topic/oscillations-e-waves,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1218,17 +1128,18 @@ Small balls are fixed to both ends of a spring, the first ball's mass is $M$ and
 
 **P32 Due palle e una molla**
 
-Due piccole sfere sono fissate alle due estremità di una molla; la massa della prima sfera è $M$ e la massa dell'altra è sconosciuta. L'intero sistema viene fatto ruotare in modo che la distanza della massa sconosciuta dal centro di rotazione sia uguale alla lunghezza iniziale della molla. Qual è il periodo di tale rotazione se la rigidità della molla è $k$? La massa della molla è trascurabile rispetto alle masse delle sfere.
+Le piccole palle sono fissate alle entrambe estremità di una molla, la massa della prima palla è $M$ e la massa dell'altra è sconosciuta. L'intero sistema è fatto per ruotare in modo che la distanza della massa sconosciuta dal centro di rotazione sia uguale alla lunghezza iniziale della molla. Qual è il periodo di tale rotazione se la rigidità della molla è $k$? La massa della molla è trascurabile rispetto alle masse delle sfere.
 
 **Topic:** [[Oscillations & Waves]], [[Rotational Dynamics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Hooke's Law (metodo)|Hooke's Law]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Spring (object)|Spring]], [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1dLddqRMa-IlT8QIdk0C3W43I1JlkqAB9/view)
+**Risposta:** **2π√(M/k)** · *risposta dedotta, non ufficiale*
 
 
 
-<span class="atom-split" id="q33" data-atom="q33" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 33" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica"></span>
+<span class="atom-split" id="q33" data-atom="q33" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 33" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,topic/newtonian-mechanics,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1259,7 +1170,7 @@ Un treno passeggeri si sposta sulla sezione circolare di una ferrovia mentre ral
 
 
 
-<span class="atom-split" id="q34" data-atom="q34" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 34" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/pendulum,object/rope-string,object/rod"></span>
+<span class="atom-split" id="q34" data-atom="q34" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 34" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/pendulum,object/rope-string,object/rod,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1277,7 +1188,7 @@ A thread of length $l$ is fixed to a point $O$ and a small ball is hanging at th
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Pendulum (object)|Pendulum]], [[Rope/String (object)|Rope/String]], [[Rod (object)|Rod]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Rope-String (object)|Rope/String]], [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1dLddqRMa-IlT8QIdk0C3W43I1JlkqAB9/view)
 
 
@@ -1295,12 +1206,12 @@ Un filo di lunghezza $l$ è fissato a un punto $O$ e un piccolo pallone è appes
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Pendulum (object)|Pendulum]], [[Rope/String (object)|Rope/String]], [[Rod (object)|Rod]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Rope-String (object)|Rope/String]], [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1dLddqRMa-IlT8QIdk0C3W43I1JlkqAB9/view)
 
 
 
-<span class="atom-split" id="q35" data-atom="q35" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 35" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/ball"></span>
+<span class="atom-split" id="q35" data-atom="q35" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 35" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/ball,topic/newtonian-mechanics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1341,7 +1252,7 @@ Si taglia da una piastrella un pezzo semicilindrico di raggio $R$. La piastrella
 
 
 
-<span class="atom-split" id="q36" data-atom="q36" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 36" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/ball"></span>
+<span class="atom-split" id="q36" data-atom="q36" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 36" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/ball,topic/newtonian-mechanics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1372,7 +1283,7 @@ Un corpo di massa $M$ cade liberamente con un'accelerazione $g$. Cercando di cam
 
 
 
-<span class="atom-split" id="q37" data-atom="q37" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 37" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/projectile"></span>
+<span class="atom-split" id="q37" data-atom="q37" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 37" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/projectile,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1393,11 +1304,17 @@ Robin Hood is in an archery competition where he has to hit a target at a distan
 
 **P37 Robin Hood**
 
-Robin Hood si trova in una gara di tiro con l'arco, dove deve colpire un bersaglio distante $L = 200$ m. A quale angolo $\alpha$ rispetto alla direzione orizzontale deve sparare Robin con il suo arco per colpire esattamente al centro del bersaglio? Mentre tende l'arco, il lavoro svolto da Robin è di $A = 500$ J e il rendimento dell'arco è pari a $\eta = 0.17$. La massa della freccia è di $m = 54$ g e viene sparata $h = 70$ cm più in alto rispetto al centro del bersaglio. Non considerare la resistenza dell'aria. L'accelerazione di gravità è di $g = 9.8$ m/s².
+Robin Hood partecipa a una gara di tiro con l'arco in cui deve colpire un bersaglio posto a una distanza di $L = 200$ m. Con quale angolo $\alpha$ rispetto alla direzione orizzontale deve tirare con l'arco Robin per colpire esattamente il centro del bersaglio? Mentre tende l'arco, il lavoro compiuto da Robin è $A = 500$ J e il coefficiente di efficienza dell'arco è $\eta = 0.17$. La massa della freccia è $m = 54$ g e la freccia viene scoccata $h = 70$ cm più in alto rispetto al centro del bersaglio. Non si tenga conto della resistenza dell'aria. L'accelerazione di gravità è $g = 9.8$ m/s².
+
+**Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Projectile (object)|Projectile]]
+**Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1dLddqRMa-IlT8QIdk0C3W43I1JlkqAB9/view)
 
 
 
-<span class="atom-split" id="q38" data-atom="q38" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 38" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/wheel"></span>
+<span class="atom-split" id="q38" data-atom="q38" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 38" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/wheel,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1426,10 +1343,11 @@ Trova la massima accelerazione di un'auto a trazione anteriore. La massa della v
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Wheel (object)|Wheel]]
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1dLddqRMa-IlT8QIdk0C3W43I1JlkqAB9/view)
+**Risposta:** **μ s g/(b+μ h)** · *risposta dedotta, non ufficiale*
 
 
 
-<span class="atom-split" id="q39" data-atom="q39" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 39" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/rod"></span>
+<span class="atom-split" id="q39" data-atom="q39" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 39" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/rod,topic/rotational-dynamics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1460,7 +1378,7 @@ Una lunga canna che si trova in un piano orizzontale viene spinta da un'estremit
 
 
 
-<span class="atom-split" id="q40" data-atom="q40" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 40" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/sphere,object/rope-string"></span>
+<span class="atom-split" id="q40" data-atom="q40" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 40" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/sphere,object/rope-string,topic/rigid-body-statics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1473,7 +1391,7 @@ Juku has an iron ball ($\varrho_{Fe} = 7.9$ g/cm³) of radius $r = 10$ cm and ma
 **Topic:** [[Rigid Body Statics]], [[Newtonian Mechanics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Symmetry Argument (metodo)|Symmetry Argument]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Sphere (object)|Sphere]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Sphere (object)|Sphere]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1dLddqRMa-IlT8QIdk0C3W43I1JlkqAB9/view)
 
 
@@ -1486,12 +1404,12 @@ Il Juku ha una sfera di ferro ($\varrho_{Fe} = 7.9$ g/cm3) di raggio $r = 10$ cm
 **Topic:** [[Rigid Body Statics]], [[Newtonian Mechanics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Symmetry Argument (metodo)|Symmetry Argument]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Sphere (object)|Sphere]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Sphere (object)|Sphere]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1dLddqRMa-IlT8QIdk0C3W43I1JlkqAB9/view)
 
 
 
-<span class="atom-split" id="q41" data-atom="q41" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 41" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/projectile,object/ball"></span>
+<span class="atom-split" id="q41" data-atom="q41" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 41" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/projectile,object/ball,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1522,7 +1440,7 @@ Due calciatori hanno provato una mossa truccata, dove due palle si schierano in 
 
 
 
-<span class="atom-split" id="q42" data-atom="q42" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 42" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica"></span>
+<span class="atom-split" id="q42" data-atom="q42" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 42" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,topic/rigid-body-statics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1563,7 +1481,7 @@ Diamo un'occhiata a una chiave che può essere regolata. Quanto grande deve esse
 
 
 
-<span class="atom-split" id="q43" data-atom="q43" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 43" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/pulley,object/block,object/rope-string"></span>
+<span class="atom-split" id="q43" data-atom="q43" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 43" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/pulley,object/block,object/rope-string,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1581,7 +1499,7 @@ In the figure there is depicted a system that consists of two blocks and three w
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pulley (object)|Pulley]], [[Block (object)|Block]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pulley (object)|Pulley]], [[Block (object)|Block]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1dLddqRMa-IlT8QIdk0C3W43I1JlkqAB9/view)
 
 
@@ -1599,12 +1517,12 @@ Nella figura è raffigurato un sistema composto da due blocchi e tre pesi di mas
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pulley (object)|Pulley]], [[Block (object)|Block]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pulley (object)|Pulley]], [[Block (object)|Block]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1dLddqRMa-IlT8QIdk0C3W43I1JlkqAB9/view)
 
 
 
-<span class="atom-split" id="q44" data-atom="q44" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 44" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/wheel"></span>
+<span class="atom-split" id="q44" data-atom="q44" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 44" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/wheel,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1639,7 +1557,7 @@ Il piano orizzontale inizia a muoversi avanti e indietro con una alta frequenza.
 
 
 
-<span class="atom-split" id="q45" data-atom="q45" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 45" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/ball"></span>
+<span class="atom-split" id="q45" data-atom="q45" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 45" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/ball,topic/newtonian-mechanics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1680,7 +1598,7 @@ Una palla di argilla di massa di 10 g è caduta verticalmente su un terreno lisc
 
 
 
-<span class="atom-split" id="q46" data-atom="q46" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 46" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/cylinder"></span>
+<span class="atom-split" id="q46" data-atom="q46" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 46" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/cylinder,topic/newtonian-mechanics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1711,7 +1629,7 @@ Studiamo un modello di orologio di sabbia. Il cerchio di sabbia è costituito da
 
 
 
-<span class="atom-split" id="q47" data-atom="q47" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 47" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/cylinder,object/tank-container"></span>
+<span class="atom-split" id="q47" data-atom="q47" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 47" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/cylinder,object/tank-container,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1729,7 +1647,7 @@ A cylindrical vessel of inside radius $R = 30$ mm is filled with water. Another 
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Cylinder (object)|Cylinder]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.16](https://drive.google.com/file/d/1dLddqRMa-IlT8QIdk0C3W43I1JlkqAB9/view)
 
 
@@ -1747,12 +1665,12 @@ Un recipiente cilindrico di raggio interno $R = 30$ mm è riempito di acqua. Un 
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Cylinder (object)|Cylinder]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.16](https://drive.google.com/file/d/1dLddqRMa-IlT8QIdk0C3W43I1JlkqAB9/view)
 
 
 
-<span class="atom-split" id="q48" data-atom="q48" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 48" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/spring,object/block"></span>
+<span class="atom-split" id="q48" data-atom="q48" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 48" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/spring,object/block,topic/oscillations-e-waves,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1777,11 +1695,11 @@ b) The box was dropped from a height $h \approx h_m$ found in the section a). Fo
 
 **P48 Molla**
 
-In una scatola c'è un peso fissato a una molla. Sia la scatola sia il peso hanno massa $m$. La massa della molla è trascurabilmente piccola e la sua rigidità è $k$. La scatola viene lasciata cadere liberamente da un'altezza $h$, in modo che durante la caduta il peso si trovi in uno stato di equilibrio. Colpendo una superficie morbida, la scatola rimane ferma per un istante. La scatola è abbastanza alta perché il peso non urti contro di essa. Per nessun istante la molla è completamente compressa.
+In una scatola c'è un peso fissato a una molla. Sia la scatola che il peso hanno una massa $m$. La massa della molla è insignificante e la sua rigidità è $k$. La scatola viene abbassata liberamente da un'altezza $h$ in modo che durante la caduta il peso sia in stato di equilibrio. Collidendo con una superficie morbida, la scatola rimane ferma per un momento. La scatola è abbastanza alta per non colpirsi con il peso. Per nessun istante la molla è completamente compressa.
 
 a) Qual è la più piccola altezza di caduta $h_m$ per il salto di nuovo della scatola?
 
-b) La scatola è stata lasciata cadere da un'altezza $h \approx h_m$ indicata nella sezione a). Per quanto tempo $t$ la scatola resterà a terra prima di iniziare a sollevarsi?
+b) La scatola è stata scartata da un'altezza $h \approx h_m$ riportata nella sezione a). For what time $t$ will the box be on the ground before starting to rise up?
 
 **Topic:** [[Oscillations & Waves]], [[Conservation of Energy]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Hooke's Law (metodo)|Hooke's Law]]
@@ -1791,7 +1709,7 @@ b) La scatola è stata lasciata cadere da un'altezza $h \approx h_m$ indicata ne
 
 
 
-<span class="atom-split" id="q49" data-atom="q49" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 49" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/rod"></span>
+<span class="atom-split" id="q49" data-atom="q49" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 49" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/rod,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1832,7 +1750,7 @@ Nella figura riportata è rappresentata una costruzione a biscotti, costituita d
 
 
 
-<span class="atom-split" id="q50" data-atom="q50" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 50" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/battery"></span>
+<span class="atom-split" id="q50" data-atom="q50" data-title="Estonia 2018 · 200 problemi · 2012–2018 — Quesito 50" data-tags="kg/prova,paese/Estonia,comp/Estonia,cluster/Meccanica,object/battery,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 

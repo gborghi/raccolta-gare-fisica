@@ -69,6 +69,7 @@ Qual è l'accelerazione istantanea all'istante $t = 8\ \mathrm{s}$?
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** [[Cart (object)|Cart]]
 **Fonte:** [Testo (PDF) — p.3](https://www.hkage.edu.hk/uploads/file/202406/0d378d8942cd228a797d0166e3eb7323.pdf#page=3) · [Soluzione ufficiale (PDF) — p.3](https://www.hkage.edu.hk/uploads/file/202406/43a77e7da677557759e6198eff454c75.pdf#page=3)
+![[HKPhO_2024_Q01_sol1.png]]
 
 
 
@@ -128,6 +129,7 @@ Qual è lo spostamento dell'automobilina rispetto al punto di partenza all'istan
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** [[Cart (object)|Cart]]
 **Fonte:** [Testo (PDF) — p.3](https://www.hkage.edu.hk/uploads/file/202406/0d378d8942cd228a797d0166e3eb7323.pdf#page=3) · [Soluzione ufficiale (PDF) — p.3](https://www.hkage.edu.hk/uploads/file/202406/43a77e7da677557759e6198eff454c75.pdf#page=3)
+![[HKPhO_2024_Q02_sol1.png]]
 
 
 
@@ -172,6 +174,8 @@ Un cannone spara proiettili sempre con la stessa velocità ma con angolo variabi
 - **D.** $2L$
 - **E.** $\dfrac{2}{\sqrt3}\,L$
 
+![[HKPhO_2024_Q03_sol2.png]]
+
 **Risposta:** **E**
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -181,6 +185,7 @@ Un cannone spara proiettili sempre con la stessa velocità ma con angolo variabi
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.3](https://www.hkage.edu.hk/uploads/file/202406/0d378d8942cd228a797d0166e3eb7323.pdf#page=3) · [Soluzione ufficiale (PDF) — p.3](https://www.hkage.edu.hk/uploads/file/202406/43a77e7da677557759e6198eff454c75.pdf#page=3)
+![[HKPhO_2024_Q03_sol1.png]]
 
 
 
@@ -232,6 +237,7 @@ Una stanza circolare di diametro $8.0\ \mathrm{m}$ ruota in un piano orizzontale
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://www.hkage.edu.hk/uploads/file/202406/0d378d8942cd228a797d0166e3eb7323.pdf#page=3) · [Soluzione ufficiale (PDF) — p.4](https://www.hkage.edu.hk/uploads/file/202406/43a77e7da677557759e6198eff454c75.pdf#page=4)
+![[HKPhO_2024_Q04_sol1.png]]
 
 
 
@@ -295,6 +301,7 @@ Quale dei seguenti grafici velocità–tempo è compatibile con il grafico accel
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://www.hkage.edu.hk/uploads/file/202406/0d378d8942cd228a797d0166e3eb7323.pdf#page=4) · [Soluzione ufficiale (PDF) — p.5](https://www.hkage.edu.hk/uploads/file/202406/43a77e7da677557759e6198eff454c75.pdf#page=5)
+![[HKPhO_2024_Q05_sol1.png]]
 
 
 
@@ -358,6 +365,7 @@ Qual è la massa del blocco?
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://www.hkage.edu.hk/uploads/file/202406/0d378d8942cd228a797d0166e3eb7323.pdf#page=4) · [Soluzione ufficiale (PDF) — p.6](https://www.hkage.edu.hk/uploads/file/202406/43a77e7da677557759e6198eff454c75.pdf#page=6)
+![[HKPhO_2024_Q06_sol1.png]]
 
 
 
@@ -421,6 +429,7 @@ Qual è il coefficiente di attrito tra il blocco e la superficie?
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://www.hkage.edu.hk/uploads/file/202406/0d378d8942cd228a797d0166e3eb7323.pdf#page=4) · [Soluzione ufficiale (PDF) — p.6](https://www.hkage.edu.hk/uploads/file/202406/43a77e7da677557759e6198eff454c75.pdf#page=6)
+![[HKPhO_2024_Q07_sol1.png]]
 
 
 
@@ -495,6 +504,8 @@ Per spiegare questo trucco, quali dei seguenti elementi di fisica sono necessari
 - **D.** I e IV
 - **E.** solo III
 
+![[HKPhO_2024_Q08_sol2.png]]
+
 **Risposta:** **B**
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -504,6 +515,7 @@ Per spiegare questo trucco, quali dei seguenti elementi di fisica sono necessari
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.5](https://www.hkage.edu.hk/uploads/file/202406/0d378d8942cd228a797d0166e3eb7323.pdf#page=5) · [Soluzione ufficiale (PDF) — p.6](https://www.hkage.edu.hk/uploads/file/202406/43a77e7da677557759e6198eff454c75.pdf#page=6)
+![[HKPhO_2024_Q08_sol1.png]]
 
 
 
@@ -548,6 +560,8 @@ Una barca naviga verso valle (nel verso della corrente) lungo un fiume partendo 
 - **D.** $-1\ \mathrm{m/s}$
 - **E.** $0\ \mathrm{m/s}$
 
+![[HKPhO_2024_Q09_sol2.png]]
+
 **Risposta:** **E**
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -557,6 +571,7 @@ Una barca naviga verso valle (nel verso della corrente) lungo un fiume partendo 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://www.hkage.edu.hk/uploads/file/202406/0d378d8942cd228a797d0166e3eb7323.pdf#page=5) · [Soluzione ufficiale (PDF) — p.7](https://www.hkage.edu.hk/uploads/file/202406/43a77e7da677557759e6198eff454c75.pdf#page=7)
+![[HKPhO_2024_Q09_sol1.png]]
 
 
 
@@ -624,6 +639,7 @@ Stima l'ordine di grandezza della massa della stella al centro del sistema, supp
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.6](https://www.hkage.edu.hk/uploads/file/202406/0d378d8942cd228a797d0166e3eb7323.pdf#page=6) · [Soluzione ufficiale (PDF) — p.8](https://www.hkage.edu.hk/uploads/file/202406/43a77e7da677557759e6198eff454c75.pdf#page=8)
+![[HKPhO_2024_Q10_sol1.png]]
 
 
 
@@ -691,6 +707,7 @@ Quali incognite della tabella si possono determinare dai dati disponibili?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.6](https://www.hkage.edu.hk/uploads/file/202406/0d378d8942cd228a797d0166e3eb7323.pdf#page=6) · [Soluzione ufficiale (PDF) — p.8](https://www.hkage.edu.hk/uploads/file/202406/43a77e7da677557759e6198eff454c75.pdf#page=8)
+![[HKPhO_2024_Q11_sol1.png]]
 
 
 
@@ -721,7 +738,7 @@ A hollow thin cone with mass $m_0$ is floating stably and vertically on the wate
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.6](https://www.hkage.edu.hk/uploads/file/202406/0d378d8942cd228a797d0166e3eb7323.pdf#page=6) · [Soluzione ufficiale (PDF) — p.9](https://www.hkage.edu.hk/uploads/file/202406/43a77e7da677557759e6198eff454c75.pdf#page=9)
 
 
@@ -744,8 +761,9 @@ Un cono cavo sottile di massa $m_0$ galleggia stabilmente in posizione verticale
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.6](https://www.hkage.edu.hk/uploads/file/202406/0d378d8942cd228a797d0166e3eb7323.pdf#page=6) · [Soluzione ufficiale (PDF) — p.9](https://www.hkage.edu.hk/uploads/file/202406/43a77e7da677557759e6198eff454c75.pdf#page=9)
+![[HKPhO_2024_Q12_sol1.png]]
 
 
 
@@ -797,6 +815,7 @@ Una particella si muove su una superficie bidimensionale sotto l'azione di una f
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://www.hkage.edu.hk/uploads/file/202406/0d378d8942cd228a797d0166e3eb7323.pdf#page=7) · [Soluzione ufficiale (PDF) — p.10](https://www.hkage.edu.hk/uploads/file/202406/43a77e7da677557759e6198eff454c75.pdf#page=10)
+![[HKPhO_2024_Q13_sol1.png]]
 
 
 
@@ -845,6 +864,8 @@ Considera un sistema di tre stelle di uguale massa $m = 1.00\times10^{30}\ \math
 - **D.** $15.9$ giorni
 - **E.** $41.1$ giorni
 
+![[HKPhO_2024_Q14_sol2.png]]
+
 **Risposta:** **A**
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -854,6 +875,7 @@ Considera un sistema di tre stelle di uguale massa $m = 1.00\times10^{30}\ \math
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.7](https://www.hkage.edu.hk/uploads/file/202406/0d378d8942cd228a797d0166e3eb7323.pdf#page=7) · [Soluzione ufficiale (PDF) — p.10](https://www.hkage.edu.hk/uploads/file/202406/43a77e7da677557759e6198eff454c75.pdf#page=10)
+![[HKPhO_2024_Q14_sol1.png]]
 
 
 
@@ -905,6 +927,7 @@ Due particelle puntiformi A e B, ciascuna di massa $m$, si trovano a distanza $d
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://www.hkage.edu.hk/uploads/file/202406/0d378d8942cd228a797d0166e3eb7323.pdf#page=7) · [Soluzione ufficiale (PDF) — p.12](https://www.hkage.edu.hk/uploads/file/202406/43a77e7da677557759e6198eff454c75.pdf#page=12)
+![[HKPhO_2024_Q15_sol1.png]]
 
 
 
@@ -953,6 +976,8 @@ Una pallina comincia a scivolare giù da una scogliera con il bordo arrotondato 
 - **D.** $2.21\ \mathrm{m\,s^{-1}}$
 - **E.** $3.13\ \mathrm{m\,s^{-1}}$
 
+![[HKPhO_2024_Q16_sol2.png]]
+
 **Risposta:** **C**
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -962,6 +987,7 @@ Una pallina comincia a scivolare giù da una scogliera con il bordo arrotondato 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.7](https://www.hkage.edu.hk/uploads/file/202406/0d378d8942cd228a797d0166e3eb7323.pdf#page=7) · [Soluzione ufficiale (PDF) — p.12](https://www.hkage.edu.hk/uploads/file/202406/43a77e7da677557759e6198eff454c75.pdf#page=12)
+![[HKPhO_2024_Q16_sol1.png]]
 
 
 
@@ -1006,6 +1032,8 @@ Sollevi una scatola di $1\ \mathrm{kg}$ lungo una rampa di altezza $1\ \mathrm{m
 - **D.** $10.4\ \mathrm{J}$
 - **E.** $14.0\ \mathrm{J}$
 
+![[HKPhO_2024_Q17_sol2.png]]
+
 **Risposta:** **A**
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -1015,10 +1043,11 @@ Sollevi una scatola di $1\ \mathrm{kg}$ lungo una rampa di altezza $1\ \mathrm{m
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Inclined Plane (object)|Inclined Plane]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.8](https://www.hkage.edu.hk/uploads/file/202406/0d378d8942cd228a797d0166e3eb7323.pdf#page=8) · [Soluzione ufficiale (PDF) — p.13](https://www.hkage.edu.hk/uploads/file/202406/43a77e7da677557759e6198eff454c75.pdf#page=13)
+![[HKPhO_2024_Q17_sol1.png]]
 
 
 
-<span class="atom-split" id="q18" data-atom="q18" data-title="HKPhO 2024 — Problema 18" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,tipo-gara/individuale,livello/nazionale,difficolta/3,multidisciplina/mono,topic/elasticity-and-materials,argomento/meccanica,object/spring"></span>
+<span class="atom-split" id="q18" data-atom="q18" data-title="HKPhO 2024 — Problema 18" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,tipo-gara/individuale,livello/nazionale,difficolta/3,multidisciplina/mono,topic/elasticity-and-materials,argomento/meccanica,object/spring,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1063,6 +1092,8 @@ Sei molle, tutte con la stessa costante elastica $k$, sono montate con 3 piastre
 - **D.** $6k$
 - **E.** Nessuna delle precedenti
 
+![[HKPhO_2024_Q18_sol2.png]]
+
 **Risposta:** **B**
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -1072,10 +1103,11 @@ Sei molle, tutte con la stessa costante elastica $k$, sono montate con 3 piastre
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.8](https://www.hkage.edu.hk/uploads/file/202406/0d378d8942cd228a797d0166e3eb7323.pdf#page=8) · [Soluzione ufficiale (PDF) — p.14](https://www.hkage.edu.hk/uploads/file/202406/43a77e7da677557759e6198eff454c75.pdf#page=14)
+![[HKPhO_2024_Q18_sol1.png]]
 
 
 
-<span class="atom-split" id="q19" data-atom="q19" data-title="HKPhO 2024 — Problema 19" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,tipo-gara/individuale,livello/nazionale,difficolta/2,multidisciplina/mono,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,object/spring"></span>
+<span class="atom-split" id="q19" data-atom="q19" data-title="HKPhO 2024 — Problema 19" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,tipo-gara/individuale,livello/nazionale,difficolta/2,multidisciplina/mono,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,object/spring,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1116,6 +1148,8 @@ Una massa appesa al soffitto tramite una molla compie un moto armonico semplice 
 - **D.** $54.41\ \mathrm{mm\,s^{-1}}$
 - **E.** $62.83\ \mathrm{mm\,s^{-1}}$
 
+![[HKPhO_2024_Q19_sol2.png]]
+
 **Risposta:** **B**
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -1125,6 +1159,7 @@ Una massa appesa al soffitto tramite una molla compie un moto armonico semplice 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.8](https://www.hkage.edu.hk/uploads/file/202406/0d378d8942cd228a797d0166e3eb7323.pdf#page=8) · [Soluzione ufficiale (PDF) — p.15](https://www.hkage.edu.hk/uploads/file/202406/43a77e7da677557759e6198eff454c75.pdf#page=15)
+![[HKPhO_2024_Q19_sol1.png]]
 
 
 
@@ -1173,6 +1208,8 @@ Considera l'urto elastico tra due particelle identiche che si muovono su un pian
 - **D.** $150^\circ$
 - **E.** Non si può determinare univocamente
 
+![[HKPhO_2024_Q20_sol2.png]]
+
 **Risposta:** **B**
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -1182,6 +1219,7 @@ Considera l'urto elastico tra due particelle identiche che si muovono su un pian
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.8](https://www.hkage.edu.hk/uploads/file/202406/0d378d8942cd228a797d0166e3eb7323.pdf#page=8) · [Soluzione ufficiale (PDF) — p.16](https://www.hkage.edu.hk/uploads/file/202406/43a77e7da677557759e6198eff454c75.pdf#page=16)
+![[HKPhO_2024_Q20_sol1.png]]
 
 
 
@@ -1262,6 +1300,8 @@ Vogliamo ora il minimo coefficiente di attrito statico per cui l'asta non scivol
 
 **(h)** [3] Trova il minimo valore di $\mu$ per cui l'asta non scivola durante il moto della pallina.
 
+![[HKPhO_2024_Q21_sol2.png]]
+
 **Risposta:** (a) $g\sin\theta$ (diretta verso il basso lungo l'asta); (b) $u_{\min}=\sqrt{2gL\sin\theta}$; (c) $t=\dfrac{u-\sqrt{u^2-2gL\sin\theta}}{g\sin\theta}$; (d) $mg\cos\theta$; (e) $N_A=mg\cos^2\theta+Mg$; (f) $N_B=\left(\frac M2+\frac{md}{L}\right)g\cot\theta$; (g) $f=\left(\frac M2+\frac{md}{L}-m\sin^2\theta\right)g\cot\theta$; (h) $\mu_{\min}=\dfrac{\left(\frac M2+m\cos^2\theta\right)\cot\theta}{M+m\cos^2\theta}$
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -1271,6 +1311,7 @@ Vogliamo ora il minimo coefficiente di attrito statico per cui l'asta non scivol
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Rod (object)|Rod]], [[Ball (object)|Ball]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.9](https://www.hkage.edu.hk/uploads/file/202406/0d378d8942cd228a797d0166e3eb7323.pdf#page=9) · [Soluzione ufficiale (PDF) — p.18](https://www.hkage.edu.hk/uploads/file/202406/43a77e7da677557759e6198eff454c75.pdf#page=18)
+![[HKPhO_2024_Q21_sol1.png]]
 
 
 
@@ -1347,6 +1388,8 @@ Dati: $m = 1\ \mathrm{kg}$, $M = 3\ \mathrm{kg}$, $R = 0.3\ \mathrm{m}$, $H = 1\
 
 **(d)** [6] Trova la velocità finale (modulo e verso) del carrello molto tempo dopo che la massa è ricaduta.
 
+![[HKPhO_2024_Q22_sol2.png]]
+
 **Risposta:** (a) $V=\dfrac{m}{m+M}\sqrt{2gH}=1{,}107\ \mathrm{m/s}$; (b) $h=\tfrac34H=0{,}75\ \mathrm{m}$; (c) D; (d) $2{,}214\ \mathrm{m/s}$ verso destra
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -1356,6 +1399,7 @@ Dati: $m = 1\ \mathrm{kg}$, $M = 3\ \mathrm{kg}$, $R = 0.3\ \mathrm{m}$, $H = 1\
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cart (object)|Cart]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.10](https://www.hkage.edu.hk/uploads/file/202406/0d378d8942cd228a797d0166e3eb7323.pdf#page=10) · [Soluzione ufficiale (PDF) — p.20](https://www.hkage.edu.hk/uploads/file/202406/43a77e7da677557759e6198eff454c75.pdf#page=20)
+![[HKPhO_2024_Q22_sol1.png]]
 
 
 
@@ -1476,6 +1520,8 @@ Supponi quanto segue: durante un intervallo di tempo $T$ dopo il lancio, la Terr
 
 (ii) [1] Stima l'angolo percorso dalla Terra lungo la sua orbita attorno al Sole nel tempo $T$.
 
+![[HKPhO_2024_Q23_sol2.png]] ![[HKPhO_2024_Q23_sol3.png]]
+
 **Risposta:** (a) $0{,}463\ \mathrm{km/s}$; (b) $v_0=\sqrt{GM_S/r}\approx29{,}7\ \mathrm{km/s}$; (c) $v_1\approx7{,}91\ \mathrm{km/s}$; (d) $v_2=\sqrt2\,v_1\approx11{,}2\ \mathrm{km/s}$; (e) $v_3=\sqrt{v_2^2+2v_0^2}-v_0\approx13{,}8\ \mathrm{km/s}$; (f) (i) $(m+M_E)v_0=mv_P'+M_Ev_E'$; (iii) $v_P''=\sqrt2\,v_0$; (iv) $v_3=\sqrt{v_2^2+(\sqrt2-1)^2v_0^2}\approx16{,}6\ \mathrm{km/s}$; (g) $T\approx10$ h, angolo $\approx0{,}4^\circ$
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -1485,6 +1531,7 @@ Supponi quanto segue: durante un intervallo di tempo $T$ dopo il lancio, la Terr
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Planet (object)|Planet]], [[Satellite (object)|Satellite]]
 **Fonte:** [Testo (PDF) — p.11](https://www.hkage.edu.hk/uploads/file/202406/0d378d8942cd228a797d0166e3eb7323.pdf#page=11) · [Soluzione ufficiale (PDF) — p.23](https://www.hkage.edu.hk/uploads/file/202406/43a77e7da677557759e6198eff454c75.pdf#page=23)
+![[HKPhO_2024_Q23_sol1.png]]
 
 
 

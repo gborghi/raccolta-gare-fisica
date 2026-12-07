@@ -173,151 +173,56 @@ distanza/e misurata
 
 <div class="qlang-split" data-lang="en"></div>
 
-The toy is dropped
+The toy spring
 
-In this test we will use a spring that is capable, among other things, of going down stairs and doing other fun things. We
-però la useremo in $maniera\dots$ più seria!
+In this test, we will use a spring that is capable, among other things, of going down stairs and doing other fun things. However, we will use it in the $maniera\dots$ version, which is more serious!
 
-1) First, note the number of spires that make up the spring. Then fold one of the two spires in the position
-at the end as indicated in the entry moll toy in the list of materials. Fix the ruler, leaving it
-a little, on the floor of the chair above the table, by means of the adhesive tape. Put the spring in the reel
-and leaving only a part of it hanging, not more than two thirds of the spires. The hook goes down and it'll be used to hang
-The sponges are known to spring. Using adhesive tape, hold the paper meter (on the side of the
-The meter, properly weighed with the stoppers to make it a lead, allows the
-The position of the various spires (see Figure 1) shall be detected. To facilitate the reading on the subway, make sure that your
-graduation is in contact with the spring and that it is behind the spring itself relative to your eyes.
+1) First, note the number of coils that make up the spring. Then bend one of the two coils located
+At the end, as indicated under the entry “toy spring” in the materials list. Using adhesive tape, attach the ruler to the surface of the chair placed on top of the table, leaving it protruding slightly. Insert the spring into the ruler, leaving only part of it hanging out—no more than two-thirds of the coils. The hook should face downward and will be used to hang washers of known mass from the spring. Still using adhesive tape, attach the paper ruler (on the zero end) to the ruler; appropriately weighted with paper clips to make it “plumb,” the paper ruler makes it possible to measure the y-positions of the various coils (see Figure 1). To make readings on the paper ruler easier, ensure that its scale is in contact with the spring and that, from your viewpoint, it lies behind the spring itself.
 
-(a) - Experimentally derives the function $\Delta y$ = f (n) where $\Delta y$ is the length taken in the vertical direction by the
-The number of spires is the number of spires underneath (see Figure 1).
-(b) - Determine the mass of the spring with the least possible uncertainty.
+a) - Determine experimentally the function $\Delta y$ = f (n), where $\Delta y$ is the length taken in the vertical direction by the
+A single nth turn with the spring unloaded, and n is the number of underlying turns (see Figure 1).
+b) - Determine the mass of the spring with the smallest possible uncertainty.
 
-2) In this second phase, the spring shall be suspended in an upside down position from the previous one. Let the spire pass
-without hook, the one at the lower end of the spring, around the edge of the glass, to hold it, and
-Use a little tape to fix it better. Then pour the two cross-striped straws into the glass. When the
-The spring oscillates vertically, after some time the spread of disturbances along the spring itself and the
-The winds oscillate in unison. If only longitudinal oscillations occur, their period is called period
-The length of the line is the same as the length of the line. In addition to these oscillations , the spring can also oscillate
-torsional in a horizontal plane. These oscillations are highlighted if you insert some swirls into the canes,
-keeping the straws themselves horizontal, thus increasing the momentum of the glass-straw system,
-which would otherwise be negligible, just as it is negligible if the sponge is placed inside the glass.
-If there were no simultaneous longitudinal oscillations, the torsional oscillations of the system would be
-They would have a period of their own given by the torsional relation = 2
-$\pi$ (I/C) 1⁄2 where I indicates the moment of inertia of the
-The torque ratio of the torque to the rotation angle, if the torque is not
-It's too big. The two modes of oscillation affect each other, but in particular situations, called resonance,
-The energy transfer takes place almost entirely from one to the other; in these cases the two periods coincide.
-with their own, and they are equal in kindness.
+2) In this second phase, the spring will be suspended in a flipped position relative to the previous one. Pass the coil through.
+Without a hook, the one that will be at the lowest end of the spring, around the rim of the small cup, to support it, and use a little adhesive tape to secure it better. Then insert the two straws crosswise into the small cup. When the spring oscillates vertically, after a while the propagation of disturbances along the spring itself ceases, and the coils oscillate in unison. If only longitudinal oscillations occur, their period is called the "natural period" of the longitudinal oscillations. In addition to these oscillations, the spring can also undergo torsional oscillations in a horizontal plane. These oscillations become apparent if you insert some washers into the straws while keeping the straws themselves horizontal: this increases the moment of inertia of the cup-straws system, which would otherwise be negligible—just as it is negligible if the washers are placed inside the cup. If longitudinal oscillations were not also occurring at the same time, the torsional oscillations of the system would have a "natural period" given by the relation Ttorsionali = 2 $\pi$ (I/C) 1⁄2, where I denotes the moment of inertia of the oscillating system and C denotes the ratio of the torsional force moment to the angle of rotation, provided the latter is not too large. The two oscillatory motions influence each other, but in particular situations called resonance, an almost complete transfer of energy occurs from one to the other; in these cases the two "periods"1 coincide with the natural periods and are, to a good approximation, equal to each other;
 
-(a) Let 60 spires of the spring hang, and inject 12 spindles into the reeds, spreading them over the
-The rotor shall be rotated at the same speed as the rotor.
-Observe that the horizontal oscillation motion alternates with the vertical one with a complete exchange of
-energy (resonance situation): when one stops the other has the maximum amplitude, and vice versa. It's important
-The system must always be started from the same initial situation: in particular, the glass must be placed at no more than
-5 or 6 cm from the static equilibrium position, without any torsion of the spring.
-- How much is the period of each of the two oscillating motions?
-- How far from the spring axis did you put the swirls?
-- In this situation, C is determined by the SI unit of measurement.
+a) Let 60 coils of the spring hang loose; insert a total of 12 washers into the straws, distributing them over the
+The straws themselves, as you see fit; then adjust their distance from the axis of rotation until you observe that the horizontal oscillatory motion alternates with the vertical one, with a complete exchange of energy (a resonant situation): when one ceases, the other has its maximum amplitude, and vice versa. It is important to always start the system from the same initial situation: in particular, the small glass should be placed no more than 5 or 6 cm from the static equilibrium position, with no torsion of the spring at all. - What is the natural "period" of each of the two oscillatory motions? - At what distance or distances from the axis of the spring did you place the washers? - In this situation, determine C and express it in SI units.
 
-(b) From the first resonance situation, predict another with only 30 oscillating spires and always 12
-I'm going to have to go. The new C value of the ratio between the two is also required to make the required forecast.
-torsion force moment and angle of rotation: the hypothesis is that C is inversely proportional to the
-number of oscillating spires. In fact, the oscillating part becomes stiffer as its number of oscillators decreases.
-I'm going to breathe.
-- How far from the longitudinal axis of the spring do you expect the swirls to be fixed?
-- Check if the resonance is at the intended distance, otherwise adjust the position of the pendulums until the
-I'm going to get it. What is the value of the period of each of the two oscillating motions?
-- What is the value of the new C obtained from the measurements in SI units? This value and the proportionality hypothesis
-So the inverse with the number of spires are consistent with each other? Give a reasoned answer.
+b) From the first resonance situation, predict another one with only 30 turns in oscillation and still with 12.
+Washers. To make the required prediction, an assumption is also needed regarding the new value C' of the ratio between the torsional force moment and the angle of rotation: the assumption is that C' is inversely proportional to the number of turns that oscillate. In fact, the oscillating part becomes stiffer as its number of turns decreases. - At what distance from the longitudinal axis of the spring do you expect the washers to be placed? - Check whether resonance occurs at the predicted distance; otherwise, adjust the position of the washers until resonance is achieved. What is the natural "period" of each of the two oscillatory motions? - What is the value of the new C' obtained from the measurements, in SI units? Are this value and the assumption of inverse proportionality to the number of turns consistent with each other? Give a reasoned answer.
 
-1 The duration of a complete oscillation is indicated by period, although, as you will see, this is not the case for
-The time period is real, as the width varies markedly during movement. The period is however
-almost constant.
+1 The duration of a complete oscillation is referred to as the "period", although, as you will see, these are not true periodic motions, since the amplitude varies markedly during the motion. The "period", however, is almost constant.
 
-It shall clearly and briefly indicate the procedure followed to respond to the various requests. Then transcribe the
-The summary answers in the RESUNTIVO you will provide with the report. The score that will come
-The number of points shall be limited to 200 points.
+Clearly and briefly indicate the procedure followed to respond to the various requests. Then transcribe the concise answers in the “SUMMARY TABLE” that you will submit together with the report. The score awarded will depend on the correctness, completeness, and clarity of the answers and will be a maximum of 200 points.
 
-Materials and indications:
-•
-Take off the toy. Bend the spire in half at one end, rotating it
-of $90^{\circ}$ around its diameter, until it forms a hook perpendicular to the bed
-of other spirals (v. (see drawing on the side).
-•
-12 shrimp. Their total mass is indicated in grams on the packaging.
-with an uncertainty of $\pm$ 0,1 g. The masses of individual roundworms may differ from each other
-Not more than 0,4%
-•
-A plastic glass with two pairs of holes for inserting the straws
-•
-Cannibals for a drink. Try to put a sponge on each straw and
-Make sure it can run with ease. If the straw is too big,
-You just throw it away and try another one. Use only the rigid piece about 18 cm long, cut off the rest from the beginning of the
-The folding. You'll only need two strawberries, unless you think they're too short. In that case, you can
-The length of the straw increases by inserting one straw into another: squeeze and fold along the longitudinal axis a piece of straw
-The straw is a couple of centimeters long, so you can stick it so thinly into the other straw, until you're blocked.
-•
-Unbleachable marker for the middle and distant points known on the straw, for marking
-If any, reference spires
-•
-a ruler to support the spring
-•
-the right to take measures
-•
-Paper adhesive tape for attaching the seat rack and the glass to the spring
-•
-The time-meter
-•
-1 metre of paper to be fastened to the rack with adhesive tape and left hanging along the spring
-•
-Paper stoppers to be fixed at the bottom of the meter to weigh it and make it lead
-•
-a chair for the spring, to be placed on the bench
-•
-a flat plate to be placed on the floor, in the same place as the spring, to prevent the swirls from rolling away on the floor
-floor, in case of falling spring. Especially in the second phase, make sure the spring is always good.
-leaning on the rear support.
+Materials and instructions: • Toy spring. Fold one of the two ends of the coil in half, rotating it by $90^{\circ}$ around its diameter, until a hook is formed perpendicular to the plane of the other coils (see the drawing alongside). • 12 washers. Their total mass is indicated in grams on the package, with an uncertainty of $\pm$ 0.1 g. The masses of the individual washers may differ from one another by at most 0.4%. • A small plastic cup with two pairs of holes for inserting straws. • Drink straws. Try sliding a washer onto each straw and make sure it can slide along with some ease. If the straw is too thick, discard it and try another. Use only the rigid section about 18 cm long; cut off the rest from the start of the pleating. You will need only two straws unless you think they are too short. In that case, you can increase their length by inserting one straw into another: flatten and bend along the longitudinal axis a small piece of straw a couple of centimeters long so that, once thinned in this way, it can be inserted into the other straw until it is locked in place. • A permanent marker to mark the midpoint and points at known distances on the straws, and possibly to mark some reference coils. • A ruler to support the spring. • A ruler for taking measurements. • Paper adhesive tape to attach the ruler to the chair and to attach the cup to the spring. • A stopwatch. • A paper tape measure to be attached to the ruler with adhesive tape and left hanging down along the spring. • Paper clips to be attached to the end of the tape measure to weight it and make it hang vertically. • A chair to support the spring, to be placed on the bench. • A plate to be placed on the floor directly beneath the hanging spring to prevent the washers from rolling away on the floor if the spring falls. Especially in the second phase, check that the spring is always resting properly on the ruler supporting it.
 
-On the service table:
-•
-Other paper
-•
-Other
-Notwithstanding the provisions of this Article,
-N-third spiral
-Metro of
-paper
-Figure 1
-Other axes
-y
-In the n spiral is
-including the
-Folded by hook
+On the service table: • Graph paper • Scissors n turns nth turn Paper ruler Figure 1 y-axis In the n turns, the one folded into a hook is included.
 
-N.B. This paper must be delivered together with the report
+N.B. This sheet must be submitted together with the report.
 
-Name of the table number
+TABLE NUMBER NAME
 
-SUMMARY TABLE
+Summary Table
 
-Results
-1 a
+Results 1 a
 
 $\Delta y$ = f (n)
 
 1 b
 
-mass of the spring
+spring mass
 
-period of the
-The following conditions shall apply:
+"period" of the longitudinal oscillations
 
-period of the
-The following shall be added:
+"period" of torsional oscillations
 
-distance/measured
+Measured distance(s)
 
 <!--fig:start-->
-**p.2**  Appliance: spring suspended with glass and meter
+**p.2** — Apparatus: suspended spring with small cup and meter
 ![[_attachments/spe07tst/spe07tst_p2_f1.png]]
 <!--fig:end-->
 

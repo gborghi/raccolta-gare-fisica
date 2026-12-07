@@ -10,6 +10,8 @@ pdf: gare di altri paesi/India/biologia/inbo2015-Q.pdf
 cluster: Meccanica
 n_problemi: '1'
 tags:
+  - topic/conservation-of-energy
+  - topic/nuclear-e-particle-physics
   - kg/prova
   - anno/2015
   - paese/India

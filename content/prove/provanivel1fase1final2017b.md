@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Brasile 2017 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Brasile 2017 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,topic/order-of-magnitude-estimation,topic/kinetic-theory"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -71,7 +71,7 @@ a) $1{,}0\times10^{6}$
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Brasile 2017 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Brasile 2017 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,topic/thermodynamics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -101,11 +101,8 @@ e) 2,0
 
 <div class="qlang-split" data-lang="it"></div>
 
-2. Nonostante le questioni ambientali siano fortemente denunciate dai media, l'uomo continua a utilizzare il
-Legno per la produzione di energia. Prendiamo per esempio la piccola panetteria del padre del professor Physicson.
-Se si desidera ottenere un'energia di $8{,}0\times10^{9}$ J per la produzione di pane, sarà necessaria, come minimo, la combustione
-di un volume di legno pari a.............$\text{m}^3$. Il tipo di legno ha una massa specifica pari a $0{,}5\ \text{g/cm}^3$ e il suo
-il calore di combustione è dell'ordine di $1{,}6\times10^{4}$ J/g.
+2. Nonostante le questioni ambientali siano ampiamente denunciate nei media, l'uomo continua a utilizzare la
+Legna per la produzione di energia. Prendiamo ad esempio la piccola panetteria del padre del Professor Physicson. Volendo ottenere un'energia di $8{,}0\times10^{9}$ J per la produzione di pane, sarà necessario bruciare, come minimo, un volume di legna pari a.............$\text{m}^3$. Questo tipo di legna ha una densità pari a $0{,}5\ \text{g/cm}^3$ e il suo calore di combustione è dell'ordine di $1{,}6\times10^{4}$ J/g.
 a) 0,02
 
 b) 0,1
@@ -124,11 +121,8 @@ e) 2,0
 
 <div class="qlang-split" data-lang="en"></div>
 
-2. Despite the heavy media coverage of environmental issues, man continues to use environmental protection to
-wood for energy production. Take Professor Physicson's father's little bakery, for example.
-If $8{,}0\times10^{9}$ J energy is to be obtained for the production of bread, at least burning will be required.
-a volume of wood equal to.............$\text{m}^3$. This wood has a specific mass equal to $0{,}5\ \text{g/cm}^3$ and its
-The combustion heat is of the order of $1{,}6\times10^{4}$ J/g.
+2. Despite environmental issues being strongly denounced in the media, humans continue to use the
+Wood for energy production. Let us take as an example the small bakery belonging to Professor Physicson's father. If one wishes to obtain an energy of $8{,}0\times10^{9}$ J for baking bread, then at least a volume of firewood equal to .............$\text{m}^3$ will need to be burned. This type of firewood has a density of $0{,}5\ \text{g/cm}^3$, and its heat of combustion is on the order of $1{,}6\times10^{4}$ J/g.
 a) 0,02
 
 b) 0,1
@@ -147,7 +141,7 @@ e) 2,0
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Brasile 2017 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Brasile 2017 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -176,9 +170,8 @@ LEIA ATENTAMENTE AS INSTRUÇÕES ABAIXO:
 
 <div class="qlang-split" data-lang="it"></div>
 
-3. La coordinata di un punto materiale che si muove in linea retta verso l'asse x varia con il tempo
-secondo l'espressione $x = 11 + 35t + 41t^2$ (x è espresso in cm e t in secondi). Per questo motivo possiamo
-concludere che la sua velocità dopo 10,0 s è:
+3. La coordinata di un punto materiale che si muove in linea retta nella direzione dell'asse x varia con il tempo.
+Secondo l'espressione $x = 11 + 35t + 41t^2$ (x è espresso in cm e t in secondi). Per questa situazione, possiamo concludere che la sua velocità al termine di 10,0 s è pari a:
 a) 8,55 m/s
 
 b) 85,5 m/s
@@ -188,7 +181,7 @@ c) 4,45 m/s
 d) 44,5 m/s
 
 e) 0,445 m/s
-Leggi attentamente le istruzioni qui sotto:
+LEGGI ATTENTAMENTE LE ISTRUZIONI SOTTO:
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -198,9 +191,8 @@ Leggi attentamente le istruzioni qui sotto:
 
 <div class="qlang-split" data-lang="en"></div>
 
-3. The coordinates of a material point moving in a straight line in the direction of the x-axis vary with time
-according to $x = 11 + 35t + 41t^2$ (x is given in cm and t in seconds). For that situation, we can
-The speed of the vehicle shall be determined by the following formula:
+3. The coordinate of a material point moving in a straight line in the direction of the x-axis varies with time.
+According to the expression $x = 11 + 35t + 41t^2$ (x is given in cm and t in seconds). For this situation, we can conclude that its velocity at the end of 10.0 s is:
 a) 8,55 m/s
 
 b) 85,5 m/s
@@ -210,7 +202,7 @@ c) 4,45 m/s
 d) 44,5 m/s
 
 e) 0,445 m/s
-Please read the instructions below carefully:
+READ THE INSTRUCTIONS BELOW CAREFULLY:
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -253,9 +245,16 @@ vinte questões.
 
 <div class="qlang-split" data-lang="en"></div>
 
-**twenty questions**
+twenty questions
 
-01) This exam is intended exclusively for students in the 8th and 9th years of elementary school. It contains twenty questions.
+01) This test is intended exclusively for students in the 8th and 9th grades of elementary school. It contains
+Twenty questions.
+
+**Topic:** [[Mathematics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** -
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1IZSob_EB3vMIkuhjUeiSuPH_yZhsU9Zk/view)
 
 
 
@@ -456,7 +455,7 @@ At least 90 minutes.
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="Brasile 2017 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/ball,object/rope-string,object/block,object/tank-container"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="Brasile 2017 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/ball,object/rope-string,object/block,object/tank-container,topic/thermodynamics,topic/newtonian-mechanics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -601,51 +600,35 @@ mostrados na figur
 **Topic:** [[Thermodynamics]], [[Newtonian Mechanics]], [[Fluid Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Conservation Laws (metodo)|Conservation Laws]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Ball (object)|Ball]], [[Rope/String (object)|Rope/String]], [[Block (object)|Block]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Ball (object)|Ball]], [[Rope-String (object)|Rope/String]], [[Block (object)|Block]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1IZSob_EB3vMIkuhjUeiSuPH_yZhsU9Zk/view)
 **Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-1. Data: accelerazione della gravità sulla superficie terrestre $10\ \text{m/s}^2$, densità dell'acqua $10^3\ \text{kg/m}^3$; $\pi = 3$;
-La velocità della luce nel vuoto $3\times10^8$ m/s, $\cos 60^\circ = 0{,}5$; $\text{sen}\,60^\circ = 0{,}8$.
-4. No laboratório de química, uma aluna fez uma experiência em que colocava um bloco de gelo ($-5{,}0\ ^\circ\text{C}$)
-dentro un Becker. Poi ha fornito calore al sistema (Becker + ghiaccio), utilizzando la fiamma di un
-bico Bunsen con potenza termico costante. Nel corso dell'esperienza, ha notato che il ghiaccio ha iniziato a
-Funziona. Prendendo il termometro, ha riassunto la temperatura del ghiaccio, osservando che il ghiaccio mentre
-Fusione:
-- **A.** Si riscaldano, ma la temperatura aumenta;
+1. Dadi: accelerazione di gravità sulla superficie terrestre $10\ \text{m/s}^2$, densità dell'acqua $10^3\ \text{kg/m}^3$; $\pi = 3$;
+Velocità della luce nel vuoto $3\times10^8$ m/s, $\cos 60^\circ = 0{,}5$ ; $\text{sen}\,60^\circ = 0{,}8$. 4. Nel laboratorio di chimica, una studentessa ha condotto un esperimento in cui metteva un blocco di ghiaccio ($-5{,}0\ ^\circ\text{C}$) all'interno di un becher. Successivamente ha fornito calore al sistema (becher + ghiaccio), utilizzando la fiamma di un becco Bunsen con potenza termica costante. Nel corso dell'esperimento, ha notato che il ghiaccio ha iniziato a sciogliersi. Prendendo il termometro, ha misurato di nuovo la temperatura del ghiaccio, constatando che il ghiaccio, mentre si scioglie:
+- **A.** Riceve calore, ma la sua temperatura aumenta;
 - **B.** Riceve calore, ma la sua temperatura rimane costante;
 - **C.** Cede calore e la sua temperatura aumenta;
 
-d) si fa calore e la temperatura si riduce;
-e) Cede calore e la temperatura rimane costante.
+d) Cede calore e la sua temperatura diminuisce;
+e) Cede calore e la sua temperatura rimane costante.
 
-5. In un altro esperimento, svolto a livello del mare, il Prof. Physicson ha chiesto a un gruppo di studenti di
-mettono un litro d'acqua in un piccolo contenitore e un litro di acqua in un vassoio grande, entrambi aperti
-come indicato nelle figure seguenti, lasciandoli esposti al sole tra le ore 10 e le ore 14 Alla fine dell'esperimento,
-I partecipanti hanno raccolto l'acqua dai recipienti, misurato i volumi e hanno accuratamente rilevato che:
-I. C'era più acqua nel recipiente più piccolo che nel bacino, perché più grande è l'area di esposizione, più grande sarà la superficie di
-processo di evaporazione;
-II. C'era più acqua nel recipiente più piccolo che nel bacino, perché più grande è l'area di esposizione, minore sarà il livello di
-processo di evaporazione;
-III. C'era più acqua nel recipiente più piccolo, perché più piccola era l'area di esposizione, maggiore sarebbe l'intensità della
-radiare da sole;
-a) I e II sono corretti;
+5. In un altro esperimento, condotto al livello del mare, il Professor Physicson ha chiesto a un gruppo di studenti di
+Si metteva un litro d'acqua in un recipiente piccolo e un altro litro d'acqua in una bacinella grande, entrambi aperti come nelle figure sottostanti, lasciandoli esposti al sole tra le 10 e le 14. Al termine dell'esperimento, gli alunni raccolsero l'acqua dai recipienti, ne misurarono i volumi e constatarono correttamente che: I. Nel recipiente più piccolo c'era più acqua che nella bacinella, poiché maggiore è l'area di esposizione, maggiore sarà il processo di evaporazione; II. Nel recipiente più piccolo c'era più acqua che nella bacinella, poiché maggiore è l'area di esposizione, minore sarà il processo di evaporazione; III. Nel recipiente più piccolo c'era più acqua, poiché minore è l'area di esposizione, maggiore sarà l'intensità della radiazione solare;
+a) I e II sono corrette;
 
-b) II e III sono corretti;
+b) La II e la III sono corrette;
 
-c) I e III sono corretti;
-d) Solo I è corretto;
+c) I e III sono corrette;
+d) Solo I è corretta;
 
-e) Tutti corretti
+e) Tutte corrette
 
-6. Sul banco del laboratorio di fisica, il professor Physicson ha sviluppato con gli studenti un esperimento
-che consisteva nel misurare la posizione e il tempo di un mobile che si muoveva lungo una riga con l'accelerazione
-costante. Quando il cronometro mostrava $t_1 = 7{,}0$ s, il cellulare era in $x_1 = 70{,}0$
-per il momento $t_2 = 9{,}0$ s nella voce $x_2 = 80{,}0$ cm e per il momento $t_3 = 15{,}0$ s nella voce $x_3 = 230{,}0$ cm. Per
-In questa situazione gli studenti hanno concluso che l'intensità dell'accelerazione del mobile vale:
+6. Sul banco del laboratorio di fisica, il professor Physicson ha svolto un esperimento insieme agli studenti.
+Consisteva nel misurare la posizione e il tempo di un corpo in movimento lungo una riga con accelerazione costante. Nel momento in cui il cronometro segnava $t_1 = 7{,}0$ s, il corpo si trovava nella posizione $x_1 = 70{,}0$ cm; nel momento $t_2 = 9{,}0$ s, nella posizione $x_2 = 80{,}0$ cm, e nel momento $t_3 = 15{,}0$ s, nella posizione $x_3 = 230{,}0$ cm. Per questa situazione, gli studenti hanno concluso che l'intensità dell'accelerazione del corpo vale:
 - **A.** $5{,}0\ \text{cm/s}^2$
 - **B.** $2{,}5\ \text{cm/s}^2$
 - **C.** $7{,}5\ \text{cm/s}^2$
@@ -653,128 +636,99 @@ In questa situazione gli studenti hanno concluso che l'intensità dell'acceleraz
 
 e) $8{,}5\ \text{cm/s}^2$
 
-7. In tempi di inverno rigoroso è comune incontrare forti tuoni e fulmini, che terminano
-Per aver spaventato la gente. Il fatto di vedere il fulmine prima di sentire il tuono che produce può
-essere spiegato:
-- **A.** Per la produzione di tuono pochi secondi dopo l'esito del fulmine;
+7. Nei periodi di inverno rigido, è comune imbattersi in forti tuoni e fulmini, che terminano
+per spaventare le persone. Il fatto che vediamo il lampo prima di sentire il tuono da esso prodotto può essere spiegato:
+- **A.** Il tuono si produce alcuni secondi dopo la comparsa del lampo;
 - **B.** Per la diffrazione delle onde sonore nelle nuvole;
 
-(c) per il fenomeno di polarizzazione, che si verifica con le onde sonore;
+c) Per il fenomeno di polarizzazione, che si verifica con le onde sonore;
 d) Per il fenomeno della dispersione della luce.
-e) Per la differenza tra le velocità di diffusione della luce e del suono nell'aria.
+e) Per la differenza tra le velocità di propagazione della luce e del suono nell'aria.
 
-8. Due esperimenti sono stati condotti in classe dal Professor Physicson. Nella prima, ha messo un
-un pezzo di legno in un recipiente trasparente contenente acqua, in posizione verticale, avvisando i propri studenti di
-il livello di acqua contenuta nel recipiente. Prima di svolgere il secondo compito, il Professore chiede
-la classe:
-• Come dovrebbe variare il livello di acqua nel recipiente se si mette lo stesso pezzo di legno in posizione
-- L'orizzontale? Considerare le dimensioni del pezzo di legno inferiori a quelle del recipiente, in quanto se
-può metterlo liberamente in posizione orizzontale o verticale. Inoltre, il livello dell'acqua prima degli esperimenti
-occupi la metà del contenitore. I ragazzi hanno risposto correttamente:
-- **A.** Il livello dell'acqua nel recipiente aumenterà, poiché il peso del pezzo di legno nella nuova posizione dovrebbe aumentare;
+8. Il Professor Physicson ha condotto due esperimenti in aula. Nel primo, ha messo un
+Un pezzo di legno in un recipiente trasparente contenente acqua, in posizione verticale, avverte i suoi studenti riguardo all'equilibrio e, in particolare, al livello dell'acqua nel recipiente. Prima di svolgere il secondo compito, il Professore chiede alla classe: • Come dovrà variare il livello dell'acqua nel recipiente se mettiamo lo stesso pezzo di legno in posizione orizzontale? Si consideri che le dimensioni del pezzo di legno siano inferiori a quelle del recipiente, in modo che si possa collocarlo liberamente in posizione orizzontale o verticale. Inoltre, prima degli esperimenti il livello dell'acqua occupa metà del recipiente. Gli studenti hanno risposto correttamente:
+- **A.** Il livello dell'acqua nel recipiente aumenterà, poiché nella nuova posizione il peso del pezzo di legno dovrà aumentare;
 - **B.** Il livello dell'acqua nel recipiente sarà lo stesso, poiché il peso del pezzo di legno non è cambiato;
-- **C.** Il livello dell'acqua nel recipiente diminuirà, poiché il peso del pezzo di legno nella nuova posizione dovrebbe diminuire;
+- **C.** Il livello dell'acqua nel recipiente diminuirà, poiché nella nuova posizione il peso del pezzo di legno dovrà diminuire;
 - **D.** Il livello dell'acqua nel recipiente aumenterà, poiché in questa nuova posizione la pressione esercitata dal pezzo di legno
-sull'acqua dovrebbe aumentare;
-e) il livello dell'acqua nel recipiente aumenterà, poiché la densità del pezzo di legno, in questa nuova posizione,
-- E' aumentato.
+Sulla superficie dell'acqua dovrà aumentare;
+e) Il livello dell'acqua nel recipiente aumenterà, poiché la densità del pezzo di legno, in questa nuova posizione,
+È aumentato.
 
-9. Nel laboratorio di fisica della scuola c'è un dispositivo legale con cui gli studenti si divertono,
-mentre imparano il momento lineare, le energie e le loro conservazioni. Il dispositivo è costituito da:
-di una massa uguale di 100 g/m2,
-La differenza tra le due dimensioni è molto piccola, come mostrato nella figura.
-Immaginiamo che uno studente allontani la palla (01) e la rilasci. Come si comportano le altre palle dopo il
-- lo shock? Per questo, disprezza ogni scontri e dissipazione di energia.
-- **A.** Le palle (06 e 05) si allontanano mentre le altre si fermano;
-- **B.** Nulla succede, cioè tutte le palle si fermano;
-- **C.** Solo la palla (06) si allontana mentre le altre si fermano;
-- **D.** Tutte le palle si allontanano, solo (01) si ferma;
-- **E.** As bolas (06) e (01) afastam-se.
-10.
-Un punto materiale esegue un movimento circolare uniforme su un dato di riferimento piano. Dal punto di vista
-dal punto di vista di un osservatore che percepe questo movimento, è corretto affermare che:
-- **A.** L'accelerazione vetorale della particella è costante;
-- **B.** L'accelerazione vetorale della particella è zero;
-- **C.** La componente normale dell'accelerazione è zero;
+9. Nel laboratorio di fisica della scuola c'è un bel dispositivo con cui gli studenti di solito si divertono,
+mentre apprendono il momento lineare, le energie e le loro conservazioni. Questo dispositivo è costituito da diverse sfere dello stesso metallo e di volume uguale, sospese una accanto all'altra a fili ideali e di uguale lunghezza, in modo tale che la distanza tra di esse sia molto piccola, come mostrato nella figura. Immaginiamo che uno studente allontani la sfera (01) e la lasci andare. In che modo si comporteranno le altre sfere dopo l'urto? Per questa situazione, trascura tutti gli attriti e le dissipazioni di energia.
+- **A.** Le sfere (06 e 05) si allontanano, mentre le altre restano ferme;
+- **B.** Non succede nulla, vale a dire che tutte le palle restano ferme;
+- **C.** Solo la palla (06) si allontana, mentre le altre restano ferme;
+- **D.** Tutte le palle si allontanano, solo la (01) resta ferma;
+- **E.** Le sfere (06) e (01) si allontanano.
+10. Un punto materiale compie un moto circolare uniforme in un dato sistema di riferimento piano. Dal punto di vista di un osservatore che percepisce questo moto, è corretto affermare che:
+- **A.** L'accelerazione vettoriale della particella ha modulo costante;
+- **B.** L'accelerazione vettoriale della particella è nulla;
+- **C.** La componente normale dell'accelerazione è nulla;
 - **D.** La forza che agisce sulla particella è nulla;
-- **E.** Il modulo di velocità della particella è variabile;
+- **E.** Il modulo della velocità della particella è variabile;
 
-11.
-Spingi con velocità costante un blocco di legno rettangolare su un determinato piano,
-applicando una forza $F_1$. Decidi di girare il blocco in modo tale che ora sia con il viso minore
-superficie (due volte inferiore) sul pavimento. In questa nuova posizione, per mantenere la stessa velocità precedente, devi
-applicare una forza $F_2$ che è approssimativamente:
-a) Quattro volte più grande di $F_1$;
+11. Spingi con velocità costante un blocco rettangolare di legno su un determinato pavimento, applicandogli una forza $F_1$. Decidi di capovolgere il blocco in modo che ora la faccia di area minore (due volte minore) sia a contatto con il pavimento. In questa nuova posizione, per mantenere la stessa velocità precedente, devi applicare una forza $F_2$ che è approssimativamente:
+a) Quattro volte maggiore di $F_1$;
 
-b) Quattro volte meno di $F_1$;
+b) Quattro volte minore di $F_1$;
 
-(c) pari a $F_1$;
-d) metà di $F_1$;
+c) Uguale a $F_1$;
+d) A metà di $F_1$;
 
-e) il doppio di $F_1$.
+e) Il doppio di $F_1$.
 
-12.
-Nel corso degli anni '80 e '90, varie ricerche accademiche ci hanno portato a
-- il fatto che le persone che hanno commesso errori concettuali alternativi o intuitivi in relazione a determinati
-I concetti scientifici. Tra questi, è comune avere idee intuitive o aristoteliche che il movimento è
-Relato agli atti di spinta, sollevamento o tiratura. Quindi possiamo capire che un carro
-tirata da quattro cavalli andrà più veloce di una stessa carrozza tirata da due cavalli.
-Quindi la nostra intuizione ci dice che la forza applicata è una funzione di (do):
-- **A** tempo;
+12. Durante gli anni Ottanta e Novanta, diverse ricerche a livello accademico ci hanno portato a prendere in considerazione gli errori concettuali alternativi o intuitivi che le persone commettevano riguardo a determinati concetti scientifici. Tra questi, è comune avere idee intuitive o aristoteliche secondo cui il moto è legato agli atti di spingere, sollevare o tirare. Di conseguenza, possiamo intendere che un carro trainato da quattro cavalli si muoverà più velocemente dello stesso carro trainato da soli due cavalli. Pertanto, la nostra intuizione ci dice che la forza applicata è funzione della (del):
+- **A.** tempo;
 - **B.** velocità;
 - **C.** accelerazione; d) variazione del tempo;
-- massa **E** massa.
+- **E.** massa.
 
-13.
-Considerate due blocchi di metallo dello stesso volume, il peso di uno è doppio di quello dell'altro,
-scivolando su un tavolo liscio e orizzontale alla stessa velocità. Sfruttando la resistenza dell'aria, dopo
-abbandonare la tavola:
-a) Il blocco più pesante raggiunge il suolo circa a metà della distanza orizzontale che va dalla base della
-il tavolo fino al punto in cui il blocco più leggero ha colpito il suolo;
-b) Il blocco più leggero raggiunge il suolo circa a metà della distanza orizzontale dal fondamento della tavola
+13. Si considerino due blocchi di metallo di uguale volume, in cui il peso di uno è il doppio di quello dell'altro, che scivolano su un tavolo liscio e orizzontale con la stessa velocità. Trascurando la resistenza dell'aria, dopo che hanno lasciato il tavolo:
+a) Il blocco più pesante tocca il suolo all'incirca a metà della distanza orizzontale che va dalla base della
+tavola fino al punto in cui il blocco più leggero ha colpito il suolo;
+b) Il blocco più leggero tocca terra all'incirca a metà della distanza orizzontale che va dalla base del tavolo
 fino al punto in cui il blocco più pesante ha colpito il suolo;
-c) il blocco più pesante raggiunge il suolo molto più vicino alla base del tavolo che il blocco più leggero, ma non
+c) Il blocco più pesante tocca terra molto più vicino alla base del tavolo rispetto al blocco più leggero, ma non
 necessariamente a metà della distanza orizzontale;
-d) i blocchi raggiungono il suolo a circa la stessa distanza orizzontale dalla base del tavolo;
-e) il blocco più leggero raggiunge il suolo molto più vicino alla base del tavolo rispetto al blocco più pesante, ma non
+d) I blocchi toccano il suolo a una distanza orizzontale approssimativamente uguale dalla base del tavolo;
+e) Il blocco più leggero tocca il suolo molto più vicino alla base del tavolo rispetto al blocco più pesante, ma non
 necessariamente a metà della distanza orizzontale.
 
-14.
-Nel laboratorio di fisica, il professor Physicson propose un esperimento che consisteva nel lanciare con una
-la stessa velocità e contemporaneamente due sfere di metallo con la stessa massa e i medesimi volumi, sulle ferrovie
-mostrati in figura
+14. Nel laboratorio di fisica, il Professor Physicson propose un esperimento consistente nel lanciare, con la stessa velocità e simultaneamente, due sfere metalliche aventi la stessa massa e lo stesso volume, sui binari mostrati nella figura.
 
 **Topic:** [[Thermodynamics]], [[Newtonian Mechanics]], [[Fluid Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Conservation Laws (metodo)|Conservation Laws]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Ball (object)|Ball]], [[Rope/String (object)|Rope/String]], [[Block (object)|Block]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Ball (object)|Ball]], [[Rope-String (object)|Rope/String]], [[Block (object)|Block]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1IZSob_EB3vMIkuhjUeiSuPH_yZhsU9Zk/view)
+**Risposta:** **A**
 
 <div class="qlang-split" data-lang="en"></div>
 
-1. Given: acceleration due to gravity at Earth's surface $10\ \text{m/s}^2$, density of water $10^3\ \text{kg/m}^3$; $\pi = 3$;
-speed of light in vacuum $3\times10^8$ m/s, $\cos 60^\circ = 0{,}5$; $\text{sen}\,60^\circ = 0{,}8$.
+1. Data: acceleration due to gravity at the Earth's surface $10\ \text{m/s}^2$, density of water $10^3\ \text{kg/m}^3$; $\pi = 3$;
+Speed of light in a vacuum $3\times10^8$ m/s, $\cos 60^\circ = 0{,}5$ ; $\text{sen}\,60^\circ = 0{,}8$. 4. In the chemistry laboratory, a female student carried out an experiment in which she placed a block of ice ($-5{,}0\ ^\circ\text{C}$) inside a beaker. She then supplied heat to the system (beaker + ice) using the flame of a Bunsen burner with constant thermal power. Throughout the experiment, she noticed that the ice began to melt. Taking the thermometer, she measured the temperature of the ice again and found that, while the ice is melting:
+- **A.** Receives heat, but its temperature rises;
+- **B.** It receives heat, but its temperature remains constant;
+- **C.** Yields heat and its temperature rises;
 
-4. In the chemistry laboratory, a student performed an experiment in which she placed an ice block ($-5{,}0\ ^\circ\text{C}$)
-into a beaker. Subsequently, she supplied heat to the system (beaker + ice), using the flame of a Bunsen burner with constant thermal power. Throughout the experiment, she observed that the ice began to melt. Using a thermometer, she measured the temperature of the ice again, noting that while melting:
-- **A.** Receives heat, but its temperature increases;
-- **B.** Receives heat, but its temperature remains constant;
-- **C.** Releases heat and its temperature increases;
+d) It gives off heat and its temperature decreases;
+e) It gives off heat and its temperature remains constant.
 
-d) Releases heat and its temperature decreases;
-e) Releases heat and its temperature remains constant.
-
-5. In another experiment conducted at sea level, Professor Physicson asked a group of students to place one liter of water in a small container and another liter of water in a large basin, both open as shown in the figures below, leaving them exposed to sunlight between 10 a.m. and 2 p.m. At the end of the experiment, the students collected the water from both containers, measured their volumes, and correctly observed that:
-I. There was more water in the smaller container than in the basin, because the larger the surface area exposed, the greater the evaporation process;
-II. There was more water in the smaller container than in the basin, because the larger the surface area exposed, the lower the evaporation process;
-III. There was more water in the smaller container, because the smaller the surface area exposed, the greater the intensity of solar radiation;
+5. In another experiment, conducted at sea level, Professor Physicson asked a group of students to
+They placed one liter of water in a small container and another liter of water in a large basin, with both open as shown in the figures below, and left them exposed to the sun between 10 a.m. and 2 p.m. At the end of the experiment, the students collected the water from the containers, measured its volumes, and correctly concluded that: I. There was more water in the smaller container than in the basin, since the larger the exposure area, the greater the evaporation process; II. There was more water in the smaller container than in the basin, since the larger the exposure area, the smaller the evaporation process; III. There was more water in the smaller container, since the smaller the exposure area, the greater the intensity of solar radiation;
 a) I and II are correct;
+
 b) II and III are correct;
+
 c) I and III are correct;
 d) Only I is correct;
-e) All are correct
 
-6. On the laboratory bench, Professor Physicson carried out with the students an experiment consisting of measuring the position and time of a moving object traveling along a ruler with constant acceleration. At the moment when the stopwatch showed $t_1 = 7{,}0$ s, the object was at position $x_1 = 70{,}0$ cm; at time $t_2 = 9{,}0$ s, it was at position $x_2 = 80{,}0$ cm; and at time $t_3 = 15{,}0$ s, it was at position $x_3 = 230{,}0$ cm. For this situation, the students concluded that the magnitude of the object's acceleration is:
+e) All correct
+
+6. On the bench in the Physics laboratory, Professor Physicson carried out an experiment together with the students.
+which consisted of measuring the position and time of a moving body that moved along a ruler with constant acceleration. At the moment when the stopwatch showed $t_1 = 7{,}0$ s, the moving body was at position $x_1 = 70{,}0$ cm; at the moment $t_2 = 9{,}0$ s, it was at position $x_2 = 80{,}0$ cm, and at the moment $t_3 = 15{,}0$ s, it was at position $x_3 = 230{,}0$ cm. For this situation, the students concluded that the magnitude of the acceleration of the moving body is:
 - **A.** $5{,}0\ \text{cm/s}^2$
 - **B.** $2{,}5\ \text{cm/s}^2$
 - **C.** $7{,}5\ \text{cm/s}^2$
@@ -782,63 +736,71 @@ e) All are correct
 
 e) $8{,}5\ \text{cm/s}^2$
 
-7. In periods of severe winter, it is common to experience strong thunderstorms and lightning, which often frighten people. The fact that we see the lightning before hearing the thunder it produces can be explained by:
-- **A.** The thunder being generated a few seconds after the lightning occurs;
-- **B.** The diffraction of sound waves in clouds;
-- **C.** The polarization phenomenon, which occurs with sound waves;
-- **D.** The dispersion of light;
-- **E.** The difference between the propagation speeds of light and sound in air.
+7. During periods of severe winter weather, it is common to encounter loud thunder and lightning, which end
+to scare people. The fact that we see the lightning before we hear the thunder it produces can be explained:
+- **A.** Due to the production of thunder a few seconds after the lightning strike occurs;
+- **B.** By the diffraction of sound waves in clouds;
 
-8. Two experiments were carried out in class by Professor Physicson. In the first, he placed a piece of wood vertically into a transparent container filled with water, warning his students about equilibrium and, in particular, the water level in the container. Before performing the second task, the Professor asks the class:
-• How will the water level in the container change if we place the same piece of wood horizontally? Assume the dimensions of the wooden piece are smaller than those of the container, so it can be freely placed either horizontally or vertically. Also, initially, the water level occupies half of the container. Correctly, the students answered:
-- **A.** The water level in the container will rise because, in the new position, the weight of the wooden piece must increase;
-- **B.** The water level in the container will remain unchanged, since the weight of the wooden piece has not changed;
-- **C.** The water level in the container will decrease because, in the new position, the weight of the wooden piece must decrease;
-- **D.** The water level in the container will rise because, in this new position, the pressure exerted by the wooden piece on the water must increase;
-e) The water level in the container will rise because, in this new position, the density of the wooden piece has increased.
+c) By the phenomenon of polarization, which occurs with sound waves;
+d) Due to the phenomenon of light dispersion.
+e) Due to the difference between the speeds of propagation of light and sound in air.
 
-9. In the school's physics laboratory, there is a fun device that students often use to learn about linear momentum, energy, and their conservation. This device consists of several balls made of the same metal and equal volumes, hanging side by side from ideal strings of identical length, arranged so that the distance between them is very small, as shown in the figure.
+8. Two experiments were conducted in the classroom by Professor Physicson. In the first one, he placed a
+A piece of wood in a transparent container filled with water, positioned vertically, alerting their students to equilibrium and, in particular, to the water level in the container. Before carrying out the second task, the Teacher asks the class: • How should the water level in the container change if we place the same piece of wood in a horizontal position? Consider the dimensions of the piece of wood to be smaller than those of the container, in such a way that it can be placed freely in a horizontal or vertical position. Furthermore, before the experiments, the water level occupies half of the container. Correctly, the students answered:
+- **A.** The water level in the container will rise, since in the new position the weight of the piece of wood must increase;
+- **B.** The water level in the container will be the same, since the weight of the piece of wood has not changed;
+- **C.** The water level in the container will decrease, since in the new position the weight of the piece of wood must decrease;
+- **D.** The water level in the container will rise, since in this new position the pressure exerted by the piece of wood
+On the water, it shall increase;
+e) The water level in the container will rise, since the density of the piece of wood, in this new position,
+It increased.
 
-Imagine a student pulls aside ball (01) and releases it. How will the other balls behave after the collision? For this situation, neglect all friction and energy dissipation.
-
-- **A.** Balls (06 and 05) move away, while the others remain at rest;
-- **B.** Nothing happens; that is, all balls remain at rest;
-- **C.** Only ball (06) moves away, while the others remain at rest;
-- **D.** All balls move away except ball (01), which remains at rest;
-- **E.** Balls (06) and (01) move away.
-
-10. A point mass performs uniform circular motion in a given planar reference frame. From the perspective of an observer who sees this motion, it is correct to state that:
-
-- **A.** The vector acceleration of the particle has constant magnitude;
+9. In the school's physics lab, there is a cool device that the students often have fun with,
+while they are learning about linear momentum, energies, and their conservation. This device consists of several balls made of the same metal and having equal volumes, hung next to one another on ideal strings of equal length, in such a way that the distance between them is very small, as shown in the figure. Let us imagine that a student moves ball (01) away and then releases it. How will the other balls behave after the collision? For this situation, neglect all friction and energy dissipation.
+- **A.** The balls (06 and 05) move away, while the others remain stationary;
+- **B.** Nothing happens—that is, all the balls remain at rest;
+- **C.** Only ball (06) moves away, while the others remain stationary;
+- **D.** All the balls move away; only (01) remains stationary;
+- **E.** Balls (06) and (01) move apart.
+10. A material point undergoes uniform circular motion in a given planar reference frame. From the perspective of an observer who perceives this motion, it is correct to state that:
+- **A.** The vector acceleration of the particle has a constant magnitude;
 - **B.** The vector acceleration of the particle is zero;
-- **C.** The normal component of acceleration is zero;
+- **C.** The normal component of the acceleration is zero;
 - **D.** The force acting on the particle is zero;
 - **E.** The magnitude of the particle's velocity is variable;
 
-11.
-You push a rectangular wooden block at constant speed across a certain floor, applying a force $F_1$. You decide to rotate the block so that now its face with smaller area (two times smaller) is in contact with the floor. In this new position, to maintain the same previous speed, you must apply a force $F_2$ that is approximately:
+11. You push a rectangular wooden block across a given floor at a constant speed, applying a force $F_1$ to it. You decide to turn the block so that its face with the smallest area (half as large) now rests on the floor. In this new position, to maintain the same previous speed, you must apply a force $F_2$ that is approximately:
 a) Four times greater than $F_1$;
+
 b) Four times smaller than $F_1$;
+
 c) Equal to $F_1$;
 d) Half of $F_1$;
-e) Double of $F_1$.
 
-12.
-During the 1980s and 1990s, various academic studies led us to consider alternative or intuitive misconceptions that people commonly held regarding certain scientific concepts. Among these, it is common to have intuitive or Aristotelian ideas that motion is related to actions such as pushing, lifting, or pulling. Thus, we can understand that a cart pulled by four horses will move faster than the same cart being pulled by only two horses.
-Therefore, our intuition tells us that the applied force is a function of (the):
+e) Twice $F_1$.
+
+12. During the 1980s and 1990s, various academic studies led us to take into account the alternative or intuitive conceptual errors that people made regarding certain scientific concepts. Among these, it is common for us to have intuitive or Aristotelian ideas that motion is associated with the acts of pushing, lifting, or pulling. Accordingly, we can understand that a cart pulled by four horses will travel faster than the same cart pulled by only two horses. Therefore, our intuition tells us that the applied force is a function of the:
 - **A.** time;
-- **B.** velocity;
-- **C.** acceleration;
-- d) change in time;
+- **B.** speed;
+- **C.** acceleration; d) variation of time;
 - **E.** mass.
 
-13.
-Consider two metal blocks of equal volume, where the weight of one is double that of the other, sliding on a smooth horizontal table with the same speed. Neglecting air resistance, after leaving the table:
-a) The heavier block hits the ground approximately at half the horizontal distance from the base of the table to the point where the lighter block struck the ground;
-b) The lighter block hits the ground approximately at half the horizontal distance from the base of the table to the point where the heavier block struck the ground;
-c) The heavier block hits the ground much closer to the base of the table than the lighter block, but not necessarily at half the horizontal distance;
-d) Both blocks hit the ground at approximately the same horizontal distance from the base of the table;
-e) The lighter block hits the ground much closer to the base of the table than the heavier block, but not necessarily at half the horizontal distance.
+13. Consider two metal blocks of equal volume, one of which weighs twice as much as the other, sliding across a smooth, horizontal table at the same speed. Neglecting air resistance, after they leave the table:
+a) The heaviest block hits the ground at approximately half the horizontal distance from the base of the
+table up to the point where the lighter block hit the ground;
+b) The lighter block hits the ground at approximately half the horizontal distance from the base of the table.
+up to the point where the heaviest block hit the ground;
+c) The heavier block hits the ground much closer to the base of the table than the lighter block does, but not
+necessarily at half the horizontal distance;
+d) The blocks hit the ground at approximately the same horizontal distance from the base of the table;
+e) The lighter block hits the ground much closer to the base of the table than the heavier block does, but not
+necessarily at half the horizontal distance.
 
-14.
-In the physics laboratory, Professor Physicson proposed an experiment consisting of launching simultaneously and with the same speed two metal spheres of equal mass and volume along the tracks shown in the figure.
+14. In the physics laboratory, Professor Physicson proposed an experiment involving launching, with the same speed and simultaneously, two metal spheres of equal mass and volume onto the rails shown in the figure.
+
+**Topic:** [[Thermodynamics]], [[Newtonian Mechanics]], [[Fluid Mechanics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Conservation Laws (metodo)|Conservation Laws]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Ball (object)|Ball]], [[Rope-String (object)|Rope/String]], [[Block (object)|Block]], [[Tank-Container (object)|Tank/Container]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1IZSob_EB3vMIkuhjUeiSuPH_yZhsU9Zk/view)
+**Answer:** **A**

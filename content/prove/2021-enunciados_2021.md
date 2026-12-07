@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2021 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Gravitazione e Astrofisica,object/wheel,object/gear"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2021 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Gravitazione e Astrofisica,object/wheel,object/gear,topic/newtonian-mechanics,topic/conservation-of-energy,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -178,154 +178,64 @@ suponiendo un ángulo de descenso constante de $9^\circ$, ¿cuál será esa velo
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 1: Fisica della bicicletta
+Problema 1: La fisica della bicicletta
 
-(6,5 punti)
-Lo scorso 7 novembre 2020 si è svolta la 17a tappa della Vuelta Ciclista a
-Spagna tra Sequeros e il porto della Covatilla, nella provincia di Salamanca. En la
-La figura 1 mostra il profilo di questa, che è stata vinciuta dal corridore francese David
-Gaudu, seguito a 28 secondi dal svizzero Gino Mäder. In questo problema che vi
-La nostra proposta è di studiare, dal punto di vista della fisica, alcuni aspetti
-- per quanto riguarda il ciclismo. Per questo, prima di tutto, familiarizzamoci con
-alcuni concetti chiave.
+(6,5 punti) Lo scorso 7 novembre 2020 si è svolta la 17ª tappa della Vuelta Ciclista a España tra Sequeros e il passo della Covatilla, nella provincia di Salamanca. Nella Figura 1 è mostrato il profilo della tappa, vinta dal corridore francese David Gaudu, seguito a 28 secondi dallo svizzero Gino Mäder. In questo problema che vi proponiamo, studieremo, dal punto di vista della Fisica, alcuni aspetti legati al ciclismo. A tal fine, in primo luogo, ci familiarizzeremo con alcuni concetti chiave.
 
-Figura 1: Profil dello stadio. L'altezza (in metri) rispetto al livello del mare è indicata sull'asse verticale e l'altezza (in metri) è indicata sull'asse orizzontale.
-la distanza (in chilometri) dall'inizio della fase.
-Iniziamo analizzando il pedalaggio di un ciclista. Come mostra la figura 2, la
-la trasmissione della bicicletta è composta da tre parti: il piatto, la catena e il piñone. Il piatto è
-una struttura circolare, solidale ai pedali (cioè che gira allo stesso tempo con loro), dotata
-di salienti denominati denti, con cui si collega alla catena. Questa
-trasmette il pedalo dal piatto ai pignoni, situati sulla ruota
-e che girano in giro con essa. Chiamiamo cadenza o frequenza di pedalare
-il numero di pedalazioni al minuto effettuate da un ciclista sulla sua bicicletta, cioè il
-numero di giri completi dell'asse della pedala per minuto.
+Figura 1: Profilo della tappa. Sull'asse verticale è riporta l'altitudine (in metri) rispetto al livello del mare, mentre su quello orizzontale la distanza (in chilometri) dall'inizio della tappa. Iniziamo analizzando la pedalata di un ciclista. Come mostrato nella Figura 2, il sistema di trasmissione della bicicletta è composto da tre parti: la corona, la catena e il pignone. La corona è una struttura circolare solidale ai pedali (ossia ruota insieme a essi) e dotata di sporgenze chiamate denti, mediante i quali si collega alla catena. Questa ha il compito di trasmettere la pedalata dalla corona ai pignoni, situati nella ruota posteriore (e solidali a essa nella rotazione). Chiamiamo cadenza o frequenza di pedalata il numero di pedalate al minuto che un ciclista compie sulla propria bicicletta, cioè il numero di giri completi dell'asse del pedale ogni minuto.
 
-Figura 2: Parti rilevanti della trasmissione di una bicicletta.
-XXXII Olimpiada spagnola di fisica
-12 marzo 2021
-Fase Locale, Università di Salamanca
-Nome e cognome:
+Figura 2: Parti rilevanti della trasmissione di una bicicletta. XXXII Olimpiade Spagnola di Fisica, 12 marzo 2021, Fase Locale, Università di Salamanca, Nome e cognome:
 
-Centro:
-Curso:
+Centro: Corso:
 
-1. Scrivere l'espressione della velocità $v$ di una bicicletta in funzione della cadenza $\Omega$,
-il radio delle ruote $R$ e il numero di denti del piatto e del pino, $N_1$ e $N_2$,
-rispettivamente. 0,3 punti)
-2. Applicazione numerica: Calcola la velocità in km/h di un corridore che pedale con
-una cadenza di $\Omega = 90$ pedalate/minuto, $N_1 = 54$, $N_2 = 18$ e un diametro della ruota
-di 700 mm.i (0,2 punti)
+1. Scrivi l'espressione della velocità $v$ di una bicicletta in funzione della cadenza $\Omega$,
+del raggio delle ruote $R$ e del numero di denti della corona e della ruota piccola, $N_1$ e $N_2$, rispettivamente. (0,3 punti) 2. Applicazione numerica: Calcola la velocità in km/h di un corridore che pedala con una cadenza di $\Omega = 90$ pedalate/minuto, $N_1 = 54$, $N_2 = 18$ e un diametro della ruota di 700 mm.i (0,2 punti)
 
-In seguito, esamineremo il concetto chiave per comprendere il rendimento e la
-qualità di un corridore: la potenza ($P$) che il ciclista sviluppa sulla bicicletta.
-Ricordiamo che la potenza è la forza $F$ moltiplicata dalla velocità, $P = F \cdot v$.
-Per questo, useremo un modello semplice in cui consideriamo solo tre:
-tipi di forze esterne al ciclista:
-● Forza ascendente, $F_g$.
-● Forza o resistenza aerodinamica, $F_a$.
-● Grossamento con asfalto o forza di rotolamento, $F_r$.
-Quindi, facciamo un'espressione matematica separata di ciascuna di queste, essendo $m$
-la massa del sistema [ciclista + bicicletta].
-La forza ascendente, $F_g$, è necessaria per superare la forza gravitazionale, cioè per
-salire un pendio.
-3. Scrive l'espressione della forza ascendente $F_g$ per il sistema [ciclista + bicicletta]
-che si muove in un piano inclinato da un angolo $\theta$. L'accelerazione della gravità è $g$ e
-$m$ è la massa congiunta del ciclista e della bicicletta. 0,25 punti)
-4. Applicazione numerica: considerando soltanto la forza ascendente e
-Supponiamo che il nostro ciclista possa sviluppare 250 W di potenza calcola:
-- **A.** velocità, (0,25 punti)
-- **B.** tempo inverso, (0,25 punti)
+Di seguito, studieremo il concetto chiave per comprendere le prestazioni e la qualità di un corridore: la potenza ($P$) che il ciclista sviluppa sulla bicicletta. Ricordiamo che la potenza è la forza $F$ moltiplicata per la velocità, $P = F \cdot v$. A tal fine, utilizzeremo un modello semplice in cui considereremo soltanto tre tipi di forze esterne al ciclista: ● La forza ascensionale, $F_g$. ● La forza o resistenza aerodinamica, $F_a$. ● L'attrito con l'asfalto o forza di rotolamento, $F_r$. Ottenremo separatamente l'espressione matematica di ciascuna di esse, essendo $m$ la massa del sistema [ciclista + bicicletta]. La forza ascensionale, $F_g$, è quella necessaria per vincere la forza di gravità, cioè per salire una pendenza. 3. Scrivi l'espressione della forza ascensionale $F_g$ per il sistema [ciclista + bicicletta] che si muove su un piano inclinato con angolo $\theta$. L'accelerazione di gravità è $g$ e $m$ è la massa complessiva del ciclista e della bicicletta. (0,25 punti) 4. Applicazione numerica: Considerando soltanto la forza ascensionale e supponendo che il nostro ciclista possa sviluppare 250 W di potenza, calcola:
+- **A.** la velocità, (0,25 punti)
+- **B.** il tempo impiegato, (0,25 punti)
 - **C.** e il lavoro necessario (0,25 punti)
-per salire un tratto del porto del Portillo delle Batuecas di $d = 5$ km di distanza
-percorso con angolo di pendenza pari a $3^\circ$.
-(d) Se la pendenza si raddoppia, come ad esempio nel Alto della Cova, quale sarebbe il valore di
-la velocità con la stessa potenza? 0,25 punti)
-Per i calcoli si utilizzano $g = 10\ \text{m/s}^2$ e $m = 80$ kg.
+per salire un tratto del porto del Portillo de las Batuecas di $d = 5$ km di distanza percorsa con angolo di pendenza pari a $3^\circ$.
+(d) Se la pendenza raddoppia, come ad esempio all'Alto de la Covatilla, quale sarebbe?
+La velocità con la stessa potenza? (0,25 punti) Per i calcoli usa $g = 10\ \text{m/s}^2$ e $m = 80$ kg.
 
-I ruote della bicicletta sono ovviamente destinate a girare sull'asfalto senza scivolare. En un
-In un caso reale, il perimetro della ruota è leggermente modificato dal peso del ciclista, dalla pressione
-di gonfiore e larghezza della gomma.
-XXXII Olimpiada spagnola di fisica
-12 marzo 2021
-Fase Locale, Università di Salamanca
-Nome e cognome:
+i Evidentemente si presume che le ruote della bicicletta rotolino sull'asfalto senza slittare. In un caso reale, il perimetro della ruota risulta leggermente modificato dal peso del ciclista, dalla pressione di gonfiaggio e dalla larghezza del pneumatico. XXXII Olimpiade Spagnola di Fisica 12 marzo 2021 Fase Locale, Università di Salamanca Nome e cognome:
 
-Centro:
-Curso:
+Centro: Corso:
 
-Quindi calcoliamo la forza aerodinamica $F_a$. Si tratta di forza.
-La resistenza a spostamento in aria è necessaria per superare la resistenza.
-Supponiamo che il sistema [ciclista + bicicletta] si avvicini da un cubo di bordo a e
-che si muove a velocità $v$ rispetto all'aria, la cui densità $\rho$ è costante.
-5. Considerate che il lavoro svolto dal ciclista sia investito in un profitto di
-energia cinetica dell'aria.
-- **A.** Indica l'energia cinetica, $E_c$, del volume di aria spostato (0,3 punti)
-- **B.** Realizza il bilanciamento di potenza $P = \dfrac{dE_c}{dt}$ per determinare la forza aerodinamica
-0,5 punti)
-(c) Dimostra che l'espressione della forza aerea $F_a$ in termini di
-densidad del aire $\rho$, del área frontal del ciclista $A$ y la velocidad del ciclista $v$ toma la
-di $F_a = \dfrac{1}{2}\rho C_d A v^2$, dove $C_d$ è il coefficiente aerodinamico che moltiplica il
-Il risultato è stato trovato e è correlato alla forma del corpo che si muove nel
-ariaii (0,2 punti)
+Di seguito, calcoleremo la forza aerodinamica $F_a$. Si tratta della forza necessaria per superare la resistenza che deriva dal movimento nell'aria. Supponiamo che il sistema [ciclista + bicicletta] sia approssimato da un cubo di spigolo “a” e che si muova a una velocità $v$ rispetto all'aria, la cui densità $\rho$ è costante. 5. Consideriamo che il lavoro svolto dal ciclista venga impiegato per aumentare l'energia cinetica dell'aria.
+- **A.** Scrivi l'energia cinetica, $E_c$, del volume d'aria spostato (0,3 punti)
+- **B.** Esegui il bilancio di potenza $P = \dfrac{dE_c}{dt}$ per determinare la forza aerodinamica
+(0,5 punti)
+(c) Dimostra che l'espressione della forza aerodinamica $F_a$ in termini della
+La densità dell'aria $\rho$, dell'area frontale del ciclista $A$ e la velocità del ciclista $v$ assumono la forma di $F_a = \dfrac{1}{2}\rho C_d A v^2$, dove $C_d$ è il coefficiente aerodinamico che moltiplica il risultato ottenuto ed è legato alla forma del corpo che si muove nell'ariaii (0,2 punti)
 
-Infine, la forza di rotazione o di rottura, $F_r$, è necessaria per superare il
-Grossamento meccanico.
-6. Scrive l'espressione della forza di ruggine $F_r$ in funzione del coefficiente di
-Rottura $\mu$ su terreno piatto. 0,25 punti)
+Infine, la forza di rotolamento o di attrito, $F_r$, è quella necessaria per vincere l'attrito meccanico. 6. Scrivi l'espressione della forza d'attrito $F_r$ in funzione del coefficiente d'attrito $\mu$ su un terreno pianeggiante. (0,25 punti)
 
-Quindi, consideriamo un ciclista che ruota per una zona della tappa tra
-port che consideriamo completamente piana per non avere a considerare la forza
-- Ascensione.
-7. Applicazione numerico: utilizzando valori tipici per il coefficiente di
-rozamiento,  $\mu = 0.004$,  y  para  el  término  de  la  fuerza  aerodinámica  de
-$\dfrac{1}{2}\rho C_d A = 0.24\ \text{Kg/m}$, calcola la potenza necessaria per far avanzare il nostro ciclista a una
-velocità di 36 km/h in un percorso orizzontale nei seguenti casi:
+Successivamente, consideriamo un ciclista che percorre una zona della tappa compresa tra i passi, zona che considereremo del tutto pianeggiante per non dover tenere conto della forza di salita. 7. Applicazione numerica: utilizzando valori tipici per il coefficiente di attrito, $\mu = 0.004$, e per il termine della forza aerodinamica di $\dfrac{1}{2}\rho C_d A = 0.24\ \text{Kg/m}$, calcola la potenza necessaria affinché il nostro ciclista proceda a una velocità di 36 km/h su un percorso orizzontale nei seguenti casi:
 - **A.** Senza vento (0,25 punti)
-- **B.** Con vento a favore di 18 km/h e con vento contro di 18 km/h (0,5 punti)
+- **B.** Con vento a favore di 18 km/h e con vento contrario di 18 km/h (0,5 punti)
 
-ii In pratica, a seconda della forma dell'oggetto, nella forza aerodinamica viene introdotta una
-Coefficiente aerodinamico $C_d$ per tenere conto, ad esempio, di quale parte dell'aria si muove
-- Sotto le spalle. Per esempio, questo coefficiente sarà piccolo se il ciclista pedale in ginocchio, mentre
-che avrà un grande valore se si muove molto in alto.
-XXXII Olimpiada spagnola di fisica
-12 marzo 2021
-Fase Locale, Università di Salamanca
-Nome e cognome:
+ii In pratica, a seconda della forma dell'oggetto, nella forza aerodinamica si introduce un coefficiente aerodinamico $C_d$ per tenere conto, ad esempio, del fatto che una parte dell'aria si sposta lateralmente. Ad esempio, questo coefficiente sarà piccolo se il ciclista pedala chino, mentre avrà un valore grande se procede molto eretto. XXXII Olimpiade Spagnola di Fisica 12 marzo 2021 Fase Locale, Università di Salamanca Nome e cognome:
 
-Centro:
-Curso:
+Centro: Corso:
 
-Alla fine della tappa, saliendo La Covatilla, un corridore che scappa
-con velocità costante $V$ si trova a una distanza $L$ dalla linea di destinazione. Il nostro
-ciclista, che si trova nel peloton che va anche alla stessa velocità $V$,
-ha un ritardo di un tempo $T$ rispetto al primo. Per disputare la tappa, il
-il secondo corridore decide di attaccare aumentando bruscamente la sua velocità a un valore $v_0$,
-Ma a causa della fatica non riesce a mantenerla, e la sua velocità diminuisce
-in modo esponenziale:
+Nella parte finale della tappa, in salita su La Covatilla, un corridore che procede in fuga a velocità costante $V$ si trova a una distanza $L$ dalla linea d'arrivo. Il nostro ciclista, che si trova nel gruppo principale il quale procede anch'esso alla stessa velocità $V$, ha un ritardo di un tempo $T$ rispetto al primo. Al fine di contendersi la tappa, il secondo corridore decide di attaccare aumentando bruscamente la propria velocità fino a un valore $v_0$, ma, a causa della stanchezza, non riesce a mantenerla, e la sua velocità diminuisce in modo esponenziale secondo la seguente forma:
 
 $$\frac{dx}{dt} = v(t) = v_0 e^{-\beta t},$$
 
-dove $\beta$ è un parametro con dimensione inversa di tempo.iii
-8. Determina il valore minimo di $v_0$ necessario per il corridore che va in seconda
-La posizione che si trova nella scena, la vittoria. 1, 5 punti)
-9. Applicazione numerico: supponiamo $V = 16$ km/h, $L = 4$ km, $T = 36$ s e $\beta = 4\ \text{h}^{-1}$.
-0,25 punti)
+dove $\beta$ è un parametro con dimensione inversa del tempo.iii 8. Determina il valore minimo di $v_0$ necessario affinché il corridore che occupa la seconda posizione ottenga la vittoria di tappa. (1,5 punti) 9. Applicazione numerica: Supponiamo $V = 16$ km/h, $L = 4$ km, $T = 36$ s e $\beta = 4\ \text{h}^{-1}$. (0,25 punti)
 
-Dopo aver terminato la tappa, il nostro ciclista inizia a scendere La Covatilla senza pedalizzare
-- Stavo andando all'hotel di Béjar. Durante la lunga discesa si accorge che la sua velocità aumenta
-fino a un certo valore limitato dalla forza aerodinamica.
-10. Sotto il risparmio della forza di rottura con l'asfalto o della forza di rotazione $F_r$ e
-Supponiamo un angolo di discesa costante di $9^\circ$, qual è quella velocità limite?
-(punto 1)
+Al termine della tappa, il nostro ciclista inizia a scendere da La Covatilla senza pedalare, in direzione dell'hotel di Béjar. Durante la lunga discesa si rende conto che la sua velocità aumenta fino a raggiungere un certo valore limitato dalla forza aerodinamica. 10. Trascurando la forza di attrito con l'asfalto, ovvero la forza di rotolamento $F_r$, e supponendo un angolo di discesa costante pari a $9^\circ$, quale sarà tale velocità limite? (1 punto)
 
 
 <!--fig:start-->
 ![[_attachments/2021 enunciados_2021/2021 enunciados_2021_p1_f1.png]]
-*Profilio altimetrico ciclismo stappa*
+*Profilo altimetrico della tappa ciclistica*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2021 enunciados_2021/2021 enunciados_2021_p1_f2.png]]
-*Bicicletta con piñon e plato etichettati*
+*Bicicletta con pignone e corona etichettati*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]], [[Fluid Mechanics]]
@@ -445,10 +355,14 @@ After finishing the stage, our cyclist begins descending La Covatilla without pe
 ![[_attachments/2021 enunciados_2021/2021 enunciados_2021_p1_f2.png]]
 *Bicycle with labeled sprocket and chainring*
 <!--fig:end-->
+**Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]], [[Fluid Mechanics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Differential Equations (metodo)|Differential Equations]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Wheel (object)|Wheel]], [[Gear (object)|Gear]]
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2021 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Gravitazione e Astrofisica"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2021 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Gravitazione e Astrofisica,topic/circuits,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -551,84 +465,47 @@ $t = 20\ ^\circ\text{C}$ (o bien: $T = 293$ K)
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 2: fattore di idealità di un diodo di silicio (3,5 punti)
-Fondamento teorico
-Un diodo è un dispositivo elettronico che permette di passare a
-attraverso di esso corrente elettrica in un senso e impedisce il passaggio in senso
-Al contrario. Il simbolo di un diodo è rappresentato nella figura 1.
+Problema 2: Fattore di idealità di un diodo al silicio (3,5 punti) Fondamento teorico Un diodo è un dispositivo elettronico che, in linea di massima, consente il passaggio di corrente elettrica attraverso di esso in un verso e ne impedisce il passaggio nel verso opposto. Il simbolo di un diodo è rappresentato nella figura 1.
 
-Il rapporto tra l'intensità di corrente attraverso il diodo, $I$ e la differenza di
-Potenzialmente, $V_D$, si può descrivere con l'equazione di Shockley:
+La relazione tra l'intensità di corrente che attraversa il diodo, $I$, e la differenza di potenziale, $V_D$, può essere descritta mediante l'equazione di Shockley:
 
 $$I = I_S\left(e^{\frac{V_D q}{\eta k T}} - 1\right) \qquad (1)$$
 
-dove $I_S$ è il corrente di saturazione, $q$ è la carica elementare, $k$ è la costante di
-Boltzmann, $T$ è la temperatura assoluta e $\eta$ è il fattore di idealità.
-Per differenze di potenziale sufficientemente elevate, il termine esponenziale è molto
-più di 1 e l'equazione precedente può essere avvicinata alla forma:
+dove $I_S$ è la corrente di saturazione, $q$ è la carica elementare, $k$ è la costante di Boltzmann, $T$ è la temperatura assoluta e $\eta$ è il fattore di idealità. Per differenze di potenziale sufficientemente elevate, il termine esponenziale è molto maggiore di 1 e l'equazione precedente può essere approssimata nella forma:
 
 $$I = I_S e^{\frac{V_D q}{\eta k T}} \qquad (2)$$
 
-Montaggio e raccolta dati
-Il diagramma del circuito elettrico per la presa di dati è mostrato in figura 2, e il
-Montaggio reale in figura 3.
-Anodo
-Cato
+Montaggio e acquisizione dati Lo schema del circuito elettrico per l'acquisizione dati è mostrato nella figura 2, mentre il montaggio reale è mostrato nella figura 3. Anodo Catodo
 
-Fig. 1
-XXXII Olimpiada spagnola di fisica
-12 marzo 2021
-Fase Locale, Università di Salamanca
-Nome e cognome:
+Fig. 1 XXXII Olimpiade Spagnola di Fisica 12 marzo 2021 Fase Locale, Università di Salamanca Nome e cognome:
 
-Centro:
-Curso:
+Centro: Corso:
 
-Rottare il potenziometro e, per differenze di potenziale, $V_D$, compresi tra 0,550 V
-e 0,775 V, a temperatura ambiente $20\ ^\circ\text{C}$, si raccolgono i valori corrispondenti
-di intensità $I$.
-Le dieci coppie di misure adottate sono riportate qui sotto:
+Se si ruota il potenziometro e, per le differenze di potenziale $V_D$ comprese tra 0,550 V e 0,775 V, a una temperatura ambiente di $20\ ^\circ\text{C}$, si registrano i corrispondenti valori dell'intensità $I$. Le dieci coppie di misure effettuate sono riportate di seguito:
 
-Procedura sperimentale
-1. Trasferisce le misure precedenti in una tabella come segue: (0,5 punti)
+Procedimento sperimentale 1. Trasferisci le misurazioni precedenti in una tabella come la seguente: (0,5 punti)
 
-$V_D$ (V)
-$I$ (A)
-$\ln I$
+$V_D$ (V) $I$ (A) $\ln I$
 
-2. In base ai dati riportati nella tabella, il valore di $\ln I$ deve essere riportato nella terza colonna della tabella. 0,5 punti)
-3. Applica logaritmi all'equazione (2) per ottenere una dipendenza lineare
-tra $\ln I$ e $V_D$.
-Scrivi l'espressione ottenuta, che sarà designata come espressione (3).
-0,5 punti)
-XXXII Olimpiada spagnola di fisica
-12 marzo 2021
-Fase Locale, Università di Salamanca
-Nome e cognome:
+2. Indica nella terza colonna della tabella i valori di $\ln I$. (0,5 punti)
+3. Applica i logaritmi all'equazione (2) al fine di ottenere una dipendenza lineare.
+tra $\ln I$ e $V_D$. Scrivi l'espressione ottenuta, che sarà designata come espressione (3). (0,5 punti) XXXII Olimpiade Spagnola di Fisica 12 marzo 2021 Fase Locale, Università di Salamanca Nome e cognome:
 
-Centro:
-Curso:
+Centro: Corso:
 
-4. Rappresenta graficamente i valori di $\ln I$ [in ordinato] rispetto a quelli di $V_D$ [in ordinato]
-[Abbissi]. 0,5 punti)
-5. Determina la pendenza, $p$, della retta che si adatta meglio ai punti
-- Esperienti. 0,5 punti)
-6. Poiché la pendenza della retta deve essere uguale alla pendenza dell'espressione (3),
-iguala ambas, halla el factor de idealidad, $\eta$, del diodo. (punto 1)
+4. Rappresenta graficamente i valori di $\ln I$ [sull'asse delle ordinate] in funzione di quelli di $V_D$ [in
+ascisse]. (0,5 punti) 5. Determina la pendenza, $p$, della retta che meglio si adatta ai punti sperimentali. (0,5 punti) 6. Poiché la pendenza della retta deve essere uguale alla pendenza dell'espressione (3), uguaglia le due pendenze e determina il fattore di idealità, $\eta$, del diodo. (1 punto)
 
-Dati:
-$q = 1.60 \times 10^{-19}$ C
-$k = 1.38 \times 10^{-23}\ \text{J}\cdot\text{K}^{-1}$
-$t = 20\ ^\circ\text{C}$ (o: $T = 293$ K)
+Dati: $q = 1.60 \times 10^{-19}$ C $k = 1.38 \times 10^{-23}\ \text{J}\cdot\text{K}^{-1}$ $t = 20\ ^\circ\text{C}$ (oppure: $T = 293$ K)
 
 
 <!--fig:start-->
 ![[_attachments/2021 enunciados_2021/2021 enunciados_2021_p5_f3.png]]
-*Simbolo di circuito diodo anodo-catodo*
+*Simbolo circuitale diodo Anodo-Catodo*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2021 enunciados_2021/2021 enunciados_2021_p5_f4.png]]
-*Schema di circuito elettrico con diodo*
+*Schema del circuito elettrico con diodo*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2021 enunciados_2021/2021 enunciados_2021_p5_f5.png]]
@@ -636,7 +513,7 @@ $t = 20\ ^\circ\text{C}$ (o: $T = 293$ K)
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2021 enunciados_2021/2021 enunciados_2021_p6_f6.png]]
-*Foto display multimetria con misure sperimentali*
+*Foto di display di multimetri con misure sperimentali*
 <!--fig:end-->
 
 **Topic:** [[Circuits]], [[Modern-Quantum Physics]]
@@ -647,72 +524,43 @@ $t = 20\ ^\circ\text{C}$ (o: $T = 293$ K)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 2: Ideality Factor of a Silicon Diode (3.5 points)
+Problem 2: Ideality Factor of a Silicon Diode (3.5 points) Theoretical Background A diode is an electronic device that essentially allows electric current to flow through it in one direction and prevents current flow in the opposite direction. The symbol for a diode is shown in Figure 1.
 
-Theoretical Background
-A diode is an electronic device that essentially allows electric current to pass through it in one direction and blocks it in the opposite direction. The symbol for a diode is shown in Figure 1.
-
-The relationship between the current through the diode, $I$, and the voltage difference across it, $V_D$, can be described by the Shockley equation:
+The relationship between the current through the diode, $I$, and the potential difference, $V_D$, can be described by the Shockley equation:
 
 $$I = I_S\left(e^{\frac{V_D q}{\eta k T}} - 1\right) \qquad (1)$$
 
-where $I_S$ is the saturation current, $q$ is the elementary charge, $k$ is Boltzmann's constant, $T$ is the absolute temperature, and $\eta$ is the ideality factor.
-
-For sufficiently high voltage differences, the exponential term greatly exceeds 1 and the above equation can be approximated as:
+where $I_S$ is the saturation current, $q$ is the elementary charge, $k$ is Boltzmann's constant, $T$ is the absolute temperature, and $\eta$ is the ideality factor. For sufficiently high potential differences, the exponential term is much greater than 1, and the above equation can be approximated to the form:
 
 $$I = I_S e^{\frac{V_D q}{\eta k T}} \qquad (2)$$
 
-Experimental Setup and Data Collection
-The circuit diagram for data collection is shown in Figure 2, and the actual setup is depicted in Figure 3.
-Anode
-Cathode
+Assembly and Data Acquisition The electrical circuit diagram for data acquisition is shown in Figure 2, and the actual assembly in Figure 3. Anode Cathode
 
-Fig. 1
-XXXII Spanish Physics Olympiad
-March 12, 2021
-Local Phase, University of Salamanca
+Fig. 1 32nd Spanish Physics Olympiad, 12 March 2021 Local Round, University of Salamanca Name and surname:
 
-Name and Surname:
+Center: Course:
 
-School:
-Grade:
+When the potentiometer is turned, and for potential differences $V_D$ ranging between 0.550 V and 0.775 V at an ambient temperature of $20\ ^\circ\text{C}$, the corresponding values of the current $I$ are recorded. The ten pairs of measurements that have been taken are recorded below:
 
-The potentiometer is adjusted, and for voltage differences $V_D$ ranging from 0.550 V to 0.775 V, at an ambient temperature of $20\ ^\circ\text{C}$, the corresponding current values $I$ are recorded.
-The ten measured pairs of data are listed below:
+Experimental Procedure 1. Transfer the previous measurements to a table like the following one: (0.5 points)
 
-Experimental Procedure
-1. Transfer the previous measurements to a table as follows: (0.5 points)
+$V_D$ (V) $I$ (A) $\ln I$
 
-$V_D$ (V)
-$I$ (A)
-$\ln I$
+2. Enter the values of $\ln I$ in the third column of the table. (0.5 points)
+3. Apply logarithms to equation (2) in order to obtain a linear dependence
+between $\ln I$ and $V_D$. Write the expression obtained, which will be designated as expression (3). (0.5 points) XXXII Spanish Physics Olympiad, 12 March 2021, Local Round, University of Salamanca, Full name:
 
-2. Record in the third column of the table the values of $\ln I$. (0.5 points)
-3. Apply logarithms to equation (2) in order to obtain a linear dependence between $\ln I$ and $V_D$.
-Write down the resulting expression, which will be referred to as equation (3).
-(0.5 points)
+Center: Course:
 
-XXXII Spanish Physics Olympiad
-March 12, 2021
-Local Phase, University of Salamanca
+4. Graphically represent the values of $\ln I$ [on the ordinate] against those of $V_D$ [on
+abscissas]. (0.5 points) 5. Determine the slope, $p$, of the line that best fits the experimental points. (0.5 points) 6. Since the slope of the line must equal the slope of expression (3), equate the two and find the ideality factor, $\eta$, of the diode. (1 point)
 
-Name and surname:
+Data: $q = 1.60 \times 10^{-19}$ C $k = 1.38 \times 10^{-23}\ \text{J}\cdot\text{K}^{-1}$ $t = 20\ ^\circ\text{C}$ (or: $T = 293$ K)
 
-School:
-Grade:
-
-4. Plot graphically the values of $\ln I$ [on the vertical axis] versus those of $V_D$ [on the horizontal axis]. (0.5 points)
-5. Determine the slope, $p$, of the straight line that best fits the experimental points. (0.5 points)
-6. Since the slope of the line must equal the slope of equation (3), equate both and find the ideality factor, $\eta$, of the diode. (1 point)
-
-Data:
-$q = 1.60 \times 10^{-19}$ C
-$k = 1.38 \times 10^{-23}\ \text{J}\cdot\text{K}^{-1}$
-$t = 20\ ^\circ\text{C}$ (or: $T = 293$ K)
 
 <!--fig:start-->
 ![[_attachments/2021 enunciados_2021/2021 enunciados_2021_p5_f3.png]]
-*Diode circuit symbol: Anode-Cathode*
+*Diode anode-cathode circuit symbol*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2021 enunciados_2021/2021 enunciados_2021_p5_f4.png]]
@@ -720,9 +568,15 @@ $t = 20\ ^\circ\text{C}$ (or: $T = 293$ K)
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2021 enunciados_2021/2021 enunciados_2021_p5_f5.png]]
-*Actual experimental setup with measuring instruments*
+*Actual assembly with measuring instruments*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2021 enunciados_2021/2021 enunciados_2021_p6_f6.png]]
-*Photo of multimeter display showing experimental measurements*
+*Photo showing multimeters with experimental measurements*
 <!--fig:end-->
+
+**Topic:** [[Circuits]], [[Modern-Quantum Physics]]
+**Metodi:** [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
+**Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1RTRnV56GeHsTtP3MV49jGH5eQyNhUTIa/view)

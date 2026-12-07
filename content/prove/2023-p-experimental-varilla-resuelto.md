@@ -10,6 +10,8 @@ pdf: gare di altri paesi/Spagna/Jaen/2023 P-EXPERIMENTAL-Varilla resuelto.pdf
 cluster: Meccanica
 n_problemi: '1'
 tags:
+  - topic/elasticity-e-materials
+  - topic/oscillations-e-waves
   - kg/prova
   - anno/2023
   - paese/Spagna

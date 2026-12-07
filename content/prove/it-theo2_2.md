@@ -53,25 +53,25 @@ Riporta il tuo risultato sul foglio risposte. **[3 pts]**
 
 <div class="qlang-split" data-lang="en"></div>
 
-### BINARY STAR SYSTEM
+### Binary Star System
 
-**a)** It is known that many stars belong to binary systems. One type of binary system consists of an ordinary star with mass $m_0$ and radius $R$, and a more massive, compact neutron star with mass greater than $M$, rotating around each other. In the following, ignore Earth's motion. Observations of such a binary system reveal the following information:
+**a)** It is known that many stars belong to binary systems. One type of binary system consists of an ordinary star with mass $m_0$ and radius $R$, and a compact, more massive neutron star with greater mass $M$, which orbit one another. In what follows, ignore the motion of the Earth. Observation of such a binary system reveals the following information:
 
-- The maximum angular displacement of the ordinary star is $\alpha$, while that of the neutron star is $\beta$ (see Fig. 1).
-- The time taken to reach this maximum displacement is $\tau$.
-- Characteristics of the radiation from the ordinary star indicate that its surface temperature is $T$ and that the energy emitted, incident on Earth's surface per unit area and time, is $P$.
-- The Calcium line in this radiation has a wavelength differing by an amount $\Delta\lambda$ from its normal value $\lambda_0$, solely due to the gravitational field of the ordinary star. (For this calculation you may assume that the photon has an equivalent mass $h\nu/c^2$.)
+- The maximum angular displacement of the ordinary star is $\alpha$, whereas that of the neutron star is $\beta$ (see Fig. 1).
+- The time taken for this maximum displacement is $\tau$.
+- The characteristics of the radiation from an ordinary star indicate that its surface temperature is $T$ and that the energy radiated, incident on the Earth's surface per unit area per unit time, is $P$.
+- In this radiation, the wavelength of the calcium line differs from its normal value $\lambda_0$ by an amount $\Delta\lambda$, solely due to the gravitational field of the ordinary star. (For this calculation, you can assume that the photon has an equivalent mass $h\nu/c^2$.)
 
-Find an expression for the distance $d$ of the system from Earth, expressed only in terms of the observed quantities and universal constants. Write your result on the answer sheet. **[7 pts]**
+Find an expression for the distance $d$ of the system from Earth, depending solely on the observed quantities and universal constants. Record your result on the answer sheet. **[7 pts]**
 
-**b)** Assume that $M \gg m_0$. Under these assumptions, the ordinary star rotates essentially around the neutron star, in a circular orbit of radius $r_0$. Suppose that gas is emitted from the ordinary star toward the neutron star, with velocity $v_0$ relative to the ordinary star (see Fig. 2).
+**b)** Assume that $M \gg m_0$. Under these assumptions, the ordinary star orbits essentially around the neutron star in a circular orbit of radius $r_0$. Suppose that gas is emitted from the ordinary star toward the neutron star, with a velocity $v_0$ relative to the ordinary star (see Fig. 2).
 
 Assuming that the dominant gravitational field is that of the neutron star, find the minimum distance $r_f$ from the neutron star at which the gas passes (see Fig. 2).
 
-Report your result on the answer sheet. **[3 pts]**
+Transfer your result to the answer sheet. **[3 pts]**
 
 <!--fig:start-->
-**p.1** — Binary system with neutron star and telescope
+**p.1** — Binary system with a neutron star and a telescope
 ![[_attachments/IT-Theo2_2/IT-Theo2_2_p1_f1.png]]
 <!--fig:end-->
 
@@ -79,3 +79,9 @@ Report your result on the answer sheet. **[3 pts]**
 **p.1** — Orbital geometry of the binary system
 ![[_attachments/IT-Theo2_2/IT-Theo2_2_p1_f2.png]]
 <!--fig:end-->
+
+**Topic:** [[Astrophysics]], [[Gravitation]]
+**Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Conservation Laws (metodo)|Conservation Laws]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Star (object)|Star]], [[Gas (object)|Gas]], [[Photon (object)|Photon]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1JFwWmOdWmuqRGMf5R5f7qNMRgjIbC-er/view)

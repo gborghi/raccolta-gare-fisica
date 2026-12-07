@@ -10,6 +10,14 @@ pdf: gare di altri paesi/India/chimica/incho2010-Q.pdf
 cluster: Meccanica
 n_problemi: '7'
 tags:
+  - topic/conservation-of-energy
+  - topic/oscillations-e-waves
+  - topic/thermodynamics
+  - topic/magnetism
+  - topic/geometric-optics
+  - topic/astrophysics
+  - topic/fluid-mechanics
+  - topic/nuclear-e-particle-physics
   - kg/prova
   - anno/2010
   - paese/India

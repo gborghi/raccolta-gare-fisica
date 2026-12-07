@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2014 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/planet,object/star"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2014 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/planet,object/star,topic/gravitation,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -53,7 +53,7 @@ Make an estimate of the mass of the Sun. It is known that the distance from the 
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2014 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/planet,object/satellite"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2014 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/planet,object/satellite,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -73,10 +73,8 @@ distância do centro da Terra a este ponto.
 
 <div class="qlang-split" data-lang="it"></div>
 
-2. (esclusiva per studenti di prima classe) C'è un punto sulla linea che unisce i centri della Terra e
-della Luna, il campo gravitazionale totale è zero. Sapendo che la massa della Terra è di circa 81
-Molti volte la massa della Luna, trovi il rapporto tra la distanza dal centro della Terra al centro della Luna e la
-Distanza dal centro della Terra a questo punto.
+2. (esclusivo per gli alunni della 1ª classe) Esiste un punto sulla retta che unisce i centri della Terra e
+dalla Luna in cui il campo gravitazionale totale è nullo. Sapendo che la massa della Terra è circa 81 volte la massa della Luna, si determini il rapporto tra la distanza dal centro della Terra al centro della Luna e la distanza dal centro della Terra a questo punto.
 
 **Topic:** [[Gravitation]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Symmetry Argument (metodo)|Symmetry Argument]]
@@ -86,10 +84,8 @@ Distanza dal centro della Terra a questo punto.
 
 <div class="qlang-split" data-lang="en"></div>
 
-2. There's a point on the straight line that connects the centers of the Earth and the Earth.
-of the Moon where the total gravitational field is zero. And we know that the mass of the Earth is about 81
-times the mass of the moon, find the ratio of the distance from the center of the earth to the center of the moon and the
-distance from the center of the Earth to this point.
+2. (exclusive to first-grade students) There is a point on the line joining the centers of the Earth and
+From the Moon, at the point where the total gravitational field is zero. Given that the mass of the Earth is about 81 times the mass of the Moon, find the ratio of the distance from the center of the Earth to the center of the Moon to the distance from the center of the Earth to this point.
 
 **Topic:** [[Gravitation]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Symmetry Argument (metodo)|Symmetry Argument]]
@@ -99,7 +95,7 @@ distance from the center of the Earth to this point.
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2014 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/rope-string"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2014 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/rope-string,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -113,39 +109,35 @@ figura.
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1FjZ2JWRV4T_rmji0AngkMSgWNzOaTD13/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-3. Una particella di massa m attaccata a una corda leggera si muove in una
-il radio R è di un'altezza superiore a 10 mm. La sua velocità al punto più basso della
-la tragittoria è v. Trova la tensione della corda a funzione dell'angolo mostrato in
-- Figura.
+3. Una particella di massa m vincolata a una corda leggera si muove in una
+Circonferenza verticale di raggio R. La sua velocità nel punto più basso della traiettoria è v. Determina la tensione della corda in funzione dell'angolo mostrato nella figura.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1FjZ2JWRV4T_rmji0AngkMSgWNzOaTD13/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-3. A particle of m mass attached to a light string moves in a
-The radius R is the vertical circumference. Its speed at the lowest point of the
-trajectory is v. Find the tension of the rope as a function of the angle shown in
-It's a figure.
+3. A particle of mass m attached to a light string moves in a
+A vertical circle of radius R. Its speed at the lowest point of the path is v. Find the tension in the string as a function of the angle shown in the figure.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1FjZ2JWRV4T_rmji0AngkMSgWNzOaTD13/view)
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2014 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/ball,object/projectile"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2014 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/ball,object/projectile,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -180,11 +172,10 @@ Leggi attentamente le istruzioni qui sotto:
 
 <div class="qlang-split" data-lang="en"></div>
 
-4. A ball is thrown horizontally from the top (bottom) of a ladder. If the dimensions of the
-The steps are 2L wide and L high, which is the range of values for the speed of
-throwing so that the first step hit by the ball is the ninth step?
+4. A ball is thrown horizontally from the top (landing) of a staircase. If the dimensions of the
+The steps are 2L wide and L high; what is the range of values for the launch speed such that the first step struck by the ball is the n-th step?
 
-Please read the instructions below carefully:
+READ THE INSTRUCTIONS BELOW CAREFULLY:
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -357,7 +348,7 @@ It is necessary.
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2014 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/block,object/cart"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2014 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/block,object/cart,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -381,14 +372,11 @@ tempo leva, aproximadamente, para o pacote cair do carro?
 
 <div class="qlang-split" data-lang="it"></div>
 
-05) La durata di questo esame è di quattro ore e il studente deve rimanere in aula per un minimo di 90 ore.
-Minuti. Se necessario, utilizzare: $\pi = 3$; costante gravitazionale universale $G = 7\times10^{-11}\ \text{m}^3/\text{kg s}^2$; $g = 10\ \text{m/s}^2$; $c = 3\times10^8\ \text{m/s}$; $\cos 45^\circ = \mathrm{sen}\,45^\circ = 0{,}7$.
+05) La durata di questa prova è di quattro ore; lo studente deve rimanere in aula per almeno novanta
+minuti. Usare se necessario: $\pi = 3$; costante gravitazionale universale $G = 7\times10^{-11}\ \text{m}^3/\text{kg s}^2$; $g = 10\ \text{m/s}^2$; $c = 3\times10^8\ \text{m/s}$; $\cos 45^\circ = \mathrm{sen}\,45^\circ = 0{,}7$.
 
-5. Un autista dimentica un piccolo pacchetto di 250 grammi sul tetto del suo
-2500 kg di auto e poi parte con la macchina accelerando fino al veicolo
-raggiungere i 20 m/s in 5 secondi. I coefficienti di attrito cinetico e
-la staticità tra la macchina e il pacco è rispettivamente di 0,2 e 0,3. Quanto
-Ci vuole circa tempo per far cadere la scatola dalla macchina?
+5. Un autista dimentica un piccolo pacchetto da 250 g sul tetto del suo
+carrello da 2500 kg e, quindi, parte con il carrello che accelera finché il veicolo raggiunge 20 m/s in 5 s. Si sa che i coefficienti di attrito cinetico e statico tra il carrello e il pacco sono, rispettivamente, 0,2 e 0,3. Quanto tempo ci vuole, approssimativamente, perché il pacco cada dal carrello?
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -398,14 +386,11 @@ Ci vuole circa tempo per far cadere la scatola dalla macchina?
 
 <div class="qlang-split" data-lang="en"></div>
 
-05) The duration of this test is four hours and the student must remain in the classroom for at least 90 days.
-- I'll be right back. Use if necessary: $\pi = 3$; universal gravitational constant $G = 7\times10^{-11}\ \text{m}^3/\text{kg s}^2$; $g = 10\ \text{m/s}^2$; $c = 3\times10^8\ \text{m/s}$; $\cos 45^\circ = \mathrm{sen}\,45^\circ = 0{,}7$.
+05) The duration of this exam is four hours, and the student must remain in the room for at least ninety
+minutes. Use if necessary: $\pi = 3$; universal gravitational constant $G = 7\times10^{-11}\ \text{m}^3/\text{kg s}^2$; $g = 10\ \text{m/s}^2$; $c = 3\times10^8\ \text{m/s}$; $\cos 45^\circ = \mathrm{sen}\,45^\circ = 0{,}7$.
 
-5. A driver leaves a small package of 250 g on the roof of his car
-2500 kg car and then start with the car accelerating to the vehicle
-reach 20 m/s in 5 s. It is known that kinetic friction coefficients and
-The static between the car and the package is 0.2 and 0.3, respectively. How much
-How long does it take for the package to fall out of the car?
+5. A driver forgets a small 250 g package on the roof of their
+a cart weighing 2500 kg, and then it starts moving with the cart accelerating until the vehicle reaches 20 m/s in 5 s. It is known that the coefficients of kinetic and static friction between the cart and the package are 0.2 and 0.3, respectively. Approximately how long does it take for the package to fall off the cart?
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -415,7 +400,7 @@ How long does it take for the package to fall out of the car?
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2014 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/cart"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2014 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/cart,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -450,25 +435,8 @@ máxima.
 
 <div class="qlang-split" data-lang="it"></div>
 
-6. Gli ingegneri britannici stanno lavorando alla costruzione della macchina più veloce del mondo. A
-L'aspettativa è che il Bloodhound SSC supererà i 1.600 km/h battendo il record mondiale di
-velocità su terra che è attualmente di
-1228 km/h. La macchina avrà due fasi di
-Accelerazione, in cui un motore jet sarà in funzione
-La prima fase e un razzo nella seconda.
-fase oltre a un motore a combustione
-- Ausiliare. La macchina deve essere pronta per i
-I primi test nel luglio 2015 e la
-l'ingegnere prevede che il test
-La conclusione finale si svolgerà nel 2016. Il grafico al
-lato mostra la velocità del veicolo in
-Funzione di distanza (dati extraiti da
-http://www.bloodhoundssc.com) e il punto
-segnalare l'inizio dell'accensione
-- Il razzo. Usando i dati forniti
-per il grafico, determinare l'istante di
-il tempo in cui il razzo sarà attivato e (b) il tempo necessario per raggiungere la velocità della vettura
-massimo.
+6. Ingegneri britannici stanno lavorando alla costruzione dell'auto più veloce del mondo. A
+Si prevede che il Bloodhound SSC superi i 1600 km/h, battendo il record mondiale di velocità su terra, attualmente fissato a 1228 km/h. L'auto avrà due fasi di accelerazione: nella prima fase interverrà un motore a reazione, nella seconda un razzo, oltre a un motore a combustione ausiliario. L'auto dovrebbe essere pronta per i primi test nel luglio 2015, e secondo le previsioni degli ingegneri il test definitivo avrà luogo nel 2016. Il grafico accanto mostra la velocità del veicolo in funzione della distanza (dati tratti da http://www.bloodhoundssc.com); il punto evidenziato segna l'inizio dell'accensione del razzo. Utilizzando i dati forniti dal grafico, determina (a) l'istante temporale in cui il razzo sarà acceso e (b) il tempo che l'auto impiegherà per raggiungere la velocità massima.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -478,25 +446,8 @@ massimo.
 
 <div class="qlang-split" data-lang="en"></div>
 
-6. British engineers are working on building the world's fastest car. A
-Bloodhound SSC is expected to exceed 1,600 km/h, breaking the world record for
-speed on land which is currently
-1228 km/h. The car will have two stages of
-acceleration, where a jet engine will operate
-In the first phase, and a rocket in the second.
-phase beyond a combustion engine
-- I'm going to help. The car should be ready for you .
-first tests in July 2015 and
-The engineers predict that the test
-The final date is 2016. The graph to
-side shows the vehicle speed at
-distance function (data extracted from
-(http://www.bloodhoundssc.com) and the point
-marked the start of the start
-The rocket. Using the data provided
-the graph determines the moment of
-time the rocket will be launched and (b) the time it will take the car to reach speed
-Maximum.
+6. British engineers are working on building the fastest car in the world. A
+It is expected that the Bloodhound SSC will exceed 1600 km/h, breaking the current land speed world record of 1228 km/h. The car will have two acceleration stages, with a jet engine operating in the first stage and a rocket in the second stage, in addition to an auxiliary internal combustion engine. The car is expected to be ready for the first tests in July 2015, and engineers predict that the final test will take place in 2016. The graph alongside shows the vehicle's speed as a function of distance (data taken from http://www.bloodhoundssc.com), and the highlighted point marks the start of the rocket's activation. Using the data provided by the graph, determine (a) the instant in time when the rocket will be activated and (b) the time it will take for the car to reach its maximum speed.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -506,7 +457,7 @@ Maximum.
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2014 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/planet,object/satellite,object/star"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2014 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/planet,object/satellite,object/star,topic/gravitation,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -537,53 +488,31 @@ Dados: $m_\text{Lua}/m_\text{Terra} = 0{,}012$; $m_\text{Sol}/m_\text{Terra} = 3
 
 <div class="qlang-split" data-lang="it"></div>
 
-7. Molte persone credono nei poteri mistici della Luna, satellite naturale della Terra. Um
-Un sondaggio condotto negli Stati Uniti ha rivelato che il 45% degli studenti universitari
-credono che le persone siano in qualche modo influenzate dalla Luna. Altri studi suggeriscono che
-I professionisti della salute mentale sono più facili ad accettare questa idea. Em 2007,
-La polizia del Regno Unito ha aumentato il numero di poliziotti nelle notti di luna piena, in un tentativo di
-affrontare tassi di criminalità presumibilmente più alti. (Testo adattato da Sotto l'incantevolezza)
-La mente e il cervello, settembre 2009.) Anche se è molto difficile misurare tali
-E' un fatto che il peso di un corpo sulla Terra è alterato dall'attrazione gravitazionale della Terra.
-La luna e il sole. Quando si fa un eclissi solare totale, la Luna, la Terra e il Sole sono allineati con la Luna tra il Sole e la Luna.
-Terra. Qual è, approssimativamente, il rapporto $(P_0-P)/P_0$, dove $P_0$ è il peso di una persona di massa m
-La gravità della Terra e il suo peso, tenendo conto anche degli effetti dei campi gravitazionali della Terra e della Terra.
-La luna e il sole.
-Data: $m_\text{Lua}/m_\text{Terra} = 0{,}012$; $m_\text{Sol}/m_\text{Terra} = 3{,}3\times10^5$; $D_\text{Lua}/R_\text{Terra} = 60$; $D_\text{sol}/R_\text{Terra} = 2{,}3\times10^4$; dove m si riferisce
-alla massa, D alla distanza e $R_\text{Terra}$ al raggio terrestre.
+7. Molte persone credono nei poteri mistici della Luna, satellite naturale della Terra. Un
+Un sondaggio condotto negli Stati Uniti ha rivelato che il 45% degli studenti universitari ritiene che le persone siano, in qualche modo, influenzate dalla Luna. Altre ricerche suggeriscono che i professionisti che operano nel campo della salute mentale abbiano maggior facilità ad accettare questa idea. Nel 2007, la polizia del Regno Unito ha aumentato il numero di agenti nelle notti di luna piena, nel tentativo di far fronte a tassi di criminalità presumibilmente più elevati. (Testo adattato da Sotto il fascino della Luna, Scientific American Mente e Cérebro, settembre 2009.) Sebbene sia molto difficile misurare tali effetti psicologici, è un fatto che il peso di un corpo sulla Terra venga modificato dall'attrazione gravitazionale della Luna e del Sole. Durante l'eclissi solare totale, la Luna, la Terra e il Sole si allineano con la Luna posta tra il Sole e la Terra. Qual è, approssimativamente, il rapporto $(P_0-P)/P_0$, dove $P_0$ è il peso di una persona di massa m dovuto alla Terra e P è il suo peso tenendo conto anche degli effetti dei campi gravitazionali della Luna e del Sole? Dati: $m_\text{Lua}/m_\text{Terra} = 0{,}012$; $m_\text{Sol}/m_\text{Terra} = 3{,}3\times10^5$; $D_\text{Lua}/R_\text{Terra} = 60$; $D_\text{sol}/R_\text{Terra} = 2{,}3\times10^4$; dove m si riferisce alla massa, D alla distanza e $R_\text{Terra}$ al raggio della Terra.
 
 **Topic:** [[Gravitation]], [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]], [[Satellite (object)|Satellite]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1FjZ2JWRV4T_rmji0AngkMSgWNzOaTD13/view)
+**Risposta:** **≈1,7·10⁻⁷** \* · *risposta dubbia: dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
-7. Many people believe in the mystical powers of the moon, Earth's natural satellite. Um
-A survey conducted in the United States revealed that 45% of university students
-They believe that people are somehow affected by the moon. Other research suggests that
-professionals who work in mental health are more likely to accept this idea. Em 2007,
-The UK police have increased the number of police on full moon nights in an effort to
-deal with presumably higher crime rates. (Adapted from Under the Charm)
-The study was published in the monthly journal Scientific American Mind and Brain, September 2009.) Although it is very difficult to measure such
-The fact that the weight of a body on Earth is altered by the gravitational pull of the
-The moon and the sun. In a total solar eclipse, the Moon, Earth and Sun are aligned with the Moon between the Sun and the Sun.
-The earth. What is the approximate ratio $(P_0-P)/P_0$ where $P_0$ is the weight of a person m mass
-The effect of gravitational fields on the Earth and its mass is also taken into account.
-The moon and the sun.
-Data: $m_\text{Lua}/m_\text{Terra} = 0{,}012$; $m_\text{Sol}/m_\text{Terra} = 3{,}3\times10^5$; $D_\text{Lua}/R_\text{Terra} = 60$; $D_\text{sol}/R_\text{Terra} = 2{,}3\times10^4$; where m is concerned
-to mass, D to distance and $R_\text{Terra}$ to the Earth's radius.
+7. Many people believe in the mystical powers of the Moon, Earth's natural satellite. A
+A survey conducted in the United States revealed that 45% of college students believe that people are, in some way, affected by the Moon. Other studies suggest that mental health professionals find it easier to accept this idea. In 2007, the UK police increased the number of officers on duty on full-moon nights in an effort to deal with supposedly higher crime rates. (Text adapted from Under the Moon's Spell, Scientific American Mente e Cérebro, September 2009.) Although it is very difficult to measure such psychological effects, it is a fact that the weight of a body on Earth is altered by the gravitational attraction of the Moon and the Sun. During a total solar eclipse, the Moon, Earth, and Sun become aligned, with the Moon between the Sun and Earth. What is, approximately, the ratio $(P_0-P)/P_0$, where $P_0$ is the weight of a person of mass m due to Earth and P is their weight when the effects of the gravitational fields of the Moon and the Sun are also taken into account? Data: $m_\text{Lua}/m_\text{Terra} = 0{,}012$; $m_\text{Sol}/m_\text{Terra} = 3{,}3\times10^5$; $D_\text{Lua}/R_\text{Terra} = 60$; $D_\text{sol}/R_\text{Terra} = 2{,}3\times10^4$; where m refers to mass, D to distance, and $R_\text{Terra}$ to the radius of the Earth.
 
 **Topic:** [[Gravitation]], [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]], [[Satellite (object)|Satellite]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1FjZ2JWRV4T_rmji0AngkMSgWNzOaTD13/view)
+**Answer:** **≈1,7·10⁻⁷** \* · *doubtful answer: deduced, not official*
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2014 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/rope-string"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2014 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/rope-string,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -600,45 +529,35 @@ aproximação $(1\pm x)^n \approx 1\pm nx$ para $x\ll1$.
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1FjZ2JWRV4T_rmji0AngkMSgWNzOaTD13/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-8. Per aumentare l'intensità sonora, i produttori di pianini installare due o più corde per
-lo stesso tastiere del pianoforte. Quando si attiva il tasto, un piccolo martello suona e produce
-esattamente la stessa frequenza di vibrazione. Le corde devono quindi essere soggette alla
-la stessa tensione. Supponiamo che la nota 440Hz abbia tre corde identiche. Se la tensione di una
-di una delle due corde diminuisce di 0,45% e di un'altra corde aumenta di 0,45%, che è la frequenza di
-quando si attiva il tasto corrispondente? Scommettere l'interazione tra le corde. Utilizzare
-Approximato $(1\pm x)^n \approx 1\pm nx$ a $x\ll1$.
+8. Per aumentare l'intensità sonora, i costruttori di pianoforti installano due o più corde per
+Lo stesso tasto del pianoforte. Quando il tasto viene premuto, un piccolo martelletto le percuote, producendo esattamente la stessa frequenza di vibrazione. Pertanto, le corde devono essere sottoposte alla stessa tensione. Si supponga che la nota a 440 Hz abbia tre corde identiche. Se la tensione di una di queste corde diminuisce dello 0,45% e quella di un'altra corda aumenta dello 0,45%, qual è la frequenza di battimento quando viene premuto il tasto corrispondente? Si trascuri l'interazione tra le corde. Si utilizzi l'approssimazione $(1\pm x)^n \approx 1\pm nx$ per $x\ll1$.
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1FjZ2JWRV4T_rmji0AngkMSgWNzOaTD13/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-8. To increase sound intensity, piano manufacturers install two or more strings to
-The same piano key. When the key is actuated a small hammer strikes them producing
-Exactly the same frequency of vibration. The rope must therefore be subject to the
-The same tension. Suppose the 440Hz note has three identical strings. If the voltage of a
-The frequency of the two strings decreases by 0,45% and the frequency of the other strings increases by 0,45%.
-When the corresponding key is triggered? Disregard the interaction between the strings. Use the
-aproximação $(1\pm x)^n \approx 1\pm nx$ para $x\ll1$.
+8. To increase the sound intensity, piano manufacturers install two or more strings to
+The same piano key. When the key is pressed, a small hammer strikes the strings, producing exactly the same vibration frequency. Therefore, the strings must be subject to the same tension. Suppose the 440 Hz note has three identical strings. If the tension of one of these strings decreases by 0.45% and that of another string increases by 0.45%, what is the beat frequency when the corresponding key is pressed? Ignore the interaction between the strings. Use the approximation $(1\pm x)^n \approx 1\pm nx$ for $x\ll1$.
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1FjZ2JWRV4T_rmji0AngkMSgWNzOaTD13/view)
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="OBF 2014 — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/pipe-tube,object/tank-container"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="OBF 2014 — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/pipe-tube,object/tank-container,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -661,57 +580,35 @@ variação de temperatura do vidro
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1FjZ2JWRV4T_rmji0AngkMSgWNzOaTD13/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-9. Un termometro può essere fatto di un tubo di vetro sottile, il capillario, collegato a un piccolo
-contenitore, lampadina. Il bulbo contiene materiale liquido che si dilatano a temperatura. In alcuni
-I termometri usano il mercurio liquido come fluido. Quando c'è uno scambio di calore tra un corpo e il
-la temperatura del mercurio, cambiando il suo volume. Quindi il livello di mercurio
-si muove lungo il capillario fino a raggiungere l'equilibrio termico. Il termometro clinico, per esempio, è
-Usato per misurare la temperatura del corpo umano e costruito per misurare le temperature
-tra $34\ ^\circ\text{C}$ e $43\ ^\circ\text{C}$. Nel 2003 l'INMETRO (Istituto nazionale di metrologia, qualità e tecnologia)
-ha proibito l'uso dei termometri di mercurio. In sostituzione del mercurio,
-Alcuni termometri sono stati prodotti con alcol. Il coefficiente di espansione termico
-Il volume di alcol è circa 5 volte superiore a quello del mercurio. Considerando che i volumi
-di lampadine uguali, qual è il rapporto tra i diametri dei capillari dei termometri
-clinici di mercurio e di alcol per farli avere la stessa scala? Desprezzi gli effetti della
-variazione della temperatura del vetro
+9. Un termometro può essere realizzato con un sottile tubo di vetro, il capillare, collegato a un piccolo
+Recipiente, o bulbo. Il bulbo contiene materiale liquido che si dilata con la temperatura. In alcuni termometri si usa il mercurio liquido come fluido. Quando c'è scambio di calore tra un corpo e il bulbo del termometro, la temperatura del mercurio varia, modificando il suo volume. Così, il livello del mercurio cambia lungo il capillare finché non si raggiunge l'equilibrio termico. Il termometro clinico, ad esempio, viene utilizzato per misurare la temperatura del corpo umano ed è costruito per misurare temperature comprese tra $34\ ^\circ\text{C}$ e $43\ ^\circ\text{C}$. Nel 2003 l'INMETRO (Istituto Nazionale di Metrologia, Qualità e Tecnologia), mediante un decreto, ha vietato l'uso dei termometri a mercurio. In sostituzione del mercurio, alcuni termometri sono stati prodotti utilizzando l'alcol. Il coefficiente di dilatazione termica volumetrica dell'alcol è circa 5 volte maggiore di quello del mercurio. Supponendo che i volumi dei bulbi siano uguali, quale deve essere il rapporto tra i diametri dei capillari dei termometri clinici a mercurio e a alcol affinché entrambi presentino la stessa scala? Si trascurino gli effetti della variazione di temperatura del vetro.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1FjZ2JWRV4T_rmji0AngkMSgWNzOaTD13/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-9. A thermometer can be made of a thin glass tube, the capillary, connected to a small
-container, the bulb. The bulb contains liquid material that expands with temperature. In some
-Thermometers use liquid mercury as a fluid. When there is a heat exchange between a body and the
-The temperature of mercury, changing its volume. Thus, the mercury level
-It changes along the capillary until thermal equilibrium is reached. The clinical thermometer, for example, is
-used in measuring the human body temperature and are built to measure temperatures
-between $34\ ^\circ\text{C}$ and $43\ ^\circ\text{C}$. In 2003 the INMETRO (National Institute of Metrology, Quality and Technology) was established.
-Through a doorway, he banned the use of mercury thermometers. In place of mercury,
-Some thermometers have been made using alcohol. The coefficient of thermal expansion
-The volume of alcohol is about five times that of mercury. Whereas the volumes
-the bulbs are equal, which shall be the ratio between the diameter of the thermometer capillaries
-Mercury and alcohol clinics so they both have the same scale? It disregards the effects of
-change in temperature of the glass
+9. A thermometer can be made from a thin glass tube, the capillary tube, connected to a small
+Container, or bulb. The bulb contains a liquid material that expands with temperature. In some thermometers, liquid mercury is used as the fluid. When heat is exchanged between a body and the thermometer bulb, the temperature of the mercury changes, altering its volume. Thus, the level of the mercury changes along the capillary until thermal equilibrium is reached. The clinical thermometer, for example, is used to measure human body temperature and is designed to measure temperatures between $34\ ^\circ\text{C}$ and $43\ ^\circ\text{C}$. In 2003, INMETRO (National Institute of Metrology, Quality and Technology) prohibited the use of mercury thermometers by means of an official order. As a replacement for mercury, some thermometers have been produced using alcohol. The volumetric coefficient of thermal expansion of alcohol is about 5 times greater than that of mercury. Assuming the volumes of the bulbs are equal, what should be the ratio between the diameters of the capillaries of mercury and alcohol clinical thermometers so that both have the same scale? Neglect the effects of temperature variation in the glass.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1FjZ2JWRV4T_rmji0AngkMSgWNzOaTD13/view)
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="OBF 2014 — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/gas,object/piston,object/cylinder"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="OBF 2014 — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/gas,object/piston,object/cylinder,topic/thermodynamics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -744,23 +641,13 @@ y,
 
 <div class="qlang-split" data-lang="it"></div>
 
-10. Eduard Rüchardt propone un metodo semplice per misurare la ragione
-$\gamma = C_P/C_V$ di un gas ideale, dove $C_P$ è la capacità calorifica della pressione
-La capacità di calorificazione è costante e $C_V$ al volume costante. La figura accanto
-mostra schematicamente l'arredamento usato. Il contenitore contiene un gas,
-considerato ottimale, inizialmente con volume $V_0$, pressione $P_0$ ed equilibrio
-termico. Il cilindro è di massa m, area di base A, altezza L e è libero
-per muoversi lungo il recipiente. In posizione di equilibrio il peso del
-il peso è pari alla forza esercitata dal gas. L'embaldo viene tolto dalla posizione di
-equilibrio da un piccolo spostamento e cambiando lo stato del gas. Il gas
-eserciterà sulla spalla una forza di ripristino facendola oscillare con una
-frequenza caratteristica che dipende da $\gamma$. Supponendo che la trasformazione
-sia adiabita e disprezza la friczione tra la scatola e il recipiente,
-(a) trova la variazione di pressione $\Delta P$. Per questo, utilizzare l'approccio $(1\pm\Delta V/V)^\gamma \approx 1\pm\gamma\,\Delta V/V$, poiché la
-variazione relativa del volume è piccola,
-(b) trova la forza di ripristino che agisce nell'embolo mantenendo solo termini di ordine lineare in
+10. Eduard Rüchardt propose un metodo semplice per misurare il rapporto
+$\gamma = C_P/C_V$ di un gas ideale, dove $C_P$ è la capacità termica a pressione costante e $C_V$ è la capacità termica a volume costante. La figura accanto mostra schematicamente la disposizione utilizzata. Il recipiente contiene un gas, considerato ideale, inizialmente con volume $V_0$, pressione $P_0$, ed è in equilibrio termico. Il pistone cilindrico ha massa m, area di base A, altezza L ed è libero di muoversi lungo il recipiente. Nella posizione di equilibrio, il peso del pistone equivale alla forza esercitata dal gas. Il pistone viene spostato dalla posizione di equilibrio mediante un piccolo spostamento y, modificando lo stato del gas. Il gas eserciterà sul pistone una forza restauradrice, facendolo oscillare con una frequenza caratteristica che dipende da $\gamma$. Supponendo che la trasformazione sia adiabatica e trascurando l'attrito tra il pistone e il recipiente,
+(a) determini la variazione di pressione $\Delta P$. A tale scopo, utilizzi l'approssimazione $(1\pm\Delta V/V)^\gamma \approx 1\pm\gamma\,\Delta V/V$, poiché la
+La variazione relativa del volume è piccola,
+(b) determini la forza restauradrice che agisce sul pistone, mantenendo solo termini di ordine lineare in
 y,
-(c) determinare $\gamma$ in funzione del periodo di movimento dell'emblema e dei dati forniti nel problema.
+(c) determinare $\gamma$ in funzione del periodo di movimento del pistone e dei dati forniti nel problema.
 
 **Topic:** [[Thermodynamics]], [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
@@ -770,23 +657,13 @@ y,
 
 <div class="qlang-split" data-lang="en"></div>
 
-10. Eduard Rüchardt proposed a simple method of measuring the ratio
-$\gamma = C_P/C_V$ of an ideal gas where $C_P$ is the heat capacity to the pressure
-The heat capacity at constant volume is $C_V$. The figure next to it
-The diagram shows the arrangement used. The container contains a gas,
-considered ideal, initially with volume $V_0$, pressure $P_0$ and balanced
-heat. The cylindrical plunger has mass m, base area A, height L and is free
-to move along the container. In the balance position the weight of the
-The gas is the same as the gas. The embed is removed from the position of
-The balance is achieved by a small displacement and changing the gas state. Gas
-It shall exert a restorative force on the embolus by making it oscillate with a
-characteristic frequency that depends on $\gamma$. Assuming that the transformation
-is adiabatic and the friction between the casing and the container is disregarded,
-(a) find the pressure variation $\Delta P$. For this use the $(1\pm\Delta V/V)^\gamma \approx 1\pm\gamma\,\Delta V/V$ approximation, since the
-the relative change in volume is small,
-(b) find the restorative force acting on the embolus maintaining only linear terms in the
+10. Eduard Rüchardt proposed a simple method for measuring the ratio
+$\gamma = C_P/C_V$ of an ideal gas, where $C_P$ is the heat capacity at constant pressure and $C_V$ is the heat capacity at constant volume. The figure beside shows the arrangement used schematically. The container holds a gas, considered ideal, initially with volume $V_0$, pressure $P_0$, and it is in thermal equilibrium. The cylindrical piston has mass m, base area A, height L, and is free to move along the container. In the equilibrium position, the weight of the piston equals the force exerted by the gas. The piston is displaced from the equilibrium position by a small displacement y, altering the state of the gas. The gas will exert a restoring force on the piston, causing it to oscillate with a characteristic frequency that depends on $\gamma$. Assuming the transformation is adiabatic and neglecting friction between the piston and the container,
+(a) Find the pressure variation $\Delta P$. To do this, use the approximation $(1\pm\Delta V/V)^\gamma \approx 1\pm\gamma\,\Delta V/V$, since the
+The relative variation of volume is small,
+(b) find the restoring force acting on the piston, retaining only linear-order terms in
 y,
-(c) determine $\gamma$ in function of the time of movement of the hull and the data provided in the problem.
+(c) determine $\gamma$ as a function of the piston's movement period and the data provided in the problem.
 
 **Topic:** [[Thermodynamics]], [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
@@ -796,7 +673,7 @@ y,
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="OBF 2014 — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/mirror,object/gear,object/disk"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="OBF 2014 — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/mirror,object/gear,object/disk,topic/geometric-optics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -837,31 +714,13 @@ determine a velocidade da luz encontrada por Fizeau.
 
 <div class="qlang-split" data-lang="it"></div>
 
-11. La prima misurazione della velocità della luce basata su dati non astronomici è stata effettuata dal
-fisico francese Armand H. L. Fizeau nel 1849. La figura mostra un diagramma semplificato dell'apparecchio
-montato da Fizeau. Una fonte luminosa emette un raggio di luce che passa attraverso un divisore di fascia
-specchio semitransparente. Parte della luce è
-La perdita e l'altra parte passa tra i
-Denti di disco denti
-riflessa in uno specchio piano posizionato
-a una distanza L dal guinzaglio. O
-fascia riflessa nello specchio piano ritorna
-la stessa strada e viene osservato in
-O. Il disco, che ha N denti, è quindi,
-si mette a girare e l'osservatore vede la
-immagine intermittente. La misura in cui la
-velocità angolare aumenta le
-le interruzioni diminuiscono. Per una certa
-la velocità angolare $\omega$ della luce riflessa è
-completamente bloccata, cioè
-nessuna luce arriva all'osservatore.
-(a) Determina l'espressione per la
-velocità della luce in termini di
-variabili fornite nel testo.
+11. La prima misura della velocità della luce basata su dati non astronomici fu effettuata dal
+Il fisico francese Armand H. L. Fizeau nel 1849. La figura mostra uno schema semplificato dell'apparato montato da Fizeau. Una sorgente luminosa emette un raggio di luce che passa attraverso un divisore di fascio: uno specchio semitrasparente. Parte della luce va persa e l'altra parte passa tra i denti di un disco dentato, venendo riflessa da uno specchio piano collocato a una distanza L dall'ingranaggio. Il fascio riflesso sullo specchio piano ritorna per lo stesso percorso ed è osservato in O. Il disco, che ha N denti, viene quindi messo in rotazione e l'osservatore vede l'immagine intermittente. Man mano che la velocità angolare aumenta, le interruzioni diminuiscono. Per una certa velocità angolare $\omega$, la luce riflessa viene completamente ostruita, vale a dire che nessuna luce giunge all'osservatore.
+(a) Determina l'espressione per a
+Velocità della luce in termini delle variabili fornite nel testo.
 
-(b) Nell'esperimento di Fizeau il cambio ha avuto 720 denti, la distanza L è stata di 8600 m
-e la velocità angolare con cui l'effetto è stato osservato era di 12,5 rotazioni al secondo. In questo caso,
-determina la velocità della luce trovata da Fizeau.
+(b) Nell'esperimento condotto da Fizeau, l'ingranaggio aveva 720 denti e la distanza L era di 8600 m.
+E la velocità angolare a cui l'effetto è stato osservato era di 12,5 rotazioni al secondo. In questo caso, determina la velocità della luce trovata da Fizeau.
 
 **Topic:** [[Geometric Optics]], [[Newtonian Mechanics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -871,31 +730,13 @@ determina la velocità della luce trovata da Fizeau.
 
 <div class="qlang-split" data-lang="en"></div>
 
-11. The first measurement of the speed of light from non-astronomical data was made by the
-French physicist Armand H. L. Fizeau in 1849. The figure shows a simplified diagram of the apparatus
-It was assembled by Fizeau. A light source emits a beam of light that passes through a beam splitter
-a semi-transparent mirror. Part of the light is
-The other part is lost and the other part is passed between the
-teeth of a toothed disc being
-reflected in a flat mirror positioned
-L distance from the gear. O
-beam reflected in the flat mirror returns
-The same path and is observed in
-O. The disk, which has N teeth, is then,
-Put it on the rotation and the observer sees the
-the intermittent image. As far as the
-angular speed increases the
-interruptions are reduced. For a certain
-angular speed $\omega$ the reflected light is
-completely clogged, i.e.
-No light reaches the observer.
-(a) Determine the expression for the
-speed of light in terms of
-the variables provided for in the text.
+11. The first measurement of the speed of light based on non-astronomical data was carried out by the
+By the French physicist Armand H. L. Fizeau in 1849. The figure shows a simplified diagram of the apparatus assembled by Fizeau. A light source emits a beam of light that passes through a beam splitter—a semi-transparent mirror. Part of the light is lost, and the other part passes between the teeth of a toothed disk and is reflected by a plane mirror positioned at a distance L from the gear. The beam reflected by the plane mirror returns along the same path and is observed at O. The disk, which has N teeth, is then set in rotation, and the observer sees an intermittent image. As the angular velocity increases, the interruptions decrease. At a certain angular velocity $\omega$, the reflected light is completely blocked—that is, no light reaches the observer.
+(a) Determine the expression for a
+the speed of light in terms of the variables provided in the text.
 
-(b) In the experiment conducted by Fizeau the gear had 720 teeth, the distance L was 8600 m
-And the angular velocity at which the effect was observed was 12.5 revolutions per second. In this case,
-determine the speed of light found by Fizeau.
+(b) In the experiment conducted by Fizeau, the gear had 720 teeth, and the distance L was 8600 m.
+And the angular velocity at which the effect was observed was 12.5 revolutions per second. In this case, determine the speed of light found by Fizeau.
 
 **Topic:** [[Geometric Optics]], [[Newtonian Mechanics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -905,7 +746,7 @@ determine the speed of light found by Fizeau.
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="OBF 2014 — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/sphere"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="OBF 2014 — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/sphere,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -933,18 +774,8 @@ ponto P e retorne paralelamente ao raio incidente?
 
 <div class="qlang-split" data-lang="it"></div>
 
-12. Al contrario dei materiali non riflessivi che diffondono la luce
-in tutte le direzioni, materiali riflessivi come nastri e pellicole
-I riflettori sono costruiti per riportare la luce direttamente indietro al
-la sua fonte originale. Questo tipo di materiale aiuta ad aumentare la
-visibilità in condizioni di scarsa luminosità. All'inizio del
-La produzione di questo tipo di materiale, le microsfere di vetro erano
-applicate su un fondo argento. Oggi si usa una
-film riflettente prismatico. La figura mostra un raggio di luce se
-diffondendo in aria e incidendo su una sfera semi-risposta con indice di refrazione
-$\sqrt{3}$. Che cosa
-deve essere il rapporto tra la distanza h ($h\neq0$) e il raggio della sfera per far focalizzare questo raggio di luce sul
-punto P e ritorna parallelo al raggio incidente?
+12. A differenza dei materiali non riflettenti che diffondono la luce
+In tutte le direzioni, i materiali riflettenti come le nastro e le pellicole riflettenti sono progettati per restituire la luce direttamente alla sua fonte originale. Questo tipo di materiale aiuta ad aumentare la visibilità in condizioni di scarsa luminosità. All'inizio della produzione di questo tipo di materiale, si applicavano microsfere di vetro su uno sfondo argentato. Oggi si utilizza una pellicola riflettente prismatica. La figura mostra un raggio di luce che si propaga nell'aria e incide su una sfera semi-specchiata con indice di rifrazione $\sqrt{3}$. Quale deve essere il rapporto tra la distanza h ($h\neq0$) e il raggio della sfera affinché questo raggio di luce si focalizzi nel punto P e ritorni parallelamente al raggio incidente?
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Ray Tracing (metodo)|Ray Tracing]], [[Snell's Law (metodo)|Snell's Law]]
@@ -954,18 +785,8 @@ punto P e ritorna parallelo al raggio incidente?
 
 <div class="qlang-split" data-lang="en"></div>
 
-12. Unlike non-reflective materials which scatter light
-in all directions, reflective materials such as tapes and film
-Reflectors are built to return light directly back to the
-its original source. This type of material helps to increase the
-visibility in low light conditions. At the beginning of the
-The production of this type of material, glass micro-spheres were
-applied to a silver background. Nowadays, one uses a
-prismatic reflective film. The figure shows a ray of light if
-propagating in air and impacting a semi-mirrored sphere with refractive index
-$\sqrt{3}$. What
-The ratio of the distance h ($h\neq0$) to the radius of the sphere for this light beam to focus on the
-point P and return parallel to the incident radius?
+12. Unlike non-reflective materials that scatter light
+In all directions, reflective materials such as reflective tapes and films are designed to return light directly back to its original source. This type of material helps increase visibility in low-light conditions. In the early days of producing this type of material, glass microspheres were applied to a silver background. Today, a prismatic reflective film is used. The figure shows a ray of light propagating through air and striking a semi-mirrored sphere with refractive index $\sqrt{3}$. What should the ratio of the distance h ($h\neq0$) to the radius of the sphere be for this ray of light to focus at point P and return parallel to the incident ray?
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Ray Tracing (metodo)|Ray Tracing]], [[Snell's Law (metodo)|Snell's Law]]

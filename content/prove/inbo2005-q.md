@@ -10,6 +10,9 @@ pdf: gare di altri paesi/India/biologia/inbo2005-Q.pdf
 cluster: Meccanica
 n_problemi: '1'
 tags:
+  - topic/conservation-of-energy
+  - topic/thermodynamics
+  - topic/fluid-mechanics
   - kg/prova
   - anno/2005
   - paese/India

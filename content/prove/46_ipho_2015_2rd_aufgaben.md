@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2015 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/cylinder,object/rod"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2015 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/cylinder,object/rod,topic/rotational-dynamics,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -102,10 +102,14 @@ Problema bonus: Con la seguente parte puoi guadagnare 5 punti bonus.
 ![[_attachments/46_IPhO_2015_2Rd_Aufgaben/46_IPhO_2015_2Rd_Aufgaben_p2_f1.png]]
 *double cone on rails, top view*
 <!--fig:end-->
+**Topic:** [[Rotational Dynamics]], [[Newtonian Mechanics]], [[Conservation of Energy]]
+**Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Calculus-Integration (metodo)|Calculus-Integration]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Rod (object)|Rod]]
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2015 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/lens,object/tank-container"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2015 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/lens,object/tank-container,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -127,34 +131,23 @@ way, to the inside of the aquarium wall. (6 pts.)
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Lens (object)|Lens]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Lens (object)|Lens]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1f1l9Og9w9vNzQsgcRFzp6ugbCWdalLnn/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 2 Lens at the Aquarium
-(cfr.
-In un grande acquario cuboideo pieno di acqua c'è un piccolo oggetto luminoso. Il lato piatto di un obiettivo convex piano con distanza focale f è incollato dall'esterno su un muro laterale
-dell'acquario in modo tale che l'oggetto sia sull'asse ottico della lente.
-L'indice di refraczione dell'acqua è di 1,33, quello del materiale dell'obiettivo di 1,50. Entrambi il muro del
-l'acquario e la lente possono essere considerati molto sottili. You may furthermore
-limitarsi a considerare i raggi vicini all'asse ottico.
-2.a) Determinare la posizione di possibili immagini dell'oggetto sull'asse ottico come funzione della posizione dell'oggetto stesso. In each case state whether it is a real
-O virtuale, o verticale o inversa, e un'immagine ingrandita o ridotta. (11 pag.)
-2.b) Calcolare cosa vale la distanza dell'immagine e la taglia di ingrandimento quando la distanza dell'oggetto è pari a 2,5 volte la distanza focale f. (3 punti)
-2.c) Per il caso in cui il lente sia glued, effettuare la considerazione da parte 2.b)
-Come, all'interno del muro dell'acquario. (6 punti)
+Problema 2: Lente nell'acquario (20 punti). In un grande acquario cuboidale pieno d'acqua si trova un piccolo oggetto luminoso. La faccia piana di una lente piano-convessa avente distanza focale f è incollata, dall'esterno, su una parete laterale dell'acquario in modo che l'oggetto si trovi sull'asse ottico della lente. L'indice di rifrazione dell'acqua è 1,33, quello del materiale della lente è 1,50. Sia la parete dell'acquario sia la lente possono essere considerate molto sottili. Inoltre, si può limitarsi a considerare i raggi vicini all'asse ottico. 2.a) Determinare la posizione delle possibili immagini dell'oggetto sull'asse ottico in funzione della posizione dell'oggetto stesso. In ciascun caso, indicare se l'immagine è reale o virtuale, diritta o invertita, ingrandita o ridotta. (11 punti) 2.b) Calcolare quali valori assumono la distanza dell'immagine e l'ingrandimento quando la distanza dell'oggetto è pari a 2,5 volte la distanza focale f. (3 punti) 2.c) Effettuare la stessa analisi della parte 2.b) nel caso in cui la lente sia incollata, in modo analogo, all'interno della parete dell'acquario. (6 punti)
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Lens (object)|Lens]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Lens (object)|Lens]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1f1l9Og9w9vNzQsgcRFzp6ugbCWdalLnn/view)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2015 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/heat-engine,object/tank-container"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2015 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/heat-engine,object/tank-container,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -190,48 +183,23 @@ $-18{,}0\ ^\circ\text{C}$. (5 pts.)
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
-**Objects:** [[Heat Engine (object)|Heat Engine]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Heat Engine (object)|Heat Engine]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1f1l9Og9w9vNzQsgcRFzp6ugbCWdalLnn/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 3 riscaldamento con un freezer del petto
-(25 punti)
-Peter, Paul e Petra sono in vacanza in una piccola cabina di log. All'arrivo alla cabina
-Fa freddo. Fortunatamente, possono riscaldare rapidamente l'interno a un conforto
-temperatura con il forno. Si chiedono cosa avrebbero fatto se il forno non fosse stato lì.
-Poi notano il freezer del torace nella cabina . . .
-Prendi il pensiero dei tre vacanzieri e immagina la seguente situazione:
-Una solitaria cabina di tronchi ben isolata si trova in una regione dove il sole non brilla
-e la temperatura esterna è costante a $5{,}0\ ^\circ\text{C}$. La cabina è vuota, tranne che per un freezer full chest.
-il cui interno è mantenuto a una temperatura costante di $-18{,}0\ ^\circ\text{C}$. Per mezzo del freezer del petto
-la cabina è "riscalda" a una temperatura di $6{,}5\ ^\circ\text{C}$. Supponiamo che il freezer del petto funziona come
-- Una pompa di calore ideale.
-Quando il congelatore viene preso fuori e spento, il suo contenuto si riscalda lentamente. A
-Un quarto d'ora dopo lo spegnimento, la temperatura del contenuto è ancora $-12{,}4\ ^\circ\text{C}$, mezzo un
-ora dopo aver spento $-8{,}1\ ^\circ\text{C}$. Supponiamo per semplicità che la temperatura del
-contenuto è lo stesso ovunque e che la capacità di calore del freezer completo è circa $80\ \text{kJ K}^{-1}$.
-3. (a) Determine what temperature would approximately be established in the cabin after a longer time
-se un secondo, identico frigorifero del petto sono stati operati nella cabina simultaneamente con il primo.
-Le temperature interne dei freezer del torace dovrebbero rimanere costanti a $-18{,}0\ ^\circ\text{C}$.
-(13 pag.)
-3.b) Calcolare approssimativamente, per entrambi i casi, la potenza elettrica
-preso dal frigorifero del petto. (7 punti)
-3.c) Estimare cosa può essere stabilito dopo un periodo di tempo più lungo
-se viene utilizzato un freezer più grande che funziona nello stesso modo di quelli considerati finora,
-che è similarly well insulated and that similarly has a constant internal temperature of
-$-18{,}0\ ^\circ\text{C}$. (cfr.
+Problema 3 Riscaldamento con un congelatore a baule (25 punti) Peter, Paul e Petra sono in vacanza in una piccola baita di tronchi. Al loro arrivo alla baita, fa piuttosto freddo. Fortunatamente, possono riscaldare rapidamente l'interno fino a raggiungere una temperatura confortevole con la stufa. Si chiedono cosa avrebbero fatto se la stufa non ci fosse stata. Poi notano il congelatore a baule nella baita... Sviluppa ulteriormente il ragionamento dei tre vacanzieri e immagina la seguente situazione: una baita di tronchi solitaria e ben isolata si trova in una regione dove il sole non splende e la temperatura esterna rimane costante a $5{,}0\ ^\circ\text{C}$. La baita è vuota, tranne che per un congelatore a baule pieno, il cui interno è mantenuto a una temperatura costante di $-18{,}0\ ^\circ\text{C}$. Grazie al congelatore a baule, la baita viene "riscaldata" fino a raggiungere una temperatura di $6{,}5\ ^\circ\text{C}$. Si assuma che il congelatore a baule funzioni come una pompa di calore ideale. Quando il congelatore viene portato all'esterno e spento, il suo contenuto si riscalda lentamente. Un quarto d'ora dopo lo spegnimento, la temperatura del contenuto è ancora $-12{,}4\ ^\circ\text{C}$; mezz'ora dopo lo spegnimento, è $-8{,}1\ ^\circ\text{C}$. Per semplicità, si assuma che la temperatura del contenuto sia la stessa ovunque e che la capacità termica del congelatore pieno sia circa $80\ \text{kJ K}^{-1}$. 3.a) Determina quale temperatura si stabilirebbe approssimativamente nella baita dopo un tempo più lungo se un secondo congelatore a baule identico venisse fatto funzionare nella baita contemporaneamente al primo. Le temperature interne dei congelatori a baule dovrebbero rimanere costanti a $-18{,}0\ ^\circ\text{C}$. (13 punti) 3.b) Calcola approssimativamente, per entrambi i casi, la potenza elettrica assorbita dal congelatore a baule o dai congelatori a baule. (7 punti) 3.c) Stima quale temperatura massima della baita si possa raggiungere dopo un tempo più lungo se si utilizzasse un congelatore a baule più grande che funzioni nello stesso modo di quelli finora considerati, cioè che sia altrettanto ben isolato e che abbia anch'esso una temperatura interna costante di $-18{,}0\ ^\circ\text{C}$. (5 punti)
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
-**Objects:** [[Heat Engine (object)|Heat Engine]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Heat Engine (object)|Heat Engine]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1f1l9Og9w9vNzQsgcRFzp6ugbCWdalLnn/view)
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="IPhO 2015 — Quesito 4" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/bubble,object/pipe-tube,object/rope-string,object/wire"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="IPhO 2015 — Quesito 4" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/bubble,object/pipe-tube,object/rope-string,object/wire,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -287,61 +255,16 @@ they are easy to follow.
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Error Propagation (competenza)|Error Propagation]]
-**Objects:** [[Bubble (object)|Bubble]], [[Pipe/Tube (object)|Pipe/Tube]], [[Rope/String (object)|Rope/String]], [[Wire (object)|Wire]]
+**Objects:** [[Bubble (object)|Bubble]], [[Pipe-Tube (object)|Pipe/Tube]], [[Rope-String (object)|Rope/String]], [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1f1l9Og9w9vNzQsgcRFzp6ugbCWdalLnn/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 4 Problema sperimentale - Tensione superficiale
-(punto 30)
-(idea: Axel Boeltzig)
-In questo problema si deve determinare la tensione di superficie di una soluzione di una bolla di sapone in tre diversi
-- Le mie vie. La superficie di tensione $\sigma$ è definita attraverso il lavoro $\Delta W$ che deve essere applicato
-per aumentare una superficie del liquido da $\Delta A$. Così $\sigma = \dfrac{\Delta W}{\Delta A}$.
-Una semplice soluzione di sapone e bolla può essere fatta con acqua, liquido e zucchero in massa 8:1:1.
-Potresti anche usare un'altra soluzione di soap bubble. In ogni caso,
-State la ricetta che avete usato.
-Oltre alla soluzione di soap-bubble, puoi usare i seguenti materiali per sperimentare:
-una scala di cucina, un stopwatch, una catena, un righello, un'asta, un filo, un filo metallico, una canna da bere e
-altri tipici oggetti domestici.
-Bubble di sapone
-Con una canna da bere precedentemente immersa nella soluzione di bolle di sapone, le bolle di sapone possono essere facilmente prodotte. Su una superficie umida, forme di bolle di sapone emisferiche.
-Se uno perfora una bolla come questa con uno straw, l'aria scorre. L'esordio dell'aria è
-descritto a una buona approssimazione dalla legge di Hagen-Poiseuille, secondo la quale il volume flow $\dot{V}$,
-i.e. il volume di gas che scorre per unità di tempo, è dato da
-$$\dot{V} = \frac{\pi \cdot r^4}{8 \cdot \eta} \cdot \frac{\Delta p}{\ell}.$$
-Qui r e $\ell$ indicano il raggio e la lunghezza della canna rispettivamente, $\Delta p$ la differenza di pressione tra i due
-il cui punto di fine e $\eta$ la viscosità di aria, che a $20\ ^\circ\text{C}$ ha un valore di $\eta = 18{,}2 \cdot 10^{-6}\ \text{Pa s}$.
-Si può assumere un'incertezza dell'1% per il valore della viscosità. La viscosità aumenta con
-temperatura di circa 0,27% per $^\circ\text{C}$.
-4. (a) Sosteni che il tempo per rilasciare completamente l'aria da una bolla di sapone è proporzionale al
-Quarta potenza del suo raggio iniziale. In questo modo, determinare sperimentalmente
-la tensione superficiale della soluzione di bolla di sapone. (11 pag.)
-Catenario
-Se le estremità di una catena sono tenute fisse, un catenario forma come un
-- Il risultato della gravità. Se il
-chain encloses a soap surface, this shape changes
-a causa dell'influenza della tensione superficiale.
-In determinate condizioni la catena forma una forma triangolare, come descritto nella figura adiacente.
-4.b) Usando questa configurazione, determinare sperimentalmente la tensione superficiale della soluzione di soap bubble. (8 p.)
-Nota: se la catena che utilizzi è troppo leggera
-per determinare la sua massa accuratamente con la scala della cucina,
-tu puoi anche determinarlo con un equilibrio di laboratorio, ad esempio: at
-scuola.
-Fig. 2: Sketch of a hanging chain without (solid) and with enclosed soap film (dashed).
-Misurazione della forza
-Seguendo la sua definizione, la tensione di superficie può anche essere determinata indagando una forza.
-4.c) Determina la tensione superficiale della soluzione di soap-bubble, il più direttamente possibile, con una configurazione sperimentale appropriata. (9, p.
-Comparare e discutere
-4.d) Compare i risultati e le incertezze ottenute nei tre esperimenti per il
-la tensione superficiale della soluzione di bolla di sapone. - 2 punti
-Nota generale
-In tutte le parti, descrivere le vostre considerazioni preliminari teoriche e approssimazioni applicate, le configurazioni sperimentali utilizzate, la procedura sperimentale e l'evaluation in modo tale che
-sono facili da seguire.
+Problema 4 Problema sperimentale - Tensione superficiale (30 punti) (Idea: Axel Boeltzig) In questo problema si deve determinare la tensione superficiale di una soluzione per bolle di sapone in tre modi diversi. La tensione superficiale $\sigma$ è definita tramite il lavoro $\Delta W$ che deve essere applicato per aumentare di $\Delta A$ una superficie del liquido. Pertanto $\sigma = \dfrac{\Delta W}{\Delta A}$. Una semplice soluzione per bolle di sapone può essere preparata con acqua, detersivo per piatti e zucchero nel rapporto di massa 8:1:1. Si può anche utilizzare un'altra soluzione per bolle di sapone. In ogni caso, indicare la ricetta utilizzata. Oltre alla soluzione per bolle di sapone, per gli esperimenti si possono utilizzare i seguenti materiali: una bilancia da cucina, un cronometro, una catena, un righello, un'asta, del filo, del filo metallico, cannucce e altri oggetti tipici di uso domestico. Bolle di sapone Con una cannuccia precedentemente immersa nella soluzione per bolle di sapone, si possono facilmente produrre bolle di sapone. Su una superficie umida si formano bolle di sapone emisferiche. Se si perfora una tale bolla con una cannuccia, l'aria fuoriesce. La fuoriuscita dell'aria è descritta, con buona approssimazione, dalla legge di Hagen-Poiseuille, secondo cui la portata volumetrica $\dot{V}$, cioè il volume di gas che fuoriesce per unità di tempo, è data da $$\dot{V} = \frac{\pi \cdot r^4}{8 \cdot \eta} \cdot \frac{\Delta p}{\ell}.$$. Qui r e $\ell$ indicano rispettivamente il raggio e la lunghezza della cannuccia, $\Delta p$ la differenza di pressione tra le sue estremità e $\eta$ la viscosità dell'aria, che a $20\ ^\circ\text{C}$ ha il valore $\eta = 18{,}2 \cdot 10^{-6}\ \text{Pa s}$. Si può assumere un'incertezza del 1% per il valore della viscosità. La viscosità aumenta con la temperatura di circa lo 0,27% per $^\circ\text{C}$. 4.a) Dimostrare che il tempo necessario per far uscire completamente l'aria da una bolla di sapone è proporzionale alla quarta potenza del suo raggio iniziale. In questo modo, determinare sperimentalmente la tensione superficiale della soluzione per bolle di sapone. (11 punti) Catenaria Se le estremità di una catena sono tenute fisse, a causa della gravità si forma una catenaria. Se la catena racchiude una superficie di sapone, questa forma cambia per l'influenza della tensione superficiale. In certe condizioni la catena assume una forma triangolare, come illustrato nella figura adiacente. 4.b) Utilizzando questa configurazione, determinare sperimentalmente la tensione superficiale della soluzione per bolle di sapone. (8 punti) Nota: se la catena utilizzata è troppo leggera per determinarne con precisione la massa con la bilancia da cucina, si può determinare anche con una bilancia da laboratorio, ad esempio a scuola. Fig. 2: Schizzo di una catena sospesa senza (linea continua) e con pellicola di sapone racchiusa (linea tratteggiata). Misurazione della forza Secondo la sua definizione, la tensione superficiale può essere determinata anche studiando una forza. 4.c) Determina la tensione superficiale della soluzione per le bolle di sapone nel modo più diretto possibile, utilizzando una configurazione sperimentale adeguata. (9 punti.) Confronto e discussione 4.d) Confronta i risultati e le incertezze ottenuti nei tre esperimenti relativi alla tensione superficiale della soluzione per le bolle di sapone. (2 punti.) Note generali In tutte le parti, descrivi le tue considerazioni teoriche preliminari e le approssimazioni adottate, le configurazioni sperimentali utilizzate, la procedura sperimentale e la valutazione in modo tale che siano facili da seguire.
 
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Error Propagation (competenza)|Error Propagation]]
-**Objects:** [[Bubble (object)|Bubble]], [[Pipe/Tube (object)|Pipe/Tube]], [[Rope/String (object)|Rope/String]], [[Wire (object)|Wire]]
+**Objects:** [[Bubble (object)|Bubble]], [[Pipe-Tube (object)|Pipe/Tube]], [[Rope-String (object)|Rope/String]], [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1f1l9Og9w9vNzQsgcRFzp6ugbCWdalLnn/view)

@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2017 · Fase 2 · Livello III — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Elettromagnetismo,object/block,object/inclined-plane,object/spring"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2017 · Fase 2 · Livello III — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Elettromagnetismo,object/block,object/inclined-plane,object/spring,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -37,14 +37,10 @@ da velocidade do bloco: $V_1 = 4$ m/s, na subida e $V_2 = 3$ m/s, na descida. De
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 1 (esclusiva per la prima elementare) - La figura seguente mostra un
-un esperimento ludico che consente di lanciare un blocco, partendo dalla base di un
-piano inclinato di $30^\circ$, con la spinta effettuata da un sistema a molla. Um
-sensore di velocità installato vicino alla base di questo piano registra i valori
-di velocità del blocco: $V_1 = 4$ m/s in salita e $V_2 = 3$ m/s in discesa. Determina
+Domanda 1 (esclusiva per gli studenti del 1° anno) - La figura sottostante mostra un esperimento ludico che consente di lanciare un blocco, partendo dalla base di un piano inclinato di $30^\circ$, con l'impulso fornito da un sistema a molle. Un sensore di velocità installato vicino alla base di questo piano registra i valori della velocità del blocco: $V_1 = 4$ m/s in salita e $V_2 = 3$ m/s in discesa. Determina
 
-- **A.** il coefficiente di attrito tra il blocco e il piano, se esistente.
-- **B.** la distanza d, in metri, percorsa dal blocco in salita di piano.
+- **A.** o coefficiente di attrito tra il blocco e il piano, qualora esista.
+- **B.** la distanza d, in metri, percorsa dal blocco nella salita del piano.
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -54,14 +50,10 @@ di velocità del blocco: $V_1 = 4$ m/s in salita e $V_2 = 3$ m/s in discesa. Det
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 1 (exclusive to first-year students) - The figure below shows a
-A playful experiment that allows the launch of a block from the base of a
-slope $30^\circ$, with the thrust of a spring system. Um
-Speed sensor installed near the base of this plane records the values
-The speed of the block: $V_1 = 4$ m/s, in the ascending and $V_2 = 3$ m/s, in the descending phase. Determine
+Question 1 (exclusive to 1st-year students) - The figure below shows a playful experiment that allows a block to be launched from the base of an inclined plane of $30^\circ$, with the push provided by a spring system. A speed sensor installed near the base of this plane records the block's speed values: $V_1 = 4$ m/s on the way up and $V_2 = 3$ m/s on the way down. Determine
 
-- **A** the friction coefficient between the block and the plane, if any.
-- **B** distance d, in metres, travelled by the block as it ascends the plane.
+- **A.** or the coefficient of friction between the block and the plane, if any.
+- **B.** the distance d, in meters, traveled by the block while ascending the plane.
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -71,7 +63,7 @@ The speed of the block: $V_1 = 4$ m/s, in the ascending and $V_2 = 3$ m/s, in th
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2017 · Fase 2 · Livello III — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Elettromagnetismo,object/sphere,object/pipe-tube"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2017 · Fase 2 · Livello III — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Elettromagnetismo,object/sphere,object/pipe-tube,topic/conservation-of-energy,topic/conservation-of-momentum,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -90,39 +82,43 @@ repouso e a massa $m_2$ atinja o outro extremo do tubo.
 **Topic:** [[Conservation of Energy]], [[Conservation of Momentum]], [[Newtonian Mechanics]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Sphere (object)|Sphere]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Sphere (object)|Sphere]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1x6B8LO7mg8iCzmzMGfwvnTumRippAV4D/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quesito 2  Una sfera di massa $m_1$ è abbandonata a una altezza h, come
-illustrare la figura. La sfera $m_1$ entra in un tubo circolare e percorre il percorso del
-il tubo, fino a colpire elasticamente con un'altra sfera di massa $m_2$ a riposo.
-Il problema è che, se si tratta di un'organizzazione che non è stata
+Domanda 2 – Una sfera di massa $m_1$ viene lasciata cadere da un'altezza h, come illustrato nella figura. La sfera $m_1$ entra in un tubo circolare e, percorrendo il tragitto all'interno del tubo, va a collidere elasticamente con un'altra sfera di massa $m_2$, in quiete. Trascurando ogni forma di attrito nonché le dimensioni delle sfere, si chiede
 
 a) giustificare i principi fisici delle leggi di conservazione presenti in questa
 situazione
-b) determinare il valore di h in modo tale che, in collisione, la massa $m_1$ entra in
-il resto e la massa $m_2$ raggiunge l'altra estremità del tubo.
+b) determinare il valore di h tale che, nell'urto, la massa $m_1$ entri in
+Il riposo e la massa $m_2$ raggiungono l'altra estremità del tubo.
 
 **Topic:** [[Conservation of Energy]], [[Conservation of Momentum]], [[Newtonian Mechanics]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Sphere (object)|Sphere]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Sphere (object)|Sphere]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1x6B8LO7mg8iCzmzMGfwvnTumRippAV4D/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Problem 2** – A sphere of mass $m_1$ is released from a height h, as shown in the figure. The sphere $m_1$ enters a circular tube and travels along the tube's path until it collides elastically with another sphere of mass $m_2$ at rest.
-Neglecting all friction as well as the dimensions of the spheres, it is asked to
+Question 2 – A sphere of mass $m_1$ is released from a height h, as illustrated in the figure. Sphere $m_1$ enters a circular tube and travels along the tube until it collides elastically with another sphere of mass $m_2$ that is at rest. Ignoring all friction as well as the dimensions of the spheres, it is required
 
-a) justify the physical principles of the conservation laws present in this situation
-b) determine the value of h such that in the collision, the mass $m_1$ comes to rest and the mass $m_2$ reaches the other end of the tube.
+a) justify the physical principles of the conservation laws present in this
+situation
+b) determine the value of h such that, during the collision, the mass $m_1$ enters
+Rest, and the mass $m_2$ reaches the other end of the tube.
+
+**Topic:** [[Conservation of Energy]], [[Conservation of Momentum]], [[Newtonian Mechanics]]
+**Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Sphere (object)|Sphere]], [[Pipe-Tube (object)|Pipe/Tube]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1x6B8LO7mg8iCzmzMGfwvnTumRippAV4D/view)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2017 · Fase 2 · Livello III — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Elettromagnetismo,object/manometer"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2017 · Fase 2 · Livello III — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Elettromagnetismo,object/manometer,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -145,15 +141,29 @@ deste líquido em $\text{g/cm}^3$.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quesito 3 - L'esperimento di Torricelli misurò, in modo pionieristico, la pressione atmosferica normale, a cui si attribuisce il valore di 1 atm. In tale esperimento l'aria equilibrava una colonna di 76 cm quando si utilizzò il mercurio, come mostra la figura 1 qui sotto. Ripetendo tale esperimento, al livello del mare, si constatò che l'aria equilibra la colonna di 50 cm di un altro liquido (figura 2). Determina la densità di questo liquido in $\text{g/cm}^3$.
+Domanda 3 - L'esperimento di Torricelli misurò, in modo pionieristico, la pressione atmosferica normale, alla quale si attribuisce il valore di 1 atm. In tale esperimento, utilizzando il mercurio, l'aria equilibrava una colonna di 76 cm, come mostra la figura 1 qui sotto. Ripetendo tale esperimento al livello del mare, si è constatato che l'aria equilibra una colonna di 50 cm di un altro liquido (figura 2). Determinate la densità di questo liquido in $\text{g/cm}^3$.
+
+**Topic:** [[Fluid Mechanics]]
+**Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Manometer (object)|Manometer]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1x6B8LO7mg8iCzmzMGfwvnTumRippAV4D/view)
+**Risposta:** **20 g/cm³** \* · *risposta dubbia: dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 3 - Torricelli's Experiment measured, in a pioneering way, the normal atmospheric pressure, to which the value of 1 atm is attributed. In such an experiment the air balanced a column of 76 cm when mercury was used, as shown in figure 1 below. Repeating such an experiment, at sea level, it was found that the air balances the column of 50 cm of another liquid (figure 2). Determine the density of this liquid in $\text{g/cm}^3$.
+Question 3 - Torricelli's Experiment was the first to measure normal atmospheric pressure, which is assigned a value of 1 atm. In that experiment, when mercury was used, the air balanced a column 76 cm high, as shown in Figure 1 below. When this experiment was repeated at sea level, it was found that the air balanced a 50 cm column of another liquid (Figure 2). Determine the density of this liquid in $\text{g/cm}^3$.
+
+**Topic:** [[Fluid Mechanics]]
+**Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Manometer (object)|Manometer]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1x6B8LO7mg8iCzmzMGfwvnTumRippAV4D/view)
+**Answer:** **20 g/cm³** \* · *doubtful answer: deduced, not official*
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2017 · Fase 2 · Livello III — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Elettromagnetismo,object/battery,object/resistor"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2017 · Fase 2 · Livello III — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Elettromagnetismo,object/battery,object/resistor,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -179,16 +189,12 @@ PARTE II – QUESTÕES DE RESPOSTA ABERTA
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 4  Il circuito semplificato della figura identifica il collegamento delle lampe
-dei fari e del CD player di una macchina da viaggio. La batteria ha una tensione utile
-di $12$ V e la potenza elettrica utilizzata per ogni faro è di $0{,}24$ W, come indicato in figura
-- Sotto. Sapendo che il corrente elettrica sul CD-Player è doppio del corrente di
-ogni faro, determinare
+Domanda 4 – Il circuito semplificato della figura mostra il collegamento delle lampade dei fari e di un lettore CD di un'automobile. La batteria ha una tensione utile di $12$ V e la potenza elettrica utilizzata in ciascun faro è di $0{,}24$ W, come mostrato nella figura sottostante. Sapendo che la corrente elettrica nel lettore CD è il doppio della corrente di ciascun faro, determina
 
-- **A.** resistenza elettrica dell'associazione, in ohms
-- **B.** la potenza elettrica utilizzata nel CD Player in wats.
+- **A.** la resistenza elettrica dell'associazione, in ohm
+- **B.** la potenza elettrica utilizzata nel lettore CD, in watt.
 
-PARTE II  Domande di risposta aperte
+PARTE II – DOMANDE A RISPOSTA APERTA
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
@@ -198,16 +204,12 @@ PARTE II  Domande di risposta aperte
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 4  The simplified circuit in the figure identifies the connection of the lamps
-The headlights and a CD player from a pickup truck. The battery has a useful voltage
-of $12$ V and the electrical power used in each headlamp is $0{,}24$ W, as shown in Figure
-Down there. Knowing that the electric current on the CD-Player is twice the current of the
-Each headlamp shall be
+Question 4 – The simplified circuit in the figure shows the wiring of the headlight bulbs and of a CD player in a passenger car. The battery has a usable voltage of $12$ V, and the electrical power consumed by each headlight is $0{,}24$ W, as shown in the figure below. Given that the electric current in the CD player is twice the current in each headlight, determine
 
-- **A** the electrical resistance of the combination in ohms
-- **B.** the electrical power used in the CD Player in wats.
+- **A.** the electrical resistance of the combination, in ohms
+- **B.** the electrical power used by the CD player, in watts.
 
-Part II  Questions for an open answer
+PART II – OPEN-RESPONSE QUESTIONS
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
@@ -217,7 +219,7 @@ Part II  Questions for an open answer
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2017 · Fase 2 · Livello III — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Elettromagnetismo,object/mirror"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2017 · Fase 2 · Livello III — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Elettromagnetismo,object/mirror,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -242,15 +244,11 @@ b) a velocidade da imagem.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Question 5  Un oggetto puntal si muove a velocità costante di 10 m/s,
-avvicinandosi al vertice (V) di uno specchio concavo la cui distanza focale è di 10
-cm, come illustrato nella figura seguente. In un istante, passa attraverso il punto A,
-situato a 10 cm dal centro di curvatura dello specchio, con una velocità $v = 10$
-cm/s. Determina
+Domanda 5 – Un oggetto puntiforme si sposta con velocità costante di 10 m/s, avvicinandosi al vertice (V) di uno specchio concavo la cui distanza focale vale 10 cm, come illustra la figura seguente. In un dato istante, esso passa per il punto A, situato a 10 cm dal centro di curvatura dello specchio, con una velocità di $v = 10$ cm/s. Determina
 
-a) la posizione dell'immagine rispetto alla verticale dello specchio quando l'oggetto è
-passa attraverso il punto A.
-b) velocità dell'immagine.
+a) la posizione dell'immagine, rispetto al vertice dello specchio, quando l'oggetto
+Passa per il punto A.
+b) la velocità dell'immagine.
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Ray Tracing (metodo)|Ray Tracing]]
@@ -260,15 +258,11 @@ b) velocità dell'immagine.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 5  A point object moves at a constant speed of 10 m/s,
-approaching the vertex (V) of a concave mirror whose focal length is 10
-cm, as shown in the following figure. At a given moment, it passes through point A,
-located 10 cm from the mirror's center of curvature, at $v = 10$
-cm/s. Determine
+Question 5 – A point object moves with a constant speed of 10 m/s, approaching the vertex (V) of a concave mirror whose focal length is 10 cm, as illustrated in the following figure. At a given instant, it passes through point A, which is located 10 cm from the center of curvature of the mirror, with a speed of $v = 10$ cm/s. Determine
 
-(a) the position of the image in relation to the apex of the mirror when the object is
-passes through point A.
-(b) the image speed.
+a) the position of the image relative to the vertex of the mirror when the object
+Passes through point A.
+b) the speed of the image.
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Ray Tracing (metodo)|Ray Tracing]]
@@ -278,7 +272,7 @@ passes through point A.
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2017 · Fase 2 · Livello III — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Elettromagnetismo"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2017 · Fase 2 · Livello III — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Elettromagnetismo,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -301,13 +295,7 @@ luminosa vermelha.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 6  Tra un Sniper e il disarmo
-una lampada rossa di una pompa, si ha una lamina di vetro trasparente,
-come riportato di seguito. Supponiamo, ipoteticamente, che il vetro abbia 2 cm di
-spessore e rigidità pari a 1,5 per la luce rossa. Determina il
-spostamento verticale del fucile parallelo alla linea di riferimento, mostrato in
-Figura qui sotto, così che lo Sniper possa disarmarla con il suo bersaglio
-- Un'aria rossa.
+Domanda 6 – Tra un cecchino (tiratore d'élite, franco tiratore) e lo smagnetizzatore luminoso rosso di una bomba, si trova una lama di vetro trasparente, come mostrato nella figura sottostante. Si ammetta, ipoteticamente, che il vetro abbia uno spessore di 2 cm e un indice di rifrazione pari a 1,5 per la luce rossa. Determina lo spostamento verticale del fucile, che è parallelo alla linea di riferimento mostrata nella figura sottostante, affinché il cecchino riesca a smagnetizzare la bomba con il suo mirino luminoso rosso.
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]]
@@ -317,13 +305,7 @@ Figura qui sotto, così che lo Sniper possa disarmarla con il suo bersaglio
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 6  Between a sniper and disarmament
-a red-lighted pump, you have a clear glass blade,
-as shown below. Assume, hypothetically, that the glass has 2 cm of
-thickness and refraction equal to 1,5 for red light. Determine the
-vertical displacement of the rifle parallel to the reference line, shown in
-Figure below, so that the sniper can disarm the bomb with his target.
-bright red.
+Question 6 – Between a Sniper (elite marksman, sniper) and the red optical fuse of a bomb, there is a sheet of transparent glass, as shown in the figure below. Hypothetically, assume that the glass is 2 cm thick and has a refractive index of 1.5 for red light. Determine the vertical displacement of the rifle parallel to the reference line shown in the figure below, so that the Sniper can defuse the bomb using their red optical sight.
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]]
@@ -333,7 +315,7 @@ bright red.
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2017 · Fase 2 · Livello III — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Elettromagnetismo,object/resistor,object/capacitor,object/battery"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2017 · Fase 2 · Livello III — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Elettromagnetismo,object/resistor,object/capacitor,object/battery,topic/circuits,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -354,11 +336,7 @@ energia armazenada no capacitor
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 7  Il circuito di sotto contiene resistori, generatori, ricevitori e un
-un capacitore che interconnette le reti formate. Ogni rete è terraficata
-per ridurre il potenziale elettrico del punto di atterraggio a zero,
-secondo la convenzione adottata come riferimento. In questo caso, la
-energia conservata nel condensatore
+Domanda 7 – Il circuito sottostante contiene resistori, generatori, ricevitori e un condensatore che collega tra loro le maglie formate. Ogni maglia è messa a terra proprio affinché il potenziale elettrico nel punto di messa a terra sia nullo, secondo la convenzione adottata come riferimento. In questa situazione, determina l'energia immagazzinata nel condensatore.
 
 **Topic:** [[Circuits]], [[Electrostatics]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Electric Potential Method (metodo)|Electric Potential Method]]
@@ -368,11 +346,7 @@ energia conservata nel condensatore
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 7  The circuit below contains resistors, generators, receivers and a
-a capacitor that connects the shaped mesh. Every mesh is grounded
-just so that the electrical potential at the landing point is zero,
-as the Convention adopted as a reference. In this situation, it is the
-energy stored in the capacitor
+Question 7 – The circuit below contains resistors, voltage sources, loads, and a capacitor that interconnects the loops formed. Each loop is grounded specifically so that the electrical potential at the grounding point is zero, in accordance with the convention adopted as a reference. In this situation, determine the energy stored in the capacitor.
 
 **Topic:** [[Circuits]], [[Electrostatics]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Electric Potential Method (metodo)|Electric Potential Method]]
@@ -382,7 +356,7 @@ energy stored in the capacitor
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2017 · Fase 2 · Livello III — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Elettromagnetismo,object/rod"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2017 · Fase 2 · Livello III — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Elettromagnetismo,object/rod,topic/special-relativity"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -405,30 +379,22 @@ da Barra. Determine o valor de $V$ em função de $c$, $\alpha$ e $\beta$.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 8  I schemi che seguono rappresentano due situazioni di una barra
-di cui sopra:
-con velocità $V$ vicino alla velocità ($c$) della luce nel vuoto, e parallela all'asse x.
-Il punto di riferimento a riposo osserva che la barra forma con l'asse x un angolo $\alpha$,
-mentre l'osservatore in movimento osserva un angolo $\beta$ per l'inclinazione
-- La Bar. Determina il valore di $V$ per $c$, $\alpha$ e $\beta$.
+Domanda 8 – Gli schemi sottostanti rappresentano due situazioni di una barra prismatica osservate da un sistema di riferimento a riposo e da un altro in moto con velocità $V$ prossima alla velocità ($c$) della luce nel vuoto e parallela all'asse x. Il sistema di riferimento a riposo osserva che la barra forma con l'asse x un angolo $\alpha$, mentre l'osservatore in moto osserva un angolo $\beta$ per l'inclinazione della barra. Determina il valore di $V$ in funzione di $c$, $\alpha$ e $\beta$.
 
 **Topic:** [[Special Relativity]]
 **Metodi:** [[Lorentz Transformation (metodo)|Lorentz Transformation]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1x6B8LO7mg8iCzmzMGfwvnTumRippAV4D/view)
+**Risposta:** **c√(1-tan²α/tan²β)** \* · *risposta dubbia: dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 8  The diagrams below represent two situations of a bar
-prismatic observed by one reference frame at rest and by another reference frame in motion
-with a speed $V$ near the speed ($c$) of light in vacuum, and parallel to the x-axis.
-The reference at rest notes that the bar forms an angle $\alpha$ with the x-axis,
-whereas the moving observer observes an angle $\beta$ to the slope
-The Bar. Determine the value of $V$ as a function of $c$, $\alpha$ and $\beta$.
+Question 8 – The diagrams below represent two situations of a prismatic bar as observed from one reference frame at rest and from another reference frame moving with a speed $V$ close to the speed ($c$) of light in a vacuum and parallel to the x-axis. The reference frame at rest observes that the bar makes an angle $\alpha$ with the x-axis, whereas the observer in motion observes an angle $\beta$ for the inclination of the bar. Determine the value of $V$ in terms of $c$, $\alpha$, and $\beta$.
 
 **Topic:** [[Special Relativity]]
 **Metodi:** [[Lorentz Transformation (metodo)|Lorentz Transformation]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1x6B8LO7mg8iCzmzMGfwvnTumRippAV4D/view)
+**Answer:** **c√(1-tan²α/tan²β)** \* · *doubtful answer: deduced, not official*

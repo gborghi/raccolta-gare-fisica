@@ -48,25 +48,25 @@ Considera un condensatore piano con armature parallele, come in Figura 1. L'area
 
 <div class="qlang-split" data-lang="en"></div>
 
-In this problem, we discuss a simplified model of accelerometer designed to activate the car airbag in the event of a collision. The aim is to build an electromechanical system so that when the acceleration exceeds a certain limit one of the system's electrical parameters, such as the voltage between two points in the circuit, exceeds a certain threshold value and the air bag is activated.
+In this problem, we discuss a simplified model of an accelerometer designed to activate car airbags in the event of a collision. The aim is to build an electromechanical system such that, when the acceleration exceeds a certain limit, one of the system's electrical parameters—such as the voltage between two points in the circuit—exceeds a certain threshold value and, consequently, the airbag is activated.
 
-Note: In this problem do not consider gravity.
+**Note:** In this problem, do not take gravity into account.
 
-Consider a flat capacitor with parallel armor, as in Figure 1. The area of each armor is $A$ and the distance between them is $d$, much smaller than the size of the two armor. One armor is attached to one wall by means of a constantly elastic spring $k$, while the other armor is fixed. When the distance between the frames is $d$ the spring is neither compressed nor stretched; in other words, in this situation no force is applied to the spring. For the dielectric constant of the air between the armor, you can take the vacuum constant, $\varepsilon_0$. At this distance between the frames the capacitor capacity is $C_0 = \varepsilon_0 A / d$. In these conditions, we put the electrical charges $+Q$ and $-Q$ on the armor, and let the system reach mechanical equilibrium.
+Consider a parallel-plate capacitor with parallel plates, as in Figure 1. The area of each plate is $A$, and the distance between them is $d$, which is much smaller than the dimensions of the two plates. One plate is attached to a wall by means of a spring with spring constant $k$, while the other plate is fixed. When the distance between the plates is $d$, the spring is neither compressed nor stretched; in other words, in this situation no force acts on the spring. For the dielectric constant of the air between the plates, you can use that of vacuum, $\varepsilon_0$. At this distance between the plates, the capacitance of the capacitor is $C_0 = \varepsilon_0 A / d$. Under these conditions, we place electric charges $+Q$ and $-Q$ on the plates and let the system reach mechanical equilibrium.
 
-**1.1** Calculates the electrical force, $F_E$, exerted between the frames. [0.8]
+**1.1** Calculate the electric force, $F_E$, exerted between the plates. [0.8]
 
-**1.2** Whether $x$ the movement of the spring-bound armor. Find the $x$. [0.6]
+**1.2** Let $x$ be the displacement of the spring-attached armature. Find $x$. [0.6]
 
-**1.3** In this situation, what is the difference in electrical potential $V$ between the frames, expressed in terms of $Q$, $A$, $d$, $k$? [0.4]
+**1.3** In this situation, what is the electric potential difference $V$ between the plates, expressed in terms of $Q$, $A$, $d$, $k$? [0.4]
 
-**1.4** Whether $C$ the capacitor capacity, defined as the ratio of charge to potential difference. Find $C/C_0$ as a function of $Q$, $A$, $d$, $k$. [0.3]
+**1.4** Let $C$ be the capacitance of the capacitor, defined as the ratio of charge to potential difference. Find $C/C_0$ as a function of $Q$, $A$, $d$, $k$. [0.3]
 
 **1.5** What is the total energy, $U$, stored in the system, expressed in terms of $Q$, $A$, $d$, $k$? [0.6]
 
 <!--fig:start-->
 ![[_attachments/Orange_It/Orange_It_p1_f1.png]]
-*Flat capacitor with spring and load *
+Planar capacitor with spring and charges
 <!--fig:end-->
 
 **Topic:** [[Electrostatics]], [[Oscillations & Waves]]
@@ -115,25 +115,25 @@ Considera il caso in cui l'interruttore si trova nella posizione $\alpha$, cioè
 
 <div class="qlang-split" data-lang="en"></div>
 
-Consider now Figure 2, where you see a mass $M$ attached to a conductive plate of negligible mass and also to two springs that have the same elastic constant $k$. The conductive plate can be moved back and forth in the space between two fixed conductive plates. All these plates are similar to each other and have the same area $A$. Thus the three plates form two capacitors. As shown in Figure 2, the fixed plates are connected to constant power generators $V$ and $-V$, and the middle plate is connected to the ground by a two-way switch. The wire connected to the movable plate does not disturb the motion of the plate and the three plates remain always parallel. When the whole system is not accelerated, the distance between the moving plate and each of the fixed plates is $d$, which is much smaller than the plates. You can overlook the thickness of the moving plate.
+Now consider Figure 2, in which a mass $M$ is seen attached to a conducting plate of negligible mass and also to two springs having the same spring constant $k$. The conducting plate can move back and forth within the space between two fixed conducting plates. All these plates are similar to one another and have the same area $A$. In this way, the three plates form two capacitors. As shown in Figure 2, the fixed plates are connected to constant-potential generators $V$ and $-V$, and the middle plate is connected to earth by means of a two-way switch. The wire connected to the movable plate does not interfere with its motion, and the three plates always remain parallel. When the entire system is not accelerating, the distance between the movable plate and each of the fixed plates is $d$, which is much smaller than the dimensions of the plates. You may neglect the thickness of the movable plate.
 
-The switch can be found in two positions, $\alpha$ and $\beta$. Consider that the condenser system, mounted on an automobile, is accelerated with a constant $a$ acceleration. Assume that during this constant acceleration the springs do not oscillate and all the components of this condenser system are in their equilibrium positions, that is, they do not move relative to each other or relative to the car. Due to acceleration, the movable plate is moved by a certain amount $x$ from the midpoint between the two fixed plates.
+The switch can be in two positions, $\alpha$ and $\beta$. Consider that the capacitor system mounted on a car is accelerated with a constant acceleration $a$. Assume that during this constant acceleration the springs do not oscillate and all components of this capacitor system are in their equilibrium positions—that is, they do not move relative to one another or relative to the car. Due to the acceleration, the movable plate is displaced by a certain amount $x$ relative to the midpoint between the two fixed plates.
 
-Consider the case where the switch is in the position $\alpha$, i.e. the mobile plate is connected directly to the ground by a wire; then
+Consider the case where the switch is in position $\alpha$, that is, the movable plate is connected directly to earth with a wire; then
 
-Find the charge on each capacitor as a function of $x$. [0.4]
+**2.1** Find the charge on each capacitor as a function of $x$. [0.4]
 
-Find the resulting electrical force, $F_E$, acting on the movable plate, as a function of $x$. [0.4]
+**2.2** Find the net electric force, $F_E$, acting on the movable plate, as a function of $x$. [0.4]
 
-Now you make the approximation $d \gg x$ and then you ignore the terms of the order of $x^2$ over those of the order of $d^2$. You therefore get a simplified expression of what you get in point 2.2. [0.2]
+**2.3** Now make the approximation $d \gg x$ and thus neglect the terms of order $x^2$ relative to those of order $d^2$. Consequently, obtain a simplified expression of what was obtained in point 2.2. [0.2]
 
-**2.4** Now write the total agent force on the movable plate (the sum of the electrical forces and springs) in the form $-k_{\text{eff}}x$ and find the expression $k_{\text{eff}}$. [0.7]
+**2.4** Now write the total force acting on the movable plate (the sum of the electric force and the spring forces) in the form $-k_{\text{eff}}x$, and find the expression for $k_{\text{eff}}$. [0.7]
 
-**2.5** And express the constant acceleration $a$ as a function of $x$. [0.4]
+**2.5** And express the constant acceleration $a$ in terms of $x$. [0.4]
 
 <!--fig:start-->
 ![[_attachments/Orange_It/Orange_It_p2_f2.png]]
-*Moving plate accelerometer and switch*
+*Accelerometer with movable plate and switch*
 <!--fig:end-->
 
 **Topic:** [[Electrostatics]], [[Circuits]], [[Newtonian Mechanics]]
@@ -220,27 +220,27 @@ Si vuole ancora vedere se l'air bag viene attivato abbastanza rapidamente per im
 
 <div class="qlang-split" data-lang="en"></div>
 
-The parameters in this problem are to be adjusted so that the airbag is not activated in normal brakes, but in a collision it opens early enough to prevent the driver's head from hitting the windscreen or steering wheel. As you saw in Section 2, the force exerted by springs and electrical charges on the moving plate can be described as that of a springs with an effective elastic constant $k_{\text{eff}}$. The entire condenser system, under the effect of an acceleration $a$ (which in this problem is the acceleration of the car), behaves as a mass and mass spring $M$ and elastic constant $k_{\text{eff}}$ system.
+In this problem, the parameters are to be adjusted so that the airbag is not deployed during normal braking but opens early enough in a collision to prevent the driver's head from striking the windshield or the steering wheel. As you saw in Section 2, the force exerted by the springs and the electric charges on the moving plate can be described as that of a spring with an effective spring constant $k_{\text{eff}}$. The entire capacitor system, under the effect of an acceleration $a$ (which in this problem is the acceleration of the car), behaves like a mass-spring system with mass $M$ and spring constant $k_{\text{eff}}$.
 
-**Note:** In this part of the problem, the approximation that the mass and spring are in equilibrium in the presence of constant acceleration and therefore do not move relative to the car is no longer valid.
+**Note:** In this part of the problem, the approximation that the mass and the spring are in equilibrium in the presence of a constant acceleration and therefore do not move relative to the car is no longer valid.
 
-Trace the friction and use the following numerical values for the problem parameters: $A = 4{,}0 \times 10^{-2}\,\text{m}^2$, $d = 1{,}0 \times 10^{-3}\,\text{m}$, $V = 100\,\text{V}$, $k = 10\,\text{N/m}$, $M = 0{,}1\,\text{kg}$, $\varepsilon_0 = 8{,}85 \times 10^{-12}\,\text{C}^2\text{N}^{-1}\text{m}^{-2}$.
+Ignore friction and use the following numerical values for the problem parameters: $A = 4{,}0 \times 10^{-2}\,\text{m}^2$, $d = 1{,}0 \times 10^{-3}\,\text{m}$, $V = 100\,\text{V}$, $k = 10\,\text{N/m}$, $M = 0{,}1\,\text{kg}$, $\varepsilon_0 = 8{,}85 \times 10^{-12}\,\text{C}^2\text{N}^{-1}\text{m}^{-2}$.
 
-**4.1** Con questi dati trova il rapporto fra la forza elettrica calcolata al punto 2.3 e la forza esercitata dalle molle e mostra che le forze elettriche possono essere trascurate rispetto a quelle meccaniche. [0.6]
+**4.1** Using these data, find the ratio of the electric force calculated in point 2.3 to the force exerted by the springs, and show that the electric forces can be neglected compared with the mechanical forces. [0.6]
 
-Although we have not calculated the electrical forces in the case where the switch is in the $\beta$ position, it can be shown similarly that in this case the electrical forces are small and negligible.
+Even though we have not calculated the electric forces in the case where the switch is in position $\beta$, it can be shown similarly that, even in this case, the electric forces are small and negligible.
 
-**4.2** If the car, while travelling at constant speed, suddenly brakes at constant acceleration $a$, what is the maximum shift of the movable plate $x_{\text{max}}$? Give me the answer in terms of parameters. [0.6]
+**4.2** If the car, while traveling at a constant speed, suddenly brakes with constant acceleration $a$, what is the maximum displacement $x_{\text{max}}$ of the moving plate? Give the answer in terms of the parameters. [0.6]
 
-Consider the case where the switch is in the $\beta$ position; the system is designed so that the air bag is activated when the voltage at the capacitor heads to mass reaches $V_S = 0{,}15\,\text{V}$. The airbag is not to be activated in the event of normal braking, and therefore when the acceleration of the car is less than the acceleration of gravity $g = 9{,}8\,\text{m/s}^2$, but is activated for higher values.
+Consider the case in which the switch is in the $\beta$ position; the system has been designed so that the airbag is activated when the voltage across the capacitor to ground reaches the value $V_S = 0{,}15\,\text{V}$. It is desired that the airbag not be activated during normal braking—that is, when the automobile's acceleration is less than the acceleration of gravity $g = 9{,}8\,\text{m/s}^2$—but that it be activated for greater values.
 
-**4.3** A questo scopo quanto dev'essere $C_S$? [0.6]
+**4.3** For this purpose, how much must $C_S$ be? [0.6]
 
-It remains to be seen whether the airbag is activated quickly enough to prevent the driver's head from hitting the windscreen or the steering wheel. Assume that the car is decelerated by $g$ as a result of a collision, but the driver's head continues at a constant speed.
+It is still desired to see whether the airbag deploys rapidly enough to prevent the driver's head from striking the windshield or the steering wheel. Assume that, as a result of an impact, the car undergoes a deceleration equal to $g$, but the driver's head continues at a constant speed.
 
-**4.4** By making reasonable estimates of the distance between the driver's head and the steering wheel, find the time $t_1$ the head takes to beat the steering wheel. [0.8]
+**4.4** By making reasonable estimates of the distance between the driver's head and the steering wheel, find the time $t_1$ it takes for the head to strike the steering wheel. [0.8]
 
-**4.5** Trova il tempo $t_2$ che ci vuole perché si raggiunga il segnale di attivazione dell'air bag e confrontalo con $t_1$. Is the air bag activated in time? The airbag opening time after activation may be assumed to be instantaneous. [0.9]
+**4.5** Find the time $t_2$ required to reach the airbag activation signal, and compare it with $t_1$. Is the airbag activated in time? It can be assumed that the airbag's deployment time after activation is instantaneous. [0.9]
 
 **Topic:** [[Newtonian Mechanics]], [[Circuits]], [[Electrostatics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]

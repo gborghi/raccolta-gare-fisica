@@ -90,6 +90,8 @@ Suppose now that a detector—that is, a device that counts the balls passing th
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/160rJs4pgzgyV14USZaW50GNCLuQOiWAl/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1vuc0nT_XQn2pfXwhJxskKqshPjf8tj0S/view)
 
+
+
 <span class="atom-split" id="q02" data-atom="q02" data-title="OII 2012 Nazionale Teorica — Problema 2" data-tags="nazione/italia,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/bi,topic/thermodynamics,topic/electromagnetism,argomento/meccanica,object/cylinder"></span>
 
 <div class="qlang-switch" data-default="it"></div>
@@ -139,36 +141,32 @@ Si consideri ora la fase di riscaldamento costruendo un analogo modello in cui s
 
 <div class="qlang-split" data-lang="en"></div>
 
-## Radiation-Matter balance
+## Radiation-Matter Equilibrium
 
-You may have often noticed that an object exposed to the sun warms up very quickly, especially if it is dark in color. To investigate the phenomenon, the following simple experiment was conducted:
+You will have often noticed that an object exposed to sunlight heats up very quickly, especially if it is dark in color. To investigate the phenomenon, the following simple experiment was carried out:
 
-- two identical cylindrical vessels, with a thin metallic side wall painted outwardly in black and white paint respectively, were exposed under identical lighting conditions to the light of a filament lamp illuminating its side surface;
-- temperatures were recorded every 5 seconds by a thermometric sensor, which was placed in contact with the inner surface of each bottle on the side of the illuminated part; the data were collected in real time by a calculator through an appropriate interface;
-- after some time, when the temperatures of the two bottles appeared to have stabilized, the lamp was turned off and turned off, while the online temperature recording continued until the temperatures showed that they had stabilized again.
+- Two identical cylindrical jars, each having a thin metal side wall painted on the outside with black paint and white paint respectively, were exposed, under identical lighting conditions, to the light of an incandescent filament lamp that illuminated their side surfaces;
+- The temperatures were recorded every 5 s by a temperature sensor placed in contact with the inner surface of each jar on the side of the illuminated portion; the data were collected in real time by a computer via an appropriate interface;
+- After a certain period, when the temperatures of the two jars appeared to have more or less stabilized, the lamp was switched off and moved away, while online recording of the temperatures continued until the temperatures indicated that they had stabilized again.
 
-The results for the two bottles are shown in the graph shown on the following page.
+The results for the two jars are shown in the graph reproduced on the following page.
 
-The temperature trend shall be carefully examined for each barrel according to the time and the relevant temperature and time values shall be reported on the summary sheet with an accuracy of 1°C and 10 s respectively. In particular:
-- the ambient temperature, assumed to be uniform, initial $T_{ai}$ and final $T_{af}$,
-- the equilibrium temperature of the light bulb on $T_{eq}$,
-- the half-life temperatures for both phases, i.e. the temperature $T^{[1/2]}_{risc}$ which is halfway between $T_{ai}$ and $T_{eq}$, and the temperature $T^{[1/2]}_{raff}$ which is halfway between the temperature at the time the cooling phase begins and $T_{af}$,
-- the corresponding $\tau_{risc}$ and $\tau_{raff}$ halving times which run until the temperature becomes that of halving in each phase, starting from the time when the temperature actually starts to rise or fall respectively.
+**1.** For each jar, carefully examine the temperature profile as a function of time, and record the relevant temperature and time values on the summary sheet with accuracies of 1°C and 10 s, respectively. In particular: - the assumed uniform initial ambient temperature $T_{ai}$ and the final ambient temperature $T_{af}$, - the equilibrium temperature with the lamp on, $T_{eq}$, - the halving temperatures for both phases, namely the temperature $T^{[1/2]}_{risc}$ that is halfway between $T_{ai}$ and $T_{eq}$, and the temperature $T^{[1/2]}_{raff}$ that is halfway between the temperature at the start of the cooling phase and $T_{af}$, - the corresponding halving times $\tau_{risc}$ and $\tau_{raff}$, which elapse until the temperature reaches the halving temperature in each phase, starting from when the temperature actually begins to rise or, respectively, to fall.
 
-Let us consider the cooling phase first. To construct a simplified model that allows interpreting the temperature trend, only the energy exchanges by conduction to the table on which the barrel rests and those by irradiation are taken into account, while, to simplify the model, convection is neglected. For irradiation, it must be taken into account that the barrel emits irradiation energy at $T$ but at the same time absorbs energy radiated from the environment at $T_{amb}$. In principle, radiation emission follows Stefan-Boltzmann's law according to which the power emitted depends on $T^4$, where $T$ is the absolute temperature of the radiating body, so the balance between the energy emitted and that absorbed by radiation is proportional to $(T^4 - T^4_{amb})$, since the coefficient of proportionality is equal for the emission and for the absorption. However, taking into account the small difference between the temperature of the barrels and the temperature $T_{amb}$ of the environment, a simple proportionality of $(T - T_{amb})$ instead of $(T^4 - T^4_{amb})$ can be written in the model.
+Let us first consider the cooling phase. To construct a simplified model that makes it possible to interpret the temperature profile, we should take into account only the energy exchanges by conduction to the table on which the jar rests and those by radiation; to simplify the model, however, convection should be neglected. With regard to radiation, we must bear in mind that the jar emits energy by radiation at temperature $T$ but at the same time absorbs energy radiated by the surroundings at temperature $T_{amb}$. In principle, radiation emission follows the Stefan-Boltzmann law, according to which the emitted power depends on $T^4$, where $T$ is the absolute temperature of the radiating body; consequently, the balance between the energy emitted and the energy absorbed by radiation is proportional to $(T^4 - T^4_{amb})$, since the proportionality constant is the same for emission and absorption. However, taking into account the small difference between the temperature of the jars and the temperature $T_{amb}$ of the surroundings, in the model one can write a simple proportionality based on $(T - T_{amb})$ rather than on $(T^4 - T^4_{amb})$.
 
-**2.** An expression of the total energy exchange in the unit time and, introducing appropriate coefficients of proportionality for conduction and irradiation, of the corresponding temperature change shall therefore be written. The coefficients introduced are clearly defined and the expression of the function describing the temperature trend over time, starting from the moment the cooling begins, is obtained. (For clarity, please indicate the coefficient for conduction $c$ and the coefficient for irradiation $\beta$. It may be helpful to remember that $\int dx/x = \ln x$.)
+**2.** Therefore, write an expression for the total rate of energy exchange and, by introducing appropriate proportionality coefficients for conduction and radiation, for the corresponding temperature change. Clearly define the coefficients introduced and derive the expression for the function describing how the temperature varies with time, starting from the instant when cooling begins. (For clarity, please denote the coefficient relating to conduction with the letter $c$ and the one for radiation with the letter $\beta$. It may be helpful to recall that $\int dx/x = \ln x$.)
 
-**3.** Write down the ratio of the half-life values $\tau_{raff}$ of the two barrels in terms of the coefficients introduced for conduction and irradiation respectively, and give the numerical value.
+**3.** Write the ratio of the half-life values $\tau_{raff}$ of the two jars in terms of the coefficients introduced respectively for conduction and radiation, and give its numerical value.
 
-Consider the heating phase by constructing an analogue model in which an additional term is introduced to describe the power absorbed by the radiation from the lamp.
+Consider now the heating phase by constructing an analogous model in which an additional term is introduced to describe the power absorbed from the radiation coming from the lamp.
 
-**4.** Write the expression of the total energy exchange in the unit of time and the corresponding temperature change. The equilibrium temperature shall be expressed in terms of the coefficients introduced in point 2 and the term due to the absorption of the energy radiated by the lamp, defined by an appropriate absorption coefficient of that energy.
+**4.** Write the expression for the total energy exchange per unit time and for the corresponding temperature change. Express the equilibrium temperature in terms of the coefficients introduced in point 2 and of the term due to the absorption of the energy radiated by the lamp, defined by means of an appropriate absorption coefficient for that energy.
 
-Using the data extracted from the graph and the ratios calculated between the various coefficients introduced, the ratio of the radiation absorption coefficients in the black and white bottle is estimated. Recalling that for the same body, the absorption coefficients are equal to those of radiation emission, the ratio of energy lost by conduction to that lost by radiation is estimated in each barrel.
+**5.** Using the data extracted from the graph and the ratios calculated among the various coefficients introduced, estimate the ratio of the radiation absorption coefficients in the black jar and the white jar. Recalling that, for the same body, the absorption coefficients are equal to the radiation emission coefficients, estimate, in each jar, the ratio of the energy lost by conduction to the energy lost by radiation.
 
 <!--fig:start-->
-**p.3**  Temperature of black and white jars over time
+**p.3** — Temperature of black and white jars over time
 ![[_attachments/Naz12T/Naz12T_p3_f3.png]]
 <!--fig:end-->
 
@@ -269,4 +267,8 @@ From now on, consider that $R$ is completely negligible and therefore set direct
 ![[_attachments/Naz12T/Naz12T_p4_f4.png]]
 <!--fig:end-->
 
+**Topic:** [[Electromagnetic Induction]], [[Oscillations & Waves]]
+**Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Gauss's Law (metodo)|Gauss's Law]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Coil (object)|Coil]], [[Magnet (object)|Magnet]]
 **Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1vuc0nT_XQn2pfXwhJxskKqshPjf8tj0S/view)

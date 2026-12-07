@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Svizzera 2025 — Quesito 1" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/disk,object/resistor,object/wire,object/photon"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Svizzera 2025 — Quesito 1" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/disk,object/resistor,object/wire,object/photon,topic/electromagnetic-induction,topic/modern-quantum-physics,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -280,257 +280,21 @@ law, the pul
 
 <div class="qlang-split" data-lang="it"></div>
 
-Buona fortuna!
+**Buona fortuna!**
 
-Olimpiada di fisica
-Rondo finale
-15 - 16 marzo 2025
-Parte 1: 3 problemi lunghi
-Durata: 150 minuti
-Total: 48 punti (3 $\times$ 16)
-Materiale autorizzato: semplice calcolatore
-Materiale di scrittura e di disegno
-- Buona fortuna!
-nuova kantonsschule aarau
-Supportato da:
+Olimpiade di Fisica, Finale, 15-16 marzo 2025, Parte 1: 3 problemi lunghi, Durata: 150 minuti, Totale: 48 punti (3 $\times$ 16), Materiale consentito: calcolatrice semplice, Materiale per scrivere e disegnare, Buona fortuna! Neue Kantonsschule Aarau, Con il sostegno di:
 
-Il segretariato di Stato per l'istruzione, la ricerca e l'innovazione
-Bärbel & Paul Geissbühler Stiftung
-Deutsche Schweizerische Physikkommission VSMP / DPK
-EMPA - Materiali Scienza e tecnologia
-Ecole Polytechnique Fédérale de Lausanne
-Dipartimento di fisica dell'ETH Zurigo
-Fondazione Claude & Giuliana
-Ernst Göhner Stiftung, Zug
-Hasler Stiftung, Berna
-Huawei
-Metrohm Stiftung, Herisau
-Neue Kantonsschule Aarau
-Novartis
-Società fisica svizzera
-Università della Svizzera italiana
-Universität Bern FB Fisica/Astronomia
-Universität Zürich FB Fisica e Matematica
+Segretariato di Stato per l'Istruzione, la Ricerca e l'Innovazione Fondazione Bärbel & Paul Geissbühler Commissione svizzero-tedesca di fisica VSMP / DPK EMPA - Scienza e tecnologia dei materiali Ecole Polytechnique Fédérale de Lausanne ETH Zurigo Dipartimento di fisica Fondazione Claude & Giuliana Ernst Fondazione Göhner, Zug Fondazione Hasler, Berna Fondazione Huawei Metrohm, Herisau Novae Kantonsschule Aarau Novartis Società svizzera di fisica Università della Svizzera italiana Università di Berna Facoltà di fisica/astronomia Università di Zurigo Facoltà di fisica matematica
 
-Costanti naturali
-Frequenza iperfina di cesio
-$\Delta\nu_\text{Cs}$
-9.192 631 770
-$\times10^{9}$
-$\text{s}^{-1}$
-Velocità della luce nel vuoto
-c
-2.997 924 58
-$\times10^{8}$
-$\text{m}\cdot\text{s}^{-1}$
-Costante di Planck
-h
-6.626 070 15
-$\times10^{-34}$
-$\text{kg}\cdot\text{m}^2\cdot\text{s}^{-1}$
-Carga elementare
-e
-1.602 176 634
-$\times10^{-19}$
-$\text{A}\cdot\text{s}$
-Costante di Boltzmann
-$k_\text{B}$
-1.380 649
-$\times10^{-23}$
-$\text{K}^{-1}\cdot\text{kg}\cdot\text{m}^2\cdot\text{s}^{-2}$
-Costante di Avogadro
-$N_\text{A}$
-6.022 140 76
-$\times10^{23}$
-$\text{mol}^{-1}$
-Effettività luminosa delle radiazioni
-$K_\text{cd}$
-6.83
-$\times10^{2}$
-$\text{cd}\cdot\text{kg}^{-1}\cdot\text{m}^{-2}\cdot\text{s}^3\cdot\text{sr}$
-Costante magnetica
-$\mu_0$
-1.256 637 062 12(19)
-$\times10^{-6}$
-$\text{A}^{-2}\cdot\text{kg}\cdot\text{m}\cdot\text{s}^{-2}$
-Costante elettrica
-$\epsilon_0$
-8.854 187 812 8(13)
-$\times10^{-12}$
-$\text{A}^2\cdot\text{kg}^{-1}\cdot\text{m}^{-3}\cdot\text{s}^4$
-Costante del gas
-R
-8.314 462 618...
-$\text{K}^{-1}\cdot\text{kg}\cdot\text{m}^2\cdot\text{mol}^{-1}\cdot\text{s}^{-2}$
-Costante di Stefan-Boltzmann
-$\sigma$
-5.670 374 419...
-$\times10^{-8}$
-$\text{K}^{-4}\cdot\text{kg}\cdot\text{s}^{-3}$
-Costante gravitazionale
-G
-6.674 30(15)
-$\times10^{-11}$
-$\text{kg}^{-1}\cdot\text{m}^3\cdot\text{s}^{-2}$
-Massa degli elettroni
-$m_\text{e}$
-9.109 383 701 5(28)
-$\times10^{-31}$
-kg
-Massa di neutroni
-$m_\text{n}$
-1.674 927 498 04(95)
-$\times10^{-27}$
-kg
-Massa dei protoni
-$m_\text{p}$
-1.672 621 923 69(51)
-$\times10^{-27}$
-kg
-Accelerazione standard della gravità
-$g_\text{n}$
-9.806 65
-$\text{m}\cdot\text{s}^{-2}$
+Costanti naturali Frequenza iperfine del cesio $\Delta\nu_\text{Cs}$ 9.192 631 770 $\times10^{9}$ $\text{s}^{-1}$ Velocità della luce nel vuoto c 2.997 924 58 $\times10^{8}$ $\text{m}\cdot\text{s}^{-1}$ Costante di Planck h 6.626 070 15 $\times10^{-34}$ $\text{kg}\cdot\text{m}^2\cdot\text{s}^{-1}$ Carica elementare e 1.602 176 634 $\times10^{-19}$ $\text{A}\cdot\text{s}$ Costante di Boltzmann $k_\text{B}$ 1.380 649 $\times10^{-23}$ $\text{K}^{-1}\cdot\text{kg}\cdot\text{m}^2\cdot\text{s}^{-2}$ Costante di Avogadro $N_\text{A}$ 6.022 140 76 $\times10^{23}$ $\text{mol}^{-1}$ Efficacia luminosa della radiazione $K_\text{cd}$ 6.83 $\times10^{2}$ $\text{cd}\cdot\text{kg}^{-1}\cdot\text{m}^{-2}\cdot\text{s}^3\cdot\text{sr}$ Costante magnetica $\mu_0$ 1.256 637 062 12(19) $\times10^{-6}$ $\text{A}^{-2}\cdot\text{kg}\cdot\text{m}\cdot\text{s}^{-2}$ Costante elettrica $\epsilon_0$ 8.854 187 812 8(13) $\times10^{-12}$ $\text{A}^2\cdot\text{kg}^{-1}\cdot\text{m}^{-3}\cdot\text{s}^4$ Costante dei gas R 8.314 462 618... $\text{K}^{-1}\cdot\text{kg}\cdot\text{m}^2\cdot\text{mol}^{-1}\cdot\text{s}^{-2}$ Costante di Stefan-Boltzmann $\sigma$ 5.670 374 419... $\times10^{-8}$ $\text{K}^{-4}\cdot\text{kg}\cdot\text{s}^{-3}$ Costante gravitazionale G 6.674 30(15) $\times10^{-11}$ $\text{kg}^{-1}\cdot\text{m}^3\cdot\text{s}^{-2}$ Massa dell'elettrone $m_\text{e}$ 9.109 383 701 5(28) $\times10^{-31}$ kg Massa del neutrone $m_\text{n}$ 1.674 927 498 04(95) $\times10^{-27}$ kg Massa del protone $m_\text{p}$ 1.672 621 923 69(51) $\times10^{-27}$ kg Accelerazione standard di gravità $g_\text{n}$ 9.806 65 $\text{m}\cdot\text{s}^{-2}$
 
-Olimpiada di fisica: round finale
-15 - 16.03.2025
-Problemi lunghi
-Durata: 150 minuti
-Marchi: 48 punti (3 $\times$ 16)
-Inizia ogni problema su un nuovo foglio per facilitare la correzione.
-Suggerimento generale: i problemi sono costituiti da parti di problemi indipendenti, quindi se si blocca, è un buon
-L'idea è di leggere ulteriormente e di continuare con una parte più facile.
-Problema lungo 1.1: disco di Faraday (16 punti)
-Un disco Faraday è un semplice generatore elettrico. It
-costituito da un disco metallico di ferro (un conduttore
-meteri) con raggio interno $r_1$, raggio esterno $r_2$
-e larghezza h. È posizionato in una costante e uniforme
-campo magnetico di intensità B ortogonale a
-il disco come mostrato alla figura 1. Il ferro ha una conductività
-$\sigma$.
-$\omega$
-$\vec{B}$
-$\vec{B}$
-$r_2$
-$r_1$
-h
-R
-Figura 1: Diagramma di un disco di Faraday.
-Parte A. Circuito aperto (5 punti)
-In primo luogo, basta considerare il disco che ruota con velocità angolare costante $\omega$, come mostrato nella figura 1, senza il circuito mostrato in blu.
-i. (3 punti) Trova il campo elettrico $\vec{E}$ all'interno del disco
-e la differenza potenziale $V_0$ tra il centro
-e la circonferenza esterna del disco.
-Ricordate che in un conduttore, le spese gratuite
-riorganizzarsi in modo tale che non ci sia totale
-forza su di loro.
-ii. (2 pts) Qual è la resistenza $R_0$ del disco?
-Parte B. Generatore (5 punti)
-Ora la circonferenza interna ed esterna di
-il disco è collegato con un filo ad una resistenza
-R come mostrato in blu nella figura 1. I contatti lo fanno
-non ruotare con il disco. Assumi i contatti per
-essere liberi da resistenza e attrito.
-i. (1 pt) Qual è la differenza potenziale V tra il centro e la circonferenza esterna della
-- Il disco?
-Il disco si comporta come un generatore non ideale.
-ii.
-(1 pt) Qual è la potenza totale $P_0$ e la
-Potenza elettrica P di questo generatore?
-iii. (1 pt) Qual è l'efficienza $\eta$ del generatore?
-iv. (2 punti) Trova la potenza elettrica massima $P_\text{max}$
-e l'efficienza del generatore quando si lavora a
-questa potenza di uscita.
-Parte C. Ferrucciamento rigenerativo (6 punti)
-N di questi dischi metallici sono utilizzati come ruote e
-sono collegati meccanicamente a un treno. Il treno
-ha una massa $M = 400\ \text{t}$ e una resistenza effettiva R
-e ogni ruota ha una massa $m = 300\ \text{kg}$. L'unica
-la parte rotante del treno sono le ruote. Il ferro ha
-Conducibilità $\sigma = 1.0\cdot10^{7}\ \text{m}^{-1}\cdot\Omega^{-1}$, capacità termico $c = 4.5\cdot10^{2}\ \text{J}\cdot\text{kg}^{-1}\cdot\text{K}^{-1}$ e punto di fusione
-$T = 1800\ \text{K}$.
-i. (1,5 pts) Esprimere l'energia cinetica del treno
-in forma $E = \tfrac{1}{2}I_\text{eff}\omega^2$ in funzione di dati dati
-quando le ruote ruotano con velocità angolare
-$\omega$. A cosa corrisponde $I_\text{eff}$?
-Indicazione: Il momento di inerzia di un disco di massa M, di raggio interno $R_1$ e di raggio esterno $R_2$ rispetto
-per il suo asse è $\tfrac{1}{2}M\left(R_2^2 + R_1^2\right)$.
-ii. (0,5 pts) Esprimere l'energia cinetica del treno
-presumendo che $mN \ll M$.
-Si può supporre che $mN \ll M$ per il resto della parte
+Olimpiade di Fisica: Round Finale 15 - 16.03.2025 Problemi lunghi Durata: 150 minuti Punti: 48 punti (3 $\times$ 16) Iniziate ogni problema su un foglio nuovo per facilitare la correzione. Indizio generale: i problemi sono composti da parti parzialmente indipendenti; quindi, se vi bloccate, è una buona idea leggere oltre e proseguire con una parte più semplice. Problema lungo 1.1: Disco di Faraday (16 punti) Un disco di Faraday è un semplice generatore elettrico. Consiste in un disco metallico di ferro (un materiale conduttore) con raggio interno $r_1$, raggio esterno $r_2$ e spessore h. È collocato in un campo magnetico costante e uniforme di intensità B, ortogonale al disco come mostrato nella Figura 1. Il ferro ha conducibilità $\sigma$. $\omega$ $\vec{B}$ $\vec{B}$ $r_2$ $r_1$ h R Figura 1: Diagramma di un disco di Faraday. Parte A. Circuito aperto (5 punti) Innanzitutto, si consideri semplicemente il disco che ruota con velocità angolare costante $\omega$, come mostrato nella Figura 1, senza il circuito indicato in blu. i. (3 punti) Determinare il campo elettrico $\vec{E}$ all'interno del disco e la differenza di potenziale $V_0$ tra il centro e la circonferenza esterna del disco. Indizio: Si ricordi che, in un conduttore, le cariche libere si riorganizzano in modo che non agisca su di esse alcuna forza risultante. ii. (2 punti) Qual è la resistenza $R_0$ del disco? Parte B. Generatore (5 punti) Ora la circonferenza interna e quella esterna del disco sono collegate tramite un filo a una resistenza R, come mostrato in blu nella Figura 1. I contatti non ruotano insieme al disco. Si assuma che i contatti siano privi di resistenza e di attrito. i. (1 punto) Qual è la differenza di potenziale V tra il centro e la circonferenza esterna del disco? Indizio: Il disco si comporta come un generatore non ideale. ii. (1 punto) Qual è la potenza totale $P_0$ e la potenza elettrica P di questo generatore? iii. (1 punto) Qual è l'efficienza $\eta$ del generatore? iv. (2 punti) Determinare la potenza elettrica massima $P_\text{max}$ e l'efficienza del generatore quando opera a questa potenza erogata. Parte C. Frenatura rigenerativa (6 punti) N di questi dischi metallici vengono utilizzati come ruote ed sono collegati meccanicamente a un treno. Il treno ha massa $M = 400\ \text{t}$ e resistenza efficace R, e ciascuna ruota ha massa $m = 300\ \text{kg}$. Le uniche parti rotanti del treno sono le ruote. Il ferro ha conducibilità $\sigma = 1.0\cdot10^{7}\ \text{m}^{-1}\cdot\Omega^{-1}$, capacità termica $c = 4.5\cdot10^{2}\ \text{J}\cdot\text{kg}^{-1}\cdot\text{K}^{-1}$ e punto di fusione $T = 1800\ \text{K}$. i. (1,5 punti) Esprimere l'energia cinetica del treno nella forma $E = \tfrac{1}{2}I_\text{eff}\omega^2$ in funzione dei valori dati quando le ruote ruotano con velocità angolare $\omega$. A cosa corrisponde $I_\text{eff}$? Suggerimento: il momento d'inerzia di un disco di massa M, raggio interno $R_1$ e raggio esterno $R_2$ rispetto al proprio asse è $\tfrac{1}{2}M\left(R_2^2 + R_1^2\right)$. ii. (0,5 punti) Esprimi l'energia cinetica del treno supponendo che $mN \ll M$. Puoi supporre che $mN \ll M$ per il resto della parte
 C.
 Parte 1 - 1/20
 
-Olimpiada di fisica: round finale
-15 - 16.03.2025
-iii. (2 punti) Trova l'evoluzione temporale di $\omega$.
-iv. (0,5 pts) Quanto tempo ci vuole per la metà del
-velocità del treno?
-Supponiamo che il treno stia viaggiando a una velocità di 200
-$\text{km}\cdot\text{h}^{-1}$.
-v. (1 pt) Se il treno è frenato da cortocircuito
-il centro e la circonferenza esterna del
-disco (così R = 0), stimare quante ruote sono
-- E' necessario che non iniziino a sciogliersi.
-vi. (0,5 pts) È l'accelerazione durante la frenata
-Sicuro per i passeggeri ? Prendere $B = 0.1\ \text{T}$, $r_1 = 10$
-cm, $r_2 = 50$ cm e $h = 1.0$ cm.
-Parte 1 - 2/20
+Olimpiade di Fisica: Round Finale 15 - 16.03.2025 iii. (2 punti) Determina l'evoluzione temporale di $\omega$. iv. (0,5 punti) Quanto tempo occorre per ridurre a metà la velocità del treno? Si supponga che il treno viaggi a una velocità di 200 $\text{km}\cdot\text{h}^{-1}$. v. (1 punto) Se il treno viene frenato mettendo in cortocircuito il centro e la circonferenza esterna del disco (così R = 0), stima quanti ruote siano necessarie affinché non inizino a fondere. vi. (0,5 punti) L'accelerazione durante la frenata è sicura per i passeggeri? Si prendano $B = 0.1\ \text{T}$, $r_1 = 10$ cm, $r_2 = 50$ cm e $h = 1.0$ cm. Parte 1 - 2/20
 
-Olimpiada di fisica: round finale
-15 - 16.03.2025
-Lungo problema 1.2: Optica non lineare (16 punti)
-L'ottica non lineare si verifica quando i fasci luminosi di
-di alta intensità, di solito con impulsi laser brevi, si propagano
-attraverso materiali. In queste condizioni estreme,
-il materiale può anche cambiare la lunghezza d'onda del
-- La luce. La teoria generale è piuttosto complessa, ma c'è
-sono diversi fenomeni chiave che possono essere spiegati
-usando la meccanica quantistica.
-Parte A. Calore (3 punti)
-Ricordiamo prima alcuni concetti sulla meccanica quantistica. Considera un fotone di lunghezza d'onda $\lambda$ che viaggia attraverso il vuoto. In questa parte, le tue risposte
-Le funzioni di $\lambda$ e le costanti fondamentali devono essere espresse.
-i. (0,5 pts) Esprimere la frequenza f del fotone.
-ii. (0,5 pts) Esprimere l'energia $E_0$ del fotone.
-iii. (1 pt) Esprimere la quantità di moto $p_0$ del fotone.
-Ora consideriamo un laser che emette fotoni di lunghezza d'onda $\lambda$. La potenza del laser è P.
-iv. (1 pt) Esprimere il numero di fotoni emessi
-- Per secondo.
-Parte B. La seconda armonica (5,5 punti)
-Ora studiamo l'ottica non lineare. Considerate un laser .
-pulso di lunghezza d'onda centrale $\lambda_1$ e corrispondente
-frequenza $f_1$, che viene scattata su un cristallo non lineare. L'intensità è così elevata che è possibile che
-il cristallo assorbe due fotoni contemporaneamente, ma
-E' un'unica cosa che emette. Dato che abbiamo un polso,
-il pulso contiene un'intera gamma di frequenze o
-lunghezze d'onda.
-i. 1, 5 pts) Con l'utilizzo di risparmi energetici, espresso
-la frequenza centrale $f_2$ e $\lambda_2$ del fotone emesso.
-ii. (1 pt) Supponendo che il polso abbia una durata $\Delta t$,
-Qual è la larghezza spettrale minima corrispondente
-$\Delta f_1$ del polso?
-- Insignia:
-Utilizzare il principio di incertezza di Heisenberg
-$\Delta t\,\Delta E \geq h$
-iii. (0,5 pts) Esprimere il più piccolo $(f_1^-)$ e il più grande
-Frequenze $(f_1^+)$ all'interno della larghezza di banda (cioè l'intervallo di frequenze possibili).
-iv. La concentrazione di fotoni di frequenze diverse può essere assorbita contemporaneamente e un nuovo
-il fotone con la sua energia totale può essere emesso, un
-si crea un impulso intorno a $f_2$ con una certa larghezza di banda.
-Calcolare questa larghezza di banda $\Delta f_2$. Supponiamo che il
-Il pulso originale è costituito solo da fotoni con frequenze nell'intervallo $f_1^-$ a $f_1^+$.
-v. (1 pt) Indicare la durata del nuovo impulso.
-Commenta il risultato.
-Parte C. Conservazione della quantità di moto (7,5 punti)
-Finora è stata presa in considerazione solo la conservazione dell'energia. Tuttavia, occorre anche conservare l'impulso.
-Per questo, occorre tenere conto dell'indice di rifrazione. In generale, l'indice di rifrazione è lunghezza d'onda
-La relazione si chiama dispersione. Supponiamo che l'indice di rifrazione del cristallo del
-Il laser originale ha un valore $n_1 = n(\lambda_1)$ (constante)
-per l'intera larghezza dello spettro $\Delta f_1$) e analogamente
-$n_2 = n(\lambda_2)$ è l'indice di rifrazione dello stesso cristallo per il nuovo impulso di lunghezza d'onda $\lambda_2$. In tutto questo
-parte, supponiamo che l'impulso incidente colpisca il cristallo
-perpendicolare alla sua superficie, quindi secondo Snells
-Legge, il pulso
+Olimpiade di Fisica: Round Finale 15 - 16.03.2025 Problema lungo 1.2: Ottica non lineare (16 punti) L'ottica non lineare si verifica quando fasci di luce di intensità molto elevata, di solito brevi impulsi laser, si propagano attraverso i materiali. In queste condizioni estreme, il materiale può persino modificare la lunghezza d'onda della luce. La teoria generale è piuttosto complessa, ma vi sono diversi fenomeni chiave che possono essere spiegati mediante la meccanica quantistica. Parte A. Riscaldamento (3 punti) Richiamiamo innanzitutto alcuni concetti di meccanica quantistica. Si consideri un fotone di lunghezza d'onda $\lambda$ che si propaga nel vuoto. In questa parte, le risposte vanno espresse in funzione di $\lambda$ e delle costanti fondamentali. i. (0,5 punti) Esprimi la frequenza f del fotone. ii. (0,5 punti) Esprimi l'energia $E_0$ del fotone. iii. (1 punto) Esprimi la quantità di moto $p_0$ del fotone. Ora si consideri un laser che emette fotoni di lunghezza d'onda $\lambda$. La potenza del laser è P. iv. (1 punto) Esprimi il numero di fotoni emessi al secondo. Parte B. Il secondo armonico (5,5 punti) Ora studiamo l'ottica non lineare. Si consideri un impulso laser di lunghezza d'onda centrale $\lambda_1$ e di frequenza corrispondente $f_1$, che viene inviato su un cristallo non lineare. L'intensità è così elevata che è possibile che il cristallo assorba due fotoni contemporaneamente, ma poi emetta un solo fotone. Poiché si ha a che fare con un impulso, l'impulso contiene un'intera gamma di frequenze o lunghezze d'onda. i. (1,5 punti) Utilizzando la conservazione dell'energia, esprimi la frequenza centrale $f_2$ e $\lambda_2$ del fotone emesso. ii. (1 punto) Supponendo che l'impulso abbia una durata $\Delta t$, qual è la corrispondente larghezza spettrale minima $\Delta f_1$ dell'impulso? Suggerimento: utilizza il principio di indeterminazione di Heisenberg $\Delta t\,\Delta E \geq h$. iii. (0,5 punti) Esprimi le frequenze più piccola $(f_1^-)$ e più grande $(f_1^+)$ all'interno della larghezza di banda (ossia dell'intervallo delle frequenze possibili). iv. (1,5 punti) Poiché due fotoni di frequenze diverse possono essere assorbiti simultaneamente ed essere emesso un nuovo fotone con la loro energia totale, si genera un impulso intorno a $f_2$ con una certa larghezza di banda. Calcola questa larghezza di banda $\Delta f_2$. Si assuma che l'impulso originale sia costituito solo da fotoni con frequenze comprese nell'intervallo da $f_1^-$ a $f_1^+$. v. (1 punto) Esprimi la durata del nuovo impulso. Commenta il risultato. Parte C. Conservazione della quantità di moto (7,5 punti) Finora si è considerata solo la conservazione dell'energia. Tuttavia, anche la quantità di moto deve essere conservata. A tal fine, occorre tenere conto dell'indice di rifrazione. In generale, l'indice di rifrazione dipende dalla lunghezza d'onda (la relazione è detta dispersione). Si assuma che l'indice di rifrazione del cristallo dell'impulso laser originale abbia il valore $n_1 = n(\lambda_1)$ (costante sull'intera larghezza spettrale $\Delta f_1$) e, analogamente, $n_2 = n(\lambda_2)$ sia l'indice di rifrazione dello stesso cristallo per il nuovo impulso di lunghezza d'onda $\lambda_2$. In tutta questa parte, si assuma che l'impulso incidente colpisca il cristallo perpendicolarmente alla sua superficie, cosicché, secondo la legge di Snell, l'impul
 
 **Topic:** [[Electromagnetic Induction]], [[Modern-Quantum Physics]], [[Rotational Dynamics]]
 **Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Photon Energy Relation (metodo)|Photon Energy Relation]], [[Conservation Laws (metodo)|Conservation Laws]]

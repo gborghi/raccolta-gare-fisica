@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="ASOE 2023 — Quesito 1" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="ASOE 2023 — Quesito 1" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -56,7 +56,7 @@ Nota: quando si parla di velocità di camminata del Mali si intende per il terre
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="ASOE 2023 — Quesito 2" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="ASOE 2023 — Quesito 2" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -83,7 +83,7 @@ Il gruppo si ferma per leggere un cartello. Mali è ancora sul vialettore. Quant
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="ASOE 2023 — Quesito 3" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="ASOE 2023 — Quesito 3" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -120,7 +120,7 @@ Il gruppo si muove a $1.0\,\text{m/s}$ verso sinistra. Il viaggiatore si muove a
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="ASOE 2023 — Quesito 4" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="ASOE 2023 — Quesito 4" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -169,7 +169,7 @@ Esplora i comportamenti limitanti della tua equazione. Spiegate cosa succede a $
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="ASOE 2023 — Quesito 5" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="ASOE 2023 — Quesito 5" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,topic/oscillations-e-waves,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -198,17 +198,17 @@ The time between when a pulse is emitted and returned is $0.32\,\text{ms}$. How 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Sezione B: Radar per giorni di pioggia**
+**Sezione B: Radar per giornate piovose**
 
-Un radar meteorologico è un dispositivo utilizzato per identificare la posizione e l'intensità della pioggia nelle aree circostanti inviando un impulso di radiazioni elettromagnetiche. Questa domanda riguarda un modello semplificato di radar meteorologico che emette impulsi orizzontalmente. Essa trascura anche gli effetti della dispersione e dell'assorbimento da precipitazione.
+Un radar meteorologico è un dispositivo utilizzato per individuare la posizione e l'intensità delle precipitazioni nelle aree circostanti, inviando un impulso di radiazione elettromagnetica. Questa domanda prende in esame un modello semplificato di radar meteorologico che emette impulsi in orizzontale. Il modello trascura inoltre gli effetti della dispersione e dell'assorbimento da parte delle precipitazioni.
 
-Per determinare la posizione della pioggia, il radar utilizza il tempo di volo. Poiché il pulso viaggia alla velocità della luce ($3.00 \times 10^{8}\,\text{m/s}$), il tempo tra il momento in cui il pulso viene emesso e ricevuto dal radar può essere utilizzato per determinare la distanza dal radar alla pioggia.
+Per determinare la posizione della pioggia, il radar utilizza il tempo di volo. Poiché l'impulso si propaga alla velocità della luce ($3.00 \times 10^{8}\,\text{m/s}$), il tempo trascorso tra l'emissione dell'impulso e la sua ricezione di ritorno da parte del radar può essere utilizzato per determinare la distanza tra il radar e la pioggia.
 
-Il tempo tra l'emissione e il ritorno di un impulso è $0.32\,\text{ms}$. Quanto è lontano la pioggia dal radar? 1 punto
+Il tempo che intercorre tra l'emissione di un impulso e il suo ritorno è $0.32\,\text{ms}$. A che distanza si trova la pioggia dal radar? (1 punto)
 
 <!--fig:start-->
 ![[_attachments/2023-ASOE-Physics-Past-Paper-ASI/2023-ASOE-Physics-Past-Paper-ASI_p5_f3.png]]
-*BOM radar meteorologico a Newdegate*
+*Radar meteorologico BOM a Newdegate*
 <!--fig:end-->
 
 **Topic:** [[Oscillations & Waves]], [[Electromagnetism]]
@@ -216,10 +216,11 @@ Il tempo tra l'emissione e il ritorno di un impulso è $0.32\,\text{ms}$. Quanto
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/11zBiBIAVJt8AoGqUpvDqswz8-P_LvNKa/view)
+**Risposta:** **48 km**
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="ASOE 2023 — Quesito 6" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,object/droplet"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="ASOE 2023 — Quesito 6" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,object/droplet,topic/wave-optics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -254,10 +255,11 @@ Indice di refrattazione dell'aria $= 1.00$; Indice di refrattazione dell'acqua $
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Droplet (object)|Droplet]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/11zBiBIAVJt8AoGqUpvDqswz8-P_LvNKa/view)
+**Risposta:** **2.01%**
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="ASOE 2023 — Quesito 7" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="ASOE 2023 — Quesito 7" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,topic/wave-optics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -286,10 +288,11 @@ Indice di refrattazione dell'aria $= 1.00$; Indice di refrattazione dell'acqua $
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/11zBiBIAVJt8AoGqUpvDqswz8-P_LvNKa/view)
+**Risposta:** **1.80%**
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="ASOE 2023 — Quesito 8" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="ASOE 2023 — Quesito 8" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,topic/wave-optics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -330,7 +333,7 @@ Descrivi come questo processo modifichi la percentuale di luce riflessa da una g
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="ASOE 2023 — Quesito 9" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="ASOE 2023 — Quesito 9" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,topic/oscillations-e-waves,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -357,7 +360,7 @@ Se il polso passa attraverso 50 tasche d'aria, quale proporzione della sua inten
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="ASOE 2023 — Quesito 10" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="ASOE 2023 — Quesito 10" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,topic/oscillations-e-waves,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -384,7 +387,7 @@ Come può il radar usare l'intensità dell'impulso riflesso per determinare il t
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="ASOE 2023 — Quesito 11" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="ASOE 2023 — Quesito 11" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,topic/oscillations-e-waves,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -411,7 +414,7 @@ Sine e giustificazione delle grafiche di intensità vs tempo per l'impulso ricev
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="ASOE 2023 — Quesito 12" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="ASOE 2023 — Quesito 12" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,topic/oscillations-e-waves,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -438,7 +441,7 @@ Sine e giustificazione delle grafiche di intensità vs tempo per l'impulso ricev
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="ASOE 2023 — Quesito 13" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="ASOE 2023 — Quesito 13" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,topic/oscillations-e-waves,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -465,7 +468,7 @@ Sine e giustificazione delle grafiche di intensità vs tempo per l'impulso ricev
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="ASOE 2023 — Quesito 14" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="ASOE 2023 — Quesito 14" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,topic/oscillations-e-waves,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -492,7 +495,7 @@ Sine e giustificazione dei grafici di intensità vs tempo per l'impulso ricevuto
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="ASOE 2023 — Quesito 15" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="ASOE 2023 — Quesito 15" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,topic/oscillations-e-waves,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -519,7 +522,7 @@ Il radar meteorologico mostra talvolta il segnale di piccole piogge dietro le ba
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="ASOE 2023 — Quesito 16" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="ASOE 2023 — Quesito 16" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,topic/oscillations-e-waves,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -562,7 +565,7 @@ dove $v_P$ è la velocità della precipitazione che è positiva quando si sta mu
 
 
 
-<span class="atom-split" id="q17" data-atom="q17" data-title="ASOE 2023 — Quesito 17" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q17" data-atom="q17" data-title="ASOE 2023 — Quesito 17" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,topic/oscillations-e-waves,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -587,10 +590,11 @@ Calcolare la frequenza ricevuta dal radar per la precipitazione che si muove a $
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Significant Figures (competenza)|Significant Figures]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/11zBiBIAVJt8AoGqUpvDqswz8-P_LvNKa/view)
+**Risposta:** **5.600000104 GHz**
 
 
 
-<span class="atom-split" id="q18" data-atom="q18" data-title="ASOE 2023 — Quesito 18" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q18" data-atom="q18" data-title="ASOE 2023 — Quesito 18" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,topic/oscillations-e-waves,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -615,10 +619,11 @@ Calcolare la frequenza ricevuta dal radar per la precipitazione che si muove a $
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Significant Figures (competenza)|Significant Figures]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/11zBiBIAVJt8AoGqUpvDqswz8-P_LvNKa/view)
+**Risposta:** **5.599999067 GHz**
 
 
 
-<span class="atom-split" id="q19" data-atom="q19" data-title="ASOE 2023 — Quesito 19" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q19" data-atom="q19" data-title="ASOE 2023 — Quesito 19" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,topic/oscillations-e-waves,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -644,15 +649,15 @@ For the weather pattern shown above, explain why there are three peaks in its in
 
 <div class="qlang-split" data-lang="it"></div>
 
-Per il modello meteorologico mostrato sopra, spiegate perché ci sono tre picchi nel suo grafico di intensità-tempo. 1 punto
+Per il pattern meteorologico mostrato sopra, spiega perché nel suo grafico intensità-tempo compaiono tre picchi. (1 punto)
 
 <!--fig:start-->
 ![[_attachments/2023-ASOE-Physics-Past-Paper-ASI/2023-ASOE-Physics-Past-Paper-ASI_p11_f5.png]]
-*Modello meteorologico con fasce di pioggia/grilla*
+*Schema meteorologico con fasce di pioggia/echille*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2023-ASOE-Physics-Past-Paper-ASI/2023-ASOE-Physics-Past-Paper-ASI_p11_f6.png]]
-*Grafico di intensità-tempo tre picchi*
+*Grafico intensità-tempo con tre picchi*
 <!--fig:end-->
 
 **Topic:** [[Oscillations & Waves]], [[Electromagnetism]]
@@ -663,7 +668,7 @@ Per il modello meteorologico mostrato sopra, spiegate perché ci sono tre picchi
 
 
 
-<span class="atom-split" id="q20" data-atom="q20" data-title="ASOE 2023 — Quesito 20" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q20" data-atom="q20" data-title="ASOE 2023 — Quesito 20" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,topic/oscillations-e-waves,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -688,10 +693,11 @@ Qual è la frequenza ricevuta dal pulso riflessa dalla precipitazione $20\,\text
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Significant Figures (competenza)|Significant Figures]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/11zBiBIAVJt8AoGqUpvDqswz8-P_LvNKa/view)
+**Risposta:** **5.600000388 GHz**
 
 
 
-<span class="atom-split" id="q21" data-atom="q21" data-title="ASOE 2023 — Quesito 21" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q21" data-atom="q21" data-title="ASOE 2023 — Quesito 21" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,topic/oscillations-e-waves,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -716,10 +722,11 @@ Qual è la frequenza ricevuta dal pulso riflessa dalla precipitazione $70\,\text
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Significant Figures (competenza)|Significant Figures]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/11zBiBIAVJt8AoGqUpvDqswz8-P_LvNKa/view)
+**Risposta:** **5.599999404 GHz**
 
 
 
-<span class="atom-split" id="q22" data-atom="q22" data-title="ASOE 2023 — Quesito 22" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q22" data-atom="q22" data-title="ASOE 2023 — Quesito 22" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,topic/oscillations-e-waves,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -749,19 +756,19 @@ Which of the graphs below (labelled a, b, c and d) could correspond to data rece
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quali dei grafici di seguito (indicati a, b, c e d) potrebbero corrispondere ai dati ricevuti dal radar dal modello meteorologico di cui sopra? 1 punto
+Quale dei grafici sottostanti (etichettati a, b, c e d) potrebbe corrispondere ai dati ricevuti dal radar dal pattern meteorologico sopra descritto? (1 punto)
 
 <!--fig:start-->
 ![[_attachments/2023-ASOE-Physics-Past-Paper-ASI/2023-ASOE-Physics-Past-Paper-ASI_p12_f7.png]]
-*Grafico a: frequenza vs tempo*
+*Grafico a: frequenza in funzione del tempo*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2023-ASOE-Physics-Past-Paper-ASI/2023-ASOE-Physics-Past-Paper-ASI_p12_f8.png]]
-*Grafico b: frequenza vs tempo*
+*Grafico b: frequenza rispetto al tempo*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2023-ASOE-Physics-Past-Paper-ASI/2023-ASOE-Physics-Past-Paper-ASI_p12_f9.png]]
-*Grafici c e d: frequenza vs tempo*
+*Grafici c e d: frequenza in funzione del tempo*
 <!--fig:end-->
 
 **Topic:** [[Oscillations & Waves]], [[Electromagnetism]]
@@ -772,7 +779,7 @@ Quali dei grafici di seguito (indicati a, b, c e d) potrebbero corrispondere ai 
 
 
 
-<span class="atom-split" id="q23" data-atom="q23" data-title="ASOE 2023 — Quesito 23" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,object/sphere"></span>
+<span class="atom-split" id="q23" data-atom="q23" data-title="ASOE 2023 — Quesito 23" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,object/sphere,topic/conservation-of-energy,topic/conservation-of-momentum,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -829,7 +836,7 @@ Scrivi un'equazione per la conservazione dell'energia per questo processo. In ri
 
 
 
-<span class="atom-split" id="q24" data-atom="q24" data-title="ASOE 2023 — Quesito 24" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,object/sphere"></span>
+<span class="atom-split" id="q24" data-atom="q24" data-title="ASOE 2023 — Quesito 24" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,object/sphere,topic/conservation-of-momentum,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -856,7 +863,7 @@ Scrivere due equazioni per la conservazione della quantità di moto, tenendo con
 
 
 
-<span class="atom-split" id="q25" data-atom="q25" data-title="ASOE 2023 — Quesito 25" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q25" data-atom="q25" data-title="ASOE 2023 — Quesito 25" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,topic/conservation-of-energy,topic/conservation-of-momentum,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -891,7 +898,7 @@ Se non hai risolto questo problema in 10 minuti, ti consigliamo di passare avant
 
 
 
-<span class="atom-split" id="q26" data-atom="q26" data-title="ASOE 2023 — Quesito 26" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q26" data-atom="q26" data-title="ASOE 2023 — Quesito 26" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,topic/conservation-of-energy,topic/conservation-of-momentum,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -918,7 +925,7 @@ L'espressione di cui alla domanda 3 contiene un segno "plus-minus" ($\pm$). Ques
 
 
 
-<span class="atom-split" id="q27" data-atom="q27" data-title="ASOE 2023 — Quesito 27" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q27" data-atom="q27" data-title="ASOE 2023 — Quesito 27" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,topic/conservation-of-energy,topic/conservation-of-momentum,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -942,13 +949,13 @@ Using the expression in question 3, take the limits where $m_1 \ll m_2$, and $m_
 
 <div class="qlang-split" data-lang="it"></div>
 
-Usando l'espressione di cui alla domanda 3, prendere i limiti dove $m_1 \ll m_2$ e $m_2 \ll m_1$. Cosa notate degli angoli di dispersione? Puoi descrivere perche' vedi questo? (4 punti)
+Utilizzando l'espressione della domanda 3, calcola i limiti per $m_1 \ll m_2$ e $m_2 \ll m_1$. Cosa si osserva riguardo agli angoli di scattering? Riesci a spiegare perché si osserva ciò? (4 punti)
 
-Insegna: sono proibiti gli angoli di dispersione?
+*Suggerimento: ci sono angoli di diffusione vietati?*
 
 <!--fig:start-->
 ![[_attachments/2023-ASOE-Physics-Past-Paper-ASI/2023-ASOE-Physics-Past-Paper-ASI_p14_f11.png]]
-*Scattering schematic Figure 2 con $m_2$, $m_3$*
+*Schema di scattering, Figura 2 con $m_2$, $m_3$*
 <!--fig:end-->
 
 **Topic:** [[Conservation of Energy]], [[Conservation of Momentum]], [[Newtonian Mechanics]]
@@ -959,7 +966,7 @@ Insegna: sono proibiti gli angoli di dispersione?
 
 
 
-<span class="atom-split" id="q28" data-atom="q28" data-title="ASOE 2023 — Quesito 28" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,object/point-charge"></span>
+<span class="atom-split" id="q28" data-atom="q28" data-title="ASOE 2023 — Quesito 28" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,object/point-charge,topic/conservation-of-momentum,topic/electrostatics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -986,7 +993,7 @@ Se due particelle sono ora cariche elettricamente, sperimenteranno una forza rep
 
 
 
-<span class="atom-split" id="q29" data-atom="q29" data-title="ASOE 2023 — Quesito 29" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,object/particle-beam"></span>
+<span class="atom-split" id="q29" data-atom="q29" data-title="ASOE 2023 — Quesito 29" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,object/particle-beam,topic/conservation-of-energy,topic/conservation-of-momentum,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1027,7 +1034,7 @@ C'e' un raggio di ioni di silicio ad alta energia inciso sul tuo campione. In qu
 
 
 
-<span class="atom-split" id="q30" data-atom="q30" data-title="ASOE 2023 — Quesito 30" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,object/particle-beam"></span>
+<span class="atom-split" id="q30" data-atom="q30" data-title="ASOE 2023 — Quesito 30" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,object/particle-beam,topic/conservation-of-energy,topic/conservation-of-momentum,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1054,7 +1061,7 @@ Invece, considera ora che hai un raggio di ossigeno-16. È possibile determinare
 
 
 
-<span class="atom-split" id="q31" data-atom="q31" data-title="ASOE 2023 — Quesito 31" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,object/nucleus"></span>
+<span class="atom-split" id="q31" data-atom="q31" data-title="ASOE 2023 — Quesito 31" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,object/nucleus,topic/nuclear-e-particle-physics,topic/conservation-of-energy,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1084,19 +1091,19 @@ Which graph corresponds to which element, and which is the thicker piece? Explai
 
 <div class="qlang-split" data-lang="it"></div>
 
-Usando la stessa configurazione sperimentale, supponiamo ora che ci sia una fonte di sondaggio di particelle $\alpha$ (alfa). Le particelle $\alpha$ sono semplicemente nuclei di elio-4 (cioè Nessun elettrone, solo il nucleo). Queste $\alpha$-particelle sono prodotte da una fonte di Americium-241, che subisce quindi un decadimento alfa. Il processo di decadimento alfa produce particelle alfa con un'energia di $5.486\,\text{MeV}$.
+Utilizzando la stessa configurazione sperimentale, si supponga ora che vi sia una sorgente di sondaggio di particelle $\alpha$ (alfa). Le particelle $\alpha$ sono semplicemente nuclei di elio-4 (ossia, senza elettroni: solo il nucleo). Queste particelle $\alpha$ vengono prodotte da una sorgente di americio-241, la quale poi subisce il decadimento alfa. Il processo di decadimento alfa produce particelle alfa con un'energia di $5.486\,\text{MeV}$.
 
-Diciamo che hai due pezzi di metallo grey elementare. Uno è un pezzo speso, l'altro è sottile. Sai che uno è composto da ferro e l'altro da stagno, ma hai dimenticato quale è quale! Per fortuna, hai effettuato misurazioni delle particelle $\alpha$ sparse usando l'apparato sperimentale. La figura mostra gli spettri energetici ottenuti da ciascun campione. L'asse $x$ è l'energia della particella scatenata $\alpha$, misurata ad un angolo $\theta = 175^\circ$. L'asse $y$ è proporzionale al numero di particelle $\alpha$ misurate con tale energia.
+Diciamo che hai due pezzi di metallo grigio elementare. Uno è spesso e l'altro è sottile. Sai che uno è composto di ferro e l'altro di stagno, ma hai dimenticato quale è quale! Per fortuna, hai effettuato misurazioni delle particelle $\alpha$ disperse utilizzando l'apparato sperimentale. La figura mostra gli spettri energetici ottenuti da ciascun campione. L'asse $x$ rappresenta l'energia della particella $\alpha$ dispersa, misurata a un angolo $\theta = 175^\circ$. L'asse $y$ è proporzionale al numero di particelle $\alpha$ misurate con quella energia.
 
-Quale grafico corrisponde a quale elemento, e quale è il pezzo più speso? Spiegate il vostro ragionamento con calcolo e parole. (4 punti)
+Quale grafico corrisponde a quale elemento, e quale è il pezzo più spesso? Spiega il tuo ragionamento con calcoli e parole. (4 punti)
 
 <!--fig:start-->
 ![[_attachments/2023-ASOE-Physics-Past-Paper-ASI/2023-ASOE-Physics-Past-Paper-ASI_p15_f12.png]]
-*Figura 3: configurazione di dispersione delle particelle alfa*
+*Figura 3: dispositivo per la diffusione delle particelle alfa*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2023-ASOE-Physics-Past-Paper-ASI/2023-ASOE-Physics-Past-Paper-ASI_p15_f13.png]]
-*Figura 4: spettri energetici per stagno e ferro*
+*Figura 4: spettri energetici per lo stagno e il ferro*
 <!--fig:end-->
 
 **Topic:** [[Nuclear & Particle Physics]], [[Conservation of Energy]], [[Conservation of Momentum]]
@@ -1107,7 +1114,7 @@ Quale grafico corrisponde a quale elemento, e quale è il pezzo più speso? Spie
 
 
 
-<span class="atom-split" id="q32" data-atom="q32" data-title="ASOE 2023 — Quesito 32" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,object/nucleus"></span>
+<span class="atom-split" id="q32" data-atom="q32" data-title="ASOE 2023 — Quesito 32" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,object/nucleus,topic/nuclear-e-particle-physics,topic/electrostatics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1133,15 +1140,13 @@ Assume that we have an unknown compound that has two elements, $X$ and $Y$, in a
 
 <div class="qlang-split" data-lang="it"></div>
 
-Mentre possiamo trovare l'energia della particella dispersa per un determinato angolo, questo non dà alcuna informazione sulla probabilità di dispersione in quell'angolo. Poiché le particelle $\alpha$ sono cariche ($+2$), e si disperdono dai nuclei che sono anche carichi, questo cambia la probabilità di dispersione in un particolare angolo. Questa probabilità è approssimativamente data da:
-$$P(\theta, m_2) \approx \left(\frac{Z_1 Z_2 e^2 (1+\gamma)}{4E_0}\right)^2 \frac{1}{\sin^4(\theta/2)} \frac{(1+\gamma^2+2\gamma\cos\theta)^{3/2}}{1+\gamma\cos\theta}$$
-se $Z_1$ e $Z_2$ sono le cariche dei nuclei, $m_1$ e $m_2$ sono le masse dei nuclei e $\gamma = m_1/m_2$.
+Sebbene si possa determinare l'energia della particella dispersa per un dato angolo, ciò non fornisce alcuna informazione sulla probabilità di dispersione in quell'angolo. Poiché le particelle $\alpha$ sono cariche ($+2$) e si disperdono urtando contro nuclei anch'essi carichi, ciò modifica la probabilità di dispersione in un angolo specifico. Questa probabilità è approssimativamente data da: $$P(\theta, m_2) \approx \left(\frac{Z_1 Z_2 e^2 (1+\gamma)}{4E_0}\right)^2 \frac{1}{\sin^4(\theta/2)} \frac{(1+\gamma^2+2\gamma\cos\theta)^{3/2}}{1+\gamma\cos\theta}$$, dove $Z_1$ e $Z_2$ sono le cariche dei nuclei, $m_1$ e $m_2$ sono le masse dei nuclei, e $\gamma = m_1/m_2$.
 
-Supponiamo che abbiamo un composto sconosciuto che ha due elementi, $X$ e $Y$, in un composto $X_k Y_n$, dove $k$, $n$ sono enti che indicano il rapporto di $X$ e $Y$. Gli elementi $X$ e $Y$ hanno rispettivamente masse $m_X$, $m_Y$ e cariche $Z_X$ e $Z_Y$. Se si utilizza la stessa configurazione sperimentale, scrivere un rapporto per le altezze delle cime da $X$ e $Y$, in termini di quantità sopra indicate, e $m_\alpha$. (4 punti)
+Si supponga di avere un composto sconosciuto che contiene due elementi, $X$ e $Y$, in un composto $X_k Y_n$, dove $k$ e $n$ sono numeri interi che indicano il rapporto tra $X$ e $Y$. Gli elementi $X$ e $Y$ hanno masse $m_X$ e $m_Y$ e cariche $Z_X$ e $Z_Y$, rispettivamente. Se si utilizza la stessa configurazione sperimentale, si scriva un rapporto per le altezze dei picchi provenienti da $X$ e $Y$, in termini delle grandezze sopra indicate e di $m_\alpha$. (4 punti)
 
 <!--fig:start-->
 ![[_attachments/2023-ASOE-Physics-Past-Paper-ASI/2023-ASOE-Physics-Past-Paper-ASI_p16_f14.png]]
-*Formula di probabilità di dispersione e configurazione*
+*Formula e configurazione della probabilità di scattering*
 <!--fig:end-->
 
 **Topic:** [[Nuclear & Particle Physics]], [[Electrostatics]], [[Conservation of Energy]]
@@ -1152,7 +1157,7 @@ Supponiamo che abbiamo un composto sconosciuto che ha due elementi, $X$ e $Y$, i
 
 
 
-<span class="atom-split" id="q33" data-atom="q33" data-title="ASOE 2023 — Quesito 33" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,object/nucleus"></span>
+<span class="atom-split" id="q33" data-atom="q33" data-title="ASOE 2023 — Quesito 33" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,object/nucleus,topic/nuclear-e-particle-physics,topic/electrostatics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1189,7 +1194,7 @@ Questa tecnica di misura ci permette di determinare quali elementi sono presenti
 
 
 
-<span class="atom-split" id="q34" data-atom="q34" data-title="ASOE 2023 — Quesito 34" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,object/disk"></span>
+<span class="atom-split" id="q34" data-atom="q34" data-title="ASOE 2023 — Quesito 34" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,object/disk,topic/wave-optics,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1221,20 +1226,17 @@ If a Secchi disk is at a depth $d$ below the surface of the water, write an expr
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Sezione D: Visto Secchis**
+**Sezione D: Vedere i Secchi**
 
-Un disco Secchi è uno strumento utilizzato per misurare la turbidezza (nuvolosità) di un corpo d'acqua. È costituito da un disco diviso in quarti alternatamente dipinto in bianco e nero. Il disco viene abbassato nell'acqua fino alla profondità di "secchi" a cui non può più essere visto. L'attenuazione della luce può essere calcolata usando la legge di Beer-Lambert:
-$$I = I_0 e^{-\mu z}$$
-se $\mu$ è il coefficiente di attenuazione del fluido, $e$ è il numero di Euler $= 2.71828$, $z$ è la lunghezza del percorso della luce attraverso il fluido, $I$ è l'intensità della luce osservata e $I_0$ è l'intensità iniziale della sorgente luminosa.
+Il disco di Secchi è uno strumento utilizzato per misurare la torbidità (l'opacità) di una massa d'acqua. Consiste in un disco suddiviso in quattro quarti dipinti alternativamente di nero e di bianco. Il disco viene calato nell'acqua fino alla profondità di Secchi, a cui non è più visibile. L'attenuazione della luce può essere calcolata utilizzando la legge di Beer-Lambert: $$I = I_0 e^{-\mu z}$$, dove $\mu$ è il coefficiente di attenuazione del fluido, $e$ è il numero di Eulero $= 2.71828$, $z$ è la lunghezza del percorso della luce attraverso il fluido, $I$ è l'intensità della luce osservata e $I_0$ è l'intensità iniziale della sorgente luminosa.
 
-Se c'è una intensità luminosa ambientale $I_f$, allora:
-$$I = (I_0 - I_f)e^{-\mu z} + I_f$$
+Se c'è un'intensità della luce ambientale $I_f$, allora: $$I = (I_0 - I_f)e^{-\mu z} + I_f$$
 
-Se un disco di Secchi si trova a una profondità $d$ sotto la superficie dell'acqua, scrivere un'espressione per la lunghezza totale del percorso $z$ per la luce che passa direttamente dalla superficie al disco e poi si riflette e ritorna all'osservatore sulla superficie. 1 punto
+Se un disco di Secchi si trova a una profondità di $d$ sotto la superficie dell'acqua, scrivi un'espressione per la lunghezza del percorso totale $z$ della luce che, partendo dalla superficie, scende dritta verso il disco, poi si riflette e ritorna all'osservatore sulla superficie. (1 punto)
 
 <!--fig:start-->
 ![[_attachments/2023-ASOE-Physics-Past-Paper-ASI/2023-ASOE-Physics-Past-Paper-ASI_p18_f16.png]]
-*Secchi disc alternando bianco e nero*
+*Disco di Secchi a strisce alternate nere e bianche*
 <!--fig:end-->
 
 **Topic:** [[Wave Optics]], [[Geometric Optics]]
@@ -1242,10 +1244,11 @@ Se un disco di Secchi si trova a una profondità $d$ sotto la superficie dell'ac
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Disk (object)|Disk]]
 **Fonte:** [Testo (PDF) — p.18](https://drive.google.com/file/d/11zBiBIAVJt8AoGqUpvDqswz8-P_LvNKa/view)
+**Risposta:** **2d**
 
 
 
-<span class="atom-split" id="q35" data-atom="q35" data-title="ASOE 2023 — Quesito 35" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q35" data-atom="q35" data-title="ASOE 2023 — Quesito 35" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,topic/wave-optics,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1272,7 +1275,7 @@ Supponendo che l'intensità iniziale della luce sia superiore all'intensità lum
 
 
 
-<span class="atom-split" id="q36" data-atom="q36" data-title="ASOE 2023 — Quesito 36" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,object/disk"></span>
+<span class="atom-split" id="q36" data-atom="q36" data-title="ASOE 2023 — Quesito 36" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,object/disk,topic/wave-optics,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1304,21 +1307,17 @@ Ensure you explain where each of the terms come from. Does this formula account 
 
 <div class="qlang-split" data-lang="it"></div>
 
-La superficie dell'acqua rifletterà anche parte della luce iniziale, creando un'intensità luminosa ambientale $I_f = R_f I_0$. La formula di intensità diventa quindi:
-$$\frac{I}{I_0} = (1 - R_f)e^{-\mu z} + R_f$$
-dove $R_f$ è la riflettività della superficie dell'acqua, $R_w \approx 1$ è la riflettività della parte bianca del disco Secchi e $R_k \approx 0$ è la riflettività della parte nera.
+La superficie dell'acqua rifletterà anche parte della luce iniziale, creando un'intensità della luce ambientale pari a $I_f = R_f I_0$. Pertanto, la formula dell'intensità diventa: $$\frac{I}{I_0} = (1 - R_f)e^{-\mu z} + R_f$$, dove $R_f$ è la riflettività della superficie dell'acqua, $R_w \approx 1$ è la riflettività della parte bianca del disco di Secchi e $R_k \approx 0$ è la riflettività della parte nera.
 
-Spiega perché l'intensità della luce riflessa sulla parte bianca del disco Secchi che raggiunge l'osservatore alla superficie è data da:
-$$\frac{I_w}{I_0} = (1 - R_f) R_w e^{-\mu z} + R_f$$
-Assicurati di spiegare da dove provengono i termini. Questa formula si riferisce alla luce che si riflette nell'acqua? (3 punti)
+Spiega perché l'intensità della luce riflessa dalla parte bianca del disco di Secchi che raggiunge l'osservatore in superficie è data da: $$\frac{I_w}{I_0} = (1 - R_f) R_w e^{-\mu z} + R_f$$ Assicurati di spiegare da dove proviene ciascun termine. La formula tiene conto della luce ambientale riflessa dall'acqua? (3 punti)
 
 <!--fig:start-->
 ![[_attachments/2023-ASOE-Physics-Past-Paper-ASI/2023-ASOE-Physics-Past-Paper-ASI_p19_f17.png]]
-*Disco di secchi nel diagramma dell'acqua Figura 2*
+*Diagramma del disco di Secchi in acqua, Figura 2*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2023-ASOE-Physics-Past-Paper-ASI/2023-ASOE-Physics-Past-Paper-ASI_p20_f18.png]]
-*Geometria del disco di osservatore e Secchi*
+*Geometria dell'osservatore e del disco di Secchi*
 <!--fig:end-->
 
 **Topic:** [[Wave Optics]], [[Geometric Optics]]
@@ -1329,7 +1328,7 @@ Assicurati di spiegare da dove provengono i termini. Questa formula si riferisce
 
 
 
-<span class="atom-split" id="q37" data-atom="q37" data-title="ASOE 2023 — Quesito 37" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,object/disk"></span>
+<span class="atom-split" id="q37" data-atom="q37" data-title="ASOE 2023 — Quesito 37" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,object/disk,topic/wave-optics,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1356,7 +1355,7 @@ Determinare un'espressione per l'intensità della luce riflessa dalla parte nera
 
 
 
-<span class="atom-split" id="q38" data-atom="q38" data-title="ASOE 2023 — Quesito 38" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q38" data-atom="q38" data-title="ASOE 2023 — Quesito 38" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,topic/wave-optics,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1387,7 +1386,7 @@ Usando le espressioni sopra, scrivete un'espressione semplificata per il contras
 
 
 
-<span class="atom-split" id="q39" data-atom="q39" data-title="ASOE 2023 — Quesito 39" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q39" data-atom="q39" data-title="ASOE 2023 — Quesito 39" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,topic/wave-optics,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1416,7 +1415,7 @@ $$\mu = \frac{1}{z} \ln\left[(1-R_f)\left(\frac{R_w - R_k}{R_f C_a} - \frac{R_k}
 
 
 
-<span class="atom-split" id="q40" data-atom="q40" data-title="ASOE 2023 — Quesito 40" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,object/disk"></span>
+<span class="atom-split" id="q40" data-atom="q40" data-title="ASOE 2023 — Quesito 40" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,object/disk,topic/wave-optics,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1441,10 +1440,11 @@ Supponiamo che il fluido abbia una riflessione di $R_f = 0.2$ e che il disco rim
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Disk (object)|Disk]]
 **Fonte:** [Testo (PDF) — p.21](https://drive.google.com/file/d/11zBiBIAVJt8AoGqUpvDqswz8-P_LvNKa/view)
+**Risposta:** **0.72/m**
 
 
 
-<span class="atom-split" id="q41" data-atom="q41" data-title="ASOE 2023 — Quesito 41" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,object/disk"></span>
+<span class="atom-split" id="q41" data-atom="q41" data-title="ASOE 2023 — Quesito 41" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,object/disk,topic/wave-optics,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1483,7 +1483,7 @@ Quale delle seguenti modifiche consentirebbe di misurare una minima turbidezità
 
 
 
-<span class="atom-split" id="q42" data-atom="q42" data-title="ASOE 2023 — Quesito 42" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q42" data-atom="q42" data-title="ASOE 2023 — Quesito 42" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,topic/wave-optics,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1510,7 +1510,7 @@ La riflessione del fluido è nota solo per $\pm 20\%$. Il valore superiore ($+20
 
 
 
-<span class="atom-split" id="q43" data-atom="q43" data-title="ASOE 2023 — Quesito 43" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q43" data-atom="q43" data-title="ASOE 2023 — Quesito 43" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,topic/wave-optics,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1537,7 +1537,7 @@ Trova la limite di turbidezità estrema data la tua risposta alla domanda preced
 
 
 
-<span class="atom-split" id="q44" data-atom="q44" data-title="ASOE 2023 — Quesito 44" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,object/spring,object/cart,object/inclined-plane"></span>
+<span class="atom-split" id="q44" data-atom="q44" data-title="ASOE 2023 — Quesito 44" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,object/spring,object/cart,object/inclined-plane,topic/newtonian-mechanics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1567,19 +1567,19 @@ Draw a force diagram of the forces on the trailer while on horizontal ground. (1
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Sezione E: camion a remorchio**
+**Sezione E: Camion per il traino di rimorchi**
 
-Un camion sta trainando un rimorchio con un dispositivo di trainaggio insolito: una molla leggera con costante molla $k = 200\,\text{N}\cdot\text{m}^{-1}$ e lunghezza naturale $\ell_0 = 1.00\,\text{m}$. Il camion si sta muovendo a una velocità costante di $v = 10.0\,\text{m}\cdot\text{s}^{-1}$ rispetto al suolo. La strada è su una collina tale che il camion percorra prima un terreno piatto e orizzontale, poi una penetrazione $\theta = 20^\circ$ rispetto all'orizzontale e poi ritorna sul terreno orizzontale. Supponiamo che il camion e il rimorchio passino senza problemi tra le diverse inclinazioni e che ogni segmento sia abbastanza lungo da raggiungere l'equilibrio del sistema. La massa del rimorchio è $m = 500\,\text{kg}$ e il coefficiente di attrito tra le ruote e il terreno è $\mu = 0.05$. Supponiamo l'accelerazione gravitazionale $g = 9.80\,\text{m}\cdot\text{s}^{-1}$.
+Un camion traina un rimorchio con un dispositivo di traino insolito: una molla leggera con costante elastica $k = 200\,\text{N}\cdot\text{m}^{-1}$ e lunghezza a riposo $\ell_0 = 1.00\,\text{m}$. Il camion si muove a velocità costante di $v = 10.0\,\text{m}\cdot\text{s}^{-1}$ rispetto al suolo. La strada si trova su una collina in modo tale che il camion percorra inizialmente un tratto pianeggiante e orizzontale, poi salga su una pendenza di $\theta = 20^\circ$ rispetto all'orizzontale e infine torni al suolo orizzontale. Si assuma che il camion e il rimorchio passino in modo graduale tra le diverse pendenze e che ciascun tratto sia sufficientemente lungo perché il sistema raggiunga l'equilibrio. La massa del rimorchio è $m = 500\,\text{kg}$ e il coefficiente di attrito tra le ruote e il suolo è $\mu = 0.05$. Si assuma che l'accelerazione di gravità sia $g = 9.80\,\text{m}\cdot\text{s}^{-1}$.
 
-Disegnare un diagramma delle forze sul rimorchio mentre si trova in terra orizzontale. 1 punto
+Disegna un diagramma delle forze che agiscono sul rimorchio quando si trova su un terreno orizzontale. (1 punto)
 
 <!--fig:start-->
 ![[_attachments/2023-ASOE-Physics-Past-Paper-ASI/2023-ASOE-Physics-Past-Paper-ASI_p22_f19.png]]
-*Trasporto e rimorchio con molla a piatto*
+*Camion e rimorchio con molla su piano*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2023-ASOE-Physics-Past-Paper-ASI/2023-ASOE-Physics-Past-Paper-ASI_p22_f20.png]]
-*Trasporto su segmenti collinari Figura 2*
+*Camion sui tratti in salita, Figura 2*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]], [[Oscillations & Waves]]
@@ -1590,7 +1590,7 @@ Disegnare un diagramma delle forze sul rimorchio mentre si trova in terra orizzo
 
 
 
-<span class="atom-split" id="q45" data-atom="q45" data-title="ASOE 2023 — Quesito 45" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,object/spring,object/cart,object/inclined-plane"></span>
+<span class="atom-split" id="q45" data-atom="q45" data-title="ASOE 2023 — Quesito 45" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,object/spring,object/cart,object/inclined-plane,topic/newtonian-mechanics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1627,7 +1627,7 @@ Disegnare un diagramma delle forze sul rimorchio mentre si trova in pensione. 1 
 
 
 
-<span class="atom-split" id="q46" data-atom="q46" data-title="ASOE 2023 — Quesito 46" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,object/spring,object/cart"></span>
+<span class="atom-split" id="q46" data-atom="q46" data-title="ASOE 2023 — Quesito 46" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,object/spring,object/cart,topic/newtonian-mechanics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1652,10 +1652,11 @@ Determinare la lunghezza della molla mentre il rimorchio viene rimorchiato su te
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Spring (object)|Spring]], [[Cart (object)|Cart]]
 **Fonte:** [Testo (PDF) — p.23](https://drive.google.com/file/d/11zBiBIAVJt8AoGqUpvDqswz8-P_LvNKa/view)
+**Risposta:** **2.23m**
 
 
 
-<span class="atom-split" id="q47" data-atom="q47" data-title="ASOE 2023 — Quesito 47" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,object/spring,object/cart,object/inclined-plane"></span>
+<span class="atom-split" id="q47" data-atom="q47" data-title="ASOE 2023 — Quesito 47" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,object/spring,object/cart,object/inclined-plane,topic/newtonian-mechanics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1680,10 +1681,11 @@ Determinare la lunghezza della molla mentre il rimorchio viene rimorchiato sulla
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Spring (object)|Spring]], [[Cart (object)|Cart]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.23](https://drive.google.com/file/d/11zBiBIAVJt8AoGqUpvDqswz8-P_LvNKa/view)
+**Risposta:** **10.5 m**
 
 
 
-<span class="atom-split" id="q48" data-atom="q48" data-title="ASOE 2023 — Quesito 48" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,object/cart,object/inclined-plane"></span>
+<span class="atom-split" id="q48" data-atom="q48" data-title="ASOE 2023 — Quesito 48" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Onde e Oscillazioni,object/cart,object/inclined-plane,topic/newtonian-mechanics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1709,15 +1711,15 @@ Sketch the velocity of the trailer relative to the ground, $v$, as a function of
 
 <div class="qlang-split" data-lang="it"></div>
 
-Segnare la velocità del rimorchio rispetto al suolo, $v$, in funzione della posizione lungo la pendenza utilizzando gli assi dati. 2 punti)
+Traccia la velocità del rimorchio rispetto al suolo, $v$, in funzione della posizione lungo il piano inclinato, utilizzando gli assi forniti. (2 punti)
 
 <!--fig:start-->
 ![[_attachments/2023-ASOE-Physics-Past-Paper-ASI/2023-ASOE-Physics-Past-Paper-ASI_p23_f22.png]]
-*Velocità vs assi di posizione per lo schema*
+*Assi velocità vs posizione per lo schizzo*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2023-ASOE-Physics-Past-Paper-ASI/2023-ASOE-Physics-Past-Paper-ASI_p23_f23.png]]
-*Diagramma posizione vs pendenza per rimorchio*
+*Diagramma posizione vs pendenza per il rimorchio*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]], [[Oscillations & Waves]]

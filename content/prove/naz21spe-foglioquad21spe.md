@@ -163,19 +163,19 @@ Effettua e riporta in tabella le misure necessarie atte a verificare l'attendibi
 
 <div class="qlang-split" data-lang="en"></div>
 
-The position of the sphere on the circular driving section can be expressed by direct measurement of the length of an arc. Note the circle arc $\overset{\frown}{AB}$ and the radius $R$, you have $\theta = \overset{\frown}{AB}/R$. The height $h$ of the centre of mass of the sphere as a function of the angle $\theta$ is:
+The position of the sphere on the circular guide portion can be expressed by directly measuring the length of an arc. Given the circular arc $\overset{\frown}{AB}$ and the radius $R$, we have $\theta = \overset{\frown}{AB}/R$. The height $h$ of the sphere's center of mass as a function of the angle $\theta$ is:
 
 $$h = (R - r)(1 - \cos\theta)$$
 
-It can be shown that if the normal force $\vec{N}$ and the dissipative force $\vec{F}$ are the ones described, there is a simple relationship that expresses the variation in the amplitude of oscillations $\Delta\theta$ in each complete oscillation performed by the sphere:
+It can be shown that, if the normal force $\vec{N}$ and the dissipative force $\vec{F}$ are as described, then there exists a simple relationship expressing the variation of the amplitude of the oscillations $\Delta\theta$ in each complete oscillation performed by the sphere:
 
 $$\Delta\theta = 4k \quad (1)$$
 
-It shall draw up and report on the measures necessary to verify the reliability of the report (1), including a graphic representation. The graph shows the coefficient $k$.
+Carry out and record in a table the measurements needed to verify the reliability of relation (1), and also provide a graphical representation of it. Derive the coefficient $k$ from the graph.
 
 <!--fig:start-->
 ![[_attachments/Naz21Spe-FoglioQuad21Spe/Naz21Spe-FoglioQuad21Spe_p1_f1.png]]
-*Geometry of spherical oscillations on the arcuate drive*
+*Geometry of oscillations of a sphere on an arched guide*
 <!--fig:end-->
 
 **Topic:** [[Oscillations & Waves]], [[Conservation of Energy]]

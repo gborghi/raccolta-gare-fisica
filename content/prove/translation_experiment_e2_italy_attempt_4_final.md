@@ -324,302 +324,53 @@ Q
 
 <div class="qlang-split" data-lang="en"></div>
 
-Experiments
-Italy
-E2
-page 1 of 13
+Experiment Italy E2 page 1 of 13
 
-Experiments
-Italy
-E2
-Page 2 of 13
+Experiment Italy E2 page 2 of 13
 
-x
-y
-$y_0$
+x y $y_0$
 
-Experiments
-Italy
-E2
-page 3 of 13
-The camel-shaped potential of the magnetic trap works like an oscillator.
-It's one-dimensional. This means that if you move graphite away from the equilibrium position a little bit,
-along the axis
+Experiment Italy E2 page 3 of 13 The camel-hump potential of the magnetic trap acts like a one-dimensional oscillator. This means that if the graphite is displaced slightly from the equilibrium position along the axis
 
-z
-M
-$\chi$
-$\chi$
-Q
-$\mu\text{A}$
+z M $\chi$ $\chi$ Q $\mu\text{A}$
 
-Experiments
-Italy
-E2
-Page 4 of 13
+Experiment Italy E2 page 4 of 13
 
-1.
-2.
-3.
-4.
-5.
-6.
-7.
-HB/0.3, HB/0.5, HB/0.7, e HB/0.9.
-Note the constants and data for calculating the exact diameters. You may need it.
-The problem is to break down the graphite bars and reduce them to the length required by the problem.
-8.
-9.
+1. 2. 3. 4. 5. 6. 7. HB/0.3, HB/0.5, HB/0.7, and HB/0.9. Note down the constants and data for calculating the exact diameters. You may need to break the graphite rods down to the length required by the problem. 8. 9.
 
-Experiments
-Italy
-E2
-page 5 of 13
-10.
-11.
-12.
-13.
-14.
-15.
-1.
-2.
-3.
-4.
-R
-L
-$\varepsilon_M$
-$\rho$
-3
-d
-d
-d
-d
-T
-$\mu_0$
-$\times$
-$-6$
-$k_B$
-$\times$
-$-23$
-g
-2
+Experiment Italy E2 page 5 of 13 10. 11. 12. 13. 14. 15. 1. 2. 3. 4. R L $\varepsilon_M$ $\rho$ 3 d d d d T $\mu_0$ $\times$ $-6$ $k_B$ $\times$ $-23$ g 2
 
-Experiments
-Italy
-E2
-page 6 of 13
+Experiment Italy E2 page 6 of 13
 
-M
-m
-M
-M =
-m
-$\pi$
-L
-$R^2$
-R
-L
-M
-M
-x
-B
-x $\leq$
-(x) =
-BI
-m
-$\mu_0$
-$2\pi$
-L
-$x_P$
-x
-x
+M m M M = m $\pi$ L $R^2$ R L M M x B x $\leq$ (x) = BI m $\mu_0$ $2\pi$ L $x_P$ x x
 
-Experiments
-Italy
-E2
-page 7 of 13
+Experiment Italy E2 page 7 of 13
 
-$B_0$
-B
-x
-$\leq x \leq$
-x
-p
-M
+$B_0$ B x $\leq x \leq$ x p M
 
-1.
-2.
-3.
-4.
-5.
-x
-R
+1. 2. 3. 4. 5. x R
 
-Experiments
-Italy
-E2
-page 8 of 13
+Experiment Italy E2 page 8 of 13
 
-6.
-7.
-$x_\text{OFFSET}$
-x
-x
-$\chi$
-$y_0$
-$y_0$
-(
-)
-$F_M$ $y_0$
-$\chi$
-$y_0$
-$\mu = (1 + \chi)\mu_0$
-$\mu$
-(
-) = $-$
-f (
-)
-$F_M$ $y_0$
-$\chi$
-$\mu_0$ $M^2$ $V_r$
-2
-$R^4$
-$a^5$
-$y_0$
-a
-(
-)
-$F_M$ $y_0$
-$V_r$
-M
-a
-a = R +
-/2
-$\varepsilon_M$
-$\varepsilon_M$
-$\varepsilon_M$
-f (u)
-f(u) =
-$4u(3-$
-$)(1-$
-)
-$u^2$
-$u^2$
-$(1+u^2)^5$
-$y_0$
+6. 7. $x_\text{OFFSET}$ x x $\chi$ $y_0$ $y_0$ ( ) $F_M$ $y_0$ $\chi$ $y_0$ $\mu = (1 + \chi)\mu_0$ $\mu$ ( ) = $-$ f ( ) $F_M$ $y_0$ $\chi$ $\mu_0$ $M^2$ $V_r$ 2 $R^4$ $a^5$ $y_0$ a ( ) $F_M$ $y_0$ $V_r$ M a a = R + /2 $\varepsilon_M$ $\varepsilon_M$ $\varepsilon_M$ f (u) f(u) = $4u(3-$ $)(1-$ ) $u^2$ $u^2$ $(1+u^2)^5$ $y_0$
 
-Experiments
-Italy
-E2
-page 9 of 13
-$\chi$
+Experiment Italy E2 page 9 of 13 $\chi$
 
-Experiments
-Italy
-E2
-page 10 of 13
+Experiment Italy E2 page 10 of 13
 
-$\chi$
-y0
-$\chi$
-z
-=
-$U_M$
-1
-$2\ k_z z^2$
-$k_z$
-z
-$k_z$
-M
-$\chi$
-= $-$
-$\chi$
-$k_z$
-$C_1\mu_0$ $M^2 V_r$
-$\mu_0$
-$V_r$
-$C_1$
-2
-l
-A
+$\chi$ y0 $\chi$ z = $U_M$ 1 $2\ k_z z^2$ $k_z$ z $k_z$ M $\chi$ = $-$ $\chi$ $k_z$ $C_1\mu_0$ $M^2 V_r$ $\mu_0$ $V_r$ $C_1$ 2 l A
 
-Experiments
-Italy
-E2
-page 11 of 13
-$\chi$
+Experiment Italy E2 page 11 of 13 $\chi$
 
-Experiments
-Italy
-E2
-page 12 of 13
+Experiment Italy E2 page 12 of 13
 
-It is noted that the oscillation of the graphite bar is slowed by friction with the air. You want to understand
-What is the dependence of friction on the shape of the graphite bar (diameter and length) for
-estimate the viscosity of the air
-.
+It is observed that the oscillation of the graphite rod is damped by friction with the air. The aim is to determine how the friction depends on the shape of the small graphite rod (diameter and length) in order to estimate the viscosity of the air.
 
-$\mu\text{A}$
-z(t) = A
-$\sin(\omega t)$
-$e^{-t/\tau}$
-A
-$\omega = 2\pi f$
-t
-$e^{-t/\tau}$
-$\tau$
-$Q = \omega\tau/2$
-Q
-Q
-Q
-$\tau$
-$\tau$ =
-ln(0.607 $\times$
-)
-2
-3
-$\rho r^2$
-$\mu\text{A}$
-l
-r
-$\rho$ r
-l
-$\mu\text{A}$
-$\tau$
-$\tau$
-$\tau$
-$\mu\text{A}$
-2
-)
-0.5
-=
-$a_n$
-4
-$T\omega$
-$k_B$
-The following is the list of the countries:
-$\sqrt{}$
-$k_B$
-T
-mR
-$\tau$
+$\mu\text{A}$ z(t) = A $\sin(\omega t)$ $e^{-t/\tau}$ A $\omega = 2\pi f$ t $e^{-t/\tau}$ $\tau$ $Q = \omega\tau/2$ Q Q Q $\tau$ $\tau$ = ln(0.607 $\times$ ) 2 3 $\rho r^2$ $\mu\text{A}$ l r $\rho$ r l $\mu\text{A}$ $\tau$ $\tau$ $\tau$ $\mu\text{A}$ 2 ) 0.5 = $a_n$ 4 $T\omega$ $k_B$ QmR $\sqrt{}$ $k_B$ T mR $\tau$
 
-Experiments
-Italy
-E2
-page 13 of 13
+Experiment Italy E2 page 13 of 13
 
-$a_n$
-S
-S
-l
-$\Delta z$
-S
-N
-$\Delta z$
-N
-S
-Q
+$a_n$ S S l $\Delta z$ S N $\Delta z$ N S Q
 
 **Topic:** [[Magnetism]], [[Oscillations & Waves]], [[Fluid Mechanics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]

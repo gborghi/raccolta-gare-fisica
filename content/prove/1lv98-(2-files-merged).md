@@ -20,16 +20,21 @@ tags:
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BDRYsFiUmzbLr1vtkF-vBiRQM9wCzuZa/view)
 **Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q1.** A sealed container holds rarefied gas (a perfect gas to a good approximation); the pressure is measured at various temperatures and the data are plotted on a graph as a function of temperature. Which of the following graphs will be found? *[Five graphs $P$ vs $T_C$ (°C) A–E; the correct one is an increasing straight line that does NOT pass through the origin, intercepting the $P$ axis at a positive value at $T_C=0$.]*
+**Q1.** A sealed container holds rarefied gas (which is, to a good approximation, an ideal gas); the pressure is measured at various temperatures, and the data are plotted as a graph versus temperature. Which of the following graphs will be obtained? *[Five graphs $P$ vs $T_C$ (°C) A–E; the correct one is an increasing straight line that does NOT pass through the origin and intersects the $P$ axis at a positive value at $T_C=0$.]*
 
-**Answer:** **D**
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BDRYsFiUmzbLr1vtkF-vBiRQM9wCzuZa/view)
+**Risposta:** **D**
 
 
 
@@ -51,9 +56,14 @@ tags:
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q2.** Two waves $M$ and $N$ overlap at a point; the graph of the resulting displacement as a function of time is $R$ (at the top). The displacement of wave $N$ alone is the graph at the bottom ($N$, sinusoidal). Among graphs A–E, which one best describes the displacement as a function of time of wave $M$? *[NB: all graphs refer to the same scale. For $M=R-N$, the correct graph is a sinusoid whose amplitude/phase makes $M+N=R$.]*
+**Q2.** Due waves $M$ and $N$ superpose at a point; the graph of the resulting displacement as a function of time is $R$ (at the top). The displacement of wave $N$ alone is the graph at the bottom ($N$, sinusoidal). Among graphs A–E, which best describes the displacement as a function of time for wave $M$? *[NB: all graphs refer to the same scale. For $M=R-N$, the correct graph is a sine wave whose amplitude/phase makes $M+N=R$.]*
 
-**Answer:** **B**
+**Topic:** [[Oscillations & Waves]]
+**Metodi:** [[Superposition Principle (metodo)|Superposition Principle]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1BDRYsFiUmzbLr1vtkF-vBiRQM9wCzuZa/view)
+**Risposta:** **B**
 
 
 
@@ -82,16 +92,21 @@ tags:
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q3.** The figure represents the force diagram acting on an object in the following situations: 1 — a metal sphere falling in a vacuum; 2 — a satellite in orbit around the Earth; 3 — a ball at rest on a billiard table.
+**Q3.** The figure shows the diagram of the forces acting on an object in the following situations: 1 — a metal sphere falling in a vacuum; 2 — a satellite in orbit around the Earth; 3 — a ball at rest on a billiard table.
 
 <!--fig:start-->
 ![[_attachments/1lv98 (2 files merged)/1lv98 (2 files merged)_p3_f1.png]]
-*Force diagram on the object: a single force, weight, directed downward.*
+*Diagram of forces on the object: a single force, the weight, directed downward.*
 <!--fig:end-->
 
- Which statements are correct? A) All three; B) Only 1 and 2; C) Only 2 and 3; D) Only 1; E) Only 3.
+Which statements are correct? A) All three; B) Only 1 and 2; C) Only 2 and 3; D) Only 1; E) Only 3.
 
-**Answer:** **B**
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Sphere (object)|Sphere]], [[Satellite (object)|Satellite]], [[Ball (object)|Ball]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BDRYsFiUmzbLr1vtkF-vBiRQM9wCzuZa/view)
+**Risposta:** **B**
 
 
 
@@ -142,9 +157,14 @@ tags:
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q5.** Which unit of measurement can be used to express the product of the pressure of a gas and the change in its volume? A) newton; B) newton × second; C) newton × meter; D) newton/square meter; E) watt.
+**Q5.** Which unit of measurement can be used to express the product of a gas's pressure and the change in its volume? A) newton; B) newton × second; C) newton × metre; D) newton/square metre; E) watt.
 
-**Answer:** **C**
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]]
+**Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
+**Objects:** [[Gas (object)|Gas]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BDRYsFiUmzbLr1vtkF-vBiRQM9wCzuZa/view)
+**Risposta:** **C**
 
 
 
@@ -174,17 +194,22 @@ tags:
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q6.** Two radioactive isotopes $X$ and $Y$ decay into stable isotopes, with half-lives $T_X=2t_0$ and $T_Y=3t_0$ ($t_0$ known interval). At a certain instant the numbers of radioactive atoms in the samples of $X$ and $Y$ are in the ratio $2:1$. After how much time will the two samples contain the same number of radioactive isotope atoms? A) $t_0$; B) $2t_0$; C) $3t_0$; D) $6t_0$; E) $8t_0$.
+**Q6.** The two radioactive isotopes $X$ and $Y$ decay into stable isotopes, with half-lives $T_X=2t_0$ and $T_Y=3t_0$ ($t_0$ known interval). At a certain instant, the numbers of radioactive atoms in the samples of $X$ and $Y$ are in the ratio $2:1$. After how much time will the two samples contain the same number of atoms of the radioactive isotope? A) $t_0$; B) $2t_0$; C) $3t_0$; D) $6t_0$; E) $8t_0$.
 <!--fig:start-->
 ![[_attachments/1lv98 (2 files merged)/1lv98 (2 files merged)_p4_f7.png]]
 *bucket rotating on a rope*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/1lv98 (2 files merged)/1lv98 (2 files merged)_p4_f8.png]]
-*five force diagrams object options A-E*
+*five diagrams, forces, object, options A-E*
 <!--fig:end-->
 
-**Answer:** **D**
+**Topic:** [[Nuclear & Particle Physics]]
+**Metodi:** [[Radioactive Decay Law (metodo)|Radioactive Decay Law]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Nucleus (object)|Nucleus]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1BDRYsFiUmzbLr1vtkF-vBiRQM9wCzuZa/view)
+**Risposta:** **D**
 
 
 
@@ -206,9 +231,14 @@ tags:
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q7.** A potential difference $V$ is applied to the electrodes of an X-ray tube. What is the minimum value of $V$ needed to produce X-rays of wavelength $\lambda$? A) $\dfrac{hf}{\lambda}$; B) $\dfrac{hc}{e\lambda}$; C) $\dfrac{h\lambda}{ec}$; D) $\dfrac{h\lambda}{e}$; E) $\dfrac{h\lambda}{cf}$.
+**Q7.** A potential difference of $V$ is applied across the electrodes of an X-ray tube. What is the minimum value of $V$ required to produce X-rays with wavelength $\lambda$? A) $\dfrac{hf}{\lambda}$; B) $\dfrac{hc}{e\lambda}$; C) $\dfrac{h\lambda}{ec}$; D) $\dfrac{h\lambda}{e}$; E) $\dfrac{h\lambda}{cf}$.
 
-**Answer:** **B**
+**Topic:** [[Modern-Quantum Physics]]
+**Metodi:** [[Photon Energy Relation (metodo)|Photon Energy Relation]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Photon (object)|Photon]], [[Electron (object)|Electron]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1BDRYsFiUmzbLr1vtkF-vBiRQM9wCzuZa/view)
+**Risposta:** **B**
 
 
 
@@ -230,9 +260,14 @@ tags:
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q8.** Between two objects, placed at a certain distance, the force of gravity acts. If both the mass of each object and the distance are doubled, the gravitational force turns out to be multiplied by a factor equal to... A) $\tfrac14$; B) $\tfrac12$; C) $1$; D) $2$; E) $4$.
+**Q8.** Between two objects placed at a certain distance from each other, the gravitational force acts. If both the mass of each object and the distance are doubled, the gravitational force is multiplied by a factor equal to... A) $\tfrac14$; B) $\tfrac12$; C) $1$; D) $2$; E) $4$.
 
-**Answer:** **C**
+**Topic:** [[Gravitation]]
+**Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BDRYsFiUmzbLr1vtkF-vBiRQM9wCzuZa/view)
+**Risposta:** **C**
 
 
 
@@ -247,16 +282,21 @@ tags:
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BDRYsFiUmzbLr1vtkF-vBiRQM9wCzuZa/view)
 **Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q9.** A bucket tied to a rope is set into uniform rotation on a horizontal plane; an object remains against the rough bottom, without falling onto the wall. Which diagram best represents the forces acting on the object in a reference frame fixed to the ground? *[Five diagrams A–E with arrows on a small block; the correct one shows weight (down), normal reaction of the bottom (toward the center/right) and friction (up), with a horizontal centripetal resultant.]*
+**Q9.** A bucket attached to a rope is set into uniform circular motion on a horizontal plane; an object remains against the rough bottom without falling onto the wall. Which diagram best represents the forces acting on the object in a frame of reference fixed to the ground? *[Five diagrams A–E showing arrows on a small cube; the correct one shows weight (downward), the reaction from the bottom (toward the center/to the right), and friction (upward), with a horizontal centripetal resultant.]*
 
-**Answer:** **A**
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Rope-String (object)|Rope/String]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BDRYsFiUmzbLr1vtkF-vBiRQM9wCzuZa/view)
+**Risposta:** **A**
 
 
 
@@ -278,9 +318,14 @@ tags:
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q10.** The Earth, of mass $M$, exerts a force $F$ on the Moon, of mass $m$. The magnitude of the force exerted by the Moon on the Earth is... A) $F$; B) $(m/M)F$; C) $(M/m)F$; D) $(m/M)^{1/2}F$; E) $(m/M)^2 F$.
+**Q10.** The Earth, with mass $M$, exerts a force $F$ on the Moon, which has mass $m$. The magnitude of the force exerted by the Moon on the Earth is... A) $F$; B) $(m/M)F$; C) $(M/m)F$; D) $(m/M)^{1/2}F$; E) $(m/M)^2 F$.
 
-**Answer:** **A**
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** —
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Planet (object)|Planet]], [[Satellite (object)|Satellite]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BDRYsFiUmzbLr1vtkF-vBiRQM9wCzuZa/view)
+**Risposta:** **A**
 
 
 
@@ -302,9 +347,14 @@ tags:
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q11.** Which of the following values represents the best estimate of the number of molecules present in the air contained in a telephone booth? A) $10^{17}$; B) $10^{20}$; C) $10^{23}$; D) $10^{26}$; E) $10^{29}$.
+**Q11.** Which of the following values represents the best estimate of the number of molecules present in the air inside a telephone booth? A) $10^{17}$; B) $10^{20}$; C) $10^{23}$; D) $10^{26}$; E) $10^{29}$.
 
-**Answer:** **D**
+**Topic:** [[Order-of-Magnitude Estimation]]
+**Metodi:** [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]], [[Ideal Gas Law (metodo)|Ideal Gas Law]]
+**Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Gas (object)|Gas]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1BDRYsFiUmzbLr1vtkF-vBiRQM9wCzuZa/view)
+**Risposta:** **D**
 
 
 
@@ -335,6 +385,8 @@ tags:
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1BDRYsFiUmzbLr1vtkF-vBiRQM9wCzuZa/view)
 **Risposta:** **B**
 
+
+
 <span class="atom-split" id="q14" data-atom="q14" data-title="OII 1998 1° Livello Quiz — Quesito 14" data-tags="nazione/italia,tipo-gara/individuale,livello/1-livello,difficolta/1,multidisciplina/mono,topic/geometric-optics,argomento/ottica,object/lens"></span>
 
 <div class="qlang-switch" data-default="it"></div>
@@ -353,9 +405,14 @@ tags:
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q14.** An object is placed at $12\ \text{cm}$ from a thin convex lens with focal length $4\ \text{cm}$. At what position is the image formed? A) At $6\ \text{cm}$ to the left of the lens; B) at $6\ \text{cm}$ to the right; C) at $8\ \text{cm}$ to the right; D) at $10\ \text{cm}$ to the right; E) at $12\ \text{cm}$ to the left.
+**Q14.** An object is placed at $12\ \text{cm}$ from a thin convex lens with a focal length of $4\ \text{cm}$. Where is the image formed? A) At $6\ \text{cm}$ to the left of the lens; B) at $6\ \text{cm}$ to the right; C) at $8\ \text{cm}$ to the right; D) at $10\ \text{cm}$ to the right; E) at $12\ \text{cm}$ to the left.
 
-**Answer:** **B**
+**Topic:** [[Geometric Optics]]
+**Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Lens (object)|Lens]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1BDRYsFiUmzbLr1vtkF-vBiRQM9wCzuZa/view)
+**Risposta:** **B**
 
 
 
@@ -377,9 +434,14 @@ tags:
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q15.** Three small charged spheres $S_1$, $S_2$, $S$ are at the vertices of a right triangle; the distance between $S_1$ and $S$ is greater than that between $S_2$ and $S$. On sphere $S$ acts the force $\vec F_0$ indicated (at $45°$, directed up-right). If the positions of $S_1$ and $S_2$ are swapped, which diagram correctly shows the total force $\vec F$ on $S$ (which has remained fixed)? *[Five diagrams A–E; correct: force directed down-left, forming with $SS_1$ an angle smaller than $45°$.]*
+**Q15.** Three small charged spheres $S_1$, $S_2$, $S$ are at the vertices of a right-angled triangle; the distance between $S_1$ and $S$ is greater than the distance between $S_2$ and $S$. On sphere $S$, the indicated force $\vec F_0$ acts (at $45°$, upward to the right). If the positions of $S_1$ and $S_2$ are swapped, which diagram correctly shows the resultant force $\vec F$ on $S$ (which has remained fixed)? *[Five diagrams A–E; correct: a force directed downward to the left, forming with $SS_1$ an angle smaller than $45°$.]*
 
-**Answer:** **C**
+**Topic:** [[Electrostatics]]
+**Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Vector Decomposition (metodo)|Vector Decomposition]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Point Charge (object)|Point Charge]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1BDRYsFiUmzbLr1vtkF-vBiRQM9wCzuZa/view)
+**Risposta:** **C**
 
 
 
@@ -394,16 +456,21 @@ tags:
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BDRYsFiUmzbLr1vtkF-vBiRQM9wCzuZa/view)
 **Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q16.** A ring $R$ weighing $10\ \text{N}$ is hung from a rope fixed at its ends $P$ and $Q$ to a horizontal axis; the rope forms angles of $30°$ with the axis. What is the tension of the rope? A) $5\ \text{N}$; B) $5\sqrt3\ \text{N}$; C) $10\ \text{N}$; D) $10\sqrt3\ \text{N}$; E) $20\ \text{N}$.
+**Q16.** A ring $R$ weighing $10\ \text{N}$ is suspended from a rope fixed at its ends $P$ and $Q$ to a horizontal axis; the rope makes angles of $30°$ with the axis. What is the tension in the rope? A) $5\ \text{N}$; B) $5\sqrt3\ \text{N}$; C) $10\ \text{N}$; D) $10\sqrt3\ \text{N}$; E) $20\ \text{N}$.
 
-**Answer:** **C**
+**Topic:** [[Rigid Body Statics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Rope-String (object)|Rope/String]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BDRYsFiUmzbLr1vtkF-vBiRQM9wCzuZa/view)
+**Risposta:** **C**
 
 
 
@@ -454,9 +521,14 @@ Three thin metal plates $L$, $M$, $N$ parallel; $M$ (central) is grounded, on $L
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q18.** An airplane moves in a vertical plane at constant speed along a circular arc trajectory of radius $R$. At the highest point the pilot feels *weightless*. What is the speed of the airplane at that point? A) $gR$; B) $\sqrt{gR}$; C) $g/R$; D) $\sqrt{g/R}$; E) $2gR$.
+**Q18.** An airplane moves in a vertical plane at constant speed along an arc of a circular path with radius $R$. At the highest point, the pilot feels *weightlessness*. What is the airplane's speed at that point? A) $gR$; B) $\sqrt{gR}$; C) $g/R$; D) $\sqrt{g/R}$; E) $2gR$.
 
-**Answer:** **B**
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BDRYsFiUmzbLr1vtkF-vBiRQM9wCzuZa/view)
+**Risposta:** **B**
 
 
 
@@ -471,16 +543,21 @@ Three thin metal plates $L$, $M$, $N$ parallel; $M$ (central) is grounded, on $L
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BDRYsFiUmzbLr1vtkF-vBiRQM9wCzuZa/view)
 **Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q19.** A closed container is thermally insulated by walls made of two layers of different materials $R$ and $S$. The thickness of $R$ (inner) is twice that of $S$. Temperatures: internal $+0.5\ °\text{C}$, at the junction $0\ °\text{C}$, external $-2.0\ °\text{C}$. Determine the ratio between the thermal conductivity of $R$ and that of $S$. A) $1$; B) $2$; C) $4$; D) $8$; E) $16$.
+**Q19.** A closed container is thermally insulated from walls consisting of two layers of different materials $R$ and $S$. The thickness of $R$ (inner) is twice that of $S$. Temperatures: internal $+0.5\ °\text{C}$, at the junction $0\ °\text{C}$, external $-2.0\ °\text{C}$. Determine the ratio of the thermal conductivity of $R$ to that of $S$. A) $1$; B) $2$; C) $4$; D) $8$; E) $16$.
 
-**Answer:** **D**
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BDRYsFiUmzbLr1vtkF-vBiRQM9wCzuZa/view)
+**Risposta:** **D**
 
 
 
@@ -502,9 +579,14 @@ Three thin metal plates $L$, $M$, $N$ parallel; $M$ (central) is grounded, on $L
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q20.** A force of $50\ \text{N}$ acts for $2\ \text{s}$ on a body of mass $1\ \text{kg}$, while it moves by $10\ \text{m}$. The impulse transferred to the body is... A) $1000\ \text{kg m s}^{-1}$; B) $500$; C) $100$; D) $50$; E) $10\ \text{kg m s}^{-1}$.
+**Q20.** A force of $50\ \text{N}$ acts for $2\ \text{s}$ on a body of mass $1\ \text{kg}$ while the body moves through a distance of $10\ \text{m}$. The impulse transferred to the body is... A) $1000\ \text{kg m s}^{-1}$; B) $500$; C) $100$; D) $50$; E) $10\ \text{kg m s}^{-1}$.
 
-**Answer:** **C**
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Block (object)|Block]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BDRYsFiUmzbLr1vtkF-vBiRQM9wCzuZa/view)
+**Risposta:** **C**
 
 
 
@@ -526,9 +608,14 @@ Three thin metal plates $L$, $M$, $N$ parallel; $M$ (central) is grounded, on $L
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q21.** A ball is thrown upward into the air; the trajectory (asymmetric) is schematized with the points $X$, $Y$ (top), $Z$. Among the points $X$, $Y$, $Z$ the speed of the ball is maximum... A) at point $X$; B) at point $Y$; C) at point $Z$; D) at points $X$ and $Y$; E) at points $X$ and $Z$.
+**Q21.** A ball is thrown upward into the air; the (asymmetric) trajectory is schematically represented by the points $X$, $Y$ (apex), $Z$. Between the points $X$, $Y$, $Z$, the ball's speed is greatest... A) at point $X$; B) at point $Y$; C) at point $Z$; D) at points $X$ and $Y$; E) at points $X$ and $Z$.
 
-**Answer:** **A**
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Ball (object)|Ball]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BDRYsFiUmzbLr1vtkF-vBiRQM9wCzuZa/view)
+**Risposta:** **A**
 
 
 
@@ -552,7 +639,12 @@ Three thin metal plates $L$, $M$, $N$ parallel; $M$ (central) is grounded, on $L
 
 **Q22.** The ammeter $A_3$ in the figure indicates a current of $6\ \text{A}$. The circuit has two parallel branches with $R_2=10\ \Omega$ (across $A_2$) and $R_1=5\ \Omega$ (across $A_1$). The ammeter $A_1$ will indicate... A) $2\ \text{A}$; B) $3\ \text{A}$; C) $4\ \text{A}$; D) $5\ \text{A}$; E) $6\ \text{A}$.
 
-**Answer:** **C**
+**Topic:** [[Circuits]]
+**Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Resistor (object)|Resistor]], [[Galvanometer (object)|Galvanometer]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1BDRYsFiUmzbLr1vtkF-vBiRQM9wCzuZa/view)
+**Risposta:** **C**
 
 
 
@@ -574,9 +666,14 @@ Three thin metal plates $L$, $M$, $N$ parallel; $M$ (central) is grounded, on $L
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q23.** Two different dynamometers $X$ and $Y$ are attached to each other; $Y$ is fixed to a wall, $X$ is pulled with force $F$ in the opposite direction. The spring constant of the spring of $X$ is twice that of $Y$ and the ratio of the rest lengths is $1.5$; the dynamometers are calibrated in newtons. What force is read on $Y$ if $X$ indicates $4\ \text{N}$? A) $0$; B) $4\ \text{N}$; C) $6\ \text{N}$; D) $8\ \text{N}$; E) $12\ \text{N}$.
+**Q23.** Two different dynamometers, $X$ and $Y$, are attached to each other; $Y$ is constrained to a wall, and $X$ is pulled with a force $F$ in the opposite direction. The spring constant of the spring in $X$ is twice that of $Y$, and the ratio of the relaxed lengths is $1.5$; the dynamometers are calibrated in newtons. What force is read on $Y$ if $X$ indicates $4\ \text{N}$? A) $0$; B) $4\ \text{N}$; C) $6\ \text{N}$; D) $8\ \text{N}$; E) $12\ \text{N}$.
 
-**Answer:** **B**
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Hooke's Law (metodo)|Hooke's Law]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Spring (object)|Spring]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BDRYsFiUmzbLr1vtkF-vBiRQM9wCzuZa/view)
+**Risposta:** **B**
 
 
 
@@ -598,9 +695,14 @@ Three thin metal plates $L$, $M$, $N$ parallel; $M$ (central) is grounded, on $L
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q24.** *(requires the table of constants)* For an object that starts from rest and falls freely under the sole force of gravity, the kinetic energy is proportional... A) to the product of the fall time and the distance traveled; B) to the velocity; C) to the square of the distance traveled; D) to the square of the fall time; E) to the fall time.
+**Q24.** *(requires the constants table)* For an object starting from rest and falling freely under the sole action of gravity, the kinetic energy is proportional to... A) the product of the fall time and the distance traveled; B) the velocity; C) the square of the distance traveled; D) the square of the fall time; E) the fall time.
 
-**Answer:** **D**
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Conservation of Energy (metodo)|Conservation of Energy]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BDRYsFiUmzbLr1vtkF-vBiRQM9wCzuZa/view)
+**Risposta:** **D**
 
 
 
@@ -622,9 +724,14 @@ Three thin metal plates $L$, $M$, $N$ parallel; $M$ (central) is grounded, on $L
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q25.** *(requires the table of constants)* Which of the following units has the same dimension as the "farad"? A) $\Omega^{-1}\,\text{s}$; B) $\Omega\,\text{s}^{-1}$; C) $\Omega\,\text{s}$; D) $\Omega\,\text{s}^2$; E) $\Omega^2\,\text{s}$.
+**Q25.** *(requires the constants table)* Which of the following units has the same dimension as the "farad"? A) $\Omega^{-1}\,\text{s}$; B) $\Omega\,\text{s}^{-1}$; C) $\Omega\,\text{s}$; D) $\Omega\,\text{s}^2$; E) $\Omega^2\,\text{s}$.
 
-**Answer:** **A**
+**Topic:** [[Electrostatics]]
+**Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]]
+**Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1BDRYsFiUmzbLr1vtkF-vBiRQM9wCzuZa/view)
+**Risposta:** **A**
 
 
 
@@ -639,7 +746,7 @@ Three thin metal plates $L$, $M$, $N$ parallel; $M$ (central) is grounded, on $L
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1BDRYsFiUmzbLr1vtkF-vBiRQM9wCzuZa/view)
 **Risposta:** **B**
 
@@ -651,7 +758,7 @@ Three thin metal plates $L$, $M$, $N$ parallel; $M$ (central) is grounded, on $L
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1BDRYsFiUmzbLr1vtkF-vBiRQM9wCzuZa/view)
 **Answer:** **B**
 
@@ -675,9 +782,14 @@ Three thin metal plates $L$, $M$, $N$ parallel; $M$ (central) is grounded, on $L
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q28.** In the circuit $R_1=R_2=1\ \text{M}\Omega$ and $C_1=C_2=1\ \mu\text{F}$; the switch $S$ is initially open and $C_2$ uncharged. When $S$ is closed: 1 — the current in $R_2$ is initially $0.1\ \text{mA}$ and decreases to zero; 2 — the charge on $C_1$ initially decreases but then returns to its original value; 3 — the final charge on $C_2$ will be half of that on $C_1$. Which statement is correct? A) All; B) only 1 and 2; C) only 2 and 3; D) only 1; E) only 3.
+**Q28.** In the circuit $R_1=R_2=1\ \text{M}\Omega$ and $C_1=C_2=1\ \mu\text{F}$, the switch $S$ is initially open and $C_2$ is discharged. When $S$ is closed: 1 — the current in $R_2$ initially takes on $0.1\ \text{mA}$ and decreases to zero; 2 — the charge on $C_1$ initially decreases but then returns to its original value; 3 — the final charge on $C_2$ will be half of that on $C_1$. Which statement is correct? A) All of them; B) only 1 and 2; C) only 2 and 3; D) only 1; E) only 3.
 
-**Answer:** **B**
+**Topic:** [[Circuits]]
+**Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Resistor (object)|Resistor]], [[Capacitor (object)|Capacitor]], [[Switch (object)|Switch]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1BDRYsFiUmzbLr1vtkF-vBiRQM9wCzuZa/view)
+**Risposta:** **B**
 
 
 
@@ -699,9 +811,14 @@ Three thin metal plates $L$, $M$, $N$ parallel; $M$ (central) is grounded, on $L
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q29.** A positively charged and isolated body is brought near a metal sphere connected to ground, without touching it. Then: 1 — the sphere becomes negatively charged; 2 — the charged body loses positive charge; 3 — the sphere acquires a negative potential with respect to ground. Which statement is correct? A) All; B) only 1 and 2; C) only 2 and 3; D) only 1; E) only 3.
+**Q29.** A positively charged, isolated body is brought close to a metal sphere connected to earth, without touching it. Then: 1 — the sphere becomes negatively charged; 2 — the charged body loses positive charge; 3 — the sphere acquires a negative potential relative to earth. Which statement is correct? A) All of them; B) only 1 and 2; C) only 2 and 3; D) only 1; E) only 3.
 
-**Answer:** **D**
+**Topic:** [[Electrostatics]]
+**Metodi:** —
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Conducting Sphere (object)|Conducting Sphere]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1BDRYsFiUmzbLr1vtkF-vBiRQM9wCzuZa/view)
+**Risposta:** **D**
 
 
 
@@ -723,9 +840,14 @@ Three thin metal plates $L$, $M$, $N$ parallel; $M$ (central) is grounded, on $L
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q30.** *(with table of specific heats: Aluminum $0.92$, Silver $0.25$, Iron $0.42$, Lead $0.13$, Copper $0.38\ \text{J g}^{-1}\text{K}^{-1}$)* A sample of $10\ \text{g}$ of each metal is heated by supplying $100\ \text{J}$. In which metal will the greatest temperature increase be observed? A) Aluminum; B) Copper; C) Lead; D) Iron; E) Silver.
+**Q30.** *(with a specific heat table: Aluminum $0.92$, Silver $0.25$, Iron $0.42$, Lead $0.13$, Copper $0.38\ \text{J g}^{-1}\text{K}^{-1}$)* A sample of $10\ \text{g}$ of each metal is heated by supplying $100\ \text{J}$. In which metal will the greatest temperature rise be observed? A) Aluminum; B) Copper; C) Lead; D) Iron; E) Silver.
 
-**Answer:** **C**
+**Topic:** [[Thermodynamics]]
+**Metodi:** —
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BDRYsFiUmzbLr1vtkF-vBiRQM9wCzuZa/view)
+**Risposta:** **C**
 
 
 
@@ -747,9 +869,14 @@ Three thin metal plates $L$, $M$, $N$ parallel; $M$ (central) is grounded, on $L
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q31.** An object of mass $1\ \text{kg}$ is in free fall in the atmosphere at constant velocity. The air resistance force on the object is approximately... A) $0.1\ \text{N}$; B) $1\ \text{N}$; C) $10\ \text{N}$; D) $100\ \text{N}$; E) $1000\ \text{N}$.
+**Q31.** An object of mass $1\ \text{kg}$ is in free fall in the atmosphere at a constant velocity. The air resistance force acting on the object is approximately... A) $0.1\ \text{N}$; B) $1\ \text{N}$; C) $10\ \text{N}$; D) $100\ \text{N}$; E) $1000\ \text{N}$.
 
-**Answer:** **C**
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BDRYsFiUmzbLr1vtkF-vBiRQM9wCzuZa/view)
+**Risposta:** **C**
 
 
 
@@ -771,9 +898,14 @@ Three thin metal plates $L$, $M$, $N$ parallel; $M$ (central) is grounded, on $L
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q32.** Double slit ($P$ and $Q$) in front of a screen, illuminated through a slit $R$ by a monochromatic source $S$ with $\lambda=6.0\times10^{-7}\ \text{m}$. At $O$ there is the central fringe (zero path difference); at $X$ the third dark fringe is observed. The difference $PX-QX$ is... A) $0.9\times10^{-6}\ \text{m}$; B) $1.2\times10^{-6}$; C) $1.5\times10^{-6}$; D) $1.8\times10^{-6}$; E) $2.1\times10^{-6}\ \text{m}$.
+**Q32.** Double slit ($P$ and $Q$) facing a screen, illuminated through a slit $R$ by a monochromatic source $S$ with $\lambda=6.0\times10^{-7}\ \text{m}$. In $O$, the central fringe occurs (path difference zero); in $X$, the third dark fringe is observed. The difference $PX-QX$ is... A) $0.9\times10^{-6}\ \text{m}$; B) $1.2\times10^{-6}$; C) $1.5\times10^{-6}$; D) $1.8\times10^{-6}$; E) $2.1\times10^{-6}\ \text{m}$.
 
-**Answer:** **C**
+**Topic:** [[Wave Optics]]
+**Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Slit (object)|Slit]], [[Screen (object)|Screen]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1BDRYsFiUmzbLr1vtkF-vBiRQM9wCzuZa/view)
+**Risposta:** **C**
 
 
 
@@ -801,29 +933,34 @@ Three thin metal plates $L$, $M$, $N$ parallel; $M$ (central) is grounded, on $L
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Superposition Principle (metodo)|Superposition Principle]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1BDRYsFiUmzbLr1vtkF-vBiRQM9wCzuZa/view)
 **Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q33.** Two pulses propagate in opposite directions on the same rope ($A$ to the right, crest; $B$ to the left, trough); after one second the points of maximum displacement $A$ and $B$ are located at $P$. Which figure best represents the shape of the rope after $2$ seconds? *[Five figures A–E; correct: the two pulses have passed through each other and swapped places, $A$ on the right and $B$ on the left.]*
+**Q33.** Two pulses propagate in opposite directions along the same string ($A$ to the right, crest; $B$ to the left, antinode); after one second, the points of maximum displacement $A$ and $B$ are at $P$. Which figure best represents the shape of the string after $2$ seconds? *[Five figures A–E; correct: the two pulses have passed through each other and swapped places, $A$ on the right and $B$ on the left.]*
 
 <!--fig:start-->
 ![[_attachments/1lv98 (2 files merged)/1lv98 (2 files merged)_p2_f1.png]]
-*five graphs P vs T_c options A-E*
+*five P vs T_c graphs, options A-E*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/1lv98 (2 files merged)/1lv98 (2 files merged)_p2_f2.png]]
-*graphs of waves R and N superimposed*
+*graphs of overlapping R and N waves*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/1lv98 (2 files merged)/1lv98 (2 files merged)_p2_f3.png]]
-*five graphs of the resulting wave options A-E*
+*Five graphs of the resulting wave, options A–E*
 <!--fig:end-->
 
-**Answer:** **D**
+**Topic:** [[Oscillations & Waves]]
+**Metodi:** [[Superposition Principle (metodo)|Superposition Principle]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Rope-String (object)|Rope/String]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1BDRYsFiUmzbLr1vtkF-vBiRQM9wCzuZa/view)
+**Risposta:** **D**
 
 
 
@@ -845,9 +982,14 @@ Three thin metal plates $L$, $M$, $N$ parallel; $M$ (central) is grounded, on $L
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q34.** The change in internal energy of a gas is $\Delta U=Q-W$, with $Q$ energy supplied by heating and $W$ work done by the gas. Which statement is correct for a perfect gas? 1 — $\Delta U=-W$ if the gas expands adiabatically; 2 — $\Delta U=Q$ if it is heated at constant volume; 3 — $\Delta U=0$ if it expands at constant temperature. A) They are all correct; B) only 1 and 2; C) only 2 and 3; D) only 1; E) only 3.
+**Q34.** The change in internal energy of a gas is $\Delta U=Q-W$, where $Q$ is the energy supplied by heating and $W$ is the work done by the gas. Which statement is correct for an ideal gas? 1 — $\Delta U=-W$ if the gas expands adiabatically; 2 — $\Delta U=Q$ if it is heated at constant volume; 3 — $\Delta U=0$ if it expands at constant temperature. A) All are correct; B) only 1 and 2; C) only 2 and 3; D) only 1; E) only 3.
 
-**Answer:** **A**
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Gas (object)|Gas]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BDRYsFiUmzbLr1vtkF-vBiRQM9wCzuZa/view)
+**Risposta:** **A**
 
 
 
@@ -958,7 +1100,7 @@ Three thin metal plates $L$, $M$, $N$ parallel; $M$ (central) is grounded, on $L
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q35.** In the circuit the internal resistance of the battery is negligible; $R_1$ in series with $R_2$, and this group in parallel with $R_3$ (both variable). The power dissipated in $R_1$... A) increases if $R_2$ increases; B) increases if $R_3$ increases; C) increases if $R_2$ decreases; D) increases if $R_3$ decreases; E) is independent of $R_2$.
+**Q35.** In the circuit, the internal resistance of the battery is negligible; $R_1$ in series with $R_2$, and this combination in parallel with $R_3$ (both variable). The power dissipated in $R_1$... A) increases if $R_2$ increases; B) increases if $R_3$ increases; C) increases if $R_2$ decreases; D) increases if $R_3$ decreases; E) is independent of $R_2$.
 
 <!--fig:start-->
 ![[_attachments/1lv98 (2 files merged)/1lv98 (2 files merged)_p6_f10.png]]
@@ -966,19 +1108,19 @@ Three thin metal plates $L$, $M$, $N$ parallel; $M$ (central) is grounded, on $L
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/1lv98 (2 files merged)/1lv98 (2 files merged)_p6_f11.png]]
-*charged spheres S1 S2 S at the vertices of a triangle*
+*charged spheres S1 S2 S at the vertices of the triangle*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/1lv98 (2 files merged)/1lv98 (2 files merged)_p6_f12.png]]
-*five force diagrams F on sphere S*
+*five diagrams of force F on sphere S*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/1lv98 (2 files merged)/1lv98 (2 files merged)_p6_f13.png]]
-*ring R suspended from a rope between P and Q*
+*R ring suspended by a rope between P and Q*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/1lv98 (2 files merged)/1lv98 (2 files merged)_p7_f14.png]]
-*three parallel metal plates L M N*
+*three parallel metal plates L, M, N*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/1lv98 (2 files merged)/1lv98 (2 files merged)_p7_f15.png]]
@@ -986,15 +1128,15 @@ Three thin metal plates $L$, $M$, $N$ parallel; $M$ (central) is grounded, on $L
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/1lv98 (2 files merged)/1lv98 (2 files merged)_p7_f16.png]]
-*airplane on a circular trajectory of radius R*
+*aircraft in a circular trajectory with radius R*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/1lv98 (2 files merged)/1lv98 (2 files merged)_p7_f17.png]]
-*wall section of insulating container R and S*
+*insulating container wall section R and S*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/1lv98 (2 files merged)/1lv98 (2 files merged)_p8_f18.png]]
-*parabolic trajectory of a ball at points X Y Z*
+*parabolic trajectory ball points X Y Z*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/1lv98 (2 files merged)/1lv98 (2 files merged)_p8_f19.png]]
@@ -1006,11 +1148,11 @@ Three thin metal plates $L$, $M$, $N$ parallel; $M$ (central) is grounded, on $L
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/1lv98 (2 files merged)/1lv98 (2 files merged)_p9_f21.png]]
-*pulse on a rope with point P at an instant*
+*impulse on a string with an instantaneous point P*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/1lv98 (2 files merged)/1lv98 (2 files merged)_p9_f22.png]]
-*five graphs of displacement P vs time*
+*five displacement P vs time graphs*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/1lv98 (2 files merged)/1lv98 (2 files merged)_p9_f23.png]]
@@ -1026,15 +1168,15 @@ Three thin metal plates $L$, $M$, $N$ parallel; $M$ (central) is grounded, on $L
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/1lv98 (2 files merged)/1lv98 (2 files merged)_p11_f26.png]]
-*two pulses A and B on a rope at point P*
+*two impulses A and B on a string at point P*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/1lv98 (2 files merged)/1lv98 (2 files merged)_p11_f27.png]]
-*five rope shapes after 2 seconds A-E*
+*five cord forms after 2 seconds A-E*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/1lv98 (2 files merged)/1lv98 (2 files merged)_p12_f28.png]]
-*circuit with battery and three resistors*
+*circuit with a battery and three resistors*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/1lv98 (2 files merged)/1lv98 (2 files merged)_p12_f29.png]]
@@ -1042,14 +1184,19 @@ Three thin metal plates $L$, $M$, $N$ parallel; $M$ (central) is grounded, on $L
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/1lv98 (2 files merged)/1lv98 (2 files merged)_p13_f30.png]]
-*graph of velocity v vs time t*
+*speed v vs. time t graph*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/1lv98 (2 files merged)/1lv98 (2 files merged)_p13_f31.png]]
-*five diagrams of a stone in circular rotation*
+*five stone patterns in circular rotation*
 <!--fig:end-->
 
-**Answer:** **C**
+**Topic:** [[Circuits]]
+**Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Resistor (object)|Resistor]], [[Battery (object)|Battery]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1BDRYsFiUmzbLr1vtkF-vBiRQM9wCzuZa/view)
+**Risposta:** **C**
 
 
 
@@ -1071,9 +1218,14 @@ Three thin metal plates $L$, $M$, $N$ parallel; $M$ (central) is grounded, on $L
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q36.** Two objects of mass $m$ and $2m$, initially at rest, slide along two inclined planes with different inclinations starting from the same height $h_0$; negligible friction. Which statement is NOT correct? A) During the descent one object loses twice the potential energy of the other; B) both have the same speed at the bottom; C) both take the same time to reach the bottom; D) the acceleration of the object on the right plane is greater than that on the left plane; E) the kinetic energy of the two objects at the bottom is different.
+**Q36.** Two objects of mass $m$ and $2m$, initially at rest, slide down two inclined planes of different inclinations starting from the same height $h_0$; friction is negligible. Which statement is NOT correct? A) During the descent, one object loses twice as much potential energy as the other; B) both have the same speed at the bottom; C) both take the same time to reach the bottom; D) the acceleration of the object on the right-hand plane is greater than that on the left-hand plane; E) the kinetic energies of the two objects at the bottom are different.
 
-**Answer:** **C**
+**Topic:** [[Conservation of Energy]]
+**Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Inclined Plane (object)|Inclined Plane]], [[Block (object)|Block]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BDRYsFiUmzbLr1vtkF-vBiRQM9wCzuZa/view)
+**Risposta:** **C**
 
 
 
@@ -1095,9 +1247,14 @@ Three thin metal plates $L$, $M$, $N$ parallel; $M$ (central) is grounded, on $L
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q37.** If the Earth's radius were to decrease and its mass remain constant, an experimenter on the surface would observe that... A) all pendulum clocks would slow down; B) the weight of an object measured with a spring scale would decrease; C) the oscillation period of an object suspended from a spring would remain unchanged; D) the period of the Moon's rotation around the Earth would decrease; E) the value of the gravitational constant $G$ would increase.
+**Q37.** If the radius of the Earth were to decrease while its mass remained constant, an experimenter on the surface would observe that... A) all pendulum clocks would slow down; B) the weight of an object measured with a spring scale would decrease; C) the oscillation period of an object suspended from a spring would remain unchanged; D) the period of the Moon's revolution around the Earth would decrease; E) the value of the gravitational constant $G$ would increase.
 
-**Answer:** **C**
+**Topic:** [[Gravitation]]
+**Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Planet (object)|Planet]], [[Pendulum (object)|Pendulum]], [[Spring (object)|Spring]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BDRYsFiUmzbLr1vtkF-vBiRQM9wCzuZa/view)
+**Risposta:** **C**
 
 
 
@@ -1119,9 +1276,14 @@ Three thin metal plates $L$, $M$, $N$ parallel; $M$ (central) is grounded, on $L
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q38.** Which formula best represents the relationship between the period $y$ of a satellite in circular orbit and the radius $R$ of the orbit ($x=R$), if the constant $b$ can be zero? A) $y=ax+b$; B) $y^2=ax^3+b$; C) $y=ax^2+b$; D) $y^{-1}=ax+b$; E) $y^{-1}=ax^2+b$.
+**Q38.** Which formula best represents the relationship between the period $y$ of a satellite in a circular orbit and the radius $R$ of the orbit ($x=R$), if the constant $b$ can be zero? A) $y=ax+b$; B) $y^2=ax^3+b$; C) $y=ax^2+b$; D) $y^{-1}=ax+b$; E) $y^{-1}=ax^2+b$.
 
-**Answer:** **B**
+**Topic:** [[Gravitation]]
+**Metodi:** [[Kepler's Laws (metodo)|Kepler's Laws]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Satellite (object)|Satellite]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BDRYsFiUmzbLr1vtkF-vBiRQM9wCzuZa/view)
+**Risposta:** **B**
 
 
 
@@ -1143,7 +1305,7 @@ Three thin metal plates $L$, $M$, $N$ parallel; $M$ (central) is grounded, on $L
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q39.** Un grafico $v$–$t$ (parabola, da $0$ a $40\ \text{s}$, max a $t=20\ \text{s}$) descrive un moto rettilineo. What statement is a correct interpretation of the graph? (a) In the first $20\ \text{s}$ the object accelerates and travels $200\ \text{m}$; (b) the acceleration increases in the first $20\ \text{s}$ and is maximum at $v=10\ \text{m s}^{-1}$; (c) the acceleration at $t=10\ \text{s}$ is equal to that at $t=30\ \text{s}$; (d) the object decelerates in the last $20\ \text{s}$ and the deceleration is faster at the end of that interval; (e) the speed module at $10\ \text{s}$ is equal to that at $30\ \text{s}$ but the direction is opposite.
+**Q39.** A $v$–$t$ graph (a parabola, from $0$ to $40\ \text{s}$, with a maximum at $t=20\ \text{s}$) describes rectilinear motion. Which statement is a correct interpretation of the graph? A) In the first $20\ \text{s}$, the object accelerates and travels $200\ \text{m}$; B) the acceleration increases in the first $20\ \text{s}$ and is maximum at $v=10\ \text{m s}^{-1}$; C) the acceleration at $t=10\ \text{s}$ is equal to that at $t=30\ \text{s}$; D) the object decelerates in the last $20\ \text{s}$, and the deceleration is more rapid at the end of that interval; E) the magnitude of the velocity at $10\ \text{s}$ is equal to that at $30\ \text{s}$, but the direction is opposite.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -1178,18 +1340,18 @@ Three thin metal plates $L$, $M$, $N$ parallel; $M$ (central) is grounded, on $L
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BDRYsFiUmzbLr1vtkF-vBiRQM9wCzuZa/view)
 **Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q40.** A stone, attached to a string, is swung in a vertical plane; in the position shown the string breaks and the stone flies away. Which drawing best schematizes the initial part of the motion? *[Five diagrams A–E; the correct one shows a trajectory tangent to the circle at the point of breaking.]*
+**Q40.** A stone attached to a string is made to rotate in a vertical plane; at the indicated position, the string breaks and the stone flies off. Which diagram best schematizes the initial part of the motion? *[Five diagrams A–E; the correct one shows a trajectory tangent to the circle at the point of breakage.]*
 
 <!--fig:start-->
 ![[_attachments/1lv98 (2 files merged)/1lv98 (2 files merged)_p3_f4.png]]
-*force diagram of a sphere falling*
+*diagram of forces on a falling sphere*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/1lv98 (2 files merged)/1lv98 (2 files merged)_p3_f5.png]]
@@ -1197,7 +1359,12 @@ Three thin metal plates $L$, $M$, $N$ parallel; $M$ (central) is grounded, on $L
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/1lv98 (2 files merged)/1lv98 (2 files merged)_p3_f6.png]]
-*five graphs of energy T vs position x*
+*five energy T vs position x graphs*
 <!--fig:end-->
 
-**Answer:** **C**
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Rope-String (object)|Rope/String]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BDRYsFiUmzbLr1vtkF-vBiRQM9wCzuZa/view)
+**Risposta:** **C**

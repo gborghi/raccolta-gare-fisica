@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Nordic-Baltic 2018 — Quesito 1" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Meccanica"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Nordic-Baltic 2018 — Quesito 1" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Meccanica,topic/gravitation,topic/rotational-dynamics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -79,54 +79,17 @@ bodies at point $O$ to the speed at point $P$.
 
 <div class="qlang-split" data-lang="it"></div>
 
-1. RACING GRAVITATORIO (11 punti) 
-Maté Vigh e Jaan Kalda. Mentre in generica
-In questo caso, la dinamica di tre corpi gravitazionalmente interagiscono è complicata e caotica,
-sono casi speciali quando la dinamica è regolare.
-In particolare, ci sono casi in cui i corpi svolgono movimenti periodici. Il caso più semplice di questo tipo
-Il movimento periodico è quando tutti e tre i corpi, posizionati alle vertici di un triangolo equilaterale,
-ruotare come un corpo rigido. In questo caso, si tratta di un movimento periodico più complicato.
-Relatively recently $^1$, it was discovered that
-tre masse di punti uguali possono muoversi periodicamente
-lungo una trajectoria comune a 8 forme mostrata in
-la figura (la freccia indica la direzione del movimento). Questa figura si basa su una simulazione informatica e ha una forma corretta. Se necessario, puoi
-misura le distanze dalla versione allargata di
-la figura (su un foglio separato) con un righello.
-Enumeriamo i tre corpi con i numeri 1, 2 e 3, in base all'ordine in cui
-passano il punto più sinistro $P$ indicato nella figura.
-$O_2$ e $O_3$ indichino le posizioni di
-i corpi 2 e 3, rispettivamente, in quel momento
-quando il corpo 1 passa il punto medio $O$.
-Allo stesso modo, $P_2$ e $P_3$ indichino le posizioni di
-i corpi 2 e 3, rispettivamente, in quel momento
-quando il corpo 1 passa il punto più sinistro $P$.
-$T$ indichi l'intero periodo di movimento di ciascuna
-di corpi lungo questa traiettoria a 8 forme.
-i) (2 punti) Indicare i seguenti tempi di viaggio per
-uno degli organismi: a) da $O_2$ a $O$; b) da
-$O_3$ to $P_2$.
-ii) (1 punto) $\vec{v}_1$, $\vec{v}_2$ e $\vec{v}_3$ indichino le velocità dei tre corpi in un certo momento
-- Non è tempo. Scrivi una parità che li riguardi
-tre vettori l'uno all'altro.
-iii) (2 punti) Prove che la dinamica angolare totale di questo sistema è zero.
-Il programma di ricerca e di ricerca
-I punti $O_2$ e $O_3$ (utilizza la figura riportata sul separato
-- la foglia). Motiva la tua costruzione.
-V) (2 punti) Costruire le posizioni dei punti
-$P_2$ e $P_3$ (utilizza la figura riportata sul foglio separato).
-Trovare due modi indipendenti di costruzione e
-motivare i tuoi metodi.
-(vi) (2 punti) Trovare il rapporto della velocità del
-corpi al punto $O$ alla velocità al punto $P$.
+1. GRAVITATIONAL RACING (11 punti) —
+Maté Vigh e Jaan Kalda. Sebbene, nel caso generale, la dinamica di tre corpi che interagiscono gravitazionalmente sia complicata e caotica, esistono casi particolari in cui la dinamica è regolare. In particolare, vi sono casi in cui i corpi compiono un moto periodico. Il caso più semplice di tale moto periodico si ha quando tutti e tre i corpi, disposti ai vertici di un triangolo equilatero, ruotano come un corpo rigido. Nel seguito consideriamo un moto periodico più complicato. Relativamente di recente $^1$, è stato scoperto che tre masse puntiformi uguali possono muoversi periodicamente lungo una traiettoria comune a forma di 8, mostrata nella figura (la freccia indica il verso del moto). Questa figura si basa su una simulazione al computer e ha una forma corretta. Se necessario, si possono misurare le distanze a partire dalla versione ingrandita della figura (su un foglio separato) usando un righello. Numeriamo i tre corpi con i numeri 1, 2 e 3, nell'ordine in cui essi passano per il punto più a sinistra $P$ mostrato nella figura. Siano $O_2$ e $O_3$ le posizioni dei corpi 2 e 3, rispettivamente, nel momento in cui il corpo 1 sta passando per il punto medio $O$. Analogamente, siano $P_2$ e $P_3$ le posizioni dei corpi 2 e 3, rispettivamente, nel momento in cui il corpo 1 sta passando per il punto più a sinistra $P$. Sia $T$ il periodo completo del moto di ciascuno dei corpi lungo questa traiettoria a forma di 8. i) (2 punti) Esprimi i seguenti tempi di percorrenza per uno dei corpi: (a) da $O_2$ a $O$; (b) da $O_3$ a $P_2$. ii) (1 punto) Siano $\vec{v}_1$, $\vec{v}_2$ e $\vec{v}_3$ le velocità dei tre corpi in un certo istante. Scrivi un'uguaglianza che metta in relazione tra loro questi tre vettori. iii) (2 punti) Dimostra che il momento angolare totale di questo sistema è nullo. iv) (2 punti) Costruisci le posizioni dei punti $O_2$ e $O_3$ (usa la figura sul foglio separato). Motiva la tua costruzione. v) (2 punti) Costruisci le posizioni dei punti $P_2$ e $P_3$ (usa la figura sul foglio separato). Trova due modi indipendenti di costruzione e motiva i tuoi metodi. vi) (2 punti) Trova il rapporto tra la velocità dei corpi nel punto $O$ e la velocità nel punto $P$.
 
 
 <!--fig:start-->
 ![[_attachments/2018 NBPhO18_eng/2018 NBPhO18_eng_p1_f1.png]]
-*traiettoria a forma di 8 tre masse*
+*traiettoria a forma di 8 a tre masse*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2018 NBPhO18_eng/2018 NBPhO18_eng_p3_f6.png]]
-*traiettoria a forma di 8 ingrandita punti P O *
+*traiettoria a forma di 8 ingrandita punti P O*
 <!--fig:end-->
 
 **Topic:** [[Gravitation]], [[Rotational Dynamics]], [[Conservation of Momentum]]
@@ -134,10 +97,11 @@ corpi al punto $O$ alla velocità al punto $P$.
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1ncMY4Duo6hG0kKtcBE8IPTZnwt4xB3p8/view)
+**Risposta:** **i) (a) T/3; (b) T/12 · ii) v₁ + v₂ + v₃ = 0 · iii) dimostrazione · iv) costruzione geometrica · v) costruzione geometrica · vi) v_O/v_P ≈ 2.8**
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Nordic-Baltic 2018 — Quesito 2" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Meccanica"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Nordic-Baltic 2018 — Quesito 2" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Meccanica,topic/oscillations-e-waves,topic/electromagnetism,topic/special-relativity"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -169,31 +133,19 @@ $$\cos\alpha\cos\beta = \frac{1}{2}\left[\cos(\alpha+\beta)+\cos(\alpha-\beta)\r
 
 <div class="qlang-split" data-lang="it"></div>
 
-2. CAMERA SPEED (6 punti)
- Mihkel
-- Cree.
-In questo problema analizziamo il principio di funzionamento di una telecamera a velocità. Il trasmettitore della telecamera di velocità emette un elettromagnetico
-onde di frequenza $f_0 = 24\ \text{GHz}$ con forma d'onda $\cos(2\pi f_0 t)$. L'onda si riflette da
-un'auto in avvicinamento che si muove a velocità $v$. Il
-l'onda riflessa viene registrata dal ricevitore del
-- Una telecamera veloce.
-i) (2 punti) Esprimere la frequenza $f_1$ dell'onda riflessa.
-(ii) (2 punti) Nella telecamera veloce, il
-la forma d'onda è moltiplicata con la forma d'onda emessa originariamente. Esprimere tutti i componenti di frequenza presenti nel segnale moltiplicato.
-iii) (2 punti) Data la componente di frequenza più bassa $f_\text{low} = 4.8\ \text{kHz}$ presente nel moltiplicato
-segnale, calcolare la velocità della vettura $v$. Nota: il
-la velocità di luce $c = 3.0\times10^8$ m/s e la seguente identità trigonometrica potrebbero rivelarsi utili:
-$$\cos\alpha\cos\beta = \frac{1}{2}\left[\cos(\alpha+\beta)+\cos(\alpha-\beta)\right].$$
+2. TELECAMERA DI VELOCITÀ (6 punti)
+— Mihkel Kree. In questo problema, analizziamo il principio di funzionamento di una telecamera di controllo della velocità. Il trasmettitore della telecamera di controllo della velocità emette un'onda elettromagnetica di frequenza $f_0 = 24\ \text{GHz}$ con forma d'onda $\cos(2\pi f_0 t)$. L'onda viene riflessa da un'automobile in avvicinamento che si muove con velocità $v$. L'onda riflessa viene registrata dal ricevitore della telecamera di controllo della velocità. i) (2 punti) Esprimi la frequenza $f_1$ dell'onda riflessa. ii) (2 punti) Nella telecamera di controllo della velocità, la forma d'onda ricevuta viene moltiplicata per la forma d'onda originale emessa. Esprimi tutte le componenti di frequenza presenti nel segnale risultante dalla moltiplicazione. iii) (2 punti) Dato il componente di frequenza più bassa $f_\text{low} = 4.8\ \text{kHz}$ presente nel segnale risultante dalla moltiplicazione, calcola la velocità dell'automobile $v$. Nota: la velocità della luce è $c = 3.0\times10^8$ m/s e la seguente identità trigonometrica potrebbe rivelarsi utile: $$\cos\alpha\cos\beta = \frac{1}{2}\left[\cos(\alpha+\beta)+\cos(\alpha-\beta)\right].$$
 
 **Topic:** [[Oscillations & Waves]], [[Electromagnetism]], [[Special Relativity]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Superposition Principle (metodo)|Superposition Principle]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1ncMY4Duo6hG0kKtcBE8IPTZnwt4xB3p8/view)
+**Risposta:** **i) f₁ = f₀(1 + v/c)² ≈ f₀(1 + 2v/c) · ii) componenti f₁ + f₀ e f₁ − f₀ · iii) v = f_low c/(2f₀) = 30 m/s**
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Nordic-Baltic 2018 — Quesito 3" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Meccanica"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Nordic-Baltic 2018 — Quesito 3" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Meccanica,topic/fluid-mechanics,topic/newtonian-mechanics,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -218,7 +170,7 @@ air) is moving with velocity $v$
 in a frame of reference rotating with angular velocity $\Omega$, it
 feels a fictitious force called the
 Coriolis force given by $F_C/m =
-2v\Omega\sin\varphi$, dove l'angolo $\varphi$ and the directions
+2v\Omega\sin\varphi$, where the angle $\varphi$ and the directions
 are indicated in the figure below.
 
 
@@ -245,40 +197,21 @@ are indicated in the figure below.
 
 <div class="qlang-split" data-lang="it"></div>
 
-3. Previsione del tempo (7 punti)  Johan
-- Runeson. La mappa mostrata su una pagina separata
-mostra isobari ad un'altezza costante vicino al mare
-- Il livello. Si può presumere che il modello degli isobari sia stazionario nel tempo (cambia molto lentamente).
-i) (2 punti) Segnare la direzione della velocità del vento nei punti A e B.
-(ii) (2,5 punti) Estimare l'entità della
-velocità del vento al punto A. Sfruttate il fatto
-che al punto A, le linee di pressione costante
-Sono quasi etero. La densità dell'aria nei pressi del
-terra $\rho = 1.23\ \text{kg/m}^3$.
-iii) (2,5 punti) Estimare l'entità della
-velocità del vento al punto B.
-- Un suggerimento.
-Quando un oggetto di
-massa $m$ (ad esempio una lastra di
-aria) si muove con velocità $v$
-in un quadro di riferimento che ruota con velocità angolare $\Omega$,
-sente una forza fittizia chiamata
-Forza di Coriolis data da $F_C/m =
-2v\Omega\sin\varphi$, dove l'angolo $\varphi$ e le indicazioni
-sono indicati nella figura seguente.
+3. PREVISIONI DEL TEMPO (7 punti) — Johan
+Runeson. La mappa mostrata su una pagina separata riporta le isobare a un'altezza costante vicina al livello del mare. Si può supporre che il pattern delle isobare sia stazionario nel tempo (cambi molto lentamente). i) (2 punti) Disegna lo schizzo della direzione della velocità del vento nei punti A e B. ii) (2,5 punti) Stima il modulo della velocità del vento nel punto A. Avvaliti del fatto che, nel punto A, le linee di pressione costante sono quasi rettilinee. La densità dell'aria vicino al suolo $\rho = 1.23\ \text{kg/m}^3$. iii) (2,5 punti) Stima il modulo della velocità del vento nel punto B. Suggerimento. Quando un oggetto di massa $m$ (ad esempio uno strato d'aria) si muove con velocità $v$ in un sistema di riferimento che ruota con velocità angolare $\Omega$, subisce una forza fittizia detta forza di Coriolis, data da $F_C/m = 2v\Omega\sin\varphi$, dove l'angolo $\varphi$ e le direzioni sono indicati nella figura sottostante.
 
 
 <!--fig:start-->
 ![[_attachments/2018 NBPhO18_eng/2018 NBPhO18_eng_p1_f2.png]]
-*diagrafo forza di velocità angolare di Coriolis*
+*diagramma forza di Coriolis velocità angolare*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2018 NBPhO18_eng/2018 NBPhO18_eng_p1_f3.png]]
-* mappa isobare pressione atmosferica punti A B *
+*mappa delle isobare della pressione atmosferica nei punti A B*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2018 NBPhO18_eng/2018 NBPhO18_eng_p4_f7.png]]
-*mappa isobare fogli separato punti A B *
+*mappa isobare fogli separato punti A B*
 <!--fig:end-->
 
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]], [[Rotational Dynamics]]
@@ -286,10 +219,11 @@ sono indicati nella figura seguente.
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1ncMY4Duo6hG0kKtcBE8IPTZnwt4xB3p8/view)
+**Risposta:** **i) vento lungo le isobare, in verso antiorario attorno al minimo di pressione: verso nord in A, verso sud-ovest in B · ii) v = |dp/dz|/(2ρΩ sen φ) ≈ 22 m/s · iii) v ≈ 14 m/s**
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Nordic-Baltic 2018 — Quesito 4" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Meccanica,object/prism,object/screen"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Nordic-Baltic 2018 — Quesito 4" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Meccanica,object/prism,object/screen,topic/wave-optics,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -362,10 +296,15 @@ $^1$Cristopher Moore, Phys. Rev. Lett. 70, 3675 (1993)
 ![[_attachments/2018 NBPhO18_eng/2018 NBPhO18_eng_p5_f8.png]]
 *strisce prisma di Fresnel ciano e magenta*
 <!--fig:end-->
+**Topic:** [[Wave Optics]], [[Geometric Optics]]
+**Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Snell's Law (metodo)|Snell's Law]], [[Graph Linearization (metodo)|Graph Linearization]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Prism (object)|Prism]], [[Screen (object)|Screen]]
+**Risposta:** **formule della soluzione ufficiale (i valori numerici non sono riportati): i) d = jλL/a_j · ii) α = x/(L(n − 1)) = y/(h(n − 1)) · iii) dn/dλ = z/(Hα(λ_m − λ_c))**
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Nordic-Baltic 2018 — Quesito 5" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Meccanica,object/ball"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Nordic-Baltic 2018 — Quesito 5" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Meccanica,object/ball,topic/magnetism,topic/conservation-of-momentum,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -411,45 +350,19 @@ $m$, and $q$)?
 
 <div class="qlang-split" data-lang="it"></div>
 
-5. Magnetico biliardo (9 punti)  Jaan
-Calda, non è così. Considerate due sfere dielettriche assolutamente elastiche di raggio $r$ e massa $m$ una delle quali
-porta carica isotropicamente distribuita $-q$, e
-l'altro  $+q$. C'è un campo magnetico omogeneo così forte $B$, parallelo all'asse $z$, che
-l'interazione elettrostatica delle due cariche può
-non si può fare attenzione alla gravità e all'attrito
-- Le forze. La prima palla (cargata negativamente) si muove
-con velocità $v$ e colpisce la seconda palla
-che si trovava all'origine. La collisione è centrale e subito prima dell'impatto, la velocità della prima palla era parallela a
-l'asse $x$.
-i) (1 punto) Qual è la velocità della seconda palla
-immediatamente dopo l'incidente?
-ii) (2 punti) Sineografia delle traiettorie dei centri
-di entrambe le palle durante il successivo movimento.
-iii) (3 punti) Qual è la velocità media (magnitude e direzione) delle palle durante la loro
-- la mozione successiva?
-4) (3 punti) Considerare la stessa situazione precedente, tranne che le tre differenze
-in le ipotesi: entrambe le palle hanno ora
-la carica positiva identica $+q$; la repulsione elettrostatica tra le palle non è più trascurabile;
-La collisione non è necessariamente centrale (ma la collisione è
-le palle si muovono ancora allo stesso valore di $z$ in modo che
-la collisione non indurrà alcun movimento nella
-direzione dell'asse $z$). $P_i$ indichi il punto
-quando le superfici delle due palle sono in contatto
-durante la collisione $i$-th. Qual è il massimo
-Distanza tra $P_i$ e $P_j$ (massimo su tutti)
-i valori $i,j = 1,\ldots\infty$ e su tutto l'impatto
-parametri delle collisioni per valori fissi di $B$,
-$m$ e $q$)?
+5. BILIARDO MAGNETICO (9 punti) — Jaan
+Kalda. Si considerino due sfere dielettriche assolutamente elastiche di raggio $r$ e massa $m$, una delle quali porta una carica distribuita isotropicamente pari a $-q$, e l'altra una carica pari a $+q$. Esiste un campo magnetico omogeneo così intenso, $B$, parallelo all'asse $z$, che l'interazione elettrostatica tra le due cariche può essere trascurata; si trascurino inoltre la forza di gravità e le forze di attrito. La prima sfera (a carica negativa) si muove con velocità $v$ e urta la seconda sfera, che era in quiete all'origine. L'urto è centrale e, immediatamente prima dell'impatto, la velocità della prima sfera era parallela all'asse $x$. i) (1 punto) Qual è la velocità della seconda sfera immediatamente dopo l'urto? ii) (2 punti) Disegnare le traiettorie dei centri di entrambe le sfere durante il moto successivo. iii) (3 punti) Qual è la velocità media (modulo e direzione) delle sfere durante il loro moto successivo? iv) (3 punti) Si consideri la stessa situazione di prima, con la sola differenza che vi sono tre differenze nelle ipotesi: ora entrambe le sfere hanno la stessa carica positiva, $+q$; la repulsione elettrostatica tra le sfere non è più trascurabile; l'urto non è necessariamente centrale (ma le sfere si muovono comunque con lo stesso valore di $z$, cosicché l'urto non indurrà alcun moto nella direzione dell'asse $z$). Si indichi con $P_i$ il punto in cui le superfici delle due sfere sono a contatto durante l'$i$-esimo urto. Qual è la distanza massima tra $P_i$ e $P_j$ (massimizzare rispetto a tutti i valori di $i,j = 1,\ldots\infty$ e rispetto a tutti i parametri d'impatto degli urti, per valori fissi di $B$, $m$ e $q$)?
 
 **Topic:** [[Magnetism]], [[Conservation of Momentum]], [[Newtonian Mechanics]]
 **Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1ncMY4Duo6hG0kKtcBE8IPTZnwt4xB3p8/view)
+**Risposta:** **i) v₂ = v (la prima palla si ferma) · ii) archi di circonferenza di raggio R = mv/(qB), percorsi in versi opposti; dopo gli urti successivi le palle derivano in una direzione · iii) v_avg = v/(√(4 + R²/r²)(π − arctg(2r/R))), diretta a π − α in senso orario rispetto alla direzione iniziale, α = arctg(2r/R) · iv) 2R = 2mv/(qB)**
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Nordic-Baltic 2018 — Quesito 6" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Meccanica"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Nordic-Baltic 2018 — Quesito 6" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Meccanica,topic/geometric-optics,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -481,31 +394,19 @@ orientation of the laser can be arbitrary?
 
 <div class="qlang-split" data-lang="it"></div>
 
-6. CUBE (5 punti)  Taavet Kalda. Un laser
-il puntatore di potenza $P$ è rivolto a un cubo di vetro.
-L'indice di rifrazione del cubo è $n$. La superficie
-di cui al punto 1.6.2.3.3.3 del cubo ha un rivestimento antiriflessivo in modo che
-non c'è riflessione parziale quando la luce viaggia
-da un mezzo all'altro. La velocità di
-la luce è $c$.
-i) (3 punti) Qual è la forza massima di
-che il puntatore laser può spingere il cubo se il
-il laser deve essere mantenuto parallelo ad una delle facce
-di cubo (questo significa che il raggio laser può
-si propaga solo in un piano bidimensionale)?
-(ii) (2 punti) Qual è la forza massima di
-che il puntatore laser può spingere il cubo se il
-l'orientamento del laser può essere arbitrario?
+6. CUBE (5 punti) — Taavet Kalda. Un laser
+Il puntatore di potenza $P$ è diretto verso un cubo di vetro. L'indice di rifrazione del cubo è $n$. La superficie del cubo è dotata di un rivestimento antiriflesso, così che non vi sia riflessione parziale quando la luce passa da un mezzo all'altro. La velocità della luce è $c$. i) (3 punti) Qual è la forza massima con cui il puntatore laser può spingere il cubo se il laser deve essere mantenuto parallelo a una delle facce del cubo (ciò significa che il raggio laser può propagarsi solo in un piano bidimensionale)? ii) (2 punti) Qual è la forza massima con cui il puntatore laser può spingere il cubo se l'orientamento del laser può essere arbitrario?
 
 **Topic:** [[Geometric Optics]], [[Electromagnetism]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Physical Modeling (metodo)|Physical Modeling]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1ncMY4Duo6hG0kKtcBE8IPTZnwt4xB3p8/view)
+**Risposta:** **i) F = 2(P/c)√(n² − 1) se n < √2, altrimenti F = 2P/c · ii) F = 2√2 (P/c)√(n² − 1) se n < √(3/2), altrimenti F = 2P/c**
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Nordic-Baltic 2018 — Quesito 7" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Meccanica,object/resistor,object/inductor,object/capacitor"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="Nordic-Baltic 2018 — Quesito 7" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Meccanica,object/resistor,object/inductor,object/capacitor,topic/circuits,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -536,19 +437,13 @@ is the value of the input voltage $V_0$?
 
 <div class="qlang-split" data-lang="it"></div>
 
-7. LCR-CIRCUTO (5 punti)  Jaan Kalda.
-Considerate il circuito mostrato nella figura.
-i) (2 punti) Disegnare un diagramma di fasore per questo circuito che mostra i vettori di tensione tra i seguenti nodi: $V_{AD}$, $V_{DB}$, $V_{AB}$, $V_{AE}$, $V_{EB}$, $V_{AF}$,
-e $V_{FB}$.
-ii) (3 punti) Le tensioni tra i nodi D,
-E e F sono noti per avere i seguenti valori:
-$V_{DE} = 7\ \text{V}$, $V_{DF} = 15\ \text{V}$ e $V_{EF} = 20\ \text{V}$; cosa
-il valore della tensione di ingresso è $V_0$?
+7. CIRCUITO LCR (5 punti) — Jaan Kalda.
+Si consideri il circuito mostrato nella figura. i) (2 punti) Disegnare un diagramma dei fasori per questo circuito, mostrando i vettori di tensione tra i seguenti nodi: $V_{AD}$, $V_{DB}$, $V_{AB}$, $V_{AE}$, $V_{EB}$, $V_{AF}$ e $V_{FB}$. ii) (3 punti) Si sa che le tensioni tra i nodi D, E e F hanno i seguenti valori: $V_{DE} = 7\ \text{V}$, $V_{DF} = 15\ \text{V}$ e $V_{EF} = 20\ \text{V}$; qual è il valore della tensione di ingresso $V_0$?
 
 
 <!--fig:start-->
 ![[_attachments/2018 NBPhO18_eng/2018 NBPhO18_eng_p2_f5.png]]
-*circuito LCR con generatore e resistori *
+*circuito LCR con generatore e resistori*
 <!--fig:end-->
 
 **Topic:** [[Circuits]], [[Oscillations & Waves]]
@@ -556,10 +451,11 @@ il valore della tensione di ingresso è $V_0$?
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Resistor (object)|Resistor]], [[Inductor (object)|Inductor]], [[Capacitor (object)|Capacitor]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1ncMY4Duo6hG0kKtcBE8IPTZnwt4xB3p8/view)
+**Risposta:** **i) diagramma dei fasori: F, D ed E stanno sulla circonferenza di diametro AB · ii) V₀ = V_AB = abc/(2√(p(p − a)(p − b)(p − c))) = 25 V (p = 21 V)**
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="Nordic-Baltic 2018 — Quesito 8" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Meccanica,object/gas,object/bubble"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="Nordic-Baltic 2018 — Quesito 8" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Meccanica,object/gas,object/bubble,topic/fluid-mechanics,topic/thermodynamics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -604,18 +500,19 @@ due to equalized pressures?
 
 <div class="qlang-split" data-lang="it"></div>
 
-8. ARIA IN UN SOTTOMARINO (6 punti) — Johan Runeson, Jaan Kalda. Un sottomarino di nazionalità ignota si muove vicino al fondo del Mar Baltico, alla profondità di $h = 300\ \text{m}$. Il suo interno è una grande stanza di volume $V = 10\ \text{m}^3$ riempita d'aria ($M = 29\ \text{g/mol}$) alla pressione $p_0 = 100\ \text{kPa}$ e alla temperatura $t_0 = 20\ ^\circ\text{C}$. All'improvviso urta una roccia e si forma un foro grande di area $A = 20\ \text{cm}^2$ sul fondo del sottomarino. Di conseguenza, il sottomarino affonda fino al fondo e viene rapidamente riempito d'acqua, lasciando una bolla d'aria a pressione maggiore (nessuna aria esce dal sottomarino). La densità dell'acqua è $\rho = 1000\ \text{kg/m}^3$ e l'accelerazione di gravità è $g = 9.81\ \text{m/s}^2$. La capacità termica molare dell'aria a volume costante è $c_V = \frac{5}{2}R$, dove $R = 8.31\ \text{J/Kmol}$ è la costante dei gas.
+8. L'ARIA IN UN SOMMERGIBILE (6 punti) — Johan
+Runeson, Jaan Kalda. Un sottomarino di nazionalità sconosciuta sta viaggiando vicino al fondo del Mar Baltico, a una profondità di $h = 300\ \text{m}$. Il suo interno è un'unica grande stanza di volume $V = 10\ \text{m}^3$, piena d'aria ($M = 29\ \text{g/mol}$) a pressione $p_0 = 100\ \text{kPa}$ e temperatura $t_0 = 20\ ^\circ\text{C}$. All'improvviso urta una roccia e sul fondo del sottomarino si forma un grande foro di area $A = 20\ \text{cm}^2$. Di conseguenza, il sottomarino affonda sul fondo e la maggior parte del suo interno si riempie rapidamente d'acqua, lasciando una bolla d'aria a pressione aumentata (nessuna aria fuoriesce dal sottomarino). La densità dell'acqua è $\rho = 1000\ \text{kg/m}^3$ e l'accelerazione di caduta libera è $g = 9.81\ \text{m/s}^2$. La capacità termica molare a volume costante dell'aria è $c_V = \frac{5}{2}R$, dove $R = 8.31\ \text{J/Kmol}$ è la costante dei gas. i) (2 punti) Qual è la portata volumetrica ($\text{m}^3$/s) con cui l'acqua entra nel sottomarino immediatamente dopo la formazione del foro? ii) (2 punti) La portata è così elevata che il sottomarino si riempie d'acqua così rapidamente da rendere trascurabile lo scambio termico tra il gas e l'acqua (ciò vale anche per la domanda successiva). Qual è il volume della bolla d'aria una volta cessato il flusso d'acqua? iii) (2 punti) Il flusso d'acqua che si precipita nel sottomarino genera turbolenza dell'acqua all'interno di esso; qual è l'energia cinetica totale di questa turbolenza dell'acqua (che in seguito viene dissipata sotto forma di calore), una volta che l'afflusso è cessato a causa dell'equilibrio delle pressioni?
 
-i) (2 punti) Qual è il flusso volumetrico ($\text{m}^3$/s) con cui l'acqua entra nel sottomarino immediatamente dopo la formazione del foro?
+**Topic:** [[Fluid Mechanics]], [[Thermodynamics]], [[Conservation of Energy]]
+**Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Gas (object)|Gas]], [[Bubble (object)|Bubble]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1ncMY4Duo6hG0kKtcBE8IPTZnwt4xB3p8/view)
+**Risposta:** **i) v ≈ √(2gh) ≈ 76.7 m/s, Q = Av ≈ 0.153 m³/s ≈ 150 l/s · ii) V_f = V_i(p_i/p_f)^(5/7) ≈ 0.9 m³ · iii) K_turb ≈ 2.2 × 10⁷ J**
 
-ii) (2 punti) Il flusso è così elevato che il sottomarino si riempie d'acqua con tale rapidità che lo scambio termico tra il gas e l'acqua può essere trascurato (questo vale anche per la domanda successiva).
-Qual è il volume della bolla d'aria una volta che il flusso di acqua si è arrestato?
-
-iii) (2 punti) Il getto d'acqua che entra nel sottomarino crea turbolenza interna; qual è l'energia cinetica totale di questa turbolenza d'acqua (che in seguito si dissipa come calore), una volta che l'afflusso si è arrestato a causa dell'eguaglianza delle pressioni?
 
 
-
-<span class="atom-split" id="q09" data-atom="q09" data-title="Nordic-Baltic 2018 — Quesito 9" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Meccanica,object/battery,object/capacitor,object/inductor,object/wire"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="Nordic-Baltic 2018 — Quesito 9" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Meccanica,object/battery,object/capacitor,object/inductor,object/wire,topic/circuits,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -652,29 +549,12 @@ Black box, multimeter, stopwatch.
 
 <div class="qlang-split" data-lang="it"></div>
 
-9. Cassa nera (??) 1 punto)  Jaan Kalda, Mihkel Heidelberg. La scatola nera ha tre terminali.
-fili: blu, nero e bianco e contiene
-in configurazione a stelle: batteria, condensatore,
-un induttore in serie con diodo. Potresti considerare il diodo come ideal  conduce il corrente perfettamente in una direzione e non l'altra affatto
-- Bene, così. Si può trascurare la resistenza interna
-la batteria e il condensatore, ma l'induttore ha una resistenza interna notevole. I multimetro
-resistenza interna quando si misura la tensione
-$R_m = 10\ \text{M}\Omega$ e mostra una nuova lettura ogni
-$t = 0.4\ \text{s}$.
-i) (3 punti) Disegnare il circuito elettrico che è all'interno della scatola nera. Motivare la soluzione con
-misurazioni.
-ii) (1 punto) Determinare la forza elettromotrice
-della batteria.
-iii) (1 punto) Determinare la resistenza interna di
-l'induttore.
-iv) (3 punti) Valutare il valore della capacità $C$.
-V) (3 punti) Valorizzare il valore dell'inductanza
-$L$.
-Equipaggiamento:
-Scatola nera, multimetro, orologio fermo.
+9. CASSA NERA (?? 1 punto) — Jaan Kalda, Mihkel Heidelberg. La cassa nera ha tre terminali
+I fili: "blu", "nero" e "bianco", e contiene, in configurazione a stella: una batteria, un condensatore, un induttore in serie con un diodo. Si può considerare il diodo "ideale": conduce perfettamente la corrente in un verso e non la conduce affatto nell'altro verso. Si può trascurare la resistenza interna della batteria e del condensatore, ma l'induttore ha una resistenza interna considerevole. La resistenza interna del multimetro durante la misurazione delle tensioni è $R_m = 10\ \text{M}\Omega$ e il multimetro visualizza una nuova lettura ogni $t = 0.4\ \text{s}$. i) (3 punti) Disegna il circuito elettrico che si trova all'interno della scatola nera. Motiva la tua soluzione con delle misure. ii) (1 punto) Determina la forza elettromotrice della batteria. iii) (1 punto) Determina la resistenza interna dell'induttore. iv) (3 punti) Stima il valore della capacità $C$. v) (3 punti) Stima il valore dell'induttanza $L$. Attrezzatura: scatola nera, multimetro, cronometro.
 
 **Topic:** [[Circuits]], [[Electromagnetism]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
 **Objects:** [[Battery (object)|Battery]], [[Capacitor (object)|Capacitor]], [[Inductor (object)|Inductor]], [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1ncMY4Duo6hG0kKtcBE8IPTZnwt4xB3p8/view)
+**Risposta:** **valori della soluzione ufficiale (sperimentale): i) schema B della soluzione (con induttore; individuato dall'assenza di scintilla tra bianco e blu) · ii) ℰ ≈ 9.5 V · iii) R_l ≈ 100 Ω · iv) C ≈ 1 µF · v) L ≈ 100 mH (tra i limiti 33.6 mH e 130 mH)**

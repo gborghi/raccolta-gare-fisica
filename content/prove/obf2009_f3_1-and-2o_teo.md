@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2009 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2009 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -80,7 +80,7 @@ The acceleration rate is the maximum value of the acceleration rate.
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2009 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/planet,object/satellite"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2009 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/planet,object/satellite,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -105,6 +105,7 @@ Il pianeta Saturno ha una grande luna chiamata Titano. Titano ha una massa 1,85 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]], [[Satellite (object)|Satellite]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1ZBT6wUG5iSrTRUbr6qOCF4FWkg_Cbd-0/view)
+**Risposta:** **333/19** · *risposta dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -115,10 +116,11 @@ The planet Saturn has a large moon called Titan. Titan has a mass 1.85 times tha
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]], [[Satellite (object)|Satellite]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1ZBT6wUG5iSrTRUbr6qOCF4FWkg_Cbd-0/view)
+**Answer:** **333/19** · *deduced answer, not official*
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2009 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/particle-beam"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2009 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/particle-beam,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -170,7 +172,7 @@ The following table shows the results of the calculations:
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2009 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2009 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/conservation-of-energy,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -234,7 +236,7 @@ The value of the input data shall be calculated as follows:
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2009 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/block"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2009 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/block,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -295,7 +297,7 @@ A wooden box weighing $P$ rests on a flat surface. The static friction coefficie
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2009 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/projectile"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2009 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/projectile,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -320,6 +322,7 @@ Una particella viene lanciata verticalmente verso l'alto con velocità iniziale 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ZBT6wUG5iSrTRUbr6qOCF4FWkg_Cbd-0/view)
+**Risposta:** **v₀√(v₀² − 4gh)/g** \* · *risposta dubbia: dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -330,10 +333,11 @@ A particle is thrown vertically upwards at initial speed $\vec{v_0}$ forming an 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ZBT6wUG5iSrTRUbr6qOCF4FWkg_Cbd-0/view)
+**Answer:** **v₀√(v₀² − 4gh)/g** \* · *doubtful answer: deduced, not official*
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2009 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2009 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/conservation-of-momentum,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -385,7 +389,7 @@ Figure 5 represents two particles of mass $m_1 = 4$ kg and $m_2 = 6$ kg moving i
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2009 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/satellite,object/planet"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2009 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/satellite,object/planet,topic/gravitation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -420,6 +424,7 @@ Due satelliti di massa $m$ si muovono in una stessa orbita circolare di raggio $
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Satellite (object)|Satellite]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ZBT6wUG5iSrTRUbr6qOCF4FWkg_Cbd-0/view)
+**Risposta:** **2π\sqrt{4r^3/[G(4M+m)]}** · *risposta dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -435,10 +440,11 @@ The following table shows the results of the calculations:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Satellite (object)|Satellite]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ZBT6wUG5iSrTRUbr6qOCF4FWkg_Cbd-0/view)
+**Answer:** **2π\sqrt{4r^3/[G(4M+m)]}** · *deduced answer, not official*
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2009 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/wedge,object/block"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2009 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/wedge,object/block,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -490,7 +496,7 @@ A wedge of mass $M$ subjected to a horizontal force $\vec{F}$ (see Figure 7) is 
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2009 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/lever,object/beam"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2009 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/lever,object/beam,topic/rigid-body-statics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -542,7 +548,7 @@ A 5 kg cat and a 2 kg bowl of tuna are in opposite positions to a 4 m long gango
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2009 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/spring,object/block"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2009 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/spring,object/block,topic/oscillations-e-waves,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -574,7 +580,7 @@ La forza necessaria per comprimere o allontanarsi una molla con costante rigidit
 
 <!--fig:start-->
 ![[_attachments/OBF2009_F3_1&2o_teo/OBF2009_F3_1&2o_teo_p5_f9.png]]
-*Molla singola (9a) e due molle in parallelo (9b) *
+*Single spring (9a) and two springs in parallel (9b) *
 <!--fig:end-->
 
 **Topic:** [[Oscillations & Waves]], [[Conservation of Energy]]
@@ -603,7 +609,7 @@ Single spring (9a) and two springs in parallel (9b)
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2009 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/gas"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2009 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/gas,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -664,7 +670,7 @@ The following table shows the data set of the data set and the data set of the d
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="OBF 2009 — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/lens"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="OBF 2009 — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/lens,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -710,7 +716,7 @@ A camera has a lens with a focal length of 35.0 mm and the film has a width of 3
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="OBF 2009 — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="OBF 2009 — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -762,7 +768,7 @@ A circular base cone of $\rho_c$ density and height $H$ floats in a liquid of $\
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="OBF 2009 — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/gas,object/tank-container"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="OBF 2009 — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/gas,object/tank-container,topic/thermodynamics,topic/kinetic-theory"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -782,7 +788,7 @@ Uma caixa isolante é dividida em duas partes A e B com volumes constantes por u
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1ZBT6wUG5iSrTRUbr6qOCF4FWkg_Cbd-0/view)
 
 
@@ -802,7 +808,7 @@ Una scatola isolante è divisa in due parti A e B con volumi costanti da un muro
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1ZBT6wUG5iSrTRUbr6qOCF4FWkg_Cbd-0/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -821,12 +827,12 @@ Insulated box divided into A and B (Figure 12)
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1ZBT6wUG5iSrTRUbr6qOCF4FWkg_Cbd-0/view)
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="OBF 2009 — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/mirror"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="OBF 2009 — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/mirror,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 

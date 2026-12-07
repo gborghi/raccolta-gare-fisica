@@ -10,6 +10,11 @@ pdf: gare di altri paesi/Germania/Rund1/47_IPhO_2016_1Rd_Aufgaben_Loesungen.pdf
 generator: llm-extracted
 tags:
   - kg/prova
+  - topic/geometric-optics
+  - topic/newtonian-mechanics
+  - topic/oscillations-e-waves
+  - topic/rigid-body-statics
+  - topic/electrostatics
 title: '[IPhO-DE 2016 Round 1]'
 ---
 

@@ -188,7 +188,7 @@ the entire sheet and do not include it in your numbering.
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="IZhO 2014 — Quesito 7" data-tags="kg/prova,paese/Kazakhstan,comp/IZhO,cluster/Elettromagnetismo,object/pendulum,object/magnet,object/coil,object/battery,object/switch"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="IZhO 2014 — Quesito 7" data-tags="kg/prova,paese/Kazakhstan,comp/IZhO,cluster/Elettromagnetismo,object/pendulum,object/magnet,object/coil,object/battery,object/switch,topic/oscillations-e-waves,topic/magnetism,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -273,67 +273,67 @@ It turns out that a piece of chocolate can affect the pendulum motion.
 
 **Interazioni magnetiche (15 punti)**
 
-*Prova sperimentale — 15 gennaio 2014 (X IZhO). La prova sperimentale consiste in un unico problema e dura 3 ore.*
+*Competizione sperimentale — 15 gennaio 2014 (X IZhO). La competizione sperimentale consiste in un unico problema e dura 3 ore.*
 
-**Strumenti ed attrezzature:** treppiede, pendolo munito di una perlina magnetizzata, argilla, righello, perline magnetizzate, cronometro, alimentatore (batteria da 4,5 V), reostato da 6 Ohm, bobina elettrica, multimetro, interruttore, cavi di collegamento, chiodi, un pezzo di cioccolato.
+**Strumenti e attrezzature:** treppiede, pendolo con magnete a perla, argilla, righello, perle magnetiche, cronometro, alimentatore (batteria da 4,5 V), reostato da 6 ohm, bobina, multimetro, interruttore, fili di collegamento, chiodi, un pezzo di cioccolato.
 
-Il pendolo è costituito da due bacchette di legno fissate all’interno di una gomma da cancellare. Alle estremità libere di entrambi gli stuzzicadenti sono fissati due pezzi di argilla; il pezzo inferiore contiene al suo interno una perlina magnetizzata metallica. L’asse del pendolo è rappresentato da un ago di acciaio che passa attraverso la gomma da cancellare.
+Il pendolo è costituito da due bacchette di legno conficcate nella gomma. Ai capi liberi di entrambe le bacchette sono fissati due pezzi di argilla; il pezzo di argilla inferiore contiene all'interno una perla metallica magnetizzata. L'asse del pendolo è semplicemente un ago d'acciaio che trapassa la gomma.
 
-Un’altra perlina magnetizzata viene fissata su un altro pezzo di argilla fornito.
+Un altro grano magnetizzato è montato su un altro pezzo di argilla fornito.
 
-> **Attenzione!** *Durante l’esperimento, non modificare l’orientamento delle perline magnetizzate!* 
+> **Attenzione!** *Non modificare l'orientamento delle perle magnetizzate durante l'esperimento!*
 
 ### Parte 1. Interazione con il campo magnetico di una bobina
 
 ![[_attachments/eng1/eng1_p2_f1.png]]
 
-Posizionare l’asse del pendolo sull’asta del treppiede. Assicurarsi che il pendolo possa eseguire oscillazioni libere senza toccare il treppiede con le bacchette di legno o la gomma da cancellare. Modificando le masse di argilla alle estremità delle bacchette, fare in modo che il periodo di oscillazione sia maggiore di 2 secondi. Nella posizione di equilibrio, entrambe le bacchette devono essere verticali.
+Posiziona l'asse del pendolo sulle staffe del treppiede. Assicurati che il pendolo possa compiere oscillazioni libere senza toccare il treppiede con le bacchette di legno o con la gomma. Modificando le masse di argilla alle estremità delle bacchette, fai sì che il periodo di oscillazione sia superiore a 2 secondi. Nella posizione di equilibrio, entrambe le bacchette devono essere verticali.
 
-**1.1.** Misurare il periodo di oscillazione del pendolo e valutare l’errore sperimentale corrispondente.
+**1.1.** Misura il periodo di oscillazione del pendolo. Valuta l'errore sperimentale corrispondente.
 
-> **Attenzione! Nei seguenti passaggi non è necessaria la stima dell’errore!**
+> **Attenzione! Nelle parti successive non è richiesta la stima degli errori!**
 
-Posizionare la bobina sotto il pendolo in modo che la distanza dal centro della bobina alla perlina magnetizzata del pendolo sia approssimativamente uguale a metà del raggio della bobina.
+Posizionare la bobina sotto il pendolo in modo che la distanza dal centro della bobina alla perla magnetizzata del pendolo sia approssimativamente pari alla metà del raggio della bobina.
 
-Collegare la bobina alla fonte di alimentazione in modo da poter modificare e misurare l’intensità della corrente che vi scorre attraverso.
+Collega la bobina all'alimentatore in modo da poter modificare e misurare l'intensità della corrente che la attraversa.
 
-> **Attenzione!** *Assicurarsi di usare l’interruttore e di accenderlo solo durante le misurazioni, altrimenti la batteria si scaricherà rapidamente!*
+> **Attenzione!** *Assicurati di utilizzare la chiave e di accenderla solo durante le misurazioni; altrimenti la batteria si scaricherà rapidamente!*
 
-**1.2.** Disegnare schematicamente il circuito elettrico utilizzato per effettuare le misurazioni.
+**1.2.** Disegna in modo schematico un circuito elettrico che hai utilizzato per effettuare misurazioni.
 
-**1.3.** Misurare la dipendenza del periodo di oscillazione del pendolo dall’intensità della corrente nella bobina e tracciare il grafico corrispondente.
+**1.3.** Misura la dipendenza del periodo di oscillazione del pendolo dalla corrente nel solenoide. Traccia il grafico corrispondente.
 
-**1.4.** Sulla base dei dati sperimentali ottenuti, dimostrare che la forza che agisce sulla perlina magnetizzata è proporzionale all’intensità della corrente nella bobina. Giustificare la conclusione in modo grafico.
+**1.4.** Sulla base dei dati sperimentali ottenuti, dimostra che la forza che agisce sulla perla magnetica è proporzionale alla corrente nella bobina. Giustifica la tua conclusione in modo grafico.
 
 ### Parte 2. Interazioni puntiformi
 
 ![[_attachments/eng1/eng1_p3_f2.png]]
 
-Posizionare la perlina magnetizzata su un pezzo di argilla, esattamente sotto il pendolo; le due perline dovrebbero attrarsi a vicenda!
+Posiziona la perla magnetizzata, fissata su un pezzo di argilla, proprio sotto il pendolo. Le perle dovrebbero attirarsi a vicenda!
 
-Si può assumere che la forza di interazione sia di tipo centrale, cioè che sia diretta lungo la linea che collega i centri delle due perline. L’intensità di questa forza dipende dalla distanza tra i loro centri, secondo la legge
+Si può supporre che la forza di interazione sia centrale, cioè diretta lungo la retta che congiunge i centri delle due perle. L'intensità di tale forza dipende dalla distanza tra i centri delle perle secondo la legge
 
 $$F = \frac{C}{r^{\gamma}}. \qquad (1)$$
 
-**2.1.** Scrivere l’equazione del moto del pendolo in questo caso. Ottenere la formula per il periodo delle piccole oscillazioni.
+**2.1.** Scrivi l'equazione del moto del pendolo in questo caso. Ottieni la formula per il periodo delle piccole oscillazioni.
 
-**2.2.** Misurare la dipendenza del periodo delle piccole oscillazioni dalla distanza tra i centri delle perline. Tracciare il grafico corrispondente.
+**2.2.** Misura la dipendenza del periodo delle piccole oscillazioni dalla distanza tra i centri delle perle. Traccia il grafico corrispondente.
 
-**2.3.** Utilizzando i dati sperimentali ottenuti, determinare l’esponente $\gamma$ nella formula (1). Giustificare graficamente la formula (1).
+**2.3.** Utilizzando i dati sperimentali ottenuti, valuta l'esponente $\gamma$ nella formula (1). Giustifica graficamente la formula (1).
 
-### Parte 3. Un pezzo di cioccolato magnetico
+### Parte 3. Pezzo di cioccolato magnetico
 
 ![[_attachments/eng1/eng1_p3_f3.png]]
 
-Ridurre lo smorzamento modificando la progettazione del pendolo. Infilare la bacchetta superiore nella gomma in modo che formi un angolo di circa $30^{\circ}$. Infilare due chiodi nella gomma per farne le “gambe” su cui avviene il movimento oscillatorio. Attaccare due perline alla parte inferiore del pendolo e assicurarsi che rimanga in equilibrio stabile mentre oscilla. Per regolare il pendolo, si può montare il righello sull’asta come supporto.
+Riduciamo lo smorzamento modificando il design del pendolo. Infila il bastoncino da cucina superiore nella gomma in modo da formare un angolo di circa $30^{\circ}$. Infila due chiodi nella gomma affinché facciano da due gambe sulle quali avvengono le oscillazioni. Fissa due perline alla base del pendolo. Assicurati che il pendolo rimanga stabilmente in equilibrio sulle sue gambe mentre oscilla. Per regolare il pendolo, puoi montare il righello nel supporto come appoggio.
 
-Posizionare un pezzo di cioccolato sotto il pendolo, senza togliere l’involucro! L’estremità inferiore del pendolo dovrebbe muoversi lungo il pezzo di cioccolato mantenendo una distanza di 1-2 mm.
+Posiziona un pezzo di cioccolato sotto il pendolo, ma non togliere la sua incartatura! L'estremità inferiore del pendolo dovrebbe muoversi lungo il pezzo di cioccolato a una distanza di 1-2 mm.
 
-Si scopre che un pezzo di cioccolato può influenzare il movimento del pendolo.
+A quanto pare, un pezzo di cioccolato può influenzare il moto del pendolo.
 
-**3.1.** Determinare sperimentalmente quali caratteristiche fisiche del pendolo vengono modificate dal pezzo di cioccolato.
+**3.1.** Determinare sperimentalmente quali caratteristiche fisiche del pendolo sono influenzate dal pezzo di cioccolato.
 
-**3.2.** Effettuare le misurazioni necessarie per confermare le ipotesi. Giustificare la risposta attraverso grafici.
+**3.2.** Effettua le misurazioni necessarie per confermare la tua ipotesi. Giustifica la tua risposta in modo grafico.
 
 **Topic:** [[Oscillations & Waves]], [[Magnetism]], [[Circuits]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]

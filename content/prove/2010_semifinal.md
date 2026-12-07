@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="USA 2010 — Quesito 1" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/disk"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="USA 2010 — Quesito 1" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/disk,topic/newtonian-mechanics,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -52,7 +52,7 @@ b. Per questo problema supponiamo che $\mu_s = 0.5$, $\alpha = 0.2\ \text{rad/s}
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="USA 2010 — Quesito 2" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/conducting-sphere,object/point-charge"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="USA 2010 — Quesito 2" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/conducting-sphere,object/point-charge,topic/electrostatics,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -74,15 +74,22 @@ Ignore any effects due to magnetism or radiation; do not assume that $b - a$ is 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Problema A2**
+**Domanda A2**
 
-Una calotta sferica di raggio interno $a$ e raggio esterno $b$ è realizzata con un materiale di resistività $\rho$ e attività dielettrica trascurabile. Una singola carica puntiforme $q_0$ è posta al centro della calotta. All’istante $t = 0$ tutto il materiale della calotta è elettricamente neutro, comprese le superfici interna ed esterna. Qual è la carica totale sulla superficie esterna della calotta in funzione del tempo per $t > 0$?
+Una conchiglia sferica con raggio interno $a$ e raggio esterno $b$ è costituita da un materiale avente resistività $\rho$ e un'attività dielettrica trascurabile. Una singola carica puntiforme $q_0$ è situata al centro della conchiglia. Al tempo $t = 0$, tutto il materiale della conchiglia è elettricamente neutro, comprese sia la superficie interna sia quella esterna. Qual è la carica totale sulla superficie esterna della conchiglia in funzione del tempo per $t > 0$?
 
-Trascurare ogni effetto dovuto al magnetismo o alla radiazione; non assumere che $b - a$ sia piccolo.
+Ignora eventuali effetti dovuti al magnetismo o alle radiazioni; non supporre che $b - a$ sia piccolo.
+
+**Topic:** [[Electrostatics]], [[Circuits]]
+**Metodi:** [[Gauss's Law (metodo)|Gauss's Law]], [[Differential Equations (metodo)|Differential Equations]], [[Coulomb's Law (metodo)|Coulomb's Law]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Conducting Sphere (object)|Conducting Sphere]], [[Point Charge (object)|Point Charge]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1csTx6W_OBnUpb377Ya-76yxdK_PcMRI9/view)
+**Risposta:** **q_0(1-e^{-t/(\epsilon_0\rho)})** · *risposta dedotta, non ufficiale*
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="USA 2010 — Quesito 3" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/gas,object/cylinder,object/piston"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="USA 2010 — Quesito 3" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/gas,object/cylinder,object/piston,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -129,7 +136,7 @@ c. Qual è la temperatura dell'aria alla fine del processo B?
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="USA 2010 — Quesito 4" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/nucleus,object/photon,object/star"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="USA 2010 — Quesito 4" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/nucleus,object/photon,object/star,topic/nuclear-e-particle-physics,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -184,25 +191,25 @@ e. In which of the reaction steps is the energy carried by any given product the
 
 <div class="qlang-split" data-lang="it"></div>
 
-La domanda A4
+**Domanda A4**
 
-L'energia irradiata dal Sole viene generata principalmente dalla fusione dell'idrogeno in elio-4. Nelle stelle della dimensione del Sole, il meccanismo primario attraverso il quale si verifica la fusione è la catena protone-protone. La catena inizia con le seguenti reazioni:
+L'energia irradiata dal Sole è prodotta principalmente dalla fusione dell'idrogeno in elio-4. Nelle stelle delle dimensioni del Sole, il meccanismo principale attraverso cui avviene la fusione è la catena protone-protone. La catena inizia con le seguenti reazioni:
 
 $$2p \to X_1 + e^+ + X_2 \quad (0.42\ \text{MeV}) \quad (A4-1)$$
 
 $$p + X_1 \to X_3 + \gamma \quad (5.49\ \text{MeV}) \quad (A4-2)$$
 
-Le quantità elencate tra parentesi rappresentano l'energia cinetica totale trasportata dai prodotti, compresi i raggi gamma. $p$ è un protone, $e^+$ è un positrone, $\gamma$ è un raggio gamma, e $X_1$, $X_2$ e $X_3$ sono particelle per identificare.
+Le quantità indicate tra parentesi rappresentano l'energia cinetica totale trasportata dai prodotti, compresi i raggi gamma. $p$ è un protone, $e^+$ è un positrone, $\gamma$ è un raggio gamma, mentre $X_1$, $X_2$ e $X_3$ sono particelle che dovete identificare.
 
-La densità degli elettroni nel nucleo solare è sufficiente a far annientare quasi immediatamente il positrone, rilasciando un'energia $x$:
+La densità di elettroni nel nucleo del Sole è tale che il positrone viene annichilato quasi immediatamente, liberando un'energia $x$:
 
 $$e^+ + e^- \to 2\gamma \quad (x) \quad (A4-3)$$
 
-Successivamente, due processi principali si verificano contemporaneamente. Il "pp I rami" è la reazione unica
+Successivamente, avvengono simultaneamente due processi principali. Il "ramo pp I" è la singola reazione.
 
 $$2X_3 \to {}^4\text{He} + 2X_4 \quad (y) \quad (A4-4)$$
 
-che rilascia un'energia $y$. Il "rame II" è composto da tre reazioni:
+che rilascia un'energia $y$. Il "ramo pp II" è costituito da tre reazioni:
 
 $$X_3 + {}^4\text{He} \to X_5 + \gamma \quad (A4-5)$$
 
@@ -210,19 +217,18 @@ $$X_5 + e^- \to X_6 + X_7 \quad (z) \quad (A4-6)$$
 
 $$X_6 + X_4 \to 2\,{}^4\text{He} \quad (A4-7)$$
 
-dove $z$ è l'energia rilasciata in fase A4-6.
+dove $z$ è l'energia rilasciata nella fase A4-6.
 
-a. Identificare $X_1$ attraverso $X_7$. $X_2$ e $X_7$ sono particelle neutre di massa trascurabile. È utile sapere che i primi pochi elementi, nell'ordine del numero atomico, sono H, He, Li, Be, B, C, N, O.
+a. Identifica $X_1$ tramite $X_7$. $X_2$ e $X_7$ sono particelle neutre di massa trascurabile. È utile sapere che i primi elementi, in ordine di numero atomico, sono H, He, Li, Be, B, C, N, O.
 
-b. La massa dell'elettrone è $0.51\ \text{MeV}/c^2$, la massa del protone è $938.27\ \text{MeV}/c^2$ e la massa del nucleo dell'elio-4 è $3727.38\ \text{MeV}/c^2$. Trova l'energia rilasciata durante la produzione di un nucleo di elio-4, compresa l'energia cinetica di tutti i prodotti e tutta l'energia trasportata dai raggi gamma.
+b. La massa dell'elettrone è $0.51\ \text{MeV}/c^2$, la massa del protone è $938.27\ \text{MeV}/c^2$ e la massa del nucleo di elio-4 è $3727.38\ \text{MeV}/c^2$. Determinare l'energia rilasciata durante la produzione di un nucleo di elio-4, includendo l'energia cinetica di tutti i prodotti e tutta l'energia trasportata dai raggi gamma.
 
-c. Trova le energie sconosciute $x$ e $y$ sopra.
+c. Determina le energie sconosciute $x$ e $y$ sopra.
 
-d. La fase (A4-6) non procede come segue perché non esiste energia sufficiente:
-$$X_5 \to X_6 + e^+ + X_7$$
-Qual è la limitazione che questo fatto impone a $z$?
+d. Il passo (A4-6) non procede come segue poiché l'energia è insufficiente:
+$$X_5 \to X_6 + e^+ + X_7$$ Quale vincolo impone questo fatto a $z$?
 
-e. In quali fasi della reazione l'energia trasportata da un prodotto è la stessa ogni volta che si verifica il passo? Supponiamo che l'energia cinetica trasportata dai reagenti in ogni fase sia trascurabile e che i prodotti siano in stato di base.
+e. In quale delle fasi della reazione l'energia trasportata da un dato prodotto è la stessa ogni volta che la fase si verifica? Si assuma che l'energia cinetica apportata dai reagenti in ciascuna fase sia trascurabile e che i prodotti si trovino nello stato fondamentale.
 
 **Topic:** [[Nuclear & Particle Physics]], [[Modern-Quantum Physics]]
 **Metodi:** [[Mass-Energy Equivalence (metodo)|Mass-Energy Equivalence]], [[Conservation Laws (metodo)|Conservation Laws]], [[Photon Energy Relation (metodo)|Photon Energy Relation]]
@@ -232,7 +238,7 @@ e. In quali fasi della reazione l'energia trasportata da un prodotto è la stess
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="USA 2010 — Quesito 5" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/rod,object/block"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="USA 2010 — Quesito 5" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/rod,object/block,topic/oscillations-e-waves,topic/rotational-dynamics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -293,7 +299,7 @@ c. Determina il valore massimo del rapporto tra l'accelerazione centripetale del
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="USA 2010 — Quesito 6" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/rod,object/wire,object/resistor"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="USA 2010 — Quesito 6" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/rod,object/wire,object/resistor,topic/electromagnetic-induction,topic/electromagnetism,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 

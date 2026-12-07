@@ -53,26 +53,16 @@ Senigallia, 14-17 Aprile 1994
 
 <div class="qlang-split" data-lang="en"></div>
 
-PROBLEM no. 1
-100 points
-A thermally insulated cylinder is divided into two adjacent compartments: the first contains 32 g of oxygen (O$_2$) in a volume of $23.0\ \text{dm}^3$, at a pressure of $1.015\times10^5\ \text{N m}^{-2}$; the second compartment, at the same temperature as the first, contains 4.0 g of ozone (O$_3$) at a pressure of $0.973\times10^5\ \text{N m}^{-2}$.
-Once the two compartments are put in communication, a mixture of the two gases is formed and, following a slow reaction $2\,\text{O}_3 \to 3\,\text{O}_2$, in the end the amount of ozone present in the cylinder is completely negligible.
-During the reaction a piston – also heat-tight – allows the pressure inside the cylinder to be kept constant while an increase in volume of $33.6\ \text{dm}^3$ is observed.
-1. Determine the initial pressure of the mixture of the two gases.
-2. Show that the reaction that occurred in the cylinder is exothermic and evaluate the energy developed in this reaction by one mole of ozone.
-3. In the formation of oxygen, ozone dissociates according to the reaction
-$\text{O}_3 \to \text{O}_2 + \text{O}$
-. and then atomic oxygen recombines into molecular oxygen. Knowing that the minimum energy required for the dissociation of one oxygen molecule is
-$\epsilon_D = 8.14\times10^{-19}$ J, estimate, also on the basis of the previous data, the dissociation energy of one ozone molecule.
-NOTES:
-– Solve the problem under the assumption that the two gases behave as ideal gases;
-– the atomic weight of oxygen is 16;
-– the molar specific heat of ozone at constant volume, under the proposed conditions, can be approximated by 7/2 R.
-AIF – Physics Olympiads 1994
-National Competition
-Senigallia, 14-17 April 1994
+Problem No. 1
+100 Points
+A thermally insulated cylinder is divided into two adjacent compartments: the first contains 32 g of oxygen (O$_2$) in a volume of $23.0\ \text{dm}^3$ at a pressure of $1.015\times10^5\ \text{N m}^{-2}$; the second compartment, at the same temperature as the first, contains 4.0 g of ozone (O$_3$) at a pressure of $0.973\times10^5\ \text{N m}^{-2}$. When the two compartments are connected, a mixture of the two gases is formed, and following a slow reaction $2\,\text{O}_3 \to 3\,\text{O}_2$, in the end the amount of ozone present in the cylinder is entirely negligible. During the reaction, a piston—also heat-tight—makes it possible to keep the pressure inside the cylinder constant while a volume increase of $33.6\ \text{dm}^3$ is observed. 1. Determine the initial pressure of the mixture of the two gases. 2. Show that the reaction that took place in the cylinder is exothermic and estimate the energy released in this reaction per mole of ozone. 3. In the formation of oxygen, ozone dissociates according to the reaction $\text{O}_3 \to \text{O}_2 + \text{O}$, and thus atomic oxygen recombines to form molecular oxygen. Knowing that the minimum energy required for the dissociation of an oxygen molecule is $\epsilon_D = 8.14\times10^{-19}$ J, estimate, also on the basis of the preceding data, the dissociation energy of an ozone molecule. NOTES: – Solve the problem assuming that the two gases behave as ideal gases; – the atomic weight of oxygen is 16; – the molar specific heat of ozone at constant volume, under the proposed conditions, can be approximated by 7/2 R. AIF – Physics Olympiad 1994 National Competition, Senigallia, 14–17 April 1994
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Nwgjy1B4t0gfmzcSOomNqmnnaiRSRXtb/view)
+**Topic:** [[Thermodynamics]], [[Kinetic Theory]], [[Conservation of Energy]]
+**Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Gas (object)|Gas]], [[Piston (object)|Piston]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1jRSbbw3AualUI89C4gN0rbSCpXIyEl6v/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Nwgjy1B4t0gfmzcSOomNqmnnaiRSRXtb/view)
 
 
 
@@ -182,6 +172,10 @@ Senigallia, 14-17 April 1994
 ![[_attachments/NAZ94/NAZ94_p3_f1.png]]
 <!--fig:end-->
 
+**Topic:** [[Newtonian Mechanics]], [[Oscillations & Waves]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Block (object)|Block]], [[Spring (object)|Spring]]
 **Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Nwgjy1B4t0gfmzcSOomNqmnnaiRSRXtb/view)
 
 
@@ -332,6 +326,10 @@ Senigallia, 14-17 April 1994
 ![[_attachments/NAZ94/NAZ94_p5_f2.png]]
 <!--fig:end-->
 
+**Topic:** [[Electrostatics]], [[Circuits]]
+**Metodi:** [[Gauss's Law (metodo)|Gauss's Law]], [[Electric Potential Method (metodo)|Electric Potential Method]], [[Coulomb's Law (metodo)|Coulomb's Law]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Wire (object)|Wire]]
 **Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Nwgjy1B4t0gfmzcSOomNqmnnaiRSRXtb/view)
 
 
@@ -382,19 +380,13 @@ la legge $T(h) = T(0) + \theta h$, determinare il gradiente termico $\theta$.
 
 <div class="qlang-split" data-lang="en"></div>
 
-PROBLEM no. 4
-100 points
-Driving on a sunny day on a flat and straight stretch of highway, one notices that, in the distance, the road surface appears "wet". The phenomenon, long known to those who cross desert areas, is called a mirage and is due to atmospheric refraction in the presence of a particularly pronounced thermal gradient in the lower layers of air.
-Consider a flat and horizontal layer of air, within which the refractive index depends only on height. Let $\alpha_i$ be the angle of incidence of a light ray in the layer and $\alpha_e$ the angle of emergence of the same ray from the layer.
-1. Show that, for a fixed $\alpha_i$, the angle $\alpha_e$ depends only on the values that the refractive index takes on the upper and lower surfaces of the layer.
-For the refractive index of air, it is observed experimentally that $n - 1$ is proportional to the density $\rho$
-$n - 1 = k \rho$ (Gladstone & Dale law)
-and $n = 1.00027$ is measured under standard pressure conditions at a temperature of about $27\ ^\circ\text{C}$.
-2. Show that, for temperatures close to the given value, at constant pressure, the refractive index of air can be approximated by the relation $n = n_0 (1 + \nu\,\Delta T)$. Verify that $\nu = -0.9\times10^{-6}\ \text{K}^{-1}$.
-The driver, whose eyes are at a height $h_0 = 1.4$ m from the ground, has the impression of seeing the road wet at a distance $d_0$ of about 200 m ahead of him. With good approximation, the trajectories of the light rays can be assimilated to parabolas (with vertical axis and concavity facing upward).
-3. Calculate the length of the stretch of road actually visible to the driver.
-4. Determine the refractive index at the driver's eye level [$n(h_0)$]
-as a function of the given parameters and of the refractive index at ground level [$n_0$]. It may be useful to keep in mind that $h_0 \ll d_0$.
-5. Assuming for simplicity that the air's thermal gradient is uniform, that is, that the air temperature T varies linearly with height h according to the law $T(h) = T(0) + \theta h$, determine the thermal gradient $\theta$.
+Problem No. 4
+100 Points
+When driving on a sunny day along a flat, straight stretch of highway, one notices that, in the distance, the road surface appears "wet". This phenomenon, long known to those who traverse desert regions, is called a mirage and is due to atmospheric refraction in the presence of a particularly pronounced thermal gradient in the lower layers of air. Consider a flat, horizontal layer of air within which the refractive index depends only on height. Let $\alpha_i$ be the angle of incidence of a light ray within the layer and $\alpha_e$ be the angle of emergence of the same ray from the layer. 1. Show that, given $\alpha_i$, the angle $\alpha_e$ depends only on the values assumed by the refractive index at the upper and lower surfaces of the layer. For the refractive index of air, it is observed experimentally that $n - 1$ is proportional to the density $\rho$ $n - 1 = k \rho$ (Gladstone & Dale law), and $n = 1.00027$ is measured under standard pressure at a temperature of about $27\ ^\circ\text{C}$. 2. Show that, for temperatures close to the given value and at constant pressure, the refractive index of air can be approximated by the relation $n = n_0 (1 + \nu\,\Delta T)$. Verify that $\nu = -0.9\times10^{-6}\ \text{K}^{-1}$. The motorist, whose eyes are at a height of $h_0 = 1.4$ m above the ground, has the impression of seeing the road as wet at a distance $d_0$ of about 200 m ahead of them. To a good approximation, the paths of the light rays can be treated as parabolas (with a vertical axis and convexity directed upward). 3. Calculate the length of the stretch of road actually visible to the motorist. 4. Determine the refractive index at the driver's eye level [$n(h_0)$] as a function of the given parameters and of the refractive index at the ground [$n_0$]. It may be useful to bear in mind that $h_0 \ll d_0$. 5. Assuming for simplicity that the thermal gradient of the air is uniform—that is, that the air temperature T varies linearly with height h according to the law $T(h) = T(0) + \theta h$—determine the thermal gradient $\theta$.
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Nwgjy1B4t0gfmzcSOomNqmnnaiRSRXtb/view)
+**Topic:** [[Geometric Optics]], [[Thermodynamics]]
+**Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1jRSbbw3AualUI89C4gN0rbSCpXIyEl6v/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Nwgjy1B4t0gfmzcSOomNqmnnaiRSRXtb/view)

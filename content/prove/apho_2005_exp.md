@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2005 — Sperimentale — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/geometric-optics,argomento/ottica,difficolta/4,multidisciplina/mono,object/mirror,object/tank-container"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2005 — Sperimentale — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/geometric-optics,argomento/ottica,difficolta/4,multidisciplina/mono,object/mirror,object/tank-container,topic/mathematics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -72,7 +72,7 @@ You must present your result on graph papers and try to deduce the mathematical 
 **Topic:** [[Geometric Optics]], [[Mathematics]]
 **Metodi:** [[Ray Tracing (metodo)|Ray Tracing]], [[Snell's Law (metodo)|Snell's Law]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Mirror (object)|Mirror]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Mirror (object)|Mirror]], [[Tank-Container (object)|Tank/Container]]
 
 ---
 
@@ -134,13 +134,13 @@ Dovete presentare il risultato su carta grafica e cercare di dedurre le equazion
 **Topic:** [[Geometric Optics]], [[Mathematics]]
 **Metodi:** [[Ray Tracing (metodo)|Ray Tracing]], [[Snell's Law (metodo)|Snell's Law]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Mirror (object)|Mirror]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Mirror (object)|Mirror]], [[Tank-Container (object)|Tank/Container]]
 
 ---
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="APhO 2005 — Sperimentale — Quesito 2" data-tags="kg/prova,paese/Asia,comp/APhO,topic/electromagnetic-induction,argomento/elettromagnetismo,difficolta/4,multidisciplina/multi,object/magnet,object/inclined-plane"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="APhO 2005 — Sperimentale — Quesito 2" data-tags="kg/prova,paese/Asia,comp/APhO,topic/electromagnetic-induction,argomento/elettromagnetismo,difficolta/4,multidisciplina/multi,object/magnet,object/inclined-plane,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -255,21 +255,21 @@ Now vary the conductor-magnet distance ($d$) on both left and right. Choose a fi
 
 <div class="qlang-split" data-lang="it"></div>
 
-### Freno magneto su un aereo inclinato
+### Frenatura magnetica su un piano inclinato
 
 **Introduzione**
 
-Quando un magnete si muove vicino a un conduttore non magnetico come il rame e l'alluminio, si verifica una forza dissipativa chiamata forza di frenata magnetica. In questo esperimento, esamineremo la natura di questa forza.
+Quando un magnete si muove in prossimità di un conduttore non magnetico, come il rame e l'alluminio, subisce una forza dissipativa detta forza di frenatura magnetica. In questo esperimento indagheremo la natura di questa forza.
 
-La forza di frenata magnetica dipende da:
+La forza di frenatura magnetica dipende da:
 
 - la forza del magnete, determinata dal suo momento magnetico ($\mu$);
-- la conducibilità del conduttore ($\sigma_C$);
-- le dimensioni e la geometria sia del magnete che del conduttore;
+- la conduttività del conduttore ($\sigma_C$);
+- le dimensioni e la geometria sia del magnete sia del conduttore;
 - la distanza tra il magnete e la superficie conduttrice ($d$); e
 - la velocità del magnete ($v$) rispetto al conduttore.
 
-In questo esperimento esamineremo le dipendenze della forza di frenata magnetica dalla velocità ($v$) e dalla distanza conduttore-magnete ($d$). Questa forza può essere scritta empiricamente come:
+In questo esperimento indagheremo le dipendenze della forza di frenatura magnetica dalla velocità ($v$) e dalla distanza tra conduttore e magnete ($d$). Questa forza può essere espressa empiricamente come:
 
 $$
 F_{\text{mb}} = -k_0\, d^{\,p} v^{\,n} \tag{1}
@@ -277,7 +277,7 @@ $$
 
 dove
 
-- $k_0$ è una costante arbitraria che dipende da $\mu$, $\sigma_C$ e dalla geometria del conduttore e del magnete che è fissata in questo esperimento.
+- $k_0$ è una costante arbitraria che dipende da $\mu$, $\sigma_C$ e dalla geometria del conduttore e dell'elettromagnete, la quale è fissata in questo esperimento.
 - $d$ è la distanza tra il centro del magnete e la superficie del conduttore
 - $v$ è la velocità del magnete
 - $p$ e $n$ sono i fattori di potenza da determinare in questo esperimento
@@ -286,74 +286,74 @@ dove
 
 In questo esperimento è richiesta l'analisi degli errori.
 
-**Apparecchi**
+**Apparato**
 
-1. Magnete di ferro borone di neodimio a forma di ciambella.
+1. Magnete di neodimio-ferro-boro a forma di ciambella.
 - Spessore: $t_M = (6.3 \pm 0.1)$ mm
 - Diametro esterno: $d_M = (25.4 \pm 0.1)$ mm
-- I pali sono su facce piatte come mostrato:
-2. Barretta in alluminio (2 pezzi)
-3. Piastra acrilica per il piano inclinato con una pista lineare per il rotolamento del magnete
-4. Scaffale in plastica
-5. Orologio di fermata digitale
-6. Reggente
-7. Paperi grafici (10 pezzi)
+- I poli si trovano sulle facce piane come mostrato:
+2. Barra di alluminio (2 pezzi)
+3. Piastra acrilica per il piano inclinato, con una guida lineare lungo cui il magnete rotola
+4. Supporto in plastica
+5. Cronometro digitale
+6. Righello
+7. Carta grafica (10 pezzi)
 
 <!--fig:start-->
 ![[APhO_2005_exp_p5_f1.png]]
-*Magnete a forma di nocciolo: i poli (N e S) sono su facce piatte, con spessore $t_M$ misurato lungo l'asse.*
+*Magnete a forma di ciambella: i poli (N e S) si trovano sulle facce piane, con uno spessore di $t_M$ misurato lungo l'asse.*
 <!--fig:end-->
 
 **Informazioni aggiuntive:**
 
-- Accelerazione gravitazionale locale: $g = 9.8 \ \text{m/s}^2$
+- Accelerazione di gravità locale: $g = 9.8 \ \text{m/s}^2$
 - Massa del magnete: $m = (21.5 \pm 0.5)$ g
-- *La direzione Nord-Sud è indicata nella tabella.*
+- *La direzione nord-sud è indicata sulla tabella.*
 
-Puoi leggere il manuale di funzionamento dell'orologio fermo.
+Puoi leggere il manuale d'uso del cronometro.
 
-Questo problema è diviso in due sezioni:
+Questo problema è suddiviso in due sezioni:
 
-- A) Impostazione e introduzione
-- (B) Indagine sulla forza di frenata magnetica
+- (A) Configurazione e introduzione
+- (B) Indagine sulla forza di frenatura magnetica
 
-*Rimarca: assicurati che l'aereo sia pulito prima del tuo esperimento.*
+*Osservazioni: assicurati che il piano sia pulito prima del tuo esperimento.*
 
 ### Domande
 
-*Si prega di fornire sufficienti diagrammi nelle risposte affinché il vostro lavoro possa essere chiaramente compreso.*
+*Si prega di fornire diagrammi sufficienti nelle proprie risposte, affinché il proprio lavoro possa essere compreso chiaramente.*
 
-#### (A) Impostazione
+#### (A) Configurazione
 
 <!--fig:start-->
 ![[APhO_2005_exp_p6_f1.png]]
-*Figura 1. Dispositivo di piano inclinato senza barre di alluminio.*
+*Figura 1. Configurazione del piano inclinato senza barre di alluminio.*
 <!--fig:end-->
 
-Rolle il magnete lungo la pista come mostrato. *Scelta un angolo di inclinazione ragionevolmente piccolo in modo da non ruotare troppo velocemente.*
+Fai rotolare il magnete lungo il binario come mostrato. *Scegli un angolo di inclinazione ragionevolmente piccolo, in modo che non rotoli troppo velocemente.*
 
-**[1]** Poiché il magnete è molto forte, può sperimentare una coppia significativa a causa dell'interazione con il campo magnetico terrestre. Tornerà il magnete mentre ruota verso il basso e può causare un significativo attrito con la pista. *Cosa farai per ridurre al minimo questa coppia?* Spiegalo usando diagrammi(). **[1.0 pt]**
+**[1]** Poiché il magnete è molto forte, potrebbe subire una coppia significativa a causa dell'interazione con il campo magnetico terrestre. Mentre rotola verso il basso, il magnete verrà torcido e ciò potrebbe causare un attrito significativo con il binario. *Cosa farai per ridurre al minimo questa coppia?* Spiegalo facendo ricorso a uno o più diagrammi. **[1,0 pt]**
 
 <!--fig:start-->
 ![[APhO_2005_exp_p7_f1.png]]
-*Figura 2. Un'impostazione completa con barre di alluminio (con l'inserimento della vista anteriore che mostra il magnete tra due barre di alluminio, ciascuna a distanza $d$ dal centro del magnete).*
+*Figura 2. Una configurazione completa con barre di alluminio (con l'inserzione in vista frontale che mostra il magnete tra due barre di alluminio, ciascuna posta a una distanza di $d$ dal centro del magnete).*
 <!--fig:end-->
 
-Si collocano le due barre di alluminio come mostrato nella figura 2 con una distanza di circa $d = 5$ mm. *Ricorda che la distanza $d$ è al centro del magnete come mostrato nell'inserimento della figura 2.*
+Posizionare le due barre di alluminio come mostrato nella Figura 2, con una distanza di circa $d = 5$ mm. *Ricordare che la distanza $d$ si misura rispetto al centro del magnete, come mostrato nell'inserzione della Figura 2.*
 
-Sgancia di nuovo il magnete e lascia che ruoli. Dovreste osservare che il magnete si rullava molto più lentamente rispetto all'osservazione precedente a causa della forza di frenata magnetica.
+Rilascia di nuovo il magnete e lascialo rotolare. Dovresti osservare che il magnete rotolerà verso il basso molto più lentamente rispetto all'osservazione precedente, a causa della forza di frenatura magnetica.
 
-**[2]** Fornire diagrammi di linee di campo e forze per descrivere il meccanismo di frenata magnetica. **[1.0 pt]**
+**[2]** Fornire diagrammi delle linee di campo e delle forze per descrivere il meccanismo della frenatura magnetica. **[1,0 pt]**
 
-#### (B) Indagine sulla forza di frenata magnetica
+#### (B) Indagine sulla forza di frenatura magnetica
 
-L'impostazione sperimentale rimane la stessa di quanto mostrato nella figura 2 con la stessa distanza tra magnete e conduttori di circa $d = 5$ mm (circa 2 mm di distanza tra magnete e conduttore su ciascun lato).
+La configurazione sperimentale rimane identica a quella mostrata nella Figura 2, con la stessa distanza tra magnete e conduttore pari a circa $d = 5$ mm (uno spazio di circa 2 mm tra magnete e conduttore su ciascun lato).
 
-**[1]** Mantenendo fissa la distanza $d$, si deve studiare la dipendenza della forza di frenata magnetica dalla velocità ($v$). *Determine l'esponente $n$ del fattore di dipendenza dalla velocità * nell'equazione 1. Fornisci un grafico appropriato per spiegare il risultato. **[4.0 pt]**
+**[1]** Mantenendo fissa la distanza $d$, si indaghi la dipendenza della forza di frenatura magnetica dalla velocità ($v$). *Si determini l'esponente $n$ del fattore di dipendenza dalla velocità* nell'Equazione 1. Si fornisca un grafico appropriato per spiegare il risultato ottenuto. **[4.0 pt]**
 
-Ora variare la distanza magnetico-conduttore ($d$) sia a sinistra che a destra. Scegli un angolo di inclinazione fisso e ragionevolmente piccolo.
+Ora varia la distanza conduttore-magnete ($d$) sia a sinistra che a destra. Scegli un angolo di inclinazione fisso e ragionevolmente piccolo.
 
-**[2]** Investigare la dipendenza della forza di frenata magnetica dalla distanza conduttore-magnete ($d$). *Determine l'esponente $p$ del fattore di dipendenza da distanza * nell'equazione 1. Fornisci un grafico appropriato per spiegare il risultato. **[4.0 pt]**
+**[2]** Indagare la dipendenza della forza di frenatura magnetica dalla distanza tra conduttore e magnete ($d$). *Determinare l'esponente $p$ del fattore di dipendenza dalla distanza* nell'Equazione 1. Fornire un grafico appropriato per spiegare il risultato ottenuto. **[4.0 pt]**
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/16XSOufuD5wtiM36iB1Abrk3-40CEfWRu/view)
 **Topic:** [[Electromagnetic Induction]], [[Newtonian Mechanics]]

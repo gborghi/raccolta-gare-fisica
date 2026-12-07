@@ -108,84 +108,84 @@ Put one spoke into the given plastic tube so that its lower end of a length of a
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Correnti elettriche in un volume [15 punti]**
+**Correnti elettriche nel volume [15 punti]**
 
-*Prova sperimentale — 18 gennaio 2012. La prova sperimentale consiste in un unico problema e dura 3 ore.*
+*Gara sperimentale — 18 gennaio 2012. La gara sperimentale consiste in un unico problema e dura 3 ore.*
 
-**Strumenti ed attrezzature:** recipiente da 250 ml, due ferri (aghi) d’acciaio, multimetro, alimentatore (batteria da 4,5 V), resistore con una resistenza di diversi kΩ, interruttore a due poli, cannuccia di plastica da cocktail, cavi di collegamento, acqua pulita, tazza di plastica, gomma, righello e nastro adesivo.
+**Strumenti e attrezzature:** recipiente da 250 ml, due raggi d'acciaio, multimetro, alimentatore (batteria da 4,5 V), resistore con resistenza di diversi kΩ, interruttore bipolare, tubo di plastica per cocktail, fili di collegamento, acqua pulita, bicchiere di plastica, gomma, righello e nastro adesivo.
 
-Dovreste conoscere la formula per calcolare la resistenza di un conduttore cilindrico sottile,
+Dovresti conoscere la formula per calcolare la resistenza di un conduttore cilindrico sottile,
 
 $$R = \rho\frac{l}{S}, \qquad (1)$$
 
-dove $\rho$ è la resistenza specifica del materiale conduttore, $l$ è la sua lunghezza, $S$ è l’area della sua sezione trasversale.
+dove $\rho$ è la resistività del materiale conduttore, $l$ è la sua lunghezza, $S$ è la sua area della sezione trasversale.
 
-Tuttavia, quando una corrente elettrica scorre in un mezzo esteso, le traiettorie delle particelle cariche possono essere diverse; pertanto la resistenza del mezzo dipende dalla natura della distribuzione delle correnti elettriche. È necessario misurare la resistenza elettrica dello strato d’acqua quando la corrente scorre tra i ferri immersi nell’acqua.
+Tuttavia, quando una corrente elettrica scorre in un sistema esteso, le traiettorie delle particelle cariche possono essere diverse, per cui la resistenza del mezzo dipende dalla natura della distribuzione delle correnti elettriche. È necessario misurare la resistenza elettrica dello strato d'acqua quando la corrente scorre tra i raggi immersi nell'acqua.
 
-> **Di tanto in tanto pulite i ferri con la gomma.**  
-> **Dopo ogni serie di esperimenti cambiate l’acqua nel recipiente.**  
-> **Non fate passare correnti intense attraverso l’acqua, poiché ciò potrebbe causare la formazione di un gran numero di ioni che possono “rovinare” i risultati degli esperimenti.**  
-> **Raddrizzate i ferri. In tutti gli esperimenti cercate di mantenerli paralleli tra loro.**
+> **Di tanto in tanto pulire i raggi con la gomma.** > **Dopo ogni serie di esperimenti, cambiare l'acqua nel recipiente.** > **Non far passare una corrente intensa attraverso l'acqua, poiché ciò porta alla comparsa di un gran numero di ioni che possono "rovinare" i risultati dei tuoi esperimenti.** > **Raddrizzare i raggi. In tutti gli esperimenti, cercare di mantenere i raggi paralleli tra loro.**
 
 ### Parte 1. [0,5 punti]
 
-**1.1** Misura la resistenza del resistore dato $R_0$ utilizzando il multimetro. Registra il risultato della tua misurazione.
+**1.1** Misura la resistenza del resistore $R_0$ fornito utilizzando il multimetro. Registra il risultato della tua misurazione.
 
-Per misurare la resistenza dell’acqua tra i ferri, utilizza il circuito elettrico mostrato nella figura a destra. Qui, $R_0$ è il resistore dato, mentre $R_x$ è la resistenza dell’acqua da misurare.
+Per misurare la resistenza dell'acqua tra i raggi, utilizzare un circuito elettrico mostrato nella figura a destra. Qui, $R_0$ è il resistore noto, mentre $R_x$ è la resistenza dell'acqua tra i raggi che si deve misurare.
 
 ![[IZhO-2012-Exp_eng_final_p2_f1.png]]
 
-**1.2** Per questo circuito, scrivere la formula che verrà utilizzata per calcolare la resistenza dell’acqua $R_x$ tra i ferri.
+**1.2** Per questo circuito, scrivi la formula che utilizzerai per calcolare la resistenza dell'acqua $R_x$ tra i raggi.
 
-> **Si prega di utilizzare esclusivamente il circuito sopra descritto per determinare la resistenza $R_x$! In ogni caso, non misurare direttamente la resistenza dell’acqua con un multimetro; utilizzarlo soltanto come voltmetro.**  
-> La misurazione diretta della resistenza con un multimetro provoca una rapida scarica della sua batteria, inoltre la tensione della batteria è abbastanza elevata (9 V) da alterare le proprietà elettriche dell’acqua.
+> **Di seguito, si prega di utilizzare solo il circuito sopra indicato per ottenere la resistenza $R_x$! In ogni caso, non misurare direttamente la resistenza dell'acqua con il multimetro. Utilizzare il multimetro solo come voltmetro.** > La misura diretta della resistenza con un multimetro comporta una rapida scarica della sua batteria e, inoltre, la tensione della batteria è piuttosto elevata (9 V) per modificare le proprietà elettriche dell'acqua.
 
-**In questa competizione non è richiesta l’analisi degli errori.**
+**Nella presente competizione non è richiesta l'analisi degli errori.**
 
 ### Parte 2. [5 punti]
 
-Disponete i due ferri forniti lungo le pareti del recipiente, mantenendoli paralleli e a una distanza massima l’uno dall’altro. Piegate le estremità superiori dei ferri sopra il bordo del recipiente e fissateli inoltre con strisce di nastro adesivo. Per misurare l’altezza del livello dell’acqua, usate la scala incisa sul recipiente. Determinate in millimetri il passo della scala incisa sulla parete del recipiente.
+Posiziona i due raggi forniti lungo le pareti del recipiente, mantenendoli paralleli e alla massima distanza possibile l'uno dall'altro. Piega le estremità superiori dei raggi sopra i bordi del recipiente. Fissali inoltre con strisce di nastro adesivo. Per misurare l'altezza del livello dell'acqua, usa la scala incisa sul recipiente. Determina, in millimetri, il passo della griglia della scala incisa sulla parete del recipiente.
 
 ![[IZhO-2012-Exp_eng_final_p3_f2.png]]
 
-**2.1** Misurare la dipendenza della resistenza dell’acqua tra i ferri in funzione dell’altezza dell’acqua versata nel recipiente. Tracciare il grafico che rappresenta questa dipendenza.
+**2.1** Misura la dipendenza della resistenza idraulica tra i raggi in funzione dell'altezza dell'acqua versata nel recipiente. Rappresenta graficamente la dipendenza ottenuta.
 
-**2.2** Disegnare le linee di corrente elettrica schematiche in questo caso (realizzare due disegni: uno nel piano dei ferri e l’altro nel piano perpendicolare ai ferri).
+**2.2** Disegna le linee di flusso schematiche della corrente elettrica in questo caso (fai due disegni: uno nel piano dei raggi e l'altro nel piano perpendicolare ai raggi).
 
-*Le linee di corrente elettrica rappresentano le traiettorie delle particelle cariche.*
+*Le linee di flusso della corrente elettrica sono le traiettorie delle particelle cariche.*
 
-**2.3** Sulla base di considerazioni fisiche riguardanti la natura di questo flusso di corrente, formulare un’ipotesi sulla forma della dipendenza sperimentale ottenuta $R(h)$ e scriverla sotto forma di formula.
+**2.3** Sulla base di considerazioni fisiche riguardanti la natura di questo flusso di corrente, formuli un'ipotesi sulla forma della dipendenza sperimentale ottenuta $R(h)$ e la scriva sotto forma di formula.
 
-**2.4** Utilizzando il metodo di linearizzazione, verificare la validità dell’ipotesi formulata tracciando un grafico in coordinate tali che la relazione appaia come una retta di tipo $y = ax + b$. Determinare i valori numerici dei parametri della dipendenza linearizzata, nonché i valori sconosciuti dei parametri che entrano nella funzione $R(h)$.
+**2.4** Utilizzando il metodo della linearizzazione, verifica la validità dell'ipotesi formulata tracciando un grafico in tali coordinate che esso diventi una linea retta $y = ax + b$. Determina i valori numerici dei parametri della dipendenza linearizzata, nonché i valori incogniti dei parametri che compaiono nella funzione $R(h)$.
 
 ### Parte 3. [3,5 punti]
 
-Fissate un ferro vicino alla parete, all’interno del recipiente. Versate 200 ml d’acqua nel recipiente. Spostate il secondo ferro lungo la parete, variando la distanza tra i ferri. La profondità di immersione del secondo ferro deve essere massima. I ferri devono essere verticali e paralleli tra loro.
+Fissa un raggio vicino alla parete all'interno del recipiente. Versa 200 ml d'acqua nel recipiente. Sposta il secondo raggio lungo la parete, variando la distanza tra i raggi. La profondità di immersione del secondo raggio deve essere massima. I raggi devono essere disposti verticalmente e parallelamente tra loro.
 
 ![[IZhO-2012-Exp_eng_final_p3_f3.png]]
 
-**3.1** Misurare la resistenza dell’acqua tra i ferri in funzione della distanza $L$ che li separa. Tracciare il grafico della relazione ottenuta.
+**3.1** Misurare la resistenza all'acqua tra i raggi in funzione della distanza $L$ tra di essi. Rappresentare graficamente la dipendenza ottenuta.
 
-**3.2** Sulla base di considerazioni fisiche riguardanti la natura di questo flusso di corrente, formulare un’ipotesi sulla forma della relazione sperimentale $R(L)$ e esprimerla sotto forma di formula.
+**3.2** Sulla base di considerazioni fisiche riguardanti la natura di questo flusso di corrente, formuli un'ipotesi sulla forma della dipendenza sperimentale ottenuta $R(L)$ e la esprima sotto forma di formula.
 
-**3.3** Utilizzando il metodo di linearizzazione, verificare la validità dell’ipotesi formulata tracciando un grafico in coordinate tali che la relazione appaia come una retta di tipo $y = ax + b$. Determinare i valori numerici dei parametri della relazione linearizzata, nonché i valori sconosciuti dei parametri che entrano nella funzione $R(L)$.
+**3.3** Utilizzando il metodo della linearizzazione, verifica la validità dell'ipotesi formulata tracciando un grafico in coordinate tali che esso diventi una linea retta $y = ax + b$. Determina i valori numerici dei parametri della dipendenza linearizzata, nonché i valori incogniti dei parametri che compaiono nella funzione $R(L)$.
 
 ### Parte 4. [4 punti]
 
-Inserite un ferro nella cannuccia di plastica fornita, in modo che la sua estremità inferiore resti scoperta per circa 1 cm. Riempite il recipiente d’acqua quasi fino all’orlo. Il bordo superiore della cannuccia deve trovarsi sopra il livello dell’acqua ed essere fissato al ferro con il nastro adesivo. Immergete nell’acqua il secondo ferro, scoperto, tenendo la sua estremità inferiore a diverse altezze. Mantenete i ferri paralleli e alla massima distanza l’uno dall’altro.
+Inserisci un raggio nel tubo di plastica fornito in modo che la sua estremità inferiore, lunga circa 1 cm, rimanga scoperta dal tubo. Riempi il recipiente d'acqua fino all'estremità superiore del tubo. Il bordo superiore del tubo deve trovarsi al di sopra del livello dell'acqua ed essere fissato al raggio con il nastro adesivo. Immergi nell'acqua il secondo raggio scoperto, mantenendo la sua estremità inferiore a diverse altezze. Mantieni i raggi paralleli e alla massima distanza possibile l'uno dall'altro.
 
 ![[IZhO-2012-Exp_eng_final_p4_f4.png]]
 
-**4.1** Misurare la resistenza dell’acqua tra i ferri in funzione dell’altezza $l$ dell’estremità del secondo ferro. Tracciare il grafico che rappresenta questa dipendenza.
+**4.1** Misurare la resistenza all'acqua tra i raggi in funzione dell'altezza $l$ dell'estremità del secondo raggio. Rappresentare graficamente la dipendenza ottenuta.
 
-**4.2** Disegnare schematicamente le linee di corrente elettrica in questo caso (nel piano dei ferri).
+**4.2** Disegna uno schema delle linee di flusso della corrente elettrica in questo caso (nel piano dei raggi).
 
-**4.3** Sulla base di considerazioni fisiche riguardanti la natura del flusso di corrente, formulare un’ipotesi sulla forma della dipendenza sperimentale ottenuta $R(l)$ e esprimerla sotto forma di formula.
+**4.3** Sulla base di considerazioni fisiche sulla natura del flusso di corrente, formuli un'ipotesi sulla forma della dipendenza sperimentale ottenuta $R(l)$ e la esprima sotto forma di formula.
 
-**4.4** Nel grafico, indicare l’intervallo di valori di $l$ per cui l’ipotizzata formula per $R(l)$ viene confermata sperimentalmente.
+**4.4** Nel grafico, specificare l'intervallo di valori di $l$ in cui la formula ipotizzata per $R(l)$ viene confermata sperimentalmente.
 
-**4.5** Determinare i valori numerici dei parametri che entrano nella formulazione ipotizzata per $R(l)$.
+**4.5** Determina i valori numerici dei parametri che compaiono nella formula ipotizzata per $R(l)$.
 
 ### Parte 5. [2 punti]
 
-**5.1** Sulla base dei dati sperimentali ottenuti in precedenza (si prega di scegliere quelli da utilizzare), stimare la resistività dell’acqua $\rho$.
+**5.1** Sulla base dei dati sperimentali ottenuti sopra (si prega di scegliere quale utilizzare), stimare la resistività specifica dell'acqua $\rho$.
+
+**Topic:** [[Circuits]], [[Electrostatics]], [[Electromagnetism]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Symmetry Argument (metodo)|Symmetry Argument]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]

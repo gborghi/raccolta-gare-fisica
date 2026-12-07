@@ -166,13 +166,18 @@ Giovanni lancia un gavettone contro un muro che si trova davanti a lui. Il gavet
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Water balloon against a wall**
+Gavettone Against a Wall
 
-Giovanni throws a water balloon against a wall in front of him. The water balloon starts from a height equal to $1.60\ \mathrm{m}$ with a speed of $10\ \mathrm{m/s}$ and a launch angle (with respect to the ground) of $35^\circ$ upward. Knowing that the wall is $5\ \mathrm{m}$ from the launch point and that air friction is negligible, at what height does the water balloon hit the wall?
+Giovanni throws a water balloon at a wall in front of him. The water balloon is launched from a height of $1.60\ \mathrm{m}$ with a speed of $10\ \mathrm{m/s}$ and a launch angle (relative to the ground) of $35^\circ$ upward. Given that the wall is $5\ \mathrm{m}$ from the launch point and that air resistance is negligible, at what height does the water balloon hit the wall?
 
 **Unit of measurement:** m. **Required precision:** 0.5%.
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Shwz7b_nAS3nAc-F0oj22g2gIVazAbg9/view)
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Projectile (object)|Projectile]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ygj8zXGqhL6vj6hq_nlIQvL8-rwoH3oH/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Shwz7b_nAS3nAc-F0oj22g2gIVazAbg9/view)
 
 
 
@@ -236,7 +241,7 @@ In un grande recipiente aperto superiormente e pieno di acqua fino all'altezza d
 **Topic:** [[Fluid Mechanics]], [[Thermodynamics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Gas (object)|Gas]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ygj8zXGqhL6vj6hq_nlIQvL8-rwoH3oH/view)
 **Risposta:** **1.1276 cm^3** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Shwz7b_nAS3nAc-F0oj22g2gIVazAbg9/view)
 
@@ -260,7 +265,7 @@ In a large container open above and filled with water up to $20\ \mathrm{cm}$ fr
 **Topic:** [[Fluid Mechanics]], [[Thermodynamics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Gas (object)|Gas]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ygj8zXGqhL6vj6hq_nlIQvL8-rwoH3oH/view)
 **Answer:** **1.1276 cm^3** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Shwz7b_nAS3nAc-F0oj22g2gIVazAbg9/view)
 
@@ -367,19 +372,24 @@ The following is the list of the measurement units: The following information is
 **Topic:** [[Oscillations & Waves]], [[Thermodynamics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Wave Equation (metodo)|Wave Equation]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1ygj8zXGqhL6vj6hq_nlIQvL8-rwoH3oH/view)
 **Risposta:** **3.6619×10^1 °C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Shwz7b_nAS3nAc-F0oj22g2gIVazAbg9/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Sonic thermometer**
+**Sound Thermometer**
 
-It is possible to build a thermometer using a generator of harmonic sounds and exploiting the dependence of the speed of sound on temperature. By placing the generator at the open end of a resonance tube, closed at the other end, it is observed that, at the temperature $20.0\ ^\circ\mathrm{C}$, a standing wave is produced at the frequency $440.0\ \mathrm{Hz}$. On a different day, the same standing wave appears at the frequency $452.3\ \mathrm{Hz}$. What is the temperature in the second case, assuming that the thermal expansion of the tube is negligible?
+It is possible to construct a thermometer using a harmonic sound generator and exploiting the dependence of the speed of sound on temperature. When the generator is placed at the open end of a resonance tube closed at the other end, it is observed that, at a temperature of $20.0\ ^\circ\mathrm{C}$, a standing wave is produced at a frequency of $440.0\ \mathrm{Hz}$. On a different day, the same standing wave appears at a frequency of $452.3\ \mathrm{Hz}$. What is the temperature in the second case, assuming that thermal expansion of the tube is negligible?
 
-**Units of measurement:** $^\circ\mathrm{C}$. **Required precision:** 0.5%.
+**Unit of measurement:** $^\circ\mathrm{C}$. **Required precision:** 0.5%.
 
+**Topic:** [[Oscillations & Waves]], [[Thermodynamics]]
+**Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Wave Equation (metodo)|Wave Equation]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1ygj8zXGqhL6vj6hq_nlIQvL8-rwoH3oH/view)
 **Answer:** **3.6619×10^1 °C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Shwz7b_nAS3nAc-F0oj22g2gIVazAbg9/view)
 
 
@@ -401,7 +411,7 @@ Un passero si appoggia sul bordo del piatto, in un punto che si discosta dal pun
 **Topic:** [[Rigid Body Statics]], [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Symmetry Argument (metodo)|Symmetry Argument]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Disk (object)|Disk]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Disk (object)|Disk]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1ygj8zXGqhL6vj6hq_nlIQvL8-rwoH3oH/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Shwz7b_nAS3nAc-F0oj22g2gIVazAbg9/view)
 
@@ -419,7 +429,7 @@ The following shall be added to the list of the following: The following informa
 **Topic:** [[Rigid Body Statics]], [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Symmetry Argument (metodo)|Symmetry Argument]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Disk (object)|Disk]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Disk (object)|Disk]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1ygj8zXGqhL6vj6hq_nlIQvL8-rwoH3oH/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Shwz7b_nAS3nAc-F0oj22g2gIVazAbg9/view)
 

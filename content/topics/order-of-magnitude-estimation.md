@@ -5,12 +5,10 @@ concept_id: topic_order-of-magnitude_estimation
 tags:
   - graph/topic
 ---
-<img class="concept-icon" src="../static/concept-icons/order-of-magnitude-estimation.svg" alt="" loading="lazy">
-
 
 
 *Topic* — **480** problemi/quesiti.
 
 ## Problemi e quesiti
 
-<div class="paged-list" data-src="cl/160.json" data-count="454"></div>
+<div class="paged-list" data-src="cl/162.json" data-count="454"></div>

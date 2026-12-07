@@ -10,6 +10,9 @@ pdf: gare di altri paesi/Spagna/Jaen/2021 Problema 1 hilo vuelta resuelto.pdf
 cluster: ''
 n_problemi: '1'
 tags:
+  - topic/newtonian-mechanics
+  - topic/conservation-of-energy
+  - topic/oscillations-e-waves
   - kg/prova
   - anno/2021
   - paese/Spagna

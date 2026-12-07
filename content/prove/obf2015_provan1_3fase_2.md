@@ -10,6 +10,13 @@ pdf: gare di altri paesi/Brasile/OBF215_Provas_3a_Fase/OBF2015_ProvaN1_3fase.pdf
 cluster: Gravitazione e Astrofisica
 n_problemi: '8'
 tags:
+  - topic/rotational-dynamics
+  - topic/newtonian-mechanics
+  - topic/conservation-of-energy
+  - topic/oscillations-e-waves
+  - topic/elasticity-e-materials
+  - topic/gravitation
+  - topic/thermodynamics
   - kg/prova
   - anno/2015
   - paese/Brasile

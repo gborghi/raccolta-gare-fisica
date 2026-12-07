@@ -9,7 +9,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2008 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,object/planet,object/star"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2008 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,object/planet,object/star,topic/newtonian-mechanics,topic/conservation-of-energy,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -46,6 +46,7 @@ Nel suo movimento di traduzione, la Terra si muove attorno al Sole a una velocit
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Unit Conversion (competenza)|Unit Conversion]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Risposta:** **D**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -62,10 +63,11 @@ In its translational motion, the Earth moves around the Sun at an average speed 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Unit Conversion (competenza)|Unit Conversion]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Answer:** **D**
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2008 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2008 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -102,6 +104,7 @@ Un corpo cade, vicino alla superficie della Terra, con un'accelerazione approssi
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Risposta:** **D**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -118,10 +121,11 @@ A body falls near the Earth's surface at an acceleration approximately equal to 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Answer:** **D**
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2008 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2008 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -170,16 +174,15 @@ III. Non è possibile cambiare la velocità di un corpo in assenza di forze este
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
-Below are some considerations regarding the physical property called inertia.
+Below, some remarks are made regarding the physical property known as inertia.
 
-I. A body in motion will stop when the net force pushing it becomes zero.
-II. A body at rest will remain at rest if no net force is acting on it.
-III. It is not possible to change the velocity of a body in the absence of external forces.
+I. A moving body will come to a stop when the net force driving it becomes zero. II. A body at rest will remain at rest if no net force acts on it. III. It is impossible to change the velocity of a body in the absence of external forces.
 
-Only what is stated in:
+Only what is stated in the following is correct:
 
 - **A.** II.
 - **B.** I and III.
@@ -187,9 +190,16 @@ Only what is stated in:
 - **D.** I and II.
 - **E.** I.
 
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Answer:** **C**
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2008 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,object/planet"></span>
+
+<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2008 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,object/planet,topic/gravitation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -213,27 +223,41 @@ Na Terra, um astronauta tem peso de $900\ \text{N}$. Em Marte, seu peso seria em
 
 <div class="qlang-split" data-lang="it"></div>
 
-Sulla Terra, un astronauta ha un peso di $900\ \text{N}$. Su Marte, il suo peso sarebbe di circa $300\ \text{N}$. Ciò accadrebbe perché:
+Sulla Terra, un astronauta ha un peso di $900\ \text{N}$. Su Marte, il suo peso sarebbe intorno a $300\ \text{N}$. Ciò accadrebbe perché:
 
-- **A.** il volume di Marte equivale a circa $1/3$ del volume terrestre.
-- **B.** su Marte, la forza di attrazione della gravità è circa $1/3$ di quella della Terra.
-- **C.** la densità di Marte è $3$ volte minore di quella della Terra.
-- **D.** il raggio medio di Marte è $3$ volte minore di quello terrestre.
-- **E.** su Marte, l'inerzia è ridotta a $1/3$ dell'inerzia sulla Terra.
+- **A.** Il volume di Marte equivale a circa $1/3$ del volume terrestre.
+- **B.** Su Marte, la forza di attrazione gravitazionale è circa $1/3$ di quella terrestre.
+- **C.** La densità di Marte è $3$ volte inferiore a quella della Terra.
+- **D.** Il raggio medio di Marte è $3$ volte minore di quello terrestre.
+- **E.** Su Marte, l'inerzia è ridotta a $1/3$ dell'inerzia sulla Terra.
+
+**Topic:** [[Gravitation]], [[Newtonian Mechanics]]
+**Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Planet (object)|Planet]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Risposta:** **B**
 
 <div class="qlang-split" data-lang="en"></div>
 
-On Earth, an astronaut has a weight of $900\ \text{N}$. On Mars, his weight would be around $300\ \text{N}$. This would occur because:
+On Earth, an astronaut has a weight of $900\ \text{N}$. On Mars, their weight would be around $300\ \text{N}$. This would happen because:
 
-- **A.** the volume of Mars is approximately equivalent to $1/3$ of Earth's volume.
-- **B.** on Mars, the force of gravity's attraction is about $1/3$ of Earth's.
-- **C.** the density of Mars is $3$ times smaller than Earth's.
-- **D.** the average radius of Mars is $3$ times smaller than Earth's.
-- **E.** on Mars, inertia is reduced to $1/3$ of inertia on Earth.
+- **A.** Mars's volume is equivalent to approximately $1/3$ of Earth's volume.
+- **B.** On Mars, the gravitational attraction force is about $1/3$ of that on Earth.
+- **C.** The density of Mars is $3$ times less than that of Earth.
+- **D.** Or, Mars's mean radius is $3$ times smaller than Earth's.
+- **E.** On Mars, inertia is reduced to $1/3$ of the inertia on Earth.
+
+**Topic:** [[Gravitation]], [[Newtonian Mechanics]]
+**Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Planet (object)|Planet]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Answer:** **B**
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2008 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2008 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -284,17 +308,15 @@ Solo le osservazioni sono corrette:
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Risposta:** **E**
 
 <div class="qlang-split" data-lang="en"></div>
 
-The road connecting two cities has kilometer markers whose counting begins in the city of Santo Anjo and ends, $70\ \text{km}$ ahead, in the city of São Basílio. Antônio (A) leaves the city of Santo Anjo by bicycle heading to São Basílio and Benedito (B), another cyclist, departs from São Basílio, along the same road, in the opposite direction. The diagram was constructed to represent the "mileage" of each of them for the "hours" of travel. From these elements some observations are made:
+The road connecting two cities has kilometre markers whose count begins in the city of Santo Anjo and ends, $70\ \text{km}$ ahead, in the city of São Basílio. Antônio (A) sets off by bicycle from the city of Santo Anjo bound for São Basílio, and Benedito (B), another cyclist, departs from São Basílio along the same road in the opposite direction. The diagram was constructed to represent each of their "kilometres" against the "hours" of travel. Based on these elements, some observations are made:
 
-I. The two did not begin their movements at the same instant.
-II. Benedito did not arrive in Santo Anjo.
-III. The greatest speed developed in some stretch of the route was close to $17\ \text{km/h}$, achieved by Benedito.
-IV. Antônio was stopped when Benedito passed by him.
+I. The two did not start their movements at the same instant. II. Benedito did not arrive in Santo Anjo. III. The highest speed attained at some point along the route was close to $17\ \text{km/h}$, achieved by Benedito. IV. Antônio was stationary when Benedito passed him.
 
-Only the following observations are correct:
+Only the observations are correct:
 
 - **A.** I and IV.
 - **B.** II and IV.
@@ -302,9 +324,16 @@ Only the following observations are correct:
 - **D.** II and III.
 - **E.** I, II and IV.
 
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Graph Linearization (metodo)|Graph Linearization]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Answer:** **E**
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2008 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF"></span>
+
+<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2008 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -341,6 +370,7 @@ La convezione è una forma di trasferimento di calore che può verificarsi solo:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -357,10 +387,11 @@ Convection is a form of heat transfer that can only occur:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Answer:** **C**
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2008 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,object/star"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2008 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,object/star,topic/electromagnetism,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -397,6 +428,7 @@ L'energia che viene ricevuta dal Sole e che qui viene trasformata in calore arri
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Risposta:** **B**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -413,10 +445,11 @@ The energy received from the sun and converted here into heat reaches the Earth 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Answer:** **B**
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2008 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,object/battery"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2008 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,object/battery,topic/conservation-of-energy,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -473,6 +506,7 @@ La sequenza numerica corretta della seconda colonna è:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Risposta:** **A**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -499,8 +533,11 @@ The correct numerical sequence in the second column is:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Answer:** **A**
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2008 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF"></span>
+
+
+<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2008 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -537,6 +574,7 @@ Quando misurò il peso di un oggetto con un dinamometro, in un luogo dove l'acce
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Risposta:** **A**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -553,10 +591,11 @@ When measuring the weight of an object with a dynamometer at a location where th
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Answer:** **A**
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2008 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2008 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -593,6 +632,7 @@ Prendendo come riferimento le grandi dimensioni fisiche che si relazionano attra
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Risposta:** **E**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -609,10 +649,11 @@ Taking as a reference the physical quantities that relate through Newton's secon
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Answer:** **E**
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2008 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2008 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,topic/conservation-of-energy,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -661,26 +702,32 @@ III. Nel movimento in questione, il peso agisce come una forza dissipatrice di e
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Risposta:** **A**
 
 <div class="qlang-split" data-lang="en"></div>
 
-Consider a body falling in free fall from a location near the Earth's surface and analyze the following statements:
+Consider a body in free fall from a location near the Earth's surface, and analyze the following statements:
 
-I. As the body falls, its kinetic energy increases and its gravitational potential energy decreases.
-II. The sum of the body's kinetic energy and gravitational potential energy remains constant during its fall.
-III. In the motion in question, weight acts as a dissipative force of energy.
+I. As the body falls, its kinetic energy increases and its gravitational potential energy decreases. II. The sum of the body's kinetic energy and gravitational potential energy remains constant during its fall. III. In the motion in question, weight acts as a force that dissipates energy.
 
-What is correct in what is stated in:
+Is what is stated in the following correct:
 
-- **A.** I and II only.
+- **A.** Only I and II.
 - **B.** II only.
 - **C.** I only.
-- **D.** I and III only.
-- **E.** I, II and III.
+- **D.** Only I and III.
+- **E.** I, II, and III.
+
+**Topic:** [[Conservation of Energy]], [[Newtonian Mechanics]]
+**Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Answer:** **A**
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2008 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,object/tank-container"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2008 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,object/tank-container,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -697,7 +744,7 @@ Um recipiente com $1\ \text{dm}^{3}$ de capacidade pode conter um litro de líqu
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]]
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
 **Risposta:** **D**
 
@@ -715,8 +762,9 @@ Un contenitore con $1\ \text{dm}^{3}$ di capacità può contenere un litro di li
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]]
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Risposta:** **D**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -731,12 +779,13 @@ A container with $1\ \text{dm}^{3}$ capacity may contain one litre of liquid. Un
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]]
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Answer:** **D**
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="OBF 2008 — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/OBF,object/planet,object/star"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="OBF 2008 — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/OBF,object/planet,object/star,topic/astrophysics,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -773,6 +822,7 @@ Durante l'anno ci sono due giorni in cui il periodo di giorno e il periodo nottu
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Risposta:** **E**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -789,10 +839,11 @@ The Earth's axis of rotation is perpendicular to the imaginary line connecting t
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Answer:** **E**
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="OBF 2008 — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/OBF"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="OBF 2008 — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/OBF,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -837,6 +888,7 @@ in unità del Sistema Internazionale. Si può concludere che i valori della velo
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Risposta:** **D**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -857,10 +909,11 @@ in units of the International System. It can be concluded that the values of the
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Answer:** **D**
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="OBF 2008 — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/OBF"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="OBF 2008 — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/OBF,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -897,6 +950,7 @@ Viaggiando tra due città, un veicolo spende solitamente $2$ ore e mezza per and
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -913,10 +967,11 @@ Traveling between two cities, a vehicle usually spends $2$ hours going from one 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Answer:** **C**
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="OBF 2008 — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/OBF,object/satellite,object/planet"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="OBF 2008 — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/OBF,object/satellite,object/planet,topic/gravitation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -953,6 +1008,7 @@ La forza gravitazionale sulla stazione è nulla, perché è nel vuoto.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Satellite (object)|Satellite]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Risposta:** **A**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -969,10 +1025,11 @@ The gravitational force over the station is zero because it's in the vacuum.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Satellite (object)|Satellite]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Answer:** **A**
 
 
 
-<span class="atom-split" id="q17" data-atom="q17" data-title="OBF 2008 — Quesito 17" data-tags="kg/prova,paese/Brasile,comp/OBF"></span>
+<span class="atom-split" id="q17" data-atom="q17" data-title="OBF 2008 — Quesito 17" data-tags="kg/prova,paese/Brasile,comp/OBF,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1009,6 +1066,7 @@ Un cucchiaio contiene $50$ grano di riso che occupano un volume pari a $8000\ \t
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Risposta:** **B**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -1025,10 +1083,11 @@ One spoon contains $50$ rice grains which occupy a volume equal to $8000\ \text{
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Answer:** **B**
 
 
 
-<span class="atom-split" id="q18" data-atom="q18" data-title="OBF 2008 — Quesito 18" data-tags="kg/prova,paese/Brasile,comp/OBF,object/planet"></span>
+<span class="atom-split" id="q18" data-atom="q18" data-title="OBF 2008 — Quesito 18" data-tags="kg/prova,paese/Brasile,comp/OBF,object/planet,topic/gravitation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1077,16 +1136,15 @@ III. Poiché l'accelerazione gravitazionale sulla superficie lunare è circa ugu
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Risposta:** **B**
 
 <div class="qlang-split" data-lang="en"></div>
 
 Analyze each of the statements made regarding gravitational attraction.
 
-I. Since the Earth has more mass than the Moon, the Earth attracts the Moon more than the Moon attracts the Earth.
-II. The Moon's force of attraction on the Earth is one of those responsible for the tidal phenomena that are observed daily in coastal regions.
-III. Since the gravitational acceleration on the lunar surface is approximately equal to one sixth of the gravitational acceleration on the Earth's surface, bodies there fall, from the same height, in a time six times shorter.
+I. Since Earth has more mass than the Moon, Earth attracts the Moon more than the Moon attracts Earth. II. The Moon's gravitational attraction on Earth is one of the factors responsible for the tidal phenomena observed daily in coastal regions. III. Since the gravitational acceleration at the Moon's surface is approximately one-sixth of the gravitational acceleration at Earth's surface, objects dropped from the same height there fall in a time six times shorter.
 
-What is stated is correct:
+Is what is stated correct:
 
 - **A.** only in II and III.
 - **B.** only in II.
@@ -1094,9 +1152,16 @@ What is stated is correct:
 - **D.** only in I.
 - **E.** only in III.
 
+**Topic:** [[Gravitation]], [[Newtonian Mechanics]]
+**Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Planet (object)|Planet]]
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Answer:** **B**
 
 
-<span class="atom-split" id="q19" data-atom="q19" data-title="OBF 2008 — Quesito 19" data-tags="kg/prova,paese/Brasile,comp/OBF"></span>
+
+<span class="atom-split" id="q19" data-atom="q19" data-title="OBF 2008 — Quesito 19" data-tags="kg/prova,paese/Brasile,comp/OBF,topic/conservation-of-energy,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1137,6 +1202,7 @@ La lacuna viene corretamente collacciata con il valore contenuto nell'opzione:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Risposta:** **E**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -1155,10 +1221,11 @@ The gap is filled correctly with the value contained in the option:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Answer:** **E**
 
 
 
-<span class="atom-split" id="q20" data-atom="q20" data-title="OBF 2008 — Quesito 20" data-tags="kg/prova,paese/Brasile,comp/OBF"></span>
+<span class="atom-split" id="q20" data-atom="q20" data-title="OBF 2008 — Quesito 20" data-tags="kg/prova,paese/Brasile,comp/OBF,topic/conservation-of-energy,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1195,6 +1262,7 @@ Un ferro da stiro elettrico di potenza pari a $1\ \text{kW}$, quando è acceso p
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -1211,3 +1279,4 @@ An electric iron with power equal to $1\ \text{kW}$, when turned on for one hour
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Answer:** **C**

@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2010 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/planet"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2010 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/planet,topic/newtonian-mechanics,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -36,13 +36,11 @@ este objeto realizaria?
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 1 (esclusiva per studenti della prima elementare)  All'inizio del XX secolo, più precisamente nel 1905, Albert Einstein
-ha mostrato attraverso i postulati della relatività limitata che la velocità della luce è la velocità massima possibile di
-se raggiungono l'universo.
-a) Se un oggetto potesse muoversi alla velocità della luce, quanti giri al secondo attorno alla Terra
-questo oggetto avrebbe realizzato?
-- **B.** Qual è la velocità angolare dell'oggetto? (risposta in radiani/s)
-Qual è la frequenza di rotazione di questo oggetto intorno alla Terra?
+Domanda 1 (esclusiva per gli studenti del 1st Year) – All'inizio del XX secolo, più precisamente nel 1905, Albert Einstein dimostrò, tramite i postulati della relatività ristretta, che la velocità della luce è la velocità massima raggiungibile nell'universo.
+a) Se un oggetto potesse muoversi alla velocità della luce, quante rotazioni al secondo intorno alla Terra?
+Questo oggetto realizzerebbe?
+- **B.** Qual è la velocità angolare dell'oggetto? (risposta in radianti/s)
+- **C.** Qual è la frequenza di rivoluzione di questo oggetto attorno alla Terra?
 
 **Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -52,13 +50,11 @@ Qual è la frequenza di rotazione di questo oggetto intorno alla Terra?
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 1 (exclusive to 1st graders)  In the early 20th century, more precisely in 1905, Albert Einstein
-He showed through the postulates of relativity that the speed of light is the maximum possible speed of
-If you hit the universe.
-(a) If an object could move at the speed of light how many times per second it would orbit the Earth
-This object would perform?
-- **B.** What is the angular velocity of the object? (response in radians/s)
-What is the frequency of this object's rotation around the Earth?
+Question 1 (exclusive to first-year students) – At the beginning of the 20th century, more precisely in 1905, Albert Einstein demonstrated through the postulates of special relativity that the speed of light is the maximum speed attainable in the universe.
+a) If an object could move at the speed of light, how many revolutions per second around the Earth?
+What would this object do?
+- **B.** What is the angular velocity of the object? (answer in radians/s)
+- **C.** What is the revolution frequency of this object around the Earth?
 
 **Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -68,7 +64,7 @@ What is the frequency of this object's rotation around the Earth?
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2010 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2010 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -120,7 +116,7 @@ Write the time equation x(t) that mobile describes in the 0 to 2 second interval
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2010 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2010 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -142,12 +138,10 @@ b) Quando o estudante alcançar o ônibus, qual será a velocidade do ônibus?
 
 <div class="qlang-split" data-lang="it"></div>
 
-Question 3 - Uno studente inizia una corsa a velocità costante di 5 m/s per cercare di imbarcarsi in una
-Autobus che si ferma al suo punto. Quando lo studente è a 40 metri dal punto del bus, il bus inizia a muoversi.
-con un'accelerazione costante di $0{,}170\ \text{m/s}^2$.
-a) Quanto tempo dopo aver lasciato il punto, lo studente dovrà correre per raggiungere il punto di partenza
-Autobus?
-b) Quando lo studente raggiunge l'autobus, quale sarà la velocità dell'autobus?
+Domanda 3 - Uno studente inizia a correre a una velocità costante di 5 m/s per cercare di salire su un autobus che è fermo alla propria fermata. Quando lo studente si trova a 40 m dalla fermata dell'autobus, quest'ultimo inizia a muoversi con un'accelerazione costante di $0{,}170\ \text{m/s}^2$.
+a) Quanto tempo, dopo la sua uscita dal punto, dovrà correre lo studente per riuscire ad arrivare al
+autobus?
+b) Quando lo studente raggiungerà l'autobus, quale sarà la velocità dell'autobus?
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -157,12 +151,10 @@ b) Quando lo studente raggiunge l'autobus, quale sarà la velocità dell'autobus
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 3 - A student starts a race at a constant speed of 5 m/s to try to board a
-bus that's parked at its point. When the student is 40 meters from the bus point, it starts moving.
-with a constant acceleration of $0{,}170\ \text{m/s}^2$.
-(a) How long after leaving the point will it take the student to run to reach the
-The bus?
-(b) When the student reaches the bus, what will be the speed of the bus?
+Question 3 - A student starts running at a constant speed of 5 m/s in an attempt to board a bus that is stopped at its stop. When the student is 40 m from the bus stop, the bus starts moving with a constant acceleration of $0{,}170\ \text{m/s}^2$.
+a) How much time after leaving the point will the student need to run in order to be able to reach the
+Bus?
+b) When the student reaches the bus, what will the bus's speed be?
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -172,7 +164,7 @@ The bus?
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2010 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/satellite,object/planet"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2010 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/satellite,object/planet,topic/gravitation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -215,7 +207,7 @@ The international station.
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2010 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/lens"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2010 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/lens,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -255,7 +247,7 @@ Draw two lenses and calculate their respective radii of curvature resulting in t
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2010 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/block,object/inclined-plane"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2010 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/block,object/inclined-plane,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -292,12 +284,11 @@ punto A.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 6  A force $F = 500\ \text{N}$ is applied to a block of mass $50\ \text{kg}$ (perpendicular to one of the surfaces)
-as shown in the following diagram $(\theta = 30^\circ)$. (disregard all effects of any type of friction in this system).
+Question 6 – A force $F = 500\ \text{N}$ is applied to a block of mass $50\ \text{kg}$ (perpendicular to one of the surfaces), as shown in the following diagram $(\theta = 30^\circ)$. (Ignore all effects of any type of friction in this system.)
 
-- **A.** Knowing that the distance between A and B is 1 meter, determine the work performed by force F between A and B.
-Determine the speed at which the body will reach point B. Consider that the body starts from the rest in the
-The following points shall be added:
+- **A.** Given that the distance between A and B is 1 metre, determine the work done by force F between A and B.
+- **B.** Determine the speed at which the body will reach point B. Assume that the body starts from rest at
+Point A.
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -307,7 +298,7 @@ The following points shall be added:
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2010 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/cart,object/spring"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2010 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/cart,object/spring,topic/conservation-of-energy,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -327,10 +318,7 @@ neste sistema).
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 7 (esclusiva per studenti della prima elementare) - Un carrello di massa m, a velocità v, si muove su
-una superficie orizzontale come illustrato di seguito. Questo carro si scontrerà con un'uscita di k-constant.
-Determina qual è la massima deformazione $(\Delta x)$ della mola. (non si considerano tutti gli effetti di qualsiasi tipo di attrito
-in questo sistema).
+Domanda 7 (esclusiva per gli studenti del 1° anno) - Un carrello di massa m, con velocità v, si muove su una superficie orizzontale come mostrato nella figura sottostante. Questo carrello urta una molla di costante elastica k. Determina qual è la deformazione massima $(\Delta x)$ della molla? (si trascurino tutti gli effetti di qualsiasi tipo di attrito in questo sistema).
 
 **Topic:** [[Conservation of Energy]], [[Oscillations & Waves]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Hooke's Law (metodo)|Hooke's Law]]
@@ -340,10 +328,7 @@ in questo sistema).
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 7 (exclusively for 1st graders) - A mass van m, with speed v, moves over the
-a horizontal surface as shown below. This cart collides with a constant k- elastic spring.
-Determine qual é a deformação máxima $(\Delta x)$ da mola? (disregard all effects of any type of friction
-in this system).
+Question 7 (exclusive to 1st-year students) - A cart of mass m, moving with velocity v, travels along a horizontal surface as shown in the figure below. This cart collides with a spring of spring constant k. Determine what the maximum deformation $(\Delta x)$ of the spring is? (Ignore all effects of any type of friction in this system.)
 
 **Topic:** [[Conservation of Energy]], [[Oscillations & Waves]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Hooke's Law (metodo)|Hooke's Law]]
@@ -353,7 +338,7 @@ in this system).
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2010 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/gas"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2010 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/gas,topic/astrophysics,topic/thermodynamics,topic/kinetic-theory"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -374,11 +359,7 @@ interior da Nebulosa, considerando-o como ideal.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 8  Nebbie sono formazioni simili a nuvole, composte esclusivamente da gas idrogeno. Um
-L'astronomo ha misurato il diametro di una nebulosa, trovando 45 anni luce e la sua temperatura a 7500 K e una
-di densità di soli 80 atomi per $\text{m}^3$. La temperatura è stata ottenuta dall'analisi della lunghezza d'onda della luce
-osservata sulla Terra. Con i dati ottenuti dall'astronomo, si fa una stima della pressione del gas idrogeno nel
-all'interno della nebulosa, considerandolo ideale.
+Domanda 8 – Le nebulose sono formazioni simili a nuvole, composte esclusivamente da gas idrogeno. Un astronomo ha misurato il diametro di una nebulosa, riscontrando 45 anni luce, e ne ha misurato la temperatura, risultata pari a 7500 K, e la densità, risultata di appena 80 atomi per $\text{m}^3$. La temperatura è stata ottenuta dall'analisi della lunghezza d'onda della luce osservata sulla Terra. Utilizzando i dati ottenuti dall'astronomo, stima la pressione del gas idrogeno all'interno della nebulosa, considerandolo ideale.
 
 **Topic:** [[Astrophysics]], [[Thermodynamics]], [[Kinetic Theory]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]]
@@ -388,11 +369,7 @@ all'interno della nebulosa, considerandolo ideale.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 8  Nebulae are cloud-like formations composed exclusively of hydrogen gas. Um
-astronomer measured the diameter of a nebula, finding 45 light-years and its temperature at 7500K and a
-density of only 80 atoms per $\text{m}^3$. The temperature was obtained from the analysis of the wavelength of the light
-observed on Earth. With the data obtained by the astronomer, estimate the pressure of hydrogen gas in the
-inside the nebula, considering it ideal.
+Question 8 – Nebulae are cloud-like formations composed exclusively of hydrogen gas. An astronomer measured the diameter of a nebula and found it to be 45 light-years, its temperature to be 7500 K, and its density to be only 80 atoms per $\text{m}^3$. The temperature was obtained by analyzing the wavelength of the light observed on Earth. Using the data obtained by the astronomer, estimate the pressure of the hydrogen gas inside the nebula, assuming the gas is ideal.
 
 **Topic:** [[Astrophysics]], [[Thermodynamics]], [[Kinetic Theory]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]]
@@ -402,7 +379,7 @@ inside the nebula, considering it ideal.
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2010 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/heat-engine"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2010 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/heat-engine,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -439,12 +416,12 @@ c) Qual è la quantità massima di ghiaccio che questo congelatore può produrre
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 9  A manufacturer of freezers indicates that a given model has an annual consumption of 730 kWh.
-(a) Assuming that the freezer operates 5 hours for 24 hours, what power it consumes when in
-What's the operation?
-(b) If the freezer keeps the temperature inside it at $-5\ ^\circ\text{C}$ in an environment at $20\ ^\circ\text{C}$ what is the maximum
+Question 9 – A certain freezer manufacturer states that a given model has an annual consumption of 730 kWh.
+a) Assuming the freezer operates for 5 hours out of 24 hours, what is the power it consumes when in
+Operation?
+b) If the freezer maintains the temperature inside it at $-5\ ^\circ\text{C}$ in an environment at $20\ ^\circ\text{C}$, what is the maximum?
 Theoretical performance of this model?
-(c) What is the maximum amount of ice that this freezer can produce in 1 hour from water to $20\ ^\circ\text{C}$?
+c) What is the maximum amount of ice that this freezer can produce in 1 hour from water at $20\ ^\circ\text{C}$?
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
@@ -454,7 +431,7 @@ Theoretical performance of this model?
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2010 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/rope-string"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2010 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/rope-string,topic/newtonian-mechanics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -474,51 +451,33 @@ Chão
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]]
 **Metodi:** [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1mXvie5QIichx8eEw84_gzDKXPX4m0UA1/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 10  Un corrente di acciaio di massa M e lunghezza L è fatta di piccole argolle intrecciate. A
-la corrente è appesa verticalmente e la parte inferiore tocca il pavimento come indicato nella figura seguente. La corrente è
-Poi si lascia andare e si fa un'arrestazione verticale. Considerando x la distanza dalla cima del corrente al soffitto, quale sarà la forza (esercizio da parte del
-il suolo) applicato al corrente durante l'intera sua caduta. Esprimere il suo valore come funzione di M, L, x e g (accelerazione)
-gravità locale).
-X
-L
-X
-Tetti
-Terreno
+Domanda 10 – Una catena d'acciaio di massa M e lunghezza L è costituita da piccoli anelli intrecciati. La catena è sospesa verticalmente e la parte inferiore tocca il suolo come indicato nella figura sottostante. La catena viene poi lasciata andare e cade verticalmente. Considerando x la distanza dal punto più alto della catena al soffitto, quale sarà la forza (esercitata dal suolo) applicata alla catena durante tutta la sua caduta? Esprimi il suo valore in funzione di M, L, x e g (accelerazione di gravità locale). X L X Soffitto Suolo
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]]
 **Metodi:** [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1mXvie5QIichx8eEw84_gzDKXPX4m0UA1/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 10  A steel chain of mass M and length L is made of small interlaced argoles. A
-The current is suspended vertically and the bottom touches the ground as shown in the figure below. The current is
-Then drop it and drop it vertically. Considering x the distance from the top of the current to the ceiling, what will be the force (exerted by the
-The water is then applied to the stream during its fall. Express its value as a function of M, L, x and g (acceleration)
-(Local gravitational field).
-X
-L
-X
-Roof
-Ground
+Question 10 – A steel chain of mass M and length L is made of small interlinked links. The chain is hung vertically, and its lower end touches the ground as indicated in the figure below. The chain is then released and falls vertically. Letting x be the distance from the top of the chain to the ceiling, what will be the force (exerted by the ground) applied to the chain throughout its fall? Express its value as a function of M, L, x, and g (the local acceleration due to gravity). X L X Ceiling Ground
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]]
 **Metodi:** [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1mXvie5QIichx8eEw84_gzDKXPX4m0UA1/view)
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2010 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/beam,object/rope-string"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2010 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/beam,object/rope-string,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -536,47 +495,37 @@ $60^\circ$
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Beam (object)|Beam]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Beam (object)|Beam]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1mXvie5QIichx8eEw84_gzDKXPX4m0UA1/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 11  Un operaio sta camminando su una lastra di legno lunga 10 metri e di massa 20 kg. A
-la lamiera è fissata orizzontalmente a un muro secondo la figura seguente. L'altra estremità della scheda è
-sospeso da un cavo di acciaio di massa scarsa e anche fissato al muro. Qual è il modulo di tensione del cavo di
-Acciaio quando un lavoratore di 50 kg è a 2 metri dal muro sotto la lamiera?
+Domanda 11 – Un operaio sta camminando su una tavola di legno lunga 10 m e con massa di 20 kg. La tavola è fissata orizzontalmente a una parete come mostrato nella figura sottostante. L'altra estremità della tavola è sospesa da un cavo d'acciaio di massa trascurabile, anch'esso fissato alla parete. Qual è il modulo della tensione nel cavo d'acciaio quando un operaio di 50 kg si trova a 2 m dalla parete, sotto la tavola?
 
-$60^\circ$
-2m
-10m
+$60^\circ$ 2m 10m
 
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Beam (object)|Beam]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Beam (object)|Beam]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1mXvie5QIichx8eEw84_gzDKXPX4m0UA1/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 11  A worker is walking on a wooden sheet 10 m long and 20 kg in weight. A
-The sheet is fixed horizontally to a wall as shown below. The other end of the plate is this
-suspended by a scanty steel cable and also attached to the wall. What is the voltage module on the cable
-steel when a 50-pound worker is two feet from the wall under the sheet?
+Question 11 – A worker is walking on a wooden plank 10 m long and 20 kg in mass. The plank is fixed horizontally to a wall as shown in the figure below. The other end of the plank is suspended by a steel cable of negligible mass and is also fixed to the wall. What is the magnitude of the tension in the steel cable when a 50 kg worker is 2 m from the wall under the plank?
 
-$60^\circ$
-2m
-10m
+$60^\circ$ 2m 10m
 
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Beam (object)|Beam]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Beam (object)|Beam]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1mXvie5QIichx8eEw84_gzDKXPX4m0UA1/view)
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2010 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/wire,object/block"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2010 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/wire,object/block,topic/oscillations-e-waves,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -596,10 +545,7 @@ modo fundamental de vibração do fio com o aumento da temperatura.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 12  Un peso di 250 kg è attaccato al soffitto di una sala da un filo di rame. Il sistema composto dal filo
-e il peso ti dà il suo modo di vibrazione fondamentale a 440 Hz. La temperatura della stanza aumenta di $40\ ^\circ\text{C}$. Sapendo
-che il coefficiente di dilatazione lineare del rame sia $1{,}7\times10^{-5}\ ^\circ\text{C}^{-1}$. Calcolare la variazione della frequenza di
-la vibrazione fondamentale del filo con l'aumento della temperatura.
+Domanda 12 – Un peso di 250 kg è fissato al soffitto di una stanza mediante un sottile filo di rame. Il sistema costituito dal filo e dal peso ha una frequenza fondamentale di 440 Hz. La temperatura della stanza aumenta di $40\ ^\circ\text{C}$. Sapendo che il coefficiente di dilatazione lineare del rame è pari a $1{,}7\times10^{-5}\ ^\circ\text{C}^{-1}$, stimare la variazione della frequenza del modo fondamentale di vibrazione del filo all'aumentare della temperatura.
 
 **Topic:** [[Oscillations & Waves]], [[Thermodynamics]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
@@ -609,10 +555,7 @@ la vibrazione fondamentale del filo con l'aumento della temperatura.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 12  A 250 kg weight is attached to the ceiling of a room by a fine copper wire. The system composed of the wire
-And by weight you have your fundamental vibration mode at 440 Hz. The room temperature increases by $40\ ^\circ\text{C}$. Knowing
-The copper linear dilation coefficient is $1{,}7\times10^{-5}\ ^\circ\text{C}^{-1}$. Estimate the frequency change of the
-The basic mode of vibration of the wire with increasing temperature.
+Question 12 – A weight of 250 kg is attached to the ceiling of a room by a thin copper wire. The system consisting of the wire and the weight has a fundamental vibration mode at 440 Hz. The room temperature increases by $40\ ^\circ\text{C}$. Given that the linear expansion coefficient of copper is $1{,}7\times10^{-5}\ ^\circ\text{C}^{-1}$, estimate the change in the frequency of the wire's fundamental vibration mode as the temperature rises.
 
 **Topic:** [[Oscillations & Waves]], [[Thermodynamics]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
@@ -622,7 +565,7 @@ The basic mode of vibration of the wire with increasing temperature.
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="OBF 2010 — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/lens"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="OBF 2010 — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/lens,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -671,7 +614,7 @@ But notice that in that position the image of the boat only fills 1/4 of the wid
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="OBF 2010 — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/planet"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="OBF 2010 — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/planet,topic/gravitation,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -714,7 +657,7 @@ escape to a body on the surface of the Earth.
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="OBF 2010 — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="OBF 2010 — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,topic/thermodynamics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -738,14 +681,10 @@ período.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Question 15  In prossimità di un lago con un volume di acqua di circa $4{,}0\times10^{11}\ \text{m}^3$ si desidera
-costruire una centrale termo-nucleare per la generazione di energia elettrica. Questa unità di generazione elettrica deve essere
-perdere 1000MW (1 Mega-Watt = 1MW = $10^6$ W) di energia necessaria per il raffreddamento del reattore e che non è
-utilizzato per la generazione di elettricità. Per scambiare il calore con il reattore si intende utilizzare l'acqua del lago.
-- **A.** Determina inizialmente quanto energia è necessaria per elevare la temperatura del lago a $1\ ^\circ\text{C}$?
-- **B.** Calcola approssimativamente quanti anni ci vogliono per aumentare l'energia sprecata dalla centrale
-in $1\ ^\circ\text{C}$ la temperatura del lago, considerando che non vi è alcun tipo di perdita di calore durante tutto questo periodo
-periodo.
+Domanda 15 – Nelle vicinanze di un lago, con un volume d'acqua di circa $4{,}0\times10^{11}\ \text{m}^3$, si intende costruire una centrale termonucleare per la generazione di energia elettrica. Questa unità di generazione di elettricità dovrà dissipare 1000 MW (1 megawatt = 1 MW = $10^6$ W) di energia, necessaria per il raffreddamento del reattore e non utilizzata nella generazione di elettricità. Per scambiare calore con il reattore, si intende utilizzare l'acqua del lago.
+- **A.** Inizialmente, determini quanta energia è necessaria per innalzare la temperatura del lago di $1\ ^\circ\text{C}$?
+- **B.** Calcoli approssimativamente quanti anni sono necessari affinché l'energia sprecata dalla centrale faccia aumentare
+em $1\ ^\circ\text{C}$ alla temperatura del lago, supponendo che non vi sia alcun tipo di perdita di calore durante tutto questo periodo.
 
 **Topic:** [[Thermodynamics]], [[Conservation of Energy]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -755,14 +694,10 @@ periodo.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 15  Near a lake with a volume of water of approximately $4{,}0\times10^{11}\ \text{m}^3$, it is desirable to
-building a thermal nuclear power plant for electricity generation. This electricity generation unit should be
-loss of 1000MW (1 Mega-Watt = 1MW = $10^6$ W) of energy required for reactor cooling and which is not
-used in electricity generation. The purpose of the heat exchange with the reactor is to use the lake water.
-- **A.** Initially determine how much energy is needed to raise the lake temperature to $1\ ^\circ\text{C}$?
-- **B.** Calculate approximately how many years it takes for the power plant to waste
-In the lake temperature $1\ ^\circ\text{C}$, considering that there is no heat loss during this time
-period.
+Question 15 – Near a lake with a volume of approximately $4{,}0\times10^{11}\ \text{m}^3$ of water, it is desired to build a thermonuclear power plant for generating electricity. This electricity-generating unit will have to lose 1000 MW (1 megawatt = 1 MW = $10^6$ W) of energy, which is required for reactor cooling and is not used in electricity generation. To exchange heat with the reactor, the intention is to use the lake water.
+- **A.** Initially, determine how much energy is required to raise the temperature of the lake by $1\ ^\circ\text{C}$?
+- **B.** Approximately calculate how many years are needed for the energy wasted by the plant to raise
+At $1\ ^\circ\text{C}$, the temperature of the lake, assuming that no heat is lost at all during this entire period.
 
 **Topic:** [[Thermodynamics]], [[Conservation of Energy]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -772,7 +707,7 @@ period.
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="OBF 2010 — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/nucleus"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="OBF 2010 — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/nucleus,topic/nuclear-e-particle-physics,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -797,15 +732,11 @@ gerada pela desintegração de 1 grama de 235U. Expresse seu valor em J (Joule).
 
 <div class="qlang-split" data-lang="it"></div>
 
-Questione 16 (esclusiva per studenti della prima elementare)  Il componente base di una bomba nucleare è l'isotopo 235U di
-- Uranio. La decomposizione di una piccola quantità di questo materiale produce un'enorme quantità di energia.
-quando li paragoniamo a fonti comuni come il carbone, il gas naturale e il petrolio. La comprensione di questo fenomeno è stata solo
-E' possibile dopo che Albert Einstein ha mostrato la relazione tra energia e massa attraverso la sua famosa equazione:
+Domanda 16 (esclusiva per gli alunni del 1° anno) – Il componente di base di una bomba nucleare è l'isotopo 235U dell'uranio. Il decadimento di una piccola quantità di questo materiale produce una quantità enorme di energia se la confrontiamo con le fonti abituali come il carbone, il gas naturale e il petrolio. La comprensione di questo fenomeno è stata possibile solo dopo che Albert Einstein ha mostrato la relazione tra energia e massa, mediante la sua celebre equazione:
 
 $$E = mc^2$$
 
-dove E è l'energia immagazzinata in una certa quantità di massa m e c la velocità della luce. Quanto energia è
-generato dalla decomposizione di 1 grammo di 235U. Esprimere il suo valore in J (Joule).
+dove E è l'energia immagazzinata in una certa quantità di massa m e c è la velocità della luce. Quanta energia viene generata dalla disintegrazione di 1 grammo di 235U? Esprimi il suo valore in J (joule).
 
 **Topic:** [[Nuclear & Particle Physics]], [[Modern-Quantum Physics]]
 **Metodi:** [[Mass-Energy Equivalence (metodo)|Mass-Energy Equivalence]]
@@ -815,15 +746,11 @@ generato dalla decomposizione di 1 grammo di 235U. Esprimere il suo valore in J 
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 16 (exclusive to 1st graders)  The basic component of a nuclear bomb is isotope 235U of
-It's uranium. The decay of a small amount of this material produces a huge amount of energy.
-When we compare it to conventional sources like coal, natural gas and oil. The understanding of this phenomenon has only been
-It's possible after Albert Einstein showed the relationship between energy and mass, through his famous equation:
+Question 16 (exclusive to first-year students) – The basic component of a nuclear bomb is the uranium isotope 235U. The decay of a small amount of this material produces an enormous amount of energy when compared with conventional sources such as coal, natural gas, and petroleum. Understanding this phenomenon was only possible after Albert Einstein demonstrated the relationship between energy and mass through his famous equation:
 
 $$E = mc^2$$
 
-where E is the energy stored in a certain amount of mass m and c is the speed of light. How much energy is
-generated by the decay of 1 gram of 235U. Express your value in J (Joule).
+where E is the energy stored in a given amount of mass m, and c is the speed of light. How much energy is generated by the decay of 1 gram of 235U? Express its value in J (joules).
 
 **Topic:** [[Nuclear & Particle Physics]], [[Modern-Quantum Physics]]
 **Metodi:** [[Mass-Energy Equivalence (metodo)|Mass-Energy Equivalence]]

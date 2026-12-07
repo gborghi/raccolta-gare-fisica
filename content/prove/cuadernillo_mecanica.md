@@ -36,13 +36,8 @@ tancia y el valor de dicha distancia.
 
 <div class="qlang-split" data-lang="it"></div>
 
-1. La grandezza della velocità media di un cellulare è:
-il rapporto tra la distanza percorsa e il tempo trascorso
-Ha fatto un giro.
-il prodotto della distanza percorsa e del tempo in cui si è
-Ha fatto un giro.
-il coefficiente tra il tempo trascorso da una determinata dis-
-la distanza e il valore di tale distanza.
+1. Il modulo della velocità media di un mobile è:
+Il quoziente tra la distanza percorsa e il tempo in cui è stata percorsa. Il prodotto della distanza percorsa per il tempo in cui è stata percorsa. Il quoziente tra il tempo in cui è stata percorsa una data distanza e il valore di tale distanza.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -52,13 +47,8 @@ la distanza e il valore di tale distanza.
 
 <div class="qlang-split" data-lang="en"></div>
 
-1. The magnitude of the average speed of a mobile phone is:
-The ratio of distance travelled to time spent
-He went through.
-product of the distance travelled and the time in which it was
-He went through.
-The ratio of the time travelled by a given dis-
-the distance and the value of that distance.
+1. The magnitude of the average velocity of a moving object is:
+The quotient of the distance traveled and the time taken to travel it. The product of the distance traveled and the time taken to travel it. The quotient of the time taken to travel a given distance and the value of that distance.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -451,13 +441,7 @@ ración.
 <div class="qlang-split" data-lang="it"></div>
 
 9. La seconda legge di Newton stabilisce che la forza risultante applicata su
-un corpo di massa m è dato da:
-il prodotto della sua velocità e massa.
-el
-La produzione di energia elettrica è la conseguenza dell'accelerazione e della
-massa.
-Il prodotto della sua velocità e della sua velocità
-- Ratio.
+Un corpo di massa m ha come quantità: il prodotto della sua velocità e della sua massa. Il prodotto della sua accelerazione e della sua massa. Il prodotto della sua velocità e della sua accelerazione.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -467,14 +451,8 @@ Il prodotto della sua velocità e della sua velocità
 
 <div class="qlang-split" data-lang="en"></div>
 
-9. Newton's second law states that the resulting force applied on the
-a mass body m is given by:
-the product of its velocity and mass.
-el
-The product of its acceleration and its
-Mass.
-The product of its speed and its speed
-Ration.
+9. Newton's second law states that the net force applied to
+A body of mass m has its momentum given by: the product of its velocity and its mass. The product of its acceleration and its mass. The product of its velocity and its acceleration.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -610,15 +588,8 @@ tes a cada uno se los cuerpos.
 
 <div class="qlang-split" data-lang="it"></div>
 
-12. L'impulso lineare di un sistema formato da più corpi è:
-la somma vettoriale degli impulsi lineari corrispondenti a
-ognuno dei loro corpi.
-La somma dei moduli dei
-pulsi lineari corrispondenti a
-ognuno dei loro corpi.
-Il prodotto vettoriale dei
-- Le pulsioni lineari corrispondono...
-Tieni i corpi di ognuno di noi.
+12. La quantità di moto lineare di un sistema costituito da più corpi è:
+La somma vettoriale degli impulsi lineari corrispondenti a ciascuno dei corpi. La somma dei moduli degli impulsi lineari corrispondenti a ciascuno dei corpi. Il prodotto vettoriale degli impulsi lineari corrispondenti a ciascuno dei corpi.
 
 **Topic:** [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]]
@@ -629,14 +600,7 @@ Tieni i corpi di ognuno di noi.
 <div class="qlang-split" data-lang="en"></div>
 
 12. The linear momentum of a system composed of several bodies is:
-the vector sum of the linear impulses corresponding to
-Each one of them has their own bodies.
-The sum of the modules of the
-Linear pulses corresponding to
-Each one of them has their own bodies.
-The vector product of the im-
-Linear pulses were corresponding to
-You're gonna get each one of them bodies.
+The vector sum of the linear momenta corresponding to each of the bodies. The sum of the magnitudes of the linear momenta corresponding to each of the bodies. The vector product of the linear momenta corresponding to each of the bodies.
 
 **Topic:** [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]]
@@ -672,16 +636,8 @@ las direcciones de la fuerza y el desplazamiento.
 
 <div class="qlang-split" data-lang="it"></div>
 
-13. Il lavoro svolto da una forza applicata su un corpo è dato da
-il prodotto è tra:
-la forza e il movimento del corpo lungo il
-di cui è ancora applicato.
-la forza, il movimento del corpo verso il
-lunghezza della quale si applica ancora e il coseno dell'angolo che for-
-Le direzioni della forza e del movimento.
-la forza, il movimento del corpo verso il
-lunghezza di cui è ancora applicata e seno dell'angolo che formano
-le direzioni della forza e del spostamento.
+13. Il lavoro compiuto da una forza applicata a un corpo è dato da
+Il prodotto tra: il modulo della forza e lo spostamento del corpo lungo il quale la forza continua ad agire. Il modulo della forza, lo spostamento del corpo lungo il quale la forza continua ad agire e il coseno dell'angolo formato dalle direzioni della forza e dello spostamento. Il modulo della forza, lo spostamento del corpo lungo il quale la forza continua ad agire e il seno dell'angolo formato dalle direzioni della forza e dello spostamento.
 
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -691,16 +647,8 @@ le direzioni della forza e del spostamento.
 
 <div class="qlang-split" data-lang="en"></div>
 
-13. The work done by a force applied on a body is given by the
-the product is between:
-the magnitude of the force and displacement of the body along the
-of which it is still applied.
-The magnitude of the force, the movement of the body to the
-length of which still applied and the cosine of the angle that is
-The direction of force and displacement.
-The magnitude of the force, the movement of the body to the
-length of which is still applied and the sine of the angle formed
-the direction of the force and displacement.
+13. The work done by a force applied to a body is given by
+the product of: the magnitude of the force and the displacement of the body along which the force continues to act. the magnitude of the force, the displacement of the body along which the force continues to act, and the cosine of the angle between the directions of the force and the displacement. the magnitude of the force, the displacement of the body along which the force continues to act, and the sine of the angle between the directions of the force and the displacement.
 
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -789,10 +737,14 @@ non conservatori (dissipativi) conservatori.
 
 <div class="qlang-split" data-lang="en"></div>
 
-15. Friction forces are:
-conservative.
-non-conservative (dissipative).
-non-conservative (dissipative) conservative.
+15. The frictional forces are:
+Conservative. Non-conservative (dissipative). Non-conservative (dissipative) Conservative.
+
+**Topic:** [[Conservation of Energy]]
+**Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1csHz8bk8-mAxzPRzWyEMoQtFPAAeVG0u/view)
 
 
 
@@ -824,16 +776,8 @@ del suelo.
 
 <div class="qlang-split" data-lang="it"></div>
 
-16. L'energia gravitazionale potenziale corrispondente a un corpo dipende
-de:
-gravità terrestre, massa e altezza a cui si trovano;
-Porta il corpo dal terreno.
-la gravità terrestre
-e l'altezza a cui si trova il
-corpo rispetto al suolo.
-la massa e l'altezza rispetto al quale si trova il corpo
-dal suolo.
-10
+16. L'energia potenziale gravitazionale di un corpo dipende
+la gravità terrestre, la sua massa e l'altezza a cui si trova il corpo rispetto al suolo. la gravità terrestre e l'altezza a cui si trova il corpo rispetto al suolo. la sua massa e l'altezza a cui si trova il corpo rispetto al suolo. 10
 
 11
 
@@ -845,16 +789,8 @@ dal suolo.
 
 <div class="qlang-split" data-lang="en"></div>
 
-16. The gravitational potential energy of a body depends on the
-de:
-The land gravity, mass and altitude at which they are located
-It's bringing the body to the ground.
-Earth's gravity
-and the height at which the
-body relative to the ground.
-its mass and the height at which the body is located relative to
-from the ground.
-10
+16. The gravitational potential energy corresponding to a body depends
+Earth's gravity, its mass, and the height at which the body is located relative to the ground. Earth's gravity and the height at which the body is located relative to the ground. Its mass and the height at which the body is located relative to the ground. 10
 
 11
 
@@ -952,12 +888,8 @@ energia meccanica.
 
 <div class="qlang-split" data-lang="en"></div>
 
-18. The total mechanical energy variation of a body is due to:
-The work of non-conservative forces applied to
-the body.
-of the inertia of the body.
-The conservation theorem of the
-The power supply is mechanical.
+18. The variation in the total mechanical energy of a body is a consequence of the:
+Work of non-conservative forces applied to the body. Of the body's inertia. Theorem of conservation of mechanical energy.
 
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Conservation Laws (metodo)|Conservation Laws]]
@@ -1009,11 +941,7 @@ ha associato un alto valore dell'indice di Rockwell.
 <div class="qlang-split" data-lang="en"></div>
 
 19. A body is said to be rigid when:
-The distance between two points of any body is
-It keeps constant.
-The distance between two points on any body is not known
-It keeps constant.
-associated with a high value of the Rockwell index.
+The distance between any two points of the body remains constant. The distance between any two points of the body does not remain constant. It is associated with a high Rockwell hardness value.
 
 12
 
@@ -1062,12 +990,8 @@ lui è zero.
 
 <div class="qlang-split" data-lang="en"></div>
 
-20. A body is in balance when:
-The resulting forces acting on it are zero.
-The resulting forces and moments acting on
-He's nothing.
-The resulting moments of the forces acting on
-He's a zero.
+20. A body is in equilibrium when:
+The resultant of the forces acting on it is zero. The resultants of the forces and moments acting on it are zero. The resultant of the moments of the forces acting on it is zero.
 
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
@@ -1158,14 +1082,7 @@ el cuerpo que se pretende mover.
 <div class="qlang-split" data-lang="it"></div>
 
 22. Una leva è in equilibrio quando:
-il prodotto della lunghezza del braccio di potenza per forza
-che si esercita è pari al prodotto della lunghezza del braccio di
-La resistenza è la resistenza che il corpo si oppone al
-tende a muoversi.
-quando la lunghezza del braccio di resistenza è pari alla longi-
-- Tieni il braccio di potenza.
-quando la forza applicata è uguale alla resistenza che si oppone
-il corpo che si intende muovere.
+Il prodotto della lunghezza del braccio di potenza per la forza applicata è uguale al prodotto della lunghezza del braccio di resistenza per la resistenza opposta dal corpo che si intende muovere, quando la lunghezza del braccio di resistenza è uguale alla lunghezza del braccio di potenza, e quando la forza applicata è uguale alla resistenza opposta dal corpo che si intende muovere.
 
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
@@ -1176,14 +1093,7 @@ il corpo che si intende muovere.
 <div class="qlang-split" data-lang="en"></div>
 
 22. A lever is in equilibrium when:
-The product of the length of the power arm by force
-the amount of the weight of the arm
-resistance by the resistance of the body to the
-tends to move.
-When the length of the resistance arm is equal to the length of the
-You know, the power arm.
-When the force applied is equal to the resistance to the object
-the body that is intended to move.
+The product of the length of the effort arm and the force applied is equal to the product of the length of the resistance arm and the resistance offered by the body intended to be moved. When the length of the resistance arm is equal to the length of the effort arm. When the applied force is equal to the resistance offered by the body intended to be moved.
 
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
@@ -1220,13 +1130,8 @@ lanza romana, las tijeras, la pala, el tornillo, la puerta.
 
 <div class="qlang-split" data-lang="it"></div>
 
-23. Esempi di meccanismi in cui è presente le leva sono:
-La macchina di lavoro, la carrozza, la brocca, la bilancia dei piatti, la
-lancia romana, sceglie, pala, porta, polea.
-La macchina di lavoro, la carrozza, la brocca, la bilancia dei piatti, la
-lancia romana, scalpi, pala, porta, rotture.
-La macchina di lavoro, la carrozza, la brocca, la bilancia dei piatti, la
-lancia romana, scalpiere, pala, tornello, porta.
+23. Esempi di meccanismi in cui è presente "la leva" sono:
+le pinze, il carrello manuale, la scopa, la bilancia a due piatti, la bilancia romana, le forbici, la pala, la porta, la puleggia. le pinze, il carrello manuale, la scopa, la bilancia a due piatti, la bilancia romana, le forbici, la pala, la porta, il schiaccianoci. le pinze, il carrello manuale, la scopa, la bilancia a due piatti, la bilancia romana, le forbici, la pala, la vite, la porta.
 
 14
 
@@ -1303,10 +1208,16 @@ b) Determina la velocità media della particella nel effettuare tale
 
 **Situation 1**
 
-Situation 1
-Suppose a particle travels a distance d= 500m, describing a rectilinear trajectory in a time t=60s.
-a) Draw a diagram of the proposed situation.
-b) Determine the average velocity of the particle when carrying out said displacement.
+Situation 1: Suppose a particle moves a distance d = 500 m along a straight path in a time t = 60 s.
+a) Sketch the proposed situation.
+b) Determine the average speed of the particle when performing said des-
+Placement.
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1csHz8bk8-mAxzPRzWyEMoQtFPAAeVG0u/view)
 
 
 
@@ -1337,15 +1248,12 @@ SITUACIONES PROBLEMÁTICAS
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Cit. 2**
+**Situazione 2**
 
-Situazione 2
-Supponiamo una particella che si muove a distanza d= 500 m, descrivendo
-un percorso rettilineo con velocità costante di modulo V= 20m/s.
-a) Squamatizzare la situazione proposta.
-b) Determina il tempo impiegato dalla particella per effettuare tale
-- La festa.
-SITUATIONS PROBLEMATIche
+Situazione 2 Si supponga una particella che si sposta per una distanza d = 500 m, descrivendo una traiettoria rettilinea con velocità costante di modulo V = 20 m/s.
+a) Schematizzi la situazione proposta.
+b) Determina il tempo impiegato dalla particella per compiere tale dis-
+Piazzamento. SITUAZIONI PROBLEMATICHE
 
 16
 
@@ -1359,13 +1267,18 @@ SITUATIONS PROBLEMATIche
 
 **Situation 2**
 
-Situation 2
-Suppose a particle that travels a distance d= 500m, describing a rectilinear trajectory with and constant speed of magnitude V= 20m/s.
-a) Draw a diagram of the proposed situation.
-b) Determine the time the particle takes to make said displacement.
-PROBLEMATIC SITUATIONS
+Scenario 2: Suppose a particle moves a distance d = 500 m along a straight path with a constant speed of magnitude V = 20 m/s.
+a) Sketch the proposed situation.
+b) Determine the time taken by the particle to perform said des-
+Placement. Problematic Situations
 
 16
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1csHz8bk8-mAxzPRzWyEMoQtFPAAeVG0u/view)
 
 
 
@@ -1398,18 +1311,15 @@ la partícula.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Cit. 3**
+**Situazione 3**
 
-Situazione 3
-Considerate una particella che si sposta a distanza d= 1000 m, descrivendo
-che vede un percorso rettilineo. Supponiamo che tale particella sia partita dal re-
-e che ha un'accelerazione a= 0,2m/s2.
-a) Squamatizzare la situazione proposta.
-b) Determina il tempo impiegato dalla particella per effettuare tale des-
-- La festa.
-c) Calcolare la velocità media della particella.
-d) Calcolare la velocità raggiunta dalla particella al termine del percorso.
-e) di un'espressione per la grandezza della velocità istantanea di
+Situazione 3 Si consideri una particella che si sposta per una distanza d=1000 m, descrivendo una traiettoria rettilinea. Si supponga che detta particella sia partita da ferma e che abbia un'accelerazione a=0,2 m/s².
+a) Schematizzi la situazione proposta.
+b) Determina il tempo impiegato dalla particella per compiere detto dis-
+posizionamento.
+c) Calcoli la velocità media della particella.
+d) Calcoli la velocità raggiunta dalla particella alla fine del percorso.
+e) Da un'espressione per il modulo della velocità istantanea di
 la particella.
 
 **Topic:** [[Newtonian Mechanics]]
@@ -1422,13 +1332,20 @@ la particella.
 
 **Situation 3**
 
-Situation 3
-Consider a particle that travels a distance d= 1000m, describing a rectilinear trajectory. Assume that said particle started from rest and that it has an acceleration a= 0.2m/s2.
-a) Draw a diagram of the proposed situation.
-b) Determine the time the particle took to make said displacement.
-c) Calculate the average velocity of the particle.
-d) Calculate the velocity reached by the particle at the end of the path.
-e) Give an expression for the magnitude of the instantaneous velocity of the particle.
+Situation 3 Consider a particle that moves a distance d = 1000 m along a straight-line path. Assume that the particle started from rest and has an acceleration a = 0.2 m/s².
+a) Sketch the proposed situation.
+b) Determine the time taken by the particle to carry out said des-
+Placement.
+c) Calculate the average speed of the particle.
+d) Calculate the speed that the particle reached at the end of the journey.
+e) From an expression for the magnitude of the instantaneous velocity of
+The particle.
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1csHz8bk8-mAxzPRzWyEMoQtFPAAeVG0u/view)
 
 
 
@@ -1465,22 +1382,18 @@ tiempo.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Cit. 4**
+**Situazione 4**
 
-Situazione 4
-Considerate una particella che si sposta a distanza d= 1000 m, descrivendo
-che vede un percorso rettilineo. Supponiamo che la particella abbia un iniziale
-La velocità di un'auto è di 20 m/s e alla fine del percorso la velocità è di
-- Niente. Supponiamo che abbia fatto il spostamento in 100s.
-a) Squamatizzare la situazione proposta.
-b) Determina l'accelerazione della particella durante tale spostamento
-- Mi sta mentendo.
+Situazione 4 Si consideri una particella che si sposta di una distanza d=1000 m, descrivendo una traiettoria rettilinea. Si supponga che tale particella avesse inizialmente una velocità V=20 m/s e che alla fine del suo percorso la sua velocità fosse nulla. Si supponga che abbia compiuto lo spostamento in 100 s.
+a) Schematizzi la situazione proposta.
+b) Determina l'accelerazione della particella durante detto spostam-
+miento.
 
 17
-c) Calcolare la velocità media della particella.
-d) Calcolare la velocità raggiunta dalla particella al punto medio di
-il suo percorso.
-e) di un'espressione per la posizione della particella in funzione del
+c) Calcoli la velocità media della particella.
+d) Calcoli la velocità raggiunta dalla particella nel punto medio di
+sul percorso.
+e) Da un'espressione per la posizione della particella in funzione del
 tempo.
 
 **Topic:** [[Newtonian Mechanics]]
@@ -1493,15 +1406,23 @@ tempo.
 
 **Situation 4**
 
-Situation 4
-Consider a particle that travels a distance d= 1000m, describing a rectilinear trajectory. Assume that said particle initially had a velocity V= 20m/s and that at the end of its path its velocity was zero. Assume that it made the displacement in 100s.
-a) Draw a schematic of the proposed situation.
-b) Determine the acceleration of the particle during said displacement.
+Situation 4: Consider a particle that moves a distance d = 1000 m along a straight path. Assume that the particle initially had a velocity V = 20 m/s and that at the end of its journey its velocity was zero. Assume that it took 100 s to complete the displacement.
+a) Sketch the proposed situation.
+b) Determine the acceleration of the particle during said displace-
+miento.
 
 17
-c) Calculate the average velocity of the particle.
-d) Calculate the velocity reached by the particle at the midpoint of its path.
-e) Give an expression for the position of the particle as a function of time.
+c) Calculate the average speed of the particle.
+d) Calculate the speed attained by the particle at the midpoint of
+on its path.
+e) From an expression for the particle's position as a function of the
+time.
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1csHz8bk8-mAxzPRzWyEMoQtFPAAeVG0u/view)
 
 
 
@@ -1538,21 +1459,17 @@ entre 0s y 100s.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Cit. 5**
+**Situazione 5**
 
-Situazione 5
-Considerate una particella di massa m=2kg su cui agisce una forza di
-modulo F= 10N. Supponiamo che tale particella inizialmente (t=0) fosse in re-
-E la forza è stata applicata per 100 anni.
-a) Squamatizzare la situazione proposta.
-b) Determina l'accelerazione della particella durante tale periodo di tempo.
+Situazione 5 Si consideri una particella di massa m=2 kg su cui agisce una forza di modulo F=10 N. Si supponga che detta particella inizialmente (t=0) fosse in quiete e che la forza sia stata applicata per 100 s.
+a) Schematizzi la situazione proposta.
+b) Determina l'accelerazione della particella durante detto periodo di
 tempo.
-c) Scrivi un'espressione per la velocità istantanea della particella
-per questo periodo e anche per un periodo successivo a
-- I '100.
-d) Calcolare la velocità raggiunta dalla particella al 100s.
-e) Calcolare la velocità media della particella per l'intervallo di tempo
-tra 0 e 100
+c) Scriva un'espressione per la velocità istantanea della particella
+per questo periodo di tempo e anche per un tempo successivo ai 100s.
+d) Calcoli la velocità raggiunta dalla particella a 100 s.
+e) Calcoli la velocità media della particella per l'intervallo di tempo
+Tra 0s e 100s.
 
 18
 
@@ -1566,15 +1483,23 @@ tra 0 e 100
 
 **Situation 5**
 
-Situation 5
-Consider a particle of mass m=2kg on which a force of magnitude F= 10N acts. Assume that said particle initially (t=0) was at rest and that the force was applied for 100s.
-a) Draw a diagram of the proposed situation.
-b) Determine the acceleration of the particle during said period of time.
-c) Write an expression for the instantaneous velocity of the particle for this period of time and also for a time after 100s.
-d) Calculate the velocity reached by the particle at 100s.
-e) Calculate the average velocity of the particle for the time interval between 0s and 100s.
+Situation 5: Consider a particle with mass m=2 kg on which a force of magnitude F=10 N acts. Suppose that the particle was initially (t=0) at rest and that the force was applied for 100 s.
+a) Sketch the proposed situation.
+b) Determine the acceleration of the particle during said period of
+time.
+c) Write an expression for the instantaneous velocity of the particle
+for this time period and also for a time after the 100s.
+d) Calculate the speed reached by the particle at 100 s.
+e) Calculate the average velocity of the particle over the time interval
+Between 0s and 100s.
 
 18
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1csHz8bk8-mAxzPRzWyEMoQtFPAAeVG0u/view)
 
 
 
@@ -1596,7 +1521,7 @@ b) Determine la aceleración de la partícula.
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1csHz8bk8-mAxzPRzWyEMoQtFPAAeVG0u/view)
 
 
@@ -1614,21 +1539,26 @@ b) Determina l'accelerazione della particella.
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1csHz8bk8-mAxzPRzWyEMoQtFPAAeVG0u/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
 **Situation 6**
 
-Situation 6
-Consider a particle of mass m=2kg that is dragged, with a string, by means of a force of magnitude F= 10N. Assume that the particle slides on a surface that exerts a friction force of Fr= 3N.
-a) Draw a diagram of the proposed situation.
+Situation 6: Consider a particle of mass m=2 kg that is pulled by a string using a force of magnitude F=10 N. Assume that the particle slides on a surface that exerts a frictional force of Fr=3 N on it.
+a) Sketch the proposed situation.
 b) Determine the acceleration of the particle.
 
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Rope-String (object)|Rope/String]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1csHz8bk8-mAxzPRzWyEMoQtFPAAeVG0u/view)
 
 
-<span class="atom-split" id="q30" data-atom="q30" data-title="Argentina allenamento · Quaderno di meccanica — Quesito 30" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/newtonian-mechanics,argomento/meccanica,difficolta/2,multidisciplina/mono,object/rope-string"></span>
+
+<span class="atom-split" id="q30" data-atom="q30" data-title="Argentina allenamento · Quaderno di meccanica — Quesito 30" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/newtonian-mechanics,argomento/meccanica,difficolta/2,multidisciplina/mono,object/rope-string,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -1650,50 +1580,40 @@ c) Determine la variación de la energía cinética de la partícula.
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1csHz8bk8-mAxzPRzWyEMoQtFPAAeVG0u/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Cit. 7**
+**Situazione 7**
 
-Situazione 7
-Considerate una particella di massa m=2kg (in primo luogo a riposo) che è
-trascinato, con un filo, su una superficie piana mediante una forza
-di modulo F= 10N parallelo a tale superficie. Supponiamo che la particella rosa
-sulla superficie che imprima una forza di rottura Fr= 4N e che
-si muove 10 metri.
-a) Squamatizzare la situazione proposta.
-b) Determina il lavoro svolto dalle forze attive sulla
+Situazione 7 Si consideri una particella di massa m=2 kg (inizialmente in quiete) che viene trascinata, mediante un filo, su una superficie piana per mezzo di una forza di modulo F=10 N parallela a detta superficie. Si supponga che la particella strisci sulla superficie, il che le imprime una forza di attrito Fr=4 N, e che si sposti di 10 m.
+a) Schematizzi la situazione proposta.
+b) Determina il lavoro compiuto dalle forze che agiscono sulla
 particella.
 c) Determina la variazione dell'energia cinetica della particella.
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1csHz8bk8-mAxzPRzWyEMoQtFPAAeVG0u/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following information shall be provided:
+**Situation 7**
 
-Situation 7
-Consider a particle mass m=2kg (initially at rest) which is
-drawn by thread over a flat surface by force
-of a module F= 10N parallel to that surface. Suppose the pink particle
-on the surface which impresses a friction force of Fr= 4N and which
-It moves 10m.
-(a) It outlines the proposed situation.
-(b) Determine the work carried out by the forces acting on the
-The particle.
-(c) Determine the variation in the kinetic energy of the particle.
+Scenario 7: Consider a particle with mass m = 2 kg (initially at rest) that is pulled by a string across a flat surface by a force of magnitude F = 10 N parallel to the surface. Assume that the particle slides across the surface, which exerts a frictional force Fr = 4 N on it, and that it moves 10 m.
+a) Sketch the proposed situation.
+b) Determine the work done by the forces acting on the
+particle.
+c) Determine the change in the particle's kinetic energy.
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1csHz8bk8-mAxzPRzWyEMoQtFPAAeVG0u/view)
 
 
@@ -1749,14 +1669,20 @@ d) Determina la variazione dell'energia cinetica della particella.
 
 **Situation 8**
 
-Situation 8
-Consider a particle of mass m=2kg, initially at rest, falling freely
+Situation 8 Consider a particle with mass m=2 kg, initially at rest, that falls li-
 
-19 from a height h=10m under the action of Earth's gravity.
-a) Draw a diagram of the proposed situation.
-b) Determine the work done by the forces acting on the particle.
+19 briefly from a height of h=10 m under the action of Earth's gravity.
+a) Sketch the proposed situation.
+b) Determine the work done by the forces acting on the
+particle.
 c) Determine the change in potential energy of the particle.
-d) Determine the change in kinetic energy of the particle.
+d) Determine the change in the particle's kinetic energy.
+
+**Topic:** [[Conservation of Energy]]
+**Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1csHz8bk8-mAxzPRzWyEMoQtFPAAeVG0u/view)
 
 
 
@@ -1789,15 +1715,12 @@ mover el objeto cuando se use “la palanca”.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Cit. 9**
+**Situazione 9**
 
-Situazione 9
-Considerate una barra lunga 100 cm, che verrà usata per fare una
-livello  di primo ordine e spostare un oggetto di massa m=200kg. Supponiamo
-che la distanza tra il punto di appoggio scelto e l'oggetto sia di 20 cm.
-a) Squamatizzare la situazione proposta.
-b) Determina la forza minima necessaria per
-spostare l'oggetto quando si utilizza la leva.
+Situazione 9 Si consideri una barra lunga 100 cm, che sarà utilizzata per realizzare una "leva" di 1° ordine e spostare un oggetto di massa m=200 kg. Si supponga che la distanza tra il fulcro scelto e l'oggetto sia di 20 cm.
+a) Schematizzi la situazione proposta.
+b) Determina la forza minima necessaria che dovrà essere applicata per
+Spostare l'oggetto quando si usa "la leva".
 
 20
 
@@ -1813,19 +1736,24 @@ spostare l'oggetto quando si utilizza la leva.
 
 **Situation 9**
 
-Situation 9
-Consider a bar 100 cm long, which will be used to make a
-"first-order lever" and move an object of mass m=200 kg. Suppose that the distance between the chosen fulcrum and the object is 20 cm.
-a) Draw a diagram of the proposed situation.
-b) Determine the minimum force that must be exerted to move the object when "the lever" is used.
+Scenario 9: Consider a 100 cm long bar that will be used to create a first-order lever and to displace an object of mass m = 200 kg. Assume that the distance between the chosen fulcrum and the object is 20 cm.
+a) Sketch the proposed situation.
+b) Determine the minimum force that must be applied in order to
+Move the object when “the lever” is used.
 
 20
 
 21
 
+**Topic:** [[Rigid Body Statics]]
+**Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Lever (object)|Lever]], [[Rod (object)|Rod]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1csHz8bk8-mAxzPRzWyEMoQtFPAAeVG0u/view)
 
 
-<span class="atom-split" id="q33" data-atom="q33" data-title="Argentina allenamento · Quaderno di meccanica — Quesito 33" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/newtonian-mechanics,argomento/meccanica,difficolta/3,multidisciplina/mono,object/projectile"></span>
+
+<span class="atom-split" id="q33" data-atom="q33" data-title="Argentina allenamento · Quaderno di meccanica — Quesito 33" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/newtonian-mechanics,argomento/meccanica,difficolta/3,multidisciplina/mono,object/projectile,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -1872,47 +1800,53 @@ g) La altura máxima alcanzada por la carga.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Colpo di cannone**
+**Cañonazo**
 
-Colpo di cannone!!!
-Si tratta di utilizzare un cannone per inviare verticalmente, fino a una certa altezza, carichi che contengono strumentazione scientifica.
-Il cannone è disposto in modo tale che la forza propulsiva, prodotta dai gas dell'esplosione, è costante lungo il percorso del carico all'interno del cannone e si annulla quando il carico lo abbandona. Chiamiamo F il modulo di questa forza e l la lunghezza del cannone. Si trascurano le forze di attrito, sia del carico con il cannone sia di questo con l'aria. Si desidera sapere:
-a) Le direzioni, i versi e le intensità delle forze che agiscono sul carico mentre questo si sposta all'interno del cannone, nonché quelle della sua risultante.
-b) La forza totale che agisce sul carico fuori dal cannone in:
-b1) il punto medio della traiettoria ascendente;
-PROBLEMI
+Colpo di cannone!!! Si tratta di utilizzare un cannone per lanciare verticalmente, fino a una certa altezza, cariche che contengono strumentazione scientifica. Il cannone è disposto in modo tale che la forza motrice, prodotta dai gas dell'esplosione, sia costante lungo il percorso della carica all'interno del cannone e si annulli quando la carica ne esce. Indichiamo con F il modulo di questa forza e con l la lunghezza del cannone. Si trascurano le forze di attrito, sia quelle tra la carica e il cannone sia quelle tra la carica e l'aria. Si vuole sapere:
+a) Le direzioni, i versi e le intensità delle forze che agiscono
+sulla forza di carico mentre questa si sposta all'interno della canna, nonché quelle della sua risultante.
+b) La forza totale che agisce sul proiettile fuori dalla canna in:
+b1) il punto medio della traiettoria ascendente; PROBLEMI
 
-22 b2) il punto di massima altezza;
-b3) il punto medio della traiettoria discendente.
+22 b2) il punto di massima altezza; b3) il punto medio della traiettoria discendente.
 c) Il lavoro compiuto dalla forza F dei gas sulla carica.
-d) L'energia cinetica e la velocità della carica nell'istante in cui esce dalla bocca del cannone.
-e) Il tipo di movimento della carica all'interno del cannone, la legge che descrive tale movimento e il valore o l'espressione dei parametri o delle costanti di tale legge per questo problema. Motivate la vostra risposta.
-f) Il tipo di movimento della carica fuori dal cannone, la legge che descrive il suo movimento e il valore o l'espressione dei parametri o delle costanti di tale legge per questo problema. Motivate la vostra risposta.
-g) L'altezza massima raggiunta dalla carica.
+d) L'energia cinetica e la velocità della carica nel momento in cui esce
+per la bocca della canna.
+e) La classe di movimento del carico all'interno della canna, la legge che
+Descriva quel moto e il valore o l'espressione dei parametri o delle costanti di quella legge per questo problema. Motivi la sua risposta. f) La classe di moto della carica fuori dalla canna, la legge che descrive il suo moto e il valore o l'espressione dei parametri o delle costanti di quella legge per questo problema. Motivi la sua risposta. g) L'altezza massima raggiunta dalla carica.
+
+**Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Projectile (object)|Projectile]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1csHz8bk8-mAxzPRzWyEMoQtFPAAeVG0u/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Cannon Shot**
+Cannon Shot
 
-Cannon shot!!!
-The idea is to use a cannon to send vertically, up to a certain height, payloads containing scientific instruments.
-The cannon is arranged in such a way that the driving force, produced by the explosion gases, is constant along the path of the payload inside the cannon and becomes zero when the payload leaves it. We call F the magnitude of this force and l the length of the cannon. Friction forces are neglected, both between the payload and the cannon and between it and the air. We wish to know:
-a) The directions, senses and magnitudes of the forces acting on the payload while it moves inside the cannon, as well as those of their resultant.
-b) The total force acting on the payload outside the cannon at:
-b1) the midpoint of the upward trajectory;
-PROBLEMS
+Bang!!! The idea is to use a cannon to send payloads containing scientific instruments vertically up to a certain height. The cannon is arranged such that the propelling force generated by the explosion gases remains constant along the payload's path inside the cannon and vanishes when the payload leaves the cannon. Let F be the magnitude of this force and l be the length of the cannon. Frictional forces—both those between the payload and the cannon and those between the payload and the air—are neglected. We wish to determine:
+a) The directions, senses, and magnitudes of the forces acting
+on the load while it moves inside the barrel, as well as those of its resultant.
+b) The total force acting on the projectile outside the barrel in:
+b1) the midpoint of the upward trajectory; PROBLEMS
 
-22 b2) the point of maximum height;
-b3) the midpoint of the descending trajectory.
-c) The work done by the force F of the gases on the load.
-d) The kinetic energy and the velocity of the load at the instant it leaves the mouth of the cannon.
-e) The type of motion of the load inside the cannon, the law that describes that motion and the value or expression of the parameters or constants of that law for this problem. Justify your answer.
-f) The type of motion of the load outside the cannon, the law that describes its motion and the value or expression of the parameters or constants of that law for this problem. Justify your answer.
-g) The maximum height reached by the load.
+22 b2) the point of maximum height; b3) the midpoint of the descent trajectory.
+c) The work done by the gas force F on the load.
+d) The kinetic energy and the velocity of the charge at the instant of exit
+through the muzzle of the cannon.
+e) The class of motion of the charge inside the barrel, the law that
+Describe that motion and the value or expression of the parameters or constants of that law for this problem. Justify your answer. f) The type of motion of the charge outside the cannon, the law that describes its motion, and the value or expression of the parameters or constants of that law for this problem. Justify your answer. g) The maximum height reached by the charge.
+
+**Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Projectile (object)|Projectile]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1csHz8bk8-mAxzPRzWyEMoQtFPAAeVG0u/view)
 
 
 
-<span class="atom-split" id="q34" data-atom="q34" data-title="Argentina allenamento · Quaderno di meccanica — Quesito 34" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/conservation-of-energy,argomento/meccanica,difficolta/4,multidisciplina/mono"></span>
+<span class="atom-split" id="q34" data-atom="q34" data-title="Argentina allenamento · Quaderno di meccanica — Quesito 34" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/conservation-of-energy,argomento/meccanica,difficolta/4,multidisciplina/mono,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -1949,25 +1883,17 @@ que el jugador haya perdido, regrese justo hasta el punto C?
 
 <div class="qlang-split" data-lang="it"></div>
 
-Un gioco interessante.
+**Un gioco interessante**
 
-Un gioco interessante
-Un posto del "Cordoba Shopping Center" aveva un gioco consistente in un
-pista, con "bocca di asino" e ramp, come illustrato nella figura. El
-Il gioco consisteva nel lanciare un tessuto da A in modo che fosse aperto.
-Sionato nel pozzo CD. Un giocatore dotato di conoscenze fisiche, ispirato a
-il gioco, ha deciso di fare alcuni calcoli come quelli che vengono richiesti di seguito,
+Un gioco interessante. In un'area del "Córdoba Shopping Center" c'era un gioco costituito da una pista, con una gobba e delle rampe, come schematizzato nella figura. Il gioco consisteva nel lanciare un disco da A in modo che rimanesse intrappolato nella buca CD. Un giocatore con conoscenze di fisica, ispirato dal gioco, decise di fare alcuni calcoli come quelli richiesti di seguito,
 
-23
-suppone il tracciato senza ragioni, tranne che nel tramo HG.
-a) Qual è la velocità minima con cui il tessuto deve essere lanciato;
-Da A, per superare il punto C?
-b) Qual è la velocità massima con cui il tessuto deve partire,
-A, per essere sempre in contatto con il tracciato? (cioè che non
-vola; se si allontana dalla pista il giocatore perde).
-(c) Qual è la massima forza di ragionamento che può agire su
-il tessuto, tra i punti H e G, in modo che, dopo aver attraversato C senza
-che il giocatore ha perso, torna direttamente al punto C?
+23, supponendo la traccia senza ragionamento, tranne nel tratto HG.
+a) Qual è la velocità minima con cui si dovrà lanciare il disco,
+da A, affinché superi il punto C?
+b) Qual è la velocità massima con cui il disco dovrà partire, da
+A, così che resti sempre a contatto con la pista? (cioè, che non voli; se si stacca dalla pista, il giocatore perde).
+c) Qual è la forza di ragionamento massima che può agire su
+Il tejo, tra i punti H e G, affinché, dopo essere passato per C senza che il giocatore abbia perso, torni proprio fino al punto C?
 
 24
 
@@ -1979,25 +1905,17 @@ che il giocatore ha perso, torna direttamente al punto C?
 
 <div class="qlang-split" data-lang="en"></div>
 
-It's an interesting game.
-
 An interesting game
-A place in the "Cordoba Shopping Center" had a game consisting of a
-track, with "assle lip" and ramps, as outlined in the figure. El
-The game was to throw a weave from A so that it would remain open.
-The CD well. A physically gifted player, inspired by
-the game, decided to do some calculations like the ones below,
 
-23
-assuming the track without reasoning, except in the HG section.
-(a) What is the minimum speed at which the yarn shall be thrown,
-From A, to overcome C?
-(b) What is the maximum speed at which the yarn shall be removed from the
-A, so he's always in touch with the lead? (i.e. that it is not
-It flies; if it leaves the track the player loses).
-(c) What is the maximum reasoning force that can be used to
-the mesh, between the points H and G, so that, having passed through C without
-If the player loses, he goes back to point C?
+An interesting game: At a location within the "Córdoba Shopping Center," there was a game consisting of a track with a humpback and ramps, as sketched in the figure. The game involved throwing a disc from point A in such a way that it became trapped in the pit CD. A player with knowledge of physics, inspired by the game, decided to perform some calculations like those requested below,
+
+23, assuming the track without reasoning, except in the HG section.
+a) What is the minimum speed at which the disc must be thrown,
+from A, so that it passes beyond point C?
+b) What is the maximum speed at which the disc must be launched, from
+A, so that it's always in contact with the track? (That is, so that it doesn't fly; if the player lifts off the track, they lose.)
+c) What is the maximum reasoning force that can act on
+The tee, between points H and G, so that, after having passed through C without the player having lost, it returns exactly to point C?
 
 24
 
@@ -2009,7 +1927,7 @@ If the player loses, he goes back to point C?
 
 
 
-<span class="atom-split" id="q35" data-atom="q35" data-title="Argentina allenamento · Quaderno di meccanica — Quesito 35" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/newtonian-mechanics,argomento/meccanica,difficolta/3,multidisciplina/multi,object/spring"></span>
+<span class="atom-split" id="q35" data-atom="q35" data-title="Argentina allenamento · Quaderno di meccanica — Quesito 35" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/newtonian-mechanics,argomento/meccanica,difficolta/3,multidisciplina/multi,object/spring,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -2064,45 +1982,21 @@ Datos: Radio de la tierra= 6.400 km; g=9,79m/s2
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Una bilancia di scadenza**
+**Una bilancia a molla**
 
-Una bilancia di primavera
-Un'escala di primavera è un dispositivo simile a
-schematizzato nella figura. Se viene sospeso un
-corpo di lei la primavera si estende e la forza che
-la stessa applicazione all'oggetto sospeso è diretta-
-proporzionale a tale estensione (F=k∆l;
-F: forza esercitata dalla resorte; k: costante
-∆l: estensione della primavera).
-Considerate un bilancio di primavera nella città di
-Córdoba (31º di latitudine sud); la lunghezza della molla,
-Quando non c'è nessun corpo posto nel suo
-la piastra, è L0 e il valore della costante elastica
-es k=9,79N/m.
-Si mette ora sul piatto della bilancia un
-corpo di massa M e una volta raggiunto l'equilibrio
-La luce si osserva che il tratto della primavera è
-de 10 cm.
-Si chiede:
+Una bilancia a molla Una bilancia a molla è un dispositivo simile a quello schematizzato nella figura. Se vi si sospende un corpo, la molla si allunga e la forza che essa esercita sull'oggetto sospeso è direttamente proporzionale a tale allungamento (F=k∆l; F: forza esercitata dalla molla; k: costante elastica della molla; ∆l: allungamento della molla). Si consideri una bilancia a molla nella città di Córdoba (31º di latitudine sud); la lunghezza della molla, quando non vi è alcun corpo collocato sul suo piatto, è L0 e il valore della costante elastica è k=9,79 N/m. Ora si colloca sul piatto della bilancia un corpo di massa M e, una volta raggiunto l'equilibrio, si osserva che l'allungamento della molla è di 10 cm. Si chiede:
 a) Disegnare un diagramma vettoriale con tutte le forze che agiscono
 sul corpo.
 
 25
-b) Determinare il valore di M a partire dalla misurazione effettuata con la
-lancia, espressa in kg.
-(c) Quanto differisce il valore del peso corporeo, dato dalla bilancia?
-del prodotto Mg? (g è l'accelerazione della gravità del luogo).
-d) Qual è l'angolo che forma l'asse della stazione di partenza con la direzione definita dal punto di partenza
-radius terrestre del luogo, supposto la terra a forma sferica.
-(e) Locare il (i) luogo (i) sulla Terra in cui il valore del peso,
-- il valore di Mg (giustifica la sua risposta)
-ta).
-(f) Localizza il (i) luogo (i) sulla Terra in cui il peso indicato dalla
-il saldo è minimo (giustifica la tua risposta).
-g) Localizza il (i) luogo (i) sulla Terra dove l'asse della sorgente coin-
-La direzione definita dal raggio terrestre del luogo (giustifica)
-che la sua risposta).
-Dati: Radiosfera terrestre = 6.400 km; g = 9.79m/s2
+b) Determinare il valore di M a partire dalla misurazione effettuata con la ba-
+lancia, esprimendolo in kg.
+c) Di quanto differisce il valore del peso del corpo, fornito dalla bilancia,
+del prodotto Mg? (g è l'accelerazione di gravità del luogo).
+d) Che angolo forma l'asse della molla con la direzione definita da il
+Radio terrestre del luogo, supponendo la Terra di forma sferica?
+e) Indicare, sulla Terra, il luogo o i luoghi in cui il valore del peso, me-
+dido dalla bilancia, coincida con il valore Mg (giustifichi la sua risposta). f) Individui il luogo o i luoghi sulla Terra in cui il peso indicato dalla bilancia sia minimo (giustifichi la sua risposta). g) Individui il luogo o i luoghi sulla Terra in cui l'asse della molla coincida con la direzione definita dal raggio terrestre del luogo (giustifichi la sua risposta). Dati: raggio della Terra = 6.400 km; g = 9,79 m/s²
 
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]]
 **Metodi:** [[Hooke's Law (metodo)|Hooke's Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -2112,45 +2006,21 @@ Dati: Radiosfera terrestre = 6.400 km; g = 9.79m/s2
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following table shows the results of the calculation of the weighted average weight of the product:
-
 A spring scale
-A spring scale is a device similar to the
-It's outlined in the figure. If a
-The spring stretches out and the force that
-the same applies to the suspended object is direct-
-The value of the input is proportional to the current (F=k∆l;
-F: force exerted by the spring; k: constant elasticity
-The length of the spring; ∆l: stretching of the spring).
-Consider a spring balance in the city of
-Cordoba (31° south latitude); the length of the spring,
-When there's no body placed in your
-plate, is L0 and the value of the elastic constant
-es k=9,79N/m.
-It is now placed on the plate of the scale one
-mass body M and once the equilibrium is reached
-It is clear that the spring stretch is
-de 10 cm.
-It asks:
-(a) Draw a vector diagram with all the forces acting
-over the body.
+
+A spring scale A spring scale is a device similar to the one shown schematically in the figure. If a body is suspended from it, the spring stretches, and the force that the spring exerts on the suspended object is directly proportional to that stretch (F=k∆l; F: force exerted by the spring; k: spring constant; ∆l: stretch of the spring). Consider a spring scale in the city of Córdoba (31º degrees south latitude); when no body is placed on its pan, the length of the spring is L0, and the value of the spring constant is k=9.79 N/m. A body of mass M is now placed on the pan of the scale, and once equilibrium is reached, it is observed that the spring stretch is 10 cm. Required:
+a) Draw a vector diagram showing all the forces acting.
+on the body.
 
 25
-(b) Determine the value of M from the measurement made with the
-spear, expressed in kg.
-(c) How much does the weight of the body, given by the scale, differ?
-the Mg product? (g is the acceleration of the gravity of the place).
-(d) What angle forms the spring axis with the direction defined by the
-The radius of the earth from the place, assuming the earth is spherical.
-(e) Locate the place (s) on Earth where the weight value, measured in
-given by the balance, matches the Mg value (justify your answer)
-ta).
-(f) Locate the place (s) on the earth where the weight indicated by the
-The balance sheet is minimal (justify your answer).
-(g) Locate the place (s) on the Earth where the spring axis is
-The direction of the vehicle is defined by the ground radius of the place (justifi-
-(I'm not sure what your answer is).
-Data: Radius of the earth = 6,400 km; g = 9,79m/s2
+b) Determine the value of M from the measurement made with the ba-
+launches, expressed in kg.
+c) By how much does the value of the body's weight given by the scale differ,
+of the product Mg? (g is the local acceleration due to gravity).
+d) What angle does the axis of the spring form with the direction defined by the
+Terrestrial radio from the place, assuming the Earth is spherical?
+e) Locate the place or places on Earth where the value of weight, me-
+that measured by the scale coincides with the value Mg (justify your answer). f) Locate the place or places on Earth where the weight indicated by the scale is minimum (justify your answer). g) Locate the place or places on Earth where the axis of the spring coincides with the direction defined by the Earth's radius at that location (justify your answer). Data: Earth's radius = 6,400 km; g = 9.79 m/s²
 
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]]
 **Metodi:** [[Hooke's Law (metodo)|Hooke's Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -2160,7 +2030,7 @@ Data: Radius of the earth = 6,400 km; g = 9,79m/s2
 
 
 
-<span class="atom-split" id="q36" data-atom="q36" data-title="Argentina allenamento · Quaderno di meccanica — Quesito 36" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/conservation-of-energy,argomento/meccanica,difficolta/4,multidisciplina/multi,object/projectile"></span>
+<span class="atom-split" id="q36" data-atom="q36" data-title="Argentina allenamento · Quaderno di meccanica — Quesito 36" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/conservation-of-energy,argomento/meccanica,difficolta/4,multidisciplina/multi,object/projectile,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -2228,52 +2098,21 @@ mecánico de una caloría es igual a 4.2 J.
 
 **Alaska, 5 gennaio 1936**
 
-Alaska, 5 gennaio 1936
-Un eschimale, che ha perso i suoi cani, vuole tornare all'iglo. Per questo
-deve attraversare un lago congelato. Sfruttando il declino della costa si
-si monta sulla sua griglia e, partendo dal riposo, si lascia scivolare liberamente verso
+Alaska, 5 gennaio 1936 Un eschimese, che ha perso i suoi cani, desidera tornare al proprio iglù. Per farlo, deve attraversare una laguna ghiacciata. Sfruttando il pendio della costa, sale sul proprio slitta e, partendo da fermo, si lascia scivolare liberamente verso
 
-26
-- Il lago. L'impastamento tra la superficie della costa e il lago è morbido. La
-La massa del schizzo più quella dell'eschimale e il suo carico totale è M = 100 kg.
-a) Arrivata alla superficie del lago, la velocità di scioglimento è
-de 10 m/s.
-Determina l'altezza, sulla superficie del lago, da dove
-ha iniziato a scivolare il bagliore. Per questo suppongo che, per questo tra-
-Il viaggio, il ruggine può essere considerato disprezzo.
-b) A 10° di scorrimento sulla superficie orizzontale del lago (con
-Il rottura è anche sconsiderato) lo squimal deve gettare parte di
-Il suo carico per far cadere un orso che gli ostacola. Il pro-
-di massa m = 2 kg, viene gettato avanti in direzione
-Rizzontale e abbandona la mano dell'eschimale con v = 5 m/s rispetto al
-sciame.
-Calcolare la velocità del schizzo dopo il lancio del progetto
-- Il mio gruppo.
-c) 10 anni dopo aver lanciato il proiettile, il bagliore arriva all'altra costa.
-Calcola la lunghezza del percorso, sulla laguna, percorso dallo sciatore.
-- Ma è male. Considerate come istantaneo l'atto di lanciare il proiettile.
-d) Lo spacciamento tra la superficie orizzontale della laguna e quella di altra parte
-costa, è anche morbida. La superficie (ghiaccio) della rampa di as-
+26 la laguna. Il raccordo tra la superficie della costa e la laguna è graduale. La massa dello slittino più quella dell'eschimese e tutto il suo carico è M = 100 kg.
+a) Al raggiungere la superficie della laguna, la velocità dello slittino è
+di 10 m/s. Determini l'altezza, rispetto alla superficie della laguna, da cui lo slittino ha iniziato a scivolare. A tal fine, si supponga che, per questo tratto del percorso, l'attrito possa essere considerato trascurabile.
+b) A 10 s dallo scivolamento sulla superficie orizzontale della laguna (con
+(anche l'attrito trascurabile) lo eschimese deve gettare parte del proprio carico per allontanare un orso che gli ostacola il cammino. Il proiettile, di massa m = 2 kg, viene lanciato in avanti in direzione orizzontale e lascia la mano dello eschimese con v = 5 m/s rispetto allo slittino. Calcoli la velocità dello slittino dopo il lancio del proiettile.
+c) A 10 s dal lancio del proiettile, lo slittino raggiunge l'altra riva.
+Calcoli la lunghezza del percorso, sopra la laguna, che l'eschimese ha percorso. Consideri istantaneo l'atto di lanciare il proiettile.
+d) Il raccordo tra la superficie orizzontale della laguna e quest'altra
+La costa è anch'essa dolce. La superficie (ghiaccio) della “rampa” di as-
 
-27
-Il censimento è piatto, con una pendice di 15°, ma ora presenta un ro-
-di cui il coefficiente è μ = 0,75.
-Calcolare la massima altezza di cui si può salire il baglione, se la
-la rampa gelata fosse abbastanza lunga.
-e) In realtà, la rampa si alza solo fino a 1 m sopra la superficie di
-La laguna e poi si impregna con una superficie orizzontale.
-- Sì, così.
-Considerando che la temperatura del ghiaccio della rampa di ascesa
-al di fuori di 0oC, calcola la quantità di ghiaccio che si fonde durante il passaggio
-di scioglimento, supponendo che la temperatura dell'acqua risultante sia
-anche di 0oC.
-(f) Calcolare la velocità della scheda all'inizio della sua mobilità.
-Leggiamo sulla superficie orizzontale finale.
-Dati: per i punti d), e) e f) considera scarsa la partecipazione di
-i tratti di impugnatura tra le superfici orizzontali e la rampa.
-Considera l'accelerazione della gravità g = 10 m/s2; il calore latente della fusione
-La temperatura dell'acqua è di 80 cal/g e il suo calore specifico è di 1 cal/g. L'equivalente
-Meccanica di una caloria è pari a 4.2 J.
+La 27ª misurazione è su un piano, con una pendenza di 15º, ma ora c'è attrito, il cui coefficiente è µ = 0,75. Calcoli l'altezza massima a cui lo slittino potrebbe salire, se la rampa ghiacciata fosse abbastanza lunga.
+e) In realtà, la rampa si innalza di appena 1 m sopra la superficie di
+La laguna e poi si raccorda dolcemente con una superficie orizzontale. Considerando che la temperatura del ghiaccio della rampa di salita fosse di 0º°C, calcoli la quantità di ghiaccio che si fonde per il passaggio dello slittino, supponendo che la temperatura dell'acqua risultante sia anch'essa di 0º°C. f) Infine, calcoli la velocità che avrà lo slittino all'inizio del suo moto sulla superficie orizzontale finale. Dati: per i punti d), e) e f) si considerino trascurabili i contributi dei tratti di raccordo tra le superfici orizzontali e la rampa. Si consideri l'accelerazione di gravità g = 10 m/s2; il calore latente di fusione dell'acqua è 80 cal/g e il suo calore specifico è di 1 cal/g. L'equivalente meccanico di una caloria è pari a 4,2 J.
 
 28
 
@@ -2285,29 +2124,31 @@ Meccanica di una caloria è pari a 4.2 J.
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Alaska, January 5, 1936**
-
 Alaska, January 5, 1936
-An Eskimo, who has lost his dogs, wants to return to his igloo. To do so he must cross a frozen lagoon. Taking advantage of the slope of the coast he gets on his sled and, starting from rest, lets himself slide freely toward
 
-26 the lagoon. The junction between the surface of the coast and the lagoon is smooth. The mass of the sled plus that of the Eskimo and all his load is M = 100 kg.
-a) On reaching the surface of the lagoon the speed of the sled is 10 m/s.
-Determine the height, above the surface of the lagoon, from which the sled began to slide. For this assume that, for this part of the trip, friction can be considered negligible.
-b) 10 s after sliding along the horizontal surface of the lagoon (with friction also negligible) the Eskimo must throw part of his load to scare away a bear that is blocking his path. The projectile, of mass m = 2 kg, is thrown forward in a horizontal direction and leaves the Eskimo's hand with v = 5 m/s relative to the sled.
-Calculate the speed of the sled after the projectile is thrown.
-c) 10 s after having thrown the projectile the sled reaches the other coast.
-Calculate the length of the path, over the lagoon, that the Eskimo traveled. Consider the act of throwing the projectile as instantaneous.
-d) The junction between the horizontal surface of the lagoon and this other coast is also smooth. The surface (ice) of the "ramp" of
+Alaska, January 5, 1936 An Eskimo who has lost his dogs wishes to return to his igloo. To do so, he must cross a frozen lagoon. Taking advantage of the slope of the coast, he gets onto his sled and, starting from rest, lets himself glide freely toward
 
-27th census is flat, with a slope of 15º, but now it presents friction whose coefficient is µ = 0.75.
-Calculate the maximum height to which the sled could climb, if the icy ramp were long enough.
-e) In reality, the ramp rises only up to 1 m above the surface of the lagoon and then smoothly connects with a horizontal surface.
-Considering that the temperature of the ice of the ascent ramp were 0ºC, calculate the amount of ice that melts due to the passage of the sled, assuming that the temperature of the resulting water is also 0ºC.
-f) Finally, calculate the speed that the sled will have when it begins its motion on the final horizontal surface.
-Data: For points d), e) and f) consider negligible the contributions of the connecting sections between the horizontal surfaces and the ramp.
-Consider the acceleration of gravity g = 10 m/s2; the latent heat of fusion of water is 80 cal/g and its specific heat is 1 cal/g. The mechanical equivalent of one calorie is equal to 4.2 J.
+26 The lagoon. The transition between the coastal surface and the lagoon is gradual. The mass of the sled plus that of the Eskimo and all his cargo is M = 100 kg.
+a) Upon reaching the surface of the lagoon, the speed of the sled is
+of 10 m/s. Determine the height above the surface of the lagoon from which the sled began to slide. To do this, assume that, for this portion of the journey, friction can be regarded as negligible.
+b) After 10s of sliding along the horizontal surface of the lagoon (with
+(friction also negligible) the Eskimo must throw part of his load to drive away a bear blocking his path. The projectile, with mass m = 2 kg, is thrown forward in a horizontal direction and leaves the Eskimo's hand with a speed v = 5 m/s relative to the sled. Calculate the speed of the sled after the projectile is launched.
+c) 10 s after the projectile is thrown, the sled reaches the other shore.
+Calculate the length of the path over the lagoon that the Eskimo traveled. Treat the act of throwing the projectile as instantaneous.
+d) The junction between the horizontal surface of the lagoon and this other one
+The coast is also smooth. The (ice) surface of the “ramp” of as-
+
+The 27th census is flat, with a slope of 15º, but now there is friction with a coefficient of µ = 0.75. Calculate the maximum height to which the sled could climb if the icy ramp were long enough.
+e) In fact, the ramp rises only up to 1 m above the surface of
+The lagoon, and then it blends smoothly into a horizontal surface. Assuming that the temperature of the ice on the ascending ramp is 0º°C, calculate the amount of ice that melts due to the passage of the sled, assuming that the temperature of the resulting water is also 0º°C. f) Finally, calculate the speed that the sled will have when it begins to move on the final horizontal surface. Data: For points d), e), and f), neglect the contributions from the transition sections between the horizontal surfaces and the ramp. Take the acceleration due to gravity as g = 10 m/s²; the latent heat of fusion of water is 80 cal/g, and its specific heat is 1 cal/g. The mechanical equivalent of one calorie is equal to 4.2 J.
 
 28
+
+**Topic:** [[Conservation of Energy]], [[Conservation of Momentum]]
+**Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Projectile (object)|Projectile]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1csHz8bk8-mAxzPRzWyEMoQtFPAAeVG0u/view)
 
 
 
@@ -2370,49 +2211,11 @@ Nota: Considere a la aceleración de la gravedad, g, igual a 9,8 m/s2.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Un'escursione di regolarità
+**Una gara di regolarità**
 
-Una corsa di regolarità
-Il proprietario di un piccolo veicolo, di
-di peso, decide di partecipare
-in un rally di regolarezza. Il regolamento della prova richiede che la velocità
-La velocità di velocità di un veicolo su pavimento deve essere mantenuta costante e pari a
-80 km/h. Un tratto della pista in cui si svolge la competizione, visto
-dall'aria, è mostrato nella figura 1.
-En
-Uno
-de
-il suo
-tratti
-Retti
-la
-pista
-ha
-Una
-rampa di 10 m di
-- la lunghezza e un'in-
-- la clinazione di 6o res-
-il seno orizzontale (segmento a-b)
-in figura 2). Subito dopo quella rampa c'è un
-marcia molto profonda di 15 m di lunghezza e di tutta la larghezza della
-- C'è un indizio. (segmento b-c in figura 2).
-Figura 1
-Fig. 2
+Una gara di regolarità Il proprietario di un veicolo piccolo, di peso, decide di partecipare a un rally di regolarità. Il regolamento della prova richiede che la velocità dei veicoli sul manto stradale debba essere mantenuta costante e pari a 80 km/h. Un tratto del percorso in cui si svolge la competizione, visto dall'alto, è mostrato nella figura 1. In uno dei suoi tratti rettilinei, il percorso presenta una rampa di 10 m di lunghezza e con un'inclinazione di 6º rispetto all'orizzontale (segmento a-b nella figura 2). Immediatamente dopo quella rampa c'è una palude molto profonda, lunga 15 m e larga quanto l'intero percorso (segmento b-c nella figura 2). figura 1 figura 2
 
-29
-1. Qual è l'ulteriore forza che deve essere impartita al veicolo (tra il mezzo di
-(cannismo motore-trasmissione) per mantenere la sua velocità
-a 80 km/h lungo l'intero tratto (a-b)?
-2. In considerazione delle condizioni previste dal regolamento, si potrà ottenere il
-Salta da un lato all'altro della palude? giustifica la tua risposta.
-3. Prima di trovare il rampo e la palude, il conducente deve tras-
-Sulla curva mostrata nella figura 1. Questa curva è circo-
-il collo con radius interno r1 = 60 m e radius esterno r2 = 70 m. Sapendo
-che il coefficiente di rottura statica tra le gomme del
-la macchina e il pavimento è μ = 0,8 e supponendo che il conducente
-si riprenderà la curva seguendo un percorso circolare, qual è il raggio
-minimo di quella circonferenza per evitare che il veicolo crolla?
-Nota: Considera l'accelerazione della gravità, g, pari a 9,8 m/s2.
+29 1. Quale forza aggiuntiva deve essere trasmessa al veicolo (tramite il meccanismo motore-trasmissione) affinché la sua velocità si mantenga a 80 km/h per tutto il tratto (a-b)? 2. Date le condizioni imposte dal regolamento, il veicolo riuscirà a saltare da un lato all'altro della palude? Giustifichi la sua risposta. 3. Prima di imbattersi nella rampa e nella palude, il conducente dovrà percorrere la curva mostrata nella figura 1. Questa curva è di forma circolare, con raggio interno r1 = 60 m e raggio esterno r2 = 70 m. Sapendo che il coefficiente di attrito statico tra gli pneumatici dell'automobile e il manto stradale è µ = 0,8 e supponendo che il conducente percorra la curva seguendo una traiettoria circolare, qual è il raggio minimo di tale circonferenza affinché il veicolo non slitti? Nota: si consideri l'accelerazione di gravità, g, pari a 9,8 m/s².
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -2422,23 +2225,21 @@ Nota: Considera l'accelerazione della gravità, g, pari a 9,8 m/s2.
 
 <div class="qlang-split" data-lang="en"></div>
 
-**A regularity race**
+A regularity rally
 
-A regularity race
-The owner of a small vehicle, of weight, decides to take part in a regularity rally. The rules of the event require that the speed of the vehicles on the pavement must be kept constant and equal to
-80 km/h. A section of the track on which the competition takes place, seen from the air, is shown in figure 1.
-In one of its straight sections the track has a ramp 10 m long and with an inclination of 6° with respect to the horizontal (segment a-b in figure 2). Immediately after that ramp there is a very deep swamp 15 m long and as wide as the whole track. (segment b-c in figure 2).
-figure 1 figure 2
+A regularity rally A small vehicle, of weight, whose owner decides to take part in a regularity rally. The event regulations require that the speed of the vehicles on the pavement must be kept constant at 80 km/h. A section of the course on which the competition takes place, viewed from the air, is shown in Figure 1. On one of its straight sections, the course has a ramp 10 m long with an inclination of 6º relative to the horizontal (segment a-b in Figure 2). Immediately after that ramp there is a very deep swamp 15 m long and spanning the entire width of the course (segment b-c in Figure 2). Figure 1 Figure 2
 
-29
-1. What additional force must be imparted to the vehicle (through the engine-transmission mechanism) so that its speed remains at 80 km/h throughout the entire stretch (a-b)?
-2. Given the conditions imposed by the regulations, will the vehicle manage to jump from one side of the swamp to the other? Justify your answer.
-3. Before encountering the ramp and the swamp, the driver must go through the curve shown in figure 1. This curve is circular in shape with inner radius r1 = 60 m and outer radius r2 = 70 m. Knowing that the coefficient of static friction between the car's tires and the pavement is µ = 0.8 and assuming that the driver will take the curve following a circular path, what is the minimum radius of that circumference so that the vehicle does not skid?
-Note: Consider the acceleration due to gravity, g, equal to 9.8 m/s2.
+29 1. What additional force must be applied to the vehicle (through the engine-transmission mechanism) so that its speed remains at 80 km/h along the entire section (a-b)? 2. Given the conditions imposed by the regulations, will the vehicle manage to jump from one side of the swamp to the other? Justify your answer. 3. Before reaching the ramp and the swamp, the driver will have to negotiate the curve shown in Figure 1. This curve is circular, with an inner radius r1 = 60 m and an outer radius r2 = 70 m. Given that the coefficient of static friction between the car's tires and the pavement is µ = 0.8, and assuming that the driver will negotiate the curve along a circular path, what is the minimum radius of that circle to ensure that the vehicle does not skid? Note: Take the acceleration due to gravity, g, as equal to 9.8 m/s².
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1csHz8bk8-mAxzPRzWyEMoQtFPAAeVG0u/view)
 
 
 
-<span class="atom-split" id="q38" data-atom="q38" data-title="Argentina allenamento · Quaderno di meccanica — Quesito 38" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/newtonian-mechanics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/wheel"></span>
+<span class="atom-split" id="q38" data-atom="q38" data-title="Argentina allenamento · Quaderno di meccanica — Quesito 38" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/newtonian-mechanics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/wheel,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -2507,59 +2308,23 @@ las etapas indicadas anteriormente.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Ante e ruota**
+**La formica e la ruota**
 
-L'antica e la ruota
-Una formica, inizialmente a riposo, inizia a camminare sul lato interno.
-il lato del bordo di una ruota circolare di radio R = 25 cm (vedere figura). La
-La ruota è appoggiata su un piano orizzontale (con l'asse perpendicolare al
-Piatto) e attaccato con forza al piano, in modo da non poter muoversi.
-Per i primi t1 = 10 secondi da quando l'animale inizia a
+La formica e la ruota Una formica, inizialmente in quiete, comincia a camminare sul lato interno del bordo di una ruota circolare di raggio R = 25 cm (vedi figura). La ruota è appoggiata su un piano orizzontale (con il proprio asse perpendicolare al piano) ed è saldamente incollata a esso, in modo tale da non potersi muovere. Durante i primi t1 = 10 secondi da quando la formica comincia a
 
-30
-camminare,
-lei
-se
-- Si muove
-con
-Una
-Accelerazione
-tangenziale
-costante
-a1 = 0,1 cm/sec2. A partire dal tempo t1 l'anime continua a marciare con ve-
-la posizione tangenziale costante. Il tempo in cui l'angolo di percorrenza (θ0) è di
-300°, l'anime inizia a frenare, con costante accelerazione tangenziale,
-in modo tale che raggiunga il punto di partenza a velocità zero.
-a) Quanto tempo dura l'or-
-picchia di raggiungere la posizione
-La misurazione di cui al punto 1.2.1 del presente regolamento è effettuata con un'ampia misurazione.
-b) Quanto tempo ci vuole per
-Anima di tornare in posizione
-iniziale dopo aver fatto un giro
-completato sul bordo della
-- La ruota?
-(c) Qual è l'accelerazione tangenziale finale dell'anime (cioè a)
-a partire da θ = θ0 =300°)?
-d) In che istanti di tempo l'accelerazione totale dell'anime è
-- Massimo?
-e) Disegnare schematicamente la forza che la ruota esercita sulla
-Formica:
-e1) al punto di partenza dell'ante;
+30 camminando, essa si muove con un'accelerazione tangenziale costante a1 = 0,1 cm/s². A partire dal tempo t1, la formica prosegue il suo cammino con velocità tangenziale costante. Nel momento in cui l'angolo percorso (θ0) è pari a 300°, la formica inizia a frenare, con accelerazione tangenziale costante, in modo da arrivare al punto di partenza con velocità nulla.
+a) Quanto tempo ci vuole per la hor-
+Subito dopo essere giunti alla posizione angolare θ0 = 300°?
+b) Quanto tempo ci vuole alla
+La formica torna nella posizione iniziale dopo aver percorso un giro completo lungo il bordo della ruota?
+c) Qual è l'accelerazione tangenziale finale della formica (ossia a
+partire da θ = θ0 =300°)?
+d) In quali istanti di tempo l'accelerazione totale della formica è
+massima?
+e) Disegnare in modo schematico la forza che la ruota esercita sulla
+formica: e1) nel punto di partenza della formica;
 
-31
-e2) al punto in cui l'ante si trova al tempo t1;
-e3) quando l'anime si muove a velocità tangenziale
-costante;
-e4) al punto finale del percorso.
-Supponiamo che la ruota si sganci completamente e che tra lei e la sua...
-la superficie su cui è appoggiata non è lacerabile. La massa dell'antica,
-m, è uguale alla massa della ruota.
-(f) Descrive, seguendo la sequenza di movimento dell'anime in-
-Il movimento del centro di massa del
-sistema ruota-ana.
-g) Da un sistema di riferimento fisso al centro di massa, descrive il
-movimento dell'anime e del centro della ruota, in ciascuna delle
-le fasi sopra indicate.
+31 e2) nel punto in cui la formica si trova al tempo t1; e3) quando la formica si muove con velocità tangenziale costante; e4) nel punto finale del percorso. Si supponga ora che la ruota venga completamente liberata e che tra essa e la superficie su cui poggia non vi sia attrito. La massa della formica, m, è uguale alla massa della ruota. f) Descriva, seguendo la sequenza dei movimenti della formica indicata nel primo paragrafo, il moto del centro di massa del sistema ruota-formica. g) Da un sistema di riferimento fisso rispetto al centro di massa, descriva il moto della formica e del centro della ruota, in ciascuna delle fasi indicate sopra.
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -2569,59 +2334,23 @@ le fasi sopra indicate.
 
 <div class="qlang-split" data-lang="en"></div>
 
-**An ant and wheel**
-
 The Ant and the Wheel
-An ant, initially resting, begins to walk over the in-
-the edge of a circular wheel of radius R = 25 cm (see figure). La
-The wheel is supported on a horizontal plane (with its axis perpendicular to the
-The same is true for the flat surface, which is firmly attached to the same surface, so that it cannot move.
-During the first t1 = 10 seconds since the ant starts to
 
-30
-walking,
-She 's a
-se
-It moves.
-with
-One of them
-Acceleration
-tangential
-constant
-a1 = 0,1 cm/s2. From time t1 the ant continues its march with ve-
-tangential location constant. At the time the travel angle (θ0) is of
-300°, the ant starts to brake, with constant tangential acceleration,
-so that it reaches the starting point at zero speed.
-(a) How long does the hour-
-crumbs on getting to the position
-The following is the list of the following:
-(b) How long does it take to
-An ant back to position
-Initial after a lap
-complete over the edge of the
-wheel?
-(c) What is the final tangential acceleration of the ant (i.e. a)
-The following shall be added to the list of the following:
-(d) At what time is the total acceleration of the ant
-What's the maximum?
-(e) Draw a diagram of the force exerted by the wheel on the wheel
-Ants:
-(e1) at the ant's point of departure;
+The Ant and the Wheel An ant, initially at rest, begins to walk on the inner side of the rim of a circular wheel with radius R = 25 cm (see figure). The wheel rests on a horizontal plane (with its axis perpendicular to the plane) and is firmly attached to the plane so that it cannot move. During the first t1 = 10 seconds from the moment the ant begins to
 
-31
-e2) at the point where the ant is at time t1;
-e3) when the ant moves at tangential speed
-constant;
-e4) at the end of the journey.
-Suppose now that the wheel is completely released and that between it and the wheel-
-The surface on which it is supported there is no friction. The mass of the ant,
-m, it's equal to the mass of the wheel.
-(f) Describe, following the sequence of movements of the ant in the
-The motion of the centre of mass of the
-The wheel-ant system.
-(g) From a fixed reference system to the centre of mass, describe the
-the movement of the ant and the centre of the wheel, in each of the
-the steps indicated above.
+30 Walking: she moves with a constant tangential acceleration a1 = 0.1 cm/s². From time t1 onward, the ant continues its journey at a constant tangential speed. At the time when the angle traversed (θ0) is 300°, the ant begins to decelerate with constant tangential acceleration, such that it reaches the starting point with zero velocity.
+a) How long does the hor- take?
+Miga upon reaching the angular position θ0 = 300°?
+b) How long does it take the
+Ant: will it return to its initial position after completing one full turn around the edge of the wheel?
+c) What is the final tangential acceleration of the ant (that is, a
+starting from θ = θ0 =300°)?
+d) At what moments in time is the total acceleration of the ant
+maximum?
+e) Sketch the force that the wheel exerts on the
+ant: e1) at the ant's starting point;
+
+31 e2) at the point where the ant is located at time t1; e3) when the ant moves with constant tangential velocity; e4) at the final point of the path. Now suppose the wheel is completely released and that there is no friction between the wheel and the surface on which it rests. The mass of the ant, m, is equal to the mass of the wheel. f) Following the sequence of the ant's motions indicated in the first paragraph, describe the motion of the center of mass of the wheel-ant system. g) From a reference frame fixed to the center of mass, describe the motion of the ant and of the center of the wheel at each of the stages indicated above.
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -2678,81 +2407,59 @@ extremos del mismo como se muestra en la figura.
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pendulum (object)|Pendulum]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1csHz8bk8-mAxzPRzWyEMoQtFPAAeVG0u/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Ereditariato italiano**
+**Eredità italiana**
 
-Erede italiana
-Ho ereditato un orologio a pendolo che mio nonno ha portato molti anni fa e
-Vorrei installarlo nella mia nuova casa. È immatricolato in una scatola di legno
-che, sul suo retro, contiene alcune indicazioni di fabbricazione. Dopo
-Traduciamo le parole, posso leggere:
-Orologio fabbricato a Roma, 1738. Il suo meccanismo consiste nel
+Eredità italiana Ho ereditato un orologio a pendolo che il mio bisnonno portò molti anni fa e vorrei installarlo nella mia nuova casa. È incassato in una cassa di legno che, sul retro, reca alcune indicazioni di fabbrica. Dopo averle tradotte, posso leggere: “Orologio fabbricato a Roma, 1738. Il suo meccanismo consiste in
 
-32
-Per controllare il funzionamento dell'orologio, rilascio la massa da un'ampiezza
-Inizialmente α0 e trovo che questo è in ritardo. Come non vorrei cambiare strumento...
-Un amico mi suggerisce di mettere un ostacolo, o, sul verti-
-Cal al punto di appoggio e 50 cm sotto di esso, in modo da modificare il
-periodo di oscillazione totale. Mi raccomanda in particolare che non ci sia
-La frattura tra il filo del pendolo e l'ostacolo che potrebbe essere considerato come
-un cilindro di radio molto piccolo. Per orientarmi mi ha fatto il giorno dopo...
-gramo:
-un pendolo costruito con un filo speciale molto sottile di
-100 cm di lunghezza e una massa di 300,0 g. Il filo può essere...
-portare una tensione fino a 3,30 N.
+32 Per controllare il funzionamento dell'orologio, lascio libera la massa da un'ampiezza iniziale α0 e constato che l'orologio va indietro. Poiché non vorrei modificare la struttura dell'orologio, un amico mi suggerisce di interporre un ostacolo, O, sulla verticale passante per il punto di appoggio e 50 cm al di sotto di esso, in modo da modificare il periodo totale dell'oscillazione. Mi raccomanda in particolare che non vi sia attrito tra il filo del pendolo e l'ostacolo, che potrei considerare come un cilindro di raggio molto piccolo. Per orientarmi, mi ha fatto il seguente diagramma: un pendolo costituito da un filo speciale molto sottile, lungo 100,0 cm, e da una massa di 300,0 g. Il filo può sopportare una tensione fino a 3,30 N.
 
-33
-Prima di fare i cambiamenti ho deciso di fare alcuni calcoli:
-a) Se si colloca l'ostacolo e si riparte da un punto di
-La velocità iniziale α0 = 15°.
-Qual è l'angolo βmax di distanza massima dalla verticale?
-b) considerando che le amplitudini di oscillazione sono sufficienti
-La durata di un pendolo senza ossa è sufficientemente piccola da accettare che il pendolo sia
-il tabulo è calcolato come T = 2π (L/g)1/2, quale sarebbe il nuovo periodo
-totale oscillazione del pendolo modificato?
-c) Qual è il valore della tensione del filo per angoli 0_ β _ βmax?
-d) È possibile modificare la proposta, in quanto le condizioni sono:
-specificazioni di fabbrica per il filo? Giustifica la tua risposta
-di calcoli.
-Nota: la tensione su un filo è il modulo della forza FT applicata su entrambi
-I punti di punta del fiocco sono i seguenti:
+33 Prima di apportare le modifiche, decido di fare alcuni calcoli:
+a) Si collocherebbe l'ostacolo e lo si lascerebbe nuovamente oscillare da una am-
+ampiezza iniziale α0 = 15°. Quale sarebbe l'angolo βmáx di massima deviazione dalla verticale?
+b) Considerando che le ampiezze di oscillazione sono sufficientemente
+Tanto piccole da accettare che il periodo di un pendolo senza ostacoli si calcola come T = 2π (L/g)1/2, quale sarebbe il nuovo periodo totale di oscillazione del pendolo modificato?
+c) Qual è il valore della tensione nel filo per angoli 0_ β _ βmáx?
+d) Sarà possibile la modifica suggerita date le condizioni es-
+Specificate in fabbrica per il filo? Giustificate la vostra risposta mediante calcoli. Nota: la tensione sul filo è il modulo della forza FT applicata a entrambe le estremità dello stesso, come mostrato nella figura.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pendulum (object)|Pendulum]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1csHz8bk8-mAxzPRzWyEMoQtFPAAeVG0u/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Italian heritage**
+Italian Heritage
 
-Italian heritage
-I have inherited a pendulum clock that my great-grandfather brought many years ago and I would like to install it in my new house. It is set into a wooden case that, on its back, has some factory indications. After translating them I can read:
-"Clock made in Rome, 1738. Its mechanism consists of
+Italian Heritage I have inherited a pendulum clock that my great-grandfather brought many years ago, and I would like to install it in my new house. It is recessed into a wooden case that has some factory markings on its back. After translating them, I can read: “Clock made in Rome, 1738. Its mechanism consists of
 
-32
-To check the operation of the clock, I release the mass from an initial amplitude α0 and find that it runs slow. Since I would not like to change the structure of the clock, a friend suggests placing an obstacle, O, on the vertical below the support point and 50 cm below it, so as to modify the total oscillation period. He especially recommends that there must be no friction between the pendulum string and the obstacle, which could be considered as a cylinder of very small radius. To guide me he made the following diagram:
-a pendulum constructed with a special very thin string of
-100.0 cm in length and a mass of 300.0 g. The string can withstand a tension of up to 3.30 N".
+32 To control the clock's operation, I release the mass from an initial amplitude α0 and find that the clock runs slow. Since I would not want to change the clock's structure, a friend suggests that I place an obstacle, O, on the vertical line through the pivot point and 50 cm below it, so as to modify the total oscillation period. He particularly advises that there should be no friction between the pendulum string and the obstacle, which I could regard as a cylinder of very small radius. To help me get oriented, he drew the following diagram: a pendulum made with a very thin special string 100.0 cm long and a mass of 300.0 g. The string can withstand a tension of up to 3.30 N.
 
-33
-Before making the changes I decide to do some calculations:
-a) If I were to place the obstacle and let it oscillate again from an initial amplitude α0 = 15°.
-What would be the angle βmax of maximum deviation from the vertical?
-b) Considering that the oscillation amplitudes are small enough to accept that the period of a pendulum without an obstacle is calculated as T = 2π (L/g)1/2, what would be the new total oscillation period of the modified pendulum?
+33 Before making the changes, I decide to do some calculations:
+a) If the obstacle were placed and allowed to oscillate again from an am-
+Initial amplitude α0 = 15°. What would the angle βmax of the maximum deviation from the vertical be?
+b) Considering that the oscillation amplitudes are sufficiently
+Small enough to accept that the period of a pendulum with no obstruction is calculated as T = 2π (L/g)¹/²—what would be the new total oscillation period of the modified pendulum?
 c) What is the value of the tension in the string for angles 0_ β _ βmax?
-d) Will the suggested modification be possible given the factory-specified conditions for the string? Justify your answer by means of calculations.
-Note: The tension on a string is the magnitude of the force FT applied at both ends of the string as shown in the figure.
+d) Will the suggested modification be possible given the condi-
+Factory-specified for the thread? Justify your answer by means of calculations. Note: The tension on a thread is the magnitude of the force FT applied at both ends of the thread, as shown in the figure.
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Rope-String (object)|Rope/String]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1csHz8bk8-mAxzPRzWyEMoQtFPAAeVG0u/view)
 
 
 
-<span class="atom-split" id="q40" data-atom="q40" data-title="Argentina allenamento · Quaderno di meccanica — Quesito 40" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/newtonian-mechanics,argomento/meccanica,difficolta/4,multidisciplina/multi,object/cylinder,object/rope-string,object/pulley"></span>
+<span class="atom-split" id="q40" data-atom="q40" data-title="Argentina allenamento · Quaderno di meccanica — Quesito 40" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/newtonian-mechanics,argomento/meccanica,difficolta/4,multidisciplina/multi,object/cylinder,object/rope-string,object/pulley,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -2849,7 +2556,7 @@ Tel.: 0351-5353701 (int. 41361) - Correo electrónico: oaf@famaf.unc.edu.ar
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Cylinder (object)|Cylinder]], [[Rope/String (object)|Rope/String]], [[Pulley (object)|Pulley]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Rope-String (object)|Rope/String]], [[Pulley (object)|Pulley]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1csHz8bk8-mAxzPRzWyEMoQtFPAAeVG0u/view)
 
 
@@ -2857,103 +2564,66 @@ Tel.: 0351-5353701 (int. 41361) - Correo electrónico: oaf@famaf.unc.edu.ar
 
 **Una missione in alto mare**
 
-Una missione in alto mare
-Una nave oceanografica parte per una missione volta a misurare la concentrazione di ossigeno disciolto nell'acqua di mare, in una regione dell'oceano Atlantico nel
+Una missione in alto mare Una nave oceanografica parte per una missione volta a misurare la concentrazione di ossigeno diluito nell'acqua di mare, in una regione dell'Oceano Atlantico nel
 
-34 intervallo da 0 a 2000 metri di profondità.
-La sonda di cui si dispone è costruita in acciaio, poiché le pressioni che deve sopportare sono molto elevate. Essa ha forma cilindrica di raggio
-R= 0.25m e di altezza L=1m. La sua massa è M=500kg. L'aggancio tra la sonda e il cavo per sollevarla è un accoppiamento filettato. Tutto l'accoppiamento, una volta avvitato, resta incluso all'interno del cilindro della sonda e la sua massa è inclusa nella massa della sonda. Una volta preparata, la sonda viene trasferita alla gru che la immergerà fino a 2000m di profondità. Il cavo d'acciaio, di 1.5cm di diametro, ha una densità di 5500kg/m3. In figura è mostrato lo schema della gru della nave.
+34° rango da 0 a 2000 metri di profondità. La sonda disponibile è costruita in acciaio, poiché le pressioni che deve sopportare sono molto elevate. Ha forma cilindrica con raggio R = 0,25 m e altezza L = 1 m. La sua massa è M = 500 kg. L'aggancio tra la sonda e il cavo per sollevarla è un accoppiamento filettato. L'intero accoppiamento, una volta avvitato, rimane all'interno del cilindro della sonda e la sua massa è inclusa nella massa della sonda. Una volta preparata la sonda, questa viene trasferita alla gru che la immergerà fino a 2000 m di profondità. Il cavo d'acciaio, con diametro di 1,5 cm, ha una densità di 5500 kg/m³. Nella figura è mostrato lo schema della gru della nave.
 
-35
-Il punto A1 è il punto a partire dal quale il cavo non è più a contatto con la carrucola e si trova a 15 m sul livello del mare. A2 è il punto in cui termina il cavo e inizia la sonda, mentre A3 indica il centro geometrico della sonda, che coincide con il suo centro di massa. Se la sonda scende con velocità costante:
-a) Calcolare la forza che il cavo esercita in A2 quando A3 è a un metro sul livello del mare.
-b) Calcolare la forza che il cavo esercita in A2 quando A3 è a un metro sotto il livello del mare.
-c) Calcolare la forza che il cavo esercita in A1 quando A3 è a 2000 m sotto il livello del mare.
-Una volta terminate le misurazioni si inizia ad avvolgere il cavo. Quando
-A3 è a mezzo metro sotto il livello del mare, il diametro della bobina su cui è avvolto il cavo è D=64 cm e l'asse della bobina è a livello del mare.
-d) Tracciare il grafico della forza che il cavo esercita nel punto A2 da quando A3 è a 0.5 m sotto il livello del mare fino a quando A3 è a 1.5 m sul livello del mare.
-e) Calcolare il lavoro compiuto dal motore che avvolge il cavo, per portare A3 da 0.5 m sotto il livello del mare fino a 1.5 m sul
+35 Il punto A1 è il punto a partire dal quale il cavo non è a contatto con la puleggia e si trova a 15 m sul livello del mare. A2 è il punto in cui termina il cavo e inizia la sonda, mentre A3 indica il centro geometrico della sonda, che coincide con il suo centro di massa. Se la sonda scende con velocità costante:
+a) Calcoli la forza esercitata dal cavo in A2 quando A3 è
+a un metro sul livello del mare.
+b) Calcoli la forza che il cavo esercita in A2 quando A3 è
+a un metro sotto il livello del mare.
+c) Calcoli la forza esercitata dal cavo in A1 quando A3 si trova a 2000 m.
+Sotto il livello del mare. Una volta terminate le misurazioni, si inizia ad avvolgere il cavo. Quando A3 si trova a mezzo metro sotto il livello del mare, il diametro della bobina in cui è avvolto il cavo è D=64 cm e l'asse della bobina è al livello del mare.
+d) Tracciare il grafico della forza esercitata dal cavo nel punto A2 da quando A3
+Si trova a 0,5 m sotto il livello del mare finché A3 non si trova a 1,5 m sopra il livello del mare.
+e) Calcoli il lavoro compiuto dal motore che avvolge il cavo, per
+Portare A3 da 0,5 m sotto il livello del mare fino a 1,5 m per
 
-36 sopra il livello del mare. Si trascuri l'attrito negli assi di tutte le carrucole.
-Gli enunciati della sezione Problemi hanno fatto parte delle prove teoriche assegnate in diverse Istanze Nazionali delle Olimpiadi Argentine di
-Fisica:
-- Cañonazo!!!, 1991.
-- Un gioco interessante, 1993.
-- Una bilancia a molla, 1994.
-- Alaska, 5 gennaio 1936, 1995.
-- Una corsa di regolarità, 1996.
-- La formica e la ruota, 1997.
-- Eredità italiana, 2000.
-- Una missione in alto mare, 2001.
+36 sopra il livello del mare. Trascuri l'attrito sugli assi di tutte le pulegge. Gli enunciati della sezione Problemi facevano parte delle prove teoriche svolte in diverse Istanze Nazionali dell'Olimpiade Argentina di Fisica: - Cañonazo!!!, 1991. - Un gioco interessante, 1993. - Una bilancia a molla, 1994. - Alaska, 5 gennaio 1936, 1995. - Una gara di regolarità, 1996. - La formica e la ruota, 1997. - Eredità italiana, 2000. - Una missione in alto mare, 2001.
 
 37
-A. Maiztegui, J. Sábato, Introducción a la Física, Editorial Kapeluz.
-R. Serway, Física, Tomo 1 y 2, Editorial Mc Graw Hill.
-R. Resnick, D. Halliday, K. Krane, Física, Volumen 1, 4ta. edición, Editorial
-CECSA.
-Sears, Zemansky, Young & Freedman, Física, 12da. edición, Editorial Addi- son-Wesley (Pearson Educación).
--
--
--
--
-BIBLIOGRAFÍA SUGERIDA
+A. Maiztegui, J. Sábato, Introduzione alla Fisica, Editorial Kapeluz.
+R. Serway, Fisica, Tomo 1 e 2, Casa editrice Mc Graw Hill. R. Resnick, D. Halliday, K. Krane, Fisica, Volume 1, 4ª edizione, Casa editrice CECSA. Sears, Zemansky, Young & Freedman, Fisica, 12ª edizione, Casa editrice Addison-Wesley (Pearson Educación). - - - BIBLIOGRAFIA SUGGERITA
 
-L'Olimpiade Argentina di Fisica (OAF) promuove la partecipazione di docenti e studenti in un'attività scientifica extrascolastica, che pur avendo aspetti competitivi, non persegue come fine la competizione. Si intende che la OAF è un compito extrascolastico nel senso che viene proposta dall'esterno della scuola, ma la sua preparazione e il suo sviluppo devono servire come un elemento in più nelle attività in aula di Fisica.
-Una caratteristica principale dell'Olimpiade di Fisica è la sua decentralizzazione: in diverse regioni del paese, scuole e docenti partecipano all'organizzazione con totale indipendenza e senza competere tra le regioni, ciascuna entro le proprie possibilità e al proprio livello. Si parte da ogni singolo istituto educativo (dirigenti, professori, studenti), per poi condividere esperienze con altri collegi in competizioni più ampie, fino ad arrivare all'istanza nazionale.
-Un'altra caratteristica molto importante è la natura stessa della Fisica che rende imprescindibile che le prove abbiano una parte carta e penna e anche una parte sperimentale, nella quale il processo di misurazione è centrale.
-Olimpiade Argentina di Fisica
-Facoltà di Matematica, Astronomia e Fisica - Università Nazionale di Córdoba
-Medina Allende s/n - Città Universitaria - 5000 - Córdoba - Argentina
-Tel.: 0351-5353701 (int. 41361) - Posta elettronica: oaf@famaf.unc.edu.ar
+L'Olimpiade Argentina di Fisica (OAF) promuove la partecipazione di docenti e studenti a un'attività scientifica extrascolastica che, pur avendo aspetti competitivi, non ha come fine la competizione. Si intende che l'OAF è un'attività extrascolastica nel senso che viene proposta dall'esterno della scuola, ma la sua preparazione e il suo svolgimento devono fungere da ulteriore elemento nelle attività in classe di Fisica. Una caratteristica principale dell'Olimpiade di Fisica è la sua decentralizzazione: in diverse regioni del Paese, scuole e docenti partecipano all'organizzazione con totale indipendenza e senza competere tra le regioni, ciascuna secondo le proprie possibilità e al proprio livello. Si parte da ciascuna istituzione scolastica individualmente (dirigenti, insegnanti, studenti), per poi condividere esperienze con altre scuole in competizioni più ampie, fino ad arrivare alla fase nazionale. Un'altra caratteristica molto importante è la natura stessa della Fisica, che rende indispensabile che le prove abbiano una parte carta e penna e anche una parte sperimentale, nella quale il processo di misurazione è centrale. Olimpiade Argentina di Fisica Facoltà di Matematica, Astronomia e Fisica - Università Nazionale di Córdoba Medina Allende s/n - Città Universitaria - 5000 - Córdoba - Argentina Tel.: 0351-5353701 (int. 41361) - Email: oaf@famaf.unc.edu.ar
+
+**Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Rope-String (object)|Rope/String]], [[Pulley (object)|Pulley]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1csHz8bk8-mAxzPRzWyEMoQtFPAAeVG0u/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-**A Mission on the High Seas**
-
 A Mission on the High Seas
-An oceanographic vessel sets out on a mission to measure the concentration of dissolved oxygen in seawater, in a region of the Atlantic Ocean in the
 
-34 range from 0 to 2000 meters deep.
-The probe available is made of steel, because the pressures it must withstand are very high. It has a cylindrical shape with radius
-R= 0.25m and height L=1m. Its mass is M=500kg. The coupling between the probe and the cable used to lift it is a threaded connection. The entire coupling, once screwed on, is contained within the cylinder of the probe and its mass is included in the mass of the probe. Once the probe is prepared, it is transferred to the crane that will submerge it to a depth of 2000m. The steel cable, 1.5cm in diameter, has a density of 5500kg/m3. The figure shows the schematic of the vessel's crane.
+A Mission on the High Seas An oceanographic vessel sets out on a mission to measure the concentration of dissolved oxygen in seawater, in a region of the Atlantic Ocean in the
 
-35
-Point A1 is the point from which the cable loses contact with the pulley and is 15 m above sea level. A2 is the point where the cable ends and the probe begins, while A3 indicates the geometric center of the probe, which coincides with its center of mass. If the probe descends with constant velocity:
-a) Calculate the force that the cable is exerting at A2 when A3 is one meter above sea level.
-b) Calculate the force that the cable is exerting at A2 when A3 is one meter below sea level.
-c) Calculate the force that the cable exerts at A1 when A3 is 2000 m below sea level.
-Once the measurements are finished, the cable begins to be wound. When
-A3 is half a meter below sea level, the diameter of the reel on which the cable is wound is D=64 cm and the axis of the reel is at sea level.
-d) Graph the force that the cable exerts at point A2 from when A3 is 0.5 m below sea level until A3 is 1.5 m above sea level.
-e) Calculate the work done by the motor that winds the cable, to bring A3 from 0.5 m below sea level to 1.5 m above
+34th range from 0 to 2000 meters in depth. The probe available is made of steel because the pressures it must withstand are very high. It is cylindrical, with radius R = 0.25 m and height L = 1 m. Its mass is M = 500 kg. The coupling between the probe and the cable used to lift it is a threaded coupling. Once screwed in, the entire coupling is contained within the probe's cylinder, and its mass is included in the probe's mass. Once the probe has been prepared, it is transferred to the crane that will lower it to a depth of 2000 m. The steel cable, with a diameter of 1.5 cm, has a density of 5500 kg/m³. The figure shows a schematic of the ship's crane.
 
-36 above sea level. Neglect friction in the axes of all the pulleys.
-The statements in the Problems section were part of the theoretical tests given in different National Instances of the Argentine Physics Olympiad:
-- Cañonazo!!!, 1991.
-- Un juego interesante, 1993.
-- Una balanza de resorte, 1994.
-- Alaska, 5 de enero de 1936, 1995.
-- Una carrera de regularidad, 1996.
-- La hormiga y la rueda, 1997.
-- Herencia italiana, 2000.
-- Una misión en alta mar, 2001.
+35 Point A1 is the point from which the cable no longer contacts the pulley and is 15 m above sea level. A2 is the point where the cable ends and the probe begins, while A3 indicates the geometric center of the probe, which coincides with its center of mass. If the probe descends at a constant speed:
+a) Calculate the force exerted by the cable at A2 when A3 is
+At one meter above sea level.
+b) Calculate the force exerted by the cable at A2 when A3 is
+One metre below sea level.
+c) Calculate the force exerted by the cable at A1 when A3 is at 2000 m.
+Below sea level. Once the measurements are complete, winding up the cable begins. When A3 is half a meter below sea level, the diameter of the reel on which the cable is wound is D=64 cm, and the axis of the reel is at sea level.
+d) Graph the force exerted by the cable at point A2 from when A3
+It is 0.5 m below sea level until A3 is 1.5 m above sea level.
+e) Calculate the work done by the motor that winds the cable, for
+Carry A3 from 0.5 m below sea level to 1.5 m by
+
+36 above sea level. Neglect friction at the axles of all pulleys. The statements in the Problems section were part of the theoretical exams administered at various National Stages of the Argentine Physics Olympiad: - Cannon Shot!!!, 1991. - An Interesting Game, 1993. - A Spring Balance, 1994. - Alaska, January 5, 1936, 1995. - A Regularity Race, 1996. - The Ant and the Wheel, 1997. - Italian Heritage, 2000. - A Mission at Sea, 2001.
 
 37
-A. Maiztegui, J. Sábato, Introducción a la Física, Editorial Kapeluz.
-R. Serway, Física, Tomo 1 y 2, Editorial Mc Graw Hill.
-R. Resnick, D. Halliday, K. Krane, Física, Volumen 1, 4ta. edición, Editorial
-CECSA.
-Sears, Zemansky, Young & Freedman, Física, 12da. edición, Editorial Addi- son-Wesley (Pearson Educación).
--
--
--
--
-SUGGESTED BIBLIOGRAPHY
+A. Maiztegui, J. Sábato, Introduction to Physics, Kapeluz Publishing House.
+R. Serway, Physics, Volumes 1 and 2, McGraw Hill Publishing. R. Resnick, D. Halliday, K. Krane, Physics, Volume 1, 4th Edition, CECSA Publishing. Sears, Zemansky, Young & Freedman, Physics, 12th Edition, Addison-Wesley Publishing (Pearson Educación). - - - SUGGESTED BIBLIOGRAPHY
 
-The Argentine Physics Olympiad (OAF) promotes the participation of teachers and students in an extracurricular scientific activity, which although it has competitive aspects, does not pursue competition as its goal. It is understood that the OAF is an extracurricular task in the sense that it is proposed from outside the school, but its preparation and development should serve as one more element in Physics classroom activities.
-A main characteristic of the Physics Olympiad is its decentralization: in different regions of the country, schools and teachers participate in the organization with total independence and without competing among regions, each one within its possibilities and at its own level. It starts from each educational establishment individually (administrators, teachers, students), to then share experiences with other schools in more comprehensive competitions, until reaching the national instance.
-Another very important characteristic is the very nature of Physics, which makes it essential that the tests have a pencil-and-paper part and also an experimental part, in which the measurement process is central.
-Argentine Physics Olympiad
-Faculty of Mathematics, Astronomy and Physics - National University of Córdoba
-Medina Allende s/n - University City - 5000 - Córdoba - Argentina
-Tel.: 0351-5353701 (ext. 41361) - Email: oaf@famaf.unc.edu.ar
+The Argentine Physics Olympiad (OAF) promotes the participation of teachers and students in an extracurricular scientific activity that, although it has competitive aspects, does not have competition as its goal. The OAF is understood to be an extracurricular undertaking in the sense that it is proposed from outside the school; however, its preparation and implementation should serve as one more element in classroom physics activities. A main feature of the Physics Olympiad is its decentralization: in different regions of the country, schools and teachers participate in organizing it with complete independence and without competing between regions—each acting within its own capabilities and at its own level. The process begins at each individual educational institution (administrators, teachers, students), then moves on to sharing experiences with other schools in broader competitions, culminating in the national stage. Another very important feature is the very nature of physics, which makes it essential for the tests to include a paper-and-pencil component as well as an experimental component in which the measurement process is central. Argentine Physics Olympiad, Faculty of Mathematics, Astronomy and Physics - National University of Córdoba, Medina Allende s/n - University City - 5000 - Córdoba - Argentina, Tel.: 0351-5353701 (ext. 41361) - Email: oaf@famaf.unc.edu.ar
+
+**Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Rope-String (object)|Rope/String]], [[Pulley (object)|Pulley]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1csHz8bk8-mAxzPRzWyEMoQtFPAAeVG0u/view)

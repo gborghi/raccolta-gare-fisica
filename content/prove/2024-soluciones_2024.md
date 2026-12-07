@@ -10,6 +10,11 @@ pdf: gare di altri paesi/Spagna/Samanca-locali/2024 Soluciones_2024.pdf
 cluster: Termodinamica
 n_problemi: '10'
 tags:
+  - topic/fluid-mechanics
+  - topic/oscillations-e-waves
+  - topic/newtonian-mechanics
+  - topic/thermodynamics
+  - topic/modern-quantum-physics
   - kg/prova
   - anno/2024
   - paese/Spagna

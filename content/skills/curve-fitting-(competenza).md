@@ -5,12 +5,10 @@ concept_id: skill_curve_fitting
 tags:
   - graph/skill
 ---
-<img class="concept-icon" src="../static/concept-icons/curve-fitting-competenza.svg" alt="" loading="lazy">
-
 
 
 *Skill* — **52** problemi/quesiti.
 
 ## Problemi e quesiti
 
-<div class="paged-list" data-src="cl/129.json" data-count="52"></div>
+<div class="paged-list" data-src="cl/131.json" data-count="52"></div>

@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2014 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/spring"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2014 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/spring,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -89,7 +89,7 @@ válida apenas para $x > x_0$, onde $k$ é a constante de mola, $x$ é a distens
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2014 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/spring"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2014 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/spring,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -128,17 +128,21 @@ Per ciascuna mola, si ottengono dai dati grafici i valori $k$ e $x_0$. Presente:
 
 <div class="qlang-split" data-lang="en"></div>
 
-**STATIC ANALYSIS — PART II**
+STATIC ANALYSIS — PART II
 
-Using the results obtained in the table from Part I, plot two graphs, one for each spring, of the total mass $m$ at the end as a function of the extension $x$. Draw the line that best represents the points in each graph.
+Using the results obtained in the table in Part I, create two graphs—one for each spring—showing the total mass $m$ at the end as a function of the extension $x$. Draw the straight line that best represents the points on each graph.
 
-For each spring, obtain from the graphical analysis the values of $k$ and $x_0$. Present:
-- the value of the spring constant $k$ in $\text{N/m}$;
-- the values of the free length $x_0$ in centimeters.
+For each spring, obtain the values of $k$ and $x_0$ from the graphical analysis. Present: - the value of the spring constant $k$ in $\text{N/m}$; - the values of the free length $x_0$ in centimeters.
+
+**Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
+**Metodi:** [[Hooke's Law (metodo)|Hooke's Law]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Spring (object)|Spring]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1XKfqSayiXbvqY7yWL7GYY51kWr0GP4ws/view)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2014 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/spring"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2014 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/spring,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -173,7 +177,7 @@ Se il sistema massa-mola viene tolto dall'equilibrio, inizierà a oscillare peri
 
 $$x(t) - x_{eq} = A \cos(\omega t)$$
 
-in cui $x_{eq}$ è la posizione di equilibrio, $A$ è la massima ampiezza di oscillazione, $\omega = 2\pi f$ è la frequenza angolare, con $f = 1/T$ la frequenza e $T$ il periodo di una oscillazione.
+in cui $x_{eq}$ è la posizione di equilibrio, $A$ è la massima amplitude di oscillazione, $\omega = 2\pi f$ è la frequenza angolare, con $f = 1/T$ la frequenza e $T$ il periodo di una oscillazione.
 
 Metti le quattro ruole alla fine di una delle sorgenti. Dal punto di equilibrio, spostalo di non più di 2 cm e osserva l'oscillazione del sistema.
 
@@ -189,23 +193,29 @@ b) Calcolare per ogni molla il periodo di oscillazione medio $\bar{T}$. Presenta
 
 <div class="qlang-split" data-lang="en"></div>
 
-**DYNAMIC ANALYSIS — PART III**
+DYNAMIC ANALYSIS — PART III
 
-If the mass-spring system is displaced from equilibrium, it will begin to oscillate periodically around the equilibrium point. The behavior can be represented by a time-dependent harmonic function $t$:
+If the mass-spring system is displaced from equilibrium, it will begin to oscillate periodically about the equilibrium point. The behavior can be represented by a time-dependent harmonic function $t$:
 
 $$x(t) - x_{eq} = A \cos(\omega t)$$
 
-where $x_{eq}$ is the equilibrium position, $A$ is the maximum oscillation amplitude, $\omega = 2\pi f$ is the angular frequency, with $f = 1/T$ the frequency and $T$ the period of one oscillation.
+where $x_{eq}$ is the equilibrium position, $A$ is the maximum oscillation amplitude, $\omega = 2\pi f$ is the angular frequency, with $f = 1/T$ being the frequency and $T$ being the period of one oscillation.
 
-Place the four washers at the end of one of the springs. From the equilibrium point, displace it by at most 2 cm and observe the oscillation of the system.
+Place the four washers at the end of one of the springs. Starting from the equilibrium point, displace it by no more than 2 cm and observe the oscillation of the system.
 
-a) Measure the total time the system takes to perform 50 oscillations. Repeat the procedure 5 times and record the values in a table. For each value in the table, obtain the value of one oscillation period and record it in seconds with two significant digits after the decimal point. Repeat the same procedure for the other spring.
+a) Measure the total time it takes the system to complete 50 oscillations. Repeat the procedure 5 times and record the values in a table. For each value in the table, determine the value of one oscillation period and state it in seconds with two significant figures after the decimal point. Repeat the same procedure for the other spring.
 
-b) For each spring, calculate the average oscillation period $\bar{T}$. Present the result in seconds with two significant digits after the decimal point. Using the average period value, calculate the frequency value $f$ in Hz for both springs (with one significant digit after the decimal point).
+b) For each spring, calculate the average oscillation period $\bar{T}$. Present the result in seconds with two significant figures after the decimal point. Using the value of the average period, calculate the frequency $f$ in Hz for both springs (with one significant figure after the decimal point).
+
+**Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
+**Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Statistical Averaging (metodo)|Statistical Averaging]]
+**Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Significant Figures (competenza)|Significant Figures]]
+**Objects:** [[Spring (object)|Spring]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1XKfqSayiXbvqY7yWL7GYY51kWr0GP4ws/view)
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2014 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/spring"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2014 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/spring,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -244,10 +254,16 @@ Utilizza $\pi^2 \approx 10$ e calcola, con i risultati ottenuti in Parte III, il
 
 <div class="qlang-split" data-lang="en"></div>
 
-**DYNAMIC ANALYSIS — PART IV**
+DYNAMIC ANALYSIS — PART IV
 
-In the mass-spring oscillator, the value of the frequency $f$ is given by the expression:
+In a mass-spring oscillator, the value of the frequency $f$ is given by the expression:
 
 $$f = \frac{1}{2\pi}\sqrt{\frac{k}{m}}$$
 
-Use $\pi^2 \approx 10$ and calculate, with the results obtained in Part III, the value of $k$ for each spring in $\text{N/m}$. Compare the values with those obtained in Part II.
+Use $\pi^2 \approx 10$ and, using the results obtained in Part III, calculate the value of $k$ for each spring in $\text{N/m}$. Compare the values with those obtained in Part II.
+
+**Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
+**Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Hooke's Law (metodo)|Hooke's Law]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Spring (object)|Spring]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1XKfqSayiXbvqY7yWL7GYY51kWr0GP4ws/view)

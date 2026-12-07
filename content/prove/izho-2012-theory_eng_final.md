@@ -60,39 +60,43 @@ On the axis of the plate at a distance $a$ ($a \gg h$) the point light source $S
 
 **Problema 1 (10 punti)**
 
-Questo problema è composto da tre parti indipendenti tra loro.
+Questo compito è composto da tre parti che non sono collegate tra loro.
 
-### Parte 1.A. 2012 (4 punti)
+### Compito 1.A. 2012 (4 punti)
 
-Un estremo di un’asta rigida di massa trascurabile è incernierato. All’altro estremo, tramite un filo che passa su una carrucola di massa trascurabile, è appesa una massa $m$. Altre due masse, $20m$ e $12m$, sono appese con fili all’asta nei punti che la dividono in tre parti uguali (vedi figura). Tutti i fili sono inestensibili e di massa trascurabile. L’asta viene tenuta in posizione orizzontale e poi lasciata libera. Determinare l’accelerazione di tutte le masse immediatamente dopo il rilascio dell’asta.
+Una estremità dell'asta rigida priva di peso è vincolata in modo articolato. All'altra estremità, mediante il filo passato sopra la puleggia priva di peso, è sospesa una massa $m$. Altre due masse, di valore $20m$ e $12m$, sono sospese tramite fili all'asta nei punti che la dividono in tre parti uguali (vedi fig.). Tutti i fili sono inestensibili e privi di peso. L'asta viene mantenuta in posizione orizzontale e poi rilasciata. Determinare l'accelerazione di tutti i pesi immediatamente dopo il rilascio dell'asta.
 
 ![[IZhO-2012-Theory_eng_final_p1_f1.png]]
 
-### Parte 1.B. E i diodi… (2,5 punti)
+### Compito 1.B. E i diodi ... (2,5 punti)
 
-Su un foglio separato troverete un grafico che rappresenta la caratteristica corrente-tensione di un diodo ($I_0(U)$: la dipendenza della corrente che attraversa il diodo dalla tensione applicata). Cinque diodi uguali sono collegati come mostrato nella figura. Tracciate un grafico della corrente nel circuito, in funzione della tensione fornita dalla sorgente $U$, quando questa varia da 0 a 3 V.
+Su un modulo separato si può trovare un grafico delle caratteristiche corrente-tensione di un diodo (dipendenza della corrente che attraversa il diodo dalla tensione applicata al diodo, $I_0(U)$). Cinque diodi identici sono collegati come mostrato nella figura. Tracciare un grafico della corrente nel circuito della sorgente di tensione $U$, se quest'ultima varia da 0 a 3 V.
 
 ![[IZhO-2012-Theory_eng_final_p1_f2.png]]
 
-*Per tracciare il grafico, utilizzate un modulo separato che vi sarà fornito. Non dimenticate di restituirlo!*  
+*Per la tracciatura, utilizzare un modulo separato che vi è stato consegnato. Non dimenticate di restituirlo!*
 
-### Parte 1.C. Una lente piana (3,5 punti)  
+### Compito 1.C. Una lente piana (3,5 punti)
 
-Una lastra trasparente piana e parallela, dello spessore $h$, è realizzata con un materiale il cui indice di rifrazione dipende dalla distanza $r$ rispetto all’asse centrale della lastra secondo la legge
+Una lastra piana-parallela trasparente circolare, dello spessore $h$, è realizzata con un materiale il cui indice di rifrazione ottica dipende dalla distanza $r$ dall'asse centrale della lastra secondo la legge
 
 $$n(r) = n_0\left(1 - \beta r^2\right), \qquad (1)$$
 
-dove $n_0$, $\beta$ sono costanti positive note. La lastra si trova in aria, il cui indice di rifrazione è $n = 1$.
+dove $n_0$, $\beta$ sono costanti positive note. La piastra si trova nell'aria, il cui indice di rifrazione è $n = 1$.
 
-Sull’asse della lastra, a una distanza $a$ ($a \gg h$), viene posizionata una sorgente luminosa puntiforme $S$. Dimostrare che la lastra funziona come una sorta di lente, cioè che forma un’immagine della sorgente. Determinare a quale distanza $b$ dalla lastra si forma l’immagine della sorgente. Qual è la distanza focale di questa lente?
+Sull'asse della piastra, a una distanza di $a$ ($a \gg h$), è collocata la sorgente luminosa puntiforme $S$. Dimostrare che la piastra è una specie di lente, cioè che forma un'immagine della sorgente. Determinare a quale distanza $b$ dalla piastra si forma l'immagine della sorgente. Qual è la lunghezza focale di questa lente?
 
 ![[IZhO-2012-Theory_eng_final_p1_f3.png]]
 
 <!-- Kepler 2026-10-08: formula (1), I_0(U), b and the three figures are missing from the official English PDF; taken from the official Russian version (IZhO-2012-Theory_rus_final.pdf, p. 2). The English PDF prints "a<<h"; the Russian version has a >> h, used here. -->
 
+**Topic:** [[Newtonian Mechanics]], [[Circuits]], [[Geometric Optics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Snell's Law (metodo)|Snell's Law]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="IZhO 2012 — Quesito 2" data-tags="kg/prova,paese/Kazakhstan,comp/IZhO,cluster/Thermodynamics,topic/thermodynamics,topic/kinetic-theory,topic/oscillations-waves"></span>
+
+<span class="atom-split" id="q02" data-atom="q02" data-title="IZhO 2012 — Quesito 2" data-tags="kg/prova,paese/Kazakhstan,comp/IZhO,cluster/Thermodynamics,topic/thermodynamics,topic/kinetic-theory,topic/oscillations-waves,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -153,57 +157,61 @@ Considering that the flow of heat through the walls and piston is negligible, an
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Problema 2 – Le avventure di un pistone (10 punti)**
+**Problema 2 — Le avventure di un pistone (10 punti)**
 
 ![[IZhO-2012-Theory_eng_final_p2_f4.png]]
 
-*Le etichette nella figura (in russo): атмосфера = atmosfera, поршень = pistone, воздух = aria.*  
+*Etichette nella figura (russo): атмосфера = atmosfera, поршень = pistone, воздух = aria.*
 
-Un contenitore cilindrico aperto, alto $H = 30{,}0$ cm e con una sezione trasversale di $S = 50{,}0\ \text{cm}^2$, è riempito d’aria in condizioni normali, cioè alla pressione atmosferica $p_0 = 1{,}01\times10^{5}$ Pa e alla temperatura $T_0 = 273$ K. Un pistone sottile e pesante, di massa $M = 50{,}0$ kg viene inserito delicatamente nel contenitore. Le pareti del contenitore e il pistone sono fatti di un materiale che conduce molto male il calore. Si assuma che l’aria sia un gas ideale diatomico con una massa molare media $\mu = 29{,}0$ g/mol, che l’accelerazione di caduta libera sia $g = 9{,}80\ \text{m/s}^2$, e che la costante universale dei gas sia pari a $R = 8{,}31$ J/(mol·K). La capacità termica del pistone e del contenitore, nonché l’attrito sulle pareti del pistone, si trascurano completamente.  
+Un recipiente cilindrico aperto, alto $H = 30.0$ cm e avente area della sezione trasversale $S = 50.0\ \text{cm}^2$, è riempito d'aria in condizioni normali, cioè a una pressione atmosferica di $p_0 = 1.01\times10^{5}$ Pa e a una temperatura di $T_0 = 273$ K. Il pistone sottile, pesante e situato in alto, di massa $M = 50.0$ kg, viene inserito delicatamente nel recipiente. La parete del recipiente e il pistone sono realizzati in un materiale che conduce molto male il calore. Si assuma che l'aria sia un gas diatomico ideale con massa molare media $\mu = 29.0$ g/mol, che l'accelerazione di gravità sia $g = 9.80\ \text{m/s}^2$ e che la costante universale dei gas sia pari a $R = 8.31$ J/(mol·K). La capacità termica del pistone e del recipiente, nonché l'attrito sulle pareti del pistone, vengono del tutto trascurati.
 
-Il pistone viene rilasciato; il processo di transizione verso l’equilibrio finale avviene in due fasi. Nella prima fase il pistone oscilla. Questi processi gassosi non possono essere considerati in equilibrio. A causa della condizione di non-equilibrio, le oscillazioni del pistone sono smorzate, cioè l’energia meccanica viene dissipata. Si assuma che metà dell’energia dissipata venga trasmessa al gas presente nel contenitore e l’altra metà all’atmosfera. In questa fase è anche possibile ignorare la conducibilità termica del contenitore e del pistone. Dopo che le oscillazioni cessano, il pistone si ferma a una certa altezza $H_1$.  
+Il pistone viene rilasciato. Il processo di transizione all'equilibrio finale avviene in due fasi. Nella prima fase, il pistone oscilla. Questi processi gassosi non possono essere considerati in equilibrio. A causa dello stato non equilibrato, le fluttuazioni del pistone vengono smorzate, cioè l'energia meccanica si dissipa. Si consideri che metà dell'energia dissipata viene trasferita al gas contenuto nel recipiente e l'altra metà all'atmosfera. In questa fase è inoltre possibile trascurare la conducibilità termica del recipiente e del pistone. Dopo che le oscillazioni cessano, il pistone si ferma a una certa altezza $H_1$.
 
-La seconda fase è lenta: nel corso di un certo periodo di tempo il pistone continua a muoversi fino a fermarsi infine a un’altra altezza $H_2$.
+La seconda fase è lenta, cioè per un certo periodo di tempo il pistone si muove e infine si ferma a una certa altezza $H_2$.
 
-**2.1 [0,5 punti]** Qual è la pressione dell’aria $p_1$ all’interno del recipiente alla fine della prima fase? Esprimi la risposta in termini di pressione atmosferica $p_0$, indice adiabatico $\gamma$ e parametro $\alpha = Mg/(p_0S)$. Trova il valore numerico di $p_1$.
+**2.1 [0,5 punti]** Qual è la pressione dell'aria $p_1$ all'interno del recipiente alla fine della prima fase? Esprimi la risposta in termini di pressione atmosferica $p_0$, indice adiabatico $\gamma$ e parametro $\alpha = Mg/(p_0S)$. Determina il valore numerico di $p_1$.
 
-**2.2 [1,5 punti]** Qual è la temperatura $T_1$ alla fine della prima fase? Esprimi la risposta in termini di $T_0$, $\gamma$ e $\alpha$. Trova il valore numerico di $T_1$.
+**2.2 [1,5 punti]** Qual è la temperatura $T_1$ alla fine della prima fase? Esprimi la risposta in termini di $T_0$, $\gamma$ e $\alpha$. Determina il valore numerico di $T_1$.
 
-**2.3 [0,5 punti]** Trova l’altezza $H_1$. Esprimi la risposta in termini di $H$, $\gamma$ e $\alpha$. Trova il valore numerico di $H_1$.
+**2.3 [0.5 punti]** Determina l'altezza $H_1$. Esprimi la risposta in termini di $H$, $\gamma$ e $\alpha$. Determina il valore numerico di $H_1$.
 
-**2.4 [0,5 punti]** Qual è la pressione dell’aria $p_2$ all’interno del recipiente alla fine della seconda fase? Esprimi la risposta in termini di $p_0$ e $\alpha$. Trova il valore numerico di $p_2$.
+**2.4 [0,5 punti]** Qual è la pressione dell'aria $p_2$ all'interno del recipiente alla fine della seconda fase? Esprimi la risposta in termini di $p_0$ e $\alpha$. Determina il valore numerico di $p_2$.
 
 **2.5 [0,5 punti]** Qual è la temperatura $T_2$ alla fine della seconda fase?
 
-**2.6 [0,5 punti]** Trova l’altezza $H_2$. Esprimi la risposta in termini di $H$ e $\alpha$. Trova il valore numerico di $H_2$.
+**2.6 [0,5 punti]** Determina l'altezza $H_2$. Esprimi la risposta in termini di $H$ e $\alpha$. Determina il valore numerico di $H_2$.
 
-**2.7 [2 punti]** Trova la frequenza delle piccole oscillazioni $\omega$ attorno alla posizione di equilibrio $H_2$ del pistone, assumendo che il processo sia quasi-statico e adiabatico. Esprimi la risposta in termini di $g$, $H$, $\gamma$ e $\alpha$. Trova il valore numerico di $\omega$.
+**2.7 [2 punti]** Determinare la frequenza delle piccole oscillazioni $\omega$ attorno alla posizione di equilibrio $H_2$ del pistone, supponendo che il processo sia quasi-statico e adiabatico. Esprimere la risposta in termini di $g$, $H$, $\gamma$ e $\alpha$. Determinare il valore numerico di $\omega$.
 
-Alla fine della seconda fase, vengono praticati numerosi piccoli fori sul fondo del recipiente; l’area totale dei fori è $S_0 = 5{,}00\times10^{-4}\ \text{cm}^2$. Le dimensioni di ciascun foro sono molto inferiori alla cammino libero medio delle molecole. Dopo un certo tempo, il pistone inizia a muoversi con una velocità costante $u$.
+Al termine della seconda fase, sul fondo del recipiente vengono praticati un gran numero di piccoli fori, con area totale dei fori pari a $S_0 = 5.00\times10^{-4}\ \text{cm}^2$. Le dimensioni di ciascun foro sono molto inferiori al cammino libero medio delle molecole. Dopo un certo tempo, il pistone inizia a muoversi con una velocità costante $u$.
 
-Si sa che il numero medio di molecole $\bar N$ che colpiscono un’unità di superficie in un’unità di tempo è uguale a
+È noto che il numero medio di molecole $\bar N$ che impattano sull'unità di area di superficie per unità di tempo è uguale a
 
 $$\bar N = \frac{1}{4}\, n\bar v, \qquad (1)$$
 
-dove $\bar v = \sqrt{\frac{8RT}{\pi\mu}}$ è la cosiddetta velocità termica media delle molecole, $R$ è la costante universale dei gas. L’energia cinetica media del movimento traslatorio delle molecole che entrano nei fori è
+dove $\bar v = \sqrt{8RT/(\pi\mu)}$ è la cosiddetta velocità termica media delle molecole, $R$ è la costante dei gas universale. L'energia cinetica media del moto traslatorio delle molecole che cadono nei fori è
 
 $$\bar W = 2k_BT, \qquad (2)$$
 
 dove $k_B$ è la costante di Boltzmann.
 
-Considerando che il flusso di calore attraverso le pareti e il pistone sia trascurabile, rispondete alle seguenti domande:
+Considerando che il flusso di calore attraverso le pareti e il pistone è trascurabile, rispondi alle seguenti domande:
 
-**2.8 [1 punto]** La pressione finale dell’aria sotto il pistone ha la forma $p_3 = A f(\alpha)$, dove $A$ è una costante che dipende da $p_0$, e $f(\alpha)$ è una funzione di $\alpha$. Determinate $A$ e $f(\alpha)$. Calcolate il valore numerico di $p_3$.
+**2.8 [1 punto]** La pressione dell'aria finale sotto il pistone è della forma $p_3 = A f(\alpha)$, dove $A$ è una costante che dipende da $p_0$, e $f(\alpha)$ è una funzione di $\alpha$. Determina $A$ e $f(\alpha)$. Determina il valore numerico di $p_3$.
 
-**2.9 [2 punti]** La velocità finale del pistone è data da $u = B\, g(\alpha)$, dove $B$ è una costante che dipende da $d$, $S$, $R$, $T_0$ e $\mu$, mentre $g(\alpha)$ è una funzione di $\alpha$. Determinate $B$ e $g(\alpha)$. Calcolate il valore numerico di $u$.
+**2.9 [2 punti]** La velocità finale del pistone è data da $u = B\, g(\alpha)$, dove $B$ è una costante che dipende da $d$, $S$, $R$, $T_0$ e $\mu$, mentre $g(\alpha)$ è una funzione di $\alpha$. Determinare $B$ e $g(\alpha)$. Determinare il valore numerico di $u$.
 
-**2.10 [1 punto]** La temperatura finale del gas sotto il pistone ha la forma $T_3 = C\, h(\alpha)$, dove $C$ è una costante che dipende da $T_0$, e $h(\alpha)$ è una funzione di $\alpha$. Determinate $C$ e $h(\alpha)$. Calcolate il valore numerico di $T_3$.
+**2.10 [1 punto]** La temperatura finale del gas sotto il pistone è della forma $T_3 = C\, h(\alpha)$, dove $C$ è una costante che dipende da $T_0$, e $h(\alpha)$ è una funzione di $\alpha$. Determina $C$ e $h(\alpha)$. Determina il valore numerico di $T_3$.
 
 <!-- Kepler 2026-10-08: formulas (1)-(2), the definition alpha = Mg/(p0 S), the unit of S0 (cm^2) and the figure are missing from the official English PDF; taken from the official Russian version (IZhO-2012-Theory_rus_final.pdf, pp. 3-4). "d" in 2.9 is undefined in both versions (as printed). -->
 
+**Topic:** [[Thermodynamics]], [[Kinetic Theory]], [[Oscillations & Waves]]
+**Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="IZhO 2012 — Quesito 3" data-tags="kg/prova,paese/Kazakhstan,comp/IZhO,cluster/Nuclear &amp; Particle Physics,topic/nuclear-particle-physics,topic/electrostatics,topic/conservation-of-energy"></span>
+
+<span class="atom-split" id="q03" data-atom="q03" data-title="IZhO 2012 — Quesito 3" data-tags="kg/prova,paese/Kazakhstan,comp/IZhO,cluster/Nuclear &amp; Particle Physics,topic/nuclear-particle-physics,topic/electrostatics,topic/conservation-of-energy,topic/nuclear-e-particle-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -304,90 +312,94 @@ $$(1+x)^{\alpha} \approx 1 + \alpha x + \frac{\alpha(\alpha-1)}{2}x^2, \quad \te
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Problema 3 – Goccia nucleare (10 punti)**
+**Problema 3 — Goccia nucleare (10 punti)**
 
-In questo problema consideriamo le principali caratteristiche e condizioni che influenzano la stabilità dei nuclei atomici. Supponiamo che un nucleo atomico contenga $A$ nucleoni, dove $A$ rappresenta il peso atomico dell’elemento in questione; in particolare, $Z$ protoni (che corrispondono al numero atomico dell’elemento nella tavola periodica) e $N = A - Z$ neutroni. L’espressione che descrive l’energia totale del nucleo può essere scritta come
+In questo compito, consideriamo le caratteristiche principali e le condizioni per la stabilità dei nuclei atomici. Sia il nucleo atomico contenere $A$ nucleoni ($A$ è il peso atomico degli elementi), vale a dire $Z$ protoni ($Z$ è il numero dell'elemento nella tavola degli elementi chimici) e $N = A - Z$ neutroni. L'espressione per l'energia totale del nucleo può essere scritta come
 
 $$E = \left(Zm_p + Nm_n\right)c^2 + E_p(A,Z) = Mc^2, \qquad (1)$$
 
-dove $M$ è la massa del nucleo, $m_p$ è la massa del protone libero, $m_n$ è la massa del neutrone libero, $c$ è la velocità della luce e $E_p$ è l’energia potenziale dei nucleoni all’interno del nucleo.
+dove $M$ è la massa del nucleo, $m_p$ è la massa del protone libero, $m_n$ è la massa del neutrone libero, $c$ è la velocità della luce e $E_p$ è l'energia potenziale dei nucleoni all'interno del nucleo.
 
-L’energia potenziale dell’interazione nucleone-nucleone può essere descritta dalla seguente formula semiempirica proposta da Weizsäcker
+L'energia potenziale dell'interazione nucleone-nucleone può essere descritta dalla seguente formula semiempirica di Weizsäcker.
 
 $$E_p(A,Z) = -a_1A + a_2A^{2/3} + a_3\frac{Z^2}{A^{1/3}} + a_4\frac{(A/2 - Z)^2}{A}, \qquad (2)$$
 
-dove $a_1 = 15{,}8$ MeV, $a_2 = 16{,}8$ MeV, $a_3 = 0{,}72$ MeV, $a_4 = 23{,}5$ MeV.
+dove $a_1 = 15.8$ MeV, $a_2 = 16.8$ MeV, $a_3 = 0.72$ MeV, $a_4 = 23.5$ MeV.
 
-La formula semiempirica di Weizsäcker corrisponde a uno dei modelli più semplici del nucleo atomico, il cosiddetto modello della goccia liquida sferica, che si basa sull’analogia tra il nucleo e una goccia di liquido ordinario. Si assume che la massa e la carica del nucleo siano distribuite uniformemente all’interno di una sfera di determinato raggio, e il fluido di nucleoni è caratterizzato da un parametro $\sigma$, che rappresenta l’equivalente della tensione superficiale del liquido.
+La formula semiempirica di Weizsäcker corrisponde a uno dei modelli più semplici del nucleo atomico, il cosiddetto modello a goccia liquida sferica, che si basa sull'analogia tra il nucleo e una goccia di un liquido ordinario. Si assume che la massa e la carica del nucleo siano distribuite uniformemente all'interno di una sfera di un certo raggio, e il fluido nucleonico è caratterizzato da un certo parametro $\sigma$, che è l'analogo della tensione superficiale del liquido.
 
-La formula per l’energia potenziale $E_p$ tiene conto dei seguenti fattori:
+La formula per l'energia potenziale $E_p$ tiene conto dei seguenti contributi:
 
-- L’energia superficiale, che riflette la tensione superficiale della materia nucleare nel modello della goccia liquida;
-- L’energia dovuta alla repulsione elettrostatica tra i protoni all’interno del nucleo;
-- L’energia delle interazioni di scambio, che riflette la tendenza dei nuclei alla stabilità per $N = Z$;
-- La dipendenza diretta dal numero totale di nucleoni $A$, dovuta alle forze nucleari.
+- energia di superficie, che tiene conto della tensione superficiale della materia nucleare nel modello della goccia liquida;
+- l'energia della repulsione coulombiana dei protoni all'interno del nucleo;
+- l'energia dell'interazione di scambio, che riflette la tendenza alla stabilità dei nuclei a $N = Z$;
+- dipendenza diretta dal numero di nucleoni $A$ dovuta alle forze nucleari.
 
-Nella derivazione di questa formula semiempirica, Weizsäcker ha anche usato la seguente dipendenza, stabilita sperimentalmente, del raggio del nucleo atomico dal numero di nucleoni
+Anche nella derivazione di questa formula semiempirica, Weizsäcker utilizzò la seguente dipendenza, stabilita sperimentalmente, del raggio del nucleo atomico dal numero di nucleoni.
 
 $$R(A) = R_0A^{1/3}, \qquad (3)$$
 
 dove $R_0$ è una costante.
 
-Sulla base di quanto sopra esposto, rispondi alle seguenti domande:
+Sulla base di quanto sopra, fornisci risposte alle seguenti domande:
 
-**3.1 [2 punti]** Calcola l’energia elettrostatica $E_C$ di una sfera di raggio $R$, carica uniformemente con una carica totale $Q$. Esprimi la risposta in termini di carica $Q$, costante dielettrica $\varepsilon_0$ e raggio $R$ della sfera.
+**3.1 [2 punti]** Determina l'energia elettrostatica $E_C$ di una sfera di raggio $R$, uniformemente carica con carica totale $Q$. Esprimi il risultato in funzione della carica $Q$, della costante dielettrica $\varepsilon_0$ e del raggio $R$ della sfera.
 
-**3.2 [1 punto]** Trova il valore numerico del coefficiente $R_0$ nella formula (3).
+**3.2 [1 punto]** Determina il valore numerico del coefficiente $R_0$ nella formula (3).
 
-**3.3 [1 punto]** Calcola il valore numerico della densità $\rho_m$ della materia nucleare.
+**3.3 [1 punto]** Determina il valore numerico della densità $\rho_m$ della materia nucleare.
 
-**3.4 [1 punto]** Trova il valore numerico della tensione superficiale $\sigma$ del liquido nucleonico.
+**3.4 [1 punto]** Determina il valore numerico della tensione superficiale $\sigma$ dei nucleoni liquidi.
 
-Ora supponiamo che il nucleo venga diviso in due parti con masse atomiche rispettivamente $kA$ e $(1-k)A$, dove $0 < k < 1$. Possiamo assumere che la carica nucleare e il numero di neutroni siano distribuiti tra i frammenti in modo proporzionale alle loro masse atomiche.
+Supponiamo ora che il nucleo si spezzi in due parti con pesi atomici pari rispettivamente a $kA$ e $(1-k)A$, dove $0 < k < 1$. Possiamo supporre che la carica nucleare e il numero di neutroni siano distribuiti tra i frammenti in proporzione al peso atomico.
 
-**3.5 [2 punti]** La fissione nucleare diventa energeticamente vantaggiosa quando si verifica la condizione $Z^2/A > f(k)$. Trova un’espressione per la funzione $f(k)$ e rappresentala graficamente in modo schematico.
+**3.5 [2 punti]** La fissione nucleare diventa energeticamente favorevole sotto la condizione $Z^2/A > f(k)$. Trova un'espressione per la funzione $f(k)$ e tracciane uno schema.
 
-**3.6 [0,5 punti]** Con precisione fino a due cifre significative, trova il valore limite $(Z^2/A)_0$ al quale la fissione spontanea è teoricamente possibile.
+**3.6 [0,5 punti]** Con una precisione di due cifre significative, determina il valore limite $(Z^2/A)_0$ al quale la fissione spontanea è teoricamente possibile.
 
-Nella condizione descritta nel paragrafo 3.5, il nucleo può rimanere stabile per un lungo periodo di tempo; ad esempio, l’emivita del nucleo di Uranio-235 è di 713 milioni di anni. Pertanto, una fissione istantanea viene ostacolata da una barriera energetica che scompare al valore critico $(Z^2/A)_{critical}$. In realtà, il nucleo si romperà quando la sua forma subisce una deviazione significativa rispetto a quella sferica.
+Sotto la condizione del § 3.5, il nucleo può rimanere per molto tempo. Ad esempio, l'emivita del nucleo di uranio-235 è pari a 713 milioni di anni. Di conseguenza, una fissione istantanea è impedita da una certa barriera energetica, che scompare a un certo valore critico $(Z^2/A)_{critical}$. Infatti, il nucleo si romperà quando si verificherà una deviazione significativa della sua forma rispetto a quella sferica.
 
 ![[IZhO-2012-Theory_eng_final_p5_f5.png]]
 
-Per semplicità, assumiamo che un nucleo sferico subisca tali deformazioni al punto che la sua superficie diventi quella di un ellissoide di rotazione allungato; che in coordinate cartesiane è descritto dall’equazione
+Per semplicità, supponiamo che un nucleo sferico subisca tali deformazioni per cui la superficie sia la superficie di un ellissoide di rivoluzione prolatto, il quale, in coordinate cartesiane, è dato dall'equazione
 
 $$\frac{x^2}{a^2} + \frac{y^2}{a^2} + \frac{z^2}{b^2} = 1, \qquad (4)$$
 
-dove $a$ è il semiasse minore e $b$ il semiasse maggiore dell’ellissoide.
+dove $a$ è piccolo, e $b$ sono rispettivamente i semiassi maggiori dell'ellissoide.
 
-Il volume di un ellissoide di rotazione allungato è dato da
+Il volume di uno sferoide prolatto è dato da
 
 $$V = \frac{4}{3}\pi a^2 b, \qquad (5)$$
 
-La sua superficie può essere calcolata utilizzando la seguente formula:
+e la sua area superficiale può essere calcolata mediante la formula
 
 $$S = 2\pi a\left(a + \frac{b^2}{\sqrt{b^2 - a^2}}\arcsin\frac{\sqrt{b^2 - a^2}}{b}\right). \qquad (6)$$
 
-Supponiamo che un nucleo sferico subisca una deformazione tale da far sì che $b = R(1+\varepsilon)$ e $a = R(1-\lambda)$, con $\varepsilon, \lambda \ll 1$, e $R$ rappresenti il raggio iniziale del nucleo.
+Si supponga che un nucleo sferico subisca una deformazione tale che $b = R(1+\varepsilon)$ e $a = R(1-\lambda)$, cosicché $\varepsilon, \lambda \ll 1$, e $R$ sia il raggio iniziale della goccia nucleare.
 
-**3.7 [0,5 punti]** Determinare la relazione tra $\varepsilon$ e $\lambda$.
+**3.7 [0,5 punti]** Trova la relazione tra $\varepsilon$ e $\lambda$.
 
-I calcoli mostrano che l’energia dell’interazione elettrostatica tra i protoni del nucleo deformato è approssimativamente data da $E_C^{deformed} = E_C\left(1 - \frac{1}{6}\varepsilon(\varepsilon + \lambda)\right)$.
+I calcoli mostrano che l'energia dell'interazione elettrostatica dei protoni del nucleo deformato è pari a circa $E_C^{deformed} = E_C\left(1 - \frac{1}{6}\varepsilon(\varepsilon + \lambda)\right)$.
 
-**3.8 [2 punti]** Determinare l’espressione e il valore numerico di $(Z^2/A)_{critical}$.
+**3.8 [2 punti]** Determina l'espressione e il valore numerico di $(Z^2/A)_{critical}$.
 
 *Costanti fisiche note:*
 
 | | |
 |---|---|
-| Carica elementare | $e = 1{,}609\times10^{-19}$ C |
-| Costante dielettrica | $\varepsilon_0 = 8{,}85\times10^{-12}$ F/m |
-| Massa di un nucleone (protono o neutrono) | $m_p \approx m_n \approx m = 1{,}67\times10^{-27}$ kg |
-| 1 eV in J | $1\ \text{eV} = e\times 1\ \text{V} = 1{,}609\times10^{-19}$ J |
+| Carica elementare | $e = 1.609\times10^{-19}$ C |
+| Costante dielettrica | $\varepsilon_0 = 8.85\times10^{-12}$ F/m |
+| Massa del nucleone (protone o neutrone) | $m_p \approx m_n \approx m = 1.67\times10^{-27}$ kg |
+| 1 eV in J | $1\ \text{eV} = e\times 1\ \text{V} = 1.609\times10^{-19}$ J |
 
-*Per risolvere questi quesiti, è possibile utilizzare le seguenti formule:*
+*Nel affrontare questi compiti, puoi utilizzare le formule:*
 
-$$\arcsin(x) \approx x, \quad \text{per } |x| \ll 1,$$
+$$\arcsin(x) \approx x, \quad \text{for } |x| \ll 1,$$
 
-$$(1+x)^{\alpha} \approx 1 + \alpha x + \frac{\alpha(\alpha-1)}{2}x^2, \quad \text{per } |x| \ll 1.$$
+$$(1+x)^{\alpha} \approx 1 + \alpha x + \frac{\alpha(\alpha-1)}{2}x^2, \quad \text{for } |x| \ll 1.$$
 
 <!-- Kepler 2026-10-08: formulas (1)-(6), the values of a1-a4, E_C^deformed, the constants' values, the two approximation formulas and the figure are missing from the official English PDF; taken from the official Russian version (IZhO-2012-Theory_rus_final.pdf, pp. 4-6). e = 1.609e-19 C as printed. -->
+
+**Topic:** [[Nuclear & Particle Physics]], [[Electrostatics]], [[Conservation of Energy]]
+**Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Mass-Energy Equivalence (metodo)|Mass-Energy Equivalence]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]

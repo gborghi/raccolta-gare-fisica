@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2011 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Elettromagnetismo,object/magnet"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2011 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Elettromagnetismo,object/magnet,topic/magnetism,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -53,29 +53,29 @@ Faça três medidas de diâmetro em posições diferentes. Use dois algarismos s
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PARTICO I  Proprietà e dimensioni della busta**
+**PARTE I – PROPRIETÀ E DIMENSIONI DELLA BUSSOLA**
 
-Il kit di prova è composto da: 1  Compass; 2  Magnet in un supporto in plastica; 3  Righello di 15 cm; 4  Trasferitore 180°.
+Il kit sperimentale è composto da: 1 – Bussola; 2 – Magneto incapsulato in un supporto di plastica; 3 – Righello da 15 cm; 4 – Trasportatore angolare di 180°.
 
-a) **Relazione tra l'angolo della ago della compassa e la scala stampata sulla compassa.**
+a) **Relazione tra l'angolo dell'ago della bussola e la scala stampata sulla bussola.**
 
-La compassa ha una scala stampata con lo zero indicato dalla direzione nord (N). Indicando come $A$ il valore letto sulla scala stampata della compassa, determina il rapporto di proporzionalità tra questa e l'angolo $B$ misurato in gradi.
+La bussola presenta una scala stampata con lo zero indicante la direzione nord (N). Indicando con $A$ il valore letto sulla scala stampata della bussola, determina la relazione di proporzionalità tra tale valore e l'angolo $B$ misurato in gradi.
 
-b) **Area della bussola.**
+b) **Area della Bussola.**
 
-Considerando l'area della regione circolare della scala della compassa (vedere la parte trasversale della compassa  fondo), misurare il diametro di questa regione e calcolare la sua area. Indicare i risultati in una tabella del libretto di risposte usando il modello seguente (utilizza $\pi = 3$):
+Considerando l'area della regione circolare della scala della bussola (guarda sul retro della bussola – fondo), misura il diametro di questa regione e calcola la sua area. Indica i risultati in una tabella sul quaderno delle risposte, utilizzando il modello come indicato di seguito (usa $\pi = 3$):
 
-∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙                                                                                                                                                                                                                                                                                                                                                                                                                           
+| Misura | Diametro (cm) | Area (cm²) |
 |--------|--------------|-------------|
 | 1 | | |
 | 2 | | |
 | 3 | | |
 
-Fai tre misure di diametro in posizioni diverse. Utilizzare due numeri significativi per rappresentare il valore dell'area.
+Effettua tre misurazioni del diametro in posizioni diverse. Usa due cifre significative per rappresentare il valore dell'area.
 
 <!--fig:start-->
 ![[_attachments/OBF2011_F3_9o_exp/OBF2011_F3_9o_exp_p2_f1.png]]
-*Componenti del kit: bussola, viste N/S del magnete, riga, goniometro*
+*Componenti del kit: compasso, viste N/S del magnete, riga, goniometro*
 <!--fig:end-->
 
 **Topic:** [[Magnetism]], [[Order-of-Magnitude Estimation]]
@@ -117,7 +117,9 @@ Take three diameter measurements at different positions. Use two significant fig
 **Objects:** [[Magnet (object)|Magnet]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1o-q_NFDAEpqpsavK2Ly5K1ryOGijbz6c/view)
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2011 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Elettromagnetismo,object/magnet"></span>
+
+
+<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2011 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Elettromagnetismo,object/magnet,topic/magnetism,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -160,13 +162,13 @@ Repita o procedimento anterior para as três configurações abaixo (Posições 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PARTICO II  Proprietà di interazione del magnete con la bussola (misurate in direzione perpendicolare all'asse nord-sud)**
+**PARTE II – PROPRIETÀ DELL'INTERAZIONE DEL MAGNETE CON LA BUSSOLA (misure nella direzione perpendicolare all'asse Nord-Sud)**
 
-Metti la compassa su una foglia di carta (pagina della parte II) del libretto di risposte. Non avvicinare il magnete della bussola. Questa deve essere allineata indicando il Nord nella sua posizione. Tracciare una linea perpendicolare all'asse Nord e Sud come indicato nella figura seguente.
+Posiziona la bussola su un foglio di carta (pagina della Parte II) del quaderno delle risposte. Non avvicinare il magnete alla bussola. La bussola dovrà rimanere allineata, indicando il Nord nella sua posizione. Traccia una retta perpendicolare all'asse Nord-Sud come indicato nella figura sottostante.
 
-Appostando il magnete alla compassa, l'ago inizia a girare. Misura la distanza $d$ dal magnete al centro della compassa e l'angolo $\theta$ (angolo in gradi tra l'asse nord e l'ago). Fai 6 misure di 2 cm su 2 dal centro della compassa. Indicare i risultati in una tabella del libretto di risoluzioni utilizzando il modello:
+Avvicinando il magnete alla bussola, l'ago inizia a ruotare. Misura la distanza $d$ tra il magnete e il centro della bussola e l'angolo $\theta$ (angolo in gradi tra l'asse Nord e l'ago). Esegui 6 misurazioni ogni 2 cm a partire dal centro della bussola. Indica i risultati in una tabella sul quaderno delle soluzioni utilizzando il modello:
 
-| Medida | $d$ (cm) | $\theta$ (graus) |
+| Misura | $d$ (cm) | $\theta$ (gradi) |
 |--------|----------|------------------|
 | 1 | | |
 | 2 | | |
@@ -175,17 +177,17 @@ Appostando il magnete alla compassa, l'ago inizia a girare. Misura la distanza $
 | 5 | | |
 | 6 | | |
 
-Ripeti la procedura precedente per le tre configurazioni di seguito (punto 2, 3 e 4). Utilizzare lo stesso montaggio, cambiando solo l'orientamento del magnete come indicato nelle figure. Fai una tavola per ogni posizione.
+Ripeta la procedura precedente per le tre configurazioni sottostanti (posizioni 2, 3 e 4). Utilizzi lo stesso montaggio, cambiando solo l'orientamento del magnete come indicato nelle figure. Crei una tabella per ciascuna posizione.
 
-**Questa:** Sulla base dell'analisi dei risultati ottenuti indicare per le posizioni 3 e 4 quale di esse rappresenta l'attrazione e la repulsione.
+**Domanda:** Sulla base dell'analisi dei risultati ottenuti, indicare, per le posizioni 3 e 4, quale di esse rappresenta l'attrazione e quale la repulsione.
 
 <!--fig:start-->
 ![[_attachments/OBF2011_F3_9o_exp/OBF2011_F3_9o_exp_p3_f2.png]]
-*Compass with N-S axis and perpendicular distance d*
+*Bussola con asse N-S e distanza perpendicolare d*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/OBF2011_F3_9o_exp/OBF2011_F3_9o_exp_p3_f3.png]]
-*Magnet orientations Positions 14 perpendicolare direction*
+*Orientamenti dei magneti Posizioni 1–4 direzione perpendicolare*
 <!--fig:end-->
 
 **Topic:** [[Magnetism]], [[Electromagnetism]]
@@ -196,13 +198,13 @@ Ripeti la procedura precedente per le tre configurazioni di seguito (punto 2, 3 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Part II  Property of the magnetic interaction with the bubble (measured in the direction perpendicular to the North-South axis)**
+PART II – PROPERTIES OF THE MAGNET'S INTERACTION WITH THE COMPASS (measured in the direction perpendicular to the North-South axis)
 
-Place the compass on a sheet of paper (page of Part II) of the answer book. Don't move the magnet to the compass. This one should be aligned with the North in its position. Draw a straight line perpendicular to the north and south axis as shown in the figure below.
+Place the compass on a sheet of paper (the page in Part II) from the answer booklet. Do not bring the magnet close to the compass. The compass should remain aligned, indicating North in its position. Draw a straight line perpendicular to the North-South axis as indicated in the figure below.
 
-As the magnet approaches the compass, the needle begins to spin. Measure the distance $d$ from the magnet to the center of the compass and the angle $\theta$ (angle in degrees between the North axis and the needle). Make six measurements of two by two centimeters from the center of the compass. Enter the results in a table in the resolution book using the model:
+When the magnet is brought closer to the compass, the needle begins to rotate. Measure the distance $d$ from the magnet to the center of the compass and the angle $\theta$ (the angle in degrees between the North axis and the needle). Take 6 measurements at 2-cm intervals starting from the center of the compass. Record the results in a table in the solutions booklet using the template:
 
-| Medida | $d$ (cm) | $\theta$ (graus) |
+| Measure | $d$ (cm) | $\theta$ (degrees) |
 |--------|----------|------------------|
 | 1 | | |
 | 2 | | |
@@ -211,9 +213,9 @@ As the magnet approaches the compass, the needle begins to spin. Measure the dis
 | 5 | | |
 | 6 | | |
 
-Repeat the previous procedure for the three settings below (Sections 2, 3 and 4). Use the same assembly, changing only the orientation of the magnet as shown in the figures. Make a table for each position.
+Repeat the previous procedure for the three configurations below (Positions 2, 3, and 4). Use the same assembly, changing only the orientation of the magnet as indicated in the figures. Create a table for each position.
 
-**Pergunta:** Baseando-se na análise dos resultados obtidos indique para as posições 3 e 4 qual delas representa atração e a repulsão.
+**Question:** Based on the analysis of the results obtained, indicate, for positions 3 and 4, which of them represents attraction and which represents repulsion.
 
 <!--fig:start-->
 ![[_attachments/OBF2011_F3_9o_exp/OBF2011_F3_9o_exp_p3_f2.png]]
@@ -232,7 +234,7 @@ Repeat the previous procedure for the three settings below (Sections 2, 3 and 4)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2011 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Elettromagnetismo,object/magnet"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2011 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Elettromagnetismo,object/magnet,topic/magnetism,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -287,10 +289,14 @@ Repeat the same procedure as in PART II, but in the direction parallel to the No
 ![[_attachments/OBF2011_F3_9o_exp/OBF2011_F3_9o_exp_p4_f4.png]]
 *Magnet orientations Positions 1–4 parallel to N-S axis*
 <!--fig:end-->
+**Topic:** [[Magnetism]], [[Electromagnetism]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]], [[Superposition Principle (metodo)|Superposition Principle]]
+**Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Magnet (object)|Magnet]]
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2011 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Elettromagnetismo"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2011 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Elettromagnetismo,topic/magnetism,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 

@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 2015 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Elettromagnetismo,object/resistor,object/battery,object/galvanometer"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 2015 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Elettromagnetismo,object/resistor,object/battery,object/galvanometer,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -53,29 +53,29 @@ g) Determine el valor de la resistencia $R_e$ que disipa la misma energía por u
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Problema teorico 1**
+**Problema Teorico 1**
 
-Che sia il circuito che viene mostrato nella figura. La fonte fornisce $V_F = 36\,\text{V}$, la resistenza in serie è $R = 1\,\text{k}\Omega$, e le resistenze in parallelo sono $R_B = 1{,}5\,\text{k}\Omega$ e $R_A$ (con un amperimetro in serie con $R_A$).
+Sia il circuito mostrato nella figura. La sorgente fornisce $V_F = 36\,\text{V}$, la resistenza in serie è $R = 1\,\text{k}\Omega$, e le resistenze in parallelo sono $R_B = 1{,}5\,\text{k}\Omega$ e $R_A$ (con un amperometro in serie con $R_A$).
 
-Sapendo che l'ampielitore indica un corrente di $6\,\text{mA}$,
+Sapendo che l'amperometro indica una corrente di $6\,\text{mA}$,
 
-a) Scrivere un'espressione per la resistenza equivalente ($R_P$) del parallelo formato dalle resistenze $R_A$ e $R_B$.
+a) Scriva un'espressione per la resistenza equivalente ($R_P$) del parallelo formato dalle resistenze $R_A$ e $R_B$.
 
-b) Scrivere un'espressione che collega le correnti $i_A$ e $i_B$ che circolano nelle resistenze $R_A$ e $R_B$, rispettivamente, alle resistenze $R_A$ e $R_B$.
+b) Scriva un'espressione che leghi le correnti $i_A$ e $i_B$, che scorrono rispettivamente attraverso le resistenze $R_A$ e $R_B$, alle resistenze $R_A$ e $R_B$.
 
-c) Scrivere l'espressione che collega il corrente $i$ che circola attraverso la fonte con i correnti $i_A$ e $i_B$.
+c) Scriva l'espressione che lega la corrente $i$ che circola attraverso la sorgente alle correnti $i_A$ e $i_B$.
 
-d) Scrivere un rapporto tra le cadute di tensione dei bordi di $R$ e di $R_P$ e la voltazione fornita dalla fonte ($V_F$).
+d) Scriva una relazione tra le cadute di tensione ai morsetti di $R$ e di $R_P$ e la tensione fornita dalla sorgente ($V_F$).
 
-e) A partire dai punti precedenti, determinare il valore della resistenza $R_A$.
+e) A partire dai punti precedenti, determini il valore della resistenza $R_A$.
 
-f) Determina il valore del corrente che circola attraverso la fonte.
+f) Determina il valore della corrente che circola attraverso la sorgente.
 
 g) Determina il valore della resistenza $R_e$ che dissipa la stessa energia per unità di tempo delle tre resistenze del circuito.
 
 <!--fig:start-->
 ![[_attachments/2015_2da_prueba_preparatoria/2015_2da_prueba_preparatoria_p2_f1.png]]
-*Circuito: R=1kΩ serie, RB=1.5kΩ e RA parallel, 36V*
+*Circuito: R=1kΩ in serie, RB=1.5kΩ e RA in parallelo, 36V*
 <!--fig:end-->
 
 **Topic:** [[Circuits]]
@@ -86,29 +86,29 @@ g) Determina il valore della resistenza $R_e$ che dissipa la stessa energia per 
 
 <div class="qlang-split" data-lang="en"></div>
 
-Theoretical problem 1 is theoretical problem 1 is theoretical problem 1 is theoretical problem 1 is theoretical problem 1 is theoretical problem 1 is theoretical problem 1 is theoretical problem 1 is theoretical problem 1 is theoretical problem 1 is theoretical problem 1 is theoretical problem 1 is theoretical problem 1 is theoretical problem 1 is theoretical problem 1 is theoretical problem 1 is theoretical problem 1 is theoretical problem 1 is theoretical problem 1 is theoretical problem 1 is theoretical problem 1 is theoretical problem 1 is theoretical problem 1 is theoretical problem 1 is theoretical problem 1 is theoretical problem 1 is theoretical problem 1 is theoretical problem 1 is theoretical problem 1 is theoretical problem 1 is theoretical problem 1 is theoretical problem 1 is theoretical problem
+**Theoretical Problem 1**
 
-Be the circuit shown in the figure. The source delivers $V_F = 36\,\text{V}$, the serial resistance is $R = 1\,\text{k}\Omega$, and the parallel resistance is $R_B = 1{,}5\,\text{k}\Omega$ and $R_A$ (with a serial ampere with $R_A$).
+Let the circuit be the one shown in the figure. The source delivers $V_F = 36\,\text{V}$, the series resistor is $R = 1\,\text{k}\Omega$, and the parallel resistors are $R_B = 1{,}5\,\text{k}\Omega$ and $R_A$ (with an ammeter in series with $R_A$).
 
-Knowing that the ampere indicates a current of $6\,\text{mA}$,
+Knowing that the ammeter indicates a current of $6\,\text{mA}$,
 
-(a) Write an expression for the equivalent resistance ($R_P$) of the parallel formed by the resistances $R_A$ and $R_B$.
+a) Write an expression for the equivalent resistance ($R_P$) of the parallel combination formed by the resistors $R_A$ and $R_B$.
 
-(b) Write an expression linking the currents $i_A$ and $i_B$ circulating through the resistances $R_A$ and $R_B$, respectively, to the resistances $R_A$ and $R_B$.
+b) Write an expression that relates the currents $i_A$ and $i_B$ flowing through the resistors $R_A$ and $R_B$, respectively, to the resistors $R_A$ and $R_B$.
 
-(c) Write the expression linking the source current $i$ to the current $i_A$ and $i_B$.
+c) Write the expression that relates the current $i$ flowing through the source to the currents $i_A$ and $i_B$.
 
-(d) Write a ratio between the voltage drop to the $R$ and $R_P$ terminals and the voltage delivered by the source ($V_F$).
+d) Write a relationship among the voltage drops across the terminals of $R$ and $R_P$ and the voltage delivered by the source ($V_F$).
 
-(e) From the above points, determine the value of the resistance $R_A$.
+e) Based on the preceding points, determine the value of the resistance $R_A$.
 
-(f) Determine the value of the current flowing through the source.
+f) Determine the value of the current flowing through the source.
 
-(g) Determine the value of the resistance $R_e$ dissipating the same energy per unit time as the three resistors of the circuit.
+g) Determine the value of the resistance $R_e$ that dissipates the same energy per unit time as the three resistances in the circuit.
 
 <!--fig:start-->
 ![[_attachments/2015_2da_prueba_preparatoria/2015_2da_prueba_preparatoria_p2_f1.png]]
-The following is the list of the main components of the engine:
+*Circuit: R=1kΩ in series, RB=1.5kΩ and RA in parallel, 36V*
 <!--fig:end-->
 
 **Topic:** [[Circuits]]
@@ -119,7 +119,7 @@ The following is the list of the main components of the engine:
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 2015 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Elettromagnetismo,object/tank-container"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 2015 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Elettromagnetismo,object/tank-container,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -145,7 +145,7 @@ c) Determine si el termo se rompe.
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Conservation of Energy (metodo)|Conservation of Energy]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/15Z0D401wcgm1VCmCBil7rIs1NEqoO2O7/view)
 
 
@@ -171,7 +171,7 @@ c) Determina se il termostato si rompe.
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Conservation of Energy (metodo)|Conservation of Energy]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/15Z0D401wcgm1VCmCBil7rIs1NEqoO2O7/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -196,12 +196,12 @@ The data:
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Conservation of Energy (metodo)|Conservation of Energy]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/15Z0D401wcgm1VCmCBil7rIs1NEqoO2O7/view)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 2015 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Elettromagnetismo,object/wire"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 2015 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Elettromagnetismo,object/wire,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -283,7 +283,7 @@ Date: magnetic permeability of the vacuum $\mu_0 = 4\pi \times 10^{-7}\,\text{N}
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Argentina 2015 — Quesito 4" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Elettromagnetismo,object/calorimeter"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Argentina 2015 — Quesito 4" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Elettromagnetismo,object/calorimeter,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 

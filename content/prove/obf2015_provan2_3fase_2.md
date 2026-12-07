@@ -10,6 +10,16 @@ pdf: gare di altri paesi/Brasile/OBF215_Provas_3a_Fase/OBF2015_ProvaN2_3fase.pdf
 cluster: Meccanica
 n_problemi: '12'
 tags:
+  - topic/newtonian-mechanics
+  - topic/gravitation
+  - topic/rotational-dynamics
+  - topic/conservation-of-energy
+  - topic/oscillations-e-waves
+  - topic/geometric-optics
+  - topic/thermodynamics
+  - topic/circuits
+  - topic/rigid-body-statics
+  - topic/fluid-mechanics
   - kg/prova
   - anno/2015
   - paese/Brasile

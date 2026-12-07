@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2008 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Ottica"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2008 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Ottica,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="de"></div>
 
@@ -50,7 +50,7 @@ Round 1
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2008 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Ottica"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2008 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Ottica,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="de"></div>
 
@@ -87,7 +87,7 @@ Round two
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2008 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Ottica"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2008 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Ottica,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -330,175 +330,12 @@ Pweinhold@t-online.de
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Torno 3**
-Quando? Molla 2008
-Quando? Inizio 2008
-Quando? A partire da maggio 2007. La data esatta di scadenza per la consegna può essere ottenuta dai vostri insegnanti o trovata sul sito web dell'IPhO.
-Quando? Da settembre alla fine di ottobre 2007.
-Quando? I problemi vengono inviati a tutti i vincitori del primo turno.
-Come? Ancora una volta, sono previsti esami teorici ed esperimentali.
-In preparazione all'IPhO, vengono organizzati seminari sui problemi, specificamente rivolti a domande tipiche dei concorsi olimpici.
-Come? Ora dovete affrontare due esami teorici e due esperimentali. Nel pomeriggio ci sono seminari sui problemi per la preparazione, oltre a escursioni.
-Chi? I 15 migliori del terzo turno.
-Chi? I 50 migliori del secondo turno.
-Chi? Tutti coloro che sono interessati e che, nell'anno scolastico 2007/2008, frequentano una scuola di istruzione generale e sono nati dopo il 30.06.1988.
-Dove? Per il quarto turno i partecipanti sono invitati per una settimana all'IPN di Kiel.
-Dove? Il terzo turno si svolge come un seminario di una settimana. La località non è ancora stata definitivamente stabilita.
-Dove? I problemi vengono risolti come compito a casa. Consegnate il lavoro al vostro insegnante di materia per la correzione.
-Come? Le attività da svolgere sono problemi di fisica teorica ed esperimentale.
-Sono notevolmente più difficili rispetto al primo turno. Si applicano le stesse regole del primo turno.
-Dove? Di nuovo risolvete i problemi a casa. Il vostro lavoro deve raggiungere il coordinatore statale responsabile per la correzione entro il 01 novembre 2007 e verrà nuovamente valutato all'IPN.
-Come? Devono essere risolti quattro problemi provenienti da tutti i settori della fisica.
-Le soluzioni devono essere logicamente complete e non eccessivamente lunghe.
-È consentito utilizzare libri di testo o raccolte di formule, a patto che le fonti siano citate.
-Le formule presenti nei libri di testo comuni non devono essere dimostrate. È consentito soltanto lavoro individuale.
-In particolare, non è permesso utilizzare aiuti o appunti redatti da altri.
-Gli studenti della scuola secondaria di primo grado ricevono un bonus di punti.
+Terzo turno Quando? Primavera 2008 Quando? Inizio 2008 Quando? Da maggio 2007. La scadenza esatta per la consegna si può ottenere dai propri insegnanti oppure si può trovare sul sito web dell'IPhO. Quando? Da settembre alla fine di ottobre 2007. Quando? I problemi vengono inviati a tutti i vincitori del primo turno. Come? Ancora una volta, sono previsti esami teorici ed esperimentali. In preparazione all'IPhO si tengono anche seminari sui problemi, specificamente orientati verso le tipiche domande in stile olimpiade. Come? Ora bisogna lavorare su due esami teorici e due esami esperimentali. Nel pomeriggio si svolgono seminari sui problemi per l'addestramento, oltre a gite. Chi? I 15 migliori del terzo turno. Chi? I 50 migliori del secondo turno. Chi? Tutti coloro che sono interessati e che, durante l'anno scolastico 2007/2008, frequentano una scuola di istruzione generale e sono nati dopo il 30.06.1988. Dove? Per il quarto turno, i partecipanti sono invitati per una settimana all'IPN di Kiel. Dove? Il terzo turno si svolge sotto forma di un seminario della durata di una settimana. La sede non è ancora stata definitivamente decisa. Dove? I problemi vengono risolti come compiti a casa. Si consegna il proprio lavoro a un insegnante della materia affinché lo valuti. Come? I compiti da svolgere sono problemi di fisica teorica ed esperimentale. Sono considerevolmente più difficili che nel primo turno. Valgono le stesse regole del primo turno. Dove? Ancora una volta, si lavora sui problemi a casa. Il proprio lavoro deve pervenire al coordinatore statale responsabile entro il 1° novembre 2007 affinché venga valutato, e sarà esaminato nuovamente all'IPN. Come? Bisogna risolvere quattro problemi riguardanti tutti i settori della fisica. Le soluzioni devono essere logicamente complete e non eccessivamente lunghe. Per risolvere i problemi è consentito usare libri di testo o raccolte di formule, a condizione di citare le fonti. Non è necessario ricavare le formule presenti nei libri di testo comuni. È ammesso solo il lavoro individuale. In particolare, non si possono utilizzare aiuti né testi scritti forniti da altri. Gli studenti della scuola secondaria di primo grado ricevono un bonus di punti. Cosa si può vincere? I cinque più brillanti non solo formano la squadra olimpica, ma con questo turno superano anche la procedura di selezione per la Studienstiftung des deutschen Volkes. Per gli altri olimpionici, oltre a un premio in denaro di 500 euro, ci sono viaggi linguistici e soggiorni presso istituti di ricerca in tutto il mondo. La Deutsche physikalische Gesellschaft assegna inoltre il proprio premio per gli studenti ai membri della squadra. Cosa si può vincere? Tutti i partecipanti ricevono un certificato con una scheda di valutazione. Soprattutto per i giovani talenti, un buon risultato offre l'opportunità di partecipare all'Olimpiade della Scienza dell'Unione Europea (EUSO), una competizione a squadre interamente dedicata alle scienze, alla quale la Germania partecipa solo dal 2003. Cosa si può vincere? Tutti i partecipanti ricevono un certificato con una scheda di valutazione. I 50 migliori ricevono un buono libro e un abbonamento di un anno a una rivista di fisica. Cosa si può vincere? Tutti i partecipanti ricevono un certificato di partecipazione, mentre i vincitori del primo turno ricevono un certificato. L'immagine sulla copertina mostra, per gentile concessione dell'Istituto di Fisica Extraterrestre dell'Università di Kiel, il Solar Electron and Proton Telescope (SEPT), un contributo dell'Università di Kiel alla missione STEREO della NASA. Le sonde gemelle sono destinate a studiare le eruzioni di massa coronale e ad avvertire delle tempeste solari. È mostrata anche una protuberanza solare ripresa l'11 aprile 2003 nell'estremo ultravioletto (304 Angström). Si estende L'idea per il progetto del poster viene da Michael Fruhnert, partecipante al terzo turno del 2007. A oltre 30 diametri terrestri sopra la superficie solare. Indirizzi dei coordinatori regionali I coordinatori regionali coordinano lo svolgimento dei primi due turni nei singoli Länder. Sono i vostri referenti fino al terzo turno. Baden-Württemberg: Werner Frey Landesinstitut für Schulentwicklung Ref. 22 - Frey Rotebühlstraße 131 70197 Stuttgart werner.frey@ls.kv.bwl.de Amburgo: Detlef Kaack Institut für Lehrerfortbildung und Schulentwicklung Felix-Dahn-Straße 3 20357 Amburgo detlef.kaack@li-hamburg.de NRW Detmold: Peter Goldkuhle Bezirksregierung Detmold Fachberatung Physik Leopoldstraße 13-15 32756 Detmold peter.goldkuhle@brdt.nrw.de Saarland: Dr. Doris Simon Theodor-Heuss-Gymnasium Quierschieder Weg 4 66280 Sulzbach doris.simon@web.de Sassonia: Joachim Brucherseifer Wilhelm-Ostwald-Gymnasium Willi-Bredel-Str. 15 04279 Lipsia joachimbrucherseifer@web.de Sassonia-Anhalt: Wolfgang Pannicke Georg-Cantor-Gymnasium Muldestr. 3 06122 Halle wpannicke@gmx.de Schleswig-Holstein: OStD Dr. Harri Heise Norderdamm 20 25746 Heide harri.heise@t-online.de Turingia: StR Harald Ensslen Carl-Zeiss-Gymnasium Erich-Kuithan-Str. 7 07743 Jena h.ensslen@arcor.de NRW Colonia: StD Dieter Stauder Nikolaus-Cusanus-Gymnasium Gotenstr. 50 53175 Bonn DStauder@t-online.de NRW Münster: LRSD Klaus Dingemann Bezirksregierung Münster Albrecht-Thaer-Str. 9 48147 Münster Klaus.Dingemann@bezreg-muenster. nrw.de Renania-Palatinato: StD Beate Schuster Gymnasium Ramstein-Miesenbach Zum Kirchbühl 14 66877 Ramstein-Miesenbach Beate_Schuster@gmx.de NRW Düsseldorf: LRSD Norbert Stirba Bezirksregierung Düsseldorf Fischerstr. 10 40477 Düsseldorf Norbert.stirba@bezreg-duesseldorf. nrw.de Meclemburgo-Pomerania Anteriore: PD Dr. Michael Beyer Institut für Physik Universität Rostock Universitätsplatz 3 18051 Rostock michael.beyer@uni-rostock.de Assia: OStR Erwin Nungeßer Hans-Sachs-Weg 23 64291 Darmstadt
+e.nungesser@medianet-world.de
+Bassa Sassonia: Dr. Klaus Juraschek Felix-Klein-Gymnasium Böttinger Straße 17 37037 Göttingen fkg@goettingen.de Renania Settentrionale-Vestfalia, Arnsberg: LRSD Reinhold Klüter (coordinatore) Bezirksregierung Arnsberg Dezernat 43 Laurentiusstraße 1 59821 Arnsberg reinhold.klueter@bra.nrw.de Baviera: StD Richard Reindl Werdenfels-Gymnasium Wettersteinstraße 30 82467 Garmisch-Patenkirchen rgmrei@t-online.de Berlino: Dr. Ingo Wilken Lise-Meitner-Schule Rudower Str. 184 12351 Berlino ingo.wilken@web.de Brandeburgo: Christian Kaspar Carl-Friedrich-Gauß-Gymnasium Friedrich-Ebert-Str. 52 15234 Frankfurt/Oder chkaspar@web.de Brema: OStR Peter Weinhold Lloyd Gymnasium Grazer Str. 61 27568 Bremerhaven Pweinhold@t-online.de
 
-Cosa si può vincere?
-I cinque partecipanti più brillanti non solo formano la squadra olimpica, ma anche in questa fase superano il processo di selezione per la Fondazione Nazionale Tedesca per lo Studio (Studienstiftung des deutschen Volkes). Per gli altri partecipanti, oltre al premio in denaro di 500 euro, sono previsti viaggi linguistici e soggiorni in istituti di ricerca in tutto il mondo. La Società Tedesca di Fisica (Deutsche physikalische Gesellschaft) assegna inoltre il suo premio per studenti ai membri della squadra.
-
-Cosa si può vincere?
-Tutti i partecipanti ricevono un attestato con una scheda di valutazione.
-
-In particolare per i giovani talenti, un buon risultato offre l'opportunità di partecipare all'Olimpiade Europea della Scienza (EUSO), una gara a squadre in tutte le scienze, alla quale la Germania partecipa soltanto dal 2003.
-
-Cosa si può vincere?
-Tutti i partecipanti ricevono un attestato con una scheda di valutazione.
-
-I cinquanta migliori ricevono un buono per libri e una sottoscrizione annuale a una rivista di fisica.
-
-Cosa si può vincere?
-Tutti i partecipanti ricevono un attestato di partecipazione e i vincitori della prima fase ricevono un ulteriore attestato.
-
-L’immagine in copertina mostra, con il gentile permesso dell'Istituto per la Fisica Spaziale dell'Università di Kiel, il Solar Electron and Proton Telescope (SEPT), un contributo dell'Università di Kiel alla missione NASA STEREO. Le sonde gemelle hanno lo scopo di studiare le eiezioni coronali di massa e di avvisare in anticipo dei tempeste solari. Viene mostrata anche una prominente solare catturata il 11 aprile 2003 nell'estremo ultravioletto (304 Angström). Si estende
-L'idea per il disegno del manifesto proviene da Michael Fruhnert, partecipante alla terza fase del 2007.
-A più di 30 diametri terrestri sopra la superficie solare.
-Indirizzi dei coordinatori statali
-I coordinatori statali si occupano della gestione delle prime due fasi nelle singole regioni federali. Sono il vostro riferimento fino alla terza fase.
-
-Baden-Württemberg:
-Werner Frey
-Landesinstitut für Schulentwicklung
-Ref. 22 - Frey
-Rotebühlstraße 131
-70197 Stoccarda werner.frey@ls.kv.bwl.de
-
-Hamburg:
-Detlef Kaack
-Institut für Lehrerfortbildung und Schulentwicklung
-Felix-Dahn-Straße 3
-20357 Amburgo detlef.kaack@li-hamburg.de
-
-NRW Detmold:
-Peter Goldkuhle
-Bezirksregierung Detmold
-Fachberatung Physik
-Leopoldstraße 13-15
-32756 Detmold peter.goldkuhle@brdt.nrw.de
-
-Saarland:
-Dr. Doris Simon
-Theodor-Heuss-Gymnasium
-Quierschieder Weg 4
-66280 Sulzbach doris.simon@web.de
-
-Sachsen:
-Joachim Brucherseifer
-Wilhelm-Ostwald-Gymnasium
-Willi-Bredel-Str. 15
-04279 Lipsia joachimbrucherseifer@web.de
-
-Sachsen-Anhalt:
-Wolfgang Pannicke
-Georg-Cantor-Gymnasium
-Muldestr. 3
-06122 Halle wpannicke@gmx.de
-
-Schleswig-Holstein:
-OStD Dr. Harri Heise
-Norderdamm 20
-25746 Heide harri.heise@t-online.de
-
-Thüringen:
-StR Harald Ensslen
-Carl-Zeiss-Gymnasium
-Erich-Kuithan-Str. 7
-07743 Jena h.ensslen@arcor.de
-
-NRW Köln:
-StD Dieter Stauder
-Nikolaus-Cusanus-Gymnasium
-Gotenstr. 50
-53175 Bonn
-DStauder@t-online.de
-
-NRW Münster:
-LRSD Klaus Dingemann
-Bezirksregierung Münster
-Albrecht-Thaer-Str. 9
-48147 Münster
-Klaus.Dingemann@bezreg-muenster.nrw.de
-
-Rheinland-Pfalz:
-StD Beate Schuster
-Gymnasium Ramstein-Miesenbach
-Zum Kirchbühl 14
-66877 Ramstein-Miesenbach
-Beate_Schuster@gmx.de
-
-NRW Düsseldorf:
-LRSD Norbert Stirba
-Bezirksregierung Düsseldorf
-Fischerstr. 10
-40477 Düsseldorf
-Norbert.stirba@bezreg-duesseldorf.nrw.de
-Mecklenburg-Vorpommern:
-PD Dr. Michael Beyer
-Istituto di Fisica
-Università di Rostock
-Universitätsplatz 3
-18051 Rostock michael.beyer@uni-rostock.de
-
-Hessen:
-OStR Erwin Nungeßer
-Hans-Sachs-Weg 23
-64291 Darmstadt e.nungesser@medianet-world.de
-
-Niedersachsen:
-Dr. Klaus Juraschek
-Felix-Klein-Gymnasium
-Böttinger Straße 17
-37037 Göttingen fkg@goettingen.de
-
-NRW Arnsberg:
-LRSD Reinhold Klüter (Coordinatore)
-Regione di distretto Arnsberg
-Dipartimento 43
-Laurentiusstraße 1
-59821 Arnsberg reinhold.klueter@bra.nrw.de
-
-Baviera:
-StD Richard Reindl
-Werdenfels-Gymnasium
-Wettersteinstraße 30
-82467 Garmisch-Patenkirchen rgmrei@t-online.de
-
-Berlino:
-Dr. Ingo Wilken
-Lise-Meitner-Schule
-Rudower Str. 184
-12351 Berlino ingo.wilken@web.de
-
-Brandeburgo:
-Christian Kaspar
-Carl-Friedrich-Gauß-Gymnasium
-Friedrich-Ebert-Str. 52
-15234 Frankfurt/Oder chkaspar@web.de
-
-Brema:
-OStR Peter Weinhold
-Lloyd Gymnasium
-Grazer Str. 61
-27568 Bremerhaven
-Pweinhold@t-online.de
+**Topic:** [[Geometric Optics]]
+**Metodi:** [[Ray Tracing (metodo)|Ray Tracing]], [[Snell's Law (metodo)|Snell's Law]], [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1z_4wTG6iLB_4-pXMcPlATBKxy2m_Cef5/view)

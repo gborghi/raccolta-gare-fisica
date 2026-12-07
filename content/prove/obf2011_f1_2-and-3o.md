@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2011 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/gas,object/lens"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2011 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/gas,object/lens,topic/newtonian-mechanics,topic/thermodynamics,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -219,46 +219,14 @@ De acordo com o texto e seus conhecimentos sobre ótica geométrica é correto a
 
 Il corpo umano e la fisica
 
-Le domande 01-04 riguardano il testo seguente:
-Le Parkour salta dall'anonimato e cade alle grazie dei giovani avventurieri.
-Se avete mai visto un uomo scalare muri o torri elettriche potrebbe non essere un ladro, un picchiatore o
-semplicemente un pazzo senza amore per la vita. In realtà questo ragazzo può essere un amante di Le
-Parkour, la nuova febbre tra gli esercizi. Le Parkour significa "Il percorso" e ha questo
-nome in francese perché il suo creatore è di lì. David Belle ha ereditato dal padre e dal nonno pompieri la passione
-per avventura e situazioni di apparente pericolo. Da allora è diventato uno sport e un mezzo per guadagnare
-La vita. Un altro pioniere di questa attività, Sébastien Foucan, ha recitato in una scena incredibile all'apertura del
-007 - Casino Royale, 2006. È stato assunto dalla produzione per la scena introduttiva del film. A
-Il suo ruolo era quello di fuggire dall'agente James Bond. Sono sei minuti di salti, pull e voli
-che si alza fino a un grattacielo in costruzione. La premessa di base di Le Parkour è:
-dimenticare che ci sono ostacoli davanti a voi. In teoria, questa avventura non ha limiti. Non importa se il
-un ostacolo è un tronco di un metro o un edificio di cinque piani. Se è nel suo
-In questo modo, devi sapere come superarlo.
-Il progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di progetto di
+Le domande da 01 a 04 si riferiscono al testo seguente: Il parkour esce dall'anonimato e conquista il favore dei giovani avventurieri. Se hai già visto un tizio arrampicarsi su muri o torri elettriche, potrebbe non essere un ladro, un writer o semplicemente un pazzo che non tiene alla propria vita. In realtà, quel ragazzo potrebbe essere un appassionato di parkour, la nuova moda tra chi pratica esercizio fisico. Parkour significa "Il Percorso" e ha questo nome in francese perché il suo creatore è originario della Francia. David Belle ha ereditato dal padre e dal nonno, entrambi vigili del fuoco, la passione per l'avventura e per le situazioni di apparente pericolo. Da lì ha trasformato tutto ciò in uno sport e in un mezzo di sostentamento. Un altro pioniere di questa attività, Sébastien Foucan, ha recitato in una scena incredibile all'apertura del film 007 - Casino Royale del 2006. La produzione lo ha ingaggiato per la scena introduttiva del lungometraggio. Il compito del suo personaggio era fuggire dall'agente James Bond. Sono sei minuti di salti, trazioni e voli, durante i quali sale persino su una gru di un grattacielo in costruzione. Il presupposto di base del parkour è dimenticare che davanti a te ci sono degli ostacoli. In teoria, questa avventura non ha limiti. Non importa se l'ostacolo è un tronco d'albero alto un metro o un edificio di cinque piani. Se si trova sul tuo percorso, devi sapere come superarlo. http://www.abril.com.br/noticia/diversao/no_250823.shtml (feb/2011)
 
-Leggi attentamente le istruzioni qui sotto:
-01) Questo test è rivolto esclusivamente agli studenti della seconda e terza elementare. Lei
-contiene trenta domande.
-02) I secondari devono scegliere liberamente 20 domande da risolvere.
-03) I studenti del terzo anno devono scegliere anche 20 domande da risolvere,
-a meno che non siano state poste le domande 01, 02, 03, 04 e 05.
-04) Ogni domanda contiene cinque alternative, di cui solo una è corretta.
-05) L'alternativa ritenuta corretta deve essere indicata nella scheda delle risposte.
-06) La scheda di risposte con l'identificazione del studente si trova all'ultima pagina
-di questo libro e deve essere consegnato alla fine della prova.
-07) La durata di questo esame è di quattro ore e il partecipante deve rimanere in sala per il
-almeno 90 minuti.
-09) È vietato l'uso di qualsiasi tipo di calcolatore e di cellulare.
+LEGGETE ATTENTAMENTE LE ISTRUZIONI SOTTO INDICATE: 01) Questa prova è destinata esclusivamente agli studenti degli anni 2º e 3º della scuola secondaria di secondo grado. Contiene trenta domande. 02) Gli studenti dell'anno 2º devono scegliere liberamente venti domande da risolvere. 03) Anche gli studenti dell'anno 3º devono scegliere venti domande da risolvere, ad eccezione delle domande 01, 02, 03, 04 e 05. 04) Ogni domanda contiene cinque opzioni, di cui solo una è corretta. 05) L'opzione ritenuta corretta deve essere segnata sul Foglio delle Risposte. 06) Il Foglio delle Risposte con l'identificazione dello studente si trova nell'ultima pagina di questo quaderno e dovrà essere consegnato al termine della prova. 07) La durata di questa prova è di quattro ore; lo studente dovrà rimanere in aula per almeno novanta minuti. 09) È vietato l'uso di qualsiasi tipo di calcolatrice e di telefoni cellulari.
 
-Utilizzare quando necessario:
-$g = 10\ \text{m/s}^2$ (accelerazione gravitazionale locale)
-$\pi = 3$; 1 cal = 4,2 J
-Fase 1
-Prova per studenti di seconda e terza
+Usa quando necessario: $g = 10\ \text{m/s}^2$ (accelerazione di gravità locale) $\pi = 3$; 1 cal = 4,2 J 1ª fase Prova per gli alunni degli anni 2º e 3º
 
-01) In un salto verticale il tibia umano è in grado di sopportare un impatto di 130 volte il peso di un adulto
-de 75 kg. Salta da una altezza $h$ e la giunzione del ginocchio viene compressa di 1 cm quando raggiunge il suolo.
-Per che l'atleta si ferma completamente al suolo senza fratturare la tibia, deve rallentare la velocità di
-un tasso di ($g$ è l'accelerazione gravitazionale locale):
+01) In un salto verticale, la tibia umana è in grado di sopportare un impatto pari a 130 volte il peso di un adulto.
+di 75 kg. Saltando da un'altezza $h$, all'impatto col suolo l'articolazione del ginocchio viene compressa di 1 cm. Affinché l'atleta si fermi completamente all'impatto col suolo senza fratturarsi la tibia, deve decelerare a una velocità pari a ($g$ è l'accelerazione di gravità locale):
 
 (a) $g$
 
@@ -269,7 +237,7 @@ un tasso di ($g$ è l'accelerazione gravitazionale locale):
 (d) $130g$
 (e) $150g$
 
-02) La massima altezza di un salto per evitare che l'atleta abbia la tibia fratturata è approssimativamente:
+02) L'altezza massima di un salto affinché l'atleta non abbia la tibia fratturata è approssimativamente:
 
 - **A.** 1,10 m
 - **B.** 1,30 m
@@ -279,7 +247,7 @@ un tasso di ($g$ è l'accelerazione gravitazionale locale):
 
 (e) 2,60 m
 
-03) La velocità con cui l'atleta raggiunge il suolo è approssimativamente:
+03) La velocità con cui l'atleta tocca il suolo è approssimativamente:
 
 - **A.** 5,0 m/s
 - **B.** 8,2 m/s
@@ -289,8 +257,8 @@ un tasso di ($g$ è l'accelerazione gravitazionale locale):
 
 (e) 12,5 m/s
 
-04) Il tempo necessario per fermare completamente l'atleta dopo aver raggiunto il suolo in migliaia di
-secondo (ms) è:
+04) Il tempo necessario affinché l'atleta si fermi completamente dopo aver toccato il suolo, in millesimi di
+Il secondo (ms) è:
 
 - **A.** 1,35 ms
 - **B.** 1,82 ms
@@ -298,10 +266,8 @@ secondo (ms) è:
 - **D.** 2,75 ms
 - **E.** 3,85 ms
 
-05) Le vittime di paralisi cerebrale o lesioni alla colonna vertebrale hanno bisogno di fisioterapia per migliorare la qualità
-di vita. Tale lavoro viene svolto all'interno dell'acqua per richiedere meno sforzo al paziente. Il rapporto tra
-La ricerca è stata condotta in un corpo che si trova al 75% fuori dall'acqua.
-Distanza $d$ verticale è (considerate: dove $\rho_a$ è la densità dell'acqua e $\rho_c$ la densità del corpo):
+05) Le vittime di paralisi cerebrale o di lesioni della colonna vertebrale necessitano di fisioterapia per migliorare la qualità
+di vita. Tale lavoro viene svolto sott'acqua per richiedere uno sforzo minore al paziente. Il rapporto tra il lavoro svolto sott'acqua e quello svolto fuori dall'acqua, per un corpo che si trova per il 75% fuori dall'acqua e che si sposta di una distanza $d$ in verticale, è (si consideri: dove $\rho_a$ è la densità dell'acqua e $\rho_c$ è la densità del corpo):
 
 (a) $1-\dfrac{\rho_a}{\rho_c}$
 
@@ -313,28 +279,22 @@ Distanza $d$ verticale è (considerate: dove $\rho_a$ è la densità dell'acqua 
 
 (e) $1-\dfrac{\rho_a}{5\rho_c}$
 
-Le domande 06-08 riguardano il testo seguente:
-Un studente interessato a studiare la fisica del corpo umano ha elaborato il seguente:
-un esperimento per simulare il funzionamento del polmone umano. Per questo ha usato una
-bottiglia pet (senza fondo), canne di liquido e vesciche (vedi figura accanto). A
-la vescica bloccata al fondo della bottiglia fa il ruolo del diaframma, che varia la pressione
-interno del sistema quando si estende. Così l'aria esterna entra attraverso il naso e
-inflamazione della vescica interna (polmoni).
+Le domande da 06 a 08 si riferiscono al testo seguente: uno studente interessato a studiare la fisica del corpo umano ha ideato il seguente esperimento per simulare il funzionamento del polmone umano. A tal fine ha utilizzato una bottiglia di plastica PET (senza fondo), cannucce per bibite e palloncini (vedi la figura accanto). Il palloncino fissato al fondo della bottiglia svolge il ruolo del diaframma, il quale, quando viene teso, fa variare la pressione interna del sistema. In questo modo, l'aria esterna entra attraverso la cannuccia (il naso) e gonfia il palloncino interno (i polmoni).
 
-06) Riguardo al testo e alla figura sopra riportata, è corretto affermare che:
-(a) Quando si estende la vescica al fondo del bicchiere la pressione all'interno dei polmoni
-se si eguagliano le pressioni esterne.
-(b) L'aria contenuta nella bottiglia è inizialmente sotto pressione inferiore a quella del
-- esterno.
-(c) Aumentando il volume del sistema, si riduce la pressione all'interno dei
-Pumi.
-(d) Per far infilare i polmoni è necessario che la pressione interna del sistema
-aumentare.
-(e) La quantità di gas nei polmoni non è costante anche se
-non allungando la vescica, perché la canna è aperta.
+06) Riguardo al testo e alla figura sopra riportati, è corretto affermare che:
+(a) Quando allunghiamo il palloncino sul fondo della bottiglia, la pressione all'interno dei "polmoni"
+Se è uguale alla pressione esterna.
+(b) Inizialmente, l'aria racchiusa nella bottiglia è a una pressione inferiore alla pressione
+esterna.
+(c) Aumentando il volume del sistema, riduciamo la pressione all'interno dei
+“pulmões”.
+(d) Affinché i "polmoni" si gonfino, è necessario che la pressione interna del sistema
+aumento.
+(e) Anche la quantità di gas all'interno dei "polmoni" non rimane costante.
+Senza gonfiare il palloncino, poiché la cannuccia è aperta.
 
-07) Considerando che all' estensione della urina il volume del sistema è aumentato del 20% e che la
-se la temperatura è stata mantenuta costante nel processo, la variazione di pressione all'interno del sistema è:
+07) Considerando che, allungando il palloncino, il sistema vede il proprio volume aumentare del 20% e che la
+Se la temperatura è rimasta costante nel processo, la variazione di pressione all'interno del sistema è:
 
 - **A.** $\dfrac{P_0}{5}$
 - **B.** $\dfrac{2}{5}P_0$
@@ -342,10 +302,8 @@ se la temperatura è stata mantenuta costante nel processo, la variazione di pre
 - **D.** $\dfrac{5}{6}P_0$
 - **E.** $\dfrac{P_0}{6}$
 
-08) In un'ispirazione/espirazione forzata si scambiano 4,5 litri di aria con l'ambiente. Ma il polmone non
-è completamente vuoto. C'è sempre un volume di aria residua di circa 1,5 litri. Se a
-la polmonaria potrebbe espandersi al pari del polmone umano, aumentando il tasso di
-della quantità di aria all'interno della vescica sarebbe:
+08) In un'inspirazione/espirazione forzata, scambiamo 4,5 litri di aria con l'ambiente. Tuttavia il polmone non mai
+È completamente vuoto. C'è sempre un volume d'aria residuo di circa 1,5 litri. Se il palloncino potesse espandere il proprio volume nella stessa proporzione del polmone umano, l'aumento percentuale della quantità d'aria all'interno del palloncino sarebbe:
 
 (a) 100%
 
@@ -357,14 +315,9 @@ della quantità di aria all'interno della vescica sarebbe:
 
 (e) 230%
 
-Le domande del 9 al 11 si riferiscono al testo seguente.
-Quando si incontrano avvisi di "Cortezza, tensione elevata", la testa del visore illustrata nel messaggio rende chiaro che
-rischiare la vita che corriamo. Il rischio non è legato alla tensione, ma al corrente che
-attraversa il corpo. Nella gamma 1 a 5 mA ($\text{mA} = 10^{-3}\ \text{A}$) è già possibile sentire la corrente attraverso il corpo, con 10
-Cominciamo a sentire dolore. Quando si fa un colpo di 1000 V, la corrente di 100 mA che attraversa il
-il corpo oltre al dolore è in grado di causare terribili contrazioni muscolari, ma un colpo di 5000 V è fatale.
+Le domande da 09 a 11 si riferiscono al testo seguente. Quando ci imbattiamo in avvisi del tipo "Attenzione, alta tensione", il teschio disegnato sull'avviso rende chiaro il pericolo mortale che corriamo. Tuttavia, il rischio non è legato alla tensione, bensì alla corrente che attraversa il corpo. Nella fascia da 1 a 5 mA ($\text{mA} = 10^{-3}\ \text{A}$) si riesce già a percepire la corrente che attraversa il corpo; con 10 mA iniziamo a provare dolore. Quando subiamo una scossa di 1000 V, la corrente di 100 mA che attraversa il corpo, oltre a causare dolore, può provocare terribili contrazioni muscolari; tuttavia, una scossa di 5000 V è fatale.
 
-09) Secondo il testo, il corrente che può portare un essere umano alla morte è:
+09) Secondo il testo, la corrente in grado di causare la morte di un essere umano è:
 
 - **A.** 150 mA
 - **B.** 200 mA
@@ -372,18 +325,17 @@ il corpo oltre al dolore è in grado di causare terribili contrazioni muscolari,
 - **D.** 300 mA
 - **E.** 500 mA
 
-10) Nonostante il corrente elettrica attraversino tutto il corpo causando danni agli organi, le estremità di
-una persona (mani sono piedi) sono le parti del corpo visibilmente più danneggiate durante l'elettrocussone.
-Questo è dovuto al fatto che:
-La potenza dissipata è maggiore nelle estremità, causando bruciori più gravi.
-La corrente è scarsa all'interno del corpo umano.
-Le estremità del corpo hanno una capacità termico inferiore e, di conseguenza, soffrono di più.
-variazione della temperatura.
-(d) Le mani e i piedi sono responsabili di chiudere il circuito, il corrente entra attraverso le mani e arriva a
+10) Nonostante la corrente elettrica attraversi tutto il corpo causando danni agli organi, le estremità di
+Le mani e i piedi sono le parti del corpo visibilmente più danneggiate durante l'elettrocuzione. Ciò è dovuto al fatto che:
+- **A.** La potenza dissipata è maggiore alle estremità, causando ustioni più gravi.
+- **B.** La corrente è trascurabile all'interno del corpo umano.
+- **C.** Le estremità del corpo hanno una capacità termica inferiore e, di conseguenza, subiranno un maggiore
+variazione di temperatura.
+(d) Le mani e i piedi sono responsabili di chiudere il circuito; la corrente entra attraverso le mani e arriva a
 terra attraverso i piedi.
-(e) Quando si chiude il circuito, le mani e i piedi vengono attraversati da un corrente maggiore causando maggiore danno.
+(e) Chiudendo il circuito, le mani e i piedi vengono attraversati da una corrente maggiore, causando danni maggiori.
 
-11) La potenza dissipata dal corpo umano in un shock mortale è:
+11) La potenza dissipata dal corpo umano in una scossa fatale è:
 
 - **A.** 500 W
 - **B.** 1000 W
@@ -391,16 +343,9 @@ terra attraverso i piedi.
 - **D.** 2000 W
 - **E.** 2500 W
 
-12) La catarata è una patologia dell'occhio che consiste nell'opacità parziale o totale del cristalino o del suo
-capsula. Può essere causata da diversi fattori, tra cui trauma, età, diabete mellitus, uveite,
-uso di farmaci, ecc. Si presenta tipicamente come un'oscurità visiva progressiva che può
-portare la cecità o la vista subnormale. (http://pt.wikipedia.org/wiki/Catarata fev/201). È molto comune che
-sviluppo di catarata negli anziani, con la necessità di interventi chirurgici. In fase di sviluppo iniziale
-La crescita della lente (cristallina) può essere aumentata causando
-La lente può essere ridotta in modo che la sua oscurità sia ridotta.
-la percezione del blu.
-In base al testo e alle sue conoscenze in ottica geometrica è corretto affermare che:
-(a) La catena
+12) "La cataratta è una patologia degli occhi che consiste nell'opacità parziale o totale del cristallino o del suo
+Capsula. Può essere scatenata da vari fattori, come trauma, età, diabete mellito, uveite, uso di farmaci, ecc. Tipicamente si presenta come offuscamento visivo progressivo che può portare alla cecità o a una visione subnormale.” (http://pt.wikipedia.org/wiki/Catarata fev/201). È molto comune lo sviluppo di cataratta negli anziani, ed è necessario un intervento chirurgico. Nello sviluppo iniziale della cataratta legata all'età, l'ingrandimento delle lenti (cristallino) può aumentare, causando miopia; l'ingiallimento graduale e l'aumento dell'opacità del cristallino possono provocare una riduzione della percezione del blu. Secondo il testo e le proprie conoscenze di ottica geometrica, è corretto affermare che:
+(a) A cata
 
 **Topic:** [[Newtonian Mechanics]], [[Thermodynamics]], [[Circuits]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
@@ -410,33 +355,18 @@ In base al testo e alle sue conoscenze in ottica geometrica è corretto affermar
 
 <div class="qlang-split" data-lang="en"></div>
 
-**contains thirty questions**
+Contains thirty questions
 
-THE HUMAN BODY AND PHYSICS
+The Human Body and Physics
 
-Questions 01 to 04 refer to the text below:
-Le Parkour jumps from anonymity and falls into the graces of young adventurers.
-If you have ever seen a guy climbing walls or electrical towers, he may not be a thief, a graffiti artist, or simply a crazy person who has no love for life. In fact, this young man may be a lover of Le Parkour, the new craze among exercise practitioners. Le Parkour means "The Course" and has this name in French because its creator comes from there. David Belle inherited from his father and grandfather, both firefighters, a passion for adventure and situations of apparent danger. From there, he turned this into a sport and a way to earn a living. Another pioneer of this activity, Sébastien Foucan, starred in an incredible scene in the opening of the 2006 film 007 - Casino Royale. He was hired by the production for the film's introduction scene. His character's job was to flee from agent James Bond. There are six minutes of jumps, pulls, and flights in which he even climbs onto a crane of a skyscraper under construction. The basic premise of Le Parkour is to forget that there are obstacles in front of you. In theory, this adventure has no limits. It doesn't matter if the obstacle is a one-meter tree trunk or a five-story building. If it is in your path, you have to know how to overcome it.
-http://www.abril.com.br/noticia/diversao/no_250823.shtml (Feb/2011)
+Questions 01 to 04 refer to the text below: Le Parkour emerges from obscurity and wins the favor of young adventurers. If you have ever seen someone scaling walls or power poles, that person may not be a thief, a graffiti artist, or simply a madman with no regard for his own life. In fact, this young man may be a lover of Le Parkour, the new craze among people who exercise. Le Parkour means "The Course," and it has this name in French because its creator is from France. David Belle inherited from his father and grandfather—both firefighters—a passion for adventure and for situations that appear dangerous. From there, he turned it into a sport and a means of making a living. Another pioneer of this activity, Sébastien Foucan, starred in an incredible scene at the opening of the 2006 film 007 - Casino Royale. He was hired by the production for the film's opening scene. His character's task was to escape from Agent James Bond. It is six minutes of jumps, pulls, and flights in which he even climbs up a crane on a skyscraper under construction. The basic premise of Le Parkour is to forget that there are obstacles in front of you. In theory, this adventure has no limits. It doesn't matter whether the obstacle is a one-meter tree trunk or a five-story building. If it is in your path, you have to know how to get over it. http://www.abril.com.br/noticia/diversao/no_250823.shtml (Feb/2011)
 
-READ CAREFULLY THE INSTRUCTIONS BELOW:
-01) This exam is intended exclusively for students in the 2nd and 3rd years of high school. It contains thirty questions.
-02) Students in the 2nd year must freely choose twenty questions to solve.
-03) Students in the 3rd year must also choose twenty questions to solve, except for questions 01, 02, 03, 04 and 05.
-04) Each question contains five alternatives, of which only one is correct.
-05) The alternative judged correct must be marked on the Answer Sheet.
-06) The Answer Sheet with the student's identification is on the last page of this booklet and must be handed in at the end of the exam.
-07) The duration of this exam is four hours, and the student must remain in the room for at least ninety minutes.
-09) The use of any type of calculators and cell phones is prohibited.
+READ THE INSTRUCTIONS BELOW CAREFULLY: 01) This exam is intended exclusively for students in 2º and 3º years of secondary education. It contains thirty questions. 02) Students in the 2º year must freely choose twenty questions to answer. 03) Students in the 3º year must also choose twenty questions to answer, excluding questions 01, 02, 03, 04, and 05. 04) Each question has five options, of which only one is correct. 05) The option deemed correct must be marked on the Answer Sheet. 06) The Answer Sheet with the student's identification is on the last page of this booklet and must be submitted at the end of the exam. 07) This exam lasts four hours, and the student must remain in the room for at least ninety minutes. 09) The use of any type of calculator or mobile phone is prohibited.
 
-Use when necessary:
-$g = 10\ \text{m/s}^2$ (local gravitational acceleration)
-$\pi = 3$; 1 cal = 4.2 J
-1st phase
-Exam for students in the 2nd and 3rd years
+When necessary: $g = 10\ \text{m/s}^2$ (local gravitational acceleration) $\pi = 3$; 1 cal = 4.2 J 1st Phase Test for students in 2º and 3º years
 
-01) In a vertical jump the human tibia is capable of withstanding an impact of 130 times the weight of a 75 kg adult. When jumping from a height $h$ the knee joint is compressed by 1 cm when reaching the ground.
-In order for the athlete to stop completely upon reaching the ground without fracturing the tibia, they must decelerate at a rate of ($g$ is the local gravitational acceleration):
+01) In a vertical jump, the human tibia can withstand an impact equivalent to 130 times an adult's body weight.
+of 75 kg. When jumping from a height of $h$, the knee joint is compressed by 1 cm upon landing. For the athlete to come to a complete stop upon landing without fracturing the tibia, they must decelerate at a rate of ($g$ is the local acceleration due to gravity):
 
 (a) $g$
 
@@ -447,27 +377,28 @@ In order for the athlete to stop completely upon reaching the ground without fra
 (d) $130g$
 (e) $150g$
 
-02) The maximum height of a jump so that the athlete does not have a fractured tibia is approximately:
+02) The maximum jump height at which the athlete will not suffer a tibial fracture is approximately:
 
-- **A.** 1.10 m
-- **B.** 1.30 m
-- **C.** 1.50 m
+- **A.** 1,10 m
+- **B.** 1,30 m
+- **C.** 1,50 m
 
-(d) 1.75 m
+(d) 1,75 m
 
-(e) 2.60 m
+(e) 2,60 m
 
-03) The speed at which the athlete reaches the ground is approximately:
+03) The speed at which the athlete hits the ground is approximately:
 
-- **A.** 5.0 m/s
-- **B.** 8.2 m/s
-- **C.** 10.4 m/s
+- **A.** 5,0 m/s
+- **B.** 8,2 m/s
+- **C.** 10,4 m/s
 
-(d) 11.0 m/s
+(d) 11,0 m/s
 
-(e) 12.5 m/s
+(e) 12,5 m/s
 
-04) The time required for the athlete to stop completely after reaching the ground in milliseconds (ms) is:
+04) The time required for the athlete to come to a complete stop after landing, in thousandths of
+Second (ms) is:
 
 - **A.** 1.35 ms
 - **B.** 1.82 ms
@@ -475,7 +406,8 @@ In order for the athlete to stop completely upon reaching the ground without fra
 - **D.** 2.75 ms
 - **E.** 3.85 ms
 
-05) Victims of cerebral palsy or spinal injury need physiotherapy to improve their quality of life. Such work is performed in water to require less effort from the patient. The ratio between the work performed inside and outside the water for a body that is 75% out of the water to move a distance $d$ vertically is (consider: where $\rho_a$ is the density of water and $\rho_c$ the density of the body):
+05) Victims of cerebral palsy or spinal cord injury need physiotherapy to improve quality
+of life. Such work is performed in water to require less effort from the patient. The ratio of the work done in water to that done out of water, for a body that is 75% out of the water to move a distance $d$ vertically, is (consider: where $\rho_a$ is the density of water and $\rho_c$ is the density of the body):
 
 (a) $1-\dfrac{\rho_a}{\rho_c}$
 
@@ -487,18 +419,22 @@ In order for the athlete to stop completely upon reaching the ground without fra
 
 (e) $1-\dfrac{\rho_a}{5\rho_c}$
 
-Questions 06 to 08 refer to the text below
-A student interested in studying the physics of the human body set up the following experiment to simulate the functioning of the human lung. For this, he used a pet bottle (without a bottom), soda straws and balloons (see figure beside). The balloon attached to the bottom of the bottle plays the role of the diaphragm, which varies the internal pressure of the system when stretched. Thus the external air enters through the straw (nose) and inflates the internal balloon (lungs).
+Questions 6 to 8 refer to the text below. A student interested in studying the physics of the human body devised the following experiment to simulate the functioning of the human lung. To do this, they used a PET bottle (without a bottom), soda straws, and balloons (see the figure beside). The balloon attached to the bottom of the bottle acts as the diaphragm; when stretched, it changes the internal pressure of the system. Thus, outside air enters through the straw (the nose) and inflates the inner balloon (the lungs).
 
 06) Regarding the text and the figure above, it is correct to state that:
-(a) When we stretch the balloon at the bottom of the bottle, the pressure inside the "lungs" becomes equal to the external pressure.
-(b) Initially, the air trapped in the bottle is at a pressure lower than the external pressure.
+(a) When we stretch the balloon at the bottom of the bottle, the pressure inside the “lungs”
+It equals the external pressure.
+(b) Initially, the air trapped in the bottle is at a pressure lower than the pressure
+external.
 (c) When we increase the volume of the system, we decrease the pressure inside the
-"lungs".
-(d) For the "lungs" to inflate, the internal pressure of the system must increase.
-(e) The amount of gas inside the "lungs" does not remain constant even without stretching the balloon, because the straw is open.
+“lungs”.
+(d) For the "lungs" to inflate, the internal pressure of the system must
+Increase.
+(e) The amount of gas inside the "lungs" does not remain constant even so
+Without stretching the balloon, since the straw is open.
 
-07) Considering that when the balloon is stretched the system has its volume increased by 20% and that the temperature remained constant during the process, the pressure variation inside the system is:
+07) Considering that when the balloon is stretched, the volume of the system increases by 20% and that the
+If the temperature remained constant during the process, the pressure variation within the system is:
 
 - **A.** $\dfrac{P_0}{5}$
 - **B.** $\dfrac{2}{5}P_0$
@@ -506,7 +442,8 @@ A student interested in studying the physics of the human body set up the follow
 - **D.** $\dfrac{5}{6}P_0$
 - **E.** $\dfrac{P_0}{6}$
 
-08) In a forced inspiration/expiration we exchange 4.5 liters of air with the environment. However, the lung is never completely empty. There is always a residual volume of air, of approximately 1.5 liters. If the balloon could expand its volume in the same proportion as the human lung, the percentage increase in the amount of air inside the balloon would be:
+08) During a forced inhalation/exhalation, we exchange 4.5 liters of air with the environment. However, the lung never
+It is completely empty. There is always a residual volume of air of approximately 1.5 litres. If the balloon could expand its volume in the same proportion as the human lung, the percentage increase in the amount of air inside the balloon would be:
 
 (a) 100%
 
@@ -518,10 +455,9 @@ A student interested in studying the physics of the human body set up the follow
 
 (e) 230%
 
-Questions 09 to 11 refer to the text below.
-When we come across warnings of "Caution, high voltage", the skull drawn on the warning makes clear the risk to life that we run. However, the risk is not related to the voltage, but rather to the current that passes through the body. In the range 1 to 5 mA ($\text{mA} = 10^{-3}\ \text{A}$) it is already possible to feel the current through the body, at 10 mA we begin to feel pain. When we receive a shock of 1000 V, the current of 100 mA that passes through the body, besides pain, is capable of causing terrible muscle contractions, however a shock of 5000 V is fatal.
+Questions 9 to 11 refer to the text below. When we come across "Caution: High Voltage" warnings, the skull drawn on the warning makes clear the life-threatening risk we face. However, the risk is not associated with voltage but rather with the current passing through the body. In the range of 1 to 5 mA ($\text{mA} = 10^{-3}\ \text{A}$), the current can already be felt through the body; at 10 mA, we begin to feel pain. When we receive a 1000 V shock, the 100 mA current passing through the body can, in addition to causing pain, produce terrible muscle contractions; however, a 5000 V shock is fatal.
 
-09) According to the text, the current capable of leading a human being to death is:
+09) According to the text, the current capable of causing a human being's death is:
 
 - **A.** 150 mA
 - **B.** 200 mA
@@ -529,15 +465,17 @@ When we come across warnings of "Caution, high voltage", the skull drawn on the 
 - **D.** 300 mA
 - **E.** 500 mA
 
-10) Although the electric current passes through the entire body causing damage to the organs, the extremities of a person (hands and feet) are the visibly most damaged parts of the body during electrocution.
-This is due to the fact that:
-- **A.** The dissipated power is greater at the extremities, causing more serious burns.
-- **B.** The current is negligible in the interior of the human body.
-- **C.** The extremities of the body have lower heat capacity, and consequently will suffer greater temperature variation.
-(d) Hands and feet are responsible for closing the circuit, the current enters through the hands and reaches the ground through the feet.
-(e) When closing the circuit, hands and feet are crossed by a greater current causing greater damage.
+10) Although the electric current passes through the entire body, causing damage to the organs, the extremities of
+A person's hands and feet are the parts of the body most visibly damaged during electrocution. This is because:
+- **A.** The dissipated power is greater at the ends, causing more severe burns.
+- **B.** The current is negligible inside the human body.
+- **C.** The extremities of the body have a lower heat capacity and, consequently, will undergo greater
+temperature variation.
+(d) Hands and feet are responsible for closing the circuit; the current enters through the hands and reaches
+Earth through the feet.
+(e) When the circuit is closed, a larger current passes through the hands and feet, causing greater damage.
 
-11) The power dissipated by the human body in a fatal shock is:
+11) The power dissipated by the human body during a fatal electric shock is:
 
 - **A.** 500 W
 - **B.** 1000 W
@@ -545,6 +483,12 @@ This is due to the fact that:
 - **D.** 2000 W
 - **E.** 2500 W
 
-12) "Cataract is an eye pathology that consists of partial or total opacity of the lens or its capsule. It can be triggered by various factors, such as trauma, age, Diabetes mellitus, uveitis, use of medications, etc. It typically presents as progressive visual blurring that can lead to blindness or subnormal vision." (http://pt.wikipedia.org/wiki/Catarata Feb/201). The development of cataract is very common in the elderly, requiring surgical intervention. In the initial development of age-related cataract, the magnification of the lenses (crystalline lens) may be increased, causing myopia; the gradual yellowing and increased opacity of the lens can cause reduced perception of blue.
-According to the text and your knowledge of geometric optics, it is correct to state that:
-(a) The cata
+12) "Cataract is an eye disorder characterized by partial or total opacity of the lens or of its
+Capsule. It can be triggered by various factors, such as trauma, age, diabetes mellitus, uveitis, medication use, etc. It typically presents as progressive blurred vision that can lead to blindness or subnormal vision." (http://pt.wikipedia.org/wiki/Catarata fev/201). Cataract development is very common in the elderly, and surgical intervention is required. In the early stages of age-related cataract, the magnification produced by the lens (crystalline lens) may increase, causing myopia; the gradual yellowing and increased opacity of the lens may result in reduced perception of blue. According to the text and your knowledge of geometrical optics, it is correct to state that:
+(a) A cata
+
+**Topic:** [[Newtonian Mechanics]], [[Thermodynamics]], [[Circuits]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Gas (object)|Gas]], [[Lens (object)|Lens]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/18xCGuWrqKjDFR2sHO0is_P-tjChw3UtS/view)

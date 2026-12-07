@@ -74,49 +74,54 @@ b) Use your tool to roughly estimate the distance between two adjacent antinodes
 
 **Levitazione acustica (20 punti)**
 
-Un levitatore acustico è costituito da trasduttori che convertono un segnale elettrico in onde sonore intense. La pressione acustica della figura di interferenza risultante può levitare piccoli oggetti vicino ai nodi della figura.
+Un levitatore acustico è costituito da trasduttori che convertono un segnale elettrico in intense onde sonore. La pressione acustica del pattern di interferenza risultante può far levitare piccoli oggetti in prossimità dei nodi del pattern.
 
 Attenzione: evitare di cortocircuitare i collegamenti sulla parte superiore e inferiore del levitatore.
 
-I quesiti E1–E7 di questo esame sono progettati per essere indipendenti dai risultati l'uno dell'altro. Puoi saltare i quesiti con cui hai difficoltà. Per i quesiti seguenti, considera solo i nodi sull'asse $z$. Per il quesito E3 e successivi, usa solo il nodo più centrale. L'interruttore Mode X sulla scatola elettrica (F) dovrebbe essere in posizione O.
+I compiti E1–E7 di questo esame sono concepiti in modo da essere indipendenti dai risultati degli altri. Puoi saltare i compiti che ti creano difficoltà. Per i compiti seguenti, considera solo i nodi sull'asse $z$. Per il compito E3 e per quelli successivi, usa solo il nodo centrale. L'interruttore della modalità X sull'armadio elettrico (F) deve essere in posizione O.
 
 **Attrezzatura**
 
-- A. Due LED verdi (diodi a emissione luminosa). Non collegare i LED all'alimentatore (G).
-- B. Trasduttore singolo.
+- A. Due diodi emettitori di luce (LED) verdi. Non collegare i LED all'alimentazione (G).
+- B. Trasduttore individuale.
 - C. Telaio metallico con un modulo levitatore e un LED rosso, che può essere modellato come sorgente puntiforme.
-- D. Unità di cattura per raccogliere gli oggetti in caduta.
-- E. 2 chiavi a brugola per montare e allineare l'apparecchiatura.
-- F. Custodia elettrica con interruttori LED e Mode X.
-- G. Alimentatore.
-- H. Cavi a banana.
+- D. Unità di cattura per raccogliere gli oggetti che cadono.
+- E. 2 chiavi esagonali per il montaggio e l'allineamento dell'impianto.
+- F. Custodia elettrica con interruttori LED e Modalità X.
+- G. Alimentazione.
+- Cavi H. Banana.
 - I. Schermo.
-- J. Nastro adesivo.
+- J. Tape.
 - K. Righello trasparente.
-- L. Rete metallica.
+- L. Metallo netto.
 - M. Pinzette.
-- N. 15 perline blu di polistirolo.
-- O. Più perline sferiche bianche di materiale sconosciuto ($\varnothing\,2.0$ mm).
-- P. Più perline sferiche trasparenti di vetro ($\varnothing\,2.0$ mm, $\rho_{\text{glass}} = 2500\ \mathrm{kg\,m^{-3}}$).
-- Q. 3 liquidi sconosciuti diversi etichettati I, II e III. Possono essere tutti toccati con le mani senza pericolo, ma non devono essere ingeriti.
+- N. 15 perline di polistirolo blu.
+- O. Numerosi grani sferici bianchi di materiale sconosciuto ($\varnothing\,2.0$ mm).
+- P. Multiple perle di vetro sferiche trasparenti ($\varnothing\,2.0$ mm, $\rho_{\text{glass}} = 2500\ \mathrm{kg\,m^{-3}}$).
+- Q. 3 liquidi sconosciuti diversi, contrassegnati con I, II e III. È sicuro toccarli con le mani, ma non vanno ingeriti.
 - R. 3 siringhe.
-- S. 3 aghi a punta smussata per le siringhe (attenzione!).
-- T. 2 mollette per panni.
+- 3 aghi con estremità smussata per le siringhe (attenzione!).
+- T. 2 mollette per il bucato.
 - U. Cronometro.
-- V. Lampada.
+- V. Lamp.
 - W. Cavo di alimentazione.
-- X. Pezzo di carta per asciugare la rete metallica (non presente nell'immagine).
+- X. Foglio di carta per asciugare la rete metallica (non visibile nell'immagine).
 
-Se sospetti che un componente si sia guastato per qualche motivo durante la gara, informa il sorvegliante per ottenere assistenza.
+Se sospetti che un componente sia guasto per qualche motivo durante la competizione, informa il sorvegliante affinché venga richiesto aiuto.
 
-**Quesito E1: Sondare il campo acustico (1.0 punti)**
+**Compito E1: Sondaggio del campo acustico (1,0 punti)**
 
-Per familiarizzare con il campo acustico, usa i LED verdi (A) e il trasduttore (B) per costruire uno strumento che emette luce in base all'intensità acustica locale. Un trasduttore è un condensatore la cui carica dipende dalla pressione meccanica applicata ad esso.
+Per familiarizzare con il campo acustico, utilizza i LED verdi (A) e il trasduttore (B) per costruire uno strumento che emetta luce in base all'intensità acustica locale. Un trasduttore è un condensatore la cui carica dipende dalla pressione meccanica applicata ad esso.
 
-a) Disegna uno schema circuitale per il tuo strumento. (0.5 punti)
+a) Disegna uno schema di circuito per il tuo strumento. (0,5 punti)
 
 b) Usa il tuo strumento per stimare approssimativamente la distanza tra due antinodi adiacenti sull'asse $z$ al centro del levitatore. (0,5 punti)
 
+**Topic:** [[Oscillations & Waves]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
+**Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Transducer (object)]]
+**Fonte:** [Testo (PDF)](https://eupho.ee/wp-content/uploads/2026/06/EuPhO_2026_Experiment_ENG.pdf)
 **Soluzione:** [Soluzioni (PDF)](https://eupho.ee/wp-content/uploads/2026/06/EuPhO_2026_Experiment_solution_final.pdf)
 
 
@@ -147,21 +152,26 @@ Remember to return the Mode X switch to position O for the rest of the exam.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Quesito E2: Proprietà del levitatore acustico (4.0 punti)**
+**Compito E2: Proprietà del levitatore acustico (4,0 punti)**
 
-Nel seguito, per levitare un piccolo oggetto solido, la tensione dell'alimentatore collegato può essere inizialmente portata a una tensione elevata, per esempio $17\,\mathrm{V}$. L'oggetto può essere collocato nei nodi utilizzando le pinzette. Si noti che l'oggetto levitante può oscillare orizzontalmente a causa della turbolenza dell'aria; attendere un po' che le cose si stabilizzino. Piccole oscillazioni non sono dannose per i risultati della misurazione.
+Nel seguito, per far levitare un piccolo oggetto solido, la tensione dell'alimentatore collegato può essere inizialmente impostata a un valore elevato, ad esempio $17\,\mathrm{V}$. L'oggetto può essere collocato nei nodi utilizzando le pinzette. Si noti che l'oggetto in levitazione può oscillare orizzontalmente a causa delle turbolenze dell'aria; attendere un po' affinché le cose si stabilizzino. Le piccole oscillazioni non compromettono i risultati delle misurazioni.
 
-a) Progettare, disegnare e utilizzare un apparato per determinare il più precisamente possibile la frequenza dei trasduttori. La velocità del suono nell'aria è $v \approx 340\,\mathrm{m/s}$. (2.0 punti)
+a) Progetta, disegna a mano libera e utilizza una configurazione per determinare con la massima precisione possibile la frequenza dei trasduttori. La velocità del suono nell'aria è $v \approx 340\,\mathrm{m/s}$. (2,0 punti)
 
-b) Portare *Mode X* in posizione I sulla scatola elettrica (F) per passare a una diversa modalità di funzionamento in cui i trasduttori nella metà superiore del levitatore sono alimentati con una frequenza leggermente diversa ($f + \Delta f$) rispetto a quella inferiore. Descrivere il comportamento modificato degli oggetti levitati in questa modalità e determinare la differenza di frequenza $\Delta f$ e il suo segno. (2.0 punti)
+b) Porta la *Modalità X* in posizione I sull'armadio elettrico (F) per passare a una diversa modalità di funzionamento in cui i trasduttori nella metà superiore del levitatore vengono alimentati con una frequenza ($f + \Delta f$) leggermente diversa da quella della metà inferiore. Descrivi il comportamento modificato degli oggetti levitati in questa modalità e determina la differenza di frequenza $\Delta f$ e il suo segno. (2,0 punti)
 
-Ricordarsi di riportare l'interruttore Mode X in posizione O per il resto dell'esame.
+Ricorda di riportare l'interruttore della Modalità X in posizione O per il resto dell'esame.
 
+**Topic:** [[Oscillations & Waves]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Wave Equation (metodo)|Wave Equation]]
+**Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Transducer (object)]]
+**Fonte:** [Testo (PDF)](https://eupho.ee/wp-content/uploads/2026/06/EuPhO_2026_Experiment_ENG.pdf)
 **Soluzione:** [Soluzioni (PDF)](https://eupho.ee/wp-content/uploads/2026/06/EuPhO_2026_Experiment_solution_final.pdf)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="EuPhO 2026 — Sperimentale — Quesito 3" data-tags="kg/prova,paese/International,comp/EuPhO,tipo-gara/individuale,livello/internazionale,difficolta/5,multidisciplina/mono,topic/oscillations-e-waves,argomento/onde-e-oscillazioni,object/sphere"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="EuPhO 2026 — Sperimentale — Quesito 3" data-tags="kg/prova,paese/International,comp/EuPhO,tipo-gara/individuale,livello/internazionale,difficolta/5,multidisciplina/mono,topic/oscillations-e-waves,argomento/onde-e-oscillazioni,object/sphere,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -187,21 +197,24 @@ Here, $f(R)$ is some unknown function of the radius $R$ of the levitated object.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Quesito E3: Densità di sfere solide (3.0 punti)**
+**Compito E3: Densità delle perle solide (3,0 punti)**
 
-Gli oggetti levitati si posizioneranno leggermente al di sotto del nodo a causa della gravità. La forza acustica di richiamo $\vec{F}$ che agisce sull'oggetto levitato è proporzionale a $P^2$, dove $P \propto U$ è l'ampiezza della pressione acustica ai ventri e $U$ è la tensione dalla sorgente di alimentazione.
+Gli oggetti levitati saranno situati leggermente al di sotto del nodo a causa della gravità. La forza acustica di richiamo $\vec{F}$ che agisce sull'oggetto levitato è proporzionale a $P^2$, dove $P \propto U$ è l'ampiezza della pressione acustica nei ventri e $U$ è la tensione proveniente dalla sorgente di alimentazione.
 
-Determinare sperimentalmente la densità delle sfere incognite (O) nel modo più preciso possibile. La densità delle sfere di vetro (P) è $\rho_{\mathrm{glass}} = 2500\,\mathrm{kg/m}^3$. Queste sfere sferiche (O, P) hanno la stessa dimensione. (3.0 punti)
+Determinare sperimentalmente la densità delle perle sconosciute (O) con la massima precisione possibile. La densità delle perle di vetro (P) è $\rho_{\mathrm{glass}} = 2500\,\mathrm{kg/m}^3$. Queste perle sferiche (O, P) hanno le stesse dimensioni. (3,0 punti)
 
-Suggerimento: A seconda del tuo approccio, per oggetti sferici e piccoli spostamenti $\Delta\vec{z}$ dal nodo, puoi usare l'approssimazione
-$$\vec{F} = -f(R) P^2 \Delta\vec{z}.$$
-Qui, $f(R)$ è una qualche funzione incognita del raggio $R$ dell'oggetto levitato.
+Suggerimento: A seconda dell'approccio adottato, per oggetti sferici e piccoli spostamenti $\Delta\vec{z}$ dal nodo, si può utilizzare l'approssimazione $$\vec{F} = -f(R) P^2 \Delta\vec{z}.$$ Qui, $f(R)$ è una certa funzione sconosciuta del raggio $R$ dell'oggetto levitato.
 
+**Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
+**Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Sphere (object)]]
+**Fonte:** [Testo (PDF)](https://eupho.ee/wp-content/uploads/2026/06/EuPhO_2026_Experiment_ENG.pdf)
 **Soluzione:** [Soluzioni (PDF)](https://eupho.ee/wp-content/uploads/2026/06/EuPhO_2026_Experiment_solution_final.pdf)
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="EuPhO 2026 — Sperimentale — Quesito 4" data-tags="kg/prova,paese/International,comp/EuPhO,tipo-gara/individuale,livello/internazionale,difficolta/5,multidisciplina/mono,topic/thermodynamics,argomento/termodinamica,object/droplet"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="EuPhO 2026 — Sperimentale — Quesito 4" data-tags="kg/prova,paese/International,comp/EuPhO,tipo-gara/individuale,livello/internazionale,difficolta/5,multidisciplina/mono,topic/thermodynamics,argomento/termodinamica,object/droplet,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -236,24 +249,27 @@ b) Would you over- or underestimate the time it takes for a droplet to evaporate
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Quesito E4: Evaporazione (3.0 punti)**
+**Compito E4: Evaporazione (3,0 punti)**
 
-Per i quesiti rimanenti, farai levitare dei liquidi, che formeranno piccole gocce nei nodi. Colloca le gocce nel levitatore usando le siringhe (R) con gli aghi (S). Per evitare contaminazioni incrociate, usa una siringa separata per ogni liquido. Una buona tensione iniziale per la maggior parte delle dimensioni delle gocce è $8$--$12\,\mathrm{V}$; a tensioni più elevate le gocce possono esplodere.
+Per i compiti rimanenti, farai levitare i liquidi, i quali formeranno piccole goccioline nei nodi. Posiziona le goccioline nel levitatore usando le siringhe (R) con gli aghi (S). Per evitare la contaminazione crociata, usa una siringa separata per ogni liquido. Una buona tensione di partenza per la maggior parte delle dimensioni delle goccioline è $8$--$12\,\mathrm{V}$; a tensioni più alte, le goccioline potrebbero esplodere.
 
-Attenzione: evita di versare liquidi sull'elettronica e sui trasduttori.
+Attenzione: evitare di versare liquidi sugli elementi elettronici e sui trasduttori.
 
-La forma esatta delle gocce levitate può essere complicata. Gocce moderatamente deformate possono essere approssimate come un ellissoide con semiassi $a,b,c$, che ha volume
-$$V = \frac{4\pi}{3} abc.$$
+La forma esatta delle goccioline levitate può essere complessa. Le goccioline moderatamente deformate possono essere approssimate come un ellissoide con semiasse $a,b,c$, il quale ha volume $$V = \frac{4\pi}{3} abc.$$.
 
-In questo quesito studierai l'evaporazione di una goccia di liquido nel levitatore. Una descrizione semplificata per l'evaporazione di una goccia con diametro equivalente $D \gtrsim 1.5\,\mathrm{mm}$ è data da
-$$\frac{\mathrm{d}(D^2)}{\mathrm{d}t} = -\gamma,$$ dove $D$ è il diametro equivalente della goccia, cioè il diametro di una sfera con lo stesso volume $V$ della goccia reale, e $\gamma$ è la costante di evaporazione.
+In questo compito, studierai l'evaporazione di una goccia liquida nel levitatore. Una descrizione semplificata dell'evaporazione di una goccia con diametro equivalente $D \gtrsim 1.5\,\mathrm{mm}$ è data da $$\frac{\mathrm{d}(D^2)}{\mathrm{d}t} = -\gamma,$$, dove $D$ è il diametro equivalente della goccia, cioè il diametro di una sfera avente lo stesso volume $V$ della goccia reale, e $\gamma$ è la costante di evaporazione.
 
-Per questo quesito, considera solo il liquido I e mantieni la tensione costante.
+Per questo compito, considera solo il liquido I e mantieni la tensione costante.
 
-a) Determina la costante di evaporazione $\gamma$ in unità $\mathrm{m}^2/\mathrm{s}$ per gocce con un diametro equivalente $D \gtrsim 1.5\,\mathrm{mm}$. (2.5 punti)
+a) Determinare la costante di evaporazione $\gamma$ in unità $\mathrm{m}^2/\mathrm{s}$ per goccioline con diametro equivalente $D \gtrsim 1.5\,\mathrm{mm}$. (2,5 punti)
 
-b) Sovrastimeresti o sottostimeresti il tempo necessario affinché una goccia evapori completamente, usando il tuo risultato di a)? (0.5 punti)
+b) Sopravvaluteresti o sottovaluteresti il tempo necessario affinché una goccia evapori completamente, utilizzando il risultato ottenuto in a)? (0,5 punti)
 
+**Topic:** [[Thermodynamics]], [[Oscillations & Waves]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Curve Fitting (metodo)|Curve Fitting]]
+**Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Droplet (object)]]
+**Fonte:** [Testo (PDF)](https://eupho.ee/wp-content/uploads/2026/06/EuPhO_2026_Experiment_ENG.pdf)
 **Soluzione:** [Soluzioni (PDF)](https://eupho.ee/wp-content/uploads/2026/06/EuPhO_2026_Experiment_solution_final.pdf)
 
 
@@ -282,19 +298,24 @@ b) Experimentally determine the surface tension of liquid I, given that the surf
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Quesito E5: Tensione superficiale (2.5 punti)**
+**Compito E5: Tensione superficiale (2,5 punti)**
 
 La forma della goccia dipende solo dal suo volume $V$ e dal rapporto $P^2/\sigma$. Qui, $\sigma$ è la tensione superficiale del liquido.
 
-a) Esegui una misurazione per scoprire quale liquido, I o II, ha una tensione superficiale minore. (0.5 punti)
+a) Esegui una misurazione per scoprire quale dei due liquidi, I o II, ha una tensione superficiale più bassa. (0,5 punti)
 
-b) Determina sperimentalmente la tensione superficiale del liquido I, dato che la tensione superficiale del liquido II è $0.073\,\mathrm{N/m}$. (2.0 punti)
+b) Determinare sperimentalmente la tensione superficiale del liquido I, sapendo che la tensione superficiale del liquido II è $0.073\,\mathrm{N/m}$. (2,0 punti)
 
+**Topic:** [[Fluid Mechanics]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
+**Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Droplet (object)]]
+**Fonte:** [Testo (PDF)](https://eupho.ee/wp-content/uploads/2026/06/EuPhO_2026_Experiment_ENG.pdf)
 **Soluzione:** [Soluzioni (PDF)](https://eupho.ee/wp-content/uploads/2026/06/EuPhO_2026_Experiment_solution_final.pdf)
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="EuPhO 2026 — Sperimentale — Quesito 6" data-tags="kg/prova,paese/International,comp/EuPhO,tipo-gara/individuale,livello/internazionale,difficolta/5,multidisciplina/mono,topic/oscillations-e-waves,argomento/onde-e-oscillazioni,object/droplet"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="EuPhO 2026 — Sperimentale — Quesito 6" data-tags="kg/prova,paese/International,comp/EuPhO,tipo-gara/individuale,livello/internazionale,difficolta/5,multidisciplina/mono,topic/oscillations-e-waves,argomento/onde-e-oscillazioni,object/droplet,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -322,17 +343,21 @@ b) Estimate the maximum diameter of a droplet that can be levitated. (2.0 pts)
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Quesito E6: Esplosione (4.0 punti)**
+**Compito E6: Esplosione (4,0 punti)**
 
-Quando la pressione acustica è troppo elevata, la goccia in levitazione esplode. Una formula teorica per la tensione massima che può essere applicata alla goccia prima che esploda è
-$$U_{\max} = \sqrt{\frac{\alpha}{D} + \beta},$$ dove $\alpha$ e $\beta$ sono alcune costanti.
+Quando la pressione acustica è troppo elevata, la goccia in levitazione esploderà. Una formula teorica per la tensione massima che può essere applicata alla goccia prima che esploda è $$U_{\max} = \sqrt{\frac{\alpha}{D} + \beta},$$, dove $\alpha$ e $\beta$ sono alcune costanti.
 
-Per questo quesito considera solo il liquido II.
+Per questo compito, considera solo il liquido II.
 
-a) Determina le costanti $\alpha$ e $\beta$ nelle unità $\mathrm{V}^2\cdot\mathrm{mm}$ e $\mathrm{V}^2$, rispettivamente. (2.0 punti)
+a) Determinare le costanti $\alpha$ e $\beta$ nelle unità $\mathrm{V}^2\cdot\mathrm{mm}$ e $\mathrm{V}^2$, rispettivamente. (2,0 punti)
 
-b) Stima il diametro massimo di una goccia che può essere levitata. (2.0 punti)
+b) Stimare il diametro massimo di una goccia che può essere levitata. (2,0 punti)
 
+**Topic:** [[Oscillations & Waves]], [[Fluid Mechanics]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Curve Fitting (metodo)|Curve Fitting]]
+**Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Droplet (object)]]
+**Fonte:** [Testo (PDF)](https://eupho.ee/wp-content/uploads/2026/06/EuPhO_2026_Experiment_ENG.pdf)
 **Soluzione:** [Soluzioni (PDF)](https://eupho.ee/wp-content/uploads/2026/06/EuPhO_2026_Experiment_solution_final.pdf)
 
 
@@ -363,14 +388,19 @@ Hint: For the line to be visible, the LED must be well aligned with the droplet.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Quesito E7: Linea misteriosa (2,5 punti)**
+**Compito E7: Linea misteriosa (2,5 punti)**
 
-Quando la goccia levitante diventa piuttosto piatta, si può trovare una tensione del levitatore per cui la luce del LED rosso che passa attraverso la goccia forma una linea orizzontale netta sullo schermo retrostante.
+Quando la goccia in levitazione diventa piuttosto piatta, si può trovare una tensione del levitatore per cui la luce proveniente dal LED rosso, passando attraverso la goccia, forma una linea orizzontale netta sullo schermo posto dietro.
 
-Per questo quesito considera solo il liquido III.
+Per questo compito, considera solo il liquido III.
 
-Disegna uno schizzo della propagazione dei raggi all'interno della goccia quando appare la linea. Usa il fenomeno della linea descritto sopra per stimare l'indice di rifrazione $n$ del liquido III. (2,5 punti)
+Disegna uno schizzo della propagazione del raggio all'interno della gocciola quando compare la linea. Utilizza il fenomeno della linea descritto sopra per stimare l'indice di rifrazione $n$ del liquido III. (2,5 punti)
 
 Suggerimento: affinché la linea sia visibile, il LED deve essere ben allineato con la goccia.
 
+**Topic:** [[Geometric Optics]]
+**Metodi:** [[Ray Tracing (metodo)|Ray Tracing]], [[Snell's Law (metodo)|Snell's Law]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Droplet (object)]]
+**Fonte:** [Testo (PDF)](https://eupho.ee/wp-content/uploads/2026/06/EuPhO_2026_Experiment_ENG.pdf)
 **Soluzione:** [Soluzioni (PDF)](https://eupho.ee/wp-content/uploads/2026/06/EuPhO_2026_Experiment_solution_final.pdf)

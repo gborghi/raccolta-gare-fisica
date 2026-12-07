@@ -10,6 +10,20 @@ pdf: gare di altri paesi/Brasile/OBF2025_Provas/fase1_n3.pdf
 cluster: Gravitazione e Astrofisica
 n_problemi: '20'
 tags:
+  - topic/newtonian-mechanics
+  - topic/astrophysics
+  - topic/gravitation
+  - topic/thermodynamics
+  - topic/conservation-of-energy
+  - topic/fluid-mechanics
+  - topic/oscillations-e-waves
+  - topic/geometric-optics
+  - topic/circuits
+  - topic/electromagnetic-induction
+  - topic/nuclear-e-particle-physics
+  - topic/electrostatics
+  - topic/modern-quantum-physics
+  - topic/electromagnetism
   - kg/prova
   - anno/2025
   - paese/Brasile

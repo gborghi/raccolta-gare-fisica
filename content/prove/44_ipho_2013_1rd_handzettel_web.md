@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2013 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Ottica,object/lens"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2013 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Ottica,object/lens,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -52,7 +52,7 @@ Problema 1 (12 punti)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2013 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Ottica,object/sphere,object/mirror,object/bubble"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2013 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Ottica,object/sphere,object/mirror,object/bubble,topic/geometric-optics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -137,74 +137,18 @@ suited.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 2 (13 punti)
-2013
-Registrarsi a www.ipho.info
-Contatto
-Segretariato
-Lulu Hoffmeister
-Tel.: 04 31 / 8 80-53 87
-Fax: 04 31 / 8 80-31 48
-E-mail: segretariat@ipho.info
-Gestione della concorrenza
-Dr. Stefan Petersen
-Tel.: 04 31 / 8 80-51 20
-E-mail: petersen@ipho.info
-IPN • Olshausenstr. 62 • D-24098 Kiel
-Riflettori
-I riflettori aumentano la visibilità nel traffico stradale riflettendo un grande
-parte dell'incidente di luce verso la fonte. Un modo di realizzare i riflettori, utilizzati per esempio in post di guida, consiste nell'utilizzo di molti piccoli
-sphere trasparenti, ognuna delle quali ha una
-la superficie emisferica è argento.
-Determine come grande l'indice di refrazione del materiale sfera deve essere in modo che una grande parte della luce che entra nella sfera da un lontano
-source is reflected back
-in direzione dell'incidenza.
-In questo modo, potresti limitarti a considerare i raggi
-che passa vicino al centro della sfera.
-Problema 4 (11 punti)
-Bubble di sapone
-La pressione esercitata sul suo interno dalla pelle sottile di una bolla di sapone sferica
-è circa inversamente proporzionale al raggio della bolla di sapone.
-a) Sosteni che il fattore di proporzionalità è dato da
-quattro volte la tensione superficiale tra la pelle del sapone
-e l'aria.
-Se due bolle di sapone con radii R1 e R2 sono accuratamente
-connected with a thin drinking straw, l'aria scorre da
-Una delle bolle all'altra e una singola
-la forma di una bolla di raggio R3.
-b) Considerare il caso R1 < R2 e stabilire quali di i
-contratti di soap bubbles. Determinazione
-raggio R3 della bolla di sapone risultante quando la pressione dell'aria
-è molto maggiore della pressione prodotta da una pelle a bolla di sapone.
-In un esperimento, a pressione dell'aria
-1,0 $\cdot$ 105 N m-2 i seguenti valori per il radii delle bolle di sapone sono stati determinati, each with an error of $\pm$ 0.1 cm.
-Radius R1 / cm
-2,0
-2,5
-3,2
-3,8
-4,5
-Radius R2 / cm
-5,1
-4,4
-5,3
-5,7
-6,1
-Radius R3 / cm
-5,2
-4,7
-5,7
-6,2
-6,8
-c) Determina, dai dati presenti nella tabella, il valore della tensione superficiale tra la pelle e l'aria. Portate fuori
-un errore di stima e spiegare perché questo
-metodo per determinare la tensione di superficie è poorly
-- È adatto.
+Problema 2 (13 punti) 2013 Iscrizione su www.ipho.info Contatto: Segretariato Lulu Hoffmeister Tel.: 04 31 / 8 80-53 87 Fax: 04 31 / 8 80-31 48 E-mail: sekretariat@ipho.info Gestione della competizione Dr. Stefan Petersen Tel.: 04 31 / 8 80-51 20 E-mail: petersen@ipho.info IPN • Olshausenstr. 62 • D-24098 Kiel Riflettori I riflettori aumentano la visibilità nel traffico stradale riflettendo verso la sorgente una gran parte della luce incidente. Un modo per realizzare i riflettori, utilizzato ad esempio nei pali guida, consiste nell'impiegare molte piccole sfere trasparenti, ciascuna delle quali presenta una superficie emisferica argentata. Determina quanto deve essere grande l'indice di rifrazione del materiale della sfera affinché una gran parte della luce che entra nella sfera provenendo da una sorgente lontana venga riflessa all'indietro in direzione dell'incidenza. Nel farlo, puoi limitarti a considerare i raggi che passano vicino al centro della sfera. Problema 4 (11 punti) Bolle di sapone La pressione esercitata sull'interno di una bolla di sapone sferica dalla sottile pellicola che la costituisce è approssimativamente inversamente proporzionale al raggio della bolla di sapone.
+a) Dimostrare che il fattore di proporzionalità è dato da
+Quattro volte la tensione superficiale tra la pellicola di sapone e l'aria. Se due bolle di sapone con raggi R1 e R2 vengono accuratamente collegate con una cannuccia sottile, l'aria fluisce da una delle bolle all'altra e si forma una singola bolla di raggio R3.
+b) Si consideri il caso R1 < R2 e si indichi quale dei
+Le bolle di sapone si contraggono. Determinare il raggio R3 della bolla di sapone risultante quando la pressione dell'aria è molto maggiore della pressione prodotta dalla membrana di una bolla di sapone. In un esperimento, a una pressione dell'aria di 1,0 $\cdot$ 105 N m-2, sono stati determinati i seguenti valori dei raggi delle bolle di sapone, ciascuno con un errore di $\pm$ 0,1 cm. Raggio R1 / cm 2,0 2,5 3,2 3,8 4,5 Raggio R2 / cm 5,1 4,4 5,3 5,7 6,1 Raggio R3 / cm 5,2 4,7 5,7 6,2 6,8
+c) A partire dai dati presenti nella tabella, determina il valore della tensione superficiale tra la pellicola di sapone e l'aria. Esegui
+una stima dell'errore e spiegare perché questo metodo per determinare la tensione superficiale è poco adatto.
 
 
 <!--fig:start-->
 ![[_attachments/44_IPhO_2013_1Rd_Handzettel_web/44_IPhO_2013_1Rd_Handzettel_web_p2_f2.png]]
-*tubo a raggi catodici con campo B *
+*tubo a raggi catodici con campo B*
 <!--fig:end-->
 
 **Topic:** [[Geometric Optics]], [[Fluid Mechanics]]
@@ -215,7 +159,7 @@ metodo per determinare la tensione di superficie è poorly
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2013 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Ottica"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2013 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Ottica,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -501,246 +445,12 @@ Information on the four selection rounds for the 44th IPhO 2013
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 3 (14 punti)
-Cattrappiere di arrampicata
-Due caterpillari ognuno
-a massa di
-10 g. Uno è 20 cm
-lungo e sottile, mentre l'altro pipistrello
-è lungo e speso 10 cm.
-I gattini si arrampicano, come indicato nella figura, oltre
-un'orbita sottile alta 10 cm.
-Scopri quale dei gattini deve spendere di più
-energia per superare la forza della gravità mentre si arrampicano,
-e determinare il rapporto delle energie che i due pipistrelli spendono per superare la forza della gravità.
-Problema minore (10 punti)
-Rondo 1
-Quando? Registration is open from
-Aprile 2012. I termini di presentazione possono essere trovati su
-il sito IPhO.
-- Chi? Qualsiasi persona interessata che, nel corso dell'anno scolastico
-2012/2013, attends a general-education
-scuola tedesca e
-che sono nati dopo il 30 giugno 1993.
-- Dove? I problemi sono risolti come
-- I compiti. Tu consegni il tuo lavoro al tuo
-Subject teacher for
-- La correzione.
-Come? Quattro problemi devono essere risolti,
-da tutti gli ambiti della fisica. Il
-soluzioni possono essere scritte a mano o
-sul computer
-e dovrebbe essere comprensibile ma non troppo lungo.
-I libri di testo possono essere utilizzati purché le fonti siano citate. Formulare che appaiono nel comune
-I libri di testo non devono essere
-derivati. Solo
-Il lavoro individuale è consentito. Qualsiasi persona che, nel
-anno scolastico 2012/13, non ha ancora raggiunto il
-livello di grado second-to-last
-Can earn a points bonus with the junior problem.
-Cosa puoi vincere?
-Tutti i partecipanti ricevono un
-Certificato di partecipazione o certificato di riconoscimento.
-Rondo 2
-Quando? Settembre a ottobre 2012.
-- Chi? I problemi sono
-pubblicato sul sito IPhO alla fine di agosto
-e inviato a tutti i vincitori del primo round.
-Successful candidates from intermediate-level physics competitions or
-Gioventù ricerca può quindi
-- Prendi parte.
-- Dove? Tu risolvi i problemi di nuovo a
-Home and send your work (a casa e mandare il lavoro)
-per correzione entro il 30 ottobre
-2012, non corretto, al coordinatore regionale. È più tardi
-Reviewed once again at the IPN.
-Come? I problemi di fisica teorica e sperimentale devono essere risolti. Questi sono
-più esigente di quanto non sia stato il primo
-- Rondo. Altrimenti lo stesso
-Le regole si applicano.
-Cosa puoi vincere?
-Tutti i partecipanti ricevono un certificato di riconoscimento con una scheda di valutazione. Il
-circa 50 Best sono invitati al terzo
-- Rondo.
-I coordinatori regionali coordinano il corso dei primi due round nei singoli stati federali.
-Sono le vostre persone di contatto fino al terzo round.
-Round 3
-Quando? 27 gennaio - 2 febbraio 2013.
-- Chi? Il 50° migliore del secondo round.
-- Dove? Il terzo round si svolge come
-Un seminario di una settimana a DESY in
-- A Hambourg.
-Come? Il compito ora è di lavorare su due teorici
-e
-due sperimentali
-Esami senza riferimento alla letteratura. Nel pomeriggio,
-I seminari e le escursioni si svolgono.
-Cosa puoi vincere?
-Tutti i partecipanti ricevono, oltre a
-un book voucher e un
-un certificato di riconoscimento con una scheda di valutazione. Giovani talenti
-sono offerti l'opportunità di
-prendere parte al
-Il programma di ricerca scientifica (EUSO)
-scienze naturali
-competizione di squadra.
-Round 4
-Quando? Aprile 2013.
-- Chi? Il 15° migliore del terzo round.
-- Dove? Per il quarto round, il
-I partecipanti sono invitati a una settimana
-Centro di ricerca.
-Come? Qui, ancora, gli esami teorici ed sperimentali sono sul programma. To
-preparare l'IPhO,
-seminari di problemi
-sono erodi
-che sono specificamente orientati verso domande tipiche di IPhO.
-Cosa puoi vincere?
-I cinque più riusciti non solo
-Ma con questo round, anche passare attraverso il processo di selezione
-per la German Academic Scholarship Foundation (Studio di studio della Fondazione tedesca per la formazione professionale)
-- Popoli. Per gli altri, oltre a un premio in contanti di 500 euro,
-- la formazione professionale e la formazione professionale. Inoltre, la Società fisica tedesca assegna il premio al suo studente ai membri del team.
-Baden-Württemberg
-OStR Fabian Bühler
-Centro di ricerca per studenti
-Sud-Württemberg
-- Gutenbergstr. 18
-88348 Bad Saulgau
-baden-wuerttemberg@ipho.info
-Baviera
-StD Richard Reindl
-La scuola superiore di Werdenfels
-Strada meteorologica 30
-82467 Chiese di Partenza di Garmisch
-bayern@ipho.info
-Berlino
-- Dott. Ingo Wilken
-Scuola di scuola superiore
-Rudower Str. 184
-12351 Berlino
-berlin@ipho.info
-Brandenburg
-Christian Kaspar
-Carl Friedrich-Gauß-Gymnasium
-Str. Friedrich-Ebert 52
-15234 Francoforte/Oder
-Brandenburg@ipho.info
-Bremeno
-OStR Peter Weinhold
-Lloyd's High School
-Strada Grazer . 61
-27568 Bremerhaven
-Bremen@ipho.info
-L'Agenzia europea
-Le informazioni di contatto attuali sono disponibili all'indirizzo www.
-Il sito IPhO.
-hamburg@ipho.info
-Hesse
-StR Jörg Steiper
-Scuola Albert-Schweitzer
-Centro di ricerca per studenti di Nordhessen
-Str. Cologne 89
-34119 Casella
-hessen@ipho.info
-Mecklenburg-Vorpommern
-PD Dr. Heidi legno di legno
-Istituzione di fisica
-Università di Rostock
-Piazza universitaria 3
-18051 Rostock
-Mecklenburg-vorpommern@ipho.info
-La Germania
-OStR Dirk Brockmann-Behnsen
-Cammino di croce
-30171 Hannover
-e il Prof. Dr. Gunnari Friege
-IDMP Università di Hannover
-Giardini balenici 1
-30167 Hannover
-niedersachsen@ipho.info
-R.A. Arnsberg
-LRSD Thomas Daub
-Regione di Arnsberg
-Discriminazione 43
-Laurentiusstraße 1
-59821 Arnsberg
-nrw-arnsberg@ipho.info
-NRW Detmold
-StD Peter Goldschule e
-StD Stefan Blumenthal
-Regione Detmold
-Consulenza fisica
-Via Leopold 13-15
-32756 Detmold
-nrw-detmold@ipho.info
-NRW Düsseldorf
-LRSD Norbert Stirba
-Regione di Düsseldorf
-Al Bonneshof 35
-40474 Düsseldorf
-nrw-duesseldorf@ipho.info
-Cologne, Repubblica federale di Germania
-StD Dieter Stauder
-Centro di formazione degli insegnanti scolastici Bonn
-Allievo Godesberger 136
-53175 Bonn
-nrw-koeln@ipho.info
-Rinascimento
-LRSD Klaus Dingemann e
-Reinhard Beer
-Municipalità di Munster
-Albrecht-Thaer Str. 9
-48147 campioni
-nrw-muenster@ipho.info
-Rinasco-Pfalz
-OStR Christoph Holtwiesche
-Rabanus-Maurus
-117° Codice di onore 2
-55118 Maggiore
-Rheinland-pfalz@ipho.info
-Saarland
-Dr. Doris Simon
-La scuola di Teodor-Heuss
-Via di chieri 4
-66280 Sulzbach
-saarland@ipho.info
-Sassonia
-Gioias, il capo della polizia
-La scuola superiore di Wilhelm-Ostwald
-Strada Willi-Bredel. 15
-04279 Leipzig
-Sachsen@ipho.info
-Sassonia-Annault
-Lutz Bothendorf
-La scuola superiore di Werner von Siemens
-Strada Stendal . 10
-39106 Magdeburgo
-Sachsen-anhalt@ipho.info
-Schleswig-Holstein
-OStR Stefan Burzin
-La scuola superiore di Werner-Heisenberg
-Via Rosa 41
-25746 Pagano
-Schleswig-holstein@ipho.info
-Turin
-S.r. Harald Ensslen
-Seminario di studio di Stato per la formazione degli insegnanti
-Via filosofica 26
-07743 Jena
-thueringen@ipho.info
-Addresses of the regional coordinators
-Sul fronte sono raffigurate bolle di sapone illuminate dal lato con un raggio laser. Per il liquido di soap bubble, 200 ml di acqua distillata mixata con 60 ml
-di sapone verde e 25 ml di sciroppo di barbabietola.
-Avete fatto grandi foto della vostra che hanno qualcosa a che fare con la fisica? Allora mandateci
-la tua foto con una breve spiegazione a info@ipho.info. Per le migliori immagini c'è un
-premio e la possibilità che la foto venga stampata su uno dei prossimi poster dell'IPhO.
-Informazioni sui quattro round di selezione per il 44o IPhO 2013
+Problema 3 (14 punti) Bruchi che arrampicano: entrambi i bruchi hanno una massa di 10 g. Uno è lungo 20 cm ed è sottile, mentre l'altro bruco è lungo 10 cm ed è robusto. I bruchi strisciano, come indicato nella figura, sopra un bordo sottile alto 10 cm. Determina quale dei due bruchi deve spendere più energia per vincere la forza di gravità mentre sale, e determina il rapporto tra le energie che i due bruchi spendono per vincere la forza di gravità. Problema junior (10 punti) Round 1 Quando? Le iscrizioni sono aperte da aprile 2012. I termini per la consegna si possono trovare sul sito web dell'IPhO. Chi? Chiunque sia interessato, che nell'anno scolastico 2012/2013 frequenti una scuola tedesca di istruzione generale e sia nato dopo il 30.06.1993. Dove? I problemi si risolvono come compiti a casa. Si consegna il proprio lavoro all'insegnante della materia affinché lo corregga. Come? Bisogna risolvere quattro problemi, tratti da tutti i rami della fisica. Le soluzioni possono essere scritte a mano o al computer e devono essere comprensibili ma non eccessivamente lunghe. Si possono usare i libri di testo, a condizione di citare le fonti. Non è necessario ricavare le formule presenti nei libri di testo comuni. È ammesso solo il lavoro individuale. Chiunque, nell'anno scolastico 2012/13, non abbia ancora raggiunto il penultimo livello scolastico può ottenere un bonus di punti con il problema junior. Cosa si può vincere? Tutti i partecipanti ricevono un certificato di partecipazione o un certificato di premiazione. Round 2 Quando? Da settembre a ottobre 2012. Chi? I problemi vengono pubblicati sul sito web dell'IPhO alla fine di agosto e inviati a tutti i vincitori del primo round. Possono partecipare anche i candidati che hanno avuto successo nelle competizioni di fisica di livello intermedio o a Jugend Forscht. Dove? Si risolvono di nuovo i problemi a casa e, entro il 30 ottobre 2012, si invia il proprio lavoro, non corretto, al coordinatore regionale per la correzione. Successivamente verrà riesaminato un'ultima volta all'IPN. Come? Bisogna lavorare su problemi di fisica teorica ed esperimentale. Questi sono più impegnativi rispetto al primo round. Per il resto valgono le stesse regole. Cosa si può vincere? Tutti i partecipanti ricevono un certificato di premiazione con una scheda di valutazione. I circa 50 migliori vengono invitati al terzo round. I coordinatori regionali coordinano lo svolgimento dei primi due round nei singoli Länder. Sono i vostri referenti fino al terzo round. Round 3 Quando? Dal 27 gennaio al 2 febbraio 2013. Chi? I circa 50 migliori del secondo round. Dove? Il terzo round si svolge come seminario della durata di una settimana presso il DESY di Amburgo. Come? Ora il compito è lavorare su due esami teorici e due esami sperimentali senza letteratura di riferimento. Nel pomeriggio si svolgono seminari ed escursioni. Cosa si può vincere? Tutti i partecipanti ricevono, oltre a un buono libro e un abbonamento, un certificato di premio con una scheda di valutazione. Ai giovani talenti viene offerta l'opportunità di partecipare all'Olimpiade Europea di Scienze (EUSO), una competizione di squadra di scienze naturali. Round 4 Quando? Aprile 2013. Chi? I 15 migliori del terzo round. Dove? Per il quarto round, i partecipanti vengono invitati per una settimana in un centro di ricerca. Come? Anche qui sono in programma esami teorici e sperimentali. Per prepararsi all'IPhO, si tengono seminari sui problemi specificamente orientati alle tipiche domande dell'IPhO. Cosa si può vincere? I cinque più meritevoli non solo formano la squadra olimpica ma, con questo round, superano anche il processo di selezione per la Studienstiftung des deutschen Volkes (Fondazione tedesca per le borse di studio accademiche). Per gli altri, oltre a un premio in denaro di 500 euro, ci sono viaggi linguistici e tirocini. Inoltre, la Deutsche Physikalische Gesellschaft conferisce il proprio premio studentesco ai membri della squadra. Baden-Württemberg OStR Fabian Bühler Schülerforschungszentrum Südwürttemberg Gutenbergstr. 18 88348 Bad Saulgau baden-wuerttemberg@ipho.info Baviera StD Richard Reindl Werdenfels-Gymnasium Wettersteinstraße 30 82467 Garmisch-Partenkirchen bayern@ipho.info Berlino StD Dr. Ingo Wilken Lise-Meitner-Schule Rudower Str. 184 12351 Berlino berlin@ipho.info Brandeburgo Christian Kaspar Carl-Friedrich-Gauß-Gymnasium Friedrich-Ebert-Str. 52 15234 Frankfurt/Oder brandenburg@ipho.info Brema OStR Peter Weinhold Lloyd Gymnasium Grazer Str. 61 27568 Bremerhaven bremen@ipho.info Amburgo I recapiti attuali si possono trovare sul sito web dell'IPhO. hamburg@ipho.info Assia StR Jörg Steiper Albert-Schweitzer-Schule Schülerforschungszentrum Nordhessen Kölnische Str. 89 34119 Kassel hessen@ipho.info Meclemburgo-Pomerania Anteriore PD Dr. Heidi Reinholz Institut für Physik Universität Rostock Universitätsplatz 3 18051 Rostock mecklenburg-vorpommern@ipho.info Bassa Sassonia OStR Dirk Brockmann-Behnsen Krausenstraße 39 30171 Hannover e Prof. Dr. Gunnar Friege IDMP Universität Hannover Welfengarten 1 30167 Hannover niedersachsen@ipho.info NRW Arnsberg LRSD Thomas Daub Bezirksregierung Arnsberg Dezernat 43 Laurentiusstraße 1 59821 Arnsberg nrw-arnsberg@ipho.info NRW Detmold StD Peter Goldkuhle e StD Stefan Blumenthal Bezirksregierung Detmold Fachberatung Physik Leopoldstraße 13-15 32756 Detmold nrw-detmold@ipho.info NRW Düsseldorf LRSD Norbert Stirba Bezirksregierung Düsseldorf Am Bonneshof 35 40474 Düsseldorf nrw-duesseldorf@ipho.info NRW Köln StD Dieter Stauder Zentrum für schulpraktische Lehrerausbildung Bonn Godesberger Allee 136 53175 Bonn nrw-koeln@ipho.info NRW Münster LRSD Klaus Dingemann e Reinhard Beer Bezirksregierung Münster Albrecht-Thaer-Str. 9 48147 Münster nrw-muenster@ipho.info Rheinland-Pfalz OStR Christoph Holtwiesche Rabanus-Maurus-Gymnasium 117er Ehrenhof 2 55118 Mainz rheinland-pfalz@ipho.info Saarland Dr. Doris Simon Theodor-Heuss-Gymnasium Quierschieder Weg 4 66280 Sulzbach saarland@ipho.info Sachsen Joachim Brucherseifer Wilhelm-Ostwald-Gymnasium Willi-Bredel-Str. 15 04279 Leipzig sachsen@ipho.info Sachsen-Anhalt Lutz Bothendorf Werner-von-Siemens Gymnasium Stendaler Str. 10 39106 Magdeburg sachsen-anhalt@ipho.info Schleswig-Holstein OStR Stefan Burzin Werner-Heisenberg-Gymnasium Rosenstraße 41 25746 Heide schleswig-holstein@ipho.info Thüringen SR Harald Ensslen Staatliches Studienseminar für Lehrerausbildung Außenstelle Jena Philosophenweg 26 07743 Jena thueringen@ipho.info Indirizzi dei coordinatori regionali Sul fronte sono raffigurate bolle di sapone illuminate di lato con un raggio laser. Per il liquido delle bolle di sapone, si sono mescolati 200 mL di acqua distillata con 60 mL di detersivo per piatti verde e 25 mL di sciroppo di barbabietola da zucchero. Hai scattato tu stesso delle ottime foto che hanno a che fare con la fisica? Allora inviaci la tua foto con una breve spiegazione a info@ipho.info. Per le migliori foto c'è un premio e la possibilità che la foto venga stampata su uno dei prossimi poster dell'IPhO. Informazioni sui quattro turni di selezione per la 44ª IPhO 2013
 
 
 <!--fig:start-->
 ![[_attachments/44_IPhO_2013_1Rd_Handzettel_web/44_IPhO_2013_1Rd_Handzettel_web_p3_f4.png]]
-*bruco che scala uno scalino alto 10 cm *
+*bruco che scala un gradino alto 10 cm*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
@@ -749,31 +459,31 @@ Informazioni sui quattro round di selezione per il 44o IPhO 2013
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BDddFUuJGhRPsFhKq1XR-jdkCCcCfy1r/view)
 
-# # Figura
+## Figure
 
-# # Figura
+## Figure
 
-# # Figura
+## Figure
 
-# # Figura
+## Figure
 
-# # Figura
+## Figure
 
-# # Figura
+## Figure
 
-# # Figura
+## Figure
 
-# # Figura
+## Figure
 
-# # Figura
+## Figure
 
-# # Figura
+## Figure
 
-# # Figura
+## Figure
 
-# # Figura
+## Figure
 
 <!--fig:start-->
-**Quesito 4**  riflettore a semisfera argentata
+**Quesito 4** — riflettore a semisfera argentata
 ![[_attachments/44_IPhO_2013_1Rd_Handzettel_web/44_IPhO_2013_1Rd_Handzettel_web_p3_f3.png]]
 <!--fig:end-->

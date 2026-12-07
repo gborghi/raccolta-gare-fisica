@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="BPhO 2011 — Quesito 1" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/gas,object/tank-container"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="BPhO 2011 — Quesito 1" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/gas,object/tank-container,topic/thermodynamics,topic/kinetic-theory"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -26,7 +26,7 @@ tags:
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1FoD_qhtR8AH57_Xu9pn8Ca808x3Jeq-q/view)
 
 
@@ -39,12 +39,12 @@ tags:
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1FoD_qhtR8AH57_Xu9pn8Ca808x3Jeq-q/view)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="BPhO 2011 — Quesito 2" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/resistor"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="BPhO 2011 — Quesito 2" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/resistor,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -89,7 +89,7 @@ tags:
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="BPhO 2011 — Quesito 3" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/point-charge"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="BPhO 2011 — Quesito 3" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/point-charge,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -120,7 +120,7 @@ tags:
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="BPhO 2011 — Quesito 4" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/rope-string"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="BPhO 2011 — Quesito 4" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/rope-string,topic/newtonian-mechanics,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -143,7 +143,7 @@ What is:
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1FoD_qhtR8AH57_Xu9pn8Ca808x3Jeq-q/view)
 
 
@@ -166,12 +166,12 @@ Che cos'è:
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1FoD_qhtR8AH57_Xu9pn8Ca808x3Jeq-q/view)
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="BPhO 2011 — Quesito 5" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/mirror"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="BPhO 2011 — Quesito 5" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/mirror,topic/newtonian-mechanics,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -208,7 +208,7 @@ Quando il Sole è direttamente sopra di sé, un angolo di luce che entra in un a
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="BPhO 2011 — Quesito 6" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/nucleus,object/atom"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="BPhO 2011 — Quesito 6" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/nucleus,object/atom,topic/nuclear-e-particle-physics,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -245,7 +245,7 @@ I) Quali sono le probabili fonti di radiazioni prodotte?
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="BPhO 2011 — Quesito 7" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="BPhO 2011 — Quesito 7" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -276,7 +276,7 @@ I) Quali sono le probabili fonti di radiazioni prodotte?
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="BPhO 2011 — Quesito 8" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/ball,object/rope-string,object/rod"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="BPhO 2011 — Quesito 8" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/ball,object/rope-string,object/rod,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -299,7 +299,7 @@ I) Quali sono le probabili fonti di radiazioni prodotte?
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Ball (object)|Ball]], [[Rope/String (object)|Rope/String]], [[Rod (object)|Rod]]
+**Objects:** [[Ball (object)|Ball]], [[Rope-String (object)|Rope/String]], [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1FoD_qhtR8AH57_Xu9pn8Ca808x3Jeq-q/view)
 
 
@@ -322,12 +322,12 @@ I) Quali sono le probabili fonti di radiazioni prodotte?
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Ball (object)|Ball]], [[Rope/String (object)|Rope/String]], [[Rod (object)|Rod]]
+**Objects:** [[Ball (object)|Ball]], [[Rope-String (object)|Rope/String]], [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1FoD_qhtR8AH57_Xu9pn8Ca808x3Jeq-q/view)
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="BPhO 2011 — Quesito 9" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/sphere"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="BPhO 2011 — Quesito 9" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/sphere,topic/newtonian-mechanics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -366,7 +366,7 @@ I) Quali sono le probabili fonti di radiazioni prodotte?
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="BPhO 2011 — Quesito 10" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/ball,object/rope-string,object/point-charge"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="BPhO 2011 — Quesito 10" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/ball,object/rope-string,object/point-charge,topic/electrostatics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -379,7 +379,7 @@ I) Quali sono le probabili fonti di radiazioni prodotte?
 **Topic:** [[Electrostatics]], [[Newtonian Mechanics]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Ball (object)|Ball]], [[Rope/String (object)|Rope/String]], [[Point Charge (object)|Point Charge]]
+**Objects:** [[Ball (object)|Ball]], [[Rope-String (object)|Rope/String]], [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1FoD_qhtR8AH57_Xu9pn8Ca808x3Jeq-q/view)
 
 
@@ -392,12 +392,12 @@ I) Quali sono le probabili fonti di radiazioni prodotte?
 **Topic:** [[Electrostatics]], [[Newtonian Mechanics]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Ball (object)|Ball]], [[Rope/String (object)|Rope/String]], [[Point Charge (object)|Point Charge]]
+**Objects:** [[Ball (object)|Ball]], [[Rope-String (object)|Rope/String]], [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1FoD_qhtR8AH57_Xu9pn8Ca808x3Jeq-q/view)
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="BPhO 2011 — Quesito 11" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/manometer,object/gas"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="BPhO 2011 — Quesito 11" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/manometer,object/gas,topic/fluid-mechanics,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -438,7 +438,7 @@ I) Quali sono le probabili fonti di radiazioni prodotte?
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="BPhO 2011 — Quesito 12" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/battery,object/capacitor"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="BPhO 2011 — Quesito 12" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/battery,object/capacitor,topic/circuits,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -477,7 +477,7 @@ I) Quali sono le probabili fonti di radiazioni prodotte?
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="BPhO 2011 — Quesito 13" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/spring,object/block"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="BPhO 2011 — Quesito 13" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/spring,object/block,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -514,7 +514,7 @@ I) Quali sono le probabili fonti di radiazioni prodotte?
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="BPhO 2011 — Quesito 14" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/cylinder"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="BPhO 2011 — Quesito 14" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/cylinder,topic/thermodynamics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -545,7 +545,7 @@ I) Quali sono le probabili fonti di radiazioni prodotte?
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="BPhO 2011 — Quesito 15" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="BPhO 2011 — Quesito 15" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 

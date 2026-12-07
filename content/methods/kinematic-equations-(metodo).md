@@ -5,8 +5,6 @@ concept_id: method_kinematic_equations
 tags:
   - graph/method
 ---
-<img class="concept-icon" src="../static/concept-icons/kinematic-equations-metodo.svg" alt="" loading="lazy">
-
 
 
 *Method* — **3272** problemi/quesiti.

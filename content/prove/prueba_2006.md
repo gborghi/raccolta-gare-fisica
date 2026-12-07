@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 2006 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Onde e Oscillazioni,object/wedge,object/block"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 2006 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Onde e Oscillazioni,object/wedge,object/block,topic/newtonian-mechanics,topic/conservation-of-momentum,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -84,57 +84,31 @@ de la cuña. Considere $g = 10\ \text{m/s}^2$.
 
 Problema 1: Un gioco divertente sulla pista di ghiaccio.
 
-Un bambino entra in una pista di pattinaggio su ghiaccio e trova sulla superficie della pista di pattinaggio su ghiaccio.
-pista perfettamente liscia e orizzontale, una cucina omogenea di legno la cui forma è
-Schematizza la figura 1.
+Un bambino entra in una pista di pattinaggio sul ghiaccio e trova sulla superficie della pista, perfettamente liscia e orizzontale, una cuneo omogeneo di legno la cui forma è schematizzata nella Figura 1.
 
-Figura 1a: Taglio per piano verticale
-contenente i centri di massa della
-La cucina e la pesa.
-Figura 1b: Vista dal punto di vista della
-la cucina e la pesa nella sua posizione iniziale.
+Figura 1a: Sezione tramite un piano verticale che contiene i centri di massa della cuneo e del peso. Figura 1b: Vista prospettica della cuneo e del peso nella loro posizione iniziale.
 
-La cucina ha massa $M = 2\ \text{kg}$, la sua faccia superiore forma un angolo di $30^\circ$ rispetto alla
-pianta orizzontale, formando così una rampa il cui bordo superiore si trova
-a una altezza $h_1 = 20\ \text{cm}$ del pavimento, mentre il bordo inferiore è a una altezza $h_2 = 5\ \text{cm}$.
-Il bambino scopre divertente il gioco che consiste nel posizionare un peso omogeneo di
-di massa $m = 0,5\ \text{kg}$ (che può essere considerata un punto), a metà del
-il bordo superiore della cucina, che quando viene liberata inizia a scivolare sul piano
-inclinato fino a cadere dal bordo inferiore della cucina. Nel suo gioco, il bambino non sostiene
-la cucina, che si appoggia liberamente sul ghiaccio; e all'istante di rilasciare il peso
-Entrambi, la cucina e la pesatura, sono a riposo rispetto al pavimento.
-Supponiamo che non ci sia un taglio tra la pesata e la rampa e non ci sia un taglio.
-Tra la conia e il ghiaccio, rispondi:
+La cuneo ha massa $M = 2\ \text{kg}$; la sua faccia superiore forma un angolo di $30^\circ$ rispetto al piano orizzontale, formando così una rampa il cui bordo superiore si trova a un'altezza $h_1 = 20\ \text{cm}$ dal pavimento, mentre il bordo inferiore si trova a un'altezza $h_2 = 5\ \text{cm}$. Il bambino scopre, divertito, il gioco che consiste nel collocare un peso omogeneo di piombo di massa $m = 0,5\ \text{kg}$ (il quale può essere considerato puntiforme) a metà del bordo superiore della cuneo; quando viene rilasciato, il peso inizia a scivolare lungo il piano inclinato finché non cade dal bordo inferiore della cuneo. Nel suo gioco, il bambino non sostiene la cuneo, la quale poggia liberamente sul ghiaccio; e nell'istante in cui il peso viene rilasciato, entrambi, la cuneo e il peso, sono in quiete rispetto al pavimento. Supponendo che non vi sia attrito tra il peso e la rampa e che non vi sia alcun attrito nemmeno tra la cuneo e il ghiaccio, risponda al seguente
 
-Questione
+Questionario
 
-a) Spetta a figura 1a i vettori di tutte le forze esterne che agiscono
-Il sistema meccanico composto dalla cuva e dal peso. Indicare i valori
-di quelle forze che si determinano a partire dai dati.
-b) Selezionare un sistema di coordinate in piano verticale, fisso al binario, che
-contenente i centri di massa della cucina e il peso e che è utile per
-descrivere il movimento delle parti del sistema meccanico. Stabilire la
-Relazione tra le coordinate verticali e orizzontali dei centri
-di massa e di peso della cucina e angolo $\alpha$. In figura 1a, punto A indica:
-la posizione del centro di massa della cucina, che si trova a una distanza
-orizzontale a e a una distanza verticale b dal punto B della cucina.
+a) Disegni, nella Figura 1a, i vettori di tutte le forze esterne che agiscono.
+Sul sistema meccanico composto dalla cuneo e dal peso. Indichi i valori di quelle forze che risultano determinate a partire dai dati.
+b) Scelga un sistema di coordinate in un piano verticale, fisso alla pista, che
+Contenga i centri di massa della cuneo e del peso e risulti utile per descrivere il moto delle parti del sistema meccanico. Stabilisca la relazione che esiste tra le coordinate verticali e orizzontali dei centri di massa della cuneo e del peso e l'angolo $\alpha$. Nella Figura 1a, il punto A indica la posizione del centro di massa della cuneo, il quale si trova a una distanza orizzontale a e a una distanza verticale b dal punto B della cuneo.
 
-Durante la discesa del peso per la rampa: questa quotazione è per i punti c) a) f)
+Durante la discesa del peso lungo la rampa: |questa annotazione è per i punti c) - f)|
 
-c) Descrive qualitativamente il movimento del centro di massa del sistema
-composto dalla cucina e pesa e dice come si muove la cucina.
-d) Scrivere il rapporto tra i componenti orizzontali e verticali della velocità di
-il pesce e la cucina, visti da un osservatore che sta sul ghiaccio.
-(e) Determina se l'energia meccanica totale viene conservata o meno, per un osservatore in
-Riposo sul tracciato, spiegando il perché.
-(f) Quali sono tutte le quantità fisiche del sistema meccanico che sono
-- La conservazione? Scrivi le corrispondenti equazioni di conservazione,
-espressi nel sistema di coordinate di item (b).
+c) Descriva qualitativamente il moto del centro di massa del sistema
+È composto dalla cuneo e dal peso, e dica come si muove il cuneo.
+d) Scriva la relazione tra le componenti orizzontale e verticale della velocità di
+La bilancia e la cuneo, viste da un osservatore fermo sul ghiaccio.
+e) Determina se l'energia meccanica totale si conserva o no, per un osservatore in
+Riposo sulla pista, spiegando perché. f) Quali sono tutte le grandezze fisiche del sistema meccanico che si conservano? Scrivere le corrispondenti equazioni di conservazione, espresse nel sistema di coordinate dell'item (b).
 
-Dopo aver pesato, lascia la rampa:
+Dopo che il peso lascia la rampa:
 
-g) Calcolare nel sistema di coordinate di item (b) il valore dell'energia cinetica
-della cucina. Considera $g = 10\ \text{m/s}^2$.
+g) Calcoli, nel sistema di coordinate dell'elemento (b), il valore dell'energia cinetica della cuneo. Si consideri $g = 10\ \text{m/s}^2$.
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]], [[Conservation of Energy]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -146,34 +120,41 @@ della cucina. Considera $g = 10\ \text{m/s}^2$.
 
 Problem 1: A fun game on the ice rink.
 
-A child enters an ice skating rink and finds on the surface of the perfectly smooth and horizontal rink a homogeneous wooden wedge whose shape is sketched in Figure 1.
+A boy enters an ice skating rink and finds, on the perfectly smooth and horizontal surface of the rink, a homogeneous wooden wedge whose shape is schematically shown in Figure 1.
 
-Figure 1a: Cross-section by a vertical plane containing the centers of mass of the wedge and the weight.
-Figure 1b: Perspective view of the wedge and the weight in their initial position.
+Figure 1a: Section through a vertical plane containing the centers of mass of the wedge and the weight. Figure 1b: Perspective view of the wedge and the weight in their initial position.
 
-The wedge has mass $M = 2\ \text{kg}$, its upper face forms an angle of $30^\circ$ with respect to the horizontal plane, thus forming a ramp whose upper edge is at a height $h_1 = 20\ \text{cm}$ from the floor, while the lower edge is at a height $h_2 = 5\ \text{cm}$.
-The child delightedly discovers the game consisting of placing a homogeneous lead weight of mass $m = 0,5\ \text{kg}$ (which can be considered a point mass) at the middle of the upper edge of the wedge, which when released begins to slide down the inclined plane until it falls off the lower edge of the wedge. In his game, the child does not hold the wedge, which rests freely on the ice; and at the instant of releasing the weight, both the wedge and the weight are at rest with respect to the floor.
-Assuming there is no friction between the weight and the ramp and also no friction between the wedge and the ice, answer the following
+The wedge has a mass of $M = 2\ \text{kg}$; its upper face forms an angle of $30^\circ$ with the horizontal plane, thus forming a ramp whose upper edge is at a height of $h_1 = 20\ \text{cm}$ above the floor, while the lower edge is at a height of $h_2 = 5\ \text{cm}$. Amusedly, the child discovers the game that consists of placing a homogeneous lead weight of mass $m = 0,5\ \text{kg}$ (which can be regarded as a point mass) at the midpoint of the wedge's upper edge; when released, the weight begins to slide down the inclined plane until it falls off the wedge's lower edge. In the child's game, the child does not hold the wedge, which rests freely on the ice; and at the instant the weight is released, both the wedge and the weight are at rest relative to the floor. Assuming that there is no friction between the weight and the ramp and no friction whatsoever between the wedge and the ice, answer the following
 
 Questionnaire
 
-a) In Figure 1a, draw the vectors of all the external forces acting on the mechanical system consisting of the wedge and the weight. Indicate the values of those forces that are determined from the data.
-b) Choose a coordinate system in a vertical plane, fixed to the track, that contains the centers of mass of the wedge and the weight and that is useful to you for describing the motion of the parts of the mechanical system. Establish the relationship that exists between the vertical and horizontal coordinates of the centers of mass of the wedge and of the weight and the angle $\alpha$. In Figure 1a, point A indicates the position of the center of mass of the wedge, which is at a horizontal distance a and a vertical distance b from point B of the wedge.
+a) Draw in Figure 1a the vectors of all the external forces acting.
+Regarding the mechanical system composed of the wedge and the weight. Indicate the values of those forces that are determined from the data.
+b) Choose a coordinate system in a vertical plane, fixed to the track, which
+It should contain the centers of mass of the wedge and the weight and be useful for describing the motion of the parts of the mechanical system. Establish the relationship between the vertical and horizontal coordinates of the centers of mass of the wedge and the weight and the angle $\alpha$. In Figure 1a, point A indicates the position of the center of mass of the wedge, which is at a horizontal distance a and a vertical distance b from point B of the wedge.
 
-During the descent of the weight along the ramp: |this note is for points c) to f)|
+During the descent of the weight down the ramp: |this note applies to points c) to f)|
 
-c) Describe qualitatively the motion of the center of mass of the system consisting of the wedge and the weight and say how the wedge moves.
-d) Write the relationship between the horizontal and vertical components of the velocity of the weight and of the wedge, as seen by an observer standing on the ice.
-e) Determine whether or not the total mechanical energy is conserved, for an observer at rest on the track, explaining why.
-f) What are all the physical quantities of the mechanical system that are conserved? Write the corresponding conservation equations, expressed in the coordinate system of item (b).
+c) Describe qualitatively the motion of the center of mass of the system.
+It is composed of the wedge and the weight, and state how the wedge moves.
+d) Write the relationship between the horizontal and vertical components of the velocity of
+The scale and the wedge, as seen by an observer standing on the ice.
+e) Determine whether the total mechanical energy is conserved or not, for an observer in
+Rests on the track, explaining why. f) What are all the physical quantities of the mechanical system that are conserved? Write the corresponding conservation equations, expressed in the coordinate system of item (b).
 
 After the weight leaves the ramp:
 
 g) Calculate, in the coordinate system of item (b), the value of the kinetic energy of the wedge. Consider $g = 10\ \text{m/s}^2$.
 
+**Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]], [[Conservation of Energy]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Wedge (object)|Wedge]], [[Block (object)|Block]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1kqV2Civ8DnkVSRwDuQvtkJHJXW7fN6oD/view)
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 2006 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Onde e Oscillazioni,object/nucleus"></span>
+
+<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 2006 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Onde e Oscillazioni,object/nucleus,topic/nuclear-e-particle-physics,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -224,41 +205,24 @@ Figura 2: Esquema de la posición de la bomba de Co con respecto a la zona a irr
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 2: radioterapia.
+Problema 2: Radioterapia.
 
-È noto che per il trattamento di alcuni tipi di tumori si utilizza una fonte di
-radioattivo di cobalto ($^{60}$Co), comunemente chiamato pompa di cobalto. In un certo
-La necessità di utilizzare la bomba di cobalto in ospedale è stata presentata.
-Remos® cura per un paziente che presentava un tumore a $8\ \text{cm}$ di profondità in
-la zona addominale. Il dosaggio massimo per unità di tempo della pompa di cobalto del
-La temperatura di un'acqua di $0,5\ \text{cm}$ era di $120\ \text{cGy/min}$. (vedi definizione di
-Questa e altre unità a piedi).
+È noto che, per il trattamento di alcuni tipi di tumore, si utilizza una sorgente radioattiva di cobalto ($^{60}$Co), comunemente chiamata bomba al cobalto. In una certa occasione, si rese necessario impiegare la bomba al cobalto presso l'Ospedale “Te Cura Remos” per trattare un paziente che presentava un tumore a una profondità di $8\ \text{cm}$ nella zona addominale. La dose massima per unità di tempo della bomba al cobalto dell'ospedale, a una profondità nell'acqua di $0,5\ \text{cm}$, era di $120\ \text{cGy/min}$. (vedere la definizione di questa e di altre unità a piè di pagina).
 
-Consigne
+Istruzioni
 
-1. Determina la dose per unità di tempo corrispondente alla profondità che
-il tumore del paziente è localizzato, sapendo che il corpo umano per questo
-tipo di radiazioni si comporta come l'acqua. Per questo, utilizzare il grafico di
-figura 1 indicando la percentuale di dose in base alla profondità $z$
-(PDP) per la bomba di Cobalt dell'ospedale.
-2. Determina il tempo (in minuti e secondi) necessario per applicare un
-dose di $180\ \text{cGy}$ sul tumore.
-3. Non appena la dose massima della bomba di cobalto è stata attenuata sapendo che
-La media di vita del cobalto radioattivo è $k = 5,27$ anni e la curva di
-La calibrazione della figura 1 è stata misurata tre mesi prima del momento in cui è stata usata in
-Il paziente che sta trattando? Quanto si modifica il tempo di applicazione
-se si considera la decadenza di $^{60}$Co per l'applicazione della stessa dose di $180\ \text{cGy}$?.
+1. Determinate la dose per unità di tempo corrispondente alla profondità che
+Il tumore del paziente è localizzato, sapendo che, per questo tipo di radiazione, il corpo umano si comporta come l'acqua. A tal fine, utilizzare il grafico della figura 1, in cui è indicata la percentuale di dose in funzione della profondità $z$ (PDP) per la bomba a cobalto dell'ospedale. 2. Determinare il tempo (in minuti e secondi) necessario per applicare una dose di $180\ \text{cGy}$ sul tumore. 3. Di quanto si è attenuata la dose massima della bomba a cobalto, sapendo che l'emivita del cobalto radioattivo è di $k = 5,27$ anni e che la curva di calibrazione della figura 1 è stata misurata tre mesi prima del momento in cui è stata utilizzata sul paziente in trattamento? Di quanto si modifica il tempo di applicazione tenendo conto del decadimento del $^{60}$Co per l'applicazione della stessa dose di $180\ \text{cGy}$?
 
 Definizioni
 
-• L'energia depositata per unità di massa è denominata GREY.
-Gy = Joule/kg [J/kg]
+• L'energia depositata per unità di massa è chiamata GREY; la sua unità è il Gy = joule/chilogrammo [J/kg]
 
 • $\text{PDP} = \dfrac{\text{Dosis a la profundidad } z}{\text{Dosis en el máximo}} \times 100$.
 
-Figura 1: Percentuale di dose in base alla profondità per $^{60}$Co in acqua.
+Figura 1: Percentuale di dose in funzione della profondità per $^{60}$Co in acqua.
 
-Figura 2: Schema della posizione della bomba di Co rispetto all'area da irradiare.
+Figura 2: Schema della posizione della bomba di Co rispetto alla zona da irradiazione.
 
 **Topic:** [[Nuclear & Particle Physics]], [[Modern-Quantum Physics]]
 **Metodi:** [[Radioactive Decay Law (metodo)|Radioactive Decay Law]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -268,41 +232,24 @@ Figura 2: Schema della posizione della bomba di Co rispetto all'area da irradiar
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem two: radiation therapy.
+Problem 2: Radiotherapy.
 
-It is known that for the treatment of certain types of tumors a source is used.
-radioactive cobalt ($^{60}$Co), commonly called cobalt pump. In a certain
-The need to use the cobalt pump in the hospital was presented on the occasion.
-Remos® is used to treat a patient who had a tumor at $8\ \text{cm}$ depth in the
-the abdominal area. Maximum dose per unit of time of the cobalt pump
-hospital, a una profundidad en agua de $0,5\ \text{cm}$ era de $120\ \text{cGy/min}$. (see definition of
-This and other units on foot).
+It is known that a radioactive cobalt source ($^{60}$Co), commonly called a cobalt bomb, is used to treat certain types of tumors. On one particular occasion, there arose a need to use the cobalt bomb at the “Te Cura Remos” Hospital to treat a patient who had a tumor at a depth of $8\ \text{cm}$ in the abdominal region. The maximum dose per unit time from the hospital's cobalt bomb, at a depth in water of $0,5\ \text{cm}$, was $120\ \text{cGy/min}$. (See the footnote for the definition of this and other units.)
 
-Consignments
+Instructions
 
-1. Determine the dose per unit time corresponding to the depth at which the
-The patient's tumor is located, knowing that the human body for this
-radiation type behaves like water. For this use the graph of the
-Figure 1 showing the percentage of dose based on depth $z$
-(PDP) for the Cobalt bomb from the hospital.
-2. Determine the time (in minutes and seconds) required for a
-The dose of $180\ \text{cGy}$ on the tumor.
-3. As soon as the maximum dose of the cobalt bomb has been attenuated knowing that
-The half-life of radioactive cobalt is $k = 5,27$ years and the curve of
-The calibration of Figure 1 was measured three months before the time of use in
-the patient being treated? How much is the time of application changed by
-The following table shows the decay of $^{60}$Co for the same dose of $180\ \text{cGy}$.
+1. Determine the dose per unit time corresponding to the depth that
+The patient's tumor is located, knowing that for this type of radiation the human body behaves like water. For this, use the graph in Figure 1, which shows the percentage of dose as a function of depth $z$ (PDP) for the hospital's cobalt bomb. 2. Determine the time (in minutes and seconds) required to deliver a dose of $180\ \text{cGy}$ to the tumor. 3. By how much has the maximum dose from the cobalt bomb been attenuated, knowing that the half-life of radioactive cobalt is $k = 5,27$ years and that the calibration curve in Figure 1 was measured three months before the time it was used on the patient being treated? By how much does the application time change when taking into account the decay of $^{60}$Co for the delivery of the same dose of $180\ \text{cGy}$?
 
-The following definitions
+Definitions
 
-• The energy deposited per unit of mass is called GREY.
-The following is the list of the products of the Union.
+• The energy deposited per unit mass is called the gray; its unit is the Gy = joule per kilogram [J/kg].
 
 • $\text{PDP} = \dfrac{\text{Dosis a la profundidad } z}{\text{Dosis en el máximo}} \times 100$.
 
-Figure 1: Percentage of dose based on depth for $^{60}$Co in water.
+Figure 1: Percentage dose versus depth for $^{60}$Co in water.
 
-Figure 2: Schematic of the position of the Co pump with respect to the area to be irradiated.
+Figure 2: Schematic of the position of the Co source relative to the area to be irradiated.
 
 **Topic:** [[Nuclear & Particle Physics]], [[Modern-Quantum Physics]]
 **Metodi:** [[Radioactive Decay Law (metodo)|Radioactive Decay Law]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -312,7 +259,7 @@ Figure 2: Schematic of the position of the Co pump with respect to the area to b
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 2006 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Onde e Oscillazioni,object/resistor,object/battery,object/droplet"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 2006 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Onde e Oscillazioni,object/resistor,object/battery,object/droplet,topic/circuits,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -478,160 +425,112 @@ El objetivo de esta práctica e
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 3: Uno stabilizzatore di bassa tensione in corrente continua.
+Problema 3: Un stabilizzatore a bassa tensione per corrente continua.
 
-È noto che esistono elementi elettrici che non rispettano la Legge di Ohm. Ovvero, la relazione tra la corrente $I$ che li attraversa e la differenza di potenziale $U$ a cui sono collegati è data da una funzione $I(U)$ che non è lineare. Un esempio di questa dipendenza, che corrisponde a una lampada a incandescenza L, è mostrato nella figura 2. Supponiamo di montare il circuito in corrente continua della figura 1, in cui usiamo la lampada L che risponde alla curva della figura 2. Il circuito è costituito da una sorgente di corrente continua la cui differenza di potenziale è $e = 6\ \text{V}$ e la cui resistenza interna può essere considerata nulla; $r$ è la resistenza limitatrice della corrente attraverso L.
-Tra i punti D ed E è collegata una resistenza $R$ in modo tale che tra D e C la resistenza è $R_1$ e tra C ed E è $R_2$ (cioè, $R = R_1 + R_2$). Le resistenze $R$ e $r$ hanno valori indipendenti dall'intensità di corrente del circuito; cioè, rispettano la Legge di Ohm.
-Questo circuito può funzionare come uno stabilizzatore della differenza di potenziale tra
-A e B.
+È noto che esistono componenti elettrici che non obbediscono alla legge di Ohm. Vale a dire che la relazione tra la corrente $I$ che li attraversa e la differenza di potenziale $U$ a cui sono collegati è data da una funzione $I(U)$ non lineare. Un esempio di questa dipendenza, relativo a una lampada a incandescenza L, è mostrato nella figura 2. Supponiamo di montare il circuito a corrente continua della figura 1, in cui utilizziamo la lampada L che segue la curva della figura 2. Il circuito è costituito da una sorgente di corrente continua la cui differenza di potenziale è $e = 6\ \text{V}$ e la cui resistenza interna può essere considerata nulla; $r$ è la resistenza limitatrice di corrente attraverso L. Tra i punti D ed E è collegata una resistenza $R$ in modo tale che tra D e C la resistenza sia $R_1$ e tra C ed E sia $R_2$ (ossia $R = R_1 + R_2$). Le resistenze $R$ e $r$ hanno valori indipendenti dall'intensità di corrente del circuito; vale a dire che obbediscono alla legge di Ohm. Questo circuito può funzionare come stabilizzatore della differenza di potenziale tra A e B.
 
-Quesiti
+Istruzioni
 
-1. Per il caso in cui in L circoli una corrente $I = 0,2\ \text{A}$, determinare, dalla figura 2, il valore di $U$ corrispondente e calcolare il valore di $r$ affinché ciò avvenga.
-Nei punti seguenti si consideri che il valore di $r$ sia quello corrispondente a quello calcolato in questo punto.
-2. Trovare, analiticamente o graficamente, utilizzando la figura 2, il valore della corrente massima, $I_m$, che circola in $r$ quando L è cortocircuitata ($U = 0$). Segnare tale valore sull'asse $I$ nella scala indicata.
-3. Determinare il valore di $R_1$, nel circuito della figura 1 con $U = 2\ \text{V}$, per il quale la differenza di potenziale tra A e B sia uguale a zero.
-La lampada L in qualsiasi punto di lavoro sulla curva della figura 2 presenta una “resistenza differenziale” $R_D$, definita dal valore della pendenza della retta tangente alla curva $I = I(U)$ nel punto di lavoro considerato.
-In altre parole, se il valore di $U$ cambia di un valore piccolo $\Delta U$ e di conseguenza il valore di $I$ cambia anch'esso di un valore piccolo $\Delta I$, la resistenza $R_D$ è data da
+1. Nel caso in cui in L circoli una corrente $I = 0,2\ \text{A}$, determini, dalla figura 2,
+Determini il valore corrispondente di $U$ e calcoli il valore di $r$ affinché ciò avvenga. Nei punti seguenti si consideri che il valore di $r$ è quello corrispondente a quello calcolato in questo punto. 2. Trovare, in modo analitico o grafico, utilizzando la figura 2, il valore della corrente massima, $I_m$, che circola in $r$ quando L è in cortocircuito ($U = 0$). Segnalare tale valore sull'asse $I$, nella scala indicata. 3. Determini il valore di $R_1$, nel circuito della figura 1 con $U = 2\ \text{V}$, per cui la differenza di potenziale tra A e B sia uguale a zero. La lampada L, in qualsiasi punto di funzionamento sulla curva della figura 2, presenta una "resistenza differenziale" $R_D$, definita dal valore della pendenza della retta tangente alla curva $I = I(U)$ nel punto di funzionamento considerato. In altre parole, se il valore di $U$ varia di un piccolo valore $\Delta U$ e di conseguenza il valore di $I$ varia anch'esso di un piccolo valore $\Delta I$, la resistenza $R_D$ è data da
 
 $$R_D = \dfrac{\Delta U}{\Delta I}$$
 
 Figura 1: Circuito.
 
-4. Determinare il valore di $R_1$ per il quale la differenza di potenziale tra A e B, $U_{AB}$, rimane costante quando si verificano piccole variazioni della differenza di potenziale della sorgente ($|\Delta e| < 1\ \text{V}$). Calcolare il valore di $U_{AB}$ per il valore di $R_1$ calcolato. In questo paragrafo si useranno le informazioni contenute nella figura 2 per fare i calcoli. Eseguire i calcoli al primo ordine nelle variazioni $\Delta e$, $\Delta I$ e $\Delta U$.
-Si supponga ora che il circuito della figura 1 venga usato come una sorgente stabilizzata di bassa tensione per collegare tra i terminali A e B un dispositivo elettronico che ha una resistenza interna $r_0 = 1000\ \Omega$ e la cui tensione normale di funzionamento è $U_0 = 1,5\ \text{V}$. Si sa inoltre che tale dispositivo elettronico si disconnette se la corrente $i_0$ che lo attraversa subisce variazioni nel tempo $\Delta i_0 > 0,0003\ \text{A}$.
-5. Se il valore di $U_{AB}$ corrisponde a quello calcolato nel punto precedente, funzionerà correttamente il dispositivo elettronico collegato in queste condizioni?
-Giustificare la risposta.
-Figura 2: Corrente $I$ vs. $U$ corrispondente all'elemento L.
-OLIMPIADE ARGENTINA
-DI FISICA 2006
+4. Determina il valore di $R_1$ per cui la differenza di potenziale tra A e B, $U_{AB}$,
+Rimane costante quando si verificano piccole variazioni della differenza di potenziale della sorgente ($|\Delta e| < 1\ \text{V}$). Calcoli il valore di $U_{AB}$ per il valore di $R_1$ calcolato. In questa sezione userà le informazioni contenute nella figura 2 per effettuare i suoi calcoli. Esegua i calcoli al primo ordine nelle variazioni $\Delta e$, $\Delta I$ e $\Delta U$. Supponga ora che il circuito della figura 1 venga utilizzato come sorgente stabilizzata a bassa tensione per collegare, tra i morsetti A e B, un dispositivo elettronico che ha una resistenza interna $r_0 = 1000\ \Omega$ e la cui tensione normale di funzionamento è $U_0 = 1,5\ \text{V}$. Si sa inoltre che tale dispositivo elettronico si disconnette se la corrente $i_0$ che vi circola subisce variazioni nel tempo $\Delta i_0 > 0,0003\ \text{A}$. 5. Se il valore di $U_{AB}$ corrisponde a quello calcolato nel punto precedente, il dispositivo elettronico collegato in quelle condizioni funzionerà correttamente? Giustifichi la sua risposta. Figura 2: Corrente $I$ in funzione di $U$ relativa all'elemento L. OLIMPÍADA ARGENTINA DE FÍSICA 2006
 
 Istanza Nazionale
 
-PROVA SPERIMENTALE
-17 ottobre 2006
+PROVA SPERIMENTALE 17 ottobre 2006
 
-- Scrivete il vostro nome su tutti i fogli e numerateli.
-- Ricordate che non potete utilizzare calcolatrici programmabili né qualsiasi altro materiale non incluso nella prova, a parte gli strumenti di scrittura.
-- Prima di iniziare a risolvere ogni problema leggete attentamente TUTTO l'enunciato dello stesso.
-- Non lasciate alcun segno sul polistirolo. Usate gli spilli forniti.
+- Scriva il suo nome su tutte le pagine e le numeri.
+- Ricordi che non può utilizzare calcolatrici programmabili né alcun altro strumento.
+Materiale non incluso nella prova, ad eccezione degli strumenti di scrittura. - Prima di iniziare a risolvere ciascun problema, legga attentamente l'INTERO enunciato dello stesso. - Non lasci alcuna traccia sul tergopol. Utilizzi gli spilli forniti.
 
-- Al termine del tempo di misurazione SPEGNETE la torcia.
+- Al termine del tempo di misurazione, SPEGNERE la torcia.
 
 Nome:
 
-Numero totale di fogli consegnati (inclusa la copertina e gli enunciati):
-Olimpiada Argentina de Física
-Olimpiada Nacional de Física 2006
+Numero totale di fogli consegnati (inclusa la copertina e gli enunciati): Olimpiade Argentina di Fisica Olimpiade Nazionale di Fisica 2006
 
-Prova sperimentale:
-Misura dell'Angolo di Osservazione dell'Arcobaleno
+Prova sperimentale: Misurazione dell'angolo di osservazione dell'arcobaleno
 
-Nota Preliminare: Avrete a disposizione 40 minuti per effettuare una lettura comprensiva del materiale di questa guida di lavoro. Successivamente verrà indicato l'accensione delle torce LED di ciascuna squadra e si procederà allo spegnimento completo delle luci del laboratorio. Si lavorerà in condizioni di oscurità per 60 minuti, al termine dei quali si accenderanno finalmente le luci e NON verranno più spente. I restanti 80 minuti potranno essere dedicati alla stesura finale delle risposte del questionario.
+Nota preliminare: L'udienza disporrà di 40 minuti per effettuare una lettura comprensiva del materiale di questa guida di lavoro. Successivamente verrà indicato di accendere le torce LED di ciascun gruppo e si procederà allo spegnimento completo delle luci del laboratorio. Si lavorerà in condizioni di oscurità per 60 minuti; al termine di tale periodo, le luci verranno infine accese e NON saranno più spente. I restanti 80 minuti potranno essere dedicati alla stesura finale delle risposte al questionario.
 
 1. Introduzione
 
-L'arcobaleno è un fenomeno ottico associato alla riflessione e rifrazione della luce nelle gocce d'acqua presenti nell'atmosfera. Per l'osservazione naturale dell'arcobaleno è necessario che l'osservatore si trovi di spalle al sole e che davanti a lui si registri una precipitazione piovosa o si mantengano in sospensione gocce d'acqua nell'atmosfera a bassa quota.
-L'arcobaleno non ha una ubicazione fisica determinata nel cielo, la sua forma ad arco è un'illusione ottica generata dalle gocce d'acqua illuminate dal sole e la sua posizione apparente dipende dalla localizzazione dell'osservatore. Tuttavia, l'angolo con vertice nell'osservatore, che si forma tra la direzione di osservazione della porzione di arco di circonferenza e la direzione del centro ipotetico di detta circonferenza, è invariabilmente lo stesso indipendentemente dalla posizione dell'osservatore, dipendendo solo dall'indice di rifrazione dell'acqua e dal colore della luce. Questo fatto fu descritto da Descartes, il quale per la descrizione dell'arcobaleno confezionò nel 1637 il seguente diagramma:
-In questo diagramma di Descartes, l'angolo al quale facciamo riferimento è quello formato dalle rette EM ed ED . Notare che la direzione della retta che unisce l'osservatore e il
-"centro dell'arcobaleno" ( EM ) è parallela ai raggi che arrivano dal sole ( AB ).
-La spiegazione di Cartesio dell'arcobaleno è basata sulla rifrazione dei raggi del sole attraverso la superficie delle gocce d'acqua e sul verificarsi di una riflessione interna, secondo quanto lo stesso Cartesio schematizzò nella parte superiore del suo diagramma, e che può essere visto nuovamente nel seguente grafico:
+L'arcobaleno è un fenomeno ottico associato alla riflessione e alla rifrazione della luce nelle gocce d'acqua presenti nell'atmosfera. Per l'osservazione naturale dell'arcobaleno è necessario che l'osservatore abbia le spalle rivolte verso il sole e che davanti a lui si verifichi una precipitazione piovosa oppure che nell'atmosfera, a bassa quota, rimangano sospese gocce d'acqua. L'arcobaleno non ha una posizione fisica determinata nel cielo; la sua forma ad arco è un'illusione ottica generata dalle gocce d'acqua illuminate dal sole, e la sua posizione apparente dipende dalla posizione dell'osservatore. Tuttavia, l'angolo avente come vertice l'osservatore, formato tra la direzione di osservazione della porzione di arco di circonferenza e la direzione del centro ipotetico di tale circonferenza, è invariabilmente lo stesso indipendentemente dalla posizione dell'osservatore e dipende solo dall'indice di rifrazione dell'acqua e dal colore della luce. Questo fatto fu descritto da Cartesio, il quale, per descrivere l'arcobaleno, nel 1637 redasse il seguente diagramma: in questo diagramma di Cartesio, l'angolo a cui facciamo riferimento è quello formato dalle rette EM ed ED. Si noti che la direzione della retta che unisce l'osservatore e il "centro dell'arcobaleno" (EM) è parallela ai raggi che provengono dal sole (AB). La spiegazione cartesiana dell'arcobaleno si basa sulla rifrazione dei raggi solari attraverso la superficie delle gocce d'acqua e sul verificarsi di una riflessione interna, secondo quanto lo stesso Cartesio schematizzò nella parte superiore del suo diagramma e che si può vedere di nuovo nel grafico seguente:
 
-Rappresentazione schematica di un raggio di luce che incide su una goccia d'acqua, si rifrange attraverso la sua superficie in A, viene riflesso internamente in B ed emerge rifrangendosi nuovamente in C. Per semplificare il diagramma sono stati omessi quei raggi che non partecipano alla formazione dell'arcobaleno, come ad esempio il raggio riflesso nel punto A e il raggio rifratto che emerge dal punto B.
+Rappresentazione schematica di un raggio di luce che incide su una goccia d'acqua, viene rifratto attraverso la sua superficie in A, viene riflesso internamente in B ed emerge rifrangendosi nuovamente in C. Per semplificare il diagramma, sono stati omessi i raggi che non partecipano alla formazione dell'arcobaleno, come ad esempio il raggio riflesso nel punto A e il raggio rifratto che emerge dal punto B.
 
-L'angolo di nostro interesse è quello che si forma tra la direzione del fascio di luce incidente nella goccia (in A) e la direzione del fascio che emerge dalla stessa (in C)
-subendo una riflessione all'interno della goccia (in B). Mediante l'uso della
-Trigonometria, Cartesio dimostrò che questo angolo di deviazione assume un valore massimo per un determinato valore della distanza tra la retta del fascio incidente e il centro della goccia. Inoltre, questo angolo massimo non dipende dal raggio della goccia.
-Precisamente, questo angolo massimo è quello corrispondente all'osservazione dell'arcobaleno.
+L'angolo che ci interessa è quello formato tra la direzione del fascio di luce incidente sulla goccia (in A) e la direzione del fascio che emerge dalla stessa (in C) dopo aver subito una riflessione all'interno della goccia (in B). Avvalendosi della trigonometria, Descartes dimostrò che questo angolo di deviazione raggiunge un valore massimo per un determinato valore della distanza tra la retta del fascio incidente e il centro della goccia. Inoltre, questo angolo massimo non dipende dal raggio della goccia. Proprio questo angolo massimo corrisponde a quello dell'osservazione dell'arcobaleno.
 
-2. Svolgimento dell'Esperienza
+2. Sviluppo dell'esperienza
 
-Note importanti:
-• Dato che l'esperienza si svolgerà al buio, cercate di abituarvi alla penombra prima di iniziare a lavorare.
-• Evitate di rimanere abbagliati dalla torcia del vostro gruppo. Non osservate direttamente il LED acceso.
-• Fate in modo che il fascio di luce che esce dal vostro dispositivo non illumini direttamente lo spazio di lavoro dei vostri compagni.
-• Nel caso abbiate bisogno di luce per leggere, utilizzate la stessa torcia del vostro gruppo.
-• Non spostatevi per nessun motivo tra i banchi all'interno dell'aula.
-• Nel caso abbiate bisogno di uscire dal laboratorio, comunicate la vostra necessità al bidello di turno.
+Note importanti: • Poiché l'esperienza si svolgerà al buio, cerchi di abituarsi alla penombra prima di iniziare a lavorare. • Eviti di rimanere abbagliato dalla torcia del suo equipaggiamento. Non guardi direttamente il LED acceso. • Cerchi di fare in modo che il fascio di luce emesso dal suo equipaggiamento non illumini direttamente lo spazio di lavoro dei suoi colleghi. • Se ha bisogno di luce per leggere, utilizzi la stessa torcia del suo equipaggiamento. • Non si sposti in alcun caso tra i tavoli all'interno dell'aula. • Se ha bisogno di uscire dal laboratorio, comunichi la sua necessità al bidello di turno.
 
 L'obiettivo di questa pratica e
 
+**Topic:** [[Circuits]], [[Electrostatics]]
+**Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Graph Linearization (competenza)|Graph Linearization]]
+**Objects:** [[Resistor (object)|Resistor]], [[Battery (object)|Battery]], [[Droplet (object)|Droplet]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1kqV2Civ8DnkVSRwDuQvtkJHJXW7fN6oD/view)
+
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 3: A low-voltage direct current stabilizer.
+Problem 3: A low-voltage DC stabilizer.
 
-It is known that there are electrical elements that do not obey Ohm's Law. That is, the relationship between the current $I$ flowing through them and the potential difference $U$ to which they are connected is given by a function $I(U)$ that is not linear. An example of this dependence, which corresponds to an incandescent lamp L, is shown in figure 2. Suppose we assemble the direct current circuit of figure 1, in which we use the lamp L that responds to the curve of figure 2. The circuit consists of a direct current source whose potential difference is $e = 6\ \text{V}$ and whose internal resistance can be considered zero; $r$ is the current-limiting resistance through L.
-Between points D and E a resistance $R$ is connected in such a way that between D and C the resistance is $R_1$ and between C and E it is $R_2$ (that is, $R = R_1 + R_2$). The resistances $R$ and $r$ have values independent of the current intensity in the circuit; that is, they obey Ohm's Law.
-This circuit can function as a stabilizer of the potential difference between
-A and B.
+It is known that there are electrical elements that do not obey Ohm's law. That is, the relationship between the current $I$ flowing through them and the potential difference $U$ to which they are connected is given by a function $I(U)$ that is not linear. An example of this dependence, corresponding to an incandescent lamp L, is shown in Figure 2. Suppose we assemble the direct-current circuit of Figure 1, in which we use lamp L, which follows the curve in Figure 2. The circuit consists of a direct-current source whose potential difference is $e = 6\ \text{V}$ and whose internal resistance can be considered zero; $r$ is the current-limiting resistance in series with L. Between points D and E, a resistance $R$ is connected such that between D and C the resistance is $R_1$ and between C and E it is $R_2$ (that is, $R = R_1 + R_2$). Resistances $R$ and $r$ have values independent of the circuit current; that is, they obey Ohm's law. This circuit can function as a stabilizer for the potential difference between A and B.
 
-Questions
+Instructions
 
-1. For the case in which a current $I = 0,2\ \text{A}$ flows through L, determine, from figure 2, the corresponding value of $U$ and calculate the value of $r$ for this to occur.
-In the following points consider that the value of $r$ is the one corresponding to that calculated in this point.
-2. Find, analytically or graphically, using figure 2, the value of the maximum current, $I_m$, that flows through $r$ when L is short-circuited ($U = 0$). Mark this value on the $I$ axis on the indicated scale.
-3. Determine the value of $R_1$, in the circuit of figure 1 with $U = 2\ \text{V}$, for which the potential difference between A and B is equal to zero.
-The lamp L at any operating point on the curve of figure 2 has a “differential resistance” $R_D$, defined by the value of the slope of the line tangent to the curve $I = I(U)$ at the operating point considered.
-In other words, if the value of $U$ changes by a small value $\Delta U$ and consequently the value of $I$ also changes by a small value $\Delta I$, the resistance $R_D$ is given by
+1. For the case where a current $I = 0,2\ \text{A}$ flows through L, determine, from Figure 2,
+Find the corresponding value of $U$ and calculate the value of $r$ so that this happens. In the following points, assume that the value of $r$ is the one corresponding to that calculated at this point. 2. Find, analytically or graphically, using Figure 2, the value of the maximum current, $I_m$, flowing through $r$ when L is short-circuited ($U = 0$). Mark this value on the $I$ axis at the indicated scale. 3. Determine the value of $R_1$, in the circuit of Figure 1 with $U = 2\ \text{V}$, for which the potential difference between A and B is equal to zero. At any operating point on the curve in Figure 2, the lamp L has a "differential resistance" $R_D$, defined by the value of the slope of the tangent line to the curve $I = I(U)$ at the operating point considered. In other words, if the value of $U$ changes by a small amount $\Delta U$ and, consequently, the value of $I$ also changes by a small amount $\Delta I$, the resistance $R_D$ is given by
 
 $$R_D = \dfrac{\Delta U}{\Delta I}$$
 
 Figure 1: Circuit.
 
-4. Determine the value of $R_1$ for which the potential difference between A and B, $U_{AB}$, remains constant when small variations of the potential difference of the source occur ($|\Delta e| < 1\ \text{V}$). Calculate the value of $U_{AB}$ for the calculated value of $R_1$. In this section you will use information contained in figure 2 to make your calculations. Perform the calculations to first order in the variations $\Delta e$, $\Delta I$ and $\Delta U$.
-Assume now that the circuit of figure 1 is used as a stabilized low-voltage source to connect between terminals A and B an electronic device that has an internal resistance $r_0 = 1000\ \Omega$ and whose normal operating voltage is $U_0 = 1,5\ \text{V}$. It is also known that said electronic device disconnects if the current $i_0$ flowing through it undergoes variations over time $\Delta i_0 > 0,0003\ \text{A}$.
-5. If the value of $U_{AB}$ corresponds to the one calculated in the previous point, will the electronic device connected under those conditions work correctly?.
-Justify your answer.
-Figure 2: Current $I$ vs. $U$ corresponding to element L.
-ARGENTINE OLYMPIAD
-OF PHYSICS 2006
+4. Determine the value of $R_1$ for which the potential difference between A and B, $U_{AB}$,
+It remains constant when small variations occur in the source potential difference ($|\Delta e| < 1\ \text{V}$). Calculate the value of $U_{AB}$ for the calculated value of $R_1$. In this section, you will use information contained in Figure 2 to perform your calculations. Carry out the calculations to first order in the variations $\Delta e$, $\Delta I$, and $\Delta U$. Suppose now that the circuit in Figure 1 is used as a stabilized low-voltage source to connect, between terminals A and B, an electronic device having an internal resistance $r_0 = 1000\ \Omega$ and a normal operating voltage of $U_0 = 1,5\ \text{V}$. It is also known that said electronic device is disconnected if the current $i_0$ flowing through it undergoes variations over time $\Delta i_0 > 0,0003\ \text{A}$. 5. If the value of $U_{AB}$ corresponds to the value calculated in the previous item, will the electronic device connected under those conditions operate correctly? Justify your answer. Figure 2: Current $I$ vs. $U$ corresponding to element L. ARGENTINE PHYSICS OLYMPIAD 2006
 
 National Instance
 
-EXPERIMENTAL TEST
-October 17, 2006
+EXPERIMENTAL TEST, October 17, 2006
 
-- Write your name on all the sheets and number them.
-- Remember that you may not use programmable calculators or any other material not included in the test, apart from writing utensils.
-- Before starting to solve each problem, carefully read the ENTIRE statement of the problem.
-- Do not leave any mark on the styrofoam. Use the pins provided.
+- Write your name on all pages and number them.
+- Remember that you cannot use programmable calculators or any other ones
+Material not included in the test, apart from writing utensils. - Before starting to solve each problem, read the entire problem statement carefully. - Do not leave any marks on the tergopol. Use the pins provided.
 
-- When the measurement time is over, TURN OFF the flashlight.
+- When the measurement time is up, TURN OFF the flashlight.
 
 Name:
 
-Total number of sheets handed in (including the cover page and the problem statements):
-Argentine Physics Olympiad
-National Physics Olympiad 2006
+Total number of sheets submitted (including the cover page and the problem statements): Argentine Physics Olympiad, National Physics Olympiad 2006
 
-Experimental test:
-Measurement of the Observation Angle of the Rainbow
+Experimental Test: Measurement of the Rainbow Observation Angle
 
-Preliminary Note: You will have 40 minutes to carry out a comprehensive reading of the material in this work guide. Then the turning on of the LED flashlights of each team will be indicated and the laboratory lights will then be completely turned off. Work will be done in darkness for 60 minutes, after which the lights will finally be turned on and will NOT be turned off again. The remaining 80 minutes may be devoted to the final writing of the answers to the questionnaire.
+Preliminary Note: You will have 40 minutes to read the material in this workbook with comprehension. Then each team's LED flashlights will be switched on, and all the lights in the laboratory will be turned off completely. You will work in darkness for 60 minutes; after that, the lights will finally be turned on and will not be turned off again. The remaining 80 minutes can be devoted to finalizing the writing of the questionnaire responses.
 
 1. Introduction
 
-The rainbow is an optical phenomenon associated with the reflection and refraction of light in water droplets present in the atmosphere. For the natural observation of the rainbow it is necessary that the observer be with their back to the sun and that in front of them there be rainfall or water droplets suspended in the atmosphere at low altitude.
-The rainbow does not have a determined physical location in the sky; its arc shape is an optical illusion generated by the water droplets illuminated by the sun, and its apparent position depends on the location of the observer. However, the angle with its vertex at the observer, formed between the direction of observation of the portion of the circular arc and the direction of the hypothetical center of said circumference, is invariably the same regardless of the observer's position, depending only on the refractive index of water and the color of the light. This fact was described by Descartes, who for the description of the rainbow made the following diagram in 1637:
-In this diagram by Descartes, the angle to which we refer is the one formed by the lines EM and ED. Note that the direction of the line joining the observer and the
-"center of the rainbow" (EM) is parallel to the rays arriving from the sun (AB).
-Descartes' explanation of the rainbow is based on the refraction of the sun's rays through the surface of water droplets and on the occurrence of an internal reflection, as Descartes himself sketched in the upper part of his diagram, and which can be seen again in the following graphic:
+The rainbow is an optical phenomenon associated with the reflection and refraction of light in water droplets present in the atmosphere. For the natural observation of a rainbow, it is necessary for the observer to be with their back to the sun and for rainfall to be occurring in front of them or for water droplets to be suspended in the atmosphere at low altitude. The rainbow does not have a specific physical location in the sky; its arc shape is an optical illusion produced by water droplets illuminated by the sun, and its apparent position depends on the observer's location. However, the angle with its vertex at the observer—formed between the direction of observation of the circular-arc portion and the direction of the hypothetical center of that circle—is invariably the same regardless of the observer's position and depends only on the refractive index of water and the color of the light. This fact was described by Descartes, who, in order to describe the rainbow, produced the following diagram in 1637: In this diagram by Descartes, the angle we are referring to is the one formed by the lines EM and ED. Note that the direction of the line joining the observer and the "center of the rainbow" (EM) is parallel to the rays arriving from the sun (AB). Descartes's explanation of the rainbow is based on the refraction of the sun's rays through the surface of the water droplets and on the occurrence of an internal reflection, as Descartes himself sketched in the upper part of his diagram and as can be seen again in the following graph:
 
-Schematic representation of a ray of light that strikes a water droplet, is refracted through its surface at A, is reflected internally at B, and emerges refracting again at C. To simplify the diagram, those rays that do not participate in the formation of the rainbow were omitted, such as for example the ray reflected at point A and the refracted ray that emerges from point B.
+Schematic representation of a ray of light incident on a water droplet, refracted through its surface at A, internally reflected at B, and emerging with a further refraction at C. To simplify the diagram, those rays that do not contribute to the formation of the rainbow have been omitted—for example, the ray reflected at point A and the refracted ray emerging from point B.
 
-The angle of our interest is the one formed between the direction of the beam of light incident on the droplet (at A) and the direction of the beam that emerges from it (at C)
-undergoing a reflection inside the droplet (at B). Through the use of
-Trigonometry, Descartes demonstrated that this deviation angle takes a maximum value for a determined value of the distance between the line of the incident beam and the center of the droplet. Furthermore, this maximum angle does not depend on the radius of the droplet.
-Precisely, this maximum angle is the one corresponding to the observation of the rainbow.
+The angle of interest to us is the one formed between the direction of the light beam incident on the droplet (at A) and the direction of the beam emerging from the droplet (at C) after undergoing reflection inside the droplet (at B). Using trigonometry, Descartes demonstrated that this deviation angle reaches a maximum value for a particular value of the distance between the line of the incident beam and the center of the droplet. Moreover, this maximum angle does not depend on the radius of the droplet. Specifically, this maximum angle corresponds to the angle at which the rainbow is observed.
 
-2. Development of the Experiment
+2. Development of the Experience
 
-Important notes:
-• Since the experiment will be carried out in darkness, try to get used to the dim light before starting to work.
-• Avoid being dazzled by the team's flashlight. Do not look directly at the lit LED.
-• Make sure that the light beam emerging from your equipment does not shine directly on your classmates' workspace.
-• If you need light to read, use the same flashlight from your team.
-• Do not move between the tables in the classroom for any reason.
-• If you need to leave the laboratory, inform the attendant on duty.
+Important notes: • Since the activity will take place in darkness, try to get used to the dim light before you start working. • Avoid being dazzled by the flashlight on your equipment. Do not look directly at the lit LED. • Make sure that the beam of light coming from your equipment does not shine directly onto your colleagues' workspaces. • If you need light to read, use the same flashlight on your equipment. • Under no circumstances should you move between the tables inside the classroom. • If you need to leave the laboratory, inform the duty attendant of your need.
 
 The objective of this practice e
+
+**Topic:** [[Circuits]], [[Electrostatics]]
+**Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Graph Linearization (competenza)|Graph Linearization]]
+**Objects:** [[Resistor (object)|Resistor]], [[Battery (object)|Battery]], [[Droplet (object)|Droplet]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1kqV2Civ8DnkVSRwDuQvtkJHJXW7fN6oD/view)

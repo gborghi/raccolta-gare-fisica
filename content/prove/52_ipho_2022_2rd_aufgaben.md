@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2022 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/tank-container,object/rope-string"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2022 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/tank-container,object/rope-string,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -47,7 +47,7 @@ Correct answer:
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1gYSSbF6hSz7oCDo0yTxxZPDXGSoLbAJV/view)
 
 
@@ -76,10 +76,14 @@ Risposta corretta:
 ![[_attachments/52_IPhO_2022_2Rd_Aufgaben/52_IPhO_2022_2Rd_Aufgaben_p2_f1.png]]
 *balance with glass of water and stone*
 <!--fig:end-->
+**Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
+**Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Rope-String (object)|Rope/String]]
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2022 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/gas"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2022 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/gas,topic/thermodynamics,topic/kinetic-theory"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -180,10 +184,14 @@ Risposta corretta:
 ![[_attachments/52_IPhO_2022_2Rd_Aufgaben/52_IPhO_2022_2Rd_Aufgaben_p3_f2.png]]
 *saturation vapor pressure curve vs temperature*
 <!--fig:end-->
+**Topic:** [[Thermodynamics]], [[Kinetic Theory]]
+**Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Gas (object)|Gas]]
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2022 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/planet"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2022 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/planet,topic/gravitation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -214,25 +222,17 @@ Correct answer:
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 3 Caduta su un esopianeta (problema a scelta multipla)
-(5 punti)
+Problema 3: Caduta su un esopianeta (problema MC) (5 punti). Sulla superficie di un pianeta extrasolare, detto brevemente esopianeta, il tempo di caduta di un corpo da una piccola altezza $h$, trascurando tutti gli effetti dell'attrito, è esattamente il doppio di quello sulla Terra. Quale delle seguenti affermazioni è compatibile con ciò, supponendo una struttura sfericamente simmetrica dell'esopianeta? L'esopianeta ha... A... metà della massa della Terra e il doppio del raggio della Terra. B... esattamente la massa della Terra e quattro volte il raggio della Terra. C... il doppio della massa della Terra e il doppio del raggio della Terra. D... quattro volte la massa della Terra e quattro volte il raggio della Terra. Sezione delle risposte: Calcoli e spiegazioni Risposta corretta:
 
-Sulla superficie di un pianeta extrasolare – per brevità esopianeta – il tempo di caduta di un corpo da una piccola altezza $h$, trascurando ogni effetto di attrito, è esattamente il doppio rispetto a quello sulla Terra.
-Quale delle seguenti affermazioni è compatibile con questo fatto, assumendo una struttura sfericamente simmetrica dell'esopianeta?
-L'esopianeta ha...
-
-A . . . metà della massa della Terra e il doppio del raggio della Terra.
-B . . . esattamente la stessa massa della Terra e quattro volte il raggio della Terra.
-C . . . il doppio della massa della Terra e il doppio del raggio della Terra.
-D . . . quattro volte la massa della Terra e quattro volte il raggio della Terra.
-
-Sezione risposta
-Calcoli ed spiegazioni
-Risposta corretta:
+**Topic:** [[Gravitation]], [[Newtonian Mechanics]]
+**Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Planet (object)|Planet]]
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1gYSSbF6hSz7oCDo0yTxxZPDXGSoLbAJV/view)
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="IPhO 2022 — Quesito 4" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/photon"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="IPhO 2022 — Quesito 4" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/photon,topic/nuclear-e-particle-physics,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -261,19 +261,7 @@ Correct answer:
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 4 finestra di vetro di piombo (problema MC)
-(cfr.
-Le camere con apparecchiature a raggi X sono protette da pareti e finestre spesse di vetro di piombo. A
-Le vetrate di lead con un spessore di $2{,}0\ \text{cm}$ possono già proteggere il 75% dell'intensità delle radiazioni X.
-How thick must the lead-glass window be in modo che l'intensità della radiazione dietro la finestra sia solo
-Un percento dell'intensità di fronte alla finestra?
-A about $2{,}7\ \text{cm}$
-B about $4{,}0\ \text{cm}$
-C about $6{,}6\ \text{cm}$
-D about $9{,}2\ \text{cm}$
-Answer section
-Calcoli e spiegazioni
-Corretta risposta:
+Problema 4 Finestra in vetro al piombo (problema MC) (5 punti) Le stanze dotate di apparecchiature a raggi X sono schermate da pareti spesse e da finestre in vetro al piombo. Una finestra in vetro al piombo dello spessore di $2{,}0\ \text{cm}$ è già in grado di schermare il 75% dell'intensità della radiazione a raggi X. Quanto deve essere spessa la finestra in vetro al piombo affinché l'intensità della radiazione dietro la finestra sia solo l'1% dell'intensità davanti alla finestra? A circa $2{,}7\ \text{cm}$ B circa $4{,}0\ \text{cm}$ C circa $6{,}6\ \text{cm}$ D circa $9{,}2\ \text{cm}$ Sezione delle risposte Calcoli e spiegazioni Risposta corretta:
 
 **Topic:** [[Nuclear & Particle Physics]], [[Modern-Quantum Physics]]
 **Metodi:** [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -283,7 +271,7 @@ Corretta risposta:
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="IPhO 2022 — Quesito 5" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/pendulum,object/rope-string,object/pulley"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="IPhO 2022 — Quesito 5" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/pendulum,object/rope-string,object/pulley,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -316,7 +304,7 @@ Correct answer:
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pendulum (object)|Pendulum]], [[Rope/String (object)|Rope/String]], [[Pulley (object)|Pulley]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Rope-String (object)|Rope/String]], [[Pulley (object)|Pulley]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1gYSSbF6hSz7oCDo0yTxxZPDXGSoLbAJV/view)
 
 
@@ -341,10 +329,14 @@ Risposta corretta:
 ![[_attachments/52_IPhO_2022_2Rd_Aufgaben/52_IPhO_2022_2Rd_Aufgaben_p7_f3.png]]
 *pulley with cabins and pendulum*
 <!--fig:end-->
+**Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
+**Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Rope-String (object)|Rope/String]], [[Pulley (object)|Pulley]]
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="IPhO 2022 — Quesito 6" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/atom"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="IPhO 2022 — Quesito 6" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/atom,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -381,33 +373,23 @@ Correct answer:
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 6 Spettri (problema a scelta multipla)
-(5 punti)
+Problema 6 Spettri (problema MC) (5 punti) Gli atomi di un elemento fittizio occupano stati sui livelli energetici $$E_n = -\frac{C}{n^2} \quad \text{mit} \quad n = 1, 2, \ldots$$, dove $C$ è una costante. Solo le righe della serie di transizioni verso lo stato fondamentale $n = 1$ ricadono nell'intervallo ottico, ma vi ricadono per intero. Quale degli spettri mostrati di seguito, scalati linearmente in lunghezza d'onda, rappresenta correttamente le righe di emissione dell'elemento descritto? A B C D Fig. 2. Spettri di emissione ottica. Sezione delle risposte Calcoli e spiegazioni Risposta corretta:
 
-Gli atomi di un elemento fittizio occupano stati sui livelli energetici
-$$E_n = -\frac{C}{n^2} \quad \text{mit} \quad n = 1, 2, \ldots$$ dove $C$ è una costante. Solo le righe della serie di transizioni allo stato fondamentale $n = 1$ si trovano nell'intervallo ottico, ma queste completamente.
-
-Quale degli spettri mostrati qui sotto, con scala lineare della lunghezza d'onda, rappresenta correttamente le righe di emissione dell'elemento descritto?
-
-A
-B
-C
-D
-
-Fig. 2. Spettri di emissione ottica.
-
-Sezione risposta
-Calcoli e spiegazioni
-Risposta corretta:
 
 <!--fig:start-->
 ![[_attachments/52_IPhO_2022_2Rd_Aufgaben/52_IPhO_2022_2Rd_Aufgaben_p9_f4.png]]
-*optical emission spectra A B C D*
+*spettri di emissione ottica A B C D*
 <!--fig:end-->
 
+**Topic:** [[Modern-Quantum Physics]]
+**Metodi:** [[Bohr Model & Quantization (metodo)|Bohr Model & Quantization]], [[Photon Energy Relation (metodo)|Photon Energy Relation]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Atom (object)|Atom]]
+**Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1gYSSbF6hSz7oCDo0yTxxZPDXGSoLbAJV/view)
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="IPhO 2022 — Quesito 7" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/planet,object/star"></span>
+
+<span class="atom-split" id="q07" data-atom="q07" data-title="IPhO 2022 — Quesito 7" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/planet,object/star,topic/astrophysics,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -440,28 +422,17 @@ that it is easy to follow but not unnecessarily long. So if, for example, you us
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 7 Fermare il riscaldamento globale (problema a scelta multipla)
-(5 punti)
+Problema 7: Fermare il riscaldamento globale (problema a scelta multipla) (5 punti) Il folle scienziato Knox ha trovato un metodo per fermare il riscaldamento globale. A tal fine, vuole aumentare del 1,0 % il raggio $r$ dell'orbita terrestre, supposta circolare. Di quanto potrebbe diminuire approssimativamente, in seguito a ciò, la temperatura media $T$ alla superficie terrestre, che attualmente è di circa $15\ ^\circ\text{C}$? A circa 0,7 K B circa 1,4 K C circa 2,8 K D circa 5,6 K Sezione delle risposte Calcoli e spiegazioni Risposta corretta: Problemi a risposta lunga Lavora sui seguenti tre problemi analogamente nelle caselle fornite. A differenza dei problemi a scelta multipla, non vengono fornite opzioni di risposta. Descrivi il tuo metodo di soluzione in modo che sia facile da seguire ma non eccessivamente lungo. Quindi, se per esempio usi la legge di conservazione dell'energia, scrivilo brevemente.
 
-Il pazzo scienziato Knox ha trovato un metodo per fermare il riscaldamento globale.
-Per farlo, vuole aumentare il raggio $r$ dell'orbita della Terra, supposta circolare, del 1,0 %.
-Di quanto potrebbe diminuire approssimativamente la temperatura media $T$ alla superficie terrestre, che attualmente è di circa $15\ ^\circ\text{C}$?
-
-A circa 0,7 K
-B circa 1,4 K
-C circa 2,8 K
-D circa 5,6 K
-
-Sezione risposte
-Calcoli e spiegazioni
-Risposta corretta:
-
-Problemi a risposta lunga
-Svolgere i seguenti tre problemi nello spazio fornito, seguendo lo stesso metodo. A differenza dei problemi a scelta multipla, non sono fornite opzioni di risposta. Descrivere brevemente il metodo di soluzione in modo chiaro ma non eccessivamente lungo. Ad esempio, se si utilizza la conservazione dell'energia, indicarlo in modo conciso.
+**Topic:** [[Astrophysics]], [[Thermodynamics]]
+**Metodi:** [[Kepler's Laws (metodo)|Kepler's Laws]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]]
+**Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1gYSSbF6hSz7oCDo0yTxxZPDXGSoLbAJV/view)
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="IPhO 2022 — Quesito 8" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="IPhO 2022 — Quesito 8" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -501,25 +472,17 @@ Calculations and explanations
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 8 Indice di rifrazione negativo (10 punti)
-Alcuni materiali presentano, di solito in un ristretto intervallo di lunghezze d'onda della radiazione elettromagnetica, un indice di rifrazione negativo. Quando un raggio luminoso passa da un mezzo con indice di rifrazione $n_1 > 0$ a un mezzo con indice di rifrazione $n_2 < 0$, la legge della rifrazione continua a valere:
-$$n_1 \sin\alpha_1 = n_2 \sin\alpha_2 \, .$$
-Tuttavia, l'angolo $\alpha_2$ risulta allora negativo.
-Un oggetto molto piccolo si trova, come mostrato nel disegno accanto, a una distanza $a$ davanti a un grosso strato di spessore $d$, realizzato con un materiale avente indice di rifrazione $-1$. L'indice di rifrazione del resto dello spazio è 1.
-Costruire l’immagine dell’oggetto visibile dall’altro lato dello strato. Indicare dove si trova l’immagine, quale ingrandimento ha, se è reale o virtuale, capovolta o ruotata.
-Nel farlo, tenere presente che $a$ può assumere qualsiasi valore positivo.
-$n = -1{,}00$
-$d$
-Oggetto
-$a$
-$n = 1{,}00$
-$n = 1{,}00$
-Sezione risposta
-Calcoli e spiegazioni
+Problema 8 Indice di rifrazione negativo (10 punti) Alcuni materiali possiedono, di solito per un intervallo ristretto di lunghezze d'onda della radiazione elettromagnetica, un indice di rifrazione negativo. Quando un raggio di luce passa da un mezzo con indice di rifrazione $n_1 > 0$ a un mezzo con indice di rifrazione $n_2 < 0$, la legge di rifrazione vale ancora: $$n_1 \sin\alpha_1 = n_2 \sin\alpha_2 \, .$$ Tuttavia, l'angolo $\alpha_2$ risulta allora negativo. Un oggetto molto piccolo è situato, come illustrato nello schizzo accanto, a una distanza $a$ davanti a una grande lastra di spessore $d$, realizzata con un materiale avente indice di rifrazione $-1$. L'indice di rifrazione del resto dello spazio è 1. Costruire l'immagine dell'oggetto che si deve vedere dall'altro lato della lastra. Indicare dove si trova l'immagine, quale ingrandimento ha, se l'immagine è reale o virtuale, specchiata o ruotata. Nel farlo, tenere conto del fatto che $a$ può assumere qualsiasi valore positivo. $n = -1{,}00$ $d$ Oggetto $a$ $n = 1{,}00$ $n = 1{,}00$ Sezione delle risposte Calcoli e spiegazioni
+
+**Topic:** [[Geometric Optics]]
+**Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]], [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1gYSSbF6hSz7oCDo0yTxxZPDXGSoLbAJV/view)
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="IPhO 2022 — Quesito 9" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/magnet,object/particle-beam"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="IPhO 2022 — Quesito 9" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/magnet,object/particle-beam,topic/magnetism,topic/special-relativity,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -601,71 +564,12 @@ Expression for the magnetic flux density:
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 9 Ciclotrone
-(20 punti)
-Fino agli anni '50 del secolo scorso, i ciclotroni erano gli acceleratori di particelle più potenti.
-Un ciclotrone è costituito da due elettrodi cavi,
-semicircolari, immersi in un
-campo magnetico omogeneo di densità di flusso $B$ orientato perpendicolarmente agli elettrodi. Tra gli elettrodi c'è un intervallo molto stretto
-attraverso il quale viene applicata una tensione ad alta frequenza dipendente dal tempo $t$, della forma
-$$U(t) = U_0 \sin(\omega t)$$
-Qui $U_0$ indica l'
-ampiezza e $\omega$ la frequenza angolare della
-tensione.
-Le particelle cariche vengono introdotte al centro del dispositivo. La frequenza della tensione è impostata in modo
-che le particelle vengano accelerate ogni volta che attraversano
-l'intervallo.
-Magnete
-Magnete
-$\vec{B}$
-U
-Fig. 3. Schizzo non in scala di un ciclotrone. La camera a vuoto che racchiude gli elettrodi non è disegnata.
-Di conseguenza, esse si muovono approssimativamente lungo un percorso a spirale verso l'esterno, finché dopo molte
-rivoluzioni raggiungono il bordo del dispositivo, dove lasciano il ciclotrone (cfr. Fig. 3).
-Considera un ciclotrone come quello sviluppato dal suo inventore E.O. Lawrence alla fine degli anni '30. Gli elettrodi del ciclotrone avevano un raggio di $R = 0{,}76\ \text{m}$, e la
-densità di flusso magnetico, approssimativamente costante sulla sezione trasversale del ciclotrone, era $B = 0{,}71\ \text{T}$.
-Nel ciclotrone venivano accelerati protoni con carica $e = 1{,}602 \cdot 10^{-19}\ \text{As}$ e massa $m =
-1{,}673 \cdot 10^{-27}\ \text{kg}$. L'ampiezza della tensione ad alta frequenza era $U_0 = 87\ \text{kV}$.
-Trascura gli effetti relativistici nelle tue considerazioni.
-9.a) Ricava un'espressione per la frequenza angolare $\omega$ necessaria per accelerare i protoni
-e fornisci il valore della frequenza angolare per il dispositivo descritto. (4 punti)
-9.b) Determina l'energia cinetica e la velocità dei protoni all'uscita dal
-ciclotrone. Giustifica perché trascurare gli effetti relativistici è
-una buona approssimazione per questo problema. (4 punti)
-9.c) Calcola il numero minimo di rivoluzioni che un protone compie nel ciclotrone prima di
-uscire, e anche il tempo che trascorre nel ciclotrone.
-(5 punti)
-Se invece dei protoni si accelerano elettroni, che hanno una massa di $m_e = 9{,}109 \cdot 10^{-31}\ \text{kg}$, gli effetti relativistici entrano in gioco più rapidamente.
-9.d) Considera elettroni che sono stati accelerati all'energia cinetica determinata nel problema 9.b)
-e mostra che la loro velocità è molto vicina alla velocità della luce.
-(4 punti)
-A queste velocità molto elevate, si deve tenere conto dell'aumento relativistico della massa degli elettroni,
-il che fa sì che la velocità degli elettroni nel ciclotrone
-non aumenti più a ogni rivoluzione nella misura necessaria per essere
-accelerati di nuovo alla rivoluzione successiva. Un modo per aggirare questo problema è rendere il campo magnetico
-più intenso verso l'esterno mantenendo fissa la frequenza dell'alta tensione.
-9.e) Ricava un'espressione per la densità di flusso magnetico necessaria a questo scopo in funzione della
-distanza $r$ dal centro del ciclotrone. (3 punti)
-Sezione delle risposte
-9.a)
-Calcoli e spiegazioni
-Espressione e valore della frequenza angolare $\omega$:
-9.b)
-Calcoli e spiegazioni
-Risultato per l'energia cinetica e la velocità dei protoni:
-9.c)
-Calcoli e spiegazioni
-Risultato per il numero di rivoluzioni e il tempo nel ciclotrone per i protoni:
-9.d)
-Calcoli e spiegazioni
-9.e)
-Calcoli e spiegazioni
-Espressione per la densità di flusso magnetico:
+Problema 9 Ciclotrone (20 punti). Fino agli anni '50 del secolo scorso, i ciclotroni erano gli acceleratori di particelle più potenti. Un ciclotrone è costituito da due elettrodi semicircolari cavi, posti in un campo magnetico omogeneo di densità di flusso $B$ orientato perpendicolarmente agli elettrodi. Tra gli elettrodi vi è una fessura molto stretta, attraverso la quale viene applicata una tensione ad alta frequenza dipendente dal tempo $t$, della forma $$U(t) = U_0 \sin(\omega t)$$. Qui $U_0$ denota l'ampiezza e $\omega$ la frequenza angolare della tensione. Le particelle cariche vengono introdotte al centro dell'insieme. La frequenza della tensione è impostata in modo che le particelle vengano accelerate ogni volta che attraversano la fessura. Magnete Magnete $\vec{B}$ U Fig. 3. Disegno schematico, non in scala, di un ciclotrone. Non è rappresentata la camera a vuoto che racchiude gli elettrodi. Di conseguenza, le particelle si muovono approssimativamente lungo una traiettoria a spirale verso l'esterno, finché, dopo molte rivoluzioni, raggiungono il bordo dell'insieme, dove abbandonano il ciclotrone (cfr. Fig. 3). Si consideri un ciclotrone sviluppato dal suo inventore E.O. Lawrence alla fine degli anni '30. Gli elettrodi del ciclotrone avevano un raggio di $R = 0{,}76\ \text{m}$, e la densità di flusso magnetico, approssimativamente costante sull'intera sezione trasversale del ciclotrone, era $B = 0{,}71\ \text{T}$. Nel ciclotrone venivano accelerati protoni con carica $e = 1{,}602 \cdot 10^{-19}\ \text{As}$ e massa $m = 1{,}673 \cdot 10^{-27}\ \text{kg}$. L'ampiezza della tensione ad alta frequenza era $U_0 = 87\ \text{kV}$. Nelle proprie considerazioni, si trascurino gli effetti relativistici. 9.a) Si ricavi un'espressione per la frequenza angolare $\omega$ necessaria per accelerare i protoni e si fornisca il valore della frequenza angolare per la configurazione descritta. (4 punti) 9.b) Si determini l'energia cinetica nonché la velocità dei protoni all'uscita dal ciclotrone. Si giustifichi perché trascurare gli effetti relativistici costituisce una buona approssimazione per questo problema. (4 punti) 9.c) Si calcoli il numero minimo di rivoluzioni che un protone compie nel ciclotrone prima di uscirne, nonché il tempo che trascorre all'interno del ciclotrone. (5 punti) Se, invece dei protoni, si accelerano elettroni, che hanno una massa di $m_e = 9{,}109 \cdot 10^{-31}\ \text{kg}$, gli effetti relativistici entrano in gioco più rapidamente. 9.d) Si considerino elettroni che siano stati accelerati fino all'energia cinetica determinata nel problema 9.b) e si dimostri che la loro velocità è molto prossima alla velocità della luce. (4 punti) A queste velocità estremamente elevate, bisogna tenere conto dell'aumento relativistico della massa degli elettroni; ciò fa sì che, nel ciclotrone, la velocità degli elettroni non aumenti più ad ogni rivoluzione nella misura necessaria per essere nuovamente accelerati nella rivoluzione successiva. Un modo per aggirare questo problema è rendere il campo magnetico più intenso verso l'esterno, mantenendo fissa la frequenza dell'alta tensione. 9.e) Ricava un'espressione per la densità di flusso magnetico richiesta a tale scopo in funzione della distanza $r$ dal centro del ciclotrone. (3 punti) Risposta alla sezione 9.a) Calcoli e spiegazioni Espressione e valore della frequenza angolare $\omega$: 9.b) Calcoli e spiegazioni Risultato per l'energia cinetica e la velocità dei protoni: 9.c) Calcoli e spiegazioni Risultato per il numero di rivoluzioni e il tempo trascorso nel ciclotrone da parte dei protoni: 9.d) Calcoli e spiegazioni 9.e) Calcoli e spiegazioni Espressione per la densità di flusso magnetico:
 
 
 <!--fig:start-->
 ![[_attachments/52_IPhO_2022_2Rd_Aufgaben/52_IPhO_2022_2Rd_Aufgaben_p14_f5.png]]
-*diagramma del ciclotrone con magneti e dee*
+*diagramma di un ciclotrone con magneti e dee*
 <!--fig:end-->
 
 **Topic:** [[Magnetism]], [[Special Relativity]], [[Newtonian Mechanics]]
@@ -676,7 +580,7 @@ Espressione per la densità di flusso magnetico:
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="IPhO 2022 — Quesito 10" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/capacitor"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="IPhO 2022 — Quesito 10" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/capacitor,topic/electrostatics,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -720,33 +624,14 @@ Graph
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 10 Capacitive Octahedral Network
-15 punti)
-12 capacitori identici di capacità $C$ sono,
-come mostrato al fianco, collegato in un simmetrico
-una rete di capacitori in forma di ottaedro.
-10. (a) Determina la capacità totale della rete di condensatori tra vertici A e
-B. (cfr.
-10.b) Determina la capacità totale della rete di condensatori tra due adiacenti
-- Le vertici. (cfr.
-A
-B
-C
-Fig. 4. Sketch della rete dei condensatori.
-Answer section
-10.a)
-Calcoli e spiegazioni
-Risultato per la capacità della rete di condensatori tra vertici A e B:
-10.b)
-Calcoli e spiegazioni
-Risultato per la capacità della rete di condensatori tra vertici adiacenti:
-Ulteriori fogli di lavoro
-Grafico
+Problema 10 Rete capacitiva ottaedrica (15 punti) Dodici condensatori identici di capacità $C$ sono, come mostrato accanto, collegati in una rete capacitiva simmetrica a forma di ottaedro. 10.a) Determinare la capacità totale della rete capacitiva tra i vertici A e
+B. (5 punti)
+10.b) Determinare la capacità totale della rete di condensatori tra due vertici adiacenti. (10 punti) A B C Fig. 4. Schizzo della rete di condensatori. Risposta alla sezione 10.a) Calcoli e spiegazioni Risultato per la capacità della rete di condensatori tra i vertici A e B: 10.b) Calcoli e spiegazioni Risultato per la capacità della rete di condensatori tra vertici adiacenti: Foglio di lavoro aggiuntivo Grafico
 
 
 <!--fig:start-->
 ![[_attachments/52_IPhO_2022_2Rd_Aufgaben/52_IPhO_2022_2Rd_Aufgaben_p18_f6.png]]
-*network di condensatori in forma di octaedro*
+*rete di condensatori a forma di ottaedro*
 <!--fig:end-->
 
 **Topic:** [[Electrostatics]], [[Circuits]]

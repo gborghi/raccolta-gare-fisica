@@ -47,29 +47,34 @@ Nel terzo caso l'asta è inizialmente appoggiata contro la parete, ma alla doman
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Rod falling from a vertical support**
+**Beam falling from a vertical support**
 
-**PROBLEM no. 1 — Rod** *(100 points)*
+**PROBLEM No. 1 — Auction** *(100 Points)*
 
-A homogeneous rod of mass $M$, length $L$ and negligible transverse dimensions is initially resting in a vertical position on a rigid horizontal floor, in unstable equilibrium. Discuss the following cases, without considering friction except when explicitly required, and denoting by $\vartheta$ the initial point of support and by $\vartheta$ the angle it forms at every instant with the horizontal plane.
+A homogeneous rod of mass $M$, length $L$, and negligible transverse dimensions is initially supported in a vertical position on a rigid horizontal floor, in unstable equilibrium. Discuss the following cases, without considering friction except when explicitly required, and denote by $\vartheta$ the initial point of support and by $\vartheta$ the angle that the rod makes at each instant with the horizontal plane.
 
-In the first case the rod has no support other than the frictionless floor. Since the equilibrium is unstable, at a certain point it begins to fall to the right.
+In the first case, the rod has no support whatsoever except the frictionless floor. Since the equilibrium is unstable, at some point it begins to fall to the right.
 
-1. State at what distance from O the center of the rod is located when it touches the floor.
+1. State how far from O the center of the rod is when it touches the floor.
 
-In this second case, the rod is initially resting against a vertical wall and begins to fall rotating about O. At a certain point it loses contact with the wall and, continuing to fall, begins to slide sideways on the floor.
+In this second case, the rod is initially resting against a vertical wall and begins to fall while rotating about O. At a certain point, it loses contact with the wall and, as it continues to fall, begins to slide laterally across the floor.
 
-2a. Calculate the radial and tangential components of the acceleration of the center of mass (or center of the rod) as a function of the angle $\vartheta$.
+2a. Calculate the radial and tangential components of the acceleration of the center of mass (or the center of the rod) as a function of the angle $\vartheta$.
 
-2b. Calculate the value of $\vartheta$ and the velocity of the center of mass at the instant when it begins to slide sideways on the floor.
+2b. Calculate the value of $\vartheta$ and the velocity of the center of mass at the instant when it begins to slide laterally on the floor.
 
-In the third case the rod is initially leaning against the wall, but in question 1, between it and the floor there is a certain static friction, with coefficient $\mu$. However, even with $\mu$ however large, there is certainly a slipping of the rod's point of contact with the floor when $\vartheta$ reaches a certain limiting value.
+In the third case, the rod is initially supported against the wall, but at question 1, there is a certain amount of static friction on the floor, with coefficient $\mu$. However, even when $\mu$ is in any case large, the point where the rod rests on the floor will certainly slip when $\vartheta$ reaches a certain limiting value.
 
 3. Find this value.
 
-*Hint: the moment of inertia of the rod about an axis orthogonal to it and passing through one of its ends is $M L^2/3$.*
+*Hint: the moment of inertia of the rod about an axis perpendicular to the rod and passing through one of its ends is $M L^2/3$.*
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/10Sbgc2sfqgkOM3OGpE7tDcfuDVNzihAH/view)
+**Topic:** [[Rotational Dynamics]], [[Newtonian Mechanics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Rod (object)|Rod]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1G0Kl6J7nbKi94XoFECwGMeIxGqUZduKe/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/10Sbgc2sfqgkOM3OGpE7tDcfuDVNzihAH/view)
 
 
 
@@ -110,24 +115,29 @@ All'istante iniziale, l'oggetto si trova nell'origine del sistema di riferimento
 
 **Object in rectilinear motion (analysis of the velocity-time graph)**
 
-**PROBLEM no. 2 — Object in rectilinear motion** *(60 points)*
+**PROBLEM No. 2 — Object in Rectilinear Motion** *(60 Points)*
 
-An object of mass $m = 0.5\ \text{kg}$ moves along a straight line. The behavior of velocity over time is represented by the graph beside it.
+An object with mass $m = 0.5\ \text{kg}$ moves along a straight line. The variation of velocity with time is represented by the graph beside here.
 
 <!--fig:start-->
 ![[_attachments/NAZ04T/NAZ04T_p2_f1.png]]
-*Graph of velocity $v$ (m/s) as a function of time $t$ (s): the curve is divided into phase 1, phase 2 and phase 3 by the dashed lines; the instants $t_0,\dots,t_6$ are marked and the vertical scale goes from $-30$ to $30\ \text{m/s}$.*
+*Graph of velocity $v$ (m/s) as a function of time $t$ (s): the curve is divided into phase 1, phase 2, and phase 3 by dashed lines; the instants $t_0,\dots,t_6$ are marked, and the vertical scale ranges from $-30$ to $30\ \text{m/s}$.*
 <!--fig:end-->
 
-At the initial instant, the object is at the origin of the reference system.
+At the initial instant, the object is at the origin of the reference frame.
 
-1. Using the attached answer sheet, draw the behavior of the equation of motion and that of acceleration as a function of time (use the grid of the sheet to determine the values to be entered in the graphs).
-2. Then draw, in the right-hand part of the answer sheet, on an arbitrary but suitable scale, the velocity vector and the position vector at the instants $t_0$, $t_1$, $t_2$, $t_3$, $t_4$, $t_5$ and $t_6$.
-3. Finally, plot the graph of the kinetic energy of the object as a function of position in each phase of the motion.
+1. Using the attached answer sheet, plot the variation of the equation of motion and of the acceleration as functions of time (use the grid on the sheet to determine the values to be entered in the graphs).
+2. Then, in the right-hand part of the answer sheet, draw, on an arbitrary but appropriate scale, the velocity vector and the position vector at the instants $t_0$, $t_1$, $t_2$, $t_3$, $t_4$, $t_5$, and $t_6$.
+3. Finally, plot the graph of the object's kinetic energy as a function of position at each stage of the motion.
 
-*Hint: the values of the data used for constructing the graphs and indicate very briefly the way in which they were determined.*
+*Suggestion: the data values used to construct the charts, and a very brief indication of how they were determined.*
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/10Sbgc2sfqgkOM3OGpE7tDcfuDVNzihAH/view)
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1G0Kl6J7nbKi94XoFECwGMeIxGqUZduKe/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/10Sbgc2sfqgkOM3OGpE7tDcfuDVNzihAH/view)
 
 
 
@@ -163,40 +173,40 @@ Dopo un po' di tempo l'altezza della colonna di mercurio risulta $h' = 64\ \text
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Gas (object)|Gas]], [[Bubble (object)|Bubble]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Gas (object)|Gas]], [[Bubble (object)|Bubble]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1G0Kl6J7nbKi94XoFECwGMeIxGqUZduKe/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/10Sbgc2sfqgkOM3OGpE7tDcfuDVNzihAH/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PROBLEMA n. 3 — Canna barometrica** *(70 Punti)*
+**PROBLEM No. 3 — Barometric Tube** *(70 Points)*
 
-During the construction of a mercury barometer, some air was mistakenly trapped in the barometer barrel, as shown in the figure.
+During the construction of a mercury barometer, some air was accidentally trapped in the barometric tube, as shown in the figure.
 
-The barrel is $\ell = 100\ \text{cm}$ long and its $A = 1\ \text{cm}^2$ section is negligible compared to that of the base below, so that the mercury level in the tank does not change if there are changes in the mercury level in the barrel.
+The tube is $\ell = 100\ \text{cm}$ long, and its cross-section $A = 1\ \text{cm}^2$ is negligible compared with that of the underlying base, so that the mercury level in the trough does not change when there are variations in the mercury level difference within the tube.
 
-At equilibrium the mercury column is high $h = 65\ \text{cm}$ if the atmospheric pressure is $p_0 = 101.3\ \text{kPa} = 76\ \text{cmHg}$ and the temperature is $T_0 = 0\degree\text{C}$.
+At equilibrium, the mercury column is $h = 65\ \text{cm}$ high if the atmospheric pressure is $p_0 = 101.3\ \text{kPa} = 76\ \text{cmHg}$ and the temperature is $T_0 = 0\degree\text{C}$.
 
 <!--fig:start-->
 ![[_attachments/NAZ04T/NAZ04T_p3_f2.png]]
-*Vertical barometric tube: above the air bubble trapped, below the mercury column of height $h$ (total length of tube $\ell$), with the end immersed in the mercury tank.*
+*Vertical barometric tube: at the top, the trapped air bubble; below, the mercury column of height $h$ (total length of the tube $\ell$), with the end immersed in the mercury trough.*
 <!--fig:end-->
 
-1. The amount of trapped air appears to be modest. What would its volume be at atmospheric pressure $p_0$ and temperature $T_0$?
+1. The quantity of trapped air turns out to be modest in magnitude. What would its volume be if it were at atmospheric pressure $p_0$ and temperature $T_0$?
 
-After some time the height of the mercury column is $h' = 64\ \text{cm}$, even if the atmospheric pressure does not change, as verified by an independent measurement performed with another instrument.
+After some time, the height of the mercury column is $h' = 64\ \text{cm}$, even though the atmospheric pressure has not changed, as confirmed by an independent measurement taken with another instrument.
 
-2. What's the temperature of the system?
-3. What's the work done by the air bubble trapped in the barometer barrel to expand?
-4. How much is the heat absorbed by the air bubble?
+2. What is the temperature of the system?
+3. What is the value of the work done by the air bubble enclosed in the barometric tube in order for it to expand?
+4. What is the value of the heat absorbed by the air bubble?
 
-*Suggerimenti: 1. Approximate the thermodynamic behavior of air to that of a perfect biatomic gas. 2. Neglect the thermal expansion of mercury. 3. Densità mercurio: $13.6\times 10^3\ \text{kg/m}^3$.*
+*Suggestions: 1. Approximate the thermodynamic behavior of air with that of a diatomic ideal gas. 2. Neglect the thermal expansion of mercury. 3. Density of mercury: $13.6\times 10^3\ \text{kg/m}^3$.*
 
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Gas (object)|Gas]], [[Bubble (object)|Bubble]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Gas (object)|Gas]], [[Bubble (object)|Bubble]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1G0Kl6J7nbKi94XoFECwGMeIxGqUZduKe/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/10Sbgc2sfqgkOM3OGpE7tDcfuDVNzihAH/view)
 
@@ -245,32 +255,30 @@ il cui flusso attraverso una qualunque superficie ha le dimensioni di una potenz
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PROBLEMA n. 4 — Cavo coassiale** *(70 Punti)*
+**PROBLEM No. 4 — Coaxial Cable** *(70 Points)*
 
-In the figure a coaxial cable consisting of two conductors, a wire of radius $a$ and a thin cylindrical surface of radius $b$ having the same axis, separated by an insulating medium of dielectric constant approximately equal to that of the vacuum; the length of the cable is much larger than its diameter.
+The figure shows a coaxial cable consisting of two conductors—a wire of radius $a$ and a thin cylindrical surface of radius $b$—with a common axis, separated by an insulating medium whose dielectric constant can be approximated to that of vacuum; the length of the cable is much greater than its diameter.
 
 <!--fig:start-->
 ![[_attachments/NAZ04T/NAZ04T_p3_f3.png]]
-*Coastal lead: the inner wire $a$ radius and the outer cylindrical surface $b$ radius; at one end the f.e.m. generator. $V$, all'altra l'interruttore e la resistenza $R$.*
+*Coaxial cable: the inner wire with radius $a$ and the outer cylindrical surface with radius $b$; at one end, the emf generator $V$, and at the other end, the switch and the resistor $R$.*
 <!--fig:end-->
 
-At one end of the cable is connected an F.E.M. generator. $V$ e all'altra, tramite un interruttore inizialmente aperto, una resistenza $R$ rispetto alla quale la resistenza del cavo può essere trascurata.
+At one end of the cable, an emf generator $V$ is connected, and at the other end, via a switch that is initially open, a resistor $R$ is connected, with respect to which the resistance of the cable can be neglected.
 
-1. The cable is charged with the switch open; determine the linear charge density $\lambda$ present on the wire at a dielectric point at a distance $r$ from the conductor cable.
-2. Express according to the D.D.P. $V$, the electrostatic field $\vec E(r)$ produced by the charge difference, at a dielectric point $r$ from the cable axis.
+1. With the switch open, the cable becomes charged; determine the linear charge density $\lambda$ present on the wire, at a point in the dielectric at a distance $r$ from the conductor cable.
+2. Express, in terms of the potential difference $V$, the electrostatic field $\vec E(r)$ produced by the charge difference at a point in the dielectric at a distance $r$ from the axis of the cable.
 
-When the switch is closed, the two conductors of the cable remain charged as they are passed through a current.
+When the switch is closed, the two conductors of the cable remain energized while current flows through them.
 
-3. Write the expression of the magnetic field $\vec B(r)$ produced by the current at a dielectric point $r$ from the cable axis, according to the data.
+3. Write the expression for the magnetic field $\vec B(r)$ produced by the current, at a point in the dielectric at a distance $r$ from the cable axis, in terms of the given data.
 
-Consider now the vector (called the Poynting vector)
-$$\vec S = \frac{1}{\mu_0}\,\vec E\times\vec B$$
-The flow through any surface is the size of a power.
+Consider now the vector (called the Poynting vector) $$\vec S = \frac{1}{\mu_0}\,\vec E\times\vec B$$, whose flux through any surface has the dimensions of power.
 
-4. Calculate the $\vec S(r)$ vector at the dielectric points and the flow of the dielectric through a normal section of the coaxial cable.
+4. Calculate the vector $\vec S(r)$ at points within the dielectric and the flux of this vector through a normal cross-section of the coaxial cable.
 5. Interpret the result obtained.
 
-*Suggerimenti: 1. It is useful to remember that the derivative of the $\ln x$ function (natural logarithm) is $1/x$. 2. For the system's cylindrical symmetry, the flow through the cable section can be thought of as the "sum" (integral) of the infinite circular crown contributions of radius $r$ and area $ds = 2\pi r\,dr$.*
+*Suggestions: 1. It is useful to remember that the derivative of the function $\ln x$ (natural logarithm) is $1/x$. 2. Due to the cylindrical symmetry of the system, the flux through the cross-section of the cable can be thought of as the "sum" (integral) of the contributions of infinitesimal circular crowns of radius $r$ and area $ds = 2\pi r\,dr$.*
 
 **Topic:** [[Electrostatics]], [[Magnetism]], [[Electromagnetism]]
 **Metodi:** [[Gauss's Law (metodo)|Gauss's Law]], [[Ampère's Law (metodo)|Ampère's Law]], [[Calculus-Integration (metodo)|Calculus-Integration]]

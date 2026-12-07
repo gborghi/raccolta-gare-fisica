@@ -9,7 +9,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2011 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2011 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,topic/thermodynamics,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -46,7 +46,7 @@ tags:
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2011 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,object/spring"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2011 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,object/spring,topic/thermodynamics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -73,7 +73,7 @@ tags:
 
 ---
 
-*Context for Questions 3 and 4: * Il grafico seguente descrive il movimento armonico (ampiezza $x$ in funzione del tempo $t$) effettuato da un gruppo di massa mola. Il grafico mostra $x$ che varia da $-10\,\text{cm}$ a $+10\,\text{cm}$; l'asse del tempo va da $0$ a $20\,\text{s}$ e il periodo di oscillazione è $T = 8\,\text{s}$.
+*Context for Questions 3 and 4: * Il grafico seguente descrive il movimento armonico (amplitude $x$ in funzione del tempo $t$) effettuato da un gruppo di massa mola. Il grafico mostra $x$ che varia da $-10\,\text{cm}$ a $+10\,\text{cm}$; l'asse del tempo va da $0$ a $20\,\text{s}$ e il periodo di oscillazione è $T = 8\,\text{s}$.
 
 **Topic:** [[Thermodynamics]], [[Oscillations & Waves]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
@@ -98,7 +98,7 @@ tags:
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2011 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,object/spring"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2011 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,object/spring,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -135,7 +135,7 @@ What is the frequency of oscillation of the system? The result shall be expresse
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2011 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,object/spring"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2011 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,object/spring,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -187,7 +187,7 @@ Context of Questions 5 and 6: Two runners are competing in an athletics event on
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2011 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2011 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -224,7 +224,7 @@ Corridor 1 is in a uniformly accelerated retrograde motion. Determine its accele
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2011 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2011 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -261,7 +261,7 @@ What is the speed of corridor 2 when corridor 1 passes it?
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2011 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,object/planet"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2011 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,object/planet,topic/gravitation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -298,7 +298,7 @@ What is the relative variation in the acceleration of gravity between the Earth'
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2011 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,object/sphere"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2011 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,object/sphere,topic/electrostatics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -350,7 +350,7 @@ Two dielectric spheres of radius $R$, one positively charged with charge $+Q$ an
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2011 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,object/tank-container"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2011 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,object/tank-container,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -365,7 +365,7 @@ Two dielectric spheres of radius $R$, one positively charged with charge $+Q$ an
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Significant Figures (competenza)|Significant Figures]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1DLM8shzQfT2BCWCNd0fHAmDZ-7lPKSQ9/view)
 
 
@@ -380,7 +380,7 @@ b) La potenza media che Ana emette durante il salto totale della barca.
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Significant Figures (competenza)|Significant Figures]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1DLM8shzQfT2BCWCNd0fHAmDZ-7lPKSQ9/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -394,12 +394,12 @@ b) La potenza media che Ana emette durante il salto totale della barca.
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Significant Figures (competenza)|Significant Figures]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1DLM8shzQfT2BCWCNd0fHAmDZ-7lPKSQ9/view)
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2011 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,object/gas"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2011 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,object/gas,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -442,7 +442,7 @@ b) La potenza media che Ana emette durante il salto totale della barca.
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2011 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,object/mirror"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2011 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,object/mirror,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -479,7 +479,7 @@ An object is placed at a distance $p = 25\,\text{cm}$ from a concave mirror of f
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2011 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,object/bubble,object/gas"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2011 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,object/bubble,object/gas,topic/fluid-mechanics,topic/conservation-of-energy,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -516,7 +516,7 @@ A gas bubble initially with internal pressure $P_0$ and volume $V_0$ is kept in 
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="OBF 2011 — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/OBF,object/point-charge"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="OBF 2011 — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/OBF,object/point-charge,topic/electrostatics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -571,7 +571,7 @@ Disregard the radiative effects due to the acceleration of loads $+q$.
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="OBF 2011 — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/OBF,object/planet"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="OBF 2011 — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/OBF,object/planet,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -614,7 +614,7 @@ $$\left(\sin 60^\circ = \cos 30^\circ = \frac{\sqrt{3}}{2}\right)$$
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="OBF 2011 — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/OBF,object/projectile"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="OBF 2011 — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/OBF,object/projectile,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -651,7 +651,7 @@ A particle is launched at a speed $v_0$ from the top of a mountain of height $H$
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="OBF 2011 — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/OBF,object/resistor,object/capacitor,object/battery"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="OBF 2011 — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/OBF,object/resistor,object/capacitor,object/battery,topic/circuits,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 

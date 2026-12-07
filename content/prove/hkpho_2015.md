@@ -52,7 +52,7 @@ Una lavagna (massa $m$) è inserita tra una pendenza stazionaria (angolo $\theta
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="HKPhO 2015 — Quesito 2" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/newtonian-mechanics,argomento/meccanica,difficolta/3,multidisciplina/mono,object/ball,object/rope-string"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="HKPhO 2015 — Quesito 2" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/newtonian-mechanics,argomento/meccanica,difficolta/3,multidisciplina/mono,object/ball,object/rope-string,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -72,7 +72,7 @@ A uniform metal ball (mass $m$) is tied to the end of a string (massless, length
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Ball (object)|Ball]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Ball (object)|Ball]], [[Rope-String (object)|Rope/String]]
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -86,11 +86,12 @@ Una sfera di metallo uniforme (massa $m$) è legata alla fine di una corda (senz
 - **(E)** $\dfrac{mv_o^2}{2L} + mg(2\cos\theta - 1)$
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/17xkm5vvLpnWhIeBVNjro8JWnyknzQtlR/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/b91bfef319d494133c63f19f0f8c4328.pdf)
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Ball (object)|Ball]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Ball (object)|Ball]], [[Rope-String (object)|Rope/String]]
 
 
 
@@ -128,6 +129,7 @@ Le proprietà orbitali di un satellite geostazionario includono i) la sua orbita
 - **(E)** $(1/9)^{1/3}$
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/17xkm5vvLpnWhIeBVNjro8JWnyknzQtlR/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/b91bfef319d494133c63f19f0f8c4328.pdf)
 
 **Topic:** [[Gravitation]]
 **Metodi:** [[Kepler's Laws (metodo)|Kepler's Laws]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]]
@@ -158,7 +160,7 @@ A dam (height $H$, width $W$, one wall inclined at angle $\theta$) is fully fill
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Calculus-Integration (metodo)|Calculus-Integration]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -174,11 +176,12 @@ Una diga (altezza $H$, larghezza $W$, una parete inclinata all'angolo $\theta$) 
 - **(E)** $(\rho g H W)/(\sin\theta + \cos\theta)$
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/17xkm5vvLpnWhIeBVNjro8JWnyknzQtlR/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/b91bfef319d494133c63f19f0f8c4328.pdf)
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Calculus-Integration (metodo)|Calculus-Integration]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 
 
 
@@ -261,6 +264,7 @@ Supponiamo che tu stia in un ascensore, che si muova verso l'alto a una velocit�
 - **(E)** il peso.
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/17xkm5vvLpnWhIeBVNjro8JWnyknzQtlR/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/b91bfef319d494133c63f19f0f8c4328.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -269,7 +273,7 @@ Supponiamo che tu stia in un ascensore, che si muova verso l'alto a una velocit�
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="HKPhO 2015 — Quesito 7" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/3,multidisciplina/mono,object/pendulum"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="HKPhO 2015 — Quesito 7" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/3,multidisciplina/mono,object/pendulum,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -303,6 +307,7 @@ Un pendolo ha una lunghezza di $1\ \text{m}$. Quante oscillazioni fa il pendolo 
 - **(E)** $3600$.
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/17xkm5vvLpnWhIeBVNjro8JWnyknzQtlR/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/b91bfef319d494133c63f19f0f8c4328.pdf)
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
@@ -311,7 +316,7 @@ Un pendolo ha una lunghezza di $1\ \text{m}$. Quante oscillazioni fa il pendolo 
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="HKPhO 2015 — Quesito 8" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/conservation-of-momentum,argomento/meccanica,difficolta/3,multidisciplina/mono,object/ball,object/rope-string"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="HKPhO 2015 — Quesito 8" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/conservation-of-momentum,argomento/meccanica,difficolta/3,multidisciplina/mono,object/ball,object/rope-string,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -331,7 +336,7 @@ A ball (mass $m_2$) is hanging at rest from a wire (negligible mass). A head-on 
 **Topic:** [[Conservation of Momentum]], [[Conservation of Energy]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Ball (object)|Ball]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Ball (object)|Ball]], [[Rope-String (object)|Rope/String]]
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -345,15 +350,16 @@ Una palla (massa $m_2$) è appesa a riposo da un filo (massa trascurabile). Una 
 - **(E)** $\dfrac{2}{g}\left(\dfrac{m_1}{m_2}\right)^2 v_1^2$
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/17xkm5vvLpnWhIeBVNjro8JWnyknzQtlR/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/b91bfef319d494133c63f19f0f8c4328.pdf)
 
 **Topic:** [[Conservation of Momentum]], [[Conservation of Energy]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Ball (object)|Ball]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Ball (object)|Ball]], [[Rope-String (object)|Rope/String]]
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="HKPhO 2015 — Quesito 9" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/fluid-mechanics,argomento/fluidi,difficolta/3,multidisciplina/mono"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="HKPhO 2015 — Quesito 9" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/fluid-mechanics,argomento/fluidi,difficolta/3,multidisciplina/mono,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -387,6 +393,7 @@ Una pompa elettrica di acqua attira acqua da un pozzo di profondità $10\ \text{
 - **(E)** $20\ \text{kW}$.
 
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/17xkm5vvLpnWhIeBVNjro8JWnyknzQtlR/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/b91bfef319d494133c63f19f0f8c4328.pdf)
 
 **Topic:** [[Fluid Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Continuity Equation (metodo)|Continuity Equation]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -395,7 +402,7 @@ Una pompa elettrica di acqua attira acqua da un pozzo di profondità $10\ \text{
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="HKPhO 2015 — Quesito 10" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/rigid-body-statics,argomento/meccanica,difficolta/3,multidisciplina/mono,object/wheel"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="HKPhO 2015 — Quesito 10" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/rigid-body-statics,argomento/meccanica,difficolta/3,multidisciplina/mono,object/wheel,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -433,6 +440,7 @@ Un'auto (massa $m$) passa su una pista orizzontale circolare (radio $r$) a veloc
 - **(E)** $N_1 = \dfrac{mg}{2} + \dfrac{hfmv^2}{ar}$, $N_2 = \dfrac{mg}{2} - \dfrac{hfmv^2}{ar}$.
 
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/17xkm5vvLpnWhIeBVNjro8JWnyknzQtlR/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/b91bfef319d494133c63f19f0f8c4328.pdf)
 
 **Topic:** [[Rigid Body Statics]], [[Newtonian Mechanics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -479,6 +487,7 @@ Quanto lavoro viene fatto nel seguente grafico di forza ($F$) contro distanza ($
 - **(E)** $(5/3)\,\pi R^2$.
 
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/17xkm5vvLpnWhIeBVNjro8JWnyknzQtlR/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/b91bfef319d494133c63f19f0f8c4328.pdf)
 
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Calculus-Integration (metodo)|Calculus-Integration]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
@@ -487,7 +496,7 @@ Quanto lavoro viene fatto nel seguente grafico di forza ($F$) contro distanza ($
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="HKPhO 2015 — Quesito 12" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/astrophysics,argomento/gravitazione-e-astrofisica,difficolta/3,multidisciplina/mono,object/star"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="HKPhO 2015 — Quesito 12" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/astrophysics,argomento/gravitazione-e-astrofisica,difficolta/3,multidisciplina/mono,object/star,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -521,6 +530,7 @@ Un sistema stellare binario è composto da 2 stelle che orbitano attorno al loro
 - **(E)** $40.4$ Massa solare
 
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/17xkm5vvLpnWhIeBVNjro8JWnyknzQtlR/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/b91bfef319d494133c63f19f0f8c4328.pdf)
 
 **Topic:** [[Astrophysics]], [[Gravitation]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Kepler's Laws (metodo)|Kepler's Laws]]
@@ -555,7 +565,7 @@ iii. The magnitude of the string tension is proportional to $\omega^2$.
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Block (object)|Block]], [[Rope/String (object)|Rope/String]], [[Disk (object)|Disk]]
+**Objects:** [[Block (object)|Block]], [[Rope-String (object)|Rope/String]], [[Disk (object)|Disk]]
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -575,15 +585,16 @@ iii. La grandezza della tensione della corda è proporzionale a $\omega^2$.
 - **(E)** (i), (ii) e (iii).
 
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/17xkm5vvLpnWhIeBVNjro8JWnyknzQtlR/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/b91bfef319d494133c63f19f0f8c4328.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Block (object)|Block]], [[Rope/String (object)|Rope/String]], [[Disk (object)|Disk]]
+**Objects:** [[Block (object)|Block]], [[Rope-String (object)|Rope/String]], [[Disk (object)|Disk]]
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="HKPhO 2015 — Quesito 14" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/gravitation,argomento/gravitazione-e-astrofisica,difficolta/3,multidisciplina/mono,object/projectile,object/planet"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="HKPhO 2015 — Quesito 14" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/gravitation,argomento/gravitazione-e-astrofisica,difficolta/3,multidisciplina/mono,object/projectile,object/planet,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -617,6 +628,7 @@ Una roccia viene lanciata verticalmente sulla superficie terrestre a $8\ \text{k
 - **(E)** $40{,}328\ \text{km}$.
 
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/17xkm5vvLpnWhIeBVNjro8JWnyknzQtlR/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/b91bfef319d494133c63f19f0f8c4328.pdf)
 
 **Topic:** [[Gravitation]], [[Conservation of Energy]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -659,6 +671,7 @@ Una palla viene proiettata all'angolo ((s) $\theta$ e alla velocità $10\ \text{
 - **(E)** $50.75^\circ$ or $78.5^\circ$.
 
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/17xkm5vvLpnWhIeBVNjro8JWnyknzQtlR/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/b91bfef319d494133c63f19f0f8c4328.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -689,7 +702,7 @@ As shown in the figure, a ball (mass $m_1$) and a block (mass $m_2$) are attache
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Ball (object)|Ball]], [[Block (object)|Block]], [[Pulley (object)|Pulley]], [[Inclined Plane (object)|Inclined Plane]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Ball (object)|Ball]], [[Block (object)|Block]], [[Pulley (object)|Pulley]], [[Inclined Plane (object)|Inclined Plane]], [[Rope-String (object)|Rope/String]]
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -705,11 +718,12 @@ Come mostrato nella figura, una palla (massa $m_1$) e un blocco (massa $m_2$) so
 - **(E)** $(\sin\theta + \cos\theta) > m_1/m_2$.
 
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/17xkm5vvLpnWhIeBVNjro8JWnyknzQtlR/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/b91bfef319d494133c63f19f0f8c4328.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Ball (object)|Ball]], [[Block (object)|Block]], [[Pulley (object)|Pulley]], [[Inclined Plane (object)|Inclined Plane]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Ball (object)|Ball]], [[Block (object)|Block]], [[Pulley (object)|Pulley]], [[Inclined Plane (object)|Inclined Plane]], [[Rope-String (object)|Rope/String]]
 
 
 
@@ -733,7 +747,7 @@ A solid sphere is attached at one end of a cord (length $R$) and is set into mot
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Sphere (object)|Sphere]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Sphere (object)|Sphere]], [[Rope-String (object)|Rope/String]]
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -747,11 +761,12 @@ Una sfera solida è attaccata ad una estremità di un cordone (lenghezza $R$) e 
 - **(E)** $\sqrt{gR\tan\theta}$
 
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/17xkm5vvLpnWhIeBVNjro8JWnyknzQtlR/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/b91bfef319d494133c63f19f0f8c4328.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Sphere (object)|Sphere]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Sphere (object)|Sphere]], [[Rope-String (object)|Rope/String]]
 
 
 
@@ -788,7 +803,7 @@ Considerando solo le forze gravitazionali della Luna e della Terra, quale delle 
 
 
 
-<span class="atom-split" id="q19" data-atom="q19" data-title="HKPhO 2015 — Quesito 19" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/3,multidisciplina/mono,object/block,object/spring"></span>
+<span class="atom-split" id="q19" data-atom="q19" data-title="HKPhO 2015 — Quesito 19" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/3,multidisciplina/mono,object/block,object/spring,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -834,6 +849,7 @@ Se l'energia potenziale della molla in posizione di equilibrio è zero, qual è 
 - **(E)** $0.25\ \text{mJ}$.
 
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/17xkm5vvLpnWhIeBVNjro8JWnyknzQtlR/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/b91bfef319d494133c63f19f0f8c4328.pdf)
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -850,58 +866,7 @@ Se l'energia potenziale della molla in posizione di equilibrio è zero, qual è 
 
 The figure shows a "L" shape object of uniform mass per unit area $\rho$. Where is the center of mass $\vec{r}_G$?
 
-
-
-<figure class="tikz-fig">
-<!-- This file was generated by dvisvgm 3.2.2 -->
-<svg version='1.1' xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='135.825179pt' height='135.113476pt' viewBox='-64.196505 -64.809988 135.825179 135.113476'>
-<defs>
-<path id='g0-97' d='M3.716065-3.765878C3.536737-4.134496 3.247821-4.403487 2.799502-4.403487C1.633873-4.403487 .398506-2.938979 .398506-1.484433C.398506-.547945 .946451 .109589 1.723537 .109589C1.92279 .109589 2.420922 .069738 3.01868-.637609C3.098381-.219178 3.447073 .109589 3.92528 .109589C4.273973 .109589 4.503113-.119552 4.662516-.438356C4.83188-.797011 4.961395-1.404732 4.961395-1.424658C4.961395-1.524284 4.871731-1.524284 4.841843-1.524284C4.742217-1.524284 4.732254-1.484433 4.702366-1.344956C4.533001-.697385 4.353674-.109589 3.945205-.109589C3.676214-.109589 3.646326-.368618 3.646326-.56787C3.646326-.787049 3.666252-.86675 3.775841-1.305106C3.88543-1.723537 3.905355-1.823163 3.995019-2.201743L4.353674-3.596513C4.423412-3.875467 4.423412-3.895392 4.423412-3.935243C4.423412-4.104608 4.303861-4.204234 4.134496-4.204234C3.895392-4.204234 3.745953-3.985056 3.716065-3.765878ZM3.068493-1.185554C3.01868-1.006227 3.01868-.986301 2.86924-.816936C2.430884-.268991 2.022416-.109589 1.743462-.109589C1.24533-.109589 1.105853-.657534 1.105853-1.046077C1.105853-1.544209 1.424658-2.769614 1.653798-3.227895C1.96264-3.815691 2.410959-4.184309 2.809465-4.184309C3.457036-4.184309 3.596513-3.367372 3.596513-3.307597S3.576588-3.188045 3.566625-3.138232L3.068493-1.185554Z'/>
-<path id='g0-120' d='M3.327522-3.008717C3.387298-3.267746 3.616438-4.184309 4.313823-4.184309C4.363636-4.184309 4.60274-4.184309 4.811955-4.054795C4.533001-4.004981 4.333748-3.755915 4.333748-3.516812C4.333748-3.35741 4.443337-3.16812 4.712329-3.16812C4.931507-3.16812 5.250311-3.347447 5.250311-3.745953C5.250311-4.26401 4.662516-4.403487 4.323786-4.403487C3.745953-4.403487 3.39726-3.875467 3.277709-3.646326C3.028643-4.303861 2.49066-4.403487 2.201743-4.403487C1.165629-4.403487 .597758-3.118306 .597758-2.86924C.597758-2.769614 .697385-2.769614 .71731-2.769614C.797011-2.769614 .826899-2.789539 .846824-2.879203C1.185554-3.935243 1.843088-4.184309 2.181818-4.184309C2.371108-4.184309 2.719801-4.094645 2.719801-3.516812C2.719801-3.20797 2.550436-2.540473 2.181818-1.145704C2.022416-.52802 1.673724-.109589 1.235367-.109589C1.175592-.109589 .946451-.109589 .737235-.239103C.986301-.288917 1.205479-.498132 1.205479-.777086C1.205479-1.046077 .986301-1.125778 .836862-1.125778C.537983-1.125778 .288917-.86675 .288917-.547945C.288917-.089664 .787049 .109589 1.225405 .109589C1.882939 .109589 2.241594-.587796 2.271482-.647572C2.391034-.278954 2.749689 .109589 3.347447 .109589C4.373599 .109589 4.941469-1.175592 4.941469-1.424658C4.941469-1.524284 4.851806-1.524284 4.821918-1.524284C4.732254-1.524284 4.712329-1.484433 4.692403-1.414695C4.363636-.348692 3.686177-.109589 3.367372-.109589C2.978829-.109589 2.819427-.428394 2.819427-.767123C2.819427-.986301 2.879203-1.205479 2.988792-1.643836L3.327522-3.008717Z'/>
-<path id='g0-121' d='M4.841843-3.795766C4.881694-3.935243 4.881694-3.955168 4.881694-4.024907C4.881694-4.204234 4.742217-4.293898 4.592777-4.293898C4.493151-4.293898 4.333748-4.234122 4.244085-4.084682C4.224159-4.034869 4.144458-3.726027 4.104608-3.5467C4.034869-3.287671 3.965131-3.01868 3.905355-2.749689L3.457036-.956413C3.417186-.806974 2.988792-.109589 2.331258-.109589C1.823163-.109589 1.713574-.547945 1.713574-.916563C1.713574-1.374844 1.882939-1.992528 2.221669-2.86924C2.381071-3.277709 2.420922-3.387298 2.420922-3.58655C2.420922-4.034869 2.102117-4.403487 1.603985-4.403487C.657534-4.403487 .288917-2.958904 .288917-2.86924C.288917-2.769614 .388543-2.769614 .408468-2.769614C.508095-2.769614 .518057-2.789539 .56787-2.948941C.836862-3.88543 1.235367-4.184309 1.574097-4.184309C1.653798-4.184309 1.823163-4.184309 1.823163-3.865504C1.823163-3.616438 1.723537-3.35741 1.653798-3.16812C1.255293-2.11208 1.075965-1.544209 1.075965-1.075965C1.075965-.18929 1.703611 .109589 2.291407 .109589C2.67995 .109589 3.01868-.059776 3.297634-.33873C3.16812 .179328 3.048568 .667497 2.650062 1.195517C2.391034 1.534247 2.012453 1.823163 1.554172 1.823163C1.414695 1.823163 .966376 1.793275 .797011 1.404732C.956413 1.404732 1.085928 1.404732 1.225405 1.285181C1.325031 1.195517 1.424658 1.066002 1.424658 .876712C1.424658 .56787 1.155666 .52802 1.05604 .52802C.826899 .52802 .498132 .687422 .498132 1.175592C.498132 1.673724 .936488 2.042341 1.554172 2.042341C2.580324 2.042341 3.606476 1.135741 3.88543 .009963L4.841843-3.795766Z'/>
-<path id='g1-48' d='M4.582814-3.188045C4.582814-3.985056 4.533001-4.782067 4.184309-5.519303C3.726027-6.475716 2.909091-6.635118 2.49066-6.635118C1.892902-6.635118 1.165629-6.37609 .757161-5.449564C.438356-4.762142 .388543-3.985056 .388543-3.188045C.388543-2.440847 .428394-1.544209 .836862-.787049C1.265255 .019925 1.992528 .219178 2.480697 .219178C3.01868 .219178 3.775841 .009963 4.214197-.936488C4.533001-1.62391 4.582814-2.400996 4.582814-3.188045ZM2.480697 0C2.092154 0 1.504359-.249066 1.325031-1.205479C1.215442-1.803238 1.215442-2.719801 1.215442-3.307597C1.215442-3.945205 1.215442-4.60274 1.295143-5.140722C1.484433-6.326276 2.231631-6.41594 2.480697-6.41594C2.809465-6.41594 3.466999-6.236613 3.656289-5.250311C3.755915-4.692403 3.755915-3.935243 3.755915-3.307597C3.755915-2.560399 3.755915-1.882939 3.646326-1.24533C3.496887-.298879 2.929016 0 2.480697 0Z'/>
-<path id='g1-50' d='M1.265255-.767123L2.321295-1.793275C3.875467-3.16812 4.473225-3.706102 4.473225-4.702366C4.473225-5.838107 3.576588-6.635118 2.361146-6.635118C1.235367-6.635118 .498132-5.718555 .498132-4.83188C.498132-4.273973 .996264-4.273973 1.026152-4.273973C1.195517-4.273973 1.544209-4.393524 1.544209-4.801993C1.544209-5.061021 1.364882-5.32005 1.016189-5.32005C.936488-5.32005 .916563-5.32005 .886675-5.310087C1.115816-5.957659 1.653798-6.326276 2.231631-6.326276C3.138232-6.326276 3.566625-5.519303 3.566625-4.702366C3.566625-3.905355 3.068493-3.118306 2.520548-2.500623L.607721-.368618C.498132-.259029 .498132-.239103 .498132 0H4.194271L4.473225-1.733499H4.224159C4.174346-1.43462 4.104608-.996264 4.004981-.846824C3.935243-.767123 3.277709-.767123 3.058531-.767123H1.265255Z'/>
-</defs>
-<g id='page1'>
-<path d='M-50.726561 58.636718V-48.574' stroke='#808080' fill='none' stroke-width='.79701'/>
-<path d='M-50.726561-53.10547C-50.867186-52.55079-51.648436-50.10157-52.5-48.574223H-48.95703C-49.808592-50.10157-50.589842-52.55079-50.726561-53.10547Z' fill='#808080'/>
-<path d='M-50.726561-53.10547C-50.867186-52.55079-51.648436-50.10157-52.5-48.574223H-48.95703C-49.808592-50.10157-50.589842-52.55079-50.726561-53.10547Z' stroke='#808080' fill='none' stroke-width='.79701' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 -2.621 -119.0435)'>
-<use x='-50.727937' y='58.636999' xlink:href='#g0-121'/>
-</g>
-<path d='M-50.726561 58.636718H56.4801' stroke='#808080' fill='none' stroke-width='.79701' stroke-miterlimit='10'/>
-<path d='M61.01563 58.636718C60.46094 58.499999 58.01172 57.714843 56.480474 56.86328V60.41016C58.01172 59.558593 60.46094 58.773436 61.01563 58.636718Z' fill='#808080'/>
-<path d='M61.01563 58.636718C60.46094 58.499999 58.01172 57.714843 56.480474 56.86328V60.41016C58.01172 59.558593 60.46094 58.773436 61.01563 58.636718Z' stroke='#808080' fill='none' stroke-width='.79701' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 117.1063 2.1447)'>
-<use x='-50.727937' y='58.636999' xlink:href='#g0-120'/>
-</g>
-<path d='M-50.726561 58.636718V-26.4023H-8.207V16.1172H34.3125V58.636718Z' stroke='#000' fill='none' stroke-width='.99628' stroke-miterlimit='10'/>
-<path d='M-52.99609-26.4023H-48.46094' stroke='#808080' fill='none' stroke-width='.79701' stroke-miterlimit='10'/>
-<path d='M-52.99609 16.1172H-48.46094' stroke='#808080' fill='none' stroke-width='.79701' stroke-miterlimit='10'/>
-<path d='M-8.207 60.90625V56.37109' stroke='#808080' fill='none' stroke-width='.79701' stroke-miterlimit='10'/>
-<path d='M34.3125 60.90625V56.37109' stroke='#808080' fill='none' stroke-width='.79701' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 -13.9667 -81.8302)'>
-<use x='-50.727937' y='58.636999' xlink:href='#g1-50'/>
-<use x='-45.746598' y='58.636999' xlink:href='#g0-97'/>
-</g>
-<g transform='matrix(1 0 0 1 -8.9853 -40.3754)'>
-<use x='-50.727937' y='58.636999' xlink:href='#g0-97'/>
-</g>
-<g transform='matrix(1 0 0 1 39.8871 9.426)'>
-<use x='-50.727937' y='58.636999' xlink:href='#g0-97'/>
-</g>
-<g transform='matrix(1 0 0 1 79.9166 11.5569)'>
-<use x='-50.727937' y='58.636999' xlink:href='#g1-50'/>
-<use x='-45.746598' y='58.636999' xlink:href='#g0-97'/>
-</g>
-<g transform='matrix(1 0 0 1 -8.7005 10.1395)'>
-<use x='-50.727937' y='58.636999' xlink:href='#g1-48'/>
-</g>
-</g>
-</svg>
-</figure>
-
-
+![[HKPhO_2015_p20_f1.png]]
 
 - **(A)** $\vec{r}_G = \dfrac{2a}{3}(\hat{i} + \hat{j})$.
 - **(B)** $\vec{r}_G = \dfrac{3a}{4}(\hat{i} + \hat{j})$.
@@ -922,58 +887,7 @@ The figure shows a "L" shape object of uniform mass per unit area $\rho$. Where 
 
 La figura mostra un oggetto di forma "L" di massa uniforme per unità di superficie $\rho$. Dov'è il centro di massa $\vec{r}_G$?
 
-
-
-<figure class="tikz-fig">
-<!-- This file was generated by dvisvgm 3.2.2 -->
-<svg version='1.1' xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='135.825179pt' height='135.113476pt' viewBox='-64.196505 -64.809988 135.825179 135.113476'>
-<defs>
-<path id='g0-97' d='M3.716065-3.765878C3.536737-4.134496 3.247821-4.403487 2.799502-4.403487C1.633873-4.403487 .398506-2.938979 .398506-1.484433C.398506-.547945 .946451 .109589 1.723537 .109589C1.92279 .109589 2.420922 .069738 3.01868-.637609C3.098381-.219178 3.447073 .109589 3.92528 .109589C4.273973 .109589 4.503113-.119552 4.662516-.438356C4.83188-.797011 4.961395-1.404732 4.961395-1.424658C4.961395-1.524284 4.871731-1.524284 4.841843-1.524284C4.742217-1.524284 4.732254-1.484433 4.702366-1.344956C4.533001-.697385 4.353674-.109589 3.945205-.109589C3.676214-.109589 3.646326-.368618 3.646326-.56787C3.646326-.787049 3.666252-.86675 3.775841-1.305106C3.88543-1.723537 3.905355-1.823163 3.995019-2.201743L4.353674-3.596513C4.423412-3.875467 4.423412-3.895392 4.423412-3.935243C4.423412-4.104608 4.303861-4.204234 4.134496-4.204234C3.895392-4.204234 3.745953-3.985056 3.716065-3.765878ZM3.068493-1.185554C3.01868-1.006227 3.01868-.986301 2.86924-.816936C2.430884-.268991 2.022416-.109589 1.743462-.109589C1.24533-.109589 1.105853-.657534 1.105853-1.046077C1.105853-1.544209 1.424658-2.769614 1.653798-3.227895C1.96264-3.815691 2.410959-4.184309 2.809465-4.184309C3.457036-4.184309 3.596513-3.367372 3.596513-3.307597S3.576588-3.188045 3.566625-3.138232L3.068493-1.185554Z'/>
-<path id='g0-120' d='M3.327522-3.008717C3.387298-3.267746 3.616438-4.184309 4.313823-4.184309C4.363636-4.184309 4.60274-4.184309 4.811955-4.054795C4.533001-4.004981 4.333748-3.755915 4.333748-3.516812C4.333748-3.35741 4.443337-3.16812 4.712329-3.16812C4.931507-3.16812 5.250311-3.347447 5.250311-3.745953C5.250311-4.26401 4.662516-4.403487 4.323786-4.403487C3.745953-4.403487 3.39726-3.875467 3.277709-3.646326C3.028643-4.303861 2.49066-4.403487 2.201743-4.403487C1.165629-4.403487 .597758-3.118306 .597758-2.86924C.597758-2.769614 .697385-2.769614 .71731-2.769614C.797011-2.769614 .826899-2.789539 .846824-2.879203C1.185554-3.935243 1.843088-4.184309 2.181818-4.184309C2.371108-4.184309 2.719801-4.094645 2.719801-3.516812C2.719801-3.20797 2.550436-2.540473 2.181818-1.145704C2.022416-.52802 1.673724-.109589 1.235367-.109589C1.175592-.109589 .946451-.109589 .737235-.239103C.986301-.288917 1.205479-.498132 1.205479-.777086C1.205479-1.046077 .986301-1.125778 .836862-1.125778C.537983-1.125778 .288917-.86675 .288917-.547945C.288917-.089664 .787049 .109589 1.225405 .109589C1.882939 .109589 2.241594-.587796 2.271482-.647572C2.391034-.278954 2.749689 .109589 3.347447 .109589C4.373599 .109589 4.941469-1.175592 4.941469-1.424658C4.941469-1.524284 4.851806-1.524284 4.821918-1.524284C4.732254-1.524284 4.712329-1.484433 4.692403-1.414695C4.363636-.348692 3.686177-.109589 3.367372-.109589C2.978829-.109589 2.819427-.428394 2.819427-.767123C2.819427-.986301 2.879203-1.205479 2.988792-1.643836L3.327522-3.008717Z'/>
-<path id='g0-121' d='M4.841843-3.795766C4.881694-3.935243 4.881694-3.955168 4.881694-4.024907C4.881694-4.204234 4.742217-4.293898 4.592777-4.293898C4.493151-4.293898 4.333748-4.234122 4.244085-4.084682C4.224159-4.034869 4.144458-3.726027 4.104608-3.5467C4.034869-3.287671 3.965131-3.01868 3.905355-2.749689L3.457036-.956413C3.417186-.806974 2.988792-.109589 2.331258-.109589C1.823163-.109589 1.713574-.547945 1.713574-.916563C1.713574-1.374844 1.882939-1.992528 2.221669-2.86924C2.381071-3.277709 2.420922-3.387298 2.420922-3.58655C2.420922-4.034869 2.102117-4.403487 1.603985-4.403487C.657534-4.403487 .288917-2.958904 .288917-2.86924C.288917-2.769614 .388543-2.769614 .408468-2.769614C.508095-2.769614 .518057-2.789539 .56787-2.948941C.836862-3.88543 1.235367-4.184309 1.574097-4.184309C1.653798-4.184309 1.823163-4.184309 1.823163-3.865504C1.823163-3.616438 1.723537-3.35741 1.653798-3.16812C1.255293-2.11208 1.075965-1.544209 1.075965-1.075965C1.075965-.18929 1.703611 .109589 2.291407 .109589C2.67995 .109589 3.01868-.059776 3.297634-.33873C3.16812 .179328 3.048568 .667497 2.650062 1.195517C2.391034 1.534247 2.012453 1.823163 1.554172 1.823163C1.414695 1.823163 .966376 1.793275 .797011 1.404732C.956413 1.404732 1.085928 1.404732 1.225405 1.285181C1.325031 1.195517 1.424658 1.066002 1.424658 .876712C1.424658 .56787 1.155666 .52802 1.05604 .52802C.826899 .52802 .498132 .687422 .498132 1.175592C.498132 1.673724 .936488 2.042341 1.554172 2.042341C2.580324 2.042341 3.606476 1.135741 3.88543 .009963L4.841843-3.795766Z'/>
-<path id='g1-48' d='M4.582814-3.188045C4.582814-3.985056 4.533001-4.782067 4.184309-5.519303C3.726027-6.475716 2.909091-6.635118 2.49066-6.635118C1.892902-6.635118 1.165629-6.37609 .757161-5.449564C.438356-4.762142 .388543-3.985056 .388543-3.188045C.388543-2.440847 .428394-1.544209 .836862-.787049C1.265255 .019925 1.992528 .219178 2.480697 .219178C3.01868 .219178 3.775841 .009963 4.214197-.936488C4.533001-1.62391 4.582814-2.400996 4.582814-3.188045ZM2.480697 0C2.092154 0 1.504359-.249066 1.325031-1.205479C1.215442-1.803238 1.215442-2.719801 1.215442-3.307597C1.215442-3.945205 1.215442-4.60274 1.295143-5.140722C1.484433-6.326276 2.231631-6.41594 2.480697-6.41594C2.809465-6.41594 3.466999-6.236613 3.656289-5.250311C3.755915-4.692403 3.755915-3.935243 3.755915-3.307597C3.755915-2.560399 3.755915-1.882939 3.646326-1.24533C3.496887-.298879 2.929016 0 2.480697 0Z'/>
-<path id='g1-50' d='M1.265255-.767123L2.321295-1.793275C3.875467-3.16812 4.473225-3.706102 4.473225-4.702366C4.473225-5.838107 3.576588-6.635118 2.361146-6.635118C1.235367-6.635118 .498132-5.718555 .498132-4.83188C.498132-4.273973 .996264-4.273973 1.026152-4.273973C1.195517-4.273973 1.544209-4.393524 1.544209-4.801993C1.544209-5.061021 1.364882-5.32005 1.016189-5.32005C.936488-5.32005 .916563-5.32005 .886675-5.310087C1.115816-5.957659 1.653798-6.326276 2.231631-6.326276C3.138232-6.326276 3.566625-5.519303 3.566625-4.702366C3.566625-3.905355 3.068493-3.118306 2.520548-2.500623L.607721-.368618C.498132-.259029 .498132-.239103 .498132 0H4.194271L4.473225-1.733499H4.224159C4.174346-1.43462 4.104608-.996264 4.004981-.846824C3.935243-.767123 3.277709-.767123 3.058531-.767123H1.265255Z'/>
-</defs>
-<g id='page1'>
-<path d='M-50.726561 58.636718V-48.574' stroke='#808080' fill='none' stroke-width='.79701'/>
-<path d='M-50.726561-53.10547C-50.867186-52.55079-51.648436-50.10157-52.5-48.574223H-48.95703C-49.808592-50.10157-50.589842-52.55079-50.726561-53.10547Z' fill='#808080'/>
-<path d='M-50.726561-53.10547C-50.867186-52.55079-51.648436-50.10157-52.5-48.574223H-48.95703C-49.808592-50.10157-50.589842-52.55079-50.726561-53.10547Z' stroke='#808080' fill='none' stroke-width='.79701' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 -2.621 -119.0435)'>
-<use x='-50.727937' y='58.636999' xlink:href='#g0-121'/>
-</g>
-<path d='M-50.726561 58.636718H56.4801' stroke='#808080' fill='none' stroke-width='.79701' stroke-miterlimit='10'/>
-<path d='M61.01563 58.636718C60.46094 58.499999 58.01172 57.714843 56.480474 56.86328V60.41016C58.01172 59.558593 60.46094 58.773436 61.01563 58.636718Z' fill='#808080'/>
-<path d='M61.01563 58.636718C60.46094 58.499999 58.01172 57.714843 56.480474 56.86328V60.41016C58.01172 59.558593 60.46094 58.773436 61.01563 58.636718Z' stroke='#808080' fill='none' stroke-width='.79701' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 117.1063 2.1447)'>
-<use x='-50.727937' y='58.636999' xlink:href='#g0-120'/>
-</g>
-<path d='M-50.726561 58.636718V-26.4023H-8.207V16.1172H34.3125V58.636718Z' stroke='#000' fill='none' stroke-width='.99628' stroke-miterlimit='10'/>
-<path d='M-52.99609-26.4023H-48.46094' stroke='#808080' fill='none' stroke-width='.79701' stroke-miterlimit='10'/>
-<path d='M-52.99609 16.1172H-48.46094' stroke='#808080' fill='none' stroke-width='.79701' stroke-miterlimit='10'/>
-<path d='M-8.207 60.90625V56.37109' stroke='#808080' fill='none' stroke-width='.79701' stroke-miterlimit='10'/>
-<path d='M34.3125 60.90625V56.37109' stroke='#808080' fill='none' stroke-width='.79701' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 -13.9667 -81.8302)'>
-<use x='-50.727937' y='58.636999' xlink:href='#g1-50'/>
-<use x='-45.746598' y='58.636999' xlink:href='#g0-97'/>
-</g>
-<g transform='matrix(1 0 0 1 -8.9853 -40.3754)'>
-<use x='-50.727937' y='58.636999' xlink:href='#g0-97'/>
-</g>
-<g transform='matrix(1 0 0 1 39.8871 9.426)'>
-<use x='-50.727937' y='58.636999' xlink:href='#g0-97'/>
-</g>
-<g transform='matrix(1 0 0 1 79.9166 11.5569)'>
-<use x='-50.727937' y='58.636999' xlink:href='#g1-50'/>
-<use x='-45.746598' y='58.636999' xlink:href='#g0-97'/>
-</g>
-<g transform='matrix(1 0 0 1 -8.7005 10.1395)'>
-<use x='-50.727937' y='58.636999' xlink:href='#g1-48'/>
-</g>
-</g>
-</svg>
-</figure>
-
-
+![[HKPhO_2015_p20_f1.png]]
 
 - **(A)** $\vec{r}_G = \dfrac{2a}{3}(\hat{i} + \hat{j})$.
 - **(B)** $\vec{r}_G = \dfrac{3a}{4}(\hat{i} + \hat{j})$.
@@ -982,6 +896,7 @@ La figura mostra un oggetto di forma "L" di massa uniforme per unità di superfi
 - **(E)** $\vec{r}_G = a(\hat{i} + \hat{j})$.
 
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/17xkm5vvLpnWhIeBVNjro8JWnyknzQtlR/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/b91bfef319d494133c63f19f0f8c4328.pdf)
 
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Calculus-Integration (metodo)|Calculus-Integration]], [[Symmetry Argument (metodo)|Symmetry Argument]]
@@ -990,7 +905,7 @@ La figura mostra un oggetto di forma "L" di massa uniforme per unità di superfi
 
 
 
-<span class="atom-split" id="q21" data-atom="q21" data-title="HKPhO 2015 — Quesito 21" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/conservation-of-energy,argomento/meccanica,difficolta/3,multidisciplina/mono,object/ball"></span>
+<span class="atom-split" id="q21" data-atom="q21" data-title="HKPhO 2015 — Quesito 21" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/conservation-of-energy,argomento/meccanica,difficolta/3,multidisciplina/mono,object/ball,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1026,25 +941,22 @@ iii. Air resistance is negligible.
 
 <div class="qlang-split" data-lang="it"></div>
 
-> **Problema aperto 1  Una palla rimbalzante (10 marks)**
+> **Problema aperto 1 — Una palla che rimbalza (10 punti)**
 
-Una palla può cadere liberamente dal riposo e ad un'altezza $H_o$ sopra il suolo. Dopo aver colpito il terreno, la palla rimbalza ad un'altezza $H_1$. Il processo di rimbalzo si ripete continuamente fino a quando l'altezza di rimbalzo non è troppo piccola per essere osservata.
+È consentito lasciar cadere liberamente una palla partendo da ferma, da un'altezza $H_o$ sopra il suolo. Dopo aver colpito il suolo, la palla rimbalza fino a raggiungere un'altezza $H_1$. Il processo di rimbalzo si ripete continuamente finché l'altezza del rimbalzo non diventa troppo piccola per essere osservata.
 
-a) Calcolare il coefficiente di restituzione, $C_R$, in termini di $H_o$ e $H_1$. $C_R$ è definito come:
+(a) Calcola il coefficiente di restituzione, $C_R$, in funzione di $H_o$ e $H_1$. $C_R$ è definito come:
 
 $$C_R = \text{Relative speed after collision} / \text{Relative speed before collision}.$$
 
-b) Determinare la distanza totale che la palla percorre. Esprimere la risposta in termini di $H_o$ e $C_R$.
+(b) Determina la distanza totale percorsa dalla palla. Esprimi la risposta in funzione di $H_o$ e $C_R$.
 
-c) Trova la durata totale del viaggio della palla. Esprimere la risposta in termini di $H_o$ e $C_R$.
+(c) Determina la durata totale del moto della palla. Esprimi la risposta in termini di $H_o$ e $C_R$.
 
-Suggerimenti: potete presumere:
-i. $C_R$ è costante durante tutto il rimbalzo,
-ii. Il tempo di contatto tra la palla e il terreno è trascurabile e
-iii. La resistenza all'aria è trascurabile.
+Indizi: Si può assumere che: i. $C_R$ sia costante durante tutti i rimbalzi, ii. il tempo di contatto tra la palla e il suolo sia trascurabile, e iii. la resistenza dell'aria sia trascurabile.
 
 ![[HKPhO_2015_p21_f1.png]]
-*Fig. 1  Ballon rimbalzante*
+*Fig. 1 – Palla che rimbalza*
 
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/17xkm5vvLpnWhIeBVNjro8JWnyknzQtlR/view)
 
@@ -1079,7 +991,7 @@ As shown in Fig. 2, a uniform rectangular platform (length $L$, mass $m$) is sus
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Beam (object)|Beam]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Beam (object)|Beam]], [[Rope-String (object)|Rope/String]]
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1102,11 +1014,11 @@ c) Se $(\theta_1 + \theta_2 = 90^\circ)$ e $x = L/8$, trovare $\theta_1$ e $\the
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Beam (object)|Beam]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Beam (object)|Beam]], [[Rope-String (object)|Rope/String]]
 
 
 
-<span class="atom-split" id="q23" data-atom="q23" data-title="HKPhO 2015 — Quesito 23" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/3,multidisciplina/mono,object/sphere,object/cylinder"></span>
+<span class="atom-split" id="q23" data-atom="q23" data-title="HKPhO 2015 — Quesito 23" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/3,multidisciplina/mono,object/sphere,object/cylinder,topic/oscillations-e-waves,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1139,22 +1051,22 @@ where you may consider $x$ as an angular displacement.
 
 <div class="qlang-split" data-lang="it"></div>
 
-> **Problema aperto 3  Sfera oscillante in un fondo cilindrico (15 Marks)**
+> **Problema aperto 3 — Sfera oscillante in una vasca cilindrica (15 punti)**
 
-Una sfera solida (radio $R$, massa $m$ e densità uniforme) ruota senza scivolare in un fondo cilindrico (radio $= 5R$) con un angolo piccolo $\theta$ spostato dalla posizione di equilibrio. L'energia cinetica della sfera è $KE = \dfrac{56}{5}mR^2\omega^2$, dove $\omega$ è la velocità angolare istantanea.
+Una sfera solida (raggio $R$, massa $m$ e densità uniforme) rotola senza strisciare all'interno di una canaletta cilindrica (raggio $= 5R$) con un piccolo angolo $\theta$ rispetto alla posizione di equilibrio. L'energia cinetica della sfera è $KE = \dfrac{56}{5}mR^2\omega^2$, dove $\omega$ è la velocità angolare istantanea.
 
-(a) Trova l'energia potenziale della sfera in termini di $m$, $g$, $R$ e $\theta$, dove $g$ è l'accelerazione dovuta alla gravità.
+(a) Determina l'energia potenziale della sfera in funzione di $m$, $g$, $R$ e $\theta$, dove $g$ è l'accelerazione di gravità.
 
-b) Trova l'energia totale dell'oscillatore di sfera. Esprimere la risposta sotto forma di trasformazione energetica in un semplice sistema armonico massa-molla, cioè, Energia totale
+(b) Determina l'energia totale dell'oscillatore sferico. Esprimi la risposta sotto forma di trasformazione dell'energia in un sistema massa-molla a oscillazione armonica semplice, cioè Energia Totale.
 
 $$E = \frac{1}{2}mv_x^2 + \frac{1}{2}kx^2,$$
 
-dove si può considerare $x$ come spostamento angolare.
+dove puoi considerare $x$ come uno spostamento angolare.
 
-c) Determinare la massa effettiva ($m_{\text{eff}}$), la costante di molla effettiva ($k_{\text{eff}}$) e il periodo di oscillazione.
+(c) Determinare la massa efficace ($m_{\text{eff}}$), la costante elastica efficace ($k_{\text{eff}}$) e il periodo dell'oscillazione.
 
 ![[HKPhO_2015_p23_f1.png]]
-*Fig. 3  Sfera oscillante in un fondo cilindrico*
+*Fig. 3 – Sfera oscillante in una vasca cilindrica*
 
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/17xkm5vvLpnWhIeBVNjro8JWnyknzQtlR/view)
 
@@ -1165,7 +1077,7 @@ c) Determinare la massa effettiva ($m_{\text{eff}}$), la costante di molla effet
 
 
 
-<span class="atom-split" id="q24" data-atom="q24" data-title="HKPhO 2015 — Quesito 24" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/rigid-body-statics,argomento/meccanica,difficolta/3,multidisciplina/mono,object/inclined-plane,object/wheel"></span>
+<span class="atom-split" id="q24" data-atom="q24" data-title="HKPhO 2015 — Quesito 24" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/rigid-body-statics,argomento/meccanica,difficolta/3,multidisciplina/mono,object/inclined-plane,object/wheel,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1199,23 +1111,20 @@ A typical vehicle has the following dimensions (Fig. 4). Find the maximum gradie
 
 <div class="qlang-split" data-lang="it"></div>
 
-> **Problema aperto 4  Gradiente massimo che un veicolo può salire (15 Marks)**
+> **Problema aperto 4 — Gradiente massimo che un veicolo può superare in salita (15 punti)**
 
-Un ingegnere tenta di progettare una strada con un angolo di inclinazione $\theta$ per consentire al veicolo (massa $m$) di salire. Da un lato l'ingegnere desidera massimizzare il gradiente; dall'altro, il progetto deve soddisfare le specifiche che le ruote devono essere adesive al gradiente quando il veicolo è un
+Un ingegnere tenta di progettare una strada con un angolo di inclinazione $\theta$ per consentire a un veicolo (massa $m$) di salire. Da un lato, l'ingegnere vorrebbe massimizzare la pendenza; dall'altro, la progettazione deve soddisfare le specifiche secondo cui le ruote devono aderire alla pendenza quando il veicolo è un
 
-i. motore posteriore;
-ii. motore a trazione delle ruote anteriori; e
-iii. quattro ruote motrici.
+i. trazione posteriore; ii. trazione anteriore; e iii. trazione integrale.
 
 Le specifiche richiedono inoltre un veicolo
 
-iv. per evitare il rovesciamento; e
-v. per evitare che le estremità anteriori e posteriori toccino la superficie della strada quando si sale da una strada orizzontale.
+iv. per evitare il ribaltamento; e v. per evitare che le estremità anteriore e posteriore tocchino la superficie stradale quando si sale lungo una pendenza partendo da una strada orizzontale.
 
-Un veicolo tipico ha le seguenti dimensioni (Fig. 4). Trovare le gradienti massime in modo che il veicolo possa salire in ciascuna delle possibilità di cui sopra (i) a (v). Esprimere le risposte in termini di $\mu_R$ (il coefficiente di attrito statico tra le ruote posteriori e il gradiente stradale), $\mu_F$ (il coefficiente di attrito statico tra le ruote anteriori e il gradiente), $C_R$ (trasso sotto il rilievo del corpo), $C_F$ (trasso sotto il rilievo del corpo), $H_R$ (trasso sopra la pendenza), $H_F$ (trasso sopra la pendenza), $h$ (altezza tra il centro di massa e il gradiente), $L_R$, $L_F$ e/o $L$ ($L = L_R + L_F$). Potreste trascurare la resistenza dell'aria e presumere che il veicolo si muova a velocità costante.
+Un veicolo tipico presenta le seguenti dimensioni (Fig. 4). Determinate le pendenze massime tali che il veicolo possa salire lungo ciascuna delle suddette possibilità da (i) a (v). Esprimete le risposte in termini di $\mu_R$ (il coefficiente di attrito statico tra le ruote posteriori e la pendenza stradale), $\mu_F$ (il coefficiente di attrito statico tra le ruote anteriori e la pendenza), $C_R$ (altezza libera sotto il telaio posteriore), $C_F$ (altezza libera sotto il telaio anteriore), $H_R$ (sbalzo posteriore), $H_F$ (sbalzo anteriore), $h$ (altezza tra il centro di massa e la pendenza), $L_R$, $L_F$ e/o $L$ ($L = L_R + L_F$). Potete trascurare la resistenza dell'aria e supporre che il veicolo si muova a velocità costante.
 
 ![[HKPhO_2015_p24_f1.png]]
-*Fig. 4  Specifiche del veicolo tipico*
+*Fig. 4 – Specifiche di un veicolo tipico*
 
 **Fonte:** [Testo (PDF) — p.15](https://drive.google.com/file/d/17xkm5vvLpnWhIeBVNjro8JWnyknzQtlR/view)
 

@@ -10,6 +10,11 @@ pdf: gare di altri paesi/Brasile/OBF2017_Provas/NIVEL I  FASE 2 OBF 2017 .pdf
 generator: llm-retranscribed
 tags:
   - kg/prova
+  - topic/newtonian-mechanics
+  - topic/order-of-magnitude-estimation
+  - topic/conservation-of-energy
+  - topic/thermodynamics
+  - topic/gravitation
 title: OBF 2017 · Fase 2 · Livello I
 ---
 

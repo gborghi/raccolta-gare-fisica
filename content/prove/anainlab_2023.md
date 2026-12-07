@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Anacleto 2023 Nazionale Sperimentale — Problema 1" data-tags="kg/prova,nazione/italia,comp/anacleto,cluster/Fluidi,object/tank-container"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Anacleto 2023 Nazionale Sperimentale — Problema 1" data-tags="kg/prova,nazione/italia,comp/anacleto,cluster/Fluidi,object/tank-container,topic/fluid-mechanics,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -42,7 +42,7 @@ Annotare nelle tabelle la sensibilità e la portata degli strumenti di misura ut
 **Topic:** [[Fluid Mechanics]], [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1vwx9WnaS3IBmmvcYd6-olyJfEnVj1nTM/view)
 
 
@@ -50,27 +50,25 @@ Annotare nelle tabelle la sensibilità e la portata degli strumenti di misura ut
 
 **FIRST PART**
 
-You are asked to graphically determine the relationship between the volume of water contained in a small container with a hole at the bottom and the corresponding emptying times.
+You are asked to graphically determine the relationship between the volume of water contained in a small glass/container with a hole in the bottom and the corresponding emptying times.
 
-You must measure, using a stopwatch, the emptying times of container **A**, filled with specific amounts of water. Your teacher will provide you with the dimensions of the hole (opening) in container A.
+You must use a stopwatch to measure the emptying times of small cup **A**, which is filled with specified amounts of water. The teacher will inform you of the dimensions of the hole (aperture) in small cup A.
 
-Procedure:
-- Measure a certain amount of water using a graduated cylinder.
-- With your finger covering the hole in the container, fill it with the water from the graduated cylinder.
-- Open the hole and start the stopwatch until the flow becomes discontinuous (stop the stopwatch when the flow ceases to be continuous for the first time).
-- Immediately cover the hole again with your finger and, using a syringe, remove any residual water; measure this residual amount.
-- Record your measurements in a table (Table 2), and repeat the procedure at least five times without changing the volume that flows out.
-- Repeat the entire process using different initial volumes. For each initial volume analyzed, complete a table like Table 2.
+Procedure: - Measure a certain quantity of water using the graduated cylinder. - With the hole in the glass stopped with your finger, fill the glass with the water contained in the graduated cylinder. - Open the hole and start the stopwatch until the flow is continuous (stop the stopwatch when the flow ceases to be continuous, that is, when it is interrupted for the first time). - Stop the hole again with your finger and, using a syringe, draw up any remaining water; measure the remaining water. - Enter your measurements in a table (Tab. 2) and repeat the procedure several times without changing the volume that flows (ideally, at least five trials). - Repeat the procedure, changing the initial volume. For each volume analyzed, complete a table like Tab. 2.
 
-After performing this procedure for various volumes of water:
-- Complete Table 3 by recording, for each volume, the actual volume of water discharged (measured volume minus residual volume) and the average emptying time along with its uncertainty.
-- Using the data in Table 3, construct a **graph** with volume on the abscissa and emptying time on the ordinate. Carefully determine which curve to draw: relationships are not always linear!
+Once this operation has been carried out for various water volumes: - Complete Table 3 by entering, for each volume, the actual volume of water discharged (measured volume minus residual volume) and the mean emptying time together with its associated uncertainty. - Using the data in Table 3, create a **graph** with volume on the x-axis and emptying time on the y-axis. Carefully assess which curve should be plotted: the relationships are not always linear!
 
-Record in the tables the sensitivity and range of the measuring instruments used (graduated cylinder, syringe, stopwatch).
+In the tables, indicate the sensitivity and range of the measuring instruments used (graduated cylinder, syringe, stopwatch).
+
+**Topic:** [[Fluid Mechanics]], [[Order-of-Magnitude Estimation]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Graph Linearization (metodo)|Graph Linearization]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
+**Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1vwx9WnaS3IBmmvcYd6-olyJfEnVj1nTM/view)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Anacleto 2023 Nazionale Sperimentale — Problema 2" data-tags="kg/prova,nazione/italia,comp/anacleto,cluster/Fluidi,object/tank-container"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Anacleto 2023 Nazionale Sperimentale — Problema 2" data-tags="kg/prova,nazione/italia,comp/anacleto,cluster/Fluidi,object/tank-container,topic/fluid-mechanics,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -101,30 +99,36 @@ Rispondete alle domande seguenti nel modo più esaustivo possibile:
 **Topic:** [[Fluid Mechanics]], [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Error Propagation (competenza)|Error Propagation]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1vwx9WnaS3IBmmvcYd6-olyJfEnVj1nTM/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**SECOND PART**
+SECOND PART
 
-Repeat some measurements of emptying times using container **B** (whose hole dimensions are unknown).
+Repeat some measurements of the emptying times using container **B** (whose orifice has unknown dimensions).
 
 - Determine the actual volume of water discharged and the corresponding emptying time for at least two different volumes.
-- Compare the measured emptying times with those (at equal volume) derived from your graph constructed for glass A, and record the results in Table 4.
-- Also complete the last column of Table 4, taking into account that emptying times are **inversely proportional to the area of the exit hole**:
+- Compare the emptying times obtained with the corresponding times (at the same volume) that can be derived from your graph constructed for glass A, and enter the results in Table 4.
+- Also complete the last column of Table 4, bearing in mind that the emptying times are **inversely proportional to the area of the outlet orifice**:
 
 $$a_A \cdot T_A = a_B \cdot T_B$$
 
-where $a_A$ and $a_B$ are the areas of the holes, and $T_A$, $T_B$ are the emptying times for the same volume of fluid discharged. From this relation, calculate the diameter of hole B:
+where $a_A$ and $a_B$ are the areas of the orifices, and $T_A$, $T_B$ are the emptying times for the same volume of fluid discharged. From this relationship, the diameter of orifice B is obtained:
 
 $$d_B = d_A \cdot \sqrt{\frac{T_A}{T_B}}$$
 
-- Determine the dimensions of hole B. Clearly describe how you obtained your results.
+- Determine the dimensions of hole B. Clearly describe how you obtained the results.
 
-Answer the following questions as thoroughly as possible:
+Answer the following questions as comprehensively as possible:
 
-1. What do you consider to be the **main sources of uncertainty** in your calculated diameter measurement for hole "B"? Explain your conclusions (compare the relative errors of each quantity involved, including volume, which affects the determination of times $T_A$ via your graph).
+1. What do you think are the **main sources of uncertainty** regarding the calculated measurement of the diameter of hole "B"? Explain your conclusions (compare the relative errors of each quantity involved, including the volume that affects the determination of times $T_A$ via the graph).
 
-2. Do you have any **suggestions for improving the accuracy of your results**? (For example: is it useful to use more sensitive instruments? What alternative tools might improve volume measurements?)
+2. Do you have any **suggestions for improving the quality of the results**? (For example: is it useful to use more sensitive instruments? Which alternative instruments could improve volume measurements?)
+
+**Topic:** [[Fluid Mechanics]], [[Order-of-Magnitude Estimation]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Error Propagation (competenza)|Error Propagation]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
+**Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1vwx9WnaS3IBmmvcYd6-olyJfEnVj1nTM/view)

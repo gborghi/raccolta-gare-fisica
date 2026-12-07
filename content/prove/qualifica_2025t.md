@@ -68,11 +68,11 @@ Due pianeti orbitano circolarmente, sullo stesso piano e nello stesso verso, att
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following table shows the number of rows of rows:
+Planets aligned
 
-Two planets orbit a star in a circular orbit, on the same plane and in the same direction. At a certain initial moment, the positions of the three celestial bodies lie on the same straight. The next alignment occurs when the outermost planet has swept an angle of $60°$ in its motion around the star. What is the ratio between the radius of the outer planet's orbit and the radius of the inner planet's orbit?
+Two planets orbit a star in circular paths, in the same plane and in the same direction. At a certain initial instant, the positions of the three celestial bodies lie on a single straight line. The next alignment occurs when the outermost planet has swept through an angle of $60°$ in its motion around the star. What is the ratio of the radius of the outermost planet's orbit to the radius of the innermost planet's orbit?
 
-The measuring unit: * additional dimension. The following information is provided:
+*Unit of measurement:* dimensionless. *Required precision:* 0.5%.
 
 **Topic:** [[Gravitation]]
 **Metodi:** [[Kepler's Laws (metodo)|Kepler's Laws]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]]
@@ -105,7 +105,7 @@ Una mole di gas ideale è contenuta in un tubo disposto verticalmente, la cui fo
 **Topic:** [[Thermodynamics]], [[Newtonian Mechanics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Gas (object)|Gas]], [[Pipe/Tube (object)|Pipe/Tube]], [[Piston (object)|Piston]]
+**Objects:** [[Gas (object)|Gas]], [[Pipe-Tube (object)|Pipe/Tube]], [[Piston (object)|Piston]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1vNs6vkepIxstvXt4taMBfTBlYAPhN-f3/view)
 **Risposta:** **1.0909 K** · [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
 
@@ -128,7 +128,7 @@ The following is the list of the measurement units: The following information is
 **Topic:** [[Thermodynamics]], [[Newtonian Mechanics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Gas (object)|Gas]], [[Pipe/Tube (object)|Pipe/Tube]], [[Piston (object)|Piston]]
+**Objects:** [[Gas (object)|Gas]], [[Pipe-Tube (object)|Pipe/Tube]], [[Piston (object)|Piston]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1vNs6vkepIxstvXt4taMBfTBlYAPhN-f3/view)
 **Answer:** **1.0909 K** · [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
 
@@ -189,12 +189,17 @@ Il giocattolo preferito di Manuele è caduto in fondo a una piscina di dimension
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Inefficient work**
+Inefficient work
 
-Manuele's favorite toy has fallen to the bottom of a swimming pool with dimensions $3\ \text{m} \times 25\ \text{m} \times 50\ \text{m}$. However, the child cannot swim, and to retrieve it he tries to completely empty the pool using a glass. Assuming that Manuele has another empty pool available in which to transfer the water, how many transfers must he make with his glass?
+Manuele's favorite toy has fallen to the bottom of a pool measuring $3\ \text{m} \times 25\ \text{m} \times 50\ \text{m}$. However, the child cannot swim, and to retrieve the toy, he tries to empty the pool completely using a glass. Assuming Manuele has another empty pool into which he can transfer the water, how many transfers must he make with his glass?
 
 *Unit of measurement:* dimensionless. *Required precision:* 100.0%.
 
+**Topic:** [[Order-of-Magnitude Estimation]], [[Fluid Mechanics]]
+**Metodi:** [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]]
+**Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Unit Conversion (competenza)|Unit Conversion]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1vNs6vkepIxstvXt4taMBfTBlYAPhN-f3/view)
 **Answer:** **1.7045×10^7** · [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
 
 
@@ -216,7 +221,7 @@ Sul fondo di un lago profondo $60\ \text{m}$, la cui superficie è sottoposta al
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Gas (object)|Gas]], [[Pipe/Tube (object)|Pipe/Tube]], [[Piston (object)|Piston]]
+**Objects:** [[Gas (object)|Gas]], [[Pipe-Tube (object)|Pipe/Tube]], [[Piston (object)|Piston]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1vNs6vkepIxstvXt4taMBfTBlYAPhN-f3/view)
 **Risposta:** **1.3379 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
 
@@ -234,7 +239,7 @@ The following is the list of the measurement units: The following information is
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Gas (object)|Gas]], [[Pipe/Tube (object)|Pipe/Tube]], [[Piston (object)|Piston]]
+**Objects:** [[Gas (object)|Gas]], [[Pipe-Tube (object)|Pipe/Tube]], [[Piston (object)|Piston]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1vNs6vkepIxstvXt4taMBfTBlYAPhN-f3/view)
 **Answer:** **1.3379 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
 
@@ -503,16 +508,16 @@ In una competizione automobilistica, i concorrenti percorrono una pista perfetta
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following table shows the following:
+Inclined track
 
-In a motor racing event, competitors run a perfectly circular track, following a $R$ radius trajectory. The static friction coefficient between the wheels and the asphalt shall be $\mu = 1.2$. To increase the spectacle, the track is tilted $\theta = 10°$ from the horizontal plane, as shown in the figure, so that competitors can run at higher speeds. Thus the track has now become the lateral surface of a cone trunk. What is the ratio of the maximum speed at which one can travel the new curve to the maximum speed at which one could travel the old one?
+In a motorsport competition, the competitors travel around a perfectly circular track following a path with radius $R$. The coefficient of static friction between the wheels and the asphalt is $\mu = 1.2$. To make the event more exciting, it is decided to tilt the track by $\theta = 10°$ relative to the horizontal plane, as shown in the figure, so that the competitors can travel around it at higher speeds. In this way, the track has now become the lateral surface of a frustum of a cone. What is the ratio of the maximum speed at which the new curve can be negotiated to the maximum speed at which the old curve could be negotiated?
 
 <!--fig:start-->
 ![[_attachments/qualifica_2025t/qualifica_2025t_p6_f3.png]]
-*Circular track of radius $R$ inclined by $\theta$ (side surface of a cone trunk).*
+*Circular track with radius $R$, inclined by $\theta$ (the lateral surface of a frustum of a cone).*
 <!--fig:end-->
 
-The measuring unit: * additional dimension. The following information is provided:
+*Unit of measurement:* dimensionless. *Required precision:* 0.5%.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]

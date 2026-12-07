@@ -35,7 +35,7 @@ questo secchio è critica per il funzionamento del mortaio.
 **Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]], [[Rigid Body Statics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Lever (object)|Lever]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Lever (object)|Lever]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1F3f4myCHph-4lx_7gXvL1EngSJO-qy0k/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1l1F1pwWlq0EIQdkI6-kzR8oMT8lzRr2p/view)
 
@@ -53,9 +53,11 @@ The rice-polishing mortar consists of the following parts: the mortar, essential
 **Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]], [[Rigid Body Statics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Lever (object)|Lever]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Lever (object)|Lever]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1F3f4myCHph-4lx_7gXvL1EngSJO-qy0k/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1l1F1pwWlq0EIQdkI6-kzR8oMT8lzRr2p/view)
+
+
 
 <span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2008 — Teorica — Problema 1 — Quesito 2" data-tags="kg/prova,paese/International,comp/IPhO,tipo-gara/individuale,livello/internazionale,difficolta/5,multidisciplina/multi,topic/rotational-dynamics,topic/conservation-of-energy,topic/newtonian-mechanics,argomento/meccanica,object/lever,object/tank-container"></span>
 
@@ -248,199 +250,61 @@ possono sostituire le curve con righe a zig zag se ciò semplica i calcoli.
 **Topic:** [[Rotational Dynamics]], [[Conservation of Energy]], [[Newtonian Mechanics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Lever (object)|Lever]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Lever (object)|Lever]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1F3f4myCHph-4lx_7gXvL1EngSJO-qy0k/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1l1F1pwWlq0EIQdkI6-kzR8oMT8lzRr2p/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-2. The following information shall be provided:
-There are two ways to find the mortar.
+2. Modes of Operation
+The mortar can be in two states.
 
-Operating mode. In this way, the mortar goes through an operational cycle as
-as shown in Figure 2.
-The energy to brighten rice comes from the work done by the piston on the rice during the process of
-the phase (f) of Figure 2. If, for some reason, the pest does not touch the rice, let us say that the
-The mortar doesn't work.
-Rest mode with the lever lifted. During the phase (c) of the operating cycle (Figure
-2), as the angle increases
-the levers slope decreases the quantity
-Water in the bucket. At some point the amount of water left is barely
-sufficient to counterbalance the lever weight. Indicate with
-The angle of
-inclination at this moment. If the lever is placed at an angle
-And its speed.
-The initial angle is nothing, so it stays in this position indefinitely. This is
-the resting mode with raised lever. Stability in this position depends on scope
-of water coming out of a jar,
-. Se
-It's bigger than a certain value.
-This one .
-The rest mode is permanent, and the mortar cannot be switched to operating mode. Other
-1
-The first of these is the International Physics Olympiad in Hanoi, Vietnam.
-Theoretical Problem No. 1
+Operating mode. In this mode, the mortar goes through an operating cycle as illustrated in Figure 2. The energy for polishing the rice comes from the work done by the pestle on the rice during phase (f) of Figure 2. If, for some reason, the pestle does not touch the rice, we say that the mortar is not working. Rest mode with the lever raised. During phase (c) of the operating cycle (Figure 2), as the inclination angle of the lever increases, the amount of water in the bucket decreases. At a certain point, the amount of water remaining is just sufficient to counterbalance the weight of the lever. Let the inclination angle at this instant be denoted by . If the lever is set at an angle and its initial angular velocity is zero, then it remains indefinitely in this position. This is the rest mode with the lever raised. The stability in this position depends on the water flow rate entering the bucket, . If it is greater than a certain value , this rest mode is permanent, and the mortar cannot transition to the operating mode. In other 1 39th International Physics Olympiad - Hanoi - Vietnam - 2008 Theoretical Problem No. 1
 
-words,
-It's the minimum capacity because the mortar isn't working.
-2
-The following is the list of the following:
-A water-powered rice brightening mortar
-The first of these is the International Physics Olympiad in Hanoi, Vietnam.
-Theoretical Problem No. 1
+In words, it is the minimum capacity for the mortar not to operate. 2 Figure 1 A water-powered mortar for polishing rice 39th International Physics Olympiad - Hanoi - Vietnam - 2008 Theoretical Problem No. 1
 
-The operating cycle of a water-powered rice mill
-(a) At the beginning there is no water in the bucket and the
-The stick is holding, standing, in the mortar.
-Water starts flowing into the bucket with a
-low flow, but for a while the
-The lever stays still.
-(b) At a given moment the amount of water
-The collection is enough for the lever to lift.
-Because of the slope, the water is
-Moving towards the outermost part of the
-The bucket, making the lever up more
-I'm going to get it right. The water starts to flow away.
-From the bucket when
-.
-(c) As long as
-The water rises
-Keep slipping away. At a certain angle of
-inclination,
-, the time of the
-net pair is zero.
+OPERATING CYCLE OF A WATER-POWERED RICE MORTAR
+a) At the beginning, there is no water in the bucket, and the
+The pestle rests, stationary, in the mortar. Water begins to flow into the bucket at a low rate, but for a while the lever remains stationary.
+b) At a given instant, the quantity of water
+The collection is sufficient for the lever to rise. Due to the incline, the water moves toward the outermost part of the bucket, causing the lever to rise more quickly. The water begins to drip out of the bucket when .
+c) As
+It increases; the water keeps flowing away. At a certain angle of inclination, , the moment of the net couple is zero.
 d)
-The water keeps growing.
-I'm gonna have to slide it away until there's no more of it in the
-I'm going to get a bucket.
+It keeps growing, and the water keeps running off until none is left in the bucket.
 e)
-It keeps increasing by inertia. Il
-The water flow continues to reach the
-levy, but because of the shape of the bucket
-This water flows away immediately. Il
-a continuous-lever power output of not more than 0,5%
-Until
-reaches a maximum value
-.
-3
- =
- 1
- 2
- 0
+It continues to increase by inertia. The flow of water keeps reaching the lever, but because of the shape of the bucket, this water runs off immediately. The lever's inertial motion continues until it reaches a maximum value. 3 = 1 2 0
 a)
 b)
 d)
 e)
 c)
-The first of these is the International Physics Olympiad in Hanoi, Vietnam.
-Theoretical Problem No. 1
+39th International Physics Olympiad - Hanoi - Vietnam - 2008 Theoretical Problem No. 1
 
-(f) Since there is no more water in the bucket, the
-The weight of the lever returns it to position
-The horizontal. The punch hits the
-The grain must be soaked in water.
-It's coming back.
+f) Since there is no more water in the bucket, the weight of the lever brings it back to a horizontal position. The pestle strikes the mortar (with the rice inside), and the cycle starts again.
 C. The problem
 
-Consider a water-powered grain mill to brighten rice with the following parameters:
-(see Figure 3):
-The mass of the lever (including the piston but without water) is
-30 kg.
-The center of mass of the lever is G. The lever rotates around the T axis (which
-The projection in Figure T is shown.
-The moment of inertia of the lever around T is
-12 kg m2.
-When there is water in the bucket, we indicate with
-The mass of the water and with
-N the center of mass of the water.
-The angle of inclination of the lever relative to the horizontal axis is
-.
-Figure 3 shows the main length measures for the
-The mortar and the bucket.
-The friction between the axis of rotation and the thrust of the water is neglected.
-If you're not able to get the fluid in the bucket, you can exercise. In this problem, we do
-The approximation that the surface of the water is constantly horizontal.
-1. The structure of the mortar
-Initially the bucket is empty and the lever is horizontal. The water flows in the bucket until
-The lever starts to rise. At this time the amount of water in the bucket is
-1.0 kg.
-1.1. Find the distance between the center of mass G and the axis of rotation T. We know that
-4
-Figure two.
-Figure 3 is shown. Structure and size of the rice mill
-Other
-a =20cm
-L = 74 cm
-$\gamma$ =300
-b=15c
-m
-It 's gone .
-Other
-Other
-T
-8 cm
+Consider a water-powered mortar for polishing rice, with the following parameters (see Figure 3): The mass of the lever (including the pestle but excluding water) is 30 kg. The center of mass of the lever is G. The lever rotates about axis T (whose projection in the figure is at point T). The moment of inertia of the lever about T is 12 kg m². When there is water in the bucket, let denote the mass of the water and let N denote the center of mass of the water. The angle of inclination of the lever relative to the horizontal axis is . Figure 3 shows the main length measurements relating to the mortar and the bucket. Friction at the axis of rotation and any force that the water flowing into the bucket might exert are neglected. In this problem, it is assumed that the water surface remains horizontal at all times. 1. Structure of the mortar Initially, the bucket is empty and the lever is horizontal. Water flows into the bucket until the lever begins to rise. At this moment, the amount of water in the bucket is 1.0 kg. 1.1. Find the distance between the center of mass G and the axis of rotation T. We know that 4 Figure 2. Figure 3. Structure and dimensions of the rice mortar Pestle a = 20 cm L = 74 cm $\gamma$ = 300 b = 15 cm Lever Mortar Bucket T 8 cm
 
-N
-h= 12 cm
-G
-f)
-The first of these is the International Physics Olympiad in Hanoi, Vietnam.
-Theoretical Problem No. 1
+N h= 12 cm G f) 39th International Physics Olympiad - Hanoi - Vietnam - 2008 Theoretical Problem No. 1
 
-When the bucket is empty, GT is horizontal.
-1.2. Water starts to flow out of the bucket when the angle $\alpha$ between the lever and the bucket
-The horizontal value
-. The bucket will empty completely when $\alpha$ is valid
-. Si
-Find them
-e
-.
-1.3. Both
-the moment of total torque (in relation to the T axis) due to weight
-of the levy and the water in the bucket.
-is zero when
-. You 're here .
-and mass
-of water in the bucket at that moment.
-2. Parameters of the operating mode
-Suppose the water flows into the bucket with a reach
-It's constant and small. One of them.
-Once the levy is started, the additional amount of water entering the bucket is
-It's negligible. This part also ignores the change in momentum.
-during the operating cycle.
-2.1. Make a chart of the moment
-of the torque in terms of angle
-, that is
-, during an operational cycle. The values of the
-for
-The angles $\alpha1$, $\alpha2$, and for $\alpha$ = 0.
-2.2. From the chart given in the previous point and the approximations already given,
-The total energy value is discussed and given a geometric interpretation
-associated with
-and work
-The whipping of the rice.
-2.3. From the graph that represents
-In accordance with
-, give an estimate of
- e
-(the kinetic energy of the water entering and leaving the bucket is neglected). Si
-They can replace the curves with zigzag lines if that simplifies the calculations.
+When the bucket is empty, GT is horizontal. 1.2. Water begins to drain out of the bucket when the angle $\alpha$ between the lever and the horizontal axis is equal to . The bucket finishes emptying completely when $\alpha$ is equal to . Determine and . 1.3. Let be the torque moment (about axis T) due to the weight of the lever and the water in the bucket. is zero when . Determine and the mass of water in the bucket at that instant. 2. Operating-mode parameters Suppose that water flows into the bucket at a constant, small flow rate. Once the lever starts moving, the additional amount of water that enters the bucket is negligible. In this part, neglect also the change in moment of inertia during the operating cycle. 2.1. Plot the torque moment as a function of the angle , that is , over one operating cycle. Explicitly write the values of for the angles $\alpha1$, $\alpha2$, and for $\alpha$ = 0. 2.2. Using the plot made in the previous item and the approximations already stated, discuss and give a geometric interpretation of the value of the total energy associated with and of the work done by the pestle on the rice. 2.3. From the plot representing as a function of , give an estimate of and (neglect the kinetic energy of the water entering and leaving the bucket). The curves may be replaced by zigzag lines if this simplifies the calculations.
 
 <!--fig:start-->
-The manufacturer shall ensure that the manufacturer is able to provide the manufacturer with the necessary information.
+**p.3** — Figure 2: operating cycle of the mortar
 ![[_attachments/Problema 1 mortaio/Problema 1 mortaio_p3_f2.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-The following table shows the results of the study:
+**p.4** — Figure 2: final phase of the cycle
 ![[_attachments/Problema 1 mortaio/Problema 1 mortaio_p4_f3.png]]
 <!--fig:end-->
 
 **Topic:** [[Rotational Dynamics]], [[Conservation of Energy]], [[Newtonian Mechanics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Lever (object)|Lever]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Lever (object)|Lever]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1F3f4myCHph-4lx_7gXvL1EngSJO-qy0k/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1l1F1pwWlq0EIQdkI6-kzR8oMT8lzRr2p/view)
 
@@ -509,39 +373,27 @@ d’acqua
 **Topic:** [[Oscillations & Waves]], [[Rotational Dynamics]], [[Fluid Mechanics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Lever (object)|Lever]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Lever (object)|Lever]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1F3f4myCHph-4lx_7gXvL1EngSJO-qy0k/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1l1F1pwWlq0EIQdkI6-kzR8oMT8lzRr2p/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-3. The Resting Mode
+3. The mode of rest
 
-Let the constant flow rate of water flowing into the bucket be considered: in this case, the amount of water flowing into the bucket during the lever's motion must not be neglected.
+Let the flow rate of water into the bucket be constant: in this case, the amount of water that flows into the bucket during the motion of the lever must not be neglected. 3.1. Assume that the bucket is always filled just enough so that the water 5 39th International Physics Olympiad - Hanoi - Vietnam - 2008 Theoretical Problem No. 1
 
-3.1. Assume that the bucket is always filled to such an extent that water
-5
-39th International Physics Olympiad - Hanoi - Vietnam - 2008
-Theoretical Problem No. 1
-
-slip away.
-3.1.1. Draw a graph of the torque as a function of angle near . To which type of equilibrium does the lever's position correspond?
-
-3.1.2. Find an analytical expression for the torque as a function of , assuming small, with .
-
-3.1.3. Write the equation of motion for the lever, released from rest at position (with small). Show that this motion is approximately simple harmonic. Determine its period .
-
-3.2. For a certain value of , the bucket remains full of water such that water only spills when the lever moves slowly enough. There is an upper limit on the amplitude of oscillations, depending on . Find the minimum value of (expressed in kg/s) such that the lever can perform simple harmonic oscillations with an amplitude of 1°.
-
-3.3. Assume is large enough so that whenever the lever moves freely and its inclination angle decreases from to , water continuously flows out of the bucket. However, if is too large, the mortar cannot function properly.
-Treating the lever’s motion as simple harmonic, estimate the minimum water flow rate for which the rice mortar will not work.
-
-6
+Let it flow away. 3.1.1. Plot a graph of the torque as a function of the angle near . What type of equilibrium does the lever's position correspond to? 3.1.2. Find an analytical expression for the torque as a function of , setting , with small. 3.1.3. Write the equation of motion of the lever, which is released from rest at the position (with small). Show that, to a good approximation, this motion is simple harmonic. Determine its period . 3.2. For a certain value of , the bucket remains full of water so that water flows out of it only if the lever moves slowly enough. There is an upper limit to the amplitude of the oscillations, which depends on . Find the minimum value of (expressed in kg/s) such that the lever can perform simple harmonic motion with an amplitude of 1°. 3.3. Assume that is large enough so that, when the lever moves freely and the angle of inclination decreases from to , there is always water flowing out of the bucket. However, if is too large, the rice mortar cannot operate. Treating the lever's motion as simple harmonic, estimate the minimum water flow rate for which the rice mortar does not operate. 6
 
 <!--fig:start-->
 **p.4** — Figure 3: structure and dimensions of the mortar
 ![[_attachments/Problema 1 mortaio/Problema 1 mortaio_p4_f4.png]]
 <!--fig:end-->
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1l1F1pwWlq0EIQdkI6-kzR8oMT8lzRr2p/view)
+**Topic:** [[Oscillations & Waves]], [[Rotational Dynamics]], [[Fluid Mechanics]]
+**Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Lever (object)|Lever]], [[Tank-Container (object)|Tank/Container]]
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1F3f4myCHph-4lx_7gXvL1EngSJO-qy0k/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1l1F1pwWlq0EIQdkI6-kzR8oMT8lzRr2p/view)

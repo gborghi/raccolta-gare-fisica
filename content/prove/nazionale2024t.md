@@ -24,7 +24,7 @@ Unità di misura: m. Precisione richiesta: 0.5%.
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1k4omelQ-Y-cF--bqRPrDmKl7Ar0VPQrx/view)
 **Risposta:** **2.1333×10^{-2} m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Iul6-HxkDknkYHJiu3QZdFzfPWZmwNV7/view)
 
@@ -40,7 +40,7 @@ Unit of measurement: m. Precision required: 0.5%.
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1k4omelQ-Y-cF--bqRPrDmKl7Ar0VPQrx/view)
 **Answer:** **2.1333×10^{-2} m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Iul6-HxkDknkYHJiu3QZdFzfPWZmwNV7/view)
 
@@ -102,7 +102,7 @@ Unità di misura: K−1. Precisione richiesta: 0.5%.
 **Topic:** [[Thermodynamics]], [[Elasticity & Materials]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Cylinder (object)|Cylinder]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1k4omelQ-Y-cF--bqRPrDmKl7Ar0VPQrx/view)
 **Risposta:** **2.3495×10^{-5} K^{-1}** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Iul6-HxkDknkYHJiu3QZdFzfPWZmwNV7/view)
 
@@ -118,7 +118,7 @@ Unit of measurement: K−1. Precision required: 0.5%.
 **Topic:** [[Thermodynamics]], [[Elasticity & Materials]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Cylinder (object)|Cylinder]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1k4omelQ-Y-cF--bqRPrDmKl7Ar0VPQrx/view)
 **Answer:** **2.3495×10^{-5} K^{-1}** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Iul6-HxkDknkYHJiu3QZdFzfPWZmwNV7/view)
 
@@ -176,7 +176,7 @@ Unità di misura: adimensionale. Precisione richiesta: 1.0%.
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
 **Metodi:** [[Conservation Laws (metodo)|Conservation Laws]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1k4omelQ-Y-cF--bqRPrDmKl7Ar0VPQrx/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Iul6-HxkDknkYHJiu3QZdFzfPWZmwNV7/view)
 
@@ -192,7 +192,7 @@ Unit of measurement: dimension. Accuracy required: 1.0%.
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
 **Metodi:** [[Conservation Laws (metodo)|Conservation Laws]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1k4omelQ-Y-cF--bqRPrDmKl7Ar0VPQrx/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Iul6-HxkDknkYHJiu3QZdFzfPWZmwNV7/view)
 
@@ -257,12 +257,17 @@ Unità di misura: m. Precisione richiesta: 0.5%.
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Atomic fireball**
+Atomic Fireball
 
-When an atomic bomb explodes, a fireball ("ball of fire") is created and expands rapidly. The fireball of the first atomic bomb had a radius of $80\,\text{m}$ after $0.006\,\text{s}$ from the explosion. Knowing that the way in which the fireball expands over time depends only on the energy released by the bomb and on the density of the air, how large was the radius of the fireball after $0.016\,\text{s}$ from the explosion?
+When an atomic bomb explodes, a fireball ("ball of fire") is created and expands rapidly. The fireball of the first atomic bomb had a radius of $80\,\text{m}$ after $0.006\,\text{s}$ from the explosion. Knowing that the way the fireball expands over time depends only on the energy released by the bomb and on the density of the air, how large was the radius of the fireball after $0.016\,\text{s}$ from the explosion?
 
 Unit of measurement: m. Required precision: 0.5%.
 
+**Topic:** [[Fluid Mechanics]], [[Order-of-Magnitude Estimation]]
+**Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]]
+**Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1k4omelQ-Y-cF--bqRPrDmKl7Ar0VPQrx/view)
 **Answer:** **1.1843×10^{2} m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Iul6-HxkDknkYHJiu3QZdFzfPWZmwNV7/view)
 
 
@@ -465,6 +470,8 @@ Unit of measurement: °. Required precision: 0.5%.
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1k4omelQ-Y-cF--bqRPrDmKl7Ar0VPQrx/view)
 **Answer:** **6.5530×10^{1} °** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Iul6-HxkDknkYHJiu3QZdFzfPWZmwNV7/view)
+
+
 
 <span class="atom-split" id="q13" data-atom="q13" data-title="GaS 2024 Nazionale Finale — Problema 13" data-tags="nazione/italia,tipo-gara/squadre,livello/nazionale,difficolta/4,multidisciplina/mono,topic/gravitation,argomento/meccanica"></span>
 

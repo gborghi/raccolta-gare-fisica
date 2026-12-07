@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2015 — Teorica — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/electron"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2015 — Teorica — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/electron,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -79,43 +79,43 @@ In our analysis, we have neglected several factors, whose corresponding energy s
 
 <div class="qlang-split" data-lang="it"></div>
 
-**L'effetto Hall quantistico frazionato (FQHE)**
+**L'effetto Hall quantistico frazionario (FQHE)**
 
-L'effetto Hall quantistico frazionario (FQHE) è stato scoperto da D. C. Tsui e H. Stormer al Bell Labs nel 1981. Nell'esperimento gli elettroni sono stati confinati in due dimensioni sul lato delle GaAs dal potenziale di interfaccia di un eterogeno GaAs/AlGaAs fabbricato da A. C. Gossard (qui si trascura lo spessore dello strato elettronica bidimensionale). Un forte campo magnetico uniforme $B$ è stato applicato perpendicolare al sistema di elettroni bidimensionali. Come illustrato nella figura 1, quando un corrente $I$ passava attraverso il campione, la tensione $V_H$ lungo il percorso corrente presentava un inaspettato piano quantizzato (corrispondente a una resistenza Hall $R_H = 3h/e^2$) a temperature sufficientemente basse. L'aspetto dell'altopiano implicerebbe la presenza di quasiparticelle frazionatamente cariche nel sistema, che analizziamo di seguito. Per semplicità, trascuriamo la dispersione degli elettroni da potenziale casuale, così come lo spin degli elettroni.
+L'effetto Hall quantistico frazionario (FQHE) fu scoperto da D. C. Tsui e H. Stormer presso i Bell Labs nel 1981. Nell'esperimento, gli elettroni erano confinati in due dimensioni sul lato del GaAs dal potenziale d'interfaccia di un eterogiunzione GaAs/AlGaAs realizzata da A. C. Gossard (qui trascuriamo lo spessore dello strato elettronico bidimensionale). Un forte campo magnetico uniforme $B$ fu applicato perpendicolarmente al sistema elettronico bidimensionale. Come illustrato nella Figura 1, quando una corrente $I$ attraversava il campione, la tensione $V_H$ ai capi del percorso di corrente presentava, a temperature sufficientemente basse, un inatteso plateau quantizzato (corrispondente a una resistenza di Hall $R_H = 3h/e^2$). La comparsa del plateau implicherebbe la presenza, nel sistema, di quasiparticelle con carica frazionaria, che analizzeremo di seguito. Per semplicità, trascuriamo la scattering degli elettroni dovuto a un potenziale casuale, nonché lo spin degli elettroni.
 
-In un modello classico, gli elettroni bidimensionali si comportano come palline di biliardo cariche su un tavolo. Nel campione GaAs/AlGaAs, tuttavia, la massa degli elettroni è ridotta a una massa effettiva $m^*$ a causa della loro interazione con gli ioni.
+**(a)** In un modello classico, gli elettroni bidimensionali si comportano come biglie cariche su un tavolo da biliardo. Nel campione GaAs/AlGaAs, tuttavia, la massa degli elettroni viene ridotta a una massa efficace $m^*$ a causa della loro interazione con gli ioni.
 
-(i) **(2 punto)** Scrivere l'equazione del movimento di un elettrone nel campo elettrico perpendicolare $\vec{E} = -E_y \hat{y}$ e nel campo magnetico $\vec{B} = B \hat{z}$.
+(i) **(2 punti)** Scrivi l'equazione del moto di un elettrone in un campo elettrico perpendicolare $\vec{E} = -E_y \hat{y}$ e in un campo magnetico $\vec{B} = B \hat{z}$.
 
 (ii) **(1 punto)** Determina la velocità $v_s$ degli elettroni nel caso stazionario.
 
-(iii) **1 punto)** In quale direzione punta la velocità?
+(iii) **(1 punto)** In quale direzione è orientata la velocità?
 
-**(b)** **(2 punti)** La resistenza Hall è definita come $R_H = V_H/I$. Nel modello classico, trovare $R_H$ come funzione del numero di elettroni $N$ e del flusso magnetico $\phi = BWL$, dove $A$ è l'area del campione, e $W$ e $L$ rispettivamente la larghezza e la lunghezza effettive del campione.
+**(b)** **(2 punti)** La resistenza di Hall è definita come $R_H = V_H/I$. Nel modello classico, determina $R_H$ in funzione del numero di elettroni $N$ e del flusso magnetico $\phi = BWL$, dove $A$ è l'area del campione, mentre $W$ e $L$ sono rispettivamente la larghezza efficace e la lunghezza efficace del campione.
 
-**(c)** **(2 punti)** Sappiamo che gli elettroni si muovono in orbite circolari nel campo magnetico. Nell'immagine meccanica quantistica, il campo magnetico impingente $B$ potrebbe essere visto come la creazione di piccoli turbolini, i cosiddetti vortici, nel mare di elettroni  un turbolino per ogni flusso quantistico $h/e$ del campo magnetico. Per il caso di $R_H = 3h/e^2$, scoperto da Tsui e Stormer, derivare il rapporto tra il numero di elettroni $N$ e il numero dei quanti di flusso $N_\phi$, noto come fattore di riempimento $\nu$.
+**(c)** **(2 punti)** Sappiamo che gli elettroni si muovono in orbite circolari nel campo magnetico. Nella descrizione della meccanica quantistica, il campo magnetico incidente $B$ potrebbe essere considerato come qualcosa che genera minuscoli vortici, i cosiddetti vortici, nel mare di elettroni: un vortice per ogni quantum di flusso $h/e$ del campo magnetico. Nel caso di $R_H = 3h/e^2$, scoperto da Tsui e Stormer, si ricavi il rapporto tra il numero degli elettroni $N$ e il numero dei quanti di flusso $N_\phi$, noto come fattore di riempimento $\nu$.
 
 ![[APhO_2015_theory/APhO_2015_theory_Q1_p2_f1.png]]
 
-*Figura 1: a) Sketto dell'impianto sperimentale per l'osservazione della FQHE. Come indicato, una corrente $I$ passa attraverso un sistema di elettroni bidimensionali nella direzione longitudinale con una lunghezza effettiva $L$. La tensione di Hall $V_H$ è misurata in direzione trasversale con una larghezza effettiva $W$. Inoltre, viene applicato un campo magnetico uniforme $B$ perpendicolare al piano. La direzione della corrente è data solo per scopi illustrativi, che potrebbero non essere corretti. b) Resistenza di sala $R_H$ rispetto a $B$ a quattro temperature diverse (corve spostate per la chiarezza) nella pubblicazione originale sul FQHE. Le caratteristiche di $R_H = 3h/e^2$ sono dovute alla FQHE.*
+*Figura 1: (a) Schizzo della configurazione sperimentale per l'osservazione dell'FQHE. Come indicato, una corrente $I$ attraversa un sistema elettronico bidimensionale nella direzione longitudinale con una lunghezza efficace $L$. La tensione di Hall $V_H$ viene misurata nella direzione trasversale con una larghezza efficace $W$. Inoltre, viene applicato un campo magnetico uniforme $B$ perpendicolarmente al piano. La direzione della corrente è indicata a scopo illustrativo soltanto e potrebbe non essere corretta. (b) Resistenza di Hall $R_H$ in funzione di $B$ a quattro temperature diverse (curve spostate per chiarezza) nella pubblicazione originale sull'FQHE. Le caratteristiche presenti a $R_H = 3h/e^2$ sono dovute all'FQHE.*
 
-**(d)** **(2 punti)** Si scopre che legare un numero intero di vortici ($n > 1$) con ogni elettrone genera un urlo più grande circostante, spingendo quindi via tutti gli altri elettroni. Pertanto, il sistema può ridurre notevolmente la sua energia elettrostatica di Coulomb al corrispondente fattore di riempimento. Determinare l'esponente di scalazione $\alpha$ della quantità di guadagno energetico per ogni elettrone $\Delta U(B) \propto B^\alpha$.
+**(d)** **(2 punti)** Si scopre che legare un numero intero di vortici ($n > 1$) a ciascun elettrone genera un vortice d'acqua circostante più grande, spingendo quindi via tutti gli altri elettroni. Pertanto, il sistema può ridurre considerevolmente la propria energia elettrostatica di Coulomb al fattore di riempimento corrispondente. Determinare l'esponente di scala $\alpha$ dell'entità del guadagno energetico per ciascun elettrone $\Delta U(B) \propto B^\alpha$.
 
-**(e)** **(2 punti)** Mentre il campo magnetico si allontana dall'esatto riempimento $\nu = 1/n$ a un campo più alto, si creano più vortici (torcicoli nel mare di elettroni). Non sono legati agli elettroni e si comportano come particelle che portano cariche positive efficacemente, quindi conosciute come quasi-buchi, rispetto agli elettroni carichi negativamente. L'importo del deficit di carico in uno di questi quasi-pericoli è esattamente $1/n$ di un carico elettronico. Un argomento analogo può essere fatto per campi magnetici leggermente inferiori a $\nu$ e la creazione di quasielettroni di carica negativa $e^* = -e/n$. Al piano di Hall quantizzato di $R_H = 3h/e^2$, calcolare la quantità di variazione in $B$ che corrisponde all'introduzione di esattamente un quasi-luco carico frazionalmente. (Quando la loro densità è bassa, le quasiparticelle sono confinate dal potenziale casuale generato da impurità e imperfezioni, quindi la resistenza di Hall rimane quantizzata per un intervallo finito di $B$.)
+**(e)** **(2 punti)** Man mano che il campo magnetico si discosta dal preciso riempimento $\nu = 1/n$ verso un campo più elevato, vengono creati più vortici (mulinelli nel mare degli elettroni). Essi non sono legati agli elettroni e si comportano come particelle che portano cariche effettivamente positive; per questo sono noti come quasibuchi, in contrasto con gli elettroni a carica negativa. La quantità di deficit di carica in ciascuno di questi quasibuchi è esattamente pari a $1/n$ di una carica elettronica. Un ragionamento analogo può essere fatto per campi magnetici leggermente inferiori a $\nu$ e per la creazione di quasielettroni a carica negativa $e^* = -e/n$. Al plateau di Hall quantizzato di $R_H = 3h/e^2$, calcolare la variazione di $B$ che corrisponde all'introduzione di esattamente un quasibuco a carica frazionaria. (Quando la loro densità è bassa, le quasiparticelle sono confinate dal potenziale casuale generato da impurità e imperfezioni; pertanto, la resistenza di Hall rimane quantizzata per un intervallo finito di $B$.)
 
-In questo esperimento, il campo magnetico corrispondente al centro del piatto Hall quantizzato è:
+**(f)** Nell'esperimento di Tsui *et al.*, il campo magnetico corrispondente al centro del plateau di Hall quantizzato è
 
 $$R_H = 3h/e^2,\ B_{1/3} = 15\ \text{Tesla}.$$
 
-la massa effettiva di un elettrone in GaAs, $m^* = 0.067\,m_e$,
+la massa efficace di un elettrone in GaAs, $m^* = 0.067\,m_e$,
 
-la massa degli elettroni, $m_e = 9.1 \times 10^{-31}$ kg,
+la massa dell'elettrone, $m_e = 9.1 \times 10^{-31}$ kg,
 
 Costante di Coulomb, $k = 9.0 \times 10^9\ \text{N} \cdot \text{m}^2/\text{C}^2$,
 
-la capacità di scarico del vuoto, $\varepsilon_0 = 1/4\pi k = 8.854 \times 10^{-12}$ F/m,
+la permittività del vuoto, $\varepsilon_0 = 1/4\pi k = 8.854 \times 10^{-12}$ F/m,
 
-la relativa permissività (il rapporto tra la permissività di una sostanza e la permissività al vuoto) di GaAs, $\varepsilon_r = 13$,
+la permittività relativa (il rapporto tra la permittività di una sostanza e la permittività del vuoto) del GaAs, $\varepsilon_r = 13$,
 
 la carica elementare, $e = 1.6 \times 10^{-19}$ C,
 
@@ -123,13 +123,13 @@ Costante di Planck, $h = 6.626 \times 10^{-34}$ J·s,
 
 Costante di Boltzmann, $k_B = 1.38 \times 10^{-23}$ J/K.
 
-Nella nostra analisi abbiamo trascurato diversi fattori, le cui scale energetiche corrispondenti, rispetto a $\Delta U(B)$ discusse nella lettera d), sono troppo grandi per eccitare o troppo piccole per essere rilevanti.
+Nella nostra analisi, abbiamo trascurato diversi fattori i cui corrispondenti scale energetiche, rispetto a $\Delta U(B)$ discusso in (d), sono oppure troppo grandi per essere eccitate, oppure troppo piccole per essere rilevanti.
 
-(i) **(1 punto)** Calcolare l'energia termica $E_{th}$ a temperatura $T = 1.0$ K.
+(i) **(1 punto)** Calcola l'energia termica $E_{th}$ a una temperatura di $T = 1.0$ K.
 
-(ii) **(2 punti)** Gli elettroni confinati spazialmente nei turbolini (o vortici) hanno una grande energia cinetica. Utilizzando la relazione di incertezza, stimare l'ordine di grandezza dell'energia cinetica $E_k$ di un tale elettrone. (Questa quantità sarebbe anche la penalità di energia aggiuntiva se mettiamo due elettroni nello stesso turbolino, invece di due turbolini separati, a causa del principio di esclusione di Pauli.)
+(ii) **(2 punti)** Gli elettroni confinati spazialmente nei vortici (o nei mulinelli) possiedono una grande energia cinetica. Utilizzando la relazione di indeterminazione, stima l'ordine di grandezza dell'energia cinetica $E_k$ di un tale elettrone. (Questa quantità corrisponderebbe anche alla penalità energetica aggiuntiva che si avrebbe se mettessimo due elettroni nello stesso vortice, invece che in due vortici separati, a causa del principio di esclusione di Pauli.)
 
-**(g)** Ci sono anche una serie di altopiani a $R_H = h/ie^2$, dove $i = 1, 2, 3, \dots$ in Tsui *et al.* esperimento, come mostrato nella Figura 1(b). Questi pianeti, noti come effetto Hall quantistico interi (IQHE), sono stati precedentemente riportati da K. Von Klitzing nel 1980. Ripetendo (c) - (f) per gli altopiani interi, si capisce che la novità della FQHE risiede criticamente nell'esistenza di quasiparticelle cariche frazionalmente, $R$.
+**(g)** Esistono inoltre una serie di plateau a $R_H = h/ie^2$, dove si ha $i = 1, 2, 3, \dots$ nell'esperimento di Tsui *et al.*, come mostrato nella Figura 1(b). Questi plateau, noti come effetto Hall quantistico intero (IQHE), furono segnalati in precedenza da K. von Klitzing nel 1980. Ripetendo (c)-(f) per i plateau interi, si comprende che la novità dell'FQHE risiede in modo cruciale nell'esistenza di quasiparticelle con carica frazionaria, $R$.
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1Gwlr3JVKylfXB8X9j-In-ud2TkIeLz6l/view)
 
@@ -140,7 +140,7 @@ Nella nostra analisi abbiamo trascurato diversi fattori, le cui scale energetich
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="APhO 2015 — Teorica — Quesito 2" data-tags="kg/prova,paese/Asia,comp/APhO,topic/magnetism,argomento/elettromagnetismo,difficolta/5,multidisciplina/multi,object/planet,object/electron,object/satellite,object/magnet"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="APhO 2015 — Teorica — Quesito 2" data-tags="kg/prova,paese/Asia,comp/APhO,topic/magnetism,argomento/elettromagnetismo,difficolta/5,multidisciplina/multi,object/planet,object/electron,object/satellite,object/magnet,topic/earth-e-environmental-science"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -282,17 +282,17 @@ The magnetic field around this position is also assumed to be uniform. Be aware 
 
 *Figura 1*
 
-Le seguenti domande sono progettate per aiutarti a trovare la risposta passo dopo passo.
+Le seguenti domande sono state concepite per guidarti a trovare la risposta passo dopo passo.
 
-**Informazioni di base sull'interazione tra il vento solare e il campo magnetico terrestre**
+**Informazioni di contesto sull'interazione tra il vento solare e il campo magnetico terrestre**
 
-È noto che la Terra ha un campo magnetico sostanziale. Le linee di campo che definiscono la struttura del campo magnetico terrestre sono simili a quelle di un semplice magnete a barre, come mostrato nella Figura 2. Il campo magnetico terrestre è disturbato dal vento solare, che è un flusso ad alta velocità di plasma caldo. (Il plasma è il gas quasi neutralizzato.)Il plasma soffia verso l'esterno dal Sole e varia in intensità con la quantità di attività superficiale sul Sole. Il vento solare compresse il campo magnetico terrestre. D'altra parte, il campo magnetico terrestre protegge la Terra da gran parte del vento solare. Quando il vento solare incontra il campo magnetico terrestre, si devia come l'acqua intorno all'arco di una nave, come illustrato nella Figura 3.
+È ben noto che la Terra possiede un campo magnetico considerevole. Le linee di campo che definiscono la struttura del campo magnetico terrestre sono simili a quelle di un semplice magnete a barra, come mostrato nella Figura 2. Il campo magnetico terrestre è perturbato dal vento solare, che è un flusso ad alta velocità di plasma caldo. (Il plasma è il gas ionizzato quasi neutro.) Il plasma soffia verso l'esterno dal Sole e la sua intensità varia in base all'entità dell'attività superficiale solare. Il vento solare comprime il campo magnetico terrestre. D'altra parte, il campo magnetico terrestre protegge la Terra da gran parte del vento solare. Quando il vento solare incontra il campo magnetico terrestre, viene deviato come l'acqua attorno alla prua di una nave, come illustrato nella Figura 3.
 
 ![[APhO_2015_theory/APhO_2015_theory_Q2_p1_f2.png]]
 
 *Figura 2*
 
-La superficie curva in cui il vento solare viene deviato per la prima volta si chiama scossa dell'arco **. La regione corrispondente, situata dietro la scossa dell'arco e davanti al campo magnetico terrestre, è chiamata *magnetosheath*. La regione circondata dal vento solare è chiamata *magnetosfera*. Il campo magnetico terrestre impedisce in larga misura al vento solare di entrare nella magnetosfera. La regione di contatto tra il vento solare e il campo magnetico terrestre è chiamata *magnetopausa*. La posizione della magnetopausa è determinata principalmente dall'intensità e dalla direzione del campo magnetico del vento solare. Quando il campo magnetico del vento solare è antiparallelo al campo magnetico terrestre, la riconnessione magnetica, come mostrato nella figura 4, si verifica alla magnetopausa di giorno, il che consente alle particelle cariche di entrare nella magnetosfera. Il "punto A" segnato sulla magnetopausa, che indica le particelle cariche del vento solare che entrano nella magnetosfera, è la regione "A" da cui spostarsi verso la regione "P". Le particelle energetiche del vento solare potrebbero causare un trasferimento di entità dell'energia cinetica. (Questa quantità sarebbe anche la penalità energetica aggiuntiva se mettessimo due elettroni nello stesso turbolino, invece di due turbolini separati, a causa del principio di esclusione di Pauli?)**
+La superficie curva in corrispondenza della quale il vento solare viene deviato per la prima volta è chiamata *bow shock*. La regione corrispondente, situata dietro il bow shock e davanti al campo magnetico terrestre, è chiamata *magnetosheath*. La regione circondata dal vento solare è chiamata *magnetosfera*. Il campo magnetico terrestre impedisce in larga misura al vento solare di entrare nella magnetosfera. La regione di contatto tra il vento solare e il campo magnetico terrestre è denominata *magnetopausa*. La posizione della magnetopausa è determinata principalmente dall'intensità e dalla direzione del campo magnetico del vento solare. Quando il campo magnetico presente nel vento solare è antiparallelo al campo magnetico terrestre, alla magnetopausa sul lato diurno avviene la riconnessione magnetica, come mostrato nella Figura 4, il che consente alle particelle cariche di entrare nella magnetosfera. Il "punto A" indicato sulla magnetopausa, che significa che le particelle cariche provenienti dal vento solare entrano nella magnetosfera, è la regione "A" che si sposta nella regione "P". Le particelle energetiche presenti nel vento solare potrebbero causare un trasferimento di notevole entità dell'energia cinetica. (Questa quantità corrisponderebbe anche alla penalità energetica aggiuntiva se mettessimo due elettroni nello stesso vortice, invece che in due vortici separati, a causa del principio di esclusione di Pauli?)
 
 ![[APhO_2015_theory/APhO_2015_theory_Q2_p2_f3.png]]
 
@@ -300,21 +300,21 @@ La superficie curva in cui il vento solare viene deviato per la prima volta si c
 
 ![[APhO_2015_theory/APhO_2015_theory_Q2_p2_f4.png]]
 
-In primo luogo, consideriamo il moto di un elettrone in un campo magnetico uniforme $\vec{B}$. Quando la velocità iniziale dell'elettrone $\vec{v}$ è perpendicolare al campo magnetico uniforme, come mostrato nella Figura 6, si calcoli la traiettoria dell'elettrone. Inizialmente, l'elettrone si trova in $(x,y,z)=(0,0,0)$.
+Consideriamo innanzitutto il moto di un elettrone in un campo magnetico uniforme $\vec{B}$. Quando la velocità iniziale dell'elettrone $\vec{v}$ è perpendicolare al campo magnetico uniforme, come mostrato nella Figura 6, si calcoli la traiettoria dell'elettrone. Inizialmente, l'elettrone si trova in $(x,y,z)=(0,0,0)$.
 
 ![[APhO_2015_theory/APhO_2015_theory_Q2_p3_f5.png]]
 
 *Figura 5*
 
-**Valuti numerici delle costanti fisiche e del campo magnetico di dipole terrestre:**
+**Valori numerici delle costanti fisiche e del campo magnetico dipolare terrestre:**
 
-velocità della luce al vuoto: $c = 2.998 \times 10^8\ \text{m/s}$;
+Velocità della luce nel vuoto: $c = 2.998 \times 10^8\ \text{m/s}$;
 
-Permettività al vuoto: $\varepsilon_0 = 8.9 \times 10^{-12}\ \text{C}^2/(\text{N} \cdot \text{m}^2)$;
+Permittività nel vuoto: $\varepsilon_0 = 8.9 \times 10^{-12}\ \text{C}^2/(\text{N} \cdot \text{m}^2)$;
 
-Permeabilità al vuoto: $\mu_0 = 4\pi \times 10^{-7}\ \text{N/A}^2$;
+Permeabilità nel vuoto: $\mu_0 = 4\pi \times 10^{-7}\ \text{N/A}^2$;
 
-carico di un protone: $e = 1.6 \times 10^{-19}$ C;
+Carica di un protone: $e = 1.6 \times 10^{-19}$ C;
 
 Massa di un elettrone: $m = 9.1 \times 10^{-31}$ kg;
 
@@ -322,79 +322,79 @@ Massa di un protone: $m_p = 1.67 \times 10^{-27}$ kg;
 
 Costante di Boltzmann: $k = 1.38 \times 10^{-23}$ J/K;
 
-Accelerazione gravitazionale: $g = 9.8\ \text{m/s}^2$;
+Accelerazione di gravità: $g = 9.8\ \text{m/s}^2$;
 
 Costante di Planck: $h = 6.626 \times 10^{-34}$ J·s;
 
-Radius della Terra: $R_E = 6.4 \times 10^6$ m.
+Raggio della Terra: $R_E = 6.4 \times 10^6$ m.
 
-Il campo magnetico di dipole della Terra può essere espresso come
+Il campo magnetico dipolare della Terra può essere espresso come
 
 $$
 \vec{B}_d = \frac{B_0 R_0^3}{r^5}\left[3xz\hat{x} - 3yz\hat{y} + (x^2 + y^2 - 2z^2)\hat{z}\right],\quad (r \ge R_0)\tag{1}
 $$
 
-dove $r = \sqrt{x^2 + y^2 + z^2}$, $B_0 = 3.1 \times 10^{-5}$ T e $\hat{x}, \hat{y}, \hat{z}$ sono i vettori unitari nelle direzioni $x, y, z$, rispettivamente.
+dove $r = \sqrt{x^2 + y^2 + z^2}$, $B_0 = 3.1 \times 10^{-5}$ T e $\hat{x}, \hat{y}, \hat{z}$ sono i versori nelle direzioni $x, y, z$, rispettivamente.
 
 ### Domande:
 
 **(a)** **(3 punti)**
 
-(i) **(1 punto)** Prima di studiare il moto di una particella carica nel campo magnetico dipolare terrestre, consideriamo anzitutto il moto di un elettrone in un campo magnetico uniforme $\vec{B}$. Quando la velocità iniziale dell'elettrone $\vec{v}$ è perpendicolare al campo magnetico uniforme, come mostrato nella Figura 6, si calcoli la traiettoria dell'elettrone. Inizialmente l'elettrone si trova in $(x,y,z)=(0,0,0)$.
+(i) **(1 punto)** Prima di studiare il moto di una particella carica nel campo magnetico dipolare terrestre, consideriamo innanzitutto il moto di un elettrone in un campo magnetico uniforme $\vec{B}$. Quando la velocità iniziale dell'elettrone $\vec{v}$ è perpendicolare al campo magnetico uniforme, come mostrato nella Figura 6, si calcoli la traiettoria dell'elettrone. Inizialmente, l'elettrone si trova in $(x,y,z)=(0,0,0)$.
 
 ![[APhO_2015_theory/APhO_2015_theory_Q2_p4_f6.png]]
 
 *Figura 6*
 
-(ii) **(1 punto)** Determina la corrente elettrica del movimento degli elettroni e calcola il momento magnetico $\vec{\mu} = i\vec{A}$, dove $\vec{A}$ è l'area dell'orbita circolare degli elettroni e la direzione di $\vec{A}$ è determinata dalla regola destra della corrente elettrica.
+(ii) **(1 punto)** Si prega di determinare la corrente elettrica del moto dell'elettrone e di calcolare il momento magnetico $\vec{\mu} = i\vec{A}$, dove $\vec{A}$ è l'area dell'orbita circolare dell'elettrone e la direzione di $\vec{A}$ è determinata dalla regola della mano destra relativa alla corrente elettrica.
 
-(iii) **(1 Punto)** Se la velocità iniziale degli elettroni $\vec{v}$ non è perpendicolare al campo magnetico uniforme, cioè l'angolo $\theta$ tra $\vec{B}$ e $\vec{v}$ è $0° < \theta < 90°$, indicare il punto di visatura (la distanza lungo l'asse $z$ tra le orbite successive) della traiettoria degli elettroni.
+(iii) **(1 punto)** Se la velocità iniziale dell'elettrone $\vec{v}$ non è perpendicolare al campo magnetico uniforme, cioè se l'angolo $\theta$ tra $\vec{B}$ e $\vec{v}$ è $0° < \theta < 90°$, si prega di indicare il passo elicoidale (la distanza lungo l'asse $z$ tra orbite successive) della traiettoria dell'elettrone.
 
-**(b)** **(4 punti)** Nel campo magnetico di fondo uniforme come illustrato nella figura 6, la densità plasmatica non è uniforme in $x$. Per semplicità, supponiamo che la temperatura e la distribuzione degli ioni e degli endelettoni siano uguali. La pressione plasmatica può quindi essere espressa come
+**(b)** **(4 punti)** Nel campo magnetico di fondo uniforme mostrato nella Figura 6, la densità del plasma è non uniforme in $x$. Per semplicità, si assume che la temperatura e la distribuzione degli ioni e degli elettroni siano le stesse. Pertanto, la pressione del plasma può essere espressa come
 
 $$p(x) = kT[n_i(x) + n_e(x)] = 2kT n(x) = 2kT(n_0 + \alpha x),$$
 
-Se $B, T, k, n_0$ e $\alpha$ sono costanti positive, $n_i(x)$ e $n_e(x)$ sono le densità numeriche degli ioni ed elettroni.
+Dove $B, T, k, n_0$ e $\alpha$ sono costanti positive, $n_i(x)$ e $n_e(x)$ sono le densità numeriche degli ioni e degli elettroni.
 
-(i) **(2 punti)** Per favore, spiegate il meccanismo di generazione della corrente elettrica mediante un disegno schematico.
+(i) **(2 punti)** Si prega di spiegare il meccanismo di generazione della corrente elettrica mediante un disegno schematico.
 
-(ii) **(2 punti)** Se sia gli ioni che gli elettroni hanno una distribuzione maxwelliana, la distribuzione degli ioni è
+(ii) **(2 punti)** Se sia gli ioni sia gli elettroni hanno una distribuzione maxwelliana, la distribuzione degli ioni è
 
 $$f_i(x, v_x, v_y) = n_i(x)\left(\frac{m_i}{2\pi kT}\right)^{3/2} e^{-m_i(v_x^2 + v_y^2)/2kT},$$
 
-Calcolare la costante $\beta$ nella magnetizzazione $M = \beta n(x)\dfrac{kT}{B}$, dove la magnetizzazione $M$ è il momento magnetico per unità di volume. (Signore: abbiamo $\displaystyle\int_0^\infty x\exp(-x)dx = 1$ e $\displaystyle\int_{-\infty}^\infty \exp(-x^2)dx = \sqrt{\pi}$.)
+Si prega di calcolare la costante $\beta$ nella magnetizzazione $M = \beta n(x)\dfrac{kT}{B}$, dove la magnetizzazione $M$ è il momento magnetico per unità di volume. (Suggerimento: abbiamo $\displaystyle\int_0^\infty x\exp(-x)dx = 1$ e $\displaystyle\int_{-\infty}^\infty \exp(-x^2)dx = \sqrt{\pi}$.)
 
-**(c)** **(1 Point)** Now let's go back to the Earth's dipole magnetic field. Si prega di applicare il risultato della domanda ((b) per calcolare il rapporto tra il campo diamagnetico e il campo magnetico di dipole terrestre nell'equazione (1) alla posizione ($x=10R_0$, $y=0$, $z=1$ $R_0$). Si presume che la pressione plasmatica sia
+**(c)** **(1 punto)** Ora torniamo al campo magnetico dipolare terrestre. Si applichi il risultato della domanda (b) per calcolare, nell'equazione (1), il rapporto tra il campo diamagnetico e il campo magnetico dipolare terrestre nella posizione ($x=10R_0$, $y=0$, $z=1$ $R_0$). Si assume che la pressione del plasma sia
 
 $$p(z) = p_0 e^{-z/z\sigma^2},\quad \text{where } p_0 = 3 \times 10^{-10}\ \text{pa} \text{ and } a = 2R_E.$$
 
-Si presume anche che il campo magnetico attorno a questa posizione sia uniforme. Si noti la differenza nel sistema di coordinate nelle domande (b) e (c). (Signore: il campo diamagnetico è dato da $B_{dia} = \mu_0 M$.)
+Si assume inoltre che il campo magnetico attorno a questa posizione sia uniforme. Si tenga conto della differenza nel sistema di coordinate nelle domande (b) e (c). (Suggerimento: il campo diamagnetico è dato da $B_{dia} = \mu_0 M$.)
 
-**(d)** **(4 punti)** Dalle figure 2, 3 e 5 si può chiaramente osservare che l'intensità del campo magnetico terrestre lungo una linea di campo magnetico è massima ai poli e minima nel piano equatoriale. Poiché il campo magnetico dipolare terrestre è assialmente simmetrico e varia lentamente lungo una linea di campo magnetico, per semplicità può essere trattato come un campo a specchio magnetico, come mostrato nella figura 7. L'intensità del campo magnetico lungo una linea di campo magnetico è minima ($B_0$) nel punto "$P_2$" e massima ($B_m$) nei punti "$P_1$" e "$P_3$". Un elettrone con una velocità iniziale $\vec{v}$ si trova nel punto "$P_2$" e deriva verso il punto "$P_1$". L'angolo tra la velocità iniziale $\vec{v}$ e il campo magnetico nel punto "$P_2$" è $0° < \theta < 90°$. Per il campo a specchio magnetico $\vec{B} = B_r\hat{r} + B_z\hat{z}$ (con $B_r << B_z$), possiamo assumere $\dfrac{dB}{dz} \approx \dfrac{dB}{ds}$, dove $\dfrac{dB}{ds}$ è la derivata spaziale di $B$ lungo una linea di campo magnetico. Poiché non vi sono prove dell'esistenza di monopoli magnetici, abbiamo $\langle B_r \rangle = -\dfrac{1}{2}\dfrac{dB}{dz}r_c << B_z$, dove $\langle B_r \rangle$ è la girometria di $B_r$ e $r_c$ è il giroraggio elettronico.
+**(d)** **(4 punti)** Dalle Figure 2, 3 e 5 si può chiaramente osservare che l'intensità del campo magnetico terrestre lungo una linea di campo magnetico è massima ai poli e minima nel piano equatoriale. Poiché il campo magnetico dipolare terrestre è assialmente simmetrico e varia lentamente lungo una linea di campo magnetico, per semplicità si può trattare come un campo a specchio magnetico, come mostrato nella Figura 7. L'intensità del campo magnetico lungo una linea di campo magnetico è minima ($B_0$) nel punto "$P_2$" e massima ($B_m$) nei punti "$P_1$" e "$P_3$". Un elettrone con velocità iniziale $\vec{v}$ si trova nel punto "$P_2$" e deriva verso il punto "$P_1$". L'angolo tra la velocità iniziale $\vec{v}$ e il campo magnetico nel punto "$P_2$" è $0° < \theta < 90°$. Per il campo a specchio magnetico $\vec{B} = B_r\hat{r} + B_z\hat{z}$ (con $B_r << B_z$), possiamo supporre $\dfrac{dB}{dz} \approx \dfrac{dB}{ds}$, dove $\dfrac{dB}{ds}$ è la derivata spaziale di $B$ lungo una linea di campo magnetico. Poiché non vi è alcuna evidenza dell'esistenza di monopoli magnetici, si ha $\langle B_r \rangle = -\dfrac{1}{2}\dfrac{dB}{dz}r_c << B_z$, dove $\langle B_r \rangle$ è la media ciclotronica di $B_r$ e $r_c$ è il raggio ciclotronico dell'elettrone.
 
 ![[APhO_2015_theory/APhO_2015_theory_Q2_p6_f7.png]]
 
 *Figura 7*
 
-(i) **(3 punti)** Date la forza giromediata del campo magnetico lungo le linee del campo magnetico su un elettrone e mostrate che il momento magnetico è una costante di movimento, cioè $\dfrac{d\mu}{dt} = 0$, basata sulla legge della conservazione totale dell'energia cinetica.
+(i) **(3 punti)** Si prega di fornire la forza del campo magnetico, media giroscopicamente, lungo le linee di campo magnetico agente su un elettrone e di dimostrare che il momento magnetico è una costante del moto, cioè $\dfrac{d\mu}{dt} = 0$, sulla base della legge di conservazione dell'energia cinetica totale.
 
-(ii) **(1 Punto)** In base alla costante di movimento del momento magnetico, si prega di determinare quale condizione deve essere soddisfatta per l'angolo $\theta$ tra la velocità iniziale degli elettroni $\vec{v}$ e il campo magnetico al punto "$P_2$"
+(ii) **(1 punto)** Sulla base della costante di moto del momento magnetico, si determini quale condizione debba essere soddisfatta per l'angolo $\theta$ tra la velocità iniziale dell'elettrone $\vec{v}$ e il campo magnetico nel punto "$P_2$" (un elettrone non sfuggirà dal campo dello specchio magnetico.
 
-**(e)** **(1 punto)** Ogni linea di campo magnetico (linea blu) è mostrata nella figura 8. Si presume che la traiettoria a spirale di una particella carica (curva rossa) sia confinata nel piano $(x-y)$ poiché il gradiente e la curvatura del campo magnetico possono essere ignorati. Se una particella carica con massa $m$, carica $q$ e velocità $\vec{v}$ si trova inizialmente al punto equatoriale [$x=4R_E$, $y=0$, $z=0$] e si sposta verso l'asse positivo $y$, dove il campo magnetico è $\theta$. Innanzitutto, si prega di determinare quale condizione deve essere soddisfatta per $\theta$ se la particella carica arriva a 200 km di altitudine alla latitudine 60°.
+**(e)** **(1 punto)** Ciascuna linea di campo magnetico (linee blu) è mostrata nella Figura 8. Si assume che la traiettoria a spirale di una particella carica (curva rossa) sia confinata nel piano $(x-y)$, poiché il gradiente e la curvatura del campo magnetico possono essere trascurati. Se una particella carica con massa $m$, carica $q$ e velocità $\vec{v}$ si trova inizialmente nel punto equatoriale del piano [$x=4R_E$, $y=0$, $z=0$] e deriva verso l'asse $y$ positivo, dove il campo magnetico è $\theta$, inizialmente si determini qual è la condizione che deve essere soddisfatta per $\theta$ se la particella carica arriva a un'altitudine inferiore a 200 km alla latitudine 60°.
 
 ![[APhO_2015_theory/APhO_2015_theory_Q2_p6_f8.png]]
 
-**(f)** **(5 Punti)** Come mostrato nella figura 5, quando si verifica la riconnessione magnetica alla magnetopausa di giorno, le linee di campo magnetico riconnesse si allontanano verso la regione di notte perché il vento solare scorre verso la coda. Pertanto, alcuni elettroni del vento solare nella regione "A" si spostano anche verso la magnetotesta nella regione "P". Dopo che gli elettroni arrivano nella regione "P", alcuni elettroni possono essere accelerati fino a circa 1keV. Se gli elettroni energetici si allontanano verso la termosfera (l'altitudine della termosfera è di circa 85km-800km), gli elettroni energetici possono collidere con gli atomi neutri, che potrebbero causare gli atomi neutri a saltare in stati eccitati. Un fotone viene emesso quando lo stato eccitato più alto di un atomo anetrale ritorna allo stato eccitato più basso o allo stato di base. L'aurora splendida (Figura 1) viene generata nell'ovalo dell'aurora a causa di fotoni con lunghezze d'onda diverse. Si constata che l'aurora è principalmente derivata da fotoni emessi dagli atomi di ossigeno. I livelli di energia nei primi e secondi stati eccitati rispetto allo stato di terra sono rispettivamente di 1,96 eV e 4,17 eV. Le vite dei due stati eccitati di un atomo di ossigeno sono di 110 e 0,8 secondi come mostrato nella Figura 9.
+**(f)** **(5 punti)** Come mostrato nella Figura 5, quando la riconnessione magnetica avviene alla magnetopausa diurna, le linee di campo magnetico riconnesse derivano verso la regione notturna poiché il vento solare fluisce verso la coda. Pertanto, alcuni elettroni del vento solare presenti nella regione "A" si muovono anch'essi verso la magnetocoda, nella regione "P". Dopo che gli elettroni giungono nella regione "P", alcuni di essi possono essere accelerati fino a circa 1 keV. Se gli elettroni energetici derivano verso il basso fino alla termosfera (l'altitudine della termosfera è compresa all'incirca tra 85 km e 800 km), possono collidere con gli atomi neutri, il che potrebbe far sì che gli atomi neutri salgano a stati eccitati. Un fotone viene emesso quando lo stato eccitato più elevato di un atomo neutro ritorna a uno stato eccitato inferiore o allo stato fondamentale. Una splendida aurora (Figura 1) si genera nell'ovale aurorale a causa di fotoni a lunghezze d'onda diverse. Si è riscontrato che l'aurora è dovuta principalmente ai fotoni emessi dagli atomi di ossigeno. I livelli energetici del primo e del secondo stato eccitato rispetto allo stato fondamentale sono rispettivamente 1,96 eV e 4,17 eV. I tempi di vita dei due stati eccitati di un atomo di ossigeno sono 110 s e 0,8 s, come mostrato nella Figura 9.
 
 ![[APhO_2015_theory/APhO_2015_theory_Q2_p7_f9.png]]
 
 *Figura 9*
 
-(i) **(2 punti)** Indicare la densità atmosferica in funzione dell'altitudine e del rapporto della densità di ossigeno alle altitudini H=160km e H=220km. Per semplicità, supponiamo che la temperatura atmosferica sia indipendente dall'altitudine e che l'aria sia un gas ideale. ($\rho_a g/P_a = 0.13$ / km, dove $\rho_a$ e $P_a$ la densità atmosferica e la pressione al livello del mare.)
+(i) **(2 punti)** Si prega di esprimere la densità atmosferica in funzione dell'altitudine e del rapporto tra la densità dell'ossigeno alle altitudini H=160 km e H=220 km. Per semplicità, si assume che la temperatura atmosferica sia indipendente dall'altitudine e che l'aria sia un gas ideale. ($\rho_a g/P_a = 0.13$ / km, dove $\rho_a$ e $P_a$ sono la densità atmosferica e la pressione atmosferica al livello del mare.)
 
-(ii) **(2 punti)** Si prega di indicare i colori delle aurore alle altitudini H=160km e H=220km. (Signore: la frequenza di collisione della frequenza di collisione delle molecole atmosferiche alla densità atmosferica è indipendente dall'altitudine e l'aria è un gas ideale. $\nu_c = v_{re}\rho_a/p_a$, dove $v_0 \approx 10^9$ /s è la frequenza di collisione delle molecole atmosferiche al livello del mare. L'atomo di ossigeno eccitato perderà una parte della sua energia quando colpisce con altre molecole neutre.)
+(ii) **(2 punti)** Si indichino i colori delle aurore alle altitudini H=160 km e H=220 km. (Suggerimento: la frequenza di collisione delle molecole atmosferiche, alla densità atmosferica, è indipendente dall'altitudine e l'aria è un gas ideale. $\nu_c = v_{re}\rho_a/p_a$, dove $v_0 \approx 10^9$ /s è la frequenza di collisione delle molecole atmosferiche al livello del mare. L'atomo di ossigeno eccitato perderà una parte della propria energia quando colliderà con altre molecole neutre.)
 
-**(g)** **(2 punti)** Come menzionato sopra, un potente vento solare può spingere la magnetopausa del lato diurno molto vicino alla Terra, il che potrebbe far sì che un satellite in orbita alta sia completamente esposto al vento solare. Le particelle energetiche del vento solare potrebbero danneggiare componenti elettronici high-tech all'interno di un satellite. Per semplicità, si presume che il campo magnetico dipolare terrestre rimanga invariato quando il vento solare lo comprime e che la densità plasmatica sia trascurabile nella magnetosfera. Indicare la velocità minima del vento solare necessaria per causare danni a un satellite geosincrono se l'intensità del campo magnetico e la densità plasmatica del vento solare sono $B_s = 5 \times 10^{-9}$ T e $\rho_s = 50\ \text{proton}/\text{cm}^3$, rispettivamente. (Signore: la forza per unità di area associata al campo magnetico è $f = B^2/2\mu_0$. Si considera solo la variazione in $x$ per tutte le grandezze fisiche, cioè le grandezze fisiche sono indipendenti da $y$ e $z$.)
+**(g)** **(2 punti)** Come menzionato sopra, un potente vento solare può spingere la magnetopausa del lato diurno molto vicino alla Terra, il che potrebbe far sì che un satellite in orbita alta sia completamente esposto al vento solare. Le particelle energetiche presenti nel vento solare potrebbero danneggiare i componenti elettronici ad alta tecnologia di un satellite. Per semplicità, si assume che il campo magnetico dipolare terrestre rimanga invariato quando il vento solare lo comprime e che la densità del plasma nella magnetosfera sia trascurabile. Si determini la velocità minima del vento solare necessaria per causare un danno a un satellite geosincrono, qualora l'intensità del campo magnetico e la densità del plasma del vento solare siano rispettivamente $B_s = 5 \times 10^{-9}$ T e $\rho_s = 50\ \text{proton}/\text{cm}^3$. (Suggerimento: la forza per unità di area associata al campo magnetico è $f = B^2/2\mu_0$. Si considera solo la variazione di $x$ per tutte le grandezze fisiche; in altre parole, le grandezze fisiche sono indipendenti da $y$ e $z$.)
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1TCMPKRmQfOcGyY-A_2AlPEzIE3vQNEwp/view)
 
@@ -405,7 +405,7 @@ Si presume anche che il campo magnetico attorno a questa posizione sia uniforme.
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="APhO 2015 — Teorica — Quesito 3" data-tags="kg/prova,paese/Asia,comp/APhO,topic/wave-optics,argomento/ottica,difficolta/4,multidisciplina/multi,object/mirror,object/lens"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="APhO 2015 — Teorica — Quesito 3" data-tags="kg/prova,paese/Asia,comp/APhO,topic/wave-optics,argomento/ottica,difficolta/4,multidisciplina/multi,object/mirror,object/lens,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -469,53 +469,53 @@ Some physical constants: $h = 6.626 \times 10^{-34}$ J·s, $e = 1.6 \times 10^{-
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Etalone Fabry-Perot e effetto Zeeman del sodio**
+Etalon Fabry-Perot e effetto Zeeman del sodio
 
-La figura 1 mostra un etalon Fabry-Perot (F-P), in cui la pressione dell'aria è regolabile. L'etalon F-P è costituito da due piastre di vetro con superfici interne ad alta riflettività. Le due placche formano una cavità nella quale la luce può essere riflessa avanti e indietro. Le superfici esterne delle lastre non sono generalmente parallele alle interne e non influenzano il riflesso avanti e indietro. La densità dell'aria nell'etalon può essere controllata. La luce di una lampada a sodio viene collimata dalla lente L1 e poi passa attraverso l'etalon F-P. La trasmissibilità dell'etalon è data da $T = \dfrac{1}{1 + F\sin^2(\delta/2)}$, dove
+La Figura 1 mostra un etalone di Fabry-Perot (F-P), in cui la pressione dell'aria è regolabile. L'etalone F-P è costituito da due lastre di vetro con superfici interne ad alta riflettività. Le due lastre formano una cavità in cui la luce può riflettersi avanti e indietro. Le superfici esterne delle lastre generalmente non sono parallele a quelle interne e non influenzano la riflessione avanti e indietro. La densità dell'aria all'interno dell'etalone può essere controllata. La luce proveniente da una lampada al sodio viene collimata dalla lente L1 e poi attraversa l'etalone F-P. La trasmittività dell'etalone è data da $T = \dfrac{1}{1 + F\sin^2(\delta/2)}$, dove
 
 $$F = \frac{4R}{(1-R)^2},$$
 
-$R$ è la riflettività delle superfici interne, $\delta = \dfrac{4\pi nt\cos\theta}{\lambda}$ è il spostamento di fase di due raggi vicini, $n$ è l'indice di rifrazione del gas, $t$ è l'intervallo delle superfici interne, $\theta$ è l'angolo di incidenza e $\lambda$ è la lunghezza d'onda di luce.
+$R$ è la riflettività delle superfici interne, $\delta = \dfrac{4\pi nt\cos\theta}{\lambda}$ è lo spostamento di fase di due raggi adiacenti, $n$ è l'indice di rifrazione del gas, $t$ è la distanza tra le superfici interne, $\theta$ è l'angolo d'incidenza e $\lambda$ è la lunghezza d'onda della luce.
 
 ![[APhO_2015_theory/APhO_2015_theory_Q3_p1_f1.png]]
 
 *Figura 1*
 
-La lampada a sodio emette linee spettrali D1 ($\lambda = 589.6\,nm$) e D2 ($589\,nm$) e si trova in un campo magnetico uniforme regolabile. Per semplificazione, si presume che un filtro ottico F1 permetta solo il passaggio della linea D1. La linea D1 viene quindi collimata all'etalon F-P dalla lente L1. I margini di interferenza circolare saranno presenti sul piano focale dell'obiettivo L2 con una lunghezza focale f=50 cm. I diversi margini hanno un'angolazione di incidenza diversa $\theta$. Un microscopio viene utilizzato per osservare i bordi. Prendiamo la riflettività R=90% e l'intervallo tra la superficie interna e l'area t=1cm.
+La lampada al sodio emette le righe spettrali D1 ($\lambda = 589.6\,nm$) e D2 ($589\,nm$) e si trova in un campo magnetico uniforme sintonizzabile. Per semplicità, si assume che il filtro ottico F1 lasci passare solo la riga D1. La riga D1 viene poi collimata verso l'etalon F-P dalla lente L1. Sul piano focale della lente L2, avente distanza focale f=50 cm, saranno presenti frange di interferenza circolari. Frange diverse corrispondono a angoli di incidenza $\theta$ diversi. Per osservare le frange si utilizza un microscopio. Si assume una riflettività R=90% e una distanza tra le superfici interne t=1 cm.
 
 Alcune costanti fisiche: $h = 6.626 \times 10^{-34}$ J·s, $e = 1.6 \times 10^{-19}$ C, $m_e = 9.1 \times 10^{-31}$ kg, $\varepsilon = 3.0 \times 10^8\ ms^{-1}$.
 
-**(a)** **(3 punti)** La linea D1 ($\lambda = 589.6\,nm$) è collimata all'etalon F-P. Per il caso di vuoto (n=1.0), calcolare i) ordini di interferenza $m_i$, ii) angolo di incidenza $\theta_i$ e iii) diametro $D_i$ per i primi tre ($i=1, 2, 3$) margini dal centro dei modelli dell'anello sul piano focale.
+**(a)** **(3 punti)** La linea D1 ($\lambda = 589.6\,nm$) è collimata sull'etalon F-P. Per il caso a vuoto (n=1,0), si calcolino (i) gli ordini di interferenza $m_i$, (ii) l'angolo di incidenza $\theta_i$ e (iii) il diametro $D_i$ per le prime tre ($i=1, 2, 3$) frange a partire dal centro dei motivi ad anelli sul piano focale.
 
-**(b)** **(3 punti)** Come mostrato alla figura. 2, la larghezza $\varepsilon$ della linea spettrale è definita come la larghezza completa della metà massima (FWHM) della trasmissibilità luminosa T rispetto al passaggio di fase $\delta$. La risoluzione dell'etalon F-P è definita come segue: per due lunghezze d'onda $\lambda$ e $\lambda + \Delta\lambda$, quando la differenza di fase centrale $\Delta\delta$ di entrambe le linee spettrali è maggiore di $\varepsilon$, si ritiene che siano risolvibili; allora la risoluzione dell'etalon è $\lambda/\Delta\lambda$ quando $\Delta\delta = \varepsilon$. Per il caso di vuoto, la linea D1 ($\lambda = 589.6\,nm$), e a causa dell'angolo di incidenza $\theta \approx 0$, prendere $\cos\theta \approx 1.0$, calcolare:
+**(b)** **(3 punti)** Come mostrato in Fig. 2, l'ampiezza $\varepsilon$ della riga spettrale è definita come l'ampiezza piena a metà del massimo (FWHM) della trasmittanza luminosa T rispetto allo spostamento di fase $\delta$. La risoluzione dell'etalon F-P è definita come segue: per due lunghezze d'onda $\lambda$ e $\lambda + \Delta\lambda$, quando la differenza di fase centrale $\Delta\delta$ di entrambe le righe spettrali è maggiore di $\varepsilon$, si ritiene che le righe siano risolvibili; allora la risoluzione dell'etalon è $\lambda/\Delta\lambda$ quando $\Delta\delta = \varepsilon$. Nel caso del vuoto, la riga D1 ($\lambda = 589.6\,nm$), e a causa dell'angolo d'incidenza $\theta \approx 0$, si prenda $\cos\theta \approx 1.0$; si calcoli:
 
-- la larghezza $\varepsilon$ della linea spettrale;
+(i) la larghezza $\varepsilon$ della riga spettrale;
 
-- la risoluzione $\lambda/\Delta\lambda$ dell'eccellente.
+(ii) la risoluzione $\lambda/\Delta\lambda$ dell'etalone.
 
 ![[APhO_2015_theory/APhO_2015_theory_Q3_p2_f2.png]]
 
 *Figura 2*
 
-**(c)** **(1 punto)** Come mostrato alla figura. 1, la pressione iniziale dell'aria è zero. Con l'adattamento lento della valvola a pin, l'aria viene gradualmente iniettata nell'etalon F-P e infine la pressione dell'aria raggiunge la pressione atmosferica standard. Allo stesso tempo, vengono osservati dieci nuovi margini che producono da un centro degli anelli modelli sul piano focale. Sulla base di questo fenomeno calcolare l'indice di rifrazione dell'aria $n_{air}$ alla pressione atmosferica standard.
+**(c)** **(1 punto)** Come mostrato nella Fig. 1, la pressione iniziale dell'aria è nulla. Regolando lentamente la valvola a perno, l'aria viene iniettata gradualmente nell'etalon F-P e infine la pressione dell'aria raggiunge la pressione atmosferica standard. Nello stesso tempo, si osserva che dieci nuove frange si formano a partire dal centro dei motivi ad anelli sul piano focale. Sulla base di questo fenomeno, calcolare l'indice di rifrazione dell'aria $n_{air}$ alla pressione atmosferica standard.
 
-**(d)** **(2 punti)** Livelli energetici La divisione degli atomi di sodio si verifica quando vengono posizionati in un campo magnetico. Questo è chiamato effetto Zeeman. Il cambiamento di energia dato da $\Delta E = m_j g_L \mu_B B$, dove il numero quantistico $m_j$ può essere J, J-1, …, -J+1, -J. J è il numero quantistico angolare totale. $g_L$ è il fattore Landé, $\mu_B = \dfrac{he}{4\pi m_e}$ è il magnetone di Bohr, h è la costante di Planck, e è la carica di elettroni, $m_e$ è la massa di elettroni, B è il campo magnetico. Come mostrato nella figura. 3, la linea spettrale D1 viene emessa quando gli atomi di sodio saltano dal livello di energia $^2P_{1/2}$ a $^2S_{1/2}$. Abbiamo $J = \dfrac{1}{2}$ per entrambi $^2P_{1/2}$ e $^2S_{1/2}$. Pertanto, nel campo magnetico, ogni livello di energia sarà diviso in due livelli. Definitiamo il divario energetico di due livelli di divisione come $\Delta E_1$ per $^2P_{1/2}$ e $\Delta E_2$ per $^2S_{1/2}$ rispettivamente ($\Delta E_1 < \Delta E_2$). Di conseguenza, la linea D1 è divisa in 4 linee spettrali (a, b, c e d), come mostrato in Figura. 3. Si prega di annotare l'espressione della frequenza ($\nu$) di quattro linee a, b, c e d.
+**(d)** **(2 punti)** La separazione dei livelli energetici degli atomi di sodio si verifica quando questi vengono posti in un campo magnetico. Questo fenomeno è noto come effetto Zeeman. Lo spostamento energetico è dato da $\Delta E = m_j g_L \mu_B B$, dove il numero quantico $m_j$ può essere J, J-1, …, -J+1, -J. J è il numero quantico angolare totale. $g_L$ è il fattore di Landé, $\mu_B = \dfrac{he}{4\pi m_e}$ è il magnetone di Bohr, h è la costante di Planck, e è la carica dell'elettrone, $m_e$ è la massa dell'elettrone, B è il campo magnetico. Come mostrato nella Fig. 3, la riga spettrale D1 viene emessa quando gli atomi di sodio compiono un salto dal livello energetico $^2P_{1/2}$ al livello $^2S_{1/2}$. Abbiamo $J = \dfrac{1}{2}$ sia per $^2P_{1/2}$ sia per $^2S_{1/2}$. Pertanto, nel campo magnetico, ciascun livello energetico si dividerà in due livelli. Definiamo il gap energetico dei due livelli separati come $\Delta E_1$ per $^2P_{1/2}$ e $\Delta E_2$ per $^2S_{1/2}$ rispettivamente ($\Delta E_1 < \Delta E_2$). Di conseguenza, la riga D1 si separa in 4 righe spettrali (a, b, c e d), come mostrato nella Fig. 3. Si scriva l'espressione della frequenza ($\nu$) delle quattro righe a, b, c e d.
 
 ![[APhO_2015_theory/APhO_2015_theory_Q3_p3_f3.png]]
 
 *Figura 3*
 
-**(e)** **(3 punti)** Come mostrato alla figura. 4, quando il campo magnetico è acceso, ogni margine della linea D1 si dividerà in quattro sottorini (1, 2, 3 e 4). Il diametro dei quattro sottoperiferi vicini al centro è misurato come $D_1$, $D_2$, $D_3$ e $D_4$. Indicare l'espressione del diviso energetico $\Delta E_1$ di $^2P_{1/2}$ e $\Delta E_2$ di $^2S_{1/2}$.
+**(e)** **(3 punti)** Come mostrato in Fig. 4, quando il campo magnetico viene attivato, ciascuna frangia della riga D1 si suddivide in quattro sottofrangie (1, 2, 3 e 4). Il diametro delle quattro sottofrangie vicino al centro è misurato come $D_1$, $D_2$, $D_3$ e $D_4$. Si fornisca l'espressione del salto energetico di splitting $\Delta E_1$ di $^2P_{1/2}$ e di $\Delta E_2$ di $^2S_{1/2}$.
 
 ![[APhO_2015_theory/APhO_2015_theory_Q3_p3_f4.png]]
 
 *Figura 4*
 
-**(f)** **(3 punti)** Per il campo magnetico B=0,1T, il diametro di quattro sotto-margini è misurato come: $D_1 = 3.88\,mm$, $D_2 = 4.05\,mm$, $D_3 = 4.35\,mm$ e $D_4 = 4.51\,lmm$. Calcolare il fattore Landé $g_{L1}$ di $^2P_{1/2}$ e $g_{L2}$ di $^2S_{1/2}$.
+**(f)** **(3 punti)** Per il campo magnetico B=0,1 T, il diametro di quattro sotto-frangie è misurato come: $D_1 = 3.88\,mm$, $D_2 = 4.05\,mm$, $D_3 = 4.35\,mm$ e $D_4 = 4.51\,lmm$. Si calcolino il fattore di Landé $g_{L1}$ di $^2P_{1/2}$ e $g_{L2}$ di $^2S_{1/2}$.
 
-Il campo magnetico sul sole può essere determinato misurando l'effetto Zeeman della linea di sodio D1 su alcune regioni speciali del sole. Si osserva che, nelle quattro linee divisi, la differenza di lunghezza d'onda tra la lunghezza d'onda più breve e più lunga è di 0,012 nm da uno spettrografo solare. Qual è il campo magnetico B in questa regione del sole?
+**(g)** **(2 punti)** Il campo magnetico sul Sole può essere determinato misurando l'effetto Zeeman della riga D1 del sodio in alcune regioni speciali del Sole. Si osserva che, nelle quattro righe spostate, la differenza di lunghezza d'onda tra la lunghezza d'onda più corta e quella più lunga è di 0,012 nm, secondo quanto rilevato da uno spettrografo solare. Qual è il campo magnetico B in questa regione del Sole?
 
-**(h)** **(3 punti)** Una fonte di diodo di emissione di luce (LED) con lunghezza d'onda centrale $\lambda = 650\,nm$ e larghezza spettrale $\Delta\lambda = 20\,nm$ è normalmente incentrata ($\theta = 0$) nell'etalon F-P riportato nella figura. 1. Per il caso del vuoto, trovare i) il numero di linee nello spettro trasmesso e ii) la larghezza di frequenza $\Delta\nu$ di ciascuna linea?
+**(h)** **(3 punti)** Una sorgente a diodo a emissione di luce (LED) con lunghezza d'onda centrale $\lambda = 650\,nm$ e larghezza spettrale $\Delta\lambda = 20\,nm$ incide normalmente ($\theta = 0$) sull'etalon F-P mostrato nella Fig. 1. Nel caso del vuoto, determinare (i) il numero di righe nello spettro trasmesso e (ii) la larghezza in frequenza $\Delta\nu$ di ciascuna riga?
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1eVxP9DlP9XH4DD4g5SlIL4KPF1l5m0ZW/view)
 

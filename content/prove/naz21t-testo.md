@@ -64,42 +64,42 @@ $$\text{tg}\,\alpha = \frac{2s\sqrt{1 - s^2}}{2s^2 + \mu - 1}. \qquad (1)$$
 
 <div class="qlang-split" data-lang="en"></div>
 
-P1 Elastic scattering between two spheres  100 points
+P1 Elastic scattering between two spheres — 100 points
 
-In a region free of gravity field, the elastic impact between two rigid, unbound spheres A and B, of radii $r_A$ and $r_B$ respectively, of which one (B) is initially stationary, is considered. The two spheres in the plane containing the two centres and the $\vec{v}_A$ vector are shown in Figure 1.
+In a region devoid of a gravitational field, consider the elastic collision between two rigid, unconstrained spheres A and B, with radii $r_A$ and $r_B$ respectively, one of which (B) is initially at rest. The figure shows the two spheres in the plane containing the two centers and the vector $\vec{v}_A$.
 
-Siano $b$ il parametro d'impatto (definito come la distanza tra due rette passanti per i centri delle sfere e parallele a $\vec{v}_A$), $\alpha$ l'angolo di cui devia A e $\beta$ l'angolo tra la congiungente i due centri al momento dell'impatto e la traiettoria iniziale di A. The angle $\alpha$ is measured clockwise and the angle $\beta$ is measured clockwise, so that both are positive as shown in Figure: therefore $0^\circ \leq \alpha \leq 180^\circ$.
+Let $b$ be the impact parameter (defined as the distance between two straight lines passing through the centers of the spheres and parallel to $\vec{v}_A$), $\alpha$ be the angle by which A is deflected, and $\beta$ be the angle between the line joining the two centers at the moment of impact and A's initial trajectory. Let angle $\alpha$ be measured counterclockwise and angle $\beta$ be measured clockwise, so that both turn out to be positive as in the figure: therefore $0^\circ \leq \alpha \leq 180^\circ$.
 
-The maximum angular deviation $\alpha_\text{max}$ that A can experience when the impact parameter ($0 \leq b \leq r_A + r_B$) varies, according to its initial velocity and the mass ratio $\mu = m_A/m_B$, is to be determined.
+It is desired to determine the maximum angular deviation $\alpha_\text{max}$ that A can undergo as the impact parameter ($0 \leq b \leq r_A + r_B$) varies, as a function of its initial velocity and the mass ratio $\mu = m_A/m_B$.
 
-Suppose then that friction is negligible and that the impulsive forces at the time of impact are directed along the junction of the two centres.
+Suppose further that friction is negligible and that, therefore, the impulsive forces at the moment of impact are directed along the line joining the two centers.
 
-1. Let's say which of the following quantities are stored in this type of impact, which motivates the answer: kinetic energy of the two-sphere system, kinetic energy of the A-sphere, total motion quantity, amount of motion of the A-sphere.
+1. State which of the following quantities are conserved in this type of collision, giving reasons for your answer: the kinetic energy of the system of the two spheres, the kinetic energy of sphere A, the total momentum, and the momentum of sphere A.
 
-Consider first the central impact, i.e. the one for $b = 0$, for each value of $\mu$ between 0 and infinity.
+First, consider the central impact—that is, the one for $b = 0$—for each value of $\mu$ between 0 and infinity.
 
-2. Write the equations of the appropriate conservation laws and find the speed $v'_A$ of the sphere A after impact.
+2. Write the equations of the appropriate conservation laws and find the velocity $v'_A$ of sphere A after the collision.
 
-Si passa adesso a studiare il caso generico con parametro d'impatto $b$ qualunque.
+We now turn to studying the general case with an arbitrary impact parameter $b$.
 
-3. What is the maximum deviation, $\alpha_\text{max}$, from the change in the impact parameter $b$ in the case of $\mu < 1$?
+3. What is the maximum deviation, $\alpha_\text{max}$, as the impact parameter $b$ varies, in the case $\mu < 1$?
 
-For the questions of four. a. 6., the case $\mu \geq 1$ is considered, and $s = \text{sen}\,\beta = b/(r_A + r_B)$ is inserted.
+For questions 4 to 6, consider the case $\mu \geq 1$, setting $s = \text{sen}\,\beta = b/(r_A + r_B)$.
 
 4. Write the equations that describe the appropriate conservation laws.
 
-It can be shown that the general case under review is the report
+It can be shown that, in the general case under consideration, the relation holds.
 
 $$\text{tg}\,\alpha = \frac{2s\sqrt{1 - s^2}}{2s^2 + \mu - 1}. \qquad (1)$$
 
-5. It is shown that in the case of $\mu = 1$ the trajectories of the two spheres after impact are orthogonal.
+5. Prove that, in the case $\mu = 1$, the trajectories of the two spheres after the collision are orthogonal.
 
-6. The maximum deviation $\alpha_\text{max}$ for $\mu > 1$ is obtained from $s$ and is expressed as a function of $\mu$.
+6. Determine, as $s$ varies, what the maximum deviation $\alpha_\text{max}$ is for $\mu > 1$, and express it as a function of $\mu$.
 
-7. The graph of $\alpha_\text{max}$ is plotted as a function of $\mu$.
+7. Plot the graph of $\alpha_\text{max}$ as a function of $\mu$.
 
 <!--fig:start-->
-**p.4**  Collision between two rigid spheres
+**p.4** — Collision between two rigid spheres
 ![[_attachments/Naz21T-testo/Naz21T-testo_p4_f1.png]]
 <!--fig:end-->
 
@@ -169,46 +169,45 @@ $$(1 + x)^\alpha \approx 1 + \alpha x.$$
 
 <div class="qlang-split" data-lang="en"></div>
 
-P2 Atmospheric patterns  Points 100
+P2 Atmosphere Models — 100 Points
 
-In meteorology, a portion of the troposphere [1] of considerable extent is called "air mass" (or "air mass") both horizontally (also many tens of kilometers) and vertically (one dozen kilometers) in which thermodynamic quantities such as temperature, pressure and humidity are essentially uniform at a fixed altitude.
+In meteorology, an "air mass" refers to a portion of the troposphere(1) of considerable extent both horizontally (even many tens of kilometres) and vertically (about ten kilometres), in which thermodynamic quantities such as temperature, pressure, and humidity are substantially uniform at a given altitude.
 
-The atmosphere evolves over time, but this evolution is normally slow, and a mass of air can move horizontally in the atmosphere, maintaining its characteristics, except for very violent phenomena such as storms and hurricanes, triggered by vertical motions of parts of it. It is important to note that when a certain amount of relatively small air (for extensions of tens of meters) is disturbed and begins to move vertically, this can be considered thermally isolated from the rest of the air mass, due to the very low conduction coefficient. In the following, such a portion, having a defined mass, shall be referred to as a 'cell'.
+The atmosphere evolves over time, but this evolution is normally slow, and an air mass can move horizontally through the atmosphere while retaining its characteristics, except in the case of very violent phenomena such as thunderstorms and hurricanes, which are triggered by vertical motions of parts of the mass. It is important to note that when a relatively small quantity of air (over extents of tens of metres) is disturbed and begins to move vertically, this quantity can be regarded as thermally isolated from the rest of the air mass, owing to the very low conductivity coefficient. In what follows, such a portion having a defined mass will be called a "cell".
 
-To describe the state of indifferent equilibrium of the entire air mass, i.e. the condition in which any disrupted and vertically shifted cell remains in equilibrium in the new position, two models, macroscopic and microscopic, are to be used, and then the results are compared.
+To describe the state of neutral equilibrium of the entire air mass—that is, the condition under which any perturbed cell displaced vertically remains in equilibrium at its new position—it is intended to use two models, a macroscopic one and a microscopic one, and then to compare their results.
 
-From a macroscopic point of view, the simplest model is that of a perfect biatomic gas of mean molar mass $\mu$, ignoring the presence of water vapor, the variation in gravitational acceleration $g$ with sea level elevation $z$ and effects due to solar radiation.
+From a macroscopic standpoint, the simplest model is that of a diatomic ideal gas with an average molar mass of $\mu$, neglecting the presence of water vapor, the variation of the gravitational acceleration $g$ with altitude above sea level $z$, and effects due to solar radiation.
 
-1. Initially, the pressure at sea level $p_0$ is calculated by the pressure trend with the quota, or $p(z)$, under hydrostatic equilibrium conditions, assuming that the temperature is uniform and equal to $T_0$.
+1. Initially, letting $p_0$ denote the pressure at sea level, calculate how pressure varies with altitude, namely $p(z)$, under conditions of hydrostatic equilibrium, further assuming that the temperature is uniform and equal to $T_0$.
 
-It is recommended to enter the constant $\lambda = RT_0/(\mu g)$ when performing the calculations.
+When performing the calculations, it is recommended to introduce the constant $\lambda = RT_0/(\mu g)$.
 
-2. The uniform temperature condition of the air mass is such that the balance of a cell cannot be indifferent; whether it is a stable or unstable balance can be said, given a qualitative justification.
+2. The condition of uniform temperature of the air mass is such that the equilibrium of a cell cannot be indifferent; state whether the equilibrium is stable or unstable, and provide a qualitative justification.
 
-Applying the thermodynamic macroscopic model of perfect biatomic gas again, consider now the case where the air mass still has pressure $p_0$ and temperature $T_0$ at sea level, but a temperature $T$ variable with the quota $z$ and such that in it each cell is in an unbalanced state.
+Still applying the macroscopic thermodynamic model of a diatomic ideal gas, consider now the case in which the air mass still has pressure $p_0$ and temperature $T_0$ at sea level, but has a temperature $T$ that varies with altitude $z$ and is such that, at that temperature, each cell is in indifferent equilibrium.
 
-3. The temperature trend $T(z)$ in the air mass is calculated to allow a cell (thermically insulated) to remain in an unbalanced equilibrium at any altitude.
+3. Calculate the variation of temperature $T(z)$ in the air mass that allows a (thermally insulated) cell to remain in neutral equilibrium at every altitude.
 
-Using a microscopic model, the atmosphere is simply considered to consist of a single species of molecules (nitrogen $N_2$, molar mass $\mu = 28\ \text{g mol}^{-1}$). The molecules are in thermal agitation and in equilibrium. It is assumed that, due to continuous collisions with other molecules, the average total energy of each molecule is independent of the height.
+Using a microscopic model now, for simplicity let us consider the atmosphere to consist of only one type of molecule (nitrogen $N_2$, with molar mass $\mu = 28\ \text{g mol}^{-1}$). The molecules are in thermal agitation and are in equilibrium. It is assumed that, owing to continuous collisions with other molecules, the mean total energy of each molecule is independent of altitude.
 
-4. Calculate the temperature trend with the height, $T(z)$, according to this microscopic model.
+4. Calculate the variation of temperature with altitude, $T(z)$, according to this microscopic model.
 
-5. Using the temperature trends obtained in the preceding points, the pressure trends, $p(z)$, are obtained for each of the two models.
+5. Using the temperature profiles obtained at the previous points, derive the pressure profile, $p(z)$, for each of the two models.
 
-6. The basic case, discussed in point 1, gives convergent results with these two models under what conditions.
+6. State under what conditions the elementary case discussed in point 1 yields results that converge with these two models.
 
-7. For all three cases considered above, the pressure and temperature values at 1000 m altitude shall be calculated if $p_0 = 100\ \text{kPa}$ and $T_0 = 20\ ^\circ\text{C}$.
+7. For all three cases studied above, calculate the values of pressure and temperature at an altitude of 1000 m, if $p_0 = 100\ \text{kPa}$ and $T_0 = 20\ ^\circ\text{C}$.
 
-The following is the list of the products: The following indefinite integer may be useful:
+NOTE: 1. The following indefinite integral may be useful:
 
 $$\int \frac{dx}{a + bx} = \frac{1}{b} \ln(a + bx) + \text{costante}.$$
 
-2. The following valid approximations may be useful if $x \ll 1$:
+2. The following approximations may be useful if $x \ll 1$:
 
-$$e^x \approx 1 + x$$
-$$(1 + x)^\alpha \approx 1 + \alpha x.$$
+$$e^x \approx 1 + x$$ $$(1 + x)^\alpha \approx 1 + \alpha x.$$
 
-(1) The troposphere is the part of the atmosphere that extends up to about 15 km of altitude (at our latitudes) where ionization is negligible.
+(1) The troposphere is the part of the atmosphere that extends up to about 15 km in altitude (at our latitudes), where ionization is negligible.
 
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]], [[Kinetic Theory]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
@@ -297,65 +296,65 @@ Figura 3
 
 <div class="qlang-split" data-lang="en"></div>
 
-P3 A binary star system  Points 50
+P3 A binary star system — 50 points
 
-The graph in Figure 1 shows the result of an analysis of experimental data relating to the spectrum of a star source.
+The graph in Figure 1 shows the result of an analysis of experimental data relating to the spectrum of a stellar source.
 
-The following is the list of the following:
+Figure 1
 
-The quantity $I_s(\lambda) = dE/(dS\,dt\,d\lambda)$, called 'spectral irradiance', where $dE$ is the quantity of energy, in the wavelength range $d\lambda$, that affects a surface $dS$ perpendicular to the direction of radiation propagation, in a time range $dt$, is reported in order.
+On the ordinate, the quantity $I_s(\lambda) = dE/(dS\,dt\,d\lambda)$, called "spectral irradiance", is plotted, where $dE$ is the amount of energy, within the wavelength interval $d\lambda$, that falls on a surface $dS$ oriented perpendicular to the direction of propagation of the radiation, over a time interval $dt$.
 
-In this problem, each star will be modeled as a black body that emits radiation to the surface temperature of the star, uniform across its entire surface.
+In this problem, each star will be modeled as a black body emitting radiation at the star's surface temperature, which is uniform across the entire surface.
 
-The graph in Figure 1 does not correspond to that of a single black body. On the other hand, a good part of the starry sources are actually systems of two stars orbiting each other. Many of these double stars appear as single stars to the telescope only because they are too far away from Earth to be solved. It can then be tested to see if this spectrum can be obtained as the superposition of two distinct black-body spectra, corresponding to two stars, indicated by letters A and B.
+The graph in Figure 1 does not correspond to that of a single black body. On the other hand, a good number of stellar sources are in fact systems consisting of two stars orbiting one another. Many of these binary stars appear as single stars through a telescope simply because they are too far from Earth to be resolved. One can therefore try to see whether this spectrum can be obtained as the superposition of two distinct black-body spectra corresponding to two stars designated by the letters A and B.
 
-1. Identify, by reasoning the answer, which of the spectrum pairs shown in Figure 2 (2.1 and 2.2) sums up the spectrum shown in Figure 1.
+1. Identify, giving a reason for your answer, which of the pairs of spectra shown in Figure 2 (2.1 and 2.2) has, as its sum, the spectrum shown in Figure 1.
 
-The following table shows the following:
+Figure 2.1
 
-The following table shows the following:
+Figure 2.2
 
-2. Find the surface temperatures of the two stars A and B.
+2. Derive the surface temperatures of the two stars A and B.
 
-Without any calculation, one can clearly see that one of the two stars is much brighter than the other (in astronomy, the term "luminosity" ($L$) refers to the power radiated by the star at all wavelengths, not just in the range of the visible).
+Without performing any calculations, it is clear to see that one of the two stars is much brighter than the other (in astronomy, the term "luminosity" ($L$) refers to the power radiated by the star at all wavelengths, not only within the visible range).
 
-3. Indicate, motivating the answer, which of the two stars A and B is brighter.
+3. State, giving a reason for your answer, which of the two stars, A and B, is brighter.
 
-To determine the distance from Earth of the star system under consideration, the method of stellar parallelism can be used, which exploits the change in position taken by the Earth during its orbital motion.
+To determine the distance from Earth to the star system in question, one can use the stellar parallax method, which exploits the change in position assumed by Earth during its orbital motion.
 
-The technique assumes knowledge of the diameter of the Earth's orbit and requires more observations of the same celestial object to determine its apparent displacement from the background.
+The technique presupposes knowledge of the diameter of the Earth's orbit and requires multiple observations of the same celestial object in order to determine its apparent displacement relative to the background.
 
-The angular distance between the extreme positions, reached by the star system at six months' distance, is $\alpha = 0.00204''$ (arc seconds).
+The angular distance between the extreme positions reached by the star system at a six-month interval is equal to $\alpha = 0.00204''$ arcseconds.
 
-4. Determine the distance of the star system from the Earth, in astronomical units (UA).
+4. Determine the distance of the star system from Earth in astronomical units (AU).
 
 Figure 3 shows the spectrum of star A, enlarged.
 
 Figure 3
 
-5. Calculate, with a maximum uncertainty of 15%, the brightness of star A.
+5. Calculate the brightness of star A with a maximum uncertainty of 15%.
 
 6. Calculate the radius of star A.
 
-7. Determine, motivating the answer, which of the two stars A and B has the greatest radius.
+7. Determine, giving a justification for your answer, which of the two stars, A or B, has the larger radius.
 
 <!--fig:start-->
-The following is the list of the parameters used for the calculation of the emission limit values:
+**p.6** — Spectral irradiance as a function of lambda
 ![[_attachments/Naz21T-testo/Naz21T-testo_p6_f2.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-The following table shows the results of the calculation of the total value of the assets:
+**p.6** — Curves A and B, Figure 2.1
 ![[_attachments/Naz21T-testo/Naz21T-testo_p6_f3.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-The following table shows the results of the calculation of the total value of the assets:
+**p.7** — Curves A and B, Figure 2.2
 ![[_attachments/Naz21T-testo/Naz21T-testo_p7_f4.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-The following is the list of the types of radiation used:
+**p.7** — Spectral irradiance, Figure 3
 ![[_attachments/Naz21T-testo/Naz21T-testo_p7_f5.png]]
 <!--fig:end-->
 
@@ -418,38 +417,43 @@ I due fili si muovono ora entrambi con velocità $\vec{v}$ parallela ai fili ste
 
 <div class="qlang-split" data-lang="en"></div>
 
-P4 Two parallel charged wires — Points 50
+P4 Two Parallel Charged Wires — Points 50
 
-On two insulating wires – straight, parallel and of infinite length, at distance $2a$ from each other – charges of opposite sign are arranged with uniform linear density $\pm\lambda$.
+On two insulating wires—straight, parallel, and of infinite length, spaced $2a$ apart—charges of opposite sign with uniform linear density $\pm\lambda$ are arranged.
 
-Consider, on a plane perpendicular to the wires represented in the figure, the circumference of radius $a$ passing through the intersections with the two wires, as in figure 1.
+Consider, on a plane perpendicular to the wires as shown in the figure, the circle of radius $a$ passing through the points of intersection with the two wires, as in Figure 1.
 
-1. Calculate the magnitude of the electric field at every point P of the circumference (excluding the points of intersection with the wires) and state at which points it is minimum.
+1. Calculate the magnitude of the electric field at each point P on the circumference (excluding the points of intersection with the wires), and state at which points it is minimum.
 
-2. Prove that the two semicircumferences with center O that have as endpoints the intersections of the wires with the plane of the figure are two field lines.
+2. Prove that the two semicircles centered at O, whose endpoints are the points where the threads intersect the plane of the figure, are two field lines.
 
 Figure 1
 
-A particle of positive charge $q$ and mass $m$ is constrained to move on a circular guide of radius $2a$ coplanar and concentric with the previous circumference (see figure 2). The guide is made of an insulating material and the particle can slide on it with negligible friction.
+A particle with positive charge $q$ and mass $m$ is constrained to move along a circular guide of radius $2a$, coplanar with and concentric to the preceding circumference (see Figure 2). The guide is made of an insulating material, and the particle can slide over it with negligible friction.
 
 Figure 2
 
-3. Determine all the equilibrium points for the particle, indicating whether it is stable or unstable equilibrium.
+3. Determine all equilibrium points for the particle, indicating whether each is a stable or unstable equilibrium.
 
-4. The particle, initially placed at the unstable equilibrium point, is displaced by a small amount and left free. Determine the speed of the particle when it passes through the stable equilibrium point.
+4. The particle, initially placed at the unstable equilibrium point, is displaced by a small amount and released. Determine the velocity of the particle as it passes through the stable equilibrium point.
 
-The two wires now both move with speed $\vec{v}$ parallel to the wires themselves.
+The two wires are now both moving with a velocity $\vec{v}$ parallel to the wires themselves.
 
-5. Show that at every point the magnetic field $\vec{B}$ is perpendicular to the electric field $\vec{E}$ and that the relation $B = vE/c^2$ holds between the magnitudes of the fields (that is, $vB = (v/c)^2 E$).
+5. Prove that at every point the magnetic field $\vec{B}$ is perpendicular to the electric field $\vec{E}$, and that the relation $B = vE/c^2$ (that is, $vB = (v/c)^2 E$) holds between the magnitudes of the fields.
 
 <!--fig:start-->
-**p.8** — Two charged wires and a circumference, figure 1
+**p.8** — Two charged wires and a circumference, Figure 1
 ![[_attachments/Naz21T-testo/Naz21T-testo_p8_f6.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.8** — Geometry of the wires and the circumference, figure 2
+**p.8** — Geometry of the thread and the circumference, figure 2
 ![[_attachments/Naz21T-testo/Naz21T-testo_p8_f7.png]]
 <!--fig:end-->
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/19jxRB9knsJL-R7MJcFdpidms0yTohAnu/view)
+**Topic:** [[Electrostatics]], [[Magnetism]], [[Newtonian Mechanics]]
+**Metodi:** [[Gauss's Law (metodo)|Gauss's Law]], [[Coulomb's Law (metodo)|Coulomb's Law]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Wire (object)|Wire]], [[Point Charge (object)|Point Charge]]
+**Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1PN1czic7q4QAuxIyaU4xNqDt1fTyeIqc/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/19jxRB9knsJL-R7MJcFdpidms0yTohAnu/view)

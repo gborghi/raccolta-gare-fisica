@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2016 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Termodinamica,object/ball,object/rod"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2016 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Termodinamica,object/ball,object/rod,topic/newtonian-mechanics,topic/conservation-of-momentum,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -301,277 +301,96 @@ FASE DE ARAGÓN
 
 <div class="qlang-split" data-lang="it"></div>
 
-P1 Soluzione
-a1)
-Se si disprezza la friczione con il filo e la resistenza dell'aria,
-v come
-A
-v possono essere ottenute
-direttamente a partire dalla conservazione dell'energia meccanica
+P1 Soluzione a1) Se si trascurano l'attrito con il filo e la resistenza dell'aria, sia 0 v che A v possono essere ottenuti direttamente dalla conservazione dell'energia meccanica
 
-gh
-v
-2
-0
+gh v 2 0
 
-h
-g
-vA
+h g vA
 
 2
 
-4
-3h
-h
+4 3h h
 
-2
-3gh
-vA
+2 3gh vA
 
-a2)
-Come indicato nella sentenza, il coefficiente di restituzione è
-0
-/ v
-v
-e
-A
+a2) Come indicato nell'enunciato, il coefficiente di restituzione è 0 / v v e A
 
-. Quindi
+. Pertanto
 
-h
-h
-e
+h h e
 
-87
-,0
-2
-3
+87 ,0 2 3
 
 e
 
-(1)
-b1)
-La palla B, come la A, è scesa a una quota h in caduta libera, quindi la sua velocità è
+(1) b1) La sfera B, come la A, è caduta in caduta libera percorrendo una altezza h; quindi la sua velocità è
 
-gh
-v
-vB
-2
-0
+gh v vB 2 0
 
-(2)
-b2)
-La figura 3a indica che, appena prima dell'impatto tra le palle, A si muove verso l'alto e B verso il
-Sotto, in modo che il modulo di velocità relativa tra le palle è
-A
-B
-i
-r
-v
-v
-v
+(2) b2) Nella figura 3a si indica che, subito prima dello scontro tra le sfere, A si muove verso l'alto e B verso il basso, in modo che il modulo della velocità relativa tra le sfere sia A B i r v v v
 
-,
-. Dopo il
-colpo (Figura 3b), le due palle si muovono verso l'alto con
-A
-B
-v
-v
+, . Dopo l'urto (figura 3b), le due sfere si muovono verso l'alto con A B v v
 
-, poi il modulo di velocità
-relativa è
-A
-B
-f
-r
-v
-v
-v
+, poi il modulo della velocità relativa è A B f r v v v
 
-,
-. Complessivamente
-A
-B
-A
-B
-v
-v
-v
-v
-e
+, . In totale A B A B v v v v e
 
-(3)
-b3)
-Prendendo un senso positivo verso l'alto, la conservazione del momento lineare viene scritta
-B
-B
-A
-A
-B
-B
-A
-A
-v
-m
-v
-m
-v
-m
-v
-m
+(3) b3) Prendendo il verso positivo verso l'alto, la conservazione della quantità di moto si scrive B B A A B B A A v m v m v m v m
 
-(4)
-Considerando che
-0
-v
-vB
-e che
-0
-ev
-vA
-, le equazioni (3) e (4) formano un sistema di due
-equazioni con due incognite,
-A
-B
-v
-v
+(4) Tenendo conto che 0 v vB e che 0 ev vA, le equazioni (3) e (4) formano un sistema di due equazioni con due incognite, A B v v
 
- y
-. Risolvendo il sistema si ottiene
+y. Risolvendo il sistema si ottiene
 
-0
-2
-v
-m
-m
-m
-m
-e
-e
-v
-B
-A
-B
-A
-B
+0 2 v m m m m e e v B A B A B
 
-Per
-B
-A
-m
-m
-10
+Per B A m m 10
 
-, e considerando il valore di e dato in (1), si ottiene
+, e tenendo conto del valore di e dato in (1), si ottiene
 
-0
-17
-,2
-v
-vB
+0 17 ,2 v vB
 
-(5)
-b4)
-Riprese in atto la conservazione dell'energia meccanica, tenendo conto (5)
-gH
-vB
-2
+(5) b4) Applicando nuovamente la conservazione dell'energia meccanica, e tenendo conto di (5) gH vB 2
 
-gh
-v
-vB
-2
-17
-,2
-17
-,2
-0
+gh v vB 2 17 ,2 17 ,2 0
 
-Operando, si ottiene finalmente
-h
-H
-7
-,
-4
+Operando, si ottiene finalmente h H 7 , 4
 
-Nota: l'altezza H calcolata non è fino al suolo, come indicato erroneamente nella figura
-2b, ma fino alla vertica superiore della palla A all'istante dello scatto (figura b)
-2 ). Altezza
-fino al suolo sarebbe H più il diametro (non noto) della palla A.
-b
-2
-Fig.
+Nota: L'altezza H calcolata non è fino al suolo, come per errore si indica nella figura 2b, bensì fino al vertice superiore della sfera A nell'istante dell'urto (figura b 2). L'altezza fino al suolo sarebbe H più il diametro (sconosciuto) della sfera A. b 2 Fig.
 
-H
-A
-B
-XXXVII Olimpiadi di fisica spagnola
-Fase di ARAGON
-P2.- Oscillazioni di una sfera carica.
-Due piccole sfere sono attaccate alle estremità di un'asta fissa non conduttrice di lunghezza 2d. Una
-la terza sfera, di massa m, è fissata sul bastone e può scivolare senza rottura. Le tre sfere
-Le parti di questo sistema sono non conduttrici e ognuna ha un carico elettrico uniformemente distribuito sulla sua superficie.
+H A B XXXVII Olimpiade Spagnola di Fisica Fase di Aragona P2.- Oscillazioni di una sfera carica. Due piccole sfere sono fissate alle estremità di una barra fissa non conduttrice di lunghezza 2d. Una terza sfera, di massa m, è infilata sulla barra e può scorrere su di essa senza attrito. Le tre sfere sono non conduttrici e ciascuna ha una carica elettrica q distribuita uniformemente sulla propria superficie.
 a)
-Determina l'espressione della forza elettrostatica,
-)
-(x
-F
-, che agisce sulla sfera centrale quando è a
-una distanza x dal centro della canna, O, come indicato nella figura 1.
+Determina l'espressione della forza elettrostatica, ) (x F , che agisce sulla sfera centrale quando si trova a una distanza x dal centro della sbarra, O, come indicato nella figura 1.
 b)
-Ottieni un'espressione approssimativa di F(x) per x << d.
+Ottieni un'espressione approssimata di F(x) per x << d.
 c)
-La sfera si libera a velocità iniziale zero da un punto A, situato a una distanza
-20
-/
-d
-xA
- a la
-a destra di O. Qual è la velocità, 0?
-V, quando passa per O?
+La sfera si libera con velocità iniziale nulla da un punto A, situato a una distanza 20 / d xA a destra di O. Quale sarà la sua velocità, 0 v , quando passerà per O?
 d)
-La sfera continuerà a muoversi a sinistra dopo aver attraversato O. Qual è la coordinata,
-B
-di x , del
-punto B più lontano da O fino a che punto arriverà?
+La sfera continuerà a muoversi verso sinistra, dopo essere passata per O. Qual è la coordinata B x del punto B più lontano da O che raggiungerà?
 e)
-Considerando l'espressione approssimativa di F(x) che hai ottenuto al punto (b), calcola il tempo
-che la sfera ci vorrà tempo per effettuare il percorso AB.
+Tenendo conto dell'espressione approssimata di F(x) che hai ottenuto nella sezione b), calcola il tempo che impiegherà la sfera per percorrere il tragitto AB.
 
-d
-d
-x
-q
-q
-m
-q,
-O
-Fig. 1
-A
-XXXVII Olimpiadi di fisica spagnola
-Fase di ARAGON
+d d x q q m q, O Fig. 1 A XXXVII OLIMPIADE SPAGNOLA DI FISICA FASE DI ARAGONA
 
 
 <!--fig:start-->
 ![[_attachments/2016 primera_prueba_2016/2016 primera_prueba_2016_p2_f1.png]]
-*Balle il suo filo: Fig.1a e Fig.1b*
+*Palle su filo: Fig.1a e Fig.1b*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2016 primera_prueba_2016/2016 primera_prueba_2016_p2_f2.png]]
-*Balle il suo filo: Fig.2a e Fig.2b*
+*Palle su filo: Fig.2a e Fig.2b*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2016 primera_prueba_2016/2016 primera_prueba_2016_p3_f3.png]]
-*Fig.3a: balle prima dell'urto*
+*Fig.3a: palline prima dell'urto*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2016 primera_prueba_2016/2016 primera_prueba_2016_p3_f4.png]]
-*Fig.3b: balle dopo l'urto*
+*Fig.3b: palle dopo l'urto*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2016 primera_prueba_2016/2016 primera_prueba_2016_p4_f5.png]]
-*Fig.2b: altezza palla il filo*
+*Fig.2b: altezza della palla sul filo*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]], [[Conservation of Energy]]
@@ -582,277 +401,96 @@ Fase di ARAGON
 
 <div class="qlang-split" data-lang="en"></div>
 
-P1 Solution
-a1)
-If the friction with the wire and the air resistance are neglected, both 0
-v as
-A
-v can be obtained
-directly from the conservation of mechanical energy
+P1 Solution a1) If friction with the wire and air resistance are neglected, both 0 v and A v can be obtained directly from the conservation of mechanical energy.
 
-gh
-v
-2
-0
+gh v 2 0
 
-h
-g
-vA
+h g vA
 
 2
 
-4
-3h
-h
+4 3h h
 
-2
-3gh
-vA
+2 3rd vA
 
-a2)
-As stated in the statement, the rate of refund is
-0
-/ v
-v
-e
-A
+a2) As stated in the problem statement, the coefficient of restitution is 0 / v v e A
 
-. So, what?
+. Therefore
 
-h
-h
-e
+h h e
 
-87
-,0
-2
-3
+87 ,0 2 3
 
 e
 
-(1)
-b1)
-Ball B, like ball A, has descended a height h in free fall, then its speed is
+(1) b1) Ball B, like ball A, has fallen a distance h in free fall; therefore, its velocity is
 
-gh
-v
-vB
-2
-0
+gh v vB 2 0
 
-(2)
-b2)
-Figure 3a shows that just before the balls hit, A moves up and B moves up.
-Below, so that the modulo of the relative velocity between the balls is
-A
-B
-i
-r
-v
-v
-v
+(2) b2) In Figure 3a, it is indicated that, just before the collision between the balls, A moves upward and B moves downward, so that the magnitude of the relative velocity between the balls is A B i r v v v
 
-,
-. After the
-impact (Figure 3b), the two balls move upwards with
-A
-B
-v
-v
+, . After the collision (figure 3b), the two balls move upward with A B v v
 
-, then the speed module
-relative is
-A
-B
-f
-r
-v
-v
-v
+, then the magnitude of the relative velocity is A B f r v v v
 
-,
-. Total of the
-A
-B
-A
-B
-v
-v
-v
-v
-e
+, . In total A B A B v v v v e
 
-(3)
-b3)
-Taking positive upward direction, the conservation of linear momentum is written
-B
-B
-A
-A
-B
-B
-A
-A
-v
-m
-v
-m
-v
-m
-v
-m
+(3) b3) Taking the positive direction upward, conservation of linear momentum is written B B A A B B A A v m v m v m v m
 
-(4)
-Given that
-0
-v
-vB
-and that
-0
-ev
-vA
-, the equations (3) and (4) form a system of two
-Equations with two unknowns,
-A
-B
-v
-v
+(4) Considering that 0 v vB and that 0 ev vA, equations (3) and (4) form a system of two equations with two unknowns, A B v v
 
- y
-. Solving the system gets
+y. Solving the system yields
 
-0
-2
-v
-m
-m
-m
-m
-e
-e
-v
-B
-A
-B
-A
-B
+0 2 v m m m m e e v B A B A B
 
-Stop
-B
-A
-m
-m
-10
+Para B A m m 10
 
-, and taking into account the value of e given in (1), it is obtained
+, and taking into account the value of e given in (1), one obtains
 
-0
-17
-,2
-v
-vB
+0 17 ,2 v vB
 
-(5)
-b4)
-Re-applying the conservation of mechanical energy, and taking into account (5)
-gH
-vB
-2
+(5) b4) Applying the conservation of mechanical energy again, and taking (5) gH vB 2 into account
 
-gh
-v
-vB
-2
-17
-,2
-17
-,2
-0
+gh v vB 2 17 ,2 17 ,2 0
 
-Operating, you finally get
-h
-H
-7
-,
-4
+By operating, h H 7,4 is finally obtained.
 
-Note: The calculated height H is not up to the ground as shown in the figure by mistake
-2b, but up to the top of the ball A at the instant of impact (Figure b)
-2 ). Height
-down to the ground would be H plus the diameter (unknown) of the ball A.
-b
-2
-Fig.
+Note: The calculated height H is not measured to the ground, as is erroneously indicated in Figure 2b, but rather to the upper vertex of ball A at the instant of impact (Figure b 2). The height to the ground would be H plus the (unknown) diameter of ball A. b 2 Fig.
 
-H
-A
-B
-XXXVII Spanish Olympics in Physics
-The following is the list of the categories of products:
-P2.- Oscillations of a charged sphere.
-Two small spheres are attached at the ends of a fixed non-conductive rod of 2d length. One of them.
-The third sphere, m-mass, is fixed to the rod and can slide through it without any bruising. The three spheres
-They are non-conductive and each has an electrical charge which is evenly distributed over its surface.
+H A B XXXVII Spanish Physics Olympiad, Aragon Stage P2.- Oscillations of a Charged Sphere. Two small spheres are attached to the ends of a fixed non-conducting rod of length 2d. A third sphere, of mass m, is threaded onto the rod and can slide along it without friction. The three spheres are non-conducting, and each has an electric charge q uniformly distributed over its surface.
 a)
-Determines the expression of electrostatic force,
-)
-(x
-F
-, which acts on the central sphere when it is at
-a distance x from the centre of the rod, O, as shown in Figure 1.
+Determine the expression for the electrostatic force, ) (x F , acting on the central sphere when it is at a distance x from the center of the rod, O, as shown in Figure 1.
 b)
-Get an approximate expression of F(x) for x << d.
+Obtain an approximate expression for F(x) when x << d.
 c)
-The sphere is released at zero initial velocity from a point A, located at a distance
-20
-/
-d
-xA
- a la
-Right of O. What is your speed, 0?
-v, when you pass O?
+The sphere is released from point A—which lies 20 / d xA to the right of O—with zero initial velocity. What will its velocity, 0 v, be when it passes through O?
 d)
-The sphere will continue to move to the left after passing through O. What's the coordinate,
-B
-x , of
-Point B further from O to which point will it reach?
+The sphere will continue moving to the left after passing through O. What is the coordinate Bx of the point B farthest from O that it will reach?
 e)
-Taking into account the approximate expression of F(x) you have obtained in paragraph (b), calculate the time
-It will take the sphere to make the AB path.
+Taking into account the approximate expression for F(x) that you obtained in part b), calculate the time it will take the sphere to travel from A to B.
 
-d
-d
-x
-q
-q
-m
-q,
-O
-Fig. 1
-A
-XXXVII Spanish Olympics in Physics
-The following is the list of the categories of products:
+d d x q q m q, O Fig. 1 1st Spanish Physics Olympiad Aragon Stage
 
 
 <!--fig:start-->
 ![[_attachments/2016 primera_prueba_2016/2016 primera_prueba_2016_p2_f1.png]]
-The following table shows the results of the tests:
+*Balls on a wire: Fig.1a and Fig.1b*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2016 primera_prueba_2016/2016 primera_prueba_2016_p2_f2.png]]
-The following table shows the results of the calculations:
+*Balls on a thread: Fig. 2a and Fig. 2b*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2016 primera_prueba_2016/2016 primera_prueba_2016_p3_f3.png]]
-The following table shows the results of the evaluation:
+*Fig. 3a: balls before the impact*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2016 primera_prueba_2016/2016 primera_prueba_2016_p3_f4.png]]
-The following table shows the results of the evaluation:
+*Fig. 3b: balls after the impact*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2016 primera_prueba_2016/2016 primera_prueba_2016_p4_f5.png]]
-*Fig.2b: Altitude of the ball at the edge*
+*Fig. 2b: ball height above the string*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]], [[Conservation of Energy]]
@@ -863,7 +501,7 @@ The following table shows the results of the evaluation:
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2016 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Termodinamica,object/sphere,object/rod"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2016 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Termodinamica,object/sphere,object/rod,topic/electrostatics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -1506,6 +1144,10 @@ Fase di Aragona
 ![[_attachments/2016 primera_prueba_2016/2016 primera_prueba_2016_p5_f6.png]]
 *Varilla con sfere cariche agli estremi*
 <!--fig:end-->
+**Topic:** [[Electrostatics]], [[Oscillations & Waves]]
+**Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Sphere (object)|Sphere]], [[Rod (object)|Rod]]
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -1753,10 +1395,14 @@ ARAGON REGIONAL ROUND
 ![[_attachments/2016 primera_prueba_2016/2016 primera_prueba_2016_p5_f6.png]]
 *Rod with charged spheres at the ends*
 <!--fig:end-->
+**Topic:** [[Electrostatics]], [[Oscillations & Waves]]
+**Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Sphere (object)|Sphere]], [[Rod (object)|Rod]]
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2016 — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Termodinamica,object/star,object/planet"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2016 — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Termodinamica,object/star,object/planet,topic/thermodynamics,topic/astrophysics,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -2155,384 +1801,118 @@ Esta nueva temperatura es más $confortable\dots$ y acorde con la realidad.
 
 <div class="qlang-split" data-lang="it"></div>
 
-P3 Soluzione
-1)
-Se la distanza tra il Sole e la Terra è
-ST
-R
-e la potenza che la Terra riceve per unità di superficie è
-T
-S , l' energia totale emessa dal Sole è
+P3 Soluzione 1) Se la distanza tra il Sole e la Terra è ST R e la potenza che la Terra riceve per unità di superficie è T S, l'energia totale emessa dal Sole è
 
-W
-10
-9
-,3
-4
-26
-2
+W 10 9 ,3 4 26 2
 
-T
-ST
-S
-S
-R
-W
+T ST S S R W
 
-2)
-Secondo la famosa espressione di Einstein, una massa
-m
+2) Secondo la celebre espressione di Einstein, una massa m
 
-di Sole equivale a un'energia
-E
+de Sol equivale a un'energia E
 
-data da
+dato da
 
-2
-c
-m
-E
+2 c m E
 
-Quindi, l'energia per unità di tempo che il Sole genera,
-t
-E
-WS
+Pertanto, l'energia per unità di tempo (potenza) generata dal Sole, t E WS
 
-/
-, suppone una
-perdita di massa per unità di tempo
+/ , comporta una perdita di massa per unità di tempo
 
-t
-E
-c
-t
-m
+t E c t m
 
-2
-1
+2 1
 
-s/
-kg
-10
-3
-,
-4
-9
-2
+s/kg 10 3, 4 9 2
 
-c
-W
-t
-m
-S
+c W t m S
 
-3)
-Si
-S
-R è il raggio del Sole, la potenza per unità di superficie che emette sulla sua superficie è
+3) Se S R è il raggio del Sole, la potenza per unità di superficie che emette sulla sua superficie è
 
-2
-7
-2
-m
-/
-W
-10
-3
-,
-6
-4
+2 7 2 m / W 10 3 , 6 4
 
-S
-S
-S
-R
-W
-S
+S S S R W S
 
-4)
-Se il Sole è considerato un corpo nero a temperatura
-S
-T, in virtù della legge di Stefan-Boltzmann,
-- Si ' , si '
+4) Se il Sole viene considerato come un corpo nero a temperatura S T, in virtù della legge di Stefan-Boltzmann, si ha
 
-K
-10
-8,5
-3
-4
-/1
+K 10 8,5 3 4 /1
 
-S
-S
-S
-T
+S S S T
 
-5)
-L'energia che trasporta il raggi solare incide sulla Terra attraverso la sua sezione efficace,
-2
-T
-R
-A
+5) L'energia trasportata dalla radiazione solare incide sulla Terra attraverso la sua sezione efficace, 2 T R A
 
-,
-Quindi la potenza che arriva sulla terra è
+, pertanto la potenza che arriva a terra è
 
-T
-T
-T
-S
-R
-W
-2
+T T T S R W 2
 
 (1)
 
-W
-10
-7
-,1
-17
+W 10 7 ,1 17
 
-T
-W
+T W
 
- 6)
-Il 33% dell'energia solare che arriva sulla Terra si riflette. Il restante 67% viene assorbito nell'atmosfera o
-nella corteccia terrestre. Se entrambi, la Terra e l'atmosfera, sono in equilibrio termico a una temperatura
-T
-T , y
-Supponendo che l'insieme si comporti come un unico corpo nero, l'energia emessa per unità di
-Il tempo deve essere uguale a quello che riceve,
-T
-W
-67
-,0
- . Cioè,
+6) Dela energia solare che giunge sulla Terra, il 33% viene riflesso. Il restante 67% viene assorbito nell'atmosfera o nella crosta terrestre. Se entrambe, Terra e atmosfera, sono in equilibrio termico a una temperatura T T, e supponendo che l'insieme si comporti come un unico corpo nero, l'energia che emette per unità di tempo deve essere uguale a quella che riceve, T W 67 ,0 . Cioè,
 
-T
-T
-T
-T
-S
-R
-T
-R
-2
-4
-2
-67
-,0
-4
+T T T T S R T R 2 4 2 67 ,0 4
 
 Da dove
 
-4
-/
-1
-4
-67
-,
-0
+4 / 1 4 67 , 0
 
-T
-T
-S
-T
+T T S T
 
 (2)
 
-K
-252
+K 252
 
-T
-T
-XXXVII Olimpiadi di fisica spagnola
-Fase di ARAGON
-7)
-La temperatura ottenuta nel precedente punto (21 oC) è certamente troppo fresca. Per ottenere
-Un risultato più realistico è che il modello deve essere migliorato, tenendo conto dei gas a effetto serra.
-contenuti nell'atmosfera, che supponiamo sia a una temperatura
-A
-T . L'atmosfera, considerata come un
-Il corpo nero emette l'energia che riceve dal Sole e dalla corteccia in forma isotropico, e quindi una parte
-E' un'altra specie che si sposta nello spazio e che si sposta nella corteccia terrestre. Supponiamo anche che la corteccia sia
-un corpo nero a temperatura T
-T , si possono fare i seguenti bilanci:
+T T XXXVII OLIMPIADE SPAGNOLA DI FISICA FASE D'ARAGONA 7) La temperatura ottenuta nella sezione precedente (21 °C) è senza dubbio troppo freschetta. Per ottenere un risultato più realistico, è necessario migliorare il modello, tenendo conto dei gas serra presenti nell'atmosfera, che supporremo a una temperatura A T. L'atmosfera, considerata come un corpo nero, emette in modo isotropo l'energia che riceve dal Sole e dalla crosta, e quindi una parte sfuggirà nello spazio e un'altra quantità uguale andrà a finire nella crosta terrestre. Supponendo inoltre che la crosta sia un corpo nero a temperatura T T, si possono fare i seguenti bilanci:
 
-La corteccia terrestre:
+La crosta terrestre:
 
-4
-2
-4
-2
-4
-:
-Emettete
-4
-45
-,
-0
-Ricevi
-T
-T
-A
-T
-T
-T
-R
-T
-R
-W
+4 2 4 2 4 : Emette 4 45 , 0 Riceve T T A T T T R T R W
 
 In stato di equilibrio
 
-4
-2
-4
-2
-4
-4
-45
-,
-0
-T
-T
-A
-T
-T
-T
-R
-T
-R
-W
+4 2 4 2 4 4 45 , 0 T T A T T T R T R W
 
-Considerando (1) e semplificando
+Tenendo conto di (1) e semplificando
 
-4
-4
-4
-4
-45
-,
-0
-T
-A
-T
-T
-T
-S
+4 4 4 4 45 , 0 T A T T T S
 
 (3)
 
-Per quanto riguarda l'atmosfera, il bilanciamento energetico è
+Per quanto riguarda l'atmosfera, il bilancio energetico è
 
 L'atmosfera:
 
-4
-2
-4
-2
-4
-2
-:
-Emettete
-4
-22
-,
-0
-Ricevi
-A
-T
-T
-T
-T
-T
-R
-T
-R
-W
+4 2 4 2 4 2: Emette 4 22 , 0 Riceve A T T T T T R T R W
 
-Per cui
+Per quanto
 
-4
-2
-4
-2
-2
-4
-2
-4
-22
-,
-0
-A
-T
-T
-T
-T
-T
-T
-R
-T
-R
-S
-R
+4 2 4 2 2 4 2 4 22 , 0 A T T T T T T R T R S R
 
-2
-8
-22
-,
-0
-4
-4
-T
-T
-A
-T
-S
-T
+2 8 22 , 0 4 4 T T A T S T
 
 (4)
 
-Substituendo (4) per (3) e semplificando si ottiene
+Sostituendo (4) in (3) e semplificando si ottiene
 
-T
-T
-S
-T
-28
-,
-0
-4
+T T S T 28 , 0 4
 
-Considerando che (2), è
+Tenendo conto di (2), si giunge infine
 
-4
-4
-67
-,1
-T
-T
-T
-T
+4 4 67 ,1 T T T T
 
-K
-286
-14
-,1
+K 286 14 ,1
 
-T
-T
-T
-T
+T T T T
 
-Questa nuova temperatura è più $confortable\dots$ e si adatta alla realtà.
+Questa nuova temperatura è più $confortable\dots$ e conforme alla realtà.
 
 
 <!--fig:start-->
 ![[_attachments/2016 primera_prueba_2016/2016 primera_prueba_2016_p7_f7.png]]
-*Schema serra atmosferica*
+*Schema dell'effetto serra atmosferico*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2016 primera_prueba_2016/2016 primera_prueba_2016_p8_f8.png]]
@@ -2878,3 +2258,7 @@ This new temperature is more $confortable\dots$ and consistent with reality.
 ![[_attachments/2016 primera_prueba_2016/2016 primera_prueba_2016_p8_f8.png]]
 *Earth's crust–atmosphere temperature diagram*
 <!--fig:end-->
+**Topic:** [[Thermodynamics]], [[Astrophysics]], [[Modern-Quantum Physics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Mass-Energy Equivalence (metodo)|Mass-Energy Equivalence]], [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Conservation Laws (metodo)|Conservation Laws]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Star (object)|Star]], [[Planet (object)|Planet]]

@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2018 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Gravitazione e Astrofisica,object/pipe-tube,object/block"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2018 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Gravitazione e Astrofisica,object/pipe-tube,object/block,topic/newtonian-mechanics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -84,63 +84,13 @@ For the solution, assume that the cuboid does not rotate during the motion.
 **Topic:** [[Newtonian Mechanics]], [[Fluid Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Conservation of Energy (metodo)|Conservation of Energy]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Block (object)|Block]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BdHA95pOUH-r_m9zIcx3D2T-b1qN4oLF/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 1 è quello dei meccanici di divertimento
-(cfr. punto 10 + 10)
-E' ora di divertirsi con la fisica! In una mostra di mani a mani evidentemente messa in piedi specialmente per persone entusiaste della fisica, ci sono tutti i tipi di cose da scoprire. Date un'occhiata a due mostre meccaniche
-E convincere te stesso.
-1.1 Water feature
-A una delle prime stazioni si può versare acqua all'estremità superiore in un canale
-di lunghezza $L = 100\ \text{cm}$, che scorre fuori dal canale alla fine inferiore. Il canale è, come mostrato accanto, fisso all'estremità inferiore
-a height $h = 200\ \text{cm}$ above the ground. L'estremità superiore del canale,
-Tuttavia, puoi variare in altezza. L'altezza dell'alto fine evidentemente
-influisce su quanto lontano viaggia un jet d'acqua prima di colpire il suolo.
-1.a) Determina circa il massimo di gamma orizzontale,
-dall'estremità inferiore del canale, che si può raggiungere con il jet d'acqua,
-e quale angolo il canale deve fare con l'orizzontale per farlo. (cfr.
-Potete presumere che l'acqua si muova senza attrito e che
-E' versato nel canale con velocità negligible.
-h
-L
-Figura 1: Impostazione
-della caratteristica dell'acqua.
-1.2 Binario a cuscino d'aria e attrito contro un muro
-Un altro punto saliente dell'esposizione è il tracciato dell'aria cuscina, su
-che un piccolo, piatto cuboide di massa m si muove senza attrito, come illustrato nella figura adiacente. Il tracciato dell'aria cuscina è limitato su due lati da pareti fisse a distanza b
-- È strano.
-Considerare il caso in cui lanciare il cuboid dal muro sinistro con
-a velocità $v_0$ at an angle of $\alpha = 45^\circ$ to the wall.
-Con ogni collisione con un muro, la velocità del
-La cuboide lungo le pareti diminuisce, anche se le deformazioni che si verificano possono essere presunte elastic. Dopo il
-Quinto collasso, il cuboide ha praticamente nessuna velocità
-lungo i muri, più e più, si muove avanti e indietro perpendicolare tra i muri.
-$\vec{v}_0$
-$\alpha$
-b
-Traccia a cuscino
-Figura
-2:
-Top
-vista
-of
-La
-pista di cuscino aereo
-at
-La
-lancio
-di
-- Cuboide.
-1.b) Determine il coefficiente di frattura cinetica tra muro e cuboide e dà un'espressione
-per la distanza totale percorsa dal cuboide lungo le pareti (upwards in the sketch)
-come funzione delle quantità indicate. (cfr.
-Per la soluzione, supponiamo che il cuboide non ruota durante il movimento.
-49° IPhO 2018 - Problemi del 2° round
-4 / 7
+Problema 1: Divertimenti meccanici (10+10 punti) È il momento dei divertimenti di fisica! In una mostra pratica allestita evidentemente appositamente per le persone appassionate di fisica, c'è ogni sorta di cose da scoprire. Osserva più da vicino due esposizioni meccaniche e convincitene. 1.1 Fontana d'acqua In una delle prime postazioni, puoi versare acqua all'estremità superiore in un canale di lunghezza $L = 100\ \text{cm}$, dal quale l'acqua fuoriesce all'estremità inferiore. Il canale, come mostrato accanto, è fissato all'estremità inferiore a un'altezza $h = 200\ \text{cm}$ dal suolo. L'altezza dell'estremità superiore del canale, però, può essere variata. L'altezza dell'estremità superiore influisce evidentemente sulla distanza che un getto d'acqua percorre orizzontalmente prima di colpire il suolo. 1.a) Determina approssimativamente la gittata orizzontale massima, misurata a partire dall'estremità inferiore del canale, che si può ottenere con il getto d'acqua, e l'angolo che il canale deve formare con l'orizzontale per raggiungerla. (10 punti) Puoi supporre che l'acqua si muova senza attrito e che venga versata nel canale con una velocità trascurabile. h L Figura 1: Disposizione della fontana d'acqua. 1.2 Pista a cuscino d'aria e attrito contro un muro Un altro punto forte della mostra è la pista a cuscino d'aria, sulla quale un piccolo parallelepipedo rettangolo piatto di massa m si muove senza attrito, come schematizzato nella figura accanto. La pista a cuscino d'aria è delimitata su due lati da pareti fisse distanti b l'una dall'altra. Considera il caso in cui si lancia il parallelepipedo dalla parete sinistra con una velocità $v_0$, formante un angolo di $\alpha = 45^\circ$ rispetto alla parete. A ogni urto con una parete, la velocità del parallelepipedo lungo le pareti diminuisce, anche se si può supporre che le deformazioni che si verificano siano elastiche. Dopo il quinto urto, il parallelepipedo non ha praticamente più velocità lungo le pareti e si muove semplicemente avanti e indietro perpendicolarmente tra le pareti. $\vec{v}_0$ $\alpha$ b Pista a cuscino d'aria Figura 2: Vista in pianta della pista a cuscino d'aria al momento del lancio del parallelepipedo. 1.b) Determina il coefficiente di attrito dinamico tra la parete e il parallelepipedo e fornisci un'espressione per la distanza totale percorsa dal parallelepipedo lungo le pareti (verso l'alto nello schizzo) in funzione delle grandezze date. (10 punti) Per la soluzione, supponi che il parallelepipedo non ruoti durante il moto. 49ª IPhO 2018 - Problemi del 2° turno 4 / 7
 
 
 <!--fig:start-->
@@ -155,12 +105,12 @@ Per la soluzione, supponiamo che il cuboide non ruota durante il movimento.
 **Topic:** [[Newtonian Mechanics]], [[Fluid Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Conservation of Energy (metodo)|Conservation of Energy]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Block (object)|Block]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BdHA95pOUH-r_m9zIcx3D2T-b1qN4oLF/view)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2018 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Gravitazione e Astrofisica,object/electron,object/atom,object/nucleus"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2018 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Gravitazione e Astrofisica,object/electron,object/atom,object/nucleus,topic/modern-quantum-physics,topic/magnetism,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -274,103 +224,18 @@ $R_2 - R_1$.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 2 Effetti quantistici degli elettroni nei campi magnetici
-(cfr. 23+17 pts.)
-Il modello atomico di Bohr, sviluppato all'inizio del XX secolo, per la prima volta ha permesso un teorico
-spiegazione della dimensione degli atomi e delle linee spettrali nell'atomo di idrogeno. Anche se il modello
-è basato su postulati che contraddicono, per esempio, la meccanica classica e l'elettrodinamica, e anche se esperimenti più precisi hanno rivelato inadeguatezza del modello, è stato straordinariamente successo. Anche oggi, molte rappresentazioni di atomi presentano le orbite degli elettroni intorno al nucleo atomico tipico del foraggio.
-modello atomico.
-L'ipotesi di base del modello atomico di Bohr è che gli elettroni di un atomo si muovono senza perdita di energia in orbite circolari intorno al nucleo atomico. Solo quelle orbite circolari sono permesse per le quali
-il momento angolare orbitale è un multiple intero della costante di Planck ridotta $\hbar = \dfrac{h}{2\pi}$
-con $h \approx 6{,}626 \cdot 10^{-34}$ Js. Questa condizione può essere espressa attraverso il momento $p$ dell'elettrone lungo il
-Circolare e radius $r$ by
+Problema 2 Effetti quantistici degli elettroni nei campi magnetici (23+17 punti) Il modello atomico di Bohr, sviluppato all'inizio del XX secolo, permise per la prima volta di fornire una spiegazione teorica delle dimensioni degli atomi e delle righe spettrali dell'atomo di idrogeno. Sebbene il modello si basi su postulati che contraddicono, ad esempio, la meccanica classica e l'elettrodinamica, e sebbene esperimenti più precisi abbiano rivelato le carenze del modello, esso ebbe un successo straordinario. Ancora oggi, molte rappresentazioni degli atomi mostrano le orbite degli elettroni attorno al nucleo atomico tipiche del modello atomico di Bohr. L'ipotesi di base del modello atomico di Bohr è che gli elettroni di un atomo si muovano senza perdita di energia lungo orbite circolari attorno al nucleo atomico. Sono ammesse solo quelle orbite circolari per le quali il momento angolare orbitale è un multiplo intero della costante di Planck ridotta $\hbar = \dfrac{h}{2\pi}$, con $h \approx 6{,}626 \cdot 10^{-34}$ J s. Questa condizione può essere espressa tramite la quantità di moto $p$ dell'elettrone lungo l'orbita circolare e il suo raggio $r$ mediante
 
 $$p = \frac{\hbar n}{r}\ ,$$
 
-con un intero arbitrario $n \in \mathbb{Z}$ che etichetta il livello quantistico1.
-Quando un atomo è in un campo magnetico esterno, questa condizione di quantizzazione deve essere modificata. Per un elettrone di carica $-e$ che si muove su un'orbita circolare orientata perpendicolare alla
-direzione di un campo magnetico omogeneo e costante il cui flusso magnetico è densità
-ha magnitude $B$, the quantisation condition reads2
+con un intero arbitrario $n \in \mathbb{Z}$ che etichetta il livello quantico1. Quando un atomo si trova in un campo magnetico esterno, questa condizione di quantizzazione deve essere modificata. Per un elettrone di carica $-e$ che si muove su un'orbita circolare orientata perpendicolarmente alla direzione di un campo magnetico omogeneo e costante la cui densità di flusso magnetico ha modulo $B$, la condizione di quantizzazione è2
 
-$$\frac{r p}{\hbar} - \frac{e\, r^2 B}{2 \hbar} = n\ .$$
-Con l'aiuto di questa condizione di quantizzazione, un certo numero di fenomeni quantistici affascinanti può essere spiegato. Questo è esattamente quello che si deve lavorare attraverso nel seguente.
-Per questo, supponiamo in questo problema che gli elettroni possono essere trattati come particelle non relativistiche
-e trascurano il momento magnetico dell'elettrone a causa del suo spin3. Secondo il
-Il principio di Pauli, ogni stato quantistico può quindi contenere solo un elettrone.
-2.1 Correnti inaspettati
-Classicamente, una corrente proporzionale alla tensione attraverso il materiale scorre attraverso un pezzo di metallo collegato a una fonte di tensione. In un anello metallico molto piccolo e sottile, tuttavia, una corrente può fluire a basso
-temperature pari completamente senza una fonte di tensione esterna.
-Per spiegare questo corrente, considerate un anello di raggio r contenente un numero grande N
-di massa m. Supponiamo che gli elettroni possano muoversi solo lungo l'anello
-e sono quindi limitati al movimento unidimensional.
-2.a) Calcolare i livelli di energia $E_n$ con $n \in \mathbb{Z}$ degli elettroni che sono possibili secondo la quantizzazione di un forno
-Sotto l'azione di un campo magnetico di densità di flusso $B$ orientato perpendicolarmente al moto. Dimostrare che per $B \neq 0$ i livelli energetici $E_n$ e $E_{-n}$ sono diversi. - 4 punti
-1In molte descrizioni del modello atomico di Bohr sono considerati solo valori positivi per n. I valori negativi
-tenere conto dei due possibili sensi di rivoluzione dell'elettrone, e l'inclusione del valore n = 0 consente anche
-lo stato quantomeccanicamente possibile con momento angolare orbitale nullo.
-2cf. e.g. Canuto & Kelly (1972). Atomo di idrogeno in un campo magnetico intenso. Astrophysics and Space Science, 17
-277-291.
-3Per gli elettroni in campi magnetici forti questa è un'ipotesi appropriata, poiché il loro spin si allinea nel campo magnetico.
-49° IPhO 2018 - Problemi del 2° round
-5 / 7
-Quando la forza del campo magnetico è aumentata, i possibili livelli di energia del campo magnetico sono aumentati.
-Gli elettroni cambiano. Per alcuni valori $\Delta B$ del cambiamento della densità del flusso magnetico, tuttavia, lo spettro è stato
-di livelli di energia è mappato su se stesso.
-2.b) Determina il più piccolo valore non-zero di $\Delta B$ per il quale il spettro di livelli di energia rimane invariato. (3 punti)
-2.c) Fornisci un'espressione per la corrente $I_n$ nell'anello prodotto da un elettrone nel $n$-esimo
-Il livello quantistico. - 2 punti
-Gli elettroni sono fermioni. Secondo il principio di Pauli, ogni stato quantistico può quindi essere occupato da
-un elettrone. A temperature molto basse gli elettroni nell'anello occupano il
-Stati con le energie più basse possibili.
-2.d) Derivare un'espressione per il corrente totale $I(B)$ che fluisce attraverso il ring a temperature molto basse e per un determinato numero di elettroni N
-a funzione della densità del flusso magnetico,
-e schizzi qualitativamente il comportamento di $I(B)$. La densità del flusso magnetico dovrebbe variare oltre un
-range of a few $\Delta B$ around $B = 0$. (8 p.)
-2.e) Calcolare il massimo corrente $I_\text{max}$ prodotto da questo effetto in un anello di alluminio con un radius di $r = 300\ \text{nm}$ e una densità di elettroni lungo l'anello di $\lambda = 2{,}0 \cdot 10^9\ \text{m}^{-1}$.
-La quantità $\lambda$ dà il numero di elettroni per lunghezza di anello. Compare il valore del massimo corrente con l'estimo $I_\text{max} = \dfrac{e\, v_F}{2 \pi r}$. Qui $v_F$ è il cosiddetto
-Velocità di Fermi di un elettrone, ottenuta ponendo l'energia cinetica
-di l'elettrone pari alla energia Fermi $E_F = 11{,}64\ \text{eV}$ di alluminio. (3 punti)
-A temperature più elevate gli elettroni occupano non solo i livelli di energia più bassi, ma anche
-Stati di energia superiore. L'effetto investigato allora scompare.
-2.f) Per il ring, dalla parte finale del problema, approssima la temperatura al di sopra della quale l'effetto
-non più occorre. (3 punti)
-2.2 L'effetto quantum Hall
-Con l'aiuto della quantizzazione di Bohr, l'effetto Hall quantum può anche essere spiegato su un sistema modello.
-Per questo, consideriamo un sistema di elettroni a basse temperature che possono muoversi esclusivamente in un piano.
-Gli elettroni sono in un forte campo magnetico di densità di flusso costante
-B, orientato perpendicolare al piano. Quando un voltage U è applicato lungo una direzione nel piano,
-Questo porta a un corrente di magnitudo $I_H \sim U$ nel piano, ma perpendicolare al
-voltage. A differenza dell'effetto classico Hall, il corrente di Hall $I_H$ nel effetto Hall quantum non è un
-Funzione lineare della forza del campo magnetico, ma può prendere solo i valori $I_H = \dfrac{k}{R_K} U$ con $k \in \mathbb{N}$.
-La quantità $R_K$ è chiamata costante di Klitzing.
-2. g) La costante di Klitzing $R_K$ è una quantità composta da costanti fondamentali di natura. Determine un'espressione per $R_K$ che coinvolge solo la costante di Planck $h$, il carico elementare
-$e$ e la velocità di luce $c$. Any numerical factors may be
-set to 1. (3 punti)
-Le parti successive del problema sono intese ad illustrare il meccanismo che porta all'effetto Hall quantum, con l'aiuto di
-di questa condizione di quantizzazione.
-49° IPhO 2018 - Problemi del 2° round
-6 / 7
-2.h) Sotto l'influenza del campo magnetico, gli elettroni del piano si muovono in orbite circolari,
-le cosiddette orbite del ciclotrone. Usare la condizione di quantizzazione di Bohr e determinare il raggio $r_n$ delle orbite di ciclotrone quantizzate e i loro livelli di energia $E_n$. (3 punti)
-Ora si consideri un ulteriore debole campo elettrico di intensità di campo costante $E$ applicato nel
-- Pianificare.
-2. (i) Sosteni, senza prendere in considerazione gli effetti quantistici, che le orbite degli elettroni sotto il ciclotrone
-l'influenza dei campi elettrici e magnetici eseguono un movimento di deriva perpendicolare ai campi elettrici e magnetici con una velocità di deriva di magnitudo $v_D = \dfrac{E}{B}$.
-(cfr.
-In seguito, la situazione mostrata in figura 3 è da studiare. Gli elettroni si muovono in un annulo con raggio interno
-$R_1$ e radius esterno $R_2$ with $R_2 - R_1 \ll R_1$.
-Una voltage U è applicata tra il raggio interno ed esterno. Supponiamo che il
-voltage conduce a un campo elettrico radial
-di forza di campo costante E nell'annulo.
-Perpendicolare all'annulo
-campo magnetico di densità di flusso costante B.
-A causa del campo magnetico, gli elettroni si muovono su orbite ciclotroniche quantizzate il cui raggio è presunto essere molto più piccolo della distanza
-$R_2 - R_1$.
+$$\frac{r p}{\hbar} - \frac{e\, r^2 B}{2 \hbar} = n\ .$$ Con l'aiuto di questa condizione di quantizzazione, si possono spiegare numerosi fenomeni quantistici affascinanti. È esattamente questo che dovrai analizzare nel seguito. A tal fine, in questo problema supponi che gli elettroni possano essere trattati come particelle non relativistiche e trascura il momento magnetico dell'elettrone dovuto allo spin3. Secondo il principio di Pauli, ciascuno stato quantico può quindi contenere al massimo un elettrone. 2.1 Correnti inaspettate In ambito classico, attraverso un pezzo di metallo collegato a una sorgente di tensione scorre una corrente proporzionale alla tensione applicata ai capi del materiale. In un anello metallico molto piccolo e sottile, tuttavia, a basse temperature può scorrere una corrente anche del tutto senza una sorgente di tensione esterna. Per spiegare questa corrente, si consideri un anello di raggio r che contiene un gran numero N di elettroni di conduzione di massa m. Si supponga che gli elettroni possano muoversi solo lungo l'anello e siano quindi vincolati a un moto unidimensionale. 2.a) Calcola i livelli energetici $E_n$ con $n \in \mathbb{Z}$ degli elettroni che sono possibili secondo la quantizzazione di Bohr sotto l'influenza di un campo magnetico di densità di flusso $B$ orientato perpendicolarmente al moto. Mostra che per $B \neq 0$ i livelli energetici $E_n$ e $E_{-n}$ sono diversi. (4 pt.) 1In molte rappresentazioni del modello atomico di Bohr si considerano solo valori positivi di n. I valori negativi tengono conto dei due possibili sensi di rivoluzione dell'elettrone, e l'inclusione del valore n = 0 consente inoltre di considerare lo stato quantomeccanicamente possibile con momento angolare orbitale nullo. 2Cfr. ad es. Canuto & Kelly (1972). Hydrogen atom in intense magnetic field. Astrophysics and Space Science, 17(2), 277-291. 3Per gli elettroni in campi magnetici intensi questa è un'ipotesi appropriata, poiché il loro spin si allinea nel campo magnetico. 49ª IPhO 2018 - Problemi del 2° turno 5 / 7 Quando l'intensità del campo magnetico aumenta, anche i livelli energetici possibili degli elettroni cambiano. Per certi valori $\Delta B$ della variazione della densità di flusso magnetico, tuttavia, lo spettro dei livelli energetici viene mappeato su se stesso. 2.b) Determina il più piccolo valore non nullo di $\Delta B$ per cui lo spettro dei livelli energetici rimane invariato. (3 pt.) 2.c) Dai un'espressione per la corrente $I_n$ nell'anello prodotta da un elettrone nel $n$-esimo livello quantico. (2 pt.) Gli elettroni sono fermioni. Secondo il principio di Pauli, pertanto, ciascuno stato quantico può essere occupato al massimo da un elettrone. A temperature molto basse, gli elettroni nell'anello occupano gli stati con le energie più basse possibili. 2.d) Deriva un'espressione per la corrente totale $I(B)$ che scorre nell'anello a temperature molto basse e per un dato numero di elettroni N, in funzione della densità di flusso magnetico, e traccia qualitativamente il comportamento di $I(B)$. La densità di flusso magnetico deve variare entro un intervallo di alcuni $\Delta B$ attorno a $B = 0$. (8 punti) 2.e) Calcola la corrente massima $I_\text{max}$ prodotta da questo effetto in un anello di alluminio con raggio $r = 300\ \text{nm}$ e densità di elettroni lungo l'anello pari a $\lambda = 2{,}0 \cdot 10^9\ \text{m}^{-1}$. La grandezza $\lambda$ rappresenta il numero di elettroni per unità di lunghezza dell'anello. Confronta il valore della corrente massima con la stima $I_\text{max} = \dfrac{e\, v_F}{2 \pi r}$. Qui $v_F$ è la cosiddetta velocità di Fermi di un elettrone, ottenuta ponendo l'energia cinetica dell'elettrone uguale all'energia di Fermi $E_F = 11{,}64\ \text{eV}$ dell'alluminio. (3 punti) A temperature più elevate, gli elettroni occupano non solo i livelli energetici più bassi ma anche stati di energia più elevata. L'effetto esaminato scompare allora. 2.f) Per l'anello della parte precedente del problema, stima approssimativamente la temperatura al di sopra della quale l'effetto non si verifica più. (3 punti) 2.2 L'effetto Hall quantistico Con l'aiuto della quantizzazione di Bohr, l'effetto Hall quantistico può essere spiegato anche in un sistema modello. A tal fine, si consideri un sistema di elettroni a basse temperature che possono muoversi esclusivamente in un piano. Gli elettroni si trovano in un forte campo magnetico di densità di flusso costante B, orientato perpendicolarmente al piano. Quando si applica una tensione U lungo una direzione nel piano, ciò determina una corrente di intensità $I_H \sim U$ nel piano, ma perpendicolare alla tensione. A differenza dell'effetto Hall classico, la corrente di Hall $I_H$ nell'effetto Hall quantistico non è una funzione lineare dell'intensità del campo magnetico, ma può assumere solo i valori $I_H = \dfrac{k}{R_K} U$ con $k \in \mathbb{N}$. La grandezza $R_K$ è chiamata costante di von Klitzing. 2.g) La costante di von Klitzing $R_K$ è una grandezza composta da costanti fondamentali della natura. Determina un'espressione per $R_K$ che coinvolga solo la costante di Planck $h$, la carica elementare $e$ e la velocità della luce $c$. I fattori numerici possono essere posti uguali a 1. (3 punti) Le parti successive del problema mirano a illustrare il meccanismo che porta all'effetto Hall quantistico, con l'aiuto della condizione di quantizzazione di Bohr. 49ª IPhO 2018 - Problemi del 2° Turno 6 / 7 2.h) Sotto l'influenza del campo magnetico, gli elettroni nel piano si muovono su orbite circolari, le cosiddette orbite ciclotroniche. Utilizzando la condizione di quantizzazione di Bohr, determina i raggi $r_n$ delle orbite ciclotroniche quantizzate nonché i loro livelli energetici $E_n$. (3 punti) Ora si consideri un campo elettrico aggiuntivo, debole, con intensità di campo costante $E$, applicato nel piano. 2.i) Dimostra, senza tenere conto degli effetti quantistici, che le orbite ciclotroniche degli elettroni, sotto l'influenza dei campi elettrico e magnetico, compiono un moto di deriva perpendicolare ai campi elettrico e magnetico, con una velocità di deriva di modulo $v_D = \dfrac{E}{B}$. (5 punti) In seguito, si dovrà studiare la situazione mostrata nella Figura 3. Gli elettroni si muovono in un anello con raggio interno $R_1$ e raggio esterno $R_2$, con $R_2 - R_1 \ll R_1$. Tra il raggio interno e quello esterno viene applicata una tensione U. Si assuma che la tensione generi un campo elettrico radiale di intensità di campo costante E all'interno dell'anello. Perpendicolarmente all'anello è presente un campo magnetico di densità di flusso costante B. A causa del campo magnetico, gli elettroni si muovono su orbite ciclotroniche quantizzate il cui raggio si assume molto minore della distanza $R_2 - R_1$.
 
 
 <!--fig:start-->
 ![[_attachments/49_IPhO_2018_2Rd_Aufgaben_print/49_IPhO_2018_2Rd_Aufgaben_print_p6_f3.png]]
-*Annulus with cyclotron orbits*
+*Anello con orbite ciclotroniche*
 <!--fig:end-->
 
 **Topic:** [[Modern-Quantum Physics]], [[Magnetism]], [[Circuits]]
@@ -381,7 +246,7 @@ $R_2 - R_1$.
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2018 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Gravitazione e Astrofisica,object/gas,object/pipe-tube"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2018 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Gravitazione e Astrofisica,object/gas,object/pipe-tube,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -433,57 +298,24 @@ like ideal gases.
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Error Propagation (competenza)|Error Propagation]], [[Graph Linearization (competenza)|Graph Linearization]]
-**Objects:** [[Gas (object)|Gas]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Gas (object)|Gas]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1BdHA95pOUH-r_m9zIcx3D2T-b1qN4oLF/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 3 Problema sperimentale - Niente ma aria
-(cfr.
-Per un gas ideale4, l'equazione di stato, chiamata anche l'equazione generale del gas,
+Problema 3 Problema sperimentale - Nient'altro che aria (20+20 punti) Per un gas ideale4, l'equazione di stato, detta anche equazione generale dei gas,
 
 $$p V = n R T$$
 
-Stabilisce una relazione tra la pressione $p$, il volume $V$, la quantità di sostanza $n$ e la temperatura
-$T$ del gas. La quantità $R \approx 8{,}31$ J $\text{K}^{-1}\,\text{mol}^{-1}$ indica la costante universale del gas. Air
-La sua capacità di riproduzione è di circa un milione di unità. In questo problema dovete fare due esperimenti.
-con aria e determinare quindi il coefficiente di espansione del volume termico dell'aria e il
-- Presione dell'aria.
-Gli esperimenti sono destinati a essere fatti a casa. Non dovresti quindi ricorrere alla completa attrezzatura della collezione della scuola, ma ideare una configurazione sperimentale appropriata da solo.
-Oltre all'aria, puoi usare i seguenti materiali per gli esperimenti: termometri,
-vari vascelli, tubi, materiale di plug per la sigillazione dei tubi, righello, metro pieghevole
-o jointed measuring stick, adesive tape, warm and cold water, nonché altri tipici oggetti domestici. Per favore, utilizzate solo i materiali specificati. In caso contrario, una deduzione di punti può essere
-- il risultato.
-Nota generale sul problema sperimentale
-• eseguire tutti gli esperimenti in modo che i risultati siano il più accurati possibile. Si noti che il
-I risultati sono generalmente più accurati se si determinano i risultati da serie di misurazioni piuttosto che da
-- misurazioni singole.
-• Descrivere e documentare la procedura in sufficiente dettaglio in modo che ogni passo sia facile da seguire.
-In particolare, schizziare le tue configurazioni sperimentali.
-• Inoltre, stimare sensibilmente gli errori di tutti i risultati.
-3.1 Espansione del volume
-Quando un gas si riscaldano, si espandono. Per i cambiamenti $\Delta T$ della temperatura che sono piccoli rispetto al
-La temperatura iniziale $T$, il cambiamento $\Delta V$ del volume del gas a pressione costante è circa
-proporzionale a $\Delta T$ e al volume del gas $V$ a temperatura $T$. Così:
+Stabilisce una relazione tra la pressione $p$, il volume $V$, la quantità di sostanza $n$ e la temperatura $T$ del gas. La grandezza $R \approx 8{,}31$ J $\text{K}^{-1}\,\text{mol}^{-1}$ indica la costante universale dei gas. Con una buona approssimazione, l'aria può essere considerata un gas ideale. In questo problema devi eseguire due esperimenti con l'aria e, in tal modo, determinare sia il coefficiente di dilatazione termica del volume dell'aria sia la pressione dell'aria. Gli esperimenti sono pensati come esperimenti domestici. Pertanto, non dovresti ricorrere all'intera dotazione del laboratorio scolastico, ma ideare da te una disposizione sperimentale adeguata. Oltre all'aria, per gli esperimenti puoi utilizzare i seguenti materiali: termometro, vari recipienti, tubi, materiale per tappi per sigillare i tubi, righello, righello pieghevole o asta di misura articolata, nastro adesivo, acqua calda e fredda, nonché altri oggetti tipici di uso domestico. Utilizza solo i materiali specificati. In caso contrario, potranno essere decurtati dei punti. Note generali sul problema sperimentale • Esegui tutti gli esperimenti in modo che i risultati siano il più precisi possibile. Tieni presente che, in generale, i risultati sono più precisi se li determini a partire da serie di misurazioni anziché da singole misurazioni. • Descrivi e documenta la tua procedura con sufficiente dettaglio affinché ogni passaggio sia facile da seguire. In particolare, traccia uno schizzo delle tue disposizioni sperimentali. • Inoltre, stima in modo ragionevole gli errori di tutti i risultati. 3.1 Dilatazione del volume Quando un gas viene riscaldato, si espande. Per variazioni $\Delta T$ della temperatura piccole rispetto alla temperatura iniziale $T$, la variazione $\Delta V$ del volume del gas a pressione costante è approssimativamente proporzionale a $\Delta T$ e al volume del gas $V$ alla temperatura $T$. Pertanto:
 
 $$\Delta V \approx \gamma\, V\, \Delta T\ .$$
 
-Il quantity $\gamma$ è il coefficiente di espansione del volume termico, che per questo problema si può assumere di essere costante nel range
-di $\pm 20\ ^\circ\text{C}$ attorno alla temperatura ambiente.
-3. (a) Determinare sperimentalmente il coefficiente di espansione del volume termico dell'aria a temperatura ambiente. Derive an expression for the value theoretically expected for an ideal gas
-e confrontalo con il tuo risultato. (cfr.
-3.2 Presione dell'aria
-3.b) Determina sperimentalmente la pressione dell'aria e confronta il tuo valore con la pressione corrente dell'aria
-- Al sito dell'esperimento. L'ultimo è possibile ricercare su Internet o determinare con l'aiuto di
-- Un altro barometro. (cfr.
-Per l'accelerazione gravitazionale sulla Terra si può usare il valore $g = 9{,}81\ \text{m s}^{-2}$ e per la densità di
-water $\rho = 1000\ \text{kg m}^{-3}$.
-4Un gas ideale indica un modello idealizzato di concezione di un gas in cui le particelle del gas sono presunte di essere punt-like e possono muoversi liberamente separate dalle collisioni. Molti gas si rivendicano ad una buona approssimazione
-Come i gas ideali.
+La grandezza $\gamma$ è il coefficiente di dilatazione termica volumica; per questo problema, si può supporre che sia costante nell'intervallo $\pm 20\ ^\circ\text{C}$ attorno alla temperatura ambiente. 3.a) Determina sperimentalmente il coefficiente di dilatazione termica volumica dell'aria a temperatura ambiente. Deriva un'espressione per il valore teoricamente atteso per un gas ideale e confrontala con il tuo risultato. (20 punti) 3.2 Pressione dell'aria 3.b) Determina sperimentalmente la pressione dell'aria e confronta il tuo valore con la pressione atmosferica attuale nel luogo dell'esperimento. Quest'ultima puoi ricercarla su Internet oppure determinarla con l'aiuto di un altro barometro. (20 punti) Per l'accelerazione di gravità sulla Terra puoi usare il valore $g = 9{,}81\ \text{m s}^{-2}$, e per la densità dell'acqua $\rho = 1000\ \text{kg m}^{-3}$. 4 Un gas ideale indica una concezione modellistica idealizzata di un gas in cui si assume che le particelle gassose siano puntiformi e possano muoversi liberamente, al di fuori delle collisioni. Molti gas si comportano, con buona approssimazione, come gas ideali.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Error Propagation (competenza)|Error Propagation]], [[Graph Linearization (competenza)|Graph Linearization]]
-**Objects:** [[Gas (object)|Gas]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Gas (object)|Gas]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1BdHA95pOUH-r_m9zIcx3D2T-b1qN4oLF/view)

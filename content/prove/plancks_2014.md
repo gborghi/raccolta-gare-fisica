@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="PLANCKS 2014 — Utrecht — Quesito 1" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/mono,object/electron"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="PLANCKS 2014 — Utrecht — Quesito 1" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/mono,object/electron,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -65,44 +65,42 @@ with $C$ an arbitrary constant and $s$ equal to $+1$ or $-1$.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Grafene** — *Carlo Beenakker, Leiden University*
+**Grafene** — *Carlo Beenakker, Università di Leida*
 
-Il grafene è uno strato monoatomico di atomi di carbonio, disposti in un reticolo a nido d'ape. Gli elettroni di conduzione si muovono nel piano $(x, y)$ dello strato, con velocità $v = 10^6\ \mathrm{m/s}$ indipendente dalla loro energia $E$.
+Il grafene è uno strato monoatomico di atomi di carbonio disposti in una struttura reticolare a nido d'ape. Gli elettroni di conduzione si muovono nel piano $(x, y)$ dello strato, con una velocità $v = 10^6\ \mathrm{m/s}$ indipendente dalla loro energia $E$.
 
 **[1]** *2 punti* Spiega perché gli elettroni di conduzione nel grafene sono chiamati "particelle prive di massa".
 
-Poiché il reticolo a nido d'ape ha due atomi nella cella unitaria, la funzione d'onda degli elettroni di conduzione ha due componenti $\Psi_1(x, y)$ e $\Psi_2(x, y)$. Le due componenti soddisfano una coppia di equazioni d'onda quantomeccaniche accoppiate,
+Poiché la rete esagonale a nido d'ape presenta due atomi nella cella unitaria, la funzione d'onda degli elettroni di conduzione ha due componenti $\Psi_1(x, y)$ e $\Psi_2(x, y)$. Le due componenti soddisfano una coppia di equazioni d'onda quantistiche accoppiate,
 
 $$
 \begin{cases}
-U(x,y)\Psi_1(x,y) + (vp_x - ivp_y)\Psi_2(x,y) = E\Psi_1(x,y), \\
-U(x,y)\Psi_2(x,y) + (vp_x + ivp_y)\Psi_1(x,y) = E\Psi_2(x,y).
+U(x,y)\Psi_1(x,y) + (vp_x - ivp_y)\Psi_2(x,y) = E\Psi_1(x,y), \\ U(x,y)\Psi_2(x,y) + (vp_x + ivp_y)\Psi_1(x,y) = E\Psi_2(x,y).
 \end{cases}
 $$
 
-L'energia potenziale elettrica è indicata con $U(x, y)$ e $p_x = -i\hbar\,\partial/\partial x$, $p_y = -i\hbar\,\partial/\partial y$ sono le due componenti dell'operatore quantità di moto. Per un potenziale uniforme $U(x, y) \equiv U_0$ le soluzioni sono proporzionali all'onda piana $\exp(ik_x x + ik_y y)$.
+L'energia potenziale elettrica è indicata da $U(x, y)$, e $p_x = -i\hbar\,\partial/\partial x$ e $p_y = -i\hbar\,\partial/\partial y$ sono le due componenti dell'operatore della quantità di moto. Per un potenziale uniforme $U(x, y) \equiv U_0$, le soluzioni sono proporzionali all'onda piana $\exp(ik_x x + ik_y y)$.
 
-**[2]** *4 punti* Ricava, per questo caso di potenziale uniforme $U_0$, la relazione tra l'energia $E$ e le componenti del vettore d'onda $k_x, k_y$. Traccia un grafico di $E$ in funzione di $k \equiv \sqrt{k_x^2 + k_y^2}$. La singolarità in $k = 0$ è chiamata "punto conico" o "punto di Dirac", ed è una caratteristica peculiare del grafene.
+**[2]** *4 punti* Per questo caso di potenziale uniforme $U_0$, ricava la relazione tra l'energia $E$ e le componenti del vettore d'onda $k_x, k_y$. Traccia un grafico di $E$ in funzione di $k \equiv \sqrt{k_x^2 + k_y^2}$. La singolarità in $k = 0$ è chiamata "punto conico" o "punto di Dirac" ed è una caratteristica unica del grafene.
 
 <!--fig:start-->
 ![[PLANCKS_2014_p6_f1.png]]
-*Figure 1: Plot of potential $U(x)$.*
+*Figura 1: Grafico del potenziale $U(x)$.*
 <!--fig:end-->
 
-Introduciamo una barriera di potenziale $U(x)$ (vedi Figura 1). Un elettrone si muove con energia $E$ lungo l'asse $x$ verso la barriera e viene da essa riflesso con una certa probabilità $R$.
+Introduciamo una barriera di potenziale $U(x)$ (vedi Figura 1). Un elettrone si muove con energia $E$ lungo l'asse $x$ verso la barriera e viene riflesso da essa con una certa probabilità $R$.
 
-**[3]** *4 punti* Verifica questa soluzione (indipendente da $y$) dell'equazione d'onda:
+**[3]** *4 punti* Verifica questa soluzione ($y$-indipendente) dell'equazione d'onda:
 
 $$
 \begin{cases}
-\Psi_1(x) = C \exp\!\left(\dfrac{i}{v\hbar}\displaystyle\int_0^x [E - U(x')]\,dx'\right) \\
-\Psi_2(x) = s\,\Psi_1(x)
+\Psi_1(x) = C \exp\!\left(\dfrac{i}{v\hbar}\displaystyle\int_0^x [E - U(x')]\,dx'\right) \\ \Psi_2(x) = s\,\Psi_1(x)
 \end{cases}
 $$
 
-con $C$ una costante arbitraria e $s$ uguale a $+1$ o $-1$.
+con $C$ una costante arbitraria e $s$ uguale a $+1$ o a $-1$.
 
-**[4]** *3 punti* Mostra che la probabilità di riflessione $R = 0$ a qualsiasi energia, per quanto alta sia la barriera di potenziale. Questo risultato sorprendente è noto come paradosso di Klein.
+**[4]** *3 punti* Dimostrare che la probabilità di riflessione $R = 0$ è diversa da zero a qualsiasi energia, per quanto elevata sia la barriera di potenziale. Questo risultato sorprendente è noto come paradosso di Klein.
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1aZAb9ZhPsTbiZ1Skf89dY7_iV13w1ukf/view)
 **Topic:** [[Modern-Quantum Physics]], [[Electromagnetism]]
@@ -112,7 +110,7 @@ con $C$ una costante arbitraria e $s$ uguale a $+1$ o $-1$.
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="PLANCKS 2014 — Utrecht — Quesito 2" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/conservation-of-momentum,argomento/meccanica,difficolta/5,multidisciplina/mono,object/ball"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="PLANCKS 2014 — Utrecht — Quesito 2" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/conservation-of-momentum,argomento/meccanica,difficolta/5,multidisciplina/mono,object/ball,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -152,10 +150,14 @@ La catenella di Newton è un noto oggetto e dimostrazione di fisica. Di solito v
 **[1]** *5 punti* Lanciamo una singola pallina verso le altre palline ferme, e consideriamo la situazione subito dopo l'urto. Per qualsiasi numero $N$ di palline (inclusa quella lanciata) nella catenella, quante soluzioni consentono le leggi di conservazione dell'energia e della quantità di moto? Per $N = 2$ e $N = 3$ descrivere l'insieme delle soluzioni ammesse nello spazio delle velocità a $N$ dimensioni.
 
 **[2]** *5 punti* Quando effettuiamo l'esperimento per $N = 3$, osserviamo che si realizza soltanto una delle soluzioni. Quale è questa soluzione, e spiegare perché.
+**Topic:** [[Conservation of Momentum]], [[Conservation of Energy]]
+**Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Conservation Laws (metodo)|Conservation Laws]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Ball (object)|Ball]]
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="PLANCKS 2014 — Utrecht — Quesito 3" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/mono,object/electron"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="PLANCKS 2014 — Utrecht — Quesito 3" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/mono,object/electron,topic/mathematics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -200,35 +202,30 @@ $$
 
 <div class="qlang-split" data-lang="it"></div>
 
-**2DEG all'interfaccia AlGaAs-GaAs** — *Ingmar Swart, Utrecht University*
+**2DEG all'interfaccia AlGaAs-GaAs** — *Ingmar Swart, Università di Utrecht*
 
-Un gas di elettroni bidimensionale (2DEG) può esistere all'interfaccia tra semiconduttori. Un esempio in cui ciò avviene naturalmente è l'interfaccia AlGaAs-GaAs. A causa della curvatura delle bande energetiche, il profilo di energia potenziale ha la forma mostrata dalla linea tratteggiata nella Figura 3. In prima approssimazione, la regione in cui si forma il 2DEG può essere approssimata da una buca di potenziale a forma triangolare: $V(x < 0) = \infty$ e $V(x > 0) = Fx$, dove $F$ è una costante di proporzionalità che ha le dimensioni di una forza. Essa sarà dell'ordine di $10\ \frac{\mathrm{meV}}{\mathrm{nm}}$, ovvero $1\ \mathrm{pN}$. In questo caso, il problema può essere risolto analiticamente.
+Un gas di elettroni bidimensionale (2DEG) può esistere all'interfaccia tra semiconduttori. Un esempio in cui ciò si verifica naturalmente è all'interfaccia AlGaAs-GaAs. A causa della curvatura delle bande di energia, il paesaggio dell'energia potenziale ha la forma mostrata dalla linea tratteggiata nella Figura 3. Al primo ordine, l'area in cui si forma il 2DEG può essere approssimata da una buca di potenziale di forma triangolare: $V(x < 0) = \infty$ e $V(x > 0) = Fx$, dove $F$ è una costante di proporzionalità avente le dimensioni di una forza. Sarà dell'ordine di $10\ \frac{\mathrm{meV}}{\mathrm{nm}}$, oppure di $1\ \mathrm{pN}$. In questo caso, il problema può essere risolto analiticamente.
 
 <!--fig:start-->
 ![[PLANCKS_2014_p8_f1.png]]
-*Figura 3: Illustrazione schematica del paesaggio dell'energia potenziale di un'interfaccia AlGaAs-GaAs (linea tratteggiata nera). L'area in cui si forma il 2DEG può essere approssimata mediante una barriera triangolare (linea continua grigia).*
+*Figura 3: Illustrazione schematica del paesaggio dell'energia potenziale di un'interfaccia AlGaAs-GaAs (linea tratteggiata nera). L'area in cui si forma il 2DEG può essere approssimata da una barriera triangolare (linea continua grigia).*
 <!--fig:end-->
 
-Per la funzione d'onda, usa l'ansatz seguente, in cui $k$ è il vettore d'onda.
+Per la funzione d'onda, si utilizzi l'ansatz in cui $k$ è il vettore d'onda.
 
 $$
 \begin{cases}
-\psi_k(x) = x\,e^{-kx/2} & \text{For } x \geq 0 \\
-\psi_k(x) = 0 & \text{For } x < 0
+\psi_k(x) = x\,e^{-kx/2} & \text{Per } x \geq 0 \\ \psi_k(x) = 0 & \text{Per } x < 0
 \end{cases}
 $$
 
-**[1]** *10 punti* Mostra che il valore di aspettazione dell'energia dello stato fondamentale ottenuto con questo ansatz è dato da:
+**[1]** *10 punti* Dimostrare che il valore atteso dell'energia dello stato fondamentale, utilizzando questa ansatz, è dato da:
 
-$$
-E_g = 2.48 \left(\frac{\hbar^2}{2m^*}\right)^{1/3} F^{2/3}
-$$
+$$ E_g = 2.48 \left(\frac{\hbar^2}{2m^*}\right)^{1/3} F^{2/3} $$
 
-con $m^*$ la massa efficace. Il seguente integrale potrebbe esserti utile.
+con $m^*$ la massa efficace. Potrebbe esserti utile il seguente integrale.
 
-$$
-\int_0^\infty x^n e^{kx}\,dx = (-1)^n \frac{d^n}{dk^n} \int_0^\infty e^{-kx}\,dx = \frac{n!}{k^{n+1}}
-$$
+$$ \int_0^\infty x^n e^{kx}\,dx = (-1)^n \frac{d^n}{dk^n} \int_0^\infty e^{-kx}\,dx = \frac{n!}{k^{n+1}} $$
 
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1aZAb9ZhPsTbiZ1Skf89dY7_iV13w1ukf/view)
 **Topic:** [[Modern-Quantum Physics]], [[Mathematics]]
@@ -238,7 +235,7 @@ $$
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="PLANCKS 2014 — Utrecht — Quesito 4" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/nuclear-particle-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/particle-beam,object/magnet,object/nucleus"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="PLANCKS 2014 — Utrecht — Quesito 4" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/nuclear-particle-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/particle-beam,object/magnet,object/nucleus,topic/nuclear-e-particle-physics,topic/special-relativity"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -322,7 +319,7 @@ $$
 
 <!--fig:start-->
 ![[PLANCKS_2014_p9_f1.png]]
-*Figura 4: Tracce di particelle provenienti da una collisione di nuclei atomici di piombo, ricostruite dall'esperimento ALICE presso il Large Hadron Collider del CERN.*
+*Figure 4: Tracks of particles from a collision of lead atomic nuclei, reconstructed by the ALICE experiment at the CERN Large Hadron Collider.*
 <!--fig:end-->
 
 ### Particelle cariche in campi magnetici
@@ -391,7 +388,7 @@ $$
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="PLANCKS 2014 — Utrecht — Quesito 5" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/mono,object/atom,object/photon"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="PLANCKS 2014 — Utrecht — Quesito 5" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/mono,object/atom,object/photon,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -468,7 +465,7 @@ Ora, mettiamo in collegamento alcuni numeri per Rubidium-87. La frequenza di tra
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="PLANCKS 2014 — Utrecht — Quesito 6" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/mono"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="PLANCKS 2014 — Utrecht — Quesito 6" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/mono,topic/mathematics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -519,41 +516,37 @@ Hint: consider a so-called Bell pair, with two spin-1/2 particles in the state $
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Teorema di non-clonazione** — *Lieven Vandersypen, Delft University of Technology*
+**Teorema del divieto di clonazione** — *Lieven Vandersypen, Delft University of Technology*
 
-È possibile clonare le pecore, ma è possibile clonare uno stato quantistico sconosciuto?
+È possibile clonare le pecore, ma si può clonare uno stato quantistico sconosciuto?
 
-Immagina che un amico ti dia una particella nello stato $|\psi\rangle$ senza dirti quale stato ti sta consegnando. Vuoi realizzare una copia fedele di questo stato, cioè vuoi avere un'altra particella esattamente nello stesso stato. L'altra particella si trova inizialmente in uno stato $|s\rangle$ indipendente da $|\psi\rangle$.
+Immagina che un'amica ti dia una particella nello stato $|\psi\rangle$ senza dirti quale stato ti stia dando. Vuoi creare una copia fedele di questo stato, cioè vuoi avere un'altra particella con esattamente lo stesso stato. Inizialmente, l'altra particella si trova in uno stato $|s\rangle$ che è indipendente da $|\psi\rangle$.
 
-Supponi anzitutto di avere una macchina copiatrice quantistica descritta da un'evoluzione temporale unitaria $U$, che agisce nel modo seguente sulle due particelle:
+Parti anzitutto dal presupposto di avere una macchina per la copia quantistica descritta da un'evoluzione temporale unitaria $U$, la quale agisce sulle due particelle nel modo seguente:
 
-$$
-U(|\psi\rangle_1\,|s\rangle_2) = |\psi\rangle_1\,|\psi\rangle_2
-$$
+$$ U(|\psi\rangle_1\,|s\rangle_2) = |\psi\rangle_1\,|\psi\rangle_2 $$
 
-dove i pedici si riferiscono rispettivamente alla particella 1 e alla particella 2. Analogamente, se il tuo amico ti desse lo stato $|\phi\rangle$, l'azione della macchina copiatrice sarebbe
+dove gli indici pedice si riferiscono rispettivamente alla particella 1 e alla particella 2. Analogamente, se il tuo amico ti avesse dato lo stato $|\phi\rangle$, l'azione della fotocopiatrice sarebbe
 
-$$
-U(|\phi\rangle_1\,|s\rangle_2) = |\phi\rangle_1\,|\phi\rangle_2
-$$
+$$ U(|\phi\rangle_1\,|s\rangle_2) = |\phi\rangle_1\,|\phi\rangle_2 $$
 
-Nota: puoi rispondere alle domande 5 e 6 senza conoscere la risposta alle domande 1-4.
+Nota: è possibile rispondere alle domande 5 e 6 senza conoscere la risposta alle domande da 1 a 4.
 
-**[1]** *1 punto* Qual è il prodotto interno di $|\psi\rangle_1 |s\rangle_2$ e $|\phi\rangle_1 |s\rangle_2$?
+**[1]** *1 punto* Qual è il prodotto scalare di $|\psi\rangle_1 |s\rangle_2$ e $|\phi\rangle_1 |s\rangle_2$?
 
-**[2]** *1 punto* Qual è il prodotto interno di $U(|\psi\rangle_1 |s\rangle_2)$ e $U(|\phi\rangle_1 |s\rangle_2)$?
+**[2]** *1 punto* Qual è il prodotto scalare di $U(|\psi\rangle_1 |s\rangle_2)$ e $U(|\phi\rangle_1 |s\rangle_2)$?
 
-Dalle uguaglianze precedenti, è chiaro che i prodotti interni delle domande 1 e 2 devono essere uguali.
+Dalle uguaglianze sopra riportate, è chiaro che i prodotti scalari delle domande 1 e 2 devono essere uguali.
 
 **[3]** *2 punti* Quali vincoli impone questo su $|\psi\rangle$ e $|\phi\rangle$?
 
-**[4]** *2 punti* Quali sono le implicazioni per la clonazione di stati quantistici sconosciuti?
+**[4]** *2 punti* Quali sono le implicazioni per il clonaggio di stati quantistici sconosciuti?
 
-**[5]** *3 punti* Possiamo anche provare a clonare gli stati usando processi non unitari, incluse le misure. La prima idea che viene in mente è misurare lo stato della particella che vogliamo clonare, e poi preparare molte altre particelle in quello stesso stato. Considerando particelle di spin-1/2, dimostra che questo funziona, oppure argomenta perché non funziona.
+**[5]** *3 punti* Possiamo anche provare a clonare gli stati utilizzando processi non unitari, incluse le misurazioni. La prima idea che viene in mente è misurare lo stato della particella che vogliamo clonare e poi preparare molte altre particelle nello stesso stato. Considerando particelle a spin 1/2, dimostra che questo metodo funziona oppure argomenta perché non funziona.
 
-**[6]** *1 punto* Dimostra che se la clonazione quantistica fosse possibile, sarebbe possibile comunicare più velocemente della luce.
+**[6]** *1 punto* Dimostra che, se la clonazione quantistica fosse possibile, sarebbe possibile comunicare più velocemente della luce.
 
-Suggerimento: considera una cosiddetta coppia di Bell, con due particelle di spin-1/2 nello stato $(|\!\uparrow\downarrow\rangle - |\!\downarrow\uparrow\rangle)/\sqrt{2}$. Alice (sulla Terra) possiede una delle particelle e Bob (su un pianeta a molti anni luce di distanza) l'altra.
+Suggerimento: si consideri una cosiddetta coppia di Bell, con due particelle di spin-1/2 nello stato $(|\!\uparrow\downarrow\rangle - |\!\downarrow\uparrow\rangle)/\sqrt{2}$. Alice (sulla Terra) possiede una delle particelle, e Bob (su un pianeta distante anni luce) l'altra.
 
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1aZAb9ZhPsTbiZ1Skf89dY7_iV13w1ukf/view)
 **Topic:** [[Modern-Quantum Physics]], [[Mathematics]]
@@ -563,7 +556,7 @@ Suggerimento: considera una cosiddetta coppia di Bell, con due particelle di spi
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="PLANCKS 2014 — Utrecht — Quesito 7" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/mathematics,argomento/metodi-trasversali,difficolta/5,multidisciplina/multi"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="PLANCKS 2014 — Utrecht — Quesito 7" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/mathematics,argomento/metodi-trasversali,difficolta/5,multidisciplina/multi,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -607,34 +600,32 @@ and the recursion found under part **[1]** to derive an equation that $P(x)$ mus
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Collegare i puntini**  *Henk Blöte, Università di Leida*
+**Collegare i puntini** — *Henk Blöte, Università di Leida*
 
-Alcuni problemi bidimensionali nella fisica statistica, come un sistema di polimeri, e i modelli Ising, XY e Heisenberg, possono essere formulati in termini di somma su tutte le configurazioni di cicli non intersezionati in un piano. Nell'esame di questi modelli di loop si presenta il seguente problema.
+Alcuni problemi bidimensionali della fisica statistica, come un sistema di polimeri e i modelli di Ising, XY e Heisenberg, possono essere formulati in termini di una somma su tutte le configurazioni di loop non intersecanti nel piano. Nello studio di questi modelli a loop, sorge il seguente problema.
 
 <!--fig:start-->
 ![[PLANCKS_2014_p14_f1.png]]
-*Figura 5: Un esempio di cicli non incrociati in un piano.*
+*Figura 5: Un esempio di cicli non incidenti in un piano.*
 <!--fig:end-->
 
-Considerate un cerchio, con $2n$ punti sulla sua circonferenza. Questi punti sono collegati da linee non intersezionate $n$ all'interno del cerchio. Ogni punto è collegato a un altro punto. Vedi un esempio nella Figura 5.
+Si consideri un cerchio, con $2n$ punti sulla sua circonferenza. Questi punti sono collegati da $n$ segmenti non incidenti *all'interno* del cerchio. Ogni punto è collegato a esattamente un altro punto. Si veda un esempio nella Figura 5.
 
-Il problema è ora quello di derivare il numero di modi in cui questi punti $2n$ possono essere collegati in coppia. Ovviamente, per $n = 1$ abbiamo 2 punti, che possono essere collegati tra loro, quindi $c_1 = 1$. Per $n = 2$ si hanno 4 punti e $c_2 = 2$. Il punto 1 può essere collegato al punto 2 o al punto 4. Non è consentito collegare il punto 1 al punto 3, poiché interseca la linea tra i punti 2 e 4. I punti sono numerati in senso orario. Utilizziamo la notazione $c_0 = 1$.
+Ora il problema consiste nel ricavare il numero di modi in cui questi $2n$ punti possono essere collegati a coppie. Ovviamente, per $n = 1$ abbiamo 2 punti, che possono essere collegati tra loro solo in un modo, quindi $c_1 = 1$. Per $n = 2$ si hanno 4 punti, e $c_2 = 2$. Nello specifico, il punto 1 può essere collegato al punto 2 o al punto 4. Il collegamento del punto 1 al punto 3 non è consentito, poiché interseca la retta che congiunge i punti 2 e 4. I punti sono numerati in senso orario. Utilizziamo la notazione $c_0 = 1$.
 
-**[1]** *2 punti* Deve esserci una linea che collega il punto 1 al punto $2n$. I punti rimanenti sono divisi in due gruppi con questa linea. Su questa base, scrivere una formula di ricorrenza per $c_n$ per $n$ generale.
+**[1]** *2 punti* Sia data una retta che congiunge il punto 1 al punto $2n$. I punti rimanenti vengono suddivisi in due gruppi da questa retta. Sulla base di ciò, scrivi una formula di ricorrenza per $c_n$ nel caso generale di $n$.
 
-**[2]** *2 punti* Utilizzare la definizione della cosiddetta funzione di generazione
+**[2]** *2 punti* Utilizzare la definizione della cosiddetta funzione generatrice
 
-$$
-P(x) = \sum_{k=0}^{\infty} c_k x^k
-$$
+$$ P(x) = \sum_{k=0}^{\infty} c_k x^k $$
 
-e la ricorsione trovata nella parte **[1]** per derivare un'equazione che $P(x)$ deve soddisfare. Risolvi questa equazione, che dà $P(x)$ come funzione esplicita di $x$.
+e la ricorsione trovata nella parte **[1]** per ricavare un'equazione che $P(x)$ deve soddisfare. Risolvi questa equazione, che fornisce $P(x)$ come funzione esplicita di $x$.
 
-**[3]** *2 punti* Usando questa soluzione, ottenere i primi termini nell'espansione Taylor di $xP(x) = \sum_k a_k x^k$. Derivare il rapporto $a_k/a_{k-1}$ per $k$ generale. Scrivere il rapporto simile $c_n/c_{n-1}$ come funzione di $n$.
+**[3]** *2 punti* Utilizzando questa soluzione, si ottengano i primi termini dello sviluppo di Taylor di $xP(x) = \sum_k a_k x^k$. Si ricavi il rapporto $a_k/a_{k-1}$ per un generico $k$. Si scriva il rapporto analogo $c_n/c_{n-1}$ come funzione di $n$.
 
-**[4]** *2 punti* Indicare $c_n$ come funzione esplicita di $n$.
+**[4]** *2 punti* Esprimi $c_n$ come funzione esplicita di $n$.
 
-**[5]** *2 punti* Il corrispondente contributo $\Delta S$ all'entropia di un sistema è $\Delta S = k_B \ln(c_n)$ dove $k_B$ è la costante di Boltzmann. Come $\Delta S$, in ordine di primo piano, dipende da $n$ nel limite di grande $n$?
+**[5]** *2 punti* Il contributo corrispondente $\Delta S$ all'entropia di un sistema è $\Delta S = k_B \ln(c_n)$, dove $k_B$ è la costante di Boltzmann. Come dipende, all'ordine principale, $\Delta S$ da $n$ nel limite di grandi $n$?
 
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1aZAb9ZhPsTbiZ1Skf89dY7_iV13w1ukf/view)
 **Topic:** [[Mathematics]], [[Thermodynamics]]
@@ -644,7 +635,7 @@ e la ricorsione trovata nella parte **[1]** per derivare un'equazione che $P(x)$
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="PLANCKS 2014 — Utrecht — Quesito 8" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/earth-and-environmental-science,argomento/scienze-della-terra,difficolta/5,multidisciplina/multi"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="PLANCKS 2014 — Utrecht — Quesito 8" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/earth-and-environmental-science,argomento/scienze-della-terra,difficolta/5,multidisciplina/multi,topic/earth-e-environmental-science,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -727,7 +718,7 @@ Come cambia questa sensibilità quando le temperature scendono e il fronte del g
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="PLANCKS 2014 — Utrecht — Quesito 9" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/astrophysics,argomento/gravitazione-e-astrofisica,difficolta/5,multidisciplina/mono,object/planet,object/star"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="PLANCKS 2014 — Utrecht — Quesito 9" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/astrophysics,argomento/gravitazione-e-astrofisica,difficolta/5,multidisciplina/mono,object/planet,object/star,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -764,26 +755,26 @@ To tackle this problem, I need to tell you what I mean by a "true" solar day: it
 
 <div class="qlang-split" data-lang="it"></div>
 
-**24 ore al giorno  sono presenti?**  * Gerhard Blab, Università di Utrecht*
+**24 ore in un giorno – esistono?** — *Gerhard Blab, Università di Utrecht*
 
-Sappiamo tutti che ci sono 24 ore al giorno. Se si guarda più da vicino, si scopre che non è proprio così: un vero giorno solare alla fine di dicembre è fino a mezzo minuto più lungo delle 24 ore previste, mentre a metà settembre ci mancano tutti 20 secondi! Solo una giornata solare "media" misura la regolazione di 24 ore.
+Sappiamo tutti che in un giorno ci sono 24 ore. Se osserviamo più da vicino, scopriamo che non è del tutto corretto: un vero giorno solare alla fine di dicembre può essere lungo fino a mezzo minuto in più rispetto alle attese 24 ore, mentre a metà settembre siamo tutti svantaggiati di 20 secondi! Solo facendo la media su un anno, un giorno solare "medio" misura le consuete 24 ore.
 
 <!--fig:start-->
 ![[PLANCKS_2014_p18_f1.png]]
-*Figura 7: posizione del sole alle 12:00 mezzogiorno GMT osservata presso l'Osservatorio Reale di Greenwich, Regno Unito (lat $51.5^\circ$N, lungo $0^\circ$W); l'ultimo perihelione della Terra (147 Gm) si è verificato il 4 gennaio 2014, e il suo prossimo aphelione (152 Gm) sarà il 4 luglio.*
+*Figura 7: Posizione del Sole alle 12:00 di mezzogiorno GMT, così come appare all'Osservatorio Reale di Greenwich, nel Regno Unito (latitudine $51.5^\circ$N, longitudine $0^\circ$W); l'ultimo perielio della Terra (147 Gm) si è verificato il 4 gennaio 2014, e il suo prossimo afelio (152 Gm) avverrà il 4 luglio.*
 <!--fig:end-->
 
-Per affrontare questo problema, devo dirvi cosa intendo con un "vero" giorno solare: è l'ora tra due mezzogiorno locali, cioè i momenti in cui la vostra ombra punta esattamente a nord (o a sud, se siete in Australia).
+Per affrontare questo problema, devo spiegarti cosa intendo per "giorno solare" vero: è l'intervallo di tempo tra due mezzogiorni locali, cioè i momenti in cui la tua ombra punterà esattamente a nord (o a sud, se ti trovi in Australia).
 
-**[1]** *3 punti* Argomenti e schizzi di come il movimento orbitale della Terra attorno al Sole porta a un giorno solare medio che è più lungo della rotazione della Terra, e mostrare che questa differenza dovrebbe effettivamente essere nell'ordine di 4 minuti. Assicurati di indicare chiaramente le direzioni di rotazione!
+**[1]** *3 punti* Argomenta e schizza come il moto orbitale della Terra attorno al Sole porti a un giorno solare medio più lungo della rotazione terrestre, e dimostra che questa differenza dovrebbe effettivamente essere dell'ordine dei 4 minuti. Assicurati di indicare chiaramente le direzioni di rotazione!
 
-**[2]** *3 punti* La figura 7 mostra un "Analemma", una cifra ottenuta tracciando la posizione del sole ogni 24 ore nel corso di un anno. In esso si può ritrovare il cambiamento stagionale dell'altitudine, così come la compensazione tra la nostra "giornata solare media" di 24 ore e l'ora solare vera. Utilizzare la figura per stimare le quattro volte in un anno in cui un giorno è effettivamente di circa 24 ore di lunghezza e tracciare il compensazione in funzione della data (asse y: compensazione in minuti; asse x: mesi). Questa rappresentazione è anche chiamata "equazione del tempo".
+**[2]** *3 punti* La Figura 7 mostra un "analemma", una figura ottenuta tracciando la posizione del Sole ogni 24 ore nel corso di un anno. In essa si può riscontrare il cambiamento stagionale dell'altitudine, nonché lo scostamento tra il nostro "giorno solare medio" di 24 ore e il tempo solare vero. Utilizzare la figura per stimare i quattro momenti dell'anno in cui un giorno è effettivamente prossimo alle 24 ore, e tracciare lo scostamento in funzione della data (asse y: scostamento in minuti; asse x: mesi). Questa rappresentazione è anche detta "equazione del tempo".
 
-**[3]** *4 punti* L'equazione del tempo è causata da due effetti diversi, entrambi comparabili in magnitudine: l'escentricità dell'orbita terrestre e l'inclinazione ("inclinazione") del suo asse. Spiegate come questi due effetti influenzino la durata di un vero giorno solare durante un anno e descrivete il loro contributo indipendente all'equazione del tempo.
+**[3]** *4 punti* L'equazione del tempo è causata da due effetti diversi, entrambi comparabili per entità: l'eccentricità dell'orbita terrestre e l'inclinazione ("tilt") del suo asse. Spiega in che modo questi due effetti influenzano la durata di un giorno solare vero nel corso di un anno, e traccia uno schizzo dei loro contributi indipendenti all'equazione del tempo.
 
 <!--fig:start-->
 ![[PLANCKS_2014_p19_f1.png]]
-*Figura 8: Tilt dell'asse (Obliquità) della Terra.*
+*Figura 8: Inclinazione dell'asse terrestre (obliquità).*
 <!--fig:end-->
 
 **Fonte:** [Testo (PDF) — p.18](https://drive.google.com/file/d/1aZAb9ZhPsTbiZ1Skf89dY7_iV13w1ukf/view)
@@ -794,7 +785,7 @@ Per affrontare questo problema, devo dirvi cosa intendo con un "vero" giorno sol
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="PLANCKS 2014 — Utrecht — Quesito 10" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/magnetism,argomento/elettromagnetismo,difficolta/5,multidisciplina/multi"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="PLANCKS 2014 — Utrecht — Quesito 10" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/magnetism,argomento/elettromagnetismo,difficolta/5,multidisciplina/multi,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -881,77 +872,60 @@ $$
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Interazioni di Dzyaloshinskii-Moriya e skyrmioni** — *Rembert Duine, Utrecht University*
+**Interazioni di Dzyaloshinskii-Moriya e skyrmioni** — *Rembert Duine, Università di Utrecht*
 
 <!--fig:start-->
 ![[PLANCKS_2014_p20_f1.png]]
 *Figura 9: Esempio di skyrmion magnetico. La magnetizzazione punta verso l'alto nel nucleo dello skyrmion e verso il basso allontanandosi dal nucleo.*
 <!--fig:end-->
 
-Un materiale ferromagnetico ben al di sotto della sua temperatura critica è caratterizzato da una direzione di magnetizzazione $\mathbf{m}(\mathbf{x})$ (un versore) che può, in generale, essere funzione della posizione tridimensionale $\mathbf{x}$. Per i ferromagneti ordinari, l'energia è data da
+Un materiale ferromagnetico ben al di sotto della sua temperatura critica è caratterizzato da una direzione di magnetizzazione $\mathbf{m}(\mathbf{x})$ (un vettore unitario) che, in generale, può essere funzione della posizione tridimensionale $\mathbf{x}$. Per i ferromagneti ordinari, l'energia è data da
 
-$$
-E[\,\mathbf{m}] = \int d\mathbf{x}\left[-\frac{J}{2}\mathbf{m}(\mathbf{x}) \cdot \nabla^2 \mathbf{m}(\mathbf{x})\right]
-$$
+$$ E[\,\mathbf{m}] = \int d\mathbf{x}\left[-\frac{J}{2}\mathbf{m}(\mathbf{x}) \cdot \nabla^2 \mathbf{m}(\mathbf{x})\right] $$
 
-dove $J > 0$ è la cosiddetta rigidità di spin.
+dove $J > 0$ è la cosiddetta rigidità di torsione.
 
-**[1]** *2 punti* Fornisci la configurazione di $\mathbf{m}(\mathbf{x})$ con l'energia più bassa.
+**[1]** *2 punti* Indica la configurazione di $\mathbf{m}(\mathbf{x})$ con l'energia più bassa.
 
-In certi ferromagneti (più precisamente, nei ferromagneti privi di simmetria di inversione) ci sono termini aggiuntivi nell'energia, chiamati interazioni di Dzyaloshinskii-Moriya. Una possibilità è un termine della forma $\mathbf{m} \cdot \nabla \times \mathbf{m}$, cosicché l'energia diventa
+In alcuni ferromagneti (per essere più precisi, nei ferromagneti privi di simmetria di inversione) compaiono termini aggiuntivi nell'energia, detti interazioni di Dzyaloshinskii-Moriya. Una possibilità è un termine della forma $\mathbf{m} \cdot \nabla \times \mathbf{m}$, cosicché l'energia ora risulti
 
-$$
-E[\mathbf{m}] = \int d\mathbf{x}\left[-\frac{J}{2}\mathbf{m}(\mathbf{x}) \cdot \nabla^2 \mathbf{m}(\mathbf{x}) + \frac{D}{2}\mathbf{m}(\mathbf{x}) \cdot (\nabla \times \mathbf{m}(\mathbf{x}))\right]
-$$
+$$ E[\mathbf{m}] = \int d\mathbf{x}\left[-\frac{J}{2}\mathbf{m}(\mathbf{x}) \cdot \nabla^2 \mathbf{m}(\mathbf{x}) + \frac{D}{2}\mathbf{m}(\mathbf{x}) \cdot (\nabla \times \mathbf{m}(\mathbf{x}))\right] $$
 
-con $D > 0$ una costante.
+con $D > 0$ costante.
 
-**[2]** *2 punti* Ricava le equazioni di Euler-Lagrange per $\mathbf{m}(\mathbf{x})$ minimizzando questo funzionale dell'energia, e mostra che si ottiene
+**[2]** *2 punti* Deriva le equazioni di Euler-Lagrange per $\mathbf{m}(\mathbf{x})$ minimizzando questo funzionale di energia, e dimostra di ottenere
 
-$$
-J\nabla^2 \mathbf{m}(\mathbf{x}) = D\nabla \times \mathbf{m}(\mathbf{x})
-$$
+$$ J\nabla^2 \mathbf{m}(\mathbf{x}) = D\nabla \times \mathbf{m}(\mathbf{x}) $$
 
-Mostra che una possibile soluzione di questa equazione è una cosiddetta spirale di spin:
+Dimostrare che una possibile soluzione di questa equazione è una cosiddetta spirale di spin:
 
-$$
-\mathbf{m}(\mathbf{x}) = \cos(qx)\hat{y} + \sin(qx)\hat{z}
-$$
+$$ \mathbf{m}(\mathbf{x}) = \cos(qx)\hat{y} + \sin(qx)\hat{z} $$
 
 e determina $q$.
 
-Altri esempi di configurazioni a bassa energia sono i cosiddetti skyrmioni (vedi Figura 9) per i quali la magnetizzazione dipende solo dalle coordinate nel $x - y - $piano, cioè $\mathbf{m}(\mathbf{x}) = \mathbf{m}(x, y)$. Gli skyrmioni corrispondono a eccitazioni in cui la magnetizzazione è verso l'alto (o verso il basso) in una certa posizione (la posizione dello skyrmione), mentre è verso il basso (o verso l'alto) lontano da questa posizione. Per gli skyrmioni il cosiddetto numero di avvolgimento $W$ è uguale a $+1$ (oppure $-1$ per gli anti-skyrmioni). Questo numero di avvolgimento è definito da
+Altri esempi di configurazioni a bassa energia sono i cosiddetti skyrmioni (vedi Figura 9), per i quali la magnetizzazione dipende solo dalle coordinate nel piano $x - y - $, cioè $\mathbf{m}(\mathbf{x}) = \mathbf{m}(x, y)$. Gli skyrmioni corrispondono a eccitazioni in cui la magnetizzazione è rivolta verso l'alto (o verso il basso) in una certa posizione (la posizione dello skyrmione), mentre è rivolta verso il basso (o verso l'alto) al di fuori di tale posizione. Per gli skyrmioni, il cosiddetto numero di avvolgimento $W$ è uguale a $+1$ (o a $-1$ per gli anti-skyrmioni). Questo numero di avvolgimento è definito da
 
-$$
-W = \int \frac{dx\,dy}{(4\pi)} \mathbf{m} \cdot \left(\frac{\partial \mathbf{m}}{\partial x} \times \frac{\partial \mathbf{m}}{\partial y}\right)
-$$
+$$ W = \int \frac{dx\,dy}{(4\pi)} \mathbf{m} \cdot \left(\frac{\partial \mathbf{m}}{\partial x} \times \frac{\partial \mathbf{m}}{\partial y}\right) $$
 
-**[3]** *3 punti* Mostra che questo numero di avvolgimento è un intero.
-(Ciò significa che evoluzioni regolari della magnetizzazione non possono portare a variazioni del numero di avvolgimento, cosicché gli skyrmioni sono ciò che viene chiamato "topologicamente protetto").
+**[3]** *3 punti* Dimostra che questo numero di avvolgimento è un numero intero. (Ciò significa che le evoluzioni lisce della magnetizzazione non possono portare a variazioni del numero di avvolgimento, cosicché gli skyrmioni sono ciò che viene definito "protetto topologicamente").
 
-Suggerimento: un approccio consiste nel parametrizzare il versore $\mathbf{m}$ in termini degli angoli $\theta(\rho, \phi)$ e $\varphi(\rho, \phi)$ secondo $\mathbf{m} = (\sin(\theta)\cos(\varphi), \sin(\theta)\sin(\varphi), \cos(\theta))$. Questi angoli dipendono dalle coordinate polari $(\rho, \phi)$ nel piano. Riscrivi il numero di avvolgimento in termini di $\rho$ e $\phi$. Valutalo per gli skyrmioni per i quali $\rho$ dipende solo da $\phi$.
+Suggerimento: un approccio consiste nel parametrizzare il vettore unitario $\mathbf{m}$ in funzione degli angoli $\theta(\rho, \phi)$ e $\varphi(\rho, \phi)$ secondo $\mathbf{m} = (\sin(\theta)\cos(\varphi), \sin(\theta)\sin(\varphi), \cos(\theta))$. Questi angoli dipendono dalle coordinate polari $(\rho, \phi)$ nel piano. Riscrivi il numero di avvolgimento in termini di $\rho$ e $\phi$. Valuta questo per gli skyrmion per cui $\rho$ dipende solo da $\phi$.
 
-Un possibile ansatz per la descrizione di uno skyrmione è assumere
+Un possibile approccio per la descrizione di uno skyrmion è supporre
 
-$$
-\mathbf{m} = \sin\theta(\rho)\hat{\rho} + \cos\theta(\rho)\hat{z}
-$$
+$$ \mathbf{m} = \sin\theta(\rho)\hat{\rho} + \cos\theta(\rho)\hat{z} $$
 
 dove $(\rho, \phi, z)$ sono coordinate cilindriche.
 
-**[4]** *3 punti* Ricava l'equazione del moto per $\theta(\rho)$, partendo dall'energia che include un campo nella direzione $z$, cioè partendo da
+**[4]** *3 punti* Deriva l'equazione del moto per $\theta(\rho)$, partendo dall'energia che include un campo nella direzione $z$, cioè partendo da
 
-$$
-E[\mathbf{m}] = \int d\mathbf{x}\left[-\frac{J}{2}\mathbf{m}(\mathbf{x}) \cdot \nabla^2 \mathbf{m}(\mathbf{x}) + \frac{D}{2}\mathbf{m}(\mathbf{x}) \cdot (\nabla \times \mathbf{m}(\mathbf{x})) - B\mathbf{m}(\mathbf{x}) \cdot \hat{z}\right]
-$$
+$$ E[\mathbf{m}] = \int d\mathbf{x}\left[-\frac{J}{2}\mathbf{m}(\mathbf{x}) \cdot \nabla^2 \mathbf{m}(\mathbf{x}) + \frac{D}{2}\mathbf{m}(\mathbf{x}) \cdot (\nabla \times \mathbf{m}(\mathbf{x})) - B\mathbf{m}(\mathbf{x}) \cdot \hat{z}\right] $$
 
-dove $B$ è il modulo del campo in unità appropriate.
+dove $B$ è l'ampiezza del campo nelle unità appropriate.
 
-Potrebbe esserti utile il laplaciano cilindrico
+Potresti trovare utile il laplaciano cilindrico.
 
-$$
-\nabla^2 = \frac{\partial^2 f}{\partial r^2} + \frac{1}{r}\frac{\partial f}{\partial r} + \frac{1}{r^2}\frac{\partial^2 f}{\partial \theta^2} + \frac{\partial^2 f}{\partial z^2}
-$$
+$$ \nabla^2 = \frac{\partial^2 f}{\partial r^2} + \frac{1}{r}\frac{\partial f}{\partial r} + \frac{1}{r^2}\frac{\partial^2 f}{\partial \theta^2} + \frac{\partial^2 f}{\partial z^2} $$
 
 **Fonte:** [Testo (PDF) — p.20](https://drive.google.com/file/d/1aZAb9ZhPsTbiZ1Skf89dY7_iV13w1ukf/view)
 **Topic:** [[Magnetism]], [[Modern-Quantum Physics]]

@@ -55,13 +55,13 @@ The Nobel Prize in Physics for 2019 was awarded to the Swiss astronomers M. Majo
 
 **Problema 1 (10,0 punti)**
 
-*Prova teorica – 2 febbraio 2023 (XIX IZhO).*
+*Gara teorica — 2 febbraio 2023 (XIX IZhO).*
 
 Questo problema è composto da tre parti indipendenti.
 
 ### Problema 1.1 (4,0 punti)
 
-Una mole di un gas monatomico ideale, situato all’interno di un cilindro sotto un pistone, viene riscaldata in modo quasi statico dalla temperatura $T_1 = 300\ \text{K}$ a $T_2 = 600\ \text{K}$, e il suo volume varia in modo tale che la dipendenza della capacità termica $C$ del gas rispetto alla sua temperatura assuma la forma indicata nella figura sottostante. Calcolare il lavoro compiuto sul gas dallo stato in cui il grafico del suo volume in funzione della temperatura raggiunge un massimo locale, fino allo stato in cui lo stesso grafico raggiunge un minimo locale. Esprimere la risposta in joule, assumendo che $R = 8{,}31\ \text{J/K}$ sia la costante universale dei gas.
+Una mole di un gas ideale monatomico, contenuta nel cilindro sotto il pistone, viene riscaldata in modo quasi statico dalla temperatura $T_1 = 300\ \text{K}$ alla temperatura $T_2 = 600\ \text{K}$, con una variazione del volume tale che la dipendenza della capacità termica $C$ del gas dalla sua temperatura abbia la forma mostrata nella figura sottostante. Determinare il lavoro compiuto sul gas dallo stato in cui il grafico del volume in funzione della temperatura raggiunge un massimo locale, fino allo stato in cui lo stesso grafico raggiunge un minimo locale. Esprimere la risposta in joule supponendo che $R = 8.31\ \text{J/K}$ sia la costante dei gas universale.
 
 ![[IZhO-2023-PhysTheory_2023_p2_f1.png]]
 
@@ -69,15 +69,20 @@ Una mole di un gas monatomico ideale, situato all’interno di un cilindro sotto
 
 ![[IZhO-2023-PhysTheory_2023_p2_f2.png]]
 
-La figura a destra mostra un circuito a ponte in corrente alternata. La resistenza $R_1 = 2{,}5\ \text{k}\Omega$, l’induttanza $L = 1\ \text{H}$ e la resistenza dell’induttanza $r_L = 1\ \Omega$ sono tutte note. Alla frequenza della tensione sinusoidale alternata $\nu = 100\ \text{Hz}$, il ponte raggiunge l’equilibrio quando $R_2 = 800\ \Omega$. Si scopre che, quando la frequenza della corrente alternata viene raddoppiata, l’equilibrio del ponte non viene alterato. Determinare la resistenza di dispersione $r_C$ del condensatore e la sua capacità $C$.
+La figura a destra mostra un circuito a ponte in corrente alternata. La resistenza $R_1 = 2.5\ \text{k}\Omega$, l'induttanza $L = 1\ \text{H}$ e la resistenza dell'induttanza $r_L = 1\ \Omega$ sono tutte note. Alla frequenza della tensione sinusoidale alternata $\nu = 100\ \text{Hz}$, l'equilibrio del ponte si verifica a $R_2 = 800\ \Omega$. Risulta che, quando la frequenza della corrente alternata viene raddoppiata, l'equilibrio del ponte non viene alterato. Determinare la resistenza di dispersione $r_C$ del condensatore e la sua capacità $C$.
 
 ### Problema 1.3 (4,0 punti)
 
-Il Premio Nobel per la Fisica del 2019 è stato assegnato agli astronomi svizzeri M. Major e D. Quelo per la scoperta di pianeti satelliti non luminosi (esopianeti) in orbita attorno a stelle. Consideriamo il pianeta Giove nel nostro sistema solare come un esopianeta attorno al Sole. Il periodo orbitale di Giove è $T_J = 11{,}9$ anni e la sua massa è $M_J = 1{,}90\cdot10^{27}\ \text{kg}$, mentre la massa del Sole è $M_S = 1{,}99\cdot10^{30}\ \text{kg}$. Si conosce inoltre la velocità della Terra sulla sua orbita, $v_E = 29{,}8\ \text{km/s}$, e si assume che tutte le orbite dei pianeti siano circolari. Si supponga che un’osservazione venga effettuata da uno spettrometro situato lontano, fuori dal sistema solare, con l’osservatore nel piano di movimento del sistema Sole-Giove. Determinare la risoluzione minima dello spettrometro $R_{min}$, necessaria per rilevare con certezza la presenza dell’esopianeta Giove vicino al Sole. Si consideri che la velocità della luce sia $c = 2{,}99\cdot10^{8}\ \text{m/s}$.
+Il Premio Nobel per la Fisica 2019 è stato assegnato agli astronomi svizzeri M. Major e D. Quelo per la scoperta di pianeti satelliti non luminosi (esopianeti) in orbita attorno alle stelle. Si consideri il pianeta Giove nel nostro Sistema Solare come un esopianeta del Sole. Il periodo orbitale di Giove è di $T_J = 11.9$ anni con una massa di $M_J = 1.90\cdot10^{27}\ \text{kg}$, mentre la massa del Sole è pari a $M_S = 1.99\cdot10^{30}\ \text{kg}$. Si consideri inoltre nota la velocità della Terra sulla sua orbita, $v_E = 29.8\ \text{km/s}$, e si supponga che le orbite di tutti i pianeti siano circolari. Si supponga che un'osservazione venga effettuata da uno spettrometro situato a grande distanza, al di fuori del Sistema Solare, in modo che l'osservatore si trovi nel piano di moto del sistema Sole-Giove. Si determini la risoluzione minima dello spettrometro $R_{min}$ che consenta di rilevare con certezza la presenza del massiccio esopianeta Giove vicino al Sole. Si consideri la velocità della luce pari a $c = 2.99\cdot10^{8}\ \text{m/s}$.
 
-*Nota*: La risoluzione di uno spettrometro è la sua capacità di distinguere due linee spettrali vicine tra loro, e viene caratterizzata da un parametro adimensionale $R = \lambda/\Delta\lambda$, dove $\Delta\lambda$ indica la minima differenza di lunghezza d’onda tra due linee che lo strumento riesce comunque a registrare separatamente, mentre $\lambda$ rappresenta la lunghezza d’onda media di queste due linee distinguibili.
+*Nota*: La risoluzione di uno spettrometro è la sua capacità di distinguere due righe spettrali molto vicine tra loro; tale capacità è caratterizzata da un parametro adimensionale $R = \lambda/\Delta\lambda$, dove $\Delta\lambda$ indica la minima differenza tra le lunghezze d'onda di due righe che lo strumento registra comunque come separate, e $\lambda$ rappresenta la lunghezza d'onda media di quelle due righe risolvibili.
 
 %% Kepler: punteggi come stampati (4.0 + 3.0 + 4.0 per un problema da 10.0 punti); «D. Quelo» come stampato. %%
+
+**Topic:** [[Thermodynamics]], [[Circuits]], [[Gravitation]]
+**Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Risposta:** **1.1) il volume ha un massimo locale a T = 350 K e un minimo locale a T = 500 K; il lavoro compiuto sul gas tra i due stati è A = (1/4)·R·|T_max − T_min| = 312 J · 1.2) C = L/(R₁R₂) = 0.5 μF, r_C = R₁R₂/r_L = 2 MΩ · 1.3) R_min = (M_S/M_J)·(T_J/T_E)^(1/3)·c/(2v_E) = 1.20·10⁷**
 
 
 
@@ -157,63 +162,68 @@ Let us approximate the harmonic law of the plate motion by a piecewise linear fu
 
 **Problema 2. Accelerazione di Fermi (10,0 punti)**
 
-I raggi cosmici contengono particelle ad energia estremamente elevata. Un possibile meccanismo per la formazione di tali particelle è chiamato accelerazione di Fermi.
+I raggi cosmici contengono particelle con energia estremamente elevata. Un possibile meccanismo per la comparsa di tali particelle è chiamato accelerazione di Fermi.
 
-L’accelerazione di Fermi è un processo stocastico attraverso il quale le particelle cariche subiscono un aumento di velocità quando vengono ripetutamente riflesse, solitamente da specchi magnetici. In questo problema esamineremo le principali idee alla base di questo fenomeno, a prima vista paradossale.
+L'accelerazione di Fermi è un meccanismo stocastico di accelerazione che le particelle cariche subiscono quando vengono riflesse ripetutamente, di solito da specchi magnetici. In questo problema, consideriamo le idee principali alla base di questo fenomeno, a prima vista paradossale.
 
-### Perché le auto che vengono incontro sono più di quelle che sorpassano?
+### Perché ci sono più auto in senso opposto che auto che sorpassano?
 
-Su un’autostrada con tre corsie ***A, B, C***, le automobili si muovono a velocità costante nella stessa direzione: lungo la corsia centrale ***B***, un’automobile viaggia a una velocità di $v = 90\ \text{km/h}$; le automobili sulla corsia ***A*** viaggiano a velocità $v - \Delta v = 80\ \text{km/h}$; quelle sulla corsia ***C*** viaggiano a velocità $v + \Delta v = 100\ \text{km/h}$. La distanza tra le automobili è la stessa su entrambe le corsie ***A*** e C, e il numero di automobili per unità di lunghezza di corsia è $n = 5{,}0\ \text{km}^{-1}$ in entrambi i casi.
+Su un'autostrada con tre corsie ***A, B, C***, le automobili si muovono a velocità costante in un'unica direzione: lungo la corsia centrale ***B***, un'automobile si muove a una velocità di $v = 90\ \text{km/h}$; lungo la corsia ***A***, le automobili si muovono a velocità $v - \Delta v = 80\ \text{km/h}$; lungo la corsia ***C***, le automobili si muovono a velocità $v + \Delta v = 100\ \text{km/h}$. La distanza tra le automobili è la stessa su ciascuna delle corsie ***A*** e C; il numero di automobili per unità di lunghezza della corsia, per ciascuna di esse, è $n = 5.0\ \text{km}^{-1}$.
 
 ![[IZhO-2023-PhysTheory_2023_p3_f3.png]]
 
-Si consideri l’auto che si muove nella corsia ***B***.
+Si consideri l'auto che si muove nella corsia ***B***.
 
-**2.1** Calcolare quante auto $N_1$ presenti nella corsia ***A*** sorpassino l’auto ***B*** nell’arco di tempo di $t = 1{,}0\ \text{min}$, nonché il tempo $\tau_1$ che intercorre tra due sorpassi consecutivi.
+**2.1** Calcolare quanti veicoli $N_1$ nella corsia ***A*** sorpassano il veicolo ***B*** nell'arco temporale di $t = 1.0\ \text{min}$, nonché il tempo $\tau_1$ tra due sorpassi consecutivi.
 
-**2.2** Calcolare quante auto $N_2$ presenti nella corsia ***C*** sorpassino l’auto nella corsia ***B*** nell’arco di tempo di $t = 1{,}0\ \text{min}$, nonché il tempo $\tau_2$ che intercorre tra due sorpassi consecutivi.
+**2.2** Calcolare quanti veicoli $N_2$ nella corsia ***C*** sorpassano il veicolo nella corsia ***B*** nell'arco di tempo di $t = 1.0\ \text{min}$, nonché il tempo $\tau_2$ tra due sorpassi consecutivi.
 
-Ora si supponga che l’auto nella corsia ***B*** si muova verso le auto presenti nelle corsie ***A*** e ***C***. Le velocità di tutte le auto, nonché la loro densità in ciascuna corsia, rimangono invariate.
+Ora lascia che l'auto si muova nella corsia ***B*** in direzione delle auto che si muovono nelle corsie ***A*** e ***C***. Le velocità di tutte le auto e la loro densità in ciascuna corsia rimangono invariate.
 
 ![[IZhO-2023-PhysTheory_2023_p3_f4.png]]
 
-**2.3** Calcolare il numero di automobili $N_3$ nella corsia ***A*** e $N_4$ nella corsia ***C*** che l’automobile ***B*** incontra nel periodo di tempo $t = 1{,}0\ \text{min}$, nonché i tempi corrispondenti $\tau_3$ e $\tau_4$ tra due incontri consecutivi.
+**2.3** Calcolare il numero di auto $N_3$ nella corsia ***A*** e di auto $N_4$ nella corsia ***C*** che l'auto ***B*** incontra nell'arco temporale di $t = 1.0\ \text{min}$, nonché i tempi corrispondenti $\tau_3$ e $\tau_4$ tra due incontri consecutivi.
 
-### Urto elastico
+### Collisione elastica
 
-In questa parte consideriamo il problema classico dell’urto elastico tra due corpi. Lo scopo principale di questo studio è determinare le condizioni sotto cui l’energia cinetica di uno dei corpi aumenta a seguito della collisione.
+In questa parte, consideriamo il problema classico dell'urto elastico tra due corpi. Lo scopo principale di questa analisi è determinare le condizioni in cui l'energia cinetica di uno dei corpi selezionati aumenta a seguito dell'urto.
 
 ![[IZhO-2023-PhysTheory_2023_p3_f5.png]]
 
-Due palline elastiche, la cui massa è rispettivamente $m_1$ e $m_2$, si muovono lungo l’asse $x$. La velocità della prima pallina prima dell’impatto è $v_1$, mentre quella della seconda è $v_2$. Indichiamo con $u_1$ e $u_2$ le velocità delle palline dopo un impatto centrale completamente elastico. Le velocità delle palline vanno intese come le proiezioni delle loro velocità sull’asse $x$, pertanto possono essere sia positive che negative.
+Due palle elastiche, le cui masse sono rispettivamente uguali a $m_1$ e $m_2$, si muovono lungo l'asse $x$. La velocità della prima palla prima della collisione è $v_1$, mentre la velocità della seconda è $v_2$. Indichiamo con $u_1$ e $u_2$, rispettivamente, le velocità delle palle dopo una collisione centrale perfettamente elastica. Le velocità delle palle devono essere intese come le proiezioni delle loro velocità sull'asse $x$; pertanto, possono essere sia positive sia negative.
 
-**2.4** Esprimere le velocità $u_1$ e $u_2$ delle palline dopo l’impatto in termini delle velocità $v_1$ e $v_2$ prima dell’impatto, nonché delle loro masse.
+**2.4** Esprimi le velocità delle sfere $u_1$ e $u_2$ dopo la collisione in funzione delle loro velocità prima della collisione $v_1$ e $v_2$, nonché delle loro masse.
 
-Indichiamo con $\mu = \dfrac{m_2}{m_1}$ il rapporto tra le masse delle due palline, con $\eta_1 = \dfrac{u_1}{v_1}$ il rapporto tra la velocità della prima pallina dopo e prima dell’impatto, e con $\eta_2 = \dfrac{v_2}{v_1}$ il rapporto tra le velocità delle due palline prima dell’impatto. Per semplicità, si assuma che $v_1 > 0$.
+Indichiamo con $\mu = \dfrac{m_2}{m_1}$ il rapporto tra le masse delle sfere, con $\eta_1 = \dfrac{u_1}{v_1}$ il rapporto tra le velocità della prima sfera dopo e prima dell'urto, e con $\eta_2 = \dfrac{v_2}{v_1}$ il rapporto tra le velocità delle sfere prima dell'urto. A titolo di definizione, si consideri che $v_1 > 0$.
 
-**2.5** Disegnare un insieme di grafici che rappresentino la dipendenza del parametro $\eta_1$ dal parametro $\eta_2$ per tutti i valori caratteristici del rapporto tra le masse delle palline, $\mu$.
+**2.5** Disegnare un insieme di grafici che rappresenti la dipendenza del parametro $\eta_1$ dal parametro $\eta_2$ per tutti i valori caratteristici dei rapporti di massa delle sfere $\mu$.
 
-**2.6** Trovare la relazione tra i parametri $\eta_2$ e $\mu$ per cui la prima pallina aumenta la propria energia a seguito dell’impatto.
+**2.6** Determina la relazione tra i parametri $\eta_2$ e $\mu$ per cui la prima sfera aumenta la propria energia a seguito della collisione.
 
-**2.7** Si consideri il caso in cui una pallina leggera collide con una pesante, tale che $m_2 \gg m_1$. In questa situazione limite, determinare la velocità della prima pallina $\tilde{u}_1$ dopo la collisione e individuare l’intervallo di velocità $\eta_2$ della pallina pesante prima dell’impatto, entro il quale l’energia della pallina leggera aumenta a seguito della collisione.
+**2.7** Si consideri il caso di una palla leggera che collide con una palla pesante in modo tale che $m_2 \gg m_1$. In questo caso limite, si determini la velocità della prima palla $\tilde{u}_1$ dopo la collisione e si determini l'intervallo di velocità $\eta_2$ della palla pesante prima della collisione per cui l'energia della palla leggera aumenta a seguito della collisione.
 
 ### Il modello più semplice di accelerazione di Fermi
 
 ![[IZhO-2023-PhysTheory_2023_p4_f6.png]]
 
-Una lastra massiccia, posizionata perpendicolarmente all’asse $x$, esegue oscillazioni armoniche nella direzione di questo asse. L’ampiezza delle oscillazioni è $A$ e il periodo è $T$. Palline leggere si muovono con uguali velocità $u$ verso la lastra lungo l’asse $x$, in modo che i tempi di arrivo delle palline alla lastra ferma siano distribuiti in modo casuale e uniforme.
+Una piastra massiccia, disposta perpendicolarmente all'asse $x$, compie oscillazioni armoniche nella direzione dell'asse $x$. L'ampiezza dell'oscillazione è $A$ e il periodo è $T$. Le sfere luminose si muovono con velocità uguali, pari a $u$, in direzione della piastra lungo l'asse $x$, in modo che i tempi di arrivo delle sfere sulla piastra ferma siano distribuiti in modo casuale e uniforme.
 
-**2.8** Esprimere la velocità massima della lastra, $V_0$, in termini di ampiezza e periodo delle sue oscillazioni.
+**2.8** Esprimi la velocità massima della piastra $V_0$ in funzione dell'ampiezza e del periodo delle sue oscillazioni.
 
-**2.9** Calcolare la frazione $\varphi$ di palline incidenti che aumentano la propria energia cinetica dopo la collisione. Esprimere la risposta in termini di $u$ e $V_0$. Per una stima numerica, considerare separatamente i seguenti due casi: a) $u = 1{,}5V_0$; b) $u = 0{,}50V_0$.
+**2.9** Calcola la frazione $\varphi$ delle sfere incidenti che aumenteranno la propria energia cinetica dopo la collisione. Esprimi il risultato in termini di $u$ e $V_0$. Per una stima numerica, considera separatamente i seguenti due casi: a) $u = 1.5V_0$; b) $u = 0.50V_0$.
 
-Approssimiamo la legge armonica del movimento della lastra con una funzione lineare a tratti, come mostrato nella figura sottostante; in altre parole, assumiamo che il modulo della velocità della lastra rimanga costante per gli stessi valori di ampiezza e periodo delle oscillazioni.
+Approssimiamo la legge armonica del moto della placca mediante una funzione a tratti lineare, vedi la figura sottostante, cioè supponiamo che il modulo della velocità della placca rimanga costante agli stessi valori di ampiezza e periodo delle oscillazioni.
 
 ![[IZhO-2023-PhysTheory_2023_p4_f7.png]]
 
-**2.10** Esprimere il valore del modulo della velocità della lastra, $V$, in termini di ampiezza e periodo delle sue oscillazioni.
+**2.10** Esprimi il valore del modulo della velocità della piastra $V$ in funzione dell'ampiezza e del periodo delle sue oscillazioni.
 
-**2.11** Calcolare quante volte $\varepsilon = \dfrac{E}{E_0}$ cambia l’energia media delle palline incidenti, dove $E_0$ è l’energia cinetica delle palline prima della collisione e $E$ rappresenta l’energia media delle palline dopo la collisione con la lastra oscillante. Per una stima numerica, considerare separatamente i seguenti due casi: a) $u = 1{,}5V$; b) $u = 0{,}50V$.
+**2.11** Calcola di quante volte $\varepsilon = \dfrac{E}{E_0}$ cambia l'energia media delle sfere incidenti, dove $E_0$ è l'energia cinetica delle sfere prima della collisione e $E$ simboleggia l'energia media delle sfere dopo la collisione con la piastra oscillante. Per una stima numerica, considera separatamente i seguenti due casi: a) $u = 1.5V$; b) $u = 0.50V$.
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Risposta:** **2.1) N₁ = nΔv·t = 0.83, τ₁ = 1/(nΔv) = 0.02 h = 72 s · 2.2) N₂ = nΔv·t = 0.83, τ₂ = 72 s · 2.3) N₃,₄ = n(2v ∓ Δv)·t, τ₃,₄ = 1/(n(2v ∓ Δv)): N₃ = 14.2, τ₃ = 4.2 s; N₄ = 15.8, τ₄ = 3.8 s · 2.4) u₁ = ((m₁ − m₂)v₁ + 2m₂v₂)/(m₁ + m₂), u₂ = (2m₁v₁ + (m₂ − m₁)v₂)/(m₁ + m₂) · 2.5) η₁ = (1 − μ)/(1 + μ) + (2μ/(1 + μ))·η₂: rette che passano tutte per il punto η₂ = 1, η₁ = 1, comprese tra la retta orizzontale η₁ = 1 (per μ → 0) e la retta η₁ = −1 + 2η₂ (per μ → ∞) (grafico non riportato) · 2.6) l'energia della prima palla aumenta se η₂ > 1 (la seconda raggiunge la prima) oppure se η₂ < −1/μ (la seconda viene incontro alla prima con velocità in modulo maggiore di v₁/μ) · 2.7) ũ₁ = −v₁ + 2v₂ (la palla leggera si inverte e il modulo diventa il doppio della velocità della palla pesante); l'energia della palla leggera aumenta se a) la palla pesante la raggiunge (v₂ > v₁) oppure b) la palla pesante le va incontro (v₂ < 0) · 2.8) V₀ = Aω = 2πA/T · 2.9) φ = 1/2 + V₀/(πu) per u > V₀: a) u = 1.5V₀ → φ ≈ 0.71; b) u = 0.50V₀ → φ ≈ 0.96 · 2.10) V = 4A/T · 2.11) per u > V: φ = 1/2 + V/(2u), u₊ = u + 2V, u₋ = u − 2V e ε = 1 + 8(V/u)²: a) u = 1.5V → ε ≈ 4.6; per u < V tutte le palle aumentano energia: ε = (1 + 2V/u)²: b) u = 0.50V → ε = 25.0**
 
 
 
@@ -298,65 +308,65 @@ Magnetron is an electronic electrovacuum device, in which the amount of flowing 
 
 **Problema 3. Magnetron (10,0 punti)**
 
-Sia i campi elettrici che quelli magnetici agiscono sulle particelle cariche in movimento, modificandone in qualche modo il comportamento. In tutto il problema si assume che le particelle cariche si muovano nel vuoto e che la radiazione delle onde elettromagnetiche possa essere trascurata.
+Sia i campi elettrici sia quelli magnetici agiscono sulle particelle cariche in movimento, le quali, in un certo senso, modificano il carattere del loro moto. In tutto quanto segue si assume che le particelle cariche si muovano nel vuoto e che si possa trascurare la radiazione delle onde elettromagnetiche.
 
-In questo caso viene considerato il movimento degli elettroni, che sono particelle puntiformi classiche. Nella realizzazione dei calcoli numerici, si tenga presente che un elettrone presenta una carica elettrica negativa il cui modulo è pari a $e = 1{,}60\cdot10^{-19}\ \text{Cl}$, e che la sua massa è di $m = 9{,}11\cdot10^{-31}\ \text{kg}$. Le costanti elettrica e magnetica sono rispettivamente $\varepsilon_0 = 8{,}85\cdot10^{-12}\ \text{F/m}$ e $\mu_0 = 1{,}26\cdot10^{-6}\ \text{H/m}$, mentre la costante di Boltzmann è indicata con $k_B = 1{,}38\cdot10^{-23}\ \text{J/K}$.
+In questo problema si considera il moto degli elettroni, che sono particelle puntiformi classiche. Nell'esecuzione dei calcoli numerici, ove necessario, si tenga conto che un elettrone possiede una carica elettrica negativa il cui modulo è pari a $e = 1.60\cdot10^{-19}\ \text{Cl}$, e che la sua massa è $m = 9.11\cdot10^{-31}\ \text{kg}$. Le costanti elettrica e magnetica valgono rispettivamente $\varepsilon_0 = 8.85\cdot10^{-12}\ \text{F/m}$ e $\mu_0 = 1.26\cdot10^{-6}\ \text{H/m}$, mentre la costante di Boltzmann è indicata con $k_B = 1.38\cdot10^{-23}\ \text{J/K}$.
 
-### Movimento dell’elettrone nei campi elettrico e magnetico
+### Moto dell'elettrone nei campi elettrici e magnetici
 
 ![[IZhO-2023-PhysTheory_2023_p5_f8.png]]
 
-Nel momento iniziale $t = 0$, un elettrone si trova a riposo nell’origine delle coordinate, mentre un campo elettrico uniforme di intensità $E$ viene applicato lungo la direzione positiva dell’asse $x$. All’elettrone viene inoltre data una velocità iniziale $u_0$, anch’essa diretta nella stessa direzione.
+Nel momento iniziale $t = 0$, un elettrone è fermo all'origine delle coordinate e un campo elettrico uniforme di intensità $E$ viene applicato lungo la direzione positiva dell'asse $x$. All'elettrone viene impressa una velocità iniziale $u_0$, anch'essa diretta nella direzione positiva dell'asse $x$.
 
-**3.1** Determinare il valore massimo $x_{max}$ della coordinata dell’elettrone nel corso di tutto il suo moto.
+**3.1** Determina il valore massimo della coordinata dell'elettrone $x_{max}$ per l'intera durata del suo moto.
 
 ![[IZhO-2023-PhysTheory_2023_p5_f9.png]]
 
-Nel momento iniziale, quando $t = 0$, un elettrone si trova a riposo nell’origine delle coordinate, mentre un campo magnetico uniforme con induzione $B$ viene applicato lungo la direzione positiva dell’asse $z$. All’elettrone viene data una velocità iniziale $u_0$ diretta nella direzione positiva dell’asse $x$.
+Ora, nell'istante iniziale $t = 0$, un elettrone è in quiete all'origine delle coordinate, e un campo magnetico uniforme con induzione $B$ viene applicato lungo la direzione positiva dell'asse $z$. All'elettrone viene impressa una velocità iniziale $u_0$ diretta nella direzione positiva dell'asse $x$.
 
-**3.2** Determinare il valore massimo della coordinata $x$ dell’elettrone, $x_{max}$, per l’intero arco del suo movimento.
+**3.2** Determina il valore massimo della coordinata dell'elettrone $x_{max}$ per l'intera durata del suo moto.
 
 ![[IZhO-2023-PhysTheory_2023_p5_f10.png]]
 
-**3.3** Nel corso del suo movimento lungo la traiettoria, in un certo istante di tempo, all’elettrone viene impartita una velocità aggiuntiva $\delta u$ nella direzione perpendicolare alla sua velocità attuale $u$, e tale velocità aggiuntiva si trova nel piano della sua traiettoria iniziale; si suppone che $\delta u \ll u$. Determinare il periodo delle oscillazioni bidimensionali che ne derivano, rispetto alla sua traiettoria iniziale non perturbata. %% Kepler: nel PDF il simbolo tra δu e u è un glifo mancante; dal contesto è ≪. %%
+**3.3** Nel corso del moto lungo la traiettoria, in un certo istante, all'elettrone viene impressa una velocità aggiuntiva $\delta u$ nella direzione perpendicolare alla sua velocità attuale $u$ e giacente nel piano della sua traiettoria iniziale, in modo tale che $\delta u \ll u$. Determinare il periodo delle oscillazioni bidimensionali che sorgono per l'elettrone rispetto alla sua traiettoria iniziale non perturbata. %% Kepler: nel PDF il simbolo tra δu e u è un glifo mancante; dal contesto è ≪. %%
 
 ![[IZhO-2023-PhysTheory_2023_p5_f11.png]]
 
-Ancora una volta, al momento iniziale $t = 0$, un elettrone si trova a riposo nell’origine delle coordinate; inoltre, viene applicato un campo elettrico uniforme di intensità $E$ lungo la direzione negativa dell’asse $x$. Allo stesso tempo, viene generato un campo magnetico uniforme di induzione $B$ lungo la direzione positiva dell’asse $y$. L’elettrone viene rilasciato con velocità iniziale nulla.
+Ancora una volta, all'istante iniziale $t = 0$, un elettrone è fermo all'origine delle coordinate e un campo elettrico uniforme di intensità $E$ viene applicato lungo la direzione negativa dell'asse $x$. Inoltre, viene creato un campo magnetico uniforme di induzione $B$ lungo la direzione positiva dell'asse $y$. L'elettrone viene lasciato libero con velocità iniziale nulla.
 
-**3.4** Determinare il valore massimo della coordinata $x$ dell’elettrone, $x_{max}$, per l’intero arco del suo movimento.
+**3.4** Determina il valore massimo della coordinata dell'elettrone $x_{max}$ per l'intera durata del suo moto.
 
 ![[IZhO-2023-PhysTheory_2023_p5_f12.png]]
 
-Nel momento iniziale $t = 0$, un elettrone si trova a riposo nell’origine delle coordinate, mentre un campo magnetico viene applicato lungo la direzione positiva dell’asse $z$, tale che l’induzione $B$ nel piano $xy$ dipenda dalla distanza $r$ dall’asse $z$ secondo la legge $B = \alpha r = \alpha(x^2 + y^2)^{1/2}$. All’elettrone viene inoltre data una velocità iniziale diretta nella direzione positiva dell’asse $x$.
+Nel momento iniziale $t = 0$, un elettrone è in quiete all'origine delle coordinate e viene applicato un campo magnetico lungo la direzione positiva dell'asse $z$, in modo che l'induzione nel piano $xy$ dipenda dalla distanza $r$ dall'asse $z$ secondo la legge $B = \alpha r = \alpha(x^2 + y^2)^{1/2}$. All'elettrone viene impressa una velocità iniziale diretta nella direzione positiva dell'asse $x$.
 
-**3.5** Determinare la massima distanza $r_{max}$ che l’elettrone può raggiungere rispetto all’asse $z$ durante tutto il corso del suo movimento.
+**3.5** Determina la distanza massima $r_{max}$ dell'elettrone dall'asse $z$ per l'intera durata del suo moto.
 
 ![[IZhO-2023-PhysTheory_2023_p5_f13.png]]
 
-In una certa regione dello spazio viene creato un campo magnetico assialmente simmetrico rispetto all’asse $z$. Nel momento $t = 0$ il campo magnetico è assente, per poi iniziare ad aumentare lentamente, in modo che in tutti i punti del piano $xy$ il vettore di induzione del campo sia diretto lungo l’asse $z$. Dopo un certo periodo di tempo, l’induzione del campo magnetico raggiunge il suo valore finale e smette di variare. La distribuzione finale del campo nel piano $xy$ ha la seguente forma:
+In una certa regione dello spazio, viene creato un campo magnetico assialsimmetrico rispetto all'asse $z$. Nel momento temporale $t = 0$, il campo magnetico è assente e poi inizia ad aumentare lentamente, in modo che in tutti i punti del piano $xy$ il vettore di induzione del campo sia diretto lungo l'asse $z$. Dopo un certo intervallo di tempo, l'induzione del campo magnetico raggiunge il suo valore finale e smette di variare. La distribuzione finale del campo nel piano $xy$ ha la forma
 
 $$B(r) = \begin{cases} B_1, & 0 < r \le r_1 \\ B_2, & r_1 < r \le r_2, \\ 0, & r > r_2 \end{cases}$$
 
-dove $r$ indica la distanza dall’asse $z$, $r_1$ e $r_2$ sono quantità note.
+dove $r$ indica la distanza dall'asse $z$, mentre $r_1$ e $r_2$ sono grandezze note.
 
-In un istante di tempo $t = 0$, l’elettrone si trova a riposo in un punto situato nel piano $xy$. Quando il campo viene attivato, l’elettrone inizia a muoversi lungo un cerchio nel piano $xy$, il cui centro si trova sull’asse $z$.
+In un istante $t = 0$, l'elettrone è fermo in un certo punto situato nel piano $xy$. Quando il campo viene attivato, l'elettrone inizia a muoversi lungo una circonferenza nel piano $xy$, il cui centro giace sull'asse $z$.
 
-**3.6** Determinare sotto quali condizioni, per il rapporto $B_1/B_2$, la situazione descritta diventa possibile.
+**3.6** Determina in quali condizioni per il rapporto $B_1/B_2$ la situazione descritta diventa possibile.
 
 ### Magnetron cilindrico
 
-Il magnetron è un dispositivo elettronico a vuoto in cui la quantità di corrente che scorre viene controllata da campi elettrici e magnetici. Consideriamo il magnetron più semplice, costituito da un catodo e un anodo cilindrici conduttori e coassiali, con raggi rispettivamente $a = 3{,}00\cdot10^{-1}\ \text{mm}$ e $b = 6{,}00\ \text{mm}$, posizionati all’interno di un tubo a vuoto. Il tubo è posto al centro di un solenoide cilindrico, il cui asse coincide con gli assi del catodo e dell’anodo; il numero di spire è $N = 2590$, la lunghezza è $L = 210\ \text{mm}$ e il diametro è $D = 105\ \text{mm}$. La differenza di potenziale tra catodo e anodo è costante e uguale a $V_0 = 75{,}0\ \text{V}$. Si consideri che gli elettroni che lasciano il catodo si formano per emissione termionica e hanno una velocità iniziale zero; si trascuri inoltre la carica spaziale della nube di elettroni all’interno del tubo.
+Il magnetrone è un dispositivo elettronico elettrovuoto in cui la quantità di corrente che fluisce è controllata da campi elettrici e magnetici. Consideriamo il magnetrone più semplice, costituito da un catodo e da un anodo cilindrici lunghi, coassiali e conduttori, con raggi rispettivamente pari a $a = 3.00\cdot10^{-1}\ \text{mm}$ e $b = 6.00\ \text{mm}$, posti all'interno di un tubo a vuoto. La lampada è collocata al centro di una solenoide cilindrica il cui asse coincide con gli assi del catodo e dell'anodo; il numero di spire è $N = 2590$, la lunghezza è pari a $L = 210\ \text{mm}$ e il diametro è pari a $D = 105\ \text{mm}$. La differenza di potenziale tra il catodo e l'anodo è costante e pari a $V_0 = 75.0\ \text{V}$. Si consideri che gli elettroni che lasciano il catodo si formano per emissione termoionica e hanno velocità iniziale nulla; si trascuri la carica spaziale della nube elettronica all'interno della lampada.
 
-**3.7** Calcolare la differenza di potenziale $V$ tra il catodo e un punto dello spazio situato a una distanza $r = 3{,}00$ мм dall’asse comune del solenoide e del tubo. %% Kepler: unità «мм» (cirillico) come stampata nel PDF. %%
+**3.7** Calcolare la differenza di potenziale $V$ tra il catodo e un punto nello spazio situato a una distanza di $r = 3.00$ mm dall'asse comune del solenoide e della lampada. %% Kepler: unità «мм» (cirillico) come stampata nel PDF. %%
 
-**3.8** Calcolare la minima corrente nel solenoide $I_{min}$ tale che la corrente nel magnetron, tra catodo e anodo, scompaia completamente.
+**3.8** Calcolare la corrente del solenoide $I_{min}$ più piccola alla quale la corrente nel magnetron, tra catodo e anodo, si annulla completamente.
 
-**3.9** Determinare la condizione relativa alla temperatura del catodo $T$ per cui la velocità iniziale degli elettroni possa effettivamente essere considerata zero.
+**3.9** Determinare la condizione per la temperatura del catodo $T$ in base alla quale la velocità iniziale degli elettroni può effettivamente essere considerata nulla.
 
-> **Suggerimenti matematici per i problemi teorici.** Le seguenti formule possono rivelarsi utili:
-> $$\int x^n dx = \frac{x^{n+1}}{n+1} + C,\ \text{dove } n \ne -1 \text{ è un numero fisso, } C \text{ rappresenta una costante arbitraria;}$$
-> $$\int \frac{dx}{x} = \ln|x| + C,\ \text{dove } C \text{ indica una costante arbitraria;}$$
-> $$\int \frac{dx}{(x^2+a^2)^{3/2}} = \frac{x}{a^2(x^2+a^2)^{1/2}} + C,\ \text{dove } a, C \text{ sono costanti arbitrarie;}$$
-> $$(1+x)^{\gamma} \approx 1 + \gamma x + \frac{\gamma(\gamma-1)}{2}x^2,\ \text{per } |x| \ll 1 \text{ e qualsiasi valore di } \gamma;$$
-> $$\ln(1+x) \approx x,\ \text{per } |x| \ll 1.$$
+> **Suggerimenti matematici per i problemi teorici.** Le seguenti formule potrebbero essere utili: > $$\int x^n dx = \frac{x^{n+1}}{n+1} + C,\ \text{where } n \ne -1 \text{ is a fixed number, } C \text{ refers to an arbitrary constant;}$$ > $$\int \frac{dx}{x} = \ln|x| + C,\ \text{where } C \text{ stands for an arbitrary constant;}$$ > $$\int \frac{dx}{(x^2+a^2)^{3/2}} = \frac{x}{a^2(x^2+a^2)^{1/2}} + C,\ \text{where } a, C \text{ stand for arbitrary constants;}$$ > $$(1+x)^{\gamma} \approx 1 + \gamma x + \frac{\gamma(\gamma-1)}{2}x^2,\ \text{for } |x| \ll 1 \text{ and arbitrary } \gamma;$$ > $$\ln(1+x) \approx x,\ \text{for } |x| \ll 1.$$
+
+**Topic:** [[Magnetism]], [[Electrostatics]]
+**Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Electric Potential Method (metodo)|Electric Potential Method]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Risposta:** **3.1) x_max = mu₀²/(2eE) · 3.2) x_max = R = mu₀/(eB) · 3.3) T = 2π/ω = 2πm/(eB), con ω = u₀/R = eB/m · 3.4) x_max = 2mE/(eB²) · 3.5) r_max = √(3mu₀/(eα)) · 3.6) B₁/B₂ = 1 + r²/r₁² con r₁ < r ≤ r₂, cioè 2 < B₁/B₂ ≤ 1 + r₂²/r₁² · 3.7) V = V₀·ln(r/a)/ln(b/a) = 57.6 V · 3.8) B = √(8mV₀/(eb²)) e I_min = (L/(μ₀N))·√(8mV₀/(eb²))·√(1 + D²/L²) = 0.701 A · 3.9) k_BT ≪ eV₀, cioè T ≪ eV₀/k_B = 8.70·10⁵ K**

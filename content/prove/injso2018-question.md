@@ -49,6 +49,7 @@ L'acqua naturale contiene circa lo 0,02% di D$_2$O (acqua pesante). Quando è ar
 **Competenze:** [[Significant Figures (competenza)|Significant Figures]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -89,6 +90,7 @@ Un pezzo di lega di Al e Zn di peso di 1,67 g è stato completamente dissolto in
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **d**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -129,6 +131,7 @@ La sequenza del DNA del genoma di un virus è nota e contiene un numero uguale d
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **a**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -169,6 +172,7 @@ Un astronauta deve bruciare 40 grammi di glucosio nel corpo all'ora per ottenere
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -223,6 +227,7 @@ Pertanto, le conclusioni
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **d**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -263,6 +268,7 @@ La titolazione è effettuata per 3 mol di miscela di sulfato ferrico e ferrico, 
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **a**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -303,6 +309,7 @@ Molte proteine del cloroplast sono codificate dal genoma nucleare. In questi cas
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -353,6 +360,7 @@ Un raggio di luce passa attraverso un vetro spessore con un'angolazione di incid
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **b**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -393,6 +401,7 @@ Un campione di argilla è stato parzialmente asciugato e poi trovato contenere i
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -433,6 +442,7 @@ Una pianta ha fiori rosa. Quando questa pianta era stata auto-polinizata, si ott
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **b**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -453,7 +463,7 @@ A beaker of mass 50 g, with 262 g of water in it, is kept on a weighing machine.
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
-**Objects:** [[Ball (object)|Ball]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Ball (object)|Ball]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
 **Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
@@ -471,8 +481,9 @@ Un calice di massa 50 g, con 262 g di acqua, è tenuto su una pesatrice. Una pal
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
-**Objects:** [[Ball (object)|Ball]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Ball (object)|Ball]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -517,6 +528,7 @@ Considerate un blocco di massa di 100 kg posto su una superficie piatta. Se una 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -557,6 +569,7 @@ Gli elementi A, B, C e D appartengono rispettivamente ai gruppi 1, 2, 14 e 17 de
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **d**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -597,6 +610,7 @@ Quante molecole di acqua di idratazione sono presenti in 252 mg di acido ossalic
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -637,6 +651,7 @@ Quale delle seguenti non è parte integrante della teoria della selezione natura
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -677,6 +692,7 @@ Alcune persone hanno problemi a vedere chiaramente gli oggetti lontani. Tuttavia
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **d**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -727,33 +743,33 @@ d) The bar magnet spins about a perpendicular bisector to its axis of rotation, 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Un magnete è in forma di barra. Inizialmente, l'asse del magnete è lungo l'asse X. Una bobina è tenuta nel piano Y  Z a qualche distanza dal magnete. Qual è il movimento di cui sopra del magnete a barre che induce la corrente elettrica nella bobina?
+Un magnete ha la forma di una barra. Inizialmente, l'asse del magnete è allineato con l'asse X. Una bobina è disposta nel piano Y-Z a una certa distanza dal magnete. Quale dei seguenti movimenti della barra magnetica **NON** indurrà una corrente elettrica nella bobina?
 
-a) Vibrazione traslazionale perpendicolare all'asse X.
+a) Vibrazione traslatoria perpendicolare all'asse X.
 
 <!--fig:start-->
 **Quesito 17**
 ![[INJSO2018-Question_p6_f1.png]]
 <!--fig:end-->
 
-b) L'asse del magnete della barra è girato per formare un angolo acuto con l'asse X e il magnete è girato attorno all'asse X con il polo sud fissato sull'asse X.
+b) L'asse dell'ago magnetico viene ruotato in modo da formare un angolo acuto con l'asse X, e l'ago viene ruotato attorno all'asse X con il polo sud fisso sull'asse X.
 
 <!--fig:start-->
-**Quesito 17**
+**Domanda 17**
 ![[INJSO2018-Question_p6_f2.png]]
 <!--fig:end-->
 
-c) L'asse del magnete della barra oscilla avanti e indietro intorno all'asse X con il polo sud fissato sull'asse X.
+c) L'asse dell'ago magnetico oscilla avanti e indietro attorno all'asse X, con il polo sud fisso sull'asse X.
 
 <!--fig:start-->
-**Quesito 17**
+**Domanda 17**
 ![[INJSO2018-Question_p6_f3.png]]
 <!--fig:end-->
 
-d) Il magnete di barra ruota intorno a un bisettore perpendicolare al suo asse di rotazione, con il suo centro sull'asse X.
+d) L'ago magnetico ruota attorno a una bisettrice perpendicolare al proprio asse di rotazione, con il centro sull'asse X.
 
 <!--fig:start-->
-**Quesito 17**
+**Domanda 17**
 ![[INJSO2018-Question_p6_f4.png]]
 <!--fig:end-->
 
@@ -802,6 +818,7 @@ Un falco e il suo allenatore sono esattamente a metà strada tra due colline ver
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **b**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -842,6 +859,7 @@ Al tempo $t = 0$, viene abbassato un oggetto dal punto A che rimbalza (perdendo 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **b**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -867,7 +885,7 @@ Observe the following diagram carefully. Concentration of solution in each test 
 **Topic:** [[Chemistry]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
 **Risposta:** **a**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
@@ -890,8 +908,9 @@ Osservate attentamente il seguente diagramma. La concentrazione di soluzione in 
 **Topic:** [[Chemistry]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **a**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -950,6 +969,7 @@ In questa condizione, quale delle seguenti opzioni rappresenta meglio il movimen
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Membrane (object)|Membrane]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **a**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -970,7 +990,7 @@ When 0.7 L of Hydrogen at 0.8 bar and 1.5 L of Oxygen at 0.6 bar are introduced 
 **Topic:** [[Chemistry]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]]
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
 **Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
@@ -988,8 +1008,9 @@ Quando 0,7 L di idrogeno a 0,8 bar e 1,5 L di ossigeno a 0,6 bar vengono introdo
 **Topic:** [[Chemistry]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]]
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -1044,6 +1065,7 @@ Quale delle celle conico (s) reagirà alle lunghezze d'onda nella regione aranci
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **b**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -1139,6 +1161,7 @@ I tessuti vegetali recuperano l'anidride carbonica che si trova come "fonte". Il
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **b**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -1193,6 +1216,7 @@ Quali sono gli esempi di immunità passiva?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **a**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -1233,6 +1257,7 @@ Uno studente ha titrato una miscela di NaHCO$_3$ e Na$_2$CO$_3$ contro una soluz
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **a**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -1273,6 +1298,7 @@ L'organismo che si sviluppa da due strati germinali è chiamato diploblastico, m
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **d**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -1323,6 +1349,7 @@ Due anelli circolari identici sono collocati in un piano in modo tale che passin
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Wire (object)|Wire]], [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -1373,6 +1400,7 @@ Nel circuito riportato di seguito, la resistenza interna della batteria è di 1,
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **a**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -1487,23 +1515,20 @@ iii. The site of oxidation of pyruvic acid for generation of end products such a
 
 <div class="qlang-split" data-lang="it"></div>
 
-Un corridore di sprint corse una corsa di 100 metri. 10 minuti prima di iniziare la corsa, gli furono somministrati 200 ml di soluzione di glucosio del 5%. (Supponiamo M.W. di glucosio = 180,0). [Total=5 punti]
+Un velocista stava gareggiando nei 100 metri. 10 minuti prima di iniziare la propria corsa nella gara, gli sono stati somministrati 200 ml di soluzione glucosata al 5%. (Si assuma che il peso molecolare del glucosio sia 180,0). [Totale=5 punti]
 
-I) Calcolare quante mole di glucosio sono state somministrate al sprinter. [1.5]
+I) Calcola quante moli di glucosio sono state somministrate al velocista. [1.5]
 
-II) Se il 100% delle molecole di glucosio è stato assorbito nel suo corpo e è stato utilizzato per la produzione di acido piruvico, calcolare i molli di acido piruvico che saranno prodotti da queste molecole di glucosio. [0.5]
+II) Se il 100% delle molecole di glucosio fosse assorbito dal suo organismo e utilizzato per la produzione di acido piruvico, calcola i moli di acido piruvico che verranno prodotti a partire da queste molecole di glucosio. [0.5]
 
-III) Il 25% del totale degli acidi piruvini prodotti da queste molecole di glucosio si trova nei tessuti muscolari e formano successivamente acido lattico. Calcolare i mole totali di acido lattico prodotto da questi acidi piruvini. [0.5]
+III) Il 25% degli acidi piruvici totali generati da queste molecole di glucosio si trova nei tessuti muscolari e successivamente tali acidi formano acido lattico. Calcola il numero totale di moli di acido lattico prodotto a partire da questi acidi piruvici. [0.5]
 
-IV) Se tutto l'acido piruvico generato (compresi i muscoli e le altre parti del corpo) subisce un'ossidazione aerobica per produrre CO$_2$ e acqua, calcolare i molli totali di CO$_2$ prodotti da questi acidi piruvicos. [1.0]
+IV) Se tutto l'acido piruvico prodotto (inclusi i muscoli e le altre parti del corpo) subisce un'ossidazione aerobica per produrre CO$_2$ e acqua, calcolare il numero totale di moli di CO$_2$ prodotte a partire da tale acido piruvico. [1.0]
 
-V) La figura seguente rappresenta una rappresentazione immaginaria dei componenti di una cellula. Sulla base delle informazioni sopra indicate, prevedi i siti in cui si formano questi prodotti quando il glucosio viene metabolizzato mediante ossidazione aerobica o anaerobica. [1.5]
-i. Il luogo di formazione dell'acido piruvico è ____________ nella cellula.
-ii. Il luogo di formazione dell'acido lattico è ____________ nella cellula.
-iii. Il sito di ossidazione dell'acido piruvico per la produzione di prodotti finali come CO$_2$ e H$_2$O è ____________.
+V) La figura sottostante rappresenta una rappresentazione pittorica dei componenti di una cellula. Sulla base delle informazioni sopra riportate, prevedi i siti in cui si formano questi prodotti quando il glucosio viene metabolizzato mediante ossidazione aerobica o anaerobica. [1.5] i. Il sito di formazione dell'acido piruvico è ____________ nella cellula. ii. Il sito di formazione dell'acido lattico è ____________ nella cellula. iii. Il sito di ossidazione dell'acido piruvico per la generazione di prodotti finali come CO$_2$ e H$_2$O è ____________.
 
 <!--fig:start-->
-**Quesito 33**
+**Domanda 33**
 ![[INJSO2018-Question_p12_f1.png]]
 <!--fig:end-->
 
@@ -1550,23 +1575,23 @@ vi) What is the direction of the resultant electrostatic repulsive force on this
 
 <div class="qlang-split" data-lang="it"></div>
 
-Un nucleo di carbonio stabile ha 6 protoni e 6 neutroni e un raggio di $2.7 \times 10^{-15}$ m. I sei protoni si respingono l'uno all'altro in modo che ogni protone sperimenti la stessa forza risultante dagli altri che è anche la forza repulsiva minima risultante.
+Un nucleo di carbonio stabile ha 6 protoni e 6 neutroni e un raggio di $2.7 \times 10^{-15}$ m. I sei protoni si respingono a vicenda, cosicché ciascun protone subisce una forza risultante uguale, dovuta agli altri protoni, che è anche la forza risultante repulsiva minima.
 
-Per i calcoli, supponiamo che i protoni e i neutroni siano particelle puntate e i protoni siano cariche puntate. Supponiamo anche che i protoni e i neutroni si distribuiscano all'interno o sulla superficie della sfera di raggio di radio sopra. La forza nucleare che dà alla stabilità al nucleo non è oggetto di discussione in questa questione.
+Ai fini dei calcoli, si assuma che i protoni e i neutroni siano particelle puntiformi e che i protoni siano cariche puntiformi. Si assuma inoltre che i protoni e i neutroni siano distribuiti all'interno o sulla superficie di una sfera il cui raggio è quello indicato sopra. La forza nucleare che conferisce stabilità al nucleo NON viene trattata in questa domanda.
 
-Nota: per una forza $F$, la sua componente ad un angolo $\theta$ è data da $F \cos\theta$ e in direzione perpendicolare alla prima (solo in questo piano) è $F \sin\theta$. [Total=5 punti]
+Per una forza $F$, la sua componente lungo un angolo $\theta$ è data da $F \cos\theta$, mentre in una direzione perpendicolare alla prima (nello stesso piano), essa è $F \sin\theta$. [Totale=5 punti]
 
-i) Disegnare un semplice schizzo * o * che descriva in poche parole l'orientamento dei protoni nel nucleo quando la condizione sopra menzionata è soddisfatta. [1.0]
+i) Disegna uno schizzo semplice *oppure* spiega in poche parole l'orientamento dei protoni nel nucleo quando la condizione sopra menzionata è soddisfatta. [1.0]
 
-ii) Ottenere l'espressione della forza repulsiva su un protone a causa dei protoni rimanenti. [1.0]
+ii) Ottenere l'espressione della forza repulsiva esercitata sui restanti protoni su un singolo protone. [1.0]
 
-iii) Calcolare l'entità di questa forza repulsiva risultante. [1.0]
+iii) Calcola l'intensità di questa forza repulsiva risultante. [1.0]
 
-iv) Calcolare la forza gravitazionale attraente su questo protone a causa dei protoni rimanenti secondo la condizione di cui sopra. [1.0]
+iv) Calcolare la forza gravitazionale attrattiva esercitata sui protoni rimanenti su questo protone, nella condizione sopra specificata. [1.0]
 
-v) Calcolare il rapporto approssimativo della forza elettrostatica repulsiva alla forza gravitazionale attraente. [0.5]
+v) Calcolare il rapporto approssimativo tra la forza elettrostatica repulsiva e la forza gravitazionale attrattiva. [0.5]
 
-vi) Qual è la direzione della forza repulsiva elettrostatica risultante su questo protone? [0.5]
+vi) Qual è la direzione della forza elettrostatica repulsiva risultante che agisce su questo protone? [0.5]
 
 **Topic:** [[Nuclear & Particle Physics]], [[Electrostatics]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -1662,33 +1687,29 @@ ii. Daughter
 
 <div class="qlang-split" data-lang="it"></div>
 
-L'eredità dei tratti negli esseri umani viene studiata analizzando la presenza o l'assenza di un tratti in una famiglia. Questo viene quindi raffigurato come un grafico che mostra diverse generazioni e indica gli individui che mostrano il tratto. Il seguente è un pedigree di un raro disturbo genetico che rappresenta i genitori (la prima fila) e i loro tre figli. [Total=5 punti]
+L'ereditarietà dei tratti negli esseri umani viene studiata analizzando la presenza o l'assenza di un tratto all'interno di una famiglia. Ciò viene poi rappresentato tramite un diagramma che mostra le diverse generazioni e indica gli individui che presentano il tratto. Quello che segue è un albero genealogico relativo a una rara patologia genetica, che rappresenta i genitori (riga superiore) e i loro tre figli. [Totale=5 punti]
 
 <!--fig:start-->
 **Quesito 36**
 ![[INJSO2018-Question_p14_f1.png]]
 <!--fig:end-->
 
-Il pedigree suggerisce che il disturbo genetico potrebbe essere recessivo autosomico o recessivo legato a X.
+Il pedigree suggerisce che il disturbo genetico potrebbe essere o autosomico recessivo o recessivo legato al cromosoma X.
 
-Le seguenti affermazioni sono state fatte riguardo ai genotipi (in relazione al gene responsabile del disturbo) dei 5 individui presenti in questo pedigree:
-a. La madre è eterosigota.
-b. Le figlie potrebbero essere omosigotte o eterosigotte.
-c. Le figlie sono solo omosigotte.
+Sono state fatte le seguenti affermazioni riguardo ai genotipi (con riferimento al gene responsabile del disturbo) dei 5 individui presenti in questo pedigree:
+a. La madre è eterozigote.
+b. Le figlie potrebbero essere sia omozigoti sia eterozigoti.
+c. Le figlie sono solo omozigoti.
 
-I) Quale delle affermazioni sopra citate è/sono corretta se la malattia genetica è * [Non verranno dati segni per risposte parzialmente corrette]* [2.0]
-i. Autosomal recessiva?
-ii. Recessivo con collegamento X?
+I) Quale/i delle affermazioni sopra indicate è/sono corretta/e se il disturbo genetico è *[Non verranno assegnati punti per risposte parzialmente corrette]* [2.0] i. autosomico recessivo? ii. legato all'X recessivo?
 
-II) Supponendo che entrambi i genitori portino l'alele responsabile del disturbo, qual è la probabilità che la prima figlia porti lo stesso alele? [1.0]
+II) Ipotizzando che entrambi i genitori siano portatori dell'allele responsabile del disturbo, qual è la probabilità che la prima figlia femmina sia portatrice dello stesso allele? [1.0]
 - (a) 1/4
 - (b) 2/4
 - (c) 1/3
 - (d) 2/3
 
-III) Supponendo che il tratto sia recessivo con collegamento X. Il figlio colpito sposa una donna che non porta l'alele per il disturbo. Quando hanno un bambino, qual è la probabilità che il bambino porti l'alelo, se il bambino è un [2.0]
-i. Figlio
-ii. Figlia
+III) Ipotizzando che il tratto sia recessivo legato al cromosoma X. Il figlio affetto sposa una donna che non è portatrice dell'allele responsabile del disturbo. Quando avranno un figlio, qual è la probabilità che il figlio porti l'allele, se il figlio è un [2.0] i. Figlio ii. Figlia
 
 **Topic:** [[Biology]], [[Mathematics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -1723,32 +1744,31 @@ During accelerated motion of the water tank an air bubble trapped inside will mo
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Bubble (object)|Bubble]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Bubble (object)|Bubble]]
 **Fonte:** [Testo (PDF) — p.15](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Un serbatoio di 3 m (l) × 3 m (b) × 2 m (h) contiene acqua fino all'80% della sua capacità. Il serbatoio si muove con una velocità uniforme lungo una direzione orizzontale lungo una superficie orizzontale liscia.
+Un serbatoio di dimensioni 3 m (l) × 3 m (p) × 2 m (h) contiene acqua pari all'80% della sua capacità. Il serbatoio si muove con velocità uniforme in direzione orizzontale su una superficie orizzontale liscia.
 
-i) La superficie libera dell'acqua sarà orizzontale? Se non lo è, disegna la natura della superficie libera. [0.5]
+i) La superficie libera dell'acqua sarà orizzontale? In caso contrario, abbozza la natura della superficie libera. [0.5]
 
-ii) A partire da $t = 5$ s, il serbatoio viene accelerato lungo la sua lunghezza a $a$ m/s2. La superficie libera dell'acqua sarà orizzontale? Se non lo è, disegna la natura della superficie libera. [0.5]
+ii) A partire da $t = 5$ s, il serbatoio viene accelerato lungo il proprio asse longitudinale con un'accelerazione di $a$ m/s². La superficie libera dell'acqua sarà orizzontale? In caso contrario, traccia uno schizzo della forma della superficie libera. [0.5]
 
-iii) Determinare il valore massimo di accelerazione $a$ in modo che l'acqua non si riversasse sul serbatoio. [3.0]
+iii) Determina il valore massimo dell'accelerazione $a$ tale che l'acqua non trabocchi dal serbatoio. [3.0]
 
-iv) Completa la seguente dichiarazione scegliendo l'opzione corretta. [1.0]
-Durante il movimento accelerato del serbatoio d'acqua una bolla d'aria intrappolata all'interno si muoverà ______.
-- a) Parallelamente alla direzione di accelerazione a.
-- b) In direzione opposta alla direzione di a.
+iv) Completa la seguente affermazione scegliendo l'opzione corretta. [1.0] Durante il moto accelerato del serbatoio d'acqua, una bolla d'aria intrappolata all'interno si muoverà ______.
+- a) Parallelo alla direzione dell'accelerazione a.
+- b) In una direzione opposta a quella di a.
 - c) Verticalmente verso l'alto.
-- d) In direzione perpendicolare alla superficie libera dell'acqua.
+- d) In una direzione perpendicolare alla superficie libera dell'acqua.
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Bubble (object)|Bubble]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Bubble (object)|Bubble]]
 **Fonte:** [Testo (PDF) — p.15](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
@@ -1859,43 +1879,43 @@ Some experiments were carried out using *Croton* sp. plants to understand the pr
 
 <div class="qlang-split" data-lang="it"></div>
 
-Alcuni esperimenti sono stati effettuati utilizzando *Croton* sp. Le piante per comprendere il processo di fotosintesi. Si è osservato che le foglie della pianta, esposte a luce per una durata più lunga, accumulavano più amido. Tuttavia, a causa della presenza di amido preformato nelle foglie, è stato difficile trovare la produttività netta in caso di esposizione fissa alla fonte luminosa. Pertanto, prima di iniziare l'esperimento era necessario ottenere foglie libere di amido nella pianta. [Total=5 punti]
+Sono stati condotti alcuni esperimenti utilizzando piante di *Croton* sp. per comprendere il processo di fotosintesi. Si è osservato che le foglie della pianta esposte alla luce per un periodo più lungo accumulavano più amido. Tuttavia, a causa della presenza di amido preformato nelle foglie, era difficile determinare la produttività netta in condizioni di esposizione fissa alla fonte luminosa. Pertanto, prima di avviare l'esperimento, era necessario ottenere foglie prive di amido nella pianta. [Totale=5 punti]
 
-1. Quale delle seguenti informazioni potrebbe aiutare a ottenere foglie libere di amido nella pianta? [0.5]
-- a) Esponere le foglie alla luce blu per 48 ore prima dell'inizio dell'esperimento.
-- b) Tenere la pianta al buio per circa 48 ore prima di iniziare l' esperimento.
-- c) Rimuovere l'amido dalle foglie con esosmosi, 48 ore prima dell'inizio dell'esperimento.
-- d) Tenere le foglie a luce rossa per 48 ore prima dell' inizio dell' esperimento.
+1. Quale delle seguenti opzioni aiuterebbe a ottenere foglie prive di amido nella pianta? [0.5]
+- a) Esponi le foglie alla luce blu per 48 ore prima di iniziare l'esperimento.
+- b) Tenere la pianta al buio per circa 48 ore prima di iniziare l'esperimento.
+- c) Rimuovere l'amido dalle foglie tramite esosmosi, 48 ore prima di iniziare l'esperimento.
+- d) Tenere le foglie esposte alla luce rossa per 48 ore prima di iniziare l'esperimento.
 
-2. Dopo un periodo di illuminazione, le foglie venivano bollite in alcol per renderle incolore. Quale dei seguenti elementi potrebbe essere utilizzato per testare il prodotto finale conservato nelle foglie? [0.5]
+2. Dopo un periodo di illuminazione, le foglie sono state bollite nell'alcol per renderle incolori. Quale delle seguenti opzioni potrebbe essere utilizzata per testare il prodotto finale conservato nelle foglie? [0.5]
 - a) Riduzione dell'anidride carbonica
-- b) Carta di litmo
+- b) Cartina di tornasole
 - c) Soluzione di iodio
 - d) Indicatore di ossigeno
 
-3. Durante l'esperimento si è inoltre notato che l'amido del prodotto finale si accumulava solo nelle celle contenenti plastide verde e quando veniva illuminato a lunghezze d'onda specifiche di luce. Qual è lo scopo immediato della lunghezza d'onda specifica della luce? [1.0]
-- a) Riduzione dell'anidride carbonica
-- b) Per la sintesi di glucosio
-- c) Escitazione della clorofila
-- d) Divisione dell'acqua in ioni di ossigeno e idrogeno.
+3. Durante l'esperimento si è inoltre osservato che l'amido, prodotto finale, si accumulava solo nelle cellule contenenti plastidi verdi e solo quando queste venivano illuminate con lunghezze d'onda luminose specifiche. Qual è lo scopo immediato della lunghezza d'onda luminosa specifica? [1.0]
+- a) Nella riduzione della anidride carbonica
+- b) Per la sintesi del glucosio
+- c) Eccitazione della clorofilla
+- d) Scissione dell'acqua in ossigeno e ione idrogeno.
 
-4. Alcune foglie libere di amido erano rivestite di cera su entrambe le superfici. L'impianto è stato mantenuto in condizioni ambientali normali. Alla fine dell'esperimento, le foglie rivestite di cera mostreranno probabilmente ______. [1.0]
-- accumulo di più acqua.
-- b) Scavare le foglie rivestite di cera.
-- aumento dell'accumulo di saccarosio.
+4. Alcune delle foglie prive di amido sono state rivestite di cera su entrambe le superfici. La pianta è stata mantenuta in condizioni ambientali normali. Al termine dell'esperimento, è probabile che le foglie rivestite di cera mostrino ______. [1.0]
+- a) Accumulo di più acqua.
+- b) Appassimento delle foglie rivestite di cera.
+- c) Aumento dell'accumulo di saccarosio.
 - d) Diminuzione del numero di cloroplasti.
 
-5. Durante le ore mattutine, con una lama sottile, si faceva un'incisione delle foglie in modo che il tessuto della fiamma fosse tagliato aperto. L'analisi del liquido che scorre fuori è risultata contenere una grande quantità di ______. [1.0]
-- a) Xylose
-- b) Ribosio
-- c) Sucrose
+5. Durante le ore mattutine, utilizzando una lama sottile, è stata praticata un'incisione sulle foglie in modo tale che il tessuto floematico venisse aperto. L'analisi del liquido che fuoriusciva ha rivelato la presenza di una quantità elevata di ______. [1.0]
+- a) Xilosio
+- b) Ribosi
+- c) Saccarosio
 - d) Galattosio
 
-6. Le foglie della pianta sono state omogeneizzate in un ambiente di tampone appropriato in condizioni di temperatura adeguate in un tubo di prova. In quali delle seguenti condizioni è probabile che si verifichi la fotosintesi nell'omogenato? [1.0]
-- a) Finché il tubo di prova è illuminato da luce bianca e la concentrazione di ossigeno è elevata.
-- b) Finché il tubo di prova è illuminato da luce bianca e il bicarbonato di sodio è presente.
-- c) Finché la concentrazione di ossigeno è elevata e il carbonato di sodio è presente nel tubo di prova.
-- d) Finché il tubo di prova è illuminato da luce bianca e il fosfato di potassio è presente.
+6. Le foglie della pianta sono state omogeneizzate in un ambiente tamponato appropriato, a condizioni di temperatura adeguate, all'interno di una provetta. In quale delle seguenti condizioni è probabile che la fotosintesi abbia luogo nell'omogeneato? [1.0]
+- a) Finché la provetta è illuminata da luce bianca e la concentrazione di ossigeno è elevata.
+- b) Finché la provetta è illuminata da luce bianca e contiene bicarbonato di sodio.
+- c) Finché la concentrazione di ossigeno è elevata e il carbonato di sodio è presente nella provetta.
+- d) Finché la provetta è illuminata da luce bianca e nella provetta è presente il fosfato di potassio.
 
 **Topic:** [[Biology]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -1936,19 +1956,15 @@ v) What is the velocity of sound in the ice? [0.5]
 
 <div class="qlang-split" data-lang="it"></div>
 
-A) La differenza di potenziale elettrostatico $V_B - V_A$ tra due punti A e B, corrispondente alle forze elettrostatiche, è definita come il cambiamento dell'energia potenziale elettrostatica per unità di carica mentre si muove da A a B. Una particella carica di massa di 0,02 kg si muove solo sotto forze elettrostatiche, da A a B con una differenza potenziale di 10 volt come mostrato. La velocità della particella a A è di 20 m/s e a B di 40 m/s e le loro direzioni sono perpendicolari. Calcola la carica q sulla particella. [Total=2 punti]
+A) La differenza di potenziale elettrostatico $V_B - V_A$ tra due punti A e B, corrispondente alle forze elettrostatiche, è definita come la variazione di energia potenziale elettrostatica per unità di carica quando questa si sposta da A a B. Una particella carica di massa 0,02 kg si muove sotto l'azione esclusiva delle forze elettrostatiche da A a B, con una differenza di potenziale di 10 volt come mostrato. La velocità della particella in A è di 20 m/s e in B è di 40 m/s; le direzioni delle velocità sono perpendicolari. Calcola la carica q della particella. [Totale=2 punti]
 
 <!--fig:start-->
-**Quesito 40**
+**Domanda 40**
 ![[INJSO2018-Question_p17_f1.png]]
 <!--fig:end-->
 
-B) Due elicotteri X e Y sono in galleggiamento a una distanza di 80 m l'uno dall'altro e di 10 m sopra la superficie del mare (vicino all'Antartide). I due elicotteri hanno rilevatori sonori. L'elicottero X è fermo, verticalmente sopra un blocco di ghiaccio speso di 50 m. (A fini di calcolo, la sezione verticale del blocco può essere considerata rettangolare). Una balena blu (W) è stazionata verticalmente sotto X e 50 m sotto la superficie dell'acqua in modo tale che non vi sia linea di vista tra Balena W e elicottero Y. Questa linea di visione interseca la superficie dell'acqua al punto M. [Total=3 punti]
-i) Quanta altezza di ghiaccio galleggia sopra la superficie del mare? [1.0]
-ii) Qual è la distanza tra YM e YW? [0.25 + 0.25]
-iii) Quanto tempo ci vuole per il suono di viaggiare da W a Y dopo che W fa il suono? [0.5]
-iv) Quanto tempo ci vuole per il suono per viaggiare da W a X? [0.5]
-v) Qual è la velocità del suono nel ghiaccio? [0.5]
+B) Due elicotteri, X e Y, sono in volo a punto fisso a una distanza di 80 m l'uno dall'altro e a 10 m sopra la superficie del mare (vicino all'Antartide). I due elicotteri sono dotati di rilevatori sonori. L'elicottero X è fermo, verticalmente sopra un blocco di ghiaccio spesso 50 m. (Ai fini del calcolo, la sezione verticale del blocco può essere considerata un rettangolo). Una balena azzurra (W) è ferma verticalmente sotto X e a 50 m sotto la superficie dell'acqua, in modo tale che non vi sia linea di vista tra la balena W e l'elicottero Y. Questa linea di vista interseca la superficie dell'acqua nel punto M. [Totale=3 punti]
+i) Quanta altezza di ghiaccio sporge al di sopra della superficie del mare? [1.0] ii) Quali sono le distanze YM e YW? [0.25 + 0.25] iii) Quanto tempo impiega il suono a propagarsi da W a Y dopo che W emette il suono? [0.5] iv) Quanto tempo impiega il suono a propagarsi da W a X? [0.5] v) Qual è la velocità del suono nel ghiaccio? [0.5]
 
 **Topic:** [[Electrostatics]], [[Oscillations & Waves]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -2046,39 +2062,39 @@ C) Which of the following represents the correct sequence representing an increa
 
 <div class="qlang-split" data-lang="it"></div>
 
-A) Un'analisi delle catene alimentari e del flusso energetico all'interno di un ecosistema fornisce una comprensione importante delle contingenze e delle reciproche dipendenze degli organismi. La seguente immagine raffigura il flusso di energia all'interno di alcuni membri di un ecosistema di prati.
+A) Un'analisi delle catene alimentari e del flusso energetico all'interno di un ecosistema consente di comprendere meglio le contingenze e le dipendenze reciproche degli organismi. La seguente immagine rappresenta il flusso energetico all'interno di alcuni componenti di un ecosistema prativo.
 
 <!--fig:start-->
-**Quesito 42**
+**Domanda 42**
 ![[INJSO2018-Question_p19_f1.png]]
 <!--fig:end-->
 
-L'erba del sistema ecologico di cui sopra trasdue 120.000 J di luce solare e la fissa in 12.000 J di energia. Si constata che il 90% dell'energia di un livello trofico non viene trasmesso al livello trofico successivo. Supponiamo inoltre che l'energia trasferita da un livello trofico all'altro sia ugualmente condivisa tra i diversi organismi a quel livello trofico. [Total=5 punti]
+L'erba nell'ecosistema sopra indicato trasduce 120.000 J di luce solare e li fissa sotto forma di 12.000 J di energia. È stato stabilito che il 90% dell'energia di un livello trofico non viene trasmesso al livello trofico successivo. Si supponga inoltre che l'energia trasferita da un livello trofico al successivo venga ripartita in modo uguale tra i diversi organismi appartenenti a quel livello trofico. [Totale=5 punti]
 
 I) Quante catene alimentari sono presenti nella rete alimentare raffigurata sopra? [0.5]
 
-II) Sulla base delle informazioni sopra indicate, indicare la quantità di energia che un organismo (A a F) può aver ricevuto da un organismo dal livello trofico precedente. [0.5]
+II) Sulla base delle informazioni sopra riportate, indicare la quantità di energia che un organismo (da A a F) potrebbe aver ricevuto da un organismo del livello trofico precedente. [0.5]
 
-III) Nella rete alimentare illustrata sopra, identificare il collegamento più energeticamente efficiente per il consumatore terziario. [1.5]
+III) Nella rete trofica raffigurata sopra, individua il legame più efficiente dal punto di vista energetico per il consumatore terziario. [1.5]
 
-B) Supponiamo che un insetto mangi sementi di piante contenenti 100 J di energia. Una parte di questa energia viene persa o non assimilata sotto forma di feci, mentre il resto viene assimilato attraverso la respirazione e la produzione di biomassa. Consuma 36 J di tale energia per la respirazione e espelle 52 J nelle sue feci. [1.0]
-i) Quanto è la produzione secondaria netta dell'insetto?
+B) Si supponga che un insetto mangi semi vegetali contenenti 100 J di energia. Una parte di questa energia va persa o non viene assimilata sotto forma di escrementi, mentre il resto viene assimilato tramite la respirazione e la produzione di biomassa. L'insetto utilizza 36 J di tale energia per la respirazione ed espelle 52 J con gli escrementi. [1.0]
+i) Quanto vale la produzione secondaria netta dell'insetto?
 - (a) 12 J
 - (b) 48 J
 - (c) 24 J
 - (d) 36 J
 
-ii) L'efficienza produttiva è la percentuale di energia immagazzinata negli alimenti assimilati che non viene utilizzata per la respirazione. Qual è l'efficienza produttiva dell'insetto descritto sopra? [1.0]
+ii) L'efficienza produttiva è la percentuale dell'energia immagazzinata nel cibo assimilato che non viene utilizzata per la respirazione. Nel caso dell'insetto descritto sopra, quale sarà la sua efficienza produttiva? [1.0]
 - (a) 5.8 %
 - (b) 25 %
 - (c) 75 %
 - (d) 92 %
 
-C) Qual di queste indica la corretta sequenza che rappresenta un aumento dell'ordine di efficienza della produzione di biomassa? [0.5]
-- a) Uccelli → Mammiferi → Pesci → Microorganismi
-- b) Microorganismi → Uccelli → Pesci → Mammiferi
-- c) Pesci → Uccelli → Mammiferi → Microorganismi
-- (d) Mammiferi → Pesci → Uccelli → Microorganismi
+C) Quale delle seguenti opzioni rappresenta la sequenza corretta che indica un ordine crescente delle efficienze di produzione della biomassa? [0.5]
+- (a) Uccelli → Mammiferi → Pesci → Microorganismi
+- (b) Microrganismi → Uccelli → Pesci → Mammiferi
+- (c) Pesci → Uccelli → Mammiferi → Microorganismi
+- (d) Mammiferi → Pesci → Uccelli → Microrganismi
 
 **Topic:** [[Biology]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]

@@ -50,48 +50,44 @@ Considerando ancora trascurabili sia la capacità termica del recipiente che la 
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Differential Equations (metodo)|Differential Equations]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1yHtmbLqiurt4uQmBPCiZGLuuWSUN9nDU/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1O_110z4xV0xp1_XRb_gJwYkSdk3VO7Nx/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following is the list of the main types of heat transfer:
+**Problem 3 – Heat Transfer** [22 Points]
 
-An electric heater shall deliver a power of $P_0 = 150\,\text{W}$. It is immediately $t = 0$ inserted into a container containing a mixture of liquid water and ice, at $0\,^\circ\text{C}$ and standard pressure; both $m_0$ the initial ice mass and $M$ the total mass of the mixture. The mixture is mixed so that its temperature $T$ is always uniform throughout its mass.
+An electric heater delivers a power of $P_0 = 150\,\text{W}$. At the instant $t = 0$, it is placed in a container holding a mixture of liquid water and ice, at $0\,^\circ\text{C}$ and at standard pressure; let $m_0$ be the initial mass of ice and $M$ be the total mass of the mixture. The mixture is stirred in such a way that its temperature $T$ is always uniform throughout its mass.
 
-**ADJ:** in this problem the temperatures are all expressed in °C; they are written with the capital $T$ to distinguish them from the time ($t$ minuscule).
+**ATTENTION:** In this problem, all temperatures are expressed in °C; they are written with the capital $T$ to distinguish them from times (the lowercase $t$).
 
-The system consisting of the mixture with the heater immersed in the mixture is initially assumed to not exchange heat with the external environment, since both the heat capacity of the container and the amount of water evaporated before boiling are negligible.
+Initially, assume that the system consisting of the mixture with the heater immersed in it does not exchange heat with the external environment, considering both the heat capacity of the vessel and the amount of water evaporated before boiling to be negligible.
 
-1. Determine, according to $P_0$, $M$, $m_0$ and the necessary constants, the instant $t_0$ at which the ice completely melted and the subsequent temperature change of the mixture $dT$ over time $dt$. Draw a qualitative chart of the temperature of the mixture $T$ over time $t$, starting at $t = 0$ until boiling, indicating on it the above values: $t_0$, $dT$ and $dt$.
+1. Determine, as a function of $P_0$, $M$, $m_0$ and the necessary constants, the instant $t_0$ at which the ice has completely melted and the subsequent variation of the temperature of the mixture $dT$ over time $dt$. Draw a qualitative graph of the variation of the temperature $T$ of the mixture over time $t$, starting from the instant $t = 0$ up to boiling, indicating on it the quantities found above: $t_0$, $dT$ and $dt$.
 
-If the system exchanges heat with the external environment, the temperature trend of the mixture $T$, in terms of time $t$, is as shown in the graph.
+If, on the other hand, the system exchanges heat with the external environment, the variation of the temperature $T$ of the mixture as a function of time $t$ is as shown in the attached graph.
 
-Assume that the heat dispersed outside per unit time is proportional to the temperature difference between the mixture and the external environment:
-$$\frac{dQ}{dt} = \alpha\,(T - T_a)$$
-where $T$ is still the temperature of the mixture, $T_a$ is the ambient temperature and $\alpha$ is a temperature independent parameter. Assume that the ambient temperature is constant and $T_a = 0\,^\circ\text{C}$, so that it is more simply:
-$$\frac{dQ}{dt} = \alpha\,T$$
-with $T$ always expressed in °C.
+Suppose that the heat dissipated to the outside per unit time is proportional to the temperature difference between the mixture and the external environment: $$\frac{dQ}{dt} = \alpha\,(T - T_a)$$, where $T$ is still the temperature of the mixture, $T_a$ is the ambient temperature, and $\alpha$ is a parameter independent of temperature. Assume that the ambient temperature is constant and equals $T_a = 0\,^\circ\text{C}$, so that it becomes simpler: $$\frac{dQ}{dt} = \alpha\,T$$, with $T$ always expressed in °C.
 
-Considering that both the heat capacity of the container and the amount of water evaporated before boiling are still negligible, the following questions are answered by drawing the necessary data from the $T(t)$ chart.
+Assuming that both the heat capacity of the container and the amount of water that evaporates before boiling are still negligible, answer the following questions, deriving the necessary data from the graph $T(t)$.
 
-2. Determine the initial mass $m_0$ of the ice in the mixture.
+2. Determine the initial mass $m_0$ of ice in the mixture.
 3. Determine the total mass $M$ of the mixture.
 4. Determine the parameter $\alpha$.
-5. Determine the maximum heat output $P_{\max}$ so that the water does not boil.
-6. By maintaining the same values for masses and the coefficient $\alpha$, determine the time $t^*$ at which the boiling of water would start if the power emitted by the electric heater was $P^* = 425\,\text{W}$.
+5. Determine the maximum power $P_{\max}$ of the heater such that the water does not reach boiling point.
+6. Keeping the same values for the masses and for the coefficient $\alpha$, determine the time $t^*$ at which the boiling of water would begin if the power emitted by the electric heater were $P^* = 425\,\text{W}$.
 
-**BEN NOTE:** The attached graph can be used to trace geometric constructions useful for obtaining the answers; it must then be returned together with the solution sheets.
+**NOTA BENE:** The attached diagram may be used to draw geometric constructions that help derive the answers; it must therefore be returned together with the solution sheets.
 <!--fig:start-->
 ![[_attachments/2liv19T-Grf/2liv19T-Grf_p1_f1.png]]
-*Graph T(t) with heat dispersion*
+*T(t) graph with heat dispersion*
 <!--fig:end-->
 
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Differential Equations (metodo)|Differential Equations]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1yHtmbLqiurt4uQmBPCiZGLuuWSUN9nDU/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1O_110z4xV0xp1_XRb_gJwYkSdk3VO7Nx/view)

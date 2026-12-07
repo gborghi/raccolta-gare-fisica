@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2017 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/disk,object/block,object/inclined-plane,object/conducting-sphere,object/planet"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2017 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/disk,object/block,object/inclined-plane,object/conducting-sphere,object/planet,topic/thermodynamics,topic/conservation-of-energy,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -110,7 +110,7 @@ Quale delle cifre potrebbe rappresentare correttamente le posizioni dei due pian
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2017 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/block,object/wire,object/battery,object/lens"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2017 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/block,object/wire,object/battery,object/lens,topic/newtonian-mechanics,topic/circuits,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -159,7 +159,7 @@ Determina la temperatura a cui il filo si riscalda ora.
 Problema minore (10 punti)
 Immagine spostata
 Una lente sottile forma un'immagine di un oggetto, come mostrato nella figura.
-Determina la lunghezza focale della lente. Usa il righello tracciato come scala. Inoltre, disegna l'immagine risultante quando una seconda lente identica è posta direttamente dietro la prima.
+Determina la lunghezza focale della lente. Usare il ruler tracciato come scala. Inoltre, disegni l'immagine risultante quando una seconda, identica lente è posta direttamente dietro la prima.
 
 **Topic:** [[Newtonian Mechanics]], [[Circuits]], [[Geometric Optics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -169,7 +169,7 @@ Determina la lunghezza focale della lente. Usa il righello tracciato come scala.
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2017 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2017 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,topic/thermodynamics,topic/fluid-mechanics,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -362,183 +362,16 @@ Prof. Dr. Johann
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 3 (10 punti)
-Livello marino
-La ricerca sul clima suppone che il riscaldamento globale, accompagnato dal fusione dei ghiacci e dall'aumento del livello del mare, porterà a un cambiamento radicale delle condizioni di vita sulla Terra. Anche se sono necessari modelli complessi per uno studio preciso dell'aumento del livello del mare, puoi effettuare alcune stime approssimative con semplici considerazioni.
-a) Estimare quanto il livello del mare aumenta all'anno a causa dell'espansione termica dell'acqua marina sola, se la temperatura media del mare aumenta di 1,5 mK all'anno.
-L'espansione termica dell'acqua marina ha attualmente, insieme al melting dei ghiacciai, la più grande influenza sull'aumento generale del livello del mare. Un fusione delle masse di ghiaccio polari, tuttavia, avrebbe effetti molto più drammatici.
-b) giustificare che il melting del ghiaccio marino nell'Artico non porti a un aumento significativo del livello del mare. Give one reason why this melting nonostante contribuisce a un aumento più rapido della temperatura del mare.
-c) Estimare quanto il livello del mare aumenterà all'anno se le masse di ghiaccio in Antartide e in Groenlandia si sciolgono uniformemente e completamente nei prossimi 10.000 anni. Indicare se l'aumento effettivamente risultante dal melting è piuttosto superiore o piuttosto inferiore alla tua stima, e giustificare la tua dichiarazione.
-Per le considerazioni, è possibile utilizzare i seguenti valori numerici:
-Densità di acqua fresca
-$\rho_\text{Wasser} = 1{,}00 \cdot 10^3\ \text{kg m}^{-3}$
-Densità di ghiaccio
-$\rho_\text{Eis} = 0{,}92 \cdot 10^3\ \text{kg m}^{-3}$
-Mean density of seawater
-$\rho_\text{Meer} = 1{,}03 \cdot 10^3\ \text{kg m}^{-3}$
-Coefficiente di espansione del volume medio di acqua di mare $\gamma_\text{Wasser} = 2 \cdot 10^{-4}\ \text{K}^{-1}$
-Area di superficie di tutti gli oceani del mondo
-$A_\text{Meer} = 362 \cdot 10^6\ \text{km}^2$
-Mean ocean depth
-$d_\text{Meer} = 3{,}8\ \text{km}$
-Area della calotta glaciale antartica
-$A_\text{Antarktis} = 14 \cdot 10^6\ \text{km}^2$
-Spessore medio della calotta di ghiaccio antartico
-$d_\text{Antarktis} = 2{,}1\ \text{km}$
-Area della calotta glaciale del Groenlandia
-$A_\text{Grönland} = 1{,}7 \cdot 10^6\ \text{km}^2$
-Mean thickness of the Greenland ice sheet
-$d_\text{Grönland} = 1{,}7\ \text{km}$
-Immagine satellitare composta dell'Antartide.
-Addresses of the regional coordinators
-I coordinatori regionali coordinano il corso dei primi due round nei singoli stati federali.
-Sono i vostri punti di contatto fino al terzo round.
-Baden-Württemberg
-OStR Fabian Bühler
-La scuola di Störck
-Strada della donna d'amore 1
-88348 Bad Saulgau
-baden-wuerttemberg@ipho.info
-Baviera
-OStR Thomas Hellerl
-Luisenburg-Gymnasium Wunsiedel
-Str. Burggraf-Friedrich. 9
-95632 Residenze
-bayern@ipho.info
-Berlino
-- Il signor Dott. Domenica di Rainer
-Scuola di scuola superiore
-Rudower Str. 184
-12351 Berlino
-berlin@ipho.info
-Brandenburg
-Str. di fiocchi
-Carl-Friedrich-Gauß-Gymnasium
-Str. Friedrich-Ebert 52
-15234 Francoforte (Oder)
-Brandenburg@ipho.info
-Bremeno
-- Il signor Dott. Manfred Legno fresco
-Lloyd Gymnasium Bremerhaven
-Strada Grazer . 61
-27568 Bremerhaven
-Bremen@ipho.info
-Offerte connesse con l'Olimpiade di Fisica
-Oltre ai round di selezione, ci sono una serie di offerte eccitanti nell'ambiente della Olimpiada di Fisica, in cui puoi approfondire le tue conoscenze e che puoi utilizzare per la competizione.
-Olimpiadi regionali, competizioni per la scuola media, ricerca giovanile
-Per il secondo round della Physics Olympiad puoi anche qualificarti attraverso le olimpiadi regionali di fisica offerte in alcuni stati federali, il concorso nazionale di fisica MNU, o un successo nella categoria fisica alla ricerca giovanile a livello regionale. I coordinatori regionali o la gestione della concorrenza ti aiuteranno con le domande in merito.
-Associazione Orpheus
-Un buon punto di contatto per le domande sulla competizione è anche l'Orpheus Association, fondata da ex partecipanti. Se volete approfondire le vostre conoscenze di fisica e preparare, insieme a persone affatto simili, per il concorso di selezione per l'Olimpiade Internazionale di fisica, allora il seminario Orpheus è sicuramente qualcosa per voi. Dal 6 al 9 ottobre 2016, ex partecipanti alla Physics Olympiad di Jena organizzano il seminario Orpheus di quest'anno. Ulteriori dettagli sono disponibili su www.orpheus-verein.de.
-L'Agenzia europea
-OStR Carsten Reich
-La scuola di Margaretha-Rothe
-Lungo-velocità 5
-22307 Importo
-hamburg@ipho.info
-Hesse
-StR Jörg Steiper
-Scuola Albert-Schweitzer
-Centro di ricerca per studenti di Nordhessen
-Str. Cologne 89
-34119 Casella
-hessen@ipho.info
-Mecklenburg-Vorpommern
-PD Dr. Heidi legno di legno
-Università di Rostock
-Istituzione di fisica
-18051 Rostock
-Mecklenburg-vorpommern@ipho.info
-La Germania
-OStR Dirk Brockmann-Behnsen
-Cammino di croce
-30171 Hannover
-e il Prof. Dr. Gunnari Friege
-IDMP Università di Hannover
-Giardini balenici 1
-30167 Hannover
-niedersachsen@ipho.info
-R.N.R. Arnsberg
-LRSD Thomas Daub
-Regione di Arnsberg
-Laurentiusstraße 1
-59821 Arnsberg
-nrw-arnsberg@ipho.info
-NRW Detmold
-LRSD Michael Hypius
-Regione Detmold
-Via Leopold 13-15
-32756 Detmold
-nrw-detmold@ipho.info
-NRW Düsseldorf
-LRSD Norbert Stirba
-Regione di Düsseldorf
-Al Bonneshof 35
-40474 Düsseldorf
-nrw-duesseldorf@ipho.info
-Cologne, Repubblica federale di Germania
-StD Dieter Stauder
-Centro di formazione degli insegnanti scolastici Bonn
-Godesberger Allee 136
-53175 Bonn
-nrw-koeln@ipho.info
-Mosta di ferro
-LRSD Ursula Klee e
-Reinhard Beer
-Municipalità di Munster
-Albrecht-Thaer Str. 9
-48147 campioni
-nrw-muenster@ipho.info
-Rinasco-Pfalz
-StD Christoph Holtwiesche
-IGS Mainz-Hechtsheim
-Ringstr. 41 B
-55129 Maggiore
-Rheinland-pfalz@ipho.info
-Saarland
-Il Dott. Doris Simon
-Seminario di studio di Stato
-per i livelli secondari I e II
-a scuola superiore e
-Scuole di formazione
-Beethovenstr. 26
-66125 ponti di mare
-saarland@ipho.info
-Sassonia
-Gioias, il capo della polizia
-La scuola superiore di Wilhelm-Ostwald
-Strada Willi-Bredel. 15
-04279 Leipzig
-Sachsen@ipho.info
-Sassonia-Annault
-Lutz Bothendorf
-La scuola superiore di Werner von Siemens
-Strada Stendal . 10
-39106 Magdeburgo
-Sachsen-anhalt@ipho.info
-Schleswig-Holstein
-OStR Stefan Burzin
-La scuola superiore di Werner-Heisenberg
-Via Rosa 41
-25746 Pagano
-Schleswig-holstein@ipho.info
-Turin
-Bernd Danno
-Carl Zeiss High School
-Scuola speciale con
-- La matematica e la tecnologia naturale. Direzione
-Strada Erich-Kuithan. 7
-07743 Jena
-thueringen@ipho.info
-Cari studenti, cari genitori,
-Cari insegnanti,
-I risultati delle scienze naturali influenzano la nostra vita quotidiana in larga misura; sono onnipresenti. Chi conosce di più biologia, chimica, fisica e ambiente può anche partecipare meglio a discussioni su come vogliamo plasmare il nostro futuro. È quindi importante svegliare in molti giovani, all'inizio, la curiosità e il fascino che emanano dalla scienza e dalla ricerca.
-Il Ministero federale dell'istruzione e della ricerca è stato impegnato per molti anni a risvegliare l'interesse dei giovani per le scienze naturali. Per questo, sosteniamo varie competizioni giovanili su argomenti provenienti da matematica, scienze naturali e tecnologia. Vogliamo incoraggiare gli studenti a dimostrare le loro capacità al di là delle lezioni di materie regolari e a scoprire i loro talenti.
+Problema 3 (10 punti) Ricerca sul clima e livello del mare: si presume che il riscaldamento globale, accompagnato dallo scioglimento delle masse di ghiaccio e dall'innalzamento del livello del mare, porterà a un cambiamento radicale delle condizioni di vita sulla Terra. Sebbene per uno studio preciso dell'innalzamento del livello del mare siano necessari modelli complessi, è possibile effettuare alcune stime approssimative mediante semplici considerazioni.
+a) Stimare di quanto aumenta ogni anno il livello del mare a causa della sola espansione termica dell'acqua di mare, se la temperatura media del mare aumenta di 1,5 mK all'anno.
+Attualmente, l'espansione termica dell'acqua di mare, insieme allo scioglimento dei ghiacciai, è il fattore che influisce di più sull'innalzamento complessivo del livello del mare. Lo scioglimento delle masse di ghiaccio polari, tuttavia, avrebbe effetti di gran lunga più drammatici.
+b) Giustifica il fatto che lo scioglimento del ghiaccio marino nell'Artico non comporti un aumento significativo del livello del mare. Fornisci un motivo per cui, nonostante ciò, tale scioglimento contribuisce a un più rapido aumento della temperatura del mare.
+c) Stima di quanto aumenta il livello del mare ogni anno se le masse di ghiaccio in Antartide e in Groenlandia si sciolgono in modo uniforme e completo nel corso dei prossimi 10.000 anni. Indica se l'innalzamento effettivamente determinato dallo scioglimento è piuttosto superiore o piuttosto inferiore alla tua stima, e giustifica la tua affermazione.
+Per le considerazioni, puoi utilizzare i seguenti valori numerici: densità dell'acqua dolce $\rho_\text{Wasser} = 1{,}00 \cdot 10^3\ \text{kg m}^{-3}$, densità del ghiaccio $\rho_\text{Eis} = 0{,}92 \cdot 10^3\ \text{kg m}^{-3}$, densità media dell'acqua di mare $\rho_\text{Meer} = 1{,}03 \cdot 10^3\ \text{kg m}^{-3}$, coefficiente medio di dilatazione volumica dell'acqua di mare $\gamma_\text{Wasser} = 2 \cdot 10^{-4}\ \text{K}^{-1}$, superficie totale degli oceani del mondo $A_\text{Meer} = 362 \cdot 10^6\ \text{km}^2$, profondità media degli oceani $d_\text{Meer} = 3{,}8\ \text{km}$, area della calotta glaciale antartica $A_\text{Antarktis} = 14 \cdot 10^6\ \text{km}^2$, spessore medio della calotta glaciale antartica $d_\text{Antarktis} = 2{,}1\ \text{km}$, area della calotta glaciale groenlandese $A_\text{Grönland} = 1{,}7 \cdot 10^6\ \text{km}^2$, spessore medio della calotta glaciale groenlandese $d_\text{Grönland} = 1{,}7\ \text{km}$. Immagine satellitare composita dell'Antartide. Indirizzi dei coordinatori regionali. I coordinatori regionali coordinano lo svolgimento dei primi due turni nei singoli Länder federali. Fino al terzo turno, sono i tuoi referenti. Baden-Württemberg OStR Fabian Bühler Störck-Gymnasium Liebfrauenstraße 1 88348 Bad Saulgau baden-wuerttemberg@ipho.info Baviera OStR Thomas Hellerl Luisenburg-Gymnasium Wunsiedel Burggraf-Friedrich-Str. 9 95632 Wunsiedel bayern@ipho.info Berlino StR Dr. Rainer Sonntag Lise-Meitner-Schule Rudower Str. 184 12351 Berlino berlin@ipho.info Brandeburgo StR Reiner Bohn Carl-Friedrich-Gauß-Gymnasium Friedrich-Ebert-Str. 52 15234 Frankfurt(Oder) brandenburg@ipho.info Brema StR Dr. Manfred Frischholz Lloyd Gymnasium Bremerhaven Grazer Str. 61 27568 Bremerhaven bremen@ipho.info Iniziative legate all'Olimpiade di Fisica. Oltre ai turni di selezione, nell'ambito dell'Olimpiade di Fisica sono previste una serie di iniziative interessanti grazie alle quali puoi approfondire le tue conoscenze e avvalerti di tali opportunità per la competizione. Olimpiadi regionali, gare per le scuole medie, Jugend Forscht. Per il secondo turno dell'Olimpiade di Fisica puoi qualificarti anche tramite le Olimpiadi di Fisica regionali offerte in alcuni Länder federali, la gara nazionale di Fisica MNU o ottenendo un buon risultato nella categoria Fisica di Jugend Forscht a livello regionale. I coordinatori regionali o la direzione della competizione ti assisteranno in caso di domande al riguardo. Associazione Orpheus. Un buon punto di riferimento per le domande sulla competizione è anche l'associazione Orpheus, fondata da ex partecipanti. Se desideri approfondire le tue conoscenze di fisica e prepararti, insieme a persone che la pensano allo stesso modo, alla competizione di selezione per l'Olimpiade Internazionale di Fisica, allora il seminario Orpheus fa senz'altro al caso tuo. Dal 6 al 9 ottobre 2016, ex partecipanti dell'Olimpiade di Fisica organizzeranno a Jena il seminario Orpheus di quest'anno. Ulteriori dettagli sono disponibili su www.orpheus-verein.de. Amburgo OStR Carsten Reich Margaretha-Rothe-Gymnasium Langenfort 5 22307 Amburgo hamburg@ipho.info Assia StR Jörg Steiper Albert-Schweitzer-Schule Schülerforschungszentrum Nordhessen Kölnische Str. 89 34119 Kassel hessen@ipho.info Meclemburgo-Pomerania Anteriore PD Dr. Heidi Reinholz Universität Rostock Institut für Physik 18051 Rostock mecklenburg-vorpommern@ipho.info Bassa Sassonia OStR Dirk Brockmann-Behnsen Krausenstraße 39 30171 Hannover e Prof. Dr. Gunnar Friege IDMP Universität Hannover Welfengarten 1 30167 Hannover niedersachsen@ipho.info Renania Settentrionale-Vestfalia Arnsberg LRSD Thomas Daub Bezirksregierung Arnsberg Laurentiusstraße 1 59821 Arnsberg nrw-arnsberg@ipho.info Renania Settentrionale-Vestfalia Detmold LRSD Michael Hypius Bezirksregierung Detmold Leopoldstraße 13-15 32756 Detmold nrw-detmold@ipho.info Renania Settentrionale-Vestfalia Düsseldorf LRSD Norbert Stirba Bezirksregierung Düsseldorf Am Bonneshof 35 40474 Düsseldorf nrw-duesseldorf@ipho.info Renania Settentrionale-Vestfalia Colonia StD Dieter Stauder Zentrum für schulpraktische Lehrerausbildung Bonn Godesberger Allee 136 53175 Bonn nrw-koeln@ipho.info Renania Settentrionale-Vestfalia Münster LRSD’ Ursula Klee e Reinhard Beer Bezirksregierung Münster Albrecht-Thaer-Str. 9 48147 Münster nrw-muenster@ipho.info Renania-Palatinato StD Christoph Holtwiesche IGS Mainz-Hechtsheim Ringstr. 41 B 55129 Magonza rheinland-pfalz@ipho.info Saarland StD’ Dr. Doris Simon Staatliches Studienseminar für die Sekundarstufen I und II an Gymnasien und Gemeinschaftsschulen Beethovenstr. 26 66125 Saarbrücken saarland@ipho.info Sassonia Joachim Brucherseifer Wilhelm-Ostwald-Gymnasium Willi-Bredel-Str. 15 04279 Lipsia sachsen@ipho.info Sassonia-Anhalt Lutz Bothendorf Werner-von-Siemens Gymnasium Stendaler Str. 10 39106 Magdeburgo sachsen-anhalt@ipho.info Schleswig-Holstein OStR Stefan Burzin Werner-Heisenberg-Gymnasium Rosenstraße 41 25746 Heide schleswig-holstein@ipho.info Turingia Bernd Schade Carl-Zeiss-Gymnasium Spezialschule mit math.-naturw.-techn. Richtung Erich-Kuithan-Str. 7 07743 Jena thueringen@ipho.info Cari studenti, cari genitori, cari insegnanti, Le scoperte delle scienze naturali plasmano in larga misura la nostra vita quotidiana; esse sono onnipresenti. Chi sa di più di biologia, chimica, fisica e ambiente può anche partecipare meglio alle discussioni su come vogliamo plasmare il nostro futuro. È quindi importante risvegliare in molti giovani, fin da piccoli, la curiosità e il fascino che emanano dalla scienza e dalla ricerca. Il Ministero federale dell'Istruzione e della Ricerca si impegna da molti anni a suscitare nei giovani l'interesse per le scienze naturali. A tal fine, sosteniamo varie competizioni giovanili su temi di matematica, scienze naturali e tecnologia. Vogliamo incoraggiare gli studenti a dimostrare le proprie capacità al di fuori delle normali lezioni disciplinari e a scoprire i propri talenti.
 
-Le competizioni scientifiche organizzate dall'Istituto Leibniz per la Scienza e la Matematica (IPN), i ScienceOlympiaden e la Federal Environmental Competition, offrono molte opportunità per questo. Ogni anno, circa 10.000 studenti della quinta elementare registrano in tutto il paese. Problemi eccitanti e impegnativi di biologia, chimica e fisica stimolare la riflessione e motivare gli studenti a approfondire le proprie conoscenze. Nel quadro di progetti su temi ambientali o di sostenibilità, i partecipanti hanno anche la possibilità di essere creativi e di sviluppare idee. Oltre a questo, si presentano molte opportunità per incontrare persone di mentalità simile e formare nuove amicizie.
+Le competizioni scientifiche organizzate dall'Istituto Leibniz per l'educazione scientifica e matematica (IPN), le ScienceOlympiaden e la Competizione federale sull'ambiente offrono molte opportunità in tal senso. Ogni anno, a livello nazionale, si iscrivono circa 10.000 studenti a partire dalla quinta classe. Problemi stimolanti e impegnativi tratti da biologia, chimica e fisica stimolano la riflessione e motivano gli studenti ad approfondire le proprie conoscenze. Nell'ambito di progetti su temi ambientali o legati alla sostenibilità, ai partecipanti viene inoltre offerta l'opportunità di essere creativi e di sviluppare idee. Oltre a ciò, sorgono molte occasioni per incontrare persone con le stesse idee e per stringere nuove amicizie.
 
-Vale la pena partecipare alle competizioni. Invito quindi tutti gli studenti a scoprire i campionati scientifici e il concorso federale per l'ambiente e a seguire il motto dei concorsi:
-"Mostra il tuo talento!"
-Prof. Dr. Giovanni
+Vale la pena di partecipare alle competizioni. Pertanto, invito calorosamente tutti gli studenti a scoprire di persona la ScienceOlympiaden e la Competizione federale sull'ambiente e a seguire il motto delle competizioni: "Mostra il tuo talento!". Prof. Dr. Johann
 
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]], [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]

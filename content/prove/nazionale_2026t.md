@@ -406,7 +406,7 @@ Un carrello è pieno d'acqua fino a un'altezza di $80\ \mathrm{cm}$. Esso viene 
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1y34RZDzWQuwnPjUc1rCA1ynxGcsVXr2f/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)
 
@@ -422,7 +422,7 @@ The following is the maximum amount of the measurement: The following informatio
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1y34RZDzWQuwnPjUc1rCA1ynxGcsVXr2f/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)
 
@@ -464,6 +464,8 @@ Consider a proton $p$, initially at rest, that is struck by a photon $\gamma$ wi
 **Objects:** [[Photon (object)|Photon]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1y34RZDzWQuwnPjUc1rCA1ynxGcsVXr2f/view)
 **Answer:** **1.4469×10^2 MeV** · [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)
+
+
 
 <span class="atom-split" id="q13" data-atom="q13" data-title="GaS 2026 Nazionale Squadre — Problema 13" data-tags="nazione/italia,tipo-gara/squadre,livello/nazionale,difficolta/4,multidisciplina/bi,topic/rotational-dynamics,topic/conservation-of-energy,argomento/meccanica,object/ball"></span>
 
@@ -577,10 +579,15 @@ Le più avanzate indagini astronomiche riescono a rilevare oggetti che hanno una
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Planet Nine**
+Planet Nine
 
-The most advanced astronomical surveys are able to detect objects that have an apparent luminosity equal to $10^{-20}$ times that of the Sun. If a planet identical to Earth orbited in the outskirts of the Solar System, at what maximum distance from the Sun would it have to be in order to be visible in astronomical surveys?
+The most advanced astronomical surveys are able to detect objects whose apparent brightness is $10^{-20}$ times that of the Sun. If a planet identical to Earth were orbiting at the periphery of the Solar System, what maximum distance from the Sun would it have to be at in order to be visible in astronomical surveys?
 
 **Unit of measurement:** m. **Required precision:** 45.0%.
 
+**Topic:** [[Astrophysics]], [[Geometric Optics]]
+**Metodi:** [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1y34RZDzWQuwnPjUc1rCA1ynxGcsVXr2f/view)
 **Answer:** **6.5845×10^13 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)

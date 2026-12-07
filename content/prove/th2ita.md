@@ -96,90 +96,89 @@ b) Quanti chilogrammi al secondo di aria attraversa il sistema? (0.5 punti)
 **Topic:** [[Fluid Mechanics]], [[Thermodynamics]], [[Conservation of Energy]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Continuity Equation (metodo)|Continuity Equation]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
-**Objects:** [[Gas (object)|Gas]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Gas (object)|Gas]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1zq835MElj0WNjtwjA71fa1vgVajsVLgS/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Introduzione**
+**Introduction**
 
-2. The Physics of the Fireplace
+2. The Physics of the Chimney
 
-The gaseous combustion products are released into the atmosphere (atmospheric temperature $T_\text{air}$) through a cylindrical chimney of $A$ section and height $h$ (see Fig. 1). The solid fuel is burned in the furnace at $T_\text{Smoke}$. The volume of gas produced in the furnace unit of time is indicated by $B$.
+The gaseous products of combustion are released into the atmosphere (atmospheric temperature $T_\text{air}$) through a cylindrical chimney with cross-section $A$ and height $h$ (see Fig. 1). The solid fuel is burned in the furnace at temperature $T_\text{Smoke}$. $B$ denotes the volume of gas produced per unit time in the furnace.
 
-You can assume that:
+You may assume that:
 
-- the speed of the gas in the furnace is negligible
+- The gas velocity in the furnace is negligible.
 
-- the density of the gas (smoke) is equal to the density of the air at the same pressure and temperature; the gas can be treated as a perfect gas even in the oven
+- The density of the gas (smoke) is equal to the density of air at the same pressure and temperature; the gas can be treated as an ideal gas even in the furnace.
 
-- air pressure varies with altitude according to Stevino's law; the change in air density with altitude is negligible
+- Air pressure varies with altitude according to Stevin's law; the variation of air density with altitude is negligible.
 
-- the flow of gas in the chimney follows the Bernoulli equation. This equation states that at each point of the gas fluid the following law of conservation applies:
-$$\frac{1}{2}\rho v^2(z) + \rho g z + p(z) = \text{const},$$
-where $\rho$ is the density of the gas, $v(z)$ is its velocity, $p(z)$ its pressure and $z$ is the quota
+- The gas flow in the chimney follows Bernoulli's equation. This equation states that at every point in the gaseous fluid, the following conservation law holds:
+$$\frac{1}{2}\rho v^2(z) + \rho g z + p(z) = \text{const},$$ where $\rho$ is the gas density, $v(z)$ is its velocity, $p(z)$ is its pressure, and $z$ is the altitude
 
-- the change in gas density is negligible throughout the chimney
+- The variation in gas density is negligible along the entire chimney.
 
-Figure one. A height $h$ chimney sketch with a furnace at $T_\text{Smoke}$ temperature.
+Fig. 1. Sketch of a chimney of height $h$ with a furnace at temperature $T_\text{Smoke}$.
 
-**Parte 1**
+**Part 1**
 
-(a) What is the minimum height required for the chimney to operate efficiently, that is, so that all the smoke produced in the furnace is released into the atmosphere? The result shall be expressed as a function of $B$, $A$, $T_\text{Air}$, $g=9{.}81\ \text{m/s}^2$, $\Delta T=T_\text{Smoke}-T_\text{Air}$. Important: in all subsequent parts assume that the chimney has exactly this minimum height. (iii. points)
+a) What is the minimum height of the chimney required for it to operate efficiently—that is, so that all the smoke produced in the furnace is released into the atmosphere? Express the result in terms of $B$, $A$, $T_\text{Air}$, $g=9{.}81\ \text{m/s}^2$, $\Delta T=T_\text{Smoke}-T_\text{Air}$. Important: in all subsequent parts, assume that the chimney has precisely this minimum height. (3.5 points)
 
-(b) Suppose that two chimneys are built to serve exactly the same purpose. Their cross sections are identical, but the two chimneys are designed to operate in two different places around the world: one in a cold region, designed to operate at an average atmospheric temperature of $-30\ ^\circ\text{C}$ and the other in a warm region, designed to operate at an average atmospheric temperature of $+30\ ^\circ\text{C}$. In both cases the oven temperature is $400\ ^\circ\text{C}$. It has been calculated that the height of the chimney designed to operate in the cold region must be 100 m. How tall is the other chimney? (0.5 points)
+b) Suppose two chimneys are built to serve exactly the same purpose. Their cross-sections are identical, but the two chimneys are designed to operate in two different places around the world: one in a cold region, designed to operate at an average atmospheric temperature of $-30\ ^\circ\text{C}$, and the other in a hot region, designed to operate at an average atmospheric temperature of $+30\ ^\circ\text{C}$. In both cases, the furnace temperature is $400\ ^\circ\text{C}$. It has been calculated that the height of the chimney designed to operate in the cold region must be 100 m. How tall must the other chimney be? (0.5 points)
 
-(c) How should the speed of the gas change when it goes up into the chimney? Taking into account that the cross section of the chimney does not change as the altitude varies, it traces the speed of the chimney in a graph according to the altitude. It shows the point where the gas enters the chimney. (0.6 points)
+c) How should the gas velocity vary as the gas rises up the chimney? Given that the cross-sectional area of the chimney does not change with height, plot on a graph the variation of velocity with height. Indicate on the graph the point where the gas enters the chimney. (0.6 points)
 
-(d) Express the gas pressure according to the elevation along the chimney. (0.5 points)
+d) Express the gas pressure as a function of altitude along the chimney. (0.5 points)
 
-**Centrale solare**
+Solar power plant
 
-The gas flow in a chimney can be used to build a particular type of solar power plant (solar chimney). The idea is illustrated in Fig. 2. The sun heats the air under the collector (area $S$) which has the outer edge open so as to allow free flow of air inward (see Fig. 2). As the heated air rises through the chimney (following the thin, continuous arrows of the figure), fresh cold air enters the collector from the surrounding environment (following the thick, stretched arrows) allowing a continuous flow of air through the power plant. The airflow through the chimney turns a turbine, producing electricity. The energy of solar radiation per unit of time per unit of horizontal surface area of the collector is $G$. Assume that all the solar energy received can be used to heat the air in the collector and that the specific heat of the air is $c$, neglecting its dependence on the temperature of the air. We define the efficiency of a solar chimney as the ratio of the kinetic energy of the gas flow to the solar energy absorbed to heat the air before it enters the chimney.
+The gas flow in a chimney can be used to build a particular type of solar power plant (a solar chimney). The concept is illustrated in Fig. 2. The sun heats the air beneath the collector (with an area of $S$), whose outer edge is open so as to allow air to flow freely inward (see Fig. 2). As the heated air rises through the chimney (following the thin solid arrows in the figure), new cold air enters the collector from the surrounding environment (following the thick dashed arrows), enabling a continuous flow of air through the plant. The airflow through the chimney turns a turbine, generating electrical energy. The solar radiation energy per unit time per unit horizontal surface area of the collector is $G$. Assume that all of the solar energy received can be used to heat the air in the collector and that the specific heat of air is $c$, neglecting its dependence on the air temperature. We define the efficiency of the solar chimney as the ratio of the kinetic energy of the gas flow to the solar energy absorbed to heat the air before it enters the chimney.
 
-Figure two. I'm drawing a solar power plant.
+Fig. 2. Drawing of a solar power plant.
 
-**Parte 2**
+**Part 2**
 
-(a) What is the efficiency of the solar power plant? (b) the number of points
+a) What is the efficiency of the solar power plant? (2.0 points)
 
-(b) Draw a graph showing how the efficiency of the chimney changes according to its height. (0.4 points)
+b) Draw a graph showing how the efficiency of the chimney varies with its height. (0.4 points)
 
-**Il prototipo di Manzanares**
+The Manzanares Prototype
 
-The prototype chimney built in Manzanares (Spain) has a height of 195 m and a radius of 5 m. The collector shall be circular with a diameter of 244 m. The specific air temperature under normal operating conditions for the solar fireplace prototype is 1012 J/(kg K, the hot air density is $0{.}9\ \text{kg/m}^3$ and the typical atmospheric temperature is $T_\text{Air} = 295$ K. In Manzanares on a sunny day, the solar power per unit horizontal surface area is typically $150\ \text{W/m}^2$.
+The chimney prototype built in Manzanares, Spain, is 195 m tall and has a radius of 5 m. The collector is circular, with a diameter of 244 m. The specific heat of air under normal operating conditions for the solar chimney prototype is 1012 J/(kg K); the density of the hot air is $0{.}9\ \text{kg/m}^3$, and the typical atmospheric temperature is $T_\text{Air} = 295$ K. In Manzanares on a sunny day, the solar power per unit of horizontal surface area is typically $150\ \text{W/m}^2$.
 
-**Parte 3**
+**Part 3**
 
-(a) What is the efficiency of the prototype power plant? Write down the numerical estimate. (Documents and documents)
+a) What is the efficiency of the prototype power plant? Write the numerical estimate. (0.3 points)
 
-(b) How much power could be produced in the prototype power plant? (0.4 points)
+b) How much power could be generated in the prototype power plant? (0.4 points)
 
-(c) How much energy could the power plant produce on a typical sunny day? (Documents and documents)
+c) How much energy could the power plant produce on a typical sunny day? (0.3 points)
 
-Collettore di area $S$
+Area collector $S$
 
-Radiazione solare $G$
+Solar radiation $G$
 
-**Parte 4**
+**Part 4**
 
-(a) How much does the air temperature increase as it passes through the collector from the time it enters the collector from the outside (cold air) to the time it passes through the chimney (hot air)? Write the algebraic expression and estimate the numerical value for the fireplace prototype. The following points are added:
+a) By how much does the air temperature rise as the air passes through the collector, from the moment it enters from outside (cold air) to the moment it passes into the chimney (hot air)? Write the algebraic expression for this and estimate its numerical value for the chimney prototype. (1.0 point)
 
-(b) How many kilograms per second of air passes through the system? (0.5 points)
+b) How many kilograms of air per second pass through the system? (0.5 points)
 
 <!--fig:start-->
-**p.1**  Sketch of a chimney with a furnace
+**p.1** — Sketch of a chimney with a furnace
 ![[_attachments/th2ITA/th2ITA_p1_f1.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.3** — Disegno di una centrale solare
+**p.3** — Drawing of a solar power plant
 ![[_attachments/th2ITA/th2ITA_p3_f2.png]]
 <!--fig:end-->
 
 **Topic:** [[Fluid Mechanics]], [[Thermodynamics]], [[Conservation of Energy]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Continuity Equation (metodo)|Continuity Equation]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
-**Objects:** [[Gas (object)|Gas]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Gas (object)|Gas]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1zq835MElj0WNjtwjA71fa1vgVajsVLgS/view)

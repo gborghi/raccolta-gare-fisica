@@ -53,31 +53,31 @@ rmin/r0 =
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Scaling laws (8 points)**
+Scaling Laws (8 points)
 
-Theory
-A3-1
-Italian (Italy)
-Scaling laws (8 points)
-
-Part A. One 'Spaghetto' (2.0 points)
-A.1 (2.0 pt)
+Theory A3-1 Italian (Italy) Scaling Laws (8 points) Part A. A 'Spaghetti' (2.0 points)
+A.1 (2.0 pts)
 
 $l'$ =
 
 Part B. Sandcastle (2.0 points)
-B.1 (2.0 pt)
+B.1 (2.0 pts)
 
 Ff =
 
-Part C. Interstellar travel (2.0 points)
-C.1 (2.0 pt)
+Part C. Interstellar Travel (2.0 points)
+C.1 (2.0 pts)
 
 $d'/d=$
 
-Part D. The sensation of sinking (2.0 points)
-D.1 (2.0 pt)
+Part D. The Sensation of Sinking (2.0 points)
+D.1 (2.0 pts)
 
 rmin/r0 =
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1jvO9AqGyzqjTS9_rYg5eJKpajN4UzDpq/view)
+**Topic:** [[Order-of-Magnitude Estimation]], [[Gravitation]], [[Elasticity & Materials]]
+**Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Stress-Strain Analysis (metodo)|Stress-Strain Analysis]]
+**Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Rod (object)|Rod]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1gtuQw-V6S0EZXp5Owbybc4ex4htgbpKo/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1jvO9AqGyzqjTS9_rYg5eJKpajN4UzDpq/view)

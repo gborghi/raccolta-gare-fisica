@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2014 — Teorica — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/earth-and-environmental-science,argomento/scienze-della-terra,difficolta/5,multidisciplina/multi,object/planet,object/heat-engine"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2014 — Teorica — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/earth-and-environmental-science,argomento/scienze-della-terra,difficolta/5,multidisciplina/multi,object/planet,object/heat-engine,topic/earth-e-environmental-science,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -99,77 +99,63 @@ Note that the ratio of molar gas constant ($R$) to molar heat capacity at consta
 
 <div class="qlang-split" data-lang="it"></div>
 
-Lo schema di seguito mostra la circolazione di Hadley nell'atmosfera tropicale terrestre intorno all'equinozio di primavera. L'aria sale dall'equatore e si muove verso i poli in entrambi gli emisferi prima di scendere nei subtropici alle latitudini $\pm\varphi_d$ (dove le latitudini positive e negative si riferiscono rispettivamente all'emisfero nord e meridionale). Il momento angolare intorno all'asse di rotazione della Terra è conservato per i rami superiori della circolazione (inclosso dall'ovale a strisce). Si noti che lo schema non è tracciato su scala.
+Lo schema sottostante mostra la circolazione di Hadley nell'atmosfera tropicale terrestre intorno all'equinozio di primavera. L'aria si solleva dall'equatore e si sposta verso i poli in entrambi gli emisferi, prima di scendere nelle regioni subtropicali alle latitudini $\pm\varphi_d$ (dove le latitudini positive e negative si riferiscono rispettivamente all'emisfero settentrionale e a quello meridionale). Il momento angolare rispetto all'asse di rotazione terrestre è conservato per i rami superiori della circolazione (delimitati dall'ovale tratteggiato). Si noti che lo schema non è disegnato in scala.
 
 <!--fig:start-->
 ![[APhO_2014_theory_Q1_p1_f1.png]]
-*Schematic of the Hadley circulation. Il sole è sopra l'equatore; X segna il ramo in salita all'equatore, Y i rami discendenti alle latitudini $\pm\varphi_d$. L'ovalo a punti circonda i rami superiori dove viene conservato il momento angolare. "Nord" indica $+\varphi_d$; la superficie è ombrata in fondo (l'Equatore al centro).*
+*Schema della circolazione di Hadley. All'equatore il Sole è a perpendicolo; X indica il ramo ascendente all'equatore, Y i rami discendenti alle latitudini $\pm\varphi_d$. L'ovale tratteggiato racchiude i rami superiori in cui il momento angolare è conservato. "verso nord" indica la direzione di $+\varphi_d$; la superficie è ombreggiata in basso (l'equatore al centro).*
 <!--fig:end-->
 
-(a) **(2 punti)** Supponiamo che non vi sia velocità del vento nella direzione est-ovest intorno al punto X. Qual è l'espressione della velocità del vento est-ovest $u_Y$ nei punti Y? Convenzione: le velocità positive puntano da ovest a est.
-(La velocità angolare della Terra intorno al suo asse di spin è $\Omega$, il raggio della Terra è $a$, e lo spessore dell'atmosfera è molto inferiore a $a$.)
+(a) **(2 punti)** Si supponga che intorno al punto X non vi sia alcuna velocità del vento nella direzione est-ovest. Qual è l'espressione per la velocità del vento est-ovest $u_Y$ nei punti Y? Convenzione: le velocità positive sono orientate da ovest verso est.
+(La velocità angolare della Terra attorno al proprio asse di rotazione è $\Omega$, il raggio della Terra è $a$ e lo spessore dell'atmosfera è molto inferiore a $a$.)
 
-b) **1 punto)** Quale delle seguenti spiega in ultima analisi perché l'impulso angolare non viene conservato lungo i rami inferiori della circolazione di Hadley?
-Indicare la risposta corretta. Ci possono essere più di una risposta corretta.
-- C'è attrito dalla superficie terrestre.
-- (II) C'è turbolenza nell'atmosfera inferiore, dove si mescolano diversi strati di aria.
-- (III) L'aria è più densa in basso e l'inerzia rallenta il movimento attorno all'asse di rotazione della Terra.
-- (IV) L'aria è umida nei livelli inferiori causando ritardo della velocità del vento.
+(b) **(1 punto)** Quale delle seguenti opzioni spiega, in ultima analisi, perché il momento angolare non è conservato lungo i rami inferiori della circolazione di Hadley?
+Seleziona la o le risposte corrette. Possono esserci più di una risposta corretta. - (I) C'è attrito da parte della superficie terrestre. - (II) Nella bassa atmosfera c'è turbolenza, dove strati d'aria diversi si mescolano. - (III) Più in basso l'aria è più densa e quindi l'inerzia rallenta il moto attorno all'asse di rotazione della Terra. - (IV) Ai livelli inferiori l'aria è umida, il che causa un rallentamento della velocità del vento.
 
-Intorno al solstizio d'inverno settentrionale, il ramo ascendente della circolazione di Hadley si trova alla latitudine $\varphi_r$ e i rami discendenti si trovano a $\varphi_n$ e $\varphi_s$ come mostrato nello schema di seguito. Per le parti c), d) e e), si può consultare questo diagramma.
+Intorno al solstizio d'inverno settentrionale, il ramo ascendente della circolazione di Hadley si trova alla latitudine $\varphi_r$, mentre i rami discendenti si trovano a $\varphi_n$ e $\varphi_s$, come mostrato nello schema sottostante. Fare riferimento a questo diagramma per le parti (c), (d) ed (e).
 
 <!--fig:start-->
 ![[APhO_2014_theory_Q1_p2_f1.png]]
-*Schema della circolazione di Hadley attorno al solstizio d'inverno settentrionale. Il ramo ascendente si trova alla latitudine $\varphi_r$ (punto Z); i rami discendenti si trovano a $\varphi_n$ (punto P, emisfero settentrionale) e a $\varphi_s$ (punto R, emisfero meridionale). I punti P, Q, Z e R sono segnalati lungo la circolazione. L'ovale tracciato circonda i rami superiori; "a nord" indica la direzione $\varphi_n$.*
+*Schema della circolazione di Hadley attorno al solstizio d'inverno nell'emisfero settentrionale. Il ramo ascendente si trova alla latitudine $\varphi_r$ (punto Z); i rami discendenti si trovano a $\varphi_n$ (punto P, emisfero settentrionale) e a $\varphi_s$ (punto R, emisfero meridionale). I punti P, Q, Z, R sono indicati lungo la circolazione. L'ovale tratteggiato delimita i rami superiori; "verso nord" indica la direzione di $\varphi_n$.*
 <!--fig:end-->
 
-c) **(2 punti)** Supponiamo che non vi sia velocità del vento est-ovest intorno al punto Z. Dato che $\varphi_r = -8°$, $\varphi_n = 28°$ e $\varphi_s = -20°$, quali sono rispettivamente le velocità del vento est-ovest $u_P$, $u_Q$ e $u_R$ nei punti P, Q e R?
-(Il raggio della Terra è $a = 6370$ km.)
-Quindi, quale emisfero sotto ha un flusso di getti atmosferici più forte?
-- (I) Emisfero invernale
-- II) Emisfero estivo
-- (III) Entrambi gli emisferi hanno flussi a reazione uguali.
+(c) **(2 punti)** Si supponga che intorno al punto Z non vi sia alcuna velocità del vento in direzione est-ovest. Dato che $\varphi_r = -8°$, $\varphi_n = 28°$ e $\varphi_s = -20°$, quali sono, rispettivamente, le velocità del vento in direzione est-ovest $u_P$, $u_Q$ e $u_R$ nei punti P, Q e R?
+(Il raggio della Terra è di $a = 6370$ km.) Pertanto, quale dei seguenti emisferi presenta una corrente a getto atmosferica più forte? - (I) Emisfero invernale - (II) Emisfero estivo - (III) Entrambi gli emisferi hanno correnti a getto di pari intensità.
 
-(d) **(1 punto)** Il ramo vicino alla superficie della circolazione di Hadley soffia verso sud attraverso l'equatore. Marchio per frecce sulla figura sotto la direzione della componente est-ovest della forza Coriolis che agisce sulla massa dell'aria tropicale
+(d) **(1 punto)** Il ramo superficiale della circolazione di Hadley soffia verso sud attraversando l'equatore. Sulla figura sottostante, indica con delle frecce la direzione della componente est-ovest della forza di Coriolis che agisce sulla massa d'aria tropicale.
 - **A.** a nord dell'equatore;
 - **B.** a sud dell'equatore.
 
 <!--fig:start-->
 ![[APhO_2014_theory_Q1_p3_f1.png]]
-*Diagramma per la parte (d): una linea orizzontale segna l'equatore (con N che punta verso l'alto a sinistra) e una spessa freccia verso il basso etichettata "filiale di Hadley vicino alla superficie" attraversa l'equatore da nord a sud.*
+*Diagramma per la parte (d): una linea orizzontale indica l'Equatore (con N rivolto verso l'alto a sinistra), e una freccia spessa rivolta verso il basso, contrassegnata con "ramo prossimo alla superficie di Hadley", attraversa l'equatore da nord a sud.*
 <!--fig:end-->
 
-- **E.** **(1 punto)** Da la tua risposta alla parte
-- **D.** e il fatto che l'attrito superficiale quasi bilancia le forze di Coriolis nella direzione est-ovest, disegnare il modello di vento vicino alla superficie nei tropici vicino all'equatore durante il solstizio invernale settentrionale.
+- **E.** **(1 punto)** Dalla tua risposta alla parte
+- **D.** E il fatto che l'attrito superficiale bilancia quasi le forze di Coriolis nella direzione est-ovest: abbozza il pattern del vento prossimo alla superficie nei tropici, vicino all'equatore, durante il solstizio d'inverno dell'emisfero settentrionale.
 
-Supponiamo che la circolazione di Hadley possa essere semplificata come un motore termico mostrato nello schema di seguito. Concentrandosi sulla circolazione di Hadley che raggiunge l'emisfero invernale come mostrato di seguito, la trasformazione fisica della massa dell'aria da A a B e da D a E sono adiabatiche, mentre quelle da B a C, C a D e da E a A sono isotermico. L'aria guadagna calore dal contatto con la superficie terrestre e dalla condensazione dell'acqua dall'atmosfera, mentre l'aria perde calore dalla radiazione nello spazio.
+Si supponga che la circolazione di Hadley possa essere semplificata come una macchina termica rappresentata nello schema sottostante. Concentrandosi sulla circolazione di Hadley che si estende nell'emisfero invernale come mostrato di seguito, le trasformazioni fisiche della massa d'aria da A a B e da D a E sono adiabatiche, mentre quelle da B a C, da C a D e da E a A sono isoterme. L'aria acquista calore per contatto con la superficie terrestre e per condensazione dell'acqua atmosferica, mentre perde calore per irraggiamento nello spazio.
 
 <!--fig:start-->
 ![[APhO_2014_theory_Q1_p3_f2.png]]
-*Heat-engine schematic of the Hadley circulation. Ritornare il ciclo A → B → C → D → E → A: A a B (risalendo attraverso una nuvola) e D a E sono adiabatici; B a C, C a D ed E a A sono isotermici. In cima, l'aria perde calore per "radiamento di corpo nero" (arbole ondulate che puntano verso l'esterno vicino a CD); vicino alla superficie (EA) l'aria guadagna calore per "trasferimento di calore di superficie" (arbole ondulate dal terreno ombroso). "Nord" indica a sinistra.*
+*Schema di una macchina termica della circolazione di Hadley. Percorrendo il ciclo A → B → C → D → E → A: A→B (risalita, attraverso una nube) e D→E sono adiabatici; B→C, C→D ed E→A sono isotermi. In cima, l'aria cede calore per "radiazione di corpo nero" (frecce ondulate rivolte verso l'esterno vicino a C–D); vicino alla superficie (E–A), l'aria assorbe calore per "trasferimento di calore dalla superficie" (frecce ondulate provenienti dal suolo ombreggiato). "Verso nord" punta a sinistra.*
 <!--fig:end-->
 
-(f) **(2 punti)** Dato che la pressione atmosferica a livello verticale deve la sua origine al peso dell'aria superiore a tale livello, ordinare le pressioni $p_A$, $p_B$, $p_C$, $p_D$, $p_E$ rispettivamente nei punti A, B, C, D, E per una serie di disuguaglianze.
-(Dato che $p_A = 1000$ hPa e $p_D = 225$ hPa. Nota che 1 hPa è 100 Pa.)
+(f) **(2 punti)** Dato che la pressione atmosferica a un livello verticale trae origine dal peso dell'aria che si trova al di sopra di tale livello, ordina le pressioni $p_A$, $p_B$, $p_C$, $p_D$, $p_E$, rispettivamente nei punti A, B, C, D, E, mediante una serie di disuguaglianze. (Dato che $p_A = 1000$ hPa e $p_D = 225$ hPa. Si noti che 1 hPa equivale a 100 Pa.)
 
-g) **(2 punti)** La temperatura accanto alla superficie e in cima all'atmosfera deve essere rispettivamente $T_H$ e $T_C$. Poiché la differenza di pressione tra i punti A e E è di 20 hPa, calcolare $T_C$ per $T_H = 300$ K.
-Si noti che il rapporto tra la costante gas molare ($R$) e la capacità termico molare a pressione costante ($c_p$) per l'aria, $\kappa$, è $2/7$.
+(g) **(2 punti)** Siano $T_H$ e $T_C$ rispettivamente la temperatura accanto alla superficie e quella in cima all'atmosfera. Sapendo che la differenza di pressione tra i punti A ed E è di 20 hPa, calcolare $T_C$ per $T_H = 300$ K. Si noti che il rapporto tra la costante dei gas molari ($R$) e il calore specifico molare a pressione costante ($c_p$) per l'aria, $\kappa$, è $2/7$.
 
-h) **(2 punti)** Calcolare la pressione $p_B$.
+(h) **(2 punti)** Calcola la pressione $p_B$.
 
-(i) Per una massa d'aria che si muove una volta intorno alla circolazione invernale di Hadley, utilizzando la costante di gas molare, $R$, e le quantità definite sopra, ottenere espressioni per
-- (A) **(2 punti)** il lavoro netto effettuato per mol unità $W_{net}$ ignorando l'attrito superficiale;
-- (B) **(1 punto)** la perdita di calore per mol unità $Q_{loss}$ in cima all'atmosfera.
+(i) Per una massa d'aria che compie un giro completo attorno alla circolazione di Hadley invernale, utilizzando la costante dei gas molare, $R$, e le grandezze definite sopra, ricavare espressioni per
+- (A) **(2 punti)** il lavoro netto svolto per mole $W_{net}$, trascurando l'attrito superficiale;
+- (B) **(1 punto)** la perdita di calore per mole $Q_{loss}$ alla sommità dell'atmosfera.
 
-(j) **(1 punto)** Qual è il valore dell'efficienza termodinamica ideale $\varepsilon_i$ per la circolazione invernale di Hadley?
+(j) **(1 punto)** Qual è il valore dell'efficienza termodinamica ideale $\varepsilon_i$ per la circolazione di Hadley invernale?
 
-k) **(2 punti)** Dimostra che l'efficienza termodinamica effettiva $\varepsilon$ per la circolazione invernale di Hadley è sempre inferiore a $\varepsilon_i$, mostrando tutti i passi matematici.
+(k) **(2 punti)** Dimostra che l'efficienza termodinamica effettiva $\varepsilon$ della circolazione di Hadley invernale è sempre minore di $\varepsilon_i$, mostrando tutti i passaggi matematici.
 
-(l) **(1 punto)** Quale delle seguenti affermazioni spiega meglio perché $\varepsilon$ è inferiore al valore ideale? Indicare la risposta corretta. Possono esserci più di una risposta corretta.
-- (I) Abbiamo ignorato il lavoro svolto contro l'attrito superficiale.
-- (II) La condensazione si verifica a una temperatura inferiore alla temperatura della fonte di calore.
-- (III) C'è evaporazione irreversibile dell'acqua sulla superficie.
-- (IV) L'efficienza ideale è applicabile solo quando non vi è alcuna modifica di fase dell'acqua.
+(l) **(1 punto)** Quale delle seguenti affermazioni spiega meglio perché $\varepsilon$ è inferiore al valore ideale? Seleziona la o le risposte corrette. Possono esserci più di una risposta corretta. - (I) Abbiamo trascurato il lavoro compiuto contro l'attrito superficiale. - (II) La condensazione avviene a una temperatura inferiore a quella della sorgente di calore. - (III) Alla superficie si verifica un'evaporazione irreversibile dell'acqua. - (IV) L'efficienza ideale è applicabile solo quando non c'è alcuna trasformazione di fase dell'acqua.
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1-0TEJ-fpufxavS1tgdiJ3hO_UDkwBNwy/view)
 
@@ -180,7 +166,7 @@ k) **(2 punti)** Dimostra che l'efficienza termodinamica effettiva $\varepsilon$
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="APhO 2014 — Teorica — Quesito 2" data-tags="kg/prova,paese/Asia,comp/APhO,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/electron,object/wire,object/slit,object/screen"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="APhO 2014 — Teorica — Quesito 2" data-tags="kg/prova,paese/Asia,comp/APhO,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/electron,object/wire,object/slit,object/screen,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -225,34 +211,27 @@ electron charge, $e = 1.6 \times 10^{-19}\ \text{C}$, mass of electron, $m_0 = 9
 
 <div class="qlang-split" data-lang="it"></div>
 
-L'esperimento di interferenza elettronica a due fessure è stato eseguito per la prima volta da Möllenstedt *et al.*, Merli-Missiroli e Pozzi nel 1974 e Tonomura *et al.* nel 1989. Nell'esperimento di interferenza elettronica a due fessure, una fonte monocromatica di punto elettronica emette particelle a $S$ che prima attraversano un "biprismo" elettronico prima di colpire un piano di osservazione; $S_1$ e $S_2$ sono fonti virtuali a distanza $d$. Nel diagramma, il filamento punta verso la pagina. Si noti che si tratta di un filamento molto sottile (non disegnato a scala nel diagramma).
+L'esperimento di interferenza degli elettroni con doppia fenditura fu condotto per la prima volta da Möllenstedt *et al.*, da Merli-Missiroli e Pozzi nel 1974, e da Tonomura *et al.* nel 1989. Nell'esperimento di interferenza degli elettroni con doppia fenditura, una sorgente puntiforme di elettroni monocromatica emette particelle a $S$; le particelle passano per prime attraverso una "biprisma" elettronica prima di impattare su un piano di osservazione; $S_1$ e $S_2$ sono sorgenti virtuali poste a una distanza di $d$. Nel diagramma, il filamento è orientato verso l'interno della pagina. Si noti che si tratta di un filamento molto sottile (non disegnato in scala nel diagramma).
 
 <!--fig:start-->
 ![[APhO_2014_theory_Q2_p1_f1.png]]
-*Inserimento dell'esperimento di biprismo elettronico a due fessure. La fonte di punto $S$ (con fonti virtuali $S_1$, $S_2$ separate da $d$) si trova in alto; il filamento fine terrazzato $F$ è a distanza $\ell$ sotto la fonte (visto come punto arancione all'interno di un cerchio a tracciato sull'asse $x$). Lo schermo è a distanza $L$ sotto il filamento. Le fonti virtuali sono separate da $d$ nel piano sorgente; i raggi convergono a una separazione $b$ vicino all'asse $z$ (con un piccolo spaziamento $a$ segnato in basso). L'asse $x$ corre orizzontalmente, l'asse $z$ punta verso il basso.*
+*Configurazione dell'esperimento con biprisma elettronico a doppia fenditura. Una sorgente puntiforme $S$ (con sorgenti virtuali $S_1$, $S_2$ separate da $d$) si trova in alto; il sottile filamento a massa $F$ è a una distanza $\ell$ al di sotto della sorgente (rappresentato come un punto arancione all'interno di un cerchio tratteggiato sull'asse $x$). Lo schermo si trova a una distanza $L$ al di sotto del filamento. Le sorgenti virtuali sono separate da $d$ nel piano della sorgente; i raggi convergono a una separazione $b$ vicino all'asse $z$ (con uno spazio ridotto $a$ indicato in basso). L'asse $x$ è orizzontale, l'asse $z$ punta verso il basso.*
 <!--fig:end-->
 
-Il "biprismo" elettronico è costituito da una rete di filo cilindrica a terra con un filamento $F$ al centro. La distanza tra la fonte e il "biprismo" è $\ell$, e la distanza tra il "biprismo" e lo schermo è $L$.
+La "biprisma" elettronica è costituita da una rete metallica cilindrica messa a terra, con un sottile filamento $F$ al centro. La distanza tra la sorgente e la "biprisma" è $\ell$, e la distanza tra la "biprisma" e lo schermo è $L$.
 
-(a) **(2 punti)** Prendendo come origine $O$ il centro della sezione incrociata circolare del filamento, si trova il potenziale elettrico in qualsiasi punto $(x,z)$ molto vicino al filamento in termini di $V_0$, $a$ e $b$, dove $V_0$ è il potenziale elettrico della superficie del filamento, $a$ è il raggio del filamento, $b$ è il raggio della rete di filo a terra ($b$ è la distanza tra il centro del filamento e la rete di filo cilindrica). (Ignorare gli effetti di bordo.)
+(a) **(2 punti)** Prendendo il centro della sezione trasversale circolare del filamento come origine $O$, determinare il potenziale elettrico in un punto qualsiasi $(x,z)$ molto vicino al filamento in funzione di $V_0$, $a$ e $b$, dove $V_0$ è il potenziale elettrico sulla superficie del filamento, $a$ è il raggio del filamento, $b$ è il raggio della rete metallica di fili messa a terra ($b$ è la distanza tra il centro del filamento e la rete metallica di fili cilindrica). (Si trascurino gli effetti di bordo.)
 
-b) **(4 punti)** Un'onda di piana elettronica di movimento elettronica con vettore d'onda $\vec{k}_i$ è deviata dal "biprismo" dovuto alla componente $x$ della forza creata dall'elettrone. Determinare $k_x$, la componente $x$ del vettore d'onda del vettore d'onda a causa del "biprismo" prima che raggiunga lo schermo. Determinare $k_x$, il componente $x$ della deflezione degli elettroni, in termini di carica $e$, velocità degli elettroni $v$, regione di deflezione di larghezza $2a$, e raggio $b$, * ecc..*, e quindi la carica e il componente $z$ della velocità degli elettroni $v_z$. Si noti che la componente $z$ della velocità è $v_z$, e la carica $e$ è in quella costante di Planck.
+(b) **(4 punti)** Un elettrone che si propaga come onda piana elettronica con vettore d'onda $\vec{k}_i$ viene deviato dalla "biprisma" a causa della componente $x$ della forza generata dall'elettrone. Determinare $k_x$, la componente $x$ del vettore d'onda del vettore d'onda dovuto alla "biprisma" prima che esso raggiunga lo schermo. Determinare $k_x$, la componente $x$ della deviazione dell'elettrone, in funzione della carica $e$, della velocità dell'elettrone $v$, della regione di deviazione di larghezza $2a$ e del raggio $b$, *etc.*, e quindi la carica e la componente $z$ della velocità dell'elettrone $v_z$. Si noti che la componente $z$ della velocità è $v_z$, e la carica $e$ è in quella costante di Planck.
 
-> *(Nota di ricostruzione: la parte (b) si legge come stampata; chiede di determinare $k_x$, la componente $x$ del vettore d'onda acquisito a causa del "biprismo", in termini di carica $e$, velocità $v$, metà larghezza $a$ della regione di deviazione e raggio $b$, e quindi angolo di deviazione. Qui $\hat{k} = \dfrac{2\pi p}{h}$, dove $h$ è la costante di Planck.) *
+> *(Nota di ricostruzione: la parte (b) è leggibile come stampata; chiede di determinare $k_x$, la componente $x$ del vettore d'onda acquisito a causa del "biprisma", in funzione della carica $e$, della velocità $v$, della semilarghezza $a$ della regione di deviazione e del raggio $b$, e quindi dell'angolo di deviazione. Qui $\hat{k} = \dfrac{2\pi p}{h}$, dove $h$ è la costante di Planck.)*
 
-c) **(2 punti)** Prima del punto $S$, gli elettroni vengono emessi da una punta di emissione di campo e accelerati attraverso un potenziale $V_0$. Determinare la lunghezza d'onda dell'elettrone in termini di massa elettronica $m$, carica $e$ e $V_0$.
-- (i) **(2 punti)**, presumendo che gli effetti relativistici possano essere ignorati, e
+(c) **(2 punti)** Prima del punto $S$, gli elettroni vengono emessi da una punta a emissione di campo e accelerati attraverso una differenza di potenziale $V_0$. Determina la lunghezza d'onda dell'elettrone in funzione della massa dell'elettrone $m$, della carica $e$ e di $V_0$.
+- (i) **(2 punti)** supponendo che gli effetti relativistici possano essere trascurati, e
 - (ii) **(3 punti)** tenendo conto degli effetti relativistici.
 
-(d) Nell'esperimento Tonomura *et al.*,
-$$v_z = c/2,\quad V_0 = 10\ \text{V},\quad V_0 = 50\ \text{kV},\quad a = 0.5\ \mu\text{m},\quad b = 5\ \text{mm},$$
-$$\ell = 25\ \text{cm},\quad L = 1.5\ \text{m},\quad b = 6.6 \times 10^{-8}\ \text{m},$$
-carica di elettroni, $e = 1.6 \times 10^{-19}\ \text{C}$, massa di elettroni, $m_0 = 9.1 \times 10^{-31}\ \text{kg}$, e velocità della luce nel vuoto, $c = 3 \times 10^8\ \text{m s}^{-1}$.
-- i) **(2 punti)** calcola il valore di $k_x$.
-- (ii) **(2 punti)** determinano l'intervallo frangiale del modello di interferenza sullo schermo.
-- (iii) **(1 punto)** Se l'onda elettronica è un'onda sferica invece di un'onda piana, il layout degli spazi di margine è più piccolo o più grande di quello calcolato in (ii)?
-- (iv) **(2 punti)** Nella parte (c) si determina l'errore percentuale nella lunghezza d'onda dell'elettrone utilizzando approssimazioni non relativistiche.
-- (v) **(2 punti)** la distanza $d$ tra i punti virtuali apparenti.
+(d) Nell'esperimento di Tonomura *et al.*,
+$$v_z = c/2,\quad V_0 = 10\ \text{V},\quad V_0 = 50\ \text{kV},\quad a = 0.5\ \mu\text{m},\quad b = 5\ \text{mm},$$ $$\ell = 25\ \text{cm},\quad L = 1.5\ \text{m},\quad b = 6.6 \times 10^{-8}\ \text{m},$$ carica dell'elettrone, $e = 1.6 \times 10^{-19}\ \text{C}$, massa dell'elettrone, $m_0 = 9.1 \times 10^{-31}\ \text{kg}$, e la velocità della luce nel vuoto, $c = 3 \times 10^8\ \text{m s}^{-1}$. - (i) **(2 punti)** calcolare il valore di $k_x$. - (ii) **(2 punti)** determinare la distanza tra le frange del pattern di interferenza sullo schermo. - (iii) **(1 punto)** Se l'onda elettronica è un'onda sferica invece di un'onda piana, la disposizione delle distanze tra le frange è più piccola o più grande di quella distanza tra le frange calcolata in (ii)? - (iv) **(2 punti)** Nella parte (c), determinare l'errore percentuale nella lunghezza d'onda dell'elettrone utilizzando l'approssimazione non relativistica. - (v) la distanza $d$ tra i punti virtuali apparenti.
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1CfphVD8Lkt7n2GGzx5xRvt-TQQ96hxtY/view)
 
@@ -263,7 +242,7 @@ carica di elettroni, $e = 1.6 \times 10^{-19}\ \text{C}$, massa di elettroni, $m
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="APhO 2014 — Teorica — Quesito 3" data-tags="kg/prova,paese/Asia,comp/APhO,topic/gravitation,argomento/gravitazione-e-astrofisica,difficolta/4,multidisciplina/multi,object/star,object/black-hole"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="APhO 2014 — Teorica — Quesito 3" data-tags="kg/prova,paese/Asia,comp/APhO,topic/gravitation,argomento/gravitazione-e-astrofisica,difficolta/4,multidisciplina/multi,object/star,object/black-hole,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 

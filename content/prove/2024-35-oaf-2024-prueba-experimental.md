@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2024 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Gravitazione e Astrofisica,object/spring"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2024 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Gravitazione e Astrofisica,object/spring,topic/oscillations-e-waves,topic/newtonian-mechanics,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -92,37 +92,37 @@ f) Determina el valor de la constante $\alpha$.
 
 **Problema sperimentale. Misurare la massa di un astronauta**
 
-In una nave che orbita intorno alla Terra non si può usare una bilancia per pesare gli astronauti, perché si prova una sensazione di ingravidità. Per questo, la massa degli astronauti della stazione spaziale ISS viene misurata con un apparecchio che si basa sul movimento vibratorio armono, chiamato Body Mass Measurement Device. Quando l'astronauta si mette su di esso, l'apparecchio inizia un movimento vibratorio e misura il periodo di oscillazione, a partire dal quale viene determinata la massa dell'astronauta.
+Su una nave in orbita attorno alla Terra non si può usare una bilancia per pesare gli astronauti, poiché si prova una sensazione di assenza di gravità. Per questo motivo, la massa degli astronauti sulla stazione spaziale ISS viene misurata con un apparecchio basato sul moto vibratorio armonico, denominato Body Mass Measurement Device. Quando l'astronauta vi si posiziona, l'apparecchio inizia un moto vibratorio e misura il periodo di oscillazione, a partire dal quale si determina la massa dell'astronauta.
 
 **Modello teorico.**
 
-Se si colloca una massa $M$ su una molla ideale (senza massa) di costante elastica $k$ e si dà un piccolo impulso verticale, $M$ oscilla armonicamente con un periodo di tempo
+Se si colloca una massa $M$ su una molla ideale (senza massa) di costante elastica $k$ e le si dà una piccola spinta verticale, $M$ oscilla armonicamente con un periodo
 
 $$T = 2\pi\sqrt{\frac{M}{k}}, \quad (1)$$
 
-di cui si può ottenere il valore di $M$ in funzione di $T$,
+da cui si può ottenere il valore di $M$ in funzione di $T$,
 
 $$M = \frac{k}{4\pi^2}T^2. \quad (2)$$
 
-Pertanto, se $k$ è conosciuto e se $T$ è misurato con un cronometro, è immediato determinare $M$.
+Pertanto, se si conosce $k$ e si misura $T$ con un cronometro, è immediato determinare $M$.
 
 Le molle reali hanno una massa $m$, non sempre trascurabile rispetto alla massa $M$. Si potrebbe pensare che, poiché anche la massa della molla oscilla, il periodo di oscillazione sarebbe dato dalla stessa espressione (1) sostituendo $M$ con $M+m$. Ma questa idea non è corretta. Per capirlo, basta pensare che ogni spira della molla oscilla con un'ampiezza diversa, dalla spira superiore, che oscilla con la stessa ampiezza di $M$, fino a quella inferiore, che praticamente non si muove. Ciò fa intuire un contributo parziale di $m$ alla massa oscillante effettiva, cioè che
 
 $$T = 2\pi\sqrt{\frac{M + \alpha m}{k}}, \quad (3)$$
 
-dove $\alpha$ è una costante minore dell'unità, in principio sconosciuta.
+dove $\alpha$ è una costante minore di uno, in linea di principio sconosciuta.
 
 **Montaggio sperimentale.**
 
-La figura 1 mostra una fotografia del dispositivo di misura della massa corporea che viene fornito dall'ISS, in cui si osserva come l'astronauta deve afferrarsi a causa dell'assenza di gravità. Si mostra anche un modello del dispositivo semplificato: una piattaforma di massa $M_p$ è soggetta a un molo di massa $m$. A questa piattaforma viene attaccata la massa $M_a$ dell'astronauta, in modo che la massa sospesa sia $M = M_p + M_a$.
+Nella figura 1 è mostrata una fotografia del dispositivo di misurazione della massa corporea di cui è dotata l'ISS; nella fotografia si osserva come l'astronauta debba essere assicurato a causa dell'assenza di gravità. È mostrato anche un modello semplificato del dispositivo: una piattaforma di massa $M_p$ è collegata a una molla di massa $m$. A questa piattaforma viene fissata la massa $M_a$ dell'astronauta, cosicché la massa sospesa sarà $M = M_p + M_a$.
 
-Si separa la piattaforma dalla posizione di equilibrio e si solleva, producendo l'oscillazione. Per calibrare il dispositivo è necessario determinare i valori di $k$ e $\alpha$, a partire da misure di $T$ per diversi valori di $M_a$, mediante il rapporto ottenuto dall'equazione (3),
+Se si allontana la piattaforma dalla posizione di equilibrio e la si lascia andare, si genera l'oscillazione. Per calibrare il dispositivo è necessario determinare i valori di $k$ e $\alpha$, a partire da misure di $T$ per diversi valori di $M_a$, mediante la relazione che si ottiene dall'equazione (3),
 
 $$M_a = \frac{k}{4\pi^2}T^2 - (M_p + \alpha m). \quad (4)$$
 
 **Domande.**
 
-In un esperimento di calibrazione del dispositivo di massimetria del corpo, i valori del periodo di oscillazione $T$ sono misurati quando i corpi di massa $M_a$ sono inseriti nel dispositivo:
+In un esperimento di calibrazione del Body Mass Measurement Device si misurano i valori del periodo di oscillazione $T$ quando sul dispositivo vengono collocati corpi di massa $M_a$:
 
 | $M_a$ (kg) | $T$ (s) |
 |---|---|
@@ -133,19 +133,19 @@ In un esperimento di calibrazione del dispositivo di massimetria del corpo, i va
 | 80 | 2,80 |
 | 100 | 3,04 |
 
-a) elabora una tabella dei valori dei punti $(x, y) = (T^2, M_a)$ e li rappresenta graficamente su carta millimetrica.
+a) Elabora una tabella di valori per i punti $(x, y) = (T^2, M_a)$ e rappresentali graficamente sul foglio millimetrato.
 
 b) Determina il valore della pendenza $p$ della retta che meglio si adatta a questi punti.
 
-c) Dal pendente $p$ e dall'espressione (4) si deduce il valore della costante elastica del molo, $k$.
+c) A partire dalla pendenza $p$ e dall'espressione (4), ricava il valore della costante elastica della molla, $k$.
 
-d) Fare una ragionevole stima dell'incertezza $\Delta p$ della pendenza ottenuta in (b).
+d) Effettua una stima motivata dell'incertezza $\Delta p$ della pendenza ottenuta nella sezione b).
 
-e) Considerando quanto sopra, si deve calcolare l'incertezza $\Delta k$ del valore della costante elastica ottenuta in c).
+e) Tenendo conto di quanto sopra, stima l'incertezza $\Delta k$ sul valore della costante elastica che hai ottenuto in c).
 
 f) Determina il valore della costante $\alpha$.
 
-**Dati:** Massa del molo, $m = 800$ g; massa della piattaforma, $M_p = 6{,}80$ kg.
+**Dati:** massa della molla, $m = 800$ g; massa della piattaforma, $M_p = 6{,}80$ kg.
 
 <!--fig:start-->
 ![[_attachments/2024 35 OAF 2024 PRUEBA EXPERIMENTAL/2024 35 OAF 2024 PRUEBA EXPERIMENTAL_p2_f1.png]]
@@ -160,62 +160,62 @@ f) Determina il valore della costante $\alpha$.
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Experimental problem. Measuring the mass of an astronaut**
+Experimental problem: Measuring an astronaut's mass
 
-On a spacecraft orbiting the Earth, you can't use a scale to weigh astronauts because you experience a feeling of weightlessness. Therefore, the mass of astronauts at the ISS space station is measured with a device based on the harmonic vibrational movement, called the Body Mass Measurement Device. When the astronaut is placed on it, the apparatus initiates a vibrational movement and measures the oscillation period, from which the astronaut's mass is determined.
+On a spacecraft orbiting the Earth, a scale cannot be used to weigh astronauts because they experience a sensation of weightlessness. Therefore, the mass of astronauts on the ISS is measured using a device based on simple harmonic motion, called the Body Mass Measurement Device. When an astronaut gets onto it, the device begins to vibrate and measures the oscillation period, from which the astronaut's mass is determined.
 
 **Theoretical model.**
 
-If a mass $M$ is placed on an ideal spring (without mass) of elastic constant $k$ and given a small vertical push, $M$ oscillates harmoniously with a period of time
+If a mass $M$ is placed on an ideal (massless) spring with spring constant $k$ and given a small vertical push, $M$ oscillates harmonically with a period
 
 $$T = 2\pi\sqrt{\frac{M}{k}}, \quad (1)$$
 
-where the value of $M$ can be obtained for $T$,
+from which the value of $M$ can be obtained as a function of $T$,
 
 $$M = \frac{k}{4\pi^2}T^2. \quad (2)$$
 
-Therefore, if $k$ is known and $T$ is measured with a chronometer, $M$ is immediately determined.
+Therefore, if $k$ is known and $T$ is measured with a stopwatch, it is immediate to determine $M$.
 
-Real docks have a mass $m$, not always despicable in relation to the mass $M$. It could be thought that, as the spring mass also oscillates, the period of oscillation would be given by the same expression (1) by substituting $M$ for $M+m$. But this idea is not right. To understand this, it is enough to think that each spring spire oscillates with a different width, from the upper spire that does so with the same width as $M$, to the lower spire that is practically motionless. This suggests a partial contribution of $m$ to the oscillating effective mass, i.e.
+Real springs have a mass $m$, which is not always negligible compared with the mass $M$. One might think that, since the mass of the spring also oscillates, the oscillation period would be given by the same expression (1) with $M$ replaced by $M+m$. But this idea is not correct. To understand this, it is enough to consider that each coil of the spring oscillates with a different amplitude, from the top coil, which oscillates with the same amplitude as $M$, to the bottom coil, which hardly moves at all. This suggests a partial contribution from $m$ to the effective oscillating mass, that is, that
 
 $$T = 2\pi\sqrt{\frac{M + \alpha m}{k}}, \quad (3)$$
 
-where $\alpha$ is a constant less than the unit, unknown in principle.
+where $\alpha$ is a constant less than one, in principle unknown.
 
-**Experimental setup.**
+**Experimental assembly.**
 
-Figure 1 shows a photograph of the body mass measuring device provided by the ISS, showing how the astronaut must hold up due to the absence of gravity. A simplified model of the device is also shown: a mass platform $M_p$ is subjected to a mass dock $m$. The mass $M_a$ of the astronaut is attached to this platform, so that the suspended mass will be $M = M_p + M_a$.
+Figure 1 shows a photograph of the body mass measurement device provided on the ISS, in which it can be seen how the astronaut must be secured in the absence of gravity. A simplified model of the device is also shown: a platform of mass $M_p$ is attached to a spring of mass $m$. The astronaut's mass $M_a$ is attached to this platform, so the suspended mass will be $M = M_p + M_a$.
 
-The platform is separated from the equilibrium position and released, producing the oscillation. To calibrate the device, the values of $k$ and $\alpha$ must be determined from measurements of $T$ for various values of $M_a$, using the ratio obtained from the equation (3),
+The platform is displaced from the equilibrium position and released, resulting in oscillation. To calibrate the device, it is necessary to determine the values of $k$ and $\alpha$ from measurements of $T$ for various values of $M_a$, using the relationship derived from equation (3),
 
 $$M_a = \frac{k}{4\pi^2}T^2 - (M_p + \alpha m). \quad (4)$$
 
-**Questions.**
+Questions.
 
-In a Body Mass Measurement Device calibration experiment, the values of the oscillation period $T$ are measured when mass bodies $M_a$ are placed on the device:
+In a calibration experiment for the Body Mass Measurement Device, the values of the oscillation period $T$ are measured when bodies of mass $M_a$ are placed on the device:
 
 | $M_a$ (kg) | $T$ (s) |
 |---|---|
-| 0 | 0,71 |
-| 20 | 1,58 |
-| 40 | 2,03 |
-| 60 | 2,38 |
-| 80 | 2,80 |
-| 100 | 3,04 |
+| 0 | 0.71 |
+| 20 | 1.58 |
+| 40 | 2.03 |
+| 60 | 2.38 |
+| 80 | 2.80 |
+| 100 | 3.04 |
 
-(a) Draw up a table of values for the $(x, y) = (T^2, M_a)$ points and represent them graphically on millimeter paper.
+a) Prepare a table of values for the points $(x, y) = (T^2, M_a)$, and plot them graphically on the graph paper.
 
-(b) Determine the value of the slope $p$ of the straight line that best fits these points.
+b) Determine the value of the slope $p$ of the line that best fits these points.
 
-(c) From the slope $p$ and the expression (4) deduct the value of the dock elastic constant, $k$.
+c) Using the slope $p$ and expression (4), deduce the value of the spring's elastic constant, $k$.
 
-(d) Make a reasoned estimate of the slope uncertainty $\Delta p$ obtained in paragraph (b).
+d) Provide a reasoned estimate of the uncertainty $\Delta p$ of the slope obtained in section b).
 
-(e) In view of the above, estimate the uncertainty $\Delta k$ in the value of the elastic constant obtained in c).
+e) Taking the above into account, estimate the uncertainty $\Delta k$ in the value of the elastic constant you obtained in c).
 
-(f) Determine the value of the constant $\alpha$.
+f) Determine the value of the constant $\alpha$.
 
-**Datos:** Masa del muelle, $m = 800$ g; masa de la plataforma, $M_p = 6{,}80$ kg.
+**Data:** Spring mass, $m = 800$ g; platform mass, $M_p = 6{,}80$ kg.
 
 <!--fig:start-->
 ![[_attachments/2024 35 OAF 2024 PRUEBA EXPERIMENTAL/2024 35 OAF 2024 PRUEBA EXPERIMENTAL_p2_f1.png]]

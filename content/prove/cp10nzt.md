@@ -49,29 +49,29 @@ Poiché l'attrito non è mai totalmente eliminabile si stima che in un viaggio s
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Viaggio in galleria** — 90 Punti
+Tunnel Journey — 90 Points
 
-Per favorire la velocità degli spostamenti, un progettista molto fantasioso pensa di scavare una lunga galleria, perfettamente rettilinea che congiunge due località situate su meridiani opposti, alla stessa latitudine $\varphi = 60°$; le pareti della galleria saranno prive di attrito e nella cavità sarà fatto il vuoto, cosicché — per la conservazione dell'energia — una capsula lanciata "cadere" da ferma ad un'estremità, raggiungerà l'altra estremità della galleria senza utilizzare alcun motore.
+To promote the speed of travel, a highly imaginative designer is considering digging a long, perfectly straight tunnel connecting two locations situated on opposite meridians at the same latitude $\varphi = 60°$; the walls of the tunnel will be frictionless, and the cavity will be evacuated, so that—by conservation of energy—a capsule launched to "fall" from rest at one end will reach the other end of the tunnel without using any engine.
 
-Initially, the Earth is plotted as a homogeneous sphere; by exploiting the formal analogy with the electrostatic field of a uniform distribution of negative charge, it is easy to determine the field's motion and thus the potential energy (gravity) at all points within the Earth.
+Initially, the Earth is idealized as a homogeneous sphere; by exploiting the formal analogy with the electrostatic field of a uniform distribution of negative charge, it is easy to determine the behavior of the field and hence the (gravitational) potential energy at all points inside the Earth.
 
-1. Determine the expression of the gravitational field at the Earth's interior points, knowing that on the surface the field module is $g$ (standard gravitational acceleration).
+1. Determine the expression for the gravitational field at points inside the Earth, given that on the surface the magnitude of the field is $g$ (standard gravitational acceleration).
 
-2. How long does the journey take, according to the designer who overlooked the fact that the earth rotates on itself?
+2. How long does the journey last according to the designer who overlooked the fact that the Earth rotates on its axis?
 
-3. What's the maximum speed the capsule can reach?
+3. What is the maximum speed reached by the capsule?
 
-4. How much does the duration of the journey vary, given the earth's rotation?
+4. By how much does the duration of the journey vary, taking the Earth's rotation into account?
 
-Since friction is never totally eliminated, it is estimated that one trip loses 1% of the potential energy involved, or the difference between maximum and minimum potential energy along the route.
+Since friction can never be completely eliminated, it is estimated that during a journey, 1% of the potential energy involved—that is, of the difference between the maximum and minimum potential energy along the path—is lost.
 
-5. How far will the capsule stop from the arrival station?
+5. How far from the arrival station will the capsule stop?
 
-6. If there is no adequate engine to bring the capsule back to its starting point, after how many trips would the range of oscillation be reduced by half?
+6. If an adequate motor does not intervene to return the capsule to the starting point, after how many trips would the amplitude of the oscillation be reduced to half?
 
-7. If we take into account that the mass distribution of the Earth is not homogeneous, and we move to an even simpler model where the spherical core has a uniform density greater than that of the outer mantle, will the travel time be greater, less or equal to that calculated above and will the type of motion be the same as before or not? (A qualitative answer is required.)
+7. If one takes into account the fact that the Earth's mass distribution is not homogeneous and moves to an even simpler model in which the spherical central core has a uniform density greater than that of the outer mantle, will the duration of the journey be greater than, less than, or equal to that calculated above, and will the type of motion be the same as before or not? (A qualitative answer is required.)
 
-*Suggest for Question 6: * If the variation in a single trip is small, it can be assumed  as a working hypothesis  that the loss of mechanical energy over time is continuous and uniform; that is, that the instantaneous power of the dissipative forces is equal to that of the average in a trip.
+*Suggestion for question 6:* If the variation over a single trip is small, one can assume—as a working hypothesis—that the loss of mechanical energy over time is continuous and uniform; that is, that the instantaneous power of the dissipative forces equals the average power over a trip.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -134,39 +134,37 @@ dove $i$ ed $f$ indicano lo stato iniziale e lo stato finale di una trasformazio
 
 <div class="qlang-split" data-lang="en"></div>
 
-The temperature of the test chemical is the temperature of the test chemical.
+**Thermodynamic cycle** — 90 Points
 
-A mole of perfect biatomic gas performs a thermodynamic cycle consisting of: a reversible **isobaric** heating, an irreversible **adiabatic** expansion, a reversible **isobaric** compression.
+One mole of a diatomic ideal gas undergoes a thermodynamic cycle consisting of: a reversible **isobaric** heating, an irreversible **adiabatic** expansion, and a reversible **isobaric** compression.
 
-- In the initial state A the gas temperature is $T_A = 290\,\text{K}$.
-- To bring it to state B, the gas is heated to $T_B > T_A$: the volume of the gas is kept constant.
-- From state B the gas is expanded rapidly without heat exchange to state C, where the volume of the gas is $V_C = 2V_A$ and the pressure is $p_C = p_A$.
-- The cycle is closed by cooling the gas back to the initial temperature $T_A$, while the gas pressure remains constant.
+- In the initial state A, the temperature of the gas is $T_A = 290\,\text{K}$.
+- To bring it to state B, the gas is heated to the temperature $T_B > T_A$: the volume of the gas is kept constant.
+- From state B, the gas is expanded rapidly without heat exchange to state C, in which the volume of the gas is $V_C = 2V_A$ and the pressure is $p_C = p_A$.
+- The cycle is closed by cooling the gas so as to return it to the initial temperature $T_A$, while the gas pressure remains constant.
 
-Note: the volume of gas in state B is fixed, its temperature can be chosen at will, provided it is higher than $T_A$.
+Note: the volume of the gas in state B is fixed; its temperature may be chosen arbitrarily, provided it is higher than $T_A$.
 
-1. Calculate the temperature of state C and the total amount of heat the gas releases to the sources to achieve the $C \to A$ transformation.
+1. Calculate the temperature of state C and the total amount of heat that the gas releases to the sources in order to bring about the transformation $C \to A$.
 
-2. Calculate the range of values for which the state temperature value of B, $T_B$ can be chosen so that the cycle can be physically achieved.
+2. Calculate the range of values within which the value of the temperature of state B, $T_B$, can be chosen so that the cycle can be realized physically.
 
-When the temperature $T_B$ varies in the above range, it is observed that the energy exchanged as work between the gas and the environment changes sign: the cycle is said to be **thermal** if the gas is working on the environment, while the reverse is **refrigerator**.
+As the temperature $T_B$ varies within the interval found above, it is observed that the energy exchanged in the form of work between the gas and the surroundings changes sign: the cycle is said to be of a **thermal** nature if the gas does work on the surroundings; conversely, it is of a **refrigerating** nature.
 
-3. Determine for which temperature values of B the cycle is refrigerated and for which it is a heat cycle.
+3. Determine for which values of B's temperature the cycle is a refrigeration cycle and for which it is a heat cycle.
 
-4. Determine how the heat cycle performance and refrigeration efficiency (defined as the $Q_1/|L|$ ratio where $Q_1$ is the heat actually absorbed and $L$ the work used in the cycle) varies within the temperature range of $T_B$ found. Draw two graphs showing the evolution of the functions thus obtained, in terms of $T_B$, after calculating their extreme values.
+4. Determine how the thermal cycle efficiency and the refrigeration efficiency (defined as the ratio $Q_1/|L|$, where $Q_1$ is the heat actually absorbed and $L$ is the work used in the cycle) vary over the temperature range of $T_B$ found. Plot two graphs showing the behavior of the functions thus obtained as a function of $T_B$, after calculating their extreme values.
 
-The following definitions of internal energy and entropy are used for Question 2:
+**Note:** With reference to question 2, the definitions of internal energy and entropy are recalled:
 
-(a) The internal energy $U$ of a perfect gas is a state variable whose variation is defined by
-$$\Delta U = Q - L,$$
-where $Q$ and $L$ indicate, respectively, heat absorbed and work performed outside.
+a) The internal energy $U$ of an ideal gas is a state variable whose change is defined by
+$$\Delta U = Q - L,$$, where $Q$ and $L$ denote, respectively, the heat absorbed and the work done on the surroundings.
 
-(b) The entropy $S$ of a perfect gas is a state variable for which the ratio is valid
-$$\Delta S = nR\ln\frac{T_f}{T_i} + nR\ln\frac{V_f}{V_i},$$
-where $i$ and $f$ indicate the initial and final state of any transformation by the gas, and $c_V$ is the constant volume molar heat.
+b) The entropy $S$ of an ideal gas is a state variable for which the relation holds
+$$\Delta S = nR\ln\frac{T_f}{T_i} + nR\ln\frac{V_f}{V_i},$$, where $i$ and $f$ denote the initial and final states of any transformation carried out by the gas, and $c_V$ is the molar heat capacity at constant volume.
 
 <!--fig:start-->
-The following table shows the results of the calculation of the total number of cycles:
+**p.2** — p-V diagram of the ABC cycle
 ![[_attachments/CP10NZT/CP10NZT_p2_f1.png]]
 <!--fig:end-->
 
@@ -290,4 +288,8 @@ The two straight wires are connected (at a great distance) to a current generato
 ![[_attachments/CP10NZT/CP10NZT_p3_f2.png]]
 <!--fig:end-->
 
+**Topic:** [[Circuits]], [[Magnetism]]
+**Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Biot-Savart Law (metodo)|Biot-Savart Law]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Wire (object)|Wire]]
 **Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Va7qk65pw4KhrSHqk3FDwxTrntCKkWuT/view)

@@ -10,6 +10,10 @@ pdf: gare di altri paesi/India/chimica/INChO-2016.pdf
 cluster: Termodinamica
 n_problemi: '5'
 tags:
+  - topic/thermodynamics
+  - topic/kinetic-theory
+  - topic/nuclear-e-particle-physics
+  - topic/astrophysics
   - kg/prova
   - anno/2016
   - paese/India

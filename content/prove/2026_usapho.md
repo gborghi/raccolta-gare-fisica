@@ -82,43 +82,54 @@ To do this, a thin corrective lens is placed immediately in front of the eye. Ne
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Problema A1: 404 Vista non trovata**
+**Problema A1: 404 Visione non trovata**
 
-Un robot è dotato di un occhio con una lente sottile regolabile montata sul davanti. Sul retro dell'occhio, sull'asse ottico, è montato un piccolo sensore piatto simile a una retina. La distanza tra la lente e il sensore è
-$$s' = 10.0\ \mathrm{cm}.$$
-L'apertura circolare della lente (la pupilla) ha diametro
-$$d = 5.00\ \mathrm{mm}.$$
+Un robot è dotato di un occhio che contiene una lente sottile regolabile montata sulla parte anteriore. Un piccolo sensore piatto simile a una retina è montato sull'asse ottico, nella parte posteriore dell'occhio. La distanza tra la lente e il sensore è $$s' = 10.0\ \mathrm{cm}.$$ L'apertura circolare della lente (la pupilla) ha diametro $$d = 5.00\ \mathrm{mm}.$$
 
 ![[USAPhO_2026_Q01_fig1.png]]
 
-Regolando la lente interna, il robot riesce a mettere a fuoco nitidamente oggetti a distanze comprese tra
-$$1.00\ \mathrm{m} \le s \le 10.0\ \mathrm{m}.$$
-In questo problema tratta tutte le lenti come sottili.
+Regolando la propria lente interna, il robot può mettere a fuoco nitidamente oggetti la cui distanza si colloca tra $$1.00\ \mathrm{m} \le s \le 10.0\ \mathrm{m}.$$. In questo problema, si considerino tutte le lenti come lenti sottili.
 
-(a) Trova l'intervallo delle distanze focali $f$ e l'intervallo dei poteri diottrici $P$ entro cui la lente interna è regolabile.
+(a) Determina sia l'intervallo delle lunghezze focali $f$ sia l'intervallo delle potenze ottiche $P$ entro cui è regolabile la lente interna.
 
-Il robot deve essere adattato a due nuove funzioni:
+Il robot deve essere adattato per due nuove funzioni:
 
 - osservare le stelle (oggetti all'infinito),
-- leggere materiale stampato a una distanza di $25.0\ \mathrm{cm}$.
+- lettura di materiale stampato a una distanza di $25.0\ \mathrm{cm}$.
 
-A questo scopo, subito davanti all'occhio viene posta una lente correttiva sottile. Trascura la distanza tra la lente correttiva e la lente dell'occhio.
+Per fare ciò, una sottile lente correttiva viene posta immediatamente davanti all'occhio. Si trascuri la distanza tra questa lente correttiva e la lente oculare.
 
-(b) Trova l'intervallo dei poteri diottrici $P$ della lente correttiva che permettono al robot di osservare le stelle.
+(b) Determina l'intervallo delle potenze ottiche $P$ della lente correttiva che consente al robot di osservare le stelle.
 
-(c) Una sola lente correttiva può permettere al robot sia di osservare le stelle sia di leggere a $25.0\ \mathrm{cm}$? Motiva la risposta.
+(c) Una singola lente correttiva può consentire al robot di osservare le stelle e di leggere a $25.0\ \mathrm{cm}$? Spiega la tua risposta.
 
-(d) Stima la massima risoluzione di stampa limitata dalla diffrazione (in punti per pollice, dpi) quando il robot guarda una pagina a $25.0\ \mathrm{cm}$. Usa luce di lunghezza d'onda $\lambda = 550\ \mathrm{nm}$.
+(d) Stimare la risoluzione di stampa massima limitata dalla diffrazione (in punti per pollice, dpi) quando si visualizza una pagina a $25.0\ \mathrm{cm}$. Utilizzare luce con lunghezza d'onda $\lambda = 550\ \mathrm{nm}$.
 
-(e) Quando osserva un oggetto stellare, la lente dell'occhio è regolata in modo che l'immagine si formi sul sensore. La potenza ottica totale raccolta dalla pupilla è $P_0$. A causa della diffrazione dalla pupilla, l'immagine è una macchia centrale luminosa (disco di Airy).
+(e) Quando si osserva un oggetto stellare, il cristallino dell'occhio viene messo a fuoco in modo che l'immagine si formi sul sensore. La potenza ottica totale raccolta dalla pupilla è $P_0$. A causa della diffrazione alla pupilla, l'immagine è una macchia luminosa centrale (disco di Airy).
 
-(i) Stima l'intensità sul sensore in funzione di $P_0$, $\lambda$ e dei parametri dell'occhio.
+(i) Stimare l'intensità al sensore in termini di $P_0$, $\lambda$ e dei parametri dell'occhio.
 
-(ii) Di quale fattore cambia l'intensità se, osservando lo stesso oggetto, il diametro della pupilla viene ridotto da $5.0\ \mathrm{mm}$ a $2.0\ \mathrm{mm}$?
+(ii) Di quanto fattore varia l'intensità se, osservando lo stesso oggetto, il diametro della pupilla viene ridotto da $5.0\ \mathrm{mm}$ a $2.0\ \mathrm{mm}$?
 
-**Risposta:** risposta aperta — vedi la soluzione ufficiale
+**Risposta:** open answer — see the official solution
 
-**Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
+**Soluzione:**
+
+![[USAPhO_2026_Q01_sol1.png]]
+
+![[USAPhO_2026_Q01_sol2.png]]
+
+![[USAPhO_2026_Q01_sol3.png]]
+
+![[USAPhO_2026_Q01_sol4.png]]
+
+![[USAPhO_2026_Q01_sol5.png]]
+
+![[USAPhO_2026_Q01_sol6.png]]
+
+![[USAPhO_2026_Q01_sol7.png]]
+
+*Official solution (AAPT, 2026 USAPhO), reproduced from the [official PDF](https://aapt.org/physicsteam/2026/upload/2026-USAPhO-Solutions.pdf#page=2) — p. 2, 3, 4, 5. Copyright © 2026 American Association of Physics Teachers.*
 
 **Topic:** [[Geometric Optics]], [[Wave Optics]]
 **Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]]
@@ -193,6 +204,8 @@ All'istante $t = 0$ la massa si trova in un punto $A$, a distanza $r_0$ da $O$, 
 
 (d) Trova il numero totale di giri che la massa compie attorno all'asse del cono dopo un tempo molto lungo.
 
+![[USAPhO_2026_Q02_sol2.png]] ![[USAPhO_2026_Q02_sol3.png]] ![[USAPhO_2026_Q02_sol4.png]] ![[USAPhO_2026_Q02_sol5.png]] ![[USAPhO_2026_Q02_sol6.png]]
+
 **Risposta:** risposta aperta — vedi la soluzione ufficiale
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -202,10 +215,11 @@ All'istante $t = 0$ la massa si trova in un punto $A$, a distanza $r_0$ da $O$, 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://aapt.org/physicsteam/2026/upload/2026-USAPhO-Solutions.pdf#page=6) · [Soluzione ufficiale (PDF) — p.6](https://aapt.org/physicsteam/2026/upload/2026-USAPhO-Solutions.pdf#page=6)
+![[USAPhO_2026_Q02_sol1.png]]
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="USAPhO 2026 — Problema 3" data-tags="kg/prova,paese/USA,comp/USAPhO,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/multi,topic/thermodynamics,topic/fluid-mechanics,topic/earth-and-environmental-science,argomento/termodinamica,object/gas"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="USAPhO 2026 — Problema 3" data-tags="kg/prova,paese/USA,comp/USAPhO,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/multi,topic/thermodynamics,topic/fluid-mechanics,topic/earth-and-environmental-science,argomento/termodinamica,object/gas,topic/earth-e-environmental-science"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -282,6 +296,8 @@ In questa sezione tratta l'atmosfera come isoterma, con densità uniforme $\rho_
 
 (b) Con un ragionamento sugli spostamenti analogo a quello di A(c), ricava la condizione sulla circolazione $\gamma(r) \equiv r\,v(r)$ perché un fluido in rotazione sia stabile. Applica il risultato al vortice di Rankine.
 
+![[USAPhO_2026_Q03_sol2.png]] ![[USAPhO_2026_Q03_sol3.png]] ![[USAPhO_2026_Q03_sol4.png]] ![[USAPhO_2026_Q03_sol5.png]] ![[USAPhO_2026_Q03_sol6.png]]
+
 **Risposta:** risposta aperta — vedi la soluzione ufficiale
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -291,6 +307,7 @@ In questa sezione tratta l'atmosfera come isoterma, con densità uniforme $\rho_
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.9](https://aapt.org/physicsteam/2026/upload/2026-USAPhO-Solutions.pdf#page=9) · [Soluzione ufficiale (PDF) — p.9](https://aapt.org/physicsteam/2026/upload/2026-USAPhO-Solutions.pdf#page=9)
+![[USAPhO_2026_Q03_sol1.png]]
 
 
 
@@ -382,58 +399,66 @@ ii. Express $t_\mathrm{cool}$ as a function of $r$ and determine its behavior as
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Problema B1: Bolle radiose**
+**Problema B1: Bolle Radianti**
 
-Le stelle calde emettono enormi quantità di fotoni ultravioletti. Questi fotoni ionizzano l'idrogeno neutro circostante, creando una bolla di idrogeno ionizzato nota come sfera di Strömgren.
+Le stelle calde emettono enormi quantità di fotoni ultravioletti. Questi fotoni ionizzano il gas di idrogeno neutro circostante, creando una bolla di idrogeno ionizzato nota come sfera di Strömgren.
 
-Considera una stella al centro di una nube uniforme di idrogeno con densità di massa $\rho_H$. La stella emette fotoni ionizzanti con un ritmo costante $Q_*$ (fotoni/s). Assumi che la regione ionizzata sia in uno stato stazionario, in cui il ritmo totale di ionizzazione è uguale al ritmo totale di ricombinazione.
+Si consideri una stella al centro di una nube uniforme di idrogeno con densità di massa $\rho_H$. La stella emette fotoni ionizzanti a un tasso costante $Q_*$ (fotoni/s). Si supponga che la regione ionizzata sia in uno stato stazionario in cui il tasso totale di ionizzazione è uguale al tasso totale di ricombinazione.
 
-All'interno della sfera il ritmo di ricombinazione per unità di volume $\mathcal{R}$ è:
-$$\mathcal{R} = n_p n_e \alpha$$
-dove $\alpha$ è il coefficiente totale di ricombinazione per unità di volume e $n_p$ e $n_e$ sono rispettivamente le densità numeriche di protoni ed elettroni, definite come
-$$n \equiv \frac{\rho}{m}$$
-dove $m$ è la massa della particella e $\rho$ la densità delle particelle.
+All'interno della sfera, il tasso di ricombinazione per unità di volume $\mathcal{R}$ è: $$\mathcal{R} = n_p n_e \alpha$$, dove $\alpha$ è il coefficiente del tasso di ricombinazione volumetrico totale e $n_p$ e $n_e$ sono le rispettive densità numeriche di protoni ed elettroni, definite come $$n \equiv \frac{\rho}{m}$$, dove $m$ è la massa della particella e $\rho$ è la densità delle particelle.
 
-(a) Assumi che il gas all'interno della sfera sia completamente ionizzato e composto solo da idrogeno. Ricava un'espressione per il raggio di Strömgren, $r_s$, in funzione di $Q_*$, $\alpha$, della densità numerica dell'idrogeno $n_H$ e di costanti fondamentali.
+(a) Si supponga che il gas all'interno della sfera sia completamente ionizzato e composto esclusivamente da idrogeno. Si ricavi un'espressione per il raggio di Strömgren, $r_s$, in funzione di $Q_*$, $\alpha$, della densità numerica dell'idrogeno $n_H$ e delle costanti fondamentali.
 
-Quando la stella comincia a emettere radiazione, un fronte di ionizzazione si propaga verso l'esterno nel gas circostante mentre la regione ionizzata si espande. In questa fase iniziale, assumi che il gas sia inizialmente in quiete, che il fronte sia una discontinuità sottile e che le ricombinazioni dietro il fronte siano trascurabili.
+Quando la stella inizia per la prima volta a emettere radiazione, un fronte di ionizzazione si propaga verso l'esterno attraverso il gas circostante man mano che la regione ionizzata si espande. In questa fase iniziale, si assuma che il gas sia inizialmente fermo, che il fronte sia una sottile discontinuità e che le ricombinazioni dietro il fronte possano essere trascurate.
 
-(b) Sia $s$ la velocità del fronte che avanza nell'idrogeno neutro di densità numerica $n_H$. Sia $J$ il flusso di fotoni ionizzanti che raggiungono il fronte (fotoni per unità di area e di tempo).
+(b) Sia $s$ la velocità del fronte che si muove all'interno dell'idrogeno neutro a densità numerica $n_H$. Sia $J$ il flusso di fotoni ionizzanti che raggiunge il fronte (fotoni per unità di area per unità di tempo).
 
-(i) Ricava la velocità di espansione $s$ in funzione di $J$ e $n_H$.
+(i) Deriva la velocità di espansione $s$ in funzione di $J$ e $n_H$.
 
-(ii) Trova il raggio $r(t)$ del fronte di ionizzazione in funzione del tempo. Poni $r(0) = 0$.
+(ii) Determinare il raggio $r(t)$ del fronte di ionizzazione in funzione del tempo. Sia $r(0) = 0$.
 
-All'interno della sfera il gas è caldo ($T_\mathrm{in} \approx 10^4\ \mathrm{K}$), mentre il gas neutro all'esterno è freddo ($T_\mathrm{out} \approx 100\ \mathrm{K}$). Inizialmente le densità numeriche dell'idrogeno sono simili:
-$$n_{H,\mathrm{in}} \approx n_{H,\mathrm{out}}.$$
-Assumi che il gas sia ideale, che la regione ionizzata resti completamente ionizzata mentre si espande e che l'equilibrio di ionizzazione sia mantenuto.
+All'interno della sfera, il gas è caldo ($T_\mathrm{in} \approx 10^4\ \mathrm{K}$), mentre il gas neutro all'esterno è freddo ($T_\mathrm{out} \approx 100\ \mathrm{K}$). Inizialmente, le densità numeriche dell'idrogeno sono simili: $$n_{H,\mathrm{in}} \approx n_{H,\mathrm{out}}.$$ Si assuma che il gas sia ideale, che la regione ionizzata rimanga completamente ionizzata durante l'espansione e che l'equilibrio di ionizzazione sia mantenuto.
 
 (c) (i) Calcola il rapporto tra la pressione interna $P_\mathrm{in}$ e la pressione esterna $P_\mathrm{out}$.
 
-(ii) A un certo punto la bolla smetterà di espandersi. Trova il raggio finale $r$ in funzione di $r_s$ e del rapporto tra le temperature $(T_\mathrm{in}/T_\mathrm{out})$.
+(ii) A un certo punto, la bolla smetterà di espandersi. Determina il raggio finale $r$ in funzione di $r_s$ e del rapporto di temperatura $(T_\mathrm{in}/T_\mathrm{out})$.
 
-Su scala più grande, gli ammassi di galassie sono pieni di gas caldo ($T \approx 10^7\ \mathrm{K}$) in equilibrio idrostatico, in cui le forze gravitazionali sono bilanciate dalla pressione del gas:
-$$\frac{dP}{dr} = -\rho\frac{d\Phi}{dr},$$
-dove $\Phi$ è il potenziale gravitazionale per unità di massa. Assumi che il gas sia ideale e approssimativamente isotermo.
+Su scala maggiore, gli ammassi di galassie sono riempiti di gas caldo ($T \approx 10^7\ \mathrm{K}$) in equilibrio idrostatico, in cui le forze gravitazionali sono bilanciate dalla pressione del gas: $$\frac{dP}{dr} = -\rho\frac{d\Phi}{dr},$$, dove $\Phi$ è il potenziale gravitazionale per unità di massa. Si assuma che il gas sia ideale e approssimativamente isotermo.
 
 (d) (i) Se il potenziale gravitazionale soddisfa
-$$\frac{d\Phi}{dr} = \frac{v_c^2}{r}$$
-con $v_c$ costante, mostra che la densità del gas segue una legge di potenza
-$$\rho(r) \propto r^{-\beta}.$$
-Trova $\beta$ in funzione di $v_c$, $T$ e di costanti fondamentali.
+$$\frac{d\Phi}{dr} = \frac{v_c^2}{r}$$, quando $v_c$ è costante, dimostrare che la densità del gas segue una legge di potenza $$\rho(r) \propto r^{-\beta}.$$. Determinare $\beta$ in funzione di $v_c$, $T$ e delle costanti fondamentali.
 
-(ii) Il gas si raffredda emettendo fotoni X per emissione free-free (bremsstrahlung), con un ritmo per unità di volume
-$$\Lambda \propto n_e^2\sqrt{T}.$$
+(ii) Il gas si raffredda emettendo fotoni X tramite emissione libero-libera a una velocità volumica di $$\Lambda \propto n_e^2\sqrt{T}.$$
 
-i. Se il tempo di raffreddamento scala come $t_\mathrm{cool} \propto T^a\rho_e^b$, trova $a$ e $b$.
+i. Se il tempo di raffreddamento varia in proporzione a $t_\mathrm{cool} \propto T^a\rho_e^b$, determina $a$ e $b$.
 
-ii. Esprimi $t_\mathrm{cool}$ in funzione di $r$ e determina il suo andamento per $r \to 0$ e per $r \to \infty$.
+ii. Esprimi $t_\mathrm{cool}$ in funzione di $r$ e determina il suo comportamento al variare di $r \to 0$ e $r \to \infty$.
 
-(iii) Dalle osservazioni dell'intensa emissione X sappiamo che il gas al centro degli ammassi di galassie è caldo. È ciò che ci si aspetta in base a questo modello? Spiega brevemente perché sì o perché no.
+(iii) Dalle osservazioni dei raggi X luminosi, sappiamo che il gas al centro degli ammassi di galassie è caldo. Ci si aspetterebbe questo sulla base di questo modello? Spiega brevemente perché sì o perché no.
 
-**Risposta:** risposta aperta — vedi la soluzione ufficiale
+**Risposta:** open answer — see the official solution
 
-**Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
+**Soluzione:**
+
+![[USAPhO_2026_Q04_sol1.png]]
+
+![[USAPhO_2026_Q04_sol2.png]]
+
+![[USAPhO_2026_Q04_sol3.png]]
+
+![[USAPhO_2026_Q04_sol4.png]]
+
+![[USAPhO_2026_Q04_sol5.png]]
+
+![[USAPhO_2026_Q04_sol6.png]]
+
+![[USAPhO_2026_Q04_sol7.png]]
+
+![[USAPhO_2026_Q04_sol8.png]]
+
+![[USAPhO_2026_Q04_sol9.png]]
+
+*Official solution (AAPT, 2026 USAPhO), reproduced from the [official PDF](https://aapt.org/physicsteam/2026/upload/2026-USAPhO-Solutions.pdf#page=12) — p. 12, 13, 14. Copyright © 2026 American Association of Physics Teachers.*
 
 **Topic:** [[Astrophysics]], [[Modern-Quantum Physics]], [[Thermodynamics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Differential Equations (metodo)|Differential Equations]]
@@ -507,40 +532,50 @@ As a particle passes near the scattering center, its direction changes due to Co
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Problema B2: Sorridi… è una conica**
+**Problema B2: Sorridete… È un cono**
 
-Stai studiando il moto di particelle cariche vincolate al piano $xy$. La particella $\alpha$, con carica $+1\ \mathrm{C}$, è fissa nell'origine.
+Stai studiando il moto di particelle cariche vincolate al piano $xy$. La particella $\alpha$, con carica $+1\ \mathrm{C}$, è fissata all'origine.
 
-Per un moto sotto una forza centrale che varia come l'inverso del quadrato della distanza, le traiettorie sono coniche con la particella fissa in un fuoco. In coordinate polari:
+Per il moto sotto l'azione di una forza centrale inversamente proporzionale al quadrato della distanza, le traiettorie sono sezioni coniche con la particella fissa in un fuoco. In coordinate polari:
 
-- per un'interazione attrattiva (ellisse),
-$$r = \frac{r_0}{1 + e\cos\phi}, \qquad e < 1;$$
-- per un'interazione repulsiva (iperbole),
-$$r = \frac{r_0}{e\cos\phi - 1}, \qquad e > 1.$$
+- Per un'interazione attraente (ellisse),
+$$r = \frac{r_0}{1 + e\cos\phi}, \qquad e < 1.$$ - Per un'interazione repulsiva (iperbole), $$r = \frac{r_0}{e\cos\phi - 1}, \qquad e > 1.$$
 
-Hai una fotocamera che scatta tre istantanee di una particella in moto a intervalli di tempo uguali.
+Hai una fotocamera che scatta tre istantanee di una particella in movimento a intervalli di tempo uguali.
 
-(a) Una particella $\beta$, con carica $-1\ \mathrm{C}$, si muove sotto l'azione della forza elettrostatica della particella $\alpha$. In tre istantanee consecutive le sue posizioni sono
-$$(0,\ -5\ \mathrm{m}),\quad (3\ \mathrm{m},\ 0),\quad (0,\ 5\ \mathrm{m}).$$
-Supponendo che il moto sia determinato solo dall'interazione coulombiana con $\alpha$, determina la massima distanza dall'origine raggiunta dalla particella $\beta$.
+(a) Una particella $\beta$, con carica $-1\ \mathrm{C}$, si muove sotto l'azione della forza elettrostatica esercitata dalla particella $\alpha$. In tre istantanee consecutive, le sue posizioni sono
+$$(0,\ -5\ \mathrm{m}),\quad (3\ \mathrm{m},\ 0),\quad (0,\ 5\ \mathrm{m}).$$ Supponendo che il moto sia governato unicamente dall'interazione di Coulomb con $\alpha$, determina la distanza massima che la particella $\beta$ raggiunge dall'origine.
 
-(b) Ora la particella $\beta$ è sostituita dalla particella $\gamma$, che ha carica $+2\ \mathrm{C}$ ed è libera di muoversi nel piano. In tre istantanee consecutive le sue posizioni sono
-$$(3\ \mathrm{m},\ -4\ \mathrm{m}),\quad (2\ \mathrm{m},\ 0),\quad (3\ \mathrm{m},\ 4\ \mathrm{m}).$$
-Supponendo che il moto sia determinato solo dall'interazione coulombiana con $\alpha$, determina l'angolo $\theta$ (misurato a partire dal semiasse positivo delle $x$) della velocità della particella $\gamma$ per tempi molto grandi.
+(b) Ora la particella $\beta$ viene sostituita dalla particella $\gamma$, che ha carica $+2\ \mathrm{C}$ ed è libera di muoversi nel piano. In tre istantanee consecutive, le sue posizioni sono
+$$(3\ \mathrm{m},\ -4\ \mathrm{m}),\quad (2\ \mathrm{m},\ 0),\quad (3\ \mathrm{m},\ 4\ \mathrm{m}).$$ Ipotizzando che il moto sia governato unicamente dall'interazione di Coulomb con $\alpha$, determina l'angolo $\theta$ (misurato a partire dall'asse $x$ positivo) della velocità della particella $\gamma$ per tempi grandi.
 
-(c) Una famiglia di particelle, ciascuna identica alla particella $\gamma$ (cioè ciascuna con carica $+2\ \mathrm{C}$), arriva dall'infinito nel piano $xy$. Tutte le particelle hanno la stessa velocità $v_\infty$ lontano dall'origine e si muovono lungo rette parallele alla direzione asintotica iniziale della particella $\gamma$ del punto (2). Le particelle vengono inviate una alla volta, quindi non interagiscono tra loro.
+(c) Una famiglia di particelle, ciascuna identica alla particella $\gamma$ (ossia ciascuna ha carica $+2\ \mathrm{C}$), si avvicina dall'infinito nel piano $xy$. A grande distanza dall'origine, tutte le particelle hanno la stessa velocità $v_\infty$ e si muovono lungo rette parallele alla direzione asintotica iniziale della particella $\gamma$ della parte (2). Le particelle vengono iniettate una alla volta, per cui non interagiscono tra loro.
 
-Per ogni traiettoria, definisci il parametro d'urto $B$ come la distanza tra la retta iniziale percorsa dalla particella e l'origine.
+Per ciascuna traiettoria, si definisca il parametro d'impatto $B$ come la distanza perpendicolare tra il percorso rettilineo iniziale della particella e l'origine.
 
-Passando vicino al centro di diffusione, la particella cambia direzione a causa della repulsione coulombiana. Sia $\alpha$ l'angolo di deflessione totale della traiettoria, cioè l'angolo tra la direzione asintotica di arrivo e quella di uscita.
+Quando una particella passa vicino al centro di scattering, la sua direzione cambia a causa della repulsione coulombiana. Sia $\alpha$ l'angolo totale di deviazione della traiettoria, cioè l'angolo tra le direzioni asintotiche di ingresso e di uscita.
 
-(i) Usando la forma conica della traiettoria, ricava una formula per $B(\alpha)$.
+(i) Utilizzando la forma conica della traiettoria, ricava una formula per $B(\alpha)$.
 
-(ii) Usando il risultato del punto (2), esprimi $B(\alpha)$ in funzione di $r_0$.
+(ii) Utilizzando il risultato della parte (2), esprimi $B(\alpha)$ in funzione di $r_0$.
 
-**Risposta:** risposta aperta — vedi la soluzione ufficiale
+**Risposta:** open answer — see the official solution
 
-**Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
+**Soluzione:**
+
+![[USAPhO_2026_Q05_sol1.png]]
+
+![[USAPhO_2026_Q05_sol2.png]]
+
+![[USAPhO_2026_Q05_sol3.png]]
+
+![[USAPhO_2026_Q05_sol4.png]]
+
+![[USAPhO_2026_Q05_sol5.png]]
+
+![[USAPhO_2026_Q05_sol6.png]]
+
+*Official solution (AAPT, 2026 USAPhO), reproduced from the [official PDF](https://aapt.org/physicsteam/2026/upload/2026-USAPhO-Solutions.pdf#page=15) — p. 15, 16, 17, 18. Copyright © 2026 American Association of Physics Teachers.*
 
 **Topic:** [[Electrostatics]], [[Newtonian Mechanics]], [[Mathematics]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Kepler's Laws (metodo)|Kepler's Laws]], [[Conservation Laws (metodo)|Conservation Laws]]
@@ -550,7 +585,7 @@ Passando vicino al centro di diffusione, la particella cambia direzione a causa 
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="USAPhO 2026 — Problema 6" data-tags="kg/prova,paese/USA,comp/USAPhO,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/multi,topic/electromagnetic-induction,topic/circuits,topic/oscillations-and-waves,argomento/elettromagnetismo,object/solenoid,object/cylinder,object/inductor,object/resistor"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="USAPhO 2026 — Problema 6" data-tags="kg/prova,paese/USA,comp/USAPhO,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/multi,topic/electromagnetic-induction,topic/circuits,topic/oscillations-and-waves,argomento/elettromagnetismo,object/solenoid,object/cylinder,object/inductor,object/resistor,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -613,35 +648,49 @@ Explain physically why the behavior differs.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Problema B3: Il cilindro di Troia**
+**Problema B3: Il Cilindro Troiano**
 
-Nei sistemi in corrente alternata il fattore di qualità $Q$ si può definire come
-$$Q = 2\pi \times \frac{\text{energia massima immagazzinata}}{\text{energia dissipata in un ciclo}}.$$
+Nei sistemi a corrente alternata, il fattore di qualità $Q$ può essere definito come $$Q = 2\pi \times \frac{\text{maximum energy stored}}{\text{energy lost per cycle}}.$$
 
-(a) Un circuito è costituito da un induttore di induttanza $L$ e resistenza $R$, percorso da una corrente
-$$I(t) = I_0\cos(\omega t).$$
-Usando la definizione energetica di $Q$, esprimi $Q$ in funzione di $\omega$, $L$ e $R$.
+(a) Un circuito è costituito da un induttore di induttanza $L$ e di resistenza $R$, percorso da una corrente
+$$I(t) = I_0\cos(\omega t).$$ Utilizzando la definizione di energia di $Q$, esprimi $Q$ in termini di $\omega$, $L$ e $R$.
 
-(b) Un lungo solenoide di induttanza $L$, realizzato con filo superconduttore, è avvolto strettamente attorno a un sottile guscio cilindrico conduttore di raggio $a$, spessore $t \ll a$, conducibilità $\sigma$ e lunghezza $\ell$. Trascura gli effetti di bordo e l'effetto pelle.
+(b) Un lungo solenoide di induttanza $L$ è realizzato con filo superconduttore ed è avvolto strettamente attorno a una sottile guaina cilindrica conduttrice di raggio $a$, spessore $t \ll a$, conduttività $\sigma$ e lunghezza $\ell$. Si trascurino gli effetti di estremità e gli effetti pelle.
 
-La corrente nel solenoide è
-$$I(t) = I_0\cos(\omega t).$$
-Usando la definizione di $Q$, determina $Q$ in funzione di $\omega$, $\sigma$, $t$, $a$ e $L$.
+La corrente nel solenoide è $$I(t) = I_0\cos(\omega t).$$. Utilizzando la definizione di $Q$, determina $Q$ in funzione di $\omega$, $\sigma$, $t$, $a$ e $L$.
 
-(c) Usando il risultato del punto (1), determina la resistenza efficace del sistema.
+(c) Utilizzando il risultato ottenuto nella parte (1), determina la resistenza efficace del sistema.
 
-(d) Supponi ora che il solenoide sia collegato in serie a un resistore esterno $R$. Determina il fattore di qualità totale del sistema in presenza del cilindro conduttore.
+(d) Ora supponiamo che la bobina solenoide sia collegata in serie con una resistenza esterna $R$. Determinate il fattore di qualità totale del sistema in presenza del cilindro conduttore.
 
 (e) Confronta la dipendenza dalla frequenza del fattore di qualità $Q$ per:
 
-- un circuito RL costituito da un induttore ideale $L$ in serie con un resistore $R$,
+- un circuito RL costituito da un induttore ideale $L$ in serie con una resistenza $R$,
 - lo stesso circuito con il cilindro conduttore inserito.
 
 Spiega fisicamente perché il comportamento è diverso.
 
-**Risposta:** risposta aperta — vedi la soluzione ufficiale
+**Risposta:** open answer — see the official solution
 
-**Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
+**Soluzione:**
+
+![[USAPhO_2026_Q06_sol1.png]]
+
+![[USAPhO_2026_Q06_sol2.png]]
+
+![[USAPhO_2026_Q06_sol3.png]]
+
+![[USAPhO_2026_Q06_sol4.png]]
+
+![[USAPhO_2026_Q06_sol5.png]]
+
+![[USAPhO_2026_Q06_sol6.png]]
+
+![[USAPhO_2026_Q06_sol7.png]]
+
+![[USAPhO_2026_Q06_sol8.png]]
+
+*Official solution (AAPT, 2026 USAPhO), reproduced from the [official PDF](https://aapt.org/physicsteam/2026/upload/2026-USAPhO-Solutions.pdf#page=19) — p. 19, 20, 21, 22. Copyright © 2026 American Association of Physics Teachers.*
 
 **Topic:** [[Electromagnetic Induction]], [[Circuits]], [[Oscillations & Waves]]
 **Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Ampère's Law (metodo)|Ampère's Law]], [[Conservation of Energy (metodo)|Conservation of Energy]]

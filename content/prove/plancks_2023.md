@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="PLANCKS 2023 — Milan — Quesito 1" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/cylinder"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="PLANCKS 2023 — Milan — Quesito 1" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/cylinder,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -70,39 +70,31 @@ The Bessel functions of the first kind, $y = J_\alpha(x)$, are regular at $x \to
 
 **Meccanica quantistica.**
 
-Trovare i livelli energetici di una particella che vive in una cavità tra due cilindri coassiali di altezza $h$ e raggi $a$, $A$ (con $a < A$), come mostrato in Fig. 1. Considerare i seguenti casi:
+Trovare i livelli energetici di una particella che si trova in una cavità compresa tra due cilindri coassiali di altezza $h$ e raggi $a$, $A$ (con $a < A$), come illustrato nella Fig. 1. Si considerino i seguenti casi:
 
-i) (1 point) $h \gg A$ (entrambi i cilindri si estendono indefinitamente lungo il loro asse);
+i) (1 punto) $h \gg A$ (entrambi i cilindri si estendono indefinitamente lungo il proprio asse);
 
-ii) (3 points) La cavità è chiusa da due coperchi alle estremità superiore e inferiore;
+ii) (3 punti) La cavità è chiusa da due coperchi alle estremità superiore e inferiore;
 
-iii) (6 points) Un campo magnetico uniforme $\vec{B}$, diretto lungo l'asse del cilindro, è presente solo all'interno del cilindro più piccolo, ma è nullo ovunque altrove (inclusa la cavità).
+iii) (6 punti) Un campo magnetico uniforme $\vec{B}$, diretto lungo l'asse del cilindro, è presente solo all'interno del cilindro più piccolo, ma è nullo ovunque altrove (compresa la cavità).
 
-Per la parte radiale, è sufficiente ottenere l'equazione (o le equazioni) le cui soluzioni danno i livelli energetici.
+Per la parte radiale, basta ottenere l'equazione o le equazioni le cui soluzioni forniscono i livelli energetici.
 
-**Hints:**
+**Suggerimenti:**
 
 i) Il gradiente, il rotore e il laplaciano in coordinate cilindriche sono
 
-$$
-\vec{\nabla} = \frac{\partial}{\partial z}\,\hat{z} + \frac{\partial}{\partial r}\,\hat{r} + \frac{1}{r}\frac{\partial}{\partial \phi}\,\hat{\phi} ,
-$$
+$$ \vec{\nabla} = \frac{\partial}{\partial z}\,\hat{z} + \frac{\partial}{\partial r}\,\hat{r} + \frac{1}{r}\frac{\partial}{\partial \phi}\,\hat{\phi} , $$
 
-$$
-\vec{\nabla}\times\vec{A} = \frac{1}{r}\left(\frac{\partial(rA_\phi)}{\partial r} - \frac{\partial A_r}{\partial \phi}\right)\hat{z} + \left(\frac{1}{r}\frac{\partial A_z}{\partial \phi} - \frac{\partial A_\phi}{\partial z}\right)\hat{r} + \left(\frac{\partial A_r}{\partial z} - \frac{\partial A_z}{\partial r}\right)\hat{\phi} ,
-$$
+$$ \vec{\nabla}\times\vec{A} = \frac{1}{r}\left(\frac{\partial(rA_\phi)}{\partial r} - \frac{\partial A_r}{\partial \phi}\right)\hat{z} + \left(\frac{1}{r}\frac{\partial A_z}{\partial \phi} - \frac{\partial A_\phi}{\partial z}\right)\hat{r} + \left(\frac{\partial A_r}{\partial z} - \frac{\partial A_z}{\partial r}\right)\hat{\phi} , $$
 
-$$
-\nabla^2 = \frac{\partial^2}{\partial z^2} + \frac{1}{r}\frac{\partial}{\partial r}\left(r\frac{\partial}{\partial r}\right) + \frac{1}{r^2}\frac{\partial^2}{\partial \phi^2} .
-$$
+$$ \nabla^2 = \frac{\partial^2}{\partial z^2} + \frac{1}{r}\frac{\partial}{\partial r}\left(r\frac{\partial}{\partial r}\right) + \frac{1}{r^2}\frac{\partial^2}{\partial \phi^2} . $$
 
 ii) Le funzioni di Bessel sono le soluzioni dell'equazione differenziale
 
-$$
-x^2 y'' + x y' + (x^2 - \alpha^2) y = 0 , \qquad \alpha > 0 .
-$$
+$$ x^2 y'' + x y' + (x^2 - \alpha^2) y = 0 , \qquad \alpha > 0 . $$
 
-Le funzioni di Bessel di prima specie, $y = J_\alpha(x)$, sono regolari per $x \to 0$, mentre quelle di seconda specie, $y = Y_\alpha(x)$, divergono nello stesso limite. In Fig. 2 sono rappresentate alcune delle funzioni di Bessel.
+Le funzioni di Bessel di prima specie, $y = J_\alpha(x)$, sono regolari in $x \to 0$, mentre quelle di seconda specie, $y = Y_\alpha(x)$, divergono nello stesso limite. Nella Fig. 2 sono rappresentate graficamente alcune delle funzioni di Bessel.
 
 ![[PLANCKS_2023_p1_f1.png]]
 *Figura 1: Una cavità tra due cilindri coassiali.*
@@ -118,7 +110,7 @@ Le funzioni di Bessel di prima specie, $y = J_\alpha(x)$, sono regolari per $x \
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="PLANCKS 2023 — Milan — Quesito 2" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/thermodynamics,argomento/termodinamica,difficolta/5,multidisciplina/multi,object/bubble,object/gas"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="PLANCKS 2023 — Milan — Quesito 2" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/thermodynamics,argomento/termodinamica,difficolta/5,multidisciplina/multi,object/bubble,object/gas,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -145,13 +137,13 @@ iii) (4 points) Study the stability of the equilibrium.
 
 **Termodinamica.**
 
-Consideriamo una bolla di sapone sferica contenente $n$ molli di un gas perfetto, la cui superficie conduttiva ha una carica $q$. La bolla è in condizioni atmosferiche: $T_0$ è la temperatura e $p_0$ la pressione, mentre $\gamma_0$ è la costante della tensione superficiale dello strato di acqua e sapone non caricati.
+Consideriamo una bolla di sapone sferica che contiene $n$ moli di un gas perfetto, la cui superficie conduttiva ha una carica $q$. La bolla si trova in condizioni atmosferiche: sia $T_0$ la temperatura e $p_0$ la pressione, mentre $\gamma_0$ è la costante di tensione superficiale dello strato di acqua e sapone non carico.
 
-i) (2 punti) dimostrare che la costante di tensione superficiale dipende dalla carica;
+i) (2 punti) Dimostrare che la costante di tensione superficiale dipende dalla carica;
 
-ii) (4 punti) Determinare le condizioni di equilibrio della bolla carica. Verificare che vi sia sempre un solo valore che soddisfi queste condizioni;
+ii) (4 punti) Determina le condizioni di equilibrio per la bolla carica. Verifica che esista sempre un unico valore che soddisfa tali condizioni;
 
-iii) (4 punti) Studiare la stabilità dell'equilibrio.
+iii) (4 punti) Studia la stabilità dell'equilibrio.
 
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1ycpaO_7pEmRDV7PEV1ICutpOjL15YAot/view)
 **Topic:** [[Thermodynamics]], [[Electrostatics]]
@@ -161,7 +153,7 @@ iii) (4 punti) Studiare la stabilità dell'equilibrio.
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="PLANCKS 2023 — Milan — Quesito 3" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/mono,object/atom"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="PLANCKS 2023 — Milan — Quesito 3" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/mono,object/atom,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -239,64 +231,54 @@ vi) (3 points) show that the smallest value $x_m > 0$ such that $\tilde{P}_e(x_m
 
 **Ottica quantistica.**
 
-**Oscillazioni di Rabi** — Un atomo a due livelli in transito interagisce con un campo classico oscillante a modo singolo all'interno di una cavità a microonde priva di perdite. Il disaccordo (detuning) tra la transizione atomica e il campo della cavità è $\Delta\omega$ e l'Hamiltoniana che descrive il sistema atomo-campo della cavità nella rappresentazione di interazione è data da:
+**Oscillazioni di Rabi** — Un atomo a due livelli in moto interagisce con un campo oscillante classico a singola modalità all'interno di una cavità a microonde priva di perdite. La disaccordanza tra la transizione atomica e il campo della cavità è $\Delta\omega$, e l'hamiltoniana che descrive il sistema atomo-campo della cavità nel quadro di interazione è data da:
 
-$$
-H_{\text{int}} = \frac{\hbar\,\Delta\omega}{2}\,\sigma_3 - \frac{\hbar\,\Omega_0}{2}\,\sigma_1 ,
-$$
+$$ H_{\text{int}} = \frac{\hbar\,\Delta\omega}{2}\,\sigma_3 - \frac{\hbar\,\Omega_0}{2}\,\sigma_1 , $$
 
-dove $\sigma_3 = |e\rangle\langle e| - |g\rangle\langle g|$ e $\sigma_1 = |e\rangle\langle g| + |g\rangle\langle e|$ sono operatori di Pauli, $|e\rangle$ e $|g\rangle$ si riferiscono rispettivamente allo stato eccitato e fondamentale dell'atomo, e $\Omega_0$ è la frequenza di Rabi.
+dove $\sigma_3 = |e\rangle\langle e| - |g\rangle\langle g|$ e $\sigma_1 = |e\rangle\langle g| + |g\rangle\langle e|$ sono operatori di Pauli, $|e\rangle$ e $|g\rangle$ si riferiscono rispettivamente allo stato eccitato e allo stato fondamentale dell'atomo, e $\Omega_0$ è la frequenza di Rabi.
 
-Assumendo che l'atomo sia inizialmente nello stato fondamentale, cioè $|\psi_0\rangle = |g\rangle$:
+Supponendo che l'atomo si trovi inizialmente nello stato fondamentale, vale a dire $|\psi_0\rangle = |g\rangle$:
 
-i) (2 points) trovare lo stato evoluto:
+i) (2 punti) trova lo stato evoluto:
 
 $$
 |\psi_t\rangle = \exp\left(-\frac{i H_{\text{int}}\, t}{\hbar}\right)|\psi_0\rangle .
 $$
 
-Poi, scrivere l'espressione analitica della probabilità di trovare l'atomo nello stato eccitato $P_e(t) = |\langle e|\psi_t\rangle|^2$ e commentare il risultato nei seguenti casi:
+Successivamente, scrivi l'espressione analitica della probabilità di trovare l'atomo nello stato eccitato $P_e(t) = |\langle e|\psi_t\rangle|^2$ e commenta il risultato nei seguenti casi:
 
-ii) (1 point) quando $\Delta\omega = 0$ (risonanza);
+ii) (1 punto) quando $\Delta\omega = 0$ (risonanza);
 
-iii) (1 point) quando $\Delta\omega \gg \Omega_0$ (grande detuning).
+iii) (1 punto) quando $\Delta\omega \gg \Omega_0$ (grande disaccordo).
 
-Se il tempo di interazione è fissato a $t = \pi/\Omega_0$ (corrispondente a un impulso $\pi$) e $\Delta\omega \neq 0$:
+Se il tempo di interazione è impostato su $t = \pi/\Omega_0$ (corrispondente a un impulso $\pi$) e $\Delta\omega \neq 0$:
 
-iv) (1 point) scrivere $P_e(t = \pi/\Omega_0)$ come funzione della quantità $x = \Delta\omega/\Omega_0$ e trovare il valore $x > 0$ in cui si verifica il primo minimo.
+iv) (1 punto) scrivi $P_e(t = \pi/\Omega_0)$ in funzione della grandezza $x = \Delta\omega/\Omega_0$ e determina il valore $x > 0$ a cui si verifica il primo minimo.
 
-**Frange di Ramsey** — Consideriamo ora un apparato che coinvolge due cavità, come mostrato in figura. L'interazione tra l'atomo e il campo all'interno di ciascuna cavità è ancora descritta dall'Hamiltoniana (41), mentre, durante l'evoluzione libera tra le due cavità, l'Hamiltoniana è (nella rappresentazione di interazione):
+**Frange di Ramsey** — Ora consideriamo una configurazione che coinvolge due cavità, come mostrato nella figura. L'interazione tra l'atomo e il campo all'interno di ciascuna cavità è ancora descritta dall'hamiltoniana (41), mentre, durante l'evoluzione libera tra le due cavità, l'hamiltoniana è data (nel quadro di interazione) da:
 
-$$
-H_{\text{free}} = \frac{\hbar\,\Delta\omega}{2}\,\sigma_3 .
-$$
+$$ H_{\text{free}} = \frac{\hbar\,\Delta\omega}{2}\,\sigma_3 . $$
 
 Assumiamo inoltre che i due campi delle cavità abbiano la stessa fase, che poniamo uguale a zero. Il tempo di interazione all'interno di entrambe le cavità è fissato a $\tau = \pi/(2\,\Omega_0)$, corrispondente a un impulso $\tfrac{\pi}{2}$, e l'evoluzione libera dura per un tempo $T = \xi\tau$, con $\xi \in \mathbb{N}$.
 
 Se lo stato iniziale dell'atomo è ancora $|\psi_0\rangle = |g\rangle$ e lo stato evoluto dopo l'intera evoluzione (cavità 1 — evoluzione libera — cavità 2) è $|\psi_{\text{out}}\rangle$:
 
-v) (2 points) dimostrare che la probabilità di trovare l'atomo nello stato eccitato $\tilde{P}_e = |\langle e|\psi_{\text{out}}\rangle|^2$ come funzione di $x = \Delta\omega/\Omega_0$ può essere scritta come:
+v) (2 punti) dimostra che la probabilità di trovare l'atomo nello stato eccitato $\tilde{P}_e = |\langle e|\psi_{\text{out}}\rangle|^2$ in funzione di $x = \Delta\omega/\Omega_0$ può essere espressa come:
 
-$$
-\tilde{P}_e(x;\xi) = g(x)\, f_\xi(x) ,
-$$
+$$ \tilde{P}_e(x;\xi) = g(x)\, f_\xi(x) , $$
 
 dove:
 
-$$
-g(x) = \frac{4}{1 + x^2}\,\sin^2\left(\frac{\pi}{4}\sqrt{1 + x^2}\right) ,
-$$
+$$ g(x) = \frac{4}{1 + x^2}\,\sin^2\left(\frac{\pi}{4}\sqrt{1 + x^2}\right) , $$
 
 e
 
-$$
-f_\xi(x) = \left[\cos\left(\frac{\pi}{4}\xi x\right)\cos\left(\frac{\pi}{4}\sqrt{1 + x^2}\right) - \frac{x}{\sqrt{1 + x^2}}\sin\left(\frac{\pi}{4}\xi x\right)\sin\left(\frac{\pi}{4}\sqrt{1 + x^2}\right)\right]^2 ,
-$$
+$$ f_\xi(x) = \left[\cos\left(\frac{\pi}{4}\xi x\right)\cos\left(\frac{\pi}{4}\sqrt{1 + x^2}\right) - \frac{x}{\sqrt{1 + x^2}}\sin\left(\frac{\pi}{4}\xi x\right)\sin\left(\frac{\pi}{4}\sqrt{1 + x^2}\right)\right]^2 , $$
 
-vi) (3 points) mostrare che il più piccolo valore $x_m > 0$ tale che $\tilde{P}_e(x_m;\xi) = 0$ scala come $1/\xi$ nel limite $\xi \gg 1$.
+vi) (3 punti) Dimostrare che il valore minimo $x_m > 0$ tale che $\tilde{P}_e(x_m;\xi) = 0$ scala come $1/\xi$ nel limite $\xi \gg 1$.
 
 ![[PLANCKS_2023_p3_f1.png]]
-*Apparato di Ramsey a due cavità: cavità 1 — evoluzione libera ($T$) — cavità 2.*
+*Configurazione Ramsey a due cavità: cavità 1 — evoluzione libera ($T$) — cavità 2.*
 
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1ycpaO_7pEmRDV7PEV1ICutpOjL15YAot/view)
 **Topic:** [[Modern-Quantum Physics]], [[Oscillations & Waves]]
@@ -306,7 +288,7 @@ vi) (3 points) mostrare che il più piccolo valore $x_m > 0$ tale che $\tilde{P}
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="PLANCKS 2023 — Milan — Quesito 4" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/electron"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="PLANCKS 2023 — Milan — Quesito 4" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/electron,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -361,7 +343,7 @@ vi) (3 punti) Nel modello continuum della domanda ii), come la presenza del term
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="PLANCKS 2023 — Milan — Quesito 5" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/rotational-dynamics,argomento/meccanica,difficolta/5,multidisciplina/multi,object/ball,object/sphere"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="PLANCKS 2023 — Milan — Quesito 5" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/rotational-dynamics,argomento/meccanica,difficolta/5,multidisciplina/multi,object/ball,object/sphere,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -406,29 +388,29 @@ vii) (4 points) what is the minimum value $v_0^{\min}$ of the initial speed $v_0
 
 **Meccanica classica.**
 
-Una sfera, con simmetria sferica, con raggio esterno $r$, massa $m$, ha un momento di inerzia rispetto al suo centro di massa (CM) pari a $I_* = \beta\, m r^2$. La palla ruota senza scivolare ("rollando pura") all'interno di una cavità sferica di raggio $R$. Tutto è incorporato nel campo gravitazionale $g$ sulla superficie terrestre. Gli attriti volventi sono trascurabili. Il punto di contatto della palla sulla superficie sferica è spostato rispetto al punto più basso con un angolo $\theta$, misurato dal centro della cavità sferica.
+Una sfera, a simmetria sferica, con raggio esterno $r$ e massa $m$, ha un momento d'inerzia rispetto al proprio centro di massa (CM) pari a $I_* = \beta\, m r^2$. La sfera rotola senza strisciare ("rotolamento puro") all'interno di una cavità sferica di raggio $R$. Tutto è immerso nel campo gravitazionale $g$ alla superficie terrestre. Gli attriti di rotolamento sono trascurabili. Il punto di contatto della sfera con la superficie sferica è spostato rispetto al punto più basso di un angolo $\theta$, misurato a partire dal centro della cavità sferica.
 
-Inizialmente, la palla si trova nel punto più basso della cavità e si muove con una velocità CM $v_0$. In generale, un puro movimento di rotolamento su una superficie sferica ha 2 gradi di libertà (DoF), che potrebbero essere parameterizati da un angolo polare $\theta$ e un angolo azimutare $\phi$.
+Inizialmente, la sfera si trova nel punto più basso della cavità e si muove con una velocità del CM pari a $v_0$. In generale, un moto di rotolamento puro su una superficie sferica presenta 2 gradi di libertà (DoF), che potrebbero essere parametrizzati da un angolo polare $\theta$ e da un angolo azimutale $\phi$.
 
-i) (2 punti) Scrivere il Lagrangian della palla a rotoli come funzione di $\theta, \dot\theta, \phi, \dot\phi$ e dimostrare che in questo problema specifico solo $\theta$ conta, cioè che il problema ha solo un DoF. (Se non riesci a dimostrare il punto precedente, supponi che sia vero e continua…)
+i) (2 punti) Scrivi il Lagrangiano della sfera che rotola in funzione di $\theta, \dot\theta, \phi, \dot\phi$ e dimostra che, in questo problema specifico, conta solo $\theta$, cioè che il problema ha un solo grado di libertà. (Nel caso in cui non riesca a dimostrare il punto precedente, si supponga semplicemente che sia vero e si proceda…)
 
-Scrivere, come funzioni di $\theta$ e degli altri parametri del problema, le seguenti formule:
+Scrivere, in funzione di $\theta$ e degli altri parametri del problema, le seguenti formule:
 
-(ii) (0,5 punti) velocità del CM: $v(\theta) = \dots$
+ii) (0,5 punti) la velocità del CM: $v(\theta) = \dots$
 
-iii) (0,5 punti) l'accelerazione tangente del CM: $a_t(\theta) = \dots$
+iii) (0,5 punti) l'accelerazione tangenziale del CM: $a_t(\theta) = \dots$
 
-iv) (0,5 punti) la reazione della restrizione, prodotta dalla superficie: $F_{\text{constr}}(\theta) = \dots$
+iv) (0,5 punti) la reazione del vincolo, prodotta dalla superficie: $F_{\text{constr}}(\theta) = \dots$
 
 v) (0,5 punti) l'attrito statico, prodotto dalla superficie: $F_{\text{frict}}(\theta) = \dots$
 
-Tenendo presente la simmetria sferica dell'oggetto rotolare:
+Tenendo presente la simmetria sferica del corpo rotolante:
 
 vi) (2 punti) qual è il valore massimo possibile di $\beta$ ($\beta_{\max}$)?
 
 Ora, supponiamo $\beta = \beta_{\max}$, $r = 1\ \text{cm}$, $R = 0.5\ \text{m}$, $\mu_s = 0.9$:
 
-vii) (4 punti) qual è il valore minimo $v_0^{\min}$ della velocità iniziale $v_0$, in modo tale che la palla di rotolamento mantenga le condizioni di "rollo puro" durante tutto il suo movimento? [indicare sia la formula che il valore numerica]
+vii) (4 punti) Qual è il valore minimo $v_0^{\min}$ della velocità iniziale $v_0$ tale che la sfera che rotola mantenga le condizioni di "rotolamento puro" durante tutto il suo moto? [fornire sia la formula sia il valore numerico]
 
 ![[PLANCKS_2023_p5_f1.png]]
 
@@ -440,7 +422,7 @@ vii) (4 punti) qual è il valore minimo $v_0^{\min}$ della velocità iniziale $v
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="PLANCKS 2023 — Milan — Quesito 6" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/electromagnetism,argomento/elettromagnetismo,difficolta/5,multidisciplina/multi,object/wire,object/cylinder,object/battery,object/resistor"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="PLANCKS 2023 — Milan — Quesito 6" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/electromagnetism,argomento/elettromagnetismo,difficolta/5,multidisciplina/multi,object/wire,object/cylinder,object/battery,object/resistor,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -485,15 +467,13 @@ iii) (4 points) Finally, assume $R = 0$ and determine the electromagnetic moment
 
 **Elettromagnetismo.**
 
-Un cavo coassiale (Figura 4a) è costituito da un conduttore ohmico centrale di raggio $a$, lunghezza $h$, resistenza $R$ circondato da un cilindro coassiale perfettamente conduttore di raggio $b$; la regione tra il conduttore centrale e il cilindro esterno è vuoto.
+Un cavo coassiale (Figura 4a) è costituito da un conduttore ohmico centrale di raggio $a$, lunghezza $h$ e resistenza $R$, circondato da un cilindro coassiale perfettamente conduttore di raggio $b$; la regione compresa tra il conduttore centrale e il cilindro esterno è lo spazio libero.
 
-Il cavo è collegato da un lato a una batteria circolare di spessore trascurabile (Figura 4b); la regione $r < a$ è al potenziale $V$, mentre il potenziale all'interno della batteria decresce radialmente fino a zero come
+Il cavo è collegato, da un lato, a una batteria circolare di spessore trascurabile (Figura 4b); la regione $r < a$ è a potenziale $V$, mentre il potenziale all'interno della batteria decresce radialmente fino a zero come
 
-$$
-\phi(r) = \frac{V}{\ln\frac{a}{b}}\,\ln\frac{r}{b} .
-$$
+$$ \phi(r) = \frac{V}{\ln\frac{a}{b}}\,\ln\frac{r}{b} . $$
 
-Dall'altro lato, il cavo è collegato a un resistore di carico circolare $R_L$, costruito con conduttore ohmico, di spessore trascurabile, di raggi interno ed esterno rispettivamente $a$ e $b$ (Figura 4c). Considerare le quattro regioni
+Dall'altro lato, il cavo è collegato a un resistore di carico circolare $R_L$, realizzato con un conduttore ohmico, di spessore trascurabile, con raggi interno ed esterno pari rispettivamente a $a$ e $b$ (Figura 4c). Si considerino le quattro regioni
 
 | regione | intervallo radiale | intervallo assiale |
 |---|---|---|
@@ -502,14 +482,14 @@ Dall'altro lato, il cavo è collegato a un resistore di carico circolare $R_L$, 
 | regione 3 | $a < r < b$ | $z = h$ |
 | regione 4 | $a < r < b$ | $0 < z < h$ |
 
-i) (4 points) Determinare il campo elettrico in ciascuna delle quattro regioni e le densità superficiali di carica sui confini che separano le quattro regioni. *Suggerimento:* risolvere l'equazione di Laplace in coordinate cilindriche (vedi anche il primo suggerimento del problema 1) usando il metodo di separazione delle variabili con costante di separazione uguale a 0.
+i) (4 punti) Determinate il campo elettrico in ciascuna delle quattro regioni e le densità di carica superficiale sui confini che separano le quattro regioni. *Suggerimento:* risolvete l'equazione di Laplace in coordinate cilindriche (vedete anche il primo suggerimento del problema 1) utilizzando il metodo di separazione delle variabili con costante di separazione uguale a 0.
 
-ii) (2 points) Determinare il vettore di Poynting nelle regioni sopra indicate e discutere i flussi di energia tra le varie regioni.
+ii) (2 punti) Determinate il vettore di Poynting nelle regioni sopra indicate e discutete i flussi di energia tra le varie regioni.
 
-iii) (4 points) Infine, assumere $R = 0$ e determinare la quantità di moto elettromagnetica del sistema e confrontarla con i movimenti delle parti del sistema, se presenti.
+iii) (4 punti) Infine, si supponga $R = 0$ e si determini la quantità di moto elettromagnetica del sistema, confrontandola con i moti delle parti del sistema, se presenti.
 
 ![[PLANCKS_2023_p6_f1.png]]
-*Figura 4: geometria della batteria a), del cavo coassiale b) e del resistore c).*
+*Figura 4: geometria della batteria a), del cavo coassiale b) e della resistenza c).*
 
 **Fonte:** [Testo (PDF) — p.27](https://drive.google.com/file/d/1ycpaO_7pEmRDV7PEV1ICutpOjL15YAot/view)
 **Topic:** [[Electromagnetism]], [[Electrostatics]]
@@ -519,7 +499,7 @@ iii) (4 points) Infine, assumere $R = 0$ e determinare la quantità di moto elet
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="PLANCKS 2023 — Milan — Quesito 7" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/nuclear-and-particle-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/photon,object/electron,object/nucleus,object/particle-beam"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="PLANCKS 2023 — Milan — Quesito 7" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/nuclear-and-particle-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/photon,object/electron,object/nucleus,object/particle-beam,topic/nuclear-e-particle-physics,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -577,44 +557,44 @@ x) (1 point) Considering a $150\ \text{MeV}$ proton and a $285\ \text{MeV/u}$ ca
 
 **Fisica medica.**
 
-Nella radioterapia con i raggi esterni convenzionali, i raggi X vengono utilizzati per trasmettere una dose di radiazione al tumore, risparmiando il più possibile il tessuto sano circostante. Considerate un acceleratore lineare medico (linat) in cui gli elettroni vengono accelerati ad un'energia di $15\ \text{MeV}$ e poi fermati in un bersaglio metallico. Una parte della loro energia cinetica viene trasformata in raggi X che formano un raggio fotonico di radioterapia. A causa delle energie dei raggi X prodotti e del basso numero atomico di tessuti, l'interazione più importante del fascio fotonico con i tessuti del paziente è la dispersione di Compton.
+Nella radioterapia convenzionale a fasci esterni, si utilizzano i raggi X per somministrare una dose di radiazione al tumore, risparmiando il più possibile il tessuto sano circostante. Si consideri un acceleratore lineare medico (linac) in cui gli elettroni vengono accelerati fino a raggiungere un'energia di $15\ \text{MeV}$ e poi vengono arrestati in un bersaglio metallico. Una parte della loro energia cinetica viene trasformata in raggi X di frenamento che formano un fascio di fotoni per radioterapia. A causa delle energie dei raggi X prodotti e del basso numero atomico dei tessuti, l'interazione più importante del fascio di fotoni con i tessuti del paziente è la diffusione di Compton.
 
-Considerate un'interazione dell'effetto Compton in cui un fotone è sparso su un libero (cioè loosely bound) electron with a scattering angle $\theta$ (i.e. angolo tra la direzione del fotone incidente e la direzione del fotone sparso).
+Si consideri un'interazione di effetto Compton in cui un fotone viene diffuso da un elettrone libero (ossia debolmente legato) con un angolo di scattering $\theta$ (ossia l'angolo tra la direzione del fotone incidente e la direzione del fotone diffuso).
 
-i) (1 punto) Derivare l'espressione dell'energia cinetica dell'elettrone di ritiro in funzione dell'energia fotonica incidente e dell'angolo di dispersione $\theta$;
+i) (1 punto) Deriva l'espressione dell'energia cinetica dell'elettrone di rinculo in funzione dell'energia del fotone incidente e dell'angolo di scattering $\theta$;
 
-ii) (1 punto) Indicare che l'energia del fotone sparso con angoli $\theta$ superiori a $\pi/2$ non può superare $511\ \text{keV}$, indipendentemente dall'elevata energia del fotone incidente.
+ii) (1 punto) Dimostrare che l'energia di un fotone diffuso con angoli $\theta$ maggiori di $\pi/2$ non può superare $511\ \text{keV}$, indipendentemente da quanto elevata sia l'energia del fotone incidente.
 
-Si consideri ora l'interazione dei raggi X prodotti dal linac con un assorbente e i relativi coefficienti di interazione $\mu/\rho$ (coefficiente di attenuazione di massa) e $\mu_{en}/\rho$ (coefficiente di assorbimento di energia di massa).
+Si consideri ora l'interazione dei raggi X prodotti dal linac con un assorbitore, nonché i relativi coefficienti di interazione $\mu/\rho$ (coefficiente di attenuazione di massa) e $\mu_{en}/\rho$ (coefficiente di assorbimento energetico di massa).
 
-iii) (1 punto) Esprimere il rapporto $\dfrac{\mu_{en}/\rho}{\mu/\rho}$ in termini di: a) la frazione media $f_j$ dell'energia fotonica incidentale che viene trasferita all'energia cinetica delle particelle cariche in un'interazione del tipo $j$, b) la sezione trasversale del componente $\sigma_j$ relativa all'interazione del tipo $j$ e c) la frazione $g$ dell'energia cinetica trasferita dai fotoni alle particelle cariche che viene successivamente persa nei processi radiativi.
+iii) (1 punto) Esprimi il rapporto $\dfrac{\mu_{en}/\rho}{\mu/\rho}$ in funzione di: (a) la frazione media $f_j$ dell'energia del fotone incidente che viene trasferita all'energia cinetica delle particelle cariche in un'interazione di tipo $j$, (b) la sezione d'urto di componente $\sigma_j$ relativa all'interazione di tipo $j$, e (c) la frazione $g$ dell'energia cinetica trasferita dai fotoni alle particelle cariche che successivamente va persa nei processi radiativi.
 
-Il rapporto $\dfrac{\mu_{en}/\rho}{\mu/\rho}$ vs. L'energia del fascio fotonico prodotta dal linac, per un alto assorbente $Z$ (piombo), è illustrata alla figura 6.
+Il rapporto tra $\dfrac{\mu_{en}/\rho}{\mu/\rho}$ e l'energia del fascio di fotoni prodotto dal linac, per un assorbitore ad alta $Z$ (piombo), è riportato in Figura 6.
 
-iv) (1 punto) Come si spiega il valore minimo del rapporto $\dfrac{\mu_{en}/\rho}{\mu/\rho}$ in piombo intorno a $100\ \text{keV}$?
+iv) (1 punto) Come si spiega il valore minimo del rapporto $\dfrac{\mu_{en}/\rho}{\mu/\rho}$ nel piombo attorno a $100\ \text{keV}$?
 
-V) (1 punto) Come si spiega la diminuzione del rapporto $\dfrac{\mu_{en}/\rho}{\mu/\rho}$ nel piombo con l'aumento dell'energia fotonica che si verifica sopra circa $10\ \text{MeV}$?
+v) (1 punto) Come si spiega la diminuzione del rapporto $\dfrac{\mu_{en}/\rho}{\mu/\rho}$ nel piombo all'aumentare dell'energia dei fotoni al di sopra di circa $10\ \text{MeV}$?
 
-Per la radioterapia a raggi esterni possono essere utilizzate anche particelle cariche accelerate, di massa $m \gg m_{\text{electron}}$, per il trattamento dei tumori. Il vantaggio della dose di deposito localizzata dell'adronoterapia rispetto alla radioterapia convenzionale è legato al rilascio tipico di energia di tali particelle nella materia, che segue l'equazione Bethe-Bloch. La presenza del picco di Bragg, che appare quando la velocità di particelle cariche pesante si avvicina a zero, definisce anche il concetto di raggio di tali particelle nella materia.
+Le particelle cariche accelerate, con massa $m \gg m_{\text{electron}}$, possono essere utilizzate anche per la radioterapia a fasci esterni al fine di trattare i tumori. Il vantaggio della hadronterapia, caratterizzata da un deposito localizzato della dose rispetto alla radioterapia convenzionale, è legato al tipico rilascio di energia di tali particelle nella materia, il quale segue l'equazione di Bethe-Bloch. La presenza del picco di Bragg, che si manifesta quando la velocità della particella carica pesante si avvicina a zero, definisce inoltre il concetto di portata di tali particelle nella materia.
 
-(vi) (1 punto) Descrivere le principali dipendenze delle perdite energetiche degli adroni nella materia, discutendo le caratteristiche del picco di Bragg (perché è un picco e perché ha una larghezza non zero).
+vi) (1 punto) Descrivere le principali dipendenze della perdita di energia degli adroni nella materia, discutendo le caratteristiche del picco di Bragg (perché è un picco e perché ha una larghezza non nulla).
 
-vii) (1 punto) Esprimere le leggi di scalazione della gamma nel caso di:
+vii) (1 punto) Esprimi le leggi di scala dell'intervallo nel caso di:
 
-a) diverse particelle con la stessa velocità, attraversando lo stesso mezzo;
+&nbsp;&nbsp;&nbsp;&nbsp;a) particelle diverse con la stessa velocità, che attraversano lo stesso mezzo;
 
-&nbsp;&nbsp;&nbsp;&nbsp;b) la stessa particella che attraversa diversi media.
+&nbsp;&nbsp;&nbsp;&nbsp;b) stessa particella che attraversa mezzi diversi.
 
-viii) (1 punto) Calcolare il rapporto tra ioni di carbonio e ioni di protoni, quando i ioni di carbonio e ioni di protoni hanno la stessa velocità.
+viii) (1 punto) Calcola il rapporto tra la gittata dei protoni e la gittata degli ioni di carbonio, quando protoni e ioni di carbonio hanno la stessa velocità.
 
-Le particelle cariche subiscono anche la dispersione multipla di coulomb (MCS) da parte del campo dei nuclei quando attraversano un mezzo, causando piccole deviazioni dal percorso della traccia primaria.
+Le particelle cariche subiscono anche una diffusione coulombiana multipla (MCS) per effetto del campo nucleare quando attraversano un mezzo, il che provoca piccole deviazioni dalla traiettoria della traccia primaria.
 
-ix) (1 punto) Descrivere l'espressione dell'angolo di deviazione quadrata medio radicale proiettato su un piano ($\theta_0$) dovuto al MCS nel caso di spessore di piccola attraversamento.
+ix) (1 punto) Descrivere l'espressione dell'angolo di deviazione quadratico medio radice proiettato su un piano ($\theta_0$), dovuto all'MCS nel caso di piccolo spessore attraversato.
 
-x) (1 punto) Considerando un protone $150\ \text{MeV}$ e un ione di carbonio $285\ \text{MeV/u}$, calcolare il rapporto di $\theta_0$ di protone su ione di carbonio dopo 1 metro di aria.
+x) (1 punto) Considerando un protone $150\ \text{MeV}$ e uno ione di carbonio $285\ \text{MeV/u}$, calcolare il rapporto di $\theta_0$ del protone rispetto allo ione di carbonio dopo 1 metro di aria.
 
 ![[PLANCKS_2023_p7_f1.png]]
-*Figura 6: $\dfrac{\mu_{en}/\rho}{\mu/\rho}$ vs. energia fotonica per il piombo.*
+*Figura 6: $\dfrac{\mu_{en}/\rho}{\mu/\rho}$ rispetto all'energia dei fotoni per il piombo.*
 
 **Fonte:** [Testo (PDF) — p.34](https://drive.google.com/file/d/1ycpaO_7pEmRDV7PEV1ICutpOjL15YAot/view)
 **Topic:** [[Nuclear & Particle Physics]], [[Modern-Quantum Physics]]
@@ -624,7 +604,7 @@ x) (1 punto) Considerando un protone $150\ \text{MeV}$ e un ione di carbonio $28
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="PLANCKS 2023 — Milan — Quesito 8" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/astrophysics,argomento/gravitazione-e-astrofisica,difficolta/5,multidisciplina/multi,object/star"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="PLANCKS 2023 — Milan — Quesito 8" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/astrophysics,argomento/gravitazione-e-astrofisica,difficolta/5,multidisciplina/multi,object/star,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -667,27 +647,23 @@ $$
 
 **Astrofisica dei dischi protoplanetari.**
 
-Le stelle si formano dal collasso gravitazionale del gas nelle nubi molecolari. Come conseguenza della conservazione del momento angolare, il collasso produce anche dei dischi, ossia strutture dense concentrate attorno a un piano specifico (spesso chiamato piano mediano del disco), che ruotano attorno alla stella appena formata. È in questi dischi che si formano i pianeti e per questo motivo essi sono spesso chiamati dischi protoplanetari. Data la geometria di questi sistemi, è conveniente usare un sistema di coordinate cilindriche per descriverli.
+Le stelle si formano dal collasso gravitazionale del gas all'interno delle nubi molecolari. A seguito della conservazione del momento angolare, il collasso produce anche dei dischi, ossia strutture dense concentrate attorno a un piano specifico (spesso chiamato piano mediano del disco), che ruotano attorno alla stella appena formata. È all'interno di questi dischi che si formano i pianeti e per questo motivo essi vengono spesso chiamati dischi protoplanetari. Data la geometria di questi sistemi, è conveniente utilizzare un sistema di coordinate cilindriche per descriverli.
 
-IMPORTANTE: prestare attenzione alla differenza tra il raggio cilindrico $r$ e il raggio sferico $R$ (vedi lo schizzo sotto).
+IMPORTANTE: prestare attenzione alla differenza tra il raggio cilindrico $r$ e il raggio sferico $R$ (vedere lo schizzo qui sotto).
 
-i) (3 points) Assumere per semplicità che il disco sia verticalmente isotermo. In questo caso la pressione del gas $P$ è semplicemente data da $P = c_s^2 \rho$, dove $c_s$ è la velocità del suono nel gas e $\rho$ è la densità del gas. Assumendo inoltre che il gas sia in equilibrio idrostatico e che quindi non vi sia moto lungo la direzione verticale, ricavare il profilo verticale di densità $\rho(z)$. Per farlo si può trascurare l'autogravità del disco e assumere che solo la stella contribuisca alla forza gravitazionale.
+i) (3 punti) Per semplicità, si assuma che il disco sia verticalmente isotermo. In questo caso, la pressione del gas $P$ è semplicemente data da $P = c_s^2 \rho$, dove $c_s$ è la velocità del suono nel gas e $\rho$ è la densità del gas. Assumendo inoltre che il gas sia in equilibrio idrostatico e che quindi non vi sia moto lungo la direzione verticale, si ricavi il profilo verticale di densità $\rho(z)$. A tal fine, si può trascurare la auto-gravità del disco e si può assumere che solo la stella contribuisca alla forza gravitazionale.
 
-ii) (1 point) Questi dischi sono tipicamente geometricamente sottili, il che significa che il loro spessore $H$ è molto minore della coordinata radiale $r$: $H \ll r$. Semplificare l'espressione ricavata nella domanda precedente sotto questa ipotesi e ricavare una relazione tra la densità del gas nel piano mediano $\rho_0(r) = \rho(r, z = 0)$ e la densità superficiale del disco, definita come $\Sigma = \int_{-\infty}^{+\infty}\rho(z)\,dz$, cioè l'integrale verticale della densità del disco.
+ii) (1 punto) Questi dischi sono tipicamente geometricamente sottili, il che significa che il loro spessore $H$ è molto inferiore alla coordinata radiale $r$: $H \ll r$. Semplifica l'espressione che hai ricavato nella domanda precedente sotto questa ipotesi e ricava una relazione tra la densità del gas nel piano medio $\rho_0(r) = \rho(r, z = 0)$ e la densità superficiale del disco, definita come $\Sigma = \int_{-\infty}^{+\infty}\rho(z)\,dz$, cioè l'integrale verticale della densità del disco.
 
-iii) (3 points) Considerando solo il piano mediano del disco a $z = 0$, ricavare la curva di rotazione $v_\phi(r)$ del disco. Come prima, si può trascurare l'autogravità del disco e assumere che solo la stella contribuisca al campo gravitazionale. Oltre alla gravità, occorre tenere conto della pressione del gas. Per semplicità, si può assumere che la densità del gas nel piano mediano sia una funzione a legge di potenza della coordinata radiale: $\rho_0 \propto r^{-p}$. Allo stesso modo, si può anche assumere che la velocità del suono $c_s(r) \propto r^{-q}$ sia una legge di potenza.
+iii) (3 punti) Considerando solo il piano mediano del disco a $z = 0$, ricava la curva di rotazione $v_\phi(r)$ del disco. Come prima, puoi trascurare la gravità propria del disco e supporre che solo la stella contribuisca al campo gravitazionale. Oltre alla gravità, devi tenere conto della pressione del gas. Per semplicità, puoi supporre che la densità del gas nel piano mediano sia una funzione a legge di potenza della coordinata radiale: $\rho_0 \propto r^{-p}$. Allo stesso modo, puoi anche supporre che la velocità del suono $c_s(r) \propto r^{-q}$ segua una legge di potenza.
 
-iv) (1 point) I dischi protoplanetari sono prossimi alla rotazione kepleriana. Usando l'espressione ricavata nel punto precedente, quantificare la deviazione frazionaria della curva di rotazione dalla rotazione kepleriana, e mostrare che essa è effettivamente piccola a condizione che il disco sia sottile.
+iv) (1 punto) I dischi protoplanetari sono prossimi alla rotazione kepleriana. Utilizzando l'espressione che hai ricavato nel punto precedente, quantifica la deviazione frazionaria della curva di rotazione rispetto alla rotazione kepleriana e dimostra che tale deviazione è effettivamente piccola purché il disco sia sottile.
 
-v) (2 points) Generalizzare l'espressione ricavata per la curva di rotazione al caso $z \neq 0$. Come nella domanda 2, usare l'approssimazione di disco sottile e considerare solo il caso di piccoli $z/r$. Il gas ad alta quota ruota più velocemente o più lentamente del gas nel piano mediano?
+v) (2 punti) Generalizza l'espressione che hai ricavato per la curva di rotazione di $z \neq 0$. Come nella domanda 2, usa l'approssimazione del disco sottile e considera solo il caso di $z/r$ piccoli. Il gas ad alta quota ruota più velocemente o più lentamente del gas nel piano medio?
 
-**Hints:** L'operatore $(\mathbf{A}\cdot\nabla)\mathbf{B}$ in coordinate cilindriche è il seguente:
+**Suggerimenti:** L'operatore $(\mathbf{A}\cdot\nabla)\mathbf{B}$ in coordinate cilindriche è il seguente:
 
-$$
-(\mathbf{A}\cdot\nabla)\mathbf{B} = \left(A_r\frac{\partial B_r}{\partial r} + \frac{A_\phi}{r}\frac{\partial B_r}{\partial \phi} + A_z\frac{\partial B_r}{\partial z} - \frac{A_\phi B_\phi}{r}\right)\hat{r}
-+ \left(A_r\frac{\partial B_\phi}{\partial r} + \frac{A_\phi}{r}\frac{\partial B_\phi}{\partial \phi} + A_z\frac{\partial B_\phi}{\partial z} + \frac{A_\phi B_r}{r}\right)\hat{\phi}
-+ \left(A_r\frac{\partial B_z}{\partial r} + \frac{A_\phi}{r}\frac{\partial B_z}{\partial \phi} + A_z\frac{\partial B_z}{\partial z}\right)\hat{z}
-$$
+$$ (\mathbf{A}\cdot\nabla)\mathbf{B} = \left(A_r\frac{\partial B_r}{\partial r} + \frac{A_\phi}{r}\frac{\partial B_r}{\partial \phi} + A_z\frac{\partial B_r}{\partial z} - \frac{A_\phi B_\phi}{r}\right)\hat{r} + \left(A_r\frac{\partial B_\phi}{\partial r} + \frac{A_\phi}{r}\frac{\partial B_\phi}{\partial \phi} + A_z\frac{\partial B_\phi}{\partial z} + \frac{A_\phi B_r}{r}\right)\hat{\phi} + \left(A_r\frac{\partial B_z}{\partial r} + \frac{A_\phi}{r}\frac{\partial B_z}{\partial \phi} + A_z\frac{\partial B_z}{\partial z}\right)\hat{z} $$
 
 ![[PLANCKS_2023_p8_f1.png]]
 
@@ -699,7 +675,7 @@ $$
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="PLANCKS 2023 — Milan — Quesito 9" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/nuclear-and-particle-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/star,object/nucleus"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="PLANCKS 2023 — Milan — Quesito 9" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/nuclear-and-particle-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/star,object/nucleus,topic/nuclear-e-particle-physics,topic/special-relativity"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -735,22 +711,17 @@ iii) (3 points) A muon produced in the high atmosphere (at an altitude $h = 1000
 
 **Fisica delle particelle.**
 
-Le magnetar, ovvero un tipo di stelle di neutroni con un campo magnetico estremamente intenso, sono buone candidate a essere le sorgenti dei raggi cosmici di altissima energia, che sono le particelle più energetiche mai osservate. Tuttavia, è probabile che possano accelerare fino alle energie più elevate ($\sim 100\ \text{EeV}$) solo nelle primissime fasi della loro vita. Una delle magnetar conosciute più vicine è SWIFT J1818.0-1607, che si stima abbia solo 240 anni. Si trova a 4.4 kpc di distanza dalla Terra, sul piano galattico. Supponi che SWIFT J1818.0-1607 abbia emesso per un tempo molto breve alla sua nascita dei raggi cosmici, e che essi siano costituiti solo da tre componenti: protoni (P), neutroni (N) e nuclei di ferro (I), ciascuno seguendo il proprio spettro di emissione:
+I magnetar, ossia un tipo di stelle di neutroni con un campo magnetico estremamente intenso, sono buoni candidati a essere le sorgenti dei raggi cosmici di energia ultraelevata, che sono le particelle più energetiche mai osservate. Tuttavia, è probabile che possano accelerare fino alle energie più elevate ($\sim 100\ \text{EeV}$) solo nelle fasi molto iniziali della loro vita. Uno dei magnetar noti più vicini è SWIFT J1818.0-1607, che si stima abbia solo 240 anni. Si trova a 4,4 kpc dalla Terra, sul piano galattico. Supponiamo che SWIFT J1818.0-1607, al momento della sua nascita, abbia emesso raggi cosmici per un intervallo di tempo molto breve, e che questi consistano solo di tre componenti: protoni (P), neutroni (N) e nuclei di ferro (I), ciascuno dei quali seguendo il proprio spettro di emissione:
 
-$$
-N_P = N_{0P}\left(\frac{E}{E_0}\right)^{-2.5}, \qquad
-N_N = N_{0N}\left(\frac{E}{E_0}\right)^{-2.5}, \qquad
-N_I = N_{0I}\left(\frac{E}{E_0}\right)^{-2.2},
-$$
+$$ N_P = N_{0P}\left(\frac{E}{E_0}\right)^{-2.5}, \qquad N_N = N_{0N}\left(\frac{E}{E_0}\right)^{-2.5}, \qquad N_I = N_{0I}\left(\frac{E}{E_0}\right)^{-2.2}, $$
 
-dove $E_0 = 10^{17}\ \text{eV}$, $N_{0P} = 10^{40}$, $N_{0N} = 10^{38}$, $N_{0I} = 10^{39}$ e considera un cutoff netto a $E_C = 2\cdot 10^{20}\ \text{eV}$.
+dove $E_0 = 10^{17}\ \text{eV}$, $N_{0P} = 10^{40}$, $N_{0N} = 10^{38}$, $N_{0I} = 10^{39}$ e si consideri un taglio netto a $E_C = 2\cdot 10^{20}\ \text{eV}$.
 
-i) (4 punti) Considera solo le particelle con $E > E_0$. Quale sarebbe lo spettro delle particelle osservate sulla Terra nel 1783? Quanti eventi verrebbero osservati ora dall'Osservatorio Pierre Auger (area $= 3000\ \text{km}^2$)? A quale energia? Immagina che il Campo Magnetico Galattico tra noi e la magnetar sia uniforme e costante, con una direzione perpendicolare al piano galattico e intensità pari a $1\ \mu\text{G}$.
-*Suggerimento:* considera $\arcsin x \approx x + \dfrac{x^3}{6}$.
+i) (4 punti) Si considerino solo le particelle con $E > E_0$. Quale sarebbe lo spettro delle particelle osservate sulla Terra nel 1783? Quante eventi verrebbero osservati ora dall'Osservatorio Pierre Auger (area $= 3000\ \text{km}^2$)? A quale energia? Si immagini che il Campo Magnetico Galattico tra noi e la magnetar sia uniforme e costante, con una direzione perpendicolare al piano galattico e con intensità $1\ \mu\text{G}$. *Suggerimento:* si consideri $\arcsin x \approx x + \dfrac{x^3}{6}$.
 
-ii) (3 punti) I raggi cosmici raggiungono la Terra e interagiscono immediatamente con l'atmosfera. Nelle prime interazioni vengono spesso prodotti dei Kaoni. Immagina che un $K^+$ con energia $E = 1\ \text{TeV}$ venga prodotto nell'alta atmosfera ($h = 10\ \text{km}$). In quali particelle decadrebbe più probabilmente? Calcola le energie nel sistema di riferimento della Terra delle sue particelle figlie. È probabile che raggiungano il suolo o decadranno di nuovo? In quali particelle? (considera solo i decadimenti più probabili)
+ii) (3 punti) I raggi cosmici raggiungono la Terra e interagiscono immediatamente con l'atmosfera. Nelle prime interazioni si producono spesso kaoni. Immagina che un $K^+$ con energia $E = 1\ \text{TeV}$ venga prodotto nell'alta atmosfera ($h = 10\ \text{km}$). In quali particelle è più probabile che decada? Calcola le energie, nel sistema di riferimento terrestre, delle sue particelle figlie. È probabile che raggiungano il suolo o decadranno di nuovo? In quali particelle? (considera solo i decadimenti più probabili)
 
-iii) (3 punti) Un muone prodotto nell'alta atmosfera (a un'altitudine $h = 1000\ \text{m}$) si muove verso la Terra in direzione radiale, sul piano equatoriale a partire dalla proiezione del meridiano di Greenwich. Supponi che il campo magnetico terrestre abbia un valore di $0.5\ \text{G}$, che sia costante e che sia orientato verso il Polo Nord (ignorando la discrepanza tra il Polo Nord magnetico e quello geografico). Quale quantità di moto è necessaria al muone affinché colpisca la città di Nairobi (approssimativamente longitudine $37°\text{E}$ e latitudine $0°$)? Considera il raggio della Terra pari a $6400\ \text{km}$. Se il muone ha la quantità di moto appena calcolata, qual è la sua probabilità di raggiungere Nairobi, se la vita media di un muone è $\tau_\mu = 2\cdot 10^{-6}\ \text{s}$?
+iii) (3 punti) Un muone prodotto nell'alta atmosfera (a un'altitudine di $h = 1000\ \text{m}$) si muove verso la Terra in direzione radiale, sul piano equatoriale a partire dalla proiezione del meridiano di Greenwich. Si supponga che il campo magnetico terrestre abbia un valore di $0.5\ \text{G}$, che sia costante e che sia orientato verso il Polo Nord (trascurando la discrepanza tra il Polo Nord magnetico e quello geografico). Quale quantità di moto è necessaria per il muone affinché colpisca la città di Nairobi (longitudine approssimativa $37°\text{E}$ e latitudine $0°$)? Si consideri il raggio terrestre pari a $6400\ \text{km}$. Se il muone possiede la quantità di moto appena calcolata, qual è la sua probabilità di raggiungere Nairobi, sapendo che la vita media di un muone è $\tau_\mu = 2\cdot 10^{-6}\ \text{s}$?
 
 **Fonte:** [Testo (PDF) — p.45](https://drive.google.com/file/d/1ycpaO_7pEmRDV7PEV1ICutpOjL15YAot/view)
 **Topic:** [[Nuclear & Particle Physics]], [[Special Relativity]]
@@ -760,7 +731,7 @@ iii) (3 punti) Un muone prodotto nell'alta atmosfera (a un'altitudine $h = 1000\
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="PLANCKS 2023 — Milan — Quesito 10" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/special-relativity,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/photon"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="PLANCKS 2023 — Milan — Quesito 10" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/special-relativity,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/photon,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 

@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2000 — Teorica — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/gravitation,argomento/gravitazione-e-astrofisica,difficolta/5,multidisciplina/multi,object/planet,object/satellite,object/star"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2000 — Teorica — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/gravitation,argomento/gravitazione-e-astrofisica,difficolta/5,multidisciplina/multi,object/planet,object/satellite,object/star,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -50,28 +50,28 @@ A long series of observations of the eclipses permitted an accurate evaluation o
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Eclipses di Satellite di Giove**
+**Eclissi dei satelliti di Giove**
 
-Molto tempo fa, prima che gli scienziati potessero misurare con precisione la velocità della luce, O. Rømer, un astronomo danese, studiò il tempo delle eclissi del satellite di Giove. Fu in grado di determinare la velocità della luce a partire da periodi osservati da un satellite intorno al pianeta Giove. La figura 1 mostra l'orbita della Terra $E$ attorno al Sole $S$ e uno dei satelliti $M$ attorno al pianeta Giove. (Ha osservato il tempo trascorso tra due successive emergenze del satellite $M$ da dietro Giove.)
+Tanto tempo fa, prima che gli scienziati potessero misurare con precisione la velocità della luce, O. Rømer, un astronomo danese, studiò i tempi delle eclissi del satellite di Giove. Riuscì a determinare la velocità della luce a partire dai periodi osservati di un satellite in orbita attorno a Giove. La Figura 1 mostra l'orbita della Terra $E$ attorno al Sole $S$ e l'orbita di uno dei satelliti $M$ attorno a Giove. (Egli osservò l'intervallo di tempo trascorso tra due successive emersioni del satellite $M$ da dietro Giove.)
 
-Una lunga serie di osservazioni delle eclissi ha permesso di valutare con precisione il periodo di $M$. Il periodo osservato $T$ dipende dalla posizione relativa della terra rispetto al quadro di riferimento $SJ$ come uno degli assi di coordinate. Il tempo medio di rivoluzione è $T_0 = 42\text{h}\ 28\text{m}\ 16\text{s}$ e il periodo massimo osservato è $(T_0 + 15)\,\text{s}$.
+Una lunga serie di osservazioni delle eclissi ha permesso di valutare con precisione il periodo di $M$. Il periodo osservato $T$ dipende dalla posizione relativa della Terra rispetto al sistema di riferimento $SJ$, considerato come uno degli assi di coordinate. Il tempo medio di rivoluzione è $T_0 = 42\text{h}\ 28\text{m}\ 16\text{s}$ e il periodo massimo osservato è $(T_0 + 15)\,\text{s}$.
 
 <!--fig:start-->
 ![[APhO_2000_theory_Q1_p1_f1.png]]
-*Figura 1: Le orbite della terra $E$ attorno al sole e di un satellite $M$ attorno a Giove $J$. La distanza media della terra $E$ dal Sole è $R_E = 149.6 \times 10^6\ \text{km}$. La distanza massima è $R_{E,\max} = 1.015\,R_E$. Il periodo di rivoluzione della Terra è di 365 giorni e di Giove di 11,9 anni. La distanza del satellite $M$ dal pianeta Giove è $R_M = 422 \times 10^3\ \text{km}$.*
+*Figura 1: Le orbite della Terra $E$ attorno al Sole e di un satellite $M$ attorno a Giove $J$. La distanza media della Terra $E$ dal Sole è $R_E = 149.6 \times 10^6\ \text{km}$. La distanza massima è $R_{E,\max} = 1.015\,R_E$. Il periodo di rivoluzione della Terra è di 365 giorni, mentre quello di Giove è di 11,9 anni. La distanza del satellite $M$ dal pianeta Giove è $R_M = 422 \times 10^3\ \text{km}$.*
 <!--fig:end-->
 
-**a.** Utilizzare la legge di gravitazione universale di Newton per stimare la distanza di Giove dal Sole. Determinare la velocità angolare relativa $\omega$ della Terra rispetto al sistema di riferimento Sole-Giove ($SJ$). Calcolare la velocità della Terra rispetto a $SJ$.
+**a.** Utilizza la legge di gravitazione universale di Newton per stimare la distanza di Giove dal Sole. Determina la velocità angolare relativa $\omega$ della Terra rispetto al sistema di riferimento Sole–Giove ($SJ$). Calcola la velocità della Terra rispetto a $SJ$.
 
-**b.** Prendi un nuovo quadro in cui Giove è a riposo rispetto al Sole. Determinare la velocità angolare relativa $\omega$ della terra rispetto al quadro di riferimento SoleGiove ($SJ$). Calcolare la velocità della terra rispetto a $SJ$.
+**b.** Si consideri un nuovo sistema di riferimento in cui Giove è fermo rispetto al Sole. Si determini la velocità angolare relativa $\omega$ della Terra rispetto al sistema di riferimento Sole–Giove ($SJ$). Si calcoli la velocità della Terra rispetto a $SJ$.
 
-**c.** Supponiamo che un osservatore abbia visto $M$ iniziare a emergere dall'ombra quando la sua posizione era a $k$ e la successiva emergenza quando era a $k+1$, $k = 1, 2, 3, \dots$ Da queste osservazioni ha ottenuto i periodi apparenti di rivoluzione $T(t_k)$ come funzione del tempo $t_k$ dalla figura 1 e quindi ha utilizzato un'espressione approssimativa per spiegare come la distanza influenza i periodi osservati di rivoluzione di $M$. Estima l'errore relativo della tua distanza approssimativa.
+**c.** Supponiamo che un osservatore abbia visto $M$ iniziare a emergere dall'ombra quando la sua posizione era in $k$, e la successiva emersione quando si trovava in $k+1$, $k = 1, 2, 3, \dots$. Da queste osservazioni ha ricavato i periodi di rivoluzione apparenti $T(t_k)$ in funzione del tempo $t_k$ dalla Figura 1, e poi ha utilizzato un'espressione approssimata per spiegare come la distanza influenzi i periodi di rivoluzione osservati di $M$. Stima l'errore relativo della tua distanza approssimata.
 
-**d.** Derivare la relazione tra $d(t_k)$ e $T(t_k)$. Tracciare il periodo $T(t_k)$ in funzione del tempo di osservazione $t_k$. Trova le posizioni della Terra quando ha osservato il periodo massimo, il periodo minimo e il periodo vero del satellite $M$.
+**d.** Ricava la relazione tra $d(t_k)$ e $T(t_k)$. Rappresenta graficamente il periodo $T(t_k)$ in funzione del tempo di osservazione $t_k$. Determina le posizioni della Terra quando egli osservò il periodo massimo, il periodo minimo e il periodo vero del satellite $M$.
 
-**e.** Estimare la velocità della luce dal risultato sopra indicato. Indicare le fonti di errori della stima e calcolare l'ordine di grandezza dell'errore.
+**e.** Stimare la velocità della luce a partire dal risultato sopra indicato. Indicare le fonti di errore della propria stima e calcolare l'ordine di grandezza dell'errore.
 
-**f.** Sappiamo che la massa della Terra è $= 5.98 \times 10^{24}\ \text{kg}$ e 1 mese è $= 27\text{d}\ 7\text{h}\ 3\text{m}$. Trova la massa del pianeta Giove.
+**f.** Sappiamo che la massa della Terra è $= 5.98 \times 10^{24}\ \text{kg}$ e che 1 mese è $= 27\text{d}\ 7\text{h}\ 3\text{m}$. Determina la massa del pianeta Giove.
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1G7DtkdhH0clQzRw7KWv2F592Z9tgjtVj/view)
 
@@ -82,7 +82,7 @@ Una lunga serie di osservazioni delle eclissi ha permesso di valutare con precis
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="APhO 2000 — Teorica — Quesito 2" data-tags="kg/prova,paese/Asia,comp/APhO,topic/electrostatics,argomento/elettromagnetismo,difficolta/5,multidisciplina/multi,object/capacitor,object/resistor,object/cylinder"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="APhO 2000 — Teorica — Quesito 2" data-tags="kg/prova,paese/Asia,comp/APhO,topic/electrostatics,argomento/elettromagnetismo,difficolta/5,multidisciplina/multi,object/capacitor,object/resistor,object/cylinder,topic/nuclear-e-particle-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -125,32 +125,32 @@ For monitoring $\alpha$ radiation, one can use an ionization chamber, which is a
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Detezione di particelle alfa**
+**Rilevamento delle particelle alfa**
 
-Siamo costantemente esposti alle radiazioni, naturali o artificiali. Con l'avanzamento dei reattori nucleari e l'utilizzo di radioisotopi nell'agricoltura, nell'industria, nella biologia e nella medicina, aumenta anche ogni anno il numero di fonti radioattive preparate (artificiali) dall'uomo. Un tipo di radiazione emessa dai materiali radioattivi sono le particelle alfa ($\alpha$) (atom di elio doppio ionizzato con due unità di carica positiva e quattro unità di massa nucleare).
+Siamo costantemente esposti alle radiazioni, sia naturali che artificiali. Con il progresso dei reattori nucleari e l'utilizzo dei radioisotopi in agricoltura, nell'industria, in biologia e in medicina, anche il numero di sorgenti radioattive preparate (artificiali) di origine antropica aumenta ogni anno. Un tipo di radiazione emessa dai materiali radioattivi è costituito dalle particelle alfa ($\alpha$) (atomo di elio doppiamente ionizzato, con due unità di carica positiva e quattro unità di massa nucleare).
 
-La rilevazione delle particelle $\alpha$ con mezzi elettrici si basa sulla loro capacità di ionizzazione nel passare attraverso gas e altre sostanze. Per una particella $\alpha$ in aria a pressione normale (atmosfera), esiste una relazione empirica tra la gamma media $R$ e la sua energia $E$:
+La rilevazione delle particelle $\alpha$ mediante mezzi elettrici si basa sulla loro capacità di produrre ionizzazione quando attraversano gas e altre sostanze. Per una particella $\alpha$ nell'aria a pressione normale (atmosferica), esiste una relazione empirica tra il percorso medio $R$ e la sua energia $E$:
 
 $$R_\alpha = 0.318\, E^{3/2} \qquad (1)$$
 
-dove $R_\alpha$ è misurato in cm e $E$ in MeV.
+dove $R_\alpha$ si misura in cm e $E$ in MeV.
 
-Per il monitoraggio delle radiazioni $\alpha$ si può utilizzare una camera di ionizzazione, che è un rilevatore pieno di gas che opera sul principio di separazione delle cariche positive e negative create durante l'ionizzazione degli atomi di gas dalla particella $\alpha$. La raccolta di cariche produce un impulso che può essere rilevato, amplificato e quindi registrato. La differenza di tensione tra anodo e catodo è mantenuta sufficientemente elevata per consentire una ricombinazione trascurabile di cariche durante il loro passaggio agli anodi.
+Per il monitoraggio della radiazione $\alpha$, si può utilizzare una camera di ionizzazione, che è un rivelatore riempito di gas e funziona secondo il principio della separazione delle cariche positive e negative generate durante l'ionizzazione degli atomi del gas da parte della particella $\alpha$. La raccolta delle cariche produce un impulso che può essere rilevato, amplificato e poi registrato. La differenza di tensione tra anodo e catodo viene mantenuta sufficientemente elevata affinché vi sia una quantità trascurabile di ricombinazione delle cariche durante il loro passaggio verso gli anodi.
 
 <!--fig:start-->
 ![[APhO_2000_theory_Q2_p1_f1.png]]
-*Figura 1: Schema schematica del circuito della camera di ionizzazione.*
+*Figura 1: Diagramma schematico del circuito della camera di ionizzazione.*
 <!--fig:end-->
 
-**a.** Per rilevare le particelle $\alpha$ con un raggio $R$ di 5,50 cm viene utilizzato un sistema di elettrometro a camera di ionizzazione con una capacità di 45 picofarad. Supponiamo che l'energia necessaria per produrre una coppia di ioni (composta da un elettrone leggero negativo e da un ione positivo più pesante, ognuno di cui porta una carica elettronica di magnitudo $e = 1.60 \times 10^{-19}$ coulomb) nell'aria sia di 35 eV. Qual è la magnitudine della tensione prodotta da ciascuna particella $\alpha$?
+**a.** Un sistema elettrometro a camera di ionizzazione con una capacità di 45 picofarad viene utilizzato per rilevare particelle $\alpha$ aventi un percorso $R$ di 5,50 cm. Si assuma che l'energia necessaria per produrre una coppia ionica (composta da un elettrone negativo leggero e da uno ione positivo più pesante, ciascuno portatore di una carica elettronica di modulo $e = 1.60 \times 10^{-19}$ coulomb) nell'aria sia di 35 eV. Quale sarà il modulo della tensione prodotta da ciascuna particella $\alpha$?
 
-**b.** Le pulsioni di tensione dovute alla particella $\alpha$ del problema sopra indicato si verificano attraverso una resistenza $R$. La corrente di saturazione più piccola rilevabile (condizione in cui la corrente è più o meno costante, indicando che la carica viene raccolta allo stesso ritmo con cui viene prodotta dalla particella $\alpha$ incidente) con questo strumento è $10^{-12}$ ampere. Calcolare l'attività $A$ (ritmo di disintegrazione del radioisotopo emittente) più bassa della fonte $\alpha$ che potrebbe essere rilevata da questo strumento se l'intervallo $R$ è di 5,50 cm, presumendo un'efficienza del 10% per la geometria del rilevatore.
+**b.** Gli impulsi di tensione dovuti alla particella $\alpha$ del problema precedente si manifestano ai capi di una resistenza $R$. La corrente di saturazione più piccola rilevabile (una condizione in cui la corrente è più o meno costante, il che indica che la carica viene raccolta alla stessa velocità con cui viene prodotta dalla particella incidente $\alpha$) con questo strumento è di $10^{-12}$ ampere. Calcolare l'attività più bassa $A$ (tasso di disintegrazione del radioisotopo emettitore) della sorgente $\alpha$ che potrebbe essere rilevata con questo strumento se il range $R$ è di 5,50 cm, supponendo un'efficienza del 10% per la geometria del rivelatore.
 
-**c.** La camera di ionizzazione di cui sopra deve essere utilizzata per il conteggio dei polsi con una costante temporale $\tau = 10^{-3}$ secondi. Calcolare la resistenza e anche l'amplificazione necessaria dell'impulso di tensione necessaria per produrre un segnale di 0,25 V.
+**c.** La camera di ionizzazione sopra indicata deve essere utilizzata per il conteggio degli impulsi con una costante di tempo di $\tau = 10^{-3}$ secondi. Calcolare la resistenza e anche l'amplificazione dell'impulso di tensione necessaria per produrre un segnale di 0,25 V.
 
-Le camere di ionizzazione hanno una geometria come un contatore cilindrico, dove il filo metallico centrale (anodo) e la cassa metallica sottile esterna (catodo) hanno diametri $d$ e $D$, rispettivamente. Derivare l'espressione per il campo elettrico $E(r)$ e il potenziale $V(r)$ a distanza radial $r$ con $\dfrac{d}{2} \le r \le \dfrac{D}{2}$ dall'asse centrale quando il filo porta una carica per unità di lunghezza $\lambda$. Quindi dedurre la capacità per unità di lunghezza del tubo. La resistenza del campo di rottura dell'aria $E_b$ è di 3 MV·m−1 (rottura per le resistenze del campo superiori a $E_b$, il campo elettrico massimo nella sostanza). Se $d = 1$ mm e $D = 1$ cm, calcolare la differenza potenziale tra filo e guaina a cui si verifica il guasto.
+**d.** Le camere di ionizzazione hanno una geometria del tipo di un contatore cilindrico, in cui il filo metallico centrale (anodo) e la guaina metallica sottile esterna (catodo) hanno diametri $d$ e $D$, rispettivamente. Deriva l'espressione per il campo elettrico $E(r)$ e il potenziale $V(r)$ a una distanza radiale $r$, con $\dfrac{d}{2} \le r \le \dfrac{D}{2}$ dall'asse centrale, quando il filo porta una carica per unità di lunghezza $\lambda$. Poi deduci la capacità per unità di lunghezza del tubo. La rigidità dielettrica dell'aria $E_b$ è di 3 MV·m⁻¹ (si verifica la scarica per intensità di campo superiori a $E_b$, il campo elettrico massimo nella sostanza). Se $d = 1$ mm e $D = 1$ cm, calcola la differenza di potenziale tra il filo e la guaina alla quale si verifica la scarica.
 
-**Dati:** $1\ \text{MeV} = 10^6\ \text{eV}$; $1\ \text{picofarad} = 10^{-12}\ \text{F}$; $1\ \text{Ci} = 3.7 \times 10^{10}$ disintegrazione/secondo $= 10^6\ \mu\text{Ci}$ (Curie, unità di attività SI fondamentale $A$); $\displaystyle\int \frac{dr}{r} = \ln r + C$.
+**Data:** $1\ \text{MeV} = 10^6\ \text{eV}$; $1\ \text{picofarad} = 10^{-12}\ \text{F}$; $1\ \text{Ci} = 3.7 \times 10^{10}$ disintegrazioni al secondo $= 10^6\ \mu\text{Ci}$ (Curie, l'unità SI fondamentale dell'attività $A$); $\displaystyle\int \frac{dr}{r} = \ln r + C$.
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/16yujiSPU8hR0c6t1ws0iTCe4vsysThms/view)
 
@@ -161,7 +161,7 @@ Le camere di ionizzazione hanno una geometria come un contatore cilindrico, dove
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="APhO 2000 — Teorica — Quesito 3" data-tags="kg/prova,paese/Asia,comp/APhO,topic/electromagnetic-induction,argomento/elettromagnetismo,difficolta/5,multidisciplina/mono,object/coil,object/cylinder,object/wire"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="APhO 2000 — Teorica — Quesito 3" data-tags="kg/prova,paese/Asia,comp/APhO,topic/electromagnetic-induction,argomento/elettromagnetismo,difficolta/5,multidisciplina/mono,object/coil,object/cylinder,object/wire,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -195,6 +195,7 @@ Si consideri un gran numero di anelli, con ogni raggio $\tau$, realizzati in un 
 In un certo momento il cilindro inizia un movimento di rotazione attorno al suo asse di simmetria con un'accelerazione $\alpha$. Trova il valore del campo magnetico $B$ al centro del cilindro (dopo un tempo sufficientemente lungo). Supponiamo che la carica elettrica $e$ di un elettrone, e la massa elettronica $m$, sono conosciute.
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1QBS6HAofuGHSTerMOu7itI0Yvka8s3DD/view)
+**Risposta:** **2πμ₀nmατ²/(eR)** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 **Topic:** [[Electromagnetic Induction]], [[Magnetism]]
 **Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Ampère's Law (metodo)|Ampère's Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]

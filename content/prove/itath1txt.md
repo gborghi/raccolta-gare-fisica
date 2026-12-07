@@ -229,3 +229,7 @@ Express the coefficients and in terms of
 **p.1** — Parallel-plate capacitor with disk and side view
 ![[_attachments/itath1txt/itath1txt_p1_f1.png]]
 <!--fig:end-->
+**Topic:** [[Electrostatics]], [[Newtonian Mechanics]], [[Conservation of Energy]]
+**Metodi:** [[Electric Potential Method (metodo)|Electric Potential Method]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Capacitor (object)|Capacitor]], [[Disk (object)|Disk]]

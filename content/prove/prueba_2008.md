@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 2008 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Fisica Moderna,object/block"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 2008 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Fisica Moderna,object/block,topic/newtonian-mechanics,topic/conservation-of-energy,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -65,38 +65,23 @@ $v_o$
 
 Problema 1: Un problema di trasporto
 
-Un'acciaio cubo laterale $L$ e massa $M$ si deposita con delicatezza, immediatamente
-$t = 0\ \text{s}$, su una cinta trasportatrice. La cinta è in posizione orizzontale
-e si sposta, rispetto alla terra, a velocità costante $v_o$ (vedi figura). El
-il motore che muove la cinta fornisce la potenza necessaria per mantenere il suo
-velocità costante in ogni istante del tempo. Tra la base della scatola e la
-la cinta è a ruggine e i suoi coefficienti statici e dinamici sono $\mu_e$ e $\mu_d$,
-rispettivamente.
-En el instante $t = t_f$ la caja alcanza la velocidad de la cinta, es decir la
-velocità relativa tra la cinta e la scatola è zero.
+Una scatola cubica di lato $L$ e massa $M$ viene posata dolcemente, nell'istante $t = 0\ \text{s}$, su un nastro trasportatore. Il nastro è in posizione orizzontale e si sposta, rispetto al suolo, a velocità costante $v_o$ (vedi figura). Il motore che aziona il nastro fornisce la potenza necessaria per mantenere costante la sua velocità in ogni istante. Tra la base della scatola e il nastro c'è attrito, e i suoi coefficienti statico e dinamico valgono rispettivamente $\mu_e$ e $\mu_d$. Nell'istante $t = t_f$ la scatola raggiunge la velocità del nastro, vale a dire che la velocità relativa tra il nastro e la scatola è nulla.
 
-Dati numerici: $M = 4\ \text{kg}$, $\mu_d = 0{,}5$, $v_o = 2\ \text{m/s}$, $g = 9{,}8\ \text{m/s}^2$
+Dati numerici: $M = 4\ \text{kg}$, $\mu_d = 0{,}5$ , $v_o = 2\ \text{m/s}$ , $g = 9{,}8\ \text{m/s}^2$
 
-Consegni:
+Istruzioni:
 
-a) Disegnare la cassa con le forze che agiscono su di essa quando:
+a) Disegni la scatola con le forze che agiscono su di essa quando:
 
-(i) La cassa scivola rispetto alla cinta trasportatrice. (1pt)
-(ii) La cassa ha già acquisito la stessa velocità $v_o$ della cinta trasportatrice.
-(1pt)
-- **B.** Calcola l'accelerazione della scatola.
-- **C.** Calcola il spostamento della scatola, rispetto a un riferimento fisso in
-La prima è che il terreno sia stato depositato fino a quando non ha raggiunto la stessa velocità di
-la cinta trasportatrice. (5,5 pts)
-d) Calcolare il lavoro effettuato dalla forza di frattura dinamica. (1pt)
-e) Calcolare la potenza fornita dal motore per consentire alla cinta di essere
-Continua a muoversi a velocità costante.
-f) Calcolare l'energia dissipata nel sistema.
-g) Calcolare il massimo valore che il coefficiente di rottura può avere
-dinamico in modo che la scatola non si rivolga.
+i) La cassa scivola rispetto al nastro trasportatore. (1 pt) ii) La cassa ha già acquisito la stessa velocità $v_o$ del nastro trasportatore. (1 pt)
+- **B.** Calcoli l'accelerazione della cassa. (1 pt)
+- **C.** Calcoli lo spostamento della scatola, rispetto a un sistema di riferimento fisso in
+Terra, dal momento in cui viene depositata fino a quando non raggiunge la stessa velocità del nastro trasportatore. (1,5 punti)
+d) Calcoli il lavoro compiuto dalla forza di attrito dinamico. (1 pt)
+e) Calcoli la potenza erogata dal motore per consentire alla cinghia di
+Continui a muoversi a velocità costante.(1pt) f) Calcoli l'energia dissipata nel sistema.(1,5pts) g) Calcoli il valore massimo che può assumere il coefficiente di attrito dinamico affinché la cassa non si ribalti.(2pts)
 
-$M$
-$v_o$
+$M$ $v_o$
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]], [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
@@ -106,34 +91,35 @@ $v_o$
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 1: A transport problem
+Problem 1: A transportation problem
 
-A cubic box of side $L$ and mass $M$ is gently deposited, at the instant
-$t = 0\ \text{s}$, onto a conveyor belt. The belt is horizontal and moves, relative to the ground, at constant speed $v_o$ (see figure). The motor that drives the belt delivers the power necessary to keep its speed constant at every instant of time. Between the base of the box and the belt there is friction and its static and dynamic coefficients are $\mu_e$ and $\mu_d$, respectively.
-At the instant $t = t_f$ the box reaches the speed of the belt, that is, the relative speed between the belt and the box is zero.
+A cubic box with side $L$ and mass $M$ is gently placed, at time $t = 0\ \text{s}$, on a conveyor belt. The belt is horizontal and moves, relative to the ground, at a constant speed $v_o$ (see figure). The motor that drives the belt supplies the power needed to keep the belt's speed constant at all times. There is friction between the base of the box and the belt, and the coefficients of static and kinetic friction are $\mu_e$ and $\mu_d$, respectively. At time $t = t_f$, the box reaches the belt's speed; that is, the relative speed between the belt and the box is zero.
 
-Numerical data: $M = 4\ \text{kg}$, $\mu_d = 0{,}5$ , $v_o = 2\ \text{m/s}$ , $g = 9{,}8\ \text{m/s}^2$
+Numerical data: $M = 4\ \text{kg}$, $\mu_d = 0{,}5$, $v_o = 2\ \text{m/s}$, $g = 9{,}8\ \text{m/s}^2$
 
-Questions:
+Instructions:
 
-a) Draw a diagram of the box with the forces acting on it when:
+a) Draw a diagram of the box showing the forces acting on it when:
 
-i) The box slides relative to the conveyor belt. (1pt)
-ii) The box has already acquired the same velocity $v_o$ as the conveyor belt.
-(1pt)
-- **B.** Calculate the acceleration of the box. (1pt)
-- **C.** Calculate the displacement of the box, with respect to a reference frame fixed to the ground, from when it is placed until it acquires the same velocity as the conveyor belt. (1.5pts)
-d) Calculate the work done by the dynamic friction force. (1pt)
-e) Calculate the power delivered by the motor to allow the belt to keep moving at constant velocity. (1pt)
-f) Calculate the energy dissipated in the system. (1.5pts)
-g) Calculate the maximum value that the coefficient of dynamic friction can have so that the box does not tip over. (2pts)
+i) The box slides relative to the conveyor belt. (1 pt) ii) The box has already acquired the same velocity $v_o$ as the conveyor belt. (1 pt)
+- **B.** Calculate the acceleration of the box. (1 pt)
+- **C.** Calculate the displacement of the box relative to a fixed reference frame at
+Earth, from the moment it is deposited until it attains the same speed as the conveyor belt. (1.5 pts)
+d) Calculate the work done by the kinetic friction force. (1 pt)
+e) Calculate the power delivered by the motor to enable the belt to
+Continue moving at a constant speed. (1 pt) f) Calculate the energy dissipated in the system. (1.5 pts) g) Calculate the maximum value that the coefficient of kinetic friction can have such that the box does not tip over. (2 pts)
 
-$M$
-$v_o$
+$M$ $v_o$
+
+**Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]], [[Rigid Body Statics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Block (object)|Block]]
+**Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1k5ibfhENUYxx_S9S9cc1h2ZfbTxpziGT/view)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 2008 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Fisica Moderna,object/resistor,object/battery,object/switch"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 2008 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Fisica Moderna,object/resistor,object/battery,object/switch,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -195,48 +181,22 @@ $R$
 
 Problema 2: Un riscaldatore
 
-Un circuito è costruito con una fonte di tensione $V = 1{,}5\ \text{V}$ (con
-resistenza interna $r = 2{,}5\ \Omega$), quattro resistenze uguali di $R = 1\ \Omega$; e
-una resistenza di valore $R' = 2\ \Omega$ (vedere il circuito della figura). Sul circuito
-sono intercambiabili tre interruttori $L_1$, $L_2$ e $L_3$ collegati a un selettore che
-consente di ottenere valori differenti della potenza fornita dalla fonte; e
-diossido nelle cinque resistenze esterne alla sorgente, secondo $L_1$, $L_2$ e $L_3$
-siano chiusi o aperti.
+Un circuito è costruito con una sorgente di tensione $V = 1{,}5\ \text{V}$ (con resistenza interna $r = 2{,}5\ \Omega$), quattro resistenze uguali di valore $R = 1\ \Omega$ e una resistenza di valore $R' = 2\ \Omega$ (vedere il circuito della figura). Nel circuito sono inseriti in serie tre interruttori $L_1$, $L_2$ e $L_3$, collegati a un selettore che consente di ottenere diversi valori della potenza fornita dalla sorgente e dissipata nelle cinque resistenze esterne alla sorgente, a seconda che $L_1$, $L_2$ e $L_3$ siano chiusi o aperti.
 
-Si chiede:
+Si richiede:
 
-a) Con le chiavi $L_1$ chiuse e $L_2$ aperte, scrivere l'espressione di
-La differenza di potenziale tra A e B, in termini di dati del
-Il problema, e calcola il suo valore. 2pts
-b) Fornisce tutte le combinazioni possibili di stati di chiave $L_1$,
-$L_2$ e $L_3$ (chiusi o aperti) che corrispondono a circuiti elettrici
-diversi (non equivalenti). Calcolare i valori della resistenza
-equivalente di questi circuiti tra i punti A e B. (3 pts)
-(c) Per i circuiti di cui al punto (b) calcolare i diversi valori della
-potenza totale dissipata nelle resistenze esterne alla sorgente.
-(5,5 pts)
-d) Propone una combinazione possibile degli stati di chiavi $L_1$, $L_2$
-e $L_3$ (chiusi o aperti) e un valore di $R'$ per rendere la potenza totale
-diossidato nelle resistenze esterne alla sorgente è il massimo
-- Potrebbe essere. Calcola il valore di tale potenza. (5,5 pts)
+a) Con la chiave $L_1$ chiusa e $L_2$ aperta, scriva l'espressione della
+Differenza di potenziale tra A e B, in termini dei dati del problema, e calcolane il valore. (2 punti)
+b) Fornite tutte le combinazioni possibili degli stati delle chiavi $L_1$,
+$L_2$ e $L_3$ (chiuse o aperte) che corrispondono a circuiti elettrici distinti (non equivalenti). Calcoli i valori della resistenza equivalente di questi circuiti tra i punti A e B. (3 punti)
+c) Per i circuiti del punto b), calcoli i diversi valori della
+Potenza totale dissipata nelle resistenze esterne alla sorgente. (2,5 punti)
+d) Proponga una combinazione possibile degli stati delle chiavi $L_1$, $L_2$
+y $L_3$ (chiusi o aperti) e un valore di $R'$ affinché la potenza totale dissipata nelle resistenze esterne alla sorgente sia la massima possibile. Calcoli il valore di tale potenza. (2,5 punti)
 
-Suggerimento:
-Potrebbe essere utile sapere che la funzione $f(x) = x + 1/x$ ha un valore minimo in
-$x = 1$.
+Suggerimento: può essere utile sapere che la funzione $f(x) = x + 1/x$ ha un valore minimo in $x = 1$.
 
-$R$
-$R$
-$R$
-$R'$
-B
-A
-$V$
-$r$
-fonte
-$L_2$
-$L_3$
-$L_1$
-$R$
+$R$ $R$ $R$ $R'$ B A $V$ $r$ fonte $L_2$ $L_3$ $L_1$ $R$
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -248,37 +208,32 @@ $R$
 
 Problem 2: A heater
 
-A circuit is built with a voltage source $V = 1{,}5\ \text{V}$ (with internal resistance $r = 2{,}5\ \Omega$), four equal resistors of value $R = 1\ \Omega$, and a resistor of value $R' = 2\ \Omega$ (see the circuit in the figure). In the circuit, three switches $L_1$, $L_2$ and $L_3$ are inserted, connected to a selector that allows obtaining different values of the power delivered by the source, and dissipated in the five resistors external to the source, depending on whether $L_1$, $L_2$ and $L_3$ are closed or open.
+A circuit is constructed with a voltage source $V = 1{,}5\ \text{V}$ (with internal resistance $r = 2{,}5\ \Omega$), four identical resistors of value $R = 1\ \Omega$, and a resistor of value $R' = 2\ \Omega$ (see the circuit in the figure). In the circuit, three switches $L_1$, $L_2$, and $L_3$ are interspersed and connected to a selector that makes it possible to obtain different values of the power delivered by the source and dissipated in the five resistors external to the source, depending on whether $L_1$, $L_2$, and $L_3$ are closed or open.
 
-You are asked to:
+Requested:
 
-a) With switch $L_1$ closed and $L_2$ open, write the expression for the potential difference between A and B, in terms of the data of the problem, and calculate its value. (2pts)
-b) Give all possible combinations of the states of switches $L_1$,
-$L_2$ and $L_3$ (closed or open) that correspond to different (non-equivalent) electrical circuits. Calculate the values of the equivalent resistance of these circuits between points A and B. (3pts)
-c) For the circuits in point b), calculate the different values of the total power dissipated in the resistors external to the source.
-(2.5pts)
-d) Propose a possible combination of the states of switches $L_1$, $L_2$ and $L_3$ (closed or open) and a value of $R'$ so that the total power dissipated in the resistors external to the source is as large as possible. Calculate the value of said power. (2.5pts)
+a) With the switches $L_1$ closed and $L_2$ open, write the expression for the
+The potential difference between A and B, in terms of the data given in the problem, and calculate its value. (2 pts)
+b) Give all possible combinations of the states of the keys $L_1$,
+$L_2$ and $L_3$ (closed or open) that correspond to distinct (non-equivalent) electrical circuits. Calculate the values of the equivalent resistance of these circuits between points A and B. (3 pts)
+c) For the circuits in point b), calculate the different values of the
+Total power dissipated in the resistors external to the source. (2.5 pts)
+d) Propose a possible combination of the states of the keys $L_1$, $L_2$
+y $L_3$ (closed or open) and a value of $R'$ so that the total power dissipated in the resistors external to the source is as large as possible. Calculate the value of that power. (2.5 pts)
 
-Hint:
-It may be useful to know that the function $f(x) = x + 1/x$ has a minimum value at
-$x = 1$.
+Suggestion: It may be helpful to know that the function $f(x) = x + 1/x$ has a minimum value at $x = 1$.
 
-$R$
-$R$
-$R$
-$R'$
-B
-A
-$V$
-$r$ source
-$L_2$
-$L_3$
-$L_1$
-$R$
+$R$ $R$ $R$ $R'$ B A $V$ $r$ source $L_2$ $L_3$ $L_1$ $R$
+
+**Topic:** [[Circuits]]
+**Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Resistor (object)|Resistor]], [[Battery (object)|Battery]], [[Switch (object)|Switch]]
+**Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1k5ibfhENUYxx_S9S9cc1h2ZfbTxpziGT/view)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 2008 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Fisica Moderna,object/bubble,object/gas"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 2008 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Fisica Moderna,object/bubble,object/gas,topic/fluid-mechanics,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -339,47 +294,31 @@ $g = 9{,}8\ \text{m/s}^2$ ; $M = 29{,}0\ \text{g/mol}$ ; $R = 8{,}31\ \text{J/mo
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 3: Oh, il pallone è scoppiato!
+Problema 3: Oh, il palloncino è scoppiato!
 
-Un globo sferico e gonfio con un gas di densità inferiore a quella dell'aria,
-si eleva verticalmente nell'atmosfera per la quale la temperatura $T$ in
-La funzione di altezza $h$ è:
+Un globo sferico e gonfiato con un gas di densità inferiore a quella dell'aria ascende verticalmente nell'atmosfera per la quale la temperatura $T$ in funzione dell'altezza $h$ è:
 
 $$T = T_0 - \lambda h \,,$$
 
-dove $T_0$ è la temperatura dell'atmosfera, in Kelvin, a livello di
-il suolo e $\lambda = 4\times10^{-3}\ \text{K/m}$ (valore valido per il giorno dell'ascesa del globo).
+dove $T_0$ è la temperatura dell'atmosfera, in kelvin, al livello del suolo, e $\lambda = 4\times10^{-3}\ \text{K/m}$ (valore valido per il giorno della salita del pallone).
 
-Supponiamo che:
+Si supponga che:
 
-1) Il pallone è di materiale tale che durante l'ascesa la pressione
-il suo elasticità rimane dispregiata alla pressione
-- Atmosferica.
-2) L'aria all'esterno e il gas all'interno del pallone si comportano
-come gas ideali e sono in equilibrio termico tra loro.
-3) La densità del materiale del pallone non dipende dal suo spessore.
-4) Il pallone si rovescia quando il suo spessore di parete raggiunge il valore
-pari alla metà dello spessore iniziale, cioè gonfiato a livello del suolo.
-5) La dipendenza della pressione $p$ dell'aria dalla temperatura $T$ è
-data da
+1) La sfera è fatta di un materiale tale che, durante la salita, la pressione
+La sua elasticità rimane trascurabile rispetto alla pressione atmosferica. 2) L'aria all'esterno e il gas all'interno del pallone si comportano come gas ideali e sono in equilibrio termico tra loro. 3) La densità del materiale del pallone non dipende dal suo spessore. 4) Il pallone scoppia quando lo spessore della sua parete raggiunge un valore pari alla metà dello spessore iniziale, cioè quello raggiunto quando è gonfiato al livello del suolo. 5) La dipendenza della pressione $p$ dell'aria dalla temperatura $T$ è data da
 
 $$p(h) = p_0 \left(T / T_0\right)^{(Mg/R\lambda)} \,,$$
 
-dove:
+da cui:
 
-$M$: massa molare media dell'aria.
-$g$: accelerazione della gravità presunta costante con $h$.
-$R$: costante universale dei gas ideali.
-$p_0$: valore $p$ a livello di terreno.
+$M$: massa molare media dell'aria. $g$: accelerazione di gravità supposta costante con $h$. $R$: costante universale dei gas ideali. $p_0$: valore di $p$ al livello del suolo.
 
-Si chiede:
+Si richiede:
 
-a) Calcolare la forza di sosteggio del pallone. Mostrare che questa non
-dipende dall'altezza raggiunta. (4 pts)
-(Sprezzi il volume del materiale del pallone rispetto al volume del
-il globolo gonfiato).
-b) Determina la temperatura e l'altezza alla quale il pallone si spalanca.
-6pts
+a) Calcoli la forza di portanza del pallone. Dimostri che questa non
+Dipende dall'altezza raggiunta. (4 punti) (Trascuri il volume del materiale del pallone rispetto al volume del pallone gonfiato).
+b) Determina la temperatura e l'altezza a cui il pallone scoppia.
+(6 punti)
 
 Dati numerici:
 
@@ -393,38 +332,38 @@ $g = 9{,}8\ \text{m/s}^2$ ; $M = 29{,}0\ \text{g/mol}$ ; $R = 8{,}31\ \text{J/mo
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 3: Oh no, the balloon burst!
+Problem 3: Oh, the balloon burst!
 
-A spherical balloon inflated with a gas of lower density than that of air rises vertically in the atmosphere for which the temperature $T$ as a function of height $h$ is:
+A spherical, inflated balloon containing a gas of lower density than air ascends vertically through the atmosphere, for which the temperature $T$ as a function of height $h$ is:
 
 $$T = T_0 - \lambda h \,,$$
 
-where $T_0$ is the temperature of the atmosphere, in degrees Kelvin, at ground level and $\lambda = 4\times10^{-3}\ \text{K/m}$ (value valid for the day of the balloon's ascent).
+where $T_0$ is the atmospheric temperature, in kelvins, at ground level, and $\lambda = 4\times10^{-3}\ \text{K/m}$ (a value valid for the day of the balloon ascent).
 
-Assume that:
+Suppose that:
 
-1) The balloon is made of a material such that during the ascent its elastic pressure remains negligible compared to the atmospheric pressure.
-2) The air outside and the gas inside the balloon behave as ideal gases and are in thermal equilibrium with each other.
-3) The density of the balloon material does not depend on its thickness.
-4) The balloon bursts when the thickness of its wall reaches a value equal to half the initial thickness, that is, inflated at ground level.
-5) The dependence of the air pressure $p$ on the temperature $T$ is given by
+1) The balloon is made of a material such that during ascent the pressure
+The elasticity of this remains negligible compared with atmospheric pressure. 2) The air outside and the gas inside the balloon behave as ideal gases and are in thermal equilibrium with each other. 3) The density of the balloon material does not depend on its thickness. 4) The balloon bursts when the thickness of its wall reaches a value equal to half of the initial thickness, that is, when inflated at ground level. 5) The dependence of the pressure $p$ of the air on the temperature $T$ is given by
 
 $$p(h) = p_0 \left(T / T_0\right)^{(Mg/R\lambda)} \,,$$
 
 where:
 
-$M$: average molar mass of air.
-$g$: acceleration of gravity assumed constant with $h$.
-$R$: universal constant of ideal gases.
-$p_0$: value of $p$ at ground level.
+$M$: average molar mass of air. $g$: gravitational acceleration assumed constant with $h$. $R$: universal ideal gas constant. $p_0$: value of $p$ at ground level.
 
-Find:
+Requested:
 
-a) Calculate the buoyant force on the balloon. Show that it does not depend on the height reached. (4 pts)
-(Neglect the volume of the balloon material compared to the volume of the inflated balloon).
-b) Determine the temperature and the height at which the balloon bursts.
-(6pts)
+a) Calculate the lift force of the balloon. Show that this does not
+It depends on the height reached. (4 pts) (Neglect the volume of the balloon material relative to the volume of the inflated balloon).
+b) Determine the temperature and the altitude at which the balloon bursts.
+(6 pts)
 
 Numerical data:
 
 $g = 9{,}8\ \text{m/s}^2$ ; $M = 29{,}0\ \text{g/mol}$ ; $R = 8{,}31\ \text{J/mol K}$ ; $T_0 = 293\ \text{K}$
+
+**Topic:** [[Fluid Mechanics]], [[Thermodynamics]]
+**Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Bubble (object)|Bubble]], [[Gas (object)|Gas]]
+**Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1k5ibfhENUYxx_S9S9cc1h2ZfbTxpziGT/view)

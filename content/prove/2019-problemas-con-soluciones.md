@@ -10,6 +10,12 @@ pdf: gare di altri paesi/Spagna/Jaen/2019 Problemas con soluciones.pdf
 generator: llm-extracted
 tags:
   - kg/prova
+  - topic/newtonian-mechanics
+  - topic/conservation-of-energy
+  - topic/magnetism
+  - topic/modern-quantum-physics
+  - topic/gravitation
+  - topic/astrophysics
 title: '[OFJaen 2019 Provincial]'
 ---
 

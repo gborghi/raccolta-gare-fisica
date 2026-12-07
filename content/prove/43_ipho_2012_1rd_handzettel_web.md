@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2012 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Ottica,object/lens"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2012 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Ottica,object/lens,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -52,7 +52,7 @@ Problema 1 (13 punti)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2012 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Ottica"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2012 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Ottica,topic/newtonian-mechanics,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -105,37 +105,7 @@ better chances of survival in the fall.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 2 (9 punti)
-La lunghezza laterale di un quadrato di griglia corrisponde a 5,0 mm.
-2012
-Contatto
-Segretariato
-Lulu Hoffmeister
-Tel.: 04 31 / 8 80-53 87
-Fax: 04 31 / 8 80-31 48
-E-mail: segretariat@ipho.info
-Gestione della concorrenza
-Dr. Stefan Petersen
-Tel.: 04 31 / 8 80-51 20
-E-mail: petersen@ipho.info
-IPN • Olshausenstr. 62 • D-24098 Kiel
-Di Mice and Men
-Quando un topo cade da un edificio alto, in molti casi
-"E' una cosa che non si può fare".
-lo stesso caso sarebbe fatale per un umano. Responsabile di questo
-La differenza è il comportamento delle leggi fisiche
-- La scalpa.
-I topi e gli esseri umani sono, almeno in modo molto grosso
-Approximation, costruito allo stesso modo. Supponiamo che in a
-Le lunghezze umane sono allargate da un fattore di scalazione k.
-Considerate la caduta di un topo e di un umano da un
-grande altezza e determinare, usando semplici approssimative, come le forze che si verificano sull'impatto
-per il mouse e l'uomo confrontarsi tra loro.
-Le forze frenetico che possono essere esercitate al massimo dai muscoli e dalle ossa sono
-proporzionato alla loro area di sezione. Pertanto la massima forza di frenata dell'uomo è maggiore di un fattore k2.
-che quello del topo.
-Spiegate perché, nonostante questo, il topo ha comunque il
-migliori possibilità di sopravvivenza in caso di incidente.
+Problema 2 (9 punti) Il lato di un quadrato della griglia corrisponde a 5,0 mm. 2012 Segreteria di contatto Lulu Hoffmeister Tel.: 04 31 / 8 80-53 87 Fax: 04 31 / 8 80-31 48 E-mail: sekretariat@ipho.info Gestione della competizione Dr. Stefan Petersen Tel.: 04 31 / 8 80-51 20 E-mail: petersen@ipho.info IPN • Olshausenstr. 62 • D-24098 Kiel Di qua e di là Quando un topo cade da un edificio alto, nella maggior parte dei casi se la cava con non più di un bello spavento, mentre la stessa caduta sarebbe fatale per un essere umano. A determinare questa differenza è il comportamento delle leggi fisiche sotto scala. Topi e esseri umani sono, almeno in prima approssimazione, strutturati allo stesso modo. Si supponga che, in un essere umano, tutte le lunghezzhe siano ingrandite per mezzo di un fattore di scala k. Si consideri la caduta di un topo e di un essere umano da grande altezza e, usando semplici approssimazioni, si determini come si confrontano tra loro le forze che si generano all'impatto per il topo e per l'essere umano. Le forze di frenamento che i muscoli e le ossa possono esercitare al massimo sono proporzionali alla loro area trasversale. Pertanto, la forza di frenamento massima dell'essere umano è maggiore di un fattore k2 rispetto a quella del topo. Si spieghi perché, nonostante ciò, il topo abbia comunque maggiori possibilità di sopravvivere alla caduta.
 
 
 <!--fig:start-->
@@ -151,7 +121,7 @@ migliori possibilità di sopravvivenza in caso di incidente.
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2012 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Ottica,object/ball,object/resistor,object/wire"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2012 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Ottica,object/ball,object/resistor,object/wire,topic/newtonian-mechanics,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -195,25 +165,17 @@ a material with a resistivity of 0.11 $\Omega$ mm.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Problema 3 (13 punti)**
-Il lancio perfetto
+Problema 3 (13 punti) Il tiro perfetto Un giocatore di pallacanestro, lanciando da fermo, lancia una palla verso un canestro il cui centro si trova a una distanza orizzontale di 5,0 m dal punto di lancio. Il bordo superiore del canestro è montato a un'altezza di 3,05 m e ha un diametro di 45 cm. La circonferenza della palla è di 76 cm e la palla viene rilasciata da un'altezza di 2,10 m. La palla viene lanciata in modo che passi attraverso il centro del bordo del canestro, senza toccare il bordo né il tabellone dietro il canestro. Indica in quali direzioni di lancio e con quali velocità di lancio il giocatore di pallacanestro può lanciare la palla per compiere un tiro di questo tipo. Per l'analisi, trascura la resistenza dell'aria e supponi che la palla non ruoti. Mentre la palla passa attraverso il canestro, si può supporre che la sua velocità sia approssimativamente costante. Incidente con la mina di grafite La mina di una matita meccanica si è spezzata in due pezzi. Se i due pezzi di mina sono collegati in serie in un circuito elettrico, la resistenza totale è 56,0 $\Omega$, mentre la resistenza totale per un collegamento in parallelo dei due pezzi è solo 12,7 $\Omega$. A partire da questi dati, determina sia la lunghezza totale della mina sia le lunghezze dei singoli pezzi di mina. La mina ha un diametro di 0,5 mm ed è fatta di un materiale con una resistività di 0,11 $\Omega$ mm.
 
-Un giocatore di pallacanestro, da posizione ferma, lancia una palla verso un canestro il cui centro si trova a una distanza orizzontale di 5,0 m dal punto di rilascio. Il bordo superiore del canestro è fissato a un'altezza di 3,05 m e ha un diametro di 45 cm. La circonferenza della palla è di 76 cm e viene rilasciata da un'altezza di 2,10 m. Il lancio viene effettuato in modo che la palla passi per il centro del bordo del canestro, senza toccare né il bordo né la schiuma posteriore dietro al canestro.
-
-Indicare in quali direzioni e con quali velocità iniziali il giocatore di pallacanestro può lanciare la palla per realizzare tale tiro.
-
-Per l'analisi, trascurare la resistenza dell’aria e assumere che la palla non ruoti. Durante il passaggio attraverso il canestro, si può assumere che la velocità della palla sia approssimativamente costante.
-
-Incidente con matita a piombo
-Il piombo di una matita meccanica si è spezzato in due pezzi. Se i due pezzi di piombo sono collegati in serie in un circuito elettrico, la resistenza totale è di 56,0 $\Omega$; mentre per un collegamento in parallelo la resistenza totale è soltanto di 12,7 $\Omega$.
-
-Da questi dati, determinare sia la lunghezza totale del piombo che le lunghezze dei singoli pezzi di piombo.
-
-Il piombo ha un diametro di 0,5 mm ed è realizzato con un materiale avente una resistività di 0,11 $\Omega$ mm.
+**Topic:** [[Newtonian Mechanics]], [[Circuits]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Ball (object)|Ball]], [[Resistor (object)|Resistor]], [[Wire (object)|Wire]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1gU1nScJ_TtxuxIOj6RuSX_CxIdd-zhbM/view)
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="IPhO 2012 — Quesito 4" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Ottica"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="IPhO 2012 — Quesito 4" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Ottica,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -457,159 +419,10 @@ Information on the four selection rounds for the 43rd IPhO 2012
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Problema 4 (15 punti)**
-Problema per giovani partecipanti (10 punti)
-Nuovo!
-Iscrizioni online su www.ipho.info per la competizione!
+Problema 4 (15 punti) Problema junior (10 punti) Novità! Iscriviti subito su www.ipho.info per la competizione! Round 1 Quando? A partire da aprile 2011. I termini per la consegna si possono trovare sul sito web dell'IPhO. Chi? Chiunque sia interessato, frequenti nell'anno scolastico 2011/2012 una scuola tedesca di istruzione generale e sia nato dopo il 30.06.1992. Dove? I problemi vanno risolti come compiti a casa. Si consegna il proprio lavoro all'insegnante della materia per la correzione. Come? Bisogna risolvere quattro problemi riguardanti tutti i settori della fisica. Le soluzioni possono essere scritte a mano o al computer e devono essere comprensibili ma non eccessivamente lunghe. Si possono usare i libri di testo, a condizione di citare le fonti. Non è necessario ricavare le formule presenti nei libri di testo standard. È ammesso solo il lavoro individuale. Chiunque, nell'anno scolastico 2011/12, non abbia ancora raggiunto il penultimo livello di scuola, può ottenere un bonus di punti con il problema junior. Cosa si può vincere? Tutti i partecipanti ricevono un certificato di partecipazione o un certificato di premiazione. Round 2 Quando? Da settembre a ottobre 2011. Chi? I problemi vengono inviati a tutti i vincitori del primo round. Dove? Si risolvono di nuovo i problemi a casa e, entro il 31 ottobre 2011, si invia il proprio lavoro, non corretto, al coordinatore statale per la correzione. Successivamente verrà riesaminato presso l'IPN. Come? Bisogna lavorare su problemi di fisica teorica ed esperimentale. Questi sono più impegnativi rispetto al primo round. Per il resto, valgono le stesse regole del primo round. Cosa si può vincere? Tutti i partecipanti ricevono un certificato di premiazione con una scheda di valutazione. I circa 50 migliori vengono invitati al terzo round. I coordinatori statali coordinano lo svolgimento dei primi due round nei singoli Länder. Sono i vostri referenti fino al terzo round. Round 3 Quando? Dal 28 gennaio al 3 febbraio 2012. Chi? I circa 50 migliori del secondo round. Dove? Il terzo round si svolge come seminario della durata di una settimana presso il DLR di Gottinga. Come? Ora l'incarico è lavorare su due prove teoriche e due prove sperimentali senza materiale di riferimento. Nel pomeriggio si tengono seminari sui problemi ed escursioni. Cosa si può vincere? Oltre a un buono per l'acquisto di libri e un abbonamento, tutti i partecipanti ricevono un certificato di premiazione con una scheda di valutazione. Ai giovani talenti viene offerta l'opportunità di partecipare all'Olimpiade europea delle scienze (EUSO), una competizione di squadra scientifica. Round 4 Quando? Aprile 2012. Chi? I 15 migliori del terzo round. Dove? Per il quarto round, i partecipanti sono invitati per una settimana in un centro di ricerca. Come? Anche qui sono previsti esami teorici ed esperimentali. Per prepararsi all'IPhO, si tengono seminari sui problemi, specificamente orientati ai tipici problemi dell'IPhO. Cosa si può vincere? I cinque più brillanti non solo formano la squadra olimpica, ma con questo round superano anche il processo di selezione per la Studienstiftung des deutschen Volkes. Per gli altri, oltre a un premio in denaro di 500 euro, ci sono viaggi di studio linguistico e tirocini. Inoltre, la Deutsche Physikalische Gesellschaft assegna il proprio premio per gli studenti ai membri della squadra. Baden-Württemberg OStR Fabian Bühler Schülerforschungszentrum Südwürttemberg Gutenbergstr. 18 88348 Bad Saulgau baden-wuerttemberg@ipho.info Baviera StD Richard Reindl Werdenfels-Gymnasium Wettersteinstraße 30 82467 Garmisch-Partenkirchen bayern@ipho.info Berlino StD Dr. Ingo Wilken Lise-Meitner-Schule Rudower Str. 184 12351 Berlino berlin@ipho.info Brandeburgo StR Christian Kaspar Carl-Friedrich-Gauß-Gymnasium Friedrich-Ebert-Str. 52 15234 Frankfurt/Oder brandenburg@ipho.info Brema OStR Peter Weinhold Lloyd Gymnasium Grazer Str. 61 27568 Bremerhaven bremen@ipho.info Amburgo Detlef Kaack Institut für Lehrerfortbildung und Schulentwicklung Felix-Dahn-Straße 3 20357 Amburgo hamburg@ipho.info Assia StR Jörg Steiper Albert-Schweizer-Schule Schülerforschungszentrum Nordhessen Kölnische Str. 89 34119 Kassel hessen@ipho.info Meclemburgo-Pomerania Anteriore Prof. Dr. Heidi Reinholz Institut für Physik Universität Rostock Universitätsplatz 3 18051 Rostock mecklenburg-vorpommern@ipho.info Bassa Sassonia OStR Dirk Brockmann-Behnsen Krausenstraße 39 30171 Hannover e Prof. Dr. Gunnar Friege IDMP Universität Hannover Welfengarten 1 30167 Hannover niedersachsen@ipho.info NRW Arnsberg LRSD Hans Beinghaus Bezirksregierung Arnsberg Dezernat 43 Laurentiusstraße 1 59821 Arnsberg nrw-arnsberg@ipho.info NRW Detmold StD Peter Goldkuhle e StD Stefan Blumenthal Bezirksregierung Detmold Fachberatung Physik Leopoldstraße 13-15 32756 Detmold nrw-detmold@ipho.info NRW Düsseldorf LRSD Norbert Stirba Bezirksregierung Düsseldorf Am Bonneshof 35 40474 Düsseldorf nrw-duesseldorf@ipho.info NRW Köln StD Dieter Stauder Studienseminar für Lehrämter an Schulen Bonn Godesberger Allee 136 53175 Bonn nrw-koeln@ipho.info NRW Münster LRSD Klaus Dingemann e Reinhard Beer Albrecht-Thaer-Str. 9 Dezernat 48 48147 Münster nrw-muenster@ipho.info Rheinland-Pfalz StD' Beate Schuster Sickingen-Gymnasium Landstuhl Philipp-Fauth-Straße 3 66849 Landstuhl rheinland-pfalz@ipho.info Saarland Dr. Doris Simon Theodor-Heuss-Gymnasium Quierschieder Weg 4 66280 Sulzbach saarland@ipho.info Sachsen Joachim Brucherseifer Wilhelm-Ostwald-Gymnasium Willi-Bredel-Str. 15 04279 Leipzig sachsen@ipho.info Sachsen-Anhalt Wolfgang Pannicke Georg-Cantor-Gymnasium Torstraße 13 06110 Halle sachsen-anhalt@ipho.info Schleswig-Holstein OStR Stefan Burzin Werner-Heisenberg-Gymnasium Rosenstraße 41 25746 Heide schleswig-holstein@ipho.info Thüringen SR Harald Ensslen Staatliches Studienseminar für Lehrerausbildung Außenstelle Jena Philosophenweg 26 07743 Jena thueringen@ipho.info Indirizzi dei coordinatori regionali NOVITÀ! A partire da quest'anno, gli studenti e gli insegnanti supervisori possono iscriversi online alla competizione su www.ipho.info. Informazioni sui quattro turni di selezione per la 43ª IPhO 2012
 
-Tappa 1
-Quando? A partire da aprile 2011. Le scadenze per la consegna sono disponibili sul sito web dell'IPhO.
-Chi? Chiunque sia interessato e, nell’anno scolastico 2011/2012, frequenti una scuola secondaria tedesca generale e sia nato dopo il 30.06.1992.
-Dove? I problemi vanno risolti come compito a casa. Consegna del lavoro al proprio insegnante di materia per la correzione.
-Come? Devono essere risolti quattro problemi, uno da ciascun settore della fisica. Le soluzioni possono essere scritte a mano o al computer e devono essere comprensibili ma non eccessivamente lunghe.
-Possono essere utilizzati testi scolastici, purché le fonti siano citate. Le formule presenti nei libri di testo standard non devono essere derivate. È consentito soltanto lavoro individuale. Chi, nell’anno scolastico 2011/2012, non ha ancora raggiunto il penultimo anno di scuola superiore può ottenere un bonus di punti con il problema per giovani partecipanti.
-Cosa si può vincere?
-Tutti i partecipanti ricevono un attestato di partecipazione o un certificato di riconoscimento.
-
-Tappa 2
-Quando? Settembre ottobre 2011.
-Chi? I problemi vengono inviati a tutti i vincitori della prima tappa.
-Dove? I problemi vanno nuovamente risolti a casa e inviati, non corretti, al coordinatore statale entro il 31 ottobre 2011. Successivamente, vengono nuovamente valutati all’IPN.
-Come? Devono essere affrontati problemi teorici ed esperimenali. Sono più impegnativi rispetto alla prima tappa. Altrimenti valgono le stesse regole della prima tappa.
-Cosa si può vincere?
-Tutti i partecipanti ricevono un certificato di riconoscimento con una scheda di valutazione. I circa 50 migliori sono invitati alla terza tappa.
-I coordinatori statali si occupano della gestione delle prime due tappe nei singoli stati federali.
-Sono il vostro riferimento fino alla terza tappa.
-
-Tappa 3
-Quando? 28 gennaio - 03 febbraio 2012.
-Chi? I circa 50 migliori classificati della seconda prova.
-Dove? La terza prova si svolge come seminario di una settimana al DLR Göttingen.
-Come? Ora il compito consiste nello svolgere due prove teoriche e due prove sperimentali senza materiale di riferimento. Nel pomeriggio si tengono seminari sui problemi e visite guidate.
-Cosa si può vincere?
-Oltre a un buono libri e una sottoscrizione, tutti i partecipanti ricevono un attestato di partecipazione con una scheda valutativa. Ai giovani talenti viene offerta l'opportunità di partecipare alla European Science Olympiad (EUSO), una gara a squadre di scienze.
-
-Tappa 4
-Quando? Aprile 2012.
-Chi? I 15 migliori della terza prova.
-Dove? Per la quarta tappa, i partecipanti sono invitati per una settimana a un centro di ricerca.
-Come? Anche qui sono previste prove teoriche e sperimentali. Per prepararsi alla IPhO, si tengono seminari sui problemi appositamente rivolti a tipici problemi della IPhO.
-Cosa si può vincere?
-I cinque più bravi non solo formano la squadra olimpica, ma in questa tappa completano anche il processo di selezione per la Fondazione Nazionale Accademica Tedesca (Studienstiftung des deutschen Volkes). Per gli altri ci sono, oltre a un premio in denaro di 500 euro, viaggi per lo studio della lingua e tirocini. Inoltre, i membri della squadra ricevono il premio studentesco della Società Tedesca di Fisica (Deutsche Physikalische Gesellschaft).
-
-Baden-Württemberg
-OStR Fabian Bühler
-Centro per la Ricerca degli Studenti
-Südwürttemberg
-Gutenbergstr. 18
-88348 Bad Saulgau baden-wuerttemberg@ipho.info
-
-Baviera
-StD Richard Reindl
-Werdenfels-Gymnasium
-Wettersteinstraße 30
-82467 Garmisch-Partenkirchen bayern@ipho.info
-
-Berlino
-StD Dr. Ingo Wilken
-Lise-Meitner-Schule
-Rudower Str. 184
-12351 Berlino berlin@ipho.info
-
-Brandeburgo
-StR Christian Kaspar
-Liceo Carl-Friedrich-Gauß
-Friedrich-Ebert-Str. 52
-15234 Francoforte sull'Oder brandenburg@ipho.info
-Bremen
-OStR Peter Weinhold
-Lloyd Gymnasium
-Grazer Str. 61
-27568 Bremerhaven bremen@ipho.info
-Hamburg
-Detlef Kaack
-Istituto per la formazione degli insegnanti e lo sviluppo della scuola
-Felix-Dahn-Straße 3
-20357 Amburgo hamburg@ipho.info
-Assia
-StR Jörg Steiper
-Scuola Albert-Schweizer
-Centro di ricerca degli studenti per l’Assia nordorientale
-Kölnische Str. 89
-34119 Kassel hessen@ipho.info
-Meclemburgo-Pomerania Anteriore
-Prof. Dr. Heidi Reinholz
-Istituto di Fisica
-Università di Rostock
-Universitätsplatz 3
-18051 Rostock mecklenburg-vorpommern@ipho.info
-Bassa Sassonia
-OStR Dirk Brockmann-Behnsen
-Krausenstraße 39
-30171 Hannover e prof. Dr. Gunnar Friege
-IDMP Università di Hannover
-Welfengarten 1
-30167 Hannover niedersachsen@ipho.info
-NRW Arnsberg
-LRSD Hans Beinghaus
-Regione amministrativa di Arnsberg
-Dipartimento 43
-Laurentiusstraße 1
-59821 Arnsberg nrw-arnsberg@ipho.info
-NRW Detmold
-StD Peter Goldkuhle e
-StD Stefan Blumenthal
-Regione amministrativa di Detmold
-Consulenza specialistica in Fisica
-Leopoldstraße 13-15
-32756 Detmold nrw-detmold@ipho.info
-NRW Düsseldorf
-LRSD Norbert Stirba
-Regione amministrativa di Düsseldorf
-Am Bonneshof 35
-40474 Düsseldorf nrw-duesseldorf@ipho.info
-NRW Colonia
-StD Dieter Stauder
-Istituto per la formazione degli insegnanti per le scuole di Colonia
-Godesberger Allee 136
-53175 Bonn nrw-koeln@ipho.info
-NRW Münster
-LRSD Klaus Dingemann e
-Reinhard Beer
-Albrecht-Thaer-Str. 9
-Dipartimento 48
-48147 Münster nrw-muenster@ipho.info
-Reno-Palatinato
-StD' Beate Schuster
-Ginnasio Sickingen Landstuhl
-Philipp-Fauth-Straße 3
-66849 Landstuhl rheinland-pfalz@ipho.info
-Saarland
-Dott. Doris Simon
-Ginnasio Theodor-Heuss
-Quierschieder Weg 4
-66280 Sulzbach saarland@ipho.info
-Sassonia
-Joachim Brucherseifer
-Ginnasio Wilhelm-Ostwald
-Willi-Bredel-Str. 15
-04279 Lipsia sachsen@ipho.info
-Sassonia-Anhalt
-Wolfgang Pannicke
-Georg-Cantor-Gymnasium
-Torstraße 13
-06110 Halle sachsen-anhalt@ipho.info
-Schleswig-Holstein
-OStR Stefan Burzin
-Werner-Heisenberg-Gymnasium
-Rosenstraße 41
-25746 Heide schleswig-holstein@ipho.info
-Thüringen
-SR Harald Ensslen
-Staatliches Studienseminar für Lehrerausbildung Außenstelle Jena
-Philosophenweg 26
-07743 Jena thueringen@ipho.info
-Indirizzi dei coordinatori regionali
-NUOVO!
-Da quest’anno gli studenti e i docenti responsabili possono iscriversi online alla gara su www.ipho.info.
-Informazioni sulle quattro fasi di selezione per la 43ª Olimpiade Internazionale di Fisica (IPhO) 2012
+**Topic:** [[Geometric Optics]]
+**Metodi:** [[Ray Tracing (metodo)|Ray Tracing]], [[Snell's Law (metodo)|Snell's Law]], [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1gU1nScJ_TtxuxIOj6RuSX_CxIdd-zhbM/view)

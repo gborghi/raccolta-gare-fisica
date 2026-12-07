@@ -9,7 +9,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna · Prova 2 · Cannone a rotaie — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/wire,object/battery,object/projectile"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna · Prova 2 · Cannone a rotaie — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/wire,object/battery,object/projectile,topic/magnetism,topic/electromagnetism,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -72,53 +72,53 @@ Otro problema práctico es el calentamiento de los raíles por efecto Joule, y l
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Il cannone magnetico dei binari**
+**Il cannone magnetico a rotaia**
 
-L'idea del cannone di rotaia (*rail gun*) è dovuta a un inventore francese, che lo brevettò nel 1919. Nel corso degli ultimi mesi della seconda guerra mondiale la Germania progettò un prototipo operativo, come base per un'arma antiaerea che non venne costruita. Le potenze militari attuali continuano a svilupparsi come possibile arma navale per sparare proiettili solidi, non esplosivi, a velocità molto elevata. Un'applicazione futuristica più pacifica e naturale sarebbe lanciare carichi di materiale dalla superficie della Luna, sfruttando la velocità di "satellitazione" più bassa intorno a questa stella, il vuoto reinante e la possibilità di generare nello stesso luogo l'elettricità necessaria con pannelli fotovoltaici.
+L'idea del cannone a rotaia (*rail gun*) si deve a un inventore francese, che la brevettò nel 1919. Negli ultimi mesi della Seconda guerra mondiale, la Germania progettò un prototipo operativo, come base per un'arma antiaerea che non fu mai costruita. Le attuali potenze militari proseguono lo sviluppo di tale arma come possibile arma navale per sparare proiettili solidi, non esplosivi, a velocità molto elevate. Un'applicazione futuristica più pacifica e naturale sarebbe il lancio di carichi di materiale dalla superficie della Luna, sfruttando la minore velocità di "satellizzazione" attorno a questo astro, il vuoto che vi regna e la possibilità di generare nello stesso luogo l'elettricità necessaria con pannelli fotovoltaici.
 
-Il dispositivo si basa sulla forza esercitata da un campo magnetico su un conduttore attraverso il quale circola un corrente elettrica. Il campo magnetico $\vec{B}$ è prodotto (legge di Biot-Savart) dal corrente $I$ che circola attraverso due conduttori rettilini e paralleli, i linei $A_1$ e $A_2$, alimentati da un generatore con la polarità indicata nella figura 1. Supponiamo che le rulli siano cilindriche, di radio $R$ e separate da un'asse $L$ tra gli assi. Il circuito elettrico lo chiude, formando un U, un'armatura conduttrice transversale scivolante AT, su cui agisce la forza di impulso magnetico. Questa armatura, nel suo movimento parallelo alle ferrovie, spinge il proiettile o carico che si vuole lanciare.
+Il dispositivo si basa sulla forza che un campo magnetico esercita su un conduttore attraversato da una corrente elettrica. Il campo magnetico $\vec{B}$ è prodotto (legge di Biot-Savart) dalla corrente $I$ che circola in due conduttori rettilinei e paralleli, i binari $A_1$ e $A_2$, alimentati da un generatore con la polarità indicata nella figura 1. Si supporrà che i binari siano cilindrici, con raggio $R$ e separati da una distanza $L$ tra gli assi. Il circuito elettrico viene chiuso, formando una U, da un'armatura conduttrice trasversale scorrevole AT, sulla quale agisce la forza motrice magnetica. Quest'armatura, nel suo movimento parallelo ai binari, spinge il proiettile o il carico che si vuole lanciare.
 
-Conosce l'espressione di campo magnetico creato da un corrente rettilinea e indefinita, ma questa espressione non può essere applicata nel nostro caso per determinare il campo magnetico in un punto dell'armatura transversale, poiché il corrente circola solo per il tratto dei binari tra la fonte di alimentazione e l'armatura stessa (zona a destra di AT nella figura 1).
+Sicuramente conosce l'espressione del campo magnetico creato da una corrente rettilinea e indefinita, ma questa espressione non può essere applicata nel nostro caso per determinare il campo magnetico in un punto dell'armatura trasversale, poiché la corrente circola solo nel tratto dei binari compreso tra la fonte di alimentazione e l'armatura stessa (zona a destra di AT nella figura 1).
 
-Applicando la legge di Biot-Savart, si può dimostrare che il campo magnetico prodotto da un flusso rettilineo finito in un punto $P$ (vedi figura 2) può essere espresso in
+Applicando la legge di Biot-Savart, si può dimostrare che il campo magnetico prodotto da una corrente rettilinea finita in un punto $P$ (vedi la figura 2) può essere espresso nella forma
 
 $$\vec{B} = \frac{\mu_0 I}{4\pi r}(\sin\alpha_1 + \sin\alpha_2)\,\hat{u}_\theta$$
 
-dove $\hat{u}_\theta$ è un vettore unitario normale al piano di figura 2 (regola della scorta) e $\mu_0 = 4\pi \times 10^{-7}\ \text{N/A}^2$ è la permeabilità magnetica del vuoto.
+dove $\hat{u}_\theta$ è un vettore unitario normale al piano della figura 2 (regola della vite) e $\mu_0 = 4\pi \times 10^{-7}\ \text{N/A}^2$ è la permeabilità magnetica del vuoto.
 
-Supponiamo che la lunghezza dei binari attraverso i quali circola il corrente $I$ sia in ogni momento molto maggiore della separazione $L$ tra di loro, e che il campo magnetico all'esterno di un corrente cilindrica coincida con quello di un corrente filiforme lungo l'asse del cilindro.
+Si supponga che la lunghezza dei binari lungo i quali scorre la corrente $I$ sia in ogni istante molto maggiore della separazione $L$ tra essi, e che il campo magnetico all'esterno di una corrente cilindrica coincida con quello di una corrente filiforme lungo l'asse del cilindro.
 
-**a)** Determina il campo magnetico totale, $\vec{B}(y)$, prodotto dal corrente che circola per le due linee in un punto AT situato a una distanza $y$ dall'asse di $A_1$ (figura 3).
+**a)** Determinare il campo magnetico totale, $\vec{B}(y)$, prodotto dalla corrente che circola nei due binari in un punto di AT situato a una distanza $y$ dall'asse di $A_1$ (figura 3).
 
-Per l'armatura trasversale AT circola la stessa corrente $I$, in presenza del campo non uniforme $\vec{B}(y)$. Pertanto, su AT agirà una forza non uniformemente distribuita.
+Attraverso l'armatura trasversale AT circola la stessa corrente $I$, in presenza del campo non uniforme $\vec{B}(y)$. Pertanto, sull'armatura AT agirà una forza distribuita in modo non uniforme.
 
-**b)** Considera un piccolo elemento di corrente in AT, di lunghezza infinitesimale $dy$, situato a una distanza $y$ dall'asse di $A_1$. Determina la forza magnetica $d\vec{F}(y)$ (modulo, direzione e direzione) che agisce su questo elemento di corrente.
+**b)** Si consideri un piccolo elemento di corrente in AT, di lunghezza infinitesimale $dy$, situato a una distanza $y$ dall'asse di $A_1$. Si determini la forza magnetica $d\vec{F}(y)$ (modulo, direzione e verso) che agisce su questo elemento di corrente.
 
 **c)** Determina la forza magnetica netta $\vec{F}$ che agisce su AT.
 
-*Ausili:* Si noti che la lunghezza dell'armatura scivolante non è $L$, ma $L - 2R$. Le seguenti integrali indefiniti possono essere utili:
+*Aiuti:* Si tenga presente che la lunghezza dell'armatura scorrevole non è $L$, bensì $L - 2R$. Potrebbero esserle utili le seguenti integrali indefinite:
 
 $$\int \frac{dy}{y} = \ln y, \qquad \int \frac{dy}{L - y} = -\ln(L - y)$$
 
 ---
 
-Ora facciamo qualche calcolo numerico, per mettere in luce le straordinarie caratteristiche di un dispositivo di questo tipo. In particolare, consideriamo un cannone di binario progettato per lanciare carichi dalla superficie della Luna, con le binarie parallele alla superficie. Il raggio della Luna è $R_L = 1{,}74 \times 10^6\ \text{m}$, e l'accelerazione della gravità sulla sua superficie è $g_L = 1{,}62\ \text{m/s}^2$.
+Ora facciamo alcuni calcoli numerici per mettere in evidenza le caratteristiche straordinarie di un dispositivo di questo tipo. In particolare, considereremo un cannone a rotaia progettato per lanciare carichi dalla superficie della Luna, con le rotaie parallele alla superficie. Il raggio della Luna è $R_L = 1{,}74 \times 10^6\ \text{m}$, e l'accelerazione di gravità sulla sua superficie è $g_L = 1{,}62\ \text{m/s}^2$.
 
-Considera un sistema con $L = 1{,}0\ \text{m}$ e $R = 10\ \text{cm}$, che accelera un carico di massa $m = 200\ \text{kg}$ fino alla velocità di uscita della Luna, con la forza magnetica $F$ agendo lungo una lunghezza di linee $D = 1000\ \text{m}$. Supponi sconsiderate le forze di attrito tra AT e le ferrovie.[^1]
+Si consideri un sistema con $L = 1{,}0\ \text{m}$ e $R = 10\ \text{cm}$, che accelera un carico di massa $m = 200\ \text{kg}$ fino alla velocità di fuga della Luna, con la forza magnetica $F$ che agisce lungo una lunghezza di rotaie $D = 1000\ \text{m}$. Si supponga trascurabile la forza di attrito tra AT e le rotaie.[^1]
 
-**d)** Calcola la velocità di scarico dalla superficie della Luna, $v_L$.
+**d)** Calcola la velocità di fuga dalla superficie della Luna, $v_L$.
 
-**e)** Calcolare l'intensità $I$ del corrente da circolare sulle ferrovie.
+**e)** Calcoli l'intensità $I$ della corrente che deve circolare sui binari.
 
-Avrà ottenuto un'enorme corrente, dell'ordine di un milione di amperi. Tutti i valori delle dimensioni coinvolti in questo dispositivo sono molto grandi, causando numerosi problemi pratici di progettazione. Per esempio, esiste una grande forza di interazione tra i due binari, perché da loro circolano forti correnti antiparalleli. Ciò richiede che il montaggio reale debba avere una grande resistenza meccanica, sopportando grandi sforzi senza deformazioni apprezzabili.
+Si sarà ottenuta una corrente enorme, dell'ordine di un milione di ampere. Tutti i valori delle grandezze coinvolte in questo dispositivo sono molto grandi, il che causa numerosi problemi pratici di progettazione. Ad esempio, esiste una grande forza di interazione tra i due binari, poiché attraverso di essi scorrono intense correnti antiparallele. Ciò impone che il montaggio reale debba avere una grande resistenza meccanica, sostenendo grandi sollecitazioni senza deformazioni apprezzabili.
 
-**f)** Fa' una stima della forza magnetica per unità di lunghezza che agisce sulle ferrovie, nelle vicinanze di AT.
+**f)** Effettui una stima della forza magnetica per unità di lunghezza che agisce sui binari, nelle vicinanze di AT.
 
-Un altro problema pratico è il riscaldamento dei binari per effetto Joule e la conseguente dilatazione termica. Supponiamo che le rail siano di rame, che ha una resistività $\rho = 1{,}7 \times 10^{-8}\ \Omega{\cdot}\text{m}$.
+Un altro problema pratico è il riscaldamento dei binari per effetto Joule e la conseguente dilatazione termica. Si supponga che i binari siano di rame, il quale ha una resistività $\rho = 1{,}7 \times 10^{-8}\ \Omega{\cdot}\text{m}$.
 
-**g)** Calcola la potenza dissipata in forma di calore nella lunghezza effettiva dei due binari, $2D = 2000\ \text{m}$, quando si circola in entrambi i sentieri il corrente $I$. Calcola anche l'energia totale dissipata durante il lancio e confronta con l'energia cinetica della carica lanciata.
+**g)** Calcoli la potenza dissipata sotto forma di calore sulla lunghezza effettiva dei due binari, $2D = 2000\ \text{m}$, quando attraverso entrambi circola la corrente $I$. Calcoli inoltre l'energia totale dissipata durante il lancio e la confronti con l'energia cinetica del carico lanciato.
 
-[^1]: Questa ipotesi non è molto realistica. Proprio uno dei problemi pratici di questo dispositivo è l'abrasione meccanica dei binari, dovuta alla frizione durante il lancio.
+[^1]: Questa ipotesi non è molto realistica. Proprio uno dei problemi pratici di questo dispositivo è l'abrasione meccanica dei binari, dovuta all'attrito durante il lancio.
 
 **Topic:** [[Magnetism]], [[Electromagnetism]], [[Gravitation]]
 **Metodi:** [[Biot-Savart Law (metodo)|Biot-Savart Law]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
@@ -128,53 +128,53 @@ Un altro problema pratico è il riscaldamento dei binari per effetto Joule e la 
 
 <div class="qlang-split" data-lang="en"></div>
 
-The magnetic cannon of the rails
+The rail magnetic cannon
 
-The idea of the rail gun (MSK1/) is due to a French inventor, who patented it in 1919. Germany designed an operational prototype in the last months of World War II, as the basis for an unbuilt anti-aircraft weapon. Current military powers continue to develop as a possible naval weapon to fire solid, non-explosive projectiles at very high speed. A more peaceful and natural futuristic application would be the launch of material charges from the surface of the Moon, taking advantage of the lowest "satellite" speed around this star, the reigning vacuum and the possibility of generating the necessary electricity at the same place with photovoltaic panels.
+The idea of the railgun (*rail gun*) is due to a French inventor, who patented it in 1919. In the final months of World War II, Germany designed an operational prototype as the basis for an anti-aircraft weapon that was never built. Today's military powers are continuing its development as a potential naval weapon for firing solid, non-explosive projectiles at very high speeds. A more peaceful and natural futuristic application would be launching loads of material from the lunar surface, taking advantage of the lower orbital velocity around the Moon, the prevailing vacuum, and the possibility of generating the necessary electricity on site using photovoltaic panels.
 
-The device is based on the force exerted by a magnetic field on a conductor through which an electric current is flowing. The magnetic field $\vec{B}$ is produced (by Biot-Savart's law) by the current $I$ which circulates through two straight and parallel conductors, the $A_1$ and $A_2$ rails, fed by a generator with the polarity indicated in Figure 1. Suppose the rails are cylindrical, $R$ radius and $L$ distance separated between axes. The electrical circuit closes it, forming a U, a sliding transverse conductive armor AT, on which the magnetic driving force acts. This armor, in its parallel motion to the rails, pushes the projectile or load to be thrown.
+The device is based on the force exerted by a magnetic field on a conductor carrying an electric current. The magnetic field $\vec{B}$ is produced (Biot-Savart law) by the current $I$ flowing through two straight, parallel conductors, the rails $A_1$ and $A_2$, which are supplied by a generator with the polarity indicated in Figure 1. We will assume that the rails are cylindrical, with radius $R$, and are separated by a center-to-center distance $L$. The circuit is closed, forming a U-shape, by a sliding transverse conducting armature AT, on which the magnetic driving force acts. This armature, in its motion parallel to the rails, pushes the projectile or load that is to be launched.
 
-You are certainly familiar with the expression of the magnetic field created by a straight and indefinite current, but this expression cannot be applied in our case to determine the magnetic field at a point in the cross armour, since current only circulates along the railroad stretch between the power supply and the armour itself (zone to the right of AT in Figure 1).
+You are probably familiar with the expression for the magnetic field produced by an infinite straight current, but this expression cannot be applied in our case to determine the magnetic field at a point on the transverse armature, since current flows only through the section of the rails between the power supply and the armature itself (the region to the right of AT in Figure 1).
 
-Applying Biot-Savart's Law, it can be shown that the magnetic field produced by a finite straight current at a point $P$ (see Figure 2) can be expressed as
+Applying the Biot-Savart law, it can be shown that the magnetic field produced by a finite straight current at a point $P$ (see Figure 2) can be expressed in the form
 
 $$\vec{B} = \frac{\mu_0 I}{4\pi r}(\sin\alpha_1 + \sin\alpha_2)\,\hat{u}_\theta$$
 
-where $\hat{u}_\theta$ is a normal unit vector to the plane of Figure 2 (cork-out rule) and $\mu_0 = 4\pi \times 10^{-7}\ \text{N/A}^2$ is the magnetic permeability of the vacuum.
+where $\hat{u}_\theta$ is a unit vector normal to the plane of Figure 2 (right-hand rule), and $\mu_0 = 4\pi \times 10^{-7}\ \text{N/A}^2$ is the magnetic permeability of free space.
 
-Suppose that the length of the rails through which the current $I$ circulates is at all times much greater than the $L$ separation between them, and that the magnetic field on the outside of a cylindrical current coincides with that of a filament current along the cylinder axis.
+Suppose that, at all times, the length of the rails through which the current $I$ flows is much greater than the separation $L$ between them, and that the magnetic field outside a cylindrical current is the same as that of a filamentary current along the axis of the cylinder.
 
-**a)** Determine the total magnetic field, $\vec{B}(y)$, produced by the current circulating through the two rails at an AT point located at a distance $y$ from the $A_1$ axis (Figure 3).
+**a)** Determine the total magnetic field, $\vec{B}(y)$, produced by the current flowing through the two rails at a point in AT located at a distance $y$ from the axis of $A_1$ (Figure 3).
 
-The same current $I$ circulates through the AT cross-sectional armour in the presence of the non-uniform field $\vec{B}(y)$. Therefore, over AT will act an unevenly distributed force.
+The same current $I$ flows through the transverse armature AT in the presence of the non-uniform field $\vec{B}(y)$. Therefore, a non-uniformly distributed force will act on AT.
 
-**b)** Consider a small current element in AT, infinitesimal length $dy$, located at a distance $y$ from the $A_1$ axis. Determine the magnetic force $d\vec{F}(y)$ (module, direction and direction) acting on this current element.
+**b)** Consider a small current element in AT, of infinitesimal length $dy$, located at a distance $y$ from the axis of $A_1$. Determine the magnetic force $d\vec{F}(y)$ (magnitude, direction, and sense) acting on this current element.
 
 **c)** Determine the net magnetic force $\vec{F}$ acting on AT.
 
-*Aids:* Please note that the length of the sliding armor is not $L$ but $L - 2R$. The following indefinite integers may be useful:
+*Aids:* Please note that the length of the sliding reinforcement is not $L$, but $L - 2R$. The following indefinite integrals may be useful to you:
 
 $$\int \frac{dy}{y} = \ln y, \qquad \int \frac{dy}{L - y} = -\ln(L - y)$$
 
 ---
 
-Let's now do some numerical calculations, to highlight the extraordinary features of a device of this kind. Specifically, we're going to consider a rails cannon designed to launch charges from the surface of the moon, with the rails parallel to the surface. The radius of the Moon is $R_L = 1{,}74 \times 10^6\ \text{m}$, and the acceleration of gravity on its surface is $g_L = 1{,}62\ \text{m/s}^2$.
+Let us now perform some numerical calculations to demonstrate the extraordinary characteristics of a device of this kind. Specifically, we will consider a railgun designed to launch payloads from the lunar surface, with the rails parallel to the surface. The radius of the Moon is $R_L = 1{,}74 \times 10^6\ \text{m}$, and the acceleration due to gravity at its surface is $g_L = 1{,}62\ \text{m/s}^2$.
 
-Consider a system with $L = 1{,}0\ \text{m}$ and $R = 10\ \text{cm}$, which accelerates a mass charge $m = 200\ \text{kg}$ to the Moon's escape velocity, with the magnetic force $F$ acting along a length of rails $D = 1000\ \text{m}$. Assume the friction forces between AT and the rails are despicable.[^1]
+Consider a system with $L = 1{,}0\ \text{m}$ and $R = 10\ \text{cm}$, which accelerates a load of mass $m = 200\ \text{kg}$ to the Moon's escape velocity, with the magnetic force $F$ acting along a rail length of $D = 1000\ \text{m}$. Assume that the frictional forces between AT and the rails are negligible.[^1]
 
-**d)** Calculate the escape velocity from the surface of the Moon, $v_L$.
+**d)** Calculate the escape velocity from the lunar surface, $v_L$.
 
-**e)** Calculate the current intensity $I$ to be circulated on the rails.
+**e)** Calculate the current intensity $I$ that must flow through the rails.
 
-It will have obtained a huge current, the order of a million amperes. All the magnitude values involved in this device are very large, which causes numerous practical design problems. For example, there is a great force of interaction between the two rails, as intense antiparallel currents circulate through them. This requires that the actual assembly must have a high mechanical strength, withstanding large efforts without appreciable deformities.
+It will have produced an enormous current, on the order of a million amperes. All the values of the quantities involved in this device are very large, which gives rise to numerous practical design problems. For example, there is a large interaction force between the two rails, since intense counterparallel currents flow through them. This means that the actual assembly must have high mechanical strength, being able to withstand large stresses without appreciable deformation.
 
-**f)** Estimate the magnetic force per unit length acting on the rails, in the vicinity of AT.
+**f)** Estimate the magnetic force per unit length acting on the rails in the vicinity of AT.
 
-Another practical problem is the Joule effect heating of the rails and the resulting thermal dilation. Suppose the rails are copper, which has a resistivity $\rho = 1{,}7 \times 10^{-8}\ \Omega{\cdot}\text{m}$.
+Another practical problem is the heating of the rails due to Joule heating and the resulting thermal expansion. Suppose the rails are made of copper, which has a resistivity of $\rho = 1{,}7 \times 10^{-8}\ \Omega{\cdot}\text{m}$.
 
-**g)** Calculate the heat dissipation power at the effective length of the two rails, $2D = 2000\ \text{m}$, when the current $I$ is flowing through both. Also calculate the total energy dissipated during launch and compare it with the kinetic energy of the load.
+**g)** Calculate the power dissipated as heat over the effective length of the two rails, $2D = 2000\ \text{m}$, when the current $I$ flows through both rails. Also calculate the total energy dissipated during the launch and compare it with the kinetic energy of the launched load.
 
-[^1]: This assumption is not very realistic. One of the practical problems of this device is the mechanical abrasion of the rails due to friction during launch.
+[^1]: This assumption is not very realistic. Indeed, one of the practical problems with this device is the mechanical abrasion of the rails caused by friction during launch.
 
 **Topic:** [[Magnetism]], [[Electromagnetism]], [[Gravitation]]
 **Metodi:** [[Biot-Savart Law (metodo)|Biot-Savart Law]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]

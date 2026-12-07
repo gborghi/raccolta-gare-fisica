@@ -233,209 +233,43 @@ Misur
 
 <div class="qlang-split" data-lang="en"></div>
 
-The test is carried out in accordance with the following conditions:
+**a experimental**
 
-The experimental problem
-Determination of the energy gap of a thin layer of
-a diameter of not more than 30 mm
-I. Introduction
-Semiconductors can, in broad terms, be characterised as materials of which:
-Electrical properties are somehow between conductors and
-the insulation. In order to understand the electronic properties of semiconductors, one can
-I'll start with the photoelectric effect, which is a well-known phenomenon. The Effect
-Photoelectric is a quantum electronic phenomenon in which photoelectrons are
-emitted from matter after absorbing sufficient energy from the field
-electromagnetic (i.e. photons). Minimum energy required for the emission of
-electrons from a metal following light irradiation (photoelectron) is called
-Mining work. So only photons with a frequency
-more than one
-The energy efficiency of the
- (
-is the Planck constant) greater than
-They're also capable of extracting photoelectrons.
-Figure 1 is shown. Emission of photoelectrons from a metal sheet: The incident photons must have energy
-The amount of the extraction work is greater than the amount of the extraction work.
-The concept of extractive work in the photoelectric effect is similar to that of the
-The concept of energy gap of a semiconductor material. In solid state physics
-The gap
-is the difference in energy between the maximum valence band and the minimum
-the conduction band of insulators and semiconductors. In semiconductors the
-Figure two. Energy band pattern in a semiconductor.
-1
-Band of
-Driving
-Band not
-filled
-Gangs
-full
-E
-Energy gap between
-The gangs
-Band of
-Valence
+Experimental Problem: Determination of the Energy Gap of a Thin Semiconductor Material Layer I. Introduction Semiconductors can, broadly speaking, be characterized as materials whose electrical properties lie to some extent between those of conductors and those of insulators. To understand the electronic properties of semiconductors, one can start with the photoelectric effect, which is a well-known phenomenon. The photoelectric effect is a quantum electronic phenomenon in which photoelectrons are emitted from matter following the absorption of sufficient energy from the electromagnetic field (i.e., photons). The minimum energy required to emit electrons from a metal upon illumination (photoelectron) is called the work function. Thus, only photons with a frequency greater than a characteristic threshold—that is, with energy ( is Planck's constant) greater than the material's work function—are capable of ejecting photoelectrons. Figure 1. Emission of photoelectrons from a metal plate: The incident photons must have energy greater than the material's work function. In fact, the concept of work function in the photoelectric effect is similar to the concept of the energy gap of a semiconductor material. In solid-state physics, the gap is the energy difference between the top of the valence band and the bottom of the conduction band in insulators and semiconductors. In semiconductors, Figure 2. Schematic of the energy bands in a semiconductor. 1 Conduction band Unfilled band Filled bands E Energy gap between the bands Valence band
 
-The valence band is completely filled with electrons while the conduction band is
-The electrons can be moved from the valence band to the valence band.
-conduction if they purchase sufficient energy (at least equal to the energy gap).
-The conductivity of the semiconductor is highly dependent on its energy gap. Si
-can control or modify the gap in a material by controlling the composition of
-the use of certain semiconductor alloys. Recently it has been shown that you can change the gap
-by modifying the nanostructure of the semiconductor. In this experiment we will get the
-energy gap of a thin-layer semiconductor containing chains of
-The test chemical shall be used to determine the concentration of the chemical compounds in the test chemical. For
-To measure the gap, we study the properties of transparent layers using their spectrum of
-the optical transmission. In general terms, the absorption spectrum shows a sharp
-Increases when the incident photon energy reaches the gap energy.
-II. The following information shall be provided:
-On the table you 'll find the following items:
-1. A large white box containing a spectrometer with a lamp
-the name of the product;
-2. A small box containing a sample, a window, a sample holder,
-a lattice, and a photoresist.
-3. a multimeter;
-4. a calculator;
-5. a rack;
-6. a screen with a hole in the centre;
-7. Some labels.
-The spectrometer contains a goniometer with a precision of 5'. The halogen lamp
-It serves as a radiation source and is installed on the fixed arm of the spectrometer.
-(For more details see the "Description of equipment" in this section)
-the file).
-The small box contains the following components:
-1. A window-shaped window with two windows: in one a window covered with
-One layer of Fe2O3 and an uncovered window is installed in the other.
-2. A photoresistant mounted on its support, which acts as a detector of
-- The light.
-3. A diffraction lattice for transmission (600 lines/mm).
-2
-Note: Do not touch the optical surface of any of these components
+The valence band is completely filled with electrons, while the conduction band is empty; however, electrons can pass from the valence band to the conduction band if they acquire sufficient energy (at least equal to the energy gap). The conductivity of a semiconductor depends strongly on its energy gap. The gap of a material can be controlled or modified by controlling the composition of certain semiconductor alloys. Recently, it has been shown that the gap can be changed by modifying the nanostructure of the semiconductor. In this experiment, we will obtain the energy gap of a thin-film semiconductor containing chains of iron sesquioxide (Fe2O3) nanoparticles using an optical technique. To measure the gap, we study the properties of transparent layers using their optical transmission spectrum. In general terms, the absorption spectrum shows a sharp increase when the energy of the incident photons reaches the energy of the gap. II. Experimental Setup On the table, you will find the following items: 1. A large white box containing a spectrometer with a halogen lamp; 2. A small box containing a sample, a glass slide, a sample holder, a grating, and a photoresistor. 3. A multimeter; 4. A calculator; 5. A ruler; 6. A screen with a hole in its center; 7. Some labels. The spectrometer contains a goniometer with an accuracy of 5'. The halogen lamp serves as the radiation source and is mounted on the fixed arm of the spectrometer (for detailed information, see the "Description of the Equipment" in this booklet). The small box contains the following components: 1. A sample holder with two windows: one window holds a glass slide coated with a layer of Fe2O3, and the other holds an uncoated glass slide. 2. A photoresistor mounted on its support, which acts as a light detector. 3. A transmission diffraction grating (600 lines/mm). 2 Note: Do not touch the optical surface of any of these components.
 
-In the Fig. 3 you see a general scheme of the experiment:
-Figure 3 is shown. General scheme of the experimental apparatus.
-III. Theory
-To achieve the thin layer transmission according to the wavelength
-, the following formula may be used:
- (1)
-Where
-e
-are, respectively, the intensity of the light transmitted by the window
-The glass is covered with a thin layer and the glass is not covered. The value of
-I can be measured using a light detector, such as a photoresistant. In
-The electrical resistance decreases when the light intensity
-Incident is increasing. So the value of I can be determined by the ratio
-as follows:
-(2)
-where R is the electrical resistance of the photoresistance and C is a coefficient that depends on
-da . The spectrometer's transmitting mesh differs in different wavelengths
-I'm going to go to different angles. So, to study the variations of T as a function of
-That 's enough .
-change the angle (
-) between the arm where photoresistance is present and the optical axis, defined
-For example, the direction of the beam of light that hits the lattice, see Figure 4.
-Taking into account the fundamental equation for diffraction from a lattice:
- (3)
-You can get the angle.
-which corresponds to a particular value of
-:
- è un
-the whole number representing the order of diffraction,
-is the lattice step, and
- è
-the angle the normal to the surface of the lattice forms with the optical axis. (Fig. 4). In
-This experiment is about trying to put the lattice perpendicular to the axis.
-This is the same as the optical result, which is 0 = 0, but since this result cannot be obtained exactly
-We will assess the error in point 1.
-3
-Ohmeth
-Max, what's the matter? range of 200 MΩ)
-Photoresistance
-Other, of a kind used for the manufacture of goods
-600 lines/mm
-Lamped
-Other, of a width of not more than 30 mm
+In Fig. 3, a general schematic of the experiment is shown: Figure 3. General schematic of the experimental apparatus. III. Theory To obtain the transmission of the thin layer as a function of wavelength, the following formula can be used: (1) where and are, respectively, the intensity of the light transmitted by the slide coated with the thin layer and that transmitted by the uncoated slide. The value of I can be measured using a light detector, such as a photoresistor. In a photoresistor, the electrical resistance decreases when the intensity of the incident light increases. Then the value of I can be determined from the following relation: (2) where R is the electrical resistance of the photoresistor and C is a coefficient that depends on . The transmission grating of the spectrometer diffracts different wavelengths at different angles. Therefore, to study the variations of T as a function of , it is sufficient to change the angle ( ) between the arm containing the photoresistor and the optical axis, defined as the direction of the light beam incident on the grating—see Figure 4. Taking into account the fundamental equation for diffraction by a grating: (3) one can derive the angle corresponding to a particular value of : is an integer representing the diffraction order, is the grating spacing, and is the angle that the normal to the grating surface makes with the optical axis (Fig. 4). In this experiment, one should try to position the grating perpendicular to the optical axis, i.e., 0 = 0; however, since this result cannot be achieved with perfect precision, in point 1-e we will assess the error made. 3 Ohmmeter (Max. range 200 MΩ) Photoresistor Grating 600 lines/mm Lamp Diffusing glass
 
-The
-The entrance
-Sample
-e
-Other instruments
-The objective
-Optical axis
+Entry aperture, sample and goniometer, objective, optical axis
 
-Figure 4 is shown. Definition of the angles that appear in the equation (3).
-It has been experimentally shown that, by photon energies of little
-The following ratio is used for energy gaps:
-(4)
-Where
-So the absorption coefficient of the thin layer, A is a constant that
-depends on the material of which the layer is made, and
-is a constant determined by the
-the absorption mechanism of the material and the layer structure. La
-The transmission is linked to the value of
-through the well-known absorption formula:
- (5)
-Where
-It's the thickness of the layer.
-IV. The procedure
-0. The equipment you use and the box containing the components bring
-numbers. Write on the answer sheets, in the appropriate spaces,
-the number
-the equipment and the box
-1. Regulation and Measures:
+Figure 4. Definition of the angles appearing in equation (3). It has been demonstrated experimentally that, for photon energies slightly greater than the energy gap, the following relation holds: (4), where is the absorption coefficient of the thin layer, A is a constant that depends on the material of which the layer is made, and is a constant determined by the material's absorption mechanism and by the structure of the layer. The transmission is related to the value of through the well-known absorption formula: (5), where is the thickness of the layer. IV. Procedure 0. The equipment you use and the box containing the components bear numbers. On the answer sheets, in the designated spaces, write the number of the equipment and the number of the box. 1. Adjustment and Measurements:
 
 1-a
 
-Check the nodium scale on your goniometer and transcribe the
-Maximum accuracy (
-).
-0.1 pt
-Note: on request, a magnifying glass may be provided.
-Stage one
-First, turn on the halogen lamp to heat it. It's better not to turn it off during
-The whole experiment. Since the halogen lamp is getting very hot, be careful with the
-Don't touch her.
-Adjust the position of the lamp along the fixed arm so that
-a beam of light as parallel as possible (lamp at the bottom of the tube).
-4
-$\theta o$
-Other, of a kind used for the manufacture of goods
-$\theta o$
-$\theta'$
-Optical axis
+Check the vernier scale of your goniometer and record the maximum precision ( ). 0.1 pt Note: on request, a magnifying glass can be provided. Phase 1: At the beginning, switch on the halogen lamp to warm it up. It is better not to turn it off throughout the experiment. Since the halogen lamp gets quite hot, be careful not to touch it. Adjust the position of the lamp along the fixed arm so as to obtain a light beam that is as parallel as possible (lamp at the end of the tube). 4 $\theta o$ Reticle $\theta o$ $\theta'$ Optical Axis
 
-Now you do a rough zero adjustment of the goniometer without using the
-The photoresistance. Unlock the rotating arm with the screw 18 (under the arm) and align to
-The eye rotates the arm with the optical axis. Now block the rotating arm with the screw.
-18. Unlock the nonium with the screw 9 and rotate the lattice support to zero
-I'm not sure. Now block the nodium with the 9th screw and use the nodium end-regular screw.
-(Wheel 10) to place exactly zero on the nodium scale.
-Put the lattice in its support. Rotate the support of the lattice until the
-The diffraction lattice is almost perpendicular to the optical axis. Put the screen on .
-with the hole in front of the light source and set the hole so that a beam of light
-It's on the lattice. Rotate the lattice carefully until the reflected beam falls
-The beam of reflected light coincides with that incident. Now block the
-support of the lattice by tightening the screw 12.
-1-b
+Now perform a coarse zero adjustment of the goniometer without using the photoresistor. Unlock the swivel arm with screw 18 (under the arm) and align the swivel arm with the optical axis by eye. Now lock the swivel arm with screw 18. Unlock the vernier with screw 9 and rotate the grating holder until the vernier reads zero. Now lock the vernier with screw 9 and use the vernier fine-adjustment screw (screw 10) to position the zero exactly on the vernier scale. Place the grating in its holder. Rotate the grating support until the diffraction grating is roughly perpendicular to the optical axis. Place the screen with the hole in front of the light source and position the hole so that a beam of light falls on the grating. Carefully rotate the grating until the reflected beam falls on the hole; then the reflected beam coincides with the incident beam. Now lock the grating holder by tightening screw 12. 1-b
 
 Measurement
 
 <!--fig:start-->
-The manufacturer shall ensure that the manufacturer is able to provide the manufacturer with the necessary information.
+**p.1** — Emission of photoelectrons from a metal plate
 ![[_attachments/Question-Green-it/Question-Green-it_p1_f1.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-The energy bands in a semiconductor
+**p.1** — Energy bands in a semiconductor
 ![[_attachments/Question-Green-it/Question-Green-it_p1_f2.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-The test shall be carried out in accordance with the following conditions:
+**p.3** — General Schematic of the Experimental Apparatus
 ![[_attachments/Question-Green-it/Question-Green-it_p3_f3.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-The following equation is used:
+**p.4** — Definition of angles in the equation
 ![[_attachments/Question-Green-it/Question-Green-it_p4_f4.png]]
 <!--fig:end-->
 

@@ -10,6 +10,17 @@ pdf: gare di altri paesi/India/biologia/INBO2024-Question-en.pdf
 generator: llm-retranscribed
 tags:
   - kg/prova
+  - topic/kinetic-theory
+  - topic/newtonian-mechanics
+  - topic/fluid-mechanics
+  - topic/thermodynamics
+  - topic/modern-quantum-physics
+  - topic/geometric-optics
+  - topic/electrostatics
+  - topic/gravitation
+  - topic/conservation-of-energy
+  - topic/oscillations-e-waves
+  - topic/order-of-magnitude-estimation
 fuori_corpus: 'true'
 fuori_corpus_motivo: non-fisica (biologia)
 title: India 2024 · INBO

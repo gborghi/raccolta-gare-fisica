@@ -5,8 +5,6 @@ concept_id: method_graph_linearization
 tags:
   - graph/method
 ---
-<img class="concept-icon" src="../static/concept-icons/graph-linearization-metodo.svg" alt="" loading="lazy">
-
 
 
 *Method* — **968** problemi/quesiti.

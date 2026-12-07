@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="ASOE 2007 — Quesito 1" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/projectile"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="ASOE 2007 — Quesito 1" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/projectile,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -24,11 +24,19 @@ A girl throws a teddy bear straight up. Consider the motion of the bear only
 after it has left the girl’s hand but before it touches the ground, and assume that
 forces exerted by the air are negligible. For these conditions, the force(s)
 acting on the bear is (are):
-- **A.** a downward force of gravity along with a steadily decreasing upward force.
-- **B.** a steadily decreasing upward force from the moment it leaves the girl’s hand until it reaches its highest point; on the way down there is a steadily increasing downward force of gravity as the bear gets closer to the earth.
-- **C.** an almost constant downward force of gravity along with an upward force that steadily decreases until the bear reaches its highest point; on the way down there is only a constant downward force of gravity.
-- **D.** an almost constant downward force of gravity only.
-- **E.** none of the above. The bear falls back to the ground because of its natural tendency to rest on the surface of the earth.
+(A) a downward force of gravity along with a steadily decreasing
+upward force.
+(B) a steadily decreasing upward force from the moment it leaves the
+girl’s hand until it reaches its highest point; on the way down there
+is a steadily increasing downward force of gravity as the bear gets
+closer to the earth.
+
+(C) an almost constant downward force of gravity along with an upward force that steadily
+decreases until the bear reaches its highest point; on the way down there is only a
+constant downward force of gravity.
+(D) an almost constant downward force of gravity only.
+(E) none of the above. The bear falls back to the ground because of its natural tendency to
+rest on the surface of the earth.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -39,15 +47,17 @@ acting on the bear is (are):
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 1.
-Una ragazza lancia un orso da peluche dritto in su. Considerate solo il movimento dell'orso
-dopo aver lasciato la mano della ragazza, ma prima di toccare il terreno, e supponiamo che
-Le forze esercitate dall'aria sono trascurabili. Per queste condizioni, la forza
-agiscono sull'orso è (sono):
-- **A.** una forza gravitazionale in discesa con una forza gravitazionale in continua diminuzione forza verso l'alto.
-- **B.** una forza ascendente che diminuisce costantemente dal momento in cui lascia il La mano della ragazza finché non raggiunge il punto più alto; è una forza di gravità che aumenta costantemente verso il basso mentre l'orso si più vicino alla terra.
-- **C.** una forza gravitazionale in discesa quasi costante insieme ad una forza ascendente che diminuisce fino a quando l'orso raggiunge il suo punto più alto; sulla strada verso il basso c'è solo un forza di gravità costante verso il basso. D) una forza gravitazionale in discesa quasi costante.
-- **E.** nessuna delle disposizioni di cui sopra. L'orso cade di nuovo a terra a causa della sua naturale tendenza a riposo sulla superficie della terra.
+Domanda 1. Una ragazza lancia in alto un orsacchiotto di peluche. Si consideri il moto dell'orsacchiotto solo dopo che ha lasciato la mano della ragazza ma prima che tocchi terra, e si assuma che le forze esercitate dall'aria siano trascurabili. In queste condizioni, la forza (le forze) che agisce (agiscono) sull'orsacchiotto è (sono):
+(A) una forza di gravità diretta verso il basso insieme a un... in costante diminuzione
+Forza verso l'alto.
+(B) una forza verso l'alto in costante diminuzione dal momento in cui lascia il
+la mano della ragazza finché non raggiunge il punto più alto; durante la discesa, man mano che l'orso si avvicina alla Terra, agisce una forza di gravità discendente che aumenta costantemente.
+
+(C) una forza di gravità diretta verso il basso, quasi costante, insieme a una forza diretta verso l'alto che costantemente
+Diminuisce finché l'orso non raggiunge il suo punto più alto; durante la discesa, agisce soltanto una forza di gravità costante rivolta verso il basso.
+(D) Solo una forza di gravità diretta verso il basso, quasi costante.
+(E) nessuna delle precedenti. L'orso ricade a terra a causa della sua tendenza naturale a
+Riposare sulla superficie della Terra.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -57,7 +67,7 @@ agiscono sull'orso è (sono):
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="ASOE 2007 — Quesito 2" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="ASOE 2007 — Quesito 2" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -68,11 +78,18 @@ A school bus breaks down and receives a push back to the garage from a small com
 shown in the diagram.
 
 While the car, still pushing the bus, is speeding up to get up to cruising speed:
-- **A.** the amount of force with which the car pushes against the bus is equal to that with which the bus pushes back against the car.
-- **B.** the amount of force with which the car pushes against the bus is smaller than that with which the bus pushes back against the car.
-- **C.** the amount of force with which the car pushes against the bus is greater than that with which the bus pushes back against the car.
-- **D.** the car’s engine is running so the car pushes against the bus, but the bus’s engine is not running so the bus can’t push back against the car. The bus is pushed forward simply because it is in the way of the car.
-- **E.** neither the car nor the bus exert any force on the other. The bus is pushed forward simply because it is in the way of the car. Australian Science Olympiads
+(A) the amount of force with which the car pushes against the bus is equal to that with
+which the bus pushes back against the car.
+(B) the amount of force with which the car pushes against the bus is smaller than that with
+which the bus pushes back against the car.
+(C) the amount of force with which the car pushes against the bus is greater than that with
+which the bus pushes back against the car.
+(D) the car’s engine is running so the car pushes against the bus, but the bus’s engine is not
+running so the bus can’t push back against the car. The bus is pushed forward simply
+because it is in the way of the car.
+(E) neither the car nor the bus exert any force on the other. The bus is pushed forward
+ simply because it is in the way of the car.
+Australian Science Olympiads
 
 2007 Physics National Qualifying Examination
 
@@ -87,17 +104,21 @@ Page 3
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 2.
-Un autobus scolastico si rompe e riceve un respiro al garage da una piccola auto compatta come
-il diagramma.
+Domanda 2. Un autobus scolastico si guasta e viene spinto all'indietro verso il garage da un'autovettura compatta di piccole dimensioni, come mostrato nel diagramma.
 
-Mentre l'auto, che spinge ancora l'autobus, si sta accelerando per raggiungere la velocità di crociera:
-- **A.** la forza con cui l'auto spinge contro l'autobus è pari a quella con cui che l'autobus spinge indietro contro l'auto. b) la forza con cui l'auto spinge contro l'autobus è inferiore a quella con cui che l'autobus spinge indietro contro l'auto.
-- **C.** la forza con cui l'auto spinge contro l'autobus è superiore a quella con cui che l'autobus spinge indietro contro l'auto.
-- **D.** il motore dell'automobile è in funzione, quindi l'automobile spinge contro l'autobus, ma il motore dell'autobus non è Correrà così che l'autobus non possa spingere contro l'auto. L'autobus viene spinto avanti semplicemente Perche' sta in mezzo alla macchina.
-- **E.** né l'auto né l'autobus esercitano alcuna forza l'uno sull'altro. L' autobus è spinto in avanti . semplicemente perché è in mezzo all'auto. Olimpiadi scientifici australiani
+Mentre l'auto, che continua a spingere l'autobus, sta accelerando per raggiungere la velocità di crociera:
+(A) la quantità di forza con cui l'auto spinge contro l'autobus è uguale a quella con
+che l'autobus spinge all'indietro contro l'auto.
+(B) la quantità di forza con cui l'auto spinge contro l'autobus è minore di quella con
+che l'autobus respinge contro l'auto.
+(C) la quantità di forza con cui l'auto spinge contro l'autobus è maggiore di quella con
+che l'autobus respinge contro l'auto.
+(D) Il motore dell'auto è acceso, quindi l'auto spinge contro l'autobus, ma il motore dell'autobus non è acceso.
+Si muove in modo che l'autobus non possa spingere all'indietro contro l'auto. L'autobus viene spinto in avanti semplicemente perché intralcia l'auto.
+(E) Né l'auto né l'autobus esercitano alcuna forza l'uno sull'altro. L'autobus viene spinto in avanti.
+Semplicemente perché intralcia la strada dell'auto. Olimpiadi australiane di scienze
 
-2007 Fisica esame nazionale di qualifica
+Esame nazionale di qualificazione di fisica 2007
 
 Pagina 3
 
@@ -109,7 +130,7 @@ Pagina 3
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="ASOE 2007 — Quesito 3" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="ASOE 2007 — Quesito 3" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -120,11 +141,17 @@ A school bus breaks down and receives a push back to the garage from a small com
 shown in the diagram.
 
 After the car reaches the constant cruising speed at which the driver wishes to push the bus;
-- **A.** the amount of force with which the car pushes against the bus is equal to that with which the bus pushes back against the car.
-- **B.** the amount of force with which the car pushes against the bus is less than that with which the bus pushes back against the car.
-- **C.** the amount of force with which the car pushes against the bus is greater than that with which the bus pushes back against the car.
-- **D.** the car’s engine is running so the car pushes against the bus, but the bus’s engine is not running so the bus can’t push back against the car. The bus is pushed forward simply because it is in the way of the car.
-- **E.** neither the car nor the bus exert any force on the other. The bus is pushed forward simply because it is in the way of the car.
+(A) the amount of force with which the car pushes against the bus is equal to that with
+which the bus pushes back against the car.
+(B) the amount of force with which the car pushes against the bus is less than that with
+which the bus pushes back against the car.
+(C) the amount of force with which the car pushes against the bus is greater than that with
+which the bus pushes back against the car.
+(D) the car’s engine is running so the car pushes against the bus, but the bus’s engine is not
+running so the bus can’t push back against the car. The bus is pushed forward simply
+because it is in the way of the car.
+(E) neither the car nor the bus exert any force on the other. The bus is pushed forward
+simply because it is in the way of the car.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -135,15 +162,19 @@ After the car reaches the constant cruising speed at which the driver wishes to 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 3.
-Un autobus scolastico si rompe e riceve un respiro al garage da una piccola auto compatta come
-il diagramma.
+Domanda 3. Un autobus scolastico si guasta e viene spinto indietro verso il garage da un'auto compatta di piccole dimensioni, come mostrato nel diagramma.
 
-Dopo che l'auto raggiunge la velocità di crociera costante a cui il conducente desidera spingere l'autobus;
-- **A.** la forza con cui l'auto spinge contro l'autobus è pari a quella con cui che l'autobus spinge indietro contro l'auto. b) la forza con cui l'auto spinge contro l'autobus è inferiore a quella con cui che l'autobus spinge indietro contro l'auto.
-- **C.** la forza con cui l'auto spinge contro l'autobus è superiore a quella con cui che l'autobus spinge indietro contro l'auto.
-- **D.** il motore dell'automobile è in funzione, quindi l'automobile spinge contro l'autobus, ma il motore dell'autobus non è Correrà così che l'autobus non possa spingere contro l'auto. L'autobus viene spinto avanti semplicemente Perche' sta in mezzo alla macchina.
-- **E.** né l'auto né l'autobus esercitano alcuna forza l'uno sull'altro. L' autobus è spinto in avanti semplicemente perché è in mezzo all'auto.
+Dopo che l'auto ha raggiunto la velocità di crociera costante a cui il conducente desidera spingere l'autobus;
+(A) la quantità di forza con cui l'auto spinge contro l'autobus è uguale a quella con
+che l'autobus spinge all'indietro contro l'auto.
+(B) la quantità di forza con cui l'auto spinge contro l'autobus è inferiore a quella con
+che l'autobus respinge contro l'auto.
+(C) la quantità di forza con cui l'auto spinge contro l'autobus è maggiore di quella con
+che l'autobus spinge all'indietro contro l'auto.
+(D) Il motore dell'auto è acceso, quindi l'auto spinge contro l'autobus, ma il motore dell'autobus non è acceso.
+Si muove in modo che l'autobus non possa spingere all'indietro contro l'auto. L'autobus viene spinto in avanti semplicemente perché intralcia l'auto.
+(E) Né l'auto né l'autobus esercitano alcuna forza l'uno sull'altro. L'autobus viene spinto in avanti.
+Semplicemente perché intralcia il passaggio dell'auto.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -153,7 +184,7 @@ Dopo che l'auto raggiunge la velocità di crociera costante a cui il conducente 
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="ASOE 2007 — Quesito 4" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="ASOE 2007 — Quesito 4" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,topic/conservation-of-momentum,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -196,10 +227,11 @@ l'impatto.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ywv97RkpiROdmWsTM-ERDdrWTlexyUO2/view)
+**Risposta:** **C**
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="ASOE 2007 — Quesito 5" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="ASOE 2007 — Quesito 5" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -231,19 +263,16 @@ Page 4
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda numero 5.
-Una donna sta in piedi su una serie di scale del bagno, misurando il suo peso, in un ascensore. Il suo peso
-come mostrato sulle scale è W prima che l'ascensore inizi a muoversi. Preme il pulsante in basso. Come il
-l'ascensore inizia a scendere, il peso mostrato sulle scale è:
+Domanda 5. Una donna si trova in piedi su una bilancia da bagno per misurare il proprio peso, all'interno di un ascensore. Il peso indicato dalla bilancia è W prima che l'ascensore inizi a muoversi. Preme il pulsante per scendere. Quando l'ascensore inizia a scendere, il peso indicato dalla bilancia è:
 
 - **A.** Più di W
-- **B.** Equa a W
-- **C.** Menore di W
-- **D.** Non si può dire senza sapere la velocità con cui si muove l'ascensore
-- **E.** Non si può dire senza sapere l'accelerazione dell'ascensore
-Olimpiadi australiani di scienza
+- **B.** Uguale a W
+- **C.** Minore di W
+- **D.** Non puoi saperlo senza conoscere la velocità con cui si muove l'ascensore.
+- **E.** Non puoi saperlo senza conoscere l'accelerazione dell'ascensore
+Olimpiadi Australiane di Scienze
 
-2007 Fisica esame nazionale di qualifica
+Esame nazionale di qualificazione di fisica 2007
 
 Pagina 4
 
@@ -252,10 +281,11 @@ Pagina 4
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ywv97RkpiROdmWsTM-ERDdrWTlexyUO2/view)
+**Risposta:** **C**
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="ASOE 2007 — Quesito 6" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="ASOE 2007 — Quesito 6" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -281,16 +311,13 @@ the lift is moving down at a constant speed, the weight shown on the scales is:
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 6.
-Una donna sta in piedi su una serie di scale del bagno, misurando il suo peso, in un ascensore. Il suo peso
-come mostrato sulle scale è W prima che l'ascensore inizi a muoversi. Preme il pulsante in basso. Quando
-se l'ascensore si sta muovendo a velocità costante, il peso indicato sulle scale è:
+Domanda 6. Una donna è in piedi su una bilancia da bagno e sta misurando il proprio peso all'interno di un ascensore. Il peso indicato dalla bilancia è W prima che l'ascensore inizi a muoversi. Preme il pulsante per scendere. Quando l'ascensore si muove verso il basso a velocità costante, il peso indicato dalla bilancia è:
 
 - **A.** Più di W
-- **B.** Equa a W
-- **C.** Menore di W
-- **D.** Non si può dire senza sapere la velocità con cui si muove l'ascensore
-- **E.** Non si può dire senza sapere l'accelerazione dell'ascensore
+- **B.** Uguale a W
+- **C.** Minore di W
+- **D.** Non puoi saperlo senza conoscere la velocità con cui si muove l'ascensore.
+- **E.** Non puoi saperlo senza conoscere l'accelerazione dell'ascensore
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -300,7 +327,7 @@ se l'ascensore si sta muovendo a velocità costante, il peso indicato sulle scal
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="ASOE 2007 — Quesito 7" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/ball,object/rope-string"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="ASOE 2007 — Quesito 7" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/ball,object/rope-string,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -323,22 +350,15 @@ Which of the above forces is (are) acting on the ball?
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Ball (object)|Ball]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Ball (object)|Ball]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ywv97RkpiROdmWsTM-ERDdrWTlexyUO2/view)
 **Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 7.
-Un ragazzo sta svingendo una palla attaccata a una corda in un cerchio orizzontale con velocità costante.
-Considerate le seguenti forze:
-I. una forza gravitazionale verso il basso
-II. una forza diretta verso il ragazzo al centro del cerchio
-III. Il una forza nella direzione del movimento della palla
-IV. una forza diretta verso l'esterno lontano dal ragazzo al centro del cerchio
-Quale delle forze sopra indicate agisce sulla palla?
-- **A** Solo io.
+Domanda 7. Un ragazzo fa oscillare una palla legata a uno spago descrivendo un cerchio orizzontale a velocità costante. Si considerino le seguenti forze: I. una forza gravitazionale verso il basso; II. una forza diretta verso il ragazzo, al centro del cerchio; III. una forza nella direzione del moto della palla; IV. una forza diretta verso l'esterno, allontanandosi dal ragazzo, al centro del cerchio. Quale/i delle forze sopra elencate agisce/agiscono sulla palla?
+- **A.** Solo io.
 - **B.** I e II.
 - **C.** I e III.
 - **D.** I, II e III.
@@ -347,12 +367,13 @@ Quale delle forze sopra indicate agisce sulla palla?
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Ball (object)|Ball]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Ball (object)|Ball]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ywv97RkpiROdmWsTM-ERDdrWTlexyUO2/view)
+**Risposta:** **B**
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="ASOE 2007 — Quesito 8" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/ball,object/rope-string"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="ASOE 2007 — Quesito 8" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/ball,object/rope-string,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -380,40 +401,33 @@ Page 5
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Ball (object)|Ball]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Ball (object)|Ball]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ywv97RkpiROdmWsTM-ERDdrWTlexyUO2/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 8.
-Un ragazzo sta svingendo una palla attaccata a una corda in un cerchio orizzontale con velocità costante.
-Considerate le seguenti forze:
-I. una forza gravitazionale verso il basso
-II. una forza diretta verso il ragazzo al centro del cerchio
-III. Il una forza nella direzione del movimento della palla
-IV. una forza diretta verso l'esterno lontano dal ragazzo al centro del cerchio
-Quale delle forze sopra ha effetto sulla palla?
+Domanda 8. Un ragazzo fa roteare una palla legata a uno spago descrivendo un cerchio orizzontale a velocità costante. Si considerino le seguenti forze: I. una forza gravitazionale verso il basso; II. una forza diretta verso il ragazzo, al centro del cerchio; III. una forza nella direzione del moto della palla; IV. una forza diretta verso l'esterno, allontanandosi dal ragazzo, al centro del cerchio. Quale delle forze sopra elencate compie lavoro sulla palla?
 - **A.** I e II.
-- solo **B.** II.
+- **B.** Solo il II.
 - **C.** I, II e III.
 - **D.** I, III e IV.
-Nessuna di queste forze funziona sulla palla.
-Olimpiadi australiani di scienza
+- **E.** Nessuna di queste forze compie lavoro sulla palla.
+Olimpiadi Australiane di Scienze
 
-2007 Fisica esame nazionale di qualifica
+Esame nazionale di qualificazione di fisica 2007
 
 Pagina 5
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Ball (object)|Ball]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Ball (object)|Ball]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ywv97RkpiROdmWsTM-ERDdrWTlexyUO2/view)
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="ASOE 2007 — Quesito 9" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="ASOE 2007 — Quesito 9" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -442,12 +456,7 @@ $\text{kg}^2\cdot\text{m}^2\cdot\text{C}^{-4}$
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 9.
-La velocità della luce al vuoto, $c$, dipende da due costanti fondamentali, la permeabilità di
-spazio, $\mu_o$, e la permissività dello spazio libero, $\varepsilon_o$. La velocità della luce è data da
-$c = \dfrac{1}{\sqrt{\mu_o \varepsilon_o}}$. Il
-le unità di $\varepsilon_o$ sono $\text{N}^{-1}\cdot\text{C}^2\cdot\text{m}^{-2}$.
-Le unità per $\mu_o$ sono:
+Domanda 9. La velocità della luce nel vuoto, $c$, dipende da due costanti fondamentali: la permeabilità del vuoto, $\mu_o$, e la permittività del vuoto, $\varepsilon_o$. La velocità della luce è data da $c = \dfrac{1}{\sqrt{\mu_o \varepsilon_o}}$. Le unità di $\varepsilon_o$ sono $\text{N}^{-1}\cdot\text{C}^2\cdot\text{m}^{-2}$. Le unità di $\mu_o$ sono:
 - **A.** $\text{kg}^{-1}\text{m}^{-1}\text{C}^2$
 - **B.** $\text{kg}\cdot\text{m}\cdot\text{C}^{-2}$
 - **C.** $\text{kg}\cdot\text{m}\cdot\text{s}^{-4}\cdot\text{C}^{-2}$
@@ -460,10 +469,11 @@ $\text{kg}^2\cdot\text{m}^2\cdot\text{C}^{-4}$
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1ywv97RkpiROdmWsTM-ERDdrWTlexyUO2/view)
+**Risposta:** **B**
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="ASOE 2007 — Quesito 10" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/capacitor,object/point-charge"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="ASOE 2007 — Quesito 10" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/capacitor,object/point-charge,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -513,49 +523,39 @@ The marks for each question part are given, each question is worth a total of 10
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 10.
-Alcune fabbriche usano precipitatori di polvere nelle loro cheminate per rimuovere gli inquinanti dell'aria. In una di queste
-precipitatore un paio di piastre è collocato nella camina quadrata con una differenza potenziale di 2 kV
-tra di loro come mostrato.
+Domanda 10. Alcune fabbriche utilizzano precipitatori di polveri nei propri camini per rimuovere gli inquinanti presenti nell'aria. In uno di tali precipitatori, una coppia di piastre è collocata all'interno del camino quadrato, con una differenza di potenziale di 2 kV tra le due piastre, come mostrato.
 
-Considera una particella con una piccola carica negativa a riposo in una delle tre posizioni, A, O e B,
-segnalato sul diagramma. La particella:
-- **A.** hanno la maggiore energia potenziale a A.
-- **B.** hanno la maggiore energia potenziale a B.
-- **C.** hanno la maggiore energia potenziale a O
-- **D.** hanno la stessa energia potenziale a A e B
-- **E.** hanno la stessa energia potenziale a A, B e O.
+Si consideri una particella con una piccola carica negativa, in quiete in una delle tre posizioni, A, O e B, indicate nel diagramma. La particella:
+- **A.** hanno la massima energia potenziale in A.
+- **B.** ha la massima energia potenziale in B.
+- **C.** ha la massima energia potenziale in O
+- **D.** hanno la stessa energia potenziale in A e in B
+- **E.** hanno la stessa energia potenziale in A, B e O.
 
-2 kV
-O
-B
-A
-Olimpiadi australiani di scienza
+2 kV O B A Olimpiadi Australiane di Scienze
 
-2007 Fisica esame nazionale di qualifica
+Esame nazionale di qualificazione di fisica 2007
 
 Pagina 6
 
 SEZIONE B
 
-Risposte scritte
-Prova a fare solo 4 domande. Solo 4 domande saranno contrassegnate.
+Domande a risposta scritta: tenta SOLO 4 domande. SOLO 4 domande saranno valutate.
 
-Leggi tutte le domande.
-Potresti essere in grado di fare le parti successive di una domanda anche se non puoi fare le parti iniziali!
-Ricordate che nessuna risposta può solo non ottenere punti, quindi anche se non siete sicuri, provate!
+Leggi ogni domanda per intero. Potresti riuscire a svolgere le parti successive di una domanda anche se non riesci a svolgere quelle iniziali! Ricorda che una risposta vuota non può valere zero punti, quindi, anche se non sei sicuro, prova comunque!
 
-I voti per ogni parte delle domande sono dati, ogni domanda vale un totale di 10 voti.
+I punteggi per ciascuna parte della domanda sono indicati; ogni domanda vale complessivamente 10 punti.
 
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Electric Potential Method (metodo)|Electric Potential Method]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Capacitor (object)|Capacitor]], [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1ywv97RkpiROdmWsTM-ERDdrWTlexyUO2/view)
+**Risposta:** **B**
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="ASOE 2007 — Quesito 11" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="ASOE 2007 — Quesito 11" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,topic/oscillations-e-waves,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -633,63 +633,48 @@ Page 8
 
 Domanda 11.
 
-Graham è andato a pescare, e sta seduto in silenzio aspettando che un pesce morda, ma non sta accadendo nulla.
-Quindi Graham accende la radio per cercare di trovare musica per incoraggiare i pesci. Il primo pezzo di
-Graham trova una musica basso-guitarra solo, che ha una frequenza molto bassa. Graham non ama la
-Il suono di questo, quindi trova un'altra stazione che sta suonando una selezione di duetti soprano, che sono
-frequenza molto più alta.
+Graham è andato a pesca e se ne sta seduto tranquillo ad aspettare che un pesce abbocchi, ma non succede niente. Allora Graham accende la radio per provare a trovare un po' di musica che incoraggi i pesci. Il primo brano musicale che Graham trova è un assolo di basso, che ha una frequenza molto bassa. A Graham quel suono non piace, così trova un'altra stazione che trasmette una selezione di duetti per soprano, i quali hanno una frequenza molto più alta.
 
-a. Quale musica trasmetterà più velocemente dalla radio ai pesci, e perché? 1 punto
+a. Quale musica viaggerà più velocemente dalla radio ai pesci, e perché? (1 punto)
 
 Il percorso del suono si piega quando raggiunge la superficie dell'acqua, come mostrato.
 
-b. Descrivere e spiegare cosa accade alla frequenza, alla lunghezza d'onda e alla velocità della
-il suono quando si muove dall'aria all'acqua. 2 punti)
+b. Descrivi ed explica cosa accade alla frequenza, alla lunghezza d'onda e alla velocità del
+un suono quando passa dall'aria all'acqua. (2 punti)
 
 La radio di Graham ha 2 altoparlanti, separati da una distanza d come mostrato.
 
-acqua
-aria
-percorso delle onde sonore
-d
-Olimpiadi australiani di scienza
+acqua, percorso dell'aria delle onde sonore d Olimpiadi Australiane di Scienze
 
-2007 Fisica esame nazionale di qualifica
+Esame nazionale di qualificazione di fisica 2007
 
-Pagina 7
-La domanda 11 continua
+Pagina 7, domanda 11, seguito
 
-c. Disegnare un diagramma che mostra dove ci sarà un'interferenza costruttiva tra il suono
-da parte dei due altoparlanti quando si suona la prima stazione (la con solista di chitarra bassa).
-Assicurati di etichettare attentamente il tuo diagramma. Considerate solo il modello di interferenza nell'aria. (3
-(Marchi)
+c. Disegna uno schema che mostri dove si verificherà l'interferenza costruttiva tra il suono
+Dai due altoparlanti quando viene riprodotta la prima stazione (quella con il solo di basso). Assicurati di etichettare con cura il tuo diagramma. Considera solo il pattern di interferenza nell'aria. (3 punti)
 
-d. Come cambia il modello di interferenza quando Graham passa alla seconda stazione (la
-uno che suona duetti soprano)? 1 punto
+d. Come cambia il pattern di interferenza quando Graham passa alla seconda stazione (la
+uno che esegue duetti per soprano)? (1 punto)
 
-e. Per una data lunghezza d'onda del suono dagli altoparlanti, quale deve essere la separazione minima,
-d, in termini di lunghezza d'onda $\lambda$, per conseguire un'interferenza distruttiva completa? - Perché? - Perché? (1
-(marchio)
+e. Per una data lunghezza d'onda del suono proveniente dagli altoparlanti, quale deve essere la separazione minima,
+d, in termini della lunghezza d'onda $\lambda$, affinché si verifichi un'interferenza distruttiva completa? Perché? (1 punto)
 
-Graham si penza sull'acqua per cercare di vedere dei pesci, e accidentalmente lascia cadere la radio. La radio
-continua a giocare sotto l'acqua.
+Graham si sporge sull'acqua per cercare di vedere dei pesci e, per sbaglio, lascia cadere la radio in acqua. La radio continua a suonare sott'acqua.
 
-f. Come cambierebbe il modello di interferenza della parte (c) con la radio sott'acqua?
-- Perché? - Perché? 2 punti)
-Olimpiadi scientifici australiani
+f. In che modo cambierebbe il pattern di interferenza della parte (c) con la radio sott'acqua? Perché? (2 punti) Olimpiadi Australiane di Scienze
 
-2007 Fisica esame nazionale di qualifica
+Esame Nazionale di Qualificazione di Fisica 2007
 
 Pagina 8
 
 
 <!--fig:start-->
 ![[_attachments/2007-asoe-physics-exam/2007-asoe-physics-exam_p6_f1.png]]
-Rifrazione suono aria-acqua con pesce
+*rifrazione del suono aria-acqua con pesce*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2007-asoe-physics-exam/2007-asoe-physics-exam_p6_f2.png]]
-* radio con dovuta distanza altoparlanti d *
+*radio con due altoparlanti distanza d*
 <!--fig:end-->
 
 **Topic:** [[Oscillations & Waves]], [[Wave Optics]]
@@ -700,7 +685,7 @@ Rifrazione suono aria-acqua con pesce
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="ASOE 2007 — Quesito 12" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="ASOE 2007 — Quesito 12" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,topic/newtonian-mechanics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -747,31 +732,25 @@ Page 9
 
 Domanda 12.
 
-Molly la formica cade da un'altezza $h$ sopra una cintura trasportatrice che si muove a una costante, molto alta,
-La velocità $v_c$, e rimbalza ad un angolo $\theta$ verso l'orizzontale. Molly ha una massa $m$ e la massa
-il coefficiente di attrito cinetico tra Molly e la cintura è $\mu$.
+La formica Molly cade da un'altezza di $h$ sopra un nastro trasportatore che si muove a una velocità costante e molto elevata, pari a $v_c$, e rimbalza formando un angolo di $\theta$ rispetto all'orizzontale. Molly ha una massa di $m$ e il coefficiente di attrito cinetico tra Molly e il nastro è pari a $\mu$.
 
-a. Trova un'espressione per la velocità con cui Molly colpisce la cintura trasportatrice. 1 punto
+a. Trova un'espressione per la velocità con cui Molly colpisce il nastro trasportatore. (1 punto)
 
-b. Disegna un diagramma che mostra tutte le forze che agiscono su Molly durante la collisione con il
-cintura di trasporto. Indicare sul diagramma le dimensioni relative delle forze verticali
-direzione. 2 punti)
+b. Disegna uno schema che mostri tutte le forze che agiscono su Molly durante la sua collisione con il
+nastro trasportatore. Indica sul tuo diagramma le grandezze relative delle forze nella direzione verticale. (2 punti)
 
-Impulso, $I$, è il cambiamento di quantità di moto, $\Delta p$, di un oggetto causato da una forza, $F$, ed è uguale alla
-forza media moltiplicata per il tempo, $\Delta t$, su cui agisce. Di conseguenza $I = \Delta p = F\cdot\Delta t$.
+L'impulso, $I$, è la variazione della quantità di moto, $\Delta p$, di un oggetto causata da una forza, $F$, ed è uguale alla forza media moltiplicata per il tempo, $\Delta t$, durante il quale essa agisce. Pertanto $I = \Delta p = F\cdot\Delta t$.
 
-c. Scrivi un'espressione per il cambiamento di quantità di moto di Molly nell'orizzontale e
-direzioni verticali in termini di forze sul diagramma e di tempo necessario per la collisione, $\Delta t$.
-2 punti)
+c. Scrivi un'espressione per la variazione della quantità di moto di Molly in orizzontale e
+direzioni verticali in termini delle forze nel tuo diagramma e del tempo che impiega la collisione, $\Delta t$. (2 punti)
 
-d. Trova espressioni per la velocità finale di Molly nelle direzioni orizzontale e verticale. (2
-(Marchi)
+d. Trova le espressioni per la velocità finale di Molly nelle direzioni orizzontale e verticale. (2
+punti)
 
-e. Se la dimensione media della forza normale che Molly prova durante la collisione è uguale a
-$2mg$, trovare un'espressione per il tempo necessario per la collisione, $\Delta t$. (3 punti)
-Olimpiadi scientifici australiani
+e. Se la dimensione media della forza normale che Molly subisce durante la collisione è uguale a
+$2mg$, trova un'espressione per il tempo che dura la collisione, $\Delta t$. (3 punti) Olimpiadi australiane di scienze
 
-2007 Fisica esame nazionale di qualifica
+Esame nazionale di qualificazione di fisica 2007
 
 Pagina 9
 
@@ -783,7 +762,7 @@ Pagina 9
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="ASOE 2007 — Quesito 13" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="ASOE 2007 — Quesito 13" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,topic/conservation-of-momentum,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -835,36 +814,28 @@ Page 10
 
 Domanda 13.
 
-In ogni collisione la somma dei momenti di tutti gli organi coinvolti deve essere immediatamente uguale.
-prima e dopo la collisione. In una collisione elastica lo stesso vale per la somma della
-le energie dei corpi.
+In qualsiasi collisione, la somma delle quantità di moto di tutti i corpi coinvolti dovrebbe essere la stessa immediatamente prima e dopo la collisione. In una collisione elastica, lo stesso vale per la somma delle energie cinetiche dei corpi.
 
-a. Se una piccola macchia con una piccola massa m ha una velocità v direttamente verso un
-la parete, e la collisione che ne consegue è elastica, qual è la velocità finale approssimativa della macchia?
-1 punto
+a. Se una piccola macchia con una piccola massa m ha una velocità v direttamente verso un oggetto estremamente pesante
+muro, e la collisione che ne deriva è elastica, qual è la velocità finale approssimativa della massa viscosa? (1 punto)
 
-C'è una scatola con molti e molti e molti di questi macchie con massa m, tutti in movimento con diversi
-velocità in direzioni diverse in modo che il momento totale sia inizialmente (circa) zero. La scatola
-è tenuto saldamente in posizione. Supponiamo che tutte le collisioni siano elastiche.
+C'è una scatola che contiene moltissimi, moltissimi, moltissimi di questi grumi di massa m, tutti in movimento con velocità diverse e in direzioni diverse, in modo che la quantità di moto totale sia inizialmente (approssimativamente) nulla. La scatola è tenuta saldamente ferma. Si assuma che tutte le collisioni siano elastiche.
 
-b. Che succede all'energia cinetica totale di tutte le macchie? - Perché? - Perché? 2 punti)
+b. Cosa accade all'energia cinetica totale di tutte le masse di fluido? Perché? (2 punti)
 
-c. Che succede al totale della dinamica di tutte le macchie? - Perché? - Perché? 2 punti)
+c. Che cosa accade alla quantità di moto totale di tutte le masse fluide? Perché? (2 punti)
 
-Se c'era un buco nel lato della scatola che le macchie potevano sfuggire attraverso e l'inizio
-La distribuzione delle velocità dei petti è stata la stessa di prima:
+Se sul lato della scatola ci fosse un foro attraverso cui le goccioline potrebbero uscire, e la distribuzione iniziale delle velocità delle goccioline fosse la stessa di prima:
 
-d. Che succede all'energia cinetica totale delle macchie lasciate nella scatola? - Perché? - Perché? 1 punto
+d. Cosa accade all'energia cinetica totale delle masse di materia rimaste nella scatola? Perché? (1 punto)
 
-e. Che succede al totale della dinamica dei macchie lasciate nella scatola? - Perché? - Perché? 2 punti)
+e. Cosa accade alla quantità di moto totale delle masse viscose rimaste nella scatola? Perché? (2 punti)
 
-Quando un pallone esploso viene rilasciato prima di essere legato, spara lontano dalla mano del
-persona che lo tiene.
+Quando un palloncino gonfiato viene lasciato andare prima di essere legato, schizza via dalla mano di chi lo tiene.
 
-f. Perché il palloncino spara nella direzione in cui spara? 2 punti)
-Olimpiadi scientifici australiani
+f. Perché il pallone schizza via nella direzione in cui va? (2 punti) Olimpiadi Australiane di Scienze
 
-2007 Fisica esame nazionale di qualifica
+Esame nazionale di qualificazione di fisica 2007
 
 Pagina 10
 
@@ -876,7 +847,7 @@ Pagina 10
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="ASOE 2007 — Quesito 14" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="ASOE 2007 — Quesito 14" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -945,53 +916,31 @@ Page 11
 
 Domanda 14.
 
-La legge di Newton del raffreddamento dice che la velocità di raffreddamento di un oggetto è proporzionale alla temperatura
-differenza tra l'oggetto e il suo ambiente; quindi una tazza di tè si raffredda più velocemente in una stanza fredda
-che in una stanza calda. L'equazione che descrive la temperatura come funzione del tempo è:
+La legge di raffreddamento di Newton afferma che la velocità di raffreddamento di un oggetto è proporzionale alla differenza di temperatura tra l'oggetto e l'ambiente circostante; pertanto, una tazza di tè si raffredda più rapidamente in una stanza fredda che in una stanza calda. L'equazione che descrive la temperatura in funzione del tempo è:
 
 $$T_\text{tea}(t) - T_\text{room} = (T_\text{tea}(0) - T_\text{room})\, e^{-kt},$$
 
-se $T_\text{tea}(t)$ è la temperatura del tè in qualsiasi momento $t$, $T_\text{room}$ è la temperatura della stanza, $T_\text{tea}(0)$
-è la temperatura iniziale del tè a $t = 0$ e $k$ è una costante.
+dove $T_\text{tea}(t)$ è la temperatura del tè in qualsiasi istante $t$, $T_\text{room}$ è la temperatura della stanza, $T_\text{tea}(0)$ è la temperatura iniziale del tè a $t = 0$ e $k$ è una costante.
 
-a. Quali sono le unità della costante $k$? 1 punto
+a. Quali sono le unità di misura della costante $k$? (1 punto)
 
-Una tazza di tè particolare viene preparata in una stanza a $15\ ^\circ\text{C}$. La temperatura del tè è misurata come
-La funzione temporale e i risultati sono riportati nella tabella seguente.
+Una tazza di tè particolare viene preparata in una stanza situata a $15\ ^\circ\text{C}$. La temperatura del tè viene misurata in funzione del tempo e i risultati sono riportati nella tabella sottostante.
 
-$t$ (minuti)
-10
-20
-30
-40
-50
-60
-70
-80
-$T_\text{tea}$ ($^\circ$C)
-65
-49
-38
-30
-25
-22
-20
-18
+$t$ (minuti) 10 20 30 40 50 60 70 80 $T_\text{tea}$ ($^\circ$C) 65 49 38 30 25 22 20 18
 
-b. Tracciare un grafico appropriato sulla carta grafica a condizione che vi permetta di trovare il
-k costante utilizzando la tabella di dati di cui sopra. 5 punti)
+b. Traccia un grafico appropriato sul foglio a quadretti fornito, tale da consentirti di trovare il
+Costante k utilizzando la tabella dei dati fornita sopra. (5 punti)
 
-Si noti che un grafico di linea retta ha la forma $y = mx + c$ dove $m$ è il gradiente e $c$ è l'intercettazione,
-e $y$ e $x$ sono funzioni dei dati.
+Si noti che un grafico lineare ha la forma $y = mx + c$, dove $m$ è il coefficiente angolare e $c$ è l'intercetta, e $y$ e $x$ sono funzioni dei dati.
 
-c. Trova la costante $k$. Ricordate di mostrare tutto il vostro lavoro. 2 punti)
+c. Trova la costante $k$. Ricorda di mostrare tutti i passaggi del calcolo. (2 punti)
 
-d. Qual era la temperatura iniziale del tè? 1 punto
+d. Qual era la temperatura iniziale del tè? (1 punto)
 
-e. Quanto tempo ci vorrà prima che il tè raggiunga un raffreddore $16\ ^\circ\text{C}$? 1 punto
-Olimpiadi scientifici australiani
+e. Quanto tempo ci vorrà perché il tè raggiunga una $16\ ^\circ\text{C}$ fredda? (1 punto)
+Olimpiadi Australiane di Scienze
 
-2007 Fisica esame nazionale di qualifica
+Esame nazionale di qualificazione di fisica 2007
 
 Pagina 11
 
@@ -1003,7 +952,7 @@ Pagina 11
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="ASOE 2007 — Quesito 15" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/resistor,object/electron"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="ASOE 2007 — Quesito 15" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/resistor,object/electron,topic/conservation-of-energy,topic/circuits,topic/nuclear-e-particle-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1059,40 +1008,27 @@ Page 12
 
 Domanda 15.
 
-Questa domanda è costituita da tre parti non correlate. Le risposte devono essere chiare, concise e scritte in
-- Completate le frasi. Le risposte superiori ai limiti di lunghezza non saranno segnate.
-Cercare di ridurre la dimensione della tua scrittura in modo da poter inserirti meglio probabilmente farà
-La sua scrittura non è legible, in tal caso vi verrà data la MARCA ZERO.
+Questa domanda è composta da tre parti non correlate. Le risposte devono essere chiare, concise e formulate in frasi COMPLETE. Le risposte più lunghe dei limiti di lunghezza NON SARANNO VALUTATE. Se si tenta di ridurre le dimensioni della propria scrittura per farci stare di più, molto probabilmente la scrittura diventerà illeggibile; in tal caso, si otterrà ZERO PUNTI.
 
 Parte I.
-a. L'energia viene conservata in una collisione inelastica? Perché non? Cita un esempio di come l'energia
-possono essere trasferiti in una collisione inelastica. (Max 6 righe) (3 punti)
+a. L'energia si conserva in una collisione anelastica? Perché sì/no? Fornisci un esempio di come l'energia
+Possono essere trasferiti in una collisione anelastica. (Max 6 righe) (3 punti)
 
-Parte II.
-Le linee di trasmissione elettrica non trasmettono energia perfettamente, ci sono alcune perdite perché il
-Le linee elettriche hanno resistenza.
+Parte II. Le linee di trasmissione elettrica non trasmettono l'energia in modo perfetto: si verificano alcune perdite poiché le stesse linee elettriche hanno resistenza.
 
-b. Disegna un diagramma di circuito che mostra come una centrale elettrica, le linee elettriche e una singola casa
-- Siate collegati. 1 punto
+b. Disegna uno schema di circuito che mostri come una centrale elettrica, le linee elettriche e una singola abitazione sarebbero
+essere connessi. (1 punto)
 
-La potenza dissipata da un elemento in un circuito è $P = IV$, dove $I$ è la corrente che scorre attraverso
-l'elemento del circuito, e $V$ è la caduta potenziale attraverso l'elemento (la caduta potenziale sarebbe
-negativo per un elemento di alimentazione). Per una resistenza, la potenza dissipata può essere scritta come
-$P = I^2 R$ or $P = \dfrac{V^2}{R}$.
+La potenza dissipata da un elemento in un circuito è $P = IV$, dove $I$ è la corrente che scorre attraverso l'elemento del circuito e $V$ è la caduta di potenziale ai capi dell'elemento (la caduta di potenziale sarebbe negativa per un elemento che fornisce potenza). Per una resistenza, la potenza dissipata può essere espressa come $P = I^2 R$ oppure $P = \dfrac{V^2}{R}$.
 
-c. Considerando che la centrale elettrica fornisce una quantità fissa di energia, se la centrale elettrica
-la tensione di uscita è aumentata o diminuita (o non ha alcun effetto) per ridurre la potenza
-perdite dovute alla resistenza delle linee di trasmissione? giustifica la tua risposta. (Max 6 righe) (4
-(Marchi)
+c. Considerato che la centrale elettrica fornisce una quantità fissa di energia, se la centrale elettrica dovesse
+Si deve aumentare o diminuire la tensione in uscita (oppure non ha alcun effetto) per ridurre le perdite di potenza dovute alla resistenza delle linee di trasmissione? Motiva la tua risposta. (Max 6 righe) (4 punti)
 
 Parte III.
-d. Quando un positron (come un elettrone, ma con carica positiva) e un elettrone (carica negativa)
-Collidono, annientano e producono luce. Potrebbe un neutrone (senza carica) e un antiprotone (come un
-- E' il protone che, con carica negativa, annienta e produce luce? Perché non? Giustificare il tuo
-Rispondi. (Max 4 righe) (2 punti)
-Olimpiadi australiani di scienza
+d. Quando un positrone (come un elettrone, ma con carica positiva) e un elettrone (carica negativa)
+Si scontrano, si annichilano e producono luce. Un neutrone (senza carica) e un antiprotone (simile a un protone, ma con carica negativa) potrebbero annichilarsi e produrre luce? Perché / perché no? Giustifica la tua risposta. (Max 4 righe) (2 punti) Olimpiadi Australiane di Scienze
 
-2007 Fisica esame nazionale di qualifica
+Esame nazionale di qualificazione di fisica 2007
 
 Pagina 12
 
@@ -1104,7 +1040,7 @@ Pagina 12
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="ASOE 2007 — Quesito 16" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="ASOE 2007 — Quesito 16" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,topic/circuits,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1161,43 +1097,25 @@ collusion or other academic dishonesty.
 
 Domanda 16.
 
-Hazel e Lilly decidono di testare le affermazioni dei produttori di lampadine fluorescenti compatte per
-scoprire se questi dispositivi risparmiano davvero energia. Per fare questo, devono misurare l'energia
-utilizzato da una lampadina a incandescenza standard (che si dichiara di consumare energia a una velocità di 100 W) in
-un po' di tempo, e poi confrontare questo con l'uso di energia misurato di una lampadina fluorescente compatta
-(che afferma di consumare energia a un tasso di 18 W per la stessa uscita di luce) nello stesso periodo.
+Hazel e Lilly decidono di verificare le affermazioni dei produttori di lampadine fluorescenti compatte per scoprire se questi dispositivi consentono davvero di risparmiare energia. Per farlo, devono misurare l'energia consumata da una lampadina a incandescenza standard (che, a quanto si afferma, assorbe energia a una velocità di 100 W) in un certo lasso di tempo, e poi confrontare tale valore con l'energia effettivamente consumata, misurata, da una lampadina fluorescente compatta (che, a quanto si afferma, assorbe energia a una velocità di 18 W per lo stesso flusso luminoso) nello stesso lasso di tempo.
 
-Essendo attenti all'ambiente, Hazel e Lilly non hanno molti dispositivi inutili nelle loro macchine.
-- A casa. Il loro unico orologio è un orologio analogico standard a parete con una seconda mano, e l'unico modo per
-la misurazione del consumo energetico è di leggere il loro contatore di elettricità, che può essere letto con una precisione di
-$\pm 0.1$ kWh. Le unità del contatore, kWh, sono kilowattora; 1 kWh è la quantità di energia che
-per un'ora utilizzato da un dispositivo che consuma 1000 W.
+Essendo attente all'ambiente, Hazel e Lilly non hanno molti dispositivi superflui in casa. Il loro unico orologio è un normale orologio da parete analogico con lancetta dei secondi, e l'unico modo in cui possono misurare il consumo energetico è leggere il contatore elettrico, che può essere letto con una precisione di $\pm 0.1$ kWh. Le unità riportate sul contatore, kWh, sono i chilowattora; 1 kWh corrisponde alla quantità di energia che verrebbe utilizzata da un dispositivo che consuma 1000 W per un'ora.
 
-a. Scrivi un metodo che Hazel e Lilly possano seguire nel loro esperimento che li permetterebbe di
-per testare il consumo di energia delle lampadine. Sono entrambe interessate al parente
-consumo delle lampadine e le prestazioni rispetto alle dichiarazioni del fabbricante.
-Include dettagli importanti come come come, con cosa, per quanto tempo, ecc., e dettagli qualsiasi
-calcoli necessari. (4 punti)
+a. Descrivi per iscritto un metodo che Hazel e Lilly possano seguire nel loro esperimento e che consentirebbe loro
+Per testare i consumi energetici delle lampadine. Sono interessati sia al consumo relativo delle lampadine sia alle prestazioni rispetto alle dichiarazioni del produttore. Includere dettagli importanti come il modo, gli strumenti utilizzati, la durata, ecc., e illustrare in dettaglio eventuali calcoli necessari. (4 punti)
 
-b. Spiegare le principali fonti di incertezza nell'esperimento di Hazel e Lilly, e quindi
-stimare la precisione dei risultati finali. (3 punti)
+b. Spiega le principali fonti di incertezza nell'esperimento di Hazel e Lilly, e quindi
+Stima la precisione dei loro risultati finali. (3 punti)
 
-c. Suggerire possibili modifiche a questo esperimento che aumenterebbero l'accuratezza della loro
-i risultati, utilizzando lo stesso contatore di elettricità. 1 punto
+c. Suggerire possibili modifiche a questo esperimento che aumenterebbero l'accuratezza dei loro
+risultati, pur utilizzando lo stesso contatore elettrico. (1 punto)
 
-A volte si afferma che consuma meno energia per lasciare accesa una luce fluorescente che per accenderla
-E fuori molte volte nel corso della giornata.
+A volte si sostiene che consumi meno energia lasciare accesa una lampada fluorescente piuttosto che accenderla e spegnerla molte volte nel corso della giornata.
 
-d. Spiegare cosa potrebbe essere fatto per verificare approfonditamente questa affermazione utilizzando l'apparecchio precedente e
-metodo generale. Pensate a alcuni fattori che potrebbero influire sul cambiamento
-i risultati. 2 punti)
+d. Spiega cosa si potrebbe fare per verificare a fondo questa affermazione utilizzando il dispositivo precedente e
+Metodo generale. Pensa ad alcuni dei fattori legati allo switching che potrebbero influenzare i risultati. (2 punti)
 
-© Australian Science Innovations Incorporated ABN 81 731 558 309
-L'integrità della concorrenza
-Per garantire l'integrità del concorso e per identificare gli studenti eccellenti
-gli organizzatori del concorso si riserva il diritto di riesaminare o squalificare qualsiasi studente o
-gruppo di studenti prima di determinare un punteggio o un premio, se vi è evidenza di
-collusione o altre disonestà accademiche.
+© Australian Science Innovations Incorporated ABN 81 731 558 309 Integrità della competizione Per garantire l'integrità della competizione e identificare gli studenti meritevoli, gli organizzatori della competizione si riservano il diritto di riesaminare o squalificare qualsiasi studente o gruppo di studenti prima di determinare un voto o un premio, qualora vi siano prove di collusione o di altra disonestà accademica.
 
 **Topic:** [[Circuits]], [[Conservation of Energy]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]], [[Physical Modeling (metodo)|Physical Modeling]]

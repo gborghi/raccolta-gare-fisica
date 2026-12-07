@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Nordic-Baltic 2024 — Quesito 1" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Gravitazione e Astrofisica,object/point-charge"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Nordic-Baltic 2024 — Quesito 1" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Gravitazione e Astrofisica,object/point-charge,topic/electrostatics,topic/conservation-of-energy,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -46,32 +46,19 @@ a particle?
 
 <div class="qlang-split" data-lang="it"></div>
 
-1. Quattro cariche (7 punti)  Päivo Simson,
-Jaan Kalda.
-Quattro particelle identiche sono inizialmente presenti nel
-angoli di un quadrato, come mostrato nella figura
-- Qui sotto. Tutte le particelle hanno la stessa carica q,
-massa m, e la stessa magnitudine di iniziale
-velocità $v_0$. Le direzioni dei primi ve­
-Le località sono indicate nella figura. Puoi farlo.
-Supponiamo v << c e ignoriamo la gravità.
-I) (2 punti) Dopo un lungo periodo di tempo, che cosa
-è la magnitudine della velocità finale $v_f$ del
-particelle rispetto al centro di massa di
-Il sistema?
-(ii) (5 punti) Qual è l'angolo tra le
-velocità iniziale $\vec{v}_0$ e velocità finale $\vec{v}_f$ di
-una particella?
+1. QUATTRO CARICHE (7 punti) — Päivo Simson,
+Jaan Kalda. Quattro particelle identiche si trovano inizialmente agli angoli di un quadrato, come mostrato nella figura sottostante. Tutte le particelle hanno la stessa carica q, la stessa massa m e lo stesso modulo della velocità iniziale $v_0$. Le direzioni delle velocità iniziali sono indicate nella figura. Si può assumere che v << c e si può trascurare la gravità. i) (2 punti) Dopo che è trascorso molto tempo, qual è il modulo della velocità finale $v_f$ delle particelle rispetto al centro di massa del sistema? ii) (5 punti) Qual è l'angolo tra la velocità iniziale $\vec{v}_0$ e la velocità finale $\vec{v}_f$ di una particella?
 
 **Topic:** [[Electrostatics]], [[Conservation of Energy]], [[Conservation of Momentum]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Symmetry Argument (metodo)|Symmetry Argument]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1xwIRzHYUJpkZ0CYYKj3Dq7xdjPDJf42y/view)
+**Risposta:** **i) v_f = √(v₀² + (kq²/(Lm))·(4 + √2)/2) · ii) sen φ = 1/(1 + 4Lmv₀²/(kq²(4 + √2)))**
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Nordic-Baltic 2024 — Quesito 2" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Gravitazione e Astrofisica,object/nucleus"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Nordic-Baltic 2024 — Quesito 2" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Gravitazione e Astrofisica,object/nucleus,topic/nuclear-e-particle-physics,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -171,45 +158,18 @@ operation period.
 
 <div class="qlang-split" data-lang="it"></div>
 
-2.
-REATTORE A FISSIONE DI OKLO (7 punti)
-—
-Topi Löytäinen, Jaan Kalda. In base al rapporto degli isotopi dell'uranio $^{235}$U e $^{238}$U, così come alle abbondanze degli isotopi prodotti dai reattori nucleari, i ricercatori hanno stabilito che reattori nucleari naturali auto-sostenentisi operarono a Oklo circa $T_0 =
-1.8 \times 10^9$ anni fa in Gabon, Africa centrale.
-Perché tali reattori esistessero, due condizioni devono essere soddisfatte: (a) presenza di depositi con concentrazione di uranio sufficientemente alta; (b)
-abbondanza sufficientemente alta di 235U nell'uranio naturale. Ricchi minerali di uranio furono creati dalle inondazioni: l'uranio disperso fu disciolto in acqua ricca di ossigeno e trasportato da essa in bacini sotterranei. Una concentrazione significativa di ossigeno apparve nell'atmosfera solo circa 2,5 miliardi di anni fa, quindi la prima condizione non fu soddisfatta prima di allora. Imparerai qui sotto che l'abbondanza di $^{235}$U diminuisce relativamente rapidamente nel tempo, quindi la seconda condizione cessò di essere soddisfatta poco dopo il funzionamento del reattore di Oklo.
-Ciò che rese possibile il funzionamento del reattore di Oklo fu un afflusso stabile di acqua sotterranea che mantenne i depositi di uranio sufficientemente bagnati. L'acqua è il cosiddetto moderatore per il reattore a fissione: rallenta i neutroni emergenti dalle reazioni di fissione, aumentando drasticamente le probabilità che un neutrone inneschi la fissione di un successivo nucleo di $^{235}$U.
-Nel seguito, oltre a $T_0$, puoi usare i seguenti valori numerici.
-Energia rilasciata dalla fissione di un singolo
-Nucleo di $^{235}$U: $E_0 = 200$ MeV.
-Emivita di $^{235}$U: $\tau_5 \approx 7 \times 10^8$ anni.
-Emivita di $^{238}$U: $\tau_8 \approx 4.5 \times 10^9$ anni.
-Calore latente di evaporazione dell'acqua: $L =
-2260\ \text{kJ kg}^{-1}$.
-Calore specifico dell'acqua $c = 4200\ \text{J kg}^{-1}\text{K}^{-1}$.
-Abbondanza di
-$^{235}$U nell'uranio naturale oggi: $R = 0.72\%$. Definiamo l'abbondanza come il numero di atomi dell'isotopo, normalizzato al numero di atomi dell'elemento dato.
-Abbondanza media di $^{235}$U nell'uranio del minerale di uranio di Oklo oggi: $R_O = 0.62\%$.
-La quantità totale di uranio nella miniera di Oklo oggi: $M = 5 \times 10^8$ kg.
-La durata del periodo di tempo durante il quale
-il reattore di Oklo ha funzionato: $T \approx 1 \times 10^5$ anno.
-Carica elementare: $e = 1.6 \times 10^{-19}$ C.
-Unità di massa atomica: $u = 1.66 \times 10^{-27}$ kg.
-Numero di Avogadro:
-$N_A
-=
-6.02 \times 10^{23}\ \text{mol}^{-1}$.
-Nota che: (a) l'abbondanza degli altri isotopi dell'uranio oltre a $^{235}$U e $^{238}$U è trascurabilmente piccola; (b) $^{235}$U non è tra i prodotti di decadimento di $^{238}$U; e (c) i canali di fissione diversi dalla fissione di $^{235}$U (ad esempio, la sintesi e la fissione del plutonio) possono essere trascurati.
-i) (1,5 punti) Qual era l'abbondanza di
-$^{235}$U nell'uranio naturale quando il reattore di Oklo funzionava?
-ii) (2 punti) Qual era la potenza media del reattore di Oklo?
-iii) (1,5 punti) Spiegate qualitativamente perché il
-reattore di Oklo funzionava in un regime stabile e non esplose. La portata d'acqua in ingresso variava nel tempo; cosa accadeva al reattore quando la portata d'acqua in ingresso aumentava di due volte?
-iv) (2 punti) Stimate la massa totale di acqua che è fluita nel reattore di Oklo durante il suo periodo di funzionamento.
+2. REATTORE A FISSIONE DI OKLO (7 punti) — Topi Löytäinen, Jaan Kalda. Sulla base del rapporto tra gli isotopi dell'uranio $^{235}$U e $^{238}$U, nonché delle abbondanze degli isotopi prodotti dai reattori nucleari, i ricercatori hanno stabilito che a Oklo, in Gabon, nell'Africa centrale, circa $T_0 = 1.8 \times 10^9$ anni fa, operavano reattori nucleari naturali autosostenuti. Affinché tali reattori potessero esistere, dovevano essere soddisfatte due condizioni: (a) la presenza di giacimenti con una concentrazione di uranio sufficientemente elevata; (b) un'abbondanza sufficientemente elevata di 235U nell'uranio naturale. Le ricche miniere di uranio furono create dalle inondazioni: l'uranio disperso si sciolse in acqua ricca di ossigeno e fu trasportato da quest'ultima verso pozze sotterranee. Una concentrazione significativa di ossigeno nell'atmosfera comparve solo intorno a 2,5 miliardi di anni fa, perciò la prima condizione non fu soddisfatta prima di allora. Di seguito si vedrà che l'abbondanza di $^{235}$U diminuisce relativamente in fretta nel tempo, cosicché la seconda condizione cessò di essere soddisfatta poco dopo l'attività del reattore di Oklo. Ciò che rese possibile il funzionamento del reattore di Oklo fu un afflusso stabile di acqua di falda che manteneva i giacimenti di uranio sufficientemente umidi. L'acqua è il cosiddetto moderatore del reattore a fissione: rallenta i neutroni emessi dalle reazioni di fissione, aumentando drasticamente la probabilità che un neutrone inneschi la fissione di un successivo nucleo di $^{235}$U. Nel seguito, oltre a $T_0$, si possono utilizzare i seguenti valori numerici. Energia rilasciata dalla fissione di un singolo nucleo di $^{235}$U: $E_0 = 200$ MeV. Emivita di $^{235}$U: $\tau_5 \approx 7 \times 10^8$ anni. Emivita di $^{238}$U: $\tau_8 \approx 4.5 \times 10^9$ anni. Calore latente di evaporazione dell'acqua: $L = 2260\ \text{kJ kg}^{-1}$. Calore specifico dell'acqua $c = 4200\ \text{J kg}^{-1}\text{K}^{-1}$. Abbondanza di $^{235}$U nell'uranio naturale oggi: $R = 0.72\%$. Definiamo l'abbondanza come il numero di atomi dell'isotopo, normalizzato rispetto al numero di atomi dell'elemento considerato. Abbondanza media di $^{235}$U nell'uranio proveniente dal minerale di uranio di Oklo oggi: $R_O = 0.62\%$. Quantità totale di uranio nella miniera di Oklo oggi: $M = 5 \times 10^8$ kg. Durata del periodo durante il quale il reattore di Oklo fu in funzione: $T \approx 1 \times 10^5$ anno. Carica elementare: $e = 1.6 \times 10^{-19}$ C. Unità di massa atomica: $u = 1.66 \times 10^{-27}$ kg. Numero di Avogadro: $N_A = 6.02 \times 10^{23}\ \text{mol}^{-1}$. Si noti che: (a) l'abbondanza degli altri isotopi dell'uranio, diversi da $^{235}$U e $^{238}$U, è trascurabilmente piccola; (b) $^{235}$U non figura tra i prodotti del decadimento di $^{238}$U; e (c) i canali di fissione diversi dalla fissione di $^{235}$U (ad esempio, la sintesi e la fissione del plutonio) possono essere trascurati. i) (1,5 punti) Qual era l'abbondanza di $^{235}$U nell'uranio naturale quando il reattore di Oklo era in funzione? ii) (2 punti) Qual era la potenza media del reattore di Oklo? iii) (1,5 punti) Spiega qualitativamente perché il reattore di Oklo funzionava in regime stabile e non è esploso. La portata di afflusso dell'acqua variava nel tempo; cosa è successo al reattore quando la portata di afflusso dell'acqua è raddoppiata? iv) (2 punti) Stima la massa totale dell'acqua che è affluita nel reattore di Oklo durante il periodo di funzionamento di quest'ultimo.
+
+**Topic:** [[Nuclear & Particle Physics]], [[Thermodynamics]]
+**Metodi:** [[Radioactive Decay Law (metodo)|Radioactive Decay Law]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Conservation Laws (metodo)|Conservation Laws]], [[Ideal Gas Law (metodo)|Ideal Gas Law]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Nucleus (object)|Nucleus]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1xwIRzHYUJpkZ0CYYKj3Dq7xdjPDJf42y/view)
+**Risposta:** **i) R₁ ≈ 3.16 % · ii) P ≈ 7.73 × 10⁷ W · iii) l'acqua fa da moderatore: se evapora la reazione rallenta (autoregolazione); per questo la potenza raddoppia quando raddoppia il flusso d'acqua · iv) circa 9.09 × 10¹³ kg**
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Nordic-Baltic 2024 — Quesito 3" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Gravitazione e Astrofisica,object/ball,object/droplet"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Nordic-Baltic 2024 — Quesito 3" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Gravitazione e Astrofisica,object/ball,object/droplet,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -236,26 +196,19 @@ by the presence of the neck of water.
 
 <div class="qlang-split" data-lang="it"></div>
 
-3. STıY BALL (4 punti)  Jaan Kalda.
-Una sfera di vetro di raggio R si posa su un vetro piatto
-- Piatto. Una piccola goccia d'acqua (di superficie 10°)
-Sione $\sigma$) viene iniettata con una siringa in modo che l' acqua
-forma un piccolo collo sottile tra la palla e
-- Il piatto. Sia la palla che la piastra sono per-
-Fettalmente idrofilici, ovvero l'angolo di contatto di
-l'acqua è $0^{\circ}$. Trova l'aumento della norma
-forza tra la piastra e la palla causata
-per la presenza del collo di acqua.
+3. STıCĸY BALL (4 punti) — Jaan Kalda.
+Una sfera di vetro di raggio R poggia su una lastra piana di vetro. Una minuscola goccia d'acqua (con tensione superficiale $\sigma$) viene iniettata con una siringa in modo che l'acqua formi un piccolo collo sottile tra la sfera e la lastra. Sia la sfera sia la lastra sono perfettamente idrofile, cioè l'angolo di contatto dell'acqua è $0^{\circ}$. Determinare l'aumento della forza normale tra la lastra e la sfera causato dalla presenza del collo d'acqua.
 
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Ball (object)|Ball]], [[Droplet (object)|Droplet]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1xwIRzHYUJpkZ0CYYKj3Dq7xdjPDJf42y/view)
+**Risposta:** **4\pi\sigma R** · *risposta dedotta, non ufficiale*
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Nordic-Baltic 2024 — Quesito 4" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Gravitazione e Astrofisica,object/planet,object/satellite,object/star"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Nordic-Baltic 2024 — Quesito 4" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Gravitazione e Astrofisica,object/planet,object/satellite,object/star,topic/astrophysics,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -326,28 +279,26 @@ hood anywhere on Earth.
 <div class="qlang-split" data-lang="it"></div>
 
 4. TOTALITÀ (8 punti) — Taavet Kalda, Jaan
-Kalda.
-Le eclissi solari totali sono un fenomeno raro che si verifica quando la Luna copre completamente il disco del Sole per alcune parti della Terra. Ciò non accade durante ogni eclissi solare perché la dimensione apparente della Luna nel cielo a volte è troppo piccola per coprire completamente il Sole, ma anche perché l'ombra della Luna di solito manca la
-Terra a causa della sua inclinazione orbitale. Di conseguenza, le eclissi solari totali si verificano in media ogni 18 mesi.
-Consideriamo un'eclissi solare totale in cui durante il picco, i punti centrali della Terra, della Luna e del Sole giacciono su una linea sullo stesso piano dell'equatore. Misuriamo che subito prima che l'eclissi solare totale termini alla latitudine $\lambda = 28.5^{\circ}$, la totalità dura $t_0 =
-2$ min. Il raggio della Terra è $r_e = 6370$ km, il raggio della Luna è $r_m = 1740$ km, il periodo orbitale della Luna $T_m = 27.3$ d, il raggio orbitale della
-Luna $R_m = 384\,000$ km. Un giorno sulla Terra è
-$T_0 = 24$ ore.
-i) (1.5 punti) Per quanto tempo esiste un luogo sulla
-Terra dove l'eclissi solare totale è osservabile?
-ii) (1 punto) Quanti gradi di longitudine sulla Terra copre l'eclissi solare totale?
-iii) (1.5 punti) Qual è la larghezza della fascia di totalità vicino all'equatore?
-iv) (1.5 punti) Qual è il tempo massimo durante il quale l'eclissi totale è visibile da un singolo luogo sulla Terra?
-v) (1 punto) Per quanto tempo dura l'eclissi totale vicino al luogo descritto in iii), alla distanza di $a = 50$ km dalla linea centrale della fascia dell'eclissi?
-vi) (1,5 punti) Trovare l'intervallo di tempo medio tra due eclissi solari totali per una data località sulla Terra facendo le seguenti assunzioni semplificatrici:
-a) la larghezza media del percorso dell'eclissi totale è uguale alla media aritmetica della sua larghezza minima e massima;
-b) la larghezza tipica di un percorso di eclissi totale è la metà della larghezza media dell'eclissi studiata sopra;
-c) la lunghezza tipica di un percorso di eclissi totale è uguale alla lunghezza del percorso dell'eclissi studiata sopra se la Terra non ruotasse;
-d) le eclissi solari totali si verificano con uguale probabilità in qualsiasi punto della Terra.
+Kalda. Le eclissi solari totali sono un fenomeno raro che si verifica quando la Luna copre completamente il disco del Sole per alcune parti della Terra. Ciò non accade durante ogni eclissi solare perché talvolta la dimensione apparente della Luna nel cielo è troppo piccola per coprire interamente il Sole, ma anche perché, a causa dell'inclinazione orbitale, l'ombra della Luna di solito non colpisce la Terra. Di conseguenza, le eclissi solari totali si verificano in media ogni 18 mesi. Consideriamo un'eclissi solare totale in cui, durante il massimo, i centri della Terra, della Luna e del Sole giacciono su una linea nello stesso piano dell'equatore. Misuriamo che, subito prima che l'eclissi solare totale termini a latitudine $\lambda = 28.5^{\circ}$, la fase di totalità dura $t_0 = 2$ min. Il raggio della Terra è $r_e = 6370$ km, il raggio della Luna è $r_m = 1740$ km, il periodo orbitale della Luna è $T_m = 27.3$ d, il raggio orbitale della Luna è $R_m = 384\,000$ km. Un giorno sulla Terra dura $T_0 = 24$ ore. i) (1,5 punti) Per quanto tempo esiste un luogo sulla Terra in cui l'eclissi solare totale è osservabile? ii) (1 punto) Quanti gradi di longitudine sulla Terra comprende l'eclissi solare totale? iii) (1,5 punti) Qual è la larghezza della fascia di totalità vicino all'equatore? iv) (1,5 punti) Qual è la durata massima per cui l'eclissi totale è visibile da un singolo luogo sulla Terra? v) (1 punto) Per quanto tempo dura l'eclissi totale vicino al luogo descritto in iii), a una distanza di $a = 50$ km dalla linea centrale della fascia di totalità? vi) (1,5 punti) Determinare l'intervallo di tempo medio tra due eclissi solari totali per un dato luogo sulla Terra facendo le seguenti ipotesi semplificatrici:
+a) la larghezza media del percorso dell'eclissi totale
+è uguale alla media aritmetica della sua larghezza minima e massima;
+b) la larghezza tipica del percorso di un'eclissi totale è la metà
+della larghezza media dell'eclissi studiata sopra;
+c) la lunghezza tipica del percorso di un'eclissi totale è
+uguale alla lunghezza del percorso dell'eclissi studiato sopra se la Terra non ruotasse;
+d) le eclissi solari totali si verificano con uguale proba‐
+cappuccio ovunque sulla Terra.
+
+**Topic:** [[Astrophysics]], [[Gravitation]]
+**Metodi:** [[Kepler's Laws (metodo)|Kepler's Laws]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Planet (object)|Planet]], [[Satellite (object)|Satellite]], [[Star (object)|Star]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1xwIRzHYUJpkZ0CYYKj3Dq7xdjPDJf42y/view)
+**Risposta:** **i) T_ecl = r_e T_m/(πR_m) ≈ 12.5 × 10³ s ≈ 3.46 h · ii) circa 128° · iii) w_eq ≈ 180 km · iv) t_eq ≈ 276 s ≈ 4.6 min · v) circa 230 s ≈ 3.8 min · vi) circa 500 anni**
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Nordic-Baltic 2024 — Quesito 5" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Gravitazione e Astrofisica,object/pendulum,object/rope-string"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Nordic-Baltic 2024 — Quesito 5" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Gravitazione e Astrofisica,object/pendulum,object/rope-string,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -385,51 +336,25 @@ NORDıC‐BALTıC PHYsıCs OLYMPıAD 2024
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pendulum (object)|Pendulum]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1xwIRzHYUJpkZ0CYYKj3Dq7xdjPDJf42y/view)
 **Risposta:** **valori della soluzione ufficiale (sperimentale): i) A = (√(l₀/l₁) − 1)/(πφ/180°)²; A ≈ 0.07 (teorico 0.063; accettato 0.06-0.08) · ii) M/l = (m/l)(tg α₁ tg α₂ − 1) ≈ 0.12 g per metro (accettato 0.11-0.15 g)**
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-5.
-String e pendolo (10 punti)
-—
-Päivo Simson, Jaan Kalda.
-Strumenti: supporto con pinza; barra di filo
-che può essere fissato orizzontalmente al supporto;
-un pezzo di corda rossa e due pezzi di or-
-filo di anello; due blocchi di legno per la fissatura
-fili arancioni tra le pinze del supporto;
-due noci di acciaio; nastro di misura, prolungatore, per-
-un marchio di manente, un'impostazione di $m = 0.0889$ g.
-i) (5 punti) La formula dell'oscillazione
-periodo di un pendolo matematico è $T =
-2\pi\sqrt{l/g}$, where $l$ è la lunghezza del pendu-
-lum e $g$ è l'accelerazione dovuta alla gravità,
-vale solo per piccole oscillazioni. E' noto
-che, in realtà, il periodo $T$ dipende anche da
-l'ampiezza angolare $\alpha$, che è la massima-
-l'angolo di deviazione imum del pendolo da
-la posizione di equilibrio. Per angoli piccoli
-$\alpha < \pi/2$, una buona approssimazione è data da
-la formula $T = 2\pi\sqrt{l/g}\,(1 + A\alpha^2)$, dove $\alpha$
-è misurato in radiani e $A$ è una dimensione-
-meno costante. Trova il valore della costante
-$A$ sperimentale.
-ii) (5 punti) Trova la massa di un metros
-Vale la corda rossa.
-NORDıC-BALTıC PHYsıCs OLYMPıAD 2024
+5. CORDICELLA E PENDOLO (10 punti) — Päivo Simson, Jaan Kalda. Strumenti: supporto con morsetto; una barra filettata che può essere fissata orizzontalmente al supporto; un pezzo di cordicella rossa e due pezzi di cordicella arancione; due blocchi di legno per fissare le cordicelle arancioni tra il morsetto del supporto; due dadi d'acciaio; metro a nastro, goniometro, pennarello permanente, una graffa di $m = 0.0889$ g. i) (5 punti) La formula per il periodo di oscillazione di un pendolo matematico è $T = 2\pi\sqrt{l/g}$, dove $l$ è la lunghezza del pendolo e $g$ è l'accelerazione di gravità, valida solo per piccole oscillazioni. Si sa che, in realtà, il periodo $T$ dipende anche dall'ampiezza angolare $\alpha$, che è l'angolo di deviazione massima del pendolo rispetto alla posizione di equilibrio. Per angoli piccoli $\alpha < \pi/2$, una buona approssimazione è fornita dalla formula $T = 2\pi\sqrt{l/g}\,(1 + A\alpha^2)$, dove $\alpha$ si misura in radianti e $A$ è una costante adimensionale. Determina sperimentalmente il valore della costante $A$. ii) (5 punti) Determina la massa di un metro di cordicella rossa. OLIMPIADE DI FISICA NORDICO-BALTICA 2024
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pendulum (object)|Pendulum]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1xwIRzHYUJpkZ0CYYKj3Dq7xdjPDJf42y/view)
+**Risposta:** **valori della soluzione ufficiale (sperimentale): i) A = (√(l₀/l₁) − 1)/(πφ/180°)²; A ≈ 0.07 (teorico 0.063; accettato 0.06-0.08) · ii) M/l = (m/l)(tg α₁ tg α₂ − 1) ≈ 0.12 g per metro (accettato 0.11-0.15 g)**
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Nordic-Baltic 2024 — Quesito 6" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Gravitazione e Astrofisica,object/mirror"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Nordic-Baltic 2024 — Quesito 6" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Gravitazione e Astrofisica,object/mirror,topic/newtonian-mechanics,topic/geometric-optics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -486,25 +411,18 @@ tion? Assume that the cone is infinitely long.
 
 <div class="qlang-split" data-lang="it"></div>
 
-6.
-CONI (8 punti)
-— Jaan Kalda, Eppu Leinonen.
+6. CONEs (8 punti) — Jaan Kalda, Eppu Leinonen. i) (2 punti) La foto qui sotto mostra un disegno auto-anamorfico: un cuore rosso su sfondo verde. Il riflesso del cuore rosso nello specchio conico è un cuore verde ridotto. Qual è l'angolo al vertice dello specchio conico? Si possono effettuare misurazioni sulla foto. La distanza da cui è stata scattata la foto era molto maggiore del diametro del cuore rosso. Foto di Erik Mahieu, cfr. https://community.wolfram.com/groups/ -/m/t/2027565. ii) (1 punto) Un dischetto puntiforme di massa m può scivolare senza attrito lungo la superficie interna di un cono con angolo semiale $\theta$. L'accelerazione di gravità è g e è diretta lungo l'asse di simmetria del cono, nel vertice. Il dischetto inizia a scivolare da un punto P sulla superficie del cono con una velocità orizzontale tale che continuerà a muoversi alla stessa altezza fissa compiendo un moto circolare uniforme di raggio R. Qual è la sua velocità v? iii) (2,5 punti) Ora il dischetto inizia a scivolare orizzontalmente dallo stesso punto P di prima, ma la sua velocità iniziale è ridotta a v/2. Qual è la distanza minima tra il dischetto e l'asse del cono durante il moto successivo? iv) (2,5 punti) Ora il cono e il dischetto vengono portati in assenza di peso. Il dischetto parte di nuovo dal punto P con la stessa velocità della parte ii). Di quanti gradi ruoterà il vettore raggio tracciato dall'asse del cono al dischetto durante il moto successivo? Si assuma che il cono sia infinitamente lungo.
 
-i) (2 punti) La foto qui sotto mostra un disegno autoanamorfico — un cuore rosso su sfondo verde. L’immagine riflessa del cuore rosso in uno specchio conico è un cuore verde ridotto. Qual è l’angolo al vertice dello specchio conico?
-Puoi effettuare misurazioni dirette dalla foto. La distanza da cui è stata scattata la fotografia era molto maggiore del diametro del cuore rosso.
-Foto di Erik Mahieu, cf.
-https://community.wolfram.com/groups/
--/m/t/2027565.
-
-ii) (1 punto) Una palla puntiforme di massa m può scivolare senza attrito sulla superficie interna di un cono di semiangolo al vertice $\theta$. L’accelerazione gravitazionale è g e punta lungo l’asse di simmetria del cono al vertice. La palla parte da un punto P sulla superficie del cono con una velocità orizzontale tale che rimanga in moto circolare uniforme a un’altezza fissa, con raggio R. Qual è la sua velocità v?
-
-iii) (2,5 punti) Ora la palla parte orizzontalmente dallo stesso punto P come prima, ma la sua velocità iniziale è ridotta a v/2. Qual è la minima distanza tra la palla e l’asse del cono durante il moto successivo?
-
-iv) (2,5 punti) Ora il cono e la palla vengono trasportati in assenza di gravità. La palla parte nuovamente dal punto P con la stessa velocità del punto ii). Di quanti gradi ruoterà il vettore raggio tracciato dall’asse del cono alla palla durante il moto successivo? Si assuma che il cono sia infinitamente lungo.
+**Topic:** [[Newtonian Mechanics]], [[Geometric Optics]], [[Conservation of Energy]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Ray Tracing (metodo)|Ray Tracing]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Mirror (object)|Mirror]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1xwIRzHYUJpkZ0CYYKj3Dq7xdjPDJf42y/view)
+**Risposta:** **i) 2θ ≈ 71° (1.22 rad; accettato 65°-76°) · ii) v = √(Rg cotg θ) · iii) R_f = (1 + √33)R/16 ≈ 0.42 R · iv) φ = π/(2 sen θ)**
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Nordic-Baltic 2024 — Quesito 7" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Gravitazione e Astrofisica"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="Nordic-Baltic 2024 — Quesito 7" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Gravitazione e Astrofisica,topic/oscillations-e-waves,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -551,22 +469,18 @@ wave packet (a train of waves).
 
 <div class="qlang-split" data-lang="it"></div>
 
-7.
-ONDE (4 punti)
-— Janis Huns, Jaan
-Kalda. La relazione di dispersione (cioè la di‐ pendenza della frequenza circolare $\omega$ dal vettore d'onda $k = \frac{2\pi}{\lambda}$) delle onde capillari‐gravitazionali è
-$$\omega^2 = gk^\alpha + \frac{\sigma}{\rho}k^\beta,$$ dove $\sigma$ denota la tensione superficiale, $g =
-9.81\ \text{m s}^{-2}$, e $\rho = 1000\ \text{kg m}^{-3}$.
-i) (1 punto) determinare i valori degli espo‐ nenti $\alpha$ e $\beta$.
-F. Moisy, M. Rabaud, PRE 90, 023009 (2014)
-ii) (3 punti) Nell'immagine sopra, possiamo vedere come un oggetto che si muove con velocità costante
-$U
-= 60\ \text{cm s}^{-1}$ genera una scia — un insieme di onde di diverse lunghezze d'onda.
-Presta at‐ tenzione alle onde di corta lunghezza d'onda il cui fronte d'onda si estende dall'oggetto quasi fino ai bordi della foto: la presenza di un fronte d'onda molto lungo testimonia che per queste particolari onde, le velocità di fase e di gruppo sono uguali. Determina la tensione superficiale dell'acqua. Puoi prendere misure dalla foto. Nota che mentre la velocità di fase è la velocità di una fase costante dell'onda, la velocità di gruppo $v_g = \frac{d\omega}{dk}$ è la velocità di un pacchetto d'onda (un treno d'onde).
+7. Onde (4 punti) — Janis Huns, Jaan Kalda. La relazione di dispersione (ossia la dipendenza della frequenza angolare $\omega$ dal vettore d'onda $k = \frac{2\pi}{\lambda}$) delle onde capillari-gravitazionali è $$\omega^2 = gk^\alpha + \frac{\sigma}{\rho}k^\beta,$$, dove $\sigma$ denota la tensione superficiale, $g = 9.81\ \text{m s}^{-2}$ e $\rho = 1000\ \text{kg m}^{-3}$. i) (1 punto) Determinare i valori degli esponenti $\alpha$ e $\beta$. F. Moisy, M. Rabaud, PRE 90, 023009 (2014) ii) (3 punti) Nell'immagine sopra, possiamo vedere come un oggetto che si muove con velocità costante $U = 60\ \text{cm s}^{-1}$ generi un solco — un insieme di onde di diverse lunghezze d'onda. Prestare attenzione alle onde a corta lunghezza d'onda il cui cristoide si estende dall'oggetto quasi fino ai bordi della foto: la presenza di un fronte d'onda molto lungo testimonia che, per queste onde particolari, le velocità di fase e di gruppo sono uguali. Determinare la tensione superficiale dell'acqua. Si possono effettuare misurazioni sulla foto. Si noti che, mentre la velocità di fase è la velocità di una fase costante dell'onda, la velocità di gruppo $v_g = \frac{d\omega}{dk}$ è la velocità di un pacchetto d'onde (un treno d'onde).
+
+**Topic:** [[Oscillations & Waves]], [[Fluid Mechanics]]
+**Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1xwIRzHYUJpkZ0CYYKj3Dq7xdjPDJf42y/view)
+**Risposta:** **i) α = 1, β = 3 · ii) σ = ρU⁴ sen⁴ μ/(4g) ≈ 60 g s⁻² (μ ≈ 21.5°)**
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="Nordic-Baltic 2024 — Quesito 8" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Gravitazione e Astrofisica"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="Nordic-Baltic 2024 — Quesito 8" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Gravitazione e Astrofisica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -600,33 +514,19 @@ that of the other.
 
 <div class="qlang-split" data-lang="it"></div>
 
-8. AIRPLANES (7 punti)  Janis Huns, Jaan
-Calda, non è così.
-Due aerei si passano l'uno l'altro mentre volano.
-L'esercizio di un'attività di ricerca e di ricerca
-Mentre loro
-hanno velocità di volo identiche, velocità di terra
-sono $v_1$ e $v_2$, rispettivamente, e l'angolo
-tra i vettori di velocità è $\alpha$. Basato su
-Questa conoscenza, qual è il minimo possibile
-Valore
-i) 1 punto della velocità di volo degli aerei;
-ii) (3 punti) della velocità del vento alle altitudini
-- dei velivoli?
-iii) (3 punti) Rispondi alla domanda ii) se ora
-$v_1 = v_2 = v$, but it is known that the airspeed
-di uno degli aerei è due volte più grande di
-che dell'altro.
+8. Aerei (7 punti) — Janis Huns, Jaan
+Kalda. Due aerei si incrociano mentre volano a quote costanti. Pur avendo velocità aerodinamiche identiche, le loro velocità al suolo sono rispettivamente $v_1$ e $v_2$, e l'angolo tra i vettori velocità è $\alpha$. Sulla base di queste informazioni, qual è il valore minimo possibile i) (1 punto) della velocità aerodinamica degli aerei; ii) (3 punti) della velocità del vento alle quote degli aerei? iii) (3 punti) Rispondi alla domanda ii) se ora vale $v_1 = v_2 = v$, ma si sa che la velocità aerodinamica di uno degli aerei è il doppio di quella dell'altro.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Vector Decomposition (metodo)|Vector Decomposition]], [[Physical Modeling (metodo)|Physical Modeling]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1xwIRzHYUJpkZ0CYYKj3Dq7xdjPDJf42y/view)
+**Risposta:** **i) u_min = ½√(v₁² + v₂² − 2v₁v₂ cos α) · ii) w_min = |v₁² − v₂²|/(2√(v₁² + v₂² − 2v₁v₂ cos α)) · iii) w_min = (√(17 − 8 cos α) − 4 sen(α/2)) v/3**
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="Nordic-Baltic 2024 — Quesito 9" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Gravitazione e Astrofisica,object/ball,object/rope-string"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="Nordic-Baltic 2024 — Quesito 9" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Gravitazione e Astrofisica,object/ball,object/rope-string,topic/newtonian-mechanics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -664,51 +564,29 @@ counterclockwise?
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Ball (object)|Ball]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Ball (object)|Ball]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1xwIRzHYUJpkZ0CYYKj3Dq7xdjPDJf42y/view)
 **Risposta:** **i) θ = √((4/3)(AM/l)² − 1) ≈ 5.5 rad (circa 315°; AM/l ≈ 4.8) · ii) antioraria**
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-9. TRıANGLE (5 punti)  Jaan Kalda.
-Le tre piccole sfere di ferro identiche erano ini­
-di una dimensione di 0,6 mm
-formazione,
-collegati da non-massa
-fili allungati. Quando viene gettato in
-l'aria, il sistema ha sperimentato i seguenti
-condizioni: a) tutti i fili erano inizialmente stretti;
+9. TRIANGOLO (5 punti) — Jaan Kalda.
+Tre piccole sfere di ferro identiche erano inizialmente disposte a formare un triangolo equilatero, collegate da fili privi di massa e inestensibili. Una volta lanciato in aria, il sistema ha subito le seguenti condizioni: (a) inizialmente tutti i fili erano tesi;
 - **B.** tutte le palle avevano velocità diverse;
-- **C.** tutte le velocità erano limitate al piano
-del triangolo mentre il sistema è stato liberato
-- Si rientra nel campo gravitazionale terrestre.
-At a
-un certo momento $t = 0$, due fili rotti,
-lasciando due palle legate insieme mentre il
-Terza palla separata dal resto dei sistemi
-- Sì, signore. Il diagramma di accompagnamento raffigura la
-le posizioni delle tre palle e il resto-
-Filo di filamento all'interno del piano di origine
-un accordo in un momento successivo $t = T$
-Quando tutte le palle continuavano a fare il loro
-caduta libera. Per rispondere alle domande di seguito,
-può prendere misure dalla figura.
-I) (4 punti) In quante misura la ri-
-il filo di manovra ruota durante il periodo di tempo
-da $t = 0$ a $t = T$?
-ii) (1 punto) La rotazione in senso orario o
-- In senso contro orologio?
+- **C.** tutte le velocità erano confinate nel piano
+del triangolo mentre il sistema era in caduta libera nel campo gravitazionale terrestre. In un certo istante $t = 0$, due fili si sono rotti, lasciando due sfere legate insieme mentre la terza sfera si è separata dal resto del sistema. Il diagramma allegato rappresenta le posizioni di tutte e tre le sfere e del filo rimanente nel piano della loro disposizione iniziale, in un istante successivo $t = T$ in cui tutte le sfere stavano ancora continuando la loro caduta libera. Per rispondere alle domande seguenti, è possibile effettuare misurazioni a partire dalla figura. i) (4 punti) Di quanti gradi si è ruotato il filo rimanente nel periodo compreso tra $t = 0$ e $t = T$? ii) (1 punto) La rotazione è avvenuta in senso orario o antiorario?
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Ball (object)|Ball]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Ball (object)|Ball]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1xwIRzHYUJpkZ0CYYKj3Dq7xdjPDJf42y/view)
+**Risposta:** **i) θ = √((4/3)(AM/l)² − 1) ≈ 5.5 rad (circa 315°; AM/l ≈ 4.8) · ii) antioraria**
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="Nordic-Baltic 2024 — Quesito 10" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Gravitazione e Astrofisica,object/capacitor"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="Nordic-Baltic 2024 — Quesito 10" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Gravitazione e Astrofisica,object/capacitor,topic/circuits,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -749,14 +627,11 @@ the plastic wrap.
 
 <div class="qlang-split" data-lang="it"></div>
 
-10.
-FISICA IN CUCINA (12 punti)
-— Eero Uustalu, Jaan Kalda.
+10. Fisica in cucina (12 punti) — Eero Uustalu, Jaan Kalda. Strumenti: sacchetto di carta marrone laminato con pellicola di alluminio⋆; una spugna da cucina con il lato verde abrasivo (per rimuovere la vernice dalla superficie in alluminio del sacchetto laminato in alluminio, al fine di ottenere un buon contatto elettrico), due fogli di pellicola di alluminio⋆, due fogli di schiuma ammortizzante⋆, un pezzo quadrato di pannello laminato in legno, un foglio di pellicola trasparente per alimenti⋆, pennarello indelebile, forbici, micrometro, riga, multimetro con morsetti a coccodrillo. È possibile richiedere una sostituzione se gli articoli contrassegnati da un asterisco si danneggiano. La resistività dell'alluminio $\rho = 2.7 \times 10^{-8}\ \Omega\cdot\text{m}$; la permittività del vuoto $\epsilon_0 = 8.854 \times 10^{-12}\ \text{F m}^{-1}$. i) (6 punti) Determinare lo spessore del rivestimento in pellicola di alluminio del sacchetto di carta marrone. ii) (6 punti) Determinare la permittività relativa della pellicola trasparente per alimenti.
 
-Strumenti: busta di carta marrone laminata con alluminio⋆; spugna da cucina con lato verde abrasivo (per rimuovere la vernice dalla superficie di alluminio della busta laminata in modo da ottenere un buon contatto elettrico), due fogli di alluminio⋆, due fogli di schiuma ammortizzante⋆, un pezzo quadrato di piastra in legno laminato, un foglio di pellicola da cucina⋆, pennarello permanente, forbici, calibro, riga, multimetro con morsetti a grappolo.
-
-Puoi richiedere un ricambio se gli oggetti contrassegnati con uno star si danneggiano.
-Resistività dell’alluminio $\rho = 2.7 \times 10^{-8}\ \Omega\cdot\text{m}$; permittività del vuoto $\epsilon_0 = 8.854 \times 10^{-12}\ \text{F m}^{-1}$.
-
-i) (6 punti) Determinare lo spessore del rivestimento in alluminio della busta di carta marrone.
-ii) (6 punti) Determinare la permittività relativa della pellicola da cucina.
+**Topic:** [[Circuits]], [[Electrostatics]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Capacitor (object)|Capacitor]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1xwIRzHYUJpkZ0CYYKj3Dq7xdjPDJf42y/view)
+**Risposta:** **valori della soluzione ufficiale (sperimentale): i) t = ρl/(Rw) ≈ 6.3 µm · ii) ε = Cd/(ε₀S) ≈ 5 (accettato 4-5.5)**

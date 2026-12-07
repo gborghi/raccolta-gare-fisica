@@ -170,146 +170,123 @@ Si assuma per il massimo $T_1$ il valore trovato in D.4, si trovi il valore nume
 
 <div class="qlang-split" data-lang="en"></div>
 
-The James Webb Space Telescope (12 points)
+James Webb Space Telescope (12 points)
 
-This is a problem with the physics of the James Webb Space Telescope. Light from a star hits the primary mirror, which has an area of $A_\text{mirror} = 25\ \text{m}^2$, and reflects it onto the secondary mirror. The focal length of the system is $f = 130\ \text{m}$. The light is focused in the Integrated Science Instrument Module (ISIM), which contains the CCD (Charge-Coupled-Device) sensor.
+This is a problem concerning the physics of the James Webb Space Telescope. Light from a star strikes the primary mirror, which has an area of $A_\text{mirror} = 25\ \text{m}^2$, and is reflected onto the secondary mirror. The focal length of the system is $f = 130\ \text{m}$. The light is focused into the ISIM (Integrated Science Instrument Module), which contains the CCD (Charge-Coupled-Device) sensor.
 
-The report was published in the journal Science and Technology.
+Image source: NASA
 
 Part A. Display a star (1.8 points)
 
-The nearest red giant star is 89 light-years away, has a temperature of $T_\text{star} = 3600\ \text{K}$, and a diameter of $d_o = 1.7 \times 10^{11}\ \text{m}$.
+The nearest red giant star is located at a distance of 89 light-years, has a temperature of $T_\text{star} = 3600\ \text{K}$, and a diameter of $d_o = 1.7 \times 10^{11}\ \text{m}$.
 
 A.1
-Calculate the diameter of the image of the star focused on the sensitive surface of the CCD sensor.
-0.4pt
+Calculate the diameter of the image of the star focused on the sensitive surface of the CCD sensor. 0.4pt
 
 A.2
-Estimate the diameter of the maximum centre of diffraction on the sensitive surface of the CCD sensor. Assume a wavelength $\lambda = 800\ \text{nm}$, which is the wavelength of the maximum intensity of the red giant star.
-0.4pt
+Estimate the diameter of the central diffraction maximum on the sensitive surface of the CCD sensor. Assume a wavelength $\lambda = 800\ \text{nm}$, which is the wavelength of the intensity maximum of the red giant star. 0.4pt
 
 A.3
-If the CCD sensor is not cooled and can lose heat only by radiating it from the top of the sensitive surface, what would be the equilibrium temperature of the CCD in the area where the image of the red giant is formed?
-It is assumed that the surface of the CCD is that of a black body. A formula and a numerical estimate are provided.
-1.0pt
+If the CCD sensor is not cooled and can lose heat only by radiation from the top of the sensitive surface, what would be the equilibrium temperature of the CCD in the region where the image of the red giant is formed? Assume that the CCD surface behaves as a blackbody. Provide a formula and a numerical estimate. 1.0pt
 
-Part B. Counting of photons (1.8 points)
+Part B. Counting Photons (1.8 points)
 
-The absorption of a photon by the CCD sensor causes an electron to be emitted into the apparatus. This only happens if the photon has enough energy to excite an electron to overcome the energy gap $\Delta E_g$. It's assumed that every photon with enough energy excites an electron. There is also an electron leak through the gap due to the temperature of the CCD sensor; this is the dark current $i_d$ and is measured in number of electrons per second. It's a function of temperature according to the ratio.
+The absorption of a photon by the CCD sensor causes an electron to be emitted within the device. This occurs only if the photon has sufficient energy to excite an electron so that it can overcome the energy gap $\Delta E_g$. Assume that every photon with sufficient energy excites an electron. There is also an outflow of electrons through the gap due to the temperature of the CCD sensor; this is the dark current $i_d$, and it is measured in electrons per second. It is a function of temperature according to the relation
 
 $$i_d = i_0 e^{-|\Delta E_g|/6k_B T}. \quad (1)$$
 
 where $i_0$ is a constant.
 
-The graph shows how the dark current varies with temperature. The units for the dark current, $e^-/\text{s}$ shall be interpreted as an expression of the number of electrons per second count.
+The graph shows how the dark current varies with temperature. The units for the dark current, $e^-/\text{s}$, must be interpreted as an expression of the count of the number of electrons per second.
 
 B.1
-From the dark current chart, give an estimate of the order of magnitude of the temperature of a distant source of threshold thermal photons that would be able to excite just one electron in that pixel.
-0.4pt
+From the dark current graph, provide an estimate of the order of magnitude of the temperature of a distant source of threshold thermal photons that would just be able to excite a single electron in that pixel. 0.4pt
 
-The electrons are collected in a capacitor, and after a exposure time $\tau$, they are counted. There are three main sources of process errors: a fixed uncertainty in the counting process called a reading error; a distribution error according to the Poisson distribution associated with the dark current; a distribution error according to the Poisson distribution associated with the disclosure of the incident photon. The errors distributed according to Poisson distribution are equal to the square root of the number of counts associated with that process.
+Electrons are collected in a capacitor and, after an exposure time of $\tau$, are counted. There are three main sources of error in the process: a fixed uncertainty in the counting process called reading error; an error distributed according to the Poisson distribution associated with the dark current; and an error distributed according to the Poisson distribution associated with the detection of the incident photon. The errors distributed according to the Poisson distribution are equal to the square root of the number of counts associated with that process.
 
-The number of photons measured is equal to the number of electrons in the capacitor minus the number of electrons associated with the dark current.
+The measured number of photons is equal to the number of electrons in the capacitor minus the number of electrons associated with the dark current.
 
 B.2
-Write an expression for the total uncertainty of the $\sigma_t$ count, in the event of a reading error $\sigma_l$, a dark current $i_d$, a number of incident photons per second $p$, and an exposure time $\tau$.
-0.4pt
+Write an expression for the total uncertainty of the count $\sigma_t$, given a reading error $\sigma_l$, a dark current $i_d$, a number of incident photons per second $p$, and an exposure time $\tau$. 0.4pt
 
-For the remaining questions in this Part, the exposure time $\tau = 10^4\ \text{s}$ is assumed and the reading error is set to $\sigma_r = 14$.
+For the remaining questions in this part, assume an exposure time of $\tau = 10^4\ \text{s}$, and the reading error is set to the value $\sigma_r = 14$.
 
 B.3
-An operating temperature of $T_p = 7.5\ \text{K}$ is assumed. The minimum number of incident photons per second $p$ shall be calculated so that the number of photons is ten times the uncertainty of the count.
-0.5pt
+Assume an operating temperature of $T_p = 7.5\ \text{K}$. Calculate the minimum number of incident photons per second, $p$, such that the photon count is ten times the count uncertainty. 0.5pt
 
 B.4
-Assuming all photons are barely able to excite an electron through the energy gap what is the intensity of the photon source found in B.3 on the primary mirror? The result is expressed in $\text{W/m}^2$.
-0.5pt
+Assuming that all photons are just barely able to excite an electron across the energy gap, what is the intensity of the photon source found in B.3 on the primary mirror? Express the result in $\text{W/m}^2$. 0.5pt
 
-Part C. Passive cooling (4.4 points)
+Part C. Passive Cooling (4.4 points)
 
-A CCD sensor shall be kept at a low temperature. The first thing to do is put a screen on to protect it from the sun's rays.
+A CCD sensor must be kept at a low temperature. The first precaution is to place a shield over it to protect it from solar radiation.
 
-The solar panel consists of five separate reflective layers of thin sheets (in dark color in the figure); the radiant energy (in light color in the figure) of the sun affects the first leaf on the left and a certain amount of energy escapes between each pair of sheets.
+The solar screen consists of five separate reflective thin sheets (shown in dark color in the figure); the Sun's radiant energy (shown in light color in the figure) strikes the first sheet on the left, and a certain amount of energy escapes between each pair of sheets.
 
-Energy flow pattern: vertical (dark) lines represent the sheets, the energy flow (grey) takes place from left to right but, between the sheets, some of the energy flows upwards and outwards into space.
+Energy flow diagram: the dark vertical lines represent the sheets; the energy flow (gray) runs from left to right, but between the sheets, part of the energy flows upward and out into space.
 
-Left A simple model of two adjacent sheets, 1 and 2 separated by a distance $h$. The leaves don't touch each other and the perimeter communicates with space. For simplicity's sake, it's assumed that the sheets are parallel. The heat radiation can be exchanged between the sheets and the heat radiation can escape through the open space in the perimeter. The perimeter space on the right has been shaded to help with the viewing.
+On the left, a simple model of two adjacent sheets, 1 and 2, separated by a distance $h$. The sheets do not touch, and the perimeter is open to space. For simplicity, assume that the sheets are parallel. Thermal radiation can be exchanged between the sheets, and thermal radiation can escape through the open space at the perimeter. On the right, the perimeter space has been shaded to aid visualization.
 
-The following approximations shall be taken:
-- The sheets are square, each with an area of $A_\text{sheet} = 200\ \text{m}^2$.
-- The leaves are parallel and separated by $h = 25\ \text{cm}$ along the perimeter.
-- The sheets have an emission coefficient $\epsilon \ll 1$. It is assumed that all reflections outside the surface of the sheet are diffuse.
-The leaves are thin and the temperature on the front and back faces are the same and uniform.
-- The radiant flow fraction emitted by one sheet and absorbed by the adjacent sheet is $\alpha \leq 1$. This means that if surface 1 in figure 1 emits a quantity of heat $Q_1$ towards surface 2 then surface 2 will absorb a quantity of heat $\alpha Q_1$ from surface 1.
-- The amount of radiant flow expelled from the space along the perimeter between the two sheets is approximated as $\beta Q_{12}$ while $\alpha Q_{12}$ is the net flow between the two sheets. Si assuma $\beta < 1$. This means that the heat lost in the space between the two sheets is proportional to the net heat exchanged between the two sheets. This is a brutal approximation of the problem.
-The bottom temperature of space is negligible.
+Assume the following approximations: - The sheets are square, each with an area equal to $A_\text{sheet} = 200\ \text{m}^2$. - The sheets are parallel and spaced by $h = 25\ \text{cm}$ along the perimeter. - The sheets have an emissivity coefficient of $\epsilon \ll 1$. Assume that all reflections outside the sheet surfaces are diffuse. - The sheets are thin, and the temperatures on the front and back faces are equal and uniform. - The fraction of radiant flux emitted by one sheet and absorbed by the adjacent sheet is $\alpha \leq 1$. This means that if surface 1 in the figure emits a quantity of heat $Q_1$ toward surface 2, then surface 2 will absorb a quantity of heat $\alpha Q_1$ from surface 1. - The quantity of radiant flux expelled from the space along the perimeter between the two sheets is approximated as $\beta Q_{12}$, while $\alpha Q_{12}$ is the net flux between the two sheets. Assume $\beta < 1$. This is equivalent to saying that the heat lost to the space between the two sheets is proportional to the net heat exchanged between the two sheets. This is a crude approximation in the problem. - The background temperature of the space is negligible.
 
 C.1
-The first and fifth sheet balance temperatures are expressed in terms of the intensity of incident solar radiation $I_0$, the constants $\alpha$ and $\beta$, and the necessary physical constants. To simplify the expression, additional constants expressed as a function of $\alpha$ and $\beta$, etc. can be defined.
-2.4pt
+Derive the expression for the equilibrium temperatures of the first sheet and the fifth sheet in terms of the intensity of the incident solar radiation $I_0$, the constants $\alpha$ and $\beta$, and the necessary physical constants. To simplify the expression, it is possible to define additional constants expressed as functions of $\alpha$ and $\beta$, etc. 2.4pt
 
 C.2
-Numerical estimates for $\alpha$ and $\beta$ are obtained from the information on the geometry of the sheets by assuming an emission coefficient $\epsilon = 0.05$. It is recommended to consider the rectangular box model of the sheets presented above, where the side surface actually acts as an ideal absorber of radiant energy.
-1.6pt
+Numerical estimates for $\alpha$ and $\beta$ should be derived from the information on the geometry of the sheets, assuming an emissivity coefficient $\epsilon = 0.05$. It is recommended to consider the rectangular-box model of the sheets presented above, in which the side surface effectively acts as an ideal absorber of radiant energy. 1.6pt
 
 C.3
-Determine the temperature of sheets 1 and 5 numerically. The solar intensity is $I_0 = 1360\ \text{W/m}^2$.
-0.4pt
+Determine the temperatures of sheets 1 and 5 numerically. The solar intensity is $I_0 = 1360\ \text{W/m}^2$. 0.4pt
 
-The following is the list of the following: Cryogenic fridge. (Four points)
+Part D. Cryogenic refrigerator. (4 points)
 
-The final stage of the cooling system directly cools the CCD. A closed-loop cooling system has an input tube that inserts gaseous helium at constant pressure $P_1$. The helium flows through a spongy porous plug into a continuous pressure tube $P_2$. The tube carries the gas that cools the CCD. The gas helium then passes through a pump before returning to the input line.
+The final stage of the cooling system cools the CCD directly. A closed-cycle cooling system has an inlet tube that admits gaseous helium at constant pressure $P_1$. The helium flows through a porous sponge-like cavity (porous plug) into a constant-pressure tube $P_2$. The tube carries the gas that cools the CCD. The gaseous helium then passes through a pump before returning to the inlet line.
 
-Gas helium, supplied on the left at a well-defined $P_1$ pressure and temperature $T_1$ is forced through an intercavator to a well-defined $P_2$ pressure and temperature $T_2$ temperature and is removed from the right.
+Gaseous helium, supplied on the left at a well-defined pressure $P_1$ and temperature $T_1$, is forced through a gap at a well-defined pressure $P_2$ and temperature $T_2$, and is removed on the right.
 
-When the gas passes through the porous interface, the viscous friction with the thin walls of the channels in the spongy part has a significant effect; instead, there is no heat exchange from the gas during this process. The gas mass velocity in region 2 is only marginally greater than the gas mass velocity in region 1.
+When the gas passes through the porous interface, viscous friction with the thin walls of the channels in the spongy part has a significant effect; however, no heat is exchanged from the gas during this process. The velocity of the gas mass in region 2 is only marginally greater than the velocity of the gas mass in region 1.
 
-The helium is not a perfect gas, but it remains in the gas state throughout the process.
+Helium is not a perfect gas, but it remains in a gaseous state throughout the entire process.
 
 D.1
-Consider a mole of gas that crosses the interface from left to right. Complete the table in the answer sheet by writing '>' or '<' to identify the quantity to be greater, '=' to identify the quantities to be equal, or '?' if it is not possible to know which is greater or equal without further information.
-1.0pt
+Consider one mole of gas crossing the interface from left to right. Complete the table on the answer sheet by writing '>' or '<' to indicate which quantity must be greater, '=' to indicate which quantities must be equal, or '?' if it is impossible to tell which is greater or equal without further information. 1.0pt
 
 D.2
-A conserved physical quantity constructed from $U$ (internal energy), $P$ (pressure), and $V$ (volume) when a mole of gas passes through the interface is identified; the explanatory steps for how the conserved physical quantity is derived are shown.
-0.6pt
+Identify a conserved physical quantity constructed from $U$ (internal energy), $P$ (pressure), and $V$ (volume) when one mole of gas crosses the interface; show the explanatory steps for how the conserved physical quantity is derived. 0.6pt
 
-The response sheet contains internal energy charts per unit mass in relation to volume per unit mass for helium together with isotherms and constant entropy lines.
+The answer sheet contains graphs of internal energy per unit mass as a function of volume per unit mass for helium, together with the isotherms and the constant-entropy lines.
 
 D.3
-Assuming $V_2 = 0.100\ \text{m}^3/\text{kg}$ and $T_2 = 7.5\ \text{K}$, the graph is used to find a numerical value for the conserved physical size found in question D.2. You can see the construction on the chart.
-1.4pt
+Assuming $V_2 = 0.100\ \text{m}^3/\text{kg}$ and $T_2 = 7.5\ \text{K}$, use the graph to find a numerical value for the conserved physical quantity found in question D.2. Show the construction on the graph. 1.4pt
 
 D.4
-The maximum possible temperature is $T_1$. Show the building on the chart!
-0.8pt
+Find the maximum possible temperature for $T_1$. Show the construction on the graph! 0.8pt
 
 D.5
-Assume for the maximum $T_1$ the value found in D.4, the numerical value for $P_1$ is found.
-0.2pt
+Assume the value found in D.4 for the maximum $T_1$, and find the numerical value for $P_1$. 0.2pt
 
 <!--fig:start-->
-**p.1** — Schema del James Webb Space Telescope
+**p.1** — Diagram of the James Webb Space Telescope
 ![[_attachments/exam-theory-Q2-italiano_3/exam-theory-Q2-italiano_3_p1_f1.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.2** — Grafico corrente di buio in funzione della temperatura
+**p.2** — Dark current graph as a function of temperature
 ![[_attachments/exam-theory-Q2-italiano_3/exam-theory-Q2-italiano_3_p2_f2.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.3**  Scheme of energy flow between five sheets
+**p.3** — Diagram of the energy flow between five sheets
 ![[_attachments/exam-theory-Q2-italiano_3/exam-theory-Q2-italiano_3_p3_f3.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.4**  Geometry of two sheets at a distance d
+**p.4** — Geometry of the two sheets at a distance d
 ![[_attachments/exam-theory-Q2-italiano_3/exam-theory-Q2-italiano_3_p4_f4.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.5** — Schema refrigeratore criogenico flusso plug
+**p.5** — Cryogenic plug-flow chiller schematic
 ![[_attachments/exam-theory-Q2-italiano_3/exam-theory-Q2-italiano_3_p5_f5.png]]
 <!--fig:end-->
 

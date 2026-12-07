@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="PLANCKS 2021 — Porto — Quesito 1" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/mono"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="PLANCKS 2021 — Porto — Quesito 1" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/mono,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -72,27 +72,27 @@ $$|n_x=0, n_y=0, n_z=2\rangle = -\frac{2}{\sqrt{3}}|k=2, l=0, m=0\rangle + \sqrt
 
 **Meccanica quantistica**
 
-Considera una particella carica di massa $m$ e carica $q$ collocata in un potenziale armonico isotropo tridimensionale di frequenza $\omega_0$.
+Si consideri una particella carica di massa $m$ e carica $q$ posta in un potenziale armonico isotropo tridimensionale di frequenza $\omega_0$.
 
-**Questa 1 [30 punti]**
+**Domanda 1 [30 punti]**
 
-Supponiamo che la particella sia collocata in un campo magnetico $\boldsymbol{B} = \boldsymbol{B}_0 \sin(\omega t)$ indipendente dal tempo e spazialmente uniforme. Utilizzando la teoria della perturbazione di primo ordine indicare le transizioni consentite dallo stato di base, e calcolare l'ampiezza corrispondente per la probabilità di transizione e mostrare come si potrebbe calcolare la probabilità di transizione (non è necessario eseguire questo calcolo finale).
+Si supponga che la particella sia posta in un campo magnetico $\boldsymbol{B} = \boldsymbol{B}_0 \sin(\omega t)$ dipendente dal tempo e uniforme nello spazio. Utilizzando la teoria delle perturbazioni del primo ordine, si indichino le transizioni consentite a partire dallo stato fondamentale, si calcoli l'ampiezza corrispondente alla probabilità di transizione e si mostri come si potrebbe calcolare la probabilità di transizione (non è necessario eseguire questo calcolo finale).
 
 **Domanda 2 [70 punti]**
 
-Ora consideriamo un sistema di venti particelle identiche non interagiscono di massa $m$ e spin $1/2$, posizionate in tale potenziale armonico.
+Ora si consideri un sistema costituito da venti particelle identiche, non interagenti, di massa $m$ e spin $1/2$, poste in un tale potenziale armonico.
 
-- a. [25 punti] Determina l'energia di stato di base del sistema.
-- b. [45 punti] Supponiamo che sia applicato un campo magnetico costante $\boldsymbol{B}$. Mostrare che la sensibilità diamagnetico è costante.
+- a. [25 punti] Determina l'energia dello stato fondamentale del sistema.
+- b. [45 punti] Si supponga che venga applicato un campo magnetico costante $\boldsymbol{B}$. Dimostrare che la suscettività diamagnetica è costante.
 
 **Informazioni utili**
 
-Ricordate:
+Ricorda:
 
-- procedura minima di accoppiamento $\boldsymbol{p} \to \boldsymbol{p} - q\boldsymbol{A}$
-- il potenziale vettoriale di un campo magnetico uniforme può essere scritto come: $\boldsymbol{A} = \tfrac{1}{2}\,\boldsymbol{B} \times \boldsymbol{R}$
+- procedura di accoppiamento minimo $\boldsymbol{p} \to \boldsymbol{p} - q\boldsymbol{A}$
+- Il potenziale vettore per un campo magnetico uniforme può essere espresso come: $\boldsymbol{A} = \tfrac{1}{2}\,\boldsymbol{B} \times \boldsymbol{R}$
 
-Per le funzioni proprie del potenziale armonico isotropo tridimensionale, si possono utilizzare le seguenti informazioni, nella base $\{|n_x, n_y, n_z\rangle\}$:
+Puoi utilizzare le seguenti informazioni per le autofunzioni del potenziale armonico isotropo tridimensionale, nella base $\{|n_x, n_y, n_z\rangle\}$:
 
 $$|n_x=0, n_y=0, n_z=0\rangle = |k=0, l=0, m=0\rangle$$
 
@@ -122,7 +122,7 @@ $$|n_x=0, n_y=0, n_z=2\rangle = -\frac{2}{\sqrt{3}}|k=2, l=0, m=0\rangle + \sqrt
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="PLANCKS 2021 — Porto — Quesito 2" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/mono,object/electron"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="PLANCKS 2021 — Porto — Quesito 2" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/mono,object/electron,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -223,91 +223,82 @@ where $\mathbf{R}_{m,n} = m\mathbf{a}_1 + n\mathbf{a}_2$ is a Bravais lattice si
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Strice legame**
+**Tight-Binding**
 
 ### Introduzione
 
-Il problema dello spettro di un gas elettronico in un campo magnetico è risolto con la prescrizione minima di accoppiamento
+Il problema dello spettro di un gas di elettroni in un campo magnetico viene affrontato mediante la prescrizione dell'accoppiamento minimo.
 
 $$
 \frac{\nabla_i}{i} \to \frac{\nabla_i}{i} - \frac{q}{\hbar}\mathbf{A}(\mathbf{r}) \tag{1}
 $$
 
-dove $\mathbf{A}$ è il potenziale vettoriale e il campo magnetico è $\mathbf{B} = \nabla \times \mathbf{A}$. Non è difficile dimostrare che in due dimensioni, per un $\mathbf{B}$ uniforme normale al gas elettronico, si dispone di uno spettro discreto di livelli di Landau,
+dove $\mathbf{A}$ è il potenziale vettore e il campo magnetico è $\mathbf{B} = \nabla \times \mathbf{A}$. Non è difficile dimostrare che in due dimensioni, per un $\mathbf{B}$ uniforme normale al gas di elettroni, si ha uno spettro discreto di livelli di Landau,
 
 $$
 \epsilon_n = \left(n + \frac{1}{2}\right)\hbar\omega_c, \qquad \omega_c = \frac{eB}{m} \tag{2}
 $$
 
-dove $\omega_c$ è la frequenza angolare classica delle orbite di elettroni. Inoltre, ogni livello ha una degenerazione (senza contazione dello spin) pari al numero di quantitati di flusso nel campione, ovvero: pari a $BA/\phi_0$, dove $A$ è l'area e $\phi_0 = h/e$ il quantum di flusso.
+dove $\omega_c$ è la frequenza angolare classica delle orbite elettroniche. Inoltre, ogni livello ha una degenerazione (senza contare lo spin) pari al numero di quanti di flusso nel campione, cioè pari a $BA/\phi_0$, dove $A$ è l'area e $\phi_0 = h/e$ è il quanto di flusso.
 
-In presenza di un potenziale di rete questo problema diventa considerevolmente più complicato.
+In presenza di un potenziale reticolare, questo problema diventa considerevolmente più complicato.
 
-Un modello di legame stretto (TB) assume una base locale, con uno o più stati $|\phi_i\rangle$ in ogni cella di unità di rete e è definito da due set di parametri:
+Un modello di legame stretto (TB) assume una base locale, con uno o più stati $|\phi_i\rangle$ in ogni cella elementare del reticolo, ed è definito da due insiemi di parametri:
 
 - energie orbitali locali: $|\phi_i\rangle\,\epsilon_i\,\langle\phi_i|$;
-- amplitudini di salto tra orbitali locali: $|\phi_i\rangle\,t_{ij}\,\langle\phi_j|$.
+- ampiezze di salto tra orbitali locali: $|\phi_i\rangle\,t_{ij}\,\langle\phi_j|$.
 
-Lo stato generale è definito dalle sue amplitudini in questa base
+Lo stato generale è definito dalle sue ampiezze in questa base.
 
 $$
 |\psi\rangle = \sum_i c_i\,|\phi_i\rangle \tag{3}
 $$
 
-e per una griglia cristallina, il teorema di Bloch può essere usato per risolvere gli stati propri di Hamilton.
+E, per un reticolo cristallino, il teorema di Bloch può essere utilizzato per determinare gli autostati dell'hamiltoniana.
 
-Il campo magnetico viene introdotto aggiungendo fasi complesse alle amplitudini di salto (sostituzione di Beierls)
+Il campo magnetico viene introdotto aggiungendo fasi complesse agli ampiezze di salto (sostituzione di Peierls).
 
 $$
 t_{ij} \to e^{i\phi_{ij}}\,t_{ij} \tag{4}
 $$
 
-con l'unico requisito che la somma delle fasi lungo un ciclo sia proporzionale al flusso magnetico nell'area chiusa dal ciclo. La scelta in Fig. 1 corrisponde a un flusso nel quadrato di $Ba^2 = \phi$.
+Con l'unico requisito che la somma delle fasi lungo un loop sia proporzionale al flusso magnetico nell'area delimitata dal loop. La scelta in Fig. 1 corrisponde a un flusso nel quadrato di $Ba^2 = \phi$.
 
 ![[_attachments/PLANCKS_2021/PLANCKS_2021_p2_f1.png]]
 
-*Figura 1  Con $t$ reale questa scelta di fasi descrive il movimento in un campo magnetico perpendicolare al piano con flusso nel quadrato di $Ba^2 = \phi$.*
+*Figura 1 — Con $t$ reale, questa scelta di fasi descrive il moto in un campo magnetico perpendicolare al piano, con flusso pari al quadrato di $Ba^2 = \phi$.*
 
-### 1. La rete quadrata
+### 1. La reticolatura quadrata
 
-Supponiamo una rete quadrata con siti $\mathbf{R}_{m,n} := a(m\,\hat{\mathbf{e}}_x + n\,\hat{\mathbf{e}}_y)$ con amplitudini di salto non zero $-t$ ($t>0$) solo tra i vicini più vicini. Prendete $0 \le m \le N_L - 1$ e $0 \le n \le N_W - 1$ ($N_W N_L$ cellule unità). Si può prendere l'energia del sito a zero (centro di banda).
+Si consideri un reticolo quadrato con siti $\mathbf{R}_{m,n} := a(m\,\hat{\mathbf{e}}_x + n\,\hat{\mathbf{e}}_y)$ e ampiezze di salto non nulle $-t$ ($t>0$) solo tra i vicini più prossimi. Si prendano $0 \le m \le N_L - 1$ e $0 \le n \le N_W - 1$ ($N_W N_L$ celle unitarie). Si può porre l'energia del sito uguale a zero (centro della banda).
 
-- **1.1. [20 punti]** È possibile scegliere tra le fasi per rappresentare un campo magnetico uniforme che colpisce solo i legami lungo $x$, $\langle\psi_{m,n}|\mathcal{H}|\psi_{m\pm 1,n}\rangle$. - Fa' così. Si noti che si rompe l'invarianza traslazionale solo lungo la direzione $y$. Utilizzare il teorema di Bloch lungo $x$ per ridurre il problema del valore proprio di Hamiltonian, per un dato $k_x$, a una catena di stretta legame 1D con un'energia in loco $V_n(k_x)$ che varia lungo la catena ed è periodica. Determina $V_n(k_x)$.
+- **1.1. [20 punti]** Puoi scegliere delle fasi per rappresentare un campo magnetico uniforme che agisce solo sui legami lungo $x$, $\langle\psi_{m,n}|\mathcal{H}|\psi_{m\pm 1,n}\rangle$. Procedi pure e fallo. Nota che rompi l'invarianza traslazionale solo lungo la direzione $y$. Usa il teorema di Bloch lungo $x$ per ridurre il problema degli autovalori dell'hamiltoniana, per un dato $k_x$, a una catena a legami forti 1D con un'energia sul sito $V_n(k_x)$ che varia lungo la catena ed è periodica. Determina $V_n(k_x)$.
 
-- **1.2. [15 punti]** In una situazione realistica, il flusso per unità cellulare, $Ba^2$, è molto inferiore al quantum di flusso. Confirmare questo calcolo calcolando per $a \sim 1\,\text{Å}$ il valore di $B$ tale che $Ba^2 = \phi_0$. Mostrare che il potenziale $V_n(k)$, per i valori sensibili di $B$, ha una lunghezza d'onda molto maggiore rispetto all'intervallo della rete $a$. Ottieni un limite continuum per la tua equazione TB supponendo che le amplitudini di legame stretto variano lentamente con l'indice $n$ e possa essere rappresentata da una funzione continua di $y$ calcolata al coordinato del sito $y_n = na$, che può essere ampliata in una serie di potenze. Per un dato $k_x$, si ottiene un'equazione di Schrödinger in 1D (insieme $y$) per una particella in un potenziale $V(y, k_x)$.
+- **1.2. [15 punti]** In una situazione realistica, il flusso per cella unitaria, $Ba^2$, è molto minore del quanto di flusso. Conferma ciò stimando, per $a \sim 1\,\text{Å}$, il valore di $B$ tale che $Ba^2 = \phi_0$. Mostra che il potenziale $V_n(k)$, per valori ragionevoli di $B$, ha una lunghezza d'onda molto maggiore della distanza reticolare $a$. Ottieni un limite continuo per la tua equazione TB assumendo che le ampiezze di legame stretto variino lentamente con l'indice $n$ e possano essere rappresentate da una funzione continua di $y$ calcolata nella coordinata del sito $y_n = na$, la quale può essere sviluppata in una serie di potenze. Per un dato $k_x$, si ottiene un'equazione di Schrödinger in 1D (lungo $y$) per una particella in un potenziale $V(y, k_x)$.
 
-- **1.3. [15 punti]** Cercare una soluzione vicina al minimo potenziale. Riduci il problema a quello di un oscillatore armonico e prova a dimostrare quanto segue:
+- **1.3. [15 punti]** Cerca una soluzione vicina al minimo del potenziale. Riduci il problema a quello di un oscillatore armonico e prova a dimostrare quanto segue:
 - Lo spettro di bassa energia assume la forma
-    $$
-    \epsilon_r = -4t + \left(r + \frac{1}{2}\right)\hbar\omega, \qquad r = 0, 1, 2, \dots \tag{5}
-    $$
-- se il periodo potenziale $Ma$ è maggiore della larghezza $N_W a$ del campione, ogni livello presenta una degenerazione
-    $$p = N_W N_L / M;$$
-- La forma dello spettro di Eq. 5 si applica solo a $r \ll M$.
+$$ \epsilon_r = -4t + \left(r + \frac{1}{2}\right)\hbar\omega, \qquad r = 0, 1, 2, \dots \tag{5} $$ - se il periodo potenziale $Ma$ è maggiore della larghezza $N_W a$ del campione, ogni livello ha una degenerazione $$p = N_W N_L / M;$$ - La forma dello spettro dell'Eq. 5 vale solo per $r \ll M$.
 
-### 2. Il graphene lattice
+### 2. La struttura reticolare del grafene
 
-Il caso della rete di grafene porta ulteriori complicazioni. La rete di pelliccia non è una rete di Bravais e ha due atomi di carbonio per unità di cellula (vedi figura 1). 2). Lo stato generale è
+Il caso del reticolo del grafene comporta ulteriori complicazioni. Il reticolo a nido d'ape non è un reticolo di Bravais e presenta due atomi di carbonio per cella unitaria (vedi Fig. 2). Lo stato generale è
 
 $$|\psi\rangle = \sum_{\mathbf{R}_{m,n}} a_{m,n}\,|\phi^A_{m,n}\rangle + b_{m,n}\,|\phi^B_{m,n}\rangle$$
 
-dove $\mathbf{R}_{m,n} = m\mathbf{a}_1 + n\mathbf{a}_2$ è un sito della rete Bravais e $|\phi^A_{m,n}\rangle$ e $|\phi^B_{m,n}\rangle$ sono le due orbitali locali nella cella unità $\mathbf{R}_{m,n}$. In un modello minimo le energie del sito di tutti gli orbitali locali sono prese come zero e un'ampiezza di salto non zero, $-t$, ($t \approx 3\,\text{eV}$) esiste solo tra i vicini più vicini. Il campo magnetico può essere introdotto con fasi che riguardano solo i legami che collegano gli orbitali con lo stesso $n$.
+dove $\mathbf{R}_{m,n} = m\mathbf{a}_1 + n\mathbf{a}_2$ è un sito del reticolo di Bravais, e $|\phi^A_{m,n}\rangle$ e $|\phi^B_{m,n}\rangle$ sono i due orbitali locali nella cella elementare $\mathbf{R}_{m,n}$. In un modello minimale, si assume che le energie dei siti di tutti gli orbitali locali siano nulle e che un'ampiezza di salto diversa da zero, $-t$, ($t \approx 3\,\text{eV}$), esista solo tra i vicini più prossimi. Il campo magnetico può essere introdotto mediante fasi che influenzano solo i legami che collegano orbitali con lo stesso $n$.
 
 ![[_attachments/PLANCKS_2021/PLANCKS_2021_p2_f2.png]]
 
-*Figura 2  Rete di graphene con traduzioni di base di rete.*
+*Figura 2 — Rete del grafene con le traslazioni di rete fondamentali.*
 
-- **2.1. [20 punti]** Utilizzare il teorema di Bloch per ridurre il problema del valore proprio a una catena 1D con due tipi di atomi con un salto spaziale dipendente $t_n(k_1)$. Nel grafene, le energie interessanti sono vicine allo zero. Per ottenere questi stati si considerano i seguenti suggerimenti.
+- **2.1. [20 punti]** Utilizzare il teorema di Bloch per ridurre il problema degli autovalori a una catena unidimensionale con due tipi di atomi e un salto di tunneling $t_n(k_1)$ dipendente dallo spazio. Nel grafene, le energie di interesse sono vicine a zero. Per ottenere questi stati, si considerino i seguenti suggerimenti.
 
-- **2.2. [20 punti]** Utilizzare un cambiamento di fase degli orbitali locali per ridurre l'equazione TB della catena $AB$ alla forma
-  $$\epsilon\,\tilde{a}_n(k_1) = -t\left[2\cos\left(\frac{k_1 a}{2} - n\pi\frac{\varphi}{\phi_0}\right)\tilde{b}_n(k_1) - \tilde{b}_{n-1}(k_1)\right]$$
-  $$\epsilon\,\tilde{b}_n(k_1) = -t\left[2\cos\left(\frac{k_1 a}{2} - n\pi\frac{\varphi}{\phi_0}\right)\tilde{a}_n(k_1) - \tilde{a}_{n+1}(k_1)\right]$$
+- **2.2. [20 punti]** Utilizzare una variazione di fase degli orbitali locali per ridurre l'equazione TB della catena $AB$ alla forma
+$$\epsilon\,\tilde{a}_n(k_1) = -t\left[2\cos\left(\frac{k_1 a}{2} - n\pi\frac{\varphi}{\phi_0}\right)\tilde{b}_n(k_1) - \tilde{b}_{n-1}(k_1)\right]$$ $$\epsilon\,\tilde{b}_n(k_1) = -t\left[2\cos\left(\frac{k_1 a}{2} - n\pi\frac{\varphi}{\phi_0}\right)\tilde{a}_n(k_1) - \tilde{a}_{n+1}(k_1)\right]$$
 
-- **2.3. [10 punti]** Si possono ottenere stati a bassa energia $|\epsilon| \ll t$, con funzioni d'onda che variano lentamente su scala atomica, vicini a valori di $n$ in modo tale che
-  $$2\cos\left(\frac{k_1 a}{2} - n\pi\frac{\varphi}{\phi_0}\right) = 1.$$
-Espandi il termine cosino circa $\bar{n}$, usa un'approssimazione continuum per le amplitudini come hai fatto per la rete quadrata, e ottieni le equazioni nella forma
-  $$\begin{bmatrix} 0 & \hat{A}^\dagger(\partial_y, y) \\ \hat{A}(\partial_y, y) & 0 \end{bmatrix}\begin{bmatrix} \psi_a(y) \\ \psi_b(y) \end{bmatrix} = \epsilon\begin{bmatrix} \psi_a(y) \\ \psi_b(y) \end{bmatrix}$$
-in cui il commutatore $[\hat{A}(\partial_y, y), \hat{A}^\dagger(\partial_y, y)]$ è un numero c. Ricordate il rapporto di commutazione degli operatori di oscillatori armonici, $[a, a^\dagger] = 1$, e provate a calcolare da questo lo spettro di bassa energia.
+- **2.3. [10 punti]** È possibile ottenere stati a bassa energia $|\epsilon| \ll t$, con funzioni d'onda a variazione lenta su scala atomica, in prossimità di valori di $n$ tali che
+$$2\cos\left(\frac{k_1 a}{2} - n\pi\frac{\varphi}{\phi_0}\right) = 1.$$ Sviluppa il termine coseno attorno a $\bar{n}$, usa un'approssimazione a continuum per le ampiezze come hai fatto per il reticolo quadrato, e ottieni equazioni della forma $$\begin{bmatrix} 0 & \hat{A}^\dagger(\partial_y, y) \\ \hat{A}(\partial_y, y) & 0 \end{bmatrix}\begin{bmatrix} \psi_a(y) \\ \psi_b(y) \end{bmatrix} = \epsilon\begin{bmatrix} \psi_a(y) \\ \psi_b(y) \end{bmatrix}$$ in cui il commutatore $[\hat{A}(\partial_y, y), \hat{A}^\dagger(\partial_y, y)]$ è un numero c. Richiama la relazione di commutazione degli operatori dell'oscillatore armonico, $[a, a^\dagger] = 1$, e prova a ricavare da questa lo spettro a bassa energia.
 
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1_6pqIWnapRDoRH2RWzmWRwg_1F9qG151/view)
 **Topic:** [[Modern-Quantum Physics]], [[Magnetism]]
@@ -317,7 +308,7 @@ in cui il commutatore $[\hat{A}(\partial_y, y), \hat{A}^\dagger(\partial_y, y)]$
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="PLANCKS 2021 — Porto — Quesito 3" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/astrophysics,argomento/gravitazione-e-astrofisica,difficolta/5,multidisciplina/multi,object/star"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="PLANCKS 2021 — Porto — Quesito 3" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/astrophysics,argomento/gravitazione-e-astrofisica,difficolta/5,multidisciplina/multi,object/star,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -380,21 +371,21 @@ $$\frac{M_{disk}}{M_*} > 0.5\left(\frac{H}{R_{disk}}\right)$$
 
 <div class="qlang-split" data-lang="it"></div>
 
-L'evoluzione dei dischi di accrescimento
+**L'evoluzione dei dischi di accrezione**
 
 ### Introduzione
 
-Le stelle si formano attraverso il crollo gravitazionale di dense nuvole molecolari. La specifica dinamica angolare del gas nella nube molecolare corrisponde tipicamente alla specifica dinamica angolare del gas in un disco circonstellare. In molti casi il disco è confinato così vicino al disco a metà piano che ad una prima approssimazione, si può assumere il disco come un flusso di gas bidimensionale, la cosiddetta approssimazione del disco sottile, dove lo spessore del disco, $H(r) \ll r$.
+Le stelle si formano tramite il collasso gravitazionale di nubi molecolari dense. Il momento angolare specifico del gas presente nella nube molecolare di solito coincide con il momento angolare specifico del gas nel disco circumstellare. In molti casi il disco è confinato così strettamente nel piano medio del disco che, in prima approssimazione, si può considerare il disco come un flusso gassoso bidimensionale, la cosiddetta approssimazione del disco sottile, in cui lo spessore del disco è $H(r) \ll r$.
 
 ![[_attachments/PLANCKS_2021/PLANCKS_2021_p3_f1.png]]
 
 **Domanda 1 [20 punti]**
 
-Per semplicità, supponiamo che il disco sia otticamente spessore e verticalmente isotermico, con una velocità sonora costante, $c_s$, e una pressione data da $P(r, z) = \rho(r, z)\,c_s^2(r)$. Se il gas è in equilibrio idrostatico nella direzione verticale $z$ (nessun movimento di massa in questa direzione), mostrare che il profilo di densità verticale, $\rho(z)$, è un profilo gaussiano. In questo esercizio si può considerare la massa del disco trascurabile quando si confronta con la massa della stella, quindi la forza gravitazionale è principalmente dovuta alla stella.
+Per semplicità, si assuma che il disco sia otticamente spesso e verticalmente isotermo, con velocità del suono costante, $c_s$, e pressione data da $P(r, z) = \rho(r, z)\,c_s^2(r)$. Se il gas è in equilibrio idrostatico nella direzione verticale $z$ (nesso moto di massa in questa direzione), si dimostri che il profilo di densità verticale, $\rho(z)$, è un profilo gaussiano. In questo esercizio si può considerare trascurabile la massa del disco rispetto alla massa della stella, per cui la forza gravitazionale è dovuta principalmente alla stella.
 
 **Domanda 2 [30 punti]**
 
-L'evoluzione di un disco piatto e geometricamente sottile deriva dalle equazioni di conservazione della massa e del momento angolare. Considera un disco sottile caratterizzato da una densità superficiale $\Sigma(r, t)$ (la massa per unità di superficie del disco, $\Sigma(r, t) \approx \rho(r, t) \times H(r)$), velocità radiale $V_r(r, t)$ e velocità angolare $\Omega(r)$. La conservazione del momento angolare è data dall'equazione
+L'evoluzione di un disco piatto e geometricamente sottile deriva dalle equazioni di conservazione della massa e del momento angolare. Si consideri un disco sottile caratterizzato da una densità superficiale $\Sigma(r, t)$ (la massa per unità di area superficiale del disco, $\Sigma(r, t) \approx \rho(r, t) \times H(r)$), da una velocità radiale $V_r(r, t)$ e da una velocità angolare $\Omega(r)$. La conservazione del momento angolare è data dall'equazione
 
 $$
 r\frac{\partial}{\partial t}(r^2\Omega\Sigma) + \frac{\partial}{\partial r}(r^2\Omega \cdot r\Sigma V_r) = \frac{1}{2\pi}\frac{\partial G}{\partial r} \tag{1}
@@ -402,7 +393,7 @@ $$
 
 $\nu$ è la viscosità cinematica, $G$ è la coppia viscosa esercitata dall'anello esterno sull'anello interno e ha la forma $G = 2\pi r \cdot \nu\Sigma r\,\dfrac{d\Omega}{dr}\cdot r$.
 
-Ottieni l'equazione di conservazione della massa in coordinate cilindriche e insieme all'equazione 1 ottieni l'equazione che rappresenta l'evoluzione del disco (assumiamo che la velocità angolare sia kepleriana),
+Ottieni l'equazione di conservazione della massa in coordinate cilindriche e, insieme all'equazione 1, ottieni l'equazione che descrive l'evoluzione del disco (supponi che la velocità angolare sia kepleriana),
 
 $$
 \frac{\partial\Sigma}{\partial t} = \frac{3}{r}\frac{\partial}{\partial r}\left[r^{1/2}\frac{\partial}{\partial r}\left(\nu\Sigma r^{1/2}\right)\right] \tag{2}
@@ -410,23 +401,23 @@ $$
 
 **Domanda 3 [30 punti]**
 
-In generale, l'equazione 2 è un'equazione di diffusione non lineare, poiché la viscosità cinematica $\nu$ può essere una funzione di $\Sigma$, $r$ e tempo. Se supponiamo una viscosità costante $\nu$ nel disco completo, l'equazione è lineare.
+In generale, l'equazione 2 è un'equazione di diffusione non lineare, poiché la viscosità cinematica $\nu$ può essere una funzione di $\Sigma$, $r$ e del tempo. Se si assume una viscosità costante $\nu$ nel disco intero, l'equazione è lineare.
 
-Mostrare che per un disco di viscosità costante, l'equazione è un'equazione di diffusione pura,
+Mostrare che, per un disco a viscosità costante, l'equazione è un'equazione di diffusione pura,
 
 $$\frac{\partial f}{\partial t} = D\frac{\partial^2 f}{\partial R^2}$$
 
-e determinare la scala temporale tipica dell'evoluzione del disco (chiamata anche scala temporale viscosa). [Suggestone: considera $R = 2r^{1/2}$ e $f = (3/2)\Sigma R$].
+e determina la scala temporale tipica dell'evoluzione del disco (detta anche scala temporale viscosa). [Suggerimento: considera $R = 2r^{1/2}$ e $f = (3/2)\Sigma R$].
 
-Secondo lei, come si può ottenere la scala temporale dell'evoluzione del disco dalle osservazioni?
+Secondo te, in che modo si potrebbe ricavare dalle osservazioni la scala temporale dell'evoluzione del disco?
 
 **Domanda 4 [20 punti]**
 
-Nelle domande precedenti abbiamo supposto che la massa del disco sia trascurabile rispetto alla massa della stella. Qui, vogliamo discutere la validità di questa ipotesi. Poiché il disco è molto grande, per semplicità si approssima il disco con un foglio infinito con densità di superficie costante $\Sigma$ e spessore $H$. Mostrare che la massa del disco non è trascurabile quando
+Nelle domande precedenti abbiamo supposto che la massa del disco sia trascurabile rispetto alla massa della stella. Qui vogliamo discutere la validità di questa ipotesi. Poiché il disco è molto grande, per semplicità lo approssimiamo con un foglio infinito avente densità superficiale costante $\Sigma$ e spessore $H$. Dimostra che la massa del disco non è trascurabile quando
 
 $$\frac{M_{disk}}{M_*} > 0.5\left(\frac{H}{R_{disk}}\right)$$
 
-[Suggestone: Determina l'accelerazione gravitazionale sopra la foglia a causa della massa del disco e confronta questa accelerazione con la componente verticale della gravità stellare a $z = H$]
+[Suggerimento: determina l'accelerazione di gravità al di sopra della lamina dovuta alla massa del disco e confronta questa accelerazione con la componente verticale della gravità stellare in $z = H$]
 
 **Fonte:** [Testo (PDF) — p.20](https://drive.google.com/file/d/1_6pqIWnapRDoRH2RWzmWRwg_1F9qG151/view)
 **Topic:** [[Astrophysics]], [[Fluid Mechanics]]
@@ -436,7 +427,7 @@ $$\frac{M_{disk}}{M_*} > 0.5\left(\frac{H}{R_{disk}}\right)$$
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="PLANCKS 2021 — Porto — Quesito 4" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/fluid-mechanics,argomento/fluidi,difficolta/5,multidisciplina/multi"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="PLANCKS 2021 — Porto — Quesito 4" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/fluid-mechanics,argomento/fluidi,difficolta/5,multidisciplina/multi,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -499,45 +490,39 @@ where $\tilde{R}(\omega)$ is the transfer function (susceptibility) of the mediu
 
 ### 1. Una sfera vuota all'interno di un fluido
 
-Un buco sferico di raggio $R_0$ (vedi figura. 1) si forma improvvisamente in un fluido perfettamente incompressibile (massa specifica $\rho$; peso trascurabile). Il raggio del buco è piccolo rispetto alla dimensione del fluido circostante.
+Una cavità sferica di raggio $R_0$ (vedi Fig. 1) si forma improvvisamente in un fluido perfettamente incomprimibile (massa specifica $\rho$; peso trascurabile). Il raggio della cavità è piccolo rispetto alle dimensioni del fluido circostante.
 
 ![[_attachments/PLANCKS_2021/PLANCKS_2021_p4_f1.png]]
 
-*Figura 1  Buco sferico che si forma in un fluido perfettamente incompressibile.*
+*Figura 1 — Formazione di una cavità sferica in un fluido perfettamente incomprimibile.*
 
-- **1.1. [32,5 punti]** Prove che il tempo necessario per riempire completamente il buco è
-  $$
-  T = \sqrt{\frac{3\rho}{2p_0}}\int_0^{R_0}\frac{dr}{\sqrt{(R_0/r)^3 - 1}} \tag{1}
-  $$
-con $p_0$ corrispondente alla pressione a "infinity".
+- **1.1. [32,5 punti]** Dimostra che il tempo necessario affinché il fluido riempia completamente il foro è
+$$ T = \sqrt{\frac{3\rho}{2p_0}}\int_0^{R_0}\frac{dr}{\sqrt{(R_0/r)^3 - 1}} \tag{1} $$ con $p_0$ corrispondente alla pressione all'«infinito».
 
-- **1.2. [17.5 punti]** Per calcolare questo tempo, è necessario valutare l'integrale:
-  $$
-  \int_0^{R_0}\frac{dr}{\sqrt{(R_0/r)^3 - 1}} \tag{2}
-  $$
-Il tuo compito è trovare il valore di questa integrale in termini di funzioni beta o gamma. Dopo di che, scegliere il tuo metodo di integrazione numerica preferito e trovare il valore numerica per questa stessa integrale e confrontare entrambi. Suggerimento: utilizzare la normalizzazione $x = r/R_0$. Puoi fare le iterazioni numeriche a mano o puoi mettere il tuo computer a farlo per te, usando un linguaggio di programmazione come Python o uno simile.
+- **1.2. [17,5 punti]** Per calcolare questo tempo, dobbiamo valutare l'integrale:
+$$ \int_0^{R_0}\frac{dr}{\sqrt{(R_0/r)^3 - 1}} \tag{2} $$ Il tuo compito è trovare il valore di questo integrale in termini di funzioni beta o gamma. Successivamente, scegli il tuo metodo di integrazione numerica preferito, determina il valore numerico dello stesso integrale e confronta i due risultati. Suggerimento: usa la normalizzazione $x = r/R_0$. Puoi eseguire le iterazioni numeriche a mano oppure farle fare al tuo computer, usando un linguaggio di programmazione come Python o uno simile.
 
 ### 2. Campo di polarizzazione
 
-La polarizzazione è il campo vettoriale che esprime la densità ($C/m^2$) dei momenti di dipole elettrici permanenti o indotti in un materiale dielettrico. Quando si applica un campo elettrico esterno, le molecole del materiale acquisiscono un ulteriore momento di dipolo elettrico che viene preso per essere polarizzato. Considera che questa polarizzazione segue l'equazione differenziale che relaziona la polarizzazione di un materiale al campo elettrico applicato può essere scritto, nel dominio temporale:
+La polarizzazione è il campo vettoriale che esprime la densità ($C/m^2$) dei momenti di dipolo elettrico permanenti o indotti in un materiale dielettrico. Quando applichiamo un campo elettrico esterno, le molecole del materiale acquisiscono un momento di dipolo elettrico aggiuntivo che si considera polarizzato. Si consideri che questa polarizzazione obbedisce all'equazione differenziale che lega la polarizzazione di un materiale al campo elettrico applicato; tale equazione può essere scritta, nel dominio del tempo:
 
 $$
 \frac{d^2 P}{dt^2} + \gamma\frac{dP}{dt} + \omega_0^2 P - \nu\omega_p^2 P = \epsilon_0\omega_p^2 E(t) \tag{3}
 $$
 
-dove $\omega_0^2 = \dfrac{e^2}{4\pi\epsilon_0 m R_0^3}$, $\gamma = \dfrac{1}{\tau}$, $\omega_p^2 = \dfrac{Ne^2}{\epsilon_0 m}$ e $N$ il numero di cariche per unità di volume. In metalli $\nu = 0$ e per un dielettrico non polare isotropo $\nu$ è teoricamente $1/3$.
+dove $\omega_0^2 = \dfrac{e^2}{4\pi\epsilon_0 m R_0^3}$, $\gamma = \dfrac{1}{\tau}$, $\omega_p^2 = \dfrac{Ne^2}{\epsilon_0 m}$ e $N$ sono il numero di cariche per unità di volume. Nei metalli $\nu = 0$ e, per un dielettrico isotropo non polare, $\nu$ è teoricamente $1/3$.
 
-Come sappiamo, le trasformazioni di Fourier, dirette e inverse, e gli integrali di convoluzione sono uno degli strumenti teorici più preziosi dei fisici e degli ingegneri. Ci danno una chiara corrispondenza tra i domini temporali e frequenti. Si può scegliere un dominio per risolvere un problema (tempo o dominio di frequenza) che ci permette di fare le matematica in quello più facile. L'equazione 3 può essere scritta nel dominio di frequenza come:
+Come sappiamo, le trasformate di Fourier, diretta e inversa, e gli integrali di convoluzione sono tra gli strumenti teorici più preziosi per fisici e ingegneri. Essi ci forniscono una chiara corrispondenza tra il dominio del tempo e il dominio della frequenza. Si può scegliere un dominio per risolvere un problema (il dominio del tempo o il dominio della frequenza), il che ci consente di eseguire i calcoli in quello più semplice. L'equazione 3 può essere scritta nel dominio della frequenza come:
 
 $$\tilde{P}(\omega) = \tilde{R}(\omega)\,\tilde{E}(\omega)$$
 
-in cui $\tilde{R}(\omega)$ è la funzione di trasferimento (sospensibilità) del mezzo. Nel caso generale, la sensibilità è un tensore, ma in questo esercizio la consideriamo una quantità scalare.
+dove $\tilde{R}(\omega)$ è la funzione di trasferimento (suscettività) del mezzo. Nel caso generale, la suscettività è un tensore, ma in questo esercizio la consideriamo una grandezza scalare.
 
-- **2.1. [20 punti]** Nel limite di $\gamma \to 0$, trovare espressioni per le parti reali e immaginarie di $\tilde{R}(\omega) = \tilde{\chi}(\omega) = \chi_r(\omega) + i\chi_i(\omega)$.
+- **2.1. [20 punti]** Nel limite di $\gamma \to 0$, trovare le espressioni per le parti reale e immaginaria di $\tilde{R}(\omega) = \tilde{\chi}(\omega) = \chi_r(\omega) + i\chi_i(\omega)$.
 
-- **2.2. [7,5 punti]** In questo limite, trovare la risposta del sistema ad un campo elettrico applicato pari a zero per $t < 0$ e $E_0$ per $t > 0$ (funzione di gravità). Scarica $P(t)$ e commenta fisicamente il risultato.
+- **2.2. [7.5 punti]** In questo limite, determina la risposta del sistema a un campo elettrico applicato nullo per $t < 0$ e $E_0$ per $t > 0$ (funzione di Heaviside). Traccia il grafico di $P(t)$ e commenta fisicamente il risultato.
 
-- **2.3. [22,5 punti]** Se $\gamma \neq 0$, con $\dfrac{\gamma}{\omega_0} \ll 1$, commenta l'ampiezza dell'oscillazione risultante, la sua energia e la corrispondente dissipazione attraverso $\gamma$ (sempre rispettando la condizione $\gamma \ll \omega_0$). Qual è il valore di $P$ quando $t \to \infty$? Negliodare l'energia elettromagnetica irradiata e tutte le altre modalità di decadimento dovute alle interazioni con altre particelle.
+- **2.3. [22,5 punti]** Se $\gamma \neq 0$, con $\dfrac{\gamma}{\omega_0} \ll 1$, commenta l'ampiezza dell'oscillazione risultante, la sua energia e la corrispondente dissipazione attraverso $\gamma$ (rispettando sempre la condizione $\gamma \ll \omega_0$). Qual è il valore di $P$ quando $t \to \infty$? Si trascurino l'energia elettromagnetica irradiata e tutti gli altri modi di decadimento dovuti alle interazioni con altre particelle.
 
 **Fonte:** [Testo (PDF) — p.25](https://drive.google.com/file/d/1_6pqIWnapRDoRH2RWzmWRwg_1F9qG151/view)
 **Topic:** [[Fluid Mechanics]], [[Electromagnetism]]
@@ -547,7 +532,7 @@ in cui $\tilde{R}(\omega)$ è la funzione di trasferimento (sospensibilità) del
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="PLANCKS 2021 — Porto — Quesito 5" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/astrophysics,argomento/gravitazione-e-astrofisica,difficolta/5,multidisciplina/multi,object/planet,object/star"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="PLANCKS 2021 — Porto — Quesito 5" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/astrophysics,argomento/gravitazione-e-astrofisica,difficolta/5,multidisciplina/multi,object/planet,object/star,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -602,45 +587,45 @@ where $\Omega = \sqrt{GM/r^3}$ and $c$ is the speed of sound.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Esoplaneti**
+**Esopianeti**
 
 ### Introduzione
 
-La scoperta del premio Nobel del 2019 del pianeta che orbita intorno a una stella simile al sole ha segnato, nel 1995, l'inizio di un nuovo settore della moderna astrofisica. Oggi sono stati rilevati più di 4000 esopianeti che orbitano intorno ad altri "sole". I risultati mostrano che i pianeti sono onnipresenti nella nostra galassia, ma anche che i pianeti rocciosi sono probabilmente i più comuni tra questi. Gli studi complementari permettono di caratterizzare i pianeti in modo molto dettagliato. La misurazione di masse e di raggi precisi (e quindi di densità media) sta impostando forti vincoli sulla loro struttura interna e sulla loro composizione. Il rilevamento delle atmosfere degli esopianeti fornisce importanti indizi sulla loro natura e sui processi di formazione. Le prospettive di rilevare e caratterizzare un'altra Terra sono ora uno dei principali fattori di sviluppo di nuovi strumenti e missioni spaziali da parte delle principali agenzie internazionali (ESO, ESA, NASA).
+La scoperta, premiata con il Nobel nel 2019, del pianeta in orbita attorno a una stella simile al Sole segnò, nel 1995, l'inizio di un intero nuovo campo dell'astrofisica moderna. Oggi sono stati individuati più di 4000 esopianeti in orbita attorno ad altri "soli". I risultati mostrano che i pianeti sono onnipresenti nella nostra Galassia, ma anche che i pianeti rocciosi sono probabilmente i più comuni tra questi. Studi complementari stanno consentendo di caratterizzare i pianeti in grande dettaglio. La misurazione di masse e raggi precisi (e quindi delle densità medie) sta imponendo forti vincoli sulla loro struttura e composizione interne. La rilevazione delle atmosfere degli esopianeti fornisce indizi importanti sulla loro natura e sui processi di formazione. Le prospettive di rilevare e caratterizzare un'altra Terra sono ora uno dei principali motori dello sviluppo di nuovi strumenti e missioni spaziali da parte delle principali agenzie internazionali (ESO, ESA, NASA).
 
 Le seguenti domande si concentrano su alcuni aspetti della rilevazione e della caratterizzazione dei pianeti, ma anche su alcuni problemi e sfide interessanti sollevati dai modelli di formazione dei pianeti. Tutte le domande sono indipendenti e possono essere risolte in qualsiasi ordine.
 
 **Domanda 1 [25 punti]**
 
-Uno dei principali metodi di rilevamento ed caratterizzazione degli esopianeti (il cosiddetto metodo Radial-Velocity) si basa sulla misurazione della velocità di Doppler della stella mentre oscilla intorno al centro di massa del sistema stellare-planetario.
+Uno dei principali metodi per la rilevazione e la caratterizzazione degli esopianeti (il cosiddetto metodo della velocità radiale) si basa sulla misura della velocità Doppler della stella mentre questa oscilla attorno al centro di massa del sistema stella-pianeta.
 
-Supponiamo che si abbia un pianeta simile a Giove, con masse solari $\sim 10^{-3}$, che orbita intorno a una stella di massa solare in orbita circolare. Supponiamo che il periodo orbitale sia di 12 anni e che il raggio orbitale del pianeta sia di 5.2 AU (Unità astronomiche; 1 AU = $150 \times 10^6$ km). Usando principi semplici, derivare un'espressione che relaziona il rapporto di massa ($M_{star}/M_{planet}$) con il rapporto di velocità orbitale ($V_{star}/V_{planet}$) dei due corpi intorno al centro di massa comune.
+Si supponga di avere un pianeta simile a Giove, con massa pari a $\sim 10^{-3}$ masse solari, in orbita circolare attorno a una stella di massa solare. Si supponga che il periodo orbitale sia di 12 anni e che il raggio orbitale del pianeta sia di 5,2 UA (unità astronomiche; 1 UA = $150 \times 10^6$ km). Utilizzando principi semplici, si ricavi un'espressione che metta in relazione il rapporto di massa ($M_{star}/M_{planet}$) con il rapporto delle velocità orbitali ($V_{star}/V_{planet}$) dei due corpi attorno al centro di massa comune.
 
-Calcolare la velocità orbitale attesa della stella (in unità di km/s).
+Calcola la velocità orbitale attesa della stella (in unità di km/s).
 
 **Domanda 2 [25 punti]**
 
-Supponendo che il pianeta sia in equilibrio termico con la stella e che l'energia ricevuta dal pianeta sia rapidamente distribuita sulla sua superficie (cioè che il pianeta abbia una temperatura uniforme), mostrare che la temperatura del pianeta è proporzionale a $T_\star\sqrt{R_\star/D}$, dove $T_\star$, $R_\star$ e $D$ sono la temperatura della stella, il suo raggio e la distanza tra la stella e il pianeta, rispettivamente.
+Supponendo che il pianeta sia in equilibrio termico con la stella e che l'energia ricevuta dal pianeta si distribuisca rapidamente sulla sua superficie (ossia che il pianeta abbia una temperatura uniforme), dimostrare che la temperatura del pianeta è proporzionale a $T_\star\sqrt{R_\star/D}$, dove $T_\star$, $R_\star$ e $D$ sono rispettivamente la temperatura della stella, il raggio della stella e la distanza tra la stella e il pianeta.
 
-Commento sulla natura fisica del fattore di proporzionalità.
+Commenta la natura fisica del fattore di proporzionalità.
 
 **Domanda 3 [25 punti]**
 
-Una frazione significativa degli esopianeti conosciuti sono giganti, simili a Giove, ma che orbitano intorno alle loro stelle ospite a distanze molto brevi. Questo solleva diverse domande sulla formazione e l'evoluzione dei pianeti, ma anche sull'esistenza stessa di questi mondi. Supponiamo che il pianeta gigante sopra menzionato sia in realtà a 0,05 UA da una stella simile al Sole, in modo tale che la sua temperatura sia di 1250 K.
+Una frazione significativa degli esopianeti conosciuti sono giganti, simili a Giove, ma orbitano attorno alle loro stelle ospiti a distanze molto ridotte. Ciò solleva diversi interrogativi sulla formazione e sull'evoluzione dei pianeti, ma anche sull'esistenza stessa di questi mondi. Si supponga che il pianeta gigante sopra menzionato si trovi effettivamente a 0,05 UA da una stella simile al Sole, in modo che la sua temperatura sia di 1250 K.
 
-Usando semplici principi, discutete se l'atmosfera di questo pianeta può sopravvivere contro l'evaporazione. Per semplicità, supponiamo che: 1) l'atmosfera di un pianeta simile a Giove sia composta da idrogeno, 2) il pianeta abbia la metà della massa di Giove ma la stessa densità media (Dati per Giove: M = $1.898 \times 10^{27}$ kg, R = 70 000 km).
+Utilizzando principi semplici, discuti se l'atmosfera di questo pianeta può sopravvivere all'evaporazione. Per semplicità, supponi che: 1) l'atmosfera di un pianeta simile a Giove sia composta da idrogeno, 2) il pianeta abbia metà della massa di Giove ma la stessa densità media (Dati per Giove: M = $1.898 \times 10^{27}$ kg, R = 70 000 km).
 
-**Questa 4 [25 punti]**
+**Domanda 4 [25 punti]**
 
-I pianeti si formano in dischi di gas e polvere che si formano come risultato del processo di formazione stellare. In questi dischi, si prevede che i solidi crescano attraverso collisioni su scala temporale di diversi milioni di anni, portando alla fine a oggetti di dimensioni planetarie.
+I pianeti si formano in dischi di gas e polvere che si originano come esito del processo di formazione stellare. In questi dischi, ci si aspetta che i corpi solidi crescano per collisioni nell'arco di scale temporali di diversi milioni di anni, portando infine alla formazione di oggetti di dimensioni planetarie.
 
-Una delle più grandi sfide del processo di formazione dei pianeti è legata al fatto che, in un disco, il gas (che compone il 99% della massa del disco) e i solidi non ruotano alla stessa velocità. Questo porta ad una trazione di gas che farà cadere nella stella piccoli cavimenti di dimensioni di un metro in scala temporale di poche migliaia di anni.
+Una delle maggiori sfide del processo di formazione dei pianeti è legata al fatto che, in un disco, il gas (che costituisce il 99% della massa del disco) e i solidi non ruotano alla stessa velocità. Ciò genera una resistenza del gas che farà sì che piccoli ciottoli delle dimensioni di un metro cadano sulla stella nell'arco di alcune migliaia di anni.
 
-Supponiamo di avere un disco di gas e polvere la cui densità e temperatura diminuiscono con la distanza dalla stella. Mostrare che, in tali circostanze, si prevede che la velocità del gas sarà data da
+Supponi di avere un disco di gas e polvere la cui densità e temperatura diminuiscono con la distanza dalla stella. Dimostra che, in tali circostanze, ci si aspetta che la velocità del gas sia data da
 
 $$v_{dust} \times \left(1 - \frac{c^2}{r^2\Omega^2}\right)^{1/2},$$
 
-dove $\Omega = \sqrt{GM/r^3}$ e $c$ è la velocità del suono.
+dove $\Omega = \sqrt{GM/r^3}$ e $c$ rappresentano la velocità del suono.
 
 **Fonte:** [Testo (PDF) — p.32](https://drive.google.com/file/d/1_6pqIWnapRDoRH2RWzmWRwg_1F9qG151/view)
 **Topic:** [[Astrophysics]], [[Gravitation]]
@@ -650,7 +635,7 @@ dove $\Omega = \sqrt{GM/r^3}$ e $c$ è la velocità del suono.
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="PLANCKS 2021 — Porto — Quesito 6" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/astrophysics,argomento/gravitazione-e-astrofisica,difficolta/5,multidisciplina/multi"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="PLANCKS 2021 — Porto — Quesito 6" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/astrophysics,argomento/gravitazione-e-astrofisica,difficolta/5,multidisciplina/multi,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -715,47 +700,44 @@ Speed of light: $c = 3 \times 10^8\ \text{m/s}$
 
 ### Introduzione
 
-Il modello cosmologico più semplice scientificamente non triviale può essere ottenuto con le considerazioni newtoniane, supponendo che una massa, $M$, sia isotropicamente distribuita in un volume, $V_3$, attorno ad un'origine arbitraria. Supponiamo che, in un dato momento, una galassia generica con massa $m$ sia a distanza $a(t)$ dall'origine.
+Il modello cosmologico scientificamente non banale più semplice può essere ottenuto mediante considerazioni newtoniane, supponendo che una massa, $M$, sia distribuita in modo isotropo in un volume, $V_3$, attorno a un'origine arbitraria. Si supponga che, in un dato istante, una galassia generica di massa $m$ si trovi a una distanza $a(t)$ dall'origine.
 
 **Domanda 1 [16 punti]**
 
-Utilizzare la seconda legge di Newton e la legge della Gravitazione Universale per ottenere un'equazione di movimento per $a(t)$.
+Utilizza la seconda legge di Newton e la legge di gravitazione universale per ottenere un'equazione del moto per $a(t)$.
 
 **Domanda 2 [16 punti]**
 
-Mostrare che questa equazione di movimento ammette l'integrale:
+Mostrare che questa equazione del moto ammette l'integrale:
 
 $$\frac{1}{2}\dot{a}^2 = \frac{GM}{a} - \frac{k}{2},$$
 
-in cui $k$ è una costante di integrazione.
+dove $k$ è una costante di integrazione.
 
 **Domanda 3 [16 punti]**
 
-Supponiamo che la massa $M$ sia costituita da polvere senza pressione distribuita omogenea con densità $\rho(t)$, all'interno del raggio $a(t)$ di una sfera. Inserire questa massa nell'equazione precedente per ottenere un'espressione per il quadrato del tasso di espansione, $H = \dot{a}/a$, in termini di densità. Questa equazione è conosciuta come equazione di Friedmann ed è stata ottenuta dal polimatico russo Alexander Friedmann (18881925) nel 1922 nel contesto della Teoria della Relatività Generale, il che significa che questa equazione è più generale delle considerazioni newtoniane presunte per la derivazione di cui sopra (piccole velocità, $v/c \ll 1$, e campi gravitazionali deboli, $V/c^2 \ll 1$, dove $V$ è il potenziale gravitazionale).
+Si supponga che la massa $M$ sia costituita da polvere priva di pressione, distribuita omogeneamente con densità $\rho(t)$, all'interno del raggio $a(t)$ di una sfera. Si inserisca questa massa nell'equazione precedente per ottenere un'espressione per il quadrato del tasso di espansione $H = \dot{a}/a$ in funzione della densità. Questa equazione è nota come equazione di Friedmann ed è stata ottenuta dal polimata russo Alexander Friedmann (1888–1925) nel 1922 nel contesto della teoria della relatività generale; ciò significa che questa equazione è più generale delle considerazioni newtoniane assunte per la derivazione sopra esposta (velocità piccole, $v/c \ll 1$, e campi gravitazionali deboli, $V/c^2 \ll 1$, dove $V$ è il potenziale gravitazionale).
 
-**Questa 4 [16 punti]**
+**Domanda 4 [16 punti]**
 
-Supponiamo che la massa $M$ sia costante per ottenere una relazione tra $\rho(t)$ e $a(t)$.
+Si assuma che la massa $M$ sia costante per ottenere una relazione tra $\rho(t)$ e $a(t)$.
 
 **Domanda 5 [36 punti]**
 
-Nella teoria della relatività generale la costante di integrazione, $k$, è associata alla curvatura spaziale dell'universo. Ci sono tre possibili geometrie da considerare:
+Nella teoria della relatività generale, la costante di integrazione $k$ è associata alla curvatura spaziale dell'Universo. Ci sono tre geometrie possibili da considerare:
 
-- a. Universo chiuso per $k > 0$, corrispondente a un Universo con geometria spaziale di una sfera tridimensionale, $S^3$, con raggio di curvatura, $R(t)$, correlato al modello di cui sopra per
-  $$\frac{k}{a(t)^2} = \frac{1}{R(t)^2},$$
-associato al volume $V_3(t) = 2\pi^2 R(t)^3$;
-- b. Universo piatto per $k = 0$, corrispondente a un Universo con geometria spaziale di uno spazio euclidico tridimensionale, $E^3$, per il quale $R \to \infty$;
+- a. Universo chiuso per $k > 0$, che corrisponde a un Universo con una geometria spaziale di una sfera tridimensionale, $S^3$, con raggio di curvatura, $R(t)$, legato al modello sopra indicato da
+$$\frac{k}{a(t)^2} = \frac{1}{R(t)^2},$$ associato al volume $V_3(t) = 2\pi^2 R(t)^3$;
+- b. Universo piatto per $k = 0$, che corrisponde a un Universo con geometria spaziale dello spazio euclideo tridimensionale, $E^3$, per il quale $R \to \infty$;
 - c. Universo aperto per $k < 0$, che corrisponde a un Universo con geometria spaziale di un iperboloide tridimensionale, $H^3$.
 
-Mostrare che l'evoluzione dell'universo può essere compresa per questi tre diversi casi riscrivendo l'equazione di Friedmann come
+Mostra che l'evoluzione dell'Universo può essere compresa per questi tre casi diversi riscrivendo l'equazione di Friedmann come
 
 $$\frac{1}{2}\dot{a}^2 = -V_{eff}(a) - \frac{k}{2},$$
 
-dove $V_{eff}(a) = -4\pi G\rho a^2/3$, disegnando il diagramma di $V_{eff}(a)$ come funzione di $a$ e discutendo come $a(t)$ evolve come funzione del tempo cosmico, $t$.
+dove $V_{eff}(a) = -4\pi G\rho a^2/3$, tracciando il diagramma di $V_{eff}(a)$ in funzione di $a$ e discutendo di come $a(t)$ evolva in funzione del tempo cosmico, $t$.
 
-**Constanti rilevanti:**
-Costante gravitazionale di Newton: $G = 6.67 \times 10^{-11}\ \text{m}^3\,\text{kg}^{-1}\,\text{s}^{-2}$
-Velocità della luce: $c = 3 \times 10^8\ \text{m/s}$
+**Costanti rilevanti:** Costante gravitazionale di Newton: $G = 6.67 \times 10^{-11}\ \text{m}^3\,\text{kg}^{-1}\,\text{s}^{-2}$ Velocità della luce: $c = 3 \times 10^8\ \text{m/s}$
 
 **Fonte:** [Testo (PDF) — p.38](https://drive.google.com/file/d/1_6pqIWnapRDoRH2RWzmWRwg_1F9qG151/view)
 **Topic:** [[Astrophysics]], [[Gravitation]]
@@ -765,7 +747,7 @@ Velocità della luce: $c = 3 \times 10^8\ \text{m/s}$
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="PLANCKS 2021 — Porto — Quesito 7" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/electron"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="PLANCKS 2021 — Porto — Quesito 7" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/electron,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -815,32 +797,32 @@ Quantum sensors are another technology gaining extreme relevance. An example is 
 
 ### Introduzione
 
-La nanotecnologia è un settore emergente che ha rivoluzionato la fine e l'inizio del XX e XXI secolo, rispettivamente. Questo campo ha già dimostrato numerosi vantaggi per migliorare il livello della nostra società. In particolare, Spintronics ha un ruolo preponderante nella crescita e processi veloci applicati a diversi dispositivi come laptop, desktop, workstation e server.
+La nanotecnologia è un settore emergente che ha rivoluzionato la fine del XX secolo e l'inizio del XXI secolo, rispettivamente. Questo campo ha già dimostrato numerosi vantaggi per migliorare il livello della nostra società. In particolare, la spintronica svolge un ruolo preponderante nella crescita e nei processori veloci impiegati in diversi dispositivi, come laptop, desktop, workstation e server.
 
-Una svolta fu l'invenzione di un'incontro magnetico costituito da due elettrodi che sono materiali ferromagnetici che coniugano un materiale non magnetico, tutto a spessore di nanometro (Fig. 1). Questi dispositivi possono rilevare l'unità binaria (*bit*) nelle comunicazioni informatiche e digitali, in particolare per sistemi di archiviazione delle informazioni come il disco rigido (HDD). La corrente elettrica in questi dispositivi è costituita da due correnti parziali in un materiale ferromagnetico, e sia con elettroni spin-up che spin-down. Inoltre, possono presentare due configurazioni diverse relative alla direzione relativa dei strati FM (questi strati sono solitamente metalli).
+Una svolta è stata l'invenzione di giunzioni magnetiche costituite da due elettrodi, realizzati in materiali ferromagnetici, che racchiudono tra loro un materiale non magnetico, tutti con spessore nanometrico (Fig. 1). Questi dispositivi possono rilevare l'unità binaria (*bit*) nell'informatica e nelle comunicazioni digitali, in particolare nei sistemi di archiviazione delle informazioni come i dischi rigidi (HDD). La corrente elettrica in questi dispositivi è composta da due correnti parziali all'interno di un materiale ferromagnetico, ciascuna costituita da elettroni con spin orientato verso l'alto o verso il basso. Inoltre, essi possono presentare due configurazioni diverse legate alla direzione relativa degli strati FM (questi strati sono di solito metalli).
 
 ![[_attachments/PLANCKS_2021/PLANCKS_2021_p7_f1.png]]
 
-*Figura 3  Due materiali FM che si uniscono a un materiale non magnetico.*
+*Figura 3 — Due materiali FM che racchiudono a sandwich un materiale non magnetico.*
 
 **Domanda 1 [15 punti]**
 
-Spiegate il principio di funzionamento di questi nanodivisi e come possono misurare un po'.
+Spiega il principio di funzionamento di questi nanodispositivi e come possono misurare un bit.
 
 **Domanda 2 [20 punti]**
 
-Considera che la giunzione magnetica è una valvola a spin, ad esempio. lo strato non magnetico è un metallo. Qual è l'espressione della sensibilità massima (massimo di magnetoresistenza) del sistema di valvole a spin utilizzando il modello più semplice? [Suggerimento: considera la variazione della resistenza]
+Si consideri che la giunzione magnetica è una valvola di spin, ad esempio lo strato non magnetico è un metallo. Qual è l'espressione della sensibilità massima del sistema a valvola di spin (il massimo della magnetoresistenza) utilizzando il modello più semplice? [Suggerimento: si consideri la variazione di resistenza]
 
 **Domanda 3 [40 punti]**
 
-Considerate ora una barriera di giunzione del tunnel magnetico (MTJ) in cui lo strato non magnetico è un isolante. Non tenendo conto del contributo magnetico, considerando gli strati metallici, determinare l'espressione generale della corrente del tunnel attraverso il MTJ.
+Si consideri ora una barriera di giunzione tunnel magnetica (MTJ) in cui lo strato non magnetico è un isolante. Trascurando il contributo magnetico relativo agli strati metallici, si determini l'espressione generale della corrente di tunneling attraverso l'MTJ.
 
-**Questa 4 [25 punti]**
+**Domanda 4 [25 punti]**
 
-I sensori quantistici sono un'altra tecnologia che sta diventando estremamente rilevante. Un esempio è il nanoparticelle quantiche che possono essere utilizzate come sensori per applicazioni biomediche.
+I sensori quantistici sono un'altra tecnologia che sta acquisendo un'importanza estrema. Un esempio sono le nanoparticelle di punti quantici, che possono essere utilizzate come sensori per applicazioni biomediche.
 
-- 4.1 Determinare l'espressione generale tra il bandgap ($E_g$) dei punti quantistici e la sua controparte a granel.
-- 4.2 Cosa si aspetta per $E_g$ del punto quantistico se la curvatura della banda parabolica semplice presenta una parabola fortemente curva?
+- 4.1 Determinare l'espressione generale che lega il bandgap ($E_g$) dei punti quantici al suo omologo nel materiale bulk.
+- 4.2 Cosa ci si aspetta per l'$E_g$ del punto quantico se la curvatura della banda parabolica semplice presenta una parabola fortemente curva?
 
 **Fonte:** [Testo (PDF) — p.43](https://drive.google.com/file/d/1_6pqIWnapRDoRH2RWzmWRwg_1F9qG151/view)
 **Topic:** [[Modern-Quantum Physics]], [[Magnetism]]
@@ -850,7 +832,7 @@ I sensori quantistici sono un'altra tecnologia che sta diventando estremamente r
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="PLANCKS 2021 — Porto — Quesito 8" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/astrophysics,argomento/gravitazione-e-astrofisica,difficolta/5,multidisciplina/multi"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="PLANCKS 2021 — Porto — Quesito 8" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/astrophysics,argomento/gravitazione-e-astrofisica,difficolta/5,multidisciplina/multi,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -953,53 +935,53 @@ You may again assume a flat universe.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Consequenze cosmologiche dei campi scalari**
+**Conseguenze cosmologiche dei campi scalari**
 
 ### Introduzione
 
-Dal 2012 alla scoperta di una particella simile a Higgs al LHC, sappiamo che i campi scalari fondamentali sono tra i blocchi di costruzione della Natura. Esploreremo alcune conseguenze cosmologiche di tali campi scalari. Supponiamo universi omogenei e isotropi, per i quali l'equazione di Friedmann è
+Dalla scoperta, nel 2012, di una particella simile al bosone di Higgs presso l'LHC, sappiamo che i campi scalari fondamentali sono tra i mattoni costitutivi della Natura. Esploreremo alcune conseguenze cosmologiche di tali campi scalari. Supporremo universi omogenei e isotropi, per i quali l'equazione di Friedmann è
 
 $$
 H^2 + \frac{k}{a^2} = \frac{8\pi G}{3}\rho, \tag{1}
 $$
 
-dove $a$ è il fattore di scala, $H = \dot{a}/a$ è il parametro Hubble (il punto indica una derivata temporale), $k$ è il parametro di curvatura e $\rho$ è la densità totale (una somma di quelle dei componenti dell'universo). Lavoreremo in unità dove $c = 1$. È utile anche conoscere l'equazione di continuità
+dove $a$ è il fattore di scala, $H = \dot{a}/a$ è il parametro di Hubble (il punto indica una derivata rispetto al tempo), $k$ è il parametro di curvatura e $\rho$ è la densità totale (una somma di quelle dei costituenti dell'universo). Lavoriamo in unità in cui $c = 1$. È anche utile conoscere l'equazione di continuità.
 
 $$
 \dot{\rho} = -3H(\rho + p) = -3H(1 + w)\rho, \tag{2}
 $$
 
-dove $p$ è la pressione totale e per comodità abbiamo anche introdotto $w = p/\rho$, l'equazione di parametro di stato.
+dove $p$ è la pressione totale e, per comodità, abbiamo introdotto anche $w = p/\rho$, il parametro dell'equazione di stato.
 
 **Domanda 1 [20 punti]**
 
-Considerate un campo scalare con
+Si consideri un campo scalare con
 
 $$
 \rho_1 = \frac{1}{2}\dot{\phi}^2 + V_1(\phi), \quad p_1 = \frac{1}{2}\dot{\phi}^2 - V_1(\phi), \tag{3}
 $$
 
-in cui $V_1$ è un potenziale generico. Calcolare l'equazione di evoluzione cosmologica per questo campo scalare. Quindi ripeti il calcolo per un campo scalare con
+dove $V_1$ è un potenziale generico. Calcola l'equazione dell'evoluzione cosmologica per questo campo scalare. Poi ripeti il calcolo per un campo scalare con
 
 $$
 \rho_2 = \frac{V_2(\phi)}{\sqrt{1 - \dot{\phi}^2}}, \quad p_2 = -V_2(\phi)\sqrt{1 - \dot{\phi}^2}, \tag{4}
 $$
 
-in cui $V_2$ è un potenziale generico.
+dove ancora una volta $V_2$ è un potenziale generico.
 
-In quali condizioni ogni campo può dominare l'universo e causare la sua recente accelerazione?
+In quali condizioni ciascun campo può dominare l'universo e causarne l'accelerazione recente?
 
 **Domanda 2 [20 punti]**
 
-Considerate il primo dei campi scalari della domanda 1. Mostrare che se la velocità del campo è piccola si può scrivere, al primo ordine,
+Si consideri il primo dei campi scalari nella Domanda 1. Si dimostri che, se la velocità del campo è piccola, si può scrivere, al primo ordine,
 
 $$
 w(z) = -1 + (1 + w_0)\frac{H_0^2}{H^2(z)}, \tag{5}
 $$
 
-dove $w_0$ e $H_0$ indicano valori attuali.
+dove $w_0$ e $H_0$ indicano i valori attuali.
 
-Supponendo inoltre un universo piatto contenente solo materia e il campo scalare (con contributi frazionari attuali alla densità energetica $\Omega_m$ e $\Omega_\phi$), dimostri che l'equazione di Friedmann ha la forma
+Supponendo inoltre un universo piatto che contenga solo materia e il campo scalare (con contributi frazionari attuali alla densità di energia pari a $\Omega_m$ e $\Omega_\phi$), dimostrare che l'equazione di Friedmann ha la forma
 
 $$
 \frac{H^2(z)}{H_0^2} = \Omega_m(1 + z)^3 + \Omega_\phi\left[\frac{(1 + z)^3}{\Omega_m(1 + z)^3 + \Omega_\phi}\right]^{\frac{1+w_0}{\Omega_\phi}}. \tag{6}
@@ -1007,39 +989,39 @@ $$
 
 **Domanda 3 [30 punti]**
 
-Considera un universo piatto contenente materia e una costante cosmologica, ma anche un campo scalare che obbedisce all'equazione di evoluzione cosmologica
+Si consideri un universo piatto che contiene materia e una costante cosmologica, ma anche un campo scalare che obbedisce all'equazione dell'evoluzione cosmologica.
 
 $$
 \ddot{\phi} + 3H\dot{\phi} = -3H_0^2\left[\eta_m\Omega_m\left(\frac{a_0}{a}\right)^3 + \eta_\Lambda\Omega_\Lambda\right], \tag{7}
 $$
 
-dove $\eta_m$ e $\eta_\Lambda$ sono parametri di accoppiamento costanti che descrivono come il campo scalare si accoppia con i settori della materia e della costante cosmologica e $a_0$ è il valore attuale del fattore di scala (si può supporre $\phi_0 = 0$).
+dove $\eta_m$ e $\eta_\Lambda$ sono parametri di accoppiamento costanti che descrivono come il campo scalare si accoppia ai settori della materia e della costante cosmologica, e $a_0$ è il valore attuale del fattore di scala (si può assumere $\phi_0 = 0$).
 
-Supponendo che si possa trascurare il contributo del campo scalare all'equazione di Friedmann, calcolare l'evoluzione cosmologica del campo scalare.
+Supponendo di poter trascurare il contributo del campo scalare all'equazione di Friedmann, calcola l'evoluzione cosmologica del campo scalare.
 
-**Questione 4 [30 punti]**
+**Domanda 4 [30 punti]**
 
-In alcuni modelli il campo scalare è responsabile di una variazione della costante di struttura fine $\alpha$ (una misura della forza dell'interazione elettromagnetica), e la variazione di $\alpha$ ha la dipendenza dal spostamento rosso
+In alcuni modelli, il campo scalare è responsabile di una variazione della costante di struttura fine $\alpha$ (una misura dell'intensità dell'interazione elettromagnetica), e la variazione di $\alpha$ presenta la dipendenza dallo spostamento verso il rosso.
 
 $$
 \frac{\Delta\alpha}{\alpha}(z) \equiv \frac{\alpha(z) - \alpha_0}{\alpha_0} = \zeta\int_0^z\sqrt{3 f_\phi(y)[1 + w_\phi(y)]}\,\frac{dy}{1 + y}, \tag{8}
 $$
 
-dove $w_\phi$ è l'equazione di campo scalare del parametro di stato,
+dove $w_\phi$ è il parametro scalare dell'equazione di stato del campo,
 
 $$
 f_\phi = \frac{\rho_\phi}{\rho_m + \rho_\phi} \tag{9}
 $$
 
-è il contributo frazionario del campo scalare alla densità energetica e $\zeta$ è un altro parametro di accoppiamento costante.
+è il contributo frazionario del campo scalare alla densità di energia, e $\zeta$ è un altro parametro di accoppiamento costante.
 
-Calcolare la forma esplicita generica (e la dipendenza dal spostamento rosso) della variazione di $\alpha$, mostrando che per un campo che varia lentamente
+Calcolare la forma esplicita generica (e la dipendenza dallo spostamento verso il rosso) della variazione di $\alpha$, mostrando che per un campo a variazione lenta
 
 $$
 \frac{\Delta\alpha}{\alpha}(z) \propto \ln(1 + z). \tag{10}
 $$
 
-Potresti assumere di nuovo un universo piatto.
+Puoi nuovamente supporre un universo piatto.
 
 **Fonte:** [Testo (PDF) — p.52](https://drive.google.com/file/d/1_6pqIWnapRDoRH2RWzmWRwg_1F9qG151/view)
 **Topic:** [[Astrophysics]], [[Modern-Quantum Physics]]
@@ -1049,7 +1031,7 @@ Potresti assumere di nuovo un universo piatto.
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="PLANCKS 2021 — Porto — Quesito 9" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/magnetism,argomento/elettromagnetismo,difficolta/5,multidisciplina/mono,object/point-charge"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="PLANCKS 2021 — Porto — Quesito 9" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/magnetism,argomento/elettromagnetismo,difficolta/5,multidisciplina/mono,object/point-charge,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1090,15 +1072,15 @@ With the initial magnetic field, pointing into the page, if the region is kept a
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Elettro-magnetismo**
+**Elettromagnetismo**
 
 ### Introduzione
 
-Un protone si muove in una camera a vuoto, entrando in una regione con un campo magnetico uniforme $\vec{B}$ che punta nella pagina, come mostrato nella figura. Il protone passa attraverso il punto P, a una distanza $l$ dalla regione, con velocità $\vec{v}$, sul piano della pagina e fa un angolo $\theta$ perpendicolare al confine della regione. Dopo aver entrato nella regione, esce in un punto a una distanza $d$ dal punto in cui è entrato, e con una velocità che fa un angolo $\phi$ perpendicolare al confine. Supponiamo che $v$ sia abbastanza grande da poter trascurare l'effetto della gravità durante la traiettoria, ma molto più piccolo della velocità della luce rendendo irrilevanti gli effetti relativistici.
+Un protone si muove all'interno di una camera a vuoto ed entra in una regione in cui è presente un campo magnetico uniforme $\vec{B}$ diretto verso l'interno della pagina, come mostrato nella figura. Il protone passa per il punto P, a una distanza $l$ dalla regione, con velocità $\vec{v}$, nel piano della pagina e formando un angolo $\theta$ con la perpendicolare al bordo della regione. Dopo essere entrato nella regione, ne esce in un punto che si trova a una distanza $d$ dal punto in cui è entrato, con una velocità che forma un angolo $\phi$ con la perpendicolare al bordo. Si assuma che $v$ sia sufficientemente grande affinché l'effetto della gravità possa essere trascurato durante la traiettoria, ma molto minore della velocità della luce, cosicché gli effetti relativistici siano irrilevanti.
 
 ![[_attachments/PLANCKS_2021/PLANCKS_2021_p9_f1.png]]
 
-*Figura 4  Rappresentazione schematica di un protone che entra in una regione con un campo magnetico.*
+*Figura 4 — Rappresentazione schematica di un protone che entra in una regione in cui è presente un campo magnetico.*
 
 **Domanda 1 [10 punti]**
 
@@ -1110,11 +1092,11 @@ Trova la distanza $d$.
 
 **Domanda 3 [35 punti]**
 
-Se la direzione del campo magnetico uniforme è invertita, facendola puntare fuori dalla pagina, trovare l'angolo $\theta$ che farà tornare il protone al punto P dopo aver lasciato la regione.
+Se si inverte la direzione del campo magnetico uniforme, facendolo puntare verso l'esterno della pagina, determina l'angolo $\theta$ che farebbe sì che il protone tornasse a passare per il punto P dopo essere uscito dalla regione.
 
 **Domanda 4 [35 punti]**
 
-Con il campo magnetico iniziale, puntando verso la pagina, se la regione è mantenuta ad un potenziale elettrostatico costante $V$ diverso dal potenziale uguale a zero al di fuori della regione, trovare la distanza $d$.
+Con il campo magnetico iniziale diretto all'interno della pagina, se la regione viene mantenuta a un potenziale elettrostatico costante $V$, diverso dal potenziale nullo all'esterno della regione, determina la distanza $d$.
 
 **Fonte:** [Testo (PDF) — p.58](https://drive.google.com/file/d/1_6pqIWnapRDoRH2RWzmWRwg_1F9qG151/view)
 **Topic:** [[Magnetism]], [[Electromagnetism]]
@@ -1124,7 +1106,7 @@ Con il campo magnetico iniziale, puntando verso la pagina, se la regione è mant
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="PLANCKS 2021 — Porto — Quesito 10" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/kinetic-theory,argomento/termodinamica,difficolta/5,multidisciplina/multi,object/gas,object/bubble,object/sphere"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="PLANCKS 2021 — Porto — Quesito 10" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/kinetic-theory,argomento/termodinamica,difficolta/5,multidisciplina/multi,object/gas,object/bubble,object/sphere,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1221,87 +1203,78 @@ Consider a small soap bubble of radius $R$ suspended in the gas. This bubble is 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Che cosa ci può dire la pressione sulla flottabilità?**
+**Cosa può dirci la pressione sulla spinta di Archimede?**
 
 ### Introduzione
 
-Sebbene sia una quantità centrale nella fisica dei fluidi, la pressione idrostatica si veste in definizioni piuttosto diverse a seconda del contesto fisico. In termodinamica, la pressione di un gas confinato all'interno di un contenitore è definita in termini di lavoro svolto quando il volume di confinamento viene cambiato. Al contrario, nella teoria cinetica dei gas, la pressione è vista come la velocità con cui le particelle libere trasferiscono il momento al muro a causa di collisioni elastiche. In entrambi i casi, la stessa definizione di pressione non è locale, che sembra richiedere l'introduzione di un muro rigido macroscopico.
+Sebbene sia una grandezza centrale nella fisica dei fluidi, la pressione idrostatica si presenta con definizioni piuttosto varie a seconda del contesto fisico. In termodinamica, la pressione di un gas confinato all'interno di un recipiente viene definita in termini del lavoro compiuto quando il volume di confinamento viene modificato. Al contrario, nella teoria cinetica dei gas, la pressione è vista come la velocità con cui le particelle libere trasferiscono quantità di moto alla parete a causa delle collisioni elastiche. In entrambi i casi, la stessa definizione di pressione è non locale e sembra richiedere l'introduzione di una parete rigida macroscopica.
 
-Nel frattempo, nella fisica statistica le variabili di stato termodinamiche (ad esempio: La temperatura, il potenziale chimico, la polarizzazione elettrica, la magnetizzazione, ecc.) possono essere descritti in termini di medie di osservabili microscopici rispetto a una distribuzione di probabilità di equilibrio per il micro-stato del sistema multicolore. Per definire la pressione in questo linguaggio, bisogna trovare un modo che non dipenda dall'esistenza di un muro di contenitore, su cui il gas può esercitare forza. Invece, considereremo un sistema di particelle indipendenti $N$ nello spazio libero, in equilibrio a una temperatura $T$ e soggette a un potenziale di confinamento generale  $V(\mathbf{r})$. Il nostro obiettivo è quello di fornire una definizione locale della pressione in questa configurazione utilizzando argomenti puramente statistici.
+Nel frattempo, in fisica statistica, le variabili di stato termodinamiche (ad es. energia interna, temperatura, potenziale chimico, polarizzazione elettrica, magnetizzazione, ecc.) possono essere descritte in termini di medie di osservabili microscopiche rispetto a una distribuzione di probabilità di equilibrio per lo microstato del sistema a molte particelle. Per definire la pressione in questo linguaggio, bisogna trovare un metodo che non dipenda dall'esistenza di una parete del contenitore sulla quale il gas possa esercitare una forza. Invece, considereremo un sistema di $N$ particelle indipendenti nello spazio libero, in equilibrio a una temperatura $T$ e sottoposto a un potenziale di confinamento generale — $V(\mathbf{r})$. Il nostro obiettivo è fornire una definizione locale della pressione in questa configurazione, utilizzando argomentazioni puramente statistiche.
 
 ![[_attachments/PLANCKS_2021/PLANCKS_2021_p10_f1.png]]
 
-*Figura 5  Sketto della situazione fisica.*
+*Figura 5 — Schizzo della situazione fisica.*
 
-### 1. Densità delle particelle in diverse geometrie di confinamento
+### 1. Densità delle particelle in diverse geometrie confinanti
 
-Il Hamiltonian per ogni particella di un gas non interagisce è semplicemente
+L'hamiltoniana per ciascuna particella di un gas non interagente è semplicemente
 
 $$H = \frac{\mathbf{p}^2}{2m} + V(\mathbf{r})$$
 
-per un potenziale di confinamento esterno generale $V(\mathbf{r})$.
+per un potenziale confinante esterno generale $V(\mathbf{r})$.
 
-- **1.1. [8 punti]** Usando l'insieme canonico, mostrare che la densità di particelle è
-  $$\rho(\mathbf{r}) = C e^{-\beta V(\mathbf{r})}$$
-e determinare la costante $C$.
+- **1.1. [8 punti]** Utilizzando l'insieme canonico, dimostrare che la densità di particelle è
+$$\rho(\mathbf{r}) = C e^{-\beta V(\mathbf{r})}$$ e determina la costante $C$.
 
-- **1.2.** Sketta e caratterizza i profili di densità delle particelle per i seguenti potenziali di confinamento $V(\mathbf{r})$:
-  - c. [4 punti] Cassa cubica (di lato $L$) con pareti dure
-  - d. [4 punti] Un cilindro semiprefinito con pareti dure definite da $x^2 + y^2 \le R^2$ e $z > 0$, con potenziale gravitazionale $mgz$.
-  - e. [4 punti] Un pozzo armonico tridimensionale $V(\mathbf{r}) = \tfrac{1}{2}k|\mathbf{r}|^2$.
+- **1.2.** Disegna e caratterizza i profili di densità delle particelle per i seguenti potenziali di confinamento $V(\mathbf{r})$:
+- c. [4 punti] Una scatola cubica (con lato $L$) con pareti rigide
+- d. [4 punti] Un cilindro seminfinito con pareti rigide definite da $x^2 + y^2 \le R^2$ e $z > 0$, dotato di un potenziale gravitazionale $mgz$.
+- e. [4 punti] Un pozzo armonico tridimensionale $V(\mathbf{r}) = \tfrac{1}{2}k|\mathbf{r}|^2$.
 
-### 2. Pressione locale come quantitativo statistico
+### 2. Pressione locale come grandezza statistica
 
-Per definire una pressione locale, introdurremo una piccola perturbazione (sonda) al sistema gassoso  una piccola (radius $R$) e sfera immobile centrata nella posizione $\mathbf{r} = \mathbf{r}_0$. Senza perdita di generalità, possiamo utilizzare un sistema di coordinate centrato nella sfera di sondaggio $\mathbf{r}' = \mathbf{r} - \mathbf{r}_0$ per semplificare i calcoli. Le particelle indipendenti rimbalzeranno ripetutamente da questa sfera, come mostrato nella figura. 1, trasferendo impulso in ogni collisione. Questa è l'origine fisica della pressione del gas. In realtà, solo la componente di impulso normale alla superficie contribuirà a questa pressione. Per calcolarlo da una descrizione così microscopica, prendiamo la superficie della sfera non come una parete rigida, ma piuttosto come un potenziale ripido che permette alle particelle di penetrare, respingendole fortemente nella direzione radiale esterna. Formalmente, questo potenziale sfericamente simmetrico è modellato come
+Per definire una pressione locale, introduciamo una piccola perturbazione per sondare il sistema gassoso: una sfera di piccolo raggio $R$ e immobile, con centro nella posizione $\mathbf{r} = \mathbf{r}_0$. Senza perdita di generalità, possiamo utilizzare un sistema di coordinate centrato nella sfera di sonda $\mathbf{r}' = \mathbf{r} - \mathbf{r}_0$ per semplificare i calcoli. Le particelle indipendenti rimbalzeranno ripetutamente su questa sfera, come mostrato nella Fig. 1, trasferendo quantità di moto ad ogni collisione. Questa è l'origine fisica della pressione del gas. In realtà, solo la componente della quantità di moto normale alla superficie contribuirà a questa pressione. Per calcolarla a partire da una descrizione così microscopica, consideriamo la superficie della sfera non come un muro rigido, bensì come un potenziale ripido che consente alle particelle di penetrare, respingendole fortemente nella direzione radiale verso l'esterno. Formalmente, questo potenziale sfericamente simmetrico viene modellato come
 
 $$U_{\text{sph}}(\mathbf{r}') = U_0\,f\!\left(\frac{r' - R}{R}\right)\Theta(R - r')$$
 
-che viene incluso nel Hamiltonian per ogni particella di gas. Qui, $U_0 > 0$, $\Theta(x)$ è la funzione Heaviside e $f(x) \approx -x$ per $x \approx 0$. In questo modo, quando $U_0 \to +\infty$, otteniamo di nuovo lo scenario di parete rigide e, in quel limite, i dettagli interni del potenziale non contano. In questo contesto, rispondete alle seguenti domande:
+essendo inclusi nell'hamiltoniana per ogni particella gassosa. Qui, $U_0 > 0$, $\Theta(x)$ è la funzione di Heaviside e $f(x) \approx -x$ per $x \approx 0$. In questo modo, quando $U_0 \to +\infty$, si ricava di nuovo lo scenario del muro rigido e, in tale limite, i dettagli interni del potenziale non contano. Nel quadro di riferimento, rispondere alle seguenti domande:
 
-- **2.1. [5 punti]** Poiché le pareti della sfera centrale non sono perfettamente rigide, le particelle possono penetrare. In tal modo, ciascuno sentirà una forza $\mathbf{F}(\mathbf{r}_i')$ che la spinge verso l'esterno ($\mathbf{r}_i'$ è la posizione della particella $i$ nel sistema di coordinate centrato nella sfera). Trovare un'espressione per questa forza, in termini di $U_{\text{sph}}(\mathbf{r}')$ potenziale.
+- **2.1. [5 punti]** Poiché le pareti della sfera centrale non sono perfettamente rigide, le particelle possono penetrare in essa. Nel farlo, ciascuna subirà una forza $\mathbf{F}(\mathbf{r}_i')$ che la spingerà verso l'esterno ($\mathbf{r}_i'$ essendo la posizione della particella $i$ nel sistema di coordinate centrato sulla sfera). Trova un'espressione per questa forza in termini del potenziale $U_{\text{sph}}(\mathbf{r}')$.
 
-- **2.2. [5 punti]** Usando l'insieme canonico, dimostrare che la distribuzione statistica di $\mathbf{F}(r')$ è
-  $$\mathbf{F}(r') = N\frac{r'^2\left[-\dfrac{dU_{\text{sph}}}{dr'}\hat{\mathbf{r}}\right]\exp\!\left(-\beta U_{\text{sph}}(r')\right)\mathcal{I}(r')}{\displaystyle\int d^{(3)}\mathbf{r}'\exp\!\left(-\beta[U_{\text{sph}}(r') + V(\mathbf{r}_0 + \mathbf{r}')]\right)}$$
-dove $\mathcal{I}(r')$ è una funzione radial. Determinare la forma di $\mathcal{I}(r')$ e interpretarla.
+- **2.2. [5 punti]** Utilizzando l'insieme canonico, dimostrare che la distribuzione statistica di $\mathbf{F}(r')$ è
+$$\mathbf{F}(r') = N\frac{r'^2\left[-\dfrac{dU_{\text{sph}}}{dr'}\hat{\mathbf{r}}\right]\exp\!\left(-\beta U_{\text{sph}}(r')\right)\mathcal{I}(r')}{\displaystyle\int d^{(3)}\mathbf{r}'\exp\!\left(-\beta[U_{\text{sph}}(r') + V(\mathbf{r}_0 + \mathbf{r}')]\right)}$$, dove $\mathcal{I}(r')$ è una funzione radiale. Determina la forma di $\mathcal{I}(r')$ e interpretala.
 
-- **2.3. [5 punti]** Supponendo che il gas sia in equilibrio termodinamico, qual è il significato fisico di $\langle\mathbf{F}\cdot\hat{\mathbf{r}}'\rangle$? Come si relaziona con la pressione che la sfera centrale prova?
+- **2.3. [5 punti]** Supponendo che il gas sia in equilibrio termodinamico, qual è il significato fisico di $\langle\mathbf{F}\cdot\hat{\mathbf{r}}'\rangle$? In che modo esso si relaziona alla pressione esercitata sulla sfera centrale?
 
-- **2.4. [5 punti]** Le integrali di cui sopra possono essere effettuate nel limite delle pareti rigide ($U_0 \to +\infty$). In questo limite, dimostrare che
-  $$\int_0^\infty dr'\,r'^2\left[-\frac{dU_{\text{sph}}}{dr'}\right]\exp\!\left(-\beta U_{\text{sph}}(r')\right)\mathcal{I}(r') = \frac{1}{\beta}R^2\mathcal{I}(R).$$
+- **2.4. [5 punti]** Gli integrali sopra indicati possono essere calcolati nel limite di pareti rigide ($U_0 \to +\infty$). In questo limite, dimostrare che
+$$\int_0^\infty dr'\,r'^2\left[-\frac{dU_{\text{sph}}}{dr'}\right]\exp\!\left(-\beta U_{\text{sph}}(r')\right)\mathcal{I}(r') = \frac{1}{\beta}R^2\mathcal{I}(R).$$
 
-- **2.5. [5 punti]** Supponendo che $V(\mathbf{r})$ sia una funzione che varia lentamente sulla scala della sfera centrale, dimostri che
-  $$P(\mathbf{r}_0) = k_B T\,\rho(\mathbf{r}_0).$$
-Ritorna la legge del gas ideale. Quale potenziale di confinamento userete?
+- **2.5. [5 punti]** Ipotizzando che $V(\mathbf{r})$ sia una funzione a variazione lenta alla scala della sfera centrale, dimostrare che
+$$P(\mathbf{r}_0) = k_B T\,\rho(\mathbf{r}_0).$$ Recupera la legge dei gas ideali. Quale potenziale confinante userai?
 
-- **2.6. [5 punti]** Si consideri il caso in cui la sfera è incentrata su un pozzo armonico potenziale  $V(r) = \tfrac{1}{2}k|r|^2$. Ottenere l'espressione esatta della pressione esercitata sulla sfera come funzione di $k$. Derivare la legge del gas ideale nel limite $k \to 0^+$ e la prima correzione a causa di un $k$ finito. Giustificare fisicamente il segno di questa prima correzione. [Suggestone: nonostante non ci sia contenitore, il potenziale di confinamento consente di definire un volume efficace, dove il gas si concentra in equilibrio.]
+- **2.6. [5 punti]** Si consideri il caso in cui la sfera è centrata su un potenziale di pozzo armonico — $V(r) = \tfrac{1}{2}k|r|^2$. Si ottenga l'espressione esatta della pressione esercitata sulla sfera in funzione di $k$. Si ricavi la legge dei gas ideali nel limite $k \to 0^+$ e la prima correzione dovuta a un $k$ finito. Si giustifichi fisicamente il segno di questa prima correzione. [Suggerimento: Nonostante non vi sia alcun contenitore, il potenziale confinante consente di definire un volume efficace, nel quale il gas si concentra in equilibrio.]
 
 ### 3. Una derivazione statistica del principio di Archimede
 
-Fin dall'antichità classica, è noto che un corpo solido immerso in un fluido è agito da una forza di fluttuanza verticale che equivale precisamente al peso del volume spostato del fluido (Principio di Archimede*). Usando il quadro ideato sopra, si può ottenere di nuovo questo risultato utilizzando una teoria microscopica.
+Fin dall'antichità classica, si sa che un corpo solido immerso in un fluido è sottoposto a una forza di galleggiamento verticale che è esattamente uguale al peso del volume di fluido spostato (principio di Archimede). Utilizzando il quadro concettuale ideato sopra, si può riottenere questo risultato ricorrendo a una teoria microscopica.
 
-- **3.1 [10 punti]** Derivare la forza media nella direzione $\hat{\mathbf{u}}$ $\langle\mathbf{F}\cdot\hat{\mathbf{u}}\rangle = \overline{F}_u$ causata dal gas sulla sfera, ovvero
-  $$\overline{F}_u = -N\frac{\displaystyle\int_0^\infty dr'\,r'^2\left[-\frac{dU_{\text{sph}}}{dr'}\right]\exp\!\left(-\beta U_{\text{sph}}(r')\right)\mathcal{J}(r')}{\displaystyle\int d^{(3)}\mathbf{r}\exp(-\beta V(\mathbf{r}))},$$
-dove
-  $$\mathcal{J}(r' = |\mathbf{r} - \mathbf{r}_0|) = \int_0^{2\pi}d\phi'\int_0^\pi d\theta'\cos\theta'\sin\theta'\exp\!\left(-\beta V(r', \theta', \phi')\right)$$
-allineando l'asse $z'$ delle coordinate sferiche lungo $\hat{\mathbf{u}}$.
+- **3.1 [10 punti]** Deriva la forza media nella direzione $\hat{\mathbf{u}}$ $\langle\mathbf{F}\cdot\hat{\mathbf{u}}\rangle = \overline{F}_u$ causata dal gas sulla sfera, cioè
+$$\overline{F}_u = -N\frac{\displaystyle\int_0^\infty dr'\,r'^2\left[-\frac{dU_{\text{sph}}}{dr'}\right]\exp\!\left(-\beta U_{\text{sph}}(r')\right)\mathcal{J}(r')}{\displaystyle\int d^{(3)}\mathbf{r}\exp(-\beta V(\mathbf{r}))},$$ dove $$\mathcal{J}(r' = |\mathbf{r} - \mathbf{r}_0|) = \int_0^{2\pi}d\phi'\int_0^\pi d\theta'\cos\theta'\sin\theta'\exp\!\left(-\beta V(r', \theta', \phi')\right)$$ allineando l'asse $z'$ delle coordinate sferiche lungo $\hat{\mathbf{u}}$.
 
-- **3.2. [10 punti]** Se $V(\mathbf{r})$ è considerato costante su tutta la sfera, la forza di buoyancy è zero. Sulla base di questo fatto, giustificare l'interpretazione della forza di flotta.
+- **3.2. [10 punti]** Se $V(\mathbf{r})$ è considerato costante sull'intera sfera, la forza di galleggiamento è nulla. Sulla base di questo fatto, giustifica l'interpretazione della forza di galleggiamento.
 
-- **3.3. [10 punti]** Nel limite rigido della parete $U_0 \to +\infty$, ottenere la seguente espressione per la forza di galleggiamento:
-  $$\mathbf{F} = -\frac{4}{3}\pi R^3\rho(\mathbf{r}_0)\left(-\boldsymbol{\nabla}V(\mathbf{r}_0)\right).$$
-Se $V(\mathbf{r})$ è un potenziale gravitazionale uniforme, mostrare che l'espressione precedente si riduce al principio di Archimede, $F_A = V_b\,\rho(z)\,mg$ dove $V_b$ è il volume della sfera. [Suggestone: approssimare $\exp(-\beta V(\mathbf{r}))$ con una serie multivariabile Taylor intorno a $\mathbf{r}_0$ (fino al primo ordine) e scegliere $\hat{\mathbf{u}}$ come direzione del gradiente di $V$.]
+- **3.3. [10 punti]** Nel limite del muro rigido $U_0 \to +\infty$, si ottenga la seguente espressione per la forza di galleggiamento:
+$$\mathbf{F} = -\frac{4}{3}\pi R^3\rho(\mathbf{r}_0)\left(-\boldsymbol{\nabla}V(\mathbf{r}_0)\right).$$ Se $V(\mathbf{r})$ è un potenziale gravitazionale uniforme, dimostrare che l'espressione precedente si riduce al principio di Archimede, $F_A = V_b\,\rho(z)\,mg$ dove $V_b$ è il volume della sfera. [Suggerimento: approssimare $\exp(-\beta V(\mathbf{r}))$ mediante una serie di Taylor a più variabili attorno a $\mathbf{r}_0$ (fino al primo ordine) e scegliere $\hat{\mathbf{u}}$ come direzione del gradiente di $V$.]
 
 ### 4. Come si può usare una bolla di sapone come barometro?
 
-Considera una piccola bolla di sapone di raggio $R$ sospesa nel gas. Questa bolla è stabile grazie all'equilibrio reciproco di forze, quindi il suo raggio $R$ può essere utilizzato come misura indiretta della pressione locale del gas. L'energia superficiale obbedisce a $dE = \gamma\,dA$, dove $\gamma > 0$, quindi il sistema tende a superfici più piccole. Supponendo che il gas all'interno sia un gas ideale:
+Si consideri una piccola bolla di sapone di raggio $R$ sospesa nel gas. Questa bolla è stabile grazie all'equilibrio reciproco delle forze, per cui il suo raggio $R$ può essere utilizzato come misura indiretta della pressione locale del gas. L'energia di superficie obbedisce a $dE = \gamma\,dA$, dove $\gamma > 0$, quindi il sistema tende ad aree più piccole. Supponendo che il gas all'interno sia un gas ideale:
 
-- **4.1. [10 punti]** Ottieni l'equazione di Laplace,
-  $$P_{out} - P_{in} = \frac{-2\gamma}{R}$$
-per l'equilibrio delle forze che agiscono sulla bolla di sapone.
+- **4.1. [10 punti]** Ricava l'equazione di Laplace,
+$$P_{out} - P_{in} = \frac{-2\gamma}{R}$$ per l'equilibrio delle forze che agiscono sulla bolla di sapone.
 
-- **4.2. [10 punti]** Mostra che la pressione esterna è correlata al raggio della bolla ($R$) attraverso
-  $$P_{out} = \frac{Nk_B T}{\frac{4}{3}\pi R^3} + \frac{-2\gamma}{R}$$
-dove $N$ è il numero di particelle di gas all'interno della bolla e $T$ è la temperatura. Verificare che questa espressione consente una corrispondenza uno a uno tra $R$ e $P_{out}$, su qualsiasi regime fisico.
+- **4.2. [10 punti]** Dimostrare che la pressione esterna è legata al raggio della bolla ($R$) tramite
+$$P_{out} = \frac{Nk_B T}{\frac{4}{3}\pi R^3} + \frac{-2\gamma}{R}$$, dove $N$ è il numero di particelle di gas all'interno della bolla e $T$ è la temperatura. Verificare che questa espressione consenta una corrispondenza biunivoca tra $R$ e $P_{out}$, in qualsiasi regime fisico.
 
 **Fonte:** [Testo (PDF) — p.62](https://drive.google.com/file/d/1_6pqIWnapRDoRH2RWzmWRwg_1F9qG151/view)
 **Topic:** [[Kinetic Theory]], [[Fluid Mechanics]]
@@ -1311,7 +1284,7 @@ dove $N$ è il numero di particelle di gas all'interno della bolla e $T$ è la t
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="PLANCKS 2021 — Porto — Quesito 11" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/magnetism,argomento/elettromagnetismo,difficolta/5,multidisciplina/multi,object/solenoid,object/coil"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="PLANCKS 2021 — Porto — Quesito 11" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/magnetism,argomento/elettromagnetismo,difficolta/5,multidisciplina/multi,object/solenoid,object/coil,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1356,35 +1329,35 @@ Calculate $\tau$ to flip the magnetic moment onto the $y'$-axis.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Fisica medica**
+**Fisica Medica**
 
 ### Introduzione
 
-Il fenomeno della risonanza magnetica è la base di uno strumento medico utilizzato per ottenere immagini anatomiche e funzionali del corpo umano, ampiamente diffusi in tutto il mondo.
+Il fenomeno della risonanza magnetica costituisce la base di uno strumento medico utilizzato per ottenere immagini anatomiche e funzionali del corpo umano, ampiamente diffuso in tutto il mondo.
 
-Per farlo, i potenti solenoidi superconduttori o le bobine Helmholtz producono forti campi magnetici che creano una magnetizzazione macroscopica derivante dall'allineamento dei momenti magnetici nucleari. Per ottenere segnali adeguati per costruire l'immagine, la magnetizzazione deve essere perturbata dalla sua direzione di equilibrio, che può essere fatta utilizzando impulsi a radiofrequenza. Quando questa perturbazione viene rimossa, la magnetizzazione si rilassa verso il valore di equilibrio. Durante questo processo, viene registrato il segnale per l'imaging.
+A tale scopo, potenti solenoidi superconduttori o bobine di Helmholtz generano forti campi magnetici che creano una magnetizzazione macroscopica derivante dall'allineamento dei momenti magnetici nucleari. Per ottenere segnali adeguati alla costruzione dell'immagine, la magnetizzazione deve essere perturbata rispetto alla propria direzione di equilibrio; ciò può essere fatto mediante impulsi a radiofrequenza. Quando questa perturbazione viene rimossa, la magnetizzazione relaxa verso il valore di equilibrio. Durante questo processo, viene registrato il segnale per l'imaging.
 
-Considera un protone sotto l'influenza di un campo magnetico uniforme $\vec{B}_o = B_o\hat{z}$. Il momento magnetico $\vec{\mu}$ del protone è correlato al momento angolare totale $\vec{J}$ seguendo l'equazione $\vec{\mu} = \gamma\vec{J}$, dove $\gamma$ è il rapporto giromagneto. Supponiamo che non sia considerato alcun meccanismo di dissipazione e consideriamo un quadro di riferimento fisso $(x, y, z)$.
+Si consideri un protone sottoposto all'azione di un campo magnetico uniforme $\vec{B}_o = B_o\hat{z}$. Il momento magnetico $\vec{\mu}$ del protone è legato al momento angolare totale $\vec{J}$ mediante l'equazione $\vec{\mu} = \gamma\vec{J}$, dove $\gamma$ è il rapporto giromagnetico. Si supponga che non si tenga conto di alcun meccanismo dissipativo e si consideri un sistema di riferimento fisso $(x, y, z)$.
 
 **Domanda 1 [30 punti]**
 
-Scrivere l'equazione di movimento del momento magnetico sotto l'influenza del campo magnetico, supponendo che l'angolo tra questi due vettori sia $\theta_0$, e mostrare che ogni momento magnetico precede intorno alla direzione del campo magnetico esterno $\vec{B}_o$.
+Scrivi l'equazione del moto del momento magnetico sotto l'azione del campo magnetico, supponendo che l'angolo tra questi due vettori sia $\theta_0$, e dimostra che ciascun momento magnetico precessa attorno alla direzione del campo magnetico esterno $\vec{B}_o$.
 
 **Domanda 2 [5 punti]**
 
-Determinare la frequenza di precisione $\omega_o$ del momento magnetico.
+Determinare la frequenza di precessione $\omega_o$ del momento magnetico.
 
 **Domanda 3 [25 punti]**
 
-Si considera ora un secondo quadro di riferimento $(x', y', z')$ che ruota con velocità angolare $\vec{\Omega} = -\omega_0\hat{z}$, in modo tale che $z = z'$. Scrivere l'equazione di movimento del momento magnetico che si riferisce al quadro di riferimento rotante.
+Ora si considera un secondo sistema di riferimento $(x', y', z')$ che ruota con velocità angolare $\vec{\Omega} = -\omega_0\hat{z}$, in modo tale che $z = z'$. Scrivere l'equazione del moto del momento magnetico riferita al sistema di riferimento rotante.
 
-**Questione 4 [30 punti]**
+**Domanda 4 [30 punti]**
 
-Supponiamo ora che un campo magnetico di radiofrequenza conosciuto descritto da $\vec{B}_1(t) = B_1(t)\cos(\omega t)\hat{x} - B_1(t)\sin(\omega t)\hat{y}$, con $B_1(t)$ una funzione rettangolare, sia applicato durante un intervallo di tempo $\tau$. Indicare che il momento magnetico si accende intorno all'asse $x'$ con frequenza angolare $\omega_1 = \gamma B_1$ se la condizione $\omega = \omega_o$ è valida. Questo è il caso delle condizioni di risonanza.
+Si supponga ora che un noto campo magnetico a radiofrequenza, descritto da $\vec{B}_1(t) = B_1(t)\cos(\omega t)\hat{x} - B_1(t)\sin(\omega t)\hat{y}$, con $B_1(t)$ funzione rettangolare, venga applicato per un intervallo di tempo $\tau$. Si dimostri che il momento magnetico precessa attorno all'asse $x'$ con frequenza angolare $\omega_1 = \gamma B_1$ se sussiste la condizione $\omega = \omega_o$. Questo è il caso delle condizioni di risonanza.
 
-**Questa 5 [10 punti]**
+**Domanda 5 [10 punti]**
 
-Calcolare $\tau$ per far girare il momento magnetico sull'asse $y'$.
+Calcola $\tau$ per far ruotare il momento magnetico sull'asse $y'$.
 
 **Fonte:** [Testo (PDF) — p.77](https://drive.google.com/file/d/1_6pqIWnapRDoRH2RWzmWRwg_1F9qG151/view)
 **Topic:** [[Magnetism]], [[Modern-Quantum Physics]]
@@ -1394,7 +1367,7 @@ Calcolare $\tau$ per far girare il momento magnetico sull'asse $y'$.
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="PLANCKS 2021 — Porto — Quesito 12" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/wave-optics,argomento/ottica,difficolta/5,multidisciplina/multi,object/prism,object/mirror"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="PLANCKS 2021 — Porto — Quesito 12" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/wave-optics,argomento/ottica,difficolta/5,multidisciplina/multi,object/prism,object/mirror,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1463,59 +1436,59 @@ Note: At 1550 nm the refractive index is 1.468 and has a linear variation with w
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Optica**
+**Ottica**
 
 **Domanda 1 [20 punti]**
 
-Un breve impulso luminoso ($\lambda_0 = 590\ \text{nm}$) è diviso in due da uno specchio prisma. Uno dei fasci viaggia nell'aria (indice di rifrazione 1.000) e l'altro fascio viaggia attraverso un metro di vetro (silica) con un indice di rifrazione di 1.458.
+Un breve impulso luminoso ($\lambda_0 = 590\ \text{nm}$) viene suddiviso in due da uno specchio prismatico. Uno dei fasci si propaga nell'aria (indice di rifrazione 1,000), mentre l'altro fascio attraversa un metro di vetro (silice) con indice di rifrazione pari a 1,458.
 
 ![[_attachments/PLANCKS_2021/PLANCKS_2021_p12_f1.png]]
 
-Calcola la differenza di tempo tra i due impulsi che arrivano al bersaglio.
+Calcola la differenza di tempo tra i due impulsi che raggiungono il bersaglio.
 
-Nota: per semplicità, supponi $c = 3.000 \times 10^8$ m/s in tutte le domande di questo problema.
+Nota: per semplicità, si assuma che $c = 3.000 \times 10^8$ m/s in tutte le domande di questo problema.
 
 **Domanda 2 [20 punti]**
 
-Supponiamo che i due fasci del sistema precedente interferiscano costruttivamente con l'obiettivo (si usano specchi per sovrapporreli). Qual è la variazione minima di temperatura della barra di silicio di un metro per cambiare l'interferenza da interferenza costruttiva a distruttiva?
+Supponiamo che i due fasci nel sistema precedente interferiscano costruttivamente nel punto bersaglio (si usano specchi per sovrapporli). Quale sarebbe la variazione minima di temperatura della barra di silice lunga un metro necessaria per far passare l'interferenza da costruttiva a distruttiva?
 
-Il coefficiente di temperatura dell'indice di rifrazione della silice è $8.7 \times 10^{-6}\ \text{K}^{-1}$.
+Il coefficiente termico dell'indice di rifrazione del silice è $8.7 \times 10^{-6}\ \text{K}^{-1}$.
 
 **Domanda 3 [20 punti]**
 
-Un breve impulso di luce non può essere considerato monocromatico. La limitazione nel tempo truncerà l'oscillazione sinusoidale dell'onda elettromagnetica. Lo spettro risultante dipende dalla forma temporale dell'impulso (la forma che rende l'envelope dell'onda sinusoida elettromagnetica ideale). Per la particolare enveloppa di forma di Gaussian matematica, la forma di frequenza risultante è anche gaussian, e il prodotto delle due enveloppe di Gaussian è uguale a uno ($\Delta t \times \Delta f = 1$). Ciò significa che un impulso di Gaussian molto breve con 10 fs (1 fs = $10^{-15}$ s) avrà uno spettro di Gaussian con $10^{14}$ larghezza Hz (corrispondente a 83 nm per un impulso centrato a 500 nm).
+Un breve impulso di luce non può essere considerato monocromatico. La limitazione temporale troncherà l'oscillazione sinusoidale dell'onda elettromagnetica. Lo spettro risultante dipende dalla forma temporale dell'impulso (la forma che costituisce l'involucro dell'onda sinusoidale elettromagnetica ideale). Per l'involucro di forma gaussiana matematica particolare, anche l'involucro risultante della forma delle frequenze è gaussiano, e il prodotto dei due involucri gaussiani è uguale a uno ($\Delta t \times \Delta f = 1$). Ciò significa che un impulso gaussiano molto breve di 10 fs (1 fs = $10^{-15}$ s) avrà uno spettro gaussiano con larghezza di $10^{14}$ Hz (corrispondente a 83 nm per un impulso centrato a 500 nm).
 
-Considerate un collegamento a 300 km di fibra ottica con impulsi digitali gaussiani che trasportano le informazioni. Il collegamento a fibra ottica è operato alla finestra 1550 nm ($\lambda_0 = 1550$ nm), dove l'indice di rifrazione è di 1.468 e presenta una variazione lineare con lunghezza d'onda $5.4 \times 10^{-6}\ \text{nm}^{-1}$.
+Si consideri un collegamento in fibra ottica di 300 km con impulsi digitali gaussiani che trasportano l'informazione. Il collegamento in fibra ottica opera nella finestra dei 1550 nm ($\lambda_0 = 1550$ nm), dove l'indice di rifrazione è 1,468 e varia linearmente con la lunghezza d'onda $5.4 \times 10^{-6}\ \text{nm}^{-1}$.
 
-Per semplificare il problema, presumpiamo un impulso gaussiano con larghezza $\tau$ in un intervallo temporale di $2\tau$ (il che significa che per una frequenza di trasmissione di 1 MHz, $\tau$ è uguale a metà del periodo della frequenza dei dati, $\tau = 1\,\mu s / 2$), e che l'impulso può diffondersi nel tempo del 25% ($\tau$ può aumentare 1,25 volte durante la propagazione).
+Per consentire una certa semplificazione del problema, supporremo un impulso gaussiano con larghezza $\tau$ in uno slot temporale di $2\tau$ (il che significa che, per una frequenza di trasmissione di 1 MHz, $\tau$ è pari a metà del periodo della frequenza dei dati, $\tau = 1\,\mu s / 2$), e che l'impulso possa allargarsi nel tempo del 25% ($\tau$ può aumentare di 1,25 volte durante la propagazione).
 
-Qual è la frequenza massima di trasmissione per questo sistema semplificato, a causa delle diverse velocità dei componenti dello spettro del polso?
+Quale sarebbe la frequenza di trasmissione massima per questo sistema semplificato, a causa delle diverse velocità delle componenti spettrali dell'impulso?
 
-Nota: con queste semplificazioni, la frequenza massima di dati calcolata sarà inferiore a quella che una fibra ottica può trasportare. (La variazione dell'indice di rifrazione con la lunghezza d'onda incrocia lo zero nella seconda finestra di trasmissione, intorno ai 1310 nm).
+Nota: con queste semplificazioni, la frequenza massima dei dati calcolata sarà inferiore a quella che una fibra ottica può trasportare. (La variazione dell'indice di rifrazione in funzione della lunghezza d'onda passa per zero nella seconda finestra di trasmissione, intorno a 1310 nm).
 
 **Domanda 4 [20 punti]**
 
-Per semplificazione, consideriamo ora un impulso a forma triangolare centrato a una lunghezza d'onda di 1550 nm, e con una durata temporale di 200 ps.
+Per semplificare, si consideri ora un impulso di forma triangolare, centrato sulla lunghezza d'onda di 1550 nm e con una durata temporale di 200 ps.
 
 ![[_attachments/PLANCKS_2021/PLANCKS_2021_p12_f2.png]]
 
-L'impulso ha un'energia di 200 nanovoole e ha un diametro di 10 micrometri nella fibra ottica (per semplificazione, presumi una distribuzione uniforme della potenza).
+L'impulso trasporta un'energia di 200 nanogioul e ha un diametro di 10 micrometri nella fibra ottica (per semplificare, si assuma una distribuzione uniforme della potenza).
 
-Uno degli effetti che limitano le prestazioni dei sistemi a fibra ottica è l'indice di rifrazione non lineare. La velocità della luce all'interno di un materiale può essere modificata dalla irradiazione della luce (potenza per unità di superficie), in una fibra ottica, questo effetto ha un valore di $3.0 \times 10^{-20}\ \text{m}^2/\text{W}$. Nella parte anteriore del pulso, con l'aumento della potenza nel tempo, l'indice di rifrazione aumenta, diminuendo la velocità della luce (questo è simile alla distanza all'ingresso della fibra che aumenta con il tempo). L'effetto si inverte sul retro del polso. Questa variazione della velocità sposta le frequenze del polso in modo analogo al spostamento di Doppler.
+Uno degli effetti che limitano le prestazioni dei sistemi a fibra ottica è l'indice di rifrazione non lineare. La velocità della luce all'interno di un materiale può essere modificata dall'irradianza della luce (potenza per unità di area); in una fibra ottica, questo effetto ha un valore di $3.0 \times 10^{-20}\ \text{m}^2/\text{W}$. Nella parte iniziale dell'impulso, man mano che la potenza aumenta nel tempo, l'indice di rifrazione cresce, riducendo la velocità della luce (ciò è simile all'aumento, nel tempo, della distanza rispetto all'ingresso della fibra). L'effetto si inverte nella parte finale dell'impulso. Questa variazione della velocità sposta le frequenze dell'impulso in modo analogo allo spostamento Doppler.
 
-Calcolare la nuova larghezza spettrale di questo impulso dopo una propagazione di 1 m, tenendo conto di questo effetto non lineare.
+Calcolare la nuova larghezza spettrale di questo impulso dopo 1 m di propagazione, tenendo conto di questo effetto non lineare.
 
-Nota: supponiamo per lo spettro iniziale quello ottenuto con un impulso di Gaussian con la larghezza di 200 ps.
+Nota: per lo spettro iniziale, si assuma quello ottenuto con un impulso gaussiano di larghezza pari a 200 ps.
 
 **Domanda 5 [20 punti]**
 
-La dispersione della fibra a circa 1550 nm è anomala, cioè le lunghezze d'onda più lunghe viaggiano più lentamente rispetto a quelle più brevi. Poiché l'indice di rifrazione non lineare spostano le lunghezze d'onda del bordo anteriore dell'impulso a lunghezze d'onda più lunghe e quelle del bordo trasversale a lunghezze d'onda più corte, il spostamento delle lunghezze d'onda può essere compensato dalle diverse velocità di propagazione. Questo è infatti usato per la propagazione solitonica di impulsi (una forma di secante iperbolica è una soluzione per questi impulsi).
+La dispersione della fibra intorno a 1550 nm è anomala, cioè le lunghezze d'onda più lunghe si propagano più lentamente di quelle più corte. Poiché l'indice di rifrazione non lineare sposta le lunghezze d'onda presenti sul fronte d'onda iniziale del impulso verso lunghezze d'onda più lunghe, e quelle presenti sul fronte d'onda finale verso lunghezze d'onda più corte, lo spostamento delle lunghezze d'onda può essere compensato dalle diverse velocità di propagazione. Ciò viene effettivamente sfruttato per la propagazione solitonica degli impulsi (una forma a secante iperbolica è una soluzione per questi impulsi).
 
-Calcolare l'energia del polso per un polso triangolare con durata di 200 psi (come quello di cui alla domanda 4) che mantiene la stessa durata del polso dopo 50 km, utilizzando le semplificazioni di seguito.
+Calcolare l'energia dell'impulso, per un impulso triangolare della durata di 200 ps (come quello considerato nella Domanda 4) che mantiene la stessa durata dopo 50 km, utilizzando le semplificazioni di seguito.
 
-Nota: Come detto, questo è possibile solo per una forma speciale del polso, quindi considereremo un problema semplificato. In primo luogo, consideriamo, come nella domanda 3, che lo spettro di impulsi originale è uguale a quello di un impulso gaussiano di 200 ps. In secondo luogo, consideriamo che l'effetto non lineare è presente solo nei primi metri della fibra (nessun comportamento non lineare sul resto della propagazione per separare i due effetti). Considereremo solo i punti a metà altezza (divisi da 100 psi). Per il calcolo considereremo solo le frequenze massime spostate (la più lenta al bordo anteriore e la più veloce al bordo posteriore). La durata di impulso uguale da calcolare deve essere semplificata in modo che la lunghezza d'onda più lenta generata al bordo anteriore sia 100 ps più lenta della lunghezza d'onda più veloce generata al bordo posteriore.
+Note: Come detto, ciò è possibile solo per una forma particolare dell'impulso, per cui considereremo un problema semplificato. In primo luogo, come nella Domanda 3, supporremo che lo spettro dell'impulso originale sia uguale a quello di un impulso gaussiano di 200 ps. In secondo luogo, supporremo che l'effetto non lineare sia presente solo nei primi metri della fibra (non vi è comportamento non lineare nel resto della propagazione, al fine di separare i due effetti). Considereremo solo i punti a metà altezza (separati da 100 ps). Per il calcolo, considereremo solo le frequenze massime spostate (quella più lenta sul fronte di salita e quella più veloce sul fronte di discesa). La durata dell'impulso uguale da calcolare sarà semplificata in modo che la lunghezza d'onda più lenta generata sul fronte di salita sia più lenta di 100 ps rispetto alla lunghezza d'onda più veloce generata sul fronte di discesa.
 
-Nota: a 1550 nm l'indice di rifrazione è di 1.468 e presenta una variazione lineare con lunghezza d'onda $5.4 \times 10^{-6}\ \text{nm}^{-1}$. L'indice di rifrazione non lineare è $3.0 \times 10^{-20}\ \text{m}^2/\text{W}$. Supponiamo un punto uniforme di 10 micrometri di diametro.
+A 1550 nm l'indice di rifrazione è 1,468 e varia linearmente con la lunghezza d'onda di $5.4 \times 10^{-6}\ \text{nm}^{-1}$. L'indice di rifrazione non lineare è $3.0 \times 10^{-20}\ \text{m}^2/\text{W}$. Si assuma una macchia uniforme con diametro di 10 micrometri.
 
 **Fonte:** [Testo (PDF) — p.81](https://drive.google.com/file/d/1_6pqIWnapRDoRH2RWzmWRwg_1F9qG151/view)
 **Topic:** [[Wave Optics]], [[Oscillations & Waves]]

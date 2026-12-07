@@ -10,6 +10,14 @@ pdf: gare di altri paesi/Brasile/OBF2017_Provas/NIVEL III FASE 2 OBF 2017 .pdf
 cluster: Elettromagnetismo
 n_problemi: '8'
 tags:
+  - topic/newtonian-mechanics
+  - topic/conservation-of-energy
+  - topic/conservation-of-momentum
+  - topic/fluid-mechanics
+  - topic/circuits
+  - topic/geometric-optics
+  - topic/electrostatics
+  - topic/special-relativity
   - kg/prova
   - anno/2017
   - paese/Brasile

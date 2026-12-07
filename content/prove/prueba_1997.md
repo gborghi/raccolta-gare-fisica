@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 1997 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,object/wheel"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 1997 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,object/wheel,topic/newtonian-mechanics,topic/rotational-dynamics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -63,40 +63,26 @@ hormiga y del centro de la rueda, en cada una de las etapas indicadas anteriorme
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 1.
+PROBLEMA 1.
 
-Una formica, inizialmente a riposo, inizia a camminare sul lato interno del bordo del
-una ruota circolare di radio $R = 25\ \text{cm}$ (vedi figura 1). La ruota è appoggiata su un piano
-orizzontale (con l'asse perpendicolare al piano) e fissata in modo tale che
-Non può muoversi. Durante los primeros $t_1 = 10$ segundos desde que la hormiga comienza a
-camminando, si muove con una costante accelerazione tangenziale $a_1 = 0,1\ \text{cm/seg}^2$. A partire dal
-tempo $t_1$ l'anime segue la sua marcia con velocità tangenziale costante. Al tempo stesso, il
-l'angolo di percorrenza ($\theta_0$) è di $300^\circ$, l'anime inizia a frenare, con accelerazione tangenziale
-costante, in modo tale che raggiunga il punto di partenza a velocità zero.
+Una formica, inizialmente in quiete, comincia a camminare sul lato interno del bordo di una ruota circolare di raggio $R = 25\ \text{cm}$ (vedi figura 1). La ruota poggia su un piano orizzontale (con il proprio asse perpendicolare al piano) ed è saldamente incollata a esso, in modo tale da non potersi muovere. Durante i primi $t_1 = 10$ secondi da quando la formica inizia a camminare, essa si muove con un'accelerazione tangenziale costante $a_1 = 0,1\ \text{cm/seg}^2$. A partire dal tempo $t_1$, la formica prosegue la propria marcia con velocità tangenziale costante. Nel momento in cui l'angolo percorso ($\theta_0$) è pari a $300^\circ$, la formica inizia a frenare, con accelerazione tangenziale costante, in modo tale da giungere al punto di partenza con velocità nulla.
 
-a) Quanto tempo impiega l'ante per raggiungere la posizione angolare $\theta_0 = 300^\circ$?
+a) Quanto tempo impiega la formica per raggiungere la posizione angolare $\theta_0 = 300^\circ$?
 
-b) Quanto tempo ci vuole per tornare alla posizione iniziale dopo aver fatto una volta la ruota?
-completa sul bordo della ruota?
+b) Quanto tempo impiega la formica a tornare alla posizione iniziale dopo aver percorso un giro?
+Completa sul bordo della ruota?
 
-(c) Qual è l'accelerazione tangenziale finale dell'ante (cioè a partire da $\theta = \theta_0 = 300^\circ$)?
+c) Qual è l'accelerazione tangenziale finale della formica (ossia a partire da $\theta = \theta_0 = 300^\circ$)?
 
-d) In quali momenti del tempo l'accelerazione totale dell'anime è massima?
+d) In quali istanti l'accelerazione totale della formica è massima?
 
-e) Disegnare schematicamente la forza che la ruota esercita sull'ante:
+e) Disegnare in modo schematico la forza che la ruota esercita sull'insetto:
 
-(i) al punto di partenza dell'ante;
-(ii) al punto in cui l'ante si trova al tempo $t_1$;
-(iii) quando l'anime si muove a velocità tangenziale costante;
-(iv) al punto finale del percorso.
+i) nel punto di partenza della formica; ii) nel punto in cui la formica si trova al tempo $t_1$; iii) quando la formica si muove con velocità tangenziale costante; iv) nel punto finale del percorso.
 
-Supponiamo che la ruota si sganci completamente e che tra essa e la superficie in cui
-è appoggiata non c'è laccio. La massa dell'anime, $m$, è uguale alla massa della ruota.
+Supponga ora che la ruota venga completamente liberata e che tra essa e la superficie su cui poggia non vi sia attrito. La massa della formica, $m$, è uguale alla massa della ruota.
 
-(f) Descrive, seguendo la sequenza di movimento dell'ante indicata nella prima sezione
-Paragrafo, movimento del centro di massa del sistema ruota-ana.
-(g) Descrive il movimento della massa da un sistema di riferimento fisso al centro di massa.
-la formica e il centro della ruota, in ciascuna delle fasi sopra indicate.
+f) Descriva, seguendo la sequenza di movimenti della formica indicata nel primo paragrafo, il moto del centro di massa del sistema ruota-formica. g) Da un sistema di riferimento fisso al centro di massa, descriva il moto della formica e del centro della ruota, in ciascuna delle fasi indicate in precedenza.
 
 **Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]], [[Conservation of Momentum]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
@@ -106,40 +92,26 @@ la formica e il centro della ruota, in ciascuna delle fasi sopra indicate.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem number one.
+PROBLEM 1.
 
-An ant, initially resting, begins to walk over the inner side of the edge of the
-a circular wheel of radius $R = 25\ \text{cm}$ (see figure 1). The wheel is leaning on a plane
-horizontal (with its axis perpendicular to the plane) and firmly attached to it, so that
-He can't move. During the first $t_1 = 10$ seconds since the ant starts to
-caminar, ella se mueve con una aceleración tangencial constante $a_1 = 0,1\ \text{cm/seg}^2$. From the
-tiempo $t_1$ la hormiga sigue su marcha con velocidad tangencial constante. At the same time as the
-The angle of travel ($\theta_0$) is $300^\circ$, the ant starts to brake, with tangential acceleration
-constant, such that it reaches the starting point at zero velocity.
+An ant, initially at rest, begins to walk on the inner side of the rim of a circular wheel with radius $R = 25\ \text{cm}$ (see Figure 1). The wheel rests on a horizontal plane (with its axis perpendicular to the plane) and is firmly attached to the plane so that it cannot move. During the first $t_1 = 10$ seconds from the moment the ant starts walking, it moves with a constant tangential acceleration of $a_1 = 0,1\ \text{cm/seg}^2$. From time $t_1$ onward, the ant continues its journey at a constant tangential speed. At the time when the angle traversed ($\theta_0$) is $300^\circ$, the ant begins to brake with constant tangential acceleration, in such a way that it reaches the starting point with zero speed.
 
-(a) How long does it take for the ant to reach the angular position $\theta_0 = 300^\circ$?
+a) How long does it take the ant to reach the angular position $\theta_0 = 300^\circ$?
 
-(b) How long does it take the ant to return to its starting position after a lap
-complete over the edge of the wheel?
+b) How long does it take the ant to return to its starting position after completing one lap?
+Complete over the edge of the wheel?
 
-(c) What is the final tangential acceleration of the ant (i.e. from $\theta = \theta_0 = 300^\circ$)?
+c) What is the final tangential acceleration of the ant (that is, starting from $\theta = \theta_0 = 300^\circ$)?
 
-(d) At what time is the total acceleration of the ant maximum?
+d) At what instants in time is the ant's total acceleration maximum?
 
-(e) Schematically draw the force exerted by the wheel on the ant:
+e) Sketch the force that the wheel exerts on the ant:
 
-(i) at the starting point of the ant;
-(ii) at the point where the ant is at $t_1$;
-(iii) when the ant moves at a constant tangential speed;
-(iv) at the end of the journey.
+i) at the ant's starting point; ii) at the point where the ant is at time $t_1$; iii) when the ant moves with constant tangential velocity; iv) at the end point of the journey.
 
-Now suppose the wheel is completely released and that between it and the surface on which it is
-It's supported. There's no rubbing. The mass of the ant, $m$, is equal to the mass of the wheel.
+Now suppose the wheel is completely released and there is no friction between it and the surface on which it rests. The mass of the ant, $m$, is equal to the mass of the wheel.
 
-(f) Describe, following the sequence of movements of the ant indicated in the first paragraph
-Paragraph, the motion of the centre of mass of the wheel-anth system.
-(g) From a fixed reference system to the centre of mass, describe the movement of the
-the ant and the centre of the wheel, at each of the stages indicated above.
+f) Describe, following the sequence of movements of the ant indicated in the first paragraph, the motion of the center of mass of the wheel-ant system. g) From a reference frame fixed to the center of mass, describe the motion of the ant and of the center of the wheel in each of the stages indicated above.
 
 **Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]], [[Conservation of Momentum]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
@@ -149,7 +121,7 @@ the ant and the centre of the wheel, at each of the stages indicated above.
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 1997 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,object/cylinder,object/piston,object/wheel,object/gas"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 1997 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,object/cylinder,object/piston,object/wheel,object/gas,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -189,30 +161,20 @@ latente de vaporización del agua en función de la temperatura (figuras 3 y 4).
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 2
+PROBLEMA 2.
 
-Una locomotiva a vapore utilizza per la sua propulsione il dispositivo meccanico mostrato nella
-Figura 2. Il vapore generato dalla caldaia, che lavora a una pressione costante di $3,5$ atm,
-entra nel cilindro di volume $V = 100$ litri, dove si sposta il pistone effettuando un
-movimento di vagabondaggio. Tale pistone è collegato alle ruote di trazione della locomotiva, che
-hanno un raggio $R = 50\ \text{cm}$. Ogni volta che il pistone completa un ciclo (cioè si muove da
-B fino a A e torna alla sua posizione in B), le ruote di trazione della locomotiva fanno un giro
-Tutto il vapore che era entrato dentro il cilindro si era svuotato. Inoltre, in
-Non si può vedere il trazione di un'auto in pista.
+Una locomotiva a vapore utilizza, per la propria propulsione, il dispositivo meccanico mostrato nella figura 2. Il vapore generato nella caldaia, che funziona a una pressione costante di $3,5$ atm, entra nel cilindro di volume $V = 100$ litri, dove il pistone compie un moto alternativo. Detto pistone è collegato alle ruote motrici della locomotiva, che hanno un raggio di $R = 50\ \text{cm}$. Ogni volta che il pistone completa un ciclo (ossia si sposta da B ad A e ritorna nella sua posizione in B), le ruote motrici della locomotiva compiono una rotazione completa e dal cilindro viene espulso tutto il vapore che vi era entrato. Inoltre, in nessun momento le ruote motrici slittano sui binari.
 
-a) Che massa d'acqua consumerà la caldaia in un'ora di viaggio se la velocità di crociera di
-la locomotiva è $40$ km/h?
+a) Quale massa d'acqua consumerà la caldaia in un'ora di viaggio se la velocità di crociera di
+La locomotiva va a $40$ km/h?
 
-b) Se il calore di combustione del carbone (quantità di calorie consegnate dalla combustione)
-de un gramo de carbón) es de $15000$ cal/g, ¿cuánto carbón consumirá la caldera en una hora de
-viaggiare nelle condizioni indicate sopra?
+b) Se il calore di combustione del carbone (quantità di calorie rilasciate dalla combustione
+di un grammo di carbone) è di $15000$ cal/g; quanta carbonella consumerà la caldaia in un'ora di viaggio nelle condizioni indicate sopra?
 
 Suggerimenti:
 
-- Consulta i grafici di temperatura di ebollizione dell'acqua in base alla pressione e al calore
-La temperatura di acqua è variabile a seconda del livello di temperatura (figure 3 e 4).
-- Considerate il vapore idoneo come gas ideale.
-- La costante dei gas ideali è $R = 0,0821$ atm litro / ($^\circ$K mol).
+- Consultare i grafici della temperatura di ebollizione dell'acqua in funzione della pressione e del calore
+Calore latente di vaporizzazione dell'acqua in funzione della temperatura (figure 3 e 4). - Si consideri il vapore acqueo come un gas ideale. - La costante dei gas ideali è $R = 0,0821$ atm litro / ($^\circ$K mol).
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -222,30 +184,20 @@ La temperatura di acqua è variabile a seconda del livello di temperatura (figur
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem two.
+PROBLEM 2.
 
-A steam locomotive uses for its propulsion the mechanical device shown in the
-The following table shows the following: The steam generated in the boiler, which works at a constant pressure of $3,5$ atm,
-enters the cylinder of $V = 100$ litres, where the piston is moved by a
-The motion of the wave. Such piston is connected to the locomotive's traction wheels, which
-have a radius $R = 50\ \text{cm}$. Each time the piston completes a cycle (i.e. it moves from
-B to A and back to its position at B), the locomotive's traction wheels turn around
-The cylinder was completely filled and all the steam that had entered the cylinder was emptied. In addition, in
-At no time do the traction wheels slip over the track.
+A steam locomotive uses the mechanical device shown in Figure 2 for propulsion. The steam generated in the boiler, which operates at a constant pressure of $3,5$ atm, enters the cylinder with a volume of $V = 100$ litres, where the piston moves back and forth. This piston is connected to the locomotive's driving wheels, which have a radius of $R = 50\ \text{cm}$. Each time the piston completes a cycle (that is, moves from B to A and returns to its position at B), the locomotive's driving wheels make one complete revolution, and all the steam that had entered the cylinder is expelled from it. Moreover, at no point do the driving wheels slip on the track.
 
-(a) What mass of water will the boiler consume in one hour of travel if the cruise speed of
-The locomotive is $40$ km/h?
+a) What mass of water will the boiler consume over one hour of travel if the cruising speed of
+Is the locomotive at $40$ km/h?
 
-(b) If the heat from combustion of coal (the amount of calories delivered by combustion)
-The amount of coal used in the boiler is $15000$ cal/g, how much coal will the boiler consume in one hour of
-travel under the conditions indicated above?
+b) If the heat of combustion of coal (the number of calories released by combustion
+(of one gram of coal) is $15000$ cal/g; how much coal will the boiler consume in one hour of travel under the conditions indicated above?
 
 Suggestions:
 
-- See the boiling temperature charts of water based on pressure and heat
-The water vaporization latent depending on temperature (Figures 3 and 4).
-- Consider water vapor as an ideal gas.
-- The ideal gas constant is $R = 0,0821$ atm/ ($^\circ$K mol).
+- Consult the graphs of water's boiling temperature as a function of pressure and heat
+Latent heat of vaporization of water as a function of temperature (Figures 3 and 4). - Consider water vapor as an ideal gas. - The ideal gas constant is $R = 0,0821$ atm·liters / ($^\circ$K·mol).
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -255,7 +207,7 @@ The water vaporization latent depending on temperature (Figures 3 and 4).
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 1997 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,object/lens,object/wire"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 1997 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,object/lens,object/wire,topic/geometric-optics,topic/circuits,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -414,8 +366,7 @@ rojo
 
 PROBLEMA 3.
 
-Nei laboratori dell'azienda VIDRIEX, dedicata alla fabbricazione di vetri e acrilici, è stato scoperto un nuovo materiale le cui proprietà ottiche, termiche e meccaniche sono straordinarie e con insospettate applicazioni tecnologiche. Al fine di evitare lo spionaggio industriale nei suoi laboratori, è stato lasciato un unico campione di questo materiale, il quale è stato tagliato a forma di lente convergente equiconvessa (lenti con facce di uguale raggio di curvatura). Lo stesso è custodito in una valigetta portalentine insieme ad altre tre lenti della stessa geometria ma costruite con materiali diversi. Una spia che riesce ad accedere a uno degli archivi nel computer centrale dell'azienda viene a conoscenza del modo in cui il materiale è stato nascosto e che il suo indice di rifrazione è uguale a $1,7748$. Questa informazione viene venduta alla concorrenza, che invia un ladro specializzato a rubare detta lente. A tal fine, una notte entra nei laboratori dell'azienda VIDRIEX munito di un sistema che gli permette di determinare le distanze focali delle lenti in aria e in acqua.
-Il ladro, ponendo un oggetto a 1 m da ciascuna delle lenti, ottiene i seguenti valori delle distanze immagine.
+Nei laboratori dell'azienda VIDRIEX, dedita alla produzione di vetri e materiali acrilici, è stato scoperto un nuovo materiale le cui proprietà ottiche, termiche e meccaniche sono straordinarie e che presenta applicazioni tecnologiche inaspettate. Al fine di evitare lo spionaggio industriale nei propri laboratori, è stata lasciata un'unica campione di tale materiale, la quale è stata sagomata a forma di lente convergente equiconvessa (lenti con facce aventi lo stesso raggio di curvatura). Essa è conservata in una valigetta porta-lenti insieme ad altre tre lenti di identica geometria ma realizzate con materiali diversi. Una spia che riesce ad accedere a uno dei file presenti nel computer centrale dell'azienda viene a sapere in che modo il materiale è stato nascosto e che il suo indice di rifrazione è pari a $1,7748$. Questa informazione viene venduta alla concorrenza, la quale invia un ladro specializzato a rubare tale lente. A tale scopo, una notte egli entra nei laboratori dell'azienda VIDRIEX munito di un sistema che gli consente di determinare le distanze focali delle lenti nell'aria e nell'acqua. Il ladro, collocando un oggetto a 1 m da ciascuna delle lenti, ottiene i seguenti valori delle distanze immagine.
 
 | | Dist. immagine in aria (cm) | Dist. immagine in acqua (cm) |
 | --- | --- | --- |
@@ -424,116 +375,112 @@ Il ladro, ponendo un oggetto a 1 m da ciascuna delle lenti, ottiene i seguenti v
 | Lente 3 | 14.82 | 43.21 |
 | Lente 4 | 12.80 | 32.11 |
 
-a) Sapendo che l'indice di rifrazione dell'aria è 1.000 e quello dell'acqua è 1.333, determinate la distanza focale di ciascuna delle lenti in aria e in acqua.
+a) Sapendo che l'indice di rifrazione dell'aria è 1,000 e quello dell'acqua è 1,333, determini la
+Distanza focale di ciascuna delle lenti in aria e in acqua.
 
-b) Con i dati delle distanze focali ottenute nel punto precedente, potreste determinare quale delle lenti dovrebbe portare via il ladro?
+b) Con i dati delle distanze focali ottenute nel punto precedente, potrebbe Lei
+Determinare quale delle lenti dovrebbe indossare il ladro?
 
-Suggerimento: Può esservi utile ricordare la formula:
+Suggerimento: Potrebbe esserle utile ricordare la formula:
 
 $$\frac{n_m}{f} = (n_l - n_m) \cdot \frac{2}{R}$$
 
-dove :
+da dove:
 
 $n_l$: indice di rifrazione della lente
 
 $n_m$: indice di rifrazione del mezzo che circonda la lente
 
-$R$ : raggio di curvatura delle facce della lente
+$R$: raggio di curvatura delle facce della lente
 
-$f_m$ : distanza focale della lente (nel mezzo in cui è immersa)
+$f_m$: distanza focale della lente (nel mezzo in cui è immersa)
 
-Il ladro, con la lente in suo possesso, si trova ora ad affrontare il problema di portarla fuori dal paese senza essere individuato dai controlli di polizia che sono già stati allertati del furto. Allo scopo di nasconderla costruisce un cubo pieno di 20 cm di lato, di un materiale trasparente con indice di rifrazione uguale a $1,5$. La lente è collocata al centro del cubo. Affinché essa non sia visibile dall'esterno del cubo e riesca a passare inosservata, è necessario coprire parti delle diverse facce del cubo.
+Il ladro, avendo la lente in suo possesso, si trova ora di fronte al problema di portarla fuori dal paese senza essere individuato dai controlli di polizia che sono già stati allertati del furto. Con l'intento di nasconderla, costruisce un cubo massiccio con spigolo di 20 cm, realizzato con un materiale trasparente avente indice di rifrazione pari a $1,5$. La lente viene collocata al centro del cubo. Affinché non sia visibile dall'esterno del cubo e si riesca a far sì che passi inosservata, è necessario coprire parti delle diverse facce del cubo.
 
-c) Quale posizione, forma e dimensioni minime devono avere le toppe, che saranno applicate sulle facce del cubo, affinché la lente rubata non sia visibile dall'esterno?
+c) Quali ubicazione, forma e dimensioni minime devono avere i patch, che saranno collocati
+sulle facce del cubo, affinché la lente rubata non sia visibile dall'esterno?
 
-d) È possibile utilizzare qualsiasi materiale trasparente (cioè, con qualsiasi indice di rifrazione) per costruire il cubo, in modo tale che continui a valere la condizione di invisibilità della lente senza dover ricoprire completamente le facce del cubo?
+d) È possibile utilizzare qualsiasi materiale trasparente (ossia, con qualsiasi indice di
+rifrazione) per costruire il cubo, in modo tale che continui a essere soddisfatta la condizione di invisibilità della lente senza dover coprire completamente le facce del cubo?
 
 PROVA SPERIMENTALE.
 
 CAMPO ELETTRICO, DENSITÀ DI CORRENTE E RESISTIVITÀ.
 
-1.- Obiettivo:
-L'obiettivo di questa esperienza è la determinazione della resistività dell'alluminio facendo uso dei concetti di campo elettrico e densità di corrente.
+1.- Obiettivo: L'obiettivo di questa esperienza è la determinazione della resistività dell'alluminio facendo uso dei concetti di campo elettrico e densità di corrente.
 
-2.- Introduzione
-Nei conduttori elettrici vale la relazione
+2.- Introduzione Nei conduttori elettrici vale la relazione
 
 $$E = \rho j, \qquad (1)$$
 
-nota come legge di Ohm; dove $E$ è il modulo del campo elettrico in un punto del conduttore, $j$ il modulo del vettore densità di corrente in quel punto e $\rho$ è una caratteristica intrinseca del materiale, nota come la sua resistività.
-Il modulo del vettore densità di corrente è dato da
+conosciuta come legge di Ohm; dove $E$ è il modulo del campo elettrico in un punto del conduttore, $j$ è il modulo del vettore densità di corrente in quel punto e $\rho$ è una caratteristica intrinseca del materiale, nota come sua resistività. Il modulo del vettore densità di corrente è dato da
 
 $$j = I/A,$$
 
-dove $I$ è l'intensità della corrente elettrica e $A$ l'area della sezione trasversale del conduttore.
-Inoltre, in un conduttore lineare e omogeneo con sezione trasversale costante, si verifica che la resistenza elettrica $R$, tra due punti separati da una distanza $L$, è
+dove $I$ è l'intensità di corrente elettrica e $A$ è l'area della sezione trasversale del conduttore. Inoltre, in un conduttore lineare e omogeneo con sezione trasversale costante, vale che la resistenza elettrica $R$, tra due punti separati da una distanza $L$, è
 
 $$R = \rho L/A$$
 
-A sua volta, il modulo del campo elettrico può essere espresso per mezzo dell'espressione:
+A sua volta, il modulo del campo elettrico può essere espresso mediante l'espressione:
 
 $$E = V/L$$
 
-dove $V$ è la differenza di potenziale tra due punti del conduttore separati da una distanza
-$L$.
-A partire dalle espressioni precedenti, è immediato verificare che l'equazione (1) è equivalente alla nota relazione:
+dove $V$ è la differenza di potenziale tra due punti del conduttore separati da una distanza $L$. Partendo dalle espressioni precedenti, è immediato verificare che l'equazione (1) è equivalente alla nota relazione:
 
 $$V = I R$$
 
-3.- Elenco dei Materiali
-- Una lamina di alluminio, montata su un righello di acrilico, sulla quale verranno effettuate le misurazioni.
-- Due multimetri digitali.
-- Una sorgente di corrente.
-- Due cavi per le connessioni.
-- Una pinza a coccodrillo.
-- Un righello millimetrato
-- Fogli di carta bianca e millimetrata.
+3.- Elenco dei materiali - Una lamina di alluminio, montata su una riga in acrilico, sulla quale verranno effettuate le misurazioni. - Due multimetri digitali. - Una sorgente di corrente. - Due cavi per le connessioni. - Una pinza a coccodrillo. - Una riga millimetrata - Fogli di carta bianca e millimetrata.
 
-4.- Procedura Sperimentale
-i) Pulire la lamina metallica con un batuffolo di cotone imbevuto di alcol, facendo attenzione a non romperla.
+4.- Procedimento sperimentale i) Pulire la lamina metallica con un batuffolo di cotone imbevuto di alcol, facendo attenzione a non romperla.
 
-ii) Montare il circuito mostrato in figura. Far circolare attraverso il conduttore una corrente maggiore di $0,5$ A.
-iii) Misurare la differenza di potenziale tra l'estremità della lamina metallica collegata al terminale negativo della sorgente (cavo nero) e altri punti lungo la stessa, ovvero misurare $V$ in funzione della distanza $\Delta x$ sulla lamina.
+ii) Monti il circuito mostrato nella figura. Faccia circolare attraverso il conduttore una corrente superiore a $0,5$ A. iii) Misuri la differenza di potenziale tra l'estremità della lamina metallica collegata al terminale negativo della sorgente (cavo nero) e altri punti lungo la stessa, ossia misuri $V$ in funzione della distanza $\Delta x$ sulla lamina.
 
-Si richiede:
-- **A.** Realizzare un grafico della differenza di potenziale $V$, in funzione della distanza $\Delta x$.
-- **B.** Determinare i valori delle pendenze dei tratti rettilinei che si osserveranno nel grafico di $V$ in funzione di $\Delta x$, con i rispettivi errori.
-c) Analizzare le unità di tali pendenze ed esplicitare la grandezza elettrica con cui sono direttamente correlate.
-d) Sapendo che lo spessore del foglio metallico è di ($25\pm1$) $\mu\text{m}$ (1 $\mu\text{m} = 10^{-6}$ m), determinare la densità di corrente nei diversi tratti di detta lamina, con i rispettivi errori.
-e) Fare un grafico di $E$ in funzione di $j$. A partire da quel grafico ottenere il valore della resistività $\rho$ del materiale della lamina metallica, con il suo corrispondente errore.
+Se richiesto:
+- **A.** Tracciare un grafico della differenza di potenziale $V$ in funzione della distanza $\Delta x$.
+- **B.** Determinare i valori delle pendenze dei tratti rettori che si osserveranno nel grafico
+de $V$ in funzione di $\Delta x$, con i rispettivi errori.
+c) Analizzare le unità di tali pendenze e specificare la grandezza elettrica con cui
+Sono direttamente correlate.
+d) Sapendo che lo spessore della lamiera metallica è di ($25\pm1$) $\mu\text{m}$ (1 $\mu\text{m} = 10^{-6}$ m), determinare
+la densità di corrente nei diversi tratti di detta lamina, con i rispettivi errori.
+e) Tracciare un grafico di $E$ in funzione di $j$. A partire da tale grafico, ottenere il valore della
+Resistività $\rho$ del materiale della lamina metallica, con il relativo errore.
 
-Nota: descrivere dettagliatamente i criteri utilizzati nella determinazione degli errori.
+Nota: descriva in dettaglio i criteri utilizzati nella determinazione degli errori.
 
-- Collocare l'Amperometro sulla scala di 10 A di corrente continua.
-- Collocare il Voltmetro sulla scala di 200 mV di Corrente Continua (DCA).
+- Posizionare l'amperometro sulla scala da 10 A in corrente continua.
+- Impostare il voltmetro sulla scala di 200 mV di corrente continua (DCA).
 
-ATTENZIONE: Non collegare la sorgente alla rete (220 V) prima di aver collocato il Voltmetro e
-l'Amperometro sulle scale corrispondenti.
+ATTENZIONE: Non collegare la fonte alla rete (220 V) finché non si siano impostati il voltmetro e l'amperometro sulle scale corrispondenti.
 
-x
-Sorgente
-Amperometro
-Voltmetro nero rosso
+x Fonte Amperometro Voltmetro nero rosso
+
+**Topic:** [[Geometric Optics]], [[Circuits]], [[Electromagnetism]]
+**Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]], [[Graph Linearization (metodo)|Graph Linearization]], [[Error Propagation (metodo)|Error Propagation]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Error Propagation (competenza)|Error Propagation]]
+**Objects:** [[Lens (object)|Lens]], [[Wire (object)|Wire]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1YT43AxjtEnankdKXa6KM-H-vc29IPyX3/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
 PROBLEM 3.
 
-In the laboratories of the company VIDRIEX, dedicated to the manufacture of glass and acrylics, a new material has been discovered whose optical, thermal and mechanical properties are extraordinary and with unsuspected technological applications. In order to prevent industrial espionage in its laboratories, a single sample of this material has been left, which has been cut in the form of an equiconvex converging lens (lenses with faces of equal radius of curvature). It is stored in a lens case together with three other lenses of the same geometry but made of different materials. A spy who manages to access one of the files on the company's central computer learns how the material has been hidden and that its refractive index is equal to $1,7748$. This information is sold to the competition, who send a specialized thief to steal said lens. To that end, he enters the VIDRIEX company laboratories one night provided with a system that allows him to determine the focal lengths of the lenses in air and water.
-The thief, placing an object 1 m from each of the lenses, obtains the following values of the image distances.
+In the laboratories of the company VIDRIEX, which is dedicated to the manufacture of glass and acrylic materials, a new material has been discovered whose optical, thermal, and mechanical properties are extraordinary and which has unforeseen technological applications. In order to prevent industrial espionage in its laboratories, only a single sample of that material has been left; this sample has been shaped into an equiconvex converging lens (lenses with faces of equal radius of curvature). It is kept in a lens case together with three other lenses of the same geometry but made of different materials. A spy who manages to gain access to one of the files on the company's central computer learns how the material has been concealed and that its refractive index is equal to $1,7748$. This information is sold to the competition, which sends a specialized thief to steal that lens. To that end, one night the thief enters the laboratories of the company VIDRIEX equipped with a system that allows him to determine the focal lengths of the lenses in air and in water. By placing an object 1 m from each of the lenses, the thief obtains the following values for the image distances.
 
-| | Image dist. in air (cm) | Image dist. in water (cm) |
+| | Image distance in air (cm) | Image distance in water (cm) |
 | --- | --- | --- |
 | Lens 1 | 21.47 | 134.10 |
 | Lens 2 | 18.38 | 74.98 |
 | Lens 3 | 14.82 | 43.21 |
 | Lens 4 | 12.80 | 32.11 |
 
-a) Knowing that the refractive index of air is 1.000 and that of water is 1.333, determine the focal length of each of the lenses in air and in water.
+a) Knowing that the refractive index of air is 1.000 and that of water is 1.333, determine the
+Focal length of each of the lenses in air and in water.
 
-b) With the data of the focal lengths obtained in the previous point, could you determine which of the lenses the thief should take?
+b) Using the focal length data obtained in the previous point, could you
+Determine which of the lenses the thief should wear?
 
-Hint: It may be useful for you to recall the formula:
+Suggestion: It may be helpful for you to recall the formula:
 
 $$\frac{n_m}{f} = (n_l - n_m) \cdot \frac{2}{R}$$
 
@@ -543,79 +490,72 @@ $n_l$: refractive index of the lens
 
 $n_m$: refractive index of the medium surrounding the lens
 
-$R$: radius of curvature of the faces of the lens
+$R$: radius of curvature of the lens faces
 
-$f_m$: focal length of the lens (in the medium in which it is submerged)
+$f_m$: focal length of the lens (in the medium in which it is immersed)
 
-The thief, with the lens in his possession, now faces the problem of taking it out of the country without being detected by the police checkpoints that have already been alerted to the theft. In order to hide it, he builds a solid cube with a side of 20 cm, made of a transparent material with a refractive index equal to $1,5$. The lens is placed at the center of the cube. So that it is not visible from outside the cube and manages to pass unnoticed, it is necessary to cover parts of the different faces of the cube.
+The thief, now in possession of the lens, is faced with the problem of getting it out of the country without being detected by the police checks that have already been alerted to the theft. With the aim of concealing it, he constructs a solid cube 20 cm on a side, made of a transparent material with a refractive index equal to $1,5$. The lens is placed at the center of the cube. In order for the lens not to be visible from outside the cube and to ensure that it goes unnoticed, it is necessary to cover parts of the various faces of the cube.
 
-c) What location, shape and minimum dimensions must the patches, which will be placed on the faces of the cube, have so that the stolen lens is not visible from the outside?
+c) What location, shape, and minimum dimensions must the patches, which will be placed, have?
+On the faces of the cube, so that the stolen lens is not visible from the outside?
 
-d) Is it possible to use any transparent material (that is, with any refractive index) to build the cube, in such a way that the lens invisibility condition continues to be satisfied without having to cover the faces of the cube completely?
+d) Is it possible to use any transparent material (that is, with any index of
+refraction) to construct the cube in such a way that the lens's invisibility condition continues to be satisfied without having to completely cover the faces of the cube?
 
 EXPERIMENTAL TEST.
 
-ELECTRIC FIELD, CURRENT DENSITY AND RESISTIVITY.
+ELECTRIC FIELD, CURRENT DENSITY, AND RESISTIVITY.
 
-1.- Objective:
-The objective of this experiment is the determination of the resistivity of aluminum using the concepts of electric field and current density.
+1.- Objective: The objective of this experiment is to determine the resistivity of aluminum using the concepts of electric field and current density.
 
-2.- Introduction
-In electrical conductors the relation
+2.- Introduction In electrical conductors, the relationship holds
 
 $$E = \rho j, \qquad (1)$$
 
-known as Ohm's law is satisfied; where $E$ is the magnitude of the electric field at a point of the conductor, $j$ the magnitude of the current density vector at that point and $\rho$ is an intrinsic characteristic of the material, known as its resistivity.
-The magnitude of the current density vector is given by
+known as Ohm's law; where $E$ is the magnitude of the electric field at a point in the conductor, $j$ is the magnitude of the current density vector at that point, and $\rho$ is an intrinsic property of the material, known as its resistivity. The magnitude of the current density vector is given by
 
 $$j = I/A,$$
 
-where $I$ is the intensity of the electric current and $A$ the cross-sectional area of the conductor.
-Furthermore, in a linear and homogeneous conductor with constant cross-section, it is verified that the electrical resistance $R$, between two points separated by a distance $L$, is
+where $I$ is the electric current intensity and $A$ is the cross-sectional area of the conductor. Furthermore, in a linear and homogeneous conductor with a constant cross-section, it holds that the electrical resistance $R$ between two points separated by a distance $L$ is
 
 $$R = \rho L/A$$
 
-In turn, the magnitude of the electric field can be expressed by means of the expression:
+In turn, the magnitude of the electric field can be expressed by the following expression:
 
 $$E = V/L$$
 
-where $V$ is the potential difference between two points of the conductor separated by a distance
-$L$.
-From the previous expressions, it is straightforward to verify that equation (1) is equivalent to the well-known relation:
+where $V$ is the potential difference between two points on the conductor separated by a distance $L$. From the preceding expressions, it is straightforward to verify that equation (1) is equivalent to the well-known relation:
 
 $$V = I R$$
 
-3.- List of Materials
-- An aluminum sheet, mounted on an acrylic ruler, on which the measurements will be made.
-- Two digital multimeters.
-- A current source.
-- Two cables for connections.
-- A crocodile clip.
-- A millimeter ruler
-- Blank and graph paper sheets.
+3.- Bill of Materials - One aluminum plate mounted on an acrylic ruler, on which the measurements will be taken. - Two digital multimeters. - One current source. - Two connecting cables. - One alligator clip. - One millimeter ruler. - Sheets of blank paper and graph paper.
 
-4.- Experimental Procedure
-i) Clean the metal sheet with a cotton swab soaked in alcohol, taking care not to break it.
+4.- Experimental Procedure i) Clean the metal sheet with a cotton pad soaked in alcohol, taking care not to break it.
 
-ii) Assemble the circuit shown in the figure. Make a current greater than $0,5$ A flow through the conductor.
-iii) Measure the potential difference between the end of the metal sheet connected to the negative terminal of the source (black cable) and other points along it, that is, measure $V$ as a function of the distance $\Delta x$ along the sheet.
+ii) Assemble the circuit shown in the figure. Pass a current greater than $0,5$ A through the conductor. iii) Measure the potential difference between the end of the metal sheet connected to the negative terminal of the power supply (black wire) and other points along the same sheet; that is, measure $V$ as a function of the distance $\Delta x$ along the sheet.
 
 Required:
-- **A.** Create a graph of the potential difference $V$, as a function of distance $\Delta x$.
-- **B.** Determine the values of the slopes of the straight segments that you will observe in the graph of $V$ as a function of $\Delta x$, with their respective errors.
-c) Analyze the units of those slopes and specify the electrical quantity with which they are directly related.
-d) Knowing that the thickness of the metal sheet is ($25\pm1$) $\mu\text{m}$ (1 $\mu\text{m} = 10^{-6}$ m), determine the current density in the different segments of said sheet, with their respective errors.
-e) Make a graph of $E$ as a function of $j$. From that graph obtain the value of the resistivity $\rho$ of the material of the metal sheet, with its corresponding error.
+- **A.** Plot a graph of the potential difference $V$ as a function of the distance $\Delta x$.
+- **B.** Determine the values of the slopes of the rectifying segments that you will observe in the graph
+de $V$ as a function of $\Delta x$, with their respective errors.
+c) Analyze the units of those slopes and specify the electrical quantity with which
+They are directly related.
+d) Knowing that the thickness of the metal sheet is ($25\pm1$) $\mu\text{m}$ (1 $\mu\text{m} = 10^{-6}$ m), determine
+The current density in the different sections of said sheet, along with their respective errors.
+e) Plot $E$ against $j$. From that graph, obtain the value of the
+Resistivity $\rho$ of the metal sheet material, with its corresponding error.
 
 Note: describe in detail the criteria used in determining the errors.
 
-- Place the Ammeter on the 10 A direct current scale.
-- Place the Voltmeter on the 200 mV Direct Current (DCA) scale.
+- Set the ammeter to the 10 A DC range.
+- Set the voltmeter to the 200 mV DC (DCA) range.
 
-WARNING: Do not connect the source to the mains (220 V) until the Voltmeter and
-Ammeter have been placed on the corresponding scales.
+ATTENTION: Do not connect the power supply to the mains (220 V) until you have set the voltmeter and ammeter to the appropriate ranges.
 
-x
-Source
-Ammeter
-Voltmeter black red
+x Source Ammeter Voltmeter black red
+
+**Topic:** [[Geometric Optics]], [[Circuits]], [[Electromagnetism]]
+**Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]], [[Graph Linearization (metodo)|Graph Linearization]], [[Error Propagation (metodo)|Error Propagation]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Error Propagation (competenza)|Error Propagation]]
+**Objects:** [[Lens (object)|Lens]], [[Wire (object)|Wire]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1YT43AxjtEnankdKXa6KM-H-vc29IPyX3/view)

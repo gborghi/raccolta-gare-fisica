@@ -11,6 +11,17 @@ pdf: gare di altri paesi/Nordic-Baltic/all/2014 est-fin_2014sol.pdf
 cluster: Meccanica
 n_problemi: '10'
 tags:
+  - topic/circuits
+  - topic/electromagnetic-induction
+  - topic/gravitation
+  - topic/newtonian-mechanics
+  - topic/magnetism
+  - topic/conservation-of-momentum
+  - topic/modern-quantum-physics
+  - topic/thermodynamics
+  - topic/wave-optics
+  - topic/kinetic-theory
+  - topic/elasticity-e-materials
   - kg/prova
   - anno/2014
   - paese/Nordic-Baltic

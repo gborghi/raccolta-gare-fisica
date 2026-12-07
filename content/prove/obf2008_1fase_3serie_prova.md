@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2008 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2008 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -50,6 +50,7 @@ tags:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Risposta:** **B**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -66,10 +67,11 @@ tags:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Answer:** **B**
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2008 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2008 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -106,6 +108,7 @@ tags:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Risposta:** **A**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -122,10 +125,11 @@ tags:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Answer:** **A**
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2008 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/block,object/inclined-plane"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2008 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/block,object/inclined-plane,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -172,6 +176,7 @@ tags:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Block (object)|Block]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -193,10 +198,11 @@ Ramp with blocks falling to the floor
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Block (object)|Block]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Answer:** **C**
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2008 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2008 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -241,6 +247,7 @@ $$x = 20 + 20t - 8t^2 \quad \text{e} \quad y = -10 - 19t + 6t^2$$
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Risposta:** **D**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -261,10 +268,11 @@ It is possible to state that the modules of its speed and acceleration, for the 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Answer:** **D**
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2008 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/pulley"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2008 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/pulley,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -319,6 +327,7 @@ Il rapporto tra i raggi dei poli è dato da $4R_A = 2R_B = 4R_C = 3R_D$.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Pulley (object)|Pulley]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Risposta:** **D**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -344,10 +353,11 @@ The following table shows the number of pulleys:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Pulley (object)|Pulley]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Answer:** **D**
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2008 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2008 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -394,6 +404,7 @@ The following table shows the number of pulleys:
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Risposta:** **B**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -415,10 +426,11 @@ The following is the list of the main components of the vehicle:
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Answer:** **B**
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2008 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/planet"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2008 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/planet,topic/gravitation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -459,6 +471,7 @@ Si può quindi affermare, per quanto riguarda i suoi movimenti di traduzione ris
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -477,10 +490,11 @@ It is therefore possible to state, with regard to its translation movements in r
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Answer:** **C**
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2008 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/cart,object/spring"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2008 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/cart,object/spring,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -519,7 +533,7 @@ It is therefore possible to state, with regard to its translation movements in r
 
 <!--fig:start-->
 ![[_attachments/OBF2008_1Fase_3serie_prova/OBF2008_1Fase_3serie_prova_p3_f4.png]]
-*Carrello su molla SHM orizzontale *
+*Cart on spring SHM orizzontale *
 <!--fig:end-->
 
 **Topic:** [[Oscillations & Waves]]
@@ -527,6 +541,7 @@ It is therefore possible to state, with regard to its translation movements in r
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cart (object)|Cart]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Risposta:** **E**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -548,10 +563,11 @@ The following table shows the results of the evaluation:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cart (object)|Cart]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Answer:** **E**
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2008 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2008 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -598,6 +614,7 @@ The following table shows the results of the evaluation:
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Risposta:** **A**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -619,10 +636,11 @@ The following table shows the results of the tests:
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Answer:** **A**
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2008 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/projectile"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2008 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/projectile,topic/conservation-of-momentum,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -659,6 +677,7 @@ The following table shows the results of the tests:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Risposta:** **E**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -675,10 +694,11 @@ The following table shows the results of the tests:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Answer:** **E**
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2008 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/ball"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2008 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/ball,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -736,7 +756,7 @@ The following table shows the results of the calculations for the calculation of
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2008 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/gas"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2008 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/gas,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -777,6 +797,7 @@ Solo per mantenerlo in aria a riposo (non salire e non scendere), il diametro di
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Risposta:** **D**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -795,10 +816,11 @@ Only to keep it at rest in the air (not rising or falling), the diameter of this
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Answer:** **D**
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="OBF 2008 — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/gas"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="OBF 2008 — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/gas,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -855,6 +877,7 @@ IV  A pressioni superiori a 218 atm l'acqua può esistere solo in un unico stato
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Risposta:** **B**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -881,10 +904,11 @@ It is correct what is stated only in:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Answer:** **B**
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="OBF 2008 — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/gas"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="OBF 2008 — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/gas,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -941,6 +965,7 @@ Possiamo sottolineare che non sono corrette solo le affermazioni:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Risposta:** **A**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -967,10 +992,11 @@ We can point out that only the following statements are incorrect:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Answer:** **A**
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="OBF 2008 — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="OBF 2008 — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/wave-optics,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1023,6 +1049,7 @@ Possiamo affermare che è corretto solo affermazione:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Risposta:** **D**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -1047,10 +1074,11 @@ We can say that it is not correct only a statement is true:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Answer:** **D**
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="OBF 2008 — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/lens"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="OBF 2008 — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/lens,topic/geometric-optics,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1101,6 +1129,7 @@ Possiamo affermare che sono sistemi ottici convergenti:
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Risposta:** **E**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -1124,10 +1153,11 @@ We can say that they are convergent optical systems:
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Answer:** **E**
 
 
 
-<span class="atom-split" id="q17" data-atom="q17" data-title="OBF 2008 — Quesito 17" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/point-charge"></span>
+<span class="atom-split" id="q17" data-atom="q17" data-title="OBF 2008 — Quesito 17" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/point-charge,topic/electrostatics,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1142,64 +1172,7 @@ We can say that they are convergent optical systems:
 - **E.** a força eletrostática resultante é nula, mas a gravitacional não.
 
 <!--fig:start-->
-
-
-<figure class="tikz-fig">
-<!-- This file was generated by dvisvgm 3.2.2 -->
-<svg version='1.1' xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='105.348864pt' height='106.438532pt' viewBox='-68.01565 -64.809582 105.348864 106.438532'>
-<defs>
-<path id='g1-81' d='M4.363636-.059776C5.907846-.647572 7.372354-2.420922 7.372354-4.343711C7.372354-5.947696 6.316314-7.023661 4.83188-7.023661C2.67995-7.023661 .488169-4.762142 .488169-2.440847C.488169-.787049 1.603985 .219178 3.038605 .219178C3.287671 .219178 3.626401 .179328 4.014944 .069738C3.975093 .687422 3.975093 .707347 3.975093 .836862C3.975093 1.155666 3.975093 1.932752 4.801993 1.932752C5.987547 1.932752 6.465753 .109589 6.465753 0C6.465753-.069738 6.396015-.099626 6.356164-.099626C6.276463-.099626 6.256538-.049813 6.236613 .009963C5.997509 .71731 5.419676 .966376 5.070984 .966376C4.612702 .966376 4.463263 .697385 4.363636-.059776ZM2.480697-.139477C1.703611-.448319 1.364882-1.225405 1.364882-2.122042C1.364882-2.809465 1.62391-4.224159 2.381071-5.300125C3.108344-6.316314 4.044832-6.774595 4.772105-6.774595C5.768369-6.774595 6.495641-5.997509 6.495641-4.662516C6.495641-3.666252 5.987547-1.334994 4.313823-.398506C4.26401-.747198 4.164384-1.474471 3.437111-1.474471C2.909091-1.474471 2.420922-.976339 2.420922-.458281C2.420922-.259029 2.480697-.14944 2.480697-.139477ZM3.098381-.029888C2.958904-.029888 2.6401-.029888 2.6401-.458281C2.6401-.856787 3.01868-1.255293 3.437111-1.255293S4.044832-1.016189 4.044832-.408468C4.044832-.259029 4.034869-.249066 3.935243-.209215C3.676214-.099626 3.377335-.029888 3.098381-.029888Z'/>
-<path id='g1-109' d='M.876712-.587796C.846824-.438356 .787049-.209215 .787049-.159402C.787049 .019925 .926526 .109589 1.075965 .109589C1.195517 .109589 1.374844 .029888 1.444583-.169365C1.454545-.18929 1.574097-.657534 1.633873-.9066L1.853051-1.803238C1.912827-2.022416 1.972603-2.241594 2.022416-2.470735C2.062267-2.6401 2.141968-2.929016 2.15193-2.968867C2.30137-3.277709 2.82939-4.184309 3.775841-4.184309C4.224159-4.184309 4.313823-3.815691 4.313823-3.486924C4.313823-3.237858 4.244085-2.958904 4.164384-2.660025L3.88543-1.504359L3.686177-.747198C3.646326-.547945 3.556663-.209215 3.556663-.159402C3.556663 .019925 3.696139 .109589 3.845579 .109589C4.154421 .109589 4.214197-.139477 4.293898-.458281C4.433375-1.016189 4.801993-2.470735 4.891656-2.859278C4.921544-2.988792 5.449564-4.184309 6.535492-4.184309C6.963885-4.184309 7.073474-3.845579 7.073474-3.486924C7.073474-2.919054 6.655044-1.783313 6.455791-1.255293C6.366127-1.016189 6.326276-.9066 6.326276-.707347C6.326276-.239103 6.674969 .109589 7.143213 .109589C8.079701 .109589 8.448319-1.344956 8.448319-1.424658C8.448319-1.524284 8.358655-1.524284 8.328767-1.524284C8.229141-1.524284 8.229141-1.494396 8.179328-1.344956C8.029888-.816936 7.711083-.109589 7.163138-.109589C6.993773-.109589 6.924035-.209215 6.924035-.438356C6.924035-.687422 7.013699-.926526 7.103362-1.145704C7.292653-1.663761 7.711083-2.769614 7.711083-3.337484C7.711083-3.985056 7.312578-4.403487 6.56538-4.403487S5.310087-3.965131 4.941469-3.437111C4.931507-3.566625 4.901619-3.905355 4.622665-4.144458C4.373599-4.353674 4.054795-4.403487 3.805729-4.403487C2.909091-4.403487 2.420922-3.765878 2.251557-3.536737C2.201743-4.104608 1.783313-4.403487 1.334994-4.403487C.876712-4.403487 .687422-4.014944 .597758-3.835616C.418431-3.486924 .288917-2.899128 .288917-2.86924C.288917-2.769614 .388543-2.769614 .408468-2.769614C.508095-2.769614 .518057-2.779577 .577833-2.998755C.747198-3.706102 .946451-4.184309 1.305106-4.184309C1.464508-4.184309 1.613948-4.104608 1.613948-3.726027C1.613948-3.516812 1.58406-3.407223 1.454545-2.889166L.876712-.587796Z'/>
-<path id='g1-120' d='M3.327522-3.008717C3.387298-3.267746 3.616438-4.184309 4.313823-4.184309C4.363636-4.184309 4.60274-4.184309 4.811955-4.054795C4.533001-4.004981 4.333748-3.755915 4.333748-3.516812C4.333748-3.35741 4.443337-3.16812 4.712329-3.16812C4.931507-3.16812 5.250311-3.347447 5.250311-3.745953C5.250311-4.26401 4.662516-4.403487 4.323786-4.403487C3.745953-4.403487 3.39726-3.875467 3.277709-3.646326C3.028643-4.303861 2.49066-4.403487 2.201743-4.403487C1.165629-4.403487 .597758-3.118306 .597758-2.86924C.597758-2.769614 .697385-2.769614 .71731-2.769614C.797011-2.769614 .826899-2.789539 .846824-2.879203C1.185554-3.935243 1.843088-4.184309 2.181818-4.184309C2.371108-4.184309 2.719801-4.094645 2.719801-3.516812C2.719801-3.20797 2.550436-2.540473 2.181818-1.145704C2.022416-.52802 1.673724-.109589 1.235367-.109589C1.175592-.109589 .946451-.109589 .737235-.239103C.986301-.288917 1.205479-.498132 1.205479-.777086C1.205479-1.046077 .986301-1.125778 .836862-1.125778C.537983-1.125778 .288917-.86675 .288917-.547945C.288917-.089664 .787049 .109589 1.225405 .109589C1.882939 .109589 2.241594-.587796 2.271482-.647572C2.391034-.278954 2.749689 .109589 3.347447 .109589C4.373599 .109589 4.941469-1.175592 4.941469-1.424658C4.941469-1.524284 4.851806-1.524284 4.821918-1.524284C4.732254-1.524284 4.712329-1.484433 4.692403-1.414695C4.363636-.348692 3.686177-.109589 3.367372-.109589C2.978829-.109589 2.819427-.428394 2.819427-.767123C2.819427-.986301 2.879203-1.205479 2.988792-1.643836L3.327522-3.008717Z'/>
-<path id='g1-121' d='M4.841843-3.795766C4.881694-3.935243 4.881694-3.955168 4.881694-4.024907C4.881694-4.204234 4.742217-4.293898 4.592777-4.293898C4.493151-4.293898 4.333748-4.234122 4.244085-4.084682C4.224159-4.034869 4.144458-3.726027 4.104608-3.5467C4.034869-3.287671 3.965131-3.01868 3.905355-2.749689L3.457036-.956413C3.417186-.806974 2.988792-.109589 2.331258-.109589C1.823163-.109589 1.713574-.547945 1.713574-.916563C1.713574-1.374844 1.882939-1.992528 2.221669-2.86924C2.381071-3.277709 2.420922-3.387298 2.420922-3.58655C2.420922-4.034869 2.102117-4.403487 1.603985-4.403487C.657534-4.403487 .288917-2.958904 .288917-2.86924C.288917-2.769614 .388543-2.769614 .408468-2.769614C.508095-2.769614 .518057-2.789539 .56787-2.948941C.836862-3.88543 1.235367-4.184309 1.574097-4.184309C1.653798-4.184309 1.823163-4.184309 1.823163-3.865504C1.823163-3.616438 1.723537-3.35741 1.653798-3.16812C1.255293-2.11208 1.075965-1.544209 1.075965-1.075965C1.075965-.18929 1.703611 .109589 2.291407 .109589C2.67995 .109589 3.01868-.059776 3.297634-.33873C3.16812 .179328 3.048568 .667497 2.650062 1.195517C2.391034 1.534247 2.012453 1.823163 1.554172 1.823163C1.414695 1.823163 .966376 1.793275 .797011 1.404732C.956413 1.404732 1.085928 1.404732 1.225405 1.285181C1.325031 1.195517 1.424658 1.066002 1.424658 .876712C1.424658 .56787 1.155666 .52802 1.05604 .52802C.826899 .52802 .498132 .687422 .498132 1.175592C.498132 1.673724 .936488 2.042341 1.554172 2.042341C2.580324 2.042341 3.606476 1.135741 3.88543 .009963L4.841843-3.795766Z'/>
-<path id='g2-43' d='M4.07472-2.291407H6.854296C6.993773-2.291407 7.183064-2.291407 7.183064-2.49066S6.993773-2.689913 6.854296-2.689913H4.07472V-5.479452C4.07472-5.618929 4.07472-5.808219 3.875467-5.808219S3.676214-5.618929 3.676214-5.479452V-2.689913H.886675C.747198-2.689913 .557908-2.689913 .557908-2.49066S.747198-2.291407 .886675-2.291407H3.676214V.498132C3.676214 .637609 3.676214 .826899 3.875467 .826899S4.07472 .637609 4.07472 .498132V-2.291407Z'/>
-<path id='g0-0' d='M6.56538-2.291407C6.734745-2.291407 6.914072-2.291407 6.914072-2.49066S6.734745-2.689913 6.56538-2.689913H1.175592C1.006227-2.689913 .826899-2.689913 .826899-2.49066S1.006227-2.291407 1.175592-2.291407H6.56538Z'/>
-</defs>
-<g id='page1'>
-<path d='M-56.476564 41.4297V-50.3672' stroke='#000' fill='none' stroke-width='.3985'/>
-<path d='M-56.476564-54.12893C-56.589845-53.66409-57.23047-51.63675-57.92188-50.367216H-55.03125C-55.726564-51.63675-56.363283-53.66409-56.476564-54.12893Z'/>
-<path d='M-56.476564-54.12893C-56.589845-53.66409-57.23047-51.63675-57.92188-50.367216H-55.03125C-55.726564-51.63675-56.363283-53.66409-56.476564-54.12893Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 3.5198 -90.4974)'>
-<use x='-56.477297' y='30.091305' xlink:href='#g1-121'/>
-</g>
-<path d='M-67.8164 30.089845H23.9805' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M27.74221 30.089845C27.28128 29.98047 25.25003 29.339845 23.980495 28.64453V31.53906C25.25003 30.843751 27.28128 30.203126 27.74221 30.089845Z'/>
-<path d='M27.74221 30.089845C27.28128 29.98047 25.25003 29.339845 23.980495 28.64453V31.53906C25.25003 30.843751 27.28128 30.203126 27.74221 30.089845Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 88.5602 2.1447)'>
-<use x='-56.477297' y='30.091305' xlink:href='#g1-120'/>
-</g>
-<path d='M-51.375-26.6016C-51.375-29.4219-53.66016-31.7031-56.476564-31.7031C-59.29688-31.7031-61.57813-29.4219-61.57813-26.6016C-61.57813-23.7852-59.29688-21.5-56.476564-21.5C-53.66016-21.5-51.375-23.7852-51.375-26.6016Z' fill='#d9d9d9'/>
-<path d='M-51.375-26.6016C-51.375-29.4219-53.66016-31.7031-56.476564-31.7031C-59.29688-31.7031-61.57813-29.4219-61.57813-26.6016C-61.57813-23.7852-59.29688-21.5-56.476564-21.5C-53.66016-21.5-51.375-23.7852-51.375-26.6016Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-51.375 30.089845C-51.375 27.27344-53.66016 24.98828-56.476564 24.98828C-59.29688 24.98828-61.57813 27.27344-61.57813 30.089845C-61.57813 32.91016-59.29688 35.19531-56.476564 35.19531C-53.66016 35.19531-51.375 32.91016-51.375 30.089845Z' fill='#d9d9d9'/>
-<path d='M-51.375 30.089845C-51.375 27.27344-53.66016 24.98828-56.476564 24.98828C-59.29688 24.98828-61.57813 27.27344-61.57813 30.089845C-61.57813 32.91016-59.29688 35.19531-56.476564 35.19531C-53.66016 35.19531-51.375 32.91016-51.375 30.089845Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M5.3203 30.089845C5.3203 27.27344 3.0352 24.98828 .2148 24.98828C-2.6016 24.98828-4.8867 27.27344-4.8867 30.089845C-4.8867 32.91016-2.6016 35.19531 .2148 35.19531C3.0352 35.19531 5.3203 32.91016 5.3203 30.089845Z' fill='#d9d9d9'/>
-<path d='M5.3203 30.089845C5.3203 27.27344 3.0352 24.98828 .2148 24.98828C-2.6016 24.98828-4.8867 27.27344-4.8867 30.089845C-4.8867 32.91016-2.6016 35.19531 .2148 35.19531C3.0352 35.19531 5.3203 32.91016 5.3203 30.089845Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 9.7561 -59.3605)'>
-<use x='-56.477297' y='30.091305' xlink:href='#g2-43'/>
-<use x='-48.72855' y='30.091305' xlink:href='#g1-81'/>
-</g>
-<g transform='matrix(1 0 0 1 9.7561 -50.5803)'>
-<use x='-56.477297' y='30.091305' xlink:href='#g1-109'/>
-</g>
-<g transform='matrix(1 0 0 1 9.7561 -3.2339)'>
-<use x='-56.477297' y='30.091305' xlink:href='#g2-43'/>
-<use x='-48.72855' y='30.091305' xlink:href='#g1-81'/>
-</g>
-<g transform='matrix(1 0 0 1 9.7561 6.1133)'>
-<use x='-56.477297' y='30.091305' xlink:href='#g1-109'/>
-</g>
-<g transform='matrix(1 0 0 1 48.88113 -11.6933)'>
-<use x='-56.477297' y='30.091305' xlink:href='#g0-0'/>
-<use x='-48.72855' y='30.091305' xlink:href='#g1-81'/>
-</g>
-<g transform='matrix(1 0 0 1 52.3199 9.5101)'>
-<use x='-56.477297' y='30.091305' xlink:href='#g1-109'/>
-</g>
-</g>
-</svg>
-</figure>
-
-
+![[_attachments/OBF2008_1Fase_3serie_prova/OBF2008_1Fase_3serie_prova_p5_f8.png]]
 *Isosceles triangle of charged particles*
 <!--fig:end-->
 
@@ -1222,64 +1195,7 @@ Le forze gravitazionali e elettrostatiche risultanti hanno la stessa direzione e
 - E la forza elettrostatica risultante è nulla, ma la forza gravitazionale no.
 
 <!--fig:start-->
-
-
-<figure class="tikz-fig">
-<!-- This file was generated by dvisvgm 3.2.2 -->
-<svg version='1.1' xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='105.348864pt' height='106.438532pt' viewBox='-68.01565 -64.809582 105.348864 106.438532'>
-<defs>
-<path id='g1-81' d='M4.363636-.059776C5.907846-.647572 7.372354-2.420922 7.372354-4.343711C7.372354-5.947696 6.316314-7.023661 4.83188-7.023661C2.67995-7.023661 .488169-4.762142 .488169-2.440847C.488169-.787049 1.603985 .219178 3.038605 .219178C3.287671 .219178 3.626401 .179328 4.014944 .069738C3.975093 .687422 3.975093 .707347 3.975093 .836862C3.975093 1.155666 3.975093 1.932752 4.801993 1.932752C5.987547 1.932752 6.465753 .109589 6.465753 0C6.465753-.069738 6.396015-.099626 6.356164-.099626C6.276463-.099626 6.256538-.049813 6.236613 .009963C5.997509 .71731 5.419676 .966376 5.070984 .966376C4.612702 .966376 4.463263 .697385 4.363636-.059776ZM2.480697-.139477C1.703611-.448319 1.364882-1.225405 1.364882-2.122042C1.364882-2.809465 1.62391-4.224159 2.381071-5.300125C3.108344-6.316314 4.044832-6.774595 4.772105-6.774595C5.768369-6.774595 6.495641-5.997509 6.495641-4.662516C6.495641-3.666252 5.987547-1.334994 4.313823-.398506C4.26401-.747198 4.164384-1.474471 3.437111-1.474471C2.909091-1.474471 2.420922-.976339 2.420922-.458281C2.420922-.259029 2.480697-.14944 2.480697-.139477ZM3.098381-.029888C2.958904-.029888 2.6401-.029888 2.6401-.458281C2.6401-.856787 3.01868-1.255293 3.437111-1.255293S4.044832-1.016189 4.044832-.408468C4.044832-.259029 4.034869-.249066 3.935243-.209215C3.676214-.099626 3.377335-.029888 3.098381-.029888Z'/>
-<path id='g1-109' d='M.876712-.587796C.846824-.438356 .787049-.209215 .787049-.159402C.787049 .019925 .926526 .109589 1.075965 .109589C1.195517 .109589 1.374844 .029888 1.444583-.169365C1.454545-.18929 1.574097-.657534 1.633873-.9066L1.853051-1.803238C1.912827-2.022416 1.972603-2.241594 2.022416-2.470735C2.062267-2.6401 2.141968-2.929016 2.15193-2.968867C2.30137-3.277709 2.82939-4.184309 3.775841-4.184309C4.224159-4.184309 4.313823-3.815691 4.313823-3.486924C4.313823-3.237858 4.244085-2.958904 4.164384-2.660025L3.88543-1.504359L3.686177-.747198C3.646326-.547945 3.556663-.209215 3.556663-.159402C3.556663 .019925 3.696139 .109589 3.845579 .109589C4.154421 .109589 4.214197-.139477 4.293898-.458281C4.433375-1.016189 4.801993-2.470735 4.891656-2.859278C4.921544-2.988792 5.449564-4.184309 6.535492-4.184309C6.963885-4.184309 7.073474-3.845579 7.073474-3.486924C7.073474-2.919054 6.655044-1.783313 6.455791-1.255293C6.366127-1.016189 6.326276-.9066 6.326276-.707347C6.326276-.239103 6.674969 .109589 7.143213 .109589C8.079701 .109589 8.448319-1.344956 8.448319-1.424658C8.448319-1.524284 8.358655-1.524284 8.328767-1.524284C8.229141-1.524284 8.229141-1.494396 8.179328-1.344956C8.029888-.816936 7.711083-.109589 7.163138-.109589C6.993773-.109589 6.924035-.209215 6.924035-.438356C6.924035-.687422 7.013699-.926526 7.103362-1.145704C7.292653-1.663761 7.711083-2.769614 7.711083-3.337484C7.711083-3.985056 7.312578-4.403487 6.56538-4.403487S5.310087-3.965131 4.941469-3.437111C4.931507-3.566625 4.901619-3.905355 4.622665-4.144458C4.373599-4.353674 4.054795-4.403487 3.805729-4.403487C2.909091-4.403487 2.420922-3.765878 2.251557-3.536737C2.201743-4.104608 1.783313-4.403487 1.334994-4.403487C.876712-4.403487 .687422-4.014944 .597758-3.835616C.418431-3.486924 .288917-2.899128 .288917-2.86924C.288917-2.769614 .388543-2.769614 .408468-2.769614C.508095-2.769614 .518057-2.779577 .577833-2.998755C.747198-3.706102 .946451-4.184309 1.305106-4.184309C1.464508-4.184309 1.613948-4.104608 1.613948-3.726027C1.613948-3.516812 1.58406-3.407223 1.454545-2.889166L.876712-.587796Z'/>
-<path id='g1-120' d='M3.327522-3.008717C3.387298-3.267746 3.616438-4.184309 4.313823-4.184309C4.363636-4.184309 4.60274-4.184309 4.811955-4.054795C4.533001-4.004981 4.333748-3.755915 4.333748-3.516812C4.333748-3.35741 4.443337-3.16812 4.712329-3.16812C4.931507-3.16812 5.250311-3.347447 5.250311-3.745953C5.250311-4.26401 4.662516-4.403487 4.323786-4.403487C3.745953-4.403487 3.39726-3.875467 3.277709-3.646326C3.028643-4.303861 2.49066-4.403487 2.201743-4.403487C1.165629-4.403487 .597758-3.118306 .597758-2.86924C.597758-2.769614 .697385-2.769614 .71731-2.769614C.797011-2.769614 .826899-2.789539 .846824-2.879203C1.185554-3.935243 1.843088-4.184309 2.181818-4.184309C2.371108-4.184309 2.719801-4.094645 2.719801-3.516812C2.719801-3.20797 2.550436-2.540473 2.181818-1.145704C2.022416-.52802 1.673724-.109589 1.235367-.109589C1.175592-.109589 .946451-.109589 .737235-.239103C.986301-.288917 1.205479-.498132 1.205479-.777086C1.205479-1.046077 .986301-1.125778 .836862-1.125778C.537983-1.125778 .288917-.86675 .288917-.547945C.288917-.089664 .787049 .109589 1.225405 .109589C1.882939 .109589 2.241594-.587796 2.271482-.647572C2.391034-.278954 2.749689 .109589 3.347447 .109589C4.373599 .109589 4.941469-1.175592 4.941469-1.424658C4.941469-1.524284 4.851806-1.524284 4.821918-1.524284C4.732254-1.524284 4.712329-1.484433 4.692403-1.414695C4.363636-.348692 3.686177-.109589 3.367372-.109589C2.978829-.109589 2.819427-.428394 2.819427-.767123C2.819427-.986301 2.879203-1.205479 2.988792-1.643836L3.327522-3.008717Z'/>
-<path id='g1-121' d='M4.841843-3.795766C4.881694-3.935243 4.881694-3.955168 4.881694-4.024907C4.881694-4.204234 4.742217-4.293898 4.592777-4.293898C4.493151-4.293898 4.333748-4.234122 4.244085-4.084682C4.224159-4.034869 4.144458-3.726027 4.104608-3.5467C4.034869-3.287671 3.965131-3.01868 3.905355-2.749689L3.457036-.956413C3.417186-.806974 2.988792-.109589 2.331258-.109589C1.823163-.109589 1.713574-.547945 1.713574-.916563C1.713574-1.374844 1.882939-1.992528 2.221669-2.86924C2.381071-3.277709 2.420922-3.387298 2.420922-3.58655C2.420922-4.034869 2.102117-4.403487 1.603985-4.403487C.657534-4.403487 .288917-2.958904 .288917-2.86924C.288917-2.769614 .388543-2.769614 .408468-2.769614C.508095-2.769614 .518057-2.789539 .56787-2.948941C.836862-3.88543 1.235367-4.184309 1.574097-4.184309C1.653798-4.184309 1.823163-4.184309 1.823163-3.865504C1.823163-3.616438 1.723537-3.35741 1.653798-3.16812C1.255293-2.11208 1.075965-1.544209 1.075965-1.075965C1.075965-.18929 1.703611 .109589 2.291407 .109589C2.67995 .109589 3.01868-.059776 3.297634-.33873C3.16812 .179328 3.048568 .667497 2.650062 1.195517C2.391034 1.534247 2.012453 1.823163 1.554172 1.823163C1.414695 1.823163 .966376 1.793275 .797011 1.404732C.956413 1.404732 1.085928 1.404732 1.225405 1.285181C1.325031 1.195517 1.424658 1.066002 1.424658 .876712C1.424658 .56787 1.155666 .52802 1.05604 .52802C.826899 .52802 .498132 .687422 .498132 1.175592C.498132 1.673724 .936488 2.042341 1.554172 2.042341C2.580324 2.042341 3.606476 1.135741 3.88543 .009963L4.841843-3.795766Z'/>
-<path id='g2-43' d='M4.07472-2.291407H6.854296C6.993773-2.291407 7.183064-2.291407 7.183064-2.49066S6.993773-2.689913 6.854296-2.689913H4.07472V-5.479452C4.07472-5.618929 4.07472-5.808219 3.875467-5.808219S3.676214-5.618929 3.676214-5.479452V-2.689913H.886675C.747198-2.689913 .557908-2.689913 .557908-2.49066S.747198-2.291407 .886675-2.291407H3.676214V.498132C3.676214 .637609 3.676214 .826899 3.875467 .826899S4.07472 .637609 4.07472 .498132V-2.291407Z'/>
-<path id='g0-0' d='M6.56538-2.291407C6.734745-2.291407 6.914072-2.291407 6.914072-2.49066S6.734745-2.689913 6.56538-2.689913H1.175592C1.006227-2.689913 .826899-2.689913 .826899-2.49066S1.006227-2.291407 1.175592-2.291407H6.56538Z'/>
-</defs>
-<g id='page1'>
-<path d='M-56.476564 41.4297V-50.3672' stroke='#000' fill='none' stroke-width='.3985'/>
-<path d='M-56.476564-54.12893C-56.589845-53.66409-57.23047-51.63675-57.92188-50.367216H-55.03125C-55.726564-51.63675-56.363283-53.66409-56.476564-54.12893Z'/>
-<path d='M-56.476564-54.12893C-56.589845-53.66409-57.23047-51.63675-57.92188-50.367216H-55.03125C-55.726564-51.63675-56.363283-53.66409-56.476564-54.12893Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 3.5198 -90.4974)'>
-<use x='-56.477297' y='30.091305' xlink:href='#g1-121'/>
-</g>
-<path d='M-67.8164 30.089845H23.9805' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M27.74221 30.089845C27.28128 29.98047 25.25003 29.339845 23.980495 28.64453V31.53906C25.25003 30.843751 27.28128 30.203126 27.74221 30.089845Z'/>
-<path d='M27.74221 30.089845C27.28128 29.98047 25.25003 29.339845 23.980495 28.64453V31.53906C25.25003 30.843751 27.28128 30.203126 27.74221 30.089845Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 88.5602 2.1447)'>
-<use x='-56.477297' y='30.091305' xlink:href='#g1-120'/>
-</g>
-<path d='M-51.375-26.6016C-51.375-29.4219-53.66016-31.7031-56.476564-31.7031C-59.29688-31.7031-61.57813-29.4219-61.57813-26.6016C-61.57813-23.7852-59.29688-21.5-56.476564-21.5C-53.66016-21.5-51.375-23.7852-51.375-26.6016Z' fill='#d9d9d9'/>
-<path d='M-51.375-26.6016C-51.375-29.4219-53.66016-31.7031-56.476564-31.7031C-59.29688-31.7031-61.57813-29.4219-61.57813-26.6016C-61.57813-23.7852-59.29688-21.5-56.476564-21.5C-53.66016-21.5-51.375-23.7852-51.375-26.6016Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-51.375 30.089845C-51.375 27.27344-53.66016 24.98828-56.476564 24.98828C-59.29688 24.98828-61.57813 27.27344-61.57813 30.089845C-61.57813 32.91016-59.29688 35.19531-56.476564 35.19531C-53.66016 35.19531-51.375 32.91016-51.375 30.089845Z' fill='#d9d9d9'/>
-<path d='M-51.375 30.089845C-51.375 27.27344-53.66016 24.98828-56.476564 24.98828C-59.29688 24.98828-61.57813 27.27344-61.57813 30.089845C-61.57813 32.91016-59.29688 35.19531-56.476564 35.19531C-53.66016 35.19531-51.375 32.91016-51.375 30.089845Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M5.3203 30.089845C5.3203 27.27344 3.0352 24.98828 .2148 24.98828C-2.6016 24.98828-4.8867 27.27344-4.8867 30.089845C-4.8867 32.91016-2.6016 35.19531 .2148 35.19531C3.0352 35.19531 5.3203 32.91016 5.3203 30.089845Z' fill='#d9d9d9'/>
-<path d='M5.3203 30.089845C5.3203 27.27344 3.0352 24.98828 .2148 24.98828C-2.6016 24.98828-4.8867 27.27344-4.8867 30.089845C-4.8867 32.91016-2.6016 35.19531 .2148 35.19531C3.0352 35.19531 5.3203 32.91016 5.3203 30.089845Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 9.7561 -59.3605)'>
-<use x='-56.477297' y='30.091305' xlink:href='#g2-43'/>
-<use x='-48.72855' y='30.091305' xlink:href='#g1-81'/>
-</g>
-<g transform='matrix(1 0 0 1 9.7561 -50.5803)'>
-<use x='-56.477297' y='30.091305' xlink:href='#g1-109'/>
-</g>
-<g transform='matrix(1 0 0 1 9.7561 -3.2339)'>
-<use x='-56.477297' y='30.091305' xlink:href='#g2-43'/>
-<use x='-48.72855' y='30.091305' xlink:href='#g1-81'/>
-</g>
-<g transform='matrix(1 0 0 1 9.7561 6.1133)'>
-<use x='-56.477297' y='30.091305' xlink:href='#g1-109'/>
-</g>
-<g transform='matrix(1 0 0 1 48.88113 -11.6933)'>
-<use x='-56.477297' y='30.091305' xlink:href='#g0-0'/>
-<use x='-48.72855' y='30.091305' xlink:href='#g1-81'/>
-</g>
-<g transform='matrix(1 0 0 1 52.3199 9.5101)'>
-<use x='-56.477297' y='30.091305' xlink:href='#g1-109'/>
-</g>
-</g>
-</svg>
-</figure>
-
-
+![[_attachments/OBF2008_1Fase_3serie_prova/OBF2008_1Fase_3serie_prova_p5_f8.png]]
 *Isosceles triangle of charged particles*
 <!--fig:end-->
 
@@ -1288,76 +1204,20 @@ Le forze gravitazionali e elettrostatiche risultanti hanno la stessa direzione e
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Risposta:** **B**
 
 <div class="qlang-split" data-lang="en"></div>
 
-17) Three equal, electrically charged particles, each with mass $m$ and module charge $Q$, are in the plane $xy$ occupying the vertices of an isosceles triangle, as shown in the figure. Consider the interactions, gravitational and electrical, just between them. The action of these interactions on the particle at the origin of the coordinate system makes it possible to correctly state that:
+17) Three identical electrically charged particles, each with mass $m$ and charge of magnitude $Q$, lie in the plane $xy$, occupying the vertices of an isosceles triangle as shown in the figure. Consider only the gravitational and electric interactions among them. The effect of these interactions on the particle located at the origin of the coordinate system allows one to correctly state that:
 
-The resulting gravitational and electrostatic forces have the same direction and direction.
-- **B** the vectors representing the resulting gravitational and electrostatic forces are orthogonal to each other.
-The resulting gravitational and electrostatic results have the same direction but have opposite senses.
-- **D** the angle between the resulting gravitational and electrostatic forces is 45°.
-The resulting electrostatic force is zero, but gravitational force is not.
+- **A.** The resultant gravitational and electrostatic forces have the same direction and the same sense.
+- **B.** The vectors representing the resultant gravitational and electrostatic forces are orthogonal to each other.
+- **C.** The gravitational and electrostatic resultant forces have the same direction but opposite senses.
+- **D.** The angle between the resultant gravitational and electrostatic forces is 45°.
+- **E.** The resultant electrostatic force is zero, but the gravitational force is not.
 
 <!--fig:start-->
-
-
-<figure class="tikz-fig">
-<!-- This file was generated by dvisvgm 3.2.2 -->
-<svg version='1.1' xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='105.348864pt' height='106.438532pt' viewBox='-68.01565 -64.809582 105.348864 106.438532'>
-<defs>
-<path id='g1-81' d='M4.363636-.059776C5.907846-.647572 7.372354-2.420922 7.372354-4.343711C7.372354-5.947696 6.316314-7.023661 4.83188-7.023661C2.67995-7.023661 .488169-4.762142 .488169-2.440847C.488169-.787049 1.603985 .219178 3.038605 .219178C3.287671 .219178 3.626401 .179328 4.014944 .069738C3.975093 .687422 3.975093 .707347 3.975093 .836862C3.975093 1.155666 3.975093 1.932752 4.801993 1.932752C5.987547 1.932752 6.465753 .109589 6.465753 0C6.465753-.069738 6.396015-.099626 6.356164-.099626C6.276463-.099626 6.256538-.049813 6.236613 .009963C5.997509 .71731 5.419676 .966376 5.070984 .966376C4.612702 .966376 4.463263 .697385 4.363636-.059776ZM2.480697-.139477C1.703611-.448319 1.364882-1.225405 1.364882-2.122042C1.364882-2.809465 1.62391-4.224159 2.381071-5.300125C3.108344-6.316314 4.044832-6.774595 4.772105-6.774595C5.768369-6.774595 6.495641-5.997509 6.495641-4.662516C6.495641-3.666252 5.987547-1.334994 4.313823-.398506C4.26401-.747198 4.164384-1.474471 3.437111-1.474471C2.909091-1.474471 2.420922-.976339 2.420922-.458281C2.420922-.259029 2.480697-.14944 2.480697-.139477ZM3.098381-.029888C2.958904-.029888 2.6401-.029888 2.6401-.458281C2.6401-.856787 3.01868-1.255293 3.437111-1.255293S4.044832-1.016189 4.044832-.408468C4.044832-.259029 4.034869-.249066 3.935243-.209215C3.676214-.099626 3.377335-.029888 3.098381-.029888Z'/>
-<path id='g1-109' d='M.876712-.587796C.846824-.438356 .787049-.209215 .787049-.159402C.787049 .019925 .926526 .109589 1.075965 .109589C1.195517 .109589 1.374844 .029888 1.444583-.169365C1.454545-.18929 1.574097-.657534 1.633873-.9066L1.853051-1.803238C1.912827-2.022416 1.972603-2.241594 2.022416-2.470735C2.062267-2.6401 2.141968-2.929016 2.15193-2.968867C2.30137-3.277709 2.82939-4.184309 3.775841-4.184309C4.224159-4.184309 4.313823-3.815691 4.313823-3.486924C4.313823-3.237858 4.244085-2.958904 4.164384-2.660025L3.88543-1.504359L3.686177-.747198C3.646326-.547945 3.556663-.209215 3.556663-.159402C3.556663 .019925 3.696139 .109589 3.845579 .109589C4.154421 .109589 4.214197-.139477 4.293898-.458281C4.433375-1.016189 4.801993-2.470735 4.891656-2.859278C4.921544-2.988792 5.449564-4.184309 6.535492-4.184309C6.963885-4.184309 7.073474-3.845579 7.073474-3.486924C7.073474-2.919054 6.655044-1.783313 6.455791-1.255293C6.366127-1.016189 6.326276-.9066 6.326276-.707347C6.326276-.239103 6.674969 .109589 7.143213 .109589C8.079701 .109589 8.448319-1.344956 8.448319-1.424658C8.448319-1.524284 8.358655-1.524284 8.328767-1.524284C8.229141-1.524284 8.229141-1.494396 8.179328-1.344956C8.029888-.816936 7.711083-.109589 7.163138-.109589C6.993773-.109589 6.924035-.209215 6.924035-.438356C6.924035-.687422 7.013699-.926526 7.103362-1.145704C7.292653-1.663761 7.711083-2.769614 7.711083-3.337484C7.711083-3.985056 7.312578-4.403487 6.56538-4.403487S5.310087-3.965131 4.941469-3.437111C4.931507-3.566625 4.901619-3.905355 4.622665-4.144458C4.373599-4.353674 4.054795-4.403487 3.805729-4.403487C2.909091-4.403487 2.420922-3.765878 2.251557-3.536737C2.201743-4.104608 1.783313-4.403487 1.334994-4.403487C.876712-4.403487 .687422-4.014944 .597758-3.835616C.418431-3.486924 .288917-2.899128 .288917-2.86924C.288917-2.769614 .388543-2.769614 .408468-2.769614C.508095-2.769614 .518057-2.779577 .577833-2.998755C.747198-3.706102 .946451-4.184309 1.305106-4.184309C1.464508-4.184309 1.613948-4.104608 1.613948-3.726027C1.613948-3.516812 1.58406-3.407223 1.454545-2.889166L.876712-.587796Z'/>
-<path id='g1-120' d='M3.327522-3.008717C3.387298-3.267746 3.616438-4.184309 4.313823-4.184309C4.363636-4.184309 4.60274-4.184309 4.811955-4.054795C4.533001-4.004981 4.333748-3.755915 4.333748-3.516812C4.333748-3.35741 4.443337-3.16812 4.712329-3.16812C4.931507-3.16812 5.250311-3.347447 5.250311-3.745953C5.250311-4.26401 4.662516-4.403487 4.323786-4.403487C3.745953-4.403487 3.39726-3.875467 3.277709-3.646326C3.028643-4.303861 2.49066-4.403487 2.201743-4.403487C1.165629-4.403487 .597758-3.118306 .597758-2.86924C.597758-2.769614 .697385-2.769614 .71731-2.769614C.797011-2.769614 .826899-2.789539 .846824-2.879203C1.185554-3.935243 1.843088-4.184309 2.181818-4.184309C2.371108-4.184309 2.719801-4.094645 2.719801-3.516812C2.719801-3.20797 2.550436-2.540473 2.181818-1.145704C2.022416-.52802 1.673724-.109589 1.235367-.109589C1.175592-.109589 .946451-.109589 .737235-.239103C.986301-.288917 1.205479-.498132 1.205479-.777086C1.205479-1.046077 .986301-1.125778 .836862-1.125778C.537983-1.125778 .288917-.86675 .288917-.547945C.288917-.089664 .787049 .109589 1.225405 .109589C1.882939 .109589 2.241594-.587796 2.271482-.647572C2.391034-.278954 2.749689 .109589 3.347447 .109589C4.373599 .109589 4.941469-1.175592 4.941469-1.424658C4.941469-1.524284 4.851806-1.524284 4.821918-1.524284C4.732254-1.524284 4.712329-1.484433 4.692403-1.414695C4.363636-.348692 3.686177-.109589 3.367372-.109589C2.978829-.109589 2.819427-.428394 2.819427-.767123C2.819427-.986301 2.879203-1.205479 2.988792-1.643836L3.327522-3.008717Z'/>
-<path id='g1-121' d='M4.841843-3.795766C4.881694-3.935243 4.881694-3.955168 4.881694-4.024907C4.881694-4.204234 4.742217-4.293898 4.592777-4.293898C4.493151-4.293898 4.333748-4.234122 4.244085-4.084682C4.224159-4.034869 4.144458-3.726027 4.104608-3.5467C4.034869-3.287671 3.965131-3.01868 3.905355-2.749689L3.457036-.956413C3.417186-.806974 2.988792-.109589 2.331258-.109589C1.823163-.109589 1.713574-.547945 1.713574-.916563C1.713574-1.374844 1.882939-1.992528 2.221669-2.86924C2.381071-3.277709 2.420922-3.387298 2.420922-3.58655C2.420922-4.034869 2.102117-4.403487 1.603985-4.403487C.657534-4.403487 .288917-2.958904 .288917-2.86924C.288917-2.769614 .388543-2.769614 .408468-2.769614C.508095-2.769614 .518057-2.789539 .56787-2.948941C.836862-3.88543 1.235367-4.184309 1.574097-4.184309C1.653798-4.184309 1.823163-4.184309 1.823163-3.865504C1.823163-3.616438 1.723537-3.35741 1.653798-3.16812C1.255293-2.11208 1.075965-1.544209 1.075965-1.075965C1.075965-.18929 1.703611 .109589 2.291407 .109589C2.67995 .109589 3.01868-.059776 3.297634-.33873C3.16812 .179328 3.048568 .667497 2.650062 1.195517C2.391034 1.534247 2.012453 1.823163 1.554172 1.823163C1.414695 1.823163 .966376 1.793275 .797011 1.404732C.956413 1.404732 1.085928 1.404732 1.225405 1.285181C1.325031 1.195517 1.424658 1.066002 1.424658 .876712C1.424658 .56787 1.155666 .52802 1.05604 .52802C.826899 .52802 .498132 .687422 .498132 1.175592C.498132 1.673724 .936488 2.042341 1.554172 2.042341C2.580324 2.042341 3.606476 1.135741 3.88543 .009963L4.841843-3.795766Z'/>
-<path id='g2-43' d='M4.07472-2.291407H6.854296C6.993773-2.291407 7.183064-2.291407 7.183064-2.49066S6.993773-2.689913 6.854296-2.689913H4.07472V-5.479452C4.07472-5.618929 4.07472-5.808219 3.875467-5.808219S3.676214-5.618929 3.676214-5.479452V-2.689913H.886675C.747198-2.689913 .557908-2.689913 .557908-2.49066S.747198-2.291407 .886675-2.291407H3.676214V.498132C3.676214 .637609 3.676214 .826899 3.875467 .826899S4.07472 .637609 4.07472 .498132V-2.291407Z'/>
-<path id='g0-0' d='M6.56538-2.291407C6.734745-2.291407 6.914072-2.291407 6.914072-2.49066S6.734745-2.689913 6.56538-2.689913H1.175592C1.006227-2.689913 .826899-2.689913 .826899-2.49066S1.006227-2.291407 1.175592-2.291407H6.56538Z'/>
-</defs>
-<g id='page1'>
-<path d='M-56.476564 41.4297V-50.3672' stroke='#000' fill='none' stroke-width='.3985'/>
-<path d='M-56.476564-54.12893C-56.589845-53.66409-57.23047-51.63675-57.92188-50.367216H-55.03125C-55.726564-51.63675-56.363283-53.66409-56.476564-54.12893Z'/>
-<path d='M-56.476564-54.12893C-56.589845-53.66409-57.23047-51.63675-57.92188-50.367216H-55.03125C-55.726564-51.63675-56.363283-53.66409-56.476564-54.12893Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 3.5198 -90.4974)'>
-<use x='-56.477297' y='30.091305' xlink:href='#g1-121'/>
-</g>
-<path d='M-67.8164 30.089845H23.9805' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M27.74221 30.089845C27.28128 29.98047 25.25003 29.339845 23.980495 28.64453V31.53906C25.25003 30.843751 27.28128 30.203126 27.74221 30.089845Z'/>
-<path d='M27.74221 30.089845C27.28128 29.98047 25.25003 29.339845 23.980495 28.64453V31.53906C25.25003 30.843751 27.28128 30.203126 27.74221 30.089845Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 88.5602 2.1447)'>
-<use x='-56.477297' y='30.091305' xlink:href='#g1-120'/>
-</g>
-<path d='M-51.375-26.6016C-51.375-29.4219-53.66016-31.7031-56.476564-31.7031C-59.29688-31.7031-61.57813-29.4219-61.57813-26.6016C-61.57813-23.7852-59.29688-21.5-56.476564-21.5C-53.66016-21.5-51.375-23.7852-51.375-26.6016Z' fill='#d9d9d9'/>
-<path d='M-51.375-26.6016C-51.375-29.4219-53.66016-31.7031-56.476564-31.7031C-59.29688-31.7031-61.57813-29.4219-61.57813-26.6016C-61.57813-23.7852-59.29688-21.5-56.476564-21.5C-53.66016-21.5-51.375-23.7852-51.375-26.6016Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-51.375 30.089845C-51.375 27.27344-53.66016 24.98828-56.476564 24.98828C-59.29688 24.98828-61.57813 27.27344-61.57813 30.089845C-61.57813 32.91016-59.29688 35.19531-56.476564 35.19531C-53.66016 35.19531-51.375 32.91016-51.375 30.089845Z' fill='#d9d9d9'/>
-<path d='M-51.375 30.089845C-51.375 27.27344-53.66016 24.98828-56.476564 24.98828C-59.29688 24.98828-61.57813 27.27344-61.57813 30.089845C-61.57813 32.91016-59.29688 35.19531-56.476564 35.19531C-53.66016 35.19531-51.375 32.91016-51.375 30.089845Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M5.3203 30.089845C5.3203 27.27344 3.0352 24.98828 .2148 24.98828C-2.6016 24.98828-4.8867 27.27344-4.8867 30.089845C-4.8867 32.91016-2.6016 35.19531 .2148 35.19531C3.0352 35.19531 5.3203 32.91016 5.3203 30.089845Z' fill='#d9d9d9'/>
-<path d='M5.3203 30.089845C5.3203 27.27344 3.0352 24.98828 .2148 24.98828C-2.6016 24.98828-4.8867 27.27344-4.8867 30.089845C-4.8867 32.91016-2.6016 35.19531 .2148 35.19531C3.0352 35.19531 5.3203 32.91016 5.3203 30.089845Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 9.7561 -59.3605)'>
-<use x='-56.477297' y='30.091305' xlink:href='#g2-43'/>
-<use x='-48.72855' y='30.091305' xlink:href='#g1-81'/>
-</g>
-<g transform='matrix(1 0 0 1 9.7561 -50.5803)'>
-<use x='-56.477297' y='30.091305' xlink:href='#g1-109'/>
-</g>
-<g transform='matrix(1 0 0 1 9.7561 -3.2339)'>
-<use x='-56.477297' y='30.091305' xlink:href='#g2-43'/>
-<use x='-48.72855' y='30.091305' xlink:href='#g1-81'/>
-</g>
-<g transform='matrix(1 0 0 1 9.7561 6.1133)'>
-<use x='-56.477297' y='30.091305' xlink:href='#g1-109'/>
-</g>
-<g transform='matrix(1 0 0 1 48.88113 -11.6933)'>
-<use x='-56.477297' y='30.091305' xlink:href='#g0-0'/>
-<use x='-48.72855' y='30.091305' xlink:href='#g1-81'/>
-</g>
-<g transform='matrix(1 0 0 1 52.3199 9.5101)'>
-<use x='-56.477297' y='30.091305' xlink:href='#g1-109'/>
-</g>
-</g>
-</svg>
-</figure>
-
-
+![[_attachments/OBF2008_1Fase_3serie_prova/OBF2008_1Fase_3serie_prova_p5_f8.png]]
 *Isosceles triangle of charged particles*
 <!--fig:end-->
 
@@ -1366,10 +1226,11 @@ The resulting electrostatic force is zero, but gravitational force is not.
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Answer:** **B**
 
 
 
-<span class="atom-split" id="q18" data-atom="q18" data-title="OBF 2008 — Quesito 18" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/pendulum,object/rope-string"></span>
+<span class="atom-split" id="q18" data-atom="q18" data-title="OBF 2008 — Quesito 18" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/pendulum,object/rope-string,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1396,7 +1257,7 @@ Destas afirmações é possível concluir que:
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pendulum (object)|Pendulum]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
 **Risposta:** **C**
 
@@ -1424,8 +1285,9 @@ Da queste affermazioni si può concludere che:
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pendulum (object)|Pendulum]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -1450,12 +1312,13 @@ From these statements it can be concluded that:
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pendulum (object)|Pendulum]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Answer:** **C**
 
 
 
-<span class="atom-split" id="q19" data-atom="q19" data-title="OBF 2008 — Quesito 19" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/tank-container,object/slit"></span>
+<span class="atom-split" id="q19" data-atom="q19" data-title="OBF 2008 — Quesito 19" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/tank-container,object/slit,topic/oscillations-e-waves,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1477,7 +1340,7 @@ From these statements it can be concluded that:
 **Topic:** [[Oscillations & Waves]], [[Wave Optics]]
 **Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Superposition Principle (metodo)|Superposition Principle]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Slit (object)|Slit]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Slit (object)|Slit]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
 **Risposta:** **E**
 
@@ -1500,8 +1363,9 @@ From these statements it can be concluded that:
 **Topic:** [[Oscillations & Waves]], [[Wave Optics]]
 **Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Superposition Principle (metodo)|Superposition Principle]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Slit (object)|Slit]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Slit (object)|Slit]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Risposta:** **E**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -1521,12 +1385,13 @@ The following table shows the results of the tests:
 **Topic:** [[Oscillations & Waves]], [[Wave Optics]]
 **Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Superposition Principle (metodo)|Superposition Principle]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Slit (object)|Slit]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Slit (object)|Slit]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Answer:** **E**
 
 
 
-<span class="atom-split" id="q20" data-atom="q20" data-title="OBF 2008 — Quesito 20" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/wire,object/battery"></span>
+<span class="atom-split" id="q20" data-atom="q20" data-title="OBF 2008 — Quesito 20" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/wire,object/battery,topic/circuits,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1563,6 +1428,7 @@ The following table shows the results of the tests:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Wire (object)|Wire]], [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -1579,3 +1445,4 @@ The following table shows the results of the tests:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Wire (object)|Wire]], [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Answer:** **C**

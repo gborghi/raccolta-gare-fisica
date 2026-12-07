@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2011 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/bubble,object/gas"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2011 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/bubble,object/gas,topic/thermodynamics,topic/fluid-mechanics,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -60,37 +60,15 @@ if the balloon radius before inflation is $r_0 = 10\ \text{cm}$. (5.5 points)
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 1
-Balloon (15 punti)
-Per questo problema considerate un piccolo pallone pieno di aria che ha un molto sottile, elastico
-- La pelle. Il palloncino può sempre essere presunto di essere sferico, e la pressione esercitata da
-la pelle del palloncino sull'interno del palloncino è inversamente proporzionale al raggio del palloncino
-ballo.
-Per risolvere i problemi, utilizzare i seguenti valori:
-Pressione esterna dell'aria
-Temperatura ambientale
-Accelerazione gravitazionale
-Densità di acqua
-$p_\text{Luft} = 1{,}0\cdot10^5\ \text{N m}^{-2}$
-$T_0 = 300\ \text{K}$
-$g = 9{,}81\ \text{m s}^{-2}$
-$\rho_\text{Wasser} = 1000\ \text{kg m}^{-3}$
-Se avete bisogno di ulteriori valori o costanti, per favore, prendeteli da un libro di fisica.
-a) Per un raggio di ballo $r_0$ la pressione all'interno del ballo è $1{,}2\cdot10^5\ \text{Pa}$. Determinazione
-la pressione che prevale all'interno del palloncino dopo che il palloncino è stato gonfiato a un raggio
-of $\frac{3}{2} r_0$. La temperatura dell'aria all'interno del pallone dovrebbe essere
-inflating, pari alla temperatura ambientale. (2 punti)
-b) Il pallone inflato in questo modo è ora lentamente immerso in acqua. Determine
-il pallone deve essere portato in modo che il suo
-radius is again $r_0$.
-Supponiamo per questo che la pelle del palloncino è un buon conduttore termico e che la temperatura dell'acqua
-è una costante $10\ ^\circ\text{C}$. (3 punti)
-c) Determinare, analogamente alla parte precedente, la profondità alla quale il pallone deve essere
-portati per il caso in cui la pelle del palloncino è idealmente termicamente isolante, e anche calcolare
-la temperatura dell'aria all'interno del palloncino a questa profondità. (4,5 punti)
-d) Calcolare in ogni caso il lavoro che deve essere fatto per submergere lentamente il pallone in acqua, come in
-le parti b) e c), alle profondità corrispondenti,
-se il radius del pallone prima dell'inflazione è $r_0 = 10\ \text{cm}$. (5,5 punti)
+Problema 1 Palloncino (15 punti) Per questo problema, si consideri un piccolo palloncino riempito d'aria, dotato di una membrana molto sottile ed elastica. Si può sempre supporre che il palloncino sia sferico, e la pressione esercitata dalla membrana del palloncino sull'interno di esso è inversamente proporzionale al raggio del palloncino. Per risolvere i problemi, si utilizzino anche i seguenti valori: Pressione dell'aria esterna Temperatura ambiente Accelerazione di gravità Densità dell'acqua $p_\text{Luft} = 1{,}0\cdot10^5\ \text{N m}^{-2}$ $T_0 = 300\ \text{K}$ $g = 9{,}81\ \text{m s}^{-2}$ $\rho_\text{Wasser} = 1000\ \text{kg m}^{-3}$ Qualora fossero necessari altri valori o costanti, si prega di prenderli da un libro di testo di fisica.
+a) Per un raggio del pallone pari a $r_0$, la pressione all'interno del pallone è $1{,}2\cdot10^5\ \text{Pa}$. Determina
+La pressione che prevale all'interno del pallone dopo che il pallone è stato gonfiato fino a raggiungere un raggio di $\frac{3}{2} r_0$. La temperatura dell'aria all'interno del pallone dovrebbe, anche dopo il gonfiaggio, essere uguale alla temperatura ambiente. (2 punti)
+b) Il pallone gonfiato in questo modo viene ora lentamente immerso nell'acqua. Determina to
+A quale profondità sotto la superficie dell'acqua si deve portare il pallone affinché il suo raggio sia di nuovo $r_0$? Si assuma, a tal fine, che la membrana del pallone sia un ottimo conduttore termico e che la temperatura dell'acqua sia costante e pari a $10\ ^\circ\text{C}$. (3 punti)
+c) Determinare, in modo analogo alla parte precedente, la profondità fino alla quale il pallone deve essere
+presentato per il caso in cui la membrana del pallone sia idealmente termicamente isolante, e calcolare inoltre la temperatura dell'aria all'interno del pallone a questa profondità. (4,5 punti)
+d) In ciascun caso, calcolare il lavoro che deve essere compiuto per immergere lentamente il pallone nell'acqua, come in
+le parti b) e c), alle profondità corrispondenti, se il raggio del pallone prima del gonfiaggio è $r_0 = 10\ \text{cm}$. (5,5 punti)
 
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]], [[Elasticity & Materials]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
@@ -100,7 +78,7 @@ se il radius del pallone prima dell'inflazione è $r_0 = 10\ \text{cm}$. (5,5 pu
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2011 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/disk,object/sphere"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2011 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/disk,object/sphere,topic/newtonian-mechanics,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -243,10 +221,14 @@ f) Descrivere qualitativamente cosa accade se, nel cono considerato al punto e),
 ![[_attachments/42_IPhO_2011_2Rd_Aufgaben/42_IPhO_2011_2Rd_Aufgaben_p2_f1.png]]
 *Funnel with z-axis and radius R(z)*
 <!--fig:end-->
+**Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Disk (object)|Disk]], [[Sphere (object)|Sphere]]
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2011 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/particle-beam,object/point-charge,object/electron"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2011 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/particle-beam,object/point-charge,object/electron,topic/special-relativity,topic/magnetism,topic/nuclear-e-particle-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -352,95 +334,22 @@ estimating the correct order of magnitude and not about an exact result. (7 poin
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 3
-Particella fisica al Large Hadron Collider (LHC) (11+7+7 punti)
-Questo problema è un'introduzione alla fisica delle particelle sperimentali ed è destinato a spiegare,
-In termini generali, perché l'LHC è stato costruito come è.
-Dovrai guardare alcune proprietà delle particelle considerate. Per favore, afferma
-- La mia fonte. Per la velocità della luce in vacuum si può usare $c = 300.000\ \text{km s}^{-1}$.
-3.1
-Acceleratore fisica
-Considerare una particella carica con massa di riposo $m_0$ e carica $q$ che si muove con velocità molto grande $v$ in un campo magnetico omogeneo di densità di flusso $B$. La densità di flusso è
-perpendicolare alla velocità.
-a) La particella è forzata in orbita circolare dal campo magnetico. Determinazione
-radius dell'orbita circolare a funzione delle quantità indicate.
-Considerate un elettrone e un protone che sono entrambi accelerati ad un'energia di $45\ \text{GeV}$ e conservati nel ring di stoccaggio del LHC con una circonferenza di $27\ \text{km}$.
-Calcolare quale campo magnetico è necessario in ciascuno dei due casi per forzare le particelle su
-l'orbita circolare. (3,5 punti)
-b) Le particelle accelerate e elettricamente cariche irradiano energia attraverso il cosiddetto "radiamento di frenata". Usando un'analisi dimensionale, determinare un'espressione per il
-potenza $P$ di una particella a funzione della sua carica $q$, la velocità di luce $c$,
-la sua accelerazione istantanea $a$ e la costante del campo elettrico $\varepsilon_0$.
-Un trattamento relativistico completo, nel caso di movimento circolare, porterebbe ad un fattore aggiuntivo $\gamma^4$ nel risultato, dove $\gamma = 1/\sqrt{1 - \frac{v^2}{c^2}}$. Includere questo fattore in
-Le seguenti considerazioni. (3,5 punti)
-c) A CERN, tra il 1989 e il 2000, è stato operato il Large Electron Positron Collider (LEP),
-acceleratore in cui un fascio di elettroni e un fascio di positroni opposti
-sono stati portati a collisione con un'energia di $45\ \text{GeV}$ ciascuno. In the same ring (con
-LHC è situato oggi.
-Calcolare di quanto sia minore la perdita di energia per effetto della radiazione di frenamento nei protoni rispetto agli elettroni della stessa energia, cioè fornire il rapporto della radiazione emessa
-Poteri.
-Il prossimo grande acceleratore pianificato sarà di nuovo un acceleratore di positroni elettronici,
-ma con un centro di massa di $1\ \text{TeV}$. Justify why it is sensitive
-per costruire questo come un acceleratore lineare e non come un acceleratore anello. Portate fuori
-a suitable example calculation as part of your justification. (4 punti)
-Leibniz Institute for the Pedagogy of Natural Sciences and Mathematics, Olshausenstr. 62, D - 24098 Kiel
-42° IPhO 2011 - Problemi del secondo round
-3.2
-- Stazionario target vs. Collider a testa
-Un design alternativo agli acceleratori sopra, in cui i fasci di particelle di pari
-le energie collidono head-on (cosiddette collidori head-on), è il seguente: one accelerates only
-un singolo fascio di particelle e lascia che colpisca un bersaglio stazionario. Per esempio,
-Si può sparare un raggio di protoni su un contenitore di idrogeno. Nel corso del XX secolo questo originale
-Il design a destinazione fissa è stato quasi completamente abbandonato,
-e i collider head-on sono preferiti oggi, anche se questi comportano maggiori sfide tecniche.
-Per capire questo, nel seguente compare i due accelerator disegni considerando
-La produzione di particelle nuove nel centro di massa
-durante la collisione.
-d) Calcolare l'energia disponibile nel centro di massa quando due protoni collidono con un'energia per protone di $E_0$ ogni volta. La energia $E_0$
-dovrebbe essere molto più grande del resto dell'energia di un protone. (2 punti)
+Problema 3 Fisica delle particelle presso il Large Hadron Collider (LHC) (11+7+7 punti) Questo problema costituisce un'introduzione alla fisica sperimentale delle particelle e ha lo scopo di spiegare, in linea generale, perché l'LHC è stato costruito in quel modo. Dovrai cercare alcune proprietà delle particelle considerate. Indica, per favore, le tue fonti al riguardo. Per la velocità della luce nel vuoto, puoi utilizzare $c = 300.000\ \text{km s}^{-1}$. 3.1 Fisica degli acceleratori Si consideri una particella carica con massa a riposo $m_0$ e carica $q$ che si muove con una velocità $v$ molto elevata in un campo magnetico omogeneo di densità di flusso $B$. La densità di flusso è perpendicolare alla velocità.
+a) Il campo magnetico costringe la particella a entrare in un'orbita circolare. Determina il
+Raggio dell'orbita circolare in funzione delle grandezze date. Si considerino un elettrone e un protone, ciascuno accelerato fino a un'energia di $45\ \text{GeV}$ e immagazzinato nell'anello di accumulazione dell'LHC, che ha una circonferenza di $27\ \text{km}$. Calcolare quale campo magnetico sia necessario in ciascuno dei due casi per costringere le particelle sull'orbita circolare. (3,5 punti)
+b) Le particelle accelerate e cariche elettricamente irradiano energia tramite la cosiddetta radiazione di frenamento. Utilizzando un'analisi dimensionale, determina un'espressione per l'energia irradiata
+potenza $P$ di una particella in funzione della sua carica $q$, della velocità della luce $c$, della sua accelerazione istantanea $a$ e della costante del campo elettrico $\varepsilon_0$. Un trattamento relativistico completo, nel caso del moto circolare, condurrebbe a un fattore aggiuntivo $\gamma^4$ nel risultato, dove $\gamma = 1/\sqrt{1 - \frac{v^2}{c^2}}$. Includere questo fattore nelle seguenti considerazioni. (3,5 punti)
+c) Al CERN, tra il 1989 e il 2000, ha funzionato il Large Electron Positron Collider (LEP), un
+Acceleratore ad anello in cui un fascio di elettroni e un fascio opposto di positroni sono stati fatti collidere con un'energia di $45\ \text{GeV}$ ciascuno. Nello stesso anello (con l'apparato modificato) oggi si trova l'LHC. Calcola di quanto sia minore la perdita di energia per bremsstrahlung nei protoni rispetto agli elettroni della stessa energia, cioè determina il rapporto tra le potenze irraggiate. Il prossimo grande acceleratore previsto sarà di nuovo un acceleratore elettrone-positrone, ma con un'energia nel centro di massa di $1\ \text{TeV}$. Giustifica perché sia sensato costruirlo come acceleratore lineare e non come acceleratore ad anello. Effettua un calcolo esemplare adeguato come parte della tua giustificazione. (4 punti) Leibniz-Institut für die Pädagogik der Naturwissenschaften und Mathematik, Olshausenstr. 62, D - 24098 Kiel 42ª IPhO 2011 - Problemi del 2° turno 3.2 Target fisso vs. collisore a testata Un progetto alternativo rispetto agli acceleratori sopra descritti, in cui fasci di particelle di uguale energia collidono a testata (i cosiddetti collisori a testata), è il seguente: si accelera un solo fascio di particelle e lo si fa impattare su un target fisso. Ad esempio, si può far incidere un fascio di protoni su un contenitore di idrogeno. Nel corso del XX secolo, questo progetto originario a target fisso è stato quasi del tutto abbandonato, e oggi si preferiscono i collisori a testata, anche se questi comportano sfide tecniche maggiori. Per comprendere ciò, di seguito confronta i due progetti di acceleratore considerando l'energia disponibile per la produzione di nuove particelle nel sistema del centro di massa durante la collisione.
+d) Calcolare l'energia disponibile nel sistema del centro di massa quando due fasci di protoni, ciascuno con un'energia per protone pari a $E_0$, si scontrano. L'energia $E_0$
+Dovrebbe essere molto maggiore dell'energia a riposo di un protone. (2 punti)
 e) Ripetere questo calcolo per il caso in cui un fascio di protoni con un'energia
-of $E_\text{Proton} = 2 E_0$ strikes a stationary hydrogen target. Il target idrogeno può essere considerato
-come una raccolta di protoni praticamente liberi con energia cinetica negligible. 5 punti)
-3.3
-Variations in beam energy at LEP
-Al collider LEP un effetto sorprendente che è stato osservato: durante il giorno,
-Le variazioni di energia del fascio sono state note.
-- Treni. I treni nelle vicinanze del collider LEP sono operati con corrente diretta e
-a voltage of $1500\ \text{V}$, being supplied by a power line, and the
-Il circuito è chiuso principalmente attraverso i binari ma anche attraverso il terreno e quindi anche attraverso
-il tunnel LEP che si trova a 80 metri sotto terra.
-Più precisamente, il circuito è chiuso attraverso la camera a vuoto fondata, che consiste essenzialmente in alluminio e, come mostrato nella figura 2, ha una forma asimmetrica.
-La cavità ellittica contiene i fasci elettronici e i fasci positroni, il giusto spazio contiene il
-pompa a vuoto, e lo spazio sinistro è un canale per il fluido di raffreddamento. La perdita di corrente cambia il
-Il campo magnetico nel ring di stoccaggio, e l'energia del fascio deve essere cambiata di conseguenza per mantenere il
-particellare nel cerchio di stoccaggio alla stessa configurazione magnetica.
-Figura
-2:
-Sezione incrociata
-di
-Lezioni di formazione
-camera di vuoto
-(CERN-PHOTO-83051701)
-La camera è di circa 25 cm di larghezza e 10 cm
-- E' alta.
-Per una spiegazione approssimativa di questo effetto
-le seguenti ipotesi possono essere fatte:
-Il treno passa vicino al tunnel dell'acceleratore in due luoghi dell'anello dell'acceleratore, all'opposto, a una distanza di circa 1 km da
-it. Altrimenti la strada è lontana
-dal tunnel dell'acceleratore. La voltage scende lungo i binari tra questi
-due location è di circa 10 V. Le correnti di perdita
-attraverso la camera a vuoto può essere modellato da un
-current-carrying wire that runs
-lungo il centro della camera per la pompa a vuoto. Inoltre, per le specificità di resistenza di terra e alluminio, si possono assumere valori di $100\ \Omega\,\text{m}$ e $2{,}7\cdot10^{-8}\ \Omega\,\text{m}$ rispettivamente.
-Leibniz Institute for the Pedagogy of Natural Sciences and Mathematics, Olshausenstr. 62, D - 24098 Kiel
-42° IPhO 2011 - Problemi del secondo round
-f) Usando i dati sopra, stimare l'effetto dei correnti di fuga del treno sull'energia del fascio
-Al COLIDORE LEP, assumendo valori adeguati. Questa parte è circa
-Estimando il corretto ordine di magnitudo e non circa un risultato esatto. 7 punti)
+di $E_\text{Proton} = 2 E_0$ colpisce un bersaglio di idrogeno fermo. Il bersaglio di idrogeno può essere considerato un insieme di protoni praticamente liberi con energia cinetica trascurabile. (5 punti) 3.3 Variazioni dell'energia del fascio al LEP Al collisore LEP è stato osservato un effetto sorprendente: durante il giorno si potevano rilevare variazioni piccole ma misurabili dell'energia del fascio, attribuite ai treni in transito. I treni nelle vicinanze del collisore LEP sono alimentati a corrente continua con una tensione di $1500\ \text{V}$, ricevendo l'alimentazione da una linea elettrica; il circuito si chiude principalmente attraverso i binari, ma anche attraverso il terreno e quindi anche attraverso il tunnel del LEP, che si trova a 80 metri sotto terra. Più precisamente, il circuito si chiude attraverso la camera a vuoto messa a terra, che è costituita essenzialmente da alluminio e, come mostrato nella Figura 2, ha una forma asimmetrica. La cavità ellittica contiene i fasci di elettroni e positroni, lo spazio di destra contiene la pompa a vuoto e lo spazio di sinistra è un canale per il fluido di raffreddamento. La corrente di dispersione modifica il campo magnetico nell'anello di accumulazione, e l'energia del fascio deve essere modificata di conseguenza per mantenere il fascio di particelle nell'anello di accumulazione con la stessa configurazione magnetica. Figura 2: Sezione trasversale della camera a vuoto del LEP (CERN-PHOTO-83051701). La camera è larga circa 25 cm e alta 10 cm. Per una spiegazione approssimativa di questo effetto si possono fare le seguenti ipotesi: il treno passa vicino al tunnel dell'acceleratore in due punti dell'anello dell'acceleratore opposti tra loro, a una distanza di circa 1 km da esso. Altrimenti, il percorso si svolge lontano dal tunnel dell'acceleratore. La caduta di tensione lungo i binari tra questi due punti è di circa 10 V. Le correnti di dispersione che attraversano la camera a vuoto possono essere modellate mediante un filo conduttore di corrente che corre lungo il centro della camera, nella zona della pompa a vuoto. Inoltre, per le resistività specifiche del terreno e dell'alluminio, si possono assumere rispettivamente i valori di $100\ \Omega\,\text{m}$ e $2{,}7\cdot10^{-8}\ \Omega\,\text{m}$. Leibniz-Institut für die Pädagogik der Naturwissenschaften und Mathematik, Olshausenstr. 62, D - 24098 Kiel 42ª IPhO 2011 - Problemi del 2° Turno f) Utilizzando i dati sopra riportati, stimare l'effetto delle correnti di dispersione dei treni sull'energia del fascio al collisore LEP, assumendo valori appropriati. Questa parte riguarda la stima dell'ordine di grandezza corretto e non un risultato esatto. (7 punti)
 
 
 <!--fig:start-->
 ![[_attachments/42_IPhO_2011_2Rd_Aufgaben/42_IPhO_2011_2Rd_Aufgaben_p5_f2.png]]
-*Sezione trasversale della camera a vuoto LEP*
+*Sezione trasversale della camera a vuoto del LEP*
 <!--fig:end-->
 
 **Topic:** [[Special Relativity]], [[Magnetism]], [[Nuclear & Particle Physics]]
@@ -451,7 +360,7 @@ Estimando il corretto ordine di magnitudo e non circa un risultato esatto. 7 pun
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="IPhO 2011 — Quesito 4" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/mirror"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="IPhO 2011 — Quesito 4" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/mirror,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -491,30 +400,11 @@ Leibniz-Institut für die Pädagogik der Naturwissenschaften und Mathematik, Ols
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 4
-Problema sperimentale - Indice rifrattivo di una soluzione salata (30 punti)
-In questo problema si deve indagare come l'indice di refraczione dell'acqua cambia attraverso l'aggiunta
-di sale.
-Per gli esperimenti utilizzare solo i seguenti materiali:
-• sale da tavola
-• acqua di tappo
-• un cucchiaino
-• un bowl
-• un puntatore laser
-• un piccolo specchio
-• una superficie per catturare la luce laser
-• materiali di fissaggio per fissare il laser pointer e lo specchio
-• a kitchen scale
-• una coppa di misura
-• un metro pieghevole (o, più precisamente, un metro snodato)
-a) Usando una configurazione sperimentale appropriata, indagare sperimentalmente con la massima accuratezza possibile la dipendenza dell'indice di refrazione di una soluzione di acqua di tappi sul livello di sale
-e rappresentano questa dipendenza in modo grafico. 20 punti
-b) Esprimere questa dipendenza, usando i risultati, attraverso il più semplice possibile
-L'espressione matematica e da essa determinano l'indice di refraczione dell'acqua del rubinetto. Indicare gli errori in ciascuno dei risultati. 10 punti
-Descrivere le vostre considerazioni teoriche, le configurazioni sperimentali, la procedura sperimentale e l'analisi in modo che siano facilmente comprensibili.
-Non guardare direttamente nel fascio laser
-E non puntarlo ad altri esseri viventi!
-Leibniz Institute for the Pedagogy of Natural Sciences and Mathematics, Olshausenstr. 62, D - 24098 Kiel
+Problema 4 Problema sperimentale - Indice di rifrazione di una soluzione salina (30 punti) In questo problema devi indagare come varia l'indice di rifrazione dell'acqua con l'aggiunta di sale. Per gli esperimenti, utilizza solo i seguenti materiali: • sale da cucina • acqua del rubinetto • un cucchiaio • una ciotola • un puntatore laser • uno specchietto • una superficie per raccogliere la luce laser • materiali di fissaggio per fissare il puntatore laser e lo specchietto • una bilancia da cucina • una tazza dosatrice • un righello pieghevole (o, più precisamente, un righello metrico articolato)
+a) Utilizzando un'apparecchiatura sperimentale adeguata, indagare sperimentalmente, con la massima precisione possibile, la dipendenza dell'indice di rifrazione di una soluzione di acqua di rubinetto e sale dalla concentrazione di sale.
+e rappresenta graficamente questa dipendenza. (20 punti)
+b) Esprimi questa dipendenza, utilizzando i risultati, mediante la forma più semplice possibile
+Espressione matematica e, a partire da essa, determina l'indice di rifrazione dell'acqua di rubinetto. Indica gli errori in ciascuno dei tuoi risultati. (10 punti) Descrivi le tue considerazioni teoriche, le configurazioni sperimentali, la procedura sperimentale e l'analisi in modo che siano facilmente comprensibili. Non guardare direttamente il fascio laser e non puntarlo nemmeno verso altri esseri viventi! Leibniz-Institut für die Pädagogik der Naturwissenschaften und Mathematik, Olshausenstr. 62, D - 24098 Kiel
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]

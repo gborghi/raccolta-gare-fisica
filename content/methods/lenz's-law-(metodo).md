@@ -5,8 +5,6 @@ concept_id: method_lenz's_law
 tags:
   - graph/method
 ---
-<img class="concept-icon" src="../static/concept-icons/lenzs-law-metodo.svg" alt="" loading="lazy">
-
 
 
 *Method* — **87** problemi/quesiti.

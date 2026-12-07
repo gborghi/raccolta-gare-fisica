@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 1996 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/inclined-plane"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 1996 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/inclined-plane,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -50,27 +50,14 @@ Nota: Considere a la aceleración de la gravedad, $g$, igual a $9{,}8\ \text{m/s
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 1: "Una corsa di regolarità"
+Problema 1: "Una gara di regolarità"
 
-Il proprietario di un veicolo piccolo, di peso $500\ \vec{\text{kg}}$, decide di partecipare a un rally di
-regolarità. Il regolamento di prova richiede che la velocità dei veicoli sul pavimento sia
-deve essere mantenuta costante e pari a 80 km/h. Un tratto di pista in cui si sviluppa la
-La concorrenza, vista dall'aria, è mostrata nella figura 1. In uno dei suoi tratti retti la pista
-ha una rampa di 10 m di lunghezza e un'inclinazione di $6^\circ$ rispetto al orizzonte (segmento ab in figura 2). Subito dopo quella rampa c'è una palude molto profonda di 15 m di
-lungo e lungo tutto il tracciato. (segmento b-c in figura 2).
+Il proprietario di un veicolo piccolo, del peso di $500\ \vec{\text{kg}}$, decide di partecipare a un rally di regolarità. Il regolamento della prova richiede che la velocità dei veicoli sul manto stradale sia mantenuta costante e pari a 80 km/h. Un tratto del percorso in cui si svolge la competizione, visto dall'alto, è mostrato nella figura 1. In uno dei suoi tratti rettilinei, il percorso presenta una rampa lunga 10 m e inclinata di $6^\circ$ rispetto all'orizzontale (segmento ab nella figura 2). Subito dopo quella rampa c'è una palude molto profonda, lunga 15 m e larga quanto l'intero percorso (segmento b-c nella figura 2).
 
-1. Qual è l'ulteriore forza che deve essere impartita al veicolo (attraverso il meccanismo del motore)
-La velocità di trasmissione è di 80 km/h per tutto il tratto (ab)?.
-2. In base alle condizioni previste dal regolamento, il veicolo può saltare da un lato a un altro?
-Un altro dal marciapiede? giustifica la tua risposta.
-3. Prima di trovare la rampa e la palude, il conducente deve attraversare la curva
-mostrato nella figura 1. Questa curva è circolare con radius interno $r_1 = 60$ m e radius
-externo $r_2 = 70$ m. Sapendo che il coefficiente di rottura statico tra le gomme
-di auto e pavimento è $\mu = 0.8$ e supponendo che il conducente si inclinerà
-Se seguite una traiettoria circolare, qual è il raggio minimo di quella circonferenza per
-Il veicolo non colpisce?
+1. Quale forza aggiuntiva deve essere applicata al veicolo (tramite il meccanismo del motore-
+trasmissione) affinché la sua velocità rimanga a 80 km/h per tutto il tratto (ab)?. 2. Date le condizioni imposte dal regolamento, il veicolo riuscirà a saltare da un lato all'altro della palude? Giustifichi la sua risposta. 3. Prima di incontrare la rampa e la palude, il conducente dovrà percorrere la curva mostrata nella figura 1. Questa curva ha forma circolare, con raggio interno $r_1 = 60$ m e raggio esterno $r_2 = 70$ m. Sapendo che il coefficiente di attrito statico tra gli pneumatici dell'automobile e il pavimento è $\mu = 0.8$ e supponendo che il conducente percorra la curva seguendo una traiettoria circolare, qual è il raggio minimo di tale circonferenza affinché il veicolo non slitti?
 
-Nota: Considera l'accelerazione della gravità, $g$, pari a $9{,}8\ \text{m/s}^2$.
+Nota: Si consideri l'accelerazione di gravità, $g$, pari a $9{,}8\ \text{m/s}^2$.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -80,19 +67,24 @@ Nota: Considera l'accelerazione della gravità, $g$, pari a $9{,}8\ \text{m/s}^2
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 1: "A regularity race"
+Problem 1: "A regularity rally"
 
-The owner of a small vehicle, weighing $500\ \vec{\text{kg}}$, decides to take part in a regularity rally. The rules of the event require that the speed of the vehicles on the road must be kept constant and equal to 80 km/h. A section of the track on which the competition takes place, seen from the air, is shown in figure 1. In one of its straight sections the track has a ramp 10 m long and with an inclination of $6^\circ$ with respect to the horizontal (segment ab in figure 2). Immediately after that ramp there is a very deep swamp 15 m long and as wide as the whole track. (segment b-c in figure 2).
+The owner of a small vehicle weighing $500\ \vec{\text{kg}}$ decides to take part in a regularity rally. The event regulations require that the vehicles' speed on the pavement must be kept constant at 80 km/h. One section of the course on which the competition takes place, viewed from the air, is shown in Figure 1. On one of its straight sections, the course has a ramp 10 m long with an inclination of $6^\circ$ relative to the horizontal (segment ab in Figure 2). Immediately after that ramp there is a very deep swamp 15 m long and spanning the full width of the course (segment b-c in Figure 2).
 
-1. What additional force must be imparted to the vehicle (through the engine-transmission mechanism) so that its speed is maintained at 80 km/h along the entire section (ab)?
-2. Given the conditions imposed by the rules, will the vehicle manage to jump from one side of the swamp to the other? Justify your answer.
-3. Before encountering the ramp and the swamp, the driver must go through the curve shown in figure 1. This curve is circular in shape with inner radius $r_1 = 60$ m and outer radius $r_2 = 70$ m. Knowing that the coefficient of static friction between the car's tires and the road is $\mu = 0.8$ and assuming that the driver will take the curve following a circular path, what is the minimum radius of that circumference so that the vehicle does not skid?
+1. What additional force must be applied to the vehicle (through the engine mechanism-
+transmission) so that its speed remains at 80 km/h throughout the entire section (ab)? 2. Given the conditions imposed by the regulations, will the vehicle manage to jump from one side of the swamp to the other? Justify your answer. 3. Before encountering the ramp and the swamp, the driver will have to travel through the curve shown in Figure 1. This curve is circular, with an inner radius of $r_1 = 60$ m and an outer radius of $r_2 = 70$ m. Knowing that the coefficient of static friction between the car's tires and the pavement is $\mu = 0.8$, and assuming that the driver will negotiate the curve along a circular path, what is the minimum radius of that circle to ensure that the vehicle does not skid?
 
-Note: Take the acceleration due to gravity, $g$, to be equal to $9{,}8\ \text{m/s}^2$.
+Note: Consider the acceleration due to gravity, $g$, equal to $9{,}8\ \text{m/s}^2$.
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Inclined Plane (object)|Inclined Plane]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1UZ2TZGXw5CCZZXg9O2smDDJcERQkNOtZ/view)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 1996 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/gas,object/cylinder,object/piston"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 1996 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/gas,object/cylinder,object/piston,topic/elasticity-e-materials,topic/thermodynamics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -184,82 +176,53 @@ $P_a = 1{,}033\ \vec{\text{kg}}/\text{cm}^2 = 1033$ Hpa
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 2 è "elevatore pneumatico"
+Problema 2: "Elevatore Pneumatico"
 
-Un blocco di acciaio ha perforato un buco cilindrico all'interno del quale può spostarsi un
-Pistole massiccio, di piombo. La cavità cilindrica, sigillata dal pistone, può essere riempita con un gas a
-pressione controllata (vedere figura 3). Attraverso un embolsito il pistone può spostarsi verticalmente
-un carico. La massa totale del sistema, costituita dal pistone, dall'embolo e dalla carica, è di 1000 Kg.
+In un blocco d'acciaio è stato praticato un foro cilindrico all'interno del quale può muoversi un pistone massiccio di piombo. La cavità cilindrica, sigillata dal pistone, può essere riempita con un gas a pressione controllata (vedi figura 3). Per mezzo di un stantuffo, il pistone può spostare verticalmente un carico. La massa totale del sistema, costituito dal pistone, dallo stantuffo e dal carico, è di 1000 kg.
 
-a) Se non vi è un'erratazione tra il pistone e la parete del cilindro, determinare la
-La pressione $p$ del gas necessario per mantenere la carica a riposo (supponete che l'intero sistema sia
-si trova alla pressione esterna di un'atmosfera).
+a) Nel caso in cui non vi sia attrito tra il pistone e la parete del cilindro, determini la
+pressione $p$ del gas necessaria per mantenere il carico a riposo (si supponga che l'intero sistema si trovi alla pressione esterna di una atmosfera).
 
-L'azione della temperatura provoca una dilatazione dei corpi solidi, che consente di
-Le dimensioni lineari cambiano secondo la legge:
+A causa della temperatura, i corpi solidi subiscono una dilatazione per cui le grandezze lineari variano secondo la legge:
 
 $$L(t) = L_0 (1 + \lambda t)$$
 
-dove:
-• $L$ rappresenta qualsiasi dimensione lineare del solido.
-• $L_0$ è il valore di tale dimensione a $0\ ^\circ\text{C}$.
-• $t$ è la temperatura espressa in gradi Celsius.
-• $\lambda$ è conosciuto come coefficiente di dilatazione lineare del metallo.
+Da cui: • $L$ rappresenta qualsiasi dimensione lineare del solido. • $L_0$ è il valore di tale dimensione a $0\ ^\circ\text{C}$. • $t$ è la temperatura espressa in gradi centigradi. • $\lambda$ è noto come il coefficiente di dilatazione lineare del metallo.
 
-A temperatura $20\ ^\circ\text{C}$, il raggio del cilindro e del pistone sono uguali al valore $R = 5$ cm, e la
-altezza del pistone $h = 10$ cm.
+Alla temperatura di $20\ ^\circ\text{C}$, il raggio del cilindro e del pistone è uguale al valore di $R = 5$ cm, e l'altezza del pistone è di $h = 10$ cm.
 
-La temperatura di lavoro al quale si trova il sistema è $21\ ^\circ\text{C}$.
+La temperatura di lavoro a cui si trova il sistema è di $21\ ^\circ\text{C}$.
 
-b) Calcolare, alla temperatura di lavoro ($t = 21\ ^\circ\text{C}$), il raggio e il volume del pistone di piombo, se
-L'ultimo è fuori dal cilindro. Calcola anche il raggio della cavità cilindrica all'interno del
-blocco di acciaio a tale temperatura.
-c) Calcolare le dimensioni del pistone (radio e altezza) all'interno del cilindro, quando l'intero sistema è
-alla temperatura di lavoro. Per questo, si suppone che la deformazione dell'acciaio, sotto forma di
-la pressione del pistone, è sconsiderata, e la deformazione elastica del pistone è a volume
-costante.
+b) Calcoli, alla temperatura di lavoro ($t = 21\ ^\circ\text{C}$), il raggio e il volume del pistone di piombo, se
+se quest'ultimo si trovasse all'esterno del cilindro. Calcoli inoltre il raggio della cavità cilindrica all'interno del blocco d'acciaio a tale temperatura.
+c) Calcoli le dimensioni del pistone (raggio e altezza) all'interno del cilindro, quando l'intero sistema è
+alla temperatura di lavoro. A tal fine, si supponga che la deformazione elastica del blocco d'acciaio, sotto la pressione del pistone, sia trascurabile, e che la deformazione elastica del pistone avvenga a volume costante.
 
-d) Calcolare la pressione $P$ esercitata dal cilindro sul pistone alla temperatura di lavoro. - Ho in
-La pressione di un'aria a una temperatura determinata è correlata alla deformazione del
-radius del pistone, $\Delta R$, secondo:
+d) Calcoli la pressione $P$ che il cilindro esercita sul pistone alla temperatura di lavoro. Tenga in
+Si riferisce che, a una data temperatura, tale pressione è correlata alla deformazione subita dal raggio del pistone, $\Delta R$, secondo:
 
 $$P = Y \frac{\Delta R}{R}$$
 
-dove:
-• $Y$ è conosciuto come modulo di Young del materiale, e
-• $R$ è il raggio del pistone non deformato.
+dove: • $Y$ è noto come modulo di Young del materiale, e • $R$ è il raggio del pistone non deformato.
 
-e) Calcolare il massimo possibile per la forza di rottura statica tra il pistone e il
-cilindro, a temperatura di lavoro.
+e) Calcoli il valore massimo possibile della forza di attrito statico tra il pistone e il
+cilindro, alla temperatura di lavoro.
 
-f) Considerando il frattamento tra pistone e cilindro, si determina la gamma di valori per la
-la pressione del gas, all'interno della quale la carica è mantenuta a riposo alla temperatura di lavoro.
+f) Tenendo conto dell'attrito tra il pistone e il cilindro, determini l'intervallo di valori della pressione del gas entro il quale il carico rimane in quiete alla temperatura di esercizio.
 
-g) Supponiamo ora che la pressione del gas sia la massima pressione che permette di mantenere il carico in
-Riposo. In queste condizioni, la cavità del gas si sigilla perfettamente, rimanendo chiusa un
-volume pari a 1 litro. Tenendo l'intero sistema a temperatura di lavoro costante, quanto
-la spina può spostarsi verso l'alto, in modo che quando la spalanca il carico rimanga a riposo?
-Considera che il gas si comporta come un gas ideale.
+g) Si supponga ora che la pressione del gas sia la pressione massima che consente di mantenere il carico in quiete. In tali condizioni, la cavità del gas viene sigillata perfettamente, così che vi rimanga racchiuso un volume pari a 1 litro. Mantenendo l'intero sistema alla temperatura di lavoro costante, di quanto può spostarsi il pistone verso l'alto, in modo che, una volta rilasciato, il carico rimanga in quiete? Si consideri che il gas si comporta come un gas ideale.
 
-Tavola di valori che possono risultare utili
+Tabella di valori che possono risultare utili
 
-Coefficiente di dilatazione
-Fabbricazione di acciaio $\lambda_\text{ac} = 1{,}4 \times 10^{-5}\ (^\circ\text{C})^{-1}$
-plomo $\lambda_\text{pb} = 2{,}9 \times 10^{-5}\ (^\circ\text{C})^{-1}$
+Coefficiente di dilatazione acciaio $\lambda_\text{ac} = 1{,}4 \times 10^{-5}\ (^\circ\text{C})^{-1}$ piombo $\lambda_\text{pb} = 2{,}9 \times 10^{-5}\ (^\circ\text{C})^{-1}$
 
-Modulo di Young
-Fabbricazione di acciaio $Y_\text{ac} = 2{,}16 \times 10^{5}\ \text{N/mm}^2$
-plomo $Y_\text{pb} = 1{,}47 \times 10^{4}\ \text{N/mm}^2$
+Modulo di Young acciaio $Y_\text{ac} = 2{,}16 \times 10^{5}\ \text{N/mm}^2$ piombo $Y_\text{pb} = 1{,}47 \times 10^{4}\ \text{N/mm}^2$
 
-Coefficiente di rottura del piombo sul ferro
-estático $\mu_e = 0.95$
-dinámico $\mu_d = 0.85$
+Coefficiente di attrito del piombo sull'acciaio, statico $\mu_e = 0.95$ dinamico $\mu_d = 0.85$
 
-Accelerazione della gravità
-$g = 9{,}8\ \text{m/s}^2$
+Accelerazione di gravità $g = 9{,}8\ \text{m/s}^2$
 
-Pressione atmosferica
-$P_a = 1{,}033\ \vec{\text{kg}}/\text{cm}^2 = 1033$ Hpa
+Pressione atmosferica $P_a = 1{,}033\ \vec{\text{kg}}/\text{cm}^2 = 1033$ hPa
 
 **Topic:** [[Elasticity & Materials]], [[Thermodynamics]], [[Newtonian Mechanics]]
 **Metodi:** [[Stress-Strain Analysis (metodo)|Stress-Strain Analysis]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -269,82 +232,53 @@ $P_a = 1{,}033\ \vec{\text{kg}}/\text{cm}^2 = 1033$ Hpa
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem two: "Swamp elevator"
+Problem 2: "Pneumatic Elevator"
 
-A cylindrical hole has been drilled in a steel block within which a
-solid lead piston. The cylindrical cavity, sealed by the piston, can be filled with a gas to
-controlled pressure (see Figure 3). Through a piston the piston can move vertically
-a load. The total mass of the system, consisting of the piston, the piston and the load, is 1000 Kg.
+In a steel block, a cylindrical cavity has been drilled; a solid lead piston can move within this cavity. The cylindrical cavity, sealed by the piston, can be filled with a gas at controlled pressure (see Figure 3). Via a plunger, the piston can move a load vertically. The total mass of the system, which consists of the piston, the plunger, and the load, is 1000 kg.
 
-(a) If there is no friction between the piston and the cylinder wall, determine the
-presión $p$ del gas necesaria para mantener la carga en reposo (suponga que todo el sistema se
-is the external pressure of an atmosphere).
+a) In the case where there is no friction between the piston and the cylinder wall, determine the
+The $p$ pressure of the gas required to keep the load at rest (assume that the entire system is at an external pressure of one atmosphere).
 
-The temperature action of solids causes them to expand, causing them to
-Linear magnitudes change according to the law:
+Due to the effect of temperature, solid bodies undergo expansion, whereby linear quantities change according to the law:
 
 $$L(t) = L_0 (1 + \lambda t)$$
 
-where:
-• $L$ represents any linear dimension of the solid.
-• $L_0$ is the value of that dimension at $0\ ^\circ\text{C}$.
-• $t$ is the temperature expressed in degrees Celsius.
-• $\lambda$ is known as the coefficient of linear metal dilation.
+Where: • $L$ represents any linear dimension of the solid. • $L_0$ is the value of that dimension at $0\ ^\circ\text{C}$. • $t$ is the temperature expressed in degrees Celsius. • $\lambda$ is known as the linear expansion coefficient of the metal.
 
-At $20\ ^\circ\text{C}$ the cylinder and piston radius shall be equal to $R = 5$ cm, and the
-The height of the piston $h = 10$ cm.
+At a temperature of $20\ ^\circ\text{C}$, the radius of the cylinder and of the piston are equal to $R = 5$ cm, and the height of the piston is $h = 10$ cm.
 
 The operating temperature at which the system is located is $21\ ^\circ\text{C}$.
 
-(b) Calculate, at the working temperature ($t = 21\ ^\circ\text{C}$), the radius and volume of the lead piston, if
-The latter is outside the cylinder. Also calculate the radius of the cylindrical cavity within the
-a steel block at that temperature.
-(c) Calculate the dimensions of the piston (radius and height) inside the cylinder when the whole system is in place
-the working temperature. The steel block is therefore subject to the following conditions:
-The pressure of the piston is negligible, and the elastic deformation of the piston is at volume
-It's constant.
+b) Calculate, at the working temperature ($t = 21\ ^\circ\text{C}$), the radius and volume of the lead piston, if
+if the latter were outside the cylinder. Also calculate the radius of the cylindrical cavity within the steel block at that temperature.
+c) Calculate the dimensions of the piston (radius and height) inside the cylinder when the entire system is
+At the operating temperature. To this end, assume that the elastic deformation of the steel block under the piston pressure is negligible, and that the elastic deformation of the piston occurs at constant volume.
 
-(d) Calculate the pressure $P$ exerted by the cylinder on the piston at the working temperature. Have it in
-The pressure of the air at a given temperature is related to the deformation of the air at the temperature of the air.
-piston radius $\Delta R$, as follows:
+d) Calculate the pressure $P$ exerted by the cylinder on the piston at the operating temperature. Note
+It is considered that, at a given temperature, said pressure is related to the deformation undergone by the piston radius, $\Delta R$, according to:
 
 $$P = Y \frac{\Delta R}{R}$$
 
-where:
-• $Y$ is known as the Young module of the material, and
-• $R$ is the radius of the unwrought piston.
+where: • $Y$ is known as the Young's modulus of the material, and • $R$ is the radius of the undeformed piston.
 
-(e) Calculate the maximum possible value for the static friction force between the piston and the
-cylinder, at the working temperature.
+e) Calculate the maximum possible value of the static friction force between the piston and the
+Cylinder, at the operating temperature.
 
-(f) Taking into account the friction between the piston and the cylinder, determine the range of values for the
-pressure of the gas, within which the load is kept at rest at the working temperature.
+f) Taking into account the friction between the piston and the cylinder, determine the range of values for the gas pressure within which the load remains at rest at the operating temperature.
 
-(g) Assume now that the pressure of the gas is the maximum pressure that allows the load to be kept at
-I'm going to rest. Under these conditions the gas cavity is perfectly sealed and a
-volume equal to 1 liter. By keeping the whole system at a constant working temperature, how much
-can the bulk be moved upward, so that when it is released the load is rested?
-Consider that gas behaves like an ideal gas.
+g) Now suppose that the gas pressure is the maximum pressure that allows the load to be kept at rest. Under these conditions, the gas cavity is sealed perfectly, and a volume equal to 1 liter is enclosed. Keeping the entire system at a constant operating temperature, how far can the piston move upward so that, when released, the load comes to rest? Assume that the gas behaves as an ideal gas.
 
 Table of values that may be useful
 
-The coefficient of dilation
-acero $\lambda_\text{ac} = 1{,}4 \times 10^{-5}\ (^\circ\text{C})^{-1}$
-Lead $\lambda_\text{pb} = 2{,}9 \times 10^{-5}\ (^\circ\text{C})^{-1}$
+Coefficient of expansion: steel $\lambda_\text{ac} = 1{,}4 \times 10^{-5}\ (^\circ\text{C})^{-1}$, lead $\lambda_\text{pb} = 2{,}9 \times 10^{-5}\ (^\circ\text{C})^{-1}$
 
-Module of Young
-acero $Y_\text{ac} = 2{,}16 \times 10^{5}\ \text{N/mm}^2$
-Lead $Y_\text{pb} = 1{,}47 \times 10^{4}\ \text{N/mm}^2$
+Young's modulus: steel $Y_\text{ac} = 2{,}16 \times 10^{5}\ \text{N/mm}^2$, lead $Y_\text{pb} = 1{,}47 \times 10^{4}\ \text{N/mm}^2$
 
-Lead on steel friction coefficient
-estático $\mu_e = 0.95$
-dinámico $\mu_d = 0.85$
+Static $\mu_e = 0.95$ dynamic $\mu_d = 0.85$ coefficient of friction of lead on steel
 
-Acceleration of gravity
-$g = 9{,}8\ \text{m/s}^2$
+Acceleration due to gravity $g = 9{,}8\ \text{m/s}^2$
 
-Air pressure
-$P_a = 1{,}033\ \vec{\text{kg}}/\text{cm}^2 = 1033$ Hpa
+Atmospheric pressure $P_a = 1{,}033\ \vec{\text{kg}}/\text{cm}^2 = 1033$ hPa
 
 **Topic:** [[Elasticity & Materials]], [[Thermodynamics]], [[Newtonian Mechanics]]
 **Metodi:** [[Stress-Strain Analysis (metodo)|Stress-Strain Analysis]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -354,7 +288,7 @@ $P_a = 1{,}033\ \vec{\text{kg}}/\text{cm}^2 = 1033$ Hpa
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 1996 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/solenoid,object/resistor,object/wire,object/sphere"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 1996 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/solenoid,object/resistor,object/wire,object/sphere,topic/circuits,topic/electromagnetic-induction,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -524,160 +458,75 @@ Se solicita:
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 3: "Un apago"
+Problema 3: "Un blackout"
 
-In una piccola comunità di 40 famiglie che occupano case identiche, ogni famiglia ha un'unica famiglia.
-possiede esattamente gli stessi elettrodomestici dei suoi vicini. L'energia elettrica del quartiere è
-è fornito da una sola centrale che è costituita da un generatore. Questa è una fonte di corrente
-continua in serie con un solenoide di 600 spirale, 0,25 m di radio e una lunghezza totale di 3 m. El
-solenoide è costruito con un filo di un'alleazione di nichel di rame di 2,5 mm di raggio
-(resistenza: $\sigma = 7 \times 10^{-8}\ \Omega$ m, densità $\rho = 8\ \text{g/cm}^3$ e calore specifico $c = 0{,}109$ cal/g $^\circ$C). Va bene.
-dire che l'intero generatore è equivalente a una fonte in serie con una resistenza e un solenoide
-- Il suo numero è il massimo. La fonte di corrente continua è costruita in modo tale che la tensione
-resultante entre ella y la caída de potencial en la resistencia siempre es de 220 V ($V_{AB} = 220$ V,
-come mostrato in figura 4). Questo generatore dispone inoltre di un sistema di refrigerazione in grado di
-divertire una potenza di $1{,}663 \times 10^{6}$ W.
+In una piccola comunità composta da 40 famiglie che abitano in abitazioni identiche, ogni famiglia possiede esattamente gli stessi elettrodomestici dei propri vicini. L'energia elettrica del quartiere è fornita da un'unica centrale, la quale è costituita da un generatore. Questo è una sorgente di corrente continua in serie con un solenoide di 600 spire, con raggio di 0,25 m e lunghezza totale di 3 m. Il solenoide è realizzato con un filo di una lega di nichel e rame, avente raggio di 2,5 mm (resistività: $\sigma = 7 \times 10^{-8}\ \Omega$ m, densità $\rho = 8\ \text{g/cm}^3$ e calore specifico $c = 0{,}109$ cal/g $^\circ$C). Ciò significa che l'intero generatore è equivalente a una sorgente in serie con una resistenza e un solenoide ideale (senza resistenza). La sorgente di corrente continua è realizzata in modo tale che la tensione risultante tra essa e la caduta di potenziale sulla resistenza sia sempre di 220 V ($V_{AB} = 220$ V, come mostrato nella figura 4). Questo generatore possiede inoltre un sistema di raffreddamento in grado di dissipare una potenza di $1{,}663 \times 10^{6}$ W.
 
-Il seguente è un elenco degli strumenti elettrici presenti in ogni abitazione e nei rispettivi
-caratteristiche:
+Di seguito è riportato un elenco degli apparecchi elettrici presenti in ciascun alloggio e delle loro rispettive caratteristiche:
 
-Apparecchio
-Consumo (a 220 V)
-Voltaggio MIN/MAX
-1 gelateria
-10 bulbi di luce
-1 lavandino
-1 lavagna
-1 TV
-400 W
-100 W (c/u)
-1500 W
-900 W
-70 W
-210 – 250 V
-210 – 250 V
-210 – 250 V
-210 – 280 V
-210 – 230 V
+APPARECCHIATURA DI CONSUMO (a 220 V) TENSIONE MIN/MAX 1 frigorifero 10 lampadine 1 lavastoviglie 1 ferro da stiro 1 TV 400 W 100 W (ciascuna) 1500 W 900 W 70 W 210 – 250 V 210 – 250 V 210 – 250 V 210 – 280 V 210 – 230 V
 
-I valori di consumo corrispondono alla potenza che ogni apparecchio
-richiede quando si opera a una volta di 220 V; la colonna VOLTAGE
-MIX/MAX corrisponde al range di tensioni per cui ogni apparecchio
-- Potrebbe funzionare.
+I valori del consumo corrispondono alla potenza richiesta da ciascun apparecchio quando funziona a una tensione di 220 V; la colonna TENSIONE MIX/MAX indica l'intervallo di tensioni entro cui ciascun apparecchio può funzionare.
 
-a) Supponendo che tutti gli elettrodomestici abbiano un comportamento totalmente resistente
-disegna:
-• un diagramma equivalente alla rete elettrica, per ogni casa;
-• Un diagramma che rappresenta la rete elettrica della comunità, compresa la centrale elettrica.
+a) Supponendo che tutti gli elettrodomestici abbiano un comportamento puramente resistivo
+Disegni: • Un diagramma equivalente alla rete elettrica, corrispondente a ciascuna casa; • Un diagramma che rappresenti la rete elettrica della comunità, includendo il generatore.
 
-b) Calcolare il corrente che il generatore fornisce mentre tutti gli artefatti elettrici
-funzionano in tutte le 40 case.
-c) Quanto tempo decorrerebbe prima che la temperatura del generatore sia salita a $40\ ^\circ\text{C}$?
+b) Calcoli la corrente fornita dal generatore mentre tutti gli apparecchi elettrici
+Funzionano nelle 40 case.
+c) Quanto tempo trascorrerà prima che la temperatura nel generatore sia aumentata di $40\ ^\circ\text{C}$?
 
-Un certo giorno tutti i vicini hanno deciso di scaricare le chiavi di casa proprio a
-alle 21:15, quando tutti gli apparecchi erano in funzione. Tuttavia la famiglia Lopez si è
-dimenticato il suo accordo e all'ora prevista hanno continuato a svolgere i loro compiti abituali. Altri
-I vicini hanno tagliato l'energia elettrica nelle loro case, con differenze di pochi secondi tra di loro,
-l'ora stabilita.
+Un certo giorno, tutti i vicini concordarono di abbassare gli interruttori delle loro case esattamente alle 21:15, quando tutti gli apparecchi erano in funzione. Tuttavia, la famiglia López dimenticò l'accordo e, all'ora stabilita, continuò a svolgere le proprie attività abituali. Gli altri vicini interruppero l'alimentazione elettrica delle proprie case, con differenze di pochi secondi tra loro, all'ora prestabilita.
 
-D) I López hanno bruciato solo il TV. È stato allora che Don Lopez, per spiegare
-La corrente è diminuita linealmente, in circa
-15 s, dal valore calcolato al punto b al valore corrispondente al corrente che
-circolava per l'impianto elettrico della sua casa. Calcolava quindi la tensione a cui
-I loro apparecchi erano collegati mentre la corrente cadeva. Confrontando i risultati
-con le specifiche dei dispositivi, non è riuscito a spiegare cosa è successo. Ripeta questi calcoli.
+d) Ai López è andato a fuoco solo il televisore. Fu allora che Don López, per spiegare la cosa
+Ciò che era accaduto ai suoi figli, suppose che la corrente fosse diminuita linearmente, in circa 15 s, dal valore calcolato nel punto b fino al valore corrispondente alla corrente che circolava nell'impianto elettrico della sua stessa casa. Calcolò allora la tensione a cui i suoi apparecchi erano collegati mentre la corrente calava. Confrontando i propri risultati con le specifiche degli apparecchi, non riuscì a spiegare quanto era accaduto. Ripeta questi calcoli.
 
-NOTA: Se si verifica in un intervallo $\Delta t$ una variazione $\Delta i$ del corrente circolante attraverso il
-Solenoide, si aggiunge (in valore e segno) nel circuito della rete elettrica una forza
-di cui $\varepsilon = -4\pi 10^{-9}\, S\, \dfrac{N^2 \Delta i}{L \Delta t}$, dove $S$ è la sezione trasversale del
-Solenoide; $N$ e $L$ sono il numero di giri e la lunghezza totale del stesso. Utilizzando cm e s
-in un'unità di lunghezza e di tempo rispettivamente $\varepsilon$ si ottiene in volti.
+NOTA: Quando in un intervallo $\Delta t$ si verifica una variazione $\Delta i$ della corrente che circola nel solenoide, nel circuito della rete elettrica viene aggiunta (in valore e segno) una forza elettromotrice data da $\varepsilon = -4\pi 10^{-9}\, S\, \dfrac{N^2 \Delta i}{L \Delta t}$, dove $S$ è la sezione trasversale del solenoide; $N$ e $L$ sono il numero di spire e la lunghezza totale dello stesso. Utilizzando cm e s come unità di lunghezza e di tempo rispettivamente, $\varepsilon$ risulta in volt.
 
-e) Successivamente ha ottenuto presso la centrale una copia del grafico di registrazione del corrente
-che circolava sulla rete durante l'interruzione (come mostrato in figura 5). Con
-Questa informazione ha fatto calcoli che gli hanno permesso di capire cosa è successo. Potrebbe lei?
-Mi spieghi perché la TV della famiglia Lopez è stata bruciata? Giustifica la tua risposta con nuovi
-Calcoli.
+e) Successivamente, presso la centrale elettrica, ottenne una copia del registro grafico della corrente.
+che circolava sulla rete, mentre si verificava il blackout (mostrato nella figura 5). Con queste informazioni effettuò dei calcoli che gli permisero di capire ciò che era accaduto. Potrebbe spiegare perché si è bruciato il televisore della famiglia López? Giustifichi la sua risposta con nuovi calcoli.
 
-La figura 6 è una ripetizione della figura 5 con una scala di tempi ampliata.
+La figura 6 è una ripetizione della figura 5 con una scala temporale ampliata.
 
-Sfruttando la figura 6 si può, qualitativamente, rilevare la variazione di tensione nelle reti fornite.
-i terminali del generatore in funzione del tempo.
+Utilizzando la figura 6 grafica, qualitativamente, nella griglia fornita, rappresentare la variazione della tensione ai morsetti del generatore in funzione del tempo.
 
-Prova sperimentale.
+PROVA SPERIMENTALE.
 
-Forza di rottura viscosa nei fluidi
+Forza di attrito viscoso nei fluidi
 
 1. Introduzione:
 
-La forza di ruggine viscosa su una sfera di radio $r$ che si muove nel seno di un fluido
-di densità $\delta$ è:
-$$F = 6 \pi r \eta v \quad (1)$$
+La forza di attrito viscoso agente su una sfera di raggio $r$ che si muove all'interno di un fluido di densità $\delta$ è: $$F = 6 \pi r \eta v \quad (1)$$
 
-dove $v$ è la velocità della sfera e $\eta$ è il coefficiente di viscosità dinamica del fluido. La
-Equità (1) è valida quando $2r v \delta / \eta \ll 1$. D'altra parte, una particella che si muove nel seno
-Il fluido sotto l'azione della forza di gravità raggiunge un regime stazionario in cui il suo
-La velocità è costante. Tale velocità è nota come velocità terminale. Possiamo
-definire anche un parametro di interesse chiamato viscosità cinematica, $\gamma = \eta/\delta$.
+dove $v$ è la velocità della sfera e $\eta$ è il coefficiente di viscosità dinamica del fluido. L'equazione (1) è valida quando $2r v \delta / \eta \ll 1$. D'altra parte, una particella che si muove all'interno del fluido sotto l'azione della forza di gravità raggiunge uno stato stazionario in cui la sua velocità è costante. Tale velocità è nota con il nome di velocità terminale. Possiamo definire anche un parametro di interesse chiamato viscosità cinematica, $\gamma = \eta/\delta$.
 
-In questo esperimento si propone di misurare la viscosità kinematica relativa di un copolímero
-(liquido giallo) rispetto a quello della glicerina (liquido trasparente). Inoltre, si determina la
-la velocità terminale delle sfere di acciaio con i loro raggi.
+In questo esperimento ci proponiamo di misurare la viscosità cinematica relativa di un copolimero (liquido giallastro) rispetto a quella della glicerina (liquido trasparente). Inoltre, si determinerà la dipendenza della velocità terminale delle sfere d'acciaio dai loro raggi.
 
-2. Lista dei materiali:
+2. Elenco dei materiali:
 
-• Prova di acrilico con supporto metallico e aghia ipodermica con due liquidi.
-• Imame.
-• (8) sfere di acciaio di radii di 1,00, 1,50, 2,00, 3,00, 3.25, 3,50, 3,75 e 4,00 mm.
-• Pinza metallica.
-• Squadra.
-• Cronometro.
-• Settile di legno.
-• fogli di carta bianca e di millimetro.
+• Provetta in acrilico con supporto metallico e ago ipodermico con due liquidi. • Magnete. • (8) Sfere d'acciaio con raggio di 1,00, 1,50, 2,00, 3,00, 3,25, 3,50, 3,75 e 4,00 mm. • Pinza metallica. • Squadra. • Cronometro. • Asta di legno. • Fogli di carta bianca e millimetrata.
 
 3. Procedura sperimentale
 
-(i) Determinazione della viscosità cinematica relativa di un copolímero rispetto a quella di un copolímero
-Glicerina.
+i) Determinazione della viscosità cinematica relativa di un copolimero rispetto a quella della glicerina.
 
-All'interno della prova del suo equipaggiamento esperimentare ci sono due liquidi di densità diverse e diverse.
-viscosità. Per l' aghi ipodermici che la prova possiede assemblati , e con l' aiuto della siringa
-- Proviene, tu. può introdurre bolle d'aria all'interno della glicerina. Per questo, prima di connetterlo
-la siringa alla ago, togliere il tampone fino a caricarlo con $0.03\ \text{cm}^3$ di aria. Poi collegalo alla
-con un rapido movimento dell'imbolo verso l'interno. riuscirà a formare la bolla d'aria
-Desiderata.
+All'interno della provetta del Suo equipaggiamento sperimentale ci sono due liquidi con densità e viscosità diverse. Attraverso l'ago ipodermico montato sulla provetta, e con l'ausilio della siringa fornita, Lei potrà introdurre bolle d'aria all'interno della glicerina. A tal fine, prima di collegare la siringa all'ago, tiri indietro il pistone finché la siringa non sarà riempita con $0.03\ \text{cm}^3$ di aria. Poi la colleghi all'ago e, con un rapido movimento del pistone verso l'interno, riuscirà a formare la bolla d'aria desiderata.
 
-Misura il tempo impiegato dalla bolla per transitare lo spazio tra i due segni fatti sulla
-la prova nella regione della glicerina e tra i due marchi nella regione del copolymer. Ud. potrà
-determinare la velocità terminale delle bolle in entrambi i liquidi.
-Usando la seconda legge di Newton, si ottiene la viscosità kinematica relativa, $\tau$, come il
-il coefficiente tra la velocità terminale $v_g$ (in glicerina) e la velocità terminale $v_c$ (in copolymer):
-$$\tau = \frac{\gamma_c}{\gamma_g} = \frac{v_g}{v_c}$$
+Misuri il tempo che la bolla impiega a percorrere lo spazio tra le due marcature fatte sul provetta nella regione della glicerina e tra le due marcature nella regione del co-polimero. In questo modo potrà determinare la velocità terminale delle bolle in entrambi i liquidi. Utilizzando la seconda legge di Newton, si ottiene la viscosità cinematica relativa, $\tau$, come il quoziente tra la velocità terminale $v_g$ (nella glicerina) e la velocità terminale $v_c$ (nel copolimero): $$\tau = \frac{\gamma_c}{\gamma_g} = \frac{v_g}{v_c}$$
 
-È necessario:
+Se richiesto:
 
-- **A.** Determinare $\tau$ con il suo errore secondo la procedura indicata sopra.
-- **B.** Descrivere in dettaglio il metodo utilizzato per ottenere gli errori.
+- **A.** Determinare $\tau$ con il suo errore secondo la procedura indicata in precedenza.
+- **B.** Descrivere dettagliatamente il metodo utilizzato per l'ottenimento degli errori.
 
-Nota: Tieni presente che non è necessario aspettare che le bolle raggiungano la superficie superiore
-(in contatto con l'aria) per rilasciare un'altra bolla. Questo ti permetterà di risparmiare tempo.
+Nota: tenga presente che non è necessario aspettare che le bolle raggiungano la superficie superiore (a contatto con l'aria) per rilasciare un'altra bolla. Ciò le permetterà di risparmiare tempo.
 
-(ii) Determinazione della dipendenza dalla velocità terminale di sfere di acciaio che si muovono in
-un fluido, con il suo raggio.
+ii) Determinazione della dipendenza della velocità terminale di sfere d'acciaio che si muovono in un fluido dal raggio delle stesse.
 
-Con la pinza fornita, inserire la sfera di più grande diametro nel supporto metallico che possiede la
-prova nella sua parte superiore. Notate che non ci sono bolle d'aria attaccate alla sfera. Una volta
-Questo è stato verificato, guida, con l'aiuto del bastone di legno della sua attrezzatura, la sfera fino al
-il buco centrale del supporto. Lasciatela cadere in quel buco. Misura il tempo che la sfera dura
-percorrere l'intervallo indicato sullo stampo nella zona del liquido giallo.
+Con la pinza fornita, posizionare la sfera di diametro maggiore sul supporto metallico che la provetta presenta nella parte superiore. Verificare che non vi siano bolle d'aria adese alla sfera. Una volta accertato ciò, guidare, con l'aiuto dell'asta di legno inclusa nel proprio equipaggiamento, la sfera fino all'apertura centrale del supporto. Lasciarla cadere attraverso tale apertura. Misurare il tempo che la sfera impiega a percorrere l'intervallo indicato sulla propria provetta nella zona del liquido giallastro.
 
-Una volta determinato il tempo di caduta, estra la sfera della prova con l'aiuto del magnete. Ud.
-può recuperare dalla parte inferiore del campione la sfera di acciaio, quante volte ritenga necessario.
-Questo ti permetterà di fare statistiche con le tue misurazioni. Misura i tempi di
-caduta per le altre sfere, seguendo quelle di più diametro, ripetendo la procedura
-indicato sopra.
+Una volta determinato il tempo di caduta, estragga la sfera dalla provetta con l'aiuto del magnete. Potrà recuperare dal fondo della provetta la sfera d'acciaio quante volte riterrà necessario. Ciò le permetterà di effettuare analisi statistiche sulle sue misurazioni. Effettui la misurazione dei tempi di caduta per le restanti sfere, proseguendo con quelle di diametro maggiore, ripetendo la procedura indicata sopra.
 
-È richiesta:
+Se si richiede:
 
 **Topic:** [[Circuits]], [[Electromagnetic Induction]], [[Fluid Mechanics]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -689,99 +538,76 @@ indicato sopra.
 
 Problem 3: "A Blackout"
 
-In a small community made up of 40 families that occupy identical homes, each family owns exactly the same household appliances as their neighbors. The electrical energy for the neighborhood is provided by a single power plant which consists of a generator. This is a direct current source in series with a solenoid of 600 turns, 0.25 m radius and a total length of 3 m. The solenoid is built with a wire made of a nickel-copper alloy of 2.5 mm radius (resistivity: $\sigma = 7 \times 10^{-8}\ \Omega$ m, density $\rho = 8\ \text{g/cm}^3$ and specific heat $c = 0{,}109$ cal/g $^\circ$C). That is to say, the entire generator is equivalent to a source in series with a resistor and an ideal solenoid (without resistance). The direct current source is built in such a way that the resulting voltage between it and the potential drop across the resistor is always 220 V ($V_{AB} = 220$ V, as shown in figure 4). This generator also has a cooling system capable of dissipating a power of $1{,}663 \times 10^{6}$ W.
+In a small community made up of 40 families living in identical houses, each family has exactly the same household appliances as its neighbors. The neighborhood's electricity is supplied by a single power plant consisting of a generator. This generator is a DC source connected in series with a solenoid having 600 turns, a radius of 0.25 m, and a total length of 3 m. The solenoid is made of wire of a nickel-copper alloy with a radius of 2.5 mm (resistivity: $\sigma = 7 \times 10^{-8}\ \Omega$ m, density $\rho = 8\ \text{g/cm}^3$, and specific heat $c = 0{,}109$ cal/g $^\circ$C). That is to say, the entire generator is equivalent to a source connected in series with a resistor and an ideal solenoid (with no resistance). The DC source is constructed such that the resulting voltage between it and the potential drop across the resistor is always 220 V ($V_{AB} = 220$ V, as shown in Figure 4). This generator also has a cooling system capable of dissipating a power of $1{,}663 \times 10^{6}$ W.
 
-The following is a list of the electrical appliances that exist in each home and their respective characteristics:
+The following is a list of the electrical appliances present in each household and their respective characteristics:
 
-APPLIANCE
-CONSUMPTION (at 220V)
-MIN/MAX VOLTAGE
-1 refrigerator
-10 light bulbs
-1 dishwasher
-1 iron
-1 TV
-400 W
-100 W (each)
-1500 W
-900 W
-70 W
-210 – 250 V
-210 – 250 V
-210 – 250 V
-210 – 280 V
-210 – 230 V
+APPLIANCE POWER CONSUMPTION (at 220 V) MIN/MAX VOLTAGE 1 refrigerator 10 light bulbs 1 dishwasher 1 iron 1 TV 400 W 100 W (each) 1500 W 900 W 70 W 210 – 250 V 210 – 250 V 210 – 250 V 210 – 280 V 210 – 230 V
 
-The consumption values correspond to the power that each appliance requires when operating at a voltage of 220 V; the VOLTAGE
-MIX/MAX column corresponds to the range of voltages at which each appliance can operate.
+The consumption values correspond to the power required by each appliance when operating at a voltage of 220 V; the VOLTAJE MIX/MAX column indicates the voltage range within which each appliance can operate.
 
-a) Assuming that all household appliances have a totally resistive behavior, draw:
-• A diagram equivalent to the electrical network, corresponding to each house;
-• A diagram representing the community's electrical network including the generator.
+a) Assuming that all electrical appliances exhibit purely resistive behavior
+Draw: • A diagram equivalent to the electrical network, corresponding to each house; • A diagram representing the community's electrical network, including the generator.
 
-b) Calculate the current delivered by the generator while all electrical appliances are operating in the 40 houses.
-c) How much time will pass until the temperature in the generator has risen by $40\ ^\circ\text{C}$?
+b) Calculate the current delivered by the generator while all electrical appliances
+They work in all 40 houses.
+c) How much time will elapse until the temperature in the generator has risen by $40\ ^\circ\text{C}$?
 
-One certain day all the neighbors agreed to turn down the switch keys of their houses at exactly 21:15 hs, when all the appliances were operating. However, the López family forgot the agreement and at the scheduled time they continued carrying out their usual tasks. The other neighbors cut off the electrical power in their houses, with differences of a few seconds between them, at the prearranged time.
+One particular day, all the neighbors agreed to turn down the switches in their homes at exactly 9:15 p.m., when all the appliances were running. However, the López family forgot about the agreement, and at the scheduled time they went on with their usual tasks. The other neighbors cut the electricity to their homes at the agreed time, with differences of only a few seconds between them.
 
-d) Only the López family's T.V. burned out. It was then that Don López, in order to explain what had happened to his children, assumed that the current decreased linearly, in approximately
-15 s, from the value calculated in point b to the value corresponding to the current that was flowing through his own house's electrical installation. He then calculated the voltage to which his appliances were connected while the current was falling. Comparing his results with the specifications of the appliances, he was unable to explain what had happened. Repeat these calculations.
+d) Only the TV was burned out for the Lópezs. It was then that Don López, in order to explain the
+What had happened to their children led them to assume that the current decreased linearly, over approximately 15 s, from the value calculated at point b to the value corresponding to the current flowing through their own house's electrical installation. They then calculated the voltage to which their appliances were connected while the current was falling. Comparing their results with the appliances' specifications, they were unable to explain what had happened. Repeat these calculations.
 
-NOTE: When a variation $\Delta i$ of the current flowing through the solenoid occurs in an interval $\Delta t$, an electromotive force given by $\varepsilon = -4\pi 10^{-9}\, S\, \dfrac{N^2 \Delta i}{L \Delta t}$ is added (in value and sign) to the electrical grid circuit, where $S$ is the cross-sectional area of the solenoid; $N$ and $L$ are the number of turns and the total length of the same. Using cm and s as units of length and time respectively, $\varepsilon$ results in volts.
+NOTE: When a variation $\Delta i$ of the current flowing through the solenoid occurs within an interval $\Delta t$, an electromotive force given by $\varepsilon = -4\pi 10^{-9}\, S\, \dfrac{N^2 \Delta i}{L \Delta t}$ is added (in magnitude and sign) to the electrical network circuit, where $S$ is the cross-sectional area of the solenoid; $N$ and $L$ are the number of turns and the total length of the solenoid, respectively. Using cm and s as the units of length and time, respectively, $\varepsilon$ results in volts.
 
-e) Subsequently he obtained at the power plant a copy of the graphical record of the current flowing through the grid, while the blackout was occurring (shown in figure 5). With this information he performed calculations that allowed him to understand what had happened. Could you explain why the López family's TV burned out? Justify your answer with new calculations.
+e) Subsequently, at the power plant, they obtained a copy of the graphical record of the current.
+which was circulating over the network while the power outage was occurring (as shown in Figure 5). Using this information, they performed calculations that enabled them to understand what had happened. Could you explain why the López family's TV burned out? Justify your answer with new calculations.
 
-Figure 6 is a repetition of figure 5 with an expanded time scale.
+Figure 6 is a repetition of Figure 5 with an enlarged time scale.
 
-Using figure 6, plot qualitatively, on the provided grid, the variation of the voltage at the terminals of the generator as a function of time.
+Using Figure 6, qualitatively plot, on the provided grid, the variation of the voltage across the generator terminals as a function of time.
 
 EXPERIMENTAL TEST.
 
-Viscous Friction Force in Fluids
+Viscous Frictional Force in Fluids
 
 1. Introduction:
 
-The viscous friction force on a sphere of radius $r$ moving within a fluid of density $\delta$ is:
-$$F = 6 \pi r \eta v \quad (1)$$
+The viscous frictional force on a sphere of radius $r$ moving within a fluid of density $\delta$ is: $$F = 6 \pi r \eta v \quad (1)$$
 
-where $v$ is the velocity of the sphere and $\eta$ is the dynamic viscosity coefficient of the fluid. Equation (1) is valid when $2r v \delta / \eta \ll 1$. On the other hand, a particle moving within the fluid under the action of the force of gravity reaches a steady regime in which its velocity is constant. This velocity is known as the terminal velocity. We can also define a parameter of interest called kinematic viscosity, $\gamma = \eta/\delta$.
+where $v$ is the velocity of the sphere and $\eta$ is the dynamic viscosity coefficient of the fluid. Equation (1) is valid when $2r v \delta / \eta \ll 1$. On the other hand, a particle moving within the fluid under the action of gravitational force reaches a steady state in which its velocity is constant. This velocity is known as the terminal velocity. We can also define a parameter of interest called kinematic viscosity, $\gamma = \eta/\delta$.
 
-In this experiment we intend to measure the relative kinematic viscosity of a copolymer (yellowish liquid) with respect to that of glycerin (transparent liquid). In addition, the dependence of the terminal velocity of steel spheres on their radii will be determined.
+In this experiment, we aim to measure the relative kinematic viscosity of a copolymer (a yellowish liquid) relative to that of glycerin (a transparent liquid). In addition, the dependence of the terminal velocity of steel spheres on their radii will be determined.
 
-2. List of Materials:
+2. Bill of Materials:
 
-• Acrylic graduated cylinder with metal support and hypodermic needle with two liquids.
-• Magnet.
-• (8) Steel spheres of 1.00, 1.50, 2.00, 3.00, 3.25, 3.50, 3.75 and 4.00 mm radius.
-• Metal clamp.
-• Set square.
-• Stopwatch.
-• Wooden rod.
-• Sheets of white and graph paper.
+• Acrylic test specimen with metal support and hypodermic needle containing two liquids. • Magnet. • (8) Steel spheres with radii of 1.00, 1.50, 2.00, 3.00, 3.25, 3.50, 3.75, and 4.00 mm. • Metal clamp. • Set square. • Stopwatch. • Wooden rod. • Sheets of white paper and graph paper.
 
 3. Experimental Procedure
 
-i) Determination of the relative kinematic viscosity of a copolymer with respect to that of glycerin.
+i) Determination of the relative kinematic viscosity of a copolymer relative to that of glycerin.
 
-Inside the test tube of your experimental equipment there are two liquids of different densities and different viscosities. Through the hypodermic needle that the test tube has assembled, and with the help of the provided syringe, you will be able to introduce air bubbles into the glycerin. To do this, before connecting the syringe to the needle, withdraw the plunger until it is loaded with $0.03\ \text{cm}^3$ of air. Then connect it to the needle and with a quick inward movement of the plunger you will manage to form the desired air bubble.
+Inside the test specimen of your experimental setup, there are two liquids with different densities and different viscosities. Through the hypodermic needle assembled on the test specimen, and with the aid of the syringe provided, you will be able to introduce air bubbles into the glycerin. To do this, before connecting the syringe to the needle, pull back the plunger until the syringe is filled with $0.03\ \text{cm}^3$ of air. Then connect it to the needle and, with a quick inward movement of the plunger, you will manage to form the desired air bubble.
 
-Measure the time the bubble takes to travel the space between the two marks made on the test tube in the glycerin region and between the two marks in the copolymer region. You will thus be able to determine the terminal velocity of the bubbles in both liquids.
-Using Newton's second law, the relative kinematic viscosity, $\tau$, is obtained as the ratio between the terminal velocity $v_g$ (in glycerin) and the terminal velocity $v_c$ (in the copolymer):
-$$\tau = \frac{\gamma_c}{\gamma_g} = \frac{v_g}{v_c}$$
+Measure the time it takes for the bubble to travel the distance between the two marks made on the test specimen in the glycerol region and between the two marks in the copolymer region. In this way, you will be able to determine the terminal velocity of the bubbles in both liquids. Using Newton's second law, the relative kinematic viscosity, $\tau$, is obtained as the quotient of the terminal velocity $v_g$ (in glycerol) and the terminal velocity $v_c$ (in the copolymer): $$\tau = \frac{\gamma_c}{\gamma_g} = \frac{v_g}{v_c}$$
 
-The following is required:
+Required:
 
-- **A.** Determine $\tau$ with its error according to the procedure indicated above.
-- **B.** Describe in detail the method used in obtaining the errors.
+- **A.** Determine $\tau$ along with its error according to the procedure indicated above.
+- **B.** Describe in detail the method used to obtain errors.
 
-Note: Keep in mind that it is not necessary to wait for the bubbles to reach the upper surface (in contact with the air) to release another bubble. This will allow you to save time.
+Note: Keep in mind that you don't need to wait for the bubbles to reach the top surface (in contact with air) in order to release another bubble. This will allow you to save time.
 
-ii) Determination of the dependence of the terminal velocity of steel spheres moving in a fluid, with their radius.
+ii) Determination of the dependence of the terminal velocity of steel spheres moving in a fluid on their radius.
 
-Using the provided tongs, place the sphere with the largest diameter on the metal support that the graduated cylinder has at its top. Observe that there are no air bubbles adhering to the sphere. Once this has been verified, guide the sphere, with the help of the wooden rod from your equipment, to the central hole of the support. Let it fall through that hole. Measure the time it takes the sphere to travel the interval indicated on your graduated cylinder in the region of the yellowish liquid.
+Using the provided pliers, place the sphere with the largest diameter on the metal support located at the top of the test specimen. Make sure no air bubbles are attached to the sphere. Once this has been verified, using the wooden rod from your equipment, guide the sphere into the central hole of the support. Let it fall through that hole. Measure the time it takes for the sphere to travel the distance indicated on your test specimen in the area of the yellowish liquid.
 
-Once the fall time has been determined, remove the sphere from the graduated cylinder with the help of the magnet. You
-will be able to retrieve the steel sphere from the bottom of the graduated cylinder as many times as you consider necessary.
-This will allow you to perform statistics with your measurements. Carry out the measurement of the fall times for the remaining spheres, continuing with those of larger diameter, repeating the procedure indicated above.
+Once the fall time has been determined, remove the sphere from the test specimen using the magnet. You will be able to retrieve the steel sphere from the bottom of the test specimen as many times as you deem necessary. This will allow you to perform statistical analysis on your measurements. Measure the fall times for the remaining spheres, continuing with the ones of largest diameter, and repeat the procedure indicated above.
 
-The following is requested:
+Requested:
+
+**Topic:** [[Circuits]], [[Electromagnetic Induction]], [[Fluid Mechanics]]
+**Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]]
+**Objects:** [[Solenoid (object)|Solenoid]], [[Resistor (object)|Resistor]], [[Wire (object)|Wire]], [[Sphere (object)|Sphere]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1UZ2TZGXw5CCZZXg9O2smDDJcERQkNOtZ/view)

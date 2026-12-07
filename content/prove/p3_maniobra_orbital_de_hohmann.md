@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2025 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/satellite,object/planet"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2025 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/satellite,object/planet,topic/gravitation,topic/astrophysics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -83,59 +83,53 @@ Determine el tiempo $t_{PA}$ que emplea el satélite en la órbita de transferen
 
 <div class="qlang-split" data-lang="it"></div>
 
-**P3. Manipolazione orbitale di Hohmann**
+**P3. Manovra orbitale di Hohmann**
 
-Una caratteristica delle manovre orbitali sono le alterazioni rapide o lente che si applicano alla velocità orbitale. I principi di conservazione della meccanica indicano che basta applicare un singolo brusco cambio, $\Delta v$ (un impulso del motore), per cambiare i parametri dell'orbita. In particolare, un modo efficiente per aumentare l'altezza di un'orbita consiste nell'aumentare notevolmente la velocità tangenziale del satellite.
+Una caratteristica delle manovre orbitali è costituita dalle alterazioni rapide o lente che vengono applicate alla velocità orbitale. I principi di conservazione della meccanica indicano che basta applicare un'unica variazione brusca, $\Delta v$ (una spinta del motore), per modificare i parametri dell'orbita. In particolare, un modo efficiente per aumentare l'altitudine di un'orbita consiste nell'aumentare bruscamente la velocità tangenziale del satellite.
 
-In questo problema viene analizzata la manovra orbitale di Hohmann che consente di spostare un satellite da un'orbita circolare a bassa altezza intorno alla terra LEO (*Low Earth Orbit*) ad un'orbita equatoriale geoestazionaria GEO (*Geosynchronous Equatorial Orbit*). Questo è ottenuto con due impulsi bruschi nella velocità del satellite.
+In questo problema si analizza la manovra orbitale di Hohmann che consente di spostare un satellite da un'orbita circolare a bassa quota attorno alla Terra, LEO (*Low Earth Orbit*), a un'orbita equatoriale geostazionaria GEO (*Geosynchronous Equatorial Orbit*). Ciò si ottiene mediante due impulsi bruschi sulla velocità del satellite.
 
-Prendiamo in considerazione prima due orbite ecuatoriali circolari diverse da un satellite, la prima a bassa altitudine, che chiameremo LEO$_1$, e la seconda in un'orbita ecuatoriale geoestazionaria, che chiameremo GEO$_3$.
+Consideriamo innanzitutto due orbite equatoriali circolari diverse di un satellite: la prima a bassa altitudine, che chiameremo LEO$_1$, e la seconda in un'orbita equatoriale geostazionaria, che chiameremo GEO$_3$.
 
-**a)** Considera prima che l'orbita LEO$_1$ sia ad un'altezza $z_1$ sulla superficie terrestre. Scrivi (sopra $G$, $M_\oplus$, $m$ e il raggio di orbita $r_1$) le espressioni della velocità del satellite $v_1$, il suo periodo $T_1$, la sua energia totale $E_1$ e il suo momento angolare rispetto alla Terra $L_1$.
+**a)** Si consideri innanzitutto che l'orbita LEO$_1$ si trova a un'altezza $z_1$ sopra la superficie terrestre. Si scrivano (in funzione di $G$, $M_\oplus$, $m$ e del raggio dell'orbita $r_1$) le espressioni della velocità del satellite $v_1$, del suo periodo $T_1$, della sua energia totale $E_1$ e del suo momento angolare rispetto alla Terra $L_1$.
 
-**b)** Considera ora il satellite in orbita geostationaria GEO$_3$. Scrivi (in funzione di $G$, $M_\oplus$, $m$ e della durata del giorno terrestre $T_\oplus$) le espressioni della sua velocità $v_3$, radio $r_3$, energia totale $E_3$ e momento angolare rispetto alla Terra $L_3$.
+**b)** Si consideri ora il satellite sull'orbita geostazionaria GEO$_3$. Si scrivano (in funzione di $G$, $M_\oplus$, $m$ e della durata del giorno terrestre $T_\oplus$) le espressioni della sua velocità $v_3$, del suo raggio $r_3$, della sua energia totale $E_3$ e del suo momento angolare rispetto alla Terra $L_3$.
 
-In seguito, si studierà la manovra di Hohmann che consente al satellite di passare dall'orbita circolare iniziale LEO$_1$ alla circolazione finale GEO$_3$ viaggiando attraverso la cosiddetta **orbita di trasferimento**.
+Successivamente, studieremo la manovra di Hohmann che consente al satellite di passare dall'orbita circolare iniziale LEO$_1$ a quella circolare finale GEO$_3$, viaggiando lungo la cosiddetta **orbita di trasferimento**.
 
-La manovra orbitale di Hohmann permette di spostare un satellite dall'orbita circolare $\textcircled{1}$ di altezza $z_1$ sulla superficie terrestre ad un'altra circolare $\textcircled{3}$ di altezza $z_3$ mediante due bruschi spinti applicati ai punti $P$ e $A$. La via elliptica intermedia $\textcircled{2}$, per la quale il satellite deve viaggiare, avrà il suo perigeo $P$ a una distanza $r_1$ e il suo apio $A$ a una distanza $r_3$ dal centro della Terra.
+La manovra orbitale di Hohmann riesce a spostare un satellite dall'orbita circolare $\textcircled{1}$, a un'altitudine $z_1$ sopra la superficie della Terra, a un'altra orbita circolare $\textcircled{3}$, a un'altitudine $z_3$, mediante due impulsi bruschi applicati nei punti $P$ e $A$. La traiettoria ellittica intermedia $\textcircled{2}$, lungo la quale il satellite dovrà viaggiare, avrà il perigeo $P$ a una distanza $r_1$ e l'apogeo $A$ a una distanza $r_3$ dal centro della Terra.
 
-In sintesi, la manovra richiede che $r_P = r_1$ e $r_A = r_3$, essendo $r_P$ e $r_A$ i raggi di perigeo e apoggio dell'orbita elliptica di trasferimento $\textcircled{2}$, il cui foco sarà al centro della Terra.
+In sintesi, la manovra richiede che $r_P = r_1$ e $r_A = r_3$, essendo $r_P$ e $r_A$ i raggi del perigeo e dell'apogeo dell'orbita ellittica di trasferimento $\textcircled{2}$, il cui fuoco sarà nel centro della Terra.
 
-Ricordate che in ogni tracciato del satellite non si conserva solo l'energia totale. Quando si muove a causa di una forza centrale si conserva anche il suo momento angolare.
+Ricordi che, in ciascuna traiettoria del satellite, non si conserva solo l'energia totale. Quando il satellite si muove a causa di una forza centrale, si conserva anche il suo momento angolare.
 
-**c)** Determina l'energia totale $E$ e il momento angolare $L$ del satellite, nonché le sue velocità $v_P$ e $v_A$ nei punti $P$ e $A$ nell'orbita elliptica di trasferimento $\textcircled{2}$. Scrivi i tuoi risultati in termini di $G$, $M_\oplus$, $m$, $r_P$ e $r_A$ solo.
+**c)** Determinare l'energia totale $E$ e il momento angolare $L$ del satellite, nonché le sue velocità $v_P$ e $v_A$ nei punti $P$ e $A$ sull'orbita ellittica di trasferimento $\textcircled{2}$. Scrivere i risultati esclusivamente in termini di $G$, $M_\oplus$, $m$, $r_P$ e $r_A$.
 
-L'improvvisa spinta tangenziale $\Delta v_{1P}$ alla velocità $v_1$ del satellite (che è in orbita LEO$_1$), darà la velocità $v_P$, trasferendolo all'orbita elliptica di trasferimento $\textcircled{2}$ (il cui apio $A$ sarà a un punto dell'orbita circolare GEO$_3$).
+La brusca spinta tangenziale $\Delta v_{1P}$, alla velocità $v_1$ del satellite (che si trova sull'orbita LEO$_1$), gli conferirà la velocità $v_P$, trasferendolo sull'orbita ellittica di trasferimento $\textcircled{2}$ (il cui apogeo $A$ sarà in un punto qualsiasi dell'orbita circolare GEO$_3$).
 
-La manovra non è ancora conclusa; una volta raggiunto il punto di culmine $A$ dell'orbita di trasferimento $\textcircled{2}$, deve essere applicata un'altra spinta brusca aggiuntiva $\Delta v_{A3}$ per passare da tale orbita elliptica all'orbita geoestazionaria finale GEO$_3$.
+La manovra non è ancora conclusa; una volta raggiunto l'apogeo $A$ dell'orbita di trasferimento $\textcircled{2}$, occorre applicare un altro impulso brusco aggiuntivo $\Delta v_{A3}$ per passare da tale orbita ellittica all'orbita geostazionaria finale GEO$_3$.
 
-**d)** Determina i pulsi $\Delta v_{1P} = v_P - v_1$ e $\Delta v_{A3} = v_3 - v_A$ necessari per mettere il satellite in orbita geoestazionaria GEO$_3$ dall'orbita iniziale LEO$_1$, e calcola i suoi valori in metri per secondo.
+**d)** Determinate gli impulsi $\Delta v_{1P} = v_P - v_1$ e $\Delta v_{A3} = v_3 - v_A$ necessari per portare il satellite sull'orbita geostazionaria GEO$_3$ partendo dall'orbita iniziale LEO$_1$, e calcolatene i valori in metri al secondo.
 
-**e)** Attraverso la seconda legge di Kepler (la velocità areolare è costante) dimostra che il periodo dell'orbita di trasferimento è
+**e)** Mediante la seconda legge di Keplero (la velocità areolare è costante), dimostri che il periodo dell'orbita di trasferimento è
 
 $$T_2 = \sqrt{\frac{4\pi^2 a^3}{GM_\oplus}},$$
 
-$a$ è la semicilometria maggiore dell'ellipse, $a = (r_P + r_A)/2$.
+essendo $a$ il semiasse maggiore dell'ellisse, $a = (r_P + r_A)/2$.
 
-Determina il tempo $t_{PA}$ impiegato dal satellite nell'orbita di trasferimento e calcola il suo valore in secondi.
+Determina il tempo $t_{PA}$ che il satellite impiega nell'orbita di trasferimento e calcola il suo valore in secondi.
 
 ---
 
-**Dati:**
-- Massa del satellite $m$.
-- Costante di gravità universale $G$.
-- Massa terrestre $M_\oplus$, $\;GM_\oplus = 398\,600\ \text{km}^3\,\text{s}^{-2}$.
-- Radio Terra $R_\oplus = 6378\ \text{km}$.
-- Area dell'ellipse: $A = \pi ab$; eccentricità: $e = b/a = (r_A - r_P)/(r_A + r_P)$.
-- Utilizzeremo i dati del European Data Relay Satellite (EDRS-C) dell'ESA, lanciato il 6 agosto 2019 da Kourou dall'Ariane Space Launch Complex, la cui orbita di trasferimento ha avuto il perigeo e l'apoggio ad altitudini $z_P = 250\ \text{km}$ e $z_A = 35\,786\ \text{km}$, rispettivamente.
+**Dati:** - Massa del satellite $m$. - Costante di gravitazione universale $G$. - Massa della Terra $M_\oplus$, $\;GM_\oplus = 398\,600\ \text{km}^3\,\text{s}^{-2}$. - Raggio della Terra $R_\oplus = 6378\ \text{km}$. - Area dell'ellisse: $A = \pi ab$; eccentricità: $e = b/a = (r_A - r_P)/(r_A + r_P)$. - Utilizzeremo i dati del European Data Relay Satellite (EDRS-C) dell'ESA, lanciato il 6 agosto 2019 da Kourou dal complesso di lancio Ariane Space, la cui orbita di trasferimento aveva il perigeo e l'apogeo a altitudini $z_P = 250\ \text{km}$ e $z_A = 35\,786\ \text{km}$, rispettivamente.
 
 <!--fig:start-->
 ![[_attachments/P3_Maniobra_orbital_de_Hohmann/P3_Maniobra_orbital_de_Hohmann_p1_f1.png]]
-*Ariane 5 launch, Arianespace September 2019*
+*Lancio di Ariane 5, Arianespace, settembre 2019*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/P3_Maniobra_orbital_de_Hohmann/P3_Maniobra_orbital_de_Hohmann_p2_f2.png]]
-*Hohmann transfer orbit diagram LEO to GEO*
+*Diagramma dell'orbita di trasferimento di Hohmann da LEO a GEO*
 <!--fig:end-->
 
 **Topic:** [[Gravitation]], [[Astrophysics]], [[Newtonian Mechanics]]
@@ -146,51 +140,45 @@ Determina il tempo $t_{PA}$ impiegato dal satellite nell'orbita di trasferimento
 
 <div class="qlang-split" data-lang="en"></div>
 
-**P3. Maniobra orbital de Hohmann**
+**P3. Hohmann orbital maneuver**
 
-A characteristic of orbital maneuvers are rapid or slow alterations applied to orbital speed. The conservation principles of mechanics indicate that a single sudden change, $\Delta v$ (a motor thrust), is sufficient to change the parameters of the orbit. In particular, an efficient way to increase the height of an orbit is to sharply increase the tangential velocity of the satellite.
+A characteristic of orbital maneuvers is the rapid or slow alterations applied to orbital velocity. The conservation principles of mechanics indicate that a single abrupt change, $\Delta v$ (a motor thrust), is sufficient to alter the orbital parameters. In particular, an efficient way to increase the altitude of an orbit is to abruptly increase the satellite's tangential velocity.
 
-In this problem, the Hohmann orbital maneuver is analyzed, which allows a satellite to move from a low-altitude circular orbit around the LEO earth (*Low Earth Orbit*) to a geostationary equatorial orbit GEO (*Geosynchronous Equatorial Orbit*). This is achieved by two sudden pulses at the speed of the satellite.
+This problem analyzes the Hohmann orbital maneuver that makes it possible to move a satellite from a low Earth circular orbit, LEO (*Low Earth Orbit*), to a geostationary equatorial orbit, GEO (*Geosynchronous Equatorial Orbit*). This is achieved by means of two brief, impulsive changes in the satellite's velocity.
 
-Let's first consider two different circular equatorial orbits of a satellite, the first at low altitude, which we'll call LEO$_1$, and the second in a geostationary equatorial orbit, which we'll call GEO$_3$.
+Let us first consider two different circular equatorial orbits of a satellite: the first at low altitude, which we will call LEO$_1$, and the second an equatorial geostationary orbit, which we will call GEO$_3$.
 
-**a)** Consider first that the LEO$_1$ orbit is at an altitude $z_1$ above the earth's surface. Write (based on $G$, $M_\oplus$, $m$ and the radius of orbit $r_1$) the expressions of the satellite's speed $v_1$, its period $T_1$, its total energy $E_1$ and its angular moment with respect to the Earth $L_1$.
+**a)** First, consider that the LEO$_1$ orbit is at an altitude $z_1$ above the Earth's surface. Write (in terms of $G$, $M_\oplus$, $m$, and the orbital radius $r_1$) the expressions for the satellite's velocity $v_1$, its period $T_1$, its total energy $E_1$, and its angular momentum with respect to the Earth $L_1$.
 
-**b)** Consider now the satellite in the geostationary orbit GEO$_3$. Write (based on $G$, $M_\oplus$, $m$ and the length of the Earth day $T_\oplus$) the expressions of its speed $v_3$, radius $r_3$, total energy $E_3$ and angular moment with respect to Earth $L_3$.
+**b)** Now consider the satellite in the geostationary orbit GEO$_3$. Write (in terms of $G$, $M_\oplus$, $m$, and the duration of the Earth day $T_\oplus$) the expressions for its velocity $v_3$, radius $r_3$, total energy $E_3$, and angular momentum with respect to the Earth $L_3$.
 
-Next, we will study the Hohmann maneuver that allows the satellite to pass from the initial circular orbit LEO$_1$ to the final circular GEO$_3$ by traveling through the so-called **transfer orbit**.
+Next, we will study the Hohmann maneuver, which allows the satellite to transfer from the initial circular LEO$_1$ orbit to the final circular GEO$_3$ orbit by traveling along the so-called **transfer orbit**.
 
-Hohmann's orbital maneuver makes it possible to move one satellite from the circular $\textcircled{1}$ orbit of height $z_1$ above the Earth's surface to another circular $\textcircled{3}$ orbit of height $z_3$ by two sharp pushes applied at the points $P$ and $A$. The intermediate elliptical path $\textcircled{2}$, through which the satellite is to travel, will have its perigee $P$ at a distance $r_1$ and its apex $A$ at a distance $r_3$ from the Earth's centre.
+The Hohmann orbital maneuver manages to move a satellite from the circular $\textcircled{1}$ orbit at an altitude of $z_1$ above the Earth's surface to another circular $\textcircled{3}$ orbit at an altitude of $z_3$ by means of two impulsive burns applied at points $P$ and $A$. The intermediate elliptical $\textcircled{2}$ trajectory that the satellite must follow will have its perigee $P$ at a distance of $r_1$ and its apogee $A$ at a distance of $r_3$ from the Earth's center.
 
-In summary, the maneuver requires that $r_P = r_1$ and $r_A = r_3$, being $r_P$ and $r_A$ the radii of perigee and apex of the elliptical transfer orbit $\textcircled{2}$, whose focus will be at the center of the Earth.
+In summary, the maneuver requires that $r_P = r_1$ and $r_A = r_3$, where $r_P$ and $r_A$ are the perigee and apogee radii of the elliptical transfer orbit $\textcircled{2}$, whose focus will be at the center of the Earth.
 
-Remember, every satellite's path is not just about total energy. When moving due to a central force, its angular momentum is also preserved.
+Remember that on each satellite trajectory, total energy is not the only quantity that is conserved. As the satellite moves under the action of a central force, its angular momentum is also conserved.
 
-**c)** Determine the total energy $E$ and angular moment $L$ of the satellite, as well as its speeds $v_P$ and $v_A$ at the points $P$ and $A$ in the elliptical transfer orbit $\textcircled{2}$. Write your results in terms of $G$, $M_\oplus$, $m$, $r_P$ and $r_A$ only.
+**c)** Determine the total energy $E$ and the angular momentum $L$ of the satellite, as well as its velocities $v_P$ and $v_A$ at the points $P$ and $A$ in the elliptical transfer orbit $\textcircled{2}$. Express your results solely in terms of $G$, $M_\oplus$, $m$, $r_P$, and $r_A$.
 
-The sudden tangential push $\Delta v_{1P}$ at the satellite's $v_1$ speed (which is in LEO$_1$ orbit), will give it the speed $v_P$, transferring it to the elliptical transfer orbit $\textcircled{2}$ (whose apogee $A$ will be at some point in the GEO$_3$ circular orbit).
+The abrupt tangential push $\Delta v_{1P}$ applied to the satellite's velocity $v_1$ (the satellite being in the LEO$_1$ orbit) will give it the velocity $v_P$, transferring it to the elliptical transfer orbit $\textcircled{2}$ (whose apogee $A$ will be at some point on the circular GEO$_3$ orbit).
 
-The manoeuvre is not yet complete; once the $A$ of the transfer orbit has reached its peak $\textcircled{2}$ another additional sudden push $\Delta v_{A3}$ must be applied to move from that elliptical orbit to the final geo-stationary orbit GEO$_3$.
+The maneuver has not yet concluded; once the apogee $A$ of the transfer orbit $\textcircled{2}$ has been reached, another additional impulsive burn $\Delta v_{A3}$ must be applied to transition from that elliptical orbit to the final geostationary orbit GEO$_3$.
 
-**d)** Determine the $\Delta v_{1P} = v_P - v_1$ and $\Delta v_{A3} = v_3 - v_A$ pulses needed to put the satellite into geostationary orbit GEO$_3$ from initial orbit LEO$_1$, and calculate their values in meters per second.
+**d)** Determine the impulses $\Delta v_{1P} = v_P - v_1$ and $\Delta v_{A3} = v_3 - v_A$ required to place the satellite into the geostationary orbit GEO$_3$ from the initial LEO$_1$ orbit, and calculate their values in meters per second.
 
-**e)** Mediante la segunda ley de Kepler (la velocidad areolar es constante) demuestre que el periodo de la órbita de transferencia es
+**e)** Using Kepler's second law (the areal velocity is constant), prove that the period of the transfer orbit is
 
 $$T_2 = \sqrt{\frac{4\pi^2 a^3}{GM_\oplus}},$$
 
-where $a$ is the major semicircle of the ellipse, $a = (r_P + r_A)/2$.
+where $a$ is the semi-major axis of the ellipse, $a = (r_P + r_A)/2$.
 
-Determine the $t_{PA}$ time spent by the satellite in the transfer orbit and calculate its value in seconds.
+Determine the time $t_{PA}$ that the satellite takes in the transfer orbit, and calculate its value in seconds.
 
 ---
 
-**Data:**
-- Mass of the satellite $m$.
-- Universal gravity constant $G$
-- The mass of the Earth $M_\oplus$, $\;GM_\oplus = 398\,600\ \text{km}^3\,\text{s}^{-2}$.
-- Radio de la Tierra $R_\oplus = 6378\ \text{km}$.
-- Elliptical area: $A = \pi ab$; eccentricity: $e = b/a = (r_A - r_P)/(r_A + r_P)$.
-- We will use the data from ESA's European Data Relay Satellite (EDRS-C), launched on 6 August 2019 from Kourou by the Ariane Space Launch Complex, whose transfer orbit had perigee and apex at altitudes $z_P = 250\ \text{km}$ and $z_A = 35\,786\ \text{km}$, respectively.
+**Data:** - Mass of the satellite $m$. - Universal gravitational constant $G$. - Mass of the Earth $M_\oplus$, $\;GM_\oplus = 398\,600\ \text{km}^3\,\text{s}^{-2}$. - Radius of the Earth $R_\oplus = 6378\ \text{km}$. - Area of the ellipse: $A = \pi ab$; eccentricity: $e = b/a = (r_A - r_P)/(r_A + r_P)$. - We will use the data for the European Data Relay Satellite (EDRS-C) of the ESA, launched on 6 August 2019 from Kourou by the Ariane Space Launch Complex, whose transfer orbit had a perigee and an apogee at altitudes $z_P = 250\ \text{km}$ and $z_A = 35\,786\ \text{km}$, respectively.
 
 <!--fig:start-->
 ![[_attachments/P3_Maniobra_orbital_de_Hohmann/P3_Maniobra_orbital_de_Hohmann_p1_f1.png]]
@@ -198,7 +186,7 @@ Determine the $t_{PA}$ time spent by the satellite in the transfer orbit and cal
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/P3_Maniobra_orbital_de_Hohmann/P3_Maniobra_orbital_de_Hohmann_p2_f2.png]]
-*Hohmann transfer orbit diagram LEO to GEO*
+*Hohmann transfer orbit diagram: LEO to GEO*
 <!--fig:end-->
 
 **Topic:** [[Gravitation]], [[Astrophysics]], [[Newtonian Mechanics]]

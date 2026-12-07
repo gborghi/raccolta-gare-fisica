@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2010 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Onde e Oscillazioni,object/block,object/spring"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2010 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Onde e Oscillazioni,object/block,object/spring,topic/conservation-of-momentum,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -43,7 +43,7 @@ Due blocchi sono posizionati su una superficie orizzontale e senza attrito e col
 
 <!--fig:start-->
 ![[_attachments/OBF2010_F2_2&3o_A4/OBF2010_F2_2&3o_A4_p2_f1.png]]
-*Due blocchi collegati da una molla compressa*
+*Two blocks connected by compressed spring*
 <!--fig:end-->
 
 **Topic:** [[Conservation of Momentum]], [[Newtonian Mechanics]]
@@ -54,13 +54,13 @@ Due blocchi sono posizionati su una superficie orizzontale e senza attrito e col
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 1 (MSK1/> *(exclusive for secondary school students)
+**Question 1** *(exclusive to 2nd-year students)*
 
-Two blocks are placed on a horizontal surface without friction and connected by a spring that is compressed. Immediately after the blocks are released, the mass block $m_1 = 1{,}8\ \text{kg}$ acquires a speed of $2{,}0\ \text{m/s}$. Determine the block speed $m_2 = 1{,}2\ \text{kg}$ immediately after release of the spring (value and unit).
+Two blocks are placed on a horizontal, frictionless surface and connected by a compressed spring. Immediately after the blocks are released, the block of mass $m_1 = 1{,}8\ \text{kg}$ acquires a velocity of $2{,}0\ \text{m/s}$. Determine the velocity of the block of mass $m_2 = 1{,}2\ \text{kg}$ immediately after the spring is released (value and unit).
 
 <!--fig:start-->
 ![[_attachments/OBF2010_F2_2&3o_A4/OBF2010_F2_2&3o_A4_p2_f1.png]]
-*Two blocks connected by compressed spring*
+*Two blocks connected by a compressed spring*
 <!--fig:end-->
 
 **Topic:** [[Conservation of Momentum]], [[Newtonian Mechanics]]
@@ -71,7 +71,7 @@ Two blocks are placed on a horizontal surface without friction and connected by 
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2010 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Onde e Oscillazioni,object/planet"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2010 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Onde e Oscillazioni,object/planet,topic/gravitation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -114,7 +114,7 @@ A body has a mass of $100\ \text{N}$ on the Earth's surface. What is the equival
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2010 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Onde e Oscillazioni,object/block"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2010 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Onde e Oscillazioni,object/block,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -163,10 +163,14 @@ A block of $3{,}0\ \text{kg}$, initially at rest, is positioned on a flat, frict
 ![[_attachments/OBF2010_F2_2&3o_A4/OBF2010_F2_2&3o_A4_p2_f2.png]]
 *Block on frictionless surface under constant force*
 <!--fig:end-->
+**Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Block (object)|Block]]
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2010 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2010 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Onde e Oscillazioni,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -233,10 +237,13 @@ c) What is the value of $\theta$?
 ![[_attachments/OBF2010_F2_2&3o_A4/OBF2010_F2_2&3o_A4_p2_f3.png]]
 *Monochromatic ray through layered materials*
 <!--fig:end-->
+**Topic:** [[Geometric Optics]]
+**Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2010 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Onde e Oscillazioni,object/galvanometer,object/wire"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2010 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Onde e Oscillazioni,object/galvanometer,object/wire,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -285,10 +292,14 @@ In a part of an electrical circuit (as shown in the figure below) an ammeter is 
 ![[_attachments/OBF2010_F2_2&3o_A4/OBF2010_F2_2&3o_A4_p2_f4.png]]
 *Circuit section with ammeter*
 <!--fig:end-->
+**Topic:** [[Circuits]]
+**Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Galvanometer (object)|Galvanometer]], [[Wire (object)|Wire]]
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2010 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Onde e Oscillazioni,object/spring,object/block"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2010 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Onde e Oscillazioni,object/spring,object/block,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -318,7 +329,7 @@ Il grafico seguente rappresenta l'ampiezza di oscillazione a funzione del tempo 
 
 <!--fig:start-->
 ![[_attachments/OBF2010_F2_2&3o_A4/OBF2010_F2_2&3o_A4_p3_f5.png]]
-*Ampiezza in funzione del tempo per un oscillatore massa-molla*
+*Amplitude vs time for mass-spring oscillator*
 <!--fig:end-->
 
 **Topic:** [[Oscillations & Waves]]
@@ -337,10 +348,14 @@ The graph below represents the oscillation amplitude as a function of time for a
 ![[_attachments/OBF2010_F2_2&3o_A4/OBF2010_F2_2&3o_A4_p3_f5.png]]
 *Amplitude vs time for mass-spring oscillator*
 <!--fig:end-->
+**Topic:** [[Oscillations & Waves]]
+**Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Wave Equation (metodo)|Wave Equation]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Spring (object)|Spring]], [[Block (object)|Block]]
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2010 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Onde e Oscillazioni,object/ball"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2010 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Onde e Oscillazioni,object/ball,topic/conservation-of-momentum,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -404,7 +419,7 @@ Determine the $d$ distance travelled by the ball B as shown in the figure above.
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2010 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Onde e Oscillazioni,object/ball"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2010 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Onde e Oscillazioni,object/ball,topic/conservation-of-momentum,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -434,7 +449,7 @@ Una palla di massa $m = 1{,}0\ \text{kg}$ scivola senza attrito in un piano oriz
 
 <!--fig:start-->
 ![[_attachments/OBF2010_F2_2&3o_A4/OBF2010_F2_2&3o_A4_p4_f7.png]]
-*Collisione elastica tra due sfere identiche su un piano*
+*Elastic collision between two identical balls on plane*
 <!--fig:end-->
 
 **Topic:** [[Conservation of Momentum]], [[Conservation of Energy]]
@@ -453,10 +468,14 @@ A ball of mass $m = 1{,}0\ \text{kg}$ slides without friction on a horizontal pl
 ![[_attachments/OBF2010_F2_2&3o_A4/OBF2010_F2_2&3o_A4_p4_f7.png]]
 *Elastic collision between two identical balls on plane*
 <!--fig:end-->
+**Topic:** [[Conservation of Momentum]], [[Conservation of Energy]]
+**Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Ball (object)|Ball]]
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2010 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Onde e Oscillazioni,object/rod"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2010 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Onde e Oscillazioni,object/rod,topic/rigid-body-statics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -501,15 +520,15 @@ Bar of length 3d with two forces F at ends
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 9 (MSK1/> *(exclusive for secondary school students)
+**Question 9** *(exclusive to 2nd-year students)*
 
-A length bar $3d$ (negligible mass), articulated at the W-point, is subjected at the ends to two forces of magnitude $F$ as outlined in the figure below.
+A bar of length $3d$ (negligible mass), hinged at point W, has two forces of magnitude $F$ applied to its ends, as schematically shown in the figure below.
 
-Determine the magnitude of a force $f$, its direction and direction, and the point at which it must be applied to the bar to keep it in balance horizontally.
+Determine the magnitude of a force $f$, its direction and sense, and the point on the bar at which it must be applied so that the bar remains in horizontal equilibrium.
 
 <!--fig:start-->
 ![[_attachments/OBF2010_F2_2&3o_A4/OBF2010_F2_2&3o_A4_p4_f8.png]]
-Bar of length 3d with two forces F at ends
+*Bar of length 3d with two forces F at ends*
 <!--fig:end-->
 
 **Topic:** [[Rigid Body Statics]], [[Newtonian Mechanics]]
@@ -520,7 +539,7 @@ Bar of length 3d with two forces F at ends
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2010 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2010 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Onde e Oscillazioni,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -581,10 +600,13 @@ b) Calculate the speed of the ripple (wave speed).
 ![[_attachments/OBF2010_F2_2&3o_A4/OBF2010_F2_2&3o_A4_p5_f9.png]]
 *Student on platform observing sea surface waves*
 <!--fig:end-->
+**Topic:** [[Oscillations & Waves]]
+**Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2010 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Onde e Oscillazioni,object/rope-string"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2010 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Onde e Oscillazioni,object/rope-string,topic/newtonian-mechanics,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -604,7 +626,7 @@ Determine os valores das tensões $T_1$, $T_2$ e $T_3$ como função de $W$.
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1neId9VJS41yH5qoqa4h9gualey9g4oy4/view)
 
 
@@ -624,7 +646,7 @@ Determina i valori delle tensioni $T_1$, $T_2$ e $T_3$ come funzione di $W$.
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1neId9VJS41yH5qoqa4h9gualey9g4oy4/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -643,12 +665,12 @@ Determine the values of the voltages $T_1$, $T_2$ and $T_3$ as a function of $W$
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1neId9VJS41yH5qoqa4h9gualey9g4oy4/view)
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2010 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Onde e Oscillazioni,object/gas"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2010 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Onde e Oscillazioni,object/gas,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -697,10 +719,14 @@ An ideal gas goes from a state $a$ to a state $b$ following the path determined 
 ![[_attachments/OBF2010_F2_2&3o_A4/OBF2010_F2_2&3o_A4_p5_f11.png]]
 *pV diagram with paths a-c-b and a-d-b*
 <!--fig:end-->
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Gas (object)|Gas]]
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="OBF 2010 — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="OBF 2010 — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Onde e Oscillazioni,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -761,10 +787,13 @@ From the graph above, calculate the refractive index of the glass.
 ![[_attachments/OBF2010_F2_2&3o_A4/OBF2010_F2_2&3o_A4_p6_f12.png]]
 *Graph of sin θ₂ vs sin θ₁ for glass-air interface*
 <!--fig:end-->
+**Topic:** [[Geometric Optics]]
+**Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Graph Linearization (metodo)|Graph Linearization]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Graph Linearization (competenza)|Graph Linearization]]
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="OBF 2010 — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="OBF 2010 — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Onde e Oscillazioni,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -791,17 +820,17 @@ iii) $\sin\theta_2 = 0{,}6$
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il numero di persone che hanno ricevuto il diploma è stato di circa un milione di persone.
+**Domanda 14**
 
-*La dichiarazione di riferimento (esperimento di laboratorio con blocco di vetro e grafico $\sin\theta_1$ vs $\sin\theta_2$) è la stessa descritta in Ques. 13.*
+*L'enunciato di riferimento (esperimento di laboratorio con un blocco di vetro e il grafico $\sin\theta_1$ vs $\sin\theta_2$) è lo stesso descritto nella Domanda 13.*
 
-Fate un'interfaccia vetro/aria e disegnate i raggi che emergono dal vetro verso l'aria per le tre situazioni:
+Disegni l'interfaccia vetro/aria e tracci i raggi che emergono dal vetro verso l'aria per le tre situazioni:
 
 i) $\sin\theta_2 = 1{,}0$
 
 ii) $\sin\theta_2 = 0{,}8$
 
-(iii) $\sin\theta_2 = 0{,}6$
+iii) $\sin\theta_2 = 0{,}6$
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]]
@@ -811,9 +840,9 @@ ii) $\sin\theta_2 = 0{,}8$
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Problem 14**
+**Question 14**
 
-*The reference statement (laboratory experiment with a glass block and graph $\sin\theta_1$ vs $\sin\theta_2$) is the same as described in Problem 13.*
+*The reference statement (a laboratory experiment involving a glass block and a graph of $\sin\theta_1$ vs $\sin\theta_2$) is the same as that described in Question 13.*
 
 Draw the glass/air interface and sketch the rays that emerge from the glass into the air for the three situations:
 
@@ -823,9 +852,15 @@ ii) $\sin\theta_2 = 0{,}8$
 
 iii) $\sin\theta_2 = 0{,}6$
 
+**Topic:** [[Geometric Optics]]
+**Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1neId9VJS41yH5qoqa4h9gualey9g4oy4/view)
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="OBF 2010 — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Onde e Oscillazioni,object/resistor,object/capacitor,object/switch,object/battery"></span>
+
+<span class="atom-split" id="q15" data-atom="q15" data-title="OBF 2010 — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Onde e Oscillazioni,object/resistor,object/capacitor,object/switch,object/battery,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -892,10 +927,14 @@ b) What is the value of the current that flows through the source immediately af
 ![[_attachments/OBF2010_F2_2&3o_A4/OBF2010_F2_2&3o_A4_p6_f13.png]]
 *RC circuit diagram and voltage vs time graph*
 <!--fig:end-->
+**Topic:** [[Circuits]]
+**Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Graph Linearization (competenza)|Graph Linearization]]
+**Objects:** [[Resistor (object)|Resistor]], [[Capacitor (object)|Capacitor]], [[Switch (object)|Switch]], [[Battery (object)|Battery]]
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="OBF 2010 — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Onde e Oscillazioni,object/gas"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="OBF 2010 — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Onde e Oscillazioni,object/gas,topic/thermodynamics,topic/kinetic-theory"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -950,18 +989,24 @@ d) Fare il rapporto $B/V_N$ per il nitrogeno (utilizzare il valore $B$ di punto 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Problem 16**
+**Question 16**
 
-The Van der Waals equation of state was proposed to correct the ideal gas equation in the regime where the attraction between molecules can no longer be neglected. The Van der Waals equation (for 1 mol of gas) is written as:
+The van der Waals equation of state was proposed to correct the ideal gas equation in the regime where the attraction between molecules can no longer be neglected. The van der Waals equation (for 1 mole of gas) is written as:
 
 $$\left(p - \frac{A}{V^2}\right)(V - B) = RT$$
 
-where $p$ is the pressure of the gas, $V$ the volume, $T$ the temperature and $R$ the universal constant of ideal gases. $A$ and $B$ are constants that depend on the gas.
+where $p$ is the gas pressure, $V$ the volume, $T$ the temperature, and $R$ the universal ideal gas constant. $A$ and $B$ are constants that depend on the gas.
 
 a) Determine the units of the constants $A$ and $B$ in the International System.
 
-b) Rewrite the Van der Waals equation under the condition in which $V \gg B$.
+b) Rewrite the Van der Waals equation under the condition that $V \gg B$.
 
-c) Knowing that in 1 mol of gas we have $N_A = 6\times10^{23}$ molecules and considering that each molecule can be approximated by a sphere of diameter $d$, make an estimate of the value of the parameter $B$ (real volume of 1 mol of molecules of the gas) for Nitrogen gas knowing that $d = 6\times10^{-10}\ \text{m}$.
+c) Knowing that 1 mole of gas contains $N_A = 6\times10^{23}$ molecules and assuming that each molecule can be approximated by a sphere with diameter $d$, estimate the value of the parameter $B$ (the actual volume of 1 mole of gas molecules) for nitrogen gas, given that $d = 6\times10^{-10}\ \text{m}$.
 
-d) Make the ratio $B/V_N$ for Nitrogen (use the value $B$ from item c), where $V_N$ is the volume of 1 mol of ideal gas under normal conditions of temperature and pressure.
+d) Calculate the ratio $B/V_N$ for nitrogen (use the value $B$ from item c), where $V_N$ is the volume of 1 mole of an ideal gas under normal temperature and pressure conditions.
+
+**Topic:** [[Thermodynamics]], [[Kinetic Theory]]
+**Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
+**Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Gas (object)|Gas]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1neId9VJS41yH5qoqa4h9gualey9g4oy4/view)

@@ -90,65 +90,52 @@ b) Studia la dipendenza del periodo del pendolo dalla sua ampiezza quando è reg
 
 <div class="qlang-split" data-lang="en"></div>
 
-**E1 - Magnetic Pendulum (10 pts)**
+**E1 — Magnetic Pendulum** (10 points)
 
-The oscillation frequency of a pendulum can be modified by magnetic forces between the pendulum and its support. In this experiment you will study pendulum motion in a combined potential from gravitational and magnetic interaction terms, using the setup shown in Fig. 3.
+The oscillation frequency of a pendulum can be altered by magnetic forces between the pendulum and its support. In this experiment, you will study the motion of the pendulum in a potential given as the sum of gravitational and magnetic field terms, using the setup shown in Fig. 3.
 
-**Equipment** (see also Fig. 3)
-- A: Pendulum body with point-like supports and mirror for angle measurement
-- B: Pendulum tower with hard points to support the pendulum, and laser module for angle measurement
-- C: Rails to support external magnets
-- D: 2 small dipole magnets to be attached to pendulum body (may be green, red, white or yellow)
-- E: 2 identical external dipole magnets (black)
-- F: 2 unknown external magnets F1, F2 (blue, F2 is marked with white dots at its ends)
-- G: Screen for laser spot for angle measurement
-- H: Stopwatch
-- I: Masking tape, e.g. to fasten pendulum tower to table
-- J: Pencil and ruler
+**Equipment** (see also Fig. 3) - A: Pendulum body with point supports and a mirror for angle measurement - B: Pendulum support with rigid plastic plates for supporting the pendulum and a laser profile for angle measurement - C: Guides for supporting external magnets - D: 2 small magnetic dipoles to be attached to the pendulum body - E: 2 other identical external magnetic dipoles (black) - F: 2 unknown external magnets F1, F2 (blue; F2 is marked with a white dot at one end) - G: Screen for displaying the laser spot for angle measurement - H: Stopwatch - I: Adhesive tape - J: Pencil and ruler
 
-*The magnets are quite strong. Be careful not to hurt yourself or damage the magnets. Do not look directly into the laser beam, and turn the laser off when not needed. When experimenting with the pendulum, make sure the supporting screws are resting in the grooves on the pendulum tower. Feel free to mark the pendulum with your pencil if needed.*
+**Question E1.1 — Masses (1.0 points)**
 
-**Task E1.1 - Masses (1.0 pts)**
+The total mass of the pendulum body with the small magnetic dipoles attached is $M_{\text{pen}} + M_{\text{mag}} = (52.3 \pm 0.2)\,\text{g}$. Measure both $M_{\text{pen}}$ and $M_{\text{mag}}$ as accurately as possible.
 
-The total mass of the pendulum body with attached small dipole magnets is $M_{\text{pen}} + M_{\text{mag}} = (52.3 \pm 0.2)\,\text{g}$. Determine both $M_{\text{pen}}$ and $M_{\text{mag}}$ as accurately as possible.
+**Question E1.2 — Magnetic Dipole Moments (4.0 points)**
 
-**Task E1.2 - Magnetic dipole moments (4.0 pts)**
-
-With external magnets nearby, the magnetic pendulum moves in a combined potential formed by gravity and magnetic interaction. The resulting pendulum frequency $\omega$ can be written as a function of natural frequency $\omega_1$ and "magnetic frequency shift" $\omega_{\text{mag}}$:
+When external magnets are placed near the magnetic pendulum, the pendulum moves in a potential given by the sum of the gravitational field and the magnetic field. The frequency of the resulting pendulum, $\omega$, can be written as a function of the natural frequency $\omega_1$ and the "magnetic frequency shift" $\omega_{\text{mag}}$:
 
 $$\omega^2 = \omega_1^2 \pm \omega_{\text{mag}}^2 \quad (1)$$
 
-For the case of two black external dipole magnets, symmetrically placed at a distance $d$ around the pendulum equilibrium position (see Fig. 1), and small amplitude oscillations the magnetic frequency shift is:
+If the black external magnetic dipoles are positioned symmetrically at a distance of $d$ near the equilibrium position of the pendulum (see Fig. 1) and the amplitude of the oscillations is small, the "magnetic frequency shift" is:
 
-$$\omega_{\text{mag}}^2 = \frac{6\mu_0}{I\pi} \cdot j_1 \cdot j_2 \cdot \frac{\ell^2}{d^5} \quad (2)$$
+$$\omega_{\text{mag}}^2 = \frac{6\mu_0}{I\pi} \cdot \frac{j_1 \cdot j_2 \cdot l^2}{d^5} \quad (2)$$
 
-where $\mu_0 = 4\pi \cdot 10^{-7}\,\text{N/A}^2$ is the permeability of vacuum, $I$ is the moment of inertia of the magnetic pendulum around the axis of rotation, $j_1$ is the combined magnetic moment of the pendulum magnets, $j_2$ is the magnetic moment of each external dipole, and $\ell$ is the distance of the pendulum magnet to the rotation axis. For the relative strength of the dipole moments you may assume $j_2 = 2.4 \cdot j_1$. Local gravity is $g = 9.81\,\text{m/s}^2$.
+where $\mu_0 = 4\pi \times 10^{-7}\,\text{N/A}^2$ is the magnetic permeability of free space, $I$ is the moment of inertia of the magnetic pendulum about the axis of rotation, $j_1$ is the combined magnetic moment of the magnets on the pendulum, $j_2$ is the magnetic moment of each external dipole, and $l$ is the distance of the magnets on the pendulum from the axis of rotation. For the relative strength of the dipole moments, one may assume $j_2 = 2.4 \cdot j_1$. The local gravity is $g = 9.81\,\text{m/s}^2$.
 
-a) Measure the pendulum frequencies for different magnet distances $d$, using very small amplitudes. Make sure to cover the whole accessible frequency range.
+a) Measure the frequencies of the pendulum for different distances $d$ of the magnets, using very small oscillation amplitudes. Make sure to cover the entire range of accessible frequencies.
 
-b) Determine the "average magnetization" (magnetic moment per unit mass) of the material of pendulum magnets and external dipole magnets. Create a relevant graph for your analysis. Auxiliary measurements may be necessary to determine all unknowns. You may neglect the mass and thickness of the non-magnetic coating of the magnets.
+b) Determine the "average magnetization" (magnetic moment per unit mass) of the material from which the magnets of the pendulum and the external magnetic dipoles are made. Draw a well-made graph of the data to support the analysis.
 
-*Precise alignment of the rails is important. Make sure that, with the pendulum in its equilibrium position, the centers of all magnets are on a single line. Make sure to use symmetric configurations to cancel the force on the pendulum magnets along the direction of the rails.*
+**Question E1.3 — Unknown External Magnets (3.0 points)**
 
-**Task E1.3 - Unknown external magnets (3.0 pts)**
-
-The two blue unknown external magnets (F1, F2) each contain several magnetic dipoles. The dipoles inside F1 are reversed with respect to those inside F2. The magnetic frequency shift in a setup analogous to Fig. 1 also follows a power law:
+Each of the two unknown blue external magnets comprises several magnetic dipoles. The dipoles of F1 are inverted relative to those of F2. The magnetic frequency shift in a configuration analogous to that of Fig. 1 also follows a power law of the form:
 
 $$\omega_{\text{mag},F}^2 \propto d^{\alpha} \quad (3)$$
 
-a) Measure the pendulum frequencies for different distances $d$, using very small amplitudes. Choose settings that allow finding the magnetic frequency shift as accurately as possible.
+a) Measure the pendulum frequencies at different distances $d$, using very small oscillation amplitudes. Choose the settings that make it possible to determine the shift of the magnetic frequency as accurately as possible.
 
-b) Determine the power law exponent $\alpha$.
+b) Determine the exponent of the power law $\alpha$.
 
-c) Sketch a possible configuration of magnetic dipoles inside F1 and F2 and justify your choice.
+c) Draw a diagram of the possible internal configuration of the magnetic dipoles F1 and F2, and justify your choice.
 
-**Task E1.4 - Nonlinear pendulum (2.0 pts)**
+**Question E1.4 — Nonlinear Pendulum (2.0 points)**
 
-Return the setup to the configuration used in Task E1.2, with black external dipole magnets arranged as in Fig. 1. Following Eqn. 1, the small-amplitude pendulum frequency can be fully cancelled, $\omega \to 0$.
+Restore the assembly to the configuration used in Question E1.2, with the black external magnetic dipoles arranged as in Fig. 1. Using Eq. 1, the frequency of the pendulum's small oscillations can be completely nullified, $\omega \to 0$.
 
-a) Determine as accurately as possible the magnet separation $d$ required for this full cancellation.
+a) Determine, with the greatest possible precision, the separation of the magnet $d$ required for this complete nullification.
 
-b) Investigate the dependence of pendulum period on its amplitude when tuned to the best cancellation you were able to obtain. Suggest a functional dependence and validate it with your data. Discuss the origin of any possible mismatch.
+b) Study the dependence of the pendulum's period on its amplitude when the pendulum is set to the best zeroing that could be achieved. Propose a functional dependence and compare it with your data. Discuss the origin of any possible discrepancies.
+
 
 <!--fig:start-->
 ![[_attachments/EuPhO_2023_experiment_translation_ITA_EXP/EuPhO_2023_experiment_translation_ITA_EXP_p3_f1.png]]

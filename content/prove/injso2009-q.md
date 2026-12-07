@@ -48,6 +48,7 @@ Quale delle seguenti espressioni ha le stesse unità di potenza?
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -86,6 +87,7 @@ Supponiamo che ti siano date tre resistenze dei valori $2$, $4$, $6$ ohm. Quale 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -124,6 +126,7 @@ Una foglia verde viene posta in una stanza buia illuminata da luce rossa. La fog
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -162,6 +165,7 @@ La bobina del riscaldatore è tagliata in due metà uguali e solo una di esse vi
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Coil (object)|Coil]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -200,6 +204,7 @@ In un camion molto pesante che si muove sulla strada con pneumatici leggermente 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Wheel (object)|Wheel]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -248,6 +253,7 @@ Quale dei grafici dati di velocitàtempo (vedi casella) corrisponde al grafico d
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -296,6 +302,7 @@ Una palla viene lanciata verticalmente verso l'alto. Ignora la resistenza dell'a
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -344,6 +351,7 @@ La distanza "$v$" dell'immagine reale formata da una lente convexa è misurata p
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **a, c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -392,6 +400,7 @@ Un grafico dato, mostra la variazione della velocità e del tempo di due corpi A
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -467,6 +476,7 @@ Se $M_b$ è la massa della Terra e $R_e$ è il raggio della Terra, l'accelerazio
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Star (object)|Star]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -515,6 +525,7 @@ Nel circuito mostrato, la corrente totale fornita dalla batteria è
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Battery (object)|Battery]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -553,6 +564,7 @@ Un satellite orbita intorno alla Terra in un cerchio di raggio $8000$ km. A tale
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Satellite (object)|Satellite]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -591,6 +603,7 @@ Un forno elettrico $230\,\mathrm{V}$, $1\,\mathrm{kW}$ è collegato erroneamente
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -629,6 +642,7 @@ Quando $20$ kJ di calore viene rimosso da $1.2$ kg di ghiaccio originariamente a
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -667,6 +681,7 @@ Un gallone di acqua e un gallone di soluzione antifrizzante pesano rispettivamen
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -705,6 +720,7 @@ Una palla di densità $0.4 \times 10^3\ \mathrm{kg/m^3}$ cade in acqua da un'alt
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -724,7 +740,7 @@ A sealed container at a certain temperature is half full of water. The temperatu
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
 **Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
@@ -741,8 +757,9 @@ Un contenitore sigillato a una certa temperatura è mezzo pieno di acqua. La tem
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -781,6 +798,7 @@ La temperatura di una sostanza di massa $m$ (in g) e di capacità termico specif
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -819,6 +837,7 @@ Una massa fissa di un gas ideale ha un volume di $800\ \mathrm{cm^3}$ in determi
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -857,6 +876,7 @@ Quale quantità di ossigeno, $\mathrm{O_2}$, (in mole) contiene $1.8 \times 10^{
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -895,6 +915,7 @@ Quale coppia di elementi reagisce più prontamente?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -933,6 +954,7 @@ Qual è la formula del composto formato da calcio e azoto?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -981,6 +1003,7 @@ Qual è $\Delta H$ (in kJ) per la seguente reazione $\mathrm{MnO_2(s) + C(s) \to
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -1019,6 +1042,7 @@ I composti $\mathrm{Na_2O}$, $\mathrm{Al_2O_3}$ e $\mathrm{SO_2}$ sono rispettiv
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -1061,6 +1085,7 @@ Quando l'equazione di riduzione dell'ossidazione di cui sopra è equilibrata, qu
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -1099,6 +1124,7 @@ Quale soluzione, di concentrazione $0.10\ \mathrm{mol\,dm^{-3}}$, ha il più alt
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -1137,6 +1163,7 @@ Quale composto si dissolve in acqua per formare una soluzione acquosa che può c
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -1175,6 +1202,7 @@ Al medesimo livello di temperatura e pressione quale campione contiene lo stesso
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -1213,6 +1241,7 @@ Il pH della soluzione $\mathbf{X}$ è $1$ e quello di $\mathbf{Y}$ è $2$. Quale
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -1251,6 +1280,7 @@ Quale composto ha la formula empirica con la massa più grande?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -1297,6 +1327,7 @@ Quali affermazioni sono corrette per una reazione in equilibrio?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -1335,6 +1366,7 @@ Quale delle seguenti combinazioni di elementi di dati numeri atomici può portar
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -1373,6 +1405,7 @@ Quale lista di formule rappresenta solo composti?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -1399,12 +1432,19 @@ As the elements of Group $17$ are considered in order of increasing atomic numbe
 
 <div class="qlang-split" data-lang="it"></div>
 
-Considerando gli elementi del Gruppo $17$ in ordine di numero atomico crescente, si ha un aumento di
+Poiché gli elementi del Gruppo $17$ vengono considerati in ordine crescente di numero atomico, si osserva un aumento di
 
 - (a) raggio atomico
 - (b) elettronegatività
-- (c) energia di prima ionizzazione
+- (c) prima energia di ionizzazione
 - (d) numero di elettroni nel primo guscio
+
+**Topic:** [[Chemistry]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -1443,6 +1483,7 @@ Quale equazione rappresenta una reazione di ossidazione  riduzione?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -1481,6 +1522,7 @@ Quale conclusione è stata il risultato diretto dell'esperimento sulla carta d'o
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -1519,6 +1561,7 @@ Quale campione di $\mathrm{NO_2}$(g) ha lo stesso numero di molecole di $5$ litr
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -1557,6 +1600,7 @@ Nell' stato di base, ogni atomo di un elemento ha due elettroni di valenza. Ques
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -1595,6 +1639,7 @@ Quale sostanza non può essere decomposta da una reazione chimica?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -1643,6 +1688,7 @@ Le cellule della figura seguente sono state tutte prese dallo stesso individuo (
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -1681,6 +1727,7 @@ Una forma di cecità dei colori negli esseri umani è causata da un gene mutante
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -1733,6 +1780,7 @@ Indicare quale sapore si è sentito più forte quando la punta della lingua è s
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -1779,6 +1827,7 @@ Una persona vuole mangiare un particolare pezzo di cibo che gli piace di più. Q
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -1825,6 +1874,7 @@ Quali sono i vantaggi dell'uso di un microscopio elettronico?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -1871,6 +1921,7 @@ Quale dei seguenti prodotti, che è prodotto sia dalla respirazione anaerbica ch
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -1909,6 +1960,7 @@ Quale organo secre enzimi attivi a basso pH?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -1947,6 +1999,7 @@ L'alele per il colore dei fiori rossi (R) in una determinata pianta è co-domina
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -1985,6 +2038,7 @@ Che non vale per l'immunità attiva?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -2031,6 +2085,7 @@ Quale di queste indica la corretta sequenza di eventi che si verificano quando i
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -2069,6 +2124,7 @@ Perché gli antibiotici uccidono i batteri ma non i virus?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -2117,6 +2173,7 @@ Cosa è necessario per formare un coagulo di sangue?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -2155,6 +2212,7 @@ Dove nel rene si svolge l'ultrafiltrazione?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -2193,6 +2251,7 @@ Se un globulo rosso ha un diametro di $8\mu\mathrm{m}$ e uno studente lo disegna
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -2231,6 +2290,7 @@ Cosa è necessario per la fotosintesi per convertire l'anidride carbonica in mol
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -2269,6 +2329,7 @@ Qual è la corretta sequenza del flusso sanguigno nella normale circolazione uma
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -2307,6 +2368,7 @@ Quali delle seguenti modifiche possono aiutare una pianta a superare lo stress i
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -2345,6 +2407,7 @@ Un stagno comprende pesci, alghe, scarafaggi acquatici e copepodi. Sulla riva di
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -2393,6 +2456,7 @@ Quando il numero di due specie di organismi acquatici è stato monitorato nel te
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -2441,6 +2505,7 @@ Una cellula vegetale sospesa in una soluzione di prova mostra il seguente cambia
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 
@@ -2563,31 +2628,31 @@ A $100.0$ g sample of $\mathrm{NaCl}$(s) has an initial temperature of $0\,°\ma
 
 <div class="qlang-split" data-lang="it"></div>
 
-Un campione $100.0$ g di $\mathrm{NaCl}$s) ha una temperatura iniziale di $0\,°\mathrm{C}$. Un chimico misura la temperatura del campione mentre viene riscaldato. Il calore viene aggiunto a un ritmo costante. La curva di riscaldamento del campione è riportata di seguito.
+Un campione di $\mathrm{NaCl}$ di massa $100.0$ g ha una temperatura iniziale di $0\,°\mathrm{C}$. Un chimico misura la temperatura del campione mentre viene riscaldato. Il calore viene aggiunto a un tasso costante. La curva di riscaldamento del campione è mostrata di seguito.
 
 <!--fig:start-->
-**Quesito 63**
+**Domanda 63**
 ![[injso2009-Q_p13_f2.png]]
 <!--fig:end-->
 
-**Parte I.** Determina la gamma di temperature sopra la quale l'intero campione è un liquido. (Marchio $1$)
+**Parte I.** Determina l'intervallo di temperatura in cui l'intero campione è allo stato liquido. ($1$ segno)
 
-- (a) $0\,°\mathrm{C}$ to $801\,°\mathrm{C}$
-- (b) $801\,°\mathrm{C}$ to $1465\,°\mathrm{C}$
-- (c) $0\,°\mathrm{C}$ to $1465\,°\mathrm{C}$
-- (d) $1465\,°\mathrm{C}$ to $0\,°\mathrm{C}$
+- (a) $0\,°\mathrm{C}$ a $801\,°\mathrm{C}$
+- (b) $801\,°\mathrm{C}$ a $1465\,°\mathrm{C}$
+- (c) $0\,°\mathrm{C}$ a $1465\,°\mathrm{C}$
+- (d) $1465\,°\mathrm{C}$ a $0\,°\mathrm{C}$
 
-**Parte II.** Identificare un segmento di linea della curva in cui la media K.E delle particelle del campione di NaCl sta cambiando. (Marchi $2$)
+**Parte II.** Identifica un segmento di retta sulla curva in corrispondenza del quale l'energia cinetica media delle particelle del campione di NaCl sta cambiando. ($2$ contrassegni)
 
-- a) AB e CD
-- b) BC e DE
-- c) AB e BC
-- d) CD e DE
+- (a) AB e CD
+- (b) BC e DE
+- (c) AB e BC
+- (d) CD e DE
 
-**Parte III.** Identificare un segmento di linea sulla curva in cui il campione di NaCl è in una singola fase e è in grado di condurre elettricità. (Marchi $2$)
+**Parte III.** Identifica un segmento di retta sulla curva in cui il campione di NaCl si trova in una singola fase e è in grado di condurre elettricità. ($2$ segni)
 
 - (a) AB
-- (b) BC
+- (b) a.C.
 - (c) CD
 - (d) DE
 
@@ -2632,11 +2697,11 @@ Universal gas constant, $R = 0.0821\ \mathrm{L\,atm\,mol^{-1}K^{-1}}$. Volume of
 
 <div class="qlang-split" data-lang="it"></div>
 
-La reazione di combustione del glucosio ($\mathrm{C_6H_{12}O_6}$) produce gas di anidride carbonica. La reazione che si verifica è:
+La reazione di combustione del glucosio ($\mathrm{C_6H_{12}O_6}$) produce anidride carbonica gassosa. La reazione che avviene è:
 
 $$\mathrm{C_6H_{12}O_6(aq) + 6\,O_2(g) \to 6\,CO_2(g) + 6\,H_2O(l)}$$
 
-Dati sulla formazione di entalpie:
+Dati sull'entalpia di formazione:
 
 - $\Delta H_f°$ di glucosio (s) $= -1273.3\ \mathrm{kJ\,mol^{-1}}$
 - $\Delta H_f°\ \mathrm{CO_2(g)} = -393.5\ \mathrm{kJ\,mol^{-1}}$
@@ -2644,11 +2709,11 @@ Dati sulla formazione di entalpie:
 - $\Delta H_f°\ \mathrm{H_2O(l)} = -285.8\ \mathrm{kJ\,mol^{-1}}$
 - $\Delta H_f°\ \mathrm{O_2(g)} = 0\ \mathrm{kJ\,mol^{-1}}$
 
-Costante universale del gas, $R = 0.0821\ \mathrm{L\,atm\,mol^{-1}K^{-1}}$. Volume di gas $1$ a $25\,°\mathrm{C}$, $1$ atm $= 22.4$ litri. **(Importante: mostrare chiaramente tutti i passaggi di calcolo)**
+Costante universale dei gas, $R = 0.0821\ \mathrm{L\,atm\,mol^{-1}K^{-1}}$. Volume di $1$ moli di gas a $25\,°\mathrm{C}$, $1$ atm, $= 22.4$ litri. **(Importante: mostra chiaramente tutti i passaggi di calcolo)**
 
-1. Calcolare l'energia prodotta quando $1$ mole di glucosio è ossidato. [$\Delta H°$ prodotti $-\Delta H°$ reagenti] (marchio $1$)
-2. Calcolare il volume di aria ($25\,°\mathrm{C}$, $1$ atm) necessario per ossidare $10.0$ g di glucosio (il contenuto di ossigeno nell'aria è $20.0\%$ volume). (Marchi $2$)
-3. Calcolare il volume di gas secco di anidride carbonica prodotto dalla combustione di $10.0$ g di glucosio a temperatura $37\,°\mathrm{C}$ e pressione a $1$ atm. ($PV = nRT$) ($2$ segni)
+1. Calcola l'energia prodotta quando vengono ossidati $1$ moli di glucosio. [$\Delta H°$ prodotti $-\Delta H°$ reagenti] ($1$ voto)
+2. Calcolare il volume di aria ($25\,°\mathrm{C}$, $1$ atm) necessario per ossidare $10.0$ g di glucosio (il contenuto di ossigeno nell'aria è $20.0\%$ in volume). ($2$ punti)
+3. Calcolare il volume di anidride carbonica gassosa secca prodotta dalla combustione di $10.0$ g di glucosio a una temperatura di $37\,°\mathrm{C}$ e a una pressione di $1$ atm. ($PV = nRT$) ($2$ punti)
 
 **Topic:** [[Chemistry]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Ideal Gas Law (metodo)|Ideal Gas Law]]
@@ -2720,52 +2785,52 @@ f) Which reaction from Table 1 describes supply of energy by aerobic respiration
 
 <div class="qlang-split" data-lang="it"></div>
 
-La figura 1 mostra un grafico dell' assorbimento $\mathrm{O_2}$ durante e immediatamente dopo un periodo di esercizio fisico vigoroso. Per soddisfare le esigenze energetiche dell'esercizio, è necessario fornire $3\ \mathrm{dm^3}$ di ossigeno al minuto.
+La Figura 1 mostra un grafico dell'assunzione di $\mathrm{O_2}$ durante e immediatamente dopo un periodo di esercizio intenso. Per soddisfare il fabbisogno energetico dell'esercizio in modo aerobico, devono essere forniti $3\ \mathrm{dm^3}$ di ossigeno al minuto.
 
-Dopo l'esercizio il corpo continua a respirare e a usare ossigeno in più. La quantità di questa riserva di ossigeno nel sangue, nei fluidi dei tessuti, nei polmoni, nell'emoglobina e nella mioglobina. Nei primi minuti di esercizio, le fibre muscolari utilizzano altre due fonti di produzione di ATP (diversi dalla respirazione aerobica). Sono:
+Dopo l'esercizio, il corpo continua ad inspirare e a utilizzare ossigeno in eccesso. La quantità di questa riserva di ossigeno si trova nel nostro sangue, nei fluidi tissutali, nei polmoni, nell'emoglobina e nella mioglobina. Nei primi minuti di esercizio, le fibre muscolari utilizzano altre due fonti per la produzione di ATP (diverse dalla respirazione aerobica). Sono:
 
-a) Sistema di fosfato di creatina. Le cellule muscolari hanno $2$–$4$ volte più fosfato di creatina di ATP. Questa è la principale fonte di energia durante brevi periodi di attività.
+a) Sistema della fosfocreatina. Le cellule muscolari contengono $2$–$4$ volte più fosfocreatina che ATP. Questo è la principale fonte di energia durante brevi scatti di attività.
 
-b) respirazione anaerobica che opera più velocemente della respirazione aerobica e fornisce energia per circa $40$–$90$ s.
+b) La respirazione anaerobica, che avviene più rapidamente della respirazione aerobica e fornisce energia per circa $40$–$90$ s.
 
 <!--fig:start-->
-**Quesito 65**
+**Domanda 65**
 ![[injso2009-Q_p15_f1.png]]
 <!--fig:end-->
 
 **Tabella 1**
 
-- a) Glucosio → $2$ Latato $+ 2$ ATP (acido lattico)
-- b) Glucosio → $2$ etanolo $+ 2\,\mathrm{CO_2} + 2$ ATP
+- (a) Glucosio → $2$ Lattato $+ 2$ ATP (acido lattico)
+- (b) Glucosio → $2$ etanolo $+ 2\,\mathrm{CO_2} + 2$ ATP
 - (c) $\mathrm{C_6H_{12}O_6 + 6CO_2} \to 6\,\mathrm{CO_2} + 6\,\mathrm{H_2O} + 38$ ATP
-- (d) fosfato di creatina $+ $ ADP → ATP $+$
-- e) Creatina $+ $ ATP → Fosfato di creatina $+$ ADP
+- (d) Fosfocreatina $+ $ ADP → ATP $+$ Creatina
+- (e) Creatina $+ $ ATP → Fosfocreatina $+$ ADP
 
 **Tabella 2**
 
-- a) $3$ min
-- b) $6$ min
-- c) $12$ min
+- (a) $3$ min
+- (b) $6$ min
+- (c) $12$ min
 
 **Tabella 3**
 
-- a) debito di ossigeno
-- b) Deficito di ossigeno
+- (a) debito di ossigeno
+- (b) deficit di ossigeno
 - (c) assorbimento di ossigeno
 
-Rispondi alle domande di seguito, indicando la lettera delle dichiarazioni appropriate delle tabelle sopra indicate.
+Rispondi alle domande seguenti indicando la lettera delle affermazioni appropriate tratte dalle rispettive tabelle fornite sopra.
 
-a) Cosa rappresenta la regione A? (tabella 3) (marchi $0.5$)
+a) Cosa rappresenta la regione A? (Tabella 3) ($0.5$ punti)
 
-b) Cosa rappresenta la regione B? (tabella 3) (marchi $0.5$)
+b) Cosa rappresenta la regione B? (Tabella 3) ($0.5$ punti)
 
-c) Se si fa un passo di $100$ m per prendere un autobus, quale reazione della tabella 1 fornirebbe principalmente energia ai muscoli delle gambe? (Marchio $1$)
+c) Se fai una corsetta di $100$ m per prendere l'autobus, quale reazione della Tabella 1 fornirebbe prevalentemente energia ai muscoli delle tue gambe? ($1$ punti)
 
-d) Hai perso l'autobus, quindi ora corri un altro $200$ m alla prossima fermata dell'autobus che esaurisce completamente il tuo corpo. In modo abbastanza rapido per i prossimi dieci minuti, per modalità di respirazione le esigenze energetiche dell'esercizio sono soddisfatte durante questa corsa? (Figura 1 e tabella 2) (marchio $1$)
+d) Hai perso l'autobus, quindi ora corri per altri $200$ m fino alla fermata dell'autobus successiva, il che ti prosciuga completamente le energie. Abbastanza rapidamente da coprire i prossimi dieci minuti: tramite la respirazione, i fabbisogni energetici dell'esercizio vengono soddisfatti durante questa corsa? (Figura 1 e Tabella 2) ($1$ voto)
 
-e) Energia proveniente dalla regione A (Figura 1 e tabella 2) (marchio $1$)
+e) Energia proveniente dalla regione A (Figura 1 e Tabella 2) (marchio $1$)
 
-f) Quale reazione della tabella 1 descrive l'approvvigionamento di energia mediante la respirazione aerobica? (Marchio $1$)
+f) Quale reazione della Tabella 1 descrive la fornitura di energia tramite respirazione aerobica? ($1$ punti)
 
 **Topic:** [[Biology]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -2887,9 +2952,9 @@ v) In Question (iv) above what is the probability (chance) that the accused acto
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il gruppo sanguigno ABO è controllato dal gene I che ha tre alleli $I^A$, $I^B$, $I^A$ e $I^B$ che sono completamente dominanti su $I^i$, ma quando $I^A$ e $I^B$ sono presenti insieme entrambi si esprimono a causa della co-dominanza. $I^A$ produce l' antigene A, $I^B$ produce l' antigene B, $I^i$ si verifica in assenza di entrambi gli antigeni.
+Il gruppo sanguigno ABO è controllato dal gene I, che presenta tre alleli; $I^A$, $I^B$, $I^A$ e $I^B$ sono completamente dominanti rispetto a $I^i$, ma quando $I^A$ e $I^B$ sono presenti insieme, entrambi si esprimono a causa della codominanza. $I^A$ produce l'antigene A, $I^B$ produce l'antigene B, $I^i$ determina l'assenza di entrambi gli antigeni.
 
-i) Sulla base dell'opzione di seguito, si possono trovare i genotipi possibili di una donna con gruppo sanguigno A e di un uomo con gruppo sanguigno B? (Marchio $1$)
+i) Tra le opzioni fornite di seguito, individua i possibili genotipi di una donna con gruppo sanguigno A e di un uomo con gruppo sanguigno B? ($1$ voto)
 
 - A. $I^A I^A$
 - B. $I^A I^i$
@@ -2898,21 +2963,20 @@ i) Sulla base dell'opzione di seguito, si possono trovare i genotipi possibili d
 - E. $I^B I^i$
 - F. $I^i I^i$
 
-ii) Se il gruppo sanguigno di entrambi i genitori è B, quali sono i possibili gruppi sanguigni dei bambini? (Scegli tra le opzioni di seguito). (Marchio $1$)
+ii) Se il gruppo sanguigno di entrambi i genitori è B, quali sono i possibili gruppi sanguigni dei figli? (Scegli tra le opzioni sottostanti). ($1$ punti)
 
-- A. Un gruppo sanguigno
-- B. Gruppo sanguigno B
-- C. Gruppo sanguigno AB
-- D. O gruppo sanguigno
+- A. Gruppo sanguigno
+- Gruppo sanguigno B. B
+- Gruppo sanguigno C. AB
+- Gruppo sanguigno D. O
 
-iii) Se l'uomo e la donna della domanda (i) di cui sopra si sposano e hanno figli dei gruppi sanguigni A, B, AB e O, qual è l'unico genotipo possibile di ciascun genitore? (Utilizzare le opzioni della domanda i?) (marchio $1$)
+iii) Se l'uomo e la donna della domanda (i) sopra si sposano e hanno figli con i gruppi sanguigni A, B, AB e O, qual è l'unico genotipo possibile per ciascun genitore? (Utilizzare le opzioni della domanda i?) ($1$ voto)
 
-Mamma:
-- Padre:
+Madre: Padre:
 
-iv) Una donna ha usato un famoso attore per sostenere il figlio, sostenendo che lui era il padre. (Bambino: gruppo sanguigno B, Madre: gruppo sanguigno A, attore accusato: gruppo sanguigno O) Qual è il genotipo della madre? Utilizzare le opzioni di cui alla domanda (i) sopra. (Marchio $1$)
+iv) Una donna ha utilizzato un attore famoso per sostenere la paternità del proprio figlio, sostenendo che egli ne fosse il padre. (Figlio: gruppo sanguigno B, Madre: gruppo sanguigno A, Attore accusato: gruppo sanguigno O) Qual è il genotipo della madre? Utilizzare le opzioni della domanda (i) sopra. ($1$ voto)
 
-v) Nella domanda (iv) di cui sopra, qual è la probabilità (la probabilità) che l'attore accusato sia il padre del bambino? (Marchio $1$)
+v) Nella questione (iv) di cui sopra, qual è la probabilità (la possibilità) che l'attore imputato sia il padre del bambino? ($1$ punti)
 
 - A. $0\%$
 - B. $25\%$

@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2013 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,object/capacitor,object/resistor,object/battery,object/switch"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2013 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,object/capacitor,object/resistor,object/battery,object/switch,topic/circuits,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -83,38 +83,30 @@ donde $I_0$ es la corriente inicial, cuando se cierra el circuito en $t = 0$.
 
 <div class="qlang-split" data-lang="it"></div>
 
-La prova sperimentale. Determinazione della capacità di un condensatore
+**Prova sperimentale. Determinazione della capacità di un condensatore**
 
-**Obiettivo.**
-Si studierà sperimentalmente il processo di carico di un condensatore attraverso una resistenza, e si deducerà la capacità del condensatore.
+**Obiettivo.** Si studierà sperimentalmente il processo di carica di un condensatore attraverso una resistenza, e si dedurrà la capacità del condensatore.
 
-**Materiali.**
-- Condensatore elettrolitico
-- Un sacco di petchetti.
-- Resistenza elettrica.
-- Polímetro con due sonde e due pinze di connessione (coccodrilli).
-- Due fili con pinze.
-- Un cronometro.
+**Materiali.** - Condensatore elettrolitico - Batteria a bottone. - Resistenza elettrica. - Polimetro con due sonde e due pinze di collegamento (a coccodrillo). - Due cavi con pinze. - Cronometro.
 
-**Modello teorico.**
-Un condensatore è un dispositivo che serve per memorizzare una carica elettrica. La caratteristica principale di un condensatore è la sua capacità, $C$, coefficiente tra la carica che immagazzina e la differenza di potenziale tra i suoi terminali.
+**Modello teorico.** Un condensatore è un dispositivo che serve a immagazzinare carica elettrica. La caratteristica principale di un condensatore è la sua capacità, $C$, quoziente tra la carica che immagazzina e la differenza di potenziale tra i suoi terminali.
 
-In questo esperimento si sta per caricare un condensatore inizialmente scaricato attraverso una resistenza, $R$, alimentando il circuito con una pila elettrica, come schematizzato nella figura 1. Dopo aver chiuso il circuito, il corrente circolante inizia a caricare il condensatore, aumentando così il differenziale di potenziale tra i suoi terminali. Pertanto, la caduta di potenziale nella resistenza e il corrente che circola attraverso di essa diminuiscono. In particolare, si può dimostrare che il corrente diminuisce esponenzialmente nel tempo, $t$, in forma
+In questo esperimento si caricherà un condensatore inizialmente scarico attraverso una resistenza, $R$, alimentando il circuito con una pila elettrica, come viene schematizzato nella figura 1. Dopo aver chiuso il circuito, la corrente che circola inizia a caricare il condensatore, cosicché aumenta la differenza di potenziale tra i suoi terminali. Pertanto, la caduta di potenziale sulla resistenza e la corrente che vi circola vanno diminuendo. In particolare, si può dimostrare che la corrente diminuisce esponenzialmente con il tempo, $t$, nella forma
 
 $$I = I_0\, e^{-t/(RC)} \quad (1)$$
 
-in cui $I_0$ è il corrente iniziale, quando il circuito è chiuso in $t = 0$.
+dove $I_0$ è la corrente iniziale, quando il circuito si chiude in $t = 0$.
 
-**Processo sperimentale**
+**Procedimento sperimentale**
 
 1) Misura con il polimetro il valore della resistenza $R$.
 
-2) Con i componenti elettrici a disposizione costruire il circuito elettrico, lasciando aperta inizialmente una delle connessioni alla pila. Si noti che:
-- Il condensatore elettrolitico ha una polarità elettrica definita (vedi figure). Se questa polarità non viene rispettata, il condensatore si danneggerà quando si chiude il circuito e le misure non saranno corrette.
-- Il polimetro è usato come millimetro, su scala di 2 mA. Prima di chiudere il circuito, assicurati che le connessioni di questo strumento siano corrette.
-- Il condensatore deve essere inizialmente scaricato. Per farlo, basta abbattere i due terminali con uno dei cavi. (Fig. 2)
+2) Con i componenti elettrici di cui dispone, costruisca il circuito elettrico, lasciando inizialmente aperta una delle connessioni alla pila. Tenga presente che:
+- Il condensatore elettrolitico ha una polarità elettrica definita (vedere le figure). Se questa polarità non viene rispettata, il condensatore si danneggerà chiudendo il circuito e le misure non saranno corrette.
+- Il polimetro viene utilizzato come milliamperometro, sulla scala da 2 mA. Prima di chiudere il circuito, assicurarsi che le connessioni di questo strumento siano corrette.
+- Il condensatore deve essere inizialmente scarico. Per ottenere ciò, basta mettere in cortocircuito i suoi due terminali con uno dei cavi. (Fig. 2)
 
-3) Chiudere il circuito e, contemporaneamente, avviare il cronometro. Nota il valore del corrente $I$ che circola a intervalli regolari di 10 secondi, fino a un valore massimo di 120 s. La lettura del polimetro non è istantanea, quindi non deve essere tenuta conto per ulteriori calcoli della misurazione all'istante iniziale, $I(t=0)$. Indicare le misure di $I$ nella seconda colonna di una tabella come segue.
+3) Chiuda il circuito e, contemporaneamente, avvii il cronometro. Registri il valore della corrente $I$ che scorre a intervalli regolari di 10 secondi, fino a un tempo massimo di 120 s. La lettura del multimetro non è istantanea, perciò non si deve tenere conto, nei calcoli successivi, della misura all'istante iniziale, $I(t=0)$. Presenti le misure di $I$ nella seconda colonna di una tabella come la seguente.
 
 | $t$ (s) | $I$ ( ) |
 |---------|--------|
@@ -123,15 +115,70 @@ in cui $I_0$ è il corrente iniziale, quando il circuito è chiuso in $t = 0$.
 | $\ldots$ | |
 | 120 | |
 
-4) Trasforma l'equazione (1) per ottenere una dipendenza lineare tra una funzione di $I$ e il tempo $t$. Nota nei valori di questa funzione di $I$ nella terza colonna della tabella precedente.
+4) Trasformi l'equazione (1) per ottenere una dipendenza lineare tra una qualche funzione di $I$ e il tempo $t$. Indichi nella terza colonna della tabella precedente i valori di questa funzione di $I$.
 
-5) Rappresenta graficamente sul cartazzino in millimetri i punti corrispondenti a questa dipendenza lineare.
+5) Rappresenti graficamente sul foglio millimetrato i punti corrispondenti a questa dipendenza lineare.
 
-6) Determina la pendice, $p$, e la pendice ordinata all'origine, $c$, della retta che meglio si adatta a questi punti.
+6) Determina la pendenza, $p$, e l'ordinata all'origine, $c$, della retta che meglio si adatta a questi punti.
 
-7) Sulla base dei valori di $p$ e $c$ ottenuti in 6) e del valore di $R$ misurato in 1), determinare i valori di corrente iniziale, $I_0$, e di capacità del condensatore, $C$.
+7) A partire dai valori di $p$ e $c$ ottenuti in 6) e dal valore di $R$ misurato in 1), determini i valori della corrente iniziale, $I_0$, e della capacità del condensatore, $C$.
 
-8) Supponiamo che la principale fonte di errore in questo esperimento sia la misura del corrente $I$, e che l'incertezza di ogni misura sia $\pm$ un unità nell'ultimo digitato presentato sullo schermo del polimetro. Estima le incertezze di $I_0$ e di $C$.
+8) Si supponga che la principale fonte di errore in questo esperimento sia la misura della corrente $I$, e che l'incertezza di ciascuna misura sia $\pm$ unità nell'ultima cifra visualizzata sul display del multimetro. Si effettui una stima delle incertezze di $I_0$ e di $C$.
+
+<!--fig:start-->
+![[_attachments/P-EXPERIMENTAL-OEF-2013/P-EXPERIMENTAL-OEF-2013_p1_f1.png]]
+*Circuito RC con batteria e amperometro*
+<!--fig:end-->
+
+**Topic:** [[Circuits]], [[Electrostatics]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Error Propagation (metodo)|Error Propagation]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]]
+**Objects:** [[Capacitor (object)|Capacitor]], [[Resistor (object)|Resistor]], [[Battery (object)|Battery]], [[Switch (object)|Switch]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1rPpeUrFn9n1hNKUa77cbX0V6IitCbBA2/view)
+
+<div class="qlang-split" data-lang="en"></div>
+
+**Experimental test. Determination of the capacitance of a capacitor**
+
+**Objective.** The process of charging a capacitor through a resistor will be studied experimentally, and the capacitance of the capacitor will be determined.
+
+**Materials.** - Electrolytic capacitor - Button cell battery. - Electrical resistor. - Multimeter with two probes and two connecting clips (alligator clips). - Two cables with clips. - Stopwatch.
+
+**Theoretical model.** A capacitor is a device used to store electric charge. The main characteristic of a capacitor is its capacitance, $C$, which is the quotient of the charge it stores and the potential difference between its terminals.
+
+In this experiment, an initially uncharged capacitor will be charged through a resistor, $R$, with the circuit powered by an electric cell, as shown schematically in Figure 1. After the circuit is closed, the current flowing through it begins to charge the capacitor, so that the potential difference between its terminals increases. Therefore, the potential drop across the resistor and the current flowing through it both decrease. In particular, it can be shown that the current decreases exponentially with time, $t$, in the form
+
+$$I = I_0\, e^{-t/(RC)} \quad (1)$$
+
+where $I_0$ is the initial current when the circuit is closed at $t = 0$.
+
+**Experimental procedure**
+
+1) Measure the value of the resistance $R$ with the multimeter.
+
+2) Using the electrical components available to you, build the electrical circuit, initially leaving one of the connections to the battery open. Note that:
+- The electrolytic capacitor has a defined electrical polarity (see figures). If this polarity is not observed, the capacitor will be damaged when the circuit is closed, and the measurements will not be correct.
+- The multimeter is used as a milliammeter on the 2 mA scale. Before closing the circuit, make sure that the connections of this instrument are correct.
+- The capacitor must be discharged initially. To achieve this, simply short-circuit its two terminals using one of the wires. (Fig. 2)
+
+3) Close the circuit and, simultaneously, start the stopwatch. Record the value of the current $I$ at regular 10-second intervals, for up to a maximum of 120 s. The multimeter reading is not instantaneous, so the measurement at the initial instant, $I(t=0)$, should not be taken into account in subsequent calculations. Present the measurements of $I$ in the second column of a table such as the following.
+
+| $t$ (s) | $I$ ( ) |
+|---------|--------|
+| 10 | |
+| 20 | |
+| $\ldots$ | |
+| 120 | |
+
+4) Transform equation (1) to obtain a linear dependence between some function of $I$ and time $t$. Enter the values of this function of $I$ in the third column of the table above.
+
+5) Graphically represent on the graph paper the points corresponding to this linear relationship.
+
+6) Determine the slope, $p$, and the y-intercept, $c$, of the line that best fits these points.
+
+7) Using the values of $p$ and $c$ obtained in 6) and the value of $R$ measured in 1), determine the values of the initial current, $I_0$, and the capacitance of the capacitor, $C$.
+
+8) Suppose that the main source of error in this experiment is the measurement of the current $I$, and that the uncertainty of each measurement is $\pm$ units in the last digit displayed on the multimeter screen. Estimate the uncertainties of $I_0$ and $C$.
 
 <!--fig:start-->
 ![[_attachments/P-EXPERIMENTAL-OEF-2013/P-EXPERIMENTAL-OEF-2013_p1_f1.png]]
@@ -143,60 +190,3 @@ in cui $I_0$ è il corrente iniziale, quando il circuito è chiuso in $t = 0$.
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** [[Capacitor (object)|Capacitor]], [[Resistor (object)|Resistor]], [[Battery (object)|Battery]], [[Switch (object)|Switch]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1rPpeUrFn9n1hNKUa77cbX0V6IitCbBA2/view)
-
-<div class="qlang-split" data-lang="en"></div>
-
-**Experimental Test. Determination of a Capacitor's Capacity**
-
-**Objective.**
-An experimental study will be carried out on the charging process of a capacitor through a resistor, and the capacitance of the capacitor will be deduced.
-
-**Materials.**
-- Electrolytic capacitor
-- Dry cell battery (petaca battery)
-- Electrical resistor
-- Multimeter with two probes and two alligator clip connectors
-- Two cables equipped with clips
-- Stopwatch
-
-**Theoretical Model.**
-A capacitor is a device used to store electric charge. Its main characteristic is its capacitance, $C$, defined as the ratio between the charge it stores and the potential difference across its terminals.
-
-In this experiment, a capacitor initially uncharged will be charged through a resistor, $R$, powered by an electric battery, as schematically shown in Figure 1. After closing the circuit, current begins to flow and charge the capacitor, causing the potential difference across its terminals to increase. Consequently, the voltage drop across the resistor and the current flowing through it gradually decrease. Specifically, it can be demonstrated that the current decreases exponentially with time, $t$, according to the expression
-
-$$I = I_0\, e^{-t/(RC)} \quad (1)$$
-
-where $I_0$ is the initial current, measured at the moment the circuit is closed, $t = 0$.
-
-**Experimental Procedure**
-
-1) Use the multimeter to measure the value of the resistor $R$.
-
-2) Using the electrical components available, assemble the electric circuit, initially leaving one of the connections to the battery open. Note that:
-- The electrolytic capacitor has a defined electrical polarity (see figures). If this polarity is not respected, the capacitor will be damaged when closing the circuit and the measurements will not be correct.
-- The multimeter is used as a milliammeter, on the 2 mA scale. Before closing the circuit, ensure that the connections of this instrument are correct.
-- The capacitor must initially be uncharged. To achieve this, simply short-circuit its two terminals using one of the cables. (Fig. 2)
-
-3) Close the circuit and, simultaneously, start the stopwatch. Record the value of the current $I$ flowing at regular intervals of 10 seconds, up to a maximum time of 120 s. The multimeter reading is not instantaneous, so do not consider the measurement taken at the initial instant, $I(t=0)$, for subsequent calculations. Present the measurements of $I$ in the second column of a table as follows.
-
-| $t$ (s) | $I$ ( ) |
-|---------|--------|
-| 10 | |
-| 20 | |
-| $\ldots$ | |
-| 120 | |
-
-4) Transform equation (1) to obtain a linear dependence between some function of $I$ and time $t$. Record in the third column of the above table the values of this function of $I$.
-
-5) Plot graphically on millimeter paper the points corresponding to this linear dependence.
-
-6) Determine the slope, $p$, and the y-intercept, $c$, of the line that best fits these points.
-
-7) Using the values of $p$ and $c$ obtained in 6) and the value of $R$ measured in 1), determine the values of the initial current, $I_0$, and of the capacitor's capacitance, $C$.
-
-8) Assume that the main source of error in this experiment is the measurement of the current $I$, and that the uncertainty of each measurement is $\pm$ one unit in the last digit displayed on the multimeter's screen. Estimate the uncertainties of $I_0$ and of $C$.
-
-<!--fig:start-->
-![[_attachments/P-EXPERIMENTAL-OEF-2013/P-EXPERIMENTAL-OEF-2013_p1_f1.png]]
-*RC circuit with battery and ammeter*
-<!--fig:end-->

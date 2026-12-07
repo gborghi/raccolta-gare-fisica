@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2025 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,object/photon,object/electron,object/battery,object/resistor"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2025 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,object/photon,object/electron,object/battery,object/resistor,topic/modern-quantum-physics,topic/electrostatics,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -85,57 +85,57 @@ e) Teniendo en cuenta lo anterior, haz una estimación de la incertidumbre $\Del
 
 **Problema sperimentale. La costante di Planck**
 
-L'anno 2025 è stato dichiarato dall'UNESCO come l'Anno internazionale della scienza e della tecnologia quantistica per commemorare il centenario della meccanica quantistica e diffondere i suoi progressi e le sue applicazioni alla società. Tuttavia, le origini della teoria quantistica risalgono all'inizio del XX secolo, quando Max Planck propose che la radiazione elettromagnetica si scambiasse sotto forma di quanti di energia, il cui valore è proporzionale alla frequenza della radiazione. Fu Albert Einstein che nel 1905 dimostrò l'esistenza dei quanti di luce, chiamati fotoni, la cui energia è data dall'equazione $E = hf$, dove $f$ è la frequenza dell'onda elettromagnetica e $h$ la costante di Planck, una costante fisica universale. Il rapporto fra frequenza e lunghezza d'onda della radiazione elettromagnetica è dato da $c = \lambda f$, dove $c$ è la velocità della luce.
+L'anno 2025 è stato dichiarato dall'UNESCO Anno Internazionale della Scienza e della Tecnologia Quantistiche per commemorare il centenario della meccanica quantistica e diffondere i suoi progressi e le sue applicazioni nella società. Tuttavia, le origini della teoria quantistica risalgono agli inizi del XX secolo, quando Max Planck propose che la radiazione elettromagnetica venga scambiata sotto forma di quanti di energia, il cui valore è proporzionale alla frequenza della radiazione. Fu Albert Einstein, nel 1905, a dimostrare l'esistenza dei quanti di luce, chiamati fotoni, la cui energia è data dall'equazione $E = hf$, dove $f$ è la frequenza dell'onda elettromagnetica e $h$ è la costante di Planck, una costante fisica universale. La relazione tra la frequenza e la lunghezza d'onda della radiazione elettromagnetica è data da $c = \lambda f$, dove $c$ è la velocità della luce.
 
-In questo problema sperimentale si propone di determinare il valore della costante di Planck $h$ mediante un dispositivo optoelettronica chiamato LED (Light-Emitting Diode).
+In questo problema sperimentale, si propone di determinare il valore della costante di Planck $h$ mediante un dispositivo optoelettronico chiamato LED (Light-Emitting Diode).
 
 **Modello teorico.**
 
-Un LED è un dispositivo che si forma unendo una regione tipo P e una regione tipo N di un semiconduttore. Applicando una differenza di potenziale $V_0$ sufficientemente grande tra i loro terminali si ottiene che elettroni della banda di conduzione della regione N passino alla banda di conduzione della regione P, generando un corrente elettrica $I$, il cui valore dipende esponenzialmente dalla differenza di potenziale $V$ tra P e N. Gli elettroni che passano dalla zona N possono cadere a località della zona P, secesivamente e emettendo fotoni di energia $E = hf$ nel processo.
+Un LED è un dispositivo che si forma unendo una regione di tipo P e una regione di tipo N di un semiconduttore. Applicando tra i suoi terminali una differenza di potenziale $V_0$ sufficientemente grande, si riesce a far sì che elettroni dalla banda di conduzione della regione N passino alla banda di conduzione della regione P, generando una corrente elettrica $I$ il cui valore dipende in modo esponenziale dalla differenza di potenziale $V$ tra P e N. Gli elettroni che passano dalla zona N possono cadere in posizioni della zona P, deeccitandosi ed emettendo fotoni di energia $E = hf$ nel processo.
 
-La differenza di energia $E$ tra le bande di conduzione e valenza ha un valore proprio e caratteristico di ciascun semiconduttore, che dà luogo a LED che emettono luce in diversi colori. Si può dimostrare che esiste un rapporto tra $V_0$ e $E$ dato da
+La differenza di energia $E$ tra le bande di conduzione e di valenza ha un valore proprio e caratteristico di ogni semiconduttore, il che dà origine a LED che emettono luce in colori diversi. Si può dimostrare che tra $V_0$ e $E$ esiste una relazione data da
 
 $$E = eV_0 + C$$
 
-donde $C$ depende de la temperatura y del dopado de las regiones N y P, aunque puede considerarse prácticamente constante. In questo modo, determinando $V_0$ per LED di diversi colori, si può stabilire il rapporto tra $E$ e la frequenza $f$, consentendo di calcolare la costante di Planck.
+Donde $C$ dipende dalla temperatura e dalla drogatura delle regioni N e P, sebbene possa essere considerata praticamente costante. In questo modo, determinando $V_0$ per LED di colori diversi, si può stabilire la relazione tra $E$ e la frequenza $f$, il che consente di calcolare la costante di Planck.
 
 **Montaggio sperimentale.**
 
-Il LED è collegato a due multimetro: uno per misurare la corrente e l'altro per misurare la differenza di potenziale attraverso di esso. La pila fornisce una differenza di potenziale costante, ma, mediante un potentiometro (una resistenza variabile) collegato in parallelo con il LED, è possibile regolare $V$. Misurando $I$ per diversi valori di $V$, si può tracciare la curva caratteristica $I(V)$ del dispositivo, consentendo di determinare $V_0$.
+Il LED è collegato a due multimetri: uno per misurare la corrente e l'altro per misurare la differenza di potenziale ai suoi capi. La pila fornisce una differenza di potenziale costante, ma, mediante un potenziometro (una resistenza variabile) collegato in parallelo con il LED, è possibile regolare $V$. Misurando $I$ per diversi valori di $V$, si può tracciare la curva caratteristica $I(V)$ del dispositivo, il che permetterà di determinare $V_0$.
 
 **Domande.**
 
-La tabella seguente rileva i valori di $V_0$ ottenuti per LED che utilizzano diversi materiali semiconduttori:
+Nella tabella seguente sono riportati i valori di $V_0$ ottenuti per LED che utilizzano materiali semiconduttori diversi:
 
 | LED | $\lambda$ (nm) | $V_0$ (V) |
 |---|---|---|
-➡️Il colore dell'infrarosso è 938 ➡️
-# # Il rosso estremo # # 730 # 1,28 #
-# Rossa # 632 # 1,55
-# Giallo # 593 # 1,70 #
-# Il verde # 535 # 1,91 #
-# Il blu # 464 # 2,30
-# Viola # 405 # 2,58 #
+| Infrarosso | 938 | 0,84 |
+| Rosso estremo | 730 | 1,28 |
+| Rosso | 632 | 1,55 |
+| Giallo | 593 | 1,70 |
+| Verde | 535 | 1,91 |
+| Blu | 464 | 2,30 |
+| Viola | 405 | 2,58 |
 
-a) Rappresenta graficamente i punti $(x, y) = (f, V_0)$ su carta millimetrica.
+a) Rappresenta graficamente sul foglio a quadretti i punti $(x, y) = (f, V_0)$.
 
 b) Determina il valore della pendenza $p$ della retta che meglio si adatta a questi punti.
 
-c) Dal pendente $p$ deduce il valore della costante di Planck, $h$.
+c) A partire dalla pendenza $p$, determina il valore della costante di Planck, $h$.
 
-d) Fare una ragionevole stima dell'incertezza $\Delta p$ della pendenza ottenuta in (b).
+d) Fornisci una stima motivata dell'incertezza $\Delta p$ della pendenza ottenuta nella sezione b).
 
-e) Considerando quanto precede, si deve calcolare l'incertezza $\Delta h$ sul valore della costante di Planck ottenuto in c).
+e) Tenendo conto di quanto sopra, stima l'incertezza $\Delta h$ sul valore della costante di Planck che hai ottenuto in c).
 
-**Dati:** Carico dell'elettrone, $e = 1{,}602 \times 10^{-19}$ C; velocità della luce in vuoto, $c = 3 \times 10^{8}$ m/s.
+**Dati:** Carica dell'elettrone, $e = 1{,}602 \times 10^{-19}$ C; velocità della luce nel vuoto, $c = 3 \times 10^{8}$ m/s.
 
 <!--fig:start-->
 ![[_attachments/2025 36 OAF 2025 PRUEBA EXPERIMENTAL/2025 36 OAF 2025 PRUEBA EXPERIMENTAL_p1_f1.png]]
-*Figura 1: diagramma semiconduttore a connessione P-N LED*
+*Figura 1: Diagramma del semiconduttore a giunzione P-N a LED*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2025 36 OAF 2025 PRUEBA EXPERIMENTAL/2025 36 OAF 2025 PRUEBA EXPERIMENTAL_p2_f2.png]]
-*Figure 2: circuito LED con voltmeter e ammeter*
+*Figura 2: Circuito a LED con voltmetro e amperometro*
 <!--fig:end-->
 
 **Topic:** [[Modern-Quantum Physics]], [[Electrostatics]], [[Circuits]]
@@ -206,4 +206,3 @@ e) Taking the above into account, estimate the uncertainty $\Delta h$ in the val
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** [[Photon (object)|Photon]], [[Electron (object)|Electron]], [[Battery (object)|Battery]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1W342HHradFll13G2YSd5asEOdL5d9oxX/view)
-

@@ -87,8 +87,8 @@ Consider a $100$ W small isotropic source of blue light of wavelength $4500\ \te
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Photon (object)|Photon]], [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VvUPICFBSWCOYqVNtAwzaOEUAWIOa0tm/view)
-**Risposta:** **a) τ_e = 0.64 s (con 4r² al posto di πr² il risultato è accettato) · b) nessun elettrone: il lavoro di estrazione è 2.20 eV e all'elettrone servono ancora 1.41 s · c) N_e = 1.8×10¹³ s⁻¹ · d) J_max = 2.88×10⁻² A/m²**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1a2zPO4mmwgmYkikFTfkL0l24rMCOXJAV/view)
+**Risposta:** **a) τ_e = 0.64 s (con 4r² al posto di πr² il risultato è accettato) · b) nessun elettrone: il lavoro di estrazione è 2.20 eV e all'elettrone servono ancora 1.41 s · c) N_e = 1.8×10¹³ s⁻¹ · d) J_max = 2.88×10⁻² A/m²**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -111,6 +111,8 @@ D) [1 marchio] Supponendo inoltre che tutti i fotovoltai emessi si muovano norma
 **Objects:** [[Photon (object)|Photon]], [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VvUPICFBSWCOYqVNtAwzaOEUAWIOa0tm/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1a2zPO4mmwgmYkikFTfkL0l24rMCOXJAV/view)
+
+**Risposta:** **a) τ_e = 0.64 s (con 4r² al posto di πr² il risultato è accettato) · b) nessun elettrone: il lavoro di estrazione è 2.20 eV e all'elettrone servono ancora 1.41 s · c) N_e = 1.8×10¹³ s⁻¹ · d) J_max = 2.88×10⁻² A/m²**
 
 
 
@@ -141,15 +143,15 @@ One mole of an ideal monoatomic gas goes through a linear process from A to B as
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VvUPICFBSWCOYqVNtAwzaOEUAWIOa0tm/view)
-**Risposta:** **W_max = (7/128)·b²/a ≈ 909 J (con P = −aV + b, tra V_A = b/(2a) e V_B = 5b/(8a))**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1a2zPO4mmwgmYkikFTfkL0l24rMCOXJAV/view)
+**Risposta:** **W_max = (7/128)·b²/a ≈ 909 J (con P = −aV + b, tra V_A = b/(2a) e V_B = 5b/(8a))**
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**3. [16 punti] Progressi di lavoro**
+**3. [16 punti] Lavoro in corso**
 
-Un mole di un gas monoatomo ideale passa attraverso un processo lineare da A a B come mostrato nel diagramma di pressione-volume ($P$-$V$). La temperatura a A è $T_A = 227\ ^\circ\text{C}$. Il processo è tale che la temperatura diminuisce e il calore viene continuamente fornito al gas. Il rapporto tra il calore specifico alla pressione costante e quello al volume costante è $5/3$. Ottenere l'espressione per il lavoro massimo ($W_\text{max}$) che il gas può eseguire in tale processo. Calcolare $W_\text{max}$.
+Una mole di un gas monoatomico ideale subisce un processo lineare da A a B, come mostrato nel diagramma pressione-volume ($P$-$V$). La temperatura in A è $T_A = 227\ ^\circ\text{C}$. Il processo è tale che la temperatura diminuisce e al gas viene fornito calore in modo continuo. Il rapporto tra il calore specifico a pressione costante e quello a volume costante è $5/3$. Si determini l'espressione per il lavoro massimo ($W_\text{max}$) che il gas può compiere in un tale processo. Si calcoli $W_\text{max}$.
 
 ```tikz
 \begin{document}
@@ -169,6 +171,7 @@ Un mole di un gas monoatomo ideale passa attraverso un processo lineare da A a B
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VvUPICFBSWCOYqVNtAwzaOEUAWIOa0tm/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1a2zPO4mmwgmYkikFTfkL0l24rMCOXJAV/view)
+**Risposta:** **W_max = (7/128)·b²/a ≈ 909 J (con P = −aV + b, tra V_A = b/(2a) e V_B = 5b/(8a))**
 
 
 
@@ -229,17 +232,17 @@ $$D = \frac{d}{d\theta}\left[\tan^{-1}(q\tan\theta)\right] = \frac{1}{1 + (q\tan
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1VvUPICFBSWCOYqVNtAwzaOEUAWIOa0tm/view)
-**Risposta:** **a) E₀ = λ(cos θ x̂ + sin θ ŷ)/(2πε₀a) · b) E = (λ/(2πε₀a))·√(1 + sin²θ tan²α)·(cos θ x̂ + sin θ ŷ) · c) F = 0 · d) τ = −(λQ/(2πε₀))·tan(α/2) lungo x̂ (τ_y = τ_z = 0) · e) T = 2πa·√(2πε₀M/(Qλ)) = 1.17 s · f) U(α) = −(λQ/(πε₀))·ln(cos(α/2)) · g) α_max = 2·arccos[exp(−ω₀²T²/(32π²))] = 10.66°**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1a2zPO4mmwgmYkikFTfkL0l24rMCOXJAV/view)
+**Risposta:** **a) E₀ = λ(cos θ x̂ + sin θ ŷ)/(2πε₀a) · b) E = (λ/(2πε₀a))·√(1 + sin²θ tan²α)·(cos θ x̂ + sin θ ŷ) · c) F = 0 · d) τ = −(λQ/(2πε₀))·tan(α/2) lungo x̂ (τ_y = τ_z = 0) · e) T = 2πa·√(2πε₀M/(Qλ)) = 1.17 s · f) U(α) = −(λQ/(πε₀))·ln(cos(α/2)) · g) α_max = 2·arccos[exp(−ω₀²T²/(32π²))] = 10.66°**
 
 
 <div class="qlang-split" data-lang="it"></div>
 
 **4. [16 punti] TikTok elettrostatico**
 
-Considera una barra sottile verticale fissa infinita (mostrata dal colore rosso nella figura di seguito) di densità di carica lineare $\lambda$ lungo l'asse $z$ all'origine (vedere figura di seguito). Un anello con carica uniforme di carica totale $Q$, massa $M$ e raggio $a$ è posizionato con il suo centro all'origine nel piano $x$-$y$. Il punto P è un punto arbitrario sull'anello. La proiezione del punto P sul piano $x$-$y$ fa un angolo $\theta$ rispetto all'asse $x$ nella direzione anticlockwise vista dall'alto.
+Si consideri un'asta sottile verticale infinita e fissa (indicata in rosso nella figura sottostante), avente densità lineare di carica $\lambda$ lungo l'asse $z$ nell'origine (vedi figura sottostante). Un anello uniformemente carico, con carica totale $Q$, massa $M$ e raggio $a$, è collocato con il centro nell'origine nel piano $x$-$y$. Il punto P è un punto arbitrario sull'anello. La proiezione del punto P sul piano $x$-$y$ forma un angolo $\theta$ rispetto all'asse $x$ in senso antiorario, visto dall'alto.
 
-L'anello viene ora dato una velocità angolare iniziale $\omega_0$ circa l'asse $x$. Definitiamo l'angolo $\alpha$ che il piano dell'anello fa con il piano $x$-$y$. Questo è illustrato disegnando il segmento AB della linea nel piano dell'anello. Inizialmente $\alpha = 0$. Ignora la gravità.
+Ora all'anello viene impartita una velocità angolare iniziale $\omega_0$ attorno all'asse $x$. Definiamo l'angolo $\alpha$ che il piano dell'anello forma con il piano $x$-$y$. Ciò è illustrato tracciando il segmento AB nel piano dell'anello. Inizialmente $\alpha = 0$. Si trascuri la gravità.
 
 ```tikz
 \begin{document}
@@ -263,23 +266,23 @@ L'anello viene ora dato una velocità angolare iniziale $\omega_0$ circa l'asse 
 \end{document}
 ```
 
-Potreste trovare utile la seguente differenziazione
+Potresti trovare utile la seguente distinzione.
 
 $$D = \frac{d}{d\theta}\left[\tan^{-1}(q\tan\theta)\right] = \frac{1}{1 + (q\tan\theta)^2}\left[q(\sec^2\theta)\right] \quad (4.1)$$
 
-a) [1 marchio] Indicare un'espressione per il campo elettrico ($\vec{E}_0$) dovuto all'asta infinita in un punto dell'anello quando $\alpha=0$ in termini di $x$, $y$ e $\theta$, e quantità correlate.
+(a) [1 punto] Indica un'espressione per il campo elettrico ($\vec{E}_0$) dovuto alla sbarra infinita in un punto sull'anello quando $\alpha=0$, in termini di $x$, $y$ e $\theta$, e di grandezze correlate.
 
-b) [2 punti] In un istante l'anello fa un angolo $\alpha$. Derivare un'espressione per il campo elettrico $\vec{E}$ dovuto all'asta infinita in un punto dell'anello in termini di $\theta$ e $\alpha$.
+(b) [2 punti] In un certo istante, l'anello forma un angolo $\alpha$. Deriva un'espressione per il campo elettrico $\vec{E}$ dovuto alla sbarra infinita in un punto dell'anello, in termini di $\theta$ e $\alpha$.
 
-c) [1 marchio] Trova la forza netta $\vec{F}$ che agisce sull'anello.
+(c) [1 punto] Determina la forza risultante $\vec{F}$ che agisce sull'anello.
 
-d) [5 punti] Trova la coppia netta $\vec{\tau}$ che agisce sull'anello in termini di $\alpha$ e solo delle costanti. Torque di tracciato qualitativo in funzione di $\alpha$.
+(d) [5 punti] Determina la coppia risultante $\vec{\tau}$ che agisce sull'anello, espressa solo in termini di $\alpha$ e delle costanti. Traccia qualitativamente il grafico della coppia in funzione di $\alpha$.
 
-(e) [2 punti] Che l'anello sia in equilibrio rispetto a $\alpha = 0$. Derivare un'espressione per il periodo di tempo $T$ di piccole oscillazioni dell'anello in termini di $\lambda$ e $Q$. Prendi $\lambda = 0.1\ \mu\text{C/m}$, $Q = 2.0\ \mu\text{C}$, $M = 50.0\ \text{g}$, raggio $a = 5.0\ \text{cm}$ e $\omega_0 = 1.0\ \text{rad/s}$. Calcolare $T$.
+(e) [2 punti] Si supponga che l'anello sia in equilibrio rispetto a $\alpha = 0$. Si ricavi un'espressione per il periodo $T$ delle piccole oscillazioni dell'anello in funzione di $\lambda$ e $Q$. Si assumano $\lambda = 0.1\ \mu\text{C/m}$, $Q = 2.0\ \mu\text{C}$, $M = 50.0\ \text{g}$, il raggio $a = 5.0\ \text{cm}$ e $\omega_0 = 1.0\ \text{rad/s}$. Si calcoli $T$.
 
-(f) [2,5 punti] Trovare un'espressione per l'energia potenziale $U$ dell'anello in termini di $\alpha$. Grafica qualitativa $U$ come funzione di $\alpha$. Prendiamo lo zero di energia potenziale per essere $\alpha = 0$.
+(f) [2,5 punti] Trova un'espressione per l'energia potenziale $U$ dell'anello in funzione di $\alpha$. Rappresenta qualitativamente $U$ in funzione di $\alpha$. Si ponga lo zero dell'energia potenziale in $\alpha = 0$.
 
-(g) [2,5 marchi] Ottenere l'espressione del valore massimo di $\alpha$ ($\alpha_\text{max}$) in termini di $\omega_0$. Calcolare $\alpha_\text{max}$.
+(g) [2,5 punti] Ottieni l'espressione del valore massimo di $\alpha$ ($\alpha_\text{max}$) in funzione di $\omega_0$. Calcola $\alpha_\text{max}$.
 
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Gauss's Law (metodo)|Gauss's Law]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
@@ -287,6 +290,7 @@ d) [5 punti] Trova la coppia netta $\vec{\tau}$ che agisce sull'anello in termin
 **Objects:** [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1VvUPICFBSWCOYqVNtAwzaOEUAWIOa0tm/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1a2zPO4mmwgmYkikFTfkL0l24rMCOXJAV/view)
+**Risposta:** **a) E₀ = λ(cos θ x̂ + sin θ ŷ)/(2πε₀a) · b) E = (λ/(2πε₀a))·√(1 + sin²θ tan²α)·(cos θ x̂ + sin θ ŷ) · c) F = 0 · d) τ = −(λQ/(2πε₀))·tan(α/2) lungo x̂ (τ_y = τ_z = 0) · e) T = 2πa·√(2πε₀M/(Qλ)) = 1.17 s · f) U(α) = −(λQ/(πε₀))·ln(cos(α/2)) · g) α_max = 2·arccos[exp(−ω₀²T²/(32π²))] = 10.66°**
 
 
 
@@ -348,58 +352,58 @@ Using the profile plots, write the radius of the water drop ($R$ in mm) and the 
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** [[Lens (object)|Lens]], [[Droplet (object)|Droplet]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1VvUPICFBSWCOYqVNtAwzaOEUAWIOa0tm/view)
-**Risposta:** **valori della soluzione ufficiale (sperimentale): a) 440 pixel per centimetro (intervallo accettato 432-448) · b) gocce 1-5: R = 0.155, 0.182, 0.283, 0.328, 0.131 cm (la tabella di calcolo ufficiale riporta 0.323 cm per la goccia 4); M = D/d = 3.25, 2.40, 1.72, 1.58, 4.44; d = 1/110 cm · c) 1/M = 3/4 − (1/(3R))·(h + 2t/3); dal grafico di 1/M in funzione di 1/(3R), pendenza 2.67 mm, h = 2.34 mm (intervallo accettato 2.34 mm ± 5%)**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1a2zPO4mmwgmYkikFTfkL0l24rMCOXJAV/view)
+**Risposta:** **valori della soluzione ufficiale (sperimentale): a) 440 pixel per centimetro (intervallo accettato 432-448) · b) gocce 1-5: R = 0.155, 0.182, 0.283, 0.328, 0.131 cm (la tabella di calcolo ufficiale riporta 0.323 cm per la goccia 4); M = D/d = 3.25, 2.40, 1.72, 1.58, 4.44; d = 1/110 cm · c) 1/M = 3/4 − (1/(3R))·(h + 2t/3); dal grafico di 1/M in funzione di 1/(3R), pendenza 2.67 mm, h = 2.34 mm (intervallo accettato 2.34 mm ± 5%)**
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**5. Se il Prof. Snell aveva uno smartphone.**
+**5. [16 punti] Se il Prof. Snell avesse uno smartphone**
 
-Un tipico schermo di smartphone è composto principalmente da due componenti: un foglio di vetro sensibile al tatto (dove si muove il dito per gestire il telefono) di spessore $t$ in alto e un schermo LCD al di sotto che consiste in una serie regolare di "elementi RGB" che emettono luce. Questi elementi hanno una separazione di $d$ tra loro. C'è un gap di profondità $h$ tra il vetro sensibile al tatto e lo schermo LCD (vedi figura 1. (1) per una visione trasversale). Stimo stimando il valore di $h$ dal seguente esperimento.
+Un tipico schermo di smartphone è composto principalmente da due componenti: in alto, una lastra di vetro sensibile al tocco (sulla quale si muove il dito per utilizzare il telefono) dello spessore $t$, e, sotto di essa, uno schermo LCD costituito da una matrice regolare di "elementi RGB" che emettono luce. Questi elementi sono distanziati tra loro di $d$. Tra il vetro sensibile al tocco e lo schermo LCD c'è uno strato d'aria sottile, di profondità $h$ (per una vista in sezione trasversale, si veda la Fig. (1)). Stimiamo il valore di $h$ a partire dal seguente esperimento.
 
 <!--fig:start-->
-**Quesito 5**
+**Domanda 5**
 ![[INPhO2023-Question_p4_f1.png]]
 <!--fig:end-->
 
-In questo esercizio usiamo due smartphone (S-I e S-II)  S-I è lo strumento di destinazione in cui vogliamo stimare $h$, e S-II è lo strumento di misurazione che può catturare le foto dello schermo di S-I che poi analizziamo utilizzando un software di elaborazione delle immagini.
+In questo esercizio utilizziamo due smartphone (S-I e S-II): S-I è lo strumento di riferimento in cui vogliamo stimare $h$, mentre S-II è lo strumento di misura in grado di scattare foto dello schermo di S-I, foto che poi analizziamo mediante un software di elaborazione delle immagini.
 
-Un'immagine digitale catturata dalla fotocamera di uno smartphone (S-II qui) è composta da elementi di immagine discreti chiamati pixel. L'immagine catturata da S-II viene elaborata tramite un software. L'immagine è disegnata con una linea di riferimento di colore rosso (vedi figura 1). 3(a)). Il software traccia il "valore di luminosità" in ogni punto della linea di riferimento come funzione del numero di pixel dall'estremità sinistra della linea. Quindi, il numero di pixel è un marcatore per la distanza qui. Prima di tutto, dobbiamo calibrare la distanza in termini di numero di pixel.
+Un'immagine digitale catturata dalla fotocamera di uno smartphone (qui S-II) è composta da elementi d'immagine discreti chiamati pixel. L'immagine catturata da S-II viene elaborata tramite un software. Sull'immagine viene tracciata una linea di riferimento del colore rosso (vedi Fig. 3(a)). Il software rappresenta graficamente il "valore di luminosità" in ogni punto della linea di riferimento in funzione del numero di pixel a partire dall'estremità sinistra della linea. Quindi, qui il numero di pixel funge da indicatore della distanza. Innanzitutto, dobbiamo calibrare la distanza in termini di numero di pixel.
 
-Il telefono S-I è tenuto orizzontale e il display è tenuto ON. Un comando viene posto sullo schermo. S-II è fissato sopra S-I per catturare immagini. L'immagine dello schermo catturato è mostrata nella figura (2).
+Il telefono S-I viene mantenuto in posizione orizzontale e il display viene mantenuto acceso. Un righello viene posizionato sul suo schermo. S-II viene fissato sopra S-I per catturare immagini. L'immagine dello schermo catturata è mostrata nella Fig. (2).
 
 <!--fig:start-->
-**Quesito 5**
+**Domanda 5**
 ![[INPhO2023-Question_p4_f2.png]]
 <!--fig:end-->
 
-La figura 3 ((a) mostra una parte dell'immagine della regola e il suo profilo di valore di luminosità lungo la linea di riferimento rossa nella figura. 3(b).
+La Figura 3(a) mostra una parte dell'immagine del righello e il suo profilo dei valori di luminosità lungo la linea di riferimento rossa nella Fig. 3(b).
 
 <!--fig:start-->
-**Quesito 5**
+**Domanda 5**
 ![[INPhO2023-Question_p4_f3.png]]
 <!--fig:end-->
 
-a) [2 segni] Indicare il numero di pixel utilizzati dalla fotocamera di S-II per catturare un centimetro dello schermo di S-I.
+(a) [2 punti] Indica il numero di pixel utilizzati dalla telecamera di S-II per catturare un centimetro dello schermo di S-I.
 
-(b) [5 punti] La struttura è la stessa dell'ultima parte. Successivamente, alcune piccole gocce d'acqua vengono posizionate sullo schermo di vetro di S-I accanto alla regola (vedere Fig. 4 (a) e 4 (b) per una vista superiore e laterale, rispettivamente). Modelliamo ogni goccia come l'obiettivo emisferico di raggio $R$ che ingrandisce l'array degli elementi RGB dello schermo LCD di S-I (vedi Figura. 4 ((c); la cifra non è in scala).
+(b) [5 punti] Manteniamo la configurazione identica a quella della parte precedente. Successivamente, alcune piccole gocce d'acqua vengono posizionate sullo schermo di vetro di S-I, accanto alla riga graduata (si vedano le Figg. 4(a) e 4(b) per una vista dall'alto e una vista laterale, rispettivamente). Modelliamo ogni goccia come una lente emisferica di raggio $R$ che ingrandisce la matrice di elementi RGB dello schermo LCD di S-I (si veda la Fig. 4(c); la figura non è in scala).
 
 <!--fig:start-->
-**Quesito 5**
+**Domanda 5**
 ![[INPhO2023-Question_p5_f1.png]]
 <!--fig:end-->
 
-La figura 4 ((d) mostra l'immagine ingrandita dell'archivio degli elementi RGB dello schermo visto dall'alto attraverso una delle gocce. Questa immagine viene catturata da S-II mantenendo le impostazioni della fotocamera e la distanza identiche alla parte precedente. I profili di valore luminoso delle immagini delle cinque gocce scelte lungo le linee di riferimento sono riportati nella figura. (5) nella pagina successiva.
+La Figura 4(d) mostra l'immagine ingrandita della matrice degli elementi RGB dello schermo, vista dall'alto attraverso una delle gocce. Questa immagine viene acquisita da S-II mantenendo le impostazioni della fotocamera e la distanza uguali a quelle della parte precedente. I profili dei valori di luminosità delle immagini delle cinque gocce selezionate lungo le linee di riferimento sono mostrati nella Fig. (5) a pagina seguente.
 
-Utilizzando le schede di profilo, scrivere il raggio della goccia d'acqua ($R$ in mm) e la corrispondente ingrandimento ($M$) della separazione $d$ tra l'insieme degli elementi RGB di S-I per ciascuna lente di goccia d'acqua. Per riportare i dati, utilizzare la tabella della scheda Risposte riassunte. Descrivi il metodo utilizzato e i calcoli nella scheda Risposte dettagliate.
+Utilizzando i grafici del profilo, indica il raggio della goccia d'acqua ($R$ in mm) e l'ingrandimento corrispondente ($M$) della separazione $d$ tra l'array di elementi RGB di S-I per ciascuna lente a goccia d'acqua. Usa la tabella presente nel foglio delle Risposte riassuntive per riportare i tuoi dati. Descrivi il metodo utilizzato e i calcoli nel foglio delle Risposte dettagliate.
 
 <!--fig:start-->
-**Quesito 5**
+**Domanda 5**
 ![[INPhO2023-Question_p6_f1.png]]
 <!--fig:end-->
 
-c) [9 punti] Per il smartphone specificato, $t = 0.50\ \text{mm}$, gli indici di rifrazione del vetro sensibile al tatto, della goccia d'acqua e dell'aria devono essere rispettivamente $3/2$, $4/3$ e $1$. Utilizzando la tabella dati della parte precedente, disegnare un grafico lineare appropriato per ottenere la distanza ($h$) degli elementi RGB dal vetro sensibile al tatto. Per inserire i dati utilizzati per tracciare il grafico, utilizzare la tabella riportata nella scheda di risposte riassumere. Indicare il calcolo teorico dettagliato nella scheda delle risposte dettagliate.
+(c) [9 punti] Per lo smartphone dato, $t = 0.50\ \text{mm}$, gli indici di rifrazione del vetro tattile, della goccia d'acqua e dell'aria saranno rispettivamente $3/2$, $4/3$ e $1$. Utilizzando la tabella dei dati della parte precedente, traccia un grafico lineare appropriato per ottenere la distanza ($h$) degli elementi RGB dal vetro tattile. Usa la tabella fornita nel foglio delle risposte riassuntive per inserire i dati utilizzati per tracciare il grafico. Mostra il tuo calcolo teorico dettagliato nel foglio delle risposte dettagliate.
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -407,3 +411,4 @@ c) [9 punti] Per il smartphone specificato, $t = 0.50\ \text{mm}$, gli indici di
 **Objects:** [[Lens (object)|Lens]], [[Droplet (object)|Droplet]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1VvUPICFBSWCOYqVNtAwzaOEUAWIOa0tm/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1a2zPO4mmwgmYkikFTfkL0l24rMCOXJAV/view)
+**Risposta:** **valori della soluzione ufficiale (sperimentale): a) 440 pixel per centimetro (intervallo accettato 432-448) · b) gocce 1-5: R = 0.155, 0.182, 0.283, 0.328, 0.131 cm (la tabella di calcolo ufficiale riporta 0.323 cm per la goccia 4); M = D/d = 3.25, 2.40, 1.72, 1.58, 4.44; d = 1/110 cm · c) 1/M = 3/4 − (1/(3R))·(h + 2t/3); dal grafico di 1/M in funzione di 1/(3R), pendenza 2.67 mm, h = 2.34 mm (intervallo accettato 2.34 mm ± 5%)**

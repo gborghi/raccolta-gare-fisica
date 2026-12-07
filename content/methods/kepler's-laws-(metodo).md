@@ -5,8 +5,6 @@ concept_id: method_kepler's_laws
 tags:
   - graph/method
 ---
-<img class="concept-icon" src="../static/concept-icons/keplers-laws-metodo.svg" alt="" loading="lazy">
-
 
 
 *Method* — **462** problemi/quesiti.

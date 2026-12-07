@@ -10,6 +10,9 @@ pdf: gare di altri paesi/India/biologia/IOQB2021-PartII-Questions-en.pdf
 cluster: Meccanica
 n_problemi: '1'
 tags:
+  - topic/conservation-of-energy
+  - topic/special-relativity
+  - topic/fluid-mechanics
   - kg/prova
   - anno/2021
   - paese/India

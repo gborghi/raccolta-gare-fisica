@@ -64,9 +64,9 @@ One mole of gas undergoes a linear process as shown in Fig. (18).
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PART - C**
+**PARTE - C**
 
-Un mole di gas subisce un processo lineare come mostrato nella figura. (18).
+Una mole di gas subisce un processo lineare come mostrato nella Fig. (18).
 
 ```tikz
 \begin{document}
@@ -82,25 +82,25 @@ Un mole di gas subisce un processo lineare come mostrato nella figura. (18).
 \end{document}
 ```
 
-1. Esprimere $P$ in termini di $\{V, V_0, P_0\}$. **[1]**
+1. Esprimi $P$ in funzione di $\{V, V_0, P_0\}$. **[1]**
 
-2. Supponendo che il gas sia ideale, si ottiene l'espressione per $T$ in termini di costante del gas $R$ e $\{V, V_0, P_0\}$. **[1]**
+2. Ipotizzando che il gas sia ideale, si ricavi l'espressione per $T$ in funzione della costante del gas $R$ e di $\{V, V_0, P_0\}$. **[1]**
 
-3. Ottenere l'espressione per il cambiamento di volume con temperatura $(dV/dT)$ in termini di $\{R, V, V_0, P_0\}$. **[1]**
+3. Ottenere l'espressione per la variazione di volume in funzione della temperatura $(dV/dT)$ in termini di $\{R, V, V_0, P_0\}$. **[1]**
 
-4. La temperatura massima del processo deve essere $T_{\max}$. Esprimere $T_{\max}$ in termini di $\{V_0, P_0, R\}$. **[1]**
+4. Sia $T_{\max}$ la temperatura massima nel processo. Esprimi $T_{\max}$ in funzione di $\{V_0, P_0, R\}$. **[1]**
 
-5. Segna il diagramma $T-V$. ($T$ sull'asse $y$ e $V$ sull'asse $x$) **[1.5]**
+5. Disegna lo schema $T-V$. ($T$ sull'asse $y$ e $V$ sull'asse $x$.) **[1.5]**
 
-6. Let $C_p/C_v = \gamma$, dove $C_p$ ($C_v$) è calore specifico a pressione costante (volume). Capacità termico espressa $C_v$ in termini di $R$ e $\gamma$. **[0.5]**
+6. Sia $C_p/C_v = \gamma$, dove $C_p$ ($C_v$) è il calore specifico a pressione (volume) costante. Esprimi la capacità termica $C_v$ in funzione di $R$ e $\gamma$. **[0.5]**
 
-7. Usando la prima legge della termodinamica, si ottiene l'espressione per calore specifico $C$ per il processo lineare di cui sopra in termini di $\{R, \gamma, V_0, V\}$. **[3]**
+7. Utilizzando la prima legge della termodinamica, si ricavi l'espressione per il calore specifico $C$ relativo al processo lineare di cui sopra, in funzione di $\{R, \gamma, V_0, V\}$. **[3]**
 
-8. Supponiamo che la miscela sia costituita da mezzo mole di monoatomo e mezzo mole di gas diatomico. Ottenere $\gamma$ per questa miscela. **[0.5]**
+8. Si supponga che la miscela sia composta da mezzo mole di gas monoatomico e da mezzo mole di gas diatomico. Si determini $\gamma$ per questa miscela. **[0.5]**
 
-9. Per la miscela descritta nella parte (8), ottenere $C$ in termini di $\{R, V, V_0\}$. **[1]**
+9. Per la miscela descritta nella Parte (8), esprimere $C$ in funzione di $\{R, V, V_0\}$. **[1]**
 
-10. Il plot $C/R$ (sulla $y$-asse) vs $V/V_0$ ($x$-asse). **[2.5]**
+10. Traccia il grafico di $C/R$ (sull'asse $y$) in funzione di $V/V_0$ (asse $x$). **[2.5]**
 
 [Marchi: $1 + 1 + 1 + 1 + 1.5 + 0.5 + 3 + 0.5 + 1 + 2.5 = 13$]
 

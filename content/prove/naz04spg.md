@@ -50,48 +50,36 @@ La griglia prosegue nelle pagine successive con i criteri di valutazione delle p
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Graph Linearization (metodo)|Graph Linearization]], [[Error Propagation (metodo)|Error Propagation]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1qyOZOPpB2EFf9rYS8kKMlmJ-5u6Tm4b-/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1-PNapXFvCdsjnGpj70KYp5Zvv8lFzXni/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Indice di rifrazione di un liquido** (totale 200 punti)
+**Refractive Index of a Liquid** (total 200 points)
 
-*Griglia di valutazione — Gara Nazionale Sperimentale 2004 (22 Aprile 2004)*
+*Assessment Grid — 2004 National Experimental Competition (22 April 2004)*
 
-The document shall be the evaluation grid for the experimental test. The test assigns the candidate the task of determining the refractive index of an unknown liquid contained in a sealed cylindrical container, using the spindle method to track the reflected light rays. The following structure is reconstructed from the grid:
+The document is the assessment rubric for the experimental test. In the test, the candidate is tasked with determining the refractive index of an unknown liquid contained in a sealed cylindrical vessel, using the pin method to trace the refracted light rays. From the rubric, the following structure is reconstructed:
 
-**1.a — Preparazione (12,5 pt)**
+**1.a — Preparation (12.5 pts)**
 
-They are assessed:
-- the cylinder/container contour drawn correctly;
-- the contour of the meniscus of the liquid;
-- a clear contour without appreciable optical aberrations.
+The following are assessed: - the cylinder/container outline drawn correctly; - the outline of the liquid meniscus; - a clean outline with no appreciable optical aberrations.
 
-**1.b  Lighting and measurements with spikes (85 pt)**
+**1.b — Illumination and Pin Measurements (85 pts)**
 
-They are assessed:
-- observational phase approaches: distribution of the appropriate observation angles according to the radius of the container; incidence angles in the range $19^\circ$–$35^\circ$;
-- measures to reduce alignment errors: number of spikes $> 2$ per radius, or verified alignment; well-defined optical path;
-- a drawing of the reflected beams: ordered and legible; the direction of the beam coordinate clearly defined;
-- valori corretti degli angoli di incidenza $i$ e di rifrazione $r$.
+The following are assessed: - measures in the observation phase: appropriate distribution of observation angles based on the radius of the vessel; incidence angles within the range $19^\circ$–$35^\circ$; - measures to reduce alignment errors: number of pins $> 2$ per radius, or verified alignment; well-defined optical path; - drawing of the refracted rays: orderly and legible; direction coordinate of the ray well defined; - correct values of the incidence angle $i$ and the refraction angle $r$.
 
-**1.c  Data processing (19.5 pts)**
+**1.c — Data Processing (19.5 pts)**
 
-They are assessed:
-- calculation of the values of $\sin i$ and $\sin r$ for each pair of beams;
-- calculation of the mean $\sin i / \sin r$;
-- the construction of the graph $\sin i$ vs $\sin r$ and determination of the slope of the straight average;
-- determination of $n$ by Snell's law: $n = \dfrac{\sin i}{\sin r}$;
-- insertion and propagation of measurement uncertainties.
+The following are evaluated: - calculation of the values of $\sin i$ and $\sin r$ for each pair of rays; - calculation of the mean of $\sin i / \sin r$; - construction of the graph of $\sin i$ versus $\sin r$ and determination of the slope of the mean line; - determination of $n$ using Snell's law: $n = \dfrac{\sin i}{\sin r}$; - insertion and propagation of measurement uncertainties.
 
-The grid continues on the following pages with the evaluation criteria for the remaining parts of the test.
+The grid continues on the following pages with the assessment criteria for the remaining parts of the test.
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Graph Linearization (metodo)|Graph Linearization]], [[Error Propagation (metodo)|Error Propagation]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1qyOZOPpB2EFf9rYS8kKMlmJ-5u6Tm4b-/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1-PNapXFvCdsjnGpj70KYp5Zvv8lFzXni/view)

@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2019 · Prova 3 · Focalizzazione magnetica — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,object/electron,object/screen"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2019 · Prova 3 · Focalizzazione magnetica — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,object/electron,object/screen,topic/electromagnetism,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -52,24 +52,24 @@ Consideramos que todos los electrones salen del ánodo a lo largo del eje del tu
 
 **P3 Approccio magnetico**
 
-L'approccio magnetico consiste nel focalizzare un fascio di elettroni su un punto utilizzando un campo magnetico che fa volte di lente. L'approccio magnetico ha molte applicazioni: è utilizzato, ad esempio, nei tubi di raggi catodici, nei microscopi elettronici, negli acceleratori di particelle e negli strumenti medici di diagnosi.
+La focalizzazione magnetica consiste nel concentrare un fascio di elettroni su un punto mediante un campo magnetico che funge da «lente». La focalizzazione magnetica ha molte applicazioni: viene utilizzata, ad esempio, nei tubi a raggi catodici, nei microscopi elettronici, negli acceleratori di particelle e negli strumenti medici per la diagnostica.
 
-In questo problema, studiamo un cannone di elettroni con sistema di messa a fuoco magnetica. Gli elettroni emessi da un filamento incandescente (cattode) sono accelerati mediante una differenza di potenziale fino all'anodo, al quale arrivano a velocità $v_0$. Il fascio passa quindi attraverso una coppia di schede deflettrici orizzontali con un campo elettrico uniforme perpendicolare al fascio: $E = E_0 \cos 2\pi f t$. Infine, il fascio penetra in una regione con un campo magnetico $B$ uniforme e parallelo all'asse del tubo, che agisce dall'uscita delle lastre allo schermo.
+In questo problema studieremo un cannone elettronico dotato di sistema di focalizzazione magnetica. Gli elettroni emessi da un filamento incandescente (catodo) vengono accelerati mediante una differenza di potenziale fino all'anodo, al quale giungono con velocità $v_0$. Successivamente, il fascio attraversa una coppia di piastre deflettrici orizzontali con un campo elettrico uniforme perpendicolare al fascio: $E = E_0 \cos 2\pi f t$. Infine, il fascio penetra in una regione in cui è presente un campo magnetico uniforme $B$, parallelo all'asse del tubo; tale campo agisce dalla uscita delle piastre fino allo schermo.
 
-Consideriamo che tutti gli elettroni usciranno dall'anodo lungo l'asse del tubo con la stessa velocità $v_0$. La lunghezza delle plache deflettrici è $d$ e la distanza dall'estremità delle plache allo schermo è $l$. Gli elettroni hanno carico $e$ e massa $m$. Durante il tempo di passaggio tra le plache il campo elettrico può essere considerato costante: $E = E_0$.
+Riteniamo che tutti gli elettroni escano dall'anodo lungo l'asse del tubo con la stessa velocità $v_0$. La lunghezza delle piastre deflettrici è $d$ e la distanza dall'estremità delle piastre allo schermo è $l$. Gli elettroni hanno carica $e$ e massa $m$. Durante il tempo di attraversamento tra le piastre, il campo elettrico può essere considerato costante: $E = E_0$.
 
-**(a)** Determina, in base alle variabili del problema:
-- la velocità trasversale $v_\perp$ degli elettroni dopo aver attraversato lo spazio tra le plache deflettrici;
-- l'inclinazione $\tan\theta$ del suo percorso una volta uscita dalle lastre (dove $\theta$ è l'angolo rispetto all'asse del tubo);
-- la lunghezza $h$ della linea verticale tracciata dagli elettroni quando colpiscono lo schermo a causa del campo alternativo.
+**(a)** Determina, in funzione delle variabili del problema:
+- la velocità trasversale $v_\perp$ degli elettroni dopo aver attraversato lo spazio tra le placche deflettrici;
+- l'inclinazione $\tan\theta$ della loro traiettoria una volta che escono dalle piastre (dove $\theta$ è l'angolo rispetto all'asse del tubo);
+- la longitudine $h$ della linea verticale tracciata dagli elettroni all'impatto sullo schermo a causa del campo alternato.
 
 <!--fig:start-->
 ![[_attachments/P3_Enfoquemagnetico/P3_Enfoquemagnetico_p1_f1.png]]
-*Figura 1: cannone di elettroni a fuoco magnetico*
+*Figura 1: cannone elettronico con focalizzazione magnetica*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/P3_Enfoquemagnetico/P3_Enfoquemagnetico_p1_f2.png]]
-*Figura 2: azione delle plache deflettrici*
+*Figura 2: azione delle piastre deviatrici*
 <!--fig:end-->
 
 **Topic:** [[Electromagnetism]], [[Newtonian Mechanics]]
@@ -80,22 +80,22 @@ Consideriamo che tutti gli elettroni usciranno dall'anodo lungo l'asse del tubo 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**P3 Enfoque magnético**
+**P3 Magnetic Approach**
 
-The magnetic approach consists of focusing an electron beam over a point using a magnetic field that makes times lente. The magnetic approach has many applications: it is used, for example, in cathode ray tubes, in electron microscopes, in particle accelerators and in medical diagnostic instruments.
+Magnetic focusing involves focusing an electron beam onto a point using a magnetic field that acts as a "lens". Magnetic focusing has many applications: for example, it is used in cathode-ray tubes, electron microscopes, particle accelerators, and medical diagnostic instruments.
 
-In this problem we're going to study an electron cannon with a magnetic focusing system. The electrons emitted by an incandescent filament (catode) are accelerated by a potential difference to the anode, which they reach at $v_0$ speed. The beam then passes through a pair of horizontal deflector plates with a uniform electric field perpendicular to the beam: $E = E_0 \cos 2\pi f t$. Finally, the beam penetrates a region with a uniform magnetic field $B$ parallel to the tube axis, which acts from the outlet of the plates to the screen.
+In this problem, we will study an electron gun with a magnetic focusing system. The electrons emitted by an incandescent filament (cathode) are accelerated by a potential difference to the anode, where they arrive with velocity $v_0$. Next, the beam passes between a pair of horizontal deflection plates with a uniform electric field perpendicular to the beam: $E = E_0 \cos 2\pi f t$. Finally, the beam enters a region with a uniform magnetic field $B$ parallel to the tube axis; this magnetic field acts from the exit of the plates to the screen.
 
-We consider that all the electrons exit the anode along the tube axis at the same speed $v_0$. The length of the deflector plates is $d$ and the distance from the end of the plates to the screen is $l$. The electrons have a charge $e$ and a mass $m$. During the time of passage between the plates the electric field can be considered constant: $E = E_0$.
+We consider that all electrons exit the anode along the tube axis with the same velocity $v_0$. The length of the deflection plates is $d$, and the distance from the end of the plates to the screen is $l$. The electrons have charge $e$ and mass $m$. During the transit time between the plates, the electric field can be considered constant: $E = E_0$.
 
-**(a)** Determine, depending on the variables of the problem:
-- la velocidad transversal $v_\perp$ de los electrones tras atravesar el espacio entre las placas deflectoras;
-- the $\tan\theta$ slope of its path once it leaves the plates (where $\theta$ is the angle with respect to the tube axis);
-- the $h$ length of the vertical line drawn by the electrons when impacting the screen due to the alternating field.
+**(a)** Determine, in terms of the variables in the problem:
+- the transverse velocity $v_\perp$ of the electrons after they have passed through the space between the deflection plates;
+- the inclination $\tan\theta$ of their trajectory once they exit the plates (where $\theta$ is the angle relative to the axis of the tube);
+- the length $h$ of the vertical line traced by the electrons when they strike the screen due to the alternating field.
 
 <!--fig:start-->
 ![[_attachments/P3_Enfoquemagnetico/P3_Enfoquemagnetico_p1_f1.png]]
-*Figura 1: cañón de electrones con enfoque magnético*
+*Figure 1: electron gun with magnetic focusing*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/P3_Enfoquemagnetico/P3_Enfoquemagnetico_p1_f2.png]]
@@ -110,7 +110,7 @@ We consider that all the electrons exit the anode along the tube axis at the sam
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2019 · Prova 3 · Focalizzazione magnetica — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,object/electron,object/screen"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2019 · Prova 3 · Focalizzazione magnetica — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,object/electron,object/screen,topic/magnetism,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -174,7 +174,7 @@ The following is the list of the types of helical paths with a magnetic field:
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2019 · Prova 3 · Focalizzazione magnetica — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,object/electron,object/screen"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2019 · Prova 3 · Focalizzazione magnetica — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,object/electron,object/screen,topic/magnetism,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -211,7 +211,7 @@ Mettiti dietro lo schermo in modo che gli elettroni si avvicinino a te. Disegna 
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Spagna 2019 · Prova 3 · Focalizzazione magnetica — Quesito 4" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,object/electron"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Spagna 2019 · Prova 3 · Focalizzazione magnetica — Quesito 4" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,object/electron,topic/magnetism,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -248,7 +248,7 @@ It demonstrates that the electrons with the highest transverse velocity travel i
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Spagna 2019 · Prova 3 · Focalizzazione magnetica — Quesito 5" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,object/electron"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Spagna 2019 · Prova 3 · Focalizzazione magnetica — Quesito 5" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,object/electron,topic/magnetism,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -277,9 +277,15 @@ It demonstrates that the electrons with the highest transverse velocity travel i
 
 **(e)** Determine the rotation period $T$ of the helical trajectories. Is it the same for all possible trajectories?
 
+**Topic:** [[Magnetism]], [[Oscillations & Waves]]
+**Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Electron (object)|Electron]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1Ehev-hNBfavFo8NHZEpl0Lk3r5M2g05B/view)
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Spagna 2019 · Prova 3 · Focalizzazione magnetica — Quesito 6" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,object/electron,object/screen"></span>
+
+<span class="atom-split" id="q06" data-atom="q06" data-title="Spagna 2019 · Prova 3 · Focalizzazione magnetica — Quesito 6" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,object/electron,object/screen,topic/magnetism,topic/electromagnetic-induction"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 

@@ -10,6 +10,18 @@ pdf: gare di altri paesi/Brasile/OBF2016_Provas/OBF_2016_F3_provas/TeoN3f3.pdf
 cluster: Elettromagnetismo
 n_problemi: '8'
 tags:
+  - topic/fluid-mechanics
+  - topic/rotational-dynamics
+  - topic/geometric-optics
+  - topic/thermodynamics
+  - topic/magnetism
+  - topic/newtonian-mechanics
+  - topic/circuits
+  - topic/electromagnetism
+  - topic/nuclear-e-particle-physics
+  - topic/conservation-of-momentum
+  - topic/conservation-of-energy
+  - topic/electromagnetic-induction
   - kg/prova
   - anno/2016
   - paese/Brasile

@@ -37,7 +37,7 @@ In an old Sherlock Holmes movie, a criminal kept a 12.5 cm long knife (mass 1 kg
 
 **Sezione A (scelta multiple  ogni risposta corretta 1 segno, ogni risposta sbagliata −0.25)**
 
-In un vecchio film di Sherlock Holmes, un criminale teneva un coltello lungo 12,5 cm (massa 1 kg) all'interno di un libro spesso 15 cm (esclusa la spessore delle copertine), dotato di una trappola a molla. La molla ha 25 spire, ciascuna dello spessore di 1 mm. La molla è fissata alla copertina posteriore e il coltello comprime la molla al massimo quando la copertina anteriore è chiusa, così che le spire si tocchino. Il progetto è tale che, se il libro viene tenuto davanti al corpo e aperto, il coltello si stacca dalla molla e colpisce il lettore (in questo caso Sherlock Holmes). La lunghezza a molla non tesa è uguale allo spessore del libro. Tuttavia, Sherlock Holmes era troppo intelligente e perciò aprì il libro in modo che il coltello volasse verticalmente verso l'alto. Tutta l'energia della molla viene trasferita al coltello, il quale raggiunse appena il soffitto, a un'altezza di 5 m dalla punta del coltello, e rimase incastrato lì. Calcola la costante elastica che soddisfa l'equazione $F = -kx$.
+In un vecchio film di Sherlock Holmes, un criminale teneva un coltello lungo 12,5 cm (massa 1 kg), in un libro di 15 cm di spessore (escluso lo spessore delle copertine) con una trappola a molla. La molla ha 25 giri di spessore di 1 mm ciascuno. La molla è fissata alla copertina posteriore e il coltello premere la molla al massimo quando la copertina anteriore è chiusa in modo che le curve si toccano. Il progetto è tale che, se il libro viene tenuto davanti al corpo e aperto, il coltello si stacca dalla molla e colpisce il lettore (in questo caso Sherlock Holmes). La lunghezza non estesa della molla è uguale allo spessore del libro. Tuttavia, Sherlock Holmes era troppo intelligente e quindi ha aperto il libro in modo tale che il coltello volava verticalmente verso l'alto. Tutta l'energia della molla viene trasferita al coltello, il quale raggiunse appena il soffitto, a un'altezza di 5 m dalla punta del coltello, e rimase incastrato lì. Calcolare la costante di molla che soddisfa l'equazione $F = -kx$.
 
 - (a) $160/9$ N/mm
 - (b) $40/9$ N/mm
@@ -49,6 +49,7 @@ In un vecchio film di Sherlock Holmes, un criminale teneva un coltello lungo 12,
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **d**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -99,6 +100,7 @@ La lunghezza focale di una lente biconvexa fatta di materiale morbido può esser
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **b**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -139,6 +141,7 @@ Un punto nero ha una massa di circa un femtogramma. Supponendo che il punto sia 
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Atom (object)|Atom]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -179,6 +182,7 @@ Tra i seguenti elementi, quale è la terza energia più forte per cui è più el
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **d**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -219,6 +223,7 @@ In una situazione ipotetica, si è scoperto che una cellula non ha un reticolo e
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -269,6 +274,7 @@ In un laboratorio, uno specchio aereo e uno studente si muovono con velocità co
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -309,6 +315,7 @@ Nel loro trapianto, i primi tre mesi dopo la massima cura e il monitoraggio post
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **d**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -349,6 +356,7 @@ Mentre guida su una strada piatta a 72 km/h, Vinayak osserva il segnale di traff
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **b**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -389,6 +397,7 @@ Quando viene attivata una miscela di monossido di carbonio di 80 ml e di ossigen
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **a**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -429,6 +438,7 @@ Lo specchio convexo di raggio di curvatura di 12 cm ha il suo asse principale or
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]], [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -469,6 +479,7 @@ Scegliere la corretta sequenza dei seguenti ioni in ordine crescente dei loro ra
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **a**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -519,6 +530,7 @@ Una fonte di luce a punto B è posta a una distanza $d$ davanti al centro di uno
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **d**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -561,7 +573,7 @@ Un gruppo di studenti di biologia in escursione sulle spiagge di Goa ha raccolto
 ![[INJSO2017-Question_p5_f4.png]]
 <!--fig:end-->
 
-Mentre mettevano gli animali nel barattolo con l'acqua di mare, notarono che mancava una delle parti del corpo dell'animale, 1/3$^\text{rd}$. L'animale ferito (con solo 2/3 $^\text{rd}$ del suo corpo) fu portato in laboratorio e gli fu permesso di crescere in laboratorio in condizioni adeguate. Con loro sorpresa, la parte del corpo dell'animale che era andata perduta si era rigenerata. Quale animale sarebbe stato raccolto?
+While they were putting the animals in the jar with sea water, they noticed that one of the animal's 1/3$^\text{rd}$ body part was missing. L' animale ferito (con solo 2/3 $^\text{rd}$ del suo corpo) è stato portato in laboratorio e è stato permesso di crescere in laboratorio in condizioni adeguate. Per loro sorpresa la parte del corpo del animale che era stata persa si era rigenerata. Quale animale sarebbe stato raccolto?
 
 - a) Planaria
 - b) Granchio di ermitto
@@ -573,6 +585,7 @@ Mentre mettevano gli animali nel barattolo con l'acqua di mare, notarono che man
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **a**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -613,6 +626,7 @@ Una boia, alta 2 metri, galleggia nel mare. Una onda di ampiezza di 0,5 m e lung
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **a**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -633,7 +647,7 @@ A compound exists in the gaseous state both as monomer (A) and dimer (A$_2$). Th
 **Topic:** [[Kinetic Theory]], [[Chemistry]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
 **Risposta:** **d**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
@@ -651,8 +665,9 @@ Un composto esiste nello stato gassoso sia come monomero (A) che come dimero (A$
 **Topic:** [[Kinetic Theory]], [[Chemistry]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **d**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -713,6 +728,7 @@ IV) Le particelle F, L e R hanno l'energia cinetica massima all'istante dato.
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **a**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -816,6 +832,7 @@ Quali delle affermazioni sopra esposte sono corrette?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **d**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -856,6 +873,7 @@ Una soluzione di solfato ferrico puro contenente 0,140 g di ioni ferrici viene t
 **Competenze:** [[Significant Figures (competenza)|Significant Figures]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **b**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -916,6 +934,7 @@ Allora le sostanze chimiche sono
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **b**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -970,6 +989,7 @@ Quale delle seguenti strategie sarà adottata dal Salmone per gestire il problem
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **a**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -1024,6 +1044,7 @@ Quattro metalli sono diversi nella loro serie di attività, l'estrazione di ques
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **b**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -1064,6 +1085,7 @@ In un esperimento ipotetico i tessuti esterni della parte legnosa dello stemma d
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -1113,32 +1135,27 @@ Which of the above is correct?
 
 <div class="qlang-split" data-lang="it"></div>
 
-In un esperimento che ha coinvolto trattamenti per dimostrare la traspirazione, sei setup sperimentali sono stati i seguenti:
+In un esperimento che prevedeva trattamenti volti a dimostrare la traspirazione, le sei configurazioni sperimentali erano le seguenti:
 
-I. Pianta di legno con foglie rivestite di gelatina di vaselina
-II. Pianta di legno con solo tronco rivestito di gelatina di vaselina
-III. Il Pianta di legno senza rivestimento di gelatina di vaselina
-IV. Pianta erbaccia con solo tronco rivestito di gelatina di vaselina
-V. Pianta erbaccia con solo foglia rivestita di gelatina di vaselina
-VI. Piante erbacche senza rivestimento di gelatina di vaselina
+I. Pianta legnosa con foglie rivestite di vaselina II. Pianta legnosa con solo il fusto rivestito di vaselina III. Pianta legnosa senza alcun rivestimento di vaselina IV. Pianta erbacea con solo il fusto rivestito di vaselina V. Pianta erbacea con solo la foglia rivestita di vaselina VI. Pianta erbacea senza alcun rivestimento di vaselina
 
-Il cambiamento di colore della carta CoCl$_2$ (di blu a rosa quando bagnata) è stato attaccato alle foglie e al tronco. Le piante erano ben idratate e tenute sotto adeguata luce solare. Sono stati raggruppati:
+Il cambiamento di colore della carta CoCl$_2$ (passa dal blu al rosa quando è bagnata) è stato applicato alle foglie e al fusto. Le piante sono state annaffiate abbondantemente e mantenute sotto una luce solare adeguata. I seguenti sono stati raggruppati:
 
-| | Colour change of CoCl$_2$ paper on |  |
+| | Variazione di colore della carta di CoCl$_2$ in |  |
 |---|---|---|
-| **Plants** | **Leaves** | **Stem** |
-# Io Blu Blu #
-# II # Rosa # Blu #
-# Il terzo rosa # # L' azzurro #
-# # 4 Blu Blu #
-# V, Blu, Rosa #
-# Vivo rosa # # rosa #
+| **Piante** | **Foglie** | **Fusto** |
+| I | Blu | Blu |
+| II | Rosa | Blu |
+| III | Rosa | Blu |
+| IV | Blu | Blu |
+| V | Blu | Rosa |
+| VI | Rosa | Rosa |
 
-Quale di queste è corretta?
+Quale delle opzioni sopra indicate è corretta?
 
-- a) I, II e V
-- b) Solo II
-- c) III, IV e VI
+- (a) I, II e V
+- (b) Solo II
+- (c) III, IV e VI
 - (d) Solo V
 
 **Topic:** [[Biology]]
@@ -1146,6 +1163,7 @@ Quale di queste è corretta?
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **d**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -1196,6 +1214,7 @@ Ossa, legamenti e muscoli sono strutture che sono considerate come leva del corp
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Lever (object)|Lever]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **a**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -1239,33 +1258,30 @@ Which one of the following is a correct match between (P to S) with (i to v).
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il grafico rappresenta le relazioni tra alcune piante. Nel regime (P) a (S) sono rappresentati caratteri che distinguono un esempio dal prossimo.
+Il diagramma rappresenta le relazioni tra alcune piante. Nello schema, da (P) a (S) rappresentano caratteri che distinguono un esemplare dal successivo.
 
 <!--fig:start-->
-**Quesito 26**
+**Domanda 26**
 ![[INJSO2017-Question_p9_f9.png]]
 <!--fig:end-->
 
-I) a v) di seguito rappresentano alcuni caratteri correlati a (P)  (S), ma non necessariamente in tale ordine:
+Da (i) a (v) qui sotto rappresentano alcuni caratteri relativi a (P) – (S), ma non necessariamente in quell'ordine:
 
-i. Senza tessuto vascolare
-ii. I semi hanno due cotyledons
-iii. I semi hanno un cotyledon
-iv. Non produrre semi
-v. Semi nudi
+i. Senza tessuti vascolari ii. I semi hanno due cotiledoni iii. I semi hanno un cotiledone iv. Non producono semi v. Semi nudi
 
-Qual è una corretta corrispondenza tra (P a S) e (i a v) tra le seguenti caratteristiche:
+Quale delle seguenti è una corrispondenza corretta tra (P a S) e (i a v)?
 
 - (a) (P)-(i), (Q)-(iv), (R)-(v), (S)-(ii)
-- (b) (P) - (iv), (Q) - (v), (R) - (ii), (S) - (iii)
-- (c) (P) - (i), (Q) - (iv), (R) - (ii), (S) - (iii)
-- (d) (P) - (i), (Q) - (iv), (R) - (v), (S) - (iii)
+- (b) (P)-(iv), (Q)-(v), (R)-(ii), (S)-(iii)
+- (c) (P)-(i), (Q)-(iv), (R)-(ii), (S)-(iii)
+- (d) (P)-(i), (Q)-(iv), (R)-(v), (S)-(iii)
 
 **Topic:** [[Biology]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **a**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -1286,7 +1302,7 @@ If 22 g of nitrogen gas, 44 g of oxygen gas and 38 g of carbon dioxide gas are k
 **Topic:** [[Kinetic Theory]], [[Chemistry]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
 **Risposta:** **b**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
@@ -1304,8 +1320,9 @@ Se 22 g di gas azoto, 44 g di gas ossigeno e 38 g di gas anidride carbonica veng
 **Topic:** [[Kinetic Theory]], [[Chemistry]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **b**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -1366,6 +1383,7 @@ IV) Il polo (equivalente) alla fine P se il slider S del reostato viene spostato
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Coil (object)|Coil]], [[Wire (object)|Wire]], [[Resistor (object)|Resistor]], [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -1406,6 +1424,7 @@ Quali delle seguenti affermazioni sono vere riguardo al destino del glucosio, do
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **b**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -1460,6 +1479,7 @@ Ha osservato che il gas idrogeno non viene prodotto in:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -1515,40 +1535,40 @@ Fill the table below by selecting the correct option regarding composition of bl
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Sezione B (analisi)  Le domande da 31 a 42 sono domande lunghe. Le marchi sono indicate nelle cornette. Rispondere alle domande solo nella scheda di risposta fornita.**
+**Sezione B (analitica) — Le domande da 31 a 42 sono domande lunghe. I punteggi sono indicati tra parentesi. Rispondere alle domande esclusivamente sul foglio delle risposte fornito.**
 
-La figura di cui sopra rappresenta la composizione del sangue umano per un indiano di 70 kg. Supponiamo che il fluido totale sia del 70% del peso corporeo totale e che la densità media del sangue intero = 1060 g/l. Con queste considerazioni si calcola ora quanto segue.
+La figura sopra rappresenta la composizione del sangue umano di un individuo indiano del peso di 70 kg. Si assuma che il volume totale di fluido corrisponda al 70% del peso corporeo totale e che la densità media del sangue intero sia pari a 1060 g/l. Tenendo conto di questi dati, ora calcolare quanto segue.
 
 <!--fig:start-->
 **Quesito 31**
 ![[INJSO2017-Question_p11_f11.png]]
 <!--fig:end-->
 
-[Dati: WBC: 7000/mm$^3$; RBC: 5,2 milioni/mm$^3$; Tricette: 3,75,000/mm$^3$ di sangue]
+[Data: WBC: 7000/mm$^3$; RBC: 5,2 milioni/mm$^3$; Piastrine: 375.000/mm$^3$ di sangue]
 
-**31.A.** Calcolare il volume di sangue presente in una persona di peso di 70 kg. **[1.0]**
+**31.A.** Calcola il volume di sangue presente in una persona che pesa 70 kg. **[1.0]**
 
-**31.B.** Calcolare il numero totale di molecole nucleari di DNA che saranno presenti nel sangue di questo umano. Consideriamo che l'uomo è geneticamente normale. **[1.0]**
+**31.B.** Calcola il numero totale di molecole di DNA nucleare che saranno presenti nel sangue di questo essere umano. Si consideri che l'essere umano è geneticamente normale. **[1.0]**
 
-**31.C.** Calcolare il numero totale di mole di albumina presenti nel sangue umano totale come mostrato nella figura precedente. (M.W. di albumina è di 66kDa e supponiamo che 1 a.m.u = 1g) **[2.0]**
+**31.C.** Calcolare il numero totale di moli di albumina presente nel sangue umano totale, come mostrato nella figura sopra. (La massa molecolare dell'albumina è di 66 kDa e si assuma che 1 u.m.a. = 1 g) **[2.0]**
 
-**31.D.** La seguente è una rappresentazione schematica del sistema circolatorio umano.
+**31.D.** Quanto segue è una rappresentazione schematica del sistema circolatorio umano.
 
 <!--fig:start-->
 **Quesito 31**
 ![[INJSO2017-Question_p12_f12.png]]
 <!--fig:end-->
 
-Compila la tabella di seguito selezionando l' opzione corretta per la composizione del sangue e la direzione del flusso sanguigno nelle regioni etichettate 1, 3 e 4.
+Compila la tabella sottostante selezionando l'opzione corretta riguardo alla composizione del sangue e alla direzione del flusso sanguigno nelle regioni contrassegnate con 1, 3 e 4.
 
-♬ Label Composizione del sangue (scelta tra ossigenato o disossigenato) ♬ Direzione del flusso (scelta tra lontano o verso il cuore) ♬
+| Etichetta | Composizione del sangue (scegliere tra ossigenato o deossigenato) | Direzione del flusso (scegliere tra lontano dal cuore o verso il cuore) |
 |---|---|---|
 | 1 | | |
 | 2 | | |
 | 3 | | |
 | 4 | | |
 
-**[2.0]** [Total = 6 marchi]
+**[2.0]** [Totale = 6 punti]
 
 **Topic:** [[Biology]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -1675,7 +1695,7 @@ A Light Emitting Diode (LED) of a particular brand glows with significant bright
 **Topic:** [[Thermodynamics]], [[Modern-Quantum Physics]]
 **Metodi:** [[Photon Energy Relation (metodo)|Photon Energy Relation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Resistor (object)|Resistor]], [[Battery (object)|Battery]], [[Photon (object)|Photon]], [[Electron (object)|Electron]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Resistor (object)|Resistor]], [[Battery (object)|Battery]], [[Photon (object)|Photon]], [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
@@ -1698,7 +1718,7 @@ Un diodo di emissione luminosa (LED) di un particolare marchio risplende con una
 **Topic:** [[Thermodynamics]], [[Modern-Quantum Physics]]
 **Metodi:** [[Photon Energy Relation (metodo)|Photon Energy Relation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Resistor (object)|Resistor]], [[Battery (object)|Battery]], [[Photon (object)|Photon]], [[Electron (object)|Electron]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Resistor (object)|Resistor]], [[Battery (object)|Battery]], [[Photon (object)|Photon]], [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
@@ -1762,47 +1782,47 @@ The allele that controls the Bar-eyed phenotype (B) is dominant over that which 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**(Per la domanda I  IV, inserire solo il numero corretto della scelta nella scheda di risposta.)**
+**(Per le domande I–IV, indica sul foglio delle risposte solo il numero dell'opzione corretta.)**
 
-La drosofila melanogaster (MSK1/) è una delle mosche di frutta preferita dai genetici per studiare l'eredità dei caratteri. Come gli altri insetti, il ciclo di vita di *Drosophila* è costituito da larve, pupe e adulti (vedere sotto).
+*Drosophila melanogaster* (moscerino della frutta) è un organismo molto apprezzato dai genetisti per lo studio dell'ereditarietà dei caratteri. Come per altri insetti, il ciclo vitale della *Drosophila* comprende larve, pupe e adulti (vedi sotto).
 
-Può essere facilmente mantenuto in laboratorio, ha un ciclo di vita breve, produce un gran numero di uova e ha solo quattro coppie di cromosomi. L'eredità del colore e della forma degli occhi, sono state studiate da molti genetisti. La forma degli occhi potrebbe essere rotonda o fessura (chiamata "occhio di bar").
+Può essere facilmente mantenuto in laboratorio, ha un ciclo vitale breve, produce un gran numero di uova e ha solo quattro coppie di cromosomi. L'ereditarietà del colore e della forma degli occhi è stata studiata da molti geneticisti. La forma degli occhi può essere rotonda o a fessura (detta occhio a barra).
 
-L'alelo che controlla il fenotipo a occhi di Bar (B) è dominante su quello che controlla la forma rotonda (b). Sebbene si trovino nei laboratori, la presenza di mosche di frutta a occhi barrati è rara.
+L'allele che controlla il fenotipo occhio a barra (B) è dominante rispetto a quello che controlla la forma rotonda (b). Sebbene si trovi nei laboratori, la comparsa della mosca della frutta con occhi a barra è rara.
 
 <!--fig:start-->
-**Quesito 35**
+**Domanda 35**
 ![[INJSO2017-Question_p14_f14.png]]
 <!--fig:end-->
 
-Un genetista ha voluto studiare l' eredità della forma degli occhi in *Drosophila*. Quale delle seguenti condizioni è necessaria per studiare l'eredità di un qualsiasi carattere? **[1.0]**
-- a) Il ciclo di vita deve essere breve.
-- b) Deve essere disponibile una linea omosigota per il personaggio.
-- c) La variazione di carattere deve essere disponibile nella popolazione.
+**35.I)** Un genetista voleva studiare l'ereditarietà della forma degli occhi nella *Drosophila*. Quale dei seguenti è il prerequisito necessario per studiare l'ereditarietà di qualsiasi carattere? **[1.0]**
+- a) Il ciclo di vita dovrebbe essere breve.
+- b) Dovrebbe essere disponibile una linea omozigote per il carattere.
+- c) La variazione del carattere dovrebbe essere disponibile nella popolazione.
 
-**35.II)** Dalle informazioni fornite nella redazione, quale delle seguenti dichiarazioni è/sono corretta? **[0.5]**
-- a) L'occhio di barra è un carattere mutante perché è dominante in tutto il mondo.
-- b) L'occhio di bar è un carattere mutante perché si trova raramente nella natura.
-- c) L'occhio rotondo è un carattere mutante perché domina il Bar.
+**35.II)** Sulla base delle informazioni fornite nel testo, quale/quali delle seguenti affermazioni è/sono corretta/e? **[0.5]**
+- a) L'occhio a barra è un carattere mutante perché è dominante rispetto a quello rotondo.
+- b) L'occhio a barra è un carattere mutante perché si riscontra raramente in natura.
+- c) L'occhio rotondo è un personaggio mutante perché è dominante rispetto a Bar.
 
-**35. III)** Un drosofila * Drosofila * potrebbe essere omosigoto (BB) o eterosigoto (Bb) per il gene che controlla la forma dell' occhio a barre. Per distinguere i due genotipi un genetista dovrebbe incrociarlo in una mosca con il genotipo **[0.5]**
+**35.III)** Una *Drosophila* a occhi a barra potrebbe essere omozigote (BB) o eterozigote (Bb) per il gene che controlla la forma a barra degli occhi. Per distinguere tra i due genotipi, un genetista dovrebbe incrociarla con una mosca avente il genotipo **[0.5]**
 - a) BB
 - b) Bb
 - c) bb
 
-**35. IV)** Le variazioni dei fenotipi in *Drosophila* possono essere generate in laboratorio mediante mutagenesi. Le radiografie sono un mutageno noto. Per generare mutanti in *Drosophila* quale delle seguenti fasi del suo ciclo di vita deve essere trattata con raggi X? **[0.5]**
-- a) uovo
+**35.IV)** Le variazioni dei fenotipi in *Drosophila* possono essere indotte in laboratorio mediante mutagenesi. I raggi X sono un mutageno noto. Al fine di generare mutanti in *Drosophila*, quale delle seguenti fasi del suo ciclo vitale dovrebbe essere trattata con i raggi X? **[0.5]**
+- a) Uovo
 - b) Larve
-- c) Pupi
+- c) Pupe
 - d) Adulto
 
-**35.V)** La seguente è una situazione ipotetica. Un genetista studia l'eredità della forma e del colore degli occhi in un insetto appena identificato. Come la drosofila, in questo insetto ci sono due forme oculari: rotonda e barata. Il round è dominante in questo caso. Ci sono due colori oculari: rosso e bianco, dove il rosso è dominante sul bianco. I geni per il colore degli occhi e la forma degli occhi sono presenti sugli autosomi.
+**35.V)** La situazione che segue è ipotetica. Un genetista studia l'ereditarietà della forma e del colore degli occhi in un insetto di recente identificazione. Come in *Drosophila*, in questo insetto esistono due forme degli occhi: rotonda e a barra. In questo caso, la forma rotonda è dominante. Esistono due colori degli occhi: rosso e bianco, dove il rosso è dominante sul bianco. I geni per il colore e la forma degli occhi si trovano sugli autosomi.
 
-(a) Si fa un incrocio tra un insetto rosso, di occhi rotondi e un insetto bianco. Qual sarà il fenotipo della progenie F$_1$? **[0.5]**
+(a) Si incrocia un insetto rosso, con occhi rotondi e bar, dagli occhi bianchi. Quale sarà il fenotipo della progenie F$_1$? **[0.5]**
 
-b) Quando la progenie F$_1$ è stata incrociata è stata ottenuta la seguente progenie F$_2$ (fenotipo: numeri): rosso, occhio rotondo: 899 / rosso, occhio a barra: 301 / bianco, occhio a barra: 299 / bianco, occhio a barra: 107. Sulla base dei dati sopra indicati, i geni per il colore e la forma degli occhi mostrano un assortimento indipendente? Sì/No. **[1.0]**
+(b) Quando le progenie F$_1$ sono state incrociate, si è ottenuta la seguente progenie F$_2$ (fenotipo: numeri): rosso, occhi rotondi: 899 / rosso, occhi a barra: 301 / bianco, occhi rotondi: 299 / bianco, occhi a barra: 107. Sulla base dei dati sopra riportati, i geni per il colore e la forma degli occhi mostrano l'assortimento indipendente? Sì/No. **[1.0]**
 
-(c) Calcolare il rapporto ottenuto dai dati F$_2$ progenie forniti come sopra per dimostrare la scelta in (b). **[1.0]** [Total = 5 marchi]
+(c) Calcola il rapporto ottenuto dalla progenie F$_2$ fornita come sopra, al fine di dimostrare la tua scelta di cui al punto (b). **[1.0]** [Totale = 5 punti]
 
 **Topic:** [[Biology]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -1830,47 +1850,7 @@ b) Quando la progenie F$_1$ è stata incrociata è stata ottenuta la seguente pr
 
 <!--fig:start-->
 **Quesito 36**
-
-
-<figure class="tikz-fig">
-<!-- This file was generated by dvisvgm 3.2.2 -->
-<svg version='1.1' xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='134.313863pt' height='124.130627pt' viewBox='-64.345909 -64.911848 134.313863 124.130627'>
-<defs>
-<path id='g0-82' d='M3.73599-6.117061C3.795766-6.356164 3.825654-6.455791 4.014944-6.485679C4.104608-6.495641 4.423412-6.495641 4.622665-6.495641C5.330012-6.495641 6.435866-6.495641 6.435866-5.50934C6.435866-5.17061 6.276463-4.483188 5.88792-4.094645C5.628892-3.835616 5.100872-3.516812 4.204234-3.516812H3.088418L3.73599-6.117061ZM5.17061-3.387298C6.176837-3.606476 7.362391-4.303861 7.362391-5.310087C7.362391-6.166874 6.465753-6.804483 5.160648-6.804483H2.321295C2.122042-6.804483 2.032379-6.804483 2.032379-6.60523C2.032379-6.495641 2.122042-6.495641 2.311333-6.495641C2.331258-6.495641 2.520548-6.495641 2.689913-6.475716C2.86924-6.455791 2.958904-6.445828 2.958904-6.316314C2.958904-6.276463 2.948941-6.246575 2.919054-6.127024L1.58406-.777086C1.484433-.388543 1.464508-.308842 .67746-.308842C.498132-.308842 .408468-.308842 .408468-.109589C.408468 0 .52802 0 .547945 0C.826899 0 1.524284-.029888 1.803238-.029888S2.789539 0 3.068493 0C3.148194 0 3.267746 0 3.267746-.199253C3.267746-.308842 3.178082-.308842 2.988792-.308842C2.620174-.308842 2.34122-.308842 2.34122-.488169C2.34122-.547945 2.361146-.597758 2.371108-.657534L3.028643-3.297634H4.214197C5.120797-3.297634 5.300125-2.739726 5.300125-2.391034C5.300125-2.241594 5.220423-1.932752 5.160648-1.703611C5.090909-1.424658 5.001245-1.05604 5.001245-.856787C5.001245 .219178 6.196762 .219178 6.326276 .219178C7.173101 .219178 7.521793-.787049 7.521793-.926526C7.521793-1.046077 7.412204-1.046077 7.402242-1.046077C7.312578-1.046077 7.292653-.976339 7.272727-.9066C7.023661-.169365 6.595268 0 6.366127 0C6.03736 0 5.967621-.219178 5.967621-.607721C5.967621-.916563 6.027397-1.424658 6.067248-1.743462C6.087173-1.882939 6.107098-2.072229 6.107098-2.211706C6.107098-2.978829 5.439601-3.287671 5.17061-3.387298Z'/>
-<path id='g1-67' d='M.557908-3.407223C.557908-1.344956 2.171856 .219178 4.024907 .219178C5.648817 .219178 6.625156-1.165629 6.625156-2.321295C6.625156-2.420922 6.625156-2.49066 6.495641-2.49066C6.386052-2.49066 6.386052-2.430884 6.37609-2.331258C6.296389-.9066 5.230386-.089664 4.144458-.089664C3.536737-.089664 1.58406-.428394 1.58406-3.39726C1.58406-6.37609 3.526775-6.714819 4.134496-6.714819C5.220423-6.714819 6.107098-5.808219 6.306351-4.353674C6.326276-4.214197 6.326276-4.184309 6.465753-4.184309C6.625156-4.184309 6.625156-4.214197 6.625156-4.423412V-6.784558C6.625156-6.953923 6.625156-7.023661 6.515567-7.023661C6.475716-7.023661 6.435866-7.023661 6.356164-6.90411L5.858032-6.166874C5.489415-6.525529 4.98132-7.023661 4.024907-7.023661C2.161893-7.023661 .557908-5.439601 .557908-3.407223Z'/>
-<path id='g1-68' d='M.348692-6.804483V-6.495641H.587796C1.354919-6.495641 1.374844-6.386052 1.374844-6.027397V-.777086C1.374844-.418431 1.354919-.308842 .587796-.308842H.348692V0H3.995019C5.668742 0 7.043587-1.474471 7.043587-3.347447C7.043587-5.240349 5.69863-6.804483 3.995019-6.804483H.348692ZM2.719801-.308842C2.251557-.308842 2.231631-.37858 2.231631-.707347V-6.097136C2.231631-6.425903 2.251557-6.495641 2.719801-6.495641H3.716065C4.333748-6.495641 5.021171-6.276463 5.529265-5.569116C5.957659-4.98132 6.047323-4.124533 6.047323-3.347447C6.047323-2.241594 5.858032-1.643836 5.499377-1.155666C5.300125-.886675 4.732254-.308842 3.726027-.308842H2.719801Z'/>
-</defs>
-<g id='page1'>
-<path d='M-53.562499 59.019529V-54.3671H59.8247V59.019529Z' stroke='#000' fill='none' stroke-width='.3985'/>
-<g transform='matrix(1 0 0 1 -11.1303 -116.9071)'>
-<use x='-53.564301' y='59.018913' xlink:href='#g1-68'/>
-</g>
-<g transform='matrix(1 0 0 1 116.9071 -116.9071)'>
-<use x='-53.564301' y='59.018913' xlink:href='#g1-67'/>
-</g>
-<path d='M-53.562499 2.3242H59.8247' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M3.1289 59.019529V-54.3671' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M3.1289-2.2578V-49.7851' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M3.128908 1.5039C3.242189 1.04297 3.878908-.98828 4.57422-2.257816H1.6836C2.378908-.98828 3.015627 1.04297 3.128908 1.5039Z'/>
-<path d='M3.128908 1.5039C3.242189 1.04297 3.878908-.98828 4.57422-2.257816H1.6836C2.378908-.98828 3.015627 1.04297 3.128908 1.5039Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M3.128908-53.54689C3.015627-53.08596 2.378908-51.05471 1.6836-49.785176H4.57422C3.878908-51.05471 3.242189-53.08596 3.128908-53.54689Z'/>
-<path d='M3.128908-53.54689C3.015627-53.08596 2.378908-51.05471 1.6836-49.785176H4.57422C3.878908-51.05471 3.242189-53.08596 3.128908-53.54689Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 45.53221 -81.6365)'>
-<use x='-53.564301' y='59.018913' xlink:href='#g0-82'/>
-</g>
-<path d='M7.7109 2.3242H55.2387' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M3.94922 2.324216C4.41406 2.437497 6.44141 3.078122 7.710939 3.77343V.8789C6.44141 1.574216 4.41406 2.210934 3.94922 2.324216Z'/>
-<path d='M3.94922 2.324216C4.41406 2.437497 6.44141 3.078122 7.710939 3.77343V.8789C6.44141 1.574216 4.41406 2.210934 3.94922 2.324216Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M59.00002 2.324216C58.53908 2.210934 56.50783 1.574216 55.238299 .8789V3.77343C56.50783 3.078122 58.53908 2.437497 59.00002 2.324216Z'/>
-<path d='M59.00002 2.324216C58.53908 2.210934 56.50783 1.574216 55.238299 .8789V3.77343C56.50783 3.078122 58.53908 2.437497 59.00002 2.324216Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 81.2196 -46.3659)'>
-<use x='-53.564301' y='59.018913' xlink:href='#g0-82'/>
-</g>
-</g>
-</svg>
-</figure>
-
-
+![[INJSO2017-Question_p16_f16.png]]
 <!--fig:end-->
 
 [Total = 5 marks]
@@ -1885,61 +1865,21 @@ b) Quando la progenie F$_1$ è stata incrociata è stata ottenuta la seguente pr
 
 <div class="qlang-split" data-lang="it"></div>
 
-**36.A.** Nel diagramma di circuito fornito, per rimuovere la resistenza $R$, è necessario avere una resistenza $6\,\Omega$ aggiuntiva in serie con la resistenza $6\,\Omega$, in modo che la corrente attraverso la resistenza $8\,\Omega$ sia invariata. Determina $R$. **[2.0]**
+**36.A.** Nel diagramma del circuito fornito, rimuovendo la resistenza $R$, è necessario disporre di una resistenza aggiuntiva $6\,\Omega$ in serie con la resistenza $6\,\Omega$, in modo che la corrente che attraversa la resistenza $8\,\Omega$ rimanga invariata. Determina $R$. **[2.0]**
 
 <!--fig:start-->
-**Quesito 36**
+**Domanda 36**
 ![[INJSO2017-Question_p15_f15.png]]
 <!--fig:end-->
 
-**36.B.** Una batteria di telefono cellulare di 3,6 V, 3600 mAh (praticamente) perde la sua carica completa in 24 ore quando è collegata a una rete nei punti diagonali più grandi (tra A e C o tra D e B) riportati di seguito. Qual è il valore di resistenza $R$ di singolo braccio? Quanto durerà la batteria se è collegata attraverso uno dei bracci esterni, diciamo DC (o CB o AB o BC)? Supponiamo che la tensione della batteria rimanga costante durante il suo scarico. **[3.0]**
+**36.B.** Una batteria per telefoni cellulari con tensione nominale di 3,6 V e capacità di 3600 mAh (praticamente) perde completamente la carica in 24 ore quando viene collegata a una maglia sui punti della diagonale più lunga (tra A e C oppure tra D e B) mostrata di seguito. Qual è il valore della resistenza $R$ di ciascun braccio? (Tutti i bracci hanno la stessa resistenza.) Per quanto tempo durerà la batteria se viene collegata ai capi di uno dei bracci esterni, ad esempio DC (o CB o AB o BC)? Si assuma che la tensione della batteria rimanga costante per tutta la scarica. **[3.0]**
 
 <!--fig:start-->
-**Quesito 36**
-
-
-<figure class="tikz-fig">
-<!-- This file was generated by dvisvgm 3.2.2 -->
-<svg version='1.1' xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='134.313863pt' height='124.130627pt' viewBox='-64.345909 -64.911848 134.313863 124.130627'>
-<defs>
-<path id='g0-82' d='M3.73599-6.117061C3.795766-6.356164 3.825654-6.455791 4.014944-6.485679C4.104608-6.495641 4.423412-6.495641 4.622665-6.495641C5.330012-6.495641 6.435866-6.495641 6.435866-5.50934C6.435866-5.17061 6.276463-4.483188 5.88792-4.094645C5.628892-3.835616 5.100872-3.516812 4.204234-3.516812H3.088418L3.73599-6.117061ZM5.17061-3.387298C6.176837-3.606476 7.362391-4.303861 7.362391-5.310087C7.362391-6.166874 6.465753-6.804483 5.160648-6.804483H2.321295C2.122042-6.804483 2.032379-6.804483 2.032379-6.60523C2.032379-6.495641 2.122042-6.495641 2.311333-6.495641C2.331258-6.495641 2.520548-6.495641 2.689913-6.475716C2.86924-6.455791 2.958904-6.445828 2.958904-6.316314C2.958904-6.276463 2.948941-6.246575 2.919054-6.127024L1.58406-.777086C1.484433-.388543 1.464508-.308842 .67746-.308842C.498132-.308842 .408468-.308842 .408468-.109589C.408468 0 .52802 0 .547945 0C.826899 0 1.524284-.029888 1.803238-.029888S2.789539 0 3.068493 0C3.148194 0 3.267746 0 3.267746-.199253C3.267746-.308842 3.178082-.308842 2.988792-.308842C2.620174-.308842 2.34122-.308842 2.34122-.488169C2.34122-.547945 2.361146-.597758 2.371108-.657534L3.028643-3.297634H4.214197C5.120797-3.297634 5.300125-2.739726 5.300125-2.391034C5.300125-2.241594 5.220423-1.932752 5.160648-1.703611C5.090909-1.424658 5.001245-1.05604 5.001245-.856787C5.001245 .219178 6.196762 .219178 6.326276 .219178C7.173101 .219178 7.521793-.787049 7.521793-.926526C7.521793-1.046077 7.412204-1.046077 7.402242-1.046077C7.312578-1.046077 7.292653-.976339 7.272727-.9066C7.023661-.169365 6.595268 0 6.366127 0C6.03736 0 5.967621-.219178 5.967621-.607721C5.967621-.916563 6.027397-1.424658 6.067248-1.743462C6.087173-1.882939 6.107098-2.072229 6.107098-2.211706C6.107098-2.978829 5.439601-3.287671 5.17061-3.387298Z'/>
-<path id='g1-67' d='M.557908-3.407223C.557908-1.344956 2.171856 .219178 4.024907 .219178C5.648817 .219178 6.625156-1.165629 6.625156-2.321295C6.625156-2.420922 6.625156-2.49066 6.495641-2.49066C6.386052-2.49066 6.386052-2.430884 6.37609-2.331258C6.296389-.9066 5.230386-.089664 4.144458-.089664C3.536737-.089664 1.58406-.428394 1.58406-3.39726C1.58406-6.37609 3.526775-6.714819 4.134496-6.714819C5.220423-6.714819 6.107098-5.808219 6.306351-4.353674C6.326276-4.214197 6.326276-4.184309 6.465753-4.184309C6.625156-4.184309 6.625156-4.214197 6.625156-4.423412V-6.784558C6.625156-6.953923 6.625156-7.023661 6.515567-7.023661C6.475716-7.023661 6.435866-7.023661 6.356164-6.90411L5.858032-6.166874C5.489415-6.525529 4.98132-7.023661 4.024907-7.023661C2.161893-7.023661 .557908-5.439601 .557908-3.407223Z'/>
-<path id='g1-68' d='M.348692-6.804483V-6.495641H.587796C1.354919-6.495641 1.374844-6.386052 1.374844-6.027397V-.777086C1.374844-.418431 1.354919-.308842 .587796-.308842H.348692V0H3.995019C5.668742 0 7.043587-1.474471 7.043587-3.347447C7.043587-5.240349 5.69863-6.804483 3.995019-6.804483H.348692ZM2.719801-.308842C2.251557-.308842 2.231631-.37858 2.231631-.707347V-6.097136C2.231631-6.425903 2.251557-6.495641 2.719801-6.495641H3.716065C4.333748-6.495641 5.021171-6.276463 5.529265-5.569116C5.957659-4.98132 6.047323-4.124533 6.047323-3.347447C6.047323-2.241594 5.858032-1.643836 5.499377-1.155666C5.300125-.886675 4.732254-.308842 3.726027-.308842H2.719801Z'/>
-</defs>
-<g id='page1'>
-<path d='M-53.562499 59.019529V-54.3671H59.8247V59.019529Z' stroke='#000' fill='none' stroke-width='.3985'/>
-<g transform='matrix(1 0 0 1 -11.1303 -116.9071)'>
-<use x='-53.564301' y='59.018913' xlink:href='#g1-68'/>
-</g>
-<g transform='matrix(1 0 0 1 116.9071 -116.9071)'>
-<use x='-53.564301' y='59.018913' xlink:href='#g1-67'/>
-</g>
-<path d='M-53.562499 2.3242H59.8247' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M3.1289 59.019529V-54.3671' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M3.1289-2.2578V-49.7851' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M3.128908 1.5039C3.242189 1.04297 3.878908-.98828 4.57422-2.257816H1.6836C2.378908-.98828 3.015627 1.04297 3.128908 1.5039Z'/>
-<path d='M3.128908 1.5039C3.242189 1.04297 3.878908-.98828 4.57422-2.257816H1.6836C2.378908-.98828 3.015627 1.04297 3.128908 1.5039Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M3.128908-53.54689C3.015627-53.08596 2.378908-51.05471 1.6836-49.785176H4.57422C3.878908-51.05471 3.242189-53.08596 3.128908-53.54689Z'/>
-<path d='M3.128908-53.54689C3.015627-53.08596 2.378908-51.05471 1.6836-49.785176H4.57422C3.878908-51.05471 3.242189-53.08596 3.128908-53.54689Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 45.53221 -81.6365)'>
-<use x='-53.564301' y='59.018913' xlink:href='#g0-82'/>
-</g>
-<path d='M7.7109 2.3242H55.2387' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M3.94922 2.324216C4.41406 2.437497 6.44141 3.078122 7.710939 3.77343V.8789C6.44141 1.574216 4.41406 2.210934 3.94922 2.324216Z'/>
-<path d='M3.94922 2.324216C4.41406 2.437497 6.44141 3.078122 7.710939 3.77343V.8789C6.44141 1.574216 4.41406 2.210934 3.94922 2.324216Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M59.00002 2.324216C58.53908 2.210934 56.50783 1.574216 55.238299 .8789V3.77343C56.50783 3.078122 58.53908 2.437497 59.00002 2.324216Z'/>
-<path d='M59.00002 2.324216C58.53908 2.210934 56.50783 1.574216 55.238299 .8789V3.77343C56.50783 3.078122 58.53908 2.437497 59.00002 2.324216Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 81.2196 -46.3659)'>
-<use x='-53.564301' y='59.018913' xlink:href='#g0-82'/>
-</g>
-</g>
-</svg>
-</figure>
-
-
+**Domanda 36**
+![[INJSO2017-Question_p16_f16.png]]
 <!--fig:end-->
 
-[Total = 5 marchi]
+[Totale = 5 punti]
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
@@ -2017,56 +1957,56 @@ Answer the following questions related to gamete formation.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**(Fornisci solo il numero di opzione corretto nella scheda di risposta.)**
+**(Indica sul foglio delle risposte solo il numero dell'opzione corretta.)**
 
-**37.A.** Spermatogenesi e oogenesis sono processi di formazione dei gameti maschili e femminili come mostrato di seguito.
+**37.A.** La spermatogenesi e l'oogenesi sono processi di formazione dei gameti maschili e femminili, come mostrato di seguito.
 
 <!--fig:start-->
-**Quesito 37**
+**Domanda 37**
 ![[INJSO2017-Question_p16_f17.png]]
 <!--fig:end-->
 
 Rispondi alle seguenti domande relative alla formazione dei gameti.
 
-Se accidentalmente l'ovocito primario viene fecondato con uno sperma, la zigota risultante avrà quante serie di cromosomi? **[0.5]**
+**37.I)** Se, per caso, l'ovocita primario viene fecondato da uno spermatozoo, quanti set di cromosomi avrà lo zigote risultante? **[0.5]**
 - a) n
 - b) 2n
 - c) 3n
 - d) 4n
 
-**37.II)** Il pezzo medio dello sperma contiene: **[0,5]**
-- a) Solo il DNA mitocondriale
-- b) Nessun DNA
+**37.II)** La parte centrale dello spermatozoo contiene: **[0.5]**
+- a) Solo DNA mitocondriale
+- b) Nessun DNA per niente
 - c) Solo DNA nucleare
-- d) DNA nucleare e mitocondriale
+- d) Sia il DNA nucleare che quello mitocondriale
 
-**37.III)** La ragione più plausibile per la formazione di corpi polari durante lo sviluppo degli ovociti è **[0.5]**
-- a) conservare una grande quantità di citoplasma nell'ovocito.
-- b) per conservare i cromosomi nell'uovo.
-- c) conservare sia i cromosomi che il citoplasma nell'ovocito.
-- d) mantenere la membrana ovulata essenziale per la fecondazione.
+**37.III)** Il motivo più plausibile per la formazione dei corpi polari durante lo sviluppo dell'ovocita è **[0.5]**
+- a) mantenere una grande quantità di citoplasma nell'ovocita.
+- b) mantenere i cromosomi nell'ovulo.
+- c) mantenere sia i cromosomi sia il citoplasma nell'ovocita.
+- d) mantenere la membrana dell'uovo, essenziale per la fecondazione.
 
-**37.IV)** Quali delle seguenti affermazioni sono vere per quanto riguarda lo sviluppo del DNA nucleare? **[0.5]**
-- a) Gli ovociti primari sono prodotti dopo che la femmina raggiunge la pubertà (post pubertà).
-- b) Gli ovociti primari sono già prodotti nell'ovario quando nasce una bambina.
-- c) Gli ovociti primari vengono prodotti nell'ovario poco prima che la femmina raggiunga la pubertà.
+**37.IV)** Quale delle seguenti affermazioni è vera riguardo allo sviluppo del DNA nucleare? **[0.5]**
+- a) I oociti primari vengono prodotti dopo che la femmina raggiunge la pubertà (dopo la pubertà).
+- b) Alla nascita, nella ragazza, i oociti primari sono già prodotti nell'ovaio.
+- c) I oociti primari vengono prodotti nell'ovaio poco prima che la femmina raggiunga la pubertà.
 
-**37.B.** "Tri genitori" è un concetto nuovo di creazione di embrioni utilizzando il DNA di tre persone. Questa tecnica può impedire il passaggio di malattie genetiche dovute a difetti mitocondrici da una madre ai suoi bambini. Questa tecnica prevede la rimozione del DNA nucleare da uova di donne sane e la sostituzione con il DNA nucleare della futura madre. Dopo la fecondazione, il bambino che ne deriva ereditaria il DNA nucleare della madre e il DNA mitocondriale sano del donatore. Se approvata per l'uso, la tecnica consentirebbe a una donna di dare alla luce un bambino che erediterebbe il normale DNA nucleare ma non il DNA mitocondriale difettoso.
+**37.B.** Il "genitore triplo" è un concetto innovativo per creare embrioni utilizzando il DNA di tre persone. Questa tecnica può prevenire il trasferimento ai bambini di malattie genetiche dovute a difetti delle mitocondri della madre. La tecnica prevede di rimuovere il DNA nucleare dagli ovuli di una donatrice sana e di sostituirlo con il DNA nucleare della futura madre. Dopo la fecondazione, il bambino risultante erediterebbe il DNA nucleare della madre e il DNA mitocondriale sano della donatrice. Se venisse approvata per l'uso, la tecnica consentirebbe a una donna di partorire un bambino che erediterebbe il DNA nucleare normale ma non il DNA mitocondriale difettoso.
 
-**37.C)** Il concetto di madre tripla comprende: **[0,5]**
-- a) Tre femmine e nessun requisito di maschio.
-- b) un maschio e due femmine in cui l'altro genitore (donatore femmina) non è geneticamente coinvolto.
-- c) un maschio e due femmine che contribuiscono tutti geneticamente.
-- d) Una femmina e due maschi, tutti geneticamente contribuenti.
+**37.C)** Il concetto di genitore triplo comporta: **[0.5]**
+- a) Tre femmine e nessun requisito riguardante i maschi.
+- b) Un maschio e due femmine in cui l'altro genitore (donatrice) non è geneticamente coinvolto.
+- c) Un maschio e due femmine, tutti con un contributo genetico.
+- d) Una femmina e due maschi, tutti contributori a livello genetico.
 
-**37.D)** Qui di seguito sono riportate poche affermazioni relative alla tecnica del triplo genitore. Segnalatelo come vero (T) o falso (F), identificandolo come affermazioni corrette o errate. **[2.5]**
-- a) Questa tecnica può essere utile anche per i padri con geni mitocondriali difettosi.
+**37.D)** Di seguito sono riportate alcune affermazioni riguardanti la tecnica della tripla genitrice. Indicale come vere (T) o false (F), identificandole come affermazioni corrette o errate. **[2.5]**
+- a) Questa tecnica può essere utile anche per un padre con geni mitocondriali difettosi.
 - b) La tecnica non funzionerà per la madre o il padre con geni nucleari difettosi.
-- c) Il bambino prodotto dalla tecnica contiene alcuni geni stranieri di un terzo genitore.
-- d) La probabilità di trasmissione di geni estranei alla generazione successiva (per riproduzione normale con due genitori) sarà quasi zero se la tecnica del triplo genitore genera un maschio.
-- e) La prole prodotta dalla tecnica del triplo genitore sarà colpita se il terzo genitore presenta un difetto genetico nei geni nucleari.
+- c) Il bambino generato con la tecnica conterrà alcuni geni estranei provenienti da un terzo genitore.
+- d) La probabilità che un gene estraneo venga trasmesso alla generazione successiva (tramite la riproduzione normale che coinvolge due genitori) sarà quasi nulla se la tecnica a tre genitori genera un maschio.
+- e) La prole ottenuta con la tecnica dei tre genitori sarà interessata se il terzo genitore presenta un difetto genetico nei geni nucleari.
 
-[Total = 5 marchi]
+[Totale = 5 punti]
 
 **Topic:** [[Biology]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -2097,28 +2037,28 @@ If your answer is YES, give the range of corresponding angles of emergence. If y
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.18](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**38.A.** Per la preparazione di imitazioni di gioielli si utilizza un vetro denso preparato artificialmente. Considera un'emisfera di questo vetro posizionato con la superficie piatta orizzontale. La figura mostra una sezione trasversale verticale dell'emisfero che attraversa il suo centro C. Un raggio largo, parallelo di luce monocromatica (per il quale l'indice di rifrazione di questo vetro è $\sqrt{3}$) cade sulla superficie piana, nel piano di disegno, ad un angolo di incidenza $60°$. E' possibile che tutti i raggi di questo raggio emergano dalla superficie sferica? (Puoi usare $\frac{1}{\sqrt{3}} \approx \sin 35°$)
+**38.A.** Un vetro denso preparato artificialmente viene utilizzato per realizzare bigiotteria. Si consideri un emisfero di tale vetro, disposto con la sua superficie piana orizzontale. La figura mostra una sezione verticale dell'emisfero passante per il suo centro C. Un fascio largo e parallelo di luce monocromatica (per il quale l'indice di rifrazione di questo vetro è $\sqrt{3}$) incide sulla superficie piana, nel piano del disegno, con un angolo di incidenza $60°$. È possibile che tutti i raggi di questo fascio emergano dalla superficie sferica? (Si può utilizzare $\frac{1}{\sqrt{3}} \approx \sin 35°$)
 
-Se la risposta è SI, indicare la gamma di angoli di emergenza corrispondenti. Se la risposta è NO, determinare la parte della superficie sferica (visto nella figura) attraverso la quale l'emergere è possibile. La risposta può essere data in termini di angoli realizzati dai punti estremi della superficie sferica al centro. **[3.0]**
+Se la tua risposta è SÌ, indica l'intervallo degli angoli di emergenza corrispondenti. Se la tua risposta è NO, determina la parte della superficie sferica (mostrata nella figura) attraverso la quale l'emergenza è possibile. Puoi esprimere la tua risposta in termini degli angoli formati, nel centro, dai punti estremi della superficie sferica. **[3.0]**
 
 <!--fig:start-->
 **Quesito 38**
 ![[INJSO2017-Question_p18_f18.png]]
 <!--fig:end-->
 
-**38.B.** Una corda uniforme di 7 m di massa di 140 g è appesa liberamente dal soffitto. Un impulso trasversale viene generato all'estremità libera, che viaggia fino in cima. La velocità di onda (o di impulso) lungo una corda è data da $v = \sqrt{T/\mu}$, dove $T$ è la tensione lungo la corda e $\mu$ è la densità lineare. Usando $g = 10$ m/s$^2$, calcolare la velocità del polso a 5 distanze diverse ad ogni 1 m dall'estremità libera. Variazione della velocità rispetto alla distanza dal basso. Utilizzando il grafico, determina la velocità del polso al centro della corda. **[2.0]** [Total = 5 punti]
+**38.B.** Una corda uniforme lunga 7 m e di massa 140 g pende liberamente dal soffitto. All'estremità libera viene generato un impulso trasversale che si propaga fino all'estremità superiore. La velocità dell'onda (o dell'impulso) lungo una corda è data da $v = \sqrt{T/\mu}$, dove $T$ è la tensione lungo la corda e $\mu$ è la densità lineare. Utilizzando $g = 10$ m/s$^2$, calcola la velocità dell'impulso a 5 distanze diverse, a intervalli di 1 m a partire dall'estremità libera. Traccia la variazione della velocità in funzione della distanza dal punto più basso. Utilizzando il tuo grafico, determina la velocità dell'impulso nel punto medio della corda. **[2.0]** [Totale = 5 punti]
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.18](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
@@ -2217,49 +2157,48 @@ The labeled region designated as 'A' in the figure above is/are the epidermal ce
 
 <div class="qlang-split" data-lang="it"></div>
 
-**(Per la domanda III  VI, inserire solo il numero di opzione corretto nella scheda di risposta.)**
+**(Per le domande da III a VI, indica sul foglio delle risposte solo il numero dell'opzione corretta.)**
 
 <!--fig:start-->
-**Quesito 40**
+**Domanda 40**
 ![[INJSO2017-Question_p19_f19.png]]
 <!--fig:end-->
 
-**40.I)** Quali delle seguenti affermazioni sono TRUE o FALSE per lo stato 1 e lo stato 2? **[0.75]**
-- a) Il stato 1 è osservato specificamente sulla superficie adassiale della foglia mesofetica durante il giorno.
-- b) Lo stato 2 si ottiene quando le cellule di guardia assorbono l' umidità dalla cavità sub-stomataria.
-- c) Lo spessore disunibile della parete cellulare di guardia favorisce il movimento stomatico.
+**40.I)** Quale delle seguenti affermazioni è VERA o FALSA per lo stato 1 e lo stato 2? **[0.75]**
+- a) Lo Stato 1 viene osservato specificamente sulla superficie adassiale della foglia mesofitica durante il giorno.
+- b) Lo stato 2 si ottiene quando le cellule guardiane assorbono umidità dalla cavità substomatica.
+- c) Lo spessore irregolare della parete della cellula guardiana favorisce il movimento degli stomi.
 
-**40.II)** Quando uno dei numeri e riempire i vuoti. **[1.75]**
-La regione etichettata designata come "A" nella figura di cui sopra è/sono la cellula epidermale con (i) ___ (cloroplast/modoplast/leucoplast), durante il giorno (la regione etichettata come "A") produce carboidrati mediante il processo di (ii) ___ (chemosintesi/fotosintesi/respirazione). Questo (iii) ___ (aumenta/diminuisce) il potenziale idrico della regione "A" **. L'acqua entra nella cellula con (iv) ___ (endosmosi/diffusione/pinocitosi) in cui l'acqua passa da (v) ___ (potenziale superiore/inferio) all'acqua (vi) ___ (potenziale superiore/inferio). Ora, la regione** B raggiunge lo stato 1 a causa di (vii) ___ (aumento/diminuizione) della turgidità.
+**40.II)** Quando si ha una delle figure, compilare gli spazi vuoti. **[1.75]** La regione contrassegnata con 'A' nella figura sopra è costituita dalle cellula/e epidermica/e che presenta/no (i) ___ (cloroplasto/modoplasto/leucoplasto); alla luce del giorno, la regione contrassegnata con 'A' produce carboidrati mediante il processo di (ii) ___ (chemosintesi/fotosintesi/respirazione). Ciò (iii) ___ (aumenta/riduce) il potenziale idrico della regione 'A'. L'acqua entra nella cellula per (iv) ___ (endosmosi/diffusione/pinocitosi), per cui l'acqua si sposta da un potenziale idrico (v) ___ (più alto/più basso) a un potenziale idrico (vi) ___ (più alto/più basso). Ora, la regione 'B' raggiunge lo stato 1 a causa di un (vii) ___ (aumento/calo) della turgescenza.
 
-**40.III)** Chiusura dello stomaco è probabile che provochi i seguenti cambiamenti fisiologici EXCETTO **[0.25]**
+**40.III)** La chiusura degli stomi probabilmente provocherà le seguenti modificazioni fisiologiche, AD ECCEZIONE DI **[0.25]**
 - a) Diminuzione del tasso di fotosintesi.
 - b) Diminuzione del tasso di traspirazione.
-- diminuzione del tasso di fissazione dell'azoto.
-- d) Riduzione del tasso di assorbimento dell'acqua.
+- c) Diminuzione del tasso di fissazione dell'azoto.
+- d) Diminuzione del tasso di assorbimento dell'acqua.
 
-**40.IV)** Quale delle seguenti indicazioni rappresenta la corretta affermazione sulla tonicalità dell'ambiente intorno alla cellula A nello stato 1? **[0.25]**
+**40.IV)** Quale delle seguenti rappresenta l'affermazione corretta riguardo alla tonicità dell'ambiente intorno alla cellula A nello stato 1? **[0.25]**
 - a) L'ambiente è ipertonico rispetto alla cellula A.
-- b) L'ambiente è ipotonicamente elevato rispetto alla cellula A.
-- c) L'ambiente è isotonica rispetto alla cellula A.
+- b) L'ambiente è ipotonico rispetto alla cellula A.
+- c) L'ambiente è isotonico rispetto alla cellula A.
 
-**40.V)** Potenziale dell'acqua è la differenza di energia libera o potenziale chimico per unità di volume molare di acqua in un sistema rispetto a quella di acqua pura alla stessa temperatura e pressione. Il potenziale idrico dell'acqua pura a temperatura e pressione normali è zero. Tale valore è considerato il più alto. La presenza di particelle solide riduce l'energia libera dell'acqua e riduce il potenziale dell'acqua. Pertanto, il potenziale idrico di una soluzione è sempre inferiore a zero o ha un valore negativo. Se il potenziale idrico (Ψ) di una cellula vegetale è a lungo termine. Stato 1 significa che la cella è in un periodo di tempo prolungato. Stato 2 significa che la cellula è in un periodo di tempo prolungato. Stato 1 significa che la cella è in un periodo di tempo prolungato. **[0.5]**
-- a) Lo stoma rimane nello stato 1 per un periodo prolungato di tempo.
-- b) Lo stoma rimane nello stato 2 per un periodo prolungato di tempo.
+**40.V)** Il potenziale idrico è la differenza, in un sistema, tra l'energia libera o il potenziale chimico per unità di volume molare dell'acqua e l'energia libera o il potenziale chimico per unità di volume molare dell'acqua pura alle stesse temperatura e pressione. Il potenziale idrico dell'acqua pura a temperatura e pressione normali è nullo. Questo valore è considerato il più elevato. La presenza di particelle solide riduce l'energia libera dell'acqua e diminuisce il potenziale idrico. Pertanto, il potenziale idrico di una soluzione è sempre inferiore a zero oppure ha un valore negativo. Se il potenziale idrico (Ψ) di una cellula vegetale è per un periodo prolungato. Lo Stato 1 significa che la cellula si trova per un periodo prolungato. Lo Stato 2 significa che la cellula si trova per un periodo prolungato. Lo Stato 1 significa che la cellula si trova per un periodo prolungato. **[0.5]**
+- a) Lo stoma rimane nello stato 1 per un periodo prolungato.
+- b) Lo stoma rimane nello stato 2 per un periodo prolungato.
 - c) Il poro stomatico viene bloccato dalla sostanza chimica.
 
-**40.VI)** Il potenziale idrico (Ψ) di una cellula vegetale è a lungo termine. Quando il potenziale idrico (Ψ) della cellula di una pianta è di −2,0 bar e quello dell'acqua distillata è misurato come 0,0 MPa e il potenziale idrico (Ψ) di una soluzione di glucosio di 0,2 M è di −0,23 MPa, cosa accadrà se le cellule di guardia vengono collocate in una soluzione di glucosio di 0,1 M. **[0.25]**
-- a) Il glucosio fluirà nelle cellule di guardia.
-- b) L'acqua scorrera' nella cella di guardia.
-- c) L'acqua scaturirà dalla cella di guardia.
-- d) Non si avverrà nulla, poiché il processo dipenderà anche dall'ingresso di energia.
+**40.VI)** Il potenziale idrico (Ψ) di una cellula vegetale permane per un lungo periodo. Quando il potenziale idrico (Ψ) della cellula di una pianta è pari a −2,0 bar, quello dell'acqua distillata è misurato come 0,0 MPa e il potenziale idrico (Ψ) di una soluzione di glucosio 0,2 M è pari a −0,23 MPa, cosa accadrà se le cellule guardiane vengono poste in una soluzione di glucosio 0,1 M? **[0.25]**
+- a) Il glucosio fluirà all'interno delle cellule guardiane.
+- b) L'acqua fluirà all'interno della cellula guardiana.
+- c) L'acqua fuoriuscirà dalla cellula guardiana.
+- d) Non accadrà nulla, poiché il processo dipenderà anche dall'apporto energetico.
 
-Quando la sostanza chimica "X" viene spruzzata sulle piante, si produce una depilazione. La spiegazione probabile è: **[0.75]**
-- a) Lo stoma rimane nello stato 1 per un periodo prolungato di tempo.
-- b) Lo stoma rimane nello stato 2 per un periodo prolungato di tempo.
-- c) Il poro stomatico viene bloccato dalla sostanza chimica.
+**40.VII)** Quando il prodotto chimico "X" viene spruzzato sulle piante, queste appassiscono. La spiegazione probabile di ciò è: **[0.75]**
+- a) Lo stoma rimane nello stato 1 per un periodo prolungato.
+- b) Lo stoma rimane nello stato 2 per un periodo prolungato.
+- c) La fessura stomatica viene bloccata dalla sostanza chimica.
 
-[Total = 4 punti]
+[Totale = 4 punti]
 
 **Topic:** [[Biology]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]

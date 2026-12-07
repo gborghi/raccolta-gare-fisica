@@ -5,8 +5,6 @@ concept_id: method_stress-strain_analysis
 tags:
   - graph/method
 ---
-<img class="concept-icon" src="../static/concept-icons/stress-strain-analysis-metodo.svg" alt="" loading="lazy">
-
 
 
 *Method* — **125** problemi/quesiti.

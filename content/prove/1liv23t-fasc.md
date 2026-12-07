@@ -38,12 +38,18 @@ Two forces of 3 N and 4 N are applied to the same body.
 
 When the angle between the two forces varies from $0^\circ$ to $90^\circ$, the magnitude of the resultant force varies between
 
-- **A.** 1 N and 7 N
-- **B.** 7 N and 1 N
-- **C.** 5 N and 7 N
-- **D.** 7 N and 5 N
-- **E.** it does not vary.
-**Answer:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
+- **A.** 1 N e 7 N
+- **B.** 7 N e 1 N
+- **C.** 5 N e 7 N
+- **D.** 7 N e 5 N
+- **E.** does not vary.
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Vector Decomposition (metodo)|Vector Decomposition]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1QapUQal6f52r2kFMtAsaHU16NI6-dimX/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
 
 
 
@@ -80,24 +86,30 @@ Quali delle seguenti affermazioni sono corrette?
 
 <div class="qlang-split" data-lang="en"></div>
 
-Graphs X and Y show the pressure, volume, entropy and temperature of a given mass of ideal gas during an experiment in which the gas is initially in the state indicated by point 1 and after a reversible transformation reaches the state indicated by point 2.
+Graphs X and Y show the pressure, volume, entropy, and temperature of a given mass of ideal gas during an experiment in which the gas is initially in the state indicated by point 1 and, after a reversible transformation, reaches the state indicated by point 2.
 
 Which of the following statements are correct?
 
 1. The gas expands according to Boyle's law.
-2. The pressure decreases at constant temperature.
+2. At constant temperature, pressure decreases.
 3. The container has insulating walls.
 
-- **A.** Only 1.
-- **B.** Only 3.
-- **C.** Only 1 and 2.
-- **D.** Only 1 and 3.
+- **A.** Only the 1st.
+- **B.** Only the 3rd.
+- **C.** Only the 1st and 2nd.
+- **D.** Only the 1st and the 3rd.
 - **E.** None of the three.
 <!--fig:start-->
 ![[_attachments/1liv23T-fasc/1liv23T-fasc_p3_f1.png]]
-*P-V and T-S graphs of a reversible transformation*
+P-V and T-S diagrams for a reversible transformation
 <!--fig:end-->
-**Answer:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
+
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Gas (object)|Gas]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1QapUQal6f52r2kFMtAsaHU16NI6-dimX/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
 
 
 
@@ -128,7 +140,7 @@ Se $s$ indica la posizione di un oggetto al tempo $t$, quale di questi grafici r
 
 <div class="qlang-split" data-lang="en"></div>
 
-If $s$ indicates the position of an object at time $t$, which of these graphs best represents the case in which the object has a speed that increases in magnitude over time?
+If $s$ indicates the position of an object at time $t$, which of these graphs best represents the case in which the object has a speed whose magnitude increases over time?
 
 - **A.** A
 - **B.** B
@@ -139,7 +151,13 @@ If $s$ indicates the position of an object at time $t$, which of these graphs be
 ![[_attachments/1liv23T-fasc/1liv23T-fasc_p3_f2.png]]
 *Five position-time graphs*
 <!--fig:end-->
-**Answer:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1QapUQal6f52r2kFMtAsaHU16NI6-dimX/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
 
 
 
@@ -165,27 +183,33 @@ Assumendo che la velocità sia di 1 quadretto/s, quanto vale lo spostamento del 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Superposition Principle (metodo)|Superposition Principle]], [[Wave Equation (metodo)|Wave Equation]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1QapUQal6f52r2kFMtAsaHU16NI6-dimX/view)
 **Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-Two transverse pulses travel with the same speed $v$ and in opposite directions along a rope. The figure shows a snapshot at the instant $t_0$.
+Two transverse pulses travel along a string at the same speed $v$ and in opposite directions. The figure shows a snapshot at the instant $t_0$.
 
-Assuming that the speed is 1 square/s, what is the displacement of point X after 3 seconds?
+Assuming the speed is 1 grid square per second, what is the displacement of point X after 3 seconds?
 
 - **A.** +2 units
 - **B.** +1 unit
 - **C.** 0 units
-- **D.** −1 units
+- **D.** −1 unit
 - **E.** −2 units
 <!--fig:start-->
 ![[_attachments/1liv23T-fasc/1liv23T-fasc_p3_f3.png]]
-*Snapshot of two pulses on a rope*
+Snapshot of two impulses on a string
 <!--fig:end-->
-**Answer:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
+
+**Topic:** [[Oscillations & Waves]]
+**Metodi:** [[Superposition Principle (metodo)|Superposition Principle]], [[Wave Equation (metodo)|Wave Equation]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Rope-String (object)|Rope/String]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1QapUQal6f52r2kFMtAsaHU16NI6-dimX/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
 
 
 
@@ -229,9 +253,15 @@ The ammeter measures:
 - **E.** 1.2 A
 <!--fig:start-->
 ![[_attachments/1liv23T-fasc/1liv23T-fasc_p3_f4.png]]
-*Circuit with two batteries and ammeter*
+*Circuit with two batteries and an ammeter*
 <!--fig:end-->
-**Answer:** **E** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
+
+**Topic:** [[Circuits]]
+**Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Battery (object)|Battery]], [[Wire (object)|Wire]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1QapUQal6f52r2kFMtAsaHU16NI6-dimX/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
 
 
 
@@ -264,20 +294,26 @@ Quando l'interruttore viene chiuso, la parte mobile del circuito, rispetto al pi
 
 <div class="qlang-split" data-lang="en"></div>
 
-The figure shows a circuit in which the upper section between X and Y consists of a rigid wire able to rotate freely about the horizontal axis XY. There is a magnetic field directed to the right. The circuit is initially at rest in the plane of the figure.
+The figure shows a circuit in which the upper section between X and Y consists of a rigid wire capable of rotating freely about the horizontal axis XY. There is a magnetic field directed to the right. Initially, the circuit is at rest in the plane of the figure.
 
-When the switch is closed, the movable part of the circuit, relative to the plane of the figure, …
+When the switch is closed, the moving part of the circuit, relative to the plane of the figure, …
 
-- **A.** … remains still.
-- **B.** … rotates by $90^\circ$ in the outward direction.
-- **C.** … rotates by $90^\circ$ in the inward direction.
-- **D.** … rotates by $180^\circ$ in the outward direction.
-- **E.** … rotates by $180^\circ$ in the inward direction.
+- **A.** … remains unchanged.
+- **B.** … rotates of $90^\circ$ in the outward direction.
+- **C.** … wheel of $90^\circ$ in the incoming direction.
+- **D.** … wheel of $180^\circ$ in the outward direction.
+- **E.** … wheel of $180^\circ$ in the incoming direction.
 <!--fig:start-->
 ![[_attachments/1liv23T-fasc/1liv23T-fasc_p3_f5.png]]
-*Circuit with rotating wire in a magnetic field*
+*Circuit with a rotating wire in a magnetic field*
 <!--fig:end-->
-**Answer:** **A** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
+
+**Topic:** [[Magnetism]]
+**Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Wire (object)|Wire]], [[Switch (object)|Switch]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1QapUQal6f52r2kFMtAsaHU16NI6-dimX/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
 
 
 
@@ -306,16 +342,22 @@ Quale affermazione è falsa?
 
 <div class="qlang-split" data-lang="en"></div>
 
-A group of students provided the following statements about the kinetic theory of ideal gases.
+A group of students made the following statements about the kinetic theory of ideal gases.
 
 Which statement is false?
 
 - **A.** Collisions between molecules are elastic.
-- **B.** The speed of the molecules decreases progressively between one collision and the next.
-- **C.** The molecules move randomly.
-- **D.** The molecules can be considered to have negligible volume.
-- **E.** The average kinetic energy is proportional to the temperature measured in kelvin.
-**Answer:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
+- **B.** The speed of the molecules gradually decreases between collisions.
+- **C.** Molecules move randomly.
+- **D.** Molecules can be regarded as having negligible volume.
+- **E.** The average kinetic energy is proportional to the temperature measured in kelvins.
+
+**Topic:** [[Kinetic Theory]]
+**Metodi:** [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Gas (object)|Gas]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1QapUQal6f52r2kFMtAsaHU16NI6-dimX/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
 
 
 
@@ -348,7 +390,7 @@ Quali delle seguenti affermazioni sono corrette?
 
 <div class="qlang-split" data-lang="en"></div>
 
-Two identical satellites X and Y are in circular orbit around the Earth. The radius of X's orbit is twice the radius of Y's orbit.
+Two identical satellites, X and Y, are in circular orbit around the Earth. The radius of X's orbit is twice the radius of Y's orbit.
 
 Which of the following statements are correct?
 
@@ -356,12 +398,18 @@ Which of the following statements are correct?
 2. The kinetic energy of X is less than that of Y.
 3. The periods of the two orbits are equal.
 
-- **A.** 1, 2 and 3.
-- **B.** 1 and 2.
-- **C.** 2 and 3.
-- **D.** Only 1.
-- **E.** Only 3.
-**Answer:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
+- **A.** The 1st, the 2nd, and the 3rd.
+- **B.** The 1st and the 2nd.
+- **C.** The 2nd and 3rd.
+- **D.** Only the 1st.
+- **E.** Only the 3rd.
+
+**Topic:** [[Gravitation]]
+**Metodi:** [[Kepler's Laws (metodo)|Kepler's Laws]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Satellite (object)|Satellite]], [[Planet (object)|Planet]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1QapUQal6f52r2kFMtAsaHU16NI6-dimX/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
 
 
 
@@ -394,9 +442,9 @@ Qual è la velocità dell'automobile all'istante $t = 3\,\text{s}$?
 
 <div class="qlang-split" data-lang="en"></div>
 
-A car moves along a straight road on flat ground, starting from rest at time $t = 0$, with an acceleration represented in the graph in the figure.
+A car moves along a straight line on level ground, starting from rest at instant $t = 0$, with an acceleration shown in the graph in the figure.
 
-What is the speed of the car at time $t = 3\,\text{s}$?
+What is the speed of the car at the instant $t = 3\,\text{s}$?
 
 - **A.** $4.50\,\text{m s}^{-1}$
 - **B.** $7.50\,\text{m s}^{-1}$
@@ -405,9 +453,15 @@ What is the speed of the car at time $t = 3\,\text{s}$?
 - **E.** $15.0\,\text{m s}^{-1}$
 <!--fig:start-->
 ![[_attachments/1liv23T-fasc/1liv23T-fasc_p3_f6.png]]
-*Car acceleration-time graph*
+*Automobile acceleration-time graph*
 <!--fig:end-->
-**Answer:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Calculus-Integration (metodo)|Calculus-Integration]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1QapUQal6f52r2kFMtAsaHU16NI6-dimX/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
 
 
 
@@ -436,16 +490,22 @@ L'accelerazione di gravità sull'asteroide X è approssimativamente
 
 <div class="qlang-split" data-lang="en"></div>
 
-An astronaut weighs 500 N on Earth and 25 N on an asteroid X.
+An astronaut weighs 500 N on Earth and 25 N on asteroid X.
 
-The gravitational acceleration on asteroid X is approximately
+The acceleration due to gravity on asteroid X is approximately
 
 - **A.** $0.05\,\text{m s}^{-2}$
 - **B.** $0.2\,\text{m s}^{-2}$
 - **C.** $0.5\,\text{m s}^{-2}$
 - **D.** $1\,\text{m s}^{-2}$
 - **E.** $2\,\text{m s}^{-2}$
-**Answer:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
+
+**Topic:** [[Gravitation]], [[Newtonian Mechanics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Planet (object)|Planet]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1QapUQal6f52r2kFMtAsaHU16NI6-dimX/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
 
 
 
@@ -482,9 +542,9 @@ Le grandezze corrette da riportare sugli assi sono
 
 <div class="qlang-split" data-lang="en"></div>
 
-In an experiment on the photoelectric effect a student measures the stopping potential $V_a$ when a metal is illuminated with radiation of wavelength $\lambda$. The student records the measurements obtained for various wavelengths in the graph shown in the figure, but omits to indicate the quantities on the X and Y axes.
+In an experiment on the photoelectric effect, a student measures the stopping potential $V_a$ when a metal is illuminated with radiation of wavelength $\lambda$. The student records the measurements obtained for various wavelengths in the graph shown in the figure but fails to indicate the quantities on the X and Y axes.
 
-The correct quantities to be shown on the axes are
+The correct quantities to be plotted on the axes are
 
 | | X | Y |
 |---|---|---|
@@ -496,10 +556,15 @@ The correct quantities to be shown on the axes are
 
 <!--fig:start-->
 ![[_attachments/1liv23T-fasc/1liv23T-fasc_p4_f7.png]]
-*Photoelectric effect graph with unlabeled axes*
+*Photoelectric effect graph, unlabeled axes*
 <!--fig:end-->
 
-**Answer:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
+**Topic:** [[Modern-Quantum Physics]]
+**Metodi:** [[Photon Energy Relation (metodo)|Photon Energy Relation]], [[Graph Linearization (metodo)|Graph Linearization]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Photon (object)|Photon]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1QapUQal6f52r2kFMtAsaHU16NI6-dimX/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
 
 
 
@@ -532,9 +597,9 @@ Appena entrato nella zona del campo magnetico, l'elettrone risente della forza m
 
 <div class="qlang-split" data-lang="en"></div>
 
-The sketch represents an electron that is about to enter a region of uniform magnetic field $\vec{B}$ directed into the plane of the figure. The velocity of the electron is $\vec{v}$ to the right.
+The sketch depicts an electron about to enter a region of uniform magnetic field $\vec{B}$ entering the plane of the figure. The electron's velocity is $\vec{v}$ to the right.
 
-As soon as it enters the region of the magnetic field, the electron experiences a magnetic force that is directed…
+As soon as the electron enters the magnetic field region, it experiences the magnetic force, which is directed…
 
 - **A.** … upward in the plane of the figure.
 - **B.** … downward in the plane of the figure.
@@ -543,9 +608,15 @@ As soon as it enters the region of the magnetic field, the electron experiences 
 - **E.** … perpendicular to the plane of the figure, in the outward direction.
 <!--fig:start-->
 ![[_attachments/1liv23T-fasc/1liv23T-fasc_p4_f8.png]]
-*Electron entering a region of magnetic field*
+Electron entering the magnetic field region
 <!--fig:end-->
-**Answer:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
+
+**Topic:** [[Magnetism]]
+**Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Electron (object)|Electron]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1QapUQal6f52r2kFMtAsaHU16NI6-dimX/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
 
 
 
@@ -578,7 +649,7 @@ Qual è la distanza tra la persona e l'immagine della palla?
 
 <div class="qlang-split" data-lang="en"></div>
 
-The figure shows a person standing 5 m from a plane mirror. A ball is located 3 m in front of the person, in a direction perpendicular to the mirror.
+The figure shows a person standing 5 m from a plane mirror. A ball is located 3 m in front of the man, in a direction perpendicular to the mirror.
 
 What is the distance between the person and the image of the ball?
 
@@ -589,9 +660,15 @@ What is the distance between the person and the image of the ball?
 - **E.** 10 m
 <!--fig:start-->
 ![[_attachments/1liv23T-fasc/1liv23T-fasc_p4_f9.png]]
-*Person and ball in front of a plane mirror*
+*Person and ball in front of a flat mirror*
 <!--fig:end-->
-**Answer:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
+
+**Topic:** [[Geometric Optics]]
+**Metodi:** [[Ray Tracing (metodo)|Ray Tracing]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Mirror (object)|Mirror]], [[Ball (object)|Ball]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1QapUQal6f52r2kFMtAsaHU16NI6-dimX/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
 
 
 
@@ -620,16 +697,22 @@ Raddoppiando la sua velocità iniziale, rimarrà in volo per un tempo $t'$ e rag
 
 <div class="qlang-split" data-lang="en"></div>
 
-A stone is thrown vertically upward with initial velocity $v_0$, from the lunar surface. It reaches the peak of its trajectory at height $h$ and returns down to the starting point after a time $t$ from the launch.
+A stone is thrown vertically upward from the lunar surface with an initial velocity of $v_0$. It reaches the apex of its trajectory at an altitude of $h$ and returns to the starting point after a time of $t$ from the launch.
 
-Doubling its initial velocity, it will remain in flight for a time $t'$ and will reach a height $h'$ given, as a function of $t$, by
+By doubling its initial speed, it will remain in flight for a time $t'$ and will reach an altitude $h'$, given as a function of $t$ by
 
 - **A.** $t,\ 4h$
 - **B.** $2t,\ h$
 - **C.** $2t,\ 2h$
 - **D.** $2t,\ 4h$
 - **E.** $4t,\ 2h$
-**Answer:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Projectile (object)|Projectile]], [[Planet (object)|Planet]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1QapUQal6f52r2kFMtAsaHU16NI6-dimX/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
 
 
 
@@ -662,20 +745,26 @@ Dopo essersi riflessi nello specchio i raggi luminosi…
 
 <div class="qlang-split" data-lang="en"></div>
 
-A candle is placed in front of a concave spherical mirror. Two light rays emerging from the same point of the candle strike the mirror, which has its focus at point F, as shown in the figure.
+A candle is placed in front of a concave spherical mirror. Two rays of light emanating from the same point on the candle strike the mirror, which has its focal point at point F, as shown in the figure.
 
-After being reflected by the mirror, the light rays…
+After reflecting in the mirror, the light rays…
 
 - **A.** … diverge and form a virtual image.
 - **B.** … diverge and form a real image.
-- **C.** … converge and form a virtual image.
-- **D.** … converge and form a real image.
+- **C.** … converge and forms a virtual image.
+- **D.** … converge and forms a real image.
 - **E.** … are parallel.
 <!--fig:start-->
 ![[_attachments/1liv23T-fasc/1liv23T-fasc_p4_f10.png]]
 *Two rays on a concave spherical mirror*
 <!--fig:end-->
-**Answer:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
+
+**Topic:** [[Geometric Optics]]
+**Metodi:** [[Ray Tracing (metodo)|Ray Tracing]], [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Mirror (object)|Mirror]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1QapUQal6f52r2kFMtAsaHU16NI6-dimX/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
 
 
 
@@ -704,16 +793,22 @@ Quale delle seguenti combinazioni di particelle potrebbe essere emessa durante q
 
 <div class="qlang-split" data-lang="en"></div>
 
-A radioactive nucleus decays into one of its isotopes, as a result of several processes that occur in sequence.
+A radioactive nucleus decays into one of its isotopes as a result of several processes that occur in sequence.
 
-Which of the following combinations of particles could be emitted during these processes?
+Which of the following particle combinations could be emitted during these processes?
 
-- **A.** One $\alpha$ particle and one $\beta^-$ particle.
-- **B.** One $\alpha$ particle and two $\beta^-$ particles.
-- **C.** One $\beta^-$ particle and one neutron.
-- **D.** One $\beta^-$ particle and two neutrons.
-- **E.** Two $\beta^-$ particles and one neutron.
-**Answer:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
+- **A.** A particle $\alpha$ and a particle $\beta^-$.
+- **B.** One particle $\alpha$ and two particles $\beta^-$.
+- **C.** A particle $\beta^-$ and a neutron.
+- **D.** One particle $\beta^-$ and two neutrons.
+- **E.** Two particles $\beta^-$ and a neutron.
+
+**Topic:** [[Nuclear & Particle Physics]]
+**Metodi:** [[Radioactive Decay Law (metodo)|Radioactive Decay Law]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Nucleus (object)|Nucleus]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1QapUQal6f52r2kFMtAsaHU16NI6-dimX/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
 
 
 
@@ -742,7 +837,7 @@ Quando il filo ha una resistenza di $116\,\Omega$, la sua temperatura è di
 
 <div class="qlang-split" data-lang="en"></div>
 
-A platinum wire has a resistance of $100\,\Omega$ at the melting temperature of ice and a resistance of $140\,\Omega$ at the boiling temperature of water at atmospheric pressure; it can therefore be used as a thermometric probe.
+A platinum wire has a resistance of $100\,\Omega$ at the melting point of ice and a resistance of $140\,\Omega$ at the boiling point of water at atmospheric pressure; it can therefore be used as a thermometric probe.
 
 When the wire has a resistance of $116\,\Omega$, its temperature is
 
@@ -751,7 +846,13 @@ When the wire has a resistance of $116\,\Omega$, its temperature is
 - **C.** $40^\circ\,\text{C}$
 - **D.** $60^\circ\,\text{C}$
 - **E.** $76^\circ\,\text{C}$
-**Answer:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
+
+**Topic:** [[Circuits]]
+**Metodi:** [[Graph Linearization (metodo)|Graph Linearization]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Wire (object)|Wire]], [[Resistor (object)|Resistor]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1QapUQal6f52r2kFMtAsaHU16NI6-dimX/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
 
 
 
@@ -780,16 +881,22 @@ Se la sferetta tocca la superficie del mare dopo circa 2 secondi, quanto è alta
 
 <div class="qlang-split" data-lang="en"></div>
 
-From the top of a cliff overlooking the sea, a steel ball is launched horizontally with a slingshot at a speed of $15\,\text{m s}^{-1}$.
+From the top of a cliff that drops steeply to the sea, a small steel ball is launched horizontally with a sling at a speed of $15\,\text{m s}^{-1}$.
 
-If the ball touches the surface of the sea after about 2 seconds, approximately how high is the cliff? Note: Air friction can be neglected.
+If the small sphere touches the sea surface after about 2 seconds, how high is the cliff approximately? Note: Air friction can be neglected.
 
 - **A.** 20 m
 - **B.** 30 m
 - **C.** 35 m
 - **D.** 40 m
 - **E.** 80 m
-**Answer:** **A** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Projectile (object)|Projectile]], [[Ball (object)|Ball]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1QapUQal6f52r2kFMtAsaHU16NI6-dimX/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
 
 
 
@@ -822,7 +929,7 @@ Il punto di fusione della sostanza è a
 
 <div class="qlang-split" data-lang="en"></div>
 
-The graph represents a particular thermodynamic transformation in which 1 kg of a certain substance passes from the gaseous state at $160^\circ\,\text{C}$ to the solid state at $20^\circ\,\text{C}$. The heat given off by the substance per unit time is constant throughout the entire transformation.
+The graph represents a particular thermodynamic transformation in which 1 kg of a given substance passes from the gaseous state at $160^\circ\,\text{C}$ to the solid state at $20^\circ\,\text{C}$. The heat released by the substance per unit time remains constant throughout the transformation.
 
 The melting point of the substance is at
 
@@ -833,9 +940,15 @@ The melting point of the substance is at
 - **E.** $120^\circ\,\text{C}$
 <!--fig:start-->
 ![[_attachments/1liv23T-fasc/1liv23T-fasc_p4_f11.png]]
-*Graph of cooling of a substance from gas to solid*
+*Graph of a substance cooling from gas to solid*
 <!--fig:end-->
-**Answer:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
+
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1QapUQal6f52r2kFMtAsaHU16NI6-dimX/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
 
 
 
@@ -872,9 +985,9 @@ Due secondi dopo che il blocco è stato rilasciato, il modulo della componente d
 
 <div class="qlang-split" data-lang="en"></div>
 
-A block of mass $m = 3\,\text{kg}$ is held stationary on a frictionless surface, inclined at $30^\circ$ to the horizontal, and at a certain instant it is released.
+A block of mass $m = 3\,\text{kg}$ is held in place on a frictionless surface inclined at $30^\circ$ relative to the horizontal, and at a certain instant it is released.
 
-Two seconds after the block has been released, the magnitude of the component of the weight parallel to the slope ($F$) and the distance ($d$) traveled are approximately
+Two seconds after the block is released, the magnitude of the component of the weight parallel to the slope ($F$) and the distance ($d$) traveled are approximately
 
 | | $F$ [N] | $d$ [m] |
 |---|---|---|
@@ -886,10 +999,15 @@ Two seconds after the block has been released, the magnitude of the component of
 
 <!--fig:start-->
 ![[_attachments/1liv23T-fasc/1liv23T-fasc_p5_f12.png]]
-*Block on a 30° inclined plane*
+*Block on an Inclined Plane 30°*
 <!--fig:end-->
 
-**Answer:** **A** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Block (object)|Block]], [[Inclined Plane (object)|Inclined Plane]]
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1QapUQal6f52r2kFMtAsaHU16NI6-dimX/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
 
 
 
@@ -922,9 +1040,9 @@ Si consideri il caso in cui il condensatore sia inizialmente scarico.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Which of the following circuits, in which A represents an ammeter, could be used in an experiment to illustrate the charging and discharging of a capacitor in a direct current circuit?
+Which of the following circuits, in which A represents an ammeter, could be used in an experiment to illustrate the charging and discharging of a capacitor in a direct-current circuit?
 
-Consider the case in which the capacitor is initially uncharged.
+Consider the case in which the capacitor is initially discharged.
 
 - **A.** A
 - **B.** B
@@ -933,9 +1051,15 @@ Consider the case in which the capacitor is initially uncharged.
 - **E.** E
 <!--fig:start-->
 ![[_attachments/1liv23T-fasc/1liv23T-fasc_p5_f13.png]]
-*Five RC circuits with ammeter*
+*Five RC circuits with an ammeter*
 <!--fig:end-->
-**Answer:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
+
+**Topic:** [[Circuits]]
+**Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Capacitor (object)|Capacitor]], [[Galvanometer (object)|Galvanometer]], [[Battery (object)|Battery]]
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1QapUQal6f52r2kFMtAsaHU16NI6-dimX/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
 
 
 
@@ -964,16 +1088,22 @@ Qual è la velocità dei sei vagoni subito dopo essersi tutti agganciati, se l'a
 
 <div class="qlang-split" data-lang="en"></div>
 
-Five identical train cars are stationary, detached from one another at varying distances, on a horizontal track; in the event of a collision between two cars, they remain coupled. A sixth car — identical to the others — is launched toward the others at speed $v$.
+Five identical cars are at rest on a horizontal track, separated from one another by varying distances; if two cars collide, they remain coupled. A sixth car—identical to the others—is launched toward the others at a speed of $v$.
 
-What is the speed of the six cars immediately after they have all coupled together, if friction is negligible?
+What is the speed of the six carriages immediately after they have all coupled together, if friction is negligible?
 
 - **A.** $v$
 - **B.** $5v/6$
 - **C.** $v/\sqrt{6}$
 - **D.** $v/6$
 - **E.** $v/5$
-**Answer:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
+
+**Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]]
+**Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Cart (object)|Cart]]
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1QapUQal6f52r2kFMtAsaHU16NI6-dimX/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
 
 
 
@@ -1002,16 +1132,22 @@ Assumendo che tutta l'energia potenziale delle corde sia trasferita alla pietra,
 
 <div class="qlang-split" data-lang="en"></div>
 
-A boy launches a stone with a slingshot consisting of two rubber cords that are stretched and then released. The two cords obey Hooke's law. When each cord is stretched by an amount $x$ relative to its resting length, the stone leaves with a speed $v$.
+A boy launches a stone with a sling made of two rubber cords that are stretched and then released. The two cords obey Hooke's law. When each cord is stretched by a distance $x$ relative to its resting length, the stone is launched with a velocity $v$.
 
-Assuming that all the potential energy of the cords is transferred to the stone, what is the speed of the stone if each cord undergoes a stretch equal to $2x$?
+Assuming that all the potential energy of the strings is transferred to the stone, what is the speed of the stone if each string undergoes an extension equal to $2x$?
 
 - **A.** $v/2$
 - **B.** $v$
 - **C.** $\sqrt{2}\,v$
 - **D.** $2v$
 - **E.** $4v$
-**Answer:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
+
+**Topic:** [[Conservation of Energy]], [[Oscillations & Waves]]
+**Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Hooke's Law (metodo)|Hooke's Law]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Spring (object)|Spring]], [[Projectile (object)|Projectile]]
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1QapUQal6f52r2kFMtAsaHU16NI6-dimX/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
 
 
 
@@ -1038,13 +1174,14 @@ Qual è l'ordine di grandezza del numero di elettroni che si assumono bevendo un
 
 <div class="qlang-split" data-lang="en"></div>
 
-What is the order of magnitude of the number of electrons taken up by drinking a glass of water?
+What is the order of magnitude of the number of electrons ingested by drinking a glass of water?
 
-- **A.** $10^{30}$ elettroni
-- **B** $10^{26}$ electrons
+- **A.** $10^{30}$ electrons
+- **B.** $10^{26}$ electrons
 - **C.** $10^{22}$ electrons
-- **D** $10^{18}$ electrons
-- **E.** Nessun elettrone perché l'acqua è neutra.
+- **D.** $10^{18}$ electrons
+- **E.** No electrons because water is neutral.
+
 **Topic:** [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]]
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
@@ -1087,20 +1224,26 @@ In quante delle prove descritte si ottiene un'immagine di dimensioni ridotte ris
 
 A converging lens with focal length $+10\,\text{cm}$ and a diverging lens with focal length $-20\,\text{cm}$ are available. The following tests are carried out:
 
-1. an object is placed 25 cm from the diverging lens;
-2. an object is placed 15 cm from the diverging lens;
-3. an object is placed 25 cm from the converging lens;
-4. an object is placed 15 cm from the converging lens;
-5. an object is placed 5 cm from the converging lens.
+1. An object is placed 25 cm from the diverging lens;
+2. An object is placed 15 cm from the diverging lens;
+3. An object is placed 25 cm from the converging lens;
+4. An object is placed 15 cm from the converging lens;
+5. An object is placed 5 cm from the converging lens.
 
-In how many of the described tests is an image obtained with reduced dimensions compared to the object?
+In how many of the described experiments is an image obtained that is smaller in size than the object?
 
 - **A.** 1
 - **B.** 2
 - **C.** 3
 - **D.** 4
 - **E.** 5
-**Answer:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
+
+**Topic:** [[Geometric Optics]]
+**Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Ray Tracing (metodo)|Ray Tracing]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Lens (object)|Lens]]
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1QapUQal6f52r2kFMtAsaHU16NI6-dimX/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
 
 
 
@@ -1133,20 +1276,26 @@ Dopo che le braccia sono state portate aderenti al corpo, quali delle seguenti q
 
 <div class="qlang-split" data-lang="en"></div>
 
-An ice skater is spinning on herself with her arms extended horizontally. All friction is to be considered negligible.
+An ice skater is spinning on her own axis with her arms stretched out horizontally. All friction is to be regarded as negligible.
 
 After the arms have been brought close to the body, which of the following quantities have remained constant?
 
-1. The moment of inertia.
-2. The kinetic energy.
-3. The angular momentum.
+1. Moment of inertia.
+2. Kinetic energy.
+3. Angular momentum.
 
-- **A.** Only 1 and 2.
-- **B.** Only 2 and 3.
-- **C.** Only 1.
-- **D.** Only 2.
-- **E.** Only 3.
-**Answer:** **E** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
+- **A.** Only the 1st and 2nd.
+- **B.** Only the 2nd and 3rd.
+- **C.** Only the 1st.
+- **D.** Only the 2nd.
+- **E.** Only the 3rd.
+
+**Topic:** [[Rotational Dynamics]]
+**Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Conservation Laws (metodo)|Conservation Laws]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1QapUQal6f52r2kFMtAsaHU16NI6-dimX/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
 
 
 
@@ -1179,9 +1328,9 @@ Se per effettuare lo spostamento è necessario compiere sul protone un lavoro pa
 
 <div class="qlang-split" data-lang="en"></div>
 
-The figure shows a proton $p$ moving from a point T to a point S near a negatively charged small sphere.
+The figure shows a proton $p$ moving from point T to point S in the vicinity of a negatively charged small sphere.
 
-If to carry out the displacement it is necessary to do work equal to $6.4 \times 10^{-19}\,\text{J}$ on the proton, the potential difference between the two points is
+If, in order to effect the displacement, work equal to $6.4 \times 10^{-19}\,\text{J}$ must be done on the proton, the potential difference between the two points is
 
 - **A.** $0\,\text{V}$
 - **B.** $4.0 \times 10^{-19}\,\text{V}$
@@ -1192,7 +1341,13 @@ If to carry out the displacement it is necessary to do work equal to $6.4 \times
 ![[_attachments/1liv23T-fasc/1liv23T-fasc_p5_f14.png]]
 *Proton moving near a negative small sphere*
 <!--fig:end-->
-**Answer:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
+
+**Topic:** [[Electrostatics]]
+**Metodi:** [[Electric Potential Method (metodo)|Electric Potential Method]], [[Coulomb's Law (metodo)|Coulomb's Law]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Point Charge (object)|Point Charge]], [[Conducting Sphere (object)|Conducting Sphere]]
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1QapUQal6f52r2kFMtAsaHU16NI6-dimX/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
 
 
 
@@ -1225,9 +1380,9 @@ In regime stazionario, la temperatura della giunzione tra i due blocchi è
 
 <div class="qlang-split" data-lang="en"></div>
 
-Two metal blocks, of equal cross-section, with lengths equal to 10 cm and 20 cm and thermal conductivities respectively $200\,\text{W m}^{-1}\text{K}^{-1}$ and $100\,\text{W m}^{-1}\text{K}^{-1}$, are attached to each other as in the figure. The free end of the first block is maintained at temperature $T_1 = 50^\circ\,\text{C}$, while the free end of the second block is maintained at temperature $T_2 = 20^\circ\,\text{C}$.
+Two metal blocks, having the same cross-section, lengths of 10 cm and 20 cm, and thermal conductivities $200\,\text{W m}^{-1}\text{K}^{-1}$ and $100\,\text{W m}^{-1}\text{K}^{-1}$ respectively, are attached to each other as shown in the figure. The free end of the first block is maintained at a temperature of $T_1 = 50^\circ\,\text{C}$, while the free end of the second block is maintained at a temperature of $T_2 = 20^\circ\,\text{C}$.
 
-In steady state, the temperature of the junction between the two blocks is
+In steady state, the temperature at the junction between the two blocks is
 
 - **A.** $26^\circ\,\text{C}$
 - **B.** $30^\circ\,\text{C}$
@@ -1236,9 +1391,15 @@ In steady state, the temperature of the junction between the two blocks is
 - **E.** $44^\circ\,\text{C}$
 <!--fig:start-->
 ![[_attachments/1liv23T-fasc/1liv23T-fasc_p5_f15.png]]
-*Two metal blocks with different conductivities in series*
+*Two metal blocks with different conductivities connected in series*
 <!--fig:end-->
-**Answer:** **E** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
+
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Block (object)|Block]]
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1QapUQal6f52r2kFMtAsaHU16NI6-dimX/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
 
 
 
@@ -1267,7 +1428,7 @@ Quanto spazio percorre durante questa fase se l'accelerazione è costante?
 
 <div class="qlang-split" data-lang="en"></div>
 
-A car, which is traveling at $15\,\text{m s}^{-1}$, accelerates for 5 s, bringing its speed to $25\,\text{m s}^{-1}$.
+A car traveling at $15\,\text{m s}^{-1}$ accelerates for 5 s, raising its speed to $25\,\text{m s}^{-1}$.
 
 How much distance does it cover during this phase if the acceleration is constant?
 
@@ -1276,7 +1437,13 @@ How much distance does it cover during this phase if the acceleration is constan
 - **C.** 100 m
 - **D.** 125 m
 - **E.** 200 m
-**Answer:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1QapUQal6f52r2kFMtAsaHU16NI6-dimX/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
 
 
 
@@ -1305,7 +1472,7 @@ La distanza tra le frange può essere aumentata…
 
 <div class="qlang-split" data-lang="en"></div>
 
-Two thin parallel slits very close together are made in an opaque plate. The plate is illuminated by a collimated beam of monochromatic green light, which strikes it perpendicularly. On a screen placed behind the plate, interference fringes are observed near the optical axis.
+On an opaque plate, two thin, parallel slits that are very close together are made. The plate is illuminated by a collimated beam of monochromatic green light incident perpendicularly. On a screen placed behind the plate, interference fringes are observed near the optical axis.
 
 The distance between the fringes can be increased…
 
@@ -1313,8 +1480,14 @@ The distance between the fringes can be increased…
 - **B.** … by increasing the distance between the source and the plate.
 - **C.** … by increasing the distance between the slits.
 - **D.** … by increasing the width of each slit.
-- **E.** … by replacing the light source with a source of monochromatic red light.
-**Answer:** **E** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
+- **E.** … by replacing the light source with a red monochromatic light source.
+
+**Topic:** [[Wave Optics]]
+**Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Slit (object)|Slit]], [[Screen (object)|Screen]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1QapUQal6f52r2kFMtAsaHU16NI6-dimX/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
 
 
 
@@ -1347,9 +1520,9 @@ Adottando il modello di gas perfetto, quale tra i seguenti grafici meglio rappre
 
 <div class="qlang-split" data-lang="en"></div>
 
-A certain amount of gas is heated at constant pressure until its volume has tripled. It is then compressed adiabatically until it returns to its initial volume. Finally it is cooled at constant volume back to its original temperature.
+A certain quantity of gas is heated at constant pressure until its volume triples. It is then compressed adiabatically until it returns to its initial volume. Finally, it is cooled at constant volume until it reaches its original temperature.
 
-Using the ideal gas model, which of the following graphs best represents these thermodynamic transformations?
+Assuming the ideal gas model, which of the following graphs best represents these thermodynamic transformations?
 
 - **A.** A
 - **B.** B
@@ -1358,9 +1531,15 @@ Using the ideal gas model, which of the following graphs best represents these t
 - **E.** E
 <!--fig:start-->
 ![[_attachments/1liv23T-fasc/1liv23T-fasc_p6_f16.png]]
-*Five P-V graphs of thermodynamic transformations*
+*Five P-V diagrams of thermodynamic transformations*
 <!--fig:end-->
-**Answer:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
+
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[Ideal Gas Law (metodo)|Ideal Gas Law]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Gas (object)|Gas]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1QapUQal6f52r2kFMtAsaHU16NI6-dimX/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
 
 
 
@@ -1389,7 +1568,7 @@ Qual è il modulo della forza che agisce fra le sfere al termine del processo de
 
 <div class="qlang-split" data-lang="en"></div>
 
-Two identical small conducting spheres are located at a distance much greater than their diameter. They are initially charged respectively with charges $q_1 = -2 \times 10^{-6}\,\text{C}$ and $q_2 = 4 \times 10^{-6}\,\text{C}$. The force they exert on each other in this position has magnitude $F = 1\,\text{N}$. The spheres are then connected with a thin conducting wire without moving them from the place where they are; afterwards the wire is removed.
+Two small, identical conducting spheres are situated at a distance much greater than their diameter. Initially, they are charged with charges $q_1 = -2 \times 10^{-6}\,\text{C}$ and $q_2 = 4 \times 10^{-6}\,\text{C}$, respectively. The magnitude of the force each exerts on the other in this position is $F = 1\,\text{N}$. The spheres are then connected by a thin conducting wire without being moved from where they are; subsequently, the wire is removed.
 
 What is the magnitude of the force acting between the spheres at the end of the described process?
 
@@ -1398,7 +1577,13 @@ What is the magnitude of the force acting between the spheres at the end of the 
 - **C.** 0.250 N
 - **D.** 1 N
 - **E.** 1.125 N
-**Answer:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
+
+**Topic:** [[Electrostatics]]
+**Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Conducting Sphere (object)|Conducting Sphere]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1QapUQal6f52r2kFMtAsaHU16NI6-dimX/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
 
 
 
@@ -1431,20 +1616,26 @@ Quale delle seguenti correnti elettriche che fluiscono in un conduttore rettilin
 
 <div class="qlang-split" data-lang="en"></div>
 
-The graph in the figure shows a plane $Oxy$ with the axes $Ox$ and $Oy$ that form a right angle.
+The diagram in the figure shows a plane $Oxy$ with axes $Ox$ and $Oy$ that form a right angle.
 
-Which of the following electric currents flowing in a straight conductor will produce a magnetic field at point O oriented in the positive direction of the axis $x$?
+Which of the following electric currents flowing through a straight conductor will produce a magnetic field at point O directed in the positive direction of the $x$ axis?
 
-- **A.** Passing through Q perpendicular entering the plane of the graph.
-- **B.** Passing through Q perpendicular exiting the plane of the graph.
-- **C.** Passing through P parallel to $Ox$.
-- **D.** Passing through P perpendicular entering the plane of the graph.
-- **E.** Passing through P perpendicular exiting the plane of the graph.
+- **A.** A line passing through Q, perpendicular and entering the plane of the graph.
+- **B.** A straight line passing through Q, perpendicular and emerging from the plane of the graph.
+- **C.** A line passing through P and parallel to $Ox$.
+- **D.** A line passing through P, perpendicular and entering the plane of the graph.
+- **E.** A line passing through P, perpendicular and emerging from the plane of the graph.
 <!--fig:start-->
 ![[_attachments/1liv23T-fasc/1liv23T-fasc_p6_f17.png]]
-*Oxy plane with points P and Q for magnetic field*
+*Oxy plane with points P and Q for the magnetic field*
 <!--fig:end-->
-**Answer:** **E** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
+
+**Topic:** [[Magnetism]]
+**Metodi:** [[Biot-Savart Law (metodo)|Biot-Savart Law]], [[Ampère's Law (metodo)|Ampère's Law]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Wire (object)|Wire]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1QapUQal6f52r2kFMtAsaHU16NI6-dimX/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
 
 
 
@@ -1473,7 +1664,7 @@ L'intensità della forza frenante è
 
 <div class="qlang-split" data-lang="en"></div>
 
-An 800 kg car traveling on a straight road at $30\,\text{m s}^{-1}$ brakes and comes to a stop in 50 m under the action of a constant force.
+An 800 kg automobile traveling in a straight line at $30\,\text{m s}^{-1}$ brakes and comes to a stop over a distance of 50 m under the action of a constant force.
 
 The magnitude of the braking force is
 
@@ -1482,7 +1673,13 @@ The magnitude of the braking force is
 - **C.** 7 200 N
 - **D.** 14 400 N
 - **E.** 28 800 N
-**Answer:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1QapUQal6f52r2kFMtAsaHU16NI6-dimX/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
 
 
 
@@ -1508,16 +1705,16 @@ Quale tra i seguenti grafici rappresenta l'andamento della portata in massa in f
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Continuity Equation (metodo)|Continuity Equation]], [[Bernoulli's Equation (metodo)|Bernoulli's Equation]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1QapUQal6f52r2kFMtAsaHU16NI6-dimX/view)
 **Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-A liquid flows, in steady state, in a duct that has, at a certain point, a narrowing.
+In steady state, a liquid flows through a conduit that has a constriction at a certain point.
 
-Which of the following graphs represents the trend of the mass flow rate as a function of position along the duct, in a section that includes the narrowing?
+Which of the following graphs represents the variation of mass flow rate as a function of position along the conduit, in a section that includes the constriction?
 
 - **A.** A
 - **B.** B
@@ -1526,9 +1723,15 @@ Which of the following graphs represents the trend of the mass flow rate as a fu
 - **E.** E
 <!--fig:start-->
 ![[_attachments/1liv23T-fasc/1liv23T-fasc_p6_f18.png]]
-*Five graphs of mass flow rate along the duct*
+*Five graphs of mass flow rate along the conduit*
 <!--fig:end-->
-**Answer:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
+
+**Topic:** [[Fluid Mechanics]]
+**Metodi:** [[Continuity Equation (metodo)|Continuity Equation]], [[Bernoulli's Equation (metodo)|Bernoulli's Equation]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1QapUQal6f52r2kFMtAsaHU16NI6-dimX/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
 
 
 
@@ -1554,14 +1757,14 @@ Quante di queste frequenze daranno origine a risonanza?
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1QapUQal6f52r2kFMtAsaHU16NI6-dimX/view)
 **Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-A small loudspeaker is placed at one end of a straight tube whose cross-section is small compared to its length. The other end of the tube is closed. The loudspeaker is connected to a variable-frequency generator. The lowest frequency at which the tube resonates is 300 Hz. Waves of frequency 600 Hz, 1000 Hz, 1500 Hz, 2100 Hz and 2400 Hz are fed into the tube in succession.
+A small loudspeaker is placed at one end of a straight tube whose cross-section is small relative to its length. The other end of the tube is closed. The loudspeaker is connected to a variable-frequency generator. The lowest frequency at which the tube resonates is 300 Hz. Waves with frequencies of 600 Hz, 1000 Hz, 1500 Hz, 2100 Hz, and 2400 Hz are introduced into the tube in succession.
 
 How many of these frequencies will give rise to resonance?
 
@@ -1572,9 +1775,15 @@ How many of these frequencies will give rise to resonance?
 - **E.** 5
 <!--fig:start-->
 ![[_attachments/1liv23T-fasc/1liv23T-fasc_p6_f19.png]]
-*Closed tube with loudspeaker at one end*
+*Closed tube with a loudspeaker at one end*
 <!--fig:end-->
-**Answer:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
+
+**Topic:** [[Oscillations & Waves]]
+**Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1QapUQal6f52r2kFMtAsaHU16NI6-dimX/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
 
 
 
@@ -1603,16 +1812,22 @@ Se una forza costante di 10 N, diretta verso Nord, viene applicata per 6 secondi
 
 <div class="qlang-split" data-lang="en"></div>
 
-A body of mass 2 kg initially moves toward the East at a speed of $40\,\text{m s}^{-1}$.
+A body with a mass of 2 kg initially moves eastward at a speed of $40\,\text{m s}^{-1}$.
 
-If a constant force of 10 N, directed toward the North, is applied for 6 seconds, the final velocity of the body will be
+If a constant force of 10 N directed northward is applied for 6 seconds, the final velocity of the body will be
 
 - **A.** $30\,\text{m s}^{-1}$
 - **B.** $45\,\text{m s}^{-1}$
 - **C.** $50\,\text{m s}^{-1}$
 - **D.** $55\,\text{m s}^{-1}$
 - **E.** $70\,\text{m s}^{-1}$
-**Answer:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Vector Decomposition (metodo)|Vector Decomposition]], [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1QapUQal6f52r2kFMtAsaHU16NI6-dimX/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
 
 
 
@@ -1638,16 +1853,16 @@ Se il filo è tale da resistere fino ad una sollecitazione massima di 15 N, oltr
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Block (object)|Block]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Block (object)|Block]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1QapUQal6f52r2kFMtAsaHU16NI6-dimX/view)
 **Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-Two boxes of mass $m_1 = 5\,\text{kg}$ and $m_2 = 7\,\text{kg}$ are initially at rest on a smooth horizontal surface. The boxes are connected by a string. A cord is attached to the box of mass 7 kg and is pulled by a horizontal force of magnitude $F$. The string and the cord are practically inextensible and of negligible mass.
+Two boxes with masses $m_1 = 5\,\text{kg}$ and $m_2 = 7\,\text{kg}$ are initially at rest on a smooth, horizontal surface. The boxes are connected by a string. A cord is attached to the 7 kg box and is pulled by a horizontal force of magnitude $F$. The string and the cord are practically inextensible and have negligible mass.
 
-If the string is such that it can withstand up to a maximum stress of 15 N, beyond which it breaks, what is the maximum value of the magnitude $F$ of the driving force to be applied in order to keep the two blocks connected during the motion?
+If the thread is capable of withstanding a maximum load of 15 N, beyond which it breaks, what is the maximum value of the modulus $F$ of the pulling force to be applied in order to keep the two blocks connected during motion?
 
 - **A.** 15 N
 - **B.** 26 N
@@ -1656,9 +1871,15 @@ If the string is such that it can withstand up to a maximum stress of 15 N, beyo
 - **E.** 72 N
 <!--fig:start-->
 ![[_attachments/1liv23T-fasc/1liv23T-fasc_p6_f20.png]]
-*Two boxes connected by a string on a horizontal plane*
+*Two boxes connected by a wire on a horizontal plane*
 <!--fig:end-->
-**Answer:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Block (object)|Block]], [[Rope-String (object)|Rope/String]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1QapUQal6f52r2kFMtAsaHU16NI6-dimX/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
 
 
 
@@ -1685,14 +1906,20 @@ Si esprima la dimensione fisica del campo di induzione magnetica $\vec{B}$ in te
 
 <div class="qlang-split" data-lang="en"></div>
 
-Express the physical dimension of the magnetic induction field $\vec{B}$ in terms of the dimensions of the fundamental quantities: length (L), mass (M), time (T) and electric current (I).
+Express the physical dimension of the magnetic induction field $\vec{B}$ in terms of the dimensions of the fundamental quantities: length (L), mass (M), time (T), and electric current (I).
 
 - **A.** $\text{M T}^{-1} \text{I}^{-2}$
 - **B.** $\text{M T}^{-2} \text{I}^{-1}$
 - **C.** $\text{M T I}^{-1}$
 - **D.** $\text{M T}^{-1} \text{I}$
 - **E.** $\text{M T}^{-2} \text{I}^{-2}$
-**Answer:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
+
+**Topic:** [[Magnetism]], [[Electromagnetism]]
+**Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Unit Conversion (competenza)|Unit Conversion]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1QapUQal6f52r2kFMtAsaHU16NI6-dimX/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
 
 
 
@@ -1721,13 +1948,19 @@ Cosa fa il corpo dopo essere stato rilasciato?
 
 <div class="qlang-split" data-lang="en"></div>
 
-A positively charged body is located in a region of uniform vertical electric field; initially it is in a position of equilibrium under the action of weight and the electric field. The body is moved slightly downward, stopped, and left free to move.
+A positively charged body is located in a region of uniform vertical electric field; initially, it is in a position of equilibrium under the action of its weight and the electric field. The body is displaced slightly downward, stopped, and then released to move freely.
 
 What does the body do after being released?
 
-- **A.** It returns to the initial position and stops.
-- **B.** It undergoes harmonic motion around the initial position.
+- **A.** Returns to the initial position and stops.
+- **B.** It performs simple harmonic motion about the initial position.
 - **C.** It falls with constant acceleration.
 - **D.** It moves upward with constant acceleration.
-- **E.** It remains still in the position where it was left.
-**Answer:** **E** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)
+- **E.** Remain in the position in which you were left.
+
+**Topic:** [[Electrostatics]], [[Newtonian Mechanics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Electric Potential Method (metodo)|Electric Potential Method]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Point Charge (object)|Point Charge]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1QapUQal6f52r2kFMtAsaHU16NI6-dimX/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://drive.google.com/file/d/1reJcoebFGQz_1u6gV4rhSYkR0QivcL7h/view)

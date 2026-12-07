@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Iberoamericana 1991 — Quesito 1" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/tank-container"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Iberoamericana 1991 — Quesito 1" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/tank-container,topic/fluid-mechanics,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -28,7 +28,7 @@ Diseñar y describir un método experimental para medir la densidad del alcohol.
 **Topic:** [[Fluid Mechanics]], [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Error Propagation (competenza)|Error Propagation]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
 
@@ -43,7 +43,7 @@ Progettare e descrivere un metodo sperimentale per misurare la densità di alcol
 **Topic:** [[Fluid Mechanics]], [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Error Propagation (competenza)|Error Propagation]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -57,12 +57,12 @@ Design and describe an experimental method for measuring alcohol density. Measur
 **Topic:** [[Fluid Mechanics]], [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Error Propagation (competenza)|Error Propagation]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Iberoamericana 1991 — Quesito 2" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/spring,object/block,object/inclined-plane"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Iberoamericana 1991 — Quesito 2" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/spring,object/block,object/inclined-plane,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -111,7 +111,7 @@ Determine the number of oscillations based on the kinematic friction coefficient
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Iberoamericana 1991 — Quesito 3" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/wheel,object/gas,object/piston,object/spring"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Iberoamericana 1991 — Quesito 3" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/wheel,object/gas,object/piston,object/spring,topic/thermodynamics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -169,7 +169,7 @@ A hollow wheel of square cross section on the side $r$ and inner radius $R$ has 
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Iberoamericana 1991 — Quesito 4" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/lens,object/screen"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Iberoamericana 1991 — Quesito 4" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/lens,object/screen,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -227,7 +227,7 @@ A radius $R = 5$ cm and refractive index $n = 1{,}52$ semispheric lens receives 
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Iberoamericana 1991 — Quesito 5" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/lens"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Iberoamericana 1991 — Quesito 5" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/lens,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -280,7 +280,9 @@ Construct a projector of opaque bodies with a magnification greater than one.
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Iberoamericana 1991 — Quesito 6" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/bubble"></span>
+
+
+<span class="atom-split" id="q06" data-atom="q06" data-title="Iberoamericana 1991 — Quesito 6" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/bubble,topic/fluid-mechanics,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -332,7 +334,7 @@ A radio soap bubble $R_0$ and internal pressure $P_0 = P_{atm} + \Delta P$ is in
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Iberoamericana 1991 — Quesito 7" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/point-charge"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="Iberoamericana 1991 — Quesito 7" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/point-charge,topic/magnetism,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -385,7 +387,9 @@ A particle with charge $q$ and mass $m$ moves with velocity $v_0$ parallel to th
 **Objects:** [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="Iberoamericana 1991 — Quesito 8" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/mirror"></span>
+
+
+<span class="atom-split" id="q08" data-atom="q08" data-title="Iberoamericana 1991 — Quesito 8" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/mirror,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -440,7 +444,7 @@ An optical system consisting of two opposite concave mirrors of equal radius of 
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="Iberoamericana 1991 — Quesito 9" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/tank-container"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="Iberoamericana 1991 — Quesito 9" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/tank-container,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -457,7 +461,7 @@ Usando los materiales proporcionados (recipiente con agua, regla, transportador,
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Error Propagation (competenza)|Error Propagation]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.16](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
 
@@ -474,7 +478,7 @@ Utilizzando i materiali forniti (contenitore con acqua, regola, trasportatore, p
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Error Propagation (competenza)|Error Propagation]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.16](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -490,12 +494,12 @@ Using the materials provided (water container, regulator, conveyor, laser pointe
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Error Propagation (competenza)|Error Propagation]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.16](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="Iberoamericana 1991 — Quesito 10" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/pipe-tube,object/piston,object/gas"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="Iberoamericana 1991 — Quesito 10" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/pipe-tube,object/piston,object/gas,topic/thermodynamics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -511,7 +515,7 @@ Un tubo horizontal de longitud $L$ cerrado en ambos extremos y sellado en el cen
 **Topic:** [[Thermodynamics]], [[Newtonian Mechanics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Piston (object)|Piston]], [[Gas (object)|Gas]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Piston (object)|Piston]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.18](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
 
@@ -527,7 +531,7 @@ Un tubo orizzontale di lunghezza $L$ chiuso alle entrambe le estremità e sigill
 **Topic:** [[Thermodynamics]], [[Newtonian Mechanics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Piston (object)|Piston]], [[Gas (object)|Gas]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Piston (object)|Piston]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.18](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -542,12 +546,12 @@ A horizontal tube of length $L$ closed at both ends and sealed in the centre wit
 **Topic:** [[Thermodynamics]], [[Newtonian Mechanics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Piston (object)|Piston]], [[Gas (object)|Gas]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Piston (object)|Piston]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.18](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="Iberoamericana 1991 — Quesito 11" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/rope-string"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="Iberoamericana 1991 — Quesito 11" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/rope-string,topic/newtonian-mechanics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -564,7 +568,7 @@ Una cadena homogénea de masa $M$ y longitud $L$ cuelga verticalmente con su ext
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]]
 **Metodi:** [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Calculus-Integration (metodo)|Calculus-Integration]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.20](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
 
@@ -581,7 +585,7 @@ Una catena omogenea di massa $M$ e lunghezza $L$ si appende verticalmente con la
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]]
 **Metodi:** [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Calculus-Integration (metodo)|Calculus-Integration]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.20](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -597,12 +601,12 @@ A homogeneous string of mass $M$ and length $L$ hangs vertically with its lower 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]]
 **Metodi:** [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Calculus-Integration (metodo)|Calculus-Integration]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.20](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="Iberoamericana 1991 — Quesito 12" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/resistor,object/capacitor,object/battery"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="Iberoamericana 1991 — Quesito 12" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/resistor,object/capacitor,object/battery,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -657,7 +661,7 @@ A serial RC circuit is connected to a voltage source that varies synusoidally $V
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="Iberoamericana 1991 — Quesito 13" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/spring,object/block"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="Iberoamericana 1991 — Quesito 13" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/spring,object/block,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -680,7 +684,7 @@ Usando los materiales disponibles (resorte, masas, regla, soporte), determinar l
 
 <div class="qlang-split" data-lang="it"></div>
 
-**1999  Sperimentale: misurazione della costante di una molla**
+**1999 Sperimentale: misurazione della costante di una molla**
 
 Usando i materiali disponibili (molla, massa, righello, supporto), determinare la costante elastica della molla e la massa della molla stessa.
 
@@ -712,7 +716,7 @@ Using the available materials (resort, mass, rule, support), determine the elast
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="Iberoamericana 1991 — Quesito 14" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/pendulum,object/inclined-plane"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="Iberoamericana 1991 — Quesito 14" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/pendulum,object/inclined-plane,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -751,17 +755,23 @@ Un semplice pendolo di lunghezza $l$ e massa $m$ è sospeso da un punto fisso in
 
 <div class="qlang-split" data-lang="en"></div>
 
-**1999 – Theoretical Problem P1: Pendulum on an Inclined Plane**
+**1999 – Theoretical P1: Pendulum on an Inclined Plane**
 
-A simple pendulum of length $l$ and mass $m$ is suspended from a fixed point on an inclined plane with angle $\theta$. The string makes an angle $\phi$ with the vertical at equilibrium.
+A simple pendulum of length $l$ and mass $m$ is suspended from a fixed point on an inclined plane with an angle $\theta$. In equilibrium, the string makes an angle $\phi$ with the vertical.
 
 - **A.** Find the equilibrium angle $\phi$ as a function of $\theta$.
-- **B.** Determine the period of small oscillations around equilibrium.
+- **B.** Determine the period of small oscillations about equilibrium.
 - **C.** Analyze the limiting case $\theta \to 90°$.
 
+**Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
+**Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Inclined Plane (object)|Inclined Plane]]
+**Fonte:** [Testo (PDF) — p.26](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="Iberoamericana 1991 — Quesito 15" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/capacitor"></span>
+
+<span class="atom-split" id="q15" data-atom="q15" data-title="Iberoamericana 1991 — Quesito 15" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/capacitor,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -814,7 +824,9 @@ A spherical capacitor with inner radius $a$ and outer radius $b$ has half of the
 **Objects:** [[Capacitor (object)|Capacitor]]
 **Fonte:** [Testo (PDF) — p.28](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="Iberoamericana 1991 — Quesito 16" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/gas"></span>
+
+
+<span class="atom-split" id="q16" data-atom="q16" data-title="Iberoamericana 1991 — Quesito 16" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/gas,topic/fluid-mechanics,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -869,7 +881,7 @@ A spherical balloon of mass $M$ (without indoor air) and radius $R$ is filled wi
 
 
 
-<span class="atom-split" id="q17" data-atom="q17" data-title="Iberoamericana 1991 — Quesito 17" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/sphere"></span>
+<span class="atom-split" id="q17" data-atom="q17" data-title="Iberoamericana 1991 — Quesito 17" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/sphere,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -924,7 +936,7 @@ Using a metal sphere falling into a viscous liquid, determine the dynamic viscos
 
 
 
-<span class="atom-split" id="q18" data-atom="q18" data-title="Iberoamericana 1991 — Quesito 18" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/projectile"></span>
+<span class="atom-split" id="q18" data-atom="q18" data-title="Iberoamericana 1991 — Quesito 18" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/projectile,topic/newtonian-mechanics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -979,7 +991,7 @@ A rocket of initial mass $M_0$ (including mass $m_w$ water) discharges water at 
 
 
 
-<span class="atom-split" id="q19" data-atom="q19" data-title="Iberoamericana 1991 — Quesito 19" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/resistor,object/battery"></span>
+<span class="atom-split" id="q19" data-atom="q19" data-title="Iberoamericana 1991 — Quesito 19" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/resistor,object/battery,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -1034,7 +1046,7 @@ A circuit contains an alternating current source $V(t) = V_0 \sin(\omega t)$, a 
 
 
 
-<span class="atom-split" id="q20" data-atom="q20" data-title="Iberoamericana 1991 — Quesito 20" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/photon"></span>
+<span class="atom-split" id="q20" data-atom="q20" data-title="Iberoamericana 1991 — Quesito 20" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/photon,topic/astrophysics,topic/special-relativity"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -1089,7 +1101,7 @@ In an expanding universe with a scale factor $a(t)$, the wavelength of light str
 
 
 
-<span class="atom-split" id="q21" data-atom="q21" data-title="Iberoamericana 1991 — Quesito 21" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/electron"></span>
+<span class="atom-split" id="q21" data-atom="q21" data-title="Iberoamericana 1991 — Quesito 21" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/electron,topic/magnetism,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -1144,7 +1156,7 @@ Using a cathode ray tube with crossed electric and magnetic fields, determine th
 
 
 
-<span class="atom-split" id="q22" data-atom="q22" data-title="Iberoamericana 1991 — Quesito 22" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/spring,object/block,object/pipe-tube"></span>
+<span class="atom-split" id="q22" data-atom="q22" data-title="Iberoamericana 1991 — Quesito 22" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/spring,object/block,object/pipe-tube,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -1161,13 +1173,13 @@ Dos masas $m$ están unidas por un resorte de constante $k$ y longitud natural $
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Symmetry Argument (metodo)|Symmetry Argument]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Spring (object)|Spring]], [[Block (object)|Block]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Spring (object)|Spring]], [[Block (object)|Block]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.42](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-2001  Teoria P1: Due masse unite da una molla in un tubo rotativo
+2001 Teoria P1: Due masse unite da una molla in un tubo rotativo
 
 Due masse $m$ sono unite da una molla di costante $k$ e lunghezza naturale $l_0$ all'interno di un tubo liscio orizzontale che ruota a velocità angolare $\omega$ attorno ad un asse verticale che passa attraverso l'estremità del tubo.
 
@@ -1178,7 +1190,7 @@ Due masse $m$ sono unite da una molla di costante $k$ e lunghezza naturale $l_0$
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Symmetry Argument (metodo)|Symmetry Argument]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Spring (object)|Spring]], [[Block (object)|Block]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Spring (object)|Spring]], [[Block (object)|Block]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.42](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -1194,10 +1206,12 @@ Two masses $m$ are connected by a spring with constant $k$ and natural length $l
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Symmetry Argument (metodo)|Symmetry Argument]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Spring (object)|Spring]], [[Block (object)|Block]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Spring (object)|Spring]], [[Block (object)|Block]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.42](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q23" data-atom="q23" data-title="Iberoamericana 1991 — Quesito 23" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/point-charge"></span>
+
+
+<span class="atom-split" id="q23" data-atom="q23" data-title="Iberoamericana 1991 — Quesito 23" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/point-charge,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -1250,7 +1264,9 @@ A conducting cube with side $a$ has a point charge $q$ at its geometric center. 
 **Objects:** [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.44](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q24" data-atom="q24" data-title="Iberoamericana 1991 — Quesito 24" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/photon,object/electron"></span>
+
+
+<span class="atom-split" id="q24" data-atom="q24" data-title="Iberoamericana 1991 — Quesito 24" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/photon,object/electron,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -1305,7 +1321,7 @@ Sunlight hits a metal surface. The solar spectrum and the $\phi$ metal work func
 
 
 
-<span class="atom-split" id="q25" data-atom="q25" data-title="Iberoamericana 1991 — Quesito 25" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/rod"></span>
+<span class="atom-split" id="q25" data-atom="q25" data-title="Iberoamericana 1991 — Quesito 25" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/rod,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -1358,7 +1374,9 @@ Using a metal bar heated by electrical resistance and a length comparator, deter
 **Objects:** [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.48](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q26" data-atom="q26" data-title="Iberoamericana 1991 — Quesito 26" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/projectile"></span>
+
+
+<span class="atom-split" id="q26" data-atom="q26" data-title="Iberoamericana 1991 — Quesito 26" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/projectile,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -1413,7 +1431,7 @@ A mass projectile $m$ is launched at speed $v_0$ and angle $\theta$ in the prese
 
 
 
-<span class="atom-split" id="q27" data-atom="q27" data-title="Iberoamericana 1991 — Quesito 27" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/coil"></span>
+<span class="atom-split" id="q27" data-atom="q27" data-title="Iberoamericana 1991 — Quesito 27" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/coil,topic/electromagnetic-induction,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -1468,7 +1486,7 @@ An ideal transformator with $n = N_1/N_2$ transformation ratio has a complex imp
 
 
 
-<span class="atom-split" id="q28" data-atom="q28" data-title="Iberoamericana 1991 — Quesito 28" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/star"></span>
+<span class="atom-split" id="q28" data-atom="q28" data-title="Iberoamericana 1991 — Quesito 28" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/star,topic/astrophysics,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -1521,7 +1539,9 @@ A neutron star with mass $M = 1{,}4 M_{\odot}$ and radius $R = 10$ km rotates wi
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.54](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q29" data-atom="q29" data-title="Iberoamericana 1991 — Quesito 29" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/pendulum,object/rod"></span>
+
+
+<span class="atom-split" id="q29" data-atom="q29" data-title="Iberoamericana 1991 — Quesito 29" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/pendulum,object/rod,topic/oscillations-e-waves,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -1574,7 +1594,9 @@ Using a perforated metal bar that can pivot in different holes, determine the ac
 **Objects:** [[Pendulum (object)|Pendulum]], [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.56](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q30" data-atom="q30" data-title="Iberoamericana 1991 — Quesito 30" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/ball"></span>
+
+
+<span class="atom-split" id="q30" data-atom="q30" data-title="Iberoamericana 1991 — Quesito 30" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/ball,topic/newtonian-mechanics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -1627,7 +1649,9 @@ Two identical billiard balls with mass $m$ and radius $R$ collide. One is at res
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.58](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q31" data-atom="q31" data-title="Iberoamericana 1991 — Quesito 31" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/capacitor"></span>
+
+
+<span class="atom-split" id="q31" data-atom="q31" data-title="Iberoamericana 1991 — Quesito 31" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/capacitor,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -1650,9 +1674,9 @@ Un capacitor de placas paralelas de área $A$ y separación $d$ contiene un diel
 
 <div class="qlang-split" data-lang="it"></div>
 
-**2003  Teoria P2: Condensatore con dieletrico non lineare**
+**2003  Teoria P2: Capacitore con dieletrico non lineare**
 
-Un condensatore di piastre parallele di area $A$ e separazione $d$ contiene un dielettrico la cui capacità dipende dal campo: $\varepsilon = \varepsilon_0(1 + \alpha E^2)$.
+Un capacitore di piastre parallele di area $A$ e separazione $d$ contiene un dielettrico la cui capacità dipende dal campo: $\varepsilon = \varepsilon_0(1 + \alpha E^2)$.
 
 - **A.** Trovare il rapporto tra la carica $Q$ e la tensione $V$.
 - **B.** Calcolare l'energia immagazzinata.
@@ -1680,7 +1704,9 @@ A parallel-plate capacitor with area $A$ and separation $d$ contains a dielectri
 **Objects:** [[Capacitor (object)|Capacitor]]
 **Fonte:** [Testo (PDF) — p.60](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q32" data-atom="q32" data-title="Iberoamericana 1991 — Quesito 32" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/photon"></span>
+
+
+<span class="atom-split" id="q32" data-atom="q32" data-title="Iberoamericana 1991 — Quesito 32" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/photon,topic/wave-optics,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -1735,7 +1761,7 @@ X-rays of $\lambda$ wavelength affect a crystal with a mesh size $d$.
 
 
 
-<span class="atom-split" id="q33" data-atom="q33" data-title="Iberoamericana 1991 — Quesito 33" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/droplet,object/pipe-tube"></span>
+<span class="atom-split" id="q33" data-atom="q33" data-title="Iberoamericana 1991 — Quesito 33" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/droplet,object/pipe-tube,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -1752,7 +1778,7 @@ Usando el método de la gota pendiente o del capilar, medir el coeficiente de te
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Error Propagation (competenza)|Error Propagation]]
-**Objects:** [[Droplet (object)|Droplet]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Droplet (object)|Droplet]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.64](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
 
@@ -1769,7 +1795,7 @@ Usando il metodo della goccia pendente o capillario, misurare il coefficiente di
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Error Propagation (competenza)|Error Propagation]]
-**Objects:** [[Droplet (object)|Droplet]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Droplet (object)|Droplet]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.64](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -1785,12 +1811,12 @@ Using the sloping drop or capillary method, measure the surface tension coeffici
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Error Propagation (competenza)|Error Propagation]]
-**Objects:** [[Droplet (object)|Droplet]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Droplet (object)|Droplet]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.64](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
 
 
-<span class="atom-split" id="q34" data-atom="q34" data-title="Iberoamericana 1991 — Quesito 34" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/pendulum"></span>
+<span class="atom-split" id="q34" data-atom="q34" data-title="Iberoamericana 1991 — Quesito 34" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/pendulum,topic/special-relativity,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -1845,7 +1871,7 @@ A simple pendulum of $L$ length with a mass moving at relativistic speeds ($v \s
 
 
 
-<span class="atom-split" id="q35" data-atom="q35" data-title="Iberoamericana 1991 — Quesito 35" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/wire"></span>
+<span class="atom-split" id="q35" data-atom="q35" data-title="Iberoamericana 1991 — Quesito 35" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/wire,topic/electromagnetic-induction"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -1898,7 +1924,9 @@ A straight conducting wire of length $L$ and resistance $R$ moves with velocity 
 **Objects:** [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.68](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q36" data-atom="q36" data-title="Iberoamericana 1991 — Quesito 36" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/nucleus"></span>
+
+
+<span class="atom-split" id="q36" data-atom="q36" data-title="Iberoamericana 1991 — Quesito 36" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/nucleus,topic/nuclear-e-particle-physics,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -1953,7 +1981,7 @@ A core of ${}^{238}$U decays by emitting a particle $\alpha$.
 
 
 
-<span class="atom-split" id="q37" data-atom="q37" data-title="Iberoamericana 1991 — Quesito 37" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/diffraction-grating"></span>
+<span class="atom-split" id="q37" data-atom="q37" data-title="Iberoamericana 1991 — Quesito 37" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/diffraction-grating,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -1994,15 +2022,21 @@ Utilizzando una rete di diffrazione e un laser di lunghezza d'onda conosciuta, c
 
 **2005 – Experimental: Diffraction Grating Spectroscope**
 
-Using a diffraction grating and a laser of known wavelength, calibrate the spectroscope and measure the spectrum of a mercury vapor lamp.
+Using a diffraction grating and a laser with a known wavelength, calibrate the spectrometer and measure the spectrum of a mercury vapor lamp.
 
-- **A.** Calibrate the grating angle using the laser.
-- **B.** Measure the angles of the spectral lines from Hg.
-- **C.** Calculate the wavelengths along with their uncertainties.
+- **A.** Calibrate the grid angle using the laser.
+- **B.** Measure the angles of the lines in the Hg spectrum.
+- **C.** Calculate the wavelengths together with their uncertainties.
+
+**Topic:** [[Wave Optics]]
+**Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Error Propagation (competenza)|Error Propagation]]
+**Objects:** [[Diffraction Grating (object)|Diffraction Grating]]
+**Fonte:** [Testo (PDF) — p.72](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
 
 
-<span class="atom-split" id="q38" data-atom="q38" data-title="Iberoamericana 1991 — Quesito 38" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/pendulum,object/spring"></span>
+<span class="atom-split" id="q38" data-atom="q38" data-title="Iberoamericana 1991 — Quesito 38" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/pendulum,object/spring,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -2057,7 +2091,7 @@ A string of pendulums of $l$ length separated by distance $a$ and coupled by con
 
 
 
-<span class="atom-split" id="q39" data-atom="q39" data-title="Iberoamericana 1991 — Quesito 39" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/gas,object/heat-engine"></span>
+<span class="atom-split" id="q39" data-atom="q39" data-title="Iberoamericana 1991 — Quesito 39" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/gas,object/heat-engine,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -2110,7 +2144,9 @@ An engine operates on the Carnot cycle using a van der Waals gas $\left(P + \fra
 **Objects:** [[Gas (object)|Gas]], [[Heat Engine (object)|Heat Engine]]
 **Fonte:** [Testo (PDF) — p.76](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q40" data-atom="q40" data-title="Iberoamericana 1991 — Quesito 40" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/electron"></span>
+
+
+<span class="atom-split" id="q40" data-atom="q40" data-title="Iberoamericana 1991 — Quesito 40" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/electron,topic/modern-quantum-physics,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -2163,7 +2199,9 @@ Two-dimensional electrons in an intense magnetic field form Landau levels with e
 **Objects:** [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.78](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q41" data-atom="q41" data-title="Iberoamericana 1991 — Quesito 41" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica"></span>
+
+
+<span class="atom-split" id="q41" data-atom="q41" data-title="Iberoamericana 1991 — Quesito 41" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -2218,7 +2256,7 @@ Using different color LEDs and a threshold voltage measurement circuit, determin
 
 
 
-<span class="atom-split" id="q42" data-atom="q42" data-title="Iberoamericana 1991 — Quesito 42" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/rope-string"></span>
+<span class="atom-split" id="q42" data-atom="q42" data-title="Iberoamericana 1991 — Quesito 42" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/rope-string,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -2235,7 +2273,7 @@ Una cuerda de densidad lineal $\mu$ y tensión $T$ de longitud $L$ tiene una mas
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Differential Equations (metodo)|Differential Equations]], [[Symmetry Argument (metodo)|Symmetry Argument]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.82](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
 
@@ -2252,7 +2290,7 @@ Una corda di densità lineare $\mu$ e tensione $T$ di lunghezza $L$ ha una massa
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Differential Equations (metodo)|Differential Equations]], [[Symmetry Argument (metodo)|Symmetry Argument]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.82](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -2268,12 +2306,12 @@ A linear density string $\mu$ and a tension $T$ length $L$ has a point mass $M$ 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Differential Equations (metodo)|Differential Equations]], [[Symmetry Argument (metodo)|Symmetry Argument]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.82](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
 
 
-<span class="atom-split" id="q43" data-atom="q43" data-title="Iberoamericana 1991 — Quesito 43" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/electron"></span>
+<span class="atom-split" id="q43" data-atom="q43" data-title="Iberoamericana 1991 — Quesito 43" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/electron,topic/electromagnetism,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -2328,7 +2366,7 @@ A neutral plasma of positive electrons and ions has a density $n_0$ in equilibri
 
 
 
-<span class="atom-split" id="q44" data-atom="q44" data-title="Iberoamericana 1991 — Quesito 44" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/nucleus"></span>
+<span class="atom-split" id="q44" data-atom="q44" data-title="Iberoamericana 1991 — Quesito 44" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/nucleus,topic/special-relativity,topic/nuclear-e-particle-physics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -2383,7 +2421,7 @@ A high-energy proton collides with a resting proton: $p + p \to p + p + p + \bar
 
 
 
-<span class="atom-split" id="q45" data-atom="q45" data-title="Iberoamericana 1991 — Quesito 45" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/resistor,object/inductor,object/capacitor"></span>
+<span class="atom-split" id="q45" data-atom="q45" data-title="Iberoamericana 1991 — Quesito 45" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/resistor,object/inductor,object/capacitor,topic/oscillations-e-waves,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -2438,7 +2476,7 @@ Using a serial RLC circuit and a function generator, determine the resonance fre
 
 
 
-<span class="atom-split" id="q46" data-atom="q46" data-title="Iberoamericana 1991 — Quesito 46" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/magnet"></span>
+<span class="atom-split" id="q46" data-atom="q46" data-title="Iberoamericana 1991 — Quesito 46" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/magnet,topic/electromagnetic-induction,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -2493,7 +2531,7 @@ A rectangular conductive sheet of $m$ mass, length $L$ and width $a$ and resista
 
 
 
-<span class="atom-split" id="q47" data-atom="q47" data-title="Iberoamericana 1991 — Quesito 47" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica"></span>
+<span class="atom-split" id="q47" data-atom="q47" data-title="Iberoamericana 1991 — Quesito 47" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,topic/thermodynamics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -2546,7 +2584,9 @@ Consider an atmosphere in hydrostatic equilibrium.
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.92](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q48" data-atom="q48" data-title="Iberoamericana 1991 — Quesito 48" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/atom"></span>
+
+
+<span class="atom-split" id="q48" data-atom="q48" data-title="Iberoamericana 1991 — Quesito 48" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/atom,topic/modern-quantum-physics,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -2601,7 +2641,7 @@ A hydrogen atom in the base state is subjected to an external electric field $\m
 
 
 
-<span class="atom-split" id="q49" data-atom="q49" data-title="Iberoamericana 1991 — Quesito 49" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/beam"></span>
+<span class="atom-split" id="q49" data-atom="q49" data-title="Iberoamericana 1991 — Quesito 49" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/beam,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -2656,7 +2696,7 @@ Using a metallic rule as a beam in a bolt (pushed at one end, loaded at the othe
 
 
 
-<span class="atom-split" id="q50" data-atom="q50" data-title="Iberoamericana 1991 — Quesito 50" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/planet"></span>
+<span class="atom-split" id="q50" data-atom="q50" data-title="Iberoamericana 1991 — Quesito 50" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/planet,topic/newtonian-mechanics,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -2711,7 +2751,7 @@ A rocket of initial mass $M_0$ ejects mass at a rate of $\dot{m}$ with ejection 
 
 
 
-<span class="atom-split" id="q51" data-atom="q51" data-title="Iberoamericana 1991 — Quesito 51" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/mirror"></span>
+<span class="atom-split" id="q51" data-atom="q51" data-title="Iberoamericana 1991 — Quesito 51" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/mirror,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -2764,7 +2804,9 @@ A Michelson interferometer has arms of lengths $L_1$ and $L_2$. Light with wavel
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.100](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q52" data-atom="q52" data-title="Iberoamericana 1991 — Quesito 52" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/star"></span>
+
+
+<span class="atom-split" id="q52" data-atom="q52" data-title="Iberoamericana 1991 — Quesito 52" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/star,topic/nuclear-e-particle-physics,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -2817,7 +2859,9 @@ The pp cycle in the Sun converts hydrogen into helium: $4p \to {}^4\text{He} + 2
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.102](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q53" data-atom="q53" data-title="Iberoamericana 1991 — Quesito 53" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica"></span>
+
+
+<span class="atom-split" id="q53" data-atom="q53" data-title="Iberoamericana 1991 — Quesito 53" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,topic/modern-quantum-physics,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -2870,7 +2914,9 @@ Using a silicon diode and the available instruments, measure the complete I-V ch
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.104](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q54" data-atom="q54" data-title="Iberoamericana 1991 — Quesito 54" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/cylinder"></span>
+
+
+<span class="atom-split" id="q54" data-atom="q54" data-title="Iberoamericana 1991 — Quesito 54" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/cylinder,topic/rotational-dynamics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -2923,7 +2969,9 @@ A solid cylinder with mass $m$ and radius $R$ is launched onto a horizontal surf
 **Objects:** [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.106](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q55" data-atom="q55" data-title="Iberoamericana 1991 — Quesito 55" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/capacitor"></span>
+
+
+<span class="atom-split" id="q55" data-atom="q55" data-title="Iberoamericana 1991 — Quesito 55" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/capacitor,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -2946,7 +2994,7 @@ Un capacitor esférico de radios $a$ y $b$ ($b > a$) tiene el conductor interno 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**2009  Teoria P2: Condensatore sferico come acceleratore di particelle**
+**2009  Teoria P2: Capacitore sferico come acceleratore di particelle**
 
 Un conduttore sferico a raggi $a$ e $b$ ($b > a$) ha il conduttore interno a potenziale $V_0$ e l'esterno a terra. Una particella di carico $q$ e massa $m$ parte del riposo da $r = a$.
 
@@ -2976,7 +3024,9 @@ A spherical capacitor with radii $a$ and $b$ ($b > a$) has its inner conductor a
 **Objects:** [[Capacitor (object)|Capacitor]]
 **Fonte:** [Testo (PDF) — p.108](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q56" data-atom="q56" data-title="Iberoamericana 1991 — Quesito 56" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica"></span>
+
+
+<span class="atom-split" id="q56" data-atom="q56" data-title="Iberoamericana 1991 — Quesito 56" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,topic/thermodynamics,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -3029,7 +3079,9 @@ The Landau model for a first-order phase transition has a free energy $F = F_0 +
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.110](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q57" data-atom="q57" data-title="Iberoamericana 1991 — Quesito 57" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/pipe-tube"></span>
+
+
+<span class="atom-split" id="q57" data-atom="q57" data-title="Iberoamericana 1991 — Quesito 57" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/pipe-tube,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -3046,7 +3098,7 @@ Usando un tubo con columna de aire y un altavoz, determinar la velocidad del son
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.112](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
 
@@ -3063,7 +3115,7 @@ Usando un tubo a colonna d'aria e un altoparlante, determinare la velocità del 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.112](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -3079,10 +3131,12 @@ Using a tube with an air column and a loudspeaker, determine the speed of sound 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.112](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q58" data-atom="q58" data-title="Iberoamericana 1991 — Quesito 58" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica"></span>
+
+
+<span class="atom-split" id="q58" data-atom="q58" data-title="Iberoamericana 1991 — Quesito 58" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -3135,7 +3189,9 @@ A particle subjected to a constant force $F$ has position $x(t) = \frac{1}{2}at^
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.114](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q59" data-atom="q59" data-title="Iberoamericana 1991 — Quesito 59" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica"></span>
+
+
+<span class="atom-split" id="q59" data-atom="q59" data-title="Iberoamericana 1991 — Quesito 59" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,topic/fluid-mechanics,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -3188,7 +3244,9 @@ A ferrofluid (a liquid with magnetic particles in suspension), having susceptibi
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.116](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q60" data-atom="q60" data-title="Iberoamericana 1991 — Quesito 60" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/atom,object/electron"></span>
+
+
+<span class="atom-split" id="q60" data-atom="q60" data-title="Iberoamericana 1991 — Quesito 60" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/atom,object/electron,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -3241,7 +3299,9 @@ The helium atom has two electrons with Hamiltonian $H = p_1^2/2m + p_2^2/2m - 2e
 **Objects:** [[Atom (object)|Atom]], [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.118](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q61" data-atom="q61" data-title="Iberoamericana 1991 — Quesito 61" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/battery"></span>
+
+
+<span class="atom-split" id="q61" data-atom="q61" data-title="Iberoamericana 1991 — Quesito 61" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/battery,topic/electrostatics,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -3294,7 +3354,9 @@ Using Zn and Cu electrodes in a solution of $\text{ZnSO}_4$ and $\text{CuSO}_4$,
 **Objects:** [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.120](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q62" data-atom="q62" data-title="Iberoamericana 1991 — Quesito 62" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica"></span>
+
+
+<span class="atom-split" id="q62" data-atom="q62" data-title="Iberoamericana 1991 — Quesito 62" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,topic/gravitation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -3347,7 +3409,9 @@ Two equal masses $M$ orbit their center of mass in circles of radius $R$ with pe
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.122](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q63" data-atom="q63" data-title="Iberoamericana 1991 — Quesito 63" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica"></span>
+
+
+<span class="atom-split" id="q63" data-atom="q63" data-title="Iberoamericana 1991 — Quesito 63" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,topic/magnetism,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -3402,7 +3466,7 @@ A length $L$ ferromagnetic nanowire has a width domain wall $\delta$ separating 
 
 
 
-<span class="atom-split" id="q64" data-atom="q64" data-title="Iberoamericana 1991 — Quesito 64" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica"></span>
+<span class="atom-split" id="q64" data-atom="q64" data-title="Iberoamericana 1991 — Quesito 64" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -3455,7 +3519,9 @@ The anharmonic quantum oscillator has Hamiltonian $H = p^2/2m + m\omega^2 x^2/2 
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.126](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q65" data-atom="q65" data-title="Iberoamericana 1991 — Quesito 65" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/capacitor,object/resistor"></span>
+
+
+<span class="atom-split" id="q65" data-atom="q65" data-title="Iberoamericana 1991 — Quesito 65" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/capacitor,object/resistor,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -3508,7 +3574,9 @@ Using an RC circuit, measure the time constant $\tau = RC$ during the charging a
 **Objects:** [[Capacitor (object)|Capacitor]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.128](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q66" data-atom="q66" data-title="Iberoamericana 1991 — Quesito 66" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/satellite,object/planet,object/star"></span>
+
+
+<span class="atom-split" id="q66" data-atom="q66" data-title="Iberoamericana 1991 — Quesito 66" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/satellite,object/planet,object/star,topic/astrophysics,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -3563,7 +3631,7 @@ A mass $m$ satellite with a solar candle of area $A$ and perfect reflectivity or
 
 
 
-<span class="atom-split" id="q67" data-atom="q67" data-title="Iberoamericana 1991 — Quesito 67" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica"></span>
+<span class="atom-split" id="q67" data-atom="q67" data-title="Iberoamericana 1991 — Quesito 67" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -3616,7 +3684,9 @@ A semi-infinite solid ($x > 0$) has an initial temperature of $T_0$. At $x = 0$,
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.132](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q68" data-atom="q68" data-title="Iberoamericana 1991 — Quesito 68" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/electron"></span>
+
+
+<span class="atom-split" id="q68" data-atom="q68" data-title="Iberoamericana 1991 — Quesito 68" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/electron,topic/special-relativity,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -3671,7 +3741,7 @@ A relativistic electron of energy $E = \gamma m_e c^2$ rotates in a magnetic fie
 
 
 
-<span class="atom-split" id="q69" data-atom="q69" data-title="Iberoamericana 1991 — Quesito 69" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/pipe-tube"></span>
+<span class="atom-split" id="q69" data-atom="q69" data-title="Iberoamericana 1991 — Quesito 69" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/pipe-tube,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -3688,7 +3758,7 @@ Usando el método del ascenso capilar en tubos de diferente diámetro, medir la 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Error Propagation (competenza)|Error Propagation]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.136](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
 
@@ -3705,7 +3775,7 @@ Usando il metodo di sollevamento capillare in tubi di diametro diverso, misurare
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Error Propagation (competenza)|Error Propagation]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.136](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -3721,12 +3791,12 @@ Using the method of capillary rise in tubes of different diameter, measure the s
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Error Propagation (competenza)|Error Propagation]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.136](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
 
 
-<span class="atom-split" id="q70" data-atom="q70" data-title="Iberoamericana 1991 — Quesito 70" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/resistor"></span>
+<span class="atom-split" id="q70" data-atom="q70" data-title="Iberoamericana 1991 — Quesito 70" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/resistor,topic/modern-quantum-physics,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -3779,7 +3849,9 @@ Using a solar cell and variable resistors, measure the I-V curve of the cell und
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.138](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q71" data-atom="q71" data-title="Iberoamericana 1991 — Quesito 71" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/block,object/spring"></span>
+
+
+<span class="atom-split" id="q71" data-atom="q71" data-title="Iberoamericana 1991 — Quesito 71" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/block,object/spring,topic/oscillations-e-waves,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -3802,7 +3874,7 @@ Un bloque de masa $m$ cae desde altura $h$ sobre un resorte vertical de constant
 
 <div class="qlang-split" data-lang="it"></div>
 
-**2013  Teoria T1: Caduta di un blocco su una molla**
+**2013 Teoria T1: Caduta di un blocco su una molla**
 
 Un blocco di massa $m$ cade da una altezza $h$ su una molla verticale di costante $k$ e lunghezza naturale $L_0$, compresendolo.
 
@@ -3834,7 +3906,7 @@ A block of mass $m$ falls from height $h$ over a vertical spring of constant $k$
 
 
 
-<span class="atom-split" id="q72" data-atom="q72" data-title="Iberoamericana 1991 — Quesito 72" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/coil,object/wire"></span>
+<span class="atom-split" id="q72" data-atom="q72" data-title="Iberoamericana 1991 — Quesito 72" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/coil,object/wire,topic/magnetism,topic/electromagnetic-induction"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -3887,7 +3959,9 @@ A toroid with $N$ turns, major radius $R$, and minor radius $r$ carries a curren
 **Objects:** [[Coil (object)|Coil]], [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.142](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q73" data-atom="q73" data-title="Iberoamericana 1991 — Quesito 73" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica"></span>
+
+
+<span class="atom-split" id="q73" data-atom="q73" data-title="Iberoamericana 1991 — Quesito 73" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,topic/special-relativity"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -3940,7 +4014,9 @@ Two identical trains with proper length $L_0$ move with velocities $+v$ and $-v$
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.144](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q74" data-atom="q74" data-title="Iberoamericana 1991 — Quesito 74" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/gas"></span>
+
+
+<span class="atom-split" id="q74" data-atom="q74" data-title="Iberoamericana 1991 — Quesito 74" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/gas,topic/astrophysics,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -3995,7 +4071,7 @@ Using the virial theorem, determine the condition of Jeans for collapse.
 
 
 
-<span class="atom-split" id="q75" data-atom="q75" data-title="Iberoamericana 1991 — Quesito 75" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/beam"></span>
+<span class="atom-split" id="q75" data-atom="q75" data-title="Iberoamericana 1991 — Quesito 75" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/beam,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -4048,7 +4124,9 @@ Using a thin metal rod fixed at one end and a series of masses, measure the Youn
 **Objects:** [[Beam (object)|Beam]]
 **Fonte:** [Testo (PDF) — p.226](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q76" data-atom="q76" data-title="Iberoamericana 1991 — Quesito 76" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/pendulum,object/point-charge"></span>
+
+
+<span class="atom-split" id="q76" data-atom="q76" data-title="Iberoamericana 1991 — Quesito 76" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/pendulum,object/point-charge,topic/electrostatics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -4087,17 +4165,23 @@ Due pendoli identici di lunghezza $L$ e di massa $m$ con cariche $+q$ e $-q$ son
 
 <div class="qlang-split" data-lang="en"></div>
 
-**2014 – Theoretical Problem P1: Charged Pendulums in Equilibrium and Free Motion**
+2014 – Theoretical P1: Charged Pendulums in Equilibrium and Free Motion
 
-Two identical pendulums of length $L$ and mass $m$, carrying charges $+q$ and $-q$, are in equilibrium, each forming an angle $\pm\theta_0$ with the vertical, and separated by a distance $d$.
+Two identical pendulums with length $L$ and mass $m$, carrying charges $+q$ and $-q$, are in equilibrium at an angle $\pm\theta_0$ to the vertical, with a separation of $d$.
 
-- **A.** Find the relationship among $\theta_0$, $q$, $m$, $L$ and $d$.
-- **B.** The strings are cut simultaneously. Determine the subsequent motion.
+- **A.** Find the relationship between $\theta_0$, $q$, $m$, $L$ and $d$.
+- **B.** If the threads are cut simultaneously, determine the subsequent motion.
 - **C.** Calculate the time until the charges meet.
 
+**Topic:** [[Electrostatics]], [[Newtonian Mechanics]]
+**Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Point Charge (object)|Point Charge]]
+**Fonte:** [Testo (PDF) — p.228](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
 
-<span class="atom-split" id="q77" data-atom="q77" data-title="Iberoamericana 1991 — Quesito 77" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/star,object/planet"></span>
+
+<span class="atom-split" id="q77" data-atom="q77" data-title="Iberoamericana 1991 — Quesito 77" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/star,object/planet,topic/astrophysics,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -4150,7 +4234,9 @@ The solar luminosity is $L_{\odot} = 3.8 \times 10^{26}$ W. Paraguay is at a lat
 **Objects:** [[Star (object)|Star]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.231](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q78" data-atom="q78" data-title="Iberoamericana 1991 — Quesito 78" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/nucleus"></span>
+
+
+<span class="atom-split" id="q78" data-atom="q78" data-title="Iberoamericana 1991 — Quesito 78" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/nucleus,topic/nuclear-e-particle-physics,topic/magnetism,topic/special-relativity"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -4205,7 +4291,7 @@ A cyclotron accelerates $\alpha$ particles using a source of ${}^{240}$Cm.
 
 
 
-<span class="atom-split" id="q79" data-atom="q79" data-title="Iberoamericana 1991 — Quesito 79" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/photon"></span>
+<span class="atom-split" id="q79" data-atom="q79" data-title="Iberoamericana 1991 — Quesito 79" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/photon,topic/wave-optics,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -4244,17 +4330,23 @@ Usando una fonte UV e un fotodettor, studiare l'attenuazione dei raggi UV in acq
 
 <div class="qlang-split" data-lang="en"></div>
 
-**2015 – Experimental: UV Disinfection and Absorption in Plastics**
+2015 – Experimental: UV Disinfection and Absorption in Plastics
 
 Using a UV source and a photodetector, study the attenuation of UV radiation in water and in different plastics.
 
-- **A.** Measure the transmittance of plastics of varying thickness at $\lambda = 254$ nm.
-- **B.** Verify the Beer-Lambert law and determine the absorption coefficient.
-- **C.** Measure the exponential attenuation in water columns of different depths.
+- **A.** Measure the transmittance of plastics of different thicknesses at $\lambda = 254$ nm.
+- **B.** Verify Beer-Lambert's law and determine the absorption coefficient.
+- **C.** Measure exponential attenuation in water columns of different depths.
+
+**Topic:** [[Wave Optics]], [[Modern-Quantum Physics]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Photon Energy Relation (metodo)|Photon Energy Relation]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
+**Objects:** [[Photon (object)|Photon]]
+**Fonte:** [Testo (PDF) — p.234](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
 
 
-<span class="atom-split" id="q80" data-atom="q80" data-title="Iberoamericana 1991 — Quesito 80" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/spring"></span>
+<span class="atom-split" id="q80" data-atom="q80" data-title="Iberoamericana 1991 — Quesito 80" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/spring,topic/gravitation,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -4309,7 +4401,7 @@ A mass-resort oscillator $m$ and constant $k$ is close to a large mass $M$ at a 
 
 
 
-<span class="atom-split" id="q81" data-atom="q81" data-title="Iberoamericana 1991 — Quesito 81" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica"></span>
+<span class="atom-split" id="q81" data-atom="q81" data-title="Iberoamericana 1991 — Quesito 81" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,topic/nuclear-e-particle-physics,topic/special-relativity"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -4362,7 +4454,9 @@ In 1947, Powell discovered the pion $\pi^+$ in photographic emulsions at the Cha
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.238](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q82" data-atom="q82" data-title="Iberoamericana 1991 — Quesito 82" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/spring"></span>
+
+
+<span class="atom-split" id="q82" data-atom="q82" data-title="Iberoamericana 1991 — Quesito 82" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/spring,topic/oscillations-e-waves,topic/conservation-of-momentum,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -4417,7 +4511,7 @@ Two equal masses $m$ separated by distance $d$ are connected by a spring of cons
 
 
 
-<span class="atom-split" id="q83" data-atom="q83" data-title="Iberoamericana 1991 — Quesito 83" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica"></span>
+<span class="atom-split" id="q83" data-atom="q83" data-title="Iberoamericana 1991 — Quesito 83" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,topic/fluid-mechanics,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -4470,7 +4564,9 @@ Two glass plates forming a wedge with an angle of $\alpha$ exhibit a pattern of 
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.243](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q84" data-atom="q84" data-title="Iberoamericana 1991 — Quesito 84" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/resistor,object/capacitor"></span>
+
+
+<span class="atom-split" id="q84" data-atom="q84" data-title="Iberoamericana 1991 — Quesito 84" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/resistor,object/capacitor,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -4523,7 +4619,9 @@ A black box contains unknown RC components (series or parallel). Using a multime
 **Objects:** [[Resistor (object)|Resistor]], [[Capacitor (object)|Capacitor]]
 **Fonte:** [Testo (PDF) — p.246](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q85" data-atom="q85" data-title="Iberoamericana 1991 — Quesito 85" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/black-hole,object/mirror"></span>
+
+
+<span class="atom-split" id="q85" data-atom="q85" data-title="Iberoamericana 1991 — Quesito 85" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/black-hole,object/mirror,topic/astrophysics,topic/special-relativity,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -4564,18 +4662,24 @@ Il 14 settembre 2015, LIGO ha rilevato le onde gravitazionali della fusione di d
 
 <div class="qlang-split" data-lang="en"></div>
 
-**2016 – Theoretical Problem P1: LIGO and gravitational waves (GW150914)**
+**2016 – Theory P1: LIGO and Gravitational Waves (GW150914)**
 
-On September 14, 2015, LIGO detected gravitational waves from the merger of two black holes (GW150914).
+On September 14, 2015, LIGO detected the gravitational waves from the merger of two black holes (GW150914).
 
-- **A.** Model the binary black hole system using Newtonian mechanics: calculate the orbital frequency as a function of separation $r$.
-- **B.** Calculate the gravitational wave frequency ($f_{GW} = 2f_{orb}$) at the moment of merger, when the separation is $r \approx R_{ISCO} = 6GM/c^2$.
-- **C.** Calculate the change in separation of LIGO’s mirrors (arm length $L = 4$ km) given that $h = \Delta L/L \approx 10^{-21}$.
-- **D.** Estimate the system’s mass using the observed frequency data.
+- **A.** Model the binary black hole system using Newtonian mechanics: calculate the orbital frequency as a function of the separation $r$.
+- **B.** Calculate the frequency of the gravitational waves ($f_{GW} = 2f_{orb}$) at the moment of merger, when the separation is $r \approx R_{ISCO} = 6GM/c^2$.
+- **C.** Calculate the variation in the separation of the LIGO mirrors (arm length $L = 4$ km) given that $h = \Delta L/L \approx 10^{-21}$.
+- **D.** Estimate the mass of the system using the observed frequency data.
+
+**Topic:** [[Astrophysics]], [[Special Relativity]], [[Gravitation]]
+**Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Kepler's Laws (metodo)|Kepler's Laws]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Black Hole (object)|Black Hole]], [[Mirror (object)|Mirror]]
+**Fonte:** [Testo (PDF) — p.247](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
 
 
-<span class="atom-split" id="q86" data-atom="q86" data-title="Iberoamericana 1991 — Quesito 86" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/spring,object/capacitor,object/pendulum"></span>
+<span class="atom-split" id="q86" data-atom="q86" data-title="Iberoamericana 1991 — Quesito 86" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/spring,object/capacitor,object/pendulum,topic/newtonian-mechanics,topic/electrostatics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -4630,7 +4734,7 @@ The capacitive accelerometers on smartphones detect the acceleration. A simple a
 
 
 
-<span class="atom-split" id="q87" data-atom="q87" data-title="Iberoamericana 1991 — Quesito 87" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica"></span>
+<span class="atom-split" id="q87" data-atom="q87" data-title="Iberoamericana 1991 — Quesito 87" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,topic/fluid-mechanics,topic/magnetism,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -4683,7 +4787,9 @@ A toy boat is propelled by an MHD thruster: a current $I$ passes through seawate
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.265](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q88" data-atom="q88" data-title="Iberoamericana 1991 — Quesito 88" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/tank-container"></span>
+
+
+<span class="atom-split" id="q88" data-atom="q88" data-title="Iberoamericana 1991 — Quesito 88" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/tank-container,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -4700,7 +4806,7 @@ Usando un vaso de doble pared con agua caliente y midiendo la temperatura de enf
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Differential Equations (metodo)|Differential Equations]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Curve Fitting (competenza)|Curve Fitting]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.269](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
 
@@ -4717,7 +4823,7 @@ Usando un bicchiere a doppia parete con acqua calda e misurando la temperatura d
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Differential Equations (metodo)|Differential Equations]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Curve Fitting (competenza)|Curve Fitting]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.269](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -4733,10 +4839,12 @@ Using a double-walled vessel containing hot water and measuring the cooling temp
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Differential Equations (metodo)|Differential Equations]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Curve Fitting (competenza)|Curve Fitting]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.269](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q89" data-atom="q89" data-title="Iberoamericana 1991 — Quesito 89" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/wire,object/resistor"></span>
+
+
+<span class="atom-split" id="q89" data-atom="q89" data-title="Iberoamericana 1991 — Quesito 89" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/wire,object/resistor,topic/thermodynamics,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -4791,7 +4899,7 @@ Using a tungsten bulb and measuring its resistance based on the applied voltage,
 
 
 
-<span class="atom-split" id="q90" data-atom="q90" data-title="Iberoamericana 1991 — Quesito 90" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/block,object/spring"></span>
+<span class="atom-split" id="q90" data-atom="q90" data-title="Iberoamericana 1991 — Quesito 90" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/block,object/spring,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -4844,7 +4952,9 @@ A block of mass $m$ is attached to a spring with constant $k$ on a horizontal su
 **Objects:** [[Block (object)|Block]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.274](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q91" data-atom="q91" data-title="Iberoamericana 1991 — Quesito 91" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/capacitor"></span>
+
+
+<span class="atom-split" id="q91" data-atom="q91" data-title="Iberoamericana 1991 — Quesito 91" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/capacitor,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -4897,7 +5007,9 @@ Two thin conducting plates carrying charges $+CV_0$ and $-CV_0$ are inserted int
 **Objects:** [[Capacitor (object)|Capacitor]]
 **Fonte:** [Testo (PDF) — p.275](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q92" data-atom="q92" data-title="Iberoamericana 1991 — Quesito 92" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/gas,object/heat-engine"></span>
+
+
+<span class="atom-split" id="q92" data-atom="q92" data-title="Iberoamericana 1991 — Quesito 92" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/gas,object/heat-engine,topic/thermodynamics,topic/kinetic-theory"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -4952,7 +5064,7 @@ A two-dimensional ideal gas (2D) obeys the state equation $PA = NT$ where $A$ is
 
 
 
-<span class="atom-split" id="q93" data-atom="q93" data-title="Iberoamericana 1991 — Quesito 93" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/tank-container,object/block"></span>
+<span class="atom-split" id="q93" data-atom="q93" data-title="Iberoamericana 1991 — Quesito 93" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/tank-container,object/block,topic/fluid-mechanics,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -4969,7 +5081,7 @@ Un recipiente tiene dos líquidos inmiscibles: el inferior de densidad $\rho_1$ 
 **Topic:** [[Fluid Mechanics]], [[Rigid Body Statics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Block (object)|Block]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.277](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
 
@@ -4986,7 +5098,7 @@ Un recipiente ha due liquidi immiscibili: il inferiore di densità $\rho_1$ e al
 **Topic:** [[Fluid Mechanics]], [[Rigid Body Statics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Block (object)|Block]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.277](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -5002,12 +5114,12 @@ A container has two immiscible liquids: the lower density $\rho_1$ and height $h
 **Topic:** [[Fluid Mechanics]], [[Rigid Body Statics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Block (object)|Block]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.277](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
 
 
-<span class="atom-split" id="q94" data-atom="q94" data-title="Iberoamericana 1991 — Quesito 94" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/spring,object/pipe-tube"></span>
+<span class="atom-split" id="q94" data-atom="q94" data-title="Iberoamericana 1991 — Quesito 94" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/spring,object/pipe-tube,topic/oscillations-e-waves,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -5025,7 +5137,7 @@ Un tubo metálico hueco de masa $M$, longitud $L$ y radio $r$ está suspendido d
 **Topic:** [[Oscillations & Waves]], [[Rotational Dynamics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Curve Fitting (competenza)|Curve Fitting]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
-**Objects:** [[Spring (object)|Spring]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Spring (object)|Spring]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.278](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
 
@@ -5043,23 +5155,29 @@ Un tubo metallico vuoto di massa $M$, lunghezza $L$ e raggio $r$ è sospeso da u
 **Topic:** [[Oscillations & Waves]], [[Rotational Dynamics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Curve Fitting (competenza)|Curve Fitting]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
-**Objects:** [[Spring (object)|Spring]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Spring (object)|Spring]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.278](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-**2017 – Experimental (oscillations of tube-spring system): Oscillating tube-spring system**
+**2017 – Experimental (spring-tube oscillations): Oscillating spring-tube system**
 
-A hollow metallic tube of mass $M$, length $L$, and radius $r$ is suspended from a spring with constant $k$. Vertical and rotational oscillations are studied.
+A hollow metallic tube with mass $M$, length $L$, and radius $r$ is suspended from a spring with constant $k$. Vertical and rotational oscillations are studied.
 
 - **A.** Measure the spring constant using static and dynamic methods.
 - **B.** Determine the equivalent mass of the spring from the oscillation frequency.
 - **C.** Measure the moment of inertia of the tube about a transverse axis ($I_{yy}$) and the equivalent moment of inertia of the spring.
-- **D.** Measure the damping coefficient $\lambda$ from the decay of oscillations.
+- **D.** Measure the damping coefficient $\lambda$ from the decay of the oscillations.
+
+**Topic:** [[Oscillations & Waves]], [[Rotational Dynamics]]
+**Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Curve Fitting (competenza)|Curve Fitting]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
+**Objects:** [[Spring (object)|Spring]], [[Pipe-Tube (object)|Pipe/Tube]]
+**Fonte:** [Testo (PDF) — p.278](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
 
 
-<span class="atom-split" id="q95" data-atom="q95" data-title="Iberoamericana 1991 — Quesito 95" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/ball,object/inclined-plane"></span>
+<span class="atom-split" id="q95" data-atom="q95" data-title="Iberoamericana 1991 — Quesito 95" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/ball,object/inclined-plane,topic/rotational-dynamics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -5114,7 +5232,7 @@ A solid billiards ball of $m$ mass and radius $R$ is released from rest in an in
 
 
 
-<span class="atom-split" id="q96" data-atom="q96" data-title="Iberoamericana 1991 — Quesito 96" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/resistor,object/tank-container"></span>
+<span class="atom-split" id="q96" data-atom="q96" data-title="Iberoamericana 1991 — Quesito 96" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/resistor,object/tank-container,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -5131,7 +5249,7 @@ Una resistencia eléctrica de potencia $P$ calienta agua en una olla que se enfr
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Differential Equations (metodo)|Differential Equations]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Resistor (object)|Resistor]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Resistor (object)|Resistor]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.297](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
 
@@ -5148,7 +5266,7 @@ Una resistenza elettrica di potenza $P$ scalda l'acqua in una pentola che viene 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Differential Equations (metodo)|Differential Equations]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Resistor (object)|Resistor]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Resistor (object)|Resistor]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.297](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -5164,12 +5282,12 @@ An electrical resistance of $P$ heats water in a convection-cooled pot. The temp
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Differential Equations (metodo)|Differential Equations]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Resistor (object)|Resistor]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Resistor (object)|Resistor]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.297](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
 
 
-<span class="atom-split" id="q97" data-atom="q97" data-title="Iberoamericana 1991 — Quesito 97" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/capacitor"></span>
+<span class="atom-split" id="q97" data-atom="q97" data-title="Iberoamericana 1991 — Quesito 97" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/capacitor,topic/electrostatics,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -5222,7 +5340,9 @@ A capacitor network has a structure with a particular symmetry that makes the ca
 **Objects:** [[Capacitor (object)|Capacitor]]
 **Fonte:** [Testo (PDF) — p.306](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q98" data-atom="q98" data-title="Iberoamericana 1991 — Quesito 98" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/electron"></span>
+
+
+<span class="atom-split" id="q98" data-atom="q98" data-title="Iberoamericana 1991 — Quesito 98" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/electron,topic/special-relativity"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -5275,7 +5395,9 @@ Two electrons move in perpendicular directions with velocities $v_1$ and $v_2$, 
 **Objects:** [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.309](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q99" data-atom="q99" data-title="Iberoamericana 1991 — Quesito 99" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/pipe-tube"></span>
+
+
+<span class="atom-split" id="q99" data-atom="q99" data-title="Iberoamericana 1991 — Quesito 99" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/pipe-tube,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -5292,7 +5414,7 @@ Usando el método del tubo capilar, medir la tensión superficial $\gamma$ de so
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Curve Fitting (metodo)|Curve Fitting]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Curve Fitting (competenza)|Curve Fitting]], [[Graph Linearization (competenza)|Graph Linearization]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.312](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
 
@@ -5309,7 +5431,7 @@ Usando il metodo del tubo capillare, misurare la tensione superficiale $\gamma$ 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Curve Fitting (metodo)|Curve Fitting]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Curve Fitting (competenza)|Curve Fitting]], [[Graph Linearization (competenza)|Graph Linearization]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.312](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -5325,12 +5447,12 @@ Using the capillary tube method, measure the surface tension $\gamma$ of soap so
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Curve Fitting (metodo)|Curve Fitting]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Curve Fitting (competenza)|Curve Fitting]], [[Graph Linearization (competenza)|Graph Linearization]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.312](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
 
 
-<span class="atom-split" id="q100" data-atom="q100" data-title="Iberoamericana 1991 — Quesito 100" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/resistor"></span>
+<span class="atom-split" id="q100" data-atom="q100" data-title="Iberoamericana 1991 — Quesito 100" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/resistor,topic/modern-quantum-physics,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -5383,7 +5505,9 @@ Using an LED and a photoresistor (LDR), measure the I-V characteristic of the LE
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.326](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q101" data-atom="q101" data-title="Iberoamericana 1991 — Quesito 101" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/gas"></span>
+
+
+<span class="atom-split" id="q101" data-atom="q101" data-title="Iberoamericana 1991 — Quesito 101" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/gas,topic/kinetic-theory,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -5436,7 +5560,9 @@ Using kinetic theory, derive the thermal conductivity of an ideal gas.
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.340](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q102" data-atom="q102" data-title="Iberoamericana 1991 — Quesito 102" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/electron,object/atom"></span>
+
+
+<span class="atom-split" id="q102" data-atom="q102" data-title="Iberoamericana 1991 — Quesito 102" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/electron,object/atom,topic/modern-quantum-physics,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -5489,7 +5615,9 @@ An electron undergoing centripetal acceleration emits radiation. The Larmor form
 **Objects:** [[Electron (object)|Electron]], [[Atom (object)|Atom]]
 **Fonte:** [Testo (PDF) — p.346](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q103" data-atom="q103" data-title="Iberoamericana 1991 — Quesito 103" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/spring,object/gas,object/tank-container"></span>
+
+
+<span class="atom-split" id="q103" data-atom="q103" data-title="Iberoamericana 1991 — Quesito 103" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/spring,object/gas,object/tank-container,topic/fluid-mechanics,topic/thermodynamics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -5506,7 +5634,7 @@ Dos vasos comunicantes: uno fijo y uno suspendido de un resorte de constante $k_
 **Topic:** [[Fluid Mechanics]], [[Thermodynamics]], [[Oscillations & Waves]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Spring (object)|Spring]], [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Spring (object)|Spring]], [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.355](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
 
@@ -5523,7 +5651,7 @@ Due vasi comunicanti: uno fisso e uno sospeso di una molla di costante $k_{resor
 **Topic:** [[Fluid Mechanics]], [[Thermodynamics]], [[Oscillations & Waves]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Spring (object)|Spring]], [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Spring (object)|Spring]], [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.355](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -5539,10 +5667,12 @@ Two communicating vessels: one fixed and one suspended from a spring with consta
 **Topic:** [[Fluid Mechanics]], [[Thermodynamics]], [[Oscillations & Waves]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Spring (object)|Spring]], [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Spring (object)|Spring]], [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.355](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q104" data-atom="q104" data-title="Iberoamericana 1991 — Quesito 104" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/lever,object/spring,object/projectile"></span>
+
+
+<span class="atom-split" id="q104" data-atom="q104" data-title="Iberoamericana 1991 — Quesito 104" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/lever,object/spring,object/projectile,topic/rotational-dynamics,topic/conservation-of-energy,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -5595,7 +5725,9 @@ A catapult consists of a lever with a total length of $2L$ that pivots at its ce
 **Objects:** [[Lever (object)|Lever]], [[Spring (object)|Spring]], [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.361](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q105" data-atom="q105" data-title="Iberoamericana 1991 — Quesito 105" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/droplet,object/conducting-sphere"></span>
+
+
+<span class="atom-split" id="q105" data-atom="q105" data-title="Iberoamericana 1991 — Quesito 105" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/droplet,object/conducting-sphere,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -5648,7 +5780,9 @@ Raindrops, each carrying a charge of $q$, fall into an isolated metallic sphere 
 **Objects:** [[Droplet (object)|Droplet]], [[Conducting Sphere (object)|Conducting Sphere]]
 **Fonte:** [Testo (PDF) — p.364](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q106" data-atom="q106" data-title="Iberoamericana 1991 — Quesito 106" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/star,object/photon,object/electron"></span>
+
+
+<span class="atom-split" id="q106" data-atom="q106" data-title="Iberoamericana 1991 — Quesito 106" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/star,object/photon,object/electron,topic/astrophysics,topic/modern-quantum-physics,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -5704,7 +5838,9 @@ The Algol binary system undergoes periodic eclipses. Photometric light curves ar
 **Objects:** [[Star (object)|Star]], [[Photon (object)|Photon]], [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.365](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q107" data-atom="q107" data-title="Iberoamericana 1991 — Quesito 107" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/membrane"></span>
+
+
+<span class="atom-split" id="q107" data-atom="q107" data-title="Iberoamericana 1991 — Quesito 107" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/membrane,topic/modern-quantum-physics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -5757,7 +5893,9 @@ Microtubules are biological polymers that assemble and disassemble stochasticall
 **Objects:** [[Membrane (object)|Membrane]]
 **Fonte:** [Testo (PDF) — p.367](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q108" data-atom="q108" data-title="Iberoamericana 1991 — Quesito 108" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/tank-container,object/pipe-tube"></span>
+
+
+<span class="atom-split" id="q108" data-atom="q108" data-title="Iberoamericana 1991 — Quesito 108" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/tank-container,object/pipe-tube,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -5774,7 +5912,7 @@ Una botella con un orificio capilar en la base se vacía por flujo viscoso (rég
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Differential Equations (metodo)|Differential Equations]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Bernoulli's Equation (metodo)|Bernoulli's Equation]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Curve Fitting (competenza)|Curve Fitting]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.370](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
 
@@ -5791,7 +5929,7 @@ Una bottiglia con un orificio capillare alla base viene svuotata da flusso visco
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Differential Equations (metodo)|Differential Equations]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Bernoulli's Equation (metodo)|Bernoulli's Equation]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Curve Fitting (competenza)|Curve Fitting]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.370](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -5807,10 +5945,12 @@ A bottle with a capillary orifice at its base empties due to viscous flow (Poise
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Differential Equations (metodo)|Differential Equations]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Bernoulli's Equation (metodo)|Bernoulli's Equation]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Curve Fitting (competenza)|Curve Fitting]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.370](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q109" data-atom="q109" data-title="Iberoamericana 1991 — Quesito 109" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica"></span>
+
+
+<span class="atom-split" id="q109" data-atom="q109" data-title="Iberoamericana 1991 — Quesito 109" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,topic/modern-quantum-physics,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -5863,7 +6003,9 @@ Using a computational simulation of the 2D Ising model on a square lattice, stud
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.380](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q110" data-atom="q110" data-title="Iberoamericana 1991 — Quesito 110" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica"></span>
+
+
+<span class="atom-split" id="q110" data-atom="q110" data-title="Iberoamericana 1991 — Quesito 110" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,topic/newtonian-mechanics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -5916,7 +6058,9 @@ A flat stone of mass $m$ that strikes the water at an angle $\alpha$ experiences
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.388](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q111" data-atom="q111" data-title="Iberoamericana 1991 — Quesito 111" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/capacitor,object/inductor"></span>
+
+
+<span class="atom-split" id="q111" data-atom="q111" data-title="Iberoamericana 1991 — Quesito 111" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/capacitor,object/inductor,topic/circuits,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -5969,7 +6113,9 @@ Two identical LC oscillators share one ideal diode and one real diode (with thre
 **Objects:** [[Capacitor (object)|Capacitor]], [[Inductor (object)|Inductor]]
 **Fonte:** [Testo (PDF) — p.392](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q112" data-atom="q112" data-title="Iberoamericana 1991 — Quesito 112" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/nucleus"></span>
+
+
+<span class="atom-split" id="q112" data-atom="q112" data-title="Iberoamericana 1991 — Quesito 112" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/nucleus,topic/nuclear-e-particle-physics,topic/special-relativity"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -6022,7 +6168,9 @@ Muons are created at an altitude of $h \approx 15$ km in the atmosphere by cosmi
 **Objects:** [[Nucleus (object)|Nucleus]]
 **Fonte:** [Testo (PDF) — p.395](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q113" data-atom="q113" data-title="Iberoamericana 1991 — Quesito 113" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/nucleus,object/particle-beam"></span>
+
+
+<span class="atom-split" id="q113" data-atom="q113" data-title="Iberoamericana 1991 — Quesito 113" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/nucleus,object/particle-beam,topic/nuclear-e-particle-physics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -6075,7 +6223,9 @@ Using a simulation of particle scattering $\alpha$ by a gold nucleus, verify Rut
 **Objects:** [[Nucleus (object)|Nucleus]], [[Particle Beam (object)|Particle Beam]]
 **Fonte:** [Testo (PDF) — p.397](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q114" data-atom="q114" data-title="Iberoamericana 1991 — Quesito 114" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/ball,object/spring"></span>
+
+
+<span class="atom-split" id="q114" data-atom="q114" data-title="Iberoamericana 1991 — Quesito 114" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/ball,object/spring,topic/oscillations-e-waves,topic/conservation-of-momentum,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -6128,7 +6278,9 @@ Two balls of equal mass $m$ approach each other with opposite velocities $\pm v_
 **Objects:** [[Ball (object)|Ball]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.405](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q115" data-atom="q115" data-title="Iberoamericana 1991 — Quesito 115" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/gas"></span>
+
+
+<span class="atom-split" id="q115" data-atom="q115" data-title="Iberoamericana 1991 — Quesito 115" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/gas,topic/thermodynamics,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -6181,7 +6333,9 @@ A parcel of air descends adiabatically in the Hadley cell from an altitude of $z
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.412](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q116" data-atom="q116" data-title="Iberoamericana 1991 — Quesito 116" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica"></span>
+
+
+<span class="atom-split" id="q116" data-atom="q116" data-title="Iberoamericana 1991 — Quesito 116" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,topic/fluid-mechanics,topic/oscillations-e-waves,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -6222,18 +6376,24 @@ Un iceberg tabulare di altezza $H$, lunghezza $L$ e larghezza $W$ galleggia nell
 
 <div class="qlang-split" data-lang="en"></div>
 
-**2023 – Theoretical T2: Tabular Iceberg: Buoyancy and Capsizing**
+2023 – Theory T2: Tabular iceberg: flotation and capsizing
 
-A tabular iceberg of height $H$, length $L$, and width $W$ floats in the ocean. The submerged fraction is $f = \rho_{hielo}/\rho_{agua}$.
+A tabular iceberg with a height of $H$, a length of $L$, and a width of $W$ floats in the ocean. The submerged fraction is $f = \rho_{hielo}/\rho_{agua}$.
 
 - **A.** Calculate the submerged fraction $f$ of the iceberg.
 - **B.** Analyze the potential energy as a function of the inclination angle $\alpha$ for two cases: (a) rotation about the long axis, (b) rotation about the short axis.
-- **C.** Find the optimal angle $\alpha^* = 0.5$ that minimizes the energy barrier and compute the energy released during capsizing.
-- **D.** Calculate the period of small oscillations around the equilibrium position.
+- **C.** Find the optimal angle $\alpha^* = 0.5$ that minimizes the energy barrier and calculate the energy released during rollover.
+- **D.** Calculate the period of small oscillations about the equilibrium position.
+
+**Topic:** [[Fluid Mechanics]], [[Oscillations & Waves]], [[Rigid Body Statics]]
+**Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.417](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
 
 
-<span class="atom-split" id="q117" data-atom="q117" data-title="Iberoamericana 1991 — Quesito 117" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/electron"></span>
+<span class="atom-split" id="q117" data-atom="q117" data-title="Iberoamericana 1991 — Quesito 117" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/electron,topic/modern-quantum-physics,topic/circuits,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -6286,7 +6446,9 @@ A thermionic valve has a heated cathode that emits electrons by the thermionic e
 **Objects:** [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.426](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q118" data-atom="q118" data-title="Iberoamericana 1991 — Quesito 118" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/pendulum"></span>
+
+
+<span class="atom-split" id="q118" data-atom="q118" data-title="Iberoamericana 1991 — Quesito 118" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/pendulum,topic/newtonian-mechanics,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -6325,17 +6487,23 @@ Un pendolo di Foucault di lunghezza $L$ oscilla in latitudine $\lambda$. La rota
 
 <div class="qlang-split" data-lang="en"></div>
 
-**2013 – Theoretical T1: Foucault Pendulum and Earth's Rotation**
+2013 – Theoretical T1: Foucault Pendulum and Earth's Rotation
 
-A Foucault pendulum of length $L$ oscillates at latitude $\lambda$. Earth's rotation causes the plane of oscillation to rotate slowly.
+A Foucault pendulum of length $L$ oscillates at latitude $\lambda$. The Earth's rotation causes the plane of oscillation to rotate slowly.
 
 - **A.** Derive the precession frequency $\Omega_{prec} = \Omega_{Tierra}\sin\lambda$.
-- **B.** Calculate the time required for a complete rotation of the plane of oscillation in Mexico City ($\lambda = 19°N$).
-- **C.** Compare Foucault's precession with the relativistic precession of the periapsis.
+- **B.** Calculate the time required for one complete revolution of the plane of oscillation in Mexico City ($\lambda = 19°N$).
+- **C.** Compare Foucault precession with the periastron precession due to general relativity.
+
+**Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]]
+**Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Pendulum (object)|Pendulum]]
+**Fonte:** [Testo (PDF) — p.148](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
 
 
-<span class="atom-split" id="q119" data-atom="q119" data-title="Iberoamericana 1991 — Quesito 119" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica"></span>
+<span class="atom-split" id="q119" data-atom="q119" data-title="Iberoamericana 1991 — Quesito 119" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,topic/modern-quantum-physics,topic/electromagnetism,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -6388,7 +6556,9 @@ In a type-II superconductor, above the field $H_{c1}$, quantized flux vortices $
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.152](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
 
-<span class="atom-split" id="q120" data-atom="q120" data-title="Iberoamericana 1991 — Quesito 120" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/atom"></span>
+
+
+<span class="atom-split" id="q120" data-atom="q120" data-title="Iberoamericana 1991 — Quesito 120" data-tags="kg/prova,paese/iberoamericana,comp/iberoa,cluster/Meccanica,object/atom,topic/modern-quantum-physics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -6440,4 +6610,3 @@ A diatomic molecule with reduced mass $\mu$ has a Morse potential $V(r) = D_e[1 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Atom (object)|Atom]]
 **Fonte:** [Testo (PDF) — p.224](https://drive.google.com/file/d/1qBjtTiqZjzMnIOEQjlOjht06bI5jvMhH/view)
-

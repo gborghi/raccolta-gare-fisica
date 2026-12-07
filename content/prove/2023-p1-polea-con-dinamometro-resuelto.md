@@ -10,6 +10,8 @@ pdf: gare di altri paesi/Spagna/Jaen/2023 P1-Polea con dinamometro resuelto.pdf
 cluster: Meccanica
 n_problemi: '1'
 tags:
+  - topic/newtonian-mechanics
+  - topic/rigid-body-statics
   - kg/prova
   - anno/2023
   - paese/Spagna

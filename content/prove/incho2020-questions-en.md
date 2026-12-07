@@ -10,6 +10,11 @@ pdf: gare di altri paesi/India/chimica/INChO2020-Questions-en.pdf
 cluster: Termodinamica
 n_problemi: '6'
 tags:
+  - topic/modern-quantum-physics
+  - topic/electrostatics
+  - topic/thermodynamics
+  - topic/kinetic-theory
+  - topic/special-relativity
   - kg/prova
   - anno/2020
   - paese/India

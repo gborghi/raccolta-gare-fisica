@@ -5,8 +5,6 @@ concept_id: method_curve_fitting
 tags:
   - graph/method
 ---
-<img class="concept-icon" src="../static/concept-icons/curve-fitting-metodo.svg" alt="" loading="lazy">
-
 
 
 *Method* — **116** problemi/quesiti.

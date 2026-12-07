@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2019 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/satellite,object/planet,object/pendulum"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2019 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/satellite,object/planet,object/pendulum,topic/gravitation,topic/newtonian-mechanics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -107,7 +107,7 @@ d) An astronaut travelling in the capsule wishes to launch an object of mass $m 
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2019 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/rope-string,object/cylinder,object/tank-container"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2019 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/rope-string,object/cylinder,object/tank-container,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -145,7 +145,7 @@ g) Se dispone de un picnómetro lleno de agua que «pesa» $250{,}00\,\text{g}$ 
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Cylinder (object)|Cylinder]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Cylinder (object)|Cylinder]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/13kCFglxsDoBVBWc44RsvUTf_M3SJvFyq/view)
 
 
@@ -183,7 +183,7 @@ g) Si dispone di un picnometro pieno di acqua che pesa $250{,}00\,\text{g}$ e si
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Cylinder (object)|Cylinder]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Cylinder (object)|Cylinder]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/13kCFglxsDoBVBWc44RsvUTf_M3SJvFyq/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -220,12 +220,12 @@ g) A water-filled picnometer is available which weighs $250{,}00\,\text{g}$ and 
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Cylinder (object)|Cylinder]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Cylinder (object)|Cylinder]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/13kCFglxsDoBVBWc44RsvUTf_M3SJvFyq/view)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2019 — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/cylinder,object/capacitor,object/point-charge"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2019 — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/cylinder,object/capacitor,object/point-charge,topic/electrostatics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -275,35 +275,35 @@ e) ¿Qué diferencia de potencial $V'_{BA}$ habría que aplicar para que iones d
 
 **P3. Movimento di ioni tra due cilindri coassiali carichi**
 
-Due elettrodi cilindrici coassiali di grande lunghezza $L$ hanno i raggi $a$ e $b$ e le cariche elettriche $-Q$ e $+Q$, rispettivamente. La figura 1 mostra una sezione perpendicolare all'asse dei cilindri. È stato simboleggiato con un cana un dispositivo interno, generatore e acceleratore di ioni positivi. Gli ioni vengono sparati a una distanza $r_0$ dall'asse e in direzione tangenziale. Un schema più realistico del canone è mostrato nella figura 2.
+Due elettrodi cilindrici coassiali di grande lunghezza $L$ hanno raggi $a$ e $b$ e cariche elettriche $-Q$ e $+Q$, rispettivamente. Nella figura 1 è rappresentata una sezione perpendicolare all'asse dei cilindri. Con un «cannone» è stato simboleggiato un dispositivo interno, generatore e acceleratore di ioni positivi. Gli ioni vengono sparati a una distanza $r_0$ dall'asse e in direzione tangenziale. Uno schema più realistico del «cannone» è mostrato nella figura 2.
 
-Se $L \gg a, b$, si può dimostrare che il potenziale elettrico a un punto $P$ tra gli elettrodi cilindrici, a una distanza $r$ dall'asse, è:
+Si può dimostrare che, se $L \gg a, b$, il potenziale elettrico in un punto $P$ tra gli elettrodi cilindrici, a una distanza $r$ dall'asse, è:
 
 $$V = \frac{1}{2\pi\varepsilon_0} \frac{Q}{L} \ln\!\left(\frac{r}{a}\right)$$
 
 a) Se la differenza di potenziale tra gli elettrodi è $V_{BA}$, determina il potenziale elettrico in $P$, $V(r)$, in funzione di $V_{BA}$ e di $r$.
 
-Poiché i cilindri coassiali carichi hanno simmetria cilindrica, le linee di forza del campo elettrico sono radiali. Se $dr$ è un elemento infinitesimale di lunghezza lungo una linea di forza, la variazione elementare corrispondente del potenziale elettrico è data da:
+Poiché i cilindri coassiali carichi presentano simmetria cilindrica, le linee di forza del campo elettrico sono radiali. Se $dr$ è un elemento infinitesimale di lunghezza lungo una linea di forza, la corrispondente variazione elementare del potenziale elettrico è data da:
 
 $$dV = -E\,dr$$
 
-b) Determina il campo elettrico, $E$, a una distanza $r$ dall'asse, e la forza $F$ a cui è sottoposto un ione di carica $q$ che passa da quel punto.
+b) Determina il campo elettrico, $E$, a una distanza $r$ dall'asse, e la forza $F$ a cui è sottoposto uno ione di carica $q$ che passa per quel punto.
 
-La figura 2 rappresenta il canone, costituito da una fonte di ioni a carico positivo $q$ e massa $m$, e due assi metallici paralleli $M_1$ e $M_2$ tra cui gli ioni sono accelerati. La differenza di potenziale elettrico tra le plache è $V_0$. La velocità iniziale degli ioni può essere trascurata quando passano attraverso il foro della scheda $M_1$.
+Nella figura 2 è rappresentato il «cannone», che è costituito da una sorgente di ioni di carica positiva $q$ e massa $m$, e da due piastre metalliche parallele $M_1$ e $M_2$ tra le quali gli ioni vengono accelerati. La differenza di potenziale elettrico tra le piastre è $V_0$. Si può trascurare la velocità iniziale degli ioni quando passano attraverso l'apertura della piastra $M_1$.
 
-c) Determina la velocità degli ioni, $v$, quando usciranno sparati dal cannone.
+c) Determina la velocità degli ioni, $v$, quando vengono scagliati fuori dal cannone.
 
-d) Determina la differenza di potenziale che deve esistere tra i cilindri concentrici, $V_{BA}$, per rendere il percorso degli ioni sparati circolare di radio $r_0$.
+d) Determina la differenza di potenziale che deve esistere tra i cilindri concentrici, $V_{BA}$, affinché la traiettoria degli ioni emessi sia circolare con raggio $r_0$.
 
-e) Quale differenza di potenziale $V'_{BA}$ dovrebbe essere applicata per far sì che gli ioni dello stesso carico $q$ e di massa diversa $m' \neq m$ seguano la stessa traiettoria radial circolare $r_0$?
+e) Quale differenza di potenziale $V'_{BA}$ si dovrebbe applicare affinché ioni con la stessa carica $q$ e massa diversa $m' \neq m$ seguissero la stessa traiettoria circolare di raggio $r_0$?
 
 <!--fig:start-->
 ![[_attachments/2019 prueba_teorica_2019/2019 prueba_teorica_2019_p7_f3.png]]
-*Cross-section of coaxial cylinders with ion gun*
+*Sezione trasversale di cilindri coassiali con cannone ionico*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2019 prueba_teorica_2019/2019 prueba_teorica_2019_p7_f4.png]]
-*Ion gun schematic with accelerating plates*
+*Schema di un cannone ionico con piastre di accelerazione*
 <!--fig:end-->
 
 **Topic:** [[Electrostatics]], [[Newtonian Mechanics]]
@@ -314,37 +314,37 @@ e) Quale differenza di potenziale $V'_{BA}$ dovrebbe essere applicata per far s�
 
 <div class="qlang-split" data-lang="en"></div>
 
-**P3. Ion movement between two loaded coaxial cylinders**
+**P3. Movement of Ions Between Two Charged Coaxial Cylinders**
 
-Two coaxing cylindrical electrodes of large length $L$ have radii $a$ and $b$ and electric charges $-Q$ and $+Q$ respectively. Figure 1 shows a section perpendicular to the cylinder axis. It has been symbolized with a canyon, an internal device, generator and positive ion accelerator. The ions are fired at a distance $r_0$ from the axis and in a tangential direction. A more realistic scheme of the canon is shown in Figure 2.
+Two long coaxial cylindrical electrodes $L$ have radii $a$ and $b$ and electric charges $-Q$ and $+Q$, respectively. Figure 1 shows a cross-section perpendicular to the axis of the cylinders. An internal device that generates and accelerates positive ions has been symbolized by a "gun". The ions are fired at a distance $r_0$ from the axis and in a tangential direction. A more realistic schematic of the "gun" is shown in Figure 2.
 
-It can be shown that if $L \gg a, b$, the electric potential at a point $P$ between the cylindrical electrodes, at a distance $r$ from the axis, is:
+It can be shown that, if $L \gg a, b$, the electric potential at a point $P$ between the cylindrical electrodes, at a distance $r$ from the axis, is:
 
 $$V = \frac{1}{2\pi\varepsilon_0} \frac{Q}{L} \ln\!\left(\frac{r}{a}\right)$$
 
-(a) If the potential difference between the electrodes is $V_{BA}$, determine the electric potential at $P$, $V(r)$, based on $V_{BA}$ and $r$.
+a) If the potential difference between the electrodes is $V_{BA}$, determine the electric potential at $P$ and $V(r)$ in terms of $V_{BA}$ and $r$.
 
-Because the charged coaxial cylinders have cylindrical symmetry, the lines of force of the electric field are radial. If $dr$ is an infinitesimal element of length along a force line, the corresponding elemental variation of electric potential is given by:
+Since charged coaxial cylinders have cylindrical symmetry, the electric field lines are radial. If $dr$ is an infinitesimal element of length along a field line, the corresponding elementary change in electric potential is given by:
 
 $$dV = -E\,dr$$
 
-(b) Determine the electric field, $E$, at a distance $r$ from the axis, and the force $F$ to which a charge ion $q$ passes through that point is subjected.
+b) Determine the electric field, $E$, at a distance $r$ from the axis, and the force $F$ exerted on an ion with charge $q$ that passes through that point.
 
-Figure 2 shows the canon, consisting of a positive charge ion source $q$ and mass $m$, and two parallel metal plates $M_1$ and $M_2$ between which the ions are accelerated. The difference in electrical potential between the plates is $V_0$. The initial velocity of the ions may be neglected when they pass through the $M_1$ plate hole.
+Figure 2 shows the "canon", which consists of a source of positive-charge ions with charge $q$ and mass $m$, and two parallel metal plates $M_1$ and $M_2$ between which the ions are accelerated. The electric potential difference between the plates is $V_0$. The initial velocity of the ions as they pass through the aperture in plate $M_1$ can be neglected.
 
-(c) Determine the ion velocity, $v$, when fired from the cannon.
+c) Determine the speed of the ions, $v$, when they are fired out of the cannon.
 
-(d) Determine the potential difference between concentric cylinders, $V_{BA}$, for the ion trajectory to be circular in radius $r_0$.
+d) Determine the potential difference that must exist between the concentric cylinders, $V_{BA}$, so that the trajectory of the ejected ions is a circle of radius $r_0$.
 
-(e) What potential difference $V'_{BA}$ would apply for ions of the same charge $q$ and different mass $m' \neq m$ to follow the same radial circular path $r_0$?
+e) What potential difference $V'_{BA}$ would have to be applied for ions with the same charge $q$ and different mass $m' \neq m$ to follow the same circular path of radius $r_0$?
 
 <!--fig:start-->
 ![[_attachments/2019 prueba_teorica_2019/2019 prueba_teorica_2019_p7_f3.png]]
-Cross-section of coaxial cylinders with ion gun
+*Cross-section of coaxial cylinders with ion gun*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2019 prueba_teorica_2019/2019 prueba_teorica_2019_p7_f4.png]]
-The following table shows the methodology used for the calculation of the total value of the goods:
+*Ion gun schematic with accelerating plates*
 <!--fig:end-->
 
 **Topic:** [[Electrostatics]], [[Newtonian Mechanics]]

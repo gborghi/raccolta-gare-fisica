@@ -128,104 +128,31 @@ corrente che fluisce nel LED se la differenza di potenziale è mantenuta costant
 
 <div class="qlang-split" data-lang="en"></div>
 
-Experiments
-Q2-1
-Italian (Italy)
-The following information shall be provided:
-This experiment is designed to investigate the electrical and thermal properties of LEDs. For the measurements of the temperature of the PCB, the coefficients obtained in Experiment-1 should be used.
-B.1. The electrical circuit used in this experiment is shown in Fig. 2.1. For use in instrumentation
-See the description of problem 1.
-Figure 2.1. Experimental apparatus for the experimental study of the LED. The LED is powered with
-A continuous current (continuous or pulsed) at a direct potential measured by a voltmeter at
-high impedance. The parts of the experiment relating to heating and temperature measurement are conducted as in Experiment 1. The thermal balance is maintained between all
-the printed circuit board (PCB) components.
-LEDs are typically powered by a constant current, as opposed to a constant power as used for incandescent lamps. The difference in the potential of the
-LED depends on the current set and the temperature of the semiconductor substrate. The expression
-The mathematics of volt-ampere characteristics is complicated and depends on physical and technological parameters.
-They're usually unknown. So in this experiment, we're going to study the two-dimensional dependence of the potential difference from the LED current and the temperature of the LED substrate.
-TJ:
-The value of the input data is the sum of the values of the input data.
-The thermal resistance between the semiconductor of the LED and the PCB is calculated as follows (for different current values (ILED):
-$\Delta T$
-P
-= (TJ $-TPCB$)
-P
-.
-Note: the LED can be powered by direct current or short current pulses. In
-In the latter case, the pulse duration is assumed to be short enough to avoid overheating the LED (e.g. a pulse of 1 ms with interval measurements of at least 100 ms), and
-It is assumed that in this mode of supply TJ = TPCB . Operating in continuous mode TJ > TPCB and
-The heat resistance $\Delta T$
-It can be calculated.
-Part A. Voltage-Current characteristic at different temperatures (5.0 points)
-The approximate ratio of the potential difference to the temperature is as follows:
-3500
-$9.9-ln($ 1
-$U-0.3$), where T in Kelvin and Uin volt.
+Experiment Q2-1 Italiano (Italy) Light Emitting Diode (LED) (10 points) This experiment is designed to investigate the electrical and thermal properties of LEDs. For measurements of the PCB temperature, the coefficients obtained in the Experiment-1 section should be used.
+B.1. The electrical circuit used in this experiment is shown in Fig. 2.1. For the use of the instrumentation
+See the description of Problem 1. Figure 2.1. Experimental setup for the experimental study of the LED. The LED is supplied with a constant current (DC or pulsed) at a forward voltage measured with a high-impedance voltmeter. The parts of the experiment relating to heating and temperature measurement are carried out as in Experiment 1. Thermal equilibrium is maintained among all components on the printed circuit board (PCB). LEDs are typically powered with a constant current, unlike the constant-potential supply used for incandescent lamps. The voltage across an LED depends on the set current and on the temperature of the semiconductor substrate. The mathematical expression for the volt-ampere characteristics is complicated and depends on physical and technological parameters, which are usually unknown. Consequently, in this experiment we will study the two-dimensional dependence of the LED voltage on the LED current and on the LED substrate temperature TJ: ULED = function(ILED, TJ). The thermal resistance between the LED semiconductor and the PCB is calculated as follows (for different values of the current (ILED)): $\Delta T$ P = (TJ $-TPCB$) P . Note: the LED can be powered with DC or with short current pulses. In the latter case, it is assumed that the pulse duration is short enough to prevent the LED from overheating (for example, a pulse of 1 ms duration with measurement intervals of at least 100 ms), and it is assumed that in this supply mode TJ = TPCB . When operating in continuous mode, TJ > TPCB and the thermal resistance $\Delta T$ P can be calculated. Part A. Volt-Ampere Characteristic at Different Temperatures (5.0 points) The approximate relationship between the voltage and the temperature is as follows: T(U) = 3500 $9.9-ln($ 1 $U-0.3$), where T is in Kelvin and U is in volts.
 
-Experiments
-Q2-2
-Italian (Italy)
-Measures and reports in current vs. difference in LED potential by temperature values
-Variable from room temperature to 80 $^{\circ}C$ in pressed mode.
+Experiment Q2-2 Italiano (Italy): Measure and plot Current vs. Potential Difference for the LED for temperature values varying from ambient temperature to 80 $^{\circ}C$ in pulsed mode.
 A.1
-Measures and records the ILED_pulture dependence, T) in the range
-between 3 mA and 50 mA at room temperature, and 40, 60 and 80 $^{\circ}C$. Draw the curves
-It's on the same chart.
-2.5pt
+Measure and plot the dependence ILED_pulsato(ULED_pulsato, T) in the range from 3 mA to 50 mA at ambient temperature, and at 40, 60, and 80 $^{\circ}C$. Plot the curves on the same graph. 2.5pt
 A.2
-In the reply sheet, fill in the table with the values of ULED_pushed at 3, 10, 20, and 40
-mA di corrente erogata ILED_pulsato a temperatura ambiente, 40, 60, e 80 $^{\circ}C$.
-1.0pt
+On the answer sheet, complete the table with the values of ULED_pulsato at 3, 10, 20, and 40 mA of delivered current ILED_pulsato at ambient temperature, 40, 60, and 80 $^{\circ}C$. 1.0pt
 A.3
-It shows the main points of ULED_pulsate, T (the ones shown in question A.2) and calculates (approximately graphically) the linear dependence of the
-The temperature coefficient $(\Delta U(I)/\Delta T$) at 3, 10, 20, and 40 mA.
-1.5pt
-Part B. Measurement of the Volt-Ampere characteristic of the LED per power current
-(continues 3.5 points)
+Plot on a graph the main points of ULED_pulsato(ILED_pulsato, T) (those indicated in question A.2) and calculate (approximate graphically) the linear dependence of the temperature coefficient $(\Delta U(I)/\Delta T$) at 3, 10, 20, and 40 mA. 1.5 pts Part B. Measurement of the volt-ampere characteristic of the LED for a continuous supply current (3.5 points)
 B.1
-Measures and records the ILED_continuous (ULED_continuous) ratio in the interval from
-3 mA to 50 mA with the heater off in the continuous supply mode.
-Also write in the answer sheet the values of ULED_continuous, TPCB (thermostat) PCB temperature, and the difference $\Delta U=$ ULED_push $-ULED_continuo$ at 3, 10, 20, and 40
-mA.
-1.5pt
+Measure and plot the ILED_continuo(ULED_continuo) relationship in the range from 3 mA to 50 mA with the heater off in continuous supply mode. Also write in the answer sheet the values of ULED_continuo, PCB temperature (thermostat) TPCB, and the difference $\Delta U=$ ULED_pulsato $-ULED_continuo$ at 3, 10, 20, and 40 mA. 1.5pt
 B.2
-Since the resistance of LEDs is not constant (depends on the current), the term Dynamic Resistance is used and expressed as dU
-dI. Using the graph
-(B.1), estimate the reciprocal of the dynamic resistance of the LED 1/(dU
-dI) =
-dI
-dU. In the
-The answer sheet, write the values of dI
-of 3, 10, 20 and 40 mA. Draw the tangents
-dI
-I'm going to do this in these points on the chart.
-0.5pt
+Since the resistance of LEDs is not constant (it depends on the current), the term Dynamic Resistance is used and expressed as dU/dI. Using graph (B.1), estimate the reciprocal of the LED's dynamic resistance: 1/(dU/dI) = dI/dU. On the answer sheet, write the values of dI/dU at 3, 10, 20, and 40 mA. Draw the tangents dI/dU at these points on the graph. 0.5 pt
 B.3
-Calculates and records the difference $\Delta T(P$ between the temperature of the continuous mode LED semiconductor (TJ) and the temperature of the PCB (TPCB) as
-The electrical power function (at 3, 10, 20, and 40 mA). Calculate (by approximating graphically) the linear thermal resistance of the LED $\Delta T$
-P, and write the value in
-The answer sheet.
-Note: Assume that all electrical energy consumed by the LED is converted to
-heat and that the luminous energy emitted is negligible.
-1.5pt
-Part C. Calculation of the LED drift current due to temperature. (a) the number of persons who are not members of the
-The introduction stated that LEDs are typically powered by a constant current, but not by a
-The difference in constant potential. Suppose that you decide to power the LED to the rated current value
-of 20 mA with the value of the potential difference you measured for the current of 20 mA in the part
+Calculate and plot on a graph the difference $\Delta T(P$) between the temperature of the LED semiconductor in continuous mode (TJ) and the PCB temperature (TPCB) as a function of electrical power (at 3, 10, 20, and 40 mA). Calculate (by graphical approximation) the linear thermal resistance of the LED $\Delta T$ P, and write the value in the answer sheet. Note: Assume that all the electrical energy consumed by the LED is converted into heat and that the emitted light energy is negligible. 1.5 pt Part C. Calculation of the LED drift current due to temperature. (1.5 points) In the introduction, it was stated that LEDs are typically driven at constant current rather than at constant potential difference. Suppose it is decided to drive the LED at the nominal current value of 20 mA using the potential difference value that you measured for the 20 mA current in part
 B.1.
 
-Experiments
-Q2-3
-Italian (Italy)
+Experiment Q2-3 Italian (Italy)
 C.1
-Using the LED characteristic determined in Part B, estimate the actual
-current flowing into the LED if the potential difference is maintained constant
-(potential difference measured in B.1, U(20mA) but the PCB temperature
-è a 0 $^{\circ}C$ e 40 $^{\circ}C$.
-1.5pt
+Using the LED characteristic determined in Part B, estimate the actual current flowing through the LED if the potential difference is kept constant (potential difference measured in B.1, U(20mA)), but the PCB temperature is at 0 $^{\circ}C$ and 40 $^{\circ}C$. 1.5pt
 
 <!--fig:start-->
-**p.1**  Electrical circuit with LED and PCB thermal apparatus
+**p.1** — Electrical circuit with LED and PCB thermal device
 ![[_attachments/exam-experiment-Q2-italiano_2/exam-experiment-Q2-italiano_2_p1_f1.png]]
 <!--fig:end-->
 

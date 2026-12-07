@@ -323,4 +323,3 @@ Calculate $v_{\text{imp}}^{\max}$, the maximum possible value of $v_{\text{imp}}
 **Objects:** [[Projectile (object)|Projectile]], [[Planet (object)|Planet]], [[Nucleus (object)|Nucleus]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1wPOOx_-WER4HgwqaflTJSJpxA6AawCrq/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/181XaRk8rlzLuC3eafGZXvO2xQi54tabZ/view)
-

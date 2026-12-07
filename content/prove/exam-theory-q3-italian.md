@@ -158,152 +158,48 @@ B.2
 **Topic:** [[Fluid Mechanics]], [[Circuits]], [[Elasticity & Materials]]
 **Metodi:** [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Differential Equations (metodo)|Differential Equations]], [[Stress-Strain Analysis (metodo)|Stress-Strain Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Capacitor (object)|Capacitor]], [[Inductor (object)|Inductor]], [[Resistor (object)|Resistor]], [[Membrane (object)|Membrane]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Capacitor (object)|Capacitor]], [[Inductor (object)|Inductor]], [[Resistor (object)|Resistor]], [[Membrane (object)|Membrane]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1McQnuA40HwJW0-TuY1R67g1KRbAVRCQG/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-Theory
-Q3-1
-Italian (Italy)
-Physics of living systems (10 points)
-Dati: pressione atmosferica normale, P0 = 1.013 $\times$ 105 Pa = 760 mmHg
-Part A. Physics of blood flow (4.5 points)
-In this section, you'll look at two simplified models of blood flow in the blood vessels.
-The blood vessels are approximately cylindrical in shape, and it's known that for a steady flow,
-Non-turbulent of an incompressible fluid in a rigid cylinder, the difference in fluid pressure at
-two ends of the cylinder are given by
-$\Delta P=$ 8lη
-πr4 Q,
-(1)
-where the length and radius of the cylinder are given, η is the viscosity of the fluid and Q is the volumetric flow rate,
-That is the volume of fluid passing through the cylinder cross section per unit time.
-This expression is often sufficient to provide the correct order of magnitude of the difference between
-pressure in the vessel, even without taking into account the periodic fluctuations in the flow, the compressibility of the vessel and its irregular shape, and the fact that blood is not simply a fluid but
-A mixture of cells and plasma. Also, this expression has the same form as Ohm's law, with
-the volumetric flow rate corresponding to the current, the pressure to voltage difference, and the factor
-R= 8lη
-The resistance is πr4.
-Consider, for example, the symmetrical network of arteries (small arteries) shown in Figure 1 which
-blood to a stretch of capillaries in a tissue. In this network, for each fork, a vessel is divided.
-in two identical vessels. However, the higher-level vessels are thinner and shorter: suppose that the beams and the
-The lengths of the vessels in two consecutive levels, i.e. i+1, are connected so that ri+1 = ri/21/3 and
-where li+1 = li/21/3.
-Figure 1 is shown. A network of arteries.
+Theory Q3-1 Italian (Italy) Physics of Living Systems (10 points) Data: normal atmospheric pressure, P0 = 1.013 $\times$ 105 Pa = 760 mmHg Part A. The Physics of Blood Flow (4.5 points) In this part, you will analyze two simplified models of blood flow in vessels. Blood vessels are approximately cylindrical in shape, and it is known that for steady, non-turbulent flow of an incompressible fluid in a rigid cylinder, the pressure difference of the fluid across the two ends of the cylinder is given by $\Delta P=$ 8lη πr4 Q, (1), where l is the length and r is the radius of the cylinder, η is the viscosity of the fluid, and Q is the volumetric flow rate, that is, the volume of fluid passing through the cross-section of the cylinder per unit time. This expression is often sufficient to give the correct order of magnitude of the pressure difference in the vessel, even without taking into account the periodic variations in flow, the compressibility of the vessel and its irregular shape, and the fact that blood is not simply a fluid but a mixture of cells and plasma. Moreover, this expression has the same form as Ohm's law, with the volumetric flow rate corresponding to current, the pressure difference corresponding to voltage, and the factor R = 8lη πr4 corresponding to resistance. Consider, for example, the symmetric network of arterioles (small arteries) illustrated in Figure 1, which carries blood to an array of capillaries in a tissue. In this network, at each bifurcation, one vessel splits into two identical vessels. However, the vessels at the higher level are thinner and shorter: suppose that the radii and lengths of the vessels at two consecutive levels, i and i+1, are related such that ri+1 = ri/21/3 and li+1 = li/21/3. Figure 1. Arteriole network.
 
-Theory
-Q3-2
-Italian (Italy)
+Theory Q3-2 Italian (Italy)
 A.1
-It was an expression for the volume volume, Qi, in a level i vessel, in
-The pressure of the first vessel is measured in terms of the total number of N levels, viscosity η, radius r0 and length l0 of the first vessel, and the difference $\Delta P=$ P0 $-Pcap$ between the pressure of the first vessel and the pressure of the second vessel.
-The test results are given in the following table:
-1.3pt
+Derive an expression for the volumetric flow rate, Qi, in a vessel at level i, as a function of the total number of levels N, the viscosity η, the radius r0 and length l0 of the first vessel, and the difference $\Delta P=$ P0 $-Pcap$ between the arteriolar pressure at level 0, P0, and the capillary bed pressure Pcap. 1.3pt
 A.2
-Calculate the numerical value of the volumetric flow Q0 of the arteries at level 0,
-if its radius is 6,0 $\times 10-5$ m and its length is 2,0 $\times 10-3$ m. Suppose that the
-The pressure at the entrance of the artery is 55 mmHg and the vascular network has N=
-6 levels linking this artery to the expansion of capillaries to the pressure of
-30 mmHg. Assume that the viscosity of the blood is η= 3.5 $\times 10-3$ kg $m-1 s-1$.
-Express the result in ml/h.
-0.5pt
-A blood vessel as an RLC circuit
-The approximation of a cylindrical rigid vessel is insufficient for several reasons. E of particular importance
-include the dependence on flow time and consider the change in the diameter of the vessel that occurs
-when the pressure changes during the cyclic pumping of the blood produced by the heart. In addition, it was
-observed that in the larger vessels blood pressure varies significantly during a cycle,
-While in smaller ones the width of the pressure oscillations is much lower, and the flow is
-It's almost weather-independent.
-When the pressure increases within a single elastic vessel, there will be an increase in its diameter, thus allowing more fluid to be stored in the vessel, and discharged instead when the pressure
-It's going down. For this reason, the elastic behavior of a vessel can be simulated by adding
-A condenser to our initial description. And when we consider the dependence on time,
-The volume of the liquid shall be measured at the level of the liquid, and the liquid's inertia shall be proportional to its density ρ= 1.05 $\times$ 103 kg $m-3$. This inertia can be described as an inductance in our model.
-In Figure 2 the model of a single vessel is represented by an equivalent circuit. The capacity and
-Equivalent inductance is given by:
-C= 3lπr3
-2Eh
-and L= 9lρ
-4πr2 ,
-(2)
-where is the thickness of the vessel wall and the Young's Eil artery, a coefficient describing the deformation of the vessel tissue when force is applied. The form
-The pressure measurement unit of Young's is the same as the pressure unit of E=0.06 MPa for arterials.
-Figure two. Circuit equivalent to a single vessel.
+Calculate the numerical value of the volumetric flow rate Q0 of the arteriole at level 0, if its radius is 6.0 $\times 10-5$ m and its length is 2.0 $\times 10-3$ m. Assume that the pressure at the inlet of the arteriole is 55 mmHg and that the vessel network has N = 6 levels connecting this arteriole to the capillary bed at a pressure of 30 mmHg. Assume that the viscosity of blood is η = 3.5 $\times 10-3$ kg $m-1 s-1$. Express the result in ml/h. 0.5pt A blood vessel as an RLC circuit The approximation of a rigid cylindrical vessel is insufficient for several reasons. It is particularly important to include the time dependence of flow and to consider the variation in vessel diameter that occurs when pressure changes during the cyclic pumping of blood by the heart. Furthermore, it has been observed that in larger vessels blood pressure varies significantly during a cycle, whereas in smaller vessels the amplitude of pressure oscillations is much lower and the flow is almost independent of time. When the pressure inside a single elastic vessel increases, the vessel's diameter will increase, thus allowing more fluid to be stored in the vessel and discharged when the pressure decreases. For this reason, the elastic behavior of a vessel can be simulated by adding a capacitor to our initial description. Moreover, when we consider the time dependence of the volumetric flow rate, we must take into account the inertia of the fluid, which is proportional to its density ρ = 1.05 $\times$ 103 kg $m-3$. This inertia can be described as an inductance in our model. In Figure 2, the model of a single vessel is represented by an equivalent circuit. The equivalent capacitance and inductance are given by C = 3lπr3 2Eh and L = 9lρ 4πr2, (2) respectively, where h is the thickness of the vessel wall and E is the Young's modulus of the artery, a coefficient that describes the deformation of the vessel tissue when a force is applied. Young's modulus has the same unit of measurement as pressure and is of the order of E = 0.06 MPa for arterioles. Figure 2. Equivalent circuit of a single vessel.
 
-Theory
-Q3-3
-Italian (Italy)
+Theory Q3-3 Italian (Italy)
 A.3
-Calculates the volume of pressure exiting the vessel at steady state, Pout,
-In the case of a pulse flow ω, the input pressure is the input pressure, the input pressure, the input resistance, the input resistance, the input resistance, the input resistance, the input resistance, the input resistance, the input resistance, the input resistance, the input resistance, the input resistance, the input resistance, the input resistance, the input resistance, the input resistance, the input resistance, the input resistance, the input resistance, the input resistance, the input resistance, the input resistance, the input resistance, the input resistance, the input resistance, the input resistance, the input resistance, the input resistance, the input resistance, the input resistance, the input resistance, the input resistance, the input resistance, the input resistance, the input resistance, the input resistance, the input resistance, the input resistance, and the input resistance, respectively. Establish the condition between η, ρ, E, h, where, for low pulse values,
-The output pressure oscillation width shall be less than that of the Pin.
-2.0pt
+In steady state, calculate the amplitude of the pressure at the vessel outlet, Pout, as a function of the amplitude of the pressure at the inlet, Pin, the equivalent resistance R, the inductance Le, the capacitance C, and the pulsation frequency ω. Determine the condition relating η, ρ, E, h, and re such that, for low values of the pulsation frequency, the oscillation amplitude of the pressure at the outlet is less than that of Pin. 2.0pt
 A.4
-For the vascular network in A.2 estimate the maximum thickness of the artery wall so that the condition in A.3 is satisfied (hypothesis that
-The level of the programme is independent of the level of the programme.
-0.7pt
-Part B. Growth of a tumor (5.5 points)
-The growth of a tumor is a very complex process where biological mechanisms of natural selection
-And cell proliferation is intertwined with physics. In this problem we will consider a model
-Simplified for growth of a tumor describing the commonly observed increase in pressure
-In solid tumors.
-Consider a group of healthy cells that form a tissue surrounded by an inextensible membrane, which forces the tissue to maintain the same shape at all times: a sphere of radius R (Figure 1).
-3).
-Figure 3 is shown below. Simplified tumor.
-The tissue initially has no residual stresses, i.e. the pressure at each point is equal to that at the
-The atmosphere.
-As soon as t=0, a tumor begins to grow in the center of this sphere and as it grows, the pressure inside the tissue increases. It considers that both tissues (healthy i.e. normal, N, and the tumor,
-T) are compressed so that their densities ρN and ρT increase linearly with the pressure:
-ρN = ρ0 (1 + p
-KN
-) ,
-ρT = ρ0 (1 + p
-KT
-) ,
-(3)
-where ρ0 is the density of the resting tissue, for the difference in pressure relative to atmospheric pressure
-and KN , KT the compression modules (mass modules) of normal and tumour tissues, respectively. In
-Generally, tumors are more rigid and therefore have a higher mass.
+For the vessel network in A.2, estimate the maximum thickness h of the arteriole wall so that the condition specified in A.3 is satisfied (assume that h is independent of the level). 0.7 pt Part B. Tumor Growth (5.5 points) Tumor growth is a very complex process in which the biological mechanisms of natural selection and cell proliferation are intertwined with physics. In this problem, we will consider a simplified model of tumor growth that describes the increase in pressure commonly observed in solid tumors. Consider a group of healthy cells forming a tissue surrounded by an inextensible membrane that forces the tissue to always retain the same shape: a sphere of radius R (Figure 3). Figure 3. Simplified tumor. Initially, the tissue has no residual stresses; that is, the pressure at every point equals atmospheric pressure. At time t = 0, a tumor begins to grow at the center of this sphere, and as it grows, the pressure inside the tissue increases. Assume that both tissues (the healthy, i.e., normal, tissue N and the tumor T) are compressible such that their densities, ρN and ρT, increase linearly with pressure: ρN = ρ0 (1 + p/KN), ρT = ρ0 (1 + p/KT), (3), where ρ0 is the density of the tissue at rest, p is the pressure difference relative to atmospheric pressure, and KN and KT are the bulk moduli (mass moduli) of the normal and tumor tissues, respectively. In general, tumors are stiffer and therefore have a higher bulk modulus.
 
-Theory
-Q3-4
-Italian (Italy)
+Theory Q3-4 Italian (Italy)
 B.1
-The mass of healthy cells is not altered by the growth of the tumor. Calculate
-The ratio of the volume of the tumor to the total volume of the tissue, v= VT/V, in
-function of the ratio of tumor mass (MT) to healthy tissue mass
-(MN), μ= MT/MN and the ratio of the mass modules, κ= KN/KT.
-1.0pt
-Hyperthermia is sometimes used in combination with chemotherapy and radiation therapy in the treatment of cancer. With hyperthermia, cancer cells are selectively heated to normal temperature
-The human body, 37 oC, to a temperature above 43 oC, causing their death. Researchers are currently developing carbon nanotubes coated with special proteins that can
-binding to cancer cells. When tissue is irradiated by radiation into the nearby infrared, the nanotubes
-They absorb much more of the material than the surrounding tissue and can therefore be heated.
-selectively as well as the cancer cells they're attached to.
-Suppose the tumor, healthy cells and surrounding tissue have a constant thermal conductivity
-k, i.e. in the geometry of this problem, the energy that passes through a spherical surface of radius r
-per unit of time and per unit of area is equal to kvolt the temperature derivative with respect to rI
-The nanotubes are evenly distributed within the tumor volume and are able to release
-a power Pdi of thermal energy per unit volume. Suppose the temperature is equal to
-Human body temperature is very far from that of the tumor.
+The mass of healthy cells is not altered by tumor growth. Calculate the ratio of the tumor volume to the total tissue volume, v = VT/V, as a function of the ratio of the tumor mass (MT) to the healthy tissue mass (MN), μ = MT/MN, and the ratio of the mass moduli, κ = KN/KT. 1.0pt Hyperthermia is sometimes used together with chemotherapy and radiotherapy in the treatment of cancer. With hyperthermia, cancer cells are selectively heated from the normal human body temperature of 37 °C to a temperature above 43 °C, inducing their death. Researchers are currently developing carbon nanotubes coated with special proteins capable of binding to tumor cells. When the tissue is irradiated with near-infrared radiation, the nanotubes absorb it to a much greater extent than the surrounding tissues and can therefore be selectively heated, as can the tumor cells to which they are attached. Suppose that the tumor, the healthy cells, and the surrounding tissue have a constant thermal conductivity k; that is, in the geometry of this problem, the energy that crosses a spherical surface of radius r per unit time and per unit area is equal to k times the derivative of the temperature with respect to r. The nanotubes are uniformly distributed within the tumor volume and are capable of releasing a power P of thermal energy per unit volume. Let us assume that the temperature far from the tumor is equal to the normal human body temperature.
 B.2
 
 <!--fig:start-->
-**p.1** — Rete di arteriole ad albero binario
+**p.1** — Binary-tree arteriolar network
 ![[_attachments/exam-theory-Q3-italian/exam-theory-Q3-italian_p1_f1.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.2**  RLC equivalent circuit of a vessel
+**p.2** — Equivalent RLC circuit of a vessel
 ![[_attachments/exam-theory-Q3-italian/exam-theory-Q3-italian_p2_f2.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.3** — Tumore semplificato a cerchi concentrici
+**p.3** — Simplified concentric-circle tumor
 ![[_attachments/exam-theory-Q3-italian/exam-theory-Q3-italian_p3_f3.png]]
 <!--fig:end-->
 
 **Topic:** [[Fluid Mechanics]], [[Circuits]], [[Elasticity & Materials]]
 **Metodi:** [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Differential Equations (metodo)|Differential Equations]], [[Stress-Strain Analysis (metodo)|Stress-Strain Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Capacitor (object)|Capacitor]], [[Inductor (object)|Inductor]], [[Resistor (object)|Resistor]], [[Membrane (object)|Membrane]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Capacitor (object)|Capacitor]], [[Inductor (object)|Inductor]], [[Resistor (object)|Resistor]], [[Membrane (object)|Membrane]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1McQnuA40HwJW0-TuY1R67g1KRbAVRCQG/view)

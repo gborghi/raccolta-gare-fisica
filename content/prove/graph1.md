@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2000 Internazionale Teorica — Quesito 1" data-tags="kg/prova,paese/International,comp/IPhO,cluster/Elettromagnetismo"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2000 Internazionale Teorica — Quesito 1" data-tags="kg/prova,paese/International,comp/IPhO,cluster/Elettromagnetismo,topic/circuits,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -39,9 +39,9 @@ tags:
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Figure 1 — Resistivity of tungsten (data sheet)**
+**Figure 1 — Tungsten Resistivity (Data Sheet)**
 
-> ⚠️ This PDF is a *data sheet/figure* supporting the theoretical problem of the IPhO 2000 (on the incandescent filament of a tungsten lamp). It does not contain the problem statement, which is found in documents `th1`/`th2`/`th3` from the same folder (not in this chunk).
+> ⚠️ This PDF is a *data sheet/figure* supporting the theoretical problem from the 2000 IPhO (on the incandescent filament of a tungsten light bulb). It does not contain the text of the question, which can be found in the `th1`/`th2`/`th3` sheets in the same folder (not in this chunk).
 
 **Figure 1: Resistivity of tungsten.**
 
@@ -49,3 +49,9 @@ tags:
 ![[_attachments/graph1/graph1_p1_f1.png]]
 *Figure 1 — Resistivity of tungsten (in $\mathrm{\mu\Omega\,cm}$) as a function of temperature (in K).*
 <!--fig:end-->
+
+**Topic:** [[Circuits]], [[Thermodynamics]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Curve Fitting (competenza)|Curve Fitting]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1Qgmh8mX97g5iMGlYDzZzYPycpx2Zau0G/view)

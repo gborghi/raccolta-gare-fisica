@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2010 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2010 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -68,7 +68,7 @@ In the Earth-Sun system, the Sun can be considered an inertial reference centre.
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2010 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/ball"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2010 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/ball,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -123,7 +123,7 @@ The internal pressure of the ball is higher.
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2010 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2010 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -146,13 +146,19 @@ The internal pressure of the ball is higher.
 
 <div class="qlang-split" data-lang="it"></div>
 
-03) Vorresti misurare la profondità $h$ di un pozzo lasciando cadere una moneta e misurando il tempo tra l'inizio della caduta e il ritorno del suono dovuto all'urto con il fondo. Per un tempo misurato di $2\,\text{s}$, qual è la profondità $h$? (trascura l'effetto della velocità finita del suono)
+03) Vorresti misurare la profondità $h$ di un pozzo facendo cadere una moneta e misurando il tempo tra l'inizio della caduta e il ritorno del suono dovuto all'impatto con il fondo. Per un tempo misurato di $2\,\text{s}$, qual è la profondità $h$? (trascura l'effetto della velocità finita del suono)
 
 - **A.** 10 m
 - **B.** 20 m
 - **C.** 30 m
 - **D.** 40 m
 - **E.** 50 m
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1Zq71Qwgp1CoRYdbRs80FaA9zFork_jE1/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -172,7 +178,7 @@ The internal pressure of the ball is higher.
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2010 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2010 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,topic/newtonian-mechanics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -227,7 +233,7 @@ The internal pressure of the ball is higher.
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2010 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2010 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -259,21 +265,21 @@ The internal pressure of the ball is higher.
 
 <div class="qlang-split" data-lang="it"></div>
 
-05) Un'ampollata composta da due recipienti di vetro separati da una piccola apertura è posizionata su una bilancia come riportato in appresso. In $t=0$ tutta la sabbia è in fondo. In $t = 0{,}001\,\text{h}$, dopo aver girato l'ampolla, la sabbia cade verso il basso e in $t = 1\,\text{hora}$ tutto il materiale è di nuovo verso il basso. Cosa succede sul banco di balanza quando la sabbia cade.
+05) Una clessidra composta da due recipienti di vetro separati da una piccola apertura viene posizionata su una bilancia come mostrato nella figura sottostante. In $t=0$ tutta la sabbia si trova nella parte inferiore. In $t = 0{,}001\,\text{h}$, dopo che la clessidra è stata capovolta, la sabbia cade nella parte inferiore, e in $t = 1\,\text{hora}$ tutto il materiale si trova di nuovo nella parte inferiore. Cosa accade sul quadrante della bilancia man mano che la sabbia cade?
 
-- **A.** Il mostratore rimane costante.
-- **B.** Il mostratore annoterà sempre un peso minore.
-- **C.** Il mostratore annoterà sempre un peso maggiore.
-- **D.** Il mostratore aumenta il suo valore rispetto al peso a $t=0$, mentre la sabbia scende, tornando di nuovo al suo valore iniziale a $t=1\,\text{h}$.
-- **E.** Il mostratore diminuisce il suo valore rispetto al peso in $t=0$, mentre la sabbia scende, tornando di nuovo al suo valore iniziale in $t=1\,\text{h}$.
+- **A.** Il valore di A rimane costante.
+- **B.** La bilancia annoterà sempre un peso inferiore.
+- **C.** Il bancone annoterà sempre un peso maggiore.
+- **D.** Il valore del bancone aumenta in relazione al peso in $t=0$, man mano che la sabbia cade, per tornare di nuovo al valore iniziale in $t=1\,\text{h}$.
+- **E.** Il contatore riduce il proprio valore in relazione al peso in $t=0$, man mano che la sabbia cade, tornando nuovamente al valore iniziale in $t=1\,\text{h}$.
 
 <!--fig:start-->
 ![[_attachments/OBF2010_F1_2&3o_v1/OBF2010_F1_2&3o_v1_p2_f1.png]]
-*Impulso su bilancia (positazione girata) *
+*Clessidra sopra una bilancia (posizione capovolta)*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/OBF2010_F1_2&3o_v1/OBF2010_F1_2&3o_v1_p3_f2.png]]
-*Impulsa su bilancia (sand declinante) *
+*Clessidra sopra una bilancia (sabbia che cade)*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]]
@@ -284,21 +290,21 @@ The internal pressure of the ball is higher.
 
 <div class="qlang-split" data-lang="en"></div>
 
-05) A vial consisting of two glass containers separated by a small opening is placed on a scale as shown below. Em $t=0$ toda a areia está na parte de baixo. In $t = 0{,}001\,\text{h}$, after the ampoule is turned, the sand falls to the bottom and in $t = 1\,\text{hora}$ all the material is at the bottom again. What happens on the dial of the scale as the sand falls.
+05) A sandglass consisting of two glass containers separated by a small opening is placed on a scale as shown in the figure below. At $t=0$, all the sand is in the lower part. At $t = 0{,}001\,\text{h}$, after the sandglass is turned upside down, the sand falls to the lower part, and at $t = 1\,\text{hora}$, all the material is in the lower part again. What happens on the scale's display as the sand falls?
 
-- **A.** O mostrador permanece constante.
-- **B.** The dial will always record a smaller weight.
-- **C.** The dial will always record a higher weight.
-- **D.** The dial increases its value relative to the weight at $t=0$ as the sand falls, returning to its original value at $t=1\,\text{h}$.
-- **E.** The dial decreases its value relative to the weight in $t=0$ as the sand falls, returning to its original value in $t=1\,\text{h}$.
+- **A.** The reading remains constant.
+- **B.** The counter will always record a lower weight.
+- **C.** The scale will always record a higher weight.
+- **D.** The counter's value increases relative to the weight by $t=0$ as the sand falls, and returns to its initial value at $t=1\,\text{h}$.
+- **E.** The counter decreases in value relative to the weight in $t=0$ as the sand falls, returning again to its initial value in $t=1\,\text{h}$.
 
 <!--fig:start-->
 ![[_attachments/OBF2010_F1_2&3o_v1/OBF2010_F1_2&3o_v1_p2_f1.png]]
-*Ampulheta sobre balança (posição virada)*
+*Hourglass on a scale (upside-down position)*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/OBF2010_F1_2&3o_v1/OBF2010_F1_2&3o_v1_p3_f2.png]]
-*Pulse on the scale (falling sand) *
+*Hourglass on a scale (sand falling)*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]]
@@ -309,7 +315,7 @@ The internal pressure of the ball is higher.
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2010 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/planet,object/star"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2010 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/planet,object/star,topic/gravitation,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -364,7 +370,7 @@ The Sun is one of the focuses of the ellipse that represents the orbit of a plan
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2010 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/planet"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2010 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/planet,topic/gravitation,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -419,7 +425,7 @@ Qual è la velocità orbitale della Terra considerando che il suo raggio medio �
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2010 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/planet"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2010 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/planet,topic/newtonian-mechanics,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -474,7 +480,7 @@ Qual è la velocità orbitale della Terra considerando che il suo raggio medio �
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2010 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/star"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2010 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/star,topic/gravitation,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -506,7 +512,7 @@ $$\text{(E) } m = \frac{4\pi^2 T^2}{a^3}$$
 
 <div class="qlang-split" data-lang="it"></div>
 
-09) Una delle tecniche utilizzate per determinare la massa di una stella in un sistema di stelle binarie è basata sulla misurazione della distanza $a$ (separazione tra le stelle  vide figura seguente) attraverso una tecnica chiamata parallax e il periodo di rivoluzione del sistema $T$. Supponiamo che le stelle abbiano massa uguale a $m$. Determina il valore di $m$ per $T$ e $a$.
+09) Una delle tecniche utilizzate per determinare la massa di una stella in un sistema stellare binario si basa sulla misura della distanza $a$ (separazione tra le stelle — vedi la figura seguente) mediante una tecnica chiamata paralasse e sul periodo di rivoluzione del sistema $T$. Si supponga che le stelle abbiano masse uguali a $m$. Determinare il valore di $m$ in funzione di $T$ e $a$.
 
 $$\text{(A) } m = \frac{2\pi^2 a^3}{T^2}$$
 
@@ -520,7 +526,7 @@ $$\text{(E) } m = \frac{4\pi^2 T^2}{a^3}$$
 
 <!--fig:start-->
 ![[_attachments/OBF2010_F1_2&3o_v1/OBF2010_F1_2&3o_v1_p3_f3.png]]
-*Sistema di stelle binarie separate da *
+*Sistema di stelle binarie con separazione a*
 <!--fig:end-->
 
 **Topic:** [[Gravitation]], [[Astrophysics]]
@@ -531,7 +537,7 @@ $$\text{(E) } m = \frac{4\pi^2 T^2}{a^3}$$
 
 <div class="qlang-split" data-lang="en"></div>
 
-09) One of the techniques used to determine the mass of a star in a binary star system is based on measuring the distance $a$ (separation between stars  vide figure below) by a technique called parallax and the system's period of revolution $T$. Suppose the stars have masses equal to $m$. Determine the value of $m$ as a function of $T$ and $a$.
+09) One of the techniques used to determine the mass of a star in a binary star system is based on measuring the distance $a$ (the separation between the stars—see the figure below) by means of a technique called parallax, and on the revolution period of the system $T$. Suppose the stars have masses equal to $m$. Determine the value of $m$ as a function of $T$ and $a$.
 
 $$\text{(A) } m = \frac{2\pi^2 a^3}{T^2}$$
 
@@ -545,7 +551,7 @@ $$\text{(E) } m = \frac{4\pi^2 T^2}{a^3}$$
 
 <!--fig:start-->
 ![[_attachments/OBF2010_F1_2&3o_v1/OBF2010_F1_2&3o_v1_p3_f3.png]]
-*Binary star system with a separation of *
+*Binary star system with separation a*
 <!--fig:end-->
 
 **Topic:** [[Gravitation]], [[Astrophysics]]
@@ -556,7 +562,7 @@ $$\text{(E) } m = \frac{4\pi^2 T^2}{a^3}$$
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2010 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/pendulum,object/projectile,object/block"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2010 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/pendulum,object/projectile,object/block,topic/conservation-of-momentum,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -626,7 +632,7 @@ $$\text{(E) } m = \frac{4\pi^2 T^2}{a^3}$$
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2010 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/lens"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2010 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/lens,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -681,7 +687,7 @@ $$\text{(E) } m = \frac{4\pi^2 T^2}{a^3}$$
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2010 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/sphere,object/inclined-plane"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2010 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/sphere,object/inclined-plane,topic/conservation-of-energy,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -751,7 +757,7 @@ $$\text{(E) } m = \frac{4\pi^2 T^2}{a^3}$$
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="OBF 2010 — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/sphere,object/inclined-plane"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="OBF 2010 — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/sphere,object/inclined-plane,topic/rotational-dynamics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -806,7 +812,7 @@ $$\text{(E) } m = \frac{4\pi^2 T^2}{a^3}$$
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="OBF 2010 — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/rope-string"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="OBF 2010 — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/rope-string,topic/rigid-body-statics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -828,7 +834,7 @@ $$\text{(E) } m = \frac{4\pi^2 T^2}{a^3}$$
 **Topic:** [[Rigid Body Statics]], [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1Zq71Qwgp1CoRYdbRs80FaA9zFork_jE1/view)
 
 
@@ -850,12 +856,12 @@ $$\text{(E) } m = \frac{4\pi^2 T^2}{a^3}$$
 **Topic:** [[Rigid Body Statics]], [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1Zq71Qwgp1CoRYdbRs80FaA9zFork_jE1/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-14) Find the voltage $T_2$ on string 2 for the equilibrium system in the figure below. ($\cos 60^\circ = 0{,}5$; $\sin 60^\circ = 0{,}87$)
+14) Find the tension $T_2$ in string 2 for the system in equilibrium shown in the figure below. ($\cos 60^\circ = 0{,}5$; $\sin 60^\circ = 0{,}87$)
 
 - **A.** 19,6 N
 - **B.** 39,2 N
@@ -865,18 +871,18 @@ $$\text{(E) } m = \frac{4\pi^2 T^2}{a^3}$$
 
 <!--fig:start-->
 ![[_attachments/OBF2010_F1_2&3o_v1/OBF2010_F1_2&3o_v1_p5_f6.png]]
-The following table shows the number of lines of the line:
+*String system in equilibrium with angle 60°*
 <!--fig:end-->
 
 **Topic:** [[Rigid Body Statics]], [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1Zq71Qwgp1CoRYdbRs80FaA9zFork_jE1/view)
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="OBF 2010 — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/tank-container"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="OBF 2010 — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/tank-container,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -898,7 +904,7 @@ The following table shows the number of lines of the line:
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1Zq71Qwgp1CoRYdbRs80FaA9zFork_jE1/view)
 
 
@@ -920,7 +926,7 @@ The following table shows the number of lines of the line:
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1Zq71Qwgp1CoRYdbRs80FaA9zFork_jE1/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -941,12 +947,12 @@ The following table shows the number of lines of the line:
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1Zq71Qwgp1CoRYdbRs80FaA9zFork_jE1/view)
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="OBF 2010 — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="OBF 2010 — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -985,7 +991,7 @@ The following table shows the number of lines of the line:
 
 <div class="qlang-split" data-lang="en"></div>
 
-16) In the laboratory, two quantities of the same liquid are mixed. The mass of the hotest liquid $m_1$ is twice the mass of the coldest liquid $m_2$. Similarly, the temperature of the hotest liquid $T_1$ is twice the temperature of the coldest liquid $T_2 = 30^\circ\text{C}$. Determine the equilibrium temperature of the mixture.
+16) In the laboratory, two quantities of the same liquid are mixed. The mass of the hotter liquid $m_1$ is twice the mass of the colder liquid $m_2$. Similarly, the temperature of the hotter liquid $T_1$ is twice the temperature of the colder liquid $T_2 = 30^\circ\text{C}$. Determine the equilibrium temperature of the mixture.
 
 - **A.** 40°C
 - **B.** 45°C
@@ -1001,7 +1007,7 @@ The following table shows the number of lines of the line:
 
 
 
-<span class="atom-split" id="q17" data-atom="q17" data-title="OBF 2010 — Quesito 17" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica"></span>
+<span class="atom-split" id="q17" data-atom="q17" data-title="OBF 2010 — Quesito 17" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1071,7 +1077,7 @@ The following table shows the number of lines of the line:
 
 
 
-<span class="atom-split" id="q18" data-atom="q18" data-title="OBF 2010 — Quesito 18" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica"></span>
+<span class="atom-split" id="q18" data-atom="q18" data-title="OBF 2010 — Quesito 18" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1126,7 +1132,7 @@ The following table shows the number of lines of the line:
 
 
 
-<span class="atom-split" id="q19" data-atom="q19" data-title="OBF 2010 — Quesito 19" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica"></span>
+<span class="atom-split" id="q19" data-atom="q19" data-title="OBF 2010 — Quesito 19" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1175,7 +1181,7 @@ The following table shows the number of lines of the line:
 
 <div class="qlang-split" data-lang="en"></div>
 
-19) The state diagram below is water. Under the pressure of $7{,}0\,\text{Torr}$ ($1\,\text{Torr} = 1\,\text{mmHg}$), what temperature does the water boil at?
+19) The state diagram below pertains to water. At a pressure of $7{,}0\,\text{Torr}$ ($1\,\text{Torr} = 1\,\text{mmHg}$), what is the temperature at which water boils?
 
 - **A.** −10°C
 - **B.** +10°C
@@ -1185,7 +1191,7 @@ The following table shows the number of lines of the line:
 
 <!--fig:start-->
 ![[_attachments/OBF2010_F1_2&3o_v1/OBF2010_F1_2&3o_v1_p6_f9.png]]
-The water phase diagram (P-T)
+*Water phase diagram (P-T)*
 <!--fig:end-->
 
 **Topic:** [[Thermodynamics]]
@@ -1196,7 +1202,7 @@ The water phase diagram (P-T)
 
 
 
-<span class="atom-split" id="q20" data-atom="q20" data-title="OBF 2010 — Quesito 20" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/conducting-sphere"></span>
+<span class="atom-split" id="q20" data-atom="q20" data-title="OBF 2010 — Quesito 20" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/conducting-sphere,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1251,7 +1257,7 @@ The water phase diagram (P-T)
 
 
 
-<span class="atom-split" id="q21" data-atom="q21" data-title="OBF 2010 — Quesito 21" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica"></span>
+<span class="atom-split" id="q21" data-atom="q21" data-title="OBF 2010 — Quesito 21" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1306,7 +1312,7 @@ The water phase diagram (P-T)
 
 
 
-<span class="atom-split" id="q22" data-atom="q22" data-title="OBF 2010 — Quesito 22" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/rod"></span>
+<span class="atom-split" id="q22" data-atom="q22" data-title="OBF 2010 — Quesito 22" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/rod,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1361,7 +1367,7 @@ The water phase diagram (P-T)
 
 
 
-<span class="atom-split" id="q23" data-atom="q23" data-title="OBF 2010 — Quesito 23" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/capacitor"></span>
+<span class="atom-split" id="q23" data-atom="q23" data-title="OBF 2010 — Quesito 23" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/capacitor,topic/electrostatics,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1431,7 +1437,7 @@ The water phase diagram (P-T)
 
 
 
-<span class="atom-split" id="q24" data-atom="q24" data-title="OBF 2010 — Quesito 24" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica"></span>
+<span class="atom-split" id="q24" data-atom="q24" data-title="OBF 2010 — Quesito 24" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,topic/wave-optics,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1486,7 +1492,7 @@ The water phase diagram (P-T)
 
 
 
-<span class="atom-split" id="q25" data-atom="q25" data-title="OBF 2010 — Quesito 25" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/resistor"></span>
+<span class="atom-split" id="q25" data-atom="q25" data-title="OBF 2010 — Quesito 25" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/resistor,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1556,7 +1562,7 @@ Electrical circuit with resistor of 4 Ω
 
 
 
-<span class="atom-split" id="q26" data-atom="q26" data-title="OBF 2010 — Quesito 26" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica"></span>
+<span class="atom-split" id="q26" data-atom="q26" data-title="OBF 2010 — Quesito 26" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1611,7 +1617,7 @@ Electrical circuit with resistor of 4 Ω
 
 
 
-<span class="atom-split" id="q27" data-atom="q27" data-title="OBF 2010 — Quesito 27" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica"></span>
+<span class="atom-split" id="q27" data-atom="q27" data-title="OBF 2010 — Quesito 27" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1666,7 +1672,7 @@ Electrical circuit with resistor of 4 Ω
 
 
 
-<span class="atom-split" id="q28" data-atom="q28" data-title="OBF 2010 — Quesito 28" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica"></span>
+<span class="atom-split" id="q28" data-atom="q28" data-title="OBF 2010 — Quesito 28" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1721,7 +1727,7 @@ Electrical circuit with resistor of 4 Ω
 
 
 
-<span class="atom-split" id="q29" data-atom="q29" data-title="OBF 2010 — Quesito 29" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica"></span>
+<span class="atom-split" id="q29" data-atom="q29" data-title="OBF 2010 — Quesito 29" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,topic/order-of-magnitude-estimation,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1776,7 +1782,7 @@ Electrical circuit with resistor of 4 Ω
 
 
 
-<span class="atom-split" id="q30" data-atom="q30" data-title="OBF 2010 — Quesito 30" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica"></span>
+<span class="atom-split" id="q30" data-atom="q30" data-title="OBF 2010 — Quesito 30" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 

@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2009 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2009 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,topic/thermodynamics,topic/kinetic-theory"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -92,43 +92,43 @@ Para tentar entender a natureza de forma mais exata, a Física precisa de medida
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Construendo un termometro**
+**Costruendo un termometro**
 
-**Materiale sperimentale disponibile:**
+**Materiale Sperimentale Reso Disponibile:**
 
-Con la seguente lista e la foto, controlla il materiale che hai ricevuto:
+Verifica, confrontandolo con l'elenco e la foto seguenti, il materiale che hai ricevuto:
 
 - Termoscopio
-- Una base di alluminio
-- Una canna metallica con una retta
-- Un perforazione per la farfalla con la ruola
-- Una trappola
+- Una base in alluminio
+- Una asta metallica filettata
+- Una vite a farfalla con rondella
+- Una clip
 - Un bicchiere
-- Ghiaccio  da distribuire
-- Fita crepe  da distribuire
+- Gelo — da distribuire
+- Fita crepe — da distribuire
 - Penna idrografica
 - Elastico tagliato
 - Sal
 
-**Procedimenti sperimentali**
+**Procedure sperimentali**
 
-Per cercare di capire la natura in modo più preciso, la fisica ha bisogno di misure quantitative. In questo esperimento costruiremo un termometro, cioè un dispositivo in grado di quantificare la sensazione termica (nozione soggettiva di calore e freddo).
+Per cercare di comprendere la natura in modo più preciso, la fisica ha bisogno di misure quantitative. In questo esperimento costruiremo un termometro, cioè un dispositivo in grado di quantificare la sensazione termica (la nozione soggettiva di freddo e caldo).
 
-**1.** Con la penna idrografica segna sul termoscopo la altezza del liquido relativa alla temperatura ambiente come mostrato nella figura seguente. Attenzione, quando si fa questa procedura, segui il termoscopo per la parte superiore (regione senza liquido).
+**1.** Con la penna a inchiostro liquido, segna sul termoscopio l'altezza del liquido corrispondente alla temperatura ambiente, come mostrato nella figura sottostante. Attenzione: durante questa procedura, tieni il termoscopio dalla parte superiore (la zona priva di liquido).
 
-**2.** Segui il termoscopo con il bulbo, con la punta delle dita, fino a che il calore non sia più in equilibrio (il liquido smette di salire) e poi usa la penna idrografica per segnare la nuova altezza del liquido. Vedi la figura qui sotto.
+**2.** Afferrare il termoscopio per il bulbo, con la punta delle dita, finché non si raggiunge l'equilibrio termico (il liquido smette di salire), quindi usare la penna idrografica per segnare la nuova altezza del liquido. Vedere la figura qui sotto.
 
-La striscia metallica è quindi fissata alla base con il porco motone come mostrato nella figura seguente.
+**3.** Successivamente, fissare l'asta metallica alla base con la manopola a farfalla, come mostrato nella figura sottostante.
 
-**4.** Fissa la presa sul bastone e poi la usi per attaccare il termoscopo. In questo procedimento, utilizzare il fascio per fissare il termoscopo in modo adeguato; basta un nodo. Infine, inserisci il termoscopo nel bicchiere come mostrato di seguito.
+**4.** Fissa la clip all'asta e poi utilizzala per fissare il termoscopio. In questa procedura, usa l'elastico affinché il termoscopio rimanga fissato adeguatamente; basta un solo nodo. Infine, assicurati che il termoscopio resti all'interno del bicchiere come mostrato di seguito.
 
-Messa il ghiaccio nel bicchiere e aggiungi un po' d'acqua. Quando il ghiaccio inizia a fondere, segna con la penna idrografica sulla termoscopia l'altezza del liquido secondo la figura. Poi getta il sale (alla metà della quantità fornita) dentro il bicchiere, osserva il termoscopo e fai il quarto e ultimo tratto, quando hai il calore di equilibrio.
+**5.** Metta il ghiaccio nel bicchiere e aggiunga un po' d'acqua. Quando il ghiaccio inizia a sciogliersi, segni sul termoscopio, con la penna idrografica, l'altezza del liquido secondo la figura. Successivamente, versi il sale (metà della quantità fornita) nel bicchiere, osservi il termoscopio e tracci il quarto e ultimo segno quando si sarà raggiunto l'equilibrio termico.
 
-**6.** Metti il termoscopo accanto alla riga sotto, con il bulbo rivolto verso il basso, facendo corrispondere il tracciato corrispondente alla temperatura di liquefazione del ghiaccio al valore zero della riga. Quindi, fissate il termoscopo in questa posizione, sulla foglia di carta, con la nastro crepe. In seguito, compila la tabella **Registro dei dati sperimentali**. Per compilare questa tabella scegli il primo tratto del termoscopo come primo valore, da basso verso l'alto; quindi il primo valore deve essere negativo e lo zero deve corrispondere al secondo tratto. Per facilitare il vostro lavoro, questi valori sono già indicati nella tabella. Rendi quindi registrati gli altri valori nella tabella.
+**6.** Posiziona il termoscopio accanto alla riga graduata sottostante, con il bulbo rivolto verso il basso, facendo corrispondere il tratto corrispondente alla temperatura di liquefazione del ghiaccio al valore zero della riga graduata. Fissa quindi il termoscopio in questa posizione sul foglio di carta, con il nastro adesivo. Successivamente, compila la tabella **Registro dei Dati Sperimentali**. Per compilare questa tabella, scegli come primo valore il primo tratto sul termoscopio, dal basso verso l'alto; pertanto, il primo valore deve essere negativo e lo zero deve corrispondere al secondo tratto. Per facilitarti il lavoro, questi valori sono già indicati nella tabella. Registra poi nella tabella gli altri valori.
 
-**Registro dei dati sperimentali I**
+**Registro dei Dati Sperimentali I**
 
- Tracciare da sotto verso l'alto  Distanza
+| Traccia dal basso verso l'alto | Distanza (unità generiche) |
 |---|---|
 | 1º | −0,5 |
 | 2º | 0,0 |
@@ -137,19 +137,19 @@ Messa il ghiaccio nel bicchiere e aggiungi un po' d'acqua. Quando il ghiaccio in
 
 <!--fig:start-->
 ![[_attachments/OBF2009_F3_exp_2o/OBF2009_F3_exp_2o_p2_f1.png]]
-*Termoscope e apparecchiature
+*Foto del materiale sperimentale: termoscopio e apparecchio*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/OBF2009_F3_exp_2o/OBF2009_F3_exp_2o_p3_f2.png]]
-*Thermoscope held by bulb, liquid rising*
+*Termoscopio tenuto per il bulbo, liquido che sale*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/OBF2009_F3_exp_2o/OBF2009_F3_exp_2o_p3_f3.png]]
-*Metal stand with base and butterfly screw*
+*Supporto metallico con base e vite a farfalla*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/OBF2009_F3_exp_2o/OBF2009_F3_exp_2o_p4_f4.png]]
-*Ice and salt in cup with thermoscope fixed*
+*Ghiaccio e sale in una tazza con termoscopio fissato*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/OBF2009_F3_exp_2o/OBF2009_F3_exp_2o_p4_f5.png]]
@@ -166,50 +166,50 @@ Messa il ghiaccio nel bicchiere e aggiungi un po' d'acqua. Quando il ghiaccio in
 
 **Building a Thermometer**
 
-**Experimental Material Provided:**
+**Material Experimental Made Available:**
 
-Check against the list and the photo below, the material you received:
+Check the materials you received against the list and the photo below:
 
 - Thermoscope
 - An aluminum base
 - A threaded metal rod
-- A wing nut with washer
-- A clamp
-- A cup
-- Ice — to be distributed
-- Masking tape — to be distributed
-- Marker pen
-- Cut rubber band
+- A thumbscrew with a washer
+- A clip
+- A glass
+- Gelo — to be distributed
+- Crepe tape — to be distributed
+- Felt-tip pen
+- Cut elastic
 - Salt
 
-**Experimental Procedures**
+Experimental Procedures
 
-In order to try to understand nature more precisely, Physics needs quantitative measurements. In this experiment we will build a thermometer, that is, a device capable of quantifying the thermal sensation (subjective notion of cold and heat).
+To try to understand nature more precisely, physics needs quantitative measurements. In this experiment, we will build a thermometer—that is, a device capable of quantifying the thermal sensation (the subjective perception of cold and heat).
 
-**1.** With the marker pen, mark on the thermoscope the height of the liquid corresponding to room temperature as shown in the figure below. Attention, when performing this procedure hold the thermoscope by the upper part (region without the liquid).
+**1.** Using a felt-tip pen, mark on the thermoscope the height of the liquid corresponding to the ambient temperature, as shown in the figure below. Note: when performing this procedure, hold the thermoscope by the top part (the part without the liquid).
 
-**2.** Hold the thermoscope by the bulb, with your fingertips, until thermal equilibrium is reached (the liquid stops rising) and then use the marker pen to mark the new height of the liquid. See figure below.
+**2.** Hold the thermoscope by the bulb, using your fingertips, until thermal equilibrium is reached (the liquid stops rising), and then use a permanent marker to mark the new level of the liquid. See the figure below.
 
-**3.** Next, fix the metal rod to the base with the wing nut as shown in the figure below.
+**3.** Next, secure the metal rod to the base using the wing nut as shown in the figure below.
 
-**4.** Fix the clip to the rod and then use it to attach the thermoscope. In this procedure use the rubber band so that the thermoscope is properly secured; a single knot is enough. Finally, make the thermoscope stay inside the cup as shown below.
+**4.** Attach the clip to the rod and then use it to secure the thermoscope. In this procedure, use the elastic band so that the thermoscope is properly secured; a single knot is enough. Finally, make sure the thermoscope is inside the glass as shown below.
 
-**5.** Insert the ice into the cup and add a little water. When the ice begins to melt (thaw), mark on the thermoscope, with the felt-tip pen, the height of the liquid according to the figure. Then throw the salt (half of the amount provided) into the cup, observe the thermoscope and make the fourth and last mark, when thermal equilibrium is reached.
+**5.** Put the ice into the glass and add a little water. When the ice starts to melt, use the permanent marker to mark on the thermoscope the height of the liquid as shown in the figure. Then throw the salt (half of the amount provided) into the glass, observe the thermoscope, and make the fourth and final mark when thermal equilibrium is reached.
 
-**6.** Place the thermoscope next to the ruler below, with the bulb facing down, making the mark corresponding to the liquefaction temperature of ice correspond to the zero value of the ruler. Then fix the thermoscope in this position, on the sheet of paper, with the masking tape. Then fill in the **Experimental Data Record** table. To fill in this table, choose as the first value the first mark on the thermoscope, from bottom to top; thus, the first value should be negative and zero should correspond to the second mark. To make your work easier, these values are already indicated in the table. Then record the other values in the table.
+**6.** Place the thermoscope next to the ruler below, with the bulb pointing downward, so that the mark corresponding to the melting point of ice aligns with the zero mark on the ruler. Then secure the thermoscope in this position on the sheet of paper using masking tape. Next, fill in the **Experimental Data Record** table. To complete this table, choose the first mark on the thermoscope, counting from the bottom upward, as the first value; thus, the first value should be negative, and zero should correspond to the second mark. To make your work easier, these values are already indicated in the table. Then record the other values in the table.
 
 **Experimental Data Record I**
 
-| Mark from bottom to top | Distance (generic units) |
+| Bottom-to-top Trace | Distance (generic units) |
 |---|---|
-| 1st | −0.5 |
-| 2nd | 0.0 |
-| 3rd | |
-| 4th | |
+| 1º | −0.5 |
+| 2º | 0.0 |
+| 3º | |
+| 4º | |
 
 <!--fig:start-->
 ![[_attachments/OBF2009_F3_exp_2o/OBF2009_F3_exp_2o_p2_f1.png]]
-*Experimental material photo: thermoscope and apparatus*
+*Photo of experimental material: thermoscope and apparatus*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/OBF2009_F3_exp_2o/OBF2009_F3_exp_2o_p3_f2.png]]
@@ -221,9 +221,15 @@ In order to try to understand nature more precisely, Physics needs quantitative 
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/OBF2009_F3_exp_2o/OBF2009_F3_exp_2o_p4_f4.png]]
-*Ice and salt in cup with thermoscope fixed*
+*Ice and salt in a cup with a fixed thermoscope*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/OBF2009_F3_exp_2o/OBF2009_F3_exp_2o_p4_f5.png]]
 *Ruler scale for thermoscope calibration*
 <!--fig:end-->
+
+**Topic:** [[Thermodynamics]], [[Kinetic Theory]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1JcalgL83tWprZ73v4dho_B2WbhsNj_9k/view)

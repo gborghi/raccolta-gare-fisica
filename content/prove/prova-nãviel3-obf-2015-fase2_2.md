@@ -12,6 +12,14 @@ pdf: >-
 cluster: Gravitazione e Astrofisica
 n_problemi: '8'
 tags:
+  - topic/astrophysics
+  - topic/newtonian-mechanics
+  - topic/geometric-optics
+  - topic/thermodynamics
+  - topic/rigid-body-statics
+  - topic/circuits
+  - topic/electromagnetic-induction
+  - topic/fluid-mechanics
   - kg/prova
   - anno/2015
   - paese/Brasile

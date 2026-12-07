@@ -67,45 +67,19 @@ e il tempo $t = 2t_1$, utilizzando il bilancio energetico.
 
 <div class="qlang-split" data-lang="en"></div>
 
-P1 Slip and roll cylinder  100 points
+P1 Cylinder That Slides and Rolls — 100 Points
 
-A wire cylinder of negligible thickness, mass $m$ and radius $R$, is moved as it rotates on a horizontal plane. Si
-It wants to study the behavior of this physical system under conditions other than pure rolling.
-The $x$ axis of translation is oriented to the right and the clockwise direction shown in the figure for angular velocity is
-positive; the origin O on the transmission axis coincides with the point P of contact between the cylinder and the plane
-the instant $t = 0$.
-At this moment, the centre of mass transfer velocity (CdM) is $v_0 > 0$ while the angular velocity
-It's $\omega_0 < 0$; in other words, initially the cylinder is crawling as it moves right along the plane and
-It rotates simultaneously around its axis in an anti-clockwise direction, i.e. in the opposite direction to that indicated in
-It's a figure.
-Initially, any form of friction, in particular dynamic friction at the P-point of the
-The contact between the cylinder and the plane.
+A hollow cylinder of negligible thickness, mass $m$, and radius $R$ translates while rotating on a horizontal plane. The behavior of this physical system is to be studied under conditions different from those of pure rolling. The translation axis $x$ is directed to the right, and the clockwise sense shown in the figure for the angular velocity is taken as positive; the origin O on the translation axis coincides with point P, the point of contact between the cylinder and the plane, at time $t = 0$. At this instant, the translational velocity of the center of mass (CdM) is $v_0 > 0$, while the angular velocity is $\omega_0 < 0$; in other words, initially the cylinder is sliding while moving to the right along the plane and simultaneously rotating about its axis counterclockwise—that is, in the opposite sense to that indicated in the figure. Initially, assume that all forms of friction are negligible, in particular the kinetic friction at point P, the point of contact between the cylinder and the plane.
 
-1. How far from the starting position will the cylinder's point A be after a spin of the cylinder?
+1. At what distance from the initial position will point A on the cylinder be after one complete revolution of the cylinder?
 
-Consider now that the dynamic friction coefficient $\mu$ at the point P of contact between the cylinder and the plane does not
-It is negligible, while there are always other forms of friction (voltage, viscosity).
+Consider now that the dynamic friction, with coefficient $\mu$, at point P of contact between the cylinder and the plane is not negligible, whereas other forms of friction (rolling friction, viscous friction) are still negligible.
 
-2. Write the expression of the speed $V_P$ of the point P (point of cylinder surface which at each instant
-is in contact with the plane) in terms of the cylinder CdM $v$ speed and angular speed
-$\omega$. Determine the shape and direction of the dynamic friction force, explaining what condition it must be
-I'm happy that this one is cancelled.
-3. Write the functions $v(t)$ and $u(t) = R\,\omega(t)$ as explicit expressions of time $t$ and determine the instant $t_1$
-after which these expressions are no longer valid; the values of the two functions are calculated for $t = t_1$. Se ne
-They trace the graphs in the same speed-time plane, in the time interval $0 < t < t_1$, so that
-that the above conditions are met for the initial values: $v_0 > 0$ and $\omega_0 < 0$.
-4. Complete the graphs of $v(t)$ and $u(t)$ for $t > t_1$, with the same initial conditions as those chosen above, justifying the
-I've drawn it.
-5. Determine, according to $v_0$, the particular value $\overline{\omega}_0$ of the initial angular velocity $\omega_0$ for which the
-At a certain moment the cylinder stops permanently. This moment $t_0$ and the position at which the
-The cylinder stops.
-6. To show that a different choice of $\omega_0$ would lead to a different evolution of the cylinder motion.
-Describe what changes in both $\omega_0 > \overline{\omega}_0$ and $\omega_0 < \overline{\omega}_0$.
-7. In the case of $\omega_0 = 2\,\overline{\omega}_0$ calculation, in terms of $m$ and $v_0$, the work done by the friction force between the initial instant
-and time $t = 2t_1$ using the energy balance.
+2. Write the expression for the velocity $V_P$ of point P (a point on the surface of the cylinder that at each instant
+It is in contact with the plane) in terms of the velocity $v$ of the cylinder's center of mass and the angular velocity $\omega$. Determine the magnitude and direction of the kinetic friction force, explaining what condition must be satisfied for this force to vanish. 3. Write the functions $v(t)$ and $u(t) = R\,\omega(t)$ as explicit expressions of time $t$, and determine the instant $t_1$ after which these expressions are no longer valid; calculate the values of the two functions for $t = t_1$. Plot their graphs on the same velocity-time plane over the time interval $0 < t < t_1$, ensuring that the above-given conditions for the initial values—$v_0 > 0$ and $\omega_0 < 0$—are satisfied. 4. Complete the graphs of $v(t)$ and $u(t)$ for $t > t_1$, using the same initial conditions chosen above, and justify the drawing made. 5. Determine, as a function of $v_0$, the particular value $\overline{\omega}_0$ of the initial angular velocity $\omega_0$ for which the cylinder comes to a complete stop at some instant. Determine that instant $t_0$ and the position at which the cylinder stops. 6. Show that a different choice of $\omega_0$ would have led to a different evolution of the cylinder's motion. Describe what changes in the two cases $\omega_0 > \overline{\omega}_0$ and $\omega_0 < \overline{\omega}_0$. 7. In the case $\omega_0 = 2\,\overline{\omega}_0$, calculate, in terms of $m$ and $v_0$, the work done by the friction force between the initial instant and time $t = 2t_1$, using the energy balance.
 
 <!--fig:start-->
-The following is the list of the main components of the engine:
+**p.3** — Cylinder on a horizontal plane with axes
 ![[_attachments/Naz17T/Naz17T_p3_f1.png]]
 <!--fig:end-->
 
@@ -291,6 +265,10 @@ Clearly this does not correspond to the case under examination of natural hydrog
 ![[_attachments/Naz17T/Naz17T_p5_f2.png]]
 <!--fig:end-->
 
+**Topic:** [[Modern-Quantum Physics]], [[Wave Optics]], [[Geometric Optics]]
+**Metodi:** [[Bohr Model & Quantization (metodo)|Bohr Model & Quantization]], [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Photon Energy Relation (metodo)|Photon Energy Relation]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Significant Figures (competenza)|Significant Figures]]
+**Objects:** [[Atom (object)|Atom]], [[Diffraction Grating (object)|Diffraction Grating]], [[Slit (object)|Slit]]
 **Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AQkZCZv4MOgmw9lkaMVofEiCpd_6gEhM/view)
 
 
@@ -504,4 +482,3 @@ Rounded values with a relative error less than $10^{-5}$ shall be regarded as ex
 **Objects:** [[Star (object)|Star]], [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/12KyOqQraYgwIOMistNULd0l0emhEpgCY/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AQkZCZv4MOgmw9lkaMVofEiCpd_6gEhM/view)
-

@@ -224,4 +224,3 @@ Calculate the distance traveled by the top quark before it decays, using the mos
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** [[Solenoid (object)|Solenoid]], [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1M1fG6YizKDqMbECjvjj5V9fC9X9DgcAn/view)
-

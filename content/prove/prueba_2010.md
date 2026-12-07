@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 2010 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/cylinder,object/mirror,object/resistor,object/screen"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 2010 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/cylinder,object/mirror,object/resistor,object/screen,topic/thermodynamics,topic/geometric-optics,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -79,22 +79,25 @@ Aceleración de la gravedad $g = 9{.}8\ \text{m/s}^2$
 
 Problema 1: GIOCANDO CON ACQUA FREDDA
 
-Si ha un recipiente adiabatico, cilindrico di raggio $R = 1\ \text{cm}$ (vedi Figura 1). Al suo interno si trovano una resistenza elettrica e una miscela di acqua e ghiaccio in equilibrio termico. Tale recipiente è dotato di un coperchio mobile, che delimita il contenuto del recipiente rispetto all'esterno, in modo tale che non rimanga spazio libero tra il liquido e il coperchio. Mediante un'asta, il coperchio spinge uno specchio piano che ruota liberamente attorno a un asse sul bordo del recipiente. D'altra parte, questo dispositivo è dotato di un laser il cui fascio incide orizzontalmente sullo specchio all'altezza dell'asse e si proietta su uno schermo verticale disposto a una distanza di $2R$ dal cilindro.
+Si consideri un recipiente adiabatico, cilindrico, di raggio $R = 1\ \text{cm}$ (vedi Figura1). All'interno di esso si trovano una resistenza elettrica e una miscela di acqua e ghiaccio in equilibrio termico. Detto recipiente è dotato di un coperchio mobile che delimita il contenuto del recipiente rispetto all'esterno, in modo tale che non rimanga spazio libero tra il liquido e il coperchio. Per mezzo di una sbarra, il coperchio spinge uno specchio piatto che ruota liberamente attorno a un asse situato sul bordo del recipiente. D'altra parte, questo dispositivo è dotato di un laser il cui fascio incide orizzontalmente sullo specchio all'altezza dell'asse e viene proiettato su uno schermo verticale disposto a una distanza di $2R$ dal cilindro.
 
 FIGURA 1
 
-a) Dato il circuito elettrico mostrato nella Figura 1-A, determinare la variazione di volume della miscela, se l'interruttore del circuito viene chiuso per un intervallo di 10 s e poi viene nuovamente aperto. Il valore della resistenza è di 15 $\Omega$ e la sorgente è di 12 V.
+a) Dato il circuito elettrico mostrato nella Figura 1-A, determini la variazione di
+Volume della miscela, se l'interruttore del circuito viene chiuso per 10 s e poi viene nuovamente aperto. Il valore della resistenza è di 15 $\Omega$ e la sorgente è di 12 V.
 
 b) Qual è la variazione dell'angolo dello specchio sapendo che inizialmente si trova a
 $40^\circ$ rispetto alla faccia laterale del recipiente?
 
-c) A quale altezza sullo schermo incide il fascio di luce, a partire dalla posizione orizzontale del fascio di luce laser incidente sullo specchio?
+c) A che altezza sopra lo schermo incide il fascio di luce, a partire dalla posizione orizzontale
+del fascio di luce laser incidente sullo specchio?
 
-d) Considerare ora che al posto della resistenza elettrica si usi una paletta che può ruotare solidale a un asse sul quale è appeso, mediante una corda di massa trascurabile, un peso di 5 kg come mostrato nella Figura 1-B. Il peso è inizialmente in quiete, nella sua posizione iniziale, e lo si lascia cadere da tale posizione.
-Quando il peso ha percorso una distanza di 1 m, la corda si stacca dall'asse e la velocità del peso è di 1 m/s. Quale sarà la variazione dell'angolo dello specchio sapendo che inizialmente si trova a $40^\circ$ rispetto alla faccia laterale del recipiente?
-e) Qual è il valore limite di energia che si può fornire alla miscela affinché il fascio riflesso incida ancora sullo schermo? (si supponga uno schermo infinitamente alto)
+d) Si consideri ora che, invece della resistenza elettrica, si utilizza una paletta che può
+Ruotare solidalmente attorno a un asse dal quale pende, mediante una fune di massa trascurabile, un peso di 5 kg come mostrato nella Figura1-B. Il peso è inizialmente in quiete, nella sua posizione iniziale, e viene lasciato cadere da tale posizione. Quando il peso ha percorso una distanza di 1 m, la fune si stacca dall'asse e la velocità del peso è di 1 m/s. Quale sarà la variazione dell'angolo dello specchio, sapendo che inizialmente si trova a $40^\circ$ rispetto alla faccia laterale del recipiente?
+e) Qual è il valore limite di energia che si può fornire alla miscela affinché il fascio
+Il raggio riflesso incide ancora sullo schermo? (Si supponga uno schermo infinitamente alto)
 
-f) Supponendo che l'esterno del recipiente si trovi a una temperatura di $0\ ^\circ\text{C}$, spiegare cosa accadrebbe nel caso a) se il recipiente non fosse adiabatico.
+f) Supponendo che l'esterno del recipiente si trovi a una temperatura di $0\ ^\circ\text{C}$, spieghi cosa accadrebbe nel caso a) se il recipiente non fosse adiabatico.
 
 NOTA: La quantità di ghiaccio presente nella miscela è sempre sufficiente per avere una miscela di acqua e ghiaccio in tutti i casi proposti nel problema.
 
@@ -108,42 +111,57 @@ Accelerazione di gravità $g = 9{.}8\ \text{m/s}^2$
 
 1 cal = 4,186 J
 
+**Topic:** [[Thermodynamics]], [[Geometric Optics]], [[Circuits]]
+**Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Ray Tracing (metodo)|Ray Tracing]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Mirror (object)|Mirror]], [[Resistor (object)|Resistor]], [[Screen (object)|Screen]]
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1FaB7JemnarKI1U56BMXDci3vxn7SGjS-/view)
+
 <div class="qlang-split" data-lang="en"></div>
 
 Problem 1: PLAYING WITH COLD WATER
 
-There is an adiabatic cylindrical container of radius $R = 1\ \text{cm}$ (see Figure 1). Inside it there is an electrical resistor and a mixture of water and ice in thermal equilibrium. Said container has a movable lid, which separates the contents of the container from the outside, in such a way that there is no free space between the liquid and the lid. By means of a rod, the lid pushes a flat mirror that rotates freely on an axis at the edge of the container. On the other hand, this device has a laser whose beam strikes the mirror horizontally at the height of the axis and is projected onto a vertical screen placed at a distance of $2R$ from the cylinder.
+There is an adiabatic cylindrical vessel with radius $R = 1\ \text{cm}$ (see Figure 1). Inside it are an electrical resistor and a mixture of water and ice in thermal equilibrium. The vessel has a movable lid that separates the vessel's contents from the outside, such that no free space remains between the liquid and the lid. By means of a rod, the lid pushes a plane mirror that rotates freely about an axis at the edge of the vessel. Furthermore, this device has a laser whose beam strikes the mirror horizontally at the height of the axis and is projected onto a vertical screen situated at a distance of $2R$ from the cylinder.
 
 FIGURE 1
 
-a) Given the electrical circuit shown in Figure 1-A, determine the change in volume of the mixture, if the circuit switch is closed for a period of 10 s and then disconnected again. The value of the resistor is 15 $\Omega$ and the source is 12 V.
+a) Given the electrical circuit shown in Figure 1-A, determine the change in
+Volume of the mixture if the circuit switch is closed for a period of 10 s and then disconnected again. The resistance value is 15 $\Omega$, and the source is 12 V.
 
-b) What is the variation of the angle of the mirror, knowing that initially it is at
-$40^\circ$ with respect to the lateral face of the container?
+b) What is the variation in the mirror angle, given that initially it is at
+$40^\circ$ with respect to the side face of the container?
 
-c) At what height on the screen does the light beam strike, measured from the horizontal position of the laser light beam incident on the mirror?
+c) At what height above the screen does the light beam strike, starting from the horizontal position?
+of the laser light beam incident on the mirror?
 
-d) Now consider that instead of the electrical resistor, a paddle is used that can rotate rigidly attached to a shaft, from which a 5 kg weight is hung by means of a rope of negligible mass, as shown in Figure 1-B. The weight is initially at rest, in its initial position, and is allowed to fall from said position.
-When the weight has traveled a distance of 1 m, the rope detaches from the shaft and the speed of the weight is 1 m/s. What will be the variation of the angle of the mirror, knowing that initially it is at $40^\circ$ with respect to the lateral face of the container?
-e) What is the limiting value of energy that can be delivered to the mixture so that the reflected beam still strikes the screen? (assume an infinitely tall screen)
+d) Now consider that, instead of electrical resistance, a paddle is used that can
+Rotate rigidly about an axis from which, by means of a rope of negligible mass, a 5 kg weight is suspended as shown in Figure 1-B. The weight is initially at rest in its initial position, and it is released from that position. When the weight has traveled a distance of 1 m, the rope comes loose from the axis and the weight's speed is 1 m/s. What will be the change in the angle of the mirror, given that initially it is at $40^\circ$ with respect to the side face of the container?
+e) What is the limiting energy value that can be delivered to the mixture so that the beam
+Does the reflected light still fall on the screen? (Assume an infinitely tall screen)
 
-f) Assuming that the exterior of the container is at a temperature of $0\ ^\circ\text{C}$, explain what would happen in case a) if the container is not adiabatic.
+f) Assuming that the outside of the container is at a temperature of $0\ ^\circ\text{C}$, explain what would happen in case a) if the container were not adiabatic.
 
-NOTE: The amount of ice present in the mixture is always sufficient to have a mixture of water and ice in all cases posed in the problem.
+NOTE: The amount of ice present in the mixture is always sufficient to ensure a mixture of water and ice in all cases presented in the problem.
 
 Density of water: $\rho_A = 999{.}9\ \text{kg/m}^3$
 
-Density of ice: $\rho_H = 916{.}8\ \text{kg/m}^3$
+Ice density: $\rho_H = 916{.}8\ \text{kg/m}^3$
 
 Latent heat of fusion of ice: $\lambda = 80\ \text{cal/g}$
 
-Acceleration of gravity $g = 9{.}8\ \text{m/s}^2$
+Acceleration due to gravity $g = 9{.}8\ \text{m/s}^2$
 
 1 cal = 4.186 J
 
+**Topic:** [[Thermodynamics]], [[Geometric Optics]], [[Circuits]]
+**Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Ray Tracing (metodo)|Ray Tracing]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Mirror (object)|Mirror]], [[Resistor (object)|Resistor]], [[Screen (object)|Screen]]
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1FaB7JemnarKI1U56BMXDci3vxn7SGjS-/view)
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 2010 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/capacitor,object/point-charge,object/nucleus"></span>
+
+<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 2010 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/capacitor,object/point-charge,object/nucleus,topic/electromagnetism,topic/magnetism,topic/nuclear-e-particle-physics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -240,87 +258,46 @@ este punto)
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 2: Spettrometro di massa
+Problema 2: SPETTROMETRO DI MASSA
 
-Lo spettrometro di massa è uno strumento che permette di analizzare con grande
-la precisione della composizione di diversi elementi chimici e isotopi atomici,
-separando i nuclei atomici in base al loro rapporto massa/carica. Attualmente
-È usato non solo in fisica, ma anche in chimica, geologia e medicina con frequenza.
-per identificare gli atomi e le loro concentrazioni in campioni.
-Il primo spettrografo fu costruito da J. J. Thomson nel 1907 e
-successivamente migliorato dal suo studente di dottorato F. W. Aston, che nel
-1922 vinse il Premio Nobel di Chimica per la scoperta di isotopi negli elementi
-Non radioattivi e per la loro formulazione della regola del numero intero utilizzando il loro
-Spettometro di massa. En 1932, K.T. Bainbridge (Director del Trinity test del
-Il progetto Manhattan), ha combinato un selettore di velocità con lo spettrometro
-La relazione è stata presentata in modo da confermare la relazione tra le
-massa e energia ($E = mc^2$) postulata da Einstein.
+Lo spettrometro di massa è uno strumento che consente di analizzare con grande precisione la composizione di diversi elementi chimici e isotopi atomici, separando i nuclei atomici in base al loro rapporto massa/carica. Attualmente viene utilizzato non solo in fisica, ma anche in chimica, geologia e medicina, spesso per identificare gli atomi e le loro concentrazioni in campioni. Il primo spettrografo fu costruito da J. J. Thomson nel 1907 e successivamente migliorato dal suo dottorando F. W. Aston, il quale nel 1922 vinse il Premio Nobel per la Chimica per la scoperta degli isotopi negli elementi non radioattivi e per la formulazione della regola del numero intero mediante il suo spettrometro di massa. Nel 1932, K.T. Bainbridge (direttore del test Trinity del Progetto Manhattan) combinò un selettore di velocità con lo spettrometro magnetico semicircolare al fine di verificare sperimentalmente il rapporto tra massa ed energia ($E = mc^2$) postulato da Einstein.
 
 Figura 1: Schema dello spettrometro di massa
 
-Nel spettrometro di massa il composto da analizzare entra nel settore S (vedi
-Figura 1) dove viene ionizzato e successivamente accelerato mediante l'applicazione di una
-differenziazione di potenziale tra cado e anodo nella regione S. Questo fascio entra
-successivamente in un selettore di velocità che è una regione $S_1$ in cui si applicano
-i campi elettrici e magnetici sono perpendicolari tra loro. Nella figura il campo
-Magnetico $B_1$ è rappresentato dai croci indicando che la sua direzione è
-perpendicolare al piano della foglia e con senso in entrata.
+Nello spettrometro di massa, il composto da analizzare entra nel settore S (vedi Figura 1), dove viene ionizzato e successivamente accelerato mediante l'applicazione di una differenza di potenziale tra catodo e anodo nella regione S. Questo fascio entra poi in un selettore di velocità, che è una regione $S_1$ in cui vengono applicati campi elettrici e magnetici perpendicolari tra loro. Nella figura, il campo magnetico $B_1$ è rappresentato dalle crocette, a indicare che la sua direzione è perpendicolare al piano del foglio di carta e che il suo verso è verso l'interno.
 
-Sotto l'effetto della forza di gravità, un ione di massa $m$ e carico $q$
-(positivo), che si muove a velocità $v$ in una zona dello spazio in cui ci sono campi
-La forza di Lorentz, data alla forza di Lorentz, è la forza di Lorentz.
-per la seguente espressione.
+Sprezzando l'effetto della forza di gravità, uno ione di massa $m$ e carica $q$ (positiva), che si muove con velocità $v$ in una regione dello spazio in cui sono presenti campi elettrici e magnetici, subisce una forza, nota come forza di Lorentz, data dalla seguente espressione.
 
 $$\vec{F} = q\vec{E} + q\vec{v} \times \vec{B}$$
 
-La forza $q\vec{v} \times \vec{B}$, dovuta al campo magnetico, è perpendicolare a tale campo e
-il vettore di velocità dell'ion come mostrato in figura 2 e ha modulo $qvB$.
+La forza $q\vec{v} \times \vec{B}$, dovuta al campo magnetico, è perpendicolare a detto campo e al vettore velocità dell'ione, come mostrato nella Figura 2, e ha modulo $qvB$.
 
 Figura 2: Schema del selettore di velocità
 
-a) Spetta a figura 2 le linee di campo elettrico nel condensatore, indicando:
-chiaramente il suo senso.
+a) Disegni, nella Figura 2, le linee di campo elettrico nel condensatore, indicando
+Chiaramente sul senso.
 
-b) Disegna sulla carica $q$ di Figura 2, la forza che agisce su di essa
-quando si trova in quel campo elettrico.
+b) Disegni, sulla carica $q$ della Figura 2, la forza che agirebbe su di essa.
+quando si trova in detto campo elettrico.
 
-(c) Sapendo che gli ioni che viaggiano parallele alle placche del condensatore devono essere
-passare attraverso la spazia, e che $E = 9.50\times10^2\ \text{V/m}$ e $B = 0.93\ \text{T}$ determinino la velocità
-di ioni che uscivano dal selettore di velocità.
+c) Sapendo che gli ioni che si muovono parallelamente alle piastre del condensatore devono
+Attraversare la fessura, e che $E = 9.50\times10^2\ \text{V/m}$ e $B = 0.93\ \text{T}$ determinino la velocità degli ioni che escono dal selettore di velocità.
 
-Gli ioni che hanno una velocità tale da permettere loro di passare attraverso la spazia del
-Selezionatore di velocità entra in una regione $S_2$ dello spazio dove c'è solo un campo
-Magnetico $B_2$. In questa regione dello spazio l'ion ha una traccia circolare come
-osserva la figura 1.
+Gli ioni che possiedono una velocità tale da permettere loro di passare attraverso la fenditura del selettore di velocità entrano in una regione $S_2$ dello spazio in cui è presente solo un campo magnetico $B_2$. In questa regione dello spazio, l'ione descrive una traiettoria circolare, come si osserva nella Figura 1.
 
-d) Che forza agisce sull'ion nella regione $S_2$ e perché esso segue tale forza
-traccia circolare.
+d) Quale forza agisce sull'ione nella regione $S_2$ e per quale motivo quest'ultimo segue tale
+traiettoria circolare.
 
-(e) Esprimere l'accelerazione dell'ion in funzione della sua velocità e del raggio di
-Tracciato
+e) Esprimi l'accelerazione dell'ione in funzione della sua velocità e del raggio della
+traiettoria
 
-(f) Trova un'espressione, in termini di $m$, $q$, $E$ e $B$, per il raggio di
-- La traccia.
+f) Trovi un'espressione, in termini di $m$, $q$, $E$ e $B$, per il raggio della traiettoria.
 
-Per un valore fisso della velocità e del modulo del campo magnetico nella regione
-$S_2$, minore è il coefficiente $m/q$ (massa/carica) minore sarà il raggio di curvatura $r$ di
-La traccia descritta dagli ioni, e quindi la sua traccia si devierà di più. Si la
-Il campione è costituito da isotopi di un elemento, tutti avranno lo stesso carico,
-ma quelli più pesanti descriveranno un percorso circolare di più radio. Per
-Quindi, i fasci di ioni di diversa massa/carica raggiungeranno punti diversi
-La misurazione della velocità di un'azione è determinata dall'intensità dei segnali che lasciano.
-l'abbondanza relativa di ciascun tipo.
-Gli isotopi naturali e stabili del carbonio sono $^{12}$C (98,89%) e $^{13}$C (1,11%).
-C'è anche un isotopo radioattivo $^{14}$C. Quando si analizza con questo spettrometro una
-Il carbonio è un campione di carbonio che può essere trovato in diversi isotopi, così come anche altri isotopi.
-elementi (impurezza). In particolare, sono state determinate due tracce, una radio
-$R_1 = 22.4\ \text{cm}$ e un'altra radio $R_2 = 26.2\ \text{cm}$.
+Per un valore fisso della velocità e del modulo del campo magnetico nella regione $S_2$, quanto minore sarà il rapporto $m/q$ (massa/carica), tanto minore sarà il raggio di curvatura $r$ della traiettoria descritta dagli ioni e, di conseguenza, la loro traiettoria sarà deviata di più. Se il campione è costituito da isotopi di un elemento, tutti avranno la stessa carica, ma quelli più pesanti descriveranno una traiettoria circolare di raggio maggiore. Pertanto, fasci di ioni con diverso rapporto massa/carica raggiungeranno punti diversi della lastra fotografica e, in base all'intensità dei segnali che lasciano, si determina l'abbondanza relativa di ciascun tipo. Gli isotopi naturali e stabili del carbonio sono il $^{12}$C (98,89%) e il $^{13}$C (1,11%). Esiste anche un isotopo radioattivo, il $^{14}$C. Analizzando con questo spettrometro un campione di carbonio, si possono trovare isotopi diversi, nonché altri elementi (impurità). In particolare, sono state determinate due traiettorie: una di raggio $R_1 = 22.4\ \text{cm}$ e l'altra di raggio $R_2 = 26.2\ \text{cm}$.
 
-g) Determina quale isotope o impurità possiede il campione
+g) Determinare quale isotopo o impurità è presente nel campione
 
-La massa dell'elemento è pari al suo peso atomico espresso in una. Per esempio. La
-la massa dell'idrogeno è di 1 um. (Potresti aver bisogno della tabella allegata per rispondere
-il punto)
+La massa dell'elemento è uguale al suo peso atomico espresso in uma. Ad es. la massa dell'idrogeno è 1 uma. (Potrebbe esserle necessaria la tabella allegata per rispondere a questo punto)
 
 **Topic:** [[Electromagnetism]], [[Magnetism]], [[Nuclear & Particle Physics]]
 **Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -377,7 +354,9 @@ The mass of an element is equal to its atomic weight expressed in u. For example
 **Objects:** [[Capacitor (object)|Capacitor]], [[Point Charge (object)|Point Charge]], [[Nucleus (object)|Nucleus]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1FaB7JemnarKI1U56BMXDci3vxn7SGjS-/view)
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 2010 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/disk"></span>
+
+
+<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 2010 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/disk,topic/newtonian-mechanics,topic/conservation-of-momentum,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -428,41 +407,25 @@ $V_2$
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 3: Dischi scadenti
+Problema 3: DISCHI PERCUSSORI
 
-Su una superficie orizzontale senza macchia ci sono tre dischi identici di radio $R$ e
-massa $M$ come mostrato nella figura seguente. Inizialmente il disco che si trova a
-la sinistra (denominata D) si sposta, senza ruotare, a velocità $V_i$ verso destra,
-mentre gli altri due dischi (chiamati 1 e 2) sono a riposo e i loro centri
-sono separati da una distanza $2d$.
+Su una superficie orizzontale priva di attrito ci sono tre dischi identici di raggio $R$ e massa $M$, come mostrato nella figura seguente. Inizialmente il disco situato a sinistra (denominato D) si sposta, senza ruotare, verso destra con una velocità $V_i$, mentre gli altri due dischi (chiamati 1 e 2) sono in quiete e i loro centri sono distanti $2d$.
 
-In un certo istante il disco D colpisce i dischi 1 e 2 essendo questo colpisce
-- Elastico. Dopo l'impatto i tre dischi si spostano senza ruotare, come indicato nella tabella di cui sopra.
-figura seguente:
+In un determinato istante, il disco D urta i dischi 1 e 2, e tale urto è elastico. Dopo l'urto, i tre dischi si spostano senza ruotare, come indicato nella figura seguente:
 
-Ricordando che lo shock è elastico:
+Ricordando che l'urto è elastico:
 
-- **A.** Determina il range di valori che $d$ può prendere per causare l'impatto.
-- **B.** Calcola il valore dell'angolo $\alpha$, che sottolinea la direzione di movimento dei
-Dischi 1 e 2 con la linea orizzontale, in funzione di $d$ e $R$.
-c) Calcolare i valori delle velocità $V_D$, $V_1$ e $V_2$ dei tre dischi dopo il
-choque en función de $V_i$, $R$ y $d$.
-d) Determina il valore di $d$ per il disco D a riposo dopo l'impatto
+- **A.** Determina l'intervallo di valori che $d$ può assumere affinché avvenga la collisione.
+- **B.** Calcoli il valore dell'angolo $\alpha$, che sottende la direzione di movimento dei
+Dischi 1 e 2 con l'orizzontale, in funzione di $d$ e $R$.
+c) Calcoli i valori delle velocità $V_D$, $V_1$ e $V_2$ dei tre dischi dopo il
+urto in funzione di $V_i$, $R$ e $d$.
+d) Determina il valore di $d$ affinché il disco D rimanga in quiete dopo l'urto
 ($V_D = 0$).
 e) Determina i valori di $d$ per i quali $V_D < 0$, $V_D > 0$.
 f) Grafico ($V_D / V_i$) in funzione di ($d/R$)
 
-$V_i$
-$2d$
-D
-1
-2
-$V_D$
-D
-1
-2
-$V_1$
-$V_2$
+$V_i$ $2d$ D 1 2 $V_D$ D 1 2 $V_1$ $V_2$
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]], [[Conservation of Energy]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -497,4 +460,3 @@ $V_i$ $2d$ D 1 2 $V_D$ D 1 2 $V_1$ $V_2$
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Disk (object)|Disk]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1FaB7JemnarKI1U56BMXDci3vxn7SGjS-/view)
-

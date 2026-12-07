@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Brazil 2018 — Quesito 1" data-tags="kg/prova,paese/Brazil,comp/Brazil,cluster/Meccanica,object/rod,object/wire"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Brazil 2018 — Quesito 1" data-tags="kg/prova,paese/Brazil,comp/Brazil,cluster/Meccanica,object/rod,object/wire,topic/electromagnetic-induction,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -43,19 +43,17 @@ Figure 1: Problem 1
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 1. Una barra di conduttoria libera si muove a velocità costante $v = 4\ \text{m/s}$ a destra sopra le tracce di conduttoria simmetriche. Le tracce sono collegate ad una macchina elettronica voltometrica in uno dei bordi, con
-lunghezza $d = 4\ \text{m}$ e hanno un angolo di apertura di $\alpha = 16.7^\circ$. C'è un magnetismo omogeneo che cambia
-campo $B = 1.6\, e^{-v_0 t/30}\ \text{Wb/m}^2$ che punta fuori dalla carta come mostrato nella figura. Risposta:
-(a) Supponendo che a $t = 0$ abbiamo $x = 0$, determinare la tensione sul voltmeter come funzione
-- Non è tempo.
+Problema 1. Una barra conduttrice libera si muove a velocità costante $v = 4\ \text{m/s}$ verso destra sopra binari conduttori simmetrici. I binari sono collegati a un voltmetro VM in uno dei bordi, di lunghezza $d = 4\ \text{m}$, e hanno un angolo di apertura di $\alpha = 16.7^\circ$. È presente un campo magnetico omogeneo variabile $B = 1.6\, e^{-v_0 t/30}\ \text{Wb/m}^2$, orientato verso l'esterno del foglio come mostrato nella figura. Risposta:
+(a) Ipotizzando che a $t = 0$ si abbia $x = 0$, determina la tensione sul voltmetro in funzione
+di tempo.
 - **B.** A che ora raggiungerà $V_\text{max}$ e $V_\text{min}$? Qual è il valore di questa tensione?
-- **C.** Segnare un grafico della tensione del voltmeter in funzione del tempo.
+- **C.** Disegna un grafico della tensione indicata dal voltmetro in funzione del tempo.
 Figura 1: Problema 1
 
 
 <!--fig:start-->
 ![[_attachments/BrTST-2018/BrTST-2018_p1_f1.png]]
-* balchetta conduttrice su binari con voltmetro *
+*bacchetta conduttrice su binari con voltmetro*
 <!--fig:end-->
 
 **Topic:** [[Electromagnetic Induction]], [[Electromagnetism]]
@@ -66,7 +64,7 @@ Figura 1: Problema 1
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Brazil 2018 — Quesito 2" data-tags="kg/prova,paese/Brazil,comp/Brazil,cluster/Meccanica,object/planet"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Brazil 2018 — Quesito 2" data-tags="kg/prova,paese/Brazil,comp/Brazil,cluster/Meccanica,object/planet,topic/gravitation,topic/rotational-dynamics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -113,37 +111,7 @@ Moon.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 2. Uno degli effetti principali dell'attrazione gravitazionale del sistema Terra-Luna è il
-effetto delle maree. Ben noto sulla superficie terrestre per la variazione del livello del mare lungo la luna
-Il mese, si verifica anche sotto la crosta con la deformazione del magma terrestre. Anche se non c'è
-L'acqua sulla superficie della Luna, il magma lunare subisce anche deformazioni a causa dell'effetto gravitazionale della Terra. In questo problema analizzeremo come l'effetto delle maree sulla Luna collega
-velocità di rotazione al movimento angolare intorno alla Terra. Inizialmente, la Luna ha una velocità di rotazione.
-$\omega_0$ che è il doppio della velocità di rotazione reale della Luna. La massa della Terra è $M$, $m \ll M$
-essere la massa della Luna e $R_L$ essere il suo raggio, $G$ essere la costante gravitazionale, $R_0$ essere il raggio di
-l'orbita della Luna e $T$ il periodo di rotazione della Luna nella sua orbita. Nei calcoli di seguito, utilizzare
-approssimazioni lineari per le funzioni appropriate. Fornisce risultati con un'accuratezza del 5%. Non si deve considerare
-variazione dell'energia di rotazione della Luna a causa del cambiamento della sua forma.
-1. Supponendo che la Luna intraprenda un'orbita circolare, determinando il raggio di quella orbita e l'energia potenziale,
-$E_M$, della Luna.
-2. Per semplificare i calcoli, supponiamo che al tempo $t = 0$ l'intera Luna, compresa la crosta, sia
-trasformato in magma lunare, formando un fluido con pressione superficiale $\mu$. Che succede alla Luna ?
-- In questo istante? L'energia meccanica del sistema rimane la stessa, aumenta o diminuisce? - Perché? - Perché?
-Ignorare la variazione della posizione del centro di massa della Luna rispetto alla Terra.
-3. Approximare l'ellissoide a una geometria con tre sfere con la stessa densità iniziale che la
-la luna, la più grande con un raggio $R_1 = (1 - 2/2187)R_L$ e le due più piccole con un raggio $R_2$ identico.
-Determina $R_2$ in termini di $R_L$. Fare un disegno schematico del modello lunare che indica le Terre
-- La posizione. Da dove viene l'energia necessaria per deformare il magma lunare? Determina quel potere.
-4. Descrivi il movimento che l'asse principale dell'ellissoide lunare descrive durante una rotazione di
-la Luna attorno alla Terra. Mentre l'asse principale descrive questo movimento, il magma si mantiene in
-rotazione intorno all'asse stesso, perpendicolare all'asse principale. Considerate che ad ogni rotazione c'è
-una discarica di potenza costante $\delta$. $\delta$ può essere diverso da zero? - Perché? - Perché?
-5.
-Se la tua risposta fosse positiva, in quale situazione l'energia dissipata sarebbe zero?
-E come
-Quante volte la Luna girerebbe intorno alla Terra fino a raggiungere questo stato?
-Se la risposta è stata negativa, determinare la differenza tra la velocità angolare del plasma e la velocità angolare del plasma.
-l'asse principale dell'ellipsoide. Esprimete i risultati in base all'energia potenziale del reale
-- La Luna.
+Problema 2. Uno degli effetti principali dell'attrazione gravitazionale del sistema Terra-Luna è l'effetto delle maree. Ben noto in superficie terrestre per la variazione del livello del mare nel corso del mese lunare, si manifesta anche al di sotto della crosta con la deformazione del magma terrestre. Sebbene sulla superficie della Luna non ci sia acqua, anche il magma lunare subisce una deformazione a causa dell'effetto gravitazionale della Terra. In questo problema analizzeremo come l'effetto delle maree sulla Luna collega la velocità di rotazione al moto angolare attorno alla Terra. Inizialmente, si supponga che la Luna abbia una velocità di rotazione $\omega_0$ pari al doppio della velocità di rotazione effettiva della Luna. Sia $M$ la massa della Terra, $m \ll M$ la massa della Luna e $R_L$ il suo raggio, $G$ la costante gravitazionale, $R_0$ il raggio dell'orbita lunare e $T$ il periodo di rotazione della Luna nella sua orbita. Nei calcoli seguenti, si utilizzino approssimazioni lineari per le funzioni appropriate. Si forniscano risultati con una precisione del 5%. Si trascuri la variazione dell'energia rotazionale della Luna dovuta al cambiamento della sua forma. 1. Supponendo che la Luna percorra un'orbita circolare, si determini il raggio di tale orbita e l'energia potenziale, $E_M$, della Luna. 2. Per semplificare i calcoli, si supponga che al tempo $t = 0$ l'intera Luna, compresa la crosta, venga trasformata in magma lunare, formando un fluido con pressione superficiale $\mu$. Cosa accade alla Luna in questo istante? L'energia meccanica del sistema rimane la stessa, aumenta o diminuisce? Perché? Si trascuri la variazione della posizione del centro di massa della Luna rispetto alla Terra. 3. Si approssimi l'ellissoide a una geometria costituita da tre sfere aventi la stessa densità iniziale della Luna, la più grande con raggio $R_1 = (1 - 2/2187)R_L$ e le due più piccole con raggio identico $R_2$. Si determini $R_2$ in funzione di $R_L$. Si tracci un disegno schematico del modello lunare indicando la posizione della Terra. Da dove proviene l'energia necessaria a deformare il magma lunare? Si determini tale potenza. 4. Si descriva il moto descritto dall'asse principale dell'ellissoide lunare durante una rotazione della Luna attorno alla Terra. Mentre l'asse principale descrive questo moto, il magma continua a ruotare attorno allo stesso asse, perpendicolare all'asse principale. Si consideri che a ogni rotazione vi sia una dissipazione di potenza costante $\delta$. $\delta$ può essere diverso da zero? Perché? 5. Se la risposta è stata affermativa, in quale situazione l'energia dissipata sarebbe nulla? E quante volte la Luna compirebbe un'orbita attorno alla Terra prima di raggiungere quello stato? Se la risposta fosse negativa, determina la differenza tra la velocità angolare del plasma e quella dell'asse principale dell'ellissoide. Esprimi i tuoi risultati in base all'energia potenziale della Luna reale.
 
 **Topic:** [[Gravitation]], [[Rotational Dynamics]], [[Conservation of Energy]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Conservation Laws (metodo)|Conservation Laws]]
@@ -153,7 +121,7 @@ l'asse principale dell'ellipsoide. Esprimete i risultati in base all'energia pot
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Brazil 2018 — Quesito 3" data-tags="kg/prova,paese/Brazil,comp/Brazil,cluster/Meccanica,object/lens"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Brazil 2018 — Quesito 3" data-tags="kg/prova,paese/Brazil,comp/Brazil,cluster/Meccanica,object/lens,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -184,15 +152,10 @@ axis that come from the infinity should meet.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 3. La figura mostra un oggetto in forma di elipsina con foci F1 e F2 posizionati in un piano che
-contiene l'asse ottico di una lente convergente. Consideralo traslucente o con una leggera inclinazione
-sopra il piano dato, che consente l'esistenza di raggi che lasciano la superficie illuminata che raggiungono
-la lente e quindi formano la figura indicata come immagine. Abbiamo indicato il centro della lente, ma
-né la sua posizione angolare intorno a essa né la sua distanza focale.
-- **A.** Disegnare linee nell'immagine per determinare il piano che contiene la lente. Indicare con un segmento.
-- **B.** Indicare il punto focale dell'immagine dell'obiettivo, ovvero
-il punto in cui i raggi sono paralleli con il punto ottico
-Gli assi che provengono dall'infinito dovrebbero incontrarsi.
+Problema 3. La figura mostra un oggetto di forma ellittica con fuochi F1 e F2 collocati in un piano che contiene l'asse ottico di una lente convergente. Si consideri l'oggetto traslucido oppure leggermente inclinato al di sopra del piano dato; ciò consente l'esistenza di raggi che, partendo dalla superficie illuminata, raggiungono la lente e formano così la figura indicata come immagine. Abbiamo indicato il centro della lente, ma non la sua posizione angolare attorno a esso né la lunghezza focale.
+- **A.** Traccia delle linee nell'immagine per individuare il piano che contiene la lente. Indicalo con un segmento.
+- **B.** Indicare il punto focale immagine della lente, cioè
+Il punto in cui dovrebbero concorrere i raggi paralleli all'asse ottico provenienti dall'infinito.
 
 
 <!--fig:start-->
@@ -208,7 +171,7 @@ Gli assi che provengono dall'infinito dovrebbero incontrarsi.
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Brazil 2018 — Quesito 4" data-tags="kg/prova,paese/Brazil,comp/Brazil,cluster/Meccanica,object/magnet,object/rope-string"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Brazil 2018 — Quesito 4" data-tags="kg/prova,paese/Brazil,comp/Brazil,cluster/Meccanica,object/magnet,object/rope-string,topic/newtonian-mechanics,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -236,40 +199,33 @@ Figure 3: Problem 4
 **Topic:** [[Newtonian Mechanics]], [[Magnetism]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Magnet (object)|Magnet]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Magnet (object)|Magnet]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1oYyI0K-n1JLiJgctQiiTGi0uR3Jt8T3N/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 4. Un magnete molto piccolo A di massa $m$ è sospeso orizzontalmente da una corda inestensibile di
-lunghezza $l = 1\ \text{m}$. Un altro magnete B è anche molto piccolo e si avvicina lentamente al magnete A in modo che
-i loro assi orizzontali sono sempre allineati. Vedi il grafico qui sotto. Si osserva che quando la distanza tra
-Magnete raggiunge $d_0 = 4\ \text{cm}$ e magnete A è a distanza $s_0 = 1\ \text{cm}$ dalla sua posizione iniziale,
-Il sistema rimane in equilibrio. Tuttavia, da questa situazione un piccolo disturbo sul magnete A
-La destra fa muovere bruscamente il magnete verso B. Considerate che la dipendenza del magnetico
-La forza di interazione sulla distanza $x$ tra i magneti può essere scritta come $F_\text{MAG}(x) = \pm \dfrac{K}{x^N}$, dove il
-Il segnale dipende dall'orientamento relativo dei magneti. Domande:
-- Determina e disegna sulle immagini le forze orizzontali esercitate sul magnete A per un
+Problema 4. Un magnete molto piccolo A, di massa $m$, è sospeso orizzontalmente da un filo inestensibile di lunghezza $l = 1\ \text{m}$. Un altro magnete B è anch'esso molto piccolo ed è avvicinato lentamente al magnete A in modo che i loro assi orizzontali siano sempre allineati. Si veda il grafico sottostante. Si osserva che, quando la distanza tra i magneti raggiunge $d_0 = 4\ \text{cm}$ e il magnete A si trova a una distanza $s_0 = 1\ \text{cm}$ dalla sua posizione iniziale, il sistema rimane in equilibrio. Tuttavia, a partire da questa situazione, una piccolissima perturbazione applicata al magnete A verso destra fa sì che il magnete si muova bruscamente verso B. Si consideri che la dipendenza della forza di interazione magnetica dalla distanza $x$ tra i magneti può essere espressa come $F_\text{MAG}(x) = \pm \dfrac{K}{x^N}$, dove il segno dipende dall'orientamento relativo dei magneti. Domande:
+(a) Determina e disegna nel disegno le forze orizzontali esercitate sul magnete A per un generale
 posizione di equilibrio.
-b) Determinare i valori di $n$ e $K$, supponendo che $g = 10\ \text{m/s}^2$ e $m = 10\ \text{g}$.
+(b) Determina i valori di $n$ e $K$ supponendo che $g = 10\ \text{m/s}^2$ e $m = 10\ \text{g}$.
 Figura 3: Problema 4
 
 
 <!--fig:start-->
 ![[_attachments/BrTST-2018/BrTST-2018_p3_f3.png]]
-Magnete A sospeso su filo con magnete B
+*magnete A sospeso su filo con magnete B*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]], [[Magnetism]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Magnet (object)|Magnet]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Magnet (object)|Magnet]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1oYyI0K-n1JLiJgctQiiTGi0uR3Jt8T3N/view)
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Brazil 2018 — Quesito 5" data-tags="kg/prova,paese/Brazil,comp/Brazil,cluster/Meccanica,object/rope-string"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Brazil 2018 — Quesito 5" data-tags="kg/prova,paese/Brazil,comp/Brazil,cluster/Meccanica,object/rope-string,topic/electrostatics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -296,39 +252,34 @@ Figure 4: Problem 5
 **Topic:** [[Electrostatics]], [[Newtonian Mechanics]]
 **Metodi:** [[Electric Potential Method (metodo)|Electric Potential Method]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1oYyI0K-n1JLiJgctQiiTGi0uR3Jt8T3N/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 5. Una piccola mancia conduttiva di massa $m$ e carico $Q$ può scivolare liberamente senza attrito su un
-filo isolante e circolare di raggio $R$. Un dipolo elettrico con un momento di dipolo elettrico molto piccolo
-$P$ è fissato al centro del cerchio con l'asse di dipolos nel piano del cerchio nel diagramma $\theta = 0$.
-Inizialmente, la perla è fissata al piano di simmetria del dipolo come nella figura seguente con $\theta = \pi/2$. Ignorare
-l'effetto della gravità sul movimento e assumere che le forze elettriche sono molto più grandi della
-quelli gravitazionali. Risposta:
-- **A.** Determina la velocità della mancia dopo essere stata rilasciata dalla posizione iniziale.
-- **B.** Determina la forza normale del filo isolante sul fascio.
-- **C.** A che punto del cerchio la mancia raggiungerà nuovamente velocità zero dopo il suo rilascio?
-- **D.** Come sarebbe il movimento delle perle se il filo circolare non esistesse?
+Problema 5. Una piccola perla conduttiva di massa $m$ e carica $Q$ può scorrere liberamente, senza attrito, su un filo isolante e circolare di raggio $R$. Un dipolo elettrico con un momento di dipolo elettrico molto piccolo, pari a $P$, è fissato al centro del cerchio, con l'asse del dipolo nel piano del cerchio nel diagramma $\theta = 0$. Inizialmente, la perla è fissata al piano di simmetria del dipolo come nella figura sottostante, con $\theta = \pi/2$. Si trascuri l'effetto della gravità sul moto e si supponga che le forze elettriche siano molto maggiori di quelle gravitazionali. Risposta:
+- **A.** Determina la velocità della perla dopo che è stata rilasciata dalla posizione iniziale.
+- **B.** Determina la forza normale esercitata dal filo isolante sulla perla.
+- **C.** In quale punto del cerchio il grano raggiungerà di nuovo la velocità nulla dopo essere stato rilasciato?
+- **D.** Come sarebbe il movimento della perla se il filo circolare non esistesse?
 Figura 4: Problema 5
 
 
 <!--fig:start-->
 ![[_attachments/BrTST-2018/BrTST-2018_p4_f4.png]]
-Perla su filo circolare con dipolo elettrico
+*perla su filo circolare con dipolo elettrico*
 <!--fig:end-->
 
 **Topic:** [[Electrostatics]], [[Newtonian Mechanics]]
 **Metodi:** [[Electric Potential Method (metodo)|Electric Potential Method]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1oYyI0K-n1JLiJgctQiiTGi0uR3Jt8T3N/view)
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Brazil 2018 — Quesito 6" data-tags="kg/prova,paese/Brazil,comp/Brazil,cluster/Meccanica,object/electron,object/wire"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Brazil 2018 — Quesito 6" data-tags="kg/prova,paese/Brazil,comp/Brazil,cluster/Meccanica,object/electron,object/wire,topic/circuits,topic/modern-quantum-physics,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -387,48 +338,25 @@ Figure 5: Problem 6
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 6. Quando un filamento metallico, come il tungsteno, viene riscaldato ad alta temperatura si osserva che
-una emissione di elettroni dal metallo chiamata emissione termionica dei metalli. Questa scoperta è stata la
-base di tutta l'elettronica all'inizio del XX secolo con lo sviluppo dei tubi elettronici,
-e anche oggi lo troviamo in vari dispositivi come tubi a raggi catodici e magnetroni. Per osservare le
-corrente termionica, il filamento emettente (catodo) e il collettore (anodo) sono collocati in vuoto
-ambiente per eliminare le collisioni di elettroni con gli atomi presenti nell'ambiente. Sotto alto
-la temperatura del filamento emettente perde gli elettroni al mezzo, dove a causa dell'effetto di
-La carica avvicina il filamento, si forma una nuvola elettronica intorno al filamento che infine inibisce il
-l'emissione di elettroni successivi. Per evitare la formazione di questa nube di carica spaziale, un potenziale
-si applica una differenza tra il filamento e il collettore. L'equazione che definisce la termionica
-l'emissione del filamento rispetto alla sua temperatura si chiama equazione Richardson:
+Problema 6. Quando un filamento metallico, come quello di tungsteno, viene riscaldato a una temperatura elevata, si osserva un'emissione di elettroni dal metallo, detta emissione termoionica dei metalli. Questa scoperta costituì la base di tutta l'elettronica all'inizio del XX secolo, con lo sviluppo delle valvole elettroniche, e ancora oggi la si ritrova in vari dispositivi, come i tubi a raggi catodici e i magnetron. Per osservare la corrente termoionica, il filamento emettitore (catodo) e il collettore (anodo) vengono posti in un ambiente a vuoto, al fine di eliminare le collisioni degli elettroni con gli atomi presenti nell'ambiente. A temperatura elevata, il filamento emettitore cede elettroni al mezzo, nel quale, a causa dell'effetto della carica spaziale vicino al filamento, si forma attorno al filamento una nube elettronica che alla fine inibisce l'emissione di elettroni successivi. Per impedire la formazione di questa nube di carica spaziale, si applica una differenza di potenziale tra il filamento e il collettore. L'equazione che definisce l'emissione termoionica del filamento in funzione della sua temperatura è detta equazione di Richardson:
 
 $$J_R = A_0\, T^2 e^{-\frac{e\phi}{K_B T}}$$
 
-Se $J_R$ è la densità di corrente emessa dal filamento, $T$ è la temperatura in gradi Kelvin,
-$A_0 = 3.5 \times 10^4\ \text{A/(m}^2\text{K}^2)$ e $\phi$ = funzione di lavoro di tungsteno = $4.52\ \text{V}$. La temperatura $T$ della
-il filamento può essere ottenuto osservando la variazione lineare della resistività con la temperatura. Il
-la resistenza è ottenuta mediante il monitoraggio della tensione e della corrente applicate al filamento. Vedi la figura qui sotto.
-La resistività del tungsteno a temperatura ambiente di $270\ ^\circ\text{C}$ è $5.64 \times 10^{-6}\ \Omega/\text{cm}$, il filamento ha una lunghezza
-$l = 6.65\ \text{cm}$ e diametro $0.018\ \text{cm}$. Il coefficiente di temperatura del tungsteno può essere presunto a
-be $0.004\ \text{K}^{-1}$. D'altra parte, l'equazione che mostra l'effetto del potenziale acceleratore tra
-la catode e l'anodo per la corrente termionica è chiamata legge di Child. La densità di corrente raccolta
-L'anodo dipende anche dalla geometria tra i due elettrodi, il più comune è piatto
-o cilindrica. Per la geometria cilindrica, in cui il catodo è collocato al centro della
-il cilindro e l'anodo in forma cilindrica, abbiamo:
+Dove $J_R$ è la densità di corrente emessa dal filamento, $T$ è la temperatura in kelvin, $A_0 = 3.5 \times 10^4\ \text{A/(m}^2\text{K}^2)$ e $\phi$ = funzione di lavoro del tungsteno = $4.52\ \text{V}$. La temperatura $T$ del filamento può essere ottenuta osservando la variazione lineare della resistività in funzione della temperatura. La resistenza si ottiene monitorando la tensione e la corrente applicate al filamento. Vedere la figura sottostante. La resistività del tungsteno a temperatura ambiente di $270\ ^\circ\text{C}$ è $5.64 \times 10^{-6}\ \Omega/\text{cm}$; il filamento ha una lunghezza di $l = 6.65\ \text{cm}$ e un diametro di $0.018\ \text{cm}$. Il coefficiente termico del tungsteno può essere assunto pari a $0.004\ \text{K}^{-1}$. D'altra parte, l'equazione che descrive l'effetto del potenziale dell'acceleratore tra catodo e anodo per la corrente termoionica è chiamata legge di Child. La densità di corrente raccolta dall'anodo dipende anche dalla geometria tra i due elettrodi; le geometrie più comuni sono quella piana o quella cilindrica. Nel caso di geometria cilindrica, in cui il catodo è collocato al centro del cilindro e l'anodo ha forma cilindrica, si ha:
 
 $$J_C = \frac{4\,\varepsilon_0}{9} \sqrt{\frac{2e}{m}}\, V^{2/3} r_a^{-2} \beta^{-2}$$
 
-Se $J_C$ è la densità di corrente raccolta dall'anodo, $V$ è la differenza di tensione applicata tra i
-la catode e l'anodo, $r_a = 3.23\ \text{cm}$ è il diametro interno del cilindro e $\beta = 103.7 \times 10^{-2}$ è
-il coefficiente che dipende dal rapporto tra i raggi del filamento. Risposta:
-- **A.** Considerando che la tensione e la corrente osservati sui rispettivi contatori del filamento indicano 2,0 V e 1,70 A, si determina la temperatura del filamento.
-- **B.** Per la temperatura del punto (a) determinare la corrente di saturazione che si può ottenere.
-- **C.** Segna il grafico lineare della tensione contro la corrente termionica osservata sui contatori del collettore. Come possiamo verificare se le dipendenze di questi parametri sono corrette?
-- **D.** Come possiamo altrimenti determinare la temperatura del filamento utilizzando i dati ottenuti in questo lavoro?
-E con questo risultato, come possiamo verificare il valore della funzione di lavoro del filamento?
-Figura 5: Problema 6
+Dove $J_C$ è la densità di corrente raccolta dall'anodo, $V$ è la differenza di tensione applicata tra il catodo e l'anodo, $r_a = 3.23\ \text{cm}$ è il diametro interno del cilindro e $\beta = 103.7 \times 10^{-2}$ è il coefficiente che dipende dal rapporto tra i raggi del filamento. Risposta:
+- **A.** Considerando che la tensione e la corrente rilevate sui rispettivi strumenti di misura nel filamento indicano 2,0 V e 1,70 A, determinare la temperatura del filamento.
+- **B.** Per la temperatura dell'articolo (a), determina la corrente di saturazione che puoi ottenere.
+- **C.** Traccia il grafico lineare della tensione in funzione della corrente termoionica osservata sui misuratori del collettore. Come possiamo verificare se le dipendenze di questi parametri sono corrette?
+- **D.** In che altro modo possiamo determinare la temperatura del filamento utilizzando i dati ottenuti in questo lavoro?
+E con questo risultato, come possiamo verificare il valore della funzione lavoro del filamento? Figura 5: Problema 6
 
 
 <!--fig:start-->
 ![[_attachments/BrTST-2018/BrTST-2018_p5_f5.png]]
-*circuito emissione termoncia filamento*
+*circuito di emissione termoionica del filamento*
 <!--fig:end-->
 
 **Topic:** [[Circuits]], [[Modern-Quantum Physics]], [[Electrostatics]]
@@ -439,7 +367,7 @@ Figura 5: Problema 6
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Brazil 2018 — Quesito 7" data-tags="kg/prova,paese/Brazil,comp/Brazil,cluster/Meccanica,object/photon,object/electron,object/battery,object/diffraction-grating"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="Brazil 2018 — Quesito 7" data-tags="kg/prova,paese/Brazil,comp/Brazil,cluster/Meccanica,object/photon,object/electron,object/battery,object/diffraction-grating,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -487,37 +415,22 @@ Figure 6: Problem 7
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 7. In un esperimento di effetto fotoelettrico, una conosciuta radiazione a lunghezza d'onda illumina un elettrodo, chiamato catodo (emittente di elettroni), che ha funzione di lavoro $W_C$ (energia che un elettrone all'interno
-la catode ha bisogno di poter superare l'energia di legame degli elettroni nel materiale). In base a determinate
-Le condizioni dell'onda incidentale, un elettrone (fototelettrone) può essere emesso e avanzare verso il
-Anodo (collettore di elettroni), che ha una funzione di lavoro $W_A$. La funzione di lavoro dell'anodo è
-di dimensioni superiori a quelle del catodo per evitare l'emissione di elettroni secondari e di nuovi fotoelettroni
-(perché ci interessano solo i fotoelettroni emessi dal catodo). Il circuito elettrico di
-L'esperimento è mostrato nel layout di seguito. In questa figura l'elettrometro misura correnti molto basse,
-nell'ordine di $10^{-10}\ \text{A}$. Il multimetro misura la tensione e la corrente corrente applicate ai due elettrodi,
-e un potenzimetro regola la tensione applicata agli elettrodi di una batteria, generalmente $\sim 7\ \text{V}$ continua. Per ottenere radiazioni di lunghezze d'onda conosciute, usiamo una lampada a mercurio (Hg) con una rete di diffrazione
-per ottenere le linee spettrali. Nella tabella seguente elencamo le linee spettrali principali emesse dal vapore di mercurio.
-Si noti che il lato negativo della fonte è collegato all'anodo, al fine di respingere i fotoelettroni
-quando viene applicata una tensione. E che la tensione osservata tra gli elettrodi è diversa da quella osservata tra gli elettrodi
-la tensione applicata agli elettrodi. E che la funzione di lavoro dei due elettrodi deve agire in modo diverso
-per i fotoelettroni. Risposta:
-(a) Qual è il valore più elevato della funzione di lavoro della catode, in modo da produrre emissioni di
-fotoelettroni per tutti i colori dello spettro del mercurio?
-b) Considerando che un fotone h con la massima energia dello spettro ha illuminato il catodo
-e che ha emesso fotoelettroni di una certa energia, scrivete l'equazione che relaziona la tensione
-osservato nel multimetro con gli altri elementi del circuito, come l'incidente di lunghezza d'onda su
-il catodo e qualsiasi tensione fornita dal potenzimetro.
-- **C.** Considerando la voce
-- **B.** di cui sopra, e supponendo di poter regolare la resistenza nel potenzimetro, spiegare e discutere in quali valori di tensione avremo una lettura di massimo, zero e
-corrente minima nell'elettrometro?
-d) Come si può determinare la funzione di lavoro dell'anodo in base ai dati sperimentali ottenuti nei precedenti punti?
-(e) Segnare la curva di corrente contro tensione per uno spettro di emissioni e discutere quali informazioni possiamo ottenere da questa curva.
+Problema 7. In un esperimento sull'effetto fotoelettrico, una radiazione di lunghezza d'onda nota illumina un elettrodo, detto catodo (emettitore di elettroni), che ha funzione di lavoro $W_C$ (energia di cui ha bisogno un elettrone all'interno del catodo per poter vincere l'energia di legame elettronico nel materiale). A seconda di certe condizioni dell'onda incidente, un elettrone (fotoelettrone) può essere emesso e muoversi verso l'anodo (collettore di elettroni), che ha funzione di lavoro $W_A$. La funzione di lavoro dell'anodo è maggiore di quella del catodo per evitare l'emissione di elettroni secondari e di nuovi fotoelettroni (poiché siamo interessati solo ai fotoelettroni emessi dal catodo). Il circuito elettrico dell'esperimento è mostrato nello schema sottostante. In questa figura, l'elettrometro misura correnti molto basse, dell'ordine di $10^{-10}\ \text{A}$. Il multimetro misura la tensione e la tensione continua applicata ai due elettrodi, e un potenziometro regola la tensione applicata agli elettrodi da una batteria, generalmente di $\sim 7\ \text{V}$ continua. Per ottenere radiazioni di lunghezze d'onda note, utilizziamo una lampada a mercurio (Hg) con una reticola di diffrazione per ottenere le righe spettrali. Nel diagramma sottostante elenchiamo le principali righe spettrali emesse dal vapore di mercurio. Si noti che il polo negativo della sorgente è collegato all'anodo, al fine di respingere i fotoelettroni quando viene applicata una tensione. E che la tensione osservata tra gli elettrodi è diversa dalla tensione applicata agli elettrodi. E che la funzione di lavoro dei due elettrodi deve agire in modo diverso sui fotoelettroni. Risposta:
+(a) Quale dovrebbe essere il valore massimo della funzione lavoro del catodo affinché vi sia emissione di
+Fotoelettroni per tutti i colori degli spettri del mercurio?
+(b) Considerando che un fotone h con l'energia più elevata degli spettri ha illuminato il catodo
+E che abbia emesso fotoelettroni di una certa energia, scrivi l'equazione che mette in relazione la tensione osservata nel multimetro con gli altri elementi del circuito, come la lunghezza d'onda incidente sul catodo e qualsiasi tensione fornita dal potenziometro.
+- **C.** Considerando l'elemento
+- **B.** Sopra, e supponendo che tu possa regolare liberamente la resistenza nel potenziometro, spiega e discuti a quali valori di tensione avremo una lettura massima, nulla e
+Corrente minima nell'elettrometro?
+(d) In che modo possiamo determinare la funzione di lavoro dell'anodo in base ai dati sperimentali ottenuti nei punti precedenti?
+(e) Traccia la curva corrente-tensione per uno spettro di emissione e discuti quali tipi di informazioni si possono ricavare da questa curva.
 Figura 6: Problema 7
 
 
 <!--fig:start-->
 ![[_attachments/BrTST-2018/BrTST-2018_p6_f6.png]]
-*effetto circuito fotoelettrico e spettro mercurio *
+*effetto fotoelettrico circuito e spettro mercurio*
 <!--fig:end-->
 
 **Topic:** [[Modern-Quantum Physics]]

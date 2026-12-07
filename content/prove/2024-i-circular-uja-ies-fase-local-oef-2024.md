@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2024 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2024 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,topic/oscillations-e-waves,topic/magnetism,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -176,205 +176,166 @@ Campus Las Lagunillas, s/n. Edificio A3 – Teléfono 953 21 27 82 – 23071- JA
 
 **LOPEZ**
 
-UNIVERSITÀ DI JAÉN
-Dipartimento di Fisica
-José Juan López García
-Dipartimento di Fisica Scuola
-Politecnica Superiore (A3‐036)
-UNIVERSITÀ DI JAÉN
-23071 JAÉN
-Fax: +34 953 21 28 38 jjgarcia@ujaen.es
-A/A Direttore del Dipartimento di Fisica e Chimica
-Jaén 30 gennaio 2024
+UNIVERSITÀ DI JAÉN Dipartimento di Fisica José Juan López García Dipartimento di Fisica Scuola Politecnica Superiore (A3-036) UNIVERSITÀ DI JAÉN 23071 JAÉN Fax: +34 953 21 28 38 jjgarcia@ujaen.es Alla cortese attenzione del Responsabile del Dipartimento di Fisica e Chimica Jaén 30 gennaio 2024 Caro amico e collega: Ti scrivo in questo periodo, come negli anni precedenti, per chiederti di nuovo lo sforzo e la collaborazione necessari a partecipare, insieme ai tuoi studenti, all'Olimpiade di Fisica. Ti invio inoltre la 1ª circolare della RSEF, con informazioni sui termini e sulle diverse Fasi. Il numero di studenti assegnati al nostro distretto per accedere alla Fase nazionale è di due studenti. La data di svolgimento della fase locale presso la nostra Università sarà il prossimo 23 febbraio, venerdì, dalle ore 17.00 alle ore 20.00. La prova si svolgerà nell'aula 1 dell'edificio B4 del Campus de las Lagunillas dell'Università di Jaén. Il programma d'esame per la prova corrisponderà ai moduli di Gravitazione, Vibrazioni e Onde, ed Elettromagnetismo. È inoltre importante ripassare i contenuti del 1° anno del Bachillerato relativi alla Cinematica, alla Dinamica e al Lavoro ed Energia, sia sotto l'aspetto teorico sia per quanto riguarda l'applicazione ai problemi. Nella sessione d'esame sarà proposto anche un esercizio in cui, partendo dalla rappresentazione grafica dei dati, si dovranno ottenere alcuni risultati e errori, cercando in qualche modo di confrontarsi con la prova sperimentale prevista nella Fase Nazionale (nel nostro caso l'esperimento non sarà eseguito; verranno forniti solo i dati). In ALLEGATO è riportato l'esercizio di una sessione precedente. Intendo avere pronti i risultati e la classifica con le medaglie nei giorni successivi allo svolgimento della prova, al fine di avere il tempo di ripassare, insieme agli studenti selezionati — in date che concorderemo già con voi —, alcuni aspetti della prova sperimentale che possano aiutare ad affrontare la parte pratica della Fase Nazionale. Come ci indica la circolare inviata dalla RSEF, la Fase Nazionale si svolgerà a Granada, con l'Università di Granada in qualità di ospitante. La data prevista è dal 4 al 7 aprile 2024. A questo proposito, ti chiederei di discutere con i tuoi studenti che parteciperanno del loro impegno, per quanto possibile, a portare avanti il percorso fino in fondo, almeno fino alla Fase Nazionale. Tutte le informazioni relative all'Olimpiade (delibere ufficiali, circolari, norme statutarie, programmi d'esame, ecc.) sono disponibili sul sito web della RSEF (https://rsef.es/olimpiada-espanola-de-fisica). Le informazioni relative alla Fase Locale di Jaén si trovano qui: https://www.ujaen.es/estudios/acceso-y-matricula/de-interes-para-centros-de-educacionsecundaria/olimpiadas https://www.ujaen.es/departamentos/fisica/ponencia-de-fisica Ti ricordo che gli alunni partecipanti dovranno presentarsi muniti di D.N.I. nonché dell'originale della scheda di iscrizione. Come materiale di supporto potranno utilizzare soltanto una calcolatrice non programmabile; durante l'esame è vietato l'uso di qualsiasi dispositivo elettronico. Le iscrizioni si effettueranno compilando il modulo al link https://forms.gle/GGMNZA76dhyRDrCfA e la scheda allegata, e inviando quest'ultima per e-mail a jjgarcia@ujaen.es, indicando nell'oggetto "PARTECIPAZIONE OLIMPIADE DI FISICA". Il termine per l'iscrizione sarà dal 1° febbraio al 15 febbraio. Nell'auspicio di poter contare sulla tua partecipazione, ti saluta distintamente
 
-Caro amico e collega:
+Firmato: José Juan López García, Dipartimento di Fisica dell'Università di Jaén
 
-Ti scrivo in queste date, come negli anni precedenti, per chiederti nuovamente il tuo impegno e collaborazione affinché i tuoi studenti partecipino alla Olimpiade di Fisica. Ti invio anche la I circolare della RSEF con informazioni sui termini e sulle diverse Fasi. Il numero di studenti assegnati al nostro distretto per passare alla Fase nazionale è di due studenti.
+Campus Las Lagunillas, s/n. Edificio A3 – Telefono 953 21 27 82 –23071- JAÉN LOPEZ GARCIA JOSE JUAN - 26011533M Firmato digitalmente da LOPEZ GARCIA JOSE JUAN - 26011533M Data: 2024.01.30 11:34:19 +01'00'
 
-La data della celebrazione della fase locale sarà presso la nostra Università il prossimo 23 febbraio, venerdì, nell'orario dalle 17.00 alle 20.00. La prova si svolgerà nell'aula 1 del palazzo B4 del Campus delle Lagunillas dell'Università di Jaén.
+XXXIV Olimpiade Nazionale di Fisica, Fase Locale di Jaén
 
-Il programma per la prova sarà quello relativo ai blocchi di Gravitazione, Vibrazioni e Onde e
-Elettromagnetismo. È inoltre importante rivedere i contenuti del primo anno del liceo relativi alla Cinematica, Dinamica e Lavoro ed Energia, sia dal punto di vista teorico che applicativo in problemi. Nella convocazione sarà inoltre incluso un esercizio in cui, a partire dalla rappresentazione grafica di dati, dovranno essere ricavati alcuni risultati e errori, cercando in qualche modo di affrontare l'aspetto sperimentale presente nella Fase Nazionale (in questo caso non verrà effettuato alcun esperimento; saranno forniti solo i dati). Si allega come ALLEGATO l'esercizio di una convocazione precedente.
-
-È mia intenzione avere i risultati e la classifica con medaglie elaborate nei giorni successivi allo svolgimento della prova, al fine di disporre del tempo necessario per rivedere con gli studenti selezionati – in date che concorderemo con voi – alcuni aspetti dell'esercizio sperimentale che possano essere d'aiuto per affrontare la parte pratica della Fase Nazionale.
-Come ci viene indicato nella circolare inviata dalla RSEF, la Fase Nazionale si svolgerà a Granada, con l'Università di Granada come ospite. La data prevista è dal 4 al 7 aprile 2024. Ti preghiamo, in tal senso, di comunicare ai tuoi studenti che parteciperanno il loro impegno, nella misura del possibile, per raggiungere almeno la fine del processo, ossia la Fase Nazionale. Tutte le informazioni relative all'Olimpiade (risoluzioni ufficiali, circolari, norme statutarie, programmi, ecc.) sono disponibili sul sito web della RSEF (https://rsef.es/olimpiada-espanola-de-fisica). L'informazione relativa alla Fase Locale di Jaén si trova in: https://www.ujaen.es/estudios/acceso-y-matricula/de-interes-para-centros-de-educacionsecundaria/olimpiadas https://www.ujaen.es/departamentos/fisica/ponencia-de-fisica).
-
-Ti ricordo che gli studenti partecipanti dovranno presentarsi muniti di documento d’identità e del modulo originale di iscrizione. A supporto della prova potranno utilizzare soltanto una calcolatrice non programmabile, essendo proibito durante l’esame l’uso di qualsiasi dispositivo elettronico.
-
-Le iscrizioni dovranno essere effettuate compilando il modulo con link https://forms.gle/GGMNZA76dhyRDrCfA e la scheda allegata, inviando infine questa ultima tramite posta elettronica a jjgarcia@ujaen.es, indicando nell’oggetto "PARTICIPAZIONE OLIMPIADE DI FISICA". Il termine per le iscrizioni sarà dal 1° febbraio al 15 febbraio.
-
-Nella speranza di contare sulla tua partecipazione, ti saluta cordialmente
-
-Firma: José Juan López García
-Dipartimento di Fisica dell'Università di Jaén
-
- Campus Las Lagunillas, s/n. Edificio A3 – Telefono 953 21 27 82 – 23071- JAÉN
-LOPEZ GARCIA JOSE JUAN - 26011533M
-Firmato digitalmente da LOPEZ GARCIA JOSE JUAN - 26011533M
-Data: 2024.01.30 11:34:19 +01'00'
-
-XXXIV OLIMPIADA NAZIONALE DI FISICA, FASE LOCALE JAÉN
-
-(Invia questa copia a: jjgarcia@ujaen.es, e conserva l'originale firmato durante la prova)
+(Inviare questa copia a: jjgarcia@ujaen.es, e conservare l'originale firmato durante la prova)
 
 DATI PERSONALI
 
-Cognome 1o
+Cognome 1°
 
-Cognome 2o
+Cognome 2°
 
 Nome
 
-Codice Fiscale (N.I.F.)
+N.I.F.
 
 Luogo di nascita
 
 Data
 
-DOMICILIO Via / Piazza
-Numero
+INDIRIZZO Via / Piazza N.
 
-Comune
+Popolazione
 
-CAP
+Codice postale
 
 Telefoni
 
 e-mail
 
-DATI DEL RAPPRESENTANTE LEGALE (MADRE E/O PADRE O TUTORE)
+DATI DEL RESPONSABILE (MADRE E/O PADRE O TUTORE LEGALE)
 
-Cognome e nome
+Cognomi e Nome
 
 Via / Piazza
 
-Numero
+No
 
-Comune
+Popolazione
 
-CAP
+Codice postale
 
 Telefoni
 
-Firma del rappresentante autorizzandolo a partecipare
+Firma del responsabile che la autorizza a partecipare
 
-DATI SCOLASTICI: ISTITUTO IN CUI L'ALUNNO FREQUENTA IL BACCHERELATO O LA FORMAZIONE PROFESSIONALE
+DATI ACCADEMICI: CENTRO IN CUI SI SEGUE IL LICEO O LA FORMAZIONE PROFESSIONALE
 
-Nome dell'Istituto
-Via / Piazza
-Comune
-CAP
+Nome del Centro Via / Piazza Località Codice Postale
 
 Telefoni e-mail
 
-Direttore dell'Istituto (cognome e nome)
+Direttore/Direttrice del Centro (cognome e nome
 
-PROFESSORE DI FISICA DELL'ALUNNO
+PROFESSORE DI FISICA DELLO STUDENTE
 
-Cognome e nome
+Cognomi e nome
 
-Carica o funzione svolta nell'Istituto
+Incarico o funzione che ricopre presso il Centro
 
 Telefono di contatto_________________________________ e-mail
 
-Jaén, il ___ del 2023
+Jaén, [giorno] [mese] 2023
 
-Firma dell'alunno/a:.
+Firma dello studente/la studentessa:.
 
-Timbro dell'Istituto
+Timbro del Centro
 
 Campus Las Lagunillas, s/n. Edificio A3 – Telefono 953 21 27 82 – 23071- JAÉN
+
+**Topic:** [[Oscillations & Waves]], [[Magnetism]], [[Gravitation]]
+**Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Wave Equation (metodo)|Wave Equation]], [[Superposition Principle (metodo)|Superposition Principle]], [[Ampère's Law (metodo)|Ampère's Law]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1yXS7FHgEA0DNIaP0H9XUAjD7ufogXOLj/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
 **LOPEZ**
 
-UNIVERSITY OF JAÉN
-Department of Physics
-José Juan López García
-Department of Physics, School
-Superior Polytechnic (A3‐036)
-UNIVERSITY OF JAÉN
-23071 JAÉN
-Fax: +34 953 21 28 38 jjgarcia@ujaen.es
+University of Jaén, Department of Physics, José Juan López García, Department of Physics, Higher Polytechnic School (A3-036), University of Jaén, 23071 Jaén, Fax: +34 953 21 28 38, jjgarcia@ujaen.es, To the Head of the Department of Physics and Chemistry, Jaén, 30 January 2024, Dear friend and colleague: At this time, as in previous years, I am writing to you to once again ask for your effort and collaboration in helping your students take part in the Physics Olympiad. I am also sending you the 1st Circular from the RSEF, which contains information on deadlines and the different phases. The number of students assigned to our district for progression to the National Phase is two. The local phase will be held at our University next Friday, 23 February, from 5:00 p.m. to 8:00 p.m. The test will take place in Room 1 of Building B4 on the Las Lagunillas Campus of the University of Jaén. The syllabus for the test will cover the topics in the Gravitation, Vibrations and Waves, and Electromagnetism sections. It is also important to review the contents of the first year of Bachillerato relating to Kinematics, Dynamics, and Work and Energy, both in theoretical terms and in terms of their application to problems. The examination will also include an exercise in which, starting from a graphical representation of data, participants must obtain certain results and errors, in an attempt—in some way—to grapple with the experimental test that will be set in the National Phase (in our case, the experiment will not be carried out; only the data will be provided). Attached as an ANNEX is the exercise from a previous examination session. My intention is to have the results and the classification medal standings prepared in the days following the test, so as to have time to review, with the selected students—on dates that we will already agree with you—certain aspects of the experimental test that may help them tackle the practical part of the National Phase. As indicated in the circular sent by the RSEF, the National Phase will be held in Granada, with the University of Granada as host. The planned dates are 4–7 April 2024. In this regard, I would ask you to discuss with your students who are going to take part their commitment, as far as possible, to see the process through to the end—at least to the National Phase. All information relating to the Olympiad (official resolutions, circulars, statutory regulations, syllabi, etc.) can be found on the RSEF website (https://rsef.es/olimpiada-espanola-de-fisica). Information relating to the Local Phase in Jaén can be found at: https://www.ujaen.es/estudios/acceso-y-matricula/de-interes-para-centros-de-educacionsecundaria/olimpiadas https://www.ujaen.es/departamentos/fisica/ponencia-de-fisica I remind you that participating students must attend bearing their D.N.I. as well as the original of the registration form. As supplementary material, they may use only a non-programmable calculator; the use of any electronic device during the exam is prohibited. Registration shall be carried out by completing the form at the link https://forms.gle/GGMNZA76dhyRDrCfA and the attached form, and by sending the latter by email to jjgarcia@ujaen.es, indicating "PARTICIPATION IN THE PHYSICS OLYMPIAD" in the subject line. The registration period will run from 1 February to 15 February. Looking forward to your participation, I remain, with kind regards,
 
-To: Head of the Department of Physics and Chemistry
-Jaén, January 30, 2024
+Signed: José Juan López García, Department of Physics, University of Jaén
 
-Dear friend and colleague:
+Campus Las Lagunillas, s/n. Building A3 – Telephone 953 21 27 82 – 23071- JAÉN LOPEZ GARCIA JOSE JUAN - 26011533M Digitally signed by LOPEZ GARCIA JOSE JUAN - 26011533M Date: 2024.01.30 11:34:19 +01'00'
 
-I am writing to you at this time, as in previous years, to kindly request your continued effort and collaboration in involving your students in the Physics Olympiad. I am also sending you the first circular from RSEF with information regarding deadlines and the different phases. The number of students assigned to our district for advancement to the National Phase is two students.
+XXXIV National Physics Olympiad, Jaén Local Stage
 
-The local phase will be held at our University on Friday, February 23, from 5:00 p.m. to 8:00 p.m. The examination will take place in classroom 1 of building B4 on the Lagunillas Campus of the University of Jaén.
+(Send this copy to: jjgarcia@ujaen.es, and keep the signed original during the test)
 
-The syllabus for the exam will correspond to the topics in Gravitation, Vibrations and Waves and
-Electromagnetism. It is also important to review the first-year Bachillerato topics on Kinematics, Dynamics, and Work and Energy, both from a theoretical standpoint and in terms of problem-solving applications. The examination will also include an exercise in which students must derive certain results and errors from a graphical representation of data, attempting to simulate the experimental component featured in the National Phase (in our case, no actual experiment will be performed; only data will be provided). An exercise from a previous examination is attached as an ANEXO.
+PERSONAL DATA
 
-It is my intention to have the results and medal ranking compiled in the days following the exam, so as to allow sufficient time for reviewing with the selected students—on dates we will confirm with you—certain aspects of the experimental test that may help them prepare for the practical portion of the National Phase.
-As indicated in the circular sent by RSEF, the National Phase will be held in Granada, hosted by the University of Granada. The scheduled dates are April 4 to 7, 2024. I kindly ask you to discuss with your students who will participate the importance of committing, as much as possible, to go through the entire process, at least up to the National Phase. All information regarding the Olympiad (official resolutions, circulars, statutes, syllabi, etc.) can be found on the RSEF website (https://rsef.es/olimpiada-espanola-de-fisica).). Information regarding the Jaén Local Phase is available at: https://www.ujaen.es/estudios/acceso-y-matricula/de-interes-para-centros-de-educacionsecundaria/olimpiadas https://www.ujaen.es/departamentos/fisica/ponencia-de-fisica
+Surname 1st
 
-I remind you that participating students must attend with their D.N.I. and the original copy of the registration form. As supporting materials, only non-programmable calculators will be allowed; the use of any electronic device during the exam is strictly prohibited.
+Surname 2nd
 
-Registrations must be completed by filling out the form with link https://forms.gle/GGMNZA76dhyRDrCfA and the attached registration sheet, then sending this final document by email to jjgarcia@ujaen.es, with the subject line: PARTICIPACIÓN OLIMPIADA DE FÍSICA. The registration period will run from February 1 to February 15.
-
-Looking forward to your participation, I remain sincerely yours,
-
-Fdo: José Juan López García
-Department of Physics, University of Jaén
-
- Campus Las Lagunillas, s/n. Building A3 – Phone: +34 953 21 27 82 – 23071- JAÉN
-LOPEZ GARCIA JOSE JUAN - 26011533M
-Digitally signed by LOPEZ GARCIA JOSE JUAN - 26011533M
-Date: 2024.01.30 11:34:19 +01'00'
-
-XXXIV NATIONAL PHYSICS OLYMPIAD, LOCAL PHASE JAÉN
-
-(Return this copy to: jjgarcia@ujaen.es, and keep the original signed document during the exam)
-
-PERSONAL INFORMATION
-
-First Surname
-Second Surname
 Name
-N.I.F. (National Identity Number)
-Place of Birth
+
+N.I.F.
+
+Place of birth
+
 Date
 
-HOME ADDRESS
-Street / Square
-Number
-Town
+Residence Street / Square No.
+
+Population
+
 Postal Code
-Phone Numbers
+
+Telephones
+
 e-mail
 
-PARENT OR LEGAL GUARDIAN INFORMATION (MOTHER AND/OR FATHER OR TUTOR)
+RESPONSIBLE PERSON'S DETAILS (MOTHER AND/OR FATHER OR LEGAL GUARDIAN)
 
-Last Names and First Name
+Surnames and Given Name
+
 Street / Square
-Number
-Town
+
+No
+
+Population
+
 Postal Code
-Phone Numbers
-Signature of guardian authorizing participation
 
-ACADEMIC INFORMATION: HIGH SCHOOL OR PROFESSIONAL TRAINING INSTITUTION ENROLLED
+Telephones
 
-Institution Name
-Street / Square
-Town
-Postal Code
-Phone Numbers and e-mail
+Signature of the responsible person authorizing your participation
 
-Head of Institution (last names and first name)
+Academic Information: Institution Where the Student Is Pursuing the Baccalaureate or Vocational Training
 
-STUDENT'S PHYSICS TEACHER
+Center Name Street / Square Locality Postal Code
 
-Last Names and First Name
-Position or Role at Institution
-Contact Phone ______________________________________ e-mail
+Telephones Email
 
-Jaén, ___ of 2023
+Director/Directress of the Centre (surname(s) and given name
 
-Student's Signature:
-Institution Seal
+THE STUDENT'S PHYSICS TEACHER
+
+Surnames and given name
+
+Position or Role Held at the Center
+
+Contact phone number_________________________________ e-mail
+
+Jaén, ___ ___ 2023
+
+Student's signature:
+
+Center Seal
+
+Campus Las Lagunillas, s/n. Building A3 – Telephone 953 21 27 82 – 23071- JAÉN
+
+**Topic:** [[Oscillations & Waves]], [[Magnetism]], [[Gravitation]]
+**Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Wave Equation (metodo)|Wave Equation]], [[Superposition Principle (metodo)|Superposition Principle]], [[Ampère's Law (metodo)|Ampère's Law]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1yXS7FHgEA0DNIaP0H9XUAjD7ufogXOLj/view)

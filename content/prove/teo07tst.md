@@ -38,20 +38,24 @@ $g = 9.81 \text{ m s}^{-2}$, $m_1 = 5 \text{ kg}$, $m_2 = 3 \text{ kg}$, $\theta
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PROBLEM no. 1 – Equilibria.** (100 Points)
+**PROBLEM No. 1 – Balancing Acts.** (100 Points)
 
-The block of mass $m_2$ in the figure rests on a horizontal plane and is in contact with a block of mass $m_1$, placed against a vertical plane and not in contact with the horizontal plane. The contact between the two blocks occurs along a plane orthogonal to the plane of the figure and forming an angle $\theta$ with the horizontal plane. A force $\vec{F}$, horizontal and directed as shown in the figure, is applied to the block of mass $m_2$.
+The block of mass $m_2$ in the figure rests on a horizontal plane and is in contact with a block of mass $m_1$, which is placed against a vertical plane and is not in contact with the horizontal plane. The contact between the two blocks occurs along a plane orthogonal to the plane of the figure and forming an angle $\theta$ with the horizontal plane. A horizontal force $\vec{F}$, directed as shown in the figure, is applied to the block of mass $m_2$.
 
-1. Assuming there is no friction, draw a diagram showing all the forces acting on each of the two blocks.
+1. Assuming there is no friction, draw a diagram of all the forces acting on each of the two blocks.
 2. What is the magnitude of the force $\vec{F}$ required for the system to remain in equilibrium?
-3. If at a certain instant ($t = 0$) the magnitude of the force $\vec{F}$ is doubled compared to the value calculated in point 2, what is the acceleration with which the block of mass $m_1$ moves upward?
-4. What is, as a function of time, the mechanical power that must be applied to the block of mass $m_2$ in order for the value of $F$ calculated in point 3 to remain constant over time?
-5. If instead there is friction on the horizontal plane and on the vertical plane (with the same coefficient of static friction $\mu$), while the inclined surface remains free of friction, what is the minimum value of $F$ for equilibrium?
+3. If at a certain instant ($t = 0$) the magnitude of the force $\vec{F}$ is doubled relative to the value calculated in point 2, what is the acceleration with which the block of mass $m_1$ moves upward?
+4. What is the mechanical power, as a function of time, that must be applied to the block of mass $m_2$ so that the value of $F$ calculated in point 3 remains constant over time?
+5. If, on the other hand, there is friction on both the horizontal and the vertical plane (with the same coefficient of static friction $\mu$), while the inclined surface remains frictionless, what is the minimum value of $F$ required for equilibrium?
 
-For numerical calculations use the following values:
-$g = 9.81 \text{ m s}^{-2}$, $m_1 = 5 \text{ kg}$, $m_2 = 3 \text{ kg}$, $\theta = 30^\circ$, $\mu = 0.2$.
+For numerical calculations, use the following values: $g = 9.81 \text{ m s}^{-2}$, $m_1 = 5 \text{ kg}$, $m_2 = 3 \text{ kg}$, $\theta = 30^\circ$, $\mu = 0.2$.
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1hoy21j3GWYFtnpzCdep8Bq7x5OUwIC4d/view)
+**Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Block (object)|Block]], [[Inclined Plane (object)|Inclined Plane]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/14d9r6SFJ0fktSQ1pDGVfnswDkoEqYJ2v/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1hoy21j3GWYFtnpzCdep8Bq7x5OUwIC4d/view)
 
 
 
@@ -95,6 +99,10 @@ After having reopened the switch, the energy $U = 0.040 \ \mu\text{J}$ dissipate
 2. Use this information to determine the last unknown element of the circuit.
 3. Is it possible that, at the moment of reopening the switch, a voltage greater than the e.m.f. of the generator inserted in the circuit may appear across the inductance? Justify your answer adequately.
 
+**Topic:** [[Circuits]], [[Electromagnetic Induction]]
+**Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Resistor (object)|Resistor]], [[Inductor (object)|Inductor]], [[Battery (object)|Battery]], [[Switch (object)|Switch]]
 **Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1hoy21j3GWYFtnpzCdep8Bq7x5OUwIC4d/view)
 
 
@@ -151,42 +159,47 @@ Il calcolo della temperatura dell'appartamento è più corretto se si divide l'i
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PROBLEM no. 3 – It's so hot this summer!** (100 Points)
+**PROBLEM No. 3 – What Heat This Summer!** (100 Points)
 
-In this problem we wish to discuss the cooling of an apartment using an air conditioner, solely in order to gain an understanding of the phenomena involved and to estimate the relevant quantities.
+In this problem, we want to discuss the cooling of an apartment by means of an air conditioner, solely for the purpose of getting a sense of the phenomena and estimating the quantities involved.
 
-To carry this out in a simple way, rather drastic simplifications and approximations must be introduced: we shall assume that the entire apartment is at the same temperature at every instant, that heat exchange occurs only by conduction, and that for evaluating thermal exchange processes between the apartment and the external environment, only estimates of the system's heat capacity and of the wall conductances may be used.
+To do this simply, one must introduce rather drastic simplifications and approximations: we will assume that at any given moment the entire apartment is at the same temperature, that heat exchange occurs solely by conduction, and that, in order to assess the heat-exchange processes between the apartment and the external environment, only estimates of the system's heat capacity and of the thermal conductance of the walls can be used.
 
-On a summer day, an apartment is cooled using an air conditioner which we shall treat as a heat engine operated in reverse (refrigerator). The air conditioner transfers an amount of heat equal to a fraction $\alpha$ of the amount of heat transferred by a Carnot machine operating in reverse between the same temperatures.
+On a summer day, an apartment is cooled by an air conditioner that we will treat as a heat engine operating in reverse (a refrigerator). The air conditioner transfers a quantity of heat equal to a fraction $\alpha$ of the quantity of heat transferred by a Carnot engine operating in reverse between the same temperatures.
 
-1. Referring to the quantities whose values are reported below, determine an expression for the incoming heat flux $\Phi_{\text{in}}$ and for the outgoing heat flux $\Phi_{\text{out}}$ from the apartment as a function of $K$, $C$, $T_e$, $P$, $\alpha$, and the instantaneous temperature $T$ of the apartment.
+1. With reference to the quantities whose values are given below, determine an expression for the incoming heat flow $\Phi_{\text{in}}$ and for the outgoing heat flow $\Phi_{\text{out}}$ from the apartment as a function of $K$, $C$, $T_e$, $P$, $\alpha$ and the instantaneous temperature $T$ of the apartment.
 
-2. If the air conditioner is left running continuously until a stationary steady state is reached, what will be the apartment's temperature?
+2. If the air conditioner is left running continuously until a steady-state condition is reached, what will the temperature in the apartment be?
 
-At a certain instant (let $t = 0$), when the internal temperature of the apartment is $T_0 = 18^\circ$C, the air conditioner is switched off and the apartment begins to heat up. We ask what its temperature will be after one hour.
+At a certain instant (let it be $t = 0$), when the internal temperature of the apartment is $T_0 = 18^\circ$°C, the air conditioner is turned off and the apartment begins to warm up. The question is what its temperature will be after one hour.
 
-An approximate way of proceeding is to use the previously found expression for the heat flux outward to compute successive temperature increments $\Delta T = T(t + \Delta t) - T(t)$, starting from $T(0) = T_0$, assuming finite increments and constant time intervals $\Delta t = 15$ min each.
+An approximate way to proceed is to use the previously found expression for the heat flux outward to calculate the subsequent temperature increments $\Delta T = T(t + \Delta t) - T(t)$, starting from $T(0) = T_0$, assuming finite and constant time increments of $\Delta t = 15$ min each.
 
-3. Calculate the apartment's temperature after one hour has passed.
+3. Calculate the temperature in the apartment after one hour has elapsed.
 
-4. Show in general that, if the time increments $\Delta t$ are constant (so that $t_k = k \, \Delta t$), the sequence of differences $F_k = T_e - T(t_k)$ forms a geometric progression.
+4. Show in general that, if the time increments $\Delta t$ are constant (so that $t_k = k \, \Delta t$), the sequence of differences $F_k = T_e - T(t_k)$ is a geometric progression.
 
-A more accurate calculation of the apartment's temperature is obtained by dividing the total time interval $[0, t]$ (for example, one hour) into $n$ intervals of equal width ($([0, t_1], [t_1, t_2], \ldots, [t_{n-1}, t])$, with $\Delta t = t/n$), and then taking the limit as $n \to \infty$.
+The calculation of the apartment's temperature is more accurate if the total time interval $[0, t]$ (for example, one hour) is divided into $n$ time intervals $([0, t_1], [t_1, t_2], \ldots, [t_{n-1}, t])$ of equal length ($\Delta t = t/n$), and then $n$ is made to tend to infinity.
 
-5. Find, in this way, the function $F(t) = T_e - T(t)$.
+5. Find the function $F(t) = T_e - T(t)$ in this way.
 
-6. Calculate the time constant of the process and the apartment's temperature after one hour.
+6. Calculate the time constant of the process and the temperature in the apartment after one hour.
 
 **Data for solving the problem:**
 
 | Quantity | Value |
 | :--- | :--- |
-| Overall thermal conductance of the apartment walls | $K = 700 \text{ W K}^{-1}$ |
-| Overall thermal capacity of the apartment | $C = 2600 \text{ kJ K}^{-1}$ |
-| External temperature | $T_e = 32^\circ$C |
+| Total thermal conductance of the apartment walls | $K = 700 \text{ W K}^{-1}$ |
+| Total heat capacity of the apartment | $C = 2600 \text{ kJ K}^{-1}$ |
+| Outdoor temperature | $T_e = 32^\circ$C |
 | Electrical power consumed by the air conditioner | $P = 900 \text{ W}$ |
-| Efficiency of the actual air conditioner, relative to that of an ideal refrigerator operating between the same temperatures | $\alpha = 65\%$ |
+| Real air conditioner efficiency relative to that of an ideal refrigerator operating between the same temperatures | $\alpha = 65\%$ |
 
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Differential Equations (metodo)|Differential Equations]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Heat Engine (object)|Heat Engine]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/14d9r6SFJ0fktSQ1pDGVfnswDkoEqYJ2v/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1hoy21j3GWYFtnpzCdep8Bq7x5OUwIC4d/view)
 
 
@@ -244,41 +257,39 @@ e-mail: olifis@libero.it
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PROBLEM no. 4 – A flight measurement.** (50 Points)
+**PROBLEM No. 4 – A Quick Measurement.** (50 Points)
 
-In nuclear physics, ionization chambers are still used today to detect the passage of energetic charged particles by means of the ionization they produce in the gas contained within the detector. Essentially, an ionization chamber consists of a parallel-plate capacitor with a potential difference $V_c = V_0$ established between the plates, filled with an appropriate gas. An energetic charged particle passing through the chamber ionizes the gas molecules, producing electron-ion pairs that, due to the presence of the electric field, begin to drift toward opposite plates (without causing further ionization).
+In nuclear physics, detectors known as ionization chambers are still used today; these are capable of detecting the passage of energetic charged particles by means of the ionization that the particles produce in the gas contained within the detector. Essentially, an ionization chamber consists of a capacitor with flat, parallel plates between which a potential difference of $V_c = V_0$ is established, and the chamber is filled with a suitable gas. An energetic charged particle passing through the chamber ionizes the gas molecules, producing pairs of electrons and positive ions which, owing to the presence of the electric field, begin to migrate toward the opposite plates (without producing further ionization).
 
-Due to continuous collisions with gas molecules, the average velocity of electrons and ions can be considered constant and is known as drift velocity. However, keep in mind that due to the very different masses, the electron drift velocity $v_e$ is much greater than the ion drift velocity $v_i$. Due to the charges "produced" by the passage of the ionizing particle, the voltage between the plates $V$ decreases. The signal collected by the detector is the time-varying voltage $V$, defined as:
+Due to continuous collisions with gas molecules, the velocity of electrons and ions can be regarded—on average—as constant and is called the drift velocity. Note, however, that because their masses differ greatly, the drift velocity of electrons, $v_e$, is much greater than that of ions, $v_i$. Because of the charges “generated” by the passage of the ionizing particle, the voltage between the electrodes, $V$, decreases. The signal collected by the detector is the voltage $V$, which varies with time and is defined as:
 
-$$
-V(t) = V_0 - V_c(t)
-$$
+$$ V(t) = V_0 - V_c(t) $$
 
-For the purposes of this exercise, we may consider the ionization chamber as an isolated capacitor (although in reality it will obviously be connected to a circuit that collects the signal, records it, and restores the initial voltage $V_0$).
+For the purposes of this exercise, we can regard the ionization chamber as an isolated capacitor (although in reality, of course, it will be connected to a circuit whose job is precisely to extract the signal, record it, and restore the initial voltage $V_0$).
 
-Assume that at time $t = 0$, a particle passing through the detector produces ionization, moving parallel to the plates at a distance $x$ from the positive plate. The time required for the particle to traverse the detector is much smaller than all other times involved and can be neglected.
+Suppose that, at time $t = 0$, an ionizing particle moving parallel to the electrodes, at a distance $x$ from the positive electrode, passes through the detector. The time it takes the particle to traverse the detector is much smaller than the other times involved and can be neglected.
 
 1. Express the work done by the electric force on an electron (or on an ion) as a function of time.
 
-2. Express the potential $V(t)$ as a function of the number $N$ of electron-ion pairs produced, the distance $d$ between the plates, the capacitance $C$ of the capacitor, and the drift velocities of electrons and ions (as well as the elementary charge $e$).
+2. Express the potential $V(t)$ as a function of the number $N$ of electron-ion pairs produced, the distance $d$ between the plates, the capacitance $C$ of the capacitor, and the drift velocities of the electrons and ions (as well as the elementary charge, $e$).
 
-Hint: use energy considerations. Keep in mind that the signal is much smaller than $V_0$, which allows for certain approximations.
+Suggestion: make use of energy considerations. Note that the signal is much smaller than $V_0$, and this allows some approximations to be made.
 
-3. Since the drift velocities are very different, electrons almost always reach the anode before ions reach the cathode; assume this to be true in this case as well. Let $t_e$ denote the time at which electrons arrive and $t_i$ the later time at which ions arrive. Find the behavior of the signal, $V(t)$, between $t_e$ and $t_i$, as a function of $N$, $d$, $C$, $v_i$, and $x$.
+3. Since the drift velocities are very different, almost always the electrons reach the anode before the ions reach the cathode; let us therefore assume that this also happens in this case. Let $t_e$ be the instant at which the electrons arrive, and $t_i$ the next instant at which the ions arrive. Determine the behavior of the signal $V(t)$ between $t_e$ and $t_i$ as a function of $N$, $d$, $C$, $v_i$, and $x$.
 
 4. Find the value of $V$ after $t_i$.
 
-Note: this result can be reached even without solving the previous points.
+Note: This result can also be reached without solving the previous points.
 
 5. Draw a qualitative graph of the behavior of $V(t)$.
 
 Material produced by the group
 
-*(figure in the original PDF)*  
-Secretariat of the Italian Physics Olympiad  
-at Liceo Scientifico “U. Morin”  
-VENEZIA MESTRE  
-fax: 041.584.1272  
-e-mail: olifis@libero.it
+*(appears in the original PDF)* Secretariat of the Italian Physics Olympiads at the "U. Morin" Scientific Lyceum, VENEZIA MESTRE, fax: 041.584.1272, e-mail: olifis@libero.it
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1hoy21j3GWYFtnpzCdep8Bq7x5OUwIC4d/view)
+**Topic:** [[Electrostatics]], [[Nuclear & Particle Physics]]
+**Metodi:** [[Electric Potential Method (metodo)|Electric Potential Method]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Capacitor (object)|Capacitor]], [[Gas (object)|Gas]], [[Electron (object)|Electron]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/14d9r6SFJ0fktSQ1pDGVfnswDkoEqYJ2v/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1hoy21j3GWYFtnpzCdep8Bq7x5OUwIC4d/view)

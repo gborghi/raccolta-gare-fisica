@@ -55,32 +55,32 @@ $$[4.0\ \text{punti}]$$
 
 <div class="qlang-split" data-lang="en"></div>
 
-Part A. Neutrin mass and neutron decay
+### Part A — Neutrino Mass and Neutron Decay
 
-Un neutrone libero di massa $m_n$, in quiete nel riferimento del laboratorio, decade in tre particelle praticamente non interagenti: da un lato un protone e un antineutrino, e dall'altro un elettrone. The resting mass of the proton is $m_p$, that of the antineutrine $m_\nu$ is assumed to be non-zero but much smaller than that of the electron $m_e$. The speed of light in vacuum shall be indicated by $c$. The measured values of resting masses are:
+A free neutron of mass $m_n$, at rest in the laboratory frame, decays into three practically non-interacting particles: on one side, a proton and an antineutrino, and on the other, an electron. The rest mass of the proton is $m_p$, and that of the antineutrino, $m_\nu$, is assumed to be non-zero but much smaller than that of the electron, $m_e$. Let $c$ denote the speed of light in a vacuum. The measured values of the rest masses are:
 
 $$m_n = 939.56563\ \text{MeV}/c^2, \quad m_p = 938.27231\ \text{MeV}/c^2, \quad m_e = 0.5109907\ \text{MeV}/c^2$$
 
-The following all the energies and speeds mentioned are referred to in the laboratory reference. Whether $E$ the total electron energy that emerges from decay.
+In what follows, all energies and velocities mentioned are referenced to the laboratory frame. Let $E$ be the total energy of the electron emerging from the decay.
 
-**(a)** Trova il massimo valore possibile $E_{\max}$ di $E$ e la velocità $v_m$ dell'antineutrino quando $E = E_{\max}$. Both answers must be given in terms of the particle rest masses and the speed of light. Knowing that $m_\nu < 7.3\ \text{eV}/c^2$, you find $E_{\max}$ and the ratio $v_m/c$ with 3 significant digits.
-
-$$[4.0\ \text{punti}]$$
-
-Part B Lifting with light
-
-A transparent glass hemisphere of $R$ radius and mass $m$ has a refractive index $n$. Outside it the refractive index is $1$. A parallel monochrome laser beam of light affects uniformly and normally the central portion of the half-sphere flat surface (see Figure 3a). The acceleration of gravity $g$ is directed vertically downwards. The radius $\rho$ of the circular section of the laser beam is much less than $R$. Both the glass hemisphere and the laser beam have axial symmetry around the $z$ axis.
-
-The glass hemisphere does not absorb laser light at all. Its surface is covered with a thin layer of transparent material so that reflections are negligible when light enters or exits the hemisphere. The optical path taken by laser light through the anti-reflective layer can also be overlooked.
-
-**(b)** By omitting terms of the order of $(\rho/R)^3$ or higher, the $P$ laser power required to generate a force equal to the weight of the glass hemisphere is found.
+**(a)** Find the maximum possible value $E_{\max}$ of $E$ and the speed $v_m$ of the antineutrino when $E = E_{\max}$. Both answers must be expressed in terms of the particles' rest masses and the speed of light. Given that $m_\nu < 7.3\ \text{eV}/c^2$, find $E_{\max}$ and the ratio $v_m/c$ to three significant figures.
 
 $$[4.0\ \text{punti}]$$
 
-> **Suggest:** $\sin\theta \approx \theta$ if $\theta$ is much smaller than $1$.
+### Part B — Levitation with Light
+
+A transparent glass hemisphere with radius $R$ and mass $m$ has a refractive index of $n$. Outside it, the refractive index is $1$. A parallel beam of monochromatic laser light falls uniformly and at normal incidence on the central portion of the flat surface of the hemisphere (see Figure 3a). The acceleration due to gravity $g$ is directed vertically downward. The radius $\rho$ of the circular cross-section of the laser beam is much smaller than $R$. Both the glass hemisphere and the laser beam have axial symmetry about the axis $z$.
+
+The glass hemisphere does not absorb any of the laser light at all. Its surface is coated with a thin layer of transparent material so that reflections are negligible when the light enters or exits the hemisphere. The optical path traversed by the laser light through the anti-reflection layer can also be neglected.
+
+**(b)** Ignoring terms of order $(\rho/R)^3$ or higher, find the power $P$ of the laser required to generate a force equal to the weight of the glass hemisphere.
+
+$$[4.0\ \text{punti}]$$
+
+**Suggestion:** $\sin\theta \approx \theta$ if $\theta$ is much smaller than $1$.
 
 <!--fig:start-->
-**p.2**  Laser beam glass half-sphere, z axis
+**p.2** — Glass hemisphere with laser beam, z-axis
 ![[_attachments/IPhO03 ITA TH3/IPhO03 ITA TH3_p2_f1.png]]
 <!--fig:end-->
 

@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OPhO 2023 — Invitational Experimental — Quesito 1" data-tags="kg/prova,paese/International,comp/OPhO,topic/mathematics,argomento/metodi-trasversali,difficolta/4,multidisciplina/multi"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OPhO 2023 — Invitational Experimental — Quesito 1" data-tags="kg/prova,paese/International,comp/OPhO,topic/mathematics,argomento/metodi-trasversali,difficolta/4,multidisciplina/multi,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -40,7 +40,7 @@ Quali condizioni devono essere soddisfatte per $\sigma$, $\rho$, $\beta$ per gar
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OPhO 2023 — Invitational Experimental — Quesito 2" data-tags="kg/prova,paese/International,comp/OPhO,topic/mathematics,argomento/metodi-trasversali,difficolta/4,multidisciplina/multi"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OPhO 2023 — Invitational Experimental — Quesito 2" data-tags="kg/prova,paese/International,comp/OPhO,topic/mathematics,argomento/metodi-trasversali,difficolta/4,multidisciplina/multi,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -85,34 +85,30 @@ Below, we show a plot for an unrelated system and its behavior for the correspon
 
 <div class="qlang-split" data-lang="it"></div>
 
-Supponi di aumentare leggermente il parametro $\rho$ rispetto al suo valore originale, mantenendo $\sigma$ e $\beta$ ai loro valori originali. Come cambia il comportamento del sistema? In particolare, come cambia la posizione degli attrattori e che cosa succede alla stabilità del sistema?
+Supponiamo di modificare leggermente il parametro $\rho$ portandolo appena al di sopra del suo valore originale, e di mantenere $\sigma$ e $\beta$ ai loro valori originali. Come cambia il comportamento del sistema? In particolare, come cambia la posizione degli attrattori e cosa accade alla stabilità del sistema?
 
-Supponi ora di mantenere $\rho$ al suo valore originale e di modificare $\sigma$ e $\beta$ a valori leggermente diversi da quelli originali. Anche in questo caso, descrivi le variazioni del comportamento del sistema, la posizione degli attrattori e la stabilità del sistema.
+Ora supponi di mantenere $\rho$ al suo valore originale e di modificare $\sigma$ e $\beta$ in valori leggermente diversi da quelli originali. Ancora una volta, descrivi le variazioni nel comportamento del sistema, la posizione degli attrattori e la stabilità del sistema.
 
-Per analizzare quanto sia caotico un sistema, si usa spesso l'**esponente di Lyapunov**. Consideriamo due traiettorie di un sistema dinamico che partono da condizioni iniziali leggermente diverse. Indichiamo lo stato della prima traiettoria al tempo $t$ con $\mathbf{r}(t) = [x(t), y(t), z(t)]$, e lo stato della seconda traiettoria con $\mathbf{r}(t) + \delta\mathbf{r}(t)$, dove $\delta$ è una piccola perturbazione.
+Per analizzare quanto un sistema sia caotico, spesso utilizziamo l'**esponente di Lyapunov**. Consideriamo due traiettorie di un sistema dinamico che partono da condizioni iniziali leggermente diverse. Indichiamo con $\mathbf{r}(t) = [x(t), y(t), z(t)]$ lo stato della prima traiettoria al tempo $t$, e con $\mathbf{r}(t) + \delta\mathbf{r}(t)$ lo stato della seconda traiettoria, dove $\delta$ è una piccola perturbazione.
 
-La distanza tra le due traiettorie può essere rappresentata come $d(t) = \lVert \delta\mathbf{r}(t) \rVert$. Se il sistema è sensibile alle condizioni iniziali, allora nel tempo $d(t)$ crescerà o diminuirà a un ritmo esponenziale. Possiamo quindi scrivere
+La distanza tra entrambe le traiettorie può essere rappresentata come $d(t) = \lVert \delta\mathbf{r}(t) \rVert$. Se il sistema è sensibile alle condizioni iniziali, allora nel tempo $d(t)$ crescerà o diminuirà a un tasso esponenziale. Pertanto, possiamo scrivere
 
-$$
-d(t) \approx d(0)\, e^{\lambda t}
-$$
+$$ d(t) \approx d(0)\, e^{\lambda t} $$
 
-dove $\lambda$ è l'esponente di Lyapunov. Qui assumiamo che $d(0)$ sia abbastanza piccolo da poter adottare un'approssimazione esponenziale. Prendendo poi i logaritmi naturali, troviamo che l'esponente di Lyapunov può essere scritto come
+dove $\lambda$ è l'esponente di Lyapunov. Qui supponiamo che $d(0)$ sia abbastanza piccolo da poter adottare un'approssimazione esponenziale. Poi, prendendo i logaritmi naturali, troviamo che l'esponente di Lyapunov può essere scritto come
 
-$$
-\lambda = \lim_{t \to \infty} \frac{1}{t} \ln\!\left( \frac{d(t)}{d(0)} \right)
-$$
+$$ \lambda = \lim_{t \to \infty} \frac{1}{t} \ln\!\left( \frac{d(t)}{d(0)} \right) $$
 
-Poiché $\mathbf{r} \in \mathbb{R}^3$ per il sistema di Lorenz, vi saranno 3 esponenti di Lyapunov $\{\lambda_1, \lambda_2, \lambda_3\}$ che caratterizzano il sistema in tutte e 3 le direzioni. Di solito siamo interessati soprattutto al **massimo esponente di Lyapunov (MLE)**, poiché ci dice molto sul sistema stesso.
+Come $\mathbf{r} \in \mathbb{R}^3$ per il sistema di Lorenz, ci saranno 3 esponenti di Lyapunov $\{\lambda_1, \lambda_2, \lambda_3\}$ che caratterizzano il sistema in tutte e 3 le direzioni. Di solito siamo più interessati all'**Esponente di Lyapunov Massimo (MLE)**, poiché ci dice molto sul sistema stesso.
 
-- Se l'esponente di Lyapunov è positivo ($\lambda > 0$), le traiettorie divergono in media (poiché $e^{\lambda t} \to \infty$) e il sistema è caotico.
-- Se è negativo ($\lambda < 0$), le traiettorie convergono in media (poiché $e^{-\lambda t} \to 0$) e il sistema è stabile.
-- Se è nullo ($\lambda = 0$), le traiettorie in media non convergono né divergono (poiché $e^0 = 1$), indicando un sistema neutro o marginalmente periodico stabile.
+- Se l'esponente di Lyapunov è positivo ($\lambda > 0$), le traiettorie divergono in media (come $e^{\lambda t} \to \infty$) e il sistema è caotico.
+- Se è negativo ($\lambda < 0$), in media le traiettorie convergono (come $e^{-\lambda t} \to 0$) e il sistema è stabile.
+- Se è zero ($\lambda = 0$), in media le traiettorie non convergono né divergono (come $e^0 = 1$), il che indica un sistema stabile neutro o marginalmente periodico.
 
-Di seguito mostriamo un grafico per un sistema non correlato e il suo comportamento per il corrispondente MLE.
+Di seguito mostriamo un grafico relativo a un sistema non correlato e il suo comportamento per la corrispondente MLE.
 
 ![[OPhO_2023_Invitational_Experimental_p5_f1.png]]
-*Behavior of an unrelated system for the corresponding MLE: steady state, periodic state, and chaotic state.*
+*Comportamento di un sistema non correlato per la MLE corrispondente: stato stazionario, stato periodico e stato caotico.*
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/154QI_Ik4jXKUvpMMiGNBGIVs_arPyxIl/view)
 
@@ -123,7 +119,7 @@ Di seguito mostriamo un grafico per un sistema non correlato e il suo comportame
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OPhO 2023 — Invitational Experimental — Quesito 3" data-tags="kg/prova,paese/International,comp/OPhO,topic/mathematics,argomento/metodi-trasversali,difficolta/4,multidisciplina/multi"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OPhO 2023 — Invitational Experimental — Quesito 3" data-tags="kg/prova,paese/International,comp/OPhO,topic/mathematics,argomento/metodi-trasversali,difficolta/4,multidisciplina/multi,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -164,7 +160,7 @@ Cosa implica questo per il sistema? Vedi se riesci a valutare le incertezze!
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OPhO 2023 — Invitational Experimental — Quesito 4" data-tags="kg/prova,paese/International,comp/OPhO,topic/mathematics,argomento/metodi-trasversali,difficolta/4,multidisciplina/multi"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OPhO 2023 — Invitational Experimental — Quesito 4" data-tags="kg/prova,paese/International,comp/OPhO,topic/mathematics,argomento/metodi-trasversali,difficolta/4,multidisciplina/multi,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -197,7 +193,7 @@ Utilizzando `rk4_step`, stima $T_{\max}$ a vari valori di $dt$, data la data ini
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OPhO 2023 — Invitational Experimental — Quesito 5" data-tags="kg/prova,paese/International,comp/OPhO,topic/mathematics,argomento/metodi-trasversali,difficolta/4,multidisciplina/multi"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OPhO 2023 — Invitational Experimental — Quesito 5" data-tags="kg/prova,paese/International,comp/OPhO,topic/mathematics,argomento/metodi-trasversali,difficolta/4,multidisciplina/multi,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 

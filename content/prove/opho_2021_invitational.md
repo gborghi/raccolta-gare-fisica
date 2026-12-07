@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OPhO 2021 — Invitational — Quesito 1" data-tags="kg/prova,paese/International,comp/OPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/5,multidisciplina/multi,object/sphere,object/gas,object/piston,object/pipe-tube"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OPhO 2021 — Invitational — Quesito 1" data-tags="kg/prova,paese/International,comp/OPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/5,multidisciplina/multi,object/sphere,object/gas,object/piston,object/pipe-tube,topic/oscillations-e-waves,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -72,71 +72,71 @@ In sound waves, the density perturbations are very small, so it can be assumed t
 **Topic:** [[Oscillations & Waves]], [[Electromagnetism]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Wave Equation (metodo)|Wave Equation]], [[Differential Equations (metodo)|Differential Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Sphere (object)|Sphere]], [[Gas (object)|Gas]], [[Piston (object)|Piston]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Sphere (object)|Sphere]], [[Gas (object)|Gas]], [[Piston (object)|Piston]], [[Pipe-Tube (object)|Pipe/Tube]]
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**T1: Levitamento**
+**T1: Levitazione**
 
-La Levitation è un campo ampiamente studiato in fisica con ampie applicazioni nella vita reale. I treni commerciali ad alta velocità utilizzano la levitazione magnetica per trasportare i passeggeri e la stessa fisica dell'aerodinamica aiuta gli aerei a volare nel cielo. Sebbene i molti usi della fisica della levitazione si applicino alle dimensioni macroscopiche, questo problema analizzerà anche le varie applicazioni della levitazione sulla scala microscopica.
+La levitazione è un ambito ampiamente studiato in fisica, con numerose applicazioni nella vita reale. I treni ad alta velocità commerciali utilizzano la levitazione magnetica per trasportare i passeggeri, e la stessa fisica dell'aerodinamica contribuisce a far volare gli aerei nel cielo. Sebbene i molti usi della fisica della levitazione si applichino su scale macroscopiche, questo problema analizzerà anche le varie applicazioni della levitazione su scala microscopica.
 
-**Twizers ottici**
+**Pinzette ottiche**
 
-Una pinzetta ottica (OT) è un dispositivo che utilizza fasci laser strettamente focalizzati per intrappolare un oggetto in tutte e tre le dimensioni spaziali ($x - y - z$). Considera l'utilizzo di un OT per intrappolare una nanosfera di polistirolo dielettrico con massa $m$, raggio $R$ e costante dielettrica relativa $\varepsilon_r$. Un raggio laser è diretto verso la direzione verticale $z$ (il raggio laser è simile ad un'onda di luce monocromatica che si propaga in un mezzo scarse) Il raggio laser ha una lunghezza d'onda $\lambda$. L'intensità media temporale nella direzione $z$ dovuta alla luce può essere considerata come seguendo una funzione di distribuzione gaussiana:
+Una pinza ottica (OT) è un dispositivo che utilizza fasci laser fortemente focalizzati per intrappolare un oggetto nelle tre dimensioni spaziali ($x - y - z$). Si consideri l'uso di un'OT per intrappolare una nanosfera di polistirene dielettrico con massa $m$, raggio $R$ e costante dielettrica relativa $\varepsilon_r$. Un fascio laser è diretto nella direzione verticale $z$ (il fascio laser è simile a un'onda luminosa monocromatica che si propaga in un mezzo rarefatto). Il fascio laser ha una lunghezza d'onda $\lambda$. L'intensità media nel tempo nella direzione $z$ dovuta alla luce può essere considerata seguire una funzione di distribuzione gaussiana:
 
 $$I(\rho, z) = I_0 \left(\frac{W_0}{W(z)}\right)^2 \exp\left(\frac{-2\rho^2}{W(z)^2}\right)$$
 
-dove $\rho$ è la distanza dal centro del fascio e $W_0$ è nota come la cintura, o la misura della dimensione del fascio al punto di focalizzazione. Qui la lunghezza della vita, in generale, segue $W(z) = W_0\sqrt{1 + z^2/z_R^2}$ dove $z_R = \pi W_0^2/\lambda$ indica la lunghezza di Rayleigh.
+dove $\rho$ è la distanza dal centro del fascio e $W_0$ è noto come dimensione della vita, ovvero la misura delle dimensioni del fascio nel punto del suo fuoco. Qui la lunghezza della vita, in generale, segue $W(z) = W_0\sqrt{1 + z^2/z_R^2}$, dove $z_R = \pi W_0^2/\lambda$ denota la lunghezza di Rayleigh.
 
 ![[OPhO_2021_Invitational_p4_f1.png]]
-*Figura 1: Una nanosfera posizionata fuori dal centro di un raggio di Gaussian.*
+*Figura 1: Una nanosfera posizionata fuori centro all'interno di un fascio gaussiano.*
 
 ![[OPhO_2021_Invitational_p4_f2.png]]
-*Figura 2: Grafica della distribuzione dell'intensità in fascio di Gaussian.*
+*Figura 2: Una rappresentazione grafica della distribuzione dell'intensità in un fascio gaussiano.*
 
-L'OT cattura le particelle tramite tre forze diverse: **forze di dispersione** create dal cambiamento di quantità di moto della luce dispersa o assorbita da una particella; **forze gradienti** dovute alla polarizzazione della particella creata dai forti campi elettrici del raggio laser; e, **forze di radiazione** prodotte da una carica accelerante. La potenza totale irradiata da un dipolo elettrico oscillante con momento di dipolo $p_0$ alla frequenza $\omega$ sarà $P_R = \dfrac{\mu_0 p_0^2 \omega^4}{12\pi c}$, dove $c$ è la velocità della luce.
+L'OT intrappola le particelle tramite tre forze diverse: **forze di scattering** generate dalla variazione di quantità di moto della luce diffusa o assorbita da una particella; **forze di gradiente** dovute alla polarizzazione della particella indotta dai forti campi elettrici del fascio laser; e **forze di radiazione** prodotte da una carica in accelerazione. La potenza totale irradiata da un dipolo elettrico oscillante con momento di dipolo $p_0$ alla frequenza $\omega$ sarà $P_R = \dfrac{\mu_0 p_0^2 \omega^4}{12\pi c}$, dove $c$ è la velocità della luce.
 
-**1. (6 pts.)** nello spettro di Rayleigh, la dimensione della nanosfera è tale che $\lambda \gg R$. Trova la frequenza di oscillazione $\Omega$ e la posizione di equilibrio della nanosfera quando si spostano leggermente una distanza $d \ll W_0$ nella direzione $x$. Lascia perdere le forze di dispersione in questa parte.
+**1. (6 punti)** Nello spettro di Rayleigh, le dimensioni della nanosfera sono tali che $\lambda \gg R$. Determinare la frequenza di oscillazione $\Omega$ e la posizione di equilibrio della nanosfera quando viene leggermente spostata di una distanza $d \ll W_0$ nella direzione $x$. In questa parte, trascurare le forze di scattering.
 
-Nel spettro di Mie, la dimensione delle particelle non è più trascurabile come nella parte A, e segue $R \gtrsim \lambda$. [1] Di conseguenza, si verifica un campo elettrico non omogeneo sulla sfera e le forze di dispersione non sono più trascurabili. Le parti B e C esamineranno la nanosfera nello spettro Mie.
+Nello spettro di Mie, la dimensione delle particelle non è più trascurabile come nella parte A, e segue $R \gtrsim \lambda$.[^1] Di conseguenza, sullefera incide un campo elettrico non omogeneo e le forze di scattering non sono più trascurabili. Le parti B e C esamineranno la nanosfera nello spettro di Mie.
 
-[^1]: L'ordine di grandezza di $R$ è maggiore di $\lambda$.
+[^1]: L'ordine di grandezza di $R$ è maggiore di quello di $\lambda$.
 
-**2. (5 punti)** Determinare la forza di dispersione e la coppia sulla nanosfera in funzione della distanza $x \ll W_0$ dalla sua origine. Possiamo considerare $x \sim R$. Supponiamo che il 100% della luce sia trasmesso per semplicità. [2] L'indice di rifrazione della nanosfera è $n$ mentre l'indice di rifrazione del mezzo è $m$. Se necessario, potete esprimere la vostra risposta come un'integrale.
+**2. (5 punti)** Determina la forza di scattering e la coppia di scattering agenti sulla nanosfera in funzione di una distanza $x \ll W_0$ dal suo centro. Si può considerare $x \sim R$. Per semplicità, si assuma che il 100% della luce venga trasmesso.[^2] L'indice di rifrazione della nanosfera è $n$, mentre l'indice di rifrazione del mezzo è $m$. Se necessario, puoi esprimere la risposta sotto forma di integrale.
 
-[^2]: In realtà, una certa luce si rifletterà a causa delle equazioni di Fresnel.
+[^2]: In realtà, una certa quantità di luce verrà riflessa a causa delle equazioni di Fresnel.
 
-**3. (2 pts.)** In un modello semplificato, la coppia che agisce sulla nanosfera può essere rappresentata come $\tau = \kappa\omega$ dove $\kappa$ è una costante numerica e $\omega$ è la velocità angolare della nanosfera. A $t = 0$, la nanosfera è stazionaria con una velocità angolare $\omega_0$ e l'OT è attivata. Dopo un tempo $T$, il OT viene spento con la nanosfera lasciata nuovamente galleggiare nel mezzo. Determinare la velocità angolare della nanosfera dopo un tempo di $t$, dove $t$ è il tempo di tutto il processo. Può essere espressa come una funzione a pezzi.
+**3. (2 punti)** In un modello semplificato, la coppia che agisce sulla nanosfera può essere rappresentata come $\tau = \kappa\omega$, dove $\kappa$ è una costante numerica e $\omega$ è la velocità angolare della nanosfera. A $t = 0$, la nanosfera è ferma con una velocità angolare $\omega_0$ e l'OT viene accesa. Dopo un tempo $T$, l'OT viene spenta e la nanosfera viene nuovamente lasciata a galleggiare nel mezzo. Determinare la velocità angolare della nanosfera dopo che è trascorso un tempo $t$, dove $t$ è la durata dell'intero processo. Essa può essere espressa come una funzione a tratti.
 
-**Livitazione acustica**
+**Levitazione acustica**
 
-Gli oggetti possono anche essere intrappolati tramite onde sonore. Considerate il modo più semplice per modellare le onde sonore, cioè in una dimensione. Un tubo cilindrico di lunghezza $L_0$ con temperatura ambientale e pressione $T_0$ e $P_0$ è fissato con un pistone ad una estremità [^3] dell'area trasversale $S$ che si muove periodicamente come $x(t) = A\cos(2\pi f t)$ dove $A \ll L_0$ è l'ampiezza del pistone e $f$ è la frequenza del processo. Il tubo contiene particelle monatomiche $n$ di massa $m$ per unità di volume. Mentre il pistone si muove avanti e indietro, l'aria nel tubo si comprime o si espande (rarifica) nel tubo come un'onda sonora. Le molecole all'interno del tubo si muovono avanti o indietro parallele alla loro posizione di equilibrio mentre l'aria si sposta all'interno del pistone. Non si deve considerare alcuna friczione viscosa o turbolenta all'interno della tubazione.
+Gli oggetti possono essere intrappolati anche tramite onde sonore. Si consideri il modo più semplice per modellare le onde sonore, cioè in una dimensione. Un tubo cilindrico di lunghezza $L_0$, a temperatura e pressione ambiente pari a $T_0$ e $P_0$, è chiuso all'estremità [^3] da un pistone di area della sezione trasversale $S$ che si muove periodicamente secondo $x(t) = A\cos(2\pi f t)$, dove $A \ll L_0$ è l'ampiezza del pistone e $f$ è la frequenza del processo. Il tubo contiene $n$ particelle monatomiche di massa $m$ per unità di volume. Mentre il pistone va avanti e indietro, l'aria all'interno del tubo viene compressa o si espande (si rarefà) sotto forma di onda sonora. Le molecole all'interno del tubo si spostano avanti e indietro parallelamente alla loro posizione di equilibrio mentre l'aria si sposta all'interno del pistone. Si trascuri qualsiasi attrito viscoso o turbolento all'interno del tubo.
 
-[^3]: In alcuni modelli, il pistone può rappresentare il cono in movimento di un altoparlante.
+[^3]: In alcuni modelli, il pistone può rappresentare il cono mobile di un altoparlante.
 
-**4. (6 pts.)** Qual è la potenza media necessaria per muovere il pistone? Considerare i limiti di $f \gg c_s/A$ e $f \ll c_s/A$, dove $c_s$ è la velocità dell'onda sonora.
+**4. (6 punti)** Qual è la potenza media necessaria per muovere il pistone? Si considerino i limiti di $f \gg c_s/A$ e $f \ll c_s/A$, dove $c_s$ è la velocità dell'onda sonora.
 
-Nelle onde sonore, le perturbazioni di densità sono molto piccole, quindi si può supporre che $\Delta\rho \ll \rho_0$[^4] dove $\rho_0$ è la densità originale del tubo. Inoltre, la lunghezza d'onda delle onde sonore è molto maggiore del percorso libero medio delle molecole di gas. L'onda sonora creata dal pistone oscillante si muove a una velocità $c_s$ e dissipa la potenza fornita dal pistone.
+Nelle onde sonore, le perturbazioni di densità sono molto piccole, per cui si può supporre che $\Delta\rho \ll \rho_0$[^4], dove $\rho_0$ è la densità originale del tubo. Inoltre, la lunghezza d'onda delle onde sonore è molto maggiore della distanza media libera delle molecole del gas. L'onda sonora generata dal pistone oscillante si propaga a una velocità $c_s$ e dissipa la potenza fornita dal pistone.
 
-[^4]: Non è possibile utilizzare $\Delta\rho$ come variabile in questo problema, ma è possibile utilizzare $\rho_0$.
+[^4]: In questo problema non puoi usare $\Delta\rho$ come variabile, ma puoi usare $\rho_0$.
 
-**5. (4 pts.)** A causa della compressione, l'aria all'interno dell'onda sonora ha una temperatura superiore $\Delta T \ll T_0$. Trova il cambiamento di temperatura $\Delta T$. Se non è stato possibile risolvere il problema 4, esprimere la potenza media per spostare il pistone come $P$.
+**5. (4 punti)** A seguito della compressione, l'aria all'interno dell'onda sonora presenta una temperatura $\Delta T \ll T_0$ più elevata. Determina la variazione di temperatura $\Delta T$. Se non sei riuscito a risolvere il problema 4, esprimi la potenza media necessaria per muovere il pistone come $P$.
 
-**6. (2 pts.)** Considerare un piccolo oggetto cilindrico di raggio $R < \sqrt{S}$ e larghezza $h \ll R$ nel tubo in cui le variazioni di pressione sulla superficie del cilindro sono trascurabili. Determinare la forza $F$ che agisce sul cilindro quando l'onda sonora lo attraversa. Se il tubo è posizionato su un piano verticale in cui è presente la gravità, descrivere qualitativamente quale posizione (s) il cilindro leviterebbe.
+**6. (2 punti)** Si consideri un piccolo oggetto cilindrico di raggio $R < \sqrt{S}$ e larghezza $h \ll R$ all'interno della tubazione, dove le variazioni di pressione sulla superficie del cilindro sono trascurabili. Determinare la forza $F$ che agisce sul cilindro quando l'onda sonora lo attraversa. Se la tubazione è collocata su un piano verticale in presenza di gravità, descrivere qualitativamente la posizione o le posizioni in cui il cilindro leviterebbe.
 
 ![[OPhO_2021_Invitational_p5_f3.png]]
-*Figura 3: Una visualizzazione di come le onde acustiche all'interno del tubo vengono create tramite l'oscillazione del pistone.*
+*Figura 3: Una rappresentazione visiva di come le onde acustiche all'interno del tubo vengano generate tramite l'oscillazione del pistone.*
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1vwaHW04dv8bo2hUUEJuXjUgvw6pE-BiS/view)
 **Topic:** [[Oscillations & Waves]], [[Electromagnetism]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Wave Equation (metodo)|Wave Equation]], [[Differential Equations (metodo)|Differential Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Sphere (object)|Sphere]], [[Gas (object)|Gas]], [[Piston (object)|Piston]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Sphere (object)|Sphere]], [[Gas (object)|Gas]], [[Piston (object)|Piston]], [[Pipe-Tube (object)|Pipe/Tube]]
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OPhO 2021 — Invitational — Quesito 2" data-tags="kg/prova,paese/International,comp/OPhO,topic/special-relativity,argomento/fisica-moderna,difficolta/5,multidisciplina/mono,object/electron,object/nucleus,object/atom"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OPhO 2021 — Invitational — Quesito 2" data-tags="kg/prova,paese/International,comp/OPhO,topic/special-relativity,argomento/fisica-moderna,difficolta/5,multidisciplina/mono,object/electron,object/nucleus,object/atom,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -195,49 +195,49 @@ Note: although relativistic effects cannot be ignored, you can assume that the e
 
 <div class="qlang-split" data-lang="it"></div>
 
-T2: Thomas Precession
+**T2: Precessione di Thomas**
 
 **Trasformazioni successive**
 
-In questa sezione, esaminiamo cosa succede quando due successive trasformazioni di Lorentz vengono applicate in direzioni non parallele.
+In questa sezione esaminiamo ciò che accade quando due trasformazioni di Lorentz successive vengono applicate in direzioni non parallele.
 
-**1. (6 punti)** Considerate i tre quadri di riferimento $S_1$, $S_2$ e $S_3$. Gli eventi osservati dal quadro $S_i$ saranno etichettati con le coordinate spazio-tempo $(x_i, y_i, z_i, t_i)$, per $i = 1, 2, 3$. Tutti e tre i quadri coincidono a $(0, 0, 0, 0)$. Supponiamo che il telaio $S_2$ viaggi con velocità $\beta c$ nella direzione $x_1$ del telaio $S_1$ e che il telaio $S_3$ viaggi con velocità $\beta'_x c\,\hat{i}_2 + \beta'_y c\,\hat{j}_2$ rispetto al telaio $S_2$.
+**1. (6 punti)** Si considerino i tre sistemi di riferimento $S_1$, $S_2$ e $S_3$. Gli eventi osservati dal sistema di riferimento $S_i$ saranno etichettati con le coordinate spazio-temporali $(x_i, y_i, z_i, t_i)$, per $i = 1, 2, 3$. Tutti e tre i sistemi di riferimento coincidono in $(0, 0, 0, 0)$. Si supponga che il sistema di riferimento $S_2$ si muova con velocità $\beta c$ nella direzione $x_1$ del sistema di riferimento $S_1$, e che il sistema di riferimento $S_3$ si muova con velocità $\beta'_x c\,\hat{i}_2 + \beta'_y c\,\hat{j}_2$ rispetto al sistema di riferimento $S_2$.
 
-Eseguire due trasformazioni di Lorentz successive: una che esprime le coordinate $S_3$ in termini di coordinate $S_2$ e un'altra che esprime le coordinate $S_2$ in termini di coordinate $S_1$. In seguito, come risposta finale, esprimere le coordinate $S_3$ in termini di coordinate $S_1$.
+Esegui due trasformazioni di Lorentz successive: una che esprima le coordinate $S_3$ in funzione delle coordinate $S_2$ e un'altra che esprima le coordinate $S_2$ in funzione delle coordinate $S_1$. Poi, come risposta finale, esprimi le coordinate $S_3$ in funzione delle coordinate $S_1$.
 
-Supponiamo che $\beta' = (\beta'^2_x + \beta'^2_y)^{1/2} \ll \beta$ e lavoriamo al primo ordine.
+Assumi che $\beta' = (\beta'^2_x + \beta'^2_y)^{1/2} \ll \beta$ e lavora al primo ordine.
 
-**2. Ora, trovare la velocità di $S_3$ in $S_1$ con la velocità di aggiunta appropriata. Eseguire una sola trasformazione di Lorentz per esprimere le coordinate $S_3$ in termini di coordinate $S_1$. Ancora una volta, lavoro a primo ordine. La risposta non sarà la stessa della parte 1.**
+**2. (5 punti)** Ora, determina la velocità di $S_3$ in $S_1$ mediante la corretta addizione delle velocità. Esegui una singola trasformazione di Lorentz per esprimere le coordinate $S_3$ in funzione delle coordinate $S_1$. Ancora una volta, lavora al primo ordine. La risposta non sarà la stessa della parte 1.
 
-**3. (3 punti)** Mostra che la tua risposta al problema 1 differisce dalla tua risposta al problema 2 mediante una rotazione spaziale. In altre parole, due trasformazioni di Lorentz successive in direzioni non parallele non possono essere combinate come una sola trasformazione di Lorentz. Piuttosto, sono la combinazione di una trasformazione di Lorentz e una rotazione spaziale. Determinare la grandezza e la direzione di questa rotazione spaziale nell'impostazione corrente.
+**3. (3 punti)** Dimostra che la tua risposta al Problema 1 differisce da quella al Problema 2 per una rotazione spaziale. In altre parole, due trasformazioni di Lorentz successive in direzioni non parallele non possono essere combinate in un'unica trasformazione di Lorentz; piuttosto, esse costituiscono la combinazione di una trasformazione di Lorentz e di una rotazione spaziale. Determina il modulo e la direzione di questa rotazione spaziale nell'assetto attuale.
 
-Quindi, discutete e spiegate perché la risposta al problema 1 e non al problema 2 è la giusta trasformazione.
+Poi argomenta ed explica perché la risposta del Problema 1, e non quella del Problema 2, rappresenta la trasformazione corretta.
 
-**Frequenza di precessione**
+Frequenza di precessione
 
-In questa sezione, esaminiamo la precisione del momento magnetico di spin dell'elettrone all'interno dell'atomo di idrogeno. Gli elettroni possiedono un attributo noto come spin. Si può immaginare l'elettrone come una piccola particella a carica sferica che gira su un asse. Anche se questa immagine mentale non è corretta fisicamente, è sufficiente per noi. Da questo quadro mentale, possiamo dedurre che l'elettrone avrà un momento diopolare e un momento angolare intrinseco a se stesso e non indotto da alcun movimento orbitale. Rispettivamente, questi sono noti come il momento magnetico di spin e il momento angolare di spin che si comportano, nel nostro modello, proprio come le loro controparti classiche. Queste due quantità vettoriali, $\boldsymbol{\mu}$ e $\mathbf{L}$, sono correlate rispettivamente da
+In questa sezione esaminiamo la precessione del momento magnetico di spin dell'elettrone all'interno dell'atomo di idrogeno. Gli elettroni possiedono un attributo noto come spin. Si può immaginare l'elettrone come una piccola particella carica di forma sferica che ruota attorno a un certo asse. Sebbene questa rappresentazione mentale non sia fisicamente corretta, per noi è sufficiente. Da questa rappresentazione mentale possiamo dedurre che l'elettrone possiederà un momento di dipolo e un momento angolare intrinseci, propri della particella stessa e non indotti da alcun moto orbitale. Rispettivamente, questi sono noti come momento magnetico di spin e momento angolare di spin, i quali, nel nostro modello, si comportano esattamente come i loro omologhi classici. Queste due grandezze vettoriali, $\boldsymbol{\mu}$ e $\mathbf{L}$ rispettivamente, sono legate da
 
 $$\boldsymbol{\mu} \simeq -\frac{e}{m_e}\mathbf{L},$$
 
-che viene determinata da un esperimento.
+che è determinato sperimentalmente.
 
-In questa sezione, useremo il modello di Bohr dell'atomo di idrogeno, dove l'elettrone circonda il protone a un certo raggio $r$, tirato in con la forza di Coulomb.
+In questa sezione, utilizzeremo il modello di Bohr dell'atomo di idrogeno, in cui l'elettrone orbita attorno al protone a una certa distanza $r$, attratto dalla forza di Coulomb.
 
-**4. (3 pts.)** Nel quadro di laboratorio, l'elettrone orbita il protone con una certa velocità $v$ nel piano $x$-$y$. Ora passare al sistema di riposo istantaneo dell'elettrone, dove il protone si muove a velocità $v$ rispetto all'elettrone fermo. Il protone in movimento indurrà quindi un campo magnetico nella posizione dell'elettrone.
+**4. (3 punti)** Nel sistema di riferimento del laboratorio, l'elettrone orbita attorno al protone con una certa velocità $v$ nel piano $x$-$y$. Ora passiamo al sistema di riferimento istantaneo in cui l'elettrone è a riposo; in tale sistema, il protone si muove con velocità $v$ rispetto all'elettrone fermo. Il protone in movimento indurrà allora un certo campo magnetico nel punto in cui si trova l'elettrone.
 
-Supponiamo che il momento angolare di spin degli elettroni punti in una direzione diversa dalla direzione del campo magnetico. Poiché l'elettrone possiede anche un momento magnetico spin, precesserà a causa della coppia che viene fatta su di esso. Trova la frequenza angolare della precisione dello spin dell'elettrone in termini di $r$ e di qualsiasi costante fondamentale.
+Supponiamo che il momento angolare di spin dell'elettrone sia orientato in una direzione diversa da quella del campo magnetico. Poiché l'elettrone possiede anche un momento magnetico di spin, precesserà a seguito della coppia che agisce su di esso. Determina la frequenza angolare della precessione dello spin dell'elettrone in termini di $r$ e di qualsiasi costante fondamentale.
 
-Ignorare qualsiasi effetto relativistico.
+Ignora eventuali effetti relativistici.
 
-**5. (6 punti)** Questo problema utilizzerà la risposta della parte 1. Ancora una volta, supponiamo che l'elettrone sia in orbita nel piano $x$-$y$.
+**5. (6 punti)** Questo problema utilizzerà la risposta della Parte 1. Ancora una volta, si supponga che l'elettrone orbiti nel piano $x$-$y$.
 
-Considerate il frame di riposo istantaneo dell'elettrone in un certo momento $t$, $S_2$. Si consideri anche il quadro di riposo istantaneo dell'elettrone in un certo momento $t + dt$, $S_3$. Relativamente al telaio di laboratorio, $S_1$, $S_2$ avrà velocità $v$. $S_3$ avrà una velocità $dv$ rispetto a $S_2$, ma $v$ e $dv$ non saranno parallele.
+Si consideri il sistema di riferimento di quiete istantaneo dell'elettrone in un certo istante $t$, $S_2$. Si consideri inoltre il sistema di riferimento di quiete istantaneo dell'elettrone in un certo istante $t + dt$, $S_3$. Rispetto al sistema di riferimento di laboratorio, $S_1$, $S_2$ avrà velocità $v$. $S_3$ avrà una velocità $dv$ rispetto a $S_2$, ma $v$ e $dv$ non saranno paralleli.
 
-Il risultato della parte 1 ci dice che $S_3$ sperimenterà una rotazione infinitesimale in questo tempo $dt$ rispetto al quadro di laboratorio. Poiché l'elettrone è in continua accelerazione, il suo frame di riposo, $S_3$, deve quindi ruotare continuamente rispetto al frame di laboratorio. Supponiamo che il spin dell'elettrone punta sempre nella stessa direzione nel suo frame di riposo. Se il spin non punta nella direzione $z$, trovare la frequenza angolare della precisione del spin in termini di $r$ e di qualsiasi costante fondamentale. Ignorate gli effetti del problema precedente.
+Il risultato della Parte 1 ci dice che $S_3$ subirà una rotazione infinitesima in questo intervallo di tempo $dt$ rispetto al sistema di riferimento del laboratorio. Poiché l'elettrone è in accelerazione continua, il suo sistema di riferimento a riposo, $S_3$, deve allora ruotare continuamente rispetto al sistema di riferimento del laboratorio. Si supponga che lo spin dell'elettrone punti sempre nella stessa direzione nel suo sistema di riferimento a riposo. Se lo spin non punta nella direzione $z$, determina la frequenza angolare della precessione dello spin in termini di $r$ e di qualunque costante fondamentale. Trascura gli effetti del problema precedente.
 
-Nota: sebbene gli effetti relativistici non possano essere ignorati, si può presumere che la velocità dell'elettrone $v$ non sia paragonabile alla velocità della luce nel calcolo.
+Nota: sebbene gli effetti relativistici non possano essere trascurati, nel calcolo si può supporre che la velocità dell'elettrone $v$ non sia paragonabile alla velocità della luce.
 
-**6. (2 punti)** Combina le risposte delle parti 4 e 5 e trova la frequenza angolare relativisticamente corretta della precisione dello spin dell'elettrone.
+**6. (2 punti)** Combina le tue risposte delle parti 4 e 5 e determina la frequenza angolare relativisticamente corretta della precessione dello spin dell'elettrone.
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1vwaHW04dv8bo2hUUEJuXjUgvw6pE-BiS/view)
 **Topic:** [[Special Relativity]], [[Modern-Quantum Physics]]
@@ -247,7 +247,7 @@ Nota: sebbene gli effetti relativistici non possano essere ignorati, si può pre
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OPhO 2021 — Invitational — Quesito 3" data-tags="kg/prova,paese/International,comp/OPhO,topic/rotational-dynamics,argomento/meccanica,difficolta/5,multidisciplina/multi,object/cylinder"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OPhO 2021 — Invitational — Quesito 3" data-tags="kg/prova,paese/International,comp/OPhO,topic/rotational-dynamics,argomento/meccanica,difficolta/5,multidisciplina/multi,object/cylinder,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -320,7 +320,7 @@ Nel windsurf è possibile navigare più velocemente del vento senza usare energi
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OPhO 2021 — Invitational — Quesito 4" data-tags="kg/prova,paese/International,comp/OPhO,topic/circuits,argomento/elettromagnetismo,difficolta/5,multidisciplina/mono,object/capacitor,object/switch,object/wire,object/resistor,object/inductor"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OPhO 2021 — Invitational — Quesito 4" data-tags="kg/prova,paese/International,comp/OPhO,topic/circuits,argomento/elettromagnetismo,difficolta/5,multidisciplina/mono,object/capacitor,object/switch,object/wire,object/resistor,object/inductor,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -332,46 +332,7 @@ Nel windsurf è possibile navigare più velocemente del vento senza usare energi
 
 **1. (3 pts.)** Consider a simple circuit with two parallel-plate capacitors of capacitance $C_1$ and $C_2$ connected to each other using purely conducting wires and a switch. One of the capacitors is initially charged to a voltage $V_0$, while the other one is completely uncharged. The circuit is kept in a square shaped figure of side length $\ell$ throughout the problem, while the diameter of the conducting wires is $D$. Find the initial total energy of the circuit when the switch is open, given by $E_0$, and a sufficiently long time after the switch is closed, given by $E_\infty$. Calculate the remaining energy $E_\Delta = E_0 - E_\infty$. What is $E_\Delta$ for the case $C_2 \to \infty$?
 
-
-
-<figure class="tikz-fig">
-<!-- This file was generated by dvisvgm 3.2.2 -->
-<svg version='1.1' xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='190.848976pt' height='100.211063pt' viewBox='-64.19668 -68.01665 190.848976 100.211063'>
-<defs>
-<path id='g0-67' d='M7.571606-6.924035C7.571606-6.953923 7.551681-7.023661 7.462017-7.023661C7.43213-7.023661 7.422167-7.013699 7.312578-6.90411L6.615193-6.136986C6.525529-6.276463 6.067248-7.023661 4.961395-7.023661C2.739726-7.023661 .498132-4.821918 .498132-2.510585C.498132-.86675 1.673724 .219178 3.198007 .219178C4.064757 .219178 4.821918-.179328 5.349938-.637609C6.276463-1.454545 6.445828-2.361146 6.445828-2.391034C6.445828-2.49066 6.346202-2.49066 6.326276-2.49066C6.266501-2.49066 6.216687-2.470735 6.196762-2.391034C6.107098-2.102117 5.877958-1.39477 5.190535-.816936C4.503113-.259029 3.875467-.089664 3.35741-.089664C2.460772-.089664 1.404732-.607721 1.404732-2.161893C1.404732-2.729763 1.613948-4.343711 2.610212-5.50934C3.217933-6.216687 4.154421-6.714819 5.041096-6.714819C6.057285-6.714819 6.645081-5.947696 6.645081-4.79203C6.645081-4.393524 6.615193-4.383562 6.615193-4.283935S6.724782-4.184309 6.764633-4.184309C6.894147-4.184309 6.894147-4.204234 6.94396-4.383562L7.571606-6.924035Z'/>
-<path id='g1-49' d='M2.336239-4.435367C2.336239-4.623661 2.322291-4.630635 2.127024-4.630635C1.680697-4.191283 1.046077-4.184309 .760149-4.184309V-3.93325C.927522-3.93325 1.387796-3.93325 1.771357-4.128518V-.571856C1.771357-.341719 1.771357-.251059 1.073973-.251059H.808966V0C.934496-.006974 1.792279-.027895 2.050311-.027895C2.266501-.027895 3.145205-.006974 3.29863 0V-.251059H3.033624C2.336239-.251059 2.336239-.341719 2.336239-.571856V-4.435367Z'/>
-<path id='g1-50' d='M3.521793-1.26924H3.284682C3.263761-1.115816 3.194022-.704359 3.103362-.63462C3.047572-.592777 2.510585-.592777 2.412951-.592777H1.129763C1.862017-1.241345 2.106102-1.436613 2.524533-1.764384C3.040598-2.175841 3.521793-2.608219 3.521793-3.270735C3.521793-4.11457 2.782565-4.630635 1.889913-4.630635C1.025156-4.630635 .439352-4.02391 .439352-3.382316C.439352-3.02665 .739228-2.991781 .808966-2.991781C.976339-2.991781 1.17858-3.110336 1.17858-3.361395C1.17858-3.486924 1.129763-3.731009 .767123-3.731009C.983313-4.226152 1.457534-4.379577 1.785305-4.379577C2.48269-4.379577 2.84533-3.835616 2.84533-3.270735C2.84533-2.66401 2.412951-2.182814 2.189788-1.931756L.509091-.27198C.439352-.209215 .439352-.195268 .439352 0H3.312578L3.521793-1.26924Z'/>
-</defs>
-<g id='page1'>
-<path d='M-36.578126 31.746093V-53.293' stroke='#000' fill='none' stroke-width='.89664'/>
-<path d='M-36.578126-53.293H8.7734' stroke='#000' fill='none' stroke-width='.89664'/>
-<path d='M10.7695-53.293C10.7695-54.3945 9.875-55.2891 8.7734-55.2891C7.6758-55.2891 6.7812-54.3945 6.7812-53.293C6.7812-52.1953 7.6758-51.3008 8.7734-51.3008C9.875-51.3008 10.7695-52.1953 10.7695-53.293Z' stroke='#000' fill='none' stroke-width='.89664'/>
-<path d='M13.0273-55.5625L45.625-67.4687' stroke='#000' fill='none' stroke-width='1.0959'/>
-<path d='M51.8711-53.293C51.8711-54.3945 50.9766-55.2891 49.8789-55.2891C48.7773-55.2891 47.8867-54.3945 47.8867-53.293C47.8867-52.1953 48.7773-51.3008 49.8789-51.3008C50.9766-51.3008 51.8711-52.1953 51.8711-53.293Z' stroke='#000' fill='none' stroke-width='.89664' stroke-miterlimit='10'/>
-<path d='M54.1289-53.293H99.4841' stroke='#000' fill='none' stroke-width='.89664' stroke-miterlimit='10'/>
-<path d='M99.4841-53.293V31.746093' stroke='#000' fill='none' stroke-width='.89664' stroke-miterlimit='10'/>
-<path d='M-36.578126 31.746093H99.4841' stroke='#000' fill='none' stroke-width='.89664' stroke-miterlimit='10'/>
-<path d='M-46.5-17.8633H-26.66016' stroke='#000' fill='none' stroke-width='1.59404' stroke-miterlimit='10'/>
-<path d='M-46.5-9.3555H-26.66016' stroke='#000' fill='none' stroke-width='1.59404' stroke-miterlimit='10'/>
-<path d='M-36.578126-17.8633V-53.293' stroke='#000' fill='none' stroke-width='.89664' stroke-miterlimit='10'/>
-<path d='M-36.578126 31.746093V-17.8633' stroke='#000' fill='none' stroke-width='.89664' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 -28.1149 -42.6983)'>
-<use x='-36.579912' y='31.745548' xlink:href='#g0-67'/>
-<use x='-29.459397' y='33.239929' xlink:href='#g1-49'/>
-</g>
-<path d='M89.5621-17.8633H109.4061' stroke='#000' fill='none' stroke-width='1.59404' stroke-miterlimit='10'/>
-<path d='M89.5621-9.3555H109.4061' stroke='#000' fill='none' stroke-width='1.59404' stroke-miterlimit='10'/>
-<path d='M99.4841-17.8633V-53.293' stroke='#000' fill='none' stroke-width='.89664' stroke-miterlimit='10'/>
-<path d='M99.4841 31.746093V-17.8633' stroke='#000' fill='none' stroke-width='.89664' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 152.5899 -42.6983)'>
-<use x='-36.579912' y='31.745548' xlink:href='#g0-67'/>
-<use x='-29.459397' y='33.239929' xlink:href='#g1-50'/>
-</g>
-</g>
-</svg>
-</figure>
-
-
+![[OPhO_2021_Invitational_p10_f5.png]]
 *Figure 5: The two parallel plate capacitor-switch circuit.*
 
 It seems odd for there to be a difference in energy as the circuit is a closed system. Three young scientists Fermi, Jackson, and Feynman have created different theories to find and verify the correct source of this missing energy.
@@ -431,93 +392,54 @@ Instead of charging one capacitor using the other, we take an ideal parallel-pla
 
 **Parte A**
 
-**1. (3 pts.)** Considera un circuito semplice con due condensatori a piastra parallela di capacità $C_1$ e $C_2$ collegati tra loro utilizzando fili puramente conduttori e un interruttore. Uno dei condensatori è inizialmente caricato a una tensione $V_0$, mentre l'altro è completamente scaricato. Il circuito è tenuto in forma quadrata di lunghezza laterale $\ell$ durante tutto il problema, mentre il diametro dei fili conduttori è $D$. Trova l'energia totale iniziale del circuito quando il interruttore è aperto, data da $E_0$, e un tempo sufficientemente lungo dopo che il interruttore è chiuso, data da $E_\infty$. Calcolare l'energia rimanente $E_\Delta = E_0 - E_\infty$. Qual è il valore $E_\Delta$ per il caso $C_2 \to \infty$?
+**1. (3 punti)** Si consideri un semplice circuito costituito da due condensatori a piastre parallele, con capacità $C_1$ e $C_2$, collegati tra loro mediante fili puramente conduttori e un interruttore. Uno dei condensatori è inizialmente caricato a una tensione $V_0$, mentre l'altro è completamente scarico. Nel corso dell'intero problema, il circuito viene mantenuto all'interno di una figura quadrata di lato $\ell$, mentre il diametro dei fili conduttori è $D$. Si determini l'energia totale iniziale del circuito quando l'interruttore è aperto, data da $E_0$, e l'energia dopo un tempo sufficientemente lungo dall'interruzione dell'interruttore, data da $E_\infty$. Si calcoli l'energia residua $E_\Delta = E_0 - E_\infty$. Qual è $E_\Delta$ nel caso $C_2 \to \infty$?
 
+![[OPhO_2021_Invitational_p10_f5.png]]
+*Figura 5: Il circuito condensatore a due piastre parallele con interruttore.*
 
-
-<figure class="tikz-fig">
-<!-- This file was generated by dvisvgm 3.2.2 -->
-<svg version='1.1' xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='190.848976pt' height='100.211063pt' viewBox='-64.19668 -68.01665 190.848976 100.211063'>
-<defs>
-<path id='g0-67' d='M7.571606-6.924035C7.571606-6.953923 7.551681-7.023661 7.462017-7.023661C7.43213-7.023661 7.422167-7.013699 7.312578-6.90411L6.615193-6.136986C6.525529-6.276463 6.067248-7.023661 4.961395-7.023661C2.739726-7.023661 .498132-4.821918 .498132-2.510585C.498132-.86675 1.673724 .219178 3.198007 .219178C4.064757 .219178 4.821918-.179328 5.349938-.637609C6.276463-1.454545 6.445828-2.361146 6.445828-2.391034C6.445828-2.49066 6.346202-2.49066 6.326276-2.49066C6.266501-2.49066 6.216687-2.470735 6.196762-2.391034C6.107098-2.102117 5.877958-1.39477 5.190535-.816936C4.503113-.259029 3.875467-.089664 3.35741-.089664C2.460772-.089664 1.404732-.607721 1.404732-2.161893C1.404732-2.729763 1.613948-4.343711 2.610212-5.50934C3.217933-6.216687 4.154421-6.714819 5.041096-6.714819C6.057285-6.714819 6.645081-5.947696 6.645081-4.79203C6.645081-4.393524 6.615193-4.383562 6.615193-4.283935S6.724782-4.184309 6.764633-4.184309C6.894147-4.184309 6.894147-4.204234 6.94396-4.383562L7.571606-6.924035Z'/>
-<path id='g1-49' d='M2.336239-4.435367C2.336239-4.623661 2.322291-4.630635 2.127024-4.630635C1.680697-4.191283 1.046077-4.184309 .760149-4.184309V-3.93325C.927522-3.93325 1.387796-3.93325 1.771357-4.128518V-.571856C1.771357-.341719 1.771357-.251059 1.073973-.251059H.808966V0C.934496-.006974 1.792279-.027895 2.050311-.027895C2.266501-.027895 3.145205-.006974 3.29863 0V-.251059H3.033624C2.336239-.251059 2.336239-.341719 2.336239-.571856V-4.435367Z'/>
-<path id='g1-50' d='M3.521793-1.26924H3.284682C3.263761-1.115816 3.194022-.704359 3.103362-.63462C3.047572-.592777 2.510585-.592777 2.412951-.592777H1.129763C1.862017-1.241345 2.106102-1.436613 2.524533-1.764384C3.040598-2.175841 3.521793-2.608219 3.521793-3.270735C3.521793-4.11457 2.782565-4.630635 1.889913-4.630635C1.025156-4.630635 .439352-4.02391 .439352-3.382316C.439352-3.02665 .739228-2.991781 .808966-2.991781C.976339-2.991781 1.17858-3.110336 1.17858-3.361395C1.17858-3.486924 1.129763-3.731009 .767123-3.731009C.983313-4.226152 1.457534-4.379577 1.785305-4.379577C2.48269-4.379577 2.84533-3.835616 2.84533-3.270735C2.84533-2.66401 2.412951-2.182814 2.189788-1.931756L.509091-.27198C.439352-.209215 .439352-.195268 .439352 0H3.312578L3.521793-1.26924Z'/>
-</defs>
-<g id='page1'>
-<path d='M-36.578126 31.746093V-53.293' stroke='#000' fill='none' stroke-width='.89664'/>
-<path d='M-36.578126-53.293H8.7734' stroke='#000' fill='none' stroke-width='.89664'/>
-<path d='M10.7695-53.293C10.7695-54.3945 9.875-55.2891 8.7734-55.2891C7.6758-55.2891 6.7812-54.3945 6.7812-53.293C6.7812-52.1953 7.6758-51.3008 8.7734-51.3008C9.875-51.3008 10.7695-52.1953 10.7695-53.293Z' stroke='#000' fill='none' stroke-width='.89664'/>
-<path d='M13.0273-55.5625L45.625-67.4687' stroke='#000' fill='none' stroke-width='1.0959'/>
-<path d='M51.8711-53.293C51.8711-54.3945 50.9766-55.2891 49.8789-55.2891C48.7773-55.2891 47.8867-54.3945 47.8867-53.293C47.8867-52.1953 48.7773-51.3008 49.8789-51.3008C50.9766-51.3008 51.8711-52.1953 51.8711-53.293Z' stroke='#000' fill='none' stroke-width='.89664' stroke-miterlimit='10'/>
-<path d='M54.1289-53.293H99.4841' stroke='#000' fill='none' stroke-width='.89664' stroke-miterlimit='10'/>
-<path d='M99.4841-53.293V31.746093' stroke='#000' fill='none' stroke-width='.89664' stroke-miterlimit='10'/>
-<path d='M-36.578126 31.746093H99.4841' stroke='#000' fill='none' stroke-width='.89664' stroke-miterlimit='10'/>
-<path d='M-46.5-17.8633H-26.66016' stroke='#000' fill='none' stroke-width='1.59404' stroke-miterlimit='10'/>
-<path d='M-46.5-9.3555H-26.66016' stroke='#000' fill='none' stroke-width='1.59404' stroke-miterlimit='10'/>
-<path d='M-36.578126-17.8633V-53.293' stroke='#000' fill='none' stroke-width='.89664' stroke-miterlimit='10'/>
-<path d='M-36.578126 31.746093V-17.8633' stroke='#000' fill='none' stroke-width='.89664' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 -28.1149 -42.6983)'>
-<use x='-36.579912' y='31.745548' xlink:href='#g0-67'/>
-<use x='-29.459397' y='33.239929' xlink:href='#g1-49'/>
-</g>
-<path d='M89.5621-17.8633H109.4061' stroke='#000' fill='none' stroke-width='1.59404' stroke-miterlimit='10'/>
-<path d='M89.5621-9.3555H109.4061' stroke='#000' fill='none' stroke-width='1.59404' stroke-miterlimit='10'/>
-<path d='M99.4841-17.8633V-53.293' stroke='#000' fill='none' stroke-width='.89664' stroke-miterlimit='10'/>
-<path d='M99.4841 31.746093V-17.8633' stroke='#000' fill='none' stroke-width='.89664' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 152.5899 -42.6983)'>
-<use x='-36.579912' y='31.745548' xlink:href='#g0-67'/>
-<use x='-29.459397' y='33.239929' xlink:href='#g1-50'/>
-</g>
-</g>
-</svg>
-</figure>
-
-
-*Figura 5: Il circuito di commutazione dei condensatori delle piastre parallele.*
-
-Sembra strano che ci sia una differenza di energia, visto che il circuito è un sistema chiuso. Tre giovani scienziati, Fermi, Jackson e Feynman, hanno creato teorie diverse per trovare e verificare la fonte corretta di questa energia mancante.
+Sembra strano che vi sia una differenza di energia, dato che il circuito è un sistema chiuso. Tre giovani scienziati, Fermi, Jackson e Feynman, hanno elaborato teorie diverse per individuare e verificare la fonte corretta di questa energia mancante.
 
 **Perdite termiche: Fermi**
 
-Per indagare la causa di questa energia mancante, Fermi presume che debba esistere un carico resistente ohmico $r$ e un'auto-induzione $L$ nel circuito responsabile di $E_\Delta$.
+Per indagare la causa di questa energia mancante, Fermi suppone che nel circuito responsabile di $E_\Delta$ debbano esserci un carico resistivo ohmico $r$ e un'autoinduttanza $L$.
 
-**2. (3 pts.)** Trova la corrente nel circuito $I(t)$ come funzione del tempo e $E_\Delta$ per il circuito.
+**2. (3 punti)** Determina la corrente nel circuito $I(t)$ in funzione del tempo e $E_\Delta$ per il circuito.
 
-**3. (1 pt.)** Per i valori di $r$, si trova la frequenza di oscillazione $\Omega$ di $I(t)$.
+**3. (1 pt.)** Per valori piccoli di $r$, determina la frequenza di oscillazione $\Omega$ di $I(t)$.
 
 **4. (1 pt.)** Per $L = 0$, il ragionamento di Fermi può essere corretto per qualsiasi valore di $r$? Se sì, qual è questo valore di $r$?
 
-**Prospezioni di radiazione di polo: Jackson**
+**Perdite per radiazione dipolare: Jackson**
 
-Jackson crede che l'energia mancante sia dissipata sotto forma di perdite di radiazioni dipoliche a causa dell'accelerazione delle cariche. Egli suppone che il momento di dipolo elettrico del sistema rimanga costante durante il processo, ma il momento magnetico è consentito di variare. Così cerca di determinare le perdite massime possibili da radiazioni. Per questo utilizza la formula di Larmor, che afferma che per piccole velocità relative alla velocità della luce $c$, la potenza totale irradiata che la potenza di radiazione è definita come:
+Jackson ritiene che l'energia mancante venga dissipata sotto forma di perdite per radiazione dipolare dovute all'accelerazione delle cariche. Egli suppone che il momento di dipolo elettrico del sistema rimanga costante durante il processo, ma che il momento magnetico possa variare. Pertanto, cerca di determinare le perdite per radiazione massime possibili. A tal fine, utilizza la formula di Larmor, secondo cui, per velocità piccole rispetto alla velocità della luce $c$, la potenza totale irradiata, dove la potenza di radiazione è definita come:
 
 $$P_r = \frac{\ddot{m}^2}{4\pi\epsilon_0 c^3}$$
 
-dove $m$ è il momento magnetico del circuito in funzione del tempo. Ignorare tutti gli effetti relativistici e il possibile accumulo di carica nei fili rispetto a quello sulle placche condensatori. Inoltre, si noti che non assume alcuna resistenza o autoinduzione nel circuito nel suo modello.
+dove $m$ è il momento magnetico del circuito in funzione del tempo. Si trascurino tutti gli effetti relativistici e l'eventuale accumulo di carica nei fili rispetto a quello sulle armature del condensatore. Inoltre, si noti che nel suo modello egli non assume alcuna resistenza né autoinduttanza nel circuito.
 
-**5. (4 punti)** Trova la dissipazione energetica totale $E_r$ dovuta a questa radiazione.
+**5. (4 punti)** Determina la dissipazione totale di energia $E_r$ dovuta a questa radiazione.
 
-**6. Per quale valore di intervallo di tempo $\Delta\tau$ si prendono le cariche per spostarsi da un condensatore all'altro, la teoria di Jackson può essere ragionevole vera?**
+**6. (1 pt.)** Per quale valore dell'intervallo di tempo $\Delta\tau$, impiegato dalle cariche per spostarsi da un condensatore all'altro, si può ritenere fondata la teoria di Jackson?
 
 **Energia cinetica: Feynman**
 
 Feynman ha la seguente ipotesi:
 
-> L'energia mancante entra nell'energia cinetica dei vettori di carica che vanno da $C_1$ a $C_2$.
+L'energia mancante si trasforma nell'energia cinetica dei portatori di carica che vanno da $C_1$ a $C_2$.
 
-Supponiamo che il percorso libero medio di collisioni dei vettori sia $\lambda > 2\ell$.
+Si assuma che la lunghezza media libera di percorso delle collisioni dei portatori sia $\lambda > 2\ell$.
 
-**7. (4 punti)** Trova l'energia cinetica totale $\Delta K$ acquisita dai vettori durante un trasferimento totale di carica da $C_1$ a $C_2$.
+**7. (4 punti)** Determina l'energia cinetica totale $\Delta K$ acquisita dai portatori durante un trasferimento di carica totale da $C_1$ a $C_2$.
 
-**8. (1 p.t.)** Potrebbe essere una valida ipotesi per spiegare la causa dell'energia mancante? Quando le cariche vengono completamente depositate sulle placche di $C_2$, cosa succede a questa energia cinetica?
+**8. (1 pt.)** Potrebbe essere un'ipotesi valida per spiegare la causa dell'energia mancante? Quando le cariche vengono depositate completamente sulle piastre di $C_2$, che cosa ne è di questa energia cinetica?
 
 **Parte B**
 
-Invece di caricare un condensatore utilizzando l'altro, prendiamo un condensatore di piastra parallela ideale in modo tale che la densità di carica superficiale $\pm\sigma$ sulle sue piastre sia uniforme in entrambe le piastre, e che le cariche siano "fissate" sulla superficie man mano che la piastra si espande. Le dimensioni delle lastre sono $a$, $b$ e la distanza di separazione delle lastre è $d$. La piastra è ora estesa quasi-staticamente da un fattore di $\kappa$ in una delle dimensioni in modo tale che le dimensioni delle piastre condensatori sono ora $\kappa a$, $b$, ma la separazione della piastra rimane $d$.
+Invece di caricare un condensatore utilizzando l'altro, prendiamo un condensatore ideale a piastre parallele tale che la densità di carica superficiale $\pm\sigma$ sulle sue piastre sia uniforme su entrambe le piastre e che le cariche siano "fisse" sulla superficie man mano che la piastra si espande. Le dimensioni delle piastre sono $a$, $b$ e la distanza di separazione tra le piastre è $d$. Ora la piastra viene allungata in modo quasi statico di un fattore $\kappa$ in una delle dimensioni, in modo che le dimensioni delle piastre del condensatore siano ora $\kappa a$, $b$, ma la distanza di separazione tra le piastre rimanga $d$.
 
-**1. (6 punti)** Calcolare il lavoro $dW$ svolto durante lo striscio delle lastre di questo condensatore. Scrivere anche una forma semplificata di questa espressione per $d \ll \kappa a, b$.
+**1. (6 punti)** Calcola il lavoro $dW$ compiuto durante l'allungamento delle piastre di questo condensatore. Scrivi inoltre una forma semplificata di questa espressione per $d \ll \kappa a, b$.
 
-**2. (1 pt.)** In questo caso non vi sono carichi resistivi e, poiché il processo di espansione delle piastre è quasi-statico, non vi è alcun aumento dell'energia cinetica dei portatori di carica. Dove scompare l'energia in questo caso?
+**2. (1 pt.)** In questo caso non ci sono carichi resistivi e, poiché il processo di espansione della piastra è quasi statico, non vi è alcun aumento dell'energia cinetica dei portatori di carica. Dove scompare l'energia in questo caso?
 
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1vwaHW04dv8bo2hUUEJuXjUgvw6pE-BiS/view)
 **Topic:** [[Circuits]], [[Electrostatics]]

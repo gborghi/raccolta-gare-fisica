@@ -10,6 +10,16 @@ pdf: gare di altri paesi/India/biologia/INBO2025-Question.pdf
 cluster: Onde e Oscillazioni
 n_problemi: '56'
 tags:
+  - topic/modern-quantum-physics
+  - topic/thermodynamics
+  - topic/newtonian-mechanics
+  - topic/oscillations-e-waves
+  - topic/electrostatics
+  - topic/kinetic-theory
+  - topic/nuclear-e-particle-physics
+  - topic/fluid-mechanics
+  - topic/rigid-body-statics
+  - topic/wave-optics
   - kg/prova
   - anno/2025
   - paese/India
@@ -34,10 +44,10 @@ iii. Phosphodiester bonds
 iv. Temperature
 
 Options:
-- **A.** i & ii only
-- **B.** ii & iii only
-- **C.** i, ii & iv only
-- **D.** iii & iv only
+(A) i & ii only
+(B) ii & iii only
+(C) i, ii & iv only
+(D) iii & iv only
 
 **Topic:** [[Modern-Quantum Physics]], [[Thermodynamics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Superposition Principle (metodo)|Superposition Principle]]
@@ -48,10 +58,10 @@ Options:
 
 (1 point) When the ciliated tracheal epithelium in isolation is treated with a microtubule depolymerizing drug, which of the following observations is most likely to be made?
 
-- **A.** The number of cilia per unit epithelial surface area will decrease.
-- **B.** The directional beating of the cilia will be lost.
-- **C.** Cilia will become rigid and beat randomly.
-- **D.** The cilia will reduce to 1/4th of its original size.
+(A) The number of cilia per unit epithelial surface area will decrease.
+(B) The directional beating of the cilia will be lost.
+(C) Cilia will become rigid and beat randomly.
+(D) The cilia will reduce to 1/4th of its original size.
 
 **Topic:** [[Newtonian Mechanics]], [[Oscillations & Waves]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -62,10 +72,10 @@ Options:
 
 (1 point) The graph depicts the effect of different salt concentrations on the physical state of a bacterial DNA fragment. Select the most appropriate option that applies to this data.
 
-- **A.** Increasing salt concentration increases the thermolability of the DNA strand.
-- **B.** Repulsion between like charges in DNA is more pronounced in condition P as compared to conditions Q and R.
-- **C.** Increasing salt concentration leads to increased hydrogen bonding between the DNA strands.
-- **D.** If one measures absorbance of the DNA strands at 260 nm, R is likely to show greatest absorbance at any temperature between 70–100°C as compared to P and Q.
+(A) Increasing salt concentration increases the thermolability of the DNA strand.
+(B) Repulsion between like charges in DNA is more pronounced in condition P as compared to conditions Q and R.
+(C) Increasing salt concentration leads to increased hydrogen bonding between the DNA strands.
+(D) If one measures absorbance of the DNA strands at 260 nm, R is likely to show greatest absorbance at any temperature between 70–100°C as compared to P and Q.
 
 <!--fig:start-->
 ![[_attachments/INBO2025-Question/INBO2025-Question_p2_f1.png]]
@@ -81,10 +91,10 @@ Options:
 
 (1 point) Amino acid glutamine is required for cancer cells to survive and proliferate. Enzyme glutaminase breaks down glutamine into glutamate and ammonia. Glutaminase was obtained from two different sources, S1 and S2. Their kinetic properties are shown in the graph. The arrow indicates the concentration of glutamine in the cell environment. Based on the kinetics, can any of these enzymes be considered for possible cancer treatment?
 
-- **A.** Enzyme from S1 can be used more effectively for cancer treatment as it shows higher $V_{\max}$ than S2.
-- **B.** Enzyme S2 is better for cancer treatment as it shows lower $K_M$ value for the substrate.
-- **C.** Both enzymes cannot be used as production of ammonia will be detrimental to the neighbouring normal cells.
-- **D.** Both enzymes are equally effective as both are active at concentrations found in the cell environment.
+(A) Enzyme from S1 can be used more effectively for cancer treatment as it shows higher $V_{\max}$ than S2.
+(B) Enzyme S2 is better for cancer treatment as it shows lower $K_M$ value for the substrate.
+(C) Both enzymes cannot be used as production of ammonia will be detrimental to the neighbouring normal cells.
+(D) Both enzymes are equally effective as both are active at concentrations found in the cell environment.
 
 <!--fig:start-->
 ![[_attachments/INBO2025-Question/INBO2025-Question_p3_f2.png]]
@@ -100,10 +110,10 @@ Options:
 
 (1 point) Plants have constitutive leaf angles that are generally fixed and do not vary much among different growth environments. Several species however have the ability to actively adjust their leaf angles. Leaf angle is defined as the angle between the leaf blade plane and the horizontal plane. Which of the following condition is likely to decrease the leaf angle of a plant?
 
-- **A.** Environmental stress such as temperature rise.
-- **B.** Environmental stress such as drought.
-- **C.** Sustained flooding leading to plant submergence.
-- **D.** Plants growing with dense canopy overhead.
+(A) Environmental stress such as temperature rise.
+(B) Environmental stress such as drought.
+(C) Sustained flooding leading to plant submergence.
+(D) Plants growing with dense canopy overhead.
 
 **Topic:** [[Newtonian Mechanics]], [[Thermodynamics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -116,10 +126,10 @@ Options:
 
 The section was subsequently dried and exposed to an X-ray film in a dark room for a week. After development of the film, which one of the following patterns would be observed?
 
-- **A.** [figure a]
-- **B.** [figure b]
-- **C.** [figure c]
-- **D.** [figure d]
+(A) [figure a]
+(B) [figure b]
+(C) [figure c]
+(D) [figure d]
 
 <!--fig:start-->
 ![[_attachments/INBO2025-Question/INBO2025-Question_p3_f3.png]]
@@ -139,10 +149,10 @@ The section was subsequently dried and exposed to an X-ray film in a dark room f
 
 (1 point) How many molecules of CO$_2$ need to be fixed to complete one Calvin cycle and regenerate RuBP?
 
-- **A.** 1
-- **B.** 2
-- **C.** 3
-- **D.** 4
+(A) 1
+(B) 2
+(C) 3
+(D) 4
 
 **Topic:** [[Thermodynamics]], [[Modern-Quantum Physics]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -162,10 +172,10 @@ The section was subsequently dried and exposed to an X-ray film in a dark room f
 
 Based on the observations, select the correct option.
 
-- **A.** Both M and H are short day plants.
-- **B.** M is a short day plant while H is a long day plant.
-- **C.** M is a long day plant while H is a short day plant.
-- **D.** M is a long day plant while H is a day neutral plant.
+(A) Both M and H are short day plants.
+(B) M is a short day plant while H is a long day plant.
+(C) M is a long day plant while H is a short day plant.
+(D) M is a long day plant while H is a day neutral plant.
 
 <!--fig:start-->
 ![[_attachments/INBO2025-Question/INBO2025-Question_p4_f5.png]]
@@ -181,10 +191,10 @@ Based on the observations, select the correct option.
 
 (1 point) Several mechanisms have evolved in plants that avoid self-pollination. In a plant, one such mechanism is seen in the growing pollen tube. If the incompatibility gene is expressed during the development of pollen tube, the style and stigma block further growth of pollen tube. This mechanism, operative between pollen tube and style-stigma, respectively is:
 
-- **A.** haploid and diploid genome incompatibility.
-- **B.** diploid and diploid genome incompatibility.
-- **C.** haploid and haploid genome incompatibility.
-- **D.** diploid and haploid genome incompatibility.
+(A) haploid and diploid genome incompatibility.
+(B) diploid and diploid genome incompatibility.
+(C) haploid and haploid genome incompatibility.
+(D) diploid and haploid genome incompatibility.
 
 **Topic:** [[Modern-Quantum Physics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Symmetry Argument (metodo)|Symmetry Argument]]
@@ -195,10 +205,10 @@ Based on the observations, select the correct option.
 
 (1 point) In *Mirabilis* plant, inheritance of leaf colour is due to plastids. If pollen grains from a variegated branch are used to pollinate the stigma of a flower from a green branch, it will result in plants with:
 
-- **A.** only green leaves.
-- **B.** only variegated leaves.
-- **C.** green, yellow and variegated leaves
-- **D.** both green and variegated leaves.
+(A) only green leaves.
+(B) only variegated leaves.
+(C) green, yellow and variegated leaves
+(D) both green and variegated leaves.
 
 **Topic:** [[Modern-Quantum Physics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Statistical Averaging (metodo)|Statistical Averaging]]
@@ -211,10 +221,10 @@ Based on the observations, select the correct option.
 
 The structures designated as P – S, respectively, are:
 
-- **A.** plasmalemma, middle lamella, primary cell wall, secondary cell wall
-- **B.** Golgi bodies, primary cell wall, lignin, secondary cell wall
-- **C.** Golgi bodies, plasma membrane, primary cell wall, secondary cell wall
-- **D.** endoplasmic reticulum, plasma membrane, middle lamella, primary cell wall
+(A) plasmalemma, middle lamella, primary cell wall, secondary cell wall
+(B) Golgi bodies, primary cell wall, lignin, secondary cell wall
+(C) Golgi bodies, plasma membrane, primary cell wall, secondary cell wall
+(D) endoplasmic reticulum, plasma membrane, middle lamella, primary cell wall
 
 <!--fig:start-->
 ![[_attachments/INBO2025-Question/INBO2025-Question_p5_f6.png]]
@@ -230,10 +240,10 @@ The structures designated as P – S, respectively, are:
 
 (1 point) Marine sponges exhibit filter feeding wherein the water is taken into their body. The cells such as archaeocytes and choanocytes (collar cells) are instrumental in the process of digesting the ingested food. The waste is removed through the outward movement of water. Which of the following correctly depicts the sequence of events during the ingestion and digestion in a sponge?
 
-- **A.** Food particles → Osculum → Archaeocytes → Choanocytes → Intracellular digestion → distributed to other cells of the body → Undigested food expelled through ostia
-- **B.** Food particles → Ostia → Archaeocytes → Choanocytes → Intracellular digestion → distributed to other cells of the body → Undigested food expelled through osculum
-- **C.** Food particles → Ostia → Choanocytes → Intracellular digestion → Archaeocytes → distributed to other cells of the body → Undigested food expelled through osculum
-- **D.** Food particles → Osculum → Choanocytes → Intracellular digestion → Archaeocytes → distributed to other cells of the body → Undigested food expelled through ostia
+(A) Food particles → Osculum → Archaeocytes → Choanocytes → Intracellular digestion → distributed to other cells of the body → Undigested food expelled through ostia
+(B) Food particles → Ostia → Archaeocytes → Choanocytes → Intracellular digestion → distributed to other cells of the body → Undigested food expelled through osculum
+(C) Food particles → Ostia → Choanocytes → Intracellular digestion → Archaeocytes → distributed to other cells of the body → Undigested food expelled through osculum
+(D) Food particles → Osculum → Choanocytes → Intracellular digestion → Archaeocytes → distributed to other cells of the body → Undigested food expelled through ostia
 
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Continuity Equation (metodo)|Continuity Equation]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -246,10 +256,10 @@ The structures designated as P – S, respectively, are:
 
 The length ratio of the power arm and load arm determines whether a particular lever can exert a stronger force over a short distance or is better at translating force into large movements. Systems I and II in the human body with the load arm to power arm ratios of 2:1 and 5:1 are respectively found in:
 
-- **A.** Arm and skull
-- **B.** Leg and arm
-- **C.** Hip and neck
-- **D.** Jaw and leg
+(A) Arm and skull
+(B) Leg and arm
+(C) Hip and neck
+(D) Jaw and leg
 
 <!--fig:start-->
 ![[_attachments/INBO2025-Question/INBO2025-Question_p6_f7.png]]
@@ -271,10 +281,10 @@ The length ratio of the power arm and load arm determines whether a particular l
 
 Which of the following would represent the correct trend (relationship) in the aortic pressure (P), atrial pressure (Q) and ventricular pressure (R) at the start of left ventricular ejection of blood?
 
-- **A.** R > P > Q
-- **B.** P > Q > R
-- **C.** P > R > Q
-- **D.** P = R > Q
+(A) R > P > Q
+(B) P > Q > R
+(C) P > R > Q
+(D) P = R > Q
 
 <!--fig:start-->
 ![[_attachments/INBO2025-Question/INBO2025-Question_p7_f9.png]]
@@ -290,10 +300,10 @@ Which of the following would represent the correct trend (relationship) in the a
 
 (1 point) TONPG is a compound which is toxic to *E. coli*. This is transported into the cell by lactose permease, the protein encoded by *lac Y* gene of the lactose operon. TONPG is not cleaved by β-galactosidase (encoded by *lac Z* gene). TONPG can be used to isolate mutants of the lactose operon. Which one of the following mutants can be isolated using TONPG?
 
-- **A.** Mutants of *lac Z*, which do not make β-galactosidase.
-- **B.** Mutants of *lac Y*, which do not make permease.
-- **C.** Mutants of the *lac I* gene which do not make a functional repressor protein.
-- **D.** Constitutive mutants in the operator region of the lactose operon.
+(A) Mutants of *lac Z*, which do not make β-galactosidase.
+(B) Mutants of *lac Y*, which do not make permease.
+(C) Mutants of the *lac I* gene which do not make a functional repressor protein.
+(D) Constitutive mutants in the operator region of the lactose operon.
 
 **Topic:** [[Modern-Quantum Physics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Symmetry Argument (metodo)|Symmetry Argument]]
@@ -304,10 +314,10 @@ Which of the following would represent the correct trend (relationship) in the a
 
 (1 point) Two genotypes of a bacterial species, M and N, were found to grow at 10% (growth rate = 1.10) and 5% (growth rate = 1.05), respectively, per generation at 37°C in LB media. In an experiment, $10^3$ bacterial cells of each genotype were taken together in a flask and the growth was observed for 500 generations under non-limiting nutrient conditions at 37°C in LB media. Assuming no new mutations would arise during the experiment, which one of the following statements is true regarding this experiment?
 
-- **A.** After 500 generations, the number cells corresponding to genotype M will be 2 times more than genotype N.
-- **B.** The frequency of genotype N decreases progressively and eventually; genotype M will approach 100% and genotype N will approach 0% of the total population.
-- **C.** Genotype M will never approach 100% and genotype N will never approach 0% as both genotypes exhibit positive growth rate of > 1.
-- **D.** The genotype proportions would stabilize after some generations and reach an equilibrium.
+(A) After 500 generations, the number cells corresponding to genotype M will be 2 times more than genotype N.
+(B) The frequency of genotype N decreases progressively and eventually; genotype M will approach 100% and genotype N will approach 0% of the total population.
+(C) Genotype M will never approach 100% and genotype N will never approach 0% as both genotypes exhibit positive growth rate of > 1.
+(D) The genotype proportions would stabilize after some generations and reach an equilibrium.
 
 **Topic:** [[Kinetic Theory]], [[Thermodynamics]]
 **Metodi:** [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[Statistical Averaging (metodo)|Statistical Averaging]]
@@ -320,10 +330,10 @@ Which of the following would represent the correct trend (relationship) in the a
 
 Which of them is/are example/s of microevolution? In the figure, continuous line represents the wing span size (in cm) distribution of the population. The dotted line represents the same observed after one year.
 
-- **A.** P only
-- **B.** P and R only
-- **C.** Q, R and S only
-- **D.** Q and S only
+(A) P only
+(B) P and R only
+(C) Q, R and S only
+(D) Q and S only
 
 <!--fig:start-->
 ![[_attachments/INBO2025-Question/INBO2025-Question_p8_f10.png]]
@@ -347,10 +357,10 @@ iii. This is an example of counter selection against spot colour due to predatio
 iv. The result of the study supports directional selection.
 
 Options:
-- **A.** i and iv only
-- **B.** i, ii and iii
-- **C.** iii and iv only
-- **D.** iv only
+(A) i and iv only
+(B) i, ii and iii
+(C) iii and iv only
+(D) iv only
 
 <!--fig:start-->
 ![[_attachments/INBO2025-Question/INBO2025-Question_p8_f11.png]]
@@ -376,10 +386,10 @@ iii. If the ecotone is between a forest and an agricultural land, it is benefici
 iv. An ecotone such as a wetland serves as a buffer by protecting adjacent ecosystems.
 
 Options:
-- **A.** i and ii only
-- **B.** ii and iv only
-- **C.** iii only
-- **D.** ii, iii and iv only
+(A) i and ii only
+(B) ii and iv only
+(C) iii only
+(D) ii, iii and iv only
 
 **Topic:** [[Newtonian Mechanics]], [[Thermodynamics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Statistical Averaging (metodo)|Statistical Averaging]]
@@ -392,10 +402,10 @@ Options:
 
 The interaction between the two species is:
 
-- **A.** Competitive exclusion
-- **B.** Intraspecific competition
-- **C.** Amensalism
-- **D.** Asymmetric competition
+(A) Competitive exclusion
+(B) Intraspecific competition
+(C) Amensalism
+(D) Asymmetric competition
 
 <!--fig:start-->
 ![[_attachments/INBO2025-Question/INBO2025-Question_p9_f13.png]]
@@ -411,10 +421,10 @@ The interaction between the two species is:
 
 (1 point) If volcanic eruptions take place and a land becomes barren, the correct order of succession would be:
 
-- **A.** Lichens → Bryophytes → Shrubs → Trees → Climax community.
-- **B.** Shrubs → Small trees → Bigger trees → Climax community.
-- **C.** Algae → Bryophytes → Shrubs → Climax community.
-- **D.** Lichens → Big trees → Climax community.
+(A) Lichens → Bryophytes → Shrubs → Trees → Climax community.
+(B) Shrubs → Small trees → Bigger trees → Climax community.
+(C) Algae → Bryophytes → Shrubs → Climax community.
+(D) Lichens → Big trees → Climax community.
 
 **Topic:** [[Thermodynamics]], [[Newtonian Mechanics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Conservation of Energy (metodo)|Conservation of Energy]]
@@ -427,10 +437,10 @@ The interaction between the two species is:
 
 Only during the period of May to July, standing crop biomass of producer and primary consumer forms an inverted pyramid. Which two lines represent phytoplankton and zooplankton respectively?
 
-- **A.** R and P
-- **B.** R and S
-- **C.** Q and P
-- **D.** S and P
+(A) R and P
+(B) R and S
+(C) Q and P
+(D) S and P
 
 <!--fig:start-->
 ![[_attachments/INBO2025-Question/INBO2025-Question_p10_f14.png]]
@@ -454,10 +464,10 @@ Only during the period of May to July, standing crop biomass of producer and pri
 
 Which genetic type of dandelions is most likely to be a K-selected population?
 
-- **A.** P
-- **B.** Q
-- **C.** R
-- **D.** S
+(A) P
+(B) Q
+(C) R
+(D) S
 
 **Topic:** [[Newtonian Mechanics]], [[Kinetic Theory]]
 **Metodi:** [[Statistical Averaging (metodo)|Statistical Averaging]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -478,10 +488,10 @@ Which genetic type of dandelions is most likely to be a K-selected population?
 | F | 11 | 10 | 0 |
 | G | 1 | 3 | 10 |
 
-- **A.** Habitat Y, Habitat Z and Habitat X
-- **B.** Habitat X, Habitat Y and Habitat Z
-- **C.** Habitat Z, Habitat Y and Habitat X
-- **D.** Habitat Y, Habitat X and Habitat Z
+(A) Habitat Y, Habitat Z and Habitat X
+(B) Habitat X, Habitat Y and Habitat Z
+(C) Habitat Z, Habitat Y and Habitat X
+(D) Habitat Y, Habitat X and Habitat Z
 
 **Topic:** [[Kinetic Theory]], [[Thermodynamics]]
 **Metodi:** [[Statistical Averaging (metodo)|Statistical Averaging]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
@@ -498,10 +508,10 @@ Which genetic type of dandelions is most likely to be a K-selected population?
 | Y | 25 | 65 | 10 |
 | Z | 20 | 40 | 40 |
 
-- **A.** X-Ruderal, Y-Stress-tolerant competitors and Z-Stress tolerant ruderals
-- **B.** X-Competitive, Y-Ruderal and Z-Competitive ruderals
-- **C.** X-Stress tolerant competitors, Y-Competitive and Z-Stress tolerant competitors
-- **D.** X-Stress tolerant competitors, Y-Competitive ruderals and Z-Stress tolerant ruderals
+(A) X-Ruderal, Y-Stress-tolerant competitors and Z-Stress tolerant ruderals
+(B) X-Competitive, Y-Ruderal and Z-Competitive ruderals
+(C) X-Stress tolerant competitors, Y-Competitive and Z-Stress tolerant competitors
+(D) X-Stress tolerant competitors, Y-Competitive ruderals and Z-Stress tolerant ruderals
 
 <!--fig:start-->
 ![[_attachments/INBO2025-Question/INBO2025-Question_p11_f15.png]]
@@ -519,10 +529,10 @@ Which genetic type of dandelions is most likely to be a K-selected population?
 
 I, II and III respectively represent:
 
-- **A.** fighting, feeding and scanning
-- **B.** scanning, feeding and fighting
-- **C.** fighting, scanning and feeding
-- **D.** feeding, fighting and scanning
+(A) fighting, feeding and scanning
+(B) scanning, feeding and fighting
+(C) fighting, scanning and feeding
+(D) feeding, fighting and scanning
 
 <!--fig:start-->
 ![[_attachments/INBO2025-Question/INBO2025-Question_p12_f16.png]]
@@ -547,10 +557,10 @@ I, II and III respectively represent:
 
 P, Q, R and S respectively most likely are:
 
-- **A.** mouse, chicken, zebrafish, honeybee
-- **B.** human, zebrafish, honeybee, chicken
-- **C.** zebrafish, frog, wasp, chicken
-- **D.** mouse, honeybee, zebrafish, human
+(A) mouse, chicken, zebrafish, honeybee
+(B) human, zebrafish, honeybee, chicken
+(C) zebrafish, frog, wasp, chicken
+(D) mouse, honeybee, zebrafish, human
 
 **Topic:** [[Modern-Quantum Physics]], [[Newtonian Mechanics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Statistical Averaging (metodo)|Statistical Averaging]]
@@ -642,9 +652,9 @@ d. Both 'I' and 'II' will show equal nuclease digestion values, but different ab
 
 Here C, S, N and Y represent Cysteine, Serine, Asparagine and Tyrosine respectively. Place tick marks (✔) in the appropriate boxes to indicate the correct options for each of the question A – C. (Note: Only a completely correct row will be given points.)
 
-- **A.** Location of the protein
-- **B.** Likely site of phosphorylation
-- **C.** Likely site of glycosylation
+(A) Location of the protein
+(B) Likely site of phosphorylation
+(C) Likely site of glycosylation
 
 <!--fig:start-->
 ![[_attachments/INBO2025-Question/INBO2025-Question_p15_f19.png]]
@@ -724,10 +734,10 @@ iv. X = Dioecious, Y = Monoecious
 
 Choose the correct option and put a tick mark (✔) in the appropriate box.
 
-- **A.** iii only
-- **B.** i and iv
-- **C.** i and iii
-- **D.** ii and iii
+(A) iii only
+(B) i and iv
+(C) i and iii
+(D) ii and iii
 
 **Topic:** [[Modern-Quantum Physics]], [[Newtonian Mechanics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Symmetry Argument (metodo)|Symmetry Argument]]
@@ -802,9 +812,9 @@ Based on their characteristics, assign the type/s of flower/s (i – vii) that i
 
 (C) If cells P and Q are now placed next to each other, then the movement of water will be:
 
-- **A.** P → Q
-- **B.** Q → P
-- **C.** No net movement
+(A) P → Q
+(B) Q → P
+(C) No net movement
 
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
@@ -878,10 +888,10 @@ d. Breathing rate shows a continuous inverse trend in relation to the O$_2$ cont
 
 1, 2, 3 and 4 most likely respectively represent oxygen stores in which of the following parts? Choose the correct option and put a tick mark (✔) in the appropriate box.
 
-- **A.** Blood; lungs; body fluids other than blood; myoglobin
-- **B.** Myoglobin; lungs; body fluids other than blood; blood
-- **C.** Lungs; blood; myoglobin; body fluids other than blood
-- **D.** Myoglobin; lungs; blood; body fluids other than blood
+(A) Blood; lungs; body fluids other than blood; myoglobin
+(B) Myoglobin; lungs; body fluids other than blood; blood
+(C) Lungs; blood; myoglobin; body fluids other than blood
+(D) Myoglobin; lungs; blood; body fluids other than blood
 
 <!--fig:start-->
 ![[_attachments/INBO2025-Question/INBO2025-Question_p21_f27.png]]

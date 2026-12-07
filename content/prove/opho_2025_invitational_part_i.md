@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OPhO 2025 — Invitational Part I — Quesito 1" data-tags="kg/prova,paese/International,comp/OPhO,topic/magnetism,argomento/elettromagnetismo,difficolta/5,multidisciplina/multi,object/coil,object/black-hole"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OPhO 2025 — Invitational Part I — Quesito 1" data-tags="kg/prova,paese/International,comp/OPhO,topic/magnetism,argomento/elettromagnetismo,difficolta/5,multidisciplina/multi,object/coil,object/black-hole,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -68,47 +68,43 @@ A black hole of mass $M$ travels at speed $v$ through a medium with density $\rh
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Teoria 1 Domanda 10 punti]**
+**Domanda teorica 1 [10 punti]**
 
-Questo problema consiste in due parti indipendenti.
+Questo problema è composto da due parti indipendenti.
 
 ### A. Magnetosfera [5 punti]
 
-Il ferro è un materiale * morbido ferromagnetico*, il che significa che ha una relativa permeabilità $\mu_r \gg 1$ e zero magnetizzazione intrinseca.
+Il ferro è un materiale *ferromagnetico tenero*, il che significa che ha una permeabilità relativa $\mu_r \gg 1$ e una magnetizzazione intrinseca nulla.
 
-**(A.1)** Mostra che il campo magnetico alla superficie di un corpo di ferro è approssimativamente perpendicolare alla superficie. [0,5 pts]
+**(A.1)** Dimostrare che il campo magnetico sulla superficie di un corpo di ferro è approssimativamente perpendicolare alla superficie. [0,5 punti]
 
-Un emisfero di ferro di raggio $R$ si trova faccia a faccia su un piano di ferro molto grande. Supponiamo che ci sia un piccolo spazio aereo tra il piano e il fondo dell'emisfero (con relativa permeabilità 1). Un sottile ciclo di conduttore di raggio $\alpha R$ è centrato a una distanza $\beta R$ sopra l'emisfero e ha una corrente $I$ che fluisce attraverso di esso.
+Un emisfero di ferro di raggio $R$ giace con la faccia convessa rivolta verso il basso su un piano di ferro molto grande. Si assuma che vi sia una piccola intercapedine d'aria tra il piano e il fondo dell'emisfero (con permeabilità relativa 1). Un sottile anello conduttore di raggio $\alpha R$ ha il proprio centro a una distanza $\beta R$ al di sopra dell'emisfero e attraverso di esso scorre una corrente di valore $I$.
 
 ![[OPhO_2025_Invitational_Part_I_p4_f1.png]]
 
-**(A.2)** Trova la forza magnetica netta sull'emisfero. [3 punti] *Dare la risposta in termini di integrale*
+**(A.2)** Determina la forza magnetica risultante sull'emisfero. [3 punti] *Esprimi la risposta tramite l'integrale*
 
-$$
-J(k) = \int_0^{2\pi} \frac{\cos(\phi)}{(k - \cos(\phi))^{3/2}}\, d\phi.
-$$
+$$ J(k) = \int_0^{2\pi} \frac{\cos(\phi)}{(k - \cos(\phi))^{3/2}}\, d\phi. $$
 
-**(A.3)** Trova numericamente il valore massimo di $\alpha$ in modo tale che l'emisfero possa essere sollevato, supponendo che $\beta$ e $I$ possano essere scelti liberamente. [0,5 pts]
+**(A.3)** Determina numericamente il valore massimo di $\alpha$ tale che l'emisfero possa essere sollevato, supponendo che $\beta$ e $I$ possano essere scelti liberamente. [0,5 punti]
 
-**(A.4)** Trova un'equazione per il valore massimo di $\beta$ tale da poter sollevare l'emisfero, supponendo che $\alpha$ e $I$ possano essere scelti liberamente. [1 pt]
+**(A.4)** Trova un'equazione per il valore massimo di $\beta$ tale che l'emisfero possa essere sollevato, supponendo che $\alpha$ e $I$ possano essere scelti liberamente. [1 pt]
 
-### B. World Eater [5 punti]
+### B. Divoratore di Mondi [5 punti]
 
-Secondo la relatività generale, la distanza di una particella $r$ da un buco nero di massa $M$ obbedisce:
+Secondo la relatività generale, la distanza $r$ di una particella da un buco nero di massa $M$ obbedisce a:
 
-$$
-\frac{\mathrm{d}^2 r}{\mathrm{d}\tau^2} = -\frac{GM}{r^2} + \frac{\ell^2}{r^3} - \frac{3GM\ell^2}{c^2 r^4}
-$$
+$$ \frac{\mathrm{d}^2 r}{\mathrm{d}\tau^2} = -\frac{GM}{r^2} + \frac{\ell^2}{r^3} - \frac{3GM\ell^2}{c^2 r^4} $$
 
-Qui, $\tau$ è il tempo appropriato della particella e $\ell$ è il suo momento angolare conservato per unità di massa intorno al buco nero.
+Qui, $\tau$ è il tempo proprio della particella e $\ell$ è il suo momento angolare conservato per unità di massa attorno al buco nero.
 
-Un buco nero di massa $M$ viaggia a velocità $v$ attraverso un mezzo di densità $\rho$, accumulando massa mentre si muove. Vicino al buco nero, il campo gravitazionale è così forte che si può trattare il mezzo come un fluido di particelle non interagiscono. Supponiamo che $(\rho G^3 M^2)^{1/6} \ll v \ll c$.
+Un buco nero di massa $M$ si muove a una velocità di $v$ attraverso un mezzo avente densità $\rho$, accrescendo la propria massa durante il moto. In prossimità del buco nero, il campo gravitazionale è così intenso che si può trattare il mezzo come un fluido costituito da particelle non interagenti. Si assuma che $(\rho G^3 M^2)^{1/6} \ll v \ll c$.
 
-**(B.1)** Trova il tasso di aumento della massa del buco nero. [1.5]
+**(B.1)** Determina il tasso di aumento della massa del buco nero. [1.5]
 
-**(B.2)** Trova la forza di resistenza sul buco nero, trascurando l'interazione gravitazionale del mezzo con se stesso. Spiegate qualitativamente il vostro risultato. [2]
+**(B.2)** Determina la forza di trascinamento agente sul buco nero, trascurando l'interazione gravitazionale del mezzo con se stesso. Spiega qualitativamente il tuo risultato. [2]
 
-**(B.3)** Inclusa l'interazione gravitazionale del mezzo con se stesso, si deve dare una stima asimptotica della forza di trazione. [1.5]
+**(B.3)** Tenendo conto dell'interazione gravitazionale del mezzo con se stesso, fornire una stima asintotica della forza di trascinamento. [1.5]
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1Arq_stTYAbJ6dE35XjXGP7LuvPV9C6AZ/view)
 **Topic:** [[Magnetism]], [[Astrophysics]]
@@ -118,7 +114,7 @@ Un buco nero di massa $M$ viaggia a velocità $v$ attraverso un mezzo di densit�
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OPhO 2025 — Invitational Part I — Quesito 2" data-tags="kg/prova,paese/International,comp/OPhO,topic/geometric-optics,argomento/ottica,difficolta/5,multidisciplina/multi,object/mirror,object/gas"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OPhO 2025 — Invitational Part I — Quesito 2" data-tags="kg/prova,paese/International,comp/OPhO,topic/geometric-optics,argomento/ottica,difficolta/5,multidisciplina/multi,object/mirror,object/gas,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -151,23 +147,23 @@ Let $S$ be a two-dimensional, simply connected room with perfectly reflecting wa
 
 <div class="qlang-split" data-lang="it"></div>
 
-Teoria Domanda 2 [10 punti]
+**Domanda teorica 2 [10 punti]**
 
-Questo problema consiste in due parti indipendenti.
+Questo problema è composto da due parti indipendenti.
 
-### A. L'illuminazione efficiente [5,5 punti]
+### A. Illuminazione efficiente [5,5 punti]
 
-Che il $S$ sia una stanza bidimensionale, semplicemente connessa con pareti perfettamente riflessive, illuminata da fonti luminose omnidirezionali situate all'interno della stanza. Lavoriamo rigorosamente nel regime dell'ottica geometrica e trascuriamo tutti i riflessi fuori da angoli non differenziabili. Le fonti non influenzano la luce che passa attraverso di loro.
+Sia $S$ una stanza bidimensionale semplicemente connessa, con pareti perfettamente riflettenti, illuminata da sorgenti luminose omnidirezionali collocate all'interno della stanza. Operiamo rigorosamente nel regime dell'ottica geometrica e trascuriamo tutte le riflessioni sugli angoli non differenziabili. Le sorgenti non influenzano la luce che le attraversa.
 
-**(A.1)** Per qualsiasi configurazione di fonti di punto $n \ge 2$ distinte, costruire $S$ in modo tale che le parti della stanza illuminate da ciascuna fonte siano disconseguite e la superficie totale illuminata sia uguale alla superficie di $S$. Segna due esempi concreti della tua costruzione che differiscono in più di un senso banale. [1 pt]
+**(A.1)** Per una qualsiasi configurazione data di $n \ge 2$ sorgenti puntiformi distinte, costruire $S$ in modo che le parti della stanza illuminate da ciascuna sorgente siano disgiunte e che l'area illuminata totale sia uguale all'area di $S$. Disegnare a mano due esempi concreti della propria costruzione che differiscano in modo non banale. [1 pt]
 
-**(A.2)** Ora, per un numero finito di fonti $n \ge 2$ che sono regioni 2D finite, disconnesse e semplicemente collegate, la cui forma e collocazione sono **della vostra scelta**, costruire $S$ soddisfacendo le condizioni della parte (a). Sketta la tua costruzione di $S$ e indica la forma e la posizione della fonte scelte. [2 punti]
+**(A.2)** Ora, per un numero finito $n \ge 2$ di sorgenti costituite da regioni 2D finite, disgiunte e semplicemente connesse, la cui forma e collocazione sono **a tua scelta**, costruisci $S$ in modo da soddisfare le condizioni della parte (a). Disegna uno schizzo della tua costruzione di $S$ e indica la forma e la collocazione scelte per la sorgente. [2 punti]
 
-**(A.3)** Allo stesso modo, per tutte le fonti **arbitrarie** $n \ge 2$ che sono regioni 2D finite, disconnesse e semplicemente connesse, descrivere come generalmente costruire $S$ soddisfacendo le condizioni della parte (a). Sine di un possibile esempio della tua costruzione, che differisce in più di un senso banale dalla tua risposta alla parte (b). [2,5 punti]
+**(A.3)** Allo stesso modo, per qualsiasi **arbitrarie** sorgenti $n \ge 2$ che siano regioni 2D finite, disgiunte e semplicemente connesse, descrivere come costruire in generale $S$ in modo da soddisfare le condizioni della parte (a). Disegnare uno schizzo di un possibile esempio della propria costruzione, tale da differire in modo non banale dalla propria risposta alla parte (b). [2,5 pt]
 
 ### B. Gas Gas Gas [4,5 punti]
 
-**(B.1)** Considera una nuvola di gas viscosa di portata finita che orbita attorno a una massa centrale dominante. Prove che non esiste una soluzione stabile o periodica. Non assumere alcuna equazione specifica di stato (cioè rapporto tra $P$ e $\rho$). [4.5 punti] *Nota: Le soluzioni che non dimostrano l'assenza di minimi locali non riceveranno punti. Le soluzioni che dimostrano il risultato nel caso di un disco riceveranno metà dei punti.*
+**(B.1)** Si consideri una nube gassosa viscosa di estensione finita in orbita attorno a una massa centrale dominante. Dimostrare che non esiste alcuna soluzione stazionaria né periodica. Non si assuma alcuna equazione di stato specifica (ossia alcuna relazione tra $P$ e $\rho$). [4,5 punti] *Nota: le soluzioni che non dimostrano la non esistenza di minimi locali non riceveranno alcun punto. Le soluzioni che dimostrano il risultato nel caso di un disco riceveranno metà dei punti.*
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1Arq_stTYAbJ6dE35XjXGP7LuvPV9C6AZ/view)
 **Topic:** [[Geometric Optics]], [[Fluid Mechanics]]
@@ -177,7 +173,7 @@ Che il $S$ sia una stanza bidimensionale, semplicemente connessa con pareti perf
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OPhO 2025 — Invitational Part I — Quesito 3" data-tags="kg/prova,paese/International,comp/OPhO,topic/thermodynamics,argomento/termodinamica,difficolta/5,multidisciplina/multi"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OPhO 2025 — Invitational Part I — Quesito 3" data-tags="kg/prova,paese/International,comp/OPhO,topic/thermodynamics,argomento/termodinamica,difficolta/5,multidisciplina/multi,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -240,53 +236,53 @@ In previous sections we have considered that the blade remains on top of the liq
 
 <div class="qlang-split" data-lang="it"></div>
 
-Teoria Domanda 3 [10 punti]
+**Domanda teorica 3 [10 punti]**
 
-### On Ice
+### Sul ghiaccio [10 punti]
 
-Un pattinatore patina su ghiaccio in una giornata secca con temperatura ambiente $T_0$. Il pattinatore ha una massa $M = 60$ kg e i pattinatori hanno una superficie totale $A_\text{skate} = 5 \times 10^{-4}\ \mathrm{m^2}$ e una lunghezza $L = 10$ cm in contatto con il ghiaccio. Il pattinatore si sta muovendo in avanti a una velocità $v = 1\ \tfrac{\mathrm{m}}{\mathrm{s}}$. Durante la domanda, potreste presumere che le puntate siano perfettamente verticali.
+Un pattinatore sta pattinando sul ghiaccio in una giornata secca con una temperatura ambiente di $T_0$. Il pattinatore ha una massa di $M = 60$ kg, e i pattini hanno un'area totale di contatto con il ghiaccio pari a $A_\text{skate} = 5 \times 10^{-4}\ \mathrm{m^2}$ e una lunghezza di $L = 10$ cm. Il pattinatore si muove in avanti con una velocità di $v = 1\ \tfrac{\mathrm{m}}{\mathrm{s}}$. Per tutta la durata del quesito, si può assumere che i pattini siano perfettamente verticali.
 
-L'obiettivo di questa domanda è quello di considerare gli effetti fisici che influenzano lo scivolo.
+Lo scopo di questa domanda è considerare gli effetti fisici che influenzano il pattinaggio.
 
-**(A.1)** Calcolare il punto di fusione del ghiaccio direttamente sotto la pattinata in termini di quantità indicate, la densità dell'acqua a $0^\circ C$ $\rho_w = 0.9998 \tfrac{\mathrm{g}}{\mathrm{cm^3}}$, la densità del ghiaccio a $0^\circ C$ $\rho_i = 0.9168 \tfrac{\mathrm{g}}{\mathrm{cm^3}}$, il calore latente di fusione dell'acqua $L_f = 334 \tfrac{\mathrm{kJ}}{\mathrm{kg}}$ e $T_m = 273.15$ K è la temperatura alla quale il ghiaccio si scioglie in condizioni standard. [0,8 pts]
+**(A.1)** Stimare il punto di fusione del ghiaccio direttamente sotto il pattino in termini delle grandezze date, della densità dell'acqua a $0^\circ C$ $\rho_w = 0.9998 \tfrac{\mathrm{g}}{\mathrm{cm^3}}$, della densità del ghiaccio a $0^\circ C$ $\rho_i = 0.9168 \tfrac{\mathrm{g}}{\mathrm{cm^3}}$, del calore latente di fusione dell'acqua $L_f = 334 \tfrac{\mathrm{kJ}}{\mathrm{kg}}$ e di $T_m = 273.15$ K, che è la temperatura a cui il ghiaccio fonde in condizioni standard. [0.8 punti]
 
-In quale regime si prevede che la fusione del ghiaccio dovuta alla pressione della lama sia significativa? [0,2 pts]
+**(A.2)** In quale regime ti aspetti che la fusione del ghiaccio dovuta alla pressione della lama sia significativa? [0,2 punti]
 
-Per quanto riguarda la parte (B), presumiamo che $T_0$ sia contenuta nel regime in cui l'effetto considerato in (A) sia significativo. Non **non** fare questa ipotesi per il resto della domanda.
+Per la parte (B), supponiamo che $T_0$ si trovi all'interno del regime in cui l'effetto che abbiamo considerato in (A) è significativo. **Non** fare questa supposizione per il resto della domanda.
 
-Oltre alla pressione della lama, le forze intermolecolari svolgono anche un ruolo per creare acqua di fusione sulla superficie del ghiaccio. La forza tra una molecola di vapore d'acqua e una molecola di ghiaccio con uno strato liquido che li separa può essere modellata da
+Oltre alla pressione della lama, anche le forze intermolecolari contribuiscono a creare acqua di fusione sulla superficie del ghiaccio. La forza tra una molecola di vapore acqueo e una molecola di ghiaccio, con uno strato liquido che le separa, può essere modellata mediante
 
 $$
 U(r) = \frac{C}{r^6} \tag{1}
 $$
 
-dove $C$ è una costante che determina la forza delle forze intermolecolari e $r$ è la separazione tra le due molecole.
+dove $C$ è una costante che determina l'intensità delle forze intermolecolari, e $r$ è la distanza tra le due molecole.
 
-**(B.1)** Considerando solo l'interazione tra i livelli di vapore e ghiaccio, si trova l'energia potenziale per unità di superficie di uno strato di strato liquido di altezza $h$, definendo le quantità necessarie e indicando le ipotesi semplificanti fatte. [1 pt]
+**(B.1)** Considerando solo l'interazione tra gli strati di vapore e di ghiaccio, determina l'energia potenziale per unità di area di uno strato liquido di altezza $h$, definendo le grandezze necessarie e specificando le eventuali ipotesi semplificative adottate. [1 pt]
 
-**(B.2)** Estimare lo spessore di equilibrio dello strato liquido $h$ a causa delle forze intermolecolari. Vi viene data la forza di interazione $C = 5.35 \times 10^{-74}\ \mathrm{J\,m^6}$, la massa molare dell' acqua $\mu = 18 \tfrac{\mathrm{g}}{\mathrm{mol}}$, il calore latente della vaporizzazione dell' acqua $L_v = 2260 \tfrac{\mathrm{kJ}}{\mathrm{kg}}$ e la pressione atmosferica $P_0 = 1 \times 10^5$ Pa. [1,4 pts]
+**(B.2)** Stimare lo spessore di equilibrio dello strato liquido $h$ dovuto alle forze intermolecolari. Sono dati l'intensità dell'interazione $C = 5.35 \times 10^{-74}\ \mathrm{J\,m^6}$, la massa molare dell'acqua $\mu = 18 \tfrac{\mathrm{g}}{\mathrm{mol}}$, il calore latente di vaporizzazione dell'acqua $L_v = 2260 \tfrac{\mathrm{kJ}}{\mathrm{kg}}$ e la pressione atmosferica $P_0 = 1 \times 10^5$ Pa. [1,4 punti]
 
-**(B.3)** Estimare lo spessore dello strato liquido causato dalla fusione a pressione. La capacità termica del ghiaccio è $c = 2.09 \tfrac{\mathrm{kJ}}{\mathrm{kg\,K}}$ e la conducibilità termica del ghiaccio è $\kappa = 2.18 \tfrac{\mathrm{W}}{\mathrm{m\,K}}$. Quando ogni effetto domina? [0,8 pts]
+**(B.3)** Stimare lo spessore dello strato liquido causato dal disgelo per pressione. La capacità termica dell'acqua ghiacciata è $c = 2.09 \tfrac{\mathrm{kJ}}{\mathrm{kg\,K}}$ e la conducibilità termica dell'acqua ghiacciata è $\kappa = 2.18 \tfrac{\mathrm{W}}{\mathrm{m\,K}}$. Quando ciascun effetto predomina? [0,8 punti]
 
-**(B.4)** Sulla base di queste risposte, calcolare la forza di attrito sperimentata dal pattinatore nei pressi di $0^\circ C$. La viscosità dell'acqua è $\nu = 1.79 \times 10^{-3} \tfrac{\mathrm{kg}}{\mathrm{m\,s}}$. Cosa dice questo di quanto gli effetti che regolano la forza di attrito che il pattinatore prova? [0,4 pts]
+**(B.4)** Sulla base di queste risposte, stima la forza di attrito sperimentata dal pattinatore vicino a $0^\circ C$. La viscosità dell'acqua è $\nu = 1.79 \times 10^{-3} \tfrac{\mathrm{kg}}{\mathrm{m\,s}}$. Cosa ti dice questo riguardo agli effetti che governano la forza di attrito sperimentata dal pattinatore? [0.4 punti]
 
-Ora consideriamo la correzione causata dal calore di attrito generato mentre la lama scivola. Questo calore viene condotto nel ghiaccio, che lo scioglie in parte. In precedenti sezioni abbiamo presupposto che lo spessore dello strato liquido sia costante lungo la lunghezza della lama, ma non è così una volta che si tiene conto dell'attrito. In questa parte, si può presumere che la lama scivoli sopra lo strato liquido.
+Ora consideriamo la correzione dovuta al calore di attrito generato durante lo scivolamento della lama. Questo calore viene trasferito per conduzione nel ghiaccio, che ne fonde una parte. Nelle sezioni precedenti abbiamo supposto che lo spessore dello strato liquido fosse costante lungo tutta la lunghezza della lama, ma non è così una volta che si tiene conto dell'attrito. In questa parte, potete supporre che la lama scivoli sopra lo strato liquido.
 
-**(C.1)** Considerando la potenza dissipata da attrito nel flusso di taglio nel strato liquido, scrivete un'espressione per il tasso di variazione dello spessore lungo la lunghezza della lama, ovvero il ghiaccio passa più tempo in contatto con la lama. [0,4 pts]
+**(C.1)** Considerando la potenza dissipata per attrito nel flusso di taglio nello strato liquido, scrivi un'espressione per la velocità di variazione dello spessore lungo la lunghezza della lama, cioè man mano che il ghiaccio rimane a contatto con la lama per un tempo maggiore. [0.4 punti]
 
-**(C.2)** Supponiamo che quando la lama entra in contatto con il ghiaccio, una componente infinitesimale del ghiaccio si scioglia immediatamente e si riscaldano a $0^\circ C$. Considerando il trasferimento verticale di calore nel blocco di ghiaccio, si trova il tasso di cambiamento di spessore lungo la lunghezza della lama a causa della conduzione del calore nel ghiaccio. [1,4 pts]
+**(C.2)** Si assuma che, quando la lama entra in contatto con il ghiaccio, una quantità infinitesima di ghiaccio si sciolga immediatamente e venga riscaldata fino a $0^\circ C$. Considerando il trasferimento di calore verticale all'interno del blocco di ghiaccio, si determini la velocità di variazione dello spessore lungo la lunghezza della lama dovuta alla conduzione del calore nel ghiaccio. [1.4 pts]
 
-**(C.3)** Combinando i due effetti, si trova un'espressione che relaziona lo spessore dello strato liquido $h(x)$ con la distanza lungo la lama $x$. Come si confronta questo con l'effetto considerato nella parte B? [0,8 pts]
+**(C.3)** Combinando i due effetti, determina un'espressione che metta in relazione lo spessore dello strato liquido $h(x)$ con la distanza lungo la lama $x$. In che modo questo si confronta con l'effetto considerato nella parte B? [0,8 punti]
 
-**(C.4)** Trova un'espressione per la forza di attrito totale sperimentata dalla lama. Come fa a scalare a temperature basse e alte? [0,6 pts]
+**(C.4)** Trova un'espressione per la forza di attrito totale subita dalla lama. Come varia questa forza alle basse e alle alte temperature? [0,6 punti]
 
-**(C.5)** Usando questo modello, spiegate perché non possiamo pattinare su cera a temperatura ambiente. [0,4 pts]
+**(C.5)** Utilizzando questo modello, spiega perché non possiamo pattinare sulla cera a temperatura ambiente. [0.4 punti]
 
-In precedenti sezioni abbiamo considerato che la lama rimane sopra lo strato liquido. Tuttavia, in realtà non è così. In questa sezione consideriamo le correzioni causate dall'effetto del affondamento della lama nello strato liquido.
+Nelle sezioni precedenti abbiamo supposto che la pala rimanesse in superficie dello strato liquido. Tuttavia, in realtà non è così. In questa sezione consideriamo le correzioni dovute all'effetto dell'affondamento della pala nello strato liquido.
 
-**(D.1)** Considera una lama stazionaria che si affonda in uno strato di acqua di altezza $h$ a velocità $\dot{h}$. Trascurando la variazione della pressione verticale, eventuali ostacoli al lato della lama e il movimento del fluido lungo la lama, trovi $p(y, z)$, il campo di pressione come funzione della coordinata verticale e della coordinata laterale. [1 pt]
+**(D.1)** Si consideri una pala fissa che affonda in uno strato d'acqua di altezza $h$ con una velocità di $\dot{h}$. Trascurando la variazione di pressione verticale, eventuali ostacoli ai lati della pala e il movimento del fluido lungo la pala, si determini $p(y, z)$, il campo di pressione in funzione della coordinata verticale e della coordinata laterale. [1 pt]
 
-**(D.2)** Trova la condizione per che il flusso laterale abbia un piccolo effetto sul profilo di altezza. Trova la velocità minima per soddisfare questi criteri. [0,8 pts]
+**(D.2)** Determina la condizione affinché il flusso laterale abbia un effetto ridotto sul profilo di altezza. Determina la velocità minima affinché questo criterio sia soddisfatto. [0.8 punti]
 
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1Arq_stTYAbJ6dE35XjXGP7LuvPV9C6AZ/view)
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]]

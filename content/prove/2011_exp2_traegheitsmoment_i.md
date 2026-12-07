@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Svizzera 2011 — Quesito 1" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/disk,object/rod,object/rope-string"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Svizzera 2011 — Quesito 1" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/disk,object/rod,object/rope-string,topic/rotational-dynamics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -39,7 +39,7 @@ Riguardo alla precisione, potete decidere se stimare l'errore, calcolarlo o misu
 **Topic:** [[Rotational Dynamics]], [[Newtonian Mechanics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
-**Objects:** [[Disk (object)|Disk]], [[Rod (object)|Rod]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Disk (object)|Disk]], [[Rod (object)|Rod]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/16bKzwPkt-xZU5c_aZ6uzUQVpaBK4935s/view)
 
 
@@ -47,24 +47,27 @@ Riguardo alla precisione, potete decidere se stimare l'errore, calcolarlo o misu
 
 **A1 (12 points)**
 
-Determine the moment of inertia of the wooden disk using the available materials.
+Determine the moment of inertia of the wooden disk using the materials available.
 
-The laboratory is poorly equipped and you have limited materials with unknown properties. To measure the moment of inertia, it is first necessary to determine a few characteristics of the materials.
+The laboratory is poorly equipped, and you have limited material available, with unknown properties. To measure the moment of inertia, you must first determine a couple of material characteristics.
 
-Available materials: wooden disk, stone, rod with screw hook, string, scissors, adhesive tape, permanent marker, container full of water, graduated cylinder full, vessel, stopwatch, spool, clamp and rod base, rotational apparatus, meter stick.
+Available materials: wooden disc, stone, bar with screw hook, wire, scissors, adhesive tape, permanent marker, container full of water, full measuring cylinder, vessel, stopwatch, wheel, vise and bar base, rotation apparatus, tape measure.
 
-Permitted approximations without explanation:
-- Acceleration due to gravity: $g = 9{,}81 \text{ m/s}^2$
-- Density of water: $\rho = 1{,}0 \text{ g/ml}$
-- Room temperature: $T = 293 \text{ K}$
+Permitted approximations without explanation: - Acceleration due to gravity: $g = 9{,}81 \text{ m/s}^2$ - Density of water: $\rho = 1{,}0 \text{ g/ml}$ - Ambient temperature: $T = 293 \text{ K}$
 
-Write the intermediate steps in the table with columns: *What is measured* — *Why* — *Method (detailed)* — *Result* — *Precision*.
+Write the intermediate steps in the table with the columns: *What Is Measured* — *Why* — *Method (Detailed)* — *Result* — *Accuracy*.
 
-Regarding precision, you may decide whether to estimate the error, calculate it, or measure it through repeated measurements, depending on the time available.
+Regarding accuracy, depending on the time available, you can decide whether to estimate the error, calculate it, or measure it through repeated measurements.
+
+**Topic:** [[Rotational Dynamics]], [[Newtonian Mechanics]]
+**Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
+**Objects:** [[Disk (object)|Disk]], [[Rod (object)|Rod]], [[Rope-String (object)|Rope/String]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/16bKzwPkt-xZU5c_aZ6uzUQVpaBK4935s/view)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Svizzera 2011 — Quesito 2" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/disk"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Svizzera 2011 — Quesito 2" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/disk,topic/rotational-dynamics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -89,15 +92,21 @@ Confermate o contraddite tale asserzione sperimentalmente.
 
 **A2 (3 points)**
 
-Since the rotational base has a small amount of friction, the rotation of the wooden disk slows down.
+Since the rotation base has a bit of friction, the rotation of the wooden disc slows down.
 
-Assertion: The friction is proportional to the angular velocity, i.e., $F_R \propto \omega$.
+Assertion: Friction is proportional to angular velocity, namely $F_R \propto \omega$.
 
 Confirm or refute this assertion experimentally.
 
+**Topic:** [[Rotational Dynamics]], [[Newtonian Mechanics]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Disk (object)|Disk]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/16bKzwPkt-xZU5c_aZ6uzUQVpaBK4935s/view)
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Svizzera 2011 — Quesito 3" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/disk"></span>
+
+<span class="atom-split" id="q03" data-atom="q03" data-title="Svizzera 2011 — Quesito 3" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/disk,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -118,4 +127,10 @@ Quale passo è secondo voi il più impreciso (secondo l'errore relativo)? Spiega
 
 **A3 (1 point)**
 
-Which step do you consider the most imprecise (according to relative error)? Explain your reasoning.
+Which step do you think is the least precise (according to the relative error)? Explain your view.
+
+**Topic:** [[Rotational Dynamics]]
+**Metodi:** [[Error Propagation (metodo)|Error Propagation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Error Propagation (competenza)|Error Propagation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Disk (object)|Disk]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/16bKzwPkt-xZU5c_aZ6uzUQVpaBK4935s/view)

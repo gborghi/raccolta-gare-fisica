@@ -82,53 +82,53 @@ A complete table of emission peaks (in same arbitrary length unit as in the abov
 
 <div class="qlang-split" data-lang="it"></div>
 
-Rispondi a ciascuna delle seguenti sotto-questioni con una breve giustificazione 
+Rispondi a ciascuna delle seguenti sottodomande fornendo una breve giustificazione —
 
-(a) **[2]** Fatima ha osservato un oggetto celeste, con gli occhi non aiutati, molto vicino all'orizzonte occidentale subito dopo il tramonto del 17 luglio 2023. Ha continuato ad osservare lo stesso oggetto allo stesso tempo ogni giorno fino al 4 settembre 2023. Ha fatto le seguenti osservazioni:
+(a) **[2]** Fatima osservò un oggetto celeste, a occhio nudo, molto vicino all'orizzonte occidentale subito dopo il tramonto del 17 luglio 2023. Continuò a osservare lo stesso oggetto alla stessa ora ogni giorno fino al 4 settembre 2023. Effettuò le seguenti osservazioni —
 
 - La separazione dell'oggetto dal Sole aumenta a partire dal 17 luglio.
 - La separazione dell'oggetto dal Sole diminuisce dopo l'11 agosto.
-- Ha anche fatto un'osservazione che l'oggetto non è mai stato visto sopra di noi al tramonto di quell'anno.
+- Ha inoltre osservato che, in quell'anno, al tramonto l'oggetto non fu mai avvistato sopra la testa.
 
-Chiamate un oggetto, che non è una cometa, che si adatta a queste osservazioni fatte da Fatima.
+Indica un oggetto, diverso da una cometa, che corrisponda a queste osservazioni fatte da Fatima.
 
-(b) **[2]** Nell'immagine di seguito, si vede il Sole appena sopra l'orizzonte occidentale in un giorno visto dalla città di Ujjain. L'eclittica, l'equatore celeste e il punto ovest (W) sono segnati nell'immagine. Quale dei percorsi segnati (1 a 6) sull'immagine rappresenta in modo più stretto il percorso che il Sole seguirà per raggiungere l'orizzonte quel giorno.
+(b) **[2]** Nell'immagine sottostante si vede il Sole appena sopra l'orizzonte occidentale in un certo giorno, visto dalla città di Ujjain. Nell'immagine sono indicati l'eclittica, l'equatore celeste e il punto esattamente a ovest (W). Quale delle traiettorie contrassegnate con i numeri da 1 a 6 nell'immagine rappresenta in modo approssimativamente fedele la traiettoria che il Sole seguirà nel suo cammino verso l'orizzonte in quel giorno?
 
 <!--fig:start-->
-**Quesito 1**
+**Domanda 1**
 ![[INAO2024-Question_p2_f1.png]]
 <!--fig:end-->
 
-(c) **[2]** Tre osservatori A, B e C sono stati posizionati sulla Luna, Venere e Marte rispettivamente. Quale di questi osservatori può vedere quasi tutte le fasi della Terra [nuova (nessuna terra), mezzaluna, metà, gibbo, ecc].
+(c) **[2]** Tre osservatori, A, B e C, sono posizionati rispettivamente sulla Luna, su Venere e su Marte. Quale/i di questi osservatori può/possono vedere quasi tutte le fasi della Terra [luna nuova (Terra invisibile), falce, mezzaluna, gibbosa, ecc.].
 
-(d) **[4]** Una certa stella è stata osservata per rimanere sempre al di sopra dell'orizzonte nel corso di un giorno intero. Durante questo periodo la sua altitudine massima era $50^\circ$ e l'altitudine minima era $20^\circ$. Qual è/sono la latitudine/s del luogo di osservazione?
+(d) **[4]** È stato osservato che una certa stella rimaneva sempre sopra l'orizzonte nel corso di un'intera giornata. Durante questo periodo, la sua altitudine massima era $50^\circ$ e la sua altitudine minima era $20^\circ$. Quale/i è/sono la/lle latitudine/i del luogo di osservazione?
 
-Nota: L'altitudine è la distanza angolare di una stella dall'orizzonte misurata lungo un arco circolare perpendicolare all'orizzonte.
+Nota: L'altitudine è la distanza angolare di una stella dall'orizzonte, misurata lungo un arco di cerchio perpendicolare all'orizzonte.
 
-(e) **[2]** In quale mese/s dell'anno, ci sarà una Luna Nuova nella costellazione di Leone?
+(e) **[2]** In quali mese/i dell'anno ci sarà una Luna nuova nella costellazione del Leone?
 
-- A) agosto
-- B) novembre
-- febbraio
-- (D) maggio
+- (A) agosto
+- (B) novembre
+- (C) febbraio
+- (D) Maggio
 
-(f) **[4]** Quale delle seguenti affermazioni non può essere dedotto dalle leggi del movimento di Kepler?
+(f) **[4]** Quale/i delle seguenti affermazioni NON può/possono essere dedotte dalle leggi del moto di Keplero?
 
-- (A) Un pianeta si muove in orbita ellittica attorno al Sole.
-- (B) L'escentricità delle orbite di tutti i pianeti del sistema solare è piccola.
-- (C) Un pianeta del sistema solare ha la sua velocità tangenziale più alta quando è più vicino al Sole.
-- (D) Tutti i pianeti si muovono in orbite ellittiche nello stesso piano intorno al Sole.
+- (A) Un pianeta si muove in un'orbita ellittica attorno al Sole.
+- (B) L'eccentricità delle orbite di tutti i pianeti del sistema solare è piccola.
+- (C) Un pianeta del sistema solare ha la sua velocità tangenziale massima quando è più vicino al Sole.
+- (D) Tutti i pianeti orbitano attorno al Sole lungo orbite ellittiche, approssimativamente nello stesso piano.
 
-g) **[5]** La presenza di elementi diversi in un oggetto astronomico distante è dedotta dai picchi dello spettro di emissioni del suo suolo, a determinate lunghezze d'onda, caratteristiche di ciascun elemento. Uno di questi spettri per una luna (chiamata $Soma314\text{-}b\text{-}1$) attorno a un esoplaneta lontano osservato dalla missione ipotetica $Chandrayaan\text{-}300$, che è atterrata sulla superficie di $Soma314\text{-}b\text{-}1$ in futuro è mostrato qui sotto. Lo spettrometro è rumoroso, cioè piccole fluttuazioni casuali vengono sovrapposte al segnale effettivo. Le unità di entrambi gli assi nella figura seguente sono arbitrarie.
+(g) **[5]** La presenza di diversi elementi in un oggetto astronomico distante si deduce dai picchi nello spettro di emissione del suo suolo, a determinate lunghezze d'onda caratteristiche di ciascun elemento. Di seguito è mostrato uno di tali spettri, relativo a una luna (chiamata $Soma314\text{-}b\text{-}1$) in orbita attorno a un esopianeta distante, osservata dalla missione ipotetica $Chandrayaan\text{-}300$, che in futuro atterrerà sulla superficie di $Soma314\text{-}b\text{-}1$. Lo spettrometro è rumoroso, vale a dire che piccole fluttuazioni casuali si sovrappongono al segnale effettivo. Le unità di misura di entrambi gli assi nella figura sottostante sono arbitrarie.
 
 <!--fig:start-->
-**Quesito 1**
+**Domanda 1**
 ![[INAO2024-Question_p3_f2.png]]
 <!--fig:end-->
 
-La tabella completa dei picchi di emissione (in unità di lunghezza arbitraria come nella figura precedente) di vari elementi ipotetici è riportata di seguito. Si presume che la forza di tutti i picchi indicati nella tabella sia sufficientemente elevata da osservare nello spettro indicato sopra, se l'elemento corrispondente è presente nella fonte. Identificare gli elementi presenti sulla superficie di $Soma314\text{-}b\text{-}1$.
+Di seguito è riportata una tabella completa dei picchi di emissione (nella stessa unità di lunghezza arbitraria usata nella figura precedente) di vari elementi ipotetici. Si assume che l'intensità di tutti i picchi indicati nella tabella sia sufficientemente elevata da poter essere osservata nello spettro mostrato sopra, qualora l'elemento corrispondente sia presente nella sorgente. Identifica gli elementi presenti sulla superficie di $Soma314\text{-}b\text{-}1$.
 
-♬ Element Wavelength 1 ♬ Wavelength 2 ♬ Wavelength 3 ♬
+| Elemento | Lunghezza d'onda 1 | Lunghezza d'onda 2 | Lunghezza d'onda 3 |
 | --- | --- | --- | --- |
 | Fh | 193.44 | – | – |
 | Dz | 149.18 | 159.73 | – |
@@ -137,7 +137,7 @@ La tabella completa dei picchi di emissione (in unità di lunghezza arbitraria c
 | Cw | 119.55 | 139.32 | – |
 | Xy | 148.90 | 159.69 | – |
 
-*Tabella 1: linee di emissioni*
+*Tabella 1: Linee di emissione*
 
 **Topic:** [[Astrophysics]], [[Gravitation]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -198,35 +198,35 @@ Hint: You may find it useful to use the sine rule here.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Considera un sistema di due pianeti P1 e P2, come mostrato di seguito, entrambi ruotanti nella stessa direzione in orbite coplanari circolari di raggi $r_1$ e $r_2$, rispettivamente, intorno a una stella S di massa $M$ molto più grande delle masse dei pianeti. Anilesh è bloccato sul pianeta esterno P2. Sia la stella S che il pianeta P1 sono visti muoversi contro lo sfondo stellare da Anilesh a causa dei movimenti orbiti di P1 e P2. Prendendo la direzione di movimento di S come positiva, misura la velocità angolare $\omega$ di P1 contro lo sfondo stellare. Misura anche la velocità di P1 lungo la linea di vista (chiamata "velocità radiale", $v_\text{radial}$ in astronomia) come mostrato nella figura di seguito.
+Si consideri un sistema formato da due pianeti, P1 e P2, come mostrato di seguito; entrambi orbitano nella stessa direzione lungo orbite circolari coplanari di raggi $r_1$ e $r_2$, rispettivamente, attorno a una stella S di massa $M$, molto superiore alle masse dei pianeti. Anilesh è rimasto bloccato sul pianeta esterno P2. A causa dei moti orbitali di P1 e P2, Anilesh osserva che sia la stella S sia il pianeta P1 si muovono rispetto allo sfondo stellare. Assumendo come positiva la direzione del moto di S, egli misura la velocità angolare $\omega$ di P1 rispetto allo sfondo stellare. Misura inoltre la velocità di P1 lungo la linea di vista (detta "velocità radiale", $v_\text{radial}$ in astronomia), come mostrato nella figura sottostante.
 
 <!--fig:start-->
 **Quesito 2**
 ![[INAO2024-Question_p4_f1.png]]
 <!--fig:end-->
 
-Ha ottenuto la seguente curva per la variazione del $\omega$ (in gradi/giorno, 1 giorno è 24 ore) contro $v_\text{radial}$ (in km/s).
+Ha ottenuto la seguente curva per la variazione di $\omega$ (in gradi/giorno, con 1 giorno pari a 24 ore) in funzione di $v_\text{radial}$ (in km/s).
 
 <!--fig:start-->
-**Quesito 2**
+**Domanda 2**
 ![[INAO2024-Question_p4_f2.png]]
 <!--fig:end-->
 
-(a) **[3]** Per la posizione data di P2 segnata nella figura seguente; indicare le posizioni di P1 corrispondenti ai punti A e B del grafico di cui sopra segnando in modo appropriato l'orbita di P1 (circolo a marcia nella figura della scheda delle risposte).
+(a) **[3]** Per la posizione assegnata di P2, come indicato nella figura seguente, mostra le posizioni di P1 corrispondenti ai punti A e B sul grafico sopra, contrassegnandole opportunamente sull'orbita di P1 (cerchio tratteggiato nella figura presente nel tuo foglio delle risposte).
 
 <!--fig:start-->
-**Quesito 2**
+**Domanda 2**
 ![[INAO2024-Question_p5_f3.png]]
 <!--fig:end-->
 
-b) **[7]** Trova il rapporto $r_1/r_2$.
+(b) **[7]** Trova il rapporto $r_1/r_2$.
 
-c) **[8]** Scrivere l'espressione per $v(r)$ come funzione di $\beta$ (vedere figura seguente). Calcolare il valore di $\theta$ per il quale $v_\text{radial}$ è massimo.
+(c) **[8]** Scrivi l'espressione per $v(r)$ in funzione di $\beta$ (vedi la figura sottostante). Calcola il valore di $\theta$ per cui $v_\text{radial}$ è massimo.
 
-Suggerimento: Potresti trovare utile usare la regola del seno qui.
+Suggerimento: qui potrebbe esserti utile utilizzare il teorema dei seni.
 
 <!--fig:start-->
-**Quesito 2**
+**Domanda 2**
 ![[INAO2024-Question_p5_f4.png]]
 <!--fig:end-->
 
@@ -273,7 +273,7 @@ and simplify the recursion relation between $f_{n+1}$ and $f_n$ to express $C^A_
 **Topic:** [[Mathematics]]
 **Metodi:** [[Differential Equations (metodo)|Differential Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/19PF1z6GHwO6vE8HMwiffAIqZ0q07wKJR/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AEuWNR-319ApIB9E28NqbpHGKNqvK5bc/view)
 
@@ -306,7 +306,7 @@ e semplificare la relazione di ricorrenza tra $f_{n+1}$ e $f_n$ per esprimere $C
 **Topic:** [[Mathematics]]
 **Metodi:** [[Differential Equations (metodo)|Differential Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/19PF1z6GHwO6vE8HMwiffAIqZ0q07wKJR/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AEuWNR-319ApIB9E28NqbpHGKNqvK5bc/view)
 

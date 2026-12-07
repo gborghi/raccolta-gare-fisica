@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2007 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2007 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,topic/newtonian-mechanics,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -39,13 +39,10 @@ Fig. 1
 
 <div class="qlang-split" data-lang="it"></div>
 
-1. Un adolescente di altezza h cammina, a velocità costante v, in
-un corridoio retto e passa sotto una lampada appesa ad un'altezza H
-- sopra il suolo. Determina la velocità dell'ombra della testa del
-adolescente sul suolo.
+1. Un adolescente di altezza h cammina, con velocità costante v, in
+Un corridoio rettilineo e un ragazzo passa sotto una lampada sospesa a un'altezza H sopra il suolo. Determina la velocità dell'ombra della testa dell'adolescente sul suolo.
 
-H
-h
+H h
 
 Fig. 1
 
@@ -54,16 +51,14 @@ Fig. 1
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1XvYhi1d6obAXzTCJr2ZAizIq0EKuUifx/view)
+**Risposta:** **vH/(H−h)** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
-1. A teenage h-height walks at constant speed v, in
-A straight corridor and passes under a lamp hanging at a height of H
-above the ground. Determine the speed of the shadow of the head of the
-teenager on the ground.
+1. An adolescent of height h walks at a constant speed v in
+A straight corridor, and it passes beneath a lamp suspended at a height H above the ground. Determine the speed of the shadow of the teenager's head on the ground.
 
-H
-h
+H h
 
 Fig. 1
 
@@ -72,10 +67,11 @@ Fig. 1
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1XvYhi1d6obAXzTCJr2ZAizIq0EKuUifx/view)
+**Answer:** **vH/(H−h)** \* · *doubtful answer: deduced and checked against the official solution*
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2007 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/ball"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2007 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/ball,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -112,27 +108,11 @@ $\Delta$ tende a zero?
 
 <div class="qlang-split" data-lang="it"></div>
 
-2. Due palline vengono lanciate verticalmente dal alto di un edificio, una dopo l'altra.
-a velocità uguali
-s
-m
-vo
-/
-2
-=
-. La prima
-la palla viene lanciata verso l'alto e, dopo un intervallo di tempo
-s
-t
-1
-=
-$\Delta$
-, a
-La seconda viene lanciata giù. Scommetti gli effetti dissipatori.
-- **A.** Determina la distanza e la velocità relative tra le palle.
-- **B.** Cosa succede con queste dimensioni quando
-t
-$\Delta$ tende a zero?
+2. Due palle vengono lanciate verticalmente dall'alto di un edificio, una dopo
+L'altra, con velocità di uguale modulo s m vo / 2 = . La prima palla viene lanciata verso l'alto e, dopo un intervallo di tempo s t 1 = $\Delta$ , la seconda viene lanciata verso il basso. Si trascurino gli effetti dissipativi.
+- **A.** Determina la distanza e la velocità relativa tra le palle.
+- **B.** Cosa accade a queste grandezze quando
+t $\Delta$ tende a zero?
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -142,27 +122,11 @@ $\Delta$ tende a zero?
 
 <div class="qlang-split" data-lang="en"></div>
 
-2. Two balls are thrown vertically from the top of a building, one after the other.
-a speed of not more than 20 knots,
-s
-m
-vo
-/
-2
-=
-. The first
-The ball is thrown up and after a period of time
-s
-t
-1
-=
-$\Delta$
-, a
-Second one is thrown down. Disregard the dissipative effects.
-- **A.** Determine the distance and relative speed between the balls.
-- **B.** O que acontece com estas grandezas quando
-t
-$\Delta$ tende a zero?
+2. Two balls are thrown vertically upward from the top of a building, one after
+The other one, with speeds of the same magnitude s m vo / 2 = . The first ball is thrown upward and, after a time interval s t 1 = $\Delta$ , the second is thrown downward. Neglect dissipative effects.
+- **A.** Determine the distance and the relative velocity between the balls.
+- **B.** What happens to these quantities when
+Does t $\Delta$ tend to zero?
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -172,7 +136,7 @@ $\Delta$ tende a zero?
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2007 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/tank-container"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2007 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/tank-container,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -200,67 +164,43 @@ Fig. 2
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1XvYhi1d6obAXzTCJr2ZAizIq0EKuUifx/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-3. Due piccoli orizzonti di aree uguali vengono fatti, uno sopra l'altro,
-in una bottiglia PET piena di acqua, come si può vedere nella figura
-2. Si sa che la distanza tra il buco superiore e la superficie dell'acqua
-e che la distanza tra i buchi è D. Stabilendo il sistema di
-coordinate Oxy nel buco inferiore, determinare le coordinate
-)
-,
-(
+3. Si praticano due piccoli fori di uguale area, uno sopra l'altro,
+in una bottiglia PET piena d'acqua, come si può osservare nella figura 2. Si sa che la distanza tra l'orifizio superiore e la superficie dell'acqua è h, e che la distanza tra gli orifizi è D. Istituito il sistema di coordinate Oxy nel foro inferiore, determina le coordinate ) , (
 
-il punto di intersezione tra i due flussi d'acqua. Sprezzi tutti
-Effetti di dissipazione e turbolenza dell'acqua. Considerate anche che il
-il flusso d'acqua è così lento che l'altezza h non varia durante il tempo di
-osservazione.
-e
-e y
-x
+dal punto di intersezione tra i due flussi d'acqua. Si trascurino tutti gli effetti dissipativi e di turbolenza dell'acqua. Si consideri inoltre che il flusso d'acqua è così lento che l'altezza h non varia durante il tempo di osservazione. e e y x
 
 Fig. 2
 
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1XvYhi1d6obAXzTCJr2ZAizIq0EKuUifx/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
 3. Two small holes of equal area are made, one above the other,
-in a PET bottle full of water, as can be seen in the figure
-2. It is known that the distance between the upper hole and the surface of the water
-is h, and the distance between the holes is D. Establishing the system of
-Oxy coordinates in the bottom hole, determine the coordinates
-)
-,
-(
+in a PET bottle filled with water, as can be seen in Figure 2. It is known that the distance between the upper orifice and the water surface is h, and that the distance between the orifices is D. By establishing the Oxy coordinate system at the lower hole, determine the coordinates ) , (
 
-the point of intersection between the two water flows. I despise all
-dissipative and turbulent effects of water. Consider also that the
-The water flow is so slow that the height h does not change during the time of
-the following:
-e
-e y
-x
+from the point of intersection between the two water flows. Neglect all dissipative and turbulent effects of the water. Also consider that the water flow is so slow that the height h does not vary during the observation period. e e y x
 
 Fig. 2
 
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1XvYhi1d6obAXzTCJr2ZAizIq0EKuUifx/view)
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2007 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/rope-string,object/pulley"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2007 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/rope-string,object/pulley,topic/newtonian-mechanics,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -282,55 +222,47 @@ Fig. 3
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Pulley (object)|Pulley]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Pulley (object)|Pulley]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1XvYhi1d6obAXzTCJr2ZAizIq0EKuUifx/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-4. Un oggetto di peso P è attaccato, attraverso una corda, all'asse di una
-un rotolo mobile di massa scarsa, come mostra la figura 3. Considerate
-tutte le corde e i rulli del sistema come ideali.
-a) Che forza F deve essere applicata all'estremità libera della corda, in modo che
-che il sistema si muova a costante accelerazione a?
-b) Determina il valore della forza F per mantenere il corpo in equilibrio
-- Statico.
-P
-F
+4. Un oggetto di peso P è collegato, tramite una corda, all'asse di una
+Puleggia mobile, di massa trascurabile, come mostrato nella figura 3. Si considerino tutte le corde e le pulegge del sistema come ideali.
+a) Quale forza F deve essere applicata all'estremità libera della corda, in modo
+che il sistema si muova con un'accelerazione costante a?
+b) Determina il valore della forza F affinché il corpo sia in equilibrio
+statico. P F
 
-Fig. 3
-3
+Fig. 3 3
 
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Pulley (object)|Pulley]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Pulley (object)|Pulley]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1XvYhi1d6obAXzTCJr2ZAizIq0EKuUifx/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-4. An object weighing P is attached, through a rope, to the axis of a
-The manufacturer shall ensure that the product is not used for the manufacture of the product. Consider
-All the ropes and ropes in the system as ideal.
-(a) What force F is to be applied to the free end of the rope so that
-The system is moving at a constant acceleration of a?
-(b) Determine the force F value to keep the body in balance
-It's static.
-P
-F
+4. An object of weight P is attached, by means of a rope, to the shaft of a
+A movable pulley of negligible mass, as shown in Figure 3. Consider all the ropes and pulleys in the system to be ideal.
+a) What force F must be applied to the free end of the rope, so as
+that the system moves with constant acceleration a?
+b) Determine the value of the force F such that the body is in equilibrium.
+Static. P F
 
-Fig. 3
-3
+Fig. 3 3
 
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Pulley (object)|Pulley]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Pulley (object)|Pulley]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1XvYhi1d6obAXzTCJr2ZAizIq0EKuUifx/view)
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2007 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/rope-string,object/pulley,object/block"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2007 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/rope-string,object/pulley,object/block,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -366,83 +298,45 @@ Fig. 4
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Pulley (object)|Pulley]], [[Block (object)|Block]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Pulley (object)|Pulley]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1XvYhi1d6obAXzTCJr2ZAizIq0EKuUifx/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
 5. Due corpi con masse
- e
-Sono collegate da una corda
-(inestensibile e di massa scarsa) che passa su un rotolo ideale
-- Sta' attento. Nel momento t = 0 , quando il livello tra i corpi è h (vedi figura
-4), vengono abbandonate dal riposo, in modo che il corpo di
-massa
-Scenda giù. Considerate
-1
-m
-2
-m
-1
-m
-$\mu$ il coefficiente di attrito cinetico
-tra i corpi e le superfici.
+e sono collegati da una fune (inextensibile e di massa trascurabile) che passa sopra una puleggia ideale fissa. Nel istante t = 0, quando il dislivello tra i corpi è h (vedi figura 4), essi vengono lasciati andare partendo da fermo, in modo che il corpo di massa scivoli verso il basso. Si consideri 1 m 2 m 1 m $\mu$ il coefficiente di attrito cinetico tra i corpi e le superfici.
 - **A.** Determina l'accelerazione che i corpi acquisiscono.
-- **B.** Dopo un certo tempo
-t
-$\Delta$ ambos os corpos estarão a uma mesma altura.
-Determina
-.
-t
-$\Delta$
+- **B.** Dopo un po'
+t $\Delta$ entrambi i corpi saranno alla stessa altezza. Determina . t $\Delta$
 
 Fig. 4
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Pulley (object)|Pulley]], [[Block (object)|Block]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Pulley (object)|Pulley]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1XvYhi1d6obAXzTCJr2ZAizIq0EKuUifx/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
 5. Two bodies with masses
- e
-They're connected by a rope.
-(inexhaustible and of negligible mass) passing over an ideal rolling
-It's fixed. In the instant t = 0 , when the difference between the bodies is h (see figure
-4), they are abandoned from rest so that the body of the
-Other
-It slides down. Consider
-1
-m
-2
-m
-1
-m
-The kinetic friction coefficient of $\mu$
-between the bodies and the surfaces.
-- **A.** Determine the acceleration that bodies acquire.
+And they are connected by a rope (inextensible and of negligible mass) that passes over a fixed ideal pulley. At the instant t = 0, when the height difference between the bodies is h (see Figure 4), they are released from rest, so that the body of mass slides downward. Consider 1 m 2 m 1 m $\mu$ the coefficient of kinetic friction between the bodies and the surfaces.
+- **A.** Determine the acceleration acquired by the bodies.
 - **B.** After a while
-t
-$\Delta$ ambos os corpos estarão a uma mesma altura.
-Determine
-.
-t
-$\Delta$
+t $\Delta$ Both bodies will be at the same height. Determine . t $\Delta$
 
 Fig. 4
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Pulley (object)|Pulley]], [[Block (object)|Block]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Pulley (object)|Pulley]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1XvYhi1d6obAXzTCJr2ZAizIq0EKuUifx/view)
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2007 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/ball"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2007 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/ball,topic/newtonian-mechanics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -470,18 +364,10 @@ e a superfície, pergunta-se:
 
 <div class="qlang-split" data-lang="it"></div>
 
-6. Su un tavolo da biliardo sono disposte tre palle identiche di massa
-m = 200 g, a riposo. Un giocatore tocca la palla 1 con un pugno, esercitando
-sopra di essa una forza modulare F = 5N, parallela alla superficie del tavolo.
-Dopo 0,2 secondi dall'applicazione della forza, la palla 1 colpisce la palla 2. Si noti che,
-Dopo l'impatto, le palle 1 e 2 si muovono in direzioni che
-formano 60° e 30°, rispettivamente, con la direzione originale della palla 1.
-Dopo un certo tempo, la palla 2 colpisce la palla 3 e rimane a riposo.
-mentre la palla 3 segue verso il cacciatore, raggiungendolo in 0,3 secondi.
-Considerando le scosse e disprezzando lo scatto tra le palle
-e la superficie, si chiede:
-- **A.** La velocità della palla 3 quando raggiunge la testa;
-- **B.** La distanza percorsa dalla palla 3 fino a raggiungere il cappello.
+6. Su un tavolo da biliardo sono disposte tre biglie identiche di massa
+m = 200 g, in quiete. Un giocatore colpisce la palla 1 con una mazza, esercitando su di essa una forza di modulo F = 5 N, parallela alla superficie del tavolo. Dopo 0,2 s dall'applicazione della forza, la palla 1 urta la palla 2. Si osserva che, dopo l'urto, le palle 1 e 2 iniziano a muoversi in direzioni che formano rispettivamente angoli di 60° e 30° con la direzione originaria della palla 1. Dopo un certo tempo, la palla 2 collide con la palla 3 e rimane in quiete, mentre la palla 3 prosegue verso la buca, raggiungendola in 0,3 s. Considerando gli urti elastici e trascurando l'attrito tra le palle e la superficie, si chiede:
+- **A.** La velocità della palla 3 al momento dell'impatto con la buca;
+- **B.** La distanza percorsa dalla palla 3 fino a raggiungere la buca.
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -491,18 +377,10 @@ e la superficie, si chiede:
 
 <div class="qlang-split" data-lang="en"></div>
 
-6. On a pool table are three identical balls of mass
-m = 200 g at rest. A player touches ball 1 with a bat, exercising
-a force of module F = 5N parallel to the table surface.
-After 0.2 seconds of force application, ball 1 hits ball 2. It should be noted that
-After the impact, the balls 1 and 2 move in directions that
-form 60° and 30° respectively with the original direction of ball 1.
-After a while, ball 2 collides with ball 3 and it's at rest.
-while ball 3 moves towards the capture, hitting it in 0.3s.
-Considering the elastic shocks and disregarding the friction between the balls
-And the surface, you ask yourself,
-- **A.** The speed of the ball 3 when it hits the cap;
-- **B.** The distance travelled by ball 3 until it reaches the cap.
+6. On a billiards table, three identical balls of mass are arranged
+m = 200 g, at rest. A player strikes ball 1 with a cue, exerting on it a force of magnitude F = 5 N, parallel to the table surface. After 0.2 s from the application of the force, ball 1 strikes ball 2. It is observed that, after the collision, balls 1 and 2 begin to move in directions that form angles of 60° and 30°, respectively, with ball 1's original direction. After some time, ball 2 collides with ball 3 and comes to rest, while ball 3 continues toward the pocket and reaches it in 0.3 s. Assuming the collisions are elastic and neglecting the friction between the balls and the surface, the question is:
+- **A.** The speed of ball 3 when it hits the pocket;
+- **B.** The distance traveled by ball 3 until it reaches the hole.
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -512,7 +390,7 @@ And the surface, you ask yourself,
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2007 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2007 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,topic/newtonian-mechanics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -535,13 +413,11 @@ navio?
 
 <div class="qlang-split" data-lang="it"></div>
 
-7. Un ragazzo di massa M è su una piccola barca, di massa M, che si
-si trova a riposo in un lago di acque ferme. In un determinato
-In questo momento, si muove a velocità v da un'estremità della barca all'altra.
-Scommetto gli effetti dissipatori,
-Qual è la velocità della barca rispetto al margine?
-- **B** Se la barca fosse trasformata in una nave, quale sarebbe la velocità di
-- Una nave?
+7. Un ragazzo di massa m si trova in una piccola barca di massa M, che si
+Si trova in quiete in un lago dalle acque ferme. In un dato momento, si muove con velocità v da un'estremità dell'imbarcazione all'altra. Trascurando gli effetti dissipativi,
+- **A.** Qual sarà la velocità della barca rispetto alla riva?
+- **B.** Se la barca venisse trasformata in una nave, quale sarebbe la velocità del
+nave?
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]]
@@ -551,12 +427,10 @@ Qual è la velocità della barca rispetto al margine?
 
 <div class="qlang-split" data-lang="en"></div>
 
-7. A boy of mass M is in a small boat, mass M, who is
-He finds himself resting in a lake of still water. In a particular
-moment he's moving at v speed from one end of the boat to the other.
-Disregarding the dissipative effects,
-- What will the speed of the boat be in relation to the shore?
-- **B** If the boat were to be converted into a ship, what would be the speed of the
+7. A boy of mass m is in a small boat of mass M, which is
+It is at rest on a still lake. At a certain moment, it moves with speed v from one end of the boat to the other. Neglecting dissipative effects,
+- **A.** What will the boat's speed relative to the shore be?
+- **B.** If the boat were converted into a ship, what would the speed of the
 ship?
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]]
@@ -567,7 +441,7 @@ ship?
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2007 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/wheel,object/ball"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2007 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/wheel,object/ball,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -597,20 +471,10 @@ Fig. 5
 
 <div class="qlang-split" data-lang="it"></div>
 
-8. Un'onda gigante di radius di 5,0 m ha il suo asse a 6,6 m dal suolo e se
-si trova a rotazione, a velocità costante, in senso orario. Quando
-una delle sedie arriva alla posizione che forma 53° in direzione verticale
-(vedi figura 5), il bambino che la occupa lancia una palla in alto,
-direzione verticale, a velocità di 8,8 m/s. Sapendo che il periodo di
-Il movimento della ruota gigante è di
-s
-$\pi$
-10
-, determina il punto in cui la palla
-- E' il primo a colpire il suolo.
+8. Una ruota panoramica con raggio di 5,0 m ha l'asse a 6,6 m dal suolo e si
+Si muove ruotando a velocità costante in senso orario. Quando una delle sedie raggiunge la posizione che forma un angolo di 53° con la direzione verticale (vedi figura 5), il bambino che vi siede lancia una palla verso l'alto, in direzione verticale, con una velocità di 8,8 m/s. Sapendo che il periodo del moto della ruota panoramica è di s $\pi$ 10, determina il punto in cui la palla colpirà il suolo.
 
-Fig. 5
-4
+Fig. 5 4
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -620,17 +484,20 @@ Fig. 5
 
 <div class="qlang-split" data-lang="en"></div>
 
-8. A Ferris wheel with a radius of 5.0 m has its axle 6.6 m above the ground and is rotating at constant speed in the clockwise direction. When one of the seats reaches the position that forms 53o with the vertical direction (see figure 5), the child occupying it throws a ball upward, in the vertical direction, with a speed of 8.8 m/s. Knowing that the period of the Ferris wheel's motion is s
-$\pi$
-10
-, determine the point at which the ball will hit the ground.
+8. A Ferris wheel with a radius of 5.0 m has its axle 6.6 m above the ground and se
+It is found to be rotating at a constant speed in a clockwise direction. When one of the seats reaches a position that forms a 53° angle with the vertical direction (see Figure 5), the child in that seat throws a ball upward in the vertical direction with a speed of 8.8 m/s. Given that the period of the Ferris wheel's motion is $\pi$ 10 s, determine the point at which the ball will hit the ground.
 
-Fig. 5
-4
+Fig. 5 4
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Wheel (object)|Wheel]], [[Ball (object)|Ball]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1XvYhi1d6obAXzTCJr2ZAizIq0EKuUifx/view)
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2007 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/pendulum,object/rope-string"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2007 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/pendulum,object/rope-string,topic/newtonian-mechanics,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -660,71 +527,49 @@ Fig. 6
 **Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pendulum (object)|Pendulum]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1XvYhi1d6obAXzTCJr2ZAizIq0EKuUifx/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
 9. In un pendolo conico abbiamo una corda di lunghezza
-e nella sua
-estremità un corpo di massa m, che fa un movimento circolare nel
-piano (vedere figura 6). Come conseguenza di questo movimento, la corda
-descrive la forma di un cono, il motivo per cui il pendolo acquista questo
-nome. Determina:
-l
-a) velocità angolare
-La velocità di velocità di
-gravità g, della lunghezza
-e dell'angolo di inclinazione della corda $\theta$.
-$\omega$
-l
-b) Il tempo per il corpo di fare un giro completo in cerchio.
+E a una sua estremità c'è un corpo di massa m, che compie un moto circolare nel piano (vedi figura 6). Come conseguenza di questo moto, la corda descrive la superficie di un cono, motivo per cui il pendolo assume questo nome. Determinate: l
+a) La velocità angolare
+forza sul corpo in funzione dell'accelerazione di gravità g, della lunghezza e dell'angolo $\theta$ di inclinazione della corda. $\omega$ l
+b) Il tempo necessario al corpo per compiere un giro completo del cerchio.
 
-m
-r
-v
+m r v
 
 Fig. 6
 
 **Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pendulum (object)|Pendulum]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1XvYhi1d6obAXzTCJr2ZAizIq0EKuUifx/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-9. In a conical pendulum we have a rope of length
-and in your
-end a body of mass m, which performs a circular motion in the
-the plan (see Figure 6). As a result of this movement, the rope
-describes the shape of a cone, which is why the pendulum acquires this
-Name. Determine:
-l
-(a) The angular velocity
-The body's acceleration of the
-gravity g, of length
-and the angle of inclination of the rope $\theta$.
-$\omega$
-l
-(b) Time for the body to complete a circle.
+9. In a conical pendulum, we have a string of length
+And at its end, a body of mass m, which performs circular motion in a plane (see Figure 6). As a consequence of this motion, the string traces out a cone, which is why the pendulum gets this name. Determine: l
+a) Angular velocity
+of the body as a function of the acceleration due to gravity g, the length, and the inclination angle $\theta$ of the rope. $\omega$ l
+b) The time it takes for the body to complete one full revolution around the circle.
 
-m
-r
-v
+m r v
 
 Fig. 6
 
 **Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pendulum (object)|Pendulum]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1XvYhi1d6obAXzTCJr2ZAizIq0EKuUifx/view)
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2007 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/inclined-plane,object/block"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2007 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/inclined-plane,object/block,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -770,34 +615,15 @@ Fig. 7
 
 <div class="qlang-split" data-lang="it"></div>
 
-10. Un corpo di massa m scende in un piano inclinato. Il coefficiente di
-La friczione cinetica tra il corpo e il piano varia a seconda del
-x
-o
-$\mu$
-=
-$\mu$
-, dove
-è una costante, e x è la distanza percorrita dal corpo
-punto di partenza
-o
-$\mu$
-0
-=
-x
-, mostrato nella figura 7.
+10. Un corpo di massa m scende lungo un piano inclinato. Il coefficiente di
+L'attrito cinetico tra il corpo e il piano varia in funzione di x, o $\mu$ = $\mu$, dove è una costante, e x è la distanza percorsa dal corpo a partire dal punto iniziale o $\mu$ 0 = x, mostrato nella figura 7.
 
-a) Sbocciare il grafico della forza di attrito di x e, a)
-a partire da esso, si calcola la grandezza del lavoro svolto dalla forza di attrito
-Cinetica per una distanza x percorsa dal corpo.
-b) Determina la distanza percorruta dal corpo fino a quando non si accelera
-non si può.
-c) Quando raggiungeremo questo punto, il corpo si fermerà? Supponiamo che il corpo parte dal
-riposare in posizione
-0
-=
-x
-.
+a) Abbozzi il grafico dell'entità della forza di attrito in funzione di x e a
+Partendo da esso, determina il modulo del lavoro compiuto dalla forza di attrito cinetico per una distanza x percorsa dal corpo.
+b) Determina la distanza d percorsa dal corpo fino a quando la sua accelerazione
+Sia nullo.
+c) Raggiunto questo punto, il corpo si fermerà? Supponi che il corpo parta dal
+Riposo nella posizione 0 = x.
 
 Fig. 7
 
@@ -809,34 +635,15 @@ Fig. 7
 
 <div class="qlang-split" data-lang="en"></div>
 
-10. A mass m body descends an inclined plane. The coefficient of
-The kinetic friction between the body and the plane varies according to
-x
-o
-$\mu$
-=
-$\mu$
-Where
-is a constant, and x is the distance the body has travelled from the
-starting point
-o
-$\mu$
-0
-=
-x
-, shown in Figure 7.
+10. A body of mass m descends an inclined plane. The coefficient of
+The kinetic friction between the body and the plane varies with x; the $\mu$ = $\mu$, where is a constant, and x is the distance traveled by the body from the initial point; the $\mu$ 0 = x, as shown in Figure 7.
 
-(a) Draw the graph of the magnitude of the friction force by x and,
-From there, you can calculate the magnitude of the work done by the friction force.
-kinetic to a distance x travelled through the body.
-(b) Determine the distance travelled by the body until its acceleration
-be null.
-(c) When you reach this point, will the body stop? Suppose the body starts from the
-resting in position
-0
-=
-x
-.
+a) Sketch the graph of the magnitude of the frictional force as a function of x and a
+Starting from it, find the magnitude of the work done by the kinetic frictional force over a distance x traveled by the body.
+b) Determine the distance d traveled by the body until its acceleration
+Let it be zero.
+c) When it reaches this point, will the body stop? Suppose the body starts from
+Rest in position 0 = x.
 
 Fig. 7
 
@@ -848,7 +655,7 @@ Fig. 7
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2007 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/block"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2007 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/block,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -870,35 +677,31 @@ $\rho1$ e $\rho2$.
 
 <div class="qlang-split" data-lang="it"></div>
 
-11. Un solido omogeneo presenta un peso apparente P1 quando
-immerso in un liquido di densità $\rho1$ e, quando immerso in un
-liquido di densità $\rho2$, presenta un peso apparente P2. Basandosi su questi
-informazioni determinano la densità, $\rho$, di questo solido in termini di P1, P2,
-$\rho1$ e $\rho2$.
+11. Un solido omogeneo presenta un peso apparente P1, quando
+Immerso in un liquido di densità $\rho1$ e, quando è immerso in un liquido di densità $\rho2$, presenta un peso apparente P2. Sulla base di queste informazioni, determina la densità, $\rho$, di questo solido, in termini di P1, P2, $\rho1$ e $\rho2$.
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1XvYhi1d6obAXzTCJr2ZAizIq0EKuUifx/view)
+**Risposta:** **(P1 ρ2 − P2 ρ1)/(P1 − P2)** · *risposta dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
-11. A homogeneous solid has an apparent weight of P1 when
-immersed in a liquid of $\rho1$ density and, when immersed in a
-liquid with a density $\rho2$, has an apparent weight of P2. Based on these
-information determines the density, $\rho$, of this solid in terms of P1, P2,
-$\rho1$ e $\rho2$.
+11. A homogeneous solid has an apparent weight P1 when
+Immersed in a liquid of density $\rho1$ and, when immersed in a liquid of density $\rho2$, has an apparent weight P2. Based on this information, determine the density, $\rho$, of this solid in terms of P1, P2, $\rho1$, and $\rho2$.
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1XvYhi1d6obAXzTCJr2ZAizIq0EKuUifx/view)
+**Answer:** **(P1 ρ2 − P2 ρ1)/(P1 − P2)** · *deduced answer, not official*
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2007 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/heat-engine"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2007 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/heat-engine,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -939,31 +742,10 @@ T
 
 <div class="qlang-split" data-lang="it"></div>
 
-**litres di acqua ghiacciata, in intervalli di tempo t l Δ .**
+**litri d'acqua in ghiaccio, in un intervallo di tempo t l Δ .**
 
 12. Un frigorifero utilizza una potenza P per convertire
-litri di acqua
-in ghiaccio, in un intervallo di tempo
-t
-l
-$\Delta$ . Considera che l'acqua ha
-densità di
-, calore specifico
-, calore latente di solidificazione
-L
-l
-/
-0,1
-kg
-c
-e è a una temperatura
-. Quanto calore sarà
-la temperatura del fritto,
-tempo?
-0
-0 >
-T
-5
+litri d'acqua in ghiaccio, in un intervallo di tempo t l $\Delta$. Si consideri che l'acqua ha densità di , calore specifico , calore latente di solidificazione L l / 0,1 kg c s e si trova a una temperatura . Qual è la quantità di calore che sarà rilasciata dal frigorifero verso l'ambiente durante questo intervallo di tempo? 0 0 > T 5
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]]
@@ -973,31 +755,10 @@ T
 
 <div class="qlang-split" data-lang="en"></div>
 
-**litres of water on ice, at a time interval t l Δ .**
+**liters of water in ice, over a time interval t l Δ.**
 
-12. A refrigerator uses a P power to convert
-Litrate of water
-in ice, at intervals of time
-t
-l
-$\Delta$ . Consider that water has
-density of
-, specific heat
-, latent heat of solidification
-L
-l
-/
-0,1
-kg
-c
-s and is at a temperature
-. How much heat will it be
-released by the refrigerator into the environment during this period of
-What time?
-0
-0 >
-T
-5
+12. A refrigerator uses a power P to convert
+liters of water turning into ice over a time interval t l $\Delta$. Assume that the water has a density of , a specific heat capacity of , a latent heat of solidification L l / 0.1 kg c s , and is at a temperature of . What quantity of heat will be released by the refrigerator into the environment during this time interval? 0 0 > T 5
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]]
@@ -1007,7 +768,7 @@ T
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="OBF 2007 — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/rod"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="OBF 2007 — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/rod,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1052,33 +813,10 @@ Fig. 8
 
 <div class="qlang-split" data-lang="it"></div>
 
-13. Considerate due sottili barre di lunghezza
- e
-, di:
-materiali i cui coefficienti di dilatazione lineare sono rispettivamente:
-1l
-2
-l
-1
-$\alpha$
-e
-. Le barre sono disposte in modo da essere separate da una
-Distanza
-, come mostra la figura 8.
-2
-$\alpha$
-l
-$\Delta$
-A quale variazione di temperatura deve essere sottoposta la struttura per consentire al sistema di
-spaziamento
-l
-$\Delta$
-- ... tra le due barre, completamente riempito?
-Considerate che solo le barre sono influenzate da questa variazione di
-temperatura.
+13. Si considerino due barre sottili, di lunghezze
+e, realizzate con materiali i cui coefficienti di dilatazione lineare sono rispettivamente 1l 2 l 1 $\alpha$ e . Le barre sono disposte in modo da essere separate da una distanza , come mostrato nella figura 8. 2 $\alpha$ l $\Delta$ A quale variazione di temperatura deve essere sottoposto il sistema affinché lo spaziamento l $\Delta$, tra le due barre, sia completamente riempito? Si consideri che solo le barre subiscano l'influenza di questa variazione di temperatura.
 
-l1
-l2
+l1 l2
 
 Fig. 8
 
@@ -1090,33 +828,10 @@ Fig. 8
 
 <div class="qlang-split" data-lang="en"></div>
 
-13. Consider two thin bars of length
- e
-, made of
-materials whose linear dilation coefficients are respectively:
-1l
-2
-l
-1
-$\alpha$
-e
-. The bars are arranged so that they are separated by a
-distance
-, as shown in Figure 8.
-2
-$\alpha$
-l
-$\Delta$
-What temperature variation should the system be subjected to to to
-spacing
-l
-$\Delta$
-between the two bars, be completely filled?
-Consider that only bars are affected by this variation in
-the temperature.
+13. Consider two thin bars, of lengths
+e, made of materials whose linear expansion coefficients are, respectively, 1l 2 l 1 $\alpha$ and . The bars are arranged so that they are separated by a distance , as shown in Figure 8. 2 $\alpha$ l $\Delta$ What temperature change must the system undergo for the spacing l $\Delta$ between the two bars to be completely filled? Assume that only the bars are affected by this temperature change.
 
-l1
-l2
+l1 l2
 
 Fig. 8
 
@@ -1128,7 +843,7 @@ Fig. 8
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="OBF 2007 — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="OBF 2007 — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,topic/thermodynamics,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1171,31 +886,8 @@ Fig. 9
 
 <div class="qlang-split" data-lang="it"></div>
 
-14. Una lamina bimetalica è costituita da una giunzione di due lamine
-di reticolare che hanno la stessa lunghezza a temperatura T.
-Aumentando la sua temperatura per
-T
-T
-$\Delta$
-+
-la lama si curva, formando
-un arco di circonferenza di totale spessore d (vedere figura 9). Suppongo che
-che i coefficienti di dilatazione lineare delle lame siano rispettivamente
-pari a
- e
-2
-$\alpha$
-1
-$\alpha$ , con
-, e che le spesse di ogni lamella,
-dopo la dilatazione, siano uguali, deduce l'espressione del raggio di curvatura
-dalla connessione tra le lame.
-1
-2
-$\alpha$
->
-$\alpha$
-R
+14. Una lamina bimetallica è costituita dall'unione di due lamine.
+Rettilinee che hanno la stessa lunghezza quando si trovano alla temperatura T. Aumentando la loro temperatura fino a T T $\Delta$ + la lamina si curva, formando un arco di circonferenza di spessore totale d (vedi figura 9). Supponendo che i coefficienti di dilatazione lineare delle lamine siano rispettivamente uguali a e 2 $\alpha$ 1 $\alpha$ , con , e che gli spessori di ciascuna lamina, dopo la dilatazione, siano uguali, deduca l'espressione del raggio di curvatura della giunzione tra le lamine. 1 2 $\alpha$ > $\alpha$ R
 
 Fig. 9
 
@@ -1207,31 +899,8 @@ Fig. 9
 
 <div class="qlang-split" data-lang="en"></div>
 
-14. A bimetallic blade is made up of a joint of two blades
-the length of the line at T-temperature is the same.
-By increasing its temperature to
-T
-T
-$\Delta$
-+
-the blade is curved, forming
-a circumference arc of total thickness d (see Figure 9). I suppose
-the linear dilation coefficients of the blades are respectively
-equal to
- e
-2
-$\alpha$
-1
-$\alpha$, with
-, and that the thicknesses of each blade,
-after dilation, if they are equal, deduct the expression of the curvature radius
-of the junction between the blades.
-1
-2
-$\alpha$
->
-$\alpha$
-R
+14. A bimetallic strip consists of a junction of two strips.
+Rectilinear strips that have the same length when at temperature T. When their temperature is increased to T T $\Delta$ + a, the strip bends, forming a circular arc of total thickness d (see Figure 9). Assuming that the linear expansion coefficients of the strips are respectively equal to e and 2 $\alpha$ 1 $\alpha$, with , and that the thicknesses of each strip after expansion are equal, derive the expression for the radius of curvature of the joint between the strips. 1 2 $\alpha$ > $\alpha$ R
 
 Fig. 9
 
@@ -1243,7 +912,7 @@ Fig. 9
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="OBF 2007 — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="OBF 2007 — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1268,41 +937,31 @@ dos líquidos B e C.
 
 <div class="qlang-split" data-lang="it"></div>
 
-15. Si dispone di tre liquidi A, B e C, con calori specifici 0,2 cal/goC,
-0,1 cal/goC e 0,4 cal/goC, rispettivamente, e che si trovano in
-temperature diverse. Quando si mescolano masse uguali di
-liquidi A e B, si ottiene una temperatura di equilibrio di 40 °C e, quando
-si mescolano masse uguali dei liquidi A e C,
-equilibrio è di 20°C. Sapendo che la temperatura iniziale del liquido A è di
-50 °C, determinare la temperatura di equilibrio del miscela di uguali masse
-di liquidi B e C.
+15. Si hanno tre liquidi A, B e C, con calori specifici di 0,2 cal/g·°C,
+0,1 cal/goC e 0,4 cal/goC, rispettivamente, e si trovano a temperature diverse. Quando si mescolano masse uguali dei liquidi A e B, si ottiene una temperatura di equilibrio di 40 °C e, quando si mescolano masse uguali dei liquidi A e C, la temperatura di equilibrio è di 20 °C. Sapendo che la temperatura iniziale del liquido A è di 50 °C, determina la temperatura di equilibrio della miscela di masse uguali dei liquidi B e C.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1XvYhi1d6obAXzTCJr2ZAizIq0EKuUifx/view)
+**Risposta:** **8 °C** · *risposta dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
-15. There are three liquids A, B and C with specific calories of 0,2 cal/goC,
-0,1 cal/goC and 0,4 cal/goC respectively, and are found in
-different temperatures. When mixed with equal masses of
-liquid A and B, a temperature of equilibrium of 40 °C is obtained and, when
-mix equal masses of liquids A and C, the temperature of
-The balance is 20 degrees Celsius. Knowing that the initial temperature of liquid A is
-50 °C, determine the equilibrium temperature of the mixture of equal masses
-of liquids B and C.
+15. There are three liquids, A, B, and C, with specific heats of 0.2 cal/g·°C,
+0.1 cal/°C and 0.4 cal/°C, respectively, and they are at different temperatures. When equal masses of liquids A and B are mixed, an equilibrium temperature of 40°C is obtained, and when equal masses of liquids A and C are mixed, the equilibrium temperature is 20°C. Given that the initial temperature of liquid A is 50°C, determine the equilibrium temperature of a mixture of equal masses of liquids B and C.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1XvYhi1d6obAXzTCJr2ZAizIq0EKuUifx/view)
+**Answer:** **8 °C** · *deduced answer, not official*
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="OBF 2007 — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/gas"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="OBF 2007 — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/gas,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1387,33 +1046,13 @@ b) Descrivere e spiegare le situazioni in cui il sistema assorbe calore o
 
 16.
 
-Other, of a kind used for the manufacture of goods
-de
-um
-Gas
-Ideal
-It is
-um
-process
-Cyclic
-N
-(
-)1
-3
-The following table shows the number of units of the unit:
-(T) from Figure 10.
-2
-1
-$\to$
-$\to$
-$\to$
+Moles of an ideal gas undergo a cyclic process N ( )1 3 shown in the Volume (V) versus Temperature (T) diagram in Figure 10. 2 1 $\to$ $\to$ $\to$
 
-Fig. 10
-6
-(a) Draw a diagram of an equivalent pressure (P) against
-The following is the list of the products:
-(b) Describe and explain the situations in which the system absorbs heat or
-It's losing heat.
+Fig. 10 6
+a) Sketch the diagram of an equivalent plot of Pressure (P) versus
+Volume (V).
+b) Describe and explain the situations in which the system absorbs heat or
+Loses heat.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[Ideal Gas Law (metodo)|Ideal Gas Law]]
@@ -1423,7 +1062,7 @@ It's losing heat.
 
 
 
-<span class="atom-split" id="q17" data-atom="q17" data-title="OBF 2007 — Quesito 17" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/lens"></span>
+<span class="atom-split" id="q17" data-atom="q17" data-title="OBF 2007 — Quesito 17" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/lens,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1446,37 +1085,31 @@ foto impressa a altura do goleiro é de 2,5 cm, qual é sua altura real?
 
 <div class="qlang-split" data-lang="it"></div>
 
-17. Un fotografo, posta dietro una delle barriere in una partita di
-Fotografa un gioco che si svolge dall'altra parte del campo,
-una distanza di 120 m. La sua macchina ha un teleobiettivo di
-Distanza focale pari a 200 mm e un film che forma immagini di 24 mm X
-36 mm. Il film viene rivelato e stampato su carta da 20 cm x 30 cm. Se na
-Foto stampata Il colpo del portiere è di 2,5 cm, qual è la sua altezza reale?
+17. Un fotografo, posizionato dietro uno dei pali in una partita di
+Il fotografo fotografa una azione che si svolge dall'altra parte del campo, a una distanza di 120 m. La sua macchina fotografica è dotata di un teleobiettivo con lunghezza focale pari a 200 mm e di una pellicola che forma immagini di 24 mm x 36 mm. La pellicola viene sviluppata e stampata su carta da 20 cm x 30 cm. Se nella foto stampata l'altezza del portiere è di 2,5 cm, qual è la sua altezza reale?
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1XvYhi1d6obAXzTCJr2ZAizIq0EKuUifx/view)
+**Risposta:** **1,8 m** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
-17. A photographer posted behind one of the bars at a game of
-football, photographs a game that's happening on the other side of the field,
-a distance of 120 m. Your machine has a telephoto lens of
-focal length equal to 200 mm and a film forming 24 mm X images
-36 mm. The film is unfolded and printed on 20 cm x 30 cm paper. Se na
-The goalkeeper's height is 2.5 cm, what is his actual height?
+17. A photographer, positioned behind one of the goalposts in a match of
+In football, she photographs a play that takes place on the other side of the field, at a distance of 120 m. Her camera has a telephoto lens with a focal length of 200 mm and uses film that forms images measuring 24 mm × 36 mm. The film is developed and printed on 20 cm × 30 cm paper. If, in the printed photo, the goalkeeper's height is 2.5 cm, what is his actual height?
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1XvYhi1d6obAXzTCJr2ZAizIq0EKuUifx/view)
+**Answer:** **1,8 m** \* · *doubtful answer: deduced and checked against the official solution*
 
 
 
-<span class="atom-split" id="q18" data-atom="q18" data-title="OBF 2007 — Quesito 18" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica"></span>
+<span class="atom-split" id="q18" data-atom="q18" data-title="OBF 2007 — Quesito 18" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1503,17 +1136,8 @@ duas lâminas paralelas. Os índices de refração das lâminas são tais que
 
 <div class="qlang-split" data-lang="it"></div>
 
-18. Un fascio di luce proveniente dall'aria (in cui l'indice di refrazione è
-1
-=
-n
-)
-incide da un angolo
-$^{\circ}$
-<
-$\theta$
-90 in una barra che è composta dalla connessione di
-due lamelle parallele. I tassi di refrazione delle lame sono tali che
+18. Un fascio di luce proveniente dall'aria (dove l'indice di rifrazione
+1 = n ) incide con un angolo $^{\circ}$ < $\theta$ 90 su una barra composta dall'unione di due lamine parallele. Gli indici di rifrazione delle lamine sono tali che
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]]
@@ -1543,7 +1167,7 @@ two parallel blades. The refractive index of the blades is such that:
 
 
 
-<span class="atom-split" id="q19" data-atom="q19" data-title="OBF 2007 — Quesito 19" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/lens,object/mirror"></span>
+<span class="atom-split" id="q19" data-atom="q19" data-title="OBF 2007 — Quesito 19" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/lens,object/mirror,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1613,58 +1237,15 @@ Fig. 12
 
 <div class="qlang-split" data-lang="it"></div>
 
-1. Il fascio può penetrare la barra sia dal punto A che dal punto
-per B (Fig. 11). Considerando le due situazioni, il fascio potrebbe soffrire
-riflessione interna totale nell'interfaccia tra i mezzi? E sulla superficie opposta
-- La barra? - Giustifica.
-1
-2
->
-> n
-n
+1. Il fascio può penetrare nella barra sia attraverso il punto A, sia
+per B (Fig. 11). Considerando le due situazioni, il fascio potrà subire riflessione interna totale all'interfaccia tra i mezzi? E sulla superficie opposta della barra? Motiva. 1 2 > > n n
 
-Fig. 11
-19. Una barra di lunghezza L si posa sull'asse ottico di una
-lenti, la cui distanza focale è
-cm
-f
-20
-$-$
-=
-. Una delle estremità della barra
-si trova a 10 cm dalla lente, mentre la distanza dall'immagine dall'altra
-L'estremità della lente è di 12 cm. Qual è la lunghezza L della barra?
+Fig. 11 19. Una barra di lunghezza L giace sull'asse ottico di una lente, la cui distanza focale è f = 20 $-$ cm. Una delle estremità della barra si trova a 10 cm dalla lente, mentre la distanza dall'immagine dell'altra estremità alla lente è di 12 cm. Qual è la lunghezza L della barra?
 
-20. Spesso si sente che un fascio di luce parallelo converge per
-il punto focale di uno specchio concavo. Questa affermazione, tuttavia, è valida
-Solo per il caso paraxial, cioè quando il fascio è molto vicino al
-- L'asse ottico. In caso contrario, il fascio riflettuto attraversa l'asse in punti
-che
-dipendono
-da
-Distanza
-do
-Feltro
-incidente
-ao
-aereo
-(ou,
-equivalentemente, dell'angolo di incidenza sullo specchio). Questo è
-chiamata aberrazione sferica. Per dimostrare questa affermazione, supponiamo
-un fascio di luce incidente, parallelo all'asse ottico, che forma un angolo
-$\theta$ con la linea che passa attraverso il centro di curvatura C (vedere figura 12).
-Applicando la legge della riflessione, determina la distanza da C al punto in cui il
-il raggio riflessivo attraversa l'asse ottico, in funzione del raggio R e di $\theta$. Calcola questo
-valore per
-$^{\circ}$
-= 60
-$\theta$
- e
-$^{\circ}$
-= 30
-$\theta$
+20. Spesso sentiamo dire che un fascio di luce parallelo converge verso
+Il fuoco di uno specchio concavo. Questa affermazione, tuttavia, è valida solo per il caso parassiale, cioè quando il fascio è molto vicino all'asse ottico. Al di fuori di questa condizione, il fascio riflesso interseca l'asse in punti che dipendono dalla distanza del fascio incidente dall'asse (o, equivalentemente, dall'angolo di incidenza sullo specchio). Questo fenomeno è chiamato aberrazione sferica. Per dimostrare questa affermazione, si supponga un fascio di luce incidente, parallelo all'asse ottico, che forma un angolo $\theta$ con la retta che passa per il centro di curvatura C (vedi figura 12). Applicando la legge della riflessione, si determini la distanza di C dal punto in cui il raggio riflesso interseca l'asse ottico, in funzione del raggio R e di $\theta$. Si calcoli questo valore per $^{\circ}$ = 60 $\theta$ e $^{\circ}$ = 30 $\theta$
 
-Feltro
+fasciato
 
 Fig. 12
 
@@ -1676,58 +1257,15 @@ Fig. 12
 
 <div class="qlang-split" data-lang="en"></div>
 
-1. The beam can penetrate the bar through point A as well as
-for B (Figure 11). In both cases, the beam may suffer
-total internal reflection at the interface between the media? And on the opposite surface
-The bar? You justify it.
-1
-2
->
-> n
-n
+1. The beam can penetrate the bar both through point A and
+via B (Fig. 11). Considering the two situations, could the beam undergo total internal reflection at the interface between the media? And at the opposite surface of the bar? Justify. 1 2 > > n n
 
-Fig. 11
-19. A L-length bar rests on the optical axis of a
-a lens whose focal length is
-cm
-f
-20
-$-$
-=
-. One of the ends of the bar
-is 10 cm from the lens, while the distance from the image to the other
-The lens end is 12 cm. What's the length of the L-bar?
+Fig. 11 19. A bar of length L rests on the optical axis of a lens with a focal length of 20 cm $-$ = . One end of the bar is 10 cm from the lens, while the distance from the lens to the image of the other end is 12 cm. What is the length L of the bar?
 
 20. We often hear that a parallel beam of light converges to
-the focal point of a concave mirror. This statement is, however, true
-only for the paraxial case, that is, when the beam is very close to the
-Optical axis. Without this condition, the reflected beam crosses the axis in points
-which
-depend on
-da
-distance
-do
-beam
-incident
-ao
-Other, of a kind used for the manufacture of goods
-(ou,
-The mirror shall be at the same angle of incidence as the mirror. This is
-It's called spherical aberration. To show this statement, suppose
-a beam of incident light parallel to the optical axis, and forming an angle
-$\theta$ with the straight line passing through the centre of curvature C (see Figure 12).
-Applying the law of reflection, determine the distance from C to the point where the
-The reflected beam crosses the optical axis, in terms of R radius and $\theta$. Calculate this
-value for
-$^{\circ}$
-= 60
-$\theta$
- e
-$^{\circ}$
-= 30
-$\theta$
+The focal point of a concave mirror. This statement, however, is valid only in the paraxial case—that is, when the beam is very close to the optical axis. Outside this condition, the reflected beam crosses the axis at points that depend on the distance of the incident beam from the axis (or, equivalently, on the angle of incidence on the mirror). This is called spherical aberration. To demonstrate this statement, suppose an incident light beam parallel to the optical axis and forming an angle $\theta$ with the line passing through the center of curvature C (see Figure 12). Applying the law of reflection, determine the distance from C to the point where the reflected ray crosses the optical axis, as a function of the radius R and $\theta$. Calculate this value for $^{\circ}$ = 60 $\theta$ and $^{\circ}$ = 30 $\theta$
 
-beam
+bundle
 
 Fig. 12
 

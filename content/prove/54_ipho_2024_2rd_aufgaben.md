@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2024 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/tank-container,object/projectile"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2024 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/tank-container,object/projectile,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -74,7 +74,7 @@ Correct answer:
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Conservation of Energy (metodo)|Conservation of Energy]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Projectile (object)|Projectile]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1TazLsNpSu3l4XuyC9hMCo9QpXYSC-7XO/view)
 
 
@@ -126,10 +126,14 @@ Risposta corretta:
 ![[_attachments/54_IPhO_2024_2Rd_Aufgaben/54_IPhO_2024_2Rd_Aufgaben_p2_f2.png]]
 *grafici A-D: x vs h del getto*
 <!--fig:end-->
+**Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
+**Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Conservation of Energy (metodo)|Conservation of Energy]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Projectile (object)|Projectile]]
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2024 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/lens"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2024 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/lens,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -171,31 +175,12 @@ Correct answer:
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 2 Due Pictures (problema MC)
-A photo of a beautiful drinking bottle is taken with a mobile-phone camera; il bottiglia è situato
-a una distanza di circa 35 cm dalla fotocamera. In questa foto, il fondo, circa
-A 5,8 metri di distanza, sembra confuso. Se un obiettivo è ora posto direttamente davanti alla fotocamera, allora
-Il fondo appare acuto attraverso la lente della foto.
-Fig. 2. Foto del biberone senza (sinistra) e con (destra) la lente. Il lente può essere riconosciuto dal suo
-edge and è situato nella parte sinistra della foto a destra.
-Qual è la lunghezza focale della lente?
-Nota: le lunghezze focali positive indicano lenti convergenti e quelle negative divergenti.
-A
-circa $-35$ cm
-B
-circa $-18$ cm
-C
-circa 35 cm
-D
-circa 58 cm
-Answer section
-Calcoli e spiegazioni
-Corretta risposta:
+Problema 2 Due immagini (problema MC) Si scatta una foto di una bella bottiglia per bevande con la fotocamera di un telefono cellulare; la bottiglia si trova a una distanza di circa 35 cm dalla fotocamera. Nella foto, lo sfondo, situato a circa 5,8 m di distanza, appare sfocato. Se ora si colloca una lente direttamente davanti alla fotocamera, allora nello scatto lo sfondo appare nitido attraverso la lente. Fig. 2. Foto della bottiglia per bevande senza lente (a sinistra) e con lente (a destra). La lente si riconosce dal bordo ed è situata nella parte sinistra della foto a destra. Qual è la lunghezza focale della lente? Nota: le lunghezze focali positive indicano lenti convergenti, quelle negative lenti divergenti. A circa $-35$ cm B circa $-18$ cm C circa 35 cm D circa 58 cm Sezione risposte Calcoli e spiegazioni Risposta corretta:
 
 
 <!--fig:start-->
 ![[_attachments/54_IPhO_2024_2Rd_Aufgaben/54_IPhO_2024_2Rd_Aufgaben_p4_f3.png]]
-Il programma di ricerca è stato sviluppato in un'area di ricerca e sviluppo. 2: bottiglie con linea di messa a fuoco
+*Fig. 2: bottiglie con linea di messa a fuoco*
 <!--fig:end-->
 
 **Topic:** [[Geometric Optics]]
@@ -206,7 +191,7 @@ Il programma di ricerca è stato sviluppato in un'area di ricerca e sviluppo. 2:
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2024 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/magnet,object/pipe-tube,object/cylinder"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2024 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/magnet,object/pipe-tube,object/cylinder,topic/electromagnetic-induction"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -251,7 +236,7 @@ Correct answer:
 **Topic:** [[Electromagnetic Induction]]
 **Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Lenz's Law (metodo)|Lenz's Law]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
-**Objects:** [[Magnet (object)|Magnet]], [[Pipe/Tube (object)|Pipe/Tube]], [[Cylinder (object)|Cylinder]]
+**Objects:** [[Magnet (object)|Magnet]], [[Pipe-Tube (object)|Pipe/Tube]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1TazLsNpSu3l4XuyC9hMCo9QpXYSC-7XO/view)
 
 
@@ -291,10 +276,14 @@ Risposta corretta:
 ![[_attachments/54_IPhO_2024_2Rd_Aufgaben/54_IPhO_2024_2Rd_Aufgaben_p5_f4.png]]
 *fotografia tubi Magnetfall verticali*
 <!--fig:end-->
+**Topic:** [[Electromagnetic Induction]]
+**Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Lenz's Law (metodo)|Lenz's Law]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Magnet (object)|Magnet]], [[Pipe-Tube (object)|Pipe/Tube]], [[Cylinder (object)|Cylinder]]
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="IPhO 2024 — Quesito 4" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="IPhO 2024 — Quesito 4" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,topic/fluid-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -334,29 +323,12 @@ Correct answer:
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 4 Power of Wind Turbines (problema MC)
-(cfr.
-Turbine a vento generare energia elettrica utilizzando
-energia dal vento per generatori di motore.
-A una moderata velocità del vento, la potenza resa disponibile dal
-il vento a una turbina, e quindi la potenza usable teoricamente massima, è $P$.
-Che potenza è resa disponibile dal vento alla turbina quando la velocità del vento è raddoppiata?
-A
-$2P$
-B
-$3P$
-C
-$4P$
-D
-$8P$
-Answer section
-Calcoli e spiegazioni
-Corretta risposta:
+Problema 4 Potenza delle turbine eoliche (problema MC) (5 punti) Le turbine eoliche generano energia elettrica sfruttando l'energia del vento per azionare i generatori. A una velocità del vento moderata, la potenza resa disponibile dal vento per una turbina, e quindi la potenza teoricamente massima utilizzabile, è $P$. Quale potenza resa disponibile dal vento per la turbina si ottiene quando la velocità del vento viene raddoppiata? A $2P$ B $3P$ C $4P$ D $8P$ Sezione delle risposte Calcoli e spiegazioni Risposta corretta:
 
 
 <!--fig:start-->
 ![[_attachments/54_IPhO_2024_2Rd_Aufgaben/54_IPhO_2024_2Rd_Aufgaben_p6_f5.png]]
-*fotografia impianto eolico*
+*fotografia di un impianto eolico*
 <!--fig:end-->
 
 **Topic:** [[Fluid Mechanics]], [[Conservation of Energy]]
@@ -367,7 +339,7 @@ Corretta risposta:
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="IPhO 2024 — Quesito 5" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/tank-container"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="IPhO 2024 — Quesito 5" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/tank-container,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -421,66 +393,29 @@ Correct answer:
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1TazLsNpSu3l4XuyC9hMCo9QpXYSC-7XO/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 5 Kettle with Ice Cube (problema MC)
-(cfr.
-L'acqua è riscaldata in una bombola. Durante il riscaldamento, un cubo di ghiaccio a temperatura $\vartheta_0 = 0\ ^\circ\text{C}$ viene gettato nell'acqua. Figura 3 mostra la temperatura dell'acqua come funzione
-- Non è tempo. La temperatura dell'acqua è inizialmente pari a temperatura ambiente e può essere a tutti
-Le volte sono state presunte per essere le stesse in tutto il cottone.
-50
-100
-150
-200
-250
-30
-40
-50
-60
-70
-80
-90
-0
-20
-$t$ / s
-$\vartheta$ / $^\circ$C
-Fig. 3. Temperatura $\vartheta$ in caldaia a funzione del tempo di riscaldamento $t$.
-La potenza di riscaldamento del cottura è di 900 W. Per la specificità di calore dell'acqua
-il valore $c = 4{,}2\ \text{kJ kg}^{-1}\,\text{K}^{-1}$ può essere utilizzato, e per il specific heat of fusion (o
-enthalpy of fusion) of ice $h = 335\ \text{kJ kg}^{-1}$.
-Che massa aveva il cubo di ghiaccio quando fu gettato in acqua?
-A
-16 g
-B
-26 g
-C
-56 g
-D
-145 g
-Answer section
-Calcoli e spiegazioni
-Calcoli e spiegazioni (continuato)
-Corretta risposta:
+Problema 5 Bollitore con cubetto di ghiaccio (problema MC) (5 punti). L'acqua viene riscaldata in un bollitore. Durante il riscaldamento, un cubetto di ghiaccio alla temperatura $\vartheta_0 = 0\ ^\circ\text{C}$ viene gettato nell'acqua. La Figura 3 mostra la temperatura dell'acqua in funzione del tempo. Inizialmente, la temperatura dell'acqua è uguale alla temperatura ambiente e, in ogni istante, si può supporre che sia la stessa in tutto il bollitore. 50 100 150 200 250 30 40 50 60 70 80 90 0 20 $t$ / s $\vartheta$ / $^\circ$C Fig. 3. Temperatura $\vartheta$ nel bollitore in funzione del tempo di riscaldamento $t$. La potenza termica del bollitore è di 900 W. Per il calore specifico dell'acqua si può usare il valore $c = 4{,}2\ \text{kJ kg}^{-1}\,\text{K}^{-1}$, e per il calore specifico di fusione (o entalpia di fusione) del ghiaccio $h = 335\ \text{kJ kg}^{-1}$. Qual era la massa del cubetto di ghiaccio quando è stato gettato nell'acqua? A 16 g B 26 g C 56 g D 145 g Sezione risposta Calcoli e spiegazioni Calcoli e spiegazioni (continuazione) Risposta corretta:
 
 
 <!--fig:start-->
 ![[_attachments/54_IPhO_2024_2Rd_Aufgaben/54_IPhO_2024_2Rd_Aufgaben_p7_f6.png]]
-Il programma di ricerca è stato sviluppato in un'area di ricerca e sviluppo. 3: temperatura θ vs tempo t*
+*Fig. 3: temperatura θ vs tempo t*
 <!--fig:end-->
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1TazLsNpSu3l4XuyC9hMCo9QpXYSC-7XO/view)
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="IPhO 2024 — Quesito 6" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/inductor,object/capacitor"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="IPhO 2024 — Quesito 6" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/inductor,object/capacitor,topic/circuits,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -532,32 +467,7 @@ Correct answer:
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 6 Circuiti oscillanti (problema MC)
-(cfr.
-Un circuito fatto di un induttore ideale e di un condensatore ideale è chiamato circuito oscillatore (LC). I due circuiti oscillanti elettrici mostrati sopra, con la stessa inductanza $L$ ma diversi
-capacità $C_i$, oscillazione completamente senza resistenza alle frequenze indicate.
-$C_1$
-$L$
-$f_1 = f$
-$L$
-$C_2$
-$f_2 = \tfrac{4}{3}f$
-Qual è la frequenza di oscillazione $f_{12}$ (frequenza naturale) del seguente sistema accoppiato?
-$L$
-$C_2$
-$C_1$
-$f_{12}$ = ???
-A
-$\tfrac{2}{3}f$
-B
-$\tfrac{3}{4}f$
-C
-$\tfrac{4}{5}f$
-D
-$\tfrac{5}{4}f$
-Answer section
-Calcoli e spiegazioni
-Corretta risposta:
+Problema 6 Circuiti oscillanti (problema a scelta multipla) (5 punti) Un circuito costituito da un induttore ideale e da un condensatore ideale è chiamato circuito oscillante (circuito LC). I due circuiti oscillanti elettrici mostrati sopra, con la stessa induttanza $L$ ma capacità diverse $C_i$, oscillano completamente senza resistenza alle frequenze indicate. $C_1$ $L$ $f_1 = f$ $L$ $C_2$ $f_2 = \tfrac{4}{3}f$ Qual è la frequenza di oscillazione $f_{12}$ (frequenza naturale) del seguente sistema accoppiato? $L$ $C_2$ $C_1$ $f_{12}$ = ??? A $\tfrac{2}{3}f$ B $\tfrac{3}{4}f$ C $\tfrac{4}{5}f$ D $\tfrac{5}{4}f$ Sezione delle risposte Calcoli e spiegazioni Risposta corretta:
 
 
 <!--fig:start-->
@@ -577,7 +487,7 @@ Corretta risposta:
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="IPhO 2024 — Quesito 7" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="IPhO 2024 — Quesito 7" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,topic/wave-optics,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -664,10 +574,13 @@ Svolgere i seguenti tre problemi negli spazi appositi. A differenza dei problemi
 ![[_attachments/54_IPhO_2024_2Rd_Aufgaben/54_IPhO_2024_2Rd_Aufgaben_p10_f9.png]]
 *Abb. 4: riflessione luce strato d'acqua su vetro*
 <!--fig:end-->
+**Topic:** [[Wave Optics]], [[Geometric Optics]]
+**Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Snell's Law (metodo)|Snell's Law]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="IPhO 2024 — Quesito 8" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/cylinder,object/tank-container,object/rod"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="IPhO 2024 — Quesito 8" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/cylinder,object/tank-container,object/rod,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -734,79 +647,33 @@ Calculations and explanations
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Cylinder (object)|Cylinder]], [[Tank/Container (object)|Tank/Container]], [[Rod (object)|Rod]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Tank-Container (object)|Tank/Container]], [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1TazLsNpSu3l4XuyC9hMCo9QpXYSC-7XO/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 8 cilindri in acqua
-(cfr.
-Un tubo cilindrico, chiuso al fondo, è parzialmente riempito di acqua di densità $1000\ \text{kg m}^{-3}$. Il diametro interno del tubo
-is $(5{,}6 \pm 0{,}1)$ cm. In acqua ci sono, come mostrato schematicamente in figura 5,
-diversi cilindri rigidamente collegati tra loro da rigidi bastoni. I cilindri sono tutti fatti dello stesso
-materiali e hanno la stessa dimensione. Il cilindro più basso iniziale rest
-- sul fondo del tubo.
-Attirando sul filo, i cilindri sono sollevati. Il grafico
-in Figura 6 mostra la forza $F$ necessaria per il sollevamento a funzione della altezza del sollevamento $h$. Al massimo valore di $h$,
-Tutti i cilindri sono sopra la superficie dell'acqua.
-In tutti i problemi, negligenza l'entità dei bastoni sottili
-che collegano i cilindri.
-8. (a) Esplorare fisicamente la forma della curva di forza e determinare il
-numero di cilindri nel tubo. (5,0 p. d.)
-8.b) Determina le seguenti quantità (13,0 pts.)
-• il volume di acqua $V_W$ nel tubo
-• la densità $\rho$ del materiale cilindrico
-• il raggio $r$ dei cilindri
-• la lunghezza $l$ dei cilindri
-$F$
-$r$
-$l$
-Fig.
-5.
-Schematic
-Sketch of the cylinders
-- In tubo.
-10
-20
-30
-40
-1,0
-2,0
-3,0
-4,0
-5,0
-6,0
-$h$ / cm
-$F$ / N
-Fig. 6. Forza $F$ necessaria per il lifting a function of the lift height $h$.
-Answer section
-8.a)
-Calcoli e spiegazioni
-Risultato per il numero di cilindri:
-8.b)
-Calcoli e spiegazioni
-Calcoli e spiegazioni
+Problema 8 Cilindri nell'acqua (18 punti) Un tubo cilindrico, chiuso sul fondo, è parzialmente riempito d'acqua di densità $1000\ \text{kg m}^{-3}$. Il diametro interno del tubo è $(5{,}6 \pm 0{,}1)$ cm. Nell'acqua, come mostrato schematicamente nella Figura 5, si trovano diversi cilindri collegati rigidamente tra loro da aste sottili. I cilindri sono tutti realizzati con lo stesso materiale e hanno le stesse dimensioni. Il cilindro più basso inizialmente poggia sul fondo del tubo. Tirando il filo, i cilindri vengono sollevati. Il grafico della Figura 6 mostra la forza $F$ necessaria per il sollevamento in funzione dell'altezza di sollevamento $h$. Al valore massimo di $h$, tutti i cilindri sono al di sopra della superficie dell'acqua. In tutti i problemi, si trascuri l'estensione delle aste sottili che collegano i cilindri. 8.a) Spiegare fisicamente la forma della curva della forza e determinare il numero di cilindri nel tubo. (5,0 punti) 8.b) Determinare le seguenti grandezze (13,0 punti) • il volume d'acqua $V_W$ nel tubo • la densità $\rho$ del materiale dei cilindri • il raggio $r$ dei cilindri • la lunghezza $l$ dei cilindri $F$ $r$ $l$ Fig. 5. Disegno schematico dei cilindri nel tubo. 10 20 30 40 1,0 2,0 3,0 4,0 5,0 6,0 $h$ / cm $F$ / N Fig. 6. Forza $F$ necessaria per il sollevamento in funzione dell'altezza di sollevamento $h$. Risposta sezione 8.a) Calcoli e spiegazioni Risultato per il numero di cilindri: 8.b) Calcoli e spiegazioni Calcoli e spiegazioni
 
 
 <!--fig:start-->
 ![[_attachments/54_IPhO_2024_2Rd_Aufgaben/54_IPhO_2024_2Rd_Aufgaben_p11_f10.png]]
-Il programma di ricerca è stato sviluppato in modo da consentire la creazione di un'organizzazione di ricerca e di sviluppo. 5 cilindro in acqua schema
+*Fig. 5: schema del cilindro in acqua*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/54_IPhO_2024_2Rd_Aufgaben/54_IPhO_2024_2Rd_Aufgaben_p11_f11.png]]
-Il programma di ricerca è stato sviluppato in modo da consentire la creazione di un'organizzazione di ricerca e di sviluppo. 6: forza di galleggiamento F vs h*
+*Fig. 6: forza di galleggiamento F in funzione di h*
 <!--fig:end-->
 
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Cylinder (object)|Cylinder]], [[Tank/Container (object)|Tank/Container]], [[Rod (object)|Rod]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Tank-Container (object)|Tank/Container]], [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1TazLsNpSu3l4XuyC9hMCo9QpXYSC-7XO/view)
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="IPhO 2024 — Quesito 9" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/gas,object/tank-container"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="IPhO 2024 — Quesito 9" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/gas,object/tank-container,topic/thermodynamics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -852,50 +719,23 @@ Estimate for the time:
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.15](https://drive.google.com/file/d/1TazLsNpSu3l4XuyC9hMCo9QpXYSC-7XO/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 9 Su e via (15 punti)
-Un pallone aerostatico con un volume di $3700\ \text{m}^3$ è riempito a terra con aria calda alla temperatura di $100\ ^\circ\text{C}$. L'involucro del pallone e la cesta, riempiti rispettivamente con il bruciatore, le bombole di gas e i pallonari temerari, hanno insieme una massa di 900 kg. La temperatura ambiente è $20\ ^\circ\text{C}$, e la pressione atmosferica è di circa $1{,}01 \cdot 10^5$ Pa.
+Problema 9 Su e via (15 punti) Un pallone aerostatico con un volume di $3700\ \text{m}^3$ viene riempito a terra con aria calda a una temperatura di $100\ ^\circ\text{C}$. L'involucro del pallone e il cesto, contenenti bruciatore, bombole di gas e aeronauti temerari, hanno complessivamente una massa di 900 kg. La temperatura ambiente è $20\ ^\circ\text{C}$ e la pressione dell'aria è di circa $1{,}01 \cdot 10^5$ Pa. 9.a) Calcola la forza con cui il pallone deve essere trattenuto a terra e indica se saresti in grado di tenere il pallone a terra oppure se dovresti piuttosto lasciarlo andare per non essere trascinato in aria. (4,0 punti) Per semplicità, supponi che la temperatura ambiente non vari con l'altitudine e che la pressione dell'aria diminuisca del 1,2% per ogni variazione di altitudine di 100 m. 9.b) Determina l'accelerazione con cui il pallone sale immediatamente dopo essere stato rilasciato. Calcola l'altitudine che il pallone raggiunge se la temperatura all'interno del pallone rimane costante. (6,0 punti) In realtà, se il bruciatore non viene acceso, l'aria all'interno del pallone si raffredda lentamente. Di conseguenza, la spinta di galleggiamento del pallone diminuisce a un tasso costante di $10\ \text{N s}^{-1}$. 9.c) Stima per quanto tempo al massimo il pallone può mantenere la propria altitudine accendendo regolarmente il bruciatore, se trasporta una scorta di gas pari a 80 kg di propano in totale, il cui potere calorifico è $50\ \text{MJ kg}^{-1}$. (5,0 punti) Per il calcolo puoi utilizzare i seguenti dati per l'aria: densità a una temperatura di $20\ ^\circ\text{C}$ e a una pressione dell'aria di $1{,}01 \cdot 10^5$ Pa $\rho_0 = 1{,}20\ \text{kg m}^{-3}$; capacità termica specifica a pressione costante $c_\text{Luft} = 1{,}0\ \text{kJ kg}^{-1}\,\text{K}^{-1}$. Risposta alla sezione 9.a) Calcoli e spiegazioni Calcoli e spiegazioni (continuazione) Risultato per la forza: 9.b) Calcoli e spiegazioni Calcoli e spiegazioni (continuazione) Risultato per l'accelerazione: Risultato per l'altitudine: 9.c) Calcoli e spiegazioni Stima per il tempo:
 
-9.a) Calcolare la forza con cui il pallone deve essere trattenuto al suolo, e indicare se riterresti di poterlo tenere giù o convenga invece lasciarlo andare per non essere sollevati in aria. (4,0 punti)
-
-Si assuma per semplicità che la temperatura ambiente non vari con l’altitudine e che la pressione atmosferica diminuisca del 1,2 % per ogni variazione di altitudine di 100 m.
-
-9.b) Determinare l’accelerazione con cui il pallone sale immediatamente dopo essere stato rilasciato.
-Calcolare l’altitudine raggiunta dal pallone se la temperatura all’interno del pallone rimane costante. (6,0 punti)
-
-In realtà, l’aria all’interno del pallone si raffredda lentamente se il bruciatore non viene acceso.
-Di conseguenza, la spinta di galleggiamento del pallone diminuisce a un tasso costante di $10\ \text{N s}^{-1}$.
-
-9.c) Stimare per quanto tempo al massimo il pallone può mantenere la propria altitudine accendendo regolarmente il bruciatore, se trasporta un rifornimento totale di 80 kg di gas propano, il cui potere calorifico è di $50\ \text{MJ kg}^{-1}$. (5,0 punti)
-
-Per il calcolo si possono utilizzare i seguenti dati per l’aria:
-Densità alla temperatura $20\ ^\circ\text{C}$ e pressione atmosferica $1{,}01 \cdot 10^5$ Pa
-$\rho_0 = 1{,}20\ \text{kg m}^{-3}$
-Calore specifico a pressione costante
-$c_\text{Luft} = 1{,}0\ \text{kJ kg}^{-1}\,\text{K}^{-1}$
-
-Sezione risposta
-9.a)
-Calcoli e spiegazioni
-Calcoli e spiegazioni (continuazione)
-Risultato per la forza:
-9.b)
-Calcoli e spiegazioni
-Calcoli e spiegazioni (continuazione)
-Risultato per l'accelerazione:
-Risultato per l'altezza:
-9.c)
-Calcoli e spiegazioni
-Stima per il tempo:
+**Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
+**Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
+**Fonte:** [Testo (PDF) — p.15](https://drive.google.com/file/d/1TazLsNpSu3l4XuyC9hMCo9QpXYSC-7XO/view)
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="IPhO 2024 — Quesito 10" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/point-charge"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="IPhO 2024 — Quesito 10" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/point-charge,topic/electrostatics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1005,3 +845,7 @@ Carta millimetrata
 ![[_attachments/54_IPhO_2024_2Rd_Aufgaben/54_IPhO_2024_2Rd_Aufgaben_p19_f12.png]]
 *Abb. 7: cariche ±q nel campo elettrico*
 <!--fig:end-->
+**Topic:** [[Electrostatics]], [[Newtonian Mechanics]]
+**Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Electric Potential Method (metodo)|Electric Potential Method]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Point Charge (object)|Point Charge]]

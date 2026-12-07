@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="IZhO 2011 — Quesito 1" data-tags="kg/prova,paese/Kazakhstan,comp/IZhO,cluster/Elasticity &amp; Materials,topic/elasticity-materials,topic/newtonian-mechanics,topic/rigid-body-statics"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="IZhO 2011 — Quesito 1" data-tags="kg/prova,paese/Kazakhstan,comp/IZhO,cluster/Elasticity &amp; Materials,topic/elasticity-materials,topic/newtonian-mechanics,topic/rigid-body-statics,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -55,10 +55,13 @@ tags:
 1.2 Disegna nello stesso grafico le elongazioni relative della corda di gomma in funzione della forza di gravità dei pesi appesi sia durante il processo di carico che di scarico.
 
 ![[IZhO-2011-Exp_eng_f_p2_f1.png]]
+**Topic:** [[Elasticity & Materials]], [[Newtonian Mechanics]], [[Rigid Body Statics]]
+**Metodi:** [[Hooke's Law (metodo)|Hooke's Law]], [[Stress-Strain Analysis (metodo)|Stress-Strain Analysis]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="IZhO 2011 — Quesito 2" data-tags="kg/prova,paese/Kazakhstan,comp/IZhO,cluster/Elasticity &amp; Materials,topic/elasticity-materials,topic/newtonian-mechanics,topic/rigid-body-statics"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="IZhO 2011 — Quesito 2" data-tags="kg/prova,paese/Kazakhstan,comp/IZhO,cluster/Elasticity &amp; Materials,topic/elasticity-materials,topic/newtonian-mechanics,topic/rigid-body-statics,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -109,47 +112,51 @@ where $l$ is the length of the cord, $F(l)$ denotes the elastic force of the cor
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Deformazione, Isteresi e Bistabilità**
+**Deformazione, isteresi e bistabilità**
 
-**Strumenti ed attrezzature:** corda di gomma, supporto in legno con colonna, righello di legno, 6 pesi da 100 g ciascuno, metro a nastro, filo e pin.
+**Strumenti e attrezzature:** corda di gomma, supporto di legno con il montante, riga di legno, 6 pesi da 100 g ciascuno, nastro metrico, filo e spilli.
 
 ## Parte 2. Equilibrio (7,5 punti)
 
-Posiziona il righello vicino alla parete verticale della colonna come mostrato nella Figura 2. Attacca la corda di gomma alla parte superiore del righello utilizzando i pin forniti. Connetti l’altra estremità della corda alla colonna con i pin; la lunghezza $l_0$ della corda in stato non teso dovrebbe essere di circa 8 cm. La distanza dalla parte inferiore del righello alla sommità della colonna verticale del supporto (vedi Figura 2) è uguale alla lunghezza del righello. Lega un filo alla parte superiore del righello in modo che i pesi possano essere appesi.
+Posizionare la riga vicino alla parete verticale della colonna, come mostrato in Fig. 2. Fissare il cordoncino di gomma alla parte superiore della riga con gli spilli forniti. Fissare l'altra estremità del cordoncino alla colonna con gli spilli. La lunghezza del cordoncino $l_0$ in condizioni di assenza di tensione dovrebbe essere di circa 8 cm. La distanza tra il bordo inferiore della riga e la parte superiore della colonna verticale del supporto (vedi Fig. 2) è pari alla lunghezza della riga. Legare un filo alla parte superiore della riga in modo che i pesi possano essere appesi.
 
-**Attenzione! Dovrai misurare la lunghezza della corda $l$ con diversi numeri di pesi appesi.**
+**Attenzione! Dovrai misurare la lunghezza della corda $l$ con un numero diverso di pesi sospesi.**
 
-Quando attacchi la corda di gomma, assicurati che entrambe le estremità abbiano la stessa lunghezza. Per sicurezza, avvolgi più volte la corda intorno ai pin. Fa un nodo all’estremità del filo, attaccalo alla parte superiore del righello con i pin e poi passalo sopra il bordo superiore del righello.
+Quando si fissa il cordoncino di gomma, assicurarsi che entrambe le estremità abbiano la stessa lunghezza. Per motivi di sicurezza, avvolgere più volte il cordoncino di gomma attorno ai perni. Fare un nodo all'estremità del filo, fissarlo sul lato superiore della riga con i perni e poi passarlo sopra il bordo superiore della riga.
 
-Tutte le misurazioni devono essere eseguite con molta attenzione: se cambi il numero di pesi, tieni il righello con la mano e poi muovilo lentamente verso il basso o verso l’alto fino a quando non raggiunge l’equilibrio; cerca di evitare che i pesi oscillino. Puoi spostare delicatamente la parte inferiore del righello orizzontalmente lungo la colonna per trovare una posizione più stabile con i pesi appesi.
+Tutte le misurazioni vanno effettuate con molta cautela: se si modifica il numero di pesi, tenere la riga a mano, poi spostarla lentamente verso il basso o verso l'alto finché non raggiunge l'equilibrio; cercare di evitare l'oscillazione dei pesi. Si può spostare delicatamente orizzontalmente il bordo inferiore della riga lungo la colonna per trovare una posizione più stabile della riga con i pesi.
 
 ![[IZhO-2011-Exp_eng_f_p2_f2.png]]
 
 ## Descrizione teorica
 
-2.1 Dimostra che la condizione di equilibrio del righello, come descritto sopra, ha la seguente forma:
+2.1 Dimostrare che la condizione di equilibrio della riga fissata come descritto sopra ha la forma:
 
 $$
 F(l) = mg \frac{l}{a},\tag{1}
 $$
 
-dove $l$ è la lunghezza della corda, $F(l)$ rappresenta la forza elastica della corda alla sua lunghezza $l$, $a$ indica la lunghezza del righello e $mg$ è la forza di gravità dei pesi appesi.
+dove $l$ è la lunghezza della corda, $F(l)$ indica la forza elastica della corda alla sua lunghezza $l$, $a$ rappresenta la lunghezza del righello, $mg$ è la forza di gravità dei pesi sospesi.
 
 ![[IZhO-2011-Exp_eng_f_p3_f3.png]]
 
-2.2 Utilizzando i dati ottenuti nella prima parte di questo problema sperimentale, traccia nello stesso grafico le dipendenze della forza elastica in funzione della lunghezza della corda di gomma durante i processi di carico e scarico. Ricorda che la lunghezza iniziale della corda in questa parte dell’esperimento è diversa da quella della Parte 1! Nello stesso grafico, traccia 6 curve $f(l) = mg \frac{l}{a}$ per ciascuno dei sei possibili numeri di pesi.
+2.2 Utilizzando i dati ottenuti nella prima parte di questo problema sperimentale, tracciare nello stesso grafico le dipendenze della forza elastica in funzione della lunghezza della corda di gomma nei processi di carico e scarico. Si prega di non dimenticare che la lunghezza iniziale della corda in questa parte dell'esperimento è diversa da quella della precedente Parte 1! Nello stesso grafico, tracciare 6 grafici $f(l) = mg \frac{l}{a}$ per ciascuno dei sei possibili numeri di pesi.
 
-2.3 Utilizzando queste curve, trova i valori della lunghezza della corda $l$ corrispondenti alle posizioni di equilibrio con diversi numeri di pesi in due casi: durante il processo di carico e quello di scarico. Traccia nello stesso grafico le lunghezze della corda nelle posizioni di equilibrio in funzione della forza di gravità dei pesi appesi, sia per il processo di carico (aumento progressivo del numero di pesi) che per quello di scarico (diminuzione progressiva del numero di pesi).
+2.3 Utilizzando questi grafici, determina i valori della lunghezza della corda $l$ corrispondenti alle posizioni di equilibrio per vari numeri di pesi, in due casi: per i processi di carico e di scarico. Rappresenta nello stesso grafico le lunghezze della corda nella posizione di equilibrio in funzione della forza di gravità esercitata dai pesi sospesi, per i processi di carico (aumento consecutivo del numero di pesi) e di scarico (diminuzione consecutiva del numero di pesi).
 
-## Sperimento
+## Esperimento
 
-2.4 Effettua misurazioni sulla dipendenza della lunghezza della corda $l$ in equilibrio in funzione della forza di gravità dei pesi appesi. Le misurazioni devono essere eseguite in due modi, cioè per i processi di carico e scarico.
+2.4 Eseguire misurazioni della dipendenza della lunghezza della corda $l$ in condizioni di equilibrio in funzione della forza di gravità dei pesi sospesi. Le misurazioni devono essere effettuate in due modi, vale a dire per i processi di carico e di scarico.
 
-2.5 Nello stesso grafico tracciato nella Sezione 2.3, disegna le curve sperimentali ottenute.
+2.5 Nello stesso grafico che hai tracciato nella Sezione 2.3, rappresenta le curve sperimentali ottenute.
+
+**Topic:** [[Elasticity & Materials]], [[Newtonian Mechanics]], [[Rigid Body Statics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="IZhO 2011 — Quesito 3" data-tags="kg/prova,paese/Kazakhstan,comp/IZhO,cluster/Elasticity &amp; Materials,topic/elasticity-materials,topic/newtonian-mechanics,topic/rigid-body-statics"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="IZhO 2011 — Quesito 3" data-tags="kg/prova,paese/Kazakhstan,comp/IZhO,cluster/Elasticity &amp; Materials,topic/elasticity-materials,topic/newtonian-mechanics,topic/rigid-body-statics,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -213,3 +220,6 @@ Per la funzione $f(l)$ potete variare liberamente i parametri $m$ e $\delta$ a p
 Per individuare le due posizioni di equilibrio: a) posizionate il righello quasi verticalmente e lasciatelo scendere leggermente tenendolo con la mano; b) tese la corda fino a quando il righello non è quasi orizzontale e lasciatelo salire lentamente tenendolo delicatamente. Ripetete queste operazioni più volte!
 
 Quando cercate di ottenere la bistabilità, potete modificare leggermente la lunghezza libera della corda di gomma. Se questa lunghezza cambia, per favore misuratela e annotate il suo nuovo valore (in cm).
+**Topic:** [[Elasticity & Materials]], [[Newtonian Mechanics]], [[Rigid Body Statics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]

@@ -10,6 +10,14 @@ pdf: gare di altri paesi/Brasile/OBF2017_Provas/Teoria_IFinal2017.pdf
 cluster: Termodinamica
 n_problemi: '4'
 tags:
+  - topic/rotational-dynamics
+  - topic/conservation-of-momentum
+  - topic/thermodynamics
+  - topic/astrophysics
+  - topic/circuits
+  - topic/electrostatics
+  - topic/special-relativity
+  - topic/nuclear-e-particle-physics
   - kg/prova
   - anno/2017
   - paese/Brasile

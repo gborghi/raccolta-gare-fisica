@@ -36,13 +36,13 @@ Trovare la direzione di polarizzazione (cioè quale delle due diagonali) del pol
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following information shall be provided: Polarizers (0.8 points) 
+**Part 1.1. Polarizers (0.8 points)**
 
-Find the direction of polarization (i.e. which of the two diagonals) of polarizer 1 and polarizer 2. Show these directions in the figure in the Answer Sheet. (i.e. the number of points)
+Find the polarization direction (that is, which of the two diagonals) of polarizer 1 and polarizer 2. Show these directions in the figure on the Answer Sheet. (0.8 points)
 
 <!--fig:start-->
 ![[_attachments/EXP_ITA/EXP_ITA_p1_f1.png]]
-*Optical scheme optical anisotropic apparatus*
+*Optical scheme of the optical anisotropy apparatus*
 <!--fig:end-->
 
 **Topic:** [[Wave Optics]]
@@ -221,15 +221,15 @@ Trovare le direzioni possibili per l'asse ottico della cella LCC quando la tensi
 
 <div class="qlang-split" data-lang="en"></div>
 
-The cell with liquid crystals (0.6 points)
+**Part 1.4.1 — The Liquid Crystal Cell (0.6 points)**
 
-Set the liquid crystal cell (LCC) between the polarizers. Connect it to his power supply. When the voltage varies from LCC to LCC, the color of the light transmitted through the cell itself changes.
+Place the liquid crystal cell (LCC) between the polarizers. Connect it to its power supply. As the voltage across the LCC varies, it is observed that the color of the light transmitted through the cell itself changes.
 
-Find the possible directions for the optical axis of the LCC cell when the applied voltage is zero and when it is maximum. Show these directions in the figure in the Answer Sheet. The $z$ axis is vertical. (0.6 points)
+Find the possible directions of the optical axis of the LCC cell when the applied voltage is zero and when it is at its maximum. Show these directions in the figure on the Answer Sheet. The $z$ axis is oriented vertically. (0.6 points)
 
 <!--fig:start-->
 ![[_attachments/EXP_ITA/EXP_ITA_p3_f2.png]]
-*Liquid crystal cell cross section*
+Cross-section of a liquid crystal cell
 <!--fig:end-->
 
 **Topic:** [[Wave Optics]], [[Electromagnetism]]
@@ -261,9 +261,9 @@ Misurare la tensione $U_{cr}$ ai capi della cella, per la quale avviene un impro
 
 <div class="qlang-split" data-lang="en"></div>
 
-The liquid crystal cell (0.3 points)
+**Part 1.4.2 — The Liquid Crystal Cell (0.3 points)**
 
-Measure the $U_{cr}$ voltage at the cell head, for which a sudden $90°$ reorientation of the liquid crystal molecules occurs. (Documents and documents)
+Measure the voltage $U_{cr}$ across the cell, in which a sudden reorientation of $90°$ of the liquid crystal molecules occurs. (0.3 points)
 
 **Topic:** [[Wave Optics]], [[Electromagnetism]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -301,15 +301,15 @@ Disegnare un circuito in cui l'interruttore è sistemato in modo da misurare sia
 
 <div class="qlang-split" data-lang="en"></div>
 
-The test results shall be presented in accordance with the following formula:
+**Part 2.1.1 — Study of the Photodiode (0.2 points)**
 
-To measure the intensity of light, a photodiode is used whose response (f.e.m.) is a rather complicated function of the intensity of light itself. The circuit shown in Fig. 1 is used. 2. Using a multimeter, the resistance of the resistor and the stress at its ends can be measured. Connect the switch in the correct position so that both resistance and voltage can be measured with a single multimeter, that is, without disconnecting the circuit, but simply by switching on or off the switch and rotating the multimeter selector.
+To measure the light intensity, a photodiode is used, whose response (emf) is a rather complicated function of the light intensity itself. The circuit shown in Fig. 2 is used. Using a multimeter, one can measure the resistance of the resistor and the voltage across its terminals. Connect the switch in the correct position so that both the resistance and the voltage can be measured with a single multimeter—that is, without disconnecting the circuit, but simply by turning the switch on or off and rotating the multimeter selector.
 
-Draw a circuit in which the switch is arranged in such a way as to measure both resistance and voltage to its heads as indicated above. (0.2 points)
+Draw a circuit in which the switch is arranged so that both the resistance and the voltage across its terminals are measured, as indicated above. (0.2 points)
 
 <!--fig:start-->
 ![[_attachments/EXP_ITA/EXP_ITA_p4_f3.png]]
-The following table shows the results of the calculation of the total number of samples: Other, not further worked than hot-rolled
+*Photodiode EMF measurement circuit*
 <!--fig:end-->
 
 **Topic:** [[Circuits]]
@@ -486,16 +486,20 @@ Notare che dalla formula (1) non è possibile determinare lo sfasamento in modo 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Part 2.2.2 — The transmission of light through a plastic ruler (1.2 points)**
+**Part 2.2.2 — The Transmission of Light through a Plastic Ruler (1.2 Points)**
 
-For each of the two rulers, calculate the phase shift $\Delta\varphi$ between the ordinary and extraordinary light rays over the range of $x$ from 0 to 7 cm. Plot the corresponding graphs of $\Delta\varphi(x)$. Also write down the formula used for the calculations. (1.2 points)
+For each of the two rulers, calculate the values of the phase shift $\Delta\varphi$ between the ordinary and extraordinary light rays, over the $x$ interval from 0 to 7 cm. Plot the corresponding graphs of $\Delta\varphi(x)$. Also write the formula used for the calculations. (1.2 points)
 
-The intensity after the plate and polarizer 2 is:
-$$I_2 = k I_0 \sin^2\!\frac{\Delta\varphi}{2}$$
+The intensity after the plate and polarizer 2 is: $$I_2 = k I_0 \sin^2\!\frac{\Delta\varphi}{2}$$
 
-Note that from formula (1) the phase shift cannot be uniquely determined; to determine it correctly, further physical considerations should be introduced.
+Note that, from equation (1), the phase shift cannot be determined uniquely; to determine it correctly, further physical considerations should be introduced.
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1-5eYOo4xqM2nKG_kOjuNMWCSYn-PeGQ2/view)
+**Topic:** [[Wave Optics]]
+**Metodi:** [[Superposition Principle (metodo)|Superposition Principle]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Wave Equation (metodo)|Wave Equation]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/16Q3H6v-i7w2RLanppffzEb4VBcRbbMNp/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1-5eYOo4xqM2nKG_kOjuNMWCSYn-PeGQ2/view)
 
 
 
@@ -556,11 +560,16 @@ Usando i dati ricavati nelle parti 2.2.1–2.2.3, calcolare i valori teorici del
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Part 2.2.4 — The transmission of light through a plastic ruler (1.2 points)**
+**Part 2.2.4 — The Transmission of Light Through a Plastic Ruler (1.2 points)**
 
-Using the data obtained in parts 2.2.1–2.2.3, calculate the theoretical values of the light intensity passing through the two rulers when overlapped together. Write down the formula that was used to perform these calculations. Plot the theoretical dependence on the same graph as in part 2.2.1. (1.2 points)
+Using the data obtained in sections 2.2.1–2.2.3, calculate the theoretical values of the light intensity that passes through the two rulers placed one on top of the other. Write the formula used to perform these calculations. Plot the theoretical dependence on the same graph as in section 2.2.1. (1.2 points)
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1-5eYOo4xqM2nKG_kOjuNMWCSYn-PeGQ2/view)
+**Topic:** [[Wave Optics]]
+**Metodi:** [[Superposition Principle (metodo)|Superposition Principle]], [[Wave Equation (metodo)|Wave Equation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/16Q3H6v-i7w2RLanppffzEb4VBcRbbMNp/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1-5eYOo4xqM2nKG_kOjuNMWCSYn-PeGQ2/view)
 
 
 
@@ -699,13 +708,18 @@ Misurare l'intensità della luce, trasmessa attraverso il sistema ottico, in fun
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Part 2.4.1 — The transmission of light through a curved plastic strip (1.2 points)**
+**Part 2.4.1 — The Transmission of Light through a Curved Plastic Strip (1.2 points)**
 
 Place the plastic strip on the screen as described in section 1.3.
 
-Measure the intensity of the light transmitted through the optical system, as a function of the coordinate $x$ at which the light crosses the strip, within the range of $\pm 20\,\mathrm{mm}$ from its center. Plot the corresponding graph. (1.2 points)
+Measure the intensity of the light transmitted through the optical system as a function of the $x$ coordinate of the point at which the light passes through the strip, over the interval $\pm 20\,\mathrm{mm}$ from its center. Plot the corresponding graph. (1.2 points)
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1-5eYOo4xqM2nKG_kOjuNMWCSYn-PeGQ2/view)
+**Topic:** [[Wave Optics]], [[Elasticity & Materials]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Superposition Principle (metodo)|Superposition Principle]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/16Q3H6v-i7w2RLanppffzEb4VBcRbbMNp/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1-5eYOo4xqM2nKG_kOjuNMWCSYn-PeGQ2/view)
 
 
 
@@ -729,11 +743,16 @@ Calcolare lo sfasamento tra il raggio luminoso ordinario e quello straordinario,
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Part 2.4.2 — The transmission of light through a curved plastic strip (1.2 points)**
+**Part 2.4.2 — The Transmission of Light through a Curved Plastic Strip (1.2 points)**
 
-Calculate the phase shift between the ordinary and extraordinary light rays, $\Delta\varphi_0$, occurring with respect to passage through the straight (non-curved) strip. It is known that $\Delta\varphi_0$ lies within the interval between $10\pi$ and $12\pi$. (1.2 points)
+Calculate the phase shift between the ordinary light ray and the extraordinary light ray, $\Delta\varphi_0$, which occurs with respect to the passage through the non-curved strip. It is known that $\Delta\varphi_0$ lies within the interval between $10\pi$ and $12\pi$. (1.2 points)
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1-5eYOo4xqM2nKG_kOjuNMWCSYn-PeGQ2/view)
+**Topic:** [[Wave Optics]], [[Elasticity & Materials]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Wave Equation (metodo)|Wave Equation]], [[Superposition Principle (metodo)|Superposition Principle]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/16Q3H6v-i7w2RLanppffzEb4VBcRbbMNp/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1-5eYOo4xqM2nKG_kOjuNMWCSYn-PeGQ2/view)
 
 
 

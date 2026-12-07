@@ -379,11 +379,15 @@ in analogia con la legge universale delle transizioni di fase $M \sim (T_\text{c
 
 <div class="qlang-split" data-lang="en"></div>
 
-**C.3** (1.4 points)
+**C.3** (1.4 pts)
 
 Determine the exponent $b$ and estimate the uncertainty.
 
-*Context:* The order parameter of the system behaves as:
-$$\left|\frac{N_1 - N_2}{N_1 + N_2}\right| \sim |A^2_\text{crit} - A^2|^b$$, in analogy with the universal law of phase transitions $M \sim (T_\text{crit} - T)^b$.
+*Context:* The system's order parameter behaves as $$\left|\frac{N_1 - N_2}{N_1 + N_2}\right| \sim |A^2_\text{crit} - A^2|^b$$, analogously to the universal law of phase transitions $M \sim (T_\text{crit} - T)^b$.
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1FaU6s1Rgg7j3-vN_nlkMpN9oiUmwiZDF/view)
+**Topic:** [[Thermodynamics]], [[Oscillations & Waves]]
+**Metodi:** [[Graph Linearization (metodo)|Graph Linearization]], [[Error Propagation (metodo)|Error Propagation]], [[Curve Fitting (metodo)|Curve Fitting]]
+**Competenze:** [[Error Propagation (competenza)|Error Propagation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1-4xkjrwGY4lgdII41oFwddFE60iGMBCH/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1FaU6s1Rgg7j3-vN_nlkMpN9oiUmwiZDF/view)

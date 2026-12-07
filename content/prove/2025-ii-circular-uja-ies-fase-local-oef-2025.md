@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2025 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2025 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,topic/oscillations-e-waves,topic/magnetism,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -171,204 +171,166 @@ Campus Las Lagunillas, s/n. Edificio A3 – Teléfono 953 21 27 82 – 23071- JA
 
 **LOPEZ**
 
-UNIVERSITÀ DI JAÉN
-Dipartimento di Fisica
-José Juan López García
-Dipartimento di Fisica Scuola
-Politecnica Superiore (A3‐036)
-UNIVERSITÀ DI JAÉN
-23071 JAÉN
-Fax: +34 953 21 28 38 jjgarcia@ujaen.es
-A/A Direttore del Dipartimento di Fisica e Chimica
-Jaén, 3 febbraio 2025
+UNIVERSITÀ DI JAÉN Dipartimento di Fisica José Juan López García Dipartimento di Fisica Scuola Politecnica Superiore (A3-036) UNIVERSITÀ DI JAÉN 23071 JAÉN Fax: +34 953 21 28 38 jjgarcia@ujaen.es A cura del Responsabile del Dipartimento di Fisica e Chimica Jaén, 3 febbraio 2025 Caro amico e collega: Ti scrivo in questo periodo, come negli anni precedenti, per chiederti di nuovo lo sforzo e la collaborazione necessari per partecipare, insieme ai tuoi studenti, all'Olimpiade di Fisica. Ti invio inoltre la 1ª circolare della RSEF con le informazioni sui termini e sulle diverse Fasi. Il numero di studenti assegnati al nostro distretto per accedere alla Fase nazionale è di due studenti. La data di svolgimento della fase locale presso la nostra Università sarà il prossimo 19 febbraio, mercoledì, nell'orario compreso tra le 11.00 e le 14.00. La prova si svolgerà presso il Campus de las Lagunillas dell'Università di Jaén, in un'aula ancora da determinare. Il programma d'esame per la prova corrisponderà ai moduli di Gravitazione, Vibrazioni e Onde, ed Elettromagnetismo. È inoltre importante ripassare i contenuti del primo anno di Bachillerato relativi alla Cinematica, alla Dinamica e al Lavoro ed Energia, sia sotto l'aspetto teorico sia per quanto riguarda l'applicazione ai problemi. Nella sessione d'esame sarà proposto anche un esercizio in cui, a partire dalla rappresentazione grafica dei dati, si dovranno ottenere alcuni risultati e errori, cercando in qualche modo di confrontarsi con la prova sperimentale prevista nella Fase Nazionale (nel nostro caso l'esperimento non sarà eseguito; verranno forniti solo i dati). Come ALLEGATO è accluso l'esercizio di una sessione d'esame precedente. Intendo avere pronti i risultati e la classifica con le medaglie nei giorni successivi allo svolgimento della prova, al fine di disporre del tempo necessario per rivedere, insieme agli studenti selezionati — in date che concorderemo già con voi —, alcuni aspetti della prova sperimentale che possano aiutare a affrontare la parte pratica della Fase Nazionale. Come ci indica la circolare inviata dalla RSEF, la Fase Nazionale si svolgerà a Valencia, con la Facoltà di Fisica dell'Università di Valencia, Campus di Burjassot, in qualità di ente ospitante. I giorni previsti per lo svolgimento della Fase Nazionale sono dall'11 al 14 aprile 2025. A questo proposito, ti chiederei di discutere con i tuoi alunni che parteciperanno del loro impegno, per quanto possibile, a portare avanti il percorso fino alla fine, almeno fino alla Fase Nazionale. Tutte le informazioni relative all'Olimpiade (delibere ufficiali, circolari, norme statutarie, programmi d'esame, ecc.) sono disponibili sul sito web della RSEF (https://rsef.es/olimpiada-espanola-de-fisica). Le informazioni relative alla Fase Locale di Jaén si trovano all'indirizzo: https://www.ujaen.es/estudios/acceso-y-matricula/de-interes-para-centros-de-educacionsecundaria/olimpiadas. Ti ricordo che gli alunni partecipanti dovranno presentarsi muniti di D.N.I. nonché dell'originale della scheda di iscrizione. Come materiale di supporto potranno utilizzare soltanto una calcolatrice non programmabile; durante l'esame è vietato l'uso di qualsiasi dispositivo elettronico. Le iscrizioni si effettueranno compilando il modulo al link https://forms.gle/2LeHvcxxTHatGRBJA entro il 15 febbraio. È inoltre obbligatorio compilare la scheda allegata e inviarla per e-mail a jjgarcia@ujaen.es, indicando nell'oggetto "PARTECIPAZIONE OLIMPIADE DI FISICA", oppure portarla il giorno della prova. Nell'auspicio di poter contare sulla tua partecipazione, ti saluta distintamente
 
-Caro amico e collega,
+Firmato: José Juan López García, Dipartimento di Fisica dell'Università di Jaén
 
-Ti scrivo in queste date, come negli anni precedenti, per chiederti nuovamente il tuo impegno e collaborazione affinché i tuoi studenti partecipino alla Olimpiade di Fisica. Ti invio anche la I circolare della RSEF con informazioni sui termini e sulle diverse Fasi. Il numero di studenti assegnati al nostro distretto per accedere alla Fase nazionale è di due studenti.
+Campus Las Lagunillas, s/n. Edificio A3 – Telefono 953 21 27 82 –23071- JAÉN LOPEZ GARCIA JOSE JUAN - 26011533M Firmato digitalmente da LOPEZ GARCIA JOSE JUAN - 26011533M Data: 2025.02.03 11:42:46 +01'00'
 
-La data della celebrazione della fase locale sarà presso la nostra Università il prossimo 19 febbraio, mercoledì, nell'orario dalle 11.00 alle 14.00. La prova si svolgerà nel Campus delle Lagunillas dell'Università di Jaén in un'aula ancora da determinare.
+XXXIV Olimpiade Nazionale di Fisica, Fase Locale di Jaén
 
-Il programma per la prova sarà quello relativo ai blocchi di Gravitazione, Vibrazioni e Onde e
-Elettromagnetismo. È inoltre importante rivedere i contenuti del primo anno del liceo relativi alla Cinematica, Dinamica e Lavoro ed Energia, sia dal punto di vista teorico che applicativo in problemi. Nella convocazione verrà inoltre assegnato un esercizio in cui, a partire dalla rappresentazione grafica di dati, dovranno essere ricavati alcuni risultati e errori, cercando così di affrontare in qualche modo la prova sperimentale prevista nella Fase Nazionale (in questo caso non verrà effettuato alcun esperimento; verranno forniti solo i dati). Si allega come ALLEGATO l'esercizio di una convocazione precedente.
-
-È mia intenzione avere i risultati e la classifica con medaglie elaborate nei giorni successivi alla prova, al fine di disporre del tempo necessario per rivedere con gli studenti selezionati – in date che concorderemo con voi – alcuni aspetti della prova sperimentale che possano essere d'aiuto per affrontare la parte pratica della Fase Nazionale.
-Come ci viene indicato nella circolare inviata dalla RSEF, la Fase Nazionale si svolgerà a Valencia, con ospitante la Facoltà di Fisica dell'Università di Valencia, sito di Burjassot. Le date previste per lo svolgimento della Fase Nazionale sono dal 11 al 14 aprile 2025. Ti preghiamo, in tal senso, di comunicare ai tuoi studenti che parteciperanno il loro impegno, nella misura del possibile, per raggiungere almeno la fine del processo, ossia la Fase Nazionale. Tutte le informazioni relative alla Olimpiade (risoluzioni ufficiali, circolari, norme statutarie, programmi, ecc.) sono disponibili sul sito web della RSEF (https://rsef.es/olimpiada-espanola-de-fisica). L'informazione relativa alla Fase Locale di Jaén si trova in: https://www.ujaen.es/estudios/acceso-y-matricula/de-interes-para-centros-de-educacionsecundaria/olimpiadas). Ti ricordo che gli studenti partecipanti dovranno presentarsi muniti di D.N.I. e del modulo d'iscrizione originale. A supporto della prova potranno utilizzare soltanto una calcolatrice non programmabile, essendo proibito durante l'esame l'uso di qualsiasi dispositivo elettronico. Le iscrizioni dovranno essere effettuate compilando il modulo con link https://forms.gle/2LeHvcxxTHatGRBJA entro il 15 febbraio. È inoltre obbligatorio compilare la scheda allegata e inviarla via email a jjgarcia@ujaen.es, indicando nell'oggetto "PARTICIPAZIONE OLIMPIADA DE FÍSICA" oppure consegnarla di persona il giorno della prova.
-Nel caso ci si possa contare sulla tua partecipazione, ti saluta cordialmente
-
-Firma: José Juan López García
-Dipartimento di Fisica dell'Università di Jaén
-
- Campus Las Lagunillas, s/n. Edificio A3 – Telefono 953 21 27 82 – 23071- JAÉN
-LOPEZ GARCIA JOSE JUAN - 26011533M
-Firmato digitalmente da
-LOPEZ GARCIA JOSE JUAN - 26011533M
-Data: 2025.02.03
-11:42:46 +01'00'
-
-XXXIV OLIMPIADA NAZIONALE DI FISICA, FASE LOCALE JAÉN
-
-(Invia questa copia a: jjgarcia@ujaen.es, conservare l'originale firmato durante la prova)
+(Inviare questa copia a: jjgarcia@ujaen.es, e conservare l'originale firmato durante la prova)
 
 DATI PERSONALI
 
-Cognome 1o
+Cognome 1°
 
-Cognome 2o
+Cognome 2°
 
 Nome
 
-Codice Fiscale (N.I.F.)
+N.I.F.
 
 Luogo di nascita
 
 Data
 
-DOMICILIO Via / Piazza
-Numero
+Indirizzo Via / Piazza N.
 
-Comune
+Popolazione
 
-CAP
+Codice postale
 
 Telefoni
 
 e-mail
 
-DATI DEL RAPPRESENTANTE LEGALE (MADRE E/O PADRE O TUTORE)
+DATI DEL RESPONSABILE (MADRE e/o PADRE O TUTORE LEGALE)
 
-Cognome e nome
+Cognomi e Nome
 
 Via / Piazza
 
-Numero
+No
 
-Comune
+Popolazione
 
-CAP
+Codice postale
 
 Telefoni
 
-Firma del rappresentante autorizzandolo a partecipare
+Firma del responsabile che la autorizza a partecipare
 
-DATI SCOLASTICI: ISTITUTO IN CUI L'ALUNNO FREQUENTA IL BACCHERELATO O LA FORMAZIONE PROFESSIONALE
+DATI ACCADEMICI: CENTRO IN CUI SI FREQUENTA IL LICEO O LA FORMAZIONE PROFESSIONALE
 
-Nome dell'Istituto
-Via / Piazza
-Comune
-CAP
+Nome del Centro Via / Piazza Località Codice Postale
 
 Telefoni e-mail
 
-Direttore dell'Istituto (cognome e nome)
+Direttore/Direttrice del Centro (cognome e nome
 
-INSEGNANTE DI FISICA DELL'ALUNNO
+PROFESSORE DI FISICA DELLO STUDENTE
 
-Cognome e nome
+Cognomi e nome
 
-Carica o funzione svolta nell'Istituto
+Incarico o funzione svolta presso il Centro
 
 Telefono di contatto_________________________________ e-mail
 
-Jaén, il ___ del 2025
+Jaén, [giorno] [mese] 2025
 
-Firma dell'alunno/a:.
+Firma dello studente/ della studentessa:.
 
-Timbro dell'Istituto
+Timbro del Centro
 
 Campus Las Lagunillas, s/n. Edificio A3 – Telefono 953 21 27 82 – 23071- JAÉN
+
+**Topic:** [[Oscillations & Waves]], [[Magnetism]], [[Gravitation]]
+**Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Wave Equation (metodo)|Wave Equation]], [[Superposition Principle (metodo)|Superposition Principle]], [[Ampère's Law (metodo)|Ampère's Law]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1Kam45Sj3D8Cr1nuTYShNPEXQfx93_4kj/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
 **LOPEZ**
 
-UNIVERSITY OF JAÉN
-Department of Physics
-José Juan López García
-Department of Physics, School
-Polytechnic Superior (A3‐036)
-UNIVERSITY OF JAÉN
-23071 JAÉN
-Fax: +34 953 21 28 38 jjgarcia@ujaen.es
+UNIVERSIDAD DE JAÉN Department of Physics José Juan López García Department of Physics Higher Polytechnic School (A3-036) UNIVERSIDAD DE JAÉN 23071 JAÉN Fax: +34 953 21 28 38 jjgarcia@ujaen.es To the Head of the Department of Physics and Chemistry Jaén 3 February 2025 Dear friend and colleague: I am writing to you at this time, as in previous years, to once again ask for your effort and cooperation in taking part, together with your students, in the Physics Olympiad. I am also sending you the 1st Circular from the RSEF, containing information on deadlines and the different Phases. The number of students allocated to our district for progression to the National Phase is two. The local phase will be held at our University next Wednesday, 19 February, from 11:00 a.m. to 2:00 p.m. The test will take place at the Las Lagunillas Campus of the University of Jaén, in a classroom still to be determined. The syllabus for the test will cover the topics in the Gravitation, Vibrations and Waves, and Electromagnetism blocks. It is also important to review the content from the first year of Bachillerato relating to Kinematics, Dynamics, and Work and Energy, both in theoretical terms and in terms of application to problems. The exam will also include an exercise in which, starting from a graphical representation of data, participants must obtain certain results and errors, in an attempt—in some way—to confront the experimental test used in the National Phase (in our case, the experiment will not be carried out; only the data will be provided). The exercise from a previous exam is attached as an ANNEX. My intention is to have the results and the classification medal standings prepared in the days following the test, so as to have time to review, with the selected students—on dates that we will already confirm with you—certain aspects of the experimental test that may help them tackle the practical part of the National Phase. As indicated in the circular sent by the RSEF, the National Phase will be held in Valencia, with the Faculty of Physics of the University of Valencia, Burjassot Campus, as host. The dates planned for the National Phase are from 11 to 14 April 2025. In this regard, I would ask you to discuss with your students who are going to take part in the competition their commitment, as far as possible, to see it through to the end—at least to the National Phase. All information relating to the Olympiad (official resolutions, circulars, statutory rules, syllabi, etc.) can be found on the RSEF website (https://rsef.es/olimpiada-espanola-de-fisica). Information concerning the Local Phase in Jaén can be found at: https://www.ujaen.es/estudios/acceso-y-matricula/de-interes-para-centros-de-educacionsecundaria/olimpiadas. I remind you that participating students must attend bearing their D.N.I. as well as the original registration form. As supplementary material, they may use only a non-programmable calculator; the use of any electronic device is prohibited during the exam. Registrations must be completed by filling out the form at https://forms.gle/2LeHvcxxTHatGRBJA before 15 February. It is also mandatory to complete the attached form and send it by email to jjgarcia@ujaen.es, indicating "PARTICIPATION IN THE PHYSICS OLYMPIAD" in the subject line, or to bring it with them on the day of the test. Looking forward to your participation, I remain, with kind regards,
 
-To: Head of the Department of Physics and Chemistry
-Jaén, February 3rd, 2025
+Signed: José Juan López García, Department of Physics, University of Jaén
 
-Dear friend and colleague:
+Campus Las Lagunillas, s/n. Building A3 – Telephone 953 21 27 82 – 23071- JAÉN LOPEZ GARCIA JOSE JUAN - 26011533M Digitally signed by LOPEZ GARCIA JOSE JUAN - 26011533M Date: 2025.02.03 11:42:46 +01'00'
 
-I am writing to you at this time, as in previous years, to kindly request your continued effort and collaboration in involving your students in the Physics Olympiad. I am also sending you the first circular from RSEF with information regarding deadlines and the various phases. The number of students assigned to our district to advance to the National Phase is two students.
+XXXIV National Physics Olympiad, Jaén Local Stage
 
-The local phase will be held at our University on Wednesday, February 19th, from 11:00 a.m. to 2:00 p.m. The examination will take place on the Lagunillas Campus of the University of Jaén, in a classroom still to be determined.
+(Send this copy to: jjgarcia@ujaen.es, and keep the signed original during the test)
 
-The syllabus for the examination will correspond to the topics of Gravitation, Vibrations and Waves, and
-[continuation not provided]
-Electromagnetism. It is also important to review the first-year Bachillerato topics on Kinematics, Dynamics, and Work and Energy, both from a theoretical standpoint and in terms of problem-solving applications. The examination will also include an exercise in which students must derive certain results and errors from a graphical representation of data, attempting to simulate the experimental component featured in the National Phase (in our case, no actual experiment will be performed; only data will be provided). An exercise from a previous examination is attached as an ANEXO.
+PERSONAL DATA
 
-It is my intention to have the results and medal ranking compiled in the days following the exam, so as to allow sufficient time for reviewing with the selected students—on dates we will confirm with you—certain aspects of the experimental test that may help them prepare for the practical portion of the National Phase.
-As indicated in the circular sent by RSEF, the National Phase will be held in Valencia, hosted by the Faculty of Physics at the University of Valencia, Campus de Burjassot. The National Phase is scheduled to take place from April 11 to 14, 2025. I kindly ask you to discuss with your students who will participate the importance of committing, as far as possible, to go through the entire process, at least up to the National Phase. All information regarding the Olympiad (official resolutions, circulars, statutes, syllabi, etc.) can be found on the RSEF website (https://rsef.es/olimpiada-espanola-de-fisica).). Information regarding the Jaén Local Phase is available at: https://www.ujaen.es/estudios/acceso-y-matricula/de-interes-para-centros-de-educacionsecundaria/olimpiadas
+Surname 1st
 
-I remind you that participating students must attend with their D.N.I. and the original copy of the registration form. As supporting material, only a non-programmable calculator will be allowed; any electronic device is strictly prohibited during the exam.
+Surname 2nd
 
-Registrations must be completed by filling in the form with link https://forms.gle/2LeHvcxxTHatGRBJA before February 15. Additionally, it is mandatory to complete the attached form and send it by email to jjgarcia@ujaen.es, indicating in the subject line "PARTICIPACIÓN OLIMPIADA DE FÍSICA", or alternatively, bring it on the day of the exam.
-
-Looking forward to your participation, I remain yours sincerely,
-
-Fdo: José Juan López García
-Department of Physics, University of Jaén
-
- Campus Las Lagunillas, s/n. Building A3 – Phone: +34 953 21 27 82 – 23071- JAÉN
-LOPEZ GARCIA JOSE JUAN - 26011533M
-Digitally signed by
-LOPEZ GARCIA JOSE JUAN - 26011533M
-Date: 2025.02.03
-11:42:46 +01'00'
-
-XXXIV NATIONAL PHYSICS OLYMPIAD, LOCAL PHASE JAÉN
-
-(Return this copy to: jjgarcia@ujaen.es, and keep the original signed document during the exam)
-
-PERSONAL INFORMATION
-
-First Surname
-Second Surname
 Name
-N.I.F. (National ID)
-Place of Birth
+
+N.I.F.
+
+Place of birth
+
 Date
 
-RESIDENCE Street / Square
-Number
-Town
+Residence Street / Square No.
+
+Population
+
 Postal Code
-Phone Numbers
+
+Telephones
+
 e-mail
 
-PARENT OR LEGAL GUARDIAN INFORMATION (MOTHER AND/OR FATHER OR TUTOR)
+RESPONSIBLE PERSON'S DETAILS (MOTHER AND/OR FATHER OR LEGAL GUARDIAN)
 
-Last Names and First Name
+Surnames and Given Name
+
 Street / Square
-Number
-Town
+
+No
+
+Population
+
 Postal Code
-Phone Numbers
-Signature of guardian authorizing participation
 
-ACADEMIC INFORMATION: HIGH SCHOOL OR VOCATIONAL TRAINING CENTER ENROLLMENT
+Telephones
 
-Center Name
-Street / Square
-Town
-Postal Code
-Phone Numbers and e-mail
+Signature of the responsible person authorizing you to participate
 
-Center Director (last names and first name)
+Academic Information: Institution Where the Student Is Pursuing the Baccalaureate or Vocational Training
 
-STUDENT'S PHYSICS TEACHER
+Center Name Street / Square Locality Postal Code
 
-Last Names and First Name
-Position or Role at the Center
-Contact Phone ______________________________________ e-mail
+Telephones Email
 
-Jaén, ___ of ___, 2025
+Director/Directress of the Centre (surname(s) and given name
 
-Student's Signature:
-Center Stamp
+The Student's Physics Teacher
+
+Surnames and given name
+
+Position or Role Held at the Centre
+
+Contact phone number_________________________________ e-mail
+
+Jaén, [day] [month] 2025
+
+Student's signature:.
+
+Center Seal
+
+Campus Las Lagunillas, s/n. Building A3 – Telephone 953 21 27 82 – 23071- JAÉN
+
+**Topic:** [[Oscillations & Waves]], [[Magnetism]], [[Gravitation]]
+**Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Wave Equation (metodo)|Wave Equation]], [[Superposition Principle (metodo)|Superposition Principle]], [[Ampère's Law (metodo)|Ampère's Law]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1Kam45Sj3D8Cr1nuTYShNPEXQfx93_4kj/view)

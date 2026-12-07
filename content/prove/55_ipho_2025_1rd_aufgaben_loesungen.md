@@ -11,6 +11,15 @@ cluster: Ottica
 n_problemi: '5'
 generator: llm-extracted
 tags:
+  - topic/geometric-optics
+  - topic/order-of-magnitude-estimation
+  - topic/astrophysics
+  - topic/gravitation
+  - topic/circuits
+  - topic/magnetism
+  - topic/modern-quantum-physics
+  - topic/newtonian-mechanics
+  - topic/fluid-mechanics
   - kg/prova
   - anno/2025
   - paese/Deutschland

@@ -10,6 +10,9 @@ pdf: gare di altri paesi/India/chimica/INChO2018-Question.pdf
 cluster: Termodinamica
 n_problemi: '5'
 tags:
+  - topic/thermodynamics
+  - topic/circuits
+  - topic/kinetic-theory
   - kg/prova
   - anno/2018
   - paese/India

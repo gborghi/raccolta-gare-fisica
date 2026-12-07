@@ -379,4 +379,3 @@ On the answer sheet, record the values of $L$ and $\lambda$ and the value of the
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1Zeza1ZI6_hAQJuMxJiqsAJhzZqamLxGG/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1VkgraHGRh6Ftg6YtwX-S7vtwHjfz6s6Z/view)
-

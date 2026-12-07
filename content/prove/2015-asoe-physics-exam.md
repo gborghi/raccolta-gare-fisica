@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="ASOE 2015 — Quesito 1" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/projectile"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="ASOE 2015 — Quesito 1" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/projectile,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -43,19 +43,14 @@ the Earth.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 1
-Un proiettile viene lanciato verticalmente verso l'alto. Considerate il movimento del proiettile dopo che è stato
-- Ma prima di tornare a terra. Supponendo che tutte le forze esercitate dall'aria siano trascurabili,
-la forza (s) che agisce sul proiettile è (sono):
-- **A.** una forza gravitazionale in discesa insieme a una forza ascendente in costante diminuzione.
-- **B.** una forza ascendente che diminuisce costantemente dal momento in cui lascia il lanciatore fino a quando raggiunge il suo
-Il punto più alto; sulla strada verso il basso c'è una forza di gravità in continuo aumento verso il basso come la
-Il proiettile si avvicina alla Terra.
-c. una forza gravitazionale quasi costante verso il basso insieme a una forza ascendente che diminuisce costantemente
-fino a quando il proiettile non raggiunge il suo punto più alto; sulla strada verso il basso c'è solo una costante discesa
-forza della gravità.
-d. una forza gravitazionale quasi costante verso il basso.
-e. nessuna delle cose sopra. Il proiettile cade di nuovo a terra a causa della sua naturale tendenza a riposare su
+Domanda 1 Un proiettile viene lanciato verticalmente verso l'alto. Si consideri il moto del proiettile dopo il lancio ma prima che torni a terra. Supponendo che tutte le forze esercitate dall'aria siano trascurabili, la forza o le forze che agiscono sul proiettile sono:
+- **A.** una forza di gravità diretta verso il basso, insieme a una forza verso l'alto in costante diminuzione.
+- **B.** una forza verso l'alto in costante diminuzione dal momento in cui lascia il lanciatore fino a quando non raggiunge il suo
+punto più alto; durante la discesa, man mano che il proiettile si avvicina alla Terra, la forza di gravità diretta verso il basso aumenta costantemente.
+c. una forza di gravità diretta verso il basso, quasi costante, insieme a una forza diretta verso l'alto che diminuisce costantemente
+Fino a quando il proiettile non raggiunge il suo punto più alto; durante la discesa, agisce soltanto una forza di gravità costante diretta verso il basso.
+d. solo una forza di gravità diretta verso il basso, quasi costante.
+e. nessuna delle precedenti. Il proiettile ricade a terra a causa della sua tendenza naturale a posarsi su
 la Terra.
 
 **Topic:** [[Newtonian Mechanics]]
@@ -66,7 +61,7 @@ la Terra.
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="ASOE 2015 — Quesito 2" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/ball"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="ASOE 2015 — Quesito 2" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/ball,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -103,36 +98,24 @@ Page 2 of 12
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 2
-La figura mostra un canale senza attrito a forma di segmento di cerchio con centro a O. Il
-il canale è collegato ad una tavola orizzontale senza attrito. Stai guardando giù al tavolo. Supponiamo che
-tutte le forze esercitate dall'aria sono trascurabili. Una palla viene sparata ad alta velocità nel canale a p e esce a
-“r”.
-Considerate le seguenti forze distinte:
-1. Una forza gravitazionale in discesa.
-2. Una forza esercitata dal canale che punta da q a O.
-3. Una forza nella direzione del movimento.
-4. Una forza che punta da O a q.
-Qual delle forze di cui sopra agisce sulla palla quando si trova all'interno del canale senza attrito in posizione
-“q”?
-- solo **A.** 1.
+Domanda 2 La figura mostra un canale privo di attrito, a forma di arco di cerchio con centro in “O”. Il canale è fissato a un piano orizzontale privo di attrito. Si guarda il tavolo dall'alto. Si assuma che tutte le forze esercitate dall'aria siano trascurabili. Una palla viene lanciata a alta velocità all'interno del canale in “p” e ne esce in “r”. Si considerino le seguenti forze distinte: 1. Una forza di gravità diretta verso il basso. 2. Una forza esercitata dal canale, diretta da q a O. 3. Una forza nella direzione del moto. 4. Una forza diretta da O a q. Quale/i delle forze sopra elencate agisce/agiscono sulla palla quando questa si trova all'interno del canale privo di attrito, in posizione “q”?
+- **A.** Solo 1.
 - **B.** 1 e 2.
 - **C.** 1 e 3.
 - **D.** 1, 2 e 3.
 - **E.** 1, 3 e 4.
-Pagina 2 di 12
-2015 esame delle Olimpiadi di Scienze australiane  Fisica
-©Australian Science Innovations 2015 ABN 81731558309
+Pagina 2 di 12 Esame delle Olimpiadi Australiane di Scienze 2015 – Fisica ©Australian Science Innovations 2015 ABN 81731558309
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1o-aFOnbaD-yra_sSQOqMY6mkByjRXFNK/view)
+**Risposta:** **B**
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="ASOE 2015 — Quesito 3" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/planet"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="ASOE 2015 — Quesito 3" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/planet,topic/newtonian-mechanics,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -171,10 +154,11 @@ la forza di reazione al peso del libro è:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1o-aFOnbaD-yra_sSQOqMY6mkByjRXFNK/view)
+**Risposta:** **E**
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="ASOE 2015 — Quesito 4" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/star,object/planet"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="ASOE 2015 — Quesito 4" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/star,object/planet,topic/magnetism,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -214,23 +198,26 @@ Page 3 of 12
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 4
-Bonnie e Jake sono stati a Goulburn e una notte si sono meravigliati di vedere l'aurora australis. Al loro ritorno, pochi giorni dopo, devono attraversare una tempesta violenta; mentre si fermano in un tratto di strada allagata, discutono del tempo e del viaggio. Bonnie dice a Jake che l'aurora che hanno visto è dovuta all'elevata attività di macchie solari, che producono un gran numero di particelle cariche ad alta energia; queste subiscono una forza nel campo magnetico terrestre e vengono deviate verso i poli, dove collidono con molecole nell'atmosfera, producendo la luce colorata dell'aurora. Lei aggiunge che dev’esserci stata un’alta attività di macchie solari perché l'aurora fosse visibile fino a Goulburn, così lontano verso nord. Jake, che è di Tasmania, dice a Bonnie di aver visto l'aurora diverse volte in precedenza e che ogni volta c’è stata una tempesta nei pochi giorni successivi. Da questa osservazione conclude che i periodi di alta attività di macchie solari causano tempeste sulla Terra. Bonnie ritiene che il ragionamento di Jake sia errato.
+Domanda 4: Bonnie e Jake sono stati in visita a Goulburn e una notte sono rimasti meravigliati nel vedere l'aurora australe. Alcuni giorni dopo, mentre tornavano a casa, hanno dovuto attraversare una tempesta imponente e, mentre erano fermi in un tratto di strada allagato, hanno discusso del tempo e del loro viaggio. Bonnie dice a Jake che l'aurora di cui sono stati testimoni era dovuta a un'elevata attività delle macchie solari, la quale produce un gran numero di particelle cariche ad alta energia che subiscono una forza nel campo magnetico terrestre e vengono deviate verso i poli, dove entrano in collisione con le molecole dell'atmosfera, producendo la luce colorata dell'aurora. Mentiona che deve esserci stata molta attività delle macchie solari per produrre un'aurora visibile così a nord come a Goulburn. Jake, che è della Tasmania, dice a Bonnie di aver visto l'aurora diverse volte in precedenza e che ogni volta, pochi giorni dopo, c'è una tempesta. Da questa osservazione conclude che i periodi di elevata attività delle macchie solari causano tempeste sulla Terra. Bonnie ritiene che il ragionamento di Jake sia errato. Quale delle seguenti è la migliore affermazione che Bonnie può fare per evidenziare il difetto nell'argomentazione di Jake?
+a. "Ma Jake, dal corso di fisica dell'atmosfera che ho seguito lo scorso semestre, so che le tempeste sono
+in realtà, il risultato dei sistemi a bassa pressione nell'atmosfera terrestre.”
+b. "Ma Jake, hai considerato cosa accade quando c'è un'elevata attività delle macchie solari, ma il tuo argomento
+Ignora l'influenza dei periodi di bassa attività delle macchie solari sui sistemi meteorologici terrestri. Devi davvero confrontare le due situazioni per trarre qualsiasi conclusione.
+c. "Ma Jake, hai dato per scontato che, solo perché le tempeste arrivano subito dopo le macchie solari, le tempeste siano
+causato dall'elevata attività delle macchie solari.
+d. "Ma Jake, in alcune zone ci sono periodi di tempesta e in altre no, mentre c'è attività delle macchie solari."
+e. Bonnie si sbaglia: l'argomentazione di Jake è corretta.
+Pagina 3 di 12 Esame delle Olimpiadi Australiane di Scienze 2015 – Fisica ©Australian Science Innovations 2015 ABN 81731558309
 
-Quale delle seguenti affermazioni rappresenta meglio il punto che Bonnie può fare per evidenziare l’errore nel ragionamento di Jake?
-(a) L'aurora è visibile solo in zone polari, quindi non può essere osservata a Goulburn.
-(b) Le tempeste terrestri sono causate da correnti atmosferiche, non dalle macchie solari.
-(c) Il fatto che due eventi si verifichino in sequenza non implica un legame di causa ed effetto.
-(d) Le macchie solari non producono particelle cariche ad alta energia.
-a. «Ma Jake, so che dal corso di fisica atmosferica che ho seguito lo scorso semestre che i temporali sono in realtà il risultato di sistemi di bassa pressione nell’atmosfera terrestre».
-b. «Ma Jake, hai considerato ciò che accade quando c’è un’alta attività di macchie solari, ma il tuo ragionamento ignora l’influenza dei periodi di bassa attività di macchie solari sui sistemi meteorologici terrestri. Dovresti veramente confrontare le due situazioni per trarre qualsiasi conclusione».
-c. «Ma Jake, hai supposto che semplicemente perché ci sono temporali subito dopo le macchie solari, i temporali siano causati dall’alta attività di macchie solari».
-d. «Ma Jake, ci sono periodi temporaleschi in alcune aree ma non in altre mentre c’è attività di macchie solari».
-e. Bonnie si sbaglia, non c’è nulla di errato nel ragionamento di Jake.
+**Topic:** [[Magnetism]], [[Astrophysics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Star (object)|Star]], [[Planet (object)|Planet]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1o-aFOnbaD-yra_sSQOqMY6mkByjRXFNK/view)
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="ASOE 2015 — Quesito 5" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/projectile"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="ASOE 2015 — Quesito 5" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/projectile,topic/conservation-of-momentum,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -256,25 +243,23 @@ the following statements is true in the instant after the collision?
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 5
-Un proiettile di massa M si sta muovendo direttamente a nord quando si schianta e si attacca a un secondo proiettile di
-Mass m che viaggia direttamente a sud. Entrambi i proiettili hanno la stessa energia cinetica e $M \gg m$. Qual è il numero di
-le seguenti affermazioni sono vere nell'istante successivo alla collisione?
+Domanda 5 Un proiettile di massa M si muove direttamente verso nord quando collide con un secondo proiettile di massa m che si muove direttamente verso sud e vi aderisce. Entrambi i proiettili hanno la stessa energia cinetica, e $M \gg m$. Quale delle seguenti affermazioni è vera nell'istante successivo alla collisione?
 - **A.** L'oggetto si muove verso nord.
 - **B.** L'oggetto si muove verso sud.
-- **C.** L'oggetto si ferma morto nell'aria.
-- **D.** Non appena si scontrano l'oggetto deve muoversi direttamente verso il basso.
-- **E.** Dipende da quanto sia forte l'impatto degli oggetti l'uno sull'altro.
+- **C.** L'oggetto si ferma di colpo a mezz'aria.
+- **D.** Non appena si scontrano, l'oggetto deve muoversi direttamente verso il basso.
+- **E.** Dipende da quanto è forte l'impatto degli oggetti l'uno sull'altro.
 
 **Topic:** [[Conservation of Momentum]], [[Newtonian Mechanics]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1o-aFOnbaD-yra_sSQOqMY6mkByjRXFNK/view)
+**Risposta:** **A**
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="ASOE 2015 — Quesito 6" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/projectile"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="ASOE 2015 — Quesito 6" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/projectile,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -308,24 +293,17 @@ before it hits the ground.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 6
-Un proiettile viene lanciato ad un angolo verso il terreno in modo che abbia sia un orizzontale che un verticale
-componente alla sua velocità iniziale. Se si presuppone che tutte le forze esercitate dall'aria siano trascurabili, quale delle forze
-le seguenti affermazioni sono vere?
-a. La velocità del proiettolo è zero nella parte superiore della sua traiettoria, e l'accelerazione del proiettolo
-è lo stesso in cima alla traiettoria che è appena prima di colpire il terreno.
-b. La velocità del proiettile è la stessa in cima alla sua traiettoria che è appena prima di colpire il
-La velocità del proiettile è più alta appena prima di colpire il terreno di quanto non sia al punto di
-- Al vertice della traiettoria.
-c. La velocità del proiettile è inferiore nella parte superiore della sua traiettoria rispetto a quella che è appena prima di colpire il
-La velocità del proiettile è più alta nella parte superiore della sua traiettoria che non è solo
-prima che colpisca il terreno.
-d. La velocità del proiettile è inferiore nella parte superiore della sua traiettoria rispetto a quella che è appena prima di colpire il
-La velocità del proiettile è la stessa in cima alla sua traiettoria.
-prima che colpisca il terreno.
-e. La velocità del proiettile è più alta in cima alla sua traiettoria che è appena prima di colpire il
-La velocità del proiettile è la stessa in cima alla sua traiettoria.
-prima che colpisca il terreno.
+Domanda 6 Un proiettile viene lanciato con un angolo rispetto al suolo in modo tale che la sua velocità iniziale abbia sia una componente orizzontale sia una componente verticale. Supponendo che tutte le forze esercitate dall'aria siano trascurabili, quale delle seguenti affermazioni è vera?
+a. La velocità del proiettile è nulla nel punto più alto della sua traiettoria, e l'accelerazione del proiettile
+È lo stesso in cima alla traiettoria come lo è subito prima che tocchi terra.
+b. La velocità del proiettile è la stessa al vertice della sua traiettoria e subito prima che colpisca il
+suolo, e l'accelerazione del proiettile è maggiore subito prima che colpisca il suolo rispetto a quella al punto più alto della traiettoria.
+c. La velocità del proiettile è inferiore al vertice della sua traiettoria rispetto a quella che ha subito prima di colpire il
+suolo, e l'accelerazione del proiettile è maggiore al vertice della sua traiettoria di quanto non lo sia subito prima che colpisca il suolo.
+d. La velocità del proiettile è inferiore al punto più alto della sua traiettoria rispetto a quella che ha subito prima di colpire il
+suolo, e l'accelerazione del proiettile è la stessa al vertice della sua traiettoria quanto appena prima che colpisca il suolo.
+e. La velocità del proiettile è maggiore al punto più alto della sua traiettoria di quanto non lo sia subito prima che colpisca il
+suolo, e l'accelerazione del proiettile è la stessa al punto più alto della sua traiettoria quanto subito prima che colpisca il suolo.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -335,7 +313,7 @@ prima che colpisca il terreno.
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="ASOE 2015 — Quesito 7" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/lever"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="ASOE 2015 — Quesito 7" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/lever,topic/rotational-dynamics,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -384,7 +362,7 @@ Pagina 4 di 12
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="ASOE 2015 — Quesito 8" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/block"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="ASOE 2015 — Quesito 8" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/block,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -417,22 +395,12 @@ e
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 8
-Un ascensore in un edificio di quattro piani si sta muovendo verso l'alto con costante accelerazione. La curva tracciata
-indica la posizione y del soffitto dell'ascensore in funzione del tempo t. Nel momento indicato dal
-l'insieme di curve ramificate (solide), un bullone si rompe e cade dal soffitto. In assenza di aria
-resistenza, che la curva meglio rappresenta la posizione del bullone come funzione del tempo visto da un
-osservatore che non è nell'ascensore?
-a
-b
-c
-d
-e
+Domanda 8 Un ascensore in un edificio di quattro piani si muove verso l'alto con accelerazione costante. La curva tratteggiata mostra la posizione y del soffitto dell'ascensore in funzione del tempo t. Nel momento indicato dall'insieme di curve ramificate (continue), un bullone si stacca e cade dal soffitto. In assenza di resistenza dell'aria, quale curva rappresenta meglio la posizione del bullone in funzione del tempo, secondo quanto osservato da un osservatore che non si trova nell'ascensore? a b c d e
 
 
 <!--fig:start-->
 ![[_attachments/2015-asoe-physics-exam/2015-asoe-physics-exam_p5_f1.png]]
-* grafico posizione y) con curva a-d *
+*grafico della posizione y(t) con le curve a-d*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]]
@@ -443,7 +411,7 @@ e
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="ASOE 2015 — Quesito 9" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="ASOE 2015 — Quesito 9" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -478,23 +446,18 @@ Page 5 of 12
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 9
-Matt preparerà una torta per il compleanno di Alix. La ricetta dice di usare mezzo cucchiaino di cannella, ma...
-Non riesce a trovare un cucchiaino di tè pulito. Invece decide di pesare una quantità adeguata sulle sue scale della cucina.
-Per il massimo ordine di grandezza, quanto è la massa di mezzo cucchiaino di cannella?
+Domanda 9: Matt preparerà una torta per il compleanno di Alix. La ricetta prevede di usare mezzo cucchiaino di cannella, ma non riesce a trovare un cucchiaino pulito. Decide quindi di pesare una quantità adeguata con la bilancia da cucina. Arrotondando all'ordine di grandezza più vicino, qual è la massa di mezzo cucchiaino di cannella?
 - **A.** 0.01g
 - **B.** 0.1g
 - **C.** 1g
 - **D.** 10g
 - **E.** 100 g
-Pagina 5 di 12
-2015 esame delle Olimpiadi di Scienze australiane  Fisica
-©Australian Science Innovations 2015 ABN 81731558309
+Pagina 5 di 12 Esame delle Olimpiadi Australiane di Scienze 2015 – Fisica ©Australian Science Innovations 2015 ABN 81731558309
 
 
 <!--fig:start-->
 ![[_attachments/2015-asoe-physics-exam/2015-asoe-physics-exam_p5_f2.png]]
-*foto cucchiaino con cannella*
+*foto di un cucchiaino con cannella*
 <!--fig:end-->
 
 **Topic:** [[Order-of-Magnitude Estimation]]
@@ -502,10 +465,11 @@ Pagina 5 di 12
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1o-aFOnbaD-yra_sSQOqMY6mkByjRXFNK/view)
+**Risposta:** **C**
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="ASOE 2015 — Quesito 10" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/cart"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="ASOE 2015 — Quesito 10" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/cart,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -543,28 +507,17 @@ question – everyone is different.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 10
-Un grosso camion si è rotto sulla strada e viene spinto verso l'uscita più vicina da una piccola macchina come mostrato
-- Qui sotto.
-Mentre l'auto, che spinge ancora il camion, si sta accelerando per raggiungere la velocità di crociera
-a. la forza con cui l'auto spinge sul camion è pari a quella con cui il camion
-spinge indietro l'auto.
-b. la forza con cui l'auto spinge il camion è inferiore a quella con cui il veicolo
-Il camion spinge indietro l'auto.
-c. la forza con cui l'auto spinge il camion è superiore a quella con cui il
-Il camion spinge indietro l'auto.
-d. il motore della macchina è in funzione, quindi la macchina spinge contro il camion, ma il motore del camion non è in funzione
-Quindi il camion non può spingere contro l'auto. Il camion viene spinto in avanti semplicemente perché è in
-- La strada dell'auto.
-e. né l'auto né il camion esercitano alcuna forza l'uno sull'altro. Il camion viene spinto avanti semplicemente
-Perche' sta bloccando la macchina.
-Pagina 6 di 12
-2015 esame delle Olimpiadi di Scienze australiane  Fisica
-©Australian Science Innovations 2015 ABN 81731558309
-PARTE B: Risposte scritte
-Utilizzate il volantino di risposta fornito
-Nota: I tempi suggeriti sono forniti per la sezione B solo come guida generale. Potresti prendere più o meno tempo per
-Domanda: tutti sono diversi.
+Domanda 10 Un camion di grandi dimensioni si guasta sull'autostrada e viene spinto da un'autovettura piccola verso l'uscita più vicina, come mostrato di seguito. Mentre l'autovettura, che continua a spingere il camion, sta accelerando per raggiungere la velocità di crociera
+a. la quantità di forza con cui l'auto spinge il camion è uguale a quella con cui il camion
+spinge all'indietro l'auto.
+b. la forza con cui l'auto spinge il camion è minore di quella con cui il
+Il camion spinge all'indietro contro l'auto.
+c. la quantità di forza con cui l'auto spinge il camion è maggiore di quella con cui il
+Il camion spinge all'indietro contro l'auto.
+d. Il motore dell'auto è acceso, quindi l'auto spinge contro il camion, ma il motore del camion non è acceso.
+Quindi il camion non può spingere all'indietro contro l'auto. Il camion viene spinto in avanti semplicemente perché intralcia l'auto.
+e. né l'auto né il camion esercitano alcuna forza l'uno sull'altro. Il camion viene semplicemente spinto in avanti
+Perché intralcia il passaggio dell'auto. Pagina 6 di 12 Esame delle Olimpiadi Australiane di Scienze 2015 – Fisica ©Australian Science Innovations 2015 ABN 81731558309 SEZIONE B: DOMANDE CON RISPOSTA SCRITTA UTILIZZARE IL LIBRETTO DELLE RISPOSTE FORNITO Nota: i tempi suggeriti per la sezione B sono indicati solo a titolo orientativo generale. Puoi impiegare più o meno tempo per qualsiasi domanda: ognuno è diverso.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -574,7 +527,7 @@ Domanda: tutti sono diversi.
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="ASOE 2015 — Quesito 11" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/block"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="ASOE 2015 — Quesito 11" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/block,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -620,35 +573,18 @@ Page 7 of 12
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 11
-Tempo di programmazione: 20 minuti
-Considerate un cono inverso vuoto e senza attrito, all'interno del quale un oggetto di massa m è libero di scivolare. Il cono ha un angolo di $\theta$ tra
-il suo asse centrale e il suo lato inclinato, e un raggio r all'altezza h.
-a) L'oggetto di massa m viene rilasciato dal riposo ad un'altezza h a
-scivola dentro il cono.
-(i) Qual sarà la sua velocità quando raggiungerà il fondo?
-(ii) Quali presupposti avete fatto nella precedente
-- La parte?
-$\theta$
-r
-h
+Domanda 11 Tempo suggerito: 20 min Si consideri un cono cavo e privo di attrito, capovolto, all'interno del quale un oggetto di massa m può scivolare liberamente. Il cono ha un angolo di $\theta$ tra il proprio asse centrale e la generatrice inclinata, e un raggio r a un'altezza h.
+a) L'oggetto di massa m viene lasciato partire da fermo a un'altezza h per
+Scivola all'interno del cono. (i) Quale sarà la sua velocità quando raggiungerà il fondo? (ii) Quale/i ipotesi hai fatto/fatti nella parte precedente? $\theta$ r h
 b) L'oggetto di massa m viene raccolto e rilasciato di nuovo, ma questa volta in direzione orizzontale, con
-velocità V. Slide in un percorso circolare intorno all'interno del cono. La sua accelerazione è quindi
-$a = v^2/r$ verso l'asse centrale del cono.
-(i) Disegnare un diagramma che mostri le forze che agiscono sulla massa.
-(ii) Trova la magnitudine della forza normale sulla massa.
-(iii) Trova un'espressione per l'altezza della massa.
-c) L'oggetto di massa m continua lungo il suo percorso circolare fino a quando non viene colpito leggermente in modo che la sua velocità
-è invariato, ma ora è diretto leggermente verso il cono (ma ancora principalmente intorno al cono).
-Descrivere e spiegare il movimento della massa.
-Pagina 7 di 12
-2015 esame delle Olimpiadi di Scienze australiane  Fisica
-©Australian Science Innovations 2015 ABN 81731558309
+velocità v. Scivola lungo una traiettoria circolare attorno all'interno del cono. Pertanto, la sua accelerazione è di $a = v^2/r$ verso l'asse centrale del cono. (i) Disegna uno schema che mostri le forze che agiscono sulla massa. (ii) Determina il modulo della forza normale agente sulla massa. (iii) Trova un'espressione per l'altezza della massa.
+c) L'oggetto di massa m prosegue lungo la sua traiettoria circolare finché non viene urtato leggermente, in modo che la sua velocità
+Rimane invariato, ma ora è diretto leggermente lungo il cono (pur restando per lo più attorno al cono). Descrivi ed explica il moto della massa. Pagina 7 di 12 Esame delle Olimpiadi Australiane di Scienze 2015 – Fisica ©Australian Science Innovations 2015 ABN 81731558309
 
 
 <!--fig:start-->
 ![[_attachments/2015-asoe-physics-exam/2015-asoe-physics-exam_p7_f3.png]]
-Con l'etichetta r, h, θ *
+*cono invertito cavo con le etichette r, h, θ*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
@@ -659,7 +595,7 @@ Con l'etichetta r, h, θ *
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="ASOE 2015 — Quesito 12" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/rope-string,object/spring"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="ASOE 2015 — Quesito 12" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/rope-string,object/spring,topic/newtonian-mechanics,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -746,99 +682,48 @@ Page 9 of 12
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Spring (object)|Spring]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1o-aFOnbaD-yra_sSQOqMY6mkByjRXFNK/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 12
-Tempo di programmazione: 25 minuti
-La spirale logaritmica è una curva che si vede spesso nella natura, ad esempio nelle conchiglie marine e nei girasole. It
-è anche conosciuto come una spirale angolare costante, perché ha la proprietà che in ogni punto della curva, la
-angolo tra il raggio (la linea al centro della spirale) e la tangente è costante; questo angolo è
-$90^\circ - \phi$ come illustrato alla figura 1(a).
-$\phi$
-aereo
-radius
-tangente
-corde
-corde
-aereo
-lobito
-lobito
-lobito
-lobito
+Domanda 12 Tempo suggerito: 25 min La spirale logaritmica è una curva che si osserva spesso in natura, ad esempio nelle conchiglie marine e nei girasoli. È nota anche come spirale a angolo costante, poiché possiede la proprietà che, in ogni punto della curva, l'angolo tra il raggio (la retta che va al centro della spirale) e la tangente è costante; tale angolo è $90^\circ - \phi$, come mostrato nella Fig. 1(a). $\phi$ raggio dell'albero tangente corda corda albero lobo lobo lobo lobo
 (a)
 (b)
 (c)
-Figura 1: a) Spirale logaritmica con angolo $\phi$, raggio e tangente segnati. b) Un motore a molla
-dispositivo di camming (cam) con lobi estesi. c) La stessa camma con lo spigolo ritratto e collocata in una
-- Fraglia laterale parallela.
-Il dispositivo di camming caricato con molla (cam per breve) è un equipaggiamento di arrampicata basato su
-spirale logaritmica e le sue proprietà. Lo scopo di una camma è quello di proteggere l'alpinista limitando la distanza
-- Può cadere.
-corde
-di scarico
-camere
-alpinista
-corde
-di scarico
-camere
-caduto
-alpinista
+Figura 1: (a) Una spirale logaritmica con angolo $\phi$, raggio e tangente indicati. (b) Un dispositivo a camma a molla (chiamato camma) con le lobi estese. (c) La stessa camma con le lobi retratte e inserita in una fessura a pareti parallele. Il dispositivo a camma a molla (in breve camma) è un pezzo di attrezzatura per l'arrampicata su roccia basato sulla spirale logaritmica e sulle sue proprietà. Lo scopo di una camma è proteggere l'arrampicatore limitando la distanza di caduta che può percorrere. corda assicuratore camma arrampicatore corda assicuratore camma arrampicatore caduto
 (a)
 (b)
-Figura 2: (a) Un alpinista che usa camme per la protezione. b) Un alpinista dopo una caduta.
-Pagina 8 di 12
-2015 esame delle Olimpiadi di Scienze australiane  Fisica
-©Australian Science Innovations 2015 ABN 81731558309
-Una cam è composta da due lobi, ognuno della forma di una sezione di una spirale logaritmica i cui centri sono
-un asse comune; questo asse è collegato alla corda e quindi all'alpinista. Ristabilire le sorgenti del dispositivo
-la camma alla forma mostrata alla figura 1(b). Le lobbe possono essere ritirate (liberando le sorgenti) consentendo di
-la camma da inserire in una crepa nella roccia come mostrato alla figura 1(c). Se l'alpinista cade, la discesa
-La forza della caduta viene convertita dalla camma in una forza esterna sulla roccia. La frizione mantiene la telecamera dentro .
-- Un posto nella crepa. La forza di attrito ha un valore massimo $F_\text{fr} = \mu N$, dove $N$ è la forza normale.
-a) Supponiamo che un alpinista posizioni una camma in una crepa parallela. Tracciare tutte le forze sulla telecamera in un
-il diagramma del corpo libero etichettato sulla p. 4 del libro di risposte, quando
-(i) l'alpinista è sopra la camma
-(ii) l'alpinista è caduto e si appende alla camma
-b) Le telecamere dipendono dal frattamento per funzionare; è pericoloso usarle su rocce lisce. Qual è il minimo
-il coefficiente di attrito $\mu$ che la roccia dovrebbe avere, in termini di angolo di camming $\phi$?
-Si noti che la forza esercitata dall'asse su ciascun lobo deve essere lungo la linea che unisce l'asse con
-il punto di contatto di quel lobo con la roccia, o il lobo ruoterà. Potete assumere la forza
-a causa della sorgente su ogni lobo è trascurabile, e i lobi di camma non deformano la roccia.
-c) Che cosa significa la forma logaritmica della spirale dei lobi della camma per la funzionalità della camma a
-- le diverse quantità di ritiro?
-d) Quando un alpinista sale sopra una camma, può involontariamente tirare la camma da un lato all'altro. Considerate
-le forze delle sorgenti si esercitano sui lobi di una camma inserita in una crepa e tirata da un lato all'altro.
-(i) Descrivere l'effetto che questo avrà sulla telecamera. Spiegare il vostro ragionamento con l'aiuto di
-- I diagrammi.
-(ii) Circolare il diagramma che mostra la crepa più sicura da usare per un scalatore su p. 5 della risposta
-- Il libretto. Datemi le ragioni per la vostra risposta.
-Pagina 9 di 12
-2015 esame delle Olimpiadi di Scienze australiane  Fisica
-©Australian Science Innovations 2015 ABN 81731558309
+Figura 2: (a) Un arrampicatore che utilizza nut meccanici per la protezione. (b) Un arrampicatore dopo una caduta. Pagina 8 di 12 2015 Australian Science Olympiads Exam – Fisica ©Australian Science Innovations 2015 ABN 81731558309 Un nut meccanico è composto da due lobi, ciascuno a forma di una sezione di una spirale logaritmica i cui centri si trovano su un asse comune; tale asse è collegato alla corda e quindi all'arrampicatore. Le molle del dispositivo riportano il nut meccanico alla forma mostrata nella Figura 1(b). I lobi possono essere ritratti (rilasciando le molle), consentendo di posizionare il nut meccanico in una fessura della roccia, come mostrato nella Figura 1(c). Se l'arrampicatore cade, la forza verso il basso derivante dalla caduta viene convertita dal nut meccanico in una forza verso l'esterno agente sulla roccia. L'attrito mantiene il nut meccanico in posizione nella fessura. La forza di attrito ha un valore massimo $F_\text{fr} = \mu N$, dove $N$ è la forza normale.
+a) Supponiamo che un arrampicatore inserisca un nut espandibile in una fessura a pareti parallele. Disegna tutte le forze che agiscono sul nut espandibile in un
+diagramma del corpo libero etichettato a p. 4 del Quaderno delle risposte, quando (i) l'arrampicatore si trova sopra il cam, (ii) l'arrampicatore è caduto e pende dal cam
+b) Le camere funzionano grazie all'attrito; è pericoloso usarle su roccia liscia. Qual è il minimo
+Qual è il coefficiente di attrito $\mu$ che la roccia dovrebbe avere, in termini di angolo di camma $\phi$? Si noti che la forza esercitata dall'asse su ciascun lobo deve essere lungo la retta che unisce l'asse al punto di contatto di quel lobo con la roccia, altrimenti il lobo ruoterà. Si può supporre che la forza dovuta alla molla su ciascun lobo sia trascurabile e che i lobi di camma non deformino la roccia.
+c) Che cosa significa la forma a spirale logaritmica dei lobi della camma per la funzionalità della camma a
+Quantità diverse di ritrazione?
+d) Quando un arrampicatore sale sopra un nut, potrebbe, involontariamente, spostare il nut da un lato all'altro. Si consideri
+Le forze delle molle sulle lobi di una camma posta in una fessura e tirata da un lato all'altro. (i) Descrivi l'effetto che ciò avrà sulla camma. Spiega il tuo ragionamento avvalendoti di diagrammi. (ii) Cerchia, a pagina 5 del Quaderno delle risposte, il diagramma che mostra la fessura più sicura da utilizzare per un arrampicatore. Motiva la tua risposta. Pagina 9 di 12 Esame delle Olimpiadi australiane di scienze 2015 – Fisica ©Australian Science Innovations 2015 ABN 81731558309
 
 
 <!--fig:start-->
 ![[_attachments/2015-asoe-physics-exam/2015-asoe-physics-exam_p8_f4.png]]
-* logaritmica spirale e cam a lobi (pannelli a, b, c) *
+*spirale logaritmica e camma a lobi (pannelli a,b,c)*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2015-asoe-physics-exam/2015-asoe-physics-exam_p8_f5.png]]
-Scalatore con caduta (pannelli a, b)
+*arrampicatore con camma e caduta (pannelli a,b)*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Spring (object)|Spring]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1o-aFOnbaD-yra_sSQOqMY6mkByjRXFNK/view)
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="ASOE 2015 — Quesito 13" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="ASOE 2015 — Quesito 13" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,topic/thermodynamics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -884,35 +769,18 @@ Page 10 of 12
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 13
-Tempo di programmazione: 25 minuti
-Una sera una casa fu riscaldata bruciando 10 kg di legno duro in un caldaio a lenta combustione. Il fuoco
-E' uscito alle 19:30 L'efficienza del riscaldatore è del 68% e il legno duro rilascia 1,9 MJ/kg di energia
-quando viene bruciata. La temperatura sia all'interno che all'esterno della casa è stata registrata e è mostrata in
-Figura 3
-Figura 3: La temperatura dentro e fuori casa di stasera.
+Domanda 13 Tempo suggerito: 25 min Una sera, una casa fu riscaldata bruciando 10 kg di legno duro in uno stufone a combustione lenta. Il fuoco si spense alle 19:30. L'efficienza dello stufone è del 68% e il legno duro, quando viene bruciato, rilascia 1,9 MJ/kg di energia. La temperatura sia all'interno che all'esterno della casa fu registrata ed è mostrata nella Figura 3. Figura 3: La temperatura all'interno e all'esterno della casa in quella sera.
 a)
-(i) Quanta energia è stata rilasciata bruciando il legno duro?
-- la capacità calda totale è la quantità di calore necessaria per aumentare la temperatura di un
-oggetto di $1\ ^\circ\text{C}$. Calcolare la capacità termico totale della casa.
-b) Dopo che il fuoco è scomparso la casa ha cominciato a raffreddarsi.
-(i) Disegnare una linea retta che si adatta meglio alla regione lineare del grafico su p. 6 della risposta
-- Il libretto.
-(ii) Scrivere un'equazione che descriva il rapporto tra la linea di migliore adempimento.
-(iii) Quando si applica questa relazione a questa casa?
-(iv) La relazione che ha trovato utilizzando i dati corrisponde alle sue aspettative circa il modo in cui le informazioni sono state utilizzate?
-La casa sarebbe una cosa bella? Spiegate la vostra risposta, comprese le vostre aspettative e le vostre condizioni fisiche
-- Le ragioni.
-c) Usate la vostra risposta a 13b per fare una migliore stima della capacità termico totale della casa. Giustificare
-- La tua stima.
-Pagina 10 di 12
-2015 esame delle Olimpiadi di Scienze australiane  Fisica
-©Australian Science Innovations 2015 ABN 81731558309
+(i) Quanta energia è stata rilasciata dalla combustione del legno duro? (ii) La capacità termica totale è la quantità di calore necessaria per aumentare di $1\ ^\circ\text{C}$ la temperatura di un oggetto. Stimare la capacità termica totale della casa.
+b) Dopo che il fuoco si fu spento, la casa cominciò a raffreddarsi.
+(i) Traccia una retta di miglior adattamento per la regione lineare del grafico a p. 6 del Quaderno delle risposte. (ii) Scrivi un'equazione che descriva la relazione rappresentata dalla retta di miglior adattamento. (iii) In quali casi questa relazione si applica a questa casa? (iv) La relazione che hai trovato utilizzando i dati corrisponde alle tue aspettative su come si raffredderebbe la casa? Spiega la tua risposta, indicando quali sono le tue aspettative e quali ne sono le ragioni fisiche.
+c) Utilizza la tua risposta a 13b per fornire una stima migliore della capacità termica totale della casa. Giustifica.
+la tua stima. Pagina 10 di 12 Esame delle Olimpiadi Australiane di Scienze 2015 – Fisica ©Australian Science Innovations 2015 ABN 81731558309
 
 
 <!--fig:start-->
 ![[_attachments/2015-asoe-physics-exam/2015-asoe-physics-exam_p10_f6.png]]
-*temperatura dentro/fora casa vs tempo*
+*temperatura all'interno/all'esterno di casa vs tempo*
 <!--fig:end-->
 
 **Topic:** [[Thermodynamics]], [[Conservation of Energy]]
@@ -923,7 +791,7 @@ Pagina 10 di 12
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="ASOE 2015 — Quesito 14" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/slit,object/screen"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="ASOE 2015 — Quesito 14" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/slit,object/screen,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -999,65 +867,30 @@ Page 12 of 12
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 14
-Tempo di programmazione: 20 minuti
-Quando la luce passa attraverso una fessura molto stretta diffraziona. Ciò significa che la luce si diffonde e si forma
-un modello con macchie luminose e scure su uno schermo lontano. Alcuni esempi di questi modelli sono mostrati
-di sotto, con immagini ingrandite delle fessure che le hanno generate a destra. L'onda della luce
-e la distanza dalla fessura allo schermo è stata mantenuta costante in queste immagini.
-Modello di diffrazione
-Slit
-La larghezza della regione luminosa centrale è
-• proporzionale alla lunghezza d'onda della luce
-• proporzionale alla distanza dalla fessura alla
-schermo
-• inversamente proporzionale alla larghezza della fessura.
-luce
-di taglio
-spazi di apertura per la distanza dello schermo
-schermo
-Figura 4: Luce diffrazione attraverso una fessura stretta.
-a) La luce rossa di lunghezza d'onda 650 nm è illuminata su uno schermo di 1,20 m attraverso una fessura di larghezza $3.0\times10^{-4}$ m
-dalla fessura e produce il modello etichettato (a)  di seguito. Esattamente uno della larghezza della fessura,
-la lunghezza d'onda o la distanza dallo schermo sono stati modificati per produrre il modello etichettato (b) di seguito. Per
-ogni parametro possibile di seguito trova il suo valore richiesto per creare un modello (b):
-- larghezza della fessura,
-- lunghezza d'onda,
-- la distanza dalla fessura allo schermo.
-Date le vostre risposte negli spazi sulla p. 8 del
-Rispondi al libro.
+Domanda 14 Tempo suggerito: 20 min Quando la luce passa attraverso una fenditura molto stretta, si diffrange. Ciò significa che la luce si diffonde e forma, su uno schermo lontano, un motivo con macchie chiare e scure. Di seguito sono mostrati alcuni esempi di tali motivi, con a destra immagini ingrandite delle fenditure che li hanno generati. In queste immagini, la lunghezza d'onda della luce e la distanza dalla fenditura allo schermo sono state mantenute costanti. Motivo di diffrazione Fenditura L'ampiezza della regione centrale luminosa è • proporzionale alla lunghezza d'onda della luce • proporzionale alla distanza dalla fenditura allo schermo • inversamente proporzionale all'ampiezza della fenditura. luce fenditura distanza dalla fenditura allo schermo schermo Figura 4: Diffrazione della luce attraverso una fenditura stretta.
+a) Una luce rossa di lunghezza d'onda 650 nm viene fatta passare attraverso una fenditura di larghezza $3.0\times10^{-4}$ m verso uno schermo a 1,20 m
+Dalla fenditura e produce il pattern contrassegnato con "(a)" qui sotto. Esattamente uno tra la larghezza della fenditura, la lunghezza d'onda o la distanza dallo schermo è stato modificato per produrre il pattern contrassegnato con "(b)" qui sotto. Per ciascun parametro possibile elencato qui sotto, determina il valore richiesto affinché si ottenga il pattern "(b)": (i) larghezza della fenditura, (ii) lunghezza d'onda, (iii) distanza dalla fenditura allo schermo. Indica le tue risposte negli spazi a p. 8 del Quaderno delle risposte.
 (a)
 (b)
-b) Un modello di diffrazione da una singola fessura diversa è mostrato a p. 8 del libro di risposte. Disegna un
-possibile singolo fessura che avrebbe potuto produrre questo modello nella scatola a destra del modello.
-c) Quando una fessura stretta viene sostituita da una piccola apertura rettangolare (buco), la luce si diffonde in tutti i
-indicazioni e forma un modello come quello etichettato Esempio a p. 8 del libro di risposte.
-Disegnare diagrammi per riempire i vuoti dei modelli di diffrazione o delle forme di apertura nella tabella di
-pp. 89 del libro delle risposte.
-d) Spiegare perché la larghezza della regione luminosa centrale è proporzionale alla distanza dalla fessura alla
-lo schermo.
-Pagina 11 di 12
-2015 esame delle Olimpiadi di Scienze australiane  Fisica
-©Australian Science Innovations 2015 ABN 81731558309
-Integrità della concorrenza
-Se ci sono prove di collusione o di altre disonestà accademiche, gli studenti saranno
-Disqualificato. Le decisioni sui marcatori sono definitive.
-Pagina 12 di 12
-2015 esame delle Olimpiadi di Scienze australiane  Fisica
-©Australian Science Innovations 2015 ABN 81731558309
+b) Un diagramma di diffrazione relativo a una fenditura singola diversa è mostrato a p. 8 del Quaderno delle risposte. Disegna una
+Possibile fenditura singola che avrebbe potuto produrre questo pattern nella scatola a destra del pattern.
+c) Quando una fenditura stretta viene sostituita da una piccola apertura rettangolare (foro), la luce si diffonde in tutte
+direzioni e forma un motivo come quello contrassegnato con "Esempio" a p. 8 del Quaderno delle risposte. Disegna diagrammi per compilare gli spazi vuoti dei motivi di diffrazione o delle forme delle aperture nella tabella alle pp. 8–9 del Quaderno delle risposte.
+d) Spiega perché la larghezza della regione luminosa centrale è proporzionale alla distanza dalla fenditura a
+lo schermo. Pagina 11 di 12 Esame delle Olimpiadi Australiane di Scienze 2015 – Fisica ©Australian Science Innovations 2015 ABN 81731558309 Integrità della competizione Se vi sono prove di collusione o di altra disonestà accademica, gli studenti saranno squalificati. Le decisioni dei correttori sono definitive. Pagina 12 di 12 Esame delle Olimpiadi Australiane di Scienze 2015 – Fisica ©Australian Science Innovations 2015 ABN 81731558309
 
 
 <!--fig:start-->
 ![[_attachments/2015-asoe-physics-exam/2015-asoe-physics-exam_p11_f7.png]]
-* modello di diffrazione e campione di rivestimento *
+*schema di diffrazione e fenditure campione*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2015-asoe-physics-exam/2015-asoe-physics-exam_p11_f8.png]]
-* schema di luce che differenzia la stretta di fascia *
+*schema della luce che si diffrange da una fenditura stretta*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2015-asoe-physics-exam/2015-asoe-physics-exam_p11_f9.png]]
-*pannelli risposta (a)
+*pannelli risposta (a)(b) diffrazione*
 <!--fig:end-->
 
 **Topic:** [[Wave Optics]]

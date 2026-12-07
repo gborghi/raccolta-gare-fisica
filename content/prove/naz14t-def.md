@@ -97,6 +97,7 @@ In some cases, it is noted that when the right end of the bar hits the floor, it
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1iYCQ6B0X4UGTmWVFXGkoz0ouo-Y7KH63/view)
+**Answer:** **1) v₀ = √(2gh) · 2) m(v₁ + v₀) = FΔt; Iω₁ = (ℓ/2) cos α · FΔt; ½mv₀² = ½mv₁² + ½Iω₁² (elastic impact) · 3) v₁ = v₀(1 − 3 cos² α)/(1 + 3 cos² α), vertical; ω₁ = 12 v₀ cos α/(ℓ(1 + 3 cos² α)) · 4) vertical uniformly accelerated motion with acceleration g; two cases: v₁ upwards or downwards · 5) impossible for 0 < α < 54.7° (v₁ < 0) · 6) h/ℓ = α(1 + 3 cos² α)²/(24 cos α(1 − 3 cos² α)), for 54.7° < α < 90° · 7) h = 2.14 m**
 **Soluzione:** [[Naz14S def|Soluzioni]]
 
 
@@ -137,7 +138,7 @@ Il riscaldatore viene spento, e il servomeccanismo arrestato, quando il volume d
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Gas (object)|Gas]], [[Cylinder (object)|Cylinder]], [[Piston (object)|Piston]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Gas (object)|Gas]], [[Cylinder (object)|Cylinder]], [[Piston (object)|Piston]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1iYCQ6B0X4UGTmWVFXGkoz0ouo-Y7KH63/view)
 **Risposta:** **1) V₀ = 1000 cm³, p₀ = 367.0 kPa, T₀ = 293.15 K · 2) V_f = 2000 cm³, p_f = 234.2 kPa, T_f = 374.1 K · 3) p(V) = p₀ − k(V − V₀), k = 10ρ_Hg g/S = 1.328 × 10⁸ Pa m⁻³ · 4) L = 300.6 J, ΔU = 253.3 J, Q = 553.9 J · 5) Δt = Q/P = 276.9 s · 6) T(V) = T₀V(p₀ + kV₀ − kV)/(p₀V₀); T_max = 375.6 K per V = 1881 cm³ · 7) v_f = 2P/((7p₀ − 17kV₀)S) = 1.29 mm/s**
 **Soluzione:** [[Naz14S def|Soluzioni]]
@@ -175,8 +176,9 @@ The heater is turned off, and the service mechanism is shut down when the volume
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Gas (object)|Gas]], [[Cylinder (object)|Cylinder]], [[Piston (object)|Piston]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Gas (object)|Gas]], [[Cylinder (object)|Cylinder]], [[Piston (object)|Piston]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1iYCQ6B0X4UGTmWVFXGkoz0ouo-Y7KH63/view)
+**Answer:** **1) V₀ = 1000 cm³, p₀ = 367.0 kPa, T₀ = 293.15 K · 2) V_f = 2000 cm³, p_f = 234.2 kPa, T_f = 374.1 K · 3) p(V) = p₀ − k(V − V₀), k = 10ρ_Hg g/S = 1.328 × 10⁸ Pa m⁻³ · 4) W = 300.6 J, ΔU = 253.3 J, Q = 553.9 J · 5) Δt = Q/P = 276.9 s · 6) T(V) = T₀V(p₀ + kV₀ − kV)/(p₀V₀); T_max = 375.6 K at V = 1881 cm³ · 7) v_f = 2P/((7p₀ − 17kV₀)S) = 1.29 mm/s**
 **Soluzione:** [[Naz14S def|Soluzioni]]
 
 
@@ -254,4 +256,9 @@ Assume that in the chemical reaction that takes place in the battery each molecu
 *Electrostatic pendulum with spheres A, B, P*
 <!--fig:end-->
 
+**Topic:** [[Electrostatics]], [[Circuits]]
+**Metodi:** [[Electric Potential Method (metodo)|Electric Potential Method]], [[Coulomb's Law (metodo)|Coulomb's Law]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Sphere (object)|Sphere]], [[Battery (object)|Battery]], [[Wire (object)|Wire]]
 **Solution:** [[Naz14S def|Soluzioni]]
+**Answer:** **1) Q_A = 4πε₀rV = 4.451 nC, Q_B = 0 · 2) q₁ = 2Q_A/3 = 2.967 nC, q₂ = Q_A/3 = 1.484 nC · 3) I = Q_A/(3T) = 2.349 nA, R_e = V/I = 851 GΩ · 4) I_p = V/R_p = 200.0 nA, about 85 times I: the leakage current dominates · 5) Q_t = VΔt(4πε₀r/(3T) + 1/R_p) = 6.39 C; n = Q_t/(2eN_A) = 33.1 µmol · 6) E = I_t V T = 256 µJ**

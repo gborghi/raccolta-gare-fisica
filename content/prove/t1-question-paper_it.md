@@ -178,113 +178,65 @@ lungo la direzione di osservazione).
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Particles from the Sun**
+Particles from the Sun
 
-Page 1 of 2
-T-1
-Q
+Page 1 of 2 T-1 Q
 
 Particles from the Sun (Total score: 10)
 
-Photons originating from the surface of the Sun and neutrinos coming from its core provide us with information about solar temperatures and confirm that the Sun shines due to nuclear reactions.
-In this entire problem, assume g for the mass of the Sun, for its radius, W for its luminosity (ratio between emitted radiant energy and emission time), and for the Earth-Sun distance.
-Note that:
-$\int$ ( ) st t
-$\int$ ( ) st t
-$\int$ ( ) st t
+Photons coming from the Sun's surface and neutrinos coming from its core give us information about solar temperatures and confirm that the Sun shines thanks to nuclear reactions. Throughout this problem, assume g for the Sun's mass, for its radius, W for its luminosity (the ratio of radiant energy emitted to the emission time), and for the Earth-Sun distance. Note that: $\int$ (
+
+) st t $\int$ (
+
+) st t $\int$ (
+
+) st t
 
 A Radiation from the Sun:
 
-A1
-Assume that the Sun emits radiation as a perfect black body. Using this, calculate the surface temperature s of the Sun.
-0.3
+A1 Suppose that the Sun emits radiation like a perfect black body. From this, calculate the temperature s of the solar surface. 0.3
 
-The spectrum of solar radiation can be well approximated by the Wien distribution. According to this law, the radiant energy incident on a surface located on Earth, per unit time and per unit frequency, , is given by
+The spectrum of solar radiation can be well approximated by the Wien distribution. According to this law, the solar energy incident on a surface on Earth, per unit time and per unit frequency, , is given by
 
-e s where denotes the frequency and is the area of the surface perpendicular to the direction of incident radiation.
-Now consider a solar cell, consisting of a thin disk made of semiconductor material with area , oriented perpendicular to the direction of incoming rays from the Sun.
+e s, where denotes frequency and is the unit vector of the incident radiation direction. Consider now a solar cell consisting of a thin disk of semiconductor material with area , arranged perpendicular to the direction of the rays coming from the Sun.
 
-A2
-Using Wien's displacement law, express the total solar radiant power incident on the surface of the solar cell, i, as a function of , , , s, and the fundamental constants , , .
+A2 1st Using the radiation spectrum of Wien, express the total solar radiant power incident on the surface of the solar cell, i, in terms of , , , s, and the fundamental constants , , . 0.3 A3 Express the number of photons incident on the surface of the solar cell, per unit time and per unit frequency interval, , in terms of , , , s, and the fundamental constants , , . 0.2
 
-0.3
+The semiconductor material of the solar cell has an energy band gap g. We assume the following model: each photon with energy g excites an electron, causing it to cross the energy band gap. Of the energy absorbed by the electron, an amount g is used at the output, while the remainder is dissipated thermally (it is not converted into useful energy).
 
-A3
-Express the number of photons incident on the surface of the solar cell per unit time and per unit frequency interval, , as a function of , , , s, and the fundamental constants , , .
+A4 Show g g s where g g. Express the power ut utilized at the output of the cell as a function of g, , , , s, and the fundamental constants , , . 1.0 A5 Express the efficiency of this solar cell as a function of g. 0.2 A6 Draw a qualitative graph of the d e t of as a function of g. The values taken for g and for g must be shown clearly. What is the slope of with respect to g and with respect to g? 1.0 A7 Let g be the value for which is maximum. Review the cubic equation that gives . Determine an approximate value of u ’ ur tezz of . From this value, calculate . 1.0 A8 The band gap of pure silicon is g eV. Using this value, calculate the efficiency i of a silicon solar cell. 0.2 At the end of the nineteenth century, Kelvin and Helmholtz (KH) proposed u ’i tesi er s ieg re e that the Sun could shine. Fe er l’i tesi he a partire da una grande nube di materia di massa e di
 
-0.2
+Page 2 of 2 T-1 Q If the density had been negligible, the Sun would have begun to contract continuously. The Sun's brilliance would thus be due to the release of gravitational potential energy corresponding to this slow contraction. A9 Suppose that the density of the matter is uniform. Express the total gravitational potential energy of the Sun today in terms of G, M, and R. 0.3 A10 Estimate (in years) the maximum time during which the Sun could have shone, assuming the KH hypothesis and assuming that the Sun's luminosity remained constant throughout this period. 0.5
 
-The semiconductor material of the solar cell has a band gap energy g. We assume the following model: each photon with energy g excites an electron, causing it to cross the band gap. Of the energy absorbed by the electron, an amount g is used for output, while the remainder is dissipated thermally (and thus not converted into useful energy).
+The time calculated above is not consistent with the age of the Solar System derived from the study of meteorites. This shows that the Sun's energy source cannot be purely gravitational.
 
-A4
-Poni g g s where g g. Express the output power used by the cell, ut, as a function of g, , , , s and the fundamental constants , , .
+B Neutrinos from the Sun: In 1938, Hans Bethe suggested that a fusion process of hydrogen nuclei in the Sun's core could be the source of its energy. The overall nuclear reaction is:
 
-1.0
+The "electron neutrinos" produced in this reaction can be regarded as massless. They escape from the Sun, and their detection on Earth confirms the presence of nuclear reactions in the Sun. In this problem, the energy transport by neutrinos can be neglected.
 
-A5
-Express the efficiency of this solar cell as a function of g.
+B1 Calculate the neutrino flux arriving at Earth, , in units of s. The released energy in the reaction written above is . Assume that the energy emitted by the Sun is due solely to this reaction. 0.6
 
-0.2
+During the journey from the Sun's core to Earth, some electron neutrinos transform into other types of neutrinos. The detector's efficiency for neutrinos is 1/6 of that for neutrinos. In the absence of conversion between neutrinos, one would expect to detect an average of neutrinos ll'; instead, due to conversion, one actually detects an average of neutrinos (and summed together) ll'.
 
-A6
-Draw a qualitative graph of the d and t of in terms of g. The values assumed for g and for g must be clearly shown. What is the slope of for g and for g?
+B2 As a function of and , calculate the fraction of neutrinos that convert into . 0.4
 
-1.0
+To detect neutrinos, large detectors filled with liquid are built. Although neutrino interactions with matter are very rare, from time to time neutrinos manage to eject some electrons from the liquid molecules in the detector. These energetic electrons move through the liquid at high speed, in a process in which they emit electromagnetic radiation. As long as the speed of these electrons is greater than the speed of light in the liquid (which has a refractive index), this emission occurs in a conical form and is called Cherenkov radiation.
 
-A7
-Let be the value of g for which is maximized. Derive the cubic equation that gives . Determine an approximate value of u’urtezz of . From this value, calculate .
+B3 Suppose that an electron, removed from a neutrino, loses energy at a constant rate while traversing the qu; this rate is the ratio of the energy lost to the corresponding braking time. Assuming that this electron emits Cherenkov radiation for a time , determine the energy edut that this electron receives from the neutrino (edut, as a function of , , n, and e . (Consider the electron as a relativistic particle and the neutrino.) 2.0
 
-1.0
+The fusion of H into He in the Sun's interior proceeds through multiple processes with different stages. In one of these intermediate stages, a nucleus of e is produced.
 
-A8
-The band gap of pure silicon is g eV. Using this value, calculate the efficiency i of a solar cell made of silicon.
+(having rest mass ). Subsequently, this nucleus can absorb an electron, giving rise to a Li nucleus
 
-0.2
+(rest mass < ) the energy of u e. The corresponding nuclear reaction is:
 
-At the end of the nineteenth century, Kelvin and Helmholtz (KH) proposed a hypothesis to explain the Sun’s luminosity. They suggested that, starting from a large cloud of matter with mass and negligible density, the Sun had begun to contract continuously. The Sun’s luminosity would thus be due to the release of gravitational potential energy corresponding to this slow contraction.
+If a Be nucleus is at rest and an electron neutrino is at rest, the emitted neutrino has energy . But the nuclei are in random thermal motion due to the temperature present in the Sun's core, and they behave as sources in motion for the neutrinos themselves. Therefore, the energy of the emitted neutrinos fluctuates, with an rms deviation .
 
-A9
-Assume that the interior of the Sun has uniform matter density. Derive the total gravitational potential energy of the Sun today, , as a function of G and .
+B4 Se = , calculate the root-mean-square speed of Be nuclei, and from this obtain an estimate of . (Hint: it depends on the root-mean-square value of the velocity component along the observation direction). 2.0
 
-0.3
-
-A10 Estimate (in years) the maximum time during which the Sun could have shone, if the KH hypothesis were correct and assuming that the Sun’s luminosity remained constant throughout this period.
-
-0.5
-
-The time calculated above is inconsistent with the age of the solar system derived from meteorite studies.
-This shows that the Sun's energy source cannot be purely gravitational.
-
-B Neutrinos from the Sun:
-In 1938, Hans Bethe proposed that a nuclear fusion process—specifically the fusion of hydrogen into helium in the Sun's core—could be the source of its energy. The overall nuclear reaction is:
-
-The "electron neutrinos" produced in this reaction may be considered massless. They escape from the Sun, and their detection on Earth confirms the occurrence of fusion reactions in the solar interior. In this problem, the energy carried by neutrinos may be neglected.
-
-B1
-Calculate the density of the incoming neutrino flux on Earth, , in units of s⁻¹. Assume that all energy emitted by the Sun is due solely to this reaction.
-0.6
-
-During their journey from the Sun's core to Earth, some electron neutrinos transform into other types of neutrinos. The detector efficiency for neutrinos is 1/6 that of the efficiency for neutrinos. In the absence of conversion, one would expect to detect an average of neutrinos per second; however, due to the transformation, only an average of (summed together) neutrinos per second are actually detected.
-
-B2
-In terms of and , calculate the fraction of neutrinos that convert into .
-0.4
-
-To detect neutrinos, large detectors are built filled with water. Although interactions of neutrinos with matter are very rare, occasionally they manage to eject an electron from water molecules in the detector. These energetic electrons travel through the water at high speed, emitting electromagnetic radiation in a process where they radiate. As long as the electrons' velocity exceeds the speed of light in water (which has a refractive index ), this emission occurs, producing a characteristic conical-shaped radiation known as Cherenkov radiation.
-
-B3
-Assume that an electron, ejected by a neutrino, traversing the water loses energy at a constant rate , defined as the ratio between the energy lost and the corresponding stopping time. Assuming this electron emits Cherenkov radiation for a duration , determine the energy imparted to this electron by the neutrino (, in terms of , , n, e and . (Consider energy losses due to the interaction and the neutrino.)
-
-2.0
-
-The fusion of H into He in the Sun's interior proceeds through multiple processes with various stages. In one such intermediate stage, a nucleus of He (with rest mass ) is produced. Subsequently, this nucleus may capture an electron, resulting in a Li nucleus (with rest mass < ), emitting a neutrino.
-
-The corresponding nuclear reaction is:
-
-If a beryllium nucleus is at rest and the electron is also at rest, the emitted neutrino has energy . However, beryllium nuclei are in random thermal motion due to the temperature present in the Sun's core, and thus behave as moving sources of neutrinos. Therefore, the energy of emitted neutrinos fluctuates, with a root mean square (rms) deviation.
-
-B4
-If = , calculate the root mean square velocity of beryllium nuclei, and from this obtain an estimate of . (Hint: depends on the mean square value of the velocity component along the direction of observation).
-2.0
-
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/18dICVbI-7GWC9rT9SuXaOtmhv6Heorqm/view)
+**Topic:** [[Astrophysics]], [[Modern-Quantum Physics]], [[Nuclear & Particle Physics]]
+**Metodi:** [[Photon Energy Relation (metodo)|Photon Energy Relation]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]], [[Relativistic Energy-Momentum (metodo)|Relativistic Energy-Momentum]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Photon (object)|Photon]], [[Star (object)|Star]], [[Electron (object)|Electron]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1xpWnwpLoXYQg1-mHqzhz07ND8DHF4OGz/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/18dICVbI-7GWC9rT9SuXaOtmhv6Heorqm/view)

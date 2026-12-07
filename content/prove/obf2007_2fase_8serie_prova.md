@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2007 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/planet,object/satellite,object/star"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2007 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/planet,object/satellite,object/star,topic/astrophysics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -67,44 +67,17 @@ Fig. 2
 
 <div class="qlang-split" data-lang="it"></div>
 
-01. I ritmi e le periodicità sono precedenti all'esistenza dell'uomo
-sulla terra. In effetti, gli esseri umani (essere vivi) si sono adattati a loro.
-La Terra ruota intorno al suo asse in un giorno e dura un anno
-(365 giorni e sei ore) per completare un ciclo attorno al Sole. Um
-Un altro ciclo utilizzato è il ciclo mensile, originato dal movimento di traduzione
-dalla luna intorno alla Terra. Questa traduzione è mostrata nella figura 1.
-dove la parte chiara rappresenta la faccia della Luna illuminata dal Sole.
-E' un'occasione per il nostro lavoro.
+01. I ritmi e le periodicità precedono l'esistenza dell'uomo
+Sulla Terra. Del resto, gli esseri umani (esseri viventi) si sono adattati a essi. La Terra ruota attorno al proprio asse in un giorno e impiega un anno (365 giorni e sei ore) per completare un'orbita attorno al Sole. Un altro ciclo utilizzato è quello mensile, derivato dal moto di rivoluzione della Luna attorno alla Terra. Questa rivoluzione è mostrata nella figura 1, dove la parte chiara rappresenta la faccia della Luna illuminata dal Sole. http://www.physics.sjsu.edu/tomley/MoonPhase.html
 
 Fig. 1
 
-Iniziando il ciclo mensile con la luna nuova, quando è tra
-la terra e il sole, la faccia rivolta verso la terra sarà oscura. Questo evento
-si verificherà il prossimo 10° giorno, secondo il calendario lunare mensile
-di cui alla figura 2. In poco più di una settimana, il movimento di
-La trasformazione lunare raggiungerà la fase chiamata Quarta Crescente
-(circa il 18°) La settimana dopo, quando la luna e il
-Il sole è nei lati opposti della Terra, la faccia della luna è inversa
-la Terra sarà tutta illuminata, e si terrà la Luna Piena
-(della 25°) Nel corso delle prossime due settimane, l'illuminazione della luna
-diminuendo avendo, quindi la fase Quarto diminuendo (avendo il picco
-il 1° novembre), quando solo mezzo disco della Luna riceverà la luce
-Il Sole e, dopo il Manguante, la Luna arriverà di nuovo alla sua Fase Nuova
-(Novembre 9) quando non sarà più vista nel cielo, chiudendo il ciclo.
-Le principali fasi del ciclo lunare sono quindi: Nova, Quarta
-Crescente, piena e Quarto scomparso.
-Considerando il tempo di rivoluzione della Luna come 29 giorni e 12 ore,
-e la distanza tra il centro della Terra e il centro della Luna pari a
-384.000 chilometri, si chiede:
-Qual è la velocità media della Luna in chilometri orari rispetto alla Terra?
-- **B.** In che fase la luna si troverà il 22 dicembre, quando
-si prevede di pubblicare il risultato dell'OBF2007? Presenta il ragionamento
-integrale nella scheda di risoluzione e illustra che tipo di luna verrà vista in
-Terra. Prendi come base le foto del Calendario lunare del mese di
-ottobre.
+Il ciclo mensile inizia con la Luna nuova: quando la Luna si troverà tra la Terra e il Sole, la faccia rivolta verso la Terra sarà buia. Questo evento avverrà il prossimo giorno 10, secondo il calendario lunare mensile della figura 2. Tra poco più di una settimana, il moto di rivoluzione della Luna porterà alla fase denominata Primo Quarto crescente (all'incirca il giorno 18). La settimana successiva, quando la Luna e il Sole si troveranno ai lati opposti della Terra, la faccia della Luna rivolta verso la Terra sarà interamente illuminata, dando luogo a quella che viene chiamata Luna piena (giorno 25). Nelle due settimane successive, l'illuminazione della Luna andrà diminuendo, dando luogo così alla fase di Ultimo Quarto calante (che raggiungerà il suo apice il 1° novembre), quando solo metà del disco lunare riceverà la luce solare; dopo il calante, la Luna tornerà di nuovo alla sua fase di Luna nuova (9 novembre), quando non sarà più visibile nel cielo, chiudendo così il ciclo. Le fasi principali del ciclo lunare sono pertanto: Luna nuova, Primo Quarto crescente, Luna piena e Ultimo Quarto calante. Considerando il tempo di rivoluzione della Luna pari a 29 giorni e 12 ore, e la distanza tra il centro della Terra e il centro della Luna pari a 384.000 km, si chiede:
+- **A.** Qual è la velocità media, in km/h, della Luna rispetto alla Terra?
+- **B.** In quale fase si troverà la Luna il 22 dicembre, quando
+Si ritiene di pubblicare il risultato dell'OBF2007? Presenti il ragionamento completo sul foglio delle soluzioni e abbozzi che tipo di Luna sarà visibile dalla Terra. Si basi sulle foto del Calendario Lunare del mese di ottobre.
 
-Fig. 2
-3
+Fig. 2 3
 
 **Topic:** [[Astrophysics]], [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -114,29 +87,27 @@ Fig. 2
 
 <div class="qlang-split" data-lang="en"></div>
 
-01. Rhythms and periodicities predate the existence of man on Earth. In fact, human beings (living beings) adapted to them.
-The Earth rotates around its own axis in one day and takes one year (365 days and six hours) to complete a cycle around the Sun. Another cycle used is the monthly one, originating from the translational motion of the Moon around the Earth. This translation is shown in figure 1, where the light part represents the face of the Moon illuminated by the Sun.
-http://www.physics.sjsu.edu/tomley/MoonPhase.html
+01. Rhythms and periodicities predate the existence of humans.
+On Earth. Incidentally, human beings (living beings) have adapted to them. The Earth rotates on its own axis in one day and takes one year (365 days and six hours) to complete one orbit around the Sun. Another cycle used is the monthly one, arising from the Moon's revolution around the Earth. This revolution is shown in Figure 1, where the bright part represents the side of the Moon illuminated by the Sun. http://www.physics.sjsu.edu/tomley/MoonPhase.html
 
 Fig. 1
 
-Starting the monthly cycle with the New Moon, when it is between the Earth and the Sun, the face turned toward the Earth will be dark. This event will occur on the next day 10, according to the monthly lunar calendar in figure 2. In a little more than a week, the Moon's translational motion will reach the phase called First Quarter (approximately on day 18). In the following week, when the Moon and the
-Sun are on opposite sides of the Earth, the face of the Moon turned toward the Earth will be fully illuminated, giving the so-called Full Moon (day 25). In the two following weeks, the Moon's illumination will wane, giving then the Last Quarter phase (peaking on November 1), when only half of the Moon's disk will receive the light
-of the Sun and, after the Last Quarter, the Moon will reach its New Phase again (November 9), when it will no longer be seen in the sky, closing the cycle.
-The main phases of the lunar cycle are, therefore: New, First
-Quarter, Full and Last Quarter.
-Considering the Moon's revolution time as 29 days and 12 hours, and the distance between the center of the Earth and the center of the Moon equal to
-384,000 km, the question is:
-- **A.** What is the average speed, in km/h, of the Moon relative to the Earth?
-- **B.** In what phase will the Moon be on December 22, when the result of OBF2007 is estimated to be published? Present the complete reasoning on the answer sheet and sketch what type of Moon will be seen on the
-Earth. Use as a basis the photos of the Lunar Calendar in the month of October.
+The monthly cycle begins with the New Moon, when the Moon is between the Earth and the Sun and the side facing the Earth is dark. This event will occur on the upcoming 10th, according to the monthly lunar calendar in Figure 2. In a little over a week, the Moon's orbital motion will reach the phase known as the First Quarter (around the 18th). The following week, when the Moon and the Sun are on opposite sides of the Earth, the side of the Moon facing the Earth will be fully illuminated, resulting in what is called the Full Moon (on the 25th). Over the next two weeks, the Moon's illumination will gradually wane, leading to the Last Quarter phase (peaking on November 1), when only half of the Moon's disc will receive sunlight; after the Last Quarter, the Moon will once again reach its New Moon phase (November 9), at which point it will no longer be visible in the sky, thus closing the cycle. The main phases of the lunar cycle are therefore: New Moon, First Quarter, Full Moon, and Last Quarter. Assuming the Moon's period of revolution to be 29 days and 12 hours, and the distance between the center of the Earth and the center of the Moon to be 384,000 km, the question is:
+- **A.** What is the average speed, in km/h, of the Moon relative to Earth?
+- **B.** In which phase will the Moon be on December 22, when
+Is the result of OBF2007 expected to be published? Present the full reasoning on the solutions sheet and outline what kind of Moon will be seen from Earth. Use the photos from the Lunar Calendar for October as a basis.
 
-Fig. 2
-3
+Fig. 2 3
 
+**Topic:** [[Astrophysics]], [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Planet (object)|Planet]], [[Satellite (object)|Satellite]], [[Star (object)|Star]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1IyHtZRF29kNPA-SA6iIwGdblJlPcDBRi/view)
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2007 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/pendulum"></span>
+
+<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2007 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/pendulum,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -201,53 +172,14 @@ Fig. 3
 
 <div class="qlang-split" data-lang="it"></div>
 
-02. Galileo Galilei fu uno dei più grandi scienziati della storia. Lui
-nato nel 1564, nella città di Pisa, in Italia. A quel tempo non c'era
-La tecnologia di comunicazione è stata utilizzata per il settore dell'informazione.
-L'elettricità è molto successiva a quella di Galileo: la batteria elettrica, per esempio, è stata
-inventata nel 1800). Il passare delle ore del giorno era accompagnato da
-mezzo orologio solare. I piccoli intervalli di tempo potrebbero essere
-di cui trattasi la voce n.
-orologi di acqua. Era quindi molto difficile marcare con precisione
-intervalli di tempo dell'ordine di minuti e secondi.
-Si dice che, a 19 anni, Galileo fosse alla cattedrale di Pisa e
-ha osservato attentamente un candelabro che, attaccato al tetto da una
-corrente, oscillava da un lato all'altro. Ha capito che
-Il periodo di oscillazione sembrava essere lo stesso, qualunque fosse la
-l'ampiezza delle oscillazioni. Essendo uno studente di medicina all'epoca,
-Galileo usò il conteggio dei suoi pulsi come un orologio
-improvvisato per confermare questa ipotesi. Il suo interesse per
-La medicina, però, non è andata lontano. Ha abbandonato il corso prima di
-La sua vita è stata dedicata allo studio delle applicazioni della matematica alla
-Astronomia e scienza che poi si chiamò fisica.
-In seguito Galileo studiò in dettaglio il comportamento dei
-La sua vita era stata un'esperienza di vita, di vita, di lavoro.
-Usare questi strumenti per il tempo.
-Naturali  Imparare con il quotidiano  8° grado  di Eduardo Leite
-(del Canto)
-Scenaticamente possiamo rappresentare il pendolo di Galileo in
-Figura 3. Si è concluso che, facendo il grafico di figura 3,
-quadrato del periodo - periodo del pendolo è definito come tempo
-necessario per tornare al punto di partenza - con l'altezza del filo,
-che si traduce in una linea retta.
-- **A.** Determina il coefficiente angolare della reta.
-- **B.** Indicare il periodo T in funzione della lunghezza l.
-- **C.** Riproduce il progetto del Pendolo di Galileo nel libretto di
-risposte e disegna le forze che agiscono in esso.
+02. “Galileo Galilei è stato uno dei più grandi scienziati della storia. Egli
+Nacque nel 1564, nella città di Pisa, in Italia. A quel tempo non esistevano orologi meccanici a carica, e tanto meno orologi elettronici (l'uso dell'elettricità è ben successivo a Galileo: la pila elettrica, per esempio, fu inventata nel 1800). Il trascorrere delle ore del giorno veniva seguito mediante orologi solari. Piccoli intervalli di tempo potevano essere segnati dal deflusso della sabbia nelle clessidre o da quello dell'acqua negli orologi ad acqua. Era quindi molto difficile misurare con precisione intervalli di tempo dell'ordine di minuti e secondi. Si racconta che, all'età di 19 anni, Galileo si trovava nel duomo di Pisa e osservò attentamente un candelabro che, sospeso al soffitto da una catena, oscillava da una parte all'altra. Egli si accorse che il periodo di oscillazione sembrava essere lo stesso, qualunque fosse l'ampiezza delle oscillazioni. Essendo all'epoca studente di Medicina, Galileo usò il conteggio dei propri battiti cardiaci come "orologio" improvvisato per confermare questa ipotesi. Il suo interesse per la Medicina, tuttavia, non durò a lungo. Abbandonò il corso prima di laurearsi e dedicò la vita allo studio delle applicazioni della Matematica all'Astronomia e alla scienza successivamente denominata Fisica. In seguito, Galileo studiò in dettaglio il comportamento dei pendoli e, negli ultimi anni della sua vita, lavorò nel tentativo di utilizzarli per la misurazione del tempo. (Testo tratto dal libro – Scienze Naturali – Imparare dalla vita quotidiana – 8ª classe – di Eduardo Leite do Canto) In modo schematico, possiamo rappresentare il pendolo di Galileo nella figura 3. Si è giunti alla conclusione che, tracciando il grafico della figura 3 del quadrato del periodo – il periodo del pendolo è definito come il tempo necessario per tornare al punto iniziale – in funzione della lunghezza l del filo, si ottiene una retta.
+- **A.** Determina il coefficiente angolare della retta.
+- **B.** Scriva il periodo T in funzione della lunghezza l.
+- **C.** Riproduci lo schizzo del Pendolo di Galileo nel quaderno di
+Risposte e disegni le forze che agiscono su di esso.
 
-Pendale
-di Galileo
-T (S )
-2
-2
-l(m)
-4,0
-2,0
-0,2
-0,4
-0,6
-0,8
-1,0
+Pendolo di Galileo T (S ) 2 2 l(m) 4,0 2,0 0,2 0,4 0,6 0,8 1,0
 
 Fig. 3
 
@@ -259,35 +191,26 @@ Fig. 3
 
 <div class="qlang-split" data-lang="en"></div>
 
-02. "Galileo Galilei was one of the greatest scientists in history. He was born in 1564, in the city of Pisa, Italy. At the time, there were no mechanical wind-up clocks, much less electronic ones (the use of electricity is much later than Galileo: the electric battery, for example, was invented in 1800). The passing of the hours of the day was tracked by means of sundials. Small intervals of time could be marked by the flow of sand, in hourglasses, or of water, in water clocks. It was, therefore, very difficult to mark with precision intervals of time on the order of minutes and seconds.
-It is told that, at the age of 19, Galileo was in the cathedral of Pisa and attentively observed a chandelier that, attached to the ceiling by a chain, swung from one side to the other. He noticed that the period of oscillation seemed to be the same, whatever the amplitude of the oscillations. Being a student of Medicine at the time,
-Galileo used the counting of his own heartbeats as an improvised "clock" to confirm this supposition. His interest in
-Medicine, however, did not go far. He dropped out of the course before graduating and dedicated his life to the study of the applications of Mathematics to
-Astronomy and to the Science later called Physics.
-Later, Galileo would study in detail the behavior of pendulums and, in the last years of his life, would work on the attempt to use them for timekeeping." (Text from the book – Ciências
-Naturais – Aprendendo com o cotidiano – 8th grade – by Eduardo Leite do Canto)
-Schematically we can represent Galileo's pendulum in figure 3. It was concluded that, by plotting the graph of figure 3, of the square of the period - the period of the pendulum is defined as the time needed to return to the initial point - against the length l of the string, the result is a straight line.
-- **A.** Determine the slope of the straight line.
-- **B.** Write the period T as a function of the length l.
-- **C.** Reproduce the sketch of Galileo's Pendulum in the answer notebook and draw the forces acting on it.
+02. "Galileo Galilei was one of the greatest scientists in history. He
+He was born in 1564 in the city of Pisa, Italy. At that time, there were no wound-up mechanical clocks, let alone electronic ones (the use of electricity came long after Galileo: the electric battery, for example, was invented in 1800). The passage of the hours of the day was tracked using sundials. Small intervals of time could be marked by the flow of sand in hourglasses or by the flow of water in water clocks. It was therefore very difficult to measure intervals of time on the order of minutes and seconds with precision. It is said that, at the age of 19, Galileo was in Pisa Cathedral and carefully observed a candelabrum that, suspended from the ceiling by a chain, swung back and forth. He noticed that the period of oscillation seemed to be the same regardless of the amplitude of the swings. At that time a medical student, Galileo used counting his own pulses as an improvised "clock" to confirm this hypothesis. His interest in medicine, however, did not last long. He dropped out of the course before graduating and devoted his life to studying the applications of mathematics to astronomy and to the science later called physics. Later, Galileo would study the behavior of pendulums in detail and, in the last years of his life, would work on trying to use them for timekeeping. (Text from the book – Natural Sciences – Learning from Everyday Life – 8th Grade – by Eduardo Leite do Canto) Schematically, we can represent Galileo's pendulum in Figure 3. It was concluded that, when plotting the graph in Figure 3 of the square of the period—the period of the pendulum is defined as the time required to return to the starting point—against the length l of the string, the result is a straight line.
+- **A.** Determine the slope of the line.
+- **B.** Write the period T in terms of the length l.
+- **C.** Reproduce the sketch of Galileo's Pendulum in the notebook of
+Give answers and draw the forces acting on it.
 
-Galileo's Pendulum
-T (S )
-2
-2 l(m)
-4.0
-2.0
-0.2
-0.4
-0.6
-0.8
-1.0
+Galileo's Pendulum T (S ) 2 2 l(m) 4.0 2.0 0.2 0.4 0.6 0.8 1.0
 
 Fig. 3
 
+**Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
+**Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Graph Linearization (metodo)|Graph Linearization]]
+**Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Pendulum (object)|Pendulum]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1IyHtZRF29kNPA-SA6iIwGdblJlPcDBRi/view)
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2007 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/projectile,object/ball,object/planet"></span>
+
+<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2007 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/projectile,object/ball,object/planet,topic/newtonian-mechanics,topic/gravitation,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -570,273 +493,78 @@ raio
 
 <div class="qlang-split" data-lang="it"></div>
 
-03. Guardate attentamente le fotografie riportate nella figura 4. La prima è:
-un doppio arco che annuncia la presenza di una nota rete di
-- Cibo. Sotto di essa vediamo una foto notturna di una saltatrice.
-di trampolino, quasi riprodursi una delle parabole del doppio arco.
-Accanto a lui, in cima, abbiamo un caldaio che siede
-parallelamente a quelle che si riproducono nell'eruzione di un vulcano,
-visto nella foto di sotto. Queste parabole possono essere ottenute per
-Scopi didattici in fotografie stro-
-5) che rappresenta il fenomeno noto di lancio di
-- I proiettili. L'ultima foto della figura 5 rappresenta uno dei lati della
-Paragrafo, ottenuto dal lancio orizzontale di una palla bianca
-in un campo gravitazionale (g = 10 $m/s^2$), con velocità iniziale di 2,0
-m/s e di una altezza di 5,0 m dal suolo.
-4
+03. Osservate attentamente le fotografie della figura 4 che seguono. La prima è
+Un arco doppio annuncia la presenza di una nota catena di fast food. Sotto di esso vediamo una foto notturna di una saltatrice sul trampolino, che quasi riproduce una delle parabole dell'arco doppio. Accanto ad essa, nella parte superiore, c'è una fontana che "erutta parabole", le quali vengono riprodotte anche dall'eruzione di un vulcano, visibile nella foto sottostante. Queste parabole possono essere ottenute a fini didattici in fotografie stroboscopiche* (vedete la foto della figura 5) che rappresentano il noto fenomeno del lancio dei proiettili. L'ultima foto della figura 5 rappresenta uno dei lati della parabola, ottenuto dal lancio orizzontale di una palla bianca in un campo gravitazionale (g = 10 $m/s^2$), con velocità iniziale di 2,0 m/s e da un'altezza di 5,0 m dal suolo. 4
 
-Fig. 4
-Il movimento della palla può essere rappresentato matematicamente da
-Funzione parabola y = 5,0 - 1,25 $x^2$, con y e x in metri. Si chiede:
-(a) Qual è la distanza più breve tra il punto di partenza e il punto di fine della
-- Tragittoria?
-L'ultimo ritratto di figura 5 si libera, contemporaneamente con la
-una palla bianca, una palla grigio in caduta libera. Si noti che le
-le coordinate verticali (y) delle due palle sono identiche, a ciascuna
-istantaneamente, e la funzione in y della palla in caduta libera, rispetto al
-tempo, è y = 5,0 - 5 $t^2$. Secondo questa equazione:
-(b) Quanto tempo ci vorrà per raggiungere il suolo?
-Nella fotografia strofoscopica abbiamo solo una palla fotografata
-In altre parole, le fotografie strobiche sono quelle che
-film o ccd (occupa il posto del film della macchina digitale) sono esposti
-in un tempo superiore al normale e l'oggetto di studio è illuminato
-A volte si ottiene una foto in cui sembrano esistere molteplici
-- Ma che cazzo!
+Fig. 4 Il moto della palla può essere rappresentato matematicamente dalla funzione parabolica y = 5,0 - 1,25 $x^2$, con y e x in metri. Si chiede:
+(a) Qual sarà la distanza minima tra il punto iniziale e il punto finale della
+traiettoria? Ancora nell'ultima fotografia della figura 5, simultaneamente alla palla bianca, viene rilasciata una palla grigia in caduta libera. Si osservi che le coordinate verticali (y) delle due palle sono identiche, in ogni istante, e la funzione in y della palla in caduta libera, in funzione del tempo, è y = 5,0 - 5 $t^2$. Secondo questa equazione:
+(b) Quanto tempo ci vorrà perché la palla grigia tocchi terra?
+* Nella fotografia stroboscopica, abbiamo solo una palla fotografata.
+Più volte, vale a dire che le fotografie stroboscopiche sono quelle in cui la pellicola o il CCD (che prende il posto della pellicola della macchina digitale) vengono esposti per un tempo superiore al solito e l'oggetto di studio viene illuminato alcune volte, con il risultato di una foto in cui sembrano esserci più palle.
 
 Fig. 5
 
-04 Per completare la questione precedente, figura 6
-sopra una sequenza di quattro illustrazioni. In ultima analisi, osservate la
-La foto di cui all'articolo 1 è simile alle foto della domanda precedente, dove i punti di una
-La parallato completa è ottenuta dal lancio, nella direzione verticale, di
-un oggetto da un camion in movimento reticolo uniforme
-(MRU) Questa MRU è rappresentata dalla sequenza uniforme di
-puntate orizzontali.
-5
-1
-2
-3
-4
+04 Per completare la questione precedente, nella figura 6 sopra viene presentata una sequenza di quattro illustrazioni. Nell'ultima, si osservi la somiglianza con le foto della questione precedente, in cui i punti di una parabola completa si ottengono dal lancio, in direzione verticale, di un oggetto da un camion in moto rettilineo uniforme (MRU). Questo MRU è rappresentato dalla sequenza uniforme di puntini orizzontali. 5 1 2 3 4
 
 Fig. 6
 a) Se la funzione che rappresenta l'evoluzione temporale del camion è
-x = 2,0 t, qual è la velocità del camion?
-Come nella prima domanda, l'unica forza che agisce è quella della gravità.
-il cui accelerazione è approssimativa a g = 10 $m/s^2$. Descrizione completa
-di ascesa e di caduta, in coordinata verticale, dell'oggetto lanciato dal
-il camion in funzione del tempo, è y = 10t $-5t^2$, e la coordinata
-Horizontalmente abbiamo il MRU (x = 2.0 t). Con queste informazioni:
-b) Calcola il modulo di velocità iniziale verticale, rappresentato in
-Il primo quadro della sequenza illustrativa.
-Combinando i due movimenti (orizzontale e verticale):
-(c) Qual è l'equazione della tragittoria parabola (y) in termini di x?
-d) Qual è la massima altezza raggiunta dall'oggetto?
+x = 2,0 t; qual è la velocità del camion? Come nel problema precedente, l'unica forza agente è quella di gravità, la cui accelerazione è approssimata a g = 10 $m/s^2$. La descrizione completa della salita e della discesa, nella coordinata verticale, dell'oggetto lanciato dal camion in funzione del tempo, è y = 10t $-5t^2$, e nella coordinata orizzontale abbiamo il MRU (x = 2,0 t). Con queste informazioni:
+(b) Calcoli il modulo della velocità iniziale verticale, rappresentato nel
+Prima tavola della sequenza di illustrazioni. Combinando i due movimenti (orizzontale e verticale):
+(c) Qual è l'equazione della traiettoria parabolica (y) in funzione di x?
+d) Quale sarà l'altezza massima raggiunta dall'oggetto?
 
-05. Il mortero pirotecnico è un fuoco artigianale che, lanciato
-Verticalmente, esplode a 200 metri di altezza. Supponiamo che tu, situato a
-una certa distanza dal lancio di un mortero, ha misurato il tempo di 3 secondi tra
-il fulmine e il suono dell'esplosione corrispondente.
-La velocità della luce è estremamente alta (300.000 km/s) in modo che,
-In pratica, il lampo del mortero arriva immediatamente ai
-i nostri occhi. D'altra parte, la velocità del suono nell'aria è molto inferiore e
-Per quanto riguarda i sensi, è pari a 340 metri al secondo.
-a) Determina la distanza percorsa dal suono dal punto di esplosione fino a
-- E' lei.
-b) Determina la distanza tra il punto di lancio del mortero e la
-posizione in cui hai sentito l'esplosione.
+05. Il mortaio pirotecnico è un fuoco d'artificio che, lanciato
+Verticalmente, esplode a un'altezza di 200 m. Supponi di trovarti a una certa distanza dal lancio di un mortaio e di aver misurato un intervallo di 3 s tra il lampo e il suono dell'esplosione corrispondente. La velocità della luce è estremamente elevata (300.000 km/s), cosicché, a tutti gli effetti pratici, il lampo del mortaio giunge istantaneamente ai nostri occhi. D'altro canto, la velocità del suono nell'aria è molto inferiore e percepibile dai nostri sensi: è pari a 340 m/s.
+a) Determina la distanza percorsa dal suono dal punto dell'esplosione fino a
+tu.
+b) Determinare la distanza tra il punto di lancio del mortaio e la
+Posizione in cui hai sentito l'esplosione.
 
-Fig. 7
-6
-06. Un eclissi solare si verifica quando la luna si trova tra il sole e la terra
-Proiettando la sua ombra sulla superficie del nostro pianeta. Gli astronomi
-Calcolare con grande precisione, tra le altre dimensioni, il tempo di durata
-dell'eclissi in una città.
+Fig. 7 6 06. Un'eclissi solare si verifica quando la Luna si interpone tra il Sole e la Terra, proiettando la propria ombra sulla superficie del nostro pianeta. Gli astronomi calcolano con grande precisione, tra le altre grandezze, la durata dell'eclissi in una determinata città.
 
-Sol
-LUNE
-Terra
-Eclipse
+SOLE LUNA TERRA ECLISSE
 
 Fig. 8
 
-Possiamo avere un'idea approssimativa di come si fa questo calcolo,
-Soluzione del seguente problema (Figura 9):
-Il sole, incontrandosi con il pino, produce un fascio di luce parallelo e
-perpendicolare al suolo. Tra il sole e una strada piana e reticolare vola un
-aereo di 80 m di lunghezza con velocità di 540 km/h in relazione
-- Al suolo. L'ombra prodotta dall'aereo raggiunge un determinato punto di vista
-In un istante, una motociclista che si muove nella stessa direzione e con
-velocità di 180 km/h. Per quanto tempo la ombra rimane
-sulla moto? Nota: una delle proprietà della luce parallela in
-l'incidenza normale è quella di formare un'ombra della stessa dimensione dell'oggetto.
+Possiamo avere un'idea approssimativa di come venga effettuato questo calcolo risolvendo il seguente problema (figura 9): il Sole, quando è allo zenit, produce un fascio di luce parallelo e perpendicolare al suolo. Tra il Sole e una strada piana e rettilinea vola un aereo lungo 80 m con una velocità di 540 km/h rispetto al suolo. L'ombra prodotta dall'aereo raggiunge, in un determinato istante, una motocicletta che si muove nello stesso verso e con una velocità di 180 km/h. Per quanto tempo l'ombra rimane sulla moto? Osservazione: una delle proprietà della luce parallela in incidenza normale è quella di formare un'ombra delle stesse dimensioni dell'oggetto.
 
 Fig. 9
 
-07. Vedi la figura 10 spark di un phospho di feste giunine,
-di solito denominato "piogge d'argento". La temperatura della sua fiamma
-può raggiungere valori superiori a 2000 oC ma, quando raggiunge la pelle
-E' un'umanità, si sente solo un po' sbalordita. Così, alta
-la temperatura non significa necessariamente un'elevata quantità di calore. De
-Infatti, la variazione di calore $(\Delta Q$) è correlata alla variazione di
-Temperatura $(\Delta T$) attraverso la massa (m) e una quantità chiamata
-calore specifico (c), risultante nella formula.
-T
-mc
-Q
-$\Delta$
-=
-$\Delta$
+07. Si osservino, nella figura 10, le scintille di un "fiammifero per le feste di San Giovanni",
+Solitamente denominato piogge d'argento. La temperatura della sua fiamma può raggiungere valori superiori a 2000 °C, ma quando essa raggiunge la pelle umana si avverte solo una leggera “pizzicata”. Pertanto, una temperatura elevata non significa necessariamente una quantità di calore elevata. Infatti, la variazione di calore $(\Delta Q$) è legata alla variazione di temperatura $(\Delta T$) tramite la massa (m) e una grandezza chiamata calore specifico (c), dando luogo alla formula. T mc Q $\Delta$ = $\Delta$
 
-Fig. 10
-7
-Considerate (figura 11) un grafico della temperatura T in funzione della
-quantità di calore aggiunto Q, per l'acqua e il suolo,
-Calori
-specifici
-c
-sono
-)
-(
-18
-,4
-C
-g
-J
-$^{\circ}$
+Fig. 10 7 Consideriamo (figura 11) un grafico della temperatura T in funzione della quantità di calore aggiunto Q, per il caso dell'acqua e del suolo, i cui calori specifici c sono ) ( 18 ,4 C g J $^{\circ}$
 
-e
-)
-(
-80
-,0
-C
-g
-J
-$^{\circ}$
-,
-rispettivamente. Il grafico rileva che, per aumentare da 1 oC a
-temperatura di una quantità di acqua o di suolo pari a 1,0 g, è
-La potenza di 4,18 J o 0,80 J, rispettivamente, è necessaria. Considerando che
-Questo grafico:
-(a) Determina il coefficiente angolare della rete relativa all'acqua e della rete
-per quanto riguarda il suolo.
+e ) ( 80 ,0 C g J $^{\circ}$ , rispettivamente. Dal grafico si nota che, per aumentare di 1 °C la temperatura di una quantità d'acqua o di suolo pari a 1,0 g, è necessaria un'energia di 4,18 J o di 0,80 J, rispettivamente. Considerando questo grafico:
+(a) Determina il coefficiente angolare della retta relativa all'acqua e della retta
+Riferito al suolo.
 
-1,0
-2,0
-3,0
-4,0
-Temperatura
-Quantiità di calore (energia)
-Q(J)
-4,18
-T (oC)
-1,0
-0,8
-1,0
-2,0
-3,0
-4,0
-Temperatura
-Quantiità di calore (energia)
-Q(J)
-4,18
-T (oC)
-1,0
-0,8
+1,0 2,0 3,0 4,0 Temperatura Quantità di calore (energia) Q(J) 4,18 T (°C) 1,0 0,8 1,0 2,0 3,0 4,0 Temperatura Quantità di calore (energia) Q(J) 4,18 T (°C) 1,0 0,8
 
 Fig.11
 
-b) Se aggiungiamo la quantità di calore di 1,0 J,
-quantità di acqua e di suolo, quale sarà la differenza di temperatura
-tra i due materiali?
-(c) Supponendo che 1,0 mg (milligrammi) di materiale 
-specifico pari a 0,20 J/goC, subisce una variazione di temperatura pari a
-2000 oC, calcola la variazione della quantità di calore.
+b) Aggiungendo una quantità di calore di 1,0 J a uno stesso
+Quantità m di acqua e di suolo: quale sarà la differenza di temperatura tra i due materiali?
+(c) Supponendo che 1,0 mg (milligrammo) del materiale “chuveirinho”, di calore
+Specifico pari a 0,20 J/goC, subisce una variazione di temperatura pari a 2000 °C; calcolare la variazione della quantità di calore.
 
-08. L'illustrazione di cui alla figura 12 mostra il sistema solare che descrive
-la matematica è stata realizzata da Isaac Newton. Ha suggerito una legge di attrazione
-La forza di un'azione di un'azione di forza è direttamente proporzionale al prodotto delle
-mass e inversamente proporzionale al quadrato della distanza tra di loro.
+08. L'illustrazione della figura 12 mostra il sistema solare la cui descrizione
+La matematica fu sviluppata da Isaac Newton. Egli propose una legge di attrazione tra i corpi, secondo cui tale forza è direttamente proporzionale al prodotto delle masse e inversamente proporzionale al quadrato della distanza tra i corpi.
 
-Fig. 12
+Fig.12
 
-L'immagine di questa figura 13 mostra la Terra, di massa M, attraendo un oggetto
-di massa m. L'espressione matematica che traduce questo atteggiamento è
-data da
-2
-r
-GMm
-F =
-, dove G è la cosiddetta costante di gravità
-universale. Se l'oggetto è sulla superficie terrestre, e M e
-sono,
-rispettivamente la massa e il raggio della Terra, il termine
-Tr
-2
-Tr
-GM è scritto come
-8
-g e quindi la nota espressione della forza di peso degli oggetti sulla Terra
-sarà
-.
-mg
-Fp =
+Nell'illustrazione della figura 13 si ha la Terra, di massa M, che attrae un qualsiasi oggetto di massa m. L'espressione matematica che traduce questa attrazione è data da F = 2 r GMm, dove G è la cosiddetta costante di gravitazione universale. Se l'oggetto si trova sulla superficie della Terra, e M e Tr sono rispettivamente la massa e il raggio della Terra, il termine Tr 2 Tr GM si scrive come 8 g e così la ben nota espressione della forza peso degli oggetti sulla Terra sarà Fp = mg.
 
 Fig. 13
 
-a) Calcola il valore dell'accelerazione della gravità, g, sulla Terra. Per effetto
-di questo e dei seguenti calcoli, considerate i seguenti valori approssimativi
-per la massa e il raggio medio della Terra:
-kg
-M
-24
-10
-$6\times$
-=
- ,
-m
-r
-.
-Considera inoltre che
-.
-T
-6
-10
-$6\times$
-=
-)
-/(
-10
-6
-2
-3
-11
-s
-kg
-m
-G
-$-$
-$\times$
-=
-b) Se un oggetto di peso terrestre di 10 N è portato sulla Luna, su Marte e
-Saturno, che peso avrà in queste stelle? I valori approssimativi del
-il raggio e la massa di queste stelle rispetto al massa e alla massa della Terra,
-sono indicati nella tabella seguente.
+a) Calcoli il valore dell'accelerazione di gravità, g, sulla Terra. A tal fine
+Dai due calcoli seguenti, si considerino i seguenti valori approssimati per la massa e il raggio medio della Terra: M = 24×10$6\times$ kg, r = $6\times$ m. Si consideri inoltre che G = 6,11×10$-$ m³/(kg·s²)$\times$.
+b) Se un oggetto il cui peso sulla Terra è di 10 N viene portato sulla Luna, su Marte e
+Saturno, che peso presenterà su questi corpi celesti? I valori approssimativi del raggio e della massa di questi corpi celesti, rispetto alla massa e al raggio della Terra, sono indicati nella tabella sottostante.
 
-Terra
-Luna
-Marte
-Saturno
-massa
-1
-0,012
-0,1
-95
-- Maledizione
-1
-0,27
-0,5
-9,5
+Terra Luna Marte Saturno massa 1 0,012 0,1 95 raggio 1 0,27 0,5 9,5
 
 **Topic:** [[Newtonian Mechanics]], [[Gravitation]], [[Thermodynamics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
@@ -924,4 +652,3 @@ Earth Moon Mars Saturn mass 1 0.012 0.1 95 radius 1 0.27 0.5 9.5
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Projectile (object)|Projectile]], [[Ball (object)|Ball]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1IyHtZRF29kNPA-SA6iIwGdblJlPcDBRi/view)
-

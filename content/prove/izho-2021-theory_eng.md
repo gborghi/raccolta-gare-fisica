@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="IZhO 2021 — Quesito 1" data-tags="kg/prova,paese/Kazakhstan,comp/IZhO,cluster/Oscillations &amp; Waves,topic/oscillations-waves,topic/fluid-mechanics,topic/circuits"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="IZhO 2021 — Quesito 1" data-tags="kg/prova,paese/Kazakhstan,comp/IZhO,cluster/Oscillations &amp; Waves,topic/oscillations-waves,topic/fluid-mechanics,topic/circuits,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -50,7 +50,7 @@ The electrical circuit shown schematically in the figure consists of three capac
 
 **Problema 1 (10,0 punti)**
 
-*Prova teorica – 8 gennaio 2021 (XVII IZhO).*
+*Gara teorica — 8 gennaio 2021 (XVII IZhO).*
 
 Questo problema è composto da tre parti indipendenti.
 
@@ -58,17 +58,21 @@ Questo problema è composto da tre parti indipendenti.
 
 ![[IZhO-2021-Theory_eng_p1_f1.png]]
 
-Acqua con una densità di massa di $\rho = 1{,}00\ g/sm^3$ viene versata in un tubo verticale a forma di “U” la cui sezione trasversale costante è $s = 8{,}00\ sm^2$, in modo che la lunghezza totale dell’acqua in entrambe le braccia del tubo sia $l = 50{,}0\ sm$. Due pistoni vengono posizionati in una delle braccia del tubo, separati da una molla la cui rigidezza è $k = 1{,}00\ N/m$. I pistoni sono ermetici e possono scorrere lungo il tubo senza attrito. Nel momento iniziale, un peso di massa $m = 10{,}0\ g$ viene posto sul pistone superiore. Determinare le possibili frequenze delle piccole vibrazioni armoniche del sistema in prossimità di una nuova posizione di equilibrio. La massa dei pistoni e della molla può essere trascurata; l’accelerazione di gravità è pari a $g = 9{,}80\ m/s^2$. Si consideri l’acqua come un liquido ideale incompressibile.
+Acqua di densità di massa $\rho = 1.00\ g/sm^3$ viene versata in un tubo verticale a forma di $U$, con sezione trasversale costante e piccola $s = 8.00\ sm^2$, in modo che la lunghezza totale dell'acqua in entrambe le branche sia $l = 50.0\ sm$. Due pistoni vengono inseriti in una delle branche del tubo, con una molla di rigidità $k = 1.00\ N/m$ interposta tra di essi. I pistoni sono impermeabili all'acqua e possono scorrere lungo il tubo senza attrito. All'istante iniziale, su il pistone superiore viene collocato un peso di massa $m = 10.0\ g$. Determinare le possibili frequenze delle piccole vibrazioni armoniche del sistema in prossimità di una nuova posizione di equilibrio. Si può trascurare la massa dei pistoni e quella della molla; l'accelerazione di gravità è pari a $g = 9.80\ m/s^2$. Si consideri l'acqua come un liquido ideale incomprimibile.
 
 ### Problema 1.2 (3,0 punti)
 
-Alcuni insetti, come i gerridi, sono in grado di muoversi liberamente sulla superficie dell’acqua perché le loro zampe sono fittamente ricoperte di peli non bagnabili. Per comprendere il motivo di questo fenomeno, consideriamo il seguente modello. Una lastra quadrata con lato $a = 10{,}0\ sm$ e spessore $h = 2{,}00\ mm$ viene posizionata con cura sulla superficie dell’acqua. La densità del materiale della lastra è $\rho = 1{,}10\ g/sm^3$, quella dell’acqua è $\rho_0 = 1{,}00\ g/sm^3$, e la tensione superficiale è $\sigma = 7{,}30\cdot10^{-2}\ N/m$. Determinare la massa massima $m$ di un pesetto che può essere posto sulla lastra senza che questa affondi. Si assuma che il peso non deformi la lastra e che l’accelerazione di caduta libera sia $g = 9{,}80\ m/s^2$.
+Alcuni insetti, come i gerridi, sono in grado di muoversi liberamente sulla superficie dell'acqua, poiché le loro zampe sono densamente ricoperte di peli non bagnabili. Per capire perché ciò sia possibile, si consideri il seguente problema modello. Una piastra quadrata con lato $a = 10.0\ sm$ e spessore $h = 2.00\ mm$ viene posata con cura sulla superficie dell'acqua. La densità del materiale della piastra è pari a $\rho = 1.10\ g/sm^3$, la densità dell'acqua è $\rho_0 = 1.00\ g/sm^3$ e la sua tensione superficiale è $\sigma = 7.30\cdot10^{-2}\ N/m$. Determinare la massa massima $m$ di un peso che si può collocare sulla piastra affinché questa non affondi comunque. Si assuma che il peso non deformi la piastra e che l'accelerazione di gravità sia $g = 9.80\ m/s^2$.
 
 ### Problema 1.3 (3,0 punti)
 
 ![[IZhO-2021-Theory_eng_p1_f2.png]]
 
-Il circuito elettrico mostrato schematicamente nella figura è composto da tre condensatori con capacità rispettivamente $C_1$, $C_2$ e $C_3$, da un induttore di induttanza $L$ e da una sorgente di tensione costante $U_0$. Nel momento iniziale, i condensatori non sono caricati e la corrente nell’induttore è zero. L’interruttore $K$ viene chiuso. Determinare la corrente massima $I_{max}$ che attraversa l’induttore e la tensione minima $U_{min}$ ai capi del condensatore $C_2$. Si assuma che la resistenza dei cavi di connessione sia piuttosto piccola.
+Il circuito elettrico mostrato schematicamente nella figura è costituito da tre condensatori con capacità $C_1$, $C_2$ e $C_3$, da una bobina di induttanza $L$ e da una sorgente di tensione costante $U_0$. All'istante iniziale, i condensatori non sono carichi e la corrente nella bobina è nulla. L'interruttore $K$ è in cortocircuito. Determinare la corrente massima $I_{max}$ che scorre nella bobina e determinare la tensione minima $U_{min}$ ai capi del condensatore $C_2$. Si assuma che la resistenza dei fili di collegamento sia piuttosto piccola.
+
+**Topic:** [[Oscillations & Waves]], [[Fluid Mechanics]], [[Circuits]]
+**Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 
 
 
@@ -135,9 +139,9 @@ Determine constants $\beta_1$, $\beta_2$ and $\beta_3$. Calculate the numerical 
 
 **Problema 2. Termodinamica del plasma monocomponente (10,0 punti)**
 
-Il plasma, considerato il quarto stato della materia, è un gas ionizzato che contiene elettroni, ioni e particelle neutre. In un plasma, le concentrazioni di particelle e le temperature variano su un intervallo molto ampio, quindi una grande varietà di effetti fisici può svolgere un ruolo essenziale. Pertanto, al momento sono stati sviluppati molti modelli del plasma, e questo problema riguarda uno di essi, chiamato modello di plasma monocomponente. In particolare, consideriamo un plasma completamente ionizzato privo di particelle neutre, costituito da nuclei di deuterio carichi positivamente che si muovono su uno sfondo neutralizzante uniformemente carico formato dagli elettroni. Questo modello rappresenta un’ottima approssimazione per i plasmi ad altissima pressione presenti al centro delle nane bianche e dei pianeti giganti come Giove. Siano la carica e la massa dei nuclei di deuterio rispettivamente $e = 1{,}602\cdot10^{-19}\ Cl$ e $m = 3{,}44\cdot10^{-24}\ g$, e sia la loro concentrazione $n = 1{,}62\cdot10^{27}\ sm^{-3}$ a una temperatura di $T = 1{,}76\cdot10^{4}\ K$. In queste condizioni, un ruolo essenziale è svolto dall’interazione tra i nuclei di deuterio, i quali si trovano nei punti di una rete cubica la cui proiezione bidimensionale è mostrata nella Figura 2.1. Poiché il plasma deve mantenere la sua neutralità, ogni cella cubica contenente un nucleo al suo centro è neutra e viene definita “cella unitaria”. Il campo generato da ciascuna cella cubica è piuttosto complesso; pertanto, formalmente il sistema viene ridotto a celle sferiche, la cui proiezione bidimensionale è rappresentata nella Figura 2.2. La motivazione di tale sostituzione non è ovvia e dipende dal tipo di problemi che si stanno studiando.
+Il plasma, considerato il quarto stato della materia, è un gas ionizzato che contiene elettroni, ioni e particelle neutre. In un plasma, le concentrazioni delle particelle e le temperature variano entro un intervallo molto ampio, cosicché una grande varietà di effetti fisici può svolgere un ruolo essenziale. Pertanto, al momento sono stati sviluppati moltissimi modelli del plasma, e questo problema riguarda uno di essi, denominato modello del plasma a una componente. Nello specifico, consideriamo un plasma completamente ionizzato in cui non sono presenti particelle neutre; tale plasma è costituito da nuclei di deuterio carichi positivamente, i quali si muovono rispetto a un fondo uniformemente carico e neutralizzante formato da elettroni. Questo modello rappresenta un'ottima approssimazione per i plasmi a pressione ultraelevata che si trovano al centro delle nane bianche e dei pianeti giganti come Giove. Siano $e = 1.602\cdot10^{-19}\ Cl$ e $m = 3.44\cdot10^{-24}\ g$ rispettivamente la carica e la massa dei nuclei di deuterio, e sia $n = 1{,}62\cdot10^{27}\ sm^{-3}$ la loro concentrazione a temperatura $T = 1.76\cdot10^{4}\ K$. In queste condizioni, svolge un ruolo essenziale l'interazione tra i nuclei di deuterio, i quali sono disposti nei siti di un reticolo cubico la cui proiezione bidimensionale è mostrata nella Figura 2.1. Il plasma deve conservare la propria neutralità; pertanto, ogni cubo con un nucleo collocato al centro è neutro ed è detto cella unitaria. Il campo prodotto da ciascuna cella cubica è piuttosto complicato; invece, formalmente il sistema viene ridotto a celle sferiche, la cui proiezione bidimensionale è rappresentata nella Figura 2.2. La giustificazione di tale sostituzione non è ovvia e dipende dal tipo di problemi in esame.
 
-Nei calcoli numerici, si considerino i seguenti valori noti: la costante di Boltzmann $k_B = 1{,}38\cdot10^{-23}\ J/K$, la permittività del vuoto $\varepsilon_0 = 8{,}85\cdot10^{-12}\ F/m$.
+Nei calcoli numerici, si considerino i seguenti dati noti: la costante di Boltzmann $k_B = 1.38\cdot10^{-23}\ J/K$, la permittività del vuoto $\varepsilon_0 = 8{,}85\cdot10^{-12}\ F/m$.
 
 ![[IZhO-2021-Theory_eng_p2_f3.png]]
 
@@ -145,45 +149,49 @@ Nei calcoli numerici, si considerino i seguenti valori noti: la costante di Bolt
 
 ![[IZhO-2021-Theory_eng_p2_f4.png]]
 
-*Figura 2.2. Proiezione bidimensionale di un modello di plasma monocomponente con celle sferiche.*
+*Figura 2.2. Proiezione bidimensionale di un modello di plasma a un componente con celle sferiche.*
 
-**2.1** Calcolare la minima distanza $a$ tra nuclei adiacenti.
+**2.1** Calcola la distanza minima $a$ tra nuclei vicini.
 
-**2.2** Dimostrare che l’energia di interazione tra i nuclei svolge un ruolo significativo nelle condizioni date. A tal fine, stimare il rapporto $\Gamma$ tra l’energia di interazione dei nuclei adiacenti e la loro energia termica. Ignorare la presenza di uno sfondo neutralizzante.
+**2.2** Dimostrare che l'energia di interazione tra i nuclei svolge un ruolo significativo nelle condizioni date. A tal fine, stimare il rapporto $\Gamma$ tra l'energia di interazione dei nuclei vicini e la loro energia termica. Trascurare la presenza di un fondo neutralizzante.
 
-**2.3** Calcolare la densità di carica volumetrica $\rho$ di una cella sferica in un modello di plasma monocomponente.
+**2.3** Calcolare la densità di carica volumetrica $\rho$ di una cella sferica in un modello di plasma a componente singola.
 
-**2.4** Calcolare la differenza di potenziale tra due punti di una cella sferica situati a distanze rispettivamente $a/2$ e $a/4$.
+**2.4** Calcolare la differenza di potenziale tra due punti di una cella sferica situati a distanze $a/2$ e $a/4$ rispettivamente.
 
-**2.5** Calcolare la frequenza delle piccole oscillazioni $\omega_p$ di un nucleo in prossimità della posizione di equilibrio all’interno di una cella sferica.
+**2.5** Calcolare la frequenza delle piccole oscillazioni $\omega_p$ di un nucleo in prossimità della posizione di equilibrio all'interno di una cella sferica.
 
-**2.6** Alla temperatura di plasma data, stimare l’ampiezza quadratica media $A$ delle oscillazioni dei nuclei vicino alla loro posizione di equilibrio.
+**2.6** Alla temperatura del plasma data, stimare l'ampiezza quadratica media $A$ delle oscillazioni dei nuclei in prossimità della loro posizione di equilibrio.
 
-**2.7** L’energia interna $U$ di un plasma monocomponente, contenente $N$ celle sferiche nel volume $V$, ha la seguente forma:
+**2.7** L'energia interna $U$ di un plasma monocomponente, contenente $N$ celle sferiche nel volume $V$, ha la forma
 
 $$U = \alpha_1 N + \alpha_2\frac{N^{4/3}}{V^{1/3}}.$$
 
 Determinare le costanti $\alpha_1$ e $\alpha_2$.
 
-Lo stato di plasma della materia è un promettente corpo di lavoro per la fusione nucleare controllata. Il problema principale nella realizzazione della fusione nucleare è superare la cosiddetta barriera di Coulomb, cioè la repulsione coulombiana tra i nuclei carichi positivamente. Si noti che la presenza dello sfondo neutralizzante dei nuclei porta a un abbassamento della barriera di Coulomb, poiché la forza repulsiva tra i nuclei diminuisce. Si consideri il processo di fusione di due celle, che avviene come segue. Due celle si fondono in un’unica cella sferica con la stessa densità volumica dello sfondo neutralizzante, e al suo centro compare un nuovo nucleo, formato dalla fusione dei due nuclei iniziali.
+Lo stato plasmatico della materia è un mezzo di lavoro promettente per la fusione nucleare controllata. Il problema principale nell'attuazione della fusione nucleare è superare la cosiddetta barriera di Coulomb, che rappresenta la repulsione coulombiana tra nuclei carichi positivamente. Si noti che la presenza del fondo neutrizzante costituito dai nuclei comporta una riduzione della barriera di Coulomb, poiché la forza repulsiva tra i nuclei diminuisce. Si consideri il processo di fusione di due celle, che avviene nel modo seguente: due celle si fondono in un'unica cella sferica avente la stessa densità volumica del fondo neutrizzante, e al suo centro compare un nuovo nucleo, formato dalla fusione dei due nuclei iniziali.
 
-**2.8** Calcolare l’abbassamento della barriera di Coulomb per la fusione di due celle di nuclei di deuterio nelle condizioni date.
+**2.8** Calcolare la riduzione della barriera di Coulomb per la fusione di due celle di nuclei di deuterio in condizioni specificate.
 
 ![[IZhO-2021-Theory_eng_p3_f5.png]]
 
-L’espressione per l’energia interna di un plasma monocomponente nel modello vell riportata sopra al punto 2.7, è interessante poiché dipende esplicitamente dal volume, caratteristica dei sistemi non ideali. Supponiamo che uno stato termodinamico del sistema, la cui composizione rimane invariata, venga rappresentato da un punto nel diagramma pressione ($P$) – volume ($V$). In questo diagramma consideriamo un processo costituito da due isoterme $AB$ e $CD$, nonché da due adiabate $BC$ e $AD$. I cambiamenti di volume, temperatura e pressione in questo processo possono essere considerati così piccoli da rendere il quadrilatero $ABCD$ approssimativamente un parallelogrammo.
+L'espressione per l'energia interna di un plasma monocomponente nel modello vell, riportata in 2.7 sopra, è interessante in quanto dipende esplicitamente dal volume, il che è tipico dei sistemi non ideali. Si consideri uno stato termodinamico del sistema, la cui composizione rimane invariata, rappresentato da un punto nel diagramma pressione ($P$)–volume ($V$). In questo diagramma si consideri un processo costituito da due isoterme $AB$ e $CD$, nonché da due adiabatiche $BC$ e $AD$. Le variazioni di volume, temperatura e pressione in questo processo possono essere considerate così piccole che il quadrilatero $ABCD$ può essere assunto come un parallelogramma.
 
-**2.9** Utilizzando il ciclo descritto sopra, esprimere la derivata $(\partial U/\partial V)_T$ dell’energia interna rispetto al volume a temperatura costante, in termini della derivata $(\partial P/\partial T)_V$ della pressione rispetto alla temperatura a volume costante, nonché della temperatura $T$ e della pressione $P$ del sistema.
+**2.9** Utilizzando il ciclo sopra indicato, esprimi la derivata $(\partial U/\partial V)_T$ dell'energia interna rispetto al volume a temperatura fissa in termini della derivata $(\partial P/\partial T)_V$ della pressione rispetto alla temperatura a volume fisso, nonché della temperatura $T$ e della pressione $P$ del sistema.
 
-**2.10** La pressione $P$ di un plasma monocomponente, contenente $N$ celle sferiche in un volume $V$, ha la seguente forma:
+**2.10** La pressione $P$ di un plasma monocomponente, contenente $N$ celle sferiche nel volume $V$, ha la forma
 
 $$P = \beta_1\frac{N}{V} + \beta_2\left(\frac{N}{V}\right)^{\beta_3}.$$
 
-Determinare le costanti $\beta_1$, $\beta_2$ e $\beta_3$. Calcolare il valore numerico della pressione per i parametri del plasma indicati nella formulazione del problema.
+Determinare le costanti $\beta_1$, $\beta_2$ e $\beta_3$. Calcolare il valore numerico della pressione per i parametri del plasma indicati nell'enunciato del problema.
+
+**Topic:** [[Thermodynamics]], [[Electrostatics]]
+**Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Coulomb's Law (metodo)|Coulomb's Law]], [[Statistical Averaging (metodo)|Statistical Averaging]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="IZhO 2021 — Quesito 3" data-tags="kg/prova,paese/Kazakhstan,comp/IZhO,cluster/Oscillations &amp; Waves,topic/oscillations-waves,topic/wave-optics"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="IZhO 2021 — Quesito 3" data-tags="kg/prova,paese/Kazakhstan,comp/IZhO,cluster/Oscillations &amp; Waves,topic/oscillations-waves,topic/wave-optics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -288,94 +296,96 @@ To avoid the appearance of "extra" pulses at the information transmission proces
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Problema 3. Guida d’onda ottica (10,0 punti)**
+**Problema 3. Guida d'onda ottica (10,0 punti)**
 
-Attualmente, diverse guide d’onda vengono ampiamente utilizzate per trasmettere energia e informazioni. La propagazione delle onde elettromagnetiche all’interno di queste guide differisce in modo significativo rispetto alla loro propagazione nello spazio libero; in questo problema vi viene chiesto di descrivere il comportamento della propagazione delle onde elettromagnetiche nella guida d’onda planare più semplice.
+Attualmente, vari guide d'onda sono ampiamente utilizzate per trasmettere energia e informazioni. La propagazione delle onde elettromagnetiche all'interno delle guide d'onda differisce in modo significativo dalla propagazione delle onde nello spazio libero; in questo problema, ti si chiede di descrivere la propagazione delle onde elettromagnetiche nella guida d'onda piana più semplice.
 
 ### Descrizione delle onde
 
-Un’onda elettromagnetica monocromatica piana che si propaga lungo l’asse $Ox$ è descritta dalla seguente formula:
+Una onda elettromagnetica monocromatica piana che si propaga lungo l'asse $Ox$ è descritta dalla formula
 
 $$\vec{E}(t,x) = \vec{E}_0\cos(\omega t - kx + \varphi). \qquad (1)$$
 
-Qui $\vec{E}$ e $\vec{E}_0$ indicano rispettivamente l’intensità del campo elettrico dell’onda e la sua ampiezza; il modulo di $k$ viene chiamata numero d’onda, $\omega$ indica la frequenza circolare dell’onda, $\varphi$ rappresenta la fase iniziale, mentre l’espressione contenuta nel coseno è definita fase dell’onda.
+Qui $\vec{E}, \vec{E}_0$ denotano rispettivamente l'intensità del campo elettrico dell'onda e la sua ampiezza; il modulo di $k$ è chiamato numero d'onda; $\omega$ si riferisce alla frequenza d'onda circolare; $\varphi$ indica la fase iniziale; l'espressione all'interno del coseno è chiamata fase d'onda.
 
-**3.1** Esprimere il numero d’onda $k$ in funzione della lunghezza d’onda $\lambda$ e il periodo di oscillazione $T$ in funzione della frequenza angolare $\omega$.
+**3.1** Esprimi il numero d'onda $k$ in funzione della lunghezza d'onda $\lambda$ e il periodo di oscillazione $T$ in funzione della frequenza angolare $\omega$.
 
-**3.2** Esprimere la velocità di propagazione dell’onda $c$ in termini di $k$ e $\omega$.
+**3.2** Esprimi la velocità $c$ di propagazione dell'onda in funzione di $k$ e $\omega$.
 
-In un caso più generale, un’onda piana monocromatica è descritta dalla funzione:
+Nel caso più generale, un'onda piana monocromatica è descritta dalla funzione
 
 $$\vec{E}(t,\vec{r}) = \vec{E}_0\cos(\omega t - \vec{k}\cdot\vec{r} + \varphi). \qquad (2)$$
 
 ![[IZhO-2021-Theory_eng_p4_f6.png]]
 
-In questa espressione, $\vec{r}$ rappresenta il raggio vettore di un punto qualsiasi nello spazio, mentre $\vec{k}$ indica il vettore d’onda, il cui modulo è uguale al numero d’onda e che punta nella direzione della propagazione dell’onda.
+In questa espressione, $\vec{r}$ rappresenta il vettore raggio di un punto arbitrario nello spazio, mentre $\vec{k}$ indica il vettore d'onda, avente modulo uguale al numero d'onda e diretto secondo la direzione di propagazione dell'onda.
 
-Si supponga che il vettore d’onda $\vec{k}$ si trovi nel piano $Oxy$ e sia orientato con un angolo $\theta$ rispetto all’asse $Ox$, come mostrato nella figura a destra.
+Si faccia in modo che il vettore d'onda $\vec{k}$ giaccia nel piano $Oxy$ e sia orientato con un angolo $\theta$ rispetto all'asse $Ox$, come mostrato nella figura a destra.
 
-**3.3** Disegnare schematicamente una famiglia di superfici d’onda equidistanti, cioè superfici caratterizzate da uguali fasi d’onda, per un’onda piana descritta dalla funzione (2).
+**3.3** Disegnare in modo schematico una famiglia di superfici d'onda equidistanti, ossia superfici di uguale fase d'onda, per un'onda piana descritta dalla funzione (2).
 
-**3.4** Scrivere esplicitamente l’espressione per l’intensità del campo elettrico dell’onda (2) in funzione delle coordinate $\vec{E}(t,x,y)$.
+**3.4** Scrivere esplicitamente l'espressione per l'intensità del campo elettrico dell'onda (2) in funzione delle coordinate $\vec{E}(t,x,y)$.
 
-Un’onda monocromatica ideale è infinita nello spazio e nel tempo, pertanto non può trasmettere informazioni. Per trasmettere informazioni, è necessario utilizzare impulsi separati (con durata limitata) o variare l’ampiezza dell’onda (modulazione d’onda). In questi casi, l’onda smette di essere monocromatica e può essere rappresentata come una somma (sovrapposizione) di onde monocromatiche.
+Un'onda monocromatica ideale è infinita nel tempo e nello spazio; pertanto, non può trasportare informazioni. Per trasmettere informazioni, è necessario utilizzare oppure impulsi separati (limitati nel tempo), oppure variare l'ampiezza dell'onda (modulazione d'onda). In questi casi, l'onda smette di essere monocromatica e può essere rappresentata come una somma (sovrapposizione) di onde monocromatiche.
 
 ![[IZhO-2021-Theory_eng_p4_f7.png]]
 
-Si consideri un’onda che è la somma di due onde che si propagano lungo l’asse $Ox$: la prima presenta una frequenza angolare $\omega_0$ e un numero d’onda $k_0$; la seconda onda ha una frequenza di $\omega_0 + \Delta\omega$, con $\Delta\omega \ll \omega_0$, e un numero d’onda di $k_0 + \Delta k$, dove $\Delta k \ll k_0$. Si noti che, nel caso generale, il numero d’onda è una funzione della frequenza, ovvero $k(\omega)$. %% Kepler: nel PDF il simbolo tra Δω e ω₀ (e tra Δk e k₀) è un glifo mancante (□); dal contesto è ≪. %%
+Si consideri un'onda che è la somma di due onde che si propagano lungo l'asse $Ox$: la prima ha la frequenza angolare $\omega_0$ e il numero d'onda $k_0$; la frequenza della seconda onda è $\omega_0 + \Delta\omega$, $\Delta\omega \ll \omega_0$, con il numero d'onda $k_0 + \Delta k$, $\Delta k \ll k_0$. Si noti che, nel caso generale, il numero d'onda è una certa funzione della frequenza $k(\omega)$. %% Kepler: nel PDF il simbolo tra Δω e ω₀ (e tra Δk e k₀) è un glifo mancante (□); dal contesto è ≪.
 
-**3.5** Dimostrare che la somma di queste due onde monocromatiche costituisce un’onda modulata composta da pacchetti d’onda separati. Scrivere la formula che descrive la lenta variazione dell’ampiezza $A_0(x,t)$ dell’onda risultante nello spazio e nel tempo (questa ampiezza è detta “inviluppo”).
+**3.5** Dimostra che la somma di queste due onde monocromatiche è un'onda modulata costituita da pacchetti d'onda separati. Scrivi la formula che descrive la variazione lenta, nello spazio e nel tempo, dell'ampiezza $A_0(x,t)$ dell'onda risultante (detta inviluppo).
 
-**3.6** Determinare la durata temporale di un singolo pacchetto d’onda, $\tau$. Scrivere la relazione tra questa durata $\tau$ e la differenza di frequenze $\Delta\nu = \Delta\omega/2\pi$.
+**3.6** Determina la durata temporale di un singolo pacchetto d'onde $\tau$. Scrivi la relazione tra la durata $\tau$ e la differenza di frequenza $\Delta\nu = \Delta\omega/2\pi$.
 
-**3.7** Determinare la lunghezza spaziale di un pacchetto d’onda, $L$.
+**3.7** Determina la lunghezza spaziale del pacchetto d'onde $L$.
 
-Si osserva che la velocità della superficie dell’onda a fase costante, chiamata velocità di fase, è diversa dalla velocità del pacchetto d’onda, chiamata velocità di gruppo. La velocità del punto massimo dell’inviluppo può essere considerata una velocità di gruppo.
+Si scopre che la velocità della superficie d'onda a fase costante $v_p$, detta velocità di fase, differisce dalla velocità del pacchetto d'onde $v_g$, detta velocità di gruppo. La velocità del massimo dell'involucro può essere considerata una velocità di gruppo.
 
-**3.8** Trovare la velocità di fase $v_p$ dell’onda modulata in esame ed esprimerla in termini di $\omega, k, \Delta\omega, \Delta k$.
+**3.8** Determina la velocità di fase $v_p$ dell'onda modulata considerata e esprimila in funzione di $\omega, k, \Delta\omega, \Delta k$.
 
-**3.9** Trovare la velocità di gruppo $v_g$ dell’onda modulata in esame ed esprimerla in termini di $\omega, k, \Delta\omega, \Delta k$.
+**3.9** Determina la velocità di gruppo $v_g$ dell'onda modulata considerata ed esprimila in funzione di $\omega, k, \Delta\omega, \Delta k$.
 
-**3.10** Stabilire una relazione tra le velocità di fase $v_p$ e le velocità di gruppo $v_g$ delle onde elettromagnetiche nel vuoto.
+**3.10** Stabilire una relazione tra le velocità di fase $v_p$ e di gruppo $v_g$ delle onde elettromagnetiche nel vuoto.
 
-### Guida d’onda piana
+### Guida d'onda piana
 
 ![[IZhO-2021-Theory_eng_p5_f8.png]]
 
-In questa parte, si considera la propagazione delle onde elettromagnetiche in una guida d’onda piana. La guida d’onda è formata da due piastre conduttive infinite e parallele, poste a una distanza $a$ l’una dall’altra; si assume che lo spazio tra le piastre sia vuoto.
+In questa parte, si consideri la propagazione delle onde elettromagnetiche in un guida d'onda piana. La guida d'onda è formata da due piastre conduttrici parallele infinite, poste a una distanza di $a$ l'una dall'altra. Si supponga che tra le piastre vi sia il vuoto.
 
-Si studiano onde elettromagnetiche i cui vettori campo elettrico sono diretti parallelamente alle piastre; tali onde vengono chiamate onde TE. Introduciamo un sistema di coordinate nel quale l’asse $Ox$ coincide con una delle piastre, mentre l’asse $Oy$ è perpendicolare ad esse.
+Sono oggetto di indagine le onde elettromagnetiche i cui vettori di intensità del campo elettrico sono diretti parallelamente alle piastre (tali onde sono dette onde TE). Introduciamo un sistema di coordinate il cui asse $Ox$ giace in una delle piastre e il cui asse $Oy$ è diretto perpendicolarmente alle piastre.
 
-Un’onda che si propaga lungo l’asse $Ox$ nello spazio tra le piastre viene descritta dalla seguente funzione:
+Un'onda che si propaga lungo l'asse $Ox$ tra le piastre è descritta dalla funzione
 
 $$E(t,x,y) = E_0\cos(\omega t - k_x x)\sin(k_y y), \qquad (3)$$
 
-dove $\omega$ è la frequenza circolare nota dell’onda. Affinché questa onda possa propagarsi nella guida d’onda senza perdite di energia, l’intensità del campo elettrico sulle piastre deve essere zero.
+dove $\omega$ è la frequenza circolare nota dell'onda. Affinché questa onda si propaghi nel guida-d'onda senza perdite di energia, l'intensità del campo elettrico sulle piastre deve essere nulla.
 
-**3.11** Determinare i valori di $k_y$ per cui l’onda può propagarsi nella guida d’onda senza perdite di energia.
+**3.11** Determinare i valori $k_y$ per cui l'onda può propagarsi nel guida d'onda senza perdite di energia.
 
-Un insieme di possibili valori di $k_y$ è discreto e caratterizzato da un certo numero intero $m$. Le onde corrispondenti a diversi valori di questo numero vengono chiamate modi (tipi di onde possibili).
+Un insieme di valori possibili $k_y$ è discreto e è caratterizzato da un certo intero $m$. Le onde corrispondenti a valori diversi di questo numero sono chiamate modi (tipi di onde possibili).
 
-**3.12** Dimostrare che l’onda descritta dalla funzione (3) può essere rappresentata come sovrapposizione di due onde piane $E_1(t,x,y)$ e $E_2(t,x,y)$, con numeri d’onda $k_0$, che si propagano in modo simmetrico sotto angoli $\pm\theta$ rispetto alle piastre, come mostrato nella figura sottostante.
+**3.12** Dimostrare che l'onda descritta dalla funzione (3) può essere rappresentata come sovrapposizione di due onde piane $E_1(t,x,y)$ e $E_2(t,x,y)$ con i numeri d'onda $k_0$, che si propagano simmetricamente con angoli $\pm\theta$ rispetto alle piastre, vedi la figura sottostante.
 
 ![[IZhO-2021-Theory_eng_p5_f9.png]]
 
-**3.13** Esprimere i valori di $k_x$ e $k_y$ in termini del numero d’onda $k_0$ e dell’angolo $\theta$.  
+**3.13** Esprimi i valori $k_x, k_y$ in funzione del numero d'onda $k_0$ e dell'angolo $\theta$.
 
-**3.14** Determinare gli angoli $\theta_m$ possibili per cui l’onda può propagarsi nella guida d’onda senza perdite di energia. Esprimere questi valori in termini della distanza $a$ tra le piastre e della lunghezza d’onda $\lambda$ nel vuoto.  
+**3.14** Determina gli angoli possibili $\theta_m$ ai quali l'onda può propagarsi nel guida d'onda senza perdite di energia. Esprimi i valori di tali angoli in funzione della distanza $a$ tra le piastre e della lunghezza d'onda $\lambda$ nel vuoto.
 
-**3.15** Determinare le velocità di fase $v_p$ delle onde di ciascun modo. Esprimere queste velocità in termini della frequenza d’onda $\omega$ e della velocità della luce $c$ nel vuoto.  
+**3.15** Determinate le velocità di fase $v_p$ delle onde di ciascuna modalità. Esprimete tali velocità in funzione della frequenza d'onda $\omega$ e della velocità della luce $c$ nel vuoto.
 
-All’ingresso della guida d’onda vengono inviati impulsi brevi con frequenza portante $\omega_0$. Poiché questi impulsi hanno una durata temporale finita $\tau$, non possono essere considerati onde monocromatiche, ma contengono invece un insieme di componenti monocromatiche in un determinato intervallo di frequenze $\Delta\omega \ll \omega_0$. Questi impulsi iniziali generano una serie di impulsi appartenenti a ciascuno dei modi possibili della guida d’onda.  
+All'ingresso della guida d'onda vengono forniti impulsi brevi con frequenza portante $\omega_0$. Poiché tali impulsi hanno una durata temporale finita $\tau$, non possono essere trattati come un'onda monocromatica, ma contengono invece un insieme di componenti monocromatiche in un determinato intervallo di frequenza $\Delta\omega \ll \omega_0$. Questi impulsi in ingresso formano un insieme di impulsi in ciascuno dei possibili modi della guida d'onda.
 
-**3.16** Determinare la velocità di propagazione degli impulsi nel modo con numero $m$ specificato.  
+**3.16** Determinare la velocità di propagazione dell'impulso nel numero di modo $m$.
 
-**3.17** A quale distanza minima $X$ dall’ingresso della guida d’onda il numero di impulsi deve raddoppiarsi, se $a/\lambda = 1{,}2$? Esprimere la risposta in termini della velocità della luce $c$ e della durata dell’impulso $\tau$.  
+**3.17** A quale distanza minima $X$ dall'ingresso della guida d'onda il numero di impulsi deve raddoppiare se $a/\lambda = 1.2$. Esprimi la risposta in termini di velocità della luce $c$ e di durata dell'impulso $\tau$.
 
-Per evitare la comparsa di “impulsi aggiuntivi” durante il processo di trasmissione delle informazioni, le guide d’onda vengono utilizzate in regime monomodale, cioè in modo che possa propagarsi soltanto un singolo modo.  
+Per evitare l'insorgere di impulsi "extra" durante il processo di trasmissione delle informazioni, si utilizzano guide d'onda che operano in regime monomodale, in cui può propagarsi un solo modo.
 
-**3.18** Trovare i valori di $a/\lambda$ per cui nella guida d’onda può propagarsi esclusivamente un solo modo.
+**3.18** Determina i rapporti $a/\lambda$ per cui nel guida d'onda può propagarsi un solo modo.
 
-> **Suggerimenti matematici per i problemi teorici.** Le seguenti formule possono rivelarsi utili:
-> $$\int x^n\,dx = \frac{x^{n+1}}{n+1},\ \text{dove } n \text{ è un intero};$$
-> $$(1+x)^{\gamma} \approx 1 + \gamma x + \frac{\gamma(\gamma-1)}{2}x^2,\ \text{per } x \ll 1 \text{ e qualsiasi valore di } \gamma.$$
+> **Suggerimenti matematici per i problemi teorici.** Le seguenti formule potrebbero essere utili: > $$\int x^n\,dx = \frac{x^{n+1}}{n+1},\ \text{where } n \text{ is an integer};$$ > $$(1+x)^{\gamma} \approx 1 + \gamma x + \frac{\gamma(\gamma-1)}{2}x^2,\ \text{for } x \ll 1 \text{ and any } \gamma.$$
+
+**Topic:** [[Oscillations & Waves]], [[Wave Optics]]
+**Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Wave Equation (metodo)|Wave Equation]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]

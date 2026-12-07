@@ -10,6 +10,15 @@ pdf: gare di altri paesi/Germania/Rund2/48_IPhO_2017_2Rd_Aufgaben_Loesungen_web.
 generator: llm-extracted
 tags:
   - kg/prova
+  - topic/modern-quantum-physics
+  - topic/astrophysics
+  - topic/gravitation
+  - topic/circuits
+  - topic/geometric-optics
+  - topic/thermodynamics
+  - topic/oscillations-e-waves
+  - topic/electromagnetic-induction
+  - topic/newtonian-mechanics
 title: '[IPhO-DE-2Rd 2017 Round 2]'
 ---
 

@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2024 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/cart,object/spring"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2024 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/cart,object/spring,topic/newtonian-mechanics,topic/conservation-of-energy,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -160,110 +160,78 @@ Figura 4
 
 <div class="qlang-split" data-lang="it"></div>
 
-P1. Rizzando il riso.
-Un carrello di massa $m$ si appoggia a un molo
-di costante $k$ compressa a distanza $x$. Si rilascia il
-Sulla presa del molo, il carro si spara verso la
-a destra per un rack senza macchia, come mostra la
-Figura 1. Nel suo percorso si trova un ciclo
-circolo di radio $R$ per il quale sale. Considera che
-le dimensioni del carrello sono scarsa rispetto a $R$.
+P1. Arricciando il riccio. Un carrello di massa $m$ appoggia contro una molla di costante elastica $k$, compressa di una distanza $x$. Si lascia andare la molla in modo che il carrello venga scagliato verso destra lungo un binario privo di attrito, come mostra la figura 1. Nel suo percorso incontra un anello circolare di raggio $R$, attraverso il quale sale. Si consideri che le dimensioni del carrello sono trascurabili rispetto a $R$.
 a)
-Calcola, in base a $k$, $m$ e $R$, quale distanza $x_A$
-il molo deve essere compresso in modo che il carrello sia
-rimane fermo al punto A.
-Per una distanza $x < x_A$ il carrello si ferma prima di A, a un punto determinato dall'angolo $\theta < 90^\circ$.
-b) Ottieni l'espressione, in funzione di $x$, dell'angolo $\theta$ per il quale il carrello si ferma.
-Si desidera che il carrello descriva un giro completo del ciclo, passando per il punto B.
+Calcola, in funzione di $k$, $m$ e $R$, di quanto $x_A$ si debba comprimere la molla affinché il carrello rimanga fermo nel punto A. Per una distanza $x < x_A$, il carrello si fermerà prima di A, in un punto determinato dall'angolo $\theta < 90^\circ$.
+b) Ottieni l'espressione, in funzione di $x$, dell'angolo $\theta$ per cui il carrello si ferma.
+Se desidera che il carrello compia un giro completo attorno al circuito, passando per il punto B.
 c)
-Disegna le forze che agiscono sul carrello quando passa attraverso il punto B.
-d) Qual è la velocità minima $v_B$ che deve avere il carrello al punto B per descrivere un giro
-- Completamente?
+Disegna le forze che agiscono sul carrello quando passa per il punto B.
+d) Qual è la velocità minima $v_B$ che deve avere il carrello nel punto B affinché compia una rivoluzione
+Completa?
 e)
-Qual è la distanza minima $x_B$ da comprimere per il carrello fino al punto B?
-Per una distanza $x$ tale che $x_A < x < x_B$ il carrello supererà il punto A, ma si separerà dal rail prima di
-arrivare al punto B.
-f)
-Ottenere l'espressione, in funzione di $x$, dell'angolo $\theta_S$ da cui il carrello si separa dal rail.
+Qual è la distanza minima $x_B$ di compressione della molla necessaria affinché il carrello raggiunga il punto B? Per una distanza $x$ tale che $x_A < x < x_B$, il carrello supererà il punto A, ma si staccherà dalla rotaia prima di raggiungere il punto B. f) Determina l'espressione, in funzione di $x$, dell'angolo $\theta_S$ a partire dal quale il carrello si stacca dalla rotaia.
 
 Figura 1
 
 P1. Soluzione
 a)
-Applicando la conservazione dell'energia tra il punto in cui il carrello appoggia il molo
-compressa e punto A, situato ad un'altezza $R$, dove si ferma ($v_A = 0$),
+Applicando la conservazione dell'energia tra il punto in cui il carrello appoggia contro la molla compressa e il punto A, situato a un'altezza di $R$, dove si ferma ($v_A = 0$),
 
 $$\frac{1}{2}kx_A^2 = mgR,$$
 
-(1)
-Da dove provieniamo
+(1) da cui otteniamo
 
 $$x_A = \sqrt{\frac{2mgR}{k}}.$$
 
 (2)
-b) Come mostrato in figura 2, l'altezza di un punto della pista in
-La funzione di $\theta$ viene data da $R(1-\cos\theta)$.
-Applicando la conservazione dell'energia tra il punto in cui il
-Carro appoggia contro il molo compresso e il punto del loop in
-il luogo in cui si ferma il carrello ($v = 0$),
+b) Come mostra la figura 2, l'altezza di un punto della pista in
+La funzione di $\theta$ è data da $R(1-\cos\theta)$. Applicando la conservazione dell'energia tra il punto in cui il carrello preme contro la molla compressa e il punto dell'anello in cui il carrello si ferma ($v = 0$),
 
 $$\frac{1}{2}kx^2 = mgR(1-\cos\theta),$$
 
-(3)
-Da dove
+(3) da dove
 
 $$\cos\theta = 1 - \frac{kx^2}{2mgR}.$$
 
 (4)
-c) Al punto B sul carrello si agiranno il peso, $mg$, e la normalità della superficie del carrello.
-pista, $N_B$, come mostrato in figura 3.
+c) Nel punto B sul carrello agiranno il peso, $mg$, e la reazione normale della superficie della
+pista, $N_B$, come mostrato nella figura 3.
 
-d) Per raggiungere il punto B non basta raggiungerlo con $v_B = 0$. Come nel
-il loop descrive un movimento circolare, nel punto B si ottengono che
+d) Affinché raggiunga il punto B, non basta che lo raggiunga con $v_B = 0$. Come nel
+Il ciclo descrive un movimento circolare; nel punto B vale che
 
 $$mg + N_B = m\frac{v_B^2}{R},$$
 
-(5)
-Poiché il peso non viene annullato, il caso limite ($v_B$ minimo) corrisponde a $N_B = 0$, in modo che
+(5) Poiché il peso non si annulla, il caso limite ($v_B$ minima) corrisponderebbe a $N_B = 0$, cosicché
 
 $$v_B = \sqrt{gR}.$$
 
 (6)
-e) Applicando la conservazione dell'energia tra il punto in cui il carrello si appoggia contro il molo compresso
-e il punto B, situato ad un'altezza $2R$,
+e) Applicando la conservazione dell'energia tra il punto in cui il carrello preme contro la molla compressa
+e il punto B, situato a un'altezza di $2R$,
 
 $$\frac{1}{2}kx_B^2 = mg2R + \frac{1}{2}mv_B^2.$$
 
-(7)
-sostituendo il valore $v_B$ dell'equazione (6),
+(7) Sostituendo il valore $v_B$ nell'equazione (6),
 
 $$\frac{1}{2}kx_B^2 = mg2R + \frac{1}{2}mgR,$$
 
-(8)
-da cui possiamo scaricare $x_B$,
+(8) da cui possiamo isolare $x_B$,
 
 $$x_B = \sqrt{\frac{5mgR}{k}}.$$
 
-(9)
-f) La figura 4 mostra le forze che agiscono sul carrello dopo aver superato il
-punto A. Il componente di peso in direzione radial è $mg\cos(180-\theta)$, quindi
+(9) f) La figura 4 mostra le forze che agiscono sul carrello una volta superato il punto A. La componente del peso in direzione radiale è $mg\cos(180-\theta)$, quindi
 
 $$mg\cos(180-\theta) + N = m\frac{v^2}{R}.$$
 
-(10)
-Il carrello smette di entrare in contatto con il ciclo quando $N = 0$, in modo che
+(10) Il carrello perde il contatto con il loop quando $N = 0$, cosicché
 
 $$v = \sqrt{gR\cos(180-\theta_S)}.$$
 
-(11)
-Applicando la conservazione dell'energia tra il punto in cui il carrello appoggia il
-il molo compresso e il punto del ciclo in cui si separa,
+(11) Applicando la conservazione dell'energia tra il punto in cui il carrello preme contro la molla compressa e il punto dell'anello in cui si stacca,
 
-$$\frac{1}{2}kx^2 = mgR\left[1+\cos(180-\theta_S)\right] + \frac{1}{2}mv^2.$$
-(12)
-Sostituendo il valore di $v$ ottenuto nell'equazione (11) e utilizzando il rapporto
-$\cos(180-\theta_S) = -\cos\theta_S$ se
-si ottiene
+$$\frac{1}{2}kx^2 = mgR\left[1+\cos(180-\theta_S)\right] + \frac{1}{2}mv^2.$$ (12) Sostituendo il valore di $v$ ottenuto nell'equazione (11) e utilizzando la relazione $\cos(180-\theta_S) = -\cos\theta_S$ si ottiene
 
 $$\cos\theta_S = \frac{1}{3}\left(2 - \frac{kx^2}{mgR}\right).$$
 
@@ -277,7 +245,7 @@ Figura 4
 
 <!--fig:start-->
 ![[_attachments/2024 35 OAF 2024 PRUEBA TEORICA/2024 35 OAF 2024 PRUEBA TEORICA_p2_f1.png]]
-*carro la sua molla e pista circolare*
+*carrello a molla e pista circolare*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2024 35 OAF 2024 PRUEBA TEORICA/2024 35 OAF 2024 PRUEBA TEORICA_p3_f2.png]]
@@ -300,110 +268,78 @@ Figura 4
 
 <div class="qlang-split" data-lang="en"></div>
 
-P1. Riding the rice.
-A mass cart $m$ rests against a dock
-de constante $k$ comprimido una distancia $x$. It's released.
-The wheelbarrow is so high that the carriage is fired towards the
-straight through a non-razor rail, as shown in the
-The following table shows the following: In its trajectory it encounters a loop
-a radius $R$ circle through which it rises. It considers that
-the dimensions of the cart are negligible in relation to $R$.
+P1. Twisting the twist. A mass cart $m$ rests against a spring with constant $k$, which is compressed by a distance $x$. The spring is released so that the cart is flung to the right along a frictionless rail, as shown in Figure 1. In its path, the cart encounters a circular loop of radius $R$ and ascends through it. Assume that the dimensions of the cart are negligible compared with $R$.
 a)
-Calculate, based on $k$, $m$, and $R$, what distance $x_A$ is
-The dock must be compressed so that the cart is
-Stand still at point A.
-For a distance $x < x_A$ the cart shall be stopped before A at a point determined by the angle $\theta < 90^\circ$.
-(b) Get the expression, according to $x$, of the angle $\theta$ for which the cart stops.
-The cart is to be described as completing a loop turn by passing through point B.
+Calculate, in terms of $k$, $m$, and $R$, what distance $x_A$ the spring must be compressed by so that the cart comes to a stop at point A. For a distance $x < x_A$, the cart will stop before A, at a point determined by the angle $\theta < 90^\circ$.
+b) Obtain the expression, in terms of $x$, for the angle $\theta$ at which the cart comes to a stop.
+If it is desired that the cart complete one full circuit of the loop, passing through point B.
 c)
 Draw the forces acting on the cart as it passes through point B.
-d) What is the minimum speed $v_B$ that the cart must have at point B to describe a turn
-complete?
+d) What is the minimum speed $v_B$ that the cart must have at point B in order for it to complete one revolution?
+Complete?
 e)
-What is the minimum distance $x_B$ to be compressed from the dock for the cart to reach point B?
-For a distance $x$ such that $x_A < x < x_B$ the cart shall pass point A but shall separate from the rail before
-to get to point B.
-f)
-Get the expression, according to $x$, of the angle $\theta_S$ from which the cart is separated from the rail.
+What is the minimum distance $x_B$ by which the spring must be compressed for the cart to reach point B? For a distance $x$ such that $x_A < x < x_B$, the cart will pass beyond point A but will detach from the rail before reaching point B. f) Obtain the expression, in terms of $x$, for the angle $\theta_S$ from which the cart detaches from the rail.
 
 Figure 1
 
 P1. Solution
 a)
-Applying energy conservation between the point where the cart rests against the dock
-tablet and point A, at a height $R$, where it stops ($v_A = 0$),
+Applying the conservation of energy between the point at which the cart rests against the compressed spring and point A, which is at a height of $R$ and where the cart comes to a stop ($v_A = 0$),
 
 $$\frac{1}{2}kx_A^2 = mgR,$$
 
-(1)
-Where do we get
+(1) from which we obtain
 
 $$x_A = \sqrt{\frac{2mgR}{k}}.$$
 
 (2)
-(b) As shown in Figure 2, the height of a track point on the
-The function of $\theta$ is given by $R(1-\cos\theta)$.
-Energy conservation between the point at which the
-The cart rests against the compressed dock and the loop point in the
-the carriage where the carriage is stopped ($v = 0$),
+b) As shown in Figure 2, the height of a point on the track at
+The function of $\theta$ is given by $R(1-\cos\theta)$. Applying conservation of energy between the point at which the cart rests against the compressed spring and the point on the loop at which the cart comes to a stop ($v = 0$),
 
 $$\frac{1}{2}kx^2 = mgR(1-\cos\theta),$$
 
-(3)
-Where did you come from?
+(3) from which
 
 $$\cos\theta = 1 - \frac{kx^2}{2mgR}.$$
 
 (4)
-(c) In point B above the cart the weight $mg$ and the normal surface area of the cart shall be used.
-track, $N_B$, as shown in Figure 3.
+c) At point B on the cart, the weight, $mg$, and the normal of the surface of the
+Track, $N_B$, as shown in Figure 3.
 
-(d) It is not sufficient to reach point B with $v_B = 0$. As in the
-loop describes a circular motion, in point B it is fulfilled that
+d) For it to reach point B, it is not enough for it to reach it with $v_B = 0$. As in the
+Bucle describes a circular motion; at point B, it holds that
 
 $$mg + N_B = m\frac{v_B^2}{R},$$
 
-(5)
-Since the weight is not cancelled, the limit case ($v_B$ minimum) would be $N_B = 0$, so that
+(5) Since the weight does not cancel out, the limiting case (minimum $v_B$) would correspond to $N_B = 0$, so
 
 $$v_B = \sqrt{gR}.$$
 
 (6)
-(e) Applying energy conservation between the point where the cart rests against the compressed dock
-and point B, at a height $2R$,
+e) Applying conservation of energy between the point at which the cart rests against the compressed spring
+and point B, located at a height of $2R$,
 
 $$\frac{1}{2}kx_B^2 = mg2R + \frac{1}{2}mv_B^2.$$
 
-(7)
-Substituting the value $v_B$ of equation (6),
+(7) Substituting the value $v_B$ from equation (6),
 
 $$\frac{1}{2}kx_B^2 = mg2R + \frac{1}{2}mgR,$$
 
-(8)
-where we can clear $x_B$,
+(8) from which we can solve for $x_B$,
 
 $$x_B = \sqrt{\frac{5mgR}{k}}.$$
 
-(9)
-(f) Figure 4 shows the forces acting on the cart after the
-The following points shall be added: The radial directional weight component is $mg\cos(180-\theta)$, so
+(9) f) Figure 4 shows the forces acting on the cart once point A has been passed. The component of the weight in the radial direction is $mg\cos(180-\theta)$, so
 
 $$mg\cos(180-\theta) + N = m\frac{v^2}{R}.$$
 
-(10)
-The cart ceases to contact the loop when $N = 0$, so that
+(10) The cart loses contact with the loop when $N = 0$, so
 
 $$v = \sqrt{gR\cos(180-\theta_S)}.$$
 
-(11)
-Applying energy conservation between the point at which the cart rests against the
-the compressed dock and the point of the loop at which it is separated,
+(11) Applying the conservation of energy between the point at which the cart rests against the compressed spring and the point on the loop at which it separates,
 
-$$\frac{1}{2}kx^2 = mgR\left[1+\cos(180-\theta_S)\right] + \frac{1}{2}mv^2.$$
-(12)
-Substituting the value of $v$ obtained in equation (11) and using the ratio
-$\cos(180-\theta_S) = -\cos\theta_S$ se
-You get
+$$\frac{1}{2}kx^2 = mgR\left[1+\cos(180-\theta_S)\right] + \frac{1}{2}mv^2.$$ (12) By substituting the value of $v$ obtained from equation (11) and using the relation $\cos(180-\theta_S) = -\cos\theta_S$, one obtains
 
 $$\cos\theta_S = \frac{1}{3}\left(2 - \frac{kx^2}{mgR}\right).$$
 
@@ -417,19 +353,19 @@ Figure 4
 
 <!--fig:start-->
 ![[_attachments/2024 35 OAF 2024 PRUEBA TEORICA/2024 35 OAF 2024 PRUEBA TEORICA_p2_f1.png]]
-*carriage its spring and circular track*
+*spring-loaded cart and circular track*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2024 35 OAF 2024 PRUEBA TEORICA/2024 35 OAF 2024 PRUEBA TEORICA_p3_f2.png]]
-*geometria pista circolare angolo theta*
+*geometry circular track angle theta*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2024 35 OAF 2024 PRUEBA TEORICA/2024 35 OAF 2024 PRUEBA TEORICA_p3_f3.png]]
-*force on the top of the circle carriage*
+*forces on the cart at the top of the circle*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2024 35 OAF 2024 PRUEBA TEORICA/2024 35 OAF 2024 PRUEBA TEORICA_p4_f4.png]]
-*force on the angular carriage theta*
+*forces on the cart, angle theta*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]], [[Rotational Dynamics]]
@@ -440,7 +376,7 @@ Figure 4
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2024 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/photon,object/mirror"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2024 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/photon,object/mirror,topic/conservation-of-momentum,topic/newtonian-mechanics,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -595,133 +531,80 @@ algunos de los participantes en esta Olimpiada de Física contribuyan a los avan
 
 <div class="qlang-split" data-lang="it"></div>
 
-P2. Viaggio verso Proxima b.
-Alfa Centauri è un sistema stellare composto da tre stelle, la più piccola delle quali, Próxima
-Centauri, è un nano rosso e la stella più vicina al Sole, a 4,25 anni luce. Il prossimo Centauri ha almeno
-un pianeta, Proxima b, scoperto nel 2016, che ha suscitato grande interesse per essere di dimensioni simili alla Terra.
-e di essere nella zona abitabile della stella, dove può esistere acqua liquida.
-Con la tecnologia attuale ci vorrebbero circa 30.000 anni per raggiungere il
-Sistema stellare di Alfa Centauri. Tuttavia, una recente proposta denominata
-Breakthrough Starshot1, guidato da Zuckerberg e Hawking, ha proposto di farlo.
-in 20 anni con miniaturizzate navi spaziali di un paio di grammi di massa a impulso
-con candele di luce. Questa tecnologia deve ancora essere sviluppata, ma sembra un
-Un traguardo accessibile in pochi anni di ricerca.
-Considera che la massa della nave spaziale è di $1{,}5$ g e che, partendo dal riposo, raggiunge una velocità di
-Stabilità di crociera $v_0$, che si mantiene per i 20 anni di viaggio.
+P2. Viaggio verso Proxima b. Alfa Centauri è un sistema stellare composto da tre stelle; la più piccola di esse, Proxima Centauri, è una nana rossa e la stella più vicina al Sole, a 4,25 anni luce. Proxima Centauri ha almeno un pianeta, Proxima b, scoperto nel 2016, e tale pianeta ha suscitato molto interesse poiché ha dimensioni simili a quelle della Terra e si trova nella zona abitabile della stella, dove può esistere acqua liquida. Con la tecnologia attuale, ci vorrebbero all'incirca 30.000 anni per raggiungere il sistema stellare di Alfa Centauri. Tuttavia, una proposta recente denominata Breakthrough Starshot1, guidata da Zuckerberg e Hawking, ha proposto di riuscirci in 20 anni con navicelle spaziali miniaturizzate di circa un grammo di massa, spinte mediante vele solari. Questa tecnologia deve ancora essere sviluppata, ma sembra un traguardo raggiungibile in alcuni anni di ricerca. Si consideri che la massa della navicella spaziale è di $1{,}5$ g e che, partendo da ferma, raggiunge una velocità di crociera stabile di $v_0$, che mantiene per i 20 anni del suo viaggio.
 a)
-Calcola la velocità $v_0$, supponendo che si raggiunga immediatamente.
-La velocità $v_0$ non viene acquisita immediatamente, ma si deve accelerare la nave durante il
-un determinato tempo $\Delta t$, usando una forza costante $F$, che agisce sulla vela.
-b) Esprime la forza $F$ necessaria per raggiungere $v_0$, in funzione di $\Delta t$.
-Le candele di luce utilizzeranno la pressione di radiazioni di un raggio laser emesso dalla Terra per generare
-La forza necessaria sulla vela, molto più grande di quella del raggi solare. Per vedere come la luce può
-empujar una vela tienes que pensar que la luz está compuesta por partículas, los fotones, que tienen energía, $E$
-e momento lineare, $p$, anche se non hanno massa, essendo il rapporto tra loro $p = E/c$, dove $c$ è la velocità di
-la luce. Il suo parere è che la vela si comporta come uno specchio perfetto (equivalente a un muro rigido) e che le
-I fotoni incidono perpendicularmente alla vela.
+Calcola la velocità $v_0$, supponendo che venga raggiunta immediatamente. In realtà la velocità $v_0$ non viene acquisita immediatamente, ma bisogna accelerare la nave per un certo intervallo di tempo $\Delta t$, applicando una forza costante $F$ che agisce sulla vela.
+b) Esprimi la forza $F$ necessaria per raggiungere $v_0$, in funzione di $\Delta t$.
+Le vele a luce useranno la pressione di radiazione di un fascio laser emesso dalla Terra per generare sull'ala solare l'impulso necessario, di molto superiore a quello della radiazione solare. Per capire come la luce possa spingere un'ala solare, devi pensare che la luce è composta da particelle, i fotoni, che possiedono energia, $E$, e quantità di moto lineare, $p$, pur non avendo massa, con il rapporto tra queste due grandezze pari a $p = E/c$, dove $c$ è la velocità della luce. Considera che l'ala solare si comporta come uno specchio perfetto (equivalente a una parete rigida) e che i fotoni incidono perpendicolarmente sull'ala solare.
 c)
-Ottieni l'espressione della forza esercitata sulla vela da un gran numero di fotoni, $N$, durante il
-tempo, $\Delta t$, in cui il sistema di accelerazione, cioè il laser, è attivo.
-Supponiamo che la candela abbia dimensioni $4\times4\ \text{m}^2$, e che il sistema laser la illumini con un'intensità
-de $6{,}25\ \text{GW/m}^2$.
-d) Calcola la potenza della luce che colpisce la vela.
+Ottieni l'espressione della forza esercitata sulla vela da un gran numero di fotoni, $N$, durante il tempo, $\Delta t$, in cui il sistema di accelerazione, cioè il laser, è attivo. Supponi che la vela abbia dimensioni pari a $4\times4\ \text{m}^2$ e che il sistema laser la illumini con un'intensità di $6{,}25\ \text{GW/m}^2$.
+d) Calcola la potenza della luce che incide sulla candela.
 e)
-¿Durante cuánto tiempo $\Delta t$ tendrá que estar encendido el sistema láser para conseguir impulsar la nave
-- fino a Proxima B come desiderate?
-Le candele solari sono realizzate con materiali molto sottili e resistenti, come ad esempio il polimero
-Il nome di Kapton, ampiamente utilizzato in applicazioni spaziali, che è stabile fino a $400\ ^\circ\text{C}$, ha un
-di $1{,}42\ \text{g/cm}^3$ e di $1090\ \text{J/kg·K}$ specifico di calore. Il Kapton deve portare un rivestimento di
-un'ampia copertura che conferisce una grande riflessione, anche se una piccola parte dell'energia (circa $10^{-11}$ volte
-La radiazione incidente) sarà assorbita, riscaldando il materiale. Considera che la lamina ha un spessore di
-$0{,}05$ microfoni.
-f)
-Calcola l'aumento della temperatura della candela durante il tempo che è illuminata dal laser.
-Data: velocità della luce in vuoto $c = 3\times10^5$ km/s.
+Per quanto tempo $\Delta t$ dovrà restare acceso il sistema laser per riuscire a spingere la nave fino a Proxima b come si desidera? Le vele solari sono realizzate con materiali molto sottili e resistenti, come ad esempio il polimero chiamato Kapton, ampiamente utilizzato nelle applicazioni spaziali, che è stabile fino a $400\ ^\circ\text{C}$, ha una densità di $1{,}42\ \text{g/cm}^3$ e un calore specifico di $1090\ \text{J/kg·K}$. Il Kapton deve essere dotato di un rivestimento multicappa che gli conferisca una elevata riflettività, sebbene una piccola parte dell'energia (circa $10^{-11}$ volte la radiazione incidente) venga assorbita, riscaldando il materiale. Si consideri che la lamina ha uno spessore di $0{,}05$ micron. f) Calcola l'incremento di temperatura della vela durante il tempo in cui è illuminata dal laser. Dato: velocità della luce nel vuoto $c = 3\times10^5$ km/s.
 
 1 https://breakthroughinitiatives.org/initiative/3
 
 P2. Soluzione
 a)
-La distanza tra Proxima b e la Terra è di 4,25 anni luce, e il tempo di viaggio dalla Terra deve essere
-20 anni, in modo che la velocità con cui la nave si muove (supposizione costante) sia
+La distanza tra Próxima b e la Terra è di 4,25 anni luce, e il tempo del viaggio dalla Terra deve essere di 20 anni, cosicché la velocità con cui si muove la nave (supposta costante) è
 
 $$v_0 = \frac{4{,}25}{20}c \quad\to\quad v_0 = 0{,}21c.$$
 
 (1)
-b) Nel movimento uniformemente accelerato partendo dal riposo possiamo ottenere l'accelerazione partendo dal
-il cambio di velocità in un determinato intervallo di tempo,
+b) Nel moto uniformemente accelerato a partire dalla quiete, possiamo ottenere l'accelerazione a partire da
+della variazione di velocità in un determinato intervallo di tempo,
 
 $$a = \frac{\Delta v}{\Delta t} = \frac{v_0 - 0}{\Delta t} = \frac{0{,}21c}{\Delta t},$$
 
-(2)
-la forza espressa in unità SI rimane così:
+(2) in modo che la forza espressa in unità SI risulterà come
 
-$$F = m\cdot a = 1{,}5\times10^{-3}\,\frac{0{,}21\times3\times10^8}{\Delta t} \quad\to\quad F = \frac{94500}{\Delta t}.$$
-(3)
+$$F = m\cdot a = 1{,}5\times10^{-3}\,\frac{0{,}21\times3\times10^8}{\Delta t} \quad\to\quad F = \frac{94500}{\Delta t}.$$ (3)
 c)
-Possiamo calcolare la forza dal momento lineare trasferito dal fotone alla vela-specchio,
-$N$, $\Delta p$,
+Possiamo calcolare la forza a partire dalla quantità di moto trasferita dal fotone alla vela-specchio, $N$, $\Delta p$,
 
 $$F = \frac{\Delta p}{\Delta t}.$$
 
-(4)
-Poiché ogni fotone incide con il momento $p$ e si riflette con il stesso momento in senso contrario, il
-Il momento trasferito dal fotone è $2p$, quindi possiamo calcolare la forza media prodotta dal fotone
-colpi di $N$ fotoni come
+(4) Poiché ogni fotone incide con momento $p$ e si riflette con lo stesso momento in direzione opposta, il momento trasferito dal fotone è $2p$, cosicché possiamo calcolare la forza media prodotta dall'urto di $N$ fotoni come
 
 $$F = \frac{N\cdot 2p}{\Delta t},$$
 
-(5)
-e, tenendo conto del rapporto $p = E/c$, si ottiene
+(5) y, tenendo conto della relazione $p = E/c$, si ottiene
 
 $$F = \frac{2NE}{c\Delta t}.$$
 
-(6)
-Questo calcolo non sarebbe corretto se ci fosse solo una particella, ma se ci sono $N$ particelle che si scontrano contro
-la vela durante el tiempo $\Delta t$ en el que está activo el láser, podemos calcular la fuerza promedio sobre la
-E' un'ottica di ricerca che si svolge in questo modo.
-di un gas sul muro del recipiente che lo contiene.
-d) La potenza raccolta dalla vela può essere calcolata come il prodotto dell'intensità della luce moltiplicata
-per la superficie della vela,
+(6) Questo calcolo non sarebbe corretto se ci fosse una sola particella, ma poiché ci sono $N$ particelle che impattano sulla vela durante l'intervallo di tempo $\Delta t$ in cui il laser è attivo, possiamo calcolare la forza media sulla vela per tutto quel tempo, in modo simile a quanto si fa nello studio della pressione esercitata dalle molecole di un gas sulla parete del recipiente che lo contiene.
+d) La potenza raccolta dalla vela può essere calcolata come il prodotto dell'intensità della luce moltiplicato
+attraverso la superficie della vela,
 
-$$P = I\cdot A = 6{,}25\times4\times4\ \text{GW} \quad\to\quad P = 100\ \text{GW}.$$
-(7)
+$$P = I\cdot A = 6{,}25\times4\times4\ \text{GW} \quad\to\quad P = 100\ \text{GW}.$$ (7)
 e)
-Dalla potenza che colpisce la vela, possiamo ottenere l'energia ricevuta nel tempo $\Delta t$ che
-il laser è attivato dal colpo dei fotoni $N$,
+A partire dalla potenza che incide sulla vela, possiamo ottenere l'energia ricevuta nel tempo $\Delta t$ in cui il laser è attivo a causa dell'urto dei $N$ fotoni,
 
 $$NE = P\Delta t,$$
 
-(8)
-La forza sul velo calcolata in (6) può essere espressa come:
+(8) cosicché la forza sulla vela calcolata in (6) può essere espressa come
 
 $$F = \frac{2P}{c} = \frac{2\times10^{11}}{3\times10^8} = 667\ \text{N}.$$
 
 (9)
 
-Quindi il tempo $\Delta t$ che il laser deve essere acceso si ottiene dall'equazione (3),
+Pertanto, il tempo $\Delta t$ per cui il laser deve rimanere acceso si ottiene dall'equazione (3),
 
 $$\Delta t = \frac{94500}{F} = \frac{94500}{667} \quad\to\quad \Delta t = 142\ \text{s}.$$
 
-(10)
-f)
-La variazione di temperatura della lamina di Kapton è proporzionale al calore, $Q$, assorbito dalla stessa,
+(10) f) La variazione di temperatura della lamina di Kapton è proporzionale al calore, $Q$, assorbito dalla stessa,
 
 $$\Delta T = \frac{Q}{mc_e},$$
 
-(11)
-dove $m$ è la massa della vela e $c_e$ il calore specifico del materiale. La massa della candela può essere ottenuta a
-a partire dalla densità $\rho$ del Kapton, dal spessore $d$ e dalla superficie $A$,
+(11) dove $m$ è la massa della vela e $c_e$ è il calore specifico del materiale. La massa della vela si può ottenere a partire dalla densità $\rho$ del Kapton, dallo spessore $d$ e dalla superficie $A$,
 
 $$m = \rho A d.$$
 
-(12)
-Il calore assorbito dal materiale sarà
+(12) Il calore assorbito dal materiale sarà
 
 $$Q = 10^{-11}P\Delta t.$$
 
-(13)
-Introducendo (12) e (13) in (11) otteniamo
+(13) Sostituendo (12) e (13) in (11), otteniamo
 
 $$\Delta T = \frac{10^{-11}P\Delta t}{\rho A d c_e} = \frac{10^{-11}\times10^{11}\times142}{1{,}42\times10^3\times4\times4\times0{,}05\times10^{-6}\times1090},$$
 
@@ -729,11 +612,7 @@ $$\Delta T = 115\ \text{K} = 115\ ^\circ\text{C}.$$
 
 (11)
 
-La tecnologia attualmente disponibile non consente di produrre schede di Kapton così sottili né di
-la creazione di rivestimenti con una riflessione alta rispetto a quella indicata nell'esercizio. Questi
-Le esigenze, insieme ad altre sfide inerenti alla missione Breakthrough Starshot, presentano un'enorme
-Sfida scientifica e tecnologica. Questa sfida sarà affrontata nei prossimi decenni, e è probabile che
-Alcuni dei partecipanti a questa Olimpiada di Fisica contribuiscono ai progressi in questo campo.
+Attualmente, la tecnologia disponibile non consente di produrre lamine di Kapton così sottili né di creare rivestimenti con una riflettanza così elevata come quelli indicati nell'esercizio. Questi requisiti, insieme ad altre sfide intrinseche alla missione Breakthrough Starshot, pongono una formidabile sfida scientifica e tecnologica. Questa sfida sarà affrontata nelle prossime decine di anni, e è probabile che alcuni dei partecipanti a questa Olimpiade di Fisica contribuiscano ai progressi in questo campo.
 
 **Topic:** [[Conservation of Momentum]], [[Newtonian Mechanics]], [[Thermodynamics]]
 **Metodi:** [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -743,107 +622,80 @@ Alcuni dei partecipanti a questa Olimpiada di Fisica contribuiscono ai progressi
 
 <div class="qlang-split" data-lang="en"></div>
 
-P2. Journey to Proxima b.
-
-Alpha Centauri is a stellar system composed of three stars, the smallest of which, Proxima Centauri, is a red dwarf and the star closest to the Sun, located at 4.25 light-years away. Proxima Centauri has at least one planet, Proxima b, discovered in 2016, which generated significant interest because it is similar in size to Earth and lies within the star's habitable zone, where liquid water could exist.
-
-With current technology, it would take on the order of 30,000 years to reach the Alpha Centauri stellar system. However, a recent proposal called Breakthrough Starshot¹, led by Zuckerberg and Hawking, suggests achieving this in 20 years using miniature spacecraft of a few grams' mass propelled by light sails. This technology still needs to be developed, but it appears to be an achievable milestone within a few years of research.
-
-Assume the spacecraft has a mass of $1{,}5$ g and, starting from rest, reaches a stable cruising speed of $v_0$, which it maintains for the 20 years of its journey.
-
+P2. Journey to Proxima b. Alpha Centauri is a star system composed of three stars; the smallest of these, Proxima Centauri, is a red dwarf and the closest star to the Sun, at 4.25 light-years away. Proxima Centauri has at least one planet, Proxima b, discovered in 2016; this planet attracted considerable interest because it is roughly the same size as Earth and lies within the star's habitable zone, where liquid water could exist. With current technology, it would take on the order of 30,000 years to reach the Alpha Centauri star system. However, a recent proposal called Breakthrough Starshot1, led by Zuckerberg and Hawking, proposed achieving this in 20 years using miniaturized spacecraft weighing about a gram and propelled by light sails. This technology still needs to be developed, but it seems like an achievable milestone within a few years of research. Assume that the mass of the spacecraft is $1{,}5$ g and that, starting from rest, it reaches a steady cruising speed of $v_0$, which it maintains throughout its 20-year journey.
 a)
-Calculate the velocity $v_0$, assuming it is achieved instantaneously.
-In reality, the velocity $v_0$ is not acquired instantly; instead, the spacecraft must be accelerated over a certain time interval $\Delta t$ using a constant force $F$ acting on the sail.
-
-b)
-Express the force $F$ required to achieve $v_0$, in terms of $\Delta t$.
-The light sails will use the radiation pressure from a laser beam emitted from Earth to generate the necessary thrust on the sail, much greater than that provided by solar radiation. To understand how light can push a sail, you must consider that light is composed of particles—photons—that possess energy, $E$ and linear momentum, $p$, even though they have no mass, with the relationship between them given by $p = E/c$, where $c$ is the speed of light. Assume that the sail behaves like a perfect mirror (equivalent to a rigid wall) and that photons strike the sail perpendicularly.
-
-c) Derive the expression for the force exerted on the sail by a large number of photons, $N$, during the time interval, $\Delta t$, while the acceleration system—i.e., the laser—is active.
-Assume that the sail has dimensions $4\times4\ \text{m}^2$, and that the laser system illuminates it with an intensity of $6{,}25\ \text{GW/m}^2$.
-
-d) Calculate the power of light incident on the sail.
-
-e) For how long, $\Delta t$, must the laser system remain active to accelerate the spacecraft to Proxima b as desired?
-Solar sails are made of very thin and strong materials, such as the polymer known as Kapton, widely used in space applications, which is stable up to $400\ ^\circ\text{C}$, has a density of $1{,}42\ \text{g/cm}^3$, and a specific heat capacity of $1090\ \text{J/kg·K}$. Kapton must have a multilayer coating that provides high reflectivity, although a small portion of the energy (approximately $10^{-11}$ times the incident radiation) will be absorbed, heating the material. Consider that the sheet has a thickness of $0{,}05$ micrometers.
-
-f) Calculate the temperature increase of the sail during the time it is illuminated by the laser.
-Given: speed of light in vacuum $c = 3\times10^5$ km/s.
+Calculate the velocity $v_0$, assuming that it is reached immediately. In reality, the velocity $v_0$ is not acquired immediately; instead, the vessel must be accelerated for a certain time $\Delta t$ using a constant force $F$ that acts on the sail.
+b) Express the force $F$ required to reach $v_0$ in terms of $\Delta t$.
+Light sails will use the radiation pressure of a laser beam emitted from Earth to generate the necessary thrust on the sail—a thrust much greater than that of solar radiation. To see how light can push a sail, you have to think of light as being made up of particles, photons, which have energy, $E$, and linear momentum, $p$, even though they have no mass, with the relationship between them being $p = E/c$, where $c$ is the speed of light. Consider that the sail behaves like a perfect mirror (equivalent to a rigid wall) and that the photons strike the sail perpendicularly.
+c)
+Obtain the expression for the force exerted on the sail by a large number of photons, $N$, over the time interval, $\Delta t$, during which the acceleration system—that is, the laser—is active. Assume that the sail has dimensions of $4\times4\ \text{m}^2$ and that the laser system illuminates it with an intensity of $6{,}25\ \text{GW/m}^2$.
+d) Calculate the power of the light incident on the candle.
+e)
+For how long will $\Delta t$ the laser system have to be on in order to propel the spacecraft to Proxima b as desired? Solar sails are made from very thin and strong materials, such as the polymer called Kapton, which is widely used in space applications; Kapton is stable up to $400\ ^\circ\text{C}$, has a density of $1{,}42\ \text{g/cm}^3$, and a specific heat of $1090\ \text{J/kg·K}$. Kapton must have a multilayer coating that gives it high reflectivity, although a small portion of the energy (about $10^{-11}$ times the incident radiation) will be absorbed, heating the material. Assume that the sheet has a thickness of $0{,}05$ microns. f) Calculate the temperature rise of the sail during the time it is illuminated by the laser. Data: speed of light in a vacuum $c = 3\times10^5$ km/s.
 
 1 https://breakthroughinitiatives.org/initiative/3
 
 P2. Solution
-a) The distance between Proxima b and Earth is 4.25 light-years, and the travel time from Earth must be 20 years; thus, the velocity at which the spacecraft moves (assumed constant) is
+a)
+The distance between Proxima b and Earth is 4.25 light-years, and the travel time from Earth must be 20 years, so the speed at which the spacecraft is moving (assumed to be constant) is
 
 $$v_0 = \frac{4{,}25}{20}c \quad\to\quad v_0 = 0{,}21c.$$
-(1)
 
-b) In uniformly accelerated motion starting from rest, we can obtain the acceleration from the change in velocity over a given time interval:
+(1)
+b) In uniformly accelerated motion starting from rest, we can obtain the acceleration a from
+of the change in speed over a given time interval,
 
 $$a = \frac{\Delta v}{\Delta t} = \frac{v_0 - 0}{\Delta t} = \frac{0{,}21c}{\Delta t},$$
-(2)
 
-so that the force expressed in SI units becomes
+(2) so that the force expressed in SI units will be as
 
-$$F = m\cdot a = 1{,}5\times10^{-3}\,\frac{0{,}21\times3\times10^8}{\Delta t} \quad\to\quad F = \frac{94500}{\Delta t}.$$
-(3)
-
-c) We can calculate the force from the linear momentum transferred by the photon to the solar sail,
-
-$N$, $\Delta p$,
+$$F = m\cdot a = 1{,}5\times10^{-3}\,\frac{0{,}21\times3\times10^8}{\Delta t} \quad\to\quad F = \frac{94500}{\Delta t}.$$ (3)
+c)
+We can calculate the force from the linear momentum transferred by the photon to the mirror sail, $N$, $\Delta p$,
 
 $$F = \frac{\Delta p}{\Delta t}.$$
 
-(4) Since each photon strikes with momentum $p$ and reflects back with the same magnitude of momentum in the opposite direction, the momentum transferred by the photon is $2p$; thus, we can calculate the average force produced by the collision of $N$ photons as
+(4) Since each photon impinges with momentum $p$ and is reflected with the same momentum in the opposite direction, the momentum transferred by the photon is $2p$, so we can calculate the average force produced by the collision of $N$ photons as
 
 $$F = \frac{N\cdot 2p}{\Delta t},$$
 
-(5)
-and, taking into account the relation $p = E/c$, we obtain
+(5) y, taking into account the relationship $p = E/c$, is obtained
 
 $$F = \frac{2NE}{c\Delta t}.$$
 
-(6)
-This calculation would not be correct if there were only a single particle, but since $N$ particles collide with the sail during the time $\Delta t$ that the laser is active, we can compute the average force on the sail over the entire duration, similarly to how pressure from gas molecules is calculated in a container wall.
-
-(d) The power collected by the sail can be computed as the product of the light intensity multiplied by the area of the sail,
+(6) This calculation would not be correct if there were only one particle, but since there are $N$ particles colliding with the sail during the time $\Delta t$ in which the laser is active, we can calculate the average force on the sail over the entire duration of that time, in a manner similar to that used in the study of the pressure exerted by the molecules of a gas on the wall of the container holding the gas.
+d) The power captured by the sail can be calculated as the product of the light intensity multiplied
+through the surface of the sail,
 
 $$P = I\cdot A = 6{,}25\times4\times4\ \text{GW} \quad\to\quad P = 100\ \text{GW}.$$ (7)
-
-(e)
-From the power incident on the sail, we can determine the energy received during the time $\Delta t$ that the laser is active due to collisions with the $N$ photons,
+e)
+Starting from the power incident on the sail, we can obtain the energy received over the time $\Delta t$ during which the laser is active due to the collision of the $N$ photons,
 
 $$NE = P\Delta t,$$
 
-(8)
-so that the force on the sail calculated in (6) can be expressed as
+(8) so that the force on the sail calculated in (6) can be expressed as
 
 $$F = \frac{2P}{c} = \frac{2\times10^{11}}{3\times10^8} = 667\ \text{N}.$$
 
 (9)
 
-Therefore, the time $\Delta t$ that the laser must be turned on is obtained from equation (3),
+Therefore, the time $\Delta t$ during which the laser must be on is obtained from equation (3),
 
 $$\Delta t = \frac{94500}{F} = \frac{94500}{667} \quad\to\quad \Delta t = 142\ \text{s}.$$
 
-(10)
-
-(f) The temperature change of the Kapton film is proportional to the heat, $Q$, absorbed by it,
+(10) f) The temperature variation of the Kapton film is proportional to the heat, $Q$, absorbed by the film,
 
 $$\Delta T = \frac{Q}{mc_e},$$
 
-(11)
-where $m$ is the mass of the candle and $c_e$ is the specific heat capacity of the material. The mass of the candle can be obtained from the density $\rho$ of Kapton, its thickness $d$, and its surface area $A$,
+(11) where $m$ is the mass of the sail and $c_e$ is the specific heat of the material. The mass of the sail can be obtained from the density $\rho$ of Kapton, the thickness $d$, and the surface area $A$,
 
 $$m = \rho A d.$$
 
-(12)
-The heat absorbed by the material will be
+(12) The heat absorbed by the material will be
 
 $$Q = 10^{-11}P\Delta t.$$
 
-(13)
-Substituting (12) and (13) into (11), we obtain
+(13) Substituting (12) and (13) into (11), we obtain
 
 $$\Delta T = \frac{10^{-11}P\Delta t}{\rho A d c_e} = \frac{10^{-11}\times10^{11}\times142}{1{,}42\times10^3\times4\times4\times0{,}05\times10^{-6}\times1090},$$
 
@@ -851,11 +703,17 @@ $$\Delta T = 115\ \text{K} = 115\ ^\circ\text{C}.$$
 
 (11)
 
-Currently, available technology does not allow the production of Kapton sheets as thin as those indicated in the problem, nor the creation of coatings with such high reflectance. These requirements, along with other challenges inherent to the Breakthrough Starshot mission, present a formidable scientific and technological challenge. This challenge will be addressed in the coming decades, and it is likely that some of the participants in this Physics Olympiad will contribute to advances in this field.
+Currently, available technology does not allow the production of Kapton sheets that are as thin as those specified in the exercise, nor the creation of coatings with reflectance as high as that specified in the exercise. These requirements, along with other challenges inherent in the Breakthrough Starshot mission, pose a formidable scientific and technological challenge. This challenge will be addressed over the coming decades, and it is likely that some of the participants in this Physics Olympiad will contribute to advances in this field.
+
+**Topic:** [[Conservation of Momentum]], [[Newtonian Mechanics]], [[Thermodynamics]]
+**Metodi:** [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Photon (object)|Photon]], [[Mirror (object)|Mirror]]
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1eNgr-xjyYDdb9Xk2r04cIKobNQ14mBXm/view)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2024 — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/cylinder,object/membrane,object/point-charge"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2024 — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/cylinder,object/membrane,object/point-charge,topic/electrostatics,topic/circuits,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -1060,55 +918,22 @@ $$F(x = 0) = \frac{q(V_p - V_0)}{\lambda} \quad\to\quad F(x = 0) = 3{,}52\times1
 
 <div class="qlang-split" data-lang="it"></div>
 
-P3. Modello fisico di un neurone.
-Il 25 ottobre 2023, è stato inaugurato nell'edificio Paraninfo dell'Università di Zaragoza un
-nuovo spazio espositivo permanente dedicato alla figura di Santiago Ramón y Cajal, Premio Nobel di
-Medicina nel 1906, in riconoscimento al suo lavoro sulla struttura del sistema nervoso. Il neurone
-La struttura nervosa è costituita da un elemento di base del sistema nervoso (Fig. 1). Attraverso l'asse viene trasmesso l'impulso
-Nervo dal corpo cellulare fino ai terminali dell'asse.
-Possiamo considerare l'asse come un cilindro circondato dalla
-membrana cellulare e riempimento da axoplasma, che è una soluzione di
-diversi ioni in acqua, tra cui Na+ e K+. L'esterno della
-La membrana dell'asse è circondata anche da una dissoluzione con diverse
-concentrazioni degli stessi ioni. Nella membrana c'è un insieme di
-Canali che consentono o bloccano il passaggio di ioni e proteine
-i quali sono chiamati pompe sodio-potassio, che estraggono il sodio e introducono il potassio,
-a scapito del consumo di energia metabolica.
-Quando il neurone è a riposo, la parete interna della membrana
-Il cellulare è caricato negativamente e la parete esterna è carica
-positivamente, con una differenza di potenziale elettrostatico
-$$V_0 = -70\ \text{mV}$$
-rispetto all'esterno della membrana. In questo momento di riposo, la
-concentrazione di ioni Na+ e K+ all'interno e all'esterno della
-la membrana è quella che viene mostrata nella tabella 1.
-In aggiunta all'effetto sugli ioni del potenziale elettrostatico, le
-Le differenze di concentrazione di ogni ione tra l'interno e l'esterno tendono a
-per essere uguali attraverso la membrana. Questo effetto può essere espresso da un potenziale $V_X$, che si vede
-Il potenziale di Nerst, determinato da
+P3. Modello fisico di un neurone. Lo scorso 25 ottobre 2023, nell'edificio Paraninfo dell'Università di Saragozza è stato inaugurato un nuovo spazio espositivo permanente dedicato alla figura di Santiago Ramón y Cajal, Premio Nobel per la Medicina nel 1906, in riconoscimento del suo lavoro sulla struttura del sistema nervoso. Il neurone costituisce l'elemento di base del sistema nervoso (Fig. 1). Attraverso l'assone viene trasmesso l'impulso nervoso dal corpo cellulare fino ai terminali dell'assone. Possiamo considerare l'assone come un cilindro circondato dalla membrana cellulare e riempito dall'assoplasma, che è una soluzione di vari ioni in acqua, tra cui spiccano Na+ e K+. L'esterno della membrana dell'assone è anch'esso circondato da una soluzione con diverse concentrazioni degli stessi ioni. Nella membrana vi è un insieme di canali che consentono o bloccano il passaggio degli ioni, e alcune proteine denominate pompe sodio-potassio, che estraggono il sodio e introducono il potassio, a spese del consumo di energia metabolica. Quando il neurone è a riposo, la parete interna della membrana cellulare è caricata negativamente e la parete esterna è caricata positivamente, con una differenza di potenziale elettrostatico $$V_0 = -70\ \text{mV}$$ rispetto dell'esterno della membrana. In questa situazione di riposo, la concentrazione degli ioni Na+ e K+ all'interno e all'esterno della membrana è quella mostrata nella Tabella 1. Oltre all'effetto del potenziale elettrostatico sugli ioni, le differenze di concentrazione di ciascun ione tra l'interno e l'esterno tendono a pareggiarsi attraverso la membrana. Questo effetto può essere espresso mediante un potenziale $V_X$, a cui è sottoposto l'ione X, denominato potenziale di Nernst, che è determinato da
 
 $$V_X = \frac{RT}{eN_A}\ln\frac{[X]_\text{ext}}{[X]_\text{int}},$$
 
-(1)
-con $R$ la costante dei gas ideali, $T$ la temperatura, $e$ l'unità di carico elementare, $N_A$ il numero di
-Avogadro, e $[X]_\text{int}$ e $[X]_\text{ext}$ le concentrazioni di ion X all'interno e all'esterno della membrana cellulare,
-rispettivamente.
-Il "duello" tra l'interazione elettrica e il gradiente di concentrazione di entrambi gli ioni tra l'interno
-e l'esterno cellulare risultano in una differenza di potenziale $V_X^\text{eff}$, denominata potenziale effettivo, diversa
-per ogni ion X, dato da
+(1) con $R$ la costante dei gas ideali, $T$ la temperatura, $e$ l'unità di carica elementare, $N_A$ il numero di Avogadro, e $[X]_\text{int}$ e $[X]_\text{ext}$ le concentrazioni dell'ione X all'interno e all'esterno della membrana cellulare, rispettivamente. Il "duello" tra l'interazione elettrica e il gradiente di concentrazione di entrambi gli ioni tra l'interno e l'esterno cellulare produce una differenza di potenziale $V_X^\text{eff}$, denominata potenziale effettivo, diversa per ciascun ione X, data da
 
 $$V_X^\text{eff} = V_X - V_0.$$
 
 (2)
 a)
-Con le concentrazioni di ioni Na+ e K+ mostrate in Tabella 1, si calcola il potenziale effettivo
-per ogni ione. Che effetto produrrà questo potenziale efficace su ogni ione su entrambi i lati della membrana?
-Considera che un ion K+ passa dall'interno all'esterno della membrana senza sperimentare alcun tipo di
-Raggiustamento, partendo dal riposo da un punto sull'asse dell'asse.
-b) Determina la velocità dell'ion K+ quando esce dalla membrana cellulare.
+Con le concentrazioni degli ioni Na+ e K+ mostrate nella Tabella 1, calcola il potenziale effettivo per ciascun ione. Quale effetto produrrà questo potenziale effettivo su ciascun ione su entrambi i lati della membrana? Si consideri che un ione K+ passa dall'interno all'esterno della membrana senza subire alcun tipo di attrito, partendo da fermo da un punto sull'asse dell'assone.
+b) Determina la velocità dell'ione K+ al momento in cui lascia la membrana cellulare.
 c)
-Quanto tempo ci vuole per il K+ per attraversare il raggio dell'axo?
+Quanto tempo impiega l'ione K+ a percorrere il raggio dell'assone?
 
-| Ion | Concentración $(\text{mol/m}^3)$ Interior | Concentración $(\text{mol/m}^3)$ Exterior |
+| Ione | Concentrazione $(\text{mol/m}^3)$ Interna | Concentrazione $(\text{mol/m}^3)$ Esterna |
 | --- | --- | --- |
 | Na+ | 15 | 145 |
 | K+ | 150 | 5 |
@@ -1117,65 +942,25 @@ Tabella 1
 
 Figura 1
 
-Quando uno stimolo nervoso arriva ad un punto dell'axo (che prendiamo come $x = 0$), la differenza di
-la potenziale della membrana a quel punto aumenta fino a $V_p = +40$ mV. Questa differenza di potenziale diminuisce
-con la distanza lungo l'asse fino a raggiungere il potenziale di riposo $V_0$ a causa di due effetti:
-che si perde attraverso la membrana a causa di canali ionici permanentemente aperti, caratterizzati da
-la cosiddetta conduzione per unità di area, $g_m \approx 0{,}01\ \text{k}\Omega^{-1}\text{cm}^{-2}$; e una resistenza lungo l'asse dovuta
-all'axoplasma, $R_L$, che è direttamente proporzionale alla resistenza del liquido intracellulare, $\rho_a$, alla lunghezza
-di un'asse, $L_a$, e inversamente proporzionale alla sezione trasversale dell'asse, $S_a$.
-d) Scrive l'espressione della resistenza elettrica $R_L$ in funzione di $\rho_a$, $L_a$ e del raggio dell'asse. Calcola il suo
-valore numerico.
-È possibile esprimere la differenza di potenziale lungo l'asse in funzione di λ come
+Quando uno stimolo nervoso raggiunge un punto dell'assone (che assumiamo come $x = 0$), la differenza di potenziale della membrana in quel punto aumenta fino a $V_p = +40$ mV. Questa differenza di potenziale diminuisce con la distanza lungo l'assone fino a raggiungere il potenziale di riposo $V_0$ a causa di due effetti: la corrente che si disperde attraverso la membrana a causa di canali ionici permanentemente aperti, caratterizzata dalla cosiddetta conduttanza per unità di area, $g_m \approx 0{,}01\ \text{k}\Omega^{-1}\text{cm}^{-2}$; e una resistenza lungo l'assone dovuta all'assoplasma, $R_L$, che è direttamente proporzionale alla resistività del liquido intracellulare, $\rho_a$, alla lunghezza dell'assone, $L_a$, e inversamente proporzionale alla sezione trasversale dell'assone, $S_a$.
+d) Scrivi l'espressione della resistenza elettrica $R_L$ in funzione di $\rho_a$, $L_a$ e del raggio dell'assone. Calcola la sua
+Valore numerico. È possibile esprimere la differenza di potenziale lungo l'assone in funzione di λ come
 
 $$V(x) = (V_p - V_0)e^{-x/\lambda},$$
 
-(3)
-dove $\lambda = 1/\sqrt{g_m R_L}$ è denominato "parametro spaziale", e indica la distanza percorsa da un corrente
-la sua energia elettrica per un debole stimolo prima che la maggior parte di esso sia persa attraverso la membrana.
+(3) da cui $\lambda = 1/\sqrt{g_m R_L}$ è denominato "parametro spaziale" e indica quale distanza percorre una corrente elettrica per uno stimolo debole prima che la maggior parte di essa vada persa attraverso la membrana.
 e)
-Ottenere il valore del parametro spaziale $\lambda$.
-f)
-Calcola il lavoro svolto su un ion Na+ per spostarlo da $x = 0$ a una distanza
-$x_m = 0{,}2$ cm.
-g)
-Ottenere l'espressione in funzione di $x$ della forza elettrica che agisce su un carico $q$ lungo l'asse
-a partire dal derivato (gradiente) del potenziale.
-Aiuto: Se $f(x) = a\cdot e^{b\cdot x}$ con $a$ e $b$ costanti, allora $\dfrac{df(x)}{dx} = a\cdot b\cdot e^{b\cdot x}$.
-h) Calcola il valore della forza che agisce nella direzione dell'asse dell'asse sull'ion Na+ situato nella
-posizione $x = 0$.
+Ottieni il valore del parametro spaziale $\lambda$. f) Calcola il lavoro compiuto su uno ione Na+ per spostarlo da $x = 0$ fino a una distanza di $x_m = 0{,}2$ cm. g) Ottieni l'espressione in funzione di $x$ della forza elettrica che agisce su una carica $q$ lungo l'assone a partire dalla derivata (gradiente) del potenziale. Aiuto: sia $f(x) = a\cdot e^{b\cdot x}$ con $a$ e $b$ costanti, allora $\dfrac{df(x)}{dx} = a\cdot b\cdot e^{b\cdot x}$. h) Calcola il valore della forza che agisce nella direzione dell'asse dell'assone su uno ione Na+ situato nella posizione $x = 0$.
 
-Dati:
-•
-Costante dei gas ideali: $R = 8{,}31\ \text{J mol}^{-1}\text{K}^{-1}$
-•
-Temperatura del corpo umano: $T_\text{cuerpo} = 37\ ^\circ\text{C}$.
-•
-Unità di carico elementare: $1e = 1{,}602\times10^{-19}$ C.
-•
-Numero di Avogadro: $N_A = 6{,}022\times10^{23}\ \text{mol}^{-1}$.
-•
-Diametro dell'asse: $D_A = 10\ \mu\text{m}$.
-•
-Masse atomiche: $m(\text{Na}) = 23\,\text{u}$, $m(\text{K}) = 39\,\text{u}$.
-•
-Unità di massa atomica: $1\,\text{u} = 1{,}66\times10^{-27}$ kg.
-•
-Resistenza del liquido intracellulare: $\rho_a = 60\ \Omega$ cm.
-•
-Longitud del axón: $L_a = 5$ mm.
+Dati: • Costante dei gas ideali: $R = 8{,}31\ \text{J mol}^{-1}\text{K}^{-1}$ • Temperatura del corpo umano: $T_\text{cuerpo} = 37\ ^\circ\text{C}$. • Unità di carica elementare: $1e = 1{,}602\times10^{-19}$ C. • Numero di Avogadro: $N_A = 6{,}022\times10^{23}\ \text{mol}^{-1}$. • Diametro dell'assone: $D_A = 10\ \mu\text{m}$. • Masse atomiche: $m(\text{Na}) = 23\,\text{u}$, $m(\text{K}) = 39\,\text{u}$. • Unità di massa atomica: $1\,\text{u} = 1{,}66\times10^{-27}$ kg. • Resistività del liquido intracellulare: $\rho_a = 60\ \Omega$ cm. • Lunghezza dell'assone: $L_a = 5$ mm.
 
 P3. Soluzione
 a)
-Con l'espressione (1), calcoliamo il potenziale di Nerst per ogni ione:
+Con l'espressione (1), calcoliamo il potenziale di Nernst per ciascun ione:
 
-$$V_{K^+} = \frac{RT}{eN_A}\ln\frac{[K^+]_\text{ext}}{[K^+]_\text{int}} = \frac{8{,}31\times310{,}15}{1{,}602\times10^{-19}\times6{,}022\times10^{23}}\ln\left(\frac{5}{150}\right) = -91\ \text{mV},$$
-(4)
+$$V_{K^+} = \frac{RT}{eN_A}\ln\frac{[K^+]_\text{ext}}{[K^+]_\text{int}} = \frac{8{,}31\times310{,}15}{1{,}602\times10^{-19}\times6{,}022\times10^{23}}\ln\left(\frac{5}{150}\right) = -91\ \text{mV},$$ (4)
 
-$$V_{Na^+} = \frac{RT}{eN_A}\ln\frac{[Na^+]_\text{ext}}{[Na^+]_\text{int}} = \frac{8{,}31\times310{,}15}{1{,}602\times10^{-19}\times6{,}022\times10^{23}}\ln\left(\frac{145}{15}\right) = 61\ \text{mV}.$$
-(5)
-Sostituendo il potenziale di Nerst nell'espressione (2) e considerando che il potenziale a riposo è
-$V_0 = -70\ \text{mV}$, otteniamo il potenziale effettivo per ogni ion:
+$$V_{Na^+} = \frac{RT}{eN_A}\ln\frac{[Na^+]_\text{ext}}{[Na^+]_\text{int}} = \frac{8{,}31\times310{,}15}{1{,}602\times10^{-19}\times6{,}022\times10^{23}}\ln\left(\frac{145}{15}\right) = 61\ \text{mV}.$$ (5) Sostituendo il potenziale di Nernst nell'espressione (2) e tenendo conto che il potenziale a riposo è $V_0 = -70\ \text{mV}$, si ottiene il potenziale effettivo per ciascun ione:
 
 $$V_{K^+}^\text{eff} = 21\ \text{mV},$$
 
@@ -1183,63 +968,48 @@ $$V_{K^+}^\text{eff} = 21\ \text{mV},$$
 
 $$V_{Na^+}^\text{eff} = -131\ \text{mV}.$$
 
-(7)
-Poiché il potenziale effettivo per il K+ è positivo, gli ioni K+ sperimenteranno una forza che tende a
-- E' il mio primo lavoro. Per il Na+ la situazione è l'opposto, poiché il potenziale effettivo è negativo, le
-Ioni di Na+ tendono a entrare nella cellula. Quando si aprono i canali ionici, si produce un flusso
-all'esterno di ioni K+ e un flusso verso l'interno di ioni Na+.
-b) All'interno della cellula, l'ion di K+ è a riposo e quindi ha solo energia potenziale,
-$E_{p,\text{int}} = qV_{K^+}^\text{eff}$. Tuttavia, all'esterno della cellula il potenziale è nullo, quindi tutta l'energia
-il potenziale iniziale sarà stato convertito in energia cinetica:
+(7) Poiché il potenziale effettivo per il K+ è positivo, gli ioni K+ subiranno una forza che tende a espellerli dalla cellula. Per il Na+ la situazione è opposta: essendo negativo il potenziale effettivo, gli ioni Na+ tendono a entrare nella cellula. Quando si apriranno i canali ionici, si avrà un flusso verso l'esterno di ioni K+ e un flusso verso l'interno di ioni Na+.
+b) All'interno della cellula, l'ione K+ è a riposo e, pertanto, possiede solo energia potenziale,
+$E_{p,\text{int}} = qV_{K^+}^\text{eff}$. Tuttavia, all'esterno della cellula il potenziale è nullo, per cui tutta l'energia potenziale iniziale sarà stata convertita in energia cinetica:
 
 $$E_{p,\text{int}} = E_{c,\text{ext}} \quad\to\quad qV_{K^+}^\text{eff} = \frac{1}{2}mv^2,$$
 
 (8)
 
-$$v = \sqrt{\frac{2qV_{K^+}^\text{eff}}{m}} = \sqrt{\frac{2\times1{,}602\times10^{-19}\times0{,}021}{39\times1{,}66\times10^{-27}}} \quad\to\quad v = 322{,}4\ \text{m/s}.$$
-(9)
+$$v = \sqrt{\frac{2qV_{K^+}^\text{eff}}{m}} = \sqrt{\frac{2\times1{,}602\times10^{-19}\times0{,}021}{39\times1{,}66\times10^{-27}}} \quad\to\quad v = 322{,}4\ \text{m/s}.$$ (9)
 c)
-L'ion K+ è sottoposto a forza elettrica e descrive un MRUA in cui la velocità e la velocità di
-La distanza percorsa (radio $r_a$ dell'asse) può essere espressa come segue:
+Sottoposto alla forza elettrica, lo ione K+ descrive un moto uniformemente accelerato in cui la velocità e la distanza percorsa (il raggio $r_a$ dell'assone) possono essere espresse nel modo seguente:
 
-$$\left.\begin{aligned} v &= at \\ r_a &= \tfrac{1}{2}at^2 \end{aligned}\right\} \to t = \frac{2r_a}{v} = \frac{2\times5\times10^{-6}}{322{,}4} \quad\to\quad t = 31\ \text{ns}.$$
-(10)
+$$\left.\begin{aligned} v &= at \\ r_a &= \tfrac{1}{2}at^2 \end{aligned}\right\} \to t = \frac{2r_a}{v} = \frac{2\times5\times10^{-6}}{322{,}4} \quad\to\quad t = 31\ \text{ns}.$$ (10)
 d) Possiamo esprimere la resistenza elettrica come:
 
 $$R_L = \rho_a\frac{L_a}{S_a}.$$
 
-(11)
-Considerando che l'asse è un cilindro, la sezione trasversale in funzione del raggio dell'asse verrà
-data da $S_a = \pi r_a^2$. Quindi
+(11) Considerando che l'assone è un cilindro, la sezione trasversale in funzione del raggio dell'assone sarà data da $S_a = \pi r_a^2$. Pertanto
 
 $$R_L = \rho_a\frac{L_a}{\pi r_a^2}.$$
 
 (12)
 
-Rimpiazzando in (12) i valori dei dati del problema,
+Sostituendo in (12) i valori dei dati del problema,
 
 $$R_L = 3{,}8\times10^7\ \Omega = 38\ \text{M}\Omega.$$
 
 (13)
 e)
-Substituendo nel termine $\lambda = 1/\sqrt{g_m R_L}$ i valori di $R_L$ e $g_m$ si ottiene
+Sostituendo nell'espressione $\lambda = 1/\sqrt{g_m R_L}$ i valori di $R_L$ e $g_m$ si ottiene
 
 $$\lambda = 0{,}05\ \text{cm}.$$
 
-(14)
-f)
-Il lavoro effettuato su un ion Na+ per spostarlo da $x = 0$ a $x_m = 0{,}2$ cm sarà dato da
+(14) f) Il lavoro compiuto su uno ione Na+ per spostarlo da $x = 0$ a $x_m = 0{,}2$ cm sarà dato da
 
 $$W = -q[V(x_m)-V(0)] = q(V_p - V_0)(1-e^{-x_m/\lambda}) \quad\to\quad W = 1{,}73\times10^{-20}\ \text{J}.$$
 
-(15)
-g)
-Ottieniamo l'espressione della forza elettrica dalla derivata del potenziale,
+(15) g) Otteniamo l'espressione della forza elettrica a partire dalla derivata del potenziale,
 
 $$F(x) = qE(x) = -q\frac{dV(x)}{dx} \quad\to\quad F(x) = \frac{q(V_p - V_0)}{\lambda}e^{-x/\lambda}.$$
 
-(16)
-h) sostituendo $x = 0$ nell'espressione (16),
+(16) h) Sostituendo $x = 0$ nell'espressione (16),
 
 $$F(x = 0) = \frac{q(V_p - V_0)}{\lambda} \quad\to\quad F(x = 0) = 3{,}52\times10^{-17}\ \text{N}.$$
 
@@ -1399,3 +1169,7 @@ $$F(x = 0) = \frac{q(V_p - V_0)}{\lambda} \quad\to\quad F(x = 0) = 3{,}52\times1
 ![[_attachments/2024 35 OAF 2024 PRUEBA TEORICA/2024 35 OAF 2024 PRUEBA TEORICA_p8_f5.png]]
 *anatomical illustration of a neuron*
 <!--fig:end-->
+**Topic:** [[Electrostatics]], [[Circuits]], [[Newtonian Mechanics]]
+**Metodi:** [[Electric Potential Method (metodo)|Electric Potential Method]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Differential Equations (metodo)|Differential Equations]], [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Membrane (object)|Membrane]], [[Point Charge (object)|Point Charge]]

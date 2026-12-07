@@ -10,6 +10,24 @@ pdf: gare di altri paesi/Canada/all/2026_CAP_Exam_with_solutions.pdf
 generator: llm-extracted
 tags:
   - kg/prova
+  - topic/newtonian-mechanics
+  - topic/electromagnetic-induction
+  - topic/circuits
+  - topic/geometric-optics
+  - topic/electrostatics
+  - topic/elasticity-e-materials
+  - topic/conservation-of-energy
+  - topic/thermodynamics
+  - topic/oscillations-e-waves
+  - topic/rigid-body-statics
+  - topic/magnetism
+  - topic/electromagnetism
+  - topic/kinetic-theory
+  - topic/fluid-mechanics
+  - topic/gravitation
+  - topic/astrophysics
+  - topic/wave-optics
+  - topic/modern-quantum-physics
 title: '[CAP 2026 National]'
 ---
 

@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 2002 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/sphere,object/tank-container"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 2002 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/sphere,object/tank-container,topic/fluid-mechanics,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -72,60 +72,77 @@ en el rango de temperaturas considerado.
 **Topic:** [[Fluid Mechanics]], [[Thermodynamics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Sphere (object)|Sphere]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Sphere (object)|Sphere]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1cdvd8WHWrOhW5gkTvpLY26FrBzUBXlpQ/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 1: Il Termometro di Galileo
+Problema 1: Il termometro di Galileo
 
-Alla ricerca di un metodo preciso di misurazione delle temperature, nell'anno 1597
-Galileo sviluppò il primo termometro scientifico. Sebbene con il passare degli anni lo sviluppo originale di Galileo sia cambiato, la sua forma attuale è essenzialmente la stessa di quella proposta dal sapiente italiano.
+Alla ricerca di un metodo preciso per misurare le temperature, nel 1597 Galileo sviluppò il primo termometro scientifico. Sebbene nel corso degli anni la concezione originale di Galileo sia andata mutando, la sua forma attuale è essenzialmente la stessa di quella proposta dal sapiente italiano.
 
-Il termometro di Galileo consiste in un tubo di vetro verticale, chiuso a entrambe le estremità, che contiene un liquido nel quale si trovano diverse sfere galleggianti, etichettate con diversi valori di temperatura (vedi figura allegata). Ognuna di queste sfere possiede un peso particolare. Il principio di funzionamento del termometro è basato sulla dilatazione e contrazione del liquido contenuto nel tubo, a causa dei suoi cambiamenti di temperatura. Come conseguenza di ciò, la densità del liquido varia con la temperatura, producendosi, così, cambiamenti nello stato di galleggiamento delle sfere. Questo ci indicherà i diversi valori di temperatura a cui si trova il liquido nel quale sono immerse le sfere.
+Il termometro di Galileo è costituito da un tubo di vetro verticale, chiuso alle due estremità, che contiene un liquido in cui si trovano diverse sfere galleggianti, contrassegnate da diversi valori di temperatura (vedi la figura allegata). Ciascuna di queste sfere ha un peso particolare. Il principio di funzionamento del termometro si basa sulla dilatazione e sulla contrazione del liquido contenuto nel tubo, dovute alle variazioni di temperatura di quest'ultimo. Di conseguenza, la densità del liquido varia con la temperatura, determinando così variazioni nello stato di galleggiamento delle sfere. Ciò ci indicherà i diversi valori di temperatura a cui si trova il liquido in cui le sfere sono immerse.
 
-Supponga che Lei debba progettare e costruire un termometro di Galileo. Per questo le viene fornito:
+Supponga di dover progettare e costruire un termometro di Galileo. A tal fine, le vengono forniti:
 
-1) una certa quantità di alcol, che dovrà essere usato come liquido in cui immergere le sfere; 2) cinque sfere vuote di 3 cm di diametro quando sono a $18\ ^\circ\text{C}$, di 6 gr di massa ciascuna e con parete di spessore trascurabile; 3) una certa quantità di acqua distillata con la quale potrà riempire le sfere in quantità diverse allo scopo di ottenere un peso differente per ciascuna di esse e 4) una tabella di densità per l'alcol a diverse temperature.
+1) una certa quantità di alcol, che dovrà utilizzare come liquido in cui si immergere
+le sfere; 2) cinque sfere vuote di 3 cm di diametro quando sono a $18\ ^\circ\text{C}$, di 6 g di massa ciascuna e con pareti di spessore trascurabile; 3) una certa quantità di acqua distillata con cui potrà riempire le sfere in quantità diverse al fine di ottenere un peso diverso per ciascuna di esse; e 4) una tabella delle densità dell'alcol a diverse temperature.
 
-Lei potrà chiudere facilmente ed ermeticamente ciascuna delle sfere in modo tale che il liquido contenuto in esse non possa fuoriuscire né evaporare. Inizialmente supporremo che il materiale con cui sono costruite le sfere non si dilati né si contragga con i cambiamenti di temperatura. Le etichette che userà per identificare ciascuna delle sfere hanno peso trascurabile.
+Potrà chiudere facilmente e ermeticamente ciascuna delle sfere in modo tale che il liquido in esse contenuto non possa fuoriuscire né evaporare. Inizialmente supporremo che il materiale con cui sono costruite le sfere non si dilati né si contragga in seguito alle variazioni di temperatura. Le etichette che userà per identificare ciascuna delle sfere hanno un peso trascurabile.
 
-a) Esprima la condizione di galleggiamento, per una qualsiasi delle sfere, a una certa data temperatura, $T$.
+a) Esprimi la condizione di galleggiamento, per una qualsiasi delle sfere, a una certa
+Temperatura fornita, $T$.
 
-b) Calcoli la massa d'acqua che deve mettere in ciascuna delle sfere affinché le stesse permettano di misurare le temperature di $18\ ^\circ\text{C}$, $20\ ^\circ\text{C}$, $22\ ^\circ\text{C}$, $24\ ^\circ\text{C}$ e $26\ ^\circ\text{C}$. Supponga che la densità dell'acqua distillata sia $1{,}0\ \text{gr/cm}^3$ e che non cambi con la temperatura in quell'intervallo.
+b) Calcoli la massa d'acqua che deve mettere in ciascuna delle sfere affinché le stesse
+Consentano di misurare le temperature di $18\ ^\circ\text{C}$, $20\ ^\circ\text{C}$, $22\ ^\circ\text{C}$, $24\ ^\circ\text{C}$ e $26\ ^\circ\text{C}$. Si supponga che la densità dell'acqua distillata sia $1{,}0\ \text{gr/cm}^3$ e che non vari con la temperatura in tale intervallo.
 
-c) Supponga ora di voler costruire il termometro di Galileo come uno strumento di misura più preciso. Per fare ciò ha deciso di tenere conto della dilatazione (o contrazione)
-del materiale con cui sono costruite le sfere. Il coefficiente di dilatazione volumetrica di quel materiale è $\alpha = 6{,}8\times10^{-5}\ 1/\!^\circ\text{C}$. Di quanto differiscono i valori di temperatura precedentemente assegnati a ciascuna delle sfere da quelli che si ottengono tenendo conto della dilatazione (o contrazione) delle sfere?
+c) Supponga ora di voler costruire il termometro di Galileo come uno strumento di
+Misurazione più precisa. A tal fine, ha deciso di tenere conto della dilatazione (o contrazione) del materiale con cui sono costruite le sfere. Il coefficiente di dilatazione volumetrica di tale materiale è $\alpha = 6{,}8\times10^{-5}\ 1/\!^\circ\text{C}$. Di quanto differiscono i valori di temperatura assegnati in precedenza a ciascuna sfera da quelli che si ottengono tenendo conto della dilatazione (o contrazione) delle sfere?
 
-Supponga in questo caso anche che la densità dell'acqua distillata sia costante nell'intervallo di temperature considerato.
+Si supponga, anche in questo caso, che la densità dell'acqua distillata sia costante nell'intervallo di temperature considerato.
+
+**Topic:** [[Fluid Mechanics]], [[Thermodynamics]]
+**Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Sphere (object)|Sphere]], [[Tank-Container (object)|Tank/Container]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1cdvd8WHWrOhW5gkTvpLY26FrBzUBXlpQ/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
 Problem 1: Galileo's Thermometer
 
-In search of a precise method of measuring temperatures, in the year 1597
-Galileo developed the first scientific thermometer. Although over the years Galileo's original development changed, its current form is essentially the same as that proposed by the Italian sage.
+In search of a precise method for measuring temperatures, in 1597 Galileo developed the first scientific thermometer. Although over the years Galileo's original design underwent changes, its current form is essentially the same as that proposed by the Italian scholar.
 
-Galileo's thermometer consists of a vertical glass tube, closed at both ends, containing a liquid in which several floating spheres are found, labeled with different temperature values (see attached figure). Each of these spheres has a particular weight. The operating principle of the thermometer is based on the expansion and contraction of the liquid contained in the tube, due to its temperature changes. As a consequence of this, the density of the liquid varies with temperature, thus producing changes in the floating state of the spheres. This will indicate the different temperature values at which the liquid in which the spheres are submerged is found.
+Galileo's thermometer consists of a vertical glass tube sealed at both ends, containing a liquid in which several floating spheres are situated; the spheres are labeled with different temperature values (see the attached figure). Each of these spheres has a specific weight. The thermometer operates on the principle of expansion and contraction of the liquid contained in the tube, caused by changes in its temperature. As a result, the density of the liquid varies with temperature, thereby causing changes in the floating state of the spheres. This will indicate the different temperature values at which the liquid in which the spheres are immersed is found.
 
-Suppose you must design and build a Galileo thermometer. For this, you are given:
+Suppose you have to design and build a Galileo thermometer. To this end, you are provided with:
 
-1) a certain amount of alcohol, which you should use as the liquid in which the spheres are submerged; 2) five empty spheres of 3 cm diameter when they are at $18\ ^\circ\text{C}$, of 6 g mass each and with negligibly thin walls; 3) a certain amount of distilled water with which you can fill the spheres in different amounts in order to obtain a different weight for each of them and 4) a table of densities for alcohol at different temperatures.
+1) A certain amount of alcohol, which must be used as the liquid in which they are submerged
+The spheres; 2) five empty spheres with a diameter of 3 cm when at $18\ ^\circ\text{C}$, each having a mass of 6 g and walls of negligible thickness; 3) a certain quantity of distilled water with which he will be able to fill the spheres in different amounts in order to give each of them a different weight; and 4) a table of densities for alcohol at different temperatures.
 
-You will be able to easily and hermetically close each of the spheres in such a way that the liquid contained in them cannot spill or evaporate. Initially we will assume that the material with which the spheres are made does not expand or contract with changes in temperature. The labels you will use to identify each of the spheres have negligible weight.
+You will be able to easily and hermetically close each of the spheres in such a way that the liquid contained within them cannot spill out or evaporate. Initially, we will assume that the material of which the spheres are made does not expand or contract with changes in temperature. The labels you will use to identify each of the spheres have negligible weight.
 
-a) Express the flotation condition, for any of the spheres, at a certain given temperature, $T$.
+a) Express the floating condition for any of the spheres, at a certain
+Given temperature, $T$.
 
-b) Calculate the mass of water that must be placed in each of the spheres so that they allow measuring the temperatures of $18\ ^\circ\text{C}$, $20\ ^\circ\text{C}$, $22\ ^\circ\text{C}$, $24\ ^\circ\text{C}$ and $26\ ^\circ\text{C}$. Assume that the density of distilled water is $1{,}0\ \text{gr/cm}^3$ and that it does not change with temperature in that range.
+b) Calculate the mass of water that must be placed in each of the spheres so that they
+Allow measuring the temperatures of $18\ ^\circ\text{C}$, $20\ ^\circ\text{C}$, $22\ ^\circ\text{C}$, $24\ ^\circ\text{C}$, and $26\ ^\circ\text{C}$. Assume that the density of distilled water is $1{,}0\ \text{gr/cm}^3$ and that it does not change with temperature within that range.
 
-c) Now suppose you want to build Galileo's thermometer as a more precise measuring instrument. To do this, you have decided to take into account the expansion (or contraction) of the material from which the spheres are made. The volumetric expansion coefficient of that material is $\alpha = 6{,}8\times10^{-5}\ 1/\!^\circ\text{C}$. By how much do the temperature values previously assigned to each of the spheres differ from those obtained when taking into account the expansion (or contraction) of the spheres?
+c) Now suppose you want to build Galileo's thermometer as an instrument of
+A more precise measurement. To this end, they have decided to take into account the expansion (or contraction) of the material with which the spheres are made. The volumetric expansion coefficient of that material is $\alpha = 6{,}8\times10^{-5}\ 1/\!^\circ\text{C}$. By how much do the temperature values previously assigned to each sphere differ from the values obtained when taking into account the expansion (or contraction) of the spheres?
 
-In this case also assume that the density of the distilled water is constant over the temperature range considered.
+Also in this case, assume that the density of distilled water is constant over the temperature range considered.
+
+**Topic:** [[Fluid Mechanics]], [[Thermodynamics]]
+**Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Sphere (object)|Sphere]], [[Tank-Container (object)|Tank/Container]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1cdvd8WHWrOhW5gkTvpLY26FrBzUBXlpQ/view)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 2002 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/tank-container"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 2002 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/tank-container,topic/newtonian-mechanics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -186,133 +203,87 @@ kg.
 **Topic:** [[Newtonian Mechanics]], [[Fluid Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1cdvd8WHWrOhW5gkTvpLY26FrBzUBXlpQ/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 2: Birra e altro...
+Problema 2: Birra e qualcos'altro...
 
-Un famoso pub vende birra in vasi di design proprio. Questi vasi sono di base
-quadrato di 10 cm di lato e 15 cm di altezza. La base del vasello è spessa 2 cm,
-mentre i muri laterali sono di 3 mm di spessore (vedere figura). I vasi sono
-di vetro di densità $2{,}6\ \text{g/cm}^3$.
-Un frequentatore, dopo aver consumato la sua birra, restituisce il vaso al cantinero,
-che si trova a 1,5 metri di distanza, facendogli scivolare sulla barra che è di legno
-cerata.
+Un noto pub vende birra in boccali dal design proprio. Questi boccali hanno una base quadrata con lato di 10 cm e altezza di 15 cm. La base del boccale ha uno spessore di 2 cm, mentre le pareti laterali hanno uno spessore di 3 mm (vedi figura). I boccali sono realizzati in vetro di densità $2{,}6\ \text{g/cm}^3$. Un avventore abituale, dopo aver consumato la propria birra, restituisce il boccale al barista, che si trova a 1,5 m di distanza, facendolo scivolare sul bancone in legno cerato.
 
-a) Determina il peso del vascello vuoto, supponendo che l'accelerazione della gravità
-in luogo è $9{,}8\ \text{m/s}^2$.
+a) Determina il peso del vaso vuoto supponendo che l'accelerazione di gravità
+Nel luogo è di $9{,}8\ \text{m/s}^2$.
 
-b) Calcolare la forza con cui il cliente deve spingere il vaso, supponendo che
-Inizialmente è a riposo, per fermarsi proprio davanti al cantinero.
-Supponiamo che il coefficiente di rottura dinamica tra vetro e legno
-La forza di cerea è di 0,19 e il cliente deve applicare alla vasca una forza costante durante i lavori.
-Prima 30 cm di percorso e poi lo rilascia.
+b) Calcoli la forza con cui il cliente deve spingere il vaso, supponendo che
+Inizialmente è in quiete, in modo che si fermi proprio di fronte al barista. Si supponga che il coefficiente di attrito dinamico tra il vetro e il legno cerato sia 0,19 e che il cliente applichi al bricco una forza costante durante i primi 30 cm di percorso e poi lo lasci andare.
 
-Il cantinero riempie il vassoio di birra (densizza della birra $1{,}004\ \text{g/cm}^3$) fino a 3 cm di
-il bordo superiore e restituisce il vasso al cliente. Sapendo che quando il vascello è accelerato
-la superficie del liquido non resterà orizzontale e supponendo che la birra è un
-liquido ideale,
+Il gestore del bar riempie la caraffa di birra (densità della birra $1{,}004\ \text{g/cm}^3$) fino a 3 cm dal bordo superiore e restituisce la caraffa al cliente. Sapendo che, quando la caraffa è accelerata, la superficie del liquido non rimane orizzontale, e supponendo che la birra sia un liquido ideale,
 
-c) Considerare un elemento di volume sulla superficie del liquido e graficare
-qualitativamente le forze che agiscono e l'accelerazione alla quale è sottoposta la massa
-di liquido contenuto in quel volume, mentre il vaso viene spinto dal cantinero.
-Sulla base di quel disegno, dimmi quale sia la forma che assume la superficie del liquido.
+c) Si consideri un elemento di volume sulla superficie del liquido e si tracci un grafico
+Qualitativamente, le forze che agiscono e l'accelerazione a cui è sottoposta la massa di liquido contenuta in quel volume, mentre il bricco viene spinto dal barista. Sulla base di quel disegno, dica quale forma assume la superficie del liquido.
 
-d) Calcolare all'angolo di inclinazione di un punto della superficie del liquido
-la superficie, rispetto al orizzonte, in funzione della sua accelerazione.
+d) Calcoli, in un punto della superficie del liquido, l'angolo di inclinazione di
+detta superficie, rispetto all'orizzontale, in funzione della sua accelerazione.
 
-e) Calcolare la forza massima che può essere applicata al vascello senza che si versa
-Birra.
+e) Calcoli la forza massima che si può applicare al vaso senza che il contenuto si rovesci.
+birra.
 
-f) Determina se, applicando tale forza massima, il cantinero può far arrivare il
-- Il vassoio davanti al cliente. (Suppone di nuovo che il cantinero applichi una forza
-(Sito di riferimento)
+f) Determinate se, applicando tale forza massima, il barista riesce a portare il bricco davanti al cliente. (Si supponga nuovamente che il barista applichi una forza costante nei primi 30 cm del percorso).
 
-Supponiamo che il cliente riceva una chiamata urgente e si ritira dal locale con uno di
-i vasi, con l'autorizzazione del cantinero, che sono stati riempiti di acqua fino a 3 cm di
-Il bordo superiore. Il vascello all'interno della macchina è fissato su una superficie orizzontale in modo che
-che il vassoio non scivolerà né si sepolgerà.
+Supponga ora che il cliente riceva una chiamata urgente e si allontani dal locale portando con sé uno dei bricchi, con l'autorizzazione del gestore del bar; il bricco è stato riempito d'acqua fino a 3 cm dal bordo superiore. All'interno dell'auto, il bricco viene fissato su una superficie orizzontale in modo che non scivoli né si rovesci.
 
-g) Calcolare la velocità massima con cui si può prendere una curva orizzontale di
-50 metri di radius senza che l'acqua si versa sul veicolo. Supponiamo che la macchina non
-scivola sulla curva, che la massa della macchina è di 1500 kg. e la massa del cliente è di 90
-kg.
+g) Calcoli la velocità massima con cui si può percorrere una curva orizzontale di 50 m di raggio senza che l'acqua all'interno del veicolo trabocchi. Si supponga che l'auto non slitti in curva, che la massa dell'auto sia di 1500 kg e che la massa del cliente sia di 90 kg.
 
-15 cm
-10 cm
+15 cm 10 cm
 
 **Topic:** [[Newtonian Mechanics]], [[Fluid Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1cdvd8WHWrOhW5gkTvpLY26FrBzUBXlpQ/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem two, beer and something else...
+Problem 2: Beer and Something More...
 
-A well-known pub sells beer in its own-designed jars. These jars are basic.
-square 10 cm on the side and 15 cm high. The bottom of the jar is 2 cm thick.
-whereas the side walls are 3 mm thick (see figure). The jars are
-hechos de vidrio de densidad $2{,}6\ \text{g/cm}^3$.
-A fellow-dweller, having consumed his beer, returns the jar to the waiter,
-It's about a mile away, and it's sliding over the wooden bar.
-waxed.
+A well-known pub sells beer in mugs of its own design. These mugs have a square base measuring 10 cm on each side and 15 cm in height. The base of the mug is 2 cm thick, while the side walls are 3 mm thick (see figure). The mugs are made of glass with a density of $2{,}6\ \text{g/cm}^3$. After drinking his beer, a regular patron returns the mug to the barman, who is 1.5 m away, sliding the mug along the bar, which is made of waxed wood.
 
-(a) Determine the weight of the empty jar assuming that the acceleration of gravity is
-in place is $9{,}8\ \text{m/s}^2$.
+a) Determine the weight of the empty jug assuming that the acceleration due to gravity
+At the location, it is $9{,}8\ \text{m/s}^2$.
 
-(b) Calculate the force with which the customer must push the jar, assuming that
-He's at rest initially, so he stops right in front of the waiter.
-Suppose that the dynamic friction coefficient between glass and wood
-The amount of wax is 0.19 and the customer applies a constant force to the pot during the
-First 30 cm of course and then you let it go.
+b) Calculate the force with which the customer must push the jar, assuming that
+Initially it is at rest, so that it comes to a stop right in front of the bartender. Suppose the coefficient of kinetic friction between the glass and the waxed wood is 0.19, and that the customer applies a constant force to the pitcher during the first 30 cm of its travel and then lets go of it.
 
-The canister fills the jar with beer (beer density $1{,}004\ \text{g/cm}^3$) up to 3 cm of the
-the upper edge and returns the jar to the customer. Knowing that when the jar is speeded up
-The surface of the liquid will not remain horizontal and assuming the beer is a
-ideal liquid,
+The bartender fills the jug with beer (beer density $1{,}004\ \text{g/cm}^3$) to 3 cm from the top rim and returns the jug to the customer. Knowing that when the jug is accelerating, the liquid surface will not remain horizontal, and assuming that the beer is an ideal fluid,
 
-(c) Consider a volume element on the surface of the liquid and draw a graph
-The quantity of the energy is measured by the force acting on it and the acceleration to which the mass is subjected.
-The volume of the liquid contained in the pot is kept constant while the pot is pushed by the waiter.
-Based on that drawing, tell me what shape the surface of the liquid takes.
+c) Consider a volume element at the liquid surface and plot it.
+Qualitatively, the forces acting and the acceleration to which the mass of liquid contained in that volume is subject while the jug is being pushed by the barman. Based on that drawing, state what shape the liquid surface takes.
 
-(d) Calculate at one point on the surface of the liquid the angle of inclination of
-the surface of the vehicle, relative to the horizontal, according to its acceleration.
+d) Calculate, at a point on the liquid surface, the angle of inclination of
+Said surface, relative to the horizontal, as a function of its acceleration.
 
-(e) Calculate the maximum force that can be applied to the jar without spilling
-- I'm not drinking beer.
+e) Calculate the maximum force that can be applied to the jar without causing it to spill.
+beer.
 
-(f) Determine whether, by applying this maximum force, the waiter can deliver the
-I'm putting the jar in front of the client. (Suppose again that the waiter applies force to the
-constant for the first 30 cm of the route).
+f) Determine whether, if that maximum force is applied, the bartender can get the pitcher to the front of the customer. (Assume again that the bartender applies a constant force over the first 30 cm of the movement.)
 
-Suppose now that the client receives an urgent call and leaves the premises carrying one of the
-jars, with the authorisation of the butcher, which have been filled with water up to 3 cm of the
-The upper edge. The jar inside the car is fixed on a horizontal surface in such a way that the car is
-That the jar will not slip or bury.
+Now suppose the customer receives an urgent call and leaves the premises carrying one of the jugs, with the bartender's permission; the jug has been filled with water to 3 cm below the top rim. Inside the car, the jug is secured on a horizontal surface so that it neither slides nor tips over.
 
-(g) Calculate the maximum speed at which a horizontal curve of
-50 meters radius without spilling water into the vehicle. Suppose the car doesn't
-It slides in the curve, which means the car's mass is 1500 kg. And the customer mass is 90.
-kg.
+g) Calculate the maximum speed at which a car can negotiate a horizontal curve with a radius of 50 m without the water in the vehicle spilling. Assume that the car does not slip on the curve, that the mass of the car is 1500 kg, and that the mass of the customer is 90 kg.
 
-15 cm
-10 cm
+15 cm 10 cm
 
 **Topic:** [[Newtonian Mechanics]], [[Fluid Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1cdvd8WHWrOhW5gkTvpLY26FrBzUBXlpQ/view)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 2002 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/manometer,object/pipe-tube"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 2002 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/manometer,object/pipe-tube,topic/geometric-optics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -502,227 +473,159 @@ en la botella sea $H_0$.
 **Topic:** [[Geometric Optics]], [[Fluid Mechanics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]], [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Graph Linearization (competenza)|Graph Linearization]]
-**Objects:** [[Manometer (object)|Manometer]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Manometer (object)|Manometer]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1cdvd8WHWrOhW5gkTvpLY26FrBzUBXlpQ/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 3: La città sommersa
+Problema 3: La Città Sommersa
 
-A diversi anni dalla fine del decennio degli Oscuri, la razza dei Brokos scoprì
-Il punto debole della cupola della Città Smersa.
-Questa città era un cilindro con una cupola molto sottile, apparentemente solo trasparente
-alla luce visibile, in forma di semisfera, con un raggio di 100 m (vedere figura). La città
-Contiene un'atmosfera di aria. La virtù della cupola era il suo materiale, impermeabile a tutto.
-tipo di proiettile meccanici ed elettromagnetici utilizzati dai loro nemici antichi,
-Brokos. Dopo molti tentativi, uno spione riuscì a violare il segreto della città, e
-Scoprì che la cupola era permeabile alle palle di paradiso. Con queste informazioni, i
-Brokos decise di attaccare con queste palline e successivamente con un laser di He-Ne. La
-La prima missione fu di disturbare il leader della città.
-Il compito è stato affidato a Brok, il fastidioso. Si trovava nell'acqua, proprio sopra il
-Vertice, $V$, della cupola, a 200 m di distanza da essa, sulla direzione verticale (vedere
-(Figura 1).
+A diversi anni dalla fine del Decennio dell'Oscurità, la razza dei Brokos scoprì il punto debole della cupola della Città Sommersa. Tale città era un cilindro con una cupola molto sottile, apparentemente trasparente solo alla luce visibile, a forma di semisfera, con un raggio di 100 m (vedi figura). La città conteneva un'atmosfera di aria. Il pregio della cupola risiedeva nel suo materiale, impermeabile a ogni tipo di proiettile meccanico ed elettromagnetico impiegato dai suoi nemici ancestrali, i Brokos. Dopo molti tentativi, una spia riuscì a violare il segreto della città e scoprì che la cupola era permeabile alle palline del paradiso. Con queste informazioni, i Brokos decisero di attaccare con tali palline e successivamente con un laser He-Ne. La prima missione fu infastidire il leader della città. Il compito fu assegnato a Brok, il fastidioso. Egli si posizionò nell'acqua, proprio sopra il vertice, $V$, della cupola, a una distanza di 200 m da essa, sulla direzione verticale (vedi figura).
 
-a) Brok vede il leader in città, sotto il vertice della cupola, a una distanza di
-200 metri dal vertice in linea verticale.
+a) Brok e il leader in città, sotto il vertice della cupola, a una distanza di
+200 m dal vertice secondo la verticale.
 
 Qual è la distanza reale dal vertice della cupola alla posizione del leader?
 
-Brok si distrae per un istante caricando le sue armi e quando guarda di nuovo, vede il leader che si
-Ha spostato in direzione orizzontale una distanza, che secondo lui è di 10 metri.
+Brok si distrae per un istante mentre carica le sue armi e, quando guarda di nuovo, vede il leader essersi spostato in direzione orizzontale di una distanza che, secondo lui, è di 10 m.
 
-b) Quanto è veramente spostato il leader?
+b) Quanto si è spostato davvero il leader?
 
-Come Brok non sapeva la fisica, chiede aiuto al centro di comando chiedendo quale direzione
-doveva puntare le armi per colpire il suo obiettivo.
+Poiché Brok non conosceva la fisica, chiese aiuto al centro di comando, domandando in quale direzione dovesse puntare le proprie armi per colpire il bersaglio.
 
-c) Con quale angolo, rispetto alla verticale, Brok deve puntare la sua arma che
-- Sparare pallottole da paradiso?
+c) Con quale angolo, rispetto alla verticale, deve puntare Brok la sua arma che
+Spara palline del paradiso?
 
-d) Brok era molto irritato, quindi decide di continuare a disturbare il leader ma ora con il suo
-Arma laser di He-Ne.
+d) Poiché Como Brok era molto fastidioso, decide di continuare a infastidire il leader, ma ora con il suo
+arma laser He-Ne.
 
-Con quale angolo, rispetto alla verticale, deve puntare Brok la sua pistola che spara
-Un raggio laser di He-Ne?
+Con quale angolo, rispetto alla verticale, deve puntare Brok la sua arma che spara un raggio laser He-Ne?
 
-Aiuti
+AIUTI
 
 Rifrazione della luce su una superficie sferica
 
-La legge di refraczione della luce in un'interfase sferica che separa due mezzi
-di ottica (media 1 e media 2) è la seguente:
+La legge di rifrazione della luce in un'interfaccia sferica che separa due mezzi ottici (mezzo 1 e mezzo 2) è la seguente:
 
 $$\frac{n_1}{S_o} + \frac{n_2}{S_i} = \frac{n_2 - n_1}{R}$$
 
-Se $n_1$ è l'indice di refraczione nel mezzo 1 (in cui si trova l'oggetto) e $n_2$ è il
-indice di refraczione in mezzo 2.
-$S_o$ è la distanza dall'oggetto a $V$, $S_i$ è la distanza dall'immagine a $V$ e $R$ è il raggio
-di curvatura.
+Siano $n_1$ l'indice di rifrazione nel mezzo 1 (in cui si trova l'oggetto) e $n_2$ l'indice di rifrazione nel mezzo 2. $S_o$ è la distanza dall'oggetto a $V$, $S_i$ è la distanza dall'immagine a $V$ e $R$ è il raggio di curvatura.
 
 Convenzione dei segni
 
-$S_o$ è positivo se l'oggetto si trova a sinistra di $V$.
-$S_i$ è positivo se l'immagine è a destra di $V$.
-$R$ è positivo se il centro di curvatura $C$ è situato a destra di $V$.
+$S_o$ è positivo se l'oggetto si trova a sinistra di $V$. $S_i$ è positivo se l'immagine si trova a destra di $V$. $R$ è positivo se il centro di curvatura $C$ si trova a destra di $V$.
 
-Valori dell'indice di refraczione per la luce visibile
+Valori dell'indice di rifrazione per la luce visibile
 
-Indice di refraczione dell'aria $n_1 = 1$
-Indice di refraczione dell'acqua $n_2 = 4/3$
+Indice di rifrazione dell'aria $n_1 = 1$ Indice di rifrazione dell'acqua $n_2 = 4/3$
 
 Altri aiuti
 
-1) Il laser He-Ne emette luce a lunghezza d'onda all'interno del range visibile.
-2) Considerate le palline ideali che non hanno alcun mezzo per farli rasare. Gli effetti della
-gravità possono essere disprezzati.
-3) Basta fare i conti considerando che $\alpha \cong \operatorname{sen}\alpha \cong \operatorname{tg}\alpha$.
+1) Il laser He-Ne emette luce con una lunghezza d'onda compresa nell'intervallo visibile.
+2) Si considerino palline ideali che non hanno attrito con alcun mezzo. Gli effetti della
+La gravità può essere trascurata. 3) Basta fare i conti considerando che $\alpha \cong \operatorname{sen}\alpha \cong \operatorname{tg}\alpha$.
 
-L'Olimpiade di Fisica del 2002
+Olimpiade Argentina di Fisica 2002
 
 OAF'2002
 
-PROBRA sperimentale - 21 ottobre 2002
+PROVA SPERIMENTALE - 21 ottobre 2002
 
-- Scrivi il tuo nome su tutti i fogli e elencali.
-- Ricorda che non puoi usare calcolatori programmabili né
-altri materiali non inclusi nella prova, diversi dagli utensili di
-Scrittura.
-- Prima di iniziare a risolvere un problema, leggi attentamente TUTTO il testo
-di cui sopra.
+- Scriva il suo nome su tutte le pagine e numeri le pagine.
+- Ricordi che non è possibile utilizzare calcolatrici programmabili né alcun
+Un altro materiale non incluso nella prova, oltre agli strumenti di scrittura. - Prima di iniziare a risolvere un problema, legga attentamente TUTTO l'enunciato dello stesso.
 
 Nome:
 
-Numero di fogli consegnati:
+Numero di fogli consegnati:.
 
 Prova sperimentale
 
-Conservazione dell'energia, flusso di liquidi e viscosità.
+Conservazione dell'energia, flusso dei liquidi e viscosità.
 
 1. Teoria
 
-Il flusso $Q$ di liquido che porta un tubo può essere espresso come
+La portata $Q$ del liquido trasportato da una tubazione può essere espressa come
 
 $$Q = v A \qquad [1]$$
 
-dove $v$ è la velocità del liquido in un punto del tubo e $A$ l'area della sezione
-il tubo transversale in quel punto. Se il liquido è incomprensibile, il flusso lungo
-di tutta la tubazione, che può essere di sezione variabile, è costante.
-La conservazione dell'energia applicata ad un elemento di volume di un
-Il tubo, se orizzontale, permette di ottenere la
-Next equazione
+dove $v$ è la velocità del liquido in un punto della tubazione e $A$ è l'area della sezione trasversale della tubazione in detto punto. Se il liquido è incomprimibile, la portata lungo tutta la tubazione, che può avere sezione variabile, è costante. D'altra parte, la conservazione dell'energia applicata a un elemento di volume di un liquido incomprimibile, nel caso in cui la tubazione sia orizzontale, permette di ottenere la seguente equazione
 
 $$\frac{p_1 - p_2}{\delta} = \frac{1}{2}\left(v_2^2 - v_1^2\right) + W_{1-2} \qquad [2]$$
 
-dove $(p_1, v_1)$ e $(p_2, v_2)$ indicano rispettivamente la pressione e la velocità dell'elemento di
-volume del liquido, quando è al punto 1 e al punto 2 del tubo. $\delta$ rappresenta la
-La densità del liquido, mentre $W_{1-2}$ è la perdita di energia cinetica, a causa della
-viscosità del liquido, quando l'elemento di volume del liquido va dal punto 1 al punto 2
-(vedi figura).
+Dove $(p_1, v_1)$ e $(p_2, v_2)$ indicano rispettivamente la pressione e la velocità dell'elemento di volume del liquido quando esso si trova nel punto 1 e nel punto 2 della tubazione. $\delta$ rappresenta la densità del liquido, mentre $W_{1-2}$ è la perdita di energia cinetica dovuta alla viscosità del liquido quando l'elemento di volume del liquido va dal punto 1 al punto 2 (vedi figura).
 
-La differenza di pressione tra i punti 1 e 2 può essere espressa in $p_1 - p_2 = g\delta(h_1 - h_2)$,
-dove $h_1$ e $h_2$ rappresentano le altezze di colonne di liquido nei tubi verticali
-(manometri) collegati al tubo rispettivamente ai punti 1 e 2, $g$ è la
-Accelerazione della gravità con cui la formula [2] è scritta come
+La differenza di pressione tra i punti 1 e 2 può essere espressa da $p_1 - p_2 = g\delta(h_1 - h_2)$, dove $h_1$ e $h_2$ rappresentano le altezze delle colonne di liquido nei tubi verticali (manometri) collegati alla tubazione nei punti 1 e 2 rispettivamente, $g$ è l'accelerazione di gravità, per cui la formula [2] si scrive come
 
 $$h_1 - h_2 = \frac{1}{2g}\left(v_2^2 - v_1^2\right) + \frac{W_{1-2}}{g} \qquad [3]$$
 
-Se la velocità del liquido al punto 1 è bassa rispetto a $v_2$, si può dimostrare che
-$W_{1-2} = \alpha v_2$, dove $\alpha$ è un coefficiente di proporzionalità. Quindi, chiarisce $\alpha$
-risulta:
+Se la velocità del liquido nel punto 1 è bassa rispetto a $v_2$, si può dimostrare che $W_{1-2} = \alpha v_2$, dove $\alpha$ è un coefficiente di proporzionalità. Pertanto, isolando $\alpha$ si ottiene:
 
 $$\frac{\alpha}{g} = \frac{h_1 - h_2}{v_2} - \frac{1}{2 g v_2}\left(v_2^2 - v_1^2\right) \qquad [4]$$
 
-Ora consideriamo il dispositivo sperimentale che ci occupa. Il liquido è acqua e è
-contenuti in una bottiglia di sezione $A_B$ e circolano attraverso un tubo di plastica e metallo di
-sezione ridotta. Ricordando che il flusso è costante, sia in bottiglia che lungo
-di tutta la tubazione, sappiamo che $v_B A_B = v_1 A_1 = v_2 A_2$, con cui [4] può essere riscritto come
+Consideriamo ora il dispositivo sperimentale in questione. Il liquido è acqua ed è contenuto in una bottiglia di sezione $A_B$; il liquido circola in una tubazione di plastica e metallo a sezione ridotta. Ricordando che la portata è costante sia nella bottiglia sia lungo tutta la tubazione, sappiamo che $v_B A_B = v_1 A_1 = v_2 A_2$, per cui [4] può essere riscritto come
 
 $$\frac{\alpha}{g} = \frac{A_2}{A_B}\frac{(h_1 - h_2)}{v_B} - \frac{A_B}{2 g A_2}\left[1 - \frac{A_2^2}{A_1^2}\right]v_B \qquad [5]$$
 
-dove $v_B$ rappresenta la velocità dell'acqua in bottiglia (ad esempio, da un punto della
-superficie orizzontale dell'acqua).
-In questo modo con l'espressione [5], conoscendo $A_B$, $A_1$, $A_2$, $g$ e misurando $h_1$, $h_2$ e $v_B$, si
-determina il valore di $\alpha$.
+dove $v_B$ rappresenta la velocità dell'acqua nella bottiglia (ad esempio, di un punto della superficie orizzontale dell'acqua). In questo modo, con l'espressione [5], conoscendo $A_B$, $A_1$, $A_2$, $g$ e misurando $h_1$, $h_2$ e $v_B$, si determina il valore di $\alpha$.
 
-2. Lista dei materiali
+2. Elenco dei materiali
 
-- Una bottiglia piena di acqua da cui uscirà un tubo orizzontale.
-- Due manometri di colonna d'acqua collegati al tubo a scala graduale in
-- Millimetri.
-- Una chiave per regolare il flusso d'acqua nel tubo.
-- Un tappo all'estremità del tubo per bloccare il flusso d'acqua.
-- Un cronometro. (Vedi foglio che ne spiega il funzionamento).
-- Un bicchiere di plastica in un altro vasetto più grande.
-- Fogli di carta bianca e millimetrica.
+- Una bottiglia piena d'acqua da cui esce una tubazione orizzontale.
+- Due manometri a colonna d'acqua applicati alla tubazione, con scala graduata in
+millimetri. - Una chiave per regolare la portata dell'acqua nella tubazione. - Un tappo all'estremità della tubazione per bloccare il flusso d'acqua. - Un cronometro. (Vedere la scheda in cui ne è spiegato il funzionamento). - Un bicchiere di plastica all'interno di un recipiente più grande. - Fogli di carta bianca e millimetrata.
 
 3. Procedura sperimentale
 
-Leggi TUTTE le istruzioni prima di iniziare
+Leggi TUTTE le istruzioni PRIMA di iniziare
 
-i) Verificare che il livello dell'acqua in bottiglia e nei due manometri sia lo stesso.
-(ii) Scaccia il tappo dall'estremità del tubo e regola la chiave di passaggio (torno con arenda)
-Saldato) in modo che si presenti una differenza di altezza tra le due colonne
-- Le manometrie.
+i) Verificare che il livello dell'acqua nella bottiglia e nei due manometri sia lo stesso. ii) Togliere il tappo dall'estremità della tubazione e regolare la valvola di passaggio (vite con rondella saldata) in modo che si verifichi una differenza di altezza tra le due colonne manometriche.
 
-(iii) Raccogli l'acqua che cade nel bicchiere di plastica.
+iii) Raccogli l'acqua che va cadendo nel bicchiere di plastica.
 
-(iv) Rimpostare il tappo senza modificare la posizione della chiave che regola la corrente e
-restituire al flacone l'acqua raccolta dal bicchiere.
+iv) Rimettere il tappo senza modificare la posizione della valvola che regola la portata e reimmettere nella bottiglia l'acqua raccolta nel bicchiere.
 
-v) Rimuovere il tappo, aspettare qualche secondo fino a quando $h_1 - h_2$ si stabilizza e misurare la temperatura
-altezza $H$ dell'acqua in bottiglia, a seconda del tempo, a partire da $H_0 = H(t=0)$ e fino a quando
-$H \approx H_0 - 2\,\text{cm}$ (il simbolo $\approx$ indica approssimativamente). Raccogliete questi dati in una tabella.
+v) Tiri di nuovo fuori il tappo, attenda qualche secondo finché $h_1 - h_2$ non si stabilizza, e misuri l'altezza $H$ dell'acqua nella bottiglia in funzione del tempo, a partire da $H_0 = H(t=0)$ e fino a $H \approx H_0 - 2\,\text{cm}$ (il simbolo $\approx$ indica approssimativamente). Raccolga questi dati in una tabella.
 
-vi) Riempi il tappo, rimetti l'acqua dal bicchiere nella bottiglia e ripeti v) ma ora
-per misurare $h_1$ in funzione del tempo. Raccogliete questi dati in una tabella.
-Ripetere la procedura per misurare $h_2$ in funzione del tempo. Raccoglie questi dati in una
-- La tavola.
-IMPORTANTE: Per misurare $h_1(t)$ e $h_2(t)$, accendi il cronometro quando il livello dell'acqua è in grado di diminuire
-in bottiglia è $H_0$.
+vi) Riposizionare il tappo, riportare l'acqua dal bicchiere nella bottiglia e ripetere la v), ma ora per misurare $h_1$ in funzione del tempo. Raccogliere questi dati in una tabella. Ripetere la procedura per misurare $h_2$ in funzione del tempo. Raccogliere questi dati in una tabella. IMPORTANTE: per misurare $h_1(t)$ e $h_2(t)$, avviare il cronometro quando il livello dell'acqua nella bottiglia sia $H_0$.
 
-4. Richieste
+4. Requisiti
 
-1- Graficare i dati ottenuti da $H$, $h_1$ e $h_2$ in base al tempo.
-2- Con l'aiuto dei grafici determina $h_1 - h_2$ e $v_B$.
-3- Calcolare $\alpha$ (con il suo errore) utilizzando l'equazione [5].
-4- Ripeti i punti 1, 2 e 3 precedenti per vari flussi (diversi $v_2$).
-5- Grafico $\alpha$ in funci
+1- Tracciare i grafici dei dati ottenuti da $H$, $h_1$ e $h_2$ in funzione del tempo. 2- Con l'aiuto dei grafici, determinare $h_1 - h_2$ e $v_B$. 3- Calcolare $\alpha$ (con il suo errore) utilizzando l'equazione [5]. 4- Ripetere i punti 1, 2 e 3 precedenti per diversi portate (diversi $v_2$). 5- Tracciare il grafico di $\alpha$ in funz
 
 **Topic:** [[Geometric Optics]], [[Fluid Mechanics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]], [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Graph Linearization (competenza)|Graph Linearization]]
-**Objects:** [[Manometer (object)|Manometer]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Manometer (object)|Manometer]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1cdvd8WHWrOhW5gkTvpLY26FrBzUBXlpQ/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 3: The Sunken City
+Problem 3: The Submerged City
 
-Several years after the end of the Decade of Darkness, the race of the Brokos discovered the weak point of the dome of the Sunken City.
-Said city was a cylinder with a very thin dome, apparently only transparent to visible light, in the shape of a hemisphere, with a radius of 100 m (see figure). The city contained an atmosphere of air. The virtue of the dome was its material, impermeable to every type of mechanical and electromagnetic projectile used by its ancestral enemies, the
-Brokos. After many attempts, a spy managed to breach the secret of the city, and discovered that the dome was permeable to paradise berries. With this information, the
-Brokos decided to attack with said berries and later with a He-Ne laser. The first mission was to annoy the leader of the city.
-The task was assigned to Brok, the annoying one. He positioned himself in the water, just above the vertex, $V$, of the dome, at a distance of 200 m from it, along the vertical direction (see figure).
+Several years after the end of the Decade of Darkness, the Brokos race discovered the weak point of the dome of the Submerged City. That city was a cylinder with a very thin dome that appeared to be transparent only to visible light; the dome was hemispherical, with a radius of 100 m (see figure). The city contained an atmosphere of air. The dome's virtue lay in its material, which was impermeable to all types of mechanical and electromagnetic projectiles used by its ancestral enemies, the Brokos. After many attempts, a spy managed to breach the city's secret and discovered that the dome was permeable to paradise beads. With this information, the Brokos decided to attack using those beads and subsequently using a He-Ne laser. The first mission was to annoy the city's leader. The task was assigned to Brok the Annoyer. He positioned himself in the water, directly above the vertex, $V$, of the dome, 200 m away from it, along the vertical direction (see figure).
 
-a) Brok sees the leader in the city, below the vertex of the dome, at a distance of
+a) Brok and the leader in the city, beneath the apex of the dome, at a distance of
 200 m from the vertex along the vertical.
 
-What is the real distance from the vertex of the dome to the leader's position?
+What is the actual distance from the apex of the dome to the leader's position?
 
-Brok is distracted for an instant loading his weapons and when he looks again, he sees the leader who has moved in the horizontal direction a distance , which according to him, is 10 m.
+Brok gets distracted for a moment while loading his weapons, and when he looks again, he sees that the leader has moved horizontally a distance which, according to him, is 10 m.
 
-b) How much has the leader really moved?
+b) How far has the leader actually moved?
 
-Since Brok didn't know physics, he asks the command center for help by asking in which direction he should aim his weapons to hit his target.
+Since Brok didn't know physics, he asked the command center for help, inquiring in which direction he should aim his weapons to hit his target.
 
-c) At what angle, with respect to the vertical, must Brok aim his weapon that shoots paradise berries?
+c) At what angle, relative to the vertical, must Brok aim his weapon that
+Do little balls of paradise disappear?
 
-d) Since Brok was very annoying, he decides to keep bothering the leader but now with his He-Ne laser weapon.
+d) Since Brok was very annoying, he decides to keep annoying the leader, but now with his
+He-Ne laser weapon.
 
-At what angle, with respect to the vertical, must Brok aim his weapon that shoots a He-Ne laser beam?
+At what angle, relative to the vertical, must Brok aim his weapon that fires a He-Ne laser beam?
 
-HINTS
+ASSISTANCE
 
 Refraction of light at a spherical surface
 
@@ -730,105 +633,92 @@ The law of refraction of light at a spherical interface separating two optical m
 
 $$\frac{n_1}{S_o} + \frac{n_2}{S_i} = \frac{n_2 - n_1}{R}$$
 
-Where $n_1$ is the refractive index in medium 1 (where the object is located) and $n_2$ is the refractive index in medium 2.
-$S_o$ is the distance from the object to $V$, $S_i$ is the distance from the image to $V$, and $R$ is the radius of curvature.
+Let $n_1$ be the refractive index in medium 1 (in which the object is located), and $n_2$ be the refractive index in medium 2. $S_o$ is the distance from the object to $V$, $S_i$ is the distance from the image to $V$, and $R$ is the radius of curvature.
 
-Sign convention
+Convention of Signs
 
-$S_o$ is positive if the object is to the left of $V$.
-$S_i$ is positive if the image is to the right of $V$.
-$R$ is positive if the center of curvature $C$ is to the right of $V$.
+$S_o$ is positive if the object is to the left of $V$. $S_i$ is positive if the image is to the right of $V$. $R$ is positive if the center of curvature $C$ is to the right of $V$.
 
 Refractive index values for visible light
 
-Refractive index of air $n_1 = 1$
-Refractive index of water $n_2 = 4/3$
+Refractive index of air $n_1 = 1$ Refractive index of water $n_2 = 4/3$
 
-Other hints
+Other aids
 
 1) The He-Ne laser emits light with a wavelength within the visible range.
-2) Consider ideal small balls that have no friction with any medium. The effects of gravity can be neglected.
-3) It is sufficient to do the calculations considering that $\alpha \cong \operatorname{sen}\alpha \cong \operatorname{tg}\alpha$.
+2) Consider ideal small balls that have no friction with any medium. The effects of the
+Gravities can be neglected. 3) It is sufficient to do the calculations assuming that $\alpha \cong \operatorname{sen}\alpha \cong \operatorname{tg}\alpha$.
 
-ARGENTINE PHYSICS OLYMPIAD 2002
+2002 Argentine Physics Olympiad
 
 OAF'2002
 
 EXPERIMENTAL TEST - October 21, 2002
 
-- Write your name on all sheets and number them.
-- Remember that programmable calculators and any other material not included in the test, apart from writing utensils, may not be used.
-- Before starting to solve a problem, read carefully ALL of its statement.
+- Write your name on all pages and number them.
+- Remember that programmable calculators cannot be used, nor any
+Any other material not included in the test, apart from writing utensils. - Before starting to solve a problem, read the entire problem statement carefully.
 
 Name:
 
-Number of sheets submitted:.
+Number of sheets delivered:.
 
 Experimental Test
 
-Conservation of energy, liquid flow and viscosity.
+Conservation of energy, fluid flow, and viscosity.
 
 1. Theory
 
-The flow rate $Q$ of liquid carried by a pipe can be expressed as
+The flow rate $Q$ of liquid carried by a pipeline can be expressed as
 
 $$Q = v A \qquad [1]$$
 
-where $v$ is the velocity of the liquid at a point in the pipe and $A$ the cross-sectional area of the pipe at that point. If the liquid is incompressible, the flow rate along the entire pipe, which may have variable cross-section, is constant.
-On the other hand, the conservation of energy applied to a volume element of an incompressible liquid, in the case where the pipe is horizontal, allows the following equation to be obtained
+where $v$ is the velocity of the liquid at a point in the pipe and $A$ is the cross-sectional area of the pipe at that point. If the liquid is incompressible, the flow rate along the entire pipe—which may have a variable cross-section—is constant. On the other hand, the application of the conservation of energy to a volume element of an incompressible liquid, in the case where the pipe is horizontal, makes it possible to obtain the following equation
 
 $$\frac{p_1 - p_2}{\delta} = \frac{1}{2}\left(v_2^2 - v_1^2\right) + W_{1-2} \qquad [2]$$
 
-where $(p_1, v_1)$ and $(p_2, v_2)$ indicate respectively the pressure and velocity of the volume element of the liquid, when it is at point 1 and at point 2 of the pipe. $\delta$ represents the density of the liquid, while $W_{1-2}$ is the loss of kinetic energy, due to the viscosity of the liquid, when the volume element of the liquid goes from point 1 to 2 (see figure).
+where $(p_1, v_1)$ and $(p_2, v_2)$ denote respectively the pressure and velocity of the fluid volume element when it is at point 1 and at point 2 of the pipeline. $\delta$ represents the density of the fluid, whereas $W_{1-2}$ is the loss of kinetic energy due to the viscosity of the fluid when the fluid volume element moves from point 1 to point 2 (see figure).
 
-The pressure difference between points 1 and 2 can be expressed by $p_1 - p_2 = g\delta(h_1 - h_2)$, where $h_1$ and $h_2$ represent the heights of liquid columns in the vertical tubes (manometers) connected to the pipe at points 1 and 2 respectively, $g$ is the acceleration of gravity, with which formula [2] is written as
+The pressure difference between points 1 and 2 can be expressed by $p_1 - p_2 = g\delta(h_1 - h_2)$, where $h_1$ and $h_2$ represent the heights of liquid columns in the vertical tubes (manometers) connected to the pipeline at points 1 and 2, respectively, $g$ is the acceleration due to gravity, so formula [2] is written as
 
 $$h_1 - h_2 = \frac{1}{2g}\left(v_2^2 - v_1^2\right) + \frac{W_{1-2}}{g} \qquad [3]$$
 
-If the velocity of the liquid at point 1 is low compared with $v_2$, it can be shown that
-$W_{1-2} = \alpha v_2$, where $\alpha$ is a proportionality coefficient. Therefore, solving for $\alpha$ gives:
+If the velocity of the liquid at point 1 is low compared with $v_2$, it can be shown that $W_{1-2} = \alpha v_2$, where $\alpha$ is a proportionality coefficient. Therefore, solving for $\alpha$ gives:
 
 $$\frac{\alpha}{g} = \frac{h_1 - h_2}{v_2} - \frac{1}{2 g v_2}\left(v_2^2 - v_1^2\right) \qquad [4]$$
 
-Let us now consider the experimental device at hand. The liquid is water and is contained in a bottle of cross-section $A_B$ and circulates through a plastic and metal pipe of reduced cross-section. Recalling that the flow rate is constant, both in the bottle and along the entire pipe, we know that $v_B A_B = v_1 A_1 = v_2 A_2$, with which [4] can be rewritten as
+Let us now consider the experimental setup in question. The liquid is water and is contained in a bottle with cross-section $A_B$; the water flows through a plastic-and-metal pipe of reduced cross-section. Recalling that the flow rate is constant both inside the bottle and along the entire pipe, we know that $v_B A_B = v_1 A_1 = v_2 A_2$, so [4] can be rewritten as
 
 $$\frac{\alpha}{g} = \frac{A_2}{A_B}\frac{(h_1 - h_2)}{v_B} - \frac{A_B}{2 g A_2}\left[1 - \frac{A_2^2}{A_1^2}\right]v_B \qquad [5]$$
 
-where $v_B$ represents the velocity of the water in the bottle (for example, at a point on the horizontal surface of the water).
-In this way, with expression [5], knowing $A_B$, $A_1$, $A_2$, $g$ and measuring $h_1$, $h_2$ and $v_B$, the value of $\alpha$ is determined.
+where $v_B$ represents the water velocity in the bottle (for example, at a point on the horizontal water surface). Thus, using expression [5], given $A_B$, $A_1$, $A_2$, $g$ and measuring $h_1$, $h_2$, and $v_B$, the value of $\alpha$ is determined.
 
-2. List of materials
+2. Bill of Materials
 
-- A bottle filled with water from which a horizontal pipe comes out.
-- Two water-column manometers attached to the pipe with a scale graduated in millimeters.
-- A valve to regulate the water flow in the pipe.
-- A stopper at the end of the pipe to block the water flow.
-- A stopwatch. (See the sheet where its operation is explained).
-- A plastic cup inside a larger container.
-- Sheets of white and graph paper.
+- A bottle full of water from which a horizontal pipe emerges.
+- Two water-column manometers attached to the pipe, with a graduated scale in
+Millimeters. - A valve for regulating the water flow in the pipe. - A plug at the end of the pipe to block the water flow. - A stopwatch. (See the sheet that explains how it works). - A plastic cup inside a larger container. - Sheets of white and graph paper.
 
 3. Experimental procedure
 
-Read ALL the instructions BEFORE starting
+Read ALL the instructions BEFORE you begin
 
-i) Verify that the water level in the bottle and in the two manometers is the same.
-ii) Remove the stopper from the end of the pipe and regulate the valve (screw with welded washer) so that a height difference appears between the two manometric columns.
+i) Verify that the water level in the bottle and in the two manometers is the same. ii) Remove the plug from the end of the pipe and adjust the gate valve (screw with welded washer) so that a height difference appears between the two manometric columns.
 
-iii) Collect the water that is falling into the plastic cup.
+iii) Collect the water as it drips into the plastic cup.
 
-iv) Put the stopper back without changing the position of the valve that regulates the flow and return the water collected in the cup to the bottle.
+iv) Reinsert the cap without changing the position of the flow-control valve, and return the water collected in the glass to the bottle.
 
-v) Remove the stopper again, wait a few seconds until $h_1 - h_2$ stabilizes and measure the height $H$ of the water in the bottle, as a function of time, starting from $H_0 = H(t=0)$ and until
-$H \approx H_0 - 2\,\text{cm}$ (the symbol $\approx$ indicates approximately). Record these data in a table.
+v) Remove the stopper again, wait a few seconds until $h_1 - h_2$ stabilizes, and measure the height $H$ of the water in the bottle as a function of time, starting from $H_0 = H(t=0)$ and continuing until $H \approx H_0 - 2\,\text{cm}$ (the symbol $\approx$ indicates approximately). Record these data in a table.
 
-vi) Replace the stopper, return the water from the glass to the bottle and repeat v) but now to measure $h_1$ as a function of time. Record these data in a table.
-Repeat the procedure to measure $h_2$ as a function of time. Record these data in a table.
-IMPORTANT: To measure $h_1(t)$ and $h_2(t)$ start the stopwatch when the water level in the bottle is $H_0$.
+vi) Put the stopper back in, return the water from the glass to the bottle, and repeat v), but now to measure $h_1$ as a function of time. Record these data in a table. Repeat the procedure to measure $h_2$ as a function of time. Record these data in a table. IMPORTANT: To measure $h_1(t)$ and $h_2(t)$, start the stopwatch when the water level in the bottle is $H_0$.
 
 4. Requirements
 
-1- Plot the data obtained for $H$, $h_1$ and $h_2$ as a function of time.
-2- With the help of the graphs determine $h_1 - h_2$ and $v_B$.
-3- Calculate $\alpha$ (with its error) using equation [5].
-4- Repeat points 1, 2 and 3 above for various flow rates (various $v_2$).
-5- Plot $\alpha$ as a funct
+1- Plot the data obtained from $H$, $h_1$, and $h_2$ as a function of time. 2- Using the graphs, determine $h_1 - h_2$ and $v_B$. 3- Calculate $\alpha$ (including its error) using equation [5]. 4- Repeat steps 1, 2, and 3 above for various flow rates (various $v_2$). 5- Plot $\alpha$ as a function
+
+**Topic:** [[Geometric Optics]], [[Fluid Mechanics]]
+**Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]], [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Graph Linearization (competenza)|Graph Linearization]]
+**Objects:** [[Manometer (object)|Manometer]], [[Pipe-Tube (object)|Pipe/Tube]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1cdvd8WHWrOhW5gkTvpLY26FrBzUBXlpQ/view)

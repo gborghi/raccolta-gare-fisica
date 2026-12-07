@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OPhO 2024 — Invitational Theory — Quesito 1" data-tags="kg/prova,paese/International,comp/OPhO,topic/electromagnetism,argomento/elettromagnetismo,difficolta/5,multidisciplina/multi,object/point-charge,object/resistor,object/photon"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OPhO 2024 — Invitational Theory — Quesito 1" data-tags="kg/prova,paese/International,comp/OPhO,topic/electromagnetism,argomento/elettromagnetismo,difficolta/5,multidisciplina/multi,object/point-charge,object/resistor,object/photon,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -76,55 +76,54 @@ The process works as follows. We shine photons of energy $\hbar(\omega_z + \omeg
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Particelle scritte**
+**Particelle Incorniciate**
 
-Una trappola di penning è un dispositivo utilizzato per memorizzare particelle cariche utilizzando campi magnetici statici e elettrici. In questo problema esamineremo il movimento di un ione all'interno della trappola.
+Una trappola di Penning è un dispositivo utilizzato per immagazzinare particelle cariche mediante campi magnetici ed elettrici statici. In questo problema esamineremo il moto di uno ione all'interno della trappola.
 
 ### 1.1
 
-**(a)** La trappola è un cilindro, parallelo all'asse $z$, con origine al centro. Dentro, il potenziale elettrico è
-$$V = V_0\,\frac{z^2 - r^2}{2d^2},$$
-dove $d$ è la dimensione caratteristica della trappola. Per generare il campo quadrupolo all'interno, ci sono due set di elettrodi: due cappucci finali e l'elettrodo anello, che sono tenuti alla differenza potenziale $V_0$, e sono solidi di rivoluzione. Per un diagramma, si riferisce alla parte e). La distanza minima tra le cappe finali deve essere $2z_0$ e il diametro interno più piccolo dell'anello deve essere $2r_0$.
+**(a)** La trappola è un cilindro, parallelo all'asse $z$, con l'origine al centro. All'interno, il potenziale elettrico è
+$$V = V_0\,\frac{z^2 - r^2}{2d^2},$$, dove $d$ è la dimensione caratteristica della trappola. Per generare il campo quadrupolare all'interno, ci sono due insiemi di elettrodi: due tappi terminali e l'elettrodo anulare, che sono mantenuti a una differenza di potenziale di $V_0$ e sono solidi di rivoluzione. Per uno schema, si veda la parte (e). Sia $2z_0$ la distanza minima tra i tappi terminali e $2r_0$ il diametro interno minimo dell'anello.
 
-- Prendere una sezione incrociata parallela all'asse $z$ attraverso l'origine. Quali sono le equazioni della sezione trasversale dell'anello e degli elettrodi endcap?
-- Esprimere $d$ in termini di $r_0$ e $z_0$.
+- Traccia una sezione trasversale parallela all'asse $z$ e passante per l'origine. Quali sono le equazioni della sezione trasversale degli elettrodi ad anello e a tappo terminale?
+- Esprimi $d$ in funzione di $r_0$ e $z_0$.
 
-**(b)** Il campo magnetico $\mathbf{B} = B_0\hat{z}$ è omogeneo all'interno della trappola. Supponiamo che abbiamo una particella con carica $q$ e massa $m$. Supponiamo che la sua velocità sia non relativistica e trascuriamo la perdita di energia da radiazioni. Per il resto del problema, supponiamo che $q$ sia positivo.
+**(b)** Il campo magnetico $\mathbf{B} = B_0\hat{z}$ è omogeneo all'interno della trappola. Supponiamo di avere una particella con carica $q$ e massa $m$. Si assuma che la sua velocità sia non relativistica e si trascuri la perdita di energia dovuta alla radiazione. Per il resto del problema, si assuma che $q$ sia positivo.
 
-- Il movimento dell'asse $z$ è armonico. Trova la frequenza angolare $\omega_z$.
-- Scrivere l'equazione differenziale del movimento nel piano $xy$.
-- Supponiamo che $\omega_z = 0$. Risolvi l'equazione differenziale e trova la frequenza angolare del movimento $\omega_c$. Questa è la frequenza del ciclotrone.
+- Il moto sull'asse $z$ è armonico semplice. Determina la frequenza angolare $\omega_z$.
+- Scrivi l'equazione differenziale del moto nel piano $xy$.
+- Supponiamo $\omega_z = 0$. Risolvi l'equazione differenziale e determina la frequenza angolare del moto $\omega_c$. Questa è la frequenza del ciclotrone.
 
-In genere $\omega_c \gg \omega_z$. Supponiamo questo per il resto del problema.
+Tipicamente, $\omega_c \gg \omega_z$. Si assuma questo per il resto del problema.
 
-**(c)** Il movimento dell'elettrone nel piano $xy$ consiste in due movimenti circolari uniformi separati sovrapposti l'uno all'altro. Uno è il moto di ciclotrone e l'altro è il moto di magnetron. Trova espressioni per le frequenze angolari del movimento del ciclotrone e del movimento del magnetrone, in termini di $\omega_z$ e $\omega_c$.
+**(c)** Il moto dell'elettrone nel piano $xy$ consiste in due moti circolari uniformi distinti sovrapposti l'uno all'altro. Uno è il moto ciclotronico e l'altro è il moto magnetronico. Determinare le espressioni delle frequenze angolari del moto ciclotronico e del moto magnetronico in funzione di $\omega_z$ e $\omega_c$.
 
 ### 1.2
 
-**(d)** Consideriamo ora gli effetti della radiazione. In genere il moto di magnetron ha una frequenza molto inferiore a quella del moto di ciclotrone, quindi lo smorzamento del moto di magnetron è trascurabile. La potenza irradiata da una particella accelerante è:
+**(d)** Ora considereremo gli effetti della radiazione. Tipicamente, il moto del magnetron ha una frequenza molto inferiore a quella del moto ciclotronico, per cui il decadimento del moto del magnetron è trascurabile. La potenza irradiata da una particella in accelerazione è:
 $$P = \frac{q^2 a^2}{6\pi\varepsilon_0 c^3}.$$
 
-- L'energia dell'orbita decade come $e^{-t/\gamma_c}$. Trova $\gamma_c$.
-- Ora consideriamo l'ammortizzazione delle radiazioni del movimento assiale. L'energia dell'oscillazione decade come $e^{-t/\gamma_z}$. Trova $\gamma_z$.
+- L'energia dell'orbita decresce come $e^{-t/\gamma_c}$. Trova $\gamma_c$.
+- Ora si consideri lo smorzamento radiativo del moto assiale. L'energia dell'oscillazione decresce come $e^{-t/\gamma_z}$. Si determini $\gamma_z$.
 
-**(e)** Per un elettrone a tipico $\omega_c$, $\gamma_c$ è abbastanza piccolo, consentendo un facile ammortizzazione. Tuttavia, $\gamma_z$ è molto più grande, e per un protone, l'ammortizzazione radiologica è insignificante. Per raffreddare le particelle di grandi dimensioni, viene utilizzato un circuito. Prendiamo in considerazione l'ammortizzazione assiale.
+**(e)** Per un elettrone a un tipico $\omega_c$, $\gamma_c$ è piuttosto piccolo, il che consente un smorzamento facile. Tuttavia, $\gamma_z$ è molto più grande e, per un protone, lo smorzamento da radiazione è trascurabile. Per raffreddare le particelle grandi, si utilizza invece un circuito. Consideriamo innanzitutto lo smorzamento assiale.
 
-Le oscillazioni dell'ion inducono cariche di immagine nell'elettrodo, che possono essere interpretate come corrente $I$. Vedi il seguente circuito:
+Le oscillazioni dell'ione inducono cariche immagini nell'elettrodo, le quali possono essere interpretate come una corrente $I$. Si veda il seguente circuito:
 
 ![[OPhO_2024_Invitational_Theory_p5_f1.png]]
 
-Potresti ignorare il potenziale quadrupolo in questa parte.
+In questa parte, puoi trascurare il potenziale quadrupolare.
 
-- Ci sarà una differenza potenziale di $IR$ tra la cappa finale e l' anello (così come l' altra cappa finale). In questo modo si produce un campo elettrico $E\hat{z}$ proporzionale a $I$ all'interno della trappola. Trova $E$ fino a un fattore costante $\kappa$, che dipende dalla geometria degli elettrodi. *Signore: * se le cappe finali sono piani piatti infiniti, $\kappa$ è uguale a 1.
-- Considerate la potenza perduta attraverso la resistenza. Usare questo per derivare la forza sull'ion, $f = -m\zeta\dot{z}$. Scrivere un'espressione per $\zeta$.
+- Tra il tappo terminale e l'anello (nonché l'altro tappo terminale) ci sarà una differenza di potenziale di $IR$. Ciò genererà all'interno della trappola un campo elettrico $E\hat{z}$ proporzionale a $I$. Determinare $E$, a meno di un fattore costante $\kappa$, che dipende dalla geometria degli elettrodi. *Suggerimento:* se i tappi terminali sono piani infiniti, $\kappa$ è uguale a 1.
+- Si consideri la potenza dissipata nel resistore. Si utilizzi questa per ricavare la forza agente sull'ione, $f = -m\zeta\dot{z}$. Si scriva un'espressione per $\zeta$.
 
-**(f)** In conclusione, consideriamo come raffreddare il movimento del magnetrone (riducendo il suo raggio).
+**(f)** In conclusione, considereremo come raffreddare il moto del magnetron (ridurne il raggio).
 
-- Trova l'energia totale del moto di magnetron. Supponiamo $z = 0$.
+- Determina l'energia totale del moto del magnetron. Supponi $z = 0$.
 
-Il processo funziona così: si inviano fotoni di energia $\hbar(\omega_z + \omega_m)$, che interagiscono con lo ione. I numeri quantistici del movimento $z$ e del moto di magnetron siano rispettivamente $k$ e $l$. In seguito, la transizione di raffreddamento è da $(k, l) \to (k+1, l-1)$ e la transizione di riscaldamento è da $(k, l) \to (k-1, l+1)$. Usando la meccanica quantistica, possiamo derivare che queste accadono a tassi proporzionali rispettivamente a $(k+1)l$ e $k(l+1)$. Il movimento del magnetrone sarà raffreddato fino a $l = k$, punto in cui sarà in equilibrio, senza che la temperatura cambi a lungo termine.
+Il processo funziona nel modo seguente. Irradiamo fotoni di energia $\hbar(\omega_z + \omega_m)$, i quali interagiscono con l'ione. Siano $k$ e $l$ i numeri quantici rispettivamente del moto $z$ e del moto del magnetrone. Allora, la transizione di raffreddamento parte da $(k, l) \to (k+1, l-1)$, e la transizione di riscaldamento parte da $(k, l) \to (k-1, l+1)$. Utilizzando la meccanica quantistica, possiamo dedurre che tali transizioni avvengono con tassi proporzionali rispettivamente a $(k+1)l$ e $k(l+1)$. Il moto del magnetrone verrà raffreddato fino a $l = k$; a quel punto sarà in equilibrio e non ci sarà alcuna variazione termica a lungo termine.
 
-- Ora deriveremo l'energia di equilibrio del moto di magnetron. Supponiamo che, a equilibrio, i movimenti axiali e magnetroni siano rispettivamente a temperature $T_z$ e $T_m$. Mentre continuiamo a illuminare i fotoni, consideriamo il cambiamento di entropia. Usare questo per derivare $T_m$ in termini di $\omega_m$, $\omega_z$ e $T_z$.
+- Ora deriveremo l'energia di equilibrio del moto magnetronico. Si supponga che, all'equilibrio, i moti assiale e magnetronico si trovino a temperature pari rispettivamente a $T_z$ e $T_m$. Mentre continuiamo a irradiare fotoni, si consideri la variazione di entropia. Si utilizzi questa per derivare $T_m$ in funzione di $\omega_m$, $\omega_z$ e $T_z$.
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1RJ_qIR9t_tKq42wNvZXZNUiF7sloXszn/view)
 **Topic:** [[Electromagnetism]], [[Electrostatics]]
@@ -134,7 +133,7 @@ Il processo funziona così: si inviano fotoni di energia $\hbar(\omega_z + \omeg
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OPhO 2024 — Invitational Theory — Quesito 2" data-tags="kg/prova,paese/International,comp/OPhO,topic/fluid-mechanics,argomento/fluidi,difficolta/5,multidisciplina/multi,object/bubble,object/gas"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OPhO 2024 — Invitational Theory — Quesito 2" data-tags="kg/prova,paese/International,comp/OPhO,topic/fluid-mechanics,argomento/fluidi,difficolta/5,multidisciplina/multi,object/bubble,object/gas,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -205,7 +204,7 @@ Se la bolla inizia a raggio $R_0$, trova il tempo approssimativo $\tau$ fino a q
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OPhO 2024 — Invitational Theory — Quesito 3" data-tags="kg/prova,paese/International,comp/OPhO,topic/astrophysics,argomento/gravitazione-e-astrofisica,difficolta/5,multidisciplina/multi,object/star,object/planet"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OPhO 2024 — Invitational Theory — Quesito 3" data-tags="kg/prova,paese/International,comp/OPhO,topic/astrophysics,argomento/gravitazione-e-astrofisica,difficolta/5,multidisciplina/multi,object/star,object/planet,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -278,7 +277,7 @@ Supponiamo che si verifichino alcune fluttuazioni di densità, che portano quest
 
 **(e)** Trova la velocità angolare $\omega$ della nuvola, supponendo che la nuvola ruota uniformemente. Prendete il momento angolare totale della nuvola a $\sqrt{\langle L^2 \rangle}\,\hat{z}$, che avete trovato nella parte (b).
 
-**(f)** Qual è la nuova temperatura della nube, $T'$?
+**(f)** What is the new temperature of the cloud, $T'$?
 
 ### 3.3
 
@@ -290,7 +289,7 @@ Per le ultime due parti, supponiamo che il potenziale gravitazionale sia quadrat
 
 **(h)** Supponiamo che tutto il materiale rimanente, alcune particelle $N$ a temperatura $T'$, iniziino a fissarsi in un gas. Qual è il valore atteso per $r^2$, la distanza tra queste particelle e l'asse di rotazione, una volta raggiunti i loro stati più stabili?
 
-**(i)** Qual è la varianza approssimativa dell'inclinazione orbitale di questo materiale residuo — che alla fine inizia a formare asteroidi e pianeti? (a prima ordine in $\omega^2$)
+**(i)** What is the approximate variance in the orbital inclination for this leftover material — that eventually begins to form asteroids and planets? (a prima ordine in $\omega^2$)
 
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1RJ_qIR9t_tKq42wNvZXZNUiF7sloXszn/view)
 **Topic:** [[Astrophysics]], [[Gravitation]]
@@ -300,7 +299,7 @@ Per le ultime due parti, supponiamo che il potenziale gravitazionale sia quadrat
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OPhO 2024 — Invitational Theory — Quesito 4" data-tags="kg/prova,paese/International,comp/OPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/5,multidisciplina/multi,object/spring,object/atom"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OPhO 2024 — Invitational Theory — Quesito 4" data-tags="kg/prova,paese/International,comp/OPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/5,multidisciplina/multi,object/spring,object/atom,topic/oscillations-e-waves,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 

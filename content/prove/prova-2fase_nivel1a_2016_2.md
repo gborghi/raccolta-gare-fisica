@@ -12,6 +12,10 @@ pdf: >-
 cluster: Fisica Moderna
 n_problemi: '8'
 tags:
+  - topic/newtonian-mechanics
+  - topic/fluid-mechanics
+  - topic/oscillations-e-waves
+  - topic/thermodynamics
   - kg/prova
   - anno/2016
   - paese/Brasile

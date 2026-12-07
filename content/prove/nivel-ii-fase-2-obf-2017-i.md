@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2017 · Fase 2 · Livello II — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/block,object/inclined-plane,object/spring"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2017 · Fase 2 · Livello II — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/block,object/inclined-plane,object/spring,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -38,15 +38,10 @@ Determine:
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 1 (esclusiva per la prima elementare) - La figura seguente mostra un
-un esperimento ludico che consente di lanciare un blocco, partendo dalla base di un
-piano inclinato di 30°, con la spinta di un sistema di molla. Um
-sensore di velocità installato vicino alla base di questo piano registra i valori
-di velocità del blocco: V1 = 4 m/s in salita e V2 = 3 m/s in discesa.
-Determina:
+Domanda 1 (esclusiva per gli alunni della 1ª serie) - La figura sottostante mostra un esperimento ludico che consente di lanciare un blocco, partendo dalla base di un piano inclinato di 30°, con l'impulso fornito da un sistema a molle. Un sensore di velocità installato vicino alla base di questo piano registra i valori della velocità del blocco: V1 = 4 m/s in salita e V2 = 3 m/s in discesa. Determina:
 
-- **A.** Il coefficiente di attrito tra il blocco e il piano, se esistente.
-- **B.** La distanza d, in metri, percorsa dal blocco all'ascesa del piano.
+- **A.** Il coefficiente di attrito tra il blocco e il piano, qualora esista.
+- **B.** La distanza d, in metri, percorsa dal blocco durante la salita del piano inclinato.
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -56,15 +51,10 @@ Determina:
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 1 (exclusive to first-year students) - The figure below shows a
-A playful experiment that allows the launch of a block from the base of a
-a 30° slope, with the thrust of a spring system. Um
-Speed sensor installed near the base of this plane records the values
-The speed of the block: V1 = 4 m/s at the rise and V2 = 3 m/s at the descent.
-Determine:
+Question 1 (exclusive to 1st-year students) - The figure below shows a playful experiment that allows a block to be launched from the base of a 30° inclined plane, with the impulse provided by a spring system. A speed sensor installed near the base of this plane records the block's speed values: V1 = 4 m/s on the way up and V2 = 3 m/s on the way down. Determine:
 
-- **A.** The friction coefficient between the block and the plane, if any.
-- **B.** The distance d in metres travelled by the block as it ascends the plane.
+- **A.** The coefficient of friction between the block and the plane, if any.
+- **B.** The distance d, in meters, traveled by the block while ascending the plane.
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -74,7 +64,7 @@ Determine:
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2017 · Fase 2 · Livello II — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2017 · Fase 2 · Livello II — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -100,43 +90,29 @@ o volume do cubo.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Question 2 (esclusiva per la prima elementare)
-E' stato un problema. Un cubo massiccio di un metro di largo è stato
-spinto da un individuo lungo una distanza su una superficie
-- Rude. Sapendo che il lavoro svolto da questo individuo è stato di 1000 J e si è speso
-200 J di calore. Determina la quota di energia, in joules, trasferita dal
-individuo per un cubo di 5 dm di spina all'interno del cubo citato. Ammette che
-il movimento è MRUV e l'energia è distribuita uniformemente per
-il volume del cubo.
-3
+Domanda 2 (esclusiva per gli studenti del 1st Year) – Gli studenti di fisica si sono trovati di fronte al seguente problema: un cubo solido con spigolo di 1 m è stato spinto da un individuo per una certa distanza su una superficie ruvida. Sapendo che il lavoro compiuto dall'individuo è stato di 1000 J e che sono stati spesi 200 J in calore, determina la quantità di energia, in joule, trasferita dall'individuo a un cubo con spigolo di 5 dm, all'interno del cubo citato. Si assuma che il moto sia di tipo MRUV e che l'energia sia distribuita uniformemente nel volume del cubo. 3
 
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Conservation Laws (metodo)|Conservation Laws]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1G_1aeafqqAveYGinZ6X4PekF9eZOPf_u/view)
+**Risposta:** **100 J** \* · *risposta dubbia: dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 2 (exclusive for first-year students)  Physics students
-They had the following problem: A massive cube, one meter wide, was
-pushed by an individual over a distance on a surface
-It's rough. Knowing that the work done by the individual was 1000 J and spent
-200 j in heat. Determine the energy particle in joules transferred by the
-individual to a cube, 5 dm of edge, inside the said cube. Admit that
-the movement is MRUV and the energy is evenly distributed to
-the volume of the cube.
-3
+Question 2 (exclusive to 1st-year students) – Physics students encountered the following problem: A solid cube with an edge length of 1 m was pushed by an individual over a certain distance on a rough surface. Given that the work done by the individual was 1000 J and 200 J was expended as heat, determine the amount of energy, in joules, transferred by the individual to a cube with an edge length of 5 dm, inside the aforementioned cube. Assume that the motion is uniformly accelerated rectilinear motion and that the energy is distributed uniformly throughout the volume of the cube. 3
 
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Conservation Laws (metodo)|Conservation Laws]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1G_1aeafqqAveYGinZ6X4PekF9eZOPf_u/view)
+**Answer:** **100 J** \* · *doubtful answer: deduced, not official*
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2017 · Fase 2 · Livello II — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/piston"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2017 · Fase 2 · Livello II — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/piston,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -159,37 +135,29 @@ deslocamento, em centímetros, sofrido pelo êmbolo do freio. Desprezar atritos.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 3  La figura seguente mostra un sistema di frenatura semplificato di una
-- Roto. Consente all'operatore di applicare una forza al pistone di comando la cui area è
-sezione è di 100 $mm^2$, spostandola di 2 cm. Questo aumento della pressione si
-trasmette integralmente a tutti i punti di questo liquido, spingendo l'embolo del
-un freino, di 400 $mm^2$ di superficie, che agisce sulla spina di frenatura della ruota. Determina il
-spostamento in centimetri, subito dal pendolo del freno. Spregettare gli scontri.
+Domanda 3 – La figura sottostante mostra un sistema semplificato di frenatura di una ruota. Si assuma che l'operatore applichi una forza sul pistone di comando, avente un'area di sezione di 100 $mm^2$, spostandolo di 2 cm. Questo aumento di pressione si trasmette integralmente a tutti i punti di questo fluido, spingendo il pistone del freno, avente un'area di 400 $mm^2$, che agisce sulla pastiglia del freno della ruota. Determinare lo spostamento, in centimetri, subito dal pistone del freno. Si trascurino gli attriti.
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Piston (object)|Piston]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1G_1aeafqqAveYGinZ6X4PekF9eZOPf_u/view)
+**Risposta:** **0,5 cm** · *risposta dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 3  The figure below shows a simplified braking system of a
-It's a wheel. Allow the operator to apply a force to the control piston whose area
-The section is 100 $mm^2$, moving it by 2 cm. This increase in pressure is
-The water is then pumped to all points of this liquid, pushing the plunger into the
-brake, of 400 $mm^2$ area, acting on the wheel brake pad. Determine the
-displacement in centimetres, suffered by the brake lining. Disdain for friction.
+Question 3 – The figure below shows a simplified braking system for a wheel. Assume that the operator applies a force to the control piston, which has a cross-sectional area of 100 $mm^2$, causing it to move 2 cm. This increase in pressure is transmitted entirely to all points in this fluid, pushing the brake piston, which has an area of 400 $mm^2$, and which acts on the wheel's brake pad. Determine the displacement, in centimeters, experienced by the brake piston. Negligible friction.
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Piston (object)|Piston]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1G_1aeafqqAveYGinZ6X4PekF9eZOPf_u/view)
+**Answer:** **0,5 cm** · *deduced answer, not official*
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2017 · Fase 2 · Livello II — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/heat-engine,object/gas"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2017 · Fase 2 · Livello II — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/heat-engine,object/gas,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -214,15 +182,9 @@ durante a operação de um ciclo.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 4  Macchine termiche che possono trasformare il calore in energia
-La cinetica ha segnato l'inizio della rottura del paradigma sociale per quanto riguarda il trasporto
-di carichi e persone. Tale periodo fu conosciuto come rivoluzione industriale. O
-Lo studio dei motori è stato di grande importanza per l'invenzione di tali macchine.
-Supponiamo che una macchina termico ipotetica operi in cicli, secondo il
-4
+Domanda 4 – Le macchine termiche in grado di trasformare il calore in energia cinetica segnarono l'inizio della rottura del paradigma sociale relativo al trasporto di merci e persone. Tale periodo divenne noto come Rivoluzione Industriale. Lo studio dei motori fu di somma importanza per l'invenzione di tali macchine. Si supponga che una macchina termica ipotetica operi in cicli, secondo il 4
 
-il diagramma successivo. Determina il lavoro (in joule) svolto da questa macchina
-durante l'operazione di un ciclo.
+Diagramma seguente. Determina il lavoro (in joule) compiuto da questa macchina durante l'esecuzione di un ciclo.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
@@ -232,15 +194,9 @@ durante l'operazione di un ciclo.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 4  Thermal machines that can convert heat into energy
-The first of these was the development of the new model of transportation.
-of cargo and people. This period became known as the Industrial Revolution. O
-The study of engines was of utmost importance for the invention of such machines.
-Suppose a hypothetical thermal machine operates in cycles, as
-4
+Question 4 – Thermal machines capable of converting heat into kinetic energy marked the beginning of the shift in the social paradigm regarding the transport of cargo and people. This period became known as the Industrial Revolution. The study of engines was of paramount importance for the invention of such machines. Suppose a hypothetical thermal machine operates in cycles, according to the 4
 
-Here's the chart. Determine the work (in joule) performed by this machine
-during the operation of a cycle.
+The following diagram. Determine the work (in joules) done by this machine during one cycle of operation.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
@@ -250,7 +206,7 @@ during the operation of a cycle.
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2017 · Fase 2 · Livello II — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/mirror"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2017 · Fase 2 · Livello II — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/mirror,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -275,29 +231,29 @@ a distância, em segundo-luz, entre a Terra e a Lua.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 5  L'interazione di un campo elettrico con un campo magnetico spiega
-la natura delle onde elettromagnetiche o delle onde luminose. La seconda luce è la
-Distanza che questa onda luminosa percorre in un secondo nel vuoto. Un polso luminoso è
-emesso dalla terra e riflesso da uno specchio di grande potenza riflessiva,
-La missione di un'astronave sulla luna, in uno dei suoi viaggi, è stata ricevuta da
-ritorna sulla Terra 2,6 s dopo l'emissione, come indicato nella figura seguente. Determina
-La distanza, a seconda luce, tra la Terra e la Luna.
-5
+Domanda 5 – L'interazione tra un campo elettrico e un campo magnetico spiega la natura delle onde elettromagnetiche o delle onde luminose. Il secondo-luce è la distanza che questa onda luminosa percorre in 1 s nel vuoto. Un impulso luminoso viene emesso dalla Terra e riflesso da uno specchio ad alta capacità riflettente, collocato sulla Luna da una sonda spaziale durante uno dei suoi viaggi; l'impulso viene ricevuto di nuovo sulla Terra 2,6 s dopo la sua emissione, come indica la figura seguente. Determina la distanza, in secondi-luce, tra la Terra e la Luna. 5
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1G_1aeafqqAveYGinZ6X4PekF9eZOPf_u/view)
+**Risposta:** **1,3 segundo-luz** · *risposta dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Question 5** – The interaction of an electric field with a magnetic field explains the nature of electromagnetic waves or light waves. The light-second is the distance that this light wave travels in 1 s in a vacuum. A light pulse is emitted from the Earth and reflected by a mirror, with high reflecting power, placed on the Moon by a space probe, on one of its journeys, being received back on Earth 2.6 s after its emission, as shown in the following figure. Determine the distance, in light-seconds, between the Earth and the Moon.
-5
+Question 5 – The interaction of an electric field with a magnetic field explains the nature of electromagnetic waves or light waves. A light-second is the distance that this light wave travels in 1 s in a vacuum. A light pulse is emitted from Earth and reflected by a highly reflective mirror placed on the Moon by a spacecraft during one of its voyages; the pulse is received back on Earth 2.6 s after being emitted, as shown in the following figure. Determine the distance, in light-seconds, between Earth and the Moon. 5
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Unit Conversion (competenza)|Unit Conversion]]
+**Objects:** [[Mirror (object)|Mirror]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1G_1aeafqqAveYGinZ6X4PekF9eZOPf_u/view)
+**Answer:** **1,3 segundo-luz** · *deduced answer, not official*
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2017 · Fase 2 · Livello II — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/tank-container"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2017 · Fase 2 · Livello II — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/tank-container,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -314,46 +270,40 @@ PARTE II – QUESTÕES DE RESPOSTA ABERTA
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1G_1aeafqqAveYGinZ6X4PekF9eZOPf_u/view)
 **Risposta:** **1,3 N** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 6  Un recipiente di acqua è stato posto su una bilancia digitale,
-di alta precisione, fornendo l'indicazione di 900 g, come riportato in figura 1. Successivamente
-se si è installati un corpo, secondo lo schema di cui alla figura 2, ottenendo l'indicazione di
-1030 grammi sul bilanciatore. Determina la magnitudine di impulso (in newton) applicata da
-acqua su questo corpo.
+Domanda 6 – Un recipiente contenente acqua è stato collocato su una bilancia digitale ad alta precisione, che ha indicato 900 g, come mostrato nella figura 1. Successivamente è stato posto un corpo, secondo lo schema della figura 2, ottenendo sulla bilancia l'indicazione di 1030 g. Determina il modulo della spinta di Archimede (in newton) esercitata dall'acqua su questo corpo.
 
-PARTE II  Domande di risposta aperte
+PARTE II – DOMANDE A RISPOSTA APERTA
 
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1G_1aeafqqAveYGinZ6X4PekF9eZOPf_u/view)
+**Risposta:** **1,3 N** \* · *risposta dubbia: dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 6  A container of water was placed on a digital scale,
-high precision, providing the indication of 900 g, as shown in Figure 1. Subsequently
-The body is placed as shown in Figure 2, giving the indication of
-1030 g on the scale. Determine the magnitude of the thrust (in newtons) applied by the
-water on this body.
+Question 6 – A container filled with water was placed on a high-precision digital scale, which gave a reading of 900 g, as shown in Figure 1. Subsequently, a body was placed on it, as illustrated in Figure 2, and the scale read 1030 g. Determine the magnitude (in newtons) of the buoyant force exerted by the water on this body.
 
-Part II  Questions for an open answer
+PART II – OPEN-RESPONSE QUESTIONS
 
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1G_1aeafqqAveYGinZ6X4PekF9eZOPf_u/view)
+**Answer:** **1,3 N** \* · *doubtful answer: deduced, not official*
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2017 · Fase 2 · Livello II — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/block,object/rope-string"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2017 · Fase 2 · Livello II — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/block,object/rope-string,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -370,45 +320,33 @@ sua carroceria no ponto P.
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Block (object)|Block]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Block (object)|Block]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1G_1aeafqqAveYGinZ6X4PekF9eZOPf_u/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 7 (esclusiva per i bambini della prima elementare)  Un camion si muove in
-MRU su una strada piana e orizzontale. Un blocco M è sospeso a una
-altezza L/2 del carrozzeria del camion, secondo il seguente schema. Al momento
-quando il camion passa in A, il battito di supporto si rompe e il blocco
-cade in caduta libera. Determina la velocità del camion per raggiungere il blocco
-il suo carrozzeria al punto P.
-6
+Domanda 7 (esclusiva per gli studenti del 1st Year) – Un camion si muove di moto rettilineo uniforme su una strada piana e orizzontale. Un blocco M è sospeso a un'altezza L/2 dalla cabina del camion, come nello schema seguente. Nel momento in cui il camion passa in A, la fune di sostegno si rompe e il blocco cade in caduta libera. Determina la velocità del camion affinché il blocco raggiunga la cabina del camion nel punto P. 6
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Block (object)|Block]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Block (object)|Block]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1G_1aeafqqAveYGinZ6X4PekF9eZOPf_u/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 7 (exclusive to first-graders)  A truck moves around in a
-MRU on a flat and horizontal road. An M block is suspended at one
-L/2 height of the body of the truck, as shown below. At the moment
-When the truck goes through A, the support bead breaks and the block
-It falls into free fall. Determine the speed of the truck to reach the block
-its body at point P.
-6
+Question 7 (exclusive to 1st-year students) – A truck moves with uniform rectilinear motion along a flat, horizontal road. A block M is suspended at a height of L/2 from the truck's cargo bed, as shown in the following diagram. At the moment the truck passes point A, the supporting string breaks and the block falls in free fall. Determine the truck's speed so that the block strikes its cargo bed at point P. 6
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Block (object)|Block]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Block (object)|Block]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1G_1aeafqqAveYGinZ6X4PekF9eZOPf_u/view)
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2017 · Fase 2 · Livello II — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2017 · Fase 2 · Livello II — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -429,11 +367,7 @@ velocidade de 4 m/s, qual a velocidade do barco?
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 8 (esclusiva per studenti della prima elementare)  Uno studente ha osservato, in
-Google Maps, una fotografia satellitare che identificava una barca in movimento
-nella baia del Marajó, formando un cono di Mach nelle acque, secondo lo schema
-disegnata qui sotto. Sapendo che le onde dell'acqua si diffondevano con
-4 metri al secondo, che velocità ha la barca?
+Domanda 8 (esclusiva per gli studenti del 1° anno) – Uno studente ha osservato, su Google Maps, una fotografia satellitare che mostrava una barca in movimento nella Baía do Marajó, la quale formava un cono di Mach nelle acque, secondo lo schema disegnato qui sotto. Sapendo che le onde sull'acqua si propagavano con una velocità di 4 m/s, qual è la velocità della barca?
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Physical Modeling (metodo)|Physical Modeling]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]]
@@ -443,11 +377,7 @@ disegnata qui sotto. Sapendo che le onde dell'acqua si diffondevano con
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 8 (exclusive to 1st graders)  One student observed, in
-Google Maps, a satellite photo that identified a boat moving
-in the Bay of Marajó, forming a Mach cone in the waters, according to the scheme
-drawn below. Knowing that the waves in the water were spreading with
-4 m/s, what's the boat's speed?
+Question 8 (exclusive to first-year students) – A student observed, on Google Maps, a satellite photograph showing a boat moving through Marajó Bay and forming a Mach cone in the water, as per the diagram drawn below. Given that the waves in the water propagated at a speed of 4 m/s, what was the boat's speed?
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Physical Modeling (metodo)|Physical Modeling]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]]
@@ -457,7 +387,7 @@ drawn below. Knowing that the waves in the water were spreading with
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2017 · Fase 2 · Livello II — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/mirror"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2017 · Fase 2 · Livello II — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/mirror,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -483,16 +413,11 @@ b) a velocidade da imagem.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 9  Un oggetto puntante si muove a velocità costante di 10 m/s e
-avvicinandosi alla verticale (V) di uno specchio conca, di distanza focale di 10 cm,
-come illustrato nella figura seguente. In un istante, passa attraverso il punto A,
-situato a 10 cm dal centro di curvatura dello specchio, con velocità v = 10
-cm/s. Determina
-7
+Domanda 9 – Un oggetto puntiforme si sposta con velocità costante di 10 m/s avvicinandosi al vertice (V) di uno specchio concavo, avente distanza focale di 10 cm, come illustrato nella figura seguente. In un dato istante, esso passa per il punto A, situato a 10 cm dal centro di curvatura dello specchio, con una velocità v = 10 cm/s. Determina 7
 
-a) la posizione dell'immagine rispetto alla verticale dello specchio quando l'oggetto è
-passa attraverso il punto A.
-b) velocità dell'immagine.
+a) la posizione dell'immagine, rispetto al vertice dello specchio, quando l'oggetto
+Passa per il punto A.
+b) la velocità dell'immagine.
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Ray Tracing (metodo)|Ray Tracing]], [[Calculus-Integration (metodo)|Calculus-Integration]]
@@ -502,16 +427,11 @@ b) velocità dell'immagine.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 9  A point object moves at a constant speed of 10 m/s and
-approaching the vertex (V) of a concave mirror, with a focal distance of 10 cm,
-as illustrated in the following figure. At a given moment, it passes through point A,
-located 10 cm from the mirror's center of curvature, with a speed v = 10
-cm/s. Determine
-7
+Question 9 – A point object moves with a constant speed of 10 m/s, approaching the vertex (V) of a concave mirror with a focal length of 10 cm, as illustrated in the following figure. At a given instant, it passes through point A, which is located 10 cm from the center of curvature of the mirror, with a speed v = 10 cm/s. Determine 7
 
-(a) the position of the image in relation to the apex of the mirror when the object is
-passes through point A.
-(b) the image speed.
+a) the position of the image relative to the vertex of the mirror when the object
+Passes through point A.
+b) the speed of the image.
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Ray Tracing (metodo)|Ray Tracing]], [[Calculus-Integration (metodo)|Calculus-Integration]]
@@ -521,7 +441,7 @@ passes through point A.
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2017 · Fase 2 · Livello II — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2017 · Fase 2 · Livello II — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -548,45 +468,33 @@ barco (Vb).
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 10  Il motore di una barca ha le seguenti informazioni nel suo
-Manuale:
-Al massimo, il consumo medio è di 3 l/h (litroni all'ora).
+Domanda 10 – Il motore di una barca riporta la seguente informazione nel proprio manuale: a potenza massima, il consumo medio è di 3 l/h (litri all'ora).
 
-Questa barca fa un viaggio da una città A a una città B,
-localizzate le rive di un fiume. In questo percorso, il consumo di
-La media era di 9 litri di carburante. Invece, in un'altra direzione,
-La produzione di carburanti è stata di circa 6 litri. È noto che la velocità di
-corrente (Va) è costante ed è pari a 1,8 km/h. Determina la velocità di
-barca (Vb).
+Questa barca compie un viaggio da una città A a una città B, situate sulle rive di un fiume. In questo percorso "risalendo il fiume", il consumo medio è stato di 9 litri di combustibile. Nel percorso inverso, cioè "scendendo il fiume", il consumo medio è stato di 6 litri di combustibile. Si sa che la velocità della corrente (Va) è costante e pari a 1,8 km/h. Determina la velocità propria della barca (Vb).
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1G_1aeafqqAveYGinZ6X4PekF9eZOPf_u/view)
+**Risposta:** **2,5 m/s** · *risposta dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 10  The engine of a boat has the following information in its
-Manual:
-At maximum power, the average consumption is 3 litres per hour.
+Question 10 – The boat's engine has the following information in its manual: At maximum power, the average consumption is 3 l/h (liters per hour).
 
-This boat makes a trip from city A to city B,
-Located on the banks of a river. On this route up the river, the consumption of
-The average was nine liters of fuel. In the reverse direction, i.e. down the
-The average fuel consumption was 6 litres. The speed of the
-current (Va) is constant and equal to 1,8 km/h. Determine the speed proper of the
-the ship (Vb).
+This boat makes a voyage from city A to city B, which are located on the banks of a river. On this journey "upstream," the average fuel consumption was 9 liters. On the return journey, that is, "downstream," the average fuel consumption was 6 liters. It is known that the current speed (Va) is constant and equal to 1.8 km/h. Determine the boat's own speed (Vb).
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1G_1aeafqqAveYGinZ6X4PekF9eZOPf_u/view)
+**Answer:** **2,5 m/s** · *deduced answer, not official*
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2017 · Fase 2 · Livello II — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2017 · Fase 2 · Livello II — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -611,15 +519,9 @@ luminosa vermelha.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 11  Tra un Sniper e il disarmo
-una lampada rossa di una pompa, si ha una lamina di vetro trasparente,
-come riportato di seguito. Supponiamo, ipoteticamente, che il vetro abbia 2 cm di
-8
+Domanda 11 – Tra un Sniper (tiratore d'élite, cecchino) e lo smagnetizzatore luminoso rosso di una bomba, c'è una lama di vetro trasparente, come mostrato nella figura sottostante. Si ammetta, ipoteticamente, che il vetro abbia 2 cm di 8
 
-spessore e rigidità pari a 1,5 per la luce rossa. Determina il
-spostamento verticale del fucile parallelo alla linea di riferimento, mostrato in
-Figura qui sotto, così che lo Sniper possa disarmarla con il suo bersaglio
-- Un'aria rossa.
+Spessore e rifrangenza pari a 1,5 per la luce rossa. Determina lo spostamento verticale del fucile, che è parallelo alla linea di riferimento mostrata nella figura sottostante, affinché il cecchino riesca a disinnescare la bomba con il suo mirino luminoso rosso.
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]]
@@ -629,15 +531,9 @@ Figura qui sotto, così che lo Sniper possa disarmarla con il suo bersaglio
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 11  Between a sniper and disarmament
-a red-lighted pump, you have a clear glass blade,
-as shown below. Assume, hypothetically, that the glass has 2 cm of
-8
+Question 11 – Between a Sniper (elite marksman, sniper) and the red light-based disarming of a bomb, there is a transparent glass blade, as shown in the figure below. Hypothetically, assume that the glass has 2 cm of 8
 
-thickness and refraction equal to 1,5 for red light. Determine the
-vertical displacement of the rifle parallel to the reference line, shown in
-Figure below, so that the sniper can disarm the bomb with his target.
-bright red.
+Thickness and refractive index equal to 1.5 for red light. Determine the vertical displacement of the rifle, which is parallel to the reference line shown in the figure below, so that the Sniper can defuse the bomb using their red illuminated sight.
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]]
@@ -647,7 +543,7 @@ bright red.
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2017 · Fase 2 · Livello II — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/spring,object/block"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2017 · Fase 2 · Livello II — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/spring,object/block,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -668,11 +564,7 @@ oscilação na situação da Figura 2.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 12  La figura 1 mostra un corpo attaccato a una molla, che può oscillare in
-MHS verticale e con durata di 1,4 secondi. In Figura 2, lo stesso corpo è bloccato a
-due molle identiche all'ultima, posizionate per oscillare in MHS
-Verticalmente. Scommettere che il periodo di
-oscillazione della situazione di Figura 2.
+Domanda 12 – La Figura 1 mostra un corpo vincolato a una molla, in grado di oscillare con moto armonico semplice in verticale e con periodo di 1,4 s. Nella Figura 2, lo stesso corpo è vincolato a due molle identiche alla precedente e viene fatto oscillare con moto armonico semplice in verticale. Trascurando tutte le forze resistive, determina il periodo di oscillazione nella situazione della Figura 2.
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Hooke's Law (metodo)|Hooke's Law]]
@@ -682,11 +574,7 @@ oscillazione della situazione di Figura 2.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 12  Figure 1 shows a body attached to a spring, able to oscillate in
-MHS in vertical and with a period of 1,4 s. In Figure 2, the same body is attached to the
-two springs identical to the previous one, being placed to oscillate in MHS
-vertically. The period of the
-The change in the situation in Figure 2
+Question 12 – Figure 1 shows a body attached to a spring, capable of undergoing simple harmonic motion vertically with a period of 1.4 s. In Figure 2, the same body is attached to two springs identical to the previous one and is set to oscillate in simple harmonic motion vertically. Ignoring all resistive forces, determine the period of oscillation in the situation shown in Figure 2.
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Hooke's Law (metodo)|Hooke's Law]]

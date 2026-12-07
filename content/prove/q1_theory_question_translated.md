@@ -38,15 +38,15 @@ Due masse $M$ e $m$ gravitano in orbite circolari, rispettivamente di raggio $R$
 
 <div class="qlang-split" data-lang="en"></div>
 
-**1. A three-body problem and LISA**
+1. A Three-Body Problem and LISA
 
-Two masses $M$ and $m$ gravitate in circular orbits, respectively of radius $R$ and $r$, around their centre of mass. Express the angular velocity $\omega_0$ of the line joining $M$ and $m$ in terms of $R$, $r$, $M$, $m$ and the universal gravitational constant $G$.
+Two masses $M$ and $m$ orbit in circular orbits, with radii $R$ and $r$ respectively, around their center of mass. Express the angular velocity $\omega_0$ of the line joining $M$ and $m$ in terms of $R$, $r$, $M$, $m$, and the universal gravitational constant $G$.
 
-The following table shows the total number of units of the vehicle:
+**[1.5 points]**
 
 <!--fig:start-->
 ![[_attachments/Q1_Theory_Question_translated/Q1_Theory_Question_translated_p1_f1.png]]
-The following table shows the results of the calculations:
+*Coplanar orbits of three bodies O M m R r*
 <!--fig:end-->
 
 **Topic:** [[Gravitation]], [[Newtonian Mechanics]]
@@ -123,12 +123,12 @@ Si consideri il caso $M = m$ e si assuma che si conservi il momento angolare di 
 
 <div class="qlang-split" data-lang="en"></div>
 
-Consider the $M = m$ case and assume that the angular momentum of $\rho$ is preserved. If a small radial disturbance (length $O\rho$) is printed at $\rho$, what is, according to $\omega_0$, the angular frequency of oscillation of $\rho$ around the uninterrupted radial position?
+Consider the case $M = m$ and assume that the angular momentum of $\rho$ is conserved. If a small radial perturbation (along $O\rho$) is imparted to $\rho$, what is, as a function of $\omega_0$, the angular frequency of the oscillation of $\rho$ about the unperturbed radial position?
 
-The following information shall be provided:
+**[3.2 points]**
 <!--fig:start-->
 ![[_attachments/Q1_Theory_Question_translated/Q1_Theory_Question_translated_p2_f2.png]]
-*LISA orbit around the Sun, 20° from the Earth*
+LISA orbit around the Sun, 20° from Earth
 <!--fig:end-->
 
 **Topic:** [[Gravitation]], [[Oscillations & Waves]]
@@ -169,17 +169,17 @@ Trovare la velocità relativa di ciascuna navicella rispetto alle altre due cons
 
 <div class="qlang-split" data-lang="en"></div>
 
-The Laser Interferometry Space Antenna (LISA) is a group of three identical spacecraft designed to detect low frequency gravitational waves. The three vessels are placed on the vertices of the same equilateral triangle, as shown in Figures 2 and 3. The sides (or 'arms') are about $5.0 \times 10^6$ km long. The center of the triangle moves around the Sun in Earth orbit, following Earth with a delay of an angle of 20°, while each ship moves in a slightly inclined orbit around the Sun. The three ships make a revolution around the center of their triangle in one year.
+The *Laser Interferometry Space Antenna* (LISA) is a constellation of three identical spacecraft designed to detect low-frequency gravitational waves. The three spacecraft are positioned at the vertices of the same equilateral triangle, as shown in Figures 2 and 3. The sides (or "arms") are approximately $5.0 \times 10^6$ km long. The center of the triangle moves around the Sun on the Earth's orbital path, following the Earth with a time delay corresponding to an angular lag of 20°, while each spacecraft moves in a slightly inclined orbit around the Sun. The three spacecraft complete one revolution around the center of their triangle in a year.
 
-They continuously transmit and receive laser signals to each other. Overall, the group can detect gravitational waves by measuring small variations in arm length with interferometric techniques. An example of a source of gravitational waves may be the collision of massive objects, such as black holes, in nearby galaxies.
+They continuously transmit and receive laser signals to and from one another. Overall, the ensemble can detect gravitational waves by measuring small variations in the lengths of the arms using interferometric techniques. An example of a gravitational-wave source could be the collision of massive objects, such as black holes, in nearby galaxies.
 
-Find the relative speed of each vessel relative to the other two vessels by considering the moving vessels in their plane.
+Find the relative velocity of each spacecraft with respect to the other two, considering the spacecraft in motion in their plane.
 
-The following table shows the results of the calculation of the risk weight of the product:
+**[1.8 points]**
 
 <!--fig:start-->
 ![[_attachments/Q1_Theory_Question_translated/Q1_Theory_Question_translated_p3_f3.png]]
-*Navicles A B C at the vertices of an equilateral triangle*
+*Capsules A, B, C at the vertices of an equilateral triangle*
 <!--fig:end-->
 
 **Topic:** [[Gravitation]], [[Astrophysics]]

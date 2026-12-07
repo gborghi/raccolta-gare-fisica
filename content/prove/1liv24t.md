@@ -32,14 +32,19 @@ tags:
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q1.** The nut of a wheel falls from a helicopter that is rising vertically at a constant speed of $5\,\mathrm{m\,s^{-1}}$; it touches the ground after $5\,\mathrm s$. From what height did it detach (air resistance negligible)?
+**Q1.** A wheel lug nut falls from a helicopter that is ascending vertically at a constant speed of $5\,\mathrm{m\,s^{-1}}$; it hits the ground $5\,\mathrm s$ later. From what height did it detach (air resistance negligible)?
 - **A.** $50$
 - **B.** $55$
 - **C.** $100$
 - **D.** $125$
 - **E.** $150\ \mathrm m$
 
-**Answer:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1k41P3QrVIfhjDCUGPcRQ_M9wf0JNDhX4/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
 
 
 
@@ -66,7 +71,7 @@ tags:
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q2.** A parallel flat-faced capacitor in the vacuum is connected to a constant voltage power supply; maintaining the connection increases the distance between the plates. Cosa succede a capacità $C$, tensione $V$ e carica $Q$? *[Tabella di opzioni]*
+**Q2.** A parallel-plate capacitor in a vacuum is connected to a constant-voltage power supply; while the connection is maintained, the distance between the plates is increased. What happens to the capacitance $C$, the voltage $V$, and the charge $Q$? *[Options table]*
 - **A.** $(C\uparrow, V=, Q\uparrow)$
 - **B.** $(C=, V\uparrow, Q\downarrow)$
 - **C.** $(C=, V\downarrow, Q\uparrow)$
@@ -98,21 +103,26 @@ tags:
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Ideal Gas Law (metodo)|Ideal Gas Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Gas (object)|Gas]], [[Pipe/Tube (object)|Pipe/Tube]], [[Piston (object)|Piston]]
+**Objects:** [[Gas (object)|Gas]], [[Pipe-Tube (object)|Pipe/Tube]], [[Piston (object)|Piston]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1k41P3QrVIfhjDCUGPcRQ_M9wf0JNDhX4/view)
 **Risposta:** **E** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q3.** A tube closed at one end contains a column of dry air trapped by a tightly sealed small piston with negligible friction, in equilibrium as the angle $\theta$ of the tube with the vertical varies (environment at constant $p$ and $T$). Which graph represents the length $\ell$ of the column as a function of $\theta$?
+**Q3.** A tube closed at one end contains a column of dry air trapped by a sealed, low-friction piston, with the system in equilibrium as the angle $\theta$ between the tube and the vertical varies (the surroundings are at constant $p$ and $T$). Which graph represents the length $\ell$ of the column as a function of $\theta$?
 
 <!--fig:start-->
 ![[_attachments/1liv24T/1liv24T_p3_f1.png]]
-*Graphs $\ell$–$\theta$ (options A–E).*
+*Charts $\ell$–$\theta$ (options A–E).*
 <!--fig:end-->
 
-**Answer:** **E** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Ideal Gas Law (metodo)|Ideal Gas Law]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Gas (object)|Gas]], [[Pipe-Tube (object)|Pipe/Tube]], [[Piston (object)|Piston]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1k41P3QrVIfhjDCUGPcRQ_M9wf0JNDhX4/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
 
 
 
@@ -139,14 +149,19 @@ tags:
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q4.** A sphere of radius $a$ moving at speed $v$ in a fluid in the laminar regime experiences a braking force $F=k\,a\,v$, with $k$ constant. The physical dimensions of $k$ are
+**Q4.** A sphere of radius $a$ moving at speed $v$ in a fluid under laminar flow experiences a drag force $F=k\,a\,v$, with $k$ constant. The physical dimensions of $k$ are
 - **A.** $ML^{-2}T^{-1}$
 - **B.** $ML^{-2}T^{-2}$
 - **C.** $ML^{-1}T^{-1}$
 - **D.** $MLT^{-1}$
 - **E.** $MLT^{-2}$
 
-**Answer:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
+**Topic:** [[Fluid Mechanics]]
+**Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Sphere (object)|Sphere]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1k41P3QrVIfhjDCUGPcRQ_M9wf0JNDhX4/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
 
 
 
@@ -178,7 +193,7 @@ tags:
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q5.** A block of $2\,\mathrm{kg}$, starting from rest, slides for $20\,\mathrm m$ along a smooth plane inclined at $30°$ from $X$ to $Y$. Velocity at $Y$?
+**Q5.** A block of $2\,\mathrm{kg}$, starting from rest, slides for $20\,\mathrm m$ along a smooth inclined plane inclined at $30°$ from $X$ to $Y$. Velocity at $Y$?
 - **A.** $7$
 - **B.** $10$
 - **C.** $14$
@@ -187,10 +202,15 @@ tags:
 
 <!--fig:start-->
 ![[_attachments/1liv24T/1liv24T_p3_f3.png]]
-*inclined plane block m from X to Y*
+*inclined plane, block m, from X to Y*
 <!--fig:end-->
 
-**Answer:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
+**Topic:** [[Conservation of Energy]]
+**Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Block (object)|Block]], [[Inclined Plane (object)|Inclined Plane]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1k41P3QrVIfhjDCUGPcRQ_M9wf0JNDhX4/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
 
 
 
@@ -217,14 +237,19 @@ tags:
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q6.** A buoy floats motionless in water. Which statements are true? (1) the resultant force is zero; (2) it displaces a volume of water smaller than its own; (3) it displaces a mass of water greater than its own.
+**Q6.** A buoy floats stationary in the water. Which statements are true? (1) The resultant force is zero; (2) It displaces a volume of water smaller than its own; (3) It displaces a mass of water greater than its own.
 - **A.** All
-- **B.** 1 and 2
-- **C.** 2 and 3
+- **B.** 1 e 2
+- **C.** 2 e 3
 - **D.** Only 1
 - **E.** Only 3
 
-**Answer:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
+**Topic:** [[Fluid Mechanics]]
+**Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1k41P3QrVIfhjDCUGPcRQ_M9wf0JNDhX4/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
 
 
 
@@ -260,7 +285,7 @@ tags:
 
 <!--fig:start-->
 ![[_attachments/1liv24T/1liv24T_p4_f1.png]]
-*$V$–$x$ graphs (options A–E).*
+*Charts $V$–$x$ (options A–E).*
 <!--fig:end-->
 
 <!--fig:start-->
@@ -308,16 +333,21 @@ tags:
 **Q8.** An electron in a region with a magnetic field. The magnetic force is zero when the electron moves...
 - **A.** to the right
 - **B.** upward
-- **C.** into the page
-- **D.** out of the page
-- **E.** never zero (parallel to $\vec B$).
+- **C.** entering the page
+- **D.** exiting from the page
+- **E.** never nothing (parallel to $\vec B$).
 
 <!--fig:start-->
 **p.4** — electron in a north-south magnetic field
 ![[_attachments/1liv24T/1liv24T_p4_f5.png]]
 <!--fig:end-->
 
-**Answer:** **A** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
+**Topic:** [[Magnetism]]
+**Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Electron (object)|Electron]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1k41P3QrVIfhjDCUGPcRQ_M9wf0JNDhX4/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
 
 
 
@@ -344,14 +374,19 @@ tags:
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q9.** Extending the concept of mole, consider one mole of coarse salt grains. Give the order of magnitude of the number of school classrooms that could be filled with one mole of grains.
+**Q9.** Extending the concept of the mole, consider one mole of coarse salt grains. Give the order of magnitude of the number of school classrooms that could be filled with one mole of grains.
 - **A.** $10$
 - **B.** $10^6$
 - **C.** $10^{10}$
 - **D.** $10^{14}$
 - **E.** $10^{18}$
 
-**Answer:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
+**Topic:** [[Order-of-Magnitude Estimation]]
+**Metodi:** [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]]
+**Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1k41P3QrVIfhjDCUGPcRQ_M9wf0JNDhX4/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
 
 
 
@@ -378,14 +413,19 @@ tags:
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q10.** In a Carnot cycle with a hot reservoir at $20\,^\circ\mathrm C$ the efficiency is $20\%$. The hot reservoir is replaced with one at $0\,^\circ\mathrm C$, leaving the cold one unchanged. New efficiency?
+**Q10.** In a Carnot cycle with a hot reservoir at $20\,^\circ\mathrm C$, the efficiency is $20\%$. The hot reservoir is replaced with one at $0\,^\circ\mathrm C$, while the cold reservoir remains unchanged. What is the new efficiency?
 - **A.** $0\%$
 - **B.** $14\%$
 - **C.** $20\%$
 - **D.** $21.5\%$
 - **E.** $26\%$
 
-**Answer:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Heat Engine (object)|Heat Engine]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1k41P3QrVIfhjDCUGPcRQ_M9wf0JNDhX4/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
 
 
 
@@ -451,14 +491,19 @@ tags:
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q12.** A flywheel (disk $m=18\,\mathrm{kg}$, $I=0.26\,\mathrm{kg\,m^2}$) is uniformly accelerated from rest to $\omega=200\,\mathrm{rad\,s^{-1}}$ in $4.0\,\mathrm s$. Which statements are correct? (1) $\alpha=3.6\times10^3\,\mathrm{rad\,s^{-2}}$ *(typo in the text)*; (2) $K_{rot,f}=5.2\times10^3\,\mathrm J$; (3) torque $13\,\mathrm{N\,m}$.
-- **A.** 1 and 2
-- **B.** 2 and 3
+**Q12.** A flywheel (disc $m=18\,\mathrm{kg}$, $I=0.26\,\mathrm{kg\,m^2}$) is uniformly accelerated from rest to $\omega=200\,\mathrm{rad\,s^{-1}}$ in $4.0\,\mathrm s$. Which statements are correct? (1) $\alpha=3.6\times10^3\,\mathrm{rad\,s^{-2}}$ *(text typo*); (2) $K_{rot,f}=5.2\times10^3\,\mathrm J$; (3) torque $13\,\mathrm{N\,m}$.
+- **A.** 1 e 2
+- **B.** 2 e 3
 - **C.** Only 1
-- **D.** Only 3
+- **D.** Solo 3
 - **E.** All
 
-**Answer:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
+**Topic:** [[Rotational Dynamics]]
+**Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Disk (object)|Disk]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1k41P3QrVIfhjDCUGPcRQ_M9wf0JNDhX4/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
 
 
 
@@ -485,14 +530,19 @@ tags:
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q13.** Water at $100\,^\circ\mathrm C$ is transformed into steam at $100\,^\circ\mathrm C$ at constant temperature. Using $\Delta U=Q+L$, which statement is correct?
+**Q13.** Water at $100\,^\circ\mathrm C$ is converted into steam at $100\,^\circ\mathrm C$ at constant temperature. Using $\Delta U=Q+L$, which statement is correct?
 - **A.** $Q<0$
 - **B.** $L<0$
 - **C.** $\Delta U=0$
 - **D.** $Q=\Delta U$
 - **E.** $Q=0$
 
-**Answer:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1k41P3QrVIfhjDCUGPcRQ_M9wf0JNDhX4/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
 
 
 
@@ -519,14 +569,19 @@ tags:
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q14.** A long straight horizontal wire, close and parallel to the plane of a circular coil (current directions indicated). The force at point $P$ of the wire produced by these currents is...
-- **A.** directed toward $X$
-- **B.** directed toward $Y$
-- **C.** out of the page
-- **D.** into the page
-- **E.** zero
+**Q14.** A long straight horizontal wire, close to and parallel to the plane of a circular coil (current directions indicated). The force at point $P$ on the wire produced by these currents is...
+- **A.** verso $X$
+- **B.** verso $Y$
+- **C.** emerging from the sheet
+- **D.** entering the sheet
+- **E.** none
 
-**Answer:** **A** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
+**Topic:** [[Magnetism]]
+**Metodi:** [[Biot-Savart Law (metodo)|Biot-Savart Law]], [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Wire (object)|Wire]], [[Coil (object)|Coil]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1k41P3QrVIfhjDCUGPcRQ_M9wf0JNDhX4/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
 
 
 
@@ -561,36 +616,41 @@ tags:
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Block (object)|Block]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1k41P3QrVIfhjDCUGPcRQ_M9wf0JNDhX4/view)
 **Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q15.** A string stretched in the section $XY$ vibrates at the fundamental frequency of $50\,\mathrm{Hz}$. The fundamental could be doubled...
+**Q15.** A string stretched over the segment $XY$ vibrates at the fundamental frequency of $50\,\mathrm{Hz}$. The fundamental could be doubled...
 - **A.** by halving the mass $M$
 - **B.** by doubling $M$
 - **C.** by doubling the length $XY$
-- **D.** by halving $XY$
-- **E.** by quadrupling $XY$
+- **D.** dimezzando $XY$
+- **E.** quadrupling $XY$
 
 <!--fig:start-->
-**p.5** — straight wire near circular coil, point P
+**p.5** — straight thread near a circular coil, point P
 ![[_attachments/1liv24T/1liv24T_p5_f6.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.8** — graph of torque M vs t with area X
+**p.8** — torque M vs. t graph with area X
 ![[_attachments/1liv24T/1liv24T_p8_f17.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.5** — stretched string XY with mass M hanging
+**p.5** — stretched string XY with mass M suspended
 ![[_attachments/1liv24T/1liv24T_p5_f7.png]]
 <!--fig:end-->
 
-**Answer:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
+**Topic:** [[Oscillations & Waves]]
+**Metodi:** [[Wave Equation (metodo)|Wave Equation]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Block (object)|Block]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1k41P3QrVIfhjDCUGPcRQ_M9wf0JNDhX4/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
 
 
 
@@ -610,21 +670,26 @@ tags:
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1k41P3QrVIfhjDCUGPcRQ_M9wf0JNDhX4/view)
 **Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q16.** A quantity of water of mass $m$ falls into a bucket, reaching it at speed $v$; $25\%$ of the kinetic energy lost remains in the water. Temperature increase?
+**Q16.** A quantity of water with mass $m$ falls into a bucket, arriving at a speed of $v$; the $25\%$ of the kinetic energy lost remains in the water. Temperature increase?
 - **A.** $\dfrac{mv^2}{8c_a}$
 - **B.** $\dfrac{v^2}{4mc_a}$
 - **C.** $\dfrac{mg}{4c_a}$
 - **D.** $\dfrac{v^2}{8c_a}$
 - **E.** $\dfrac{v^2}{4c_a}$
 
-**Answer:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1k41P3QrVIfhjDCUGPcRQ_M9wf0JNDhX4/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
 
 
 
@@ -656,15 +721,15 @@ tags:
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q17.** A positively charged insulated conductive sphere of radius $R$. What graph represents the electrostatic potential $V$ in relation to the distance $r$ from the centre? (constant inside, $\propto 1/r$ outside).
+**Q17.** An isolated conducting sphere of radius $R$ charged positively. Which graph represents the electrostatic potential $V$ as a function of the distance $r$ from the center? (constant inside, $\propto 1/r$ outside).
 
 <!--fig:start-->
 ![[_attachments/1liv24T/1liv24T_p6_f1.png]]
-*Grafici $V$–$r$ (opzioni A–E).*
+*Charts $V$–$r$ (options A–E).*
 <!--fig:end-->
 
 <!--fig:start-->
-**p.6** — cinque grafici potenziale elettrostatico V vs r
+**p.6** — five graphs of electrostatic potential V vs r
 ![[_attachments/1liv24T/1liv24T_p6_f8.png]]
 <!--fig:end-->
 
@@ -706,18 +771,23 @@ tags:
 <div class="qlang-split" data-lang="en"></div>
 
 **Q18.** The graph shows the velocity of a particle in simple harmonic motion as a function of time. Which statement is **false**?
-- **A.** the position is different at $T/2$ and $T$
-- **B.** the distance from the center is maximum at $T/2$
-- **C.** the restoring force is zero at $3T/4$
-- **D.** $K$ is maximum at $T/4$
-- **E.** the acceleration is zero at $T/2$
+- **A.** The position is different at $T/2$ and $T$
+- **B.** The distance from the center is greatest at $T/2$
+- **C.** The restoring force is zero at $3T/4$
+- **D.** $K$ is maximal at $T/4$
+- **E.** The acceleration is zero at $T/2$
 
 <!--fig:start-->
-**p.6** — graph of velocity v vs time for harmonic oscillation
+**p.6** — graph of velocity v versus time for harmonic oscillation
 ![[_attachments/1liv24T/1liv24T_p6_f9.png]]
 <!--fig:end-->
 
-**Answer:** **E** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
+**Topic:** [[Oscillations & Waves]]
+**Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Particle Beam (object)|Particle Beam]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1k41P3QrVIfhjDCUGPcRQ_M9wf0JNDhX4/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
 
 
 
@@ -749,7 +819,7 @@ tags:
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q19.** To measure $R$, an ammeter with negligible resistance and a voltmeter with resistance approximately equal to $R$ are used; first circuit 1, then circuit 2. Going from 1 to 2, the values of the two instruments become *[table]*
+**Q19.** To measure $R$, an ammeter with negligible resistance and a voltmeter with a resistance approximately equal to $R$ are used; first circuit 1, then circuit 2. When switching from 1 to 2, the readings of the two instruments become *[table]*
 - **A.** $(\approx,\approx)$
 - **B.** $(\times2,\,/2)$
 - **C.** $(\times2,\approx)$
@@ -761,7 +831,12 @@ tags:
 ![[_attachments/1liv24T/1liv24T_p6_f10.png]]
 <!--fig:end-->
 
-**Answer:** **E** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
+**Topic:** [[Circuits]]
+**Metodi:** [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Resistor (object)|Resistor]], [[Galvanometer (object)|Galvanometer]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1k41P3QrVIfhjDCUGPcRQ_M9wf0JNDhX4/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
 
 
 
@@ -793,15 +868,15 @@ tags:
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q20.** For an ideal gas, which graph best represents a transformation at constant temperature?
+**Q20.** For an ideal gas, which graph best represents an isothermal process?
 
 <!--fig:start-->
 ![[_attachments/1liv24T/1liv24T_p6_f2.png]]
-*$p$–$1/V$ diagrams (options A–E).*
+*Diagrams $p$–$1/V$ (options A–E).*
 <!--fig:end-->
 
 <!--fig:start-->
-**p.6** — five graphs p vs 1/V isothermal transformation
+**p.6** — five p vs 1/V graphs for isothermal transformation
 ![[_attachments/1liv24T/1liv24T_p6_f11.png]]
 <!--fig:end-->
 
@@ -842,7 +917,7 @@ tags:
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q21.** The graph shows velocity as a function of time for non-uniform rectilinear motion. Distance traveled in the first $6\,\mathrm s$?
+**Q21.** The graph shows velocity as a function of time for a variable rectilinear motion. Distance traveled in the first $6\,\mathrm s$?
 - **A.** $5.5$
 - **B.** $80$
 - **C.** $110$
@@ -850,11 +925,16 @@ tags:
 - **E.** $180\ \mathrm m$
 
 <!--fig:start-->
-**p.7** — velocity v vs time graph for non-uniform motion
+**p.7** — graph of velocity v versus time for variable motion
 ![[_attachments/1liv24T/1liv24T_p7_f12.png]]
 <!--fig:end-->
 
-**Answer:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1k41P3QrVIfhjDCUGPcRQ_M9wf0JNDhX4/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
 
 
 
@@ -886,7 +966,7 @@ tags:
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q22.** A roller coaster car begins to descend along an inclined plane at $45°$ toward the right; at the same instant a boy drops a small ball. Which curve represents the trajectory seen by the boy (negligible friction)?
+**Q22.** A roller coaster car begins to descend along an inclined plane at $45°$ to the right; at the same instant, a boy drops a small ball. Which curve represents the trajectory as seen by the boy (friction negligible)?
 
 <!--fig:start-->
 ![[_attachments/1liv24T/1liv24T_p7_f1.png]]
@@ -894,11 +974,16 @@ tags:
 <!--fig:end-->
 
 <!--fig:start-->
-**p.7** — five z vs x trajectories of fall in the moving reference frame
+**p.7** — five z vs x trajectories for fall in the moving reference frame
 ![[_attachments/1liv24T/1liv24T_p7_f13.png]]
 <!--fig:end-->
 
-**Answer:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Vector Decomposition (metodo)|Vector Decomposition]], [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Cart (object)|Cart]], [[Ball (object)|Ball]], [[Inclined Plane (object)|Inclined Plane]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1k41P3QrVIfhjDCUGPcRQ_M9wf0JNDhX4/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
 
 
 
@@ -930,15 +1015,15 @@ tags:
 
 <div class="qlang-split" data-lang="en"></div>
 
-The $X$ point of the circuit is connected to one of the $A,B,C,D,E$ points, but the connection has been forgotten in the drawing. If the galvanometer is zero, which point is connected to $X$?
+**Q23.** Point $X$ of the circuit is connected to one of points $A,B,C,D,E$, but the connection has been omitted in the drawing. If the galvanometer reads zero, which point is $X$ connected to?
 
 <!--fig:start-->
 ![[_attachments/1liv24T/1liv24T_p7_f2.png]]
-*Resistance point with galvanometer $G$; point $X$ to be connected to $A$–$E$.*
+*Resistor bridge with galvanometer $G$; point $X$ to be connected to $A$–$E$.*
 <!--fig:end-->
 
 <!--fig:start-->
-**p.7**  Wheatstone circuit with G galvanometer and resistors
+**p.7** — Wheatstone bridge with galvanometer G and resistors
 ![[_attachments/1liv24T/1liv24T_p7_f14.png]]
 <!--fig:end-->
 
@@ -947,7 +1032,7 @@ The $X$ point of the circuit is connected to one of the $A,B,C,D,E$ points, but 
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Resistor (object)|Resistor]], [[Galvanometer (object)|Galvanometer]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1k41P3QrVIfhjDCUGPcRQ_M9wf0JNDhX4/view)
-**Answer:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
 
 
 
@@ -974,14 +1059,19 @@ The $X$ point of the circuit is connected to one of the $A,B,C,D,E$ points, but 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q24.** A ball-launching machine on a cart (total mass of machine+cart $32\,\mathrm{kg}$, ball $58\,\mathrm g$) launches a ball horizontally at $95\,\mathrm{km/h}$ toward the east. Velocity of the machine after the launch (in $\mathrm{cm\,s^{-1}}$)?
+**Q24.** A ball-launching machine on a cart (total mass of machine + cart $32\,\mathrm{kg}$, ball $58\,\mathrm g$) launches a ball horizontally at $95\,\mathrm{km/h}$ toward the east. What is the speed of the machine after the launch (in $\mathrm{cm\,s^{-1}}$)?
 - **A.** $0$
-- **B.** $4.78$ east
+- **B.** $4.78$ is
 - **C.** $4.78$ west
-- **D.** $13.3$ east
+- **D.** $13.3$ is
 - **E.** $13.3$ west
 
-**Answer:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
+**Topic:** [[Conservation of Momentum]]
+**Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Cart (object)|Cart]], [[Ball (object)|Ball]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1k41P3QrVIfhjDCUGPcRQ_M9wf0JNDhX4/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
 
 
 
@@ -1008,14 +1098,19 @@ The $X$ point of the circuit is connected to one of the $A,B,C,D,E$ points, but 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q25.** A student of $60\,\mathrm{kg}$ jumps from a stool; he touches the ground at $3\,\mathrm{m/s}$ (vertical) and stops in $0.6\,\mathrm s$. Average force applied by the ground?
+**Q25.** A student of $60\,\mathrm{kg}$ jumps off a stool; they touch the ground at $3\,\mathrm{m/s}$ (vertically) and come to rest at $0.6\,\mathrm s$. What is the average force exerted by the ground?
 - **A.** $1\times10^{-2}$
 - **B.** $4$
 - **C.** $0.3\,\mathrm{kN}$
 - **D.** $0.9\,\mathrm{kN}$
 - **E.** $1.5\,\mathrm{kN}$
 
-**Answer:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1k41P3QrVIfhjDCUGPcRQ_M9wf0JNDhX4/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
 
 
 
@@ -1042,14 +1137,19 @@ The $X$ point of the circuit is connected to one of the $A,B,C,D,E$ points, but 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q26.** An object is placed at the focus of a concave mirror. The mirror produces...
+**Q26.** An object is placed at the focal point of a concave mirror. The mirror produces...
 - **A.** a smaller image
-- **B.** a larger one
-- **C.** one of the same size
-- **D.** at the same distance on the opposite side
-- **E.** no image (reflected rays parallel, image at infinity).
+- **B.** larger
+- **C.** of the same dimensions
+- **D.** at the same distance from the opposite side
+- **E.** no image (parallel reflected rays, image at infinity).
 
-**Answer:** **E** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
+**Topic:** [[Geometric Optics]]
+**Metodi:** [[Ray Tracing (metodo)|Ray Tracing]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Mirror (object)|Mirror]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1k41P3QrVIfhjDCUGPcRQ_M9wf0JNDhX4/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
 
 
 
@@ -1081,19 +1181,24 @@ The $X$ point of the circuit is connected to one of the $A,B,C,D,E$ points, but 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q27.** Neglecting air friction, which graph represents the acceleration due to gravity near the Earth as a function of the mass of a falling body? (constant).
+**Q27.** Ignoring air friction, which graph represents the acceleration due to gravity near Earth as a function of the mass of a falling body? (constant).
 
 <!--fig:start-->
 ![[_attachments/1liv24T/1liv24T_p8_f1.png]]
-*Graphs $g$–$m$ (options A–E).*
+*Charts $g$–$m$ (options A–E).*
 <!--fig:end-->
 
 <!--fig:start-->
-**p.8** — five graphs acceleration g vs mass m
+**p.8** — five graphs of acceleration g versus mass m
 ![[_attachments/1liv24T/1liv24T_p8_f15.png]]
 <!--fig:end-->
 
-**Answer:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** —
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Projectile (object)|Projectile]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1k41P3QrVIfhjDCUGPcRQ_M9wf0JNDhX4/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
 
 
 
@@ -1125,7 +1230,7 @@ The $X$ point of the circuit is connected to one of the $A,B,C,D,E$ points, but 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q28.** A coil with 15 turns of radius $1\,\mathrm{cm}$ rotates at $\omega=300\,\mathrm{rad\,s^{-1}}$ in a uniform field of $0.5\,\mathrm T$; negligible self-inductance, resistance $9\,\Omega$. Maximum value of the induced current?
+**Q28.** A coil with 15 turns of radius $1\,\mathrm{cm}$ rotates at $\omega=300\,\mathrm{rad\,s^{-1}}$ in a uniform field of $0.5\,\mathrm T$; self-inductance negligible, resistance $9\,\Omega$. What is the maximum value of the induced current?
 - **A.** $2.51\times10^{-4}$
 - **B.** $5.39\times10^{-3}$
 - **C.** $7.85\times10^{-2}$
@@ -1133,11 +1238,16 @@ The $X$ point of the circuit is connected to one of the $A,B,C,D,E$ points, but 
 - **E.** $7.85\times10^{-1}\ \mathrm A$
 
 <!--fig:start-->
-**p.8** — coil rotating in a uniform magnetic field B
+**p.8** — rotating coil in a uniform magnetic field B
 ![[_attachments/1liv24T/1liv24T_p8_f16.png]]
 <!--fig:end-->
 
-**Answer:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
+**Topic:** [[Electromagnetic Induction]]
+**Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Coil (object)|Coil]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1k41P3QrVIfhjDCUGPcRQ_M9wf0JNDhX4/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
 
 
 
@@ -1164,14 +1274,19 @@ The $X$ point of the circuit is connected to one of the $A,B,C,D,E$ points, but 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q29.** An object at $15\,\mathrm{cm}$ from a converging lens of focal length $10\,\mathrm{cm}$; immediately after the lens a glass cube is placed with its center on the optical axis and two faces perpendicular to it. At what distance from the lens is the image formed?
+**Q29.** An object at $15\,\mathrm{cm}$ is viewed through a converging lens with focal length $10\,\mathrm{cm}$; immediately after the lens, a glass cube is placed with its center on the optical axis and two of its faces perpendicular to the axis. At what distance from the lens is the image formed?
 - **A.** $10$
 - **B.** $15$
 - **C.** $25$
 - **D.** $30$
 - **E.** $35\ \mathrm{cm}$
 
-**Answer:** **E** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
+**Topic:** [[Geometric Optics]]
+**Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Snell's Law (metodo)|Snell's Law]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Lens (object)|Lens]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1k41P3QrVIfhjDCUGPcRQ_M9wf0JNDhX4/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
 
 
 
@@ -1203,18 +1318,24 @@ The $X$ point of the circuit is connected to one of the $A,B,C,D,E$ points, but 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q30.** The graph shows the torque $M$ applied to a cylinder as a function of time $t$. Which quantity does the area $X$ in gray represent?
+**Q30.** The graph shows the torque $M$ applied to a cylinder as a function of time $t$. What quantity does the shaded area $X$ represent?
 - **A.** angular displacement
 - **B.** angular acceleration
 - **C.** change in angular momentum
-- **D.** change in rotational kinetic energy
-- **E.** change in angular velocity
+- **D.** variation of rotational kinetic energy
+- **E.** angular velocity variation
+
 
 <!--fig:start-->
 ![[_attachments/1liv24T/1liv24T_p8_f17.png]]
 <!--fig:end-->
 
-**Answer:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
+**Topic:** [[Rotational Dynamics]]
+**Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Cylinder (object)|Cylinder]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1k41P3QrVIfhjDCUGPcRQ_M9wf0JNDhX4/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
 
 
 
@@ -1246,7 +1367,7 @@ The $X$ point of the circuit is connected to one of the $A,B,C,D,E$ points, but 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q31.** A soap and water film of thickness $s$ in air is illuminated, at nearly normal incidence, with monochromatic light. For which thickness does the reflected light have maximum intensity ($\lambda$ is the wavelength in the film)?
+**Q31.** A soap-and-water film of thickness $s$ in air is illuminated at nearly normal incidence with monochromatic light. For what thickness does the reflected light have maximum intensity ($\lambda$ is the wavelength in the film)?
 - **A.** $\lambda/4$
 - **B.** $\lambda/2$
 - **C.** $\lambda$
@@ -1254,11 +1375,16 @@ The $X$ point of the circuit is connected to one of the $A,B,C,D,E$ points, but 
 - **E.** $4\lambda$
 
 <!--fig:start-->
-**p.9** — thin film of thickness s with reflected rays
+**p.9** — thin film, thickness s, with reflected rays
 ![[_attachments/1liv24T/1liv24T_p9_f18.png]]
 <!--fig:end-->
 
-**Answer:** **A** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
+**Topic:** [[Wave Optics]]
+**Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Membrane (object)|Membrane]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1k41P3QrVIfhjDCUGPcRQ_M9wf0JNDhX4/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
 
 
 
@@ -1285,14 +1411,19 @@ The $X$ point of the circuit is connected to one of the $A,B,C,D,E$ points, but 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q32.** A block of mass $5.1\,\mathrm{kg}$ slides on a horizontal plane at $3\,\mathrm m$ from the ground to $2\,\mathrm{m\,s^{-1}}$; upon reaching the edge, it falls. At $1\,\mathrm m$ from the ground, what are $E_c$ and $E_p$ (with $E_p=0$ at the ground, friction negligible)?
+**Q32.** A block of mass $5.1\,\mathrm{kg}$ slides on a horizontal plane at $3\,\mathrm m$ above the ground at $2\,\mathrm{m\,s^{-1}}$; once it reaches the edge, it falls. At $1\,\mathrm m$ above the ground, what are the values of $E_c$ and $E_p$ (with $E_p=0$ at ground level and negligible friction)?
 - **A.** $(0;0.16)$
 - **B.** $(0.05;0.11)$
 - **C.** $(0.08;0.08)$
 - **D.** $(0.11;0.05)$
 - **E.** $(0.16;0)\ \mathrm{kJ}$
 
-**Answer:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
+**Topic:** [[Conservation of Energy]]
+**Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Block (object)|Block]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1k41P3QrVIfhjDCUGPcRQ_M9wf0JNDhX4/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
 
 
 
@@ -1319,14 +1450,19 @@ The $X$ point of the circuit is connected to one of the $A,B,C,D,E$ points, but 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q33.** A pure radioactive sample initially contains $1.0\times10^{20}$ atoms of the unstable isotope $X$, which decays into the stable isotope $Y$ releasing $E_1=8.0\times10^{-13}\,\mathrm J$ per decay. With a half-life $4\,\mathrm h$, the total energy released in $12\,\mathrm h$ is
+**Q33.** A pure radioactive sample initially contains $1.0\times10^{20}$ atoms of the unstable isotope $X$, which decays into the stable isotope $Y$, releasing $E_1=8.0\times10^{-13}\,\mathrm J$ upon decay. With a half-life of $4\,\mathrm h$, the total energy released in $12\,\mathrm h$ is
 - **A.** $1.0\times10^7$
 - **B.** $2.0\times10^7$
 - **C.** $2.7\times10^7$
 - **D.** $7.0\times10^7$
 - **E.** $8.0\times10^7\ \mathrm J$ (7/8 of the decayed nuclei).
 
-**Answer:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
+**Topic:** [[Nuclear & Particle Physics]]
+**Metodi:** [[Radioactive Decay Law (metodo)|Radioactive Decay Law]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Nucleus (object)|Nucleus]], [[Atom (object)|Atom]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1k41P3QrVIfhjDCUGPcRQ_M9wf0JNDhX4/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
 
 
 
@@ -1362,7 +1498,7 @@ The $X$ point of the circuit is connected to one of the $A,B,C,D,E$ points, but 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q34.** A dolphin swims toward a submerged wall emitting a whistle at frequency $f_0$, at a speed equal to the $1\%$ of that of sound in water (still water). Frequency of the reflected whistle perceived by the dolphin?
+**Q34.** A dolphin swims toward a submerged wall, emitting a whistle at a frequency of $f_0$, at a speed equal to $1\%$ of the speed of sound in water (still water). What is the frequency of the reflected whistle as perceived by the dolphin?
 - **A.** $0.98 f_0$
 - **B.** $0.99 f_0$
 - **C.** $f_0$
@@ -1375,10 +1511,15 @@ The $X$ point of the circuit is connected to one of the $A,B,C,D,E$ points, but 
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/1liv24T/1liv24T_p3_f2.png]]
-*five graphs ℓ vs θ answers A–E*
+*five ℓ vs θ graphs, responses A–E*
 <!--fig:end-->
 
-**Answer:** **E** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
+**Topic:** [[Oscillations & Waves]]
+**Metodi:** [[Wave Equation (metodo)|Wave Equation]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1k41P3QrVIfhjDCUGPcRQ_M9wf0JNDhX4/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
 
 
 
@@ -1405,14 +1546,19 @@ The $X$ point of the circuit is connected to one of the $A,B,C,D,E$ points, but 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q35.** An object of $m=1.53\,\mathrm{kg}$ in equilibrium on a vertical spring compresses it by $\delta=0.15\,\mathrm m$. Energy stored in the spring?
+**Q35.** An object of $m=1.53\,\mathrm{kg}$, in equilibrium on a vertical spring, compresses the spring by $\delta=0.15\,\mathrm m$. What is the energy stored in the spring?
 - **A.** $1.13$
 - **B.** $2.25$
 - **C.** $4.50$
 - **D.** $7.20$
 - **E.** $14.4\ \mathrm J$
 
-**Answer:** **A** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
+**Topic:** [[Elasticity & Materials]]
+**Metodi:** [[Hooke's Law (metodo)|Hooke's Law]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Spring (object)|Spring]], [[Block (object)|Block]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1k41P3QrVIfhjDCUGPcRQ_M9wf0JNDhX4/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
 
 
 
@@ -1439,14 +1585,19 @@ The $X$ point of the circuit is connected to one of the $A,B,C,D,E$ points, but 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q36.** In a cathode ray tube the electrons (negligible initial kinetic energy) are accelerated by a potential difference $V$. If $V$ is quadrupled, they will reach the anode with...
-- **A.** $K$ doubled and $v$ quadrupled
-- **B.** $K$ quadrupled and $v$ doubled
-- **C.** $K$ and $v$ both quadrupled
-- **D.** $K$ and $v$ both doubled
-- **E.** $K$ doubled and $v$ unchanged
+**Q36.** In a cathode-ray tube, electrons (with negligible initial kinetic energy) are accelerated by a potential difference of $V$. If $V$ is quadrupled, they will reach the anode with...
+- **A.** $K$ double and $v$ quadruple
+- **B.** $K$ quadruple and $v$ double
+- **C.** $K$ and $v$, both in quadruplicate
+- **D.** $K$ and $v$, both doubled
+- **E.** $K$ double and $v$ unchanged
 
-**Answer:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
+**Topic:** [[Electrostatics]]
+**Metodi:** [[Electric Potential Method (metodo)|Electric Potential Method]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Electron (object)|Electron]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1k41P3QrVIfhjDCUGPcRQ_M9wf0JNDhX4/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
 
 
 
@@ -1483,20 +1634,20 @@ The $X$ point of the circuit is connected to one of the $A,B,C,D,E$ points, but 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q37.** A positive charge is evenly distributed over a thin ring of $R$ radius in the $y$–$z$ plane. What graph represents the $x$ component of the electrostatic field on the $x$ axis points with $x>0$?
+**Q37.** A positive charge is uniformly distributed over a thin ring of radius $R$ in the $y$–$z$ plane. Which graph represents the $x$ component of the electrostatic field at points on the $x$ axis with $x>0$?
 
 <!--fig:start-->
 ![[_attachments/1liv24T/1liv24T_p10_f1.png]]
-*Grafici $E_x$–$x$ (opzioni A–E).*
+*Charts $E_x$–$x$ (options A–E).*
 <!--fig:end-->
 
 <!--fig:start-->
-**p.10**  ring loaded in the y-z plane with x axis
+**p.10** — loaded ring in the y-z plane with x-axis
 ![[_attachments/1liv24T/1liv24T_p10_f19.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.10** — cinque grafici Ex vs x per anello carico
+**p.10** — five Ex vs x graphs for the loaded ring
 ![[_attachments/1liv24T/1liv24T_p10_f20.png]]
 <!--fig:end-->
 
@@ -1546,20 +1697,25 @@ The $X$ point of the circuit is connected to one of the $A,B,C,D,E$ points, but 
 
 <!--fig:start-->
 ![[_attachments/1liv24T/1liv24T_p10_f2.png]]
-*Energy transfer diagrams: 1 heat engine, 2 refrigerator, 3 heat pump.*
+*Energy transfer schemes: 1 thermal machine, 2 refrigerator, 3 heat pump.*
 <!--fig:end-->
-- **A.** 1 and 2
-- **B.** 2 and 3
+- **A.** the 1st and the 2nd
+- **B.** the 2nd and 3rd
 - **C.** Only 1
 - **D.** Only 2
 - **E.** Only 3
 
 <!--fig:start-->
-**p.10** — energy transfer diagrams heat engine refrigerator pump
+**p.10** — diagrams of energy transfer: heat engine, refrigerator, pump
 ![[_attachments/1liv24T/1liv24T_p10_f21.png]]
 <!--fig:end-->
 
-**Answer:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
+**Topic:** [[Thermodynamics]]
+**Metodi:** —
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Heat Engine (object)|Heat Engine]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1k41P3QrVIfhjDCUGPcRQ_M9wf0JNDhX4/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
 
 
 
@@ -1586,14 +1742,19 @@ The $X$ point of the circuit is connected to one of the $A,B,C,D,E$ points, but 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q39.** A person on an electronic scale in an elevator: the scale reads a value greater than the mass. This may be due to the fact that the elevator is moving...
-- **A.** upward at constant speed
-- **B.** downward at constant speed
+**Q39.** A person on an electronic scale inside an elevator: the scale reads a value greater than the mass. This may be due to the fact that the elevator is moving...
+- **A.** upward at a constant speed
+- **B.** downward at a constant speed
 - **C.** downward with increasing speed
 - **D.** downward with decreasing speed
 - **E.** upward with decreasing speed
 
-**Answer:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1k41P3QrVIfhjDCUGPcRQ_M9wf0JNDhX4/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
 
 
 
@@ -1613,18 +1774,23 @@ The $X$ point of the circuit is connected to one of the $A,B,C,D,E$ points, but 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1k41P3QrVIfhjDCUGPcRQ_M9wf0JNDhX4/view)
 **Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Q40.** In a container at $20\,^\circ\mathrm C$ there are $100\,\mathrm g$ of air at a pressure of $10\,\mathrm{atm}$. Volume of the container (in liters)?
+**Q40.** In a vessel with $20\,^\circ\mathrm C$, there are $100\,\mathrm g$ of air at a pressure of $10\,\mathrm{atm}$. What is the volume of the vessel (in litres)?
 - **A.** $0.1$
 - **B.** $1$
 - **C.** $10$
 - **D.** $100$
 - **E.** $1000$
 
-**Answer:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1k41P3QrVIfhjDCUGPcRQ_M9wf0JNDhX4/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/16qs9IOjDlpUzqIVaGCqDPbkFgCVmfid_/view)

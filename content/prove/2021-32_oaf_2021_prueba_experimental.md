@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2021 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Gravitazione e Astrofisica,object/screen"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2021 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Gravitazione e Astrofisica,object/screen,topic/geometric-optics,topic/order-of-magnitude-estimation,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -87,55 +87,55 @@ En la siguiente tabla se recogen los valores de iluminancia, $E$, medidos para d
 
 **Modello teorico.**
 
-La fotometria è il campo della fisica che si occupa di determinare la capacità della luce da percepire dall'occhio umano, cioè studia la capacità che ha la radiazione elettromagnetica di stimolare il sistema visivo.
+La fotometria è il ramo della fisica che si occupa di determinare la capacità della luce di essere percepita dall'occhio umano, vale a dire che studia la capacità che ha la radiazione elettromagnetica di stimolare il sistema visivo.
 
-Per misurare la quantità di luce visibile emessa da una fonte luminosa si utilizza una magnitudine denominata **intensità luminosa**, che è l'energia per unità di tempo emessa dalla fonte che raggiunge l'unità di superficie posta a una distanza di 1 metro. Questa energia è moltiplicata da un fattore che dipende dalla capacità dell'occhio di percepire quella radiazione. Così, la luce ultravioletta o infrarossa sarebbe moltiplicata di un fattore 0, mentre la luce verde di 555 nm, per la quale l'occhio è più sensibile, sarebbe moltiplicata di un fattore 1. L'intensità luminosa è una grandezza fondamentale della fisica (come la lunghezza, la massa o il tempo) che ha la sua unità nel Sistema Internazionale, la candela **** (cd).
+Per misurare la quantità di luce visibile emessa da una sorgente luminosa si utilizza una grandezza denominata **intensità luminosa**, che è l'energia emessa dalla sorgente per unità di tempo e che giunge sull'unità di superficie posta a una distanza di 1 metro. Tale energia è moltiplicata per un fattore che dipende dalla capacità dell'occhio di percepire tale radiazione. Così, la luce ultravioletta o infrarossa sarebbe moltiplicata per un fattore 0, mentre la luce verde a 555 nm, per la quale l'occhio è più sensibile, sarebbe moltiplicata per un fattore 1. L'intensità luminosa è una grandezza fondamentale della fisica (come la lunghezza, la massa o il tempo) che ha la propria unità nel Sistema Internazionale, la **candela** (cd).
 
-In generale, una fonte di luce non emette con la stessa intensità luminosa in tutte le direzioni. Per il lampo LED che useremo in questa esperienza, la figura 1 mostra la distribuzione di intensità a seconda dell'angolo $\theta$ rispetto all'asse perpendicolare al LED, fornita dal produttore. Si può vedere che emette con massima intensità per $\theta = 0°$ e la frazione di intensità rispetto alla massima (espressa in percentuale) diminuisce all'andamento progressivamente da quella direzione.
+In generale, una sorgente luminosa non emette con la stessa intensità luminosa in tutte le direzioni. Nel caso della luce LED che utilizzeremo in questa esperienza, la figura 1 mostra la distribuzione dell'intensità in funzione dell'angolo $\theta$ rispetto all'asse perpendicolare al LED, fornita dal produttore. Si può osservare che la sorgente emette con intensità massima per $\theta = 0°$ e che la frazione di intensità rispetto al valore massimo (espressa in percentuale) diminuisce allontanandosi progressivamente da tale direzione.
 
-La magnitudine che ci indica l'illuminazione che riceve una superficie è denominata **illuminazione**. La sua unità nel sistema internazionale è il **lux** ($1\,\text{lux} = 1\,\text{candela/m}^2$).
+La grandezza che indica l'illuminazione ricevuta da una superficie è chiamata **illuminanza**. La sua unità nel Sistema Internazionale è il **lux** ($1\,\text{lux} = 1\,\text{candela/m}^2$).
 
-Quando illuminiamo perpendicularmente una superficie con una fonte di luce puntuale si osserva che l'illuminazione diminuisce all'andamento della superficie dalla fonte. Per un'intensità luminosa $I(\theta)$ in una determinata direzione, l'illuminazione $E$ prodotta a distanza $d$ sarà
+Quando si illumina perpendicolarmente una superficie con una sorgente luminosa puntiforme, si osserva che l'illuminanza diminuisce allontanando la superficie dalla sorgente. Pertanto, per una sorgente che emette con intensità luminosa $I(\theta)$ in una determinata direzione, l'illuminanza $E$ prodotta a una distanza $d$ sarà
 
 $$E = \frac{I(\theta)}{d^2} \quad (1)$$
 
-Cioè, l'illuminazione diminuisce a seconda del quadrato della distanza dalla sorgente.
+Cioè, l'illuminanza diminuisce con il quadrato della distanza dalla sorgente.
 
-L'obiettivo di questa pratica è determinare l'intensità luminosa di una fonte puntuale (led) a partire dalla misura dell'illuminazione su una superficie posta a diverse distanze dalla fonte.
+L'obiettivo di questa prova è la determinazione dell'intensità luminosa di una sorgente puntiforme (LED) a partire dalla misura dell'illuminamento su una superficie collocata a diverse distanze dalla sorgente.
 
 **Montaggio sperimentale.**
 
-In laboratorio abbiamo una fonte di luce composta da un unico led. Il formato di tale led è sufficientemente piccolo da essere considerato una fonte puntuale quando osservato a una distanza dell'ordine di centimetri.
+In laboratorio disponiamo di una sorgente luminosa costituita da un unico LED. Le dimensioni di tale LED sono sufficientemente ridotte da poterlo considerare una sorgente puntiforme quando lo si osserva a una distanza dell'ordine dei centimetri.
 
-Per misurare l'illuminazione si utilizza un apparecchio denominato **lusso-metro** (Fig. 2). Dispone di un fotorecepitore che converte l'energia luminosa in corrente elettrica, e di un lettore che permette la lettura su una scala calibrata in lux.
+Per misurare l'illuminanza si utilizza un apparecchio denominato **luxmetro** (Fig. 2). È dotato di un fotorecettore che converte l'energia luminosa in corrente elettrica, e di un lettore che consente la lettura su una scala calibrata in lux.
 
-La fonte di luce LED è posta su un'estremità di un banco ottico. All'altezza della sorgente, a una distanza iniziale di 50 cm, si pone uno schermo con un segnale al centro e si orienta la sorgente in modo che la distribuzione della luce sia focalizzata sul segnale del centro dello schermo. In questo modo si assicura che la luce emessa nell'asse della fonte sia ricevuta con un'intensità $I(0)$. Si sposta lo schermo lungo la banchina, allontanandolo dalla fonte per verificare che il sistema sia ben allineato. Una volta allineato il sistema, si colloca il rilevatore del lussometro sul segnale dello schermo e si misura l'illuminazione per diverse posizioni dello schermo.
+La sorgente luminosa a LED è collocata all'estremità di una bancada ottica. Alla stessa altezza della sorgente, e a una distanza iniziale di 50 cm, si posiziona uno schermo con un segnale al centro e si orienta la sorgente in modo che la distribuzione luminosa risulti centrata rispetto al segnale al centro dello schermo. In questo modo ci assicuriamo di ricevere la luce emessa sull'asse della sorgente, con un'intensità $I(0)$. Si sposta lo schermo lungo la bancada, allontanandolo dalla sorgente per verificare che il sistema sia ben allineato. Una volta allineato il sistema, si colloca il rilevatore del luxmetro sul segnale dello schermo e si effettua la misura dell'illuminanza per diverse posizioni dello schermo.
 
 **Domande.**
 
-La tabella seguente rileva i valori di illuminazione, $E$, misurati per diverse posizioni del rilevatore a diverse distanze $d$ dalla sorgente.
+Nella tabella seguente sono riportati i valori di illuminanza, $E$, misurati per diverse posizioni del rilevatore a diverse distanze $d$ dalla sorgente.
 
 | $d$ (cm) | 50 | 60 | 70 | 80 | 90 | 100 | 110 | 120 | 130 | 140 |
 |---|---|---|---|---|---|---|---|---|---|---|
 | $E$ (lux) | 101 | 73,8 | 54,4 | 39,7 | 31,1 | 27,3 | 21,9 | 18,7 | 14,9 | 12,9 |
 
-(a) Rappresenta graficamente i punti $\left(x, y\right) = \left(\frac{1}{d^2},\, E\right)$ su carta millimetrica.
+(a) Rappresenta graficamente sul foglio a quadretti i punti $\left(x, y\right) = \left(\frac{1}{d^2},\, E\right)$.
 
-b) Aggiusta i punti sperimentali in una linea retta.
+(b) Adatta i punti sperimentali a una linea retta.
 
-(c) Determina l'intensità luminosa della fonte sul suo asse, $I(0)$.
+(c) Determina l'intensità luminosa della sorgente sul suo asse, $I(0)$.
 
-(d) Fare una ragionevole stima dell'incertezza (margine di errore) di $I(0)$.
+(d) Fornisci una stima motivata dell'incertezza (margine di errore) di $I(0)$.
 
-(e) A partire da figura 1, determina l'intensità luminosa emessa dalla fonte luminosa a $45°$ rispetto al suo asse, $I(45°)$.
+(e) A partire dalla figura 1, determina l'intensità luminosa che la sorgente luminosa emette a $45°$ rispetto al suo asse, $I(45°)$.
 
 <!--fig:start-->
 ![[_attachments/2021 32_oaf_2021_prueba_experimental/2021 32_oaf_2021_prueba_experimental_p1_f1.png]]
-*LED intensity distribution vs angle*
+*Distribuzione dell'intensità LED in funzione dell'angolo*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2021 32_oaf_2021_prueba_experimental/2021 32_oaf_2021_prueba_experimental_p2_f2.png]]
-*Luxmeter (lusso-metro) photo*
+*Foto di un luxmetro (luxómetro)*
 <!--fig:end-->
 
 **Topic:** [[Geometric Optics]], [[Order-of-Magnitude Estimation]], [[Electromagnetism]]
@@ -146,51 +146,51 @@ b) Aggiusta i punti sperimentali in una linea retta.
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Experimental problem. The law of the square of distance in photometry.**
+Experimental problem. The inverse-square law in photometry.
 
 **Theoretical model.**
 
-Photometry is the field of physics that determines the ability of light to be perceived by the human eye, that is, it studies the ability of electromagnetic radiation to stimulate the visual system.
+Photometry is the branch of physics concerned with determining the ability of light to be perceived by the human eye; that is, it studies the ability of electromagnetic radiation to stimulate the visual system.
 
-To measure the amount of visible light emitted by a light source, a magnitude called **luminous intensity** is used, which is the energy per unit of time emitted by the source that reaches the surface unit placed at a distance of 1 meter. This energy is multiplied by one factor that depends on the eye's ability to perceive that radiation. So ultraviolet or infrared light would be multiplied by a factor of 0, while 555 nm green light, for which the eye is most sensitive, would be multiplied by a factor of 1. Light intensity is a fundamental quantity of physics (such as length, mass or time) that has its own unit in the International System, the **candle** (cd).
+To measure the amount of visible light emitted by a luminous source, a quantity called **luminous intensity** is used; this is the energy per unit time emitted by the source that reaches a unit area situated at a distance of 1 meter. This energy is multiplied by a factor that depends on the eye's ability to perceive that radiation. Thus, ultraviolet or infrared light would be multiplied by a factor of 0, whereas green light at 555 nm, for which the eye is most sensitive, would be multiplied by a factor of 1. Luminous intensity is a fundamental quantity in physics (like length, mass, or time) that has its own unit in the International System of Units, the **candela** (cd).
 
-Generally, a light source does not emit the same light intensity in all directions. In the case of the LED light we will use in this experiment, Figure 1 shows the distribution of intensity according to the angle $\theta$ with respect to the axis perpendicular to the LED, supplied by the manufacturer. It can be seen that it emits at maximum intensity for $\theta = 0°$ and the fraction of intensity relative to the maximum (expressed as a percentage) decreases as it progressively moves away from that direction.
+In general, a light source does not emit with the same luminous intensity in all directions. In the case of the LED light we will use in this experiment, Figure 1 shows the intensity distribution as a function of the angle $\theta$ relative to the axis perpendicular to the LED, as provided by the manufacturer. It can be seen that the light is emitted with maximum intensity at $\theta = 0°$, and the fraction of the intensity relative to the maximum (expressed as a percentage) decreases as one gradually moves away from that direction.
 
-The magnitude that tells us the illumination received by a surface is called **luminance**. Its unit in the international system is the **lux** ($1\,\text{lux} = 1\,\text{candela/m}^2$).
+The quantity that indicates the illumination received by a surface is called **illuminance**. Its unit in the International System is the **lux** ($1\,\text{lux} = 1\,\text{candela/m}^2$).
 
-When we illuminate perpendicularly a surface with a point light source, we observe that the illuminance decreases as the surface is moved away from the source. Thus, for a source emitting light intensity $I(\theta)$ in a given direction, the illuminance $E$ produced at a distance $d$ shall be
+When a surface is illuminated perpendicularly by a point light source, it is observed that the illuminance decreases as the surface is moved farther from the source. Thus, for a source emitting with luminous intensity $I(\theta)$ in a given direction, the illuminance $E$ produced at a distance $d$ will be
 
 $$E = \frac{I(\theta)}{d^2} \quad (1)$$
 
-That is, the illuminance decreases with the square of the distance to the source.
+That is, illuminance decreases with the square of the distance from the source.
 
-The objective of this practice is to determine the luminous intensity of a point source (led) from the measurement of illuminance on a surface placed at different distances from the source.
+The aim of this practical exercise is to determine the luminous intensity of a point source (LED) by measuring the illuminance on a surface placed at various distances from the source.
 
-**Experimental setup.**
+**Experimental assembly.**
 
-In the lab we have a light source made up of a single LED. The size of such LED is small enough to be considered a point source when viewed at a distance of the order of centimetres.
+In the laboratory, we have a light source consisting of a single LED. The size of this LED is small enough that, when observed from a distance on the order of centimeters, it can be regarded as a point source.
 
-A device called **luxometre** is used to measure the illuminance (Fig. 2). It has a photoreceptor that converts light energy into electric current, and a reader that allows reading on a lux-calibrated scale.
+To measure illuminance, an instrument called a **lux meter** is used (Fig. 2). It has a photoreceptor that converts light energy into an electric current, and a readout that allows readings to be taken on a scale calibrated in lux.
 
-The LED light source is located at one end of an optical bench. At the same height as the source, and at an initial distance of 50 cm, a screen with a signal in its center is placed and the source is oriented so that the light distribution is centered with the signal from the center of the screen. This ensures that the light emitted on the source axis is received with an intensity $I(0)$. The screen is moved along the bank, moving it away from the source to check that the system is well aligned. Once the system is aligned, the luxometer detector is placed on the display signal and the illuminance for different screen positions is measured.
+The LED light source is positioned at one end of an optical bench. At the same height as the source and at an initial distance of 50 cm, a screen bearing a signal at its center is placed, and the source is oriented so that the light distribution is centered on the signal at the center of the screen. This ensures that we are receiving the light emitted along the source's axis, with an intensity of $I(0)$. The screen is moved along the bench, away from the source, to verify that the system is properly aligned. Once the system is aligned, the luxmeter detector is placed on the signal on the screen, and the illuminance is measured for different positions of the screen.
 
-**Questions.**
+Questions.
 
-The following table summarizes the illuminance values, $E$, measured for different detector positions at different distances $d$ from the source.
+The following table lists the illuminance values, $E$, measured for different positions of the detector at different distances $d$ from the source.
 
 | $d$ (cm) | 50 | 60 | 70 | 80 | 90 | 100 | 110 | 120 | 130 | 140 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| $E$ (lux) | 101 | 73,8 | 54,4 | 39,7 | 31,1 | 27,3 | 21,9 | 18,7 | 14,9 | 12,9 |
+| $E$ (lux) | 101 | 73.8 | 54.4 | 39.7 | 31.1 | 27.3 | 21.9 | 18.7 | 14.9 | 12.9 |
 
-(a) Graphically represent the $\left(x, y\right) = \left(\frac{1}{d^2},\, E\right)$ points on millimeter paper.
+(a) Graphically represent the points $\left(x, y\right) = \left(\frac{1}{d^2},\, E\right)$ on the graph paper.
 
-(b) Adjust the experimental points to a straight line.
+(b) Fit the experimental points to a straight line.
 
-(c) Determine the light intensity of the source on its axis, $I(0)$.
+(c) Determine the luminous intensity of the source on its axis, $I(0)$.
 
-(d) Make a reasonable estimate of the uncertainty (error margin) of $I(0)$.
+(d) Provide a reasoned estimate of the uncertainty (margin of error) of $I(0)$.
 
-(e) From Figure 1, determine the luminous intensity emitted by the light source at $45°$ with respect to its axis, $I(45°)$.
+(e) Starting from Figure 1, determine the luminous intensity emitted by the light source at $45°$ with respect to its axis, $I(45°)$.
 
 <!--fig:start-->
 ![[_attachments/2021 32_oaf_2021_prueba_experimental/2021 32_oaf_2021_prueba_experimental_p1_f1.png]]
@@ -198,7 +198,7 @@ The following table summarizes the illuminance values, $E$, measured for differe
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2021 32_oaf_2021_prueba_experimental/2021 32_oaf_2021_prueba_experimental_p2_f2.png]]
-*Luxmeter (luxómetro) photo*
+*Lux meter (luxómetro) photo*
 <!--fig:end-->
 
 **Topic:** [[Geometric Optics]], [[Order-of-Magnitude Estimation]], [[Electromagnetism]]

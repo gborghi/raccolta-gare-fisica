@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Brasile 2017 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Termodinamica,object/disk"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Brasile 2017 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Termodinamica,object/disk,topic/rotational-dynamics,topic/conservation-of-momentum,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -46,23 +46,9 @@ relação ao centro geométrico percorrido pelo cachorro desde ponto fixo B. Ist
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 1 (25 punti).
-Un disco circolare di massa M in piano orizzontale può girare liberamente su un asse
-Verticale fissa in un punto B sul bordo del disco. Se un cane di massa m, inizialmente
-Il punto B si sposta un giro lungo il bordo del disco, mostra che il disco gira rispetto a
-il suo centro geometrico un angolo $\theta$ dato dall'espressione:
-θ= $\int dγ$
-cos2 γ
-C+cos2 γ
-π
-0
+Domanda 1 (25 punti). Un disco circolare di massa M, situato nel piano orizzontale, può ruotare liberamente attorno a un asse verticale fisso in un punto B sul bordo del disco. Se un cane di massa m, inizialmente nel punto B, percorre un giro lungo il bordo del disco, dimostrare che il disco ruota rispetto al proprio centro geometrico di un angolo $\theta$ dato dall'espressione: θ= $\int dγ$ cos2 γ K+cos2 γ π 0
 
-dove K=
-3M
-8m e
-$\gamma$ = $\beta/2$ essendo $\beta$ l'angolo in
-Relazione al centro geometrico percorso dal cane dal punto fisso B. Questo è il
-L'angolo $\theta$ dipende solo dal rapporto tra le masse del disco e del cane.
+dove K= 3M 8m e $\gamma$ = $\beta/2$, essendo $\beta$ o angolo rispetto al centro geometrico percorso dal cane a partire dal punto fisso B. Ciò significa che l'angolo $\theta$ dipende solo dal rapporto tra le masse del disco e del cane.
 
 **Topic:** [[Rotational Dynamics]], [[Conservation of Momentum]], [[Newtonian Mechanics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Calculus-Integration (metodo)|Calculus-Integration]]
@@ -72,23 +58,9 @@ L'angolo $\theta$ dipende solo dal rapporto tra le masse del disco e del cane.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 1 (25 points).
-A circular disc of mass M in the horizontal plane can rotate freely on an axis
-fixed vertical at a point B on the edge of the disc. If a dog of mass m initially
-At point B, it goes around the edge of the disk, showing that the disk spins relative to
-its geometric center an angle $\theta$ given by the expression:
-θ= $\int dγ$
-cos2 γ
-The following is the list of the following:
-π
-0
+Question 1 (25 points). A circular disk of mass M in the horizontal plane can rotate freely about a vertical axis fixed at point B on the rim of the disk. If a dog of mass m, initially at point B, walks one full circuit around the rim of the disk, show that the disk rotates relative to its geometric center through an angle $\theta$ given by the expression: θ= $\int dγ$ cos2 γ K+cos2 γ π 0
 
-where K=
-3M
-8m e
-$\gamma$ = $\beta/2$ being $\beta$ the angle at
-relative to the geometric center traveled by the dog from fixed point B. This is the
-angle $\theta$ depends only on the ratio of the masses of the disc to the dog.
+where K = 3M 8m and $\gamma$ = $\beta/2$, with $\beta$ being the angle, relative to the geometric center, traversed by the dog from the fixed point B. That is, the angle $\theta$ depends only on the ratio between the masses of the disk and the dog.
 
 **Topic:** [[Rotational Dynamics]], [[Conservation of Momentum]], [[Newtonian Mechanics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Calculus-Integration (metodo)|Calculus-Integration]]
@@ -98,7 +70,7 @@ angle $\theta$ depends only on the ratio of the masses of the disc to the dog.
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Brasile 2017 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Termodinamica,object/satellite,object/star,object/sphere"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Brasile 2017 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Termodinamica,object/satellite,object/star,object/sphere,topic/thermodynamics,topic/astrophysics,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -120,35 +92,29 @@ satélite, determine a temperatura de equilíbrio T do satélite.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 2 (25 punti).
-Un satellite sferico a raggi R viaggia attorno al Sole a raggi R in un'orbita circolare a
-una distanza D dal suo centro (r<<D). Considerando che il sole irradia come un corpo
-nero a una temperatura di To = 6000 oK, e che è coperto da un arco $2\theta$ = 32 visto dal
-il satellite, determinare la temperatura di equilibrio T del satellite.
+Domanda 2 (25 punti). Un satellite sferico di raggio r orbita attorno al Sole, di raggio R, lungo un'orbita circolare a una distanza D dal centro del Sole (r<<D). Supponendo che il Sole irradi come un corpo nero a una temperatura To = 6000 K e che sia coperto da un arco $2\theta$ = 32' visto dal satellite, determina la temperatura di equilibrio T del satellite.
 
 **Topic:** [[Thermodynamics]], [[Astrophysics]], [[Electromagnetism]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[Symmetry Argument (metodo)|Symmetry Argument]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Satellite (object)|Satellite]], [[Star (object)|Star]], [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1wuoeLLljN_T0ejf2lawoLbSPfoiSvnWt/view)
+**Risposta:** **289 K** \* · *risposta dubbia: dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 2 (25 points).
-A spherical satellite of radius R travels around the Sun of radius R in a circular orbit
-a distance D from its centre (r<<D). Considering the sun radiates like a body
-black at a temperature of To = 6000 oK, and which is covered by an arc $2\theta$ = 32 seen by the
-Satellite, determine the T equilibrium temperature of the satellite.
+Question 2 (25 points). A spherical satellite of radius r orbits the Sun, which has radius R, in a circular orbit at a distance D from the Sun's center (r << D). Assuming that the Sun radiates as a black body at a temperature To = 6000 K and that an arc $2\theta$ = 32′ of the Sun is visible from the satellite, determine the equilibrium temperature T of the satellite.
 
 **Topic:** [[Thermodynamics]], [[Astrophysics]], [[Electromagnetism]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[Symmetry Argument (metodo)|Symmetry Argument]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Satellite (object)|Satellite]], [[Star (object)|Star]], [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1wuoeLLljN_T0ejf2lawoLbSPfoiSvnWt/view)
+**Answer:** **289 K** \* · *doubtful answer: deduced, not official*
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Brasile 2017 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Termodinamica,object/capacitor"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Brasile 2017 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Termodinamica,object/capacitor,topic/circuits,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -177,19 +143,9 @@ Olimpíadas Internacionais de Física
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 3 (25 punti)
-Un circuito composto da due diodi e due capacitori mostrati nella figura (a) di seguito
-è alimentato all'entrata A da una fonte del tipo di dente di serra mostrata in figura (b).
-Supponendo che i capacitori siano inizialmente scaricati, e che i diodi
-funzionano come chiavi ideali, accende e spegne, secondo la direzione del corrente,
-mostra la variazione della tensione nei punti B e D durante i tre cicli completi della
-fonte di denti di serra. Questo tipo di circuito è conosciuto come un piegatore di tensione DC,
-dove all'uscita B, dopo alcuni cicli, si ottiene una tensione continua di 2V0.
-3
+Domanda 3 (25 punti) Un circuito composto da due diodi e due condensatori, mostrato nella figura (a) sottostante, è alimentato all'ingresso A da una sorgente a dente di sega, mostrata nella figura (b). Ipotizzando che inizialmente i condensatori siano scarichi e che i diodi funzionino come interruttori ideali, accesi e spenti a seconda del verso della corrente, mostrare la variazione della tensione nei punti B e D durante i tre cicli completi della sorgente a dente di sega. Questo tipo di circuito è noto come raddrizzatore di tensione DC: all'uscita B, dopo alcuni cicli, si ottiene una tensione continua di 2V0. 3
 
-Valutamento teorico I Selezione finale 2017
-Olimpiadi Internazionali di Fisica
-22 marzo 2017
+Valutazione Teorica I Selezione Finale 2017 Olimpiadi Internazionali di Fisica 22 marzo 2017
 
 **Topic:** [[Circuits]], [[Electrostatics]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Physical Modeling (metodo)|Physical Modeling]], [[Superposition Principle (metodo)|Superposition Principle]]
@@ -199,18 +155,19 @@ Olimpiadi Internazionali di Fisica
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 3 (25 points)
-A circuit composed of two diodes and two capacitors, as shown in the figure (a) below, is driven at input A by a sawtooth source as shown in figure (b).
-Assuming the capacitors are initially uncharged, and that the diodes act as ideal switches—opening or closing depending on current direction—determine how the voltage varies at points B and D during three complete cycles of the sawtooth source. This type of circuit is known as a DC voltage doubler, where at output B, after several cycles, a continuous voltage of 2V₀ is obtained.
+Question 3 (25 points) A circuit consisting of two diodes and two capacitors, as shown in Figure (a) below, is fed at input A by a sawtooth-type source shown in Figure (b). Assuming that the capacitors are initially discharged and that the diodes act as ideal on-off switches depending on the direction of current, show the variation of the voltage at points B and D over the first three complete cycles of the sawtooth source. This type of circuit is known as a DC voltage doubler; at output B, after a few cycles, a DC voltage of 2V0 is obtained. 3
 
-3
-Theoretical Examination I – Final Selection 2017
-International Physics Olympiad
-March 22, 2017
+Theoretical Assessment I, Final Selection, 2017 International Physics Olympiad, 22 March 2017
+
+**Topic:** [[Circuits]], [[Electrostatics]]
+**Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Physical Modeling (metodo)|Physical Modeling]], [[Superposition Principle (metodo)|Superposition Principle]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Capacitor (object)|Capacitor]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1wuoeLLljN_T0ejf2lawoLbSPfoiSvnWt/view)
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Brasile 2017 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Termodinamica"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Brasile 2017 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Termodinamica,topic/special-relativity,topic/nuclear-e-particle-physics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -278,58 +235,23 @@ Olimpíadas Internacionais de Física
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 4 (25 punti)
-In fisica delle particelle, alcune simmetrie sono importanti per poter descrivere il
-numero elevato di particelle osservate in modo semplice e conciso,
-connessioni e schemi che a prima vista potrebbero non essere ovvi. Gli esempi di questo sono i
-Pioni, che appaiono in 3 cariche diverse, ma che sono in realtà diversi stati
-di una singola particella. Il protone e il neutrone sono un altro esempio.
-Dal punto di vista dinamico, ci sono anche simmetrie, ma sono più difficili da capire
-- Capirlo. Le collisioni tra due particelle possono produrre altre particelle diverse,
-Ma ogni combinazione di queste particelle all'inizio produrrà risultati che
-seguono lo stesso standard. Questo è dovuto alle simmetrie che sono conservate nelle
-interazioni tra particelle.
-Le variabili di Mandelstam, introdotte dal fisico Stanley Mandelstam nel 1958,
-La struttura di un'operazione di cui sono stati trattati i seguenti elementi:
-La simmetria è una delle caratteristiche più importanti della relativistica cinematica.
-Queste variabili sono definite da:
+Domanda 4 (25 punti) Nella fisica delle particelle, alcune simmetrie sono importanti per poter descrivere in modo semplice e conciso il gran numero di particelle osservate, stabilendo connessioni e schemi che a prima vista possono non essere evidenti. Esempi di ciò sono i pioni, che si presentano con 3 cariche diverse, ma che in realtà sono stati diversi di un'unica particella. Protone e neutrone sono un altro esempio. Dal punto di vista dinamico, esistono simmetrie anche lì, ma sono più difficili da percepire. Le collisioni tra due particelle possono produrre altre particelle diverse, ma qualsiasi combinazione di queste particelle all'inizio produrrà risultati che obbediscono allo stesso schema. Ciò è dovuto a simmetrie che vengono preservate nelle interazioni tra particelle. Le variabili di Mandelstam, introdotte dal fisico Stanley Mandelstam nel 1958, consentono di utilizzare queste simmetrie in modo particolarmente semplice, permettendo di sfruttare le simmetrie e al contempo di tenere conto delle proprietà della cinematica relativistica. Queste variabili sono definite da:
 
-{
-s= ( ki+ pi )2
-t= ( $ki-$ kf)2
-u= ( $ki-$ pf)2
+{ s= ( ki+ pi )2 t= ( $ki-$ kf)2 u= ( $ki-$ pf)2
 
 (1)
 
-Due particelle di quattro primi momenti ki e pi si scontrano e dal processo uscivano due
-particolato di quattro punti finali kf e pf. Le masse di riposo delle particelle di
-il momento k e p sono rispettivamente $\mu$ e m.
-Mostra che s + t + u = $2\mu2$ + 2m2
-4
+Due particelle con quadrimomenti iniziali ki e pi collidono, e dal processo emergono due particelle con quadrimomenti finali kf e pf. Le masse a riposo delle particelle di momento k e p sono, rispettivamente, $\mu$ e m. Dimostrare che s + t + u = $2\mu2$ + 2m2 4
 
-Valutamento teorico I Selezione finale 2017
-Olimpiadi Internazionali di Fisica
-22 marzo 2017
-5
+Valutazione Teorica I Selezione Finale 2017 Olimpiadi Internazionali di Fisica 22 marzo 2017 5
 
-Valutamento teorico I Selezione finale 2017
-Olimpiadi Internazionali di Fisica
-22 marzo 2017
-6
+Valutazione Teorica I Selezione Finale 2017 Olimpiadi Internazionali di Fisica 22 marzo 2017 6
 
-Valutamento teorico I Selezione finale 2017
-Olimpiadi Internazionali di Fisica
-22 marzo 2017
-7
+Valutazione Teorica I Selezione Finale 2017 Olimpiadi Internazionali di Fisica 22 marzo 2017 7
 
-Valutamento teorico I Selezione finale 2017
-Olimpiadi Internazionali di Fisica
-22 marzo 2017
-8
+Valutazione Teorica I Selezione Finale 2017 Olimpiadi Internazionali di Fisica 22 marzo 2017 8
 
-Valutamento teorico I Selezione finale 2017
-Olimpiadi Internazionali di Fisica
-22 marzo 2017
+Valutazione Teorica I Selezione Finale 2017 Olimpiadi Internazionali di Fisica 22 marzo 2017
 
 **Topic:** [[Special Relativity]], [[Nuclear & Particle Physics]]
 **Metodi:** [[Relativistic Energy-Momentum (metodo)|Relativistic Energy-Momentum]], [[Conservation Laws (metodo)|Conservation Laws]], [[Lorentz Transformation (metodo)|Lorentz Transformation]]
@@ -339,47 +261,26 @@ Olimpiadi Internazionali di Fisica
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 4 (25 points)
+Question 4 (25 points) In particle physics, some symmetries are important for being able to describe the large number of observed particles in a simple and concise way, establishing connections and patterns that may not be obvious at first glance. Pions are an example of this: they appear in three different charge states but are in fact various states of a single particle. Protons and neutrons are another example. From a dynamical point of view, symmetries also exist, but they are harder to perceive. Collisions between two particles can produce other, different particles, but any combination of these particles at the outset will yield results that follow the same pattern. This is due to symmetries that are preserved in particle interactions. The Mandelstam variables, introduced by the physicist Stanley Mandelstam in 1958, make it particularly easy to use these symmetries, allowing one to exploit the symmetries while also taking into account the properties of relativistic kinematics. These variables are defined by:
 
-In Particle Physics, certain symmetries are crucial for describing the large number of observed particles in a simple and concise way, establishing connections and patterns that are not immediately obvious at first glance. Examples include pions, which appear in three different charges but are actually different states of a single particle. Proton and neutron are another example.
-
-From a dynamical perspective, symmetries also exist, but they are more difficult to perceive. Collisions between two particles can produce different final particles, yet any initial combination of these particles will result in outcomes that follow the same pattern. This arises due to symmetries preserved in particle interactions.
-
-The Mandelstam variables, introduced by physicist Stanley Mandelstam in 1958, allow for a particularly straightforward use of these symmetries, enabling the exploitation of symmetries while simultaneously accounting for properties of relativistic kinematics.
-
-These variables are defined by:
-
-{ s = (ki + pi)²
-t = (kf − $ki-$)²
-u = (pf − $ki-$)² }
+{ s= ( ki+ pi )2 t= ( $ki-$ kf)2 u= ( $ki-$ pf)2
 
 (1)
 
-Two particles with initial four-momenta ki and pi collide, producing two final-state particles with four-momenta kf and pf. The rest masses of the particles with momenta k and p are, respectively, $\mu$ and m.
+Two particles with initial four-momenta ki and pi collide, and two particles with final four-momenta kf and pf emerge from the process. The rest masses of the particles with momentum k and p are $\mu$ and m, respectively. Show that s + t + u = $2\mu2$ + 2m2 4
 
-Show that s + t + u = $2\mu2$ + 2m²
-4
+Theoretical Assessment I Final Selection 2017 International Physics Olympiad March 22, 2017 5
 
-Theoretical Examination I – Final Selection 2017
-International Physics Olympiad
-March 22, 2017
-5
+Theoretical Assessment I Final Selection 2017 International Physics Olympiad March 22, 2017 6
 
-Theoretical Examination I Final Selection 2017
-International Physics Olympiad
-March 22, 2017
-6
+Theoretical Assessment I Final Selection 2017 International Physics Olympiad March 22, 2017 7
 
-Theoretical Examination I Final Selection 2017
-International Physics Olympiad
-March 22, 2017
-7
+Theoretical Assessment I Final Selection 2017 International Physics Olympiad March 22, 2017 8
 
-Theoretical Examination I Final Selection 2017
-International Physics Olympiad
-March 22, 2017
-8
+Theoretical Assessment I, Final Selection, 2017 International Physics Olympiad, 22 March 2017
 
-Theoretical Examination I Final Selection 2017
-International Physics Olympiad
-March 22, 2017
+**Topic:** [[Special Relativity]], [[Nuclear & Particle Physics]]
+**Metodi:** [[Relativistic Energy-Momentum (metodo)|Relativistic Energy-Momentum]], [[Conservation Laws (metodo)|Conservation Laws]], [[Lorentz Transformation (metodo)|Lorentz Transformation]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1wuoeLLljN_T0ejf2lawoLbSPfoiSvnWt/view)

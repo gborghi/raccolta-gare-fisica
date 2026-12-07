@@ -57,21 +57,21 @@ Una sbarra uniforme di lunghezza semi-infinita, cioè che si estende da $x = 0$ 
 
 **Part A: Mechanical Properties**
 
-Consider a uniform rod of rest length $\ell$ and cross-sectional area $A$ (Figure 2a). Its length changes by $\Delta\ell$ when equal in magnitude forces, $F$, but opposite in direction, are applied perpendicularly to the opposite faces of the rod. The stress $T$ on the surface of each end of the rod is defined as $T = F/A$. The relative change in its length, that is $\Delta\ell/\ell$, is called the strain $S$ of the rod. In terms of stress and strain, Hooke’s law can be expressed as
+Consider a uniform bar with a rest length of $\ell$ and a cross-sectional area of $A$ (Figure 2a). Its length changes by $\Delta\ell$ when forces of equal magnitude, $F$, and equal direction but opposite sense are applied perpendicularly to the opposite faces of the bar. The stress $T$ on the surface at each end of the bar is defined as $T = F/A$. The relative change in its length, namely $\Delta\ell/\ell$, is called the strain $S$ of the bar. In terms of stress and strain, Hooke's law can be expressed as
 
 $$S = T/Y \quad \text{o} \quad T = YS \quad (1)$$
 
-where $Y$ is called the Young’s modulus of the material of the rod. Note that a compressive stress $T$ corresponds to $F < 0$ and to a decrease in length (i.e., $\Delta\ell < 0$). Such a stress is therefore negative in value and related to the pressure $p$ by the relation $T = -p$.
+where $Y$ is called the Young's modulus of the material of the bar. Note that a compressive stress $T$ corresponds to $F < 0$ and to a decrease in length (that is, $\Delta\ell < 0$). Such a stress is therefore negative in value and is related to the pressure $p$ by the relation $T = -p$.
 
-For a uniform rod of density $\rho$, the magnitude of the propagation velocity of longitudinal waves (for example, the magnitude of the speed of sound) along the rod is given by
+For a uniform-density bar $\rho$, the magnitude of the propagation speed of longitudinal waves (for example, the magnitude of the speed of sound) along the bar is given by
 
 $$u = \sqrt{Y/\rho} \quad (2)$$
 
-Effects due to damping and dissipation may be neglected in answering the following questions.
+The effects produced by damping and dissipation may be neglected when answering the questions below.
 
-A uniform rod of semi-infinite length, extending from $x = 0$ to $\infty$ (see Figure 2b), has a density $\rho$. Initially, it is at rest and unstressed. Subsequently, at its left end, at point $x = 0$, a piston applies, for a very brief time $\Delta t$, a small pressure with an average value of $p$, generating a pressure wave that propagates to the right with a speed of magnitude $u$.
+A uniform, semi-infinite bar—that is, a bar extending from $x = 0$ to $\infty$ (see Figure 2b)—has a density of $\rho$. Initially, it is at rest and not subjected to stress. Subsequently, at its left end, at point $x = 0$, a piston exerts, for an extremely short time $\Delta t$, a small pressure with an average value of $p$, generating a pressure wave that propagates to the right with a speed magnitude equal to $u$.
 
-**(a)** If the piston causes the left end of the rod to move with a constant velocity $v$ (Figure 2b), what are the strain $S$ and pressure $p$ at the left end of the rod during the time interval $\Delta t$? (Answers must be given solely in terms of $\rho$, $u$, and $v$.)
+**(a)** If the piston causes the left end of the bar to move at a constant velocity $v$ (Figure 2b), what are the strain $S$ and the pressure $p$ at the left end of the bar during the time $\Delta t$? (The answers must be given solely in terms of $\rho$, $u$, and $v$.)
 
 [1.6 points]
 
@@ -83,6 +83,12 @@ A uniform rod of semi-infinite length, extending from $x = 0$ to $\infty$ (see F
 ![[_attachments/IPhO03 ITA TH2/IPhO03 ITA TH2_p1_f2.png]]
 *Semi-infinite bar, piston at x=0*
 <!--fig:end-->
+
+**Topic:** [[Oscillations & Waves]], [[Elasticity & Materials]], [[Newtonian Mechanics]]
+**Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Hooke's Law (metodo)|Hooke's Law]], [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Rod (object)|Rod]], [[Piston (object)|Piston]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1ForaZggfPTaD9bEYj64iiHrscteLnzh8/view)
 
 
 
@@ -114,11 +120,11 @@ dove $\xi_0$ e $k$ sono delle costanti. Determina la corrispondente velocità $v
 
 <div class="qlang-split" data-lang="en"></div>
 
-**(b)** Consider a longitudinal wave propagating along the bar in the direction $x$. Assuming at $x$ the cross-sectional area of the bar is undeformed (Figure 2c), let $\xi(x, t)$ be the displacement of the wave at time $t$, and assume
+**(b)** Consider a longitudinal wave propagating in the bar along the $x$ direction. Assuming in $x$ the cross-section of the undeformed bar (Figure 2c), let $\xi(x, t)$ be the wave displacement at time $t$, and assume
 
 $$\xi(x, t) = \xi_0 \cos(\omega t - kx) \quad (3)$$
 
-where $\xi_0$ and $k$ are constants. Determine the corresponding velocity $v(x, t)$, strain $S(x, t)$, and pressure $p(x, t)$ as functions of $x$ and $t$.
+where $\xi_0$ and $k$ are constants. Determine the corresponding velocity $v(x, t)$, the strain $S(x, t)$, and the pressure $p(x, t)$ as functions of $x$ and $t$.
 
 [2.4 points]
 
@@ -126,6 +132,12 @@ where $\xi_0$ and $k$ are constants. Determine the corresponding velocity $v(x, 
 ![[_attachments/IPhO03 ITA TH2/IPhO03 ITA TH2_p2_f3.png]]
 *Traveling wave cross-section, displacement ξ(x,t)*
 <!--fig:end-->
+
+**Topic:** [[Oscillations & Waves]], [[Elasticity & Materials]]
+**Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Hooke's Law (metodo)|Hooke's Law]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Rod (object)|Rod]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1ForaZggfPTaD9bEYj64iiHrscteLnzh8/view)
 
 
 
@@ -173,25 +185,25 @@ $g(x)$ ha valore massimo pari a 1 e $k = \omega/u$. Ricorda che i centri degli e
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Part B: electromechanical properties (including piezoelectric effect)**
+**Part B: Electromechanical properties (including the piezoelectric effect)**
 
-Consider a quartz crystal plate of length $b$, thickness $h$ and width $w$ (Figure 2d). Its length and thickness are directed along the $x$ and $z$ axes respectively. On the upper and lower surfaces of the plate (see Figure 2d) two thin metal coatings form electrodes. Electrical connections, which also serve as the supporting function of the plate (Figure 2e), are welded in the centre of the electrodes, which can be assumed to be stationary for longitudinal oscillations along the direction $x$.
+Consider a quartz crystal plate of length $b$, thickness $h$, and width $w$ (Figure 2d). Its length and thickness are directed respectively along the $x$ and $z$ axes. On the upper and lower surfaces of the plate (see Figure 2d), two thin metallic coatings form electrodes. Electrical connections, which also serve to support the plate (Figure 2e), are welded at the center of the electrodes; the electrodes can be assumed to be fixed with respect to longitudinal oscillations along the $x$ direction.
 
-The quartz crystal under examination has a density $\rho = 2.65 \times 10^3$ kg/m3 and a Young $Y = 7.87 \times 10^{10}$ N/m2 modulus. The length $b$ of the sheet shall be 1,00 cm and the width $w$ and height $h$ of the sheet shall be such as $h \ll w$ and $w \ll b$.
+The quartz crystal under consideration has a density of $\rho = 2.65 \times 10^3$ kg/m³ and a Young's modulus of $Y = 7.87 \times 10^{10}$ N/m². The length $b$ of the plate is 1.00 cm, and the amplitude $w$ and the height $h$ of the plate are such that $h \ll w$ and $w \ll b$.
 
-With the $K$ switch left open, we assume that in the quartz plate only the longitudinal modes of stationary wave oscillation in the direction $x$ are excited. For a stationary wave of $f = \omega/2\pi$ frequency, the $\xi(x, t)$ shift of a cross section of the plate around the equilibrium position $x$ to $t$ time can be written as
+With the switch $K$ left open, we assume that in the quartz plate only the longitudinal modes of the standing-wave oscillation in the $x$ direction are excited. For a standing wave of frequency $f = \omega/2\pi$, the displacement $\xi(x, t)$ at time $t$ of a cross-section of the plate about the equilibrium position $x$ can be written as
 
 $$\xi(x, t) = \xi_0 \, g(x) \cos(\omega t), \quad \omega = 2\pi f \quad (4a)$$
 
-where $\xi_0$ is a positive constant and the spatial function $g(x)$ is generally expressed in the form
+where $\xi_0$ is a positive constant and the spatial function $g(x)$ can generally be expressed in the form
 
 $$g(x) = B_1 \sin(kx) + B_2 \cos(kx) \quad (4b)$$
 
-$g(x)$ has a maximum value of 1 and $k = \omega/u$. Remember that the electrode centers do not move and that the left and right ends of the plate are free and must have zero stress (or pressure).
+$g(x)$ has a maximum value of 1 and $k = \omega/u$. Remember that the centers of the electrodes do not move and that the left and right ends of the plate are free and must have zero stress (or pressure).
 
-**(c)** Determina i valori di $B_1$ e $B_2$ nell'Eq. (4b) for a longitudinal stationary wave present in the quartz plate.
+**(c)** Determine the values of $B_1$ and $B_2$ in Eq. (4b) for a longitudinal standing wave present in the quartz plate.
 
-The following points shall be added:
+[1.2 points]
 
 <!--fig:start-->
 ![[_attachments/IPhO03 ITA TH2/IPhO03 ITA TH2_p2_f4.png]]
@@ -199,7 +211,7 @@ The following points shall be added:
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/IPhO03 ITA TH2/IPhO03 ITA TH2_p2_f5.png]]
-*Electrode connection detail, Figura 2e*
+*Electrode connection detail, Figure 2e*
 <!--fig:end-->
 
 **Topic:** [[Oscillations & Waves]], [[Elasticity & Materials]]
@@ -276,25 +288,31 @@ dove $k = \omega/u$. Trova le espressioni di $D_1$ e $D_2$.
 
 <div class="qlang-split" data-lang="en"></div>
 
-The piezoelectric effect constitutes a special property of quartz crystal. Compression or expansion of the crystal generates an electric potential across the crystal, and conversely, an external electric potential applied across the crystal induces it to expand or contract depending on the polarity of the electric potential. Consequently, mechanical and electrical oscillations can be coupled and made to resonate via a quartz crystal.
+The piezoelectric effect is a special property of a quartz crystal. Compression or expansion of the crystal generates an electric potential across the crystal; conversely, an external electric potential applied across the crystal causes the crystal to expand or contract depending on the polarity of the electric potential. Consequently, mechanical and electrical oscillations can be coupled and made to resonate by means of a quartz crystal.
 
-To consider the piezoelectric effect, let $\sigma^-$ and $\sigma^+$ denote respectively the surface charge densities on the upper and lower electrodes when the quartz plate is subjected to an electric field $E$ in the direction $z$. Let $S$ and $T$ denote respectively the strain and stress of the plate in the direction $x$. Then, the piezoelectric effect of the quartz crystal can be described by the following set of equations:
+To consider the piezoelectric effect, let $\sigma^-$ and $\sigma^+$ be the surface charge densities on the upper and lower electrodes, respectively, when the quartz plate is subjected to an electric field $E$ in the direction $z$. Let $S$ and $T$ denote the strain and stress of the plate in the direction $x$, respectively. Thus, the piezoelectric effect of the quartz crystal can be described by the following set of equations
 
 $$S = T/Y + d_p E \quad (5a)$$
 
 $$\sigma^+ = d_p T + \varepsilon_T E \quad (5b)$$
 
-where $1/Y = 1.27 \times 10^{-11}$ m²/N, with $Y$ being the Young's modulus at constant electric field and $\varepsilon_T = 4.06 \times 10^{-11}$ F/m denoting the permittivity at constant stress, and finally $d_p = 2.25 \times 10^{-12}$ m/V being the piezoelectric coefficient.
+where $1/Y = 1.27 \times 10^{-11}$ m²/N, with $Y$ Young's modulus at constant electric field and $\varepsilon_T = 4.06 \times 10^{-11}$ F/m being the electric permittivity at constant stress, and finally $d_p = 2.25 \times 10^{-12}$ m/V being the piezoelectric coefficient.
 
-We now close the switch $K$ in Fig. 2d. The alternating electric potential $V(t) = V_m \cos(\omega t)$ now acts through the electrodes, and a uniform electric field $E(t) = V(t)/h$ is generated in the quartz plate along direction $z$. In the plate, once a stationary state is reached, a longitudinal standing wave oscillation with angular frequency $\omega$ appears along direction $x$. With $E$ uniform, the wavelength $\lambda$ and frequency $f$ of a longitudinal standing wave in the plate are still related by expression $\lambda = u/f$, where $u$ is given by Eq. (2). However, as shown in Eq. (5a), the relation $T = YS$ is no longer valid, although the definitions of strain and stress remain unchanged and the final surfaces of the plate remain free with zero stress.
+We now close the switch $K$ in Fig. 2d. The alternating electric potential $V(t) = V_m \cos(\omega t)$ now acts through the electrodes, and a uniform electric field $E(t) = V(t)/h$ is generated in the quartz plate in the direction $z$. In the plate, when a steady state is reached, an oscillation of a longitudinal standing wave with angular frequency $\omega$ appears along the direction $x$. With uniform $E$, the wavelength $\lambda$ and the frequency $f$ of a longitudinal standing wave in the plate are still related by the expression $\lambda = u/f$, with $u$ given by Eq. (2). But, as shown by Eq. (5a), the relation $T = YS$ is no longer valid now, although the definitions of strain and stress remain the same and the end faces of the plate remain free with zero stress.
 
-**(e)** Considering equations (5a) and (5b), the expression for the surface charge density $\sigma^+$ on the lower electrode, as a function of $x$ and $t$, takes the form
+**(e)** Taking equations (5a) and (5b) into account, the expression in terms of $x$ and $t$ for the surface charge density $\sigma^+$ at the lower electrode is of the form
 
 $$\sigma^+(x,t) = [D_1 \sin(kx) + D_2 \cos(kx)] \cos(\omega t)$$
 
-where $k = \omega/u$. Find expressions for $D_1$ and $D_2$.
+where $k = \omega/u$. Find the expressions for $D_1$ and $D_2$.
 
 [2.2 points]
+
+**Topic:** [[Oscillations & Waves]], [[Electromagnetism]]
+**Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Superposition Principle (metodo)|Superposition Principle]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Switch (object)|Switch]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ForaZggfPTaD9bEYj64iiHrscteLnzh8/view)
 
 
 
@@ -321,10 +339,16 @@ Trova l'espressione per $C_0$ e l'espressione ed il valore numerico di $\alpha_2
 
 <div class="qlang-split" data-lang="en"></div>
 
-**(f)** The total surface electric charge $Q(t)$ on the lower electrode is related to $V(t)$ by the equation
+**(f)** The total surface electric charge $Q(t)$ on the lower electrode is related to $V(t)$ by the relation
 
 $$Q(t) = -C_0 V(t) + \frac{\alpha_2 V_m \sin(\omega t)}{\omega} \quad (6)$$
 
 Find the expression for $C_0$ and the expression and numerical value of $\alpha_2$.
 
 [1.4 points]
+
+**Topic:** [[Oscillations & Waves]], [[Electromagnetism]], [[Electrostatics]]
+**Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Calculus-Integration (metodo)|Calculus-Integration]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ForaZggfPTaD9bEYj64iiHrscteLnzh8/view)

@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Germany 2020 — Quesito 1" data-tags="kg/prova,paese/Germany,comp/Germany,cluster/Onde e Oscillazioni,object/tank-container,object/bubble"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Germany 2020 — Quesito 1" data-tags="kg/prova,paese/Germany,comp/Germany,cluster/Onde e Oscillazioni,object/tank-container,object/bubble,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -30,7 +30,7 @@ What can be said about the water level in the glasses directly?
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Bubble (object)|Bubble]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Bubble (object)|Bubble]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/18pxJrkjWoou2ORJ0LP598wFRaaDU_1fE/view)
 
 
@@ -47,12 +47,12 @@ Cosa si può dire direttamente del livello dell'acqua nei bicchieri?
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Bubble (object)|Bubble]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Bubble (object)|Bubble]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/18pxJrkjWoou2ORJ0LP598wFRaaDU_1fE/view)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Germany 2020 — Quesito 2" data-tags="kg/prova,paese/Germany,comp/Germany,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Germany 2020 — Quesito 2" data-tags="kg/prova,paese/Germany,comp/Germany,cluster/Onde e Oscillazioni,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -78,16 +78,9 @@ German Physics Olympiad 2021 11th Final Round 2
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 2. Due lastre di vetro sono tenute in posizione come mostrato in
-Il Figuro. Un fascio di luce colpisce la lastra sinistra ad un angolo di $45^\circ$.
-Il percorso che il raggio di luce avrebbe intrapreso se non ci fosse alcun vetro
-mostrato dalla linea puntata.
-L'indice di refraczione del vetro è di 1,5 e l'aria circostante è aria.
-Qual è la sezione di opzione che mostra il
-Il corso del fascio di luce refratto dopo l'uscita dal
-secondo cuboide?
+Problema 2. Due lastre di vetro sono mantenute nella posizione mostrata nella figura. Un fascio di luce colpisce la lastra di sinistra con un angolo di $45^\circ$. Il percorso che il fascio di luce avrebbe seguito in assenza di vetro è indicato dalla linea tratteggiata. L'indice di rifrazione del vetro è 1,5 e l'ambiente circostante è l'aria. Quale delle seguenti parti dell'opzione mostra il percorso del fascio di luce rifratto dopo l'uscita dal secondo parallelepipedo rettangolo?
 
-L'Olimpiade di Fisica tedesca 2021 11° Final Round 2
+Olimpiade Tedesca di Fisica 2021, 11ª tornata finale, 2
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]]
@@ -97,7 +90,7 @@ L'Olimpiade di Fisica tedesca 2021 11° Final Round 2
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Germany 2020 — Quesito 3" data-tags="kg/prova,paese/Germany,comp/Germany,cluster/Onde e Oscillazioni,object/pendulum"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Germany 2020 — Quesito 3" data-tags="kg/prova,paese/Germany,comp/Germany,cluster/Onde e Oscillazioni,object/pendulum,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -121,17 +114,19 @@ German Physics Olympiad 2021 11th Final Round 2
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 3. Una piccola sfera metallica è appesa a un perno tramite un filo di lunghezza $L$. Il periodo di oscillazione attorno a questo perno è $T = 1.0$.
+Problema 3. Una piccola sfera metallica pende da un perno, con una lunghezza del filo di $L$. Il periodo di oscillazione attorno a questo perno è $T = 1.0$. Ora, un chiodo viene conficcato a una distanza di $\tfrac{3}{4}L$ dal perno. Quando il pendolo oscilla verso destra, urta il chiodo e il suo percorso di movimento ne viene ostacolato. Ora la sfera compirà un moto simile a quello della 2ª figura. Quale delle seguenti figure mostra la posizione della sfera dopo $t = 1.5$ secondi dal rilascio?
 
-Ora viene conficcato un chiodo a una distanza $\tfrac{3}{4}L$ dal perno. Quando il pendolo oscilla verso destra, esso urta contro il chiodo e il suo percorso viene ostacolato.
+Olimpiade Tedesca di Fisica 2021, 11ª Prova Finale, 2
 
-La sfera compierà ora un moto simile a quello mostrato nella seconda figura. Quale delle seguenti figure mostra la posizione della sfera dopo $t = 1.5$ secondi dal rilascio?
+**Topic:** [[Oscillations & Waves]]
+**Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Pendulum (object)|Pendulum]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/18pxJrkjWoou2ORJ0LP598wFRaaDU_1fE/view)
 
-Olimpiade Italiana di Fisica 2021, Finalissima 11ª classe
 
 
-
-<span class="atom-split" id="q04" data-atom="q04" data-title="Germany 2020 — Quesito 4" data-tags="kg/prova,paese/Germany,comp/Germany,cluster/Onde e Oscillazioni,object/diffraction-grating,object/screen"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Germany 2020 — Quesito 4" data-tags="kg/prova,paese/Germany,comp/Germany,cluster/Onde e Oscillazioni,object/diffraction-grating,object/screen,topic/wave-optics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -154,13 +149,7 @@ How big is the wavelength of the laser light emitted by the second laser?
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 4. In un esperimento, la luce laser monocromatica cade perpendicolare su una griglia ottica con 300
-linee di ogni mm. Il pattern di interferenza è osservato su uno schermo dietro la griglia. La distanza dello schermo
-la rete è molto grande rispetto all'entità del modello di interferenza.
-Le immagini adiacenti a scala di grigio dimostrano quando si utilizzano due laser con lunghezze d'onda diverse ma altrimenti il
-la stessa configurazione sperimentale, derivante dal modello di interferenza dello schermo.
-La lunghezza d'onda della prima luce emessa dal laser è di 650 nm.
-Quanto è grande la lunghezza d'onda della luce laser emessa dal secondo laser?
+Problema 4. In un esperimento, una luce laser monocromatica incide perpendicolarmente su un reticolo ottico con 300 linee per millimetro. Il pattern di interferenza viene osservato su uno schermo collocato dietro il reticolo. La distanza tra lo schermo e il reticolo è molto grande rispetto all'estensione del pattern di interferenza. Le immagini in scala di grigi adiacenti mostrano il pattern di interferenza che si forma sullo schermo quando si utilizzano due laser con lunghezze d'onda diverse ma altrimenti con la stessa configurazione sperimentale. La lunghezza d'onda della luce emessa dal primo laser è di 650 nm. Quanto vale la lunghezza d'onda della luce laser emessa dal secondo laser?
 
 **Topic:** [[Wave Optics]], [[Oscillations & Waves]]
 **Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Superposition Principle (metodo)|Superposition Principle]]
@@ -170,7 +159,7 @@ Quanto è grande la lunghezza d'onda della luce laser emessa dal secondo laser?
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Germany 2020 — Quesito 5" data-tags="kg/prova,paese/Germany,comp/Germany,cluster/Onde e Oscillazioni,object/nucleus"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Germany 2020 — Quesito 5" data-tags="kg/prova,paese/Germany,comp/Germany,cluster/Onde e Oscillazioni,object/nucleus,topic/nuclear-e-particle-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -199,19 +188,9 @@ Which of the three nuclide pairs belongs to which diagram?
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 5. Tre preparati radioattivi sono considerati di seguito. Inizialmente, a tempo $t = 0$, consistono di 100%
-di un singolo isotopo radioattivo, il rispettivo nucleide genitore. L'attività iniziale dei preparati è designata
-$A_0$ in ogni caso. I prodotti diretti del decadimento, i daughter nuclides, sono radioattivi di nuovo e decadono. Ulteriori
-Le decise successive non sono più considerate. I nuclidi madre e figlia dei tre preparati sono:
-Preparazione 1: $^{226}$Ra ($T_\text{mother} = 1600$ a) $\to {}^{222}$Rn ($T_\text{daughter} = 3.8$ d)
-Preparazione 2: $^{211}$Pb ($T_\text{mother} = 36.1$ min) $\to {}^{211}$Bi ($T_\text{daughter} = 2.14$ min)
-Preparazione 3: $^{214}$Pb ($T_\text{mother} = 26.8$ min) $\to {}^{214}$Bi ($T_\text{daughter} = 19.9$ min)
+Problema 5. Di seguito vengono considerate tre preparazioni radioattive. Inizialmente, al tempo $t = 0$, esse sono costituite al 100% da un unico isotopo radioattivo, il rispettivo nuclide genitore. L'attività iniziale delle preparazioni è indicata con $A_0$ in ciascun caso. I prodotti diretti del decadimento, i nuclidi figli, sono a loro volta radioattivi e decadono. Ulteriori decadimenti successivi non vengono più presi in considerazione. I nuclidi genitori e figli delle tre preparazioni sono: Preparazione 1: $^{226}$Ra ($T_\text{mother} = 1600$ a) $\to {}^{222}$Rn ($T_\text{daughter} = 3.8$ d) Preparazione 2: $^{211}$Pb ($T_\text{mother} = 36.1$ min) $\to {}^{211}$Bi ($T_\text{daughter} = 2.14$ min) Preparazione 3: $^{214}$Pb ($T_\text{mother} = 26.8$ min) $\to {}^{214}$Bi ($T_\text{daughter} = 19.9$ min)
 
-L'Olimpiade di Fisica tedesca 2021 11° Final Round 2
-Con $T_\text{mother}$ o $T_\text{daughter}$ sono indicate le half-lives dei rispettivi nuclidi. Le seguenti grafiche mostrano il
-A di entrambi i nuclidi madre e della figlia e l'attività totale per
-Le tre preparazioni.
-Quale delle tre coppie di nuclidi appartiene a quale diagramma?
+Olimpiade Tedesca di Fisica 2021, 11ª fase finale, 2: con $T_\text{mother}$ o $T_\text{daughter}$ vengono indicate le semivite dei rispettivi nuclidi. I seguenti grafici mostrano l'andamento nel tempo delle attività A sia del nuclide madre sia del nuclide figlio, nonché l'attività totale per le tre preparazioni. A quale diagramma appartiene ciascuna delle tre coppie di nuclidi?
 
 **Topic:** [[Nuclear & Particle Physics]]
 **Metodi:** [[Radioactive Decay Law (metodo)|Radioactive Decay Law]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -221,7 +200,7 @@ Quale delle tre coppie di nuclidi appartiene a quale diagramma?
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Germany 2020 — Quesito 6" data-tags="kg/prova,paese/Germany,comp/Germany,cluster/Onde e Oscillazioni,object/resistor"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Germany 2020 — Quesito 6" data-tags="kg/prova,paese/Germany,comp/Germany,cluster/Onde e Oscillazioni,object/resistor,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -247,18 +226,20 @@ Which resistance values best match the displayed measured values?
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 6. Un diodo è un componente elettronico che, in forma semplificata, ha un effetto completamente isolante in una direzione, quella inversa. Nella direzione opposta, il diodo non lascia passare corrente fino a un certo valore di tensione. Ma superato questo limite di tensione, si comporta approssimativamente come un conduttore ideale.
-
-Nel circuito mostrato qui sotto sono installati un diodo e due resistori con valori di resistenza $R_1$ e $R_2$. Nel grafico accanto sono riportati i valori misurati dell'intensità di corrente I nel circuito in funzione della tensione applicata U.
-
-Quali valori di resistenza corrispondono meglio ai valori misurati mostrati?
+Problema 6. Un diodo è un componente elettronico che, in forma semplificata, ha un effetto di isolamento totale in una direzione, quella inversa. Nella direzione opposta, il diodo quasi non lascia passare corrente fino a un certo valore di tensione. Tuttavia, una volta superato questo limite di tensione, si comporta approssimativamente come un conduttore ideale. Nel circuito mostrato di seguito sono presenti un diodo e due resistori con valori di resistenza $R_1$ e $R_2$. Nel grafico adiacente sono riportati i valori misurati della corrente I nel circuito in funzione della tensione applicata U. Quali valori di resistenza corrispondono meglio ai valori misurati mostrati?
 - **A.** $R_1 = 220\ \Omega$ e $R_2 = 670\ \Omega$
 - **B.** $R_1 = 470\ \Omega$ e $R_2 = 220\ \Omega$
 - **C.** $R_1 = 470\ \Omega$ e $R_2 = 150\ \Omega$
 
+**Topic:** [[Circuits]]
+**Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Resistor (object)|Resistor]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/18pxJrkjWoou2ORJ0LP598wFRaaDU_1fE/view)
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Germany 2020 — Quesito 7" data-tags="kg/prova,paese/Germany,comp/Germany,cluster/Onde e Oscillazioni,object/rod"></span>
+
+<span class="atom-split" id="q07" data-atom="q07" data-title="Germany 2020 — Quesito 7" data-tags="kg/prova,paese/Germany,comp/Germany,cluster/Onde e Oscillazioni,object/rod,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -288,7 +269,7 @@ I seguenti dati sono noti per i membri:
 - **A.** Rod I - diametro: 2,0 cm, lunghezza: 20 cm, temperature delle estremità dell'asta: $50\ ^\circ\text{C}$ e $20\ ^\circ\text{C}$
 - **B.** Rod II - diametro: 3,0 cm, lunghezza: 50 cm, temperature delle estremità dell'asta: $60\ ^\circ\text{C}$ e $30\ ^\circ\text{C}$
 - **C.** Rod III - diametro: 4.0 cm, lunghezza: 80 cm, temperature delle estremità dell'asta: $70\ ^\circ\text{C}$ e $40\ ^\circ\text{C}$
-Come si comportano $P_\text{I}$ le potenze termiche trasferite attraverso le aste per conduzione termica,
+How do the thermal powers transferred through the rods due to thermal conduction behave $P_\text{I}$,
 $P_\text{II}$ e $P_\text{III}$ a vicenda (i servizi possono essere tutti accettati come positivi)?
 
 L'Olimpiade di Fisica tedesca 2021 11° Final Round 2
@@ -301,7 +282,7 @@ L'Olimpiade di Fisica tedesca 2021 11° Final Round 2
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="Germany 2020 — Quesito 8" data-tags="kg/prova,paese/Germany,comp/Germany,cluster/Onde e Oscillazioni,object/lens"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="Germany 2020 — Quesito 8" data-tags="kg/prova,paese/Germany,comp/Germany,cluster/Onde e Oscillazioni,object/lens,topic/wave-optics,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -312,15 +293,19 @@ material in order of reduce the reflections made at certain wavelength ranges.
 Consider a lens made from a material of refractive index 1.40. This should be given a thinnest possible layer of
 transparent material with index 1.24, to minimize reflections at normal incidence of light with a wavelength of
 500 nm.
-- **A.** Determine how thick this layer should be in order to determine the intensity of the reflected
-  light minimize.
-  When light is perpendicular to a transition from a medium with a refractive index $n_A$ to one with a refractive
-  index $n_B$, a portion of the incident light intensity is reflected. Since the reflected components are very small
-  under the present conditions, it is sufficient to only consider simple reflections.
-  The portion of light reflected,
-  $$R_{A\to B} = \left(\frac{n_B - n_A}{n_B + n_A}\right)^2$$
-- **B.** Compare the intensity of the on the coated lens at the specified wavelength total reflected light with the intensity of the light that passes through an uncoated Lens is reflected. To do this, calculate the ratio of these intensities. Despite the coating described, the intensity of the reflected light is low, however not zero.
-- **C.** State and explain how the coating would need to be changed to make it clear to achieve a better anti-reflection effect at the wavelength in question.
+(A) Determine how thick this layer should be in order to determine the intensity of the reflected
+light minimize.
+When light is perpendicular to a transition from a medium with a refractive index $n_A$ to one with a refractive
+index $n_B$, a portion of the incident light intensity is reflected. Since the reflected components are very small
+under the present conditions, it is sufficient to only consider simple reflections.
+The portion of light reflected,
+$$R_{A\to B} = \left(\frac{n_B - n_A}{n_B + n_A}\right)^2$$
+(B) Compare the intensity of the on the coated lens at the specified wavelength total reflected
+light with the intensity of the light that passes through an uncoated Lens is reflected. To do
+this, calculate the ratio of these intensities.
+Despite the coating described, the intensity of the reflected light is low, however not zero.
+(C) State and explain how the coating would need to be changed to make it clear to achieve a
+better anti-reflection effect at the wavelength in question.
 
 **Topic:** [[Wave Optics]], [[Geometric Optics]]
 **Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Superposition Principle (metodo)|Superposition Principle]], [[Snell's Law (metodo)|Snell's Law]]
@@ -332,9 +317,12 @@ transparent material with index 1.24, to minimize reflections at normal incidenc
 <div class="qlang-split" data-lang="it"></div>
 
 Problema 8. Nella produzione delle lenti ottiche, spesso si applica loro uno strato molto sottile di materiale trasparente al fine di ridurre i riflessi che si verificano in determinati intervalli di lunghezze d'onda. Si consideri una lente realizzata con un materiale avente indice di rifrazione 1,40. A questa si dovrebbe applicare lo strato più sottile possibile di materiale trasparente con indice 1,24, per minimizzare i riflessi all'incidenza normale di luce avente lunghezza d'onda di 500 nm.
-- **A.** Determina quanto dovrebbe essere spessa questa strato per determinare l'intensità del riflesso Minimizzazione della luce. Quando la luce è perpendicolare a una transizione da un mezzo con indice di rifrazione $n_A$ a uno con indice di rifrazione $n_B$, una parte dell'intensità della luce incidente viene riflessa. Poiché le componenti riflesse sono molto piccole nelle condizioni attuali, è sufficiente considerare solo le riflessioni semplici. La parte di luce riflessa, $$R_{A\to B} = \left(\frac{n_B - n_A}{n_B + n_A}\right)^2$$
-- **B.** Confrontare l'intensità della riflessione totale sulla lente rivestita alla lunghezza d'onda specificata Viene riflessa la luce la cui intensità è pari a quella della luce che passa attraverso una lente non rivestita. A tal fine, calcolare il rapporto tra queste intensità. Nonostante il rivestimento descritto, l'intensità della luce riflessa è bassa, ma non nulla.
-- **C.** Indica e spiega in che modo sarebbe necessario modificare il rivestimento per rendere chiaro che si deve raggiungere una Migliore effetto antiriflesso alla lunghezza d'onda in questione.
+(A) Determina quanto dovrebbe essere spessa questa strato per determinare l'intensità del riflesso
+Minimizzazione della luce. Quando la luce è perpendicolare a una transizione da un mezzo con indice di rifrazione $n_A$ a uno con indice di rifrazione $n_B$, una parte dell'intensità della luce incidente viene riflessa. Poiché le componenti riflesse sono molto piccole nelle condizioni attuali, è sufficiente considerare solo le riflessioni semplici. La parte di luce riflessa, $$R_{A\to B} = \left(\frac{n_B - n_A}{n_B + n_A}\right)^2$$
+(B) Confrontare l'intensità della riflessione totale sulla lente rivestita alla lunghezza d'onda specificata
+Viene riflessa la luce la cui intensità è pari a quella della luce che passa attraverso una lente non rivestita. A tal fine, calcolare il rapporto tra queste intensità. Nonostante il rivestimento descritto, l'intensità della luce riflessa è bassa, ma non nulla.
+(C) Indica e spiega in che modo sarebbe necessario modificare il rivestimento per rendere chiaro che si deve raggiungere una
+Migliore effetto antiriflesso alla lunghezza d'onda in questione.
 
 **Topic:** [[Wave Optics]], [[Geometric Optics]]
 **Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Superposition Principle (metodo)|Superposition Principle]], [[Snell's Law (metodo)|Snell's Law]]
@@ -342,7 +330,9 @@ Problema 8. Nella produzione delle lenti ottiche, spesso si applica loro uno str
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/18pxJrkjWoou2ORJ0LP598wFRaaDU_1fE/view)
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="Germany 2020 — Quesito 9" data-tags="kg/prova,paese/Germany,comp/Germany,cluster/Onde e Oscillazioni,object/cart,object/wheel"></span>
+
+
+<span class="atom-split" id="q09" data-atom="q09" data-title="Germany 2020 — Quesito 9" data-tags="kg/prova,paese/Germany,comp/Germany,cluster/Onde e Oscillazioni,object/cart,object/wheel,topic/conservation-of-energy,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -381,29 +371,15 @@ this by $v_w$ and $\alpha$ and justify whether it is also possible in this case,
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 9. La foto mostra il veicolo di prova chiamato Blackbird. Il veicolo non ha il suo spazio di stoccaggio dell'energia
-dispositivi come le batterie o i combustibili, è guidato solo dal vento. In the vehicle there is only a transmission for
-il propulsore, che può trasferire energia tra le ruote e la propeller.
-Con il Blackbird, i test drive sono stati effettuati su terreno di livello con costante direzione del vento e velocità del vento costante
-- sia lungo che contro il vento. La velocità del veicolo è dire $\vec{v}$.
-Il veicolo è stato in tutto il tempo parallelo o antiparallelo alla velocità del vento $\vec{v}_w$. Si può supporre che durante
-il test guida una velocità costante di ciò che è stato raggiunto.
-I progettisti di Blackbird hanno affermato che quando si viaggia in direzione del vento, la velocità del veicolo era più veloce
-che il vento, cioè con una velocità costante $\vec{v}$, per la quale $\parallel\vec{v}\parallel > \parallel\vec{v}_w\parallel$. Alcuni hanno criticato questo come non fisico.
-E quindi impossibile.
-Ma è così?
-(A) Spiegare perché è possibile con velocità di vento costante $v_w$ a velocità costante $v > v_w$ in direzione
-del vento. Indicare se l'energia è trasferita dal propellore alle ruote o viceversa.
-Per stimare la velocità raggiungibile, supponiamo che quando trasmettiamo energia tra l'aria circostante e
-Il terreno e viceversa, una percentuale $\alpha$ del rendimento disponibile per ulteriore utilizzo è persa. Quindi se, per
-Per esempio, l'energia proveniente dall'aria circostante viene trasferita al suolo tramite il propeller, la gearbox e il
-le ruote dell'energia trasmessa al veicolo dal vento, solo una porzione $1 - \alpha$ per la guida deve essere utilizzata.
-(B) Determina la velocità $v$ che il veicolo può raggiungere quando guida nella direzione del vento
-- Sì, si può. Esprimere il tuo risultato in termini di $v_w$ e $\alpha$.
+Problema 9. La foto mostra il veicolo di prova chiamato Blackbird. Il veicolo non dispone di dispositivi di accumulo di energia propri, come batterie o combustibili; è azionato esclusivamente dal vento. A bordo del veicolo c'è solo un sistema di trasmissione per la trazione, in grado di trasferire energia tra le ruote e l'elica. Con il Blackbird si sono effettuate prove su strada su terreno pianeggiante, con direzione del vento e velocità del vento costanti: sia in direzione del vento sia controvento. La velocità del veicolo è, diciamo, $\vec{v}$. Per tutto il tempo, il veicolo è stato parallelo oppure antiparallelo alla velocità del vento $\vec{v}_w$. Si può supporre che durante le prove su strada sia stata raggiunta una velocità costante. I progettisti del Blackbird affermarono che, quando il veicolo viaggiava nella direzione del vento, la sua velocità era superiore a quella del vento, vale a dire che la velocità era costante e pari a $\vec{v}$, per cui $\parallel\vec{v}\parallel > \parallel\vec{v}_w\parallel$. Alcune persone criticarono questa affermazione, definendola non fisica e quindi impossibile. Ma è davvero così?
+(A) Spiega perché, con una velocità del vento costante $v_w$, è possibile avere una velocità costante $v > v_w$ nella direzione
+del vento. Indicare se l'energia viene trasferita dall'elica alle ruote o viceversa. Per stimare la velocità raggiungibile, si assuma che, quando l'energia viene trasmessa tra l'aria circostante e il suolo e viceversa, venga persa una proporzione $\alpha$ della potenza disponibile per un ulteriore utilizzo. Quindi, se, ad esempio, l'energia proveniente dall'aria circostante viene trasferita al suolo tramite l'elica, il cambio e le ruote dell'energia trasmessa al veicolo dal vento, solo una porzione $1 - \alpha$ può essere utilizzata per la trazione.
+(B) Determinare la velocità $v$ che il veicolo può raggiungere quando procede nella direzione del vento
+can. Esprimi il risultato in termini di $v_w$ e $\alpha$.
 
-L'Olimpiade di Fisica tedesca 2021 11° Final Round 2
-(C) Determine la velocità raggiungibile per la guida diretta contro il vento. Show this in terms of
-Questo è stato fatto da $v_w$ e $\alpha$ e giustificare se è anche possibile in questo caso, più veloce che il vento.
+Olimpiade Tedesca di Fisica 2021, 11ª Round Finale 2
+(C) Determina la velocità raggiungibile guidando direttamente controvento. Mostrala in termini di
+questo tramite $v_w$ e $\alpha$, e giustifica se in questo caso sia anche possibile essere più veloci del vento.
 
 **Topic:** [[Conservation of Energy]], [[Newtonian Mechanics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -413,7 +389,7 @@ Questo è stato fatto da $v_w$ e $\alpha$ e giustificare se è anche possibile i
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="Germany 2020 — Quesito 10" data-tags="kg/prova,paese/Germany,comp/Germany,cluster/Onde e Oscillazioni,object/nucleus"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="Germany 2020 — Quesito 10" data-tags="kg/prova,paese/Germany,comp/Germany,cluster/Onde e Oscillazioni,object/nucleus,topic/nuclear-e-particle-physics,topic/thermodynamics,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -481,57 +457,16 @@ plasma.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 10. La fusione nucleare controllata potrebbe contribuire in modo significativo all'approvvigionamento energetico nel futuro
-e è quindi molto studiato in fisica del plasma.
-Di seguito, dovresti vedere l'indagine sulla fusione dei due isotopi dell'idrogeno, il deuterio ($^2$H)
-e tritio, ($^3$H), a causa della fusione, un nucleo di elio è creato.
-$^4$He and a neutron $^1$n. La risposta può essere rappresentata come,
-$$^2\text{H} + {}^3\text{H} \to {}^4\text{He} + {}^1\text{n} + E$$
-E indica l'energia rilasciata durante la fusione sotto forma di energia cinetica. il resto delle masse delle particelle
-e nuclei sono:
-Deuterium nucleus: $m_0 = 3{,}344\,494 \cdot 10^{-27}$ kg
-Tritico core: $m_T = 5.008\,268 \cdot 10^{-27}$ kg
-Cori di elio: $m_{He} = 6.646\,477 \cdot 10^{-27}$ kg
-Neutron: $m_n = 1{,}674\,927 \cdot 10^{-27}$ kg
-(A) Calcolare l'energia E rilasciata durante una singola fusione nucleare dalla reazione sopra. Determinazione
-le proporzioni di energia attribuibili al nucleo di elio e al neutrone $E_{He}$ e $E_n$ per il caso che
-L'energia cinetica iniziale degli isotopi di idrogeno è trascurabile. Give your results in the unit MeV with
-$1\,\text{MeV} \approx 1.602\,177 \cdot 10^{-13}$ J at.
-Per la reazione di fusione che ha luogo, i nuclei di idrogeno devono venire abbastanza vicino insieme. Questo può essere
-raggiunto mettendo un gas elettricamente neutro di isotopi a una temperatura molto alta.
-Il gas diventa completamente ionizzato e diventa plasma.
-(B) Estimare quanto alta la temperatura del plasma deve essere almeno in modo che i nuclei di idrogeno
-può venire insieme a una distanza di meno di $10^{-14}$ m e quindi una reazione di fusione diventa
-- Potrebbe essere. Supponiamo che tutti i nuclei di un isotopo corrispondano a muoversi con la stessa quantità di velocità.
-Infatti, la velocità del nucleo non è la stessa per tutti.
-Come risultato di ciò, alcuni nuclei
-Se i nuclei hanno più energia cinetica di altri, la fusione nucleare può anche iniziare con temperature più basse. In
-following, considerate un plasma che è diviso equamente in deuterium e tritium nuclei with a particle density
-of $n = 1.0 \cdot 10^{20}\ \text{m}^{-3}$ .
-La temperatura del plasma è $T = 1.0 \cdot 10^8$ K. Per mantenere il plasma a queste temperature elevate
-E quindi per mantenere la fusione nucleare per un periodo di tempo più lungo, le perdite energetiche del plasma devono essere
-- il pagamento di un'importo di circa il 50%.
-I neutroni elettricamente neutri rilasciati durante la fusione lasciano il plasma molto rapidamente e il suo kinetico
-energia non è più disponibile per il plasma. Inoltre, c'è una perdita di energia attraverso la radiazione e
-Trasporti. Il totale di perdita di potenza risultante $P_V$ può essere espresso con l'aiuto dell'energia termica interna
-di plasma U e il cosiddetto tempo di contenimento di energia espresso $\tau$
-$$P_V = \frac{U}{\tau}$$
-Si può supporre che il plasma si comporta in una buona approssimazione come un gas ideale e per utilizzare il valore
-$\tau = 1.0$ s per il tempo di contenimento dell'energia. Gli elio nuclei generati durante la fusione, dall'altro
+Problema 10. La fusione nucleare controllata potrebbe dare un contributo importante all'approvvigionamento energetico in futuro e perciò viene studiata intensamente nella fisica del plasma. Di seguito, si dovrebbe esaminare la fusione dei due isotopi dell'idrogeno, il deuterio ($^2$H) e il trizio ($^3$H); a seguito della fusione, si forma un nucleo di elio. $^4$He e un neutrone $^1$n. La risposta può essere rappresentata come: $$^2\text{H} + {}^3\text{H} \to {}^4\text{He} + {}^1\text{n} + E$$ E indica l'energia rilasciata durante la fusione sotto forma di energia cinetica. Le masse a riposo delle particelle e dei nuclei sono: nucleo di deuterio: $m_0 = 3{,}344\,494 \cdot 10^{-27}$ kg; nucleo di trizio: $m_T = 5.008\,268 \cdot 10^{-27}$ kg; nucleo di elio: $m_{He} = 6.646\,477 \cdot 10^{-27}$ kg; neutrone: $m_n = 1{,}674\,927 \cdot 10^{-27}$ kg.
+(A) Calcola l'energia E rilasciata durante una singola fusione nucleare mediante la reazione sopra indicata. Determina
+Le proporzioni di energia attribuibili al nucleo di elio e al neutrone $E_{He}$ e $E_n$ nel caso in cui l'energia cinetica iniziale degli isotopi dell'idrogeno sia trascurabile. Esprimi i risultati in unità MeV con $1\,\text{MeV} \approx 1.602\,177 \cdot 10^{-13}$ J at. Affinché la reazione di fusione abbia luogo, i nuclei di idrogeno devono avvicinarsi abbastanza. Ciò si può ottenere portando un gas elettricamente neutro di isotopi a una temperatura molto elevata. Il gas diventa allora completamente ionizzato e si trasforma in plasma.
+(B) Stimare quale debba essere almeno l'altezza della temperatura del plasma affinché i nuclei di idrogeno
+Possono avvicinarsi a una distanza inferiore a $10^{-14}$ m e così diventa possibile una reazione di fusione. Si supponga che tutti i nuclei di un isotopo si muovano con la stessa velocità. In realtà, la velocità dei nuclei non è la stessa per tutti. Di conseguenza, alcuni nuclei hanno più energia cinetica di altri; la fusione nucleare può innescarsi anche a temperature più basse. Nel seguito, si consideri un plasma suddiviso equamente in nuclei di deuterio e trizio, con una densità di particelle pari a $n = 1.0 \cdot 10^{20}\ \text{m}^{-3}$. La temperatura del plasma è $T = 1.0 \cdot 10^8$ K. Per mantenere il plasma a queste alte temperature e quindi sostenere la fusione nucleare per un periodo di tempo più lungo, le perdite di energia del plasma devono essere compensate. I neutroni elettricamente neutri rilasciati durante la fusione lasciano il plasma molto rapidamente e la loro energia cinetica non è più a disposizione del plasma. Inoltre, si verifica una perdita di energia per irraggiamento e trasporto. La perdita totale di potenza risultante $P_V$ può essere espressa, con l'ausilio dell'energia termica interna U del plasma e del cosiddetto tempo di confinamento energetico $\tau$, mediante $$P_V = \frac{U}{\tau}$$. Si può supporre che il plasma si comporti, con buona approssimazione, come un gas ideale e si può utilizzare il valore $\tau = 1.0$ s per il tempo di confinamento energetico. I nuclei di elio prodotti durante la fusione, d'altra
 
-L'Olimpiade di Fisica tedesca 2021 11° Final Round 2
-La loro energia cinetica riscalda il plasma. Il calore $P_H$ è una funzione
-di densità r del tasso di reazione nucleare, cioè il numero medio di reazioni di fusione per unità di tempo e volume,
-il volume di plasma V e l'energia cinetica $E_{He}$ dei nuclei di elio e quantità di
-$$P_H = r E_{He} V$$
-(C) Determina la densità media di reazione nucleare r per il plasma a temperatura costante.
-Si noti che il plasma, che è elettricamente neutro nel suo complesso, non è solo ionico ma contiene anche elettroni.
-Per l'uso tecnico della fusione nucleare, è importante mantenere la temperatura. È necessario
-In questo modo, si può isolare il plasma per il più lungo possibile. Per compensare la pressione plasmatica e quindi per
-Per contenere il plasma, viene applicato un campo magnetico. La pressione generata da questo campo può essere stimata
-In modo semplificato, utilizzando il magnetico, esprimere la densità di flusso magnetico B e $\mu_0$ (valore numerico che si verifica
-(Factors can be set to 1 will)
-(D) Estimare quanto grande la densità del flusso magnetico B deve essere in modo da produrre il descritto
+Olimpiade Tedesca di Fisica 2021, 11ª Round Finale, 2ª mano: rimangono nel plasma e la loro energia cinetica riscalda il plasma. La potenza termica $P_H$ è una funzione della densità del tasso di reazione nucleare r, cioè il numero medio di reazioni di fusione per unità di tempo e di volume, del volume del plasma V e dell'energia cinetica $E_{He}$ dei nuclei di elio, e ammonta a $$P_H = r E_{He} V$$
+(C) Determinare la densità media del tasso di reazione nucleare r per il plasma a temperatura costante.
+Si noti che il plasma, che è elettricamente neutro nel suo insieme, non è costituito solo da ioni ma contiene anche elettroni. Per l'utilizzo tecnico della fusione nucleare, è importante mantenere la temperatura. È inoltre necessario confinare spazialmente il plasma il più a lungo possibile. Per compensare la pressione del plasma e quindi contenerlo, si applica un campo magnetico. La pressione generata da questo campo può essere stimata in modo semplificato utilizzando la densità di flusso magnetico B e $\mu_0$ (i fattori numerici che compaiono possono essere posti uguali a 1).
+(D) Stimare quanto deve essere grande la densità di flusso magnetico B per produrre il descritto
 plasma.
 
 **Topic:** [[Nuclear & Particle Physics]], [[Thermodynamics]], [[Magnetism]]

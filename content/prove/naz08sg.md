@@ -140,32 +140,17 @@ Totale 1, 2, 3: 121
 
 <div class="qlang-split" data-lang="en"></div>
 
-EVALUATION
-1 a
-Maximum inclination for equilibrium
-Number of measurements – (0.5 p/measurement – max 5) 5
-Values: $6^{\circ}\leq\theta\leq 10^{\circ}$ (at 50% 1p; at 75% 2p; at 100% 3p) 3
+ASSESSMENT 1a Maximum Inclination for Equilibrium Number of Observations – (0.5 pts per observation – max 5) 5 Values: $6^{\circ}\leq\theta\leq 10^{\circ}$ (at 50%: 1 pt; at 75%: 2 pts; at 100%: 3 pts) 3
 
 8
 
-1 b
-Static sliding friction coefficient $\mu_s$
-Correct calculation 2
-Consistent uncertainty (half-range max or other) 2
-Result: central value within 0.14 $\pm$ 0.2 (2p); within 0.14 $\pm$ 0.1 (+3p) 5
-Correct expression with significant figures 1
+1 b Coefficient of static sliding friction $\mu_s$ Correct calculation 2 Consistent uncertainty (max half-spread or other) 2 Result: central value within 0.14 $\pm$ 0.2 (2 pts); within 0.14 $\pm$ 0.1 (+3 pts) 5 Correct expression with significant figures 1
 
 10
 
-1 c
-Maximum inclination for pure rolling $\theta_\text{max}$
-Result consistent with the formula found 2
-Consistent uncertainty 2
-Correct expression with uncertainty and significant figures 1
+1 c Maximum inclination for pure rolling $\theta_\text{max}$ Result consistent with the derived formula 2 Consistent uncertainty 2 Correct expression with uncertainty and significant figures 1
 
-Procedure and Formula to calculate the maximum inclination
-Correct procedure (4) complete (2) clear (1) 7
-It is made explicit that $f \leq \mu_s\, mg \cos(\theta)$ (3) 3
+Procedure and Formula for Calculating the Maximum Inclination Correct Procedure (4) Complete (2) Clear (1) 7 It is specified that $f \leq \mu_s\, mg \cos(\theta)$ (3) 3
 
 5
 
@@ -173,63 +158,41 @@ It is made explicit that $f \leq \mu_s\, mg \cos(\theta)$ (3) 3
 
 Total 1: 33
 
-2 a
-Fall height y
-"Reasonable" value 1
-Correct expression with uncertainty and with significant figures 1
+2 a Fall height y “Reasonable” value 1 Correct expression with uncertainty and significant figures 1
 
 2
 
-2 b
-Range measurements - sliding
-Number of inclination values (1 p per 5 values, max 3 p for 7 values or more) 3
-Number of range measurements: 0.5 p per measurement (max 15 points) 15
-Range values consistent with the trace sheets (6), does not discard anomalous events (-3) 6
-Consistent uncertainties 3
-Correct writing in a clear and orderly table 2
-Correct expression with uncertainties and significant figures (overall 1p) 1
+2 b Range measurements - slip Number of inclination values (1 pt per 5 values, max 3 pts for 7 values or more) 3 Number of range measurements: 0.5 pt per measurement (max 15 points) 15 Range values consistent with trace sheets (6); does not discard anomalous events (-3) 6 Consistent uncertainties 3 Correct writing in a clear and orderly table 2 Correct expression with uncertainties and significant figures (total 1 pt) 1
 
-Trend of the range
-It increases and decreases (1) localized maximum (1) 2
+Range trend: increases and decreases (1) localized maximum (1) 2
 
 30
 
 2
 
-2 c correct interpretation (4); complete + considers the flight time (2+1); clear (1) 8
+2 c correct interpretation (4); complete + takes flight time into account (2+1); clear (1) 8
 
 8
 
 Total 2: 40
 
-3 a
-Chosen inclination and motivation
-Inclination $\leq \theta_\text{max}$ for pure rolling (only if answer 1c is motivated) 2
-States explicitly that inclination $> \theta_\text{min}$ for sliding (see table 2b) 1
+3 a Chosen inclination and rationale: Inclination $\leq \theta_\text{max}$ for pure rolling (only if response 1c with justification is present); 2 state explicitly that Inclination $> \theta_\text{min}$ is for sliding (see table 2b); 1
 
 3
 
 3 b
 
-Range measurements - rolling
-Number of length values (1 p per 5 values, max 3 p for 7 values or more) 3
-Number of range readings: 0.5 p per reading (max 10 points) 10
-Range values consistent with the trace sheets (3), does not discard anomalous events (-3) 6
-Consistent uncertainties 3
-Correct writing in a clear and orderly table 2
-Correct expression with uncertainties and with significant figures 1
+Range measurements - rolling Number of length values (1 pt per 5 values, max 3 pts for 7 values or more) 3 Number of range measurements: 0.5 pt per measurement (max 10 points) 10 Range values consistent with trace sheets (3), does not reject anomalous events (-3) 6 Consistent uncertainties 3 Correct writing in a clear and orderly table 2 Correct expression with uncertainties and significant figures 1
 
-length l’ measured correctly and consistently with the data 4
-Correct expression with uncertainty and significant figures 1
+The measured length l is correctly determined and is consistent with the data. 4 Correct expression with uncertainty and significant figures. 1
 
 25
 
 5
 
-3 c dynamic friction coefficient central value within 0.14 $\pm$ 0.2 (3p); within 0.14 $\pm$ 0.1 (+2p) 5 consistent uncertainty 2
-Correct expression with uncertainty and significant figures 1
+3 c Dynamic friction coefficient, central value within 0.14 $\pm$ 0.2 (3 pts); within 0.14 $\pm$ 0.1 (+2 pts) 5 Consistent uncertainty 2 Correct expression with uncertainty and significant figures 1
 
- formula to derive it correct reasoning (4) complete (2) clear (1) 7
+Formula to derive it, correct reasoning (4), complete (2), clear (1), 7
 
 8
 
@@ -239,4 +202,9 @@ Total 3: 48
 
 Total 1, 2, 3: 121
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1FoCFP6lQWqg14UOqVlr0lGA6wGjKJEyG/view)
+**Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Error Propagation (metodo)|Error Propagation]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Error Propagation (competenza)|Error Propagation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Inclined Plane (object)|Inclined Plane]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1sfDVPrtnafBBBmCXAzqqthrjQ0qnvop6/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1FoCFP6lQWqg14UOqVlr0lGA6wGjKJEyG/view)

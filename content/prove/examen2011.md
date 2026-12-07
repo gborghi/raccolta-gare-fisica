@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2011 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/satellite,object/planet"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2011 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/satellite,object/planet,topic/gravitation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -107,7 +107,7 @@ $M=5’98\cdot10$
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2011 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/spring,object/block,object/inclined-plane,object/wire,object/satellite"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2011 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/spring,object/block,object/inclined-plane,object/wire,object/satellite,topic/conservation-of-energy,topic/magnetism,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -233,116 +233,70 @@ VIBRACIONES Y ONDAS
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 2
-Un molo orizzontale e con un'estremità fissa, compresso 40 cm. Un corpo
-di 0,5 kg, situato nella sua estremità libera, viene rilasciato quando la stagnole si libera. Dopo
-percorrere 1 m in orizzontale senza rughe, salire per un pendio inclinato
-30 ̊ il cui coefficiente di rottura è di 0,2, fino a raggiungere un'altezza h = 1,5 m.
- :
-- **A.** Fare uno studio energetico del processo.
-- **B.** Calcola ragionevolmente la costante elastica della molla.
+Problema 2 Una molla orizzontale con un'estremità fissa è compressa di 40 cm. Un corpo di 0,5 kg, collocato all'estremità libera della molla, viene scagliato via quando la molla si libera. Dopo aver percorso 1 m in orizzontale senza attrito, il corpo sale lungo un piano inclinato con inclinazione di 30° e coefficiente di attrito pari a 0,2, fino a raggiungere un'altezza h = 1,5 m.
+- **A.** Effettua uno studio energetico del processo.
+- **B.** Calcola in modo ragionato la costante elastica della molla.
 
-DINAMICIA-GRAVITÀ
-L'esercizio delle domande
-Questioni
+Dinamica-Gravità Esercizio di domande Domande
 
- :
-1.- Un satellite ruota attorno a un pianeta descrivendo un'orbita circolare. Che cosa?
-il carattere ha l'accelerazione che produce la forza gravitazionale, tangenziale o
-Centripetto? Quanto vale il periodo di rivoluzione T in funzione del raggio orbitale R?
+1.- Un satellite orbita attorno a un pianeta descrivendo un'orbita circolare. Qual è la natura dell'accelerazione prodotta dalla forza gravitazionale: tangenziale o centripeta? Quanto vale il periodo di rivoluzione T in funzione del raggio orbitale R?
 
-2.- Quanto vale il lavoro svolto dalla forza gravitazionale su un corpo a
-L'esistenza di un'attività di ricerca è stata determinata. giustifica la tua risposta.
+2.- Quanto vale il lavoro svolto dalla forza gravitazionale su un corpo lungo una traiettoria chiusa? Giustifica la tua risposta.
 
-3.- Perché se un corpo ha una massa doppia di un altro, richiede lo stesso tempo in
-Arrivare al suolo quando entrambi vengono sganciati dalla cima della torre di Pisa?
-Utilizza la legge di gravitazione universale di Newton, la seconda legge di Newton e
-Le equazioni di base della cinematografia per l'm.r.u.a.
-XXII Olimpiada di Fisica in Spagna
-Fase locale. Cordoba, 22 febbraio 2011
+3.- Perché, se un corpo ha una massa doppia rispetto a un altro, entrambi impiegano lo stesso tempo per arrivare a terra quando vengono lasciati cadere dall'alto della Torre di Pisa? Utilizza la legge di gravitazione universale di Newton, la seconda legge di Newton e le equazioni fondamentali della cinematica per il moto rettilineo uniformemente accelerato. XXII OLIMPIADE SPAGNOLA DI FISICA, Fase locale. Cordova, 22 febbraio 2011
 
-Nome:
+Cognomi: Nome:
 
-L'esercizio dei problemi
+ESERCIZIO DI PROBLEMI
 
-Il problema:
+Problema:
 
-Per due fili retti, paralleli e molto lunghi, separati da una distanza di 10 cm
-Circolano due correnti nella stessa direzione, una di 5 A e l'altra di 2 A.
-Calcola:
-- **A.** La posizione dei punti in cui il campo magnetico viene annullato.
-- **B.** In un schema in cui le correnti sono perpendicolari alla carta e
-direzione verso l'interno, indicare il modulo, la direzione e il senso del campo
-Magnetico risultante da due punti A e B situati sulla linea che unisce i fili,
-a 5 e 9 cm rispettivamente del filo percorso con intensità 5 A.
-c) La forza per unità di lunghezza che agisce su ciascun conducente.
-d) Considerando un singolo filo, il modulo di forza esercitata su un protone che
-si muove a $2\cdot105$ m/s in direzione parallela al filo e nella stessa direzione della
-corrente. Che cosa accadrebbe se la velocità fosse perpendicolare al filo e fosse
-diretto verso di lui?
+Attraverso due fili retti, paralleli e molto lunghi, distanti 10 cm, circolano due correnti nella stessa direzione, una di 5 A e l'altra di 2 A. Calcola:
+- **A.** La posizione dei punti in cui il campo magnetico si annulla.
+- **B.** In uno schema in cui le correnti siano perpendicolari al foglio e
+Se sono dirette verso l'interno, indichi il modulo, la direzione e il verso del campo magnetico risultante in due punti A e B situati sulla retta che unisce i fili, a 5 e 9 cm rispettivamente dal filo percorso dalla corrente di 5 A.
+c) La forza per unità di lunghezza che agisce su ciascun conduttore.
+d) Considerando un solo filo, il modulo della forza esercitata su un protone che
+Si muove a $2\cdot105$ m/s in direzione parallela al filo e nello stesso verso della corrente. Cosa accadrebbe se la velocità fosse perpendicolare al filo e fosse diretta verso di esso?
 
 Dati: Permeabilità magnetica del vuoto: $\mu0$ = $4\pi\cdot10-7 N\cdot A-2$
 
-L'esercizio delle domande
-Questioni:
+ESERCIZIO SULLE QUESTIONI Questioni:
 
-1.- Esprime cosa consiste nel concetto di potenziale elettrostatico in un punto.
-Traccia approssimativamente, in un sistema di coordinate cartesiane, il potenziale
-creato da un carico punteggiativo positivo situato all'origine sull'asse di ordinazione e
-Distanza a tale carico in quella di abscissi.
+1.- Spiega in cosa consiste il concetto di potenziale elettrostatico in un punto. Disegna approssimativamente, in un sistema di coordinate cartesiane, il potenziale creato da una carica puntiforme positiva posta nell'origine sull'asse delle ordinate, e la distanza da tale carica sull'asse delle ascisse.
 
-2.- La spira circolare della figura allegata è situata
-In un campo magnetico uniforme (il
-simbolo x indica che l'indirizzo del campo è
-perpendicolare al foglio e rivolto verso l'interno).
-Esplora se vi sia una forza elettromotrice indotta nei
-i seguenti casi:
-- **A.** La spira si sposta a destra.
+2.- La spira circolare della figura allegata è posta all'interno di un campo magnetico uniforme (il simbolo x indica che la direzione del campo è perpendicolare al foglio e è rivolta verso l'interno). Spiega se esiste una forza elettromotrice indotta nei seguenti casi:
+- **A.** Espira se si sposta verso destra.
 - **B.** Il valore del campo magnetico aumenta
-linealmente nel tempo.
+Linearmente nel tempo.
 
-L'elettricità e il magnetismo
-x x x x x x x x x x x x
-x x x x x x x x x x x x
-x x x x x x x x x x x x
-x x x x x x x x x x x x
-x x x x x x x x x x x x
-x x x x x x x x x x x x
-XXII Olimpiada di Fisica in Spagna
-Fase locale. Cordoba, 22 febbraio 2011
+ELETTRICITÀ E MAGNETISMO x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x XXII OLIMPIADE SPAGNOLA DI FISICA Fase locale. Cordova, 22 febbraio 2011
 
-Nome:
+Cognomi: Nome:
 
-L'esercizio dei problemi
+ESERCIZIO DI PROBLEMI
 
 Problema
 
- :
-Una particella descrive un semplice movimento armonico di 20 cm di larghezza. Si
-raggiunge la velocità massima di 5 m/s all'istante iniziale, risponde:
+Una particella descrive un moto armonico semplice con ampiezza di 20 cm. Se raggiunge la sua velocità massima, pari a 5 m/s, nell'istante iniziale, rispondi:
 
-a) Qual è la frequenza e il periodo di tempo
+a) Quali saranno la frequenza e il periodo?
 del movimento?
-b) Qual è l'accelerazione massima di
-la particella?
-(c) quali saranno le posizioni,
-La velocità e l'accelerazione della
-particella in t = 1 s?
+b) Quale sarà l'accelerazione massima di
+La particella?
+c) Quali saranno la posizione, la
+Velocità e accelerazione della particella per t = 1 s?
 
-L'esercizio delle domande
-Questioni
+ESERCIZIO SULLE QUESTIONI Questioni
 
- :
-1.- Si ha un'onda armonica transversale che si diffonde su una corda tensa. Si se
-(a) il periodo; (b) la durata del periodo;
-(c) la lunghezza d) l'ampiezza.
+1.- Si consideri un'onda armonica trasversale che si propaga in una corda tesa. Se la sua frequenza viene ridotta della metà, ragiona su ciò che accade a: a) il periodo; b) la velocità di propagazione; c) la lunghezza d'onda; d) l'ampiezza.
 
-2.- Considerare la seguente equazione d'onda y(x,t) = A sen (bt  cx).
-- **A.** Quali sono i coefficienti A, b e c? Quali sono le sue unità?
-- **B.** Che interpretazione avrebbe la funzione coseno invece di seno?
-E che il segno all'interno della parentesi fosse + invece di ?
+2.- Considera la seguente equazione d'onda y(x,t) = A sen (bt – cx).
+- **A.** Cosa rappresentano i coefficienti A, b, c? Quali sono le loro unità di misura?
+- **B.** Quale interpretazione si dovrebbe dare al fatto che la funzione fosse “coseno” invece di “seno”?
+E che il segno all'interno della parentesi fosse + invece di –?
 
-Vibrazioni e onde
+VIBRAZIONI E ONDE
 
 **Topic:** [[Conservation of Energy]], [[Magnetism]], [[Oscillations & Waves]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Hooke's Law (metodo)|Hooke's Law]], [[Biot-Savart Law (metodo)|Biot-Savart Law]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
@@ -352,116 +306,70 @@ Vibrazioni e onde
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 2
-A horizontal dock with a fixed end, compressed 40 cm. A body
-0,5 kg, located at its free end, is discharged at the release of the dock. After
-walk 1 m horizontally without any bruising, climb up a sloping slope
-30 ̊, the coefficient of friction of which is 0,2, until a height of h = 1,5 m is reached.
- :
-- **A.** Do an energy study of the process.
-- **B.** Rationally calculate the spring elastic constant.
+Problem 2 A horizontal spring with one end fixed is compressed by 40 cm. A 0.5 kg body placed at its free end is flung off when the spring is released. After traveling 1 m horizontally with no friction, it ascends along an incline at 30° with a coefficient of friction of 0.2, until it reaches a height h = 1.5 m.
+- **A.** Conduct an energy study of the process.
+- **B.** Calculate the spring constant reasoningly.
 
-DYNAMICS-GRAVITY
-The Court of Justice
-Questions
+Dynamics-Gravity Question Exercise Questions
 
- :
-1.- A satellite orbits a planet describing a circular orbit. What?
-character has the acceleration that produces the gravitational, tangential or
-centrifuge? What is the period of revolution T based on the orbital radius R?
+1.- A satellite orbits a planet in a circular orbit. What is the nature of the acceleration produced by the gravitational force—tangential or centripetal? What is the value of the orbital period T in terms of the orbital radius R?
 
-2.- What is the value of the work done by the gravitational force on a body to the
-length of a closed path? Justify your answer.
+2.- What is the value of the work done by the gravitational force on a body along a closed path? Justify your answer.
 
-3.- Why, if a body has twice as much mass as another, it takes the same time to
-Get to the ground when you're both released from the top of the tower of Pisa?
-It uses Newton's law of universal gravitation, Newton's second law and
-The basic equations of kinematics for m.r.u.a.
-XXII Spanish Olympics in Physics
-Local phase. Cordoba, 22 February 2011
+3.- Why, if one body has twice the mass of another, does it take the same amount of time to reach the ground when both are released from the top of the Leaning Tower of Pisa? Use Newton's law of universal gravitation, Newton's second law, and the basic equations of kinematics for uniformly accelerated rectilinear motion. XXII Spanish Physics Olympiad, Local Stage. Córdoba, 22 February 2011
 
-Family name:
+Surnames: First name:
 
 PROBLEM EXERCISE
 
-The problem is:
+Problem:
 
-By two parallel, very long straight threads, separated by a distance of 10 cm
-Two currents are circling in the same direction, one of 5 A and the other of 2 A.
-Calculate:
-- **A.** The position of the points where the magnetic field is cancelled.
-- **B.** In a scheme where the currents are perpendicular to the paper and
-pointing inwards, indicate the module, direction and direction of the field
-magnetic resulting from two points A and B located on the line joining the strands,
-5 and 9 cm respectively of the thread traveled by the intensity of 5 A.
-(c) The force per unit length acting on each driver.
-(d) Considering a single strand, the force modulus applied to a proton which
-moves at $2\cdot105$ m/s in a direction parallel to the thread and in the same direction as the
-current. What would happen if the velocity was perpendicular to the thread and it was
-directed at him?
+Two straight, parallel, and very long wires, spaced 10 cm apart, carry two currents in the same direction—one of 5 A and the other of 2 A. Calculate:
+- **A.** The positions of the points at which the magnetic field is zero.
+- **B.** In a diagram in which the currents are perpendicular to the paper and
+Directed inward, indicate the magnitude, direction, and sense of the resulting magnetic field at two points A and B located on the line joining the wires, at distances of 5 cm and 9 cm respectively from the wire carrying the 5 A current.
+c) The force per unit length acting on each conductor.
+d) Considering a single thread, the magnitude of the force exerted on a proton that
+It moves at $2\cdot105$ m/s in a direction parallel to the wire and in the same direction as the current. What would happen if the velocity were perpendicular to the wire and directed toward it?
 
-Datos: Permeabilidad magnética del vacío: $\mu0$ = $4\pi\cdot10-7 N\cdot A-2$
+Data: Magnetic permeability of free space: $\mu0$ = $4\pi\cdot10-7 N\cdot A-2$
 
-The Court of Justice
-Questions:
+EXERCISE ON QUESTIONS Questions:
 
-1.- Explains what the concept of electrostatic potential at a point consists of.
-It draws approximately, in a Cartesian coordinate system, the potential
-The value of the positive point load at the origin of the order axis and the
-distance to that load in the abscissa.
+1.- Explain what the concept of electrostatic potential at a point entails. Roughly sketch, in a Cartesian coordinate system, the potential created by a positive point charge located at the origin on the ordinate axis, and the distance from that charge on the abscissa axis.
 
-2.- The circular spiral of the attached figure is located
-The magnetic field is the same as the magnetic field.
-The symbol x indicates that the direction of the field is
-perpendicular to the paper and is directed inwards).
-Explains whether there is induced electromotive force in the
-the following cases:
-- **A.** The spindle is moving to the right.
-- **B.** The magnetic field value increases
-linearly with time.
+2.- The circular loop in the attached figure is situated within a uniform magnetic field (the symbol x indicates that the direction of the field is perpendicular to the plane of the paper and is directed inward). Explain whether an induced electromotive force exists in the following cases:
+- **A.** The loop moves to the right.
+- **B.** The value of the magnetic field increases
+Linearly with time.
 
-Electricity and magnetism
-x x x x x x x x x x x x
-x x x x x x x x x x x x
-x x x x x x x x x x x x
-x x x x x x x x x x x x
-x x x x x x x x x x x x
-x x x x x x x x x x x x
-XXII Spanish Olympics in Physics
-Local phase. Cordoba, 22 February 2011
+ELECTRICITY AND MAGNETISM x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x XXII SPANISH PHYSICS OLYMPIAD Local Round. Córdoba, 22 February 2011
 
-Family name:
+Surnames: First name:
 
 PROBLEM EXERCISE
 
-The problem
+Problem
 
- :
-A particle describes a simple harmonic movement of 20 cm in width. Si
-reaches its maximum speed of 5 m/s at the initial instant, responds:
+A particle undergoes simple harmonic motion with an amplitude of 20 cm. If it reaches its maximum speed of 5 m/s at the initial instant, answer:
 
-(a) What will be the frequency and period of
+a) What will the frequency and the period be?
 of the movement?
-(b) What is the maximum acceleration of
-the particle?
-(c) What will be the position, the
-The speed and acceleration of the
-Particle at t = 1 s?
+b) What will be the maximum acceleration of
+The particle?
+c) What will the position, the
+What are the velocity and acceleration of the particle at t = 1 s?
 
-The Court of Justice has held that the Court of Justice has not
-Questions
+EXERCISE ON QUESTIONS Questions
 
- :
-1.- There is a transverse harmonic wave propagating on a tense string. Si se
-halve its frequency, reason about what happens to: a) the period; b) the
-(c) the wavelength; (d) the amplitude.
+1.- Consider a transverse harmonic wave propagating along a taut string. If its frequency is halved, reason out what happens to: a) the period; b) the propagation speed; c) the wavelength; d) the amplitude.
 
-2.- Consider the following wave equation y(x,t) = A sen (bt  cx).
-- **A.** What are the coefficients A, b, c? What are your units?
-- **B.** What interpretation would the function have to be coseno instead of seno?
-And that the sign inside the parenthesis was + instead of ?
+2.- Consider the following wave equation y(x,t) = A sin(bt – cx).
+- **A.** What do the coefficients A, b, and c represent? What are their units?
+- **B.** What interpretation would there be if the function were "cosine" instead of "sine"?
+And that the sign inside the parentheses be + instead of –?
 
-Vibrations and Waves
+VIBRATIONS AND WAVES
 
 **Topic:** [[Conservation of Energy]], [[Magnetism]], [[Oscillations & Waves]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Hooke's Law (metodo)|Hooke's Law]], [[Biot-Savart Law (metodo)|Biot-Savart Law]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]

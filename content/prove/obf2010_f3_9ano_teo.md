@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2010 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/planet"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2010 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/planet,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -50,12 +50,11 @@ Qual è la frequenza di rotazione di questo oggetto intorno alla Terra?
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 1  In the early 20th century, more precisely in 1905, Albert Einstein showed through the postulates of the
-The speed of light is the maximum speed possible to reach in the universe.
-(a) If an object could move at the speed of light how many turns per second around the Earth
-This object would perform?
-- **B.** What is the angular velocity of the object? (response in radians/s)
-What is the frequency of this object's rotation around the Earth?
+Question 1 – At the beginning of the 20th century, more precisely in 1905, Albert Einstein demonstrated through the postulates of special relativity that the speed of light is the maximum speed attainable in the universe.
+a) If an object could move at the speed of light, how many revolutions per second around the Earth?
+What would this object do?
+- **B.** What is the angular velocity of the object? (answer in radians/s)
+- **C.** What is the revolution frequency of this object around the Earth?
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
@@ -65,7 +64,7 @@ What is the frequency of this object's rotation around the Earth?
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2010 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/planet,object/star"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2010 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/planet,object/star,topic/gravitation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -89,39 +88,37 @@ Sistema Internacional.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Question 2  Isaac Newton ha mostrato che la legge della forza tra due corpi celesti obbedisce alla seguente equazione:
+Domanda 2 – Isaac Newton dimostrò che la legge di forza tra due corpi celesti obbediva alla seguente equazione:
 
 $$F = \frac{GMm}{r^2}$$
 
-dove $F$ è il modulo di forza, $M$ e $m$ le masse dei corpi celesti, $r$ la distanza tra entrambi e $G$ è la costante
-universale della gravità. Determina quale è l'unità di G dalle unità di spazio, massa e tempo in
-Sistema internazionale.
+Dove $F$ è il modulo della forza, $M$ e $m$ sono le masse dei corpi celesti, $r$ è la distanza tra i due e $G$ è la costante universale di gravitazione. Determina quale è l'unità di G a partire dalle unità di spazio, massa e tempo nel Sistema Internazionale.
 
 **Topic:** [[Gravitation]], [[Newtonian Mechanics]]
 **Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1xeftShQep63jTu93WdSLIwHRPitxvyMY/view)
+**Risposta:** **m³·kg⁻¹·s⁻²** · *risposta dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 2  Isaac Newton showed that the law of force between two celestial bodies obeyed the following equation:
+Question 2 – Isaac Newton showed that the force law between two celestial bodies obeyed the following equation:
 
 $$F = \frac{GMm}{r^2}$$
 
-where $F$ is the force module, $M$ and $m$ the masses of the celestial bodies, $r$ the distance between both and $G$ is the constant
-The universe of gravity. Determine what is the unit of G from the units of space, mass and time in
-The international system.
+where $F$ is the magnitude of the force, $M$ and $m$ are the masses of the celestial bodies, $r$ is the distance between them, and $G$ is the universal gravitational constant. Determine the unit of G from the units of length, mass, and time in the International System.
 
 **Topic:** [[Gravitation]], [[Newtonian Mechanics]]
 **Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1xeftShQep63jTu93WdSLIwHRPitxvyMY/view)
+**Answer:** **m³·kg⁻¹·s⁻²** · *deduced answer, not official*
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2010 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2010 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -173,7 +170,7 @@ Write the time equation x(t) that the mobile describes in the 0 to 2 second inte
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2010 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/projectile"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2010 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/projectile,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -216,7 +213,7 @@ the value of height H. The position of the car shall be indicated on the horizon
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2010 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/ball"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2010 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/ball,topic/conservation-of-energy,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -237,11 +234,10 @@ b) Qual a velocidade imediatamente após a terceira colisão com o solo.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 5  Una palla da tennis è scaricata da un'altezza di 10 metri, muovendosi in caduta libera. Quando si scontrano
-con il suolo la palla perde il 20% della sua energia meccanica totale.
-a) Quante collisioni con il terreno sono necessarie per raggiungere l'altezza massima raggiunta dalla palla dopo l'impatto;
-non è inferiore a 0,5 metri.
-b) Qual è la velocità immediatamente dopo la terza collisione con il suolo.
+Domanda 5 – Una palla da tennis viene lasciata cadere da un'altezza di 10 metri, muovendosi in caduta libera. All'impatto con il suolo, la palla perde il 20% della sua energia meccanica totale.
+a) Quante collisioni con il suolo sono necessarie affinché l'altezza massima raggiunta dalla palla dopo la collisione,
+sia inferiore a 0,5 metri.
+b) Qual è la velocità immediatamente dopo la terza collisione con il suolo?
 
 **Topic:** [[Conservation of Energy]], [[Newtonian Mechanics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -251,11 +247,10 @@ b) Qual è la velocità immediatamente dopo la terza collisione con il suolo.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 5  A tennis ball is released from a height of 10 meters, moving in free fall. When you hit
-With the soil, the ball loses 20% of its total mechanical energy.
-(a) How many collisions with the ground are necessary for the ball to reach the maximum height after the collision,
-be less than 0.5 metres.
-(b) What speed immediately after the third collision with the ground.
+Question 5 – A tennis ball is released from a height of 10 meters and falls freely. Upon colliding with the ground, the ball loses 20% of its total mechanical energy.
+a) How many collisions with the ground are needed for the maximum height that the ball reaches after the collision,
+be less than 0.5 meters.
+b) What is the speed immediately after the third collision with the ground?
 
 **Topic:** [[Conservation of Energy]], [[Newtonian Mechanics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -265,7 +260,7 @@ be less than 0.5 metres.
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2010 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/cart,object/spring"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2010 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/cart,object/spring,topic/conservation-of-energy,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -294,6 +289,7 @@ massimale $(\Delta x)$ della mola? (non si considerano tutti gli effetti di qual
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cart (object)|Cart]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1xeftShQep63jTu93WdSLIwHRPitxvyMY/view)
+**Risposta:** **v√(m/k)** \* · *risposta dubbia: dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -306,10 +302,11 @@ maximum $(\Delta x)$ of the spring? (disregard all effects of any type of fricti
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cart (object)|Cart]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1xeftShQep63jTu93WdSLIwHRPitxvyMY/view)
+**Answer:** **v√(m/k)** \* · *doubtful answer: deduced, not official*
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2010 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2010 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,topic/thermodynamics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -333,14 +330,10 @@ período.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Question 7 - Si desidera che nei pressi di un lago con un volume di acqua di circa $4{,}0\times10^{11}\ \text{m}^3$
-costruire una centrale termo-nucleare per la generazione di energia elettrica. Questa unità di generazione elettrica deve essere
-perdita di 1000MW ($1$ Mega-Watt $= 1\text{MW} = 10^6\ \text{W}$) di energia necessaria per il raffreddamento del reattore e non
-utilizzato per la generazione di elettricità. Per scambiare il calore con il reattore si intende utilizzare l'acqua del lago.
-- **A.** Determina inizialmente quanto energia è necessaria per elevare la temperatura del lago a $1\ ^\circ\text{C}$?
-- **B.** Calcola approssimativamente quanti anni ci vogliono per aumentare l'energia sprecata dalla centrale
-in $1\ ^\circ\text{C}$ la temperatura del lago, considerando che non vi è alcun tipo di perdita di calore durante tutto questo periodo
-periodo.
+Domanda 7 - Nelle vicinanze di un lago, con un volume d'acqua di circa $4{,}0\times10^{11}\ \text{m}^3$, si intende costruire una centrale termonucleare per la generazione di energia elettrica. Questa unità di generazione di elettricità dovrà disperdere 1000 MW ($1$ Mega-Watt $= 1\text{MW} = 10^6\ \text{W}$) di energia, necessaria per il raffreddamento del reattore e non utilizzata nella generazione di elettricità. Per scambiare calore con il reattore, si intende utilizzare l'acqua del lago.
+- **A.** Inizialmente, determini quanta energia è necessaria per innalzare la temperatura del lago di $1\ ^\circ\text{C}$?
+- **B.** Calcoli approssimativamente quanti anni sono necessari affinché l'energia sprecata dalla centrale faccia aumentare
+em $1\ ^\circ\text{C}$ alla temperatura del lago, supponendo che non vi sia alcun tipo di perdita di calore durante tutto questo periodo.
 
 **Topic:** [[Thermodynamics]], [[Conservation of Energy]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]]
@@ -350,14 +343,10 @@ periodo.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 7- In the vicinity of a lake with a water volume of approximately $4{,}0\times10^{11}\ \text{m}^3$,
-building a thermal nuclear power plant for electricity generation. This electricity generation unit should be
-loss of 1000MW ($1$ Mega-Watt $= 1\text{MW} = 10^6\ \text{W}$) of energy required for reactor cooling and which is not
-used in electricity generation. The purpose of the heat exchange with the reactor is to use the lake water.
-- **A.** Initially determine how much energy is needed to raise the lake temperature to $1\ ^\circ\text{C}$?
-- **B.** Calculate approximately how many years it takes for the power plant to waste
-In the lake temperature $1\ ^\circ\text{C}$, considering that there is no heat loss during this time
-period.
+Question 7 - Near a lake with a volume of approximately $4{,}0\times10^{11}\ \text{m}^3$ of water, it is intended to build a thermonuclear power plant for generating electricity. This electricity generation unit will have to lose 1000 MW ($1$ Megawatt $= 1\text{MW} = 10^6\ \text{W}$) of energy, which is required for reactor cooling and is not used in electricity generation. To exchange heat with the reactor, the intention is to use the lake water.
+- **A.** Initially, determine how much energy is required to raise the temperature of the lake by $1\ ^\circ\text{C}$?
+- **B.** Approximately calculate how many years are needed for the energy wasted by the plant to raise
+At $1\ ^\circ\text{C}$, the temperature of the lake, assuming that there is no heat loss of any kind throughout this entire period.
 
 **Topic:** [[Thermodynamics]], [[Conservation of Energy]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]]
@@ -367,7 +356,7 @@ period.
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2010 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/nucleus"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2010 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/nucleus,topic/nuclear-e-particle-physics,topic/special-relativity"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -392,15 +381,11 @@ gerada pela desintegração de 1 grama de $^{235}\text{U}$. Expresse seu valor e
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 8  Il componente base di una bomba nucleare è l'isotopo $^{235}\text{U}$ di uranio. La disintegrazione di un
-Una piccola quantità di questo materiale produce una quantità enorme di energia quando si confronta con fonti
-I prodotti di cui trattasi sono quelli usuali come il carbone, il gas naturale e il petrolio. La comprensione di questo fenomeno è stata possibile solo dopo Albert Einstein
-mostrare il rapporto tra energia e massa, attraverso la sua celebre equazione:
+Domanda 8 – Il componente di base di una bomba nucleare è l'isotopo $^{235}\text{U}$ dell'uranio. Il decadimento di una piccola quantità di questo materiale produce una quantità enorme di energia se la confrontiamo con le fonti abituali come il carbone, il gas naturale e il petrolio. La comprensione di questo fenomeno è stata possibile solo dopo che Albert Einstein ha mostrato la relazione tra energia e massa, mediante la sua celebre equazione:
 
 $$E = mc^2$$
 
-dove $E$ è l'energia conservata in una certa quantità di massa $m$ e $c$ la velocità della luce. Quanto energia è
-generata dalla decomposizione di 1 grammo di $^{235}\text{U}$. Esprimere il suo valore in J (Joule).
+Dove $E$ è l'energia immagazzinata in una certa quantità di massa $m$ e $c$ è la velocità della luce. Quanta energia viene generata dalla disintegrazione di 1 grammo di $^{235}\text{U}$? Esprimi il suo valore in J (joule).
 
 **Topic:** [[Nuclear & Particle Physics]], [[Special Relativity]]
 **Metodi:** [[Mass-Energy Equivalence (metodo)|Mass-Energy Equivalence]]
@@ -410,8 +395,14 @@ generata dalla decomposizione di 1 grammo di $^{235}\text{U}$. Esprimere il suo 
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 8 – The basic component of a nuclear bomb is the isotope $^{235}\text{U}$ of Uranium. The disintegration of a small amount of this material produces an enormous amount of energy when compared with usual sources such as coal, natural gas and petroleum. The understanding of this phenomenon was only possible after Albert Einstein showed the relationship between energy and mass, through his famous equation:
+Question 8 – The basic component of a nuclear bomb is the $^{235}\text{U}$ isotope of uranium. The decay of a small amount of this material produces an enormous amount of energy when compared with conventional sources such as coal, natural gas, and petroleum. Understanding this phenomenon was only possible after Albert Einstein demonstrated the relationship between energy and mass through his famous equation:
 
 $$E = mc^2$$
 
-where $E$ is the energy stored in a certain amount of mass $m$ and $c$ the speed of light. How much energy is generated by the disintegration of 1 gram of $^{235}\text{U}$. Express your value in J (Joule).
+where $E$ is the energy stored in a certain amount of mass $m$, and $c$ is the speed of light. How much energy is generated by the decay of 1 gram of $^{235}\text{U}$? Express its value in J (joules).
+
+**Topic:** [[Nuclear & Particle Physics]], [[Special Relativity]]
+**Metodi:** [[Mass-Energy Equivalence (metodo)|Mass-Energy Equivalence]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
+**Objects:** [[Nucleus (object)|Nucleus]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1xeftShQep63jTu93WdSLIwHRPitxvyMY/view)

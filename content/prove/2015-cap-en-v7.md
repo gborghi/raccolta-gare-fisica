@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="CAP 2015 — Quesito 1" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/ball,object/rope-string"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="CAP 2015 — Quesito 1" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/ball,object/rope-string,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -35,7 +35,7 @@ As shown in the picture, a ball is attached to a ceiling and a wall with massles
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Ball (object)|Ball]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Ball (object)|Ball]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1i1Wm-afXgIe86OCVAjpYX8itQpVKf6m3/view)
 
 
@@ -57,12 +57,12 @@ Come si vede sulla foto, una palla è attaccata al soffitto e al muro con corde 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Ball (object)|Ball]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Ball (object)|Ball]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1i1Wm-afXgIe86OCVAjpYX8itQpVKf6m3/view)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="CAP 2015 — Quesito 2" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/wire"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="CAP 2015 — Quesito 2" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/wire,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -109,7 +109,7 @@ Considerate un circuito fatto di un filo con resistenza uniforme a forma di cerc
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="CAP 2015 — Quesito 3" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="CAP 2015 — Quesito 3" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -147,9 +147,9 @@ Which of the following graphs can be the force of the engine as a function of ti
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il grafico seguente rappresenta la velocità di un'auto in funzione del tempo. Sappiamo che mentre l'auto accelera, c'è una forza di attrito con l'aria che può essere considerata approssimativamente proporzionale alla velocità dell'auto.
+Il seguente grafico rappresenta la velocità di un'automobile in funzione del tempo. Sappiamo che, man mano che l'automobile accelera, si manifesta una forza di attrito con l'aria che può essere approssimativamente considerata proporzionale alla velocità dell'automobile.
 
-Quale dei seguenti grafici può essere la forza del motore in funzione del tempo?
+Quale dei seguenti grafici può rappresentare la forza del motore in funzione del tempo?
 
 - **A.** [grafico a]
 - **B.** [grafico b]
@@ -159,15 +159,15 @@ Quale dei seguenti grafici può essere la forza del motore in funzione del tempo
 
 <!--fig:start-->
 ![[_attachments/2015 CAP-en-v7/2015 CAP-en-v7_p3_f3.png]]
-*Grafico velocità vs tempo della vettura ad accelerare*
+*Grafico velocità-tempo di un'auto in accelerazione*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2015 CAP-en-v7/2015 CAP-en-v7_p3_f4.png]]
-*Forza motore vs tempo opzioni di risposta a-d*
+*Opzioni di risposta a-d per la forza del motore in funzione del tempo*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2015 CAP-en-v7/2015 CAP-en-v7_p3_f5.png]]
-*Forza motore vs tempo risposta opzione e*
+*Opzione di risposta e per la forza del motore in funzione del tempo*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]]
@@ -178,7 +178,7 @@ Quale dei seguenti grafici può essere la forza del motore in funzione del tempo
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="CAP 2015 — Quesito 4" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/planet,object/star"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="CAP 2015 — Quesito 4" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/planet,object/star,topic/electromagnetism,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -215,7 +215,7 @@ Se una superficie assorbe radiazioni elettromagnetiche di intensità $I$ (potenz
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="CAP 2015 — Quesito 5" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/cylinder"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="CAP 2015 — Quesito 5" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/cylinder,topic/fluid-mechanics,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -252,7 +252,7 @@ Come mostrato nella figura, un cilindro con un coefficiente di espansione termic
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="CAP 2015 — Quesito 6" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/star,object/planet"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="CAP 2015 — Quesito 6" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/star,object/planet,topic/astrophysics,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -289,7 +289,7 @@ La quantità di luce solare assorbita dall'atmosfera terrestre è approssimativa
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="CAP 2015 — Quesito 7" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/photon"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="CAP 2015 — Quesito 7" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/photon,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -323,23 +323,23 @@ If we use photons of half the wavelength of red light, keeping the intensity con
 
 <div class="qlang-split" data-lang="it"></div>
 
-Un raggio di luce rossa è composto da un flusso di fotoni. La dimensione dei punti rappresenta l'energia dei fotoni e lo spaziamento rappresenta la distribuzione spaziale tra i fotoni.
+Un fascio di luce rossa è costituito da un flusso di fotoni. La dimensione dei punti rappresenta l'energia del fotone, mentre la distanza tra i punti rappresenta la distribuzione spaziale tra i fotoni.
 
-Se usiamo fotoni della metà della lunghezza d'onda della luce rossa, mantenendo costante l'intensità, come dovrebbe essere il flusso?
+Se utilizziamo fotoni con una lunghezza d'onda pari alla metà di quella della luce rossa, mantenendo costante l'intensità, che aspetto dovrebbe avere il fascio?
 
 - **A.** [stream a]
 - **B.** [stream b]
-- **C.** [stream c]
+- **C.** [flusso c]
 - **D.** [stream d]
 - **E.** [stream e]
 
 <!--fig:start-->
 ![[_attachments/2015 CAP-en-v7/2015 CAP-en-v7_p3_f6.png]]
-*Mostrone originale di flusso di fotoni rossi*
+*Pattern originale del flusso di fotoni rossi*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2015 CAP-en-v7/2015 CAP-en-v7_p3_f7.png]]
-*Opzioni di risposta a-e per il flusso di fotoni*
+*Opzioni di risposta da a a e per il flusso di fotoni*
 <!--fig:end-->
 
 **Topic:** [[Modern-Quantum Physics]]
@@ -350,7 +350,7 @@ Se usiamo fotoni della metà della lunghezza d'onda della luce rossa, mantenendo
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="CAP 2015 — Quesito 8" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="CAP 2015 — Quesito 8" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,topic/order-of-magnitude-estimation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -387,7 +387,7 @@ Per dipingere la superficie di una scultura metallica massiccia ci servono 100 s
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="CAP 2015 — Quesito 9" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/inclined-plane"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="CAP 2015 — Quesito 9" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/inclined-plane,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -436,7 +436,7 @@ Una persona sta in piedi su una piattaforma che scende dalla collina come è mos
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="CAP 2015 — Quesito 10" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/gas"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="CAP 2015 — Quesito 10" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/gas,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -469,22 +469,22 @@ Which of the PT diagrams below correctly reflects these processes?
 
 <div class="qlang-split" data-lang="it"></div>
 
-Una quantità costante di gas ideale, a temperatura $T_0$, subisce un processo che cambia la sua pressione da $P_0$ a $2P_0$. Poi il suo volume viene aumentato da $V_0$ a $3V_0$ a pressione costante, come mostrato sul diagramma fotovoltaico:
+Una quantità costante di gas ideale, alla temperatura $T_0$, subisce un processo che ne fa variare la pressione da $P_0$ a $2P_0$. Successivamente, il suo volume aumenta da $V_0$ a $3V_0$ a pressione costante, come mostrato nel diagramma PV:
 
-Quale dei diagrammi PT di seguito riflette correttamente questi processi?
+Quale dei diagrammi PT sottostanti rappresenta correttamente questi processi?
 
-- **A.** [Diagramma PT a]
-- **B.** [Diagramma PT b]
-- **C.** [Diagramma PT c]
-- **D.** [dialogo PT d]
+- **A.** [diagramma a PT a]
+- **B.** [diagramma PT b]
+- **C.** [diagramma PT c]
+- **D.** [diagramma PT d]
 
 <!--fig:start-->
 ![[_attachments/2015 CAP-en-v7/2015 CAP-en-v7_p4_f9.png]]
-*Diagramma PV di processo a due fasi del gas ideale*
+*Diagramma PV di un processo a due stadi per un gas ideale*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2015 CAP-en-v7/2015 CAP-en-v7_p4_f10.png]]
-*Opzioni di risposta a, b, c, d*
+*Opzioni di risposta a, b, c, d per il diagramma PT*
 <!--fig:end-->
 
 **Topic:** [[Thermodynamics]]
@@ -495,7 +495,7 @@ Quale dei diagrammi PT di seguito riflette correttamente questi processi?
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="CAP 2015 — Quesito 11" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/planet"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="CAP 2015 — Quesito 11" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/planet,topic/gravitation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -540,7 +540,7 @@ La dichiarazione è corretta?
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="CAP 2015 — Quesito 12" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/lens"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="CAP 2015 — Quesito 12" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/lens,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -573,9 +573,9 @@ Which of the distances shown in the diagram below corresponds to the focal lengt
 
 <div class="qlang-split" data-lang="it"></div>
 
-La figura sopra mostra alcuni raggi luminosi provenienti dal punto P e passando attraverso una lente.
+La figura sopra mostra alcuni raggi di luce che provengono dal punto P e attraversano una lente.
 
-Quale delle distanze mostrate nel diagramma di seguito corrisponde alla distanza focale di questa lente?
+Quale delle distanze mostrate nel diagramma sottostante corrisponde alla lunghezza focale di questa lente?
 
 - **A.** 1
 - **B.** 2
@@ -584,11 +584,11 @@ Quale delle distanze mostrate nel diagramma di seguito corrisponde alla distanza
 
 <!--fig:start-->
 ![[_attachments/2015 CAP-en-v7/2015 CAP-en-v7_p5_f11.png]]
-*Raggi dal punto P attraverso un obiettivo convergente*
+*Raggi che partono dal punto P attraverso una lente convergente*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2015 CAP-en-v7/2015 CAP-en-v7_p5_f12.png]]
-*Distanze 1-4 segnate sul diagramma dell'obiettivo*
+*Le distanze 1-4 sono indicate sul diagramma della lente*
 <!--fig:end-->
 
 **Topic:** [[Geometric Optics]]
@@ -599,7 +599,7 @@ Quale delle distanze mostrate nel diagramma di seguito corrisponde alla distanza
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="CAP 2015 — Quesito 13" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="CAP 2015 — Quesito 13" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,topic/newtonian-mechanics,topic/special-relativity"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -638,7 +638,7 @@ Un passeggero di un treno che si muove a velocità di 25 m/s vede dal suo sedile
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="CAP 2015 — Quesito 14" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/mirror"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="CAP 2015 — Quesito 14" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/mirror,topic/geometric-optics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -677,7 +677,7 @@ Un osservatore corre verso uno specchio a una velocità di 15 km/h, e lo specchi
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="CAP 2015 — Quesito 15" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/gas,object/tank-container"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="CAP 2015 — Quesito 15" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/gas,object/tank-container,topic/thermodynamics,topic/kinetic-theory"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -694,7 +694,7 @@ Three identical closed containers are filled with gases at the same temperature.
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1i1Wm-afXgIe86OCVAjpYX8itQpVKf6m3/view)
 
 
@@ -711,12 +711,12 @@ Tre contenitori chiusi identici sono riempiti di gas alla stessa temperatura. Il
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1i1Wm-afXgIe86OCVAjpYX8itQpVKf6m3/view)
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="CAP 2015 — Quesito 16" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/ball,object/spring"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="CAP 2015 — Quesito 16" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/ball,object/spring,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -753,7 +753,7 @@ Una palla è collocata su una molla senza massa che viene tenuta ad un angolo $\
 
 
 
-<span class="atom-split" id="q17" data-atom="q17" data-title="CAP 2015 — Quesito 17" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica"></span>
+<span class="atom-split" id="q17" data-atom="q17" data-title="CAP 2015 — Quesito 17" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,topic/geometric-optics,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -800,7 +800,7 @@ Un raggio laser che si propaga in vetro (visto in bianco) colpisce il vuoto rett
 
 
 
-<span class="atom-split" id="q18" data-atom="q18" data-title="CAP 2015 — Quesito 18" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica"></span>
+<span class="atom-split" id="q18" data-atom="q18" data-title="CAP 2015 — Quesito 18" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,topic/geometric-optics,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -837,7 +837,7 @@ Un fascio parallelo di luce di frequenza $6.9\times10^{14}$ Hz entra in una pias
 
 
 
-<span class="atom-split" id="q19" data-atom="q19" data-title="CAP 2015 — Quesito 19" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/droplet"></span>
+<span class="atom-split" id="q19" data-atom="q19" data-title="CAP 2015 — Quesito 19" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/droplet,topic/newtonian-mechanics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -874,7 +874,7 @@ Gli studenti hanno ragione, perché le forze gravitazionali dovrebbero immediata
 
 
 
-<span class="atom-split" id="q20" data-atom="q20" data-title="CAP 2015 — Quesito 20" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/particle-beam"></span>
+<span class="atom-split" id="q20" data-atom="q20" data-title="CAP 2015 — Quesito 20" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/particle-beam,topic/special-relativity,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -913,7 +913,7 @@ Le particelle elementari instabili sono prodotte viaggiando a $v = 0.6c$ rispett
 
 
 
-<span class="atom-split" id="q21" data-atom="q21" data-title="CAP 2015 — Quesito 21" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/point-charge"></span>
+<span class="atom-split" id="q21" data-atom="q21" data-title="CAP 2015 — Quesito 21" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/point-charge,topic/magnetism,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -952,7 +952,7 @@ Un oggetto in movimento carico entra in un volume in cui è presente un campo un
 
 
 
-<span class="atom-split" id="q22" data-atom="q22" data-title="CAP 2015 — Quesito 22" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica"></span>
+<span class="atom-split" id="q22" data-atom="q22" data-title="CAP 2015 — Quesito 22" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -989,7 +989,7 @@ Gli studenti hanno ragione, perché il suono non può diffondersi nella regione 
 
 
 
-<span class="atom-split" id="q23" data-atom="q23" data-title="CAP 2015 — Quesito 23" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/electron,object/particle-beam,object/slit,object/screen"></span>
+<span class="atom-split" id="q23" data-atom="q23" data-title="CAP 2015 — Quesito 23" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/electron,object/particle-beam,object/slit,object/screen,topic/modern-quantum-physics,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1034,7 +1034,7 @@ Un raggio di elettroni viene inviato attraverso un piccolo buco in un pezzo di f
 
 
 
-<span class="atom-split" id="q24" data-atom="q24" data-title="CAP 2015 — Quesito 24" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/pendulum,object/satellite,object/planet"></span>
+<span class="atom-split" id="q24" data-atom="q24" data-title="CAP 2015 — Quesito 24" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/pendulum,object/satellite,object/planet,topic/oscillations-e-waves,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1073,7 +1073,7 @@ Un astronauta prende un pendolo fino alla Stazione Spaziale Internazionale (ISS)
 
 
 
-<span class="atom-split" id="q25" data-atom="q25" data-title="CAP 2015 — Quesito 25" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica"></span>
+<span class="atom-split" id="q25" data-atom="q25" data-title="CAP 2015 — Quesito 25" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,topic/special-relativity"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1112,7 +1112,7 @@ Due oggetti, A e B, sembrano avere la stessa lunghezza in un quadro di riferimen
 
 
 
-<span class="atom-split" id="q26" data-atom="q26" data-title="CAP 2015 — Quesito 26" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/projectile"></span>
+<span class="atom-split" id="q26" data-atom="q26" data-title="CAP 2015 — Quesito 26" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/projectile,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1165,7 +1165,7 @@ c) Qual è la forza di resistenza media della ghiaia?
 
 
 
-<span class="atom-split" id="q27" data-atom="q27" data-title="CAP 2015 — Quesito 27" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/spring"></span>
+<span class="atom-split" id="q27" data-atom="q27" data-title="CAP 2015 — Quesito 27" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/spring,topic/oscillations-e-waves,topic/elasticity-e-materials,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1192,7 +1192,7 @@ An astronaut on a spacewalk loses her grip on a circular garter spring (pictured
 
 **Problema 2**
 
-Un'astronauta durante una attività extraveicolare perde la presa su una molla a spirale circolare (raffigurata qui sotto). Guardando la molla, nota che questa ruota attorno al proprio asse di simmetria rotazionale a una velocità di 300 giri al minuto. La circonferenza della molla a spirale in rotazione è superiore del 1% rispetto a quella della molla a spirale quando è ferma. Calcola la costante elastica della molla sapendo che il raggio della molla a spirale in rotazione è di $R = 20$ cm e che la sua massa è di 1 kg. (Si cerca la costante elastica della molla nel caso in cui venisse tagliata e allungata lungo una linea retta.)
+Un'astronauta durante una attività extraveicolare perde la presa su una molla a spirale circolare (raffigurata qui sotto). Guardando la molla, si accorge che ruota attorno al suo asse di simmetria di rotazione a una velocità di 300 giri al minuto. La circonferenza della molla di giunta rotante è dell'1% più lunga di quella della molla di giunta in riposo. Calcolare la costante di molla della molla se il raggio di rotolamento della molla di giunta è $R = 20$ cm e la sua massa è di 1 kg. (Si cerca la costante elastica della molla nel caso in cui venisse tagliata e allungata lungo una linea retta.)
 
 <!--fig:start-->
 ![[_attachments/2015 CAP-en-v7/2015 CAP-en-v7_p7_f16.png]]
@@ -1204,10 +1204,11 @@ Un'astronauta durante una attività extraveicolare perde la presa su una molla a
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1i1Wm-afXgIe86OCVAjpYX8itQpVKf6m3/view)
+**Risposta:** **2525 N/m** · *risposta dedotta, non ufficiale*
 
 
 
-<span class="atom-split" id="q28" data-atom="q28" data-title="CAP 2015 — Quesito 28" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/tank-container"></span>
+<span class="atom-split" id="q28" data-atom="q28" data-title="CAP 2015 — Quesito 28" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/tank-container,topic/fluid-mechanics,topic/thermodynamics,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1227,7 +1228,7 @@ Imagine a tall column of water on the Moon, maintained at a temperature of $50^\
 **Topic:** [[Fluid Mechanics]], [[Thermodynamics]], [[Gravitation]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1i1Wm-afXgIe86OCVAjpYX8itQpVKf6m3/view)
 
 
@@ -1247,5 +1248,5 @@ Immaginate una lunga colonna d'acqua sulla Luna, mantenuta a una temperatura di 
 **Topic:** [[Fluid Mechanics]], [[Thermodynamics]], [[Gravitation]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1i1Wm-afXgIe86OCVAjpYX8itQpVKf6m3/view)

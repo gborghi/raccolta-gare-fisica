@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="WoPhO 2011 — Quesito 1" data-tags="kg/prova,paese/International,comp/WoPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/5,multidisciplina/multi,object/spring,object/rod"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="WoPhO 2011 — Quesito 1" data-tags="kg/prova,paese/International,comp/WoPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/5,multidisciplina/multi,object/spring,object/rod,topic/oscillations-e-waves,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -75,7 +75,7 @@ Now consider a case where both springs are identical except in its length. In th
 
 Un modo in cui l'energia meccanica viene persa durante la collisione tra due oggetti solidi è attraverso onde acustiche che si propagano all'interno di entrambi gli oggetti. Anche se la situazione reale è piuttosto complessa, in questo problema è modellato in modo semplice. Prima di tutto trattare ogni bastone solido come una molla con lunghezza non allungata $L_l$ e $L_r$. La durata della molla è quindi $K_l$ e $K_r$. La densità di massa (massa per lunghezza unitaria) della molla è data da $\rho_l$ e $\rho_r$. Gli indici $l$ e $r$ rappresentano le sorgenti sinistra e destra.
 
-La molla di sinistra si muove con velocità $+v_0/2$, mentre la molla di destra si muove in direzione opposta con velocità $-v_0/2$. Inizialmente, ciascuna molla è a riposo. Al tempo $t = 0$, le molle collidono in $x = 0$. Lo spostamento di ciascun punto sulle molle è descritto da una funzione $y(x, t)$, in modo che $x + y(x, t)$ rappresenti la posizione di detto punto al tempo $t$; tale punto si trovava in $x$ quando $t = 0$.
+La molla sinistra si muove con velocità $+v_0/2$, mentre la molla destra si muove nella direzione opposta con velocità $-v_0/2$. Ogni molla è inizialmente rilassante. A $t = 0$, le sorgenti si schiantano a $x = 0$. Lo spostamento di ciascun punto sulle molle è descritto da una funzione $y(x, t)$, in modo che $x + y(x, t)$ rappresenti la posizione di detto punto al tempo $t$; tale punto si trovava in $x$ quando $t = 0$.
 
 1. Deriva l'equazione delle onde sulle sorgenti e segnala la velocità dell'onda.
 
@@ -87,9 +87,9 @@ La soluzione generale dell'equazione d'onda è data da $g(x, t) = \psi(ct - x) +
 
 A $t = 0$, un'onda acustica inizia a propagarsi in entrambe le sorgenti lontano dal punto di collisione $x = 0$. La dinamica del sistema viene analizzata utilizzando il diagramma spazio-tempo come mostrato nella figura. 1. L'asse orizzontale rappresenta il tempo e l'asse verticale la posizione dei punti sulla molla. Ogni linea del diagramma rappresenta un fronte d'onda acustica che emerge ogni volta che un fronte d'onda arriva al confine.
 
-Ad esempio, la linea AB rappresenta un fronte d'onda che emerge dalla collisione nel punto A ($x = 0$). Le onde che si propagano nelle molle sinistra e destra sono descritte dalle funzioni $f_l(c_l t + x)$ e $f_r(c_r t - x)$, dove $c_l$ e $c_r$ sono rispettivamente la velocità di propagazione dell'onda nella molla sinistra e nella molla destra. Il diagramma spazio-tempo indica che in questo problema si ha $L_l/c_l > L_r/c_r$. Quando il fronte d'onda di $f_r(c_r t - x)$ raggiunge il punto B, emerge una nuova onda riflessa, $g_r(c_r t + x)$. Lo stesso evento si verifica anche nella molla sinistra, nel punto C.
+Ad esempio, la linea AB rappresenta un fronte d'onda che emerge dalla collisione al punto A ($x = 0$). Le onde che si propagano nelle sorgenti sinistra e destra sono indicate con le funzioni $f_l(c_l t + x)$ e $f_r(c_r t - x)$, dove $c_l$ e $c_r$ sono la velocità di propagazione delle onde nella sorgente sinistra e destra, rispettivamente. Il diagramma spazio-tempo indica che $L_l/c_l > L_r/c_r$ in questo problema. Quando il fronte d'onda di $f_r(c_r t - x)$ arriva al punto B, emerge una nuova onda riflessa, $g_r(c_r t + x)$. Lo stesso evento si verifica anche nella molla sinistra, nel punto C.
 
-Ora, di nuovo nella molla corretta, quando il fronte d'onda di $g_r(c_r t + x)$ raggiunge l'estremità della molla ($x = 0$, nel punto D nel diagramma), si genera un nuovo onda riflessa $h_r(c_r t - x)$. Questo fenomeno si verifica sempre quando un fronte d'onda raggiunge il confine; si genera una nuova onda riflessa oppure nuove onde riflesse e trasmesse.
+Ora, nella molla destra, quando il fronte d'onda di $g_r(c_r t + x)$ arriva alla fine della primavera ($x = 0$, al punto D del diagramma), viene generata una nuova onda riflessa $h_r(c_r t - x)$. Questo fenomeno si verifica sempre quando un fronte d'onda arriva al confine; si genera una nuova onda riflessa o nuove onde riflesse e trasmesse.
 
 4. Scrivere la funzione d'onda $y(x, t)$ nelle regioni I, II, III, IV, V, VI e VII in termini di $y_0$, $f_r$, $f_l$, $g_r$, $h_r$ e $h_l$.
 
@@ -124,7 +124,7 @@ Ora consideriamo un caso in cui entrambe le sorgenti sono identiche tranne che n
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="WoPhO 2011 — Quesito 2" data-tags="kg/prova,paese/International,comp/WoPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/5,multidisciplina/multi,object/spring,object/block"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="WoPhO 2011 — Quesito 2" data-tags="kg/prova,paese/International,comp/WoPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/5,multidisciplina/multi,object/spring,object/block,topic/oscillations-e-waves,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -150,7 +150,7 @@ Ora consideriamo un caso in cui entrambe le sorgenti sono identiche tranne che n
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Problema di primavera e massa**
+**Problema di molla e massa**
 
 1. Una massa $M$ si muove verso una molla seminfinita con velocità iniziale $v_0$, come mostrato nella figura. 1. La molla ha massa per lunghezza unitaria $\mu$ e costante molla per la lunghezza molla $K \equiv kL$. La massa e la molla si scontrano a $x = 0$ e $t = 0$. Scrivere la velocità della massa $M$ dopo la collisione come funzione del tempo e anche scrivere la velocità della massa $M$ come funzione della posizione.
 
@@ -159,7 +159,7 @@ Ora consideriamo un caso in cui entrambe le sorgenti sono identiche tranne che n
 *Figura 1: *
 <!--fig:end-->
 
-2. Per questa parte, un'altra massa $m$ viene collocata all'altra estremità della molla. Dopo che il fronte d'onda iniziale, generato dall'urto tra la massa $M$ e la molla, raggiunge questa massa, quanto tempo ci vorrebbe perché questa massa lasci la molla? Calcola inoltre la velocità della massa $m$ quando lascia la molla. Si assuma che le onde nella molla si propaghino più velocemente della velocità iniziale della massa $M$, ma che la molla sia abbastanza lunga affinché, quando la massa $m$ lascia la molla, le onde riflesse provenienti da $m$ non siano ancora tornate a $M$.
+2. Per questa parte viene inserita un'altra massa $m$ all'altra estremità della molla. Dopo che il fronte d'onda iniziale della collisione di massa $M$ con la molla raggiunge questa massa, quanto tempo ci vorrebbe per lasciare la molla? Calcolare anche la velocità della massa $m$ quando essa esce dalla molla. Supponiamo che le onde della primavera viaggiino più velocemente della velocità iniziale di massa $M$, ma che la primavera sia abbastanza lunga da far sì che quando la massa $m$ lascia la primavera, le onde riflesse da $m$ non siano ancora tornate a $M$.
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1WNfZX0xewuQymfTTkuFmfoeJHWfMXX1i/view)
 **Topic:** [[Oscillations & Waves]], [[Conservation of Momentum]]
@@ -169,7 +169,7 @@ Ora consideriamo un caso in cui entrambe le sorgenti sono identiche tranne che n
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="WoPhO 2011 — Quesito 3" data-tags="kg/prova,paese/International,comp/WoPhO,topic/rotational-dynamics,argomento/meccanica,difficolta/5,multidisciplina/mono,object/block"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="WoPhO 2011 — Quesito 3" data-tags="kg/prova,paese/International,comp/WoPhO,topic/rotational-dynamics,argomento/meccanica,difficolta/5,multidisciplina/mono,object/block,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -210,31 +210,31 @@ position possible? If yes, calculate the initial velocity required to achieve it
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Blocco di scorrere**
+**Blocco scorrevole**
 
-Un blocco rettangolare di larghezza $2b$, lunghezza $2a$ e massa $M$ si basa su una superficie rugosa con un coefficiente di attrito cinetico $\mu$. A un certo punto, il blocco riceve un colpo forte, in modo che raggiunga improvvisamente una velocità orizzontale $v_0$. In determinate circostanze l'estremità posteriore della
+Un blocco rettangolare di larghezza $2b$, lunghezza $2a$ e massa $M$ riposa su una superficie ruvida caratterizzata da un coefficiente di attrito dinamico $\mu$. In un certo istante, il blocco riceve un calcio secco, tale che esso acquisisce improvvisamente una velocità orizzontale $v_0$. In certe circostanze, l'estremità posteriore del
 
 <!--fig:start-->
 ![[WoPhO_2011_Q3_p1_f1.png]]
-*Figura 1: Il blocco, dopo aver dato la sua velocità iniziale.*
+*Figura 1: Il blocco, dopo essere stato dotato della sua velocità iniziale.*
 <!--fig:end-->
 
-il blocco inizierà a sollevarsi e il blocco si ruoterà successivamente intorno al suo bordo inferiore anteriore, che rimarrà in contatto con la superficie.
+Il blocco inizierà a sollevarsi e successivamente ruoterà attorno al proprio bordo anteriore inferiore, che rimarrà a contatto con la superficie.
 
-1. Derivare l'equazione del movimento di rotazione del blocco in termini di $\theta$, $a$, $b$, $\mu$ e $g$.
+1. Deriva l'equazione del moto rotatorio del blocco in funzione di $\theta$, $a$, $b$, $\mu$ e $g$.
 
-2. Trova la condizione fisica, vale a dire la gamma di $\mu$, che consente di farlo.
+2. Trova la condizione fisica, ossia l'intervallo di $\mu$, che consente che ciò accada.
 
-La domanda successiva, che presuppone che tale condizione sia soddisfatta, riguarda la successiva mozione del blocco.
+La domanda successiva presuppone che questa condizione sia soddisfatta e riguarda il moto successivo del blocco.
 
-3. Considerate uno stato finale in cui il blocco è a riposo nella posizione mostrata nella figura. 2, se il suo centro di massa ha subito un spostamento orizzontale totale $x$. E ' un tale
+3. Si consideri uno stato finale in cui il blocco è in quiete nella posizione mostrata nella Fig. 2, dove il suo centro di massa ha subito uno spostamento orizzontale totale pari a $x$. È tale un
 
 <!--fig:start-->
 ![[WoPhO_2011_Q3_p1_f2.png]]
-*Figura 2: Presunta posizione finale del blocco scorrevole.*
+*Figura 2: Una presunta posizione finale del blocco scorrevole.*
 <!--fig:end-->
 
-- Possibile posizione? Se sì, calcolare la velocità iniziale necessaria per raggiungerla per i seguenti valori: $a = 0.8$ m, $b = 1.0$ m, $\mu = 0.9$, $x = 1.65$ m, $\dot{\theta}_{\max} = 1.27$ s$^{-1}$. Nota: Conoscendo $a$, $b$ e $\mu$ la velocità iniziale può essere risolta numericamente.
+Posizione possibile? Se sì, calcola la velocità iniziale necessaria per raggiungerla per i seguenti valori: $a = 0.8$ m, $b = 1.0$ m, $\mu = 0.9$, $x = 1.65$ m, $\dot{\theta}_{\max} = 1.27$ s$^{-1}$. Nota: conoscendo $a$, $b$ e $\mu$, la velocità iniziale può essere determinata numericamente.
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1VDzEvlWhuusXTTz4sLm0vOYn0Q1BlhMi/view)
 **Topic:** [[Rotational Dynamics]], [[Newtonian Mechanics]]
@@ -244,7 +244,7 @@ La domanda successiva, che presuppone che tale condizione sia soddisfatta, rigua
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="WoPhO 2011 — Quesito 4" data-tags="kg/prova,paese/International,comp/WoPhO,topic/wave-optics,argomento/ottica,difficolta/5,multidisciplina/multi"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="WoPhO 2011 — Quesito 4" data-tags="kg/prova,paese/International,comp/WoPhO,topic/wave-optics,argomento/ottica,difficolta/5,multidisciplina/multi,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -351,97 +351,77 @@ $$
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Guida d'onda a lastra dielettrica**
+Guida d'onda a lastra dielettrica
 
-### 1. Riflessione totale interna
+### 1. Riflessione interna totale
 
-Il campo elettrico di un'onda piana monocromatica polarizzata può essere rappresentato in generale come $\mathbf{E}(\mathbf{r}, t) = \mathbf{E} \exp i(\mathbf{k} \cdot \mathbf{r} - \omega t)$, dove $\mathbf{E}$ è l'ampiezza dell'onda, $k$ il numero d'onda e $\omega$ la frequenza. Supponi che un'onda piana monocromatica di frequenza $\omega$ viaggi nel mezzo di indice di rifrazione $n_1$, e incida sul confine di un altro mezzo di indice di rifrazione $n_2$. L'onda incidente forma un angolo $\theta_i$ rispetto alla normale al confine. In tutto questo problema consideriamo solo onde con polarizzazione trasversale elettrica (TE), in cui il campo elettrico è perpendicolare al piano di incidenza e tutti i mezzi sono non magnetici.
+Il campo elettrico di un'onda piana monocromatica polarizzata può essere generalmente rappresentato come $\mathbf{E}(\mathbf{r}, t) = \mathbf{E} \exp i(\mathbf{k} \cdot \mathbf{r} - \omega t)$, dove $\mathbf{E}$ è l'ampiezza dell'onda, $k$ il numero d'onda e $\omega$ la frequenza. Si supponga che un'onda piana monocromatica di frequenza $\omega$ si propaghi nel mezzo avente indice di rifrazione $n_1$ e incida sulla interfaccia di un altro mezzo avente indice di rifrazione $n_2$. L'onda incidente forma un angolo $\theta_i$ rispetto alla normale all'interfaccia. In tutto questo problema, si considera soltanto un'onda polarizzata elettricamente trasversale (TE), in cui il campo elettrico è perpendicolare al piano d'incidenza e tutti i mezzi sono non magnetici.
 
 <!--fig:start-->
 ![[WoPhO_2011_Q4_p1_f1.png]]
-*Figura: onda TE incidente, riflessa e trasmessa al confine tra i mezzi $n_1$ e $n_2$.*
+*Figura: Onda TE incidente, riflessa e trasmessa al confine tra i mezzi $n_1$ e $n_2$.*
 <!--fig:end-->
 
-1. Nel caso $n_1 > n_2$, esiste un angolo critico $\theta_c$ per cui l'onda incidente viene totalmente riflessa per $\theta_i > \theta_c$ (riflessione totale interna o TIR). La fase dell'onda riflessa è in ritardo di $\delta$ rispetto all'onda incidente. Ricava $\delta$ ed esprimilo in funzione di $n_1$, $n_2$ e $\theta_i$.
+1. Nel caso di $n_1 > n_2$, esiste un angolo critico $\theta_c$ per cui l'onda incidente subirà una riflessione totale per $\theta_i > \theta_c$ (riflessione interna totale o TIR). La fase dell'onda riflessa è in ritardo di $\delta$ rispetto a quella dell'onda incidente. Deriva $\delta$ e esprimi tale grandezza in termini di $n_1$, $n_2$ e $\theta_i$.
 
-2. Usando le necessarie condizioni al contorno, ricava la riflettanza $R$ nel caso di TIR. Mostra che l'onda è perfettamente riflessa per ogni $\theta_i > \theta_c$.
+2. Utilizzando la condizione al contorno necessaria, ricava la riflettanza $R$ nel caso della riflessione totale interna. Dimostra che l'onda viene riflessa perfettamente per tutti i valori di $\theta_i > \theta_c$.
 
-### 2. Accordo di fase costruttivo
+### 2. Corrispondenza di fase costruttiva
 
-La guida d'onda dielettrica più semplice è una lastra planare di spessore $d$ e indice di rifrazione $n_1$ posta in un mezzo di fondo omogeneo con indice di rifrazione $n_2$ ($n_2 < n_1$). Nel caso di TIR, la lastra può essere usata per guidare le onde senza perdite, con la condizione aggiuntiva che le onde interferiscano costruttivamente. In altre parole, i fronti d'onda devono essere preservati mentre le onde viaggiano all'interno della guida d'onda. I numeri d'onda per il vuoto, il mezzo $n_1$ e il mezzo $n_2$ sono assunti pari a $k_0$, $k_1$ e $k_2$, rispettivamente.
+La guida d'onda dielettrica più semplice è una lastra piana di spessore $d$ e indice di rifrazione $n_1$, posta in un mezzo di fondo omogeneo con indice di rifrazione $n_2$ ($n_2 < n_1$). Nel caso della riflessione totale interna, la lastra può essere utilizzata per guidare le onde senza perdite, con la condizione aggiuntiva che le onde interferiscano in modo costruttivo. In altre parole, i fronti d'onda dovrebbero essere preservati mentre le onde si propagano all'interno della guida d'onda. I numeri d'onda per il vuoto, il mezzo $n_1$ e il mezzo $n_2$ sono assunti pari rispettivamente a $k_0$, $k_1$ e $k_2$.
 
 <!--fig:start-->
 ![[WoPhO_2011_Q4_p1_f2.png]]
-*Figura: percorso del raggio all'interno della guida d'onda a lastra di spessore $d$ (indice $n_1$) delimitata dal mezzo $n_2$.*
+*Figura: Traiettoria del raggio all'interno della guida d'onda a piastra di spessore $d$ (indice $n_1$), delimitata dal mezzo $n_2$.*
 <!--fig:end-->
 
-1. Trova la condizione necessaria per l'accordo di fase costruttivo.
+1. Trova la condizione necessaria per la corrispondenza di fase costruttiva.
 
-2. L'onda può essere guidata senza perdite solo per certi valori di $\theta$. Mostra che in questi casi $\theta$ deve soddisfare le equazioni:
-$$
-k_1 d \cos\theta - \delta = m\pi; \qquad m = 1, 2, 3, \dots \tag{1}
-$$
-Verifica che le equazioni precedenti possono essere scritte anche come:
-$$
-\sqrt{u^2 + v^2} = \frac{k_0 d}{2}\sqrt{n_1^2 - n_2^2}, \tag{2}
-$$
-$$
-u \tan u = v \quad \text{or} \quad -u \cot u = v, \tag{3}
-$$
-con $u = \frac{k_1 d}{2}\cos\theta$ e $v = \frac{d}{2}\sqrt{k_1^2 \sin^2\theta - k_2^2}$.
+2. L'onda può essere guidata senza perdite solo per determinati valori di $\theta$. Dimostrare che, in questi casi, $\theta$ deve soddisfare le equazioni:
+$$ k_1 d \cos\theta - \delta = m\pi; \qquad m = 1, 2, 3, \dots \tag{1} $$ Verificare che le equazioni sopra possano essere scritte anche come: $$ \sqrt{u^2 + v^2} = \frac{k_0 d}{2}\sqrt{n_1^2 - n_2^2}, \tag{2} $$ $$ u \tan u = v \quad \text{or} \quad -u \cot u = v, \tag{3} $$ con $u = \frac{k_1 d}{2}\cos\theta$ e $v = \frac{d}{2}\sqrt{k_1^2 \sin^2\theta - k_2^2}$.
 
-### 3. Equazioni di Maxwell
+### 3. Le equazioni di Maxwell
 
-L'equazione d'onda di Maxwell per il campo elettrico in un mezzo dielettrico di permittività relativa $\varepsilon$ è
-$$
-\left(\frac{\partial^2}{\partial x^2} + \frac{\partial^2}{\partial y^2} + \frac{\partial^2}{\partial z^2}\right)\mathbf{E}(\mathbf{r}, t) = \mu_0 \varepsilon \varepsilon_0 \frac{\partial^2 \mathbf{E}(\mathbf{r}, t)}{\partial t^2}. \tag{4}
-$$
+L'equazione d'onda di Maxwell per il campo elettrico in un mezzo dielettrico di permittività relativa $\varepsilon$ è $$ \left(\frac{\partial^2}{\partial x^2} + \frac{\partial^2}{\partial y^2} + \frac{\partial^2}{\partial z^2}\right)\mathbf{E}(\mathbf{r}, t) = \mu_0 \varepsilon \varepsilon_0 \frac{\partial^2 \mathbf{E}(\mathbf{r}, t)}{\partial t^2}. \tag{4} $$
 
 <!--fig:start-->
 ![[WoPhO_2011_Q4_p2_f1.png]]
-*Figura: guida d'onda a lastra orientata con l'onda che viaggia nel piano $xz$.*
+*Figura: Guida d'onda a piastra orientata in modo che l'onda si propaghi nel piano $xz$.*
 <!--fig:end-->
 
-Nel caso della guida d'onda a lastra mostrata nella figura precedente, $\varepsilon = n_1^2$ per $0 < z < d$, e $\varepsilon = n_2^2$ per $z < 0$ o $z > d$. Scegliendo le coordinate del sistema in modo che l'onda viaggi nel piano $xz$, il campo elettrico può essere scritto in generale come
-$$
-\mathbf{E}(\mathbf{r}, t) = \mathbf{E}(x, z, t) = \mathbf{E}(z) \exp i(\beta x - \omega t), \tag{5}
-$$
-dove $\beta$ è la costante di propagazione effettiva lungo la guida d'onda dovuta alla simmetria traslazionale della struttura nella direzione $x$. Nel caso della guida dell'onda con polarizzazione TE ($\mathbf{E}(z) = E(z)\hat{y}$), $\mathbf{E}(\mathbf{r}, t)$ deve essere armonica semplice all'interno della lastra e decadere esponenzialmente all'esterno.
+Nel caso della guida d'onda a lastra mostrata nella figura sopra, $\varepsilon = n_1^2$ per $0 < z < d$, e $\varepsilon = n_2^2$ per $z < 0$ o $z > d$. Scegliendo le coordinate del sistema in modo che l'onda si propaghi nel piano $xz$, il campo elettrico può essere in generale scritto come $$ \mathbf{E}(\mathbf{r}, t) = \mathbf{E}(x, z, t) = \mathbf{E}(z) \exp i(\beta x - \omega t), \tag{5} $$, dove $\beta$ è la costante di propagazione effettiva lungo la guida d'onda, dovuta alla simmetria traslazionale della struttura nella direzione $x$. Nel caso della guida d'onda per l'onda polarizzata TE ($\mathbf{E}(z) = E(z)\hat{y}$), $\mathbf{E}(\mathbf{r}, t)$ dovrebbe essere armonica semplice all'interno della lastra e decrescere esponenzialmente all'esterno.
 
-1. Qual è la relazione tra $\beta$ e $k_1$ e $\theta$?
+1. Qual è la relazione di $\beta$ con $k_1$ e $\theta$?
 
-2. Dalle condizioni al contorno in $z = 0$ e $z = d$, ricava dalle equazioni di Maxwell la condizione per la guida d'onda trovata nella Parte 2.
+2. A partire dalle condizioni al contorno in $z = 0$ e $z = d$, ricava dalle equazioni di Maxwell la condizione per la guida d'onda come riscontrata nella Parte 2.
 
-3. Traccia le funzioni nelle eq. (1)-(2) nelle coordinate $(u, v)$. Determina la condizione necessaria affinché esista una sola soluzione di $\theta$.
+3. Disegna le funzioni nelle eq. (1)-(2) in coordinate $(u, v)$. Determina la condizione necessaria affinché esista una sola soluzione di $\theta$.
 
-### 4. Soluzioni dei modi
+### 4. Soluzioni di modalità
 
-Le soluzioni dei modi della guida d'onda sono le soluzioni di $\theta$ per cui la guida dell'onda avviene all'interno della lastra. La soluzione per $m = 0$ (vedi Parte 2) è comunemente chiamata modo fondamentale (il modo più basso o primo modo), il modo $m = 1$ è chiamato secondo modo, e così via.
+Le soluzioni dei modi della guida d'onda sono soluzioni di $\theta$ in cui la guida d'onda avviene all'interno della lastra. La soluzione per $m = 0$ (vedi Parte 2) è comunemente chiamata modo fondamentale (il modo più basso o il primo modo); il modo $m = 1$ è chiamato secondo modo, e così via.
 
-1. Traccia le funzioni nelle eq. (2)-(3) nelle coordinate $(u, v)$. Determina la condizione necessaria affinché esista una sola soluzione di modo.
+1. Disegna le funzioni nelle eq. (2)-(3) in coordinate $(u, v)$. Determina la condizione necessaria affinché esista una sola soluzione modale.
 
-2. Mostra che il numero massimo di modi supportati dalla lastra dielettrica è
-$$
-M = \left\lceil \frac{k_0 d}{\pi}\sqrt{n_1^2 - n_2^2} \right\rceil, \tag{6}
-$$
-dove il simbolo $\lceil\ \rceil$ indica la funzione di arrotondamento per eccesso, per cui l'espressione al suo interno è aumentata all'intero più vicino.
+2. Dimostrare che il numero massimo di modi supportati dal slab dielettrico è
+$$ M = \left\lceil \frac{k_0 d}{\pi}\sqrt{n_1^2 - n_2^2} \right\rceil, \tag{6} $$, dove il simbolo $\lceil\ \rceil$ denota la funzione soffitto, per la quale l'espressione interna viene arrotondata all'intero più vicino.
 
-3. Verifica che il numero di soluzioni di modo aumenta di uno per ogni incremento di frequenza:
+3. Verificare che il numero di soluzioni modali aumenti di uno per ogni incremento della frequenza:
 $$
 \Delta\omega = \frac{\pi c}{d\sqrt{n_1^2 - n_2^2}}. \tag{7}
 $$
 
-4. A partire dall'eq. 1, mostra che la velocità di gruppo ($d\omega/d\beta$) di ciascuna soluzione di modo supportata è
+4. Dall'eq.1, dimostrare che la velocità di gruppo ($d\omega/d\beta$) di ciascuna soluzione della modalità supportata è
 $$
 v_g = \frac{d \tan\theta + \frac{\partial \delta}{\partial \beta}}{\frac{n_1 d}{c \cos\theta} - \frac{\partial \delta}{\partial \omega}}. \tag{8}
 $$
 
-5. Mostra che la massima differenza di tempo, per i diversi modi nella guida d'onda a lastra dielettrica, per percorrere una distanza $L$ è
+5. Dimostrare che la massima disparità temporale per i diversi modi nel guidaonda a lastra dielettrica nel percorrere una distanza $L$ è
 $$
 \tau = \frac{L}{c}(n_1 - n_2). \tag{9}
 $$
 
-6. Per $n_1 = 1.7$, $n_2 = 1.5$, $\lambda = 800$ nm (nel vuoto) e $d = 1$ μm, trova tutte le soluzioni di modo per $\theta$ (con $\theta > \theta_c$). Traccia il campo elettrico $E(z)$ per queste soluzioni.
+6. Per $n_1 = 1.7$, $n_2 = 1.5$, $\lambda = 800$ nm (nel vuoto) e $d = 1$ μm, trovare tutte le soluzioni modali per $\theta$ (con $\theta > \theta_c$). Tracciare il campo elettrico $E(z)$ per queste soluzioni.
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1mir4XI0fZCKiFilqsuv26nVDG4u16XMV/view)
 **Topic:** [[Wave Optics]], [[Electromagnetism]]
@@ -451,7 +431,7 @@ $$
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="WoPhO 2011 — Quesito 5" data-tags="kg/prova,paese/International,comp/WoPhO,topic/thermodynamics,argomento/termodinamica,difficolta/5,multidisciplina/multi,object/gas,object/piston,object/tank-container"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="WoPhO 2011 — Quesito 5" data-tags="kg/prova,paese/International,comp/WoPhO,topic/thermodynamics,argomento/termodinamica,difficolta/5,multidisciplina/multi,object/gas,object/piston,object/tank-container,topic/kinetic-theory"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -481,7 +461,7 @@ You can use the following data:
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Gas (object)|Gas]], [[Piston (object)|Piston]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Piston (object)|Piston]], [[Tank-Container (object)|Tank/Container]]
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -510,11 +490,11 @@ Trova la pressione e il volume nei punti distinti di queste curve isotermiche.
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Gas (object)|Gas]], [[Piston (object)|Piston]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Piston (object)|Piston]], [[Tank-Container (object)|Tank/Container]]
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="WoPhO 2011 — Quesito 6" data-tags="kg/prova,paese/International,comp/WoPhO,topic/gravitation,argomento/gravitazione-e-astrofisica,difficolta/5,multidisciplina/multi,object/planet,object/star"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="WoPhO 2011 — Quesito 6" data-tags="kg/prova,paese/International,comp/WoPhO,topic/gravitation,argomento/gravitazione-e-astrofisica,difficolta/5,multidisciplina/multi,object/planet,object/star,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -639,34 +619,34 @@ The fifth Lagrange point has the same behavior as the fourth Lagrange point, hen
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Stabilità dei punti di Lagrange**
+Stabilità dei punti di Lagrange
 
-In un sistema che ruota con la Terra attorno al Sole, ci sono cinque punti di equilibrio (dove la somma delle forze è nulla). Questi 5 punti sono noti come punti di Lagrange (dal nome di Joseph Lagrange, la prima persona a studiare questo sistema a tre corpi). L'analisi esatta di questo sistema è molto complicata e caotica. Nel problema seguente, la massa dei due corpi ($M_1$ e $M_2$) è assunta molto maggiore di quella del terzo corpo ($m$). La distanza tra $M_1$ e $M_2$ è assunta pari a $R$.
+In un sistema che ruota insieme alla Terra attorno al Sole, esistono cinque punti di equilibrio (in cui la somma delle forze è nulla). Questi 5 punti sono noti come punti di Lagrange (così chiamati in onore di Joseph Lagrange, la prima persona a studiare questo sistema a tre corpi). L'analisi esatta di questo sistema è molto complicata e caotica. Nel problema seguente, si assume che la massa dei due corpi ($M_1$ e $M_2$) sia molto maggiore di quella del terzo corpo ($m$). Si assume che la distanza tra $M_1$ e $M_2$ sia $R$.
 
 <!--fig:start-->
 ![[WoPhO_2011_Q6_p1_f1.png]]
-*Figura: geometria del sistema a tre corpi che mostra $M_1$, $M_2$, $m$, i vettori $\mathbf{r}_1$, $\mathbf{r}_2$, $r_{m1}$, $r_{m2}$, $\mathbf{r}$, e la separazione $R$.*
+*Figura: Geometria del sistema a tre corpi che mostra $M_1$, $M_2$, $m$, i vettori $\mathbf{r}_1$, $\mathbf{r}_2$, $r_{m1}$, $r_{m2}$, $\mathbf{r}$, e la separazione $R$.*
 <!--fig:end-->
 
-#### 1. Equazioni fondamentali del sistema
+#### 1. Equazioni di base del sistema
 
-(a) Scrivi il vettore delle forze gravitazionali totali $\mathbf{F}_g$ su $m$.
+(a) Scrivi il vettore delle forze gravitazionali totali $\mathbf{F}_g$ agenti su $m$.
 
-(b) Assumendo $M_1, M_2 \gg m$, determina la velocità angolare del sistema $M_1$ e $M_2$ ($\Omega$).
+(b) Ipotizzando $M_1, M_2 \gg m$, determinare la velocità angolare del sistema $M_1$ e $M_2$ ($\Omega$).
 
-(c) In un sistema di riferimento che ruota con il sistema, ci sono forze fittizie su $m$. Scrivi il vettore delle forze totali su questa massa ($\mathbf{F_\Omega}$) in questo riferimento.
+(c) In un sistema di riferimento che ruota insieme al sistema, su $m$ agiscono forze fittizie. Scrivere il vettore delle forze totali agenti su questa massa ($\mathbf{F_\Omega}$) in questo sistema di riferimento.
 
-(d) Scegli un sistema di coordinate in cui le tre masse sono nel piano $xy$ e la velocità angolare $\Omega$ è lungo l'asse $z$ positivo. L'origine delle coordinate è posta nel centro di massa di $M_1$ e $M_2$ sull'asse $x$. Scrivi la posizione di $m$ come $\mathbf{r} = x(t)\hat{i} + y(t)\hat{j}$. Nel riferimento rotante in cui $m$ è in quiete, scrivi le forze totali su $m$ lungo gli assi $x$ e $y$ usando i parametri $\alpha = \frac{M_1}{M_1 + M_2}$ e $\beta = \frac{M_2}{M_1 + M_2}$.
+(d) Scegli un sistema di coordinate in cui le tre masse si trovano nel piano $xy$ e la velocità angolare $\Omega$ è sull'asse $z$ positivo. L'origine delle coordinate è posta al baricentro di $M_1$ e $M_2$ sull'asse $x$. Scrivi la posizione di $m$ come $\mathbf{r} = x(t)\hat{i} + y(t)\hat{j}$. Nel sistema di riferimento rotante in cui $m$ è fermo, scrivi le forze totali agenti su $m$ sugli assi $x$ e $y$ utilizzando i parametri $\alpha = \frac{M_1}{M_1 + M_2}$ e $\beta = \frac{M_2}{M_1 + M_2}$.
 
 #### 2. Identificazione dei punti di Lagrange
 
-Ci sono 5 punti con forza netta nulla in questo sistema rotante. Tre di essi (chiamiamoli $L_1$, $L_2$ e $L_3$) giacciono sulla retta che connette $M_1$ e $M_2$ (l'asse $x$) e gli altri due (chiamiamoli $L_4$ e $L_5$) giacciono nel piano $xy$ in posizioni simmetriche sopra e sotto l'asse $x$; cioè, $y_4 = -y_5$.
+In questo sistema in rotazione ci sono 5 punti con forze risultanti nulle. Tre di essi (chiamiamoli $L_1$, $L_2$ e $L_3$) giacciono sulla retta che congiunge $M_1$ e $M_2$ (l'asse $x$), mentre gli altri due (chiamiamoli $L_4$ e $L_5$) giacciono sul piano $xy$ in posizioni simmetriche al di sopra e al di sotto dell'asse $x$; vale a dire, $y_4 = -y_5$.
 
 Le seguenti tre domande ti aiuteranno a determinare i tre punti di Lagrange sull'asse $x$.
 
-(a) Considera prima il caso di trovare la posizione di $L_1$, $L_2$ e $L_3$. Usa $x = (\nu - \alpha)R$, con $\nu$ la distanza di $m$ da $M_1$ in unità di $R$. Scrivi l'equazione delle forze che deve essere soddisfatta per identificare questi punti. Esprimi questa equazione in funzione di $\nu$ e $\alpha$.
+(a) Innanzitutto, si consideri il caso di determinazione della posizione di $L_1$, $L_2$ e $L_3$. Si utilizzi $x = (\nu - \alpha)R$, con $\nu$ pari alla distanza di $m$ da $M_1$ in unità di $R$. Si scriva l'equazione della forza che deve essere soddisfatta per identificare questi punti. Si esprima questa equazione in termini di $\nu$ e $\alpha$.
 
-(b) L'equazione precedente dà origine a tre casi (uno per ciascuno di $L_1$, $L_2$ e $L_3$) da considerare, $\nu < a$, $a < \nu < b$ e $b < \nu$. Determina i valori di $a$ e $b$.
+(b) L'equazione sopra genera tre casi (uno per ciascuno di $L_1$, $L_2$ e $L_3$) da considerare, $\nu < a$, $a < \nu < b$ e $b < \nu$. Determinare i valori di $a$ e $b$.
 
 (c) Per il primo caso, $\nu < a$, scrivi $\nu = -1 + \delta_1$ con $\delta_1$ un piccolo numero positivo che dipende da $\alpha$. Questo valore di $\nu$ determinerà la posizione del primo punto di Lagrange in $x = -R(1 + \xi_1)$. Determina $\xi_1$ in funzione di $\alpha$.
 
@@ -674,80 +654,79 @@ Le seguenti tre domande ti aiuteranno a determinare i tre punti di Lagrange sull
 
 (e) Per il terzo caso, $b < \nu$, scrivi $\nu = 1 + \delta_3$ con $\delta_3$ un piccolo numero positivo che dipende da $\alpha$. Questo valore di $\nu$ determinerà la posizione del terzo punto di Lagrange in $x = R(1 + \xi_3)$. Determina $\xi_3$ in funzione di $\alpha$.
 
-Determinare il quarto e il quinto punto di Lagrange richiede un metodo più complicato. Prima decomponi la forza gravitazionale su $m$ in componenti parallela e perpendicolare al vettore $\mathbf{r}$.
+Per determinare i punti di Lagrange quarto e quinto è necessario un metodo più complesso. Innanzitutto, scomponi la forza gravitazionale agente su $m$ in componenti parallele e perpendicolari al vettore $\mathbf{r}$.
 
-(f) Trova il versore parallelo al vettore $\mathbf{r}$, $\hat{\mathbf{e}}_r$. Trova anche il versore perpendicolare al vettore $\mathbf{r}$ nel piano $xy$, $\hat{\mathbf{e}}_\perp$.
+(f) Trova il versore parallelo al vettore $\mathbf{r}$, $\hat{\mathbf{e}}_r$. Trova inoltre il versore perpendicolare al vettore $\mathbf{r}$ nel piano $xy$, $\hat{\mathbf{e}}_\perp$.
 
-(g) Trova la componente della forza su $m$ parallela al vettore $\mathbf{r}$, $F^\parallel_{\Omega}$, e trova la componente perpendicolare al vettore $\mathbf{r}$, $F^\perp_{\Omega}$.
+(g) Determina la componente della forza agente su $m$ parallela al vettore $\mathbf{r}$, $F^\parallel_{\Omega}$, e determina la componente perpendicolare al vettore $\mathbf{r}$, $F^\perp_{\Omega}$.
 
-(h) Specifica la condizione che deve essere soddisfatta dalla componente della forza perpendicolare al vettore $\mathbf{r}$ affinché la massa $m$ sia in equilibrio. Con questa condizione, determina la relazione tra $r_{m1}$ e $r_{m2}$.
+(h) Specificare la condizione che deve essere soddisfatta dalla componente della forza perpendicolare al vettore $\mathbf{r}$ affinché la massa $m$ sia in equilibrio. Con questa condizione, determinare la relazione tra $r_{m1}$ e $r_{m2}$.
 
-(i) Specifica la condizione che deve essere soddisfatta dalla componente della forza parallela al vettore $\mathbf{r}$ affinché la massa $m$ sia in equilibrio. Con questa condizione, determina la relazione tra $r_{m1}$ e $R$.
+(i) Specificare la condizione che deve essere soddisfatta dalla componente della forza parallela al vettore $\mathbf{r}$ affinché la massa $m$ sia in equilibrio. Con questa condizione, determinare la relazione tra $r_{m1}$ e $R$.
 
 (j) Ora determina la posizione del quarto punto di Lagrange ($x_4, y_4$) e del quinto punto di Lagrange ($x_5, y_5$).
 
-#### 3. Stabilità dei punti di Lagrange
+#### Stabilità del punto di Lagrange 3°
 
-Per verificare la stabilità di questi punti di Lagrange, si danno piccole perturbazioni alla massa $m$ attorno ai suoi punti di equilibrio. Poiché le forze in questo sistema dipendono dalla posizione $(x, y)$ e dalla velocità $(v_x, v_y)$ della massa $m$, le forze di richiamo devono essere calcolate per variazioni di posizione e velocità. Sviluppa la forza totale come segue:
+Per testare la stabilità di questi punti di Lagrange, si applicano piccole perturbazioni alla massa $m$ attorno ai suoi punti di equilibrio. Poiché le forze in questo sistema dipendono dalla posizione $(x, y)$ e dalla velocità $(v_x, v_y)$ della massa $m$, le forze di richiamo devono essere calcolate per le variazioni di posizione e velocità. Sviluppare la forza totale come segue:
 
 $$
 \begin{aligned}
-F_x(x_0 + \delta x, y_0 + \delta y, v_{x,0} + \delta v_x, v_{y,0} + \delta v_y) &= \frac{\partial F_x}{\partial x}\delta x + \frac{\partial F_x}{\partial y}\delta y + \frac{\partial F_x}{\partial v_x}\delta v_x + \frac{\partial F_x}{\partial v_y}\delta v_y \\
-F_y(x_0 + \delta x, y_0 + \delta y, v_{x,0} + \delta v_x, v_{y,0} + \delta v_y) &= \frac{\partial F_y}{\partial x}\delta x + \frac{\partial F_y}{\partial y}\delta y + \frac{\partial F_y}{\partial v_x}\delta v_x + \frac{\partial F_y}{\partial v_y}\delta v_y
+F_x(x_0 + \delta x, y_0 + \delta y, v_{x,0} + \delta v_x, v_{y,0} + \delta v_y) &= \frac{\partial F_x}{\partial x}\delta x + \frac{\partial F_x}{\partial y}\delta y + \frac{\partial F_x}{\partial v_x}\delta v_x + \frac{\partial F_x}{\partial v_y}\delta v_y \\ F_y(x_0 + \delta x, y_0 + \delta y, v_{x,0} + \delta v_x, v_{y,0} + \delta v_y) &= \frac{\partial F_y}{\partial x}\delta x + \frac{\partial F_y}{\partial y}\delta y + \frac{\partial F_y}{\partial v_x}\delta v_x + \frac{\partial F_y}{\partial v_y}\delta v_y
 \end{aligned}
 $$
 
 Questa forza ha tenuto conto del contributo della velocità della massa $m$. Tutte le derivate parziali sono valutate nel punto $(x_0, y_0, v_{x,0}, v_{y,0})$.
 
-(a) Scrivi la forma generale di $\frac{1}{m}\frac{\partial F_x}{\partial x}$, $\frac{1}{m}\frac{\partial F_x}{\partial y}$, $\frac{1}{m}\frac{\partial F_x}{\partial v_x}$, $\frac{1}{m}\frac{\partial F_x}{\partial v_y}$. Mostra che $\frac{\partial F_x}{\partial y} = \frac{\partial F_y}{\partial x}$.
+(a) Scrivi la forma generale per $\frac{1}{m}\frac{\partial F_x}{\partial x}$, $\frac{1}{m}\frac{\partial F_x}{\partial y}$, $\frac{1}{m}\frac{\partial F_x}{\partial v_x}$, $\frac{1}{m}\frac{\partial F_x}{\partial v_y}$. Dimostra che $\frac{\partial F_x}{\partial y} = \frac{\partial F_y}{\partial x}$.
 
-(b) Calcola $\frac{1}{m}\frac{\partial F_x}{\partial v_x}$, $\frac{1}{m}\frac{\partial F_x}{\partial v_y}$, $\frac{1}{m}\frac{\partial F_y}{\partial v_x}$, $\frac{1}{m}\frac{\partial F_y}{\partial v_y}$. Questi quattro coefficienti non dovrebbero cambiare per i cinque punti di Lagrange.
+(b) Calcolare $\frac{1}{m}\frac{\partial F_x}{\partial v_x}$, $\frac{1}{m}\frac{\partial F_x}{\partial v_y}$, $\frac{1}{m}\frac{\partial F_y}{\partial v_x}$, $\frac{1}{m}\frac{\partial F_y}{\partial v_y}$. Questi quattro coefficienti non dovrebbero variare per i cinque punti di Lagrange.
 
-Questi otto coefficienti dovrebbero agire come una costante di richiamo (analoga alla costante elastica). Ora siamo pronti a verificare la stabilità dei cinque punti di Lagrange. Considera solo il termine di ordine più basso in $\alpha$, ignora tutti i termini di ordine superiore.
+Questi otto coefficienti dovrebbero fungere da costante di richiamo (analoga alla costante elastica della molla). Ora siamo pronti a verificare la stabilità dei cinque punti di Lagrange. Si consideri solo il termine del primo ordine in $\alpha$, si ignorino tutti i termini di ordine superiore.
 
 (c) Il primo punto di Lagrange
 
-i. Mostra che $\frac{1}{m}\frac{\partial F_x}{\partial x} = c_1\Omega^2$. Determina $c_1$.
+i. Dimostra che $\frac{1}{m}\frac{\partial F_x}{\partial x} = c_1\Omega^2$. Determina $c_1$.
 
-ii. Mostra che $\frac{\partial F_x}{\partial y} = \frac{\partial F_y}{\partial x} = 0$.
+ii. Dimostra che $\frac{\partial F_x}{\partial y} = \frac{\partial F_y}{\partial x} = 0$.
 
-iii. Mostra che $\frac{1}{m}\frac{\partial F_y}{\partial y} = c_2\Omega^2$. Determina $c_2$.
+iii. Dimostrare che $\frac{1}{m}\frac{\partial F_y}{\partial y} = c_2\Omega^2$. Determinare $c_2$.
 
-iv. Sostituendo $\delta x = Ae^M$ e $\delta y = Be^M$, con $A$ e $B$ non nulli, determina $\lambda$ come funzione di soli $\alpha$ e $\Omega$.
+iv. Sostituendo $\delta x = Ae^M$ e $\delta y = Be^M$ con $A$ e $B$, non nulli, determina $\lambda$ come funzione di $\alpha$ e $\Omega$ soltanto.
 
-v. Ci sono quattro soluzioni per $\lambda$. Scrivi la condizione che queste soluzioni devono soddisfare affinché il primo punto di Lagrange sia stabile e possa oscillare liberamente. Scrivi l'equazione del moto del secondo punto di Lagrange assumendo che $\theta$ e $\alpha$ siano piccoli.
+v. Esistono quattro soluzioni per $\lambda$. Scrivi la condizione che queste soluzioni devono soddisfare affinché il primo punto di Lagrange sia stabile e possa oscillare liberamente. Scrivi l'equazione del moto del secondo punto di Lagrange supponendo che $\theta$ e $\alpha$ siano piccoli.
 
-vi. Per il sistema Terra-Sole $\alpha$ è $3.0 \times 10^{-6}$ e $\Omega$ è $2\pi/$anno. Se questo punto è stabile, determina il suo periodo di oscillazione (in giorni), altrimenti determina la sua costante di tempo $1/\lambda$ (anch'essa in giorni).
+vi. Per il sistema Terra-Sole, $\alpha$ è $3.0 \times 10^{-6}$ e $\Omega$ è $2\pi/$ anno. Se questo punto è stabile, determina il suo periodo di oscillazione (in giorni); in caso contrario, determina la sua costante di tempo $1/\lambda$ (sempre in giorni).
 
 (d) Il secondo punto di Lagrange
 
-i. Mostra che $\frac{1}{m}\frac{\partial F_x}{\partial x} = c_3\Omega^2$. Determina $c_3$.
+i. Dimostra che $\frac{1}{m}\frac{\partial F_x}{\partial x} = c_3\Omega^2$. Determina $c_3$.
 
-ii. Mostra che $\frac{1}{m}\frac{\partial F_x}{\partial y} = \frac{1}{m}\frac{\partial F_y}{\partial x} = 0$.
+ii. Dimostra che $\frac{1}{m}\frac{\partial F_x}{\partial y} = \frac{1}{m}\frac{\partial F_y}{\partial x} = 0$.
 
-iii. Mostra che $\frac{1}{m}\frac{\partial F_y}{\partial y} = c_4\Omega^2$. Determina $c_4$.
+iii. Dimostrare che $\frac{1}{m}\frac{\partial F_y}{\partial y} = c_4\Omega^2$. Determinare $c_4$.
 
-iv. Sostituendo $\delta x = Ae^M$ e $\delta y = Be^M$, con $A$ e $B$ non nulli, determina $\lambda$ come funzione di soli $\alpha$ e $\Omega$.
+iv. Sostituendo $\delta x = Ae^M$ e $\delta y = Be^M$ con $A$ e $B$, entrambi non nulli, determinare $\lambda$ come funzione di $\alpha$ e $\Omega$ soltanto.
 
-v. Ci sono quattro soluzioni per $\lambda$. Scrivi la condizione che queste soluzioni devono soddisfare affinché il secondo punto di Lagrange sia stabile e possa oscillare liberamente. Scrivi l'equazione del moto del secondo punto di Lagrange assumendo che $\theta$ e $\alpha$ siano piccoli.
+v. Esistono quattro soluzioni per $\lambda$. Scrivi la condizione che queste soluzioni devono soddisfare affinché il secondo punto di Lagrange sia stabile e possa oscillare liberamente. Scrivi l'equazione del moto del secondo punto di Lagrange supponendo che $\theta$ e $\alpha$ siano piccoli.
 
-vi. Per il sistema Terra-Sole: se questo punto è stabile, determina il suo periodo di oscillazione (in giorni), altrimenti determina la sua costante di tempo $1/\lambda$ (anch'essa in giorni).
+vi. Per il sistema Terra-Sole: se questo punto è stabile, determina il suo periodo di oscillazione (in giorni); in caso contrario, determina la sua costante di tempo $1/\lambda$ (sempre in giorni).
 
-Il terzo punto di Lagrange è simile al secondo punto di Lagrange, quindi non è necessario considerarlo.
+Il terzo punto di Lagrange è simile al secondo punto di Lagrange, pertanto non è necessario prenderlo in considerazione.
 
 (e) Il quarto punto di Lagrange
 
-i. Mostra che $\frac{1}{m}\frac{\partial F_x}{\partial x} = c_5\Omega^2$. Determina $c_5$.
+i. Dimostra che $\frac{1}{m}\frac{\partial F_x}{\partial x} = c_5\Omega^2$. Determina $c_5$.
 
-ii. Mostra che $\frac{1}{m}\frac{\partial F_x}{\partial y} = \frac{1}{m}\frac{\partial F_y}{\partial x} = (c_6 + c_7\alpha)\Omega^2$. Determina $c_6$ e $c_7$.
+ii. Dimostrare che $\frac{1}{m}\frac{\partial F_x}{\partial y} = \frac{1}{m}\frac{\partial F_y}{\partial x} = (c_6 + c_7\alpha)\Omega^2$. Determinare $c_6$ e $c_7$.
 
-iii. Mostra che $\frac{1}{m}\frac{\partial F_y}{\partial y} = c_8\Omega^2$. Determina $c_8$.
+iii. Dimostrare che $\frac{1}{m}\frac{\partial F_y}{\partial y} = c_8\Omega^2$. Determinare $c_8$.
 
-iv. Sostituendo $\delta x = Ae^M$ e $\delta y = Be^M$, con $A$ e $B$ non nulli, determina $\lambda$ come funzione di soli $\alpha$ e $\Omega$.
+iv. Sostituendo $\delta x = Ae^M$ e $\delta y = Be^M$ con $A$ e $B$, dove questi ultimi sono diversi da zero, determina $\lambda$ come funzione di $\alpha$ e $\Omega$ soltanto.
 
-v. Definisci $M_1/M_2 = \xi$. Trova l'intervallo di valori di $\xi$ affinché il quarto punto di Lagrange sia stabile.
+v. Definisci $M_1/M_2 = \xi$. Determina l'intervallo di valori di $\xi$ affinché il quarto punto di Lagrange sia stabile.
 
-Il quinto punto di Lagrange ha lo stesso comportamento del quarto punto di Lagrange, quindi non è necessario considerarlo.
+Il quinto punto di Lagrange ha lo stesso comportamento del quarto punto di Lagrange, pertanto non è necessario prenderlo in considerazione.
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1fGuzmV3XWxdtinhwpyd6euwc6J4rwrCk/view)
 **Topic:** [[Gravitation]], [[Newtonian Mechanics]]
@@ -757,7 +736,7 @@ Il quinto punto di Lagrange ha lo stesso comportamento del quarto punto di Lagra
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="WoPhO 2011 — Quesito 7" data-tags="kg/prova,paese/International,comp/WoPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/5,multidisciplina/multi,object/cylinder,object/spring,object/rope-string"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="WoPhO 2011 — Quesito 7" data-tags="kg/prova,paese/International,comp/WoPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/5,multidisciplina/multi,object/cylinder,object/spring,object/rope-string,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -800,7 +779,7 @@ ii. kept constant.
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Hooke's Law (metodo)|Hooke's Law]], [[Differential Equations (metodo)|Differential Equations]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Cylinder (object)|Cylinder]], [[Spring (object)|Spring]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Spring (object)|Spring]], [[Rope-String (object)|Rope/String]]
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -842,11 +821,11 @@ c) Trova la velocità massima e la velocità angolare massima, nonché il tempo 
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Hooke's Law (metodo)|Hooke's Law]], [[Differential Equations (metodo)|Differential Equations]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Cylinder (object)|Cylinder]], [[Spring (object)|Spring]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Spring (object)|Spring]], [[Rope-String (object)|Rope/String]]
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="WoPhO 2011 — Quesito 8" data-tags="kg/prova,paese/International,comp/WoPhO,topic/magnetism,argomento/elettromagnetismo,difficolta/5,multidisciplina/multi,object/magnetic-dipole,object/rope-string"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="WoPhO 2011 — Quesito 8" data-tags="kg/prova,paese/International,comp/WoPhO,topic/magnetism,argomento/elettromagnetismo,difficolta/5,multidisciplina/multi,object/magnetic-dipole,object/rope-string,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -890,7 +869,7 @@ Using the initial conditions, determine the values of $\theta_1$, $\alpha_1$, $\
 **Topic:** [[Magnetism]], [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Differential Equations (metodo)|Differential Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Magnetic Dipole (object)|Magnetic Dipole]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Magnetic Dipole (object)|Magnetic Dipole]], [[Rope-String (object)|Rope/String]]
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -933,11 +912,11 @@ Usando le condizioni iniziali, determina i valori di $\theta_1$, $\alpha_1$, $\t
 **Topic:** [[Magnetism]], [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Differential Equations (metodo)|Differential Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Magnetic Dipole (object)|Magnetic Dipole]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Magnetic Dipole (object)|Magnetic Dipole]], [[Rope-String (object)|Rope/String]]
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="WoPhO 2011 — Quesito 9" data-tags="kg/prova,paese/International,comp/WoPhO,topic/conservation-of-momentum,argomento/meccanica,difficolta/5,multidisciplina/multi,object/cylinder,object/disk"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="WoPhO 2011 — Quesito 9" data-tags="kg/prova,paese/International,comp/WoPhO,topic/conservation-of-momentum,argomento/meccanica,difficolta/5,multidisciplina/multi,object/cylinder,object/disk,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -998,7 +977,7 @@ Un cilindro vuoto di massa $M$ e di raggio $R$ è a riposo su un piano orizzonta
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="WoPhO 2011 — Quesito 10" data-tags="kg/prova,paese/International,comp/WoPhO,topic/electrostatics,argomento/elettromagnetismo,difficolta/5,multidisciplina/mono,object/disk"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="WoPhO 2011 — Quesito 10" data-tags="kg/prova,paese/International,comp/WoPhO,topic/electrostatics,argomento/elettromagnetismo,difficolta/5,multidisciplina/mono,object/disk,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1030,21 +1009,21 @@ After this, the two original discs are each charged $+q$. A third metal disc of 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Dischi carichi
+**Dischi Caricati**
 
-Due dischi di metallo sottili di raggio di 5 cm ciascuno sono sospesi da fili isolanti elettricamente in modo che i dischi siano paralleli (vedi figura 1). 1a) e vicini (ad esempio, la loro distanza potrebbe essere di 2 mm).
+Due sottili dischi metallici, ciascuno con raggio di 5 cm, sono sospesi mediante fili elettricamente isolanti in modo che i dischi siano paralleli (vedi Fig. 1a) e vicini tra loro (ad esempio, la loro distanza potrebbe essere di 2 mm).
 
-1. Calcolare la forza tra i due dischi se sono caricati rispettivamente con piccole cariche $+q$ e $-q$. Poiché $q$ è piccolo, si può trascurare il spostamento dei dischi e la possibilità di scarico elettrico.
+1. Calcolare la forza tra i due dischi se questi sono caricati rispettivamente con cariche piccole $+q$ e $-q$. Poiché $q$ è piccolo, si possono trascurare lo spostamento dei dischi e la possibilità di scarica elettrica.
 
-2. Ora si considera solo un disco; calcola la distribuzione della carica superficiale su un disco metallico di raggio $R$ con carica totale $+q$. (Questa distribuzione dei carichi potrebbe essere utile per rispondere alla seguente domanda.)
+2. Ora si consideri un solo disco; si calcoli la distribuzione della carica superficiale su un disco metallico di raggio $R$ e con carica totale $+q$. (Questa distribuzione di carica potrebbe essere utile per rispondere alla domanda successiva.)
 
-Dopo questo, i due dischi originali sono caricati $+q$ ciascuno. Un terzo disco metallico di raggio $R^* > 5$ cm è inserito accuratamente tra i due dischi; il terzo disco è neutro e viene sospeso da un filo isolante elettrico. I tre dischi sono tutti paralleli e i loro centri si trovano lungo la stessa linea orizzontale (in modo che quando si vedono a testa in testa i dischi sono cerchi concentrici). La configurazione risultante è mostrata in Figura 1. 1c.
+Successivamente, i due dischi originali vengono ciascuno caricati di $+q$. Un terzo disco metallico di raggio $R^* > 5$ cm viene inserito con cautela tra i due dischi; il terzo disco è neutro ed è sospeso da un filo elettricamente isolante. I tre dischi sono tutti paralleli tra loro e i loro centri giacciono sulla stessa linea orizzontale (cosicché, osservati di fronte, i dischi appaiono come cerchi concentrici). La configurazione risultante è mostrata nella Fig. 1c.
 
-3. Trova il raggio $R^*$ del terzo disco in modo tale che la forza elettrostatica netta che agisce su ciascun disco carico sia zero. (L'effetto di franging è trascurato in questo problema.)
+3. Determina il raggio $R^*$ del terzo disco in modo che la forza elettrostatica risultante che agisce su ciascun disco carico sia nulla. (In questo problema si trascura l'effetto di bordo.)
 
 <!--fig:start-->
 ![[WoPhO_2011_Q10_p1_f1.png]]
-*Figura 1: Dischi carichi di installazione (a) i due dischi originali $A$, $B$; (c) il terzo disco $C$ inserito tra loro.*
+*Figura 1: Configurazione dei dischi carichi: (a) i due dischi originali $A$, $B$; (c) il terzo disco $C$ inserito tra di essi.*
 <!--fig:end-->
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1v3Uw1xjYb4JJ8wF3lrumxitwHO3-lia7/view)

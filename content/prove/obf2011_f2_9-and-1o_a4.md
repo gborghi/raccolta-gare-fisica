@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2011 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2011 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -56,7 +56,7 @@ A 6,000 W electric shower is on for an average of 10 minutes a day. In a month o
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2011 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2011 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -93,6 +93,7 @@ Sapendo che le dimensioni della permissività elettrica sono $[\varepsilon_0] = 
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1jarEyaTdsQ95FsN8Jou74IfxTYHcaLn8/view)
+**Risposta:** **N·s²·C⁻²** \* · *risposta dubbia: dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -109,10 +110,11 @@ Knowing that the dimensions of the electrical permissibility are $[\varepsilon_0
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1jarEyaTdsQ95FsN8Jou74IfxTYHcaLn8/view)
+**Answer:** **N·s²·C⁻²** \* · *doubtful answer: deduced, not official*
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2011 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2011 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -155,9 +157,9 @@ Qual è il tasso di raffreddamento del liquido tra i 10 e i 20 minuti?
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Problem 3**
+**Question 3**
 
-A cup of 10 g of tea is prepared in a room at a temperature of 15 °C. The table below represents the temperature of the tea as a function of time measured immediately after it is prepared.
+A cup of 10 g of tea is prepared in a room at a temperature of 15 °C. The table below shows the temperature of the tea as a function of time measured immediately after it is prepared.
 
 | time (minutes) | 10 | 20 | 30 | 40 | 50 | 60 | 70 | 80 |
 |---|---|---|---|---|---|---|---|---|
@@ -165,9 +167,15 @@ A cup of 10 g of tea is prepared in a room at a temperature of 15 °C. The table
 
 What is the cooling rate of the liquid between 10 and 20 minutes?
 
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1jarEyaTdsQ95FsN8Jou74IfxTYHcaLn8/view)
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2011 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+
+<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2011 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -208,22 +216,30 @@ Calcola la quantità di calore (in calorie) da fornire per far bollire l'acqua a
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1jarEyaTdsQ95FsN8Jou74IfxTYHcaLn8/view)
+**Risposta:** **850 cal** \* · *risposta dubbia: dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Problem 4**
+**Question 4**
 
-A cup of 10 g of tea is prepared in a room at a temperature of 15 °C. The table below represents the temperature of the tea as a function of time measured immediately after its preparation.
+A cup of 10 g of tea is prepared in a room at a temperature of 15 °C. The table below shows the temperature of the tea as a function of time measured immediately after it is prepared.
 
 | time (minutes) | 10 | 20 | 30 | 40 | 50 | 60 | 70 | 80 |
 |---|---|---|---|---|---|---|---|---|
 | temperature (°C) | 65 | 49 | 38 | 30 | 25 | 22 | 20 | 18 |
 
-Calculate the amount of heat (in calories) that must be supplied to boil the water at 100 °C before preparing the tea. (specific heat capacity of water $c_{\text{água}} = 1\,\mathrm{cal/(g\cdot{}^\circ C)}$)
+Calculate the amount of heat (in calories) that must be supplied to boil the water at 100 °C before preparing the tea. (heat capacity of water $c_{\text{água}} = 1\,\mathrm{cal/(g\cdot{}^\circ C)}$)
+
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Unit Conversion (competenza)|Unit Conversion]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1jarEyaTdsQ95FsN8Jou74IfxTYHcaLn8/view)
+**Answer:** **850 cal** \* · *doubtful answer: deduced, not official*
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2011 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/spring,object/block"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2011 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/spring,object/block,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -251,7 +267,7 @@ Qual o deslocamento da massa $m$ entre $t = 0$ e $t = 5\,\mathrm{s}$?
 
 Il numero di persone che hanno ricevuto la domanda è stato di:
 
-Il grafico seguente descrive il movimento armonico (ampiezza $x$ come funzione del tempo $t$) effettuato da un insieme di massa-molla.
+Il grafico seguente descrive il movimento armonico (amplitude $x$ come funzione del tempo $t$) effettuato da un insieme di massa-molla.
 
 Qual è il spostamento della massa $m$ tra $t = 0$ e $t = 5\,\mathrm{s}$?
 
@@ -278,10 +294,14 @@ What is the displacement of the mass $m$ between $t = 0$ and $t = 5\,\mathrm{s}$
 ![[_attachments/OBF2011_F2_9&1o_A4/OBF2011_F2_9&1o_A4_p2_f1.png]]
 *Graph x(t) of the mass-spring harmonic motion*
 <!--fig:end-->
+**Topic:** [[Oscillations & Waves]]
+**Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Spring (object)|Spring]], [[Block (object)|Block]]
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2011 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/spring,object/block"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2011 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/spring,object/block,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -309,7 +329,7 @@ Qual velocidade média da massa $m$ entre $t = 10\,\mathrm{s}$ e $t = 11\,\mathr
 
 Il numero di persone che hanno ricevuto la domanda è stato di circa un milione di persone.
 
-Il grafico seguente descrive il movimento armonico (ampiezza $x$ come funzione del tempo $t$) effettuato da un insieme di massa-molla.
+Il grafico seguente descrive il movimento armonico (amplitude $x$ come funzione del tempo $t$) effettuato da un insieme di massa-molla.
 
 Qual è la velocità media di massa $m$ tra $t = 10\,\mathrm{s}$ e $t = 11\,\mathrm{s}$?
 
@@ -336,10 +356,14 @@ What is the average velocity of the mass $m$ between $t = 10\,\mathrm{s}$ and $t
 ![[_attachments/OBF2011_F2_9&1o_A4/OBF2011_F2_9&1o_A4_p2_f2.png]]
 *Graph x(t) of the mass-spring harmonic motion*
 <!--fig:end-->
+**Topic:** [[Oscillations & Waves]]
+**Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Spring (object)|Spring]], [[Block (object)|Block]]
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2011 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2011 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -394,10 +418,13 @@ Write the equation of motion for runner 2. Consider $x$ the horizontal displacem
 ![[_attachments/OBF2011_F2_9&1o_A4/OBF2011_F2_9&1o_A4_p2_f3.png]]
 *Stroboscopic photo of the two runners on the track*
 <!--fig:end-->
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2011 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2011 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -452,10 +479,13 @@ At which position(s) are runners 1 and 2 together on the track?
 ![[_attachments/OBF2011_F2_9&1o_A4/OBF2011_F2_9&1o_A4_p2_f4.png]]
 *Stroboscopic photo of the two runners on the track*
 <!--fig:end-->
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2011 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/planet"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2011 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/planet,topic/gravitation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -498,7 +528,7 @@ An asteroid is approaching towards Earth. If there were no gravitational pull, t
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2011 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/projectile"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2011 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/projectile,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -527,6 +557,7 @@ La velocità di lancio di un proiettile è quattro volte superiore alla velocit�
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1jarEyaTdsQ95FsN8Jou74IfxTYHcaLn8/view)
+**Risposta:** **arccos(1/4)≈75,5°** \* · *risposta dubbia: dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -539,10 +570,11 @@ The launch speed of a projectile is four times the speed at maximum height. Dete
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1jarEyaTdsQ95FsN8Jou74IfxTYHcaLn8/view)
+**Answer:** **arccos(1/4)≈75,5°** \* · *doubtful answer: deduced, not official*
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2011 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2011 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -579,16 +611,22 @@ Un treno di metro si accelera da un punto di riposo a $1{,}2\,\mathrm{m/s^2}$ in
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Problem 11**
+**Question 11**
 
-A subway train accelerates from rest at $1{,}2\,\mathrm{m/s^2}$ in a station to cover the first half of the distance to the next station and then decelerates at $-1{,}2\,\mathrm{m/s^2}$ over the second half of the distance of $1{,}1\,\mathrm{km}$ between the stations. Determine:
+A metro train accelerates from rest at $1{,}2\,\mathrm{m/s^2}$ at a station to cover the first half of the distance to the next station and then decelerates at $-1{,}2\,\mathrm{m/s^2}$ over the second half of the distance $1{,}1\,\mathrm{km}$ between the stations. Determine:
 
 - **A.** the travel time between the stations;
-- **B.** the maximum scalar speed of the train.
+- **B.** the train's maximum scalar speed.
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1jarEyaTdsQ95FsN8Jou74IfxTYHcaLn8/view)
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2011 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/gas"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2011 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/gas,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -646,10 +684,14 @@ The diagram below represents a cycle performed by an ideal gas in an entropy $S$
 ![[_attachments/OBF2011_F2_9&1o_A4/OBF2011_F2_9&1o_A4_p3_f5.png]]
 *Thermodynamic cycle in the S-T diagram*
 <!--fig:end-->
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[Ideal Gas Law (metodo)|Ideal Gas Law]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Gas (object)|Gas]]
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="OBF 2011 — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="OBF 2011 — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -686,16 +728,22 @@ Un giocatore di basket, quando "enterra" la palla, salta verticalmente di 80 cen
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Problem 13**
+**Question 13**
 
-A basketball player, at the moment of "dunking" the ball, jumps 80 cm vertically. How much time does the player spend:
+When "slam dunking" the ball, a basketball player jumps vertically 80 cm. How much time does the player spend:
 
-- **A.** in the highest 45 cm of the jump;
-- **B.** in the lowest 75 cm?
+- **A.** the 45 cm tallest of the jump;
+- **B.** the 75 cm lowest ones?
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1jarEyaTdsQ95FsN8Jou74IfxTYHcaLn8/view)
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="OBF 2011 — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/rod,object/mirror"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="OBF 2011 — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/rod,object/mirror,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -744,10 +792,14 @@ A rod $AB$ of length $L$ is placed on the axis of a concave mirror with focal le
 ![[_attachments/OBF2011_F2_9&1o_A4/OBF2011_F2_9&1o_A4_p3_f6.png]]
 *Rod AB on the axis of a concave mirror with focal length f*
 <!--fig:end-->
+**Topic:** [[Geometric Optics]]
+**Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Ray Tracing (metodo)|Ray Tracing]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Rod (object)|Rod]], [[Mirror (object)|Mirror]]
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="OBF 2011 — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/rod"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="OBF 2011 — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/rod,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -805,10 +857,14 @@ The following figure shows a system of three copper bars of length $20\,\mathrm{
 ![[_attachments/OBF2011_F2_9&1o_A4/OBF2011_F2_9&1o_A4_p4_f7.png]]
 *System of three copper bars at point A*
 <!--fig:end-->
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Conservation of Energy (metodo)|Conservation of Energy]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Rod (object)|Rod]]
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="OBF 2011 — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/block"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="OBF 2011 — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/block,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -866,3 +922,7 @@ Ana and Bia pull blocks $A$ and $B$, respectively, as shown in the following fig
 ![[_attachments/OBF2011_F2_9&1o_A4/OBF2011_F2_9&1o_A4_p4_f8.png]]
 *Blocks A and B pulled by Ana and Bia*
 <!--fig:end-->
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Block (object)|Block]]

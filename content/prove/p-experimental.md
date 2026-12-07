@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2019 · Prova sperimentale · Oscillazione di una sbarra — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/rod,object/magnet"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2019 · Prova sperimentale · Oscillazione di una sbarra — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/rod,object/magnet,topic/elasticity-e-materials,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -74,50 +74,49 @@ Sitúe los dos imanes uno a cada lado del extremo libre de la varilla (figura 3)
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Prova sperimentale  Oscillazione di una bacchetta**
-*(XXX Olimpiada spagnola di fisica, Università di Salamanca, 2528 aprile 2019)*
+**Prova sperimentale — Oscillazione di una sbarra** *(XXX Olimpiade Spagnola di Fisica, Università di Salamanca, 25–28 aprile 2019)*
 
-Il programma di ricerca è stato sviluppato in modo da garantire la sicurezza e la sicurezza dei lavoratori.
+**OBIETTIVO**
 
-Determinare il modulo di Young e la densità di un bastone di alluminio.
+Determinare il modulo di Young e la densità di una barra di alluminio.
 
-**MATERIAL**
+**MATERIALE**
 
-Metro di carta, sergente, pletina, bastone di alluminio, magneti, cronometro.
+Metro di carta, sergente, piastra, barra di alluminio, magneti, cronometro.
 
-**Dati**
+**DATI**
 
 - Massa dei due magneti: $m = (5{,}53 \pm 0{,}02)$ g
-- Larghezza della canna: $b = (10{,}00 \pm 0{,}05)$ mm
-- Spessore della canna: $a = (1{,}90 \pm 0{,}05)$ mm
+- Larghezza della barra: $b = (10{,}00 \pm 0{,}05)$ mm
+- Spessore della barra: $a = (1{,}90 \pm 0{,}05)$ mm
 
 **FONDAMENTO TEORICO**
 
-In questo test sperimentale si studierà l'oscillazione di una bacchetta di alluminio di sezione rettangolare, tenuta da un'estremità e libera dall'altra (figura 1). Chiameremo $M$ e $L$ la massa e la lunghezza della porzione libera di bastone. Inoltre, sulla canna è fissata una massa $m$ (due piccoli magneti) a una distanza $d$ dall'estremità fissa. Il periodo di piccole oscillazioni di questo sistema in un piano verticale è dato da
+In questa prova sperimentale si studierà l'oscillazione di una sbarra di alluminio a sezione rettangolare, vincolata da un'estremità e libera dall'altra (figura 1). Chiameremo $M$ e $L$ la massa e la lunghezza della porzione libera della sbarra. Inoltre, sulla sbarra viene fissata una massa $m$ (due piccoli magneti) a una distanza $d$ dall'estremità fissa. Si dimostra che il periodo delle piccole oscillazioni di questo sistema in un piano verticale è dato da
 
 $$T = 4\sqrt{\frac{L^3}{Yba^3}\left(\frac{m\,d^3}{L^3} + 0{,}243\,M\right)} \quad (1)$$
 
-dove $Y$ è il modulo di Young del materiale, che caratterizza la sua elasticità rispetto agli sforzi di trazione o compressione, $b$ è la larghezza del bastone e $a$ il suo spessore.
+dove $Y$ è il cosiddetto modulo di Young del materiale, che ne caratterizza l'elasticità di fronte a sollecitazioni di trazione o compressione, $b$ è la larghezza della sbarra e $a$ è il suo spessore.
 
-Inoltre, la densità dell'alluminio, $\rho$, è correlata alla massa e alle dimensioni della canna in forma
+D'altra parte, la densità dell'alluminio, $\rho$, è correlata alla massa e alle dimensioni della barra nel modo
 
 $$\rho = \frac{M}{Lab} \quad (2)$$
 
-**Montaggio del sistema**
+**MONTAGGIO DEL SISTEMA**
 
-Tracciare sulla canna una linea trasversale con penna o matita a 80,0 cm dall'estremità che non ha etichetta. Con il sergente, stringe la verga tra la pletina e il bordo del tavolo, lasciando la lunghezza libera di verga $L = 80{,}0$ cm precedentemente segnata (figura 2). Il bordo della tavola, il marchio sul bastone e il bordo del tavolo devono essere paralleli e rimanere nello stesso piano verticale. La verga deve restare perpendicolare ai bordi del tavolo e della piastra. Una volta ottenuto questo posizionamento, stringi il sistema con la forza del sergente.
+Tracciare sulla sbarra una linea trasversale con una penna a sfera o una matita a 80,0 cm dall'estremità priva di etichetta. Con la morsa, stringere la sbarra tra la piastra e il bordo del tavolo, lasciando libera la lunghezza di sbarra $L = 80{,}0$ cm precedentemente segnata (figura 2). Il bordo della piastra, il segno sulla sbarra e il bordo del tavolo devono essere paralleli e trovarsi nello stesso piano verticale. La sbarra deve risultare perpendicolare ai bordi del tavolo e della piastra. Una volta raggiunta questa posizione, fissare saldamente il sistema stringendo la morsa.
 
-**PROCEDO ESPERIMENTE  Paragrafo 1**
+**PROCEDIMENTO SPERIMENTALE — Paragrafo 1**
 
-Metti i due magneti uno su ciascun lato dell'estremità libera del bastone (Figura 3). Misura con il metro la distanza dal bordo della pletina al centro dei magneti, $d$. Fa' oscillare verticalmente il sistema, con una piccola larghezza. Usando il cronometro, determinare il periodo di oscillazione, $T$. Descriva in dettaglio la procedura utilizzata.
+Posizioni i due magneti uno su ciascun lato dell'estremità libera della sbarra (figura 3). Misuri con il metro la distanza dal bordo della piastrina al centro dei magneti, $d$. Faccia oscillare verticalmente il sistema con piccola ampiezza. Utilizzando il cronometro, determini il periodo di oscillazione, $T$. Descriva in dettaglio la procedura adottata.
 
 <!--fig:start-->
 ![[_attachments/P-Experimental/P-Experimental_p1_f1.png]]
-*Fig. 1: bastone contigliato con magneti*
+*Fig. 1: asta fissata con magneti*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/P-Experimental/P-Experimental_p2_f2.png]]
-*Fig. 2: montaggio sergente pletina tavola*
+*Fig. 2: montaggio morsetto piastra tavolo*
 <!--fig:end-->
 
 **Topic:** [[Elasticity & Materials]], [[Oscillations & Waves]]
@@ -128,55 +127,60 @@ Metti i due magneti uno su ciascun lato dell'estremità libera del bastone (Figu
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Experimental Test — Oscillation of a Rod**
-*(XXX Spanish Physics Olympiad, University of Salamanca, April 25–28, 2019)*
+**Experimental Test — Oscillation of a Rod** *(XXX Spanish Physics Olympiad, University of Salamanca, 25–28 April 2019)*
 
 **OBJECTIVE**
 
-Determine the Young's modulus and density of an aluminum rod.
+Determine the Young's modulus and the density of an aluminum rod.
 
-**MATERIALS**
+**MATERIAL**
 
-Paper meter, clamp, support stand, aluminum rod, magnets, stopwatch.
+Paper tape measure, sergeant, strip, aluminum rod, magnets, stopwatch.
 
 **DATA**
 
 - Mass of the two magnets: $m = (5{,}53 \pm 0{,}02)$ g
-- Width of the rod: $b = (10{,}00 \pm 0{,}05)$ mm
-- Thickness of the rod: $a = (1{,}90 \pm 0{,}05)$ mm
+- Rod width: $b = (10{,}00 \pm 0{,}05)$ mm
+- Rod thickness: $a = (1{,}90 \pm 0{,}05)$ mm
 
-**THEORETICAL BACKGROUND**
+THEORETICAL BASIS
 
-In this experimental test, the oscillation of an aluminum rod with rectangular cross-section will be studied. The rod is clamped at one end and free at the other (Figure 1). We denote $M$ and $L$ as the mass and length of the free portion of the rod. Additionally, a mass $m$ (two small magnets) is fixed to the rod at a distance $d$ from the clamped end. It can be shown that the period of small oscillations of this system in a vertical plane is given by
+In this experimental test, the oscillation of an aluminum rod with a rectangular cross-section, clamped at one end and free at the other, will be studied (Figure 1). We will call $M$ and $L$ the mass and the length of the free portion of the rod. Furthermore, a mass $m$ (two small magnets) is attached to the rod at a distance $d$ from the fixed end. It is shown that the period of small oscillations of this system in a vertical plane is given by
 
 $$T = 4\sqrt{\frac{L^3}{Yba^3}\left(\frac{m\,d^3}{L^3} + 0{,}243\,M\right)} \quad (1)$$
 
-where $Y$ is the so-called Young's modulus of the material, which characterizes its elasticity under tensile or compressive stress, $b$ is the width of the rod, and $a$ its thickness.
+where $Y$ is the so-called Young's modulus of the material, which characterizes its elasticity under tensile or compressive stresses, $b$ is the width of the rod, and $a$ is its thickness.
 
-On the other hand, the density of aluminum, $\rho$, is related to the mass and dimensions of the rod as
+On the other hand, the density of aluminum, $\rho$, is related to the mass and dimensions of the rod in the form
 
 $$\rho = \frac{M}{Lab} \quad (2)$$
 
-**SETUP OF THE SYSTEM**
+**SYSTEM INSTALLATION**
 
-Draw a transverse line on the rod with a pen or pencil at 80.0 cm from the end without a label. Using the clamp, secure the rod between the jaw and the edge of the table, leaving a free length of $L = 80{,}0$ cm previously marked (Figure 2). The edge of the jaw, the mark on the rod, and the edge of the table must be parallel and lie in the same vertical plane. The rod must remain perpendicular to the edges of the table and the jaw. Once this position is achieved, firmly secure the system by tightening the clamp.
+On the rod, draw a transverse line with a ballpoint pen or pencil 80.0 cm from the unlabeled end. Using the clamp, secure the rod between the plate and the edge of the table, leaving the previously marked free length of rod $L = 80{,}0$ cm (Figure 2). The edge of the plate, the mark on the rod, and the edge of the table must be parallel and lie in the same vertical plane. The rod must be perpendicular to the edges of the table and the plate. Once this position has been achieved, firmly hold the assembly by tightening the clamp.
 
 **EXPERIMENTAL PROCEDURE — Section 1**
 
-Place the two magnets on opposite sides of the free end of the rod (Figure 3). Using the meter stick, measure the distance from the edge of the jaw to the center of the magnets, $d$. Vertically oscillate the system with small amplitude. Using the stopwatch, determine the period of oscillation, $T$. Describe in detail the procedure used.
+Place the two magnets on opposite sides of the free end of the rod (Figure 3). Using a tape measure, measure the distance from the edge of the plate to the center of the magnets, $d$. Make the system oscillate vertically with a small amplitude. Using a stopwatch, determine the period of oscillation, $T$. Describe in detail the procedure used.
 
 <!--fig:start-->
 ![[_attachments/P-Experimental/P-Experimental_p1_f1.png]]
-*Fig. 1: rod held with magnets*
+*Fig. 1: rod held by magnets*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/P-Experimental/P-Experimental_p2_f2.png]]
-*Fig. 2: clamp-jaw-table setup*
+*Fig. 2: clamp assembly, plate, table*
 <!--fig:end-->
 
+**Topic:** [[Elasticity & Materials]], [[Oscillations & Waves]]
+**Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Rod (object)|Rod]], [[Magnet (object)|Magnet]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1U6h-r1PN8dq7vWV_vY-OBE9BZnmpxbTK/view)
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2019 · Prova sperimentale · Oscillazione di una sbarra — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/rod,object/magnet"></span>
+
+<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2019 · Prova sperimentale · Oscillazione di una sbarra — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/rod,object/magnet,topic/elasticity-e-materials,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -225,10 +229,14 @@ Using the same procedure, determine $T$ for different positions of the magnets, 
 ![[_attachments/P-Experimental/P-Experimental_p2_f3.png]]
 *Fig. 3: magnets at the free end of the rod*
 <!--fig:end-->
+**Topic:** [[Elasticity & Materials]], [[Oscillations & Waves]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
+**Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Rod (object)|Rod]], [[Magnet (object)|Magnet]]
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2019 · Prova sperimentale · Oscillazione di una sbarra — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2019 · Prova sperimentale · Oscillazione di una sbarra — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,topic/elasticity-e-materials,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -280,7 +288,7 @@ $$T = 4\sqrt{\frac{L^3}{Yba^3}\left(\frac{m\,d^3}{L^3} + 0{,}243\,M\right)}, \qq
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Spagna 2019 · Prova sperimentale · Oscillazione di una sbarra — Quesito 4" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Spagna 2019 · Prova sperimentale · Oscillazione di una sbarra — Quesito 4" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,topic/elasticity-e-materials,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -323,7 +331,7 @@ Graphically represent on millimeter paper the points corresponding to this linea
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Spagna 2019 · Prova sperimentale · Oscillazione di una sbarra — Quesito 5" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Spagna 2019 · Prova sperimentale · Oscillazione di una sbarra — Quesito 5" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,topic/elasticity-e-materials,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -366,7 +374,7 @@ Determine the slope, $p$, and the ordered at the origin, $c$, of the straight li
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Spagna 2019 · Prova sperimentale · Oscillazione di una sbarra — Quesito 6" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Spagna 2019 · Prova sperimentale · Oscillazione di una sbarra — Quesito 6" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,topic/elasticity-e-materials,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -418,7 +426,7 @@ $$p = \frac{157{,}9\,m}{Y\,a^3 b}, \qquad c = \frac{38{,}37\,L^4}{Y\,a^2}$$
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Spagna 2019 · Prova sperimentale · Oscillazione di una sbarra — Quesito 7" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="Spagna 2019 · Prova sperimentale · Oscillazione di una sbarra — Quesito 7" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,topic/elasticity-e-materials,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -461,7 +469,7 @@ Estimate the slope uncertainties, $\Delta p$, and the originally ordered uncerta
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="Spagna 2019 · Prova sperimentale · Oscillazione di una sbarra — Quesito 8" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="Spagna 2019 · Prova sperimentale · Oscillazione di una sbarra — Quesito 8" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,topic/elasticity-e-materials,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -504,7 +512,7 @@ Taking into account only $\Delta p$ and $\Delta c$ as sources of uncertainty, es
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="Spagna 2019 · Prova sperimentale · Oscillazione di una sbarra — Quesito 9" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="Spagna 2019 · Prova sperimentale · Oscillazione di una sbarra — Quesito 9" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,topic/elasticity-e-materials,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -535,6 +543,12 @@ Qual è la principale fonte di incertezza per ottenere $Y$ con questa procedura 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Section 9**
+Section 9
 
-What do you think is the main source of uncertainty in obtaining $Y$ using this experimental procedure? Considering only this source, make an estimate of $\Delta Y$.
+What do you think is the main source of uncertainty in obtaining $Y$ using this experimental procedure? Considering only this source, estimate $\Delta Y$.
+
+**Topic:** [[Elasticity & Materials]], [[Oscillations & Waves]]
+**Metodi:** [[Error Propagation (metodo)|Error Propagation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Error Propagation (competenza)|Error Propagation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1U6h-r1PN8dq7vWV_vY-OBE9BZnmpxbTK/view)

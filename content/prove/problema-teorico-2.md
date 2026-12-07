@@ -65,36 +65,36 @@ Scrivi ora le seguenti risposte:
 
 <div class="qlang-split" data-lang="en"></div>
 
-### LASER COOLING VIA DOPPLER EFFECT AND OPTICAL MELASSE
+### LASER COOLING VIA THE DOPPLER EFFECT AND OPTICAL MOLASSES
 
-The purpose of this problem is to outline a simple theoretical framework explaining so-called **laser cooling** and **optical molasses**. The phenomenon consists of cooling a beam of neutral atoms, mostly alkali atoms, by irradiating them with pairs of laser light beams propagating in opposite directions and having the same frequency. This achievement was recognized with the Nobel Prize awarded to S. Chu, P. Phillips, and C. Cohen-Tannoudji in 1997.
+The purpose of this problem is to outline a simple theory to explain so-called **laser cooling** and **optical molasses**. The phenomenon consists of cooling a beam of neutral atoms, mostly alkali atoms, by impinging on it with pairs of laser beams propagating in opposite directions and having the same frequency. This achievement was recognized in the awarding of the Nobel Prize in 1997 to S. Chu, P. Phillips, and C. Cohen-Tannoudji.
 
-The image above shows sodium atoms, with the bright spot at the center of the figure, trapped at the intersection of three orthogonal pairs of laser light beams. The region where atoms are trapped is called optical molasses because it represents a kind of dissipative force of optical nature, resembling the drag force due to viscous friction acting on a body moving through molasses.
+The image above shows sodium atoms—the bright spot at the center of the figure—trapped at the intersection of three pairs of orthogonal laser beams. The region in which the atoms are trapped is called an optical molasses because it is a kind of dissipative force of an optical nature that resembles the braking force due to viscous friction acting on a body moving through molasses.
 
-In this problem, you will consider in one dimension the fundamental principles linking the interaction between an incident photon and an atom to the nature of the dissipative mechanism.
+In this problem, in a single dimension, you will consider the fundamental outlines of the relationship between the phenomenon of a photon incident on an atom and the nature of the dissipative mechanism.
 
 ---
 
 ### PART I: FUNDAMENTAL PRINCIPLES OF LASER COOLING
 
-Consider an atom of mass $m$ moving in direction $+x$ with velocity $v$. For simplicity, we will consider a one-dimensional situation, practically ignoring dimensions $y$ and $z$ (see Figure 1). The atom has two internal energy levels. In the lower-energy state, the energy value is arbitrarily set to zero; therefore, the energy of the excited state is expressed as $E_0 = h\nu_0$, where $\nu_0$ is the resonance frequency of the atomic transition. The atom initially resides in its minimum energy state. A single beam of laser light, with frequency $\nu_L$ as measured by a laboratory-fixed observer, is directed along direction $-x$ and impinges on the atom. The laser light consists of photons, each with energy $h\nu_L$ and momentum $-h\nu_L/c$. A photon may be absorbed by the atom and subsequently spontaneously emitted; emission can occur with equal probability in direction $+x$ and in direction $-x$. The atom moves at non-relativistic speed, so that $v \ll c$ ($c$ denotes the speed of light); for this reason, in what follows you will neglect all powers higher than first order in this ratio. Also assume that $mv \gg h\nu_L/c$, meaning that the atom's momentum is much larger than that of a single photon. Keep these facts in mind, and when writing answers to questions, retain only first-order terms in both of these quantities.
+Consider an atom of mass $m$ moving in direction $+x$ with velocity $v$. For simplicity, we will consider a one-dimensional situation; in practice, we will ignore the dimensions $y$ and $z$ (see figure 1). The atom has two internal energy levels. In the lower-energy state, the energy value is arbitrarily set to zero; consequently, the energy of the excited state is given by $E_0 = h\nu_0$, where $\nu_0$ is the resonance frequency of the atomic transition. Initially, the atom is in its lowest-energy state. A single laser light beam, with frequency $\nu_L$ relative to an observer at rest in the laboratory, is directed in direction $-x$, and the light falls on the atom. The laser light consists of photons, each with energy $h\nu_L$ and momentum $-h\nu_L/c$. A photon can be absorbed by the atom and subsequently emitted spontaneously; the emission can occur with equal probability in direction $+x$ and in direction $-x$. The atom moves at a non-relativistic speed, and therefore $v \ll c$ ($c$ denotes the speed of light); for this reason, in what follows, for this report, you will neglect all powers higher than the first. Also assume that $mv \gg h\nu_L/c$, which means that the momentum of the atom is much greater than the momentum of a single photon. Take this information into account, and when you write the answers to the questions, retain only the first-order terms for both of these quantities.
 
-*Figure 1. Sketch of an atom of mass $m$ and initial velocity $v$ moving in direction $+x$, colliding with a photon of energy $h\nu_L$ and momentum $-h\nu_L/c$. The atom has two internal energy levels differing by $E_0 = h\nu_0$.*
+*Figure 1. Sketch of an atom with mass $m$ and initial velocity $v$, moving in direction $+x$ and colliding with a photon of energy $h\nu_L$ and momentum $-h\nu_L/c$. The atom has two internal energy levels that differ from each other by $E_0 = h\nu_0$.
 
-Assume that the laser light frequency $\nu_L$ is set so that, when observed in the atom's moving reference frame, it is resonant with the characteristic frequency of the atomic transition between its two energy levels.
+Suppose that the frequency of the laser light $\nu_L$ is set such that, when observed in the reference frame of the moving atom, it is in resonance with the characteristic frequency of the atom's transition from one of its energy levels to another.
 
 #### 1. Absorption
 
 Now write the following answers:
 
-**(1a)** Write the resonance condition under which photon absorption occurs.
+**(1a)** Write the resonance condition under which the photon is absorbed.
 
-**(1b)** In the laboratory reference frame, write the momentum $p_1$ of the atom after photon absorption.
+**(1b)** In the laboratory reference frame, write the momentum $p_1$ of the atom after absorption has occurred.
 
-**(1c)** In the laboratory reference frame, write the total energy $E_1$ of the atom after photon absorption.
+**(1c)** In the laboratory reference, write the total energy $E_1$ of the atom after absorption has occurred.
 
 <!--fig:start-->
-**p.1** — Image of atoms cooled in optical molasses
+**p.1** — Image of atoms cooled in an optical molasses
 ![[_attachments/problema teorico 2/problema teorico 2_p1_f1.png]]
 <!--fig:end-->
 
@@ -103,7 +103,12 @@ Now write the following answers:
 ![[_attachments/problema teorico 2/problema teorico 2_p2_f2.png]]
 <!--fig:end-->
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/16QG-pgXnrzlEs6fq75ownHVG_Dl8HU-8/view)
+**Topic:** [[Modern-Quantum Physics]], [[Conservation of Momentum]], [[Conservation of Energy]]
+**Metodi:** [[Photon Energy Relation (metodo)|Photon Energy Relation]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Atom (object)|Atom]], [[Photon (object)|Photon]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1GIrDtHRA9CfS3L_TDPlQtGBMyisvv5GA/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/16QG-pgXnrzlEs6fq75ownHVG_Dl8HU-8/view)
 
 
 
@@ -235,17 +240,22 @@ L'emissione spontanea di un fotone in direzione $-x$ o $+x$ ha luogo con la mede
 
 #### 4. Average emission after absorption
 
-Spontaneous emission of a photon in the direction $-x$ or $+x$ occurs with equal probability. Taking this into account, answer the following questions:
+The spontaneous emission of a photon in the direction $-x$ or $+x$ occurs with equal probability. Taking this into account, answer the following questions:
 
-**(4a)** Write the average energy of a photon, $\langle\varepsilon\rangle$, after emission.
+**(4a)** Write the average energy of a photon, $\langle\varepsilon\rangle$, after it has been emitted.
 
-**(4b)** Write the average value of the photon's momentum, $\langle q\rangle$, after emission.
+**(4b)** Write the average value of the momentum of a photon, $\langle q\rangle$, after it has been emitted.
 
 **(4c)** Write the average total energy of an atom, $\langle E_2\rangle$, after the emission process.
 
 **(4d)** Write the average momentum of an atom, $\langle p_2\rangle$, after the emission process.
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/16QG-pgXnrzlEs6fq75ownHVG_Dl8HU-8/view)
+**Topic:** [[Modern-Quantum Physics]], [[Conservation of Momentum]], [[Conservation of Energy]]
+**Metodi:** [[Photon Energy Relation (metodo)|Photon Energy Relation]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Statistical Averaging (metodo)|Statistical Averaging]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Atom (object)|Atom]], [[Photon (object)|Photon]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1GIrDtHRA9CfS3L_TDPlQtGBMyisvv5GA/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/16QG-pgXnrzlEs6fq75ownHVG_Dl8HU-8/view)
 
 
 
@@ -335,32 +345,32 @@ Considera la situazione fisica schematizzata in Figura 2: due fasci di luce lase
 
 <div class="qlang-split" data-lang="en"></div>
 
-#### 6. Transfer of energy and amount of motion by a laser beam along the direction $-x$
+#### 6. Transfer of energy and momentum by a laser light beam along the $-x$ direction
 
-Consider now that a laser beam of light with frequency $\nu_L$ affects the atom along the direction $-x$, while the atom also moves in the direction $-x$ with speed $v$. Answer the following questions now when there is a resonance condition between the transition between two internal energy levels of the atom and the laser beam, resonance in the reference system of the moving atom.
+Now consider that a laser light beam with frequency $\nu_L$ strikes the atom along direction $-x$, while the atom itself is also moving in direction $-x$ with velocity $v$. Now answer the following questions when there is a resonance condition between the transition between two internal energy levels of the atom and the laser light beam—a resonance in the reference frame of the moving atom.
 
-Write down the mean change in energy of the atom $\langle\Delta E\rangle$ after a complete process of absorption and emission of a photon.
+**(6a)** Write the average change in energy of atom $\langle\Delta E\rangle$ after a complete process of photon absorption and emission.
 
-Write down the mean change in the amount of motion of an atom, $\langle\Delta p\rangle$, after a complete process of photonic absorption and emission.
+**(6b)** Write the average change in momentum of an atom, $\langle\Delta p\rangle$, after a complete process of photon absorption and emission.
 
 ---
 
-Part II: Disposition and first foundations of the Otic Melas
+### PART II: DISSIPATION AND EARLY FOUNDATIONS OF OPTICAL MELASSES
 
-We know there's uncertainty in quantum processes. So the fact that the atom can spontaneously emit a photon in a finite amount of time after absorption has the consequence that the resonance condition does not have to be met exactly as it has been done so far. This means that the frequencies of the $\nu_L^{(+)}$ and $\nu_L^{(-)}$ laser beams can have any value and the absorptionemission process does however take place. These processes occur with different (quantum) probabilities and, as one might expect, the maximum probability will be with the exact resonance conditions. The average time between a single absorption process and the emission process is called the **mean life** of the atom's state at the excited energy level and is indicated by $\tau$.
+We know that there is uncertainty in quantum processes. Therefore, the fact that an atom can spontaneously emit a photon within a finite time interval after absorption means that the resonance condition need not be satisfied exactly, unlike what has been done so far. This means that the frequencies of the laser light beams $\nu_L^{(+)}$ and $\nu_L^{(-)}$ can take any value whatsoever, and the absorption–emission process nevertheless occurs. These processes occur with different (quantum) probabilities and, as one might expect, the maximum probability will be attained under exact resonance conditions. The average time elapsed between a single absorption process and the emission process is called the **mean lifetime** of the atom's state in the excited energy level and is denoted by $\tau$.
 
-It now considers a certain amount of $N$ atoms at rest in the laboratory reference system, and also considers a laser beam of light with frequency $\nu_L$ that affects the atoms. Atoms absorb and emit continuously so that on average there are $N_e$ atoms in the excited state (and therefore $N - N_e$ atoms are in the minimum energy base state). A calculation made using quantum mechanics results in the following result:
+Now consider a certain quantity $N$ of atoms at rest in the laboratory reference frame, and also consider a laser light beam with frequency $\nu_L$ that impinges on the atoms. The atoms continuously absorb and emit, so that on average there are $N_e$ atoms in the excited state (and therefore $N - N_e$ atoms are in the ground state of minimum energy). A calculation carried out on the basis of quantum mechanics yields the following result:
 
 $$N_e = \frac{N}{2} \cdot \frac{\Omega_R^2/2}{\left(\nu_L - \nu_0\right)^2 + \Omega_R^2/2 + \dfrac{1}{4\pi^2\tau^2}}$$
 
-where $\nu_0$ is the resonance frequency of the atomic transition and $\Omega_R$ is the so-called **Rabi frequency**; $\Omega_R$ is proportional to the intensity of the laser beam. As mentioned above, you can observe that this number is different from zero even if the resonance frequency $\nu_0$ is different from the frequency of the laser beam $\nu_L$. Another way to express the above results is to say that the number of absorption processes per unit time is $N_e/\tau$.
+where $\nu_0$ is the resonance frequency of the atomic transition and $\Omega_R$ is the so-called **Rabi frequency**; $\Omega_R$ is proportional to the intensity of the laser light beam. As mentioned above, you can observe that this number is non-zero even though the resonance frequency $\nu_0$ differs from the frequency of the laser beam $\nu_L$. Another way of expressing the preceding results is to say that the number of absorption–emission processes per unit time is equal to $N_e/\tau$.
 
-Consider the physical situation outlined in Figure 2: two laser beams of light propagating in opposite directions with equal but arbitrary frequency $\nu_L$ affect a gas of $N$ atoms moving in the direction $+x$ with speed $v$.
+Consider the physical situation schematically illustrated in Figure 2: two laser light beams propagating in opposite directions with the same but arbitrary frequency $\nu_L$ strike a gas of $N$ atoms that are moving in direction $+x$ with velocity $v$.
 
-The following information is provided for in the Annex to this Regulation: Two laser beams of light propagating in opposite directions with equal but arbitrary frequency $\nu_L$ affect a gas of $N$ atoms moving in the direction $+x$ at $v$ speed.*
+*Figure 2. Two laser light beams propagating in opposite directions, with equal but arbitrary frequency $\nu_L$, impinge on a gas of $N$ atoms that are moving in direction $+x$ with velocity $v$.
 
 <!--fig:start-->
- Atoms affected by two opposite laser beams
+**p.6** — Atoms struck by two opposing laser beams
 ![[_attachments/problema teorico 2/problema teorico 2_p6_f3.png]]
 <!--fig:end-->
 
@@ -438,19 +448,24 @@ In base a questo ultimo risultato puoi trovare le condizioni per accelerare gli 
 
 #### 8. Low-speed limit
 
-**(8a)** Now suppose the atomic velocity is small enough that you can expand the force up to first order in $v$. Under these limits and approximations, find an expression for the force you determined in part (7a).
+**(8a)** Now suppose that the speed of the atoms is small enough that you can approximate the force by expanding it to first order in $v$. With these limits and approximations, find an expression for the force you determined at point (7a).
 
-Based on this last result, determine the conditions under which radiation can accelerate atoms, decelerate them, or have no effect at all.
+Based on this latest result, you can determine the conditions for accelerating the atoms, slowing them down, or having no effect on them at all by means of radiation.
 
-**(8b)** Write the condition for obtaining a positive force, thus accelerating the atoms.
+**(8b)** Write the condition for obtaining a positive force, and thus accelerating the atoms.
 
 **(8c)** Write the condition for obtaining zero force.
 
-**(8d)** Write the condition for obtaining a negative force, thus decelerating the atoms.
+**(8d)** Write the condition for obtaining a negative force, thereby slowing the atoms down.
 
-**(8e)** Now assume that the atoms move with velocity $v < 0$ (thus in direction $-x$). Write the condition for obtaining a force that slows down the atoms.
+**(8e)** Now assume that the atoms move with speed $v < 0$ (hence in direction $-x$). Write the condition for obtaining a force that slows the atoms down.
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/16QG-pgXnrzlEs6fq75ownHVG_Dl8HU-8/view)
+**Topic:** [[Newtonian Mechanics]], [[Modern-Quantum Physics]]
+**Metodi:** [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Atom (object)|Atom]], [[Photon (object)|Photon]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1GIrDtHRA9CfS3L_TDPlQtGBMyisvv5GA/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/16QG-pgXnrzlEs6fq75ownHVG_Dl8HU-8/view)
 
 
 

@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2007 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2007 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -56,29 +56,20 @@ As questões de 2 a 4 referem-se ao texto 1.
 
 Domanda 1
 
-Invece dei numeri 1, 2, 3, 4, 5 e 6 tu
-che sostituirebbe rispettivamente
+Al posto dei numeri 1, 2, 3, 4, 5 e 6, li sostitueresti rispettivamente con
 
 a) liquefazione,
-idrografica,
-evaporazione,
-Piovoso, incompleto e scarpe da ginnastica.
-b) evaporazione, incompleta, evaporazione, neve,
-granuli e calzature da tavolo.
-(c) liquefazione;
-incompleto,
-evaporazione,
-granulare, complessa e guda.
+idrologico, evaporazione, pioggerellina, incompleta e tennis.
+b) evaporazione, incompleto, evaporazione, neve,
+granulare e tennis da tavolo.
+c) liquefazione,
+incompleto, evaporazione, granulare, complessa e gude.
 d) evaporazione,
-idrografica,
-precipitazione,
-pioggia, granuli e sneakers.
-(e) precipitazione,
-idrografica,
-evaporazione,
-pioggia, granuli e sneakers.
+idrologico, precipitazione, pioggerella, granulare e tennis.
+e) precipitazione,
+idrologico, evaporazione, pioggerella, granulare e tennis.
 
-Le domande 2 a 4 riguardano il testo 1.
+Le domande da 2 a 4 si riferiscono al testo 1.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -88,31 +79,22 @@ Le domande 2 a 4 riguardano il testo 1.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question No 1
+Question 1
 
-Instead of numbers 1, 2, 3, 4, 5 and 6, you
-would be replaced by:
+In place of the numbers 1, 2, 3, 4, 5, and 6, you would respectively substitute with
 
-(a) liquefaction,
-hydrological,
-the evaporation,
-Rain, incomplete and sneakers.
-(b) evaporation, incomplete, evaporation, snow,
+a) liquefaction,
+hydrological, evaporation, drizzle, incomplete, and tennis.
+b) evaporation, incomplete, evaporation, snow,
 granular and table tennis.
-(c) liquefaction,
-incomplete,
-the evaporation,
-granular, complex and container.
-(d) evaporation,
-hydrological,
-rainfall,
-Rainbow, granular and sneakers.
-(e) precipitation,
-hydrological,
-the evaporation,
-Rainbow, granular and sneakers.
+c) liquefaction,
+Incomplete, evaporation, granular, complex, and gude.
+d) evaporation,
+hydrological, precipitation, drizzle, granular, and tennis.
+e) precipitation,
+hydrological, evaporation, drizzle, granular, and tennis.
 
-Questions 2 to 4 refer to text 1.
+Questions 2 to 4 refer to Text 1.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -122,7 +104,7 @@ Questions 2 to 4 refer to text 1.
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2007 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2007 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -165,6 +147,7 @@ la neve, si noti un comune schema geometrico, che è:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/10i9bLtqDXjgDAYiu7K_kyvwJ8SuHw5Za/view)
+**Risposta:** **B**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -184,10 +167,11 @@ snow, a common geometric pattern is noted, which is:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/10i9bLtqDXjgDAYiu7K_kyvwJ8SuHw5Za/view)
+**Answer:** **B**
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2007 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2007 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -222,14 +206,11 @@ intervalo 120 $\leq$ Q $\leq$ 220 respectivamente que:
 
 Domanda 3
 
-Il grafico della temperatura (T) versus quantità
-di calore (Q), nel testo 1 si osserva che T dipende
-linearmente di Q, cioè:
+Nel grafico della temperatura (T) in funzione della quantità di calore (Q), nel Testo 1 osserviamo che T dipende linearmente da Q, vale a dire:
 
 T = a + bQ
 
-Per quanto riguarda le costanti a e b possiamo dire che
-intervalo 120 $\leq$ Q $\leq$ 220 respectivamente que:
+Riguardo alle costanti a e b, nell'intervallo 120 $\leq$ Q $\leq$ 220, rispettivamente, possiamo dire che:
 
 - **A.** 20 $\leq$ a $\leq$ 120 e b = 3
 - **B.** 20 $\leq$ a $\leq$ 120 e b = 2
@@ -242,19 +223,17 @@ intervalo 120 $\leq$ Q $\leq$ 220 respectivamente que:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/10i9bLtqDXjgDAYiu7K_kyvwJ8SuHw5Za/view)
+**Risposta:** **D**
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question No 3
+Question 3
 
-In the temperature (T) versus quantity chart
-The temperature of the heat (Q) in text 1 is T depending on the temperature of the heat (Q).
-linearly from Q, i.e.:
+In the graph of temperature (T) versus amount of heat (Q), in Text 1 we observe that T depends linearly on Q, that is:
 
 T = a + bQ
 
-With respect to constants a and b we can say no
-the range 120 $\leq$ Q $\leq$ 220 respectively, which:
+With regard to the constants a and b, in the interval 120 $\leq$ Q $\leq$ 220 respectively, we can say that:
 
 - **A.** 20 $\leq$ a $\leq$ 120 e b = 3
 - **B.** 20 $\leq$ a $\leq$ 120 e b = 2
@@ -267,10 +246,11 @@ the range 120 $\leq$ Q $\leq$ 220 respectively, which:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/10i9bLtqDXjgDAYiu7K_kyvwJ8SuHw5Za/view)
+**Answer:** **D**
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2007 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2007 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -315,14 +295,13 @@ Qual è il valore di calore consumato nelle transizioni B e D
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/10i9bLtqDXjgDAYiu7K_kyvwJ8SuHw5Za/view)
+**Risposta:** **B**
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question No 4
+Question 4
 
-Supposing that 1 cal = 4 J (actually 4,18 J),
-What is the value of heat consumed in transitions B and D
-in Joules, respectively?
+Assuming that 1 cal = 4 J (in reality it is 4.18 J), what are the values, in joules, of the heat consumed in transitions B and D, respectively?
 
 - **A.** 400 e 2200
 - **B.** 320 e 2160
@@ -335,10 +314,11 @@ in Joules, respectively?
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/10i9bLtqDXjgDAYiu7K_kyvwJ8SuHw5Za/view)
+**Answer:** **B**
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2007 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2007 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -371,18 +351,15 @@ e) Nenhuma das respostas anteriores.
 
 Domanda 5
 
-Oggi è molto comune chiedere un refrigerante
-con molti cubetti di ghiaccio e pezzi di limone o arancione.
-Qualche minuto dopo aver ricevuto il liquido
-con il ghiaccio, potresti dire:
+Attualmente è molto comune ordinare una bibita gassata con molti cubetti di ghiaccio e fette di limone o di arancia. Qualche minuto dopo aver ricevuto la bibita gassata con il ghiaccio, si potrebbe dire che:
 
 - **A.** L'insieme è alla stessa temperatura.
-- **B.** Il ghiaccio ha una temperatura inferiore a
-della refrigerazione.
-c) Il ghiaccio fornisce energia al refrigerante e si
-Fusione.
-d) La temperatura del refrigerante è inferiore a
-del ghiaccio.
+- **B.** Il gelo ha una temperatura inferiore a quella
+Fai il refrigerante.
+c) Il ghiaccio fornisce energia al refrigerante e va a
+sciogliendo.
+d) La temperatura del refrigerante è inferiore alla
+gelo.
 e) Nessuna delle risposte precedenti.
 
 **Topic:** [[Thermodynamics]]
@@ -395,19 +372,16 @@ e) Nessuna delle risposte precedenti.
 
 Question 5
 
-It is common to order a soft drink these days
-With lots of ice cubes and slices of lemon or orange.
-A few minutes after you get the soda
-With ice, you could say:
+These days, it's very common to order a soft drink with lots of ice cubes and slices of lemon or orange. A few minutes after receiving the soft drink with ice, you could say that:
 
-- **A** The set is at the same temperature.
-- **B** The ice is at a temperature below
-the soda.
-(c) Ice provides energy to the soda and will
+- **A.** The set is at the same temperature.
+- **B.** The ice has a temperature lower than the
+of refrigerant.
+c) The ice supplies energy to the refrigerant and will become
 melting.
-(d) The temperature of the refrigerant is lower than the
-The ice.
-(e) None of the above answers.
+d) The temperature of the coolant is lower than the
+of ice.
+e) None of the preceding answers.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -417,7 +391,7 @@ The ice.
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2007 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2007 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -465,34 +439,21 @@ e) Apenas II) esta correta
 
 Domanda 6
 
-Dopo un po ' di conversazione con gli amici
-Avete notato che l'esterno del calice è pieno di acqua
-la forma liquida e il pannello su cui si trovava il
-un bicchiere, bagnato. In relazione a questi fatti si potrebbe
-dire che:
+Dopo aver parlato per un po' con gli amici, hai notato che la parte esterna del bicchiere presenta acqua allo stato liquido e che il tovagliolo su cui poggiava il bicchiere era bagnato. Riguardo a questi fatti, potresti dire che:
 
-I)
-C'è stata una condensazione del vapore nello stesso modo.
-che si verifica con la formazione delle nuvole.
-II)
-L'acqua è uscita dal bicchiere per bagnare l'esterno.
-III)
-I fenomeni atmosferici sono naturali
-molto diversa da quella che si verifica sulla superficie della
-Terra.
+I) Si è verificata la condensazione del vapore allo stesso modo di quanto accade nella formazione delle nuvole. II) L'acqua è uscita dal bicchiere per bagnare la parte esterna. III) I fenomeni atmosferici sono di natura molto diversa da quella di quanto accade sulla superficie della Terra.
 
-In relazione a queste affermazioni si potrebbe dire
-che:
+Riguardo a queste affermazioni, potresti dire che:
 
-a) I) e II) sono corretti
+a) I) e II) sono corrette
 
-b) Solo III) questa corretta.
+b) Solo III) è corretto.
 
-c) Solo I) corretta
+c) Solo I) è corretta
 
 d) I) e III) sono corrette
 
-e) Solo II) questa corretta
+e) Solo II) è corretta
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -502,36 +463,23 @@ e) Solo II) questa corretta
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question No 6
+Question 6
 
-After some time talking to friends
-You've noticed that the outside of the glass is filled with water.
-the liquid form and the napkin on which the
-A glass, wet. In relation to these facts you could
-say that:
+After talking with friends for a while, you noticed that the outside of the glass had liquid water on it and that the napkin on which the glass had rested was wet. Regarding these facts, you could say that:
 
-I)
-There was condensation of the steam in the same way.
-This is the cloud formation.
-II)
-The water came out of the glass to wet the outside.
-(iii) the
-Atmospheric phenomena are natural
-The resulting effect is very different from that of the surface of the
-The earth.
+I) Vapor condensed in the same way as when clouds form. II) Water left the glass and wet the outside part. III) Atmospheric phenomena are of a very different nature from what occurs on the Earth's surface.
 
-In relation to these statements you could say
-which:
+Regarding these statements, you could say that:
 
-(a) I) and II) are correct
+a) I) and II) are correct
 
-(b) Only III) this correct.
+b) Only III) is correct.
 
-(c) Only (i) this correct
+c) Only I) is correct
 
-(d) I) and III) are correct
+d) I) and III) are correct
 
-(e) Only II) this correct
+e) Only II) is correct
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -541,7 +489,7 @@ which:
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2007 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/planet"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2007 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/planet,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -576,20 +524,14 @@ e) Mais de 4000 vezes.
 
 Domanda 7
 
-L'acqua del pianeta Terra occupa il 70% del suo
-La superficie e il volume totale di acqua
-il numero di persone che si trovano sul globo è $1,4\times10^9\ \text{km}^3$. Considera che
-la massa della Terra è uguale a $6,0\times10^{24}\ \text{kg}$ e che
-la densità dell'acqua è $10^3\ \text{kg/m}^3$. Quante volte a
-La massa della Terra è maggiore della massa dell'acqua
-esistente sulla Terra stessa?
+L'acqua sul Pianeta Terra copre il 70% della sua superficie e si stima che il volume totale d'acqua presente sul globo sia di $1,4\times10^9\ \text{km}^3$. Si consideri che la massa della Terra è pari a $6,0\times10^{24}\ \text{kg}$ e che la densità dell'acqua sia di $10^3\ \text{kg/m}^3$. Quante volte la massa della Terra è maggiore della massa dell'acqua presente sulla Terra stessa?
 
 a) Duecento volte, poiché la densità della Terra è
-più grande dell'acqua
+maggiore di quello dell'acqua
 - **B.** Trenta volte
-- **C.** Menso una volta perché il 70% della superficie della
-La terra è occupata dall'acqua.
-d) 70% dell'acqua.
+- **C.** Meno di una volta poiché il 70 % della superficie della
+La Terra è occupata dall'acqua.
+d) 70 % di acqua.
 e) Più di 4000 volte.
 
 **Topic:** [[Order-of-Magnitude Estimation]]
@@ -602,21 +544,15 @@ e) Più di 4000 volte.
 
 Question 7
 
-Water on planet Earth occupies 70% of its
-surface area and the total water volume is estimated to be
-The total mass of the balloon is $1,4\times10^9\ \text{km}^3$. Consider that
-the mass of the Earth is $6,0\times10^{24}\ \text{kg}$ and that
-the water density is $10^3\ \text{kg/m}^3$. How many times a
-Earth's mass is greater than the mass of water
-exists on Earth itself?
+On Planet Earth, water covers 70% of its surface, and the total volume of water present on the globe is estimated to be $1,4\times10^9\ \text{km}^3$. Suppose the mass of the Earth is equal to $6,0\times10^{24}\ \text{kg}$ and the density of water is $10^3\ \text{kg/m}^3$. How many times greater is the mass of the Earth than the mass of the water present on the Earth itself?
 
-(a) Two hundred times, because the density of the Earth is
-Greater than water
+a) Two hundred times, since the density of the Earth is
+greater than that of water
 - **B.** Thirty times
-- **C** Less than once since 70% of the surface of the
-Earth is occupied by water.
-(d) 70% of water.
-(e) More than 4000 times.
+- **C.** Less than once, since 70% of the surface of the
+Earth is covered by water.
+d) 70% water.
+e) More than 4000 times.
 
 **Topic:** [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
@@ -626,7 +562,7 @@ Earth is occupied by water.
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2007 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/planet"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2007 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/planet,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -671,6 +607,7 @@ Sfera, consideri pi = 3?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/10i9bLtqDXjgDAYiu7K_kyvwJ8SuHw5Za/view)
+**Risposta:** **D**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -691,10 +628,11 @@ Spherical, consider pi is equal to 3?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/10i9bLtqDXjgDAYiu7K_kyvwJ8SuHw5Za/view)
+**Answer:** **D**
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2007 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/tank-container"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2007 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/tank-container,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -748,7 +686,7 @@ cortada tem 10 cm de diâmetro.
 **Topic:** [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/10i9bLtqDXjgDAYiu7K_kyvwJ8SuHw5Za/view)
 **Risposta:** **B**
 
@@ -757,42 +695,9 @@ cortada tem 10 cm de diâmetro.
 
 Domanda 9
 
-La città di Petrópolis (RJ) è situata in una regione
-montagna, dove la pioggia combinata con il processo
-La situazione di urbanizzazione provoca scoglioni catastrofici
-di terra. Il coordinatore della difesa civile di questo
-Il Comune ha creato un programma chiamato vigilanti
-pioggia, in cui si distribuiscono bottiglie PET
-a maglia di 50 g/m2,
-Indicando la quantità di pioggia che è caduta su una
-una determinata regione. È importante notare che l'inizio
-di misura della quantità di pioggia si trova sopra
-della parte irregolare della bottiglia PET. Sappiamo che la
-unità adottata per la misurazione della precipitazione di
-La pioggia è il millimetro. Vediamo la domanda seguente:
-1 mm di precipitazione è
-à
-altezza
-1
-mm
+La città di Petrópolis (RJ) si trova in una regione montuosa, dove la pioggia, unita al processo di urbanizzazione, provoca catastrofici smottamenti. Il coordinamento della protezione civile di questo comune ha creato un programma denominato vigili pluviometrici, nel quale vengono distribuite bottiglie PET tagliate nella parte superiore e munite di un adesivo che indica la quantità di pioggia caduta in una determinata regione. È importante osservare che l'inizio della misura della quantità di pioggia si trova al di sopra della parte irregolare della bottiglia PET. Sappiamo che l'unità adottata per misurare le precipitazioni piovose è il millimetro. Osservate la questione seguente: si intende che 1 mm di precipitazione corrisponde all'altezza di 1 mm.
 
-em
-Una
-area
-de
-$1\ \text{m}^2$
-distribuita uniformemente. Se la precipitazione nel
-bottiglia
-PET
-per
-de
-100
-mm,
-quale
-sarà
-a
-la relativa precipitazione in mm in un'area $1\ \text{m}^2$? Considera che l'area superiore del bicchiere PET
-La taglia ha un diametro di 10 centimetri.
+in un'area di $1\ \text{m}^2$ distribuita omogeneamente. Se la precipitazione nella bottiglia PET è di 100 mm, quale sarà la precipitazione corrispondente in mm in un'area di $1\ \text{m}^2$? Si consideri che l'area superiore della bottiglia PET tagliata ha un diametro di 10 cm.
 
 - **A.** 75 mm
 - **B.** 100 mm
@@ -803,20 +708,17 @@ La taglia ha un diametro di 10 centimetri.
 **Topic:** [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/10i9bLtqDXjgDAYiu7K_kyvwJ8SuHw5Za/view)
+**Risposta:** **B**
 
 <div class="qlang-split" data-lang="en"></div>
 
 Question 9
 
-The city of Petrópolis (RJ) is located in a mountainous region, where rain combined with the urbanization process causes catastrophic landslides. The civil defense coordination office of this municipality created a program called rainfall monitors, in which PET bottles cut at the top and with a sticker indicating the amount of rain that fell in a given region are distributed. It is important to note that the start of the rain amount measurement is above the irregular part of the PET bottle. We know that the unit adopted for measuring rainfall is the millimeter. See the following question:
-It is understood that 1 mm of precipitation corresponds to a height
-1 mm
+The city of Petrópolis (RJ) is located in a mountainous region, where rainfall combined with the urbanization process causes catastrophic landslides. The civil defense coordination office of this municipality has created a program called Rainfall Monitors, in which PET bottles with their tops cut off are distributed, along with a sticker indicating the amount of rainfall that has fallen in a given area. It is important to note that the starting point for measuring rainfall is above the irregular part of the PET bottle. We know that the unit adopted for measuring rainfall is the millimeter. Consider the following question: It is understood that 1 mm of precipitation corresponds to a height of 1 mm.
 
-in an area of
-$1\ \text{m}^2$ homogeneously distributed. If the precipitation in the PET bottle is
-100 mm, what will be the corresponding precipitation in mm in an area of $1\ \text{m}^2$? Consider that the upper area of the cut PET bottle has a diameter of 10 cm.
+in an area of $1\ \text{m}^2$ with homogeneous distribution. If the precipitation in the PET bottle is 100 mm, what will the corresponding precipitation in mm be in an area of $1\ \text{m}^2$? Assume that the upper area of the cut PET bottle has a diameter of 10 cm.
 
 - **A.** 75 mm
 - **B.** 100 mm
@@ -824,9 +726,16 @@ $1\ \text{m}^2$ homogeneously distributed. If the precipitation in the PET bottl
 - **D.** 80 mm
 - **E.** 90 mm
 
+**Topic:** [[Order-of-Magnitude Estimation]]
+**Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/10i9bLtqDXjgDAYiu7K_kyvwJ8SuHw5Za/view)
+**Answer:** **B**
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2007 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna"></span>
+
+<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2007 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -868,33 +777,51 @@ chuva) no ano de 1999.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quesito 10
+Domanda 10
 
-Il grafico sottostante rappresenta la precipitazione della quantità di pioggia (mm di altezza) nella sotto-regione sud-ovest:
-Juquitiba/Belvedere situata nella Grande San Paolo. Si osservano per ogni mese due barre verticali: la prima rappresenta la media degli anni tra il 1981 e il 1999, mentre la seconda quella dell'anno 1999. Rispetto a questo grafico sotto forma di istogramma, quale affermazione è errata?
-a) Il comportamento dell'istogramma mostra che in media piove di più nei mesi iniziali dell'anno.
-b) Nel mese di gennaio del
-1999 è piovuto circa il 20 % in più rispetto a gennaio nella media degli anni 1981-1999.
-c) Con certezza non vi è stata precipitazione di pioggia nel mese di maggio e per questo non vi è stata registrazione nel grafico.
-d) Apparentemente, la precipitazione annuale del 1999 delle piogge in questa regione di San Paolo è stata simile alla media degli anni precedenti.
-e) Nel mese di luglio vi è stata un'anomalia nella precipitazione pluviometrica (misura della quantità di pioggia) nell'anno 1999.
+Il grafico sottostante rappresenta le precipitazioni, in termini di quantità di pioggia (mm di altezza), nella sottoregione sud-occidentale: Juquitiba/Belvedere, situata nell'area metropolitana di San Paolo. Ogni mese si osservano due barre verticali: la prima rappresenta la media degli anni compresi tra il 1981 e il 1999, mentre la seconda rappresenta quella dell'anno 1999. Riguardo a questo grafico in forma di istogramma, quale affermazione è errata?
+a) O
+Il comportamento dell'istogramma mostra che, in media, piove di più nei mesi iniziali dell'anno.
+b) Nel mese di gennaio di
+Nel 1999 piovve in media circa il 20% in più rispetto a gennaio, sulla base della media degli anni 1981-1999.
+c) Di certo non c'è stato
+Precipitazioni piovose nel mese di maggio e perciò non c'è stata alcuna registrazione nel grafico.
+d) Apparentemente, la precipitazione annua delle piogge nel 1999
+In questa regione di San Paolo, è stato simile alla media degli anni precedenti.
+e) Nel mese di luglio ci fu
+Anomalia nella precipitazione pluviometrica (misura della quantità di pioggia) nell'anno 1999.
+
+**Topic:** [[Order-of-Magnitude Estimation]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/10i9bLtqDXjgDAYiu7K_kyvwJ8SuHw5Za/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
 Question 10
 
-The graph below represents the precipitation of the amount of rain (mm of height) in the southwestern sub-region:
-Juquitiba/Belvedere located in Greater São Paulo. In each month two vertical bars are observed: the first represents the average of the years between 1981 and 1999 while the second that of the year 1999. Regarding this histogram-shaped graph, which statement is incorrect?
-a) The behavior of the histogram shows that on average it rains more in the initial months of the year.
-b) In the month of January of
-1999 it rained about 20% more than in January in the average of the years 1981-1999.
-c) Certainly there was no rain precipitation in the month of May and therefore there was no record in the graph.
-d) Apparently, the annual precipitation of 1999 of the rains in this region of São Paulo was similar to the average of the previous years.
-e) In the month of July there was an abnormality in the pluviometric precipitation (measurement of the amount of rain) in the year 1999.
+The chart below shows rainfall precipitation (mm of depth) in the southwestern subregion: Juquitiba/Belvedere, located in Greater São Paulo. Each month, two vertical bars are shown: the first represents the average for the years from 1981 to 1999, while the second represents the average for 1999. With regard to this histogram-style chart, which statement is incorrect?
+a) O
+The behavior of the histogram shows that, on average, it rains more in the early months of the year.
+b) In the month of January in
+In 1999, precipitation was about 20% higher than in January, on average for the years 1981–1999.
+c) There certainly wasn't any
+Rainfall in May; therefore, no record appeared on the graph.
+d) Apparently, the annual precipitation of rains in 1999
+In this region of São Paulo, it was similar to the average of previous years.
+e) In July, there was
+Abnormality in rainfall precipitation (a measure of the amount of rain) in 1999.
+
+**Topic:** [[Order-of-Magnitude Estimation]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/10i9bLtqDXjgDAYiu7K_kyvwJ8SuHw5Za/view)
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2007 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/droplet"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2007 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/droplet,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -933,49 +860,36 @@ III) O movimento das gotas devido a apenas a ação do
 
 Domanda 11
 
-Guardando, in casa sua, le gocce di pioggia che cadono
-davanti a una finestra, un illustratore dotato di conoscenze
-Ricordando le fotografie strofoscopiche, cercò di rappresentare il disegno accanto.
+Osservando, a casa propria, le gocce di pioggia che cadevano davanti a una finestra, un illustratore con buone conoscenze di fisica, ricordando le fotografie stroboscopiche, cercò di rappresentare la scena nel disegno accanto.
 
-I)
-Le gocce cadono in movimento reticolo uniforme.
-II) Un vento laterale che provoca un'inclinazione nel
-movimento delle gocce.
-III) Il movimento delle gocce dovuto solo all'azione del
-campo gravitazionale.
+I) Le gocce che cadono in moto rettilineo uniforme. II) Un vento laterale che provoca un'inclinazione nel moto delle gocce. III) Il moto delle gocce dovuto unicamente all'azione del campo gravitazionale.
 
-In relazione alle affermazioni precedenti, si può dire che:
+Riguardo alle affermazioni sopra riportate, possiamo dire che:
 
 - **A.** Tutte le affermazioni sono corrette.
-- **B.** Solo II e III sono errate.
-- **C.** Solo II e III sono corretti.
-- **D.** Solo I è sbagliato.
-- **E.** Solo III è errato
+- **B.** Solo la II e la III sono errate.
+- **C.** Solo II e III sono corrette.
+- **D.** Solo I è errata.
+- **E.** Solo III è errata
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Droplet (object)|Droplet]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/10i9bLtqDXjgDAYiu7K_kyvwJ8SuHw5Za/view)
+**Risposta:** **E**
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question No 11
+Question 11
 
-Watching in your house the drops of rain fall
-In front of a window, a well-versed illustrator
-In the study of physics and recalling stroboscopic photographs, he sought to represent in the drawing next to him.
+While observing, at home, the raindrops falling in front of a window, an illustrator with a good knowledge of physics, recalling stroboscopic photographs, tried to represent the scene in the drawing alongside.
 
-I)
-The drops falling into uniform reticular motion.
-(ii) A side wind causing a slope in the
-movement of the droplets.
-(iii) The movement of droplets due solely to the action of the
-gravitational field.
+I) Drops falling in uniform rectilinear motion. II) A lateral wind causing an inclination in the motion of the drops. III) The motion of the drops due to the action of the gravitational field alone.
 
-In relation to the above statements, we can say that:
+With regard to the above statements, we can say that:
 
-- **A** All the statements are correct.
+- **A.** All statements are correct.
 - **B.** Only II and III are incorrect.
 - **C.** Only II and III are correct.
 - **D.** Only I is incorrect.
@@ -986,10 +900,11 @@ In relation to the above statements, we can say that:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Droplet (object)|Droplet]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/10i9bLtqDXjgDAYiu7K_kyvwJ8SuHw5Za/view)
+**Answer:** **E**
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2007 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/droplet"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2007 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/droplet,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1032,7 +947,7 @@ In relation to the illustration of the previous question, which of these graphs 
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="OBF 2007 — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/planet"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="OBF 2007 — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/planet,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1063,10 +978,7 @@ média de um objeto no equador pi = 3?
 
 Domanda 13
 
-Il pianeta Terra ruota attorno ad un asse
-immaginario in 24 ore. Sapendo che la Terra nel
-l'equatore è dell'ordine di $6,4\times10^3$ km, che è la velocità
-media di un oggetto all'equatore pi = 3?
+Il pianeta Terra ruota attorno a un asse immaginario in 24 ore. Sapendo che il raggio della Terra all'equatore è dell'ordine di $6,4\times10^3$ km, qual è la velocità media di un oggetto all'equatore, con pi = 3?
 
 - **A.** $1,3\times10^3$ km/h
 - **B.** $1,5\times10^3$ km/h
@@ -1079,15 +991,13 @@ media di un oggetto all'equatore pi = 3?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/10i9bLtqDXjgDAYiu7K_kyvwJ8SuHw5Za/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question No 13
+Question 13
 
-The planet Earth revolves around an axis
-imaginary in 24 hours. Knowing that the damn Earth is not
-The equator is of the order of $6,4\times10^3$ km, which is the speed
-average of an object at the equator pi = 3?
+Planet Earth rotates around an imaginary axis in 24 hours. Given that Earth's radius at the equator is on the order of $6,4\times10^3$ km, what is the average speed of an object at the equator, with pi = 3?
 
 - **A.** $1,3\times10^3$ km/h
 - **B.** $1,5\times10^3$ km/h
@@ -1100,10 +1010,11 @@ average of an object at the equator pi = 3?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/10i9bLtqDXjgDAYiu7K_kyvwJ8SuHw5Za/view)
+**Answer:** **C**
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="OBF 2007 — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/planet,object/star"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="OBF 2007 — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/planet,object/star,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1139,15 +1050,7 @@ translação é aproximadamente:
 
 Domanda 14
 
-Il pianeta Terra ruota intorno al Sole  sistema
-elicottero  realizzando un giro completo in 365 giorni
-e sei ore di movimento della Terra. Kepler
-ha osservato che le orbite dei pianeti intorno al Sole sono
-- Eliptici. Tuttavia, per il caso della Terra, andremo
-Considerare questo tipo di tragittoria orbitale un cerchio con
-La radius media di $1,50\times10^8$ km (in realtà è quasi un
-circolo). La velocità media della Terra in movimento
-la traduzione è approssimativamente:
+Il pianeta Terra gira attorno al Sole – sistema eliocentrico – compiendo una rivoluzione completa in 365 giorni e sei ore – movimento di traslazione della Terra. Keplero osservò che le orbite dei pianeti attorno al Sole sono ellittiche. Tuttavia, nel caso della Terra, considereremo questo tipo di traiettoria orbitale come un cerchio con raggio medio di $1,50\times10^8$ km (in realtà è quasi un cerchio). La velocità media della Terra nel movimento di traslazione è approssimativamente:
 
 - **A.** $4,0\times10^5$ km/h.
 - **B.** $2,0\times10^5$ km/h.
@@ -1160,20 +1063,13 @@ la traduzione è approssimativamente:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/10i9bLtqDXjgDAYiu7K_kyvwJ8SuHw5Za/view)
+**Risposta:** **E**
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question No 14
+Question 14
 
-Planet Earth revolves around the Sun  system
-heliocentric  completing a full orbit in 365 days
-and six hours of Earth's translational motion. Kepler
-He observed that the orbits of the planets around the sun are
-Elliptical. However, in the case of Earth, we will go
-Consider this type of orbital trajectory a circle with
-The average radius of $1,50\times10^8$ km (in fact it is almost one
-(circle). The average speed of the Earth in motion at
-translation is approximately:
+Planet Earth orbits the Sun—a heliocentric system—completing one full revolution in 365 days and six hours—Earth's orbital motion. Kepler observed that the orbits of the planets around the Sun are elliptical. However, in the case of Earth, we will consider this type of orbital path to be a circle with a mean radius of $1,50\times10^8$ km (in reality, it is almost a circle). The mean speed of Earth in its orbital motion is approximately:
 
 - **A.** $4,0\times10^5$ km/h.
 - **B.** $2,0\times10^5$ km/h.
@@ -1186,10 +1082,11 @@ translation is approximately:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/10i9bLtqDXjgDAYiu7K_kyvwJ8SuHw5Za/view)
+**Answer:** **E**
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="OBF 2007 — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/planet,object/star"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="OBF 2007 — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/planet,object/star,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1223,53 +1120,43 @@ estação do ano representa a ilustração da questão 13?
 
 Domanda 15
 
-Se in realtà l'orbita della Terra è un cerchio,
-Come detto nella prima domanda, la ragione dell'esistenza
-delle stagioni dell'anno, dei mesi più freddi e dei mesi più
-In alcune regioni della Terra, il caldo è dovuto alla
-inclinamento del suo asse immaginario rispetto al piano
-dell'orbita della Terra intorno al Sole. Si chiede se
-La stagione dell'anno rappresenta l'illustrazione della domanda 13?
+Se in realtà l'orbita della Terra fosse un cerchio, come è stato detto nella domanda precedente, il motivo dell'esistenza delle stagioni, dei mesi più freddi e dei mesi più caldi in alcune regioni della Terra va attribuito all'inclinazione del suo asse immaginario rispetto al piano dell'orbita della Terra attorno al Sole. Si chiede: quale stagione rappresenta l'illustrazione della domanda 13?
 
 - **A.** Primavera nell'emisfero sud
-- **B.** Estate nell'emisfero nord
-- **C.** Primavera nell'emisfero nord
+- **B.** Estate nell'emisfero settentrionale
+- **C.** Primavera nell'emisfero settentrionale
 - **D.** Inverno nell'emisfero sud
-- **E.** Estate nell'emisfero sud
+- **E.** Estate nell'emisfero australe
 
 **Topic:** [[Astrophysics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/10i9bLtqDXjgDAYiu7K_kyvwJ8SuHw5Za/view)
+**Risposta:** **E**
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question No 15
+Question 15
 
-If the Earth's orbit is actually a circle,
-As stated in the previous question, the reason for the existence of the
-The seasons, the coldest months and the coldest months
-The first is that the
-inclination of its imaginary axis with respect to the plane
-of the Earth's orbit around the Sun. The question is whether
-Does the season represent the illustration of question 13?
+If, in reality, Earth's orbit is a circle, as was stated in the previous question, then the reason for the existence of the seasons—for cooler months and warmer months in some regions of Earth—must be attributed to the inclination of its imaginary axis relative to the plane of Earth's orbit around the Sun. The question is: which season does the illustration in question 13 represent?
 
-- **A** Spring in the southern hemisphere
-- **B.** Summer in the northern hemisphere
-- **C.** Spring in the northern hemisphere
-- **D.** Winter in the southern hemisphere
-- **E** Summer in the southern hemisphere
+- **A.** Spring in the Southern Hemisphere
+- **B.** Summer in the Northern Hemisphere
+- **C.** Spring in the Northern Hemisphere
+- **D.** Winter in the Southern Hemisphere
+- **E.** Summer in the Southern Hemisphere
 
 **Topic:** [[Astrophysics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/10i9bLtqDXjgDAYiu7K_kyvwJ8SuHw5Za/view)
+**Answer:** **E**
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="OBF 2007 — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/projectile,object/planet"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="OBF 2007 — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/projectile,object/planet,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1324,41 +1211,18 @@ contrário.
 
 Domanda 16
 
-Le alternative alle domande 13 e 14 indicano che:
-la velocità degli oggetti terrestri, sia in movimento che in
-La traduzione e la rotazione sono molto alte. Questo fato
-ha portato ad un'indagine, dai sostenitori del sistema
-geocentrico  la Terra al centro dell'universo  che si
-La terra si muove, un proiettile di cannone
-gettata verso l'alto, come è rappresentato nell'illustrazione
-La situazione è molto difficile da capire.
-se la pallottola fa il movimento di ascesa e caduta,
-La terra sarebbe già camminata per chilometri e la pallottola non sarebbe caduta sul
-- Lo stesso posto.
-Questa argomentazione è stata contraddetta dalla Legge dell'Inerzia,
-nota anche come prima legge di Newton. Quindi quale delle seguenti alternative rappresenta l'enunciato di questa legge?
+Le opzioni delle domande 13 e 14 indicano che la velocità degli oggetti terrestri, sia nel movimento di traslazione sia in quello di rotazione, è molto elevata. Questo fatto ha indotto i sostenitori del sistema geocentrico – con la Terra al centro dell'Universo – a chiedersi se, qualora la Terra fosse in movimento, un proiettile di cannone sparato verso l'alto, come è rappresentato nell'illustrazione qui sotto, non tornerebbe nello stesso punto, poiché, mentre il proiettile compie il movimento di ascesa e discesa, la Terra avrebbe già percorso chilometri e il proiettile non cadrebbe nello stesso punto. Questa argomentazione è stata confutata dalla legge d'inerzia, nota anche come prima legge di Newton. Allora, quale delle opzioni qui sotto rappresenta l'enunciato di questa legge?
 
-a) I pianeti girano intorno al Sole descrivendo
-un'orbita elliptica.
-b) Ogni corpo tende a mantenere il suo stato di riposo
-o di movimento reticolo e uniforme, a meno che
-le forze esterne provocano variazioni nella sua
-velocità.
-c) L'accelerazione che un corpo acquista è la somma delle
-le forze che agiscono in esso, e ha la stessa direzione e
-la situazione di cui si tratta.
+a) I pianeti orbitano attorno al Sole descrivendo
+un'orbita ellittica.
+b) Ogni corpo tende a mantenere il proprio stato di quiete
+o di moto rettilineo uniforme, a meno che forze esterne non provochino una variazione della sua velocità.
+c) L'accelerazione che un corpo acquisisce è la somma delle
+forze che agiscono su di esso, e ha la stessa direzione e lo stesso verso di tale risultante.
 d) Due corpi, il Sole e la Terra, si attraggono con una
-forza proporzionale al prodotto di loro massa; e
-inverso
-proporzionale
-ao
-quadrato
-da
-distanza tra loro.
+Forza proporzionale al prodotto delle loro masse e inversamente proporzionale al quadrato della distanza tra esse.
 e) Quando un corpo esercita una forza su un altro,
-questo reagisce sul primo con una forza di
-la stessa intensità e direzione, ma di senso
-Al contrario.
+Este agisce sul primo con una forza di uguale intensità e direzione, ma di verso opposto.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -1368,43 +1232,20 @@ Al contrario.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question No 16
+Question 16
 
-The alternatives to questions 13 and 14 indicate that:
-the speed of objects on Earth, both in motion
-It's very high. This suit
-led to an investigation by system advocates
-geocentric  the Earth at the center of the Universe  that if the
-Earth was moving, a cannonball.
-thrown upwards, as shown in the illustration
-I would not go back to the same place, because while the
-If the bullet made the movement of rise and fall, the
-Earth would have walked miles and the bullet wouldn't have fallen on the ground.
-The same place.
-This argument was refuted by the Law of inertia,
-Also known as Newton's first law. So which of the alternatives below represents the statement of this law?
+The options for questions 13 and 14 indicate that the speed of the Earth, both in its orbital motion and in its rotation, is very high. This fact led the proponents of the geocentric system—in which the Earth is at the center of the Universe—to ask whether, if the Earth were in motion, a cannonball fired upward, as shown in the illustration below, would not return to the same spot, since while the cannonball was rising and falling, the Earth would already have moved several kilometers and the cannonball would not fall in the same place. This argument was refuted by the Law of Inertia, also known as Newton's First Law. So which of the options below represents the statement of this Law?
 
-(a) The planets orbit the Sun describing
-an elliptical orbit.
-(b) Every body tends to maintain its state of repose
-or of a straight linear uniform motion, unless
-External forces cause variation in your
-speed.
-(c) The acceleration acquired by a body is the sum of the
-the forces acting on it, and it has the same direction and
-the resulting sense.
-(d) Two bodies, the Sun and the Earth, attract each other with a
-force proportional to the product of their masses; and
-Inverted
-proportionate
-ao
-square
-da
-distance between them.
-(e) When one body exerts a force on another,
-This reacts on the first with a force of
-same intensity and direction, but of meaning
-The opposite.
+a) The planets orbit the Sun, tracing
+An elliptical orbit.
+b) Every body tends to maintain its state of rest
+or of uniform rectilinear motion, unless external forces cause a change in its velocity.
+c) The acceleration acquired by a body is the sum of the
+forces acting on it, and has the same direction and sense as that resultant.
+d) Two bodies, the Sun and the Earth, attract each other with a
+Force proportional to the product of their masses and inversely proportional to the square of the distance between them.
+e) When one body exerts a force on another,
+B acts on A with a force of the same magnitude and direction but opposite sense.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -1414,7 +1255,7 @@ The opposite.
 
 
 
-<span class="atom-split" id="q17" data-atom="q17" data-title="OBF 2007 — Quesito 17" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/rope-string,object/ball"></span>
+<span class="atom-split" id="q17" data-atom="q17" data-title="OBF 2007 — Quesito 17" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/rope-string,object/ball,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1429,7 +1270,7 @@ arrebenta. Qual das trajetórias fará o objeto?
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Ball (object)|Ball]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/10i9bLtqDXjgDAYiu7K_kyvwJ8SuHw5Za/view)
 
 
@@ -1444,26 +1285,24 @@ circolare uniformemente e a un certo punto la corda
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Ball (object)|Ball]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/10i9bLtqDXjgDAYiu7K_kyvwJ8SuHw5Za/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question No 17
+Question 17
 
-An object attached to a rope makes movement
-uniformly circulated and at a given moment the rope
-It's a big deal. Which trajectory will make the object?
+An object attached to a string undergoes uniform circular motion, and at a certain moment the string snaps. Which of the trajectories will the object follow?
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Ball (object)|Ball]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/10i9bLtqDXjgDAYiu7K_kyvwJ8SuHw5Za/view)
 
 
 
-<span class="atom-split" id="q18" data-atom="q18" data-title="OBF 2007 — Quesito 18" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/projectile"></span>
+<span class="atom-split" id="q18" data-atom="q18" data-title="OBF 2007 — Quesito 18" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/projectile,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1505,28 +1344,19 @@ $h = h_0 - \frac{1}{2} g t^2$.
 
 Domanda 18
 
-Supponiamo che i due granelli di dimensioni
-Le parti di un'acqua di cui si tratta sono molto diverse (foto sotto)
-Instantaneamente da un'altezza di 10 m. Per quanto riguarda questo
-L'esperimento può dire che:
+Supponiamo che i due chicchi di grandine, di dimensioni molto diverse (foto qui sotto), vengano lasciati cadere nello stesso istante da un'altezza di 10 m. Riguardo a questo esperimento, possiamo dire che:
 
-I)
-A causa della resistenza dell'aria l'oggetto più pesante
-- Si', si. - Si', si.
-II) Sottopreparando la resistenza all'aria dell'oggetto
-il più pesante colpisce sempre il suolo prima.
-Il problema è che, se si tratta di un'azione di
-il tempo di movimento di entrambi gli oggetti sarà:
+I) A causa della resistenza dell'aria, l'oggetto più pesante tocca sempre per primo il suolo. II) Trascurando la resistenza dell'aria, l'oggetto più pesante tocca sempre per primo il suolo. III) Trascurando la resistenza dell'aria, l'equazione oraria del moto di entrambi gli oggetti sarà:
 
 $h = h_0 - \frac{1}{2} g t^2$.
 
 Allora,
 
-- **A** II e III sono corretti.
-- B, tutte giuste.
-Solo II ha ragione.
-Solo III è vero.
-- MSK1/> II e III sono corretti.
+- **A.** II e III sono corrette.
+- **B.** Sono tutte corrette.
+- **C.** Só II ha ragione.
+- **D.** Só III ha ragione.
+- **E.** II e III sono corretti.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -1536,30 +1366,21 @@ Solo III è vero.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question No 18
+Question 18
 
-Let's say the two sized grains
-The two main types of the same are:
-instantly from a height of 10 m. In relation to this
-We can say that experiment:
+Let us suppose that the two hailstones, which are quite different in size (photos below), are released at the same instant from a height of 10 m. With regard to this experiment, we can say that:
 
-I)
-Due to air resistance the heaviest object
-It always hits the ground first.
-(ii) By disregarding the air resistance of the object
-The heaviest always hits the ground first.
-(iii) Despite the resistance of the air, the equation of
-The time of movement of both objects shall be:
+I) Due to air resistance, the heavier object always reaches the ground first. II) Ignoring air resistance, the heavier object always reaches the ground first. III) Ignoring air resistance, the time equation for the motion of both objects will be:
 
 $h = h_0 - \frac{1}{2} g t^2$.
 
-So, what?
+So,
 
-- MSK1 and III are correct.
-- They're all right.
-- Only II is right.
-Only III is right.
-- MSK1 and III are correct.
+- **A.** II and III are correct.
+- **B.** All of them are correct.
+- **C.** Only II is correct.
+- **D.** Only III is correct.
+- **E.** II and III are correct.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -1569,7 +1390,7 @@ Only III is right.
 
 
 
-<span class="atom-split" id="q19" data-atom="q19" data-title="OBF 2007 — Quesito 19" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/projectile"></span>
+<span class="atom-split" id="q19" data-atom="q19" data-title="OBF 2007 — Quesito 19" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/projectile,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1602,12 +1423,7 @@ levará o objeto para atingir o pára-brisa?
 
 Domanda 19
 
-Supponiamo che questi giganti granelli (o
-Le serrane, come sono chiamate in alcuni luoghi del
-Il Brasile) sono caduti in caduta libera fino al paracadute del
-auto, raggiungendolo a 20,0 m/s.
-Se la velocità iniziale è di 5,0 m/s, quanto tempo
-- lo porterà all'obbiettivo per raggiungere il paracadute?
+Supponiamo che questi chicchi di grandine giganti (o serrani, come vengono chiamati in alcune zone del Brasile) siano caduti in caduta libera fino al parabrezza dell'automobile, colpendolo con una velocità di 20,0 m/s. Se la velocità iniziale è di 5,0 m/s, quanto tempo impiegherà l'oggetto per raggiungere il parabrezza?
 
 - **A.** 1,5 s.
 - **B.** 2,0 s.
@@ -1620,17 +1436,13 @@ Se la velocità iniziale è di 5,0 m/s, quanto tempo
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/10i9bLtqDXjgDAYiu7K_kyvwJ8SuHw5Za/view)
+**Risposta:** **A**
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question No 19
+Question 19
 
-Let's say these giant crabs (or
-Serranos, as they are called in some places in the
-Brazil) fell into free fall until the windshield of the
-car, hitting it at a speed of 20,0 m/s.
-If the starting speed is 5,0 m/s, how long
-will it take the object to hit the windshield?
+Let's suppose that these giant hailstones (or serranos, as they are called in some parts of Brazil) fell in free fall onto the car's windshield, striking it at a speed of 20.0 m/s. If the initial speed is 5.0 m/s, how long will it take the object to reach the windshield?
 
 - **A.** 1,5 s.
 - **B.** 2,0 s.
@@ -1643,10 +1455,11 @@ will it take the object to hit the windshield?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/10i9bLtqDXjgDAYiu7K_kyvwJ8SuHw5Za/view)
+**Answer:** **A**
 
 
 
-<span class="atom-split" id="q20" data-atom="q20" data-title="OBF 2007 — Quesito 20" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/projectile"></span>
+<span class="atom-split" id="q20" data-atom="q20" data-title="OBF 2007 — Quesito 20" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/projectile,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1760,26 +1573,20 @@ e
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quesito 20
+Domanda 20
 
-Supponiamo che una delle grandinate giganti sia stata lanciata verso l'alto, compiendo il movimento osservato nella figura a fianco.
-Riguardo al movimento di questa grandine nell'aria possiamo dire che:
+Supponiamo che uno dei chicchi di grandine giganti sia stato lanciato verso l'alto, compiendo il moto mostrato nella figura accanto. Riguardo al moto di questo chicco di grandine nell'aria, possiamo dire che:
 
-I)
-È stata lanciata verso l'alto con velocità e accelerazione iniziali aventi lo stesso verso del movimento della grandine.
-II) Nel punto più alto la velocità della grandine è zero mentre l'accelerazione è minima.
-III) Dopo il punto più alto, la grandine scende con accelerazione costante e aumento della velocità.
+I) È stato lanciato verso l'alto con velocità e accelerazione iniziali aventi la stessa direzione del moto del chicco di grandine. II) Nel punto più alto, la velocità del chicco di grandine è nulla, mentre l'accelerazione è minima. III) Dopo il punto più alto, il chicco di grandine scende con accelerazione costante e con aumento della velocità.
 
 Allora,
 
 - **A.** I e III sono corrette.
-- **B.** Tutte sono corrette.
-- **C.** Solo III è corretta.
-- **D.** Solo I è corretta.
-- **E.** I e II sono corrette.
-FOGLIO DELLE RISPOSTE DELL'
-8ª (9ª ) Serie
-Compilare usando la stampatello
+- **B.** Sono tutte corrette.
+- **C.** Solo III è certa.
+- **D.** Solo io ne sono certa.
+- **E.** I e II sono corretti.
+FOGLIO DELLE RISPOSTE DELLA 8ª (9ª) SERIE Compilare usando caratteri stampatelli
 
 Nome: ________________________________________
 
@@ -1791,8 +1598,7 @@ Comune_____________________________Stato____
 
 Firma______________________________________
 
-a b c d e
-01
+a b c d e 01
 
 02
 
@@ -1832,34 +1638,35 @@ a b c d e
 
 20
 
-1ª Fase
+1a Fase
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Projectile (object)|Projectile]]
+**Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/10i9bLtqDXjgDAYiu7K_kyvwJ8SuHw5Za/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
 Question 20
 
-Suppose that one of the giant hailstones was thrown upward, performing the motion observed in the figure beside it.
-Regarding the motion of this hailstone in the air, we can say that:
+Suppose one of the giant hailstones was thrown upward, following the motion shown in the figure beside it. Regarding the motion of this hailstone in the air, we can say that:
 
-I)
-It was thrown upward with initial velocity and acceleration in the same direction as the hailstone's motion.
-II) At the highest point the hailstone's velocity is zero while the acceleration is minimum.
-III) After the highest point, the hailstone descends with constant acceleration and increasing velocity.
+I) It was launched upward with initial velocity and acceleration in the same direction as the hail's motion. II) At the highest point, the hail's velocity is zero while its acceleration is minimal. III) After the highest point, the hail descends with constant acceleration and increasing velocity.
 
-Then,
+So,
 
 - **A.** I and III are correct.
-- **B.** All are correct.
+- **B.** All of them are correct.
 - **C.** Only III is correct.
-- **D.** Only I is correct.
+- **D.** Only I am right.
 - **E.** I and II are correct.
-ANSWER SHEET FOR THE
-8TH (9TH) Grade
-Fill in using block letters
+ANSWER SHEET FOR 8TH (9TH) GRADE Fill in using block letters
 
 Name: ________________________________________
 
-Grade: ___ E-mail________________________________
+Series: ___ Email________________________________
 
 School:________________________________________
 
@@ -1867,8 +1674,7 @@ Municipality_____________________________State____
 
 Signature______________________________________
 
-a b c d e
-01
+a b c d e 01
 
 02
 
@@ -1908,4 +1714,11 @@ a b c d e
 
 20
 
-1st Phase
+1a Phase
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Projectile (object)|Projectile]]
+**Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/10i9bLtqDXjgDAYiu7K_kyvwJ8SuHw5Za/view)
+**Answer:** **C**

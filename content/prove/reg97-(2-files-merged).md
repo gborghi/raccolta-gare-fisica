@@ -49,27 +49,32 @@ Gara Regionale del 22 febbraio 1997 — Parte Prima (10 quesiti, 4 punti ciascun
 
 Regional Competition of 22 February 1997 — Part One (10 questions, 4 points each).
 
-**Question 1.** A heavy object is tied to an inextensible string of length $\ell = 2\text{ m}$ fixed to a support. The string is stretched horizontally and the object is let fall. If the maximum tension it can withstand is $210\text{ N}$, what can the maximum mass of the object be without the string breaking? ($g = 10\text{ m s}^{-2}$)
+**Question 1.** A heavy object is attached to an inextensible string of length $\ell = 2\text{ m}$ fixed to a support. The string is stretched horizontally, and the object is released to fall. If the maximum tolerable tension is $210\text{ N}$, what can be the maximum mass of the object without the string breaking? ($g = 10\text{ m s}^{-2}$)
 
-**Question 2.** An ideal heat engine operates between $T_c > T_f$. One wants to increase $\Delta T$ the temperature difference, either by increasing $T_c$ (with $T_f$ constant) or by decreasing $T_f$ (with $T_c$ constant). Is the increase in efficiency the same in the two cases? Justify.
+**Question 2.** An ideal heat engine operates between $T_c > T_f$. It is desired to increase $\Delta T$ the temperature difference, either by increasing $T_c$ (with $T_f$ constant) or by decreasing $T_f$ (with $T_c$ constant). Is the increase in efficiency the same in both cases? Justify.
 
-**Question 3.** A particle with charge $q = 2\text{ pC}$ splits into two parts. Determine (magnitude, direction, sense) the electrostatic forces on each part, when they are at distance $1\text{ mm}$ in vacuum, if on one it is $q_1 = +3\text{ pC}$.
+**Question 3.** A particle with charge $q = 2\text{ pC}$ splits into two parts. Determine (magnitude, direction, sense) the electrostatic forces on each part when they are at a distance $1\text{ mm}$ in a vacuum, if the force on one of them is $q_1 = +3\text{ pC}$.
 
-**Question 4.** Sound waves of constant frequency are reflected by a flat perpendicular screen. Moving the screen away, a maximum is observed at $22{,}5\text{ cm}$ from the microphone and, after another ten maxima, a maximum at $36{,}5\text{ cm}$. Determine the wavelength.
+**Question 4.** Sound waves of constant frequency are reflected by a plane perpendicular screen. As the screen is moved farther away, a maximum is observed at $22{,}5\text{ cm}$ from the microphone, and, after ten more maxima, a maximum at $36{,}5\text{ cm}$. Determine the wavelength.
 
-**Question 5.** A ray strikes with angle $75°$ at the center of a face of a cubic glass prism ($n = 1{,}5$). Determine from which face and with what angle the ray emerges.
+**Question 5.** A ray strikes the center of one face of a cubic glass prism ($n = 1{,}5$) at an angle $75°$. Determine from which face the ray emerges and at what angle.
 
-**Problem 6.** A uniform rod $LM$ of mass $1{,}0\text{ kg}$ and length $40\text{ cm}$ is hinged at $L$ and can rotate in a vertical plane; at the other end it is held by a spring fixed at $X$. At equilibrium the rod makes an angle $30°$ with the horizontal and $90°$ with the axis of the spring. Calculate the extension of the spring ($k = 250\text{ N m}^{-1}$).
+**Question 6.** A homogeneous rod $LM$ with mass $1{,}0\text{ kg}$ and length $40\text{ cm}$ is hinged at $L$ and can rotate in a vertical plane; at its other end, it is supported by a spring attached at $X$. In equilibrium, the rod makes an angle $30°$ with the horizontal and an angle $90°$ with the spring's axis. Calculate the elongation of the spring ($k = 250\text{ N m}^{-1}$).
 
-**Problem 7.** Three resistors $R_1 > R_2 > R_3$ must be connected (one in series with the parallel combination of the other two) to obtain the maximum equivalent resistance. Show how to insert them and explain why.
+**Question 7.** Three resistors $R_1 > R_2 > R_3$ must be connected (one in series with the parallel combination of the other two) to obtain the maximum equivalent resistance. Show how to connect them and explain why.
 
-**Problem 8.** A concave mirror produces a real image magnified 4 times if the object is at $12{,}5\text{ cm}$ from the optical center. At what other position does the object give an image with the same magnification?
+**Question 8.** A concave mirror produces a real image magnified 4 times if the object is at $12{,}5\text{ cm}$ from the optical center. At what other position does the object produce an image with the same magnification?
 
-**Problem 9.** In dry air there is a discharge if the field exceeds the dielectric strength $E_0 = 20\text{ kV cm}^{-1}$. What is the maximum charge on a sphere of radius $r = 100\text{ m}$? ($\varepsilon_r = 1{,}00$)
+**Question 9.** In dry air, a discharge occurs if the field exceeds the dielectric strength $E_0 = 20\text{ kV cm}^{-1}$. What is the maximum charge on a sphere of radius $r = 100\text{ m}$? ($\varepsilon_r = 1{,}00$)
 
-**Problem 10.** An object falls from a height $h$ and, simultaneously, another is launched from the ground upward along the same vertical with speed $v_0$. What is the condition for them to collide before the second returns to the ground?
+**Question 10.** An object falls from a height of $h$, and at the same time another object is launched upward from the ground along the same vertical line with a speed of $v_0$. What is the condition for the two objects to collide before the second one returns to the ground?
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1dwyXxNr8PIWnz9BVSex7UshTxyflJnep/view)
+**Topic:** [[Newtonian Mechanics]], [[Thermodynamics]], [[Electrostatics]], [[Oscillations & Waves]], [[Geometric Optics]], [[Circuits]], [[Rigid Body Statics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]], [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Coulomb's Law (metodo)|Coulomb's Law]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Heat Engine (object)|Heat Engine]], [[Prism (object)|Prism]], [[Rod (object)|Rod]], [[Spring (object)|Spring]], [[Mirror (object)|Mirror]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1dwyXxNr8PIWnz9BVSex7UshTxyflJnep/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1dwyXxNr8PIWnz9BVSex7UshTxyflJnep/view)
 
 
 
@@ -93,28 +98,28 @@ Due palline di ugual raggio e di masse $m_1 = 5{,}0\text{ g}$ e $m_2 = 20\text{ 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Ball (object)|Ball]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Ball (object)|Ball]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1dwyXxNr8PIWnz9BVSex7UshTxyflJnep/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1dwyXxNr8PIWnz9BVSex7UshTxyflJnep/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-Two balls of equal radius and mass $m_1 = 5{,}0\text{ g}$ and $m_2 = 20\text{ g}$ are connected by an unstretched wire of negligible mass. The system falls vertically into the air with $m_2$ lower. After a certain distance, it is taken with a $f = 100\text{ mm}$ focal camera set to $\ell = 15\text{ m}$ from the fall plane. A disc with eight holes rotates in front of the lens at $\omega = 3{,}0\text{ giri s}^{-1}$ speed, producing distant images of $d = 3{,}0\text{ mm}$ on the film.
+Two small balls of equal radius and masses $m_1 = 5{,}0\text{ g}$ and $m_2 = 20\text{ g}$ are connected by an inextensible, negligible-mass string. The system falls vertically through the air with $m_2$ lower down. After traveling a certain distance, it is photographed with a camera having a focal length of $f = 100\text{ mm}$ and positioned at $\ell = 15\text{ m}$ from the plane of fall. In front of the lens, a disc with eight holes rotates at a speed of $\omega = 3{,}0\text{ giri s}^{-1}$, producing images spaced by $d = 3{,}0\text{ mm}$ on the film.
 
 <!--fig:start-->
 ![[_attachments/reg97 (2 files merged)/reg97 (2 files merged)_p6_f1.png]]
-*Optical scheme: the positions $A$ and $B$ of the falling system (distance plane $\ell$) are projected through the lens in the images $C$ and $D$ onto the film (focal distance $f$), separated from $d$.*
+*Optical scheme: the positions $A$ and $B$ of the falling system (plane at distance $\ell$) are projected through the objective into the images $C$ and $D$ on the film (at focal distance $f$), which are separated by $d$.
 <!--fig:end-->
 
-1. Determine the rate of system failure.
-2. Assuming the air resistance is proportional to the square of the velocity, determine the wire voltage and the coefficient of proportionality.
-3. Determinare la massima velocità che avrebbe raggiunto $m_2$ cadendo da sola.
+1. Determine the falling speed of the system.
+2. Assuming that air resistance is proportional to the square of the velocity, determine the tension in the string and the proportionality constant.
+3. Determine the maximum speed that $m_2$ would have attained if it had fallen on its own.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Ball (object)|Ball]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Ball (object)|Ball]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1dwyXxNr8PIWnz9BVSex7UshTxyflJnep/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1dwyXxNr8PIWnz9BVSex7UshTxyflJnep/view)
 

@@ -9,7 +9,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2017 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/star,object/galvanometer,object/mirror,object/coil,object/wire"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2017 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/star,object/galvanometer,object/mirror,object/coil,object/wire,topic/gravitation,topic/thermodynamics,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -94,75 +94,75 @@ Sin variar el peso total de la bobina ni las características del hilo, se defin
 
 <div class="qlang-split" data-lang="it"></div>
 
-**P3. Lord Kelvin, un surtido de física**
+**P3. Lord Kelvin, una selezione di fisica**
 
-William Thomson, Lord Kelvin (18241907), fu un fisico e inventore britannico che contribuì decisamente alla modernizzazione della fisica nel XIX secolo. Si è dimostrato il più importante nel campo della termodinamica, dove ha aiutato a capire la conservazione dell'energia e l'equivalenza tra calore e lavoro, ha stabilito la scala assoluta di temperatura (scala Kelvin), calcolato il zero assoluto, e ha formulato la seconda legge della termodinamica. Ha anche superato l'elettromagnetismo, fondando la termoelettricità e realizzando progetti e invenzioni che hanno permesso di sviluppare la telegrafia.
+William Thomson, Lord Kelvin (1824–1907), fu un fisico e inventore britannico che contribuì in modo decisivo a modernizzare la fisica nel XIX secolo. Si distinse nel campo della termodinamica, dove aiutò a comprendere la conservazione dell'energia e l'equivalenza tra calore e lavoro, stabilì la scala assoluta di temperatura (scala Kelvin), calcolò lo zero assoluto e formulò la seconda legge della termodinamica. Si distinse inoltre nell'elettromagnetismo, fondando la termoelettricità e realizzando progetti e invenzioni che permisero di sviluppare la telegrafia.
 
 ---
 
-### Luce, età e temperatura del Sole
+### Luminosità, età e temperatura del Sole
 
-Una grande sfida scientifica del XIX secolo fu spiegare il brillo delle stelle e stimare la loro età. Kelvin studiò la luminosità e l'età del Sole. In astronomia, la luminosità è chiamata  la potenza emessa in tutte le direzioni da un corpo celeste.
+Una grande sfida scientifica del XIX secolo fu spiegare il bagliore delle stelle e stimarne l'età. Kelvin studiò la luminosità e l'età del Sole. In astronomia, si definisce *luminosità* la potenza emessa in tutte le direzioni da un corpo celeste.
 
-Data per il Sole: luminosità $L_\odot = 3{,}85 \times 10^{26}\,\text{W}$, radio $R_\odot = 6{,}96 \times 10^{8}\,\text{m}$, massa $M_\odot = 1{,}99 \times 10^{30}\,\text{kg}$, $G = 6{,}67 \times 10^{-11}\,\text{N\,m}^2/\text{kg}^2$.
+Dati per il Sole: luminosità $L_\odot = 3{,}85 \times 10^{26}\,\text{W}$, raggio $R_\odot = 6{,}96 \times 10^{8}\,\text{m}$, massa $M_\odot = 1{,}99 \times 10^{30}\,\text{kg}$, $G = 6{,}67 \times 10^{-11}\,\text{N\,m}^2/\text{kg}^2$.
 
-Per spiegare la luminosità solare, Kelvin ha considerato prima l'ipotesi del bombardamento dei meteoriti: l'energia emessa dal Sole proviene dall'energia cinetica di una pioggia di meteoriti che impatterebbero contro di lui a una velocità uguale alla velocità di scarico del Sole.
+Per spiegare la luminosità solare, Kelvin considerò inizialmente l'ipotesi del "bombardamento di meteoriti": l'energia emessa dal Sole deriverebbe dall'energia cinetica di una pioggia di meteoriti che lo colpirebbero a una velocità pari alla velocità di fuga del Sole.
 
-**(a)** Ottieni un'espressione (a seconda di $L_\odot$, $R_\odot$, $M_\odot$ e $G$) per la massa dei meteoriti che dovrebbero raggiungere il Sole per unità di tempo per mantenere la loro luminosità. Calcola la massa totale in un anno.
+**(a)** Ottenga un'espressione (in funzione di $L_\odot$, $R_\odot$, $M_\odot$ e $G$) per la massa di meteoriti che dovrebbe giungere al Sole per unità di tempo al fine di mantenere la sua luminosità. Calcoli la massa totale in 1 anno.
 
-Dopo aver scartato l'ipotesi precedente, Kelvin ha sviluppato insieme a Hermann von Helmholtz la teoria conosciuta come contraczione di Kelvin-Helmholtz, secondo la quale la fonte di energia delle stelle è la loro *autoenergia gravitazionale* (l'energia dei campi gravitazionali generati dalle masse stesse che compongono il corpo).
+Dopo aver scartato l'ipotesi precedente, Kelvin sviluppò insieme a Hermann von Helmholtz la teoria nota come "contrazione di Kelvin-Helmholtz", secondo la quale la fonte di energia delle stelle è la loro *autoenergia gravitazionale* (l'energia dei campi gravitazionali generati dalle masse stesse che compongono il corpo).
 
-**(b)** Dimostra che l'autoenergia gravitazionale di una sfera omogenea di massa $M$ e di radio $R$ è
+**(b)** Dimostri che l'autoenergia gravitazionale di una sfera omogenea di massa $M$ e raggio $R$ è
 
 $$U = -\frac{3GM^2}{5R}.$$
 
-Calcola il valore dell'autoenergia gravitazionale del Sole, $U_\odot$.
+Calcoli il valore dell'autoenergia gravitazionale del Sole, $U_\odot$.
 
-*(Aiuto: prendere una casca sferica di radio $r$ e spessore $dr$, calcolare l'energia potenziale $dU$ di tale casca nel campo gravitazionale della massa sferica interna, e integrare da $r=0$ a $r=R$.)*
+*(Aiuto: si prenda una guscio sferico di raggio $r$ e spessore $dr$, si calcoli l'energia potenziale $dU$ di tale guscio nel campo gravitazionale della massa sferica interna, e si integri da $r=0$ a $r=R$.)*
 
-Secondo il meccanismo di Kelvin-Helmholtz, il Sole si contrae fino al suo stato attuale partendo da una nube iniziale con le sue parti infinitamente separate e a riposo. In una contrazione gravitazionale, metà dell'autoenergia potenziale persa viene trasformata in radiazioni e l'altra metà in calore.
+Secondo il meccanismo di Kelvin-Helmholtz, il Sole si è contratto fino al suo stato attuale partendo da una nube iniziale le cui parti erano infinitamente distanti e in quiete. In una contrazione gravitazionale, metà dell'energia potenziale gravitazionale persa si trasforma in radiazione e l'altra metà in calore.
 
-**(c)** Calcule, a partir de $U_\odot$ y $L_\odot$, la edad del Sol que estimó Kelvin. Esprimete il risultato in milioni di anni.
+**(c)** Calcoli, a partire da $U_\odot$ e $L_\odot$, l'età del Sole stimata da Kelvin. Esprima il risultato in milioni di anni.
 
-**(d)** Calcule la temperatura $T_\odot$ del Sol que estimó Kelvin, sabiendo que tomó para el calor específico del Sol un valor igual a 10 veces el del agua. Data: $c_\text{agua} = 4{,}187\,\text{J/(g\,K)}$.
+**(d)** Calcola la temperatura $T_\odot$ del Sole stimata da Kelvin, sapendo che egli assunse per il calore specifico del Sole un valore pari a 10 volte quello dell'acqua. Dato: $c_\text{agua} = 4{,}187\,\text{J/(g\,K)}$.
 
 ---
 
 ### Termoelettricità: effetti Joule e Thomson
 
-Kelvin ha gettato le basi dell'elettricità termica. Descubrió además el **efecto Thomson**: si circula una corriente eléctrica por un conductor homogéneo cuyos extremos se mantienen a temperaturas distintas, se produce absorción o liberación de calor a lo largo del conductor, que se suma a la liberación de calor por efecto Joule.
+Kelvin pose le basi della termoelettricità. Scoprì inoltre l'**effetto Thomson**: se una corrente elettrica circola in un conduttore omogeneo i cui estremi sono mantenuti a temperature diverse, si verifica un assorbimento o una liberazione di calore lungo il conduttore, che si somma alla liberazione di calore per effetto Joule.
 
-Per un cavo omogeneo e cilindrico di lunghezza $L$ e sezione $A$ (conduttività termica scarsa), la potenza calorifica per unità di volume $\mathcal{V}$ è
+Per un cavo omogeneo e cilindrico di lunghezza $L$ e sezione $A$ (conducibilità termica trascurabile), la potenza termica per unità di volume $\mathcal{V}$ è
 
 $$\frac{P}{\mathcal{V}} = \underbrace{\rho J^2}_{\text{Joule}} - \underbrace{\sigma J \frac{\Delta T}{L}}_{\text{Thomson}} \quad (1)$$
 
-dove $\rho$ è la resistività del materiale, $J$ è la densità di corrente, $\Delta T$ è la differenza di temperatura tra le estremità, e $\sigma$ è il coefficiente di Thomson. $J$ e $\Delta T$ hanno lo stesso segno se il corrente circola dall'estremo freddo al caldo.
+dove $\rho$ è la resistività del materiale, $J$ è la densità di corrente, $\Delta T$ è la differenza di temperatura tra le estremità, e $\sigma$ è il coefficiente di Thomson. $J$ e $\Delta T$ hanno lo stesso segno se la corrente scorre dall'estremità fredda a quella calda.
 
-**(e)** Determina (in funzione di $\sigma$ e $\Delta T$) la differenza di potenziale $\Delta V$ da applicare al cavo per non emette o assorbe calore.
+**(e)** Determina (in funzione di $\sigma$ e $\Delta T$) la differenza di potenziale $\Delta V$ che deve essere applicata al cavo affinché non emetta né assorba calore.
 
-Dati numerici: cavo cilindrico di $L = 3\,\text{cm}$ di lunghezza e $r = 5\,\text{mm}$ di radio; estremità $T_1 = 273\,\text{K}$ e $T_2 = 300\,\text{K}$; corrente $I = 2\,\text{A}$ da estremità calda a fredda; materiale semiconduttore di ossido di zinco con resistività $\rho = 5 \times 10^{-5}\,\Omega\,\text{m}$ e coefficiente Thomson $\sigma = 1{,}50 \times 10^{-4}\,\text{V/K}$.
+Dati numerici: cavo cilindrico di lunghezza $L = 3\,\text{cm}$ e raggio $r = 5\,\text{mm}$; estremità a $T_1 = 273\,\text{K}$ e $T_2 = 300\,\text{K}$; corrente $I = 2\,\text{A}$ dall'estremità calda a quella fredda; materiale semiconduttore a base di ossido di zinco con resistività $\rho = 5 \times 10^{-5}\,\Omega\,\text{m}$ e coefficiente di Thomson $\sigma = 1{,}50 \times 10^{-4}\,\text{V/K}$.
 
-**(f)** Calcola il calore rilasciato nel cavo in 10 minuti per effetto Joule, per effetto Thomson e calore totale.
+**(f)** Calcoli il calore liberato nel cavo in 10 minuti per effetto Joule, per effetto Thomson e il calore totale.
 
 ---
 
-# # # Un galvanometro per il telegrafo
+### Un galvanometro per il telegrafo
 
-Kelvin inventò il galvanometro dello specchio, un rilevatore di corrente di alta sensibilità grazie al quale fu possibile iniziare a funzionare, nel 1866, il primo cavo telegrafico transatlantico tra New York e Londra.
+Kelvin inventò il galvanometro a specchio, un rilevatore di corrente ad alta sensibilità grazie al quale, nel 1866, poté entrare in funzione il primo cavo telegrafico transatlantico tra New York e Londra.
 
-Si considera una spira quadrata laterale $L$ attraverso la quale si circola un corrente $I$, all'interno di un campo magnetico uniforme $\vec{B}$. La spira può girare rispetto ad un asse verticale che passa attraverso il suo centro. Il piano della spira è girato un angolo $\alpha$ rispetto alla direzione del campo magnetico.
+Si consideri una spira quadrata di lato $L$ attraversata da una corrente $I$, all'interno di un campo magnetico uniforme $\vec{B}$. La spira può ruotare rispetto a un asse verticale che passa per il suo centro. Il piano della spira è ruotato di un angolo $\alpha$ rispetto alla direzione del campo magnetico.
 
-**(g)** Determina il momento risultante delle forze che agiscono sul spirale (in funzione di $L$, $I$, $B$ e $\alpha$). Raccontate che se il campo magnetico è radiale (come nella figura 3b), il momento non dipende dall'angolo.
+**(g)** Determina il momento risultante delle forze che agiscono sulla spira (in funzione di $L$, $I$, $B$ e $\alpha$). Giustifica il fatto che, se il campo magnetico è radiale (come nella figura 3b), il momento non dipende dall'angolo.
 
-El galvanómetro de Kelvin consta de una bobina de $N$ espiras cuadradas de lado $L$ suspendida de un hilo de constante de torsión $k$, al que va adosado un espejo. La bobina è situata in una zona di campo magnetico radial $B$. Passando la corrente, la bobina rimane in equilibrio per un certo angolo $\phi$ in cui il momento magnetico equivale al momento torsionale del filo.
+Il galvanometro di Kelvin è costituito da una bobina di $N$ spire quadrate di lato $L$, sospesa a un filo avente costante di torsione $k$, al quale è fissato uno specchio. La bobina si trova in una regione di campo magnetico radiale $B$. Quando passa la corrente, la bobina raggiunge l'equilibrio per un certo angolo $\phi$ in cui il momento magnetico uguaglia il momento torcente del filo.
 
 **(h)** Determina (in funzione di $N$, $L$, $B$, $k$ e $\phi$) l'intensità $I$ che passa attraverso il galvanometro.
 
-**(i)** Per un'intensità $I$, la bobina ha rotato un angolo $\phi$ rispetto alla posizione di corrente zero e il punto di impatto della luce riflessa nello specchio si sposta a una distanza $a$ su una scala circolare di radio $D$. Determina $a$ in funzione di $\phi$ e $D$. Possiamo gradire la scala in modo lineare per misurare l'intensità?
+**(i)** Per un'intensità $I$, la bobina ha ruotato di un angolo $\phi$ rispetto alla posizione di corrente nulla, e il punto di impatto della luce riflessa sullo specchio si sposta di una distanza $a$ su una scala circolare di raggio $D$. Determinate $a$ in funzione di $\phi$ e $D$. Possiamo graduare la scala in modo lineare per misurare l'intensità?
 
-Senza variare il peso totale della bobina o le caratteristiche del filo, la sensibilità del galvanometro è definita come il coefficiente $\phi/I$.
+Senza modificare il peso totale della bobina né le caratteristiche del filo, si definisce la sensibilità del galvanometro come il quoziente $\phi/I$.
 
-**(j)** Raziona se costruire l'istrumento con una spira minore (e quindi con una dimensione delle spira un po' maggiore) o con una spira maggiore.
+**(j)** In tal caso, lo strumento sarebbe costruito con un avvolgimento in meno (e quindi con dimensioni degli avvolgimenti leggermente maggiori) oppure con un avvolgimento in più.
 
 **Topic:** [[Gravitation]], [[Thermodynamics]], [[Magnetism]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]]
@@ -172,75 +172,75 @@ Senza variare il peso totale della bobina o le caratteristiche del filo, la sens
 
 <div class="qlang-split" data-lang="en"></div>
 
-**P3. Lord Kelvin, un surtido de física**
+**P3. Lord Kelvin, a Assortment of Physics**
 
-William Thomson, Lord Kelvin (18241907), was a British physicist and inventor who contributed decisively to the modernisation of physics in the 19th century. He excelled in the field of thermodynamics, where he helped understand energy conservation and the equivalence between heat and work, established the absolute temperature scale (Kelvin scale), calculated absolute zero, and formulated the second law of thermodynamics. He also excelled in electromagnetism, founding thermoelectricity and making designs and inventions that allowed telegraphy to develop.
+William Thomson, Lord Kelvin (1824–1907), was a British physicist and inventor who made a decisive contribution to modernizing physics in the 19th century. He excelled in the field of thermodynamics, where he helped to elucidate the conservation of energy and the equivalence between heat and work, established the absolute temperature scale (the Kelvin scale), calculated absolute zero, and formulated the second law of thermodynamics. He also stood out in electromagnetism by founding thermoelectricity and by creating designs and inventions that made the development of telegraphy possible.
 
 ---
 
-### The sun's brightness, age and temperature
+### Luminosity, Age, and Temperature of the Sun
 
-A major scientific challenge of the 19th century was explaining the brightness of stars and estimating their age. Kelvin studied the brightness and age of the sun. En astronomía, se llama *luminosidad* a la potencia emitida en todas direcciones por un cuerpo celeste.
+A major scientific challenge of the 19th century was to explain the brightness of stars and estimate their age. Kelvin studied the luminosity and age of the Sun. In astronomy, *luminosity* refers to the power emitted in all directions by a celestial body.
 
-The data for the Sun: luminosity $L_\odot = 3{,}85 \times 10^{26}\,\text{W}$, radius $R_\odot = 6{,}96 \times 10^{8}\,\text{m}$, mass $M_\odot = 1{,}99 \times 10^{30}\,\text{kg}$, $G = 6{,}67 \times 10^{-11}\,\text{N\,m}^2/\text{kg}^2$.
+Data for the Sun: luminosity $L_\odot = 3{,}85 \times 10^{26}\,\text{W}$, radius $R_\odot = 6{,}96 \times 10^{8}\,\text{m}$, mass $M_\odot = 1{,}99 \times 10^{30}\,\text{kg}$, $G = 6{,}67 \times 10^{-11}\,\text{N\,m}^2/\text{kg}^2$.
 
-To explain solar luminosity, Kelvin first considered the hypothesis of  meteoritic bombardment: the energy the Sun emits comes from the kinetic energy of a meteor shower that would impact against it at a speed equal to the Sun's escape velocity.
+To explain solar luminosity, Kelvin first considered the "meteorite bombardment" hypothesis: the energy emitted by the Sun derives from the kinetic energy of a shower of meteorites that would strike the Sun at a speed equal to the Sun's escape velocity.
 
-**(a)** Obtain an expression (based on $L_\odot$, $R_\odot$, $M_\odot$ and $G$) for the mass of meteorites that should reach the Sun per unit time to maintain their brightness. Calculate the total mass in 1 year.
+**(a)** Obtain an expression (in terms of $L_\odot$, $R_\odot$, $M_\odot$, and $G$) for the mass of meteorites that should reach the Sun per unit time in order to maintain its luminosity. Calculate the total mass over 1 year.
 
-Tras descartar la hipótesis anterior, Kelvin desarrolló junto a Hermann von Helmholtz la teoría conocida como “contracción de Kelvin-Helmholtz”, según la cual la fuente de energía de las estrellas es su *autoenergía gravitatoria* (la energía de los campos gravitatorios generados por las propias masas que componen el cuerpo).
+After ruling out the previous hypothesis, Kelvin, together with Hermann von Helmholtz, developed the theory known as the "Kelvin-Helmholtz contraction" theory, according to which the source of energy in stars is their *gravitational self-energy* (the energy of the gravitational fields generated by the masses themselves that make up the body).
 
-**(b)** Demonstrates that the gravitational self-energy of a homogeneous sphere of mass $M$ and radius $R$ is
+**(b)** Prove that the gravitational self-energy of a homogeneous sphere with mass $M$ and radius $R$ is
 
 $$U = -\frac{3GM^2}{5R}.$$
 
-Calculate the value of the gravitational self-energy of the Sun, $U_\odot$.
+Calculate the value of the Sun's gravitational self-energy, $U_\odot$.
 
-*(Help: take a radial spherical shell $r$ and thickness $dr$, calculate the potential energy $dU$ of that shell in the gravitational field of the inner spherical mass, and integrate from $r=0$ to $r=R$.)*
+*(Help: take a spherical shell with radius $r$ and thickness $dr$, calculate the potential energy $dU$ of said shell in the gravitational field of the inner spherical mass, and integrate from $r=0$ to $r=R$.)*
 
-According to the Kelvin-Helmholtz mechanism, the Sun contracted to its present state starting from an initial cloud with its infinitely separate and resting parts. In a gravitational contraction, half of the lost potential self-energy is converted into radiation and the other half into heat.
+According to the Kelvin-Helmholtz mechanism, the Sun contracted to its present state starting from an initial cloud whose parts were infinitely separated and at rest. In a gravitational contraction, half of the self-potential energy lost is converted into radiation and the other half into heat.
 
-**(c)** Calcule, a partir de $U_\odot$ y $L_\odot$, la edad del Sol que estimó Kelvin. Express the result in millions of years.
+**(c)** Using $U_\odot$ and $L_\odot$, calculate the age of the Sun estimated by Kelvin. Express the result in millions of years.
 
-**(d)** Calcule la temperatura $T_\odot$ del Sol que estimó Kelvin, sabiendo que tomó para el calor específico del Sol un valor igual a 10 veces el del agua. Dato: $c_\text{agua} = 4{,}187\,\text{J/(g\,K)}$.
+**(d)** Calculate the temperature $T_\odot$ of the Sun estimated by Kelvin, given that he used a specific heat capacity for the Sun equal to 10 times that of water. Given: $c_\text{agua} = 4{,}187\,\text{J/(g\,K)}$.
 
 ---
 
-### Thermoelectricity: Joule and Thomson effects
+### Thermoelectricity: Joule and Thomson Effects
 
-Kelvin laid the foundations of the thermoelectricity. Descubrió además el **efecto Thomson**: si circula una corriente eléctrica por un conductor homogéneo cuyos extremos se mantienen a temperaturas distintas, se produce absorción o liberación de calor a lo largo del conductor, que se suma a la liberación de calor por efecto Joule.
+Kelvin laid the foundations of thermoelectricity. He also discovered the **Thomson effect**: if an electric current flows through a homogeneous conductor whose ends are maintained at different temperatures, heat is absorbed or released along the conductor, and this is added to the heat released by the Joule effect.
 
-For a homogeneous, cylindrical cable of $L$ length and $A$ section (negligible thermal conductivity), the heat output per volume unit $\mathcal{V}$ is
+For a homogeneous cylindrical cable of length $L$ and cross-section $A$ (negligible thermal conductivity), the heat power per unit volume $\mathcal{V}$ is
 
 $$\frac{P}{\mathcal{V}} = \underbrace{\rho J^2}_{\text{Joule}} - \underbrace{\sigma J \frac{\Delta T}{L}}_{\text{Thomson}} \quad (1)$$
 
-where $\rho$ is the material resistivity, $J$ is the current density, $\Delta T$ is the temperature difference between the ends, and $\sigma$ is the Thomson coefficient. $J$ and $\Delta T$ have the same sign if the current is flowing from the cold to the hot end.
+where $\rho$ is the resistivity of the material, $J$ is the current density, $\Delta T$ is the temperature difference between the ends, and $\sigma$ is the Thomson coefficient. $J$ and $\Delta T$ have the same sign if the current flows from the cold end to the hot end.
 
-**(e)** Determine (based on $\sigma$ and $\Delta T$) the potential difference $\Delta V$ to be applied to the cable so that it does not emit or absorb heat.
+**(e)** Determine (as a function of $\sigma$ and $\Delta T$) the potential difference $\Delta V$ that must be applied to the cable so that it neither emits nor absorbs heat.
 
-Numerical data: cylindrical cable of $L = 3\,\text{cm}$ length and $r = 5\,\text{mm}$ radius; ends at $T_1 = 273\,\text{K}$ and $T_2 = 300\,\text{K}$; current $I = 2\,\text{A}$ from the hot to the cold end; zinc oxide semiconductor material with resistivity $\rho = 5 \times 10^{-5}\,\Omega\,\text{m}$ and Thomson coefficient $\sigma = 1{,}50 \times 10^{-4}\,\text{V/K}$.
+Numerical data: cylindrical cable of length $L = 3\,\text{cm}$ and radius $r = 5\,\text{mm}$; ends at $T_1 = 273\,\text{K}$ and $T_2 = 300\,\text{K}$; current $I = 2\,\text{A}$ from the hot end to the cold end; zinc oxide semiconductor material with resistivity $\rho = 5 \times 10^{-5}\,\Omega\,\text{m}$ and Thomson coefficient $\sigma = 1{,}50 \times 10^{-4}\,\text{V/K}$.
 
-**(f)** Calculate the heat released in the cable in 10 minutes by Joule effect, by Thomson effect and total heat.
+**(f)** Calculate the heat released in the cable over 10 minutes due to Joule effect, due to Thomson effect, and the total heat.
 
 ---
 
 ### A galvanometer for the telegraph
 
-Kelvin invented the mirror galvanometer, a highly sensitive current detector that allowed the first transatlantic telegraph cable between New York and London to start operating in 1866.
+Kelvin invented the mirror galvanometer, a highly sensitive current detector that made it possible for the first transatlantic telegraph cable between New York and London to begin operating in 1866.
 
-A square side spiral $L$ through which a current $I$ circulates within a uniform magnetic field $\vec{B}$ is considered. The spire can rotate with respect to a vertical axis passing through its centre. The plane of the spindle is rotated at an angle $\alpha$ with respect to the direction of the magnetic field.
+Consider a square loop with side $L$ carrying a current $I$ within a uniform magnetic field $\vec{B}$. The loop can rotate about a vertical axis passing through its center. The plane of the loop is rotated by an angle $\alpha$ relative to the direction of the magnetic field.
 
-**(g)** Determine the resulting moment of the forces acting on the spindle (depending on $L$, $I$, $B$ and $\alpha$). Justify that if the magnetic field is radial (as in Figure 3b), the moment is not dependent on the angle.
+**(g)** Determine the resultant torque of the forces acting on the loop (in terms of $L$, $I$, $B$, and $\alpha$). Justify that, if the magnetic field is radial (as in Figure 3b), the torque does not depend on the angle.
 
-The Kelvin galvanometer consists of a coil of $N$ square side spirals $L$ suspended from a thread of constant torque $k$, to which a mirror is attached. The coil is located in a radial magnetic field zone $B$. When the current passes, the coil is balanced at a certain angle $\phi$ at which the magnetic momentum equals the torsional momentum of the wire.
+The Kelvin galvanometer consists of a coil of $N$ square turns with side $L$, suspended from a wire with torsion constant $k$, to which a mirror is attached. The coil is located in a region of radial magnetic field $B$. When current flows, the coil comes to equilibrium at a certain angle $\phi$ at which the magnetic moment equals the torsional moment of the wire.
 
-**(h)** Determine (en función de $N$, $L$, $B$, $k$ y $\phi$) la intensidad $I$ que pasa por el galvanómetro.
+**(h)** Determine (as a function of $N$, $L$, $B$, $k$ and $\phi$) the current $I$ that passes through the galvanometer.
 
-**(i)** For an intensity $I$, the coil has rotated an angle $\phi$ with respect to the zero current position, and the point of impact of the reflected light in the mirror is shifted a distance $a$ over a circular radius scale $D$. Determine $a$ in terms of $\phi$ and $D$. Can we linearly scale the scale to measure the intensity?
+**(i)** For an intensity $I$, the coil has rotated through an angle $\phi$ relative to the zero-current position, and the impact point of the light reflected by the mirror shifts by a distance $a$ on a circular scale with radius $D$. Determine $a$ in terms of $\phi$ and $D$. Can we calibrate the scale linearly to measure intensity?
 
-Without variation in the total coil weight or the characteristics of the thread, the sensitivity of the galvanometer is defined as $\phi/I$.
+Without changing the total weight of the coil or the characteristics of the thread, the sensitivity of the galvanometer is defined as the quotient $\phi/I$.
 
-**(j)** Consider whether to build the instrument with a smaller (and therefore somewhat larger) or a larger (or larger) spindle.
+**(j)** Reason why the instrument would be constructed with one turn fewer (and therefore with slightly larger turns) or with one turn more.
 
 **Topic:** [[Gravitation]], [[Thermodynamics]], [[Magnetism]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]]

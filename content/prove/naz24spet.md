@@ -41,19 +41,15 @@ Dai evidenza al processo che hai seguito per raggiungere l’obiettivo.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Q.1
-[42 p.]
-Report in the table the results of the measures and calculations referred to in points (a); (b); (c). Make sure you take care of it
-the accuracy of the period T and of T0 measurements so that they have relative errors not exceeding 0,005.
-Provide evidence of the process you have followed to achieve your goal.
+Q.1 [42 pts] Tabulate the results of the measurements and calculations specified in points (a), (b), and (c). Ensure that the measurements of period T and T0 are precise enough to yield relative errors no greater than 0.005. Demonstrate the process you followed to achieve the objective.
 
 <!--fig:start-->
-The following shall be added to the list of the following:
+**p.3** — Oscillating pendulum chain, equilibrium position, and oscillation
 ![[_attachments/Naz24SpeT/Naz24SpeT_p3_f1.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.3**  Clip chain fixed to the edge of the table
+**p.3** — Clip chain attached to the edge of the table
 ![[_attachments/Naz24SpeT/Naz24SpeT_p3_f2.png]]
 <!--fig:end-->
 
@@ -96,16 +92,14 @@ riga può essere costituito dal bordo squadrato del tavolo di lavoro.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Q.2
-[20 points]
-Analyzing the results obtained, what can you conclude about the value of the ratio T/T0 that characterizes the chains used?
-PART TWO.
-Small oscillations of a chain suspended at one end and with a load hung from the other end –
-Let, now, mc be the mass of each clip, and m = nmc the mass of the entire chain consisting of n clips. To the free end of the chain you can attach loads of mass M that can be suitably varied using the supplied washers. The objective of this second part is the study of the relation T/T0 = f(M/m).
-The length L to be used in the calculation of T0 must be measured from the suspension point of the chain to the center of mass of the load of washers.
-The 60 cm millimeter ruler must be used to obtain useful information for the calculation of M/m. If suitably used, the ruler can perform the same function as the beam of a balance. For this purpose, the fulcrum of the ruler can be the squared edge of the work table.
+Q.2 [20 pts] By analyzing the results obtained, what can you conclude regarding the value of the T/T0 ratio that characterizes the chains used? PART TWO. Small oscillations of a chain suspended at one end and bearing a load hanging from the other end—Let mc now be the mass of each clip, and let m = nmc be the mass of the entire chain consisting of n clips. At the free end of the chain, you can hang loads of mass M, which can be varied appropriately by using the washers provided. The aim of this second part is to study the relationship T/T0 = f(M/m). The length L to be inserted in the calculation of T0 should be measured from the suspension point of the chain to the center of mass of the washer load. The 60 cm ruled scale should be used to obtain information useful for calculating M/m. If used appropriately, the scale can serve the same function as the beam of a balance. For this purpose, the fulcrum of the scale can be formed by the squared edge of the worktable.
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1G0v69bHntCmPDJLKy_-PE3LqGZ4Klwuw/view)
+**Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
+**Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Physical Modeling (metodo)|Physical Modeling]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Pendulum (object)|Pendulum]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1IuagliyUYlWA7KlOH-9IbTTYl3DX0f9B/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1G0v69bHntCmPDJLKy_-PE3LqGZ4Klwuw/view)
 
 
 
@@ -152,26 +146,14 @@ corrispondenti periodi di oscillazione della catena varieranno entro pochi cente
 
 <div class="qlang-split" data-lang="en"></div>
 
-Q.3
-[17 points]
-Denoting by Mg the mass of a large washer; Mm the mass of a medium washer; Mp the mass of a small washer, use the millimeter ruler to measure the ratios Mg/mc, Mm/mc,
-Mp/mc.
-Describe the method used for the measurements and the precautions taken to obtain the greatest precision.
-Summarize in a table the measurements performed and the results of their processing.
-Calculation of uncertainties is not required.
-It can be shown that the function T/T0 = f(M/m) valid for a physical pendulum consisting of a thin rigid rod, of mass m, loaded at one end by a small body of mass M is
-T
-T0
-=
-$\sqrt{}$
-2 + 6M/m
-3 + 6M/m (1)
-But what can be stated for a pendulum made with a body of mass M hanging from a chain of mass m?
-You are asked to study the situation from the experimental point of view.
-For this purpose you will use a chain consisting of 12 clips to which you will apply different loads that must be made with the available washers. Denoting by "p", "m" and "g", respectively, the small, medium and large washer, loads consisting of 1p, 2p, 3p, 1m, 2m, 3m, 1g, 2g, 3g must be made.
-Attention: although the size of the washer loads is within a relatively wide range, the corresponding oscillation periods of the chain will vary within a few hundredths of a second.
+Q.3 [17 pts] Letting Mg denote the mass of a large washer, Mm the mass of a medium washer, and Mp the mass of a small washer, use the millimeter-scale ruler to measure the ratios Mg/mc, Mm/mc, and Mp/mc. Describe the method used for the measurements and the precautions taken to achieve maximum precision. Summarize in a table the measurements taken and the results of their processing. Calculation of uncertainties is not required. It can be shown that the function T/T0 = f(M/m), valid for a physical pendulum consisting of a thin rigid rod of mass m with a small body of mass M attached to one end, is T/T0 = $\sqrt{}$ 2 + 6M/m 3 + 6M/m (1). But what can be said about a pendulum made with a body of mass M suspended from a chain of mass m? You are asked to study the situation experimentally. To this end, you will use a chain made up of 12 clips, to which you will apply different loads to be created using the washers available. Denoting the small, medium, and large washers by “p”, “m”, and “g”, respectively, loads consisting of 1p, 2p, 3p, 1m, 2m, 3m, 1g, 2g, and 3g will be created. Note: although the magnitudes of the washer loads lie within a relatively wide range, the corresponding oscillation periods of the chain will vary by only a few hundredths of a second.
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1G0v69bHntCmPDJLKy_-PE3LqGZ4Klwuw/view)
+**Topic:** [[Newtonian Mechanics]], [[Oscillations & Waves]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Rod (object)|Rod]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1IuagliyUYlWA7KlOH-9IbTTYl3DX0f9B/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1G0v69bHntCmPDJLKy_-PE3LqGZ4Klwuw/view)
 
 
 
@@ -203,17 +185,7 @@ Gara Nazionale – 11 Aprile 2024 Prova Sperimentale
 
 <div class="qlang-split" data-lang="en"></div>
 
-Q.4
-[38 p.]
-For all loads selected, calculate the M/m ratio. It shall take the necessary measures to:
-be able to calculate the T/T0 ratio to be associated with each of the above M/m values. Make sure that
-The measurements shall be carried out in the period T so that errors are not related to er(T) $\simeq0.001$. Provide evidence to the
-The process you have followed to achieve your goal. Make sure that the error in the measurement of
-T0 is such that er(T0) < 0.005. Summarize the results in a table including the values
-previously obtained for the case M/m = 0.
- Page 4 of 5 
-AIF  2024 Physics Championships
-National competition  11 April 2024 Experimental Test
+Q.4 [38 pts] For all the selected loads, calculate the value of the ratio M/m. Take the necessary measurements to be able to calculate the ratio T/T0 to be associated with each of the aforementioned values of M/m. Make sure that the period T measurements are taken in such a way that the relative errors er(T) $\simeq0.001$. Provide evidence of the procedure you followed to achieve the objective. Ensure that the relative error in the measurement of T0 is such that er(T0) < 0.005. Summarize the results obtained in a table, also including the values obtained previously for the case M/m = 0. — Page 4 of 5 — AIF – Physics Championships 2024 National Competition – 11 April 2024 Experimental Test
 
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Error Propagation (metodo)|Error Propagation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -255,17 +227,14 @@ T0
 
 <div class="qlang-split" data-lang="en"></div>
 
-Q.5
-[30 points]
-Plot on a single Cartesian plane the trend of the function T/T0 = f(M/m) valid for a simple pendulum, the experimental points obtained using the chain, and listed in the table obtained in Q4, and the corresponding points calculated for a rigid rod. Summarize in a table the results relating to the calculation of the latter.
-It is assumed that, in the case of the chain, the function T/T0 = f(M/m) takes the form
-T
-T0
-= a (2 + 6M/m
-3 + 6M/m
-)b (2)
+Q.5 [30 pts] On a single Cartesian plane, plot the course of the function T/T0 = f(M/m) valid for a simple pendulum, the experimental points obtained using the chain and listed in the table obtained in Q4, and the corresponding calculated points for a rigid rod. Summarize in a table the results relating to the calculation of the latter. It is assumed that, in the case of the chain, the function T/T0 = f(M/m) takes the form T/T0 = a (2 + 6M/m 3 + 6M/m )b (2).
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1G0v69bHntCmPDJLKy_-PE3LqGZ4Klwuw/view)
+**Topic:** [[Oscillations & Waves]]
+**Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Curve Fitting (metodo)|Curve Fitting]], [[Graph Linearization (metodo)|Graph Linearization]]
+**Competenze:** [[Curve Fitting (competenza)|Curve Fitting]], [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Rod (object)|Rod]]
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1IuagliyUYlWA7KlOH-9IbTTYl3DX0f9B/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1G0v69bHntCmPDJLKy_-PE3LqGZ4Klwuw/view)
 
 
 
@@ -298,18 +267,7 @@ Fig.3
 
 <div class="qlang-split" data-lang="en"></div>
 
-Q.6
-[28 p.]
-Calculate the values of parameters a and b and compare your measurements with the corresponding forecasts provided
-from (2). He's commenting on the results you've got.
-Part three.
-Second oscillation mode  In his work D. Bernoulli described the conditions under which the
-They characterise the second mode of oscillation of the chain, stating that
-... The chain oscillations are characterised by two fixed points (or nodes): the point
-Suspension, and a lying point on the vertical... (point B in Figure 3.)
-and, again, with reference to Figure 3.
-... CN corresponds to 0.47 MN is approximately (2/5) FC ...
-Figure 3
+Q.6 [28 pts] Calculate the values of the parameters a and b, and compare your measurements with the corresponding predictions given by (2). Comment on the results you obtained. PART THREE. Second Mode of Oscillation – In his work, D. Bernoulli described the conditions characterizing the second mode of oscillation of the chain, stating that ... the oscillations of the chain are characterized by two fixed points (or nodes): the suspension point and a point lying on the vertical ... (point B in Fig. 3), and, again with reference to Fig. 3 ... CN corresponds to 0.47; MN is approximately (2/5) FC ... Fig. 3
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Curve Fitting (metodo)|Curve Fitting]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -351,18 +309,10 @@ isocrono e la lunghezza ldella catena.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Q.7
-[25 p.]
-Swing the single chain of 11 clips to create the characteristics of the second
-The oscillation mode.
-Measures the T2 period of the small oscillations and the uncertainty associated with them.
-The results of the measures and their elaboration shall be given in the table. Measures the T2/T0 ratio for
-This way of swinging. Finally, measure the ratio l2/l2 between the length l2 of the simple pendulum
-isocrons and the length of the chain.
- Page 5 of 5 
+Q.7 [25 pts] Make only the chain consisting of 11 clips oscillate so as to achieve the characteristics of the second mode of oscillation. Measure the period T2 of the small oscillations and the uncertainty associated with it. Record the results of the measurements and their processing in a table. Measure the ratio T2/T0 for this mode of oscillation. Finally, measure the ratio l2/ltra, where l2 is the length of the isochronous simple pendulum and l is the length of the chain. — Page 5 of 5 —
 
 <!--fig:start-->
-The following is the list of the following:
+**p.5** — Second mode of oscillation, nodes A B
 ![[_attachments/Naz24SpeT/Naz24SpeT_p5_f3.png]]
 <!--fig:end-->
 

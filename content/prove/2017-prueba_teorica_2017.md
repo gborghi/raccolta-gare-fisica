@@ -9,7 +9,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2017 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/planet,object/star,object/satellite"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2017 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/planet,object/star,object/satellite,topic/gravitation,topic/newtonian-mechanics,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -187,7 +187,9 @@ To conclude, let's add a bit of fantasy and imagination. An NBA player can jump 
 **Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]], [[Satellite (object)|Satellite]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1sWaqD4EG6FBmAcfA30DJE8HFzY-SMafK/view)
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2017 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/planet"></span>
+
+
+<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2017 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/planet,topic/gravitation,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -317,7 +319,7 @@ $$\vec{g}(\vec{r}) = \begin{cases} -G\,\dfrac{m_c}{r^2}\,\hat{r} & \text{si } r 
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2017 — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/capacitor,object/lever,object/switch"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2017 — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/capacitor,object/lever,object/switch,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 

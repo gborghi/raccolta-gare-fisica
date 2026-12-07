@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2019 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/tank-container,object/rope-string"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2019 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/tank-container,object/rope-string,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -47,30 +47,13 @@ Code: Code
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1NQd5b3UW6CWc9x6WqE_z_TdxcpwkzwVY/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 1 Cork in the bucket (problema MC)
-(cfr.
-Un secchio pieno di acqua è sospeso da una corda. All'interno del
-Bucket, come mostrato accanto, c'è un cannuccio che è
-attaccato al fondo del secchio da un filo. Quando il filo
-è tagliato, il cork sale alla superficie dell'acqua. If
-La corda sul secchio è tagliata, il secchio cade verso il basso con il suo contenuto.
-Come si muove il canne rispetto al secchio, immediatamente dopo che la corda e il filo sono stati tagliati contemporaneamente?
-Il cork si eleva più velocemente alla superficie dell'acqua.
-B Il canne si eleva alla superficie dell'acqua alla stessa velocità.
-C. Il corco resta.
-D Il canne si scende al fondo del secchio.
-Answer section
-Calcoli e spiegazioni
-Corretta risposta:
-50° IPhO 2019 - 2° round exam
-Codice: Codice
-3 / 24
+Problema 1 Tappo di sughero nel secchio (problema MC) (5 punti) Un secchio pieno d'acqua è sospeso a una corda. All'interno del secchio, come mostrato accanto, c'è un tappo di sughero fissato al fondo del secchio con un filo. Quando il filo viene tagliato, il tappo di sughero sale fino alla superficie dell'acqua. Se la corda del secchio viene tagliata, il secchio cade verso il basso insieme al suo contenuto. Come si muove il tappo di sughero rispetto al secchio, immediatamente dopo che la corda e il filo sono stati tagliati contemporaneamente? A Il tappo di sughero sale più rapidamente verso la superficie dell'acqua. B Il tappo di sughero sale verso la superficie dell'acqua esattamente alla stessa velocità. C Il tappo di sughero rimane fermo. D Il tappo di sughero affonda fino al fondo del secchio. Sezione delle risposte Calcoli e spiegazioni Risposta corretta: 50ª IPhO 2019 - esame del 2° turno Codice: Codice 3 / 24
 
 
 <!--fig:start-->
@@ -81,12 +64,12 @@ Codice: Codice
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1NQd5b3UW6CWc9x6WqE_z_TdxcpwkzwVY/view)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2019 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2019 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -179,82 +162,12 @@ Code: Code
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema è due mozioni! (problema MC)
-(cfr.
-Il grafico che segue mostra l'accelerazione
-a of a body in a one-dimensional motion
-come funzione del tempo t.
-Quale dei grafici seguenti rappresenta correttamente la velocità v del corpo come funzione di tempo?
-1
-2
-3
-4
-5
-6
-7
-8
-0
-t / s
-a
-A
-1
-2
-3
-4
-5
-6
-7
-8
-0
-t / s
-v
-B
-1
-2
-3
-4
-5
-6
-7
-8
-0
-t / s
-v
-C
-1
-2
-3
-4
-5
-6
-7
-8
-0
-t / s
-v
-D
-1
-2
-3
-4
-5
-6
-7
-8
-0
-t / s
-v
-Answer section
-Calcoli e spiegazioni
-Corretta risposta:
-50° IPhO 2019 - 2° round exam
-Codice: Codice
-4 / 24
+Problema 2: Moto! (problema MC) (5 punti) Il grafico accanto mostra l'accelerazione a di un corpo in un moto unidimensionale in funzione del tempo t. Quale dei seguenti grafici rappresenta correttamente la velocità v del corpo in funzione del tempo? 1 2 3 4 5 6 7 8 0 t / s a A 1 2 3 4 5 6 7 8 0 t / s v B 1 2 3 4 5 6 7 8 0 t / s v C 1 2 3 4 5 6 7 8 0 t / s v D 1 2 3 4 5 6 7 8 0 t / s v Sezione risposte Calcoli e spiegazioni Risposta corretta: 50ª IPhO 2019 - 2° Round esame Codice: Codice 4 / 24
 
 
 <!--fig:start-->
 ![[_attachments/50_IPhO_2019_2Rd_Aufgaben_print/50_IPhO_2019_2Rd_Aufgaben_print_p3_f2.png]]
-*grafico a(t) e quattro grafici v(t) *
+*grafico a(t) e quattro grafici v(t)*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]]
@@ -265,7 +178,7 @@ Codice: Codice
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2019 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2019 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -304,28 +217,12 @@ Code: Code
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 3 Cubo di rotazione (problema MC)
-(cfr.
-Lascia che denotare il momento di inerzia del cubo mostrato al fianco
-per rotazione intorno all'asse indicato attraverso i punti di metà di due facce opposte.
-Qual è il momento corrispondente di inerzia di un cubo fatto del
-Lo stesso materiale, ma con due volte la lunghezza di punta?
-A 2 I
-B 4 I
-C 16 I
-D 32 I
-a
-Answer section
-Calcoli e spiegazioni
-Corretta risposta:
-50° IPhO 2019 - 2° round exam
-Codice: Codice
-5 / 24
+Problema 3 Cubo in rotazione (problema MC) (5 punti). Sia I il momento d'inerzia del cubo mostrato accanto, rispetto alla rotazione attorno all'asse indicato che passa per i punti medi di due facce opposte. Qual è il corrispondente momento d'inerzia di un cubo costituito dallo stesso materiale ma con lunghezza del lato a pari al doppio? A 2 I B 4 I C 16 I D 32 I a Sezione delle risposte Calcoli e spiegazioni Risposta corretta: 50ª IPhO 2019 - Esame del 2° turno Codice: Codice 5 / 24
 
 
 <!--fig:start-->
 ![[_attachments/50_IPhO_2019_2Rd_Aufgaben_print/50_IPhO_2019_2Rd_Aufgaben_print_p4_f3.png]]
-* rotating cube with axis and dimension a*
+*cubo rotante con asse e dimensione a*
 <!--fig:end-->
 
 **Topic:** [[Rotational Dynamics]]
@@ -336,7 +233,7 @@ Codice: Codice
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="IPhO 2019 — Quesito 4" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="IPhO 2019 — Quesito 4" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -370,24 +267,7 @@ Code: Code
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 4 Potenza delle onde gravitazionali (problema MC)
-(cfr.
-La teoria generale della relatività predice l'esistenza di onde gravitazionali, cioè onde nella struttura dello spazio-tempo. Queste onde sono prodotte da masse accelerate e propagate
-alla velocità della luce.
-Per due corpi di massa uguale m che orbitano a distanza r, il
-Potenza P irradiata da onde gravitazionali può essere espressa in termini della costante gravitazionale G e la
-velocità di luce a vuoto c.
-Quale delle seguenti espressioni potrebbe rappresentare un'espressione adatta per la potenza P?
-A $P = \dfrac{32}{5}\,\dfrac{G^5 m^5}{c^5 r^4}$
-B $P = \dfrac{32}{5}\,\dfrac{G^5 m^5}{c^4 r^5}$
-C $P = \dfrac{32}{5}\,\dfrac{G^5 m^4}{c^5 r^5}$
-D $P = \dfrac{32}{5}\,\dfrac{G^4 m^5}{c^5 r^5}$
-Answer section
-Calcoli e spiegazioni
-Corretta risposta:
-50° IPhO 2019 - 2° round exam
-Codice: Codice
-6 / 24
+Problema 4 Potenza delle onde gravitazionali (problema a scelta multipla) (5 punti) La teoria della relatività generale prevede l'esistenza delle onde gravitazionali, cioè onde nella struttura dello spaziotempo. Queste onde sono prodotte da masse in accelerazione e si propagano alla velocità della luce. Per due corpi di massa uguale m che orbitano l'uno attorno all'altro a una distanza r, la potenza P irradiata dalle onde gravitazionali può essere espressa in termini della costante gravitazionale G e della velocità della luce nel vuoto c. Quale delle seguenti espressioni potrebbe rappresentare un'espressione adeguata per la potenza P? A $P = \dfrac{32}{5}\,\dfrac{G^5 m^5}{c^5 r^4}$ B $P = \dfrac{32}{5}\,\dfrac{G^5 m^5}{c^4 r^5}$ C $P = \dfrac{32}{5}\,\dfrac{G^5 m^4}{c^5 r^5}$ D $P = \dfrac{32}{5}\,\dfrac{G^4 m^5}{c^5 r^5}$ Sezione delle risposte Calcoli e spiegazioni Risposta corretta: 50ª IPhO 2019 - Esame del 2° turno Codice: Codice 6 / 24
 
 **Topic:** [[Gravitation]]
 **Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]]
@@ -397,7 +277,7 @@ Codice: Codice
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="IPhO 2019 — Quesito 5" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/lens"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="IPhO 2019 — Quesito 5" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/lens,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -489,82 +369,7 @@ Code: Code
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 5 Lens collection (problema MC)
-(cfr.
-Dal profondo della collezione di fisica, il tuo insegnante di fisica ha portato
-fuori una scatola con tre lenti sottili, etichettate come I, II e III. Lenti I e II sono biconvex, mentre
-Il lente III è concavo su entrambi i lati. Per determinare le lunghezze focali dei lenti
-ha aiutato il suo insegnante a condurre diversi esperimenti di immaginazione.
-Per questo posizionato un oggetto a una distanza di
-50 cm da uno dei lenti o da una combinazione di
-due lenti posizionate vicino l'una all'altra, e
-Misura la distanza tra la lente (o il sistema di lenti) e
-l'immagine reale risultante dell'oggetto.
-La tabella di fianco mostra le distanze di immagine misurate negli esperimenti individuali. Sfortunatamente, dal secondo esperimento in poi,
-il maestro ha dimenticato di scrivere
-quale delle lenti è stato utilizzato in ogni caso, ma forse potete comunque rispondere alla seguente domanda:
-Esperimento
-Lens (es)
-Distanza di immagine
-j
-1
-I
-21,4 cm
-j
-2
-50,2 cm
-j
-3
-11,6 cm
-j
-4
-30,9 cm
-j
-5
-175,0 cm
-Quali delle lenti sono state utilizzate negli esperimenti individuali?
-A
-j
-2 : I & III
-j
-3 : I & II
-j
-4 : II
-j
-5 : II & III
-B
-j
-2 : I & III
-j
-3 : II
-j
-4 : II & III
-j
-5 : I & II
-C
-j
-2 : II
-j
-3 : I & II
-j
-4 : I & III
-j
-5 : II & III
-D
-j
-2 : II & III
-j
-3 : II
-j
-4 : I & II
-j
-5 : I & III
-Answer section
-Calcoli e spiegazioni
-Corretta risposta:
-50° IPhO 2019 - 2° round exam
-Codice: Codice
-7 / 24
+Problema 5 Collezione di lenti (problema MC) (5 punti). Dalle profondità della collezione di fisica, il tuo insegnante di fisica ha tirato fuori una scatola contenente tre lenti sottili, etichettate I, II e III. Le lenti I e II sono biconvesse, mentre la lente III è concava su entrambi i lati. Per determinare le distanze focali delle lenti, hai aiutato il tuo insegnante a condurre diversi esperimenti di formazione di immagini. A tal fine, hai posizionato un oggetto a una distanza di 50,0 cm da una delle lenti, oppure da una combinazione di due lenti disposte vicine l'una all'altra, e hai misurato la distanza tra la lente (o il sistema di lenti) e l'immagine reale dell'oggetto così ottenuta. La tabella accanto riporta le distanze dell'immagine misurate nei singoli esperimenti. Purtroppo, a partire dal secondo esperimento, il tuo insegnante ha dimenticato di annotare quale lente o quali lenti siano state utilizzate in ciascun caso, ma forse puoi comunque rispondere alla seguente domanda: Esperimento Lente/i Distanza dell'immagine j 1 I 21,4 cm j 2 50,2 cm j 3 11,6 cm j 4 30,9 cm j 5 175,0 cm Quale lente o quali lenti sono state utilizzate nei singoli esperimenti? A j 2 : I & III j 3 : I & II j 4 : II j 5 : II & III B j 2 : I & III j 3 : II j 4 : II & III j 5 : I & II C j 2 : II j 3 : I & II j 4 : I & III j 5 : II & III D j 2 : II & III j 3 : II j 4 : I & II j 5 : I & III Sezione delle risposte Calcoli e spiegazioni Risposta corretta: 50ª IPhO 2019 - Esame del 2° Turno Codice: Codice 7 / 24
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -574,7 +379,7 @@ Codice: Codice
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="IPhO 2019 — Quesito 6" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/resistor,object/battery,object/galvanometer"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="IPhO 2019 — Quesito 6" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/resistor,object/battery,object/galvanometer,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -619,34 +424,12 @@ Code: Code
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 6 è il Pentagono dei resistori (problema MC)
-(cfr.
-Una batteria con una tensione di 9,0 V è collegata in serie con un ammetro ideale. Il circuito della serie può
-essere collegato a due angoli della resistenza Pentagono mostrato.
-Qual è la corrente più piccola, in magnitudo, che scorre attraverso
-l'ammetro in questo caso?
-A 0,30 A
-B 0,60 A
-C 1,2 A
-D 2,3 A
-4,0 Ω
-5,0 Ω
-6,0 Ω
-7,0 Ω
-8,0 Ω
-A
-9,0 V
-Answer section
-Calcoli e spiegazioni
-Corretta risposta:
-50° IPhO 2019 - 2° round exam
-Codice: Codice
-8 / 24
+Problema 6 Pentagono di resistori (problema MC) (5 punti) Una batteria con una tensione di 9,0 V è collegata in serie con un amperometro ideale. Il circuito in serie può essere collegato a due qualsiasi vertici del pentagono di resistori mostrato. Qual è, in valore assoluto, la corrente minima che scorre nell'amperometro in questo caso? A 0,30 A B 0,60 A C 1,2 A D 2,3 A 4,0 Ω 5,0 Ω 6,0 Ω 7,0 Ω 8,0 Ω A 9,0 V Sezione delle risposte Calcoli e spiegazioni Risposta corretta: 50ª IPhO 2019 - 2nd Round exam Codice: Codice 8 / 24
 
 
 <!--fig:start-->
 ![[_attachments/50_IPhO_2019_2Rd_Aufgaben_print/50_IPhO_2019_2Rd_Aufgaben_print_p7_f4.png]]
-*corrente di resistori con batteria
+*circuito a pentagono di resistori con batteria*
 <!--fig:end-->
 
 **Topic:** [[Circuits]]
@@ -657,7 +440,7 @@ Codice: Codice
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="IPhO 2019 — Quesito 7" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/point-charge"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="IPhO 2019 — Quesito 7" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/point-charge,topic/electromagnetism,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -692,25 +475,7 @@ Code: Code
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 7 Fields (problema MC)
-(cfr.
-Una particella molto leggera e carica è accelerata attraverso un voltage U. E poi vola
-in una regione permeata da un campo magnetico costante perpendicolare alla direzione di movimento del
-- Particella. In questa regione la particella descrive un arco circolare con un
-radius circolare di r = 1,50 cm.
-Ora un campo elettrico di forza di campo costante $E = 4{,}40 \cdot 10^4\ \text{V}\,\text{m}^{-1}$ è acceso, che
-è orientato perpendicolare sia al campo magnetico che alla direzione istantanea del movimento della particella. La particella continua a muoversi in linea retta.
-Qual è la tensione U con cui la particella è stata inizialmente accelerata?
-A 110 V
-B 220 V
-C 330 V
-D 440 V
-Answer section
-Calcoli e spiegazioni
-Corretta risposta:
-50° IPhO 2019 - 2° round exam
-Codice: Codice
-9 / 24
+Problema 7 Campi (problema a scelta multipla) (5 punti) Una particella molto leggera e carica viene accelerata attraverso una tensione U. Poi entra in una regione permeata da un campo magnetico costante perpendicolare alla direzione del moto della particella. In questa regione la particella descrive un arco di cerchio con raggio r = 1,50 cm. Ora viene attivato un campo elettrico di intensità costante $E = 4{,}40 \cdot 10^4\ \text{V}\,\text{m}^{-1}$, orientato perpendicolarmente sia al campo magnetico sia alla direzione istantanea del moto della particella. Di conseguenza, la particella continua a muoversi in linea retta. Qual è la tensione U con cui la particella è stata inizialmente accelerata? A 110 V B 220 V C 330 V D 440 V Sezione delle risposte Calcoli e spiegazioni Risposta corretta: 50ª IPhO 2019 - 2° Turno esame Codice: Codice 9 / 24
 
 **Topic:** [[Electromagnetism]], [[Electrostatics]]
 **Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -720,7 +485,7 @@ Codice: Codice
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="IPhO 2019 — Quesito 8" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/resistor,object/capacitor,object/inductor"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="IPhO 2019 — Quesito 8" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/resistor,object/capacitor,object/inductor,topic/circuits,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -793,62 +558,16 @@ Code: Code
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 8 Circuito alternativo corrente (problema MC)
-(cfr.
-Un resistore di resistenza R,
-un condensatore di capacità C e una bobina di inductanza L sono collegati a una fonte di voltaggio alternativo. L'ampiezza della volta alternata
-è U e i componenti possono essere
-- Assumendo di essere ideale.
-Il grafico seguente mostra l'amplitude
-I del corrente nel circuito come un
-funzione della frequenza f della sinusoidale voltazione alternativa.
-Quale dei seguenti schemi di circuito rappresenta correttamente
-Il circuito usato?
-100
-200
-300
-400
-50
-100
-150
-200
-f / kHz
-I / mA
-R
-C
-L
-U
-A
-R
-L
-C
-U
-B
-L
-C
-R
-U
-C
-R
-C
-L
-U
-D
-Answer section
-Calcoli e spiegazioni
-Corretta risposta:
-50° IPhO 2019 - 2° round exam
-Codice: Codice
-10 / 24
+Problema 8 Circuito a corrente alternata (problema MC) (5 punti) Un resistore di resistenza R, un condensatore di capacità C e una bobina di induttanza L sono collegati a una sorgente di tensione alternata. L'ampiezza della tensione alternata è U e si può supporre che i componenti siano ideali. Il seguente grafico mostra l'ampiezza I della corrente nel circuito in funzione della frequenza f della tensione alternata sinusoidale. Quale dei seguenti schemi del circuito rappresenta correttamente il circuito utilizzato? 100 200 300 400 50 100 150 200 f / kHz I / mA R C L U A R L C U B L C R U C R C L U D Sezione delle risposte Calcoli e spiegazioni Risposta corretta: 50th IPhO 2019 - 2nd Round exam Codice: Codice 10 / 24
 
 
 <!--fig:start-->
 ![[_attachments/50_IPhO_2019_2Rd_Aufgaben_print/50_IPhO_2019_2Rd_Aufgaben_print_p9_f5.png]]
-*graph of current amplitude vs frequency RLC*
+*grafico dell'ampiezza della corrente in funzione della frequenza RLC*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/50_IPhO_2019_2Rd_Aufgaben_print/50_IPhO_2019_2Rd_Aufgaben_print_p9_f6.png]]
-*4 circuiti RLC, scelte A B C D *
+*quattro circuiti RLC, opzioni A B C D*
 <!--fig:end-->
 
 **Topic:** [[Circuits]], [[Oscillations & Waves]]
@@ -859,7 +578,7 @@ Codice: Codice
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="IPhO 2019 — Quesito 9" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/gas"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="IPhO 2019 — Quesito 9" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/gas,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -918,48 +637,12 @@ Code: Code
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 9 Processo ciclico (problema MC)
-(cfr.
-Il gas ideale subisce un processo ciclico. Partendo dallo stato A è stato caldo per primo
-volume costante fino a uno stato B, poi si espandono senza un cambiamento di temperatura fino a uno stato C e finalmente vengono compresse isobaricamente indietro allo stato iniziale A.
-Let p, V e T indicano la pressione, il volume e la temperatura del gas.
-Quali dei seguenti grafici rappresentano correttamente il processo ciclico?
-I
-0
-A
-B
-C
-V
-p
-II
-0
-A
-B
-C
-p
-T
-III
-0
-A
-B
-C
-T
-V
-A Only grafici I e II.
-B Only grafici I e III.
-C Only grafici II e III.
-D Tutti e tre i grafici.
-Answer section
-Calcoli e spiegazioni
-Corretta risposta:
-50° IPhO 2019 - 2° round exam
-Codice: Codice
-11 / 24
+Problema 9 Processo ciclico (problema MC) (5 punti). Un gas ideale subisce un processo ciclico. Partendo dallo stato A, per prima cosa viene riscaldato a volume costante fino allo stato B, poi si espande senza variazione di temperatura fino allo stato C e infine viene compresso a pressione costante tornando allo stato iniziale A. Siano p, V e T la pressione, il volume e la temperatura del gas. Quali dei seguenti grafici rappresentano correttamente il processo ciclico? I 0 A B C V p II 0 A B C p T III 0 A B C T V A Solo i grafici I e II. B Solo i grafici I e III. C Solo i grafici II e III. D Tutti e tre i grafici. Sezione delle risposte Calcoli e spiegazioni Risposta corretta: 50ª IPhO 2019 - Esame del 2º turno Codice: Codice 11 / 24
 
 
 <!--fig:start-->
 ![[_attachments/50_IPhO_2019_2Rd_Aufgaben_print/50_IPhO_2019_2Rd_Aufgaben_print_p10_f7.png]]
-*three graphs of thermodynamic cycle p-V, T-p, V-T*
+*tre grafici del ciclo termodinamico p-V, T-p, V-T*
 <!--fig:end-->
 
 **Topic:** [[Thermodynamics]]
@@ -970,7 +653,7 @@ Codice: Codice
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="IPhO 2019 — Quesito 10" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/resistor"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="IPhO 2019 — Quesito 10" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/resistor,topic/thermodynamics,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1011,34 +694,17 @@ it is easy to follow but not unnecessarily long. So if, for example, you use the
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 10 Ghiaccio che fonde (problema a scelta multipla)
-(5 punti)
+Problema 10: Fusione del ghiaccio (problema MC) (5 punti). In una fredda giornata invernale, tre scatole di legno identiche e prive di isolamento termico si trovano davanti alla casa; ciascuna è riempita con la stessa quantità di ghiaccio alla temperatura di $0{,}0\ ^\circ\text{C}$. Per far fondere il ghiaccio, in ciascuna scatola viene inserito un elemento riscaldante elettrico. Gli elementi riscaldanti sono identici, ma vengono alimentati con tensioni diverse. Nella prima scatola, l'elemento riscaldante è alimentato con una tensione di 80 V. In seguito, tutto il ghiaccio presente nella scatola fonde in 20,0 minuti. All'elemento riscaldante della seconda scatola viene applicata una tensione di 120 V; di conseguenza, il ghiaccio fonde completamente in soli 4,0 minuti. Nella terza scatola, per l'elemento riscaldante si utilizza una tensione di 40 V. Gli elementi riscaldanti sono progettati in modo da riscaldare simultaneamente l'intera massa di ghiaccio presente in ciascuna scatola. Si assuma che l'acqua di fusione non venga riscaldata dall'elemento riscaldante. Quale delle seguenti affermazioni è allora corretta riguardo alla fusione del ghiaccio nella terza scatola? A: La fusione di tutto il ghiaccio nella terza scatola richiede circa 80 minuti. B: La fusione di tutto il ghiaccio nella terza scatola richiede circa 100 minuti. C: La fusione di tutto il ghiaccio nella terza scatola richiede circa 130 minuti. D: Con la tensione utilizzata, non è possibile far fondere tutto il ghiaccio. Sezione delle risposte: Calcoli e spiegazioni. Risposta corretta: 50ª IPhO 2019 - 2º turno, codice: Codice 12 / 24, problemi lunghi. Lavora sugli altri tre problemi seguenti analogamente nelle caselle fornite. A differenza dei problemi a scelta multipla, non vengono fornite opzioni di risposta. Descrivi il tuo metodo di soluzione in modo che sia facile da seguire ma non inutilmente lungo. Quindi, se per esempio usi la legge di conservazione dell'energia, scrivilo brevemente.
 
-In un freddo giorno invernale, tre scatole di legno identiche e non isolate si trovano davanti alla casa, ognuna riempita con la stessa quantità di ghiaccio a una temperatura di $0{,}0\ ^\circ\text{C}$. Per fondere il ghiaccio, in ciascuna scatola è inserito un elemento riscaldante elettrico. Gli elementi riscaldanti sono identici ma funzionano a diverse tensioni.
-
-Nella prima scatola l'elemento riscaldante è alimentato con una tensione di 80 V. Tutto il ghiaccio nella scatola si fonde in 20,0 minuti. Una tensione di 120 V è applicata all'elemento riscaldante della seconda scatola, dove il ghiaccio si fonde completamente in soli 4,0 minuti. Nella terza scatola viene utilizzata una tensione di 40 V per l'elemento riscaldante.
-
-Gli elementi riscaldanti sono costruiti in modo che scaldino simultaneamente tutta la massa di ghiaccio contenuta nella rispettiva scatola. Si assuma che l'acqua di fusione non venga riscaldata dall'elemento riscaldante.
-
-Quale delle seguenti affermazioni è corretta per la fusione del ghiaccio nella terza scatola?
-
-A Il tempo necessario per fondere tutto il ghiaccio nella terza scatola è di circa 80 minuti.
-B Il tempo necessario per fondere tutto il ghiaccio nella terza scatola è di circa 100 minuti.
-C Il tempo necessario per fondere tutto il ghiaccio nella terza scatola è di circa 130 minuti.
-D Con la tensione utilizzata non è possibile fondere tutto il ghiaccio.
-
-Sezione risposta
-Calcoli e spiegazioni
-Risposta corretta:
-50ª Olimpiade Fisica Internazionale 2019 - Esame seconda fase
-Codice: Codice
-12 / 24
-Problemi lunghi
-Lavora sui seguenti tre problemi nello stesso modo, nei riquadri forniti. A differenza dei problemi a scelta multipla, non sono dati opzioni di risposta. Descrivi il metodo con cui risolvi il problema in modo che sia facile da seguire, ma senza essere eccessivamente lungo. Ad esempio, se utilizzi la legge di conservazione dell'energia, scrivilo brevemente.
+**Topic:** [[Thermodynamics]], [[Circuits]]
+**Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Resistor (object)|Resistor]]
+**Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1NQd5b3UW6CWc9x6WqE_z_TdxcpwkzwVY/view)
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="IPhO 2019 — Quesito 11" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/capacitor,object/resistor"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="IPhO 2019 — Quesito 11" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/capacitor,object/resistor,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1119,71 +785,7 @@ Code: Code
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 11 Discarico di condensatore
-(cfr.
-Un condensatore carico viene scaricato attraverso un resistore sconosciuto. La sinistra del
-tabelle seguenti elencano il discharge current I del condensatore come funzione di tempo t.
-In un secondo esperimento il condensatore ricaricato è scaricato attraverso l'unknown resistor in series with a series resistor of $5{,}1\ \text{M}\Omega$. I valori corrispondenti del
-Discharge current sono elencati nella tabella destra.
-Discharge without series resistor
-Discharge with series resistor
-t / s
-$I$ / $\mu\text{A}$
-t / s
-$I$ / $\mu\text{A}$
-0
-0,96
-0
-0,63
-10
-0,81
-10
-0,56
-20
-0,69
-20
-0,51
-30
-0,59
-30
-0,46
-40
-0,50
-40
-0,42
-60
-0,36
-60
-0,34
-80
-0,26
-80
-0,27
-100
-0,19
-100
-0,22
-120
-0,13
-120
-0,18
-Dalle valori misurate, determinare sia la capacità del condensatore che il valore di resistenza dell'ignoto resistore. Per fare questo, produrre un grafico appropriato.
-Nota: non è noto a quali tensioni il condensatore è stato caricato nei due esperimenti.
-In particolare, le tensioni nei due esperimenti possono essere diverse.
-50° IPhO 2019 - 2° round exam
-Codice: Codice
-13 / 24
-Answer section
-Grafico
-Calcoli e spiegazioni
-50° IPhO 2019 - 2° round exam
-Codice: Codice
-14 / 24
-Calcoli e spiegazioni (continuato)
-Risultato per la capacità e il valore di resistenza:
-50° IPhO 2019 - 2° round exam
-Codice: Codice
-15 / 24
+Problema 11 Scarica di un condensatore (20 punti) Un condensatore carico viene scaricato attraverso un resistore sconosciuto. A sinistra delle tabelle seguenti sono riportati la corrente di scarica I del condensatore in funzione del tempo t. In un secondo esperimento, il condensatore ricaricato viene scaricato attraverso il resistore sconosciuto in serie con un resistore in serie di valore $5{,}1\ \text{M}\Omega$. I corrispondenti valori della corrente di scarica sono riportati nella tabella a destra. Scarica senza resistore in serie Scarica con resistore in serie t / s $I$ / $\mu\text{A}$ t / s $I$ / $\mu\text{A}$ 0 0,96 0 0,63 10 0,81 10 0,56 20 0,69 20 0,51 30 0,59 30 0,46 40 0,50 40 0,42 60 0,36 60 0,34 80 0,26 80 0,27 100 0,19 100 0,22 120 0,13 120 0,18 A partire dai valori misurati, determinare sia la capacità del condensatore sia il valore di resistenza del resistore sconosciuto. A tal fine, tracciare un grafico appropriato. Nota: non si conosce a quali tensioni il condensatore sia stato caricato nei due esperimenti. In particolare, le tensioni nei due esperimenti possono essere diverse. 50ª IPhO 2019 - Esame del 2° turno Codice: Codice 13 / 24 Sezione risposte Grafico Calcoli e spiegazioni 50ª IPhO 2019 - Esame del 2° turno Codice: Codice 14 / 24 Calcoli e spiegazioni (continuazione) Risultato per la capacità e il valore di resistenza: 50ª IPhO 2019 - Esame del 2° turno Codice: Codice 15 / 24
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Differential Equations (metodo)|Differential Equations]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -1193,7 +795,7 @@ Codice: Codice
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="IPhO 2019 — Quesito 12" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/photon"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="IPhO 2019 — Quesito 12" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/photon,topic/special-relativity,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1233,30 +835,7 @@ Code: Code
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 12 Race between photon and proton
-(cfr.
-(idea: Richard Reindl, Thomas Hellerl)
-In una supernova nella galassia di Barnard, una galassia vicina della nostra Via Lattea, un fotone e un protone partono nel loro viaggio verso la Terra allo stesso tempo. Il protone è registrato 72 ore dopo
-che il fotone. L'energia totale del protone è $9{,}38\ \text{TeV} = 9{,}38 \cdot 10^{12}\ \text{eV}$.
-12. (a) Mostra che l'energia totale del protone è di circa 10.000 volte la sua energia restante. (Punto di riferimento)
-12.b) Calcolare a che distanza dalla Terra si è verificata la supernova. Give your result
-- In anni luce. (5,0 p. d.)
-12.c) Determina quanto tempo il viaggio del protone è durato nel suo frame di riferimento. (punto 2.0)
-Answer section
-12.a)
-Calcoli e spiegazioni
-50° IPhO 2019 - 2° round exam
-Codice: Codice
-16 / 24
-12.b)
-Calcoli e spiegazioni
-Risultato per la distanza dalla Terra a cui si è verificata la supernova:
-12.c)
-Calcoli e spiegazioni
-Risultato per la durata del viaggio del protone nel suo frame di riferimento:
-50° IPhO 2019 - 2° round exam
-Codice: Codice
-17 / 24
+Problema 12: Corsa tra fotone e protone (10 punti) (Idea: Richard Reindl, Thomas Hellerl) In una supernova nella Galassia di Barnard, una galassia vicina della nostra Via Lattea, un fotone e un protone partono contemporaneamente per raggiungere la Terra. Lì, il protone viene registrato 72 ore dopo il fotone. L'energia totale del protone è $9{,}38\ \text{TeV} = 9{,}38 \cdot 10^{12}\ \text{eV}$. 12.a) Dimostra che l'energia totale del protone è circa 10.000 volte la sua energia a riposo. (3,0 punti) 12.b) Calcola a quale distanza dalla Terra si è verificata la supernova. Esprimi il risultato in anni luce. (5,0 punti) 12.c) Determina quanto è durata la corsa del protone nel suo sistema di riferimento. (2,0 punti) Risposta alla sezione 12.a) Calcoli e spiegazioni 50ª IPhO 2019 - 2º turno, esame Codice: Codice 16 / 24 12.b) Calcoli e spiegazioni Risultato per la distanza dalla Terra a cui si è verificata la supernova: 12.c) Calcoli e spiegazioni Risultato per la durata della corsa del protone nel suo sistema di riferimento: 50ª IPhO 2019 - 2º turno, esame Codice: Codice 17 / 24
 
 **Topic:** [[Special Relativity]], [[Astrophysics]]
 **Metodi:** [[Relativistic Energy-Momentum (metodo)|Relativistic Energy-Momentum]], [[Lorentz Transformation (metodo)|Lorentz Transformation]], [[Mass-Energy Equivalence (metodo)|Mass-Energy Equivalence]]
@@ -1266,7 +845,7 @@ Codice: Codice
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="IPhO 2019 — Quesito 13" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/gas"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="IPhO 2019 — Quesito 13" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/gas,topic/thermodynamics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1348,72 +927,7 @@ Graph
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 13 Formazione cloud
-(cfr.
-(idea: Fabian Bühler)
-In una mattina estiva la temperatura dell'aria a livello del suolo è $\vartheta_0 = 13\ ^\circ\text{C}$. Con altezza
-above the ground la temperatura diminuisce, circa di 0,50 kelvin per 100
-metri di altitudine. Supponiamo che questa stratificazione di temperatura dell'aria circostante rimanga
-costante per tutto il giorno.
-A causa della radiazione solare, nel corso delle mattine, i pacchetti di aria a livello di terra sono riscaldati
-e salire verso l'alto. Come essi alzano questi pacchetti di espansione e raffreddare attraverso il
-lavoro che svolgono nel farlo. Il tasso di raffreddamento degli air parcels è $\Gamma_d = 0{,}0098\ \text{K}\,\text{m}^{-1}$. Le parcelle d'aria non continuano più a salire una volta che la loro temperatura è uguale alla temperatura dell'aria circostante.
-13.a) Considerare un parcello d'aria che ha una temperatura di $\vartheta_1 = 18\ ^\circ\text{C}$ a livello di terra. In a
-Grafico comune: si riportano sia la temperatura dell'aria circostante sia quella del
-Massa d'aria in ascesa in funzione dell'altezza sul suolo. - Trama
-l'altezza sull'asse verticale. Determine, dal grafico o calcolatamente,
-a che altezza l'aria del pacco si alza. (8,0 pts.)
-Quando la temperatura in aria raggiunge il cosiddetto punto di rugiada, l'umidità contenuta nel
-L'aria inizia a condensi e forma nuvole. Il punto di dew è
-la temperatura alla quale l'aria di una determinata umidità deve essere raffreddata a pressione costante per consentire la condensazione. Il dew point è pressur-dependent e quindi cambia
-con l'altezza sopra il terreno. Supponiamo che il punto di rugiada nell'aria
-La superficie della Terra è $\vartheta_T = 7{,}0\ ^\circ\text{C}$ e diminuisce con altezza di $\Gamma_T = 0{,}0018\ \text{K}\,\text{m}^{-1}$.
-13.b) Nel corso della mattina appaiono le prime nuvole cumulative. Determine la temperatura
-di parcelli d'aria a livello di terra quando appaiono le prime nuvole cumulative. (5,0 p. d.)
-A causa del latente calore di condensazione rilasciato durante la condensazione, il tasso di raffreddamento dei pacchetti d'aria in ascesa diminuisce a $\Gamma_m = 0{,}0060\ \text{K}\,\text{m}^{-1}$. Nel pomeriggio la temperatura
-di questi parcelli d'aria sulla superficie della Terra è $\vartheta_2 = 26\ ^\circ\text{C}$ e il dew point è ancora a $7{,}0\ ^\circ\text{C}$.
-Alcune nuvole cumulative possono essere viste nel cielo.
-13.c) Determina a che altezza si trova l'insotto delle nuvole e fino a che altezza
-le cime delle nuvole raggiungono. (7,0 p.s.)
-50° IPhO 2019 - 2° round exam
-Codice: Codice
-18 / 24
-Answer section
-13.a)
-Grafico
-Calcoli e spiegazioni
-Risultato per l'altezza fino alla quale il pacchetto d'aria sale:
-50° IPhO 2019 - 2° round exam
-Codice: Codice
-19 / 24
-13.b)
-Calcoli e spiegazioni
-Risultato per la temperatura dei pacchetti d'aria al livello del suolo quando compaiono i primi cumuli:
-13.c)
-Calcoli e spiegazioni
-Risultato per le altezze del lato inferiore e la cima delle nuvole:
-50° IPhO 2019 - 2° round exam
-Codice: Codice
-20 / 24
-Ulteriori fogli di lavoro
-50° IPhO 2019 - 2° round exam
-Codice: Codice
-21 / 24
-Ulteriori fogli di lavoro
-50° IPhO 2019 - 2° round exam
-Codice: Codice
-22 / 24
-Ulteriori fogli di lavoro
-50° IPhO 2019 - 2° round exam
-Codice: Codice
-23 / 24
-Ulteriori fogli di lavoro
-50° IPhO 2019 - 2° round exam
-Codice: Codice
-24 / 24
-Ulteriori fogli di lavoro
-Grafico
-Grafico
+Problema 13 Formazione delle nuvole (20 punti) (Idea: Fabian Bühler) All'alba, in una mattina estiva, la temperatura dell'aria al livello del suolo è $\vartheta_0 = 13\ ^\circ\text{C}$. Con l'aumentare dell'altezza sopra il suolo, la temperatura diminuisce di circa 0,50 kelvin ogni 100 metri di altitudine. Si assuma che questa stratificazione termica dell'aria circostante rimanga costante per l'intera giornata. A causa della radiazione solare, nel corso della mattinata, gli elementi di aria al livello del suolo si riscaldano e salgono verso l'alto. Mentre salgono, questi elementi di aria si espandono e si raffreddano per effetto del lavoro che compiono in tale processo. Il tasso di raffreddamento degli elementi di aria è $\Gamma_d = 0{,}0098\ \text{K}\,\text{m}^{-1}$. Gli elementi di aria smettono di salire non appena la loro temperatura uguaglia quella dell'aria circostante. 13.a) Si consideri un elemento di aria che al livello del suolo ha una temperatura di $\vartheta_1 = 18\ ^\circ\text{C}$. Su un unico grafico, si rappresentino sia la temperatura dell'aria circostante sia quella dell'elemento di aria in ascesa in funzione dell'altezza sopra il suolo. Si riporti l'altezza sull'asse verticale. Si determini, dal grafico o tramite calcolo, fino a che altezza sale l'elemento di aria. (8,0 punti) Quando la temperatura all'interno degli elementi di aria raggiunge il cosiddetto punto di rugiada, l'umidità contenuta nell'aria inizia a condensarsi e si formano le nuvole. Il punto di rugiada è la temperatura a cui l'aria a una data umidità deve essere raffreddata a pressione costante affinché abbia inizio la condensazione. Il punto di rugiada dipende dalla pressione e pertanto varia anche con l'altezza sopra il suolo. Si assuma che il punto di rugiada negli elementi di aria alla superficie terrestre sia $\vartheta_T = 7{,}0\ ^\circ\text{C}$ e che diminuisca con l'altezza di $\Gamma_T = 0{,}0018\ \text{K}\,\text{m}^{-1}$. 13.b) Nel corso della mattinata compaiono i primi cumuli. Si determini la temperatura degli elementi di aria al livello del suolo quando compaiono i primi cumuli. (5,0 punti) A causa del calore latente di condensazione rilasciato durante la condensazione, il tasso di raffreddamento degli elementi di aria in ascesa diminuisce fino a $\Gamma_m = 0{,}0060\ \text{K}\,\text{m}^{-1}$. Nel pomeriggio, la temperatura degli elementi di aria alla superficie terrestre è $\vartheta_2 = 26\ ^\circ\text{C}$ e il punto di rugiada è ancora a $7{,}0\ ^\circ\text{C}$. Ora nel cielo si possono vedere alcuni cumuli. 13.c) Si determini a che altezza si trova la parte inferiore delle nuvole e fino a che altezza arrivano le cime delle nuvole. (7,0 punti) 50ª IPhO 2019 - Esame del 2° turno Codice: Codice 18 / 24 Sezione risposte 13.a) Grafico Calcoli e spiegazioni Risultato per l'altezza fino alla quale il pacchetto d'aria sale: 50ª IPhO 2019 - Esame del 2° turno Codice: Codice 19 / 24 13.b) Calcoli e spiegazioni Risultato per la temperatura dei pacchetti d'aria al livello del suolo quando compaiono i primi cumuli: 13.c) Calcoli e spiegazioni Risultato per le altezze della base e della sommità delle nuvole: 50ª IPhO 2019 - Esame del 2° turno Codice: Codice 20 / 24 Foglio di lavoro aggiuntivo 50ª IPhO 2019 - Esame del 2° turno Codice: Codice 21 / 24 Foglio di lavoro aggiuntivo 50ª IPhO 2019 - Esame del 2° turno Codice: Codice 22 / 24 Foglio di lavoro aggiuntivo 50ª IPhO 2019 - Esame del 2° turno Codice: Codice 23 / 24 Foglio di lavoro aggiuntivo 50ª IPhO 2019 - Esame del 2° turno Codice: Codice 24 / 24 Foglio di lavoro aggiuntivo Grafico Grafico
 
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Physical Modeling (metodo)|Physical Modeling]]

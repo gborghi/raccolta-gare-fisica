@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Russia 2017 — Quesito 1" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Termodinamica,object/block"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Russia 2017 — Quesito 1" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Termodinamica,object/block,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -40,17 +40,7 @@ end on the ice?
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 1. Su un pavimento di ghiaccio
-C'è un ragazzo sulla riva del fiume e c' è un pesante pavimento di ghiaccio con una forma rettangolare e un
-superficie piatta orizzontale. Nuota a velocità costante $v_0$. Il ragazzo spinge una pietra di massa m gliede
-sulla superficie del ghiaccio dal suo bordo. La velocità iniziale della pietra è uguale alla velocità del ghiaccio.
-e è orientata in un angolo $\alpha = 60^\circ$ verso la costa. (come mostrato alla figura 1)
-Figura 1: Problema 1
-Il ragazzo notò che quando la pietra era a distanza h dal bordo più vicino del ghiaccio, la velocità della
-La pietra era minima.
-• Quanto calore Q è stato rilasciato durante il scivolamento della pietra sul pavimento ghiacciato?
-• A che distanza si trova la pietra dal ragazzo sulla riva del fiume al momento del suo scivolamento?
-- Finire sul ghiaccio?
+Problema 1. "Su una superficie di ghiaccio" Sulla riva del fiume c'è un ragazzo e c'è una spessa superficie di ghiaccio di forma rettangolare e con una superficie orizzontale piana. Essa si muove con velocità costante $v_0$. Il ragazzo spinge una pietra di massa m, facendola scivolare sulla superficie del ghiaccio a partire dal bordo. La velocità iniziale della pietra è uguale alla velocità del ghiaccio ed è diretta con un angolo $\alpha = 60^\circ$ rispetto alla riva. (come mostrato nella Figura 1) Figura 1: Problema 1 Il ragazzo ha notato che, quando la pietra si trovava a una distanza h dal bordo più vicino del ghiaccio, la velocità della pietra era minima. • Quanto calore Q è stato liberato durante lo scivolamento della pietra sulla superficie di ghiaccio? • A quale distanza s dal ragazzo sulla riva del fiume si troverà la pietra nel momento in cui terminerà lo scivolamento sul ghiaccio?
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -60,7 +50,7 @@ La pietra era minima.
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Russia 2017 — Quesito 2" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Termodinamica,object/ball,object/pipe-tube"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Russia 2017 — Quesito 2" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Termodinamica,object/ball,object/pipe-tube,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -76,28 +66,23 @@ leave from lower part? Acceleration due to gravity is g.
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Ball (object)|Ball]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Ball (object)|Ball]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1oPnMBTbG7Nbl_6e1TjTvbJdGFlyGLxqP/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 2. Spartire separatamente
-La velocità orizzontale u è stata data a due palle identiche con raggio r. Le palle si muovono più in basso.
-parte del tubo fisso a forma di U (Figura 2). La distanza tra le leg di questo tubo è $h = 1.00\ \text{m}$,
-non c'è attrito nel sistema e l'intervallo tra palle e tubo è trascurabile.
-Qual dovrebbe essere la velocità u che una palla lascerà tubo dalla parte superiore del tubo, ma un altro
-- E' il momento di uscire dalla parte inferiore? L'accelerazione dovuta alla gravità è g.
+Problema 2. "Partenza separata" La velocità orizzontale u è stata impressa a due sfere identiche di raggio r. Le sfere si muovono nella parte inferiore del tubo fisso a forma di U (Figura 2). La distanza tra le "gambe" di questo tubo è $h = 1.00\ \text{m}$; nel sistema non c'è attrito e lo spazio tra le sfere e il tubo è trascurabile. Quale dovrebbe essere la velocità u affinché una sfera esca dal tubo dalla parte superiore, mentre l'altra esca dalla parte inferiore? L'accelerazione di gravità è g.
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Ball (object)|Ball]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Ball (object)|Ball]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1oPnMBTbG7Nbl_6e1TjTvbJdGFlyGLxqP/view)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Russia 2017 — Quesito 3" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Termodinamica,object/tank-container,object/gas"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Russia 2017 — Quesito 3" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Termodinamica,object/tank-container,object/gas,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -120,35 +105,23 @@ evaporated.
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Physical Modeling (metodo)|Physical Modeling]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Gas (object)|Gas]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1oPnMBTbG7Nbl_6e1TjTvbJdGFlyGLxqP/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 3. Dall'Archivio di Lord Kelvin
-Un giorno, esaminando l'archivio di Lord Kelvin, il fisico Buck scoprì un grafico (vedi Figura 3)
-e una nota esplicativa di Kelvin che rivelava che aveva studiato i processi isochorici. A causa di
-Il tempo, l'inchiostro svanì e gli assi delle coordinate scomparvero dal grafico, ma una nota sull'ultimo punto di
-la grafica è sopravvissuta, con la pressione corrispondente $p = 2000\ \text{mmHg}$ e la temperatura $127\ ^\circ\text{C}$. Le pareti e
-Le palle sono piccole. Buck ha capito che il grafico mostra la dipendenza della pressione del contenuto del recipiente su
-la temperatura e c'era qualche altra sostanza oltre all'aria presente che ha subito una fase
-- La transizione. Per scoprire quale fosse la sostanza, Buck calcolò la pressione saturazione del vapore di questo
-sostanza al punto indicato dal marchio di domanda indicato.
-• Che cos'era questa sostanza?
-• Qual è la pressione e la temperatura al punto indicato dal segno di domanda? Giustificare il tuo
-Rispondi. Trova la temperatura del contenuto del recipiente quando il 30% di tutto il liquido del recipiente ha
-- E' evaporato.
+Problema 3. "Dall'Archivio di Lord Kelvin" Un giorno, esaminando l'archivio di Lord Kelvin, il fisico Buck scoprì un grafico (vedi Figura 3) e una nota esplicativa di Kelvin che rivelava che questi aveva studiato processi isocori. Con il passare del tempo, l'inchiostro sbiadì e gli assi coordinati scomparvero dal grafico, ma sopravvisse una nota riguardante l'ultimo punto del grafico, con pressione corrispondente $p = 2000\ \text{mmHg}$ e temperatura $127\ ^\circ\text{C}$. Le pareti e le sfere sono piccole. Buck si rese conto che il grafico mostrava la dipendenza della pressione del contenuto del recipiente dalla temperatura e che, oltre all'aria presente, c'era qualche altra sostanza che subiva una transizione di fase. Per scoprire di quale sostanza si trattasse, Buck calcolò la pressione di vapore saturo di questa sostanza nel punto indicato dal punto interrogativo mostrato. • Qual era questa sostanza? • Quali sono la pressione e la temperatura nel punto indicato dal punto interrogativo? Giustifica la tua risposta. Determina la temperatura del contenuto del recipiente quando il 30% di tutto il liquido presente nel recipiente sia evaporato.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Physical Modeling (metodo)|Physical Modeling]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Gas (object)|Gas]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1oPnMBTbG7Nbl_6e1TjTvbJdGFlyGLxqP/view)
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Russia 2017 — Quesito 4" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Termodinamica,object/capacitor,object/switch,object/battery"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Russia 2017 — Quesito 4" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Termodinamica,object/capacitor,object/switch,object/battery,topic/circuits,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -174,16 +147,7 @@ polarity of ammeters are shown in Figure 4. In all cases the initial charge of c
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 4. Un ponte con diodi e condensatori
-Circuito elettrico (Figura 4) è costituito da tre condensatori identici (e ideali) con una capacità $C_1 = C_2 = C_3 = C$,
-due diodi identici, due ammetri ideali, uno switch e una sorgente di tensione regolabile.
-La dipendenza della corrente dalla tensione è mostrata nella figura 5.
-Figura 4: Problema 4
-• La tensione di sorgente deve essere $3U_0$. Quanto calore rilascerà quando chiuderemo il interruttore K?
-• La tensione di origine deve essere $U = U(t)$ come mostrato alla figura 6. Il interruttore K rimane sempre chiuso.
-Trova la dipendenza delle correnti $I_1(t)$ e $I_2(t)$ negli ammetri $A_1$ e $A_2$ con il tempo. Segna un grafico
-che indica $I_1(t)$ e $I_2(t)$ con punti caratteristici sul grafico. Polarità della fonte e
-La polarità degli ammetri è mostrata nella figura 4. In tutti i casi la carica iniziale dei condensatori è di 0.
+Problema 4. "Un ponte con diodi e condensatori" Il circuito elettrico (Figura 4) è costituito da tre condensatori identici (e ideali) con capacità $C_1 = C_2 = C_3 = C$, due diodi identici, due amperometri ideali, un interruttore e una sorgente di tensione regolabile. La dipendenza della corrente dalla tensione è quella mostrata nella Figura 5. Figura 4: Problema 4 • Sia $3U_0$ la tensione fornita dalla sorgente. Quanto calore si libererà quando chiudiamo l'interruttore K? • Sia $U = U(t)$ la tensione fornita dalla sorgente, come mostrato nella Figura 6. L'interruttore K rimane sempre chiuso. Determinare la dipendenza, in funzione del tempo, delle correnti $I_1(t)$ e $I_2(t)$ negli amperometri $A_1$ e $A_2$. Disegnare uno schema grafico che indichi $I_1(t)$ e $I_2(t)$, mostrando i punti caratteristici sul grafico. La polarità della sorgente e la polarità degli amperometri sono mostrate nella Figura 4. In tutti i casi, la carica iniziale dei condensatori è 0.
 
 **Topic:** [[Circuits]], [[Electrostatics]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -193,7 +157,7 @@ La polarità degli ammetri è mostrata nella figura 4. In tutti i casi la carica
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Russia 2017 — Quesito 5" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Termodinamica,object/resistor"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Russia 2017 — Quesito 5" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Termodinamica,object/resistor,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -218,7 +182,10 @@ in Figure 8), the ohmmeter’s reading will display a value of $R_x$.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 5. “Ohm-m-m...”
-Il circuito elettrico (Figura 7) è composto da ohmmetri identici e un resistore con resistenza $R = 1\ \text{k}\Omega$. Tutti gli ohmmetri sono collegati in modo tale che per i dispositivi con numero dispari il terminale contrassegnato dal segno positivo si trovi sulla sinistra, mentre per quelli con numero pari si trovi in alto. Determinare le letture del primo, quarto e tredicesimo ohmmetro.
+Problema 5. “Ohm-m-m...” Il circuito elettrico (Figura 7) è costituito dagli stessi ohmmetri e da un resistore con resistenza $R = 1\ \text{k}\Omega$. Tutti gli ohmmetri della Figura 5: Problema 5 sono collegati in modo tale che, per i dispositivi con numero dispari, il terminale contrassegnato dal segno più si trovi a sinistra, mentre per quelli con numero pari si trovi in alto. Determinate le letture del primo, del quarto e del tredicesimo ohmmetro. Nota: Si consideri un ohmmetro costituito da una sorgente di tensione costante ideale U, da un resistore con resistenza $R = 1\ \text{k}\Omega$ e da un amperometro ideale collegati in serie (Figura 8). Quando si collega una resistenza all'ohmmetro, quest'ultimo ne calcola la resistenza in base al valore indicato dall'amperometro. Quindi, se colleghiamo un certo $R_x$ (come nella Figura 8), la lettura dell'ohmmetro mostrerà il valore $R_x$.
 
-Nota: Si consideri che un ohmmetro è costituito da una sorgente di tensione continua ideale U, da un resistore con resistenza $R = 1\ \text{k}\Omega$ e da un amperometro ideale collegati in serie (Figura 8). Quando si collega una resistenza all’ohmmetro, questo calcola il valore della sua resistenza in base al valore indicato dall’amperometro. Pertanto, se si collega una resistenza $R_x$ (come nella Figura 8), la lettura dell’ohmmetro mostrerà un valore di $R_x$.
+**Topic:** [[Circuits]]
+**Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Symmetry Argument (metodo)|Symmetry Argument]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Resistor (object)|Resistor]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1oPnMBTbG7Nbl_6e1TjTvbJdGFlyGLxqP/view)

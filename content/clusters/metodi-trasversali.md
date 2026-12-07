@@ -5,8 +5,6 @@ concept_id: cluster_metodi_trasversali
 tags:
   - graph/cluster
 ---
-<img class="concept-icon" src="../static/concept-icons/metodi-trasversali.svg" alt="" loading="lazy">
-
 
 
 *Area* — **263** problemi · **1** topic.

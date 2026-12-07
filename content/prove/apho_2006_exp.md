@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2006 — Sperimentale — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/thermodynamics,argomento/termodinamica,difficolta/4,multidisciplina/mono,object/calorimeter,object/cylinder"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2006 — Sperimentale — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/thermodynamics,argomento/termodinamica,difficolta/4,multidisciplina/mono,object/calorimeter,object/cylinder,topic/mathematics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -128,107 +128,102 @@ $$c_{Al}\ (\mathrm{J/(kg\cdot K)}) = \beta\cdot c_{Al}\ (\mathrm{arb.\ units}).$
 
 <div class="qlang-split" data-lang="it"></div>
 
-*Questo problema sperimentale è costituito da due parti correlate.*
+*Questo problema sperimentale è composto da due parti collegate.*
 
-### Parte 1  Misura del calore specifico dell'alluminio nell'intervallo di temperatura $45\,^\circ\mathrm{C} - 65\,^\circ\mathrm{C}$. (10 punti)
+### Parte 1 — Misurazione del calore specifico dell'alluminio nell'intervallo di temperatura $45\,^\circ\mathrm{C} - 65\,^\circ\mathrm{C}$. (10 punti)
 
-In questa parte è possibile utilizzare le seguenti attrezzature **ONLY**:
+In questa parte, puoi utilizzare **SOLO** il seguente equipaggiamento:
 
 ![[_attachments/APhO_2006_exp/APhO_2006_exp_p0_f1.png]]
 
-1. una tazza di plastica con un tappo che ha un buco per il termometro;
-2. Un termometro digitale con precisione $0.1\,^\circ\mathrm{C}$; la temperatura del sensore (10) è mostrata sul display superiore e il display inferiore mostra la temperatura della stanza. Non premere il pulsante max/min: premere il pulsante max/min cambia le letture tra i valori corrente, massimo e minimo. Se la temperatura dell'acqua supera $70\,^\circ\mathrm{C}$, il termometro mostra "H" che indica che è fuori dalla sua gamma. **Avvertimento: non utilizzare il termometro per misurare la temperatura del nitrogeno liquido! Il termometro può essere utilizzato solo nella parte 1.**
-3. un cilindro in alluminio con buco;
-4. Scale elettroniche con precisione $1\ \mathrm{g}$; assicurarsi che le scale siano situate su una superficie piatta. Il pulsante Tare/Zero serve come On/Off e imposta la lettura zero delle scale. Non premere altri pulsanti. Nota: le scale si spegnono automaticamente dopo un po' di tempo; devi riattivarle e ripristinare la lettura zero delle scale. Presi la parte superiore delle scale ogni 50 secondi circa per evitare l'interruzione automatica delle scale.
-5. Un timer digitale; premendo il pulsante sinistro si sposta il timer dalla modalità Clock alla modalità Stopwatch. In modalità Stopwatch il pulsante medio serve come Stop/Start e il pulsante destro serve come Reset.
-6. colla Dewar con acqua calda;
-7. un vaso per l'acqua usata;
-8. carta di tracciatura (2 pagine);
-9. - Piatti di filo.
+1. Un bicchiere di plastica con un tappo che presenta un foro per il termometro;
+2. Un termometro digitale con precisione di $0.1\,^\circ\mathrm{C}$; la temperatura del sensore (10) viene visualizzata sul display superiore, mentre il display inferiore mostra la temperatura ambiente. Non premere il pulsante max/min: premendo il pulsante max/min le letture vengono alternate tra i valori attuale, massimo e minimo. Se la temperatura dell'acqua supera $70\,^\circ\mathrm{C}$, il termometro visualizza "H", a indicare che la temperatura è al di fuori dell'intervallo di misura. **AVVERTENZA: NON UTILIZZARE IL TERMOMETRO PER MISURARE LA TEMPERATURA DELL'AZOTO LIQUIDO! IL TERMOMETRO PUÒ ESSERE UTILIZZATO SOLO NELLA PARTE 1.**
+3. Un cilindro di alluminio con un foro;
+4. Bilancia elettronica con precisione di $1\ \mathrm{g}$; assicurarsi che la bilancia sia posizionata su una superficie piana. Il pulsante Tara/Zero funge da accensione/spegnimento e imposta la lettura zero della bilancia. Non premere altri pulsanti. Nota: la bilancia si spegne automaticamente dopo un certo periodo; è necessario riaccenderla e reimpostare la lettura zero della bilancia. Premere la parte superiore della bilancia circa ogni 50 secondi per evitare che la bilancia si spenga automaticamente.
+5. Un timer digitale; premendo il pulsante sinistro, il timer passa dalla modalità Orologio alla modalità Cronometro. In modalità Cronometro, il pulsante centrale funge da Stop/Avvia, mentre il pulsante destro funge da Reset.
+6. Flacone Dewar con acqua calda;
+7. Un barattolo per l'acqua usata;
+8. Carta millimetrata (per grafici) (2 pagine);
+9. Pezzi di filo.
 
-I risultati della misurazione del calore specifico dell'alluminio saranno utilizzati nella parte 2 del problema sperimentale.
+I risultati della misurazione del calore specifico dell'alluminio saranno utilizzati nella Parte 2 del problema sperimentale.
 
-Il calore specifico dell'alluminio deve essere determinato dal confronto di due curve sperimentali:
+Il calore specifico dell'alluminio dovrebbe essere determinato dal confronto di due curve sperimentali:
 
-1. la curva di raffreddamento dell'acqua calda in una tazza di plastica senza cilindro di alluminio (primo esperimento);
-2. la curva di raffreddamento dell'acqua calda in una tazza di plastica con il cilindro di alluminio immerso (secondo esperimento).
+1. la curva di raffreddamento dell'acqua calda in una tazza di plastica senza il cilindro di alluminio (il primo esperimento);
+2. la curva di raffreddamento dell'acqua calda in una tazza di plastica con il cilindro di alluminio immerso (il secondo esperimento).
 
-Il calore specifico dell'acqua è indicato:
-$$c_w = 4.20\ \mathrm{kJ/(kg\cdot K)}.$$
+Il calore specifico dell'acqua è dato: $$c_w = 4.20\ \mathrm{kJ/(kg\cdot K)}.$$
 
-Densità dell'acqua:
-$$\rho_w = 1.00\cdot 10^{3}\ \mathrm{kg/m^3}.$$
+Densità dell'acqua: $$\rho_w = 1.00\cdot 10^{3}\ \mathrm{kg/m^3}.$$
 
-Densità dell'alluminio:
-$$\rho_{Al} = 2.70\cdot 10^{3}\ \mathrm{kg/m^3}.$$
+Densità dell'alluminio: $$\rho_{Al} = 2.70\cdot 10^{3}\ \mathrm{kg/m^3}.$$
 
-**Avvertimento:** Fai molta attenzione con l' acqua calda. Ricorda che l'acqua a temperatura $T > 50\,^\circ\mathrm{C}$ può causare ustioni. **Non utilizzare azoto liquido in questa parte!**
+**Attenzione:** Fai molta attenzione con l'acqua calda. Ricorda che l'acqua alla temperatura di $T > 50\,^\circ\mathrm{C}$ può causare ustioni. **NON UTILIZZARE AZOTO LIQUIDO IN QUESTA PARTE!**
 
-##### Il compito
+#### Il compito
 
-**1a) [1 punto]** Derivare teoricamente un'espressione per il calore specifico dell'alluminio $c_{Al}$ in termini di quantitativi misurati sperimentalmente: massa $m_1$ di acqua calda nel primo esperimento, massa $m_2$ di acqua calda nel secondo esperimento, massa $m$ del cilindro di alluminio e rapporto di capacità termiche $K = C_1/C_2$, dove $C_1$ è la capacità termica dell'acqua nel primo esperimento e $C_2$ è la capacità termica combinata dell'acqua e del cilindro di alluminio nel secondo esperimento.
+**1a) [1 punto]** Deriva teoricamente un'espressione per il calore specifico dell'alluminio $c_{Al}$ in funzione delle grandezze misurate sperimentalmente: la massa $m_1$ dell'acqua calda nel primo esperimento, la massa $m_2$ dell'acqua calda nel secondo esperimento, la massa $m$ del cilindro di alluminio e il rapporto tra le capacità termiche $K = C_1/C_2$, dove $C_1$ è la capacità termica dell'acqua nel primo esperimento e $C_2$ è la capacità termica complessiva dell'acqua e del cilindro di alluminio nel secondo esperimento.
 
-Nella parte 1b) e 1c) si effettuano misure per determinare $K$. Le parti 1b) e 1c) devono essere eseguite con tappi chiusi. Supponiamo che in questo caso lo scambio di calore del contenuto della tazza con l'ambiente dipenda linearmente dalla differenza di temperatura. Il coefficiente di linearità dipende solo dal livello dell'acqua nella tazza. Assicurarsi che il cilindro in alluminio sia completamente immerso nell'acqua nella parte 1c). Puoi trascurare la capacità di calore della tazza.
+Nelle parti 1b) e 1c) effettuerete delle misurazioni per determinare $K$. Le parti 1b) e 1c) devono essere eseguite con i tappi chiusi. Si assuma che, in questo caso, lo scambio termico tra il contenuto della tazza e l'ambiente dipenda linearmente dalla differenza tra le loro temperature. Il coefficiente di linearità dipende unicamente dal livello dell'acqua nella tazza. Assicuratevi che, nella parte 1c), il cilindro di alluminio sia completamente immerso nell'acqua. Potete trascurare la capacità termica della tazza.
 
-**1b) [1,5 punti]** Eseguire il primo esperimento  indagare la relazione tra la temperatura dell'acqua $T_1$ e il tempo $t$ nella gamma di temperature da $45\,^\circ\mathrm{C}$ a $65\,^\circ\mathrm{C}$. Fornire una tabella di misurazioni. Scrivere il valore di $m_1$ sulla scheda delle risposte.
+**1b) [1,5 punti]** Esegui il primo esperimento: indaga la relazione tra la temperatura dell'acqua $T_1$ e il tempo $t$ nell'intervallo di temperature da $45\,^\circ\mathrm{C}$ a $65\,^\circ\mathrm{C}$. Fornisci una tabella delle misurazioni. Scrivi il valore di $m_1$ sul foglio delle risposte.
 
-**1c) [1,5 punti]** Eseguire il secondo esperimento  studiare la relazione tra la temperatura dell'acqua con il cilindro di alluminio $T_2$ e il tempo $t$ nella gamma di temperature da $45\,^\circ\mathrm{C}$ a $65\,^\circ\mathrm{C}$. Fornire una tabella di misurazioni. Scrivere i valori di $m_2$ e $m$ sulla scheda delle risposte.
+**1c) [1,5 punti]** Esegui il secondo esperimento: indaga la relazione tra la temperatura dell'acqua con il cilindro di alluminio $T_2$ e il tempo $t$ nell'intervallo di temperature da $45\,^\circ\mathrm{C}$ a $65\,^\circ\mathrm{C}$. Fornisci una tabella delle misurazioni. Scrivi i valori di $m_2$ e $m$ sul foglio delle risposte.
 
-**1d) [4 punti]** Utilizzare grafici per determinare il rapporto tra le capacità termiche $K = C_1/C_2$ e l'incertezza $\Delta K$. Scrivere i valori di $K$ e $\Delta K$ sulla scheda delle risposte.
+**1d) [4 punti]** Utilizzare i grafici per determinare il rapporto delle capacità termiche $K = C_1/C_2$ e l'incertezza $\Delta K$. Scrivere i valori di $K$ e $\Delta K$ sul foglio delle risposte.
 
-**1e) [2 punti]** Determinare il valore numerico di $c_{Al}$ e stimare l'incertezza della misura $\Delta c_{Al}$. Scrivere i valori di $c_{Al}$ e $\Delta c_{Al}$ sulla scheda delle risposte.
+**1e) [2 punti]** Determina il valore numerico di $c_{Al}$ e stima l'incertezza di misura $\Delta c_{Al}$. Scrivi i valori di $c_{Al}$ e $\Delta c_{Al}$ sul foglio delle risposte.
 
-### Parte 2  Misura del calore latente specifico dell'evaporazione dell'azoto liquido. (10 punti)
+### Parte 2 — Misura del calore latente specifico di evaporazione dell'azoto liquido. (10 punti)
 
-In questa parte si può utilizzare le seguenti attrezzature:
+In questa parte puoi utilizzare il seguente equipaggiamento:
 
 ![[_attachments/APhO_2006_exp/APhO_2006_exp_p3_f1.png]]
 
-1. una tazza di stirofona con cappuccio;
-2. colla Dewar con azoto liquido;
-3. un cilindro in alluminio con un buco (punto 3, parte 1);
-4. Scale elettroniche con precisione $1\ \mathrm{g}$ (punto 4, parte 1);
-5. Un timer digitale (punto 5, parte 1);
-6. carta di tracciatura (2 pagine);
-7. - Piatti di filo.
+1. Una tazza di polistirolo con il coperchio;
+2. Fiasca di Dewar con azoto liquido;
+3. Un cilindro di alluminio con un foro (elemento 3, Parte 1);
+4. Bilance elettroniche con precisione di $1\ \mathrm{g}$ (articolo 4, Parte 1);
+5. Un timer digitale (elemento 5, Parte 1);
+6. Carta millimetrata (per grafici) (2 pagine);
+7. Pezzi di filo.
 
-Il calore specifico latente dell'evaporazione dell'acqua è ben noto, mentre raramente dobbiamo affrontare uno dei principali gas atmosferici, l'azoto, nella sua forma liquida. La temperatura di ebollizione dell'azoto liquido sotto pressione atmosferica normale è molto bassa,
-$$T_N = 77\ \mathrm{K} = -196\,^\circ\mathrm{C}.$$
+Il calore latente specifico di evaporazione dell'acqua è ben noto, mentre raramente dobbiamo avere a che fare con uno dei principali gas atmosferici, l'azoto, nella sua forma liquida. La temperatura di ebollizione dell'azoto liquido a pressione atmosferica normale è molto bassa, $$T_N = 77\ \mathrm{K} = -196\,^\circ\mathrm{C}.$$
 
-In questo esperimento vi viene chiesto di misurare il calore specifico latente dell'evaporazione dell'azoto. A causa dello scambio di calore con l'ambiente, l'azoto in una tazza di stufato si evapora e la sua massa diminuisce a un certo ritmo. Quando un cilindro di alluminio viene inizialmente immerso a temperatura ambiente nell'azoto, l'azoto bollirà violentamente fino a quando la temperatura del campione di alluminio raggiungerà la temperatura dell'azoto liquido. L'evoluzione finale breve di una certa quantità di azoto vaporizzato dalla tazza indica che l'alluminio ha smesso di raffreddarsi. Dopo che l'alluminio raggiunge la temperatura dell'azoto, l'evaporazione dell'azoto continuerà.
+In questo esperimento ti viene chiesto di misurare il calore latente specifico di evaporazione dell'azoto. A causa dello scambio termico con l'ambiente, l'azoto contenuto in una tazza di polistirolo espanso evapora e la sua massa diminuisce a un certo tasso. Quando un cilindro di alluminio, inizialmente alla temperatura ambiente, viene immerso nell'azoto, l'azoto bollirà violentemente finché la temperatura del campione di alluminio non raggiungerà la temperatura dell'azoto liquido. L'ultima breve espulsione di una certa quantità di azoto vaporizzato dalla tazza indica che l'alluminio ha smesso di raffreddarsi: questa espulsione è causata dalla scomparsa dello strato di vapore tra l'alluminio e l'azoto. Dopo che l'alluminio ha raggiunto la temperatura dell'azoto, l'evaporazione dell'azoto continuerà.
 
-Quando si considera una vasta gamma di temperature, si può osservare che il calore specifico dell'alluminio $c_{Al}$ dipende dalla temperatura assoluta. Il grafico del calore specifico dell'alluminio in unità arbitrarie rispetto alla temperatura è mostrato nella figura. 1. Per normalizzare questa curva in unità assolute, utilizzare il risultato della misurazione del calore specifico nell'intervallo di temperatura $45\,^\circ\mathrm{C}-65\,^\circ\mathrm{C}$ nella parte 1.
+Considerando un ampio intervallo di temperature, si può osservare che il calore specifico dell'alluminio $c_{Al}$ dipende dalla temperatura assoluta. Il grafico del calore specifico dell'alluminio, espresso in unità arbitrarie, in funzione della temperatura è mostrato nella Fig. 1. Utilizzare il risultato della misurazione del calore specifico nell'intervallo di temperatura $45\,^\circ\mathrm{C}-65\,^\circ\mathrm{C}$ della Parte 1 per normalizzare questa curva in unità assolute.
 
 ![[_attachments/APhO_2006_exp/APhO_2006_exp_p4_f1.png]]
 
-*Fig. 1. Relazione tra il calore specifico dell'alluminio in unità arbitrarie e la temperatura.*
+*Fig. 1. La relazione tra il calore specifico dell'alluminio, espresso in unità arbitrarie, e la temperatura.*
 
-**Avvertimenti:**
+**Avvertenze:**
 
-1. L'azoto liquido ha una temperatura $T_N = -196\,^\circ\mathrm{C}$. Per evitare il congelamento non toccare l'azoto o gli oggetti che sono stati a contatto con l'azoto. Assicurati di tenere lontani i tuoi oggetti di metallo personali come gioielli, orologi per polso, ecc.
-2. Non inserire elementi irrilevanti nell'azoto;
-3. Fai attenzione quando metti il cilindro di alluminio nell'azoto liquido per evitare sporgimenti o fuoriuscite.
+1. L'azoto liquido ha una temperatura di $T_N = -196\,^\circ\mathrm{C}$. Per prevenire le congelazioni, non toccare l'azoto né gli oggetti che sono stati a contatto con l'azoto. Assicurati di tenere a distanza i tuoi effetti personali in metallo, come gioielli, orologi da polso, ecc.
+2. Non mettere alcun elemento irrilevante nell'azoto;
+3. Fai attenzione quando inserisci il cilindro di alluminio nell'azoto liquido, per evitare getti improvvisi o fuoriuscite.
 
-##### Il compito
+#### Il compito
 
-**2a) [3 punti]** Misurare la velocità di evaporazione dell'azoto in una tazza di stufato con tappo chiuso e misurare la massa di azoto evaporato durante il raffreddamento del cilindro di alluminio (il cilindro di alluminio è caricato attraverso un buco nel calice).
+**2a) [3 punti]** Misura la velocità di evaporazione dell'azoto in una tazza di polistirolo espanso con coperchio chiuso, e misura la massa di azoto evaporato durante il raffreddamento del cilindro di alluminio (il cilindro di alluminio viene caricato attraverso un foro nella tazza).
 
-Proseguire in modo seguente. Mettete la tazza di stirofona sulle scale, versate circa $250\ \mathrm{g}$ di azoto liquido in essa, aspettate circa 5 minuti e iniziate a effettuare le misure. Dopo che una certa quantità di azoto evapora, immergere il cilindro di alluminio nella tazza  questo causerà un violento bollire. Dopo che il cilindro di alluminio si raffredda alla temperatura dell'azoto, l'evaporazione si calma. Si deve continuare a prendere le misure in questo regime per circa 5 minuti fino a quando una quantità aggiuntiva di azoto evapora. Durante tutto il processo si registrano le letture delle scale $M(t)$ in funzione del tempo.
+Procedere nel modo seguente. Posizionare il bicchiere di polistirolo sulla bilancia, versarvi circa $250\ \mathrm{g}$ di azoto liquido, attendere circa 5 minuti e poi iniziare a effettuare le misurazioni. Dopo che una certa quantità di azoto si sarà evaporata, immergere il cilindro di alluminio nel bicchiere: ciò provocherà un'ebollizione violenta. Quando il cilindro di alluminio si sarà raffreddato fino alla temperatura dell'azoto, l'evaporazione si calmerà. Si dovranno continuare le misurazioni in questa condizione per circa 5 minuti, finché non si sarà evaporata un'ulteriore quantità di azoto. Durante l'intero processo, registrare le letture della bilancia $M(t)$ in funzione del tempo.
 
-**In nessun caso si deve toccare il cilindro di alluminio dopo essere stato sommerso in nitrogeno liquido.**
+IN NESSUN CASO SI DEVE TOCCARE IL CILINDRO DI ALLUMINIO DOPO CHE È STATO IMMERSO NELL'AZOTO LIQUIDO.
 
-Nella relazione, indicare una tabella di $M(t)$ e $m_N(t)$, dove $m_N(t)$ è la massa dell'azoto evaporatore.
+Nel tuo rapporto, fornisci una tabella di $M(t)$ e $m_N(t)$, in cui $m_N(t)$ rappresenta la massa dell'azoto evaporato.
 
-**2b) [1 punto]** Usando i risultati delle misurazioni di $M(t)$ in 2a), tracciare il grafico della massa di azoto evaporatore $m_N$ rispetto al tempo $t$. Il grafico deve illustrare tutte e tre le fasi del processo  i periodi di calma prima e dopo l'immersione dell'alluminio e il violento bollire dell'azoto.
+**2b) [1 punto]** Utilizzando i risultati delle misurazioni di $M(t)$ in 2a), tracciare il grafico della massa di azoto evaporato $m_N$ in funzione del tempo $t$. Il grafico deve illustrare tutte e tre le fasi del processo: i periodi di quiete prima e dopo l'immersione dell'alluminio, e l'ebollizione violenta dell'azoto.
 
-**2c) [3.0 punti]** Determina dal grafico la massa $m_N^{Al}$ di azoto evaporata solo a causa dello scambio di calore con il cilindro in alluminio, poiché viene raffreddato dalla temperatura ambiente alla temperatura di azoto liquido. Per questo è necessario tenere conto dello scambio di calore con l'ambiente attraverso la tazza prima, durante e dopo il raffreddamento dell'alluminio. Scrivere il valore di $m_N^{Al}$ e la sua incertezza $\Delta m_N^{Al}$ sulla scheda delle risposte.
+**2c) [3,0 punti]** Determina dal grafico la massa $m_N^{Al}$ di azoto evaporato esclusivamente a causa dello scambio termico con il cilindro di alluminio, mentre quest'ultimo viene raffreddato dalla temperatura ambiente alla temperatura dell'azoto liquido. Per farlo, devi tenere conto dello scambio termico con l'ambiente attraverso la tazza prima, durante e dopo il raffreddamento dell'alluminio. Scrivi sul foglio delle risposte il valore di $m_N^{Al}$ e la sua incertezza $\Delta m_N^{Al}$.
 
-**2d) [0,5 punti]** Utilizzando il risultato della misurazione del calore specifico dell'alluminio nella gamma di temperatura di $45\,^\circ\mathrm{C} - 65\,^\circ\mathrm{C}$ (parte 1), normalizzare il grafico della relazione tra calore specifico dell'alluminio e temperatura da unità arbitrarie a unità assolute. Nella scheda delle risposte è indicato il valore del coefficiente $\beta$ di conversione da unità arbitrarie a unità assolute:
-$$c_{Al}\ (\mathrm{J/(kg\cdot K)}) = \beta\cdot c_{Al}\ (\mathrm{arb.\ units}).$$
+**2d) [0,5 punti]** Utilizzando il risultato della misurazione del calore specifico dell'alluminio nell'intervallo di temperatura di $45\,^\circ\mathrm{C} - 65\,^\circ\mathrm{C}$ (Parte 1), normalizza il grafico della relazione tra il calore specifico dell'alluminio e la temperatura, passando da unità arbitrarie a unità assolute. Sulla scheda delle risposte, scrivi il valore del coefficiente $\beta$ di conversione da unità arbitrarie a unità assolute: $$c_{Al}\ (\mathrm{J/(kg\cdot K)}) = \beta\cdot c_{Al}\ (\mathrm{arb.\ units}).$$
 
-**2e) [2,5 punti]** Usando i risultati della misurazione della massa di azoto evaporato a causa del raffreddamento del cilindro di alluminio e il grafico normalizzato del rapporto tra calore specifico e temperatura, si determina il calore latente specifico di evaporazione $\lambda$ dell'azoto. Scrivere il valore di $\lambda$ e la sua incertezza $\Delta\lambda$ sulla scheda delle risposte.
+**2e) [2,5 punti]** Utilizzando i risultati della misura della massa di azoto evaporato a causa del raffreddamento del cilindro di alluminio e il grafico normalizzato della relazione tra calore specifico e temperatura, determina il calore latente specifico di evaporazione dell'azoto $\lambda$. Scrivi sul foglio delle risposte il valore di $\lambda$ e la sua incertezza $\Delta\lambda$.
 
-Buona fortuna e bella figura!
+*Buona fortuna e stai bene!*
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1ktwwv09_I0mr-aG1tiCAonBijKMC4dLt/view)
 **Topic:** [[Thermodynamics]], [[Mathematics]]

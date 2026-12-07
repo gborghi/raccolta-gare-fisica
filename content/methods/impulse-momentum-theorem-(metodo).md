@@ -5,8 +5,6 @@ concept_id: method_impulse-momentum_theorem
 tags:
   - graph/method
 ---
-<img class="concept-icon" src="../static/concept-icons/impulse-momentum-theorem-metodo.svg" alt="" loading="lazy">
-
 
 
 *Method* — **383** problemi/quesiti.

@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2011 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2011 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics,topic/thermodynamics,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -209,177 +209,126 @@ são respectivamente:
 
 Il corpo umano e la fisica
 
-Una ricerca condotta dal Ministero della Salute mostra che l'obesità è aumentata nei brasiliani.
-Il tasso di obesità è attualmente superiore al 13% degli adulti, con un tasso più alto tra le donne (13,6%) che tra i giovani.
-uomini (12,4%). Nel 2006, quando è stata presentata la prima edizione dello studio
-Rischio e protezione per malattie croniche da indagine telefonica (VIGITEL), l'11.4% dei brasiliani era
-- I bambini sono obesi. Nel 2007 tale indice è salito al 12,9%.
-L'obesità nelle donne era in tendenza a stabilizzarsi nelle ricerche precedenti
-(VIGITEL 2006 e 2007) e ora c'è un aumento significativo (tabella 1). È molto preoccupante, afferma la
-Il Consiglio europeo ha adottato una decisione che prevede che il Consiglio europeo di sicurezza sociale, che si occupa di un'organizzazione comune di sicurezza sociale, debba essere responsabile della gestione delle malattie non trasmissibili e delle malattie gravi, sia in materia di sicurezza che di sicurezza.
- Storicamente, abbiamo notato un cambiamento molto significativo nel peso corporeo del brasiliano e
-- In fretta. La ricerca dello studio nazionale della spesa familiare (ENDEF) condotta in Brasile nel 1975 ha mostrato che il costo delle spese familiari è stato
-che il 2,8% degli uomini e il 7,8% delle donne erano obesi. Nel 2002, dati della ricerca sui bilanci
-Famiglie hanno osservato che l'obesità raggiungeva l'8,8% degli uomini e il 12,7% delle donne. Questi dati
-"Il nostro lavoro è di riassumere che il nostro lavoro è un'importante operazione di ricerca e di sviluppo.
-L'indice dei brasiliani in sovrappeso è rimasto stabile negli ultimi tre anni. Tra i
-Gli adulti delle 26 capitali e del Distretto federale, il 43,3% sono sopra il peso. La frequenza tra gli uomini è
-più elevati: 47,3% sono in sovrappeso, mentre 39,5% sono in questa fascia.
-L'eccesso di peso è diagnosticato con il BMI,
-tra peso e quadrato di altezza. Se tale indice raggiunge un valore pari o superiore a 25 $\text{kg/m}^2$, vi è un eccesso
-peso. L'obesità è diagnosticata quando l'indice raggiunge o supera i 30 $\text{kg/m}^2$.
+Una ricerca condotta dal Ministero della Salute mostra che l'obesità è aumentata tra i brasiliani. Attualmente, il 13% degli adulti è obeso, con un tasso più elevato tra le donne (13,6%) che tra gli uomini (12,4%). Nel 2006, quando fu presentata la prima edizione dello studio Vigilância de Fatores de Risco e Proteção para Doenças Crônicas Por Inquérito Telefônico (VIGITEL), l'11,4% dei brasiliani era obeso. Nel 2007, tale tasso è salito al 12,9%. "Nelle ricerche precedenti (VIGITEL 2006 e 2007), l'obesità femminile mostrava una tendenza alla stabilizzazione e ora si registra un aumento significativo (tabella 1). È molto preoccupante", afferma Deborah Malta, coordinatrice generale per le Malattie e i Disturbi Non Trasmissibili del Ministero della Salute. "Storicamente, abbiamo osservato un cambiamento molto marcato e rapido nel profilo del peso corporeo dei brasiliani. La ricerca Estudo Nacional de Despesa Familiar (ENDEF), condotta in Brasile nel 1975, ha mostrato che il 2,8% degli uomini e il 7,8% delle donne erano obesi. Nel 2002, i dati della Pesquisa de Orçamentos Familiares hanno indicato che l'obesità riguardava l'8,8% degli uomini e il 12,7% delle donne. Questi dati confermano il processo di transizione nutrizionale che il Paese sta attraversando", afferma Malta. Il tasso di brasiliani in sovrappeso, invece, è rimasto stabile negli ultimi tre anni. Tra gli adulti delle 26 capitali e del Distretto Federale, il 43,3% ha un peso eccessivo. La frequenza è maggiore tra gli uomini: il 47,3% di loro ha un peso eccessivo, mentre il 39,5% delle donne rientra in questa fascia. Il sovrappeso viene diagnosticato sulla base dell'Indice di Massa Corporea (IMC), ottenuto dal rapporto tra il peso e il quadrato dell'altezza. Se tale indice raggiunge un valore pari o superiore a 25 $\text{kg/m}^2$, c'è sovrappeso. L'obesità viene diagnosticata quando l'indice raggiunge o supera i 30 $\text{kg/m}^2$.
 
-Leggi attentamente le istruzioni qui sotto:
-01) Questo test è rivolto esclusivamente agli studenti del 9° anno di scuola elementare e del 1° anno di scuola elementare.
-anno di scuola superiore. Contiene trenta domande.
-02) I bambini del 9° anno devono scegliere liberamente 20 domande da risolvere.
-03) Gli studenti del primo anno devono anche scegliere 20 domande da risolvere,
-a meno che non siano state poste le domande 01, 02, 03, 04 e 05.
-04) Ogni domanda contiene cinque alternative, di cui solo una è corretta.
-05) L'alternativa ritenuta corretta deve essere indicata nella scheda delle risposte.
-06) La scheda di risposte con l'identificazione del studente si trova all'ultima pagina
-di questo libro e deve essere consegnato alla fine della prova.
-07) La durata di questo esame è di quattro ore e il studentino deve rimanere in sala per il
-almeno 90 minuti.
-09) È vietato l'uso di qualsiasi tipo di calcolatore e di cellulare.
+LEGGETE ATTENTAMENTE LE ISTRUZIONI SOTTO RIPORTATE: 01) Questa prova è destinata esclusivamente agli alunni del 9º anno della scuola primaria e del 1º anno della scuola secondaria di secondo grado. Contiene trenta quesiti. 02) Gli alunni del 9º anno devono scegliere liberamente venti quesiti da risolvere. 03) Anche gli alunni del 1º anno devono scegliere venti quesiti da risolvere, escludendo i quesiti 01, 02, 03, 04 e 05. 04) Ogni quesito presenta cinque opzioni, di cui solo una è corretta. 05) L'opzione ritenuta corretta deve essere segnata sul Foglio delle Risposte. 06) Il Foglio delle Risposte con l'identificazione dell'alunno si trova nell'ultima pagina di questo quaderno e dovrà essere consegnato al termine della prova. 07) La durata di questa prova è di quattro ore; l'alunno dovrà rimanere in aula per almeno novanta minuti. 09) È vietato l'uso di qualsiasi tipo di calcolatrice e di telefoni cellulari.
 
-Utilizzare quando necessario:
-$g = 10\ \text{m/s}^2$ (accelerazione gravitazionale locale)
-$\pi = 3$ ; $1\ \text{cal} = 4{,}2\ \text{J}$
-Fase 1
-Prova per studenti di 9° e 1° anno
+Usa quando necessario: $g = 10\ \text{m/s}^2$ (accelerazione di gravità locale) $\pi = 3$ ; $1\ \text{cal} = 4{,}2\ \text{J}$ 1ª fase Prova per gli alunni degli anni 9º e 1º
 
-Il programma di ricerca è stato sviluppato in un'area di ricerca e di ricerca.
-E' stato un'esperienza di grande successo.
+http://portal.saude.gov.br/portal/aplicacoes/reportagensespeciais/default.cfm?pg=dspdetalhes&id_area=124 &co_noticia=10078 (fonte)
 
-Tabella 1  Classificazione dell'indice di massa corporea (IMC)
+Tabella 1 – Classificazione dell'Indice di Massa Corporea (IMC)
 
-| IMC ($\text{kg/m}^2$) | Classificação |
+| IMC ($\text{kg/m}^2$) | Classificazione |
 | --- | --- |
-♬ < 18.5 ♬ Magrezza ♬
-♬ 18,5-24,9 ♬ Salute ♬
- 25-29.9  Overweight 
-▸ 30-34,9 ▸ Obesità Grado I
-▸ 35-39.9 ▸ Obesità di secondo grado ▸
-| $\geq 40$ | Obesidade Grau III |
+| < 18,5 | Sottopeso |
+| 18,5‐24,9 | Peso sano |
+| 25‐29,9 | Sovrappeso |
+| 30‐34,9 | Obesità di 1° grado |
+| 35‐39,9 | Obesità di 2° grado |
+| $\geq 40$ | Obesità di 3° grado |
 
-Le domande 01-03 sono basate sul testo e sulla tabella 1.
+Le domande da 1 a 3 si basano sul testo e sulla tabella 1.
 
-01) Sapendo che 1 kg = 1.000 g e 1 m = 100 cm, la unità di IMC in $\text{g/m}^2$ è:
+01) Sapendo che 1 kg = 1.000 g e 1 m = 100 cm, l'unità di IMC in $\text{g/m}^2$ è:
 - **A.** $10^1\ \text{g/cm}^2$
 - **B.** $10^2\ \text{g/cm}^2$
 - **C.** $10^3\ \text{g/cm}^2$
 - **D.** $10^{-1}\ \text{g/cm}^2$
 - **E.** $10^{-2}\ \text{g/cm}^2$
 
-02) Secondo la tabella precedente, una persona con IMC $2\ \text{g/cm}^2$ è diagnosticata come:
-- **A** Salutevole
+02) Secondo la tabella sopra, una persona con un IMC pari a $2\ \text{g/cm}^2$ viene diagnosticata come:
+- **A.** Sano
 - **B.** Sovrappeso
-- **C.** Obesità Grado I
-- **D.** Obesità di grado II
+- **C.** Obesità di Grado I
+- **D.** Obesità di Grado II
 - **E.** Obesità di grado III
 
-03) Un paziente di 1,70 m di altezza è stato diagnosticato come morbido obeso con IMC di $42\ \text{kg/m}^2$.
-Calcola quanti chili deve perdere per essere diagnosticato come una persona sana (da
-secondo la tabella 1) con IMC di $24\ \text{kg/m}^2$:
+03) Un paziente alto 1,70 m è stato diagnosticato come obeso morboso con un IMC pari a $42\ \text{kg/m}^2$.
+Calcola quanti chilogrammi deve perdere affinché venga diagnosticato come persona sana (secondo la tabella 1) con un IMC pari a $24\ \text{kg/m}^2$:
 - **A.** 36 kg
 - **B.** 43 kg
 - **C.** 52 kg
 - **D.** 61 kg
 - **E.** 70 kg
 
-Le domande 04 e 05 riguardano il testo seguente:
-Nella natura le fonti di energia più comuni sono le sostanze chimiche. Per il cibo e la maggior parte dei combustibili,
-l'energia chimica viene convertita attraverso il processo di ossidazione. In macchine il processo di ossidazione
-produce energia termica che viene parzialmente convertita in lavoro o in altre forme di energia. Al di fuori
-in animali il processo di ossidazione è più complesso, ma può anche comportare energia termica o
-lavoro. L'uomo ha bisogno di circa 2000 kcal al giorno per poter rifornire i suoi
-necessità di base. Ma se consumiamo più energia di quanto abbiamo bisogno, questa viene immagazzinata in
-forma di grasso, un'altra fonte di energia chimica.
+Le domande 04 e 05 si riferiscono al testo seguente: In natura, le fonti di energia più comuni sono quelle chimiche. Per gli alimenti e per la maggior parte dei combustibili, l'energia chimica viene convertita attraverso il processo di ossidazione. Nelle macchine, il processo di ossidazione produce energia termica che viene parzialmente convertita in lavoro o in altre forme di energia. Negli animali, il processo di ossidazione è più complesso, ma può comunque dare origine a energia termica o a lavoro. L'essere umano deve consumare circa 2000 kcal al giorno per poter soddisfare i propri bisogni di base. Tuttavia, se consumiamo più energia di quanta ne abbiamo bisogno, questa viene immagazzinata sotto forma di grasso, un'altra fonte di energia chimica.
 
-04) La potenza media di un essere umano durante il giorno è di circa:
+04) La potenza media di un essere umano durante il giorno è approssimativamente:
 - **A.** 100 W
 - **B.** 200 W
 - **C.** 300 W
 - **D.** 400 W
 - **E.** 500 W
 
-In una passeggiata si consumano circa 4,0 kcal/min. Se una persona consuma 1000 kcal in più in
-la sua dieta quotidiana, per non ingrassare deve camminare per giorno intorno a:
-- **A** 1 ora e 30 minuti
-- **B** 2 ore e 40 minuti
-- **C** 3 ore e 20 minuti
-- **D** 4 ore e 10 minuti
-- **E** 5 ore e 15 minuti
+05) Durante una passeggiata, si consumano circa 4,0 kcal/min. Se una persona assume 1000 kcal in più in
+La sua dieta quotidiana: per non ingrassare, deve camminare ogni giorno per circa:
+- **A.** 1 ora e 30 minuti
+- **B.** 2 h e 40 min
+- **C.** 3 h e 20 min
+- **D.** 4 h e 10 min
+- **E.** 5 h e 15 min
 
-Le domande 06 e 07 riguardano il testo seguente:
-I piloti di F1 subiscono un rigoroso allenamento fisico per sopportare gli effetti delle enormi
-Accelerazioni durante la gara. Tra le parti del corpo del pilota, la parte che soffre di più
-forza G è la musculatura del collo che subisce accelerazioni dell'ordine della grandezza del valore di gravità
-(g) terrestri. Ma la forza G, dal punto di vista della meccanica newtonica, non è una forza, ma solo una forza.
-un effetto dell'inerzia sul pilota.
+Le domande 06 e 07 si riferiscono al testo seguente: I piloti di F1 seguono un rigoroso allenamento fisico per sopportare gli effetti delle enormi accelerazioni durante la gara. Tra le parti del corpo del pilota, quella che subisce maggiormente gli effetti della cosiddetta "forza G" è la muscolatura del collo, che subisce accelerazioni dell'ordine di grandezza del valore della gravità terrestre (g). Tuttavia, dal punto di vista della meccanica newtoniana, la "forza G" non è una forza, ma semplicemente un effetto dell'inerzia sul pilota.
 
-06) In base al testo e alle sue conoscenze in fisica, segna l'alternativa falsa.
-(a) Inerzia è la tendenza di un corpo a rimanere a riposo o in movimento reticolo
-Uniforme, a meno che non subisca l'azione di una forza esterna.
+06) Secondo il testo e le proprie conoscenze di fisica, segnare l'opzione falsa.
+(a) L'inerzia è la tendenza che un corpo ha a rimanere in quiete o a muoversi di moto rettilineo.
+uniforme, a meno che non sia sottoposto all'azione di una forza esterna.
 - **B.** La massa di un corpo è la misura quantitativa della sua inerzia.
-- **C.** Accelerando in linea retta, il pilota viene premuto contro il banco della macchina.
-- **D.** Quando la macchina gira intorno al centro della curva, il pilota tende a continuare il suo movimento in
+- **C.** Quando accelera su una traiettoria rettilinea, il pilota viene spinto contro il sedile dell'auto.
+- **D.** Quando il carro vira contornando il centro della curva, il pilota tende a continuare il proprio movimento nella
 direzione tangenziale.
-(e) Quando si fa la curva, il pilota ha la sensazione di essere spinto verso il centro della curva in direzione
-radial.
+(e) Durante la virata, il pilota ha la sensazione di essere spinto verso il centro della virata in direzione
+radiale.
 
-07) Una vettura di F1 entra in una curva di radius pari a 50 m a velocità pari a 180 km/h. L'accelerazione
-il collare del pilota (in termini di g) è:
+07) Un'auto di F1 entra in una curva di raggio pari a 50 m con una velocità pari a 180 km/h. L'accelerazione
+la forza subita dal collo del pilota (in g) è:
 - **A.** 4g
 - **B.** 5g
 - **C.** 6g
 - **D.** 7g
 - **E.** 8g
 
-La tabella seguente presenta informazioni sullo sviluppo ideale di un uomo. Utilizzare i dati
-per rispondere alle domande del 08 al 15.
+La tabella sottostante presenta informazioni sullo sviluppo ideale di un uomo. Utilizza i dati per rispondere alle domande da 08 a 15.
 
 Tabella 2
 
-#Età #Alto #Cinque centimetri #Massa #Cilogrammi #Cilogrammi #Cilogrammi #Cilogrammi #Cilogrammi #Cilogrammi #Cilogrammi #Cilogrammi #Cilogrammi #Cilogrammi #Cilogrammi #Cilogrammi #Cilogrammi #Cilogrammi #Cilogrammi #Cilogrammi #Cilogrammi #Cilogrammi #Cilogrammi #Cilogrammi #Cilogrammi #Cilogrammi #Cilogrammi #Cilogrammi #Cilogrammi #Cilogrammi #Cilogrammi #Cilogrammi #Cilogrammi #Cilogrammi #Cilogrammi #Cilogrammi #Cilogrammi
+| Età | Altezza (cm) | Massa (kg) |
 | --- | --- | --- |
-# Nascite # 50,6 # 3,400
-➡️3 mesi ➡️60,4 ➡️5,720 ➡️
-♬ Sei mesi ♬ 66,4 ♬ 7,580 ♬
-➡️9 mesi ➡️71,2 ➡️90,070 ➡️
-➡️12 mesi ➡️75,2 ➡️10.070 ➡️
-➡️6 anni ➡️117.5 ➡️21.910 ➡️
-➡️12 anni ➡️149,6 ➡️38,280 ➡️
-♬ 18 anni ♬ 174,5 ♬ 63,050 ♬
+| Nascita | 50,6 | 3,400 |
+| 3 mesi | 60,4 | 5,720 |
+| 6 mesi | 66,4 | 7,580 |
+| 9 mesi | 71,2 | 9,070 |
+| 12 mesi | 75,2 | 10,070 |
+| 6 anni | 117,5 | 21,910 |
+| 12 anni | 149,6 | 38,280 |
+| 18 anni | 174,5 | 63,050 |
 
-Fonte: Misure estratte dagli studi sulla salute del bambino e dello sviluppo del Dipartimento di Sanità e di Sviluppo
-Salute Materna e Infantile della Harvard School of Public Health. Il programma di formazione professionale è stato sviluppato in un'area di formazione professionale.
+Fonte: Misure tratte dagli studi sulla Salute dello Sviluppo Infantile del Dipartimento di Salute Materno-Infantile della Harvard School of Public Health. http://www.portalis.co.pt/tabela-decrescimento-infantil-meninos/ (marzo 2011)
 
-08) È corretto affermare che il primo anno di vita del bambino è:
-- **A** Ha cresciuto a 35,2 cm e ha ingrassato 4,17 kg
-- **B.** Ha cresciuto a 28,3 cm e ha ingrassato 7,36 kg
-- **C.** È cresciuto a 24,6 cm e ha ingrassato 6,67 kg
-- **D.** Ha cresciuto di 12,5 cm e ha ingrassato 3,85 kg
-- **E.** Ha cresciuto a 19,1 cm e ha ingrassato 2,92 kg
+08) Riguardo al primo anno di vita del bambino, è corretto affermare:
+- **A.** È cresciuto di 35,2 cm e ha preso 4,17 kg
+- **B.** È cresciuto di 28,3 cm e ha preso 7,36 kg
+- **C.** È cresciuto di 24,6 cm e ha preso 6,67 kg
+- **D.** È cresciuto di 12,5 cm e ha preso 3,85 kg
+- **E.** È cresciuto di 19,1 cm e ha preso 2,92 kg.
 
-09) Considera che l'essere umano si sviluppa uniformemente nel corso del tempo (questo è solo un'attività che si sviluppa in modo uniforme).
-un approccio). I tassi di crescita e di aumento del peso medi da nascita a 18 anni
-sono rispettivamente:
+09) Si consideri che il essere umano si sviluppa in modo uniforme nel corso del tempo (questo è solo
+un approccio). I tassi medi di aumento di peso e di crescita dalla nascita fino ai 18 anni sono rispettivamente:
 - **A.** 3,3 kg/anno e 6,9 cm/anno
 - **B.** 4,6 kg/anno e 7,5 cm/anno
 - **C.** 5,4 kg/anno e 8,4 cm/anno
-- **D** 6,8 kg/anno e 9,6 cm/anno
+- **D.** 6,8 kg/anno e 9,6 cm/anno
 - **E.** 7,9 kg/anno e 11,3 cm/anno
 
-10) La legge di crescita è data dall'equazione temporale ($t$ è misurata in anni e $h$ in cm):
+10) La legge di crescita è data dall'equazione temporale ($t$ si misura in anni e $h$ in cm):
 - **A.** $h(t) = 28{,}6 + 11{,}3\,t$
 - **B.** $h(t) = 50{,}6 + 9{,}6\,t$
 - **C.** $h(t) = 36{,}7 + 8{,}4\,t$
 - **D.** $h(t) = 44{,}2 + 7{,}5\,t$
 - **E.** $h(t) = 50{,}6 + 6{,}9\,t$
 
-11) La legge di aumento di peso viene data dall'equazione temporale ($t$ è misurata in anni e $m$ in kg):
+11) La legge di aumento di peso è data dall'equazione temporale ($t$ si misura in anni e $m$ in kg):
 - **A.** $m(t) = 3{,}4 + 5{,}4\,t$
 - **B.** $m(t) = 2{,}8 + 7{,}9\,t$
 - **C.** $m(t) = 5{,}6 + 4{,}6\,t$
@@ -394,46 +343,28 @@ sono rispettivamente:
 
 <div class="qlang-split" data-lang="en"></div>
 
-THE HUMAN BODY AND PHYSICS
+The Human Body and Physics
 
-Research carried out by the Ministry of Health shows that obesity has increased among Brazilians.
-Currently, 13% of adults are obese, with the rate being higher among women (13.6%) than among men (12.4%). In 2006, when the first edition of the study Surveillance of Risk and Protective Factors for Chronic Diseases by Telephone Survey (VIGITEL) was presented, 11.4% of Brazilians were obese. In 2007, this rate rose to 12.9%.
-"Obesity in women had been on a trend of stabilization in previous surveys (VIGITEL 2006 and 2007) and, now, there is a significant increase (table 1). It is very worrying," states the general coordinator of Noncommunicable Diseases and Injuries of the Ministry of Health, Deborah Malta.
-"Historically, we observe a very pronounced and rapid change in the body weight pattern of Brazilians. The National Household Expenditure Study (ENDEF) carried out in Brazil in 1975 showed that 2.8% of men and 7.8% of women were obese. In 2002, data from the Household Budget Survey indicated that obesity affected 8.8% of men and 12.7% of women. These data confirm the process of nutritional transition that the country is undergoing," states Malta.
-The rate of Brazilians who are overweight, however, has remained stable over the last three years. Among adults in the 26 capitals and the Federal District, 43.3% are above their ideal weight. The frequency among men is higher: 47.3% of them are overweight, while 39.5% of women are in that range.
-Being overweight is diagnosed based on the Body Mass Index (BMI), obtained by the ratio between weight and the square of height. If this index reaches a value equal to or greater than 25 $\text{kg/m}^2$, there is excess weight. Obesity is diagnosed when the index reaches or exceeds 30 $\text{kg/m}^2$.
+Research conducted by the Ministry of Health shows that obesity has increased among Brazilians. Currently, 13% of adults are obese, with the rate higher among women (13.6%) than among men (12.4%). In 2006, when the first edition of the Surveillance of Risk and Protective Factors for Chronic Diseases by Telephone Survey (VIGITEL) study was presented, 11.4% of Brazilians were obese. In 2007, this rate rose to 12.9%. "In previous surveys (VIGITEL 2006 and 2007), obesity among women had been showing a trend toward stabilization, and now there is a marked increase (Table 1). This is very concerning," says Deborah Malta, General Coordinator of Noncommunicable Diseases and Conditions at the Ministry of Health. "Historically, we have observed a very pronounced and rapid shift in the body weight pattern among Brazilians. The National Study of Family Expenditure (ENDEF), conducted in Brazil in 1975, showed that 2.8% of men and 7.8% of women were obese. In 2002, data from the Family Budget Survey indicated that obesity affected 8.8% of men and 12.7% of women. These data confirm the nutritional transition process that the country is undergoing," says Malta. Meanwhile, the rate of overweight Brazilians has remained stable over the past three years. Among adults in the 26 state capitals and the Federal District, 43.3% are overweight. The prevalence is higher among men: 47.3% of men are overweight, while 39.5% of women are in that range. Overweight is diagnosed using the Body Mass Index (BMI), which is obtained by dividing weight by the square of height. If this index reaches a value equal to or greater than 25 $\text{kg/m}^2$, the person is overweight. Obesity is diagnosed when the index reaches or exceeds 30 $\text{kg/m}^2$.
 
-READ THE INSTRUCTIONS BELOW CAREFULLY:
-01) This exam is intended exclusively for students in the 9th grade of elementary school and the 1st year of high school. It contains thirty questions.
-02) Students in the 9th grade must freely choose twenty questions to solve.
-03) Students in the 1st year must also choose twenty questions to solve, excluding questions 01, 02, 03, 04 and 05.
-04) Each question contains five alternatives, of which only one is correct.
-05) The alternative judged correct must be marked on the Answer Sheet.
-06) The Answer Sheet with the student's identification is on the last page of this booklet and must be handed in at the end of the exam.
-07) The duration of this exam is four hours, and the student must remain in the room for at least ninety minutes.
-09) The use of any type of calculators and cell phones is prohibited.
+READ THE INSTRUCTIONS BELOW CAREFULLY: 01) This test is intended exclusively for students in the 9ºth year of elementary school and the 1ºth year of secondary school. It contains thirty questions. 02) Students in the 9ºth year must freely choose twenty questions to answer. 03) Students in the 1ºth year must also choose twenty questions to answer, excluding questions 01, 02, 03, 04, and 05. 04) Each question has five options, of which only one is correct. 05) The option deemed correct must be marked on the Answer Sheet. 06) The Answer Sheet with the student's identification is on the last page of this booklet and must be submitted at the end of the test. 07) This test lasts four hours, and the student must remain in the room for at least ninety minutes. 09) The use of any type of calculator or mobile phone is prohibited.
 
-Use when necessary:
-$g = 10\ \text{m/s}^2$ (local gravitational acceleration)
-$\pi = 3$ ; $1\ \text{cal} = 4{,}2\ \text{J}$
-1st phase
-Exam for students in the 9th and 1st years
+When necessary: $g = 10\ \text{m/s}^2$ (local gravitational acceleration) $\pi = 3$ ; $1\ \text{cal} = 4{,}2\ \text{J}$ 1st Phase of the Exam for Students in 9º and 1º Years
 
-http://portal.saude.gov.br/portal/aplicacoes/reportagensespeciais/default.cfm?pg=dspdetalhes&id_area=124
-&co_noticia=10078 (source)
+http://portal.saude.gov.br/portal/aplicacoes/reportagensespeciais/default.cfm?pg=dspdetalhes&id_area=124 &co_noticia=10078 (source)
 
 Table 1 – Classification of Body Mass Index (BMI)
 
-| BMI ($\text{kg/m}^2$) | Classification |
+| IMC ($\text{kg/m}^2$) | Classification |
 | --- | --- |
 | < 18.5 | Underweight |
 | 18.5‐24.9 | Healthy |
 | 25‐29.9 | Overweight |
-| 30‐34.9 | Obesity Grade I |
-| 35‐39.9 | Obesity Grade II |
-| $\geq 40$ | Obesity Grade III |
+| 30‐34.9 | Obesity Class I |
+| 35‐39.9 | Obesity Class II |
+| $\geq 40$ | Obesity Class III |
 
-Questions 01 to 03 are based on the text and on table 1.
+Questions 1 to 3 are based on the text and Table 1.
 
 01) Knowing that 1 kg = 1,000 g and 1 m = 100 cm, the unit of BMI in $\text{g/m}^2$ is:
 - **A.** $10^1\ \text{g/cm}^2$
@@ -447,18 +378,17 @@ Questions 01 to 03 are based on the text and on table 1.
 - **B.** Overweight
 - **C.** Obesity Grade I
 - **D.** Obesity Grade II
-- **E.** Obesity Grade III
+- **E.** Grade III Obesity
 
-03) A patient 1.70 m tall was diagnosed as morbidly obese with a BMI equal to $42\ \text{kg/m}^2$.
-Calculate how many kilograms he must lose in order to be diagnosed as a healthy person (according to table 1) with a BMI equal to $24\ \text{kg/m}^2$:
+03) A patient who is 1.70 m tall was diagnosed with morbid obesity, with a BMI of $42\ \text{kg/m}^2$.
+Calculate how many kilograms he must lose for him to be diagnosed as a healthy person (according to Table 1) with a BMI equal to $24\ \text{kg/m}^2$:
 - **A.** 36 kg
 - **B.** 43 kg
 - **C.** 52 kg
 - **D.** 61 kg
 - **E.** 70 kg
 
-Questions 04 and 05 refer to the text below:
-In nature, the most common sources of energy are chemical. For foods and most fuels, chemical energy is converted through the oxidation process. In machines, the oxidation process produces thermal energy that is partially converted into work or other forms of energy. In animals, the oxidation process is more complex, but it can also result in thermal energy or work. Human beings need to consume about 2000 kcal per day to meet their basic needs. However, if we consume more energy than we need, it is stored in the form of fat, another source of chemical energy.
+Questions 04 and 05 refer to the text below: In nature, the most common sources of energy are chemical. For food and most fuels, chemical energy is converted through the oxidation process. In machines, the oxidation process produces thermal energy, which is partially converted into work or other forms of energy. In animals, the oxidation process is more complex, but it can also result in thermal energy or work. Humans need to consume about 2000 kcal per day in order to meet their basic needs. However, if we consume more energy than we need, it is stored in the form of fat, another source of chemical energy.
 
 04) The average power of a human being during the day is approximately:
 - **A.** 100 W
@@ -467,25 +397,28 @@ In nature, the most common sources of energy are chemical. For foods and most fu
 - **D.** 400 W
 - **E.** 500 W
 
-05) On a walk we spend about 4.0 kcal/min. If a person consumes 1000 kcal more in their daily diet, in order not to gain weight they should walk per day about:
+05) While walking, we burn about 4.0 kcal/min. If a person consumes 1000 kcal more in
+Their daily diet: to avoid gaining weight, they should walk for about: per day
 - **A.** 1 h and 30 min
 - **B.** 2 h and 40 min
 - **C.** 3 h and 20 min
 - **D.** 4 h and 10 min
 - **E.** 5 h and 15 min
 
-Questions 06 and 07 refer to the text below:
-F1 drivers undergo rigorous physical training to withstand the effects of enormous accelerations during the race. Among the parts of the driver's body, the one that suffers most from the effects of the so-called
-"G-force" is the neck musculature, which undergoes accelerations on the order of magnitude of Earth's gravity (g). However, the "G-force" from the point of view of Newtonian mechanics is not a force, but merely an effect of inertia on the driver.
+Questions 06 and 07 refer to the text below: F1 drivers undergo rigorous physical training to withstand the effects of the enormous accelerations during the race. Among the driver's body parts, the one most affected by the so-called "G-force" is the neck muscles, which experience accelerations on the order of the value of Earth's gravity (g). However, from the perspective of Newtonian mechanics, "G-force" is not a force but merely an effect of inertia on the driver.
 
-06) According to the text and your knowledge of physics, mark the false alternative.
-(a) Inertia is the tendency a body has to remain at rest or in uniform rectilinear motion, unless it is acted upon by an external force.
+06) According to the text and your knowledge of physics, indicate the false option.
+(a) Inertia is the tendency of a body to remain at rest or in rectilinear motion.
+uniform, unless acted upon by an external force.
 - **B.** The mass of a body is the quantitative measure of its inertia.
 - **C.** When accelerating in a straight line, the driver is pressed against the car seat.
-- **D.** When the car turns around the center of the curve, the driver tends to continue his motion in the tangential direction.
-(e) When taking the curve, the driver has the sensation of being pushed toward the center of the curve in the radial direction.
+- **D.** When the car turns while rounding the center of the curve, the driver tends to continue their motion in the
+Tangential direction.
+(e) When executing the turn, the pilot has the sensation of being pushed toward the center of the turn in the direction
+radial.
 
-07) An F1 car enters a curve with a radius equal to 50 m at a speed equal to 180 km/h. The acceleration undergone by the driver's neck (in terms of g) is:
+07) An F1 car enters a curve with a radius of 50 m at a speed of 180 km/h. The acceleration
+suffered by the pilot's neck (in terms of g) is:
 - **A.** 4g
 - **B.** 5g
 - **C.** 6g
@@ -507,33 +440,39 @@ Table 2
 | 12 years | 149.6 | 38.280 |
 | 18 years | 174.5 | 63.050 |
 
-Source: Measurements extracted from the studies of the Child Development Health of the Department of
-Maternal and Child Health of the Harvard School of Public Health. http://www.portalis.co.pt/tabela-decrescimento-infantil-meninos/ (March 2011)
+Source: Measurements taken from the Child Development Health studies of the Department of Maternal and Child Health at the Harvard School of Public Health. http://www.portalis.co.pt/tabela-decrescimento-infantil-meninos/ (March 2011)
 
-08) About the baby's first year of life, it is correct to state:
+08) Regarding the baby's first year of life, it is correct to state:
 - **A.** Grew 35.2 cm and gained 4.17 kg
 - **B.** Grew 28.3 cm and gained 7.36 kg
 - **C.** Grew 24.6 cm and gained 6.67 kg
 - **D.** Grew 12.5 cm and gained 3.85 kg
 - **E.** Grew 19.1 cm and gained 2.92 kg
 
-09) Consider that the human being develops uniformly over time (this is only an approximation). The average rates of weight gain and growth from birth to 18 years are respectively:
+09) Assume that the human being develops uniformly over time (this is merely
+an approximation). The average rates of weight gain and growth from birth to age 18 are respectively:
 - **A.** 3.3 kg/year and 6.9 cm/year
 - **B.** 4.6 kg/year and 7.5 cm/year
 - **C.** 5.4 kg/year and 8.4 cm/year
 - **D.** 6.8 kg/year and 9.6 cm/year
 - **E.** 7.9 kg/year and 11.3 cm/year
 
-10) The growth law is given by the temporal equation ($t$ is measured in years and $h$ in cm):
+10) The growth law is given by the time equation ($t$ is measured in years and $h$ in cm):
 - **A.** $h(t) = 28{,}6 + 11{,}3\,t$
 - **B.** $h(t) = 50{,}6 + 9{,}6\,t$
 - **C.** $h(t) = 36{,}7 + 8{,}4\,t$
 - **D.** $h(t) = 44{,}2 + 7{,}5\,t$
 - **E.** $h(t) = 50{,}6 + 6{,}9\,t$
 
-11) The weight gain law is given by the temporal equation ($t$ is measured in years and $m$ in kg):
+11) The weight-gain law is given by the time equation ($t$ is measured in years and $m$ in kg):
 - **A.** $m(t) = 3{,}4 + 5{,}4\,t$
 - **B.** $m(t) = 2{,}8 + 7{,}9\,t$
 - **C.** $m(t) = 5{,}6 + 4{,}6\,t$
 - **D.** $m(t) = 3{,}4 + 3{,}3\,t$
 - **E.** $m(t) = 4{,}2 + 6{,}8\,t$
+
+**Topic:** [[Newtonian Mechanics]], [[Thermodynamics]], [[Order-of-Magnitude Estimation]]
+**Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
+**Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1orfxgDPJI-XcMFYb_r1jJxdaUZK9KekJ/view)

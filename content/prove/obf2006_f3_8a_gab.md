@@ -11,6 +11,11 @@ pdf: gare di altri paesi/Brasile/2006-2011/OBF2006_F3_8a_gab.pdf
 cluster: Gravitazione e Astrofisica
 n_problemi: '8'
 tags:
+  - topic/oscillations-e-waves
+  - topic/newtonian-mechanics
+  - topic/gravitation
+  - topic/thermodynamics
+  - topic/geometric-optics
   - kg/prova
   - anno/2006
   - paese/Brasile

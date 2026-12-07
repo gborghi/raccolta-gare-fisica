@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2012 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/satellite,object/planet"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2012 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/satellite,object/planet,topic/gravitation,topic/newtonian-mechanics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -59,31 +59,27 @@ Tal como se ha dicho anteriormente, para pasar a la órbita elíptica se acciona
 
 **P1.- Cambiamento di orbita di un satellite artificiale.**
 
-Un satellite artificiale, di massa $M$, descrive un'orbita circolare ad un'altezza $h$ sulla superficie terrestre.
+Un satellite artificiale, di massa $M$, descrive un'orbita circolare a un'altitudine $h$ sopra la superficie della Terra.
 
-**a)** Deduce l'espressione del modulo di velocità del satellite, $V_1$, e calcola il suo valore, nonché quello del suo periodo di rivoluzione, $T$.
+**a)** Deduci l'espressione del modulo della velocità del satellite, $V_1$, e calcola il suo valore, nonché quello del suo periodo di rivoluzione, $T$.
 
-Quando il satellite è nella posizione indicata nella figura 1.a, mediante un motore di razzo che si attiva per un breve intervallo di tempo, il modulo di velocità è aumentato di un $0{,}250\%$, mantenendo la sua direzione e senso, cioè $V_2 = \alpha V_1$ con $\alpha = 1{,}0025$. Di conseguenza, il satellite passa dall'orbita circolare iniziale all'orbita elliptica della figura 1.b, il cui punto di culmine è $A$.
+Quando il satellite si trova nella posizione indicata nella figura 1.a, mediante un motore a razzo che viene attivato per un breve intervallo di tempo, il modulo della sua velocità viene aumentato di $0{,}250\%$, mantenendo la sua direzione e il suo verso, cioè $V_2 = \alpha V_1$ con $\alpha = 1{,}0025$. Di conseguenza, il satellite passa dall'orbita circolare iniziale all'orbita ellittica della figura 1.b, la cui apogeo è il punto $A$.
 
-**b)** Deduce le espressioni del modulo di velocità, $V_A$, e della sua altezza sulla superficie terrestre, $h_A$, all'apoggio $A$, e ne calcola i valori.
+**b)** Deduci le espressioni del modulo della velocità, $V_A$, e della sua altezza sopra la superficie della Terra, $h_A$, all'apogeo $A$, e calcola i loro valori.
 
-Come già detto, per passare in orbita elliptica si attiva il motore della razza che brucia rapidamente una massa di combustibile $\Delta m = M/50$. I gas di combustione sono espulsi in direzione parallela alla velocità del satellite e in direzione opposta, con una velocità modulare $v_J$ relativa al satellite nella sua orbita circolare iniziale. Il processo è rappresentato nella figura 2.
+Come si è detto in precedenza, per passare all'orbita ellittica si aziona il motore a razzo, che brucia rapidamente una massa di combustibile $\Delta m = M/50$. I gas di combustione vengono espulsi in direzione parallela alla velocità del satellite e in verso opposto, con una velocità di modulo $v_J$, rispetto al satellite nella sua orbita circolare iniziale. Il processo è rappresentato nella figura 2.
 
-**c)** Determina $v_J$ affinché la velocità del satellite all'inizio dell'orbita elliptica sia la $V_2$ indicata, e calcola il suo valore.
+**c)** Determina $v_J$ in modo che la velocità del satellite all'inizio dell'orbita ellittica sia la $V_2$ indicata, e calcola il suo valore.
 
-**Dati:**
-- Radio della Terra: $R_T = 6{,}37 \times 10^6\ \text{m}$
-- Accelerazione gravitatoria: $g = 9{,}81\ \text{m/s}^2$
-- Massa del satellite con il suo combustibile: $M = 1{,}25 \times 10^3\ \text{kg}$
-- Altitudine del satellite all'inizio del cambio di orbita: $h = 2{,}80 \times 10^5\ \text{m}$
+**Dati:** - Raggio della Terra: $R_T = 6{,}37 \times 10^6\ \text{m}$ - Accelerazione di gravità: $g = 9{,}81\ \text{m/s}^2$ - Massa del satellite con il suo carburante: $M = 1{,}25 \times 10^3\ \text{kg}$ - Altezza del satellite all'inizio del cambio di orbita: $h = 2{,}80 \times 10^5\ \text{m}$
 
 <!--fig:start-->
 ![[_attachments/2012 primera_prueba_2012/2012 primera_prueba_2012_p2_f1.png]]
-*Orbit circolari ed ellittici satellitari Fig 1a 1b*
+*Orbite satellitari circolari ed ellittiche Fig. 1a 1b*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2012 primera_prueba_2012/2012 primera_prueba_2012_p2_f2.png]]
-*Diagramma dell'impulso di lancio del razzo Fig. 2*
+*Diagramma dell'impulso di sparo del razzo, Fig. 2*
 <!--fig:end-->
 
 **Topic:** [[Gravitation]], [[Newtonian Mechanics]], [[Conservation of Momentum]]
@@ -94,25 +90,21 @@ Come già detto, per passare in orbita elliptica si attiva il motore della razza
 
 <div class="qlang-split" data-lang="en"></div>
 
-**P1.- Cambio de órbita de un satélite artificial.**
+**P1.- Change of orbit of an artificial satellite.**
 
-An artificial satellite, with a mass of $M$, describes a circular orbit at a height $h$ above the Earth's surface.
+An artificial satellite with a mass of $M$ follows a circular orbit at an altitude of $h$ above the Earth's surface.
 
-**a)** Subtracts the expression of the satellite's speed module, $V_1$, and calculates its value, as well as its revolution period, $T$.
+**a)** Derive the expression for the magnitude of the satellite's velocity, $V_1$, and calculate its value, as well as the value of its orbital period, $T$.
 
-Cuando el satélite se encuentra en la posición indicada en la figura 1.a, mediante un motor cohete que se acciona durante un breve intervalo de tiempo, se incrementa el módulo de su velocidad un $0{,}250\%$, manteniendo su dirección y sentido, es decir $V_2 = \alpha V_1$ con $\alpha = 1{,}0025$. As a consequence, the satellite changes from the initial circular orbit to the elliptical orbit in Figure 1.b, the apex of which is the point $A$.
+When the satellite is in the position indicated in Figure 1.a, a rocket motor that is activated for a brief interval of time increases the magnitude of its velocity by $0{,}250\%$, while its direction and sense are maintained—that is, $V_2 = \alpha V_1$ with $\alpha = 1{,}0025$. As a result, the satellite transitions from the initial circular orbit to the elliptical orbit shown in Figure 1.b, whose apogee is point $A$.
 
-**b)** Subtracts the expressions of the speed module, $V_A$, and its height above the Earth's surface, $h_A$, at the apex $A$, and calculates their values.
+**b)** Derive the expressions for the magnitude of the velocity, $V_A$, and its altitude above the Earth's surface, $h_A$, at apoapsis $A$, and calculate their values.
 
-As mentioned above, to pass into elliptical orbit the rocket engine is activated which burns a fuel mass $\Delta m = M/50$ rapidly. The combustion gases are ejected in a direction parallel to the satellite's speed and in the opposite direction, at a module speed $v_J$, relative to the satellite in its initial circular orbit. The process is shown in Figure 2.
+As stated earlier, to transfer to the elliptical orbit, the rocket engine is fired, rapidly burning a fuel mass of $\Delta m = M/50$. The combustion gases are expelled in a direction parallel to the satellite's velocity and in the opposite direction, with a speed of magnitude $v_J$ relative to the satellite in its initial circular orbit. The process is illustrated in Figure 2.
 
-**c)** Determine $v_J$ so that the speed of the satellite at the start of the elliptical orbit is the $V_2$ indicated, and calculate its value.
+**c)** Determine $v_J$ so that the satellite's speed at the beginning of the elliptical orbit is the $V_2$ indicated, and calculate its value.
 
-**Data:**
-- Radio of the Earth: $R_T = 6{,}37 \times 10^6\ \text{m}$
-- Acceleration by gravity: $g = 9{,}81\ \text{m/s}^2$
-- Mass of the satellite with its fuel: $M = 1{,}25 \times 10^3\ \text{kg}$
-- Satellite altitude at the start of the change of orbit: $h = 2{,}80 \times 10^5\ \text{m}$
+**Data:** - Earth's radius: $R_T = 6{,}37 \times 10^6\ \text{m}$ - Acceleration due to gravity: $g = 9{,}81\ \text{m/s}^2$ - Mass of the satellite with its fuel: $M = 1{,}25 \times 10^3\ \text{kg}$ - Satellite altitude at the start of the orbit change: $h = 2{,}80 \times 10^5\ \text{m}$
 
 <!--fig:start-->
 ![[_attachments/2012 primera_prueba_2012/2012 primera_prueba_2012_p2_f1.png]]
@@ -131,7 +123,7 @@ As mentioned above, to pass into elliptical orbit the rocket engine is activated
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2012 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/tank-container,object/membrane"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2012 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/tank-container,object/membrane,topic/fluid-mechanics,topic/thermodynamics,topic/kinetic-theory"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -172,7 +164,7 @@ Supongamos que a una temperatura de $300\ \text{K}$ se desea desalinizar $1\ \te
 **Topic:** [[Fluid Mechanics]], [[Thermodynamics]], [[Kinetic Theory]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Membrane (object)|Membrane]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Membrane (object)|Membrane]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1T8Tcqf-HO3ICoHCdywsBremJS06uvCmg/view)
 
 
@@ -213,7 +205,7 @@ Supponiamo che a una temperatura di $300\ \text{K}$ si desidera desalinizzare $1
 **Topic:** [[Fluid Mechanics]], [[Thermodynamics]], [[Kinetic Theory]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Membrane (object)|Membrane]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Membrane (object)|Membrane]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1T8Tcqf-HO3ICoHCdywsBremJS06uvCmg/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -253,12 +245,12 @@ Suppose at a temperature of $300\ \text{K}$ $1\ \text{m}^3$ of seawater is desal
 **Topic:** [[Fluid Mechanics]], [[Thermodynamics]], [[Kinetic Theory]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Membrane (object)|Membrane]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Membrane (object)|Membrane]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1T8Tcqf-HO3ICoHCdywsBremJS06uvCmg/view)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2012 — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2012 — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,topic/oscillations-e-waves,topic/fluid-mechanics,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -300,27 +292,27 @@ En los litorales en los que la profundidad del fondo marino disminuye progresiva
 
 **P3.- Rifrazione delle onde.**
 
-Quando le acque in cui si diffondono sono poco profonde (profondità molto inferiore alla lunghezza d'onda), la velocità di diffusione delle onde dipende dalla profondità $h$ secondo il grafico di Figura 1.
+Quando le acque in cui le onde si propagano sono poco profonde (profondità molto inferiore alla lunghezza d'onda), la velocità di propagazione delle onde dipende dalla profondità $h$ secondo il grafico della figura 1.
 
-Supponiamo che il fondo marino sia irregolare, come quello rappresentato nella figura 2, in cui ci sono tre regioni di profondità $h_1 = 2{,}0\ \text{m}$, $h_2 = 1{,}0\ \text{m}$ e $h_3 = 3{,}0\ \text{m}$, con confini retti e paralleli.
+Supponi che il fondale marino sia irregolare, come quello rappresentato nella figura 2, in cui vi sono tre regioni di profondità $h_1 = 2{,}0\ \text{m}$, $h_2 = 1{,}0\ \text{m}$ e $h_3 = 3{,}0\ \text{m}$, con confini retti e paralleli.
 
-Considera che le onde siano onde piane e che la loro direzione di diffusione (l'orraggio) nella regione 1 raggiunga la regione 2 con un angolo di incidenza $\theta_1 = 25°$. Si veda la figura 3, che rappresenta una vista aerea del mare.
+Si consideri che le onde sono onde piane e che la loro direzione di propagazione (raggio) nella regione 1 raggiunge la regione 2 con un angolo di incidenza $\theta_1 = 25°$. Si veda la figura 3, che rappresenta una vista aerea del mare.
 
-**a)** Determina le direzioni di diffusione delle onde nelle regioni 2 e 3, cioè gli angoli rispetto alla norma $\theta_2$ e $\theta_3$.
+**a)** Determina le direzioni di propagazione delle onde nelle regioni 2 e 3, cioè gli angoli rispetto alla normale $\theta_2$ e $\theta_3$.
 
 **b)** Qual è il valore minimo dell'angolo di incidenza nella regione 1, $\theta_L$, per il quale non esistono onde nella regione 3?
 
-In quelle coste in cui la profondità del fondo marino diminuisce progressivamente con una pendice morbida (come la spiaggia di figura 4), si osserva che la direzione finale di diffusione delle onde è perpendicolare alla linea costiera.
+Lungo i litorali in cui la profondità del fondale marino diminuisce progressivamente con una pendenza dolce (come la spiaggia della figura 4), si osserva che la direzione finale di propagazione delle onde è perpendicolare alla linea di costa.
 
-**c)** Sulla base del risultato di cui al paragrafo (a), ragionare per giustificare che la direzione di diffusione delle onde che arrivano sulla spiaggia sia perpendicolare alla linea di costa.
+**c)** Sulla base del risultato della sottosezione (a), sviluppa un ragionamento per giustificare che la direzione di propagazione delle onde che raggiungono la spiaggia è perpendicolare alla linea di costa.
 
 <!--fig:start-->
 ![[_attachments/2012 primera_prueba_2012/2012 primera_prueba_2012_p8_f3.png]]
-*Seabed cross-section and aerial wave-ray diagram*
+*Sezione trasversale del fondale marino e diagramma aereo dei raggi d'onda*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2012 primera_prueba_2012/2012 primera_prueba_2012_p8_f4.png]]
-*Beach photograph waves perpendicular to shore*
+*Fotografia di una spiaggia con onde perpendicolari alla riva*
 <!--fig:end-->
 
 **Topic:** [[Oscillations & Waves]], [[Fluid Mechanics]], [[Geometric Optics]]
@@ -331,29 +323,29 @@ In quelle coste in cui la profondità del fondo marino diminuisce progressivamen
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following conditions shall apply:
+**P3.- Wave Refraction.**
 
-When the waters in which they propagate are shallow (depth much shorter than wavelength), the speed of propagation of the waves depends on the depth $h$ as shown in Figure 1.
+When the waters in which they propagate are shallow (the depth is much less than the wavelength), the wave propagation speed depends on the depth $h$ according to the graph in Figure 1.
 
-Assume that the seabed is irregular, as shown in Figure 2, in which there are three regions of depths $h_1 = 2{,}0\ \text{m}$, $h_2 = 1{,}0\ \text{m}$, and $h_3 = 3{,}0\ \text{m}$, with straight and parallel borders.
+Suppose the seabed is irregular, like the one shown in Figure 2, where there are three regions of depths $h_1 = 2{,}0\ \text{m}$, $h_2 = 1{,}0\ \text{m}$, and $h_3 = 3{,}0\ \text{m}$, with straight, parallel boundaries.
 
-Consider that the waves are flat waves and that their direction of propagation (ray) in region 1 reaches region 2 with an angle of incidence $\theta_1 = 25°$. See Figure 3, which shows aerial views of the sea.
+Consider that the waves are plane waves and that their direction of propagation (ray) in region 1 reaches region 2 at an angle of incidence $\theta_1 = 25°$. See Figure 3, which shows an aerial view of the sea.
 
-**a)** Determines the direction of propagation of waves in regions 2 and 3, i.e. the angles with respect to the normal $\theta_2$ and $\theta_3$.
+**a)** Determine the propagation directions of the waves in regions 2 and 3, that is, the angles relative to the normal $\theta_2$ and $\theta_3$.
 
-**b)** What is the minimum angle of incidence in region 1, $\theta_L$ for which no waves exist in region 3?
+**b)** What is the minimum value of the angle of incidence in region 1, $\theta_L$, for which there are no waves in region 3?
 
-On shorelines where the depth of the seabed decreases gradually with a gentle slope (such as the beach in Figure 4), it is observed that the final direction of wave propagation is perpendicular to the shoreline.
+Along coastlines where the seabed depth decreases progressively with a gentle slope (such as the beach in Figure 4), the final direction of wave propagation is observed to be perpendicular to the shoreline.
 
-**c)** Based on the result of paragraph (a), make a reasoning to justify that the direction of propagation of the waves reaching the beach is perpendicular to the coastline.
+**c)** Based on the result of part (a), provide a line of reasoning to justify that the direction of propagation of the waves reaching the beach is perpendicular to the shoreline.
 
 <!--fig:start-->
 ![[_attachments/2012 primera_prueba_2012/2012 primera_prueba_2012_p8_f3.png]]
-The following information shall be provided:
+*Seabed cross-section and aerial wave-ray diagram*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2012 primera_prueba_2012/2012 primera_prueba_2012_p8_f4.png]]
-*Beach photograph waves perpendicular to shore*
+*Beach photograph: waves perpendicular to shore*
 <!--fig:end-->
 
 **Topic:** [[Oscillations & Waves]], [[Fluid Mechanics]], [[Geometric Optics]]

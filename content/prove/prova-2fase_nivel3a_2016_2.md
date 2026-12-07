@@ -12,6 +12,14 @@ pdf: >-
 cluster: Fisica Moderna
 n_problemi: '8'
 tags:
+  - topic/fluid-mechanics
+  - topic/conservation-of-energy
+  - topic/oscillations-e-waves
+  - topic/newtonian-mechanics
+  - topic/circuits
+  - topic/conservation-of-momentum
+  - topic/modern-quantum-physics
+  - topic/geometric-optics
   - kg/prova
   - anno/2016
   - paese/Brasile

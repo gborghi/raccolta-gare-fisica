@@ -72,48 +72,52 @@ If two additional threads are wound on the stick and a load is suspended on them
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Disco di Maxwell (15,0 punti)**
+Disco di Maxwell (15,0 punti)
 
-*Competizione sperimentale – 11 gennaio 2020 (XVI IZhO). La competizione sperimentale consiste in un unico problema e dura 3 ore.*
+*Gara sperimentale — 11 gennaio 2020 (XVI IZhO). La gara sperimentale consiste in un unico problema e dura 3 ore.*
 
-In questo esperimento si chiede di progettare da sé tutti gli apparati sperimentali, collegare i fili e marcarli se necessario. Si possono inoltre fissare i dischi utilizzando pezzi di plastilina.
+In questo esperimento, ti viene chiesto di progettare da solo tutte le configurazioni sperimentali, di collegare i fili e, se necessario, di contrassegnarli. Puoi fissare ulteriormente i dischi con dei pezzetti di plastilina.
 
-**Strumenti ed attrezzature:** Disco di Maxwell (due dischi montati su un bastone di legno), due treppiedi, fili, un bastone di legno, cronometro, righello, 2 carichi da 100 g ciascuno, un pezzo di plastilina, nastro adesivo.
+**Strumenti e attrezzature:** disco di Maxwell (due dischi montati su un bastoncino di legno), due treppiedi, fili, un bastoncino di legno, cronometro, righello, 2 pesi da 100 g ciascuno, un pezzo di plastilina, nastro adesivo.
 
-***Non calcolare gli errori sperimentali se non è richiesto.***
+***Non calcolare gli errori sperimentali se non ti viene chiesto di farlo.***
 
-### Parte 1. Rotolamento verso il basso
+### Parte 1. Scorrimento verso il basso
 
 ![[IZhO-2020-Exp_eng_p2_f1.png]]
 
-Tendere due fili tra i due treppiedi in modo che siano paralleli tra loro e formino un angolo $\alpha$ rispetto all’orizzontale. Il disco di Maxwell deve rotolare senza strisciare su questi fili, appoggiandosi alle parti in legno del bastone.
+Tira due fili tra i due treppiedi, in modo che siano paralleli tra loro e formino un angolo $\alpha$ con l'orizzontale. Il disco di Maxwell dovrebbe scorrere senza slittare su questi fili, appoggiandosi sulle parti in legno del bastoncino.
 
-**1.1** Ricavare la formula dell’accelerazione con cui si muove l’asse del disco, in funzione dell’angolo di inclinazione $\alpha$. Assumere che il disco sia omogeneo e trascurare la massa del bastone in legno.
+**1.1** Deriva la formula per l'accelerazione con cui rotola l'asse del disco, in funzione dell'angolo di inclinazione $\alpha$. Si assuma che il disco sia omogeneo e si trascuri la massa del bastoncino di legno.
 
-**1.2** Studiare sperimentalmente la legge del movimento, cioè la dipendenza della coordinata $x(t)$ dell’asse del disco lungo i fili in funzione del tempo $t$, quando il disco rotola su di essi. Tracciare un grafico di questa dipendenza e dimostrare che il movimento dell’asse del disco è approssimativamente uniformemente accelerato. Calcolare l’accelerazione dell’asse del disco e indicare a quale angolo sono state effettuare le misurazioni.
+**1.2** Indaga sperimentalmente la legge del moto, cioè la dipendenza dalla tempo $t$ della coordinata sull'asse del disco $x(t)$ lungo il filo, quando il disco rotola lungo i fili. Traccia un grafico della dipendenza risultante. Dimostra che il moto dell'asse del disco è approssimativamente uniformemente accelerato. Calcola l'accelerazione dell'asse del disco. Indica a quale angolo hai effettuato le misurazioni.
 
-**1.3** Misurare la dipendenza dell’accelerazione dell’asse del disco dall’angolo di inclinazione dei fili $\alpha$. Tracciare un grafico di questa dipendenza.
+**1.3** Misura la dipendenza dell'accelerazione dell'asse del disco dall'angolo di inclinazione dei filetti $\alpha$. Traccia un grafico della dipendenza risultante.
 
-**1.4** Sullo stesso grafico tracciare anche la dipendenza teorica dell’accelerazione dall’angolo di inclinazione $\alpha$ dei fili. Indicare i risultati delle misurazioni aggiuntive utilizzate per calcolare le accelerazioni.
+**1.4** Sullo stesso grafico, rappresenta la dipendenza teorica dell'accelerazione dall'angolo di inclinazione $\alpha$ delle filettature. Indica i risultati delle misurazioni aggiuntive che hai utilizzato per calcolare le accelerazioni.
 
-### Parte 2. Movimento verso il basso
+### Parte 2. Scendere
 
 ![[IZhO-2020-Exp_eng_p2_f2.png]]
 
-Appendere il disco a due fili come mostrato in figura. Fissare i fili sul bastone con il nastro adesivo per evitare che scivolino. Avvolgere i fili sul bastone e lasciare andare il disco.
+Appendi il disco a due fili come mostrato. Fissa i fili sul bastoncino con il nastro adesivo per evitare che scivolino. Avvolgi i fili attorno ai bastoncini e lascia andare il disco.
 
-**2.1** Studiare la legge del moto dell’asse del disco quando scende. Tracciare un grafico che rappresenti questa relazione.
+**2.1** Indaga la legge del moto dell'asse del disco quando questo si muove verso il basso. Disegna un grafico della dipendenza risultante.
 
-**2.2** In base ai dati di misura, calcolare l’accelerazione con cui scende l’asse del disco. Stimare l’errore sperimentale di tale accelerazione.
+**2.2** In base ai dati di misurazione, calcolare l'accelerazione con cui l'asse del disco si sposta verso il basso. Stimare l'errore sperimentale dell'accelerazione ottenuta.
 
-**2.3** Ricavare la formula teorica per l’accelerazione dell’asse del disco. Calcolare il valore teorico dell’accelerazione con cui scende l’asse del disco.
+**2.3** Ricava la formula teorica per l'accelerazione dell'asse del disco. Calcola il valore teorico dell'accelerazione con cui l'asse del disco si sposta verso il basso.
 
-### Parte 3. Movimento verso l’alto
+### Parte 3. Salire di livello
 
 ![[IZhO-2020-Exp_eng_p3_f3.png]]
 
-Se vengono avvolti due fili aggiuntivi intorno al bastone e vi viene appeso un carico, allora, avvolgendo correttamente i fili, il disco inizia a muoversi verso l’alto.
+Se sul bastoncino vengono avvolti due fili aggiuntivi e su di essi viene sospeso un carico, allora, con un avvolgimento appropriato dei fili, il disco inizia a muoversi verso l'alto.
 
-**3.1** Progettare l’apparato sperimentale in modo che il disco si muova verso l’alto ruotando. Mostrare schematicamente nella figura come i fili debbano essere avvolti intorno al bastone.
+**3.1** Progetta la configurazione sperimentale in modo che il disco si muova verso l'alto ruotando. Mostra schematicamente nella figura come i fili dovrebbero essere avvolti attorno al bastoncino.
 
-**3.2** Misurare la dipendenza dell’accelerazione dell’asse del disco in funzione delle diverse masse dei carichi appesi.
+**3.2** Misurare la dipendenza dell'accelerazione dell'asse del disco in funzione delle diverse masse dei carichi sospesi.
+
+**Topic:** [[Rotational Dynamics]], [[Newtonian Mechanics]]
+**Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]

@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 2020 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,object/planet,object/satellite,object/projectile"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 2020 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,object/planet,object/satellite,object/projectile,topic/gravitation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -281,405 +281,243 @@ $$\Delta A \approx \frac{1}{2}\, r_p\, \Delta r$$
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 1: Un'avventura spaziale nel Rinascimento!!!
-Una delle potenze mondiali dell'inizio del XVII secolo assunse uno scienziato dell'epoca affinché eseguisse i calcoli necessari per mettere un oggetto in orbita attorno alla Terra. Le conoscenze dell'epoca si limitavano alle Leggi di Keplero e ad alcune questioni di cinematica e ben poco di dinamica. Si disponeva anche di dati sui parametri dell'orbita lunare ed era agli inizi l'uso del telescopio recentemente sviluppato da Galileo.
-Le Leggi di Keplero, enunciate per il moto planetario, sono:
-1) I pianeti si muovono su ellissi con il Sole in uno dei loro fuochi.
+Problema 1: ¡¡¡Una Aventura Spaziale nel Rinascimento!!! Una delle potenze mondiali all'inizio del XVII secolo assunse uno scienziato dell'epoca affinché effettuasse i calcoli necessari per mettere un oggetto in orbita attorno alla Terra. La conoscenza dell'epoca si limitava alle Leggi di Keplero e ad alcune questioni di cinematica, e a molto poco di dinamica. Si disponeva inoltre di dati sui parametri dell'orbita lunare e era all'orizzonte l'uso del telescopio sviluppato di recente da Galileo. Le Leggi di Keplero, enunciate per il moto planetario, sono: 1) I pianeti si muovono su ellissi con il Sole in uno dei loro fuochi.
 
-2) Il raggio vettore che descrive il moto del pianeta spazza aree uguali in tempi uguali.
+2) Il raggio vettore che descrive il moto del pianeta percorre aree uguali in
+Tempi uguali.
 
-3) Se $T_1$, $T_2$, $a_1$ e $a_2$ rappresentano i periodi e i semiasi maggiori delle orbite di due pianeti, 1 e 2, vale la seguente relazione:
+3) Se $T_1$, $T_2$, $a_1$ e $a_2$ rappresentano i periodi e i semiassi maggiori delle
+Per le orbite di due pianeti, 1 e 2, vale la seguente relazione:
 
 $$\left(\frac{T_1}{T_2}\right)^2 = \left(\frac{a_1}{a_2}\right)^3$$
 
-Può risultare strano pensare a questo tipo di impostazioni, ma è noto che fu lo stesso Keplero che, in un romanzo intitolato Somnium, speculò sulla possibilità di mettere esseri umani in viaggio verso la Luna.
-Il compito dello scienziato assunto era determinare le caratteristiche dell'orbita che l'oggetto avrebbe seguito, nonché pensare al modo in cui quell'oggetto poteva essere messo in orbita.
-Considerando i dati di cui disponeva lo scienziato:
-Tabella 1: Dati di cui disponeva lo scienziato
-Raggio medio dell'orbita lunare
-$384000$ km
-Periodo dell'orbita lunare
-$27{,}32$ giorni
-Raggio medio della Terra
-$6371$ km
+Può sembrare strano pensare a questo tipo di approcci, ma si sa che fu lo stesso Keplero a speculare, in un romanzo intitolato Somnium, sulla possibilità di mandare esseri umani in viaggio verso la Luna. Il compito dello scienziato assunto era determinare le caratteristiche dell'orbita che l'oggetto avrebbe seguito, nonché ideare il modo in cui quell'oggetto poteva essere messo in orbita. Considerando i dati di cui lo scienziato disponeva: Tabella 1: Dati di cui disponeva lo scienziato Raggio medio dell'orbita lunare $384000$ km Periodo dell'orbita lunare $27{,}32$ giorni Raggio medio della Terra $6371$ km
 
-Sapendo che tra le condizioni che il corpo posto in orbita doveva soddisfare vi era il fatto che doveva rimanere fermo sul cielo della potenza che aveva assunto lo scienziato; nella terminologia moderna si direbbe che era un oggetto geosincrono.
-a) Calcoli il semiasse maggiore dell'ellisse su cui si muove il corpo.
-Un altro requisito che fu richiesto allo scienziato rinascimentale per la progettazione dell'orbita era che l'eccentricità della stessa fosse $e = 0{,}30$. Ricordare che l'eccentricità di un'ellisse è definita da:
-$$e = \sqrt{1 - \left(\frac{b}{a}\right)^2}$$
+Sapendo che, tra le condizioni che il corpo messo in orbita doveva soddisfare, c'era il fatto che doveva rimanere fermo sopra il cielo della potenza che aveva ingaggiato lo scienziato; nella terminologia moderna si direbbe che era un oggetto geosincrono.
+a) Calcoli il semiasse maggiore dell'ellisse lungo la quale si muove il corpo.
+Un altro requisito richiesto allo scienziato rinascimentale per la progettazione dell'orbita era che la sua eccentricità fosse $e = 0{,}30$. Si ricordi che l'eccentricità di un'ellisse è definita da: $$e = \sqrt{1 - \left(\frac{b}{a}\right)^2}$$
 
 dove $a$ è il semiasse maggiore e $b$ il semiasse minore dell'ellisse.
-b) Calcoli il semiasse minore dell'ellisse su cui si muove il corpo.
+b) Calcoli il semiasse minore dell'ellisse lungo la quale si muove il corpo.
 
-Tenendo conto che l'equazione per un'ellisse, in coordinate polari, è data da:
-$$r(\theta) = \frac{a(1 - e^2)}{1 + e\cos(\theta)}$$ dove $\theta$ è l'angolo che si misura dal perigeo, in senso antiorario e tale che l'origine di $r$ è nel fuoco dell'ellisse (vedi Figura 1). E che l'area $A$ della stessa è data da: $A = \pi a b$.
+Tenendo conto che l'equazione di un'ellisse, in coordinate polari, è data da: $$r(\theta) = \frac{a(1 - e^2)}{1 + e\cos(\theta)}$$, dove $\theta$ è l'angolo misurato a partire dal perigeo, in senso antiorario, e tale che l'origine di $r$ si trova nel fuoco dell'ellisse (vedi Figura 1). E che l'area $A$ della stessa è data da: $A = \pi a b$.
 
-Figura 1: Ellisse che rappresenta la traiettoria del corpo posto in orbita attorno alla Terra (disegno non in scala)
+Figura 1: Ellisse che rappresenta la traiettoria del corpo messo in orbita attorno alla Terra (disegno non in scala)
 
-c) Calcoli la velocità areolare media del corpo nel percorrere la sua orbita.
+c) Calcoli la velocità areolare media del corpo nel percorrere la propria orbita.
 
-d) Calcoli la velocità media del corpo nelle vicinanze del perigeo dell'orbita.
+d) Calcoli la velocità media del corpo nelle vicinanze del perigeo di
+l'orbita.
 
 e) Calcoli la velocità media del corpo nel punto più lontano (apogeo)
 della sua traiettoria.
 
-Fine Prova Livello 1
-Continua Prova per Livello 2
+Fine Prova Livello 1 Continua la Prova per il Livello 2
 
-Alcuni preparativi in più$\dots$
-Tra i compiti dello scienziato rinascimentale c'era determinare la posizione del corpo nella sua orbita in funzione del tempo. Per riuscirci calcolò l'area dei settori delimitati dalla posizione del raggio vettore $r$ al perielio, $r_p$, e il raggio vettore $r(\theta_j)$, dove
-$$\theta_j = \frac{2\pi j}{10}, \quad j = 0, \dots, 10$$ e corrispondono ad aver diviso l'intervallo $[0, 2\pi]$ in 10 parti uguali (vedi Figura 2).
+Alcuni preparativi in più$\dots$ Tra i compiti dello scienziato rinascimentale c'era determinare la posizione del corpo nella sua orbita in funzione del tempo. Per ottenere ciò, calcolò l'area dei settori delimitati dalla posizione del vettore radiale $r$ nel perielio, $r_p$, e dal vettore radiale $r(\theta_j)$, dove $$\theta_j = \frac{2\pi j}{10}, \quad j = 0, \dots, 10$$ e corrispondono all'aver diviso l'intervallo $[0, 2\pi]$ in 10 parti uguali (vedi Figura 2).
 
-Figura 2: Settore di area spazzata dal vettore posizione
-L'area $A_j$ corrispondente al settore con angolo $\theta_j$, è data dall'espressione:
-$$A_j(a, e, \theta_j) = \frac{a^2(1 - e^2)^2}{2}\, I(e, \theta_j)$$ dove $a$ è il semiasse maggiore dell'ellisse, $e$ la sua eccentricità. Le quantità $I(e, \theta_j)$ sono date nella Tabella 2, per l'eccentricità $e = 0{,}3$.
+Figura 2: Settore di area spazzato dal vettore posizione L'area $A_j$ corrispondente al settore con angolo $\theta_j$ è data dall'espressione: $$A_j(a, e, \theta_j) = \frac{a^2(1 - e^2)^2}{2}\, I(e, \theta_j)$$ dove $a$ è il semiasse maggiore dell'ellisse, $e$ la sua eccentricità. Le grandezze $I(e, \theta_j)$ sono riportate nella Tabella 2, per l'eccentricità $e = 0{,}3$.
 
 Tabella 2: Valori delle quantità $I(e, \theta_j)$ per $e = 0.3$
 
-$I(0.3, \theta_j)$
-$\theta_j$
-0.00
-0.00
-0.383
-0.63
-0.842
-1.26
-1.475
-1.88
-2.403
-2.51
-3.619
-3.14
-4.835
-3.77
-5.763
-4.40
-6.396
-5.03
-6.855
-5.65
-7.238
-6.28
-f) A partire dai dati della Tabella 1, e usando le leggi di Keplero, confezioni una tabella per il modulo del vettore posizione del corpo posto in orbita in funzione del tempo. Con i dati forniti potrà valutare il vettore posizione in 11 tempi diversi.
+$I(0.3, \theta_j)$ $\theta_j$ 0.00 0.00 0.383 0.63 0.842 1.26 1.475 1.88 2.403 2.51 3.619 3.14 4.835 3.77 5.763 4.40 6.396 5.03 6.855 5.65 7.238 6.28 f) A partire dai dati della Tabella 1 e utilizzando le leggi di Keplero, compili una tabella per il modulo del vettore posizione del corpo messo in orbita in funzione del tempo. Con i dati forniti potrà valutare il vettore posizione in 11 istanti diversi.
 
-!!!All'infinito e oltre!!!
-Isaac Newton discusse l'uso di un cannone per mettere un oggetto in orbita. Newton fece il seguente ragionamento (con le sue stesse parole): immaginiamo una montagna molto alta il cui picco sia al di sopra dell'atmosfera della Terra; sulla cima di quella montagna c'è un cannone che spara orizzontalmente. Man mano che ogni sparo viene effettuato con una carica esplosiva maggiore, la palla di cannone avrà una velocità maggiore, e il proiettile cadrà sempre più lontano. Infine, a una certa velocità il proiettile non toccherà la terra e rimarrà in orbita per sempre attorno alla Terra.
-Per tentativi ed errori e procedendo secondo quanto suggerito da Newton, lo scienziato rinascimentale si accinge a lanciare il proiettile, in direzione orizzontale, a velocità diverse. L'oggetto che desiderava mettere in orbita aveva una massa di $200$ kg e la massa del cannone di cui disponeva era di $2000$ kg.
-g) Progettare un metodo per misurare la velocità di uscita del proiettile utilizzando misurazioni della velocità di "rinculo" del cannone.
-Foglio delle Risposte Problema 1
-!!!Un'Avventura Spaziale nel Rinascimento!!!
+!!!All'infinito e oltre!!! Isaac Newton discusse l'uso di un cannone per mettere un oggetto in orbita. Newton fece il seguente ragionamento (con le sue stesse parole): immaginiamo una montagna molto alta la cui cima si trovi al di sopra dell'atmosfera terrestre; sulla cima di quella montagna c'è un cannone che spara orizzontalmente. Man mano che ogni colpo viene esploso con una carica esplosiva maggiore, il proiettile avrà una velocità maggiore e cadrà sempre più lontano. Infine, a una certa velocità, il proiettile non toccherà terra e rimarrà in orbita attorno alla Terra per sempre. Tramite prove ed errori e procedendo secondo quanto suggerito da Newton, lo scienziato rinascimentale si appresta a lanciare il proiettile, in direzione orizzontale, a diverse velocità. L'oggetto che voleva mettere in orbita aveva una massa di $200$ kg, e la massa del cannone di cui disponeva era di $2000$ kg. g) Progetti un metodo per misurare la velocità di uscita del proiettile utilizzando misurazioni della velocità di "rinculo" del cannone. Foglio delle risposte - Problema 1 !!!Un'avventura spaziale nel Rinascimento!!!
 
-Pti a)
-il semiasse maggiore dell'ellisse è:
+Punti
+a)
+L'asse semimaggiore dell'ellisse è:
 
 b)
-il semiasse minore dell'ellisse è:
+Il semiasse minore dell'ellisse è:
 
 c)
-la velocità areolare media è:
+La velocità areolare media è:
 
 d)
-la velocità media del corpo in prossimità del perigeo è:
+La velocità media del corpo nelle vicinanze del perigeo è:
 
 e)
-la velocità media del corpo all'apogeo è:
+La velocità media del corpo all'apogeo è:
 
-Fine Livello 1, continua Livello 2
+Fino al 1st Level, continua con il 2nd Level
 
-f)
-Tabella per: modulo del vettore posizione in funzione del tempo:
+f) Tabella per: modulo del vettore posizione in funzione del tempo:
 
-g)
-metodo per misurare la velocità di uscita:
-Foglio delle Risposte Problema N°2:
-Un'Avventura Spaziale nel Rinascimento!!!
+g) metodo per misurare la velocità di uscita: Foglio delle Risposte Problema N°2: Una Avventura Spaziale nel Rinascimento!!!
 
-Pti a)
-il semiasse maggiore dell'ellisse è:
+Punti
+a)
+Il semiasse maggiore dell'ellisse è:
 
 $a_1 = 442333$ km
 
 b)
-il semiasse minore dell'ellisse è:
+Il semiasse minore dell'ellisse è:
 
 $b = 40383$ km
 
 c)
-la velocità areolare media è:
+La velocità areolare media è:
 
 $$\text{vel}_\text{areolar} = \frac{\text{área de la elipse}}{\text{período de la órbita}} = \frac{\pi a b}{T}$$
 
 d)
-la velocità media del corpo in prossimità del perigeo è:
-$$V_p = 15103\ \frac{\text{km}}{\text{h}}$$
+La velocità media del corpo nelle vicinanze del perigeo è: $$V_p = 15103\ \frac{\text{km}}{\text{h}}$$
 
 e)
-la velocità media del corpo all'apogeo è:
+La velocità media del corpo all'apogeo è:
 
 $$v_a = \frac{2\pi b}{T(1 + e)} = 8132\ \frac{\text{km}}{\text{h}}$$
 
 Fine Livello 1, continua Livello 2 continua Livello 2
 
-f)
-Tabella per: modulo del vettore posizione in funzione del tempo:
+f) Tabella per: modulo del vettore posizione in funzione del tempo:
 
-$t_j$ (h)
-$r_j$ (km)
-0.00
-29633
-1.27
-31007
-2.79
-35286
-4.89
-42393
-7.97
-50830
-12.00
-55033
-16.03
-50868
-19.11
-42435
-21.21
-35223
-22.73
-31021
-24.00
-29633
+$t_j$ (h) $r_j$ (km) 0.00 29633 1.27 31007 2.79 35286 4.89 42393 7.97 50830 12.00 55033 16.03 50868 19.11 42435 21.21 35223 22.73 31021 24.00 29633
 
-g)
-metodo per misurare la velocità di uscita:
+g) metodo per misurare la velocità di uscita:
 
-Ad ogni sparo il cannone si sposterà in senso contrario al proiettile e la sua velocità dopo lo sparo sarà:
+A ogni sparo, il cannone si sposterà in direzione opposta al proiettile e la sua velocità dopo lo sparo sarà:
 
-$$v_\text{cañón} = -\frac{m_\text{cuerpo}}{m_\text{cañón}}\, v_\text{cuerpo}$$
-La velocità media del cannone dopo lo sparo è:
-$$v_\text{cañón} = \frac{d}{t}$$ dove $d$ è la distanza che percorre in un determinato tempo $t$. Se fissiamo la distanza, e riusciamo a misurare il tempo, possiamo ricavare la velocità media del cannone nel rinculo e usando l'equazione di sopra, ricavare la velocità con cui è stato lanciato il corpo nello spazio.
-Soluzione Problema "Un'Avventura Spaziale nel Rinascimento"
+$$v_\text{cañón} = -\frac{m_\text{cuerpo}}{m_\text{cañón}}\, v_\text{cuerpo}$$ La velocità media del cannone dopo lo sparo è: $$v_\text{cañón} = \frac{d}{t}$$, dove $d$ è la distanza percorsa in un determinato tempo $t$. Se fissiamo la distanza e riusciamo a misurare il tempo, possiamo ricavare la velocità media del cannone durante il rinculo e, utilizzando l'equazione sopra, ricavare la velocità con cui il corpo è stato lanciato nello spazio. Soluzione del problema "Una Avventura Spaziale nel Rinascimento"
 a) Secondo la Terza Legge di Keplero, se
-$T_1$ = periodo dell'oggetto da mettere in orbita = $24$ h
-$T_2 = T_L = 27{,}32$ giorni $= 27{,}32\times24 = 655{,}68$ h
-$a_1$ = semiasse maggiore dell'orbita dell'oggetto
-$a_2$ = semiasse maggiore dell'orbita lunare $= 384000$ km. Allora:
-$$a_1 = a_2 \left(\frac{T_1}{T_2}\right)^{2/3} \implies$$
+$T_1$ = periodo dell'oggetto da mettere in orbita = $24$ h $T_2 = T_L = 27{,}32$ giorni $= 27{,}32\times24 = 655{,}68$ h $a_1$ = semiasse maggiore dell'orbita dell'oggetto $a_2$ = semiasse maggiore dell'orbita lunare $= 384000$ km. Quindi: $$a_1 = a_2 \left(\frac{T_1}{T_2}\right)^{2/3} \implies$$
 
 $$a_1 = 384000\ \text{km} \left(\frac{24}{655{,}68}\right)^{2/3} = 42333\ \text{km}$$
 
-b) Dall'espressione dell'eccentricità, possiamo ricavare il semiasse minore
-$b$:
-$$b = a\sqrt{1 - e^2}$$
-Sostituendo, risulta
-$$b = 42426\ \text{km} \times \sqrt{1 - (0.3)^2} = 40383\ \text{km}$$
-La velocità areolare è
-$$\text{vel}_\text{areolar} = \frac{\text{área de la elipse}}{\text{período de la órbita}} = \frac{\pi a b}{T}$$
-Secondo la Seconda Legge di Keplero, questa velocità è la stessa per ogni settore di area dell'ellisse. Prendiamo due punti vicini al perielio, come mostrato nella figura
+b) Dall'espressione dell'eccentricità, possiamo ricavare il semiasse minore.
+$b$: $$b = a\sqrt{1 - e^2}$$ Sostituendo, si ottiene $$b = 42426\ \text{km} \times \sqrt{1 - (0.3)^2} = 40383\ \text{km}$$ La velocità areolare è $$\text{vel}_\text{areolar} = \frac{\text{área de la elipse}}{\text{período de la órbita}} = \frac{\pi a b}{T}$$ Secondo la seconda legge di Keplero, questa velocità è la stessa per ciascun settore di area dell'ellisse. Prendiamo due punti vicini al perielio, come mostrato nella figura
 
-L'area del settore compreso tra i punti $P_1$ e $P_2$, è
-$$\Delta A \approx \frac{1}{2}\, r_p\, \Delta r$$
+L'area del settore compreso tra i punti $P_1$ e $P_2$ è $$\Delta A \approx \frac{1}{2}\, r_p\, \Delta r$$.
+
+**Topic:** [[Gravitation]], [[Newtonian Mechanics]]
+**Metodi:** [[Kepler's Laws (metodo)|Kepler's Laws]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Planet (object)|Planet]], [[Satellite (object)|Satellite]], [[Projectile (object)|Projectile]]
+**Fonte:** [Testo (PDF) — p.19](https://drive.google.com/file/d/1pfQ0ZUmFLvRqD2yn1tMXdmobeizKuNTU/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 1: A Space Adventure in the Renaissance!!!
-One of the world powers of the early 17th century hired a scientist of the time to perform the necessary calculations to put an object into orbit around the Earth. The knowledge of the time was limited to Kepler's Laws and some questions of kinematics and very little of dynamics. Data on the parameters of the lunar orbit were also available, and the use of the telescope recently developed by Galileo was in its infancy.
-Kepler's Laws, stated for planetary motion, are:
-1) The planets move along ellipses with the Sun at one of their foci.
+Problem 1: !!!A Space Adventure in the Renaissance!!! One of the world's powers at the beginning of the 17th century hired a scientist of the time to perform the calculations needed to place an object into orbit around the Earth. The knowledge of the time was limited to Kepler's Laws and to some issues of kinematics, with very little dynamics. Data on the parameters of the lunar orbit were also available, and the use of the telescope recently developed by Galileo was in its infancy. Kepler's Laws, formulated for planetary motion, are: 1) The planets move in ellipses with the Sun at one of their foci.
 
-2) The radius vector describing the planet's motion sweeps out equal areas in equal times.
+2) The position vector describing the planet's motion sweeps out equal areas in
+Equal times.
 
-3) If $T_1$, $T_2$, $a_1$ and $a_2$ represent the periods and the semimajor axes of the orbits of two planets, 1 and 2, the following relation holds:
+3) If $T_1$, $T_2$, $a_1$ and $a_2$ represent the periods and the semi-major axes of the
+For the orbits of two planets, 1 and 2, the following relation holds:
 
 $$\left(\frac{T_1}{T_2}\right)^2 = \left(\frac{a_1}{a_2}\right)^3$$
 
-It may seem strange to think about this type of proposal, but it is known that Kepler himself, in a novel called Somnium, speculated about the possibility of sending humans on a journey to the Moon.
-The task of the hired scientist was to determine the characteristics of the orbit that the object would follow, as well as to think about the way in which that object could be put into orbit.
-Considering the data available to the scientist:
-Table 1: Data available to the scientist
-Mean radius of the lunar orbit
-$384000$ km
-Period of the lunar orbit
-$27{,}32$ days
-Average radius of the Earth
-$6371$ km
+It may seem strange to think about this kind of approach, but it is known that Kepler himself, in a novel called Somnium, speculated about the possibility of sending humans on a journey to the Moon. The task of the hired scientist was to determine the characteristics of the orbit that the object would follow, as well as to think about how that object could be placed into orbit. Considering the data available to the scientist: Table 1: Data available to the scientist Mean radius of the lunar orbit $384000$ km Period of the lunar orbit $27{,}32$ days Mean radius of the Earth $6371$ km
 
-Knowing that among the conditions that the body placed in orbit had to fulfill was the fact that it had to remain still over the sky of the power that had hired the scientist; in modern terminology it would be said that it was a geosynchronous object.
-a) Calculate the semimajor axis of the ellipse on which the body moves.
-Another requirement requested of the Renaissance scientist for the design of the orbit was that its eccentricity be $e = 0{,}30$. Recall that the eccentricity of an ellipse is defined by:
-$$e = \sqrt{1 - \left(\frac{b}{a}\right)^2}$$
+Given that, among the conditions the body placed in orbit had to meet, was the requirement that it remain stationary above the territory of the entity that had engaged the scientist, in modern terminology one would say that it was a geosynchronous object.
+a) Calculate the semi-major axis of the ellipse along which the body moves.
+Another requirement that was asked of the Renaissance scientist for the design of the orbit was that its eccentricity be $e = 0{,}30$. Remember that the eccentricity of an ellipse is defined by: $$e = \sqrt{1 - \left(\frac{b}{a}\right)^2}$$
 
-where $a$ is the semimajor axis and $b$ the semiminor axis of the ellipse.
-b) Calculate the semiminor axis of the ellipse on which the body moves.
+where $a$ is the semi-major axis and $b$ is the semi-minor axis of the ellipse.
+b) Calculate the semi-minor axis of the ellipse along which the body moves.
 
-Taking into account that the equation for an ellipse, in polar coordinates, is given by:
-$$r(\theta) = \frac{a(1 - e^2)}{1 + e\cos(\theta)}$$ where $\theta$ is the angle measured from the perigee, in the counterclockwise direction and such that the origin of $r$ is at the focus of the ellipse (see Figure 1). And that the area $A$ of the same is given by: $A = \pi a b$.
+Considering that the equation for an ellipse in polar coordinates is given by: $$r(\theta) = \frac{a(1 - e^2)}{1 + e\cos(\theta)}$$, where $\theta$ is the angle measured from perigee, in the counterclockwise direction, and such that the origin of $r$ lies at the focus of the ellipse (see Figure 1), and that the area $A$ of the ellipse is given by: $A = \pi a b$.
 
-Figure 1: Ellipse representing the trajectory of the body placed in orbit around the Earth (drawing not to scale)
+Figure 1: Ellipse representing the trajectory of a body placed in orbit around the Earth (drawing not to scale)
 
-c) Calculate the average areolar velocity of the body as it travels its orbit.
+c) Calculate the body's mean areal velocity as it traverses its orbit.
 
-d) Calculate the average velocity of the body in the vicinity of the perigee of the orbit.
+d) Calculate the average speed of the body in the vicinity of the perigee of
+The orbit.
 
-e) Calculate the average velocity of the body at the farthest point (apogee)
-of its trajectory.
+e) Calculate the average speed of the body at the farthest point (apogee).
+of their trajectory.
 
-End of Level 1 Test
-Continues Test for Level 2
+End Level 1 Test Continue Test for Level 2
 
-Some more preparations$\dots$
-Among the tasks of the Renaissance scientist was to determine the position of the body in its orbit as a function of time. To achieve this he calculated the area of the sectors delimited by the position of the radius vector $r$ at the perihelion, $r_p$, and the radius vector $r(\theta_j)$, where
-$$\theta_j = \frac{2\pi j}{10}, \quad j = 0, \dots, 10$$ and correspond to having divided the interval $[0, 2\pi]$ into 10 equal parts (see Figure 2).
+A Few More Preparations$\dots$ Among the tasks of the Renaissance scientist was determining the body's position in its orbit as a function of time. To achieve this, he calculated the area of the sectors bounded by the position of the radius vector $r$ at perihelion, $r_p$, and the radius vector $r(\theta_j)$, where $$\theta_j = \frac{2\pi j}{10}, \quad j = 0, \dots, 10$$ and correspond to having divided the interval $[0, 2\pi]$ into 10 equal parts (see Figure 2).
 
-Figure 2: Sector of area swept by the position vector
-The area $A_j$ corresponding to the sector with angle $\theta_j$, is given by the expression:
-$$A_j(a, e, \theta_j) = \frac{a^2(1 - e^2)^2}{2}\, I(e, \theta_j)$$ where $a$ is the semimajor axis of the ellipse, $e$ its eccentricity. The quantities $I(e, \theta_j)$ are given in Table 2, for the eccentricity $e = 0{,}3$.
+Figure 2: Area sector swept by the position vector. The area $A_j$ corresponding to the sector with angle $\theta_j$ is given by the expression: $$A_j(a, e, \theta_j) = \frac{a^2(1 - e^2)^2}{2}\, I(e, \theta_j)$$, where $a$ is the semi-major axis of the ellipse and $e$ is its eccentricity. The quantities $I(e, \theta_j)$ are given in Table 2 for the eccentricity $e = 0{,}3$.
 
 Table 2: Values of the quantities $I(e, \theta_j)$ for $e = 0.3$
 
-$I(0.3, \theta_j)$
-$\theta_j$
-0.00
-0.00
-0.383
-0.63
-0.842
-1.26
-1.475
-1.88
-2.403
-2.51
-3.619
-3.14
-4.835
-3.77
-5.763
-4.40
-6.396
-5.03
-6.855
-5.65
-7.238
-6.28
-f) From the data in Table 1, and using Kepler's laws, prepare a table for the magnitude of the position vector of the body placed in orbit as a function of time. With the data provided you will be able to evaluate the position vector at 11 different times.
+$I(0.3, \theta_j)$ $\theta_j$ 0.00 0.00 0.383 0.63 0.842 1.26 1.475 1.88 2.403 2.51 3.619 3.14 4.835 3.77 5.763 4.40 6.396 5.03 6.855 5.65 7.238 6.28 f) Using the data from Table 1 and Kepler's laws, prepare a table for the magnitude of the position vector of the body placed in orbit as a function of time. With the data provided, you will be able to evaluate the position vector at 11 different times.
 
-!!!To infinity and beyond!!!
-Isaac Newton discussed the use of a cannon to place an object into orbit. Newton made the following reasoning (in his own words): let us imagine a very high mountain whose peak is above the Earth's atmosphere; on the top of that mountain there is a cannon that fires horizontally. As each shot is made with a larger explosive charge, the cannonball will have a greater speed, and the projectile will fall farther and farther. Finally, at a certain speed the projectile will not touch the ground and will remain orbiting forever around the Earth.
-By trial and error and proceeding according to what Newton suggested, the Renaissance scientist sets out to launch the projectile, in the horizontal direction, at different speeds. The object he wanted to place in orbit had a mass of $200$ kg and the mass of the cannon he had was $2000$ kg.
-g) Design a method to measure the exit speed of the projectile using measurements of the cannon's "recoil" speed.
-Answer Sheet Problem 1
-!!!A Space Adventure in the Renaissance!!!
+!!!To infinity and beyond!!! Isaac Newton discussed using a cannon to place an object into orbit. Newton reasoned as follows (in his own words): let us imagine a very tall mountain whose peak lies above Earth's atmosphere; on the summit of that mountain there is a cannon that fires horizontally. As each shot is fired with a greater explosive charge, the cannonball will have a greater velocity, and the projectile will land ever farther away. Finally, at a certain velocity, the projectile will not touch the ground and will orbit Earth forever. By trial and error and proceeding as Newton suggested, the Renaissance scientist sets about launching the projectile horizontally at different velocities. The object he wanted to put into orbit had a mass of $200$ kg, and the mass of the cannon he had available was $2000$ kg. g) Design a method for measuring the projectile's muzzle velocity using measurements of the cannon's "recoil" velocity. Answer Sheet Problem 1 !!!A Space Adventure in the Renaissance!!!
 
-Pts a)
-the semimajor axis of the ellipse is:
+Points
+a)
+The major semi-axis of the ellipse is:
 
 b)
-the semiminor axis of the ellipse is:
+The minor semi-axis of the ellipse is:
 
 c)
-the mean areolar velocity is:
+The mean areal velocity is:
 
 d)
-the average speed of the body in the vicinity of perigee is:
+The average speed of the body near perigee is:
 
 e)
-the average speed of the body at apogee is:
+The average speed of the body at apogee is:
 
-End Level 1, continues Level 2
+End Level 1, continue to Level 2
 
-f)
-Table for: modulus of the position vector as a function of time:
+f) Table for: magnitude of the position vector as a function of time:
 
-g)
-method for measuring the exit velocity:
-Answer Sheet Problem No. 2:
-A Space Adventure in the Renaissance!!!
+g) method for measuring exit velocity: Answer Sheet Problem No. 2: A Space Adventure in the Renaissance!!!
 
-Pts a)
-the semi-major axis of the ellipse is:
+Points
+a)
+The major semi-axis of the ellipse is:
 
 $a_1 = 442333$ km
 
 b)
-the semi-minor axis of the ellipse is:
+The semi-minor axis of the ellipse is:
 
 $b = 40383$ km
 
 c)
-the mean areolar velocity is:
+The mean areal velocity is:
 
 $$\text{vel}_\text{areolar} = \frac{\text{área de la elipse}}{\text{período de la órbita}} = \frac{\pi a b}{T}$$
 
 d)
-the mean velocity of the body in the vicinity of perigee is:
-$$V_p = 15103\ \frac{\text{km}}{\text{h}}$$
+The average speed of the body in the vicinity of perigee is: $$V_p = 15103\ \frac{\text{km}}{\text{h}}$$
 
 e)
-the mean velocity of the body at apogee is:
+The average speed of the body at apogee is:
 
 $$v_a = \frac{2\pi b}{T(1 + e)} = 8132\ \frac{\text{km}}{\text{h}}$$
 
-End of Level 1, Level 2 continues Level 2 continues
+End Level 1, continue Level 2 continue Level 2
 
-f)
-Table for: modulus of the position vector as a function of time:
+f) Table for: magnitude of the position vector as a function of time:
 
-$t_j$ (h)
-$r_j$ (km)
-0.00
-29633
-1.27
-31007
-2.79
-35286
-4.89
-42393
-7.97
-50830
-12.00
-55033
-16.03
-50868
-19.11
-42435
-21.21
-35223
-22.73
-31021
-24.00
-29633
+$t_j$ (h) $r_j$ (km) 0.00 29633 1.27 31007 2.79 35286 4.89 42393 7.97 50830 12.00 55033 16.03 50868 19.11 42435 21.21 35223 22.73 31021 24.00 29633
 
-g)
-method for measuring the exit velocity:
+g) method for measuring the exit velocity:
 
-On each shot the cannon will move in the opposite direction to the projectile and its velocity after the shot will be:
+With each shot, the gun barrel will move in the opposite direction to the projectile, and its velocity after the shot will be:
 
-$$v_\text{cañón} = -\frac{m_\text{cuerpo}}{m_\text{cañón}}\, v_\text{cuerpo}$$
-The average velocity of the cannon after the shot is:
-$$v_\text{cañón} = \frac{d}{t}$$ where $d$ is the distance it travels in a given time $t$. If we fix the distance, and manage to measure the time, we can obtain the average velocity of the cannon in recoil and, using the equation above, obtain the velocity with which the body was launched into space.
-Solution to the Problem "A Space Adventure in the Renaissance"
+$$v_\text{cañón} = -\frac{m_\text{cuerpo}}{m_\text{cañón}}\, v_\text{cuerpo}$$ The average velocity of the cannon after the shot is: $$v_\text{cañón} = \frac{d}{t}$$ where $d$ is the distance it travels in a given time $t$. If we fix the distance and manage to measure the time, we can determine the average velocity of the cannon during recoil and, using the equation above, determine the velocity with which the body was launched into space. Solution to the Problem "A Space Adventure in the Renaissance"
 a) According to Kepler's Third Law, if
-$T_1$ = period of the object to be placed in orbit = $24$ h
-$T_2 = T_L = 27{,}32$ days $= 27{,}32\times24 = 655{,}68$ h
-$a_1$ = semi-major axis of the object's orbit
-$a_2$ = semi-major axis of the lunar orbit $= 384000$ km. Then:
-$$a_1 = a_2 \left(\frac{T_1}{T_2}\right)^{2/3} \implies$$
+$T_1$ = period of the object to be placed in orbit = $24$ h $T_2 = T_L = 27{,}32$ days $= 27{,}32\times24 = 655{,}68$ h $a_1$ = semi-major axis of the object's orbit $a_2$ = semi-major axis of the lunar orbit $= 384000$ km. Therefore: $$a_1 = a_2 \left(\frac{T_1}{T_2}\right)^{2/3} \implies$$
 
 $$a_1 = 384000\ \text{km} \left(\frac{24}{655{,}68}\right)^{2/3} = 42333\ \text{km}$$
 
-b) From the expression for the eccentricity, we can solve for the semiminor axis
-$b$:
-$$b = a\sqrt{1 - e^2}$$
-Substituting, we obtain
-$$b = 42426\ \text{km} \times \sqrt{1 - (0.3)^2} = 40383\ \text{km}$$
-The areal velocity is
-$$\text{vel}_\text{areolar} = \frac{\text{área de la elipse}}{\text{período de la órbita}} = \frac{\pi a b}{T}$$
-According to Kepler's Second Law, this velocity is the same for each sector of area of the ellipse. Let us take two points near the perihelion, as shown in the figure
+b) From the expression for eccentricity, we can solve for the semi-minor axis.
+$b$: $$b = a\sqrt{1 - e^2}$$ By substitution, we obtain $$b = 42426\ \text{km} \times \sqrt{1 - (0.3)^2} = 40383\ \text{km}$$ The areal velocity is $$\text{vel}_\text{areolar} = \frac{\text{área de la elipse}}{\text{período de la órbita}} = \frac{\pi a b}{T}$$ According to Kepler's Second Law, this velocity is the same for each sector of area of the ellipse. Let us take two points adjacent to perihelion, as shown in the figure.
 
-The area of the sector between the points $P_1$ and $P_2$ is
-$$\Delta A \approx \frac{1}{2}\, r_p\, \Delta r$$
+The area of the sector bounded by points $P_1$ and $P_2$ is $$\Delta A \approx \frac{1}{2}\, r_p\, \Delta r$$.
 
+**Topic:** [[Gravitation]], [[Newtonian Mechanics]]
+**Metodi:** [[Kepler's Laws (metodo)|Kepler's Laws]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Planet (object)|Planet]], [[Satellite (object)|Satellite]], [[Projectile (object)|Projectile]]
+**Fonte:** [Testo (PDF) — p.19](https://drive.google.com/file/d/1pfQ0ZUmFLvRqD2yn1tMXdmobeizKuNTU/view)
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 2020 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,object/particle-beam,object/nucleus"></span>
+
+<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 2020 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,object/particle-beam,object/nucleus,topic/electrostatics,topic/nuclear-e-particle-physics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -848,159 +686,67 @@ carga eléctrica de la partíc
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 2: Accelerazione profonda con un LINAC!!!
+Problema 2: ¡¡¡Accelerando a fondo con un LINAC!!!
 
-Un acceleratore lineare per radio frequenza, di solito chiamato LINAC, è un
-dispositivo per accelerare le particelle elettricamente cariche. In questo tipo di acceleratori
-la particella si muove in un percorso rettilineo, lungo il quale si accelera a
-Intervalli attraverso un campo elettrico ad alta frequenza.
+Un acceleratore lineare a radiofrequenza, comunemente chiamato LINAC, è un dispositivo per accelerare particelle cariche elettricamente. In questo tipo di acceleratori, la particella si muove lungo una traiettoria rettilinea e, lungo tale traiettoria, viene accelerata a intervalli mediante un campo elettrico ad alta frequenza.
 
-In un modello semplificato possiamo considerare che un LINAC per accelerare gli ioni è
-composto da una successione di tubi di spostamento metallici separati da
-le aperture di accelerazione, come illustrato schematicamente nella figura 1. Tutto il
-Il sistema si trova all'interno di una camera evacuata ad un alto livello di vuoto.
+In un modello semplificato, possiamo considerare che un LINAC per l'accelerazione di ioni sia composto da una successione di tubi di spostamento metallici separati da aperture di accelerazione, come mostrato schematicamente nella figura 1. L'intero sistema si trova all'interno di una camera evacuata a un elevato livello di vuoto.
 
-Figura 1: Schema di un lineare acceleratore di particelle (LINAC) con due fasi di
-Accelerazione.
+Figura 1: Schema di un acceleratore lineare di particelle (LINAC) con due stadi di accelerazione.
 
-Con F viene definito il "source" di particelle e PA rappresenta un preacceleratore che iniege
-Particelle ad una determinata energia nel LINAC. Con $T_1$, $T_2$ e $T_3$ indicare i tubi di
-desplazamiento y con $A_1$ y $A_2$ las aberturas de aceleración. V è una fonte di tensione
-un'alternativa ad alta frequenza che alimenta il LINAC. La linea a tracciato indica il percorso di
-le particelle accelerate. I tubi funzionano come elettrodi e sono collegati a una
-fonte di tensione ad alta frequenza. Potenzio elettrico $V(t)$, che produce il campo
-Accelerazione elettrica lungo l'asse all'interno delle aperture di accelerazione, variabile
-Sinusoidalmente con il tempo come mostrato in Figura 2.
+Con F si denomina la fonte di particelle e PA rappresenta un pre-acceleratore che inietta particelle a una determinata energia nel LINAC. Con $T_1$, $T_2$ e $T_3$ si indicano i tubi di spostamento e con $A_1$ e $A_2$ le aperture di accelerazione. V è una fonte di tensione alternata ad alta frequenza che alimenta il LINAC. La linea tratteggiata indica la traiettoria delle particelle accelerate. I tubi funzionano come elettrodi e sono collegati a una fonte di tensione ad alta frequenza. Il potenziale elettrico $V(t)$, che genera il campo elettrico acceleratore lungo l'asse all'interno delle aperture di accelerazione, varia sinusoidalmente nel tempo come mostrato nella Figura 2.
 
-L'acceleratore è progettato in modo che, attraversando un'apertura, l'ion si accelera
-per la differenza di potenziale elettrico che si stabilisce tra i due tubi adiacenti. El
-Il passo dell'ion attraverso un'apertura di accelerazione è sincronizzato con il massimo valore che
-può raggiungere il potenziale acceleratore. Dopo aver accelerato, l'ion entra in un tubo di
-il movimento, all'interno del quale non si sperimenta l'azione di alcun campo elettrico. La
-Distanza tra i centri di due aperture di accelerazione consecutive, è progettata per:
-in modo che l'ion raggiunga la prossima apertura di accelerazione in sincronia con il massimo
-Potenzialmente accelerante. In questo modo, la particella guadagna energia poco a poco a
-misura che attraversa l'acceleratore.
+L'acceleratore è progettato in modo tale che, quando l'ione attraversa un'apertura, venga accelerato dalla differenza di potenziale elettrico che si stabilisce tra i due tubi adiacenti. Il passaggio dell'ione attraverso un'apertura di accelerazione è sincronizzato con il valore massimo che il potenziale di accelerazione può raggiungere. Dopo l'accelerazione, l'ione entra in un tubo di trasferimento, all'interno del quale non subisce l'azione di alcun campo elettrico. La distanza tra i centri di due aperture di accelerazione consecutive è progettata in modo che l'ione raggiunga la successiva apertura di accelerazione in sincronismo con il potenziale di accelerazione massimo. In questo modo, la particella acquisisce energia poco a poco man mano che attraversa l'acceleratore.
 
-Vogliamo costruire un LINAC per accelerare le particelle alfa. Per questo abbiamo una
-una fonte di alimentazione V, di frequenza $20$ MHz e una tensione massima di $V_0 = 12{,}5$ kV.
-Le particelle alfa sono nuclei di ${}^{4}_{2}\text{He}$ (elio-4), cioè composti da due
-Protoni e due neutroni. In una fase di pre-accelerazione si eleva l'energia cinetica di
-las partículas alfa a $4{,}806\times10^{-14}$ J. Questa energia viene injectata nel primo tubo di
-desplazamiento del LINAC en el instante de tiempo $t = 0$ (ver Figura 2).
+Vogliamo costruire un LINAC per accelerare particelle alfa. A tal fine, disponiamo di un'alimentazione V, con frequenza di $20$ MHz e tensione massima di $V_0 = 12{,}5$ kV. Le particelle alfa sono nuclei di ${}^{4}_{2}\text{He}$ (elio-4), vale a dire che sono composte da due protoni e due neutroni. In una fase di pre-accelerazione, l'energia cinetica delle particelle alfa viene portata a $4{,}806\times10^{-14}$ J. A questa energia, le particelle vengono iniettate nel primo tubo di trasferimento del LINAC all'istante temporale $t = 0$ (vedi Figura 2).
 
-Considera che la lunghezza delle aperture di accelerazione è piccola, in modo che il tempo
-La permanenza della particella in loro è molto piccola. In questo modo, il potenziale
-Il campo elettrico dell'acceleratore può quindi essere avvicinato a un valore di
-costante finché la particella è all'interno di un'apertura di accelerazione.
-Figura 2: Potenziali elettrici applicati ai tubi di spostamento in funzione del tempo.
+Si consideri che la lunghezza delle aperture di accelerazione è piccola, cosicché il tempo di permanenza della particella in esse è molto breve. In questo modo, il potenziale elettrico, e quindi il campo elettrico acceleratore, può essere approssimato da un valore costante mentre la particella si trova all'interno di un'apertura di accelerazione. Figura 2: Potenziale elettrico applicato ai tubi di spostamento in funzione del tempo.
 
-Tabella 1: Valori di quantità fisiche di interesse per il problema
-Carga elementare
-$1{,}602176\,634\times10^{-19}$ C
-Velocità della luce
-$299792458$ m/s
-Massa della particella alfa
-$4{,}001506179127$ u
-Nota: l'unità di massa atomica (u) è definita come la dodicesima
-parte della massa atomica del
-${}^{12}_{6}\text{C}$, cioè $1\,\text{u} = M({}^{12}_{6}\text{C})/12$.
+Tabella 1: Valori delle grandezze fisiche di interesse per il problema Carica elementare $1{,}602176\,634\times10^{-19}$ C Velocità della luce $299792458$ m/s Massa della particella alfa $4{,}001506179127$ u Nota: L'unità di massa atomica (u) è definita come la dodicesima parte della massa atomica del ${}^{12}_{6}\text{C}$, cioè $1\,\text{u} = M({}^{12}_{6}\text{C})/12$.
 
-Tabella 2: Valori di massa atomica
-${}^{1}_{1}\text{H}$
-$1{,}007825$ u
-${}^{4}_{2}\text{He}$
-$4{,}002602$ u
-${}^{14}_{7}\text{N}$
-$14{,}003074$ u
-${}^{17}_{8}\text{O}$
-$16{,}999132$ u
-${}^{12}_{6}\text{C}$
-$19{,}926\,4687992\times10^{-27}$ kg
-Nota: l'unità di massa atomica (u) è definita come la dodicesima
-parte della massa atomica del
-${}^{12}_{6}\text{C}$, cioè $1\,\text{u} = M({}^{12}_{6}\text{C})/12$.
+Tabella 2: Valori delle masse atomiche ${}^{1}_{1}\text{H}$ $1{,}007825$ u ${}^{4}_{2}\text{He}$ $4{,}002602$ u ${}^{14}_{7}\text{N}$ $14{,}003074$ u ${}^{17}_{8}\text{O}$ $16{,}999132$ u ${}^{12}_{6}\text{C}$ $19{,}926\,4687992\times10^{-27}$ kg Nota: L'unità di massa atomica (u) è definita come la dodicesima parte della massa atomica del ${}^{12}_{6}\text{C}$, cioè $1\,\text{u} = M({}^{12}_{6}\text{C})/12$.
 
 a) Qual è la massa della particella alfa in kg? Qual è la carica elettrica della
-particella alfa?
-- **B.** Qual è la velocità delle particelle alfa quando vengono iniezionate nel LINAC?
-- **C.** Qual è la lunghezza del primo tubo di spostamento del LINAC ($T_1$ in
-La figura 1?
-d) Quanta energia cinetica ottiene la particella alfa nella prima apertura di
-Accelerazione?
-e) Qual è la lunghezza del secondo tubo di spostamento del LINAC ($T_2$)
-Nella figura 1?
-(f) Quanta energia cinetica ottiene la particella alfa nella seconda apertura di
-Accelerazione?
+Particella alfa?
+- **B.** Qual è la velocità delle particelle alfa quando vengono iniettate nel LINAC?
+- **C.** Quale deve essere la lunghezza del primo tubo di spostamento del LINAC ($T_1$ in
+la Figura 1)?
+d) Quanta energia cinetica guadagna la particella alfa nella prima apertura di
+accelerazione?
+e) Quale deve essere la lunghezza del secondo tubo di spostamento del LINAC ($T_2$
+nella Figura 1)? f) Quanta energia cinetica guadagna la particella alfa nella seconda apertura di accelerazione?
 
-Finire la prova di livello 1
-Continua la prova per il livello 2
+Fine Prova Livello 1 Continua la Prova per il Livello 2
 
 Utilizzando il LINAC
 
-Un processo di interazione tra una particella e un nucleo atomico può dare luogo a un
-reazione nucleare. In queste reazioni, un nucleo, chiamato nucleo bianco o nucleo padre
-e che designeremo genericamente per X, viene bombardato da un proiettile, la particella a,
-che si traduce in un nucleo residuo o nucleo figlio, che chiameremo Y, e un
-particella emessa b. La reazione nucleare può essere scritta simbolicamente dal seguente:
-modo:
+Un processo di interazione tra una particella e un nucleo atomico può dare origine a una reazione nucleare. In queste reazioni, un nucleo, denominato nucleo bersaglio o nucleo genitore e che indicheremo in modo generico con X, viene bombardato da un proiettile, la particella a, con il risultato di un nucleo residuo o nucleo figlio, che chiameremo Y, e di una particella emessa b. La reazione nucleare può essere scritta simbolicamente nel modo seguente:
 
 $$a + X \to Y + b$$
 
-In alcune reazioni nucleari la struttura del nucleo residuo può essere diversa da quella del nucleo residuo.
-La reazione produce una trasmutazione nucleare.
+In alcune reazioni nucleari, la struttura del nucleo residuo può essere diversa da quella del nucleo bersaglio; in questo caso, la reazione dà luogo a una trasmutazione nucleare.
 
-Una quantità importante in questo tipo di processi è l'energia di reazione $Q$. Questa energia
-La differenza di energia in riposo prima e dopo la
-reazione. Se la particella proiettata e la particella emessa corrispondono a nuclei atomici, la
-L'energia di reazione può essere valutata conoscendo le massime atomiche corrispondenti.
-($M$), cioè con la seguente espressione:
-$$Q = (M_a + M_X - M_Y - M_b)\, c^2 \quad (1)$$
+In questo tipo di processi, una quantità importante è l'energia di reazione $Q$. Questa energia può essere calcolata a partire dalla differenza delle energie a riposo prima e dopo la reazione. Se la particella proiettile e la particella emessa corrispondono a nuclei atomici, l'energia di reazione può essere valutata conoscendo le masse atomiche corrispondenti ($M$), cioè mediante la seguente espressione: $$Q = (M_a + M_X - M_Y - M_b)\, c^2 \quad (1)$$
 
-la velocità della luce è $c$. È importante notare che le masse coinvolte nella
-Equation (1) si riferiscono a masse atomiche. Por lo tanto, $M_a$ y $M_b$ se refieren a las masas de
-gli atomi i cui nuclei sono le particelle a e b.
-Se il valore di $Q$ è positivo, la reazione è denominata esotermica. In questa situazione, $Q$ è la
-energia totale rilasciata nella reazione che si trasforma in energia cinetica dei prodotti
-fine della reazione (nucleo residuo Y e particella emessa b).
-Nel caso in cui $Q$ risulti negativo, la reazione è denominata endotermica. Questo tipo di
-la reazione non può verificarsi, a meno che la particella incidente non abbia sufficiente energia
-Cinetica. La minima energia cinetica che il proiettile deve avere per questa reazione
-che può avere luogo è chiamata energia soglia. A partire dai principi di conservazione si
-può derivare la seguente espressione per valutare, in modo approssimativo, l'energia soglia
-$E_u$ per una reazione endotermica:
-$$E_u = -Q \left(1 + \frac{M_a}{M_X}\right)$$
+essendo $c$ la velocità della luce. È importante notare che le masse coinvolte nell'equazione (1) si riferiscono a masse atomiche. Pertanto, $M_a$ e $M_b$ si riferiscono alle masse degli atomi i cui nuclei sono le particelle a e b. Se il valore di $Q$ è positivo, la reazione è detta esotermica. In questa situazione, $Q$ è l'energia totale liberata nella reazione, che si trasforma in energia cinetica dei prodotti finali della reazione (nucleo residuo Y e particella emessa b). Nel caso in cui $Q$ risulti negativo, la reazione è detta endotermica. Questo tipo di reazione non può verificarsi, a meno che la particella incidente a non abbia energia cinetica sufficiente. L'energia cinetica minima che il proiettile a deve possedere affinché questa reazione possa aver luogo è detta energia soglia. A partire dai principi di conservazione, si può ricavare la seguente espressione per valutare, in modo approssimato, l'energia soglia $E_u$ per una reazione endotermica: $$E_u = -Q \left(1 + \frac{M_a}{M_X}\right)$$
 
-Consideriamo ora che vogliamo studiare la reazione nucleare seguente:
+Consideriamo ora che vogliamo studiare la seguente reazione nucleare:
 
 $$\alpha + {}^{14}_{7}\text{N} \to p + {}^{17}_{8}\text{O} \quad (2)$$
 
-in cui un nucleo di nitrogeno-14 (${}^{14}_{7}\text{N}$) viene bombardato con particelle alfa ($\alpha$) dando
-La produzione di nuclei di ossigeno-17 (${}^{17}_{8}\text{O}$) e di protoni (p) è determinata. Considerando il
-La capacità di rilevamento delle radiazioni è stata determinata in base alle
-se la massa atomica corrispondente è sufficiente, questa reazione può essere scritta come segue:
+In cui un nucleo di azoto-14 (${}^{14}_{7}\text{N}$) viene bombardato con particelle alfa ($\alpha$), dando luogo alla produzione di nuclei di ossigeno-17 (${}^{17}_{8}\text{O}$) e di protoni (p). Tenendo conto del bilancio degli elettroni, al fine di valutare correttamente l'energia di reazione a partire dalle masse atomiche corrispondenti, questa reazione può essere scritta nel modo seguente:
 
 $$\text{He} \,{}^{4}_{2} + {}^{14}_{7}\text{N} \to {}^{1}_{1}\text{H} + {}^{17}_{8}\text{O}$$
 
-dove abbiamo sostituito nell'espressione (2) la particella $\alpha$ con ${}^{4}_{2}\text{He}$ e il protone p
-(nucleo dell'atomo di idrogeno) per ${}^{1}_{1}\text{H}$. È importante notare che questa reazione particolare ha
-di interesse storico perché fu la reazione studiata da Ernest Rutherford nel 1919,
-che ha portato alla prima trasmutazione nucleare indotta in laboratorio. In quella
-Rutherford ha usato particelle alfa emesse da una fonte radioattiva perché
-Gli acceleratori di particelle non erano ancora stati sviluppati.
+Dove, nell'espressione (2), abbiamo sostituito la particella $\alpha$ con ${}^{4}_{2}\text{He}$ e il protone p (nucleo dell'atomo di idrogeno) con ${}^{1}_{1}\text{H}$. Va menzionato che questa particolare reazione ha un interesse storico poiché fu la reazione studiata da Ernest Rutherford nel 1919, dando origine alla prima trasmutazione nucleare indotta in un laboratorio. In quell'occasione, Rutherford utilizzò particelle alfa emesse da una sorgente radioattiva, poiché gli acceleratori di particelle non erano ancora stati sviluppati.
 
-g) La reazione espressa in (2) è esotermica o endotermica?
-h) Qual è la soglia di energia $E_u$ per la reazione?
-(i) Quanti gradi di accelerazione devono essere costruiti nel precedente LINAC per
-- Potremmo studiare questa reazione?
-Pagina di risposte Problema 2:
-Accelerando fino in fondo con un LINAC!!!
+g) La reazione espressa in (2) è esotermica o endotermica? h) Qual è l'energia soglia $E_u$ affinché questa reazione avvenga? i) Quante sezioni di accelerazione devono essere costruite nel LINAC precedente per poter studiare questa reazione? Foglio delle risposte Problema 2: Accelerando a fondo con un LINAC!!!
 
-Pts
+Punti
 a)
 massa della particella alfa:
 
-carico elettrico della particola
+carica elettrica della particella
 
 **Topic:** [[Electrostatics]], [[Nuclear & Particle Physics]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Mass-Energy Equivalence (metodo)|Mass-Energy Equivalence]], [[Conservation Laws (metodo)|Conservation Laws]]
@@ -1010,159 +756,67 @@ carico elettrico della particola
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 2: Accelerating to the bottom with a LINAC!!!
+Problem 2: !!!Full-throttle acceleration with a LINAC!!!
 
-A linear radio frequency accelerator, usually called LINAC, is a radio frequency
-a device for accelerating electrically charged particles. In this type of accelerator
-The particle moves in a straight path, along which it accelerates to
-intervals by means of a high frequency electric field.
+A radio-frequency linear accelerator, commonly called a LINAC, is a device for accelerating electrically charged particles. In this type of accelerator, the particle travels along a straight path, along which it is accelerated at intervals by a high-frequency electric field.
 
-In a simplified model we can consider that a LINAC for ion acceleration is
-consisting of a series of metallic displacement tubes separated by
-The acceleration apertures, as shown in Figure 1. All the
-The system is inside an evacuated chamber at a high vacuum level.
+In a simplified model, we can consider that a LINAC for accelerating ions consists of a series of metallic drift tubes separated by acceleration gaps, as schematically shown in Figure 1. The entire system is contained within a chamber evacuated to a high vacuum level.
 
-Figure 1: Scheme of a linear particle accelerator (LINAC) with two stages of
-The acceleration.
+Figure 1: Schematic of a particle linear accelerator (LINAC) with two acceleration stages.
 
-F is the name of the particle source and PA represents a pre-accelerator that injects
-particles at a given energy in the LINAC. Con $T_1$, $T_2$ y $T_3$ se indican los tubos de
-The acceleration apertures are $A_1$ and $A_2$. V is a source of voltage
-high frequency alternator that powers the LINAC. The line at trajectory indicates the trajectory of the
-The accelerated particles. The tubes function as electrodes and are connected to a
-High frequency voltage source. The electric potential $V(t)$, which originates the field
-Electrical accelerator along the axis within the acceleration openings, variable
-The time-symmetrical patterns are shown in Figure 2.
+F denotes the particle source, and PA represents a pre-accelerator that injects particles into the LINAC at a specified energy. $T_1$, $T_2$, and $T_3$ indicate the drift tubes, and $A_1$ and $A_2$ indicate the acceleration gaps. V is a high-frequency alternating-voltage source that supplies power to the LINAC. The dashed line indicates the path of the accelerated particles. The tubes act as electrodes and are connected to a high-frequency voltage source. The electric potential $V(t)$, which generates the accelerating electric field along the axis within the acceleration gaps, varies sinusoidally with time as shown in Figure 2.
 
-The accelerator is designed so that, when it passes through an opening, the ion is accelerated
-for the difference in electrical potential between the two adjacent tubes. El
-The ion pass through an acceleration aperture is synchronized with the maximum value that
-It can reach the accelerating potential. After acceleration, the ion enters a tube of
-The resulting displacement is not electric field action. La
-The distance between the centers of two consecutive acceleration openings is designed to
-So the ion reaches the next acceleration aperture in synchrony with the maximum
-The accelerating potential. This way, the particle is gaining energy gradually at
-the speed of the accelerator.
+The accelerator is designed such that, when passing through an aperture, the ion is accelerated by the electric potential difference established between two adjacent tubes. The ion's passage through an acceleration aperture is synchronized with the maximum value that the accelerating potential can reach. After being accelerated, the ion enters a drift tube, inside which it is not subject to any electric field. The distance between the centers of two consecutive acceleration apertures is designed so that the ion reaches the next acceleration aperture in synchronism with the maximum accelerating potential. In this way, the particle gradually gains energy as it passes through the accelerator.
 
-We want to build a LINAC to accelerate alpha particles. We have a
-The power supply V, of $20$ MHz frequency and a maximum voltage of $V_0 = 12{,}5$ kV.
-Alpha particles are ${}^{4}_{2}\text{He}$ (helium-4) nuclei, i.e. they are composed of two
-Protons and two neutrons. In a pre-acceleration stage the kinetic energy of
-las partículas alfa a $4{,}806\times10^{-14}$ J. This energy is injected into the first tube of the
-desplazamiento del LINAC en el instante de tiempo $t = 0$ (ver Figura 2).
+We wish to build a LINAC to accelerate alpha particles. To this end, we have a power supply V with a frequency of $20$ MHz and a maximum voltage of $V_0 = 12{,}5$ kV. Alpha particles are nuclei of ${}^{4}_{2}\text{He}$ (helium-4); that is, they consist of two protons and two neutrons. In a pre-acceleration stage, the kinetic energy of the alpha particles is raised to $4{,}806\times10^{-14}$ J. At this energy, they are injected into the first drift tube of the LINAC at time $t = 0$ (see Figure 2).
 
-Consider that the length of the acceleration apertures is small, so that the time
-The particle's permanence in them is very small. In this way, the potential
-The electric field, and therefore the accelerating electric field, can be approximated by a value
-constant as long as the particle is inside an acceleration aperture.
-Figure 2: Electrical potential applied to the displacement tubes depending on the time.
+Assume that the length of the acceleration apertures is small, so that the time the particle spends in them is very short. Thus, the electric potential, and therefore the accelerating electric field, can be approximated by a constant value while the particle is inside an acceleration aperture. Figure 2: Electric potential applied to the deflection tubes as a function of time.
 
-Table 1: Values of physical interest amounts for the problem
-The following shall be added:
-$1{,}602176\,634\times10^{-19}$ C
-Speed of light
-$299792458$ m/s
-Mass of alpha particle
-$4{,}001506179127$ u
-Note: The atomic mass unit (s) is defined as the twelfth
-part of the atomic mass of the
-${}^{12}_{6}\text{C}$, es decir $1\,\text{u} = M({}^{12}_{6}\text{C})/12$.
+Table 1: Values of physical quantities of interest for the problem: Elementary charge $1{,}602176\,634\times10^{-19}$ C, Speed of light $299792458$ m/s, Alpha particle mass $4{,}001506179127$ u. Note: The atomic mass unit (u) is defined as one twelfth of the atomic mass of ${}^{12}_{6}\text{C}$, that is, $1\,\text{u} = M({}^{12}_{6}\text{C})/12$.
 
-Table 2: Atomic mass values
-${}^{1}_{1}\text{H}$
-$1{,}007825$ u
-${}^{4}_{2}\text{He}$
-$4{,}002602$ u
-${}^{14}_{7}\text{N}$
-$14{,}003074$ u
-${}^{17}_{8}\text{O}$
-$16{,}999132$ u
-${}^{12}_{6}\text{C}$
-$19{,}926\,4687992\times10^{-27}$ kg
-Note: The atomic mass unit (s) is defined as the twelfth
-part of the atomic mass of the
-${}^{12}_{6}\text{C}$, es decir $1\,\text{u} = M({}^{12}_{6}\text{C})/12$.
+Table 2: Atomic mass values ${}^{1}_{1}\text{H}$ $1{,}007825$ u ${}^{4}_{2}\text{He}$ $4{,}002602$ u ${}^{14}_{7}\text{N}$ $14{,}003074$ u ${}^{17}_{8}\text{O}$ $16{,}999132$ u ${}^{12}_{6}\text{C}$ $19{,}926\,4687992\times10^{-27}$ kg Note: The atomic mass unit (u) is defined as one twelfth of the atomic mass of ${}^{12}_{6}\text{C}$, that is, $1\,\text{u} = M({}^{12}_{6}\text{C})/12$.
 
-(a) What is the mass of the alpha particle in kg? What is the electrical charge of the
-The alpha particle?
-- **B.** What is the speed of alpha particles when injected into LINAC?
-- **C.** What should be the length of the first LINAC displacement tube ($T_1$ in
-the figure 1)?
-(d) How much kinetic energy does the alpha particle gain at the first opening of the
-What's the acceleration?
-(e) What is the length of the second LINAC displacement tube ($T_2$)
-In Figure 1, what is the value of the data?
-(f) How much kinetic energy does the alpha particle gain in the second aperture of the
-What's the acceleration?
+a) What is the mass of the alpha particle in kg? What is the electric charge of the
+Alpha particle?
+- **B.** What is the speed of the alpha particles when they are injected into the LINAC?
+- **C.** What should be the length of the first displacement tube of the LINAC ($T_1$ in
+Figure 1)?
+d) How much kinetic energy does the alpha particle gain in the first aperture of
+acceleration?
+e) What should be the length of the second displacement tube of the LINAC ($T_2$
+in Figure 1)? f) How much kinetic energy does the alpha particle gain at the second acceleration aperture?
 
-End of test level 1
-Continue testing for Level 2
+End Level 1 Test Continue Test for Level 2
 
 Using the LINAC
 
-A process of interaction between a particle and an atomic nucleus can result in a
-nuclear reaction. In these reactions, a nucleus, called a white nucleus or parent nucleus
-And we'll designate it generically as X, it's bombarded by a projectile, the particle a,
-So we're going to have to do this by giving a residual core or a child core, which we're going to call Y, and a
-Particle emitted b. The nuclear reaction can be written symbolically as follows:
-method:
+An interaction process between a particle and an atomic nucleus can give rise to a nuclear reaction. In such reactions, a nucleus—called the target nucleus or parent nucleus and generically denoted by X—is bombarded by a projectile, the particle a, resulting in a residual nucleus or daughter nucleus, which we will call Y, and an emitted particle b. The nuclear reaction can be written symbolically as follows:
 
 $$a + X \to Y + b$$
 
-In some nuclear reactions the structure of the residual nucleus may be different from that of the
-The reaction results in a nuclear transmutation.
+In some nuclear reactions, the structure of the residual nucleus may differ from that of the target nucleus; in this case, the reaction results in nuclear transmutation.
 
-An important quantity in this type of process is the reaction energy $Q$. This energy
-The difference in the resting energy before and after the
-The reaction. If the projectile particle and the emitted particle correspond to atomic nuclei, the
-The reaction energy can be estimated by the corresponding atomic masses.
-($M$), that is to say, by the following expression:
-$$Q = (M_a + M_X - M_Y - M_b)\, c^2 \quad (1)$$
+An important quantity in this type of process is the reaction energy $Q$. This energy can be calculated from the difference between the rest energies before and after the reaction. If the projectile particle and the emitted particle correspond to atomic nuclei, the reaction energy can be evaluated by knowing the corresponding atomic masses ($M$), that is, by means of the following expression: $$Q = (M_a + M_X - M_Y - M_b)\, c^2 \quad (1)$$
 
-where $c$ is the speed of light. It is important to note that the masses involved in the
-Equation (1) refers to atomic masses. Therefore, $M_a$ and $M_b$ refer to the masses of
-The atoms whose nuclei are the particles a and b.
-If the value of $Q$ is positive, the reaction is called exothermic. In this situation, $Q$ is the
-Total energy released in the reaction that is converted into kinetic energy of the products
-end of the reaction (residual core Y and particulate emitted b).
-In the case where $Q$ is negative, the reaction is called endothermic. This kind of
-The reaction cannot occur unless the incident particle has enough energy
-It's kinetic. The minimum kinetic energy that the projectile must have for this reaction
-This is called threshold energy. The conservation principle is that the
-The following expression can be derived to approximate the threshold energy
-$E_u$ for an endothermic reaction:
-$$E_u = -Q \left(1 + \frac{M_a}{M_X}\right)$$
+where $c$ is the speed of light. It is important to note that the masses involved in equation (1) refer to atomic masses. Therefore, $M_a$ and $M_b$ refer to the masses of the atoms whose nuclei are particles a and b. If the value of $Q$ is positive, the reaction is called exothermic. In this case, $Q$ is the total energy released in the reaction, which is converted into the kinetic energy of the final products of the reaction (the residual nucleus Y and the emitted particle b). If $Q$ turns out to be negative, the reaction is called endothermic. This type of reaction cannot occur unless the incident particle a has sufficient kinetic energy. The minimum kinetic energy that projectile a must have for this reaction to be possible is called the threshold energy. From conservation principles, the following expression can be derived to approximately evaluate the threshold energy $E_u$ for an endothermic reaction: $$E_u = -Q \left(1 + \frac{M_a}{M_X}\right)$$
 
-Consider now that we want to study the following nuclear reaction:
+Let us now consider that we wish to study the following nuclear reaction:
 
 $$\alpha + {}^{14}_{7}\text{N} \to p + {}^{17}_{8}\text{O} \quad (2)$$
 
-where a nitrogen-14 core (${}^{14}_{7}\text{N}$) is bombarded with alpha particles ($\alpha$) giving
-The resulting oxygen--17 (${}^{17}_{8}\text{O}$) and proton (p) nuclei are produced. Given the
-The electron balance, in order to correctly evaluate the reaction energy from the
-The reaction can be written as follows:
+In which a nitrogen-14 nucleus (${}^{14}_{7}\text{N}$) is bombarded with alpha particles ($\alpha$), resulting in the production of oxygen-17 nuclei (${}^{17}_{8}\text{O}$) and protons (p). Taking electron balance into account, in order to correctly evaluate the reaction energy from the corresponding atomic masses, this reaction can be written as follows:
 
 $$\text{He} \,{}^{4}_{2} + {}^{14}_{7}\text{N} \to {}^{1}_{1}\text{H} + {}^{17}_{8}\text{O}$$
 
-where we have replaced in expression (2) the particle $\alpha$ by ${}^{4}_{2}\text{He}$ and the proton p
-(hydrogen atom core) by ${}^{1}_{1}\text{H}$. It should be noted that this particular reaction has
-It's of historical interest because it was the reaction studied by Ernest Rutherford in 1919,
-This led to the first induced nuclear transmutation in a laboratory. In that
-Rutherford used alpha particles emitted from a radioactive source because
-Particle accelerators had not yet been developed.
+where, in expression (2), we have replaced the particle $\alpha$ with ${}^{4}_{2}\text{He}$ and the proton p (the nucleus of the hydrogen atom) with ${}^{1}_{1}\text{H}$. It is worth mentioning that this particular reaction is of historical interest because it was the reaction studied by Ernest Rutherford in 1919, giving rise to the first induced nuclear transmutation in a laboratory. On that occasion, Rutherford used alpha particles emitted by a radioactive source, since particle accelerators had not yet been developed.
 
-(g) Is the reaction expressed in (2) exothermic or endothermic?
-(h) What is the threshold energy $E_u$ for this reaction to occur?
-(i) How many acceleration stages should be built in the previous LINAC for
-Can we study this reaction?
-The answer sheet for problem 2:
-Accelerating to the bottom with a LINAC!!!
+g) Is the reaction expressed in (2) exothermic or endothermic? h) What is the threshold energy $E_u$ for this reaction to occur? i) How many acceleration stages must be built in the aforementioned LINAC in order to study this reaction? Answer Sheet Problem 2: Full-Throttle Acceleration with a LINAC!!!
 
-Pts
+Points
 a)
-mass of the alpha particle:
+Mass of the alpha particle:
 
-Electrical charge of the part
+electric charge of the particle
 
 **Topic:** [[Electrostatics]], [[Nuclear & Particle Physics]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Mass-Energy Equivalence (metodo)|Mass-Energy Equivalence]], [[Conservation Laws (metodo)|Conservation Laws]]
@@ -1172,7 +826,7 @@ Electrical charge of the part
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 2020 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,object/black-hole,object/star"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 2020 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,object/black-hole,object/star,topic/astrophysics,topic/gravitation,topic/special-relativity"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -1356,174 +1010,69 @@ Schrödinger del centro un agujero negro y $\alpha$ es una constan
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 3: buchi neri e curvatura dello spazio-tempo
+Problema 3: Buchi neri e curvatura dello spaziotempo
 
-Costanti fisiche
-•
-Massa solare $M_\text{sol} = 2\times10^{30}$ kg.
-•
-Costante di gravitazione di Newton $G = 6{,}67\times10^{-11}\ \text{N m}^2\,\text{kg}^{-2}$
-•
-Costante di Planck $h = 6{,}6\times10^{-34}$ J s
-•
-Velocità della luce $c = 3\times10^{8}\ \text{m s}^{-1}$
-•
-Costante di Faraday $F = 96\times10^{3}\ \text{C mol}^{-1}$
-•
-Permeabilità magnetica del vuoto $\mu_0 = 1{,}26\times10^{-6}\ \text{N A}^{-2}$
+Costanti fisiche • Massa solare $M_\text{sol} = 2\times10^{30}$ kg. • Costante di gravitazione universale di Newton $G = 6{,}67\times10^{-11}\ \text{N m}^2\,\text{kg}^{-2}$ • Costante di Planck $h = 6{,}6\times10^{-34}$ J s • Velocità della luce $c = 3\times10^{8}\ \text{m s}^{-1}$ • Costante di Faraday $F = 96\times10^{3}\ \text{C mol}^{-1}$ • Permeabilità magnetica del vuoto $\mu_0 = 1{,}26\times10^{-6}\ \text{N A}^{-2}$
 
-I buchi neri sono una delle previsioni
-Le cose più affascinanti della teoria della relatività
-Generale
-de
-Einstein.
-Minuti,
-enormi,
-di massa supermassiva, di massa minima, di rotazione, di staticità,
-solitari o accompagnati. Tutti diversi, ma
-Tutti strani e un po' pazzi. E con una cosa in
-comune: distortano lo spazio-tempo in questo modo
-che, se qualcosa attraversa il suo orizzonte di eventi,
-Allora non può uscire.
+I buchi neri sono una delle previsioni più affascinanti della teoria della relatività generale di Einstein. Minuscoli, enormi, supermassicci, poco massicci, rotanti, statici, solitari o accompagnati. Tutti diversi, ma tutti rari e un po' pazzi. E con una cosa in comune: deformano lo spaziotempo in modo tale che, se qualcosa attraversa il loro orizzonte degli eventi, allora non può più uscire.
 
-In molte situazioni, il campo gravitazionale di un buco nero può essere descritto come
-usando la legge di Newton della gravità. Tuttavia, ci sono fenomeni che non si possono
-e hanno bisogno di tutta la macchina della teoria della relatività.
+In molte situazioni, il campo gravitazionale di un buco nero può essere descritto utilizzando la legge di gravitazione di Newton. Tuttavia, ci sono fenomeni che non si possono spiegare "alla Newton" e che richiedono tutto l'apparato della teoria della relatività.
 
-In questo problema, studiamo come "vedere" un buco nero e come misurare alcuni dei
-i suoi parametri di base. E poi analizzeremo cosa ci sarebbe successo se avessimo attraversato il
-orizzonte degli eventi di un buco nero. Infine, studieremo come il buco
-il nero curva lo spazio-tempo e come questo influisce sulle nostre idee del tempo.
+In questo problema studieremo come "vedere" un buco nero e come misurare alcuni dei suoi parametri di base. Analizzeremo anche cosa ci accadrebbe se attraversassimo l'orizzonte degli eventi di un buco nero. Infine, studieremo come il buco nero curva lo spaziotempo e come ciò influisce sulle nostre concezioni del tempo.
 
-Parte 1. Sagitario A* al centro della Via Lattea
+PARTE 1. Sagittario A* al centro della Via Lattea
 
-I buchi neri sono... Negri. Sí. Non possono essere visti direttamente, se li "illuminamo"
-con una lanterna, la luce non si riflette nell'orizzonte degli eventi. Entrate e non uscite.
-Molti anni fa, nel centro della nostra Via Lattea, è stato rilevato un oggetto molto massiccio e
-Compatto chiamato Sagitario A*. Questo oggetto non è stato descritto con i modelli
-standard, quindi si pensava che fosse un buco nero (attualmente si pensa che può
-ci sono più di un buco nero nella regione centrale della nostra galassia).
+I buchi neri sono... neri. Sì. Non si possono vedere direttamente; se li "illuminiamo" con una torcia, la luce non si riflette sull'orizzonte degli eventi. Entra e non ne esce più. Diversi anni fa, al centro della nostra Via Lattea, è stato rilevato un oggetto molto massiccio e compatto chiamato Sagittarius A*. Questo oggetto non è stato possibile descriverlo con i modelli standard, perciò si è pensato che fosse un buco nero (attualmente si ritiene che nella regione centrale della nostra galassia possano esserci più di un buco nero).
 
-Un modo per stimare la massa e la dimensione di Sagitario A* è attraverso lo studio delle
-orbite elliptiche delle stelle che le circondano. Considereremo che queste orbite sono
-che descrivono con le leggi di Kepler.
+Un modo per stimare la massa e le dimensioni di Sagittarius A* è lo studio delle orbite ellittiche delle stelle che gli ruotano attorno. Supporremo che queste orbite siano descritte dalle leggi di Keplero.
 
-In particolare, avvicineremo la terza legge di Kepler in modo che
+In particolare, approsimeremo la terza legge di Keplero nella forma
 
 $$\frac{T^2}{a^3} = \frac{4\pi^2}{G M} \quad (1)$$
 
-dove $T$ è il periodo orbitale, $a$ è la lunghezza della semicilometria maggiore dell'orbita elliptica, $M$ è
-La massa del corpo intorno al quale orbita la stella (in questo caso Sagittario A*) e $G$
-Costante di gravitazione universale di Newton.
-Problema teorico 3 - NIVEL 1
+dove $T$ è il periodo orbitale, $a$ è la lunghezza del semiasse maggiore dell'orbita ellittica, $M$ è la massa del corpo attorno al quale orbita la stella (in questo caso, Sagittario A*) e $G$ è la costante di gravitazione universale di Newton. Problema Teorico 3 - LIVELLO 1st
 
-Una delle stelle più vicine a Sagitario A* è la stella S2, il cui movimento orbitale
-ha le seguenti caratteristiche:
+Una delle stelle più vicine a Sagittarius A* è la stella S2, il cui moto orbitale presenta le seguenti caratteristiche
 
-•
-$a = 840\ \text{UA} = 1{,}3\times10^{14}\ \text{m}$ , Lunghezza del semestre maggiore
-•
-$T = 15$ anni , Periodo orbitale
-•
-$e = 0{,}989$ , eccentricità
+• $a = 840\ \text{UA} = 1{,}3\times10^{14}\ \text{m}$ , Lunghezza del semiasse maggiore • $T = 15$ anni , Periodo orbitale • $e = 0{,}989$ , Eccentricità
 
-dove UA (unità astronomica) è $1\,\text{UA} = 150\times10^{9}$ m e $e$ è l'escentricità dell'orbita
-elliptica
-$$e = \sqrt{1 - \frac{b^2}{a^2}} \quad (2)$$
+dove UA (unità astronomica) è $1\,\text{UA} = 150\times10^{9}$ m e $e$ è l'eccentricità dell'orbita ellittica $$e = \sqrt{1 - \frac{b^2}{a^2}} \quad (2)$$
 
-con $b$ la lunghezza del semestre minore. Un altro parametro importante dell'orbita è la
-Distanza $d$ al perihelio, il punto più vicino dell'orbita al foco in cui si trova il
-corpo massiccio,
-$$d = a(1 - e) \quad (3)$$
+con $b$ la lunghezza del semiasse minore. Un altro parametro importante dell'orbita è la distanza $d$ dal perielio, il punto dell'orbita più vicino al fuoco in cui si trova il corpo massiccio, $$d = a(1 - e) \quad (3)$$
 
-1a. Sulla base dei dati dell'orbita di S2, stima la massa $M$ di Sagittario A*.
+1a. A partire dai dati dell'orbita di S2, stimi la massa $M$ di Sagittarius A*.
 
-1b. Indicare quanto misura il semiegio minore $b$ e la distanza dal perihelio $d$ in orbita
-de S2.
+1b. Indichi quanto misura il semiasse minore $b$ e la distanza dal perielio $d$ nell'orbita di S2.
 
-1c. Considerando che S2 può essere pensato come un punto quando si muove
-in orbita, e non colpisce Sagittario A*, dà un'altitudine superiore per il radio
-di Sagitario A*. Cioè, quale valore non può superare il raggio di Sagitario A*?
-Nota: Un quota superiore per un quantitativo $f$ è un valore superiore a $f$.
+1c. Tenendo conto che S2 può essere considerato un punto quando si muove sulla propria orbita, e che non collide con Sagittarius A*, fornisci una soglia superiore per il raggio di Sagittarius A*. Vale a dire: quale valore non può essere superato dal raggio di Sagittarius A*? Nota: una soglia superiore per una grandezza $f$ è un valore che è maggiore di $f$.
 
-1d. Usando la stima precedente calcola la densità che corrisponde a
-Sagitario A*.
+1d. Utilizzando la stima precedente, calcoli la densità che corrisponderebbe a Sagittarius A*.
 
-Parte 2 O sarà troppo tardi?
+PARTE 2. ??O sarà troppo tardi??
 
-Abbiamo deciso di fare un viaggio nello spazio. Sappiamo che c'è un buco nero vicino, ma...
-Non sappiamo quanto vicino. All'improvviso sentiamo cose strane nel corpo... Apriremo?
-Attraverso l'orizzonte degli eventi? Possiamo scappare? - Sarà troppo tardi?
-Problema teorico 3 - NIVEL 1
-Consideriamo una persona nel campo gravitazionale di un buco nero con i piedi
-puntando al centro del buco nero, come si vede nella figura seguente.
+Abbiamo deciso di intraprendere un viaggio nello spazio. Sappiamo che c'è un buco nero nelle vicinanze, ma non sappiamo quanto sia vicino. All'improvviso sentiamo cose strane nel corpo... Avremo forse attraversato l'orizzonte degli eventi? Riusciremo a fuggire? Sarà troppo tardi? Problema Teorico 3 - 1st Level Consideriamo una persona nel campo gravitazionale di un buco nero, con i piedi rivolti verso il centro del buco nero, come si vede nella figura seguente.
 
-Supponendo che il campo gravitazionale del buco nero possa essere descritto dalla legge di
-La gravitazione di Newton, abbiamo scoperto che i diversi punti del corpo sentono diversi
-Le forze si trovano a diverse distanze dal buco nero. Anche se
-Tutti i punti del corpo si accelerano verso il buco nero, i piedi sono attirati
-più forte della testa. Quindi, la persona sente che la testa e i piedi sono
-si tirano in direzioni opposte, e il corpo tende a allungarsi. Questo fenomeno è noto
-come "spaghettizzazione" perché il corpo si allunga e si affianca come uno spaghetti.
-Per semplificare l'analisi, modelliamo il corpo umano da un segmento di lunghezza $L$
-che si trova lungo una linea che passa attraverso il centro del buco nero. Supponiamo
-che il centro del corpo sia a $r$ distanza dal centro del buco nero. Vedi Figura.
+Supponendo che il campo gravitazionale del buco nero possa essere descritto dalla legge di gravitazione di Newton, troviamo che punti diversi del corpo subiscono forze diverse, poiché si trovano a distanze diverse dal buco nero. Sebbene tutti i punti del corpo siano accelerati verso il buco nero, i piedi vengono attratti con una forza maggiore rispetto alla testa. Pertanto, la persona sente che la testa e i piedi vengono tirati in direzioni opposte, e il corpo tende a allungarsi. Questo fenomeno è noto come "spaghettificazione", perché il corpo si allunga e si assottiglia come uno spaghetto. Per semplificare l'analisi, modelliamo il corpo umano come un segmento di lunghezza $L$ disposto lungo una linea che passa per il centro del buco nero. Supponiamo che il centro del corpo si trovi a una distanza $r$ dal centro del buco nero. Vedere la Figura.
 
-2a. Date un'espressione per l'accelerazione gravitazionale $a$ che sente il punto centrale
-La velocità di accelerazione gravitatoria $a_A$ che si sente il punto estremo del corpo
-corpo più vicino al buco nero indicato nella figura come A. Scrivi
-in termini di costante gravitazionale universale di Newton $G$, la massa del
-agujero negro $M$, $r$ y $L$.
+2a. Dia un'espressione per l'accelerazione gravitazionale $a$ che il punto centrale del corpo percepisce e per l'accelerazione gravitazionale $a_A$ che il punto estremo del corpo più vicino al buco nero indicato nella figura come A percepisce. Le scriva in termini della costante di gravitazione universale di Newton $G$, della massa del buco nero $M$, $r$ e $L$.
 
-2b. Date un'espressione per l'accelerazione che il punto A sente rispetto alla
-che sente il punto medio della stessa. Cioè, scrivere
-$$a_{0A} = a_A - a \quad (4)$$
-in termini di $G$, $M$, $r$ e $L$. Questa accelerazione relativa è chiamata accelerazione di
-- La marea.
+2b. Dia un'espressione per l'accelerazione che avverte il punto A rispetto a quella che avverte il punto medio dello stesso. Cioè, scriva $$a_{0A} = a_A - a \quad (4)$$ in termini di $G$, $M$, $r$ e $L$. Questa accelerazione relativa è chiamata accelerazione di marea.
 
-2c. Prendi il limite in cui la lunghezza del corpo è molto inferiore alla distanza al
-centro del buco nero, $L \ll r$ per determinare chiaramente il segno di
-accelerazione della marea. Indica il suo senso.
-La parola può essere utile.
-$$\frac{1}{(1 \pm x)^2} \approx 1 \mp 2x \quad (5)$$
-validità quando $x \ll 1$.
+2c. Calcoli il limite in cui la lunghezza del corpo è molto inferiore alla distanza dal centro del buco nero, $L \ll r$, per determinare chiaramente il segno dell'accelerazione di marea. Indichi il suo verso. Può essere utile l'espressione $$\frac{1}{(1 \pm x)^2} \approx 1 \mp 2x \quad (5)$$, valida quando $x \ll 1$.
 
-Per capire l'effetto delle maree che i buchi neri producono sul corpo,
-Considereremo due buchi neri ben diversi:
-Problema teorico 3 - NIVEL 1
-• AN1: buco nero supermassiccio
-- massa: $M_1 = 2\times10^{39}$ kg (miliardi di masse solari).
-- radiosità di orizzonte di eventi $R_1 = 3\times10^{12}$ m (30 miliardi di euro)
-chilometri).
+Per comprendere l'effetto di marea che i buchi neri esercitano sul corpo, considereremo due buchi neri ben diversi: Problema Teorico 3 - 1st Level • AN1: Buco nero supermassiccio - massa: $M_1 = 2\times10^{39}$ kg (un miliardo di masse solari). - raggio dell'orizzonte degli eventi $R_1 = 3\times10^{12}$ m (30 miliardi di chilometri).
 
-• AN2: buco nero stellare
-- massa: $M_2 = 2\times10^{31}$ kg (10 masse solari).
-- radiosità dell'orizzonte degli eventi $R_2 = 3\times10^{4}$ m (30 chilometri).
+• AN2: Buco nero stellare - massa: $M_2 = 2\times10^{31}$ kg (10 masse solari). - raggio dell'orizzonte degli eventi $R_2 = 3\times10^{4}$ m (30 chilometri).
 
-2d. Supponendo che quando l'accelerazione della marea è uguale a $10\ \frac{\text{N}}{\text{kg}}$, una persona
-Se si sente a disagio, calcola la distanza tra il centro di AN1 e quello di AN2
-- Questo. Supponiamo che la lunghezza della persona sia $L = 2$ m.
+2d. Supponendo che, quando l'accelerazione di marea è uguale a $10\ \frac{\text{N}}{\text{kg}}$, una persona provi disagio, calcoli a quale distanza dal centro di AN1 e di AN2 ciò si verifica. Si supponga che la lunghezza della persona sia di $L = 2$ m.
 
-Parte 3. Dilatazione gravitazionale del tempo
+PARTE 3. Dilatazione gravitazionale del tempo
 
-Nella teoria della relatività generale, la gravità si manifesta attraverso la curvatura
-dello spazio e del tempo. Ciò ha in particolare a che fare con il tempo in modo diverso in
-regioni con campi gravitazionali di diversa intensità, ad esempio vicino a un buco
-nero o lontano da lui. Più ci si avvicina ad un oggetto molto massiccio, più lentamente corre
-Il tempo. Questo effetto è derivato dalla costante velocità della luce e viene usato quotidianamente.
-per esempio nel Sistema di Posizione Globale (GPS).
-Supponiamo che a una distanza $r$ dal centro un buco nero, ci sia Schrödinger con un
-gatto (vivo e fuori cassa). Il gatto ha polpe. Il gatto si graffi due volte. A una
-La distanza molto, molto grande da loro e dal buco nero è Einstein. Einstein è così
-lontano dal buco nero che praticamente non sente il suo campo gravitazionale. Tanto
-Schrödinger come Einstein misurare il tempo che passa tra le due volte che il gatto è
-- Scratta. Il tempo che Schrödinger trova è $T_S$ e il tempo che Einstein trova è
-$T_E$. Quando si confrontano le due misurazioni si trovano
+Nella teoria della Relatività Generale, la gravità si manifesta attraverso la curvatura dello spazio e del tempo. Ciò fa sì, in particolare, che il tempo scorra in modo diverso in regioni con campi gravitazionali di intensità diversa, per esempio vicino a un buco nero o lontano da esso. Più ci si trova vicino a un oggetto molto massiccio, più lentamente scorre il tempo. Questo effetto deriva dalla costanza della velocità della luce ed è utilizzato ogni giorno, per esempio nel Sistema di Posizionamento Globale (GPS). Immaginiamo che, a una distanza $r$ dal centro di un buco nero, si trovi Schrödinger con un gatto (vivo e fuori dalla scatola). Il gatto ha le pulci. Il gatto si gratta due volte. A una distanza molto, molto grande da loro e dal buco nero si trova Einstein. Einstein è così lontano dal buco nero che praticamente non avverte il suo campo gravitazionale. Sia Schrödinger sia Einstein misurano il tempo che trascorre tra le due volte in cui il gatto si gratta. Il tempo che trova Schrödinger è $T_S$ e il tempo che trova Einstein è $T_E$. Quando confrontano le due misurazioni, trovano
 
 $$T_E = \frac{1}{\sqrt{1 - \alpha\,\dfrac{2 M}{r}}}\, T_S \quad (6)$$
 
-dove $M$ è la massa del buco nero, $r$ è la distanza che si trova
-Schrödinger del centro un buco nero e $\alpha$ è una costante
+dove $M$ è la massa del buco nero, $r$ è la distanza alla quale si trova Schrödinger dal centro di un buco nero e $\alpha$ è una costan
 
 **Topic:** [[Astrophysics]], [[Gravitation]], [[Special Relativity]]
 **Metodi:** [[Kepler's Laws (metodo)|Kepler's Laws]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
@@ -1533,174 +1082,69 @@ Schrödinger del centro un buco nero e $\alpha$ è una costante
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 3: Black Holes and the Curvature of Space-Time
+Problem 3: Black Holes and the Curvature of Spacetime
 
-The following is a list of the physical constants:
-•
-The mass of the sun is $M_\text{sol} = 2\times10^{30}$ kg.
-•
-Constante de la gravitación de Newton $G = 6{,}67\times10^{-11}\ \text{N m}^2\,\text{kg}^{-2}$
-•
-Constante de Planck $h = 6{,}6\times10^{-34}$ J s
-•
-The speed of light $c = 3\times10^{8}\ \text{m s}^{-1}$
-•
-Constante de Faraday $F = 96\times10^{3}\ \text{C mol}^{-1}$
-•
-Magnetic permeability of the vacuum $\mu_0 = 1{,}26\times10^{-6}\ \text{N A}^{-2}$
+Physical Constants • Solar mass $M_\text{sol} = 2\times10^{30}$ kg. • Newton's gravitational constant $G = 6{,}67\times10^{-11}\ \text{N m}^2\,\text{kg}^{-2}$ • Planck constant $h = 6{,}6\times10^{-34}$ J s • Speed of light $c = 3\times10^{8}\ \text{m s}^{-1}$ • Faraday constant $F = 96\times10^{3}\ \text{C mol}^{-1}$ • Magnetic permeability of free space $\mu_0 = 1{,}26\times10^{-6}\ \text{N A}^{-2}$
 
-The Black Holes are one of the predictions
-The most fascinating of all the relativity theories
-General
-de
-Einstein. What is it?
-For a few minutes,
-huge,
-The following definitions shall apply:
-alone or accompanied. They're all different, but
-All weird and a little crazy. And with one thing in
-common: they distort space-time in such a way
-That if something goes through your event horizon,
-Then you can't get out.
+Black holes are one of the most fascinating predictions of Einstein's theory of General Relativity. Tiny, enormous, supermassive, low-mass, rotating, static, solitary, or accompanied. All different, but all rare and a little crazy. And they have one thing in common: they warp spacetime in such a way that if something crosses their event horizon, then it can no longer escape.
 
-In many situations, the gravitational field of a black hole can be described as
-using Newton's law of gravitation. However, there are phenomena which cannot be
-They need all the machinery of the theory of relativity.
+In many situations, the gravitational field of a black hole can be described using Newton's law of gravitation. However, there are phenomena that cannot be explained "in Newtonian terms" and require the full machinery of the theory of relativity.
 
-In this problem we will study how to "see" a black hole and how to measure some of the
-the basic parameters. We will also examine what would happen to us if we crossed the
-event horizon of a black hole. We'll finally study how the hole
-Black curves space-time and how this affects our ideas of time.
+In this problem, we will study how to "see" a black hole and how to measure some of its basic parameters. We will also analyze what would happen to us if we crossed the event horizon of a black hole. Finally, we will study how the black hole curves spacetime and how this affects our ideas of time.
 
-The following information is provided: Sagittarius A* at the center of the Milky Way
+PART 1. Sagittarius A* at the Center of the Milky Way
 
-The black holes are... - The black people. Sí. They can't be seen directly, if we "light them up"
-With a flashlight, the light is not reflected in the event horizon. He's in and out.
-Several years ago, at the center of our Milky Way, a very massive object was detected and
-It's a compact one called Sagittarius A*. This object could not be described with the models
-Standard, so it was thought to be a black hole (currently believed to be
-There's more than one black hole in the central region of our galaxy.
+Black holes are... black. Yes. They cannot be seen directly; if we "illuminate" them with a flashlight, the light does not reflect off the event horizon. It goes in and never comes out. Several years ago, at the center of our Milky Way, a very massive and compact object called Sagittarius A* was detected. This object could not be described by the standard models, so it was thought to be a black hole (currently, it is believed that there may be more than one black hole in the central region of our galaxy).
 
-One way to estimate the mass and size of Sagittarius A* is through the study of the
-elliptical orbits of the stars around them. We will consider these orbits to be
-They describe it with Kepler's laws.
+One way to estimate the mass and size of Sagittarius A* is by studying the elliptical orbits of the stars around it. We will assume that these orbits are described by Kepler's Laws.
 
-In particular, we'll approximate Kepler's third law in the form
+In particular, we will approximate Kepler's third law in the form
 
 $$\frac{T^2}{a^3} = \frac{4\pi^2}{G M} \quad (1)$$
 
-where $T$ is the orbital period, $a$ is the length of the major semicircle of the elliptical orbit, $M$ is
-The mass of the body around which the star orbits (in this case, Sagittarius A*) and $G$
-Newton's universal gravitational constant is the same as the Newton's constant.
-Theoretical problem 3 - Level 1
+where $T$ is the orbital period, $a$ is the length of the semi-major axis of the elliptical orbit, $M$ is the mass of the body around which the star orbits (in this case, Sagittarius A*), and $G$ is Newton's universal gravitational constant. Theoretical Problem 3 - LEVEL 1
 
-One of the nearest stars to Sagittarius A* is the star S2, whose orbital motion is
-has the following characteristics:
+One of the stars closest to Sagittarius A* is the star S2, whose orbital motion has the following characteristics
 
-•
-$a = 840\ \text{UA} = 1{,}3\times10^{14}\ \text{m}$ , Longest half-life
-•
-$T = 15$ años , Período orbital
-•
-$e = 0{,}989$ , Excentricidad
+• $a = 840\ \text{UA} = 1{,}3\times10^{14}\ \text{m}$, Length of the semi-major axis • $T = 15$ years, Orbital period • $e = 0{,}989$, Eccentricity
 
-where UA (astronomical unit) is $1\,\text{UA} = 150\times10^{9}$ m and $e$ is the eccentricity of the orbit
-Other
-$$e = \sqrt{1 - \frac{b^2}{a^2}} \quad (2)$$
+where UA (astronomical unit) is $1\,\text{UA} = 150\times10^{9}$ m and $e$ is the eccentricity of the elliptical orbit $$e = \sqrt{1 - \frac{b^2}{a^2}} \quad (2)$$
 
-with $b$ the length of the minor semis. Another important parameter of the orbit is the
-The distance $d$ to perihelion, the point closest to the orbit to the focus where the
-mass body,
-$$d = a(1 - e) \quad (3)$$
+with $b$ the length of the semi-minor axis. Another important orbital parameter is the distance $d$ to perihelion, the point on the orbit closest to the focus where the massive body is located, $$d = a(1 - e) \quad (3)$$
 
-1a. A partir de los datos de la órbita de S2 estime la masa $M$ de Sagitario A*.
+1a. Using the data from the orbit of S2, estimate the mass $M$ of Sagittarius A*.
 
-1b. Indicate the size of the minor semicircle $b$ and the distance to perihelion $d$ in orbit
-de S2.
+1b. Indicate the length of the minor semi-axis $b$ and the distance to perihelion $d$ in the orbit of S2.
 
-1c. Considering that S2 can be thought of as a point when it moves
-In its orbit, and not colliding with Sagittarius A*, give a higher radius for the
-de Sagitario A*. I mean, what value can't exceed the radius of Sagittarius A*?
-Note: A higher quota for a quantity $f$ is a value that is greater than $f$.
+1c. Given that S2 can be regarded as a point as it moves in its orbit and that it does not collide with Sagittarius A*, give an upper bound for the radius of Sagittarius A*. That is, what value must the radius of Sagittarius A* not exceed? Note: An upper bound for a quantity $f$ is a value that is greater than $f$.
 
-1d. Using the above estimate, calculate the density that would correspond to
-Sagitario A*.
+1d. Using the previous estimate, calculate the density that would correspond to Sagittarius A*.
 
-The following information is provided: Or will it be too late?
+PART 2. ??Or will it be too late??
 
-We decided to go on a space trip. We know there's a black hole nearby, but
-We don't know how close. Suddenly we feel strange things in the body... We'll open up
-Through the event horizon? Can we escape? Is it too late?
-Theoretical problem 3 - Level 1
-Let's consider a person in the gravitational field of a black hole with feet.
-pointing to the center of the black hole, as shown in the figure below.
+We have decided to go on a space voyage. We know there is a black hole nearby, but we don't know how close. Suddenly, we feel strange things in our bodies... Have we crossed the event horizon? Will we be able to escape? Will it be too late? Theoretical Problem 3 - LEVEL 1 Let us consider a person in the gravitational field of a black hole, with their feet pointing toward the center of the black hole, as shown in the following figure.
 
-Assuming that the gravitational field of the black hole can be described by the law of
-Newton's gravitational pull, we find that different points in the body feel differently.
-forces, as they are at different distances from the black hole. Although
-All the points on the body are accelerated towards the black hole, the feet are attracted.
-stronger than the head. So the person feels that the head and feet are
-Tossed in opposite directions, and the body tends to stretch. This phenomenon is known
-It's called spaghetti because the body stretches and tastes like spaghetti.
-To simplify the analysis, we model the human body by a length segment $L$
-It's located along a line that goes through the center of the black hole. Let's say
-The centre of the body is $r$ from the centre of the black hole. See Figure.
+Assuming that the gravitational field of the black hole can be described by Newton's law of gravitation, we find that different points of the body experience different forces, since they are at different distances from the black hole. Although all points of the body are accelerated toward the black hole, the feet are pulled with greater force than the head. Therefore, the person feels that the head and the feet are being pulled in opposite directions, and the body tends to stretch. This phenomenon is known as "spaghettification" because the body stretches and thins like a spaghetti noodle. To simplify the analysis, we model the human body as a segment of length $L$ situated along a line that passes through the center of the black hole. We assume that the center of the body is at a distance $r$ from the center of the black hole. See Figure.
 
-2a. Give an expression for the gravitational acceleration $a$ that feels the center point
-The body and gravitational acceleration $a_A$ that feels the extreme point of the
-body closest to the black hole shown in Figure A. Write them down
-In terms of the Newton universal gravitational constant $G$, the mass of the
-agujero negro $M$, $r$ y $L$.
+2a. Give an expression for the gravitational acceleration $a$ experienced by the central point of the body and for the gravitational acceleration $a_A$ experienced by the extreme point of the body closest to the black hole indicated in the figure as A. Write them in terms of Newton's universal gravitational constant $G$, the mass of the black hole $M$, $r$, and $L$.
 
-2b. Give an expression for the acceleration that point A feels with respect to the
-who feels the middle of it. I mean, write
-$$a_{0A} = a_A - a \quad (4)$$
-en términos de $G$, $M$, $r$ y $L$. This relative acceleration is called the acceleration of
-The tide.
+2b. Give an expression for the acceleration experienced by point A relative to that experienced by its midpoint. That is, write $$a_{0A} = a_A - a \quad (4)$$ in terms of $G$, $M$, $r$, and $L$. This relative acceleration is called tidal acceleration.
 
-2c. Take the limit where the body length is much shorter than the distance to the
-the centre of the black hole, $L \ll r$ to clearly determine the sign of the
-The tidal acceleration. Point out your point.
-The expression may be useful
-$$\frac{1}{(1 \pm x)^2} \approx 1 \mp 2x \quad (5)$$
-válida cuando $x \ll 1$.
+2c. Take the limit in which the body's length is much smaller than the distance to the black hole's center, $L \ll r$, to clearly determine the sign of the tidal acceleration. Indicate its direction. The expression $$\frac{1}{(1 \pm x)^2} \approx 1 \mp 2x \quad (5)$$, valid when $x \ll 1$, may be useful.
 
-To understand the tidal effect that black holes produce on the body,
-Let 's consider two very different black holes:
-Theoretical problem 3 - Level 1
-• AN1: Supermassive black hole
-- mass: $M_1 = 2\times10^{39}$ kg (one billion solar masses).
-- the radius of the event horizon $R_1 = 3\times10^{12}$ m (30 billion m)
-miles .
+To understand the tidal effect that black holes exert on the body, let us consider two quite distinct black holes: Theoretical Problem 3 - 1st Level • AN1: Supermassive black hole - mass: $M_1 = 2\times10^{39}$ kg (one billion solar masses). - event horizon radius $R_1 = 3\times10^{12}$ m (30 billion kilometres).
 
-• AN2: Star black hole
-- mass: $M_2 = 2\times10^{31}$ kg (10 solar masses).
-- the radius of the event horizon $R_2 = 3\times10^{4}$ m (30 kilometres).
+• AN2: Stellar black hole - mass: $M_2 = 2\times10^{31}$ kg (10 solar masses). - event horizon radius: $R_2 = 3\times10^{4}$ m (30 kilometers).
 
-2d. Assuming that when the tidal acceleration is $10\ \frac{\text{N}}{\text{kg}}$, a person
-If you feel uncomfortable, calculate how far from the center of AN1 and AN2 it occurs.
-This one. Suppose the length of the person is $L = 2$ m.
+2d. Assuming that when the tidal acceleration equals $10\ \frac{\text{N}}{\text{kg}}$, a person feels discomfort, calculate the distance from the centers of AN1 and AN2 at which this occurs. Assume that the person's height is $L = 2$ m.
 
-The following is the list of the products: Gravitational time dilation
+PART 3. Gravitational Time Dilation
 
-In general relativity, gravity is manifested through curvature.
-of space and time. This makes time run differently in particular.
-regions with different gravitational fields, for example near a hole
-black or away from it. The closer you are to a very massive object, the slower you run.
-The weather. This effect is the result of the constant of the speed of light and is used daily.
-For example, in the Global Positioning System (GPS).
-Let's say that at a distance $r$ from the center of a black hole, there is Schrödinger with a
-cat (living and out of the box). The cat has fleas. The cat scratches twice. One to one
-Very, very, very large distance from them and the black hole is Einstein. Einstein is so
-away from the black hole that practically doesn't feel its gravitational field. So much
-Schrödinger and Einstein measure the time between the two times that the cat is
-scratch it. The time Schrödinger finds is $T_S$ and the time Einstein finds is
-$T_E$. When you compare the two measurements, you find
+In General Relativity, gravity manifests itself through the curvature of space and time. This means, in particular, that time passes differently in regions with gravitational fields of different strengths—for example, near a black hole or far from one. The closer one is to a very massive object, the slower time passes. This effect arises from the constancy of the speed of light and is used every day, for example in the Global Positioning System (GPS). Let us suppose that at a distance $r$ from the center of a black hole, Schrödinger is with a cat (alive and outside the box). The cat has fleas. The cat scratches itself twice. At a very, very great distance from them and from the black hole is Einstein. Einstein is so far from the black hole that he practically does not feel its gravitational field. Both Schrödinger and Einstein measure the time that passes between the two times the cat scratches itself. The time that Schrödinger finds is $T_S$, and the time that Einstein finds is $T_E$. When they compare the two measurements, they find
 
 $$T_E = \frac{1}{\sqrt{1 - \alpha\,\dfrac{2 M}{r}}}\, T_S \quad (6)$$
 
-where $M$ is the mass of the black hole, $r$ is the distance from which it is located
-Schrödinger of the center a black hole and $\alpha$ is a constant
+where $M$ is the mass of the black hole, $r$ is the distance at which Schrödinger is from the center of a black hole, and $\alpha$ is a constan
 
 **Topic:** [[Astrophysics]], [[Gravitation]], [[Special Relativity]]
 **Metodi:** [[Kepler's Laws (metodo)|Kepler's Laws]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]

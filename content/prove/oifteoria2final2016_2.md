@@ -10,6 +10,13 @@ pdf: gare di altri paesi/Brasile/OBF2016_Provas/OIFTeoria2Final2016.pdf
 cluster: Elettromagnetismo
 n_problemi: '4'
 tags:
+  - topic/rigid-body-statics
+  - topic/newtonian-mechanics
+  - topic/electrostatics
+  - topic/circuits
+  - topic/electromagnetism
+  - topic/wave-optics
+  - topic/oscillations-e-waves
   - kg/prova
   - anno/2016
   - paese/Brasile

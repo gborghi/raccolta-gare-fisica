@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2025 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2025 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,topic/geometric-optics,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -55,17 +55,17 @@ Conecte el portapilas, encienda el polímetro y, utilizando el destornillador, i
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Context sperimentale:** Si desidera determinare l'indice di refraczione $n$ di una lamina portante di oggetti di vetro. Il dispositivo sperimentale consiste in un LED giallo emittente e un LED giallo fotodettoriale accoppiati otticamente attraverso un tubo con una ranetta trasversale dove viene collocata la lamina. La differenza di potenziale $V_0$ (senza lamina) e $V$ (con lamina) misurata dal voltímetro è direttamente proporzionale alle intensità luminose incidente e trasmessa, rispettivamente. La teoria dice:
+**Contesto sperimentale:** Se si desidera determinare l'indice di rifrazione $n$ di una lamina portaoggetti di vetro. Il dispositivo sperimentale è costituito da un LED giallo emettitore e da un LED giallo fotodettore accoppiati otticamente mediante un tubo con una fenditura trasversale in cui viene collocata la lamina. Le differenze di potenziale $V_0$ (senza lamina) e $V$ (con lamina), misurate dal voltmetro, sono direttamente proporzionali alle intensità luminose incidente e trasmessa, rispettivamente. Dalla teoria si ha:
 
 $$\frac{V}{V_0} = T^2$$
 
-dove $T$ è la trasmissione di ogni interfaccia vetro-aria, data da:
+dove $T$ è la trasmittanza di ciascuna interfaccia vetro-aria, data da:
 
 $$T = \frac{4n_0 n}{(n_0 + n)^2}$$
 
-con $n_0 = 1{,}000$ l'indice di refraczione dell'aria.
+con $n_0 = 1{,}000$ l'indice di rifrazione dell'aria.
 
-Collegare il portafogli, accendere il polimetro e, utilizzando il tornitore, avviare le misure spostando lo scheggio del potenziometro fino a quando il voltimetro non indica un primo valore superiore a 0 V. Nota il valore esatto ottenuto (prima misura di $V_0$). Poi inserire la lamina portatile nella rottura del tubo e annotare la misura $V$ indicata dal voltmeter. Agendo sul pulsante del potenziometro, continua a misurare fino a raccogliere almeno 15 paia di valori **** di $V_0$ e $V$, in un intervallo di $V_0$ compresa tra 0 mV e 1000 mV. Presenta i dati in una tabella:
+Colleghi il portapile, accenda il polimetro e, utilizzando il cacciavite, inizi le misurazioni muovendo la vite del potenziometro finché il voltmetro non indichi un primo valore superiore a 0 V. Annoti il valore esatto ottenuto (prima misura di $V_0$). Successivamente, inserisca la lamina portaoggetto nella fessura del tubo e annoti la misura $V$ indicata dal voltmetro. Agendo sulla vite del potenziometro, continui a effettuare misurazioni finché non avrà raccolto **almeno quindici coppie di valori** di $V_0$ e $V$, in un intervallo per $V_0$ compreso tra 0 mV e 1000 mV. Presenti i dati in una tabella:
 
 | $V_0$ / mV | $V$ / mV |
 |---|---|
@@ -75,11 +75,11 @@ Collegare il portafogli, accendere il polimetro e, utilizzando il tornitore, avv
 
 <!--fig:start-->
 ![[_attachments/Pexp_Indice_de_refraccion_de_un_vidrio/Pexp_Indice_de_refraccion_de_un_vidrio_p1_f1.png]]
-*Fig. 1: raggio di luce attraverso la lamina*
+*Fig. 1: raggio di luce attraverso una lamina*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/Pexp_Indice_de_refraccion_de_un_vidrio/Pexp_Indice_de_refraccion_de_un_vidrio_p2_f2.png]]
-*Fig. 2: circuito di emissione-fotodettoria con tubo*
+*Fig. 2: circuito emettitore-fotodetettore con tubo*
 <!--fig:end-->
 
 **Topic:** [[Geometric Optics]], [[Electrostatics]]
@@ -90,7 +90,7 @@ Collegare il portafogli, accendere il polimetro e, utilizzando il tornitore, avv
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Experimental context:** It is desired to determine the refractive index $n$ of a glass slide. The experimental setup consists of a yellow-emitting LED and a yellow-receiving photodetector optically coupled through a tube with a transverse slit where the slide is placed. The voltage difference $V_0$ (without slide) and $V$ (with slide), measured by the voltmeter, are directly proportional to the incident and transmitted light intensities, respectively. From theory:
+**Experimental context:** It is desired to determine the refractive index $n$ of a glass microscope slide. The experimental setup consists of a yellow-emitting LED and a yellow photodetector optically coupled by means of a tube with a transverse slit in which the slide is placed. The potential differences $V_0$ (without the slide) and $V$ (with the slide), measured by the voltmeter, are directly proportional to the incident and transmitted light intensities, respectively. From theory, we have:
 
 $$\frac{V}{V_0} = T^2$$
 
@@ -98,9 +98,9 @@ where $T$ is the transmittance of each glass-air interface, given by:
 
 $$T = \frac{4n_0 n}{(n_0 + n)^2}$$
 
-with $n_0 = 1{,}000$ being the refractive index of air.
+with $n_0 = 1{,}000$, the refractive index of air.
 
-Connect the battery holder, turn on the multimeter, and using the screwdriver, begin measurements by adjusting the potentiometer knob until the voltmeter indicates a first value greater than 0 V. Record the exact value obtained (first measurement of $V_0$). Next, place the glass slide into the slit of the tube and record the voltmeter reading $V$. By adjusting the potentiometer knob, continue taking measurements until at least fifteen pairs of values of $V_0$ and $V$ are collected, within an interval for $V_0$ ranging from 0 mV to 1000 mV. Present the data in a table:
+Connect the battery holder, turn on the multimeter, and, using the screwdriver, start the measurements by turning the potentiometer screw until the voltmeter indicates a first value greater than 0 V. Record the exact value obtained (first measurement of $V_0$). Next, place the slide in the slot of the tube and record the measurement $V$ indicated by the voltmeter. By adjusting the potentiometer screw, continue taking measurements until at least fifteen pairs of values of $V_0$ and $V$ have been recorded, with the interval for $V_0$ ranging from 0 mV to 1000 mV. Present the data in a table:
 
 | $V_0$ / mV | $V$ / mV |
 |---|---|
@@ -110,16 +110,22 @@ Connect the battery holder, turn on the multimeter, and using the screwdriver, b
 
 <!--fig:start-->
 ![[_attachments/Pexp_Indice_de_refraccion_de_un_vidrio/Pexp_Indice_de_refraccion_de_un_vidrio_p1_f1.png]]
-*Fig. 1: light ray passing through the slide*
+*Fig. 1: ray of light through a plate*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/Pexp_Indice_de_refraccion_de_un_vidrio/Pexp_Indice_de_refraccion_de_un_vidrio_p2_f2.png]]
 *Fig. 2: emitter-photodetector circuit with tube*
 <!--fig:end-->
 
+**Topic:** [[Geometric Optics]], [[Electrostatics]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Snell's Law (metodo)|Snell's Law]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1fgpYjZXqXA8jNdYrot_VbAAld7mWuSdx/view)
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2025 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica"></span>
+
+<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2025 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -174,7 +180,7 @@ so that a linear **dependence** is explicitly displayed between $V$ and $V_0$. G
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2025 — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2025 — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -217,7 +223,7 @@ Find the slope of the line obtained in the previous section and deduce the value
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Spagna 2025 — Quesito 4" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Spagna 2025 — Quesito 4" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -287,7 +293,7 @@ por lo que $(V \pm \Delta V) = (274 \pm 2)$ mV.
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Spagna 2025 — Quesito 5" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Spagna 2025 — Quesito 5" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -316,6 +322,7 @@ Sulla base delle pendenti massime e minime ottenute nel paragrafo precedente, ca
 **Competenze:** [[Error Propagation (competenza)|Error Propagation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1fgpYjZXqXA8jNdYrot_VbAAld7mWuSdx/view)
+**Risposta:** **0,014**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -328,10 +335,11 @@ From the maximum and minimum slopes obtained in the previous paragraph, calculat
 **Competenze:** [[Error Propagation (competenza)|Error Propagation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1fgpYjZXqXA8jNdYrot_VbAAld7mWuSdx/view)
+**Answer:** **0,014**
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Spagna 2025 — Quesito 6" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Spagna 2025 — Quesito 6" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -383,7 +391,7 @@ $$\Delta T = \frac{\Delta(T^2)}{2T}$$
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Spagna 2025 — Quesito 7" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="Spagna 2025 — Quesito 7" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -438,7 +446,7 @@ Find the value of the refractive index $n$, taking into account that $n_0 = 1{,}
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="Spagna 2025 — Quesito 8" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="Spagna 2025 — Quesito 8" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -467,6 +475,7 @@ Determina il valore dell'incertezza dell'indice di refraczione, $\Delta n$.
 **Competenze:** [[Error Propagation (competenza)|Error Propagation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1fgpYjZXqXA8jNdYrot_VbAAld7mWuSdx/view)
+**Risposta:** **0,056**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -479,3 +488,4 @@ Determine the uncertainty value of the refractive index, $\Delta n$.
 **Competenze:** [[Error Propagation (competenza)|Error Propagation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1fgpYjZXqXA8jNdYrot_VbAAld7mWuSdx/view)
+**Answer:** **0,056**

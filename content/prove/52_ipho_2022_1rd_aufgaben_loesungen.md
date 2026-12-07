@@ -10,6 +10,14 @@ pdf: gare di altri paesi/Germania/Rund1/52_IPhO_2022_1Rd_Aufgaben_Loesungen.pdf
 generator: llm-extracted
 tags:
   - kg/prova
+  - topic/order-of-magnitude-estimation
+  - topic/circuits
+  - topic/thermodynamics
+  - topic/fluid-mechanics
+  - topic/conservation-of-energy
+  - topic/newtonian-mechanics
+  - topic/oscillations-e-waves
+  - topic/geometric-optics
 title: '[IPhO-DE 2022 Round 1]'
 ---
 

@@ -10,6 +10,13 @@ pdf: gare di altri paesi/India/chimica/IOQC2022-PartII-Questions-en.pdf
 cluster: Fisica Moderna
 n_problemi: '4'
 tags:
+  - topic/thermodynamics
+  - topic/geometric-optics
+  - topic/conservation-of-energy
+  - topic/modern-quantum-physics
+  - topic/fluid-mechanics
+  - topic/gravitation
+  - topic/nuclear-e-particle-physics
   - kg/prova
   - anno/2022
   - paese/India

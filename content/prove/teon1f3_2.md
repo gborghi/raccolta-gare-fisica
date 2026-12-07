@@ -10,6 +10,12 @@ pdf: gare di altri paesi/Brasile/OBF2016_Provas/OBF_2016_F3_provas/TeoN1f3.pdf
 cluster: Fisica Moderna
 n_problemi: '8'
 tags:
+  - topic/newtonian-mechanics
+  - topic/oscillations-e-waves
+  - topic/modern-quantum-physics
+  - topic/kinetic-theory
+  - topic/conservation-of-energy
+  - topic/thermodynamics
   - kg/prova
   - anno/2016
   - paese/Brasile

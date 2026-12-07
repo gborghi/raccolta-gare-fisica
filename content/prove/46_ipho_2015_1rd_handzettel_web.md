@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2015 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/cart"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2015 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/cart,topic/newtonian-mechanics,topic/oscillations-e-waves,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -57,10 +57,14 @@ Si trascurino gli effetti dell’attrito e le dimensioni dell’auto da gioco.
 ![[_attachments/46_IPhO_2015_1Rd_Handzettel_web/46_IPhO_2015_1Rd_Handzettel_web_p2_f1.png]]
 *loop track with height $3R$ and angle $\alpha$*
 <!--fig:end-->
+**Topic:** [[Newtonian Mechanics]], [[Oscillations & Waves]], [[Thermodynamics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Conservation Laws (metodo)|Conservation Laws]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Cart (object)|Cart]]
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2015 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/resistor,object/battery,object/star,object/planet,object/ball,object/capacitor"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2015 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/resistor,object/battery,object/star,object/planet,object/ball,object/capacitor,topic/astrophysics,topic/thermodynamics,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -140,7 +144,7 @@ Fisica caotica
 
 Mentre sorta le sue note di fisica, Hanna trova un grafico che non può inserire. Sfortunatamente, ha dimenticato di etichettare gli assi. Nel suo libro, tuttavia, trova tre esperimenti ai quali pensa che i valori misurati possano corrispondere.
 
-• L'osservazione di una palla rimbalzante dopo che impatta su una superficie piana e solida posta a $20\ \text{cm}$ sopra il pavimento: il grafico mostra l'altezza della palla rimbalzante (in cm) in funzione del tempo (in ms) successivamente al rimbalzo.
+• L'osservazione di una bouncy ball after it impacts a flat, solid surface located $20\ \text{cm}$ above the floor: the graph shows the height of the bouncy ball (in cm) as a function of time (in ms) after the bounce.
 • Il carico di un condensatore con una capacità di $6.8\ \mu\text{F}$ attraverso un resistore $3.3\ \text{M}\Omega$. Il condensatore è inizialmente caricato a una voltage di $20\ \text{V}$. Il grafico rappresenta la tensione del condensatore (in V) come funzione di tempo (in s).
 • Il riscaldamento di $100\ \text{ml}$ di acqua in un recipiente con dispositivo di riscaldamento elettrico (potenza: $350\ \text{W}$). L'acqua inizia ad avere temperatura ambientale. Il grafico mostra la temperatura dell'acqua (in $^\circ\text{C}$) come funzione di tempo (in s).
 
@@ -161,7 +165,7 @@ The figure is available in higher resolution sul sito IPhO.
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2015 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/lens"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2015 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/lens,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -201,21 +205,21 @@ Problema 3 (13 punti)
 
 Problema junior (10 punti)
 
-Immagine di match
+Immagine di corrispondenza
 
-Una vera immagine di una partita è prodotta con una lente sottile. Nella figura, la corrispondenza, l'asse ottico della lente, e l'immagine della testa di corrispondenza sono disegnati.
+Con una lente sottile si ottiene un'immagine reale di un fiammifero. Nella figura sono disegnati il fiammifero, l'asse ottico della lente e l'immagine della testa del fiammifero.
 
-Costruire l'immagine risultante dell'intera partita e segnare la distanza focale della lente nella figura. In questo modo, spiega la tua procedura.
+Costruisci l'immagine risultante dell'intera partita e indica nella figura la lunghezza focale dell'obiettivo. Nel farlo, spiega la tua procedura.
 
-The figure is available in higher resolution sul sito IPhO.
+La figura è disponibile in risoluzione superiore sul sito web dell'IPhO.
 
 <!--fig:start-->
 ![[_attachments/46_IPhO_2015_1Rd_Handzettel_web/46_IPhO_2015_1Rd_Handzettel_web_p3_f3.png]]
-*graph of experiment data vs time*
+*grafico dei dati sperimentali in funzione del tempo*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/46_IPhO_2015_1Rd_Handzettel_web/46_IPhO_2015_1Rd_Handzettel_web_p3_f4.png]]
-*match, lens, optical axis, image*
+*incontro, lente, asse ottico, immagine*
 <!--fig:end-->
 
 **Topic:** [[Geometric Optics]]

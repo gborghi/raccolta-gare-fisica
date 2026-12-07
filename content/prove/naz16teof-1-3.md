@@ -52,32 +52,19 @@ Valore numerico: $\Rightarrow$
 
 <div class="qlang-split" data-lang="en"></div>
 
-P1 Stok in the bucket
+P1 Putty in the bucket
 
-1 Balance  Demonstration:
-The force of friction:
-$A =$
-Valore numerico: $\Rightarrow$
+1 Equilibrium – Proof: Frictional force: $A =$ Numerical value: $\Rightarrow$
 
-2 Minimum value of the range $\Delta t$:
-$(\Delta t)_\text{min} =$
-Valore numerico: $\Rightarrow$
+2 Minimum value of the interval $\Delta t$: $(\Delta t)_\text{min} =$ Numerical value: $\Rightarrow$
 
-3 Bottle speed $\vec{V}$:
-$V =$
-Valore numerico: $\Rightarrow$
+3 Bucket speed $\vec{V}$: $V =$ Numerical value: $\Rightarrow$
 
-4 Bottle speed $\vec{a}$:
-$a =$
-Valore numerico: $\Rightarrow$
+4 Bucket acceleration $\vec{a}$: $a =$ Numerical value: $\Rightarrow$
 
-5 Bottle speed $\vec{V}'$:
-$V' =$
-Valore numerico: $\Rightarrow$
+5 Bucket speed $\vec{V}'$: $V' =$ Numerical value: $\Rightarrow$
 
-6 The speed of the bucket $\vec{a}'$:
-$a' =$
-Valore numerico: $\Rightarrow$
+6 Bucket acceleration $\vec{a}'$: $a' =$ Numerical value: $\Rightarrow$
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]

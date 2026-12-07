@@ -139,115 +139,111 @@ Sia $x_a$ la coordinata $x$ del punto di contatto tra la superficie dell’acqua
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Water and articles (10 pts)**
+Water and Objects (10 pts)
 
-In this problem we consider the phenomena caused by the interaction between water and surface tension-related objects. Part A deals with motor situations, while Parts B and C deal with static situations.
+In this problem, we consider the phenomena caused by the interaction between water and objects associated with surface tension. Part A deals with motion situations, while Parts B and C concern static situations.
 
-If necessary, the fact that if the $y(x)$ function satisfies the differential equation $y''(x) = ay(x)$ ($a$ is a positive constant) can be used, then its general solution is $y(x) = Ae^{\sqrt{a}x} + Be^{-\sqrt{a}x}$, where $A$ and $B$ are arbitrary constants.
+If necessary, one can use the fact that if the function $y(x)$ satisfies the differential equation $y''(x) = ay(x)$ ($a$ is a positive constant), then its general solution is $y(x) = Ae^{\sqrt{a}x} + Be^{-\sqrt{a}x}$, where $A$ and $B$ are arbitrary constants.
 
-Part A. Fusion of water drops (2.0 points)
+Part A. Fusion of Water Drops (2.0 points)
 
-As shown in Fig. 1, consider two spherical water droplets stationary on the surface of a superhydrophobic material, i.e. for which there are intense repulsive forces between the material and the water.
+As shown in Fig. 1, we consider two spherical water droplets at rest on the surface of a superhydrophobic material—that is, a material for which intense repulsive forces exist between the material and water.
 
-On the surface are two identical spherical water droplets, initially close together; later these two droplets merge after touching each other and form a larger spherical water drop, which suddenly leaps upwards.
+On the surface, two identical spherical water droplets are positioned initially close to each other; subsequently, after touching each other, these two droplets merge to form a larger spherical water droplet, which suddenly jumps upward.
 
 A.1
-The radius $a$ of both drops of water before melting is $100\ \mu\text{m}$. The density of the water $\rho$ is $1.00 \times 10^3\ \text{kg/m}^3$. The surface tension $\gamma$ is $7.27 \times 10^{-2}\ \text{J/m}^2$.
-A fraction $k$ of the surface energy difference $\Delta E$ between before and after fusion is converted into kinetic energy of the upward-jumping sphere. Determine the initial jump speed, $v$, of the melt water drop with two significant figures based on the following assumptions:
-- $k = 0.06$
-- Before and after fusion, the total volume of water is retained.
+The radius $a$ of both water droplets before melting is $100\ \mu\text{m}$. The density of water $\rho$ is $1.00 \times 10^3\ \text{kg/m}^3$. The surface tension $\gamma$ is $7.27 \times 10^{-2}\ \text{J/m}^2$. A fraction $k$ of the surface energy difference $\Delta E$ between before and after melting is converted into the kinetic energy of the sphere that jumps upward. Therefore, determine the initial jumping velocity, $v$, of the melted water droplet to two significant figures based on the following assumptions: - $k = 0.06$ - Before and after melting, the total volume of water is conserved.
 
 2.0pt
 
-- What? 1: Fusion of two drops of water and leap of the melted water drop.
+Fig. 1: Fusion of two water droplets and the jump of the fused water droplet.
 
-Part B. A table positioned vertically (4.5 points)
+Part B. A vertically positioned board (4.5 points)
 
-A flat table is immersed vertically in water. Figures 2 (a) and 2 (b) show the surface shapes of water for hydrophilic (attractive) and hydrophobic materials respectively. You're neglecting the thickness of the table.
+A flat plate is immersed vertically in water. Figures 2(a) and 2(b) show, respectively, the shapes of the water surface for hydrophilic (attractive) and hydrophobic materials. The thickness of the plate is neglected.
 
-The surface of the table is on the $yz$ plane and the horizontal surface of the water away from the table is on the $xy$ plane with $z = 0$. The shape of the surface does not depend on the $y$ coordinate. Whether $\theta(x)$ the angle between the surface of the water and the horizontal plane at a point $(x, z)$ of the surface of the water in the plane $xz$. Here $\theta(x)$ is measured against the positive axis $x$ and the anti-clock rotation is considered positive. Either $\theta(x)$ equal to $\theta_0$ at the point of contact between the table and the surface of the water ($x = 0$). The following $\theta_0$ is determined by the properties of the material on the board.
+The surface of the board lies in plane $yz$, and the horizontal surface of the water far from the board lies in plane $xy$ with $z = 0$. The shape of the surface does not depend on the coordinate $y$. Let $\theta(x)$ be the angle between the water surface and the horizontal plane at a point $(x, z)$ on the water surface in plane $xz$. Here, $\theta(x)$ is measured relative to the positive $x$ axis, and counterclockwise rotation is taken as positive. Let $\theta(x)$ be equal to $\theta_0$ at the point of contact between the board and the water surface ($x = 0$). In what follows, $\theta_0$ is fixed by the properties of the board material.
 
-The water density $\rho$ and the water surface tension $\gamma$ are uniform. The gravitational acceleration is given by $g$. The atmospheric pressure $P_0$ is assumed to be uniform. Note that the surface tension measurement unit is $\text{J/m}^2$ but also N/m. The shape of the water surface is determined by the following steps.
+The density of water $\rho$ and the surface tension of water $\gamma$ are uniform. The acceleration due to gravity is given by $g$. Assume that the atmospheric pressure $P_0$ is uniform. Note that the unit of measurement for surface tension is $\text{J/m}^2$ but also N/m. Determine the shape of the water surface using the following steps.
 
-- What? 2: Tables vertically submerged in water. (a) in the case of a hydrophilic table; (b) in the case of a hydrophobic table.
+Fig. 2: Plates immersed vertically in water. (a) In the case of a hydrophilic plate; (b) in the case of a hydrophobic plate.
 
 B.1
-Consider the case of a hydrophilic table, as shown in Figure 1. 2(a). Note that the water pressure, $P$, meets the conditions $P < P_0$ for $z > 0$ and $P = P_0$ for $z = 0$. The $P$ is determined at the $z$ ratio according to $\rho$, $g$, $z$, and $P_0$.
+Consider the case of a hydrophilic plate, as shown in Fig. 2(a). Note that the water pressure, $P$, satisfies the conditions $P < P_0$ for $z > 0$ and $P = P_0$ for $z = 0$. Determine $P$ at the elevation $z$ as a function of $\rho$, $g$, $z$, and $P_0$.
 
 0.6pt
 
 B.2
-Consider a block of water whose shape is shown in Figure 3. Its cross-section in the $xz$ plane is shown by the area drawn in Fig.3 ((b). The coordinates of the left and right edge of the boundary (water surface) between the water and air blocks are $z_1$ and $z_2$ respectively.
-Find the horizontal component (component $x$) $f_x$ of the resulting force per unit length along the $y$ axis, applied to the water block due to pressure, as a function of $\rho$, $g$, $z_1$ and $z_2$. Note that the presence of atmospheric pressure $P_0$ does not cause a net horizontal force on the water block.
+Consider a block of water whose shape is shown shaded in Fig. 3(a). Its cross-section in the $xz$ plane is shown by the dashed area in Fig. 3(b). Let $z_1$ and $z_2$ be the coordinates of the left and right edges, respectively, of the boundary (the water surface) between the block of water and the air. Derive the horizontal component ($x$ component) $f_x$ of the resultant force per unit length along the $y$ axis, exerted on the block of water due to pressure, as a function of $\rho$, $g$, $z_1$, and $z_2$. Note that the presence of the atmospheric pressure $P_0$ does not give rise to a net horizontal force on the block of water.
 
-0.8pt
+0.8 pt
 
-- What? 3: The shape of the water block. (a) bird's eye view and (b) section view.
+Fig. 3: Shape of the water block. (a) Bird's-eye view and (b) sectional view.
 
 B.3
-The surface tension acting on the water block is balanced by the force $f_x$ discussed in B.2. The angles between the water surface and the horizontal plane at the left and right edges shall be $\theta_1$ and $\theta_2$ respectively. Ricavare $f_x$ in funzione di $\gamma$, $\theta_1$ e $\theta_2$.
+The surface tension acting on the water block is balanced by the force $f_x$ discussed in B.2. Let $\theta_1$ and $\theta_2$ be, respectively, the angles between the water surface and the horizontal plane at the left and right edges. Derive $f_x$ in terms of $\gamma$, $\theta_1$, and $\theta_2$.
 
-0.8pt
+0.8 pt
 
 B.4
-The following equation applies at an arbitrary point $(x, z)$ on the surface of the water,
+The following equation holds at an arbitrary point $(x, z)$ on the water surface,
 
 $$\frac{1}{2}\left(\frac{z}{\ell}\right)^a + \cos\theta(x) = \text{constant.} \quad (1)$$
 
-Determine the $a$ exponent and express the $\ell$ constant as a function of $\gamma$ and $\rho$. Note that this equation is valid for both hydrophilic and hydrophobic table materials.
+Determine the exponent $a$ and express the constant $\ell$ in terms of $\gamma$ and $\rho$. Note that this equation is valid for both hydrophilic and hydrophobic materials in the table.
 
-0.8pt
+0.8 pt
 
 B.5
-In equation (1) in B.4, the change in the water surface is assumed to be slight, i.e. $|z'(x)| \ll 1$, so that $\cos\theta(x)$ can be developed in series of $z'(x)$ up to the second order. Subsequently, by differentiating the resulting equation from $x$, the differential equation satisfied by $z(x)$ is obtained. Solve this differential equation and determine $z(x)$ for $x \geq 0$ as a function of $\tan\theta_0$ and $\ell$. Note that the vertical dimensions in Fig. 2 and 3 are exaggerated for graphic reasons and do not meet the condition $|z'(x)| \ll 1$.
+In equation (1) in B.4, assume that the variation of the water surface is slight, i.e. $|z'(x)| \ll 1$, so that $\cos\theta(x)$ can be expanded in a series of $z'(x)$ up to second order. Subsequently, by differentiating the resulting equation with respect to $x$, one obtains the differential equation satisfied by $z(x)$. Solve this differential equation and determine $z(x)$ for $x \geq 0$ as a function of $\tan\theta_0$ and $\ell$. Note that the vertical dimensions in Figs. 2 and 3 are exaggerated for graphical reasons and do not satisfy the condition $|z'(x)| \ll 1$.
 
 1.5pt
 
-Part C. Interaction between two auctions (3.5 points)
+Part C. Interaction between Two Bars (3.5 points)
 
-The same axes A and B, of the same material, float parallel to each other on the surface of the water and are placed symmetrically at the same distance from the $y$ axis (Fig. 4).
+Identical rods A and B, made of the same material, float parallel to each other on the water surface and are positioned symmetrically at the same distance from the axis $y$ (Fig. 4).
 
-- What? 4: Two A and B axes floating on the surface of the water.
+Fig. 4: Two rods A and B floating on the water surface.
 
 C.1
-In the contact points between the B-beam and the water, the $z$ coordinates and angles are defined as shown in Figure 1. 5. Determine the horizontal component of the force, $F_x$, on the B-axis per unit length along the $y$ axis as a function of $\theta_a$, $\theta_b$, $z_a$, $z_b$, $\rho$, $g$, and $\gamma$.
+At the contact points between rod B and the water, define the coordinates $z$ and the angles as shown in Fig. 5. Determine the horizontal component of the force, $F_x$, on rod B per unit length along the $y$ axis, as a function of $\theta_a$, $\theta_b$, $z_a$, $z_b$, $\rho$, $g$, and $\gamma$.
 
 1.0pt
 
-- What? 5: View in vertical section of two axes floating on the surface of the water.
+Fig. 5: Vertical sectional view of two rods floating on the water surface.
 
 C.2
-$z_0$ is the coordinate $z$ of the water surface at the midpoint between the two axes in the plane $xz$. Express the force $F_x$ obtained in C.1 without using $\theta_a$, $\theta_b$, $z_a$ and $z_b$.
+Let $z_0$ be defined as the $z$ coordinate of the water surface at the midpoint between the two rods in the $xz$ plane. Express the $F_x$ force obtained in C.1 without using $\theta_a$, $\theta_b$, $z_a$, or $z_b$.
 
 1.5pt
 
 C.3
-The coordinate $x_a$ of the contact point $x$ between the surface of the water and the left side of the B axis. Using the differential equation obtained in B.4, express the coordinate $z_0$ of the water level of the mean point of these two axes A and B as a function of $x_a$ and $z_a$. The $\ell$ constant introduced in B.4 may be used.
+Let $x_a$ be the $x$ coordinate of the contact point between the water surface and the left part of rod B. Using the differential equation obtained in B.4, express the $z_0$ coordinate of the water level at the midpoint of these two rods A and B in terms of $x_a$ and $z_a$. The constant $\ell$ introduced in B.4 may be used.
 
 1.0pt
 
 <!--fig:start-->
-**p.1**  Fusion of two drops of water
+**p.1** — Fusion of two water droplets
 ![[_attachments/exam-theory-Q3-italiano_4/exam-theory-Q3-italiano_4_p1_f1.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.2**  Vertically submerged table in water
+**p.2** — Plate immersed vertically in water
 ![[_attachments/exam-theory-Q3-italiano_4/exam-theory-Q3-italiano_4_p2_f2.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.3**  Form of water block and section
+**p.3** — Shape of the water block and cross-section
 ![[_attachments/exam-theory-Q3-italiano_4/exam-theory-Q3-italiano_4_p3_f3.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.4** — Due aste A e B galleggianti
+**p.4** — Two floating rods A and B
 ![[_attachments/exam-theory-Q3-italiano_4/exam-theory-Q3-italiano_4_p4_f4.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.4** — Sezione verticale aste A e B
+**p.4** — Vertical section of rods A and B
 ![[_attachments/exam-theory-Q3-italiano_4/exam-theory-Q3-italiano_4_p4_f5.png]]
 <!--fig:end-->
 

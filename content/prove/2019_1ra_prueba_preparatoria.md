@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 2019 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,object/ball,object/projectile"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 2019 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,object/ball,object/projectile,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -49,18 +49,15 @@ Considere $g = 10\ \text{m/s}^2$
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 1
-Si lancia una palla verticalmente verso l'alto a una velocità di 20 m/s dal
-il bordo del terrazzo di un edificio alto 50 metri. Il pallone, oltre all'accelerazione
-gravità, viene spinta dal vento che le genera un'accelerazione orizzontale di $2\ \text{m/s}^2$.
+Problema 1 Se si lancia una palla verticalmente verso l'alto con una velocità di 20 m/s dal bordo della terrazza di un edificio alto 50 m. La palla, oltre all'accelerazione di gravità, è spinta dal vento, il quale le genera un'accelerazione orizzontale di $2\ \text{m/s}^2$.
 
-a) Scrivere i componenti orizzontali e verticali dell'accelerazione, della velocità e della posizione
-della palla per sempre (da quando parte dal terrazzo fino al pavimento).
-b) Calcolare l'altezza massima raggiunta dalla palla e la velocità che ha in quella palla
-Instantaneamente
-c) Determina la distanza orizzontale tra il punto di lancio e l'impatto.
-d) Calcolare il modulo del vettore di velocità della palla all'istante in cui colpisce il
-- Piano.
+a) Scriva le componenti orizzontale e verticale dell'accelerazione, della velocità e della posizione
+della palla per ogni condizione atmosferica (dal momento in cui parte dalla terrazza fino a quando arriva al piano).
+b) Calcoli l'altezza massima raggiunta dalla palla e la velocità che essa ha in quel
+istante
+c) Determina la distanza orizzontale tra il punto di lancio e il punto d'impatto.
+d) Calcoli il modulo del vettore velocità della palla nell'istante in cui impatta con il
+piano.
 
 Considera $g = 10\ \text{m/s}^2$
 
@@ -78,25 +75,22 @@ Considera $g = 10\ \text{m/s}^2$
 
 <div class="qlang-split" data-lang="en"></div>
 
-The problem is 1
-A ball is thrown vertically upwards at a speed of 20 m/s from the
-edge of the terrace of a 50 m high building. The ball, in addition to the acceleration
-gravitational, is pushed by the wind which generates a horizontal acceleration of $2\ \text{m/s}^2$.
+Problem 1: A ball is thrown vertically upward at a speed of 20 m/s from the edge of the terrace of a 50 m high building. In addition to gravitational acceleration, the ball is pushed by the wind, which imparts to it a horizontal acceleration of $2\ \text{m/s}^2$.
 
-(a) Write down the horizontal and vertical components of acceleration, speed and position
-The ball is always on the floor (from the terrace until it reaches the floor).
-(b) Calculate the maximum height the ball reaches and the speed at which it reaches the ball.
-Instantly
-(c) Determine the horizontal distance between the launch and impact point.
-(d) Calculate the ball's velocity vector module at the instant it impacts the ball.
-The floor.
+a) Write the horizontal and vertical components of acceleration, velocity, and position
+Of the ball for all weather conditions (from the moment it leaves the terrace until it reaches the floor).
+b) Calculate the maximum height reached by the ball and the velocity it has at that
+instant
+c) Determine the horizontal distance between the launch point and the impact point.
+d) Calculate the magnitude of the ball's velocity vector at the instant it impacts the
+floor.
 
-Consider the $g = 10\ \text{m/s}^2$
+Consider $g = 10\ \text{m/s}^2$
 
 
 <!--fig:start-->
 ![[_attachments/2019_1ra_prueba_preparatoria/2019_1ra_prueba_preparatoria_p13_f4.png]]
-*building with coordinate and projectile system*
+*building with coordinate system and projectile*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]]
@@ -107,7 +101,7 @@ Consider the $g = 10\ \text{m/s}^2$
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 2019 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,object/cart,object/rope-string"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 2019 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,object/cart,object/rope-string,topic/newtonian-mechanics,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -142,81 +136,71 @@ Considere $g = 10\ \text{m/s}^2$
 **Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Cart (object)|Cart]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Cart (object)|Cart]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Ty_G2bypS5x6-9aR3ic9B8iLCCkxGEXW/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 2
-Un piccolo scaffale di massa $M = 100\ \text{kg}$ sale con costante accelerazione $a = g/4$.
-Sul suo pavimento un autito di giocattoli, di $100\ \text{g}$ di massa, fa un movimento circolare
-uniforme a velocità $\omega = 2\ \text{s}^{-1}$ in una radius di circonferenza $R = 50\ \text{cm}$.
+Problema 2 Un piccolo montacarichi di massa $M = 100\ \text{kg}$ sale con accelerazione costante $a = g/4$. Sul suo pianale, un'auto giocattolo di massa $100\ \text{g}$ compie un moto circolare uniforme, ruotando con velocità $\omega = 2\ \text{s}^{-1}$ su una circonferenza di raggio $R = 50\ \text{cm}$.
 
-a) Sviluppa un diagramma di corpo isolato che indichi tutte le forze che agiscono su
-l'autoterra.
+a) Tracci un diagramma del corpo libero indicando tutte le forze che agiscono su
+la macchinina.
 
 Calcola:
-- **B.** Il modulo di forza che il pavimento del carrello esercita sul veicolo.
-- **C.** La tensione del cavo di cui è appeso il carico.
-- **D.** Il minimo valore che deve avere il coefficiente di rottura statico, tra l'autito
-e il pavimento del carrello, in modo che l'autito descriva il movimento circolare
-indicato.
-(e) A un certo punto dell'ascesa, si taglia la corda che sale al
-- Catture di carico. Spiega qualitativamente il tipo di movimento che il
-- Non è vero.
+- **B.** Il modulo della forza che il pavimento dell'ascensore esercita sull'autoletttina.
+- **C.** La tensione del cavo da cui pende il montacarichi.
+- **D.** Il valore minimo che deve avere il coefficiente di attrito statico, tra l'autoctta
+e il pavimento dell'ascensore per merci, affinché l'autinetto descriva il moto circolare indicato.
+e) In un determinato momento della salita, si taglia la corda che sale al
+Montacarichi. Spieghi qualitativamente il tipo di movimento che ora avrà l'autinetto.
 
 Considera $g = 10\ \text{m/s}^2$
 
 
 <!--fig:start-->
 ![[_attachments/2019_1ra_prueba_preparatoria/2019_1ra_prueba_preparatoria_p16_f5.png]]
-*diagramma forza autino sua piattaforma circolare*
+*diagramma delle forze autino su piattaforma circolare*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Cart (object)|Cart]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Cart (object)|Cart]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Ty_G2bypS5x6-9aR3ic9B8iLCCkxGEXW/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 2
-A small mass lifting $M = 100\ \text{kg}$ goes up with constant acceleration $a = g/4$.
-On its floor a toy car, of $100\ \text{g}$ mass, makes a circular movement
-A uniform rotating speed $\omega = 2\ \text{s}^{-1}$ at a radius circumference $R = 50\ \text{cm}$.
+Problem 2 A small freight elevator with mass $M = 100\ \text{kg}$ rises with constant acceleration $a = g/4$. On its floor, a toy car with mass $100\ \text{g}$ undergoes uniform circular motion, rotating at speed $\omega = 2\ \text{s}^{-1}$ in a circle of radius $R = 50\ \text{cm}$.
 
-(a) Draw an isolated body diagram showing all the forces acting on the body.
-The car.
+a) Draw a free-body diagram indicating all the forces acting on
+The little car.
 
 Calculate:
-- **B.** The force modulus exerted by the lifting floor on the trolley.
-- **C.** The voltage of the cable from which the lifting load is suspended.
-- **D.** The minimum value that the static friction coefficient must have between the
-and the floor of the lifting machine, so that the driver can describe the circular movement
-the indicated.
-(e) At a certain time on the ascent, the rope up the
-The loading and unloading of goods. Explain qualitatively the type of movement that the
-I'm not.
+- **B.** The magnitude of the force that the elevator floor exerts on the little car.
+- **C.** The tension of the cable from which the freight elevator hangs.
+- **D.** The minimum value that the coefficient of static friction must have, between the little car
+and the floor of the freight elevator, so that the little car traces the indicated circular motion.
+e) At a certain point during the ascent, the rope used to ascend to the
+Elevator. Qualitatively explain the type of motion the little car will now have.
 
-Consider the $g = 10\ \text{m/s}^2$
+Consider $g = 10\ \text{m/s}^2$
 
 
 <!--fig:start-->
 ![[_attachments/2019_1ra_prueba_preparatoria/2019_1ra_prueba_preparatoria_p16_f5.png]]
-*diagram forcing its circular platform to be drawn *
+*diagram of autino forces on a circular platform*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Cart (object)|Cart]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Cart (object)|Cart]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Ty_G2bypS5x6-9aR3ic9B8iLCCkxGEXW/view)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 2019 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,object/pendulum,object/block"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 2019 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,object/pendulum,object/block,topic/conservation-of-momentum,topic/conservation-of-energy,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -827,32 +811,17 @@ N
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 3
-Un pendolo di massa m, viene rilasciato a partire dal
-riposo da una posizione che forma un angolo di
-$60^\circ$ e al punto più basso della sua traccia
-impatto su un blocco di massa $M = 3m$. Poi
-dal colpo il pendolo rimbalza e raggiunge un angolo
-massimo $20^\circ$. Il blocco $M$, dopo l'impatto,
-si spostano una distanza orizzontale $D$ fino a che non si
-frenata a causa del ruggine con la superficie
-horizontal $(\mu_d = 0{,}2)$.
+Problema 3 Un pendolo di massa m viene lasciato partire da fermo da una posizione che forma un angolo di $60^\circ$ e, nel punto più basso della sua traiettoria, urta contro un blocco di massa $M = 3m$. Dopo l'urto, il pendolo rimbalza e raggiunge un angolo massimo di $20^\circ$. Il blocco $M$, dopo l'urto, si sposta di una distanza orizzontale $D$ finché non viene frenato a causa dell'attrito con la superficie orizzontale $(\mu_d = 0{,}2)$.
 
-Dati:
-$m = 0{,}1\ \text{g}$
-$L = 1\ \text{m}$
-$g = 10\ \text{m/s}^2$
+Dati: $m = 0{,}1\ \text{g}$ $L = 1\ \text{m}$ $g = 10\ \text{m/s}^2$
 
-- **A.** Calcola la velocità del pendolo al punto più basso della traccia
-- **B.** Calcola le velocità del pendolo e del blocco immediatamente dopo il
-- Coppia.
-c) Determina la distanza D che percorre la massa M fino alla sua sosta.
-d) Determina se l'impatto tra m e M è stato plastico, elastico o esplosivo.
+- **A.** Calcoli la velocità del pendolo nel punto più basso della traiettoria
+- **B.** Calcoli le velocità del pendolo e del blocco immediatamente dopo il
+urto.
+c) Determina la distanza D percorsa dalla massa M fino all'arresto.
+d) Determinare se l'urto tra m e M è stato plastico, elastico o esplosivo.
 
-Considera $g = 10\ \text{m/s}^2$
-Problema teorico 1
-Pagina di risposta
-Inciso
+Considera $g = 10\ \text{m/s}^2$ Problema Teórico 1 Foglio di Risposta Inciso
 
 Punteggio
 a)
@@ -862,9 +831,7 @@ b)
 c)
 
 d)
-Problema teorico 2
-Pagina di risposta
-Inciso
+Problema Teorico 2 Foglio di Risposta Inciso
 
 Punteggio
 a)
@@ -876,9 +843,7 @@ c)
 d)
 
 e)
-Problema teorico 3
-Pagina di risposta
-Inciso
+Problema Teorico 3 Foglio di Risposta Inciso
 
 Punteggio
 a)
@@ -888,75 +853,35 @@ b)
 c)
 
 d)
-Olimpiada Argentina di Fisica
+Olimpiade Argentina di Fisica
 
-Prove di preparazione
-Primo test: meccanica
-Parte sperimentale
+Prove Preparatorie Prima Prova: Meccanica Parte Sperimentale
 
-Nome: ................................................ (di cui sopra)
+Nome: ..................................................................
 
-DNI: ................................................ è stato fatto il primo giorno di una riunione di lavoro.
+DNI: ......................................................................
 
-Scuola: ...................................
+Scuola: .................................................................
 
-- Prima di iniziare a risolvere il test, leggi attentamente TUTTO
-la sua frase.
-- Scrivi il tuo nome e il tuo numero di identificazione in quel posto indicato. No
-non scriva il suo nome in nessun altro posto della prova.
-- Non scrivere risposte sui fogli della frase, perché non saranno
-considerate.
-- Scrivi su un solo lato delle foglie.
-Studi di rotazioni e piccole oscillazioni di un $rígido\dots$ quasi un tubo!!!
-Si propone di studiare sperimentalmente la rotazione di un corpo che si appoggia su
-una superficie piana, come indicato in figura 1.
-Il corpo (da ora in più: tubo) consiste in un disco molto sottile a radio con un asse
-L lungo ortogonalmente lo stesso e che passa attraverso il centro del disco. Considera che la massa
-L'asse è scortese rispetto a quella del disco.
+- Prima di iniziare a svolgere la prova, legga attentamente TUTTO
+l'enunciato della stessa. - Scriva il suo nome e il suo numero di DNI nello spazio indicato. Non scriva il suo nome in nessun altro punto della prova. - Non scriva risposte sulle pagine dell'enunciato, poiché non saranno prese in considerazione. - Scriva su un solo lato delle pagine. Studio delle rotazioni e delle piccole oscillazioni di un $rígido\dots$ quasi una trottola!!! Si propone di studiare sperimentalmente la rotazione di un corpo appoggiato su una superficie piana, come indicato nella Figura 1. Il corpo (d'ora in poi: trottola) è costituito da un disco molto sottile di raggio a, con un asse lungo L, ortogonale al disco e passante per il centro di quest'ultimo. Si consideri che la massa dell'asse è trascurabile rispetto a quella del disco.
 
-Se il tubo riceve un impulso sufficientemente grande, parallelo al piano orizzontale,
-ortogonale al suo asse e applicato sul disco, il tubo inizierà a ruotare attorno al suo asse
-con velocità angolare e a z-axe con (mantendone circa la punta dell'asse)
-sullo stesso punto della superficie orizzontale).
+Se al pirottone si impartisce un impulso sufficientemente grande, parallelo al piano orizzontale, ortogonale al suo asse e applicato sul disco, il pirottone inizierà a ruotare attorno al proprio asse con velocità angolare e attorno all'asse z (mantenendo approssimativamente la punta dell'asse su uno stesso punto della superficie orizzontale).
 
-Parte A
-Costruisci un tubo simile a quello descritto. Per questo, può usare come disco un CD, un
-copertura di un flacone di caffè, ecc. Come asse può usare una penna, una lapislatura, un bastone di
-brochet, un ago da tessitura, ecc. Cerchi di ottenere un tubo con simmetria acimutare!!!
+Parte A: costruisca una trottola simile a quella descritta. A tal fine, può usare come disco un CD, il coperchio di un barattolo di caffè, ecc. Come asse può usare una matita, una penna, uno stecchino per spiedini, un ferro da maglia, ecc. Si assicuri di ottenere una trottola con simmetria azimutale!!!
 
-a) Implementare un metodo per determinare le velocità che acquisisce il
-Trompano quando viene dato un certo impulso. Considerate la situazione in
-che le forze di rottura non svolgono il lavoro (ruota senza scivolare).
-b) Misurazioni di e quando vengono forniti al tubo diversi impulsi (in
-meno 10 determinazioni di y).
-c) Grafica contro e regola i valori con una retta. Determina la
-inclinato sulla retta.
-d) Confronta il valore riscontrato con quello ottenuto mediante analisi cinematografica.
+a) Implementa un metodo per determinare le velocità e che acquisisce il
+Trottola quando le viene impartito un determinato impulso. Si consideri la situazione in cui le forze di attrito non compiono lavoro (ruota senza slittamento).
+b) Esegua misurazioni di y quando al piattello vengono impartiti impulsi diversi (al
+In meno, effettui 10 determinazioni di y).
+c) Grafichi e adatti i valori mediante una retta. Determini la
+pendenza della retta.
+d) Confronta il valore trovato con quello ottenuto mediante un'analisi cinematica.
 
-Parte B
-Se al tubo si attacca una massa puntuale m (massa concentrata, di dimensioni
-La dimensione della superficie del disco è molto inferiore a quella del disco, in modo che la simmetria acimutare sia romputa,
-que Usted “veló” $tanto\dots$ el trompo, apoyado, adquirirá una posición de equilibrio en la que
-la massa extra sarà più vicina alla superficie orizzontale (Figura 2). Se in questa situazione
-il tubo riceve un impulso di caratteristiche simili a quelle usate nello studio
-La struttura di rotazione, ma questa volta di minor portata (un piccolo impulso), è la tromba
-comenzará a $oscilar\dots$ y la amplitud de las oscilaciones será “pequeña”.
-Utilizzare una noce, un plomito, un po' di plastilina, ecc., come massa concentrata e
-Appiccica la faccia del disco, il più vicino possibile al bordo del disco, senza che
-interferisce con il contatto con la superficie orizzontale.
+Parte B Se al pirottone viene attaccata una massa puntiforme m (massa concentrata, con dimensioni molto inferiori a quelle del disco), in modo tale che venga “spezzata” la simmetria azimutale, per effetto della quale Lei “ha velato” $tanto\dots$ il pirottone; appoggiato, il pirottone assumerà una posizione di equilibrio in cui la massa aggiuntiva sarà più vicina alla superficie orizzontale (Figura 2). Se in questa situazione si imprime al pirottone un impulso dalle caratteristiche simili a quello utilizzato nello studio delle rotazioni, ma questa volta di minore entità (un impulso piccolo), il pirottone inizierà a $oscilar\dots$ e l'ampiezza delle oscillazioni sarà “piccola”. Utilizzi un dado, un “piombino”, un po' di plastilina, ecc., come massa concentrata, e attacchila alla faccia del disco il più vicino possibile al bordo di quest'ultimo, senza che interferisca con il contatto con la superficie orizzontale.
 
-e) Determina il periodo di oscillazione T del tubo per diverse lunghezze L dell'asse
-di quello stesso. Per questo basta spostare il disco sull'asse di massa
-- Desprezioso. Fate questo per almeno quattro lunghezze.
-f) Determina il coseno dell'angolo $\alpha$ per ciascuna delle condizioni in cui
-ha determinato il periodo.
-g) Configgere un grafico $T^2$ vs $\cos(\alpha)$. Aggiusta un tratto e determina la pendenza della
-- Sì, è lei stessa.
-h) A partire dalla pendenza, determinare il rapporto tra massa M del tubo e massa
-- E' stato lui a prenderlo.
-Problema sperimentale
-Pagina di risposte.
-Inciso
+e) Determinare il periodo di oscillazione T della trottola per diverse lunghezze L dell'asse
+dello stesso. A tal fine, sarà sufficiente spostare il disco sull'asse a massa trascurabile. Esegua questa operazione almeno per quattro lunghezze. f) Determini il coseno dell'angolo $\alpha$ per ciascuna delle condizioni in cui ha determinato il periodo. g) Costruisca un grafico $T^2$ in funzione di $\cos(\alpha)$. Adatti una retta e determini la pendenza della stessa. h) A partire dalla pendenza, determini il rapporto tra la massa M del piombino e la massa m che gli ha applicato. Problema sperimentale - Foglio delle risposte. Inciso
 
 Punteggio
 a)
@@ -973,346 +898,93 @@ f)
 
 g)
 
-h)
-Problema teorico 1
-Pagina di risposta
-Inciso
+h) Problema Teorico 1 Foglio di Risposta Inciso
 
 Punteggio
 a)
 
-Quattro punti.
+4 punti.
 b)
 
-Due punti.
+2 punti.
 c)
 
-Due punti.
+2 punti.
 d)
 
-Due punti.
-Primo test preparatorio: meccanica
+2 punti. Prima Prova Preparatoria: Meccanica
 
-Risoluzione Problema teorico 1.
+Soluzione del problema teorico 1.
 
 a)
-L'accelerazione ha una componente orizzontale uguale a quella che produce il vento e la
-La componente orizzontale è quella della gravità. Per quanto riguarda il sistema di coordinate
-e mostrata possiamo scriverla:
+L'accelerazione ha una componente orizzontale uguale a quella prodotta dal vento, e la componente orizzontale è quella della gravità. Rispetto al sistema di coordinate mostrato, possiamo scriverla:
 
-2
-2 s
-m
-ax
+2 2 s m ax
 
-2
-10 s
-m
-a y
+2 10 s m a y
 
-Quindi vediamo che il movimento in ciascun componente corrisponde al
-di movimento a costante accelerazione (MRUV).
+Allora vediamo che il moto, in ciascuna delle componenti, corrisponde a quello di un moto con accelerazione costante (MRUV).
 
-I componenti della velocità iniziale (t = 0 s) sono:
+Le componenti della velocità iniziale (t = 0 s) sono:
 
-s
-m
-s
-vx
-0
-)
-0
-(
+s m s vx 0 ) 0 (
 
-s
-m
-s
-v y
-20
-)
-0
-(
+s m s v y 20 ) 0 (
 
-I componenti della velocità del pallone in funzione del tempo saranno quindi:
+Pertanto, le componenti della velocità della palla in funzione del tempo saranno:
 
-t
-s
-m
-t
-vx
-2
-2
-)
-(
+t s m t vx 2 2 ) (
 
-s
-m
-t
-s
-m
-t
-v y
-20
-10
-)
-(
-2
+s m t s m t v y 20 10 ) ( 2
 
 La posizione della palla per t = 0 s è:
 
-m
-s
-x
-0
-)
-0
-(
+m s x 0 ) 0 (
 
-m
-s
-y
-50
-)
-0
-(
+m s y 50 ) 0 (
 
-Quindi la posizione della palla, in funzione del tempo, è:
+Allora la posizione della palla in funzione del tempo è:
 
-2
-2
-1
-)
-(
-t
-s
-m
-t
-x
+2 2 1 ) ( t s m t x
 
-m
-t
-s
-m
-t
-s
-m
-t
-y
-50
-20
-5
-)
-(
-2
-2
+m t s m t s m t y 50 20 5 ) ( 2 2
 
 b)
-L'istante in cui la palla raggiunge la sua altezza massima (tm) la componente verticale della palla
-La velocità si annulla.
-s
-m
-s
-m
-t
-s
-m
-t
-v
-m
-m
-y
-0
-20
-10
-)
-(
-2
+Nel momento in cui la palla raggiunge la sua altezza massima (tm), la componente verticale della velocità si annulla. s m s m t s m t v m m y 0 20 10 ) ( 2
 
-La chiusura ci porta
-s
-tm
-2
+Svuotando otteniamo s tm 2
 
-Quindi l'altezza massima raggiunta dalla palla è
+Pertanto, l'altezza massima raggiunta dalla palla è
 
-m
-m
-t
-s
-m
-t
-s
-m
-t
-y
-m
-m
-m
-70
-50
-20
-5
-)
-(
-2
-2
+m m t s m t s m t y m m m 70 50 20 5 ) ( 2 2
 
-La velocità della palla quando raggiunge la massima altezza ha solo un componente
-orizzontale
-s
-m
-t
-s
-m
-t
-v
-m
-m
-x
-4
-2
-)
-(
-2
+La velocità della palla quando raggiunge l'altezza massima ha solo componente orizzontale s m t s m t v m m x 4 2 ) ( 2
 
 c)
-Il momento in cui la palla arriva al pavimento (tf), per il nostro sistema di coordinate, la
-la coordinata verticale viene annullata.
+Nel momento in cui la palla tocca il suolo (tf), per il nostro sistema di coordinate, la coordinata verticale si annulla.
 
-m
-m
-t
-s
-m
-t
-s
-m
-t
-y
-f
-f
-f
-0
-50
-20
-5
-)
-(
-2
-2
+m m t s m t s m t y f f f 0 50 20 5 ) ( 2 2
 
 Le soluzioni di questa equazione sono:
 
-m
-t f
-742
-,1
-1
+m t f 742 ,1 1
 
-m
-t f
-742
-,5
-2
+m t f 742 ,5 2
 
-La soluzione positiva è quella che ha senso fisico; quindi la distanza orizzontale da
-il punto di lancio fino a quando tocca il pavimento è:
+La soluzione positiva è quella che ha senso fisico; quindi la distanza orizzontale dal punto di lancio fino a quando tocca il pavimento è:
 
-m
-t
-s
-m
-t
-x
-d
-f
-f
-967
-,
-32
-1
-)
-(
-2
-2
-2
-2
+m t s m t x d f f 967 , 32 1 ) ( 2 2 2 2
 
 d)
-I componenti della velocità della palla all'istante dell'impatto sono:
+Le componenti della velocità della palla nell'istante dell'impatto sono:
 
-m
-t
-s
-m
-t
-v
-f
-f
-x
-483
-,
-11
-2
-)
-(
-2
-2
-2
+m t s m t v f f x 483 , 11 2 ) ( 2 2 2
 
-m
-s
-m
-t
-s
-m
-t
-v
-f
-f
-y
-417
-,
-37
-20
-10
-)
-(
-2
-2
-2
+m s m t s m t v f f y 417 , 37 20 10 ) ( 2 2 2
 
-Quindi il modulo di velocità all'istante dell'impatto è
+Pertanto, il modulo della velocità nell'istante dell'impatto è
 
-m
-t
-v
-t
-v
-t
-v
-f
-y
-f
-x
-f
-139
-,
-39
-)
-(
-)
-(
-)
-(
-2
-2
-2
-2
-2
-Problema teorico 2
-Pagina di risposta
-Inciso
+m t v t v t v f y f x f 139 , 39 ) ( ) ( ) ( 2 2 2 2 2 Problema Teorico 2 Foglio di Risposta Inciso
 
 Punteggio
 a)
@@ -1320,59 +992,42 @@ a)
 1 pto.
 b)
 
-Tre punti.
+3 punti.
 
-Il Parlamento europeo
-si
-Solo
-mettete
-la
-normale)
+(1 pto. solo se si mette la normale)
 c)
 
-Due punti.
+2 punti.
 d)
 
-Due punti.
+2 punti.
 e)
 
-Due punti.
-Prove preparatorie - corretta soluzione del problema teorico 2
+2 punti. Prove preparatorie - Soluzione corretta del problema teorico 2
 
-Primo test preparatorio: meccanica
+Prima Prova Preparatoria: Meccanica
 
-Risoluzione Problema teorico 2.
+Soluzione del problema teorico 2.
 
 a)
 
-$N_0$: Forza normale.
-P: Forza di peso.
-Fr.: Forza di ruggine.
+$N_0$: Forza normale. P: Forza peso. Fr: Forza di attrito.
 
 b)
-Il pavimento del carrello esercita, dalle forze sopra illustrate, la forza normale (in
-direzione verticale) e la forza di ruggine (in direzione orizzontale).
+Il pavimento dell'ascensore esercita, tra le forze rappresentate graficamente sopra, la forza normale (in direzione verticale) e la forza di attrito (in direzione orizzontale).
 
-Calcoliamo la forza normale che esercita il pavimento. Sappiamo che nella direzione verticale
+Calcoliamo la forza normale esercitata dal pavimento. Sappiamo che nella direzione verticale
 
-a
-m
-P
-N
+a m P N
 
 0
 
-4
-0
-g
-m
-mg
-N
+4 0 g m mg N
 
 
 <!--fig:start-->
 ![[_attachments/2019_1ra_prueba_preparatoria/2019_1ra_prueba_preparatoria_p4_f1.png]]
-*pendolo colpisce blocco la sua superficie*
+*il pendolo colpisce il blocco su una superficie*
 <!--fig:end-->
 
 **Topic:** [[Conservation of Momentum]], [[Conservation of Energy]], [[Newtonian Mechanics]]
@@ -1381,52 +1036,52 @@ N
 **Objects:** [[Pendulum (object)|Pendulum]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1Ty_G2bypS5x6-9aR3ic9B8iLCCkxGEXW/view)
 
-## Figurare
+## Figure
 
-## Figurare
+## Figure
 
-## Figurare
+## Figure
 
-## Figurare
+## Figure
 
-## Figurare
+## Figure
 
-## Figurare
+## Figure
 
-## Figurare
+## Figure
 
-## Figurare
+## Figure
 
-## Figurare
+## Figure
 
-## Figurare
+## Figure
 
-## Figurare
+## Figure
 
-## Figurare
+## Figure
 
-## Figurare
+## Figure
 
-## Figurare
+## Figure
 
 <!--fig:start-->
-**p.9**  disco CD a sua base inclinata (Figura 1)
+**p.9** — disco CD su asse inclinato (Figura 1)
 <!--fig:end-->
 
 <!--fig:start-->
-**p.10**  tubo inclinato con asse e massa m (Figura 2)
+**p.10** — trompo inclinato con asse e massa m (Figura 2)
 <!--fig:end-->
 
 <!--fig:start-->
-**p.23**  disco CD su asse inclinato soluzione (Figura 1)
+**p.23** — disco CD su asse inclinato soluzione (Figura 1)
 <!--fig:end-->
 
 <!--fig:start-->
-**p.24**  grafico omega2 vs omega1 con retta di fit
+**p.24** — grafico omega2 vs omega1 con retta di fit
 <!--fig:end-->
 
 <!--fig:start-->
-**p.25**  tubo adesivo (Figura 2)
+**p.25** — trompo con massa aderente (Figura 2)
 <!--fig:end-->
 
 <div class="qlang-split" data-lang="en"></div>
@@ -1841,3 +1496,7 @@ N
 <!--fig:start-->
 **p.25** — top with adhering mass (Figure 2)
 <!--fig:end-->
+**Topic:** [[Conservation of Momentum]], [[Conservation of Energy]], [[Newtonian Mechanics]]
+**Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Block (object)|Block]]

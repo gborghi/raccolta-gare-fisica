@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 1998 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/wire"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 1998 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/wire,topic/circuits,topic/magnetism,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -110,121 +110,91 @@ P
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 1: Un elettrodotto… per le Olimpiadi
+Problema 1: Una linea elettrica… per le Olimpiadi
 
-Supponga di essere un funzionario del Ministero dei Lavori Pubblici che deve supervisionare un'importante azienda internazionale nella costruzione di una centrale idroelettrica di 600 MW di potenza. L'energia prodotta sarà utilizzata per rifornire una città distante 1000 km dalla centrale. Come parte delle sue funzioni, deve definire le caratteristiche della costruzione della linea che realizzerà il trasporto dell'energia; per questo dovrà risolvere i problemi che vengono dettagliati di seguito:
+Si supponga che Lei sia un funzionario del Ministero delle Opere Pubbliche incaricato di supervisionare un'importante impresa internazionale nella costruzione di una centrale idroelettrica di 600 MW di potenza. L'energia prodotta sarà utilizzata per rifornire una città distante 1000 km dalla centrale. Nell'ambito delle Sue funzioni, Lei deve definire le caratteristiche della costruzione della linea che trasporterà l'energia; a tal fine, dovrà risolvere i problemi che vengono dettagliati di seguito:
 
 a) Tensione di trasmissione:
 
-L'energia sarà trasportata come corrente alternata con una frequenza di 50 Hz per mezzo di un conduttore cilindrico che non dovrà superare i 2,50 cm di diametro.
-Si dovrà scegliere tra due valori di tensioni consentite
-i) 220 V, cioè lo stesso valore che sarà utilizzato in città.
-ii) 500 kV, dovendosi ricorrere a una stazione di riduzione della tensione per portare questo valore fino a quello di utilizzazione di 220 V in città.
+L'energia sarà trasportata sotto forma di corrente alternata a una frequenza di 50 Hz tramite un conduttore cilindrico il cui diametro non dovrà superare i 2,50 cm. Si dovrà scegliere tra due valori di tensione consentiti: i) 220 V, ossia lo stesso valore che sarà utilizzato in città; ii) 500 kV, dovendo ricorrere a una stazione di riduzione della tensione per portare questo valore fino a quello di utilizzo di 220 V in città.
 
-Se la potenza dissipata nel trasporto non può superare il 12% del valore totale prodotto nella centrale,
+Se la potenza dissipata durante il trasporto non può superare il 12% del valore totale prodotto nella centrale,
 
-a1) scelga il valore della tensione più adeguato per il trasporto. Giustifichi la sua scelta a2) determini il diametro minimo del cavo che soddisfa la condizione sulla potenza dissipata.
+a1) scelga il valore di tensione più adeguato per il trasporto. Giustifichi la sua scelta. a2) determini il diametro minimo del cavo che soddisfa la condizione relativa alla potenza dissipata.
 
-Si supponga per i suoi calcoli che la resistenza elettrica del conduttore cilindrico si possa calcolare con le formule per la corrente continua trascurando così gli effetti pellicolari della corrente alternata. Questa è un'approssimazione molto grossolana e viene fatta per semplificare il trattamento del problema.
+Nei suoi calcoli, supponga che la resistenza elettrica del conduttore cilindrico possa essere calcolata con le formule per la corrente continua, trascurando così gli effetti pelicolari della corrente alternata. Si tratta di un'approssimazione molto grossolana, adottata per semplificare l'analisi del problema.
 
 b) Materiale del conduttore utilizzato per il trasporto:
 
-Per la tensione scelta al punto a1), determini il raggio minimo del conduttore, se invece di utilizzarne uno di Rame, se ne utilizza uno di Alluminio.
+Per la tensione scelta nel punto a1), determinare il raggio minimo del conduttore qualora, invece di utilizzarne uno di rame, se ne utilizzi uno di alluminio.
 
-c) Altezza alla quale devono essere collocati i conduttori:
+c) Altezza a cui devono essere collocati i conduttori:
 
-Poiché i conduttori che trasportano l'energia devono attraversare centri abitati e campi con bestiame, è necessario che le condizioni di trasporto dell'energia elettrica rispettino le norme internazionali che stabiliscono che le persone e/o gli animali non possono essere esposti a campi magnetici (aggiuntivi a quello terrestre) la cui intensità superi i 0,5 Gauss.
-Determini l'altezza minima alla quale devono trovarsi i conduttori in modo tale da rispettare queste norme.
+Poiché i conduttori che trasportano l'energia devono attraversare centri abitati e campi con bestiame, è necessario che le condizioni di trasporto dell'energia elettrica siano conformi alle norme internazionali secondo cui le persone e/o gli animali non possono essere esposti a campi magnetici (ulteriori rispetto a quello terrestre) la cui intensità superi i 0,5 Gauss. Determini l'altezza minima a cui devono trovarsi i conduttori affinché siano rispettate queste norme.
 
-d) Separazione alla quale devono essere collocati i pali che sostengono i conduttori:
+d) Distanza a cui devono essere collocate le colonne che sorreggono i conduttori:
 
-Un elemento importante, che determina il costo dell'installazione, è il numero di colonne necessarie per la posa dei cavi. Tenendo conto che la tensione meccanica a cui possono essere sottoposti i conduttori non deve superare il 4% della tensione meccanica massima che il materiale sopporta, determinare la distanza alla quale devono essere separate le colonne che sostengono i conduttori nei seguenti casi:
-i) conduttori di rame;
-ii) conduttori di alluminio.
+Un elemento importante, che determina il costo dell'installazione, è il numero di pali necessari per la posa dei cavi. Tenendo conto che la tensione meccanica a cui i conduttori possono essere sottoposti non deve superare il 4% della tensione meccanica massima che il materiale è in grado di sopportare, determini la distanza a cui devono essere separati i pali che sorreggono i conduttori nei seguenti casi: i) conduttori di rame; ii) conduttori di alluminio.
 
-Un modo semplice per affrontare l'esecuzione di questi calcoli e che dà risultati sufficientemente precisi è supporre che la configurazione di carico sia tale che i cavi abbiano tutto il loro peso concentrato nel loro punto medio e che formino un angolo di $5^\circ$ con l'orizzontale, come mostrato nella figura
+Un modo semplice per affrontare l'esecuzione di questi calcoli, che fornisce risultati sufficientemente precisi, è supporre che la configurazione di carico sia tale che i cavi abbiano tutto il proprio peso concentrato nel punto medio e formino un angolo di $5^\circ$ con l'orizzontale, come mostrato nella figura.
 
 Dati accessori
 
-Rame (Cu)
-Alluminio (Al)
-Densità $(\delta)$ [$\text{kg/m}^3$]
-8940
-2702
-Resistività $(\rho)$ [$\Omega$ m]
-$17{,}4\times10^{-9}$
-$28{.}2\times10^{-9}$
-Tensione Meccanica Massima [Mpa]
-300
-100
+Rame (Cu) Alluminio (Al) Densità $(\delta)$ [$\text{kg/m}^3$] 8940 2702 Resistività $(\rho)$ [$\Omega$ m] $17{,}4\times10^{-9}$ $28{.}2\times10^{-9}$ Tensione meccanica massima [Mpa] 300 100
 
-$\mu_0 = 4\pi\times10^{-7}$ Weber/(A m)
-1 Gauss $= 10^{-4}$ Weber/$\text{m}^2$
-1 Pa $= 1$ N/$\text{m}^2$
-$5^\circ$
-$5^\circ$ r
-P
+$\mu_0 = 4\pi\times10^{-7}$ Weber/(A m) 1 Gauss $= 10^{-4}$ Weber/$\text{m}^2$ 1 Pa $= 1$ N/$\text{m}^2$ $5^\circ$ $5^\circ$ r P
+
+**Topic:** [[Circuits]], [[Magnetism]], [[Elasticity & Materials]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Biot-Savart Law (metodo)|Biot-Savart Law]], [[Vector Decomposition (metodo)|Vector Decomposition]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Wire (object)|Wire]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1QFVyqRlhfg1xzmFD6uyBsMwHGVsX_uA0/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 1: A power line… for the Olympics
+Problem 1: An electrical transmission line… for the Olympics
 
-Suppose you are an official of the Ministry of Public Works who must supervise an important international company in the construction of a 600 MW hydroelectric power plant. The energy produced will be used to supply a city 1000 km away from the plant. As part of your duties, you must define the characteristics of the construction of the line that will carry out the transmission of energy; for this, you must solve the problems detailed below:
+Suppose you are an official of the Ministry of Public Works responsible for overseeing a major international company in the construction of a 600 MW hydroelectric power plant. The energy generated will be used to supply a city located 1000 km from the plant. As part of your duties, you must define the characteristics of the construction of the line that will transmit the energy; to this end, you will need to solve the problems detailed below:
 
 a) Transmission voltage:
 
-The energy will be transmitted as alternating current with a frequency of 50 Hz by means of a cylindrical conductor that must not exceed 2.50 cm in diameter.
-You must choose between two allowed voltage values
-i) 220 V, that is, the same value that will be used in the city.
-ii) 500 kV, requiring a voltage step-down station to bring this value down to the utilization value of 220 V in the city.
+The energy will be transmitted as alternating current at a frequency of 50 Hz through a cylindrical conductor whose diameter must not exceed 2.50 cm. A choice must be made between two permissible voltage values: i) 220 V, that is, the same value that will be used in the city; ii) 500 kV, in which case a voltage step-down substation must be used to reduce this value to the 220 V utilization voltage used in the city.
 
-If the power dissipated in transmission cannot exceed 12% of the total value produced in the plant,
+If the power dissipated during transmission cannot exceed 12% of the total value produced at the power plant,
 
-a1) choose the most suitable voltage value for transmission. Justify your choice a2) determine the minimum diameter of the cable that satisfies the condition on the dissipated power.
+a1) Choose the most appropriate voltage value for transmission. Justify your choice. a2) Determine the minimum cable diameter that satisfies the condition regarding power dissipation.
 
-Assume for your calculations that the electrical resistance of the cylindrical conductor can be calculated with the formulas for direct current, thus neglecting the skin effects of alternating current. This is a very rough approximation and is made to simplify the treatment of the problem.
+For your calculations, assume that the electrical resistance of the cylindrical conductor can be calculated using the formulas for direct current, thereby neglecting the skin effects of alternating current. This is a very crude approximation, and it is made to simplify the treatment of the problem.
 
-b) Conductor material used for transmission:
+b) Conductor material used for transport:
 
-For the voltage chosen in point a1), determine the minimum radius of the conductor, if instead of using a Copper one, an Aluminum one is used.
+For the voltage selected at point a1), determine the minimum radius of the conductor if an aluminum conductor is used instead of a copper one.
 
 c) Height at which the conductors must be placed:
 
-Because the conductors that transmit energy must pass through towns and fields with livestock, it is necessary that the conditions of electrical energy transmission comply with international standards that determine that people and/or animals cannot be exposed to magnetic fields (additional to the Earth's) whose intensity exceeds 0.5 Gauss.
-Determine the minimum height at which the conductors must be located in order to comply with these standards.
+Since the conductors that carry energy must pass through settlements and fields with livestock, the conditions for transmitting electrical energy must comply with international standards stipulating that people and/or animals must not be exposed to magnetic fields (in addition to the Earth's magnetic field) whose intensity exceeds 0.5 Gauss. Determine the minimum height at which the conductors must be positioned in order to comply with these standards.
 
-d) Separation at which the columns that support the conductors must be placed:
+d) Spacing at which the columns supporting the conductors must be placed:
 
-An important element, which determines the cost of the installation, is the number of columns needed for laying the cables. Taking into account that the mechanical tension to which the conductors may be subjected must not exceed 4% of the maximum mechanical tension that the material can withstand, determine the distance at which the columns supporting the conductors must be separated in the following cases:
-i) copper conductors;
-ii) aluminum conductors.
+An important factor determining the cost of installation is the number of poles required for cable routing. Considering that the mechanical stress to which the conductors may be subjected must not exceed 4% of the maximum mechanical stress that the material can withstand, determine the spacing between the poles supporting the conductors in the following cases: i) copper conductors; ii) aluminum conductors.
 
-A simple way to approach these calculations, which gives sufficiently precise results, is to assume that the load configuration is such that the cables have all their weight concentrated at their midpoint and that they form an angle of $5^\circ$ with the horizontal, as shown in the figure
+A simple way of approaching the performance of these calculations—and one that yields sufficiently precise results—is to assume that the loading configuration is such that the cables have their entire weight concentrated at their midpoints and that they form an angle of $5^\circ$ with the horizontal, as shown in the figure.
 
-Supplementary data
+Auxiliary data
 
-Copper (Cu)
-Aluminum (Al)
-Density $(\delta)$ [$\text{kg/m}^3$]
-8940
-2702
-Resistivity $(\rho)$ [$\Omega$ m]
-$17{,}4\times10^{-9}$
-$28{.}2\times10^{-9}$
-Maximum Mechanical Tension [MPa]
-300
-100
+Copper (Cu) Aluminum (Al) Density $(\delta)$ [$\text{kg/m}^3$] 8940 2702 Resistivity $(\rho)$ [$\Omega$ m] $17{,}4\times10^{-9}$ $28{.}2\times10^{-9}$ Maximum Mechanical Stress [Mpa] 300 100
 
-$\mu_0 = 4\pi\times10^{-7}$ Weber/(A m)
-1 Gauss $= 10^{-4}$ Weber/$\text{m}^2$
-1 Pa $= 1$ N/$\text{m}^2$
-$5^\circ$
-$5^\circ$ r
-P
+$\mu_0 = 4\pi\times10^{-7}$ Weber/(A m) 1 Gauss $= 10^{-4}$ Weber/$\text{m}^2$ 1 Pa $= 1$ N/$\text{m}^2$ $5^\circ$ $5^\circ$ r P
+
+**Topic:** [[Circuits]], [[Magnetism]], [[Elasticity & Materials]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Biot-Savart Law (metodo)|Biot-Savart Law]], [[Vector Decomposition (metodo)|Vector Decomposition]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Wire (object)|Wire]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1QFVyqRlhfg1xzmFD6uyBsMwHGVsX_uA0/view)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 1998 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/gas,object/tank-container,object/resistor"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 1998 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/gas,object/tank-container,object/resistor,topic/thermodynamics,topic/kinetic-theory"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -315,22 +285,19 @@ $M = 4.003$ g/mol
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Bernoulli's Equation (metodo)|Bernoulli's Equation]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]], [[Resistor (object)|Resistor]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1QFVyqRlhfg1xzmFD6uyBsMwHGVsX_uA0/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 2: l'elio è un gas ideale. per le Olimpiadi
+Problema 2: L'elio è un gas "ideale"... per le Olimpiadi
 
-El helio (He), a presión atmosférica normal $P_0$ , es líquido hasta la temperatura absoluta $T_0 = 4.22$
-K ($= -268.93\ ^\circ\text{C}$ ). Al di sopra di $T_0$, l'elio gassoso si comporta come un gas ideale monoatomo.
-I recipienti utilizzati per contenere l'elio liquido hanno la forma schematica mostrata in
-figura 1.
+L'elio (He), a pressione atmosferica normale $P_0$, è liquido fino alla temperatura assoluta $T_0 = 4.22$ K ($= -268.93\ ^\circ\text{C}$). Al di sopra di $T_0$, l'elio gassoso si comporta come un gas ideale monoatomico. I contenitori utilizzati per contenere l'elio liquido hanno la forma mostrata schematicamente nella figura 1.
 
- B
+B
 
- C
+C
 
 A
 
@@ -338,89 +305,64 @@ $P_\text{amb}$ = 1 atm.
 
 $T_\text{amb}$ = 300.00 K
 
-HELIO LIQUIDO
-H
+ELIO LIQUIDO H
 
 Figura 1
 
-a) Il calore che arriva all'elio liquido dall'esterno lo fa attraverso il tubo C.
-Considera che il calore entra nel liquido He a un tasso di 1*1 joule al secondo. Se il gas He
-Se il sistema di pressione di A e B si estende lentamente attraverso la C, si può considerare che la pressione di A e B sia la stessa. In questi
-condizioni, si osserva che la temperatura del gas al punto B è pari alla temperatura
-ambiente, $T_\text{amb} = 300.00$ K ($= 26.85\ ^\circ\text{C}$). Si chiede:
+a) Il calore che raggiunge l'elio liquido dall'esterno vi giunge attraverso il tubo C.
+Si consideri che al elio liquido venga fornito calore a una velocità di 1(uno) joule al secondo. Se l'elio gassoso esce lentamente attraverso C, si può considerare che la pressione in A e B sia la stessa. In queste condizioni, si osserva che la temperatura del gas nel punto B è uguale alla temperatura ambiente, $T_\text{amb} = 300.00$ K ($= 26.85\ ^\circ\text{C}$). Si chiede:
 
-Calcolare la massa di gas che scorre al secondo.
+Calcolare la massa di gas che fuoriesce al secondo.
 
-b) Supponiamo che migliorino l'isolamento termico del tubo C, evitando lo scambio di
-Il calore con l'esterno e mantenendo la pressione del gas He pari a 1 atm. Allo stesso tempo
-Usate una resistenza elettrica r, che dissipa 1 joule al secondo, nel seno del liquido He. En
-le seguenti condizioni:
+b) Supponiamo ora di migliorare l'isolamento termico del tubo C, evitando lo scambio
+di scambio termico con l'esterno e mantenendo la pressione dell'He gassoso pari a 1 atm. Allo stesso tempo, utilizziamo una resistenza elettrica r, che dissipa 1 joule al secondo, all'interno dell'He liquido. In queste condizioni:
 
-Quanta massa di He liquido evapora al secondo?
+Quanta massa di elio liquido evapora al secondo?
 
-c) Ora analizziamo la situazione in cui aumentamo il calore dissipato nella resistenza
-R in modo tale da aumentare la pressione nell'H gassoso fino a 1,05 atm. In questi
-condizioni, una certa massa di He gassoso si sfugge verso l'esterno con velocità di uscita in B
-pari a $v_B$. Supponiamo che questa fuga di gas, da A a B, si verifichi senza scambi di calore con
-il gas può essere considerato a riposo in A.
+c) Ora analizzi la situazione in cui aumentiamo il calore dissipato nella resistenza
+elettrica r in modo tale che la pressione nell'elio gassoso aumenti fino a 1,05 atm. In queste condizioni, una certa massa di elio gassoso fuoriesce verso l'esterno con velocità di uscita in B pari a $v_B$. Si supponga che questa perdita di gas, da A a B, avvenga senza scambio di calore con l'esterno e che il gas possa essere considerato in quiete in A.
 
-HELIO GASSO
-HELIO LIQUIDO
-r
-Islanda
-Termica
-~
-Calcolare la temperatura del gas in B se la pressione a quel punto è ancora
+ELIO GASSOSO ELIO LIQUIDO r ISOLANTE TERMICO ~ Calcolare la temperatura del gas in B se la pressione in quel punto rimane
 
 $P_B = 1$ atm.
 
-d) Le condizioni di cui al punto (c)
+d) Nelle condizioni del punto c)
 
-Calcolare la velocità $v_B$ .
+Calcolare la velocità $v_B$.
 
 Aiuti:
 
-1) Quando l'elio gassoso è considerato un gas ideale e non scambiano calore con
-l'esterno, quindi la sua pressione P e volume V sono correlati dalla legge
+1) Quando l'elio gassoso è considerato un gas ideale, e inoltre non scambia calore con
+All'esterno, quindi la sua pressione P e il suo volume V sono legati dalla legge
 
 $PV^{5/3} = \text{cte}$
 
-2) Quando una certa massa di He gassoso, data in numero di molli n, si sfugge all'esterno
-in condizioni di punto (c), si verifica che la quantità $E = \dfrac{5}{2}nRT + \dfrac{1}{2}nM v^2$ sia mantenuta
-costante in ogni sezione trasversale del tubo C. Nella equazione precedente, v è la velocità del gas
-nella sezione in esame.
-Dati:
-$c_p$: calore specifico a pressione costante
+2) Quando una certa massa di He gassoso, espressa in numero di moli n, fuoriesce all'esterno
+Nelle condizioni del punto c), si verifica che la quantità $E = \dfrac{5}{2}nRT + \dfrac{1}{2}nM v^2$ rimane costante in ogni sezione trasversale del tubo C. Nell'equazione precedente, v è la velocità del gas nella sezione considerata. Dati: $c_p$: calore specifico a pressione costante
 
-$c_p = 5.19$ joule/g K
-L: calore latente di vaporizzazione dell'elio
+$c_p = 5.19$ joule/g K L: calore latente di vaporizzazione dell'elio
 
-$L = 20$ joule/g
-R: costante dei gas ideali
+$L = 20$ joule/g R: costante dei gas ideali
 
-$R = 8.314$ joule/K mol
-M: massa mollare dell'elio
+$R = 8.314$ joule/K mol M: massa molare dell'elio
 
 $M = 4.003$ g/mol
 
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Bernoulli's Equation (metodo)|Bernoulli's Equation]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]], [[Resistor (object)|Resistor]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1QFVyqRlhfg1xzmFD6uyBsMwHGVsX_uA0/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem two: Helium is an ideal gas. for the Olympics
+Problem 2: Helium is an “ideal” gas... for the Olympics
 
-Helium (He), at normal atmospheric pressure $P_0$ , is liquid to absolute temperature $T_0 = 4.22$
-K ($= -268.93\ ^\circ\text{C}$ ). Above $T_0$, gaseous helium behaves as an ideal monoatomic gas.
-The containers used to contain liquid helium have the form shown schematically in
-the figure 1.
+Helium (He), at normal atmospheric pressure $P_0$, is liquid down to an absolute temperature of $T_0 = 4.22$ K ($= -268.93\ ^\circ\text{C}$). Above $T_0$, gaseous helium behaves like a monatomic ideal gas. The vessels used to contain liquid helium are shaped as shown schematically in Figure 1.
 
- B
+B
 
- C
+C
 
 A
 
@@ -428,80 +370,58 @@ $P_\text{amb}$ = 1 atm.
 
 $T_\text{amb}$ = 300.00 K
 
-Liquid helium
-H
+HELIO LIQUIDO H
 
 Figure 1
 
-(a) Heat coming to liquid helium from the outside does so through the C tube.
-Consider that heat enters the He liquid at a rate of 1*1 joule per second. If the He gas
-It's going through C slowly, so you can consider the pressure at A and B to be the same. In these
-conditions, it is observed that the temperature of the gas at point B is equal to the temperature
-ambiente, $T_\text{amb} = 300.00$ K ($= 26.85\ ^\circ\text{C}$). It asks:
+a) The heat that reaches the liquid helium from outside does so through tube C.
+Assume that heat enters the liquid He at a rate of 1 (one) joule per second. If the gaseous He exits slowly through C, the pressure at A and B can be considered the same. Under these conditions, it is observed that the temperature of the gas at point B is equal to the ambient temperature, $T_\text{amb} = 300.00$ K ($= 26.85\ ^\circ\text{C}$). Required:
 
-Calculate the mass of gas that escapes per second.
+Calculate the mass of gas escaping per second.
 
-(b) Now suppose we improve the thermal insulation of tube C, avoiding exchange
-The heat output is the heat output of the gas. At the same time
-We use an electrical resistance r, which dissipates 1 joule per second, within the He liquid. En
-the following conditions:
+b) Now suppose we improve the thermal insulation of tube C, preventing heat exchange
+heat exchange with the outside while keeping the pressure of the gaseous He equal to 1 atm. At the same time, we use an electrical resistor r, which dissipates 1 joule per second, within the liquid He. Under these conditions:
 
-How much mass of He liquid is evaporated per second?
+How much mass of liquid He evaporates per second?
 
-c) Now analyze the situation in which we increase the heat dissipated in the resistance
-The electrical pressure of the gas heater is increased to 1.05 atm. In these
-conditions, a certain mass of gas He escapes outward with exit velocity at B
-equal to $v_B$. Suppose that this gas leakage, from A to B, occurs without heat exchange with
-the gas can be considered at rest in A.
+c) Now analyze the situation in which we increase the heat dissipated in the resistor.
+Electrical r in such a way that the pressure in the gaseous He rises to 1.05 atm. Under these conditions, a certain mass of gaseous He escapes to the outside with an exit velocity at B equal to $v_B$. Assume that this gas leak, from A to B, occurs without heat exchange with the surroundings and that the gas can be considered at rest at A.
 
-Helium gas
-Liquid helium
-r
-The EU
-The term 's
-~
-Calculate the gas temperature at B if the pressure at that point is still
+GASEOUS HELIUM LIQUID HELIUM r THERMAL INSULATION ~ Calculate the gas temperature at B if the pressure at that point remains
 
- $P_B = 1$ atm.
+$P_B = 1$ atm.
 
-(d) Under the conditions of point (c)
+d) Under the conditions of point c)
 
-Calculate the speed $v_B$.
+Calculate the velocity $v_B$.
 
-Aid:
+Aids:
 
-1) When gaseous helium is considered an ideal gas, and also does not exchange heat with
-The outside, then its pressure P and volume V are related by law.
+1) When gaseous helium is regarded as an ideal gas, and moreover does not exchange heat with
+Outside, then its pressure P and volume V are related by the law
 
 $PV^{5/3} = \text{cte}$
 
-2) When a certain mass of He gas, given the number of moles n, escapes outward
-under the conditions of point (c), it is verified that the quantity $E = \dfrac{5}{2}nRT + \dfrac{1}{2}nM v^2$ is maintained
-constant in all cross sections of the C tube. In the above equation, v is the velocity of the gas.
-in the section concerned.
-The data:
-$c_p$: specific heat at constant pressure
+2) When a certain mass of gaseous He, given in terms of the number of moles n, escapes to the outside
+Under the conditions of point c), it is verified that the quantity $E = \dfrac{5}{2}nRT + \dfrac{1}{2}nM v^2$ remains constant across the entire cross-section of tube C. In the preceding equation, v is the gas velocity in the section under consideration. Data: $c_p$: specific heat at constant pressure
 
-$c_p = 5.19$ joule/g K
-L: Latent heat of helium vaporization
+$c_p = 5.19$ joule/g K L: latent heat of vaporization of helium
 
-$L = 20$ joule/g
-A: constant of ideal gases
+$L = 20$ joule/g R: ideal gas constant
 
-$R = 8.314$ joule/K mol
-M: molar mass of helium
+$R = 8.314$ joule/K mol M: molar mass of helium
 
 $M = 4.003$ g/mol
 
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Bernoulli's Equation (metodo)|Bernoulli's Equation]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]], [[Resistor (object)|Resistor]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1QFVyqRlhfg1xzmFD6uyBsMwHGVsX_uA0/view)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 1998 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/droplet"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 1998 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/droplet,topic/geometric-optics,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -686,175 +606,70 @@ xii) Exprese en pocas palabras el significado físico de las constantes calculad
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 3: La fisica dell'arco piovoso
+Problema 3: La fisica dell'arcobaleno
 
-L'esempio più interessante di dispersione cromatica della luce è l'arcobaleno. Il primo
-Il modello semplice è attribuito a Descartes che spiega il fenomeno con l'aiuto dell'ottica geometrica.
-In tale modello si considerano esclusivamente la refraczione e la riflessione dei raggi luminosi
-provenienti dal sole, in gocce di acqua sferica (pioggia o nebbia) nella direzione opposta al sole (Vedere
-(Figura 1). Durante le giornate piovose, in condizioni favorevoli, è possibile osservare, a volte, due archi
-iris concentrici. Il più intenso, che chiameremo principale, è prodotto da raggi di luce che sono
-I prodotti di cui trattasi sono stati riprodotti in un'area di contenuto di un'acqua di contenuto di un'acqua di contenuto di un'acqua di contenuto di un'acqua di contenuto di un'acqua di contenuto di un'acqua di contenuto di un'acqua di contenuto di un'acqua di contenuto di acqua di contenuto di un'acqua di contenuto di acqua di contenuto di un'acqua di contenuto di acqua di contenuto di acqua di contenuto di acqua di contenuto di acqua di contenuto di acqua di contenuto di acqua di contenuto di acqua di contenuto di acqua di contenuto di acqua di contenuto di acqua di contenuto di acqua di contenuto di acqua di contenuto di acqua di contenuto di acqua di contenuto di acqua di contenuto di acqua di contenuto di acqua di contenuto di acqua di contenuto di acqua di contenuto di acqua di contenuto di acqua di contenuto di acqua di contenuto di acqua di contenuto di acqua di contenuto di acqua di contenuto di acqua di contenuto di acqua di contenuto di acqua di contenuto di acqua di acqua di contenuto di acqua di contenuto di acqua di acqua di contenuto di acqua di acqua di contenuto di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua di acqua
-le gocce e infine rifractate al momento di uscire dalle gocce. Come in un prisma, la prima rifrazione
-separa la luce del sole nei suoi componenti di colore e la seconda aumenta tale separazione.
+L'esempio più interessante di dispersione cromatica della luce è l'arcobaleno. Il primo modello semplice è attribuito a Cartesio, il quale spiega il fenomeno con l'ausilio dell'ottica geometrica. In tale modello si considerano esclusivamente la rifrazione e la riflessione dei raggi di luce provenienti dal Sole, all'interno di gocce d'acqua sferiche (pioggia o nebbia), nella direzione opposta al Sole (vedi figura). Nei giorni di pioggia, in condizioni favorevoli, a volte è possibile osservare due arcobaleni concentrici. Il più intenso, che chiameremo principale, è prodotto da raggi di luce che vengono rifratti all'ingresso nelle gocce, poi riflessi una sola volta sulla superficie interna delle gocce e infine rifratti all'uscita dalle gocce. Come in un prisma, la prima rifrazione separa la luce solare nei suoi colori componenti, e la seconda aumenta tale separazione.
 
-a) Disegna il percorso del raggio di luce mostrato nella figura, considerando una sola
-riflessione sulla superficie interna della goccia.
+a) Disegni il percorso seguito dal raggio di luce mostrato nella figura, considerando un'unica
+Riflessione sulla superficie interna della goccia.
 
-b) Indicare, nel disegno precedente, gli angoli di incidenza, di refraczione e di riflessione che
-sono interessate a descrivere il percorso del raggio.
+b) Indichi, nel disegno precedente, gli angoli di incidenza, di rifrazione e di riflessione che
+Sono utili per descrivere il percorso del fulmine.
 
-c) di un'espressione per l'angolo di deviazione $\delta$ di tale raggio, a seconda dell'angolo di
-l'incidenza e l'angolo di rifrazione.
+c) Dare un'espressione per l'angolo di deviazione $\delta$ di detto raggio, in funzione dell'angolo di
+incidenza e dell'angolo di rifrazione.
 
-e) Mostra che il rapporto tra l'angolo di deviazione $\delta$ e (d/R) (dove R è il raggio di
-gota e d è la distanza del raggio incidente al centro della gota) è data da:
+e) Dimostri che la relazione tra l'angolo di deviazione $\delta$ e (d/R) (dove R è il raggio della
+gota y d è la distanza del raggio incidente dal centro della goccia) è data da:
 
- $\delta = 2\,(\,2\,\text{arcsen}\,(d/nR) - \text{arcsen}\,(d/R))$
+$\delta = 2\,(\,2\,\text{arcsen}\,(d/nR) - \text{arcsen}\,(d/R))$
 
 (1)
 
-dove n è l'indice di refraczione in acqua e abbiamo usato $\text{arcsen}(C) = \theta$ per indicare un
-angolo $\theta$ il cui seno è C
+dove n è l'indice di rifrazione nell'acqua e abbiamo utilizzato $\text{arcsen}(C) = \theta$ per indicare un angolo $\theta$ il cui seno vale C
 
-e) Se un arcobaleno è visibile, dipende dalla quantità di raggi di luce che vengono deviati
-con un'angolazione $\delta$ circa, cioè all'interno di un piccolo intervallo angolare
-(più raggi sono presenti entro tale intervallo maggiore sarà l'intensità osservata e quindi
-più possibile osservare l'arcobaleno). Dal grafico di $\delta$ in funzione di d/R si osserva che
-i raggi che incidono con un valore di d tale che d/R sia compreso tra 0,8 e 0,9 deviano approssimativamente
-con lo stesso angolo $\delta$, cioè all'interno di un piccolo intervallo angolare. Questi raggi, che emergono
-con angoli di deviazione vicini al massimo $\delta$, possono produrre un'intensità
-abbastanza da essere visti dai nostri occhi. L'angolo di massima deviazione, come
-si vede da (1), dipende dal colore.
+e) Il fatto che un arcobaleno sia visibile dipende dalla quantità di raggi di luce che vengono deviati.
+Approssimativamente con lo stesso angolo $\delta$, cioè entro un piccolo intervallo angolare (più raggi ci sono all'interno di tale intervallo, maggiore sarà l'intensità osservata e quindi sarà più fattibile osservare l'arcobaleno). Dal grafico di $\delta$ in funzione di d/R si osserva che i raggi che incidono con un valore di d tale che d/R sia compreso tra 0,8 e 0,9 vengono deviati approssimativamente con lo stesso angolo $\delta$, cioè entro un piccolo intervallo angolare. Questi raggi, che emergono con angoli di deviazione prossimi al valore massimo di $\delta$, possono produrre un'intensità sufficiente da poter essere visti dai nostri occhi. L'angolo di massima deviazione, come si vede da (1), dipende dal colore.
 
-Ottenere un valore approssimativo del massimo $\delta$ per il colore rosso ($n_R = 1.3307$)
+Ottenga un valore approssimativo del massimo di $\delta$ per il colore rosso ($n_R = 1.3307$)
 
-(f) Per quanto previsto in (e), tutte le gocce che inviano all'osservatore raggi di una stessa colore sono
-si trovano su una superficie conica, con un'apertura angolare uguale a quella che hai. Ha appena
-- Per determinare.
+f) Per quanto esposto in e), tutte le gocce che inviano all'osservatore raggi di un medesimo colore si trovano su una superficie conica, con un'apertura angolare uguale a quella che Lei ha appena determinato.
 
-Immaginate ora che l'osservatore si trovi in piedi sulla cima di una collina, all'ora di
-Il tramonto e osserva un primario arcopiù causato da gocce di pioggia che si trovano a 2
-Distanza chilometrica. La valle si trova a 500 m sotto la cima ed è completamente piana.
+Immagina ora che l'osservatore si trovi in piedi sulla cima di una collina, all'ora del tramonto, e osservi un arcobaleno primario causato da gocce di pioggia che si trovano a 2 km di distanza. La valle si trova 500 m più in basso rispetto alla cima ed è completamente piana.
 
-Calcola la frazione di circonferenza dell'arcobaleno visibile all'osservatore
+Calcoli la frazione della circonferenza dell'arcobaleno visibile all'osservatore.
 
-Prove sperimentali
+PROVA SPERIMENTALE
 
-Studi sul raffreddamento di un corpo
+Studio del raffreddamento di un corpo
 
 1.- Obiettivo:
 
-Trovare sperimentalmente la legge di raffreddamento di un dato corpo.
+Trovare sperimentalmente la legge di raffreddamento di un corpo dato.
 
 2.- Introduzione
 
-Per determinare la legge, oggetto di questa prova, è necessario misurare come varia la temperatura del
-corpo a seconda del tempo.
-In generale, le misurazioni di temperatura sono effettuate indirettamente, utilizzando la variazione di
-una delle proprietà fisiche dei materiali, con la temperatura. In casi più comuni si utilizza
-la dilatazione volumetrica del mercurio come indice termometrico. Quando si utilizza una cupola termico
-In questo caso, il termometro è un'indice di temperatura che si basa sulla differenza di potenziale elettrico che si verifica.
-misura tra i terminali della stessa. Un termopla è costituito da un paio di fili di diverse tipologie:
-Altri prodotti di materie prime di tipo metallo, mescolati o combinati
-copro a punta B e a punta C, come illustrato in figura 1. Quando l'estremo soldato A è
-a temperatura diversa da quella dei punti di riferimento B e C, tra i terminali della
-Il termopoppo (punti D e E) può essere misurato con una differenza di potenziale proporzionale alla
-differenze di temperatura esistenti tra il saldatore A e le estremità di riferimento B e C. Per
-utilizzare la termopoppella come termometro, è necessario effettuare in anticipo la sua calibrazione, che
-La capacità di rilevare le differenze di potenziale (in mV) e di temperatura (in $^\circ\text{C}$) è sufficiente. La calibrazione è
-La misurazione di una temperatura di un'acqua di un livello di temperatura superiore a un livello di temperatura di un'acqua di un livello di temperatura superiore a un livello di temperatura superiore a un livello di temperatura superiore a un livello di temperatura superiore a un livello di temperatura superiore a un livello di temperatura superiore a un livello di temperatura superiore a un livello di temperatura superiore a un livello di temperatura superiore a un livello di temperatura superiore a un livello di temperatura superiore a un livello di temperatura superiore a un livello di temperatura superiore a un livello di temperatura superiore a un livello di temperatura superiore a un livello di temperatura superiore a un livello di temperatura superiore a un livello di temperatura superiore a un livello di temperatura superiore a un livello di temperatura superiore a un'anno.
+Per determinare la legge, oggetto di questa prova, è necessario misurare come varia la temperatura del corpo in funzione del tempo. In generale, le misurazioni della temperatura vengono effettuate in modo indiretto, utilizzando la variazione di una delle proprietà fisiche dei materiali in funzione della temperatura. Nel caso più comune si usa la dilatazione volumetrica del mercurio come indice termometrico. Quando si utilizza una termocoppia come termometro, l'indice di temperatura è dato dalla differenza di potenziale elettrico misurata tra i terminali della stessa. Una termocoppia è costituita da una coppia di fili di diverse leghe metalliche, saldati tra loro a una delle estremità (punto A) e collegati a connettori di rame alle estremità B e C, come illustrato nella figura 1. Quando l'estremità saldata A si trova a una temperatura diversa da quella delle estremità di riferimento B e C, tra i terminali della termocoppia (punti D ed E) si può misurare una differenza di potenziale proporzionale alla differenza di temperatura esistente tra la saldatura A e le estremità di riferimento B e C. Per utilizzare la termocoppia come termometro, è necessario effettuare preventivamente la sua calibrazione, la quale permetterà di correlare le differenze di potenziale (in mV) con le temperature (in $^\circ\text{C}$). La calibrazione si effettua misurando le differenze di potenziale corrispondenti a diverse temperature note.
 
-Figura 1
-3.- Lista dei materiali
+Figura 1 3.- Elenco dei materiali
 
-•
-Un riscaldatore
-•
-Un termopompo
-•
-Un multimetro
-A
-B
-C
-1.999
-Ghiaccio in fondazione
-Conduzioni di rame
-Multimetro
-(Come un milivoltimetro)
-Alliezioni metalliche
-di diversi tipi
-D
-E
-•
-Un cronometro
-•
-Tre campioni di alcol, ghiaccio e acqua usati per la calibrazione.
-•
-Due recipienti di vetro (vickers).
-•
-Un cilindro di alluminio
-•
-Una pinza per la depilatura
-•
-Un contenitore di telgopor
-•
-Papero di millimetro
-•
-Regola
-•
-Materiale isolante
+• Un riscaldatore • Una termocoppia • Un multimetro A B C 1.999 Ghiaccio fusibile Conduttori di rame Multimetro (come millivoltmetro) Leghe metalliche di vario tipo D E • Un cronometro • Tre campioni di riferimento di alcol, ghiaccio e acqua utilizzati per la calibrazione. • Due recipienti di vetro (vickers). • Un cilindro di alluminio • Una pinza depilatoria • Un recipiente di polistirolo espanso • Carta millimetrata • Righello • Materiale isolante
 
-4.- Procedura sperimentale
+4.- Procedimento sperimentale
 
-4.1.- Calibrazione della termocupla
+4.1.- Calibrazione della termocoppia
 
-Per calibrare la cupola termico si procede come segue:
+Per calibrare la termocoppia, procedere come segue:
 
-i. Connettere i terminali D e E della termocoppia al multimetro
-ii. Nel multimetro scegli la scala di 200 mV (DC)
-iii. Nel recipiente di telgopor mettete ghiaccio mollato (ghiaccio in fumo) per l'uso come
-temperatura di riferimento ($0\ ^\circ\text{C}$)
-iv. All'interno del riscaldatore metti un vicker contenente acqua
-v. Mettete l'avetta a sudore del termopompo A in acqua e i terminali di riferimento B e C in
-ghiaccio in fumo (contenitore di telgopor)
-vi. Collegare il riscaldatore a 220 V
-vii.Mede voltage corrispondente alla temperatura di ebollizione dell'acqua
-viii.Poni ora sul riscaldatore un vicker contenente alcol e misura il voltage corrispondente
-alla temperatura di ebollizione di questo.
-ix. Spegni il riscaldatore.
-x. Misura la tensione corrispondente alla temperatura del ghiaccio in fumo
-xi. Confezionare una tabella con i valori di voltage misurati (V) e i relativi valori di
-temperatura (T)
-xii.In un sistema di asse temperatura - tensione segna i punti corrispondenti ai valori di
-il seguente tabella
-xiii.Trascrivere una retta che si adatti meglio ai punti segnati.
+i. Collegare i terminali D ed E della termocoppia al multimetro ii. Sul multimetro selezionare la scala da 200 mV (CC) iii. Nel contenitore in polistirolo espanso mettere ghiaccio tritato (ghiaccio fondente) da utilizzare come temperatura di riferimento ($0\ ^\circ\text{C}$) iv. All'interno del riscaldatore mettere un becher contenente acqua v. Immergere la punta saldata A della termocoppia nell'acqua e i terminali di riferimento B e C nel ghiaccio fondente (contenitore in polistirolo espanso) vi. Collegare il riscaldatore a 220 V vii. Misurare la tensione corrispondente alla temperatura di ebollizione dell'acqua viii. Ora mettere nel riscaldatore un becher contenente alcol e misurare la tensione corrispondente alla temperatura di ebollizione di quest'ultimo. ix. Scollegare il riscaldatore. x. Misurare la tensione corrispondente alla temperatura del ghiaccio fondente xi. Compilare una tabella con i valori misurati di tensione (V) e i corrispondenti valori di temperatura (T) xii. Su un sistema di assi temperatura - tensione, segnare i punti corrispondenti ai valori della tabella precedente xiii. Tracciare una retta che si adatti nel migliore dei modi ai punti segnati.
 
-La linea tracciata è quella di calibrazione che permetterà di ottenere i valori di temperatura
-corrispondenti ai valori di tensione misurati.
-La termopulsa è ora calibrata.
+La retta tracciata è quella di calibrazione che consentirà di ottenere i valori di temperatura corrispondenti ai valori di tensione che verranno misurati. LA TERMOCOPPIA È ORA CALIBRATA.
 
-4.2.- Misura della temperatura di un corpo durante il suo raffreddamento
+4.2.- Misurazione della temperatura di un corpo durante il suo raffreddamento
 
-Precauzione: non mantenere il riscaldatore in funzione per più di 20 minuti.
+ATTENZIONE: non lasciare il riscaldatore collegato alla presa per più di 20 minuti.
 
-i) Determina la temperatura ambiente ($T_\text{amb}$) misurando la volta corrispondente
-(ii) Con il riscaldatore spento, inserire il cilindro in alluminio dentro e inserire la punta
-di coppia termico A nel foro contenente grassi silicatici (bianchi), che garantisce la
-il contatto termico.
-(iii) Collegare il riscaldatore alla linea 220V.
-iv) Riscaldare il cilindro fino a che la lettura del multimetro indichi 4,5 mV.
-v) Spegni il riscaldatore rapidamente.
-(vi) Con la pinza, togli immediatamente il cilindro dall'interno del riscaldatore e lo inserisci
-su un isolante ceramico come indicato in figura 2.
-(vii) Misura la tensione della cupola termico in funzione del tempo t.
-viii) Confezionare una tabella T vs t per il raffreddamento del corpo.
-ix) Graficare il logaritmo naturale di ($T - T_\text{amb}$) in funzione del tempo.
-x) Scrivi la funzione che rappresenta la dipendenza della temperatura con il tempo (Legge di
-raffreddamento).
-xi) Determina i valori delle costanti che intervenono nella legge trovata al punto
-precedente
-(xii) Esprimi in poche parole il significato fisico delle costanti calcolate al punto xi).
+i) Determinate la temperatura ambiente ($T_\text{amb}$) misurando la tensione corrispondente. ii) Con il riscaldatore spento, collocate il cilindro di alluminio all'interno di esso e introducete la punta della termocoppia A nel foro che contiene grasso siliconico (bianco), il quale garantisce il contatto termico. iii) Collegate il riscaldatore alla linea da 220 V. iv) Riscaldate il cilindro finché la lettura del multimetro non indichi 4,5 mV. v) Scollegate rapidamente il riscaldatore. vi) Con l'ausilio della pinza, rimuovete immediatamente il cilindro dall'interno del riscaldatore e collocatelo su un isolante ceramico come indicato nella Figura 2. vii) Misurate la tensione della termocoppia in funzione del tempo t. viii) Preparate una tabella T vs t per il raffreddamento del corpo. ix) Tracciate il grafico del logaritmo naturale di ($T - T_\text{amb}$) in funzione del tempo. x) Scrivete la funzione che rappresenta la dipendenza della temperatura dal tempo (legge del raffreddamento). xi) Determinate i valori delle costanti che intervengono nella legge trovata nel punto precedente. xii) Esprimete a parole povere il significato fisico delle costanti calcolate nel punto xi).
 
 **Topic:** [[Geometric Optics]], [[Thermodynamics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]], [[Graph Linearization (metodo)|Graph Linearization]]
@@ -934,4 +749,3 @@ i) Determine the ambient temperature ($T_\text{amb}$) by measuring the correspon
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Droplet (object)|Droplet]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1QFVyqRlhfg1xzmFD6uyBsMwHGVsX_uA0/view)
-

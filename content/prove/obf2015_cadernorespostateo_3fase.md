@@ -10,6 +10,8 @@ pdf: gare di altri paesi/Brasile/2006-2011/OBF2015_CadernoRespostaTeo_3fase.pdf
 cluster: Gravitazione e Astrofisica
 n_problemi: '1'
 tags:
+  - topic/astrophysics
+  - topic/gravitation
   - kg/prova
   - anno/2015
   - paese/Brasile

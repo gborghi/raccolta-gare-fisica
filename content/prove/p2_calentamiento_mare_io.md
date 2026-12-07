@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2024 · Prova 2 · Riscaldamento mareale di Io — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/rod,object/planet,object/satellite"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2024 · Prova 2 · Riscaldamento mareale di Io — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/rod,object/planet,object/satellite,topic/gravitation,topic/elasticity-e-materials,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -51,23 +51,50 @@ En el caso de Ío se tiene $L_0 \ll r_0$, por tanto en el resto del problema se 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**P2. Calore di marea di Io  Barra di tensione fissa (a)**
+**P2. Riscaldamento mareale di Io — Barra elastica fissa (a)**
 
-Il riscaldamento delle maree è un complesso meccanismo in cui le forze delle maree provocano il riscaldamento di corpi che orbitano intorno ad altri. La forza della marea è la differenza tra la forza gravitazionale sull'estremità del corpo più vicino e quella più lontana. Un corpo inizialmente sferico assume forma elipsoidale e lo stretching riscalderà il corpo a causa della friczione interna.
+Il riscaldamento mareale è un meccanismo complesso in cui le forze mareali provocano il riscaldamento di corpi che orbitano attorno ad altri. La forza mareale è la differenza tra la forza gravitazionale sull'estremità del corpo più vicina e quella sull'estremità più lontana. Un corpo inizialmente sferico assume una forma ellissoidale, e l'allungamento riscalda il corpo a causa dell'attrito interno.
 
-Il nostro primo modello per Io consiste in una barra retta di lunghezza $L_0$ allineata alle linee del campo gravitazionale di Giove, che produce una tensione nella barra che la allunga fino a una lunghezza $L$. L'estremità sinistra della barra, situata a $x=0$, è fissata a un pivote. Giove è a destra con centro a $x=r_0$. La barra ha massa $m$, densità uniforme $\rho$, sezione costante $S$, capacità calorifica specifica $C_e$ e coefficiente di dilatazione lineare $\alpha$. Giove ha massa $M$.
+Il nostro primo modello per Io consiste in una barra rettilinea di lunghezza $L_0$, allineata con le linee del campo gravitazionale di Giove, il quale produce una tensione nella barra che la allunga fino a una lunghezza $L$. L'estremità sinistra della barra, situata in $x=0$, è fissata a un perno. Giove si trova a destra, con centro in $x=r_0$. La barra ha massa $m$, densità uniforme $\rho$, sezione costante $S$, capacità termica specifica $C_e$ e coefficiente di dilatazione lineare $\alpha$. Giove ha massa $M$.
 
-Il comportamento della barra è totalmente elastico e soddisfa la legge generale di Hooke:
-$$\sigma = Y\varepsilon \quad (1)$$
-dove $\sigma = F/S$ è la tensione (forza per unità di area), $\varepsilon = \Delta l / l$ è l'allungamento unitario, e $Y$ è il modulo di Young.
+Il comportamento della barra è del tutto elastico e soddisfa la legge di Hooke generalizzata: $$\sigma = Y\varepsilon \quad (1)$$, dove $\sigma = F/S$ è la tensione (forza per unità di area), $\varepsilon = \Delta l / l$ è l'allungamento unitario e $Y$ è il modulo di Young.
 
-**(a)** Calcola il peso di un pezzo di barra compreso tra i punti $x_1$ e $x_2$. Calcola poi il peso totale della barra. Aiuto: considera la forza gravitazionale $dF_g$ esercitata da Giove su un elemento di massa differenziale $dm$ situato a distanza $x$ dalla fonte, e integra.
+**(a)** Calcoli il peso di un tratto di barra compreso tra i punti $x_1$ e $x_2$. Calcoli poi il peso totale della barra. Aiuto: consideri la forza gravitazionale $dF_g$ che Giove esercita su un elemento differenziale di massa $dm$ situato a distanza $x$ dall'origine, e integri.
 
-Nel caso di Io si ha $L_0 \ll r_0$, quindi nel resto del problema si suppone $g_0 \approx GM/r_0^2$, costante lungo la barra.
+Nel caso di Ío si ha $L_0 \ll r_0$; pertanto, nel resto del problema si assumerà $g_0 \approx GM/r_0^2$, costante lungo la barra.
 
 <!--fig:start-->
 ![[_attachments/P2_Calentamiento_mare_io/P2_Calentamiento_mare_io_p1_f1.png]]
-*Il deformazione ellipsoidale illustration*
+*Illustrazione della deformazione ellissoidale*
+<!--fig:end-->
+<!--fig:start-->
+![[_attachments/P2_Calentamiento_mare_io/P2_Calentamiento_mare_io_p1_f2.png]]
+*Deformazione mareale da sfera a ellissoide*
+<!--fig:end-->
+
+**Topic:** [[Gravitation]], [[Elasticity & Materials]], [[Newtonian Mechanics]]
+**Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Hooke's Law (metodo)|Hooke's Law]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Rod (object)|Rod]], [[Planet (object)|Planet]], [[Satellite (object)|Satellite]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1yYuxPlIM506cNzliKw2hMTbjvTSv31v4/view)
+
+<div class="qlang-split" data-lang="en"></div>
+
+**P2. Io's Tidal Heating — Fixed Elastic Bar (a)**
+
+Tidal heating is a complex mechanism in which tidal forces cause bodies orbiting other bodies to heat up. Tidal force is the difference between the gravitational force acting on the nearest end of the body and that acting on the farthest end. A body that is initially spherical takes on an ellipsoidal shape, and the stretching heats the body due to internal friction.
+
+Our first model for Io consists of a straight bar of length $L_0$ aligned with the lines of Jupiter's gravitational field; this field produces a tension in the bar that stretches it to a length of $L$. The left end of the bar, located at $x=0$, is fixed to a pivot. Jupiter is to the right, with its center at $x=r_0$. The bar has mass $m$, uniform density $\rho$, constant cross-section $S$, specific heat capacity $C_e$, and linear thermal expansion coefficient $\alpha$. Jupiter has mass $M$.
+
+The behavior of the bar is fully elastic and obeys the generalized Hooke's law: $$\sigma = Y\varepsilon \quad (1)$$, where $\sigma = F/S$ is the stress (force per unit area), $\varepsilon = \Delta l / l$ is the unit elongation, and $Y$ is Young's modulus.
+
+**(a)** Calculate the weight of a piece of the bar bounded by points $x_1$ and $x_2$. Then calculate the total weight of the bar. Hint: consider the gravitational force $dF_g$ exerted by Jupiter on a differential mass element $dm$ located at a distance $x$ from the origin, and integrate.
+
+In the case of Io, $L_0 \ll r_0$ holds; therefore, throughout the rest of the problem, $g_0 \approx GM/r_0^2$ will be assumed, constant along the bar.
+
+<!--fig:start-->
+![[_attachments/P2_Calentamiento_mare_io/P2_Calentamiento_mare_io_p1_f1.png]]
+*Io ellipsoidal deformation illustration*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/P2_Calentamiento_mare_io/P2_Calentamiento_mare_io_p1_f2.png]]
@@ -80,40 +107,9 @@ Nel caso di Io si ha $L_0 \ll r_0$, quindi nel resto del problema si suppone $g_
 **Objects:** [[Rod (object)|Rod]], [[Planet (object)|Planet]], [[Satellite (object)|Satellite]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1yYuxPlIM506cNzliKw2hMTbjvTSv31v4/view)
 
-<div class="qlang-split" data-lang="en"></div>
-
-**P2. The following conditions shall apply:**
-
-Tide heating is a complex mechanism in which tidal forces cause bodies to heat up orbiting around others. The tidal force is the difference between the gravitational force on the nearest and farthest end of the body. An initially spherical body takes on an ellipsoidal shape and the stretching warms the body due to internal friction.
-
-Our first model for Io consists of a straight bar of length $L_0$ aligned with Jupiter's gravitational field lines, which produces a voltage on the bar that stretches it to a length $L$. The left end of the bar, located at $x=0$, is fixed to a pivot. Jupiter is located to the right with center at $x=r_0$. The bar has mass $m$, uniform density $\rho$, constant section $S$, specific heat capacity $C_e$ and linear dilation coefficient $\alpha$. Jupiter has mass $M$.
-
-The bar's behavior is fully elastic and complies with the generalized Hooke's law:
-$$\sigma = Y\varepsilon \quad (1)$$
-where $\sigma = F/S$ is the voltage (force per unit area), $\varepsilon = \Delta l / l$ is the unit length, and $Y$ is the Young module.
-
-**(a)** Calculate the weight of a bar piece between $x_1$ and $x_2$. Then calculate the total weight of the bar. Assistance: consider the gravitational force $dF_g$ exercised by Jupiter on a mass differential element $dm$ located at a distance $x$ from the source, and integrate.
-
-In the case of Io, $L_0 \ll r_0$ is given, so in the rest of the problem, $g_0 \approx GM/r_0^2$ is given, constant along the bar.
-
-<!--fig:start-->
-![[_attachments/P2_Calentamiento_mare_io/P2_Calentamiento_mare_io_p1_f1.png]]
-The ellipsoidal deformation illustration is *
-<!--fig:end-->
-<!--fig:start-->
-![[_attachments/P2_Calentamiento_mare_io/P2_Calentamiento_mare_io_p1_f2.png]]
-The following is a list of the types of water-soluble gases used in the production of water:
-<!--fig:end-->
-
-**Topic:** [[Gravitation]], [[Elasticity & Materials]], [[Newtonian Mechanics]]
-**Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Hooke's Law (metodo)|Hooke's Law]]
-**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rod (object)|Rod]], [[Planet (object)|Planet]], [[Satellite (object)|Satellite]]
-**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1yYuxPlIM506cNzliKw2hMTbjvTSv31v4/view)
 
 
-
-<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2024 · Prova 2 · Riscaldamento mareale di Io — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/rod,object/planet"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2024 · Prova 2 · Riscaldamento mareale di Io — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/rod,object/planet,topic/elasticity-e-materials,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -152,6 +148,7 @@ Aiuto: ottenere con l'equazione (1) l'allungamento unitario $\varepsilon(x)$ e s
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rod (object)|Rod]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1yYuxPlIM506cNzliKw2hMTbjvTSv31v4/view)
+**Risposta:** **ΔL=GMρL₀²/(2Y r₀²)** \* · *risposta dubbia: presa dal PDF delle soluzioni, da confermare*
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -163,10 +160,15 @@ Hint: obtain from equation (1) the unit elongation $\varepsilon(x)$ and note tha
 ![[_attachments/P2_Calentamiento_mare_io/P2_Calentamiento_mare_io_p1_f3.png]]
 *Elastic bar fixed at pivot, Jupiter at right*
 <!--fig:end-->
+**Topic:** [[Elasticity & Materials]], [[Gravitation]]
+**Metodi:** [[Hooke's Law (metodo)|Hooke's Law]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Rod (object)|Rod]], [[Planet (object)|Planet]]
+**Answer:** **ΔL=GMρL₀²/(2Y r₀²)** \* · *doubtful answer: taken from the solutions PDF, to be confirmed*
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2024 · Prova 2 · Riscaldamento mareale di Io — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/rod"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2024 · Prova 2 · Riscaldamento mareale di Io — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/rod,topic/thermodynamics,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -195,6 +197,7 @@ Aiuto: la dilatazione lineare per un aumento di temperatura $\Delta T$ viene dat
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1yYuxPlIM506cNzliKw2hMTbjvTSv31v4/view)
+**Risposta:** **Q=GMmρC_eL₀/(2Yα r₀²)** \* · *risposta dubbia: presa dal PDF delle soluzioni, da confermare*
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -207,10 +210,11 @@ Help: the linear dilation for a temperature increase $\Delta T$ is given by the 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1yYuxPlIM506cNzliKw2hMTbjvTSv31v4/view)
+**Answer:** **Q=GMmρC_eL₀/(2Yα r₀²)** \* · *doubtful answer: taken from the solutions PDF, to be confirmed*
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Spagna 2024 · Prova 2 · Riscaldamento mareale di Io — Quesito 4" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/rod,object/planet,object/satellite"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Spagna 2024 · Prova 2 · Riscaldamento mareale di Io — Quesito 4" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/rod,object/planet,object/satellite,topic/gravitation,topic/newtonian-mechanics,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -265,10 +269,14 @@ Now orbital motion is considered, without the pivot. The rod has its center at $
 ![[_attachments/P2_Calentamiento_mare_io/P2_Calentamiento_mare_io_p2_f4.png]]
 *Bar in orbital motion around Jupiter*
 <!--fig:end-->
+**Topic:** [[Gravitation]], [[Newtonian Mechanics]], [[Rotational Dynamics]]
+**Metodi:** [[Kepler's Laws (metodo)|Kepler's Laws]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Rod (object)|Rod]], [[Planet (object)|Planet]], [[Satellite (object)|Satellite]]
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Spagna 2024 · Prova 2 · Riscaldamento mareale di Io — Quesito 5" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/rod"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Spagna 2024 · Prova 2 · Riscaldamento mareale di Io — Quesito 5" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/rod,topic/gravitation,topic/elasticity-e-materials,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -303,6 +311,7 @@ Now orbital motion is considered, without the pivot. The rod has its center at $
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1yYuxPlIM506cNzliKw2hMTbjvTSv31v4/view)
+**Risposta:** **ΔL=GMρL₀³/(12Y r₀³)** \* · *risposta dubbia: presa dal PDF delle soluzioni, da confermare*
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -318,10 +327,11 @@ The following table shows the results of the calculations:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1yYuxPlIM506cNzliKw2hMTbjvTSv31v4/view)
+**Answer:** **ΔL=GMρL₀³/(12Y r₀³)** \* · *doubtful answer: taken from the solutions PDF, to be confirmed*
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Spagna 2024 · Prova 2 · Riscaldamento mareale di Io — Quesito 6" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/rod,object/planet,object/satellite"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Spagna 2024 · Prova 2 · Riscaldamento mareale di Io — Quesito 6" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/rod,object/planet,object/satellite,topic/gravitation,topic/elasticity-e-materials,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -352,6 +362,7 @@ Se Io è supposto da una barra di lunghezza $L_0$ pari al suo diametro, calcola 
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rod (object)|Rod]], [[Planet (object)|Planet]], [[Satellite (object)|Satellite]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1yYuxPlIM506cNzliKw2hMTbjvTSv31v4/view)
+**Risposta:** **58,5 m**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -365,10 +376,11 @@ Se Io è supposto da una barra di lunghezza $L_0$ pari al suo diametro, calcola 
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rod (object)|Rod]], [[Planet (object)|Planet]], [[Satellite (object)|Satellite]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1yYuxPlIM506cNzliKw2hMTbjvTSv31v4/view)
+**Answer:** **58,5 m**
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Spagna 2024 · Prova 2 · Riscaldamento mareale di Io — Quesito 7" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/spring"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="Spagna 2024 · Prova 2 · Riscaldamento mareale di Io — Quesito 7" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/spring,topic/elasticity-e-materials,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -397,14 +409,13 @@ $$\sigma = Y\varepsilon + \eta\,\frac{d\varepsilon}{dt} \quad (2)$$
 
 **Barra viscoelastica in orbita (g)**
 
-I corpi viscoelasti presentano un comportamento mix di partialmente elastico e viscoso. Per Io viene utilizzato il modello di Kelvin, formato da una resorte elastica che agisce in parallelo con un ammortizzatore. La tensione di uscita è $\sigma_Y = Y\varepsilon_Y$. La tensione sul cuscinetto è $\sigma_\eta = \eta\, d\varepsilon_\eta/dt$.
+I corpi viscoelastici presentano un comportamento misto, parzialmente elastico e viscoso. Per Io si utilizza il modello di Kelvin, costituito da una molla elastica disposta in parallelo con un ammortizzatore. La tensione nella molla è $\sigma_Y = Y\varepsilon_Y$. La tensione nell'ammortizzatore è $\sigma_\eta = \eta\, d\varepsilon_\eta/dt$.
 
-**(g)** Dimostra che la tensione nel corpo viscoelastico segue l'equazione costitutiva:
-$$\sigma = Y\varepsilon + \eta\,\frac{d\varepsilon}{dt} \quad (2)$$
+**(g)** Dimostri che la tensione nel corpo viscoelastico segue l'equazione costitutiva: $$\sigma = Y\varepsilon + \eta\,\frac{d\varepsilon}{dt} \quad (2)$$
 
 <!--fig:start-->
 ![[_attachments/P2_Calentamiento_mare_io/P2_Calentamiento_mare_io_p2_f6.png]]
-*Ammortizzatore a molla del modello viscoelastico di Kelvin*
+*Molla-smorzatore del modello viscoelastico di Kelvin*
 <!--fig:end-->
 
 **Topic:** [[Elasticity & Materials]], [[Thermodynamics]]
@@ -415,16 +426,15 @@ $$\sigma = Y\varepsilon + \eta\,\frac{d\varepsilon}{dt} \quad (2)$$
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following is a list of the types of air conditioning systems used:
+Viscoelastic bar in orbit (g)
 
-Viscoelastic bodies exhibit a mixed partially elastic and viscous behaviour. The Kelvin model is used for Io, formed by an elastic spring acting in parallel with a shock absorber. The spring voltage is $\sigma_Y = Y\varepsilon_Y$. The voltage in the damper is $\sigma_\eta = \eta\, d\varepsilon_\eta/dt$.
+Viscoelastic bodies exhibit mixed behavior that is partly elastic and partly viscous. For Io, the Kelvin model is used; this model consists of an elastic spring acting in parallel with a damper. The stress in the spring is $\sigma_Y = Y\varepsilon_Y$. The stress in the damper is $\sigma_\eta = \eta\, d\varepsilon_\eta/dt$.
 
-**(g)** Demonstrate that the tension in the viscoelastic body follows the constitutive equation:
-$$\sigma = Y\varepsilon + \eta\,\frac{d\varepsilon}{dt} \quad (2)$$
+**(g)** Prove that the stress in the viscoelastic body obeys the constitutive equation: $$\sigma = Y\varepsilon + \eta\,\frac{d\varepsilon}{dt} \quad (2)$$
 
 <!--fig:start-->
 ![[_attachments/P2_Calentamiento_mare_io/P2_Calentamiento_mare_io_p2_f6.png]]
-The following table shows the results of the tests:
+*Kelvin viscoelastic model spring dashpot*
 <!--fig:end-->
 
 **Topic:** [[Elasticity & Materials]], [[Thermodynamics]]
@@ -435,7 +445,7 @@ The following table shows the results of the tests:
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="Spagna 2024 · Prova 2 · Riscaldamento mareale di Io — Quesito 8" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/rod,object/satellite"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="Spagna 2024 · Prova 2 · Riscaldamento mareale di Io — Quesito 8" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/rod,object/satellite,topic/thermodynamics,topic/elasticity-e-materials,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -478,7 +488,7 @@ Calculate the work along an orbit and the power dissipated.
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="Spagna 2024 · Prova 2 · Riscaldamento mareale di Io — Quesito 9" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/satellite,object/planet"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="Spagna 2024 · Prova 2 · Riscaldamento mareale di Io — Quesito 9" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/satellite,object/planet,topic/thermodynamics,topic/elasticity-e-materials,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -511,6 +521,7 @@ Datos: Masa de Júpiter: $M = 1{,}9 \times 10^{27}$ kg, $G = 6{,}67 \times 10^{-
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Satellite (object)|Satellite]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1yYuxPlIM506cNzliKw2hMTbjvTSv31v4/view)
+**Risposta:** **1,6·10^{13} W**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -525,3 +536,4 @@ Datos: Masa de Júpiter: $M = 1{,}9 \times 10^{27}$ kg, $G = 6{,}67 \times 10^{-
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Satellite (object)|Satellite]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1yYuxPlIM506cNzliKw2hMTbjvTSv31v4/view)
+**Answer:** **1,6·10^{13} W**

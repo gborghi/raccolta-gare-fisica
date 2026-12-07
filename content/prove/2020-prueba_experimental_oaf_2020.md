@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2020 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,object/pipe-tube,object/piston,object/gas"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2020 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,object/pipe-tube,object/piston,object/gas,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -97,91 +97,91 @@ En la siguiente tabla se recogen los valores de longitud libre del tubo, $L_n$, 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]]
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Piston (object)|Piston]], [[Gas (object)|Gas]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Piston (object)|Piston]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/13-lINr5CTTpE3ykkP816hVvIeN4frUL3/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema sperimentale. Valve stazionarie in un tubo
+**Problema sperimentale. Onde stazionarie in un tubo**
 
 **Modello teorico.**
 
-Un'onda sonora in un ambiente gassoso è una perturbazione longitudinale della pressione locale del medio, in questo caso aria, che si trasmette a una velocità $v$, che dipende, tra le altre cose, dalla temperatura a cui si trova l'aria. Se il gas è confinato in un tubo, quando tale perturbazione raggiunge un'estremità del tubo, sorge a tale estremità un'onda riflessa che si diffonde nella direzione opposta. Il movimento risultante da una sottile pietra di gas è determinato dal principio di sovrapposizione, che stabilisce che il movimento reale della pietra di gas in qualsiasi istante si ottiene sommando il movimento che la pietra avrebbe sperimentato se solo la prima onda fosse stata presente, e il spostamento dovuto solo alla seconda onda. In termini matematici, il principio di sovrapposizione stabilisce che la funzione che descrive l'onda risultante si ottiene sommando le funzioni corrispondenti a due onde primitive, dando luogo per determinate frequenze al fenomeno delle onde stazionarie.
+Un'onda sonora in un mezzo gassoso è una perturbazione longitudinale della pressione locale del mezzo, in questo caso l'aria, che si propaga con una velocità $v$, la quale dipende, tra le altre cose, dalla temperatura a cui si trova l'aria. Se il gas è confinato in un tubo, quando tale perturbazione raggiunge un'estremità del tubo, in quell'estremità si genera un'onda riflessa che si propaga in direzione opposta. Il moto risultante di uno strato sottile del gas è determinato dal principio di sovrapposizione, il quale stabilisce che lo spostamento reale dello strato di gas in qualsiasi istante si ottiene sommando lo spostamento che lo strato avrebbe subito se fosse stata presente solo la prima onda e lo spostamento dovuto esclusivamente alla seconda onda. In termini matematici, il principio di sovrapposizione stabilisce che la funzione che descrive l'onda risultante si ottiene sommando le funzioni corrispondenti a due onde primitive, dando luogo, per determinate frequenze, al fenomeno delle onde stazionarie.
 
-Se l'onda sonora di frequenza $f$ e lunghezza d'onda $\lambda$ viene trasmessa da un tubo che ha un'estremità chiusa (dove prendiamo $x = 0$) e un'estremità aperta (dove prendiamo $x = L$), il spostamento delle strati di gas all'interno del tubo, attorno alla sua posizione di equilibrio, verrà descritto dall'espressione
+Se l'onda sonora di frequenza $f$ e lunghezza d'onda $\lambda$ si propaga attraverso un tubo che ha un'estremità chiusa (dove prendiamo $x = 0$) e un'estremità aperta (dove prendiamo $x = L$), lo spostamento degli strati di gas all'interno del tubo, attorno alla loro posizione di equilibrio, sarà descritto dall'espressione
 
 $$\Psi(x,t) = \Psi_o \sin\!\left(\frac{2\pi}{\lambda}x\right)\cos(2\pi f\, t) \quad (1)$$
 
-In espressione (1) si può osservare che in determinate posizioni del tubo (denominate **nodos**) l'aria è a riposo, mentre in altre posizioni (denominate **ventri** o **antinodi**) l'aria vibra con massima amplitudine.
+Nell'espressione (1) si può osservare che, in determinate posizioni del tubo (denominate **nodi**), l'aria è in quiete, mentre in altre posizioni (denominate **ventri** o **antinodi**) l'aria vibra con ampiezza massima.
 
-In questo caso, la condizione per produrre onde stazionarie (vedi Figura 1). 1) è che l'estremità chiusa coincide con un nodo di vibrazione del sottile strato di aria e l'estremità aperta con un ventre di vibrazione, che si ottiene quando la distanza $L_n$ tra l'estremità chiusa e l'estremità aperta è un numero impar di volte $\lambda/4$, cioè
+In questo caso, la condizione per produrre onde stazionarie (vedi Fig. 1) è che l'estremità chiusa coincida con un nodo di vibrazione dello strato sottile d'aria e l'estremità aperta con un ventre di vibrazione; ciò si ottiene quando la distanza $L_n$ tra l'estremità chiusa e l'estremità aperta è un numero dispari di volte $\lambda/4$, cioè
 
 $$L_n = (2n-1)\frac{\lambda}{4} \quad (2)$$
 
-dove $n$ (denominato ordine o modalità di onda) è un intero qualsiasi, $n = 1, 2, 3,\ldots$ e corrisponde al numero di nodi. Usando il rapporto $f\cdot\lambda = v$ possiamo esprimere l'equazione precedente in funzione della frequenza $f$ e della velocità $v$ dell'onda,
+dove $n$ (denominato ordine o modo dell'onda) è un numero intero qualsiasi, $n = 1, 2, 3,\ldots$ e coincide con il numero di nodi. Utilizzando la relazione $f\cdot\lambda = v$ possiamo esprimere l'equazione precedente in funzione della frequenza $f$ e della velocità $v$ dell'onda,
 
 $$f_n = (2n-1)\frac{v}{4L_n} \quad (3)$$
 
-Gli obiettivi di questa pratica sono determinare la lunghezza d'onda e la velocità dell'onda sonora che si diffonde all'interno del tubo.
+Gli obiettivi di questa prova sono la determinazione della lunghezza d'onda e della velocità dell'onda sonora che si propaga all'interno del tubo.
 
 ---
 
 **Montaggio sperimentale.**
 
-In laboratorio si può riprodurre un semplice sistema per produrre onde stazionarie in tubi con il montaggio mostrato nella figura 2. Si prende un tubo di vetro e si colloca ad una delle sue estremità un altoparlante collegato a un generatore di segnale sinusoidale. Per chiudere un'estremità del tubo si utilizza un pistone che permette, inserendolo mediante una canna adatta al tubo, di variare la posizione dell'estremità chiusa. In questo modo, per una frequenza fissa, si possono determinare le diverse lunghezze $L_n$ del tubo per cui si produce un'onda stazionaria.
+In laboratorio si può riprodurre un semplice sistema per generare onde stazionarie nei tubi, con il montaggio mostrato nella figura 2. Si prende un tubo di vetro e all'una delle sue estremità si colloca un altoparlante collegato a un generatore di segnale sinusoidale. Per chiudere un'estremità del tubo si utilizza un pistone che, inserendolo mediante una asta fissata allo stesso, consente di variare la posizione dell'estremità chiusa. In questo modo si possono determinare, per una frequenza fissa, le diverse lunghezze $L_n$ del tubo per cui si produce l'onda stazionaria.
 
-Per localizzare i nodi e i ventre dell'onda stazionaria viene inserito attraverso il tubo con un altro bastone un piccolo microfono collegato ad un osciloscopio. Per permettere il passaggio del microfono il pistone dispone al suo centro di un piccolo buco.
+Per individuare i nodi e i ventri dell'onda stazionaria, si introduce nel tubo, mediante un altro'asta, un piccolo microfono collegato a un oscilloscopio. Per consentire il passaggio del microfono, il pistone presenta al centro un piccolo foro.
 
-Poiché il microfono è un trasduttore di pressione, quello che vediamo sullo schermo dell'oscilloscopio è la variazione della pressione nel tubo. In luoghi dove l'aria è a riposo la variazione di pressione è massima, mentre dove vibra con massima amplitudine, la variazione di pressione è zero, quindi si può esprimere l'onda di pressione come
+Poiché il microfono è un trasduttore di pressione, ciò che osserviamo sullo schermo dell'oscilloscopio è la variazione di pressione nel tubo. Nei punti in cui l'aria è in quiete, la variazione di pressione è massima, mentre nei punti in cui l'aria vibra con ampiezza massima, la variazione di pressione è nulla; pertanto, l'onda di pressione può essere espressa come
 
 $$P(x,t) = P_o \cos\!\left(\frac{2\pi}{\lambda}x\right)\cos(2\pi f\, t) \quad (4)$$
 
-Ciò permette di ottenere variazioni di pressione massima nei nodi di vibrazione e variazioni di pressione zero nei vasi.
+Ciò fa sì che nei nodi di vibrazione si ottenga la variazione di pressione massima e nei ventri la variazione di pressione sia nulla.
 
-Si applica al altoparlante una tensione sinusoidale di frequenza
+Se al diffusore viene applicata una tensione sinusoidale di frequenza
 
 $$f = 2800{,}0 \pm 0{,}5\,\text{Hz} \quad (5)$$
 
-In questo modo, il microfono è stato inserito lentamente nella superficie del pistone (Fig. 3) per ottenere le diverse modalità, che si verificano quando l'oscilloscopio è più grande, che corrisponde a un nodo nel muro del pistone. Senza spostare il pistone si passa attraverso il tubo con il microfono e si conta il numero di nodi, che corrisponde all'ordine $n$ (modo $n$) dell'onda stazionaria.
+Introduciamo lentamente il pistone con il microfono a filo con la sua superficie (Fig. 3) per ottenere i diversi modi, che si manifestano quando la lettura sull'oscilloscopio è massima, il che corrisponde a un nodo sulla parete del pistone. Senza spostare il pistone, si percorre il tubo con il microfono e si conta il numero di nodi, che corrisponde all'ordine $n$ (modo $n$) dell'onda stazionaria.
 
 ---
 
 **Domande.**
 
-La tabella seguente rileva i valori di lunghezza libera del tubo, $L_n$, misurati per una serie di modalità correlatrici, $n$:
+Nella tabella seguente sono riportati i valori della lunghezza libera del tubo, $L_n$, misurati per una serie di modi correlativi, $n$:
 
 | $n$ | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 |---|---|---|---|---|---|---|---|---|---|---|
 | $L_n$ (mm) | 31 | 91 | 157 | 218 | 271 | 341 | 411 | 468 | 526 | 579 |
 
-**(a)** Rappresenta graficamente i punti $(x,y) = (2n-1,\, L_n)$ su carta millimetrica.
+**(a)** Rappresenta graficamente sul foglio millimetrato i punti $(x,y) = (2n-1,\, L_n)$.
 
 **(b)** Determina la pendenza, $p$, della retta che meglio si adatta a questi punti.
 
-**(c)** Dalla pendenza $p$ e dalle espressioni (2) e (3) si deduce il valore della velocità del suono, $v$, e della lunghezza d'onda $\lambda$.
+**(c)** A partire dalla pendenza $p$ e dalle espressioni (2) e (3), ricava il valore della velocità del suono, $v$, e della lunghezza d'onda $\lambda$.
 
-**(d)** Fa' una ragionevole stima dell'incertezza $\Delta p$ della pendenza ottenuta in (b).
+**(d)** Fornisci una stima motivata dell'incertezza $\Delta p$ della pendenza ottenuta nella sezione b).
 
-**(e)** Considerando quanto precede e l'incertezza di $f$, si deve calcolare l'incertezza $\Delta v$ della velocità del suono ottenuta in c).
+**(e)** Tenendo conto di quanto sopra e dell'incertezza di $f$, stima l'incertezza $\Delta v$ della velocità del suono che hai ottenuto in c).
 
 <!--fig:start-->
 ![[_attachments/2020 prueba_experimental_oaf_2020/2020 prueba_experimental_oaf_2020_p1_f1.png]]
-*Standing wave modes in closed-open tube*
+*Modi di onda stazionaria nel tubo chiuso-aperto*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2020 prueba_experimental_oaf_2020/2020 prueba_experimental_oaf_2020_p2_f2.png]]
-*Settatura sperimentale: speaker, tube, pistone, microfono*
+*Configurazione sperimentale: altoparlante, tubo, pistone, microfono*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2020 prueba_experimental_oaf_2020/2020 prueba_experimental_oaf_2020_p2_f3.png]]
-*Piston with central hole for microphone*
+*Pistone con foro centrale per microfono*
 <!--fig:end-->
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]]
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Piston (object)|Piston]], [[Gas (object)|Gas]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Piston (object)|Piston]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/13-lINr5CTTpE3ykkP816hVvIeN4frUL3/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -190,67 +190,67 @@ La tabella seguente rileva i valori di lunghezza libera del tubo, $L_n$, misurat
 
 **Theoretical model.**
 
-A sound wave in a gaseous medium is a longitudinal disturbance of the local pressure of the medium, in this case air, which is transmitted at a speed $v$, which depends, inter alia, on the temperature at which the air is located. If the gas is confined in a tube, when such a disturbance reaches one end of the tube, a reflected wave originates at that end and spreads in the opposite direction. The resulting motion of a thin layer of gas is determined by the overlap principle, which states that the actual displacement of the gas layer at any moment is obtained by adding the displacement that the layer would have experienced if only the first wave had been present, and the displacement due only to the second wave. In mathematical terms, the principle of superposition states that the function describing the resulting wave is obtained by adding the functions corresponding to two primitive waves, giving rise to certain frequencies to the phenomenon of stationary waves.
+A sound wave in a gaseous medium is a longitudinal disturbance of the local pressure of the medium—in this case, air—which propagates at a speed of $v$; this speed depends, among other things, on the temperature at which the air is found. If the gas is confined within a tube, when this disturbance reaches an end of the tube, a reflected wave is generated at that end and propagates in the opposite direction. The resulting motion of a thin layer of the gas is determined by the principle of superposition, which states that the actual displacement of the gas layer at any instant is obtained by adding the displacement that the layer would have undergone if only the first wave had been present and the displacement due solely to the second wave. Mathematically, the principle of superposition states that the function describing the resulting wave is obtained by adding the functions corresponding to two primary waves, giving rise, for certain frequencies, to the phenomenon of standing waves.
 
-If the frequency sound wave $f$ and wavelength $\lambda$ is transmitted through a tube that has a closed end (where we take $x = 0$) and an open end (where we take $x = L$), the displacement of the gas layers inside the tube, around its equilibrium position, will be described by the expression
+If the sound wave with frequency $f$ and wavelength $\lambda$ is transmitted through a tube that has one closed end (where we take $x = 0$) and one open end (where we take $x = L$), the displacement of the gas layers inside the tube, about their equilibrium position, will be described by the expression
 
 $$\Psi(x,t) = \Psi_o \sin\!\left(\frac{2\pi}{\lambda}x\right)\cos(2\pi f\, t) \quad (1)$$
 
-In expression (1) it can be observed that at certain positions of the tube (called **nodes**) air is at rest, while at other positions (called **belly** or **anthinoids**) air vibrates at maximum amplitude.
+In expression (1), it can be observed that at certain positions of the tube (called **nodes**), the air is at rest, whereas at other positions (called **antinodes** or **ventres**), the air vibrates with maximum amplitude.
 
-In this case, the condition for producing stationary waves (see Fig. 1) is that the closed end matches a vibration node of the thin layer of air and the open end with a vibration belly, which is achieved when the distance $L_n$ between the closed end and the open end is an odd number of times $\lambda/4$, that is
+In this case, the condition for producing standing waves (see Fig. 1) is that the closed end coincides with a vibration node of the thin air layer and the open end with a vibration antinode; this is achieved when the distance $L_n$ between the closed end and the open end is an odd number of times $\lambda/4$, that is
 
 $$L_n = (2n-1)\frac{\lambda}{4} \quad (2)$$
 
-where $n$ (called wave order or mode) is any integer, $n = 1, 2, 3,\ldots$ and corresponds to the number of nodes. Using the $f\cdot\lambda = v$ ratio we can express the above equation as a function of the frequency $f$ and the speed $v$ of the wave,
+where $n$ (called the order or mode of the wave) is any integer, $n = 1, 2, 3,\ldots$ and it coincides with the number of nodes. Using the relation $f\cdot\lambda = v$, we can express the above equation in terms of the frequency $f$ and the speed $v$ of the wave,
 
 $$f_n = (2n-1)\frac{v}{4L_n} \quad (3)$$
 
-The objectives of this practice are to determine the wavelength and speed of the sound wave propagating through the inside of the tube.
+The objectives of this experiment are to determine the wavelength and the speed of the sound wave propagating inside the tube.
 
 ---
 
-**Experimental setup.**
+**Experimental assembly.**
 
-In the laboratory a simple system for producing stationary waves in tubes with the assembly shown in Figure 2 can be reproduced. A glass tube is taken and a speaker connected to a sinusoidal signal generator is placed at one end. A piston is used to close one end of the tube, which allows the position of the closed end to be varied by inserting it with a rod attached to it. The different lengths $L_n$ of the tube for which a stationary wave is produced can thus be determined at a fixed frequency.
+In the laboratory, a simple system for producing standing waves in tubes can be set up using the arrangement shown in Figure 2. A glass tube is taken, and at one of its ends a loudspeaker connected to a sinusoidal signal generator is placed. To close one end of the tube, a piston is used; by inserting the piston via a rod attached to it, the position of the closed end can be varied. In this way, for a fixed frequency, the different lengths $L_n$ of the tube at which standing waves are produced can be determined.
 
-To locate the nodes and belly of the stationary wave, a small microphone connected to an oscilloscope is inserted through the tube using another rod. To allow the microphone to pass, the piston has a small hole in its center.
+To locate the nodes and antinodes of the standing wave, a small microphone connected to an oscilloscope is inserted through the tube using another rod. To allow the microphone to pass through, the piston has a small hole in its center.
 
-Since the microphone is a pressure transducer, what we see on the oscilloscope screen is the pressure variation in the tube. In places where air is at rest the pressure variation is maximum, whereas where it vibrates at maximum amplitude, the pressure variation is zero, so the pressure wave can be expressed as
+Since the microphone is a pressure transducer, what we observe on the oscilloscope screen is the pressure variation in the tube. At the locations where the air is at rest, the pressure variation is maximal, whereas where the air vibrates with maximum amplitude, the pressure variation is zero; therefore, the pressure wave can be expressed as
 
 $$P(x,t) = P_o \cos\!\left(\frac{2\pi}{\lambda}x\right)\cos(2\pi f\, t) \quad (4)$$
 
-This results in a maximum pressure variation at the vibration nodes and a zero pressure variation in the wombs.
+This results in maximum pressure variation at the vibration nodes and zero pressure variation at the antinodes.
 
-A frequency sinusoidal voltage is applied to the speaker
+A sinusoidal voltage of frequency is applied to the speaker.
 
 $$f = 2800{,}0 \pm 0{,}5\,\text{Hz} \quad (5)$$
 
-We're slowly introducing the piston with the microphone tangled to its surface (Fig. 3) to obtain the different modes, which occur when the oscilloscope reading is maximum, which corresponds to a node in the piston wall. Sin mover el pistón se recorre con el micrófono el tubo y se cuenta el número de nodos, que se corresponde con el orden $n$ (modo $n$) de la onda estacionaria.
+Let us slowly introduce the piston with the microphone flush with its surface (Fig. 3) in order to obtain the different modes; these occur when the oscilloscope reading is at its maximum, which corresponds to a node on the piston wall. Without moving the piston, the microphone is moved along the tube, and the number of nodes is counted; this number corresponds to the order $n$ (mode $n$) of the standing wave.
 
 ---
 
-**Questions.**
+Questions.
 
-The following table summarizes the tube free length values, $L_n$, measured for a series of correlative modes, $n$:
+The following table lists the values of the tube's free length, $L_n$, measured for a series of correlative modes, $n$:
 
 | $n$ | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 |---|---|---|---|---|---|---|---|---|---|---|
 | $L_n$ (mm) | 31 | 91 | 157 | 218 | 271 | 341 | 411 | 468 | 526 | 579 |
 
-**(a)** Graphically represents the $(x,y) = (2n-1,\, L_n)$ points on the millimeter paper.
+**(a)** Graphically represent the points $(x,y) = (2n-1,\, L_n)$ on the graph paper.
 
-**(b)** Determine the slope, $p$, of the straight line that best fits these points.
+**(b)** Determine the slope, $p$, of the line that best fits these points.
 
-**(c)** From the slope $p$ and the expressions (2) and (3) deduces the value of the sound speed, $v$, and the wavelength $\lambda$.
+**(c)** Using the slope $p$ and expressions (2) and (3), deduce the value of the speed of sound, $v$, and the wavelength, $\lambda$.
 
-**(d)** Make a reasoned estimate of the slope uncertainty $\Delta p$ obtained in paragraph (b).
+**(d)** Provide a reasoned estimate of the uncertainty $\Delta p$ of the slope obtained in part (b).
 
-**(e)** Considering the above and the uncertainty of $f$, estimate the uncertainty $\Delta v$ of the sound speed you have obtained in c).
+**(e)** Taking the above into account and considering the uncertainty of $f$, estimate the uncertainty $\Delta v$ of the speed of sound that you obtained in c).
 
 <!--fig:start-->
 ![[_attachments/2020 prueba_experimental_oaf_2020/2020 prueba_experimental_oaf_2020_p1_f1.png]]
-*Standing wave modes in closed-open tube*
+*Standing wave modes in a closed-open tube*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2020 prueba_experimental_oaf_2020/2020 prueba_experimental_oaf_2020_p2_f2.png]]
@@ -264,5 +264,5 @@ The following table summarizes the tube free length values, $L_n$, measured for 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]]
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Piston (object)|Piston]], [[Gas (object)|Gas]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Piston (object)|Piston]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/13-lINr5CTTpE3ykkP816hVvIeN4frUL3/view)

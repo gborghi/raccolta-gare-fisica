@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="USA 2012 — Quesito 1" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="USA 2012 — Quesito 1" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,topic/special-relativity,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -54,7 +54,7 @@ Una particella subatomica appena scoperta, il mesone S, ha una massa $M$. Quando
 **a.** In un quadro di riferimento in cui il mesone S è a riposo, determinare
 
    i. l'energia cinetica,
-   ii. la quantità di moto; e
+   ii. l'impulso; e
 iii. la velocità
 
 di ogni particella di mesone P in termini di $M$, $\alpha$, velocità di luce $c$ e di eventuali costanti numeriche.
@@ -74,7 +74,7 @@ Scrivere le risposte in termini di $M$, velocità della luce $c$ e qualsiasi cos
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="USA 2012 — Quesito 2" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/gas"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="USA 2012 — Quesito 2" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/gas,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -153,7 +153,7 @@ Tracciare un grafico appropriato da questi dati che può essere utilizzato per d
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="USA 2012 — Quesito 3" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/cylinder"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="USA 2012 — Quesito 3" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/cylinder,topic/electrostatics,topic/magnetism,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -210,7 +210,7 @@ Un cilindro dielettrico infinitamente lungo con la permissività $\varepsilon = 
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="USA 2012 — Quesito 4" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="USA 2012 — Quesito 4" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,topic/gravitation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -267,7 +267,7 @@ In quali condizioni le masse seguiranno orbite chiuse?
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="USA 2012 — Quesito 5" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="USA 2012 — Quesito 5" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -304,27 +304,27 @@ for some appropriate functions $f_1$ and $f_2$.
 
 <div class="qlang-split" data-lang="it"></div>
 
-La domanda B1
+**Domanda B1**
 
-Una particella di massa $m$ si muove con una forza simile a quella di una molla ideale, tranne che la forza respinga la particella dall'origine:
+Una particella di massa $m$ si muove sotto l'azione di una forza simile a quella di una molla ideale, con la differenza che la forza respinge la particella dall'origine:
 
 $$F = +m\alpha^2 x$$
 
-In semplice movimento armonico, la posizione della particella come funzione del tempo può essere scritta
+Nel moto armonico semplice, la posizione della particella in funzione del tempo può essere scritta
 
 $$x(t) = A\cos\omega t + B\sin\omega t$$
 
-In questo caso, abbiamo
+Allo stesso modo, nel caso in esame abbiamo
 
 $$x(t) = A f_1(t) + B f_2(t)$$
 
 per alcune funzioni appropriate $f_1$ e $f_2$.
 
-**a.** $f_1(t)$ e $f_2(t)$ possono essere scelti per avere il modulo $e^{rt}$. Quali sono i due valori appropriati di $r$?
+**a.** $f_1(t)$ e $f_2(t)$ possono essere scelti in modo da avere la forma $e^{rt}$. Quali sono i due valori appropriati di $r$?
 
-**b.** Supponiamo che la particella inizia alla posizione $x(0) = x_0$ e con velocità $v(0) = 0$. Che cos'è $x(t)$?
+**b.** Si supponga che la particella parta dalla posizione $x(0) = x_0$ con velocità $v(0) = 0$. Qual è $x(t)$?
 
-**c.** Una seconda particella identica inizia alla posizione $x(0) = 0$ con velocità $v(0) = v_0$. La seconda particella si avvicina sempre di più alla prima con il passare del tempo. Che cos'è $v_0$?
+**c.** Una seconda particella identica parte dalla posizione $x(0) = 0$ con velocità $v(0) = v_0$. Con il passare del tempo, la seconda particella si avvicina sempre di più alla prima. Qual è $v_0$?
 
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Differential Equations (metodo)|Differential Equations]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -334,7 +334,7 @@ per alcune funzioni appropriate $f_1$ e $f_2$.
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="USA 2012 — Quesito 6" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/coil,object/wire"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="USA 2012 — Quesito 6" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/coil,object/wire,topic/magnetism,topic/electromagnetic-induction,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -381,31 +381,31 @@ $$\int_0^{\pi} \sin^4\theta\, d\theta = \frac{3\pi}{8}$$
 
 <div class="qlang-split" data-lang="it"></div>
 
-La domanda B2
+**Domanda B2**
 
-Per questo problema, supponiamo l'esistenza di una particella ipotetica nota come un monopolio magnetico. Una tale particella avrebbe una "carica magnetica" $q_m$, e in analogia a una particella carica elettricamente produrrebbe un campo magnetico radialmente diretto di magnitudine
+Per questo problema, si assuma l'esistenza di una particella ipotetica nota come monopolo magnetico. Tale particella avrebbe una "carica magnetica" $q_m$ e, per analogia con una particella carica elettricamente, produrrebbe un campo magnetico diretto radialmente di intensità
 
 $$B = \frac{\mu_0 q_m}{4\pi r^2}$$
 
-e sono soggetti a una forza (in assenza di campi elettrici)
+e essere soggetti a una forza (in assenza di campi elettrici)
 
 $$F = q_m B$$
 
-Un monopole magnetico di massa $m$ e carica magnetica $q_m$ è costretto a muoversi su una pista verticale, non magnetica, isolante e senza attrito a forma di U. Al fondo della pista si trova un circuito di filo il cui raggio $b$ è molto inferiore alla larghezza della "U" della pista. La sezione di pista vicino al circuito può quindi essere approssimata come una lunga linea retta. Il filo che costituisce il circuito ha un raggio $a \ll b$ e una resistività $\rho$. Il monopole viene rilasciato dal riposo ad un'altezza $H$ sopra la parte inferiore della pista.
+Un monopolo magnetico di massa $m$ e carica magnetica $q_m$ è vincolato a muoversi su una guida a forma di U, verticale, non magnetica, isolante e priva di attrito. In fondo alla guida si trova un anello di filo il cui raggio $b$ è molto inferiore all'ampiezza della parte a "U" della guida. La sezione della guida vicino all'anello può quindi essere approssimata come una lunga linea retta. Il filo che costituisce l'anello ha raggio $a \ll b$ e resistività $\rho$. Il monopolo viene lasciato partire da fermo a una altezza $H$ sopra il fondo della guida.
 
-Ignorate l'auto-induzione del ciclo e suppongete che il monopolio passi attraverso il ciclo molte volte prima di riposare.
+Si ignori l'autoinduttanza del loop e si supponga che il monopolo attraversi il loop molte volte prima di fermarsi.
 
-**a.** Supponiamo che il monopole sia una distanza $x$ dal centro del loop. Qual è il flusso magnetico $\phi_B$ attraverso il ciclo?
+**a.** Supponiamo che il monopolo si trovi a una distanza di $x$ dal centro dell'anello. Qual è il flusso magnetico $\phi_B$ attraverso l'anello?
 
-**b.** Supponiamo inoltre che il monopole stia viaggiando a velocità $v$. Qual è l'emf $\mathcal{E}$ nel ciclo?
+**b.** Supponiamo inoltre che il monopolo si muova con una velocità $v$. Qual è la forza elettromotrice $\mathcal{E}$ nel circuito?
 
-**c.** Trova la variazione della velocità $\Delta v$ del monopolio in un solo viaggio attraverso il ciclo.
+**c.** Determina la variazione di velocità $\Delta v$ del monopolo in un singolo passaggio attraverso il circuito.
 
-**d.** Quante volte il monopole passa attraverso il ciclo prima di riposare?
+**d.** Quante volte il monopolo attraversa l'anello prima di fermarsi?
 
-**e.** *Approccio alternativo:* Potete invece scegliere di trovare le risposte di cui sopra all'interno di una costante moltiplicativa senza dimensioni. Se si effettua solo questo approccio, si potrà ottenere fino al 60% del punteggio possibile per ciascuna parte di questa domanda.
+**e.** *Approccio alternativo:* In alternativa, puoi scegliere di trovare le risposte sopra indicate entro un fattore moltiplicativo adimensionale. Se adotti solo questo approccio, potrai ottenere fino al 60% del punteggio possibile per ciascuna parte di questa domanda.
 
-Potrebbe essere meglio usare l'integrale
+Potresti voler fare uso dell'integrale
 
 $$\int_{-\infty}^{\infty} \frac{1}{(1+u^2)^3}\, du = \frac{3\pi}{8}$$
 

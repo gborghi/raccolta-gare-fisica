@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="BPhO 2003 Locale Round 1 — Quesito 1" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Fisica Moderna,object/resistor,object/battery,object/photon,object/nucleus,object/cylinder"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="BPhO 2003 Locale Round 1 — Quesito 1" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Fisica Moderna,object/resistor,object/battery,object/photon,object/nucleus,object/cylinder,topic/circuits,topic/newtonian-mechanics,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -64,10 +64,14 @@ Compulsory question, consisting of brief independent sub-questions:
 <!--fig:end-->
 
 > *Note:* some numerical values in the PDF are difficult to read due to scan quality; refer to the original PDF for exact values.
+**Topic:** [[Circuits]], [[Newtonian Mechanics]], [[Modern-Quantum Physics]]
+**Metodi:** [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Photon Energy Relation (metodo)|Photon Energy Relation]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
+**Competenze:** [[Significant Figures (competenza)|Significant Figures]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Resistor (object)|Resistor]], [[Battery (object)|Battery]], [[Photon (object)|Photon]], [[Nucleus (object)|Nucleus]], [[Cylinder (object)|Cylinder]]
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="BPhO 2003 Locale Round 1 — Quesito 2" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Fisica Moderna,object/rod,object/spring"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="BPhO 2003 Locale Round 1 — Quesito 2" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Fisica Moderna,object/rod,object/spring,topic/newtonian-mechanics,topic/conservation-of-energy,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -116,10 +120,14 @@ Two identical horizontal bars $A$ and $B$, each of mass $M$, are stacked one abo
   - (i) Immediately after the springs touch $x_0$, what happens just as $A$ reaches the ground?
   - (ii) Using energy considerations, deduce an expression for the compression $x_m$ at which the instant $A$ leaves the ground.
   - (iii) A compression $x_m$ for which $A$ begins to lift off the ground. *(Neglect the thickness of the bars.)*
+**Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]], [[Oscillations & Waves]]
+**Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Rod (object)|Rod]], [[Spring (object)|Spring]]
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="BPhO 2003 Locale Round 1 — Quesito 3" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Fisica Moderna,object/photon,object/electron"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="BPhO 2003 Locale Round 1 — Quesito 3" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Fisica Moderna,object/photon,object/electron,topic/modern-quantum-physics,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -165,38 +173,46 @@ c) Il monitor della fotoemissione fra $C$ e il display finale della griglia $G2$
 
 <div class="qlang-split" data-lang="en"></div>
 
-a) Photons of wavelength $\lambda$ enter the photoemission apparatus (Figure 3.1). The photons strike the cathode $A$ and eject photoelectrons. A voltage $V_a$ exists between the cathode $A$ and the anode.
+a) Photons with wavelength $\lambda$ enter the photoemission apparatus (Figure 3.1). The photons strike the cathode $A$ and eject photoelectrons. A voltage $V_a$ exists between the cathode $A$ and the anode.
 - (i) Explain the nature of the cathode.
-- (ii) Why does the wave theory fail to explain the photoelectric effect?
-- (iii) Derive an expression, in terms of $h$, $\lambda$, and $\lambda_o$, for the maximum kinetic energy of the photoelectrons; and for the maximum wavelength $\lambda_o$ that still allows electron emission.
+- (ii) Why can't the wave theory explain the photoelectric effect?
+- (iii) Derive, as a function of $h$, $\lambda$, and $\lambda_o$, an expression for the maximum kinetic energy of the photoelectrons and for the maximum wavelength $\lambda_o$ that still allows photoelectron emission.
 
 <!--fig:start-->
 ![[_attachments/BPhO_Paper2_2003_QP/BPhO_Paper2_2003_QP_p5_f1.png]]
-*Figure 3.1 — photoelectric effect apparatus: cathode $C$, anode $A$ and incident photon beam.*
+*Figure 3.1 — apparatus for the photoelectric effect: cathode $C$, anode $A$, and incident photon beam.*
 <!--fig:end-->
 
-b) The photoelectrons emerge from $C$ through grids $G1$ and $G2$, which have apertures, and are accelerated by $5\ \text{mm}$ (Figure 3.2). The two electrostatic grids are separated by $500\ \text{nm}$ and all electrons are accelerated to a base potential of $V_b$. The shape of the waveform observed on the CRO is shown in Figure 3.3.
+b) The photoelectrons emerge from $C$ with grids $G1$ and $G2$, which have apertures, and the electrons are accelerated over $5\ \text{mm}$ (Figure 3.2). The two electrode grids are $500\ \text{nm}$ apart, and all the electrons are accelerated to a base potential of $V_b$. The shape of the wave observed on the CRO is shown in Figure 3.3.
 
 <!--fig:start-->
 ![[_attachments/BPhO_Paper2_2003_QP/BPhO_Paper2_2003_QP_p5_f2.png]]
-*Figure 3.2 — modified photoelectric apparatus with grids $G1$ and $G2$ and oscilloscope (CRO).*
+*Figure 3.2 — modified photoelectric apparatus with gratings $G1$ and $G2$ and an oscilloscope (CRO).*
 <!--fig:end-->
 
 <!--fig:start-->
 ![[_attachments/BPhO_Paper2_2003_QP/BPhO_Paper2_2003_QP_p5_f3.png]]
-*Figures 3.3 and 3.4 — voltage traces $V$ versus time $t/\mu\text{s}$ observed on the CRO.*
+*Figures 3.3 and 3.4 — $V$ stress traces as a function of time $t/\mu\text{s}$ observed on the CRO.*
 <!--fig:end-->
 
-c) The emission monitor between $C$ and the final grid display $G2$ is determined solely by the potential on the grid. When $G1$ and $G2$ are at $+1{,}00\ \text{V}$:
-  - (i) Draw a graph of the electric field $V$ versus distance $x$ along the tube from $C$ to the end of $G2$.
-  - (ii) Draw the kinetic energy of a photoelectron between $G1$ and $G2$.
-  - (iii) Determine the velocity of a photoelectron between $G1$ and $G2$.
-  - (iv) Explain the shape of the trace $V$ versus $x$.
-  - (v) Estimate the temporal width ($\mu\text{s}$) of the electron pulse emerging from $G2$.
+
+
+c) The photoemission monitor between $C$ and the final grid display $G2$ is determined solely by the potential on the grid. When $G1$ and $G2$ are at $+1{,}00\ \text{V}$:
+- (i) Draw a graph of the electric field $V$ versus distance $x$ along the tube from $C$ to the end of $G2$.
+- (ii) Draw the kinetic energy of a photoelectron between $G1$ and $G2$.
+- (iii) Determine the velocity of a photoelectron between $G1$ and $G2$.
+- (iv) Explain the shape of the trace $V$ versus $x$.
+- (v) Estimate the time width ($\mu\text{s}$) of the electron pulse emerging from $G2$.
+
+**Topic:** [[Modern-Quantum Physics]], [[Electrostatics]]
+**Metodi:** [[Photon Energy Relation (metodo)|Photon Energy Relation]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Photon (object)|Photon]], [[Electron (object)|Electron]]
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1WnjTd_aDh0aJn6gW7M1YXa4XQnF9s7jA/view)
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="BPhO 2003 Locale Round 1 — Quesito 4" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Fisica Moderna,object/battery,object/resistor"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="BPhO 2003 Locale Round 1 — Quesito 4" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Fisica Moderna,object/battery,object/resistor,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -232,30 +248,36 @@ d) La Figura 4.3 contiene una disposizione triangolare di $5\ \Omega$, $4\ \Omeg
 
 <div class="qlang-split" data-lang="en"></div>
 
-a) Determine the currents $i_1$ and $i_2$ in the circuit of Figure 4.1. The cells have electromotive force (emf) $E$, negligible internal resistance, and resistors of resistance $R$.
+a) Determine the currents $i_1$ and $i_2$ in the circuit of Figure 4.1. The cells have emf $E$, with negligible internal resistance, and there are resistors with resistance $R$.
 
 <!--fig:start-->
 ![[_attachments/BPhO_Paper2_2003_QP/BPhO_Paper2_2003_QP_p6_f1.png]]
-*Figure 4.1 — the two circuits (i) and (ii), each with cells of emf $E$ and resistors $R$, through which currents $i_1$ and $i_2$ flow.*
+*Figure 4.1 — the two circuits (i) and (ii) with emf cells $E$ and resistors $R$, through which currents $i_1$ and $i_2$ flow.*
 <!--fig:end-->
 
-b) Figure 4.2 contains two circuits, each with points labeled $1$, $2$ and $3$, containing these resistors:
-- (i) a star network with resistances $R_1$, $R_2$ and $R_3$;
-- (ii) a delta network with resistances $R_{12}$, $R_{23}$ and $R_{31}$ (the arrows indicate the resistances between points labeled $1$, $2$ and $3$). The two networks carry identical currents $i_1$, $i_2$ and $i_3$ and have identical potentials. For $i_3 = 0$, derive the relations used to evaluate $(2,3)$ for (i) star and (ii) delta, and deduce the equations
+b) Figure 4.2 contains two circuits, each with points labeled $1$, $2$, and $3$, containing these resistors:
+- (i) the star network with resistances $R_1$, $R_2$, and $R_3$;
+- (ii) the delta network with resistances $R_{12}$, $R_{23}$, and $R_{31}$ (the arrows indicate the resistances between the points labeled $1$, $2$, and $3$). The two networks have identical currents $i_1$, $i_2$, and $i_3$ and identical potentials. For $i_3 = 0$, derive the relationships used to evaluate $(2,3)$ for (i) star and (ii) delta, and deduce the equations.
 $$(R_2 + R_3)(R_{31} + R_{23}) = R_{23}(R_{31} + R_{12}).$$
 
 <!--fig:start-->
 ![[_attachments/BPhO_Paper2_2003_QP/BPhO_Paper2_2003_QP_p6_f2.png]]
-*Figure 4.2 — star network (resistors $R_1,R_2,R_3$) and delta network (resistors $R_{12},R_{23},R_{31}$); Figure 4.3 — triangular arrangement of resistors between $A$ and $B$.*
+*Figure 4.2 — STAR network (resistors $R_1,R_2,R_3$) and TRIANGLE network (resistors $R_{12},R_{23},R_{31}$); Figure 4.3 — triangular arrangement of resistors between $A$ and $B$.*
 <!--fig:end-->
 
-c) Derive the relations that connect a star network to a delta network.
+c) Derive the relationships that connect a star network to a delta network.
 
-d) Figure 4.3 contains a triangular arrangement of $5\ \Omega$, $4\ \Omega$, $1\ \Omega$, $2\ \Omega$, $10\ \Omega$ and $5\ \Omega$ resistors. Verify that the equivalent arrangement yields a circuit with all $5$ resistors. Hence determine the resistance $R_{AB}$ between points $A$ and $B$.
+d) Figure 4.3 shows a triangular arrangement of $5\ \Omega$, $4\ \Omega$, $1\ \Omega$, $2\ \Omega$, $10\ \Omega$, $5\ \Omega$ resistors. Verify that the equivalent arrangement yields a circuit with all $5$ resistors. Then determine the $R_{AB}$ resistance between $A$ and $B$.
+
+**Topic:** [[Circuits]]
+**Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Symmetry Argument (metodo)|Symmetry Argument]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Battery (object)|Battery]], [[Resistor (object)|Resistor]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1WnjTd_aDh0aJn6gW7M1YXa4XQnF9s7jA/view)
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="BPhO 2003 Locale Round 1 — Quesito 5" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Fisica Moderna,object/wire,object/magnet"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="BPhO 2003 Locale Round 1 — Quesito 5" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Fisica Moderna,object/wire,object/magnet,topic/magnetism,topic/oscillations-e-waves,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -290,30 +312,30 @@ dove $\gamma$ e $\lambda$ sono costanti. Quando il tappo è sospeso da un filo n
 
 <div class="qlang-split" data-lang="en"></div>
 
-a) The magnitude of the magnetic flux density $B$ at a distance $r$ from an infinite straight wire carrying current $I$ is given by
-$$B = \frac{\mu_o I}{2\pi r},$$, where $\mu_o$ is the permeability of free space. Show that the force per unit length $F$ between two infinite parallel wires carrying currents $I_1$ and $I_2$ separated by distance $r$ is
-$$F = \frac{\mu_o I_1 I_2}{2\pi r}.$$.
-Indicate the direction of $F$ with a diagram.
+a) The magnitude of the magnetic flux density $B$ at a distance $r$ from an infinitely long straight wire carrying a current $I$ is given by
+$$B = \frac{\mu_o I}{2\pi r},$$ where $\mu_o$ is the permeability of free space. Show that the force per unit length $F$ between two infinite parallel wires carrying currents $I_1$ and $I_2$ at a distance $r$ is $$F = \frac{\mu_o I_1 I_2}{2\pi r}.$$. Indicate the direction of $F$ with a diagram.
 
-b) Draw the magnetic field (using lines for two parallel wires, each carrying current $I$):
-(i) when currents are in the same direction and
-(ii) when currents are in opposite directions.
-Draw a graph of magnetic flux density $B$ versus distance $x$ along the infinite line passing through both wires, in a plane perpendicular to the wires, for cases (i) and (ii).
+b) Draw the field (using lines for two parallel wires, each carrying a current of $I$): (i) with the currents in the same direction and (ii) with the currents in opposite directions. Draw a graph of the magnetic flux density $B$ versus distance $x$ along the infinite line that passes through the two wires, in a plane perpendicular to the wires, for cases (i) and (ii).
 
-c) Parallel wires carrying current are placed on a set of rails at $200\ \text{A}$ in the same direction, separated by distance $0{,}50\ \text{m}$ (Figure 5.1). Determine the force per unit length on each wire. Draw a force diagram.
+c) Parallel current-carrying wires are placed on a set of rails at $200\ \text{A}$ in the same direction, spaced apart and at $0{,}50\ \text{m}$ (Figure 5.1). Determine the force per unit length on each wire. Draw a force diagram.
 
-d) Figure 5.2 shows a cork stopper, of mass floating on a horizontal rod, suspended by a wire in a magnetic field. A small perturbation causes the stopper to oscillate with angular frequency $f$ given by
-$$f^2 = \gamma B + \lambda,$$, where $\gamma$ and $\lambda$ are constants. When the stopper is suspended by a wire in the magnetic field:
-- on which physical properties does $\lambda$ depend? Describe how the wire could be arranged so that the stopper floats freely with given angular frequency $f$, and finally how to vary $r$ ($1/r$) in order to determine $\lambda$.
+d) Figure 5.2 shows a cork stopper, with a mass floating on a horizontal rod and suspended by a thread in a magnetic field. A small perturbation causes the stopper to oscillate at an angular frequency $f$ given by
+$$f^2 = \gamma B + \lambda,$$, where $\gamma$ and $\lambda$ are constants. When the stopper is suspended by a thread in the magnetic field: - On which physical properties does $\lambda$ depend? Describe how the thread could be arranged so that the stopper floats freely with a given angular frequency $f$, and finally how to vary $r$ ($1/r$) to determine $\lambda$.
 
 <!--fig:start-->
 ![[_attachments/BPhO_Paper2_2003_QP/BPhO_Paper2_2003_QP_p7_f1.png]]
-*Figure 5.1 — the two parallel wires separated by $0{,}50\ \text{m}$; Figure 5.2 — magnetic cork stopper (poles $N$, $S$) immersed in the magnetic field $B$.*
+*Figure 5.1 — the two parallel wires separated by $0{,}50\ \text{m}$; Figure 5.2 — a magnetic cork stopper (poles $N$, $S$) immersed in the magnetic field $B$.*
 <!--fig:end-->
 
+**Topic:** [[Magnetism]], [[Oscillations & Waves]], [[Fluid Mechanics]]
+**Metodi:** [[Biot-Savart Law (metodo)|Biot-Savart Law]], [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Wire (object)|Wire]], [[Magnet (object)|Magnet]]
+**Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1WnjTd_aDh0aJn6gW7M1YXa4XQnF9s7jA/view)
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="BPhO 2003 Locale Round 1 — Quesito 6" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Fisica Moderna,object/planet,object/star,object/satellite"></span>
+
+<span class="atom-split" id="q06" data-atom="q06" data-title="BPhO 2003 Locale Round 1 — Quesito 6" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Fisica Moderna,object/planet,object/star,object/satellite,topic/gravitation,topic/astrophysics,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -340,20 +362,26 @@ c) Questa relazione è valida per ogni possibile orbita ellittica $R$ interpreta
 
 <div class="qlang-split" data-lang="en"></div>
 
-a) Explain, using appropriate ray diagrams, solar and lunar eclipses. Why do such eclipses not occur once per month?
+a) Explain solar and lunar eclipses using appropriate ray diagrams. Why don't such eclipses occur once a month?
 
 b) Assuming a circular orbit, show that the orbital period $T$ of the Moon is related to the radius $R$ by
-$$T^2 = \frac{4\pi^2}{G M_E}R^3,$$, where $M_E$ is the mass of Earth and $R = R_{EM}$ is the distance between the centers of Earth and Moon.
+$$T^2 = \frac{4\pi^2}{G M_E}R^3,$$ where $M_E$ is the mass of the Earth and $R = R_{EM}$ is the distance between the centers of the Earth and the Moon.
 
-c) This relation holds for any possible elliptical orbit $R$ interpreted as the semi-major axis of the ellipse (half of the major axis); the case of an ellipse for which both foci coincide with the center is a special case. In the limiting case of a "very narrow" ellipse, one focus coincides with the ends of the ellipse. This corresponds to the Moon's orbit falling toward Earth from an initial distance between centers of Earth and Moon; neglecting the effects of Earth and Moon, calculate:
-- (i) the time $t$ it takes for the Moon to collide with Earth;
-- (ii) the average velocity of the Moon during its fall toward Earth;
-- (iii) the maximum velocity of the Moon $V_M$ at a distance $R$ from Earth's center;
-- (iv) the time it takes for a stationary asteroid to fall toward the Sun from $2{,}00\ \text{AU}$ away from the Sun, such that the stationary asteroid collides with another asteroid.
+c) This relationship is valid for every possible elliptical orbit $R$ interpreted as the major axis of the ellipse (half of the major axis); the case of an ellipse whose two foci coincide with the center is a special case. In the limiting case of a "very narrow" ellipse, the focus coincides with the ends of the ellipse. This corresponds to the Moon's orbit as it falls toward Earth from an initial distance between the centers of the Earth and the Moon; neglecting the effect of the Earth and the Moon, calculate:
+- (i) the time $t$ it takes for the Moon to strike the Earth;
+- (ii) the average speed of the Moon in its fall toward Earth;
+- (iii) the maximum speed of the Moon $V_M$ at a distance $R$ from the center of the Earth;
+- (iv) the time it takes for a stationary asteroid to fall toward the Sun from $2{,}00\ \text{AU}$ from the Sun, such that the stationary asteroid collides with another asteroid.
+
+**Topic:** [[Gravitation]], [[Astrophysics]], [[Geometric Optics]]
+**Metodi:** [[Kepler's Laws (metodo)|Kepler's Laws]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]], [[Satellite (object)|Satellite]]
+**Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1WnjTd_aDh0aJn6gW7M1YXa4XQnF9s7jA/view)
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="BPhO 2003 Locale Round 1 — Quesito 7" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Fisica Moderna"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="BPhO 2003 Locale Round 1 — Quesito 7" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Fisica Moderna,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -382,22 +410,28 @@ e) Un aereo bimotore vola a bassa quota verso un osservatore stazionario. La fre
 
 <div class="qlang-split" data-lang="en"></div>
 
-a) Explain, with diagrams, the differences between longitudinal and transverse waves. Give an example of a transverse wave.
+a) Explain, using diagrams, the differences between longitudinal and transverse waves. Give an example of a transverse wave.
 
 b) Explain the following acoustic phenomena:
 - (i) beats between two sound waves;
 - (ii) Doppler effect.
 
-c) If a sound source emitting a note of frequency $f_o$ moves toward an observer with speed $v_s$, show that, assuming no wind, the frequency $f$ detected by the observer is
+c) If a sound source, emitting a note of frequency $f_o$, moves toward an observer at speed $v_s$, show that, assuming the wind is zero, the frequency $f$ detected by the observer is
 $$f = \frac{f_o}{1 - v_s/c},$$ where $c$ is the speed of sound in air.
 
-d) How does the result in (c) change if the source moves away from the observer? What happens to the speed of sound $v_s$ compared to $c$? Why do transverse acoustic waves not propagate in air?
+d) How is the result in (c) modified if the source moves away from the observer? What happens to the speed of sound $v_s$ relative to $c$? Why do transverse acoustic waves not propagate in air?
 
-e) A twin-engine airplane flies at low altitude toward a stationary observer. The beat frequency between the two engines, as observed, changes from $8{,}00\ \text{s}^{-1}$ to $2{,}00\ \text{s}^{-1}$ when it passes directly overhead. If audible, deduce the airplane’s speed. (Speed of sound in air $c = 330\ \text{m/s}$.)
+e) A twin-engine aircraft flies at low altitude toward a stationary observer. The beat frequency between the two engines, as observed, changes from $8{,}00\ \text{s}^{-1}$ to $2{,}00\ \text{s}^{-1}$ when the aircraft passes over the observer. If it is audible, deduce the aircraft's speed. (Speed of sound in air: $c = 330\ \text{m/s}$.)
+
+**Topic:** [[Oscillations & Waves]]
+**Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Superposition Principle (metodo)|Superposition Principle]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1WnjTd_aDh0aJn6gW7M1YXa4XQnF9s7jA/view)
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="BPhO 2003 Locale Round 1 — Quesito 8" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Fisica Moderna,object/diffraction-grating,object/slit,object/screen,object/star"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="BPhO 2003 Locale Round 1 — Quesito 8" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Fisica Moderna,object/diffraction-grating,object/slit,object/screen,object/star,topic/wave-optics,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -436,32 +470,39 @@ d) Un impulso è un evento di neutroni stellari adiacenti che cambiano l'indice 
 
 <div class="qlang-split" data-lang="en"></div>
 
-a) A band of electromagnetic radiation frequency, such as present in white light, is transmitted through a diffraction grating. Observing the diffracted light beam, the transmitted spectrum allows one to conclude that the refractive index of the medium for visible light is given by the wavelength?
+a) A frequency band of electromagnetic radiation, as found in white light, is transmitted through a grating. By observing the diffracted light beam, the transmitted spectrum allows one to conclude that, for visible light, the refractive index of the medium is given by the wavelength?
 
-b) A laser beam, wavelength $\lambda$, normally incident on two slits separated by distance $d$, located on a screen at distance $\theta$ from the slits (Figure 8.1).
+b) A laser beam with wavelength $\lambda$ is incident normally on two slits spaced $d$ apart on a screen at a distance $\theta$ from the slits (Figure 8.1).
 - (i) What are the conditions for constructive and destructive interference?
-- (ii) Show that, for the first-order fringe, when $\theta$ is less than $1$ radians, the refractive index is given by $\lambda$. *[Verify]*
-- (iii) How does the condition in (ii) change if the system is immersed in a medium of refractive index $n$?
+- (ii) Show that for the first-order fringe, when $\theta$ is less than $1$ radians, the refractive index $\lambda$. *[verify]*
+- (iii) How does the condition in (ii) change if the system is immersed in a medium with refractive index $n$?
 
 <!--fig:start-->
 ![[_attachments/BPhO_Paper2_2003_QP/BPhO_Paper2_2003_QP_p10_f1.png]]
-*Figure 8.1 — geometry of the double-slit setup: incident and diffracted beams at angle $\theta$.*
+*Figure 8.1 — double-slit geometry: incident and diffracted beams with angle $\theta$.*
 <!--fig:end-->
 
-c) A radio telescope has two antennas separated by $50\ \text{m}$ along an east-west line. A source is directly overhead, at a wavelength of $0{,}75\ \text{m}$. The amplitudes of the diffracted beam as a function of time, Figure 8.2, show the angular interval between adjacent maxima, as a function of time $t$ elapsed after noon $12$.
+c) A radio telescope has two antennas $50\ \text{m}$ apart on an east-west line. A source is directly overhead, at a wavelength of $0{,}75\ \text{m}$. The amplitudes of the diffracted beam as a function of the cable, Figure 8.2, show the angular interval between adjacent maxima as a function of time, $t$, elapsed after $12$ noon.
 - (i) Determine the time interval between adjacent intensity maxima.
-- (ii) How does the recorded result change if performed in Cambridge, England, at latitude $52^\circ\text{N}$?
+- (ii) How is the recorded result modified if it is obtained in Cambridge, England, at latitude $52^\circ\text{N}$?
 
 <!--fig:start-->
 ![[_attachments/BPhO_Paper2_2003_QP/BPhO_Paper2_2003_QP_p10_f2.png]]
 *Figure 8.2 — amplitude/intensity $I$ of the received signal as a function of time $t$.*
 <!--fig:end-->
 
-d) An impulse is an event involving adjacent neutron stars that alters the refractive index between neighboring points. How can such a cloud be optically detected? When a cloud of adjacent neutron stars passes in front of the star, the refractive index changes. How can an observer detect such a cloud?
+
+d) A pulse is an event involving adjacent stellar neutrons that change the refractive index between adjacent points. How can such a cloud be detected optically? When a cloud of adjacent neutrons passes in front of the star, the refractive index changes. How can an observer detect such a cloud?
+
+**Topic:** [[Wave Optics]], [[Astrophysics]]
+**Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Snell's Law (metodo)|Snell's Law]], [[Superposition Principle (metodo)|Superposition Principle]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Diffraction Grating (object)|Diffraction Grating]], [[Slit (object)|Slit]], [[Screen (object)|Screen]], [[Star (object)|Star]]
+**Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1WnjTd_aDh0aJn6gW7M1YXa4XQnF9s7jA/view)
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="BPhO 2003 Locale Round 1 — Quesito 9" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Fisica Moderna,object/electron,object/photon,object/atom"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="BPhO 2003 Locale Round 1 — Quesito 9" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Fisica Moderna,object/electron,object/photon,object/atom,topic/modern-quantum-physics,topic/special-relativity"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -490,23 +531,29 @@ d) Un raggio X di lunghezza d'onda $\lambda$ è diffuso da un elettrone staziona
 
 <div class="qlang-split" data-lang="en"></div>
 
-a) An electron in a hydrogen atom transitions from the ground state, with energy $E_1 = -13{,}60\ \text{eV}$, to the first excited state, energy $E_2 = -3{,}40\ \text{eV}$.
-- (i) Deduce whether a photon was emitted or absorbed.
+a) An electron in a hydrogen atom transitions from the ground state, with energy $E_1 = -13{,}60\ \text{eV}$, to the first excited state, with energy $E_2 = -3{,}40\ \text{eV}$.
+- (i) Deduce whether a photon has been emitted or absorbed.
 - (ii) Determine the wavelength of the photon.
 - (iii) What is the ionization energy of the atom?
 
-b) How do the energy levels of an electron bound in a hydrogen atom differ for a wavelength $\lambda$?
+b) How do the energy levels of a bound electron in the hydrogen atom differ for a wavelength of $\lambda$?
 
-c) A stationary positronium, rest energy $m_e c^2$, decays into two photons of equal wavelength $\lambda$.
+c) A stationary positronium atom, with rest energy $m_e c^2$, decays into two photons of equal wavelength $\lambda$.
 - (i) Why are the wavelengths equal?
-- (ii) What differences arise if the positron is in motion?
+- (ii) What differences are there if the positron is in motion?
 - (iii) Calculate $\lambda$.
 
-d) An X-ray with wavelength $\lambda$ is scattered by a stationary electron, producing a scattered X-ray of wavelength $\lambda_o$. The electron gains non-relativistic energy $5{,}00\ \text{keV}$. Determine the wavelength $\lambda$. *(The momentum of a photon, with frequency $f$, is related to its energy $E$ by $E = pc$.)*
+d) An X-ray beam with wavelength $\lambda$ is scattered by a stationary electron, producing a scattered X-ray beam with wavelength $\lambda_o$. The electron acquires non-relativistic energy $5{,}00\ \text{keV}$. Determine the wavelength $\lambda$. *(The momentum of a photon with frequency $f$ is related to its energy $E$ by $E = pc$.)*
+
+**Topic:** [[Modern-Quantum Physics]], [[Special Relativity]]
+**Metodi:** [[Photon Energy Relation (metodo)|Photon Energy Relation]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Mass-Energy Equivalence (metodo)|Mass-Energy Equivalence]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Electron (object)|Electron]], [[Photon (object)|Photon]], [[Atom (object)|Atom]]
+**Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1WnjTd_aDh0aJn6gW7M1YXa4XQnF9s7jA/view)
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="BPhO 2003 Locale Round 1 — Quesito 10" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Fisica Moderna,object/block,object/resistor,object/calorimeter"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="BPhO 2003 Locale Round 1 — Quesito 10" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Fisica Moderna,object/block,object/resistor,object/calorimeter,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -531,12 +578,18 @@ c) Caffè nero a $70\,^\circ\text{C}$, con una massa di $225\ \text{grammi}$ e c
 
 <div class="qlang-split" data-lang="en"></div>
 
-a) An isolated container holds an ice block at $-20\,^\circ\text{C}$. A constant heating resistor and a temperature probe are inserted into the ice; the heater is turned on, and the temperature rises slowly so as to maintain heating at a constant rate. The temperature increases from $-20\,^\circ\text{C}$ to $120\,^\circ\text{C}$, as shown in the following temperature graph, $T$, versus time, $t$. Explain the molecular arrangement in the different temperature regions.
+a) An insulated container holds a block of ice at $-20\,^\circ\text{C}$. A constant heating resistor and a temperature probe are inserted into the ice; the heater is on, and the temperature rises slowly so that the heating always proceeds at a uniform rate. The temperature rises from $-20\,^\circ\text{C}$ to $120\,^\circ\text{C}$, with the following sketch of temperature, $T$, against time, $t$. Explain the arrangement of the molecules in the different temperature regions.
 
-b) A Dewar flask contains a boiling liquid and a heating resistor. The heater has resistance $2{,}00\ \Omega$ and draws a current of $0{,}90\ \text{A}$. The equilibrium temperature is recorded at a uniform rate of $0{,}40\,^\circ\text{C}$ per minute. The heater is turned on, and the recorded result is provided below. Determine the specific latent heat of vaporization of the liquid.
+b) A Dewar vessel contains a boiling liquid and a resistor. The heater has a resistance of $2{,}00\ \Omega$ and draws a current of $0{,}90\ \text{A}$. The equilibrium temperature is recorded at a uniform rate of $0{,}40\,^\circ\text{C}$ per minute. The heater is on, and the recorded result is given. Determine the specific latent heat of vaporization of the liquid.
 
 | Temperature/min | 0.00 | 2.00 | 4.00 | 6.00 | 8.00 | 10.00 | 12.00 | 14.00 | 16.00 |
 |---|---|---|---|---|---|---|---|---|---|
 | Mass/grams | 73.0 | 72.5 | 72.0 | 71.5 | 70.5 | 68.5 | 66.5 | 64.5 | 62.5 |
 
-c) Black coffee at $70\,^\circ\text{C}$, with a mass of $225\ \text{grammi}$ and specific heat capacity of coffee $4200\ \text{J kg}^{-1}\,^\circ\text{C}^{-1}$, is followed by the addition of $15\ \text{grammi}$ of cream at $5\,^\circ\text{C}$, with specific heat capacity $4000\ \text{J kg}^{-1}\,^\circ\text{C}^{-1}$. Determine the final equilibrium temperature of the coffee-cream mixture. Explain, without calculation, whether the heat required to bring the black coffee from its initial temperature $T/^\circ\text{C}$ to the equilibrium temperature $T_2/^\circ\text{C}$ is greater than or less than the heat released by the cream cooling from its initial temperature $T_1$ to the equilibrium temperature $T_2$.
+c) Black coffee at $70\,^\circ\text{C}$, with a mass of $225\ \text{grammi}$ and a specific heat of the coffee of $4200\ \text{J kg}^{-1}\,^\circ\text{C}^{-1}$, is followed by the addition of $15\ \text{grammi}$ of cream at $5\,^\circ\text{C}$, with a specific heat of $4000\ \text{J kg}^{-1}\,^\circ\text{C}^{-1}$. Determine the final equilibrium temperature of the coffee-cream mixture. Without calculation, explain whether, in order to bring the black coffee to the equilibrium temperature $T/^\circ\text{C}$ relative to the temperature $T_2/^\circ\text{C}$, $T_1$ is greater than $T_2$.
+
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Block (object)|Block]], [[Resistor (object)|Resistor]], [[Calorimeter (object)|Calorimeter]]
+**Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1WnjTd_aDh0aJn6gW7M1YXa4XQnF9s7jA/view)

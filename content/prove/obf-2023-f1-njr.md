@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2023 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2023 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -60,6 +60,7 @@ Quando un corpo cade vicino alla superficie della Terra, l'unica forza che agisc
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -81,10 +82,11 @@ The following table shows the results of the study:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
+**Answer:** **C**
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2023 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2023 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -121,6 +123,7 @@ Un uovo viene messo in una soluzione di acqua e sale. Che cosa potrebbe succeder
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
+**Risposta:** **D**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -137,10 +140,11 @@ The position of the egg will depend on the density of the solution.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
+**Answer:** **D**
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2023 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/satellite,object/planet"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2023 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/satellite,object/planet,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -177,6 +181,7 @@ Considerate la situazione in cui un satellite percorre in 4 ore un'orbita circol
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Satellite (object)|Satellite]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
+**Risposta:** **D**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -193,10 +198,11 @@ Considere a situação em que um satélite percorre em 4 horas uma órbita circu
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Satellite (object)|Satellite]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
+**Answer:** **D**
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2023 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/projectile"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2023 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/projectile,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -233,6 +239,7 @@ Una pietra viene lanciata su, raggiunge la sua altezza massima e ritorna. Quale 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -249,10 +256,11 @@ A stone is thrown up, reaches its maximum height and returns. Which of the follo
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
+**Answer:** **C**
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2023 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2023 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -289,6 +297,7 @@ La velocità e l'accelerazione sono grandi dimensioni vetoriali, quindi è possi
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -305,10 +314,11 @@ Speed and acceleration are vector quantities, so you can analyze their module, d
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
+**Answer:** **C**
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2023 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2023 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -345,6 +355,7 @@ Per quanto riguarda i concetti di spostamento e distanza, per un movimento retic
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -361,10 +372,11 @@ With respect to the concepts of displacement and distance, for a reticle motion,
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
+**Answer:** **C**
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2023 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2023 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -372,11 +384,15 @@ With respect to the concepts of displacement and distance, for a reticle motion,
 
 Três forças atuam sobre um corpo em equilíbrio estático (ver figura). Sejam $F_1$, $F_2$ e $F_3$ as magnitudes das forças atuantes sobre o corpo. A relação entre as forças e os ângulos mostrados na figura é:
 
-- **A.** $\dfrac{F_1}{\sin\theta_{23}} = \dfrac{F_2}{\sin\theta_{31}} = \dfrac{F_3}{\sin\theta_{12}}$
-- **B.** $\dfrac{F_1}{\sin\theta_{31}} = \dfrac{F_2}{\sin\theta_{23}} = \dfrac{F_3}{\sin\theta_{12}}$
-- **C.** $\dfrac{F_3}{\sin\theta_{23}} = \dfrac{F_2}{\sin\theta_{31}} = \dfrac{F_2}{\sin\theta_{12}}$
-- **D.** $\dfrac{F_3}{\cos\theta_{23}} = \dfrac{F_2}{\cos\theta_{31}} = \dfrac{F_1}{\cos\theta_{12}}$
-- **E.** $\dfrac{F_3}{\cos\theta_{23}} = \dfrac{F_1}{\cos\theta_{31}} = \dfrac{F_2}{\cos\theta_{12}}$
+(A) $\dfrac{F_1}{\sin\theta_{23}} = \dfrac{F_2}{\sin\theta_{31}} = \dfrac{F_3}{\sin\theta_{12}}$
+
+(B) $\dfrac{F_1}{\sin\theta_{31}} = \dfrac{F_2}{\sin\theta_{23}} = \dfrac{F_3}{\sin\theta_{12}}$
+
+(C) $\dfrac{F_3}{\sin\theta_{23}} = \dfrac{F_2}{\sin\theta_{31}} = \dfrac{F_2}{\sin\theta_{12}}$
+
+(D) $\dfrac{F_3}{\cos\theta_{23}} = \dfrac{F_2}{\cos\theta_{31}} = \dfrac{F_1}{\cos\theta_{12}}$
+
+(E) $\dfrac{F_3}{\cos\theta_{23}} = \dfrac{F_1}{\cos\theta_{31}} = \dfrac{F_2}{\cos\theta_{12}}$
 
 <!--fig:start-->
 ![[_attachments/OBF-2023-F1-NJr/OBF-2023-F1-NJr_p3_f2.png]]
@@ -392,17 +408,21 @@ Três forças atuam sobre um corpo em equilíbrio estático (ver figura). Sejam 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Tre forze agiscono su un corpo in equilibrio statico (vedi figura). Se $F_1$, $F_2$ e $F_3$ sono le magnitudini delle forze attive sul corpo. Il rapporto tra le forze e gli angoli mostrati nella figura è:
+Tre forze agiscono su un corpo in equilibrio statico (vedi figura). Siano $F_1$, $F_2$ e $F_3$ le intensità delle forze che agiscono sul corpo. La relazione tra le forze e gli angoli mostrati nella figura è:
 
-- **A.** $\dfrac{F_1}{\sin\theta_{23}} = \dfrac{F_2}{\sin\theta_{31}} = \dfrac{F_3}{\sin\theta_{12}}$
-- **B.** $\dfrac{F_1}{\sin\theta_{31}} = \dfrac{F_2}{\sin\theta_{23}} = \dfrac{F_3}{\sin\theta_{12}}$
-- **C.** $\dfrac{F_3}{\sin\theta_{23}} = \dfrac{F_2}{\sin\theta_{31}} = \dfrac{F_2}{\sin\theta_{12}}$
-- **D.** $\dfrac{F_3}{\cos\theta_{23}} = \dfrac{F_2}{\cos\theta_{31}} = \dfrac{F_1}{\cos\theta_{12}}$
-- **E.** $\dfrac{F_3}{\cos\theta_{23}} = \dfrac{F_1}{\cos\theta_{31}} = \dfrac{F_2}{\cos\theta_{12}}$
+(A) $\dfrac{F_1}{\sin\theta_{23}} = \dfrac{F_2}{\sin\theta_{31}} = \dfrac{F_3}{\sin\theta_{12}}$
+
+(B) $\dfrac{F_1}{\sin\theta_{31}} = \dfrac{F_2}{\sin\theta_{23}} = \dfrac{F_3}{\sin\theta_{12}}$
+
+(C) $\dfrac{F_3}{\sin\theta_{23}} = \dfrac{F_2}{\sin\theta_{31}} = \dfrac{F_2}{\sin\theta_{12}}$
+
+(D) $\dfrac{F_3}{\cos\theta_{23}} = \dfrac{F_2}{\cos\theta_{31}} = \dfrac{F_1}{\cos\theta_{12}}$
+
+(E) $\dfrac{F_3}{\cos\theta_{23}} = \dfrac{F_1}{\cos\theta_{31}} = \dfrac{F_2}{\cos\theta_{12}}$
 
 <!--fig:start-->
 ![[_attachments/OBF-2023-F1-NJr/OBF-2023-F1-NJr_p3_f2.png]]
-*Three forces on body in static equilibrium*
+*Tre forze su un corpo in equilibrio statico*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]]
@@ -413,17 +433,21 @@ Tre forze agiscono su un corpo in equilibrio statico (vedi figura). Se $F_1$, $F
 
 <div class="qlang-split" data-lang="en"></div>
 
-Three forces act on a body in static equilibrium (see figure). The magnitude of the forces acting on the body shall be $F_1$, $F_2$ and $F_3$. The relationship between forces and angles shown in the figure is:
+Three forces act on a body in static equilibrium (see figure). Let $F_1$, $F_2$, and $F_3$ be the magnitudes of the forces acting on the body. The relationship between the forces and the angles shown in the figure is:
 
-- **A.** $\dfrac{F_1}{\sin\theta_{23}} = \dfrac{F_2}{\sin\theta_{31}} = \dfrac{F_3}{\sin\theta_{12}}$
-- **B.** $\dfrac{F_1}{\sin\theta_{31}} = \dfrac{F_2}{\sin\theta_{23}} = \dfrac{F_3}{\sin\theta_{12}}$
-- **C.** $\dfrac{F_3}{\sin\theta_{23}} = \dfrac{F_2}{\sin\theta_{31}} = \dfrac{F_2}{\sin\theta_{12}}$
-- **D.** $\dfrac{F_3}{\cos\theta_{23}} = \dfrac{F_2}{\cos\theta_{31}} = \dfrac{F_1}{\cos\theta_{12}}$
-- **E.** $\dfrac{F_3}{\cos\theta_{23}} = \dfrac{F_1}{\cos\theta_{31}} = \dfrac{F_2}{\cos\theta_{12}}$
+(A) $\dfrac{F_1}{\sin\theta_{23}} = \dfrac{F_2}{\sin\theta_{31}} = \dfrac{F_3}{\sin\theta_{12}}$
+
+(B) $\dfrac{F_1}{\sin\theta_{31}} = \dfrac{F_2}{\sin\theta_{23}} = \dfrac{F_3}{\sin\theta_{12}}$
+
+(C) $\dfrac{F_3}{\sin\theta_{23}} = \dfrac{F_2}{\sin\theta_{31}} = \dfrac{F_2}{\sin\theta_{12}}$
+
+(D) $\dfrac{F_3}{\cos\theta_{23}} = \dfrac{F_2}{\cos\theta_{31}} = \dfrac{F_1}{\cos\theta_{12}}$
+
+(E) $\dfrac{F_3}{\cos\theta_{23}} = \dfrac{F_1}{\cos\theta_{31}} = \dfrac{F_2}{\cos\theta_{12}}$
 
 <!--fig:start-->
 ![[_attachments/OBF-2023-F1-NJr/OBF-2023-F1-NJr_p3_f2.png]]
-Three forces on body in static equilibrium
+*Three forces on a body in static equilibrium*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]]
@@ -434,7 +458,7 @@ Three forces on body in static equilibrium
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2023 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/lever"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2023 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/lever,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -485,6 +509,7 @@ E se l'intero sistema fosse completamente immerso nell'acqua?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Lever (object)|Lever]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
+**Risposta:** **B**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -508,10 +533,11 @@ What happens if the whole system is completely submerged in water?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Lever (object)|Lever]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
+**Answer:** **B**
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2023 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2023 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -548,6 +574,7 @@ Sapendo che il calore latente di vaporizzazione dell'acqua è $2{,}26 \times 10^
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
+**Risposta:** **E**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -564,10 +591,11 @@ Since the latent heat of water vaporization is $2{,}26 \times 10^6$ J/kg, how mu
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
+**Answer:** **E**
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2023 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2023 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -618,6 +646,7 @@ Non possiamo dire nulla sul movimento del corpo.
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
+**Risposta:** **D**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -641,10 +670,11 @@ The position vs time graph for rectilinear motion
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
+**Answer:** **D**
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2023 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/tank-container"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2023 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/tank-container,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -661,7 +691,7 @@ Um recipiente aberto ao ar, em um local ao nível do mar, contém 1 kg de água 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
 **Risposta:** **D**
 
@@ -679,8 +709,9 @@ Un contenitore aperto all'aria, situato a livello del mare, contiene 1 kg di acq
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
+**Risposta:** **D**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -695,12 +726,13 @@ An open-air container at a location at sea level contains 1 kg of water at 10 °
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
+**Answer:** **D**
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2023 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2023 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -737,6 +769,7 @@ Il conto di energia elettrica di un mese in una residenza ha un consumo di 92 kW
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
+**Risposta:** **D**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -753,10 +786,11 @@ The electricity bill for a month in a home has a consumption of 92 kWh. This ene
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
+**Answer:** **D**
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="OBF 2023 — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/nucleus"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="OBF 2023 — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/nucleus,topic/nuclear-e-particle-physics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -793,6 +827,7 @@ I nuclei di sostanze radioattive non sono stabili e possono disintegrarsi nel te
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Nucleus (object)|Nucleus]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
+**Risposta:** **B**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -809,10 +844,11 @@ Nucleus of radioactive substances are unstable and can disintegrate over time, e
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Nucleus (object)|Nucleus]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
+**Answer:** **B**
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="OBF 2023 — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/planet"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="OBF 2023 — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/planet,topic/newtonian-mechanics,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -859,6 +895,7 @@ Il grafico mostra la massa di tre oggetti diversi, a seconda del modulo del loro
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -880,10 +917,11 @@ The following table shows the total number of species in the world:
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
+**Answer:** **C**
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="OBF 2023 — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/satellite,object/planet"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="OBF 2023 — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/satellite,object/planet,topic/gravitation,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -920,6 +958,7 @@ Un satellite artificiale di massa molto piccola (insignificante) rispetto al pia
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Satellite (object)|Satellite]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
+**Risposta:** **A**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -936,10 +975,11 @@ An artificial satellite of very small mass (minor) relative to the planet around
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Satellite (object)|Satellite]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
+**Answer:** **A**
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="OBF 2023 — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/ball"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="OBF 2023 — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/ball,topic/newtonian-mechanics,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -976,6 +1016,7 @@ In fisica, l'ordine di grandezza e le unità di misura sono molto importanti per
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
+**Risposta:** **D**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -992,10 +1033,11 @@ In physics, order of magnitude and units of measurement are very important for c
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
+**Answer:** **D**
 
 
 
-<span class="atom-split" id="q17" data-atom="q17" data-title="OBF 2023 — Quesito 17" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q17" data-atom="q17" data-title="OBF 2023 — Quesito 17" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1032,6 +1074,7 @@ Il numero di cellulari attivi nel mondo è circa uguale a quello della popolazio
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
+**Risposta:** **B**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -1048,10 +1091,11 @@ The number of active cell phones in the world is roughly equal to the population
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
+**Answer:** **B**
 
 
 
-<span class="atom-split" id="q18" data-atom="q18" data-title="OBF 2023 — Quesito 18" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q18" data-atom="q18" data-title="OBF 2023 — Quesito 18" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1088,6 +1132,7 @@ Le grandi vetrici in fisica sono grandi dimensioni che hanno, oltre a modulo, di
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -1104,10 +1149,11 @@ Vector quantities in physics are quantities that have, in addition to modulus, d
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
+**Answer:** **C**
 
 
 
-<span class="atom-split" id="q19" data-atom="q19" data-title="OBF 2023 — Quesito 19" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q19" data-atom="q19" data-title="OBF 2023 — Quesito 19" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1154,6 +1200,7 @@ Un sistema composto da un misto di acqua e ghiaccio è riscaldato. Quale dei gra
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -1175,10 +1222,11 @@ The following table shows the results of the tests:
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
+**Answer:** **C**
 
 
 
-<span class="atom-split" id="q20" data-atom="q20" data-title="OBF 2023 — Quesito 20" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q20" data-atom="q20" data-title="OBF 2023 — Quesito 20" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 

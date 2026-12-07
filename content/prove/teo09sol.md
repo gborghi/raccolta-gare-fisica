@@ -57,37 +57,37 @@ In realtà la magnitudine integrata della Luna è maggiore di quella trovata sop
 
 <div class="qlang-split" data-lang="en"></div>
 
-The Galileo Moon is 75 points
+**Galileo's Moon** — 75 points
 
-On the first day of the MSK1 Dialogue, Galileo opposes the idea that the surface of the Moon is reflective (third) like a mirror, stating that in that case the Moon should appear dark and not clear. He says Salviati:
+On the first day of the *Dialogue Concerning the Two Chief World Systems*, Galileo challenges the idea that the surface of the Moon is reflective (polished) like a mirror, asserting that in that case the Moon should appear dark rather than bright. Salviati says:
 
-> As is certainly the Moon to the Earth in the figure, which is undoubtedly spherical […] Secondly, it is, like the Earth, dark and opaque to itself, for which opacity is apt to receive and reflect the light of the Sun, which, when it was not, it could not do. We are trying, Mr. Simplicius, to see if to make a reflection of light similar to that which comes to us from the Moon, it is necessary that the surface from which the reflection comes is as flat and smooth as that of a mirror, or even more accommodated by a surface not flat and smooth but rough and poorly clean.
+The Moon is certainly conformed to the Earth in the figure, and the Earth is undoubtedly spherical […] Secondly, like the Earth, the Moon is dark and opaque in itself; by virtue of this opacity, it is capable of receiving and reflecting the light of the Sun—something it could not do if it were not thus […] We are asking, Mr. Simplicio, whether, in order to produce a reflection of light similar to that which comes to us from the Moon, it is necessary for the surface from which the reflection comes to be as polished and smooth as a mirror, or whether a surface that is neither polished nor smooth but rough and poorly cleaned is more suitable.
 
-It is therefore assumed that the surface of the Moon is perfectly spherical and reflective like a mirror; in the full moon phase  that is, when the Sun, Earth and Moon are approximately aligned in this order  looking at the Moon you would see the virtual image of the Sun, produced by a spherical mirror.
+Let us therefore assume that the surface of the Moon is perfectly spherical and reflective like a mirror; at full moon—that is, when the Sun, Earth, and Moon are approximately aligned in that order—upon looking at the Moon, one would see the virtual image of the Sun, produced by a spherical mirror.
 
-The Sun and Moon rays are $R_\odot$ and $R_i$ respectively, and $D_\odot$ and $D$ the distances of the Sun and Moon from the Earth ($\odot$ is the symbol for the Sun, from ancient astronomy, but also today). Knowing that the focal length of the mirror is $R_i/2$, and given that $D_\odot \gg D$, the image of the Sun at full moon (thus parallax) is a disk of radius:
+Let $R_\odot$ and $R_i$ be the radii of the Sun and the Moon, respectively, and let $D_\odot$ and $D$ be the distances of the Sun and the Moon from the Earth ($\odot$ is the symbol denoting the Sun, used since ancient astronomy and still today). Given that the focal length of the mirror equals $R_i/2$, and taking into account that $D_\odot \gg D$, the image of the Sun at full moon (hence paraxial) is a disc of radius:
 
 $$R_\text{imm} = \frac{R_\odot}{2} \cdot \frac{D}{D_\odot + D} \approx \frac{R_\odot\, D}{2\, D_\odot}$$
 
-Question 1. What would the angular diameter of the (virtual) image of the Sun produced by the Moon be for a terrestrial observer in this situation?
+**Question 1.** In this situation, what would be the angular diameter of the (virtual) image of the Sun produced by the Moon, as seen by an observer on Earth?
 
-Question 2. If we estimate what portion of the moon's surface would appear bright, as seen from Earth at the time of the full moon, how would a lunar observer view the moon?
+**Question 2.** Assuming that a certain portion of the lunar surface would appear bright when viewed from Earth at the time of the full moon, what would the Moon look like to an observer on Earth?
 
-The scale of stellar magnitudes  historically linked to the first classification made by Ptolemy  is a logarithmic function of the light flow collected by the detector; more precisely:
+The stellar magnitude scale—historically linked to the first classification made by Ptolemy—is a logarithmic function of the luminous flux collected by the detector; more precisely:
 
 $$m(\Phi) = m_0 - 2{,}5\,\log_{10}\!\left(\frac{\Phi}{\Phi_0}\right)$$
 
-where $m_0$ is the reference magnitude of a star whose luminous flux is $\Phi_0$; note that the more luminous an object is the less the magnitude, which can therefore also assume negative values; note also that the difference between the magnitudes of two objects is related to the inverse ratio of their luminous flows. Thus, while Vega ($\alpha$ Lyrae) has a magnitude of about 0, the brightest star after the Sun (Sirio, $\alpha$ Canis minoris) has a magnitude of $-1{,}45$, Venus can reach a magnitude of $-4{,}9$ and the Sun has a magnitude (integrated*) $-26{,}74$.
+where $m_0$ is the reference magnitude of a star whose luminous flux is $\Phi_0$; note that the brighter an object is, the lower its magnitude, which can therefore also take negative values; also note that the difference between the magnitudes of two objects is related to the inverse ratio of their respective luminous fluxes. Thus, while Vega ($\alpha$ Lyrae) has a magnitude of about 0, the brightest star after the Sun (Sirius, $\alpha$ Canis minoris) has a magnitude of $-1{,}45$, Venus can reach a magnitude of $-4{,}9$, and the Sun has an integrated* magnitude of $-26{,}74$.
 
-**Question 3.** Calculate the integrated magnitude of the Moon always assuming that its surface is perfectly spherical and reflective, treating the virtual image of the Sun as a source that emits the same amount of light in each direction (i.e. isotropic).
+**Question 3.** Calculate the integrated magnitude of the Moon, still assuming that its surface were perfectly spherical and reflective, treating the virtual image of the Sun as a source that emits the same amount of light in every direction (i.e., isotropically).
 
-In fact, the Moon's integrated magnitude is greater than the one above because light is partly absorbed. In the case of the Moon, it should also be noted that the surface does not diffuse sunlight evenly (isotropically) so that at full moon the surface appears about 6 times brighter than average. In astronomy, the fraction of incident light that is not absorbed by the surface is called the **albedo** of an opaque body (planet, satellite, asteroid…). If then the absorption in the visible is independent of the wavelength  as it happens for the Moon  a surface illuminated by the Sun appears white when its albedo is equal to one, light gray, medium, dark, at the decrease of the albedo, to black when the albedo is equal to zero.
+In fact, the integrated magnitude of the Moon is greater than the one found above because some of the light is absorbed. In the case of the Moon, it must also be borne in mind that the surface does not diffuse sunlight uniformly (isotropically), so at full moon the surface appears about 6 times brighter than average. In astronomy, the **albedo** of an opaque body (planet, satellite, asteroid, etc.) is defined as the fraction of incident light that is not absorbed by the surface. Furthermore, if absorption in the visible range is independent of wavelength—as is roughly the case for the Moon—then a surface illuminated by the Sun appears white when its albedo equals one, light gray, medium gray, or dark gray as the albedo decreases, and black when the albedo is zero.
 
-Question 4.  In these assumptions, knowing that the integrated magnitude of the Moon at full moon is equal to $-12{,}7$, estimate its albedo and tell what color the lunar surface is.
+**Question 4.** Under the stated assumptions, given that the integrated magnitude of the Moon at full moon is equal to $-12{,}7$, estimate its albedo and state what color the lunar surface is.
 
-**Data:** distance EarthLune $D = 384\,000\ \text{km}$, equal to approximately $1/400$ of EarthSole distance; apparent angular diameter of the Sun and Moon as seen from Earth (they are approximately equal): $\theta \approx 0°32'$.
+**Data:** Earth–Moon distance $D = 384\,000\ \text{km}$, equal to about $1/400$ of the Earth–Sun distance; apparent angular diameter of the Sun and the Moon as seen from Earth (they are roughly equal): $\theta \approx 0°32'$.
 
-(*) For extended sources the integrated magnitude is that which would have a point source that emits the same amount of light.
+(*) For extended sources, the integrated magnitude is the magnitude that a point source emitting the same amount of light would have.
 
 **Topic:** [[Geometric Optics]], [[Astrophysics]]
 **Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]]
@@ -150,39 +150,39 @@ Un osservatore — accertatosi di non correre rischi (*) — vuol esaminare la p
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following table shows the number of points:
+**Colored Bands** — 50 points
 
-A perfectly collimated beam of light with a diameter of $1{,}00\ \text{mm}$ impacts at an angle of incidence $i = 50°00'$ from the air on a flat sheet of glass of thickness $t = 100\ \text{mm}$, and undergoes refraction whereby it propagates in the glass at an angle of refraction $r$. The refractive index $n$ of the glass depends on the wavelength $\lambda$ of the radiation in the vacuum according to the report:
+A perfectly collimated light beam with a diameter of $1{,}00\ \text{mm}$ strikes a flat glass plate of thickness $t = 100\ \text{mm}$ from air at an angle of incidence $i = 50°00'$ and undergoes refraction, such that within the glass it propagates at a refraction angle of $r$. The refractive index $n$ of the glass depends on the wavelength $\lambda$ of the radiation in vacuum according to the relation:
 
 $$n = a + \frac{b}{\lambda^2}$$
 
-where $a$ and $b$ are constants. The refractive index of air can be set to 1.
+where $a$ and $b$ are constants. The refractive index of air can be taken as 1.
 
-If the beam of light comes from a wavelength argon laser in the vacuum $\lambda_a = 546{,}1\ \text{nm}$, the refractive index of the glass is $1{,}480$, whereas using a wavelength semiconductor laser in the vacuum $\lambda_s = 689{,}4\ \text{nm}$, the refractive index of the glass is $1{,}452$.
+If the light beam comes from an argon laser with a vacuum wavelength of $\lambda_a = 546{,}1\ \text{nm}$, it is observed that the refractive index of the glass is $1{,}480$, whereas when a semiconductor laser with a vacuum wavelength of $\lambda_s = 689{,}4\ \text{nm}$ is used, the refractive index of the glass is $1{,}452$.
 
-In the case of argon lasers, calculate the wavelength, propagation rate and frequency of the radiation in the glass.
+**Question 1.** For the argon laser, calculate the wavelength, the propagation speed, and the frequency of the radiation in the glass.
 
-A white beam of light with the same geometric characteristics but wavelength in the vacuum between $400$ and $750\ \text{nm}$ is then used instead of the lasers. The radiation then scatters, and after passing through the thickness of the plate emerges into an elongated shape area.
+Then, instead of lasers, a beam of white light is used; it has the same geometric characteristics but a vacuum wavelength between $400$ and $750\ \text{nm}$. The radiation then undergoes dispersion, and after passing through the thickness of the plate, it emerges in an elongated area.
 
-Question 2. Find the refractive index of the glass at both ends, red and violet, of the white radiation.
+**Question 2.** Find the refractive index of the glass at the two extremes—red and violet—of white radiation.
 
-**Question 3.** Calculate the distance between the centre points where  after the sheet  red and violet light emerge; what is the maximum size of the elongated area that receives light on the back surface of the sheet of glass?
+**Question 3.** Calculate the distance between the central points at which, after the plate, the red and violet light emerge; what is the maximum size of the elongated area on the rear surface of the glass plate that receives light?
 
-An observer  making sure he is not at risk (*)  wants to examine the propagation of light by placing the pupil of one eye exactly on the axis:
-- (a) the beam reflected from the first surface;
-- (b) the beam transmitted by the plate;
-- (c) the beam that emerges from the plate on the same side of the source after reflecting on the second surface of the plate.
+An observer—having made sure that no risks are involved (*)—wishes to examine the propagation of light by placing the pupil of one eye exactly on the axis:
+- (a) of the beam reflected by the first surface;
+- (b) of the beam transmitted by the plate;
+- (c) of the beam that emerges from the plate on the same side as the source after having been reflected from the second surface of the plate.
 
-Question 4. Tell what the observer sees in each of the three cases.
+**Question 4.** State what the observer sees in each of the three cases.
 
-Question 5. In the same three cases, tell whether  while always keeping the pupil of the eye at the exact centre of the beams  some variation in color is observed depending on whether the pupil is adapted to low light (diameter about $6\ \text{mm}$) or to much light (diameter about $2\ \text{mm}$). The answers are justified in individual cases.
+**Question 5.** In the same three cases, state whether—while always keeping the pupil of the eye exactly at the center of the beams—any color variation is observed depending on whether the pupil is adapted to low light (diameter approximately $6\ \text{mm}$) or to bright light (diameter approximately $2\ \text{mm}$). Justify the answers in each individual case.
 
-**Number data:** for the speed of light in vacuum use the most accurate value: $c = 2{,}997 \times 10^8\ \text{m s}^{-1}$.
+**Numerical value:** For the speed of light in a vacuum, use the most accurate value: $c = 2{,}997 \times 10^8\ \text{m s}^{-1}$.
 
-Attention: Never look at the laser beam in this way, or the flash of a light!
+(*) WARNING: NEVER look at a laser beam in this way (even that of a small pointer), nor at the beam of an intense light!
 
 <!--fig:start-->
-**p.2**  Refraction of coloured beams in the sheet of glass
+**p.2** — Refraction of colored beams in the glass plate
 ![[_attachments/Teo09sol/Teo09sol_p2_f1.png]]
 <!--fig:end-->
 
@@ -243,35 +243,31 @@ L'esperimento viene ripetuto eliminando la forza esterna ed inclinando il tavolo
 
 <div class="qlang-split" data-lang="en"></div>
 
-The ball flight   75 points
+**The Flight of the Ball** — 75 points
 
-On a horizontal plane, a cart moves with negligible right-hand friction under the action of a constant horizontal force $\vec{F}$ of unknown shape. On the cart is a vertical axle mounted on which an electrocalamite holds a steel ball. The mass of the wheels is negligible. The electrocamite can be remotely operated with a remote control and thus the ball can be dropped at will.
+On a horizontal plane, a cart moves to the right with negligible friction under the action of a constant horizontal force $\vec{F}$ of unknown magnitude. On the cart there is a vertical rod on which an electromagnet is mounted; the electromagnet supports a steel ball. The mass of the wheels is negligible. The electromagnet can be operated remotely with a remote control, so the ball can be dropped at will.
 
-At a certain moment of the motorcycle, the remote control is actuated and the ball is observed falling at a distance $x_0$ from the foot of the axle.
+At a certain instant during the motion, the remote control is activated, and it is observed that the ball falls at a distance of $x_0$ from the foot of the rod.
 
-They are known:
-- the distance between the ball and the cart: $h_0 = 25{,}0\ \text{cm}$;
-- the mass of the cart: $M = 200{,}0\ \text{g}$;
-- ball mass: $m = 40{,}0\ \text{g}$;
-- $x_0 = 10{,}0\ \text{cm}$.
+The following are known: - the distance between the ball and the cart: $h_0 = 25{,}0\ \text{cm}$; - the mass of the cart: $M = 200{,}0\ \text{g}$; - the mass of the ball: $m = 40{,}0\ \text{g}$; - $x_0 = 10{,}0\ \text{cm}$.
 
-**Question 1.** From these data determine the numerical value of the cart acceleration before ($a$) and after ($a_0$) the ball is released. The cart speed at the time of release of the ball shall be $v_0 = 1{,}50\ \text{m s}^{-1}$.
+**Question 1.** From these data, determine the numerical value of the cart's acceleration before ($a$) and after ($a_0$) the ball is released. Let the cart's velocity at the moment the ball is released be $v_0 = 1{,}50\ \text{m s}^{-1}$.
 
-**Question 2.** Knowing that the ball's impact on the cart is completely anelastic, and lasts $\Delta t = 5\ \text{ms}$, determine the cart's speed at the end of the impact.
+**Question 2.** Given that the collision of the ball with the cart is perfectly inelastic and lasts $\Delta t = 5\ \text{ms}$, determine the velocity of the cart at the end of the collision.
 
-The experiment is repeated by eliminating the external force and tilting the table at an angle $\alpha$ from the horizontal, such that the cart system + ball, due to gravity, feels a force $\vec{F}'$ parallel to the plane, of a modulus equal to the force $\vec{F}$. The release device drops the ball the moment the cart starts moving.
+The experiment is repeated by eliminating the external force and tilting the table by an angle $\alpha$ relative to the horizontal, such that, owing to gravity, the cart-plus-ball system experiences a force $\vec{F}'$ parallel to the plane, with a magnitude equal to the force $\vec{F}$. The release mechanism lets the ball fall at the instant the cart begins to move.
 
-**Question 3.** Tell if  and possibly how  changes the point where the ball falls on the cart plane.
+**Question 3.** State whether—and if so, how—the point at which the ball lands on the trolley's surface changes.
 
-**Question 4.** Determine the cart speed immediately after impact with the ball, assuming that the impact is still $5\ \text{ms}$.
+**Question 4.** Determine the velocity of the cart immediately after the impact with the ball, assuming that, in this case too, the collision lasts $5\ \text{ms}$.
 
 <!--fig:start-->
-**p.3**  Tire with axle and ball, applied forces
+**p.3** — Cart with rod and ball, applied forces
 ![[_attachments/Teo09sol/Teo09sol_p3_f2.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.4**  Curved floor tiles, weight components
+**p.4** — Cart on an inclined plane, weight components
 ![[_attachments/Teo09sol/Teo09sol_p4_f3.png]]
 <!--fig:end-->
 
@@ -330,33 +326,33 @@ $$U_0 = \frac{27\,e^2}{20\,\varepsilon_0\, R}$$
 
 <div class="qlang-split" data-lang="en"></div>
 
-The value of the Lithium atom at Thomson   100 points
+Lithium Atom… at Thomson — 100 points
 
-Studies on the structure of matter in the late 19th century showed that an atom contains a certain number of electrons $Z$ equal to about half its atomic weight $A$. Furthermore, as an atom is electrically neutral, it must contain positive charges equal to negative charges. From the typical density values of solids, from the atomic weight and knowing Avogadro's number, the size of the atomic radius could be estimated.
+Studies of the structure of matter conducted in the latter part of the 19th century showed that an atom contains a certain number $Z$ of electrons, roughly equal to half of its atomic weight $A$. Moreover, since an atom is electrically neutral, it must contain positive charges in numbers equal to the number of negative charges. From typical densities of solids, from the atomic weight, and given Avogadro's number, one could estimate the size of the atomic radius.
 
-In the eighteenth and nineteenth centuries, the debate over atomic structure centered on the question of the distribution of electric charges in an atom. J. J. Thomson proposed a model of the atom in which electrons, point shaped and negatively charged, are located within a continuous distribution of positive charge having a spherical shape of radius equal to the atomic radius. Because of their mutual repulsion, electrons are distributed within the atom in different positions. In the fundamental state the electrons are stationary in their equilibrium position. The predictions of this model have been confirmed only in a limited set of experimental facts; however, the historical and exemplary value of the model makes it interesting enough to be treated in an electrostatic problem.
+Around the turn of the 19th and 20th centuries, the debate on atomic structure centered on the question of how electric charges are distributed within an atom. J. J. Thomson proposed a model of the atom in which point-like, negatively charged electrons are located within a continuous positive charge distribution that is spherical and has a radius equal to the atomic radius. Due to their mutual repulsion, the electrons are distributed at different positions within the atom. In the ground state, the electrons remain at rest in their equilibrium positions. The predictions of this model were confirmed only by a limited set of experimental facts; however, the model's historical and illustrative value makes it interesting enough to be addressed in an electrostatics problem.
 
-According to Thomson's model, a lithium atom has 3 electrons immersed in a homogeneous charge sphere with a total charge equal to that of the electrons, but of the opposite sign, so that the atom is neutral.
+According to Thomson's model, a lithium atom has 3 electrons immersed in a homogeneous sphere of charge whose total charge is equal to that of the electrons but of opposite sign, so that the atom is neutral.
 
-The lithium density is $\rho = 0{,}53\ \text{g cm}^{-3}$, the mass of a mole of lithium is $M = 6{,}941\ \text{g}$. A reasonable estimate of the size of the lithium atom is obtained by considering that each atom has the space of a cubic cell whose spindle $d$ gives the diameter of the charged sphere. Assuming this, estimate the radius $R$ of a lithium atom.
+**Question 1.** The density of lithium is $\rho = 0{,}53\ \text{g cm}^{-3}$, and the mass of one mole of lithium is $M = 6{,}941\ \text{g}$. A reasonable estimate of the size of a lithium atom is obtained by considering that each atom has available the space of a cubic unit cell whose edge $d$ gives the diameter of the charged sphere. Assuming this, estimate the radius $R$ of a lithium atom.
 
-**Question 2.** Find the electric field trend and potential of a spherical positive charge distribution, total value $3e$ and radius $R$, at all points in space. Assess its distance $r = R$ and plot the field module and potential graphs in terms of the distance $r$ from the centre of the sphere.
+**Question 2.** Derive the behavior of the electric field and the potential for a spherical distribution of positive charge with total value $3e$ and radius $R$, at all points in space. Evaluate their values at a distance $r = R$, and plot the graphs of the magnitude of the field and of the potential as functions of the distance $r$ from the center of the sphere.
 
-Question 3. Calculate, according to Thomson's model, how far from the center of the positive distribution are the lithium electrons in the two possible equilibrium states and when the atom is ionized once. For the purposes of calculations, the radius $R$ of the homogeneous charge distribution is assumed to be the same for the neutral atom and the ion.
+**Question 3.** Using Thomson's model, calculate the distance from the center of the positive charge distribution at which the electrons of lithium are located in the two possible equilibrium states and when the atom is singly ionized. For the calculations, assume that the radius $R$ of the uniform charge distribution is the same for the neutral atom and for the ion.
 
-**Question 4.** Determine how much energy has been supplied to the lithium atom to ionize it once it has started from the state with the electrons equidistant from each other (lower total energy configuration).
+**Question 4.** Determine how much energy was supplied to the lithium atom to ionize it once starting from the state in which the electrons are equidistant from one another (the configuration with the lowest total energy).
 
-**Note:** is considered to have been spent to form the positive charge sphere, a known energy, $U_0$, the numerical value of which, if necessary, is calculated using the ratio:
+**Note:** Consider that, in order to form the positively charged sphere, a known amount of energy, $U_0$, was expended; if needed, its numerical value is calculated using the relation:
 
 $$U_0 = \frac{27\,e^2}{20\,\varepsilon_0\, R}$$
 
 <!--fig:start-->
-The following shall be added to the list of the following:
+**p.5** — Electric field E(r)/E0 as a function of r/R
 ![[_attachments/Teo09sol/Teo09sol_p5_f4.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-The value of the input data shall be the sum of the values of the input data.
+**p.6** — Potential V(r)/V0 as a function of r/R
 ![[_attachments/Teo09sol/Teo09sol_p6_f5.png]]
 <!--fig:end-->
 

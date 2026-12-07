@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 2016 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,object/ball,object/inclined-plane"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 2016 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,object/ball,object/inclined-plane,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -69,45 +69,28 @@ f) Calcule la pérdida de energía en el rebote.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 1
+Problema 1
 
-Permettere di cadere verticalmente una palla di $1\ \text{Kg}$ sul punto A del piano inclinato
-come indicato nella figura. La palla rimbalza elasticamente formando un angolo di
-$40^\circ$ con la normale al pavimento. Il prossimo
-il ribasso si verifica al punto B,
-situato a distanza orizzontale di
-$3\ \text{m}$ per quanto riguarda il punto A. In questo
-secondo rimbalzo il pallone mantiene la
-componente della sua velocità parallela
-al
-piano
-inclinato,
-Ma
-la
-componente della sua velocità normale
-al piano inclinato inverte il suo senso,
-e il suo modulo diminuisce di metà del
-che avevo al momento di arrivare al
-- Piano.
+Se si lascia cadere verticalmente una palla di $1\ \text{Kg}$ sul punto A del piano inclinato, come indicato nella Figura. La palla rimbalza elasticamente formando un angolo di $40^\circ$ con la normale al piano. Il rimbalzo successivo avviene nel punto B, situato a una distanza orizzontale di $3\ \text{m}$ dal punto A. In questo secondo rimbalzo, la palla conserva la componente della sua velocità parallela al piano inclinato, ma la componente della sua velocità normale al piano inclinato inverte il suo verso, e il suo modulo si riduce alla metà di quello che aveva nel momento in cui ha raggiunto il piano.
 
-a) Calcolare la velocità con cui la palla rimbalza al punto A.
+a) Calcoli la velocità con cui la palla rimbalza nel punto A.
 
-b) Calcolare la quota da cui è caduta la palla.
+b) Calcoli l'altezza da cui è stata lasciata cadere la palla.
 
-c) Calcolare il tempo necessario per spostare la palla da A a B.
+c) Calcoli il tempo necessario affinché la palla si sposti da A a B.
 
-d) Calcolare la velocità al punto B prima del rimbalzo (modulo e direzione)
-rispetto al normale al pavimento).
+d) Calcoli la velocità nel punto B prima del rimbalzo (modulo e direzione
+rispetto alla normale al pavimento).
 
-e) Calcolare la velocità al punto B dopo il rimbalzo (modulo e direzione)
-rispetto al normale al pavimento).
+e) Calcoli la velocità nel punto B dopo il rimbalzo (modulo e direzione
+Rispetto alla normale al pavimento).
 
-f) Calcolare la perdita di energia nel rimbalzo.
+f) Calcoli la perdita di energia nel rimbalzo.
 
 
 <!--fig:start-->
 ![[_attachments/2016_1ra_prueba_preparatoria/2016_1ra_prueba_preparatoria_p2_f1.png]]
-Piano inclinato con palla rimbalzata
+*piano inclinato 40° con palla che rimbalza*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
@@ -118,45 +101,28 @@ Piano inclinato con palla rimbalzata
 
 <div class="qlang-split" data-lang="en"></div>
 
-The problem is 1
+Problem 1
 
-A ball of $1\ \text{Kg}$ is dropped vertically over point A of the inclined plane
-As shown in Figure 1. The ball bounces back elastically forming an angle of
-$40^\circ$ con la normal al piso. Next one
-rebound takes place at point B,
-located at a horizontal distance of
-$3\ \text{m}$ with respect to point A. In this
-Second rebound the ball keeps the ball
-component of its parallel velocity
-al
-flat
-inclined,
-But
-la
-component of its normal speed
-The inclined plane reverses its sense,
-And its module decreases to half the
-I had at the time of arriving at the
-The floor.
+A ball of $1\ \text{Kg}$ is dropped vertically onto point A on the inclined plane as shown in the figure. The ball rebounds elastically, making an angle of $40^\circ$ with the normal to the plane. The next rebound occurs at point B, which is a horizontal distance of $3\ \text{m}$ from point A. At this second rebound, the ball retains the component of its velocity parallel to the inclined plane, but the component of its velocity normal to the inclined plane reverses direction, and its magnitude is reduced to half of what it was at the moment the ball hit the plane.
 
-(a) Calculate the speed at which the ball bounces at point A.
+a) Calculate the speed at which the ball rebounds at point A.
 
-(b) Calculate the height from which the ball was dropped.
+b) Calculate the height from which the ball was dropped.
 
-(c) Calculate the time it takes for the ball to move from A to B.
+c) Calculate the time required for the ball to move from A to B.
 
-(d) Calculate the speed at point B before rebound (module and direction)
-compared to normal on the floor).
+d) Calculate the velocity at point B before the rebound (magnitude and direction
+with respect to the normal to the floor).
 
-(e) Calculate the speed at point B after rebound (module and direction)
-compared to normal on the floor).
+e) Calculate the velocity at point B after the rebound (magnitude and direction
+with respect to the normal to the floor).
 
-(f) Calculate the energy loss in the rebound.
+f) Calculate the energy loss during the bounce.
 
 
 <!--fig:start-->
 ![[_attachments/2016_1ra_prueba_preparatoria/2016_1ra_prueba_preparatoria_p2_f1.png]]
-*slanted piano 40° with rimming ball *
+*Inclined plane 40° with a bouncing ball*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
@@ -167,7 +133,7 @@ compared to normal on the floor).
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 2016 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 2016 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -220,38 +186,23 @@ d) ¿Cuánto tiempo tarda en recorrer todo el trayecto A $\to$ B $\to$ C $\to$ A
 
 Problema 2
 
-Un uomo deve spostare merci tra due città (B e C) situate in
-le coste di un fiume, come mostra la figura. Ha solo un'altra barca da remo per
-realizzare l'itinerario che consiste in:
-1. Prima, deve andare dalla città A (dove vive) alla città B
-(situato a $5\ \text{Km}$, e sullo stesso bordo di A), dove deve caricare la
-merci;
-2. Poi, deve attraversare il fiume fino alla città C, situata proprio davanti a B,
-e lì scaricare la merce;
-3. Infine, deve tornare a casa attraversando il fiume da C a A.
-Considera che:
-- per tutto il tempo che ha trascorso nel viaggio, il flusso del
-il fiume è $2\ \text{km/h}$ in direzione da A a B;
-- senza merci, il battello viaggia a $18\ \text{km/h}$ rispetto al fiume;
-- quando si carica, la velocità della barca rispetto al fiume è di solo
-$5\ \text{km/h}$.
+Un uomo deve trasportare merci tra due città (B e C) situate sulle rive di un fiume, come mostra la Figura. Dispone solo di una barca a remi per percorrere il tragitto che consiste in: 1. Prima di tutto, deve andare dalla città A (dove abita) alla città B (situata a $5\ \text{Km}$, sulla stessa riva di A), dove deve caricare la merce; 2. Poi deve attraversare il fiume fino alla città C, situata esattamente di fronte a B, e lì scaricare la merce; 3. Infine, deve tornare a casa attraversando il fiume da C ad A. Si consideri che: - per tutto il tempo impiegato per compiere il viaggio, la corrente del fiume è di $2\ \text{km/h}$ in direzione da A verso B; - senza merci, la barca si muove a $18\ \text{km/h}$ rispetto al fiume; - quando è carica, la velocità della barca rispetto al fiume è di solo $5\ \text{km/h}$.
 
 a) Quanto tempo ci vuole per andare da A a B?
 
-b) Qual è la direzione in cui deve puntare la sua barca per attraversare il fiume da B?
-fino a C in forma perpendicolare al canale del fiume?
+b) Qual è la direzione in cui deve puntare la tua barca per attraversare il fiume da B?
+asta C in forma perpendicolare all'alveo del fiume?
 
-Sapendo che il vettore di velocità del battello rispetto al fiume nel viaggio da C a A
-forma un angolo di $10^{\circ}$ con la riva (la riva in cui si trova la città C),
+Sapendo che il vettore velocità della barca rispetto al fiume, nel viaggio da C ad A, forma un angolo di $10^{\circ}$ con la riva (la riva su cui si trova la città C),
 
 c) Qual è la larghezza del fiume?
 
-d) Quanto tempo ci vuole per percorrere l'intero percorso A $\to$ B $\to$ C $\to$ A?
+d) Quanto tempo occorre per percorrere l'intero tragitto A $\to$ B $\to$ C $\to$ A?
 
 
 <!--fig:start-->
 ![[_attachments/2016_1ra_prueba_preparatoria/2016_1ra_prueba_preparatoria_p3_f2.png]]
-*fumore con sponda A, B, C e corrente*
+*fiume con sponde A, B, C e corrente*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]]
@@ -264,38 +215,23 @@ d) Quanto tempo ci vuole per percorrere l'intero percorso A $\to$ B $\to$ C $\to
 
 Problem 2
 
-A man has to move goods between two cities (B and C) located in
-The coastline of a river, as shown in Figure 1. It only has one rowing boat for
-to carry out the itinerary consisting of:
-1. First, you have to go from town A (where you live) to town B
-(located at $5\ \text{Km}$, and on the same bank as A), where the
-goods;
-2. Then, you have to cross the river to town C, located just in front of B,
-and land the goods there;
-3. Finally, he has to return home crossing the river from C to A.
-Consider that:
-- during the whole time it took him to make the journey, the current of the
-river is $2\ \text{km/h}$ in the direction from A to B;
-- without goods, the boat travels to $18\ \text{km/h}$ with respect to the river;
-- when loaded, the boat's speed relative to the river is only
-$5\ \text{km/h}$.
+A man has to transport goods between two cities (B and C) located on the banks of a river, as shown in the Figure. He has only a rowboat available to complete the journey, which consists of: 1. First, he must go from city A (where he lives) to city B (located at $5\ \text{Km}$ and on the same bank as A), where he must load the goods; 2. Then, he must cross the river to city C, which is located directly opposite B, and unload the goods there; 3. Finally, he must return home by crossing the river from C to A. Assume that: - throughout the entire time the journey took, the river current is $2\ \text{km/h}$ in the direction from A to B; - when unladen, the boat moves at $18\ \text{km/h}$ relative to the river; - when loaded, the boat's speed relative to the river is only $5\ \text{km/h}$.
 
-(a) How long does it take to go from A to B?
+a) What is the time it takes to go from A to B?
 
-(b) What direction should you aim your boat to cross the river from B?
-C in a perpendicular shape to the riverbed?
+b) What direction should your boat point in to cross the river from B?
+Up to C, perpendicular to the river channel?
 
-Knowing that the velocity vector of the boat with respect to the river on the journey from C to A
-forms an angle of $10^{\circ}$ with the shore (the shore on which city C is situated),
+Knowing that, on the journey from C to A, the velocity vector of the boat relative to the river makes an angle of $10^{\circ}$ with the bank (the bank on which city C is located),
 
-(c) what is the width of the river?
+c) What is the width of the river?
 
-(d) How long does it take to travel the entire journey A $\to$ B $\to$ C $\to$ A?
+d) How long does it take to cover the entire route A $\to$ B $\to$ C $\to$ A?
 
 
 <!--fig:start-->
 ![[_attachments/2016_1ra_prueba_preparatoria/2016_1ra_prueba_preparatoria_p3_f2.png]]
-*smoke with sponge A, B, C and current*
+*river with banks A, B, C and a current*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]]
@@ -306,7 +242,7 @@ forms an angle of $10^{\circ}$ with the shore (the shore on which city C is situ
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 2016 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,object/wheel"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 2016 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,object/wheel,topic/newtonian-mechanics,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -1230,31 +1166,32 @@ $27\pm3$
 <!--fig:start-->
 **p.26** — grafico log-log alcance L vs $N/N_T$
 <!--fig:end-->
+**Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Wheel (object)|Wheel]]
 
 <div class="qlang-split" data-lang="en"></div>
 
 Problem 3
 
-Consider a truck of mass $M = 2000\ \text{Kg}$ with the characteristics indicated in the
-Figure, where G indicates the center of mass of the truck.
-When the speed of the truck is
-$30\ \text{m/s}$, the brakes are suddenly applied so that the wheels stop rotating and the truck stops after
-$60\ \text{m}$.
+Consider a pickup truck of mass $M = 2000\ \text{Kg}$ with the characteristics shown in the Figure, where G denotes the center of mass of the pickup truck. When the truck's speed is $30\ \text{m/s}$, the brakes are applied suddenly so that the wheels stop rotating and the truck comes to a stop in $60\ \text{m}$.
 
-a) Calculate the braking acceleration of the truck, assuming constant deceleration.
+a) Calculate the truck's braking acceleration, assuming deceleration.
+constant.
 
-b) Calculate the time it takes for the truck to stop.
+b) Calculate the time it takes for the truck to come to a stop.
 
 c) Calculate the coefficient of friction.
 
-d) Calculate the magnitude of the normal force and of the friction force on each front wheel.
+d) Calculate the magnitude of the normal force and the frictional force on each wheel.
+front.
 
-e) Calculate the magnitude of the normal force and of the friction force on each rear wheel.
-Theoretical Problem 1
-Answer Sheet
-Item
+e) Calculate the magnitude of the normal force and the frictional force on each wheel.
+Rear. Theoretical Problem 1 Answer Sheet Subclause
 
-Score a)
+Score
+a)
 $v_A =$
 
 b)
@@ -1275,13 +1212,10 @@ $v_B' =$
 
 $\alpha' =$
 
-f)
-$\Delta E =$
-Theoretical Problem 2
-Answer Sheet
-Item
+f) $\Delta E =$ Theoretical Problem 2 Answer Sheet Subsection
 
-Score a)
+Score
+a)
 $t_{AB} =$
 
 b)
@@ -1295,12 +1229,10 @@ $d =$
 
 d)
 
-$T =$
-Theoretical Problem 3
-Answer Sheet
-Item
+$T =$ Theoretical Problem 3 Answer Sheet Subsection
 
-Score a)
+Score
+a)
 $a =$
 
 b)
@@ -1315,7 +1247,7 @@ Normal force:
 
 $N_B =$
 
-Friction force:
+Frictional force:
 
 $F_B =$
 
@@ -1325,14 +1257,11 @@ Normal force:
 
 $N_A =$
 
-Friction force:
+Frictional force:
 
-$F_A =$
-Argentine Physics Olympiad
+$F_A =$ Argentine Physics Olympiad
 
-Preparatory Tests
-First Test: Mechanics
-Experimental Part
+Preparatory Tests First Test: Mechanics Experimental Part
 
 Name: ..................................................................
 
@@ -1340,74 +1269,46 @@ D.N.I.: ......................................................................
 
 School: .................................................................
 
-- Before starting to solve the test, carefully read the ENTIRE statement of the test.
-- Write your name and your D.N.I. number in the indicated place. Do not write your name anywhere else on the test.
-- Do not write answers on the statement sheets, as they will not be considered.
-- Write on only one side of the sheets.
-Objectives
-- "Play" with granular media.
-- Study the dissipative effects of granular media on the dynamics of the containers that hold them.
+- Before you begin answering the test, read the ENTIRE ... carefully
+Statement of the same. - Write your name and your D.N.I. number in the indicated place. Do not write your name anywhere else on the test. - Do not write answers on the pages of the statement, as they will not be considered. - Write on only one side of the pages. Objectives - "Playing" with granular media. - Studying the dissipative effects of granular media on the dynamics of the containers that hold them.
 
-Brief description
-A granular medium consists of a set of macroscopic particles that interact with each other through contact forces. The size of the grains that make up this type of material ranges from millimeters to meters. Some examples of granular media are: rice, salt, polenta, sand, and even the material that forms the rings of Saturn. Granular matter can behave similarly to a solid but can also flow like a liquid. The dynamics of these media is therefore very difficult to describe, and theoretical and experimental studies are still being carried out to achieve a complete description of it.
-Systems composed of granular media have a highly dissipative behavior, as a consequence of the number of interactions between particles that occur within them. This is why they quickly reach a state of equilibrium in the absence of an external energy source.
+Brief description: A granular medium consists of a collection of macroscopic particles that interact with one another via contact forces. The size of the grains that make up this type of material ranges from millimeters to meters. Some examples of granular media are rice, salt, polenta, sand, and even the material that forms Saturn's rings. Granular matter can behave similarly to a solid but can also flow like a liquid. Consequently, the dynamics of these media are very difficult to describe, and theoretical and experimental studies are still being carried out in order to achieve a complete description of them. Systems composed of granular media exhibit highly dissipative behavior as a result of the number of particle interactions that occur within them. This is why they quickly reach an equilibrium state in the absence of an external energy source.
 
-Proposal
-Study the motion of a jar containing granular material.
-For this, it is proposed to load a cylindrical jar with granular material and roll it down an inclined plane, and then along a horizontal surface. The aim is to measure the maximum distance (L) reached by the jar as a function of the amount of granular substance it contains.
+Proposal: Study the motion of a jar containing granular material. To this end, it is proposed to fill a cylindrical jar with granular material and roll it down an inclined plane and then along a horizontal surface. The aim is to measure the maximum distance (L) reached by the jar as a function of the amount of granular material it contains.
 
-Instructions
-Implement an experimental setup similar to the one in Figure 1 and carry out the experiments.
+Instruction: Implement an experimental array similar to that in Figure 1 and carry out the experiments.
 
-Items that may be useful
-- Measuring tape.
-- Rigid cardboard or sheet metal.
-- Container cylinder.
-- Dry granular material.
-- Paper adhesive tape.
-- Supports for the inclined plane (books).
-- Dispenser for granular material.
-- Obstacle-free space, so that the cylinder can roll.
-Suggestions
--
-Use a glass jar as the cylinder, if possible transparent (coffee type of
-$250\ \text{g}$).
--
-Use different granular materials (rice, polenta, coarse salt, fine salt, dry sand, etc.).
--
-Use a tool to quantify the granular material used in the measurements, such as a plastic soda bottle cap.
--
-Check that the relationships between the maximum travel of the jar, the angle of the inclined plane and the available space are appropriate.
+Useful items: measuring tape. Rigid cardboard or sheet metal. Container cylinder. Dry granular material. Paper adhesive tape. Supports for the inclined plane (books). Granular-material dispenser. Clear space free of obstacles for the cylinder to roll. Suggestions: Use a glass jar as the cylinder, preferably transparent (coffee-type $250\ \text{g}$). Use different granular materials (rice, polenta, coarse salt, fine salt, dry sand, etc.). Use a tool to quantify the granular material used in the measurements, such as a plastic soda cap. Check that the relationships among the jar's maximum travel, the inclined plane's angle, and the available space are appropriate.
 
-Development of the experiments
-Once the experimental design has been implemented, for a fixed angle of the inclined plane and a fixed starting position:
+Conduct of the experiments Once the experimental design has been implemented, for a fixed angle of the inclined plane and a fixed starting position:
 
-a) Take measurements of the maximum distance (L) reached by the empty jar.
+a) Take measurements of the maximum distance (L) reached by the empty flask.
 
-b) Take measurements of the maximum distance (L) reached by the jar when it contains different amounts of granular material. That is, measurements N vs L (number of small caps of granular material placed in the jar versus maximum distance reached). Extend the measurements until the granular material completely fills the jar. Prepare a table with the results. Observe the behavior of the granular material contained in the jar during the course of the experiments (material distribution, its dynamic behavior, etc.).
+b) Take measurements of the maximum distance (L) reached by the flask when
+It contains different amounts of granular material. That is, N vs L measurements (the number of capsfuls of granular material placed in the jar versus the maximum distance reached). Extend the measurements until the granular material completely fills the jar. Prepare a table with the results. Observe the behavior of the granular material contained in the jar over the course of the experiments (material distribution, its dynamic behavior, etc.).
 
-c) Record the number of "small caps" ($N_T$) needed to fill the jar, with its corresponding uncertainty.
+c) Record the number of “tapitas” ($N_T$) needed to fill the bottle with its
+Corresponding uncertainty.
 
-Perform experiments using at least three different granular materials.
+Conduct experiments using at least three different granular materials.
 
-d) Prepare a graph taking as abscissa the number of small caps (N) divided by $N_T$ and as ordinate the distance L reached by the cylinder. This graph must contain the results of all the experiments (all the materials).
+d) Prepare a graph using as abscissas the number of caps (N) divided
+For $N_T$, and with the distance L attained by the cylinder taken as the ordinate. This graph must contain the results of all experiments (all materials).
 
-e) Analyze and describe the results that follow from the previous graph.
+e) Analyze and describe the results derived from the preceding graph.
 
-f) Prepare a log-log graph (logarithmic scales) in which all the results are included.
+f) Create a log-log plot (with logarithmic scales) that includes all the results.
 
 g) Analyze and describe the results that follow from this new graph.
 
-h) Explain qualitatively all the results obtained and relate them to the qualitative observations you made during the experiments (distribution of material, its dynamic behavior, etc.).
-Experimental Problem
-Answer sheet.
+h) Qualitatively explain all the results obtained and relate them to the qualitative observations you made during the experiments (distribution of material, its dynamic behavior, etc.). Experimental Problem Answer Sheet.
 
-part
+incise
 
 score
-a) and b)
+a) y b)
 
-Table with the results
+Table of results
 
 c)
 
@@ -1419,196 +1320,147 @@ Graph
 
 e)
 
-Analysis of the graph
+Graph analysis
 
 f)
 
-Log-log graph
+Log-log plot
 
 g)
 
-Analysis of the log-log graph
+Log-log plot analysis
 
 h)
 
-Qualitative explanation of the results and observations made.
-Theoretical Problem 1
-Answer Sheet
-Part
+Qualitative explanation of the results and observations made. Theoretical Problem 1 Answer Sheet Subsection
 
-Score a)
-$v_A = 4{,}782\ \text{m/s}$
-1.50 b)
-$h = 1{,}167\ \text{m}$
-1.00 c)
-$t = 0{,}976\ \text{s}$
-1.00 d)
+Score
+a)
+$v_A = 4{,}782\ \text{m/s}$ 1,50
+b)
+$h = 1{,}167\ \text{m}$ 1,00
+c)
+$t = 0{,}976\ \text{s}$ 1,00
+d)
 
 $v_B = 6{,}654\ \text{m/s}$
 
 $\alpha = 27{,}516^\circ$
 
-2.50 e)
+2,50
+e)
 
 $v_B' = 5{,}397\ \text{m/s}$
 
 $\alpha' = 85{,}396^\circ$
 
-2.50 f)
-$\Delta E = -7{,}573\ \text{J}$
-1.50
+2,50 f) $\Delta E = -7{,}573\ \text{J}$ 1,50
 
-For the solution, the following was used: $g = 9{,}8\ \text{m/s}^2$
-Theoretical Problem 2
-Answer Sheet
-Part
+For the solution, the following was used: $g = 9{,}8\ \text{m/s}^2$ Theoretical Problem 2 Answer Sheet Subsection
 
-Score a)
-$t_{AB} = 1/4\ \text{h}$
-2.50 b)
-$\alpha = 113{,}578^\circ$
-2.50 c)
+Score
+a)
+$t_{AB} = 1/4\ \text{h}$ 2,50
+b)
+$\alpha = 113{,}578^\circ$ 2,50
+c)
 
 River width:
 
 $d = 0{,}994\ \text{km}$
 
-2.50 d)
+2,50
+d)
 
 $T = 0{,}767\ \text{h}$
 
-2.50
+2,50
 
-For the solution, the following was used: $g = 9{,}8\ \text{m/s}^2$
-Theoretical Problem 3
-Answer Sheet
-Part
+For the solution, the following was used: $g = 9{,}8\ \text{m/s}^2$ Theoretical Problem 3 Answer Sheet Subpoint
 
-Score a)
-$a = 7{,}5\ \text{m/s}^2$
-1.00 b)
-$t = 4\ \text{s}$
-1.00 c)
-$\mu = 0{,}765$
-1.00 d)
+Score
+a)
+$a = 7{,}5\ \text{m/s}^2$ 1,00
+b)
+$t = 4\ \text{s}$ 1,00
+c)
+$\mu = 0{,}765$ 1,00
+d)
 
 Normal force:
 
 $N_B = 6583\ \text{N}$
 
-Friction force:
+Frictional force:
 
 $F_B = 5038\ \text{N}$
 
-3.50 e)
+3,50
+e)
 
 Normal force:
 
 $N_A = 3217\ \text{N}$
 
-Friction force:
+Frictional force:
 
 $F_A = 2462\ \text{N}$
 
-3.50
+3,50
 
-For the solution, the following was used: $g = 9{,}8\ \text{m/s}^2$
-Experimental Problem
-Answer sheet.
+For the solution, the following was used: $g = 9{,}8\ \text{m/s}^2$ Experimental Problem Answer Sheet.
 
-part
+incise
 
 score
-a) and b)
+a) y b)
 
-Table with the results
+Table of results
 
-9.00 c)
+9,00
+c)
 
 $N_T$
 
-2.00 d)
+2,00
+d)
 
 Graph
 
-4.00 e)
+4,00
+e)
 
-Analysis of the graph
+Graph analysis
 
-1.00 f)
+1,00 f)
 
-Log-log graph
+Log-log plot
 
-2.00 g)
+2,00 g)
 
-Analysis of the log-log graph
+Log-log plot analysis
 
-1.00 h)
+1,00 h)
 
 Qualitative explanation of the results and observations made.
 
-1.00
+1,00
 
 a) and b) Tables.
-In the experiments, Polenta, Rice and Coarse salt were used.
-N Polenta (lids)
-L Polenta (cm)
-N Rice (lids)
-L Rice (cm)
-N Coarse Salt (lids)
-L Coarse salt (cm)
-0
-$270\pm10$
-0
-$220\pm20$
-0
-$233\pm20$
-1
-$119\pm10$
-1
-$120\pm10$
-1
-$114\pm3$
-2
-$67\pm6$
-2
-$85\pm4$
-2
-$70\pm3$
-3
-$59\pm8$
-4
-$55\pm4$
-4
-$48\pm2$
-4
-$46\pm3$
-6
-$43\pm4$
-6
-$40\pm3$
-6
-$37\pm3$
-10
-$32\pm3$
-10
-$30\pm1$
-8
-$30\pm3$
-14
-$28\pm2$
-14
-$15\pm3$
-10
-$27\pm3$
-18
-2
+In the experiments, polenta, rice, and coarse salt were used. N Polenta (covers) L Polenta (cm) N Rice (covers) L Rice (cm) N Coarse Salt (covers) L Coarse Salt (cm) 0 $270\pm10$ 0 $220\pm20$ 0 $233\pm20$ 1 $119\pm10$ 1 $120\pm10$ 1 $114\pm3$ 2 $67\pm6$ 2 $85\pm4$ 2 $70\pm3$ 3 $59\pm8$ 4 $55\pm4$ 4 $48\pm2$ 4 $46\pm3$ 6 $43\pm4$ 6 $40\pm3$ 6 $37\pm3$ 10 $32\pm3$ 10 $30\pm1$ 8 $30\pm3$ 14 $28\pm2$ 14 $15\pm3$ 10 $27\pm3$ 18 2
+
 
 <!--fig:start-->
 ![[_attachments/2016_1ra_prueba_preparatoria/2016_1ra_prueba_preparatoria_p4_f3.png]]
 *truck with dimensions and center of mass*
 <!--fig:end-->
 
+**Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Wheel (object)|Wheel]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1xbj2yNnoLVybybg3au2PKsvXPwdXq0hb/view)
+
 ## Figure
 
 ## Figure
@@ -1638,9 +1490,9 @@ $27\pm3$
 ## Figure
 
 <!--fig:start-->
-**p.9** — cylinder on inclined plane with granular material
+**p.9** — cilindro su piano inclinato con granulare
 <!--fig:end-->
 
 <!--fig:start-->
-**p.26** — log-log graph range L vs $N/N_T$
+**p.26** — grafico log-log alcance L vs $N/N_T$
 <!--fig:end-->

@@ -5,8 +5,6 @@ concept_id: method_de_broglie_relation
 tags:
   - graph/method
 ---
-<img class="concept-icon" src="../static/concept-icons/de-broglie-relation-metodo.svg" alt="" loading="lazy">
-
 
 
 *Method* — **61** problemi/quesiti.

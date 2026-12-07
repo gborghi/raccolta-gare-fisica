@@ -136,7 +136,7 @@ with specific instructions.
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2010 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Ottica,object/prism,object/cylinder,object/slit"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2010 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Ottica,object/prism,object/cylinder,object/slit,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -202,87 +202,85 @@ PARTE I – PROPRIEDADES GEOMÉTRICAS
 
 <div class="qlang-split" data-lang="it"></div>
 
-04) La durata di questa prova è di due ore e trenta minuti, e l'alunno deve rimanere in aula per almeno novanta minuti.
+04) La durata di questa prova è di due ore e trenta minuti, e lo studente deve
+Rimanere nella sala per almeno novanta minuti.
 
-Osservazione:
-Alla fine di questo fascicolo puoi trovare una tabella con i valori della funzione seno tra
-$0$ e $90^\circ$.
+Nota: alla fine di questo quaderno è possibile trovare una tabella con i valori della funzione seno tra $0$ e $90^\circ$.
 
-PROPRIETÀ OTTICHE DI ELEMENTI IN ACRILICO
+Proprietà ottiche degli elementi in acrilico
 
-Introduzione (leggere attentamente):
-L'acrilico o polimetilmetacrilato è un materiale termoplastico rigido e trasparente. Ha una densità media di
-$1{,}19\ \text{g/cm}^3$. L'acrilico è la plastica più utilizzata nella fabbricazione di elementi ottici di precisione. La sua trasparenza è di circa il 92% ed è superiore a quella di altri tipi di plastica.
-L'obiettivo di questa pratica è determinare le proprietà ottiche dell'acrilico, più precisamente il suo indice di rifrazione. L'indice di rifrazione (n) è il rapporto tra la velocità della luce nel vuoto (c) e la velocità della luce in un determinato mezzo (v). La proprietà è descritta dalla seguente relazione:
+Introduzione (leggere attentamente): L'acrilico, o polimetilmetacrilato, è un materiale termoplastico rigido e trasparente. Ha una densità media di $1{,}19\ \text{g/cm}^3$. L'acrilico è la plastica più utilizzata nella fabbricazione di elementi ottici di precisione. La sua trasparenza è di circa il 92% ed è superiore a quella di altri tipi di plastica. L'obiettivo di questa pratica è determinare le proprietà ottiche dell'acrilico, più precisamente il suo indice di rifrazione. L'indice di rifrazione (n) è il rapporto tra la velocità della luce nel vuoto (c) e la velocità della luce in un determinato mezzo (v). La proprietà è descritta dalla seguente relazione:
 
 $$n = \frac{c}{v}$$
 
-La Legge della Rifrazione, nota come legge di Snell-Descartes, mostra la relazione tra gli indici di rifrazione dei materiali e gli angoli di rifrazione di un fascio di luce quando attraversa l'interfaccia tra due materiali diversi. La relazione è scritta come:
+La Legge della Rifrazione, nota come legge di Snell-Descartes, mostra la relazione tra gli indici di rifrazione dei materiali e gli angoli di rifrazione di un fascio di luce quando attraversa l'interfaccia tra due materiali diversi. La relazione è espressa come:
 
 $$n_1 \times \text{sen}(\theta_1) = n_2 \times \text{sen}(\theta_2)$$
 
-Kit sperimentale:
-Il kit sperimentale è composto dalle seguenti parti:
+Kit sperimentale: Il kit sperimentale è composto dalle seguenti parti:
 
-1 – Sorgente di luce collimata – composta da un cilindro di alluminio e un LED (diodo a emissione di luce) bianco al suo interno. La sorgente è alimentata da due pile AA da 1,5 Volt. Per accendere la sorgente è necessario che le pile siano inserite con le polarità corrette nel portapile. La sorgente è destinata all'uso su una superficie piana, ed è possibile seguire il percorso del fascio luminoso su un foglio di carta bianca. I disegni che saranno richiesti devono essere fatti sui fogli di carta del quaderno delle soluzioni.
-Osservazione: Prima di collegare le pile verificate la polarità (+ o -) nel portapile e sulle pile. Se le pile vengono inserite in modo errato il LED non si accenderà.
-Attenzione: Non tirate i fili di alimentazione della sorgente perché potrebbero staccarsi dal portapile e/o dal LED.
+1 – Fonte di luce collimata – composta da un cilindro di alluminio e da un LED (diodo emettitore di luce) bianco all'interno. La fonte è alimentata da due pile AA da 1,5 volt. Per accendere la fonte, è necessario inserire le pile nel supporto per pile con le polarità corrette. La fonte va utilizzata su una superficie piana; è possibile seguire il percorso del fascio luminoso su un foglio di carta bianca. I disegni che verranno richiesti devono essere eseguiti sui fogli di carta del quaderno delle risoluzioni. Nota: prima di collegare le pile, verificare la polarità (+ o -) sul supporto e sulle pile. Se le pile vengono inserite in modo errato, il LED non si accenderà. Attenzione: non tirare i fili di alimentazione della fonte, poiché potrebbero staccarsi dal supporto e/o dal LED.
 
-2 – Strumenti di misura: un righello da $20$ cm; un goniometro da $180^\circ$ e una matita.
+2 – Strumenti di misura: un righello di $20$ cm; un goniometro di $180^\circ$ e una matita.
 
-3 – Elemento Ottico – Un prisma triangolare di acrilico e un semicilindro di acrilico.
+3 – Elemento ottico – Un prisma triangolare in acrilico e un semicilindro in acrilico.
 
-Tutto il materiale è riposto in una cartelletta di plastica trasparente. Maneggiate con cura e identificate le parti. Al termine della prova riponete tutto il materiale nuovamente dentro la cartelletta e consegnatela al commissario. È espressamente vietato portare via il materiale.
+Tutto il materiale è riposto in una cartellina di plastica trasparente. Maneggiarlo con cura e identificare le parti. Al termine della prova, rimettere tutto il materiale nella cartellina e consegnarla al sorvegliante. È espressamente vietato portare il materiale con sé.
 
-FOTO DEL KIT E DEL FUNZIONAMENTO DELLA SORGENTE
+FOTO DEL KIT E DELL'OPERAZIONE DELLA FONTE
 
-SORGENTE DI LUCE
+FONTE DI LUCE
 
 PARTE I – PROPRIETÀ GEOMETRICHE
 
+**Topic:** [[Geometric Optics]]
+**Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
+**Objects:** [[Prism (object)|Prism]], [[Cylinder (object)|Cylinder]], [[Slit (object)|Slit]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X84FhDlLZh3A7FY4ZbX-B0lOeOGEA6hI/view)
+
 <div class="qlang-split" data-lang="en"></div>
 
-04) The duration of this exam is two hours and thirty minutes, and the student must remain in the room for at least ninety minutes.
+04) The duration of this test is two hours and thirty minutes, and the student must
+Remain in the room for at least ninety minutes.
 
-Note:
-At the end of this booklet you can find a table with values of the sine function between
-$0$ and $90^\circ$.
+Note: At the end of this notebook, you may find a table of sine function values between $0$ and $90^\circ$.
 
-OPTICAL PROPERTIES OF ACRYLIC ELEMENTS
+Optical Properties of Acrylic Elements
 
-Introduction (read carefully):
-Acrylic or polymethyl methacrylate is a rigid and transparent thermoplastic material. It has an average density of
-$1{,}19\ \text{g/cm}^3$. Acrylic is the plastic most used in the manufacture of precision optical elements. Its transparency is about 92% and higher than other types of plastic.
-The objective of this practice is to determine the optical properties of acrylic, more precisely its refractive index. Refractive index (n) is the ratio between the speed of light in vacuum (c) and the speed of light in a given medium (v). The property is described by the following relation:
+Introduction (read carefully): Acrylic or polymethyl methacrylate is a rigid, transparent thermoplastic material. It has an average density of $1{,}19\ \text{g/cm}^3$. Acrylic is the most widely used plastic in the manufacture of precision optical components. Its transparency is about 92% and is higher than that of other types of plastic. The aim of this experiment is to determine the optical properties of acrylic, more precisely its refractive index. The refractive index (n) is the ratio of the speed of light in a vacuum (c) to the speed of light in a given medium (v). The property is described by the following relationship:
 
 $$n = \frac{c}{v}$$
 
-The Law of Refraction, known as Snell-Descartes law, shows the relation between the refractive indices of materials and the refraction angles of a light beam when crossing the interface between two different materials. The relation is written as:
+The Law of Refraction, known as Snell-Descartes' law, shows the relationship between the refractive indices of materials and the refraction angles of a beam of light as it passes through the interface between two different materials. The relationship is written as:
 
 $$n_1 \times \text{sen}(\theta_1) = n_2 \times \text{sen}(\theta_2)$$
 
-Experimental kit:
-The experimental kit consists of the following parts:
+Experimental kit: The experimental kit consists of the following parts:
 
-1 – Collimated light source – consisting of an aluminum cylinder and a white LED (light-emitting diode) inside it. The source is powered by two 1.5 Volt AA batteries. To turn on the source, the batteries must be inserted with the correct polarities in the battery holder. The source is to be used on a flat surface, and it is possible to follow the path of the light beam on a sheet of white paper. The drawings that will be requested must be made on the sheets of paper in the solutions notebook.
-Note: Before connecting the batteries, check the polarity (+ or -) on the holder and on the batteries. If the batteries are inserted incorrectly, the LED will not turn on.
-Caution: Do not pull the power wires of the source because they may become disconnected from the holder and/or the LED.
+1 – Collimated light source – consisting of an aluminum cylinder with a white LED (light-emitting diode) inside. The source is powered by two 1.5-volt AA batteries. To turn the source on, the batteries must be inserted into the battery holder with the correct polarity. The source is to be used on a flat surface; it is possible to trace the path of the light beam on a sheet of white paper. The drawings that will be requested must be done on the sheets of paper from the solutions booklet. Note: Before connecting the batteries, check the polarity (+ or -) on the holder and on the batteries. If the batteries are inserted incorrectly, the LED will not light up. Caution: Do not pull the power wires of the source, as they may become disconnected from the holder and/or the LED.
 
-2 – Measuring instruments: a $20$ cm ruler; a $180^\circ$ protractor and a pencil.
+2 – Measuring instruments: a ruler of $20$ cm; a protractor of $180^\circ$ and a pencil.
 
-3 – Optical Element – A triangular acrylic prism and an acrylic semi-cylinder.
+3 – Optical Element – An acrylic triangular prism and an acrylic semi-cylinder.
 
-All the material is packed in a transparent plastic folder. Handle with care and identify the parts. At the end of the exam, place all the material back inside the folder and hand it to the invigilator. It is strictly forbidden to take the material with you.
+All materials are stored in a transparent plastic folder. Handle with care and identify the parts. At the end of the exam, put all the materials back in the folder and hand it to the invigilator. It is strictly forbidden to take the materials with you.
 
-PHOTOS OF THE KIT AND OF THE OPERATION OF THE SOURCE
+PHOTOS OF THE KIT AND OF THE POWER SUPPLY OPERATION
 
 LIGHT SOURCE
 
-PART I – GEOMETRICAL PROPERTIES
+PART I – GEOMETRIC PROPERTIES
+
+**Topic:** [[Geometric Optics]]
+**Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
+**Objects:** [[Prism (object)|Prism]], [[Cylinder (object)|Cylinder]], [[Slit (object)|Slit]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X84FhDlLZh3A7FY4ZbX-B0lOeOGEA6hI/view)
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2010 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Ottica,object/prism"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2010 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Ottica,object/prism,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -334,7 +332,7 @@ Other articles of heading 810
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2010 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Ottica,object/prism"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2010 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Ottica,object/prism,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -371,7 +369,7 @@ Other articles of heading 810
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2010 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Ottica,object/prism,object/slit"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2010 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Ottica,object/prism,object/slit,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -401,20 +399,13 @@ Feixe de luz
 
 <div class="qlang-split" data-lang="it"></div>
 
-3) Determina la massa del prisma in grammo.
+3) Determina la massa del prisma in grammi.
 
-PARTE II  DIVERGENZA DEL FONTE
+PARTE II – DIVERGENZA DALLA FONTE
 
-Considerando che il LED è una fonte puntaria, la luce che attraversa la fessura di uscita avrà una certa divergenza
-che si denoterà con $\theta$. Metti la fonte di luce sul foglio (pagina 3) del libretto di risposte. Fate il conto
-di origine, identificandola, e tracciando i due raggi più esterni come indicato nella figura seguente, insieme al raggi
-centrale.
+Considerando il LED come sorgente puntiforme, la luce, nel passare attraverso la fenditura di uscita, presenterà una certa divergenza che indicheremo con $\theta$. Posiziona la sorgente luminosa sul foglio (pagina 3) del quaderno delle risposte. Traccia il contorno della sorgente, identificandola, e traccia i due raggi più esterni come indicato nella figura sottostante, insieme al raggio centrale.
 
-$\theta$
-Vestile superiore
-della fonte
-Fonte di luce
-Fonte di luce
+$\theta$ Vista superiore da fonte Fascio di luce Fascio di luce
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -426,18 +417,11 @@ Fonte di luce
 
 3) Determine the mass of the prism in grams.
 
-Part II  Source divergence
+PART II – SOURCE DIVERGENCE
 
-Considering the LED as a point source, when the light passes through the output crack, it will have a certain divergence to the
-which we shall denote $\theta$. Place the light source on the sheet (page 3) of the answer book. Make the outline
-the source, identifying it, and tracing the two outermost rays as shown in the figure below, together with the ray
-The central.
+Considering the LED as a point source, as the light passes through the exit slit, it will have a certain divergence, which we will denote by $\theta$. Place the light source on the sheet (page 3) of the answer booklet. Outline the source, identify it, and draw the two outermost rays as indicated in the figure below, together with the central ray.
 
-$\theta$
-Other articles of heading 810
-from the source
-Light beam
-Light beam
+$\theta$ Top view of the source Light beam Light beam
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -447,7 +431,7 @@ Light beam
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2010 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Ottica,object/prism"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2010 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Ottica,object/prism,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -479,22 +463,15 @@ $\theta_d$
 
 <div class="qlang-split" data-lang="it"></div>
 
-1) Dal disegno dell'assemblaggio misurare il valore dell'angolo $\theta$ in gradi.
+1) A partire dal disegno di assemblaggio, misura il valore dell'angolo $\theta$ in gradi.
 
-PARTE III  METTAZIONE DELLE SCEPTIONI ANGLIARE
+PARTE III – MISURA DELLA DEVIAZIONE ANGOLARE
 
-Un fascio di luce che attraversa un prisma inclinato subirà una deviazione angolare, che denoteremo con $\theta_d$. Guarda il
-Il modello di montaggio illustrato nella figura seguente, che deve essere riprodotto sperimentalmente sulla foglia di
-risposta.
+Un fascio di luce, nel attraversare un prisma inclinato, subirà una deviazione angolare che indicheremo con $\theta_d$. Si veda lo schema del montaggio rappresentato nella figura sottostante, il quale dovrà essere riprodotto sperimentalmente sul foglio di risposta.
 
-Fonte di luce
-$\theta_d$
-$\theta_i$
-Vestile superiore
-Normalmente la superficie
+Fonte de Luz $\theta_d$ $\theta_i$ Vista superiore Normale alla superficie
 
-A
-$\theta_d$
+A $\theta_d$
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Ray Tracing (metodo)|Ray Tracing]], [[Snell's Law (metodo)|Snell's Law]]
@@ -504,22 +481,15 @@ $\theta_d$
 
 <div class="qlang-split" data-lang="en"></div>
 
-1) From the assembly drawing measure the angle $\theta$ in degrees.
+1) From the assembly drawing, measure the value of angle $\theta$ in degrees.
 
-PART III  Measurement of the angular deviation
+PART III – MEASUREMENT OF ANGULAR DEVIATION
 
-A beam of light passing through an inclined prism will experience an angular deviation, which we will denote by $\theta_d$. Look at that.
-The assembly scheme shown in the figure below, which should be reproduced experimentally on the sheet of
-Answer.
+When a beam of light passes through an inclined prism, it will undergo an angular deflection, which we will denote by $\theta_d$. See the diagram of the setup shown in the figure below; this diagram must be reproduced experimentally on the answer sheet.
 
-Source of Light
-$\theta_d$
-$\theta_i$
-Other articles of heading 810
-Normal surface area
+Light Source $\theta_d$ $\theta_i$ Top View Normal to Surface
 
-A
-$\theta_d$
+A $\theta_d$
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Ray Tracing (metodo)|Ray Tracing]], [[Snell's Law (metodo)|Snell's Law]]
@@ -529,7 +499,7 @@ $\theta_d$
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2010 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Ottica,object/prism"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2010 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Ottica,object/prism,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -550,11 +520,8 @@ para estas três montagens os valores de $\theta_i$ (grau) e $\theta_d$ (grau), 
 
 <div class="qlang-split" data-lang="it"></div>
 
-1) Si verifica sperimentalmente che la minima deviazione angolare si verifica quando la luce passa attraverso il prisma in
-tragittoria simmetrica al piano bissettoriale dell'angolo prisma. Fate tre montaggi diversi (usate le pagine 5 e 6 in
-locali indicati). In questi tre montamenti misurare l'angolo $\theta_d$ corrispondente alla deviazione minima rispetto al fascio
-Incidente. Disegna solo il fascio di luce centrale. Fate il contorno della sorgente e del prisma acrilico. Determina
-per questi tre assemblaggi i valori $\theta_i$ (grado) e $\theta_d$ (grado), indicati nella tabella di pagina 4.
+1) Si verifica sperimentalmente che la deviazione angolare minima si verifica quando la luce passa attraverso il prisma in
+Traiettoria simmetrica rispetto al piano bisettore dell'angolo del prisma. Realizza tre montaggi diversi (usa le pagine 5 e 6 nei punti indicati). In questi tre montaggi, misura l'angolo $\theta_d$ corrispondente alla deviazione minima rispetto al fascio incidente. Disegna solo il fascio luminoso centrale. Traccia il contorno della sorgente e quello del prisma acrilico. Per questi tre montaggi, determina i valori di $\theta_i$ (gradi) e $\theta_d$ (gradi), e indica tali valori nella tabella della pagina 4.
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Ray Tracing (metodo)|Ray Tracing]], [[Snell's Law (metodo)|Snell's Law]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -564,11 +531,8 @@ per questi tre assemblaggi i valori $\theta_i$ (grado) e $\theta_d$ (grado), ind
 
 <div class="qlang-split" data-lang="en"></div>
 
-1) It has been experimentally shown that the minimum angular deviation occurs when light passes through the prism in the
-a symmetrical trajectory to the biceptor plane of the angle of the prism. Make three different assemblies (use pages 5 and 6 in the
-locations indicated). In these three assemblies measure the angle $\theta_d$ corresponding to the minimum deviation from the beam
-The incident. Draw only the central beam of light. Make the contour of the fountain and the acrylic prism. Determine
-for these three assemblies the values of $\theta_i$ (grade) and $\theta_d$ (grade), and indicate them in the table on page 4.
+1) It is experimentally verified that the minimum angular deviation occurs when light passes through the prism at
+Trajectory symmetric to the bisector plane of the prism angle. Set up three different assemblies (use pages 5 and 6 in the indicated places). In these three assemblies, measure the angle $\theta_d$ corresponding to the minimum deviation relative to the incident beam. Draw only the central light beam. Outline the source and the acrylic prism. For these three assemblies, determine the values of $\theta_i$ (degrees) and $\theta_d$ (degrees), and enter them in the table on page 4.
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Ray Tracing (metodo)|Ray Tracing]], [[Snell's Law (metodo)|Snell's Law]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -578,7 +542,7 @@ for these three assemblies the values of $\theta_i$ (grade) and $\theta_d$ (grad
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2010 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Ottica,object/prism"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2010 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Ottica,object/prism,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -603,15 +567,14 @@ PARTE IV – MEDIDA DO ÂNGULO DE REFLEXÃO TOTAL
 
 <div class="qlang-split" data-lang="it"></div>
 
-2) Considerando che l'indice di refrazione dell'aria determina l'indice di refrazione del prisma in condizione di deviazione
-minimo per i tre assemblaggi. Indicare i valori ottenuti per n nella tabella di pagina 4.
-In caso di deviazione minima abbiamo:
+2) Considerando pari a 1 l'indice di rifrazione dell'aria, determina l'indice di rifrazione del prisma nella condizione di deviazione.
+Valore minimo per le tre montature. Indichi i valori ottenuti per n nella tabella a pagina 4. Nella condizione di deviazione minima si ha:
 
 $$n = \frac{\text{sen}\left[(A+\theta_d)/2\right]}{\text{sen}(A/2)}$$
 
-Calcola il valore medio per l'indice di refrazione dell'acrilico e indica il valore nella tabella di pagina 4.
+Calcoli il valore medio dell'indice di rifrazione dell'acrilico e lo indichi nella tabella a pagina 4.
 
-PARTE IV  Misura dell'angolo di riflessione TOTAL
+PARTE IV – MISURA DELL'ANGOLO DI RIFRAZIONE TOTALE
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -621,15 +584,14 @@ PARTE IV  Misura dell'angolo di riflessione TOTAL
 
 <div class="qlang-split" data-lang="en"></div>
 
-2) Whereas the air refractive index determines the refractive index of the prism in the deviation condition
-minimum for all three assemblies. Please indicate the values obtained for n in the table on page 4.
-In the minimum deviation condition we have:
+2) Taking the refractive index of air as 1, determine the refractive index of the prism under the deviation condition.
+Minimum for the three assemblies. Indicate the values obtained for n in the table on page 4. Under the condition of minimum deviation, we have:
 
 $$n = \frac{\text{sen}\left[(A+\theta_d)/2\right]}{\text{sen}(A/2)}$$
 
-Calculate the mean value for the refractive index of acrylic and indicate it in the table on page 4.
+Calculate the average value for the refractive index of acrylic and enter it in the table on page 4.
 
-Part IV  Measurement of the total angle of reflection
+PART IV – MEASUREMENT OF THE TOTAL REFLECTION ANGLE
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -639,7 +601,7 @@ Part IV  Measurement of the total angle of reflection
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2010 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Ottica,object/prism"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2010 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Ottica,object/prism,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -666,17 +628,12 @@ PARTE V – MEDIDA DO FOCO
 
 <div class="qlang-split" data-lang="it"></div>
 
-1) Realizzare l'assemblaggio secondo lo schema proposto di seguito (utilizza pagina 7). Ottieni la condizione di riflessione
-totale come indicato nel diagramma seguente e misurare il valore di $\theta_r$, indicando il tabella e il disegno di montaggio in
-foglio (indicate i contorni della fonte e del prisma e disegnate solo il fascio centrale). In condizione di riflessione totale $\theta_r$
-la luce si riflette completamente sulla superficie opposta alla faccia da cui la luce colpisce il prisma.
+1) Esegua il montaggio secondo lo schema proposto di seguito (utilizzi la pagina 7). Ottenga la condizione di riflessione.
+Totale come indicato nello schema sottostante e misura il valore di $\theta_r$, indicandolo nella tabella e nel disegno di montaggio sulla scheda (indica i contorni della sorgente e del prisma e disegna solo il fascio centrale). Nella condizione di riflessione totale, $\theta_r$, la luce si riflette totalmente sulla superficie opposta alla faccia attraverso cui la luce incide sul prisma.
 
-Fonte di luce
-$\theta_r$
-Vestile superiore
-Normalmente la superficie
+Fonte de Luz $\theta_r$ Vista superiore Normale alla superficie
 
-PARTE V  Misurazione del foco
+PARTE V – MISURA DEL FUOCO
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]]
@@ -686,17 +643,12 @@ PARTE V  Misurazione del foco
 
 <div class="qlang-split" data-lang="en"></div>
 
-1) Install according to the scheme proposed below (use page 7). Get the reflection condition
-total as shown in the diagram below and measure the value of $\theta_r$, indicating it in the table and the assembly drawing in the
-sheet (indicate the contours of the source and prism and draw only the centre beam). In the full reflection condition $\theta_r$
-The light reflects fully on the surface opposite the face from which the light hits the prism.
+1) Assemble according to the diagram proposed below (use page 7). Achieve the reflection condition.
+Total as indicated in the diagram below, and measure the value of $\theta_r$, indicating it in the table and on the assembly drawing on the sheet (indicate the outlines of the source and the prism, and draw only the central beam). Under the condition of total reflection, $\theta_r$: the light reflects completely on the surface opposite the face through which the light enters the prism.
 
-Source of Light
-$\theta_r$
-Other articles of heading 810
-Normal surface area
+Light Source $\theta_r$ Top View Normal to Surface
 
-Part V  Measurement of the focus
+PART V – FOCUS MEASUREMENT
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]]
@@ -706,7 +658,7 @@ Part V  Measurement of the focus
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2010 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Ottica,object/lens,object/cylinder"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2010 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Ottica,object/lens,object/cylinder,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -749,15 +701,10 @@ F
 
 <div class="qlang-split" data-lang="en"></div>
 
-1) Make the two mountings shown in the figure below using the semicircular as a flat convex lens now. Draw the centre beam in the spaces reserved on page 9 (assembly 1 and assembly 2). Measure F and
-indicate their values in the table on page 8.
+1) Now, using the half-cylinder as a plano-convex lens, assemble the two setups shown in the figure below. Draw the central beam in the spaces provided on page 9 (setup 1 and setup 2). Measure F and
+Indicate their values in the table on page 8.
 
-Source of Light
-Other articles of heading 810
-Source of Light
-Other articles of heading 810
-F
-F
+Light Source Top View Light Source Top View F F
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Ray Tracing (metodo)|Ray Tracing]], [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]]
@@ -767,7 +714,7 @@ F
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="OBF 2010 — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Ottica,object/lens"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="OBF 2010 — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Ottica,object/lens,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -819,7 +766,7 @@ where R is the fucking half-cylinder.
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="OBF 2010 — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Ottica,object/prism,object/lens"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="OBF 2010 — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Ottica,object/prism,object/lens,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 

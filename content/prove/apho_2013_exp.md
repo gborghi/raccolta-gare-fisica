@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2013 — Sperimentale — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/fluid-mechanics,argomento/fluidi,difficolta/4,multidisciplina/multi,object/ball,object/pendulum,object/wire"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2013 — Sperimentale — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/fluid-mechanics,argomento/fluidi,difficolta/4,multidisciplina/multi,object/ball,object/pendulum,object/wire,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -376,173 +376,166 @@ The wind turbine efficiency $\eta_{WT}$ is defined as the ratio of power deliver
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Energia eolica e sue metriche**
+**L'energia eolica e le sue metrologie**
 
-### I. Apparecchi
+### I. Apparato
 
 ![[APhO_2013_exp_p1_f1.png]]
-*Figura 1. Impostazione complessiva.*
+*Figura 1. Configurazione complessiva.*
 
-1. Telle di vento con filo di nichromo (niccholo-cromo)
-2. Ventilatore per computer: con sensore di frequenza
-3. Pallone di ping pong
-4. Filamento di filo: Attenzione a non toccare il filamento
-5. Cassa elettronica per filo caldo
-6. Turbina: con sensore di frequenza
-7. Multimetro digitale (DMM) n. 1: per la misurazione delle frequenze
-8. DMM 2 e 3
-9. Fornace: con uscita regolabile 15 V massimo e 9 V massimo
+1. Galleria del vento con filo di nicromo (nichel-cromo)
+2. Ventola per computer: con sensore di frequenza
+3. Palla da ping pong
+4. Filamento del filo caldo: fate attenzione a non toccare il filamento.
+5. Scatola elettronica per hotwire
+6. Turbine: con sensore di frequenza
+7. Multimetro digitale (DMM) n. 1: per la misurazione della frequenza
+8. DMM n. 2 e n. 3
+9. Alimentazione: con uscita regolabile, 15 V max e 9 V max
 10. Righello (50 cm)
-11. Stagno statico
-12. Cavi con coperte di banana alle due estremità (3 coppie)
-13. Cable con una copertura a banana e una copertura a coccodrillo ad ogni estremità (1 coppia)
+11. Supporto statico
+12. Cavi con connettori a banana a entrambe le estremità (3 coppie)
+13. Cavo con connettore banana e connettore a coccodrillo a ciascuna estremità (1 coppia)
 
 ### Costanti e dati
 
-# Quantità # Simbolo # Valore #
+| Quantità | Simbolo | Valore |
 |---|---|---|
-| Gravitational acceleration | $g$ | $9.81\ \text{m/s}^2$ |
-| Mass density of air | $\rho_A$ | $1.2\ \text{kg/m}^3$ |
-| Ping pong ball diameter | $d_B$ | $(39.5 \pm 0.1)\ \text{mm}$ |
+| Accelerazione di gravità | $g$ | $9.81\ \text{m/s}^2$ |
+| Densità di massa dell'aria | $\rho_A$ | $1.2\ \text{kg/m}^3$ |
+| Diametro della palla da ping pong | $d_B$ | $(39.5 \pm 0.1)\ \text{mm}$ |
 
-Non è richiesta l'analisi degli errori.
+L'analisi degli errori non è richiesta.
 
 ### II. Introduzione
 
-L'energia eolica è una fonte di energia rinnovabile e pulita in rapida espansione e sta diventando sempre più importante per alimentare la nostra crescente popolazione. L'energia eolica può essere convertita in energia elettrica utile utilizzando una turbina eolica come mostrato alla figura 2.
+L'energia eolica è una fonte di energia rinnovabile e pulita in rapida espansione, e sta diventando sempre più importante per alimentare la nostra popolazione in crescita. L'energia eolica può essere convertita in energia elettrica utilizzabile mediante una turbina eolica, come mostrato nella Figura 2.
 
-Esploreremo la fisica dell'energia eolica e delle turbine e le loro relative metrologie. In questo caso, la velocità del vento è valutata in due modi: Anemometro a palle di ping pong e anemometro a filo caldo. Infine, esploreremo anche la fisica della turbina eolica e la sua efficienza di conversione di energia. Utilizzeremo un tunnel a vento con un ventilatore di aspirazione ad una estremità che fornisce un flusso di vento laminare (non turbolento). [1]
+Esploreremo la fisica dell'energia eolica e delle turbine eoliche, nonché le relative metrologie. Indagheremo due metodi per misurare la velocità del vento, ossia l'anemometro a palla da ping pong e l'anemometro a filo caldo. Infine, esploreremo anche la fisica della turbina eolica e l'efficienza di conversione di potenza di quest'ultima. Utilizzeremo una galleria del vento dotata, all'estremità, di un ventilatore di aspirazione che genera un flusso d'aria laminare (non turbolento).[^1]
 
-Questo esperimento è diviso in cinque sezioni:
+Questo esperimento è suddiviso in cinque sezioni:
 
-- A. Sottopiede teorico
-- B. Il tunnel del vento
-- C. Anemometro a pallone di ping pong
+- A. Quadro teorico di riferimento
+- B. La galleria del vento
+- C. Anemometro a palline da ping pong
 - D. Anemometro a filo caldo:
-- (1) Metodo di temperatura costante
-- (2) Metodo di corrente costante
-- E. Turbine eoliche
+- (1) Metodo della temperatura costante
+- (2) Metodo a corrente costante
+- E. Turbina eolica
 
-*Figura 2. Un'arredamento di turbine eoliche in un parco eolico.*
+*Figura 2. Un insieme di turbine eoliche in un parco eolico.*
 
-[^1]: In contrasto, un tunnel con ventilatore che soffia nel tunnel ha un flusso di vento più turbolento.
+[^1]: Al contrario, una galleria del vento con un ventilatore che soffia all'interno della galleria presenta un flusso d'aria più turbolento.
 
 ### III. Esperimento e domande
 
-#### [A] Sfondi teorici [1.0 ptt]
+#### [A] Quadro teorico [1,0 pt]
 
-Esploreremo gli aspetti teorici di base dell'energia eolica e dell'efficienza di conversione di energia di una turbina eolica.
+Esploreremo gli aspetti teorici di base dell'energia eolica e l'efficienza di conversione dell'energia di una turbina eolica.
 
 ![[APhO_2013_exp_p3_f1.png]]
-*Figura 3. (a) Un pacchetto tubulare di vento. (b) A wind turbine intercepting the wind flow.*
+*Figura 3. (a) Un pacchetto tubolare di vento. (b) Una turbina eolica che intercetta il flusso di vento.*
 
-**[A.1]** Si consideri un pacchetto di aria con densità di massa $\rho_A$ che scorre attraverso un tubo con un'area di sezione trasversale $A_0$ come mostrato alla figura 3(a). Mostra che la potenza contenuta nel vento è:
+**[A.1]** Si consideri un pacchetto d'aria con densità di massa $\rho_A$ che fluisce attraverso un tubo con area della sezione trasversale $A_0$, come mostrato nella Figura 3(a). Dimostrare che la potenza contenuta nel vento è:
 
 $$
 P_W = \frac{1}{2}\,\rho_A\,A_0\,v_0^{\,n} \tag{1}
 $$
 
-Qual è il valore di $n$? Determineremo anche $n$ sperimentalmente nella parte B.2.
-[0.4 pt]
+Qual è il valore di $n$? Determiniamo inoltre $n$ sperimentalmente nella parte B.2. [0.4 pt]
 
-**[A.2]** Ora consideriamo una turbina eolica con una superficie del rotore $A_0$, che intercetta una sezione tubulare del vento della stessa area di sezione trasversale come mostrato nella figura 3(b). La velocità al rotore può essere presumita di $(v_0 + v_2)/2$. La potenza massima che può essere estratta dalla turbina eolica può essere scritta come:
+**[A.2]** Ora si consideri una turbina eolica con un'area del rotore pari a $A_0$, che intercetta una sezione tubolare del vento avente la stessa area della sezione trasversale, come mostrato nella Figura 3(b). La velocità al livello del rotore può essere assunta pari a $(v_0 + v_2)/2$. La potenza massima che può essere estratta dalla turbina eolica può essere espressa come:
 
 $$
 P_R = \frac{1}{4}\,\rho_A\,A_0\,(v_0 + v_2)\,(v_0^2 - v_2^2) \tag{2}
 $$
 
-Il vento a valle rallenta di un fattore $\lambda$, dove $\lambda = v_2/v_0$. Per ottenere la potenza massima della turbina, $\lambda$ non può essere troppo bassa (perché il flusso di vento si fermerà) o troppo alta (il che significa che la turbina cattura molto poca potenza dal vento). Trova il valore ottimale di $\lambda$ che permetterà di ottenere la potenza massima per la turbina eolica.
-[0.4 pt]
+Il vento a valle rallenta di un fattore $\lambda$, dove $\lambda = v_2/v_0$. Affinché la turbina estragga la potenza massima, $\lambda$ non può essere troppo basso (poiché il flusso di vento si fermerà) né troppo alto (il che significa che la turbina cattura pochissima potenza dal vento). Determina il valore ottimale di $\lambda$ che fornirà la potenza massima per la turbina eolica. [0.4 pt]
 
-**[A.3]** Definisce l'efficienza del rotore (o il coefficiente di potenza) $C_P$ come la potenza che può essere estratti dal rotore della turbina eolica $P_R$ rispetto alla potenza eolica disponibile $P_W$:
+**[A.3]** Definiamo l'efficienza del rotore (o coefficiente di potenza) $C_P$ come il rapporto tra la potenza che può essere estratta dal rotore dell'aerogeneratore $P_R$ e la potenza eolica disponibile $P_W$:
 
 $$
 C_P = \frac{P_R}{P_W} \tag{3}
 $$
 
-Sulla base della risposta alla domanda A.2, trovare il valore massimo di $C_P$. Questo valore è chiamato efficienza Betz[^2] che fissa il limite teorico dell'efficienza massima di conversione di potenza di una turbina eolica.
-[0.2 pt]
+Sulla base della tua risposta alla domanda A.2, determina il valore massimo di $C_P$. Questo valore è chiamato efficienza di Betz[^2] e costituisce il limite teorico dell'efficienza massima di conversione di potenza di una turbina eolica. [0.2 pt]
 
-[^2]: Albert Betz, un fisico tedesco che ha derivato questa formula nel 1919.
+[^2]: Albert Betz, fisico tedesco che ricavò questa formula nel 1919.
 
-Il tunnel del vento
+#### [B] La galleria del vento [3,2 pt]
 
-Useremo un tunnel a vento con ventilatore per computer per servire come generatore di vento soffiando il vento dal tunnel a vento (un tunnel a vento di aspirazione) per ottenere un flusso di vento più laminare.
+Utilizzeremo una galleria del vento dotata di una ventola per computer, da impiegare come generatore di vento, soffiando il vento fuori dalla galleria del vento (una galleria del vento di tipo aspirante) per ottenere un flusso d'aria più laminare.
 
-La misurazione della velocità di rotazione del motore o della turbina eolica è importante nell'ingegneria dell'energia eolica. Utilizziamo un semplice circuito di sensori optoelettronici come mostrato di seguito per misurare la frequenza di rotazione del motore. Il sensore ottico è costituito da un paio di emettitori di luce a infrarossi e da un rilevatore che rilevano una striscia riflettente sulla lama mentre il motore ruota (Figura 4).
+Misurare la velocità di rotazione del motore o dell'aerogeneratore è importante nell'ingegneria dell'energia eolica. Utilizzeremo un semplice circuito a sensore optoelettronico, come mostrato di seguito, per misurare la frequenza di rotazione del motore. Il sensore ottico è costituito da una coppia di emettitore e rilevatore di luce infrarossa che rileverà una striscia riflettente sull'elica mentre il motore ruota (Figura 4).
 
-**Instruzioni e avvertimenti:**
+**Istruzioni e avvertenze:**
 
-- **A.** Connettere il circuito opto-sensore come mostrato alla figura 4.
-- **B.** **AVVERTORE:** Si prega di essere attenti con i jack di coccodrillo sulla batteria per il sensore ottico, sono piuttosto fragili.
-- **C.** **AVVERTORE:** Se non è necessario leggere la frequenza del motore, si prega di disconnettere la batteria per evitare di esaurire la sua potenza.
-- **D.** **AVVERTORE:** Se è necessario leggere la tensione dell'alimentazione, è possibile utilizzare un DMM (multimetro digitale) per ottenere cifre più significative.
-- **E.** **AVVERTORE:** Se si utilizza il DMM come ampere-metro, si faccia attenzione al limite di autonomia. Se si fa saltare il fusibile DMM, viene fornito solo un sostituto.
+- **A.** Collegare il circuito del foto-sensore come mostrato nella Figura 4.
+- **B.** **AVVERTENZA:** Si prega di fare attenzione ai connettori a coccodrillo sulla batteria per l'optosensore: sono piuttosto fragili.
+- **C.** **AVVISO:** Se non hai bisogno di leggere la frequenza del motore, scollega la batteria per evitare di scaricarla.
+- **D.** **AVVISO:** Se devi leggere la tensione proveniente dall'alimentatore, puoi utilizzare un DMM (multimetro digitale) per ottenere un maggior numero di cifre significative.
+- **E.** **ATTENZIONE:** se si utilizza il DMM come amperometro, fare attenzione al limite di portata. Se si fa bruciare il fusibile del DMM, viene fornito un solo ricambio.
 
 ![[APhO_2013_exp_p4_f1.png]]
-*Figura 4. Connessione di uscita del sensore ottico al DMM # 1 che funziona come voltmeter o frequenza.*
+*Figura 4. Collegamento dell'uscita del fotosenore al DMM #1, che funziona come voltmetro o frequenzimetro.*
 
-**[B.1]** Senza energia al motore, passare il DMM #1 alla modalità voltmeter (etichettata V sul DMM) e girare il ventilatore manualmente e lentamente e vedrai che la tensione cambia. Il segnale dell'ottrosensore è descritto in modo diretto come funzione della rotazione della lama (o del tempo). Indicare il periodo del segnale.
-[0.8 pt]
+**[B.1]** In assenza di alimentazione al motore, imposta il DMM n. 1 in modalità voltmetro (contrassegnata con V sul DMM) e ruota la ventola manualmente e lentamente: vedrai che la tensione varia. Traccia approssimativamente il segnale dell'optosensore in funzione della rotazione delle pale (o del tempo). Indica il periodo del segnale. [0.8 pt]
 
-La velocità del vento all'interno del tunnel è determinata principalmente dalla frequenza di rotazione ($f_M$) del motore del generatore di vento. La relazione tra la velocità del vento (misurata al centro del tunnel) e la frequenza del motore è stata misurata come mostrato nella figura 5 di seguito e segue una semplice relazione lineare:
+La velocità del vento all'interno del tunnel è determinata principalmente dalla frequenza di rotazione ($f_M$) del motore del generatore eolico. La relazione tra la velocità del vento (misurata al centro del tunnel) e la frequenza del motore è stata misurata come mostrato nella Figura 5 qui sotto e segue una semplice relazione lineare:
 
 $$
 v = 0.0873\ \text{meter} \times f_M \tag{4}
 $$
 
 ![[APhO_2013_exp_p5_f1.png]]
-*Figura 5. Velocità del vento (al centro del tunnel) vs. la frequenza di rotazione del ventilatore del motore.*
+*Figura 5. Velocità del vento (al centro della galleria) in funzione della frequenza di rotazione della ventola del motore.*
 
-**[B.2]** La ventola motrice presenta un'efficienza meccanica piuttosto fissa (rapporto tra la potenza eolica $P_W$ generata e la potenza elettrica in ingresso alla ventola motrice $P_M$) per la tensione nominale: $3\ \text{V} < V_M < 12\ \text{V}$. Questa efficienza meccanica è data da $\eta_M = P_W/P_M$. Esegui un esperimento per determinare l'efficienza meccanica $\eta_M$ e il fattore di potenza $n$ per la potenza eolica $P_W$ nell'Eq. 1. Segna il tuo diagramma di connessione.
-[2.4 pt]
+**[B.2]** Il ventilatore a motore presenta un'efficienza meccanica piuttosto fissa (rapporto tra la potenza eolica $P_W$ generata e la potenza elettrica in ingresso al ventilatore a motore $P_M$) per la tensione nominale: $3\ \text{V} < V_M < 12\ \text{V}$. Tale efficienza meccanica è data da $\eta_M = P_W/P_M$. Esegui un esperimento per determinare l'efficienza meccanica $\eta_M$ e il fattore di potenza $n$ per la potenza eolica $P_W$ nell'Eq. 1. Disegna uno schizzo del tuo schema di collegamento. [2,4 pt]
 
-#### [C] Anemometro a pallone di ping-pong [3.5 ptt]
+#### [C] Anemometro a palla da ping pong [3.5 pt]
 
-La misurazione della velocità del vento è un'attività primaria di metrologia nell'ingegneria dell'energia eolica. Esamineremo un metodo molto semplice per misurare la velocità del vento utilizzando un pendolo a palla di ping pong come mostrato nella Figura 6.
+La misurazione della velocità del vento è un'attività metrologica primaria nell'ingegneria dell'energia eolica. Indagheremo un metodo molto semplice per misurare la velocità del vento utilizzando un pendolo a sfera da ping pong, come mostrato nella Figura 6.
 
 ![[APhO_2013_exp_p5_f2.png]]
-*Figura 6. Ping pong ball anemometer experiment.*
+*Figura 6. Esperimento con anemometro a palline da ping pong.*
 
-Il principio di funzionamento è molto semplice, il vento impone una forza di trazione e devia il pendolo del ping pong da un angolo $\theta$. Questa forza di trazione è data da:
+Il principio di funzionamento è molto semplice: il vento eserciterà una forza di trascinamento e devierà il pendolo da ping pong di un angolo $\theta$. Questa forza di trascinamento è data da:
 
 $$
 F_D = \frac{1}{2}\,C_D\,\rho_A\,A_B\,v^{\,m} \tag{5}
 $$
 
-se $C_D$ è il coefficiente di resistenza dell'oggetto, $\rho_A$ è la densità del fluido (aria), $A_B$ è la sezione trasversale della palla di ping pong, $v$ è la velocità della palla rispetto al fluido e $m$ è il fattore di potenza. La massa della palla di ping pong $m_B$ (in grammi) è scritta sulla palla come mostrato alla figura 6(c). Si prega di consultare Constants & Data su pag. 2 per altri dati.
+dove $C_D$ è il coefficiente di resistenza dell'oggetto, $\rho_A$ è la densità del fluido (aria), $A_B$ è la sezione trasversale della pallina da ping pong, $v$ è la velocità della pallina rispetto al fluido e $m$ è il fattore di potenza. La massa della pallina da ping pong $m_B$ (in grammi) è indicata sulla pallina come mostrato nella Figura 6(c). Per altri dati, si rimanda a Costanti e dati a pag. 2.
 
-**Instruzioni e avvertimenti:**
+**Istruzioni e avvertenza:**
 
-- **A.** Inserire il filo del pendolo nella fessura con il righello stampato come mostrato alla figura 6(d). Posiziona la palla di ping pong al centro del tunnel. Il righello stampato aiuta a calcolare l'angolo di deviazione $\theta$.
-- **B.** **AVVERTORE:** La giunta tra il filo e la palla di ping pong è fragile. Per favore, sii gentile.
-- **C.** **AVVERTORE:** Assicuratevi che il pendolo del ping pong si muova liberamente.
-- **D.** **AVVERTORE:** Se non è necessario leggere la frequenza del motore, si prega di disconnettere la batteria da 9 V per evitare di esaurire la sua potenza.
+- **A.** Inserisci il filo del pendolo nella fessura con la riga stampata, come mostrato nella Figura 6(d). Posiziona la palla da ping pong al centro del tunnel. La riga stampata ti aiuta a calcolare l'angolo di deviazione $\theta$.
+- **B.** **ATTENZIONE:** Il giunto tra la filettatura e la palla da ping pong è fragile. Si prega di procedere con delicatezza.
+- **C.** **AVVISO:** Assicurarsi che il pendolo da ping pong si muova liberamente.
+- **D.** **AVVISO:** Se non hai bisogno di leggere la frequenza del motore, scollega la batteria da 9 V per evitare di esaurirne la carica.
 
-**[C.1]** Relazionare la velocità del vento $v$ come funzione dell'angolo di deflessione $\theta$. Disegna il diagramma della forza. Esprimere la risposta in termini, tra gli altri, della densità di massa dell'aria ($\rho_A$) e della massa della palla di ping pong ($m_B$).
-[0,7 pts]
+**[C.1]** Relaziona la velocità del vento $v$ in funzione dell'angolo di deviazione $\theta$. Disegna il diagramma delle forze. Esprimi la risposta in termini, tra gli altri, della densità di massa dell'aria ($\rho_A$) e della massa della palla da ping pong ($m_B$). [0,7 punti]
 
-**[C.2]** Eseguire un esperimento per determinare $C_D$ e $m$.
-[2,8 pts]
+**[C.2]** Esegui un esperimento per determinare $C_D$ e $m$. [2,8 punti]
 
-#### [D] Anemometro a filo caldo [6,7 ptt]
+#### [D] Anemometro a filo caldo [6.7 pt]
 
-L'anemometro di palline di ping-pong che abbiamo appena studiato non è proprio adatto per applicazioni pratiche che di solito richiedono una lettura elettrica. Quindi, esamineremo un altro metodo per misurare la velocità del vento: l'anemometro a filo caldo (HWA). L'HWA utilizza un filamento che diventa caldo quando la corrente elettrica passa attraverso di esso. Quando il vento soffia, essa introduce una convezione forzata che toglie il calore dal filamento in modo che la temperatura (e quindi la resistenza) del filamento scenda come mostrato nella figura 7 (a meno che non venga compensata aumentando la potenza elettrica). Questo fenomeno può essere sfruttato per misurare la velocità del vento. In questo esperimento studieremo le caratteristiche del filo caldo rispetto alla varia velocità del vento.
+L'anemometro a pallina da ping pong che abbiamo appena studiato non è davvero adatto per applicazioni pratiche che di solito richiedono una lettura elettrica. Pertanto, esamineremo un altro metodo per misurare la velocità del vento: l'anemometro a filo caldo (HWA). L'HWA utilizza un filamento che si riscalda quando vi si fa passare una corrente elettrica. Quando soffia il vento, questo induce una convezione forzata che sottrae calore al filamento, cosicché la temperatura (e quindi la resistenza) del filamento diminuirà, come mostrato nella Figura 7 (a meno che non venga compensata aumentando la potenza elettrica). Questo fenomeno può essere sfruttato per misurare la velocità del vento. In questo esperimento studieremo le caratteristiche del filo caldo in relazione alla variazione della velocità del vento.
 
 ![[APhO_2013_exp_p6_f1.png]]
-*Figura 7. Anemometro a filo caldo con vento che soffia nell'aereo.*
+*Figura 7. Anemometro a filo caldo con vento che soffia verso il piano.*
 
-Utilizziamo un filamento di metallo (tungsten) da una lampadina ordinaria dove la lampadina viene intenzionalmente rotta per esporre il filamento. Per un piccolo cambiamento di temperatura, la resistenza del filamento segue una relazione lineare:
+Utilizziamo un filamento metallico (di tungsteno) proveniente da una comune lampadina, la quale viene intenzionalmente rotta per mettere a nudo il filamento. Per una piccola variazione di temperatura, la resistenza del filamento segue una relazione lineare:
 
 $$
 R_w = R_0\,[1 + \alpha\,(T_w - T_0)] \tag{6}
 $$
 
-se $R_w$ è la resistenza del filamento a temperatura $T_w$, $R_0$ è la resistenza a temperatura $T_0$ e $\alpha$ è il coefficiente di temperatura della resistenza. Per il tungsteno, il valore è $\alpha = 4.5\times10^{-3}\ /^{\circ}\text{C}$.
+dove $R_w$ è la resistenza del filamento alla temperatura $T_w$, $R_0$ è la resistenza alla temperatura $T_0$ e $\alpha$ è il coefficiente termico di resistenza. Per il tungsteno, il valore è $\alpha = 4.5\times10^{-3}\ /^{\circ}\text{C}$.
 
-Ora, consideriamo il trasferimento di calore tra il filamento e il suo ambiente circostante, che può avvenire attraverso la convezione naturale (senza fonte esterna di movimento del vento/fluido), la convezione forzata (con fonte esterna di disturbo), la conduttività (principalmente al tenore e alla base del filamento) e la radiazione.
+Ora considereremo il trasferimento di calore tra il filamento e l'ambiente circostante, il quale può avvenire per convezione naturale (senza fonte esterna di vento/movimento del fluido), per convezione forzata (con fonte esterna di disturbo), per conduzione (principalmente verso il supporto e la base del filamento) e per irraggiamento.
 
-Si consideri il caso in cui il filamento è riscaldato da una potenza esterna, come la corrente elettrica, e trasmette il calore al suo ambiente mediante tutti i processi di cui sopra. Dopo che il sistema è stato raggiunto l'equilibrio, l'equilibrio di potenza può essere espresso come:
+Si consideri il caso in cui il filamento venga riscaldato da una sorgente di potenza esterna, ad esempio da una corrente elettrica, e trasferisca il calore all'ambiente circostante tramite tutti i processi sopra indicati. Dopo che il sistema ha raggiunto l'equilibrio, il bilancio di potenza può essere espresso come:
 
 $$Q_{input} = Q_{\text{forced convection}} + Q_{\text{natural convection}} + Q_{\text{conduction}} + P_{\text{radiation}},$$
 
@@ -550,9 +543,9 @@ $$
 V_W\,I_W = h'\,A_W\,(T_W - T_0) + Q_{nc} + Q_{\text{conduction}} + A_W\,\sigma\,\varepsilon\,(T_W^4 - T_0^4) \tag{7}
 $$
 
-se $A_W$ è la superficie del filamento, $T_0$ la temperatura ambiente/circondante (presumibilmente la temperatura originale del filamento), $\sigma$ la costante Stefan-Boltzmann, $\varepsilon$ l'emissività e $h'$ il coefficiente di trasferimento di calore convezione forzata.
+dove $A_W$ è l'area superficiale del filamento, $T_0$ è la temperatura della stanza/dell'ambiente circostante (presumibilmente la temperatura iniziale del filamento), $\sigma$ è la costante di Stefan-Boltzmann, $\varepsilon$ è l'emissività e $h'$ è il coefficiente di trasferimento di calore per convezione forzata.
 
-Per la convezione forzata del filamento di filo caldo, il processo di convezione forzata può essere espresso come legge di King: $h' = a' + b\,v^{\,c}$, dove $a'$ e $b$ sono costanti e $c$ è il fattore di potenza della velocità del vento. La lunghezza del filamento è molto maggiore della sua larghezza e quindi il trasferimento di calore tramite conduttività può essere ignorato. Per una piccola differenza di temperatura ($T_w \sim T_0$), $T_w^4 - T_0^4 \sim T_0^3\,(T_w - T_0)$, quindi il trasferimento di calore da radiazione può essere scritto come $4\,A_W\,\sigma\,\varepsilon\,T_0^3\,(T_W - T_0) \to k\,(T_W - T_0)$ e $Q_{nc}$ può essere considerato costante. Dopo aver preso in considerazione tutti questi possiamo riscrivere Eq. (6) as:
+Per la convezione forzata del filamento del filo caldo, il processo di convezione forzata può essere espresso mediante la legge di King: $h' = a' + b\,v^{\,c}$, dove $a'$ e $b$ sono costanti e $c$ è il fattore di potenza della velocità del vento. La lunghezza del filamento è molto maggiore della sua larghezza; pertanto, il trasferimento di calore per conduzione può essere trascurato. Per una piccola differenza di temperatura ($T_w \sim T_0$), $T_w^4 - T_0^4 \sim T_0^3\,(T_w - T_0)$, quindi il trasferimento di calore per irraggiamento può essere espresso come $4\,A_W\,\sigma\,\varepsilon\,T_0^3\,(T_W - T_0) \to k\,(T_W - T_0)$ e $Q_{nc}$ può essere considerato costante. Dopo aver tenuto conto di tutto ciò, possiamo riscrivere l'Eq. (6) come:
 
 $$
 V_W\cdot I_W = (a + b\,v^{\,c})\,(T_W - T_0) \tag{8}
@@ -560,171 +553,154 @@ $$
 
 con $a = a' + Q_{nc}/(T_w - T_0) + 4\,A_W\,\sigma\,\varepsilon\,T_0^3$.
 
-Ora faremo esperimenti per determinare il valore di $b/a$ e $c$ con due metodi diversi: filo caldo con temperatura costante e corrente costante che scorre attraverso di esso.
+Ora condurremo degli esperimenti per determinare il valore di $b/a$ e $c$ con due metodi diversi: il filo caldo a temperatura costante e il filo caldo con corrente costante che vi scorre attraverso.
 
-Montaggiare il filamento di filo a caldo su una canna di acciaio come mostrato nella figura 8(a) e inserirlo all'interno del tunnel del vento attraverso il foro (potete ruotare il tunnel del vento). Quando inserire il cavo caldo nel tunnel del vento, assicurarsi di avere l'orientamento corretto: la sezione trasversale più grande del filamento del cavo caldo è perpendicolare al flusso del vento, vedi figura 8(b). **AVVERTORE:** Non toccare il filamento.
+Montare il filamento del filo caldo su una barra d'acciaio come mostrato nella Figura 8(a) e introdurlo all'interno della galleria del vento attraverso il foro (è possibile ruotare la galleria del vento). Quando si inserisce il filo caldo nella galleria del vento, assicurarsi di aver scelto l'orientamento corretto: la sezione trasversale più grande del filamento del filo caldo è perpendicolare al flusso d'aria, vedi Figura 8(b). **AVVERTENZA:** Si prega di non toccare il filamento.
 
 ![[APhO_2013_exp_p8_f1.png]]
-*Figura 8. (a) Filamento a filo a caldo. (b) Hotwire filament in the wind tunnel.*
+*Figura 8. (a) Filamento del filo caldo. (b) Filamento del filo caldo nella galleria del vento.*
 
-I due esperimenti richiedono un circuito elettronico per eseguire che forniamo in una scatola elettronica, vedi figura 9 di seguito. Per eseguire ciascuno degli esperimenti, avrai bisogno solo di un lato del circuito. In cima alla scatola c'è un piccolo interruttore per passare tra i due, etichettato come CTA (Continent Temperature Anemometer) e CCA (Continent Current Anemometer).
+I due esperimenti richiedono un certo circuito elettronico per essere eseguiti; tale circuito ci forniamo in una scatola elettronica, vedi la Figura 9 qui sotto. Per eseguire ciascuno degli esperimenti, ti servirà solo un lato del circuito. Sulla parte superiore della scatola c'è un piccolo interruttore per passare dall'uno all'altro lato; i due lati sono contrassegnati come CTA (Anemometro a temperatura costante) e CCA (Anemometro a corrente costante).
 
 ![[APhO_2013_exp_p8_f2.png]]
-*Figura 9. a) Cassa elettronica a fili caldi. b) Circuito di Anemometro di Temperatura Costante (CTA). (c) Circuito di anemometro a corrente continua (CCA).*
+*Figura 9. (a) Scatola elettronica a filo caldo. (b) Circuito dell'anemometro a temperatura costante (CTA). (c) Circuito dell'anemometro a corrente costante (CCA).*
 
 ![[APhO_2013_exp_p9_f1.png]]
-*Figura 10. a) Impostazione dell'anemometro di temperatura costante (CTA) a sinistra. b) Impostazione dell'anemometro di corrente costante (CCA) sulla destra.*
+*Figura 10. (a) Configurazione dell'anemometro a temperatura costante (CTA) a sinistra. (b) Configurazione dell'anemometro a corrente costante (CCA) a destra.*
 
-##### [D.1] Metodo di temperatura costante [3,2 pts]
+##### [D.1] Metodo della temperatura costante [3,2 punti]
 
-Il metodo di temperatura costante è eseguito mantenendo costante la temperatura del filo caldo (e quindi la sua resistenza) per diverse velocità del vento. Per raggiungere questo obiettivo utilizziamo un ponte di Wheatstone con una resistenza variabile (POT) attraverso il filo caldo per bilanciare il ponte come mostrato nella figura 9(b).
+Il metodo della temperatura costante viene attuato mantenendo costante la temperatura del filo caldo (e quindi la sua resistenza) per diverse velocità del vento. Per ottenere ciò, utilizziamo un ponte di Wheatstone con un resistore variabile (POT) collegato in parallelo al filo caldo, al fine di bilanciare il ponte come mostrato nella Figura 9(b).
 
-In primo luogo, bilanciamo il ponte regolaendo il potenziometro (POT) per impostare il $V_{CALIBRATION}$ a zero. Quando la velocità del vento aumenta, $R_W$ diminuisce e il ponte si distacca. Per ripristinare $R_W$ e riequilibrare il ponte occorre aumentare $V_W$ (aumentando $V_{INPUT}$) per aumentare la dissipazione di potenza.
+Innanzitutto bilanciamo il ponte regolando il potenziometro (POT) per portare $V_{CALIBRATION}$ a zero. Quando la velocità del vento aumenta, $R_W$ diminuisce e il ponte perde l'equilibrio. Per ripristinare $R_W$ e riequilibrare il ponte, dobbiamo aumentare $V_W$ (aumentando $V_{INPUT}$) per incrementare la dissipazione di potenza.
 
-La seguente formula è utilizzata nell'esperimento di temperatura costante:
+Nell'esperimento a temperatura costante si utilizza la seguente formula:
 
 $$
 \frac{V_W^2}{R_W} = (a + b\,v^{\,c})\,(T_w - T_0) \tag{9}
 $$
 
-con $V_W$ e $R_W$ che sono il potenziale e la resistenza attraverso il cavo caldo. Non misuriamo il potenziale di filo di caldo, ma misuriamo il potenziale di caduta attraverso il ponte di Wheatstone ($V_{INPUT}$). Con questa sostituzione, Eq. 9 può essere riscritta come:
+con $V_W$ e $R_W$ che rappresentano il potenziale e la resistenza ai capi del filo caldo. Non misuriamo il potenziale del filo caldo; misuriamo invece la caduta di potenziale attraverso il ponte di Wheatstone ($V_{INPUT}$). Con questa sostituzione, l'Eq. 9 sopra può essere riscritta come:
 
 $$
 V_{INPUT}^2 = A + B\,v^{\,c} \tag{10}
 $$
 
-**[D.1.1]** Trova un'espressione per $A$ e $B$.
-[0.4 pt]
+**[D.1.1]** Trova un'espressione per $A$ e $B$. [0.4 pt]
 
-Eq. 10 può essere riscritto in una forma lineare che si può usare nella regressione lineare:
+L'Eq. 10 può essere riscritta in forma lineare, che si può utilizzare nella regressione lineare:
 
 $$
 y = \ln\frac{b}{a} + c\,\ln v \tag{11}
 $$
 
-**[D.1.2]** Che cos'è $y$?
-[0.3 pt]
+**[D.1.2]** Che cos'è $y$? [0,3 pt]
 
-**[D.1.3]** Eseguire l'esperimento e ottenere $b/a$ e $c$!
-[2.5 pt]
+**[D.1.3]** Esegui l'esperimento e ottieni $b/a$ e $c$! [2.5 pt]
 
-**Instruzioni e avvertimenti:**
+**Istruzioni e avvertenza:**
 
-- **A.** Trasferire la casella elettronica in modalità di temperatura costante (CTA).
-- **B.** Collegare i fili e i jack secondo la figura 9 ((b) e la figura 10 ((a). Utilizzare la fonte di tensione variabile da 9 V dell'alimentazione per la scatola elettronica a filo caldo.
-- **C.** **AVVERTORE:** Si prega di essere attenti a non toccare e danneggiare il filamento di filo a fiato. Se danneggiate il cavo caldo, vi verrà fornito solo un cavo caldo di sostituzione durante tutto l'esperimento.
-- **D.** Controlla attentamente che tutte le connessioni siano corrette e assicurati che tutti i pulsanti dell' alimentazione siano completamente abbassati (a sinistra) prima di accenderlo.
-- **E.** Accendi l' alimentazione e aumenta lentamente la tensione della casella elettronica a circa 1 V. Dopo di che, devi regolare il potenzimetro sul ponte di Wheatstone in modo che $V_{CALIB}$ sia zero. Prima che il vento soffia, regolare il potenzimetro in modo che $V_{CALIB}$ sia zero. Chiamiamo il ponte in questa condizione equilibrato.
-(f) Una volta equilibrato non è necessario variare la resistenza con il potenzimetro per la misura successiva.
-(g) **AVVERTORE:** non utilizzare una tensione superiore a 2 V quando non c'è vento, potresti danneggiare il filo a caldo. Il cavo caldo è danneggiato se brilla. Ricordate: solo un filo di sostituzione è consentito per l'intero esperimento.
-h) Aumentare la velocità del vento, regolare $V_{INPUT}$ in modo che il ponte sia nuovamente equilibrato, cioè la resistenza dei fili a caldo è tornata al valore iniziale.
-(i) Ripetere il passaggio (h) fino a quando non avrete dati sufficienti. Registrare i dati sulla scheda delle risposte e tracciare il grafico per determinare $b/a$ e $c$.
-(j) **AVVERTORE:** Non abbassare la potenza del motore prima di spegnere la potenza del filo caldo. Se lo fai, il filo caldo si surriscalderà e potrebbe essere danneggiato. Ricordate: solo un filo di sostituzione è consentito per l'intero esperimento.
+- **A.** Passare la scatola elettronica alla modalità di temperatura costante (CTA).
+- **B.** Collegare i fili e le prese secondo la Figura 9(b) e la Figura 10(a). Utilizzare la sorgente di tensione variabile da 9 V dell'alimentatore per la scatola elettronica del filo caldo.
+- **C.** **AVVERTENZA:** Si prega di fare attenzione a non toccare e danneggiare il filamento del filo caldo. Se si danneggia il filo caldo, per l'intero esperimento verrà fornito un solo filo caldo di ricambio.
+- **D.** Controlla attentamente che tutte le connessioni siano corrette e assicurati che tutte le manopole dell'alimentatore siano ruotate completamente in senso antiorario (a sinistra) prima di accenderlo.
+- **E.** Accendi l'alimentatore e aumenta lentamente la tensione applicata alla cassetta elettronica fino a circa 1 V. Successivamente, devi regolare il potenziometro del ponte di Wheatstone in modo che $V_{CALIB}$ sia zero. Prima che soffi il vento, regola il potenziometro in modo che $V_{CALIB}$ sia zero. In queste condizioni, il ponte è detto bilanciato.
+(f) Una volta bilanciato, non è necessario variare la resistenza con il potenziometro per le misurazioni successive. (g) **AVVERTENZA:** quando non c'è vento, non utilizzare una tensione superiore a 2 V: si potrebbe danneggiare il filo caldo. Il filo caldo si danneggia se si arrossa. Ricorda: per l'intero esperimento è consentito utilizzare un solo filo caldo di ricambio. (h) Aumenta la velocità del vento e regola $V_{INPUT}$ in modo che il ponte sia di nuovo bilanciato, cioè che la resistenza del filo caldo sia tornata al valore iniziale. (i) Ripeti il passaggio (h) finché non hai dati sufficienti. Registra i tuoi dati sul foglio delle risposte e traccia il grafico per determinare $b/a$ e $c$. (j) **AVVERTENZA:** non ridurre la potenza fornita al motore prima di disattivare l'alimentazione del filo caldo. In caso contrario, il filo caldo si surriscalderà e potrebbe danneggiarsi. Ricorda: per l'intero esperimento è consentito utilizzare un solo filo caldo di ricambio.
 
-##### [D.2] Metoda di corrente costante [3.5 pts]
+##### [D.2] Metodo della corrente costante [3,5 punti]
 
-L'esperimento di corrente costante viene fatto mantenendo la corrente attraverso la costante del filo caldo utilizzando la scatola elettronica che funge da fonte di corrente costante. La corrente può essere regolata con il potenziometro sulla scatola.
+L'esperimento a corrente costante viene eseguito mantenendo costante la corrente che attraversa il filo caldo, mediante la scatola elettronica che funge da sorgente di corrente costante. La corrente può essere regolata agendo sul potenziometro presente sulla scatola.
 
-Per l'esperimento di corrente costante si usa la seguente formula:
+Per l'esperimento a corrente costante si utilizza la seguente formula:
 
 $$
 \frac{V_W}{I_W} = \frac{R_0 + \alpha\,R_0\,(R_W - R_0)}{a + b\,v^{\,c}} \tag{12}
 $$
 
-che è ottenuto da Eq. 8 con la sostituzione seguente:
+che si ottiene dall'Eq. 8 con la seguente sostituzione:
 
 $$T_w - T_0 = \frac{R_w - R_0}{\alpha\,R_0}.$$
 
-In questo esperimento, dobbiamo prima misurare $R_0$, che viene fatto quando non c'è vento ($v = 0$). Eq. (12) può essere riscritta come:
+In questo esperimento, dobbiamo prima misurare $R_0$; ciò si fa quando non c'è vento ($v = 0$). L'Eq. (12) può essere riscritta come:
 
 $$
 \frac{R_W\,V_W}{I_W} = R_0 + k\,V_W \tag{13}
 $$
 
-**[D.2.1]** Trova un'espressione per $k$.
-[0.2 pt]
+**[D.2.1]** Trova un'espressione per $k$. [0.2 pt]
 
-**[D.2.2]** Eseguire un esperimento per determinare il valore di $R_0$.
-[1,2 pts]
+**[D.2.2]** Esegui un esperimento per determinare il valore di $R_0$. [1,2 punti]
 
-**Instruzioni e avvertimenti:**
+**Istruzioni e avvertenze:**
 
-- **A.** Trasferire la scatola elettronica in modalità corrente costante (CCA).
-- **B.** Collegare i fili e i jack secondo le figure 9 ((c) e 10 ((b). Controllare attentamente che siano corrette e assicurarsi che tutti i pulsanti dell'alimentazione siano completamente abbassati (a sinistra) prima di accenderlo.
-- **C.** **AVVERTORE:** non utilizzare corrente superiore a 180 mA, si può danneggiare il filo a caldo. Il cavo caldo è danneggiato se brilla. Ricordate: è consentito solo un sostituto di filo a fuoco.
-- **D.** Accendi l' alimentazione e aumenta lentamente la tensione o la corrente al filo caldo.
-- **E.** Si noti che è possibile limitare la corrente al filo caldo regolaendo il potenzimetro sulla scatola (cioè la corrente e la tensione attraverso il filo caldo non aumenteranno anche quando si aumenta la tensione dell'alimentazione). Suggerisce di regolare la tensione dell'alimentazione a 7,5 V per avere una tensione di lavoro stabile per la scatola elettronica.
-f) Assicurarsi che il DMM di misurazione della corrente funzioni correttamente, ovvero la lettura non è zero. Il circuito di misurazione corrente su un DMM è protetto da un fusibile. Se il fusibile è rotto, il DMM sembrerà ancora funzionare ma la misurazione corrente sarà sempre zero.
-g) Registra la corrente e la tensione attraverso il filo caldo.
-h) Ripetere la fase g) finché non si hanno dati sufficienti. Registrare i dati sulla scheda delle risposte e tracciare il grafico per determinare $k$ e $R_0$.
+- **A.** Passare la cassetta elettronica alla modalità di corrente costante (CCA).
+- **B.** Collegare i fili e le prese secondo la Figura 9(c) e la Figura 10(b). Controllare accuratamente che i collegamenti siano corretti e assicurarsi che tutte le manopole dell'alimentatore siano girate completamente in senso antiorario (a sinistra) prima di accenderlo.
+- **C.** **AVVERTENZA:** non utilizzare una corrente superiore a 180 mA, poiché si potrebbe danneggiare il filo caldo. Il filo caldo è danneggiato se diventa incandescente. Ricorda: è consentita la sostituzione di un solo filo caldo.
+- **D.** Accendi l'alimentatore e aumenta lentamente la tensione o la corrente destinata al filo caldo.
+- **E.** Si noti che è possibile limitare la corrente nel filo caldo regolando il potenziometro presente sulla scatola (ossia, la corrente e la tensione ai capi del filo caldo non aumenteranno nemmeno quando si aumenta la tensione dell'alimentatore). Si suggerisce di impostare a 7,5 V la tensione fornita dall'alimentatore, così da avere una tensione di funzionamento stabile per la scatola elettronica.
+(f) Assicurarsi che il DMM utilizzato per misurare la corrente funzioni correttamente, cioè che la lettura non sia zero. Il circuito di misura della corrente di un DMM è protetto da un fusibile. Se il fusibile è interrotto, il DMM sembrerà comunque funzionare, ma la misura della corrente risulterà sempre zero. (g) Registrare la corrente e la tensione ai capi del filo caldo. (h) Ripetere il passo (g) finché non si dispone di dati sufficienti. Registrare i propri dati sul foglio delle risposte e tracciare il grafico per determinare $k$ e $R_0$.
 
-Ora siamo pronti a determinare $b/a$ e $c$ come nel caso della temperatura costante. Riscrivere Eq. 12 nella seguente forma:
+Ora siamo pronti a determinare $b/a$ e $c$ come nel caso della temperatura costante. Riscrivere l'Eq. 12 nella seguente forma:
 
 $$
 y = \ln\frac{b}{a} + c\,\ln v \tag{14}
 $$
 
-**[D.2.3]** Che cos'è $y$ in questo caso?
-[0.2 pt]
+**[D.2.3]** Che cos'è $y$ in questo caso? [0.2 pt]
 
-**[D.2.4]** Eseguire un esperimento per determinare $b/a$ e $c$.
-[1.9 pt]
+**[D.2.4]** Esegui un esperimento per determinare $b/a$ e $c$. [1.9 pt]
 
-**Instruzioni e avvertimenti:**
+**Istruzioni e avvertenze:**
 
-- **A.** Assicurati che tutti i pulsanti dell' alimentazione siano completamente abbassati (a sinistra) prima di accenderlo. Accendi l'alimentazione e aumenta lentamente la tensione/ corrente al filo caldo.
-- **B.** Aggiusta il potenzimetro alla corrente di lavoro desiderata. **AVVERTORE:** non utilizzare corrente superiore a 180 mA, si può danneggiare il filo a caldo. Il cavo caldo è danneggiato se brilla. Ricordate: è consentito solo un sostituto di filo a fuoco.
-- **C.** Aumentare la tensione del motore generatore di vento per generare vento.
-- **D.** Registra la corrente e la tensione attraverso il filo caldo per questa velocità del vento.
-- **E.** Riadattare la velocità del vento e ripetere il passaggio (d) finché non si hanno dati sufficienti.
-f) Registrare i dati sulla scheda delle risposte e tracciare il grafico per determinare $b/a$ e $c$.
+- **A.** Prima di accendere l'alimentatore, assicurati che tutte le manopole siano girate completamente al minimo (a sinistra). Accendi l'alimentatore e aumenta lentamente la tensione/la corrente destinata al filo caldo.
+- **B.** Regola il potenziometro sulla corrente di funzionamento desiderata. **ATTENZIONE:** non utilizzare una corrente superiore a 180 mA, potresti danneggiare il filo caldo. Il filo caldo è danneggiato se si arrossa. Ricorda: è consentita una sola sostituzione del filo caldo.
+- **C.** Aumenta la tensione del generatore eolico a motore per generare vento.
+- **D.** Registrare la corrente e la tensione ai capi del filo caldo per questa velocità del vento.
+- **E.** Riaddatta la velocità del vento e ripeti il passaggio (d) finché non avrai dati sufficienti.
+(f) Registra i tuoi dati sul foglio delle risposte e traccia il tuo grafico per determinare $b/a$ e $c$.
 
-#### [E] Turbina eolica [5,6 pt]
+#### [E] Turbina eolica [5.6 pt]
 
 ![[APhO_2013_exp_p12_f1.png]]
 *Figura 11. Configurazione sperimentale della turbina eolica.*
 
-Esploreremo la fisica della turbina e la sua efficienza di conversione di energia. In questo esperimento usiamo un semplice motore a corrente continua per servire come turbina eolica che converte la potenza meccanica del rotore in potenza elettrica.
+Esploreremo la fisica della turbina eolica e indagheremo la sua efficienza di conversione della potenza. In questo esperimento utilizziamo un semplice motore a corrente continua che funge da turbina eolica, convertendo la potenza meccanica del rotore in potenza elettrica.
 
-Un fattore che determina l'efficienza di una turbina eolica è il carico esterno. In questo esperimento, esamineremo il carico che genera la massima efficienza per una turbina eolica, utilizzando un filo di nichel-cromo (nichrom) resistente per simulare un carico resistente basso (< 2 ohm). Questo carico può essere modificato variando la lunghezza del filo. Usa le clip di coccodrillo per contattare il filo.
+Un fattore che determina l'efficienza di una turbina eolica è il carico esterno. In questo esperimento, indagheremo il carico che genera la massima efficienza per una turbina eolica, utilizzando un filo resistivo di nichel-cromo (nichrome) per simulare un carico a bassa resistenza (< 2 ohm). Questo carico può essere modificato variando la lunghezza del filo. Utilizzare le pinze a coccodrillo per mettere in contatto il filo.
 
-Un parametro chiave che influenza l'efficienza delle turbine eoliche è il Tip Speed Ratio (TSR), che è definito come:
+Un parametro chiave che influisce sull'efficienza della turbina eolica è il rapporto di velocità delle estremità delle pale (TSR), definito come:
 
 $$
 \text{TSR} = \frac{\Omega\,R}{v} \tag{15}
 $$
 
-dove $\Omega$ è la velocità angolare della lama, $R$ è il raggio della superficie spazzata della lama e $v$ è la velocità del vento che arriva sul rotore alla punta della lama. Supponiamo che la velocità del vento sia uniforme attraverso la sezione trasversale del tunnel.
+dove $\Omega$ è la velocità angolare della pala, $R$ è il raggio dell'area spazzata dalla pala e $v$ è la velocità del vento che incide sul rotore all'estremità della pala. Si assume che la velocità del vento sia uniforme sull'intera sezione trasversale del tunnel.
 
-La turbina motore ha un circuito interno equivalente come mostrato di seguito. Una bobina rotante fornisce una tensione di forza elettromottiva (emf) quando il motore ruota. C'è una resistenza di serie efficace $R_M$, che è la somma della resistenza della bobina del rotore all'interno del motore. $R_M$ è piccolo ma non trascurabile (< 2 $\Omega$). Il motore reale può quindi essere modellato come motore ideale (la cui bobina non ha resistenza) più una resistenza di serie $R_M$ come mostrato di seguito.
+La turbina motrice presenta un circuito interno equivalente come mostrato di seguito. Quando il motore ruota, una bobina rotante genera una tensione di forza elettromotrice (fem). Vi è una resistenza serie efficace $R_M$, che è la somma della resistenza della bobina del rotore all'interno del motore. $R_M$ è piccola ma non trascurabile (< 2 $\Omega$). Pertanto, il motore reale può essere modellato come un motore ideale (la cui bobina non ha resistenza) più una resistenza serie $R_M$, come mostrato di seguito.
 
 ![[APhO_2013_exp_p13_f1.png]]
-*Figura 12. Il circuito equivalente del motore (turbina a vento).*
+*Figura 12. Il circuito equivalente del motore (turbina eolica).*
 
-**[E.1]** Determinare la resistenza interna della serie della turbina motrice $R_M$. Si noti che il contatto in movimento tra il rotore e la spazzola statore del motore DC (vedere figura 12) può aggiungere una resistenza aggiuntiva che varia con la posizione della lama della turbina.
-[0.4 pt]
+**[E.1]** Determinare la resistenza serie interna della turbina del motore $R_M$. Si noti che il contatto mobile tra il rotore e la spazzola dello statore del motore a corrente continua (vedi Figura 12) può introdurre una resistenza aggiuntiva che varia in funzione della posizione della pala della turbina. [0,4 pt]
 
-**[E.2]** Determina la resistenza per unità di lunghezza del filo nichromico, $\lambda_R$ (in $\Omega/\text{m}$). Si noti che la gamma di resistenza del filo nichrom è bassa (< 7 ohm) paragonabile alla resistenza del cavo del multimetro digitale (DMM).
-[1.2 pt]
+**[E.2]** Determinare la resistenza per unità di lunghezza del filo di nicromo, $\lambda_R$ (in $\Omega/\text{m}$). Si noti che l'intervallo di resistenza del filo di nicromo è basso (< 7 ohm), paragonabile alla resistenza del cavo del multimetro digitale (DMM). [1.2 pt]
 
-Se avete bisogno di una fonte di corrente costante, potete usare la casella elettronica del filo di corrente in modalità Anemometro di corrente costante (CCA). Se avete bisogno di usare un amperiometro, utilizzate il DMM #2 o #3 e fate attenzione a non superare la valutazione o a non far saltare il fusibile.
+Se hai bisogno di una sorgente di corrente costante, puoi utilizzare la scatola elettronica a filo caldo in modalità anemometro a corrente costante (CCA). Se devi usare un amperometro, utilizza il DMM n. 2 o n. 3 e fai attenzione a non superare la portata o a non far saltare il fusibile.
 
-**Instruzioni:**
+**Istruzioni:**
 
-- **A.** Metti la turbina all'interno del tunnel eolico. Prima di tutto, incorrete le banane e i coccodrilli della turbina attraverso il piccolo buco in cima al tunnel del vento dall'interno del tunnel. Poi inserire la canna di acciaio montata (utilizzare quella per il filo caldo) nel buco e mettere la turbina alla fine, vedi figura 11.
-- **B.** In questo esperimento dovrete misurare due frequenze: la frequenza del generatore eolico (per ottenere la velocità del vento) e la frequenza delle turbine eoliche. Questo è possibile combinando la connessione come mostrato nella figura 13 ((a). Puoi usare il clip di coccodrillo nero per passare tra il generatore eolico di lettura o la turbina eolica.
-- **C.** Collegare il filo nichrom come carico alla turbina motoria utilizzando clip di coccodrillo. Si può misurare la tensione attraverso la sezione del filo separatamente semplicemente collegando il voltmeter alle entrambe estremità del filo nichrom come mostrato nella figura 13 ((b).
+- **A.** Collocare la turbina all'interno della galleria del vento. Per prima cosa, far passare dall'interno della galleria del vento, attraverso il foro piccolo sulla parte superiore della galleria stessa, le prese banana e coccodrillo della turbina. Quindi inserire nel foro la barra d'acciaio montata (utilizzare quella per il filo caldo) e posizionare la turbina all'estremità della barra; vedere la Figura 11.
+- **B.** In questo esperimento, dovrai misurare due frequenze: la frequenza del generatore eolico (per ottenere la velocità del vento) e la frequenza della turbina eolica. Puoi farlo combinando il collegamento come mostrato nella Figura 13(a). Puoi usare la pinza coccodrillo nera per passare dalla lettura relativa al generatore eolico a quella relativa alla turbina eolica.
+- **C.** Collegare il filo di nicromo come carico alla turbina del motore utilizzando morsetti a coccodrillo. È possibile misurare separatamente la tensione ai capi della sezione del filo semplicemente collegando il voltmetro alle due estremità del filo di nicromo, come mostrato nella Figura 13(b).
 
 ![[APhO_2013_exp_p14_f1.png]]
-*Figura 13. a) Collegamento per la lettura di due frequenze. b) Collegamento al filo di nicromo come carico. Si noti che il voltmetro è collegato a entrambe le estremità del filo di nicromo.*
+*Figura 13. (a) Collegamento per leggere due frequenze. (b) Collegamento al filo di nicromo come carico. Si noti che il voltmetro è collegato a entrambe le estremità del filo di nicromo.*
 
-**[E.3]** Eseguire un esperimento per determinare il carico ottimale $R_L$ per il trasferimento massimo di potenza. In grafico la potenza consegnata a $R_L$ vs. $R_L$ o lunghezza di nichrom $l$. Cosa ci aspetti teoricamente per $R_L$?
-[2.4 pt]
+**[E.3]** Esegui un esperimento per determinare il carico ottimale $R_L$ per il trasferimento di potenza massimo. Traccia il grafico della potenza fornita a $R_L$ in funzione di $R_L$ o della lunghezza del nicromo $l$. Cosa ci si aspetta teoricamente per $R_L$? [2.4 pt]
 
 L'efficienza della turbina eolica $\eta_{WT}$ è definita come il rapporto tra la potenza fornita al carico $R_L$ e la potenza eolica disponibile $P_W$.
 
-**[E.4]** Usando il carico ottimale $R_L$ che hai trovato sperimentale in E.3, grafica $\eta_{WT}$ vs. - Il TSR.
-[1.6 pt]
+**[E.4]** Utilizzando il carico ottimale $R_L$ individuato sperimentalmente in E.3, traccia il grafico di $\eta_{WT}$ in funzione di TSR. [1,6 pt]
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/14_eGV1_sBHoAczp4XCgmXi1UsUU_3sP9/view)
 **Topic:** [[Fluid Mechanics]], [[Circuits]]

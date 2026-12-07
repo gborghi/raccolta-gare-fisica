@@ -10,6 +10,9 @@ pdf: gare di altri paesi/Spagna/Jaen/2021 Problema 3 espectrografo resuelto.pdf
 cluster: Fisica Moderna
 n_problemi: '1'
 tags:
+  - topic/magnetism
+  - topic/electrostatics
+  - topic/conservation-of-energy
   - kg/prova
   - anno/2021
   - paese/Spagna

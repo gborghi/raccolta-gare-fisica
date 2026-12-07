@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2024 · Prova 1 · Zelandia — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,object/rope-string,object/block"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2024 · Prova 1 · Zelandia — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,object/rope-string,object/block,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -35,7 +35,7 @@ El estudio de las profundidades marinas se llama batimetría. Las primeras técn
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Block (object)|Block]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1ZJf6H5LIPMvAFWXK7a1NUe_x4tex2-gB/view)
 **Risposta:** **0,91 Pe**
 
@@ -58,8 +58,9 @@ Da una nave si appende una corda alla cui estremità immersa c'è uno scandalo d
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Block (object)|Block]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1ZJf6H5LIPMvAFWXK7a1NUe_x4tex2-gB/view)
+**Risposta:** **0,91 Pe**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -75,10 +76,15 @@ The study of ocean depths is called bathymetry. The earliest bathymetric techniq
 ![[_attachments/P1_Zelandia/P1_Zelandia_p1_f1.png]]
 *Map of the Zealandia continent*
 <!--fig:end-->
+**Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
+**Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Block (object)|Block]]
+**Answer:** **0,91 Pe**
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2024 · Prova 1 · Zelandia — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2024 · Prova 1 · Zelandia — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -117,6 +123,7 @@ Nel XX secolo sono emersi gli ecosonde MSK1, sistemi sonari che emettono ultrasu
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1ZJf6H5LIPMvAFWXK7a1NUe_x4tex2-gB/view)
+**Risposta:** **1800 m**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -134,10 +141,11 @@ The ship has a sonar that emits sound waves of 12 kHz frequency. When navigating
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1ZJf6H5LIPMvAFWXK7a1NUe_x4tex2-gB/view)
+**Answer:** **1800 m**
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2024 · Prova 1 · Zelandia — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,object/disk"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2024 · Prova 1 · Zelandia — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,object/disk,topic/gravitation,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -174,6 +182,7 @@ Per semplicità, consideriamo la Zeelandia come un disco piatto situato a una pr
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Disk (object)|Disk]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1ZJf6H5LIPMvAFWXK7a1NUe_x4tex2-gB/view)
+**Risposta:** **4,4·10^19 kg**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -190,10 +199,11 @@ For simplicity, consider Zeelandia to be a flat disk located at a depth equivale
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Disk (object)|Disk]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1ZJf6H5LIPMvAFWXK7a1NUe_x4tex2-gB/view)
+**Answer:** **4,4·10^19 kg**
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Spagna 2024 · Prova 1 · Zelandia — Quesito 4" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,object/disk"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Spagna 2024 · Prova 1 · Zelandia — Quesito 4" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,object/disk,topic/gravitation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -226,6 +236,7 @@ Data: $G = 6{,}67 \times 10^{-11}$ N·m2/kg2.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Disk (object)|Disk]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1ZJf6H5LIPMvAFWXK7a1NUe_x4tex2-gB/view)
+**Risposta:** **0,00377 m/s²**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -240,10 +251,11 @@ Dato: $G = 6{,}67 \times 10^{-11}$ N·m²/kg².
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Disk (object)|Disk]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1ZJf6H5LIPMvAFWXK7a1NUe_x4tex2-gB/view)
+**Answer:** **0,00377 m/s²**
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Spagna 2024 · Prova 1 · Zelandia — Quesito 5" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,object/pendulum"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Spagna 2024 · Prova 1 · Zelandia — Quesito 5" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,object/pendulum,topic/oscillations-e-waves,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -286,7 +298,7 @@ Date: standard gravity $g_0 = 9{,}80665$ m/s2.
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Spagna 2024 · Prova 1 · Zelandia — Quesito 6" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,object/planet"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Spagna 2024 · Prova 1 · Zelandia — Quesito 6" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,object/planet,topic/gravitation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -329,7 +341,7 @@ It shows that if the Earth were perfectly spherical and uniformly densely popula
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Spagna 2024 · Prova 1 · Zelandia — Quesito 7" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="Spagna 2024 · Prova 1 · Zelandia — Quesito 7" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,topic/gravitation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -387,7 +399,7 @@ Para entender cómo las irregularidades de la corteza oceánica perturban la sup
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="Spagna 2024 · Prova 1 · Zelandia — Quesito 8" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="Spagna 2024 · Prova 1 · Zelandia — Quesito 8" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,topic/gravitation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -424,7 +436,7 @@ Draw a rough shape of the new sea surface $\Sigma'$, taking into account how the
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="Spagna 2024 · Prova 1 · Zelandia — Quesito 9" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="Spagna 2024 · Prova 1 · Zelandia — Quesito 9" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,topic/gravitation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -473,7 +485,7 @@ where $V_P$ is the perturbing potential, which in our case is the gravitational 
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="Spagna 2024 · Prova 1 · Zelandia — Quesito 10" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,object/satellite"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="Spagna 2024 · Prova 1 · Zelandia — Quesito 10" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,object/satellite,topic/gravitation,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 

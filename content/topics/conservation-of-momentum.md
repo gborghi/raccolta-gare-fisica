@@ -5,12 +5,10 @@ concept_id: topic_conservation_of_momentum
 tags:
   - graph/topic
 ---
-<img class="concept-icon" src="../static/concept-icons/conservation-of-momentum.svg" alt="" loading="lazy">
-
 
 
 *Topic* — **918** problemi/quesiti.
 
 ## Problemi e quesiti
 
-<div class="paged-list" data-src="cl/145.json" data-count="917"></div>
+<div class="paged-list" data-src="cl/147.json" data-count="917"></div>

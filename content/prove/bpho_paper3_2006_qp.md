@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="BPhO 2006 — Quesito 1" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/photon"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="BPhO 2006 — Quesito 1" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/photon,topic/order-of-magnitude-estimation,topic/modern-quantum-physics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -63,35 +63,34 @@ Lamp
 
 <div class="qlang-split" data-lang="it"></div>
 
-Q1 In questo quesito ti viene chiesto di effettuare stime e ipotesi ragionate. Queste devono essere chiaramente esplicate.
+Q1 In questa domanda ti viene chiesto di formulare stime e ipotesi motivate. Queste devono essere dichiarate chiaramente.
 
 a)
-Figura 1.1
-Figura 1.2
+Figura 1.1 Figura 1.2
 
-La Figura 1.1 mostra una fotografia del ghiaccio in un abbeveratoio per uccelli realizzato in pietra. La Figura 1.2 mostra un’immagine dettagliata del pilastro di ghiaccio visibile nella Figura 1.1. L’abbeveratoio era all’aperto e non è caduta acqua dall’alto. Proponi una spiegazione.
+La Figura 1.1 mostra una fotografia del ghiaccio in una vaschetta per uccelli in pietra. La Figura 1.2 mostra un'immagine dettagliata del pilastro di ghiaccio raffigurato nella Figura 1.1. La vaschetta per uccelli si trovava all'aperto e nessuna acqua cadeva dall'alto. Suggerisci una spiegazione.
 
-b) Un recente articolo di notizie nazionali ha riportato: “Gli scienziati affermano che i braccialetti magnetici non curano dolori e affaticamenti”. Illustra le difficoltà nell’effettuare un esperimento a doppio cieco per risolvere questa questione.
+b) Un recente servizio del telegiornale nazionale ha riferito: "Gli scienziati affermano che i braccialetti magnetici non riescono a
+cura i dolori e gli indolenzimenti". Descrivi le difficoltà nel condurre un test in doppio cieco per dirimere questa questione.
 
-c)
-Figura 1.3
+c) Figura 1.3
 
-La Figura 1.3 mostra una dimostrazione dell’ombra scura di una fiamma di gas contenente particelle di sale. La lampada è una lampada al sodio a bassa pressione molto intensa. Senza il sale, l’ombra è scarsa.
-Sostituendo la lampada con una lampada a filamento di tungsteno e un filtro giallo, l’ombra nera scompare. Spiega.
+La Figura 1.3 mostra una dimostrazione dell'ombra scura di una fiamma di gas che contiene particelle di sale. La lampada è una lampada a sodio a bassa pressione e ad alta luminosità. Senza il sale, l'ombra è scarsa. Sostituendo la lampada con una lampada a filamento di tungsteno e un filtro giallo, l'ombra nera scompare. Spiegare.
 
-d) In un giorno sereno d’estate, la radiazione solare normale incidente sulla superficie della Terra è circa 1000 Wm⁻². Facendo opportune semplificazioni, determina:
-(i) la potenza per metro quadrato di radiazione emessa dalla superficie del Sole;
-(ii) la pressione sulla superficie del Sole dovuta a questa radiazione.
-Puoi assumere che l’energia di un fotone sia hf, con frequenza f, e il suo quantità di moto sia hf/c. Calcola quanti fotoni di lunghezza d’onda 590 nm sarebbero necessari per accelerare un protone fino a una velocità equivalente a una temperatura di 10⁶ K.
+d) In una giornata estiva serena, la radiazione incidente normale sulla superficie della Terra
+Dal Sole è di circa 1000 W m⁻². Facendo opportune ipotesi semplificatrici, determina (i) la potenza per metro quadrato della radiazione emessa dalla superficie del Sole e (ii) la pressione sulla superficie del Sole dovuta a questa radiazione. Puoi assumere che l'energia di un fotone sia hf, con frequenza f, e che la sua quantità di moto sia hf/c. Calcola quanti fotoni di lunghezza d'onda 590 nm sarebbero necessari per accelerare un protone fino a una velocità equivalente a una temperatura di 10⁶ K.
 
-Schermo
-Fiamma
-Lampada
-3
+Lampada Fiamma Schermata 3
 
+**Topic:** [[Order-of-Magnitude Estimation]], [[Modern-Quantum Physics]], [[Oscillations & Waves]]
+**Metodi:** [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]], [[Photon Energy Relation (metodo)|Photon Energy Relation]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Photon (object)|Photon]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1DRBN3DWT_abaO94ynnGwI_xsP-Boaawm/view)
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="BPhO 2006 — Quesito 2" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/heat-engine,object/tank-container"></span>
+
+<span class="atom-split" id="q02" data-atom="q02" data-title="BPhO 2006 — Quesito 2" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/heat-engine,object/tank-container,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -171,7 +170,7 @@ Calculate rate of fall of temperature of the tank:
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[Differential Equations (metodo)|Differential Equations]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Heat Engine (object)|Heat Engine]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Heat Engine (object)|Heat Engine]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1DRBN3DWT_abaO94ynnGwI_xsP-Boaawm/view)
 
 
@@ -179,84 +178,49 @@ Calculate rate of fall of temperature of the tank:
 
 Q2
 
-Una pompa di calore è un dispositivo che pompa il calore da un corpo a temperatura Tcold, a un corpo
-a una temperatura di T. Un esempio di pompa di calore è un frigorifero domestico. Il caldo è
-pompato dall'interno del frigorifero all'esterno. La pompa raffreddera' l'interno del
-il frigorifero fino a raggiungere una temperatura predeterminata.
-In alcuni paesi una pompa di calore è utilizzata come riscaldatore domestico in inverno e come aria
-condizionatore in estate, ovvero raffreddare l'aria della stanza e pompare il calore all'esterno.
+Una pompa di calore è un dispositivo che pompia calore da un corpo a temperatura Tcold a un corpo a temperatura Thot. Un esempio di pompa di calore è il frigorifero domestico. Il calore viene pompato dall'interno del frigorifero verso l'esterno. La pompa raffredda l'interno del frigorifero finché non viene raggiunta una temperatura predeterminata. In alcuni paesi, la pompa di calore viene utilizzata come riscaldatore domestico in inverno e come condizionatore d'aria in estate, cioè raffreddando l'aria nella stanza e pompando il calore verso l'esterno.
 
 Figura 2.1
 
-A
-Pompa
-B
-$\Delta Qcold$
-$\Delta Qhot$
+A Pompa B $\Delta Qcold$ $\Delta Qhot$
 
-Tcold
-- Non lo so.
+Tcold Thot
 
 P
 
 Potenza in (elettrica)
 
-La figura 2.1 è un diagramma di blocco della pompa di calore/frigorante. A è il corpo caldo a temperatura
-- Non è vero . B è il corpo freddo a temperatura Tcold . $\Delta Qhot$ e $\Delta Qcold$ sono le quantità di calore per
-Il secondo è stato assorbito da A e estratto da B. La pompa fornisce potenza P per raggiungere questo obiettivo.
+La Figura 2.1 è uno schema a blocchi della pompa di calore/del frigorifero. A è il corpo caldo a temperatura Thot. B è il corpo freddo a temperatura Tcold. $\Delta Qhot$ e $\Delta Qcold$ sono le quantità di calore per secondo assorbite da A ed estratte da B. La pompa fornisce la potenza P per realizzare ciò.
 
-a) Scrivere un'equazione relativa
-P
-Q
-Q
-freddo
-caldo
+a) Scrivi un'equazione che metta in relazione
+P Q Q freddo caldo
 
 e
 
 ,
 
-. Inoltre, si può dimostrare che un
-la pompa di calore ideale soddisfa l'equazione:
-freddo
-caldo
-freddo
-caldo
-T
-T
-Q
-Q
+. Inoltre, si può dimostrare che una pompa di calore ideale soddisfa l'equazione: freddo caldo freddo caldo T T Q Q
 
 .
 
-b) Trova la potenza di riscaldamento che può essere consegnata in una stanza da una pompa di calore ideale se la pompa
-potenza, P, è di 1,0 kW, quando la temperatura esterna è di 280 K e la temperatura della stanza è
-293K. Commenta la tua risposta.
+b) Determinare la potenza termica che una pompa di calore ideale può fornire a un ambiente, se la pompa
+La potenza, P, è 1,0 kW quando la temperatura esterna è 280 K e la temperatura della stanza è 293 K. Commenta la tua risposta.
 
-c) In un esperimento che utilizza una pompa di calore da 2,0 kW, il corpo freddo B è un serbatoio con 10 kg di acqua.
-Inizialmente a 290K. Ignorare la capacità termica del serbatoio vuoto. Rate di perdita di calore
-nel serbatoio solo dal suo ambiente $20\theta$ W, dove $\theta$ è la differenza di temperatura
-tra il serbatoio e il suo ambiente che sono a una costante 290K. Supponiamo che Thot sia
-costante a 305K. Scrivi un'equazione per il tasso di calo della temperatura del serbatoio.
-Calcolare la quantità di calore che raggiunge il corpo caldo al secondo:
+c) In un esperimento che utilizza una pompa di calore da 2,0 kW, il corpo freddo B è un serbatoio contenente 10 kg di acqua inizialmente a 290 K. Si trascuri la capacità termica del serbatoio vuoto. Il flusso di calore che fuoriesce dal serbatoio verso l'ambiente circostante è solo di $20\theta$ W, dove $\theta$ è la differenza di temperatura tra il serbatoio e l'ambiente circostante, che si trova a una temperatura costante di 290 K. Si assuma che Thot sia costante a 305 K. Scrivere un'equazione per il tasso di diminuzione della temperatura del serbatoio. Calcolare la quantità di calore che raggiunge il corpo caldo ogni secondo:
 
-- inizialmente, quando il serbatoio è di 290K
-- quando il serbatoio ha raggiunto i 280K.
+(i) inizialmente, quando il serbatoio è a 290 K (ii) quando il serbatoio ha raggiunto i 280 K.
 
-Calcolare il tasso di calo della temperatura del serbatoio:
-- inizialmente
-(iv) at 280K.
-4
+Calcolare il tasso di diminuzione della temperatura del serbatoio: (iii) inizialmente (iv) a 280 K. 4
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[Differential Equations (metodo)|Differential Equations]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Heat Engine (object)|Heat Engine]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Heat Engine (object)|Heat Engine]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1DRBN3DWT_abaO94ynnGwI_xsP-Boaawm/view)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="BPhO 2006 — Quesito 3" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/sphere,object/magnet,object/coil"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="BPhO 2006 — Quesito 3" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/sphere,object/magnet,object/coil,topic/rotational-dynamics,topic/conservation-of-momentum,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -345,75 +309,31 @@ A
 
 **Figura 3.1**
 
-Q3
-Figura 3.1
+Q3 Figura 3.1
 
-La figura 3.1 mostra un esperimento che prevede una collisione rotazionale tra due palle di acciaio
-cuscinetti, A e D. Si riposano in un piatto sferico molto poco profondo su un tavolo orizzontale. A ha
-di diametro di 5 mm e magnetizzato in modo permanente, ma non fortemente. D ha un diametro di 2 mm
-non è magnetizzato in modo permanente. La sonda C può essere una sonda di effetto Hall con uscita
-p.d. Vout proporzionale al campo magnetico B, o una piccola bobina di ricerca. Vout ha la forma mostrata
-nella figura 3.2 . Una linea che collega i poli nord e sud è parallela al piano in cui il
-Il piatto sta riposando.
+La Figura 3.1 mostra un esperimento che prevede una collisione rotazionale tra due cuscinetti a sfera in acciaio, A e D. Essi giacciono in una vaschetta sferica molto poco profonda, posta su un tavolo orizzontale. A ha un diametro di 5 mm ed è magnetizzato in modo permanente, ma non fortemente. D ha un diametro di 2 mm e non è magnetizzato in modo permanente. La sonda C può essere o una sonda ad effetto Hall con una tensione di uscita Vout proporzionale al campo magnetico B, oppure una piccola bobina di ricerca. Vout ha la forma mostrata nella Figura 3.2. Una linea che unisce i poli Nord e Sud è parallela al piano su cui poggia la vaschetta.
 
 Figura 3.2
 
--40
--20
-0
-20
-40
-0
-20
-40
-60
-80
-100
-120
-140
-Tempo/min
-V/mv
+-40 -20 0 20 40 0 20 40 60 80 100 120 140 Tempo/ms V/mv
 
-a) Utilizzi i dati mostrati alla figura 3.2 per calcolare la velocità angolare della palla A.
+a) Utilizzare i dati mostrati nella Figura 3.2 per calcolare la velocità angolare della palla A.
 
-b) Riproduci la figura 3.2 per un singolo periodo a partire da Time = 0 e sovrapponi un disegno di
-la produzione prevista da una bobina di ricerca
+b) Riproduci la Figura 3.2 per un singolo periodo che inizia al Tempo = 0 e sovrapponi uno schizzo di
+l'uscita attesa da una bobina di ricerca
 
-c) Inizialmente il cuscinetto A è dato una velocità angolare intorno ad un asse verticale quando D non è
-- Presente. Dopo un breve periodo di tempo la palla D viene inserita nel piatto e lasciata rotolare lentamente
-verso A. Ignorare la rotazione di D intorno ad un asse orizzontale. Si verifica una collisione e D,
-che non è magnetizzato in modo permanente, rimbalza via. Utilizzando l'indicazione e la tabella di seguito riportata, o
-altrimenti, schizzo, con valori numerici, la traccia osservata sul computer, utilizzando la sala
-- Sonda, prima e dopo la collisione. Supponiamo che non si verifichi alcun scivolamento tra il contatto
-Le palle si schiantano.
+c) Inizialmente, al cuscinetto a sfere A viene impressa una velocità angolare attorno a un asse verticale quando D non lo è
+presente. Dopo un breve intervallo di tempo, la sfera D viene posta nel piattino e lasciata rotolare lentamente verso A. Si trascuri la rotazione di D attorno a un asse orizzontale. Si verifica una collisione e D, che non è magnetizzata in modo permanente, rimbalza via. Utilizzando l'indizio e la tabella sottostante, oppure in altro modo, traccia, con valori numerici, la traccia osservata sul computer mediante la sonda di Hall, prima e dopo la collisione. Si assuma che non si verifichi alcuno slittamento tra le superfici di contatto quando le sfere collidono.
 
-Movimento lineare
-Movimento di rotazione
-Sfera
-Massa m
-Momento di inerzia I
- I
-, r è il raggio
-2
-4.0 mr
+Moto lineare Moto rotatorio Sfera Massa m Momento d'inerzia I I, r è il raggio 2 4.0 mr
 
-Quantità di moto lineare mv
-Momento angolare $I\omega$
+Quantità di moto lineare mv Quantità di moto angolare $I\omega$
 
-v è la velocità lineare
-$\omega$ è la velocità angolare
+v è la velocità lineare; $\omega$ è la velocità angolare
 
-Suggerimento: Potresti supporre che le leggi del movimento angolare siano simili a quelle del movimento lineare.
-Ciò si traduce in equazioni di movimento simili.
+Suggerimento: si può supporre che le leggi del moto angolare siano simili a quelle del moto lineare. Ciò porta a equazioni del moto simili.
 
-C
-N
-Asso di rotazione perpendicolare al piano
-- Non è il tavolo.
-S
-D
-A
-5
+C N Asse di rotazione perpendicolare al piano del tavolo. S D A 5
 
 **Topic:** [[Rotational Dynamics]], [[Conservation of Momentum]], [[Magnetism]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Conservation Laws (metodo)|Conservation Laws]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
@@ -423,7 +343,7 @@ A
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="BPhO 2006 — Quesito 4" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/resistor"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="BPhO 2006 — Quesito 4" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/resistor,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -513,58 +433,30 @@ S
 
 <div class="qlang-split" data-lang="it"></div>
 
-Q4
-Figura 4.1
+Q4 Figura 4.1
 
-a) Nel circuito mostrato alla figura 4.1 trovare il valore di Ra che darebbe zero corrente
-nella resistenza 1kΩ.
+a) Nel circuito mostrato nella Figura 4.1, determina il valore di Ra che produrrebbe una corrente nulla.
+nel resistore da 1 kΩ.
 
 b)
 Figura 4.2a
 
 Figura 4.2b
 
-Scrivi un'espressione per Vx in termini di corrente I e di resistenza Rb per il circuito
-nella figura 4.2a. La figura 4.2b mostra le caratteristiche Vx  I di XI. In caso in cui Rb = 6,0 kΩ
-tracciare questa espressione sul grafico della figura 4.2b e dedurre il valore di I.
+Scrivi un'espressione per Vx in funzione della corrente I e della resistenza Rb per il circuito della Figura 4.2a. La Figura 4.2b mostra le caratteristiche Vx–I di XI. Nel caso in cui Rb = 6,0 kΩ, traccia questa espressione sul grafico della Figura 4.2b e determina il valore di I.
 
-c) Per ottenere quattro valori $\delta I/\delta Rb$ nell'intervallo I = 0,5 mA a I = 1,1 mA, utilizzare la figura 4.2b.
+c) Utilizzare la Figura 4.2b per ottenere quattro valori di $\delta I/\delta Rb$ nell'intervallo da I = 0,5 mA a I = 1,1 mA.
 
 Figura 4.3
 
-d) La figura 4.4. mostra un circuito con transistor JFET. Ha tre terminali D, S e G. No
-flussi di corrente in o fuori di G. Il dispositivo è controllato dal campo elettrico prodotto da
-potenziale elettrico del cancello G. La figura 4.3 mostra le caratteristiche pubblicate del dispositivo
-dove la corrente I è tracciata contro la polizia. VDS per i diversi valori del p.d. VGS. Il
-il circuito utilizzato per determinare le caratteristiche non contiene la resistenza di 2,0 kΩ.
-In riferimento alla figura 4.4 con il metodo della parte b) o in altro modo, determinare:
+d) La Fig. 4.4 mostra un circuito con un transistor JFET. Ha tre terminali: D, S e G. No
+La corrente fluisce verso G o da G. Il dispositivo è controllato dal campo elettrico generato dal potenziale elettrico della porta G. La Figura 4.3 mostra le caratteristiche pubblicate del dispositivo, in cui la corrente I è riportata in funzione della tensione VDS per diversi valori della tensione VGS. Il circuito utilizzato per determinare le caratteristiche non contiene il resistore da 2,0 kΩ. Facendo riferimento alla Figura 4.4 e utilizzando il metodo della parte b), oppure in altro modo, determinare:
 
-(i) il valore di I quando VGS è di 2,5 V
-(ii)
-GS
-DS
-V
-V
+(i) il valore di I quando VGS è 2,5 V (ii) GS DS V V
 
-quando VGS
-V . Perché questo circuito è stato trovato utile?
-5.2
+quando VGS V. Perché si ritiene che questo circuito sia utile? 5.2
 
-5Ω
-20Ω
-25Ω
-Ra
-1kΩ
-2V
-I/ma
-VGS = 4V
-VDS/V
-VDS
-A
-VGS
-Figura 4.4
-Rb
-X
+5Ω 20Ω 25Ω Ra 1kΩ 2V I/ma VGS = 4V VDS/V VDS A VGS Figura 4.4 Rb X
 
 3.0
 
@@ -572,21 +464,7 @@ X
 
 1.0
 
-0 0 4.0 8.0 12.0
-I
-I/ma
-12V
-Vx
-XI
-Vx/V
-I/ma
-6
-2.0kΩ
-16V
-D
-G
-S
-6
+0 0 4.0 8.0 12.0 I I/ma 12V Vx XI Vx/V I/ma 6 2.0kΩ 16V D G S 6
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Graph Linearization (metodo)|Graph Linearization]]
@@ -596,7 +474,7 @@ S
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="BPhO 2006 — Quesito 5" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/star,object/photon"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="BPhO 2006 — Quesito 5" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/star,object/photon,topic/astrophysics,topic/gravitation,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 

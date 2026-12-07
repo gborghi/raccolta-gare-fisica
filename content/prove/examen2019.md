@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2019 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/rope-string,object/star,object/wire,object/coil"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2019 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/rope-string,object/star,object/wire,object/coil,topic/newtonian-mechanics,topic/gravitation,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -167,312 +167,184 @@ Apellidos: Nombre:
 **Topic:** [[Newtonian Mechanics]], [[Gravitation]], [[Magnetism]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Star (object)|Star]], [[Wire (object)|Wire]], [[Coil (object)|Coil]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Star (object)|Star]], [[Wire (object)|Wire]], [[Coil (object)|Coil]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1kjWum0h8DM9GLVWK28qCEOQWc3CtRXDp/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Prova di: DINAMICA-GRAVITÀ
-Fase locale della XXX Olimpiada spagnola di fisica
-Cordoba, 25 febbraio 2019
+Prova di: DINAMICA-GRAVITÀ Fase locale della XXX Olimpiade spagnola di fisica Cordova, 25 febbraio 2019
 
-Il problema è:
+PROBLEMA:
 
-1.- Una massa $0{,}25\ \text{kg}$ situata all'estremità di una
-corde $30\ \text{cm}$ di lunghezza e massa scarsa
-gira in un piano orizzontale a velocità costante
-a 4 giri al secondo immerge in un
-campo gravitazionale costante e uniforme ($g = 9{,}8\ \text{m/s}^2$). Considerando disprezzabile il rasare del
-In questo caso, il sistema di controllo deve essere eseguito in modo che il sistema di controllo sia adeguato.
-le seguenti questioni:
-- **A.** Che tensione sopporterà la corda?
+1.- Una massa di $0{,}25\ \text{kg}$, posta all'estremità di una corda di $30\ \text{cm}$, di lunghezza e massa trascurabili, ruota in un piano orizzontale con velocità costante a una frequenza di 4 giri al secondo, immersa in un campo gravitazionale costante e uniforme ($g = 9{,}8\ \text{m/s}^2$). Considerando trascurabile l'attrito dell'insieme con l'aria, risponda in modo motivato alle seguenti domande:
+- **A.** Quale tensione sopporterà la corda?
 - **B.** Quale angolo $\alpha$ formerà la corda con la verticale?
 - **C.** La corda può essere completamente orizzontale?
 
-Alfa Centauro, situata a 4,35 anni luce dal Sole, è la stella più vicina a
-il nostro sistema solare. In realtà, Alfa Centauro ($\alpha-C$) è un sistema stellare
-triplo formato da due stelle simili al Sole denominate $\alpha-CA$ e $\alpha-CB$
-con masse di 1,09 e 0,90 di massa solare, separate tra loro $3{,}60\cdot10^{12}\ \text{m}$. Y
-una terza stella, nota come Próxima ($P$), di massa minore (0.10 volte la massa di
-la massa solare) situata a $1{,}20\cdot10^{15}\ \text{m}$ delle altre due.
-a) Determina il campo gravitazionale creato da $\alpha-CA$ e $\alpha-CB$ al punto
-dove si trova Proxima e la forza totale che questi esercitano su Proxima
-(vedi figura seguente).
-b) Determina il potenziale gravitazionale al punto in cui si trova Proxima.
+2.- Alfa Centauri, situata a 4,35 anni luce dal Sole, è la stella più vicina al nostro sistema solare. In realtà, Alfa Centauri ($\alpha-C$) è un sistema stellare triplo formato da due stelle simili al Sole, denominate $\alpha-CA$ e $\alpha-CB$, con masse pari a 1,09 e 0,90 masse solari, distanziate tra loro di $3{,}60\cdot10^{12}\ \text{m}$. E una terza stella, nota come Proxima ($P$), di massa inferiore (0,10 volte la massa solare), situata a $1{,}20\cdot10^{15}\ \text{m}$ dalle altre due.
+a) Determina il campo gravitazionale creato da $\alpha-CA$ e $\alpha-CB$ nel punto
+dove si trova Próxima e la forza totale che questi esercitano su Próxima (vedi la figura seguente).
+b) Determina il potenziale gravitazionale nel punto in cui si trova Proxima.
 DATI: la massa attuale del Sole è $2{,}0\cdot10^{30}\ \text{kg}$, $G = 6{,}67\cdot10^{-11}\ \text{N}\cdot\text{m}^2/\text{kg}^2$.
 
-CACCETTA: Le dimensioni orizzontali e verticali della figura precedente non
-Sono a scala.
+ATTENZIONE: le dimensioni orizzontali e verticali della figura precedente non sono in scala.
 
-Nome:
-$\alpha-CA$
-$\alpha-CB$
-$P$
-$1{,}20\times10^{15}\ \text{m}$
-$3{,}60\times10^{12}\ \text{m}$
+Cognomi: Nome: $\alpha-CA$ $\alpha-CB$ $P$ $1{,}20\times10^{15}\ \text{m}$ $3{,}60\times10^{12}\ \text{m}$
 
-Domande:
+QUESTIONI:
 
-1.- Quando si dispone un cannone che forma un angolo di elevazione $\alpha$ misurato
-per quanto riguarda il orizzontale, il raggio orizzontale dei proiettili è $d$.
-Supponendo che tutti i proiettili siano identici, e partano dalla stessa
-La velocità iniziale, $v_0$, discute la veracità della seguente affermazione:
-l'angolo di sollevamento del cannone farà che il raggio orizzontale del proiettile
-- Aumentare.
+1.- Quando si spara con un cannone che forma un angolo di elevazione $\alpha$ misurato rispetto all'orizzontale, la gittata orizzontale dei proiettili è $d$. Supponendo che tutti i proiettili siano identici e partano con la stessa velocità iniziale, $v_0$, discuta la veridicità della seguente affermazione: “Aumentare l'angolo di elevazione del cannone farà sì che la gittata orizzontale del proiettile aumenti”.
 
-2.- Raziona e giustifica fisicamente se sono vere o false le seguenti osservazioni:
-affermazioni:
-a) Un oggetto di massa $m_1$ ha bisogno di una velocità di scarico della Terra doppia
-che richiede un altro oggetto di massa $m_2 = m_1/2$.
-b) È necessario maggiore energia per posizionare in una stessa orbita un satellite di massa
-$m_1$ che un altro satellite di massa $m_2 = m_1/2$, lanciato dalla superficie terrestre.
+2.- Motivi e giustifica fisicamente se le seguenti affermazioni sono vere o false:
+a) Un oggetto di massa $m_1$ necessita di una velocità di fuga dalla Terra doppia
+che quella che ha bisogno di un altro oggetto di massa $m_2 = m_1/2$.
+b) Se richiede più energia per collocare sulla stessa orbita un satellite di massa
+$m_1$ un altro satellite di massa $m_2 = m_1/2$, lanciati dalla superficie della Terra.
 
-Prova di: elettromagnetismo
-Fase locale della XXX Olimpiada spagnola di fisica
-Cordoba, 25 febbraio 2019
-Università di Córdoba
+Prova di: ELETTROMAGNETISMO Fase locale della XXX Olimpiade spagnola di fisica Córdoba, 25 febbraio 2019 Università di Córdoba
 
-Il problema è:
+PROBLEMA:
 
-Nella regione compresa tra i piani $z = -10\ \text{cm}$ e $z = 10\ \text{cm}$ esiste un campo
-Magnetico uniforme di $\vec{B} = B_0\,\vec{\jmath}$, con $B_0 = 2\ \text{T}$ (vedi figura). Al di fuori
-In questa regione il campo magnetico è zero.
+Nella regione compresa tra i piani $z = -10\ \text{cm}$ e $z = 10\ \text{cm}$ esiste un campo magnetico uniforme di valore $\vec{B} = B_0\,\vec{\jmath}$, con $B_0 = 2\ \text{T}$ (vedi figura). Nella zona esterna a questa regione il campo magnetico è nullo.
 
-a) Un carico di valore $q = -2\cdot10^{-8}\ \text{C}$ e massa
-$2{,}1\cdot10^{-14}\ \text{kg}$, che si muove con una
-velocità costante lungo l'asse Z,
-entra nella regione in cui esiste il campo
-magnetico per il punto P (0,0,-10) cm.
-Questo campo magnetico esercita sulla
-carica una forza di $4\cdot10^{-3}\ \text{N}$.
-Determina il modulo di velocità in
-il punto P. Descriva il percorso della particella in quella regione e calcola il radio
-di questa.
+a) Una carica di valore $q = -2\cdot10^{-8}\ \text{C}$ e massa
+$2{,}1\cdot10^{-14}\ \text{kg}$, che si sposta con velocità costante lungo l'asse Z, entra nella regione in cui è presente il campo magnetico attraverso il punto P (0,0,-10) cm. Questo campo magnetico esercita sulla carica una forza di $4\cdot10^{-3}\ \text{N}$. Determini il modulo della velocità nel punto P. Descriva la traiettoria della particella in detta regione e calcoli il raggio di questa.
 
-b) Se si colloca un filo lungo l'asse X con una densità lineare $0{,}25\ \text{kg/m}$,
-per il quale viene trasmesso un'intensità di corrente $I$, qual è il valore di $I$
-Per compensare la forza magnetica con la gravità e come deve essere diretta
-- che corrente? (Data: $g = 10\ \text{m/s}^2$)
+b) Se si colloca un filo lungo l'asse X con una densità lineare di $0{,}25\ \text{kg/m}$,
+tramite il quale si fa passare una intensità di corrente $I$; quale deve essere il valore di $I$ affinché la forza magnetica venga compensata da quella gravitazionale, e in che direzione deve essere orientata tale corrente? (Dato: $g = 10\ \text{m/s}^2$)
 
-c) un'espira circolare conduttrice radio $4\ \text{cm}$ è situata sul piano XZ,
-che si concentra sulla provenienza delle coordinate. Qual è il flusso magnetico che attraversa
-- Che spirale?
+c) Un conduttore espirale circolare di $4\ \text{cm}$ di raggio è situato nel piano XZ,
+Centrata nell'origine delle coordinate. Qual è il flusso magnetico che attraversa tale spira?
 
-d) Se il spiro di cui al punto (c) (che ha una resistenza $0{,}5\ \Omega$) viene ora girato
-circa uno dei suoi diametri con velocità angolare costante di $30\ \text{rad/s}$,
-determinare il valore massimo della forza elettromotrice indotta e il valore massimo
-della potenza dissipata nel spiro. Scrivi l'equazione dell'intensità di corrente
-Indotto nel vento a seconda del tempo.
+d) Ora, se si fa ruotare la spira del punto c) (che ha una resistenza di $0{,}5\ \Omega$)
+Ruotando attorno a uno dei suoi diametri con velocità angolare costante di $30\ \text{rad/s}$, determini il valore massimo della forza elettromotrice indotta e il valore massimo della potenza dissipata nella spira. Scriva l'equazione dell'intensità di corrente indotta nella spira in funzione del tempo.
 
-Domande:
+QUESTIONI:
 
-1.- Spiegare cosa è il concetto di potenziale elettrostatico in un punto.
+1.- Spieghi in cosa consiste il concetto di potenziale elettrostatico in un punto.
 
-2.- Rispondi brevemente alle seguenti domande:
+2.- Risponda brevemente alle seguenti domande:
 
-a) Che forma hanno le superfici equipotenziali di un campo elettrico creato
-Per un carico puntuale?
-b) Dove si spostano spontaneamente le cariche positive in un campo
-elettrico? E le cariche negative?
-Nome:
-Axe E
-Axe X
-Axe Z
-$\vec{B} = B_0\,\vec{\jmath}$
-Piano $z = -10\ \text{cm}$
-Piano $z = 10\ \text{cm}$
+a) Che forma hanno le superfici equipotenziali di un campo elettrico creato?
+per una carica puntiforme?
+b) In quale direzione si muovono spontaneamente le cariche positive in un campo
+Elettrico? E le cariche negative? Cognomi: Nome: Asse Y Asse X Asse Z $\vec{B} = B_0\,\vec{\jmath}$ Piano $z = -10\ \text{cm}$ Piano $z = 10\ \text{cm}$
 
-Prova di: MOVEMENTO ONDULATORE
-Fase locale della XXX Olimpiada spagnola di fisica
-Cordoba, 25 febbraio 2019
+Prova di: MOTO ONDULATORIO Fase locale della XXX Olimpiade spagnola di fisica Cordova, 25 febbraio 2019
 
-Il problema è:
+PROBLEMA:
 
-1.- L'equazione di un'onda trasversale che si diffonde su una corda è data da:
-$y = 0{,}06\cdot\sin(0{,}40\pi x + 50\pi t)$ (Unità S.I.)
-Calcola.
-- **A.** Frequenza, periodo, lunghezza d'onda e velocità di diffusione.
-- **B.** La velocità trasversale in un punto della corda.
-- **C.** Permettere che questa onda si diffonda lungo una corda fissa da entrambi
-Extremi, qual sarà l'equazione dell'onda stazionaria risultante dalla
-interferenza dell'onda data con l'onda riflessa all'altra estremità e che si
-che si diffonda in senso contrario?
-d) La distanza tra due conti consecutivi dell'onda stazionaria.
+1.- L'equazione di un'onda trasversale che si propaga lungo una corda è data da: $y = 0{,}06\cdot\sin(0{,}40\pi x + 50\pi t)$ (Unità S.I.). Calcoli.
+- **A.** La frequenza, il periodo, la lunghezza d'onda e la velocità di propagazione.
+- **B.** La velocità trasversale in un punto qualsiasi della corda.
+- **C.** Ammettendo che questa onda si propaghi lungo una corda fissata alle due estremità
+Estremi, quale sarà l'equazione dell'onda stazionaria che risulta dall'interferenza dell'onda data con l'onda riflessa all'altro estremo e che si propaga in senso opposto?
+d) La distanza tra due ventri consecutivi dell'onda stazionaria.
 
-Domande:
+QUESTIONI:
 
-1.- Determina la differenza di fase che vi sarà tra le vibrazioni di due
-punti situati rispettivamente a 10 e 16 m di distanza dal
-centro di vibrazione, sapendo che la velocità di diffusione è $300\ \text{m/s}$ e
-il periodo di $0{,}04\ \text{s}$.
+1.- Determina la differenza di fase che ci sarà tra le vibrazioni di due punti situati rispettivamente a distanze di 10 e 16 m dal centro di vibrazione, sapendo che la velocità di propagazione è di $300\ \text{m/s}$ e il periodo è di $0{,}04\ \text{s}$.
 
-2.- Un oggetto di massa $m$ fa un semplice movimento armonico quando è unito
-a un molo di costante elastica $k$, su una superficie orizzontale senza rottura.
-Indicare e giustificare le procedure appropriate per raddoppiare il periodo
-di oscillazione.
-- **A.** Mettere un molo di contanti elastico metà del molo di partenza.
-- **B.** Mettere una massa quattro volte superiore alla massa di partenza.
-- **C.** Mettere un molo di contanti elastico metà del molo di partenza,
-contemporaneamente con una massa doppia della massa di partenza.
+2.- Un oggetto di massa $m$ compie un moto armonico semplice quando è collegato a una molla di costante elastica $k$, su una superficie orizzontale priva di attrito. Indichi e giustifichi le procedure adeguate per raddoppiare il periodo di oscillazione.
+- **A.** Montare una molla a costante elastica pari alla metà della molla di partenza.
+- **B.** Porre una massa quattro volte maggiore della massa iniziale.
+- **C.** Montare una molla a costante elastica pari alla metà della molla di partenza,
+Simultaneamente con una massa pari al doppio anche della massa iniziale.
 
-Nome:
+Cognomi: Nome:
 
 **Topic:** [[Newtonian Mechanics]], [[Gravitation]], [[Magnetism]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Star (object)|Star]], [[Wire (object)|Wire]], [[Coil (object)|Coil]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Star (object)|Star]], [[Wire (object)|Wire]], [[Coil (object)|Coil]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1kjWum0h8DM9GLVWK28qCEOQWc3CtRXDp/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-The test is based on the following:
-Local phase of the XXX Spanish Olympics in Physics
-Cordoba, 25 February 2019
+Test on: Dynamics-Gravity, Local Phase of the 30th Spanish Physics Olympiad, Córdoba, 25 February 2019
 
-The problem is:
+PROBLEM:
 
-1.- A mass of $0{,}25\ \text{kg}$ located at the end of a
-$30\ \text{cm}$ thread of a length and a weight of less than 1 kg
-rotates in a horizontal plane at constant speed
-At a rate of 4 turns per second, it plunges into a
-campo gravitatorio constante y uniforme ($g = 9{,}8\ \text{m/s}^2$). Considering the grinding of the
-In addition to air, respond reasonably to the
-the following questions:
-- **A.** ¿Qué tensión soportará la cuerda?
-- **B.** ¿Qué ángulo $\alpha$ formará la cuerda con la vertical?
+1.- A mass of $0{,}25\ \text{kg}$, located at the end of a string of length $30\ \text{cm}$ with negligible mass, rotates in a horizontal plane at a constant speed of 4 revolutions per second while immersed in a constant and uniform gravitational field ($g = 9{,}8\ \text{m/s}^2$). Assuming that the friction of the whole system with the air is negligible, answer the following questions with reasoned explanations:
+- **A.** What tension will the rope withstand?
+- **B.** What angle $\alpha$ will the chord make with the vertical?
 - **C.** Can the rope be completely horizontal?
 
-2.- Alpha Centaurus, located 4.35 light years from the Sun, is the closest star to
-Our solar system. En realidad, Alfa Centauro ($\alpha-C$) es un sistema estelar
-triple formed by two Sun-like stars, named $\alpha-CA$ and $\alpha-CB$
-with masses equal to 1,09 and 0,90 solar masses, separated by $3{,}60\cdot10^{12}\ \text{m}$. Y
-a third star, known as Proxima ($P$), of lesser mass (0.10 times the mass of the Sun)
-Solar mass) located $1{,}20\cdot10^{15}\ \text{m}$ from the other two.
-(a) Determine the gravitational field created by $\alpha-CA$ and $\alpha-CB$ at the point
-where Proxima is and the total force they exert on Proxima
-(see figure below).
-(b) Determine the gravitational potential at the point where Proxima is located.
-DATES: The current mass of the Sun is $2{,}0\cdot10^{30}\ \text{kg}$, $G = 6{,}67\cdot10^{-11}\ \text{N}\cdot\text{m}^2/\text{kg}^2$.
+2.- Alpha Centauri, located 4.35 light-years from the Sun, is the nearest star to our solar system. In fact, Alpha Centauri ($\alpha-C$) is a triple star system consisting of two Sun-like stars, called $\alpha-CA$ and $\alpha-CB$, with masses equal to 1.09 and 0.90 solar masses, separated from each other by $3{,}60\cdot10^{12}\ \text{m}$. And a third star, known as Proxima ($P$), with a smaller mass (0.10 times the solar mass), located at $1{,}20\cdot10^{15}\ \text{m}$ from the other two.
+a) Determine the gravitational field created by $\alpha-CA$ and $\alpha-CB$ at the point
+where Proxima is located and the total force that these exert on Proxima (see the following figure).
+b) Determine the gravitational potential at the point where Proxima is located.
+DATA: The current mass of the Sun is $2{,}0\cdot10^{30}\ \text{kg}$, $G = 6{,}67\cdot10^{-11}\ \text{N}\cdot\text{m}^2/\text{kg}^2$.
 
-Caution: The horizontal and vertical dimensions of the figure above are not
-They're on a scale.
+CAUTION: The horizontal and vertical dimensions of the figure above are not to scale.
 
-Family name:
-$\alpha-CA$
-$\alpha-CB$
-$P$
-$1{,}20\times10^{15}\ \text{m}$
-$3{,}60\times10^{12}\ \text{m}$
+Surnames: First name: $\alpha-CA$ $\alpha-CB$ $P$ $1{,}20\times10^{15}\ \text{m}$ $3{,}60\times10^{12}\ \text{m}$
 
-Question: What is the purpose of this report?
+QUESTIONS:
 
-1.- When firing a cannon forming a measured $\alpha$ angle of lift
-For the horizontal, the horizontal range of the projectiles is $d$.
-Assuming all the projectiles are identical, and they start with the same
-The initial speed, $v_0$, discusses the truth of the following statement:
-The angle of lift of the cannon will make the projectile reach horizontal
-increase.
+1.- When a cannon that makes an elevation angle of $\alpha$ measured relative to the horizontal is fired, the horizontal range of the projectiles is $d$. Assuming that all the projectiles are identical and are launched with the same initial velocity, $v_0$, discuss the validity of the following statement: “Increasing the elevation angle of the cannon will cause the horizontal range of the projectile to increase.”
 
-2.- Reason and physically justify whether the following are true or false
-the following statements:
-(a) An object of mass $m_1$ needs a velocity of Earth's escape twice as fast
-the one that needs another mass object $m_2 = m_1/2$.
-(b) More energy is needed to place a mass satellite in the same orbit
-$m_1$ than another mass satellite $m_2 = m_1/2$, launched from the Earth's surface.
+2.- Reason and provide a physical justification as to whether the following statements are true or false:
+a) An object with mass $m_1$ requires twice the Earth's escape velocity.
+that the one which needs another object of mass $m_2 = m_1/2$.
+b) If more energy is required to place a satellite of mass into the same orbit
+$m_1$ that another satellite of mass $m_2 = m_1/2$, launched from the Earth's surface.
 
-Test of: electromagnetism
-Local phase of the XXX Spanish Olympics in Physics
-Cordoba, 25 February 2019
-The University of Cordoba
+Test on: ELECTROMAGNETISM, Local Phase of the XXX Spanish Physics Olympiad, Córdoba, 25 February 2019, University of Córdoba
 
-The problem is:
+PROBLEM:
 
-In the region between the $z = -10\ \text{cm}$ and $z = 10\ \text{cm}$ planes there is a field
-a uniform magnetic value of $\vec{B} = B_0\,\vec{\jmath}$, with $B_0 = 2\ \text{T}$ (see figure). In the outer zone
-In this region, the magnetic field is zero.
+In the region bounded by the planes $z = -10\ \text{cm}$ and $z = 10\ \text{cm}$, there is a uniform magnetic field with a magnitude of $\vec{B} = B_0\,\vec{\jmath}$, where $B_0 = 2\ \text{T}$ (see figure). Outside this region, the magnetic field is zero.
 
-(a) A load of $q = -2\cdot10^{-8}\ \text{C}$ value and mass
-$2{,}1\cdot10^{-14}\ \text{kg}$, which moves with a
-constant speed along the Z axis,
-Enter the region where the field is located
-magnetic by the point P (0,0,-10) cm.
-This magnetic field exerts on the
-a force of $4\cdot10^{-3}\ \text{N}$.
-Determine the speed module in
-the point P. Describe the particle's trajectory in that region and calculate the radius
-of this one.
+a) A load with value $q = -2\cdot10^{-8}\ \text{C}$ and mass
+$2{,}1\cdot10^{-14}\ \text{kg}$, which moves with constant velocity along the Z-axis, enters the region where the magnetic field exists through point P (0,0,-10) cm. This magnetic field exerts a force of $4\cdot10^{-3}\ \text{N}$ on the charge. Determine the magnitude of the velocity at point P. Describe the particle's trajectory in that region and calculate the radius of this trajectory.
 
-(b) If a wire is placed along the X-axis with a linear density of $0{,}25\ \text{kg/m}$,
-where a current intensity $I$ is passed, what is the value of $I$
-So the magnetic force is compensated by gravity and how it should be directed.
-That current? (Date: $g = 10\ \text{m/s}^2$)
+b) If a wire is placed along the X-axis with a linear density of $0{,}25\ \text{kg/m}$,
+By which a current intensity of $I$ is passed—what must the value of $I$ be for the magnetic force to be balanced by the gravitational force, and in what direction must this current flow? (Given: $g = 10\ \text{m/s}^2$)
 
-(c) A radio $4\ \text{cm}$ circular conductive spindle is located in the XZ plane,
-The first is the origin of the coordinates. What's the magnetic flux that it's going through?
-That breath?
+c) A single circular conducting loop of $4\ \text{cm}$ and radius is situated in the XZ plane,
+Centered at the origin of the coordinate system. What is the magnetic flux passing through that loop?
 
-(d) If the spindle of paragraph (c) (which has a resistance of $0{,}5\ \Omega$) is now rotated
-alrededor de uno de sus diámetros con velocidad angular constante de $30\ \text{rad/s}$,
-determine the maximum value of the induced electromotive force and the maximum value
-of the power dissipated in the wind. Write the current intensity equation
-induced in the spiral as a function of time.
+d) If the loop from section c) (which has a resistance of $0{,}5\ \Omega$) is now rotated
+Rotating around one of its diameters with a constant angular velocity of $30\ \text{rad/s}$, determine the maximum value of the induced electromotive force and the maximum value of the power dissipated in the loop. Write the equation for the induced current intensity in the loop as a function of time.
 
-Question: What is the purpose of this report?
+QUESTIONS:
 
-1.- Explain what the concept of electrostatic potential at a point consists of.
+1.- Explain what the concept of electrostatic potential at a point entails.
 
-2.- Answer the following questions briefly:
+2.- Briefly answer the following questions:
 
-(a) What shape do the equipotential surfaces of an electric field created have
-for a timely charge?
-(b) Where do positive charges spontaneously move in a field
-electrical? What about the negative charges?
-Family name:
-Axis and
-X-axis
-Z-axis
-$\vec{B} = B_0\,\vec{\jmath}$
-Plano $z = -10\ \text{cm}$
-Plano $z = 10\ \text{cm}$
+a) What shape do the equipotential surfaces of an electric field created have?
+for a point load?
+b) In which direction do positive charges move spontaneously in a field?
+Electric? And the negative charges? Surnames: First name: Y-axis X-axis Z-axis $\vec{B} = B_0\,\vec{\jmath}$ Plane $z = -10\ \text{cm}$ Plane $z = 10\ \text{cm}$
 
-Test of: Wave movement
-Local phase of the XXX Spanish Olympics in Physics
-Cordoba, 25 February 2019
+Test on: WAVE MOTION Local Phase of the XXX Spanish Physics Olympiad Córdoba, 25 February 2019
 
-The problem is:
+PROBLEM:
 
-1.- The equation of a transverse wave propagating by a string is given by:
-$y = 0{,}06\cdot\sin(0{,}40\pi x + 50\pi t)$ (Unidades S.I.)
-Calculate it.
-- **A.** Frequency, period, wavelength and speed of propagation.
-- **B.** The cross-sectional velocity at any point on the rope.
-- **C.** Allowing this wave to propagate along a fixed string by both
-Extremes, what will be the equation of the stationary wave resulting from the
-The wave interference given with the wave reflected at the other end and which is
-Is it spreading in the opposite direction?
-(d) The distance between two consecutive belly of the stationary wave.
+1.- The equation of a transverse wave propagating along a string is given by: $y = 0{,}06\cdot\sin(0{,}40\pi x + 50\pi t)$ (SI units). Calculate.
+- **A.** Frequency, period, wavelength, and propagation speed.
+- **B.** The transverse velocity at any point on the string.
+- **C.** Assuming that this wave propagates along a string fixed at both ends
+Finally, what will be the equation of the standing wave resulting from the interference of the given wave with the wave reflected at the other end and propagating in the opposite direction?
+d) The distance between two consecutive antinodes of the standing wave.
 
-Question: What is the purpose of this report?
+QUESTIONS:
 
-1.- Determine the phase difference between the vibrations of two
-points located at distances of 10 and 16 m respectively from the
-vibration centre, knowing that the propagation rate is $300\ \text{m/s}$ and
-the period of $0{,}04\ \text{s}$.
+1.- Determine the phase difference between the vibrations of two points located, respectively, at distances of 10 and 16 m from the center of vibration, given that the propagation speed is $300\ \text{m/s}$ and the period is $0{,}04\ \text{s}$.
 
-2.- An object of mass $m$ performs a simple harmonic movement when attached
-a constant elastic $k$ dock, on a horizontal surface without friction.
-Indicate and justify the appropriate procedures for doubling the period
-of oscillation.
-- **A.** Place a spring of elastic cash halfway up the starting spring.
-- **B.** Put a mass four times greater than the starting mass.
-- **C.** Place a spring of elastic cash halfway up the starting spring,
-simultaneously with a mass twice the mass of the starting mass.
+2.- An object of mass $m$ undergoes simple harmonic motion when attached to a spring with spring constant $k$, on a horizontal frictionless surface. State and justify the appropriate procedure(s) for doubling the oscillation period.
+- **A.** Place a spring with half the spring constant of the initial spring.
+- **B.** Use a mass four times greater than the initial mass.
+- **C.** Place a spring with constant elasticity equal to half of the initial spring,
+Simultaneously with a mass twice the initial mass as well.
 
-Family name:
+Surnames: First name:
 
 **Topic:** [[Newtonian Mechanics]], [[Gravitation]], [[Magnetism]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Star (object)|Star]], [[Wire (object)|Wire]], [[Coil (object)|Coil]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Star (object)|Star]], [[Wire (object)|Wire]], [[Coil (object)|Coil]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1kjWum0h8DM9GLVWK28qCEOQWc3CtRXDp/view)

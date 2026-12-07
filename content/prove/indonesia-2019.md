@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Indonesia 2019 — Quesito 1" data-tags="kg/prova,paese/Indonesia,comp/Indonesia,cluster/Meccanica,object/pendulum"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Indonesia 2019 — Quesito 1" data-tags="kg/prova,paese/Indonesia,comp/Indonesia,cluster/Meccanica,object/pendulum,topic/conservation-of-momentum,topic/conservation-of-energy,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -37,14 +37,10 @@ pendulum managed to rotate in a full circle. Determines:
 
 <div class="qlang-split" data-lang="it"></div>
 
-1. 10 punti
-Analizzare il sistema che consiste di due penduli. Il primo pendolo ha massa
-M e lunghezza 2L, e il secondo pendolo ha massa m e lunghezza L, come si vede in
-la figura qui sotto. Il primo pendolo viene rilasciato da un angolo $90^\circ$ e colpisce il pendolo
-secondo pendolo. Dopo la collisione, il primo pendolo raggiunge $90^\circ$, mentre il secondo
-Il pendolo è riuscito a girare in un cerchio completo. Determina:
-- **A.** Il coefficiente di restituzione e
-- **B.** Il rapporto delle due masse, M/m
+1. (10 punti)
+Analizza il sistema costituito da due pendoli. Il primo pendolo ha massa M e lunghezza 2L, mentre il secondo pendolo ha massa m e lunghezza L, come mostrato nella figura sottostante. Il primo pendolo viene lasciato libero dall'angolo $90^\circ$ e collide con il secondo pendolo. Dopo la collisione, il primo pendolo raggiunge $90^\circ$, mentre il secondo pendolo è riuscito a compiere una rotazione completa. Determina:
+- **A.** Il coefficiente di restituzione e e
+- **B.** Il rapporto tra le due masse, M/m
 
 **Topic:** [[Conservation of Momentum]], [[Conservation of Energy]], [[Newtonian Mechanics]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -54,7 +50,7 @@ Il pendolo è riuscito a girare in un cerchio completo. Determina:
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Indonesia 2019 — Quesito 2" data-tags="kg/prova,paese/Indonesia,comp/Indonesia,cluster/Meccanica,object/cylinder"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Indonesia 2019 — Quesito 2" data-tags="kg/prova,paese/Indonesia,comp/Indonesia,cluster/Meccanica,object/cylinder,topic/rotational-dynamics,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -91,7 +87,7 @@ L'accelerazione della gravità g è nota.
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Indonesia 2019 — Quesito 3" data-tags="kg/prova,paese/Indonesia,comp/Indonesia,cluster/Meccanica"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Indonesia 2019 — Quesito 3" data-tags="kg/prova,paese/Indonesia,comp/Indonesia,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -119,18 +115,11 @@ A-D-B-C, determine when car B is located exactly in the middle of car D and car 
 
 <div class="qlang-split" data-lang="it"></div>
 
-3. 15 punti)
-Quattro auto A, B, C e D, rispettivamente, sono in moto su autostrada a due vie (Est-
-Occidente) con una velocità costante. Auto A, auto B e auto C stanno guidando verso est,
-mentre la macchina D sta guidando verso ovest. È noto:
-$\cdot$ L'auto A supera l'auto B alle 10.00.
-$\cdot$ La vettura A passa attraverso la macchina C alle 11.00.
-$\cdot$ La vettura A è nella stessa posizione della vettura D alle 12.00.
-$\cdot$ La vettura B è nella stessa posizione della vettura D alle 14.00.
-$\cdot$ La vettura C è nella stessa posizione della vettura D alle 16.00.
-- **A.** Determina il momento in cui la vettura B passa attraverso la vettura C.
-- **B.** In un certo intervallo di tempo analizzato da est a ovest, l'ordine delle auto è
-A-D-B-C, determinare quando la macchina B si trova esattamente nel mezzo della macchina D e della macchina C
+3. (15 punti)
+Quattro automobili, A, B, C e D rispettivamente, viaggiano su un'autostrada a doppio senso di marcia (Est-Ovest) con velocità costante. L'automobile A, l'automobile B e l'automobile C si muovono verso est, mentre l'automobile D si muove verso ovest. Si sa che: $\cdot$ l'automobile A supera l'automobile B alle 10.00; $\cdot$ l'automobile A supera l'automobile C alle 11.00; $\cdot$ alle 12.00 l'automobile A si trova nella stessa posizione dell'automobile D; $\cdot$ alle 14.00 l'automobile B si trova nella stessa posizione dell'automobile D; $\cdot$ alle 16.00 l'automobile C si trova nella stessa posizione dell'automobile D.
+- **A.** Determina l'istante in cui l'auto B supera l'auto C.
+- **B.** A un certo intervallo di tempo analizzato da est verso ovest, l'ordine dei vagoni è
+A-D-B-C, determina quando l'auto B si trova esattamente a metà strada tra l'auto D e l'auto C
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -140,7 +129,7 @@ A-D-B-C, determinare quando la macchina B si trova esattamente nel mezzo della m
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Indonesia 2019 — Quesito 4" data-tags="kg/prova,paese/Indonesia,comp/Indonesia,cluster/Meccanica,object/projectile"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Indonesia 2019 — Quesito 4" data-tags="kg/prova,paese/Indonesia,comp/Indonesia,cluster/Meccanica,object/projectile,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -171,21 +160,16 @@ second occurrence!
 
 <div class="qlang-split" data-lang="it"></div>
 
-4. 15 punti)
-Due oggetti inizialmente si trovano sopra una superficie nella stessa posizione (assumiamo che il
-oggetti come particelle).
-Al tempo t = 0 i due oggetti hanno velocità $v_1$ e $v_2$
-rispettivamente. La velocità del primo oggetto fa un angolo $\theta_1$ rispetto al
-L'angolo $\theta_2$ rispetto alla velocità del secondo oggetto è orizzontale e
-l'orizzontale come si vede nella figura.
-a. Determinare il requisito di grandezza e angolo di rilascio dei due
-gli oggetti per la velocità dei due oggetti perpendicolari almeno una volta!
-b. Se la velocità dei due oggetti diventa perpendicolare l'uno all'altro è successo
-Due volte, determinate l'intervallo di tempo!
-c. Determinare il spostamento del primo oggetto dal primo evento al
-Seconda incidenza!
-d. Determinare il spostamento del secondo oggetto dalla prima manifestazione al
-Seconda incidenza!
+4. (15 punti)
+Inizialmente, due oggetti si trovano al di sopra di una superficie, nella stessa posizione (si considerino gli oggetti come particelle). Al tempo t = 0, ai due oggetti vengono impartite rispettivamente le velocità $v_1$ e $v_2$. La velocità del primo oggetto forma un angolo $\theta_1$ rispetto all'orizzontale, e la velocità del secondo oggetto forma un angolo $\theta_2$ rispetto all'orizzontale, come mostrato nella figura.
+a. Determinare il requisito relativo all'entità e all'angolo di rilascio dei due.
+oggetti per la velocità dei due oggetti perpendicolari almeno una volta!
+b. Se la velocità dei due oggetti diventa perpendicolare l'una all'altra, è accaduto
+Due volte, determina l'intervallo di tempo!
+c. Determinare lo spostamento del primo oggetto dal primo verificarsi al
+seconda occorrenza!
+d. Determinare lo spostamento del secondo oggetto dalla prima occorrenza al
+Seconda occorrenza!
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -195,7 +179,7 @@ Seconda incidenza!
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Indonesia 2019 — Quesito 5" data-tags="kg/prova,paese/Indonesia,comp/Indonesia,cluster/Meccanica"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Indonesia 2019 — Quesito 5" data-tags="kg/prova,paese/Indonesia,comp/Indonesia,cluster/Meccanica,topic/rotational-dynamics,topic/conservation-of-energy,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -230,14 +214,21 @@ platform A from $I_1$ to $I_2$? Declare your answer in M, R, $I_1$, $I_2$, and $
 <div class="qlang-split" data-lang="it"></div>
 
 5. (13 punti)
-In un sistema di riferimento (Terra) che ruota attorno al punto O con velocità angolare $\omega_0$, esiste una piattaforma A posta a distanza R dal centro del sistema di riferimento O. Si assuma che la piattaforma ruoti senza attrito attorno al proprio asse. Al di sopra della piattaforma A si trovano alcune persone distribuite lungo il bordo della piattaforma, in modo che la massa totale sia M (si assuma che il centro di massa si trovi esattamente sopra l'asse) e il momento d’inerzia sia $I_1$. Inizialmente, la piattaforma si muove insieme al sistema di riferimento (Terra), in modo che $\omega_{A,O}=0$ (non c’è moto relativo tra la piattaforma A e il sistema di riferimento O). Tuttavia, se analizzata da un sistema di riferimento non inerziale (ad esempio dallo spazio), la piattaforma ruota con velocità angolare $\omega'_{A,NI}=0$ e si muove in orbita attorno al centro di riferimento O.
-Come avviene per le particelle di un tornado che ruotano e si muovono verso il centro (dove la pressione è più bassa), le persone si spostano verso il centro della piattaforma A, in modo che il momento d’inerzia della piattaforma A diminuisca fino a $I_2$. Si assuma che il centro di massa non cambi durante il moto. Determinare:
-a. La velocità angolare finale $A(\omega_{A,O})$ relativa al sistema di riferimento (Terra)! Esporre la risposta in termini di M, R, $I_1$, $I_2$ e $\omega_0$. Il moto è orario o antiorario?
-b. L’energia che deve essere rilasciata dalle persone per modificare il momento d’inerzia della piattaforma A da $I_1$ a $I_2$? Esporre la risposta in termini di M, R, $I_1$, $I_2$ e $\omega_0$.
+In un sistema di riferimento (Terra) che ruota attorno a O con velocità angolare $\omega_0$, esiste una piattaforma A posta a distanza R dal centro di riferimento O. Si supponga che la piattaforma ruoti senza attrito attorno al proprio asse. Sopra la piattaforma A ci sono alcune persone distribuite lungo il bordo della piattaforma, cosicché questa ha massa totale M (si supponga che il centro di massa sia situato esattamente sopra l'asse) e momento d'inerzia $I_1$. Inizialmente, la piattaforma si muove insieme al sistema di riferimento (Terra), cosicché $\omega_{A,O}=0$ (non c'è moto relativo tra la piattaforma A e il sistema di riferimento O). Tuttavia, se si analizza il sistema da un sistema di riferimento non inerziale (ad esempio dallo spazio), la piattaforma ruota con velocità angolare $\omega'_{A,NI}=0$ e compie anche una rivoluzione attorno al centro di riferimento O. Come le particelle di un tornado che ruotano e si muovono verso il proprio centro (dove la pressione è più bassa), le persone si muovono verso il centro della piattaforma A, cosicché il momento d'inerzia della piattaforma A diminuisce fino a $I_2$. Si supponga che il centro di massa non cambi durante il moto. Determinare:
+a. Velocità angolare finale $A(\omega_{A,O})$ rispetto al sistema di riferimento (terra)! Dichiara
+La tua risposta in M, R, $I_1$, $I_2$ e $\omega_0$. La rotazione è in senso orario o antiorario?
+b. Energia che quelle persone devono rilasciare per modificare il momento d'inerzia di
+piattaforma A da $I_1$ a $I_2$? Dichiara la tua risposta in M, R, $I_1$, $I_2$ e $\omega_0$.
+
+**Topic:** [[Rotational Dynamics]], [[Conservation of Energy]], [[Newtonian Mechanics]]
+**Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Conservation Laws (metodo)|Conservation Laws]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1IOvFQiWRzIySXzT4F60Xpf-eqpS6CJty/view)
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Indonesia 2019 — Quesito 6" data-tags="kg/prova,paese/Indonesia,comp/Indonesia,cluster/Meccanica,object/rope-string,object/spring,object/block"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Indonesia 2019 — Quesito 6" data-tags="kg/prova,paese/Indonesia,comp/Indonesia,cluster/Meccanica,object/rope-string,object/spring,object/block,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -254,7 +245,7 @@ small value of x, $\cos x \approx 1 - x^2/2$),
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Spring (object)|Spring]], [[Block (object)|Block]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Spring (object)|Spring]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1IOvFQiWRzIySXzT4F60Xpf-eqpS6CJty/view)
 **Risposta:** **√(2MH/((M+m)g))** \* · *risposta dubbia: dedotta, non ufficiale*
 
@@ -262,22 +253,18 @@ small value of x, $\cos x \approx 1 - x^2/2$),
 <div class="qlang-split" data-lang="it"></div>
 
 6. (12 punti)
-Un piccolo oggetto di massa m è legato al soffitto di una stanza con una corda la cui lunghezza è
-- Non è così. La stanza ha massa M e ha altezza H e si trova sopra una molla di
-costante elastica $k$. Il sistema è in equilibrio. All'istante t = 0 la corda viene recisa in modo che la massa
-m cadere con accelerazione g rispetto al suolo. Supponiamo che il valore di M sia molto grande.
-Determina il tempo necessario per raggiungere la superficie della stanza. (Signore: per un
-valore di x, $\cos x \approx 1 - x^2/2$),
+Un piccolo oggetto di massa m è legato al soffitto di una stanza mediante una fune di lunghezza trascurabile. La stanza ha massa M e altezza H, ed è situata sopra una molla di costante elastica k. Il sistema è in equilibrio. All'istante t = 0 la fune viene tagliata, cosicché la massa m cade con accelerazione g rispetto al suolo. Si assuma che il valore di M sia molto grande. Determinare il tempo necessario affinché la massa m urti la superficie della stanza. (Suggerimento: per un valore piccolo di x, $\cos x \approx 1 - x^2/2$),
 
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Spring (object)|Spring]], [[Block (object)|Block]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Spring (object)|Spring]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1IOvFQiWRzIySXzT4F60Xpf-eqpS6CJty/view)
+**Risposta:** **√(2MH/((M+m)g))** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Indonesia 2019 — Quesito 7" data-tags="kg/prova,paese/Indonesia,comp/Indonesia,cluster/Meccanica,object/spring"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="Indonesia 2019 — Quesito 7" data-tags="kg/prova,paese/Indonesia,comp/Indonesia,cluster/Meccanica,object/spring,topic/conservation-of-momentum,topic/oscillations-e-waves,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -301,12 +288,7 @@ maximum extension of the spring throughout the motion.
 <div class="qlang-split" data-lang="it"></div>
 
 7. (12 punti)
-Tre particelle A, B e C che hanno la stessa massa m possono scivolare lungo la Circolare
-percorso liscio in piattaforma orizzontale, come si vede dalla figura seguente. Particelle B e
-Le C sono collegate ad una molla con una costante molla k e una lunghezza naturale R. Inizialmente
-il sistema B e C sono in equilibrio lungo la linea radial e la particella A si muove
-con velocità $v_0$. Se il coefficiente di restituzione tra A e B è e, determinare il
-l'estensione massima della molla durante il movimento.
+Tre particelle A, B e C, aventi tutte la stessa massa m, possono scorrere lungo la traiettoria circolare liscia presente in una piattaforma orizzontale, come mostrato nella figura sottostante. Le particelle B e C sono collegate da una molla di costante elastica k e di lunghezza a riposo R. Inizialmente il sistema formato da B e C è in equilibrio lungo la linea radiale e la particella A si muoveva con velocità $v_0$. Se il coefficiente di restituzione tra A e B è e, determinare l'estensione massima della molla durante tutto il moto.
 
 **Topic:** [[Conservation of Momentum]], [[Oscillations & Waves]], [[Conservation of Energy]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
@@ -316,7 +298,7 @@ l'estensione massima della molla durante il movimento.
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="Indonesia 2019 — Quesito 8" data-tags="kg/prova,paese/Indonesia,comp/Indonesia,cluster/Meccanica,object/spring"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="Indonesia 2019 — Quesito 8" data-tags="kg/prova,paese/Indonesia,comp/Indonesia,cluster/Meccanica,object/spring,topic/elasticity-e-materials,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -341,13 +323,8 @@ directed to the bottom. Determine:
 
 <div class="qlang-split" data-lang="it"></div>
 
-8. 13 punti)
-Una gomma omogenea ha una massa m e può essere considerata come una molla che ha una molla
-costante k. Quando la gomma è in stato non allungato, la forma della gomma sembra
-come un anello con raggio r (ignorare la dimensione della sezione trasversale della gomma), e poi
-la gomma è collocata orizzontalmente sulla superficie liscia di un cono tagliato con la parte superiore
-radius di r, e il radius inferiore di R > r e con altezza t, Accelerazione di g
-diretto verso il basso. Determinazione:
+8. (13 punti)
+Una gomma omogenea ha massa m e può essere considerata una molla con costante elastica k. Quando la gomma è nello stato non allungato, la sua forma assomiglia a un anello di raggio r (si trascuri le dimensioni della sezione trasversale della gomma); poi la gomma viene posta orizzontalmente sulla superficie liscia di un cono troncato con raggio superiore r, raggio inferiore R > r e altezza t, con l'accelerazione di gravità g diretta verso il basso. Determinare:
 - **A.** L'estensione del raggio della gomma dichiarata in m, g, k, r, R e t.
 - **B.** L'altezza della gomma dal fondo del cono.
 

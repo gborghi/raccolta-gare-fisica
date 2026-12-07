@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="ASOE 2011 — Quesito 1" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/pendulum,object/rope-string"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="ASOE 2011 — Quesito 1" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/pendulum,object/rope-string,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -36,22 +36,15 @@ Which of the above forces is/are acting on the monocle?
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pendulum (object)|Pendulum]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1DSvzqN80BhT9_p8uafoQ-jLY0bNkJOrw/view)
 **Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 1
-Un signore sta oscillare il suo monocolo, per la sua catena di luce attaccata, intorno in un cerchio orizzontale con
-velocità costante. Considerate le seguenti forze:
-(I) una forza gravitazionale che agisce verso il basso
-- una forza diretta verso l'interno, verso il centro del cerchio
-(III) una forza nella direzione del movimento del monocolo
-(IV) una forza diretta verso l'esterno, lontano dal centro del cerchio
-Quale delle forze sopra indicate agisce sul monocolo?
-- **A** Solo io.
+Domanda 1 Un signore sta facendo oscillare il proprio monocolo, tenuto da una leggera catenella attaccata, descrivendo un cerchio orizzontale a velocità costante. Si considerino le seguenti forze: (I) una forza gravitazionale diretta verso il basso; (II) una forza diretta verso l'interno, verso il centro del cerchio; (III) una forza nella direzione del moto del monocolo; (IV) una forza diretta verso l'esterno, allontanandosi dal centro del cerchio. Quale o quali delle forze sopra elencate agiscono sul monocolo?
+- **A.** Solo io.
 - **B.** I e II.
 - **C.** I e III.
 - **D.** I, II e III.
@@ -60,12 +53,13 @@ Quale delle forze sopra indicate agisce sul monocolo?
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pendulum (object)|Pendulum]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1DSvzqN80BhT9_p8uafoQ-jLY0bNkJOrw/view)
+**Risposta:** **B**
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="ASOE 2011 — Quesito 2" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="ASOE 2011 — Quesito 2" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -110,10 +104,11 @@ Le unità di $\mu_0$ sono
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1DSvzqN80BhT9_p8uafoQ-jLY0bNkJOrw/view)
+**Risposta:** **D**
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="ASOE 2011 — Quesito 3" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="ASOE 2011 — Quesito 3" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -148,24 +143,22 @@ because it is in the way of the small car.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 3
-Un pesante autobus decretato si è rotto e una piccola macchina con un conducente pubblico lo sta spingendo verso un'osta.
-- Garage. Mentre i veicoli si accelano fino alla velocità di crociera,
-a. la forza con cui la piccola auto spinge contro l'autobus è pari alla quantità di
-la forza con cui l'autobus spinge indietro contro la piccola macchina.
-b. la forza con cui la piccola auto spinge contro l'autobus è inferiore alla forza di
-la forza con cui l'autobus spinge indietro contro la piccola macchina.
-c. la forza con cui la piccola auto spinge contro l'autobus è superiore alla forza di
-la forza con cui l'autobus spinge indietro contro la piccola macchina.
-d. il motore della piccola auto è in funzione così la piccola auto spinge contro l'autobus, ma il motore dell'autobus non è
-Correrà così che non possa spingere contro la piccola macchina.
-e. né la piccola macchina né l'autobus esercitano alcuna forza l'uno sull'altro. L'autobus viene spinto avanti semplicemente
-Perché è in mezzo alla piccola macchina.
+Domanda 3 Un autobus pesante e fatiscente è rimasto in panne, e una piccola auto con a bordo un conducente di buon cuore lo sta spingendo verso un garage. Mentre i veicoli stanno accelerando fino a raggiungere la velocità di crociera,
+a. la quantità di forza con cui l'auto piccola spinge contro l'autobus è uguale alla quantità di
+Forza con cui l'autobus respinge l'auto piccola.
+b. la quantità di forza con cui l'auto piccola spinge contro l'autobus è minore della quantità di
+Forza con cui l'autobus spinge all'indietro contro l'auto piccola.
+c. la quantità di forza con cui l'auto piccola spinge contro l'autobus è maggiore della quantità di
+Forza con cui l'autobus spinge all'indietro la piccola auto.
+d. Il motore della piccola auto è acceso, quindi la piccola auto spinge contro l'autobus, ma il motore dell'autobus non è acceso.
+In movimento, quindi non può spingere all'indietro contro l'auto piccola.
+e. né l'auto piccola né l'autobus esercitano alcuna forza l'uno sull'altro. L'autobus viene spinto in avanti semplicemente
+Perché intralcia la piccola auto.
 
 
 <!--fig:start-->
 ![[_attachments/2011-asoe-physics-exam/2011-asoe-physics-exam_p3_f1.png]]
-*autobus e auto in movimento *
+*autobus e auto in movimento*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]]
@@ -176,7 +169,7 @@ Perché è in mezzo alla piccola macchina.
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="ASOE 2011 — Quesito 4" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="ASOE 2011 — Quesito 4" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -214,27 +207,22 @@ c⃝Australian Science Innovations 2011 ABN 81731558309
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 4
-Un pesante autobus decretato si è rotto e una piccola macchina con un conducente pubblico lo sta spingendo verso un'osta.
-- Garage. Dopo che i veicoli hanno raggiunto una velocità di crociera costante,
-a. la forza con cui la piccola auto spinge contro l'autobus è pari alla quantità di
-la forza con cui l'autobus spinge indietro contro la piccola macchina.
-b. la forza con cui la piccola auto spinge contro l'autobus è inferiore alla forza di
-la forza con cui l'autobus spinge indietro contro la piccola macchina.
-c. la forza con cui la piccola auto spinge contro l'autobus è superiore alla forza di
-la forza con cui l'autobus spinge indietro contro la piccola macchina.
-d. il motore della piccola auto è in funzione così la piccola auto spinge contro l'autobus, ma il motore dell'autobus non è
-Correrà così che non possa spingere contro la piccola macchina.
-e. né la piccola macchina né l'autobus esercitano alcuna forza l'uno sull'altro. L'autobus viene spinto avanti semplicemente
-Perché è in mezzo alla piccola macchina.
-Pagina 3 di 12
-2011 Fisica Esame di qualificazione nazionale
-cAustralia Scienza Innovazioni 2011 ABN 81731558309
+Domanda 4 Un autobus pesante e decrepito è rimasto in panne, e una piccola auto con un conducente animato da spirito civico lo sta spingendo verso un garage. Dopo che i veicoli hanno raggiunto una velocità di crociera costante,
+a. la quantità di forza con cui l'auto piccola spinge contro l'autobus è uguale alla quantità di
+Forza con cui l'autobus spinge all'indietro la piccola auto.
+b. la quantità di forza con cui l'auto piccola spinge contro l'autobus è minore della quantità di
+Forza con cui l'autobus spinge all'indietro contro l'auto piccola.
+c. la quantità di forza con cui l'auto piccola spinge contro l'autobus è maggiore della quantità di
+Forza con cui l'autobus spinge all'indietro la piccola auto.
+d. Il motore della piccola auto è acceso, quindi la piccola auto spinge contro l'autobus, ma il motore dell'autobus non è acceso.
+In movimento, quindi non può spingere all'indietro contro l'auto piccola.
+e. né l'auto piccola né l'autobus esercitano alcuna forza l'uno sull'altro. L'autobus viene spinto in avanti semplicemente
+perché intralcia la piccola auto. Pagina 3 di 12 Esame di qualificazione nazionale di fisica 2011 c⃝Australian Science Innovations 2011 ABN 81731558309
 
 
 <!--fig:start-->
 ![[_attachments/2011-asoe-physics-exam/2011-asoe-physics-exam_p3_f2.png]]
-*autobus e auto a velocità costante *
+*autobus e auto a velocità costante*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]]
@@ -245,7 +233,7 @@ cAustralia Scienza Innovazioni 2011 ABN 81731558309
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="ASOE 2011 — Quesito 5" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="ASOE 2011 — Quesito 5" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -284,10 +272,11 @@ hanno la stessa energia cinetica. Quale delle seguenti affermazioni è vera?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1DSvzqN80BhT9_p8uafoQ-jLY0bNkJOrw/view)
+**Risposta:** **A**
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="ASOE 2011 — Quesito 6" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="ASOE 2011 — Quesito 6" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -317,29 +306,24 @@ c⃝Australian Science Innovations 2011 ABN 81731558309
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 6
-La rana e la mosca si avvicinano in aria, in modo che le loro velocità siano
-direzioni opposte. La rana dell'albero grossa... tira fuori la sua lingua appiccicosa e afferra la luce, la mosca sfortunata,
-combinando le due in un unico oggetto di rana di albero. Le energie cinetiche delle due creature prima
-La collisione era uguale. Quale delle seguenti affermazioni è vera all'istante dopo la collisione?
-- **A.** L'oggetto si muove nella stessa direzione del movimento originale della mosca.
-- **B.** L'oggetto si muove nella stessa direzione del movimento originale della rana dell'albero.
-- **C.** L'oggetto si ferma morto nell'aria.
-- **D.** Non appena si colpiscono devono muoversi direttamente verso il basso.
-- **E.** Dipende da quanto forte la rana dell'albero afferri la mosca.
-Pagina 4 di 12
-2011 Fisica Esame di qualificazione nazionale
-cAustralia Scienza Innovazioni 2011 ABN 81731558309
+Domanda 6: La rana e la mosca si avvicinano l'una all'altra di fronte, a mezz'aria, così che le loro velocità siano dirette in verso opposto. La robusta rana arborea sporge la propria lingua appiccicosa e afferra la leggera e sfortunata mosca, combinando le due in un unico oggetto costituito da rana arborea e mosca. Le energie cinetiche delle due creature prima della collisione erano uguali. Quale delle seguenti affermazioni è vera nell'istante successivo alla collisione?
+- **A.** L'oggetto si muove nella stessa direzione del moto iniziale della mosca.
+- **B.** L'oggetto si muove nella stessa direzione del moto iniziale della rana arborea.
+- **C.** L'oggetto si ferma di colpo a mezz'aria.
+- **D.** Non appena si scontrano, devono muoversi direttamente verso il basso.
+- **E.** Dipende da quanto saldamente la rana arborea afferra la mosca.
+Pagina 4 di 12 Esame nazionale di qualificazione di fisica 2011 c⃝Australian Science Innovations 2011 ABN 81731558309
 
 **Topic:** [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1DSvzqN80BhT9_p8uafoQ-jLY0bNkJOrw/view)
+**Risposta:** **B**
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="ASOE 2011 — Quesito 7" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/droplet,object/conducting-sphere"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="ASOE 2011 — Quesito 7" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/droplet,object/conducting-sphere,topic/electrostatics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -367,12 +351,7 @@ is
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 7
-Una goccia sferica di mercurio con carica 8Q si divide in otto gocce sferiche identiche, ognuna con il
-la stessa carica e il medesimo raggio. L'energia potenziale elettrostatica di una sfera conduttrice di raggio $r$ e carica
-$q$ è $q^2/8\pi\epsilon_0 r$, dove $\epsilon_0$ è una costante. Dopo che le gocce sono separate lontano da sé in modo che non più
-interagire, la percentuale dell'energia elettrica iniziale che è stata convertita in altre forme di energia
-is
+Domanda 7 Una goccia sferica di mercurio con carica 8Q si divide in otto goccioline sferiche identiche, ciascuna con la stessa carica e lo stesso raggio. L'energia potenziale elettrostatica di una sfera conduttrice di raggio $r$ e carica $q$ è $q^2/8\pi\epsilon_0 r$, dove $\epsilon_0$ è una costante. Dopo che le goccioline sono state separate di molto, in modo che non interagiscano più, la percentuale dell'energia elettrica iniziale che è stata convertita in altre forme di energia è
 - **A.** 0%
 - **B.** 12.5%
 - **C.** 25%
@@ -384,10 +363,11 @@ is
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Droplet (object)|Droplet]], [[Conducting Sphere (object)|Conducting Sphere]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1DSvzqN80BhT9_p8uafoQ-jLY0bNkJOrw/view)
+**Risposta:** **E**
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="ASOE 2011 — Quesito 8" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="ASOE 2011 — Quesito 8" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -414,16 +394,15 @@ and the force of the air pushing it downward.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 8
-Un possum di rapina si allontana da un tetto di una casa a un piano. La piastrella
-a. raggiunge una velocità massima abbastanza presto dopo il rilascio e poi cade a una velocità costante il resto del
-- In fondo.
-b. si accelera durante tutta la sua caduta a terra perché l'attrazione gravitazionale diventa considerevolmente
-più forte quando il mattone si avvicina alla Terra.
-c. si accelera durante tutta la sua caduta a terra a causa di una forza di gravità quasi costante che agisce
-on it.
-d. cade a terra a causa della naturale tendenza di tutti gli oggetti a riposare sulla superficie della Terra.
-e. cade a terra a causa degli effetti combinati della forza di gravità che lo spinge verso il basso
+Domanda 8 Un opossum predone stacca una tegola dal tetto di una casa a un solo piano. La tegola
+a. raggiunge una velocità massima piuttosto presto dopo il rilascio e poi decelera a velocità costante per il resto del
+Via verso il suolo.
+b. accelera per tutta la durata della sua caduta verso il suolo perché la forza di attrazione gravitazionale diventa considerevolmente
+Più forte man mano che il mattone si avvicina alla Terra.
+c. accelera per tutta la durata della caduta verso terra a causa di una forza di gravità quasi costante che agisce.
+su di esso.
+d. cade a terra a causa della tendenza naturale di tutti gli oggetti a rimanere fermi sulla superficie della Terra.
+e. cade a terra a causa degli effetti combinati della forza di gravità che la spinge verso il basso
 e la forza dell'aria che lo spinge verso il basso.
 
 **Topic:** [[Newtonian Mechanics]]
@@ -434,7 +413,7 @@ e la forza dell'aria che lo spinge verso il basso.
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="ASOE 2011 — Quesito 9" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/bubble"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="ASOE 2011 — Quesito 9" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/bubble,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -462,27 +441,24 @@ c⃝Australian Science Innovations 2011 ABN 81731558309
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 9
-Un livello di spirito contiene una bolla in un liquido. Il livello è improvvisamente trascinato in avanti. Relativamente allo spirito
-livello e liquido, la bolla si muove
-- **A.** a causa della sua inerzia.
-- **B.** a ritroso, a causa di un gradiente di pressione nel liquido.
-- **C.**, in virtù della sua inerzia.
+Domanda 9: Un livello a bolla contiene una bolla in un liquido. Il livello viene scosso bruscamente in avanti. Rispetto al livello a bolla e al liquido, la bolla si muove.
+- **A.** all'indietro, a causa della sua inerzia.
+- **B.** all'indietro, a causa di un gradiente di pressione nel liquido.
+- **C.** in avanti, a causa della sua inerzia.
 - **D.** in avanti, a causa di un gradiente di pressione nel liquido.
-- **E.** non per niente. La bolla e il liquido si muovono insieme.
-Pagina 5 di 12
-2011 Fisica Esame di qualificazione nazionale
-cAustralia Scienza Innovazioni 2011 ABN 81731558309
+- **E.** Per niente. La bolla e il liquido si muovono insieme.
+Pagina 5 di 12 Esame nazionale di qualificazione di fisica 2011 c⃝Australian Science Innovations 2011 ABN 81731558309
 
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Bubble (object)|Bubble]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1DSvzqN80BhT9_p8uafoQ-jLY0bNkJOrw/view)
+**Risposta:** **D**
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="ASOE 2011 — Quesito 10" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="ASOE 2011 — Quesito 10" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -536,42 +512,18 @@ USE THE ANSWER BOOKLET PROVIDED
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 10
-Le posizioni di due jogger, Heloise e Abelard, sono riportate di seguito. I joggers sono mostrati al
-I due gruppi sono stati identificati in una serie di intervalli di tempo successivi di 0,20secondo, e si muovono verso destra.
-Heloise
-Abelard
-1
-1
-2
-2
-3
-3
-4
-4
-5
-5
-6
-6
-7
-7
-8
-Heloise e Abelard hanno mai la stessa velocità?
+Domanda 10 Le posizioni di due jogger, Heloise e Abelard, sono mostrate di seguito. I jogger sono rappresentati a intervalli di tempo successivi di 0,20 secondi e si muovono verso destra. Heloise Abelard 1 1 2 2 3 3 4 4 5 5 6 6 7 7 8 Heloise e Abelard hanno mai la stessa velocità?
 - **A.** No.
-- **B.** Sì, all' istante 2.
-- **C.** Sì. all' istante 5.
-- **D.** Sì, nei momenti 2 e 5.
-- **E.** Sì in qualche momento nell'intervallo da 3 a 4.
-Pagina 6 di 12
-2011 Fisica Esame di qualificazione nazionale
-cAustralia Scienza Innovazioni 2011 ABN 81731558309
-PARTE B: Risposte scritte
-Utilizzate il volantino di risposta fornito
+- **B.** Sì, all'istante 2.
+- **C.** Sì. all'istante 5.
+- **D.** Sì, negli istanti 2 e 5.
+- **E.** Sì, in qualche momento nell'intervallo da 3 a 4.
+Pagina 6 di 12 Esame nazionale di qualificazione di fisica 2011 © Australian Science Innovations 2011 ABN 81731558309 SEZIONE B: DOMANDE CON RISPOSTA SCRITTA UTILIZZARE IL LIBRETTO DELLE RISPOSTE FORNITO
 
 
 <!--fig:start-->
 ![[_attachments/2011-asoe-physics-exam/2011-asoe-physics-exam_p6_f3.png]]
-*posizioni di corridoi dovuti nel tempo*
+*posizioni di due corridori nel tempo*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]]
@@ -579,10 +531,11 @@ Utilizzate il volantino di risposta fornito
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1DSvzqN80BhT9_p8uafoQ-jLY0bNkJOrw/view)
+**Risposta:** **E**
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="ASOE 2011 — Quesito 11" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/spring,object/block,object/inclined-plane"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="ASOE 2011 — Quesito 11" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/spring,object/block,object/inclined-plane,topic/newtonian-mechanics,topic/oscillations-e-waves,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -615,23 +568,15 @@ c⃝Australian Science Innovations 2011 ABN 81731558309
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 11
-Un'estremità di una molla con costante molla k è fissata in cima a un piano a ruota inclinata ad un angolo $\theta$ a
-l'orizzontale. L'altra estremità è collegata a un blocco di massa m e al coefficiente di attrito cinetico
-tra il blocco e la pendenza è $\mu_k$. Il coefficiente di attrito è piccolo e l'attrito è debole.
-- l'effetto, ma deve essere trattato esattamente.
-a) Trova l'estensione della molla dalla sua lunghezza non allungata nella posizione in cui il sistema si trova in
-- l'equilibrio. Potresti trascurare l'influenza della friczione solo in questa parte.
-b) Trova l'energia potenziale del sistema in funzione del spostamento dall'equilibrio
-- La posizione.
-c) La molla è ora spostata dalla sua posizione di equilibrio per una distanza $c_0$ verso l'alto del piano, e
-- E' stato rilasciato. Segna un grafico del spostamento della massa sulla molla in funzione del tempo.
-d) Trova la differenza di posizione lungo la pendenza tra i punti successivi in cui la massa è
-di questo tipo di
-punti che possono verificarsi.
-Pagina 7 di 12
-2011 Fisica Esame di qualificazione nazionale
-cAustralia Scienza Innovazioni 2011 ABN 81731558309
+Domanda 11 Un'estremità di una molla avente costante elastica k è fissata in cima a un piano scabro inclinato di un angolo $\theta$ rispetto all'orizzontale. L'altra estremità è collegata a un blocco di massa m, e il coefficiente di attrito cinetico tra il blocco e il piano inclinato è $\mu_k$. Il coefficiente di attrito è piccolo e l'attrito è un effetto debole, ma va trattato in modo esatto.
+a) Determina l'allungamento della molla rispetto alla sua lunghezza a riposo nella posizione in cui si trova il sistema
+equilibrio. In questa parte soltanto, puoi trascurare l'influenza dell'attrito.
+b) Determina l'energia potenziale del sistema in funzione dello spostamento rispetto all'equilibrio.
+posizione.
+c) Ora la molla è spostata dalla sua posizione di equilibrio di una distanza $c_0$ lungo il piano, in direzione ascendente, e
+Rilasciato. Disegna un grafico dello spostamento della massa sula molla in funzione del tempo.
+d) Determina la differenza di posizione lungo il piano inclinato tra punti successivi in cui la massa è
+Fermi e sul punto di scendere lungo il pendio, e quindi determinare il numero massimo di tali punti che possono verificarsi. Pagina 7 di 12 Esame nazionale di qualificazione di fisica 2011 c⃝Australian Science Innovations 2011 ABN 81731558309
 
 **Topic:** [[Newtonian Mechanics]], [[Oscillations & Waves]], [[Conservation of Energy]]
 **Metodi:** [[Hooke's Law (metodo)|Hooke's Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
@@ -641,7 +586,7 @@ cAustralia Scienza Innovazioni 2011 ABN 81731558309
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="ASOE 2011 — Quesito 12" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/cylinder,object/inclined-plane,object/rope-string"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="ASOE 2011 — Quesito 12" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/cylinder,object/inclined-plane,object/rope-string,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -690,61 +635,35 @@ c⃝Australian Science Innovations 2011 ABN 81731558309
 **Topic:** [[Rotational Dynamics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Error Propagation (metodo)|Error Propagation]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Error Propagation (competenza)|Error Propagation]], [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Cylinder (object)|Cylinder]], [[Inclined Plane (object)|Inclined Plane]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Inclined Plane (object)|Inclined Plane]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1DSvzqN80BhT9_p8uafoQ-jLY0bNkJOrw/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 12
-Una scatola vuota ha un raggio $r = 50\pm1$ mm, un'altezza $h = 150\pm1$ mm e una parete, una base e un coperchio uniformi
-spessore che si trova nell'intervallo $s = 0.10\pm0.01$ mm. Circondato dalla sua circonferenza è una corda,
-che è attaccato a un guinzaglio. La lattina è collocata su una pendenza all'angolo $\theta$ orizzontale in modo che la corda sia
-si alza sulla pendice come nella figura 1. Il guinzaglio ha un raggio $r_w$ e può essere impostato per girare un numero fisso di giri
-con una coppia costante. Si possono regolare sia il numero di giri che la coppia. La coppia applicata dalla
-il vincolo è uguale al raggio di vincolo per la forza applicata alla corda di vincolo.
-La lattina viene inizialmente tenuta fermata e poi rilasciata, con il guinzaglio impostato per far girare $n_t$ le ruote della corda. Il
-il tempo impiegato $t$ è misurato per un intervallo di coppia diversa, $\tau$. La forza applicata dalla corda a vincere è
-Relativamente alla massa $m$ della lattina e all'accelerazione $a$ del centro della lattina,
-$$F - mg\sin\theta = ma ,$$
-e obbedisce anche alla relazione
-$$r^2 F = I(a+a_r) ,$$
-in cui $a_r$ è l'accelerazione della corda e $I$ è una costante.
-$\theta$
-per la vincia
-Figura 1: Palla di latta su una pendenza attaccata a un guinzaglio
-a) Considerando che la densità dell'ottico è $\rho_{Sn} = 7.30\times10^3\ \text{kg}\,\text{m}^{-3}$, si trova la massa della scatola diottico e la sua massa di
-l'incertezza. Inoltre, commenta se si potrebbe facilmente determinare la massa con più precisione utilizzando
-dispositivi domestici comuni.
-Si noti che quando due valori vengono aggiunti o sottratti l'incertezza nel valore finale è la somma di
-le incertezze dei due valori. Tuttavia, quando due valori sono moltiplicati o divisi, il
-l'incertezza frazionaria (l'incertezza divisa per il valore) del prodotto o del quotiente è la somma
-di incertezza frazionaria dei due valori.
-b) Trovare combinazioni delle quantità $\tau$ e t che possono essere tracciate in modo che i dati cadano su una linea retta
-linee e le incognite I e $\theta$ possono essere determinate dalla pendenza e dall'intersezione di una linea di best
-- Si', va bene.
-Suggerimento: un grafico di y vs. x è lineare se y è la somma di un termine proporzionale a x e a una costante.
-c) Trova I e $\theta$ in termini di pendenza e intersezione y del grafico che hai suggerito di tracciare nel
-parte precedente.
-Pagina 8 di 12
-2011 Fisica Esame di qualificazione nazionale
-cAustralia Scienza Innovazioni 2011 ABN 81731558309
+Domanda 12 Un barattolo di latta vuoto ha raggio $r = 50\pm1$ mm, altezza $h = 150\pm1$ mm e pareti, fondo e coperchio di spessore uniforme compreso nell'intervallo $s = 0.10\pm0.01$ mm. Attorno alla sua circonferenza è avvolto un cordone, fissato a una verricello. Il barattolo è collocato su un piano inclinato di angolo $\theta$ rispetto all'orizzontale, in modo che il cordone salga lungo il piano inclinato come nella figura 1. Il verricello ha raggio $r_w$ e può essere impostato per compiere un numero fisso di giri con una coppia costante. Sia il numero di giri sia la coppia possono essere regolati. La coppia applicata dal verricello è uguale al raggio del verricello moltiplicato per la forza applicata al cordone di avvolgimento. Inizialmente il barattolo è tenuto fermo e poi viene rilasciato, con il verricello impostato per avvolgere $n_t$ giri di corda. Il tempo impiegato $t$ viene misurato per una serie di coppie diverse, $\tau$. La forza applicata dal cordone di avvolgimento è legata alla massa $m$ del barattolo e all'accelerazione $a$ del centro del barattolo mediante $$F - mg\sin\theta = ma ,$$, e obbedisce inoltre alla relazione $$r^2 F = I(a+a_r) ,$$, dove $a_r$ è l'accelerazione della corda e $I$ è una costante. $\theta$ al verricello Figura 1: Barattolo di latta su un piano inclinato collegato a un verricello
+a) Dato che la densità dello stagno è $\rho_{Sn} = 7.30\times10^3\ \text{kg}\,\text{m}^{-3}$, determina la massa della lattina di stagno e la sua
+incertezza. Commenta inoltre se saresti in grado di determinare facilmente la massa con maggiore precisione utilizzando dispositivi comuni presenti in casa. Si noti che, quando due valori vengono sommati o sottratti, l'incertezza del valore finale è la somma delle incertezze dei due valori. Tuttavia, quando due valori vengono moltiplicati o divisi, l'incertezza frazionaria (l'incertezza divisa per il valore) del prodotto o del quoziente è la somma delle incertezze frazionarie dei due valori.
+b) Trovare combinazioni delle grandezze $\tau$ e t che possano essere rappresentate graficamente in modo che i dati cadano su una retta
+La retta e le incognite I e $\theta$ possono essere determinate a partire dalla pendenza e dall'intercetta sull'asse y di una retta di miglior adattamento. Suggerimento: un grafico di y in funzione di x è lineare se y è la somma di un termine proporzionale a x e di una costante.
+c) Trova I e $\theta$ in funzione della pendenza e dell'intercetta con l'asse y del grafico che hai suggerito di tracciare in il
+Parte precedente. Pagina 8 di 12 Esame nazionale di qualificazione di fisica 2011 c⃝Australian Science Innovations 2011 ABN 81731558309
 
 
 <!--fig:start-->
 ![[_attachments/2011-asoe-physics-exam/2011-asoe-physics-exam_p8_f4.png]]
-*barattolo su pianoforte inclinato con verricello *
+*barattolo su piano inclinato con verricello*
 <!--fig:end-->
 
 **Topic:** [[Rotational Dynamics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Error Propagation (metodo)|Error Propagation]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Error Propagation (competenza)|Error Propagation]], [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Cylinder (object)|Cylinder]], [[Inclined Plane (object)|Inclined Plane]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Inclined Plane (object)|Inclined Plane]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1DSvzqN80BhT9_p8uafoQ-jLY0bNkJOrw/view)
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="ASOE 2011 — Quesito 13" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/tank-container,object/cylinder"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="ASOE 2011 — Quesito 13" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/tank-container,object/cylinder,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -782,49 +701,7 @@ c⃝Australian Science Innovations 2011 ABN 81731558309
 
 
 <!--fig:start-->
-
-
-<figure class="tikz-fig">
-<!-- This file was generated by dvisvgm 3.2.2 -->
-<svg version='1.1' xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='114.582301pt' height='142.929934pt' viewBox='-68.015736 -68.015765 114.582301 142.929934'>
-<defs>
-<path id='g0-100' d='M5.140722-6.804483C5.140722-6.814446 5.140722-6.914072 5.011208-6.914072C4.861768-6.914072 3.915318-6.824408 3.745953-6.804483C3.666252-6.794521 3.606476-6.744707 3.606476-6.615193C3.606476-6.495641 3.696139-6.495641 3.845579-6.495641C4.323786-6.495641 4.343711-6.425903 4.343711-6.326276L4.313823-6.127024L3.716065-3.765878C3.536737-4.134496 3.247821-4.403487 2.799502-4.403487C1.633873-4.403487 .398506-2.938979 .398506-1.484433C.398506-.547945 .946451 .109589 1.723537 .109589C1.92279 .109589 2.420922 .069738 3.01868-.637609C3.098381-.219178 3.447073 .109589 3.92528 .109589C4.273973 .109589 4.503113-.119552 4.662516-.438356C4.83188-.797011 4.961395-1.404732 4.961395-1.424658C4.961395-1.524284 4.871731-1.524284 4.841843-1.524284C4.742217-1.524284 4.732254-1.484433 4.702366-1.344956C4.533001-.697385 4.353674-.109589 3.945205-.109589C3.676214-.109589 3.646326-.368618 3.646326-.56787C3.646326-.806974 3.666252-.876712 3.706102-1.046077L5.140722-6.804483ZM3.068493-1.185554C3.01868-1.006227 3.01868-.986301 2.86924-.816936C2.430884-.268991 2.022416-.109589 1.743462-.109589C1.24533-.109589 1.105853-.657534 1.105853-1.046077C1.105853-1.544209 1.424658-2.769614 1.653798-3.227895C1.96264-3.815691 2.410959-4.184309 2.809465-4.184309C3.457036-4.184309 3.596513-3.367372 3.596513-3.307597S3.576588-3.188045 3.566625-3.138232L3.068493-1.185554Z'/>
-<path id='g0-104' d='M2.859278-6.804483C2.859278-6.814446 2.859278-6.914072 2.729763-6.914072C2.500623-6.914072 1.77335-6.834371 1.514321-6.814446C1.43462-6.804483 1.325031-6.794521 1.325031-6.615193C1.325031-6.495641 1.414695-6.495641 1.564134-6.495641C2.042341-6.495641 2.062267-6.425903 2.062267-6.326276L2.032379-6.127024L.587796-.388543C.547945-.249066 .547945-.229141 .547945-.169365C.547945 .059776 .747198 .109589 .836862 .109589C.996264 .109589 1.155666-.009963 1.205479-.14944L1.39477-.9066L1.613948-1.803238C1.673724-2.022416 1.733499-2.241594 1.783313-2.470735C1.803238-2.530511 1.882939-2.859278 1.892902-2.919054C1.92279-3.008717 2.231631-3.566625 2.570361-3.835616C2.789539-3.995019 3.098381-4.184309 3.526775-4.184309S4.064757-3.845579 4.064757-3.486924C4.064757-2.948941 3.686177-1.863014 3.447073-1.255293C3.367372-1.026152 3.317559-.9066 3.317559-.707347C3.317559-.239103 3.666252 .109589 4.134496 .109589C5.070984 .109589 5.439601-1.344956 5.439601-1.424658C5.439601-1.524284 5.349938-1.524284 5.32005-1.524284C5.220423-1.524284 5.220423-1.494396 5.17061-1.344956C5.021171-.816936 4.702366-.109589 4.154421-.109589C3.985056-.109589 3.915318-.209215 3.915318-.438356C3.915318-.687422 4.004981-.926526 4.094645-1.145704C4.254047-1.574097 4.702366-2.759651 4.702366-3.337484C4.702366-3.985056 4.303861-4.403487 3.556663-4.403487C2.929016-4.403487 2.450809-4.094645 2.082192-3.636364L2.859278-6.804483Z'/>
-<path id='g0-114' d='M.876712-.587796C.846824-.438356 .787049-.209215 .787049-.159402C.787049 .019925 .926526 .109589 1.075965 .109589C1.195517 .109589 1.374844 .029888 1.444583-.169365C1.464508-.209215 1.803238-1.564134 1.843088-1.743462C1.92279-2.072229 2.102117-2.769614 2.161893-3.038605C2.201743-3.16812 2.480697-3.636364 2.719801-3.855542C2.799502-3.92528 3.088418-4.184309 3.516812-4.184309C3.775841-4.184309 3.92528-4.064757 3.935243-4.064757C3.636364-4.014944 3.417186-3.775841 3.417186-3.516812C3.417186-3.35741 3.526775-3.16812 3.795766-3.16812S4.343711-3.39726 4.343711-3.755915C4.343711-4.104608 4.024907-4.403487 3.516812-4.403487C2.86924-4.403487 2.430884-3.915318 2.241594-3.636364C2.161893-4.084682 1.803238-4.403487 1.334994-4.403487C.876712-4.403487 .687422-4.014944 .597758-3.835616C.418431-3.496887 .288917-2.899128 .288917-2.86924C.288917-2.769614 .388543-2.769614 .408468-2.769614C.508095-2.769614 .518057-2.779577 .577833-2.998755C.747198-3.706102 .946451-4.184309 1.305106-4.184309C1.474471-4.184309 1.613948-4.104608 1.613948-3.726027C1.613948-3.516812 1.58406-3.407223 1.454545-2.889166L.876712-.587796Z'/>
-</defs>
-<g id='page1'>
-<path d='M-67.417971 74.316404H45.9688' stroke='#000' fill='none' stroke-width='1.19553'/>
-<path d='M-30.5664 74.316404V-67.418' stroke='#000' fill='none' stroke-width='1.19553' stroke-miterlimit='10'/>
-<path d='M9.1172 74.316404V-67.418' stroke='#000' fill='none' stroke-width='1.19553' stroke-miterlimit='10'/>
-<path d='M-29.1484-5.0547V-47.578H7.7031V-5.0547Z' fill='#d2d2d2'/>
-<path d='M-30.5664-5.0547H9.1172' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10' stroke-dasharray='2.98883 2.98883'/>
-<path d='M-51.8281 69.73047V-42.992' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-51.828147 73.49223C-51.714866 73.03129-51.074241 71.00004-50.37893 69.730506H-53.27346C-52.578147 71.00004-51.937522 73.03129-51.828147 73.49223Z'/>
-<path d='M-51.828147 73.49223C-51.714866 73.03129-51.074241 71.00004-50.37893 69.730506H-53.27346C-52.578147 71.00004-51.937522 73.03129-51.828147 73.49223Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-51.828147-46.75391C-51.937522-46.29297-52.578147-44.26172-53.27346-42.992188H-50.37893C-51.074241-44.26172-51.714866-46.29297-51.828147-46.75391Z'/>
-<path d='M-51.828147-46.75391C-51.937522-46.29297-52.578147-44.26172-53.27346-42.992188H-50.37893C-51.074241-44.26172-51.714866-46.29297-51.828147-46.75391Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 6.8855 -57.4864)'>
-<use x='-67.417199' y='74.315023' xlink:href='#g0-100'/>
-</g>
-<path d='M21.875-9.6406V-42.992' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M21.875031-5.87891C21.988313-6.33985 22.625031-8.3711 23.32034-9.640628H20.42972C21.125031-8.3711 21.76175-6.33985 21.875031-5.87891Z'/>
-<path d='M21.875031-5.87891C21.988313-6.33985 22.625031-8.3711 23.32034-9.640628H20.42972C21.125031-8.3711 21.76175-6.33985 21.875031-5.87891Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M21.875031-46.75391C21.76175-46.29297 21.125031-44.26172 20.42972-42.992188H23.32034C22.625031-44.26172 21.988313-46.29297 21.875031-46.75391Z'/>
-<path d='M21.875031-46.75391C21.76175-46.29297 21.125031-44.26172 20.42972-42.992188H23.32034C22.625031-44.26172 21.988313-46.29297 21.875031-46.75391Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 92.8121 -97.1719)'>
-<use x='-67.417199' y='74.315023' xlink:href='#g0-104'/>
-</g>
-<path d='M-10.7227 64.39453H3.1172' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M6.8789 64.394576C6.41796 64.281294 4.38671 63.640669 3.117183 62.94536V65.83989C4.38671 65.144576 6.41796 64.507857 6.8789 64.394576Z'/>
-<path d='M6.8789 64.394576C6.41796 64.281294 4.38671 63.640669 3.117183 62.94536V65.83989C4.38671 65.144576 6.41796 64.507857 6.8789 64.394576Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 63.52046 -2.1122)'>
-<use x='-67.417199' y='74.315023' xlink:href='#g0-114'/>
-</g>
-</g>
-</svg>
-</figure>
-
-
+![[_attachments/2011-asoe-physics-exam/2011-asoe-physics-exam_p9_f5.png]]
 *cilindro contenente acqua con etichette*
 <!--fig:end-->
 <!--fig:start-->
@@ -835,88 +712,22 @@ c⃝Australian Science Innovations 2011 ABN 81731558309
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Cylinder (object)|Cylinder]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1DSvzqN80BhT9_p8uafoQ-jLY0bNkJOrw/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 13
-La pressione è la forza per unità di superficie esercitata uniformemente in tutte le direzioni da un piccolo volume di fluido su
-- Circondati.
-h
-d
-r
-Figura 2: cilindro contenente acqua
-d
-r
-r’
-Figura 3: Un flacone conico contenente acqua
-a) Disegnare un diagramma del corpo libero che mostri le forze sul volume ombroso di acqua nella figura 2 e quindi
-trovare la pressione a una profondità h sotto la superficie dell'acqua.
+Domanda 13: La pressione è la forza per unità di area esercitata in modo uniforme in tutte le direzioni da un piccolo volume di fluido sull'ambiente circostante. h d r Figura 2: Un cilindro contenente acqua d r r’ Figura 3: Una beuta contenente acqua
+a) Disegna un diagramma del corpo libero che mostri le forze agenti sul volume d'acqua ombreggiato nella figura 2 e di conseguenza
+Trova la pressione a una profondità h sotto la superficie dell'acqua.
 b)
-- Quali sono le forze esercitate da ciascuna delle basi piatte delle due navi sopra indicate sulla
-acqua in quel recipiente? Le basi circolari delle due navi hanno uguali raggi e entrambe le navi
-sono riempite alla stessa profondità.
-- per ciascun caso, questa forza è pari alla forza totale esercitata dalla nave sull'acqua che essa
-- che contiene? Spiegate se si prevede che la forza esercitata dalla base sia pari o meno alla
-- In ogni caso, dare un ragionamento fisico per la tua risposta. Spiegare anche
-Le differenze tra i due casi.
-Dati di deviazione:
-Pressione dell'aria al livello del mare $p_0 = 1.02\times10^5$ Pa
-Densità dell'aria al livello del mare $\rho_a = 1.2\ \text{kg}\,\text{m}^{-3}$
-Densità dell'acqua $\rho_w = 1.0\times10^3\ \text{kg}\,\text{m}^{-3}$
-Accelerazione dovuta alla gravità al livello del mare $g = 9.8\ \text{m s}^{-1}$
-Pagina 9 di 12
-2011 Fisica Esame di qualificazione nazionale
-cAustralia Scienza Innovazioni 2011 ABN 81731558309
+(i) Quali sono le forze esercitate da ciascuna delle basi piane dei due recipienti mostrati sopra sull'acqua contenuta in ciascun recipiente? Le basi circolari dei due recipienti hanno raggi uguali, e entrambi i recipienti sono riempiti fino alla stessa profondità. (ii) In ciascun caso, questa forza è uguale alla forza totale esercitata dal recipiente sull'acqua che contiene? Spiega se ti aspetti o meno che, in ciascun caso, la forza esercitata dalla base sia uguale alla forza totale, fornendo una motivazione fisica della tua risposta. Spiega inoltre eventuali differenze tra i due casi. Dati di riferimento: pressione atmosferica al livello del mare $p_0 = 1.02\times10^5$ Pa; densità dell'aria al livello del mare $\rho_a = 1.2\ \text{kg}\,\text{m}^{-3}$; densità dell'acqua $\rho_w = 1.0\times10^3\ \text{kg}\,\text{m}^{-3}$; accelerazione di gravità al livello del mare $g = 9.8\ \text{m s}^{-1}$. Pagina 9 di 12 Esame di qualificazione nazionale di fisica 2011 © Australian Science Innovations 2011 ABN 81731558309
 
 
 <!--fig:start-->
-
-
-<figure class="tikz-fig">
-<!-- This file was generated by dvisvgm 3.2.2 -->
-<svg version='1.1' xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='114.582301pt' height='142.929934pt' viewBox='-68.015736 -68.015765 114.582301 142.929934'>
-<defs>
-<path id='g0-100' d='M5.140722-6.804483C5.140722-6.814446 5.140722-6.914072 5.011208-6.914072C4.861768-6.914072 3.915318-6.824408 3.745953-6.804483C3.666252-6.794521 3.606476-6.744707 3.606476-6.615193C3.606476-6.495641 3.696139-6.495641 3.845579-6.495641C4.323786-6.495641 4.343711-6.425903 4.343711-6.326276L4.313823-6.127024L3.716065-3.765878C3.536737-4.134496 3.247821-4.403487 2.799502-4.403487C1.633873-4.403487 .398506-2.938979 .398506-1.484433C.398506-.547945 .946451 .109589 1.723537 .109589C1.92279 .109589 2.420922 .069738 3.01868-.637609C3.098381-.219178 3.447073 .109589 3.92528 .109589C4.273973 .109589 4.503113-.119552 4.662516-.438356C4.83188-.797011 4.961395-1.404732 4.961395-1.424658C4.961395-1.524284 4.871731-1.524284 4.841843-1.524284C4.742217-1.524284 4.732254-1.484433 4.702366-1.344956C4.533001-.697385 4.353674-.109589 3.945205-.109589C3.676214-.109589 3.646326-.368618 3.646326-.56787C3.646326-.806974 3.666252-.876712 3.706102-1.046077L5.140722-6.804483ZM3.068493-1.185554C3.01868-1.006227 3.01868-.986301 2.86924-.816936C2.430884-.268991 2.022416-.109589 1.743462-.109589C1.24533-.109589 1.105853-.657534 1.105853-1.046077C1.105853-1.544209 1.424658-2.769614 1.653798-3.227895C1.96264-3.815691 2.410959-4.184309 2.809465-4.184309C3.457036-4.184309 3.596513-3.367372 3.596513-3.307597S3.576588-3.188045 3.566625-3.138232L3.068493-1.185554Z'/>
-<path id='g0-104' d='M2.859278-6.804483C2.859278-6.814446 2.859278-6.914072 2.729763-6.914072C2.500623-6.914072 1.77335-6.834371 1.514321-6.814446C1.43462-6.804483 1.325031-6.794521 1.325031-6.615193C1.325031-6.495641 1.414695-6.495641 1.564134-6.495641C2.042341-6.495641 2.062267-6.425903 2.062267-6.326276L2.032379-6.127024L.587796-.388543C.547945-.249066 .547945-.229141 .547945-.169365C.547945 .059776 .747198 .109589 .836862 .109589C.996264 .109589 1.155666-.009963 1.205479-.14944L1.39477-.9066L1.613948-1.803238C1.673724-2.022416 1.733499-2.241594 1.783313-2.470735C1.803238-2.530511 1.882939-2.859278 1.892902-2.919054C1.92279-3.008717 2.231631-3.566625 2.570361-3.835616C2.789539-3.995019 3.098381-4.184309 3.526775-4.184309S4.064757-3.845579 4.064757-3.486924C4.064757-2.948941 3.686177-1.863014 3.447073-1.255293C3.367372-1.026152 3.317559-.9066 3.317559-.707347C3.317559-.239103 3.666252 .109589 4.134496 .109589C5.070984 .109589 5.439601-1.344956 5.439601-1.424658C5.439601-1.524284 5.349938-1.524284 5.32005-1.524284C5.220423-1.524284 5.220423-1.494396 5.17061-1.344956C5.021171-.816936 4.702366-.109589 4.154421-.109589C3.985056-.109589 3.915318-.209215 3.915318-.438356C3.915318-.687422 4.004981-.926526 4.094645-1.145704C4.254047-1.574097 4.702366-2.759651 4.702366-3.337484C4.702366-3.985056 4.303861-4.403487 3.556663-4.403487C2.929016-4.403487 2.450809-4.094645 2.082192-3.636364L2.859278-6.804483Z'/>
-<path id='g0-114' d='M.876712-.587796C.846824-.438356 .787049-.209215 .787049-.159402C.787049 .019925 .926526 .109589 1.075965 .109589C1.195517 .109589 1.374844 .029888 1.444583-.169365C1.464508-.209215 1.803238-1.564134 1.843088-1.743462C1.92279-2.072229 2.102117-2.769614 2.161893-3.038605C2.201743-3.16812 2.480697-3.636364 2.719801-3.855542C2.799502-3.92528 3.088418-4.184309 3.516812-4.184309C3.775841-4.184309 3.92528-4.064757 3.935243-4.064757C3.636364-4.014944 3.417186-3.775841 3.417186-3.516812C3.417186-3.35741 3.526775-3.16812 3.795766-3.16812S4.343711-3.39726 4.343711-3.755915C4.343711-4.104608 4.024907-4.403487 3.516812-4.403487C2.86924-4.403487 2.430884-3.915318 2.241594-3.636364C2.161893-4.084682 1.803238-4.403487 1.334994-4.403487C.876712-4.403487 .687422-4.014944 .597758-3.835616C.418431-3.496887 .288917-2.899128 .288917-2.86924C.288917-2.769614 .388543-2.769614 .408468-2.769614C.508095-2.769614 .518057-2.779577 .577833-2.998755C.747198-3.706102 .946451-4.184309 1.305106-4.184309C1.474471-4.184309 1.613948-4.104608 1.613948-3.726027C1.613948-3.516812 1.58406-3.407223 1.454545-2.889166L.876712-.587796Z'/>
-</defs>
-<g id='page1'>
-<path d='M-67.417971 74.316404H45.9688' stroke='#000' fill='none' stroke-width='1.19553'/>
-<path d='M-30.5664 74.316404V-67.418' stroke='#000' fill='none' stroke-width='1.19553' stroke-miterlimit='10'/>
-<path d='M9.1172 74.316404V-67.418' stroke='#000' fill='none' stroke-width='1.19553' stroke-miterlimit='10'/>
-<path d='M-29.1484-5.0547V-47.578H7.7031V-5.0547Z' fill='#d2d2d2'/>
-<path d='M-30.5664-5.0547H9.1172' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10' stroke-dasharray='2.98883 2.98883'/>
-<path d='M-51.8281 69.73047V-42.992' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-51.828147 73.49223C-51.714866 73.03129-51.074241 71.00004-50.37893 69.730506H-53.27346C-52.578147 71.00004-51.937522 73.03129-51.828147 73.49223Z'/>
-<path d='M-51.828147 73.49223C-51.714866 73.03129-51.074241 71.00004-50.37893 69.730506H-53.27346C-52.578147 71.00004-51.937522 73.03129-51.828147 73.49223Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-51.828147-46.75391C-51.937522-46.29297-52.578147-44.26172-53.27346-42.992188H-50.37893C-51.074241-44.26172-51.714866-46.29297-51.828147-46.75391Z'/>
-<path d='M-51.828147-46.75391C-51.937522-46.29297-52.578147-44.26172-53.27346-42.992188H-50.37893C-51.074241-44.26172-51.714866-46.29297-51.828147-46.75391Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 6.8855 -57.4864)'>
-<use x='-67.417199' y='74.315023' xlink:href='#g0-100'/>
-</g>
-<path d='M21.875-9.6406V-42.992' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M21.875031-5.87891C21.988313-6.33985 22.625031-8.3711 23.32034-9.640628H20.42972C21.125031-8.3711 21.76175-6.33985 21.875031-5.87891Z'/>
-<path d='M21.875031-5.87891C21.988313-6.33985 22.625031-8.3711 23.32034-9.640628H20.42972C21.125031-8.3711 21.76175-6.33985 21.875031-5.87891Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M21.875031-46.75391C21.76175-46.29297 21.125031-44.26172 20.42972-42.992188H23.32034C22.625031-44.26172 21.988313-46.29297 21.875031-46.75391Z'/>
-<path d='M21.875031-46.75391C21.76175-46.29297 21.125031-44.26172 20.42972-42.992188H23.32034C22.625031-44.26172 21.988313-46.29297 21.875031-46.75391Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 92.8121 -97.1719)'>
-<use x='-67.417199' y='74.315023' xlink:href='#g0-104'/>
-</g>
-<path d='M-10.7227 64.39453H3.1172' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M6.8789 64.394576C6.41796 64.281294 4.38671 63.640669 3.117183 62.94536V65.83989C4.38671 65.144576 6.41796 64.507857 6.8789 64.394576Z'/>
-<path d='M6.8789 64.394576C6.41796 64.281294 4.38671 63.640669 3.117183 62.94536V65.83989C4.38671 65.144576 6.41796 64.507857 6.8789 64.394576Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 63.52046 -2.1122)'>
-<use x='-67.417199' y='74.315023' xlink:href='#g0-114'/>
-</g>
-</g>
-</svg>
-</figure>
-
-
-* cilindro contenente acqua con etichetta *
+![[_attachments/2011-asoe-physics-exam/2011-asoe-physics-exam_p9_f5.png]]
+*cilindro contenente acqua con etichette*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2011-asoe-physics-exam/2011-asoe-physics-exam_p9_f6.png]]
@@ -926,12 +737,12 @@ cAustralia Scienza Innovazioni 2011 ABN 81731558309
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Cylinder (object)|Cylinder]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1DSvzqN80BhT9_p8uafoQ-jLY0bNkJOrw/view)
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="ASOE 2011 — Quesito 14" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/atom"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="ASOE 2011 — Quesito 14" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/atom,topic/order-of-magnitude-estimation,topic/kinetic-theory"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -976,35 +787,13 @@ c⃝Australian Science Innovations 2011 ABN 81731558309
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 14
-Gli atomi di argone sono speciali perché rimangono nell'atmosfera per molto tempo. Non sono riciclati
-come l'ossigeno e l'azoto. L'obiettivo di questo problema è stimare quanti atomi di argone ciascuno di
-I tuoi respiri erano una volta nei polmoni di Galileo Galilei.
-Un respiro medio inala circa 0,5 litri di aria e le persone respirano in media circa una volta ogni cinque
-- Segondi. L'aria è di circa l' 1% di argone e ha una densità $1.2\ \text{kg}\,\text{m}^{-3}$. Supponiamo che tutte le particelle di aria abbiano una massa di
-circa $5\times10^{-26}$ kg. Prendiamo l'atmosfera per avere una densità costante e avere circa 20 km di spessore.
-Il raggio di radius della Terra è $R_E = 6.4\times10^6$ m.
-Nota: $1000\ \text{L} = 1\ \text{m}^3$
-- **A.** Estimare il numero di atomi di argone inalati con ogni respiro.
-- **B.** Estima il numero totale di atomi di argone che hanno attraversato i polmoni di Galileo durante i suoi 77 anni di vita
-La vita. Potresti supporre che quando una persona respira, metà degli atomi di argone in ogni respiro hanno
-Non sono mai stato nei polmoni di quella persona prima.
-c) Estimare il numero totale di atomi di argone nell'atmosfera terrestre.
-d) Supponendo che l'argon respirato da Galileo sia ora mescolato uniformemente nell'atmosfera,
-stimare il numero di atomi di argone in ciascuno dei vostri respiri che una volta erano nei polmoni di Galileo.
-Pagina 10 di 12
-2011 Fisica Esame di qualificazione nazionale
-cAustralia Scienza Innovazioni 2011 ABN 81731558309
-Non ci sono altre domande in questo esame.
-Pagina 11 di 12
-2011 Fisica Esame di qualificazione nazionale
-cAustralia Scienza Innovazioni 2011 ABN 81731558309
-Integrità della concorrenza
-Se ci sono prove di collusione o di altre disonestà accademiche, gli studenti saranno
-Disqualificato. Le decisioni sui marcatori sono definitive.
-Pagina 12 di 12
-2011 Fisica Esame di qualificazione nazionale
-cAustralia Scienza Innovazioni 2011 ABN 81731558309
+Domanda 14 Gli atomi di argon sono speciali perché rimangono nell'atmosfera per molto tempo. Non vengono riciclati come l'ossigeno e l'azoto. Lo scopo di questo problema è stimare quanti degli atomi di argon presenti in ciascuna delle tue inspirazioni siano stati un tempo nei polmoni di Galileo Galilei. Un'inspirazione media fa entrare nell'organismo circa 0,5 L d'aria, e in media le persone respirano una volta ogni cinque secondi circa. L'aria contiene circa l'1% di argon e ha densità $1.2\ \text{kg}\,\text{m}^{-3}$. Si assuma che tutte le particelle d'aria abbiano una massa di circa $5\times10^{-26}$ kg. Si consideri l'atmosfera a densità costante e con uno spessore di circa 20 km. Il raggio della Terra è $R_E = 6.4\times10^6$ m. Nota: $1000\ \text{L} = 1\ \text{m}^3$
+- **A.** Stimare il numero di atomi di argon inalati a ogni respiro.
+- **B.** Stimare il numero totale di atomi di argon che sono passati attraverso i polmoni di Galileo nei suoi 77 anni di
+vita. Si può supporre che, quando una persona respira, la metà degli atomi di argon presenti in ciascun respiro non sia mai stata prima nei polmoni di quella persona.
+c) Stimare il numero totale di atomi di argon nell'atmosfera terrestre.
+d) Ipotizzando che l'argon respirato da Galileo sia ora distribuito uniformemente in tutta l'atmosfera,
+Stima il numero di atomi di argon presenti in ciascuna delle tue inspirazioni che un tempo si trovavano nei polmoni di Galileo. Pagina 10 di 12 Esame nazionale di qualificazione di fisica 2011 © Australian Science Innovations 2011 ABN 81731558309 Non ci sono altre domande in questo esame. Pagina 11 di 12 Esame nazionale di qualificazione di fisica 2011 © Australian Science Innovations 2011 ABN 81731558309 Integrità della competizione Se vi sono prove di collusione o di altra disonestà accademica, gli studenti saranno squalificati. Le decisioni dei correttori sono definitive. Pagina 12 di 12 Esame nazionale di qualificazione di fisica 2011 © Australian Science Innovations 2011 ABN 81731558309
 
 **Topic:** [[Order-of-Magnitude Estimation]], [[Kinetic Theory]]
 **Metodi:** [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]], [[Ideal Gas Law (metodo)|Ideal Gas Law]]

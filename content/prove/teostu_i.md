@@ -114,82 +114,13 @@ Se sì, qual è il suo nuovo valore? $\dots\dots\dots\dots\dots\dots\dots\dots\d
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 1
-Radiation absorption by a gas
+Problem 1: Radiation Absorption by a Gas A cylindrical vessel with a vertical axis contains a molecular gas in thermodynamic equilibrium. The upper base of the cylinder can move freely and is made of a glass plate; let us assume that there is no gas leakage and that the friction between the glass plate and the cylinder is just sufficient to damp the oscillations but does not result in any appreciable energy losses in the overall energy balance. Initially, the temperature of the gas is equal to that of the surrounding environment. The gas can be regarded as an ideal gas to a good approximation. Let us also assume that the walls of the cylinder (including the bases) have very low thermal conductivity and heat capacity, and therefore that heat exchange between the gas and the environment is very slow; in the solution to this problem, such heat exchange may be neglected. Through the glass plate, we send light emitted by a laser with constant power into the cylinder; air and glass are transparent to this radiation, but the radiation is completely absorbed by the gas inside the vessel. By absorbing this radiation, the molecules are brought into excited states, from which they rapidly re-emit infrared radiation and cascade back to the ground state; however, this radiation is further absorbed by other molecules and is reflected by the walls of the vessel, including the glass plate. Ultimately, therefore, the energy absorbed from the laser is transferred, in a very short time, into thermal motion (molecular chaos), and subsequently remains in the gas for a fairly long time. Note that the glass plate rises; after a certain irradiation time, we switch off the laser and measure this rise. 1. Using the data provided at the end and—if necessary—the data on the sheet with physical constants, calculate the temperature and pressure of the gas after irradiation. [2 points] 2. Calculate the mechanical work done by the gas as a result of the absorption of radiation. [1 point] 3. Calculate the radiant energy absorbed during the irradiation. [2 points] 4. Calculate the power emitted by the laser that is absorbed by the gas, and the corresponding number of photons absorbed (and hence of elementary absorption processes) per unit time. [1.5 points] 5. Calculate the efficiency of the process of converting optical energy into the mechanical potential energy of the glass plate. [1 point] Subsequently, the cylinder is rotated slowly through $90^{\circ}$, bringing its axis into a horizontal orientation. Heat exchange between the gas and the vessel can still be neglected. 6. State whether the pressure and/or the temperature of the gas change as a result of this rotation and, if so, what its/their new value is. [2.5 points] Given: Ambient pressure: $p_0 = 1013\ \text{kPa}$ Ambient temperature: $T_0 = 20.0\ ^\circ\text{C}$ Inner diameter of the cylinder: $2r = 100\ \text{mm}$ Mass of the glass plate: $m = 800\ \text{g}$ Quantity of gas inside the vessel: $n = 0.100\ \text{mol}$ Molar specific heat at constant volume of the gas: $c_V = 20.8\ \text{J/(mol}\cdot\text{K)}$ Laser emission wavelength: $\lambda = 514\ \text{nm}$ Irradiation time: $\Delta t = 10.0\ \text{s}$ Displacement of the movable plate following irradiation: $\Delta s = 30.0\ \text{mm}$ NAME____________________________ TEAM_____________________________ CODE______________________________ Answer Sheet In this problem, you are asked to present your results both in the form of analytical expressions and as numerical results with units: write the formula first and then the numerical result (e.g. $A = bc = 1.23\ \text{m}^2$). 1. Gas temperature after irradiation $\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots$. Gas pressure after irradiation $.\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots$. 2. Mechanical work done $\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots$... 3. Total optical energy absorbed by the gas $.\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots$ 4. Optical power from the laser absorbed by the gas $.\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots$ Photon absorption frequency (number of photons absorbed per unit time) $\dots\dots\dots\dots\dots\dots\dots.\dots\dots\dots\dots\dots\dots\dots\dots\dots$. 5. Efficiency in converting optical energy into the change in mechanical potential energy of the glass plate $\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots$.. 6. Does the pressure change as a result of rotating the cylinder? YES NO If so, what is its new value? $\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots$. Does the temperature change as a result of rotating the cylinder? YES NO If so, what is its new value? $\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots$.
 
-A cylindrical container, with its axis vertical, contains a molecular gas in thermodynamic equilibrium. The upper base of the cylinder can move freely and is made of a glass plate; we assume no gas leakage occurs, and the friction between the glass plate and the cylinder is just sufficient to dampen oscillations but does not cause appreciable energy losses in the overall energy balance. Initially, the gas temperature is equal to that of the surrounding environment. The gas may be considered ideal with good approximation. We also assume that the cylinder walls (including both bases) have very low thermal conductivity and heat capacity, so that heat exchange between the gas and the environment is extremely slow; in solving this problem, such exchanges may be neglected.
-Through the glass plate, we send light from a laser with constant power into the cylinder; air and glass are transparent to this radiation, but it is completely absorbed by the gas inside the container. Upon absorbing this radiation, molecules are excited to higher energy states, from which they rapidly re-emit infrared radiation as they cascade back down to the ground state. However, this emitted radiation is further absorbed by other molecules and reflected off the container walls, including the glass plate. In the end, therefore, the energy absorbed from the laser is converted into thermal motion (molecular chaos) in a very short time, and subsequently remains trapped in the gas for a rather long period.
-
-We observe that the glass plate rises; after a certain irradiation time, we turn off the laser and measure this elevation.
-
-1.
-Using the data provided at the bottom and – if necessary – those on the sheet with physical constants, calculate the temperature and pressure of the gas after irradiation.
-[2 points]
-
-2.
-Calculate the mechanical work done by the gas as a result of absorbing radiation.
-[1 point]
-
-3.
-Calculate the radiant energy absorbed during irradiation.
-[2 points]
-
-4.
-Calculate the power emitted by the laser that is absorbed by the gas, and the corresponding number of photons absorbed (and thus elementary absorption processes) per unit time.
-[1.5 points]
-
-5.
-Calculate the efficiency of the process converting optical energy into mechanical potential energy of the glass plate.
-[1 point]
-
-Subsequently, the cylinder is slowly rotated by $90^{\circ}$, bringing its axis into a horizontal direction. Heat exchange between the gas and the container can still be neglected.
-
-6.
-State whether the pressure and/or temperature of the gas change as a result of this rotation, and if so, determine their new values.
-[2.5 points]
-
-Data
-Ambient pressure: $p_0 = 1013\ \text{kPa}$
-Ambient temperature: $T_0 = 20.0\ ^\circ\text{C}$
-Internal diameter of the cylinder: $2r = 100\ \text{mm}$
-Mass of the glass plate: $m = 800\ \text{g}$
-Amount of gas inside the container: $n = 0.100\ \text{mol}$
-Molar specific heat at constant volume of the gas: $c_V = 20.8\ \text{J/(mol}\cdot\text{K)}$
-Wavelength of laser emission: $\lambda = 514\ \text{nm}$
-Irradiation time: $\Delta t = 10.0\ \text{s}$
-Displacement of the movable plate due to irradiation: $\Delta s = 30.0\ \text{mm}$
-
-NAME____________________________
-TEAM_____________________________
-CODE______________________________
-Answer Sheet
-
-In this problem, you are asked to provide your results both in analytical expressions and numerical values with units: write the formula first, then the numerical result (e.g., $A = bc = 1.23\ \text{m}^2$).
-
-1.
-Temperature of the gas after irradiation: $\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots$
-Pressure of the gas after irradiation: $.\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots$
-
-2.
-Mechanical work performed: $\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots$
-
-3.
-Total optical energy absorbed by the gas: $.\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots$
-
-4.
-Optical power emitted by the laser and absorbed by the gas: $.\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots$
-Photon absorption frequency (number of photons absorbed per unit time) $\dots\dots\dots\dots\dots\dots\dots.\dots\dots\dots\dots\dots\dots\dots\dots\dots$.
-5.
-Efficiency in the conversion of optical energy into change of mechanical potential energy of the glass plate $\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots$.
-6.
-Is there a pressure change due to the rotation of the cylinder?
-YES
-NO
-If yes, what is its new value? $\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots$.
-Is there a temperature change due to the rotation of the cylinder?
-YES
-NO
-If yes, what is its new value? $\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots$.
+**Topic:** [[Thermodynamics]], [[Modern-Quantum Physics]], [[Newtonian Mechanics]]
+**Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Photon Energy Relation (metodo)|Photon Energy Relation]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Unit Conversion (competenza)|Unit Conversion]]
+**Objects:** [[Gas (object)|Gas]], [[Cylinder (object)|Cylinder]], [[Piston (object)|Piston]], [[Photon (object)|Photon]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1RHwzdDm0V1CtnCCDQ6qLK7qXRs3HHoll/view)
 
 
 
@@ -368,6 +299,10 @@ $\dots\dots\dots\dots\dots\dots\dots\dots\dots$.
 **p.7** — Spatial perspective view of the V-shaped wire
 ![[_attachments/TEOSTU_I/TEOSTU_I_p7_f3.png]]
 <!--fig:end-->
+**Topic:** [[Magnetism]], [[Oscillations & Waves]], [[Electromagnetism]]
+**Metodi:** [[Biot-Savart Law (metodo)|Biot-Savart Law]], [[Ampère's Law (metodo)|Ampère's Law]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Wire (object)|Wire]], [[Magnet (object)|Magnet]]
 
 
 
@@ -637,3 +572,7 @@ Mass of Jupiter: $M = 1.901\cdot10^{27}\ \text{kg}$
 **p.10** — Figure 2: hyperbolic trajectory near Jupiter
 ![[_attachments/TEOSTU_I/TEOSTU_I_p10_f5.png]]
 <!--fig:end-->
+**Topic:** [[Gravitation]], [[Newtonian Mechanics]], [[Conservation of Energy]]
+**Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Kepler's Laws (metodo)|Kepler's Laws]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Vector Decomposition (metodo)|Vector Decomposition]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Satellite (object)|Satellite]], [[Planet (object)|Planet]], [[Star (object)|Star]]

@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Azerbaijan 2020 — Quesito 1" data-tags="kg/prova,paese/Azerbaijan,comp/Azerbaijan,cluster/Termodinamica,object/battery,object/resistor,object/capacitor"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Azerbaijan 2020 — Quesito 1" data-tags="kg/prova,paese/Azerbaijan,comp/Azerbaijan,cluster/Termodinamica,object/battery,object/resistor,object/capacitor,topic/circuits,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -39,15 +39,12 @@ Figure 1: Problem 1
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 1
-Trova la carica del conduttore. Let $\varepsilon_1 = \varepsilon_2 = 100\ \text{V}$, $\varepsilon = 60\ \text{V}$, $R_1 = 100\ \Omega$, $R_2 = 300\ \Omega$, and $C = 1\ \text{mF}$. - Non si tratta di
-resistenza interna delle fonti di tensione.
-Figura 1: Problema 1
+Problema 1: determina la carica del conduttore. Siano $\varepsilon_1 = \varepsilon_2 = 100\ \text{V}$, $\varepsilon = 60\ \text{V}$, $R_1 = 100\ \Omega$, $R_2 = 300\ \Omega$ e $C = 1\ \text{mF}$. Si trascuri la resistenza interna delle sorgenti di tensione. Figura 1: Problema 1
 
 
 <!--fig:start-->
 ![[_attachments/AzPhO-2020-SF/AzPhO-2020-SF_p1_f1.png]]
-*circuito con sorgenti e condensatore *
+*circuito con sorgenti e condensatore*
 <!--fig:end-->
 
 **Topic:** [[Circuits]], [[Electrostatics]]
@@ -58,7 +55,7 @@ Figura 1: Problema 1
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Azerbaijan 2020 — Quesito 2" data-tags="kg/prova,paese/Azerbaijan,comp/Azerbaijan,cluster/Termodinamica,object/gas,object/heat-engine"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Azerbaijan 2020 — Quesito 2" data-tags="kg/prova,paese/Azerbaijan,comp/Azerbaijan,cluster/Termodinamica,object/gas,object/heat-engine,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -105,7 +102,7 @@ Figura 2: Problema 2
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Azerbaijan 2020 — Quesito 3" data-tags="kg/prova,paese/Azerbaijan,comp/Azerbaijan,cluster/Termodinamica"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Azerbaijan 2020 — Quesito 3" data-tags="kg/prova,paese/Azerbaijan,comp/Azerbaijan,cluster/Termodinamica,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -131,15 +128,12 @@ Figure 3: Problem 3
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 3
-Si tratta di un anello sottile in materiale non conduttore con raggio $R$. Questo anello ha una densità di carica data da $\lambda = \lambda_0 \cos\phi$. Trova
-il campo elettrico $\vec{E}$ al centro dell'anello.
-Figura 3: Problema 3
+Problema 3 C'è un anello sottile fatto di materiale non conduttore con raggio $R$. Questo anello ha una densità di carica data da $\lambda = \lambda_0 \cos\phi$. Determina il campo elettrico $\vec{E}$ al centro dell'anello. Figura 3: Problema 3
 
 
 <!--fig:start-->
 ![[_attachments/AzPhO-2020-SF/AzPhO-2020-SF_p2_f3.png]]
-*anello carico densità lambda cos phi *
+*anello carico densità lambda cos phi*
 <!--fig:end-->
 
 **Topic:** [[Electrostatics]]
@@ -150,7 +144,7 @@ Figura 3: Problema 3
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Azerbaijan 2020 — Quesito 4" data-tags="kg/prova,paese/Azerbaijan,comp/Azerbaijan,cluster/Termodinamica,object/nucleus"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Azerbaijan 2020 — Quesito 4" data-tags="kg/prova,paese/Azerbaijan,comp/Azerbaijan,cluster/Termodinamica,object/nucleus,topic/special-relativity,topic/nuclear-e-particle-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -179,10 +173,11 @@ massa della nuova particella. (Ricorda che $m_p$ è la massa di riposo del proto
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Nucleus (object)|Nucleus]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1KXLgyYr-nUoqnHqLJqBs3OqVKaFXcGlJ/view)
+**Risposta:** **2√2 m_p** · *risposta dedotta, non ufficiale*
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Azerbaijan 2020 — Quesito 5" data-tags="kg/prova,paese/Azerbaijan,comp/Azerbaijan,cluster/Termodinamica,object/planet"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Azerbaijan 2020 — Quesito 5" data-tags="kg/prova,paese/Azerbaijan,comp/Azerbaijan,cluster/Termodinamica,object/planet,topic/oscillations-e-waves,topic/newtonian-mechanics,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -211,3 +206,4 @@ di oscillazione di un oggetto che cade in questa miniera. Si possono utilizzare 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1KXLgyYr-nUoqnHqLJqBs3OqVKaFXcGlJ/view)
+**Risposta:** **5024 s** · *risposta dedotta, non ufficiale*

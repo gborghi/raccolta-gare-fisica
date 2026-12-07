@@ -58,19 +58,19 @@ Questo problema è composto da tre parti indipendenti.
 
 ### 1A (3,5 punti)
 
-Il corpo è un cubo al centro del quale è scavata una cavità sferica di raggio $R$. All’interno della cavità, sul fondo, si trova una palla immobile le cui dimensioni geometriche sono trascurabili. Determinare la velocità orizzontale minima (per tutti i possibili rapporti di massa tra cubo e palla) che deve essere imposta alla palla affinché il corpo cubico possa saltare via dalla superficie del tavolo nel movimento successivo. L'attrito nel sistema è completamente assente. A quale valore del rapporto di massa $M/m$ si ottiene tale velocità minima?
+Il corpo è un cubo nel cui centro è ricavata una cavità sferica di raggio $R$. All'interno della cavità sferica, sul fondo, si trova un dischetto fermo, le cui dimensioni geometriche sono trascurabili. Determinare la velocità orizzontale minima (per tutti i possibili rapporti di massa tra il cubo e il dischetto) che deve essere impressa al dischetto affinché, nel successivo processo di moto, il corpo cubico si stacchi verso l'alto dalla superficie del tavolo. Nel sistema non c'è alcuna attrito. Per quale valore del rapporto di massa tra il cubo e il dischetto, $M/m$, si raggiunge tale velocità minima?
 
 ![[IZhO-2011-Theory_eng_f_p2_f1.png]]
 
 ### 1B (4 punti)
 
-La resistenza $R = 2,0\,\Omega$ è collegata a un numero infinito di fonti di corrente ottenute ripetendo il disegno mostrato a destra. Determinare la corrente elettrica che scorre attraverso la resistenza $R$. Le tensioni elettriche libere e le resistenze interne delle fonti sono note essere $\varepsilon_1 = 2,0\,\text{V}$, $r_1 = 1,0\,\Omega$, e $\varepsilon_2 = 1,0\,\text{V}$, $r_2 = 2,0\,\Omega$.
+La resistenza $R = 2.0\,\Omega$ è collegata a un numero infinito di sorgenti di corrente ottenute per ripetizione, come mostrato nella figura a destra. Determinare la corrente elettrica che scorre attraverso la resistenza $R$. Si sa che le forze elettromotrici e le resistenze interne delle sorgenti sono rispettivamente $\varepsilon_1 = 2.0\,\text{V}$, $r_1 = 1.0\,\Omega$ e $\varepsilon_2 = 1.0\,\text{V}$, $r_2 = 2.0\,\Omega$.
 
 ![[IZhO-2011-Theory_eng_f_p2_f3.png]]
 
 ### 1C (2,5 punti)
 
-Nel disegno a destra b è rappresentato l’oggetto AB e la sua immagine A’B’ in una lente sottile. Utilizzando il metodo della traccia, determinare:
+Nella Figura a destra b, si può vedere l'oggetto AB e la sua immagine A'B' in una lente sottile. Con il metodo grafico, si determini per favore:
 
 a) il centro ottico della lente (0,5 punti);
 
@@ -78,9 +78,13 @@ b) il piano della lente (1 punto);
 
 c) i fuochi principali della lente (0,5 punti).
 
-La lente è concava (divergente) o convessa (convergente)? Scrivere la risposta. (0,5 punti).
+La lente è concava (divergente) o convessa (convergente)? Scrivi la risposta. (0,5 punti).
 
 ![[IZhO-2011-Theory_eng_f_p2_f4.png]]
+
+**Topic:** [[Newtonian Mechanics]], [[Circuits]], [[Geometric Optics]]
+**Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 
 
 
@@ -191,95 +195,79 @@ $$
 
 <div class="qlang-split" data-lang="it"></div>
 
-Conduttività elettrica dei metalli (10 punti)
+Conducibilità elettrica dei metalli (10 punti)
 
 ### Legge di Ohm
 
-I conduttori sono materiali, solitamente metalli, nei quali è possibile un movimento ordinato di cariche libere, chiamato corrente elettrica, in presenza di un campo elettrico esterno. La legge che relaziona l’intensità della corrente $I$ che scorre attraverso il conduttore con la tensione $U$ applicata alle sue estremità fu scoperta sperimentalmente da Georg Ohm (1787-1854) e ha la seguente forma:
-$$
-I = \frac{U}{R},
-\tag{1}
-$$
-dove $R$ è chiamata resistenza del conduttore.
+I conduttori sono materiali, di solito metalli, nei quali, in presenza di un campo elettrico esterno, è possibile un moto ordinato di cariche libere denominato corrente elettrica. La legge che correla
+
+L'intensità di corrente elettrica $I$ che scorre attraverso il conduttore a cui vengono applicati ai capi una tensione $U$ è stata scoperta sperimentalmente da Georg Ohm (1787-1854) e ha la seguente forma: $$ I = \frac{U}{R}, \tag{1} $$, dove $R$ è chiamata resistenza del conduttore.
 
 ![[IZhO-2011-Theory_eng_f_p3_f5.png]]
 
-Consideriamo un piccolo elemento del materiale metallico con lunghezza $l$ e sezione trasversale $S$, le cui estremità sono sottoposte alla tensione $U$. Sia $\sigma$ la conducibilità elettrica specifica della sostanza, che è la quantità inversa alla resistività elettrica specifica $\rho$. La resistenza del conduttore e l’intensità della corrente che vi scorre sono scritte come
-$$
-R = \rho \frac{l}{S} = \frac{1}{\sigma} \frac{l}{S}, \quad I = jS,
-\tag{2}
-$$
-dove la densità di corrente $j$ rappresenta la quantità di carica elettrica che passa attraverso l’unità di sezione in un’unità di tempo. La densità di corrente dipende dalla densità numerica di elettroni e dalla velocità media ordinata degli elettroni.
+Si consideri un piccolo elemento del materiale metallico di lunghezza $l$ e sezione trasversale $S$, le cui estremità sono sottoposte alla tensione $U$. Sia $\sigma$ la conduttività elettrica specifica della sostanza, quantità inversa della resistività elettrica specifica $\rho$. La resistenza del conduttore e l'intensità della corrente elettrica che vi scorre sono espresse come $$ R = \rho \frac{l}{S} = \frac{1}{\sigma} \frac{l}{S}, \quad I = jS, \tag{2} $$, dove viene introdotta la densità di corrente $j$, che rappresenta la quantità di carica elettrica che attraversa l'unità di sezione trasversale nell'unità di tempo. La densità di corrente dipende dalla densità numerica degli elettroni e dalla velocità media ordinata degli elettroni.
 
-Tenendo conto che $E = U / l$ rappresenta l’intensità del campo elettrico, la forma locale (differenziale) della legge di Ohm si ottiene dalle equazioni (1) e (2) come
-$$
-j = \sigma E.
-\tag{3}
-$$
-Tenendo conto che i vettori dell’intensità del campo elettrico e della densità di corrente hanno la stessa direzione, la relazione (3) può essere riscritta in forma vettoriale come
-$$
-\mathbf{j} = \sigma \mathbf{E}.
-\tag{4}
-$$
+Tenendo conto che $E = U / l$ rappresenta l'intensità del campo elettrico, la forma locale (differenziale) della legge di Ohm si ottiene dalle Eq. (1) e (2) come $$ j = \sigma E. \tag{3} $$ Tenendo conto della stessa direzione dei vettori intensità del campo elettrico e densità di corrente, la relazione (3) può essere riscritta in forma vettoriale $$ \mathbf{j} = \sigma \mathbf{E}. \tag{4} $$
 
-1. [1 punto] Partendo dalla legge di Joule-Lenz, scoperta prima da James Joule e poi da Heinrich Lenz, determinare la densità di potenza termica $P_V$ rilasciata nel conduttore, cioè la quantità di calore generata dalla corrente nell’unità di volume 1 m³ in un’unità di tempo 1 s. Esprimi la tua risposta in termini di $E$ e $\sigma$.
+1. [1 punto] Partendo dalla legge di Joule-Lenz, scoperta inizialmente da James Joule e successivamente da Heinrich Lenz, determina la densità volumica della potenza termica $P_V$ rilasciata nel conduttore, cioè la quantità di calore generata dalla corrente elettrica nell'unità di volume 1 m³ nell'unità di tempo 1 s. Esprimi la risposta in termini di $E$ e $\sigma$.
 
 **Il modello di Drude**
 
-Dopo la scoperta dell’elettrone nel 1900 da parte di Joseph John Thompson, il fisico tedesco Paul Drude propose la cosiddetta teoria classica della conducibilità elettrica dei metalli. Secondo questa teoria, gli elettroni con densità numerica $n$, massa $m$ e carica elettrica $-e$ possono muoversi liberamente nella rete cristallina ionica del metallo, collidendo occasionalmente con gli ioni presenti nei siti e trasferendo loro la propria energia cinetica.
+Dopo la scoperta dell'elettrone nel 1900 da parte di Joseph John Thompson, il fisico tedesco Paul Drude propose la cosiddetta teoria classica della conduttività elettrica dei metalli. Secondo questa teoria, gli elettroni con densità numerica $n$, massa $m$ e carica elettrica $-e$ possono muoversi liberamente nella rete cristallina ionica del metallo, scontrandosi occasionalmente con gli ioni situati nei siti e trasferendo così la propria energia cinetica agli ioni.
 
-Il movimento reale di un elettrone è molto complicato a causa del caotico movimento termico. Sotto l’influenza del campo esterno, tutti gli elettroni acquisiscono lo stesso accelerazione e quindi guadagnano una velocità aggiuntiva. Ciò comporta un movimento ordinato degli elettroni che dà origine a una corrente elettrica. Ci interessa solo quel movimento ordinato degli elettroni che si sovrappone ai loro movimenti termici casuali.
+Il moto reale di un elettrone è molto complicato a causa del moto termico caotico. Sotto l'influenza del campo esterno, tutti gli elettroni acquisiscono la stessa accelerazione e quindi guadagnano una certa velocità aggiuntiva. Ciò determina un moto ordinato degli elettroni, il quale fa sì che compaia una corrente elettrica. Ci interessa soltanto quel moto ordinato degli elettroni che si sovrappone ai loro cammini termici casuali.
 
 ![[IZhO-2011-Theory_eng_f_p3_f6.png]]
 
-Poiché la realtà della conducibilità elettrica è molto complessa, adottiamo il seguente modello semplificato. Supponiamo che un elettrone con velocità iniziale zero acceleri nel corso di un intervallo di tempo $\tau$ e poi collida con un iono situato in un certo sito, trasferendogli tutta l’energia cinetica acquisita. Successivamente, inizia nuovamente ad accelerare e, dopo un altro intervallo di tempo $\tau$, collide con un altro iono, e così via. Tenendo questo a mente, rispondi alle seguenti domande: In questi processi, gli elettroni non interagiscono tra loro.
+Poiché la situazione reale della conduttività elettrica è molto complessa, adottiamo il seguente modello semplificato. Si supponga che un elettrone, avente inizialmente velocità nulla, acceleri per l'intervallo di tempo $\tau$ e poi collida con uno ione nel sito, trasferendo così tutta l'energia cinetica acquisita. Successivamente, l'elettrone ricomincia ad accelerare e, nell'intervallo di tempo $\tau$, collide con un altro ione, e così via. Tenendo presente ciò, si trovino le risposte alle seguenti domande: in tali processi, gli elettroni non interagiscono tra loro.
 
-2. [1 punto] Determinare il vettore della velocità media ordinata degli elettroni $\mathbf{u}$. Esprimi la tua risposta in termini di $e$, $\mathbf{E}$, $m$ e $\tau$.
+2. [1 punto] Determina il vettore della velocità media ordinata degli elettroni $\mathbf{u}$. Esprimi la risposta in termini di $e$, $\mathbf{E}$, $m$ e $\tau$.
 
-3. [1 punto] La densità di corrente nel campione è determinata dalla componente della velocità media parallela all’intensità del campo elettrico esterno $\mathbf{E}$. Dimostra che la legge di Ohm vale in questo modello semplificato e determina la conducibilità specifica $\sigma$ del metallo. Esprimi la tua risposta in termini di $e$, $n$, $m$ e $\tau$.
+3. [1 punto] La densità di corrente nel campione è determinata dalla componente della velocità media parallela all'intensità del campo elettrico esterno $\mathbf{E}$. Dimostra che la legge di Ohm vale in questo modello semplificato e determina la conduttività specifica $\sigma$ del metallo. Esprimi la risposta in termini di $e$, $n$, $m$ e $\tau$.
 
-4. [1 punto] Determinare la quantità di energia cinetica $Q_V$ trasferita dagli elettroni alla rete cristallina nell’unità di volume $1 \, \text{m}^3$ e nell’unità di tempo $1 \, \text{s}$. Esprimi la tua risposta in termini di $e$, $\mathbf{E}$, $n$, $m$ e $\tau$.
+4. [1 punto] Determina l'entità dell'energia cinetica $Q_V$ trasferita dagli elettroni alla struttura reticolare cristallina nell'unità di volume $1 \, \text{m}^3$ e nell'unità di tempo $1 \, \text{s}$. Esprimi la risposta in termini di $e$, $\mathbf{E}$, $n$, $m$ e $\tau$.
 
 ## Magnetoresistenza
 
-Uno dei fenomeni galvanomagnetici più importanti è il cambiamento nella conducibilità di un conduttore sottoposto a un campo magnetico trasversale esterno. Questo fenomeno è chiamato effetto di magnetoresistenza. Grazie agli esperimenti, la deviazione relativa della conducibilità specifica $\Delta\sigma/\sigma$ in presenza di un campo magnetico non molto forte, con induzione $B$, è data dalla formula
+Uno dei fenomeni galvanomagnetici importanti è la variazione della conduttività di un conduttore sottoposto a un campo magnetico trasversale esterno. Questo fenomeno è chiamato effetto magnetoresistivo. In base agli esperimenti, la deviazione relativa della conduttività specifica $\Delta\sigma/\sigma$ in un campo magnetico non troppo intenso con induzione $B$ è data dalla formula
 
 $$
-\frac{\Delta\sigma}{\sigma} = \frac{\sigma(B) - \sigma(B=0)}{\sigma(B=0)} = \mu B^\nu,
-\tag{5}
+\frac{\Delta\sigma}{\sigma} = \frac{\sigma(B) - \sigma(B=0)}{\sigma(B=0)} = \mu B^\nu, \tag{5}
 $$
 
-dove $\mu$ e $\nu$ sono costanti.
+dove $\mu$ e $\nu$ sono alcune costanti.
 
-Utilizzando il modello di Drude descritto sopra, risolvi i seguenti problemi. Esamina attentamente la figura 2 presentata sopra, poiché rappresenta il sistema di coordinate in uso e mostra le direzioni di tutti i vettori.
+Avvalendoti del modello di Drude descritto sopra, risolvi i seguenti problemi. Esamina attentamente la figura 2 presentata sopra, poiché rappresenta il sistema di coordinate in uso e mostra le direzioni di tutti i vettori.
 
-5. [1 punto] Trova le dipendenze dal tempo $t$ delle proiezioni $u_x(t)$ e $u_y(t)$ della velocità dell’elettrone tra due collisioni consecutive. Esprimi la tua risposta in termini di $e$, $E$, $B$, $m$ e $t$.
+5. [1 punto] Determina le dipendenze dal tempo $t$ delle proiezioni $u_x(t)$ e $u_y(t)$ della velocità dell'elettrone tra due collisioni consecutive. Esprimi la risposta in termini di $e$, $E$, $B$, $m$ e $t$.
 
-6. [2 punti] La densità di corrente nel campione è determinata dalla componente della velocità media parallela all’intensità del campo elettrico esterno $\mathbf{E}$. Supponendo che l’induzione del campo magnetico $B$ sia abbastanza piccola, trova le costanti $\mu$ e $\nu$ nella formula (5). Esprimi la tua risposta in termini di $e$, $m$ e $\tau$.
+6. [2 punti] La densità di corrente nel campione è determinata dalla componente della velocità media parallela all'intensità del campo elettrico esterno $\mathbf{E}$. Supponendo che l'induzione del campo magnetico $B$ sia sufficientemente piccola, determina le costanti $\mu$ e $\nu$ nella formula (5). Esprimi la risposta in termini di $e$, $m$ e $\tau$.
 
-## Effetto Hall
+## L'effetto Hall
 
-Nel 1879, Edwin Hall scoprì il fenomeno della comparsa di una differenza di potenziale trasversale, successivamente chiamata tensione Hall, posizionando un conduttore portatore di corrente in un campo magnetico trasversale costante.
+Nel 1879, Edwin Hall scoprì il fenomeno della comparsa della differenza di potenziale trasversale, in seguito chiamata tensione di Hall, collocando il conduttore percorso da corrente in un campo magnetico trasversale costante.
 
-Nella considerazione più semplice, l’effetto Hall viene descritto come segue. Supponiamo che una corrente elettrica scorra attraverso un barre metallica a causa dell’applicazione di un campo elettrico esterno di intensità $E$ e che la barra sia posta in un debole campo magnetico trasversale con induzione $B$. Il campo magnetico devia gli elettroni dal loro movimento rettilineo verso una delle facce della barra. Pertanto, la forza di Lorentz, a differenza dell’effetto di magnetoresistenza, causa l’accumulo di carica negativa vicino a una delle facce della barra e di carica positiva vicino all’altra faccia. L’accumulo di carica persiste fino a quando il campo elettrico trasversale $E_H$, generato dalle stesse cariche accumulate (diretto lungo l’asse $Oy$ come mostrato nella figura sopra), non compensi completamente lo spostamento trasversale degli elettroni nel corso dell’intervallo di tempo $\tau$.
+Nella considerazione più semplice, l'effetto Hall viene descritto come segue. Si supponga che una corrente elettrica scorra attraverso una barra metallica a causa del campo elettrico esterno applicato di intensità $E$, e che la barra sia posta in un debole campo magnetico trasversale di induzione $B$. Il campo magnetico devia gli elettroni dal loro moto rettilineo verso una delle facce della barra. Pertanto, la forza di Lorentz, in
 
-Utilizzando il modello di Drude descritto sopra, risolvi i seguenti problemi. Esamina attentamente la figura 2 presentata sopra, poiché rappresenta il sistema di coordinate in uso e mostra le direzioni di tutti i vettori.
+A differenza dell'effetto magnetoresistivo, provoca l'accumulo della carica negativa vicino a una delle facce della barra e della carica positiva vicino alla faccia opposta. L'accumulo di carica persiste finché il campo elettrico trasversale $E_H$, generato dalle stesse cariche accumulate (diretto lungo l'asse $Oy$ come mostrato nella figura sopra), non compensa completamente lo spostamento trasversale degli elettroni nell'intervallo di tempo $\tau$.
 
-7. [0,5 punti] Osserva attentamente la seconda figura sopra. Vicino a quale faccia, quella superiore o quella inferiore, si accumula la carica negativa?
+Avvalendoti del modello di Drude descritto sopra, risolvi i seguenti problemi. Esamina attentamente la figura 2 presentata sopra, poiché rappresenta il sistema di coordinate in uso e mostra le direzioni di tutti i vettori.
 
-8. [1,5 punti] Trova le dipendenze dal tempo $t$ delle proiezioni $u_x(t)$ e $u_y(t)$ della velocità dell’elettrone tra due collisioni consecutive. Esprimi la tua risposta in termini di $e$, $E$, $E_H$, $B$, $m$ e $t$.
+7. [0,5 punti] Osserva attentamente la seconda figura qui sopra. Vicino a quale delle due facce, quella superiore o quella inferiore, è accumulata la carica negativa?
 
-9. [1 punto] Trova l’intensità del campo elettrico Hall $E_H$. Esprimi la tua risposta in termini di $e$, $E$, $B$, $m$ e $\tau$, e poi in termini di $e$, $j$, $B$ e $n$.
+8. [1,5 punti] Determina le dipendenze dal tempo $t$ delle proiezioni $u_x(t)$ e $u_y(t)$ della velocità dell'elettrone tra due urti consecutivi. Esprimi la risposta in termini di $e$, $E$, $E_H$, $B$, $m$ e $t$.
 
-Nella risoluzione di questi problemi puoi utilizzare le seguenti formule approssimative valide per valori piccoli di $x$:
+9. [1 punto] Determina l'intensità del campo elettrico di Hall $E_H$. Esprimi la risposta in termini di $e$, $E$, $B$, $m$ e $\tau$, e poi in termini di $e$, $j$, $B$ e $n$.
 
-$$
-\sin x \approx x - \frac{x^3}{6}
-$$
+Nel risolvere questi problemi, puoi utilizzare le seguenti formule approssimate valide per valori piccoli di $x$:
 
-$$
-\cos x \approx 1 - \frac{x^2}{2} + \frac{x^4}{24}
-$$
+$$ \sin x \approx x - \frac{x^3}{6} $$
+
+$$ \cos x \approx 1 - \frac{x^2}{2} + \frac{x^4}{24} $$
+
+**Topic:** [[Electromagnetism]], [[Magnetism]], [[Kinetic Theory]]
+**Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]], [[Differential Equations (metodo)|Differential Equations]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 
 
 
@@ -352,58 +340,48 @@ $$
 
 <div class="qlang-split" data-lang="it"></div>
 
-Termodinamica di un semplice gas ideale quantistico
+Termodinamica di un semplice gas quantistico ideale
 
-Nella fisica classica, l’energia del sistema varia in modo continuo. Nel mondo dei microrganismi, la maggior parte dei parametri fisici è quantizzata, cioè può assumere soltanto un insieme discreto di valori. La quantizzazione dell’energia può produrre effetti macroscopici realmente osservabili. In questa domanda, si considererà il modello più semplice di un gas ideale quantistico.
+Nella fisica classica, l'energia del sistema varia in modo continuo. Nella fisica del microcosmo, la maggior parte dei parametri fisici è quantizzata, cioè può assumere un insieme discreto di valori. La quantizzazione dell'energia può dare luogo a effetti macroscopici effettivamente osservabili. In questo problema, si deve considerare il modello più semplice di gas ideale quantistico.
 
-**Modello**
+Modello
 
-Supponiamo che un gas sia composto da $N$ atomi identici di massa $m$, disposti all’interno di un contenitore cilindrico lungo $L$ e con sezione trasversale $S$. Gli atomi possono muoversi soltanto lungo l’asse del contenitore. L’energia cinetica degli atomi è quantizzata, cioè può assumere soltanto un insieme discreto di valori determinati dalla seguente formula:
+Si consideri un gas costituito da $N$ atomi identici di massa $m$, collocati all'interno di un lungo recipiente cilindrico di lunghezza $L$ e sezione trasversale $S$. Gli atomi possono muoversi solo lungo l'asse del recipiente. L'energia cinetica degli atomi è quantizzata, cioè può assumere un insieme discreto di valori determinati da
 
 $$
-E_n = n\varepsilon,
-\tag{1}
+E_n = n\varepsilon, \tag{1}
 $$
 
-dove $n=1,2,3...$ e $\varepsilon$ è una costante nota. Si assume che l’energia cinetica di un atomo sia calcolata utilizzando la formula della fisica classica.
+dove $n=1,2,3...$ e $\varepsilon$ sono un valore costante noto. Si assuma che l'energia cinetica di un atomo sia espressa dalla formula della fisica classica.
 
-Il contenitore viene messo in contatto con un termostato in modo che la temperatura del gas all’interno sia $T$. A causa del contatto con il termostato, il valore dell’energia cinetica di un singolo atomo cambia. Si assume che la densità numerica degli atomi sia così bassa da rendere le collisioni tra di essi rare e trascurabili.
+Il recipiente viene messo a contatto con il termostato in modo che la temperatura del gas all'interno del recipiente sia $T$. Il valore dell'energia cinetica di un singolo atomo viene modificato a causa del contatto con il
 
 ![[IZhO-2011-Theory_eng_f_p5_f2.png]]
 
-In equilibrio termodinamico, il numero di atomi che occupano il livello energetico $E_n$ è determinato dalla funzione di distribuzione di Boltzmann:
+termostato. Si assuma che la densità numerica atomica sia così bassa che le collisioni tra atomi siano rare e possano essere trascurate.
 
-$$
-N_n = C \exp\left(-n \frac{\varepsilon}{k_B T}\right),
-\tag{2}
-$$
+All'equilibrio termodinamico, il numero di atomi che occupano il livello con energia $E_n$ è determinato dalla funzione di distribuzione di Boltzmann della forma $$ N_n = C \exp\left(-n \frac{\varepsilon}{k_B T}\right), \tag{2} $$, dove $k_B$ denota la costante di Boltzmann e $C$ è un fattore di normalizzazione che devi determinare da solo.
 
-dove $k_B$ rappresenta la costante di Boltzmann e $C$ è un fattore di normalizzazione che deve essere determinato dall’utente.
+**Sottoproblemi:**
 
-**Sottodomande:**
+1 [1 punto] Determina il numero di atomi $N_n$ che occupano il livello energetico $E_n$. Esprimi la risposta in termini di $N$, $\varepsilon$, $T$ e $k_B$.
 
-1. [1 punto] Calcolare il numero di atomi $N_n$ che occupano il livello energetico $E_n$. Esprimere la risposta in termini di $N$, $\varepsilon$, $T$ e $k_B$.
+2 [3 punti] Trova l'espressione per l'energia interna $U$ del gas. Esprimi la risposta in termini di $N$, $\varepsilon$, $T$ e $k_B$. Ottieni formule approssimate per l'energia interna del gas in due casi limite: $k_B T \gg \varepsilon$ (limite di alta temperatura o limite classico) e $k_B T \ll \varepsilon$ (limite di bassa temperatura).
 
-2. [3 punti] Determinare l’espressione dell’energia interna $U$ del gas. Esprimere la risposta in termini di $N$, $\varepsilon$, $T$ e $k_B$. Ottenere formule approssimative per l’energia interna del gas nei due limiti: $k_B T \gg \varepsilon$ (limite ad alta temperatura o limite classico) e $k_B T \ll \varepsilon$ (limite a bassa temperatura).
+3 [3 punti] Calcola la capacità termica molare a volume costante del gas. Esprimi la risposta in termini di $N$, $\varepsilon$, $T$ e $k_B$. Ottieni formule approssimate per la capacità termica molare a volume costante sia nel limite classico sia nel limite delle basse temperature. Disegna un grafico schematico della dipendenza della capacità termica molare dalla temperatura del gas.
 
-3. [3 punti] Calcolare la capacità termica molare del gas a volume costante. Esprimere la risposta in termini di $N$, $\varepsilon$, $T$ e $k_B$. Ottenere formule approssimative per la capacità termica molare sia nel limite classico che nel limite a bassa temperatura. Disegnare un grafico schematico della dipendenza della capacità termica molare in funzione della temperatura del gas.
+4 [3 punti] Determina la pressione $P$ esercitata dal gas sulle pareti del recipiente. Esprimi la risposta in termini di $N$, $\varepsilon$, $T$ e $k_B$. Ottieni formule approssimate per la pressione sia nel limite classico sia nel limite di basse temperature. Disegna un grafico schematico della dipendenza della pressione dalla temperatura del gas.
 
-4. [3 punti] Calcolare la pressione $P$ esercitata dal gas sulle pareti del contenitore. Esprimere la risposta in termini di $N$, $\varepsilon$, $T$ e $k_B$. Ottenere formule approssimative per la pressione sia nel limite classico che nel limite a bassa temperatura. Disegnare un grafico schematico della dipendenza della pressione in funzione della temperatura del gas.
+*Nel risolvere questi problemi, puoi utilizzare le seguenti formule:*
 
-*Per risolvere queste domande si possono utilizzare le seguenti formule:*
+$$ \sum_{n=1}^{\infty} x^n = \frac{x}{1 - x}, $$
 
-$$
-\sum_{n=1}^{\infty} x^n = \frac{x}{1 - x},
-$$
+$$ \sum_{n=1}^{\infty} n x^n = \frac{x}{(1 - x)^2}, $$
 
-$$
-\sum_{n=1}^{\infty} n x^n = \frac{x}{(1 - x)^2},
-$$
+$$ \exp(x) \approx 1 + x, \quad x \ll 1, $$
 
-$$
-\exp(x) \approx 1 + x, \quad x \ll 1,
-$$
+$$ \frac{1}{1 - x} \approx 1 + x, \quad |x| \ll 1. $$
 
-$$
-\frac{1}{1 - x} \approx 1 + x, \quad |x| \ll 1.
-$$
+**Topic:** [[Thermodynamics]], [[Modern-Quantum Physics]], [[Kinetic Theory]]
+**Metodi:** [[Statistical Averaging (metodo)|Statistical Averaging]], [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]

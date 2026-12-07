@@ -10,6 +10,11 @@ pdf: gare di altri paesi/Spagna/Samanca-locali/2012 soluciones_11_12.pdf
 cluster: Meccanica
 n_problemi: '4'
 tags:
+  - topic/electrostatics
+  - topic/fluid-mechanics
+  - topic/newtonian-mechanics
+  - topic/conservation-of-energy
+  - topic/gravitation
   - kg/prova
   - anno/2012
   - paese/Spagna

@@ -84,80 +84,80 @@ Si può dimostrare che la differenza di cammino ottico tra i raggi vale $\delta 
 **Topic:** [[Wave Optics]], [[Kinetic Theory]], [[Fluid Mechanics]]
 **Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Error Propagation (competenza)|Error Propagation]], [[Graph Linearization (competenza)|Graph Linearization]]
-**Objects:** [[Membrane (object)|Membrane]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Membrane (object)|Membrane]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1YkVoFinzGgV2UGdbv9g2kohFXBjJ4nOR/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1t4O-mjQ7oGPRFv8dVpwLsZl9IIZTiJBm/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Porous membrane**
+Porous membrane
 
-**General remarks.** Provide detailed sketches of all the setups you use. Estimate errors only in part A. Depending on your method, you might be able to complete the tasks without using all the given equipment.
+**General notes.** Provide detailed sketches of all the assemblies you use. Estimate the errors only in Part A. Depending on the method you have used, you may be able to complete the required tasks without using all of the equipment provided.
 
-You are going to study a membrane of anodic aluminum oxide. The membrane is transparent; it has thickness $h$ and cylindrical channels of diameter $d$ as shown in figure. Your goal is to determine parameters $h$, $d$ and porosity $p$ (the volume fraction of channels in the membrane). Assume the membrane to be optically homogeneous and please do not touch the surface of the membrane!
+You will study an anodic aluminum oxide membrane. The membrane is transparent; it has a thickness of $h$ and cylindrical pores with a diameter of $d$, as shown in the figure. Your goal is to determine the parameters $h$, $d$, and the porosity $p$ (the volume fraction of the pores in the membrane). Assume that the membrane is optically homogeneous, and please do not touch the membrane surface!
 
-<!--fig:start-->
-![[_attachments/eupho18-exp-ITA/eupho18-exp-ITA_p1_f1.png]]
-*Porous membrane with cylindrical channels, thickness h and diameter d*
-<!--fig:end-->
+**A. Dissemination (5 points)**
 
-**A. Diffusion (5 pts)**
+**Instrumentation.** A hermetically sealed vessel with a window made of the membrane and 2 connecting tubes with clamps (the diameter of the window is $d_w = 13\ \text{mm}$), equipped with a carbon dioxide concentration sensor (CO$_2$, molar mass $44\ \text{g/mol}$) with an upper operating limit of 0.5%; an energy accumulator; 2 fans with a battery pack (insert the last battery to make them work); plasticine. Do not disassemble the electrical connections of the setup.
 
-**Equipment.** Airproof vessel with a membrane window and 2 connecting tubes with clamps (window diameter is $d_w = 13\ \text{mm}$), equipped with carbon dioxide (CO$_2$, molar mass $44\ \text{g/mol}$) concentration sensor with upper working limit of 0.5 %; powerbank; 2 fans with battery block (insert the last battery to operate); glue pads. Do not disassemble electrical connections of the setup.
+If $c$ represents the concentration (number of molecules per unit volume) of CO$_2$ at one end of a membrane channel and $c_0$ at the other end, the flux density of CO$_2$ in the channel is given by $j = D(c - c_0)/h$, where $D$ is the diffusion coefficient. Since the channels are narrower than the mean free path, the diffusion rate is determined by the diameter of the channels: $D \approx v d/3$, where $v$ is the root-mean-square speed of the CO$_2$ molecules. The room temperature is $T = (295 \pm 5)\ \text{K}$.
 
-If $c$ denotes the concentration (number of molecules per volume) of CO$_2$ at one end of a channel and $c_0$ at the other end, the density of CO$_2$ flux in the channel is given by $j = D(c - c_0)/h$; $D$ is the diffusion coefficient. Since channels are narrower than mean free path length, the diffusion rate is determined by the diameter of channels: $D \approx v d/3$; $v$ is the root-mean-square speed of CO$_2$ molecules. The room temperature $T = (295 \pm 5)\ \text{K}$.
+**Task.** Identify a functional dependence of how $c - c_0$ changes over time, study it experimentally, determine its parameters, and estimate the errors.
 
-**Task.** Suggest a functional dependence of how $c - c_0$ changes in time, study it experimentally, determine the parameters of the dependence and estimate the errors.
+**Instructions for the CO$_2$ sensor.** The sensor in fact measures the ratio between the number of CO$_2$ molecules and the total number of air molecules. Turn on the sensor by connecting it to the energy accumulator via a USB port. Startup takes a few minutes. If you turn off the sensor, all data will be lost.
 
-**Instruction to the CO$_2$ sensor.** The sensor effectively measures the ratio of the number of CO$_2$ molecules to the total number of air molecules. Turn the sensor on by connecting it to the powerbank with a USB. Starting up takes a few minutes. If you turn the sensor off, all data will be lost.
+Pressing the SELECT button for one second switches the sensor between recording mode (r) and navigation mode among the recorded data (d). In recording mode, a record is added every 20 s. The memory holds only the last 200 records. Switching to navigation mode stops the addition of new records, but the timer continues to run. In this mode, the UP and DOWN buttons are used to navigate among the records. When you return to recording mode, recording of new data resumes.
 
-Pressing button *select* for a second switches the sensor between recording (r) and record-browsing (d) modes. In recording mode, a record is added every 20 s. Memory holds only the last 200 records. Switching to record-browsing mode stops adding new records but timer keeps going. In this mode, buttons *up* and *down* navigate through records. Switching back to recording mode resumes recording of new data.
+The RST reset button deletes all records and resets the timer. The LEFT and RIGHT buttons are not used.
 
-Reset button *rst* deletes all the records and resets the timer. Buttons *left* and *right* are not used.
+**B. Interference (6 points)**
 
-**B. Interference (6 pts)**
+**Instrumentation.** Optical bench; membrane (identical to that in part A) on a support; laser, $\lambda = 660\ \text{nm}$; 2 polarizers (the axis of the polarizer is marked by a line and forms an angle of $45^{\circ}$ with the edge of the frame); photodiode (the short-circuit current is proportional to the light intensity); multimeter; wires; clips; 2 rulers; plasticine; white paper.
 
-**Equipment.** Optical bench; membrane (identical to the one in part A) on a support; laser, $\lambda = 660\ \text{nm}$; 2 polarizers (axis of polarizer is marked with a line and forms $45^\circ$ with the edge of the frame); photodiode (short-circuit current is proportional to the light intensity); multimeter; wires; clips; 2 rulers; glue pads; white paper.
+The intensity of the reflected light depends on the angle of incidence $\alpha$ due to the interference of the rays reflected from the upper and lower surfaces of the membrane.
 
-The reflection intensity depends on the angle of incidence $\alpha$ due to interference of rays reflected from top and bottom surfaces of the membrane.
+**Task.** Determine the thickness $h$ of the membrane. Assume that the refractive index of the membrane is $n_o = 1.50$. To avoid the birefringence described in Part C, the incident light must be polarized perpendicular to the plane of incidence (the plane of the figure). If the interference contrast is too weak, try the other surface of the membrane.
 
-<!--fig:start-->
-![[_attachments/eupho18-exp-ITA/eupho18-exp-ITA_p1_f2.png]]
-*Reflection of the beam on the membrane, angle of incidence alpha*
-<!--fig:end-->
+**C. Birefringence (7 points)**
 
-**Task.** Determine the thickness $h$ of the membrane. Assume the refractive index of the membrane to be $n_o = 1.50$. To avoid birefringence described in part C incident light should have polarization perpendicular to the plane of incidence (plane of the figure). If the contrast of interference is too weak, try the other surface of the membrane.
+**Instrumentation.** The same as in Part B.
 
-**C. Birefringence (7 pts)**
-
-**Equipment:** the same as in part B.
-
-The refractive index of the membrane depends on polarization and propagation direction of light. The membrane can be described with two refractive indices: $n_o$ and $n_e$; $|n_e - n_o| \ll n_o$. When laser beam enters membrane, it splits into two beams with different polarizations and velocities. Beam 1 is polarized normally to the plane of incidence; its refractive index $n_1 = n_o$ and doesn't depend on $\beta_1$. Beam 2 is polarized parallel to the plane of incidence; its refractive index $n_2$ depends on $\beta_2$:
+The refractive index of the membrane depends on the polarization and the direction of propagation of light. The membrane can be described by two refractive indices: $n_o$ and $n_e$, with $|n_e - n_o| \ll n_o$. When the laser beam enters the membrane, it splits into two beams with different polarizations and speeds. Beam 1 is polarized in the direction normal to the plane of incidence; its refractive index is $n_1 = n_o$ and does not depend on $\beta_1$. Beam 2 is polarized parallel to the plane of incidence; its refractive index $n_2$ depends on $\beta_2$:
 
 $$\frac{1}{n_2^2} = \frac{\cos^2\beta_2}{n_o^2} + \frac{\sin^2\beta_2}{n_e^2}.$$
 
+It can be shown that the optical path difference between the rays is $\delta = h(n_1\cos\beta_1 - n_2\cos\beta_2)$.
+
+**Task.** Determine the difference $\Delta n = |n_e - n_o|$ of the membrane. Find the porosity $p$ using the provided graph of $\Delta n(p)$ (reproduced at the end, from the official EuPhO 2018 text).
+
+**D. Conclusions (2 points)**
+
+**Task.** Using the results from the previous parts and, if necessary, taking additional measurements, estimate the diameter $d$.
+
 <!--fig:start-->
+**p.1** — Porous membrane with cylindrical channels, thickness h and diameter d
+![[_attachments/eupho18-exp-ITA/eupho18-exp-ITA_p1_f1.png]]
+<!--fig:end-->
+
+<!--fig:start-->
+**p.1** — Reflection of the ray on the membrane, alpha angles
+![[_attachments/eupho18-exp-ITA/eupho18-exp-ITA_p1_f2.png]]
+<!--fig:end-->
+
+<!--fig:start-->
+**p.1** — Birefringence: rays 1 and 2, refractive indices n1, n2, angles beta
 ![[_attachments/eupho18-exp-ITA/eupho18-exp-ITA_p1_f3.png]]
-*Birefringence: beams 1 and 2, indices n1 and n2, angles beta*
 <!--fig:end-->
-
-One can show that the optical path difference between the beams $\delta = h(n_1\cos\beta_1 - n_2\cos\beta_2)$.
-
-**Task.** Determine the difference $\Delta n = |n_e - n_o|$ of the membrane. Find the porosity $p$ using the given plot of $\Delta n(p)$.
 
 <!--fig:start-->
+**p.2 (official EN text)** — Graph of Δn as a function of porosity p
 ![[_attachments/eupho18-exp-ITA/eupho18-experiment_p2_f1.png]]
-*Plot of $\Delta n$ as a function of the porosity $p$ (official EuPhO 2018 text, p.2)*
 <!--fig:end-->
-
-**D. Coda (2 pts)**
-
-**Task.** Using results from previous parts and making additional measurements if necessary, estimate the diameter $d$.
 
 **Topic:** [[Wave Optics]], [[Kinetic Theory]], [[Fluid Mechanics]]
 **Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Error Propagation (competenza)|Error Propagation]], [[Graph Linearization (competenza)|Graph Linearization]]
-**Objects:** [[Membrane (object)|Membrane]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Membrane (object)|Membrane]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1YkVoFinzGgV2UGdbv9g2kohFXBjJ4nOR/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1t4O-mjQ7oGPRFv8dVpwLsZl9IIZTiJBm/view)

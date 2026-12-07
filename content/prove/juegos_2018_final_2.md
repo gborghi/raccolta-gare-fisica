@@ -10,6 +10,16 @@ pdf: gare di altri paesi/Argentina/juegos/juegos_2018_final_2.pdf
 cluster: Meccanica
 n_problemi: '4'
 tags:
+  - topic/newtonian-mechanics
+  - topic/conservation-of-energy
+  - topic/conservation-of-momentum
+  - topic/thermodynamics
+  - topic/fluid-mechanics
+  - topic/kinetic-theory
+  - topic/geometric-optics
+  - topic/circuits
+  - topic/electrostatics
+  - topic/magnetism
   - kg/prova
   - anno/2018
   - paese/Argentina

@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2009 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/inclined-plane"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2009 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,object/inclined-plane,topic/newtonian-mechanics,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -82,59 +82,53 @@ Para o segundo experimento repita os procedimentos experimentais do Experimento 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Tritto statico sul piano inclinato**
+**Attrito statico sul piano inclinato**
 
-**Materiale sperimentale disponibile:**
+**Materiale Sperimentale Reso Disponibile:**
 
-Con la seguente lista e la foto, controlla il materiale che hai ricevuto:
-- Fino di prugna (barbento e ruola);
-- sistema di piano inclinato con una scheda MDF rivestita e un'altra con una faccia rugosa;
-- Fitta a pieghe e spazzatura di carta, a disposizione in laboratorio;
-- Due ruole;
-- penna graffiti;
-- Trasferitore.
+Verifica, confrontandola con l'elenco e la foto seguenti, il materiale che hai ricevuto: - Filo a piombo (spago e rondella); - Sistema a piano inclinato con una placca in MDF rivestita e un'altra con la superficie ruvida; - Nastro adesivo di carta e fazzoletto di carta, disponibili in laboratorio; - 2 rondelle; - Matita grafite; - Trasportatore angolare.
 
-**Procedimenti sperimentali**
+**Procedure sperimentali**
 
-Sul tavolo si trovano due tavole di MDF (Medium-Density Fiberboard), un materiale derivato dal legno. In portoghese, la denominazione corretta è placca di fibra di legno di media densità. Queste due placche, unite da una cinta crepe, possono formare due piani inclinati con diverse rugosità. Quindi misurerete il coefficiente di attrito delle ruole con questi due piani.
+Sul tavolo si trovano due lastre di MDF (Medium-Density Fiberboard), un materiale derivato dal legno. In portoghese, la denominazione corretta è lastra di fibra di legno a media densità. Queste due lastre, unite con nastro adesivo di carta, possono formare due piani inclinati con diverse rugosità. Successivamente, si misurerà il coefficiente di attrito di rondelle con questi due piani.
 
 **Esperimento I**
 
-1. Per il primo esperimento, utilizzare il volto rivestito (bianco) rivolto verso l'alto.
+1. Per il primo esperimento, utilizzare la faccia rivestita (bianca) rivolta verso l'alto.
 
-2. Attacca il filo di prumo con una cinta crepa a uno dei lati del viso.
+2. Fissa il filo a piombo con del nastro adesivo di carta su uno dei lati della faccia.
 
-3. Metti una matita sulla targa, vicino al filo di prumo, e metti la matita graffitica disponibile tra le targhe. Serverà come supporto e sarà utilizzato per variare l'angolo di inclinamento del piano.
+3. Posizionare una rondella sulla piastra, vicino al filo a piombo, e inserire la matita grafite fornita tra le piastre. Essa servirà da appoggio e sarà utilizzata per variare l'angolo di inclinazione del piano.
 
-*Obs.: * Il filo di prumo deve essere un po' distante dal tavolo per dare affidabilità alle misurazioni.
+*Nota:* Il filo a piombo deve trovarsi a una certa distanza dal tavolo, per garantire l'affidabilità delle misurazioni.
 
-4. Spostare la matita, variando lentamente l'inclinazione del piano fino a quando la ruola scivola sulla targa (si consiglia di girare la matita e spingere in avanti). In quel momento, fissa la posizione della matita.
+4. Muova la matita, variando lentamente l'inclinazione del piano finché la rondella non scivola sulla piastra (si raccomanda di farlo ruotando la matita e spingendola in avanti). In quel momento, fissi la posizione della matita.
 
-5. Ottieni l'angolo del piano inclinato. Poiché è difficile misurare con precisione questo angolo direttamente, usa il filo di prumo e il trasmettitore per ottenere l'angolo complementare e poi determinarlo. Subito dopo, inserire il valore nel Registro dei dati sperimentali I.
+5. Ottenga l'angolo del piano inclinato. Poiché è difficile misurare con precisione tale angolo direttamente, utilizzi il filo a piombo e il goniometro per ottenere l'angolo complementare e poi determinare l'angolo richiesto. Subito dopo, annoti il valore nel Registro dei Dati Sperimentali I.
 
-**Registri di dati sperimentali I**
+**Registri dei Dati Sperimentali I**
 
-# Dimensione: 01°C Dimensione: 02°C Dimensione: 03°C
+| | Misurazione 01 (gradi) | Misurazione 02 (gradi) | Misurazione 03 (gradi) |
 |---|---|---|---|
-# 01 è un casino #
-# 2 ruine # 2 ruine # 2 ruine # 2 ruine # 2 ruine # 2 ruine # 2 ruine # 2 ruine # 2 ruine # 2 ruine # 2 ruine # 2 ruine # 2 ruine # 2 ruine # 2 ruine # 2 ruine # 2 ruine # 2 ruine # 2 ruine # 2 ruine # 2 ruine # 2 ruine # 2 ruine # 2 ruine # 2 ruine # 2 ruine # 2 ruine # 2 ruine # 2 ruine # 2 ruine # ruine # 2 ruine # ruine # 2 ruine # ruine # # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ru ru ru ruine # ru ru ru ru ruine # ruine # ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru
+| 01 rondella | | | |
+| 02 rondelle | | | |
 
-6. Ripeti i passi 4 e 5 fino a completare la linea della tabella sopra per 01 arruola.
+6. Ripeta i passaggi 4 e 5 finché non avrà completato la riga della tabella sopra per 01 rondella.
 
-7. Colla le due ruole con la cinta crepe. Metti il set di rubelle vicino al filo di prumo e ripeta i passi 4, 5 e 6, completando la riga della tabella sopra (Registri dei dati sperimentali I) per 02 rubelle.
+7. Fissa le due rondelle con nastro adesivo di carta. Posiziona il gruppo di rondelle vicino al filo a piombo e ripeti i passaggi 4, 5 e 6, completando la riga della tabella sopra (Registrazioni dei Dati Sperimentali I) per 02 rondelle.
 
-Il gruppo di ricerca ha sviluppato un approccio di ricerca per la ricerca e la ricerca.
+**Esperimento II**
 
-Per il secondo esperimento, ripeta le procedure sperimentali dell'esperimento I, sostituendo il volto rivestito con il volto rugoso, completando i valori del Registro dei dati sperimentali II. Ricordati di attaccare il filo di preno a quella faccia rugosa, anche.
+Per il secondo esperimento, ripetere le procedure sperimentali dell'Esperimento I, sostituendo la faccia rivestita con la faccia ruvida e compilando i valori nel Registro dei Dati Sperimentali II. Ricordarsi di fissare il filo a piombo anche a questa faccia ruvida.
 
-**Registri di dati sperimentali II**
+**Registri di Dati Sperimentali II**
 
-# Dimensione: 01°C Dimensione: 02°C Dimensione: 03°C
+| | Misurazione 01 (gradi) | Misurazione 02 (gradi) | Misurazione 03 (gradi) |
 |---|---|---|---|
-# 01 è un casino #
-# 2 ruine # 2 ruine # 2 ruine # 2 ruine # 2 ruine # 2 ruine # 2 ruine # 2 ruine # 2 ruine # 2 ruine # 2 ruine # 2 ruine # 2 ruine # 2 ruine # 2 ruine # 2 ruine # 2 ruine # 2 ruine # 2 ruine # 2 ruine # 2 ruine # 2 ruine # 2 ruine # 2 ruine # 2 ruine # 2 ruine # 2 ruine # 2 ruine # 2 ruine # 2 ruine # ruine # 2 ruine # ruine # 2 ruine # ruine # # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ruine # ru ru ru ruine # ru ru ru ru ruine # ruine # ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru ru
+| 01 rondella | | | |
+| 02 rondelle | | | |
 
-*(Le questioni di analisi  calcolo del coefficiente di attrito statico $\mu_s = \tan\theta$, confronto tra superfici e discussione dell'indipendenza della massa  sono riportate nelle pagine 25 del libretto di risoluzione, inaccessibili per protezione del codice PDF.) *
+*(Le questioni di analisi — il calcolo del coefficiente di attrito statico $\mu_s = \tan\theta$, il confronto tra superfici e la discussione sull'indipendenza dalla massa — figurano alle pagine 2–5 del quaderno delle soluzioni, inaccessibili a causa della protezione con password del PDF.)*
 
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -144,56 +138,56 @@ Per il secondo esperimento, ripeta le procedure sperimentali dell'esperimento I,
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Static friction on the inclined plane**
+Static friction on the inclined plane
 
-**Experimental Material Provided:**
+**Material Experimental Made Available:**
 
-Check against the following list and photo the material you received:
-- Plumb line (string and washer);
-- Inclined plane system with a coated MDF board and another with a rough face;
-- Masking tape and paper tissue, available in the laboratory;
-- 2 washers;
-- Graphite pencil;
-- Protractor.
+Check the materials you received against the list and the photo below: - Plumb line (string and washer); - Inclined-plane system with one MDF board with a covering and another with a rough surface; - Masking tape and paper tissues, available in the lab; - 2 washers; - Graphite pencil; - Protractor.
 
 **Experimental Procedures**
 
-On the table you find two MDF (Medium-Density Fiberboard) boards, a material derived from wood. In Portuguese, the correct designation is medium-density wood fiber board. These two boards, joined by masking tape, can form two inclined planes with different roughness. You will then measure the coefficient of friction of washers with these two planes.
+On the table, you will find two MDF (Medium-Density Fiberboard) boards, a wood-derived material. In Portuguese, the correct term is "placa de fibra de madeira de média densidade". These two boards, joined by masking tape, can form two inclined planes with different surface roughnesses. You will then measure the coefficient of friction of washers on these two planes.
 
 **Experiment I**
 
-1. For the first experiment, use the coated (white) face facing up.
+1. For the first experiment, use the coated (white) side facing upward.
 
-2. Fix the plumb line with masking tape on one of the sides of the face.
+2. Secure the plumb line to one of the sides of the face using masking tape.
 
-3. Place a washer on the board, near the plumb line, and put the graphite pencil provided between the boards. It will serve as a support and will be used to vary the angle of inclination of the plane.
+3. Place a washer on the plate near the plumb line, and insert the graphite pencil provided between the plates. It will serve as a support and will be used to vary the angle of inclination of the plane.
 
-   *Note:* The plumb line should be slightly away from the table, in order to give reliability to the measurements.
+*Note:* The plumb line should be held slightly away from the table to ensure reliable measurements.
 
-4. Move the pencil, slowly varying the inclination of the plane until the washer slides on the board (it is recommended that you do this by rotating the pencil and pushing it forward). At that moment, fix the position of the pencil.
+4. Move the pencil, slowly varying the inclination of the plane until the washer slides over the plate (it is recommended that you do this by rotating the pencil and pushing it forward). At that point, fix the position of the pencil.
 
-5. Obtain the angle of the inclined plane. Since it is difficult to measure this angle accurately directly, use the plumb line and the protractor to obtain the complementary angle and then determine it. Shortly afterwards, record the value in Experimental Data Record I.
+5. Obtain the angle of the inclined plane. Since it is difficult to measure this angle directly with precision, use the plumb line and the protractor to obtain the complementary angle and then determine the angle. Immediately afterward, record the value in Experimental Data Record I.
 
-**Experimental Data Record I**
+**Experimental Data Records I**
 
 | | Measurement 01 (degrees) | Measurement 02 (degrees) | Measurement 03 (degrees) |
 |---|---|---|---|
 | 01 washer | | | |
 | 02 washers | | | |
 
-6. Repeat steps 4 and 5 until completing the row of the table above for 01 washer.
+6. Repeat steps 4 and 5 until the row in the table above for 01 washer is completed.
 
-7. Glue the two washers with masking tape. Place the set of washers near the plumb line and repeat the steps of 4, 5 and 6, completing the row of the table above (Experimental Data Record I) for 02 washers.
+7. Tape the two washers together with masking tape. Place the washer assembly near the plumb line and repeat steps 4, 5, and 6, completing the row in the table above (Experimental Data Records I) for 02 washers.
 
 **Experiment II**
 
-For the second experiment, repeat the experimental procedures of Experiment I, replacing the coated face with the rough face, completing the values in Experimental Data Record II. Remember to attach the plumb line to this rough face as well.
+For the second experiment, repeat the experimental procedures from Experiment I, replacing the coated face with the rough face and completing the values in Experimental Data Record II. Also remember to attach the plumb line to this rough face.
 
-**Experimental Data Record II**
+**Experimental Data Records II**
 
 | | Measurement 01 (degrees) | Measurement 02 (degrees) | Measurement 03 (degrees) |
 |---|---|---|---|
 | 01 washer | | | |
 | 02 washers | | | |
 
-*(The analysis questions — calculation of the static friction coefficient $\mu_s = \tan\theta$, comparison between surfaces and discussion of the independence of mass — are on pages 2–5 of the solutions notebook, inaccessible due to the PDF's password protection.)*
+*(The analysis questions—calculation of the static friction coefficient $\mu_s = \tan\theta$, comparison between surfaces, and discussion of mass independence—are found on pages 2–5 of the solution booklet, which is inaccessible due to PDF password protection.)*
+
+**Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
+**Objects:** [[Inclined Plane (object)|Inclined Plane]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1SGvSMGQ2Y9LDYzKSMCvju1w1iyyRTabg/view)

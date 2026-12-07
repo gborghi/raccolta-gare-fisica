@@ -10,6 +10,9 @@ pdf: gare di altri paesi/India/biologia/Theory_Paper-INBO2011.pdf
 cluster: Onde e Oscillazioni
 n_problemi: '1'
 tags:
+  - topic/oscillations-e-waves
+  - topic/special-relativity
+  - topic/fluid-mechanics
   - kg/prova
   - anno/2011
   - paese/India

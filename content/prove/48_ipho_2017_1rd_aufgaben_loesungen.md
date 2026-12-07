@@ -11,6 +11,14 @@ cluster: Termodinamica
 n_problemi: '5'
 generator: llm-extracted
 tags:
+  - topic/conservation-of-energy
+  - topic/thermodynamics
+  - topic/gravitation
+  - topic/newtonian-mechanics
+  - topic/order-of-magnitude-estimation
+  - topic/fluid-mechanics
+  - topic/circuits
+  - topic/geometric-optics
   - kg/prova
   - anno/2017
   - paese/Germany

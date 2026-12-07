@@ -48,6 +48,7 @@ Se una larva di axolotl di salamandra messicana è tenuta in acqua esaurita da i
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -86,6 +87,7 @@ Quale delle seguenti è una reazione di ossidazione  di riduzione?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -132,6 +134,7 @@ III) Eclissi totale del Sole.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -170,6 +173,7 @@ Le cellule germinali maschili immature subiscono una divisione per produrre sper
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **b, c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -212,6 +216,7 @@ $$\text{N}_2\ (g) + \text{O}_2\ (g) \leftrightarrow 2\text{NO}\ (g)$$
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -250,6 +255,7 @@ Le particelle P e Q subiscono movimenti circolari orizzontali uniformi lungo cer
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -288,6 +294,7 @@ Quale tipo di riproduzione, tra le seguenti, dà la prova che le informazioni ge
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -326,6 +333,7 @@ La quantità di $\text{CaCO}_3$ che precipiterà se 50 ml di 1,0 M $\text{Na}_2\
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -364,6 +372,7 @@ Quale delle seguenti affermazioni riguardo al grano di polline è corretta?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -402,6 +411,7 @@ Aiuta Sachin a calcolare la pressione osmotica della soluzione acquosa dello 0,9
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -450,6 +460,7 @@ iv) 2.000 J
 **Competenze:** [[Significant Figures (competenza)|Significant Figures]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -488,6 +499,7 @@ Un camion e un'auto in movimento con la stessa energia cinetica vengono messi a 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -526,6 +538,7 @@ Quale di queste può essere classificato come un parassita nel vero senso?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -564,6 +577,7 @@ Un linfocito T umano nella fase metafasi mitotica contiene quante molecole di DN
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -602,6 +616,7 @@ In un ARNm i codoni sono letti in modo lineare e ogni codone è costituito da tr
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -640,6 +655,7 @@ Trova il numero di quanti di radiazioni di frequenza $7.55\times10^{15}$ s−1 c
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** [[Photon (object)|Photon]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -678,6 +694,7 @@ In un certo sistema di unità, la forza (F), la velocità (v) e il tempo (T) son
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -716,6 +733,7 @@ Per diversi giorni, la temperatura al fondo di un stagno è $4\ ^\circ\text{C}$ 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -754,6 +772,7 @@ Quanto energia in kJ viene prodotta quando 7,1 g di atomi di cloro gassoso vengo
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -792,6 +811,7 @@ Un satellite viene lanciato in orbita circolare di raggio R. Un altro satellite 
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Satellite (object)|Satellite]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -830,6 +850,7 @@ Amol ha assunto 10 ml di soluzione di acido cloridrico $2.2\times10^{-5}$ M. Poi
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -868,6 +889,7 @@ Il percorso effettivo seguito da una molecola di glucosio nel processo di respir
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -887,7 +909,7 @@ There are 3 containers X, Y and Z. X contains 10 ml of water and Z contains 10 m
 **Topic:** [[Chemistry]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
 **Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
@@ -904,8 +926,9 @@ Ci sono 3 contenitori X, Y e Z. X contiene 10 ml di acqua e Z contiene 10 ml di 
 **Topic:** [[Chemistry]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -958,6 +981,7 @@ Quale delle seguenti è la sequenza corretta?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -996,6 +1020,7 @@ Una molecola di DNA lineare di breve lunghezza ha 110 basi di timine e 110 di gu
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -1034,6 +1059,7 @@ Qual è la soluzione seguente che costituirà un precipitato con un eccesso di 0
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -1082,6 +1108,7 @@ Tre circuiti diversi (I, II e III) sono costruiti utilizzando batterie e resisto
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Battery (object)|Battery]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -1107,7 +1134,7 @@ iv) Two persons enter the room. Person M is medically normal but person N has fe
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
 **Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
@@ -1130,8 +1157,9 @@ iv) Entrano due persone nella stanza. La persona M è medicamente normale ma la 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -1180,6 +1208,7 @@ Un sistema ottico la cui sezione trasversale è mostrata di seguito è costruito
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Prism (object)|Prism]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -1228,6 +1257,7 @@ Il diagramma fornito rappresenta una cellula di divisione colorata di pentea. Da
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -1266,6 +1296,7 @@ L'elettrolisi della soluzione acquosa di NaOH produce
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -1304,6 +1335,7 @@ Un sale cristallino bianco P reagisce con HCl diluito per liberare un gas soffoc
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -1379,6 +1411,7 @@ Le cellule staminali negli animali sono cellule plueropotenti in quanto possiedo
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -1417,6 +1450,7 @@ Per un occhio normale senza occhi ciechi la potenza di convergenza minima della 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -1455,6 +1489,7 @@ Qui sotto sono indicate poche forze dell'evoluzione. Quale delle seguenti sarebb
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -1493,6 +1528,7 @@ Quante molecole di acqua di idratazione sono presenti in 252 mg di acido ossalic
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -1531,6 +1567,7 @@ Quale processo aumenta in assenza di luce nelle piante?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -1579,6 +1616,7 @@ Nel circuito successivo l'ampilometro è ideale e si legge zero. Valore di resis
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -1617,6 +1655,7 @@ Quasi tutte le affermazioni relative alla deriva genetica sono riportate di segu
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -1657,16 +1696,16 @@ Per la reazione
 
 $$aE + bF \rightleftharpoons cG + dH$$
 
-L'espressione di costante di equilibrio può essere scritta come
+L'espressione della costante di equilibrio può essere scritta come
 
 $$K_c = [G]^c\,[H]^d\,/\,[E]^a\,[F]^b$$
 
-Dove tutte le concentrazioni sono concentrazioni di equilibrio. Prima di avvicinarsi all'equilibrio, lo stesso rapporto di concentrazione è chiamato quotiente di reazione $Q_c$.
+Dove tutte le concentrazioni sono concentrazioni di equilibrio. Prima di raggiungere l'equilibrio, lo stesso rapporto di concentrazione è chiamato quoziente di reazione $Q_c$.
 
-Per raggiungere l'equilibrio del sistema di reazione
+Affinché il sistema di reazione raggiunga l'equilibrio
 
-- a) $Q_c$ deve aumentare la reazione
-- b) $Q_c$ deve diminuire la reazione
+- (a) $Q_c$ deve aumentare nella reazione
+- (b) $Q_c$ deve diminuire nella reazione
 - (c) $Q_c = K_c$
 - (d) $Q_c$ = zero
 
@@ -1675,6 +1714,7 @@ Per raggiungere l'equilibrio del sistema di reazione
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -1694,7 +1734,7 @@ Child drinks a liquid of density d through a vertical straw. Atmospheric pressur
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
 **Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
@@ -1711,8 +1751,9 @@ Il bambino beve un liquido di densità d attraverso una paglia verticale. La pre
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -1751,6 +1792,7 @@ Nel processo di Haber, 0,240 mol di azoto, vengono prelevati 3,9 mol di idrogeno
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -1799,6 +1841,7 @@ La variazione della concentrazione del reagente (X) e del prodotto (Y) è mostra
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -1929,6 +1972,7 @@ Le lampadine di 60W, 220V e 250W, 220V sono collegate in serie e la loro combina
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -1967,6 +2011,7 @@ A 5 atm $\text{PCl}_5$ il gas si dissocia del 10%. Qual è il valore di $K_p$ al
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -2046,6 +2091,7 @@ Quale di queste è un esempio di immunità attiva acquista?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -2084,6 +2130,7 @@ Il calore di formazione di anidride carbonica è $X_1$ e quello dell'acqua è $X
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -2122,6 +2169,7 @@ Una gru a testa alta viene eretta per costruire un edificio a più piani. Il bra
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Beam (object)|Beam]], [[Pulley (object)|Pulley]]
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -2160,6 +2208,7 @@ Un insieme di piante è stato coltivato a 12 ore di giorno e 12 ore di notte e h
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -2208,6 +2257,7 @@ Mayuri stava eseguendo la titolazione termometrica di una base debole 100 ml di 
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -2246,6 +2296,7 @@ BSA è stato iniettato al coniglio ottenendo un anticorpo antigeno e policlonico
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -2294,6 +2345,7 @@ Ragione (R): il volume di acido solforico necessario per produrre un cambiamento
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.15](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -2334,6 +2386,7 @@ Ragione (R): il volume di acido solforico necessario per produrre un cambiamento
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.15](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -2372,6 +2425,7 @@ $\vec{C}$ è la risultante di $\vec{A}$ e $\vec{B}$. Le loro rispettive magnitud
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.15](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -2410,6 +2464,7 @@ T.H. Morgan ha scoperto che tutti i geni di *Drosophila* sono legati a quattro c
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.15](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf)
 
 
 
@@ -2520,29 +2575,29 @@ Answer the following questions given below.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Nel sistema di gruppo sanguigno A, B e O, il gruppo sanguigno 'O' è recessivo a 'A' e 'B' e 'A' e 'B' sono co-dominanti. Tre alleli, vale a dire $I^A$, $I^B$ e $I^O$ rappresentano il sistema di gruppo sanguigno "A, B e O".
+Nel sistema di gruppo sanguigno A, B e O, il gruppo sanguigno "O" è recessivo rispetto ad "A" e "B", mentre "A" e "B" sono codominanti. Tre alleli, vale a dire $I^A$, $I^B$ e $I^O$, rappresentano il sistema di gruppo sanguigno "A, B e O".
 
-Rispondere alle seguenti domande.
+Rispondi alle seguenti domande qui di seguito.
 
-**i.** X (Femminile) è sposato con Y (Maschio). Hanno tre figli: P (figlio maschio), Q (figlio maschio) e R (figlio femmina). Il gruppo sanguigno di X e Y è rispettivamente "A" e "B". Se i gruppi sanguigni di P e R sono 'B' e Q è 'AB', prevedete i possibili genotipi per i gruppi sanguigni di tutti e cinque i membri della famiglia. **[2 Marchi]**
+**i.** X (femmina) è sposata con Y (maschio). Hanno tre figli: P (figlio maschio), Q (figlio maschio) e R (figlia femmina). I gruppi sanguigni di X e Y sono rispettivamente 'A' e 'B'. Se i gruppi sanguigni di P e R sono 'B' e quello di Q è 'AB', predire i possibili genotipi relativi ai gruppi sanguigni di tutti e cinque i membri della famiglia. **[2 punti]**
 
-**ii.** Quali saranno i possibili fenotipi e genotipi dei figli se il padre ha il gruppo sanguigno "O" e la madre ha il gruppo sanguigno "A"? **[0,5 punti]**
+**ii.** Quali saranno i possibili fenotipi e genotipi della prole se il padre ha il gruppo sanguigno 'O' e la madre ha il gruppo sanguigno 'A'? **[0,5 punti]**
 
-**iii.** Qui di seguito sono indicati i diversi gruppi sanguigni e i loro genotipi. Scopri e scrivi gli antigeni presenti sulla superficie del CCR per ciascun gruppo sanguigno (ad es. Antigene A o Antigene B o Antigene nullo) e l' anticorpo prodotto nel siero di ciascun gruppo sanguigno (ad es. Antigene A o Antigene B o Antigene nullo) nella tabella di seguito riportata. **[2 Marchi]**
+**iii.** Di seguito sono riportati diversi gruppi sanguigni e i loro genotipi. Determina e indica, nella tabella fornita di seguito, gli antigeni presenti sulla superficie degli eritrociti per ciascun gruppo sanguigno (vale a dire: antigene A, antigene B o nessun antigene) e l'anticorpo prodotto nel siero di ciascun gruppo sanguigno (vale a dire: anti-A, anti-B o nessun anticorpo). **[2 punti]**
 
-♬ GROUP BLOOD PHENOTYPE ♬ GENOTYPE ♬ ANTIGEN SULLA SUFFACE DEL RBC ♬ SERUM ANTIBODY ♬
+| FENOTIPO DEL GRUPPO SANGUIGNO | GENOTIPO | ANTIGENE SULLA SUPERFICIE DEI GLOBULI ROSSI | ANTICORPO SEROLOGICO |
 |---|---|---|---|
 | O | $I^O I^O$ | | |
-| A | $I^A I^A$ or $I^A I^O$ | | |
-| B | $I^B I^B$ or $I^B I^O$ | | |
+| A | $I^A I^A$ o $I^A I^O$ | | |
+| B | $I^B I^B$ o $I^B I^O$ | | |
 | AB | $I^A I^B$ | | |
 
-Quali combinazioni dei seguenti gruppi sanguigni sono rispettivamente i donatori universali e i destinatari universali? Le lettere A, B, O rappresentano il gruppo sanguigno e +ve e ve rappresentano il fattore Rh. **[0,5 punti]**
+**iv.** Quali combinazioni dei seguenti gruppi sanguigni sono rispettivamente i donatori universali e i ricevitori universali? Le lettere A, B, O indicano il gruppo sanguigno, mentre + e – indicano il fattore Rh. **[0,5 punti]**
 
-- a) O +ve e AB +ve
-- b) O +ve e AB ve
-- c) O ve e AB +ve
-- d) O ve e AB +ve
+- (a) O positivo e AB positivo
+- (b) O positivo e AB negativo
+- (c) O negativo e AB positivo
+- (d) O negativo e AB positivo
 
 **Topic:** [[Biology]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -2604,42 +2659,42 @@ f) Volcanic eruption adds free nitrogen to the atmosphere.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Osservate il ciclo di azoto riportato di seguito e risponda alle seguenti domande.
+Osserva il ciclo dell'azoto riportato di seguito e rispondi alle seguenti domande.
 
 <!--fig:start-->
 **Quesito 63**
 ![[injso2014-Q_p18_f1.png]]
 <!--fig:end-->
 
-**i.** A partire dal azoto atmosferico libero, organizzare in ordine il seguente ciclo di azoto. **[1 Marchio]**
+**i.** Partendo dall'azoto atmosferico libero, disponi in ordine corretto i seguenti processi del ciclo dell'azoto. **[1 punto]**
 
-- a) Ammonificazione
-- b) fissazione dell'azoto
-- c) Denitrificazione
-- d) Nitrificazione
+- (a) Ammonificazione
+- (b) Fixazione dell'azoto
+- (c) Denitrificazione
+- (d) Nitrificazione
 
-**ii.** Indicare se le seguenti affermazioni sono vere (T) o false (F). **[3 Marchi]**
+**ii.** Indicate se le seguenti affermazioni sono vere (T) o false (F). **[3 punti]**
 
-a) Le piante ottengono il loro approvvigionamento di azoto come ioni di nitrati e di ammonio disciolti in acqua.
-b) L'ammonificazione si riferisce alla conversione dell'azoto libero in ammoniaca.
-c) L'azoto è fissato solo dai microrganismi.
-d) *Rhizobium* e *Azotobacter* si trovano entrambi nei noduli radiciali delle piante leguminose.
-e) Gran parte degli sforzi degli organismi di fissaggio dell'azoto sono neutralizzati dall'azione dei batteri denitrificanti.
+a) Le piante ricevono il loro apporto di azoto sotto forma di nitrati e ioni ammonio disciolti nell'acqua.
+b) L'ammonificazione indica la conversione dell'azoto libero in ammoniaca.
+c) L'azoto viene fissato solo dai microrganismi.
+d) Sia *Rhizobium* che *Azotobacter* si trovano nei noduli radicali delle piante leguminose.
+e) Gran parte dello sforzo degli organismi fissatori di azoto viene neutralizzata dall'azione dei batteri denitrificanti.
 f) L'eruzione vulcanica aggiunge azoto libero all'atmosfera.
 
-Se, in un esperimento, tutti gli enzimi di nitrogenaze in un campo sono inattivi con irradiazione, quale sarà l'effetto vitale immediato? **[0,5 punti]**
+**iii.** Se, in un esperimento, tutti gli enzimi nitrogenasi presenti in un campo vengono inattivati mediante irradiazione, quale sarà l'effetto vitale immediato di ciò? **[0,5 punti]**
 
-- a) Nessuna fissazione di azoto nelle piante leguminose del campo.
-- b) Nessuna fissazione dell'azoto atmosferico.
-- c) Nessuna conversione di nitrato in nitrito nelle piante leguminose del campo.
-- d) Nessuna conversione di nitrati in ammoniaca nel suolo del campo.
+- (a) Assenza di fissazione dell'azoto nelle leguminose da campo.
+- (b) Nessuna fissazione dell'azoto atmosferico, in assoluto.
+- (c) Nessuna conversione dei nitrati in nitriti nelle piante leguminose dei campi.
+- (d) Nessuna conversione dei nitrati in ammoniaca nel suolo del campo.
 
-Le piante che hanno una relazione mutuale con i batteri fissatori di azoto riceveranno azoto sotto forma di __________ dai batteri. **[0,5 punti]**
+**iv.** Le piante che hanno una relazione mutualistica con i batteri azotofissatori riceverebbero azoto sotto forma di __________ dai batteri. **[0.5 punti]**
 
-- a) Ioni di ammonio
-- b) Aminoacidi
+- (a) Ioni di ammonio
+- (b) Amminoacidi
 - (c) Nitrati
-- d) Nitriti
+- (d) Nitriti
 
 **Topic:** [[Earth & Environmental Science]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -2679,20 +2734,17 @@ iii. $\text{MnO}_2$ in the sample. **[1 Mark]**
 
 <div class="qlang-split" data-lang="it"></div>
 
-(10 %) La percentuale di massa di $\text{MnO}_2$ in un campione di un minerale è determinata reagendo con un eccesso misurato di $\text{As}_2\text{O}_3$ in soluzione acida, e quindi titolatando il restante $\text{As}_2\text{O}_3$ con standard $\text{KMnO}_4$. Un campione di 0,225 g del minerale è macinato e bollito con 75,0 ml di soluzione di 0,0125 M $\text{As}_2\text{O}_3$ contenente 10 ml di acido solforico concentrato. Dopo che la reazione è completata, la soluzione viene raffreddata, diluita con acqua e titolata con 2.25 ×10−2 M $\text{KMnO}_4$, richiedendo 16,00 ml per raggiungere il punto di fine.
+(10 %) La percentuale in massa di $\text{MnO}_2$ in un campione di un minerale viene determinata facendolo reagire con un eccesso misurato di $\text{As}_2\text{O}_3$ in soluzione acida, e poi titolando l'$\text{As}_2\text{O}_3$ rimanente con $\text{KMnO}_4$ standard. Un campione di 0,225 g del minerale viene polverizzato e portato a ebollizione con 75,0 mL di soluzione di $\text{As}_2\text{O}_3$ 0,0125 M contenente 10 mL di acido solforico concentrato. Una volta completata la reazione, la soluzione viene raffreddata, diluita con acqua e titolata con $\text{KMnO}_4$ 2,25 × 10⁻² M; per raggiungere il punto finale sono necessari 16,00 mL.
 
 *Nota: 5 mol di $\text{As}_2\text{O}_3$ reagiscono con 4 mol di $\text{MnO}_2$.*
 
-**i.** Scrivere un'equazione equilibrata per la reazione di $\text{As}_2\text{O}_3$ con $\text{MnO}_2$ in soluzione acida. I prodotti sono $\text{Mn}^{2+}$ e $\text{AsO}_4^{3-}$. **[1Mark]**
+**i.** Scrivi un'equazione bilanciata per la reazione di $\text{As}_2\text{O}_3$ con $\text{MnO}_2$ in soluzione acida. I prodotti sono $\text{Mn}^{2+}$ e $\text{AsO}_4^{3-}$. **[1punto]**
 
-**ii.** Calcolare il numero di molli di
-i. $\text{As}_2\text{O}_3$ aggiunto all'inizio. **[1 Marchio]**
-ii. $\text{MnO}_4$ utilizzato per titolare l'eccesso $\text{As}_2\text{O}_3$. **[1 Marchio]**
-iii. $\text{MnO}_2$ nel campione. **[1 Marchio]**
+**ii.** Calcolare il numero di moli di i. $\text{As}_2\text{O}_3$ aggiunte inizialmente. **[1 punto]** ii. $\text{MnO}_4$ utilizzato per titolare l'eccesso di $\text{As}_2\text{O}_3$. **[1 punto]** iii. $\text{MnO}_2$ nel campione. **[1 punto]**
 
-**iii.** Determinare la percentuale di massa di $\text{MnO}_2$ nel campione. **[0,5 punti]**
+**iii.** Determina la percentuale in massa di $\text{MnO}_2$ nel campione. **[0.5 punti]**
 
-**iv.** Descrivere come il punto di destinazione si riflette nella titolazione $\text{KMnO}_4$ **[0,5 Marchi]**
+**iv.** Descrivi come il punto finale si riflette nella titolazione $\text{KMnO}_4$ **[0.5 punti]**
 
 **Topic:** [[Chemistry]]
 **Metodi:** [[Statistical Averaging (metodo)|Statistical Averaging]]
@@ -2765,43 +2817,43 @@ ISON is made of two identical spheres ($m_1$, $m_2$) attached to each other. As 
 **Topic:** [[Order-of-Magnitude Estimation]], [[Astrophysics]]
 **Metodi:** [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]]
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Sphere (object)|Sphere]], [[Star (object)|Star]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Sphere (object)|Sphere]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.20](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Nelle storie del Panchatantra, una delle storie popolari è dove un corvo siede su un vaso parzialmente riempito di acqua. Il corvo non riuscì a raggiungere il livello dell'acqua e così decise di mettere alcune pietre in modo che il livello dell'acqua saliva fino a un punto da cui il corvo poteva bere l'acqua. Vediamo se questo è possibile.
+**a.** Nelle storie del Panchatantra, una delle storie più note narra di un corvo che si posa su un vaso riempito parzialmente d'acqua. Il corvo non riesce a raggiungere il livello dell'acqua e perciò decide di metterci dentro alcune pietre, in modo che il livello dell'acqua salga fino a un punto da cui il corvo possa bere. Vediamo se ciò è possibile.
 
-Supponiamo che il contenitore sia rettangolare, con una base di 10 cm x 20 cm e un'altezza di 30 cm. Il corvo ha marmi di 1 cm di raggio per imballare il contenitore. Il corvo imballa la base del contenitore con un insieme di marmi. Tutti gli strati successivi sono simili.
+Si supponga che il contenitore abbia forma rettangolare, con base di 10 cm x 20 cm e altezza di 30 cm. Crow ha delle biglie di raggio 1 cm per riempire il contenitore. Crow riempie fittamente la base del contenitore con un insieme di biglie. Tutti gli strati successivi sono simili.
 
-Qual è il livello iniziale dell'acqua in modo tale che ogni imballaggio porti il livello dell'acqua al bordo del contenitore in modo che possa bere l'acqua? **[2Marchi]**
+**i.** Quale dovrebbe essere il livello iniziale dell'acqua affinché qualsiasi tipo di imballaggio faccia certamente salire il livello dell'acqua fino all'orlo del contenitore, così che possa bere l'acqua? **[2 punti]**
 
-**ii.** Qual è il numero minimo di marmi necessari per svolgere il lavoro? **[1Mark]**
+**ii.** Qual è il numero minimo di biglie necessario per svolgere il lavoro? **[1Mark]**
 
-La cometa ISON, che molti appassionati di astronomia speravano sarebbe stata la "cometa del secolo", ha recentemente deluso gli osservatori del cielo rompendosi prima di raggiungere il suo massimo brillantezza, rendendola troppo scura da vedere ad occhio nudo. In questo problema considereremo un modello semplicistico per cercare di modellare la rottura della cometa.
+**b.** La cometa ISON, che diversi appassionati di astronomia avevano sperato potesse essere la "cometa del secolo", di recente ha deluso gli osservatori del cielo disintegrandosi prima di raggiungere il suo massimo splendore, il che l'ha resa troppo debole per essere visibile a occhio nudo. In questo problema considereremo un modello semplificato per tentare di modellizzare la disintegrazione della cometa.
 
-La rottura della cometa fu attribuita al forte effetto delle forze di marea che agiscono sulla cometa a causa del sole. Queste sono le stesse forze delle maree che portano all'effetto comunemente osservato delle maree sulla terra. Le forze di marea non sono altro che il risultato della differenza di attrazione gravitazionale alle due estremità dell'oggetto.
+La disgregazione della cometa fu attribuita all'intenso effetto delle forze di marea che agivano sulla cometa a causa del Sole. Si tratta delle stesse forze di marea che danno origine all'effetto delle maree, comunemente osservato sulla Terra. Le forze di marea non sono altro che il risultato della differenza di attrazione gravitazionale alle due estremità dell'oggetto.
 
 <!--fig:start-->
 **Quesito 66**
 ![[injso2014-Q_p20_f1.png]]
 <!--fig:end-->
 
-ISON è costituito da due sfere identiche ($m_1$, $m_2$) unite tra loro. Come visto dal sole, una sfera è esattamente dietro l'altra sfera. La massa totale è m e la distanza tra i centri di due sfere è r. La distanza di avvicinamento più vicino della cometa al sole, quando si è rotta, sia R. (Distanza di avvicinamento più vicino significa, la distanza tra la cometa e il sole, è più piccola).
+ISON è costituito da due sfere identiche ($m_1$, $m_2$) unite tra loro. Viste dal Sole, una sfera si trova esattamente dietro l'altra. Sia m la massa totale e r la distanza tra i centri delle due sfere. Sia R la distanza di avvicinamento minimo della cometa al Sole al momento della rottura. (Per distanza di avvicinamento minimo si intende il valore minimo della distanza tra la cometa e il Sole).
 
-Qual è la forza gravitazionale reciproca di due sfere una sull'altra? **[0,25Marchi]**
+**i.** Qual è la forza di gravitazione mutua tra due sfere? **[0.25 punti]**
 
-Qual è la forza gravitazionale del sole su una sfera più vicina? **[0,25Marchi]**
+**ii.** Qual è la forza gravitazionale del Sole sulla sfera più vicina? **[0.25 punti]**
 
-M.S.K.1/> Confrontando la differenza di forze su ciascuna delle due metà, rispetto alla forza reciproca tra le due metà, si può stabilire una relazione che regna quando la cometa si dissolverà. **[1,5 punti]**
+**iii.** Confrontando la differenza delle forze agenti su ciascuna delle 2 metà, rispetto alla forza mutua tra le due metà, fornisci una relazione che governi il momento in cui la cometa si disintegrerebbe. **[1,5 punti]**
 
-**iv.** Convertire questa relazione per trovare un limite superiore della densità della cometa. **[1Marchi]**
+**iv.** Converti questa relazione per trovare un limite superiore della densità della cometa. **[1 punto]**
 
 **Topic:** [[Order-of-Magnitude Estimation]], [[Astrophysics]]
 **Metodi:** [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]]
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Sphere (object)|Sphere]], [[Star (object)|Star]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Sphere (object)|Sphere]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.20](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
 
 
@@ -2856,38 +2908,38 @@ Given:
 
 <div class="qlang-split" data-lang="it"></div>
 
-Lo scopo di un airbag è quello di rallentare il movimento del passeggero verso il volante (o il tabellone di controllo) durante una collisione e di fornire anche un cuscino tra il passeggero e il volante. L'obiettivo di un airbag è aiutare il passeggero a fermarsi con il minimo danno. Uno dei modi in cui un airbag aiuta a ridurre le lesioni è distribuire la forza di impatto con il cruscotto o il volante su una superficie più ampia, come illustrato nella Figura 1. Quando la forza si diffonde su una zona più ampia del corpo, le lesioni sono meno gravi.
+Lo scopo di un airbag è rallentare il movimento in avanti del passeggero verso il volante (o il cruscotto) durante una collisione e fornire anche un cuscinetto tra il passeggero e il volante. L'obiettivo di un airbag è aiutare il passeggero a fermarsi subendo il minor danno possibile. Uno dei modi in cui un airbag contribuisce a ridurre le lesioni è distribuire la forza dell'impatto con il cruscotto o il volante su un'area più ampia, come illustrato nella Figura 1. Quando la forza viene distribuita su una superficie corporea più estesa, le lesioni sono meno gravi.
 
 <!--fig:start-->
-**Quesito 67**
+**Domanda 67**
 ![[injso2014-Q_p21_f1.png]]
 <!--fig:end-->
 
-Un certo modello di auto è dotato di un airbag da 65,0 litri che gonfia a 89,4 m/s in 40 millisecondi. Il peso della borsa ad aria è di 2,0 kg e lo spessore della borsa ad aria completamente gonfiata è di 30,0 cm.
+Un certo modello di auto è dotato di un airbag da 65,0 litri che raggiunge una velocità di 89,4 m/s in 40 millisecondi. Il peso dell'airbag è di 2,0 kg e lo spessore dell'airbag completamente gonfiato è di 30,0 cm.
 
-Un metodo utilizzato per gonfiare un airbag in auto è quello di utilizzare azoto prodotto chimicamente dalla decomposizione dell'azido di sodio.
+Un metodo utilizzato per gonfiare l'airbag nelle automobili consiste nell'impiegare azoto prodotto chimicamente mediante la decomposizione dell'azide di sodio.
 
 $$2\text{NaN}_3\ (s) \to 2\text{Na}\ (s) + 3\text{N}_2\ (g) \qquad ---------- (1)$$
 
-Il sodio formato reagisce con il nitrato di potassio per dare più azoto:
+Il sodio formatosi reagisce con il nitrato di potassio producendo ulteriore azoto:
 
 $$10\ \text{Na}\ (s) + 2\text{KNO}_3\ (s) \to \text{K}_2\text{O}(s) + 5\text{Na}_2\text{O}(s) + \text{N}_2\ (g) \qquad ---------- (2)$$
 
-**i.** Calcolare il rapporto (per massa) in cui l'azido di sodio e il nitrato di potassio devono essere mescolati in modo che non rimanga sodio metallico dopo la reazione. **[1 Marchio]**
+**i.** Calcolare il rapporto (in massa) in base al quale l'azuro di sodio e il nitrato di potassio devono essere mescolati affinché, dopo la reazione, non rimanga sodio metallico. **[1 punto]**
 
-**ii.** Scrivere il record di $\text{SiO}_2$ con ossido di sodio e ossido di potassio. **[0,5 punti]**
+**ii.** Scrivi il registro di $\text{SiO}_2$ con ossido di sodio e ossido di potassio. **[0.5 punti]**
 
-**iii.** Calcolare la massa totale della miscela solida di azido di sodio e nitrato di potassio necessaria per gonfiare un airbag di 72 dm3 riempito di gas azoto a 3 atm e a temperatura ambiente (27°C). Considera il volume molare del gas azoto come 24,0 dm3 a 300 K e costante universale del gas, R = 0,0821 litri. ATM.mole. K⁻¹. **(Importante: indicare chiaramente tutti i vostri passi di calcolo) [2 Marchi]**
+**iii.** Calcolare la massa totale della miscela solida di azuro di sodio e nitrato di potassio necessaria per gonfiare un airbag da 72 dm³ riempito con gas azoto a una pressione di 3 atm e a temperatura ambiente (27°C). Si consideri il volume molare del gas azoto pari a 24,0 dm³ a 300 K e la costante dei gas universale, R = 0,0821 L·atm·mol⁻¹·K⁻¹. **(Importante: mostrare chiaramente tutti i passaggi del calcolo) [2 punti]**
 
-L'azide di sodio è preparato commercialmente dalla reazione tra monossido di nitrogeno e amide di sodio.
+L'azide di sodio viene preparato commercialmente mediante la reazione tra il monossido di diazoto e l'ammide di sodio.
 
 $$\text{N}_2\text{O}\ (g) + 2\text{NaNH}_2(s) \to \text{NaN}_3\ (s) + \text{NaOH}(s) + \text{NH}_3\ (g) \quad \Delta H = 55.8\ \text{KJ}\,/\,\text{mol}$$
 
-**iv.** Calcolare $\Delta H_f$ per la reazione (1) sopra, la decomposizione dell'azido di sodio. **[1.5 Marchio]**
+**iv.** Calcola $\Delta H_f$ per la reazione (1) sopra indicata, la decomposizione dell'azuro di sodio. **[1.5 punti]**
 
-Date:
+Dati:
 
-| Compound | $\text{N}_2\text{O}(g)$ | $\text{NaNH}_2(s)$ | $\text{NaOH}(s)$ | $\text{NH}_3(g)$ |
+| Composto | $\text{N}_2\text{O}(g)$ | $\text{NaNH}_2(s)$ | $\text{NaOH}(s)$ | $\text{NH}_3(g)$ |
 |---|---|---|---|---|
 | $\Delta H_f$ (KJ/mol) | +82.0 | $-123.7$ | $-425.2$ | $-46.1$ |
 
@@ -2920,26 +2972,26 @@ Pradip lives in an apartment on $4^\text{th}$ floor of a 6 storey building in Mu
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.23](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Pradip lives in an apartment on $4^\text{th}$ floor of a 6 storey building in Mumbai. Dispone di un serbatoio di acqua a cielo aperto situato poco sopra il pavimento $6^\text{th}$. È tenuto sempre pieno da una pompa automatica. Gli piace fare il bagno in acqua calda a 35°C, anche in estate, anche quando la temperatura esterna è 30°C. Usa un riscaldatore d'acqua istantaneo da 3000 watt per la doccia. I rubinetti di acqua calda e fredda nel suo bagno sono simili, e ognuno può essere solo in stato di ON o OFF. In estate deve aprire il rubinetto di acqua fredda consentendo di mescolare un volume uguale di acqua fredda con la produzione del riscaldatore. Come crede nella teoria della conservazione dell'acqua di Hugo Chavez, ex presidente del Venezuela, completa la doccia in esattamente 3,5 minuti.
+Pradip vive in un appartamento al $4^\text{th}$° piano di un edificio di 6 piani a Mumbai. L'edificio ha un serbatoio d'acqua sopraelevato che si trova appena sopra il $6^\text{th}$° piano. Una pompa automatica lo mantiene sempre pieno. A 35°C gli piace fare il bagno con l'acqua calda, anche d'estate e anche quando la temperatura esterna è di 30° °C. Per la doccia usa uno scaldacqua istantaneo da 3000 watt. I rubinetti dell'acqua calda e fredda nel suo bagno sono simili, e ciascuno può essere solo nello stato ACCESO o SPENTO. D'estate deve aprire il rubinetto dell'acqua fredda, in modo che un volume uguale di acqua fredda si mescoli all'acqua prodotta dallo scaldacqua. Poiché crede nella teoria della conservazione dell'acqua di Hugo Chávez, ex presidente del Venezuela, completa la doccia esattamente in 3,5 minuti.
 
-**i.** Estimare la temperatura dell'acqua che esce dal riscaldatore. (Supponiamo che non si perda calore quando l'acqua scorre attraverso il tubo fino alla doccia). **[0,5 punti]**
+**i.** Stimare la temperatura dell'acqua che esce dal scaldabagno. (Si assuma che non vi sia alcuna perdita di calore quando l'acqua scorre nel tubo fino alla doccia). **[0,5 punti]**
 
-**ii.** Qual è il tasso di flusso d'acqua nel riscaldatore installato sul pavimento $4^\text{th}$ dell'edificio? **[1 segno]**
+**ii.** Qual è la portata del flusso d'acqua che entra nello scaldabagno installato al piano $4^\text{th}$ dell'edificio? **[1 punto]**
 
-**iii.** Quanta acqua Pradip utilizza per ogni doccia? **[0,5 punti]**
+**iii.** Quanta acqua usa Pradip per ogni doccia? **[0.5 punti]**
 
-**iv.** In winter the outside temperature is 25°C. Tenendo il flusso d'acqua nel riscaldatore lo stesso che in estate, in che misura dovrebbe aprire il rubinetto d'acqua fredda (se è possibile controllare il flusso) per ottenere la stessa doccia a temperatura che in estate? **[1 segno]**
+**iv.** In inverno la temperatura esterna è 25°C. Mantenendo costante la portata dell'acqua che entra nello scaldabagno rispetto all'estate, di quanto dovrebbe aprire il rubinetto dell'acqua fredda (se è possibile regolare la portata) per ottenere una doccia alla stessa temperatura di quella estiva? **[1 punto]**
 
-**v.** Vinayak vive al secondo piano dello stesso edificio. Sia Vinayak che Pradip hanno rubinetti e scaldacqua identici. Supponendo che tutte le altre condizioni fisiche siano identiche, se Vinayak mantiene i rubinetti aperti o chiusi per tutto l'anno seguendo lo stesso schema di Pradip, allora quali sono le temperature dell'acqua che Vinayak riceve in estate e in inverno? **[2 segni]**
+**v.** Vinayak vive al 2° piano dello stesso edificio. Sia Vinayak sia Pradip hanno rubinetti e scaldabagni identici. Ipotizzando che tutte le altre condizioni fisiche siano identiche, se Vinayak tiene i rubinetti aperti o chiusi per tutto l'anno seguendo lo stesso schema di Pradip, quali sono le temperature dell'acqua che Vinayak riceve in estate e in inverno? **[2 punti]**
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.23](https://drive.google.com/file/d/1o3qXLG3UcGu9-AG5c1aUUcaR4MZGB7ze/view)

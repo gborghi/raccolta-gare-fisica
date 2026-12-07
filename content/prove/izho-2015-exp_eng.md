@@ -60,32 +60,36 @@ In this part of the experiment it is necessary for you to propose an installatio
 
 **Tavoletta di carbone (15,0 punti)**
 
-*Prova sperimentale — 16 gennaio 2016 (XII International Zhautykov Olympiad). La prova sperimentale consiste in un unico problema e dura 3 ore.*
+*Gara sperimentale — 16 gennaio 2016 (XII Olimpiade Internazionale di Zhautykov). La gara sperimentale consiste in un unico problema e dura 3 ore.*
 
-In questo esperimento è necessario studiare la dipendenza della resistenza elettrica di una tavoletta di carbone attivato sotto sollecitazioni meccaniche.
+In questo esperimento, è necessario che tu indaghi la dipendenza della resistenza elettrica della compressa di carbone attivato sottoposta a sollecitazione meccanica.
 
-**Dispositivi ed attrezzature:** tavoletta di carbone attivato, due righelli di legno muniti di contatti elettrici, un set di pesi con ganci (6×100 g), multimetro, resistore variabile con una resistenza massima di 100 Ohm, resistore fisso con una resistenza di 1,0 Ohm, sorgente di tensione costante di 9,0 V, cavi di collegamento.
+**Dispositivi e apparecchiatura:** tavoletta di carbone attivato, due righe di legno con contatti elettrici, un set di pesi con appendici (6×100 g), multimetro, resistore variabile con resistenza massima di 100 ohm, resistore fisso con resistenza di 1,0 ohm, sorgente di tensione costante di 9,0 V, fili di collegamento.
 
-Gli insegnanti di questa scuola hanno progettato per voi la parte meccanica dell’apparato: uno dei righelli è fisso, mentre l’altro viene utilizzato per sospendere i pesi. Dovrete progettare e collegare voi stessi il circuito elettrico.
+Gli insegnanti di questa scuola hanno progettato per voi la parte meccanica dell'installazione: una riga è fissa, l'altra serve a sospendere i pesi. Dovete progettare e collegare da soli un circuito elettrico.
 
 ### Parte 1. Legge di Ohm (7,0 punti)
 
-**1.1** Misurate la dipendenza della corrente elettrica che attraversa la tavoletta di carbone in funzione della tensione applicata. Effettuate le misurazioni per due diversi valori di carico meccanico: 200 e 400 g (per ogni tavoletta). Tracciate i grafici delle relative dipendenze e indicate se sia possibile considerare la resistenza della tavoletta indipendente dalla tensione applicata. Calcolate la resistenza della tavoletta per i valori di carico indicati e stimatene gli errori.
+**1.1** Misura la dipendenza della corrente elettrica che attraversa la pastiglia di carbone in funzione della tensione ai suoi capi. Le misurazioni devono essere effettuate per due valori del carico meccanico, 200 e 400 g (per pastiglia). Traccia i grafici delle dipendenze corrispondenti e specifica se è possibile considerare la resistenza della pastiglia indipendente dalla tensione applicata. Calcola la resistenza della pastiglia per le sollecitazioni meccaniche sopra indicate e stima i relativi errori.
 
-Fornite lo schema del circuito elettrico utilizzato per le misurazioni. In questa parte dell’esperimento è richiesto l’uso esclusivo del multimetro in modalità voltmetro.
+Fornire lo schizzo del circuito elettrico utilizzato per effettuare le misurazioni. In questa parte dell'esperimento è richiesto l'uso di un multimetro esclusivamente in modalità voltmetro.
 
 ### Parte 2. Sollecitazione meccanica e resistenza (5,0 punti)
 
-**2.1** Effettuare misurazioni per determinare la dipendenza della resistenza della tavoletta dal carico meccanico applicato, espresso in grammi. Le misurazioni devono essere effettuate “in due direzioni”: aumentando il carico e diminuendolo.
+**2.1** Effettuare misurazioni per la dipendenza della resistenza della compressa in funzione dello sforzo meccanico applicato alla compressa, misurato in grammi. Effettuare le misurazioni «in due direzioni»: aumentando lo sforzo e diminuendolo.
 
-**2.2** Tracciare i grafici che rappresentano tali dipendenze.
+**2.2** Tracciare i grafici delle dipendenze corrispondenti.
 
-**2.3** Proporre la linearizzazione più semplice delle dipendenze ottenute e tracciare i grafici delle relazioni linearizzate.
+**2.3** Proponi la linearizzazione più semplice delle dipendenze ottenute. Traccia i grafici delle dipendenze linearizzate.
 
-### Parte 3. Progettazione di bilance (3,0 punti)
+### Parte 3. Progettazione di scale (3,0 punti)
 
-In questa parte dell’esperimento è necessario progettare un sistema per bilance elettroniche in cui il ruolo centrale sia svolto dalla tavoletta studiata nelle parti precedenti.
+In questa parte dell'esperimento, è necessario che tu proponga un'installazione per bilance elettroniche in cui il ruolo centrale sia svolto dal tablet esaminato nelle parti precedenti.
 
-**3.1** Proporre un circuito elettrico nel quale la tensione applicata a uno degli elementi del circuito sia approssimativamente proporzionale in modo lineare al peso totale utilizzato come carico.
+**3.1** Proponi un circuito elettrico in cui la tensione su uno degli elementi sia approssimativamente proporzionale in modo lineare al peso totale utilizzato come carico.
 
-**3.2** Tracciare il grafico di calibrazione della bilancia, cioè la dipendenza della tensione dal peso del carico.
+**3.2** Traccia il grafico di calibrazione della tua bilancia, cioè la dipendenza della tensione dall'elemento scelto in funzione del peso del carico.
+
+**Topic:** [[Circuits]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Error Propagation (metodo)|Error Propagation]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]

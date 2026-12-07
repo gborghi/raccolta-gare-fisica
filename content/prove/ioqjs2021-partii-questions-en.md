@@ -59,6 +59,7 @@ vi. Dilazione pupillare
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1SvRoQp5fbHiIudscqoaVKfjZAP3tihU_/view)
+**Risposta:** **C**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1w6SatE4gxumwoazJWSo5D5hL_8xMqeV_/view)
 
 
@@ -113,6 +114,7 @@ Le **P** e **Q** rappresentano probabilmente:
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1SvRoQp5fbHiIudscqoaVKfjZAP3tihU_/view)
+**Risposta:** **D**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1w6SatE4gxumwoazJWSo5D5hL_8xMqeV_/view)
 
 
@@ -167,6 +169,7 @@ I, II, III e IV rappresentano rispettivamente:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1SvRoQp5fbHiIudscqoaVKfjZAP3tihU_/view)
+**Risposta:** **C**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1w6SatE4gxumwoazJWSo5D5hL_8xMqeV_/view)
 
 
@@ -207,6 +210,7 @@ La madre di Raja raccoglie tutti i rifiuti della cucina ogni giorno e li mette i
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1SvRoQp5fbHiIudscqoaVKfjZAP3tihU_/view)
+**Risposta:** **C**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1w6SatE4gxumwoazJWSo5D5hL_8xMqeV_/view)
 
 
@@ -261,6 +265,7 @@ L' ordine in cui vedrà le immagini dei giocattoli è:
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1SvRoQp5fbHiIudscqoaVKfjZAP3tihU_/view)
+**Risposta:** **D**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1w6SatE4gxumwoazJWSo5D5hL_8xMqeV_/view)
 
 
@@ -301,6 +306,7 @@ Un elemento di riscaldamento a forma di filo con superficie di sezione incrociat
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Wire (object)|Wire]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1SvRoQp5fbHiIudscqoaVKfjZAP3tihU_/view)
+**Risposta:** **A**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1w6SatE4gxumwoazJWSo5D5hL_8xMqeV_/view)
 
 
@@ -353,6 +359,7 @@ Scegli la frase corretta tra le seguenti.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1SvRoQp5fbHiIudscqoaVKfjZAP3tihU_/view)
+**Risposta:** **D**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1w6SatE4gxumwoazJWSo5D5hL_8xMqeV_/view)
 
 
@@ -407,6 +414,7 @@ La dichiarazione corretta sulle traiettorie è:
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Star (object)|Star]], [[Nucleus (object)|Nucleus]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1SvRoQp5fbHiIudscqoaVKfjZAP3tihU_/view)
+**Risposta:** **D**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1w6SatE4gxumwoazJWSo5D5hL_8xMqeV_/view)
 
 
@@ -447,6 +455,7 @@ Quando l'acqua cambia fase da liquido a vapore, alcuni legami si rompono. La cor
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1SvRoQp5fbHiIudscqoaVKfjZAP3tihU_/view)
+**Risposta:** **B**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1w6SatE4gxumwoazJWSo5D5hL_8xMqeV_/view)
 
 
@@ -487,6 +496,7 @@ Jyoti fu chiesto da sua madre di aggiungere un pizzico di permanganato di potass
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1SvRoQp5fbHiIudscqoaVKfjZAP3tihU_/view)
+**Risposta:** **B**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1w6SatE4gxumwoazJWSo5D5hL_8xMqeV_/view)
 
 
@@ -527,6 +537,7 @@ Ramen raccolse l'acqua piovana e misurò la sua conduttività elettrica. Ha boll
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1SvRoQp5fbHiIudscqoaVKfjZAP3tihU_/view)
+**Risposta:** **C**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1w6SatE4gxumwoazJWSo5D5hL_8xMqeV_/view)
 
 
@@ -577,6 +588,7 @@ Si consideri un'impostazione in cui due barre di grafite sono immerse in una sol
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Rod (object)|Rod]], [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1SvRoQp5fbHiIudscqoaVKfjZAP3tihU_/view)
+**Risposta:** **C**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1w6SatE4gxumwoazJWSo5D5hL_8xMqeV_/view)
 
 
@@ -1019,38 +1031,31 @@ Where: *Q* = rate at which a gas such as O₂ diffuses between two locations
 
 <div class="qlang-split" data-lang="it"></div>
 
-[7 punti] I diversi tipi di organi respiratori negli animali che occupano habitat diversi sono rappresentati nelle figure (**W  Z**) di seguito.
+[7 punti] Nelle figure (**W – Z**) sottostanti sono rappresentati diversi tipi di organi respiratori negli animali che occupano habitat diversi.
 
 <!--fig:start-->
-**Quesito 18**
+**Domanda 18**
 ![[IOQJS2021-PartII-Questions-en_p10_f1.png]]
 <!--fig:end-->
 
-Gli organi più probabili appartengono a: (scelta tra le opzioni) scarafaggio, gamberetto, ciambellone e coniglio?
+**18.1.** Gli organi appartengono molto probabilmente a: (scegliere tra le opzioni) scarafaggio, gamberetto, girino e coniglio?
 
-La legge di diffusione di Fick descrive come l'area superficiale influenza il tasso di diffusione ed è rappresentata come:
+La legge di diffusione di Fick descrive in che modo l'area superficiale influisce sulla velocità di diffusione ed è rappresentata come:
 
 $$Q = D\,A\,(P1 - P2)\,/\,L$$
 
-Dove: *Q* = velocità con cui un gas come l'O2 si diffonde tra due luoghi
-*D* = coefficiente di diffusione, caratteristico della sostanza diffusrice (ad esempio un gas), del mezzo e del gradiente di temperatura
-*A* = superficie trasversale su cui il gas si diffonde
-*P1* e *P2* sono le pressioni parziali del gas nelle due posizioni
-*L* = lunghezza o distanza tra le due posizioni
+Dove: *Q* = tasso con cui un gas come l'O₂ diffonde tra due posizioni; *D* = coefficiente di diffusione, caratteristico della sostanza che diffonde (ad es. un gas), del mezzo e del gradiente di temperatura; *A* = area della sezione trasversale attraverso cui il gas diffonde; *P1* e *P2* sono le pressioni parziali del gas nelle due posizioni; *L* = lunghezza del percorso o distanza tra le due posizioni
 
-Se le temperature degli habitat in cui vivono i quattro animali con gli organi del tipo **W  Z** sono le stesse, il valore di *D* sarebbe più alto per gli animali con gli organi respiratori dei tipi (a)\\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\__\_\__\___\___\____ (scelta da **W  Z**).
+**18.2.** Se le temperature degli habitat in cui vivono i quattro animali dotati di organi di tipo **W – Z** sono uguali, allora, in base al mezzo e al tipo di scambio gassoso, il valore di *D* sarebbe massimo per gli animali che possiedono organi respiratori di tipo (a)\_\_\_\_\_\_\_\_\_\_, rispetto agli animali con organi di tipo (b)\_\_\_\_\_\_\_\_\_\_ (scegliere tra **W – Z**).
 
-Le caratteristiche di due organismi del tipo **W** sono elencate nella colonna I della tabella di cui sopra. Compila:
-- colonna II con il fattore appropriato dell'equazione di Fick che sarà influenzato dalla caratteristica menzionata nella colonna I.
-- colonna III, con l'effetto che la caratteristica avrà sul fattore di cui alla colonna II, e
-- colonna IV con l'effetto corrispondente sul tasso di diffusione (*Q*).
+**18.3.** Nella tabella fornita, nella colonna I sono elencate due caratteristiche degli organismi di tipo **W**. Compila: - la colonna II con il fattore appropriato dell'equazione della legge di Fick che sarà influenzato dalla caratteristica menzionata nella colonna I; - la colonna III con l'effetto che la caratteristica avrà sul fattore menzionato nella colonna II; - la colonna IV con l'effetto corrispondente sulla velocità di diffusione (*Q*).
 
-(Le marchi saranno indicate solo per la riga completamente corretta.)
+(I voti saranno assegnati solo per la riga completamente corretta.)
 
- Colonna I  Caratteristiche  Colonna II  fattore influenzato ((I / A / P1 o P2 / L) o niente)  Colonna III  Effetto (aumento / diminuzione / nessuna modifica)  Colonna IV  Effetto su * Q * (aumento / diminuzione / nessuna modifica) 
+| Colonna I — Caratteristica | Colonna II — Fattore interessato ((I / A / P1 o P2 / L) o nessuno) | Colonna III — Effetto (aumento / diminuzione / nessuna variazione) | Colonna IV — Effetto su *Q* (aumento / diminuzione / nessuna variazione) |
 |---|---|---|---|
-| 1. Estensioni altamente ramificate e pieghevoli.
-| 2. Presenza di tessuti molto sottili.
+| 1. Estensioni altamente ramificate e piegate | | | |
+| 2. Presenza di tessuti a pareti molto sottili | | | |
 
 **Topic:** [[Biology]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -1079,7 +1084,7 @@ If $W_a = 1\,kg$, then obtain $W_b, W_c$, and $W_d$. Show the main steps of your
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Ball (object)|Ball]], [[Rope/String (object)|Rope/String]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Ball (object)|Ball]], [[Rope-String (object)|Rope/String]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1SvRoQp5fbHiIudscqoaVKfjZAP3tihU_/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1w6SatE4gxumwoazJWSo5D5hL_8xMqeV_/view)
 
@@ -1098,7 +1103,7 @@ Se $W_a = 1\,kg$, si ottengono $W_b, W_c$ e $W_d$. Mostra i principali passi dei
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Ball (object)|Ball]], [[Rope/String (object)|Rope/String]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Ball (object)|Ball]], [[Rope-String (object)|Rope/String]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1SvRoQp5fbHiIudscqoaVKfjZAP3tihU_/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1w6SatE4gxumwoazJWSo5D5hL_8xMqeV_/view)
 

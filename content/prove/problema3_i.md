@@ -41,6 +41,10 @@ presente nel problema.
 **p.1** — Schematic diagram of neutron cavity apparatus: mirror, absorber, detector
 ![[_attachments/Problema3_I/Problema3_I_p1_f1.png]]
 <!--fig:end-->
+**Topic:** [[Newtonian Mechanics]], [[Gravitation]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Mirror (object)|Mirror]]
 
 
 
@@ -66,17 +70,17 @@ crescente con $H$.
 
 <div class="qlang-split" data-lang="en"></div>
 
-2. (1.5) Calculate, according to classical physics, the minimum length $L_c$ of the cavity for which all neutrons with
-Vertical speeds outside the previous range, irrespective of the value of $z$, are absorbed by
+2. (1.5) According to classical physics, calculate the minimum length $L_c$ of the cavity for which all neutrons with
+vertical velocity outside the previous interval, regardless of the value of $z$, be absorbed by
 A. Use $v_x = 10\ \text{m s}^{-1}$ and $H = 50\ \mu\text{m}$.
-The neutron transmission rate $N(H)$ is measured in D. It is expected to increase steadily
-crescente con $H$.
+The neutron transmission rate $N(H)$ is measured in D. It is expected to increase ever more rapidly with $H$.
 
 **Topic:** [[Newtonian Mechanics]], [[Gravitation]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1oBBvTQt_or4yKgqF1m8b1NSLVXQT0SEE/view)
+**Answer:** **6,4·10⁻² m (6,4 cm)** \* · *doubtful answer: deduced and checked against the official solution*
 
 
 
@@ -122,29 +126,13 @@ i neutroni con questi valori di $S$ possono attraversare la cavità.
 
 <div class="qlang-split" data-lang="en"></div>
 
-3. (2.5) Calculate, according to classical physics, the rate $N_c(H)$ assuming that the neutrons enter the cavity with
-The vertical speed $v_z$ at a height $z$, assuming that all the values of $v_z$ and $z$ are equally likely.
+3. (2.5) According to classical physics, calculate the rate $N_c(H)$ assuming that the neutrons enter the cavity with
+Vertical velocity $v_z$ at an altitude $z$, assuming that all values of $v_z$ and $z$ are equally probable.
 
-Express the response as a function of $\rho$ which is the constant number of neutrons that, per unit of time, per unit of time
-The maximum height of the cavity is the maximum height of the cavity at the vertical speed $v_z$ and at the height $z$.
-The experimental results obtained by the Grenoble group are:
-In disagreement with previous predictions of classical physics,
-whereas the value of $N(H)$ shows sharp increases
-When $H$ crosses some critical height values $H_1$, $H_2$ $\dots$ (The
-Figure F-2 shows the trend schematically). Other
-In other words, the experiment showed that the vertical motion of the neutrons
-The rebound on the mirror is quantified. In the language of
-Bohr and Sommerfeld used to obtain energy levels
-The hydrogen atom, this can be described as follows:
-“L’azione $S$ di questi neutroni lungo la direzione verticale è un
-multiplo intero della costante di azione di Planck, $h$”. Here $S$ is defined by the integral
-$$S = \int p_z(z)\,dz = nh, \quad n = 1, 2, 3 \dots$$
-(Bohr-Sommerfeld quantization rule)
-where $p_z$ is the vertical component of the classical engine quantity and the integral is extended throughout the engine cycle. Just
-neutrons with these values of $S$ can pass through the cavity.
+Express the response as a function of $\rho$, which is the constant number of neutrons that, per unit time, per unit vertical velocity, per unit height, enter the cavity with vertical velocity $v_z$ and at height $z$. The experimental results obtained by the Grenoble group are inconsistent with previous predictions of classical physics; instead, they indicate that the value of $N(H)$ exhibits steep increases when $H$ passes through certain critical height values $H_1$, $H_2$, $\dots$ (Figure F-2 schematically shows its behavior). In other words, the experiment showed that the vertical motion of neutrons bouncing off the mirror is quantized. In the language of Bohr and Sommerfeld used to derive the energy levels of the hydrogen atom, this can be described as follows: “The action $S$ of these neutrons along the vertical direction is an integer multiple of Planck’s action constant, $h$.” Here, $S$ is defined by the integral $$S = \int p_z(z)\,dz = nh, \quad n = 1, 2, 3 \dots$$ (the Bohr-Sommerfeld quantization rule), where $p_z$ is the vertical component of the classical momentum and the integral is taken over the entire cycle of the motion. Only neutrons with these values of $S$ can pass through the cavity.
 
 <!--fig:start-->
-**p.2** — Grafico tasso trasmissione N(H) in funzione di H
+**p.2** — Graph of the transmission rate N(H) as a function of H
 ![[_attachments/Problema3_I/Problema3_I_p2_f2.png]]
 <!--fig:end-->
 
@@ -153,6 +141,7 @@ neutrons with these values of $S$ can pass through the cavity.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1oBBvTQt_or4yKgqF1m8b1NSLVXQT0SEE/view)
+**Answer:** **Nc(H) = (4/3)ρ√(2g)·H^(3/2)** \* · *doubtful answer: deduced and checked against the official solution*
 
 
 
@@ -182,16 +171,8 @@ dei livelli energetici.
 
 <div class="qlang-split" data-lang="en"></div>
 
-4. (2.5) Calculate the inversion heights $H_n$ and the energy levels $E_n$ (associated with vertical motion) using the following formula:
-The quantum-scale method is the Bohr-Sommerfeld quantum-scale method. Express the numerical result for $H_1$ in m and for $E_1$ in eV.
-La distribuzione uniforme iniziale $\rho$ dei neutroni all’ingresso cambia, durante l’attraversamento della lunga cavità,
-in a step-shaped distribution revealed in D (see Figure F-2). From now on, the case of
-a long cavity with a length $H < H_2$. According to classical physics, all neutrons with energy in the range
-The first question is whether the quantum physics is possible.
-neutron in the energy level $E_1$. The Heisenberg principle of determination, expressed in terms of the
-energy and time, this redistribution needs a minimum of motor time. The determination of the relative energy
-the vertical motion will be significant if the length of the cavity is small. This will lead to an expansion of the Community's
-energy levels.
+4. (2.5) Calculate the inversion heights $H_n$ and the energy levels $E_n$ (associated with vertical motion) using the
+Bohr-Sommerfeld quantization rule. Express the numerical result for $H_1$ in m and for $E_1$ in eV. The initial uniform distribution $\rho$ of neutrons at the entrance changes, during passage through the long cavity, into a step-shaped distribution revealed in D (see Figure F-2). Henceforth, for simplicity, consider the case of a long cavity with a length $H < H_2$. According to classical physics, all neutrons with energy within the interval considered in question 1 can pass through it; whereas according to quantum physics, this is possible only for neutrons that are in the energy level $E_1$. According to Heisenberg's uncertainty principle expressed in terms of energy and time, this redistribution requires a minimum time of motion. The uncertainty in energy associated with vertical motion will be significant if the length of the cavity is small. This phenomenon will give rise to a broadening of the energy levels.
 
 **Topic:** [[Modern-Quantum Physics]], [[Gravitation]]
 **Metodi:** [[Bohr Model & Quantization (metodo)|Bohr Model & Quantization]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -228,17 +209,10 @@ $$\int (1 - x)^{1/2}\,dx = -\frac{2(1 - x)^{3/2}}{3}$$
 
 <div class="qlang-split" data-lang="en"></div>
 
-5. The minimum motion time $t_q$ and the minimum cavity length $L_q$ required to observe the
-The first rapid increase in the number of neutrons in D. Use $v_x = 10\ \text{m s}^{-1}$.
-The following data:
-Costante di azione di Planck — $h = 6{.}63 \cdot 10^{-34}\ \text{J s}$
-The speed of light in vacuum  $c = 3{.}00 \cdot 10^{8}\ \text{m s}^{-1}$
-Carica elementare — $e = 1{.}60 \cdot 10^{-19}\ \text{C}$
-The mass of the neutron  $M = 1{.}67 \cdot 10^{-27}\ \text{kg}$
-The acceleration of gravity on Earth  $g = 9{.}81\ \text{m s}^{-2}$
+5. (2.0) Estimate the minimum motion time $t_q$ and the minimum length $L_q$ of the cavity required to observe the
+First rapid increase in the number of neutrons in D. Use $v_x = 10\ \text{m s}^{-1}$. Data: Planck constant — $h = 6{.}63 \cdot 10^{-34}\ \text{J s}$ Speed of light in vacuum — $c = 3{.}00 \cdot 10^{8}\ \text{m s}^{-1}$ Elementary charge — $e = 1{.}60 \cdot 10^{-19}\ \text{C}$ Neutron mass — $M = 1{.}67 \cdot 10^{-27}\ \text{kg}$ Acceleration due to gravity on Earth — $g = 9{.}81\ \text{m s}^{-2}$
 
-If necessary, use the following expression:
-$$\int (1 - x)^{1/2}\,dx = -\frac{2(1 - x)^{3/2}}{3}$$
+If necessary, use the expression: $$\int (1 - x)^{1/2}\,dx = -\frac{2(1 - x)^{3/2}}{3}$$
 
 **Topic:** [[Modern-Quantum Physics]], [[Gravitation]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[Kinematic Equations (metodo)|Kinematic Equations]]

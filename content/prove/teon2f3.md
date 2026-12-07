@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Brasile 2006 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/pipe-tube,object/sphere"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Brasile 2006 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/pipe-tube,object/sphere,topic/fluid-mechanics,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -30,45 +30,33 @@ alta. Descreva e justifique o fenômeno observado.
 **Topic:** [[Fluid Mechanics]], [[Rotational Dynamics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Sphere (object)|Sphere]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1ORfV_McefDmHhOPz43B-CFbqtO67bMAP/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 1  Uno studente in visita a un museo di scienze ha osservato un sistema in cui ci sono due tubi
-inclinati montati su una piattaforma che può ruotare attorno ad un asse verticale. I tubi sono
-E' un tubo completamente riempito da un unico liquido e ogni tubo contiene una sfera che è dipinta con
-diverso colore. La figura A rappresenta il sistema quando è in posizione fissa. I visitatori del museo possono
-girare l'insieme attraverso una manopola (non mostrata nella figura). La figura B mostra una visione
-istantanea di ciò che si osserva quando l'insieme ruota a una velocità angolare sufficiente $\omega$
-alto. Descrivere e giustificare il fenomeno osservato.
+Domanda 1 – Uno studente in visita a un museo delle scienze ha osservato un sistema in cui ci sono due tubi inclinati montati su una piattaforma che può ruotare attorno a un asse verticale. I tubi sono completamente riempiti dallo stesso liquido e ciascun tubo contiene una sfera dipinta di un colore diverso. La figura A rappresenta il sistema quando è fermo. I visitatori del museo possono far ruotare l'insieme tramite una manovella (non mostrata nella figura). La figura B mostra un'istantanea di ciò che si osserva quando l'insieme ruota con una velocità angolare $\omega$ sufficientemente elevata. Descriva e giustifichi il fenomeno osservato.
 
 **Topic:** [[Fluid Mechanics]], [[Rotational Dynamics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Sphere (object)|Sphere]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1ORfV_McefDmHhOPz43B-CFbqtO67bMAP/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 1  A student visiting a science museum observed a system in which there are two tubes
-slopes mounted on a platform that can rotate around a vertical axis. The pipes are
-They're completely filled with the same liquid and each tube contains a sphere that's painted with
-A different color. Figure A represents the system when it is stationary. Visitors to the museum can
-rotate the assembly through a crank (not shown in Figure). Figure B shows a view
-instantaneous of what is observed when the set rotates at a sufficiently angular speed $\omega$
-High. Describe and justify the observed phenomenon.
+Question 1 – A student visiting a science museum observed a system in which two inclined tubes are mounted on a platform that can rotate about a vertical axis. The tubes are completely filled with the same liquid, and each tube contains a sphere painted a different color. Figure A shows the system when it is at rest. Museum visitors can rotate the assembly by means of a crank (not shown in the figure). Figure B shows an instantaneous view of what is observed when the assembly rotates with an angular velocity $\omega$ that is sufficiently high. Describe and justify the phenomenon observed.
 
 **Topic:** [[Fluid Mechanics]], [[Rotational Dynamics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Sphere (object)|Sphere]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1ORfV_McefDmHhOPz43B-CFbqtO67bMAP/view)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Brasile 2006 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/pulley,object/rope-string"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Brasile 2006 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/pulley,object/rope-string,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -106,54 +94,33 @@ Ensino Médio
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Conservation of Energy (metodo)|Conservation of Energy]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pulley (object)|Pulley]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pulley (object)|Pulley]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1ORfV_McefDmHhOPz43B-CFbqtO67bMAP/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quesito 2 (esclusivo per gli studenti della prima classe) – In un cantiere è necessario abbassare pile di detriti utilizzando una scatola, una carrucola e un cavo. Il materiale deve lasciare il piano superiore con velocità nulla ed arrivare al piano terra, situato a $10{,}0\ \text{m}$ di distanza, anch’esso con velocità nulla. In ogni viaggio, la scatola trasporta $50{,}0\ \text{kg}$ di materiale e il cavo può rompersi se sottoposto a una tensione superiore a $2000\ \text{N}$. Si consideri uno schema che realizza il viaggio di discesa nel minor intervallo possibile, rispettando ancora la condizione di sicurezza che la tensione nel cavo non superi il 70% del suo valore di rottura.
+Domanda 2 (esclusiva per gli studenti del 1° anno) – In un cantiere è necessario far scendere cumuli di detriti usando una benna, una puleggia e un cavo. Il materiale deve lasciare il piano superiore con velocità nulla e arrivare al piano terra, situato $10{,}0\ \text{m}$ più in basso, anch'esso con velocità nulla. A ogni viaggio, la benna trasporta $50{,}0\ \text{kg}$ di materiale e il cavo utilizzato può rompersi se sottoposto a una tensione superiore a $2000\ \text{N}$. Si consideri uno schema che effettua il viaggio di discesa nel minor intervallo di tempo possibile, pur rispettando la condizione di sicurezza secondo cui la tensione nel cavo non deve superare il 70% del suo valore di rottura. In tale schema, quanto tempo richiede ogni viaggio di discesa? (Si considerino trascurabili le forze dissipative e le masse della puleggia, della benna e del cavo). LEGGERE ATTENTAMENTE LE ISTRUZIONI SOTTOSTANTI 1 - Questa prova è destinata esclusivamente agli studenti del 1° e del 2° anno della Scuola Secondaria di Secondo Grado. Contiene dodici domande. Ogni domanda vale 10 punti e la prova ha un totale di 80 punti (massimo otto domande risposte). 2 - Gli studenti del 1° anno possono scegliere liberamente otto domande da rispondere. Gli studenti del 2° anno rispondono alle otto domande non indicate come “esclusive per gli studenti del 1° anno”. 3 - Il Quaderno delle Risposte contiene istruzioni che devono essere lette attentamente prima dell'inizio della prova. 4 - Tutti i risultati numerici devono essere espressi in unità del Sistema Internazionale e seguendo le istruzioni specifiche della domanda. 5 - La durata di questa prova è di quattro ore; lo studente deve rimanere in aula per almeno sessanta minuti. Se necessario, e salvo diversa indicazione, usare: velocità della luce nel vuoto = $3{,}0\times10^8\ \text{m/s}$; accelerazione di gravità $g =10\ \text{m/s}^2$; velocità del suono nell'aria = $340\ \text{m/s}$; $1\ \text{atm} = 10^5\ \text{Pa}$; densità dell'acqua liquida = $1{,}00\ \text{g/cm}^3$; calore specifico dell'acqua liquida = $4{,}2\ \text{J/gK}$; calore specifico del ghiaccio = $2{,}1\ \text{J/g.K}$; calore latente di fusione del ghiaccio = $33\ \text{J/g}$; $\pi = 3$; $\sqrt{2} = 1{,}4$; $\sqrt{3} = 1{,}7$; $\text{sen}\,30^\circ = 0{,}5$; $\cos 30^\circ = 0{,}85$. LIVELLO II Scuola Secondaria di Secondo Grado 1° e 2° anni
 
-In questo schema, quanto tempo impiega ogni viaggio di discesa? (Si considerino trascurabili le forze dissipative e le masse della carrucola, della scatola e del cavo).
-
-LEGGI ATTENTAMENTE LE ISTRUZIONI DI SEGUITO
-1 - Questo compito è destinato esclusivamente agli studenti della prima e seconda classe del Liceo. Contiene dodici quesiti. Ogni quesito vale 10 punti e il compito ha un totale di 80 punti (massimo otto quesiti risolti).
-2 - Gli studenti della prima classe possono scegliere liberamente otto quesiti da risolvere. Gli studenti della seconda classe risolvono gli otto quesiti non contrassegnati come "esclusivi per studenti della prima classe".
-3 - Il quaderno delle risposte contiene istruzioni che devono essere lette con attenzione prima dell'inizio del compito.
-4 - Tutti i risultati numerici devono essere espressi in unità del Sistema Internazionale e seguire le istruzioni specifiche del quesito.
-5 - La durata di questo test è di quattro ore, e lo studente deve rimanere nella sala per almeno sessanta minuti.
-
-Se necessario, a meno che non sia diversamente indicato, utilizzare: velocità della luce nel vuoto = $3{,}0\times10^8\ \text{m/s}$; accelerazione di gravità $g =10\ \text{m/s}^2$; velocità del suono nell'aria = $340\ \text{m/s}$; $1\ \text{atm} = 10^5\ \text{Pa}$; densità dell'acqua liquida = $1{,}00\ \text{g/cm}^3$; calore specifico dell'acqua liquida = $4{,}2\ \text{J/gK}$; calore specifico del ghiaccio = $2{,}1\ \text{J/g.K}$; calore latente di fusione del ghiaccio = $33\ \text{J/g}$; $\pi = 3$; $\sqrt{2} = 1{,}4$; $\sqrt{3} = 1{,}7$; $\text{sen}\,30^\circ = 0{,}5$; $\cos 30^\circ = 0{,}85$.
-
-LIVELLO II
-Scuola Secondaria di II grado
-Prima e seconda superiore
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Conservation of Energy (metodo)|Conservation of Energy]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Pulley (object)|Pulley]], [[Rope-String (object)|Rope/String]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1ORfV_McefDmHhOPz43B-CFbqtO67bMAP/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 2 (exclusive for 1st-year students) – In a construction site, it is necessary to lower piles of debris using a bucket, a pulley, and a cable. The material must leave the upper floor with zero velocity and arrive at ground level, located $10{,}0\ \text{m}$ below, also with zero velocity. In each trip, the bucket carries $50{,}0\ \text{kg}$ of material and the cable may break if subjected to a tension exceeding $2000\ \text{N}$. Consider a scheme that performs the descent trip in the shortest possible time, while still satisfying the safety condition that the cable tension does not exceed 70% of its breaking strength.
+Question 2 (exclusive to 1st-year students) – In a construction project, it is necessary to lower piles of rubble using a bucket, a pulley, and a cable. The material must leave the upper floor with zero velocity and reach the ground floor, located $10{,}0\ \text{m}$ below, also with zero velocity. On each trip, the bucket transports $50{,}0\ \text{kg}$ of material, and the cable used may break if subjected to a tension greater than $2000\ \text{N}$. Consider a setup in which the downward trip is carried out in the shortest possible time interval while still satisfying the safety condition that the tension in the cable does not exceed 70% of its breaking strength. In this setup, how long does each downward trip take? (Assume dissipative forces and the masses of the pulley, the bucket, and the cable are negligible.) READ THE INSTRUCTIONS BELOW CAREFULLY 1 - This exam is intended exclusively for 1st- and 2nd-year high school students. It contains twelve questions. Each question is worth 10 points, and the exam has a total of 80 points (a maximum of eight questions answered). 2 - 1st-year students may freely choose eight questions to answer. 2nd-year students answer the eight questions not marked as "exclusive to 1st-year students". 3 - The Answer Booklet contains instructions that must be read carefully before the exam begins. 4 - All numerical results must be expressed in units of the International System of Units and in accordance with the specific instructions for the question. 5 - This exam lasts four hours, and the student must remain in the room for at least sixty minutes. If necessary, and unless otherwise indicated, use: speed of light in a vacuum = $3{,}0\times10^8\ \text{m/s}$; acceleration due to gravity $g =10\ \text{m/s}^2$; speed of sound in air = $340\ \text{m/s}$; $1\ \text{atm} = 10^5\ \text{Pa}$; density of liquid water = $1{,}00\ \text{g/cm}^3$; specific heat capacity of liquid water = $4{,}2\ \text{J/gK}$; specific heat capacity of ice = $2{,}1\ \text{J/g.K}$; latent heat of fusion of ice = $33\ \text{J/g}$; $\pi = 3$; $\sqrt{2} = 1{,}4$; $\sqrt{3} = 1{,}7$; $\text{sen}\,30^\circ = 0{,}5$; $\cos 30^\circ = 0{,}85$. LEVEL II High School, 1st and 2nd Years
 
-Under this scheme, how long does each descent trip take? (Neglect dissipative forces and the masses of the pulley, bucket, and cable.)
-
-READ THE INSTRUCTIONS BELOW CAREFULLY
-1 – This exam is exclusively for 1st- and 2nd-year high school students. It contains twelve questions. Each question is worth 10 points, and the exam has a total of 80 points (maximum eight questions answered).
-2 – 1st-year students may freely choose any eight questions to answer. 2nd-year students must answer the eight questions not marked as "exclusive for 1st-year students."
-3 – The Answer Booklet contains instructions that must be read carefully before starting the exam.
-4 – All numerical results must be expressed in SI units and according to the specific instructions given in each question.
-5 - The duration of this exam is four hours, and the student must remain in the examination room for at least sixty minutes.
-If necessary, and unless otherwise specified, use: speed of light in vacuum = $3{,}0\times10^8\ \text{m/s}$;
-acceleration due to gravity $g =10\ \text{m/s}^2$; speed of sound in air = $340\ \text{m/s}$; $1\ \text{atm} = 10^5\ \text{Pa}$;
-density of liquid water = $1{,}00\ \text{g/cm}^3$; specific heat capacity of liquid water = $4{,}2\ \text{J/gK}$;
-specific heat capacity of ice = $2{,}1\ \text{J/g.K}$; latent heat of fusion of ice = $33\ \text{J/g}$;
-$\pi = 3$; $\sqrt{2} = 1{,}4$; $\sqrt{3} = 1{,}7$; $\text{sen}\,30^\circ = 0{,}5$; $\cos 30^\circ = 0{,}85$.
-
-LEVEL II
-High School
-1st and 2nd years
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Conservation of Energy (metodo)|Conservation of Energy]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Pulley (object)|Pulley]], [[Rope-String (object)|Rope/String]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1ORfV_McefDmHhOPz43B-CFbqtO67bMAP/view)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Brasile 2006 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/wedge"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Brasile 2006 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/wedge,topic/newtonian-mechanics,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -175,12 +142,7 @@ através de pregos. (Se conveniente, use: $\tan(15^\circ)=0{,}27$; $\text{sen}(1
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 3 (esclusiva per la prima elementare)  Desiderate separare due tavole, A e B, della stessa massa
-$m=40\ \text{kg}$ con una conia C di massa scarsa e $30^\circ$ di apertura angolare, come illustrato in
-figura qui sotto. Il coefficiente di attrito statico tra tutte le superfici è $\mu=0{,}27$. Determina l'intensità
-della forza F minima da applicare alla cucina per avviare il movimento delle lastre nei casi in cui:
-le due lastre sono sciolte sulla superficie orizzontale e (b) la lastra A è fissata sulla superficie orizzontale
-attraverso i chiodi. (Se conveniente, utilizzare: $\tan(15^\circ)=0{,}27$; $\text{sen}(15^\circ)=0{,}26$; $\cos(15^\circ)=0{,}97$)
+Domanda 3 (riservata agli studenti del 1st Year) – Si vuole separare due piastre, A e B, di uguale massa $m=40\ \text{kg}$, utilizzando una cuneo C di massa trascurabile e apertura angolare $30^\circ$, come illustrato nella figura sottostante. Il coefficiente di attrito statico tra tutte le superfici è $\mu=0{,}27$. Determinare l'intensità della forza F minima da applicare al cuneo per avviare il moto delle piastre nei casi: (a) entrambe le piastre sono libere sulla superficie orizzontale e (b) la piastra A è fissata alla superficie orizzontale mediante chiodi. (Se opportuno, utilizzare: $\tan(15^\circ)=0{,}27$; $\text{sen}(15^\circ)=0{,}26$; $\cos(15^\circ)=0{,}97$)
 
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -190,12 +152,7 @@ attraverso i chiodi. (Se conveniente, utilizzare: $\tan(15^\circ)=0{,}27$; $\tex
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 3 (exclusive for 1st graders)  Do you want to separate two plates, A and B, of the same mass
-$m=40\ \text{kg}$ using a low-mass C wedge and $30^\circ$ angular opening as illustrated in
-Figure below. The static friction coefficient between all surfaces is $\mu=0{,}27$. Determine the intensity
-the minimum force F to be applied to the wedge to initiate the movement of the plates in cases: (a)
-both plates are loose on the horizontal surface and (b) plate A is fixed to the horizontal surface
-through nails. (If appropriate, use: $\tan(15^\circ)=0{,}27$; $\text{sen}(15^\circ)=0{,}26$; $\cos(15^\circ)=0{,}97$)
+Question 3 (exclusive to 1st-year students) – It is desired to separate two plates, A and B, of equal mass $m=40\ \text{kg}$ using a wedge C of negligible mass and angular opening $30^\circ$, as illustrated in the figure below. The coefficient of static friction between all surfaces is $\mu=0{,}27$. Determine the magnitude of the smallest force F that must be applied to the wedge to initiate the motion of the plates in the following cases: (a) both plates are loose on the horizontal surface; and (b) plate A is fixed to the horizontal surface by nails. (If convenient, use: $\tan(15^\circ)=0{,}27$; $\text{sen}(15^\circ)=0{,}26$; $\cos(15^\circ)=0{,}97$)
 
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -205,7 +162,7 @@ through nails. (If appropriate, use: $\tan(15^\circ)=0{,}27$; $\text{sen}(15^\ci
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Brasile 2006 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Brasile 2006 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -227,12 +184,7 @@ relação à sua temperatura de referência?
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 4 (esclusiva per studenti di prima elementare)  Una striscia bimetalica si forma sollevando due strisce
-di metalli distinti, di larghezza d. Al punto di riferimento $T_0$, le due strisce
-sono uguali $l_0$. Quando la temperatura aumenta di $\Delta T$ le strisce si curvano come mostra la
-figura qui sotto. Se $\alpha_1$ e $\alpha_2$ sono i coefficienti di dilatazione lineare di ogni metallo, determinare l'angolo di
-La cornice di $\theta$ in termini di $\Delta T$, $l_0$, $d$, $\alpha_1$ e $\alpha_2$. Cosa accadrebbe se la striscia bimetallica fosse raffreddata in
-Relazione alla sua temperatura di riferimento?
+Domanda 4 (esclusiva per gli studenti del 1° anno) – Una striscia bimetallica si forma saldando tra loro due sottili strisce di metalli diversi, ciascuna con larghezza d. Alla temperatura di riferimento $T_0$, le due strisce hanno la stessa lunghezza $l_0$. Quando la temperatura aumenta di $\Delta T$, le strisce si incurvano come mostra la figura sottostante. Siano $\alpha_1$ e $\alpha_2$ i coefficienti di dilatazione lineare di ciascun metallo; determina l'angolo di incurvamento $\theta$ in termini di $\Delta T$, $l_0$, $d$, $\alpha_1$ e $\alpha_2$. Cosa accadrebbe se la striscia bimetallica venisse raffreddata rispetto alla sua temperatura di riferimento?
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
@@ -242,12 +194,7 @@ Relazione alla sua temperatura di riferimento?
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 4 (exclusive to first-year students)  A bimetallic strip is formed by welding two strips
-Other, of a width of <= 600 mm, of a length > 600 mm At reference temperature $T_0$, the two strips
-have the same length $l_0$. When the temperature rises $\Delta T$ the strips curve as shown in Figure 1.
-Figure below. If $\alpha_1$ and $\alpha_2$ are the linear dilation coefficients of each metal, determine the angle of
-encurvamento $\theta$ em termos de $\Delta T$, $l_0$, $d$, $\alpha_1$ e $\alpha_2$. What would happen if the bimetallic strip was cooled in
-relative to its reference temperature?
+Question 4 (exclusive to 1st-year students) – A bimetallic strip is formed by welding together two thin strips of different metals, each having width d. At the reference temperature $T_0$, the two strips have the same length $l_0$. When the temperature rises by $\Delta T$, the strips bend as shown in the figure below. Let $\alpha_1$ and $\alpha_2$ be the linear expansion coefficients of each metal; determine the bending angle $\theta$ in terms of $\Delta T$, $l_0$, $d$, $\alpha_1$, and $\alpha_2$. What would happen if the bimetallic strip were cooled relative to its reference temperature?
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
@@ -257,7 +204,7 @@ relative to its reference temperature?
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Brasile 2006 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/prism"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Brasile 2006 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/prism,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -278,11 +225,7 @@ paralela ao eixo x?
 
 <div class="qlang-split" data-lang="it"></div>
 
-Question 5  In un laboratorio di ottica una fonte laser F di lunghezza d'onda $\lambda$ è regolata
-per far incidere il suo fascio sulla superficie curva di un prisma cilindrico di raggio R e indice di refrazione
-$n=\sqrt{2}$, come illustrato nella figura seguente. In che posizione deve essere collocato un secondo prisma,
-identico al primo, in modo che il fascio laser, dopo aver attraversato i due prismi, prosegua in una direzione
-parallela all'asse x?
+Domanda 5 – In un laboratorio di ottica, una sorgente laser F con lunghezza d'onda $\lambda$ è regolata in modo che il suo fascio incida sulla superficie curva di un prisma cilindrico di raggio R e indice di rifrazione $n=\sqrt{2}$, come illustrato nella figura sottostante. In quale posizione deve essere collocato un secondo prisma, identico al primo, affinché il fascio laser, dopo aver attraversato i due prismi, proceda in una direzione parallela all'asse x?
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]]
@@ -292,11 +235,7 @@ parallela all'asse x?
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 5  In an optical laboratory an F laser source of $\lambda$ wavelength is adjusted
-for its beam to strike the curved surface of a cylindrical prism of R radius and refractive index
-$n=\sqrt{2}$ as shown in the figure below. In which position shall a second prism be placed,
-The laser beam, after crossing the two prisms, continues in one direction.
-parallel to the x-axis?
+Question 5 – In an optics laboratory, a laser source F with wavelength $\lambda$ is adjusted so that its beam strikes the curved surface of a cylindrical prism with radius R and refractive index $n=\sqrt{2}$, as illustrated in the figure below. At what position should a second prism, identical to the first, be placed so that, after passing through both prisms, the laser beam travels in a direction parallel to the x-axis?
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]]
@@ -306,7 +245,7 @@ parallel to the x-axis?
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Brasile 2006 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/projectile"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Brasile 2006 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/projectile,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -330,14 +269,7 @@ trajetória no instante $t=t_s/2$ onde $t_s$ é o instante em que a partícula a
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 6  Ogni tratto curvilineo di una traiettoria può essere avvicinato da un arco di circonferenza.
-Questo fatto geometrico permette di definire la grandezza del raggio di curvatura $\rho$ in tutti i punti di qualsiasi curva.
-Quando si considera una particella in movimento, i moduli della sua velocità $v=v(t)$ e
-l'accelerazione centripede $a_{cp}=a_{cp}(t)$, data ogni istante $t$, si riferisce al raggio di curvatura della
-tragitto nella posizione della particella $\rho(t)$ attraverso l'espressione $a_{cp}=v^2/\rho$ (il movimento circolare è un caso
-in cui $\rho(t)=r$ è costante). Considerate una particella che viene lanciata dal terreno con una
-velocità iniziale di $v_0$ formando un angolo di $\theta_0$ con la orizzontale. Determina la curvatura del tuo cazzo
-la tragittoria all'istante $t=t_s/2$ dove $t_s$ è l'istante in cui la particella raggiunge la massima altezza.
+Domanda 6 – Ogni tratto curvilineo di una traiettoria può essere approssimato da un arco di circonferenza. Questo fatto geometrico consente di definire la grandezza raggio di curvatura $\rho$ in tutti i punti di qualsiasi curva. Fisicamente, quando si considera una particella in movimento, i moduli della sua velocità $v=v(t)$ e dell'accelerazione centripeta $a_{cp}=a_{cp}(t)$, dati in ogni istante $t$, sono legati al raggio di curvatura della traiettoria nella posizione della particella $\rho(t)$ mediante l'espressione $a_{cp}=v^2/\rho$ (il moto circolare è un caso particolare in cui $\rho(t)=r$ è costante). Si consideri una particella lanciata dal suolo con una velocità iniziale di $v_0$, formando un angolo di $\theta_0$ con l'orizzontale. Determinare il raggio di curvatura della sua traiettoria nell'istante $t=t_s/2$ in cui $t_s$ è l'istante in cui la particella raggiunge l'altezza massima.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -347,14 +279,7 @@ la tragittoria all'istante $t=t_s/2$ dove $t_s$ è l'istante in cui la particell
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 6  Each curved section of a trajectory can be approximated by an arc of circumference.
-This geometric fact allows the curvature radius magnitude $\rho$ to be defined at all points of any curve.
-Physically, when a moving particle is considered, its $v=v(t)$ speed modules and
-The centrifugal acceleration $a_{cp}=a_{cp}(t)$, given in each instant $t$, is related to the radius of curvature of the
-trajectory at the position of the particle $\rho(t)$ by the expression $a_{cp}=v^2/\rho$ (circular motion is a case
-particular where $\rho(t)=r$ is constant). Consider a particle that is thrown from the ground with a
-The initial speed of $v_0$ at an angle of $\theta_0$ to the horizontal. Determine the fucking curvature of your
-The mean time of the particle's trajectory is $t=t_s/2$ where $t_s$ is the moment when the particle reaches its maximum height.
+Question 6 – Each curvilinear segment of a trajectory can be approximated by an arc of a circle. This geometric fact makes it possible to define the quantity radius of curvature $\rho$ at all points of any curve. Physically, when a particle in motion is considered, the magnitudes of its velocity $v=v(t)$ and centripetal acceleration $a_{cp}=a_{cp}(t)$, given at each instant $t$, are related to the radius of curvature of the trajectory at the particle's position $\rho(t)$ through the expression $a_{cp}=v^2/\rho$ (circular motion is a special case in which $\rho(t)=r$ is constant). Consider a particle launched from the ground with an initial velocity of $v_0$, making an angle of $\theta_0$ with the horizontal. Determine the radius of curvature of its trajectory at the instant $t=t_s/2$, where $t_s$ is the instant at which the particle reaches its maximum height.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -364,7 +289,7 @@ The mean time of the particle's trajectory is $t=t_s/2$ where $t_s$ is the momen
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Brasile 2006 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="Brasile 2006 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -391,17 +316,7 @@ expressão no limite em que $l$ é muito maior que $h$?
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 7  Due studenti di fisica hanno scoperto che ci sono molte applicazioni per cellulari che possono
-che potrebbero essere utilizzati per esplorare fenomeni e concetti fisici e hanno deciso di fare qualche esperimento. O
-La prima applicazione, che chiameremo generatore di suono, fa emere un'onda sonora di
-frequenza f regolabile. La seconda applicazione, che chiameremo decibelímetro, è in grado di misurare la velocità di
-l'intensità dell'onda sonora. Usando un cellulare come generatore (G) e un altro come rilevatore di onde
-I bambini hanno iniziato a fare le loro ricerche e hanno iniziato a studiare su un piano di una palestra vuota.
-il altoparlante G e il microfono D sarebbero uguali. La figura seguente illustra l'arredamento sperimentale
-con cui hanno lavorato. Se l'esperimento è fatto nel centro del ginnastico, è possibile disprezzare tutte le riflessioni
-il suono, eccetto quello che si verifica sul piano liscio del palestra. (a) Indicare la condizione per la rilevazione di un
-interferenza costruttiva in D in termini di $f$, $h$, $l$ e velocità del suono $v$. (b) Come sta questa
-espressione al limite in cui $l$ è molto superiore a $h$?
+Domanda 7 – Due studentesse di fisica hanno scoperto che esistono molte applicazioni per cellulari che possono essere usate per esplorare fenomeni e concetti fisici, e hanno deciso di fare alcuni esperimenti. La prima applicazione, che chiameremo Generatore di Suono, fa sì che il cellulare emetta un'onda sonora di frequenza f regolabile. La seconda applicazione, che chiameremo Decibelmetro, è in grado di misurare l'intensità dell'onda sonora. Usando un cellulare come Generatore (G) e un altro come rilevatore di onde sonore (D), le studentesse li hanno posizionati accanto al pavimento di una palestra vuota, assicurandosi che l'altezza dell'altoparlante di G e del microfono di D fosse la stessa. La figura sottostante illustra la disposizione sperimentale con cui hanno lavorato. Se l'esperimento viene condotto al centro della palestra, è possibile trascurare tutte le riflessioni del suono, tranne quella che avviene sul pavimento liscio della palestra. (a) Scrivi la condizione per la rilevazione di un'interferenza costruttiva in D in termini di $f$, $h$, $l$ e della velocità del suono $v$. (b) Come diventa questa espressione nel limite in cui $l$ è molto maggiore di $h$?
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Superposition Principle (metodo)|Superposition Principle]], [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
@@ -411,17 +326,7 @@ espressione al limite in cui $l$ è molto superiore a $h$?
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 7  Two physics students discovered that there are many mobile apps that can
-They decided to do some experiments. O
-The first application, which we'll call Sound Generator, makes the phone emit a sound wave of
-adjustable frequency f. The second application, which we'll call decibelimeter, is capable of measuring the
-the intensity of the sound wave. Using one cell phone as a generator (G) and another as a wave detector
-The students placed them next to the floor of an empty gym, making sure that the height of the
-The G speaker and the D microphone were the same. The figure below illustrates the experimental arrangement
-who they've worked with. If the experiment is done in the middle of the gym, it's possible to disregard all reflections.
-sound, except that which occurs on the smooth floor of the gym. (a) Write down the condition for detecting a
-constructive interference in D in terms of $f$, $h$, $l$ and sound speed $v$. (b) What is the status of this
-the expression at the limit where $l$ is much higher than $h$?
+Question 7 – Two physics students discovered that there are many mobile phone applications that can be used to explore physical phenomena and concepts, and they decided to carry out some experiments. The first application, which we will call Sound Generator, makes the phone emit a sound wave with adjustable frequency f. The second application, which we will call Decibel Meter, is capable of measuring the intensity of the sound wave. Using one phone as the Generator (G) and another as a sound wave detector (D), the students positioned them next to the floor of an empty gymnasium, making sure that the heights of the speaker on G and the microphone on D were equal. The figure below illustrates the experimental setup they used. If the experiment is carried out at the center of the gymnasium, it is possible to neglect all sound reflections except the one that occurs at the smooth floor of the gymnasium. (a) Write the condition for constructive interference to be detected at D in terms of $f$, $h$, $l$, and the speed of sound $v$. (b) What does this expression become in the limit where $l$ is much greater than $h$?
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Superposition Principle (metodo)|Superposition Principle]], [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
@@ -431,7 +336,7 @@ the expression at the limit where $l$ is much higher than $h$?
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="Brasile 2006 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/gas,object/cylinder,object/piston"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="Brasile 2006 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/gas,object/cylinder,object/piston,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -455,14 +360,7 @@ estado de equilíbrio. Qual a massa de gelo que se funde neste processo?
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 8  Una certa porzione di gas ideale è chiusa nella camera formata da un pistone accoppiato a
-un cilindro verticale. Inizialmente, la posizione del pistone è mantenuta fissa attraverso un pino in modo che la
-la pressione iniziale del gas è $p_0=1{,}00\ \text{atm}$ e il suo volume è $5{,}00$ litri. La pressione esterna del pistone $p_\text{ext}=10{,}0\ \text{atm}$
-è dato dalla somma della pressione atmosferica e della pressione esercitata da una massa m che è sostenuta su
-superficie esterna. Le pareti del cilindro sono diatermico e l'insieme è parzialmente immerso in
-Un miscela di acqua e ghiaccio in equilibrio tra loro e con l'atmosfera (tutti i sottosistemi sono in
-temperatura $0\ ^\circ\text{C}$). A un certo punto, il pino viene rimosso e si aspetta che il sistema raggiunga un nuovo
-stato di equilibrio. Che massa di ghiaccio si fonde in questo processo?
+Domanda 8 – Una certa porzione di gas ideale è racchiusa nella camera formata da un pistone accoppiato a un cilindro verticale. Inizialmente, la posizione del pistone è mantenuta fissa mediante un perno, in modo che la pressione iniziale del gas sia $p_0=1{,}00\ \text{atm}$ e il suo volume sia $5{,}00$ litri. La pressione esterna al pistone $p_\text{ext}=10{,}0\ \text{atm}$ è data dalla somma della pressione atmosferica e della pressione esercitata da una massa m che poggia sulla sua superficie esterna. Le pareti del cilindro sono diatermiche e l'insieme è parzialmente immerso in una miscela di acqua e ghiaccio in equilibrio tra loro e con l'atmosfera (tutti i sottosistemi sono alla temperatura di $0\ ^\circ\text{C}$). In un certo momento, il perno viene rimosso e si prevede che il sistema raggiunga un nuovo stato di equilibrio. Qual è la massa di ghiaccio che si fonde in questo processo?
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -472,14 +370,7 @@ stato di equilibrio. Che massa di ghiaccio si fonde in questo processo?
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 8  A certain portion of the ideal gas is enclosed in the chamber formed by a piston coupled to the
-a vertical cylinder. Initially, the piston position is held fixed by a pin so that the piston is
-The gas is of a starting pressure of $p_0=1{,}00\ \text{atm}$ and its volume of $5{,}00$ litres. The external pressure of the piston $p_\text{ext}=10{,}0\ \text{atm}$
-is given by the sum of the atmospheric pressure and the pressure exerted by a mass m that is supported on its
-the external surface. The cylinder walls are diathermic and the assembly is partially immersed in
-The first is that the water and ice mix are in balance with each other and with the atmosphere (all subsystems are in the same
-The temperature of the test chemical is $0\ ^\circ\text{C}$. At some point, the pine is removed and the system is expected to reach a new
-the state of balance. What mass of ice does this process melt?
+Question 8 – A certain portion of an ideal gas is confined within the chamber formed by a piston attached to a vertical cylinder. Initially, the piston's position is held fixed by a pin such that the initial pressure of the gas is $p_0=1{,}00\ \text{atm}$ and its volume is $5{,}00$ liters. The external pressure on the piston, $p_\text{ext}=10{,}0\ \text{atm}$, is given by the sum of the atmospheric pressure and the pressure exerted by a mass m resting on its outer surface. The walls of the cylinder are diathermic, and the assembly is partially immersed in a mixture of water and ice that is in equilibrium with itself and with the atmosphere (all subsystems are at a temperature of $0\ ^\circ\text{C}$). At a certain moment, the pin is removed, and the system is expected to reach a new equilibrium state. What is the mass of ice that melts in this process?
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -489,7 +380,7 @@ the state of balance. What mass of ice does this process melt?
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="Brasile 2006 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/block"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="Brasile 2006 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/block,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -509,10 +400,7 @@ na parte circular da pista.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 9 (esclusiva per la prima elementare)  Un blocco di massa m viene abbandonato dal riposo
-dal punto B in un binario liscio, parallelo a un piano verticale, che comprende un tratto curvo dato da un
-circolo di raggio R, come illustrato nella figura seguente. Descrivi il movimento del blocco dopo che è entrato
-sulla parte circolare della pista.
+Domanda 9 (esclusiva per gli studenti del 1st Year) – Un blocco di massa m viene lasciato partire da fermo dal punto B su una pista liscia, parallela a un piano verticale, la quale comprende un tratto curvo costituito da un cerchio di raggio R, come illustrato nella figura sottostante. Descrivi il moto del blocco dopo che entra nella parte circolare della pista.
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -522,10 +410,7 @@ sulla parte circolare della pista.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 9 (exclusive to 1st graders)  A block of mass m is abandoned from rest
-point B on a smooth track parallel to a vertical plane, including a curved section given by a
-R-ray circle as shown in Figure 1. Describe the movement of the block after it enters
-the circular part of the track.
+Question 9 (exclusive to first-year students) – A block of mass m is released from rest at point B on a smooth track parallel to a vertical plane; the track includes a curved section that is part of a circle of radius R, as illustrated in the figure below. Describe the motion of the block after it enters the circular part of the track.
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -535,7 +420,7 @@ the circular part of the track.
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="Brasile 2006 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/wheel,object/rod"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="Brasile 2006 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/wheel,object/rod,topic/newtonian-mechanics,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -555,10 +440,7 @@ com velocidade de $200\ \text{mm/s}$ para a direita, qual a velocidade do colar 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 10  La figura mostra parte del funzionamento di una macchina. Il cerchio rappresenta una ruota
-che ruota senza scivolare su un binario fisso orizzontale. La biella BC è articolata alla ruota al punto B e a
-colletto C che scivola lungo un'asse fissa verticale. Il momento in cui il centro della ruota A si sposta
-con velocità $200\ \text{mm/s}$ a destra, qual è la velocità del colletto C?
+Domanda 10 – La figura mostra una parte del funzionamento di una macchina. Il cerchio rappresenta una ruota che rotola senza strisciare su un binario orizzontale fisso. La biella BC è articolata alla ruota nel punto B e a un collare C che scorre lungo un asse verticale fisso. Nel momento in cui il centro della ruota A si sposta verso destra con una velocità di $200\ \text{mm/s}$, qual è la velocità del collare C?
 
 **Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]]
 **Metodi:** [[Vector Decomposition (metodo)|Vector Decomposition]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -568,10 +450,7 @@ con velocità $200\ \text{mm/s}$ a destra, qual è la velocità del colletto C?
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 10  The figure shows part of the operation of a machine. The circle represents a wheel
-which rolls without slipping on a fixed horizontal track. The BC beam is articulated to the wheel at point B and a
-C-collar that slides along a fixed vertical axis. The moment the center of the wheel A moves
-With a speed of $200\ \text{mm/s}$ to the right, what is the speed of the C-collar?
+Question 10 – The figure shows part of the operation of a machine. The circle represents a wheel that rolls without slipping on a fixed horizontal rail. The connecting rod BC is hinged to the wheel at point B and to a collar C that slides along a fixed vertical shaft. At the instant when the center of the wheel A moves to the right with a speed of $200\ \text{mm/s}$, what is the speed of the collar C?
 
 **Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]]
 **Metodi:** [[Vector Decomposition (metodo)|Vector Decomposition]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -581,7 +460,7 @@ With a speed of $200\ \text{mm/s}$ to the right, what is the speed of the C-coll
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="Brasile 2006 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/atom,object/magnetic-dipole"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="Brasile 2006 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/atom,object/magnetic-dipole,topic/magnetism,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -610,19 +489,7 @@ $p=3/4$. Qual a probabilidade de um grupo de 6 átomos apresentar a magnetizaç�
 
 <div class="qlang-split" data-lang="it"></div>
 
-Questione 11  La paramagnetismo dei materiali può essere spiegata dal comportamento dell'allineamento o
-non dei momenti di dipolo magnetico dei loro atomi. In altre parole, in una convenzione in cui il
-L'asse cartesiano z punta verso l'alto, il componente z del momento di dipolo magnetico può assumere
-solo i valori $+\mu_0$ (alto) o $-\mu_0$ (basso), dove $\mu_0$ è l'intensità del momento di dipolo
-magnetico di ogni atomo. In assenza di campo magnetico esterno, i momenti di dipolo magnetico
-Le dimensioni degli atomi sono orientate al caso in modo che la magnetizzazione M del sistema, data dalla somma dei
-Momenti di dipolo magnetici, è nulla. In presenza di un campo magnetico che punta in direzione z, M
-E' diverso da zero, perché i dipoli magnetici tendono ad allinearsi con il campo esterno. Nel frattempo, il
-L'allineamento non è totale, poiché oltre all'interazione con il campo, ci sono interazioni termiche che favoriscono la
-- Non sono un problema. In materiali paramagnetistici, l'intensità del campo esterno B e la temperatura T
-determinano la probabilità di allineamento di un dipolo magnetico con il campo. Considerate una
-una situazione in cui la probabilità che un dipolo magnetico si orienti in direzione del campo è
-$p=3/4$. Qual è la probabilità che un gruppo di 6 atomi abbia la magnetizzazione $M=2\mu_0$?
+Domanda 11 – Il paramagnetismo dei materiali può essere spiegato dal comportamento di allineamento o meno dei momenti di dipolo magnetico dei loro atomi. In modo semplificato, in una convenzione in cui l'asse cartesiano z punta verso l'alto, la componente z del momento di dipolo magnetico può assumere solo i valori $+\mu_0$ (verso l'alto) o $-\mu_0$ (verso il basso), dove $\mu_0$ è l'intensità del momento di dipolo magnetico di ciascun atomo. In assenza di un campo magnetico esterno, i momenti di dipolo magnetico degli atomi sono orientati casualmente, cosicché la magnetizzazione M del sistema, data dalla somma dei momenti di dipolo magnetico, è nulla. In presenza di un campo magnetico diretto lungo l'asse z, M è diversa da zero, poiché i dipoli magnetici tendono ad allinearsi con il campo esterno. Tuttavia, l'allineamento non è totale, poiché, oltre all'interazione con il campo, vi sono interazioni termiche che favoriscono il disordine. Nei materiali paramagnetici, l'intensità del campo esterno B e la temperatura T determinano la probabilità che un dipolo magnetico si allinei con il campo. Si consideri una determinata situazione in cui la probabilità che un dipolo magnetico si orienti nella direzione del campo è $p=3/4$. Qual è la probabilità che un gruppo di 6 atomi presenti la magnetizzazione $M=2\mu_0$?
 
 **Topic:** [[Magnetism]], [[Thermodynamics]]
 **Metodi:** [[Statistical Averaging (metodo)|Statistical Averaging]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -632,11 +499,17 @@ $p=3/4$. Qual è la probabilità che un gruppo di 6 atomi abbia la magnetizzazio
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 11 – The paramagnetism of materials can be explained by the behavior of alignment or non-alignment of the magnetic dipole moments of their atoms. Simplified, in a convention where the Cartesian z-axis points upward, the z-component of the magnetic dipole moment can only take the values $+\mu_0$ (upward) or $-\mu_0$ (downward), where $\mu_0$ is the magnitude of the magnetic dipole moment of each atom. In the absence of an external magnetic field, the magnetic dipole moments of the atoms are randomly oriented, so that the magnetization M of the system, given by the sum of the magnetic dipole moments, is zero. In the presence of a magnetic field pointing in the z-direction, M differs from zero because the magnetic dipoles tend to align with the external field. However, alignment is not complete, since in addition to interaction with the field, there are thermal interactions that favor disorder. In paramagnetic materials, the strength of the external magnetic field B and the temperature T determine the probability of alignment of a magnetic dipole with the field. Consider a certain situation in which the probability that a magnetic dipole aligns along the direction of the field is $p=3/4$. What is the probability that a group of 6 atoms exhibits magnetization $M=2\mu_0$?
+Question 11 – The paramagnetism of materials can be explained by the behavior of whether or not the magnetic dipole moments of their atoms align. Simply put, in a convention in which the z Cartesian axis points upward, the z-component of the magnetic dipole moment can take only the values $+\mu_0$ (upward) or $-\mu_0$ (downward), where $\mu_0$ is the magnitude of the magnetic dipole moment of each atom. In the absence of an external magnetic field, the magnetic dipole moments of the atoms are oriented randomly, so the magnetization M of the system, given by the sum of the magnetic dipole moments, is zero. In the presence of a magnetic field pointing in the z-direction, M is nonzero because the magnetic dipoles tend to align with the external field. However, the alignment is not complete, since in addition to the interaction with the field, there are thermal interactions that favor disorder. In paramagnetic materials, the magnitude of the external field B and the temperature T determine the probability that a magnetic dipole aligns with the field. Consider a particular situation in which the probability that a magnetic dipole orients itself in the direction of the field is $p=3/4$. What is the probability that a group of 6 atoms has the magnetization $M=2\mu_0$?
+
+**Topic:** [[Magnetism]], [[Thermodynamics]]
+**Metodi:** [[Statistical Averaging (metodo)|Statistical Averaging]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Atom (object)|Atom]], [[Magnetic Dipole (object)|Magnetic Dipole]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ORfV_McefDmHhOPz43B-CFbqtO67bMAP/view)
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="Brasile 2006 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/tank-container"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="Brasile 2006 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/tank-container,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -653,38 +526,26 @@ gravidade e $\rho$ para a densidade da água.
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ORfV_McefDmHhOPz43B-CFbqtO67bMAP/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 12  Un recipiente contenente acqua ha una piccola apertura di sezione trasversale a
-situato a una profondità h e che è inizialmente bloccato da un tampone T, come riportato in figura
-- Sotto. Movendo e tenendo il tampone a una breve distanza $\Delta x$ verso il lato destro dell'acqua scarsa
-attraverso l'apertura, colpisce il tampone, collide inelasticamente e scorre verticalmente verso il basso. Determina (a) a
-velocità con cui l'acqua esce dall'apertura e (b) la forza esercitata dall'acqua nel tampone in termini di a, h,
-g e densità dell'acqua. Quando si esprimono i risultati, oltre alle dimensioni data, utilizzare g per accelerare la
-gravità e $\rho$ per la densità dell'acqua.
+Domanda 12 – Un recipiente contenente acqua presenta una piccola apertura di area della sezione trasversale a, posta a una profondità h e inizialmente bloccata da un tappo T, come mostrato nella figura sottostante. Spostando e tenendo il tappo a una piccola distanza $\Delta x$ verso destra, l'acqua zampilla attraverso l'apertura, raggiunge il tappo, urta in modo anelastico e scorre verticalmente verso il basso. Determinare (a) la velocità con cui l'acqua esce dall'apertura e (b) la forza esercitata dall'acqua sul tappo in termini di a, h, g e densità dell'acqua. Nel esprimere i risultati, oltre alle grandezze date, usare g per l'accelerazione di gravità e $\rho$ per la densità dell'acqua.
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ORfV_McefDmHhOPz43B-CFbqtO67bMAP/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 12  A water container has a small cross-sectional area opening to
-located at a depth of h and initially blocked by a T-tube, as shown in Figure
-Down there. Moving and holding the buffer a short distance $\Delta x$ to the right of the water
-through the opening, hits the buffer, collides inelastically and slides vertically down. Determine (a) the
-speed at which water exits the opening and (b) the force exerted by the water in the buffer in terms of a, h,
-g and water density. When expressing your results, in addition to the given quantities, use g to accelerate the
-gravity and $\rho$ for water density.
+Question 12 – A container holding water has a small opening with cross-sectional area a located at a depth h; initially, the opening is blocked by a plug T, as shown in the figure below. By moving and holding the plug a small distance $\Delta x$ to the right, water jets out through the opening, strikes the plug, collides inelastically with it, and flows vertically downward. Determine (a) the speed at which the water exits through the opening and (b) the force exerted by the water on the plug in terms of a, h, g, and the density of water. When expressing your results, in addition to the given quantities, use g for the acceleration due to gravity and $\rho$ for the density of water.
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ORfV_McefDmHhOPz43B-CFbqtO67bMAP/view)

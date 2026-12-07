@@ -10,6 +10,9 @@ pdf: gare di altri paesi/India/biologia/inbo2009-Q.pdf
 cluster: Meccanica
 n_problemi: '1'
 tags:
+  - topic/conservation-of-energy
+  - topic/thermodynamics
+  - topic/special-relativity
   - kg/prova
   - anno/2009
   - paese/India

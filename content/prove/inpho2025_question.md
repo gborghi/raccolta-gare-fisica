@@ -41,15 +41,15 @@ Calculate the value of $I$ for $n = 16$, and $h = 139\ \text{cm}$.
 **Topic:** [[Rotational Dynamics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Conservation of Energy (metodo)|Conservation of Energy]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Wheel (object)|Wheel]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Wheel (object)|Wheel]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1Qh7RFpF8h0BxAz3RAZaPMV9uPn04Kylt/view)
-**Risposta:** **a) I = 2mgh/(ω²·(1 + n/N)) − m·d²/(4·(1 + n/N)), con ω = 4πN/T (la forma con W è accettata) · b) I₁ = 3.99×10⁵ g·cm², I₂ = 4.06×10⁵ g·cm², I₃ = 3.94×10⁵ g·cm²; valore medio I = 4.00×10⁵ g·cm²**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1b6wJ5WZiZBtvm_87H5VWJAi8uKKwo42U/view)
+**Risposta:** **a) I = 2mgh/(ω²·(1 + n/N)) − m·d²/(4·(1 + n/N)), con ω = 4πN/T (la forma con W è accettata) · b) I₁ = 3.99×10⁵ g·cm², I₂ = 4.06×10⁵ g·cm², I₃ = 3.94×10⁵ g·cm²; valore medio I = 4.00×10⁵ g·cm²**
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**1. Le Cronache del Volano**
+**1. The Flywheel Chronicles**
 
 Nel seguente esperimento siamo interessati a determinare il momento di inerzia di un volante. Le estremità libere dell'asse di un montato di volante sono collocate all'interno di solvi alle entrambe le estremità, per supporti rigidi forniti sul muro (vedere diagramma di seguito). Il diametro dell'asse è $d = 2.72\ \text{cm}$. Il lavoro totale svolto dall'asse per superare l'attrito nelle due sollie per rotazione è $W$. Una corda senza massa, attaccata a una massa puntaria $m$, è strettamente rotata in $n$ (senza sovrapposizione) sull'asse. La corda si allontana dall'asse senza scivolare mentre la massa scende da un'altezza iniziale $h$. La lunghezza della corda è regolata in modo tale che quando la massa tocca il pavimento, la corda si stacca dall'asse.
 
@@ -75,9 +75,11 @@ Calcolare il valore di $I$ per $n = 16$ e $h = 139\ \text{cm}$.
 **Topic:** [[Rotational Dynamics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Conservation of Energy (metodo)|Conservation of Energy]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Wheel (object)|Wheel]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Wheel (object)|Wheel]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1Qh7RFpF8h0BxAz3RAZaPMV9uPn04Kylt/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1b6wJ5WZiZBtvm_87H5VWJAi8uKKwo42U/view)
+
+**Risposta:** **a) I = 2mgh/(ω²·(1 + n/N)) − m·d²/(4·(1 + n/N)), con ω = 4πN/T (la forma con W è accettata) · b) I₁ = 3.99×10⁵ g·cm², I₂ = 4.06×10⁵ g·cm², I₃ = 3.94×10⁵ g·cm²; valore medio I = 4.00×10⁵ g·cm²**
 
 
 
@@ -113,32 +115,29 @@ Calculate this maximum value of $\eta$.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gear (object)|Gear]], [[Coil (object)|Coil]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Qh7RFpF8h0BxAz3RAZaPMV9uPn04Kylt/view)
-**Risposta:** **a) ω_G = (4V_M/(πNBA))·1/(r/(XR) + X); ω_G è massima per X = √(r/R) · b) ⟨P_G⟩ = 8V_M²/(π²R·(r/(XR) + X)²); massima per X = √(r/R) · c) l'efficienza η = ⟨P_G⟩/⟨P_M⟩ è massima per X_max ≈ 1.52·√(r/R), con η_max ≈ 0.4**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1b6wJ5WZiZBtvm_87H5VWJAi8uKKwo42U/view)
+**Risposta:** **a) ω_G = (4V_M/(πNBA))·1/(r/(XR) + X); ω_G è massima per X = √(r/R) · b) ⟨P_G⟩ = 8V_M²/(π²R·(r/(XR) + X)²); massima per X = √(r/R) · c) l'efficienza η = ⟨P_G⟩/⟨P_M⟩ è massima per X_max ≈ 1.52·√(r/R), con η_max ≈ 0.4**
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**2. Giro: Rising delle macchine**
+**2. Gearminator: L'ascesa delle macchine**
 
-Si considera un "esperimento di pensiero" che coinvolge un motore a corrente continua e un generatore a corrente continua accoppiati meccanicamente attraverso una scatola di ingranaggi, operando in condizioni idealizzate, per esplorare la potenza di uscita e l'efficienza del sistema (vedere figura schematica qui sotto). Il montaggio schematico della casella di cambio è anche mostrato nella figura.
+Consideriamo un "esperimento mentale" che coinvolge un motore a corrente continua e un generatore a corrente continua accoppiati meccanicamente tramite un riduttore di velocità, operanti in condizioni idealizzate, al fine di esplorare la potenza erogata e l'efficienza del sistema (vedi la figura schematica qui sotto). Nella figura è mostrato anche il complesso del riduttore di velocità in forma schematica.
 
 <!--fig:start-->
-**Quesito 2**
+**Domanda 2**
 ![[INPhO2025_Question_p3_f1.png]]
 <!--fig:end-->
 
-Sia il motore che il generatore hanno un'area $N$ di buchi $A$ e ruotano in un campo magnetico uniforme di resistenza $B$. Come al solito, sia il motore che il generatore utilizzano commutatori (indicati dai blocchi blu) per invertire la direzione della corrente in ciascun braccio ogni mezzo ciclo, per garantire un'uscita unidirezionale. Il generatore è collegato a una resistenza esterna $R$ e il motore è alimentato da una tensione costante $V_M$ con una resistenza interna $r$. La casella di ingranaggi è idealizzata, senza perdita di energia a causa di attrito o altro, e senza scivolamento tra i denti delle engranaggi. Per un paio di ingranaggi di maglia, come indicato sopra, il rapporto di velocità angolare, noto anche come rapporto di ingranaggio $X$, è definito come:
-$$X = \frac{\omega_M}{\omega_G},$$
-dove $\omega_M$ e $\omega_G$ sono rispettivamente le velocità angolari del motore e del generatore. La potenza di uscita del generatore media temporanea e la potenza di ingresso del motore media temporanea, rispettivamente, su un ciclo completo, sono $\langle P_G\rangle$ e $\langle P_M\rangle$.
+Sia il motore sia il generatore hanno $N$ spire di area $A$ e ruotano in un campo magnetico uniforme di intensità $B$. Come di consueto, sia il motore sia il generatore utilizzano commutatori (indicati dai blocchi blu) per invertire la direzione della corrente in ciascun braccio ogni mezzo ciclo, al fine di garantire un'uscita unidirezionale. Il generatore è collegato a una resistenza esterna $R$, e il motore è azionato da una tensione costante $V_M$ con una resistenza interna $r$. Il riduttore di velocità è idealizzato: non vi sono perdite di energia dovute all'attrito o ad altri fattori, e non vi è slittamento tra i denti degli ingranaggi. Per una coppia di ingranaggi in presa, come mostrato sopra, il rapporto delle velocità angolari, noto anche come rapporto di trasmissione $X$, è definito come: $$X = \frac{\omega_M}{\omega_G},$$, dove $\omega_M$ e $\omega_G$ sono le velocità angolari del motore e del generatore, rispettivamente. Siano $\langle P_G\rangle$ e $\langle P_M\rangle$ la potenza di uscita media nel tempo del generatore e la potenza di ingresso media nel tempo del motore, rispettivamente, su un ciclo completo.
 
-a) [6 segni] Derivare l'espressione per $\omega_G$ in termini di $X, R, r$ e dei parametri forniti. Per i valori fissi di $r$ e $R$, determinare l'espressione di $X$ per la quale $\omega_G$ è massimo.
+(a) [6 punti] Deriva l'espressione di $\omega_G$ in funzione di $X, R, r$ e dei parametri dati. Per valori fissi di $r$ e $R$, determina l'espressione di $X$ per cui $\omega_G$ è massimo.
 
-b) [3 punti] Derivare l'espressione per la potenza di uscita del generatore $\langle P_G\rangle$ in termini di $X, R, r$ e dei parametri indicati. Per i valori fissi di $r$ e $R$, determinare l'espressione di $X$ per la quale $\langle P_G\rangle$ è massimo.
+(b) [3 punti] Deriva l'espressione della potenza di uscita del generatore $\langle P_G\rangle$ in funzione di $X, R, r$ e dei parametri dati. Per valori fissi di $r$ e $R$, determina l'espressione di $X$ per cui $\langle P_G\rangle$ è massima.
 
-c) [5 marchi] Per i valori fissi di $r$ e $R$, determinare la condizione su $X$ per la quale l'efficienza $\eta$ è massima, se
-$$\eta = \frac{\langle P_G\rangle}{\langle P_M\rangle}.$$
-Calcolare questo valore massimo di $\eta$.
+(c) [5 punti] Per valori fissi di $r$ e $R$, determina la condizione su $X$ per cui l'efficienza $\eta$ è massima, dove
+$$\eta = \frac{\langle P_G\rangle}{\langle P_M\rangle}.$$ Calcola questo valore massimo di $\eta$.
 
 **Topic:** [[Electromagnetic Induction]]
 **Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
@@ -146,6 +145,7 @@ Calcolare questo valore massimo di $\eta$.
 **Objects:** [[Gear (object)|Gear]], [[Coil (object)|Coil]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Qh7RFpF8h0BxAz3RAZaPMV9uPn04Kylt/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1b6wJ5WZiZBtvm_87H5VWJAi8uKKwo42U/view)
+**Risposta:** **a) ω_G = (4V_M/(πNBA))·1/(r/(XR) + X); ω_G è massima per X = √(r/R) · b) ⟨P_G⟩ = 8V_M²/(π²R·(r/(XR) + X)²); massima per X = √(r/R) · c) l'efficienza η = ⟨P_G⟩/⟨P_M⟩ è massima per X_max ≈ 1.52·√(r/R), con η_max ≈ 0.4**
 
 
 
@@ -177,8 +177,8 @@ $$X \equiv (24\,\text{L}, 224\,\text{K})$$
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Qh7RFpF8h0BxAz3RAZaPMV9uPn04Kylt/view)
-**Risposta:** **a) nei punti di pressione estrema vale T = (dT/dV)·V, quindi la tangente alla curva passa per l'origine degli assi; in X: OX = √(6² + 2.8²) ≈ 6.6 cm, e l'asse V forma con la tangente un angolo θ = arctan(2.8/6) ≈ 25°; l'asse T è perpendicolare all'asse V; sono accettabili due scelte dell'origine (O₁ e O₂, una per lato di X lungo la tangente), con il disegno delle soluzioni ufficiali · b) per O₁: P_max a V = 19.2 L, T = 640.0 K, p ≈ 2.7 atm (accettabile 2.4–2.8); per O₂: P_max a V = 5.2 L, T = 432.0 K, p ≈ 6.8 atm (accettabile 6.3–7.5)**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1b6wJ5WZiZBtvm_87H5VWJAi8uKKwo42U/view)
+**Risposta:** **a) nei punti di pressione estrema vale T = (dT/dV)·V, quindi la tangente alla curva passa per l'origine degli assi; in X: OX = √(6² + 2.8²) ≈ 6.6 cm, e l'asse V forma con la tangente un angolo θ = arctan(2.8/6) ≈ 25°; l'asse T è perpendicolare all'asse V; sono accettabili due scelte dell'origine (O₁ e O₂, una per lato di X lungo la tangente), con il disegno delle soluzioni ufficiali · b) per O₁: P_max a V = 19.2 L, T = 640.0 K, p ≈ 2.7 atm (accettabile 2.4–2.8); per O₂: P_max a V = 5.2 L, T = 432.0 K, p ≈ 6.8 atm (accettabile 6.3–7.5)**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -206,6 +206,8 @@ b) [3 punti] Per gli assi e l'origine disegnati, indicare il punto (s) sul grafi
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Qh7RFpF8h0BxAz3RAZaPMV9uPn04Kylt/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1b6wJ5WZiZBtvm_87H5VWJAi8uKKwo42U/view)
+
+**Risposta:** **a) nei punti di pressione estrema vale T = (dT/dV)·V, quindi la tangente alla curva passa per l'origine degli assi; in X: OX = √(6² + 2.8²) ≈ 6.6 cm, e l'asse V forma con la tangente un angolo θ = arctan(2.8/6) ≈ 25°; l'asse T è perpendicolare all'asse V; sono accettabili due scelte dell'origine (O₁ e O₂, una per lato di X lungo la tangente), con il disegno delle soluzioni ufficiali · b) per O₁: P_max a V = 19.2 L, T = 640.0 K, p ≈ 2.7 atm (accettabile 2.4–2.8); per O₂: P_max a V = 5.2 L, T = 432.0 K, p ≈ 6.8 atm (accettabile 6.3–7.5)**
 
 
 
@@ -284,65 +286,65 @@ Plot a suitable linear graph to analyze the data, and from the graph, identify w
 **Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
 **Objects:** [[Magnet (object)|Magnet]], [[Magnetic Dipole (object)|Magnetic Dipole]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1Qh7RFpF8h0BxAz3RAZaPMV9uPn04Kylt/view)
-**Risposta:** **a) orizzontale: A = orientazione II, B = orientazione III; verticale: C = orientazione I, D = orientazione IV; coordinate del magnetometro (x₀, y₀) = (−2 cm, −1 cm) · b) i. M1: B = 4·μ₀P′/(4πR³); M2: B = −6·μ₀P′w/(4πR⁴) · b) ii. grafico di ln|B| in funzione di ln R; il valore misurato di pendenza ha modulo 4.08, quindi B ∝ R⁻⁴ e l'insieme di dati appartiene a M2; intercetta ln(6P′wμ₀/(4π)) = −18.74 (la soluzione ufficiale scrive nel testo pendenza e intercetta senza segno, 4.08 e 18.74, per refuso: il suo grafico riporta −4.08 e −18.737); P′ = 1.21 A·m² (intervallo accettabile 1.00–2.00 A·m²)**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1b6wJ5WZiZBtvm_87H5VWJAi8uKKwo42U/view)
+**Risposta:** **a) orizzontale: A = orientazione II, B = orientazione III; verticale: C = orientazione I, D = orientazione IV; coordinate del magnetometro (x₀, y₀) = (−2 cm, −1 cm) · b) i. M1: B = 4·μ₀P′/(4πR³); M2: B = −6·μ₀P′w/(4πR⁴) · b) ii. grafico di ln|B| in funzione di ln R; il valore misurato di pendenza ha modulo 4.08, quindi B ∝ R⁻⁴ e l'insieme di dati appartiene a M2; intercetta ln(6P′wμ₀/(4π)) = −18.74 (la soluzione ufficiale scrive nel testo pendenza e intercetta senza segno, 4.08 e 18.74, per refuso: il suo grafico riporta −4.08 e −18.737); P′ = 1.21 A·m² (intervallo accettabile 1.00–2.00 A·m²)**
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**4. La scatola nera magnetica (MBB)**
+**4. La Scatola Nera Magnetica (MBB)**
 
-Un magnetometro è un sensore basato sull'effetto Hall che misura il campo magnetico nella sua posizione. Nella figura seguente, un magnetometro si trova da qualche parte all'interno di una "quadro nero magnetico" chiuso (che da ora in poi si riferirà a come MBB) di spessore trascurabile. Fig. - Cosa? (1) dà una vista in alto, dove il rettangolo rosso raffigura l'MBB. Il piano del rettangolo è preso come il piano delle coordinate $x$–$y$, con l'origine O presa nell'angolo superiore destro. La posizione sconosciuta del magnetometro è indicata dalle coordinate $(x_0, y_0)$. Ad esempio, potrebbe essere situato nella posizione segnata da $\odot$ all'interno dell'MBB. Si noti che la posizione effettiva del magnetometro all'interno del MBB può essere diversa da quella della figura; questo vale anche per tutte le figure successive di questo problema.
+Un magnetometro è un sensore basato sull'effetto Hall che misura il campo magnetico nel punto in cui si trova. Nella figura sottostante, un magnetometro è collocato da qualche parte all'interno di una "scatola nera magnetica" chiusa (che d'ora in poi chiameremo MBB) di spessore trascurabile. La Fig. (1) mostra una vista in pianta, in cui il rettangolo rosso rappresenta la MBB. Il piano del rettangolo è assunto come piano delle coordinate $x$–$y$, con l'origine O posta nell'angolo in alto a destra. La posizione sconosciuta del magnetometro è indicata dalle coordinate $(x_0, y_0)$. Ad esempio, potrebbe trovarsi nella posizione segnata da $\odot$ all'interno della MBB. Si noti che la posizione effettiva del magnetometro all'interno della MBB può essere diversa da quella mostrata nella figura; ciò vale anche per tutte le figure successive di questo problema.
 
 <!--fig:start-->
 **Quesito 4**
 ![[INPhO2025_Question_p5_f1.png]]
 <!--fig:end-->
 
-I componenti $B_x$, $B_y$ e $B_z$ del campo magnetico misurato dal magnetometro dipendono dalla forza e dall'orientamento del momento di dipolo magnetico, da un magnete posizionato nelle vicinanze e dalla distanza $R$ tra il centro del magnete e il magnetometro. L'effetto del campo magnetico terrestre è trascurato in tutto questo problema.
+Le componenti $B_x$, $B_y$ e $B_z$ del campo magnetico misurato dal magnetometro dipendono dall'intensità e dall'orientamento del momento di dipolo magnetico di un magnete posizionato nelle vicinanze, nonché dalla distanza $R$ tra il centro del magnete e il magnetometro. Nell'ambito di questo problema, l'effetto del campo magnetico terrestre viene trascurato.
 
-Vanya sta facendo un esperimento usando l'MBB. Deve prima localizzare la posizione esatta del magnetometro all'interno del MBB. Essa dispone di un magnete di prova cubico di lunghezza laterale $w = 10\ \text{mm}$ (vedi figura. (1)) e resistenza dipolare sconosciuta $\vec{P}$.
+Vanya sta conducendo un esperimento utilizzando l'MBB. Deve prima individuare la posizione esatta del magnetometro all'interno dell'MBB. Dispone di un magnete di prova cubico con lato di lunghezza $w = 10\ \text{mm}$ (vedi Fig. (1)) e con intensità del dipolo sconosciuta, pari a $\vec{P}$.
 
-Mette l'MBB su un tavolo di legno. Poi registra i valori del campo magnetico visualizzati dal magnetometro quando il magnete di prova viene spostato sia parallelo all'asse $y$ mantenendo il $x$ fisso (scansaggio verticale) sia parallelo all'asse $x$ mantenendo il $y$ fisso (scansaggio orizzontale) come mostrato nella figura. (2). Le magnitudini delle distanze, $r_x$ e $r_y$, misurate dal centro del magnete, sono anche illustrate nella figura.
+Ella colloca l'MBB su un tavolo di legno. Successivamente, registra i valori del campo magnetico visualizzati dal magnetometro mentre l'elettromagnete di prova viene spostato parallelamente all'asse $y$ mantenendo fisso $x$ (scansione verticale) oppure parallelamente all'asse $x$ mantenendo fisso $y$ (scansione orizzontale), come mostrato nella Fig. (2). Nella figura sono riportate anche le grandezze delle distanze, $r_x$ e $r_y$, misurate a partire dal centro dell'elettromagnete.
 
 <!--fig:start-->
-**Quesito 4**
+**Domanda 4**
 ![[INPhO2025_Question_p5_f2.png]]
 <!--fig:end-->
 
-Per ogni scansione, Vanya prova anche diversi orientamenti del magnete allineando il vettore del momento di dipole $\vec{P}$ sia parallelo che antiparallelo all'asse $y$ o all'asse $x$. Le differenti orientamenti (I a IV) sono illustrate nella figura. (3). Durante l'esperimento, supponiamo che la posizione del magnetometro e il centro del magnete siano alla stessa altezza (cioè le loro coordinate $z$ sono sempre le stesse).
+Per ciascuna scansione, Vanya prova anche diverse orientazioni del magnete allineando il vettore del momento di dipolo $\vec{P}$ in modo parallelo o antiparallelo all'asse $y$ oppure all'asse $x$. Le diverse orientazioni (I-IV) sono mostrate nella Fig. (3). Durante l'esperimento, si assuma che la posizione del magnetometro e il centro del magnete si trovino alla stessa altezza (ossia che le loro coordinate $z$ siano sempre uguali).
 
 <!--fig:start-->
-**Quesito 4**
+**Domanda 4**
 ![[INPhO2025_Question_p6_f1.png]]
 <!--fig:end-->
 
-I grafici in Fig. (4) mostrare la variazione del campo magnetico $B_x$ per quattro delle scansioni verticali e orizzontali (indicate da A, B, C, D) con determinate combinazioni di orientamenti.
+I grafici in Fig. (4) mostrano la variazione del campo magnetico $B_x$ per quattro delle scansioni verticali e orizzontali (indicate con A, B, C, D), con certe combinazioni delle orientazioni.
 
 <!--fig:start-->
-**Quesito 4**
+**Domanda 4**
 ![[INPhO2025_Question_p6_f2.png]]
 <!--fig:end-->
 
-(a) [7 punti] Sulla base dei diagrammi di cui sopra, identificare a quali orientamenti (I-IV) appartengono queste curve. Per indicare la risposta, compila la tabella della scheda. Determinare le coordinate $(x_0, y_0)$ della posizione del magnetometro. Devi giustificare le tue risposte.
+(a) [7 punti] Sulla base dei grafici sopra riportati, identifica a quali orientamenti (I-IV) appartengono queste curve. Per indicare la tua risposta, compila la tabella nel foglio delle risposte. Determina le coordinate $(x_0, y_0)$ della posizione del magnetometro. Devi giustificare le tue risposte.
 
-b) Vanya riceve due set magnetici cuboidi M1 e M2, ciascun costruito utilizzando due magneti cubi identici (di lunghezza laterale $w = 10\ \text{mm}$). Nel set M1, due magneti, ciascuno di momento di dipolo $P'$, sono uniti in una configurazione attraente. Nel set M2, i magneti sono uniti in una configurazione repulsiva utilizzando un adesivo forte. Pertanto, ogni set magnetico ha una lunghezza di $2w$ (come mostrato nella figura. (5)).
+(b) A Vanya vengono forniti due insiemi magnetici cuboidali, M1 e M2, ciascuno costruito utilizzando due magneti cubici identici (di lato $w = 10\ \text{mm}$). Nell'insieme M1, due magneti, ciascuno con momento di dipolo $P'$, sono uniti in una configurazione attrattrice. Nell'insieme M2, i magneti sono uniti in una configurazione repulsiva mediante un adesivo forte. Pertanto, ciascun insieme magnetico ha una lunghezza di $2w$ (come mostrato nella Fig. (5)).
 
 <!--fig:start-->
-**Quesito 4**
+**Domanda 4**
 ![[INPhO2025_Question_p7_f1.png]]
 <!--fig:end-->
 
-Vanya allinea l'asse centrale (XX' nella figura. (5)) di un insieme magnetico M1 o M2 in modo tale che l'asse centrale attraversare il magnetometro ed essere parallelo all'asse $x$. Una rappresentazione della configurazione è mostrata nella figura. 6. Tenendo la coordinata $y$ fissa a $y_0$, Vanya muove l'insieme magnetico parallelo all'asse $x$. La distanza dal magnetometro al punto medio dell'insieme magnetico è $R$. Per ciascuna posizione, misura la distanza $d_x$ (la distanza dalla superficie del MBB al bordo più vicino dell'insieme magnetico) e la corrispondente componente del campo magnetico, $B_x$.
+Vanya allinea l'asse centrale (XX' in Fig. (5)) di un insieme magnetico M1 o M2 in modo che l'asse centrale passi attraverso il magnetometro e sia parallelo all'asse $x$. Una rappresentazione della configurazione è mostrata in Fig. 6. Mantenendo fissa a $y_0$ la coordinata $y$, Vanya sposta l'insieme magnetico parallelamente all'asse $x$. La distanza dal magnetometro al punto medio dell'insieme magnetico è $R$. Per ciascuna posizione, misura la distanza $d_x$ (la distanza tra la faccia dell'MBB e il bordo più vicino dell'insieme magnetico) e la corrispondente componente del campo magnetico, $B_x$.
 
 <!--fig:start-->
-**Quesito 4**
+**Domanda 4**
 ![[INPhO2025_Question_p7_f2.png]]
 <!--fig:end-->
 
-i. [5 punti] Per $R \gg w$, ottenere espressioni per il campo magnetico netto $B$ al magnetometro dovuto a M1 e M2 in termini di $R$, $w$, $P'$ e altre costanti. Si può supporre che ogni singolo magnete possa essere modellato come una coppia di monopoli magnetici separati da una distanza $w$.
+i. [5 punti] Nel caso di $R \gg w$, ricava le espressioni per il campo magnetico netto $B$ al magnetometro dovuto a M1 e M2 in funzione di $R$, $w$, $P'$ e di altre costanti. Puoi supporre che ciascun magnete singolo possa essere modellato come una coppia di monopoli magnetici separati da una distanza $w$.
 
-ii. [10 punti] Un insieme di dati di Vanya è presentato nella tabella seguente.
+ii. [10 punti] Un insieme dei dati di Vanya è riportato nella tabella sottostante.
 
 | $d_x$ (cm) | $B_x$ ($\mu\text{T}$) | $d_x$ (cm) | $B_x$ ($\mu\text{T}$) |
 |---|---|---|---|
@@ -352,7 +354,7 @@ ii. [10 punti] Un insieme di dati di Vanya è presentato nella tabella seguente.
 | 2.7 | -855 | 3.7 | -447 |
 | 2.9 | -743 | 3.9 | -398 |
 
-Tracciare un grafico lineare adatto per analizzare i dati e, a partire dal grafico, identificare se i dati appartengono a M1 o M2. giustifica la tua risposta. Dal medesimo grafico lineare (o di un altro), calcolare $P'$ dei singoli magneti utilizzati per costruire l'insieme magnetico.
+Traccia un grafico lineare adeguato per analizzare i dati e, a partire dal grafico, determina se i dati appartengono a M1 o a M2. Giustifica la tua risposta. Dallo stesso grafico lineare (o da uno diverso), calcola $P'$ dei singoli magneti utilizzati nella costruzione del set magnetico.
 
 **Topic:** [[Magnetism]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -360,6 +362,7 @@ Tracciare un grafico lineare adatto per analizzare i dati e, a partire dal grafi
 **Objects:** [[Magnet (object)|Magnet]], [[Magnetic Dipole (object)|Magnetic Dipole]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1Qh7RFpF8h0BxAz3RAZaPMV9uPn04Kylt/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1b6wJ5WZiZBtvm_87H5VWJAi8uKKwo42U/view)
+**Risposta:** **a) orizzontale: A = orientazione II, B = orientazione III; verticale: C = orientazione I, D = orientazione IV; coordinate del magnetometro (x₀, y₀) = (−2 cm, −1 cm) · b) i. M1: B = 4·μ₀P′/(4πR³); M2: B = −6·μ₀P′w/(4πR⁴) · b) ii. grafico di ln|B| in funzione di ln R; il valore misurato di pendenza ha modulo 4.08, quindi B ∝ R⁻⁴ e l'insieme di dati appartiene a M2; intercetta ln(6P′wμ₀/(4π)) = −18.74 (la soluzione ufficiale scrive nel testo pendenza e intercetta senza segno, 4.08 e 18.74, per refuso: il suo grafico riporta −4.08 e −18.737); P′ = 1.21 A·m² (intervallo accettabile 1.00–2.00 A·m²)**
 
 
 
@@ -403,38 +406,36 @@ Similarly, the rays falling at $Q'$, at a distance $r'$, will be refracted by an
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1Qh7RFpF8h0BxAz3RAZaPMV9uPn04Kylt/view)
-**Risposta:** **a) f(r) = (1/k₀)·dφ/dr = n₂ sin θ₂ − n₁ sin θ₁ · b) φ(r) = ±k₂·(√(r² + f²) − f), con k₂ = k₀n₂ · c) n₁/u + n₂/v = n₂/f; per n₁ = n₂ si ottiene 1/u + 1/v = 1/f**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1b6wJ5WZiZBtvm_87H5VWJAi8uKKwo42U/view)
+**Risposta:** **a) f(r) = (1/k₀)·dφ/dr = n₂ sin θ₂ − n₁ sin θ₁ · b) φ(r) = ±k₂·(√(r² + f²) − f), con k₂ = k₀n₂ · c) n₁/u + n₂/v = n₂/f; per n₁ = n₂ si ottiene 1/u + 1/v = 1/f**
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**5. Metalli**
+**5. Metalens**
 
-Una meta-superficie è una struttura ottica bidimensionale e ultra-sottile costituita da un array di nano-elementi ottici spaziali (noto anche come meta-atomi) su una superficie piatta (tipolarmente una piastra di vetro ultra-sottile). La funzione primaria dei nanoelementi è quella di introdurre localmente un spostamento di fase $\phi(\vec{r})$ all'onda, incidente alla posizione $\vec{r}$. Questa funzione, $\phi(\vec{r})$, è chiamata il profilo di fase della meta-superficie. Metalens ha una meta-superficie circolare con una funzione di profilo di fase simmetrica circolare, $\phi(r)$, che dipende dalla distanza $r$ del punto dal centro dei metalens (vedere figura seguente). Questo tipo di metalene può essere utilizzato per concentrare i raggi paralleli in arrivo su un punto. A differenza delle normali lenti, i metalli sembreranno proprio come un disco circolare ultratinto.
+Una metasuperficie è una struttura ottica bidimensionale e ultratenue, costituita da un array di nanoelementi ottici disposti a distanze nanometriche (noti anche come metaatomi) su una superficie piana (tipicamente una lastra di vetro ultratenue). La funzione principale dei nanoelementi è introdurre localmente uno spostamento di fase $\phi(\vec{r})$ sull'onda incidente nella posizione $\vec{r}$. Questa funzione, $\phi(\vec{r})$, è detta profilo di fase della metasuperficie. La metalente presenta una metasuperficie circolare con una funzione di profilo di fase a simmetria circolare, $\phi(r)$, che dipende dalla distanza $r$ del punto dal centro della metalente (vedi la figura sottostante). Questo tipo di metalente può essere utilizzato per focalizzare in un punto i raggi paralleli in arrivo. A differenza delle lenti normali, la metalente avrà l'aspetto di un disco circolare ultratenue.
 
-Considerate due media omogenei di indici di rifrazione $n_1$ e $n_2$ separati da un metalene come mostrato nella figura seguente. Supponiamo che un fascio di onda piana si incida al punto Q (a distanza $r$ dal polo P) sulla meta-superficie ad un angolo $\theta_1$ dal mezzo 1. Supponiamo che i raggi che cadono a Q siano nel piano contenente PQ e nell'asse della lente (piano $x$-$z$). Questi raggi saranno rifrazionati ad un angolo $\theta_2$ nel mezzo 2. L'angolo di rifrazione $\theta_2$ dipende da $r$. Pertanto, la legge modificata di rifrazione per la meta-superficie può essere scritta come
-$$n_1 \sin\theta_1 - n_2 \sin\theta_2 = f(r)$$
-Allo stesso modo, i raggi che cadono a $Q'$, a una distanza $r'$, saranno rifracciati da un angolo $\theta'_2$.
+Si considerino due mezzi omogenei con indici di rifrazione $n_1$ e $n_2$, separati da una metalente come mostrato nella figura sottostante. Si supponga che un fascio di onda piana incida nel punto Q (a una distanza $r$ dal polo P) sulla metasuperficie con un angolo di $\theta_1$ rispetto al mezzo 1. Si assuma che i raggi che cadono in Q giacciano nel piano che contiene PQ e l'asse della lente (piano $x$-$z$). Tali raggi saranno rifratti con un angolo di $\theta_2$ nel mezzo 2. L'angolo di rifrazione $\theta_2$ dipende da $r$. Pertanto, la legge di rifrazione modificata per la metasuperficie può essere scritta come $$n_1 \sin\theta_1 - n_2 \sin\theta_2 = f(r)$$. Analogamente, i raggi che cadono in $Q'$, a una distanza $r'$, saranno rifratti con un angolo di $\theta'_2$.
 
 <!--fig:start-->
-**Quesito 5**
+**Domanda 5**
 ![[INPhO2025_Question_p8_f1.png]]
 <!--fig:end-->
 
-a) [8 punti] Trova $f(r)$ in termini di $\phi(r)$ e $k_o$, il numero d'onda dell'onda in entrata in vuoto. Per determinare $f(r)$, supponiamo che due raggi nel piano $x$-$z$ incidenti ad un angolo $\theta_1$ a due punti infinitesimalmente vicini, $r$ e $r + \Delta r$, siano refratti dallo stesso angolo $\theta_2$. Non è necessario derivare la forma funzionale esatta di $\phi(r)$ per questa parte.
+(a) [8 punti] Determina $f(r)$ in funzione di $\phi(r)$ e $k_o$, il numero d'onda dell'onda incidente nel vuoto. Per determinare $f(r)$, supponi che due raggi nel piano $x$-$z$, incidenti con un angolo $\theta_1$ in due punti infinitamente vicini, $r$ e $r + \Delta r$, vengano rifratti dello stesso angolo $\theta_2$. Per questa parte, non è necessario ricavare la forma funzionale esatta di $\phi(r)$.
 
-b) [4 punti] Derivare un'espressione per il profilo di fase $\phi(r)$, per convertire un fronte d'onda piano in fronte d'onda sferica, con la luce focalizzata su un punto F sull'asse (vedi figura seguente), che è a una distanza $f$ dal polo P.
+(b) [4 punti] Deriva un'espressione per il profilo di fase $\phi(r)$, per convertire un fronte d'onda piano in un fronte d'onda sferico, con la luce focalizzata in un punto F sull'asse (vedi la figura sottostante), che si trova a una distanza $f$ dal polo P.
 
 <!--fig:start-->
-**Quesito 5**
+**Domanda 5**
 ![[INPhO2025_Question_p9_f1.png]]
 <!--fig:end-->
 
-(c) [3 marchi] Considerare un metalene il cui profilo di fase è ottenuto nella parte (b). Per l'approssimazione paraxiale, derivare un'espressione per l'equazione dell'obiettivo, con distanza dell'oggetto $u$ e distanza dell'immagine $v$, con distanza focale $f$ (vedere figura seguente).
+(c) [3 punti] Si consideri una metalente il cui profilo di fase è ottenuto nella parte (b). Nell'ambito dell'approssimazione parassiale, si ricavi un'espressione per l'equazione della lente, con distanza dell'oggetto $u$ e distanza dell'immagine $v$, e distanza focale $f$ (vedi la figura sottostante).
 
 <!--fig:start-->
-**Quesito 5**
+**Domanda 5**
 ![[INPhO2025_Question_p9_f2.png]]
 <!--fig:end-->
 
@@ -444,3 +445,4 @@ b) [4 punti] Derivare un'espressione per il profilo di fase $\phi(r)$, per conve
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1Qh7RFpF8h0BxAz3RAZaPMV9uPn04Kylt/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1b6wJ5WZiZBtvm_87H5VWJAi8uKKwo42U/view)
+**Risposta:** **a) f(r) = (1/k₀)·dφ/dr = n₂ sin θ₂ − n₁ sin θ₁ · b) φ(r) = ±k₂·(√(r² + f²) − f), con k₂ = k₀n₂ · c) n₁/u + n₂/v = n₂/f; per n₁ = n₂ si ottiene 1/u + 1/v = 1/f**

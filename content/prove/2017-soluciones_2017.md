@@ -10,6 +10,9 @@ pdf: gare di altri paesi/Spagna/Samanca-locali/2017 soluciones_2017.pdf
 cluster: Meccanica
 n_problemi: '3'
 tags:
+  - topic/newtonian-mechanics
+  - topic/conservation-of-energy
+  - topic/electrostatics
   - kg/prova
   - anno/2017
   - paese/Spagna

@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2026 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2026 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -96,64 +96,17 @@ Stating the correct solution
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 1 Cartografia costiera (problema a scelta multipla)
-(5,0 punti)
-(Gruppo di problemi della Olimpiade di Fisica - Stefan Petersen)
+Problema 1 Mappatura costiera (problema a scelta multipla) (5,0 punti) (Gruppo di problemi dell'Olimpiade di Fisica - Stefan Petersen) Utilizzando laser montati su aeromobili, è possibile mappare le acque costiere. A tal fine, vengono empulsi laser brevi in varie direzioni; tali impulsi vengono riflessi diffusamente in parte sulla superficie dell'acqua e in parte sul fondale marino. Di conseguenza, una parte della luce emessa ritorna all'aeromobile, dove viene rilevata ed elaborata. Si consideri un aeromobile che vola a quota costante lungo una striscia costiera. Il grafico seguente mostra l'intensità del segnale del segnale riflesso di un impulso laser in funzione del tempo. L'origine dei tempi è scelta in modo che venga mostrato l'intero segnale riflesso. Si assuma che l'impulso laser colpisca la superficie dell'acqua con un angolo di incidenza (misurato rispetto alla normale) pari a $40^\circ$ e che l'indice di rifrazione dell'acqua sia 1,33. Fig. 1. Illustrazione della mappatura con un laser (fonte dell'immagine: GEUS). Tempo in ns Intensità del segnale in unità arbitrarie Fig. 2. Intensità del segnale in funzione del tempo (il punto $t = 0$ è arbitrario). Quanto è profonda l'acqua nel luogo indagato? A 2,7 m B 3,1 m C 4,1 m D 6,1 m Soluzione Calcoli e spiegazioni La differenza di tempo $\Delta t \approx 60$ ns $- 29$ ns = 31 ns tra i due massimi nella curva dell'intensità del segnale corrisponde al tempo che il raggio luminoso impiega nell'acqua per percorrere la distanza dalla superficie dell'acqua al fondale e ritorno. L'angolo $\beta$ del raggio luminoso nell'acqua (misurato rispetto alla normale) è, secondo la legge di rifrazione di Snell, dato da (cfr. Fig. 3) $$\beta = \arcsin\left(\frac{1}{n}\sin\alpha\right) = 28{,}9^\circ,$$ (1.1), dove $\alpha = 40{,}0^\circ$ è l'angolo di incidenza del raggio luminoso. $d$ $\alpha$ $\beta$ Fondo marino Fig. 3. Schizzo del percorso del raggio. La distanza percorsa dalla luce nell'acqua durante il tempo $\Delta t$ è $\frac{c\,\Delta t}{n}$, dove $n = 1{,}33$ indica l'indice di rifrazione dell'acqua. Da ciò segue la profondità dell'acqua $d$ mediante proiezione $$d = \frac{c\,\Delta t}{2 n \cos\beta} = \frac{c\,\Delta t}{2 n \cos\left(\arcsin\left(\frac{1}{n}\sin\alpha\right)\right)} \approx 3{,}1 \text{ m} .$$ (1.2) Risposta corretta: B Osservazione: l'opzione di risposta A si ottiene se non si tiene conto della rifrazione alla superficie dell'acqua; l'opzione di risposta C, se non si considera l'allungamento del percorso ottico nell'acqua; l'opzione di risposta D, se non si considera il fattore 2 relativo al percorso di andata e ritorno del raggio luminoso. Valutazione - Mappatura costiera (problema a scelta multipla) Punti Riconoscere che la differenza di tempo tra i massimi è decisiva e leggere il valore dal grafico 1.0 Utilizzare la legge di rifrazione e determinare l'angolo di rifrazione (1.1) 1.0 Tenere conto dell'allungamento del percorso ottico 0.5 Tenere conto del fattore 2 per il percorso della luce 0.5 Stabilire un'espressione per la profondità dell'acqua con proiezione (1.2) 1.0 Indicare la soluzione corretta 1.0 5.0
 
-Utilizzando laser montati su aeroplani, è possibile mappare le acque costiere. A tale scopo vengono emessi impulsi laser brevi in diverse direzioni, che vengono riflessi diffusamente sia dalla superficie dell'acqua che dal fondo marino. Di conseguenza, una parte della luce emessa ritorna verso l'aeroplano, dove viene rilevata e analizzata.
-
-Si consideri un aeroplano che vola a quota costante lungo una striscia costiera. Il seguente grafico mostra l'intensità del segnale del raggio laser riflesso in funzione del tempo. L'origine temporale è scelta in modo che sia visibile l'intero segnale riflesso. Si assuma che il raggio laser colpisca la superficie dell'acqua con un angolo di incidenza (misurato rispetto alla normale) di $40^\circ$ e che l'indice di rifrazione dell'acqua sia 1,33.
-
-Fig. 1. Rappresentazione schematica della mappatura con laser (fonte dell'immagine GEUS).
-Tempo in ns
-Intensità del segnale in unità arbitrarie
-
-Fig. 2. Intensità del segnale in funzione del tempo (il punto $t = 0$ è arbitrario).
-
-A quale profondità si trova l'acqua nel punto indagato?
-
-A 2,7 m
-B 3,1 m
-C 4,1 m
-D 6,1 m
-
-Soluzione
-Calcoli e spiegazioni
-La differenza temporale $\Delta t \approx 60$ ns $- 29$ ns = 31 ns tra i due massimi nella curva dell'intensità del segnale corrisponde al tempo che la radiazione luminosa impiega nell'acqua per percorrere il tragitto dalla superficie dell'acqua al fondo marino e ritorno.
-L'angolo $\beta$ della radiazione luminosa nell'acqua (misurato rispetto alla normale) è, secondo la legge di Snell,
-...
-La legge di Snell della rifrazione, data da (cfr. Fig. 3)
-$$\beta = \arcsin\left(\frac{1}{n}\sin\alpha\right) = 28{,}9^\circ,$$ (1.1)
-dove $\alpha = 40{,}0^\circ$ è l'angolo di incidenza del raggio luminoso.
-$d$
-$\alpha$
-$\beta$
-Acqua
-Fondo
-Fig. 3. Schizzo del percorso del raggio luminoso.
-La distanza percorsa dalla luce nell'acqua nel tempo $\Delta t$ è $\frac{c\,\Delta t}{n}$, dove $n = 1{,}33$ indica l'indice di rifrazione dell'acqua. Da questo si ricava la profondità dell'acqua $d$ per proiezione
-$$d = \frac{c\,\Delta t}{2 n \cos\beta} = \frac{c\,\Delta t}{2 n \cos\left(\arcsin\left(\frac{1}{n}\sin\alpha\right)\right)} \approx 3{,}1 \text{ m} .$$ (1.2)
-Risposta corretta: B
-Osservazione: L'opzione A si ottiene trascurando la rifrazione alla superficie dell'acqua, l'opzione C senza considerare allungamento del cammino ottico nell'acqua, e l'opzione D se non si tiene conto del fattore 2 per il cammino in uscita e ritorno della luce.
-Valutazione - Mappatura costiera (problema a scelta multipla)
-Punti
-Riconoscere che la differenza di tempo tra i massimi è decisiva e leggere il valore dal grafico
-1.0
-Utilizzare la legge della rifrazione e determinare l'angolo di rifrazione (1.1)
-1.0
-Tenere conto dell'allungamento del cammino ottico
-0.5
-Tenere conto del fattore 2 per il cammino della luce
-0.5
-Impostare un'espressione per la profondità dell'acqua con proiezione (1.2)
-1.0
-Affermare la soluzione corretta
-1.0
-5.0
+**Topic:** [[Geometric Optics]]
+**Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1-CrBo9A9I4DPhcq1eIi4llL-9ckqSoKP/view)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2026 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/rope-string,object/pulley"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2026 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/rope-string,object/pulley,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -240,75 +193,23 @@ Stating the correct solution
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Pulley (object)|Pulley]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Pulley (object)|Pulley]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1-CrBo9A9I4DPhcq1eIi4llL-9ckqSoKP/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 2 Macchina di Atwood (problema a scelta multipla)
-(5,0 punti)
-(Gruppo di problemi della Olimpiade di Fisica - Titus Bornträger)
+Problema 2 Macchina di Atwood (problema a scelta multipla) (5,0 punti) (Gruppo di problemi dell'Olimpiade di Fisica - Titus Bornträger) Il professor Atwood è appena tornato da una conferenza ed è già intento a smanettare con il suo prossimo esperimento: fa passare una fune sopra una puleggia e attacca a ciascuna estremità della fune un corpo di massa $m$. Si assuma che la fune e la puleggia siano privi di massa e che la puleggia possa ruotare liberamente attorno al proprio asse centrale. Ora tiene fisso l'asse della puleggia e misura la forza $F$ con cui deve tirarlo verso l'alto per mantenere ferma la puleggia insieme ai corpi nella posizione in cui si trovano. Ora, come mostrato nella figura, appende un corpo aggiuntivo di massa $4m$ al corpo situato sul lato destro. Tiene di nuovo fisso l'asse. Qual è la forza $F'$ con cui, nella situazione mostrata, deve tirare l'asse per mantenerlo nella sua posizione? A $\frac{5}{3} F$ B $2 F$ C $\frac{5}{2} F$ D $3 F$ Funę Puleggia $F'$ $m$ $m$ $4m$ Soluzione Calcoli e spiegazioni Nel primo caso, i pesi dei corpi su entrambi i lati della puleggia sono identici. Il peso del corpo su un lato viene trasmesso, tramite la tensione della fune, al corpo sull'altro lato della puleggia, cosicché su nessuno dei due corpi agisce una forza risultante e pertanto essi non vengono accelerati. La forza $F$ è quindi data dalla somma dei pesi dei due corpi, cioè da $$F = 2 m g .$$ (2.1). Nel secondo esperimento schematicamente rappresentato, sui corpi agisce una forza risultante, poiché la massa totale sui due lati della puleggia è diversa. La forza acceleratrice totale sui corpi corrisponde alla differenza dei pesi dei corpi sui due lati, cioè $4 m g$. Tuttavia, tutti i corpi vengono accelerati, cosicché la massa accelerata corrisponde alla somma delle masse di tutti i corpi, cioè $6 m$. Pertanto, il modulo dell'accelerazione è dato da $$a = \frac{4 m g}{6 m} = \frac{2}{3} g .$$ (2.2). La forza $F'$ con cui l'asse della puleggia deve essere tenuto fermo può essere determinata calcolando la tensione della fune sul lato sinistro o su quello destro della puleggia e moltiplicandola per due$^a$. Quindi $$F' = 2 \cdot m (g + a) = \frac{10}{3} m g = \frac{5}{3} F$$ oppure $$F' = 2 \cdot 5 m (g - a) = \frac{10}{3} m g = \frac{5}{3} F .$$ (2.3). Risposta corretta: A Osservazione: la soluzione può essere ottenuta anche con altri metodi. Ad esempio, si può considerare la variazione temporale $\dot{p}$ della quantità di moto totale dei tre corpi, la quale è prodotta dalla somma dei pesi e dalla forza $F'$ agente sull'asse della puleggia. Qui bisogna prestare attenzione all'orientamento delle forze e delle accelerazioni. Vale che $$F' - (2 + 4) m g = \dot{p} = m a - (1 + 4) m a .$$ (2.4) Con l'accelerazione (2.2), anche in questo caso si ottiene $$F' = m (6 g - 4 a) = \left(6 - \frac{8}{3}\right) m g = \frac{10}{3} m g = \frac{5}{3} F .$$ (2.5) $^a$ Il fattore 2 sorge dal fatto che la tensione nella fune deve essere identica su entrambi i lati della puleggia; altrimenti la fune si strapperrebbe o non sarebbe più tesa. Valutazione - Macchina di Atwood (problema a scelta multipla) Punti Determinazione della forza $F$ nel primo esperimento (2.1) 0,5 Riconoscimento del fatto che la massa accelerante e la massa accelerata sono diverse 1,0 Determinazione dell'accelerazione (2.2) 1,0 Determinazione della tensione nella fune ((2.3) senza il fattore 2) 1,0 Tenendo conto del fattore 2 0,5 Enunciazione della soluzione corretta 1,0 5,0
 
-Il professor Atwood è appena tornato da una conferenza e già si sta dedicando al suo prossimo esperimento: dispone una corda sopra una carrucola e alle estremità della corda collega due corpi di massa $m$.
-Si assuma che la corda e la carrucola siano prive di massa e che la carrucola possa ruotare liberamente attorno al suo asse centrale. Egli fissa ora l’asse della carrucola e misura la forza $F$ con cui deve tirare verso l’alto per mantenere fissa la carrucola, insieme ai corpi, nella sua posizione.
-
-Ora, come mostrato in figura, appende un ulteriore corpo di massa $4m$ al pezzo di corda sul lato destro. Fissa nuovamente l’asse della carrucola.
-
-Qual è la forza $F'$ con cui, nella situazione mostrata, deve tirare sull’asse per mantenere la carrucola ferma nella sua posizione?
-A $\frac{5}{3} F$
-B $2 F$
-C $\frac{5}{2} F$
-D $3 F$
-
-Stringa
-Carrucola
-$F'$
-$m$
-$m$
-$4m$
-
-Soluzione
-Calcoli e spiegazioni
-
-Nel primo caso i pesi dei corpi ai due lati della carrucola sono identici. Il peso del corpo da un lato viene trasmesso attraverso la tensione della corda all’altro corpo, in modo che non agisca alcuna forza risultante su ciascun corpo e quindi essi non sono accelerati.
-La forza $F$ è pertanto data dalla somma dei pesi dei due corpi, ossia
-$$F = 2 m g .$$ (2.1)
-Nell'esperimento successivo rappresentato, una forza risultante agisce sui corpi, poiché la massa totale sui due lati della carrucola è diversa. La forza accelerante totale sui corpi corrisponde alla differenza dei pesi dei corpi sui due lati, ovvero $4 m g$.
-Tutti i corpi sono accelerati, in modo che la massa da accelerare corrisponda alla somma delle masse di tutti i corpi, ovvero $6 m$. La grandezza dell'accelerazione è quindi data da
-$$a = \frac{4 m g}{6 m} = \frac{2}{3} g .$$ (2.2)
-La forza $F'$ con cui la carrucola deve essere trattenuta sull'asse può essere determinata trovando la tensione della corda sul lato sinistro o destro della carrucola e moltiplicandola per due $^a$. Si ottiene così
-$$F' = 2 \cdot m (g + a) = \frac{10}{3} m g = \frac{5}{3} F$$ oppure
-$$F' = 2 \cdot 5 m (g - a) = \frac{10}{3} m g = \frac{5}{3} F .$$ (2.3)
-Risposta corretta: A
-Osservazione: La soluzione può essere ottenuta anche in altri modi. Ad esempio, si può considerare la variazione temporale $\dot{p}$ della quantità di moto totale dei tre corpi, che è prodotta dalla somma dei pesi e della forza $F'$ sull'asse della carrucola. È necessario prestare attenzione all’orientamento delle forze e delle accelerazioni. Vale infatti
-$$F' - (2 + 4) m g = \dot{p} = m a - (1 + 4) m a .$$ (2.4)
-Con l’accelerazione (2.2), si ottiene ugualmente
-$$F' = m (6 g - 4 a) = \left(6 - \frac{8}{3}\right) m g = \frac{10}{3} m g = \frac{5}{3} F .$$ (2.5)
-$^a$Il fattore 2 deriva dal fatto che la tensione nella corda deve essere identica sui due lati della carrucola; altrimenti la corda si spezzerebbe o non rimarrebbe tesa.
-Valutazione - Macchina di Atwood (problema a scelta multipla)
-Punti
-Determinazione della forza $F$ nell'esperimento iniziale (2.1)
-0,5
-Riconoscimento che la massa da accelerare e la massa accelerata sono diverse
-1,0
-Determinazione dell'accelerazione (2.2)
-1,0
-
-Determinazione della tensione nella corda ((2.3) senza il fattore 2)
-1,0
-
-Tenendo conto del fattore 2
-0,5
-
-Affermazione della soluzione corretta
-1,0
-
-5,0
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Pulley (object)|Pulley]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1-CrBo9A9I4DPhcq1eIi4llL-9ckqSoKP/view)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2026 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/tank-container,object/gas"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2026 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/tank-container,object/gas,topic/fluid-mechanics,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -372,76 +273,23 @@ Correct answer
 **Topic:** [[Fluid Mechanics]], [[Thermodynamics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Conservation Laws (metodo)|Conservation Laws]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Gas (object)|Gas]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1-CrBo9A9I4DPhcq1eIi4llL-9ckqSoKP/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 3 Diving cup (problema di scelta multipla)
-(5,0 p. d.)
-(Problem group of the PhysicsOlympiad - Eugen Dizer & Arne Wolf)
-Una coppa di massa $m = 200$ g con un volume di riempimento $V_0 = 250$ mL e una altezza $H$ è
-si è trasformata di testa in giù e è stata immersa in un grande serbatoio ad una temperatura di acqua costante. Come risultato,
-Un livello di aria è intrappolato e spinge la tazza verso l'alto. La densità dell'acqua è
-$\rho = 1{,}0 \cdot 10^3 \text{ kg/m}^3$. Supponiamo che la coppa abbia una sezione incrociata cilindrica e che lo spessore
-di fronte al muro e al fondo della coppa può essere trascurato. Supponiamo inoltre che
-La coppa rimane sempre al contrario e non punta al lato.
-A quali profondità può fluttuare la coppa in equilibrio?
-Qui "depth" significa la differenza tra le altezze dei livelli di acqua nella tazza e nel serbatoio.
-A
-$\frac{1}{5} H$ e 2,6 m
-B
-$\frac{1}{5} H$ e 12,9 m
-C
-$\frac{4}{5} H$ e 2,6 m
-D
-$\frac{4}{5} H$ e 12,9 m
-Soluzione
-Calcoli e spiegazioni
-La coppa flotta in equilibrio quando la massa dell'acqua spostata è uguale alla massa della coppa.
-Il primo caso di equilibrio si verifica dopo l'immersione. La coppa flotta quando è immersa esattamente lontano
-sufficiente a dislocare $200$ g $= \rho \cdot 200$ mL $= \frac{4}{5} \rho V_0$ di acqua, che è alla profondità
-$$h = \frac{4}{5} H .$$
-(3.1)
-Qui si presume che l'acqua non entri nella coppa per piccole profondità di immersione.
-Per spingere la coppa più in profondità nell'acqua, il lavoro deve essere fatto contro la forza buoyant.
-Il livello di aria presente nella tazza è quindi compresso dalla pressione dell'acqua. Il secondo equilibrio
-si verifica a maggiore profondità, quando esattamente 200 ml di aria rimangono nella coppa. Usando
-la pressione idrostatica $p = \rho g h$ alla profondità $h$ e la legge dei gas ideali $p V = n R T$, ne consegue che
-$$p_0 V_0 = (p_0 + \rho g h) V = \frac{4}{5} (p_0 + \rho g h) V_0 .$$
-(3.2)
-Qui $p_0 \approx 1{,}01 \cdot 10^5 \text{ N/m}^2$ indica la pressione atmosferica. Riorganizzazione dà
-$$h = \frac{p_0}{4 \rho g} \approx 2{,}6 \text{ m}$$
-(3.3)
-Corretta risposta: C
-Nota: se uno utilizza $\rho g h$ invece di $\rho g h + p_0$ per la pressione, uno ottiene invece
-$h \approx 12{,}9$ m.
-Classificazione - Coppa di immersione (problema di scelta multipla)
-Punti
-Considerando la forza buoyant
-1.0
-Deriving the first equilibrium case
-1.0
-Using the hydrostatic pressure $p = \rho g h$
-0.5
-Usando l'equazione gas $p V = $ const.
-0.5
-Deriving the second equilibrium case
-1.0
-Corretta risposta
-1.0
-5.0
+Problema 3 Tazza da immersione (problema a scelta multipla) (5,0 pt) (Gruppo di problemi dell'Olimpiade di Fisica - Eugen Dizer & Arne Wolf) Una tazza di massa $m = 200$ g, con volume di riempimento $V_0 = 250$ mL e altezza $H$, viene capovolta e immersa in un grande serbatoio d'acqua a temperatura dell'acqua costante. Di conseguenza, uno strato d'aria rimane intrappolato e spinge la tazza verso l'alto. La densità dell'acqua è $\rho = 1{,}0 \cdot 10^3 \text{ kg/m}^3$. Si assuma che la tazza abbia una sezione trasversale cilindrica e che lo spessore della parete e del fondo della tazza possa essere trascurato. Si assuma inoltre che la tazza rimanga sempre capovolta e non si inclini di lato. A quali profondità la tazza può galleggiare in equilibrio? Qui per "profondità" si intende la differenza tra le altezze dei livelli dell'acqua all'interno della tazza e nel serbatoio. A $\frac{1}{5} H$ e 2,6 m B $\frac{1}{5} H$ e 12,9 m C $\frac{4}{5} H$ e 2,6 m D $\frac{4}{5} H$ e 12,9 m Soluzione Calcoli e spiegazioni La tazza galleggia in equilibrio quando la massa dell'acqua spostata è uguale alla massa della tazza. Il primo caso di equilibrio si verifica all'immersione. La tazza galleggia quando è immersa esattamente a sufficienza perché sposti $200$ g $= \rho \cdot 200$ mL $= \frac{4}{5} \rho V_0$ d'acqua, cioè alla profondità $$h = \frac{4}{5} H .$$ (3,1). Qui si assume che, per piccole profondità di immersione, l'acqua non entri nella tazza. Per spingere la tazza più in profondità nell'acqua, bisogna compiere lavoro contro la forza di galleggiamento. Lo strato d'aria all'interno della tazza viene così compresso dalla pressione dell'acqua. Il secondo caso di equilibrio si verifica a una profondità maggiore, quando all'interno della tazza rimangono esattamente 200 mL d'aria. Utilizzando la pressione idrostatica $p = \rho g h$ alla profondità $h$ e la legge dei gas ideali $p V = n R T$, si ottiene che $$p_0 V_0 = (p_0 + \rho g h) V = \frac{4}{5} (p_0 + \rho g h) V_0 .$$ (3,2). Qui $p_0 \approx 1{,}01 \cdot 10^5 \text{ N/m}^2$ denota la pressione atmosferica. Riorganizzando si ottiene $$h = \frac{p_0}{4 \rho g} \approx 2{,}6 \text{ m}$$ (3,3). Risposta corretta: C Osservazione: se si usa $\rho g h$ invece di $\rho g h + p_0$ per la pressione, si ottiene invece $h \approx 12{,}9$ m. Valutazione - Tazza da immersione (problema a scelta multipla) Punti Considerazione della forza di galleggiamento 1,0 Derivazione del primo caso di equilibrio 1,0 Utilizzo della pressione idrostatica $p = \rho g h$ 0,5 Utilizzo dell'equazione dei gas $p V = $ cost. 0,5 Derivazione del secondo caso di equilibrio 1,0 Risposta corretta 1,0 5,0
 
 **Topic:** [[Fluid Mechanics]], [[Thermodynamics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Conservation Laws (metodo)|Conservation Laws]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Gas (object)|Gas]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1-CrBo9A9I4DPhcq1eIi4llL-9ckqSoKP/view)
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="IPhO 2026 — Quesito 4" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/capacitor,object/battery"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="IPhO 2026 — Quesito 4" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/capacitor,object/battery,topic/electrostatics,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -511,60 +359,7 @@ Stating the correct solution
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 4 è il problema del condensatore a pieghe (problema di scelta multipla)
-(5,0 p. d.)
-(Problema group of the PhysicsOlympiad - Fabian Bühler)
-Due condensatori con capacità $C_1 = 2{,}0$ nF e $C_2 = 8{,}0$ nF sono, come mostrato nel seguente
-figure, connected in series to a voltage source with voltage $U_0 = 10{,}0$ V:
-$U_0$
-$C_2$
-$C_1$
-I condensatori sono quindi disconnessi dalla fonte di voltage, e uno dei condensatori è rotato da $180^\circ$. Ora i condensatori sono a corto circuito:
-$C_2$
-$C_1$
-$C_2$
-$C_1$
-Che voltage si ottiene attraverso il condensatore inverso?
-A
-0 V
-B
-1.6 V
-C
-3.2 V
-D
-5.0 V
-Soluzione
-Calcoli e spiegazioni
-La capacità totale dei condensatori collegati in serie è
-$$C_\text{Reihe} = \frac{1}{\frac{1}{C_1} + \frac{1}{C_2}} = 1{,}6 \text{ nF} .$$
-(4.1)
-Per la carica dei condensatori che contiene
-$$Q_1 = Q_2 = C_\text{Reihe} \cdot U_0 = 16 \text{ nC} .$$
-(4.2)
-I condensatori a corto circuito sono equivalenti a una connessione parallela dei due condensatori con capacità
-$$C_\text{Parallel} = C_1 + C_2 = 10 \text{ nF} .$$
-(4.3)
-Poiché uno dei condensatori è stato rotato da $180^\circ$, la carica totale dei condensatori
-pari alla somma dei singoli carichi
-$$Q_\text{Parallel} = Q_1 + Q_2 = 32 \text{ nC} .$$
-(4.4)
-La tensione attraverso entrambi i condensatori è la stessa, cioè
-$$U = \frac{Q_\text{Parallel}}{C_\text{Parallel}} = \frac{2 C_\text{Reihe} U_0}{C_\text{Parallel}} = 2 U_0 \frac{C_1 C_2}{(C_1 + C_2)^2} = \frac{32}{10} \text{ V} = 3{,}2 \text{ V} .$$
-(4.5)
-Corretta risposta: C
-Capacitatore invertito (problema di scelta multipla)
-Punti
-Calcolare la capacità totale dei condensatori in serie
-1.0
-Calcolo della carica originale dei condensatori
-1.0
-Riconoscendo che il flipping è equivalente a una connessione parallela
-1.0
-Calcolare in parallelo la capacità totale dei condensatori
-1.0
-Stating the correct solution
-1.0
-5.0
+Problema 4 Condensatore capovolto (problema a scelta multipla) (5,0 punti) (Gruppo di problemi dell'Olimpiade di Fisica - Fabian Bühler) Due condensatori con capacità $C_1 = 2{,}0$ nF e $C_2 = 8{,}0$ nF sono, come mostrato nella figura seguente, collegati in serie a una sorgente di tensione con tensione $U_0 = 10{,}0$ V: $U_0$ $C_2$ $C_1$ Successivamente, i condensatori vengono scollegati dalla sorgente di tensione e uno dei condensatori viene ruotato di $180^\circ$. Ora i condensatori vengono messi in cortocircuito: $C_2$ $C_1$ $C_2$ $C_1$ Quale tensione si misura ai capi del condensatore capovolto? A 0 V B 1,6 V C 3,2 V D 5,0 V Soluzione Calcoli e spiegazioni La capacità totale dei condensatori collegati in serie è $$C_\text{Reihe} = \frac{1}{\frac{1}{C_1} + \frac{1}{C_2}} = 1{,}6 \text{ nF} .$$ (4.1) Per la carica dei condensatori vale $$Q_1 = Q_2 = C_\text{Reihe} \cdot U_0 = 16 \text{ nC} .$$ (4.2) I condensatori in cortocircuito sono equivalenti a un collegamento in parallelo dei due condensatori con capacità $$C_\text{Parallel} = C_1 + C_2 = 10 \text{ nF} .$$ (4.3) Poiché uno dei condensatori è stato ruotato di $180^\circ$, la carica totale dei condensatori è uguale alla somma delle cariche individuali $$Q_\text{Parallel} = Q_1 + Q_2 = 32 \text{ nC} .$$ (4.4) La tensione ai capi di entrambi i condensatori è la stessa, precisamente $$U = \frac{Q_\text{Parallel}}{C_\text{Parallel}} = \frac{2 C_\text{Reihe} U_0}{C_\text{Parallel}} = 2 U_0 \frac{C_1 C_2}{(C_1 + C_2)^2} = \frac{32}{10} \text{ V} = 3{,}2 \text{ V} .$$ (4.5) Risposta corretta: C Valutazione - Condensatore capovolto (problema a scelta multipla) Punti Calcolo della capacità totale dei condensatori in serie 1,0 Calcolo della carica iniziale dei condensatori 1,0 Riconoscimento che il capovolgimento equivale a un collegamento in parallelo 1,0 Calcolo della capacità totale dei condensatori in parallelo 1,0 Indicazione della soluzione corretta 1,0 5,0
 
 **Topic:** [[Electrostatics]], [[Circuits]]
 **Metodi:** [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Electric Potential Method (metodo)|Electric Potential Method]], [[Conservation Laws (metodo)|Conservation Laws]]
@@ -574,7 +369,7 @@ Stating the correct solution
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="IPhO 2026 — Quesito 5" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/pendulum,object/rope-string"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="IPhO 2026 — Quesito 5" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/pendulum,object/rope-string,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -643,66 +438,23 @@ Stating the correct solution
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]], [[Superposition Principle (metodo)|Superposition Principle]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Pendulum (object)|Pendulum]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1-CrBo9A9I4DPhcq1eIi4llL-9ckqSoKP/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 5 Pendolo di Lissajous (problema a scelta multipla)
-(5.0 punti)
-(Gruppo di problemi della Olimpiade di Fisica - Johannes Rothe)
+Problema 5 Pendolo di Lissajous (problema a scelta multipla) (5,0 punti) (Gruppo di problemi dell'Olimpiade di Fisica - Johannes Rothe) Un pendolo a filo è, come mostrato nello schizzo accanto, sospeso da due fili che convergono a forma di V. L'altezza della V è uguale alla lunghezza $l$ del pendolo a filo sottostante. Le dimensioni del peso del pendolo e le masse dei fili sono trascurabili. Il peso del pendolo viene ora spostato leggermente dalla sua posizione di equilibrio e lasciato andare. Se si registra il moto del peso del pendolo nel piano orizzontale, si ottengono bellissimi motivi. Quale dei seguenti motivi potrebbe essere stato prodotto con il pendolo sopra descritto? $l$ $l$ Fig. 4. Schizzo dell'assetto del pendolo. A B C D Fig. 5. Candidati per le tracce del peso del pendolo nel piano orizzontale. Soluzione Calcoli e spiegazioni La V è rigida nel piano del disegno, ma può essere deviata perpendicolarmente ad esso. Pertanto, in questi due piani si hanno pendoli con lunghezze diverse: $l$ nel piano del disegno e $2l$ perpendicolarmente ad esso. Le oscillazioni armoniche che ne risultano per piccole deviazioni hanno quindi periodi diversi. Per un pendolo a filo, per piccole deviazioni, $T$ è proporzionale alla radice quadrata della lunghezza del filo; pertanto i periodi del pendolo sono tra loro nel rapporto $1 : \sqrt{2}$. Poiché questo rapporto è irrazionale, le (porzioni delle) traiettorie visibili nei motivi non sono mai chiuse. Le opzioni di risposta A e D vengono così escluse, poiché mostrano traiettorie chiuse. Dai punti di inversione presenti nei motivi si può inoltre concludere che i motivi mostrati sono orientati in modo tale che il piano del disegno nello schizzo della Fig. 4 sia orientato oppure verticalmente (in B e D) oppure orizzontalmente (in A e C). Per distinguere le opzioni rimanenti B e C, si possono contare i semiperiodi di oscillazione. A tal fine si sceglie un punto di partenza in cui la deviazione è massima in una delle due direzioni, cioè in cui la tangente nella figura corrispondente è orizzontale o verticale. Se ora si contano tre dei semiperiodi di oscillazione più rapidi, cioè, nella figura, le oscillazioni verticali in B oppure quelle orizzontali in C, allora nel caso B si osservano poco più di due semiperiodi di oscillazione nell'altra direzione, mentre nel caso C se ne osservano poco meno. Si indichi con $T_1$ il periodo del moto del pendolo nel piano del disegno dello schizzo e con $T_2 > T_1$ quello del moto del pendolo perpendicolarmente ad esso. Poi, con l'osservazione sopra riportata, ciò vale per il rapporto dei rispettivi periodi $$\left.\frac{T_2}{T_1}\right|_B < \frac{3}{2} < \left.\frac{T_2}{T_1}\right|_C .$$ (5.1). Poiché $\frac{T_2}{T_1} = \sqrt{2} \approx 1{,}41 < 1{,}5$, rimane solo l'opzione B come risposta possibile. Risposta corretta: B. Osservazione: l'opzione di risposta A corrisponde al rapporto $T_1 : T_2 = 1 : 2$, l'opzione di risposta C al rapporto $T_1 : T_2 = 1 : \sqrt{3}$ e l'opzione di risposta D al rapporto $T_1 : T_2 = 2 : 3$. L'orientamento della figura nel piano orizzontale non è identico tra i pattern. Valutazione - Pendolo di Lissajous (quesito a scelta multipla) Punti: Riconoscimento delle oscillazioni armoniche di frequenze diverse 1,0 Utilizzo di $T \sim \sqrt{L}$ e indicazione del corretto rapporto dei periodi $1 : \sqrt{2}$ 1,0 Esclusione delle traiettorie chiuse in A e D 1,0 Conteggio delle oscillazioni per distinguere B e C 1,0 Indicazione della soluzione corretta 1,0 5,0
 
-Un pendolo a filo è, come mostrato nel disegno accanto, sospeso da due fili che convergono in una configurazione a V. L'altezza della V è uguale alla lunghezza $l$ del pendolo a filo posto al di sotto. Le dimensioni della massa del pendolo e le masse dei fili sono trascurabili.
-
-Il pendolo viene ora spostato leggermente dalla sua posizione di equilibrio e lasciato andare. Se si registra il moto della massa del pendolo nel piano orizzontale, si ottengono dei bei disegni.
-
-Quale dei seguenti schemi potrebbe essere stato prodotto dal pendolo sopra descritto?
-$l$
-$l$
-Fig. 4. Schizzo del dispositivo del pendolo.
-A
-B
-C
-D
-Fig. 5. Criteri per le tracce della massa del pendolo nel piano orizzontale.
-
-Soluzione
-Calcoli e spiegazioni
-
-La V è rigida nel piano del disegno, ma può essere flessa perpendicolarmente ad esso. Pertanto, in questi due piani si ottengono pendoli di lunghezze diverse – $l$ nel piano del disegno e $2l$ perpendicolare ad esso.
-
-Le oscillazioni armoniche che ne derivano a piccole deviazioni hanno quindi periodi diversi. Per un pendolo a filo con piccole deviazioni, $T$ è proporzionale alla radice quadrata della lunghezza del filo, e pertanto i periodi dei pendoli sono nel rapporto
-$1 : \sqrt{2}$.
-
-Poiché questo rapporto è irrazionale, le traiettorie (in particolare i suoi tratti) osservate nei disegni non si chiudono mai. Le opzioni di risposta A e D vengono quindi scartate, poiché mostrano traiettorie chiuse.
-Dai punti di inversione nei modelli si può anche dedurre che i modelli mostrati siano orientati in modo tale che il piano del disegno nel disegno della Figura 4 sia o verticale (in B e D) oppure orizzontale (in A e C).
-Per distinguere le opzioni rimanenti B e C, si può contare i semiperiodi di oscillazione.
-A tale scopo si sceglie un punto iniziale con massima deviazione in una delle due direzioni, ossia con tangente orizzontale o verticale nella rispettiva figura.
-Se ora si contano tre dei semiperiodi più rapidi, ossia le oscillazioni verticali nella figura B o quelle orizzontali nella figura C, si osserva che nel caso B ne compaiono leggermente più di due nell'altra direzione, mentre nel caso C ne compaiono leggermente meno.
-Si indichi con $T_1$ il periodo del moto del pendolo nel piano del disegno dello schizzo e con $T_2 > T_1$ quello del moto del pendolo perpendicolare ad esso. Allora, sulla base dell'osservazione precedente, vale per il rapporto dei rispettivi periodi
-$$\left.\frac{T_2}{T_1}\right|_B < \frac{3}{2} < \left.\frac{T_2}{T_1}\right|_C .$$ (5.1)
-Poiché $\frac{T_2}{T_1} = \sqrt{2} \approx 1{,}41 < 1{,}5$, rimane come unica possibilità l'opzione B.
-Risposta corretta: B
-Osservazione: l'opzione A dà per il rapporto $T_1 : T_2 = 1 : 2$, l'opzione C per il rapporto $T_1 : T_2 = 1 : \sqrt{3}$ e l'opzione D per il rapporto $T_1 : T_2 = 2 : 3$.
-L’orientamento della figura nel piano orizzontale non è identico nei diversi modelli.
-Valutazione – Pendolo di Lissajous (problema a scelta multipla)
-Punti
-Riconoscere oscillazioni armoniche di frequenze diverse
-1.0
-Utilizzare $T \sim \sqrt{L}$ e indicare il rapporto corretto dei periodi $1 : \sqrt{2}$
-1.0
-Escludere le traiettorie chiuse in A e D
-1.0
-Contare le oscillazioni per distinguere B e C
-1.0
-Affermare la soluzione corretta
-1.0
-5.0
+**Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
+**Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]], [[Superposition Principle (metodo)|Superposition Principle]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Rope-String (object)|Rope/String]]
+**Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1-CrBo9A9I4DPhcq1eIi4llL-9ckqSoKP/view)
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="IPhO 2026 — Quesito 6" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/heat-engine,object/tank-container"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="IPhO 2026 — Quesito 6" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/heat-engine,object/tank-container,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -770,62 +522,23 @@ Correct answer
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Heat Engine (object)|Heat Engine]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Heat Engine (object)|Heat Engine]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1-CrBo9A9I4DPhcq1eIi4llL-9ckqSoKP/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 6 Acqua congelante (problema a scelta multipla)
-(5.0 punti)
-(Gruppo di problemi della Olimpiade di Fisica - Stefan Petersen)
+Problema 6 Congelamento dell'acqua (problema a scelta multipla) (5,0 pt) (Gruppo di problemi dell'Olimpiade di Fisica - Stefan Petersen) Con una pompa di calore di potenza elettrica 50 W, si devono congelare 2,0 kg di acqua alla temperatura di $0\ ^\circ\text{C}$ in un recipiente termicamente perfettamente isolato. La temperatura esterna è $25\ ^\circ\text{C}$. L'entalpia di fusione dell'acqua è $334 \text{ kJ/kg}$. Qual è il tempo minimo necessario per il congelamento in ogni caso? A circa 6 min B circa 11 min C circa 15 min D circa 20 min Soluzione Calcoli e spiegazioni Durante il congelamento dell'acqua, viene liberato il calore $$Q = 334 \text{ kJ/kg} \cdot 2{,}0 \text{ kg} = 6{,}7 \cdot 10^5 \text{ J}$$ (6.1). Questo calore deve essere rimosso dalla pompa di calore. La pompa di calore opera tra due serbatoi alle temperature $T_k = 0\ ^\circ\text{C} = 273$ K e $T_w = 25\ ^\circ\text{C} = 298$ K. L'efficienza $\varepsilon$ di un refrigeratore che opera tra questi due serbatoi è limitata termodinamicamente. Si indichi con $W$ il lavoro compiuto dalla pompa di calore, il quale, a potenza costante, equivale al prodotto della potenza elettrica $P$ per il tempo $t$ durante il quale la pompa funziona. Allora, per l'efficienza vale $$\varepsilon = \frac{Q}{W} = \frac{Q}{Q_\text{ab} - Q} ,$$ (6.2), dove $Q_\text{ab}$ indica il calore ceduto all'ambiente alla temperatura $T_w$. Se il refrigeratore opera in modo reversibile, cioè in modo teoricamente ottimale, l'entropia si conserva e per il calore assorbito e ceduto vale $$\frac{Q}{T_k} = \frac{Q_\text{ab}}{T_w} .$$ (6.3). Sostituendo in (6.2), si ottiene l'efficienza massima possibile $^a$ come $$\varepsilon_\text{max} = \frac{Q}{Q \left(\frac{T_w}{T_k} - 1\right)} = \frac{T_k}{T_w - T_k} .$$ (6.4). Da ciò si può stimare il tempo minimo $t_\text{min}$ per il congelamento come $$t_\text{min} = \frac{Q}{P} \frac{1}{\varepsilon_\text{max}} = \frac{Q}{P} \frac{T_w - T_k}{T_k} \approx \frac{6{,}7 \cdot 10^5 \text{ J}}{50 \text{ W}} \frac{25}{273} \approx 1{,}2 \cdot 10^3 \text{ s} \approx 20 \text{ min} .$$ (6.5). Risposta corretta: D $^a$ Ciò può anche essere espresso tramite l'efficienza di Carnot $\eta_C = 1 - T_k/T_w$ alle due temperature come $\varepsilon_\text{max} = 1/\eta_C - 1$. Valutazione - Congelamento dell'acqua (problema a scelta multipla) Punti Determinazione del calore (6.1) 1,0 Riconoscimento che l'efficienza è limitata 0,5 Utilizzo della conservazione dell'entropia o dell'efficienza di Carnot 0,5 Enunciazione dell'efficienza massima (6.4) 1,0 Utilizzo del fatto che il lavoro è il prodotto della potenza per il tempo 0,5 Derivazione di una formula per il tempo (6.5) 0,5 Risposta corretta 1,0 5,0
 
-Con una pompa di calore con potenza elettrica 50 W, si devono congelare 2,0 kg di acqua alla temperatura di $0\ ^\circ\text{C}$ in un recipiente termicamente perfettamente isolato. La temperatura esterna è $25\ ^\circ\text{C}$. L'entalpia di fusione dell'acqua è $334 \text{ kJ/kg}$.
-
-Qual è il tempo minimo necessario per la congelazione in ogni caso?
-A circa 6 min
-B circa 11 min
-C circa 15 min
-D circa 20 min
-
-Soluzione
-Calcoli e spiegazioni
-
-Nella congelazione dell'acqua, il calore
-$$Q = 334 \text{ kJ/kg} \cdot 2{,}0 \text{ kg} = 6{,}7 \cdot 10^5 \text{ J}$$ (6.1)
-viene rilasciato. Tale calore deve essere rimosso dalla pompa di calore. La pompa di calore funziona tra due serbatoi alle temperature $T_k = 0\ ^\circ\text{C} = 273$ K e $T_w = 25\ ^\circ\text{C} = 298$ K. L'efficienza $\varepsilon$ di un frigorifero che opera tra questi due serbatoi è termodinamicamente limitata. Indichiamo con $W$ il lavoro compiuto dalla pompa di calore, che a potenza costante è uguale al prodotto della potenza elettrica $P$ e del tempo $t$ durante il quale la pompa funziona. Allora per l'efficienza vale che
-$$\varepsilon = \frac{Q}{W} = \frac{Q}{Q_\text{ab} - Q} ,$$ (6.2)
-dove $Q_\text{ab}$ indica il calore ceduto all'ambiente alla temperatura $T_w$. Se il frigorifero funziona in modo reversibile, cioè teoricamente ottimale, l'entropia si conserva e vale per il calore assorbito e ceduto che
-$$\frac{Q}{T_k} = \frac{Q_\text{ab}}{T_w} .$$ (6.3)
-Sostituendo in (6.2), si ottiene l'efficienza massima possibile $^a$ come
-$$\varepsilon_\text{max} = \frac{Q}{Q \left(\frac{T_w}{T_k} - 1\right)} = \frac{T_k}{T_w - T_k} .$$ (6.4)
-Da questa si può stimare il tempo minimo $t_\text{min}$ per la congelazione come
-$$t_\text{min} = \frac{Q}{P} \frac{1}{\varepsilon_\text{max}} = \frac{Q}{P} \frac{T_w - T_k}{T_k} \approx \frac{6{,}7 \cdot 10^5 \text{ J}}{50 \text{ W}} \frac{25}{273} \approx 1{,}2 \cdot 10^3 \text{ s} \approx 20 \text{ min} .$$ (6.5)
-
-Risposta corretta: D
-$^a$Questo può anche essere espresso attraverso l'efficienza di Carnot $\eta_C = 1 - T_k/T_w$ alle due temperature come
-$\varepsilon_\text{max} = 1/\eta_C - 1$.
-Valutazione - Acqua congelante (problema a scelta multipla)
-Punti
-Determinazione del calore (6.1)
-1,0
-Riconoscere che l'efficienza è limitata
-0,5
-Utilizzo della conservazione dell’entropia o dell'efficienza di Carnot
-0,5
-Affermare l’efficienza massima (6.4)
-1,0
-Utilizzo del fatto che il lavoro è prodotto della potenza per il tempo
-0,5
-Derivazione di una formula per il tempo (6.5)
-0,5
-Risposta corretta
-1,0
-5,0
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Heat Engine (object)|Heat Engine]], [[Tank-Container (object)|Tank/Container]]
+**Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1-CrBo9A9I4DPhcq1eIi4llL-9ckqSoKP/view)
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="IPhO 2026 — Quesito 7" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="IPhO 2026 — Quesito 7" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,topic/special-relativity,topic/nuclear-e-particle-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -894,58 +607,17 @@ so that it is easy to follow but not unnecessarily long. So if you use, for exam
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 7 Decadimento del kaone (problema a scelta multipla)
-(5 punti)
-(Gruppo di problemi della Olimpiade di Fisica – Thomas Hellerl)
+Problema 7 Decadimento del kaone (problema a scelta multipla) (5 punti) (Gruppo di problemi dell'Olimpiade di Fisica - Thomas Hellerl) Un kaone che si muove con velocità $0{,}80\,c$, pari all'80 % della velocità della luce, nel sistema di riferimento del laboratorio decade in due pioni, i quali successivamente si muovono rispettivamente lungo e in direzione opposta a quella del moto iniziale del kaone. Nella decadimento non vengono prodotte altre particelle. Per le energie a riposo $E_{0,K}$ e $E_{0,\pi}$ del kaone e del pione rispettivamente, vale la relazione $$\kappa = \frac{E_{0,K}}{E_{0,\pi}} = 3{,}68 .$$. Con quali velocità si muovono i due pioni dopo la decadimento nel sistema di riferimento del laboratorio? A $-0{,}039\,c$ e $0{,}99\,c$ B $-0{,}12\,c$ e $0{,}98\,c$ C $-0{,}19\,c$ e $0{,}92\,c$ D $-0{,}21\,c$ e $0{,}89\,c$ Soluzione Calcoli e spiegazioni Nel sistema di riferimento a riposo del kaone la quantità di moto è nulla. Dopo la decadimento, quindi, per conservazione della quantità di moto, i pioni devono avere quantità di moto opposte ma di uguale modulo. Di conseguenza anche le loro energie sono identiche, cosicché in questo sistema l'energia a riposo iniziale del kaone, $E_{0,K}$, viene suddivisa simmetricamente tra i due pioni. Vale quindi $$E_{0,K} = 2 E_\pi = 2 \gamma E_{0,\pi} = \frac{2}{\sqrt{1 - \frac{u^2}{c^2}}} E_{0,\pi} ,$$ (7.1), dove $\gamma = \left(1 - \frac{u^2}{c^2}\right)^{-1/2}$ denota il fattore di Lorentz e $u$ la velocità dei pioni in tale sistema. Con il valore dato di $E_{0,K}/E_{0,\pi} = \kappa$, da ciò si può determinare la velocità $u$. Essa è $$\kappa = \frac{2}{\sqrt{1 - \frac{u^2}{c^2}}} \qquad \text{and thus} \qquad u = \sqrt{1 - \frac{4}{\kappa^2}}\, c \approx 0{,}839\,c ,$$ (7.2). Le velocità $v_{1,2}$ dei due pioni nel sistema di riferimento del laboratorio si ottengono mediante la composizione relativistica delle velocità. Sia $w = 0{,}80\,c$ la velocità del kaone nel sistema di riferimento del laboratorio. Allora $$v_{1,2} = \frac{w \pm u}{1 \pm \frac{w u}{c^2}} .$$ (7.3). Il pione che si muove in avanti ha quindi la velocità: $$v_1 = \frac{0{,}80 + 0{,}839}{1 + 0{,}80 \cdot 0{,}839}\, c \approx 0{,}98\,c .$$ (7.4). Il pione che si muove in direzione opposta ha la velocità $$v_2 = \frac{0{,}80 - 0{,}839}{1 - 0{,}80 \cdot 0{,}839}\, c \approx -0{,}12\,c .$$ (7.5). Risposta corretta: B Valutazione - Decadimento del kaone (problema a scelta multipla) Punti Lavorare in un sistema di riferimento inerziale appropriato (ad es. il sistema a riposo del kaone) 1,0 Utilizzare la conservazione della quantità di moto e dell'energia (7.1) 1,0 Determinare le velocità dei pioni in tale sistema (7.2) 1,0 Utilizzare la composizione relativistica delle velocità (7.3) 1,0 Indicare la soluzione corretta 1,0 5,0 Problemi lunghi Risolvi analogamente i due problemi seguenti negli spazi predisposti per essi. A differenza dei problemi a scelta multipla, non vengono fornite opzioni di risposta. Descrivi la tua soluzione in modo che sia facile da seguire ma non inutilmente lungo. Quindi, se per esempio usi la legge di conservazione dell'energia, scrivila brevemente.
 
-Un kaone in moto con velocità $0{,}80\,c$, pari al 80 % della velocità della luce, nel sistema di laboratorio decade in due pioni, che successivamente si muovono rispettivamente lungo e contro la direzione iniziale del moto del kaone. Nel decadimento non si producono ulteriori particelle. Per le energie a riposo $E_{0,K}$ e $E_{0,\pi}$ del kaone e del pione, rispettivamente, vale la relazione
-$$\kappa = \frac{E_{0,K}}{E_{0,\pi}} = 3{,}68 .$$.
-
-A quali velocità si muovono i due pioni dopo il decadimento nel sistema di laboratorio?
-A $-0{,}039\,c$ e $0{,}99\,c$
-B $-0{,}12\,c$ e $0{,}98\,c$
-C $-0{,}19\,c$ e $0{,}92\,c$
-D $-0{,}21\,c$ e $0{,}89\,c$
-
-Soluzione
-Calcoli ed spiegazioni
-
-Nel sistema di riposo del kaone il momento è nullo. Dopo il decadimento i pioni devono quindi, per conservazione del momento, avere momenti uguali in modulo ma opposti in direzione. Pertanto le loro energie sono anch'esse uguali, e in questo sistema il valore iniziale dell'energia a riposo del kaone $E_{0,K}$ si divide simmetricamente tra i due pioni. Vale pertanto
-$$E_{0,K} = 2 E_\pi = 2 \gamma E_{0,\pi} = \frac{2}{\sqrt{1 - \frac{u^2}{c^2}}} E_{0,\pi} ,$$ (7.1)
-dove $\gamma = \left(1 - \frac{u^2}{c^2}\right)^{-1/2}$ indica il fattore di Lorentz e $u$ la velocità dei pioni in questo sistema.
-
-Con il valore dato di $E_{0,K}/E_{0,\pi} = \kappa$, la velocità $u$ può essere determinata da questa equazione.
-
-Si ha
-$$\kappa = \frac{2}{\sqrt{1 - \frac{u^2}{c^2}}} \qquad \text{and thus} \qquad u = \sqrt{1 - \frac{4}{\kappa^2}}\, c \approx 0{,}839\,c ,$$ (7.2)
-
-Le velocità $v_{1,2}$ dei due pioni nel sistema di laboratorio si ottengono tramite l'addizione relativistica delle velocità. Sia $w = 0{,}80\,c$ la velocità del kaone nel sistema di laboratorio. Allora
-$$v_{1,2} = \frac{w \pm u}{1 \pm \frac{w u}{c^2}} .$$ (7.3)
-
-Il pione in avanti ha pertanto la velocità:
-$$v_1 = \frac{0{,}80 + 0{,}839}{1 + 0{,}80 \cdot 0{,}839}\, c \approx 0{,}98\,c .$$ (7.4)
-Il pioone in moto nella direzione opposta ha la velocità
-$$v_2 = \frac{0{,}80 - 0{,}839}{1 - 0{,}80 \cdot 0{,}839}\, c \approx -0{,}12\,c .$$ (7.5)
-Risposta corretta: B
-Valutazione - Decadimento del kaone (problema a scelta multipla)
-Punti
-Lavorare in un sistema di riferimento inerziale opportuno (ad esempio il sistema a riposo del kaone)
-1.0
-Applicare la conservazione della quantità di moto e dell'energia (7.1)
-1.0
-Determinare le velocità del pioone in tale sistema (7.2)
-1.0
-Applicare l'addizione relativistica delle velocità (7.3)
-1.0
-Affermare la soluzione corretta
-1.0
-5.0
-Problemi lunghi
-Svolgete i due problemi seguenti nello stesso modo, utilizzando gli spazi appositi. A differenza dei problemi a scelta multipla, non sono fornite opzioni di risposta. Descrivete la vostra soluzione in modo chiaro ma senza eccessi di lunghezza. Se, ad esempio, utilizzate la conservazione dell'energia, scrivete brevemente tale principio.
+**Topic:** [[Special Relativity]], [[Nuclear & Particle Physics]]
+**Metodi:** [[Relativistic Energy-Momentum (metodo)|Relativistic Energy-Momentum]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1-CrBo9A9I4DPhcq1eIi4llL-9ckqSoKP/view)
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="IPhO 2026 — Quesito 8" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/rod,object/battery,object/switch,object/wire"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="IPhO 2026 — Quesito 8" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/rod,object/battery,object/switch,object/wire,topic/electromagnetic-induction,topic/magnetism,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1091,137 +763,17 @@ Carrying out a units check (8.13)
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 8 Grafite della matita (17,0 punti)
-(Gruppo di problemi della Olimpiade di Fisica - Joachim Brucherseifer & Pascal Reeck)
+Problema 8 Mina di matita (17,0 punti) (Gruppo di problemi dell'Olimpiade di Fisica - Joachim Brucherseifer & Pascal Reeck) Una mina di matita scivola senza attrito, in un campo magnetico verticale omogeneo di densità di flusso magnetico $B$, lungo due rotaie metalliche parallele, idealmente conduttrici, inclinate di un angolo $\alpha = 30^\circ$ rispetto all'orizzontale. La distanza tra le rotaie è di $L = 10$ cm e si può trascurare la parte della mina che sporge oltre le rotaie metalliche. Alle rotaie è collegata una sorgente di tensione ideale, con tensione $U_0 = 10$ mV, dotata di interruttore. La mina, le rotaie, l'interruttore e la sorgente di tensione formano insieme un circuito elettrico. La disposizione è schematizzata nella Figura 6. Fig. 6. Schizzo della mina di matita che scivola. Quando l'interruttore è chiuso, la mina di matita rimane ferma. Quando l'interruttore è aperto, la mina continua a scivolare. Per la resistività della mina si utilizzi il valore $\rho_\text{el} = 5{,}0 \cdot 10^{-6} \ \Omega\text{m}$ e per la densità il valore $\rho = 2{,}3 \cdot 10^3 \text{ kg/m}^3$. 8.a) Indica se, nella figura, la rotaia anteriore o quella posteriore è collegata al terminale positivo della sorgente di tensione continua, e giustifica fisicamente tale scelta. (2,0 punti) 8.b) Determina il modulo $B$ della densità di flusso magnetico e verifica la correttezza delle unità del tuo risultato mediante un controllo delle unità. (8,0 punti) 8.c) Determina la velocità $v_H$ che si stabilizza, con cui la mina di matita scivola lungo il piano inclinato, quando la densità di flusso del campo magnetico viene dimezzata. Esegui un controllo delle unità sul risultato. (7,0 punti) Soluzione 8.a) Calcoli e spiegazioni Quando la mina è ferma con l'interruttore chiuso, agisce solo la sorgente di tensione esterna; la corrente da essa generata produce una forza di Lorentz avente lo stesso modulo e verso opposto rispetto alla componente del peso parallela al piano inclinato e diretta verso il basso. Secondo la regola della mano destra, ciò è possibile solo se il terminale positivo è collegato alla rotaia anteriore. Fig. 7. Schizzo che illustra la direzione della corrente e la polarità della sorgente di tensione. 8.b) Calcoli e spiegazioni Sulla mina ferma sulle rotaie agiscono il peso verticale $\vec{F}_G$ e la forza di Lorentz orizzontale $\vec{F}_L$. La somma di queste forze deve essere perpendicolare alle rotaie, affinché la mina non scivoli lungo di esse. La figura accanto illustra la composizione delle forze. Per i moduli delle forze vale pertanto: $$\frac{F_L}{F_G} = \tan 30^\circ = \frac{1}{\sqrt{3}} .$$ (8.1) La forza di Lorentz è data da $$\vec{F}_L = L \cdot \vec{I} \times \vec{B} .$$ (8.2) Poiché la corrente e la densità di flusso magnetico sono perpendicolari tra loro, vale anche la forma scalare $$F_L = L I B .$$ (8.3) Fig. 8. Schizzo della scomposizione della forza. Con il grafite fermo, la corrente è determinata esclusivamente dalla sorgente di tensione e dalla resistenza del grafite. La corrente $I$ deriva dalla legge di Ohm, mentre la resistenza $R$ deriva dalla legge della resistenza come $$I = \frac{U_0}{R} = \frac{U_0}{\rho_\text{el} \frac{L}{A}} ,$$ (8.4), dove $A$ indica l'area della sezione trasversale del grafite. Sostituendo nell'equazione (8.3) per la forza di Lorentz si ottiene $$F_L = \frac{L U_0}{R} B = \frac{U_0 A}{\rho_\text{el}} B .$$ (8.5). Per il peso, la geometria cilindrica del grafite dà $$F_G = \rho L A g .$$ (8.6). Sostituendo (8.5) e (8.6) nel rapporto delle forze (8.1) si ottiene $$\frac{\frac{U_0 A}{\rho_\text{el}} B}{\rho L A g} = \frac{1}{\sqrt{3}}$$ e quindi $$B = \frac{\rho L g \rho_\text{el}}{\sqrt{3}\, U_0} .$$ (8.7). La densità di flusso cercata è quindi indipendente dalla sezione trasversale del conduttore e ha il valore $$B = \frac{2{,}3 \cdot 10^3 \text{ kg/m}^3 \cdot 0{,}10 \text{ m} \cdot 9{,}81 \text{ m/s}^2 \cdot 5{,}0 \cdot 10^{-6}\ \Omega\text{m}}{\sqrt{3} \cdot 0{,}01 \text{ V}} \approx 0{,}65 \text{ T} .$$ (8.8). La seguente verifica mostra che anche le unità di misura sono corrette: $$[B] = \frac{\text{kg/m}^3 \cdot \text{m} \cdot \text{m/s}^2 \cdot \text{V/A}\ \text{m}}{\text{V}} .$$ (8.9). 8.c) Calcoli e spiegazioni A metà della densità di flusso, la forza di Lorentz non è più sufficiente a compensare la componente della forza peso diretta lungo il piano inclinato verso il basso. Ora un conduttore si muove attraverso il campo magnetico, per cui in esso viene indotta una tensione che, secondo la legge di Lenz, si oppone alla causa dell'induzione, cioè al moto. Di conseguenza, deve essere indotta una corrente che rafforzi la corrente prodotta dalla sorgente di tensione. Il grafite raggiunge una velocità limite alla quale le forze tornano in equilibrio. La figura seguente schizza il moto degli elettroni nel grafite che scivola verso il basso, visto dall'alto. Fig. 9. Schizzo dell'induzione nel grafite, che illustra la direzione mediante la regola della mano sinistra. La separazione di carica così causata produce una tensione indotta $U_i$ sui binari, la quale è collegata in serie con la tensione esterna $U_0$. La tensione totale ai capi del grafite è quindi $$U = U_0 + L \cos(\alpha) v_H \frac{B}{2} .$$ (8.10). La corrente indotta risultante rafforza la corrente di campo esistente. Per la forza di Lorentz, in questa situazione, ora vale, con (8.5), $$F'_L = \frac{U A}{\rho_\text{el}} \frac{B}{2} = \left(U_0 + L \cos(\alpha) v_H \frac{B}{2}\right) \frac{A B}{2 \rho_\text{el}} .$$ (8.11). Il contributo del primo termine corrisponde, a causa di $B/2$ invece di $B$, esattamente alla metà della forza necessaria per mantenere fermo il grafite secondo (8.5). Nel caso in cui il grafite non subisca più alcuna accelerazione lungo i binari, il contributo del secondo termine deve quindi fornire l'altra metà della forza necessaria per l'equilibrio delle forze e deve quindi essere esattamente altrettanto grande. Da $U_0 = L \cos(\alpha) v_H \frac{B}{2}$ segue, per la velocità lungo il piano inclinato che il grafite raggiunge stabilmente, $$v_H = \frac{2 U_0}{L \cos(\alpha) B} = \frac{2 \cdot 0{,}01 \text{ V}}{0{,}10 \text{ m} \cos(30^\circ)\, 0{,}65 \text{ T}} \approx 0{,}36 \text{ m/s} .$$ (8.12). La seguente verifica mostra che anche le unità di misura sono corrette: $$[v_H] = \frac{\text{V}}{\text{m kg A}^{-1} \text{s}^{-2}} = \frac{\text{V A s}^2}{\text{kg m}} = \frac{\text{kg m}^2\, \text{s}^{-1}}{\text{kg m}} = \text{m s}^{-1} .$$ (8.13). Qui si è utilizzato il fatto che $1 \text{ V A s} = 1 \text{ J} = 1 \text{ kg m}^2\, \text{s}^{-2}$. Valutazione - Punti della mina di grafite 8.a) Indicazione della polarità corretta 1.0 Giustificazione della polarità mediante la direzione della forza di Lorentz 1.0 8.b) Indicazione delle forze rilevanti con la direzione (anche implicitamente) 1.0 Riconoscimento dell'equilibrio delle forze e indicazione del rapporto tra le forze (8.1) 1.0 Espressione della forza di Lorentz tramite le grandezze date e $B$ (8.5) 2.0 Espressione del peso tramite le grandezze date (8.6) 1.0 Derivazione di un'espressione per la densità di flusso $B$ (8.7) 1.0 Calcolo del valore della densità di flusso (8.8) 1.0 Esecuzione di un controllo delle unità di misura (8.9) 1.0 8.c) Riconoscimento che viene indotta una tensione che si oppone alla causa 1.0 Riconoscimento che si stabilisce una velocità limite 1.0 Indicazione di un'espressione per la tensione indotta come in (8.10) 1.0 Riconoscimento che la tensione indotta deve essere uguale a $U_0$ 1.0 Derivazione di un'espressione per la velocità $v_H$ (8.12) 1.0 Calcolo del valore della velocità in (8.12) 1.0 Esecuzione di un controllo delle unità di misura (8.13) 1.0 17.0
 
-Un grafite della matita scivola senza attrito in un campo magnetico verticale omogeneo di densità del flusso magnetico $B$ lungo due binari metallici paralleli, ideali e conduttivi, inclinati di un angolo $\alpha = 30^\circ$ rispetto all'orizzontale. La distanza tra i binari è $L = 10$ cm e il tratto di grafite che sporge oltre i binari può essere trascurato. Un generatore ideale di tensione continua con tensione $U_0 = 10$ mV, dotato di un interruttore, è collegato ai binari. Grafite, binari, interruttore e generatore formano un circuito elettrico. L'impianto è rappresentato nella Figura 6.
-
-Fig. 6. Rappresentazione schematica del grafite della matita che scivola
-
-Quando l'interruttore viene chiuso, il grafite resta fermo. Quando l'interruttore viene aperto, il grafite scivola lungo i binari. Utilizzare per la resistività del grafite il valore $\rho_\text{el} = 5{,}0 \cdot 10^{-6} \ \Omega\text{m}$ e per la densità $\rho = 2{,}3 \cdot 10^3 \text{ kg/m}^3$.
-
-8.a) Indicare se il binario anteriore o quello posteriore nella figura è collegato al terminale positivo della sorgente di tensione continua, e giustificare fisicamente questa scelta. (2,0 punti)
-
-8.b) Determinare il modulo $B$ della densità del flusso magnetico e verificare la correttezza delle unità di misura del risultato mediante un controllo dimensionale. (8,0 punti)
-
-8.c) Determinare la velocità $v_H$ che si stabilisce, con cui il grafite scivola lungo la pendenza, quando la densità del flusso magnetico viene dimezzata. Effettuare un controllo dimensionale del risultato. (7,0 punti)
-
-Soluzione
-8.a)
-Calcoli e spiegazioni
-Quando il grafite si ferma con l'interruttore chiuso, agisce unicamente la sorgente di tensione esterna; la corrente da essa generata produce una forza di Lorentz che ha modulo uguale e verso opposto alla componente discendente del peso lungo il piano inclinato. Secondo la regola della mano destra, ciò è possibile soltanto se il terminale positivo è collegato al binario anteriore.
-
-Fig. 7. Schizzo esplicativo della direzione della corrente e della polarità della sorgente di tensione.
-
-8.b)
-Calcoli ed spiegazioni
-
-Sul grafite fermo sui binari agiscono il peso verticale $\vec{F}_G$ e la forza di Lorentz orizzontale $\vec{F}_L$. La somma di queste forze deve essere perpendicolare ai binari, affinché il grafite non scivoli lungo di essi.
-
-La figura a fianco illustra la somma delle forze. Per i moduli delle forze vale pertanto:
-
-$$\frac{F_L}{F_G} = \tan 30^\circ = \frac{1}{\sqrt{3}} .$$ (8.1)
-
-La forza di Lorentz è data da
-
-$$\vec{F}_L = L \cdot \vec{I} \times \vec{B} .$$ (8.2)
-
-Poiché corrente e densità di flusso sono perpendicolari tra loro, vale anche la forma scalare
-
-$$F_L = L I B .$$ (8.3)
-
-Fig. 8. Schizzo della scomposizione delle forze.
-
-Con il grafite fermo, la corrente è determinata esclusivamente dalla sorgente di tensione e dalla resistenza del grafite. La corrente $I$ segue dalla legge di Ohm e dalla resistenza
-
-$R$ dalla legge della resistenza come
-
-$$I = \frac{U_0}{R} = \frac{U_0}{\rho_\text{el} \frac{L}{A}} ,$$ (8.4)
-
-dove $A$ indica l'area della sezione trasversale del grafite. Sostituendo nella formula (8.3) per la forza di Lorentz si ottiene
-
-$$F_L = \frac{L U_0}{R} B = \frac{U_0 A}{\rho_\text{el}} B .$$ (8.5)
-
-Per il peso, la geometria cilindrica del grafite fornisce
-
-$$F_G = \rho L A g .$$ (8.6)
-
-Sostituendo (8.5) e (8.6) nel rapporto delle forze (8.1) si ha
-
-$$\frac{\frac{U_0 A}{\rho_\text{el}} B}{\rho L A g} = \frac{1}{\sqrt{3}}$$ e quindi
-
-$$B = \frac{\rho L g \rho_\text{el}}{\sqrt{3}\, U_0} .$$ (8.7)
-La densità di flusso cercata è quindi indipendente dalla sezione del conduttore e ha il valore
-$$B = \frac{2{,}3 \cdot 10^3 \text{ kg/m}^3 \cdot 0{,}10 \text{ m} \cdot 9{,}81 \text{ m/s}^2 \cdot 5{,}0 \cdot 10^{-6}\ \Omega\text{m}}{\sqrt{3} \cdot 0{,}01 \text{ V}} \approx 0{,}65 \text{ T} .$$ (8.8)
-Il seguente controllo mostra che anche le unità di misura sono corrette:
-$$[B] = \frac{\text{kg/m}^3 \cdot \text{m} \cdot \text{m/s}^2 \cdot \text{V/A}\ \text{m}}{\text{V}} .$$ (8.9)
-
-8.c)
-Calcoli e spiegazioni
-A metà della densità di flusso, la forza di Lorentz non è più sufficiente a bilanciare il componente discesa del peso.
-Ora un conduttore si muove attraverso il campo magnetico, inducendo una tensione in esso che, secondo la regola di Lenz, si oppone alla causa dell'induzione, ossia il moto. Di conseguenza, deve essere indotta una corrente che rafforza la corrente prodotta dalla sorgente di tensione. Il conduttore raggiunge una velocità limite in cui le forze sono nuovamente in equilibrio.
-
-La seguente figura illustra il moto degli elettroni nel conduttore in discesa, visto dall'alto
-Fig. 9. Schizzo dell’induzione nel conduttore, che illustra la direzione mediante la regola della mano sinistra.
-
-La separazione delle cariche così causata produce una tensione indotta $U_i$ sui binari, collegata in serie alla tensione esterna $U_0$. La tensione totale ai capi del conduttore è quindi
-$$U = U_0 + L \cos(\alpha) v_H \frac{B}{2} .$$ (8.10)
-La corrente indotta risultante rafforza la corrente di campo esistente. Per la forza di Lorentz, in questa situazione vale ora con (8.5)
-$$F'_L = \frac{U A}{\rho_\text{el}} \frac{B}{2} = \left(U_0 + L \cos(\alpha) v_H \frac{B}{2}\right) \frac{A B}{2 \rho_\text{el}} .$$ (8.11)
-Il contributo del primo termine corrisponde, a causa di $B/2$ invece di $B$, esattamente alla metà della forza necessaria per mantenere il piombo secondo (8.5). Nel caso in cui il piombo non subisca più alcuna accelerazione lungo i binari, il contributo del secondo termine deve quindi fornire l'altra metà della forza necessaria per l'equilibrio delle forze e pertanto essere esattamente altrettanto grande.
-
-Dall'equazione $U_0 = L \cos(\alpha) v_H \frac{B}{2}$ si deduce per la velocità di scorrimento del piombo che si stabilisce:
-$$v_H = \frac{2 U_0}{L \cos(\alpha) B} = \frac{2 \cdot 0{,}01 \text{ V}}{0{,}10 \text{ m} \cos(30^\circ)\, 0{,}65 \text{ T}} \approx 0{,}36 \text{ m/s} .$$ (8.12)
-
-Il controllo seguente mostra che anche le unità di misura sono corrette:
-$$[v_H] = \frac{\text{V}}{\text{m kg A}^{-1} \text{s}^{-2}} = \frac{\text{V A s}^2}{\text{kg m}} = \frac{\text{kg m}^2\, \text{s}^{-1}}{\text{kg m}} = \text{m s}^{-1} .$$ (8.13)
-
-È stato utilizzato il fatto che $1 \text{ V A s} = 1 \text{ J} = 1 \text{ kg m}^2\, \text{s}^{-2}$.
-
-Valutazione - Matita a grafite
-Punti
-8.a)
-Affermare la polarità corretta
-1,0
-Giustificare la polarità con il verso della forza di Lorentz
-1,0
-
-8.b)
-Indicare le forze rilevanti con il relativo verso (anche in modo implicito)
-1,0
-Riconoscere l'equilibrio delle forze e affermare il rapporto tra le forze (8.1)
-1,0
-Esprimere la forza di Lorentz in termini delle grandezze date e $B$ (8.5)
-2,0
-Esprimere il peso in termini delle grandezze date (8.6)
-1,0
-Derivare un'espressione per la densità del flusso $B$ (8.7)
-1,0
-Calcolare il valore della densità del flusso (8.8)
-1,0
-Effettuare il controllo delle unità di misura (8.9)
-1,0
-
-8.c)
-Riconoscere che si induce una tensione che oppone la causa
-1,0
-Riconoscere che si stabilisce una velocità terminale
-1,0
-Affermare un'espressione per la tensione indotta come in (8.10)
-1,0
-Riconoscere che la tensione indotta deve essere uguale a $U_0$
-1,0
-Derivare un'espressione per la velocità $v_H$ (8.12)
-1,0
-Calcolo del valore della velocità in (8.12)
-1.0
-Eseguendo il controllo delle unità di misura in (8.13)
-1.0
-17.0
+**Topic:** [[Electromagnetic Induction]], [[Magnetism]], [[Newtonian Mechanics]]
+**Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Rod (object)|Rod]], [[Battery (object)|Battery]], [[Switch (object)|Switch]], [[Wire (object)|Wire]]
+**Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1-CrBo9A9I4DPhcq1eIi4llL-9ckqSoKP/view)
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="IPhO 2026 — Quesito 9" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/satellite,object/planet,object/star"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="IPhO 2026 — Quesito 9" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/satellite,object/planet,object/star,topic/gravitation,topic/astrophysics,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1370,139 +922,7 @@ $$a_G(r) = -\frac{G M_S}{(50 \text{ AE})^2}$$
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 9 Manovra di svingamento e anomalia del pioniere
-(8,0 pts.)
-(idea: Bastian Hacker)
-La sonda spaziale Pioneer 10 è stata lanciata nel 1972 per esplorare il sistema solare esterno e
-che sarebbe stata una delle prime navi spaziali a lasciare il sistema solare per sempre. Ora è situato
-Circa 140 unità astronomiche dal Sole.
-Dopo il lancio, Pioneer 10 ha lasciato il campo gravitazionale terrestre con una velocità di $v_0 = 9{,}4 \text{ km/s}$ relativa alla Terra e tangenziale alla sua orbita. Da lì il test volava
-verso Giove per effettuare una manovra di swing-by che ha avuto a
-rendere possibile il lasciare il sistema solare.
-In seguito, consideriamo tutti i processi all'interno dell'ecliptica e supponiamo che i pianeti orbitino intorno all'Ecliptica.
-Il Sole in orbita circolare nello stesso senso di rotazione. Inoltre, i seguenti valori possono essere:
-Usato per il lavoro:
-Radius of the Earth's orbit (unit astronomical)
-$1 \text{ AE} = 149{,}6 \cdot 10^6 \text{ km}$
-Radius di orbita di Giove
-$r_J = 5{,}2 \text{ AE}$
-Massa solare
-$M_S = 1{,}99 \cdot 10^{30} \text{ kg}$
-Costante solare (potenza della radiazione solare in orbita terrestre)
-$E_0 = 1367 \text{ W/m}^2$
-9.a) Determinare la velocità orbitale $v_2$ con cui la sonda è giunta sull'orbita del pianeta
-Giove. Supponiamo che solo la forza gravitazionale del
-Sun è in grado di intervenire. Determine i componenti di velocità $v_{2,\phi}$ tangentiali e $v_{2,r}$ perpendicolare a
-L'orbita di Giove. (6,0 p.p.)
-Con l'aiuto di una manovra di volo attraverso il campo gravitazionale di Giove, la sonda spaziale è stata in grado di aumentare considerevolmente la sua velocità rispetto al Sole. Supponiamo che questo swing-by manovra cosa
-La sonda può lasciare il sistema solare con la massima velocità possibile. Potete inoltre supporre che il tempo durante il quale Pioneer 10 interagisce gravitationally con Giove
-La durata del manovra è limitata rispetto al periodo orbitale e il
-La forza gravitazionale tra la sonda e Giove è dominante.
-9.b) Determina la velocità radial $v_r(r)$ e in particolare la velocità limitante $v_r(\infty)$
-della sonda dopo la manovra di sorvolo gravitazionale in funzione della distanza $r$ dal Sole. (6,0 p.p.)
-Dopo che la sonda aveva, nel 1980 a 20 AE, si è spostata abbastanza lontano dal Sole per
-predict the influence of various forces accurately enough, inexplicable, inexplicable, inexplicable, inexplicable, inexplicable, inexplicable, inexplicable, inexplicable, inexplicable, inexplicable, inexplicable, inexplicable, inexplicable, inexplicable, inexplicable, inexplicable, inexplicable, inexplicable, inexplicable, inexplicable, inexplicable, inexplicable, inexplicable, inexplicable, inexplicable, inexplicable, inexplicable,
-Un piccolo componente che è stato scoperto nella sua accelerazione. Questa cosiddetta anomalia pionieristica ha
-Le sue origini sono state evidenti e hanno dato luogo a numerose speculazioni su possibili modifiche delle leggi della natura.
-La forza più forte sulla sonda, il cui peso può essere preso a essere di 241 kg, è, dopo
-gravità, causata dalla pressione delle radiazioni solari. L'antenna parabolica,
-che ha un diametro di $d = 2{,}77 \text{ m}$ e a più grandi distanze punti circa verso
-Il sole, assorbe il 20 per cento della luce solare e riflette il resto verso il sole.
-9.c) Determinare approssimativamente l'accelerazione che si verifica dalla pressione di radiazione del Sole
-per la prova a distanza $r \gg 1$ AE dal Sole. Stat how large the contribution
-La crescita delle acque di carbonio è stata aumentata nel 1990 per $r = 50$ AE, and compare it with the acceleration due to
-gravità nel campo gravitazionale del Sole. (6,0 p.p.)
-L'accelerazione osservata, inesplicata, era indeed of a similar order of magnitude, but pointed
-verso il sole. Pertanto, sono stati anche studiati ulteriori effetti, come il vento solare, l'influenza di altri
-corpi celesti, il rinculo del modulo radio e, soprattutto, termico non isotropo
-Le emissioni che, a fine fine, a parte le deviazioni all'interno delle incertezze, sono state in grado di fornire un'efficacia di
-spiegazione dell'anomalia del pioniere.
-Soluzione
-9.a)
-Calcoli e spiegazioni
-Il potenziale gravitazionale nel campo gravitazionale del Sole a una distanza $r$ dal Sole
-is
-$$\phi(r) = -G \frac{M_S}{r} ,$$
-(9.1)
-dove $G$ indica la costante gravitazionale e $M_S$ la massa solare. Per circolare
-Le orbite planetarie, la forza gravitazionale è uguale alla forza centripetal, cioè che
-$$F_G = m \frac{G M_S}{r^2} = m \frac{v^2}{r} = F_Z ,$$
-or
-$$v^2 = \frac{G M_S}{r} = -\phi(r) .$$
-(9.2)
-Questo corrisponde al teorema virile, secondo il quale per questo caso $E_\text{kin} = -\frac{1}{2} E_\text{pot}$ si mantiene. Per la velocità orbitale $v_E$ della Terra, quindi, con $r = r_E = 1$ AE:
-$$v_E^2 = -\phi(r_E) = \frac{G M_S}{1 \text{ AE}} \approx \left(29{,}8 \text{ km/s}\right)^2 .$$
-(9.3)
-La velocità $v_0$ data nella dichiarazione del problema indica la velocità che
-la sonda ha relativa alla Terra quando è ancora geometricamente vicino alla Terra, ma l'influenza
-La gravità della Terra è già trascurabile. La sonda lascia quindi l'orbita della Terra con
-la velocità$^a$
-$$v_1 = v_0 + v_E \approx 9{,}4 \text{ km/s} + 29{,}8 \text{ km/s} = 39{,}2 \text{ km/s}$$
-(9.4)
-e arriva all'orbita di Giove (radius orbitale $r_J = 5{,}2\, r_E$) con la velocità $v_2$. Per
-Questo è seguito attraverso la conservazione dell'energia
-$$E_\text{kin} + E_\text{pot} = \frac{1}{2} m v^2(r) + m \phi(r) = \text{const.}$$
-or
-$$\frac{1}{2} v_1^2 - \frac{G M_S}{r_E} = \frac{1}{2} v_2^2 - \frac{G M_S}{r_J} .$$
-(9.5)
-Così
-$$v_2 = \sqrt{v_1^2 + 2 \phi(r_E) \cdot (1 - 1/5{,}2)} \approx 10{,}1 \text{ km/s} .$$
-(9.6)
-Per l'investigazione della manovra swing-by, il componente radial $v_{2,r}$ e il tangenziale
-Sono necessari i componenti $v_{2,\phi}$ di questa velocità rispetto al Sole. La conservazione del momento angolare $v_\phi r = \text{const.}$ dà
-$$v_{2,\phi} = v_1/5{,}2 \approx 7{,}5 \text{ km/s}$$
-e quindi
-$$v_{2,r} = \sqrt{v_2^2 - v_{2,\phi}^2} \approx 6{,}7 \text{ km/s} .$$
-(9.7)
-$^a$Se la sonda fosse stata lanciata in direzione opposta alla velocità orbitale della Terra, la differenza dovrebbe essere
-considerato qui. Ma poiché la sonda non avrebbe raggiunto Giove, questo caso non è rilevante.
-9.b)
-Calcoli e spiegazioni
-Giove stesso si muove con una velocità orbitale $v_J$ nella direzione tangenziale, per il quale,
-con l'equazione (9.2), si ritiene che:
-$$v_J^2 = -\phi(r_J) \approx (13{,}1 \text{ km/s})^2 .$$
-(9.8)
-Considerate la manovra di swing-by nel resto del quadro di Giove. Il potenziale è statico.
-Quindi la grandezza della velocità della sonda è identica prima e dopo.
-La manovra dovuta alla conservazione dell'energia. Il rapporto di cui sopra
-$$\sqrt{v_{2,r}^2 + (v_{2,\phi} - v_J)^2} = \sqrt{v_{3,r}^2 + (v_{3,\phi} - v_J)^2} ,$$
-(9.9)
-dove $v_3$ indica la velocità nel quadro fisso del Sole dopo la manovra di swing-by, e si è usato che Giove ha lo stesso senso di movimento orbitale intorno al Sole come la Terra.
-Il lato sinistro è già noto e la magnitudo di $v_3$ deve essere massimizzata. Ma il
-magnitude of a sum of two vectors of given length is maximal exactly
-quando i vettori sono allineati in parallelo. Pertanto la velocità di uscita $v_3$ è, in
-Il caso ideale, ancora tangenziale all'orbita e $v_{3,r} = 0$. Equation (9.9) then gives:
-$$v_3 = v_{3,\phi} = v_J + \sqrt{v_{2,r}^2 + (v_{2,\phi} - v_J)^2} \approx 21{,}8 \text{ km/s} .$$
-(9.10)
-La velocità orbitale successiva segue ancora una volta dalla conservazione di energia:
-$$v(r) = \sqrt{v_3^2 + 2(\phi(r_J) - \phi(r))} = \sqrt{v_3^2 + 2\phi(r_J)(1 - r_J/r)} .$$
-(9.11)
-La velocità radial può essere derivata da conservazione di momento angolare e è
-$$v_r(r) = \sqrt{v_3^2 + 2 \phi(r_J)(1 - r_J/r)}\, \sqrt{1 - (r_J/r)^2} \approx \sqrt{(21{,}8 \text{ km/s})^2 - 2 (13{,}1 \text{ km/s})^2 (1 - 5{,}2 \text{ AE}/r)}\, \sqrt{1 - (5{,}2 \text{ AE}/r)^2} .$$
-(9.12)
-In particolare, la velocità di limitazione della sonda segue da equation (9.12) come
-$$v_r(\infty) = \sqrt{v_3^2 + 2 \phi(r_J)} \approx \sqrt{(21{,}8 \text{ km/s})^2 - 2 (13{,}1 \text{ km/s})^2} \approx 11{,}5 \text{ km/s} .$$
-(9.13)
-Con questa velocità Pioneer 10 lascia il sistema solare.
-9.c)
-Calcoli e spiegazioni
-Per i fotoni della luce solare, la relazione relativistica del momento energetico
-$$E = c p .$$
-(9.14)
-A una distanza $r$ dal Sole, la sonda riceve una potenza di radiazione per area di
-$$\frac{P}{A} = E_0 \left(\frac{1 \text{ AE}}{r}\right)^2 ,$$
-(9.15)
-dove $A = \pi d^2/4$ dà l'area cross-sectional del campione. Questo comporta una forza
-sulla prova di $F = \dot{p} = P/c$. Qui la parte riflessa della radiazione trasferisce
-Due volte l'impulso, quindi per l'accelerazione
-$$a_\text{Strahlung}(r) = \frac{F}{m} = \frac{(2 \cdot 0{,}8 + 0{,}2) P}{m c} = \frac{1{,}8\, \pi d^2 E_0}{4 m c} \left(\frac{1 \text{ AE}}{r}\right)^2$$
-(9.16)
-- I risultati. Quindi l'accelerazione, espressa attraverso l'accelerazione a $r = 50$ AE, è
-$$a_\text{Strahlung}(r) = 8{,}2 \cdot 10^{-11} \text{ m/s}^2 \cdot \left(\frac{50 \text{ AE}}{r}\right)^2 .$$
-(9.17)
-L'accelerazione gravitazionale dovuta al Sole, d'altra parte, espressa attraverso il
-Accelerazione a $r = 50$ AE, è
-$$a_G(r) = -\frac{G M_S}{(50 \text{ AE})^2}$$
+Problema 9 Manovra di flyby e anomalia di Pioneer (18,0 pt) (Idea: Bastian Hacker) La sonda spaziale Pioneer 10 fu lanciata nel 1972 per esplorare il sistema solare esterno e doveva essere una delle prime sonde spaziali a lasciare definitivamente il sistema solare. Ormai si trova a circa 140 unità astronomiche dal Sole. Dopo il lancio, Pioneer 10 uscì dal campo gravitazionale terrestre con una velocità di $v_0 = 9{,}4 \text{ km/s}$ rispetto alla Terra e tangenziale alla sua orbita. Da lì la sonda volò verso Giove per effettuare una manovra di flyby che avrebbe dovuto rendere possibile l'abbandono del sistema solare. Di seguito, si considerino tutti i processi all'interno dell'eclittica e si supponga che i pianeti orbitino attorno al Sole su orbite circolari nello stesso verso di rotazione. Inoltre, per i calcoli si possono utilizzare i seguenti valori: raggio dell'orbita terrestre (unità astronomica) $1 \text{ AE} = 149{,}6 \cdot 10^6 \text{ km}$, raggio dell'orbita di Giove $r_J = 5{,}2 \text{ AE}$, massa solare $M_S = 1{,}99 \cdot 10^{30} \text{ kg}$, costante solare (potenza della radiazione solare all'orbita terrestre) $E_0 = 1367 \text{ W/m}^2$. 9.a) Determinare la velocità orbitale $v_2$ con cui la sonda giunse all'orbita di Giove. Si supponga qui che sulla sonda agisca solo la forza gravitazionale del Sole. Determinare le componenti di velocità $v_{2,\phi}$ tangenziale e $v_{2,r}$ perpendicolare all'orbita di Giove. (6,0 pt) Grazie a una manovra di volo attraverso il campo gravitazionale di Giove, la sonda spaziale riuscì ad aumentare considerevolmente la propria velocità rispetto al Sole. Si supponga che questa manovra di flyby sia stata eseguita in modo che la sonda possa lasciare il sistema solare con la velocità più elevata possibile. Si può inoltre supporre che il tempo durante il quale Pioneer 10 interagisce gravitazionalmente con Giove sia piccolo rispetto al periodo orbitale e che, durante la manovra, la forza gravitazionale tra la sonda e Giove sia dominante. 9.b) Determinare la velocità radiale $v_r(r)$ e in particolare la velocità limite $v_r(\infty)$ della sonda dopo la manovra di flyby in funzione della distanza $r$ dal Sole. (6,0 pt) Dopo che, nel 1980, a 20 UA dal Sole, la sonda si fu allontanata abbastanza dal Sole da permettere di prevedere con sufficiente precisione l'influenza delle varie forze, fu scoperta nella sua accelerazione una componente minuscola e inspiegabile. Questa cosiddetta anomalia di Pioneer ha dato origine a numerose speculazioni sulle possibili modifiche delle leggi della natura. La forza più intensa che agisce sulla sonda, la cui massa si può assumere pari a 241 kg, dopo la gravità è dovuta alla pressione di radiazione della radiazione solare. L'antenna parabolica, che ha un diametro di $d = 2{,}77 \text{ m}$ e a distanze maggiori punta approssimativamente verso il Sole, assorbe il 20 % della luce solare e riflette il resto verso il Sole. 9.c) Determinare approssimativamente l'accelerazione che deriva dalla pressione di radiazione solare agente sulla sonda a una distanza dal Sole di $r \gg 1$ UA. Indicare di quanta entità fosse il contributo nel 1990 per $r = 50$ UA, e confrontarlo con l'accelerazione di gravità nel campo gravitazionale solare. (6,0 punti) L'accelerazione osservata e non spiegata era effettivamente dello stesso ordine di grandezza, ma era diretta verso il Sole. Pertanto sono stati esaminati anche altri effetti, come il vento solare, l'influenza di altri corpi celesti, il rinculo del modulo radio e, soprattutto, l'emissione termica non isotropa; alla fine, a parte le deviazioni entro le incertezze, tali effetti sono riusciti a fornire una spiegazione dell'anomalia di Pioneer. Soluzione 9.a) Calcoli e spiegazioni Il potenziale gravitazionale nel campo gravitazionale solare a una distanza dal Sole di $r$ è $$\phi(r) = -G \frac{M_S}{r} ,$$ (9.1), dove $G$ denota la costante gravitazionale e $M_S$ la massa solare. Per le orbite planetarie circolari, la forza gravitazionale è uguale alla forza centripeta, cioè vale $$F_G = m \frac{G M_S}{r^2} = m \frac{v^2}{r} = F_Z ,$$ oppure $$v^2 = \frac{G M_S}{r} = -\phi(r) .$$ (9.2). Ciò corrisponde al teorema del viriale, secondo il quale in questo caso vale $E_\text{kin} = -\frac{1}{2} E_\text{pot}$. Per la velocità orbitale $v_E$ della Terra vale quindi, con $r = r_E = 1$ UA: $$v_E^2 = -\phi(r_E) = \frac{G M_S}{1 \text{ AE}} \approx \left(29{,}8 \text{ km/s}\right)^2 .$$ (9.3). La velocità $v_0$ indicata nell'enunciato del problema denota la velocità che la sonda ha rispetto alla Terra quando è ancora geometricamente vicina alla Terra, ma l'influenza della gravità terrestre è già trascurabile. La sonda abbandona quindi l'orbita terrestre con la velocità $^a$ $$v_1 = v_0 + v_E \approx 9{,}4 \text{ km/s} + 29{,}8 \text{ km/s} = 39{,}2 \text{ km/s}$$ (9.4) e raggiunge l'orbita di Giove (raggio orbitale $r_J = 5{,}2\, r_E$) con la velocità $v_2$. Per questo, per mezzo della conservazione dell'energia, si ottiene $$E_\text{kin} + E_\text{pot} = \frac{1}{2} m v^2(r) + m \phi(r) = \text{const.}$$ oppure $$\frac{1}{2} v_1^2 - \frac{G M_S}{r_E} = \frac{1}{2} v_2^2 - \frac{G M_S}{r_J} .$$ (9.5). Dunque $$v_2 = \sqrt{v_1^2 + 2 \phi(r_E) \cdot (1 - 1/5{,}2)} \approx 10{,}1 \text{ km/s} .$$ (9.6). Per lo studio della manovra di flyby, sono necessari la componente radiale $v_{2,r}$ e la componente tangenziale $v_{2,\phi}$ di questa velocità rispetto al Sole. La conservazione del momento angolare $v_\phi r = \text{const.}$ dà $$v_{2,\phi} = v_1/5{,}2 \approx 7{,}5 \text{ km/s}$$ e quindi $$v_{2,r} = \sqrt{v_2^2 - v_{2,\phi}^2} \approx 6{,}7 \text{ km/s} .$$ (9.7) $^a$ Se la sonda fosse stata lanciata in direzione opposta alla velocità orbitale della Terra, qui si dovrebbe tenere conto della differenza. Ma poiché in tal caso la sonda non avrebbe raggiunto Giove, questo caso non è rilevante. 9.b) Calcoli e spiegazioni Giove stesso si muove con una velocità orbitale $v_J$ in direzione tangenziale; per essa, con l'equazione (9.2), vale: $$v_J^2 = -\phi(r_J) \approx (13{,}1 \text{ km/s})^2 .$$ (9.8) Si consideri la manovra di flyby nel sistema di riferimento a riposo di Giove. Lì il potenziale è statico, cosicché, per conservazione dell'energia, il modulo della velocità della sonda è identico prima e dopo la manovra. Pertanto vale $$\sqrt{v_{2,r}^2 + (v_{2,\phi} - v_J)^2} = \sqrt{v_{3,r}^2 + (v_{3,\phi} - v_J)^2} ,$$ (9.9), dove $v_3$ denota la velocità nel sistema di riferimento solidale al Sole dopo la manovra di flyby, e si è utilizzato il fatto che Giove ha lo stesso verso di moto orbitale attorno al Sole della Terra. Il membro di sinistra è già noto e si deve massimizzare il modulo di $v_3$. Ma il modulo della somma di due vettori di lunghezza data è massimo proprio quando i vettori sono allineati parallelamente. Quindi, nel caso ideale, la velocità di uscita $v_3$ è di nuovo tangente all'orbita e $v_{3,r} = 0$. L'equazione (9.9) dà allora: $$v_3 = v_{3,\phi} = v_J + \sqrt{v_{2,r}^2 + (v_{2,\phi} - v_J)^2} \approx 21{,}8 \text{ km/s} .$$ (9.10) La successiva velocità orbitale deriva ancora una volta dalla conservazione dell'energia: $$v(r) = \sqrt{v_3^2 + 2(\phi(r_J) - \phi(r))} = \sqrt{v_3^2 + 2\phi(r_J)(1 - r_J/r)} .$$ (9.11) La velocità radiale può essere ricavata di nuovo dalla conservazione del momento angolare ed è $$v_r(r) = \sqrt{v_3^2 + 2 \phi(r_J)(1 - r_J/r)}\, \sqrt{1 - (r_J/r)^2} \approx \sqrt{(21{,}8 \text{ km/s})^2 - 2 (13{,}1 \text{ km/s})^2 (1 - 5{,}2 \text{ AE}/r)}\, \sqrt{1 - (5{,}2 \text{ AE}/r)^2} .$$ (9.12) In particolare, la velocità limite della sonda deriva dall'equazione (9.12) come $$v_r(\infty) = \sqrt{v_3^2 + 2 \phi(r_J)} \approx \sqrt{(21{,}8 \text{ km/s})^2 - 2 (13{,}1 \text{ km/s})^2} \approx 11{,}5 \text{ km/s} .$$ (9.13) Con questa velocità, Pioneer 10 lascia il sistema solare. 9.c) Calcoli e spiegazioni Per i fotoni della luce solare vale la relazione relativistica energia-momento $$E = c p .$$ (9.14) A una distanza $r$ dal Sole, la sonda riceve una potenza radiativa per unità di area pari a $$\frac{P}{A} = E_0 \left(\frac{1 \text{ AE}}{r}\right)^2 ,$$ (9.15), dove $A = \pi d^2/4$ rappresenta l'area della sezione trasversale della sonda. Ciò produce sulla sonda una forza pari a $F = \dot{p} = P/c$. Qui la parte riflessa della radiazione trasferisce un momento doppio, cosicché per l'accelerazione si ottiene $$a_\text{Strahlung}(r) = \frac{F}{m} = \frac{(2 \cdot 0{,}8 + 0{,}2) P}{m c} = \frac{1{,}8\, \pi d^2 E_0}{4 m c} \left(\frac{1 \text{ AE}}{r}\right)^2$$ (9.16). Pertanto l'accelerazione, espressa tramite l'accelerazione a $r = 50$ AE, è $$a_\text{Strahlung}(r) = 8{,}2 \cdot 10^{-11} \text{ m/s}^2 \cdot \left(\frac{50 \text{ AE}}{r}\right)^2 .$$ (9.17) L'accelerazione gravitazionale dovuta al Sole, d'altra parte, espressa tramite l'accelerazione a $r = 50$ AE, è $$a_G(r) = -\frac{G M_S}{(50 \text{ AE})^2}$$
 
 **Topic:** [[Gravitation]], [[Astrophysics]], [[Modern-Quantum Physics]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]

@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2014 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2014 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/order-of-magnitude-estimation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -50,6 +50,7 @@ Qual è l'unità di energia nel sistema internazionale di misure (SI)?
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1QH2PwgQbDspFey3ZAVgOgRyBN_sdMRRf/view)
+**Risposta:** **D**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -66,10 +67,11 @@ What is the energy unit in the International System of Measures (SI)?
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1QH2PwgQbDspFey3ZAVgOgRyBN_sdMRRf/view)
+**Answer:** **D**
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2014 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2014 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/order-of-magnitude-estimation,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -106,6 +108,7 @@ Qual è l'alternativa che presenta solo fonti di energia considerate rinnovabili
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1QH2PwgQbDspFey3ZAVgOgRyBN_sdMRRf/view)
+**Risposta:** **D**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -122,10 +125,11 @@ Which of the alternatives only has renewable energy sources?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1QH2PwgQbDspFey3ZAVgOgRyBN_sdMRRf/view)
+**Answer:** **D**
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2014 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2014 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/order-of-magnitude-estimation,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -176,6 +180,7 @@ Calcola la percentuale totale di energia offerta che proviene dalla biomassa.
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1QH2PwgQbDspFey3ZAVgOgRyBN_sdMRRf/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -193,10 +198,14 @@ Estimate what percentage of the total energy offered comes from biomass.
 ![[_attachments/OBF2014_F1_NI_V1/OBF2014_F1_NI_V1_p2_f1.png]]
 *Pie chart renewable energy share Brazil 2012*
 <!--fig:end-->
+**Topic:** [[Order-of-Magnitude Estimation]], [[Conservation of Energy]]
+**Metodi:** [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
+**Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Answer:** **C**
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2014 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2014 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/order-of-magnitude-estimation,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -237,6 +246,7 @@ Dati: volume di un barile di petrolio $\approx 160\,\text{L}$ e densità di petr
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Unit Conversion (competenza)|Unit Conversion]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1QH2PwgQbDspFey3ZAVgOgRyBN_sdMRRf/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -255,10 +265,11 @@ Data: volume of one barrel of oil $\approx 160\,\text{L}$ and density of oil $\a
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Unit Conversion (competenza)|Unit Conversion]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1QH2PwgQbDspFey3ZAVgOgRyBN_sdMRRf/view)
+**Answer:** **C**
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2014 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2014 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/conservation-of-energy,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -299,6 +310,7 @@ Data: Itaipu dispone di 20 turbine; il flusso d'acqua necessario per far funzion
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1QH2PwgQbDspFey3ZAVgOgRyBN_sdMRRf/view)
+**Risposta:** **B**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -317,10 +329,11 @@ Data: Itaipu has 20 turbines; water flow required to operate each turbine is abo
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1QH2PwgQbDspFey3ZAVgOgRyBN_sdMRRf/view)
+**Answer:** **B**
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2014 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2014 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/conservation-of-energy,topic/electromagnetic-induction"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -357,6 +370,7 @@ La generazione di energia elettrica nelle centrali idroelettriche si basa sul fe
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1QH2PwgQbDspFey3ZAVgOgRyBN_sdMRRf/view)
+**Risposta:** **C, D**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -373,10 +387,11 @@ The generation of electrical energy in hydroelectric power plants is based on th
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1QH2PwgQbDspFey3ZAVgOgRyBN_sdMRRf/view)
+**Answer:** **C, D**
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2014 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/battery"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2014 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/battery,topic/electrostatics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -413,6 +428,7 @@ Le batterie o le batterie che acquistiamo al supermercato convertono l'energia i
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1QH2PwgQbDspFey3ZAVgOgRyBN_sdMRRf/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -429,10 +445,11 @@ Batteries or batteries that we buy in the supermarket convert ____________ energ
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1QH2PwgQbDspFey3ZAVgOgRyBN_sdMRRf/view)
+**Answer:** **C**
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2014 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2014 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/order-of-magnitude-estimation,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -469,6 +486,7 @@ Il _____________ è un combustibile alternativo e rinnovabile prodotto a partire
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1QH2PwgQbDspFey3ZAVgOgRyBN_sdMRRf/view)
+**Risposta:** **E**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -485,10 +503,11 @@ _____________ is an alternative and renewable fuel produced from animal or veget
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1QH2PwgQbDspFey3ZAVgOgRyBN_sdMRRf/view)
+**Answer:** **E**
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2014 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2014 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/conservation-of-energy,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -525,17 +544,47 @@ Qual dos gráficos abaixo melhor descreve a potência em função da velocidade?
 
 <div class="qlang-split" data-lang="it"></div>
 
-Una turbina eolica, o aerogeneratore, è in grado di convertire l'energia cinetica del spostamento della massa di aria (vento) in energia elettrica. Calcoli teorici mostrano che la potenza prodotta dal vento che soffia a velocità $v$ e perpendicolare ad una regione di area $A$ è data da $P = A\rho v^3/2$. Il rapporto tra energia fornita e energia prodotta è chiamato efficienza.
+Una turbina eolica, o aerogeneratore, è in grado di convertire l'energia cinetica del movimento della massa d'aria (vento) in energia elettrica. I calcoli teorici mostrano che la potenza prodotta dal vento che soffia con velocità $v$ e perpendicolarmente a una regione di area $A$ è data da $P = A\rho v^3/2$. Il rapporto tra l'energia fornita e l'energia prodotta è chiamato efficienza.
 
-Data per le domande 9 a 12: densità dell'aria $\rho = 1{,}2\,\text{kg/m}^3$, velocità del vento $v = 6\,\text{m/s}$, lunghezza di ciascuna propulsione $R = 50\,\text{m}$, efficienza della turbina $= 60\%$.
+Dati per le domande da 9 a 12: densità dell'aria $\rho = 1{,}2\,\text{kg/m}^3$, velocità del vento $v = 6\,\text{m/s}$, lunghezza di ciascuna elica $R = 50\,\text{m}$, efficienza della turbina $= 60\%$.
 
-Quale dei grafici qui sotto descrive meglio la potenza in funzione della velocità?
+Quale dei grafici sottostanti descrive meglio la potenza in funzione della velocità?
 
 - **A.** Grafico lineare crescente
-- **B.** Grafico quadrato crescente
-- **C.** Grafico cubo crescente
-- **D.** Grafico in decrescente
+- **B.** Grafico quadratico crescente
+- **C.** Grafico cubico crescente
+- **D.** Grafico decrescente
 - **E.** Grafico costante
+
+<!--fig:start-->
+![[_attachments/OBF2014_F1_NI_V1/OBF2014_F1_NI_V1_p3_f2.png]]
+*Cinque opzioni di grafico potenza vs velocità A-E*
+<!--fig:end-->
+<!--fig:start-->
+![[_attachments/OBF2014_F1_NI_V1/OBF2014_F1_NI_V1_p3_f3.png]]
+*Diagramma di una turbina eolica con i componenti etichettati*
+<!--fig:end-->
+
+**Topic:** [[Conservation of Energy]], [[Fluid Mechanics]], [[Newtonian Mechanics]]
+**Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1QH2PwgQbDspFey3ZAVgOgRyBN_sdMRRf/view)
+**Risposta:** **B**
+
+<div class="qlang-split" data-lang="en"></div>
+
+A wind turbine, or aerogenerator, is capable of converting the kinetic energy of the movement of a mass of air (wind) into electrical energy. Theoretical calculations show that the power produced by wind blowing at a speed of $v$ and perpendicularly to an area of $A$ is given by $P = A\rho v^3/2$. The ratio between the energy supplied and the energy produced is called efficiency.
+
+Data for questions 9 to 12: air density $\rho = 1{,}2\,\text{kg/m}^3$, wind speed $v = 6\,\text{m/s}$, length of each propeller $R = 50\,\text{m}$, turbine efficiency $= 60\%$.
+
+Which of the graphs below best describes power as a function of speed?
+
+- **A.** Increasing linear graph
+- **B.** Increasing quadratic graph
+- **C.** Increasing cubic graph
+- **D.** Decreasing graph
+- **E.** Constant graph
 
 <!--fig:start-->
 ![[_attachments/OBF2014_F1_NI_V1/OBF2014_F1_NI_V1_p3_f2.png]]
@@ -543,7 +592,7 @@ Quale dei grafici qui sotto descrive meglio la potenza in funzione della velocit
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/OBF2014_F1_NI_V1/OBF2014_F1_NI_V1_p3_f3.png]]
-*Wind turbine diagram with components labelled*
+*Wind turbine diagram with components labeled*
 <!--fig:end-->
 
 **Topic:** [[Conservation of Energy]], [[Fluid Mechanics]], [[Newtonian Mechanics]]
@@ -551,39 +600,11 @@ Quale dei grafici qui sotto descrive meglio la potenza in funzione della velocit
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1QH2PwgQbDspFey3ZAVgOgRyBN_sdMRRf/view)
-
-<div class="qlang-split" data-lang="en"></div>
-
-A wind turbine, or wind generator, is capable of converting the kinetic energy of the displacement of air mass (wind) into electrical energy. Theoretical calculations show that the power produced by the wind blowing at $v$ and perpendicular to an area $A$ is given by $P = A\rho v^3/2$. The ratio between the energy supplied and the energy produced is called efficiency.
-
-Data for questions 9 to 12: air density $\rho = 1{,}2\,\text{kg/m}^3$, wind speed $v = 6\,\text{m/s}$, length of each propeller $R = 50\,\text{m}$, turbine efficiency $= 60\%$.
-
-Which of the graphs below best describes the power in terms of speed?
-
-- **A** Linear graph increasing
-- **B.** Growing square graph
-- **C.** Growing cubic graph
-- **D** Decreasing chart
-- **E.** Constant chart
-
-<!--fig:start-->
-![[_attachments/OBF2014_F1_NI_V1/OBF2014_F1_NI_V1_p3_f2.png]]
-The following table shows the number of units in the unit of measurement:
-<!--fig:end-->
-<!--fig:start-->
-![[_attachments/OBF2014_F1_NI_V1/OBF2014_F1_NI_V1_p3_f3.png]]
-The following table shows the results of the tests carried out by the manufacturer:
-<!--fig:end-->
-
-**Topic:** [[Conservation of Energy]], [[Fluid Mechanics]], [[Newtonian Mechanics]]
-**Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
-**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** —
-**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1QH2PwgQbDspFey3ZAVgOgRyBN_sdMRRf/view)
+**Answer:** **B**
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2014 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2014 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/conservation-of-energy,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -624,6 +645,7 @@ Data: $\rho = 1{,}2\,\text{kg/m}^3$, $v = 6\,\text{m/s}$, lunghezza di ciascuna 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Unit Conversion (competenza)|Unit Conversion]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1QH2PwgQbDspFey3ZAVgOgRyBN_sdMRRf/view)
+**Risposta:** **A**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -642,10 +664,11 @@ Data: $\rho = 1{,}2\,\text{kg/m}^3$, $v = 6\,\text{m/s}$, length of each propell
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Unit Conversion (competenza)|Unit Conversion]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1QH2PwgQbDspFey3ZAVgOgRyBN_sdMRRf/view)
+**Answer:** **A**
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2014 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2014 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/conservation-of-energy,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -686,6 +709,7 @@ Data: $\rho = 1{,}2\,\text{kg/m}^3$, $v = 6\,\text{m/s}$, lunghezza di ciascuna 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1QH2PwgQbDspFey3ZAVgOgRyBN_sdMRRf/view)
+**Risposta:** **E**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -704,10 +728,11 @@ Dados: $\rho = 1{,}2\,\text{kg/m}^3$, $v = 6\,\text{m/s}$, comprimento de cada h
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1QH2PwgQbDspFey3ZAVgOgRyBN_sdMRRf/view)
+**Answer:** **E**
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2014 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2014 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/conservation-of-energy,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -744,6 +769,7 @@ Si prevede che questa turbina eolica possa generare energia elettrica per circa 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1QH2PwgQbDspFey3ZAVgOgRyBN_sdMRRf/view)
+**Risposta:** **D**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -760,10 +786,11 @@ There is a forecast that this wind turbine can generate electricity for approxim
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1QH2PwgQbDspFey3ZAVgOgRyBN_sdMRRf/view)
+**Answer:** **D**
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="OBF 2014 — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="OBF 2014 — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/astrophysics,topic/conservation-of-energy,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -806,7 +833,7 @@ There is a forecast that this wind turbine can generate electricity for approxim
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="OBF 2014 — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/star,object/planet"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="OBF 2014 — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/star,object/planet,topic/astrophysics,topic/conservation-of-energy,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -849,7 +876,7 @@ There is a forecast that this wind turbine can generate electricity for approxim
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="OBF 2014 — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="OBF 2014 — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -886,7 +913,7 @@ There is a forecast that this wind turbine can generate electricity for approxim
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="OBF 2014 — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="OBF 2014 — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -923,7 +950,7 @@ There is a forecast that this wind turbine can generate electricity for approxim
 
 
 
-<span class="atom-split" id="q17" data-atom="q17" data-title="OBF 2014 — Quesito 17" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q17" data-atom="q17" data-title="OBF 2014 — Quesito 17" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -960,7 +987,7 @@ There is a forecast that this wind turbine can generate electricity for approxim
 
 
 
-<span class="atom-split" id="q18" data-atom="q18" data-title="OBF 2014 — Quesito 18" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q18" data-atom="q18" data-title="OBF 2014 — Quesito 18" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -997,7 +1024,7 @@ There is a forecast that this wind turbine can generate electricity for approxim
 
 
 
-<span class="atom-split" id="q19" data-atom="q19" data-title="OBF 2014 — Quesito 19" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q19" data-atom="q19" data-title="OBF 2014 — Quesito 19" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1034,7 +1061,7 @@ There is a forecast that this wind turbine can generate electricity for approxim
 
 
 
-<span class="atom-split" id="q20" data-atom="q20" data-title="OBF 2014 — Quesito 20" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q20" data-atom="q20" data-title="OBF 2014 — Quesito 20" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 

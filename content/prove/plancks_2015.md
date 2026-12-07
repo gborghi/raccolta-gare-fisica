@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="PLANCKS 2015 — Leiden — Quesito 1" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/special-relativity,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/point-charge,object/electron,object/particle-beam"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="PLANCKS 2015 — Leiden — Quesito 1" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/special-relativity,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/point-charge,object/electron,object/particle-beam,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -68,43 +68,39 @@ Transformation of electric fields: $\overline{\vec E}^{\,\perp} = \gamma(\vec E^
 
 **Un positrone in un campo elettrico** (Jom Luiten — TU Eindhoven)
 
-Un positrone di massa $m$, carica $e$ e velocità iniziale (cioè all'istante $t=0$) $\vec u_0 = u_0 \hat e_y$ viene iniettato in un campo elettrico uniforme $\vec E = E_0 \hat e_x$, cioè perpendicolarmente alle linee del campo elettrico. Studieremo il moto controintuitivo a velocità relativistiche e la traiettoria curva del positrone accelerato. *Alcune formule utili si trovano nella pagina seguente.*
+Un positrone di massa $m$, carica $e$ e velocità iniziale (cioè al tempo $t=0$) pari a $\vec u_0 = u_0 \hat e_y$ viene iniettato in un campo elettrico uniforme $\vec E = E_0 \hat e_x$, ossia con una direzione perpendicolare alle linee di forza del campo elettrico. Studieremo il moto controintuitivo a velocità relativistiche e la traiettoria curva del positrone accelerato. *Alcune formule utili si possono trovare nella pagina successiva.*
 
-**(1.1)** *[1 punto]* Mostra che il fattore di Lorentz relativistico del positrone accelerato è dato da
+**(1.1)** *[1 punto]* Dimostra che il fattore di Lorentz relativistico del positrone accelerato è dato da
 
-$$
-\gamma(t) = \sqrt{1 + \frac{(eE_0 t)^2 + p_0^2}{m^2 c^2}},
-$$
+$$ \gamma(t) = \sqrt{1 + \frac{(eE_0 t)^2 + p_0^2}{m^2 c^2}}, $$
 
-dove $p_0 = m u_0 / \sqrt{1 - u_0^2/c^2}$ è la quantità di moto iniziale del positrone e $c$ è la velocità della luce. Fornisci una derivazione dettagliata con istruzioni chiare per ogni passaggio.
+dove $p_0 = m u_0 / \sqrt{1 - u_0^2/c^2}$ è la quantità di moto iniziale del positrone e $c$ è la velocità della luce. Fornire una derivazione dettagliata con istruzioni chiare per ciascun passaggio.
 
-**(1.2)** *[1 punto]* Ricava le espressioni per le velocità $u_x(t)$ e $u_y(t)$ in funzione del tempo rispettivamente nella direzione $x$ e nella direzione $y$.
+**(1.2)** *[1 punto]* Deriva le espressioni per le velocità di posizione $u_x(t)$ e $u_y(t)$ in funzione del tempo, rispettivamente nella direzione $x$ e nella direzione $y$.
 
-**(1.3)** *[1 punto]* Traccia un unico grafico in cui siano mostrati sia $u_x(t)/u_0$ sia $u_y(t)/u_0$ in funzione del tempo. Esprimi il tempo lungo l'asse orizzontale in unità di $eE_0 t/\sqrt{p_0^2 + m^2 c^2}$.
+**(1.3)** *[1 punto]* Crea un unico grafico in cui sia $u_x(t)/u_0$ sia $u_y(t)/u_0$ siano rappresentati in funzione del tempo. Esprimi il tempo sull'asse orizzontale in unità di $eE_0 t/\sqrt{p_0^2 + m^2 c^2}$.
 
-**(1.4)** *[1 punto]* Discuti e spiega sia il comportamento iniziale sia quello asintotico di $u_x(t)$ e, in particolare, di $u_y(t)$, poiché quest'ultimo mostra un comportamento non newtoniano piuttosto sorprendente: la particella viene apparentemente decelerata in una direzione in cui non agisce alcuna forza.
+**(1.4)** *[1 punto]* Discutere ed esplicare sia il comportamento iniziale sia quello asintotico di $u_x(t)$ e, in particolare, di $u_y(t)$, poiché quest'ultimo mostra un comportamento non newtoniano piuttosto sorprendente: la particella sembra decelerare in una direzione in cui non agisce alcuna forza.
 
-Uno dei maggiori problemi nella fisica degli acceleratori di particelle è come trattare le repulsioni coulombiane tra le particelle nel fascio. Per ottenere un numero sufficiente di eventi nei collisori, ad esempio, centinaia di milioni di particelle cariche devono essere impacchettate in un pacchetto molto compatto. Per il progettato ILC, il successore dell'LHC, i positroni collideranno con gli elettroni a un'energia cinetica di $0.5$ TeV, in pacchetti lunghi centinaia di micron e larghi solo decine di nanometri. Ora studieremo dapprima come la repulsione coulombiana reciproca tra due positroni che viaggiano affiancati in un fascio porti a un'espansione. Successivamente vedremo che qui gli effetti relativistici vengono in nostro soccorso, quando esaminiamo la 'bomba di Coulomb'.
+Uno dei maggiori problemi nella fisica degli acceleratori di particelle è come gestire le repulsioni coulombiane tra le particelle nel fascio. Per ottenere un numero sufficiente di eventi negli acceleratori a collisione, ad esempio, è necessario concentrare centinaia di milioni di particelle cariche in un pacchetto molto compatto. Per l'ILC previsto, successore dell'LHC, i positroni entreranno in collisione con gli elettroni a un'energia cinetica di $0.5$ TeV, in pacchetti lunghi centinaia di micron e larghi solo decine di nanometri. Ora esamineremo innanzitutto come la repulsione coulombiana mutua tra due positroni che viaggiano affiancati in un fascio porti a un'espansione. Successivamente vedremo che, in questo caso, gli effetti relativistici vengono davvero in nostro soccorso quando consideriamo la "bomba coulombiana".
 
-Consideriamo dapprima il problema nel sistema di riferimento inerziale del centro di massa, in cui l'elettrone 1 si trova inizialmente ($t=0$) nella posizione $x_1(t=0) = x_0$ e l'elettrone 2 nella posizione $x_2(t=0) = -x_0$. Sono inizialmente in quiete: $\dot x_1(t=0) = \dot x_2(t=0) = 0$. Assumiamo che le velocità raggiunte dagli elettroni nel sistema del centro di massa rimangano non relativistiche (è consentita la meccanica newtoniana).
+Consideriamo innanzitutto il problema nel sistema di riferimento inerziale del centro di massa, in cui l'elettrone 1 si trova inizialmente ($t=0$) nella posizione $x_1(t=0) = x_0$ e l'elettrone 2 nella posizione $x_2(t=0) = -x_0$. Inizialmente sono fermi: $\dot x_1(t=0) = \dot x_2(t=0) = 0$. Supponiamo che le velocità raggiunte dagli elettroni nel sistema di riferimento del centro di massa rimangano non relativistiche (è ammessa la meccanica newtoniana).
 
-**(1.5)** *[2 punti]* Mostra che il tempo $t$ impiegato dall'elettrone inizialmente in posizione $x_0$ per raggiungere la posizione $x$ è dato da
+**(1.5)** *[2 punti]* Dimostrare che il tempo $t$ necessario affinché l'elettrone, inizialmente nella posizione $x_0$, raggiunga la posizione $x$, è dato da
 
-$$
-\frac{t}{t_0} = \sqrt{\left(\frac{x}{x_0}-1\right)\frac{x}{x_0}} + \ln\left(\sqrt{\frac{x}{x_0}-1} + \sqrt{\frac{x}{x_0}}\right),
-$$
+$$ \frac{t}{t_0} = \sqrt{\left(\frac{x}{x_0}-1\right)\frac{x}{x_0}} + \ln\left(\sqrt{\frac{x}{x_0}-1} + \sqrt{\frac{x}{x_0}}\right), $$
 
-con $t_0 = \sqrt{\dfrac{8\pi\varepsilon_0 m x_0^3}{e^2}}$. Fornisci una derivazione dettagliata con istruzioni chiare per ogni passaggio. Suggerimento: usa la conversione dell'energia potenziale in energia cinetica.
+con $t_0 = \sqrt{\dfrac{8\pi\varepsilon_0 m x_0^3}{e^2}}$. Fornisci una derivazione dettagliata con istruzioni chiare per ciascun passaggio. Suggerimento: utilizza la conversione dell'energia potenziale in energia cinetica.
 
-**(1.6)** *[2 punti]* Traccia un grafico di $\frac{t}{t_0}$ in funzione di $x$ da $x = x_0$ fino a $x = 5 x_0$. Ricava un'espressione per la velocità asintotica $v_\infty$ raggiunta dagli elettroni per $|x| \gg |x_0|$. Aggiungi al grafico una curva che mostri il moto a velocità costante $v_\infty$. Per quale intensità (numero di particelle cariche per unità di volume) è giustificato questo trattamento non relativistico? Discuti se in pratica possa verificarsi una situazione in cui il trattamento non relativistico non sarebbe una buona approssimazione.
+**(1.6)** *[2 punti]* Traccia un grafico di $\frac{t}{t_0}$ in funzione di $x$ a partire da $x = x_0$ per $x = 5 x_0$. Deriva un'espressione per la velocità asintotica $v_\infty$ che gli elettroni raggiungono per $|x| \gg |x_0|$. Aggiungi al grafico una curva che rappresenti il moto a velocità costante $v_\infty$. Per quale intensità (numero di particelle cariche per unità di volume) tale trattamento non relativistico è giustificato? Discuti se nella pratica possa verificarsi una situazione in cui il trattamento non relativistico non costituirebbe una buona approssimazione.
 
-**(1.7)** *[2 punti]* Considera ora il problema nel sistema del laboratorio, in cui entrambi gli elettroni si muovono inizialmente con velocità $v_z \gg v_\infty$ nella direzione $z$, soddisfacendo $v_z(0) = \pm z_0$, $\dot x_1(0) = \dot x_2(0) = 0$. Ricava le espressioni per il vettore campo elettrico e per il vettore campo magnetico dovuti all'elettrone 2 nella posizione dell'elettrone 1.
+**(1.7)** *[2 punti]* Ora si consideri il problema nel sistema di riferimento del laboratorio, in cui entrambi gli elettroni inizialmente si muovono con velocità $v_z \gg v_\infty$ nella direzione $z$, soddisfacendo $v_z(0) = \pm z_0$, $\dot x_1(0) = \dot x_2(0) = 0$. Si ricavino le espressioni per il vettore del campo elettrico e per il vettore del campo magnetico dovuti all'elettrone 2 nella posizione dell'elettrone 1.
 
-**(1.8)** *[2 punti]* Alle velocità relativistiche i problemi della repulsione coulombiana sono fortunatamente attenuati dagli effetti relativistici. Calcola la forza esercitata dall'elettrone 2 sull'elettrone 1 in funzione di $z_1$. Usando il fatto che $v_z \gg v_\infty$, cosicché il fattore di Lorentz può essere approssimato da $\gamma = 1/\sqrt{1 - v_z^2/c^2}$, mostra che la repulsione nel sistema del laboratorio è soppressa di un fattore $1/\gamma^2$ rispetto al sistema del centro di massa, cioè rispetto all'intuizione non relativistica newtoniana. Usa argomenti relativistici di base, come la dilatazione temporale e l'aumento relativistico della massa, per spiegare questa soppressione. Discuti perché questa soppressione è essenziale per il punto di collisione nel futuro collisore ILC.
+**(1.8)** *[2 punti]* A velocità relativistiche, per fortuna, gli effetti relativistici attenuano i problemi legati alla repulsione coulombiana. Calcola la forza esercitata dall'elettrone 2 sull'elettrone 1 in funzione di $z_1$. Utilizzando il fatto che $v_z \gg v_\infty$, cosicché il fattore di Lorentz può essere approssimato da $\gamma = 1/\sqrt{1 - v_z^2/c^2}$, dimostra che, nel sistema di laboratorio, la repulsione è soppressa di un fattore $1/\gamma^2$ rispetto al sistema del centro di massa, cioè rispetto all'intuizione newtoniana non relativistica. Usa argomentazioni relativistiche di base, come la dilatazione del tempo e l'aumento relativistico della massa, per spiegare questa soppressione. Discuti perché questa soppressione è essenziale per il punto di collisione nel futuro collisore ILC.
 
-**Formule utili.** Equazione del moto relativistica: $\vec F = \dot{\vec p} = \gamma m \vec u$, con $\vec F$ la forza applicata e $\gamma = (1 - u^2/c^2)^{-1/2} = (1-\beta^2)^{-1/2}$ il fattore di Lorentz relativistico. L'energia totale della particella è data da $E = \gamma m c^2 = mc^2 + E_{kin}$, con $mc^2$ l'energia a riposo della particella ed $E_{kin} = (\gamma - 1)mc^2$ l'energia cinetica acquisita attraverso l'accelerazione. Nota: questa *non* è la familiare energia cinetica newtoniana.
+**Formule utili.** Equazione del moto relativistica: $\vec F = \dot{\vec p} = \gamma m \vec u$, con $\vec F$ la forza applicata e $\gamma = (1 - u^2/c^2)^{-1/2} = (1-\beta^2)^{-1/2}$ il fattore di Lorentz relativistico. L'energia totale della particella è data da $E = \gamma m c^2 = mc^2 + E_{kin}$, con $mc^2$ l'energia a riposo della particella e $E_{kin} = (\gamma - 1)mc^2$ l'energia cinetica acquisita tramite l'accelerazione. Nota: questa *non* è la familiare energia cinetica newtoniana.
 
-Trasformazione dei campi elettrici: $\overline{\vec E}^{\,\perp} = \gamma(\vec E^\perp + \vec v \times \vec B^\perp)$, $\overline E^{\,//} = E^{//}$, dove il sistema di riferimento 'con barra' ha velocità $\vec v$ rispetto al sistema 'senza barra' e $\perp$ indica la componente del campo elettrico perpendicolare a $\vec v$ e $//$ quella parallela a $\vec v$. Trasformazione dei campi magnetici: $\overline{\vec B}^{\,\perp} = \gamma(\vec B^\perp - \vec v \times \vec E^\perp/c^2)$, $\overline B^{\,//} = B^{//}$. Fai attenzione ai segni $+$ e $-$!
+Trasformazione dei campi elettrici: $\overline{\vec E}^{\,\perp} = \gamma(\vec E^\perp + \vec v \times \vec B^\perp)$, $\overline E^{\,//} = E^{//}$, dove il sistema di riferimento 'bar' ha velocità $\vec v$ rispetto al sistema di riferimento 'non-bar' e $\perp$ denota la componente del campo elettrico perpendicolare a $\vec v$ e $//$ parallela a $\vec v$. Trasformazione dei campi magnetici: $\overline{\vec B}^{\,\perp} = \gamma(\vec B^\perp - \vec v \times \vec E^\perp/c^2)$, $\overline B^{\,//} = B^{//}$. Fate attenzione ai segni di $+$ e $-$!
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1yO0cxulTSMyIYtGXkAQr8Z5jsgxPPXFl/view)
 **Topic:** [[Special Relativity]], [[Electromagnetism]]
@@ -114,7 +110,7 @@ Trasformazione dei campi elettrici: $\overline{\vec E}^{\,\perp} = \gamma(\vec E
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="PLANCKS 2015 — Leiden — Quesito 2" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/elasticity-and-materials,argomento/meccanica,difficolta/5,multidisciplina/multi,object/rod,object/beam"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="PLANCKS 2015 — Leiden — Quesito 2" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/elasticity-and-materials,argomento/meccanica,difficolta/5,multidisciplina/multi,object/rod,object/beam,topic/elasticity-e-materials,topic/mathematics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -160,36 +156,31 @@ We consider now the above case to the case of a perfectly flexible polymer that 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Configurazioni delle molecole di DNA** (Helmut Schiessel  Leiden University)
+**Configurazioni delle molecole di DNA** (Helmut Schiessel — Università di Leida)
 
-Il DNA è un polimero piuttosto rigido. Le sue proprietà meccaniche possono essere ben approssimate dal modello di catena simile a vermi, che descrive il DNA come una barra elastica con lunghezza di contorno fissa e un'energia di piegatura locale (per lunghezza) che viene data da $(A/2)\cdot(1/R^2)$. Qui $A$ indica il modulo di piegatura dell'asta e $R$ il raggio di curvatura locale.
+Il DNA è un polimero piuttosto rigido. Le sue proprietà meccaniche possono essere ben approssimate dal modello a catena vermiforme, che descrive il DNA come una barra elastica con lunghezza di contorno fissa e un'energia di flessione locale (per unità di lunghezza) data da $(A/2)\cdot(1/R^2)$. Qui $A$ denota il modulo di flessione della barra e $R$ il raggio di curvatura locale.
 
-Le forme di tali aste in varie condizioni di confine sono state elaborate da Leonhard Euler nel 1744, vedi Figura 1. Queste forme, le cosiddette Euler elasticas, sono descritte da funzioni ellitte difficili da gestire. Un approssimazione utile che in genere si devia solo del 10% dal risultato esatto è l'approssimazione circolo-linea. Uno sostituisce la forma esatta con un insieme di linee rette e sezioni di cerchi che sono collegati senza problemi. Per esempio, consideriamo la metà della figura 8 che Euler chiama Fig. 8 (vedi figura 1). Si ottiene questa forma quando si piega un fascio in modo tale che le sue due estremità si toccino, un problema di minimizzazione rilevante che chiede come distribuire la curvatura lungo l'asta in una figura senza tensione (vedi Figura 1).
+Le forme di tali aste in varie condizioni al contorno furono determinate da Leonhard Euler nel 1744; si veda la Figura 1. Queste forme, le cosiddette elastiche di Euler, sono descritte da funzioni ellittiche di difficile trattamento. Un'approssimazione utile, che di solito si discosta dal risultato esatto solo di circa il 10%, è l'approssimazione cerchio-retta. Si sostituisce la forma esatta con un insieme di rette e archi di cerchio collegati in modo liscio. A titolo di esempio, si consideri metà del 8 sdraiato che Euler ebbe modo di chiamare Fig. 8 (si veda la Figura 1). Si ottiene questa forma quando si flette una trave in modo che le sue due estremità si tocchino: si tratta di un problema di minimizzazione rilevante che chiede come distribuire la curvatura lungo l'asta in una figura priva di tensione (si veda la Figura 1).
 
-> ![[PLANCKS_2015_p2_f1.png]]
-> *Figura 1: disegni di Euler 1744 delle elastica.*
+> ![[PLANCKS_2015_p2_f1.png]] > *Figura 1: Disegni delle elastiche di Eulero del 1744.*
 
-**(2.1)** *[3 punti] * Estimare questo angolo utilizzando un approccio a una linea circolare. Si può approssimare il ciclo di lacrime con due linee che si toccano ad una estremità e sono collegate attraverso una sezione circolare all'altra estremità. Supponiamo che la lunghezza totale della goccia sia costante. Questo problema di minimizzazione rilevante può essere risolto analiticamente (in relazione all'angolo). Qual è l'angolo ottimale?
+**(2.1)** *[3 punti]* Stima questo angolo utilizzando un'approssimazione a cerchio e linee. Puoi approssimare la spirale a goccia con due linee che si toccano a un'estremità e sono collegate tramite un tratto circolare all'altra estremità. Supponi che la lunghezza totale della goccia sia costante. Questo rilevante problema di minimizzazione può essere risolto analiticamente (rispetto all'angolo). Qual è l'angolo ottimale?
 
-> ![[PLANCKS_2015_p2_f2.png]]
-> *Figura 2: Configurazione di una catena vermiforme.*
+> ![[PLANCKS_2015_p2_f2.png]] > *Figura 2: Configurazione di una catena a forma di verme.*
 
-Consideramo quindi una molecola di DNA libera, cioè una molecola senza vincoli, ma che si basa su fluttuazioni termiche. Si può dimostrare che per una catena vermiforme (vedi Figura 2) gli orientamenti $\hat t(s)$ e $\hat t(s+l_P)$ delle tangenti lungo la molecola, separati da una lunghezza di contorno $l_P$ (la lunghezza di persistenza, $l_P \approx 50$ nm per il DNA), non sono correlati. Più precisamente, la funzione di correlazione tangente-tangente decade esponenzialmente con la lunghezza del contorno della catena:
+Consideriamo ora una molecola di DNA libera, cioè una molecola priva di vincoli, ma tenendo conto delle fluttuazioni termiche. Si può dimostrare che, per una catena vermiforme (vedi Figura 2), le orientazioni $\hat t(s)$ e $\hat t(s+l_P)$ delle tangenti lungo la molecola, separate da una lunghezza di contorno $l_P$ (la lunghezza di persistenza, $l_P \approx 50$ nm per il DNA), sono non correlate. Più precisamente, la funzione di correlazione tangente-tangente decresce esponenzialmente con la lunghezza di contorno della catena:
 
-$$
-\langle \hat t(0) \cdot \hat t(s) \rangle = e^{-s/l_P}.
-$$
+$$ \langle \hat t(0) \cdot \hat t(s) \rangle = e^{-s/l_P}. $$
 
-Considerando ora il caso di cui sopra, il caso di un polimero perfettamente flessibile che non ha alcuna limitazione  la cosiddetta catena di freeware joint. Come mostrato alla figura 3, questa catena è caratterizzata dall'insieme di vettori di legame $\{\vec r_1, \vec r_2, \dots, \vec r_N\}$ (vedere figura 3).
+Ora consideriamo il caso sopra esposto come il caso di un polimero perfettamente flessibile che non presenta alcun vincolo — la cosiddetta catena a giunti liberi. Come mostrato nella Figura 3, questa catena è caratterizzata dall'insieme dei vettori di legame $\{\vec r_1, \vec r_2, \dots, \vec r_N\}$ (vedi Figura 3).
 
-> ![[PLANCKS_2015_p2_f3.png]]
-> *Figura 3: La catena di freature connessioni.*
+> ![[PLANCKS_2015_p2_f3.png]] > *Figura 3: La catena a giunti liberi.*
 
-**(2.2)** *[1 punto] * Calcolare il valore $a$ delle r.h.s. sono soluzioni dell'equazione di Legendre, il vettore di distanza da estremità a estremità $\vec R$ della catena polimerica in termini di vettori di legame.
+**(2.2)** *[1 punto]* Calcola il valore $a$ del membro di destra; le soluzioni dell'equazione di Legendre, il vettore della distanza estremo-estremo $\vec R$ della catena polimerica in termini dei vettori di legame.
 
-**(2.3)** *[1 punto] * Determinare per questo modello polimerico la distanza media quadrata di fine a fine $\langle R^2 \rangle = \langle \vec R^2 \rangle = \left\langle \left(\sum_{i=1}^N \vec r_i\right)^2 \right\rangle$. Suggerimento: utilizzare i fatti che ogni obbligazione ha una lunghezza fissa, $\langle \vec r_i^2 \rangle = b^2$, e che i diversi obbligazioni non sono correlati tra loro, ovvero $\langle \vec r_i \cdot \vec r_j \rangle = 0$ per $i \neq j$.
+**(2.3)** *[1 punto]* Determina per questo modello polimerico la distanza estremo-estremo quadratica media $\langle R^2 \rangle = \langle \vec R^2 \rangle = \left\langle \left(\sum_{i=1}^N \vec r_i\right)^2 \right\rangle$. Suggerimento: usa il fatto che ogni legame ha una lunghezza fissa, $\langle \vec r_i^2 \rangle = b^2$, e che legami diversi sono non correlati tra loro, cioè $\langle \vec r_i \cdot \vec r_j \rangle = 0$ per $i \neq j$.
 
-**(2.4)** *[1 punto] * Lungi catene vermiche con $L \gg l_P$ sembrano catene flessibili su grandi scale di lunghezza. Mostra questo confrontando le espressioni per $\langle R^2 \rangle$ da 2.2 e 2.3.
+**(2.4)** *[1 punto]* Le lunghe catene vermiformi con $L \gg l_P$ assomigliano a catene flessibili su grandi scale di lunghezza. Dimostralo confrontando le espressioni per $\langle R^2 \rangle$ tratte da 2.2 e 2.3.
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1yO0cxulTSMyIYtGXkAQr8Z5jsgxPPXFl/view)
 **Topic:** [[Elasticity & Materials]], [[Mathematics]]
@@ -199,7 +190,7 @@ Considerando ora il caso di cui sopra, il caso di un polimero perfettamente fles
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="PLANCKS 2015 — Leiden — Quesito 3" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/newtonian-mechanics,argomento/meccanica,difficolta/5,multidisciplina/mono,object/spring"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="PLANCKS 2015 — Leiden — Quesito 3" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/newtonian-mechanics,argomento/meccanica,difficolta/5,multidisciplina/mono,object/spring,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -252,7 +243,7 @@ Considerate un slinky (cioè: una molla aperta flessibile) sospesa dalla sua par
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="PLANCKS 2015 — Leiden — Quesito 4" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/electron,object/particle-beam"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="PLANCKS 2015 — Leiden — Quesito 4" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/electron,object/particle-beam,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -307,45 +298,41 @@ where $|\Psi_n\rangle$ denotes the $n$th interlayer state.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Misurare gli stati interstrato nel grafene e nella grafite** (Sense Jan van der Molen — Leiden University)
+**Misurazione degli stati interstrato nel grafene e nella grafite** (Relatore: Jan van der Molen — Università di Leida)
 
-In un microscopio elettronico a bassa energia (LEEM), gli elettroni sondano le proprietà di un campione interagendo in modo coerente con gli strati superiori del campione (vedi Fig. 1). Gli elettroni riflessi sono raccolti da un rivelatore a pixel per formare un'immagine spaziale. L'energia con cui gli elettroni arrivano, $E$, è regolabile tra circa $0$ e $50$ eV. Questi valori sono definiti rispetto alla cosiddetta energia del vuoto $E_{vac}$, che assumiamo come nostro zero, cioè $E_{vac} = 0$. Nel vuoto, la relazione di dispersione degli elettroni, che lega l'energia dell'elettrone $E$ e il numero d'onda dell'elettrone $k$, è data da
+In un microscopio elettronico a bassa energia (LEEM), gli elettroni sondano le proprietà di un campione interagendo in modo coerente con gli strati superficiali del campione (vedi Fig. 1). Gli elettroni riflessi vengono raccolti da un rilevatore a pixel per generare un'immagine spaziale. L'energia con cui gli elettroni arrivano, $E$, è regolabile tra circa $0$ e $50$ eV. Questi valori sono definiti rispetto a quella che viene chiamata energia del vuoto $E_{vac}$, che assumiamo come nostro zero, cioè $E_{vac} = 0$. Nel vuoto, la relazione di dispersione degli elettroni, che lega l'energia degli elettroni $E$ al numero d'onda degli elettroni $k$, è data da
 
-$$
-E(k) = \frac{\hbar^2 k^2}{2 m_0},
-$$
+$$ E(k) = \frac{\hbar^2 k^2}{2 m_0}, $$
 
-dove $m_0$ è la massa a riposo dell'elettrone libero, e $\hbar = \frac{h}{2\pi}$ con $h$ la costante di Planck. Correggendo gli errori delle lenti (aberrazioni), il LEEM a Leiden ha una risoluzione laterale (cioè nel piano) di $1.4$ nm a $5$ eV.
+dove $m_0$ è la massa a riposo dell'elettrone libero, e $\hbar = \frac{h}{2\pi}$ con $h$ la costante di Planck. Correggendo gli errori dell'obiettivo (le aberrazioni), il LEEM di Leida presenta una risoluzione laterale (cioè nel piano) di $1.4$ nm a $5$ eV.
 
-> ![[PLANCKS_2015_p4_f1.png]]
-> *Figure 1.*
+> ![[PLANCKS_2015_p4_f1.png]] > *Figura 1.*
 
-**(4.1)** *[1 punto]* Esprimi la risoluzione in termini della lunghezza d'onda lambda a $5$ eV. C'è, in linea di principio, margine di miglioramento?
+**(4.1)** *[1 punto]* Esprimi la risoluzione in termini di lunghezza d'onda lambda a $5$ eV. In linea di principio, c'è margine di miglioramento?
 
-**(4.2)** *[1 punto]* Che cosa dovrebbe accadere alla risoluzione se l'energia di arrivo dell'elettrone si avvicina a $0$ eV? Che cosa significa, fisicamente, quest'ultima situazione?
+**(4.2)** *[1 punto]* Cosa dovrebbe accadere alla risoluzione se l'energia di impatto dell'elettrone si avvicina a $0$ eV? Che cosa significa, fisicamente, quest'ultima situazione?
 
-È interessante notare che il LEEM non ha soltanto una buona risoluzione laterale. È anche una sonda ideale per studiare le proprietà dei materiali stratificati nella direzione verticale $z$. L'esempio più semplice sarebbe costituito da due strati di grafene (il grafene è un foglio esagonale di atomi di carbonio, la cui struttura all'interno di ciascuno strato è così forte che possiamo considerarlo uno specifico cristallo elettronico). Questa idea è riassunta dalla figura seguente, in cui una specifica energia si avvicina a $0.5$ eV, in pacchetti lunghi centinaia di micron e larghi solo decine di nanometri. Ora studieremo dapprima come l'energia dell'elettrone $z$ e il vettore d'onda verticale dell'elettrone $k_z$. Per calcolare $E(k_z)$, costruiamo dapprima una funzione d'onda nello spazio $k_z$ prendendo una trasformata di Fourier delle funzioni d'onda interstrato nello spazio $z$, tale che:
+Curiosamente, LEEM non ha solo una buona risoluzione laterale. È anche una sonda ideale per studiare le proprietà dei materiali stratificati nella direzione verticale $z$. L'esempio più semplice sarebbe costituito da due strati di grafene (il grafene è una lamina esagonale di atomi di carbonio; la struttura all'interno di ciascuno strato è così robusta che possiamo considerarlo un cristallo elettronico specifico). Questa idea è riassunta nella seguente immagine, in cui un'energia specifica si avvicina a $0.5$ eV, in fasci lunghi centinaia di micron e larghi solo decine di nanometri. Ora indagheremo innanzitutto come l'energia elettronica $z$ e il vettore d'onda elettronico verticale $k_z$. Per calcolare $E(k_z)$, costruiamo innanzitutto una funzione d'onda nello spazio $k_z$ prendendo la trasformata di Fourier delle funzioni d'onda interstrato nello spazio $z$, in modo che:
 
 $$
 |k_z\rangle = \frac{1}{\sqrt N} \sum_{n=1}^N e^{i n k_z c} |\Psi_n\rangle,
 $$
 
-dove $|\Psi_n\rangle$ indica l'$n$-esimo stato interstrato.
+dove $|\Psi_n\rangle$ denota lo stato interstrato $n$°.
 
-> ![[PLANCKS_2015_p4_f2.png]]
-> *Figure 2.*
+> ![[PLANCKS_2015_p4_f2.png]] > *Figura 2.*
 
-**(4.3)** *[2 punti]* Calcola la relazione di dispersione $\varepsilon(k_z)$ calcolando $\langle k_z | H | k_z \rangle$. Assumiamo che si accoppino solo gli stati interstrato primi vicini, ancora con integrale di hopping $-t$. Gli stati interstrato più lontani tra loro hanno accoppiamento nullo.
+**(4.3)** *[2 punti]* Calcola la relazione di dispersione $\varepsilon(k_z)$ calcolando $\langle k_z | H | k_z \rangle$. Si assume che si accoppino solo gli stati interstrato dei vicini più prossimi, ancora con l'integrale di salto $-t$. Gli stati interstrato più distanti tra loro hanno accoppiamento nullo.
 
-**(4.4)** *[1 punto]* Traccia la curva $E(E)$ che ci si aspetta di misurare per la grafite. Chiarisci quali scale di energia sono coinvolte.
+**(4.4)** *[1 punto]* Disegna lo schizzo della curva $E(E)$ che ci si aspetta di misurare per il grafite. Indica chiaramente quali scale energetiche sono coinvolte.
 
-**(4.5)** *[1 punto]* Passiamo a due strati di grafene (vedi 4.3-4.5). Finora abbiamo assunto che il fascio di elettroni raggiunga il campione con incidenza normale. Supponi di cambiare l'angolo di incidenza dalla normale verso un'incidenza quasi radente (cioè l'elettrone arriva quasi orizzontalmente).
+**(4.5)** *[1 punto]* Passiamo a due strati di grafene (vedi 4.3-4.5). Finora abbiamo supposto che il fascio elettronico raggiunga il campione con incidenza normale. Supponiamo di modificare l'angolo di incidenza, facendolo passare da normale a quasi rasante (ossia l'elettrone arriva quasi orizzontalmente).
 
-**(4.6)** *[2 punti]* Calcola la relazione di dispersione $\varepsilon(k_z)$ calcolando $\langle k_z | H | k_z \rangle$. Assumiamo che si accoppino solo gli stati interstrato primi vicini, ancora con integrale di hopping $-t$. Gli stati interstrato più lontani tra loro hanno accoppiamento nullo.
+**(4.6)** *[2 punti]* Calcola la relazione di dispersione $\varepsilon(k_z)$ calcolando $\langle k_z | H | k_z \rangle$. Si assume che si accoppino solo gli stati interstrato dei vicini più prossimi, ancora con integrale di salto $-t$. Gli stati interstrato più distanti tra loro hanno accoppiamento nullo.
 
-**(4.7)** *[1 punto]* Traccia la curva $I(E)$ che ci si aspetta di misurare per la grafite. Chiarisci quali scale di energia sono coinvolte.
+**(4.7)** *[1 punto]* Disegna lo schizzo della curva $I(E)$ che ci si aspetta di misurare per il grafite. Indica chiaramente quali scale energetiche sono coinvolte.
 
-**(4.8)** *[2 punti]* Che cosa accadrà alla posizione energetica del minimo nella curva $I(E)$ del grafene a doppio strato (Fig. 2) quando l'angolo viene cambiato da normale a non normale? Spiega perché. (Puoi dare una risposta qualitativa e usare uno schizzo. Tuttavia, spiega la fisica di base.)
+**(4.8)** *[2 punti]* Cosa accadrà alla posizione energetica della depressione nella curva $I(E)$ del grafene a doppio strato (Fig. 2) quando l'angolo viene variato da normale a non normale? Spiega perché. (Puoi fornire una risposta qualitativa e usare uno schizzo. Tuttavia, spiega comunque la fisica di base.)
 
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1yO0cxulTSMyIYtGXkAQr8Z5jsgxPPXFl/view)
 **Topic:** [[Modern-Quantum Physics]], [[Wave Optics]]
@@ -355,7 +342,7 @@ dove $|\Psi_n\rangle$ indica l'$n$-esimo stato interstrato.
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="PLANCKS 2015 — Leiden — Quesito 5" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/fluid-mechanics,argomento/fluidi,difficolta/5,multidisciplina/mono,object/pipe-tube,object/sphere,object/cylinder"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="PLANCKS 2015 — Leiden — Quesito 5" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/fluid-mechanics,argomento/fluidi,difficolta/5,multidisciplina/mono,object/pipe-tube,object/sphere,object/cylinder,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -451,106 +438,92 @@ where $V$ is the initial volume of the examined sample and $dV$ is the isotherma
 **Topic:** [[Fluid Mechanics]], [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Continuity Equation (metodo)|Continuity Equation]], [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Unit Conversion (competenza)|Unit Conversion]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Sphere (object)|Sphere]], [[Cylinder (object)|Cylinder]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Sphere (object)|Sphere]], [[Cylinder (object)|Cylinder]]
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Fisica della produzione di petrolio e gas** (Pavel Levchenko)
+**Fisica della Produzione di Petrolio e Gas** (Pavel Levchenko)
 
-È un comune fraintendimento pensare che il petrolio si trovi sotto forma di un lago sotterraneo. In realtà, esso si trova in pori molto piccoli con dimensioni paragonabili al diametro di un capello umano. Lo spazio vuoto tra le particelle di sabbia è riempito da una spugna riempita d'acqua. Qui le molecole possono muoversi tra i pori e le molecole di petrolio nel flusso dolce tenderanno ad accelerare il flusso più lento, mentre l'intrusione di molecole più lente nel flusso più veloce sotto la superficie della roccia sopra il giacimento esercita una pressione enorme sulla 'spugna petrolifera', il petrolio risale in superficie (vedi Figura 1a).
+È un fraintendimento comune ritenere che il petrolio si trovi sotto forma di lago sotterraneo. In realtà, esso è presente in pori molto piccoli, le cui dimensioni sono paragonabili al diametro di un capello umano. Lo spazio vuoto tra le particelle di sabbia è occupato da una spugna piena d'acqua. Qui le molecole possono muoversi tra i pori, e le molecole di petrolio che entrano nel flusso dolce tenderanno ad accelerare il flusso più lento, mentre l'intrusione di molecole più lente nel flusso più veloce, al di sotto della superficie della roccia sopra il serbatoio, esercita una pressione enorme sulla "spugna di petrolio"; il petrolio fluisce verso la superficie (vedi Figura 1a).
 
 *In questo problema trascuriamo gli effetti capillari e gravitazionali sul flusso del fluido.*
 
-> ![[PLANCKS_2015_p5_f1.png]]
-> *Figura 1: (a) Schema del processo di produzione del petrolio. (b) Rappresentazione del mezzo poroso (grani in bianco e spazio vuoto in blu). (c) Impilamento cubico di grani sferici identici.*
+> ![[PLANCKS_2015_p5_f1.png]] > *Figura 1: (a) Schema del processo di produzione dell'olio. (b) Rappresentazione del mezzo poroso (granuli in bianco e spazio vuoto in blu). (c) Impilamento cubico di granuli sferici identici.*
 
-**Concetti di base.** Una delle caratteristiche più importanti del giacimento è la *porosità*, ovvero la frazione dello spazio vuoto nella roccia rispetto al volume totale:
+**Concetti di base.** Una delle caratteristiche più importanti del giacimento è la *porosità*, che rappresenta il rapporto tra il volume dei vuoti nella roccia e il volume totale:
 
-$$
-\phi = \frac{V_{void}}{V_{grains} + V_{void}},
-$$
+$$ \phi = \frac{V_{void}}{V_{grains} + V_{void}}, $$
 
 dove $V$ indica il volume.
 
-Per comprendere il significato di questo concetto, si immaginino delle palline identiche (grani di sabbia) disposte in una pila come mostrato nella Figura 1c.
+Per comprendere il significato di questo concetto, immagina delle sfere identiche (granelli di sabbia) che vengono ammucchiate come mostrato nella Figura 1c.
 
-**(5.1)** *[1 punto]* Trovare la porosità del sistema descritto nella Figura 1c nel caso in cui il numero di palline sia infinitamente grande.
+**(5.1)** *[1 punto]* Determina la porosità del sistema descritto nella Figura 1c nel caso in cui il numero di sfere sia infinitamente grande.
 
-Un flusso di fluido tra i grani di sabbia è controllato dalla *viscosità* e dalla *permeabilità*. Si consideri un flusso di fluido viscoso attraverso un tubo di lunghezza $L_0$ e raggio $r_0$ (vedi Figura 2). Le molecole del fluido si muovono lungo cammini liberi e collidono tra loro. Tuttavia, questo processo non è uniforme. In prossimità del contorno solido le molecole restano bloccate, mentre in altre regioni la velocità varia con un profilo simile allo schizzo mostrato nella Figura 2. Procedere per analogia con il trasporto del calore potrebbe aiutare notevolmente a risolvere questo problema, poiché l'approccio è molto simile.
+Un flusso di fluido tra i grani di sabbia è controllato dalla *viscosità* e dalla *permeabilità*. Si consideri un flusso del fluido viscoso attraverso un tubo di lunghezza $L_0$ e raggio $r_0$ (vedi Figura 2). Le molecole del fluido si muovono lungo percorsi liberi e collidono tra loro. Tuttavia, questo processo non è uniforme. Vicino al confine solido le molecole restano bloccate, mentre in altre regioni la velocità varia secondo un profilo simile a quello dello schizzo mostrato nella Figura 2. Un'analogia con il trasferimento di calore potrebbe aiutarti in modo significativo a risolvere questo problema, poiché l'approccio è molto simile.
 
-> ![[PLANCKS_2015_p5_f2.png]]
-> *Figura 2: Schema del flusso di fluido viscoso nel tubo. (Non in scala.)*
+> ![[PLANCKS_2015_p5_f2.png]] > *Figura 2: Schemi del flusso di fluido viscoso nel tubo. (Non in scala.)*
 
-La ragione di questo effetto è l'attrito interno del fluido, ovvero la viscosità. Se due strati adiacenti di fluido scorrono con velocità leggermente diverse, il moto casuale delle molecole più veloci nella corsia più lenta induce uno strato più veloce (la 'più recente' equazione ben nota:
+La causa di questo effetto è l'attrito interno del fluido, ovvero la viscosità. Se due strati adiacenti di fluido scorrono con velocità leggermente diverse, il moto casuale delle molecole più veloci verso lo strato più lento induce in uno strato più veloce (l'equazione ben nota 'più recente':
 
-$$
-F_{fr} = -\mu A_{f} \frac{dv}{dy},
-$$
+$$ F_{fr} = -\mu A_{f} \frac{dv}{dy}, $$
 
-dove $F_{fr}$ è la forza di attrito che si manifesta tra due strati sottili del fluido separati da una piccola distanza $dy$, che hanno una differenza di velocità $dv$. $A_{f}$ è l'area di contatto su cui è applicata la forza di attrito interno e $\mu$ è una proprietà del fluido detta *coefficiente di viscosità*.
+Dove $F_{fr}$ è una forza di attrito che si manifesta tra due sottili strati del fluido separati da una piccola distanza $dy$, i quali presentano differenze di velocità pari a $dv$. $A_{f}$ è un'area di contatto sulla quale viene applicata la forza di attrito interno, e $\mu$ è una proprietà del fluido chiamata *coefficiente di viscosità*.
 
-**(5.2)** *[1 punto]* Trovare la distribuzione di velocità $v(y)$ in funzione di $\mu$, $L_0$, $r_0$, $P_1$ e $P_2$. Assumere che il cammino libero medio all'interno del tubo sia piccolo rispetto a $r_0$.
+**(5.2)** *[1 punto]* Determina la distribuzione della velocità $v(y)$ in funzione di $\mu$, $L_0$, $r_0$, $P_1$ e $P_2$. Si assuma che la lunghezza del cammino libero medio all'interno del tubo sia piccola rispetto a $r_0$.
 
-**(5.3)** *[1 punto]* Trovare il coefficiente $k_0$ dell'equazione di Poiseuille.
+**(5.3)** *[1 punto]* Determina il coefficiente $k_0$ dell'equazione di Poiseuille.
 
-L'azione di questi strati è governata dalla legge di Darcy:
+L'azione di questi strati è regolata dalla legge di Darcy:
 
-$$
-q = \frac{dV}{dt} = \frac{k}{\mu} \frac{P_{in} - P_{out}}{L} A,
-$$
+$$ q = \frac{dV}{dt} = \frac{k}{\mu} \frac{P_{in} - P_{out}}{L} A, $$
 
-dove $\frac{dV}{dt}$ è la quantità di fluido trasferita attraverso il tubo in un certo intervallo di tempo. $A$ e $L$ sono l'area della sezione trasversale e la lunghezza del tappo poroso e $k$ è la *permeabilità*, che è funzione del tempo.
+dove $\frac{dV}{dt}$ è la quantità di fluido trasferita attraverso il tubo in un certo intervallo di tempo. $A$ e $L$ sono l'area della sezione trasversale e la lunghezza del tappo poroso, e $k$ è la *permeabilità*, che è una funzione del tempo.
 
-> ![[PLANCKS_2015_p5_f3.png]]
-> *Figura 3: Diagramma che mostra le definizioni della legge di Darcy.*
+> ![[PLANCKS_2015_p5_f3.png]] > *Figura 3: Diagramma che mostra le definizioni della legge di Darcy.*
 
-**(5.4)** *[1 punto]* Stimare la permeabilità del sistema descritto in 5.1 in funzione di $\phi$, $r_0$, $P_1$, $P_2$. Assumere che il cammino libero medio all'interno del tubo sia piccolo rispetto a $r_0$ e che la porosità $\phi$ di questo sistema sia uguale a $1 \cdot 10^{-9} m^2$.
+**(5.4)** *[1 punto]* Stimare la permeabilità del sistema descritto in 5.1 in termini di $\phi$, $r_0$, $P_1$, $P_2$. Si assuma che la lunghezza di percorso libero media all'interno del tubo sia piccola rispetto a $r_0$ e che la porosità $\phi$ di questo sistema sia uguale a $1 \cdot 10^{-9} m^2$.
 
-Di solito, le proprietà della roccia non sono uniformi in tutto il giacimento. Due campioni adiacenti possono avere permeabilità $k$ diversa ma la stessa lunghezza $L$. Il fluido si muove facilmente attraverso la parte ad alta permeabilità, mentre è più difficile attraverso la parte a bassa permeabilità. Si consideri il caso di due pezzi che differiscono nella loro lunghezza d'onda, chiamati rosso e blu per semplicità. Suggerimento: in questo caso, gli operatori di creazione dovrebbero essere indicizzati con la proprietà del fotone.
+Di solito, le proprietà della roccia non sono uniformi in tutto il giacimento. Due campioni adiacenti possono avere una permeabilità $k$ diversa ma la stessa lunghezza $L$. Il fluido si muove facilmente attraverso la parte ad alta permeabilità, mentre è più difficile attraversare la parte a bassa permeabilità. Si consideri il caso di due pezzi che differiscono per la loro lunghezza d'onda, chiamati rosso e blu per semplicità. Suggerimento: in questo caso, gli operatori di creazione dovrebbero essere indicizzati in base alla proprietà del fotone.
 
-> ![[PLANCKS_2015_p5_f4.png]]
-> *Figura 4: Campione di roccia composito.*
+> ![[PLANCKS_2015_p5_f4.png]] > *Figura 4: Campione di roccia composita.*
 
-**(5.5)** *[2 punti]* Determinare per il sistema descritto come un sistema di tubi contorti (Figura 3), con permeabilità $k = k_0 \phi^2$, dove $k_0$ è il coefficiente del sistema che sono connessi in serie con $k = 1 \cdot 10^{-9} m^2$, e che i diversi legami sono caratterizzati dall'insieme di lunghezza fissa, $\langle r_i^2 \rangle = b^2$, e che i diversi legami sono correlati al 'nuovo' campione omogeneo. Per calcolare questo 'nuovo', cercare la doppia permeabilità $k_{eff}$.
+**(5.5)** *[2 punti]* Determinare, per il sistema descritto come sistema di tubi torciti (Figura 3), con permeabilità $k = k_0 \phi^2$, dove $k_0$ è il coefficiente del sistema collegato in serie con $k = 1 \cdot 10^{-9} m^2$, e che legami diversi sono caratterizzati dall'insieme di lunghezza fissa $\langle r_i^2 \rangle = b^2$, e che legami diversi sono correlati al campione omogeneo 'nuovo'. Per calcolare questo 'nuovo', cercare la permeabilità doppia $k_{eff}$.
 
-**(5.6)** *[1 punto]* Trovare la permeabilità efficace del sistema $k_{eff}$.
+**(5.6)** *[1 punto]* Determina la permeabilità efficace del sistema $k_{eff}$.
 
-**Pozzo verticale.** Spesso il giacimento può essere modellato come un cilindro (vedi Figura 5). Per questo problema tutte le proprietà sono state mediate come nella parte precedente, quindi possiamo modellare il giacimento come un singolo cilindro con permeabilità $k$. Il disco del giacimento ha dimensioni $h$, un raggio esterno $R$ e un raggio interno del pozzo $r_w$ (vedi Figura 5). La pressione al contorno esterno è $P_b$, e la pressione del pozzo (nel raggio interno) è $P_w$. Nel vuoto, la dispersione dell'elettrone. Si noti che la lunghezza del pozzo è molto maggiore del raggio ($h \ll R$), si può concludere che il fluido scorre solo in direzione radiale.
+**Pozzo verticale.** Spesso il serbatoio può essere modellato come un cilindro (vedi Figura 5). Per questo problema, tutte le proprietà sono state mediate come nella parte precedente, quindi possiamo modellare il serbatoio come un unico cilindro con permeabilità $k$. Il disco del serbatoio ha dimensioni $h$, un raggio esterno $R$ e un raggio interno del pozzo $r_w$ (vedi Figura 5). La pressione al contorno esterno è $P_b$, e la pressione nel pozzo (al raggio interno) è $P_w$. Nel vuoto, la dispersione degli elettroni. Si noti che la lunghezza del pozzo è molto maggiore del raggio ($h \ll R$); si può concludere che il fluido scorre solo in direzione radiale.
 
-> ![[PLANCKS_2015_p5_f5.png]]
-> *Figura 5: Giacimento cilindrico con un pozzo verticale perforato al centro.*
+> ![[PLANCKS_2015_p5_f5.png]] > *Figura 5: Serbatoio cilindrico con un pozzo verticale trivellato al centro.*
 
-**(5.7)** *[2 punti]* Trovare la velocità del petrolio $v_w$ all'interno del pozzo con raggio $r_w = 0.1$ m e una portata di $1\cdot10^{-3}$ m$^3$/s.
+**(5.7)** *[2 punti]* Determina la velocità dell'olio $v_w$ all'interno del pozzo avente raggio $r_w = 0.1$ m e portata di $1\cdot10^{-3}$ m$^3$/s.
 
-**(5.8)** *[1 punto]* Trovare la relazione tra $q$, il volume di fluido che scorre al secondo, e la differenza di pressione $\Delta P = P_b - P_w$, in funzione di $k$, $\mu$, $h$, $P_b$, $P_w$, $R$ e $r_w$.
+**(5.8)** *[1 punto]* Trova la relazione tra $q$, il volume di fluido che fluisce al secondo, e la differenza di pressione $\Delta P = P_b - P_w$, in termini di $k$, $\mu$, $h$, $P_b$, $P_w$, $R$ e $r_w$.
 
-**(5.9)** *[1 punto]* Qual è la quantità di fluido trasferita attraverso il tubo in un certo intervallo di tempo (cioè la portata), in funzione di $k$, $\mu$, $h$, $\Delta P$, $R$ e $r_w$?
+**(5.9)** *[1 punto]* Qual è la quantità di fluido trasferita attraverso il tubo in un certo intervallo di tempo (ossia la portata), in termini di $k$, $\mu$, $h$, $\Delta P$, $R$ e $r_w$?
 
-**Modellazione dell'esaurimento del giacimento.** In questa parte verrà analizzato il processo di esaurimento per il giacimento mostrato nella Figura 6. Il pozzo ha una parte orizzontale, pertanto il flusso di fluido nel giacimento è lineare ($h \ll L$). Il pozzo ha una lunghezza fissa, mentre il volume del giacimento cambia durante la produzione nel processo di produzione. La compressibilità del giacimento $c$ può essere trattata come una costante, che è funzione della definizione fisica:
+**Modellazione dell'esaurimento del giacimento.** In questa parte verrà analizzato il processo di esaurimento per il giacimento mostrato nella Figura 6. Il pozzo presenta una sezione orizzontale; pertanto, il flusso di fluido nel giacimento è lineare ($h \ll L$). Il pozzo bool ha una lunghezza fissa, mentre il volume del giacimento varia durante la produzione nel corso del processo produttivo. La compressibilità del giacimento $c$ può essere trattata come una costante, che è una funzione della definizione fisica:
 
-$$
-c = -\frac{1}{V} \left(\frac{dV}{dP}\right)_T,
-$$
+$$ c = -\frac{1}{V} \left(\frac{dV}{dP}\right)_T, $$
 
-dove $V$ è il volume iniziale del campione esaminato e $dV$ è la variazione isoterma di volume, quando viene applicata una pressione aggiuntiva $dP$.
+dove $V$ è il volume iniziale del campione esaminato e $dV$ è la variazione di volume isoterma quando viene applicata una pressione aggiuntiva $dP$.
 
-> ![[PLANCKS_2015_p5_f6.png]]
-> *Figura 6: Sistema usato per modellare l'esaurimento del giacimento.*
+> ![[PLANCKS_2015_p5_f6.png]] > *Figura 6: Sistema utilizzato per modellare l'esaurimento del serbatoio.*
 
-**(5.10)** *[2 punti]* Mostrare che il fondo del pozzo $P_w$ è costante (colonna idrostatica di petrolio). Tuttavia, la pressione al contorno $P_b(t)$ è costante. Così come la portata di produzione del petrolio $q(t)$.
+**(5.10)** *[2 punti]* Dimostrare che il fondo del pozzo $P_w$ è costante (colonna idrostatica di olio). Tuttavia, la pressione al contorno $P_b(t)$ è costante. Così come il tasso di produzione di olio $q(t)$.
 
-**(5.11)** *[2 punti]* Ricavare un'espressione esplicita per $q(t)$ in funzione di $k$, $\mu$, $c$, $\phi$ e delle dimensioni del giacimento, se la portata iniziale è $q_0$.
+**(5.11)** *[2 punti]* Deriva un'espressione esplicita per $q(t)$ in funzione di $k$, $\mu$, $c$, $\phi$ e delle dimensioni del serbatoio, se la portata iniziale è $q_0$.
 
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1yO0cxulTSMyIYtGXkAQr8Z5jsgxPPXFl/view)
 **Topic:** [[Fluid Mechanics]], [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Continuity Equation (metodo)|Continuity Equation]], [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Unit Conversion (competenza)|Unit Conversion]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Sphere (object)|Sphere]], [[Cylinder (object)|Cylinder]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Sphere (object)|Sphere]], [[Cylinder (object)|Cylinder]]
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="PLANCKS 2015 — Leiden — Quesito 6" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/nuclear-and-particle-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/disk"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="PLANCKS 2015 — Leiden — Quesito 6" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/nuclear-and-particle-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/disk,topic/nuclear-e-particle-physics,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -633,73 +606,55 @@ An example of scattering with absorption is scattering due to a black disc. An i
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Scattering** (Eric Laenen and Robbert Rietkerk — University of Amsterdam)
+**Scattering** (Eric Laenen e Robbert Rietkerk — Università di Amsterdam)
 
-**Scattering dal potenziale di Yukawa.** Le particelle subatomiche vengono spesso studiate attraverso esperimenti di scattering. In un esempio, calcoleremo la sezione d'urto differenziale per un'onda incidente essendo la migliore squadra di studenti di fisica del mondo! Speriamo che vi godrete la competizione. Prima di iniziare a lavorare sugli esercizi, devono essere fatte alcune osservazioni. La probabilità che un'onda incidente con vettore d'onda $\vec k$ venga diffusa con vettore d'onda $\vec k'$ e la probabilità è data da
+**Diffusione con il potenziale di Yukawa.** Le particelle subatomiche vengono spesso studiate tramite esperimenti di diffusione. In un esempio, calcoleremo la sezione d'urto differenziale per un'onda incidente che è la migliore squadra di studenti di fisica al mondo! Speriamo che la competizione vi piaccia. Prima di iniziare a lavorare sugli esercizi, bisogna fare alcune osservazioni. La probabilità che un'onda incidente con vettore d'onda $\vec k$ venga diffusa con vettore d'onda $\vec k'$ e la probabilità sono date da
 
-$$
-V(r) = V_0 \frac{e^{-\mu r}}{\mu r},
-$$
+$$ V(r) = V_0 \frac{e^{-\mu r}}{\mu r}, $$
 
-dove $V_0$ è un fattore di normalizzazione complessivo e $\mu$ è l'inverso della portata del potenziale. La sezione d'urto differenziale nella cosiddetta approssimazione di Born, assumere che questa accelerazione sia costante?
+dove $V_0$ è un fattore di normalizzazione complessivo e $\mu$ è l'inverso dell'intervallo del potenziale. Nella cosiddetta approssimazione di Born, la sezione d'urto differenziale: si assume che questa accelerazione sia costante?
 
 **(6.1)** *[2 punti]* Nella prima approssimazione di Born (ad esempio per potenziali deboli e/o particelle incidenti veloci), l'ampiezza di scattering $f(\theta)$ è legata al potenziale da
 
-$$
-f(\theta) = -\frac{m}{2\pi\hbar^2} \int d^3 r' \, e^{i(\vec k - \vec k')\cdot\vec r'} V(r')\, e^{i \vec k' \cdot \vec r'} \quad \text{for large } r \,,
-$$
+$$ f(\theta) = -\frac{m}{2\pi\hbar^2} \int d^3 r' \, e^{i(\vec k - \vec k')\cdot\vec r'} V(r')\, e^{i \vec k' \cdot \vec r'} \quad \text{for large } r \,, $$
 
-$$
-f(\theta) = \sum_{\ell=0}^\infty (2\ell+1) f_\ell(k) P_\ell(\cos\theta) \,.
-$$
+$$ f(\theta) = \sum_{\ell=0}^\infty (2\ell+1) f_\ell(k) P_\ell(\cos\theta) \,. $$
 
-I polinomi di Legendre $P_\ell(x)$ al secondo membro sono soluzioni dell'equazione di Legendre,
+I polinomi di Legendre $P_\ell(x)$ a secondo membro sono soluzioni dell'equazione di Legendre,
 
-$$
-\frac{d}{dx}\left[(1 - x^2)\frac{dP_\ell(x)}{dx}\right] + \ell(\ell+1)P_\ell(x) = 0 \,,
-$$
+$$ \frac{d}{dx}\left[(1 - x^2)\frac{dP_\ell(x)}{dx}\right] + \ell(\ell+1)P_\ell(x) = 0 \,, $$
 
-e sono dati esplicitamente in termini della formula di Rodrigues,
+e sono forniti esplicitamente in termini della formula di Rodrigues,
 
-$$
-P_\ell(x) = \frac{1}{2^\ell\,\ell!}\frac{d^\ell}{dx^\ell}(x^2 - 1)^\ell \,,
-$$
+$$ P_\ell(x) = \frac{1}{2^\ell\,\ell!}\frac{d^\ell}{dx^\ell}(x^2 - 1)^\ell \,, $$
 
 dove $\ell$ è un intero non negativo.
 
-**(6.2)** *[3 punti]* Mostrare che i polinomi di Legendre sono ortogonali, nel senso che
+**(6.2)** *[3 punti]* Dimostrare che i polinomi di Legendre sono ortogonali, nel senso che
 
-$$
-\int_{-1}^1 dx\; P_\ell(x)\, P_{\ell'}(x) = \frac{2}{2\ell+1}\delta_{\ell,\ell'} \,.
-$$
+$$ \int_{-1}^1 dx\; P_\ell(x)\, P_{\ell'}(x) = \frac{2}{2\ell+1}\delta_{\ell,\ell'} \,. $$
 
-La quantità di interesse è ora l'ampiezza complessa dell'onda parziale $f_\ell(k)$. Essa è vincolata dal *teorema ottico*, che lega la parte immaginaria dell'ampiezza in avanti alla sezione d'urto totale:
+Ora la grandezza di interesse è l'ampiezza dellaonda parziale complessa $f_\ell(k)$. Essa è vincolata dal *teorema ottico*, che lega la parte immaginaria dell'ampiezza a angolo zero alla sezione d'urto totale:
 
-$$
-\mathrm{Im}\, f(\theta = 0) = \frac{k}{4\pi}\sigma_{tot} \,.
-$$
+$$ \mathrm{Im}\, f(\theta = 0) = \frac{k}{4\pi}\sigma_{tot} \,. $$
 
-Per un potenziale sferico come il diffusore di questo problema, le ampiezze delle onde parziali hanno soltanto un intervallo finito di valori di $\ell$. La sezione d'urto può essere legata alle ampiezze delle onde parziali tramite
+Per un potenziale sferico come quello dello scatteratore di questo problema, le ampiezze delle onde parziali hanno soltanto un intervallo finito di valori di $\ell$. La sezione d'urto può essere messa in relazione con le ampiezze delle onde parziali tramite
 
-$$
-e^{ikz} \simeq \sum_{\ell=0}^\infty (2\ell+1)\frac{1}{2 i k r}\left(e^{ikr} - (-1)^\ell e^{-ikr}\right)P_\ell(\cos\theta) \quad \text{for large } r \,.
-$$
+$$ e^{ikz} \simeq \sum_{\ell=0}^\infty (2\ell+1)\frac{1}{2 i k r}\left(e^{ikr} - (-1)^\ell e^{-ikr}\right)P_\ell(\cos\theta) \quad \text{for large } r \,. $$
 
-**(6.3)** *[3 punti]* Mostrare che i polinomi di Legendre $P_\ell(x)$ al secondo membro sono soluzioni dell'equazione di Legendre.
+**(6.3)** *[3 punti]* Dimostrare che i polinomi di Legendre $P_\ell(x)$ a secondo membro sono soluzioni dell'equazione di Legendre.
 
-**(6.4)** *[3 punti]* Usare il teorema ottico per mostrare che $|S_\ell(k)| = 1$, dove $S_\ell(k) \equiv 1 + 2 i k f_\ell(k)$. Qual è l'interpretazione fisica di questa condizione? Suggerimento: scrivere per esteso la formula per la funzione d'onda e confrontare le onde sferiche entranti e uscenti.
+**(6.4)** *[3 punti]* Usa il teorema ottico per dimostrare che $|S_\ell(k)| = 1$, dove $S_\ell(k) \equiv 1 + 2 i k f_\ell(k)$. Qual è l'interpretazione fisica di questa condizione? Suggerimento: scrivi la formula per la funzione d'onda e confronta le onde sferiche incidenti e uscenti.
 
-In caso di assorbimento da parte del diffusore questa condizione deve essere allentata. Si può allora scrivere $S_\ell(k) = \eta_\ell(k) e^{2 i \delta_\ell(k)}$, con $\eta_\ell(k)$ reale $0 \leq \eta_\ell(k) \leq 1$. In questo caso la sezione d'urto *elastica* è data da
+In caso di assorbimento da parte dello scatteratore, questa condizione deve essere allentata. Si può allora scrivere $S_\ell(k) = \eta_\ell(k) e^{2 i \delta_\ell(k)}$, con $0 \leq \eta_\ell(k) \leq 1$ reale. In questo caso, la sezione d'urto *elastica* è data da
 
-$$
-\sigma_{el} = 4\pi \sum_{\ell=0}^\infty (2\ell+1)|f_\ell(k)|^2 \,,
-$$
+$$ \sigma_{el} = 4\pi \sum_{\ell=0}^\infty (2\ell+1)|f_\ell(k)|^2 \,, $$
 
-mentre la sezione d'urto totale $\sigma_{tot}$ si ottiene ancora dal teorema ottico.
+mentre la sezione trasversale totale $\sigma_{tot}$ si ottiene ancora dal teorema ottico.
 
-Un esempio di scattering con assorbimento è lo scattering dovuto a un disco nero. Un'onda incidente arriva perpendicolarmente su questo disco. Il disco ha raggio $R$ ed è capace di assorbimento totale: $\eta_\ell(k) = 0$. Restringendo l'attenzione allo scattering di lunghezze d'onda corte (grandi $k$) si limita il numero quantico di momento angolare dell'onda parziale a $\ell \leq L = kR$.
+Un esempio di diffusione con assorbimento è la diffusione dovuta a un disco nero. Un'onda incidente cade perpendicolarmente su questo disco. Il disco ha raggio $R$ ed è in grado di assorbire completamente: $\eta_\ell(k) = 0$. Limitandosi alla diffusione di lunghezze d'onda corte ($k$ elevato), si limita a $\ell \leq L = kR$ il numero quantico del momento angolare dell'onda parziale.
 
-**(6.5)** *[3 punti]* Calcolare la sezione d'urto elastica così come la sezione d'urto totale. Spiegare la differenza.
+**(6.5)** *[3 punti]* Calcola la sezione d'urto elastica nonché la sezione d'urto totale. Spiega la differenza.
 
 **Fonte:** [Testo (PDF) — p.15](https://drive.google.com/file/d/1yO0cxulTSMyIYtGXkAQr8Z5jsgxPPXFl/view)
 **Topic:** [[Nuclear & Particle Physics]], [[Modern-Quantum Physics]]
@@ -709,7 +664,7 @@ Un esempio di scattering con assorbimento è lo scattering dovuto a un disco ner
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="PLANCKS 2015 — Leiden — Quesito 7" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/wire,object/atom,object/electron"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="PLANCKS 2015 — Leiden — Quesito 7" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/wire,object/atom,object/electron,topic/mathematics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -756,37 +711,31 @@ $$
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Contacchi singoli di atomi** (Jan van Ruitenbeek  Università di Leiden)
+**Contatti a singolo atomo** (Jan van Ruitenbeek — Università di Leida)
 
-La resistenza elettrica per i fili macroscopici regolari è il risultato della dispersione degli elettroni su difetti e vibrazioni della rete. Per un filo di sezione incrociata costante, la conduttività $G$ si riduce con la superficie incrociata $A$ e inversamente con la lunghezza $L$: $G \propto A/L$. Questa relazione diventa invalida per i fili molto piccoli. Sotto una certa scala di lunghezza, gli elettroni viaggiano attraverso il filo senza essere sparsi: il filo diventa un conduttore balistico. Vedremo in questo problema che la conduttività viene anche quantizzata a livello di singoli atomi.
+**Il contesto.** La resistenza elettrica dei fili macroscopici ordinari è il risultato della diffusione degli elettroni sui difetti e sulle vibrazioni del reticolo. Per un filo a sezione trasversale costante, la conduttanza $G$ varia in proporzione all'area della sezione trasversale $A$ e in ragione inversa della lunghezza $L$: $G \propto A/L$. Questa relazione non vale per i fili molto piccoli. Al di sotto di una certa scala di lunghezza, gli elettroni attraversano il filo senza essere diffusi: il filo diventa un conduttore balistico. In questo problema vedremo che la conduttanza diventa persino quantizzata a livello di singoli atomi.
 
-In questo limite di dimensioni ridotte è utile considerare la conduttività $G$ piuttosto che la resistenza $R$, dove $G = 1/R$.
+In questo limite di piccole dimensioni, è utile considerare la conduttanza $G$ anziché la resistenza $R$, dove $G = 1/R$.
 
-Quando il diametro di un filo è ridotto a dimensioni atomiche (lunghezza $L$, larghezza $W$ e spessore $D$) del filo sono piccole, $L, W, D \ll \lambda$. Qui $\lambda$ indica la lunghezza d'onda di Fermi. Qui si adattano una serie di modalità di elettroni a onde in piedi. Solo le modalità che hanno un numero d'onda $k$ inferiore al numero d'onda Fermi $k_F$ contribuiscono alla conduttività. Ogni canale di conduttività può trasportare una corrente e il contributo di ciascuno è dato da
+Quando il diametro di un filo viene ridotto a dimensioni atomiche (la lunghezza $L$, la larghezza $W$ e lo spessore $D$ del filo sono piccoli, $L, W, D \ll \lambda$). Qui $\lambda$ denota la lunghezza d'onda di Fermi. Qui trovano spazio diversi modi elettronici a onde stazionarie. Solo i modi con numero d'onda $k$ minore del numero d'onda di Fermi $k_F$ contribuiscono alla conduttanza. Ogni canale di conduttanza può trasportare una corrente, e il contributo di ciascuno è dato da
 
-$$
-G = \frac{2e^2}{h}\sum_n T_n \,.
-$$
+$$ G = \frac{2e^2}{h}\sum_n T_n \,. $$
 
-Questa è la famosa formula di Landauer. Il contributo di ciascun canale alla conduzione è caratterizzato da un numero $T_n$, che dà la probabilità che un elettrone che arriva da un lato del canale venga trasmesso dall'altro. Questa è una probabilità tra zero e uno. Poiché $T_n$ è una probabilità che abbiamo
+Questa è la famosa formula di Landauer. Il contributo di ciascun canale alla conduttanza è caratterizzato da un numero $T_n$, che rappresenta la probabilità che un elettrone che arriva da un lato del canale venga trasmesso all'altro lato. Si tratta di una probabilità compresa tra zero e uno. Poiché $T_n$ è una probabilità, abbiamo
 
-$$
-0 \le T_n \le 1 \,.
-$$
+$$ 0 \le T_n \le 1 \,. $$
 
-La formula di Landauer mostra anche che ogni canale contribuisce al massimo di $2e^2/h$ alla conduttività, dove $e$ è la carica di elettroni e $h$ è la costante di Planck. Il fattore di $2e^2/h$ è il quantum di conduttività. Poiché $T_n$ è una probabilità abbiamo $0 \le T_n \le 1$.
+La formula di Landauer mostra inoltre che ciascun canale contribuisce con un massimo di $2e^2/h$ alla conduttanza, dove $e$ è la carica dell'elettrone e $h$ è la costante di Planck. Il fattore $2e^2/h$ è il quanto di conduttanza. Poiché $T_n$ è una probabilità, si ha $0 \le T_n \le 1$.
 
-Un modo per ottenere maggiori informazioni è misurare il rumore intrinseco nella corrente. Il rumore intrinseco, o rumore di colpo, è dovuto al carattere discreto della carica elettronica. Gli elettroni che arrivano uno dopo l'altro lato del filo producono una corrente che fluctua a causa delle fluttuazioni statistiche dei numeri che arrivano per una data unità di tempo. Questo è molto simile al rumore acustico delle pietre di grossa pioggia che cadono su un tetto. Per un piccolo conduttore caratterizzato da una serie di canali di conduttività con probabilità di trasmissione $\{T_1, T_2, \dots, T_N\}$, la potenza acustica è data da:
+Un modo per ottenere maggiori informazioni è misurare il rumore intrinseco nella corrente. Il rumore intrinseco, o rumore di scatto, è dovuto al carattere discreto della carica dell'elettrone. Gli elettroni che arrivano uno alla volta dall'altra parte del filo generano una corrente che fluctua a causa della fluttuazione statistica del numero di elettroni che arrivano in una data unità di tempo. Ciò è molto simile al rumore acustico prodotto dai chicchi di grandine che cadono su un tetto. Per un conduttore piccolo caratterizzato da un insieme di canali di conduttanza con probabilità di trasmissione $\{T_1, T_2, \dots, T_N\}$, la potenza del rumore è data da,
 
-$$
-S = 2 e I \frac{\sum_{n=1}^N T_n(1 - T_n)}{\sum_{n=1}^N T_n} \,.
-$$
+$$ S = 2 e I \frac{\sum_{n=1}^N T_n(1 - T_n)}{\sum_{n=1}^N T_n} \,. $$
 
 **Problemi.**
 
-**(7.1)** * [6 punti] * Per un dato valore della conduttività $G$, presumendo che sappiamo che ci sono canali $N$ ($N = 1, 2, 3, \dots$), determinare il valore massimo per la potenza rumorosa. Indicare anche i valori dei valori di trasmissione di questa soluzione.
+**(7.1)** *[6 punti]* Per un dato valore della conduttanza $G$, supponendo di sapere che ci sono $N$ canali ($N = 1, 2, 3, \dots$), determinare il valore massimo della potenza del rumore. Indicare inoltre i valori dei parametri di trasmissione per questa soluzione.
 
-**(7.2)** * [6 punti] * Per un dato valore della conduttività $G$, presumendo che si sappiano che ci sono N canali ($N = 1, 2, 3, \dots$), determinare il minimo assoluto per la potenza del rumore. Indicare anche i valori dei valori di trasmissione di questa soluzione.
+**(7.2)** *[6 punti]* Per un dato valore della conduttanza $G$, supponendo di sapere che ci sono N canali ($N = 1, 2, 3, \dots$), determinare il minimo assoluto della potenza del rumore. Indicare inoltre i valori dei valori di trasmissione per questa soluzione.
 
 **Fonte:** [Testo (PDF) — p.17](https://drive.google.com/file/d/1yO0cxulTSMyIYtGXkAQr8Z5jsgxPPXFl/view)
 **Topic:** [[Modern-Quantum Physics]], [[Mathematics]]
@@ -796,7 +745,7 @@ $$
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="PLANCKS 2015 — Leiden — Quesito 8" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/gravitation,argomento/gravitazione-e-astrofisica,difficolta/5,multidisciplina/multi,object/photon,object/star"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="PLANCKS 2015 — Leiden — Quesito 8" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/gravitation,argomento/gravitazione-e-astrofisica,difficolta/5,multidisciplina/multi,object/photon,object/star,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -857,7 +806,7 @@ Un'idea selvaggia nella tecnologia spaziale considera la possibilità di spinger
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="PLANCKS 2015 — Leiden — Quesito 9" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/mono,object/photon"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="PLANCKS 2015 — Leiden — Quesito 9" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/mono,object/photon,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -908,41 +857,37 @@ We have — without telling you — been considering the rather particular case 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Il divisore di fascio quantistico** (Jelmer Renema — Leiden University)
+**Il divisore di fascio meccanico quantistico** (Jelmer Renema — Università di Leida)
 
-Lo stato quantistico della luce si descrive quantizzando l'oscillazione armonica dei campi $E$ e $B$, ottenendo un insieme di operatori di creazione (innalzamento) e distruzione (abbassamento) $a^\dagger$ e $a$, dove ogni eccitazione corrisponde a un fotone.
+Lo stato quantistico della luce è descritto dalla quantizzazione dell'oscillazione armonica dei campi $E$ e $B$, il che porta a un insieme di operatori di creazione (innalzamento) e di annichilazione (abbassamento) $a^\dagger$ e $a$, dove ogni eccitazione corrisponde a un fotone.
 
-In questo esercizio, considereremo l'effetto di un divisore di fascio (ad esempio un pezzo di vetro parzialmente riflettente) su un tale stato di luce. Consideriamo il caso più semplice in cui vi sono due facce di ingresso e due facce di uscita. Un'immagine di un tale divisore di fascio è mostrata di seguito.
+In questo esercizio considereremo l'effetto di un divisore di fascio (ad esempio un pezzo di vetro parzialmente riflettente) su uno stato di luce di questo tipo. Consideriamo il caso più semplice, in cui ci sono due facce d'ingresso e due facce d'uscita. Qui sotto è riportata un'immagine di un tale divisore di fascio.
 
-> ![[PLANCKS_2015_p9_f1.png]]
-> *Figura 1.*
+> ![[PLANCKS_2015_p9_f1.png]] > *Figura 1.*
 
-Indichiamo lo stato all'ingresso del divisore di fascio con $\Psi = |n_1, n_2\rangle$, dove gli indici si riferiscono alle due facce di ingresso del divisore di fascio. L'azione del divisore di fascio è descritta da una trasformazione sugli operatori
+Indichiamo con $\Psi = |n_1, n_2\rangle$ lo stato all'ingresso del divisore di fascio, dove gli indici si riferiscono alle due facce d'ingresso del divisore di fascio. L'azione del divisore di fascio è descritta da una trasformazione applicata agli operatori.
 
-$$
-a_1^\dagger \to \cos\theta a_1'^\dagger + i\sin\theta a_2'^\dagger , \qquad
-a_2^\dagger \to i\sin\theta a_1'^\dagger + \cos\theta a_2'^\dagger
-$$
+$$ a_1^\dagger \to \cos\theta a_1'^\dagger + i\sin\theta a_2'^\dagger , \qquad a_2^\dagger \to i\sin\theta a_1'^\dagger + \cos\theta a_2'^\dagger $$
 
-dove gli operatori con l'apice agiscono sui modi di *uscita* del divisore di fascio, come definito nella figura 1.
+dove gli operatori con apice agiscono sulle modalità *di uscita* del divisore di fascio, come definito nella figura 1.
 
-**(9.1)** *[1 punto]* Verificare che questa trasformazione degli operatori è unitaria. A quale requisito fisico corrisponde?
+**(9.1)** *[1 punto]* Verifica che questa trasformazione operatoriale sia unitaria. A quale requisito fisico corrisponde?
 
-**(9.2)** *[2 punti]* Perché è necessario che il numero di porte di ingresso sia uguale al numero di porte di uscita? Quale grandezza fisica rappresenta $\theta$?
+**(9.2)** *[2 punti]* Perché è necessario che il numero di porte di ingresso sia uguale al numero di porte di uscita? Che grandezza fisica rappresenta $\theta$?
 
-Consideriamo ora lo stato di ingresso $|1, 0\rangle$.
+Ora consideriamo lo stato di input $|1, 0\rangle$.
 
-**(9.3)** *[2 punti]* Usando le relazioni date sopra, calcolare lo stato dopo il divisore di fascio. Qual è la probabilità di trovare il fotone in una delle due facce di uscita?
+**(9.3)** *[2 punti]* Utilizzando le relazioni fornite sopra, calcola lo stato dopo il divisore di fascio. Qual è la probabilità di trovare il fotone su una qualsiasi delle due facce di uscita?
 
-Consideriamo ora lo stato di ingresso $|1, 1\rangle$.
+Ora consideriamo lo stato di ingresso $|1, 1\rangle$.
 
-**(9.4)** *[2 punti]* Usando le relazioni date sopra, calcolare lo stato dopo il divisore di fascio.
+**(9.4)** *[2 punti]* Utilizzando le relazioni fornite sopra, calcola lo stato dopo il divisore di fascio.
 
-**(9.5)** *[2 punti]* Cosa succede quando $\theta = \pi/4$? Alla luce di questo risultato, siete d'accordo con l'affermazione di Paul Dirac del 1923 secondo cui i fotoni possono interferire solo con se stessi? Motivare la risposta.
+**(9.5)** *[2 punti]* Cosa accade quando $\theta = \pi/4$? Alla luce di questo risultato, sei d'accordo con l'affermazione del 1923 di Paul Dirac secondo cui i fotoni possono interferire solo con se stessi? Motiva la tua risposta.
 
-Abbiamo — senza dirvelo — considerato il caso piuttosto particolare di fotoni *identici*. Negli esperimenti, tuttavia, i fotoni possono differire l'uno dall'altro in molti modi: lunghezza d'onda, profilo temporale, profilo spaziale, eccetera.
+Senza dirtelo, abbiamo preso in considerazione il caso piuttosto particolare dei fotoni *identici*. Negli esperimenti, però, i fotoni possono differire tra loro in molti modi: lunghezza d'onda, profilo temporale, profilo spaziale, eccetera.
 
-**(9.6)** *[2 punti]* Come cambierebbe l'esito dell'esperimento descritto in 4 se i fotoni *non* fossero identici? Si consideri il caso di due fotoni che differiscono nella loro lunghezza d'onda, chiamati rosso e blu per semplicità. Suggerimento: in questo caso, gli operatori di creazione dovrebbero essere indicizzati con la proprietà del fotone.
+**(9.6)** *[2 punti]* In che modo cambierebbe l'esito dell'esperimento descritto in 4 se i fotoni *non* fossero identici? Si consideri il caso di due fotoni che differiscono per la lunghezza d'onda, chiamati per semplicità rosso e blu. Suggerimento: in questo caso, gli operatori di creazione dovrebbero essere indicizzati in base alla proprietà del fotone.
 
 **Fonte:** [Testo (PDF) — p.20](https://drive.google.com/file/d/1yO0cxulTSMyIYtGXkAQr8Z5jsgxPPXFl/view)
 **Topic:** [[Modern-Quantum Physics]], [[Wave Optics]]
@@ -952,7 +897,7 @@ Abbiamo — senza dirvelo — considerato il caso piuttosto particolare di foton
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="PLANCKS 2015 — Leiden — Quesito 10" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/fluid-mechanics,argomento/fluidi,difficolta/5,multidisciplina/multi"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="PLANCKS 2015 — Leiden — Quesito 10" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/fluid-mechanics,argomento/fluidi,difficolta/5,multidisciplina/multi,topic/earth-e-environmental-science"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1034,72 +979,55 @@ The boundary layers derived in this problem are now referred to as Ekman boundar
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Spiegazione della deriva degli iceberg dovuta al vento** (Rudi Kunnen — TU Eindhoven)
+**Spiegazione della deriva eolica dei iceberg** (Rudi Kunnen — TU Eindhoven)
 
-L'esploratore polare norvegese Fridtjof Nansen aveva osservato durante una spedizione nel 1893 che gli iceberg non venivano trasportati nella direzione del vento, ma con un angolo da $20$ a $40$ gradi rispetto ad essa. Questo spinse l'oceanografo svedese Vagn Walfrid Ekman a studiare questa caratteristica sconcertante. Nel 1905 egli pubblicò la sua teoria che poteva spiegare questa notevole scoperta.
+L'esploratore polare norvegese Fridtjof Nansen aveva osservato durante una spedizione nel 1893 che gli iceberg non venivano trasportati nella direzione del vento, bensì con un angolo compreso tra $20$ e $40$ gradi rispetto a esso. Ciò indusse l'oceanografo svedese Vagn Walfrid Ekman a studiare questa caratteristica sconcertante. Nel 1905 pubblicò la sua teoria in grado di spiegare questa notevole scoperta.
 
-Il moto di un fluido newtoniano incomprimibile è descritto dalle equazioni di Navier–Stokes
+Il flusso di un fluido newtoniano incomprimibile è descritto dalle equazioni di Navier-Stokes.
 
-$$
-\frac{\partial \vec v}{\partial t} + (\vec v \cdot \vec\nabla)\vec v = -\frac{1}{\rho}\vec\nabla p + \nu \nabla^2 \vec v ,
-$$
+$$ \frac{\partial \vec v}{\partial t} + (\vec v \cdot \vec\nabla)\vec v = -\frac{1}{\rho}\vec\nabla p + \nu \nabla^2 \vec v , $$
 
-che descrivono l'evoluzione nel tempo $t$ della velocità $\vec v$ in un fluido di densità $\rho$ e viscosità cinematica $\nu = \mu/\rho$ ($\mu$ è la viscosità dinamica); $p$ è la pressione. Questa equazione combinata con il vincolo di incomprimibilità
+che descrive l'evoluzione nel tempo $t$ della velocità $\vec v$ in un fluido di densità $\rho$ e viscosità cinematica $\nu = \mu/\rho$ ($\mu$ è la viscosità dinamica); $p$ è la pressione. Questa equazione, combinata con il vincolo di incompressibilità
 
-$$
-\vec\nabla \cdot \vec v = 0 ,
-$$
+$$ \vec\nabla \cdot \vec v = 0 , $$
 
-descrive completamente il moto del fluido a condizione che siano date adeguate condizioni iniziali e al contorno.
+Descrive completamente il moto del fluido a condizione che siano fornite condizioni iniziali e al contorno adeguate.
 
-Alcuni suggerimenti sulle notazioni usate in questa equazione, usando $\vec v = (v_x, v_y, v_z)$:
+Alcuni suggerimenti sulle notazioni impiegate in questa equazione, utilizzando $\vec v = (v_x, v_y, v_z)$:
 
-$$
-\nabla^2 \vec v = (\nabla^2 v_x, \nabla^2 v_y, \nabla^2 v_z),
-$$
+$$ \nabla^2 \vec v = (\nabla^2 v_x, \nabla^2 v_y, \nabla^2 v_z), $$
 
-$$
-(\vec v \cdot \vec\nabla)\vec v = \left(v_x \frac{\partial v_x}{\partial x} + v_y \frac{\partial v_x}{\partial y} + v_z \frac{\partial v_x}{\partial z},\; v_x \frac{\partial v_y}{\partial x} + v_y \frac{\partial v_y}{\partial y} + v_z \frac{\partial v_y}{\partial z},\; v_x \frac{\partial v_z}{\partial x} + v_y \frac{\partial v_z}{\partial y} + v_z \frac{\partial v_z}{\partial z}\right).
-$$
+$$ (\vec v \cdot \vec\nabla)\vec v = \left(v_x \frac{\partial v_x}{\partial x} + v_y \frac{\partial v_x}{\partial y} + v_z \frac{\partial v_x}{\partial z},\; v_x \frac{\partial v_y}{\partial x} + v_y \frac{\partial v_y}{\partial y} + v_z \frac{\partial v_y}{\partial z},\; v_x \frac{\partial v_z}{\partial x} + v_y \frac{\partial v_z}{\partial y} + v_z \frac{\partial v_z}{\partial z}\right). $$
 
-Ekman scoprì che la rotazione assiale della Terra gioca un ruolo importante in questo problema. Assumere un generico vettore di rotazione $\vec\Omega$.
+Ekman ha scoperto che la rotazione assiale della Terra svolge un ruolo importante in questo problema. Si assuma un vettore di rotazione generico $\vec\Omega$.
 
-**(10.1)** *[4 punti]* Mostrare come riscrivere le equazioni di Navier–Stokes nella seguente forma, che rappresenta il moto nel sistema di riferimento co-rotante:
+**(10.1)** *[4 punti]* Mostra come riscrivere le equazioni di Navier–Stokes nella forma seguente, che rappresenta il moto nel sistema di riferimento co-rotante:
 
-$$
-\frac{\partial \vec v}{\partial t} + 2\vec\Omega \times \vec v + (\vec v \cdot \vec\nabla)\vec v = -\frac{1}{\rho}\vec\nabla P + \nu \nabla^2 \vec v .
-$$
+$$ \frac{\partial \vec v}{\partial t} + 2\vec\Omega \times \vec v + (\vec v \cdot \vec\nabla)\vec v = -\frac{1}{\rho}\vec\nabla P + \nu \nabla^2 \vec v . $$
 
-Dare anche un'espressione per $P$, dove $P$ è la cosiddetta pressione ridotta.
+Fornisci anche un'espressione per $P$, dove $P$ è la cosiddetta pressione ridotta.
 
-Per il resto si può assumere una rotazione antioraria attorno all'asse $z$ con velocità angolare positiva $\Omega$. Il bilancio di forze dominante è quello del flusso oceanico lontano dalla superficie e dal fondo dell'oceano, il cosiddetto bilancio geostrofico tra il gradiente di pressione e la forza di Coriolis:
+Per il resto, si può supporre una rotazione antioraria attorno all'asse $z$ con una velocità angolare positiva $\Omega$. L'equilibrio di forze dominante è rappresentato dal flusso oceanico che si allontana dalla superficie, e il fondo oceanico è soggetto al cosiddetto equilibrio geostrofico tra il gradiente di pressione e la forza di Coriolis:
 
-$$
-2\Omega \times \vec v = -\frac{1}{\rho}\vec\nabla P .
-$$
+$$ 2\Omega \times \vec v = -\frac{1}{\rho}\vec\nabla P . $$
 
-Il versore verticale è indicato con $\hat z$. Sotto questo bilancio le componenti orizzontali della velocità perpendicolari alla rotazione sono determinate tramite la geostrofia.
+Il vettore unitario verticale è indicato con $\hat z$. In base a questo bilancio, le componenti orizzontali della velocità perpendicolari alla rotazione vengono determinate tramite geostrofia.
 
-**(10.2)** *[3 punti]* Cosa si può dire sulla variazione verticale di $\vec v$ in base a questo bilancio di forze?
+**(10.2)** *[3 punti]* Cosa si può dire sulla variazione verticale di $\vec v$ sulla base di questo bilancio delle forze?
 
-> ![[PLANCKS_2015_p10_f1.png]]
-> *Figura 1: Schizzo: sforzo del vento sulla superficie dell'oceano.*
+> ![[PLANCKS_2015_p10_f1.png]] > *Figura 1: Schizzo: sforzo del vento sulla superficie oceanica.*
 
-Lo strato limite descritto in questo problema conduce a un cosiddetto strato limite di Ekman. Questa è la parte superiore dell'oceano, dove lo sforzo del vento guida il flusso. Assumiamo l'equazione del moto che trascura la derivata temporale e il termine convettivo $(\vec v \cdot \vec\nabla)\vec v$ per descrivere il flusso nello strato limite in prossimità della parete.
+Lo strato limite descritto in questo problema porta a quello che viene chiamato strato limite di Ekman. Si tratta della parte superiore dell'oceano, in cui lo sforzo del vento governa il flusso. Per descrivere il flusso nello strato limite vicino alla parete, assumiamo l'equazione del moto che trascura la derivata temporale e il termine convettivo $(\vec v \cdot \vec\nabla)\vec v$.
 
-**(10.3)** *[5 punti]* Si consideri una situazione in cui le differenze di pressione orizzontali sono assenti. Usare l'approssimazione di strato limite $\nabla^2 \approx \partial^2/\partial z^2$ per ricavare le componenti orizzontali della velocità $v_x$ e $v_y$ nello strato limite. La soluzione deve soddisfare le seguenti condizioni al contorno:
+**(10.3)** *[5 punti]* Si consideri una situazione in cui non sono presenti differenze di pressione orizzontali. Utilizzando l'approssimazione dello strato limite secondo cui $\nabla^2 \approx \partial^2/\partial z^2$, si ricavino le componenti della velocità orizzontale $v_x$ e $v_y$ nello strato limite. La soluzione deve soddisfare le seguenti condizioni al contorno:
 
-$$
-v_x \to 0,\; v_y \to 0 \quad \text{as } z \to -\infty ,
-$$
+$$ v_x \to 0,\; v_y \to 0 \quad \text{as } z \to -\infty , $$
 
-$$
-\frac{\partial v_x}{\partial z} = \frac{\tau}{\rho\nu},\; \frac{\partial v_y}{\partial z} = 0 \quad \text{at } z = 0 ,
-$$
+$$ \frac{\partial v_x}{\partial z} = \frac{\tau}{\rho\nu},\; \frac{\partial v_y}{\partial z} = 0 \quad \text{at } z = 0 , $$
 
-dove $\tau$ è lo sforzo del vento, diretto nella direzione $x$. Nella vostra soluzione, qual è la direzione di deriva prevista degli iceberg?
+dove $\tau$ è la sollecitazione eolica, orientata nella direzione $x$. Nella tua soluzione, qual è la direzione prevista della deriva dei iceberg?
 
-Gli strati limite ricavati in questo problema sono ora chiamati strati limite di Ekman, in onore della persona che per prima li descrisse teoricamente.
+Gli strati limite ricavati in questo problema sono ora denominati strati limite di Ekman, in onore della persona che per prima li descrisse teoricamente.
 
 **Fonte:** [Testo (PDF) — p.21](https://drive.google.com/file/d/1yO0cxulTSMyIYtGXkAQr8Z5jsgxPPXFl/view)
 **Topic:** [[Fluid Mechanics]], [[Earth & Environmental Science]]

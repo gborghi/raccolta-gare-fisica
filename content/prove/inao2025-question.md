@@ -35,15 +35,15 @@ Consider a telescope with a primary (convex lens) with a diameter of 5 cm and a 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Considerate un telescopio con una lente primaria (convexa) di 5 cm di diametro e 60 cm di lunghezza focale e un secondario (lente convexa) di 3 cm di lunghezza focale. Questo telescopio viene utilizzato per proiettare un'immagine perfettamente focalizzata del Sole a una distanza di 60 cm dal secondario. Vi viene dato che il diametro del Sole sottende un angolo di $30'$ nel cielo.
+Si consideri un telescopio dotato di un obiettivo (lente convessa) con diametro di 5 cm e distanza focale di 60 cm, e di un oculare (lente convessa) con distanza focale di 3 cm. Questo telescopio viene utilizzato per proiettare un'immagine del Sole perfettamente a fuoco a una distanza di 60 cm dall'oculare. È noto che il diametro del Sole sottende un angolo di $30'$ nel cielo.
 
 (a) Qual è la distanza tra il primario e il secondario? [2]
 
-b) Disegnare un diagramma di raggi che segni tutti gli elementi ottici, le immagini e le distanze. [3]
+(b) Disegna uno schema a raggi, indicando tutti gli elementi ottici, le immagini e le distanze. [3]
 
-c) Qual è la dimensione dell'immagine? [3]
+(c) Qual è le dimensioni dell'immagine? [3]
 
-(d) Qual è la dimensione fisica della più piccola macchia solare che può essere risolta con questa disposizione? [2]
+(d) Qual è la dimensione fisica della macchia solare più piccola che può essere risolta con questa configurazione? [2]
 
 **Topic:** [[Geometric Optics]], [[Astrophysics]]
 **Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]]
@@ -89,24 +89,24 @@ Figure 1: Light curve of the Planet.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Una stella isolata al di fuori del sistema solare si muove normalmente con una certa velocità costante rispetto al Sole. Tuttavia, se c'è un pianeta in orbita intorno a esso, ci sarà un adeguato cambiamento periodico nel suo movimento. Questa variazione del movimento può ora essere rilevata utilizzando misurazioni sensibili del spostamento doppler delle linee spettrali. Tuttavia, solo la componente lineare della velocità totale della stella può essere rilevata utilizzando questo metodo. Questo movimento, combinato con il periodo di tempo del movimento orbitale, può essere utilizzato per stimare la massa di un pianeta in orbita intorno a una stella lontana.
+Una stella isolata al di fuori del sistema solare normalmente si muove con una certa velocità costante rispetto al Sole. Tuttavia, se vi è un pianeta in orbita attorno ad essa, si avrà una corrispondente variazione periodica del suo moto. Oggi questa variazione del moto può essere rilevata mediante misurazioni sensibili dello spostamento Doppler delle righe spettrali. Tuttavia, con questo metodo si può rilevare solo la componente lungo la linea di vista della velocità totale della stella. Questo moto, combinato con il periodo del moto orbitale, può essere utilizzato per stimare la massa di un pianeta in orbita attorno a una stella lontana.
 
-Supponiamo che una stella di massa $m_s$ abbia un pianeta di massa $m_p$ in orbita circolare. La separazione tra gli oggetti è $r$, e la velocità circolare del pianeta è $v_p$.
+Supponiamo che una stella di massa $m_s$ abbia un pianeta di massa $m_p$ in un'orbita circolare. La distanza tra i due corpi è $r$, e la velocità circolare del pianeta è $v_p$.
 
-(a) Supponendo che $m_p \ll m_s$, trovare un'espressione per $m_p$ in termini di osservabili (periodo orbitale $P$, $v_s$: la variazione periodica della velocità radial della stella e della massa della stella $m_s$ che può essere stimata da altre considerazioni). [3]
+(a) Ipotizzando che $m_p \ll m_s$, trovare un'espressione per $m_p$ in termini di grandezze osservabili (periodo temporale orbitale $P$, $v_s$: la variazione periodica della velocità radiale della stella, e massa della stella $m_s$ che può essere stimata da altre considerazioni). [3]
 
-b) Possiamo determinare il periodo di tempo $P$ dalla periodicità di variazione del spostamento di Doppler nelle linee dello spettro e stimare $m_s$ dal tipo dello spettro della stella. Un caso speciale è quando il pianeta è in transito di fronte a (cioè (per la sua eclissione) In questo caso è nota l'inclinazione $90^\circ$. Ciò porta alla curva di luce del tipo mostrato nella figura 1. Calcola il raggio orbitale dell'orbita del pianeta attorno alla stella. Esprimi chiaramente il tuo approccio e il tuo ragionamento. Vi è fornito che $P = 6.1$ giorni, $m_s = 0.0898\ M_\odot$ e $v_s = 1.353$ m/s. Calcolare la massa e il raggio del pianeta nel sistema per il quale è stata data la curva di luce nella figura 1. [5]
+(b) Possiamo determinare l'intervallo di tempo $P$ a partire dalla periodicità della variazione dello spostamento Doppler nelle righe spettrali e stimare $m_s$ a partire dal tipo spettrale della stella. Un caso particolare si verifica quando, durante la sua orbita, il pianeta transita davanti alla stella (ossia la eclissa parzialmente). In questo caso, si sa che l'inclinazione è $90^\circ$. Ciò porta a una curva di luce del tipo mostrato nella Figura 1. Calcola il raggio orbitale dell'orbita del pianeta attorno alla stella. Esponi chiaramente il tuo approccio e il tuo ragionamento. Ti viene fornito che $P = 6.1$ giorni, $m_s = 0.0898\ M_\odot$ e $v_s = 1.353$ m/s. Calcola la massa e il raggio del pianeta nel sistema per il quale la curva di luce è stata fornita nella Figura 1. [5]
 
 <!--fig:start-->
-**Quesito 2**
+**Domanda 2**
 ![[INAO2025-Question_p3_f1.png]]
 <!--fig:end-->
 
-Figura 1: Curva della luce del pianeta.
+Figura 1: Curva di luce del Pianeta.
 
-c) Albedo è definito come la riflettività di un pianeta. La Terra ha un Albedo di 0,31, per esempio. Supponiamo che il pianeta in esame abbia un Albedo simile a quello della Terra. Determinare la temperatura media della superficie del pianeta e quindi se si può trovare acqua su di esso in stato liquido, una condizione importante per un pianeta abitabile. Il raggio e la temperatura della stella sono $0.1192\ R_\odot$ e $T_s = 2566$ K rispettivamente. [5]
+(c) L'albedo è definita come la riflettività di un pianeta. Ad esempio, la Terra ha un'albedo di 0,31. Si assuma che il pianeta in esame abbia un'albedo simile a quella della Terra. Determinare la temperatura media superficiale del pianeta e, di conseguenza, se su di esso si possa trovare acqua allo stato liquido, una condizione importante affinché un pianeta sia abitabile. Il raggio e la temperatura della stella sono rispettivamente $0.1192\ R_\odot$ e $T_s = 2566$ K. [5]
 
-(d) I pianeti con una densità media superiore a $3\ \text{g/cm}^3$ possono essere classificati come rocciosi mentre quelli al di sotto di questa densità possono essere soprannominati pianeti gassosi. Scopri se il pianeta è roccioso o gassoso. [2]
+(d) I pianeti con densità media superiore a $3\ \text{g/cm}^3$ possono essere classificati come rocciosi, mentre quelli con densità inferiore a tale valore possono essere definiti pianeti gassosi. Determinare se il pianeta è roccioso o gassoso. [2]
 
 **Topic:** [[Gravitation]], [[Astrophysics]]
 **Metodi:** [[Kepler's Laws (metodo)|Kepler's Laws]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
@@ -150,22 +150,22 @@ Phases of Venus (Figures not to scale)
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il flusso di luce che raggiunge la Terra da Venere varia a causa (i) della distanza di Venere dal Sole, (ii) della distanza di Venere dall'osservatore sulla Terra, (iii) della quantità di superficie illuminata visibile all'osservatore e (iv) della potenza riflettiva della superficie di Venere e della sua velocità di rotazione (vedere figura seguente).
+Il flusso di luce che giunge sulla Terra da Venere varia a causa di (i) la distanza di Venere dal Sole, (ii) la distanza di Venere dall'osservatore sulla Terra, (iii) l'entità della superficie illuminata visibile all'osservatore e (iv) la capacità riflettente della superficie di Venere e la sua velocità di rotazione (vedi la figura sottostante).
 
-a) Estabbilire l'equazione per il flusso di luce che raggiunge la Terra dopo il riflesso da Venere. Supponiamo che l'orbita Sole-Venus e Sole-Terra siano circolari nello stesso piano con i raggi $r$ e $\Delta$ rispettivamente; il raggio di Venere è $a$, la distanza Terra-Venus è $\rho$ e l'angolo Terra-Vene-Sole $\psi$. [5]
+(a) Stabilisci l'equazione per il flusso di luce che raggiunge la Terra dopo la riflessione da Venere. Supponi che le orbite Sole-Venere e Sole-Terra siano circolari e giacciano nello stesso piano, con raggi rispettivamente pari a $r$ e $\Delta$; che il raggio di Venere sia $a$, la distanza Terra-Venere sia $\rho$ e l'angolo Terra-Venere-Sole sia $\psi$. [5]
 
-b) Trova il valore di $\rho$ (in termini di $r$ e $\Delta$) in modo che Venere abbia il massimo flusso a tale distanza. [5]
+(b) Determina il valore di $\rho$ (in funzione di $r$ e $\Delta$) affinché Venere abbia il flusso massimo a quella distanza. [5]
 
-(c) Estimare la parte del disco di Venere che è illuminata al suo flusso massimo. E' in fase Crescente o Gibbous? [2]
+(c) Stimare la porzione del disco di Venere illuminata al flusso massimo. Si trova in fase crescente a falce o gibbosa? [2]
 
-(d) Il flusso ricevuto da Venere varia di un fattore di 3 tra gli estremi durante tutto il suo ciclo sinodale. Come si spiega questo flusso apparente quasi costante nonostante le grandi variazioni di distanza e illuminazione? [3]
+(d) Il flusso ricevuto da Venere varia di un fattore 3 tra i valori estremi durante l'intero ciclo sinodico. Come si spiega questo flusso apparente quasi costante nonostante la notevole variazione di distanza e di illuminazione? [3]
 
 <!--fig:start-->
-**Quesito 3**
+**Domanda 3**
 ![[INAO2025-Question_p4_f1.png]]
 <!--fig:end-->
 
-Fase di Venere (Figure non su scala)
+Fasi di Venere (figure non in scala)
 
 **Topic:** [[Astrophysics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Calculus-Integration (metodo)|Calculus-Integration]]
@@ -221,34 +221,34 @@ Given the above:
 
 <div class="qlang-split" data-lang="it"></div>
 
-In un sistema planetario simile al nostro (vedere figura 2),
+In un sistema planetario simile al nostro (vedi Figura 2),
 
-- Un pianeta P ha una luna M, e il sistema P-M orbita intorno alla sua stella S.
-- L'orbita di M attorno a P e quella del sistema P-M attorno a S sono circolari, coplanari e nello stesso senso di rotazione.
-- Il raggio di P è stato misurato a 6000 km.
-- L'intervallo laser ha determinato che la distanza tra P e M è di 400.000 km e che tra S e il sistema P-M è di $150 \times 10^6$ km rispettivamente.
-- Le dimensioni angolari di S viste dal centro di massa del sistema P-M e di M viste da P sono rispettivamente $30'$ e $31'$.
-- M completa una orbita intorno a P in 30 giorni terrestri e il periodo orbitale di P intorno a S è di 360 giorni terrestri.
-- Il pianeta P ruota attorno al suo asse una volta ogni 25 ore terrestri. Il spin di M è sincronizzato con la sua orbita attorno a P. Il senso di rotazione di P e M e della loro rivoluzione nelle rispettive orbite sono gli stessi.
+- Un pianeta P ha una luna M, e il sistema P-M orbita attorno alla loro stella S.
+- L'orbita di M attorno a P e quella del sistema P-M attorno a S sono circolari, coplanari e hanno lo stesso verso di rotazione.
+- Il raggio di P è risultato pari a 6000 km.
+- La telemetria laser ha determinato che la distanza tra P e M è di 400.000 km e che la distanza tra S e il sistema P-M è di $150 \times 10^6$ km, rispettivamente.
+- La dimensione angolare di S vista dal centro di massa del sistema P-M e quella di M vista da P sono rispettivamente $30'$ e $31'$.
+- M compie un'orbita attorno a P in 30 giorni terrestri, e il periodo orbitale di P attorno a S è di 360 giorni terrestri.
+- Il pianeta P ruota attorno al proprio asse una volta ogni 25 ore terrestri. La rotazione di M è sincronizzata con la sua orbita attorno a P. Il verso di rotazione di P e M e il verso del loro moto di rivoluzione nelle rispettive orbite sono gli stessi.
 
 <!--fig:start-->
-**Quesito 4**
+**Domanda 4**
 ![[INAO2025-Question_p5_f1.png]]
 <!--fig:end-->
 
-Figura 2: Sketch schematico del sistema Stella S - Pianeta P - Luna M
+Figura 2: Schizzo schematico del sistema Stella S - Pianeta P - Luna M
 
-Dato quanto sopra:
+Considerato quanto sopra:
 
-(a) Trova la massa di S. [2]
+(a) Determina la massa di S. [2]
 
-b) Supponendo che P e M siano costituiti dallo stesso materiale e che la loro densità sia uniforme, si trovano le masse di P e M. [3]
+(b) Supponendo che P e M siano realizzati con lo stesso materiale e che la loro densità sia uniforme, determina le masse di P e M. [3]
 
-(c) Tutte le eclissi di S sono viste dall'equatore di P Total? Se sì, quanto dura la totalità? [3]
+(c) Tutti gli eclissi di S osservate dall'equatore di P sono totali? In tal caso, qual è la durata della fase di totalità? [3]
 
-(d) I registri fossili suggeriscono che $1 \times 10^9$ anni fa la velocità di rotazione di P era di 22 ore terrestri. L'interazione delle maree ha causato il trasferimento del momento angolare dal spin di P al sistema P-M. Qual era il periodo orbitale di M intorno a P, $1 \times 10^9$ anni fa? [3]
+(d) Le testimonianze fossili suggeriscono che $1 \times 10^9$ anni terrestri fa la velocità di rotazione di P era di 22 ore terrestri. L'interazione mareale ha causato il trasferimento del momento angolare dalla rotazione di P al sistema P-M. Qual era il periodo orbitale di M attorno a P, $1 \times 10^9$ anni fa? [3]
 
-(e) Se il trasferimento di impulso angolare delle maree continua allo stesso ritmo, quando le eclissi di S per M, viste dall'equatore di P, cesseranno di essere totali? Qual sarà il periodo orbitale di M e il periodo di spin di P? [4]
+(e) Se il trasferimento del momento angolare mareale continuerà allo stesso ritmo, quando le eclissi di S da parte di M, osservate dall'equatore di P, smetteranno di essere totali? Quali saranno allora il periodo orbitale di M e il periodo di rotazione di P? [4]
 
 **Topic:** [[Gravitation]], [[Astrophysics]]
 **Metodi:** [[Kepler's Laws (metodo)|Kepler's Laws]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]]
@@ -300,24 +300,24 @@ Table 1: Properties of Stars
 
 <div class="qlang-split" data-lang="it"></div>
 
-Gli assi del diagramma di HertzsprungRussell (HR) nella Figura 3 rappresentano due proprietà osservabili fondamentali delle stelle: luminosità $L$ (la quantità di energia irradiata per unità di tempo o quanto è luminosa una stella) sull'asse y e temperatura superficiale (quante calore ha all'esterno, che è l'unica parte che possiamo vedere direttamente) sull'asse x. In genere, la luminosità è espressa in unità della luminosità solare ($L_\text{sun} = 3.826 \times 10^{26}$ W). La temperatura superficiale del Sole è di circa 5770 K. La forma più comune del diagramma HR utilizza una convenzione insolita rappresentando la direzione dell'aumento dei valori di temperatura verso l'indietro rispetto alla maggior parte dei grafici: la temperatura aumenta a sinistra e diminuisce a destra. Ogni simbolo quadrato e pentagonale nella Figura 3 rappresenta una stella. La maggior parte delle stelle si trova sulla sequenza principale (la nube di punti si estende diagonalmente al centro). Si può supporre che le stelle siano in equilibrio per la maggior parte della loro vita. Si noti che le temperature sono state tracciate su una scala logaritmica (base 10) mentre è stato utilizzato il logaritmo (base 10) della luminosità (in unità di luminosità solare).
+Gli assi del diagramma Hertzsprung-Russell (HR) nella Figura 3 rappresentano due proprietà osservabili fondamentali delle stelle: la luminosità $L$ (la quantità di energia irradiata per unità di tempo, ovvero quanto è luminosa una stella) sull'asse y, e la temperatura superficiale (quanto è calda la superficie, che è l'unica parte che possiamo vedere direttamente) sull'asse x. Tipicamente, la luminosità viene espressa in unità di luminosità solare ($L_\text{sun} = 3.826 \times 10^{26}$ W). La temperatura superficiale del Sole è di circa 5770 K. La forma più comune del diagramma H-R adotta una convenzione insolita, in quanto rappresenta la direzione dell'aumento dei valori di temperatura in senso inverso rispetto alla maggior parte dei grafici: la temperatura aumenta verso sinistra e diminuisce verso destra. Ciascun simbolo quadrato e pentagonale nella Figura 3 rappresenta una stella. La maggior parte delle stelle si trova sulla sequenza principale (la nube di punti disposta diagonalmente al centro). Si può supporre che le stelle siano in equilibrio per la maggior parte della loro vita. Si noti che le temperature sono state riportate su una scala logaritmica (di base 10), mentre è stato utilizzato il logaritmo (di base 10) della luminosità (espressa in unità di luminosità solare).
 
 <!--fig:start-->
-**Quesito 5**
+**Domanda 5**
 ![[INAO2025-Question_p6_f1.png]]
 <!--fig:end-->
 
-Figura 3: Il diagramma delle risorse umane
+Figura 3: Il diagramma HR
 
-Un'altra proprietà responsabile della determinazione di altre caratteristiche delle stelle di sezione principale è la loro massa $M$. Le stelle con più massa hanno una gravità più forte e conseguono quindi temperature del nucleo più elevate. Poiché la fusione avviene solo nel nucleo, le temperature più elevate del nucleo producono tassi di reazione a fusione più elevati, e questo porta a una maggiore luminosità. La durata di una stella è generalmente definita come la quantità di tempo che la stella trascorre fondendo idrogeno in elio nel suo nucleo, che è il tempo che la stella trascorre sulla sequenza principale. Tale tempo è determinato dalla quantità di combustibile idrogeno inizialmente nel nucleo della stella (che è proporzionale alla sua massa) e dalla velocità con cui la stella utilizza quel combustibile. Per le stelle della sequenza principale $L \propto M^{3.5}$.
+Un'altra proprietà responsabile della determinazione di altre caratteristiche delle stelle di sequenza principale è la sua massa $M$. Le stelle con massa maggiore hanno una gravità più intensa e, di conseguenza, raggiungono temperature centrali più elevate. Poiché la fusione avviene solo nel nucleo, temperature centrali più elevate producono tassi di reazione di fusione più elevati, e ciò porta a una luminosità maggiore. La durata di vita di una stella è di solito definita come l'intervallo di tempo che la stella impiega a fondere l'idrogeno in elio nel proprio nucleo, ovvero il tempo che la stella trascorre sulla sequenza principale. Tale tempo è determinato dalla quantità di combustibile idrogeno inizialmente presente nel nucleo della stella (proporzionale alla sua massa) e dal tasso con cui la stella consuma tale combustibile. Per le stelle di sequenza principale $L \propto M^{3.5}$.
 
-a) Ordinazione dei raggi (ordine crescente) delle stelle etichettate A, B, C, D, E (in figura 3 e tabella 1) [5]
+(a) Ordina i raggi (in ordine crescente) delle stelle contrassegnate con A, B, C, D, E (nella Figura 3 e nella Tabella 1) [5]
 
-b) Per le stelle di sezione principale, A e E, trovate la loro durata relativa alla durata del Sole. [2]
+(b) Per le stelle della sequenza principale, A ed E, determina la loro durata di vita in relazione a quella del Sole. [2]
 
 Tabella 1: Proprietà delle stelle
 
-| Star Label | Temperature (K) | Luminosity ($L_\text{star}/L_\text{sun}$) |
+| Etichetta della stella | Temperatura (K) | Luminosità ($L_\text{star}/L_\text{sun}$) |
 | --- | --- | --- |
 | A | 25000 | 40000 |
 | B | 4000 | 500 |
@@ -367,22 +367,22 @@ Answer the following:
 
 <div class="qlang-split" data-lang="it"></div>
 
-Si riferisce alla figura 4. Tre nuvole di gas identiche sono contrassegnate come A, B e C. Ogni nube di gas emette radiazioni EM di luminosità $L$ in una linea spettrale con la frequenza del fotogramma di riposo $F$. Le nuvole di gas A, B e C sono in movimento circolare, in direzione contraria al senso orario, con velocità identica $V$, in tre diversi cerchi cocentrici con raggio $R$, $2R$ e $3R$ rispettivamente. Un telescopio è situato al punto T del cerchio con raggio $2R$, anche in movimento circolare con velocità $V$ nella direzione contraria al senso orario. Il centro dei cerchi è segnato come O. In un caso, $\angle TAO = 90^\circ$ e il segmento CTOB formano una linea retta.
+Fare riferimento alla Figura 4 allegata. Tre nubi gassose identiche sono contrassegnate con A, B e C. Ciascuna nube gassosa emette radiazione elettromagnetica di luminosità $L$ lungo una linea spettrale avente la frequenza nel sistema di riferimento a riposo pari a $F$. Le nubi gassose A, B e C compiono un moto circolare in senso antiorario, con velocità identica $V$, lungo tre cerchi concentrici diversi di raggio rispettivamente pari a $R$, $2R$ e $3R$. Un telescopio è situato nel punto T del cerchio di raggio $2R$; anch'esso compie un moto circolare in senso antiorario con velocità $V$. Il centro dei cerchi è contrassegnato con O. In un certo istante, $\angle TAO = 90^\circ$ e il segmento CTOB formano una linea retta.
 
 <!--fig:start-->
-**Quesito 6**
+**Domanda 6**
 ![[INAO2025-Question_p7_f1.png]]
 <!--fig:end-->
 
-Figura 4: Localizzazione delle nuvole di gas
+Figura 4: Posizioni delle nubi di gas
 
-Rispondi alle seguenti domande:
+Rispondi al seguente:
 
-1. Estima la grandezza della velocità di linea di visione della nube di gas A, vista dal telescopio T. [4]
+1. Stimare l'entità della velocità lungo la linea di vista della nube di gas A, così come osservata dal telescopio T. [4]
 
-2. Estimare il rapporto di flusso ricevuto a T dalle nuvole di gas A, B e C. [2]
+2. Stimare il rapporto del flusso ricevuto in T proveniente dalle nubi gassose A, B e C. [2]
 
-3. Quali nuvole mostreranno il massimo spostamento di frequenza Doppler nel segnale della linea spettrale ricevuto a T. Spiega la tua risposta. [2]
+3. Quale/ni nube/i presenterà/presenteranno lo spostamento Doppler di frequenza massimo nel segnale della riga spettrale ricevuto in T? Spiega la tua risposta. [2]
 
 **Topic:** [[Astrophysics]]
 **Metodi:** [[Vector Decomposition (metodo)|Vector Decomposition]], [[Physical Modeling (metodo)|Physical Modeling]]

@@ -130,6 +130,8 @@ Il centro di una lente sottile convergente si muove lungo una circonferenza, men
 
 Nei compiti di costruzione, traccia la costruzione sul foglio fornito con la figura, descrivi i passaggi e spiega perché la costruzione funziona.
 
+![[NBPhO_2026_S1_fig1.png]] ![[NBPhO_2026_S1_fig2.png]]
+
 **Risposta:** costruzione geometrica — vedi la soluzione ufficiale
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -294,6 +296,8 @@ Un circuito ha quattro nodi $A$, $B$, $E$, $D$. Tra $A$ ed $E$ è applicato un g
 
 ![[NBPhO_2026_Q2_fig1.png]]
 
+![[NBPhO_2026_S2_fig1.png]]
+
 **Risposta:** $|V_{PB}| = \dfrac{V}{3}\sqrt{\dfrac{2}{|\tan\alpha|}}$
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -306,7 +310,7 @@ Un circuito ha quattro nodi $A$, $B$, $E$, $D$. Tra $A$ ed $E$ è applicato un g
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="NBPhO 2026 — Problema 3" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,tipo-gara/individuale,livello/internazionale,difficolta/4,multidisciplina/multi,topic/rotational-dynamics,topic/oscillations-and-waves,argomento/meccanica,object/pendulum,object/rod"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="NBPhO 2026 — Problema 3" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,tipo-gara/individuale,livello/internazionale,difficolta/4,multidisciplina/multi,topic/rotational-dynamics,topic/oscillations-and-waves,argomento/meccanica,object/pendulum,object/rod,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -438,6 +442,8 @@ Un'altalena è collegata a un perno orizzontale da aste rigide, così che può r
 **ii)** *(2 punti)* Sul diagramma di fase (velocità angolare in funzione dell'angolo) disegna qualitativamente la traiettoria dalla spinta iniziale fino a quando l'altalena compie per la prima volta il giro completo. Il numero totale di periodi rappresentati non deve essere necessariamente corretto.
 
 **iii)** *(4,5 punti)* Trova quante volte Kirill deve rialzarsi prima che l'altalena compia per la prima volta il giro completo. Calcola il risultato per $a = 2{,}5\,\mathrm{m}$, $b = 3{,}0\,\mathrm{m}$, $\omega_0 = 1{,}0\,\mathrm{rad/s}$ e $g = 10\,\mathrm{m/s^2}$.
+
+![[NBPhO_2026_S3_fig1.png]] ![[NBPhO_2026_S3_fig2.png]]
 
 **Risposta:** iii) $N = 6$ volte ($N \ge \tfrac23\ln4/\ln1{,}2 \approx 5{,}07$)
 
@@ -650,6 +656,8 @@ Una perlina è infilata su un'asta rigida senza attrito. L'asta ruota con veloci
 
 ![[NBPhO_2026_Q4_fig1.png]]
 
+![[NBPhO_2026_S4_fig1.png]] ![[NBPhO_2026_S4_fig2.png]]
+
 **Risposta:** ii) $R = g/(4\omega^2)$; iii) $k > m\omega^2$, $R = \dfrac{mg}{2|2m\omega^2-k|}$; iv) $\Omega = \tfrac95\omega$, $g = d\omega^2/2$, $a_E = 5d\omega^2$
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -823,7 +831,7 @@ For the sake of clarity, let's say that the room air pressure is $p$, length fro
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Gas (object)|Gas]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.1](https://nbpho.ee/wp-content/uploads/2026/04/NBPhO_2026_problems_eng.pdf#page=1) · [Soluzione ufficiale (PDF)](https://nbpho.ee/wp-content/uploads/2026/04/NBPhO_2026_v1.2.pdf)
 
 
@@ -858,7 +866,7 @@ A temperatura ambiente la tensione di vapore saturo del dodecano è molto minore
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Gas (object)|Gas]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.1](https://nbpho.ee/wp-content/uploads/2026/04/NBPhO_2026_problems_eng.pdf#page=1) · [Soluzione ufficiale (PDF)](https://nbpho.ee/wp-content/uploads/2026/04/NBPhO_2026_v1.2.pdf)
 
 
@@ -956,7 +964,7 @@ A rope is thrown over a horizontal pull-up bar at height $H$ above the frictionl
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Block (object)|Block]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.2](https://nbpho.ee/wp-content/uploads/2026/04/NBPhO_2026_problems_eng.pdf#page=2) · [Soluzione ufficiale (PDF)](https://nbpho.ee/wp-content/uploads/2026/04/NBPhO_2026_v1.2.pdf)
 
 
@@ -981,7 +989,7 @@ Una fune è gettata sopra una sbarra orizzontale per trazioni, posta ad altezza 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Block (object)|Block]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.2](https://nbpho.ee/wp-content/uploads/2026/04/NBPhO_2026_problems_eng.pdf#page=2) · [Soluzione ufficiale (PDF)](https://nbpho.ee/wp-content/uploads/2026/04/NBPhO_2026_v1.2.pdf)
 
 
@@ -1019,7 +1027,7 @@ A water pump with output power $P = 250\,\mathrm{W}$ is used for watering a gard
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Continuity Equation (metodo)|Continuity Equation]]
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.2](https://nbpho.ee/wp-content/uploads/2026/04/NBPhO_2026_problems_eng.pdf#page=2) · [Soluzione ufficiale (PDF)](https://nbpho.ee/wp-content/uploads/2026/04/NBPhO_2026_v1.2.pdf)
 
 
@@ -1037,6 +1045,8 @@ Una pompa di potenza utile $P = 250\,\mathrm{W}$ è usata per annaffiare un giar
 
 **iii)** *(3 punti)* Il giardiniere pulisce gli attrezzi dirigendo il getto d'acqua sulle superfici sporche. Dove il getto colpisce la superficie la pressione supera quella atmosferica; è questa sovrapressione a rimuovere lo sporco. Per pulire meglio il giardiniere monta una lancia regolata in modalità getto stretto, così che la sezione di uscita sia $f = 15\,\%$ della sezione del tubo. Di che fattore cambia la portata volumetrica $Q$? Di che fattore cambia la sovrapressione sulla superficie sporca? Trova entrambi con un'accuratezza dell'$1\,\%$. Puoi usare metodi numerici.
 
+![[NBPhO_2026_S7_p2.png]] ![[NBPhO_2026_S7_p3.png]]
+
 **Risposta:** i) $R = \rho v D/\mu$; ii) turbolento; iii) $Q'/Q \approx 0{,}88$, sovrapressione $\times 35$
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -1044,12 +1054,13 @@ Una pompa di potenza utile $P = 250\,\mathrm{W}$ è usata per annaffiare un giar
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Continuity Equation (metodo)|Continuity Equation]]
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.2](https://nbpho.ee/wp-content/uploads/2026/04/NBPhO_2026_problems_eng.pdf#page=2) · [Soluzione ufficiale (PDF)](https://nbpho.ee/wp-content/uploads/2026/04/NBPhO_2026_v1.2.pdf)
+![[NBPhO_2026_S7_p1.png]]
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="NBPhO 2026 — Problema 8" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,tipo-gara/individuale,livello/internazionale,difficolta/4,multidisciplina/mono,topic/oscillations-and-waves,argomento/onde-e-oscillazioni"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="NBPhO 2026 — Problema 8" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,tipo-gara/individuale,livello/internazionale,difficolta/4,multidisciplina/mono,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1159,6 +1170,8 @@ Un caccia sorvola un osservatore a terra lungo una retta orizzontale a velocità
 **ii)** *(3 punti)* Dallo spettrogramma ricava il numero di Mach $M$.
 
 **iii)** *(3 punti)* Trova la distanza minima $d$ sapendo che $c = 340\,\mathrm{m\cdot s^{-1}}$.
+
+![[NBPhO_2026_S8_fig1.png]] ![[NBPhO_2026_S8_fig2.png]]
 
 **Risposta:** ii) $M = 1{,}5$; iii) $d = \dfrac{\tau c}{1-\sqrt{1-M^{-2}}} \approx 1{,}5\,\mathrm{km}$
 

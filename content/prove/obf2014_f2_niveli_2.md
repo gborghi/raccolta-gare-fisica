@@ -10,6 +10,10 @@ pdf: gare di altri paesi/Brasile/OBF214_Provas_2a_Fase/OBF2014_F2_NivelI.pdf
 generator: llm-retranscribed
 tags:
   - kg/prova
+  - topic/elasticity-e-materials
+  - topic/oscillations-e-waves
+  - topic/conservation-of-energy
+  - topic/newtonian-mechanics
 title: OBF 2014 · Fase 2 · Livello I
 ---
 

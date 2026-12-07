@@ -334,4 +334,8 @@ Figure 5
 ![[_attachments/T2-Question-paper-IT/T2-Question-paper-IT_p2_f5.png]]
 <!--fig:end-->
 
+**Topic:** [[Modern-Quantum Physics]], [[Geometric Optics]], [[Newtonian Mechanics]]
+**Metodi:** [[de Broglie Relation (metodo)|de Broglie Relation]], [[Snell's Law (metodo)|Snell's Law]], [[Differential Equations (metodo)|Differential Equations]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Slit (object)|Slit]], [[Screen (object)|Screen]], [[Electron (object)|Electron]]
 **Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/18dICVbI-7GWC9rT9SuXaOtmhv6Heorqm/view)

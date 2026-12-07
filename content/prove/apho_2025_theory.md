@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2025 — Teorica — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/gravitation,argomento/gravitazione-e-astrofisica,difficolta/5,multidisciplina/multi,object/planet,object/star,object/satellite,object/droplet"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2025 — Teorica — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/gravitation,argomento/gravitazione-e-astrofisica,difficolta/5,multidisciplina/multi,object/planet,object/star,object/satellite,object/droplet,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -117,11 +117,11 @@ The value obtained in Part D is much larger than the observed value. The reason 
 
 <div class="qlang-split" data-lang="it"></div>
 
-### Precessione dell'asse della Terra (10,0 punti)
+### Precessione dell'asse terrestre (10,0 punti)
 
 #### Introduzione
 
-È noto fin dall'antichità che l'asse della rotazione della Terra procede. Cioè, l'asse stesso ruota intorno alla linea perpendicolare al piano eclittico, cioè il piano che contiene l'orbita terrestre intorno al Sole. L'antico astronomo greco Hipparco concluse che il spostamento angolare annuale dell'asse era approssimativamente $45''$ (secondi di arco), il che implicerebbe che il periodo di precisione assiale è intorno $29000$ anni. Le misurazioni moderne indicano che il periodo è di circa $25800$ anni. In questo problema, vi viene chiesto di indagare su questo fenomeno utilizzando la meccanica newtoniana.
+Fin dall'antichità si sa che l'asse di rotazione della Terra compie una precessione. Ciò significa che l'asse stesso ruota attorno alla retta perpendicolare al piano dell'eclittica, ossia il piano che contiene l'orbita terrestre attorno al Sole. L'astronomo greco antico Ipparco concluse che lo spostamento angolare annuo dell'asse era di circa $45''$ secondi d'arco, il che implicherebbe che il periodo della precessione assiale sia di circa $29000$ anni. Le misurazioni moderne indicano che il periodo è di circa $25800$ anni. In questo problema, ti viene chiesto di indagare questo fenomeno utilizzando la meccanica newtoniana.
 
 Potresti aver bisogno delle seguenti costanti:
 
@@ -134,77 +134,77 @@ Potresti aver bisogno delle seguenti costanti:
 - massa della Luna: $M_M = 7.348 \times 10^{22}\ \text{kg}$
 - Inclinazione assiale della Terra: $\alpha = 23.5^\circ$
 
-#### Parte A. Forma della Terra (1,0 punti)
+#### Parte A. La forma della Terra (1,0 punti)
 
-Il Sole e la Luna esercitano torque non zero sulla Terra a causa della sua forma non sferica, dando origine alla sua precessione asiale. La ragione principale della forma non sferica della Terra è la forza centrifugata causata dalla rotazione della Terra intorno al suo asse. Le placche tettoniche situate sulla superficie terrestre si sono deformate nel corso di milioni di anni per ridurre al minimo lo stress all'interno. Quindi, come approssimazione, modelliamo la Terra come una grande goccia liquida di densità uniforme la cui forma è determinata dalle forze centrifuga e gravitazionale. In questo modello, la superficie terrestre è uno sferoide oblato (ellipsoide di rivoluzione) caratterizzato dal raggio polare $R_p$ e dal raggio equatoriale $R_e$ (vedi Figura A.1).
+Il Sole e la Luna esercitano coppie di torsione non nulle sulla Terra a causa della sua forma non sferica, dando origine alla precessione assiale della Terra. La causa principale della forma non sferica della Terra è la forza centrifuga dovuta alla rotazione della Terra attorno al proprio asse. Le placche tettoniche situate sulla superficie terrestre si sono deformate nel corso di milioni di anni per minimizzare le sollecitazioni al loro interno. Pertanto, a titolo di approssimazione, modelliamo la Terra come una grande goccia liquida di densità uniforme, la cui forma è determinata dalle forze centrifughe e gravitazionali. In questo modello, la superficie terrestre è un sferoide oblato (ellissoide di rivoluzione) caratterizzato dal raggio polare $R_p$ e dal raggio equatoriale $R_e$ (vedi Figura A.1).
 
 ![[APhO_2025_theory_Q1_p1_f1.png]]
 
-*Figura A.1. La forma ellipssoidale della Terra. I raggi polari e equatoriali sono indicati. $\alpha = 23.5^\circ$ è l'angolo tra l'asse di rotazione della Terra e la normalità del piano eclittico.*
+*Figura A.1. La forma ellissoidale della Terra. Sono indicati i raggi polare ed equatoriale. $\alpha = 23.5^\circ$ è l'angolo tra l'asse di rotazione della Terra e la normale al piano dell'eclittica.*
 
-La differenza tra i raggi equatoriali e polari della Terra, $h_{\max} = R_e - R_p$, è molto inferiore al raggio medio $R = (R_e + R_p)/2$. Fino a un fattore senza dimensioni, il valore di $h_{\max}$ può essere espresso in termini di velocità angolare della rotazione terrestre $\omega$, massa $M_E$ e raggio medio $R$ come
+La differenza tra i raggi equatoriale e polare della Terra, $h_{\max} = R_e - R_p$, è molto inferiore al raggio medio $R = (R_e + R_p)/2$. A meno di un fattore adimensionale, il valore di $h_{\max}$ può essere espresso in funzione della velocità angolare di rotazione della Terra $\omega$, della sua massa $M_E$ e del raggio medio $R$ come
 
 $$h_{\max} \propto G^{-1}\,\omega^{\beta}\,M_E^{\gamma}\,R^{\delta},$$
 
-dove $G$ è la costante gravitazionale e $\beta$, $\gamma$ e $\delta$ sono esponenti costanti.
+dove $G$ è la costante gravitazionale, e $\beta$, $\gamma$ e $\delta$ sono esponenti costanti.
 
-**A.1** *(0,8 pt) * Trova i valori degli esponenti $\beta$, $\gamma$ e $\delta$.
+**A.1** *(0,8 pt)* Determina i valori degli esponenti $\beta$, $\gamma$ e $\delta$.
 
-**A.2** *(0,2 pt)* Calcolare il valore numerico di $h_{\max}$ supponendo che il fattore dimensionato nella relazione indicata sopra sia uguale a $1$.
+**A.2** *(0,2 pt)* Calcola il valore numerico di $h_{\max}$ supponendo che il fattore adimensionale nella relazione fornita sopra sia uguale a $1$.
 
-Indipendentemente dal fatto che si sia riuscito a trovare $h_{\max}$ nella parte A.2., utilizzare il valore empirico $h_{\max} = 21\ \text{km}$ nelle seguenti domande.
+Indipendentemente dal fatto che tu sia riuscito a trovare $h_{\max}$ nella parte A.2., utilizza il valore empirico $h_{\max} = 21\ \text{km}$ nelle domande seguenti.
 
-#### Parte B. Il campo gravitazionale medio temporale del Sole (3,2 punti)
+#### Parte B. Il campo gravitazionale solare mediato nel tempo (3,2 punti)
 
-Per capire perché il Sole esercita una coppia non zero (rispetto al centro della Terra) sul nostro pianeta, considera la Figura B.1 qui sotto. La differenza di distanza dal Sole fa sì che la forza gravitazionale $F_1$ sia maggiore della sua controparte $F_2$.
+Per capire perché il Sole esercita sul nostro pianeta una coppia di torsione diversa da zero (rispetto al centro della Terra), si consideri la Figura B.1 qui sotto. La differenza di distanza dal Sole fa sì che la forza gravitazionale $F_1$ sia maggiore della sua controparte $F_2$.
 
 ![[APhO_2025_theory_Q1_p2_f1.png]]
 
-*Figura B.1. Spiegazione dei coppi non zero esercitati dal Sole (destra parte della figura) sulla Terra (sinistra).*
+*Figura B.1. Spiegazione dei coppie non nulle esercitate dal Sole (lato destro della figura) sulla Terra (lato sinistro).*
 
-La magnitudo di questa coppia che agisce sulla Terra varia continuamente durante l'anno. Nella posizione mostrata nella figura B.1, la coppia è massima, un quarto di anno dopo, a causa della simmetria, la coppia diventa zero. Dopo mezzo anno, raggiunge nuovamente il massimo, tre quarti di un anno dopo, torna a zero, e così via. Poiché il periodo di precisione assiale è molto più grande di un anno, questo coppia a seconda del tempo può essere approssimato bene dalla sua media di un anno.
+L'entità di questa coppia che agisce sulla Terra varia continuamente nel corso dell'anno. Nella posizione mostrata nella Figura B.1, la coppia è massima; un quarto di anno più tardi, per simmetria, la coppia diventa nulla. Dopo mezzo anno, raggiunge di nuovo il valore massimo; tre quarti di anno più tardi, è di nuovo nulla, e così via. Poiché il periodo della precessione assiale è molto più lungo di un anno, questa coppia dipendente dal tempo può essere ben approssimata dal suo valore medio su un anno.
 
-Per calcolare la coppia media esercitata dal Sole sulla Terra, determineremo prima la media temporale del campo gravitazionale generato dal Sole nelle vicinanze della Terra. Questa media può essere calcolata come il campo di un anello di massa uniformemente denso, un anello solare, la cui massa è uguale alla massa del Sole $M_S$ e il cui raggio è uguale alla distanza media tra il Sole e la Terra $d_{SE}$ (vedere figura B.2).
+Per calcolare la coppia media esercitata dal Sole sulla Terra, determiniamo innanzitutto la media temporale del campo gravitazionale generato dal Sole nelle vicinanze della Terra. Tale media può essere calcolata come il campo di un anello di massa a densità uniforme, un anello solare, la cui massa è pari alla massa del Sole $M_S$ e il cui raggio è pari alla distanza media tra il Sole e la Terra $d_{SE}$ (vedi Figura B.2).
 
 ![[APhO_2025_theory_Q1_p3_f1.png]]
 
-*Figura B.2. La media del tempo equivale a una distribuzione uniforme del Sole lungo il cerchio di raggio $d_{SE}$.*
+*Figura B.2. La media temporale equivale a distribuire uniformemente il Sole lungo la circonferenza di raggio $d_{SE}$.*
 
-Che il nostro sistema di coordinate cilindriche abbia l'origine al centro della Terra, e che l'asse $z$ sia perpendicolare al piano eclittico (cioè il piano dell'anello). L'asse di rotazione della Terra fa un angolo di $\alpha = 23.5^\circ$ con l'asse $z$.
+Sia il nostro sistema di coordinate cilindriche avere l'origine nel centro della Terra, e sia l'asse $z$ perpendicolare al piano dell'eclittica (ossia al piano dell'anello). L'asse di rotazione della Terra forma un angolo di $\alpha = 23.5^\circ$ con l'asse $z$.
 
-**B.1** *(1.0 pt) * Trova la direzione e la grandezza del campo gravitazionale generato dall'anello solare in un punto sull'asse $z$. Scrivi la tua risposta in termini di $M_S$, $d_{SE}$ e la coordinata $z$. Supponiamo che $|z| \ll d_{SE}$.
+**B.1** *(1,0 pt)* Determina la direzione e l'intensità del campo gravitazionale generato dall'anello solare in un punto sull'asse $z$. Esprimi la risposta in termini di $M_S$, $d_{SE}$ e della coordinata $z$. Si assuma che $|z| \ll d_{SE}$.
 
-**B.2** *(2.2 pt) * Trova la direzione e la grandezza del campo gravitazionale generato dall'anello solare in un punto del piano eclittico la cui distanza dall'origine è $r$. Supponiamo che $r \ll d_{SE}$.
+**B.2** *(2.2 pt)* Determina la direzione e l'intensità del campo gravitazionale generato dall'anello solare in un punto del piano eclittico la cui distanza dall'origine è $r$. Si assuma che $r \ll d_{SE}$.
 
 #### Parte C. La coppia che agisce sulla Terra (2,6 punti)
 
-In questa sezione, vi viene chiesto di determinare la coppia esercitata sulla Terra a causa del campo gravitazionale ottenuto nella parte B. Per semplicità, considera la Terra come un corpo rigido con distribuzione di massa omogenea. Prendiamo in considerazione che l'ellissoide rotazionale può essere immaginato come se rimuovessimo le parti in eccesso da una sfera con il raggio equatoriale della Terra $R_e$ (vedi Figura C.1).
+In questa sezione, ti viene chiesto di determinare la coppia applicata alla Terra a causa del campo gravitazionale ottenuto nella Parte B. Per semplicità, considera la Terra come un corpo rigido con distribuzione di massa omogenea. Teniamo conto che l'ellissoide di rotazione può essere immaginato come se si fossero rimosse le parti in eccesso da una sfera avente il raggio equatoriale della Terra pari a $R_e$ (vedi Figura C.1).
 
 ![[APhO_2025_theory_Q1_p3_f2.png]]
 
-*Figura C.1. La forma ellipssoidale della Terra può essere immaginata come se le parti in eccesso fossero state rimosse da una sfera completa di raggio $R_e$.*
+*Figura C.1. La forma ellissoidale della Terra può essere immaginata come se dalle parti in eccesso di una sfera perfetta di raggio $R_e$ fossero state rimosse.*
 
-**C.1** *(0,8 pt)* Trova la massa $m$ di una delle due regioni in eccesso indicate nella figura C.1. Esprimete la vostra risposta in termini di $h_{\max}$, massa della Terra $M_E$ e raggio polare $R_p$.
+**C.1** *(0,8 pt)* Determina la massa $m$ di una delle due regioni di eccesso indicate nella Figura C.1. Esprimi la risposta in termini di $h_{\max}$, della massa della Terra $M_E$ e del suo raggio polare $R_p$.
 
-È possibile dimostrare che la coppia che agisce sulle regioni in eccesso è equivalente alla coppia che agisce su due masse puntine, ciascuna con una massa pari a $2m/5$, posizionata ai punti terminali $A$ e $B$ del diametro polare (vedi figura C.1).
+Si può dimostrare che la coppia che agisce sulle regioni in eccesso è equivalente alla coppia che agisce su due masse puntiformi, ciascuna di massa pari a $2m/5$, posizionate agli estremi $A$ e $B$ del diametro polare (vedi Figura C.1).
 
-**C.2** *(1.8 pt) * Dato questo punto di vista, trovi la coppia $\tau$ esercitata dall'anello solare sulla Terra. Esprimere la risposta in termini di $M_E$, $M_S$, $d_{SE}$, $R$ (radius medio), $h_{\max}$ e angolo $\alpha$. Puoi usare questo $h_{\max} \ll R$.
+**C.2** *(1.8 pt)* Dato questo concetto, determina la coppia $\tau$ esercitata dall'anello solare sulla Terra. Esprimi la risposta in termini di $M_E$, $M_S$, $d_{SE}$, $R$ (il raggio medio), $h_{\max}$ e l'angolo $\alpha$. Puoi utilizzare il fatto che $h_{\max} \ll R$.
 
-Parte D. Velocità angolare della precisione dell'asse terrestre (2.0 punti)
+#### Parte D. Velocità angolare della precessione dell'asse terrestre (2,0 punti)
 
-L'asse di rotazione della Terra si muove molto lentamente intorno all'asse $z$ in movimento conico. Cioè, si precede.
+L'asse di rotazione della Terra si muove molto lentamente attorno all'asse $z$ descrivendo un moto conico. In altre parole, compie una precessione.
 
-**D.1** *(1.8 pt)* Indicare un'espressione per il periodo $T_1$ di precisione dell'asse terrestre. Esprimere la risposta in termini di $M_S$, $d_{SE}$, velocità angolare $\omega$ della rotazione terrestre, $h_{\max}$, $R$ e $\alpha$.
+**D.1** *(1.8 pt)* Fornisci un'espressione per il periodo $T_1$ della precessione dell'asse terrestre. Esprimi la risposta in termini di $M_S$, $d_{SE}$, della velocità angolare $\omega$ della rotazione terrestre, $h_{\max}$, $R$ e $\alpha$.
 
-**D.2** *(0,2 pt) * Calcolare il periodo di precessione $T_1$ in anni.
+**D.2** *(0,2 pt)* Calcola il periodo di precessione $T_1$ in anni.
 
-#### Parte E. L'effetto della Luna (1.2 punti)
+#### Parte E. L'effetto della Luna (1,2 punti)
 
-Il valore ottenuto nella parte D è molto più grande del valore osservato. La ragione è che finora abbiamo considerato solo la coppia esercitata dal Sole, e abbiamo trascurato l'effetto della Luna. Nei seguenti calcoli, supponiamo che l'orbita della Luna sia nel piano eclittico e che l'orbita della Luna attorno alla Terra sia un cerchio di raggio $d_{ME}$. Indichiamo la massa della Luna con $M_M$ e il periodo di precessione in questo modello modificato con $T_2$.
+Il valore ottenuto nella Parte D è molto più grande del valore osservato. Il motivo è che finora abbiamo considerato solo la coppia esercitata dal Sole e abbiamo trascurato l'effetto della Luna. Nei calcoli seguenti, si assuma che l'orbita della Luna sia nel piano dell'eclittica e che l'orbita della Luna attorno alla Terra sia un cerchio di raggio $d_{ME}$. Indichiamo con $M_M$ la massa della Luna e con $T_2$ il periodo di precessione in questo modello modificato.
 
-**E.1** *(1.0 pt) * Con quale fattore $T_2/T_1$ cambia il periodo di precesione dell'asse terrestre se si tiene conto anche della coppia esercitata dalla Luna? Rispondi in termini di $d_{ME}$, $d_{SE}$, $M_S$ e $M_M$.
+**E.1** *(1.0 pt)* Di quanto $T_2/T_1$ cambia il periodo di precessione dell'asse terrestre se si tiene conto anche della coppia esercitata dalla Luna? Esprimi la risposta in termini di $d_{ME}$, $d_{SE}$, $M_S$ e $M_M$.
 
-**E.2** *(0,2 pt) * Sostituendo i dati, calcolare il periodo di precisione $T_2$ in anni.
+**E.2** *(0,2 pt)* Sostituendo i dati, calcola il periodo di precessione $T_2$ in anni.
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1vDMORT8qeWxqIXP-rHvR3D7E0czqU-yd/view)
 **Topic:** [[Gravitation]], [[Rotational Dynamics]]
@@ -216,7 +216,7 @@ Il valore ottenuto nella parte D è molto più grande del valore osservato. La r
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="APhO 2025 — Teorica — Quesito 2" data-tags="kg/prova,paese/Asia,comp/APhO,topic/magnetism,argomento/elettromagnetismo,difficolta/5,multidisciplina/multi,object/magnetic-dipole,object/electron"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="APhO 2025 — Teorica — Quesito 2" data-tags="kg/prova,paese/Asia,comp/APhO,topic/magnetism,argomento/elettromagnetismo,difficolta/5,multidisciplina/multi,object/magnetic-dipole,object/electron,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -347,119 +347,119 @@ and express $\tilde{J}_{\text{eff}}$ in terms of $\tilde{J}$ and $\bar{s}$.
 
 <div class="qlang-split" data-lang="it"></div>
 
-### Onde e transizioni di fase nei sistemi di spin (10.0 punti)
+### Onde e transizioni di fase nei sistemi di spin (10,0 punti)
 
 #### Introduzione
 
-Nella fisica classica il momento angolare deriva dal moto di un oggetto attorno a un asse, che si tratti di una trottola, di un pianeta in rotazione o di un elettrone in orbita nell'atomo. Nella fisica quantistica, invece, le particelle fondamentali possiedono una forma intrinseca e quantizzata di momento angolare chiamata spin. Questa proprietà svolge un ruolo cruciale in vari fenomeni fisici, che spaziano dalle proprietà dei materiali, come il magnetismo, alle applicazioni moderne, come il calcolo quantistico.
+Nella fisica classica, il momento angolare deriva dal moto di un oggetto attorno a un asse: che si tratti di una trottola che gira, di un pianeta in rotazione o di un elettrone in orbita all'interno dell'atomo. Nella fisica quantistica, tuttavia, le particelle fondamentali possiedono una forma intrinseca e quantizzata di momento angolare chiamata spin. Questa proprietà svolge un ruolo cruciale in vari fenomeni fisici, che vanno dalle proprietà dei materiali, come il magnetismo, alle applicazioni moderne, come il calcolo quantistico.
 
-In questo problema tratteremo lo spin in modo classico, il che porterà ad alcuni risultati qualitativamente corretti. Esplorerai la fisica dei sistemi di spin attraverso le interazioni spin-spin, l'evoluzione in campi magnetici e la fisica statistica, per comprendere l'emergere delle onde di spin e delle transizioni di fase nei magneti.
+In questo problema tratteremo lo spin in modo classico, il che porterà ad alcuni risultati qualitativamente corretti. Esplorerai la fisica dei sistemi di spin attraverso le interazioni spin-spin, l'evoluzione in presenza di campi magnetici e la fisica statistica, per comprendere l'emergere delle onde di spin e delle transizioni di fase nei magneti.
 
 Informazioni utili:
 
 $$\cosh(x) \equiv \frac{e^x + e^{-x}}{2}, \quad \sinh(x) \equiv \frac{e^x - e^{-x}}{2}, \quad \tanh(x) \equiv \frac{\sinh(x)}{\cosh(x)} \approx x - \frac{1}{3}x^3 \ \text{ for } |x| \ll 1$$
 
-Il campo magnetico dovuto a un dipolo magnetico di momento $\vec{\mu}$ in una posizione $\vec{r}$ da esso è dato da ($\mu_0$ è la permeabilità del vuoto):
+Il campo magnetico dovuto a un dipolo magnetico di momento $\vec{\mu}$ a una distanza $\vec{r}$ da esso è dato da ($\mu_0$ è la permeabilità del vuoto):
 
 $$
 \vec{B} = \frac{\mu_o}{4\pi}\left( \frac{3(\vec{\mu} \cdot \vec{r})\,\vec{r}}{r^5} - \frac{\vec{\mu}}{r^3} \right) \tag{1}
 $$
 
-#### Parte A. Precessione e interazioni dei dipoli magnetici (1.2 punti)
+#### Parte A. Precessione e interazioni dei dipoli magnetici (1,2 punti)
 
-Si consideri un anello di raggio $R$, massa totale $M$ e carica $Q > 0$ distribuita uniformemente. L'anello ruota con velocità angolare $\omega$ attorno a un asse perpendicolare che passa per il suo centro di massa.
+Si consideri un anello di raggio $R$, massa totale $M$ e carica $Q > 0$ distribuite uniformemente. L'anello ruota con velocità angolare $\omega$ attorno a un asse perpendicolare che passa per il suo centro di massa.
 
-**A.1** *(0.3 pt)* È possibile scrivere il momento magnetico $\vec{\mu}$ dell'anello in termini del suo momento angolare $\vec{L}$ come $\vec{\mu} = \gamma \vec{L}$. Trova la costante $\gamma$, detta rapporto giromagnetico, di questo sistema in termini di $Q$ e $M$.
+**A.1** *(0,3 pt)* È possibile esprimere il momento magnetico dell'anello $\vec{\mu}$ in funzione del suo momento angolare $\vec{L}$ come $\vec{\mu} = \gamma \vec{L}$. Determinare la costante $\gamma$, detta rapporto giromagnetico, di questo sistema in funzione di $Q$ e $M$.
 
-L'anello è posto in un campo magnetico uniforme e debole $\vec{B} = B\hat{z}$, che forma un angolo $\theta$ con $\vec{\omega}$, vedi Figura A.1.
+L'anello è collocato in un debole campo magnetico uniforme $\vec{B} = B\hat{z}$, formando un angolo $\theta$ con $\vec{\omega}$; si veda la Figura A.1.
 
 ![[APhO_2025_theory_Q2_p1_f1.png]]
 
 *Figura A.1.*
 
-**A.2** *(0.4 pt)* Trova la frequenza angolare $\omega_L$ della precessione del momento angolare (la cosiddetta frequenza di Larmor) dovuta al campo magnetico esterno in termini di $B$ e $\gamma$. Si prenda come verso positivo quello antiorario rispetto a $+z$.
+**A.2** *(0,4 pt)* Determina la frequenza angolare $\omega_L$ della precessione del momento angolare (la cosiddetta frequenza di Larmor) dovuta al campo magnetico esterno in funzione di $B$ e $\gamma$. Si assuma che il verso positivo sia antiorario rispetto a $+z$.
 
-Ora spegniamo il campo magnetico esterno e poniamo un anello identico a una distanza orizzontale $d \gg R$ dall'anello originale, in modo che il momento magnetico del nuovo anello $\vec{\mu}_2$ formi un angolo $\theta$ con $\vec{\mu}_1$, vedi Figura A.2.
+Ora disattiviamo il campo magnetico esterno e collociamo un anello identico a una distanza orizzontale $d \gg R$ dall'anello originale, in modo che il momento magnetico del nuovo anello $\vec{\mu}_2$ formi un angolo $\theta$ con $\vec{\mu}_1$, vedi Figura A.2.
 
 ![[APhO_2025_theory_Q2_p2_f1.png]]
 
 *Figura A.2.*
 
-**A.3** *(0.5 pt)* L'energia di interazione magnetica tra i due anelli può essere scritta come $U = J_0\,\vec{L}_1 \cdot \vec{L}_2$, dove $J_0$ è una costante e $\vec{L}_i$ è il momento angolare dell'$i$-esimo anello. Trova $J_0$ in termini di $\gamma$, $d$ e costanti fondamentali.
+**A.3** *(0.5 pt)* L'energia di interazione magnetica tra gli due anelli può essere espressa come $U = J_0\,\vec{L}_1 \cdot \vec{L}_2$, dove $J_0$ è una costante e $\vec{L}_i$ è il momento angolare del $i$-esimo anello. Determina $J_0$ in funzione di $\gamma$, $d$ e delle costanti fondamentali.
 
-#### Parte B. Onde di spin (4.5 punti)
+#### Parte B. Onde di spin (4,5 punti)
 
-In quanto segue studiamo la dinamica degli spin. Uno spin è una particella con momento angolare intrinseco $\vec{S}$, a cui è associato un momento magnetico $\vec{\mu}$ legato a $\vec{S}$ tramite il rapporto giromagnetico come nella Parte A.1, $\vec{\mu} = \gamma \vec{S}$.
+In quanto segue, indaghiamo la dinamica degli spin. Uno spin è una particella dotata di momento angolare intrinseco $\vec{S}$, la quale possiede un momento magnetico associato $\vec{\mu}$ legato a $\vec{S}$ tramite il rapporto giromagnetico, come in Parte A.1, $\vec{\mu} = \gamma \vec{S}$.
 
-I dipoli magnetici di due spin interagiscono tra loro. Tuttavia questa interazione è trascurabile rispetto a un'altra interazione di origine quantomeccanica, che non è presente nei sistemi classici. È interessante notare che l'energia associata a questa interazione quantistica ha la stessa forma trovata nella Parte A.3, scalando con $\vec{S}_1 \cdot \vec{S}_2$, ma con segno opposto.
+I dipoli magnetici di due spin interagiscono tra loro. Tuttavia, questa interazione è trascurabile rispetto a un'altra interazione di origine quantomeccanica, assente nei sistemi classici. Curiosamente, l'energia associata a questa interazione quantistica ha la stessa forma che abbiamo trovato nella Parte A.3, variando in proporzione a $\vec{S}_1 \cdot \vec{S}_2$, sebbene con segno opposto.
 
-Ora consideriamo una catena di spin molto lunga. Le posizioni degli spin sono fisse lungo l'asse $x$, con una distanza $a$ che li separa, vedi Figura B.1. Approssimeremo l'energia totale del sistema considerando solo le interazioni tra primi vicini, in modo che l'energia possa essere scritta come
+Ora esamineremo una catena molto lunga di spin. Le posizioni degli spin sono fisse lungo l'asse $x$, con una distanza $a$ che li separa; si veda la Figura B.1. Approssimeremo l'energia totale del sistema considerando solo le interazioni tra i vicini più prossimi, in modo che l'energia possa essere scritta come
 
 $$E = -J \sum_i \vec{S}_i \cdot \vec{S}_{i+1}$$
 
-dove $J > 0$ è l'intensità dell'interazione e $\vec{S}_i$ è il vettore momento angolare di spin dell'$i$-esimo dipolo, di modulo $S$. I vettori di spin sono liberi di ruotare in tre dimensioni. Si noti che il segno dell'energia è diverso da quello della parte precedente. Questa interazione è puramente quantomeccanica.
+dove $J > 0$ è l'intensità dell'interazione, e $\vec{S}_i$ è il vettore del momento angolare di spin del $i$-esimo dipolo, con modulo $S$. I vettori di spin possono ruotare liberamente nello spazio tridimensionale. Si noti che il segno dell'energia è diverso da quello della parte precedente. Questa interazione è puramente meccanico-quantistica.
 
 ![[APhO_2025_theory_Q2_p3_f1.png]]
 
 *Figura B.1.*
 
-**B.1** *(0.3 pt)* I termini di energia contenenti $\vec{S}_i$ nella somma sopra possono essere visti come l'energia di interazione tra un campo magnetico efficace $\vec{B}_{i,\text{eff}}$ e il momento magnetico di $\vec{S}_i$. Trova $\vec{B}_{i,\text{eff}}$ ed esprimi la tua risposta in termini di $J$, del rapporto giromagnetico $\gamma$ e degli altri spin $\vec{S}_j$ (specifica gli indici $j$ in relazione a $i$).
+**B.1** *(0,3 pt)* I termini energetici contenenti $\vec{S}_i$ nella somma sopra indicata possono essere considerati come l'energia di interazione tra un campo magnetico efficace $\vec{B}_{i,\text{eff}}$ e il momento magnetico di $\vec{S}_i$. Determina $\vec{B}_{i,\text{eff}}$ ed esprimi la risposta in termini di $J$, del rapporto giromagnetico $\gamma$ e di altri spin $\vec{S}_j$ (specifica gli indici $j$ in relazione a $i$).
 
-**B.2** *(0.3 pt)* Usando il concetto di campo magnetico efficace, esprimi la velocità di variazione dell'$i$-esimo vettore di spin, $d\vec{S}_i/dt$, in termini di $J$, $\vec{S}_i$ e degli altri spin $\vec{S}_j$ (specifica gli indici $j$ in relazione a $i$).
+**B.2** *(0,3 pt)* Utilizzando il concetto di campo magnetico efficace, esprimi la velocità di variazione del vettore di spin $i$-esimo, $d\vec{S}_i/dt$, in termini di $J$, $\vec{S}_i$ e degli altri spin $\vec{S}_j$ (specifica gli indici $j$ in relazione a $i$).
 
-Per il resto della Parte B, si assuma che il sistema sia fortemente magnetizzato lungo la direzione $z$, così da poter usare le approssimazioni $S_{i,z} \approx S$ e $dS_{i,z}/dt \approx 0$ per ogni spin, vedi Figura B.2. In questo regime, l'insieme di equazioni che descrive l'evoluzione temporale degli spin è soddisfatto da una soluzione a onda progressiva per $S_{i,x}$ e $S_{i,y}$ caratterizzata da un vettore d'onda $k$ e da una frequenza angolare $\omega$.
+Per il resto della Parte B, si assuma che il sistema sia fortemente magnetizzato lungo la direzione $z$, cosicché per ciascuno spin si possano utilizzare le approssimazioni $S_{i,z} \approx S$ e $dS_{i,z}/dt \approx 0$, vedi Figura B.2. In questo regime, l'insieme di equazioni che descrive l'evoluzione temporale degli spin ammette una soluzione a onda viaggiante per $S_{i,x}$ e $S_{i,y}$, caratterizzata da un vettore d'onda $k$ e da una frequenza angolare $\omega$.
 
 ![[APhO_2025_theory_Q2_p3_f2.png]]
 
 *Figura B.2.*
 
-**B.3** *(2.0 pt)* Trova la relazione tra $\omega$ e $k$ (nota come relazione di dispersione, $\omega(k)$) per le onde di spin in termini di $J$, $S$ e $a$. Suggerimento: esprimi la posizione dell'$i$-esimo spin come $x = a \cdot i$.
+**B.3** *(2,0 pt)* Trova la relazione tra $\omega$ e $k$ (nota come relazione di dispersione, $\omega(k)$) per le onde di spin in termini di $J$, $S$ e $a$. Suggerimento: esprimi la posizione del $i$-esimo spin come $x = a \cdot i$.
 
-L'onda di spin descritta sopra trasporta energia e quantità di moto. A basse energie, la relazione tra la sua energia e la sua quantità di moto ricorda quella di una particella classica massiva con una massa efficace $m_{\text{eff}}$, un concetto noto come quasiparticella.
+L'onda di spin descritta sopra trasporta energia e quantità di moto. A basse energie, la relazione tra la sua energia e la sua quantità di moto assomiglia a quella di una particella classica massiva con una massa efficace $m_{\text{eff}}$; tale concetto è noto come quasiparticella.
 
-**B.4** *(0.6 pt)* Per piccoli $k$ ($k \ll 1/a$), trova la massa efficace $m_{\text{eff}}$ dell'onda di spin. Esprimi la tua risposta in termini di $J$, $S$, $a$ e costanti fondamentali.
+**B.4** *(0.6 pt)* Per piccoli $k$ ($k \ll 1/a$), determina la massa efficace $m_{\text{eff}}$ dell'onda di spin. Esprimi la risposta in termini di $J$, $S$, $a$ e costanti fondamentali.
 
-Le onde di spin possono essere sondate sperimentalmente mediante scattering anelastico di neutroni. Sebbene i neutroni abbiano carica netta nulla, hanno uno spin finito, che consente loro di interagire con gli altri spin.
+Le onde di spin possono essere sondate sperimentalmente mediante scattering inelastico dei neutroni. Sebbene i neutroni abbiano carica netta nulla, possiedono uno spin finito, il che consente loro di interagire con altri spin.
 
-**B.5** *(1.3 pt)* Si supponga che inizialmente tutti gli spin nella catena siano orientati lungo la direzione $z$. Un neutrone di bassa energia viaggia nel piano $x$–$y$ formando un angolo di incidenza $\theta_{in}$ con la catena e viene diffuso con un angolo $\theta_{out}$ come mostrato nella Figura B.3. Assumendo che il neutrone ecciti una singola onda di spin a basso vettore d'onda, trova la massa efficace $m_{\text{eff}}$ dell'onda di spin, in termini di $\theta_{in}$, $\theta_{out}$ e della massa del neutrone $m_n$. Si assuma che la catena resti in quiete.
+**B.5** *(1,3 pt)* Si supponga che inizialmente tutti gli spin della catena siano orientati lungo la direzione $z$. Un neutrone a bassa energia si muove nel piano $x$–$y$ formando con la catena un angolo di incidenza $\theta_{in}$ e si diffonde con un angolo $\theta_{out}$, come mostrato nella Figura B.3. Supponendo che il neutrone ecciti un'unica onda di spin a basso vettore d'onda, si determini la massa efficace $m_{\text{eff}}$ dell'onda di spin in funzione di $\theta_{in}$, $\theta_{out}$ e della massa del neutrone $m_n$. Si assuma che la catena rimanga ferma.
 
 ![[APhO_2025_theory_Q2_p4_f1.png]]
 
 *Figura B.3.*
 
-#### Parte C. Transizioni di fase nelle catene di spin (4.3 punti)
+#### Parte C. Transizioni di fase nelle catene di spin (4,3 punti)
 
-Consideriamo ora la stessa catena costituita da $N$ spin della Parte B, con la differenza che i vettori di spin sono ora vincolati a puntare verso l'alto o verso il basso lungo l'asse $z$, così che la componente di spin lungo $z$ possa essere scritta come $S_{i,z} = s_i S$, dove $s_i = \pm 1$, vedi Figura C.1. Oltre alle interazioni tra primi vicini, potremmo avere un campo magnetico esterno diretto lungo l'asse $z$, così che l'energia totale del sistema sia data da
+Successivamente consideriamo la stessa catena composta da $N$ spin della Parte B, con la differenza che ora i vettori di spin sono vincolati a puntare verso l'alto o verso il basso lungo l'asse $z$, cosicché la componente di spin lungo $z$ può essere scritta come $S_{i,z} = s_i S$, dove $s_i = \pm 1$, vedi Figura C.1. Oltre alle interazioni tra vicini più prossimi, potremmo avere un campo magnetico esterno orientato lungo l'asse $z$, in modo che l'energia totale del sistema sia data da
 
 $$E = -\tilde{J} \sum_i s_i s_{i+1} - h \sum_i s_i.$$
 
-Assumiamo $\tilde{J} \ge 0$, e $h$ è una costante che dipende dal campo magnetico. Il sistema di spin è in equilibrio con un bagno termico a temperatura $T$. Si trascurino i bordi della catena.
+Si assume $\tilde{J} \ge 0$, e $h$ è una costante dipendente dal campo magnetico. Il sistema di spin è in equilibrio con un bagno termico alla temperatura $T$. Si trascurino i bordi della catena.
 
 ![[APhO_2025_theory_Q2_p4_f2.png]]
 
 *Figura C.1.*
 
-**C.1** *(0.5 pt)* Si assuma dapprima che $\tilde{J} = 0$: qual è il rapporto tra la probabilità di trovare uno spin arbitrario allineato al campo magnetico $p_\uparrow$ e quella di trovarlo anti-allineato al campo magnetico $p_\downarrow$? Esprimi $p_\uparrow/p_\downarrow$ in termini di $h$, $T$ e costanti fondamentali.
+**C.1** *(0,5 pt)* Supponi prima che valga $\tilde{J} = 0$: qual è il rapporto tra la probabilità di trovare uno spin arbitrario allineato al campo magnetico $p_\uparrow$ e la probabilità che sia anti-allineato al campo magnetico $p_\downarrow$? Esprimi $p_\uparrow/p_\downarrow$ in termini di $h$, $T$ e costanti fondamentali.
 
-**C.2** *(1.0 pt)* Trova la polarizzazione media del sistema $\bar{s} \equiv \frac{1}{N}\sum_i s_i$ per $N \gg 1$ in termini di $h$, $T$ e costanti fondamentali. Se il campo magnetico $h$ può variare da $-h_0$ a $h_0$, traccia uno schizzo di $\bar{s}$ in funzione di $h$ per i casi $h_o \gg k_B T$, $h_o \approx k_B T$ e $h_o \ll k_B T$.
+**C.2** *(1,0 pt)* Determina la polarizzazione media del sistema $\bar{s} \equiv \frac{1}{N}\sum_i s_i$ per $N \gg 1$ in funzione di $h$, $T$ e delle costanti fondamentali. Se il campo magnetico $h$ può variare da $-h_0$ a $h_0$, traccia uno schizzo di $\bar{s}$ in funzione di $h$ per i casi $h_o \gg k_B T$, $h_o \approx k_B T$ e $h_o \ll k_B T$.
 
-Nelle domande rimanenti spegniamo il campo magnetico, quindi $h = 0$, e poniamo $\tilde{J} > 0$.
+Nelle domande rimanenti, disattiviamo il campo magnetico, quindi $h = 0$, e impostiamo $\tilde{J} > 0$.
 
-**C.3** *(0.2 pt)* Qual è l'energia $E_g$ dello stato fondamentale (lo stato di energia più bassa)? Esprimi la tua risposta in termini di $\tilde{J}$ e $N$.
+**C.3** *(0,2 pt)* Qual è l'energia $E_g$ dello stato fondamentale (lo stato a energia più bassa)? Esprimi la risposta in termini di $\tilde{J}$ e $N$.
 
-Invece di considerare le interazioni tra ciascuno spin e i suoi vicini, assumiamo che ogni spin veda una polarizzazione media $\bar{s}$ dovuta ai suoi primi vicini.
+Invece di considerare le interazioni tra ciascun spin e i suoi vicini, supponiamo che ciascun spin percepisca una polarizzazione media $\bar{s}$ proveniente dai suoi vicini più prossimi.
 
-**C.4** *(0.2 pt)* Approssima l'energia del sistema come una somma su tutti gli spin
+**C.4** *(0,2 pt)* Approssima l'energia del sistema come somma su tutti gli spin
 
 $$E = -\tilde{J}_{\text{eff}} \sum_i s_i$$
 
-ed esprimi $\tilde{J}_{\text{eff}}$ in termini di $\tilde{J}$ e $\bar{s}$.
+e esprimi $\tilde{J}_{\text{eff}}$ in funzione di $\tilde{J}$ e $\bar{s}$.
 
-**C.5** *(1.2 pt)* Usando il risultato del punto C.2, trova un'equazione che la polarizzazione media $\bar{s}$ deve soddisfare. Il numero di soluzioni di questa equazione dipende da $T$. Trova la temperatura critica $T_c$ alla quale il numero di soluzioni cambia. Esprimi la tua risposta in termini di $\tilde{J}$ e costanti fondamentali.
+**C.5** *(1.2 pt)* Utilizzando il risultato ottenuto in C.2, trova un'equazione che la polarizzazione media $\bar{s}$ deve soddisfare. Il numero di soluzioni di questa equazione dipende da $T$. Trova la temperatura critica $T_c$ alla quale il numero di soluzioni cambia. Esprimi la tua risposta in termini di $\tilde{J}$ e delle costanti fondamentali.
 
-**C.6** *(1.0 pt)* Trova tutti i possibili valori di $\bar{s}$ quando $T < T_c$ e $T_c - T \ll T_c$. Esprimi le tue risposte in termini di $T$ e $T_c$. Traccia tutti i possibili valori di $\bar{s}$ per la temperatura $T$ nell'intervallo $0 \le T \le 2T_c$.
+**C.6** *(1,0 pt)* Determina tutti i valori possibili di $\bar{s}$ quando $T < T_c$ e $T_c - T \ll T_c$. Esprimi le risposte in termini di $T$ e $T_c$. Disegna tutti i valori possibili di $\bar{s}$ per la temperatura $T$ nell'intervallo $0 \le T \le 2T_c$.
 
-**C.7** *(0.2 pt)* A quale fase magnetica della materia corrisponde $T > T_c$? E quando $T < T_c$? Scegli tra paramagnetica e ferromagnetica.
+**C.7** *(0,2 pt)* A quale fase magnetica della materia corrisponde $T > T_c$? E quando $T < T_c$? Scegli tra paramagnetico e ferromagnetico.
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1KjNbqw7dML6twQuOBwrGJb9vBxSFDfeX/view)
 **Topic:** [[Magnetism]], [[Thermodynamics]]
@@ -471,7 +471,7 @@ ed esprimi $\tilde{J}_{\text{eff}}$ in termini di $\tilde{J}$ e $\bar{s}$.
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="APhO 2025 — Teorica — Quesito 3" data-tags="kg/prova,paese/Asia,comp/APhO,topic/thermodynamics,argomento/termodinamica,difficolta/5,multidisciplina/multi,object/planet,object/star,object/gas,object/spring,object/prism"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="APhO 2025 — Teorica — Quesito 3" data-tags="kg/prova,paese/Asia,comp/APhO,topic/thermodynamics,argomento/termodinamica,difficolta/5,multidisciplina/multi,object/planet,object/star,object/gas,object/spring,object/prism,topic/earth-e-environmental-science"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -596,39 +596,39 @@ Consider a hexagonal ice prism whose six-fold symmetry axis is perpendicular to 
 
 <div class="qlang-split" data-lang="it"></div>
 
-### Fisica dell'atmosfera (10.0 punti)
+### Fisica dell'atmosfera (10,0 punti)
 
-L'atmosfera terrestre è un sistema fisico complesso e prevederne il comportamento è cruciale per scopi ambientali e meteorologici. Tuttavia, persino i migliori modelli teorici eseguiti su computer moderni sono insufficienti per fare previsioni precise. In questo problema cercheremo di comprendere alcuni dei fenomeni atmosferici fondamentali sulla base di modelli semplici. Potresti aver bisogno delle seguenti costanti: la potenza solare media per unità di area sulla Terra, l'irradianza solare totale $F_s = 1370\ \text{W/m}^2$, la massa molare dell'acqua $\mu_{\text{H}_2\text{O}} \approx 18\ \text{g/mol}$ e la massa molare media dell'aria $\mu_{\text{air}} \approx 29\ \text{g/mol}$, la costante di Stefan-Boltzmann $\sigma = 5.67 \times 10^{-8}\ \text{W/(m}^2\text{K}^4)$. Tutti i gas in questo problema possono essere trattati come gas ideali. Si assuma che tutte le molecole d'aria abbiano $5$ gradi di libertà. Potresti aver bisogno del seguente integrale:
+L'atmosfera terrestre è un sistema fisico complesso, e prevederne il comportamento è fondamentale per scopi ambientali e meteorologici. Tuttavia, persino i migliori modelli teorici eseguiti su computer moderni non sono sufficienti per fare previsioni precise. In questo problema, cercheremo di comprendere alcuni dei fenomeni atmosferici di base sulla base di modelli semplici. Potresti aver bisogno delle seguenti costanti: la potenza solare media per unità di area alla Terra, l'irradianza solare totale $F_s = 1370\ \text{W/m}^2$, la massa molare dell'acqua $\mu_{\text{H}_2\text{O}} \approx 18\ \text{g/mol}$ e la massa molare media dell'aria $\mu_{\text{air}} \approx 29\ \text{g/mol}$, la costante di Stefan-Boltzmann $\sigma = 5.67 \times 10^{-8}\ \text{W/(m}^2\text{K}^4)$. Tutti i gas in questo problema possono essere trattati come gas ideali. Si assuma che tutte le molecole d'aria abbiano $5$ gradi di libertà. Potresti aver bisogno del seguente integrale:
 
 $$\int_{-\infty}^{\infty} e^{-a x^2 / 2}\, dx = \sqrt{\frac{2\pi}{a}}, \quad a > 0.$$
 
-#### Parte A. Temperatura superficiale della Terra (1.2 punti)
+#### Parte A. Temperatura superficiale della Terra (1,2 punti)
 
-In questa sezione studiamo l'effetto dell'atmosfera sulla temperatura della superficie terrestre. Si assuma che la Terra e la sua atmosfera abbiano un'albedo $a = 0.3$ per la radiazione solare, cioè la frazione riflessa della radiazione incidente totale. Puoi usare questo valore in tutte le parti di questo problema. Inoltre, si assuma che la Terra irradi come un corpo nero.
+In questa sezione, studiamo l'effetto dell'atmosfera sulla temperatura della superficie terrestre. Si assuma che la Terra e la sua atmosfera abbiano un'albedo $a = 0.3$ per la radiazione solare, che rappresenta la frazione riflessa della radiazione incidente totale. È possibile utilizzare questo valore in tutte le parti di questo problema. Inoltre, si assuma che la Terra irradi come un corpo nero.
 
 **A.1** *(0.2 pt)* Esprimi la potenza solare netta media ricevuta dal sistema Terra-atmosfera $P_0$ in termini di $F_s$, $a$ e $R_E$, il raggio della Terra.
 
-**A.2** *(0.3 pt)* Stima la temperatura della superficie terrestre $T_{g0}$ assumendo che sia in stato stazionario. Trascura l'atmosfera.
+**A.2** *(0,3 pt)* Stimare la temperatura della superficie terrestre $T_{g0}$ supponendo che si trovi in uno stato stazionario. Trascurare l'atmosfera.
 
-La tua risposta per A.2 dovrebbe essere più bassa di quanto ti aspetteresti. Consideriamo ora di aggiungere un sottile strato atmosferico a temperatura $T_a$, vedi Figura A.1. Lo strato atmosferico trasmette una frazione netta $t_{sw}$ della radiazione solare incidente e una frazione netta $t_{lw}$ della radiazione termica della Terra. Per il resto, puoi trattare l'atmosfera come un corpo nero.
+La tua risposta per A.2 dovrebbe essere inferiore a quella che ti aspetteresti. Ora consideriamo l'aggiunta di uno strato atmosferico sottile a temperatura $T_a$, vedi Figura A.1. Lo strato atmosferico trasmette una frazione netta $t_{sw}$ della radiazione solare incidente e una frazione netta $t_{lw}$ della radiazione termica terrestre. Altrimenti, puoi trattare l'atmosfera come un corpo nero.
 
 ![[APhO_2025_theory_Q3_p1_f1.png]]
 
 *Figura A.1*
 
-**A.3** *(0.7 pt)* Assumendo che il sistema sia in stato stazionario, calcola $T_g$, la temperatura del suolo. Usa $t_{sw} = 0.9$ e $t_{lw} = 0.2$.
+**A.3** *(0,7 pt)* Ipotizzando che il sistema sia in regime stazionario, calcolare $T_g$, la temperatura del terreno. Utilizzare $t_{sw} = 0.9$ e $t_{lw} = 0.2$.
 
-#### Parte B. Lo spettro di assorbimento dei gas atmosferici (1.8 punti)
+#### Parte B. Lo spettro di assorbimento dei gas atmosferici (1,8 punti)
 
-La radiazione infrarossa emessa dalla Terra ha bassa energia, incapace di eccitare gli elettroni all'interno delle molecole, ma ha la capacità di eccitare i modi vibrazionali e rotazionali delle molecole.
+La radiazione infrarossa emessa dalla Terra ha una bassa energia, insufficiente a eccitare gli elettroni all'interno delle molecole, ma è in grado di eccitare i modi vibrazionali e rotazionali delle molecole.
 
-**B.1** *(0.5 pt)* Si consideri una semplice molecola biatomica modellizzata come due masse puntiformi $m_A$ e $m_B$ collegate da una molla con costante elastica $k$. Qual è la frequenza angolare delle vibrazioni $\omega_d$?
+**B.1** *(0.5 pt)* Si consideri una semplice molecola biatomica modellata come due masse puntiformi $m_A$ e $m_B$ collegate da una molla con costante elastica $k$. Qual è la frequenza angolare delle vibrazioni $\omega_d$?
 
-**B.2** *(0.2 pt)* La meccanica quantistica impone che le eccitazioni vibrazionali dovute all'assorbimento di un fotone possano innalzare il livello energetico quantico solo di uno. Qual è l'energia del fotone $E_p$ che può eccitare la vibrazione in B.1? Trascura gli effetti di rinculo.
+**B.2** *(0,2 pt)* La meccanica quantistica stabilisce che le eccitazioni vibrazionali dovute all'assorbimento di un fotone possono far aumentare il livello energetico quantico di uno solo. Qual è l'energia del fotone $E_p$ in grado di eccitare la vibrazione in B.1? Si trascurino gli effetti del rinculo.
 
-La meccanica quantistica proibisce che i modi vibrazionali delle molecole biatomiche simmetriche, come l'azoto e l'ossigeno (i gas più abbondanti nell'atmosfera terrestre), siano eccitati dalla luce. Ciò spiega perché $\text{N}_2$ e $\text{O}_2$ non contribuiscono all'effetto serra. In generale, l'assorbimento della luce da parte delle molecole è governato dalle transizioni energetiche permesse in esse. Tuttavia, l'energia della luce assorbita non deve necessariamente coincidere esattamente con il salto energetico nella molecola. Si supponga che una molecola in quiete abbia una riga spettrale (una transizione permessa) alla frequenza $f_0$.
+La meccanica quantistica vieta che i modi vibrazionali delle molecole biatomiche simmetriche, come l'azoto e l'ossigeno (i gas più abbondanti nell'atmosfera terrestre), vengano eccitati dalla luce. Ciò spiega perché $\text{N}_2$ e $\text{O}_2$ non contribuiscono all'effetto serra. In generale, l'assorbimento della luce da parte delle molecole è regolato dalle transizioni energetiche permesse all'interno di esse. Tuttavia, l'energia della luce assorbita non deve necessariamente corrispondere esattamente al salto energetico presente nella molecola. Supponiamo che una molecola a riposo abbia una riga spettrale (una transizione permessa) alla frequenza $f_0$.
 
-**B.3** *(0.2 pt)* Qual è lo spostamento della riga spettrale $f - f_0$ se la molecola si muove con velocità $v$ verso l'emettitore tale che $|v| \ll c$, dove $c$ è la velocità della luce.
+**B.3** *(0,2 pt)* Qual è lo spostamento della riga spettrale $f - f_0$ se la molecola si muove con velocità $v$ verso l'emettitore in modo che $|v| \ll c$, dove $c$ è la velocità della luce.
 
 Per un gas a temperatura $T$, la velocità delle sue molecole è distribuita secondo la distribuzione di Maxwell. Per una molecola di massa $m$, la probabilità che la velocità di una molecola lungo una dimensione sia compresa tra $v$ e $v + dv$ è $p_1(v)\,dv$, dove $p_1(v)$ è una funzione di distribuzione di probabilità data da
 
@@ -636,75 +636,75 @@ $$p_1(v) = C \exp\left( -\frac{m v^2}{2 k_B T} \right)$$
 
 $C$ è una costante di normalizzazione che garantisce che le probabilità sommino a uno, e $k_B$ è la costante di Boltzmann.
 
-**B.4** *(0.2 pt)* Trova la costante di normalizzazione $C$, assumendo che la velocità $v$ possa variare da $-\infty$ a $\infty$.
+**B.4** *(0,2 pt)* Determina la costante di normalizzazione $C$, supponendo che la velocità $v$ possa variare da $-\infty$ a $\infty$.
 
-**B.5** *(0.3 pt)* Trova la funzione di distribuzione di probabilità $p_2(f)$ di trovare una molecola con una riga spettrale $f_0$ spostata a $f$ a causa del moto termico, a meno di un fattore di normalizzazione, in termini di $f$, $f_0$, $T$, $m$ e costanti fondamentali.
+**B.5** *(0,3 pt)* Determinare la funzione di distribuzione di probabilità $p_2(f)$ per trovare una molecola con una riga spettrale $f_0$ spostata a $f$ a causa del moto termico, a meno di un fattore di normalizzazione, in termini di $f$, $f_0$, $T$, $m$ e delle costanti fondamentali.
 
-**B.6** *(0.4 pt)* Traccia $p_2(f)$ in funzione di $f - f_0$, e determina lo spostamento $f^\star - f_0$ per il quale $p_2(f^\star)$ è una frazione $1/e$ del suo valore di picco, dove $e$ è il numero di Nepero.
+**B.6** *(0,4 pt)* Traccia il grafico di $p_2(f)$ in funzione di $f - f_0$ e determina lo spostamento $f^\star - f_0$ per cui $p_2(f^\star)$ è una frazione $1/e$ del suo valore di picco, dove $e$ è il numero naturale.
 
-#### Parte C. Stabilità dell'aria nell'atmosfera (2.7 punti)
+#### Parte C. Stabilità dell'aria nell'atmosfera (2,7 punti)
 
-Si consideri una piccola massa d'aria cilindrica ad altezza $z$ sopra il suolo. La pressione e la densità di massa dell'aria a quell'altezza sono rispettivamente $p(z)$ e $\rho(z)$, vedi Figura C.1. Si assuma un campo gravitazionale uniforme diretto verso il basso $g$ e che la pressione sulla superficie terrestre sia $p_o$.
+Si consideri una piccola massa cilindrica d'aria a un'altezza di $z$ sopra il suolo. A tale altezza, la pressione e la densità di massa dell'aria sono rispettivamente $p(z)$ e $\rho(z)$, vedi Figura C.1. Si supponga un campo gravitazionale uniforme rivolto verso il basso, di valore $g$, e che la pressione sulla superficie terrestre sia $p_o$.
 
 ![[APhO_2025_theory_Q3_p3_f1.png]]
 
 *Figura C.1*
 
-**C.1** *(0.3 pt)* Assumendo che la piccola massa d'aria sia in equilibrio idrostatico, ricava un'espressione della variazione della pressione rispetto all'altezza, $dp/dz$ in termini di $g$ e $\rho(z)$.
+**C.1** *(0,3 pt)* Ipotizzando che la piccola massa d'aria sia in equilibrio idrostatico, ricava un'espressione del tasso di variazione della pressione in funzione dell'altezza, $dp/dz$, in termini di $g$ e $\rho(z)$.
 
-**C.2** *(0.2 pt)* Esprimi $dp/dz$ in termini di $\mu_{\text{air}}$, $g$, $p(z)$ e $T(z)$, la temperatura all'altezza $z$, e costanti fondamentali.
+**C.2** *(0,2 pt)* Esprimi $dp/dz$ in funzione di $\mu_{\text{air}}$, $g$, $p(z)$ e $T(z)$, della temperatura a un'altezza di $z$ e delle costanti fondamentali.
 
-**C.3** *(0.2 pt)* Assumendo un'atmosfera isoterma, $T(z) = T$, trova un'espressione per $p(z)$ in termini di $z$, $\mu_{\text{air}}$, $g$, $p_o$, $T$ e costanti fondamentali.
+**C.3** *(0,2 pt)* Ipotizzando un'atmosfera isoterma, $T(z) = T$, trovare un'espressione per $p(z)$ in funzione di $z$, $\mu_{\text{air}}$, $g$, $p_o$, $T$ e delle costanti fondamentali.
 
-In un'atmosfera reale la temperatura non è costante, ma varia con l'altezza. Il tasso di diminuzione della temperatura con l'altezza $\Gamma(z) = -dT/dz$ è detto gradiente termico verticale (lapse rate). Si consideri una piccola massa d'aria che sale adiabaticamente nell'atmosfera rimanendo in equilibrio meccanico con l'ambiente circostante.
+In un'atmosfera reale, la temperatura non è costante ma varia con l'altitudine. Il tasso di diminuzione della temperatura con l'altitudine $\Gamma(z) = -dT/dz$ è chiamato gradiente termico verticale. Si consideri una piccola massa d'aria che sale adiabaticamente nell'atmosfera in modo tale da rimanere in equilibrio meccanico con l'ambiente circostante.
 
-**C.4** *(0.6 pt)* Per la massa d'aria che sale adiabaticamente, trova il gradiente adiabatico $\Gamma_a$ in termini di $c_p$, il calore specifico molare a pressione costante, $\mu_{\text{air}}$ e $g$.
+**C.4** *(0,6 pt)* Per la massa d'aria che sale adiabaticamente, determinare il gradiente termico adiabatico $\Gamma_a$ in funzione di $c_p$, il calore specifico molare a pressione costante, $\mu_{\text{air}}$ e $g$.
 
-Per analizzare la stabilità di un'atmosfera, immaginiamo di partire da uno stato di equilibrio, quindi perturbiamo una piccola massa d'aria e ne analizziamo la risposta. Si consideri una piccola massa d'aria inizialmente in equilibrio con l'aria circostante ad altezza $z$ e temperatura $T$. Essa viene poi spostata adiabaticamente in verticale di uno spostamento $\delta z_0$. Si assuma che durante tutto il moto la particella d'aria abbia sempre la stessa pressione dell'aria circostante alla stessa altezza. L'atmosfera circostante è inalterata e ha un diverso gradiente $\Gamma$. Trascura la viscosità.
+Per analizzare la stabilità di un'atmosfera, immaginiamo di partire da uno stato di equilibrio, poi di perturbare una piccola massa d'aria e di analizzarne la risposta. Si consideri una piccola massa d'aria inizialmente in equilibrio con l'aria circostante a un'altezza $z$ e a una temperatura $T$. Successivamente, essa viene spostata adiabaticamente in verticale di una distanza $\delta z_0$. Si supponga che, durante tutto il moto, il pacchetto d'aria abbia sempre la stessa pressione dell'aria circostante alla stessa altezza. L'atmosfera circostante rimane inalterata e presenta un gradiente termico verticale diverso, $\Gamma$. Si trascuri la viscosità.
 
-**C.5** *(1.4 pt)* Trova l'equazione del moto per $\delta z$, lo spostamento verticale istantaneo. Sotto quale condizione l'equilibrio in $z$ è stabile? Qual è la frequenza angolare $\omega$ delle piccole oscillazioni? Esprimi le tue risposte in termini di $T$, $\Gamma$, $g$, $\mu_{\text{air}}$ e $c_p$.
+**C.5** *(1.4 pt)* Determina l'equazione del moto per $\delta z$, lo spostamento verticale istantaneo. In quale condizione l'equilibrio in $z$ è stabile? Qual è la frequenza angolare $\omega$ delle piccole oscillazioni? Esprimi le risposte in termini di $T$, $\Gamma$, $g$, $\mu_{\text{air}}$ e $c_p$.
 
-#### Parte D. Umidità (2.7 punti)
+#### Parte D. Umidità (2,7 punti)
 
-Sebbene l'acqua costituisca una piccola porzione dell'atmosfera, ha un ruolo significativo nella scienza del clima. È responsabile delle precipitazioni ed è il gas serra più importante. La fase dell'acqua dipende dalla temperatura e dalla pressione a cui si trova il sistema acqua, rappresentate su un diagramma di fase $p$–$T$, vedi Figura D.1. Quando la pressione e la temperatura giacciono sulla curva di coesistenza, nel sistema possono essere presenti sia acqua liquida sia vapore. La pendenza della curva di coesistenza è data dall'equazione di Clausius-Clapeyron:
+Sebbene l'acqua costituisca una piccola porzione dell'atmosfera, svolge un ruolo significativo nella climatologia. È responsabile delle precipitazioni ed è il gas serra più importante. La fase dell'acqua dipende dalla temperatura e dalla pressione a cui si trova il sistema acqua, come rappresentato in un diagramma di fase $p$–$T$, vedi Figura D.1. Quando la pressione e la temperatura si trovano sulla curva di coesistenza, nel sistema possono essere presenti sia l'acqua liquida sia quella vapore. La pendenza della curva di coesistenza è data dall'equazione di Clausius-Clapeyron:
 
 $$\frac{dp_s}{dT} = \frac{\Delta S}{\Delta V}$$
 
-dove $p_s$ è la pressione di saturazione, la pressione alla transizione di fase, $\Delta S$ e $\Delta V$ sono rispettivamente le variazioni di entropia e di volume attraverso le transizioni di fase. Tratta il vapore acqueo come un gas ideale.
+dove $p_s$ è la pressione di saturazione, la pressione alla transizione di fase, mentre $\Delta S$ e $\Delta V$ sono rispettivamente le variazioni di entropia e di volume in corrispondenza delle transizioni di fase. Si consideri il vapore acqueo come un gas ideale.
 
 ![[APhO_2025_theory_Q3_p4_f1.png]]
 
 *Figura D.1*
 
-**D.1** *(0.5 pt)* Esprimi $dp_s/dT$ per la curva di coesistenza liquido-vapore dell'acqua in termini del calore latente di evaporazione dell'acqua $L$, $\mu_{\text{H}_2\text{O}}$, $p_s$, $T$ e costanti fondamentali.
+**D.1** *(0.5 pt)* Esprimi $dp_s/dT$ per la curva di coesistenza liquido-vapore dell'acqua in funzione del calore latente di evaporazione dell'acqua $L$, $\mu_{\text{H}_2\text{O}}$, $p_s$, $T$ e delle costanti fondamentali.
 
-**D.2** *(0.2 pt)* Se per una certa temperatura di riferimento $T_o$ si ha $p_s = p_{so}$, trova un'espressione per $p_s(T)$ in termini di $p_{so}$, $\mu_{\text{H}_2\text{O}}$, $L$, $T$, $T_o$ e costanti fondamentali.
+**D.2** *(0,2 pt)* Se per una certa temperatura di riferimento $T_o$, $p_s = p_{so}$, trovare un'espressione per $p_s(T)$ in funzione di $p_{so}$, $\mu_{\text{H}_2\text{O}}$, $L$, $T$, $T_o$ e delle costanti fondamentali.
 
-Consideriamo ora una massa d'aria 'umida' che sale adiabaticamente partendo da una temperatura $T_i$. Il rapporto di mescolamento in massa del vapore acqueo (la massa di vapore acqueo rispetto alla massa totale) è $\phi$. Si assuma che la massa d'aria abbia un calore specifico molare a pressione costante $c_p$. La costante universale dei gas è $R = 8.31\ \text{J/(mol K)}$.
+Ora consideriamo una massa d'aria "umida" che sale adiabaticamente a partire da una temperatura $T_i$. Il rapporto di miscelazione in massa del vapore acqueo (la massa di vapore acqueo rispetto alla massa totale) è $\phi$. Si assuma che la massa d'aria abbia un calore molare specifico a pressione costante pari a $c_p$. La costante universale dei gas è $R = 8.31\ \text{J/(mol K)}$.
 
-**D.3** *(2.0 pt)* Assumendo che la massa d'aria parta da $T_i = 17.0^\circ\text{C}$ e $p_i = 10^5\ \text{Pa}$. Trova la temperatura $T_l$ alla quale l'acqua liquida inizia a formarsi in essa se $\phi = 10^{-2}$. Si assuma che il contenuto d'acqua nella massa d'aria resti costante durante la salita. Usa $L = 2460\ \text{kJ/kg}$ e $p_{so} = 1.94 \times 10^3\ \text{Pa}$ a $T_i = 17.0^\circ\text{C}$.
+**D.3** *(2,0 pt)* Supponendo che la massa d'aria parta da $T_i = 17.0^\circ\text{C}$ e $p_i = 10^5\ \text{Pa}$, determina la temperatura $T_l$ alla quale nell'aria inizia a formarsi acqua liquida, se $\phi = 10^{-2}$. Supponi che il contenuto d'acqua nella massa d'aria rimanga costante durante la salita. Usa $L = 2460\ \text{kJ/kg}$ e $p_{so} = 1.94 \times 10^3\ \text{Pa}$ a $T_i = 17.0^\circ\text{C}$.
 
-#### Parte E. Alone solare (1.6 punti)
+#### Parte E. alone solare (1,6 punti)
 
-In condizioni atmosferiche opportune, attorno al Sole appare un anello luminoso chiamato alone. Gli aloni sono causati dai cristalli di ghiaccio presenti nell'alta troposfera. Una caratteristica interessante degli aloni è che appaiono sempre a uno specifico angolo rispetto alla direzione del Sole.
+In condizioni atmosferiche adeguate, attorno al Sole compare un anello luminoso chiamato alone. Gli aloni sono causati dai cristalli di ghiaccio presenti nella parte superiore della troposfera. Una caratteristica interessante degli aloni è che essi compaiono sempre con un angolo specifico rispetto alla direzione del Sole.
 
 ![[APhO_2025_theory_Q3_p5_f1.png]]
 
-*Figura E.1. A sinistra: Una fotografia che mostra un alone attorno al Sole. A destra: Il cammino di un raggio di luce che attraversa il prisma.*
+*Figura E.1. A sinistra: una fotografia che mostra un alone attorno al Sole. A destra: il percorso di un raggio di luce che attraversa il prisma.*
 
-**E.1** *(0.8 pt)* Si consideri un semplice prisma con angolo al vertice $\varphi$ e si diriga su di esso un raggio di luce con angolo di incidenza $\alpha$, come mostrato nella Figura E.1. Sia $n$ l'indice di rifrazione del prisma. Esprimi l'angolo di deviazione $\delta$ del raggio di luce dopo l'attraversamento del prisma in termini di $\alpha$, $n$ e $\varphi$.
+**E.1** *(0,8 pt)* Si consideri un semplice prisma con angolo al vertice pari a $\varphi$ e si indirizzi un raggio di luce su di esso con un angolo di incidenza $\alpha$, come mostrato nella Figura E.1. Si indichi con $n$ l'indice di rifrazione del prisma. Si esprima l'angolo di deviazione $\delta$ del raggio di luce dopo il passaggio attraverso il prisma in funzione di $\alpha$, $n$ e $\varphi$.
 
-Il tipo più comune di alone si forma quando minuscoli cristalli di ghiaccio assumono la forma di prismi esagonali regolari. La luce del Sole cade su cristalli di ghiaccio orientati casualmente che vagano nell'atmosfera e viene diffusa in varie direzioni. Tuttavia, in certe direzioni specifiche l'intensità della luce rifratta è massima, e ciò determina l'angolo a cui appare l'anello luminoso.
+Il tipo più comune di alone si forma quando minuscoli cristalli di ghiaccio assumono la forma di prismi esagonali regolari. La luce solare incide sui cristalli di ghiaccio orientati in modo casuale e in sospensione nell'atmosfera, e viene dispersa in varie direzioni. Tuttavia, in alcune direzioni specifiche, l'intensità della luce rifratta raggiunge il massimo, e ciò determina l'angolo in cui compare l'anello luminoso.
 
 ![[APhO_2025_theory_Q3_p6_f1.png]]
 
 *Figura E.2.*
 
-Si consideri un prisma esagonale di ghiaccio il cui asse di simmetria di ordine sei è perpendicolare alla direzione dei raggi del Sole. Studia un raggio di luce che si rifrange attraverso due facce rettangolari del prisma indicate nella Figura E.2. A causa dell'orientamento casuale dei cristalli di ghiaccio, la luce colpisce le facce del cristallo con angoli di incidenza $\alpha$ variabili.
+Si consideri un prisma esagonale di ghiaccio il cui asse di simmetria sei-volta è perpendicolare alla direzione dei raggi solari. Si analizzi un raggio di luce che si rifrange attraverso due facce rettangolari del prisma indicate nella Figura E.2. A causa dell'orientamento casuale dei cristalli di ghiaccio, la luce incide sulle facce cristalline con angoli di incidenza variabili $\alpha$.
 
-**E.2** *(0.6 pt)* Traccia sul foglio delle risposte come l'angolo di deviazione $\delta$ del raggio di luce esaminato dipende dall'angolo di incidenza $\alpha$ nell'intervallo $[20^\circ, 70^\circ]$ a passi di $5^\circ$. L'indice di rifrazione del ghiaccio è $n = 1.31$.
+**E.2** *(0,6 pt)* Sulla scheda delle risposte, rappresenta graficamente come l'angolo di deviazione $\delta$ del raggio luminoso esaminato dipende dall'angolo di incidenza $\alpha$ nell'intervallo $[20^\circ, 70^\circ]$, con incrementi di $5^\circ$. L'indice di rifrazione del ghiaccio è $n = 1.31$.
 
-**E.3** *(0.2 pt)* Usando il grafico della parte precedente, determina a quale angolo l'alone appare più luminoso rispetto alla direzione del Sole.
+**E.3** *(0,2 pt)* Utilizzando il grafico della parte precedente, determina a quale angolo, rispetto alla direzione del Sole, l'alone appare più luminoso.
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1FW_waM9OqfNJkipzC2vC0I6x2DVTcabF/view)
 **Topic:** [[Thermodynamics]], [[Earth & Environmental Science]]

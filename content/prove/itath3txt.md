@@ -197,170 +197,30 @@ va trascurato. Notare che
 
 <div class="qlang-split" data-lang="en"></div>
 
-Theoretical Question 3
-Page 3
-Theoretical problem n. 3
-Field-scanning microscope
-Field-scan microscopes (SPM) are powerful tools used in nanotechnology. In a SPM, a photorevelator receiving the laser beam of reflected light allows
-describe the motion of a balancer, as shown in Figure 1. 3.1. The balance sheet can only move vertically and its vertical movement
-It can be
-expressed as a function of time
-, from the equation
+Theoretical Question 3 Page 1/3 Theoretical Problem No. 3 Scanning Probe Microscope I Scanning probe microscopes (SPMs) are powerful instruments used in nanotechnology. In an SPM, a photodetector receiving the reflected laser beam makes it possible to describe the motion of a cantilever, as shown in Fig. 3.1. The cantilever can move only in the vertical direction, and its vertical displacement can be expressed as a function of time by the equation
 
-,
-(3.1)
-Where
-It's the mass of the scalar,
-2
-0
+, (3.1) where is the mass of the barbell, 2 0
 
-m
-k
-is the constant of the balance sheet spring,
-It is a small coefficient of attenuation such that
-And finally,
- è la
-the external driving force of the balancer produced by the piezoelectric tube.
-Figure 3.1 A field scanning microscope (SPM) scheme. In
-The lower right is a simplified sketch of the piezoelectric tube's coupling with the balancer.
-[Part A]
+m k is the spring constant of the cantilever, is a small damping coefficient such that, and finally is the external guiding force on the cantilever produced by the piezoelectric tube. Figure 3.1 A schematic of a scanning probe microscope (SPM). In the lower right, the coupling of the piezoelectric tube to the cantilever is shown in a simplified sketch. [Part A]
 (a) [1.5 points] When
-, the function
-which satisfies the EQ. (3.1) may be written as follows:
-Where
- e
-. Find the expression of the amplitude
-and tangent
-In accordance with
-,
-,
-,
- e
-VR
-Vi
-m
-Other, of a kind used for the manufacture of goods
-k
-m
-k
-Other
-z=0
-Balancing
-~~
-sample
-Piezoelectrical pipe
-F
-Piezoelectrical pipe
-F
-Signal of
-reference
-Other, of a kind used for the manufacture of goods
-Lock-in
-The entrance
+, the function that satisfies eq. (3.1) can be written in the form: , where and . Find the expressions for the amplitude and the tangent as functions of , , , and VR Vi m phase shifter k m k laser z=0 balance beam ~~ sample piezoelectric tube F piezoelectric tube F reference signal lock-in amplifier input
 
-Theoretical Question 3
-Page two-thirds
-. Express A and determine the phase
-When the frequency is resonance
-.
-(b) [1 point] The lock-in amplifier shown in Fig.3.1 multiplies a signal in
-the entry with its own reference signal,
-, and then
-only allows the continuous component (dc) of the multiple signal to pass. Se il
-The input signal is expressed by
-, with
-,
-,
-i
- e
-All of them
-positive constants given, find the condition that must be satisfied
-> 0 in such a way
-That a continuous output signal never goes off. How can we express ourselves in the
-frequency first found the amplitude of the continuous output signal?
-(c) [1.5 points] Passing through the excavator, the reference voltage of the amplifier
-It becomes
-.
-, applied to the piezoelectric tube, drives the balancer with a force
-. Later, the photo detector
-converts the vertical movement z of the balancer into a voltage
-Where
- e
-They're constant. Find the expression of the continuous output signal amplitude
-When
-.
-(d) [2 points] A small change m
+Theoretical Question 3 Page 2/3. Express A and determine the phase when the frequency is the resonant frequency.
+(b) [1 point] The lock-in amplifier shown in Fig. 3.1 multiplies a signal in
+Input with its own reference signal, , and subsequently lets only the DC component of the multiplied signal pass. If the input signal is expressed by , with , , i, and all given as positive constants, find the condition that (>0) must satisfy so that a continuous output signal never becomes zero. How can the amplitude of the continuous output signal be expressed at the frequency found earlier?
+(c) [1.5 points] Passing through the phase shifter, the amplifier's reference voltage
+becomes ., applied to the piezoelectric tube, drives the beam with a force . Subsequently, the photodetector converts the vertical displacement z of the beam into a voltage , where and are constants. Find the expression for the amplitude of the continuous output signal when .
+(d) [2 points] A small variation m
 
-of the mass of the balancer the frequency is shifted
-of a quantity
-and consequently the phase
-corresponding to the original resonance frequency
-0
-varies from
-. Find the mass change m
+The mass of the barbell shifts the resonance frequency by an amount, and consequently the phase corresponding to the original resonance frequency 0 varies by . Find the variation in mass m.
 
-which
-corresponds to the phase change
-, which is a typical resolution
-the phase measurements. The physical parameters of the balance sheet shall be:
-1.0 10-12 kg,
-N/m
-e
-1.0 103
-s-1.
-Use
- le
-Approximations
+which corresponds to the phase variation, which represents a typical resolution in phase measurements. The physical parameters of the balance beam are: 1.0 × 10⁻¹² kg, N/m, and 1.0 × 10³ s⁻¹. Use the approximations.
 
-e
-When
-.
-[Part B]
-From now on, let's consider the situation where some force generated by the sample,
-The vehicle shall be equipped with a control system which is capable of operating at a speed of up to 10 km/h.
-(e) [1.5 points] Assuming that this additional force is
-It depends only on the
-distance
-The test results shall be obtained by the following test method:
-balance sheet,
-. For h values close to
-We can write
-Where
-is constant as the
-. Finding the New
-Resonance frequency
-In accordance with
-,
- e
-.
+and when . [Part B] From now on, we consider the situation in which some force generated by the specimen shown in Fig. 3.1 acts on the bar, in addition to the external guiding force already discussed in Part A.
+(e) [1.5 points] Assuming this additional force
+If it depends solely on the distance between the beam and the surface of the sample, then a new equilibrium position of the beam is obtained, . For values of h close to , we can write , where is constant as varies. Find the new resonance frequency as a function of , and .
 
-Theoretical Question 3
-Page 3/3
-(f) [2.5 points] While the surface scan is performed by moving the sample horizontally, the tip of the balancer that has a load
-It encounters a charged electron.
-, trapped (located in space) at a certain distance below the surface. During the scan around the electron, it is observed that the maximum
-The measurement shall be carried out in accordance with the following conditions:
-(
-) is much smaller than
-.
-When the resonance frequency deviation is maximum, express the distance
-The electron trapped on the balance sheet is
-,
-,
-,
-,
-and of the
-Coulomb constant
-. Calculation
- in nm (1 nm =
-(m) where:
- s-1.
-The physical parameters of the balance sheet are:
-1.0 10-12 kg e
-N/m. Any of the following:
-Polarization effect both on the tip of the scaffold and on the surface of the sample
-It's not worth it. Note that
- $N\cdot m2/C2$ e
+Theoretical Question 3 Page 3/3 (f) [2.5 points] While surface scanning is being performed by moving the sample horizontally, the tip of the cantilever, which carries a charge, encounters an electron with charge , trapped (localized in space) at a certain distance below the surface. During the scanning around the electron, it is observed that the maximum deviation of the resonance frequency ( ) is much smaller than . When the deviation of the resonance frequency is maximal, express the distance of the balance beam from the trapped electron in terms of , , , , and the Coulomb constant . Calculate in nm (1 nm = m) in the case where s⁻¹. The physical parameters of the barbell are: 1.0 10-12 kg e N/m. Any polarization effect, whether at the tip of the balance bar or on the surface of the sample, should be disregarded. Note that $N\cdot m2/C2$ and
  C.
 
 <!--fig:start-->

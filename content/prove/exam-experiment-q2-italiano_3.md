@@ -180,4 +180,3 @@ Assume a linear dependence of the form F(x) = A + Bx for the values of $LE\appro
 **Objects:** [[Cylinder (object)|Cylinder]], [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/16yhRuI2jX6QMR5wSbR1kgZ8_Evq1G8Tt/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1KXuT6bDQq8jiG9IX-LCpWdWEAMX1ndDS/view)
-

@@ -9,7 +9,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 2013 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,object/block,object/rope-string,object/spring"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 2013 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,object/block,object/rope-string,object/spring,topic/newtonian-mechanics,topic/rigid-body-statics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -36,7 +36,7 @@ e) Determine la tensión que soporta el hilo en términos del estiramiento del r
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]], [[Oscillations & Waves]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Hooke's Law (metodo)|Hooke's Law]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Block (object)|Block]], [[Rope/String (object)|Rope/String]], [[Spring (object)|Spring]]
+**Objects:** [[Block (object)|Block]], [[Rope-String (object)|Rope/String]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1Vj-ZrHUDL0aw3h997GVmrk7dkFwJG9u2/view)
 
 
@@ -63,7 +63,7 @@ e) Determina la tensione che il filo supporta in termini di estensione della sor
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]], [[Oscillations & Waves]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Hooke's Law (metodo)|Hooke's Law]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Block (object)|Block]], [[Rope/String (object)|Rope/String]], [[Spring (object)|Spring]]
+**Objects:** [[Block (object)|Block]], [[Rope-String (object)|Rope/String]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1Vj-ZrHUDL0aw3h997GVmrk7dkFwJG9u2/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -89,12 +89,12 @@ Suppose the mass $m_2$ is raised to a height $h$ (vertically).
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]], [[Oscillations & Waves]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Hooke's Law (metodo)|Hooke's Law]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Block (object)|Block]], [[Rope/String (object)|Rope/String]], [[Spring (object)|Spring]]
+**Objects:** [[Block (object)|Block]], [[Rope-String (object)|Rope/String]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1Vj-ZrHUDL0aw3h997GVmrk7dkFwJG9u2/view)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 2013 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,object/beam,object/block,object/spring"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 2013 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,object/beam,object/block,object/spring,topic/rigid-body-statics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -161,7 +161,7 @@ In case a), if the beam supports consist of spring elastic constants $k_1$ and $
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 2013 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,object/inclined-plane,object/pendulum,object/rope-string"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 2013 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,object/inclined-plane,object/pendulum,object/rope-string,topic/newtonian-mechanics,topic/conservation-of-momentum,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -180,7 +180,7 @@ Suponga que $m_1 > m_2$.
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]], [[Oscillations & Waves]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Inclined Plane (object)|Inclined Plane]], [[Pendulum (object)|Pendulum]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Inclined Plane (object)|Inclined Plane]], [[Pendulum (object)|Pendulum]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1Vj-ZrHUDL0aw3h997GVmrk7dkFwJG9u2/view)
 
 
@@ -199,7 +199,7 @@ Supponiamo che $m_1 > m_2$.
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]], [[Oscillations & Waves]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Inclined Plane (object)|Inclined Plane]], [[Pendulum (object)|Pendulum]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Inclined Plane (object)|Inclined Plane]], [[Pendulum (object)|Pendulum]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1Vj-ZrHUDL0aw3h997GVmrk7dkFwJG9u2/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -217,12 +217,12 @@ Suppose $m_1 > m_2$.
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]], [[Oscillations & Waves]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Inclined Plane (object)|Inclined Plane]], [[Pendulum (object)|Pendulum]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Inclined Plane (object)|Inclined Plane]], [[Pendulum (object)|Pendulum]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1Vj-ZrHUDL0aw3h997GVmrk7dkFwJG9u2/view)
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Argentina 2013 — Quesito 4" data-tags="kg/prova,paese/Argentina,comp/Argent"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Argentina 2013 — Quesito 4" data-tags="kg/prova,paese/Argentina,comp/Argent,topic/elasticity-e-materials,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 

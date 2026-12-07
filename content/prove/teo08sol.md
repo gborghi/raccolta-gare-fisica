@@ -55,7 +55,7 @@ $$
 **Topic:** [[Rigid Body Statics]], [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Symmetry Argument (metodo)|Symmetry Argument]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Cylinder (object)|Cylinder]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1gFi1EOMfBGnilJvRN9Fpt5gjV0OVgCxD/view)
 **Risposta:** **T_min = P/(4√3)** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1gFi1EOMfBGnilJvRN9Fpt5gjV0OVgCxD/view)
@@ -63,44 +63,42 @@ $$
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PROBLEM no. 1 – Three Very Slippery Cylinders** (100 Points)
+**PROBLEM No. 1 – Three Very Slippery Cylinders** (100 Points)
 
-**Question no. 1.**
+**Question No. 1.**
 
-The figure below shows the system of forces acting on the three cylinders labeled as no. 1, 2 and 3: its symbols are referred to in the following.
+The figure below represents the system of forces acting on the three cylinders designated as Nos. 1, 2, and 3; the symbols refer to this figure.
 
 ![[teo08sol_Q01_f1.png]]
-NOTE: for clarity reasons, the magnitudes of the forces in this figure are not drawn to scale.
+NOTE: For the sake of clarity, the magnitudes of the forces in this figure are not drawn to scale.
 
-The following figures show the free-body diagrams for cylinder no. 3 and cylinder no. 1 (the diagram for cylinder no. 2 is symmetric to the second one). The forces $\vec{N}_1$ and $\vec{N}_2$, and their reactions, $\vec{N}_1'$ and $\vec{N}_2'$ (which, by the third law of dynamics, are respectively equal in magnitude to the first ones and opposite in direction), are inclined at $60^\circ$ with respect to the horizontal plane because the triangle whose vertices are the centers of the circular cross-sections of the cylinders in contact with each other is clearly equilateral; it follows that their horizontal and vertical components are obtained by multiplying the magnitudes respectively by $\cos 60^\circ = 1/2$ and $\sin 60^\circ = \sqrt{3}/2$.
+The following figures show the free-body diagrams of cylinders no. 3 and no. 1 (the diagram for cylinder no. 2 is symmetric to the second one). The forces $\vec{N}_1$ and $\vec{N}_2$ and their reactions, $\vec{N}_1'$ and $\vec{N}_2'$ (which, by Newton's third law, are respectively equal in magnitude to the former forces but opposite in direction), are inclined by $60^\circ$ to the horizontal plane, since the triangle whose vertices are the centers of the circular cross-sections of the cylinders in contact with each other is clearly equilateral; it follows that their horizontal and vertical projections are obtained by multiplying the magnitudes by $\cos 60^\circ = 1/2$ and $\operatorname{sen} 60^\circ = \sqrt{3}/2$, respectively.
 
 ![[teo08sol_Q01_f2.png]]
-Let $\vec{P} = M\vec{g}$ be the weight of each cylinder. The equilibrium conditions for cylinder no. 3, taking into account that by symmetry $N_1 = N_2$, lead to the following equation, related to the vertical component of the forces
+Let $\vec{P} = M\vec{g}$ be the weight of each cylinder; the equilibrium conditions of cylinder no. 3, taking into account that, by symmetry, $N_1 = N_2$, lead to the following equation concerning the vertical component of the forces.
 
-$$
-2 \frac{\sqrt{3}}{2} N_1 - P = 0.
-$$
+$$ 2 \frac{\sqrt{3}}{2} N_1 - P = 0. $$
 
-Therefore
+So
 
-$$
-N_1 = \frac{P}{\sqrt{3}}.
-$$
+$$ N_1 = \frac{P}{\sqrt{3}}. $$
 
 ![[teo08sol_Q01_f3.png]]
-For equilibrium of the system it is sufficient to study cylinder no. 1, since the force system is equivalent to that of cylinder no. 2. The condition for equilibrium in horizontal translations is sufficient to determine the tension $T$ in each of the two strings.
+For the equilibrium of the system, it is sufficient to examine cylinder no. 1, since the system of forces is equivalent to that of cylinder no. 2. The equilibrium condition for horizontal translations is sufficient to determine the tension $T$ in each of the two ropes.
 
-$$
-2T - N_3 - \frac{1}{2}N_1 = 0 \quad \text{from which} \quad 2T - N_3 = \frac{P}{2\sqrt{3}}.
-$$
+$$ 2T - N_3 - \frac{1}{2}N_1 = 0 \quad \text{da cui} \quad 2T - N_3 = \frac{P}{2\sqrt{3}}. $$
 
-The minimum value of $T$ occurs for $N_3 = 0$, so that
+The minimum value of $T$ occurs for $N_3 = 0$ such that
 
-$$
-T_{\text{min}} = \frac{P}{4\sqrt{3}}.
-$$
+$$ T_{\text{min}} = \frac{P}{4\sqrt{3}}. $$
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1gFi1EOMfBGnilJvRN9Fpt5gjV0OVgCxD/view)
+**Topic:** [[Rigid Body Statics]], [[Newtonian Mechanics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Symmetry Argument (metodo)|Symmetry Argument]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Rope-String (object)|Rope/String]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1gFi1EOMfBGnilJvRN9Fpt5gjV0OVgCxD/view)
+**Answer:** **T_min = P/(4√3)** \* · *doubtful answer: deduced and checked against the official solution*
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1gFi1EOMfBGnilJvRN9Fpt5gjV0OVgCxD/view)
 
 
 
@@ -234,124 +232,103 @@ $$
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Question no. 2.**
+**Question No. 2.**
 
-In the absence of friction, since the lines of action of all forces present between the cylinders and between the plane and the cylinders intersect the axes of each cylinder, all axial torques are zero; therefore, if initially the cylinders are at rest, no rotational motion will occur: the three cylinders translate without rolling.
+In the absence of friction, since the lines of action of all the forces acting between the cylinders and between the plane and the cylinders intersect the axes of each cylinder, all axial moments are zero; therefore, if the cylinders are initially at rest, there will be no rotational motion: the three cylinders translate without rolling.
 
-Since it is assumed that the accelerated system does not collapse, it moves rigidly and thus, by Newton's second law, the acceleration $a$ can be immediately determined as being $F = 3Ma$.
+Since the accelerated system is assumed not to collapse, it moves rigidly and therefore, by the second principle, the acceleration $a$ can be determined immediately, given that $F = 3Ma$.
 
-The equations of motion are then considered separately for each cylinder (for the symbols, refer to the corresponding free-body diagrams), as follows. Compared to the static case studied previously, the force system is no longer symmetric: now the constraint reactions do not have the same magnitude, while, by Newton's third law, it remains true that $N_1 = N_1'$, $N_2 = N_2'$, $N_3 = N_3'$.
+Next, the equations of motion are considered separately for each cylinder (for the symbols, refer to the corresponding free-body diagrams), as follows. Compared with the static case studied earlier, the system of forces is no longer symmetric: now the constraint reactions do not have the same magnitude, whereas, by the principle of action and reaction, it remains true that $N_1 = N_1'$, $N_2 = N_2'$, $N_3 = N_3'$.
 
 ![[teo08sol_Q02_f1.png]]
-
 For cylinder no. 1
 
 $$
 \begin{cases}
-F - N_3 - \frac{1}{2}N_1 = Ma \\
-N_4 - P - \frac{\sqrt{3}}{2}N_1 = 0
+F - N_3 - \frac{1}{2}N_1 = Ma \\ N_4 - P - \frac{\sqrt{3}}{2}N_1 = 0
 \end{cases}
 $$
 
 ![[teo08sol_Q02_f2.png]]
-
 For cylinder no. 2
 
 $$
 \begin{cases}
-N_3' + \frac{1}{2}N_2 = Ma \\
-N_5 - P - \frac{\sqrt{3}}{2}N_2 = 0
+N_3' + \frac{1}{2}N_2 = Ma \\ N_5 - P - \frac{\sqrt{3}}{2}N_2 = 0
 \end{cases}
 $$
 
 ![[teo08sol_Q02_f3.png]]
-
 For cylinder no. 3
 
 $$
 \begin{cases}
-\frac{1}{2}N_1' - \frac{1}{2}N_2' = Ma \\
-\frac{\sqrt{3}}{2}N_2' + \frac{\sqrt{3}}{2}N_1' - P = 0
+\frac{1}{2}N_1' - \frac{1}{2}N_2' = Ma \\ \frac{\sqrt{3}}{2}N_2' + \frac{\sqrt{3}}{2}N_1' - P = 0
 \end{cases}
 $$
 
-The set of six equations constitutes a system in the unknowns $N_1,...,5$ and $a$. The latter could have been found even without the consideration above by summing term by term the three equations relative to the horizontal components of motion (the first in each pair), so that $Ma = F/3$ may be substituted.
+The set of 6 equations constitutes a system in the unknowns $N_1,...,5$ and $a$. The latter, even without the consideration made above, could have been found by adding the three equations relating to the horizontal components of the motion (the first of each pair) member by member; therefore, $Ma = F/3$ can be substituted.
 
-The force system on cylinder no. 3 allows $N_1$ and $N_2$ to be determined. Indeed, solving the system yields
+The system of forces on cylinder no. 3 makes it possible to obtain $N_1$ and $N_2$. In fact, by solving the system, one finds
 
-$$
-N_1 = \frac{P}{\sqrt{3}} + \frac{F}{3} \qquad \qquad N_2 = \frac{P}{\sqrt{3}} - \frac{F}{3}
-$$
+$$ N_1 = \frac{P}{\sqrt{3}} + \frac{F}{3} \qquad \qquad N_2 = \frac{P}{\sqrt{3}} - \frac{F}{3} $$
 
-A first condition on $F$ is thus obtained by observing that the system does not collapse if $N_2 > 0$. From this, it follows that $F < \sqrt{3}P$.
+A first condition on $F$ is then obtained by observing that the system does not collapse if $N_2 > 0$ holds. From this, $F < \sqrt{3}P$ follows.
 
-The second condition on $F$ is obtained from the equations of motion of one of the other two cylinders. In particular, from the horizontal component equation of motion for cylinder no. 2, one obtains
+The second condition on $F$ is obtained from the equations of motion of one of the other two cylinders. In particular, from the equation for the horizontal component of the motion of cylinder no. 2, one obtains
 
-$$
-N_3 = \frac{F}{3} - \frac{N_2}{2} = \frac{F}{2} - \frac{P}{2\sqrt{3}}
-$$
+$$ N_3 = \frac{F}{3} - \frac{N_2}{2} = \frac{F}{2} - \frac{P}{2\sqrt{3}} $$
 
-In this case too, it must be $N_3 > 0$. From here, one obtains $F > \frac{P}{\sqrt{3}}$.
+Even in this case, it must be $N_3 > 0$. From this, $F > \frac{P}{\sqrt{3}}$ is derived.
 
 In conclusion, the system does not collapse if it is accelerated in the manner described by a force $F$ such that
 
-$$
-\frac{Mg}{\sqrt{3}} < F < \sqrt{3} Mg \,.
-$$
+$$ \frac{Mg}{\sqrt{3}} < F < \sqrt{3} Mg \,. $$
 
-**PROBLEM no. 2 – Tri-cycle … thermodynamic** (35 Points)
+**PROBLEM No. 2 – Tri-cycle … Thermodynamic** (35 Points)
 
-The efficiency $\eta$ of a heat engine is given by the ratio between the net work exchanged in the cycle and the heat absorbed. The work is calculated as follows.
+The efficiency $\eta$ of a heat engine is given by the ratio of the net work exchanged in the cycle to the heat absorbed. The work is calculated as follows.
 
-In the quasi-static isothermal process 1–2, since $V_2 = 2V_1$, the work is given by:
+In the quasi-static isotherm 1–2, since $V_2 = 2V_1$, the work is given by:
 
-$$
-\mathcal{L}_{12} = \int_{V_1}^{V_2} p(V) \, dV = \int_{V_1}^{V_2} \frac{nRT}{V} \, dV = nRT \ln \left( \frac{V_2}{V_1} \right) = p_1 V_1 \ln 2
-$$
+$$ \mathcal{L}_{12} = \int_{V_1}^{V_2} p(V) \, dV = \int_{V_1}^{V_2} \frac{nRT}{V} \, dV = nRT \ln \left( \frac{V_2}{V_1} \right) = p_1 V_1 \ln 2 $$
 
-In the quasi-static isobaric cooling process 2–3, taking into account that $p_2 = p_1/2$ and $V_3 = V_1$, the work is:
+In the quasi-static isobaric cooling process 2–3, taking into account the fact that $p_2 = p_1/2$ and $V_3 = V_1$, the work is:
 
-$$
-\mathcal{L}_{23} = \int_{V_2}^{V_3} p_2 \, dV = p_2 (V_3 - V_2) = -\frac{1}{2} p_1 V_1
-$$
+$$ \mathcal{L}_{23} = \int_{V_2}^{V_3} p_2 \, dV = p_2 (V_3 - V_2) = -\frac{1}{2} p_1 V_1 $$
 
-Finally, in the isochoric process 2–3, the work is zero. The net work of the cycle thus results in:
+Finally, in the isochoric process 2–3, the work is zero. The net work of the cycle is therefore:
 
-$$
-\mathcal{L}_{\text{ciclo}} = p_1 V_1 \left( \ln 2 - \frac{1}{2} \right)
-$$
+$$ \mathcal{L}_{\text{ciclo}} = p_1 V_1 \left( \ln 2 - \frac{1}{2} \right) $$
 
-The heat absorbed in the cycle is now computed: the system absorbs heat during the isothermal expansion 1–2 and during the isochoric heating 3–1.
+The heat absorbed in the cycle is now calculated: the system absorbs heat during the isothermal expansion 1–2 and during the isochoric heating 3–1.
 
-During the isothermal expansion, since the internal energy of an ideal gas depends only on temperature, $\Delta U = 0$, and thus $Q_{12} = \mathcal{L}_{12}$.
+In an isothermal expansion, since the internal energy of an ideal gas depends only on temperature, $\Delta U = 0$, and hence $Q_{12} = \mathcal{L}_{12}$.
 
-During the isochoric heating, $\mathcal{L} = 0$, and thus $Q = \Delta U = n c_V \Delta T$.
+In isochoric heating, $\mathcal{L} = 0$, and hence $Q = \Delta U = n c_V \Delta T$.
 
-Since the gas is monatomic, $c_V = (3/2)R$, and one obtains
+Since the gas is monatomic, $c_V = (3/2)R$ and it turns out
 
-$$
-Q_{31} = \frac{3}{2} n R \Delta T
-$$
+$$ Q_{31} = \frac{3}{2} n R \Delta T $$
 
-From the ideal gas equation of state, taking into account that volume does not change, one has $V \Delta p = n R \Delta T$, and thus
+From the ideal gas equation of state, taking into account that the volume does not change, we have $V \Delta p = n R \Delta T$ and therefore
 
-$$
-Q_{31} = \frac{3}{2} V_1 \Delta p = \frac{3}{4} V_1 p_1
-$$
+$$ Q_{31} = \frac{3}{2} V_1 \Delta p = \frac{3}{4} V_1 p_1 $$
 
-In conclusion:
+In short:
 
-$$
-Q_{\text{ass}} = Q_{12} + Q_{31} = p_1 V_1 \left( \ln 2 + \frac{3}{4} \right)
-$$
+$$ Q_{\text{ass}} = Q_{12} + Q_{31} = p_1 V_1 \left( \ln 2 + \frac{3}{4} \right) $$
 
 Finally, the efficiency is:
 
-$$
-\eta = \frac{\mathcal{L}_{\text{ciclo}}}{Q_{\text{ass}}} = \frac{\ln 2 - 1/2}{\ln 2 + 3/4} = 0.134 \equiv 13.4\%
-$$
+$$ \eta = \frac{\mathcal{L}_{\text{ciclo}}}{Q_{\text{ass}}} = \frac{\ln 2 - 1/2}{\ln 2 + 3/4} = 0.134 \equiv 13.4\% $$
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1gFi1EOMfBGnilJvRN9Fpt5gjV0OVgCxD/view)
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Calculus-Integration (metodo)|Calculus-Integration]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Gas (object)|Gas]], [[Heat Engine (object)|Heat Engine]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1gFi1EOMfBGnilJvRN9Fpt5gjV0OVgCxD/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1gFi1EOMfBGnilJvRN9Fpt5gjV0OVgCxD/view)
 
 
 
@@ -373,9 +350,14 @@ $$
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PROBLEM no. 3 – Elasticity Tests** (100 Points)
+**PROBLEM No. 3 – Elasticity Tests** (100 Points)
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1gFi1EOMfBGnilJvRN9Fpt5gjV0OVgCxD/view)
+**Topic:** [[Elasticity & Materials]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Stress-Strain Analysis (metodo)|Stress-Strain Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Atom (object)|Atom]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1gFi1EOMfBGnilJvRN9Fpt5gjV0OVgCxD/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1gFi1EOMfBGnilJvRN9Fpt5gjV0OVgCxD/view)
 
 
 
@@ -423,6 +405,10 @@ The force graph can therefore be obtained simply by considering the derivative, 
 
 ![[teo08sol_Q04_f1.png]]
 
+**Topic:** [[Elasticity & Materials]], [[Newtonian Mechanics]]
+**Metodi:** [[Calculus-Integration (metodo)|Calculus-Integration]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Atom (object)|Atom]]
 **Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1gFi1EOMfBGnilJvRN9Fpt5gjV0OVgCxD/view)
 
 
@@ -449,13 +435,16 @@ In un modello più realistico gli esponenti sarebbero più alti, ma il modello �
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Question no. 2.**
+**Question No. 2.**
 
-From the above it follows that for $r = r_0$ the potential energy has a minimum, and the force is zero. This is therefore the equilibrium distance (stable).  
-In the previous expression for the force, the first term is repulsive and the second is attractive; since the first term has a greater absolute value than the second when $r < r_0$, the interaction is repulsive for $r < r_0$ and attractive for $r > r_0$. Under equilibrium conditions, the interatomic potential energy is $-U_0$.  
-In a more realistic model, the exponents would be higher, but the model has been chosen here to be easily manageable.
+From the above, it follows that for $r = r_0$ the potential energy has a minimum and the force is zero. This is therefore the equilibrium (stable) distance. In the preceding expression for the force, the first term is repulsive and the second is attractive; since the first term has a greater absolute value than the second when $r < r_0$, the interaction is repulsive for $r < r_0$ and attractive for $r > r_0$. At equilibrium, the interatomic potential energy is $-U_0$. In a more realistic model, the exponents would be higher, but the model has been chosen here to be easily tractable.
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1gFi1EOMfBGnilJvRN9Fpt5gjV0OVgCxD/view)
+**Topic:** [[Elasticity & Materials]], [[Newtonian Mechanics]]
+**Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Atom (object)|Atom]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1gFi1EOMfBGnilJvRN9Fpt5gjV0OVgCxD/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1gFi1EOMfBGnilJvRN9Fpt5gjV0OVgCxD/view)
 
 
 
@@ -513,45 +502,40 @@ Sostituendo i valori numerici e ricordando che $1 \text{ eV} = 1.6 \times 10^{-1
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Question no. 3.**
+**Question No. 3.**
 
-Following the application of an external force, the crystal deforms moving away from equilibrium, and each interatomic distance in the direction of the force changes from $r_0$ to $r = r_0 + \delta$ (in directions orthogonal to the force, the interatomic distance remains $r_0$ because there are no interactions with second neighbors). In this way, a force is exerted that balances the external one overall.
+Following the application of an external force, the crystal deforms and moves away from its equilibrium state, and each interatomic distance in the direction of the force changes from $r_0$ to $r = r_0 + \delta$ (in directions orthogonal to the force, the interatomic distance remains $r_0$ because there are no interactions with second-nearest neighbors). In this way, a force is exerted that, overall, balances the external force.
 
-To study small deformations, let $r = r_0 + \delta$ with $\delta \ll r_0$; then terms in $(\delta/r_0)^2$ are neglected compared to those in $\delta/r_0$. The force becomes
+To study small deformations, set $r = r_0 + \delta$ with $\delta \ll r_0$; then neglect the terms in $(\delta/r_0)^2$ relative to those in $\delta/r_0$. The force becomes
 
-$$
-f = 4 U_0 \frac{r_0^4}{(r_0 + \delta)^5} - 4 U_0 \frac{r_0^2}{(r_0 + \delta)^3}
-$$
+$$ f = 4 U_0 \frac{r_0^4}{(r_0 + \delta)^5} - 4 U_0 \frac{r_0^2}{(r_0 + \delta)^3} $$
 
-and expanding the binomials in the denominator to first order in $\delta/r_0$, one obtains
+And by expanding the Newton binomials in the denominator and stopping at first order in $\delta/r_0$, we have
 
-$$
-f \approx 4 U_0 \frac{1}{r_0(1 + 5\delta/r_0)} - 4 U_0 \frac{1}{r_0(1 + 3\delta/r_0)}.
-$$
+$$ f \approx 4 U_0 \frac{1}{r_0(1 + 5\delta/r_0)} - 4 U_0 \frac{1}{r_0(1 + 3\delta/r_0)}. $$
 
-In the same order of approximation, one can write that
+To the same order of approximation, one can write that
 
-$$
-\frac{1}{1 + 5\delta/r_0} \approx 1 - 5\frac{\delta}{r_0} \quad \text{and similarly for the other term.}
-$$
+$$ \frac{1}{1 + 5\delta/r_0} \approx 1 - 5\frac{\delta}{r_0} \quad \text{e analogamente per l'altro termine.} $$
 
-One could have reached this expression in a single step, since $(1 + x)^\alpha \approx 1 + \alpha x$ with $\alpha = -5$.
+This expression could also be obtained in a single step, since $(1 + x)^\alpha \approx 1 + \alpha x$ is with $\alpha = -5$.
 
-One thus obtains
+Thus, one obtains
 
-$$
-f \approx \frac{4 U_0}{r_0} \left[ \left(1 - 5\frac{\delta}{r_0}\right) - \left(1 - 3\frac{\delta}{r_0}\right) \right] = -\frac{8 U_0 \, \delta}{r_0^2}.
-$$
+$$ f \approx \frac{4 U_0}{r_0} \left[ \left(1 - 5\frac{\delta}{r_0}\right) - \left(1 - 3\frac{\delta}{r_0}\right) \right] = -\frac{8 U_0 \, \delta}{r_0^2}. $$
 
-Each bond is stretched by an amount $\delta$ in the direction of application of the external force, so that $\Delta L / L = \delta / r_0$. The internal forces $f$ balance each other, and only the external forces at the edge of the crystal remain, which add up in proportion to the number $n$ of bonds per unit area; since $F = n A f$ and $n = 1/r_0^2$, one has
+Each bond is stretched by an amount $\delta$ in the direction of application of the external force, then $\Delta L / L = \delta / r_0$. The internal forces $f$ balance each other, and the external forces at the crystal edge remain; these forces add up in proportion to the number $n$ of bonds per unit area; since $F = n A f$ and $n = 1/r_0^2$, we have
 
-$$
-\frac{F}{A} = \frac{|n f|}{A} = \frac{|f|}{r_0^2} \quad \text{from which it follows that} \quad E = \frac{|f / r_0^2|}{\delta / r_0} = \frac{8 U_0}{r_0^3}.
-$$
+$$ \frac{F}{A} = \frac{|n f|}{A} = \frac{|f|}{r_0^2} \quad \text{da cui segue che} \quad E = \frac{|f / r_0^2|}{\delta / r_0} = \frac{8 U_0}{r_0^3}. $$
 
-Substituting numerical values and remembering that $1 \text{ eV} = 1.6 \times 10^{-19} \text{ J}$, one obtains $E = 2.37 \times 10^{11} \text{ N/m}^2$. The order of magnitude obtained is reasonable (for steel it is $E = 2 \times 10^{11} \text{ N/m}^2$).
+By substituting the numerical values and recalling that $1 \text{ eV} = 1.6 \times 10^{-19} \text{ J}$, we obtain $E = 2.37 \times 10^{11} \text{ N/m}^2$. The order of magnitude obtained is reasonable (for steel, it is $E = 2 \times 10^{11} \text{ N/m}^2$).
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1gFi1EOMfBGnilJvRN9Fpt5gjV0OVgCxD/view)
+**Topic:** [[Elasticity & Materials]]
+**Metodi:** [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[Stress-Strain Analysis (metodo)|Stress-Strain Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Atom (object)|Atom]]
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1gFi1EOMfBGnilJvRN9Fpt5gjV0OVgCxD/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1gFi1EOMfBGnilJvRN9Fpt5gjV0OVgCxD/view)
 
 
 
@@ -587,23 +571,24 @@ Naturalmente questo valore non è realistico perché un solido reale contiene se
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Question no. 4.**
+**Question No. 4.**
 
-To find the conditions for fracture, one can observe that for very large values of $r$ the force $f$ tends to zero, so it is necessary to determine when the magnitude of the attractive interatomic force $f$ reaches a maximum as a function of $r$: beyond this point it can no longer compensate the external force and the crystal breaks. This condition occurs when
+To find the failure conditions, one can observe that for very large values of $r$, the force $f$ tends to zero; therefore, it is necessary to determine when the magnitude of the interatomic attractive force $f$ has a maximum as a function of $r$: beyond that point, it can no longer counteract the external force, and the crystal breaks. This condition occurs when
 
-$$
-\frac{df}{dr} = 0 \quad \Rightarrow \quad 20 U_0 \frac{r_0^4}{r^6} - 12 U_0 \frac{r_0^2}{r^4} = 0 \quad \text{that is} \quad r = \sqrt{5/3} \, r_0 \approx 1.291 \, r_0.
-$$
+$$ \frac{df}{dr} = 0 \quad \Rightarrow \quad 20 U_0 \frac{r_0^4}{r^6} - 12 U_0 \frac{r_0^2}{r^4} = 0 \quad \text{cioè} \quad r = \sqrt{5/3} \, r_0 \approx 1.291 \, r_0. $$
 
 The deformation, or relative elongation, under these conditions is
 
-$$
-\frac{\Delta L}{L} = \frac{r - r_0}{r_0} \approx 0.291.
-$$
+$$ \frac{\Delta L}{L} = \frac{r - r_0}{r_0} \approx 0.291. $$
 
-Of course, this value is not realistic because a real solid always contains impurities that cause its fracture earlier.
+Naturally, this value is not realistic, because a real solid always contains impurities that cause it to fail earlier.
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1gFi1EOMfBGnilJvRN9Fpt5gjV0OVgCxD/view)
+**Topic:** [[Elasticity & Materials]]
+**Metodi:** [[Calculus-Integration (metodo)|Calculus-Integration]], [[Physical Modeling (metodo)|Physical Modeling]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Atom (object)|Atom]]
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1gFi1EOMfBGnilJvRN9Fpt5gjV0OVgCxD/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1gFi1EOMfBGnilJvRN9Fpt5gjV0OVgCxD/view)
 
 
 
@@ -642,25 +627,27 @@ Anche questo valore non è realistico per la stessa ragione precedente (per l'ac
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Question no. 5.**
+**Question No. 5.**
 
-At this point, to obtain the breaking stress it is sufficient to substitute $r = \sqrt{5/3} r_0$ into the formula for $f$, and then remember that the stress is $F/A = |f| / r_0^2$.
+At this point, to obtain the breaking stress, all you have to do is substitute $r = \sqrt{5/3} r_0$ into the formula for $f$ and then remember that the stress is $F/A = |f| / r_0^2$.
 
-One thus obtains
+Thus, one obtains
 
-$$
-f = \frac{4 U_0}{r_0} \left[ \left( \frac{3}{5} \right)^{5/2} - \left( \frac{3}{5} \right)^{3/2} \right] = -0.7436 \frac{U_0}{r_0}
-$$
+$$ f = \frac{4 U_0}{r_0} \left[ \left( \frac{3}{5} \right)^{5/2} - \left( \frac{3}{5} \right)^{3/2} \right] = -0.7436 \frac{U_0}{r_0} $$
 
-and ultimately
+and in the final analysis
 
-$$
-F/A = 0.7436 \left( U_0 / r_0^3 \right) = 2.2 \times 10^{10} \text{ N/m}^2.
-$$
+$$ F/A = 0.7436 \left( U_0 / r_0^3 \right) = 2.2 \times 10^{10} \text{ N/m}^2. $$
 
-This value is also unrealistic for the same reason as before (for steel it is 50 times smaller, but steel is not crystalline).
+This value, too, is not realistic for the same reason as before (for steel, it is 50 times lower, but steel is not crystalline).
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1gFi1EOMfBGnilJvRN9Fpt5gjV0OVgCxD/view)
+**Topic:** [[Elasticity & Materials]]
+**Metodi:** [[Stress-Strain Analysis (metodo)|Stress-Strain Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Atom (object)|Atom]], [[Capacitor (object)|Capacitor]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1gFi1EOMfBGnilJvRN9Fpt5gjV0OVgCxD/view)
+**Answer:** **2.2·10¹⁰ N/m²** \* · *doubtful answer: taken from the solutions PDF, to be confirmed*
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1gFi1EOMfBGnilJvRN9Fpt5gjV0OVgCxD/view)
 
 
 
@@ -710,37 +697,34 @@ che coincide appunto con l'espressione della capacità di un condensatore piano 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PROBLEM no. 4 – Smaller and smaller capacitors** (65 Points)
+**PROBLEM No. 4 – Ever Smaller Capacitors** (65 Points)
 
-**Question no. 1.**
+**Question No. 1.**
 
-In a spherical capacitor, denoting by $Q$ the charge uniformly distributed on the inner conductor of radius $R_1$, the electric field between the plates is determined by applying Gauss's theorem(*)
+In a spherical capacitor, let $Q$ be the charge distributed uniformly on the inner conductor of radius $R_1$; the field between the plates is determined by applying Gauss's theorem(*).
 
-$$
-\oint_{S(r)} \vec{E} \cdot \hat{n} \, ds = \int_{S(r)} E(r) \, ds = 4\pi r^2 E(r) = \frac{Q}{\varepsilon_0} \quad \Rightarrow \quad E(r) = \frac{Q}{4\pi \varepsilon_0 r^2}
-$$
+$$ \oint_{S(r)} \vec{E} \cdot \hat{n} \, ds = \int_{S(r)} E(r) \, ds = 4\pi r^2 E(r) = \frac{Q}{\varepsilon_0} \quad \Rightarrow \quad E(r) = \frac{Q}{4\pi \varepsilon_0 r^2} $$
 
-and the potential difference between the plates, directly from the definition, being $R_2$ the radius of the outer spherical conductor.
+And the d.d.p. between the armatures, directly from the definition, with $R_2$ being the radius of the outer spherical conductor.
 
-$$
-V = V(R_1) - V(R_2) = \int_{R_1}^{R_2} E(r) \, dr = \frac{Q}{4\pi \varepsilon_0} \left( \frac{1}{R_1} - \frac{1}{R_2} \right)
-$$
+$$ V = V(R_1) - V(R_2) = \int_{R_1}^{R_2} E(r) \, dr = \frac{Q}{4\pi \varepsilon_0} \left( \frac{1}{R_1} - \frac{1}{R_2} \right) $$
 
-The capacitance is therefore obtained as
+Thus, the capacity is obtained.
 
-$$
-C = \frac{Q}{V} = \frac{4\pi \varepsilon_0}{1/R_1 - 1/R_2} = 4\pi \varepsilon_0 \frac{R_1 R_2}{R_2 - R_1}.
-$$
+$$ C = \frac{Q}{V} = \frac{4\pi \varepsilon_0}{1/R_1 - 1/R_2} = 4\pi \varepsilon_0 \frac{R_1 R_2}{R_2 - R_1}. $$
 
-Now setting $R_1 = R$ and $R_2 = R + \delta R$ with $\delta R \ll R$, one obtains
+Setting $R_1 = R$ and $R_2 = R + \delta R$ with $\delta R \ll R$ now yields
 
-$$
-C = 4\pi \varepsilon_0 \frac{R (R + \delta R)}{R + \delta R - R} \approx \varepsilon_0 \frac{4\pi R^2}{\delta R} = \varepsilon_0 \frac{S}{d}
-$$
+$$ C = 4\pi \varepsilon_0 \frac{R (R + \delta R)}{R + \delta R - R} \approx \varepsilon_0 \frac{4\pi R^2}{\delta R} = \varepsilon_0 \frac{S}{d} $$
 
-which precisely coincides with the expression for the capacitance of a parallel-plate capacitor in vacuum.
+Which precisely coincides with the expression for the capacitance of a parallel-plate capacitor in a vacuum.
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1gFi1EOMfBGnilJvRN9Fpt5gjV0OVgCxD/view)
+**Topic:** [[Electrostatics]]
+**Metodi:** [[Gauss's Law (metodo)|Gauss's Law]], [[Electric Potential Method (metodo)|Electric Potential Method]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Capacitor (object)|Capacitor]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1gFi1EOMfBGnilJvRN9Fpt5gjV0OVgCxD/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1gFi1EOMfBGnilJvRN9Fpt5gjV0OVgCxD/view)
 
 
 
@@ -783,29 +767,29 @@ $$
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Question no. 2.**
+**Question No. 2.**
 
 The capacitance of the capacitor and the operating voltage are given by
 
-$$
-C = \varepsilon_0 \varepsilon_r \frac{S}{d} \quad V \le V_{\text{max}} = E_{\text{m}} d
-$$
+$$ C = \varepsilon_0 \varepsilon_r \frac{S}{d} \quad V \le V_{\text{max}} = E_{\text{m}} d $$
 
-Given $\Delta = 2 S d$, from which $S = \Delta / (2 d)$
+Position $\Delta = 2 S d$ from which $S = \Delta / (2 d)$
 
-$$
-C = \varepsilon_0 \varepsilon_r \frac{\Delta}{2 d^2} \quad \text{with} \quad d^2 \ge \frac{V_{\text{max}}^2}{E_{\text{m}}^2}
-$$
+$$ C = \varepsilon_0 \varepsilon_r \frac{\Delta}{2 d^2} \quad \text{con} \quad d^2 \ge \frac{V_{\text{max}}^2}{E_{\text{m}}^2} $$
 
-therefore, eliminating $d$, one obtains
+Therefore, by eliminating $d$, one obtains
 
-$$
-C \le \varepsilon_0 \varepsilon_r \frac{E_{\text{m}}^2 \Delta}{2 V_{\text{max}}^2} \quad \Rightarrow \quad \Delta \ge \Delta_{\text{min}} = \frac{2 C V_{\text{max}}^2}{\varepsilon_0 \varepsilon_r E_{\text{m}}^2}
-$$
+$$ C \le \varepsilon_0 \varepsilon_r \frac{E_{\text{m}}^2 \Delta}{2 V_{\text{max}}^2} \quad \Rightarrow \quad \Delta \ge \Delta_{\text{min}} = \frac{2 C V_{\text{max}}^2}{\varepsilon_0 \varepsilon_r E_{\text{m}}^2} $$
 
-(*) The symbol $\oint$ indicates that the surface integral is computed over a closed surface, in this case a sphere of radius $r$.
+(*) The symbol $\oint$ indicates that the surface integral is computed over a closed surface—in this case, a sphere of radius $r$.
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1gFi1EOMfBGnilJvRN9Fpt5gjV0OVgCxD/view)
+**Topic:** [[Electrostatics]]
+**Metodi:** [[Electric Potential Method (metodo)|Electric Potential Method]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Capacitor (object)|Capacitor]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1gFi1EOMfBGnilJvRN9Fpt5gjV0OVgCxD/view)
+**Answer:** **Δ_min = 2CV_max²/(ε₀ε_r E_m²)** \* · *doubtful answer: deduced and checked against the official solution*
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1gFi1EOMfBGnilJvRN9Fpt5gjV0OVgCxD/view)
 
 
 
@@ -839,13 +823,13 @@ Dall'espressione precedente si deduce che per ottenere il volume minimo, a parit
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Question no. 3.**
+**Question No. 3.**
 
-From the previous expression it follows that, for a given capacity and maximum operating voltage, to achieve the minimum volume one must maximize the product $\varepsilon_{\mathrm{r}} E_{\mathrm{m}}^{2}$. From the analysis of the following table it is found that, among the materials mentioned, mica allows for the realization of smaller capacitors.
+From the preceding expression, it follows that, to obtain the minimum volume while keeping capacity and maximum operating voltage constant, one must maximize the product $\varepsilon_{\mathrm{r}} E_{\mathrm{m}}^{2}$. From the analysis of the following table, it is found that, among the materials mentioned, mica is the one that makes it possible to produce smaller capacitors.
 
 | Material | $\varepsilon_{\mathrm{r}}$ | $E_{\mathrm{m}}$ [kV/mm] | $\varepsilon_{\mathrm{r}} E_{\mathrm{m}}^{2}$ [10$^{15}$ V$^{2}$/m$^{2}$] |
 | :--- | :--- | :--- | :--- |
-| 1. Paraffined paper | 2.5 | 50 | 6.25 |
+| 1. Paraffinated paper | 2.5 | 50 | 6.25 |
 | 2. Ceramic | 60 | 15 | 13.5 |
 | 3. Mica | 8 | 90 | 64.8 |
 | 4. Polystyrene | 2.6 | 50 | 6.50 |
@@ -853,6 +837,11 @@ From the previous expression it follows that, for a given capacity and maximum o
 | 6. Epoxy resin | 4 | 35 | 4.90 |
 | 7. Teflon | 2.2 | 20 | 0.88 |
 
+**Topic:** [[Electrostatics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Capacitor (object)|Capacitor]]
+**Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1gFi1EOMfBGnilJvRN9Fpt5gjV0OVgCxD/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1gFi1EOMfBGnilJvRN9Fpt5gjV0OVgCxD/view)
 
 
@@ -891,22 +880,21 @@ e-mail: olifis@libero.it
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Question no. 4.**
+**Question No. 4.**
 
-Inverting the previous relation, one finds
+By inverting the previous relationship, one finds
 
-$$
-\varepsilon_{\mathrm{r}} E_{\mathrm{m}}^{2} = \frac{2 C V_{\mathrm{max}}^{2}}{\varepsilon_{0} \Delta} = 13.3 \times 10^{15} \, \mathrm{V}^{2} / \mathrm{m}^{2}
-$$
+$$ \varepsilon_{\mathrm{r}} E_{\mathrm{m}}^{2} = \frac{2 C V_{\mathrm{max}}^{2}}{\varepsilon_{0} \Delta} = 13.3 \times 10^{15} \, \mathrm{V}^{2} / \mathrm{m}^{2} $$
 
-It seems reasonable that the capacitor is ceramic, since using mica it could have been even smaller.
+It seems reasonable for the capacitor to be ceramic, since, had mica been used, it could have been even smaller.
 
 Material produced by the group
 
-Secretariat of the Italian Physics Olympiad  
-at Liceo Scientifico “U. Morin”  
-VENEZIA MESTRE  
-fax: 041.584.1272  
-e-mail: olifis@libero.it
+Secretariat of the Italian Physics Olympiads at the "U. Morin" Scientific Lyceum, VENEZIA MESTRE, fax: 041.584.1272, e-mail: olifis@libero.it
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1gFi1EOMfBGnilJvRN9Fpt5gjV0OVgCxD/view)
+**Topic:** [[Electrostatics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Capacitor (object)|Capacitor]]
+**Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1gFi1EOMfBGnilJvRN9Fpt5gjV0OVgCxD/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1gFi1EOMfBGnilJvRN9Fpt5gjV0OVgCxD/view)

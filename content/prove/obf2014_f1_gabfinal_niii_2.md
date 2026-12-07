@@ -12,6 +12,20 @@ pdf: >-
 cluster: ''
 n_problemi: '20'
 tags:
+  - topic/fluid-mechanics
+  - topic/conservation-of-energy
+  - topic/astrophysics
+  - topic/order-of-magnitude-estimation
+  - topic/thermodynamics
+  - topic/geometric-optics
+  - topic/rotational-dynamics
+  - topic/newtonian-mechanics
+  - topic/oscillations-e-waves
+  - topic/nuclear-e-particle-physics
+  - topic/modern-quantum-physics
+  - topic/circuits
+  - topic/electromagnetic-induction
+  - topic/kinetic-theory
   - kg/prova
   - anno/2014
   - paese/Brasile

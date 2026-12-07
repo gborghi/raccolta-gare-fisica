@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Brasile 2006 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/disk,object/rod"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Brasile 2006 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/disk,object/rod,topic/rotational-dynamics,topic/conservation-of-momentum,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -40,15 +40,10 @@ inicial. (10)
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 1 (25 punti).
-Quattro dischi di massa uguale m occupano le cime di un quadrato formato da
-quattro rigide barre di lunghezza l e massa scarsa. Il gruppo è su un tavolo di
-aria orizzontale, che può spostarsi sopra con scarsa attrito. Si trasmette un impulso
-istantaneo P a una delle masse, in direzione perpendicolare a una delle diagonali del quadrato (vedi
-(Figura 1).
+Domanda 1 (25 punti). Quattro dischi identici di massa m occupano i vertici di una struttura quadrata formata da quattro aste rigide di lunghezza l e massa trascurabile. L'insieme si trova su un tavolo ad aria orizzontale e può spostarsi su di esso con attrito trascurabile. A una delle masse viene trasmesso un impulso istantaneo P, nella direzione perpendicolare a una delle diagonali del quadrato (vedi figura).
 
-- **A.** Determina il momento di inerzia del sistema. (05)
-- **B.** Determina il vettore di posizione del centro di massa, supponendo che esso sia all'origine all'istante
+- **A.** Determina il momento d'inerzia del sistema. (05)
+- **B.** Determina il vettore posizione del centro di massa, assumendo che esso si trovi nell'origine nell'istante
 iniziale. (10)
 (c) Determina la velocità di rotazione del sistema. (10)
 
@@ -60,16 +55,11 @@ iniziale. (10)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 1 (25 points).
-Four discs of equal mass m occupy the vertices of a square frame formed by
-four hard bars of one length and a scanty mass. The whole thing is on a table of
-horizontal air, and can move over it with slight friction. A pulse is transmitted
-Instantaneous P to one of the masses, perpendicular to one of the square diagonals (see
-(Figure 1).
+Question 1 (25 points). Four identical disks of mass m occupy the vertices of a square frame made up of four rigid bars of length l and negligible mass. The assembly rests on a horizontal air table and can move across it with negligible friction. An instantaneous impulse P is imparted to one of the masses in a direction perpendicular to one of the diagonals of the square (see figure).
 
 - **A.** Determine the moment of inertia of the system. (05)
-- **B.** Determine the mass center position vector assuming that it is at the origin at the moment
-The first. (10)
+- **B.** Determine the position vector of the center of mass, assuming that it is at the origin at the instant
+initial. (10)
 (c) Determine the rotational speed of the system. (10)
 
 **Topic:** [[Rotational Dynamics]], [[Conservation of Momentum]], [[Newtonian Mechanics]]
@@ -80,7 +70,7 @@ The first. (10)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Brasile 2006 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/resistor,object/battery"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Brasile 2006 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/resistor,object/battery,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -106,16 +96,12 @@ Olimpíadas Internacionais de Física
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 2 (25 punti).
-Le estremità di un cubo sono costituite da resistori resistenti R. - Si mette una batteria
-con voltazione costante V0 tra i punti A e B della diagonale di una delle facce. Chiedi se:
+Domanda 2 (25 punti). Gli spigoli di un cubo sono costituiti da resistori di resistenza R. Si collega una batteria con tensione costante V0 tra i punti A e B sulla diagonale di una delle facce. Si chiede se:
 - **A.** Qual è la resistenza equivalente del circuito? (15)
-- **B.** Valore dei correnti nei resistori che partono dal punto A. (10)
+- **B.** Valore delle correnti nei resistori che partono dal punto A. (10)
 3
 
-Valutamento teorico II Selezione finale 2015
-Olimpiadi Internazionali di Fisica
-16 aprile 2015
+Valutazione Teorica II Selezione Finale 2015 Olimpiadi Internazionali di Fisica 16 aprile 2015
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Symmetry Argument (metodo)|Symmetry Argument]]
@@ -125,18 +111,22 @@ Olimpiadi Internazionali di Fisica
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 2 (25 points).
-The edges of a cube are made of resistors with resistance R. A battery with constant voltage V₀ is connected between points A and B, which are located at the ends of a diagonal on one face. It is asked:
+Question 2 (25 points). The edges of a cube are made up of resistors with resistance R. A battery with constant voltage V0 is connected between points A and B on the diagonal of one of the faces. The question is whether:
 - **A.** What is the equivalent resistance of the circuit? (15)
-- **B.** What are the currents through the resistors that originate from point A? (10)
+- **B.** Values of the currents in the resistors that start from point A. (10)
+3
 
-Theoretical Examination II Final Selection 2015
-International Physics Olympiad
-April 16, 2015
+Theoretical Assessment II, Final Selection 2015, International Physics Olympiad, 16 April 2015
+
+**Topic:** [[Circuits]]
+**Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Symmetry Argument (metodo)|Symmetry Argument]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Resistor (object)|Resistor]], [[Battery (object)|Battery]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1CTww2kL4Vn9SjD7nd7bqg-jpoiOe8WGA/view)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Brasile 2006 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/coil,object/magnet"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Brasile 2006 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/coil,object/magnet,topic/electromagnetic-induction,topic/oscillations-e-waves,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -178,32 +168,19 @@ Olimpíadas Internacionais de Física
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 3 (25 punti).
-Un anello superconduttore e sottile (zero resistenza) è posizionato sopra una barra cilindrica
-magnetizzato come si vede nella figura seguente. L'asse di simmetria dell'anello è lo stesso della barra
-cilindrica. Il campo magnetico nella regione dell'anello può essere descritto in termini
-di un campo magnetico verticale BZ = B0 (1- $\alpha$ z), e radiale Br = $B0\cdot\beta\cdot r$, dove B0, $\alpha$, e $\beta$, sono
-le variazioni di valore di 0,01 T, 2 m-1 e 32 m-1, rispettivamente. Inizialmente non c'è nessuna
-corrente che scorre nell'anello, e quando lo stesso è rilasciato inizia un movimento di caduta a causa di
-gravità, senza perdere l'asse di simmetria. Considerando che l'anello ha una massa di 50 mg,
-0,5 cm, e induttanza di 1,3 x 10-8 H, e che il centro del anello è il centro delle coordinate, z = 0 e
-r = 0, e la condizione iniziale è che I = 0 per z = 0. Si chiede:
+Domanda 3 (25 punti). Un anello sottile e superconduttore (resistenza nulla) è posizionato sopra una barra cilindrica magnetizzata, come mostrato nella figura sottostante. L'asse di simmetria dell'anello è lo stesso della barra cilindrica. Il campo magnetico nella regione dell'anello può essere descritto approssimativamente in termini di un campo magnetico verticale BZ = B0 (1- $\alpha$ z) e radiale Br = $B0\cdot\beta\cdot r$, dove B0, $\alpha$ e $\beta$ sono costanti e valgono rispettivamente 0,01 T, 2 m-1 e 32 m-1. Inizialmente non circola alcuna corrente nell'anello e, quando quest'ultimo viene lasciato andare, inizia un moto di caduta dovuto alla gravità, senza che l'asse di simmetria venga perduto. Si consideri che l'anello ha una massa di 50 mg, un raggio di 0,5 cm e un'induttanza di 1,3 x 10-8 H, che il centro dell'anello è l'origine delle coordinate, z = 0 e r = 0, e che la condizione iniziale è I = 0 per z = 0. Si chiede:
  a)
-Flusso magnetico totale nell'anello verso una posizione z a causa del campo magnetico della barra e
-auto-induzione dell'anello. (05)
+Flusso magnetico totale nell'anello per una posizione z dovuto al campo magnetico della barra e all'autoinduzione dell'anello. (05)
 b)
-Corrente elettrica I a qualsiasi posizione di z. (05)
+Corrente elettrica I per una posizione qualsiasi di z. (05)
 c)
-La forza che agisce nell'anello dopo la liberazione. (05)
+La forza che agisce sull'anello dopo il rilascio. (05)
 d)
-L'equatoria di movimento dell'anello.
+L'equazione del moto dell'anello.(05)
 e)
-Frequenza di oscillazione e ampiezza del movimento. (05)
-4
+La frequenza dell'oscillazione e l'ampiezza del movimento. (05) 4
 
-Valutamento teorico II Selezione finale 2015
-Olimpiadi Internazionali di Fisica
-16 aprile 2015
+Valutazione Teorica II Selezione Finale 2015 Olimpiadi Internazionali di Fisica 16 aprile 2015
 
 **Topic:** [[Electromagnetic Induction]], [[Oscillations & Waves]], [[Magnetism]]
 **Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
@@ -213,32 +190,19 @@ Olimpiadi Internazionali di Fisica
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 3 (25 points).
-A thin, superconducting ring (zero resistance) is positioned above a cylindrical bar
-magnetized as shown in Figure 1. The symmetry axis of the ring is the same as the bar
-The cylinder. The magnetic field in the ring region can be described approximately in terms of
-of a vertical magnetic field BZ = B0 (1- $\alpha$ z), and radial Br = $B0\cdot\beta\cdot r$, where B0, $\alpha$, and $\beta$ are
-constants and are worth 0.01 T, 2 m-1 , and 32 m-1 , respectively. Initially there is no
-current flowing in the ring, and when the same is released it starts if a falling motion due to
-gravity, without losing the symmetry axis. Considering that the ring has a mass of 50 mg,
-0,5 cm, and inductance of 1,3 x 10-8 H, and that the center of the ring is the center of the coordinates, z = 0 and
-r = 0, and the initial condition is that I = 0 for z = 0. You ask yourself:
+Question 3 (25 points). A thin superconducting ring (zero resistance) is positioned above a magnetized cylindrical bar, as seen in the figure below. The ring's axis of symmetry coincides with that of the cylindrical bar. The magnetic field in the region of the ring can be approximated in terms of a vertical magnetic field BZ = B0 (1- $\alpha$ z) and a radial field Br = $B0\cdot\beta\cdot r$, where B0, $\alpha$, and $\beta$ are constants equal to 0.01 T, 2 m-1, and 32 m-1, respectively. Initially, no current flows in the ring, and when the ring is released, it begins to fall under gravity without losing its axis of symmetry. Assuming that the ring has a mass of 50 mg, a radius of 0.5 cm, and an inductance of 1.3 x 10-8 H, and that the center of the ring is the origin of the coordinate system, with z = 0 and r = 0, and the initial condition is that I = 0 at z = 0. The question is:
  a)
-Total magnetic flux in the ring to a position z due to the magnetic field of the bar and
-self-induction of the ring. (05)
+Total magnetic flux in the ring at a given z position due to the magnetic field of the bar and the self-induction of the ring. (05)
 b)
-Electric current I to any position of z. (05)
+Electric current I for any position of z. (05)
 c)
 The force acting on the ring after release. (05)
 d)
-The equation of motion of the ring.
+The equation of motion of the ring.(05)
 e)
-The frequency of oscillation and the amplitude of the movement. (05)
-4
+The frequency of oscillation and the amplitude of the motion. (05) 4
 
-Theoretical Assessment II Final Selection 2015
-International Physics Olympiads
-April 16, 2015
+Theoretical Assessment II, Final Selection 2015, International Physics Olympiad, 16 April 2015
 
 **Topic:** [[Electromagnetic Induction]], [[Oscillations & Waves]], [[Magnetism]]
 **Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
@@ -248,7 +212,7 @@ April 16, 2015
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Brasile 2006 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/electron,object/nucleus,object/atom"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Brasile 2006 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/electron,object/nucleus,object/atom,topic/modern-quantum-physics,topic/special-relativity"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -300,42 +264,19 @@ Olimpíadas Internacionais de Física
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 4 (25 punti).
-Considerando il modello dell'atomo di Bohr, abbiamo
+Domanda 4 (25 punti). Considerando il modello dell'atomo di Bohr, abbiamo che
 
-formula di Rydberg, e R = 1,10 x 107 m-1
-1  Determina la lunghezza d'onda massima e minima per serie di Balmer (nf =2) che sono
-nella regione visibile. (05)
-2 - Secondo questo modello, l'elettrone ruota intorno a un nucleo a carica positiva. Qual è la
-velocità dell'elettrone rispetto al centro del giro? E la potenza totale dell'elettrone.
-3  In quale transizione della serie Balmer possiamo ottenere maggiore energia di emissione (intensità)?
-(giustificare la risposta) (05)
-4  L'effetto relativistico deve essere incluso o non è necessario? (spiega) (10)
-5
+formula di Rydberg, e R = 1,10 x 107 m-1 1 – Determina la lunghezza d'onda massima e minima per la serie di Balmer (nf = 2) che si trovano nella regione del visibile. (05) 2 - Secondo questo modello, l'elettrone ruota attorno a un nucleo di carica positiva. Qual è la velocità dell'elettrone rispetto al centro della rotazione? E qual è l'energia totale dell'elettrone? (05) 3 – In quale transizione della serie di Balmer possiamo ottenere la maggiore energia di emissione (intensità)? (giustifica la risposta) (05) 4 – L'effetto relativistico deve essere incluso oppure non c'è bisogno? (spiega). (10) 5
 
-Valutamento teorico II Selezione finale 2015
-Olimpiadi Internazionali di Fisica
-16 aprile 2015
-6
+Valutazione Teorica II Selezione Finale 2015 Olimpiadi Internazionali di Fisica 16 aprile 2015 6
 
-Valutamento teorico II Selezione finale 2015
-Olimpiadi Internazionali di Fisica
-16 aprile 2015
-7
+Valutazione Teorica II Selezione Finale 2015 Olimpiadi Internazionali di Fisica 16 aprile 2015 7
 
-Valutamento teorico II Selezione finale 2015
-Olimpiadi Internazionali di Fisica
-16 aprile 2015
-8
+Valutazione Teorica II Selezione Finale 2015 Olimpiadi Internazionali di Fisica 16 aprile 2015 8
 
-Valutamento teorico II Selezione finale 2015
-Olimpiadi Internazionali di Fisica
-16 aprile 2015
-9
+Valutazione Teorica II Selezione Finale 2015 Olimpiadi Internazionali di Fisica 16 aprile 2015 9
 
-Valutamento teorico II Selezione finale 2015
-Olimpiadi Internazionali di Fisica
-16 aprile 2015
+Valutazione Teorica II Selezione Finale 2015 Olimpiadi Internazionali di Fisica 16 aprile 2015
 
 **Topic:** [[Modern-Quantum Physics]], [[Special Relativity]]
 **Metodi:** [[Bohr Model & Quantization (metodo)|Bohr Model & Quantization]], [[Photon Energy Relation (metodo)|Photon Energy Relation]], [[Coulomb's Law (metodo)|Coulomb's Law]]
@@ -345,40 +286,22 @@ Olimpiadi Internazionali di Fisica
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 4 (25 points).
-Considering the Bohr model of the atom, we have the Rydberg formula, with R = 1.10 × 10⁷ m⁻¹.
+Question 4 (25 points). Considering the Bohr model of the atom, we have that
 
-1 – Determine the maximum and minimum wavelengths for the Balmer series (nf = 2) that lie in the visible region. (05)
+Rydberg formula, e R = 1.10 × 10^7 m^-1 1 – Determine the maximum and minimum wavelengths for the Balmer series (nf = 2) that lie in the visible region. (05) 2 - According to this model, the electron orbits a positively charged nucleus. What is the electron's speed relative to the center of the orbit? And what is the electron's total energy? (05) 3 – In which transition of the Balmer series can we obtain the greatest emission energy (intensity)? (Justify the answer.) (05) 4 – Should the relativistic effect be included, or is there no need? (Explain.) (10) 5
 
-2 – According to this model, the electron orbits a positively charged nucleus. What is the electron's speed relative to the center of rotation? And what is the total energy of the electron? (05)
+Theoretical Assessment II Final Selection 2015 International Physics Olympiad April 16, 2015 6
 
-3 – In which transition of the Balmer series can we obtain the highest emission energy (intensity)?
-(Justify your answer.) (05)
+Theoretical Assessment II Final Selection 2015 International Physics Olympiad April 16, 2015 7
 
-4 – Should relativistic effects be included, or is there no need? (Explain.) (10)
+Theoretical Assessment II Final Selection 2015 International Physics Olympiad April 16, 2015 8
 
-5
+Theoretical Assessment II Final Selection 2015 International Physics Olympiad April 16, 2015 9
 
-Theoretical Examination II Final Selection 2015
-International Physics Olympiad
-April 16, 2015
-6
+Theoretical Assessment II, Final Selection 2015, International Physics Olympiad, 16 April 2015
 
-Theoretical Examination II Final Selection 2015
-International Physics Olympiad
-April 16, 2015
-7
-
-Theoretical Examination II Final Selection 2015
-International Physics Olympiad
-April 16, 2015
-8
-
-Theoretical Examination II Final Selection 2015
-International Physics Olympiad
-April 16, 2015
-9
-
-Theoretical Examination II Final Selection 2015
-International Physics Olympiad
-April 16, 2015
+**Topic:** [[Modern-Quantum Physics]], [[Special Relativity]]
+**Metodi:** [[Bohr Model & Quantization (metodo)|Bohr Model & Quantization]], [[Photon Energy Relation (metodo)|Photon Energy Relation]], [[Coulomb's Law (metodo)|Coulomb's Law]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Electron (object)|Electron]], [[Nucleus (object)|Nucleus]], [[Atom (object)|Atom]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1CTww2kL4Vn9SjD7nd7bqg-jpoiOe8WGA/view)

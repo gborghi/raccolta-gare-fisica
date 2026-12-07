@@ -48,27 +48,25 @@ Un anello circolare chiuso di raggio $r$ è formato da una batteria ideale di fo
 
 <div class="qlang-split" data-lang="en"></div>
 
-**T1: Solenoid and loop**
+**T1: Solenoid and Ring**
 
-A closed circular loop of radius $r$ consists of an ideal battery of electromotive force $\mathcal{E}$ and a wire of resistance $R$. A long thin air-core solenoid is aligned with the axis of the loop ($z$-axis). Its length is $\ell \gg r$, cross-sectional area is $A$ ($\sqrt{A} \ll r$), and the number of turns is $N$. The solenoid is powered by a constant current $I$ provided by an ideal current source. The directions of the currents in the solenoid and in the loop are the same (clockwise in the figure).
+A closed circular loop with radius $r$ consists of an ideal battery with electromotive force $\mathcal{E}$ and a wire of resistance $R$. A long, thin air-core solenoid is aligned with the axis of the loop (axis $z$). Its length is $l \gg r$, its cross-sectional area is $A$ ($\sqrt{A} \ll r$), and the number of turns is $N$. A constant current $I$, supplied by an ideal current generator, flows through the solenoid. The currents in the solenoid and the loop flow in the same direction (clockwise in the figure).
 
-**a.** Find the force $F_1$ acting on the solenoid when its head $O_1$ is positioned in the loop centre $O$. What is the force $F_2$ acting on the solenoid when its tail $O_2$ is located in the centre of the loop?
+**a.** Find the force $F_1$ acting on the solenoid when its head $O_1$ is positioned at the center $O$ of the ring. What is the force $F_2$ acting on the solenoid when its lower end $O_2$ is at the center of the ring?
 
-**b.** Suppose now, that the solenoid is moving slowly with a constant velocity $v$ along $z$-axis starting far away from the loop, going past its centre, and proceeding further to the right in positive $z$-direction. Plot the current $J$ flowing in the loop as a function of time. Highlight important features and values on the graph. The velocity $v$ is so small that self inductance of the loop can be neglected.
+**b.** Suppose now that the solenoid moves slowly at a constant speed $v$ along the $z$ axis, starting from a position very far from the loop, passing through its center, and continuing further to the right in the positive $z$ direction. Plot a graph of the current $J$ flowing in the loop as a function of time. Highlight important features and values on the graph. The speed $v$ is so small that the self-induction of the loop can be neglected.
 
 <!--fig:start-->
 ![[_attachments/EuPhO_2020_Theory_ITA/EuPhO_2020_Theory_ITA_p1_f1.png]]
-*Solenoid aligned with the axis of the loop*
+*Solenoid aligned with ring axis*
 <!--fig:end-->
-
 <!--fig:start-->
 ![[_attachments/EuPhO_2020_Theory_ITA/EuPhO_2020_Theory_ITA_p1_f3.png]]
-*Cat eyes model: lamp, lens, sheet of paper and camera*
+*Optical diagram: lamp, lens, camera, sheet*
 <!--fig:end-->
-
 <!--fig:start-->
 ![[_attachments/EuPhO_2020_Theory_ITA/EuPhO_2020_Theory_ITA_p1_f4.png]]
-*log10 of the light intensity versus pixel coordinate x*
+*Log10 intensity vs. pixel coordinate graph*
 <!--fig:end-->
 
 **Topic:** [[Electromagnetic Induction]], [[Electromagnetism]]
@@ -100,7 +98,7 @@ Il filo è inestensibile e flessibile. Si supponga che le spire dell'avvolgiment
 **Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Cylinder (object)|Cylinder]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1W9RrZaqw92z9IneR3BXY4CmcJtJsYfmF/view)
 **Risposta:** **u(2πN + 1)** · [Soluzioni (PDF)](https://drive.google.com/file/d/1LUfIZMn0kIxO1uqU1DkRdsp4uzhLO0kn/view)
 
@@ -121,7 +119,7 @@ The thread is inextendable and flexible. Suppose that the turns of the thread ar
 **Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Cylinder (object)|Cylinder]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1W9RrZaqw92z9IneR3BXY4CmcJtJsYfmF/view)
 **Answer:** **u(2πN + 1)** · [Soluzioni (PDF)](https://drive.google.com/file/d/1LUfIZMn0kIxO1uqU1DkRdsp4uzhLO0kn/view)
 

@@ -5,12 +5,10 @@ concept_id: skill_significant_figures
 tags:
   - graph/skill
 ---
-<img class="concept-icon" src="../static/concept-icons/significant-figures-competenza.svg" alt="" loading="lazy">
-
 
 
 *Skill* — **157** problemi/quesiti.
 
 ## Problemi e quesiti
 
-<div class="paged-list" data-src="cl/138.json" data-count="157"></div>
+<div class="paged-list" data-src="cl/140.json" data-count="157"></div>

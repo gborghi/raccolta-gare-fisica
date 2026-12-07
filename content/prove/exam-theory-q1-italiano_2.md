@@ -265,4 +265,8 @@ At what distance xmax along the surface from the source is located the farthest 
 ![[_attachments/exam-theory-Q1-italiano_2/exam-theory-Q1-italiano_2_p3_f3.png]]
 <!--fig:end-->
 
+**Topic:** [[Fluid Mechanics]], [[Oscillations & Waves]], [[Thermodynamics]]
+**Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Ray Tracing (metodo)|Ray Tracing]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Planet (object)|Planet]]
 **Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1PII6hp4bBFS5nRvGjtNRQRL6KbdZJGBY/view)

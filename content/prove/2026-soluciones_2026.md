@@ -10,6 +10,9 @@ pdf: gare di altri paesi/Spagna/Samanca-locali/2026 Soluciones_2026.pdf
 cluster: Termodinamica
 n_problemi: '14'
 tags:
+  - topic/fluid-mechanics
+  - topic/newtonian-mechanics
+  - topic/circuits
   - kg/prova
   - anno/2026
   - paese/Spagna

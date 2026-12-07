@@ -93,40 +93,40 @@ tags:
 
 <div class="qlang-split" data-lang="en"></div>
 
-> ️ The available PDF is the *answers sheet* (answer sheet) of the Experimental Problem AE2 of IPhO 2017 (Italian version). It shows the structure of the questions and the tables/boxes to be completed, but not the full introductory text with the experimental setup and reference figures. Complete development requires the original sheet of text (not present in this archive).
+> ⚠️ The available PDF is the *answer sheet* for Experimental Problem AE2 of the IPhO 2017 (Italian version). It shows the structure of the questions and the tables/boxes to be filled in, but does not include the full introductory text with the experimental setup and reference figures. A complete solution requires the original text sheet (which is not present in this archive).
 
-**Title:** *A magnetic trap made with parallel lines of magnetic dipole to be used to construct seismic and volcanic activity sensors* (10 points).
+**Title:** *A magnetic trap made from parallel magnetic dipole lines, to be used for constructing sensors of seismic and volcanic activity* (10 points).
 
-### A. Basic characteristics of the PDL trap
-**1. Determination of magnetization of the magnet ($M$) (2.5 pt)**
-- **A.1** (0.1 pt): return the magnetic field meter reading of $B_0$ to zero (to be subtracted from subsequent measurements).
-- **A.2** (1.15 pt): measure the field $B$ as a function of $x$ in the near field region ($7 \le x \le 16\,\mathrm{mm}$, with $x$ position from the centre of the magnet) and plot it.
-- **A.3** (0.75 pt): use the data to determine the value of the $p$ exponent.
-- **A.4** (0.5 pct): determine the magnetization of the magnet $M$.
+### A. Basic Characteristics of the PDL Trap
+**1. Determination of the Magnetization of the Magnet ($M$) (2.5 pts)**
+- **A.1** (0.1 pt): record the zero reading $B_0$ of the magnetic field meter (to be subtracted from subsequent measurements).
+- **A.2** (1.15 pt): measure the $B$ field as a function of $x$ in the near-field region ($7 \le x \le 16\,\mathrm{mm}$, with $x$ position from the center of the magnet) and plot it.
+- **A.3** (0.75 pt): use the data to determine the value of the exponent $p$.
+- **A.4** (0.5 pt): determine the magnetization of the magnet $M$.
 
-**2. Magnetic levitation effect and magnetic susceptibility ($\chi$) (1.0 pt)**
-- **A.5** (0.1 pt): place the graphite bar (HB/0.5, length $8\,\mathrm{mm}$) in the trap and measure the levity height $y_0$.
+**2. The Magnetic Levitation Effect and Magnetic Susceptibility ($\chi$) (1.0 pt)**
+- **A.5** (0.1 pt): place the graphite bar (HB/0.5, length $8\,\mathrm{mm}$) in the trap and measure the levitation height $y_0$.
 - **A.6** (0.8 pt): determine the magnetic susceptibility $\chi$ of graphite.
-- **A.7** (0.1 pt): to determine whether graphite is (i) ferromagnetic, (ii) paramagnetic or (iii) diamagnetic.
+- **A.7** (0.1 pt): determine whether graphite is (i) ferromagnetic, (ii) paramagnetic, or (iii) diamagnetic.
 
-**3. The potential for camel shell oscillation and magnetic susceptibility ($\chi$)**
-- **A.8** (0.2 pt): make small oscillations (amplitude $A < 4\,\mathrm{mm}$) and determine the period (neglecting the attenuation).
-- **A.9** (0.8 pt): calculate the graphite $\chi$ from this oscillation.
+**3. Oscillation in the "camel-hump" potential and magnetic susceptibility ($\chi$)**
+- **A.8** (0.2 pt): produce small oscillations (amplitude $A < 4\,\mathrm{mm}$) and determine the period (ignoring damping).
+- **A.9** (0.8 pt): calculate $\chi$ for graphite from this oscillation.
 
-**4. Quality factor ($Q$) and estimate of air viscosity $\mu_A$ (4.0 points)**
-- **A.10** (0.5 pt): illustrate with a diagram how to measure the dampening time constant $\tau$ in a simple way.
-- **A.11** (1.5 pt): determine $\tau$ for bars of different diameters (length $8\,\mathrm{mm}$).
-- **A.12** (1.0 pt): determine the viscosity of the air $\mu_A$.
+**4. Quality Factor ($Q$) and Estimation of Air Viscosity $\mu_A$ (4.0 points)**
+- **A.10** (0.5 pt): illustrate by means of a diagram how to measure the damping time constant $\tau$ in a simple way.
+- **A.11** (1.5 pts): determine $\tau$ for bars of different diameters (length $8\,\mathrm{mm}$).
+- **A.12** (1.0 pt): determine the viscosity of air $\mu_A$.
 
-### B. Applications of the PDL trap as a sensor
-**5. The following information shall be provided:**
-- **B.1** (0.2 pt): which bar diameter was chosen?
-- **B.2** (0.3 pt): calculate the background noise of the seismograph $a_n$ for the chosen bar.
+### B. Applications of PDL trap as a sensor
+**5. PDL as a seismograph (0.5 pt)**
+- **B.1** (0.2 pt): Which bar diameter was chosen?
+- **B.2** (0.3 pt): calculate the background noise of the seismograph $a_n$ acceleration for the selected bar.
 
-**6. PDL as tiltmeter (2 pt)**
-- **B.3** (0.5 pt): theoretically obtain the relation between the $\Delta z$ shift, the $S$ speed of the screw and the number of turns $N$.
-- **B.4** (1.25 pt): by rotating the screw, determine $\Delta z$ as a function of $N$ and determine the step $S$.
-- **B.5** (0.25 pt): what is the ideal $Q$ factor for a tiltmeter (so that the bar reaches equilibrium as quickly as possible without oscillating)?
+**6. PDL as a tiltmeter (2 pts)**
+- **B.3** (0.5 pt): theoretically derive the relationship between the displacement $\Delta z$, the screw pitch $S$, and the number of revolutions $N$.
+- **B.4** (1.25 pt): by turning the screw, determine $\Delta z$ as a function of $N$ and determine the pitch $S$.
+- **B.5** (0.25 pt): What is the ideal $Q$ factor for a tiltmeter (so that the bar reaches equilibrium as quickly as possible without oscillating)?
 
 **Topic:** [[Magnetism]], [[Oscillations & Waves]], [[Fluid Mechanics]]
 **Metodi:** [[Graph Linearization (metodo)|Graph Linearization]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]]

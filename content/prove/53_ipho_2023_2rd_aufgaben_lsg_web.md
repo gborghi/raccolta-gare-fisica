@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2023 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2023 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -64,41 +64,7 @@ Stating the correct solution
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 1 Sinking Body (problema MC)
-(cfr.
-(idea: gruppo problematico della PhysicsOlympiad - Stefan Petersen)
-Quando un corpo solido con densità di 1,80 g $\text{cm}^{-3}$ si scende a velocità costante in olio viscoso di densità di 0,90 g $\text{cm}^{-3}$, allora . . .
-A . . . Non c'è peso che agisce sul corpo.
-B . . . la massa del corpo è uguale alla massa del liquido spostato.
-C . . . il peso del corpo è in equilibrio con la forza di attrito.
-D . . . La forza buoyant sul corpo è uguale alla forza di attrito.
-Soluzione
-Calcoli e spiegazioni
-Nel fluido, la forza di peso, la forza buoyant e la forza di attrito agiscono sul corpo. Quando
-Sanguando a velocità costante, queste forze si aggiungono a zero.
-Risposta A è sbagliata, perché una forza di peso agisce anche sul corpo nel fluido.
-Risposta B è sbagliata, dal momento che la forza di peso in discesa e la forza buoyant
-cancellerebbe, in modo che il corpo non affondava a causa della frizione.
-Risposta C è sbagliata, poiché allora la forza di peso verso il basso e la forza di attrito verso l'alto cancelleranno, così che il corpo decelererà a causa della forza buoyant
-e alla fine salire verso l'alto.
-Risposta D è corretta: quando la densità del corpo è doppia della densità del fluido,
-La forza di buoyant corrisponde a metà della forza di peso. Per stabilire l'equilibrio di forza richiesto
-Per una velocità di sinking costante, la forza di attrito deve quindi compensare l'altra.
-metà della forza di peso e essere uguale alla forza di buoyant.
-Risposta corretta: D
-Grading - Sinking Body (problema MC)
-Punti
-1
-Usando le tre forze che agiscono
-1.0
-Recognizing the force equilibrium at constant sinking velocity
-1.0
-Corretamente confrontando le forze nelle opzioni di risposta
-1.0
-Stating the correct solution
-2.0
-5.0
-53° IPhO 2023 - 2° Round Exam - Sample Solution - 07.12.2022
+Problema 1 Corpo che affonda (problema a scelta multipla) (5 pt) (Idea: Gruppo di problemi delle Olimpiadi di Fisica - Stefan Petersen) Quando un corpo solido con densità 1,80 g $\text{cm}^{-3}$ affonda a velocità costante in olio viscoso di densità 0,90 g $\text{cm}^{-3}$, allora . . . A . . . sul corpo non agisce alcuna forza peso. B . . . la massa del corpo è uguale alla massa del fluido spostato. C . . . il peso del corpo è in equilibrio con la forza di attrito. D . . . la spinta di Archimede sul corpo è uguale alla forza di attrito. Soluzione Calcoli e spiegazioni Nel fluido, sul corpo agiscono la forza peso, la spinta di Archimede e la forza di attrito. Quando il corpo affonda a velocità costante, la somma di queste forze è nulla. La risposta A è errata, poiché nel fluido sul corpo agisce anche la forza peso. La risposta B è errata, poiché in tal caso la forza peso diretta verso il basso e la spinta di Archimede si annullerebbero, cosicché il corpo non affonderebbe a causa dell'attrito. La risposta C è errata, poiché in tal caso la forza peso diretta verso il basso e la forza di attrito diretta verso l'alto si annullerebbero, cosicché il corpo decelerarebbe a causa della spinta di Archimede e alla fine salirebbe verso l'alto. La risposta D è corretta: quando la densità del corpo è il doppio della densità del fluido, la spinta di Archimede corrisponde alla metà della forza peso. Per stabilire l'equilibrio delle forze richiesto per una velocità di affondamento costante, la forza di attrito deve allora compensare l'altra metà della forza peso ed essere uguale in modulo alla spinta di Archimede. Risposta corretta: D Valutazione - Corpo che affonda (problema a scelta multipla) Punti 1 Utilizzo delle tre forze agenti 1,0 Riconoscimento dell'equilibrio delle forze a velocità di affondamento costante 1,0 Confronto corretto delle forze nelle opzioni di risposta 1,0 Enunciazione della soluzione corretta 2,0 5,0 53ª IPhO 2023 - Esame del 2° turno - Soluzione campione - 07.12.2022
 
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
@@ -108,7 +74,7 @@ Stating the correct solution
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2023 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/coil"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2023 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/coil,topic/electromagnetic-induction,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -225,10 +191,14 @@ Indicare la soluzione corretta
 ![[_attachments/53_IPhO_2023_2Rd_Aufgaben_Lsg_web/53_IPhO_2023_2Rd_Aufgaben_Lsg_web_p3_f1.png]]
 *Quattro spire conduttrici in campo magnetico*
 <!--fig:end-->
+**Topic:** [[Electromagnetic Induction]], [[Magnetism]]
+**Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Coil (object)|Coil]]
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2023 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/resistor,object/battery"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2023 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/resistor,object/battery,topic/circuits,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -331,92 +301,12 @@ Stating the correct solution
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 3 Risistore di riscaldamento (problema MC)
-(cfr.
-(idea: gruppo problematico della PhysicsOlympiad - Bernd Schade & Stefan Petersen)
-Due resistori della stessa costruzione sono collegati in parallelo a una fonte di tensione con una tensione di 2,6 V. A
-corrente totale di 310 mA. Con una fotocamera infrarossa,
-l'immagine adiacente del circuito è stata presa. Dopo la calibrazione, la macchina fotografica può
-Quindi, determinare le temperature superficiali dei due resistori. Sono $33\ ^\circ\text{C}$ e $67\ ^\circ\text{C}$. Il
-la temperatura ambientale è $21\ ^\circ\text{C}$.
-Quali valori hanno circa i due resistori?
-Fig. 1. Immagine infrarossa del
-- I resistori.
-A 1.7 $\Omega$ e 6.7 $\Omega$
-B 12 $\Omega$ e 30 $\Omega$
-C 10 $\Omega$ e 45 $\Omega$
-D 20 $\Omega$ e 80 $\Omega$
-Soluzione
-Calcoli e spiegazioni
-La potenza elettrica $P_\text{el}$ dissipatato in una resistore con resistenza $R$ segue
-dal voltage $U$ che cade attraverso la resistore e dal corrente $I$ che scorre attraverso la resistore
-as
-$$P_\text{el} = U I = \frac{U^2}{R} .$$
-(3.1)
-For the second transformation, Ohm's law $R = U/I$ was used.
-La potenza elettrica dissipata viene convertita in calore, che il resistore rilascia all'ambiente circostante. Per le temperature non troppo elevate, il rilascio di calore verso l'ambiente circostante è, per un buon
-Approximation, proporzionale alla differenza di temperatura rispetto all'ambiente circostante. Per la potenza termica rilasciata
-$P_\text{th}$ si ritiene pertanto che
-$$P_\text{th} = \kappa (\vartheta - \vartheta_0) =: \kappa \Delta T ,$$
-(3.2)
-dove $\vartheta$ e $\vartheta_0$ denotano la temperatura della resistore e dei suoi dintorni, rispettivamente, e $\kappa$ è una costante di proporzionalità che dipende dalla geometria della resistore e dal suo accoppiamento
-- Al mondo circostante. Dal momento che le resistori investigate hanno la stessa costruzione, può essere
-supposto che la costante di proporzionalità sia identica per entrambi i resistori.
-Per il set (3.1) e (3.2) equal, one obtains
-$$R \Delta T = \frac{U^2}{\kappa} .$$
-(3.3)
-Si indichino con $R_1$ e $R_2$ le resistenze cercate, e con $I_1$ e $I_2$ le correnti.
-Flowing attraverso i resistori. Poiché le resistori sono collegate in parallelo, per la
-totale corrente $I$ in circuito che esso detiene
-$$I = I_1 + I_2 = \frac{U}{R_1} + \frac{U}{R_2} = U \left( \frac{1}{R_1} + \frac{1}{R_2} \right) .$$
-(3.4)
-53° IPhO 2023 - 2° Round Exam - Sample Solution - 07.12.2022
-Da (3.3) si segue che $R_1 \Delta T_1 = R_2 \Delta T_2 = U^2/\kappa$, dove $\Delta T_1$ e $\Delta T_2$ denotano le differenze di temperatura
-dal contesto dei due resistori. Così (3.4) può essere trasformato in
-$$I = U \left( \frac{1}{R_1} + \frac{1}{R_2} \right) = \frac{U}{R_1} \left( 1 + \frac{\Delta T_2}{\Delta T_1} \right)$$
-e da questo
-$$R_1 = \frac{U}{I} \left( 1 + \frac{\Delta T_2}{\Delta T_1} \right) .$$
-(3.5)
-Analogamente, one ottiene un'espressione per $R_2$ intercancelando le due differenze di temperatura.
-Con i valori dati, i valori di resistenza vengono fuori a
-$$R_1 = \frac{U}{I} \left( 1 + \frac{\Delta T_2}{\Delta T_1} \right) \approx 41\ \Omega$$
-e
-$$R_2 = \frac{U}{I} \left( 1 + \frac{\Delta T_1}{\Delta T_2} \right) \approx 11\ \Omega .$$
-(3.6)
-I valori di resistenza corrispondono quindi più strettamente a quelli di risposta C.
-Corretta risposta: C
-Nota: Risposta opzione A risultati da assumere una connessione serie dei due resistori. In questo caso $R_1 = U/I \cdot (1 + \Delta T_1/\Delta T_2)^{-1}$ è analogamente per $R_2$. In risposta all'opzione B,
-Le resistori sono scelte in modo che siano dimensionate in proporzione alla temperatura.
-e la resistenza totale della connessione parallela corrisponde ai valori dati di $U$ e $I$.
-One è anche portato alla stessa risposta opzione se la temperatura ambiente non è
-Le temperature in $^\circ\text{C}$ sono sostituite con (3.6). In risposta all'opzione D, il
-Il lato sinistro di (3.3) è circa uguale per entrambi i resistori, ma la resistenza totale della connessione parallela
-non corrisponde ai valori indicati.
-$^a$In alternativa e senza approssimazione, si può applicare anche la legge di Stefan-Boltzmann, la quale, allora, al posto di (3.2),
-leads to the expression $P_\text{th} = \kappa' (T^4 - T_0^4)$. Invece delle differenze di temperatura, le differenze di temperatura
-di cui sono utilizzate le quatri potenze delle temperature (in Kelvin) sono quindi utilizzate in (3.6), e uno ottiene $R_1 \approx 46\ \Omega$ e $R_2 \approx 10\ \Omega$.
-La risposta rimane così.
-Classificazione - Risistore di riscaldamento (problema MC)
-Punti
-3
-Stating an expression for the electrical power (3.1)
-0.5
-Stating an expression for the thermal power (3.2) (o con Stefan-
-Boltzmann)
-1.0
-Usando le regole per correnti e voltaggi in connessioni parallele (3.4)
-0.5
-Uguagliando le potenze e scrivendo le espressioni per le resistenze (3.6)
-1.0
-Stating the correct solution
-2.0
-5.0
-53° IPhO 2023 - 2° Round Exam - Sample Solution - 07.12.2022
+Problema 3: Riscaldamento di un resistore (problema MC) (5 punti) (Idea: gruppo di problemi delle Olimpiadi di Fisica - Bernd Schade & Stefan Petersen) Due resistori della stessa costruzione sono collegati in parallelo a una sorgente di tensione con tensione di 2,6 V. Circola una corrente totale di 310 mA. Con una telecamera a infrarossi si acquisisce l'immagine adiacente del circuito. Dopo la calibrazione, la telecamera può anche determinare le temperature superficiali dei due resistori. Esse sono $33\ ^\circ\text{C}$ e $67\ ^\circ\text{C}$. La temperatura ambiente è $21\ ^\circ\text{C}$. Quali valori hanno approssimativamente i due resistori? Fig. 1. Immagine a infrarossi dei resistori. A 1,7 $\Omega$ e 6,7 $\Omega$ B 12 $\Omega$ e 30 $\Omega$ C 10 $\Omega$ e 45 $\Omega$ D 20 $\Omega$ e 80 $\Omega$ Soluzione Calcoli e spiegazioni La potenza elettrica $P_\text{el}$ dissipata in un resistore con valore di resistenza $R$ deriva dalla tensione $U$ caduta ai capi del resistore e dalla corrente $I$ che lo attraversa, secondo $$P_\text{el} = U I = \frac{U^2}{R} .$$ (3.1). Per la seconda trasformazione è stata utilizzata la legge di Ohm $R = U/I$. La potenza elettrica dissipata viene convertita in calore, che il resistore cede all'ambiente circostante. Per temperature non troppo elevate, il trasferimento di calore all'ambiente circostante è, con buona approssimazione, proporzionale alla differenza di temperatura rispetto all'ambiente. Per la potenza termica ceduta $P_\text{th}$ vale quindi $$P_\text{th} = \kappa (\vartheta - \vartheta_0) =: \kappa \Delta T ,$$ (3.2), dove $\vartheta$ e $\vartheta_0$ indicano rispettivamente la temperatura del resistore e quella dell'ambiente circostante, e $\kappa$ è una costante di proporzionalità che dipende dalla geometria del resistore e dal suo accoppiamento con l'ambiente circostante. Poiché i resistori esaminati hanno la stessa costruzione, si può supporre che la costante di proporzionalità sia identica per entrambi i resistori. Uguagliando (3.1) e (3.2), si ottiene $$R \Delta T = \frac{U^2}{\kappa} .$$ (3.3). Si indichino con $R_1$ e $R_2$ i resistori cercati e con $I_1$ e $I_2$ le correnti che attraversano i resistori. Poiché i resistori sono collegati in parallelo, per la corrente totale $I$ nel circuito vale $$I = I_1 + I_2 = \frac{U}{R_1} + \frac{U}{R_2} = U \left( \frac{1}{R_1} + \frac{1}{R_2} \right) .$$ (3.4) 53ª IPhO 2023 - 2ª Prova - Soluzione campione - 07.12.2022 Da (3.3) segue che $R_1 \Delta T_1 = R_2 \Delta T_2 = U^2/\kappa$, dove $\Delta T_1$ e $\Delta T_2$ indicano le differenze di temperatura rispetto all'ambiente dei due resistori. Pertanto (3.4) può essere trasformata in $$I = U \left( \frac{1}{R_1} + \frac{1}{R_2} \right) = \frac{U}{R_1} \left( 1 + \frac{\Delta T_2}{\Delta T_1} \right)$$ e da questa $$R_1 = \frac{U}{I} \left( 1 + \frac{\Delta T_2}{\Delta T_1} \right) .$$ (3.5). Analogamente, si ottiene un'espressione per $R_2$ scambiando le due differenze di temperatura. Con i valori dati, i valori di resistenza risultano essere $$R_1 = \frac{U}{I} \left( 1 + \frac{\Delta T_2}{\Delta T_1} \right) \approx 41\ \Omega$$ e $$R_2 = \frac{U}{I} \left( 1 + \frac{\Delta T_1}{\Delta T_2} \right) \approx 11\ \Omega .$$ (3.6). I valori di resistenza corrispondono quindi più strettamente a quelli della risposta C. Risposta corretta: C. Osservazione: l'opzione di risposta A deriva dall'ipotesi di un collegamento in serie dei due resistori. In questo caso vale $R_1 = U/I \cdot (1 + \Delta T_1/\Delta T_2)^{-1}$ e analogamente per $R_2$. Nell'opzione di risposta B, i resistori vengono scelti in modo che siano dimensionati all'incirca in rapporto alle temperature e che la resistenza totale del collegamento in parallelo corrisponda ai valori dati di $U$ e $I$. Si giunge allo stesso'opzione di risposta anche se non si tiene conto della temperatura ambiente e se le temperature in $^\circ\text{C}$ vengono sostituite in (3.6). Nell'opzione di risposta D, il membro di sinistra di (3.3) è all'incirca uguale per entrambi i resistori, ma la resistenza totale del collegamento in parallelo non corrisponde ai valori dati. $^a$ In alternativa e senza approssimazione, si può applicare anche la legge di Stefan-Boltzmann, la quale, al posto di (3.2), porta allora all'espressione $P_\text{th} = \kappa' (T^4 - T_0^4)$. Al posto delle differenze di temperatura, in (3.6) si devono allora utilizzare le differenze delle quarte potenze delle temperature (in kelvin), e si ottengono $R_1 \approx 46\ \Omega$ e $R_2 \approx 10\ \Omega$. La risposta rimane quindi la stessa. Valutazione - Riscaldamento dei resistori (problema a scelta multipla) Punti 3: Enunciazione di un'espressione per la potenza elettrica (3.1) 0,5: Enunciazione di un'espressione per la potenza termica (3.2) (o con Stefan-Boltzmann) 1,0: Utilizzo delle regole per correnti e tensioni nei collegamenti in parallelo (3.4) 0,5: Uguaglianza delle potenze ed enunciazione delle espressioni per i resistori (3.6) 1,0: Enunciazione della soluzione corretta 2,0 5,0 53ª IPhO 2023 - Esame del 2° turno - Soluzione di esempio - 07.12.2022
 
 
 <!--fig:start-->
 ![[_attachments/53_IPhO_2023_2Rd_Aufgaben_Lsg_web/53_IPhO_2023_2Rd_Aufgaben_Lsg_web_p4_f2.png]]
-*Infrarosso di resistori su piastra (Abb. 1)*
+*Infrarosso di resistori su piastra (Fig. 1)*
 <!--fig:end-->
 
 **Topic:** [[Circuits]], [[Thermodynamics]]
@@ -427,7 +317,7 @@ Stating the correct solution
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="IPhO 2023 — Quesito 4" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/spring"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="IPhO 2023 — Quesito 4" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/spring,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -514,71 +404,7 @@ Stating the correct solution
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 4 Pendole doppio spruzzatura (problema MC)
-(cfr.
-(idea: gruppo problematico della fisica olimpica - Thomas Hellerl)
-In entrambi i pendoli a molla mostrati nella figura, un corpo di massa $m$
-Oscilla senza attrito. Le costanti elastiche $D_1$ e $D_2$ delle due molle di Hooke, tuttavia, sono diverse. Pertanto, dopo uno spostamento, i corpi oscillano con frequenze diverse.
-$f_1$ e $f_2$.
-$m$
-$D_1$
-$f_1 = 1,2$ Hz
-$m$
-$D_2$
-$f_2 = 1,6$ Hz
-Qual è la frequenza di oscillazione (natural frequency) del sistema mostrato qui sotto, in cui il sistema oscillazione è
-le sorgenti sono accoppiate?
-$m$
-$D_1$
-$D_2$
-$f = ?$
-A 1.4 Hz
-B 2.0 Hz
-C 2.4 Hz
-D 2.8 Hz
-Soluzione
-Calcoli e spiegazioni
-Le frequenze naturali degli oscillatori superiori sono date da
-$$f_i = \frac{1}{2\pi} \cdot \sqrt{\frac{D_i}{m}} .$$
-(4.1)
-Per le costanti elastiche $D_i$, ne consegue quindi che
-$$D_i = 4 \pi^2 m f_i^2 .$$
-(4.2)
-Le costanti elastiche individuali $D_1$ e $D_2$ del sistema inferiore si sommano per dare la nuova costante elastica $D$, in virtù della seguente considerazione.
-$m$
-$D_1$
-$D_2$
-$x$
-$\vec{F}_1$
-$\vec{F}_2$
-In condizioni di equilibrio, ciascuna molla esercita una trazione con la forza $F_0$. A seguito di uno spostamento di $x$ rispetto alla posizione di equilibrio, la molla di sinistra esercita una forza di intensità $F_1 = F_0 + D_1 x$ e la molla di destra una forza di intensità
-$F_2 = F_0 - D_2 x$ su $m$. Si ottiene, per la forza totale che agisce sulla massa oscillante, $m$.
-$$F(x) = -F_1 + F_2 = -(F_0 + D_1 x) + (F_0 - D_2 x) = -(D_1 + D_2) x$$
-(4.3)
-53° IPhO 2023 - 2° Round Exam - Sample Solution - 07.12.2022
-e quindi per il sistema con entrambe le sorgenti
-$$D = D_1 + D_2$$
-(4.4)
-Il nuovo sistema oscilla quindi alla frequenza
-$$f = \frac{1}{2\pi} \cdot \sqrt{\frac{D}{m}} = \frac{1}{2\pi} \cdot \sqrt{\frac{D_1 + D_2}{m}} = \frac{1}{2\pi} \cdot \sqrt{\frac{4\pi^2 m (f_1^2 + f_2^2)}{m}} = \sqrt{f_1^2 + f_2^2} .$$
-(4.5)
-Con i valori forniti, si ottiene
-$$f = \sqrt{f_1^2 + f_2^2} = \sqrt{1.2^2 + 1.6^2}\ \text{Hz} \approx 2,0\ \text{Hz} .$$
-(4.6)
-Risposta corretta: B
-Classificazione - Pendolo doppio di molla (problema MC)
-Punti
-4
-Enunciare la relazione tra costante elastica, frequenza e massa
-1.0
-Riconoscendo che le costanti di primavera
-1.0
-Determinare un'espressione per la nuova frequenza
-1.0
-Stating the correct solution
-2.0
-5.0
-53° IPhO 2023 - 2° Round Exam - Sample Solution - 07.12.2022
+Problema 4 Pendolo a molle doppio (problema a scelta multipla) (5 punti) (Idea: gruppo di problemi dell'Olimpiade di Fisica - Thomas Hellerl) In entrambi i pendoli a molle mostrati nella figura, un corpo di massa $m$ oscilla senza attrito. Tuttavia, le costanti elastiche $D_1$ e $D_2$ delle due molle di Hooke sono diverse. Pertanto, dopo uno spostamento, i corpi oscillano con frequenze diverse $f_1$ e $f_2$. $m$ $D_1$ $f_1 = 1,2$ Hz $m$ $D_2$ $f_2 = 1,6$ Hz Qual è la frequenza di oscillazione (frequenza naturale) del sistema mostrato di seguito, in cui le molle sono accoppiate? $m$ $D_1$ $D_2$ $f = ?$ A 1,4 Hz B 2,0 Hz C 2,4 Hz D 2,8 Hz Soluzione Calcoli e spiegazioni Le frequenze naturali degli oscillatori superiori sono date da $$f_i = \frac{1}{2\pi} \cdot \sqrt{\frac{D_i}{m}} .$$ (4.1) Per le costanti elastiche $D_i$, ne consegue quindi che $$D_i = 4 \pi^2 m f_i^2 .$$ (4.2) Le singole costanti elastiche $D_1$ e $D_2$ del sistema inferiore si sommano per dare la nuova costante elastica $D$ in base alla seguente considerazione. $m$ $D_1$ $D_2$ $x$ $\vec{F}_1$ $\vec{F}_2$ In condizioni di equilibrio, ciascuna molla esercita una forza di valore $F_0$. Quando il corpo viene spostato di $x$ rispetto alla posizione di equilibrio, la molla di sinistra esercita su $m$ una forza di intensità $F_1 = F_0 + D_1 x$, mentre la molla di destra esercita una forza di intensità $F_2 = F_0 - D_2 x$. Otteniamo per la forza totale agente sulla massa oscillante $m$. $$F(x) = -F_1 + F_2 = -(F_0 + D_1 x) + (F_0 - D_2 x) = -(D_1 + D_2) x$$ (4.3) 53ª IPhO 2023 - Esame del 2° turno - Soluzione campione - 07.12.2022 e quindi, per il sistema con entrambe le molle, $$D = D_1 + D_2$$ (4.4) Il nuovo sistema oscilla quindi con la frequenza $$f = \frac{1}{2\pi} \cdot \sqrt{\frac{D}{m}} = \frac{1}{2\pi} \cdot \sqrt{\frac{D_1 + D_2}{m}} = \frac{1}{2\pi} \cdot \sqrt{\frac{4\pi^2 m (f_1^2 + f_2^2)}{m}} = \sqrt{f_1^2 + f_2^2} .$$ (4.5) Con i valori dati, si ottiene $$f = \sqrt{f_1^2 + f_2^2} = \sqrt{1.2^2 + 1.6^2}\ \text{Hz} \approx 2,0\ \text{Hz} .$$ (4.6) Risposta corretta: B Valutazione - Pendolo a molle doppio (problema a scelta multipla) Punti 4 Enunciare la relazione tra costante elastica, frequenza e massa 1,0 Riconoscere che le costanti elastiche si sommano 1,0 Determinare un'espressione per la nuova frequenza 1,0 Enunciare la soluzione corretta 2,0 5,0 53ª IPhO 2023 - Esame del 2° turno - Soluzione campione - 07.12.2022
 
 
 <!--fig:start-->
@@ -594,7 +420,7 @@ Stating the correct solution
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="IPhO 2023 — Quesito 5" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/planet"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="IPhO 2023 — Quesito 5" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/planet,topic/astrophysics,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -664,67 +490,17 @@ Stating the correct solution
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 5 Riscaldamento mareale (problema a scelta multipla)
-(5 punti)
-(Gruppo di problemi della Olimpiade di Fisica - Tim Pokart)
+Problema 5 Riscaldamento mareale (problema a scelta multipla) (5 punti) (Gruppo di problemi dell'Olimpiade di Fisica - Tim Pokart) Sebbene uno spesso strato di ghiaccio rifletta la maggior parte della luce solare che incide su Encelado, luna di Saturno, la sonda spaziale Cassini è riuscita a fotografare fontane d'acqua alte diverse centinaia di chilometri sulla sua superficie. La luna ottiene l'energia necessaria a questo scopo dalle forze mareali, le quali la riscaldano tramite la loro conversione in lavoro di attrito. Si consideri un corpo celeste di raggio $r$ che orbita attorno a un pianeta di massa $M_P$ lungo un'orbita con semiasse maggiore $a$ ed eccentricità $e$. Per le orbite chiuse, l'eccentricità è un valore con $0 \leq e < 1$ che indica quanto fortemente l'orbita si discosta da un'orbita circolare. La potenza termica che il corpo subisce può essere espressa da $$P \approx \frac{21}{100} r^5 e^2 \frac{G^\alpha M_P^\beta}{a^\gamma} .$$ Quali valori hanno gli esponenti $\alpha$, $\beta$ e $\gamma$? A $\alpha = -3/2$, $\beta = 5/2$ e $\gamma = -15/2$. B $\alpha = 3/2$, $\beta = 5/2$ e $\gamma = -15/2$. C $\alpha = 3/2$, $\beta = -5/2$ e $\gamma = 15/2$. D $\alpha = -3/2$, $\beta = 5/2$ e $\gamma = 15/2$. Soluzione Calcoli e spiegazioni Il risultato può essere ricavato da un'analisi dimensionale. Si indichino con $M$, $L$ e $T$ le dimensioni massa, lunghezza e tempo. Allora le grandezze presenti nella formula hanno le seguenti dimensioni: $$[P] = M L^2 T^{-3}$$ $$[G] = L^3 T^{-2} M^{-1}$$ $$[M_P] = M$$ $$[r] = L$$ $$[a] = L .$$ (5.1) Di conseguenza, per le dimensioni nella formula data vale $$M L^2 T^{-3} = L^5\, L^{3\alpha}\, T^{-2\alpha}\, M^{-\alpha}\, M^\beta\, L^\gamma = M^{\beta-\alpha}\, L^{5+3\alpha+\gamma}\, T^{-2\alpha} .$$ Per gli esponenti, ciò porta al sistema di equazioni $$1 = \beta - \alpha$$ $$2 = 5 + 3\alpha + \gamma$$ $$-3 = -2\alpha .$$ (5.2) Questo si risolve con $$\alpha = 3/2 \qquad \beta = 5/2 \qquad \gamma = -15/2 .$$ (5.3) Risposta corretta: B Osservazione: per una soluzione alternativa, si può utilizzare il comportamento fisico atteso della formula per la potenza. La potenza termica dovrebbe aumentare all'aumentare della massa del pianeta a parametri altrimenti 53ª IPhO 2023 - 2ª Prova - Soluzione campione - 07.12.2022 costanti. Pertanto deve valere $\beta > 0$. Viceversa, la potenza termica dovrebbe diminuire all'aumentare del semiasse maggiore, il che richiede $\gamma < 0$. L'unica opzione di risposta che soddisfa queste due condizioni è B. Valutazione - Riscaldamento mareale (problema a scelta multipla) Punti 5 Indicazione delle unità/dimensioni rilevanti 1,0 Utilizzo di un'analisi dimensionale 1,0 Costruzione e risoluzione del sistema di equazioni (5.2) 1,0 Indicazione della soluzione corretta 2,0 5,0 53ª IPhO 2023 - 2ª Prova - Soluzione campione - 07.12.2022
 
-Anche se uno spesso strato di ghiaccio riflette la maggior parte della luce solare incidente sulla luna Encelado di Saturno, la sonda spaziale Cassini è riuscita a riprendere fontane di acqua alte alcune centinaia di chilometri sulla sua superficie. La luna ottiene l'energia necessaria per questo processo dalle forze mareali, che la riscaldano attraverso la loro conversione in lavoro dissipativo dovuto all'attrito.
-
-Considera un corpo celeste di raggio $r$ che orbita intorno a un pianeta di massa $M_P$ su un'orbita con semiasse maggiore $a$ e eccentricità $e$. L'eccentricità, per orbite chiuse, è un valore con $0 \leq e < 1$ che indica quanto l'orbita si discosta da una circolare.
-
-La potenza di riscaldamento che il corpo subisce può essere espressa da
-$$P \approx \frac{21}{100} r^5 e^2 \frac{G^\alpha M_P^\beta}{a^\gamma} .$$
-Quali valori hanno gli esponenti $\alpha$, $\beta$ e $\gamma$?
-A $\alpha = -3/2$, $\beta = 5/2$ e $\gamma = -15/2$.
-B $\alpha = 3/2$, $\beta = 5/2$ e $\gamma = -15/2$.
-C $\alpha = 3/2$, $\beta = -5/2$ e $\gamma = 15/2$.
-D $\alpha = -3/2$, $\beta = 5/2$ e $\gamma = 15/2$.
-
-Soluzione
-Calcoli ed spiegazioni
-Il risultato può essere derivato da un'analisi dimensionale. Indichiamo con $M$, $L$ e $T$ le dimensioni massa, lunghezza e tempo. Allora le grandezze nella formula hanno le seguenti dimensioni:
-$$[P] = M L^2 T^{-3}$$
-$$[G] = L^3 T^{-2} M^{-1}$$
-$$[M_P] = M$$
-$$[r] = L$$
-$$[a] = L .$$ (5.1)
-
-Di conseguenza, per le dimensioni nella formula data vale che
-$$M L^2 T^{-3} = L^5\, L^{3\alpha}\, T^{-2\alpha}\, M^{-\alpha}\, M^\beta\, L^\gamma = M^{\beta-\alpha}\, L^{5+3\alpha+\gamma}\, T^{-2\alpha} .$$
-
-Per gli esponenti si ottiene il sistema di equazioni
-$$1 = \beta - \alpha$$
-$$2 = 5 + 3\alpha + \gamma$$
-$$-3 = -2\alpha .$$ (5.2)
-
-La cui soluzione è
-$$\alpha = 3/2 \qquad \beta = 5/2 \qquad \gamma = -15/2 .$$ (5.3)
-
-Risposta corretta: B
-Osservazione: per una soluzione alternativa, si può utilizzare il comportamento fisico atteso della formula per la potenza. La potenza di riscaldamento dovrebbe aumentare con la massa del pianeta, mantenendo costanti gli altri parametri. Pertanto deve valere $\beta > 0$. Al contrario, la potenza di riscaldamento dovrebbe diminuire con l'aumentare del semiasse maggiore, il che richiede $\gamma < 0$. L'unica opzione tra quelle proposte che soddisfa queste due condizioni è la B.
-
-Valutazione - Riscaldamento mareale (problema a scelta multipla)
-Punti
-5
-
-Indicare le unità di misura/dimensioni pertinenti
-1,0
-
-Utilizzare un'analisi dimensionale
-1,0
-
-Impostare e risolvere il sistema di equazioni (5.2)
-1,0
-
-Indicare la soluzione corretta
-2,0
-
-Totale
-5,0
+**Topic:** [[Astrophysics]], [[Gravitation]]
+**Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Kepler's Laws (metodo)|Kepler's Laws]]
+**Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Planet (object)|Planet]]
+**Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1UjowBl2NmEisJn9N-RI0S3gXTW0fLVn9/view)
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="IPhO 2023 — Quesito 6" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/wire,object/cylinder"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="IPhO 2023 — Quesito 6" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/wire,object/cylinder,topic/magnetism,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -849,10 +625,14 @@ Affermare la soluzione corretta
 ![[_attachments/53_IPhO_2023_2Rd_Aufgaben_Lsg_web/53_IPhO_2023_2Rd_Aufgaben_Lsg_web_p10_f4.png]]
 *Sezione trasversale cavi coassiali (Abb. 2)*
 <!--fig:end-->
+**Topic:** [[Magnetism]], [[Electromagnetism]]
+**Metodi:** [[Ampère's Law (metodo)|Ampère's Law]], [[Physical Modeling (metodo)|Physical Modeling]], [[Symmetry Argument (metodo)|Symmetry Argument]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Wire (object)|Wire]], [[Cylinder (object)|Cylinder]]
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="IPhO 2023 — Quesito 7" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="IPhO 2023 — Quesito 7" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -943,75 +723,27 @@ that it is easy to follow but not unnecessarily long. If, for example, you use t
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 7 Blocco di vetro (5 punti)
-(Idea: gruppo di problemi della Olimpiade di Fisica - Thomas Hellerl & Titus Bornträger)
-Un fascio laser che si muove nel piano del disegno colpisce un blocco di vetro (indice di rifrazione $n = 1{,}5$) con lunghezze dei lati $a$ e $4a$ da sinistra con l'angolo di incidenza $\alpha = 30^\circ$.
-Come indicato nello schizzo non in scala nella Figura 3, esso colpisce esattamente l'angolo inferiore destro all'interno del blocco di vetro.
-$4a$
-$a$
-$n = 1,5$
-$\alpha$
-$x$
-Fig. 3. Schizzo non in scala del percorso del fascio laser nel blocco di vetro in vista laterale.
-Qual è la distanza $x$ del punto di entrata dalla superficie superiore del blocco?
-A $a \cdot \left( \sqrt{2} - 1 \right)$
-B $a \cdot \left( 2 - \sqrt{3} \right)$
-C $a \cdot \left( 1 - \frac{\sqrt{2}}{2} \right)$
-D $a \cdot \left( 1 - \frac{\sqrt{3}}{3} \right)$
+Problema 7 Blocco di vetro (5 punti) (Idea: gruppo di problemi dell'Olimpiade di Fisica - Thomas Hellerl & Titus Bornträger) Un raggio laser che si propaga nel piano del disegno incide da sinistra su un blocco di vetro (indice di rifrazione $n = 1{,}5$) con lunghezze dei lati $a$ e $4a$, con angolo di incidenza $\alpha = 30^\circ$. Come indicato nello schizzo non in scala della Figura 3, alla fine colpisce esattamente l'angolo in basso a destra all'interno del blocco di vetro. $4a$ $a$ $n = 1,5$ $\alpha$ $x$ Fig. 3. Schizzo non in scala del raggio laser nel blocco di vetro in vista laterale. Qual è la distanza $x$ del punto di ingresso dalla superficie delimitante superiore del blocco? A $a \cdot \left( \sqrt{2} - 1 \right)$ B $a \cdot \left( 2 - \sqrt{3} \right)$ C $a \cdot \left( 1 - \frac{\sqrt{2}}{2} \right)$ D $a \cdot \left( 1 - \frac{\sqrt{3}}{3} \right)$ Soluzione Calcoli e spiegazioni $a$ $n = 1,5$ $\alpha$ $x$ $y$ $4a - y$ $\alpha'$ Fig. 4. Schizzo completo del percorso del raggio nel blocco di vetro in vista laterale. Per la legge di rifrazione: $$\sin \alpha = n \cdot \sin \alpha' .$$ (7.1) Il raggio che si propaga all'interno del vetro subisce una riflessione interna totale sul lato superiore. Nel triangolo sinistro e in quello destro, in virtù della similitudine, si ottiene $$\frac{a}{4a - y} = \frac{x}{y} = \tan \alpha' .$$ (7.2) Il valore di $\tan \alpha'$ può essere determinato direttamente mediante $$\tan \alpha' = \frac{\sin \alpha'}{\cos \alpha'} = \frac{\frac{1}{n} \cdot \sin \alpha}{\sqrt{1 - \frac{\sin^2 \alpha}{n^2}}} = \frac{\frac{1}{1,5} \cdot \sin 30^\circ}{\sqrt{1 - \frac{\sin^2 30^\circ}{1,5^2}}} = \frac{1}{2\sqrt{2}} .$$ (7.3) Qui è stato utilizzato $\sin \alpha = \sin 30^\circ = 0{,}5$. Da (7.2) segue immediatamente: $$y = 2\sqrt{2}\, x .$$ (7.4) 53ª IPhO 2023 - 2º Turno d'Esame - Soluzione Campione - 07.12.2022 Sostituendo nell'equazione (7.2) e risolvendo rispetto a $x$ si ottiene: $$\frac{a}{4a - 2\sqrt{2}\, x} = \frac{1}{2\sqrt{2}} \quad \text{bzw.} \quad 2\sqrt{2}\, a = 4a - 2\sqrt{2}\, x$$ (7.5) e quindi $$x = 2\sqrt{2}\, a - a = a \cdot \left( \sqrt{2} - 1 \right) .$$ (7.6) Risposta corretta: A Valutazione - Blocco di vetro Punti 7 Utilizzo della similitudine dei triangoli (7.2) 1,0 Utilizzo del valore corretto per $\tan \alpha'$ con (7.3) 1,0 Derivazione del risultato per $x$ da (7.2) 1,0 Enunciazione della soluzione corretta 2,0 5,0 53ª IPhO 2023 - 2º Turno d'Esame - Soluzione Campione - 07.12.2022 Problemi a risposta lunga Lavora sugli altri tre problemi seguenti analogamente negli spazi predisposti a tale scopo. A differenza dei problemi a scelta multipla, non vengono fornite opzioni di risposta. Descrivi il tuo metodo di soluzione in modo che sia facile da seguire ma non eccessivamente lungo. Se, ad esempio, utilizzi la legge di conservazione dell'energia, scrivila brevemente.
 
-Soluzione
-Calcoli e spiegazioni
-$a$
-$n = 1,5$
-$\alpha$
-$x$
-$y$
-$4a - y$
-$\alpha'$
-Fig. 4. Schizzo completo del percorso del fascio nel blocco di vetro in vista laterale
-Per la legge della rifrazione:
-$$\sin \alpha = n \cdot \sin \alpha' .$$ (7.1)
-Il fascio che si muove all'interno del vetro subisce una riflessione totale interna sulla superficie superiore. Nei triangoli a sinistra e a destra, per similitudine si ha:
-$$\frac{a}{4a - y} = \frac{x}{y} = \tan \alpha' .$$ (7.2)
-Il valore di $\tan \alpha'$ può essere determinato direttamente mediante:
-$$\tan \alpha' = \frac{\sin \alpha'}{\cos \alpha'} = \frac{\frac{1}{n} \cdot \sin \alpha}{\sqrt{1 - \frac{\sin^2 \alpha}{n^2}}} = \frac{\frac{1}{1,5} \cdot \sin 30^\circ}{\sqrt{1 - \frac{\sin^2 30^\circ}{1,5^2}}} = \frac{1}{2\sqrt{2}} .$$ (7.3)
-È stato usato $\sin \alpha = \sin 30^\circ = 0{,}5$. Si ricava immediatamente da (7.2):
-$$y = 2\sqrt{2}\, x .$$ (7.4)
-53ª IPhO 2023 - Prova del secondo turno - Soluzione campione - 07.12.2022
-Sostituendo in (7.2) e risolvendo per $x$ si ottiene:
-$$\frac{a}{4a - 2\sqrt{2}\, x} = \frac{1}{2\sqrt{2}} \quad \text{bzw.} \quad 2\sqrt{2}\, a = 4a - 2\sqrt{2}\, x$$ (7.5)
-e quindi
-$$x = 2\sqrt{2}\, a - a = a \cdot \left( \sqrt{2} - 1 \right) .$$ (7.6)
-Risposta corretta: A
-
-Valutazione - Blocco di vetro
-Punti
-7
-Utilizzo della similitudine dei triangoli (7.2)
-1,0
-Utilizzo del valore corretto per $\tan \alpha'$ con (7.3)
-1,0
-Derivazione del risultato per $x$ da (7.2)
-1,0
-Stabilire la soluzione corretta
-2.0
-5.0
-53ª Olimpiade Fisica Internazionale 2023 - Prova di seconda fase - Soluzione campione - 07.12.2022
-Problemi a risposta lunga
-Lavora sui seguenti tre problemi nello spazio apposito fornito. A differenza dei problemi a scelta multipla, non sono fornite opzioni di risposta. Descrivi il metodo utilizzato per la soluzione in modo chiaro ma non eccessivamente prolisso. Se, ad esempio, utilizzi la conservazione dell'energia, menzionalo brevemente.
 
 <!--fig:start-->
 ![[_attachments/53_IPhO_2023_2Rd_Aufgaben_Lsg_web/53_IPhO_2023_2Rd_Aufgaben_Lsg_web_p11_f5.png]]
-*Schizzo raggio laser nel blocco di vetro (Abb. 3)*
+*Schizzo del raggio laser nel blocco di vetro (Fig. 3)*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/53_IPhO_2023_2Rd_Aufgaben_Lsg_web/53_IPhO_2023_2Rd_Aufgaben_Lsg_web_p11_f6.png]]
-*Percorso completo raggio laser vetro (Abb. 4)*
+*Percorso completo del raggio laser nel vetro (Fig. 4)*
 <!--fig:end-->
 
+**Topic:** [[Geometric Optics]]
+**Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1UjowBl2NmEisJn9N-RI0S3gXTW0fLVn9/view)
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="IPhO 2023 — Quesito 8" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/cylinder"></span>
+
+<span class="atom-split" id="q08" data-atom="q08" data-title="IPhO 2023 — Quesito 8" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/cylinder,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1334,10 +1066,14 @@ Risultato per l'indice di rifrazione con $1{,}32 \leq n \leq 1{,}36$
 ![[_attachments/53_IPhO_2023_2Rd_Aufgaben_Lsg_web/53_IPhO_2023_2Rd_Aufgaben_Lsg_web_p15_f8.png]]
 *Grafico distanza misurata vs volume (Abb. 5)*
 <!--fig:end-->
+**Topic:** [[Geometric Optics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Cylinder (object)|Cylinder]]
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="IPhO 2023 — Quesito 9" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/satellite,object/planet,object/star"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="IPhO 2023 — Quesito 9" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/satellite,object/planet,object/star,topic/newtonian-mechanics,topic/gravitation,topic/kinetic-theory"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1532,52 +1268,7 @@ the rocket would aga
 *Velocità e pressione atmosferica vs quota (Abb. 6)*
 <!--fig:end-->
 <!--fig:start-->
-
-
-<figure class="tikz-fig">
-<!-- This file was generated by dvisvgm 3.2.2 -->
-<svg version='1.1' xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='108.168887pt' height='104.29099pt' viewBox='-67.868282 -68.01595 108.168887 104.29099'>
-<defs>
-<path id='g0-11' d='M4.752179-2.351183C4.752179-3.915318 3.825654-4.403487 3.088418-4.403487C1.723537-4.403487 .408468-2.978829 .408468-1.574097C.408468-.647572 1.006227 .109589 2.022416 .109589C2.650062 .109589 3.367372-.119552 4.124533-.727273C4.254047-.199253 4.582814 .109589 5.031133 .109589C5.559153 .109589 5.867995-.438356 5.867995-.597758C5.867995-.667497 5.808219-.697385 5.748443-.697385C5.678705-.697385 5.648817-.667497 5.618929-.597758C5.439601-.109589 5.080946-.109589 5.061021-.109589C4.752179-.109589 4.752179-.886675 4.752179-1.125778C4.752179-1.334994 4.752179-1.354919 4.851806-1.474471C5.788294-2.650062 5.997509-3.805729 5.997509-3.815691C5.997509-3.835616 5.987547-3.915318 5.877958-3.915318C5.778331-3.915318 5.778331-3.88543 5.728518-3.706102C5.549191-3.078456 5.220423-2.321295 4.752179-1.733499V-2.351183ZM4.084682-.986301C3.20797-.219178 2.440847-.109589 2.042341-.109589C1.444583-.109589 1.145704-.557908 1.145704-1.195517C1.145704-1.683686 1.404732-2.759651 1.723537-3.267746C2.191781-3.995019 2.729763-4.184309 3.078456-4.184309C4.064757-4.184309 4.064757-2.879203 4.064757-2.102117C4.064757-1.733499 4.064757-1.155666 4.084682-.986301Z'/>
-<path id='g0-100' d='M5.140722-6.804483C5.140722-6.814446 5.140722-6.914072 5.011208-6.914072C4.861768-6.914072 3.915318-6.824408 3.745953-6.804483C3.666252-6.794521 3.606476-6.744707 3.606476-6.615193C3.606476-6.495641 3.696139-6.495641 3.845579-6.495641C4.323786-6.495641 4.343711-6.425903 4.343711-6.326276L4.313823-6.127024L3.716065-3.765878C3.536737-4.134496 3.247821-4.403487 2.799502-4.403487C1.633873-4.403487 .398506-2.938979 .398506-1.484433C.398506-.547945 .946451 .109589 1.723537 .109589C1.92279 .109589 2.420922 .069738 3.01868-.637609C3.098381-.219178 3.447073 .109589 3.92528 .109589C4.273973 .109589 4.503113-.119552 4.662516-.438356C4.83188-.797011 4.961395-1.404732 4.961395-1.424658C4.961395-1.524284 4.871731-1.524284 4.841843-1.524284C4.742217-1.524284 4.732254-1.484433 4.702366-1.344956C4.533001-.697385 4.353674-.109589 3.945205-.109589C3.676214-.109589 3.646326-.368618 3.646326-.56787C3.646326-.806974 3.666252-.876712 3.706102-1.046077L5.140722-6.804483ZM3.068493-1.185554C3.01868-1.006227 3.01868-.986301 2.86924-.816936C2.430884-.268991 2.022416-.109589 1.743462-.109589C1.24533-.109589 1.105853-.657534 1.105853-1.046077C1.105853-1.544209 1.424658-2.769614 1.653798-3.227895C1.96264-3.815691 2.410959-4.184309 2.809465-4.184309C3.457036-4.184309 3.596513-3.367372 3.596513-3.307597S3.576588-3.188045 3.566625-3.138232L3.068493-1.185554Z'/>
-<path id='g0-118' d='M4.662516-3.706102C4.662516-4.244085 4.403487-4.403487 4.224159-4.403487C3.975093-4.403487 3.73599-4.144458 3.73599-3.92528C3.73599-3.795766 3.785803-3.73599 3.895392-3.626401C4.104608-3.427148 4.234122-3.16812 4.234122-2.809465C4.234122-2.391034 3.626401-.109589 2.460772-.109589C1.952677-.109589 1.723537-.458281 1.723537-.976339C1.723537-1.534247 1.992528-2.261519 2.30137-3.088418C2.371108-3.257783 2.420922-3.39726 2.420922-3.58655C2.420922-4.034869 2.102117-4.403487 1.603985-4.403487C.667497-4.403487 .288917-2.958904 .288917-2.86924C.288917-2.769614 .388543-2.769614 .408468-2.769614C.508095-2.769614 .518057-2.789539 .56787-2.948941C.856787-3.955168 1.285181-4.184309 1.574097-4.184309C1.653798-4.184309 1.823163-4.184309 1.823163-3.865504C1.823163-3.616438 1.723537-3.347447 1.653798-3.16812C1.215442-2.012453 1.085928-1.554172 1.085928-1.125778C1.085928-.049813 1.96264 .109589 2.420922 .109589C4.094645 .109589 4.662516-3.188045 4.662516-3.706102Z'/>
-</defs>
-<g id='page1'>
-<path d='M-45.1367 14.3867H39.9021L-2.6172-64.9847Z' fill='#ffffeb'/>
-<path d='M-45.1367 14.3867H39.9021L-2.6172-64.9847Z' stroke='#000' fill='none' stroke-width='.79701' stroke-miterlimit='10'/>
-<path d='M-11.6875-45.707C-2.6172-40.8867-2.6172-40.8867 6.4531-45.707' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 67.66197 -94.8013)'>
-<use x='-73.484899' y='42.735251' xlink:href='#g0-11'/>
-</g>
-<path d='M-22.4609-67.8167V-34.1328' stroke='#8c0000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-22.460955-30.37109C-22.347674-30.83203-21.710955-32.86328-21.01564-34.132809H-23.90627C-23.210955-32.86328-22.574236-30.83203-22.460955-30.37109Z' fill='#8c0000'/>
-<path d='M-22.460955-30.37109C-22.347674-30.83203-21.710955-32.86328-21.01564-34.132809H-23.90627C-23.210955-32.86328-22.574236-30.83203-22.460955-30.37109Z' stroke='#8c0000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g fill='#8c0000' transform='matrix(1 0 0 1 41.3443 -89.9824)'>
-<use x='-73.484899' y='42.735251' xlink:href='#g0-118'/>
-</g>
-<path d='M-22.4609-27.5664V3.0508' stroke='#8c0000' fill='none' stroke-width='.3985' stroke-miterlimit='10' stroke-dasharray='2.98883 2.98883'/>
-<path d='M-22.4609-27.5664L-63.90625-2.1797' stroke='#8c0000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-67.113242-.21484C-66.664017-.359369-64.597616-.874995-63.1523-.94531L-64.66402-3.410154C-65.382766-2.156249-66.781204-.550775-67.113242-.21484Z' fill='#8c0000'/>
-<path d='M-67.113242-.21484C-66.664017-.359369-64.597616-.874995-63.1523-.94531L-64.66402-3.410154C-65.382766-2.156249-66.781204-.550775-67.113242-.21484Z' stroke='#8c0000' fill='none' stroke-width='.398482' stroke-miterlimit='10'/>
-<path d='M-22.4609-10.5547C-28.3242-10.5547-33.7773-13.5781-36.8828-18.5508' stroke='#8c0000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g fill='#8c0000' transform='matrix(1 0 0 1 39.3152 -51.71399)'>
-<use x='-73.484899' y='42.735251' xlink:href='#g0-11'/>
-</g>
-<path d='M-40.5547 25.7266H35.3201' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-44.31637 25.726604C-43.85543 25.839885-41.82418 26.476604-40.554647 27.17192V24.28129C-41.82418 24.976604-43.85543 25.613323-44.31637 25.726604Z'/>
-<path d='M-44.31637 25.726604C-43.85543 25.839885-41.82418 26.476604-40.554647 27.17192V24.28129C-41.82418 24.976604-43.85543 25.613323-44.31637 25.726604Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M39.08205 25.726604C38.61721 25.613323 36.58986 24.976604 35.320332 24.28129V27.17192C36.58986 26.476604 38.61721 25.839885 39.08205 25.726604Z'/>
-<path d='M39.08205 25.726604C38.61721 25.613323 36.58986 24.976604 35.320332 24.28129V27.17192C36.58986 26.476604 38.61721 25.839885 39.08205 25.726604Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 68.27426 -6.5698)'>
-<use x='-73.484899' y='42.735251' xlink:href='#g0-100'/>
-</g>
-<path d='M-45.1367 14.3867V27.1445' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10' stroke-dasharray='.3985 1.99255'/>
-<path d='M39.9021 14.3867V27.1445' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10' stroke-dasharray='.3985 1.99255'/>
-</g>
-</svg>
-</figure>
-
-
+![[_attachments/53_IPhO_2023_2Rd_Aufgaben_Lsg_web/53_IPhO_2023_2Rd_Aufgaben_Lsg_web_p18_f11.png]]
 *Schema cono razzo con molecole incidenti*
 <!--fig:end-->
 <!--fig:start-->
@@ -1594,246 +1285,24 @@ the rocket would aga
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 9 Lanci di razzi e satelliti
-(cfr.
-Il numero di lanci di razzi è aumentato notevolmente negli ultimi anni.
-Nel 2021 ci sono stati più di 140 lanci che hanno lo scopo di raggiungere l'orbita terrestre.
-Durante la fase di lancio, i razzi e i loro carichi sono esposti a enormi
-- Loads. Il carico aerodinamico dovuto a
-L'attrito nell'atmosfera gioca un ruolo essenziale.
-Come modello semplice, considerate un razzo con una punta conica che ha un diametro $d$ e un angolo di apertura di $\alpha$ alla punta del cono. Il razzo vola a velocità $v$ attraverso il
-atmosfera, che all'altitudine corrente ha una densità di $\rho_\text{atm}$. Tu
-può supporre che il movimento delle molecole d'aria nell'atmosfera
-è negligible rispetto alla velocità del razzo. Attraverso
-collisioni del filo di razzo con le molecole d'aria, trattate come elastic per semplicità,
-Il razzo sperimenta una forza di attrito.
-9.a) Derivo di un'espressione per la forza di attrito che agisce sul razzo
-come a function of the parameters $d$, $\alpha$, $v$ and $\rho_\text{atm}$. Determinazione
-la magnitudine della forza di attrito per i valori $d = 3{,}7$ m, $\alpha = 90^\circ$,
-$v = 2{,}0\ \text{km s}^{-1}$ e $\rho_\text{atm} = 1{,}0 \cdot 10^{-3}\ \text{kg m}^{-3}$. (4,0 p.)
-R
-O
-C
-K
-E
-T
-S
-C
-I
-E
-N
-C
-E
-$v$
-$d$
-$\alpha$
-La forza di attrito che agisce su un razzo cambia durante il volo del razzo. Il seguente
-Figure mostrano la velocità di un razzo dopo il lancio come funzione del
-L'altitudine di volo (a sinistra) e la pressione atmosferica a funzione dell'altitudine sopra il suolo
-(Ritto) Per semplicità, si presume che la temperatura dell'atmosfera sia costante.
-10
-20
-30
-40
-50
-0,5
-1,0
-1,5
-2,0
-$h$ / km
-$v$ / km $\text{s}^{-1}$
-10
-20
-30
-40
-50
-0,1
-0,2
-0,3
-0,4
-0,5
-0,6
-0,7
-0,8
-0,9
-1,0
-$h$ / km
-$p_\text{atm}$ / $10^5$ Pa
-Fig. 6. Velocità $v$ del razzo (a sinistra), nonché pressione dell'aria $p_\text{atm}$ dell'atmosfera (a destra) come a
-funzione dell'altitudine $h$ sopra il suolo.
-9.b) Usando i dati dei grafici, stimare l'altitudine sopra il terreno a cui il
-La forza di attrito sul razzo è massima. (6,0 p.p.)
-Questo punto, che è critico durante un lancio, è chiamato Max Q e denota la posizione e il tempo di
-Il più grande carico aerodinamico del razzo.
-Per portare i satelliti in orbita terrestre, il razzo deve accelerare ulteriormente. Denote
-per $m_E = 5{,}97 \cdot 10^{24}$ kg la massa della Terra e per $R_E = 6{,}37 \cdot 10^6$ m il raggio della Terra.
-53° IPhO 2023 - 2° Round Exam - Sample Solution - 07.12.2022
-9.c) Determina la velocità alla quale il razzo deve accelerare prima di spegnere i motori per poter orbitare la Terra in una bassa orbita terrestre al di fuori dell'atmosfera
-senza schiantarsi sulla Terra. Quindi, state il periodo orbitale in orbita. (Punto di riferimento)
-9.d) Determina anche la velocità alla quale il razzo deve accelerare al minimo prima di spegnere i motori per sfuggire completamente all'influenza della Terra.
-Detti il rapporto di questa velocità con quella determinata nella parte precedente del problema.
-(Punto di riferimento)
-Ora supponiamo che un satellite orbita il Sole su un percorso il cui raggio corrisponde al medio
-Radius orbitale della Terra intorno al Sole di circa $1{,}5 \cdot 10^{11}$ m. Lasciate che il satellite sia lontano dal
-Terra e tutti gli altri corpi celesti. La massa del Sole è di circa $m_S = 1{,}99 \cdot 10^{30}$ kg e
-Il raggio del Sole può essere considerato molto piccolo rispetto al raggio orbitale terrestre.
-All'improvviso il satellite si ferma completamente rispetto al Sole.
-9.e) Estimare quanto tempo ci vorrà prima che il satellite crolla nel Sole. In base all'approccio di soluzione,
-Le leggi di Kepler possono essere utili per questo. (4,0 p.)
-Soluzione
-9.a)
-Calcoli e spiegazioni
-Nel quadro del razzo, le molecole d'aria colpiscono la punta del razzo a velocità $v$. In collisione con la punta del razzo, presunto essere elastico,
-they are deflected by an angle $\alpha$ relative to their original
-direzione di movimento, come disegnato insieme, ma mantenere la loro velocità
-in grandezza. La quantità di moto $\Delta p_\text{Molekül}$ trasferito in questo processo da un'aria molecola di massa $m_\text{Molekül}$
-al razzo nella direzione della direzione originale del movimento della molecola
-is
-$\alpha$
-$v$
-$\alpha$
-$d$
-$$\Delta p_\text{Molekül} = m_\text{Molekül} v (1 - \cos \alpha) .$$
-(9.1)
-Durante un piccolo intervallo di tempo $\Delta t$,
-$$\Delta n = A v \Delta t \frac{\rho_\text{atm}}{m_\text{Molekül}} = \frac{\pi d^2 v \rho_\text{atm}}{4 m_\text{Molekül}} \Delta t$$
-(9.2)
-Molcole di aria colpiscono il razzo. Qui $A = \pi d^2/4$ indica l'area cross-sectional del razzo. Così la quantità di moto totale trasferito per unità di tempo dalle molecole d'aria al razzo
-is
-$$F = \frac{\Delta p}{\Delta t} = \frac{\Delta n\, \Delta p_\text{Molekül}}{\Delta t} = \frac{\pi}{4} d^2 v^2 \rho_\text{atm} (1 - \cos \alpha) .$$
-(9.3)
-La variazione di quantità di moto per unità di tempo corrisponde, secondo la seconda legge di Newton, esattamente alla
-forza di attrito ricercata $F$ sul razzo. Con i dati $d = 3{,}7$ m, $\alpha = 90^\circ$,
-$v = 2{,}0\ \text{km s}^{-1}$ e $\rho_\text{atm} = 1{,}0 \cdot 10^{-3}\ \text{kg m}^{-3}$, il valore della forza di frattura viene fuori a
-$$F \approx 4{,}3 \cdot 10^4\ \text{N} .$$
-(9.4)
-53° IPhO 2023 - 2° Round Exam - Sample Solution - 07.12.2022
-9.b)
-Calcoli e spiegazioni
-Secondo (9.3), la forza di attrito è proporzionale al quadrato della velocità del razzo e
-alla densità dell'aria. Se la temperatura dell'atmosfera è costante, la densità dell'atmosfera è
-L'aria è, secondo l'equazione dello stato di gas ideali, proporzionale alla pressione dell'aria. Così la
-La forza di frattura sul razzo è proporzionale al prodotto $v^2 \cdot p_\text{atm}$. Tutti gli altri dipendenti
-in (9.3) sono fissati dalla geometria del razzo e non cambiano durante il volo
-.
-Per determinare quando la forza di attrito sul razzo diventa massima,
-è sufficiente per trovare il massimo di
-$v^2 \cdot p_\text{atm}$ come funzione dell'altitudine $h$. Con l'aiuto dei dati del grafico, questo può essere fatto, per esempio. graficamente,
-Come mostrato al fianco.
-Dal grafico, dall'altitudine
-al quale agisce la forza di attrito massima su
-il razzo viene fuori a circa
-$$h_\text{Max Q} \approx (15 \pm 1)\ \text{km} .$$
-(9.5)
-Nota: Per l'estimo in
-Exam, it is sufficient to evaluate the data
-punto e da questo determinare il
-Altitudine circa.
-10
-20
-30
-40
-50
-10
-20
-30
-40
-50
-$h$ / km
-$v^2 p_\text{atm}$ / $10^8$ kg m $\text{s}^{-4}$
-Fig. 7. Prodotto $v^2 \cdot p_\text{atm}$ at rocket launch as a
-funzione dell'altitudine $h$ sopra il suolo.
-In alternativa, l'altitudine può anche essere stimata con la seguente considerazione: la velocità $v$ è, con l'eccezione del primo circa 7 km, a una buona approssimativa proporzionale alla
-Altezza $h$. Così la forza di frattura è approssimativamente proporzionale a $h^2 e^{-h/h_\text{scale}}$ con un
-L'altezza di scala $h_\text{scale}$ di 8,4 km è determinabile dal grafico della pressione. Ponendo a zero la derivata di questa funzione, si può stimare l'altitudine per il carico massimo dovuto alla forza di attrito.
-per essere due volte più alto della scala, cioè circa 16 chilometri.
-9.c)
-Calcoli e spiegazioni
-Per orbitare la Terra a velocità $v$ al di fuori dell'atmosfera e quindi quasi senza attrito, la forza centripetal che agisce sul razzo deve essere fornita dalla forza gravitazionale. Se $m$ indica la massa del razzo e $R$ il raggio del
-orbit circolare, deve pertanto contenere:
-$$F_\text{Zentripetal} = \frac{m v^2}{R} = \frac{G m m_E}{R^2} = F_\text{Gravitation} .$$
-(9.6)
-Qui $G = 6{,}674 \cdot 10^{-11}\ \text{m}^3\ \text{kg}^{-1}\ \text{s}^{-2}$ è la costante gravitazionale e $m_E = 5{,}97 \cdot 10^{24}$ kg
-è la massa della Terra.
-L'atmosfera terrestre è molto sottile rispetto al diametro della Terra (cfr. Quindi
-la grafica per la pressione atmosferica nella dichiarazione del problema). Pertanto, per un
-low Earth orbit, il raggio orbitale può essere presunto essere di circa $R_E = 6{,}37 \cdot 10^6$ m. By
-53° IPhO 2023 - 2° Round Exam - Sample Solution - 07.12.2022
-riarrangiamento (9.6), la velocità $v_1$ richiesta per l'orbita circolare può quindi essere
-determinato ad essere
-$$v_1 = \sqrt{\frac{G m_E}{R_E}} = 7{,}91\ \text{km s}^{-1} .$$
-(9.7)
-Questa velocità è anche chiamata la prima velocità cosmica. In un certo senso
-Se si assume un raggio più grande, il valore diventa un po' più piccolo. Il periodo orbitale corrispondente
-is
-$$T_1 = \frac{2 \pi R_E}{v_1} = 2 \pi R_E \sqrt{\frac{R_E}{G m_E}} = 5{,}06 \cdot 10^3\ \text{s} \approx 84{,}3\ \text{min} .$$
-(9.8)
-9.d)
-Calcoli e spiegazioni
-Per sfuggire all'influenza della Terra e quindi al suo campo gravitazionale, la velocità del razzo a grande distanza dalla Terra deve essere almeno zero. Altrimenti
-Il razzo sarebbe andato
+Problema 9 Lanci di razzi e satelliti (20 punti) Il numero di lanci di razzi è aumentato bruscamente negli ultimi anni: nel 2021 ci sono stati più di 140 lanci mirati a raggiungere un'orbita terrestre. Durante la fase di lancio, i razzi e i loro carichi utili sono sottoposti a sollecitazioni enormi. Il carico aerodinamico dovuto all'attrito nell'atmosfera svolge un ruolo essenziale. Come modello semplice, si consideri un razzo con una punta a forma di cono che ha un diametro $d$ e un angolo di apertura di $\alpha$ all'apice del cono. Il razzo vola a una velocità $v$ attraverso l'atmosfera, la quale, all'altitudine attuale, ha una densità di $\rho_\text{atm}$. Si può supporre che il moto delle molecole d'aria nell'atmosfera sia trascurabile rispetto alla velocità del razzo. A causa delle collisioni della punta del razzo con le molecole d'aria, trattate come elastiche per semplicità, il razzo subisce una forza di attrito. 9.a) Derivare un'espressione per la forza di attrito che agisce sul razzo in funzione dei parametri $d$, $\alpha$, $v$ e $\rho_\text{atm}$. Determinare il modulo della forza di attrito per i valori $d = 3{,}7$ m, $\alpha = 90^\circ$, $v = 2{,}0\ \text{km s}^{-1}$ e $\rho_\text{atm} = 1{,}0 \cdot 10^{-3}\ \text{kg m}^{-3}$. (4,0 punti) S C I E N Z A D E I R A Z Z I $v$ $d$ $\alpha$ La forza di attrito che agisce su un razzo varia durante il volo del razzo. Le figure seguenti mostrano la velocità di un razzo dopo il lancio in funzione dell'altitudine di volo (a sinistra), nonché la pressione atmosferica in funzione dell'altitudine sopra il suolo (a destra). Per semplicità, si assume che la temperatura dell'atmosfera sia costante. 10 20 30 40 50 0,5 1,0 1,5 2,0 $h$ / km $v$ / km $\text{s}^{-1}$ 10 20 30 40 50 0,1 0,2 0,3 0,4 0,5 0,6 0,7 0,8 0,9 1,0 $h$ / km $p_\text{atm}$ / $10^5$ Pa Fig. 6. Velocità $v$ del razzo (a sinistra) nonché pressione dell'aria $p_\text{atm}$ dell'atmosfera (a destra) in funzione dell'altitudine $h$ sopra il suolo. 9.b) Utilizzando i dati dei grafici, stimare l'altitudine sopra il suolo a cui la forza di attrito sul razzo è massima. (6,0 punti) Questo punto, critico durante un lancio, è chiamato Max Q e indica la posizione e il momento in cui il carico aerodinamico sul razzo è massimo. Per portare i satelliti in un'orbita terrestre, il razzo deve accelerare ulteriormente. Si indichi con $m_E = 5{,}97 \cdot 10^{24}$ kg la massa della Terra e con $R_E = 6{,}37 \cdot 10^6$ m il raggio della Terra. 53ª IPhO 2023 - Esame del 2° turno - Soluzione campione - 07.12.2022 9.c) Determinare la velocità a cui il razzo deve accelerare prima di spegnere i motori per poter orbitare intorno alla Terra in un'orbita terrestre bassa, al di fuori dell'atmosfera, senza schiantarsi sulla Terra. Indicare inoltre il periodo orbitale sull'orbita. (3,0 punti) 9.d) Determinare analogamente la velocità a cui il razzo deve accelerare, al minimo, prima di spegnere i motori, al fine di sfuggire completamente all'influenza della Terra. Indicare il rapporto tra questa velocità e quella determinata nella parte precedente del problema. (3,0 punti) Ora si supponga che un satellite orbiti intorno al Sole lungo una traiettoria il cui raggio corrisponda al raggio medio dell'orbita terrestre intorno al Sole, pari a circa $1{,}5 \cdot 10^{11}$ m. Si supponga che il satellite sia lontano dalla Terra e da tutti gli altri corpi celesti. La massa del Sole è di circa $m_S = 1{,}99 \cdot 10^{30}$ kg e si può assumere che il raggio del Sole sia molto piccolo rispetto al raggio dell'orbita terrestre. Improvvisamente il satellite si ferma completamente rispetto al Sole. 9.e) Stimare quanto tempo occorre perché il satellite si schianti sul Sole. A seconda dell'approccio risolutivo, le leggi di Keplero possono essere utili a tale scopo. (4,0 punti) Soluzione 9.a) Calcoli e spiegazioni Nel sistema di riferimento del razzo, le molecole d'aria impattano frontalmente sulla punta del razzo con velocità $v$. Nell'urto con la punta del razzo, supposto elastico, vengono deviate di un angolo $\alpha$ rispetto alla loro direzione di moto iniziale, come illustrato nello schizzo accanto, ma conservano lo stesso modulo di velocità. La quantità di moto $\Delta p_\text{Molekül}$ trasferita in questo processo da una molecola d'aria di massa $m_\text{Molekül}$ al razzo nella direzione della direzione di moto iniziale della molecola è $\alpha$ $v$ $\alpha$ $d$ $$\Delta p_\text{Molekül} = m_\text{Molekül} v (1 - \cos \alpha) .$$ (9.1) Durante un piccolo intervallo di tempo $\Delta t$, $$\Delta n = A v \Delta t \frac{\rho_\text{atm}}{m_\text{Molekül}} = \frac{\pi d^2 v \rho_\text{atm}}{4 m_\text{Molekül}} \Delta t$$ (9.2) le molecole d'aria impattano sul razzo. Qui $A = \pi d^2/4$ denota l'area della sezione trasversale del razzo. Pertanto, la quantità di moto totale trasferita per unità di tempo dalle molecole d'aria al razzo è $$F = \frac{\Delta p}{\Delta t} = \frac{\Delta n\, \Delta p_\text{Molekül}}{\Delta t} = \frac{\pi}{4} d^2 v^2 \rho_\text{atm} (1 - \cos \alpha) .$$ (9.3) La variazione di quantità di moto per unità di tempo corrisponde, secondo la seconda legge di Newton, esattamente alla forza di attrito $F$ cercata agente sul razzo. Con i valori dati $d = 3{,}7$ m, $\alpha = 90^\circ$, $v = 2{,}0\ \text{km s}^{-1}$ e $\rho_\text{atm} = 1{,}0 \cdot 10^{-3}\ \text{kg m}^{-3}$, il valore della forza di attrito risulta essere $$F \approx 4{,}3 \cdot 10^4\ \text{N} .$$ (9.4) 53ª IPhO 2023 - Esame del 2° turno - Soluzione campione - 07.12.2022 9.b) Calcoli e spiegazioni Secondo (9.3), la forza di attrito è proporzionale al quadrato della velocità del razzo e alla densità dell'aria. Se la temperatura dell'atmosfera è costante, la densità dell'aria, secondo l'equazione di stato dei gas ideali, è proporzionale alla pressione dell'aria. Pertanto, la forza di attrito agente sul razzo è proporzionale al prodotto $v^2 \cdot p_\text{atm}$. Tutte le altre dipendenze presenti in (9.3) sono determinate dalla geometria del razzo e non cambiano durante il volo. Per determinare quando la forza di attrito agente sul razzo diventa massima, è quindi sufficiente trovare il massimo di $v^2 \cdot p_\text{atm}$ in funzione dell'altitudine $h$. Con l'aiuto dei dati del grafico, ciò può essere fatto, ad esempio, graficamente, come mostrato accanto. Dal grafico risulta che l'altitudine alla quale la forza di attrito massima agisce sul razzo è di circa $$h_\text{Max Q} \approx (15 \pm 1)\ \text{km} .$$ (9.5). Nota: per la stima da effettuare all'esame, è sufficiente valutare i dati punto per punto e, da ciò, determinare l'altitudine in modo approssimato. 10 20 30 40 50 10 20 30 40 50 $h$ / km $v^2 p_\text{atm}$ / $10^8$ kg m $\text{s}^{-4}$ Fig. 7. Prodotto $v^2 \cdot p_\text{atm}$ al lancio del razzo in funzione dell'altitudine $h$ sopra il suolo. In alternativa, l'altitudine può essere stimata anche mediante la seguente considerazione: la velocità $v$, ad eccezione dei primi circa 7 km, è, con buona approssimazione, proporzionale all'altitudine $h$. Pertanto, la forza di attrito è approssimativamente proporzionale a $h^2 e^{-h/h_\text{scale}}$, con un'altezza scalare $h_\text{scale}$ di 8,4 km determinabile dal grafico della pressione. Ponendo a zero la derivata di questa funzione, si può stimare che l'altitudine corrispondente al carico massimo dovuto alla forza di attrito sia pari al doppio dell'altezza scalare, cioè circa 16,8 km. 9.c) Calcoli e spiegazioni Per entrare in orbita attorno alla Terra alla velocità $v$ all'esterno dell'atmosfera e quindi quasi senza attrito, la forza centripeta agente sul razzo deve essere fornita dalla forza gravitazionale. Se $m$ denota la massa del razzo e $R$ il raggio dell'orbita circolare, deve quindi valere: $$F_\text{Zentripetal} = \frac{m v^2}{R} = \frac{G m m_E}{R^2} = F_\text{Gravitation} .$$ (9.6) Qui $G = 6{,}674 \cdot 10^{-11}\ \text{m}^3\ \text{kg}^{-1}\ \text{s}^{-2}$ è la costante gravitazionale e $m_E = 5{,}97 \cdot 10^{24}$ kg è la massa della Terra. L'atmosfera terrestre è molto sottile rispetto al diametro della Terra (cfr. anche il grafico della pressione atmosferica nell'enunciato del problema). Pertanto, per un'orbita terrestre bassa, si può supporre che il raggio orbitale sia di circa $R_E = 6{,}37 \cdot 10^6$ m. Riorganizzando (9.6), la velocità $v_1$ necessaria per l'orbita circolare può quindi essere determinata come $$v_1 = \sqrt{\frac{G m_E}{R_E}} = 7{,}91\ \text{km s}^{-1} .$$ (9.7). Questa velocità è anche detta prima velocità cosmica. Per raggi assunti di dimensioni alquanto maggiori, il valore diventa alquanto più piccolo. Il periodo orbitale corrispondente è $$T_1 = \frac{2 \pi R_E}{v_1} = 2 \pi R_E \sqrt{\frac{R_E}{G m_E}} = 5{,}06 \cdot 10^3\ \text{s} \approx 84{,}3\ \text{min} .$$ (9.8) 9.d) Calcoli e spiegazioni Per sfuggire all'influenza della Terra e quindi al suo campo gravitazionale, la velocità del razzo a grande distanza dalla Terra deve essere almeno pari a zero. Altrimenti il razzo aga
 
 
 <!--fig:start-->
 ![[_attachments/53_IPhO_2023_2Rd_Aufgaben_Lsg_web/53_IPhO_2023_2Rd_Aufgaben_Lsg_web_p17_f9.png]]
-*Illustrazione razzo con angolo cono e velocità*
+*Illustrazione di un razzo con angolo del cono e velocità*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/53_IPhO_2023_2Rd_Aufgaben_Lsg_web/53_IPhO_2023_2Rd_Aufgaben_Lsg_web_p17_f10.png]]
-*Velocità e pressione atmosferica vs quota (Abb. 6)*
+*Velocità e pressione atmosferica in funzione della quota (Fig. 6)*
 <!--fig:end-->
 <!--fig:start-->
-
-
-<figure class="tikz-fig">
-<!-- This file was generated by dvisvgm 3.2.2 -->
-<svg version='1.1' xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='108.168887pt' height='104.29099pt' viewBox='-67.868282 -68.01595 108.168887 104.29099'>
-<defs>
-<path id='g0-11' d='M4.752179-2.351183C4.752179-3.915318 3.825654-4.403487 3.088418-4.403487C1.723537-4.403487 .408468-2.978829 .408468-1.574097C.408468-.647572 1.006227 .109589 2.022416 .109589C2.650062 .109589 3.367372-.119552 4.124533-.727273C4.254047-.199253 4.582814 .109589 5.031133 .109589C5.559153 .109589 5.867995-.438356 5.867995-.597758C5.867995-.667497 5.808219-.697385 5.748443-.697385C5.678705-.697385 5.648817-.667497 5.618929-.597758C5.439601-.109589 5.080946-.109589 5.061021-.109589C4.752179-.109589 4.752179-.886675 4.752179-1.125778C4.752179-1.334994 4.752179-1.354919 4.851806-1.474471C5.788294-2.650062 5.997509-3.805729 5.997509-3.815691C5.997509-3.835616 5.987547-3.915318 5.877958-3.915318C5.778331-3.915318 5.778331-3.88543 5.728518-3.706102C5.549191-3.078456 5.220423-2.321295 4.752179-1.733499V-2.351183ZM4.084682-.986301C3.20797-.219178 2.440847-.109589 2.042341-.109589C1.444583-.109589 1.145704-.557908 1.145704-1.195517C1.145704-1.683686 1.404732-2.759651 1.723537-3.267746C2.191781-3.995019 2.729763-4.184309 3.078456-4.184309C4.064757-4.184309 4.064757-2.879203 4.064757-2.102117C4.064757-1.733499 4.064757-1.155666 4.084682-.986301Z'/>
-<path id='g0-100' d='M5.140722-6.804483C5.140722-6.814446 5.140722-6.914072 5.011208-6.914072C4.861768-6.914072 3.915318-6.824408 3.745953-6.804483C3.666252-6.794521 3.606476-6.744707 3.606476-6.615193C3.606476-6.495641 3.696139-6.495641 3.845579-6.495641C4.323786-6.495641 4.343711-6.425903 4.343711-6.326276L4.313823-6.127024L3.716065-3.765878C3.536737-4.134496 3.247821-4.403487 2.799502-4.403487C1.633873-4.403487 .398506-2.938979 .398506-1.484433C.398506-.547945 .946451 .109589 1.723537 .109589C1.92279 .109589 2.420922 .069738 3.01868-.637609C3.098381-.219178 3.447073 .109589 3.92528 .109589C4.273973 .109589 4.503113-.119552 4.662516-.438356C4.83188-.797011 4.961395-1.404732 4.961395-1.424658C4.961395-1.524284 4.871731-1.524284 4.841843-1.524284C4.742217-1.524284 4.732254-1.484433 4.702366-1.344956C4.533001-.697385 4.353674-.109589 3.945205-.109589C3.676214-.109589 3.646326-.368618 3.646326-.56787C3.646326-.806974 3.666252-.876712 3.706102-1.046077L5.140722-6.804483ZM3.068493-1.185554C3.01868-1.006227 3.01868-.986301 2.86924-.816936C2.430884-.268991 2.022416-.109589 1.743462-.109589C1.24533-.109589 1.105853-.657534 1.105853-1.046077C1.105853-1.544209 1.424658-2.769614 1.653798-3.227895C1.96264-3.815691 2.410959-4.184309 2.809465-4.184309C3.457036-4.184309 3.596513-3.367372 3.596513-3.307597S3.576588-3.188045 3.566625-3.138232L3.068493-1.185554Z'/>
-<path id='g0-118' d='M4.662516-3.706102C4.662516-4.244085 4.403487-4.403487 4.224159-4.403487C3.975093-4.403487 3.73599-4.144458 3.73599-3.92528C3.73599-3.795766 3.785803-3.73599 3.895392-3.626401C4.104608-3.427148 4.234122-3.16812 4.234122-2.809465C4.234122-2.391034 3.626401-.109589 2.460772-.109589C1.952677-.109589 1.723537-.458281 1.723537-.976339C1.723537-1.534247 1.992528-2.261519 2.30137-3.088418C2.371108-3.257783 2.420922-3.39726 2.420922-3.58655C2.420922-4.034869 2.102117-4.403487 1.603985-4.403487C.667497-4.403487 .288917-2.958904 .288917-2.86924C.288917-2.769614 .388543-2.769614 .408468-2.769614C.508095-2.769614 .518057-2.789539 .56787-2.948941C.856787-3.955168 1.285181-4.184309 1.574097-4.184309C1.653798-4.184309 1.823163-4.184309 1.823163-3.865504C1.823163-3.616438 1.723537-3.347447 1.653798-3.16812C1.215442-2.012453 1.085928-1.554172 1.085928-1.125778C1.085928-.049813 1.96264 .109589 2.420922 .109589C4.094645 .109589 4.662516-3.188045 4.662516-3.706102Z'/>
-</defs>
-<g id='page1'>
-<path d='M-45.1367 14.3867H39.9021L-2.6172-64.9847Z' fill='#ffffeb'/>
-<path d='M-45.1367 14.3867H39.9021L-2.6172-64.9847Z' stroke='#000' fill='none' stroke-width='.79701' stroke-miterlimit='10'/>
-<path d='M-11.6875-45.707C-2.6172-40.8867-2.6172-40.8867 6.4531-45.707' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 67.66197 -94.8013)'>
-<use x='-73.484899' y='42.735251' xlink:href='#g0-11'/>
-</g>
-<path d='M-22.4609-67.8167V-34.1328' stroke='#8c0000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-22.460955-30.37109C-22.347674-30.83203-21.710955-32.86328-21.01564-34.132809H-23.90627C-23.210955-32.86328-22.574236-30.83203-22.460955-30.37109Z' fill='#8c0000'/>
-<path d='M-22.460955-30.37109C-22.347674-30.83203-21.710955-32.86328-21.01564-34.132809H-23.90627C-23.210955-32.86328-22.574236-30.83203-22.460955-30.37109Z' stroke='#8c0000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g fill='#8c0000' transform='matrix(1 0 0 1 41.3443 -89.9824)'>
-<use x='-73.484899' y='42.735251' xlink:href='#g0-118'/>
-</g>
-<path d='M-22.4609-27.5664V3.0508' stroke='#8c0000' fill='none' stroke-width='.3985' stroke-miterlimit='10' stroke-dasharray='2.98883 2.98883'/>
-<path d='M-22.4609-27.5664L-63.90625-2.1797' stroke='#8c0000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-67.113242-.21484C-66.664017-.359369-64.597616-.874995-63.1523-.94531L-64.66402-3.410154C-65.382766-2.156249-66.781204-.550775-67.113242-.21484Z' fill='#8c0000'/>
-<path d='M-67.113242-.21484C-66.664017-.359369-64.597616-.874995-63.1523-.94531L-64.66402-3.410154C-65.382766-2.156249-66.781204-.550775-67.113242-.21484Z' stroke='#8c0000' fill='none' stroke-width='.398482' stroke-miterlimit='10'/>
-<path d='M-22.4609-10.5547C-28.3242-10.5547-33.7773-13.5781-36.8828-18.5508' stroke='#8c0000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g fill='#8c0000' transform='matrix(1 0 0 1 39.3152 -51.71399)'>
-<use x='-73.484899' y='42.735251' xlink:href='#g0-11'/>
-</g>
-<path d='M-40.5547 25.7266H35.3201' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-44.31637 25.726604C-43.85543 25.839885-41.82418 26.476604-40.554647 27.17192V24.28129C-41.82418 24.976604-43.85543 25.613323-44.31637 25.726604Z'/>
-<path d='M-44.31637 25.726604C-43.85543 25.839885-41.82418 26.476604-40.554647 27.17192V24.28129C-41.82418 24.976604-43.85543 25.613323-44.31637 25.726604Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M39.08205 25.726604C38.61721 25.613323 36.58986 24.976604 35.320332 24.28129V27.17192C36.58986 26.476604 38.61721 25.839885 39.08205 25.726604Z'/>
-<path d='M39.08205 25.726604C38.61721 25.613323 36.58986 24.976604 35.320332 24.28129V27.17192C36.58986 26.476604 38.61721 25.839885 39.08205 25.726604Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 68.27426 -6.5698)'>
-<use x='-73.484899' y='42.735251' xlink:href='#g0-100'/>
-</g>
-<path d='M-45.1367 14.3867V27.1445' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10' stroke-dasharray='.3985 1.99255'/>
-<path d='M39.9021 14.3867V27.1445' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10' stroke-dasharray='.3985 1.99255'/>
-</g>
-</svg>
-</figure>
-
-
-*Schema cono razzo con molecole incidenti*
+![[_attachments/53_IPhO_2023_2Rd_Aufgaben_Lsg_web/53_IPhO_2023_2Rd_Aufgaben_Lsg_web_p18_f11.png]]
+*Schema di un cono di razzo con molecole incidenti*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/53_IPhO_2023_2Rd_Aufgaben_Lsg_web/53_IPhO_2023_2Rd_Aufgaben_Lsg_web_p19_f12.png]]
-*Prodotto v2·p_atm vs quota (Fig. 7)*
+*Prodotto v²·p_atm vs quota (Fig. 7)*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]], [[Gravitation]], [[Kinetic Theory]]
@@ -1844,7 +1313,7 @@ Il razzo sarebbe andato
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="IPhO 2023 — Quesito 10" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/manometer,object/gas,object/pipe-tube"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="IPhO 2023 — Quesito 10" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/manometer,object/gas,object/pipe-tube,topic/thermodynamics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1960,121 +1429,26 @@ Calculating the rise height in the scaled thermometer (10.9)
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Manometer (object)|Manometer]], [[Gas (object)|Gas]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Manometer (object)|Manometer]], [[Gas (object)|Gas]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.23](https://drive.google.com/file/d/1UjowBl2NmEisJn9N-RI0S3gXTW0fLVn9/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 10 Barometro di Goethe
-15 punti)
-(idea: gruppo di problemi della PhysicsOlympiad - Thomas Hellerl)
-Con un barometro di Goethe, si possono misurare i cambiamenti di pressione dell'aria. Consiste in una nave
-chiuso in cima, che è pieno di aria nella parte superiore e di acqua nella parte inferiore. Questo
-la parte inferiore è collegata all'atmosfera attraverso un tubo riser verticale aperto in cima.
-La pressione dell'aria esterna, il livello dell'acqua nello sput del
-Barometro di cassa o di rissi. A temperatura ambiente costante, la variazione di pressione dell'aria $\Delta p$ è l'unica causa
-di un cambiamento del livello di acqua $\Delta h$ nel tubo riser.
-Considerate un semplice barometro Goethe, come mostrato nello schizzo. Le aree cross-sectionali del
-riser tube and of the vessel are $A = 0{,}30\ \text{cm}^2$ and $A_i = 20\ \text{cm}^2$, respectively. Al di sotto della pressione dell'aria
-$p = 1000$ hPa, la differenza tra i livelli di acqua nel tubo riser e il recipiente è
-$h = 3{,}0$ cm, e il volume di aria chiuso nel recipiente a pressione $p_i$ è $V_i = 100\ \text{cm}^3$. Il
-La pressione di vapore dell'acqua non deve essere presa in considerazione.
-Quando la pressione dell'aria aumenta di $\Delta p$, il livello dell'acqua nel tubo riser scende. Denote by $p'$, $V_i'$,
-$p_i'$ e $h'$ le quantità stabilite alla pressione dell'aria cambiata secondo la figura.
-(a) Photo of a Goethe barometer, CC BY-SA 3.0)
-$V_i$, $p_i$
-$V_i'$, $p_i'$
-$A_i$
-$A$
-$\Delta h < 0$
-$\Delta h_i > 0$
-$p$, $p'$, $\Delta p = p' - p > 0$
-$h$
-$h'$
-(b) Barometro Goethe semplice con sezioni incrociate costanti.
-Le frecce rosse indicano il spostamento a causa di un aumento di pressione.
-Fig. 8. Meteo e barometri
-10.a) Derivare una relazione tra il cambiamento di pressione dell'aria $\Delta p$ e il corrispondente cambiamento di livello dell'acqua $\Delta h$ nel tubo riser. Calcolare il valore del cambiamento di pressione dell'aria quando
-Il livello di acqua nel tubo riser scende di 1.0 cm. Use for the density of water
-$\rho = 1{,}00 \cdot 10^3\ \text{kg m}^{-3}$ e per l'accelerazione gravitazionale $g = 9{,}81\ \text{m s}^{-2}$. (cfr.
-10.b) Determina approssimativamente quanto grande sarebbe il cambiamento del livello dell'acqua nel tubo riser per lo stesso
-Cambiamento di pressione in un barometro di Goethe ridotto da un fattore 1:2. (4,0 p.)
-Nota: per $x \ll 1$ si può usare l'approssimazione $(1 - x)^n \approx 1 - n x$.
-53° IPhO 2023 - 2° Round Exam - Sample Solution - 07.12.2022
-Soluzione
-10.a)
-Calcoli e spiegazioni
-Per il volume di gas chiuso, la legge di Boyle e Mariotte si mantiene, dal momento che la temperatura del sistema è presunta essere costante.
-$$p_i \cdot V_i = p_i' \cdot V_i' .$$
-(10.1)
-La pressione del volume di aria interna è sempre composta dalla pressione dell'aria e dalla pressione idrostatica aggiuntiva della colonna d'acqua sopra il livello dell'acqua interna.
-$$(p + \rho g h) V_i = (p + \Delta p + \rho g (h + \Delta h - \Delta h_i)) V_i' .$$
-(10.2)
-Qui, per un aumento di pressione con $\Delta p > 0$, le variazioni di altezza sono $\Delta h < 0$ e
-$\Delta h_i > 0$. Il volume interno è ridotto esattamente dal volume del livello dell'acqua diminuito nel
-- Il tubo riser.
-$$(p + \rho g h) V_i = (p + \Delta p + \rho g (h + \Delta h - \Delta h_i)) (V_i + A \Delta h) .$$
-(10.3)
-Con il volume di conservazione dell'acqua incompressibile si segue che
-$$-\Delta h_i = \frac{A}{A_i} \Delta h .$$
-(10.4)
-Substitute into (10.3), one obtains
-$$(p + \rho g h) V_i = \left( p + \Delta p + \rho g \left( h + \Delta h + \frac{A}{A_i} \Delta h \right) \right) (V_i + A \Delta h) .$$
-(10.5)
-Solving for $\Delta p$ finally yields
-$$\Delta p = \frac{(p + \rho g h) V_i}{V_i + A \Delta h} - \left( p + \rho g h + \rho g \Delta h \right) \left( 1 + \frac{A}{A_i} \right) = (p + \rho g h) \left( \frac{1}{1 + \frac{A}{V_i} \Delta h} - 1 \right) - \rho g \Delta h \left( 1 + \frac{A}{A_i} \right) .$$
-(10.6)
-Con l'approssimazione $\frac{A}{A_i} = 0{,}015 \ll 1$ e $\frac{1}{1+x} \approx 1 - x$ per $x \ll 1$, uno ottiene
-$$\Delta p \approx -(p + \rho g h) \frac{A}{V_i} \Delta h - \rho g \Delta h \approx -\left( \frac{p \cdot A}{V_i} + \rho g \right) \Delta h .$$
-(10.7)
-In questo passo, si utilizza l'approssimazione $p \gg \rho g h$. Con (10.6)
-O (10.7), il valore per la differenza di pressione può essere determinato a
-$$\Delta p \approx 4{,}0\ \text{hPa} .$$
-(10.8)
-53° IPhO 2023 - 2° Round Exam - Sample Solution - 07.12.2022
-10.b)
-Calcoli e spiegazioni
-In espressione approssimativa (10.7), il quotiente $\frac{A}{V_i}$ è l'unico vessel rimanente
-parametri che influenzano la relazione tra pressione e altezza di cambiamento. Per un
-versione del barometro di Goethe ridotta di un fattore 2, $A$ è solo $\frac{1}{4}$ del
-il valore originale e $V_i$ solo $\frac{1}{8}$. Quindi il quotiente $\frac{A}{V_i}$ è quindi due volte più grande.
-Così, per il cambiamento di altezza $\Delta h_\text{skal}$ nel barometro di Goethe a scala, con l'aiuto di
-di (10.7), one obtains
-$$\Delta h_\text{skal} \approx -\frac{\Delta p}{2 \frac{p A}{V_i} + \rho g} \approx -0{,}57\ \text{cm} .$$
-(10.9)
-Grading - Barometro di Goethe
-Punti
-10.a)
-Utilizzo dell'equazione del gas (legge di Boyle e Mariotte) (10.1)
-1.0
-Contabilità della pressione idrostatica
-1.0
-Formulare il cambiamento di stato (10.3) with correct signs
-3.0
-Contabilità del volume di conservazione (10.5)
-1.0
-Substituzione e soluzione per $\Delta p$ (10.6)
-3.0
-Calcolatore del risultato (10.8) (exactly or approximately)
-2.0
-10.b)
-Recognizing that $\frac{A}{V_i}$ is the only relevant vessel parameter
-1.0
-Corretto scaling delle quantità geometriche
-2.0
-Calcolare l'altezza di aumento nel termometro scalato (10.9)
-1.0
-15.0
+Problema 10 Barometro di Goethe (15 punti) (Idea: gruppo di problemi delle Olimpiadi di Fisica - Thomas Hellerl) Con un barometro di Goethe si possono misurare le variazioni della pressione atmosferica. Esso consiste in un recipiente chiuso in alto, riempito d'aria nella parte superiore e d'acqua in quella inferiore. Questa parte inferiore è collegata all'atmosfera tramite un tubo di salita verticale aperto in alto. A causa delle variazioni della pressione atmosferica esterna, il livello dell'acqua nel "beccuccio" del barometro scende o sale. A temperatura ambiente costante, la variazione di pressione atmosferica $\Delta p$ è l'unica causa di una variazione del livello dell'acqua $\Delta h$ nel tubo di salita. Si consideri un semplice barometro di Goethe, come mostrato nello schizzo. Le aree della sezione trasversale del tubo di salita e del recipiente sono rispettivamente $A = 0{,}30\ \text{cm}^2$ e $A_i = 20\ \text{cm}^2$. A una pressione atmosferica di $p = 1000$ hPa, la differenza tra i livelli dell'acqua nel tubo di salita e nel recipiente è di $h = 3{,}0$ cm, e il volume d'aria racchiuso nel recipiente a una pressione di $p_i$ è $V_i = 100\ \text{cm}^3$. Non si deve tenere conto della pressione di vapore dell'acqua. Quando la pressione atmosferica aumenta di $\Delta p$, il livello dell'acqua nel tubo di salita scende. Si indichino con $p'$, $V_i'$, $p_i'$ e $h'$ le grandezze determinate alla pressione atmosferica variata, secondo la figura.
+(a) Foto di un barometro di Goethe, CC BY-SA 3.0)
+$V_i$, $p_i$ $V_i'$, $p_i'$ $A_i$ $A$ $\Delta h < 0$ $\Delta h_i > 0$ $p$, $p'$, $\Delta p = p' - p > 0$ $h$ $h'$
+(b) Barometro di Goethe semplice con sezioni trasversali costanti.
+Le frecce rosse indicano lo spostamento in seguito a un aumento di pressione. Fig. 8. Barometro a liquido o barometro di Goethe 10.a) Ricavare una relazione tra la variazione di pressione dell'aria $\Delta p$ e la corrispondente variazione del livello dell'acqua $\Delta h$ nel tubo risalitore. Calcolare il valore della variazione di pressione dell'aria quando il livello dell'acqua nel tubo risalitore diminuisce di 1,0 cm. Utilizzare, per la densità dell'acqua, $\rho = 1{,}00 \cdot 10^3\ \text{kg m}^{-3}$ e, per l'accelerazione di gravità, $g = 9{,}81\ \text{m s}^{-2}$. (11,0 punti) 10.b) Determinare approssimativamente quanto grande sarebbe la variazione del livello dell'acqua nel tubo risalitore per la stessa variazione di pressione in un barometro di Goethe ridotto in scala con fattore 1:2. (4,0 punti) Nota: per $x \ll 1$ si può utilizzare l'approssimazione $(1 - x)^n \approx 1 - n x$. 53ª IPhO 2023 - Esame del 2° turno - Soluzione di esempio - 07.12.2022 Soluzione 10.a) Calcoli e spiegazioni Per il volume di gas racchiuso vale la legge di Boyle e Mariotte, poiché si assume che la temperatura del sistema sia costante. $$p_i \cdot V_i = p_i' \cdot V_i' .$$ (10.1) La pressione del volume d'aria interno è sempre composta dalla pressione dell'aria e dalla pressione idrostatica aggiuntiva della colonna d'acqua sopra il livello interno dell'acqua. $$(p + \rho g h) V_i = (p + \Delta p + \rho g (h + \Delta h - \Delta h_i)) V_i' .$$ (10.2) Qui, per un aumento della pressione dell'aria pari a $\Delta p > 0$, le variazioni di altezza sono $\Delta h < 0$ e $\Delta h_i > 0$. Il volume interno si riduce esattamente del volume corrispondente alla diminuzione del livello dell'acqua nel tubo risalitore. $$(p + \rho g h) V_i = (p + \Delta p + \rho g (h + \Delta h - \Delta h_i)) (V_i + A \Delta h) .$$ (10.3) In virtù della conservazione del volume dell'acqua incomprimibile, ne segue che $$-\Delta h_i = \frac{A}{A_i} \Delta h .$$ (10.4) Sostituendo in (10.3), si ottiene $$(p + \rho g h) V_i = \left( p + \Delta p + \rho g \left( h + \Delta h + \frac{A}{A_i} \Delta h \right) \right) (V_i + A \Delta h) .$$ (10.5) Risolvendo rispetto a $\Delta p$, si ottiene infine $$\Delta p = \frac{(p + \rho g h) V_i}{V_i + A \Delta h} - \left( p + \rho g h + \rho g \Delta h \right) \left( 1 + \frac{A}{A_i} \right) = (p + \rho g h) \left( \frac{1}{1 + \frac{A}{V_i} \Delta h} - 1 \right) - \rho g \Delta h \left( 1 + \frac{A}{A_i} \right) .$$ (10.6) Con l'approssimazione $\frac{A}{A_i} = 0{,}015 \ll 1$ e $\frac{1}{1+x} \approx 1 - x$ per $x \ll 1$, si ottiene $$\Delta p \approx -(p + \rho g h) \frac{A}{V_i} \Delta h - \rho g \Delta h \approx -\left( \frac{p \cdot A}{V_i} + \rho g \right) \Delta h .$$ (10.7) Nel secondo passaggio è stata utilizzata inoltre l'approssimazione $p \gg \rho g h$. Con (10.6) o (10.7), il valore della differenza di pressione può essere determinato come $$\Delta p \approx 4{,}0\ \text{hPa} .$$ (10.8) 53ª IPhO 2023 - Esame del 2° turno - Soluzione di esempio - 07.12.2022 10.b) Calcoli e spiegazioni Nell'espressione approssimata (10.7), il quoziente $\frac{A}{V_i}$ è l'unico parametro del recipiente rimanente che influisce sulla relazione tra pressione e variazione di altezza. Per una versione del barometro di Goethe ridotta in scala con fattore 2, $A$ è solo $\frac{1}{4}$ del valore originale e $V_i$ è solo $\frac{1}{8}$. Pertanto, il quoziente $\frac{A}{V_i}$ risulta poi il doppio. Così, per la variazione di altezza $\Delta h_\text{skal}$ nel barometro di Goethe scalato, con l'ausilio di (10.7), si ottiene $$\Delta h_\text{skal} \approx -\frac{\Delta p}{2 \frac{p A}{V_i} + \rho g} \approx -0{,}57\ \text{cm} .$$ (10.9) Valutazione - Punti del barometro di Goethe 10.a) Utilizzando l'equazione dei gas (legge di Boyle e Mariotte) (10.1) 1.0 Tenendo conto della pressione idrostatica 1.0 Formulando la variazione di stato (10.3) con i segni corretti 3.0 Tenendo conto della conservazione del volume (10.5) 1.0 Sostituendo e risolvendo rispetto a $\Delta p$ (10.6) 3.0 Calcolando il risultato (10.8) (esattamente o approssimativamente) 2.0 10.b) Riconoscendo che $\frac{A}{V_i}$ è l'unico parametro rilevante del recipiente 1.0 Scalando correttamente le grandezze geometriche 2.0 Calcolando l'altezza di sollevamento nel termometro scalato (10.9) 1.0 15.0
 
 
 <!--fig:start-->
 ![[_attachments/53_IPhO_2023_2Rd_Aufgaben_Lsg_web/53_IPhO_2023_2Rd_Aufgaben_Lsg_web_p23_f13.png]]
-*Foto e schema Goethebarometro (Abb. 8)*
+*Foto e schema del barometro di Goethe (Fig. 8)*
 <!--fig:end-->
 
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Manometer (object)|Manometer]], [[Gas (object)|Gas]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Manometer (object)|Manometer]], [[Gas (object)|Gas]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.23](https://drive.google.com/file/d/1UjowBl2NmEisJn9N-RI0S3gXTW0fLVn9/view)

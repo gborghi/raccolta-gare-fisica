@@ -81,39 +81,39 @@ con $r$ = raggio della sezione e $a$ = lunghezza del cilindro.
 **Topic:** [[Magnetism]], [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Physical Modeling (metodo)|Physical Modeling]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Magnet (object)|Magnet]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Magnet (object)|Magnet]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1btDpMJcBYrR_j10hqAfKrA9W9skJQFue/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nyb4DQ5K4zhhFL7z9vF4HuePUoKkc8oA/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**(70 points)** Fix the magnet at one end of the wire by inserting it between the two contact sections; leave a fifty centimetres of wire hanging and attach it to the top of the wooden ruler by means of the metallic spring without cutting it; wrap the excess part on the ruler itself which must be supported to the table. If you let out only the part where the wire is suspended by the magnet, the whole thing will stay in balance.
+**(70 points)** Attach the magnet to one end of the wire by inserting the wire between the two contacting sections; let about fifty centimetres of wire hang down, and fasten the wire at the top of the wooden ruler using the metal clip without cutting it; wind the excess portion around the ruler itself, which should be resting on the table. If you leave only the part from which the wire with the magnet hangs protruding, the whole assembly will remain in equilibrium.
 
-**a.** Leaving the vertical wire, deflect the magnet from the equilibrium position of a small angle laterally, evaluating with the eye that it is within $10°$ ($\varphi \leq 10°$), and let it go. What's the swing time worth?
+**a.** Keeping the thread vertical, deflect the magnet laterally from its equilibrium position by a small angle, judging by eye that it is within $10°$ ($\varphi \leq 10°$), and let it go. What is the period of the oscillations?
 
-**b.** For $\varphi = 90°$, the torque due to the Earth's magnetic field would be maximum. What is its $M_{\max}$ value? Since the value of $B$ has an order of magnitude of $10^{-5}\ \text{T}$, what is the order of magnitude of $m_0$ in the International System (SI)?
+**b.** According to $\varphi = 90°$, the torque due to the Earth's magnetic field would be maximum. What is its value $M_{\max}$? Since the value of $B$ is of order $10^{-5}\ \text{T}$, what is the order of magnitude of $m_0$ in the International System of Units (SI)?
 
-> **Suggest:** attaches the aluminium scissor to the oscillating magnet with a little rubber; this is cylindrical, while the magnet is rather prism-shaped. It lets everything swing in the Earth's magnetic field. The oscillating system has the same magnetic momentum as the magnet, as aluminium does not alter it.
+**Suggestion:** Fasten the small aluminum rod to the oscillating magnet with a little adhesive putty; the rod is cylindrical, whereas the magnet is rather prism-shaped. Let the whole assembly oscillate in the Earth's magnetic field. The oscillating system has the same magnetic moment as the magnet, since the aluminum does not alter it.
 
-The useful formulae for this problem are:
+The formulas useful for this problem are:
 
 For small angles ($\varphi \leq 10°$):
 
 $$M = m_0\, B\, \varphi, \qquad T = 2\pi\sqrt{\frac{I}{m_0 B}}$$
 
-where $T$ is the period of oscillation and $I$ is the moment of inertia of the oscillating system. For a cylinder homogeneous with respect to the axis for the centre of mass perpendicular to the longitudinal axis:
+where $T$ is the period of the oscillations and $I$ is the moment of inertia of the oscillating system. For a homogeneous cylinder about the axis through the center of mass and perpendicular to the longitudinal axis:
 
 $$I_c = \frac{1}{4}\,m\!\left(r^2 + \frac{a^2}{3}\right)$$
 
-with $r$ = section radius and $a$ = cylinder length.
+with $r$ = radius of the cross-section and $a$ = length of the cylinder.
 
 ---
 
 **Topic:** [[Magnetism]], [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Physical Modeling (metodo)|Physical Modeling]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Magnet (object)|Magnet]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Magnet (object)|Magnet]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1btDpMJcBYrR_j10hqAfKrA9W9skJQFue/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nyb4DQ5K4zhhFL7z9vF4HuePUoKkc8oA/view)
 
@@ -143,11 +143,11 @@ with $r$ = section radius and $a$ = cylinder length.
 
 <div class="qlang-split" data-lang="en"></div>
 
-The magnet suspended from the wire can also oscillate vertically as a simple pendulum.
+**(45 points)** The magnet suspended from the thread can also oscillate in a vertical plane like a simple pendulum.
 
-**a.** Use the magnet alone, without a scissor, and set the equipment so that the oscillations produced by the steering torque and those of the commutator motor are the same frequency. If necessary, place a chair over two tables and place the reel on the floor of the chair. What changes have you made? Let the magnet go from the following initial position: $\varphi \neq 0$, $\theta = 0$. Also try from the initial situation: $\varphi = 0$, $\theta \neq 0$. What are you watching? What forms of energy are at stake?
+**a.** Use the magnet on its own, without the small rod, and arrange the apparatus so that the oscillations produced by the orienting torque and those of the pendular motion have the same frequency. If necessary, place a chair on two tables placed side by side and put the ruler on the surface of the chair. What changes did you make? Release the magnet starting from the following initial situation: $\varphi \neq 0$, $\theta = 0$. Also try starting from the initial situation: $\varphi = 0$, $\theta \neq 0$. What do you observe? What forms of energy are involved?
 
-**b.** In the case of negligible passive resistance, calculate the maximum value of $\theta$ corresponding to the initial situation: $\varphi = 10°$, $\theta = 0$.
+**b.** Assuming negligible passive resistances, calculate the maximum value of $\theta$ corresponding to the initial situation: $\varphi = 10°$, $\theta = 0$.
 
 ---
 

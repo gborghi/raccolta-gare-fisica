@@ -9,7 +9,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 2012 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 2012 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -82,7 +82,7 @@ Resolve subparagraphs (b) and (c) graphically and analytically.
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 2012 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 2012 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -176,7 +176,7 @@ Figure 1 shows the motion function $x(t)$ of a mobile phone, which is in $x = 0\
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 2012 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,object/block,object/spring"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 2012 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,object/block,object/spring,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -240,7 +240,7 @@ f) Calcolare il vettore velocità al punto $C$.
 
 g) Di quanto la massa $M$ comprime la molla?
 
-g) Di quanto la massa $M$ comprime la molla?
+h) Quanto raggiunge la massa $M$ dopo aver lasciato la primavera?
 
 **Dati:**
 
@@ -298,7 +298,9 @@ h) How far does mass $M$ travel after leaving the spring?
 **Objects:** [[Block (object)|Block]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1FeEQEzv2rdDu5cL4b_C2abwSnGHzTbFl/view)
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Argentina 2012 — Quesito 4" data-tags="kg/prova,paese/Argentina,comp/Argent"></span>
+
+
+<span class="atom-split" id="q04" data-atom="q04" data-title="Argentina 2012 — Quesito 4" data-tags="kg/prova,paese/Argentina,comp/Argent,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -355,7 +357,7 @@ Determina la densità di una foglia di carta (utilizza foglie di carta di massa 
 
 **Experimental Problem**
 
-For each task, write a brief report consisting of the following points:
+For each task, prepare a brief report consisting of the following points:
 - a) Objective
 - b) Description of the measurement method (diagram).
 - c) Measured values (tables, graphs, etc.).
@@ -363,8 +365,14 @@ For each task, write a brief report consisting of the following points:
 
 **Task 1**
 
-Determine the coefficient of static friction between a ruler and an eraser.
+Determine the coefficient of static friction between a ruler and a rubber band.
 
 **Task 2**
 
-Determine the density of a sheet of paper (use sheets of paper with known mass per square meter, for example $70\ \text{g/m}^2$).
+Determine the density of a sheet of paper (use sheets of paper with a known mass per square metre, for example $70\ \text{g/m}^2$).
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1FeEQEzv2rdDu5cL4b_C2abwSnGHzTbFl/view)

@@ -10,6 +10,9 @@ pdf: gare di altri paesi/India/biologia/INBO2020-Questions-en.pdf
 cluster: Meccanica
 n_problemi: '1'
 tags:
+  - topic/conservation-of-energy
+  - topic/oscillations-e-waves
+  - topic/special-relativity
   - kg/prova
   - anno/2020
   - paese/India

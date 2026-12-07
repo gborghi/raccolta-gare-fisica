@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2023 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Fisica Moderna,object/pendulum"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2023 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Fisica Moderna,object/pendulum,topic/newtonian-mechanics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -237,7 +237,7 @@ A partire da un certo istante, il treno si muove con velocità costante.
 
 f) Calcola in questo caso il periodo dell'oscillazione intorno alla posizione di equilibrio.
 
-1 Claire Tham et al., "Using a Simple Pendulum to Calculate the Distance Between Two Train Stations", The Physics Teacher 60, 748-751 (2022) https://doi.org/10.1119/5.0043205
+1 Claire Tham et al. "Using a Simple Pendulum to Calculate the Distance Between Two Train Stations", The Physics Teacher 60, 748-751 (2022) https://doi.org/10.1119/5.0043205
 
 P1. Soluzione
 
@@ -337,6 +337,10 @@ $\theta = 0$), come ci si aspettava.
 ![[_attachments/2023 34 OAF 2023 PRUEBA TEORICA/2023 34 OAF 2023 PRUEBA TEORICA_p4_f3.png]]
 *FBD pendolo con forza d'inerzia (Fig 3)*
 <!--fig:end-->
+**Topic:** [[Newtonian Mechanics]], [[Oscillations & Waves]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Pendulum (object)|Pendulum]]
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -475,10 +479,14 @@ $\theta = 0$), as expected.
 ![[_attachments/2023 34 OAF 2023 PRUEBA TEORICA/2023 34 OAF 2023 PRUEBA TEORICA_p4_f3.png]]
 *Free-body diagram of pendulum with inertial force (Fig 3)*
 <!--fig:end-->
+**Topic:** [[Newtonian Mechanics]], [[Oscillations & Waves]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Pendulum (object)|Pendulum]]
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2023 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Fisica Moderna,object/rope-string"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2023 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Fisica Moderna,object/rope-string,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -655,161 +663,126 @@ frecuencia.
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1UaxomltixM7jARUskPOIsQLA3pL8aVw6/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-P2. Einstein e il suo violino.
-Albert Einstein era appassionato di musica. A sei anni ha iniziato a
-suonare il violino e poi il pianoforte. Quando viaggiava, portava il suo violino.
-che chiamava "Lina", in attesa di qualche occasione per interpretare i suoi
-musicisti preferiti, da soli o in compagnia. Per immergersi nella musica
-ha giocato con gli amici scienziati, con i suoi vicini o con chiunque
-gli offrirebbe quella possibilità. Suonare il violino gli aiutava a pensare e al tempo stesso era
-una valvola di scarico quando si incollava lavorando alle sue teorie. Anche
-È possibile che la quantificazione delle frequenze caratteristiche delle onde
-La produzione di strumenti musicali a livello di
-l'intuizione di Einstein che l'energia dei fotoni è quantificata.
-Studiamo le onde stazionarie che si producono nelle corde del violino. Abbiamo messo al fianco di
-un violino un altoparlante con un generatore di frequenza variabile capace di produrre suoni armonici tra 500
-y 1500 Hz. Si osserva che la seconda corda (che quando il violino è affine corrisponde alla nota La)
-oscilla appreziatamente solo per le frequenze di 880 e 1320 Hz. La corda ha una lunghezza
-$L = 32{,}6\ \text{cm}$.
+P2. Einstein e il suo violino. Albert Einstein era un appassionato di musica. All'età di 6 anni iniziò a suonare il violino e in seguito il pianoforte. Quando viaggiava, di solito portava con sé il suo violino, che chiamava "Lina", in attesa di un'occasione per eseguire i brani dei suoi musicisti preferiti, da solo o in compagnia. Pur di immergersi nella musica, suonava con amici scienziati, con i vicini del suo ambiente o con chiunque gli offrisse quell'opportunità. Suonare il violino lo aiutava a pensare e al tempo stesso era una valvola di sfogo quando restava bloccato nel lavoro sulle sue teorie. È persino possibile che la "quantificazione" delle frequenze, caratteristica delle onde stazionarie che si generano negli strumenti musicali, abbia influenzato l'intuizione di Einstein secondo cui l'energia dei fotoni è quantizzata. Studieremo le onde stazionarie che si generano sulle corde del violino. Accanto a un violino collociamo un altoparlante dotato di un generatore di frequenza variabile in grado di produrre suoni armonici tra 500 e 1500 Hz. Osserviamo che la seconda corda (che, quando il violino è accordato, corrisponde alla nota La) oscilla in modo apprezzabile solo alle frequenze di 880 e 1320 Hz. La corda ha una lunghezza $L = 32{,}6\ \text{cm}$.
 
-Sulla base di questi dati,
+A partire da questi dati,
 
-a) Determina e calcola la velocità, $v$, di diffusione delle onde trasversali nella corda del violino.
+a) Determina e calcola la velocità, $v$, di propagazione delle onde trasversali sulla corda del violino.
 
-b) Si produrrebbe un oscillazione apprezzabile della corda per una frequenza inferiore a 500 Hz? Spiega
-- Perché?
+b) Si verificherebbe un'oscillazione apprezzabile della corda per qualche frequenza inferiore a 500 Hz? Spiega.
+perché.
 
-La velocità di diffusione delle onde trasversali in una corda tensa dipende dalla densità lineare
-di massa $\mu$ della corda (massa per unità di lunghezza) e di tensione $T$. La forma di questa dipendenza è una
-di cui sopra:
+La velocità di propagazione delle onde trasversali in una corda tesa dipende dalla densità lineare di massa $\mu$ della corda (massa per unità di lunghezza) e dalla sua tensione $T$. La forma di questa dipendenza è una delle quattro seguenti:
 
 i) $\quad v = \sqrt{\dfrac{\mu}{T}}$
 
 ii) $\quad v = \sqrt{\dfrac{1}{\mu T}}$
 
-(iii) $\quad v = \sqrt{\dfrac{T}{\mu}}$
+iii) $\quad v = \sqrt{\dfrac{T}{\mu}}$
 
 iv) $\quad v = \sqrt{\mu T}$
 
-c) Sulla base dell'omogeneità di dimensioni delle formule fisiche, indicare ragionevolmente quale di esse sia
-Queste espressioni sono le uniche giuste.
+c) Basandoti sull'omogeneità delle dimensioni delle formule fisiche, indica in modo motivato quale di
+Questa espressione è l'unica corretta.
 
-La seconda corda del violino ha un diametro $D = 0{,}76\ \text{mm}$ e una densità di massa per unità di
-volume medio $\rho = 5{,}93\ \text{g/cm}^3$.
+La seconda corda del violino ha un diametro $D = 0{,}76\ \text{mm}$ e una densità di massa per unità di volume media $\rho = 5{,}93\ \text{g/cm}^3$.
 
-d) Calcola la tensione alla quale è sottoposta la corda del violino.
+d) Calcola la tensione a cui è sottoposta la corda del violino.
 
-Si osserva che i ventri (antinodi) dell'onda stazionaria che si produce a 880 Hz hanno un
-amplitudine di oscillazione $A = 12{,}7\ \text{mm}$. Prendiamo $t = 0$ nel momento in cui la corda passa attraverso la sua posizione di
-equilibrio,
+Se si osserva che i ventri (antinodi) dell'onda stazionaria che si produce a 880 Hz hanno un'ampiezza di oscillazione $A = 12{,}7\ \text{mm}$. Si prende $t = 0$ nell'istante in cui la corda passa per la sua posizione di equilibrio,
 
 e) Scrivi l'equazione dell'onda stazionaria, in unità SI.
 
-f) Scrivere l'equazione della velocità massima di vibrazione $v_t$ di qualsiasi punto della corda. Determina
-il suo valore per un punto situato a $x = \lambda/2$ di un'estremità della corda, la cui lunghezza è $\lambda$
-- Come?
+f) Scrivi l'equazione della velocità massima $v_t$ di vibrazione di qualsiasi punto della corda. Determina il suo valore per un punto situato a una distanza $x = \lambda/2$ da un'estremità della corda, essendo $\lambda$ la lunghezza d'onda.
 
 P2. Soluzione
 
-a) La corda oscilla notevolmente quando il suono prodotto dal altoparlante corrisponde a una delle seguenti condizioni:
-frequenze che possono generare onde stazionarie nella corda. Questo avviene per due frequenze
-in seguito, $f_n = 880$ Hz e $f_{n+1} = 1320$ Hz. Anche se non sappiamo il valore di $n$, deve essere rispettato,
+a) La corda oscillerà in modo apprezzabile quando il suono prodotto dall'altoparlante corrisponderà a uno dei
+Frequenze che possono generare onde stazionarie nella corda. Ciò accade per due frequenze consecutive, $f_n = 880$ Hz e $f_{n+1} = 1320$ Hz. Sebbene non conosciamo il valore di $n$, deve valere,
 
 $$\left.\begin{aligned} f_n &= n\,\frac{v}{2L} \\ f_{n+1} &= (n+1)\,\frac{v}{2L} \end{aligned}\right\} \quad (1)$$
 
-Quindi, se si toglie $n$ dalla prima equazione,
+Isoliamo $n$ dalla prima equazione,
 
 $$n = \frac{2L}{v}\,f_n \quad (2)$$
 
-e sostituiremo la seconda
+e sostituiamo nella seconda
 
 $$f_{n+1} = f_n + \frac{v}{2L} \;\Rightarrow\; v = 2L(f_{n+1} - f_n) = 286{,}9\ \text{m/s} \quad (3)$$
 
-b) Nella equazione (2) sostituiremo la velocità ottenuta,
+b) Nell'equazione (2) sostituiamo la velocità ottenuta,
 
 $$n = \frac{f_n}{f_{n+1} - f_n} = 2 \quad (4)$$
 
-che significa che viene attivato il modo $n = 2$ per una frequenza $f_2 = 880$ Hz e il modo $n + 1 = 3$ per
-una frequenza $f_3 = 1320$ Hz. Quindi, il modo fondamentale ($n = 1$) sarà eccitato per una frequenza
+Ciò significa che il modo $n = 2$ viene eccitato a una frequenza di $f_2 = 880$ Hz e il modo $n + 1 = 3$ a una frequenza di $f_3 = 1320$ Hz. Pertanto, il modo fondamentale ($n = 1$) sarà eccitato a una frequenza
 
 $$f_1 = \frac{v}{2L} = 440\ \text{Hz} \quad (5)$$
 
-che corrisponde alla nota La.
+che è quella corrispondente alla nota La.
 
-c) Usando l'analisi dimensionale possiamo determinare quale delle quattro equazioni sia corretta. En el
-Il lato sinistro delle quattro è la velocità. Le sue dimensioni fisiche sono
+c) Utilizzando l'analisi dimensionale, possiamo determinare quale delle quattro equazioni è quella corretta. Nel
+Sul lato sinistro dei quattro compare la velocità. Le sue dimensioni fisiche sono
 
 $$[v] = \frac{[L]}{[T]} \quad (6)$$
 
-Le dimensioni fisiche della densità di massa per unità di lunghezza $\mu$ sono:
+Le dimensioni fisiche della densità di massa per unità di lunghezza $\mu$ sono
 
 $$[\mu] = \frac{[M]}{[L]} \quad (7)$$
 
-e quelle della tensione (considerando che è una forza, e quindi ha dimensioni di massa per
-accelerazione),
+e quelle della tensione (considerando che è una forza e che pertanto ha le dimensioni di massa per accelerazione),
 
 $$[T] = [M]\frac{[L]}{[T]^2} \quad (8)$$
 
-Considerando le equazioni (7) e (8), le dimensioni del termine a sinistra di ciascuna di
-le espressioni di $v$ sono
+Tenendo conto delle equazioni (7) e (8), le dimensioni del termine a sinistra di ciascuna delle espressioni di $v$ sono
 
 i) $\quad \sqrt{\dfrac{[\mu]}{[T]}}$
 
 ii) $\quad \sqrt{\dfrac{1}{[\mu][T]}}$
 
-(iii) $\quad \sqrt{\dfrac{[T]}{[\mu]}} = \dfrac{[L]}{[T]}$
+iii) $\quad \sqrt{\dfrac{[T]}{[\mu]}} = \dfrac{[L]}{[T]}$
 
 iv) $\quad \sqrt{[\mu][T]} \quad (9)$
 
-Poiché le dimensioni devono coincidere nei due termini dell'equazione, l'equazione corretta è
+Poiché le dimensioni devono coincidere nei due membri dell'equazione, l'equazione corretta è
 
 $$\text{iii)} \quad v = \sqrt{\frac{T}{\mu}} \quad (10)$$
 
-d) L'espressione (10) consente di chiarire la tensione,
+d) A partire dall'espressione (10), possiamo isolare la tensione,
 
 $$T = \mu \cdot v^2 \quad (11)$$
 
-La densità di massa per unità di volume $\rho$ e la densità di massa per unità di lunghezza $\mu$ sono
-connessi alla sezione $S$ della corda, in modo che
+La densità di massa per unità di volume $\rho$ e la densità di massa per unità di lunghezza $\mu$ sono correlate alla sezione $S$ della corda, in modo che
 
 $$\mu = \rho \cdot S \;\Rightarrow\; \mu = \rho \cdot \pi\left(\frac{D}{2}\right)^2 \quad (12)$$
 
-Substituendo nell'equazione (11) si ottiene
+Sostituendo nell'equazione (11) si ottiene
 
 $$T = \pi\rho\left(\frac{D}{2}\right)^2 v^2 \;\Rightarrow\; T = 221{,}4\ \text{N} \quad (13)$$
 
-e) La corda del violino è tenuta per le sue estremità, quindi tali estremità sono a riposo, e quindi
-Sono nodi dell'onda stazionaria. Prendendo $x = 0$ all'estremo sinistro, l'equazione dell'onda
-Stazionaria è
+e) La corda del violino è fissata alle estremità, per cui tali estremità sono in quiete, e quindi
+sono nodi dell'onda stazionaria. Prendendo $x = 0$ all'estremità sinistra, l'equazione dell'onda stazionaria è
 
 $$y(x,t) = A\,\text{sen}\,Kx\;\text{sen}(\omega t + \phi_0) \quad (14)$$
 
-Il valore di
-$\phi_0$ si ottiene dalla situazione iniziale. In $t=0$ la corda è in posizione di equilibrio,
-$y(x,0) = 0$, in modo che
+Il valore di $\phi_0$ si ottiene dalla situazione iniziale. In $t=0$ la corda si trova nella sua posizione di equilibrio, $y(x,0) = 0$, cosicché
 
 $$0 = A\,\text{sen}\,Kx\;\text{sen}\,\phi_0 \quad (15)$$
 
-Come
-$A \neq 0$ e, in generale,
-$\text{sen}\,Kx \neq 0$ (solo zero nei nodi), si deduce che
+Poiché $A \neq 0$ e, in generale, $\text{sen}\,Kx \neq 0$ (sono nulli solo nei nodi), si deduce che
 
 $$\text{sen}\,\phi_0 = 0 \;\Rightarrow\; \phi_0 = \begin{cases} 0 \\ \pi\ \text{rad} \end{cases} \quad (16)$$
 
-Poiché l'esercizio non ci dà più informazioni, possiamo scegliere tra le due, quindi
-Prendiamo la più semplice,
-$\phi_0 = 0$.
-I valori di $K$ e $\omega$ vengono dati da
+Poiché l'esercizio non ci fornisce ulteriori informazioni, possiamo scegliere una qualsiasi delle due, per cui prendiamo la più semplice, $\phi_0 = 0$. I valori di $K$ e $\omega$ sono dati da
 
 $$K = \frac{2\pi}{\lambda} = \frac{2\pi}{v}\,f \approx 2\pi\cdot 3\ \text{rad/m}, \qquad \omega = 2\pi f = 1760\pi\ \text{rad/s} \quad (17)$$
 
-Quindi
+cosicché
 
 $$y(x,t) = 12{,}7\cdot 10^{-3}\,\text{sen}\left(2\pi\cdot 3\,x\right)\text{sen}(1760\pi t)\ \text{m} \quad (18)$$
 
@@ -817,203 +790,164 @@ f) La velocità di vibrazione trasversale dei punti della corda è determinata d
 
 $$v_t(x,t) = \frac{\mathrm{d}\,y(x,t)}{\mathrm{d}t} = \frac{\mathrm{d}\left[A\,\text{sen}\,Kx\;\text{sen}\,\omega t\right]}{\mathrm{d}t} = A\omega\,\text{sen}\,Kx\;\cos\omega t \quad (19)$$
 
-La velocità trasversale massima si verificherà quando:
-$\cos\omega t = 1$, cioè:
+La velocità trasversale massima si verificherà quando $\cos\omega t = 1$, cioè
 
 $$v_{t\,\text{max}}(x) = A\omega\,\text{sen}\,Kx \quad (20)$$
 
-Quindi
+in modo che
 
 $$v_{t\,\text{max}}\!\left(x = \frac{\lambda}{2}\right) = A\omega\,\text{sen}\left(K\frac{\lambda}{2}\right) = A\omega\,\text{sen}\,\pi = 0 \quad (21)$$
 
-Come ci si aspetterebbe, dato che nella posizione $x = \lambda/2$ appare un nodo di oscillazione per quella
-frequenza.
+Come ci si poteva aspettare, poiché nella posizione $x = \lambda/2$ compare un nodo di oscillazione per quella frequenza.
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1UaxomltixM7jARUskPOIsQLA3pL8aVw6/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-P2. Einstein and his violin.
-Albert Einstein was a passionate musician. At the age of six he began to
-playing the violin and later the piano. When I was traveling, I used to bring his violin.
-I called her "Lina", waiting for some opportunity to play her
-favorite musicians, solo or in company. So you can immerse yourself in music.
-He played with friends scientists, neighbors around him or anyone else who
-I'd give him that chance. Playing the violin helped him think and at the same time it was
-an exhaust valve when he was working on his theories. Even the
-It is possible that the quantification of characteristic frequencies of waves
-The use of the instrument in the production of musical instruments
-Einstein's intuition that the energy of photons is quantified.
-We're going to study the stationary waves that occur in the strings of the violin. We put it next to
-a violin a speaker with a variable frequency generator capable of producing harmonic sounds between 500
-y 1500 Hz. We notice that the second string (which when the violin is tuned corresponds to the note La)
-It only oscillates appreciably for the frequencies of 880 and 1320 Hz. The string has a length
-$L = 32{,}6\ \text{cm}$.
+P2. Einstein and His Violin. Albert Einstein was a passionate music lover. At the age of 6, he began playing the violin and later the piano. When he traveled, he would usually take his violin, which he called "Lina," with him, awaiting an opportunity to perform the works of his favorite composers, whether alone or in company. In order to immerse himself in music, he would play with fellow scientists, with neighbors in his vicinity, or with anyone who offered him that opportunity. Playing the violin helped him think and at the same time served as an outlet when he got stuck working on his theories. It is even possible that the "quantization" of frequencies characteristic of the standing waves produced in musical instruments influenced Einstein's intuition that photon energy is quantized. Let us study the standing waves produced in the violin strings. We place a speaker with a variable-frequency generator next to a violin; the generator is capable of producing harmonic sounds between 500 and 1500 Hz. We observe that the second string (which, when the violin is tuned, corresponds to the note A) oscillates appreciably only at frequencies of 880 and 1320 Hz. The string has a length of $L = 32{,}6\ \text{cm}$.
 
-Based on this data,
+Based on these data,
 
-(a) Determine and calculate the speed, $v$, of propagation of the cross-wave waves on the violin string.
+a) Determine and calculate the propagation speed, $v$, of transverse waves in the violin string.
 
-(b) Would there be a noticeable oscillation of the string at any frequency below 500 Hz? Explain
-Why?
+b) Would the string exhibit appreciable oscillation at any frequency below 500 Hz? Explain.
+Why.
 
-The speed of propagation of transverse waves in a tense string depends on the linear density
-The value of the wire shall be the sum of the values of the wire's mass $\mu$ (mass per unit length) and its voltage $T$. The form of this dependence is a
-of the following four:
+The propagation speed of transverse waves in a taut string depends on the linear mass density $\mu$ of the string (mass per unit length) and on its tension $T$. The form of this dependence is one of the following four:
 
 i) $\quad v = \sqrt{\dfrac{\mu}{T}}$
 
 ii) $\quad v = \sqrt{\dfrac{1}{\mu T}}$
 
-(iii) $\quad v = \sqrt{\dfrac{T}{\mu}}$
+iii) $\quad v = \sqrt{\dfrac{T}{\mu}}$
 
 iv) $\quad v = \sqrt{\mu T}$
 
-(c) Based on the homogeneity of dimensions of the physical formulas, reasonably indicate which of the following:
-These expressions are the only correct ones.
+c) Based on the dimensional homogeneity of physical formulas, state with reasoning which one of
+Among these expressions, this one is the only correct one.
 
-The second string of the violin has a diameter $D = 0{,}76\ \text{mm}$ and a mass density per unit of
-The average volume is $\rho = 5{,}93\ \text{g/cm}^3$.
+The second string of the violin has a diameter of $D = 0{,}76\ \text{mm}$ and an average mass density per unit volume of $\rho = 5{,}93\ \text{g/cm}^3$.
 
-(d) Calculate the tension to which the violin string is subjected.
+d) Calculate the tension to which the violin string is subjected.
 
-It is observed that the ventricles (anthenoids) of the stationary wave occurring at 880 Hz have a
-amplitud de oscilación $A = 12{,}7\ \text{mm}$. We take $t = 0$ the moment the string passes through its position of
-the balance,
+It is observed that the antinodes of the standing wave produced at 880 Hz have an oscillation amplitude of $A = 12{,}7\ \text{mm}$. We take $t = 0$ at the instant when the string passes through its equilibrium position,
 
-(e) Write the equation of the stationary wave, in SI units.
+e) Write the equation of the standing wave in SI units.
 
-(f) Write the equation of the maximum vibration speed $v_t$ of any point on the rope. Determine
-its value for a point located at a distance $x = \lambda/2$ from one end of the rope, being $\lambda$ the length
-I'm going to be a wave.
+f) Write the equation for the maximum velocity $v_t$ of vibration of any point on the string. Determine its value for a point located at a distance $x = \lambda/2$ from one end of the string, where $\lambda$ is the wavelength.
 
 P2. Solution
 
-(a) The string shall oscillate appreciably when the sound produced by the speaker corresponds to one of the following:
-frequencies that can generate stationary waves on the string. This is happening for two frequencies.
-consecutivas, $f_n = 880$ Hz y $f_{n+1} = 1320$ Hz. Although we do not know the value of $n$, it must be met,
+a) The string will oscillate appreciably when the sound produced by the speaker corresponds to one of the
+Frequencies that can produce standing waves in the string. This occurs for two consecutive frequencies, $f_n = 880$ Hz and $f_{n+1} = 1320$ Hz. Although we do not know the value of $n$, it must be satisfied,
 
 $$\left.\begin{aligned} f_n &= n\,\frac{v}{2L} \\ f_{n+1} &= (n+1)\,\frac{v}{2L} \end{aligned}\right\} \quad (1)$$
 
-We cleared $n$ from the first equation,
+We isolate $n$ from the first equation,
 
 $$n = \frac{2L}{v}\,f_n \quad (2)$$
 
-And we replace it with the second.
+and we substitute in the second
 
 $$f_{n+1} = f_n + \frac{v}{2L} \;\Rightarrow\; v = 2L(f_{n+1} - f_n) = 286{,}9\ \text{m/s} \quad (3)$$
 
-(b) In equation (2), we substitute the obtained velocity,
+b) In equation (2), we substitute the obtained velocity,
 
 $$n = \frac{f_n}{f_{n+1} - f_n} = 2 \quad (4)$$
 
-This means that the $n = 2$ mode is triggered for a frequency $f_2 = 880$ Hz and the $n + 1 = 3$ mode is triggered for
-a frequency $f_3 = 1320$ Hz. Therefore, the fundamental mode ($n = 1$) will be excited for a frequency
+This means that the $n = 2$ mode is excited at a frequency of $f_2 = 880$ Hz, and the $n + 1 = 3$ mode is excited at a frequency of $f_3 = 1320$ Hz. Therefore, the fundamental mode ($n = 1$) will be excited at a frequency
 
 $$f_1 = \frac{v}{2L} = 440\ \text{Hz} \quad (5)$$
 
-which is the corresponding one to the note La.
+What is the one corresponding to the note La?
 
-c) Using dimensional analysis we can determine which of the four equations is correct. En el
-The left side of the four shows the speed. Its physical dimensions are
+c) Using dimensional analysis, we can determine which of the four equations is correct. In the
+On the left side of the four, the velocity appears. Its physical dimensions are
 
 $$[v] = \frac{[L]}{[T]} \quad (6)$$
 
-The physical dimensions of the mass density per unit length $\mu$ are
+The physical dimensions of mass density per unit length $\mu$ are
 
 $$[\mu] = \frac{[M]}{[L]} \quad (7)$$
 
-And the voltage (considering that it's a force, and therefore has mass dimensions per
-the acceleration),
+and those of tension (considering that it is a force and therefore has the dimensions of mass times acceleration),
 
 $$[T] = [M]\frac{[L]}{[T]^2} \quad (8)$$
 
-Taking into account the equations (7) and (8), the dimensions of the left term of each of the
-the expressions of $v$ are
+Taking equations (7) and (8) into account, the dimensions of the term on the left-hand side of each of the expressions for $v$ are
 
 i) $\quad \sqrt{\dfrac{[\mu]}{[T]}}$
 
 ii) $\quad \sqrt{\dfrac{1}{[\mu][T]}}$
 
-(iii) $\quad \sqrt{\dfrac{[T]}{[\mu]}} = \dfrac{[L]}{[T]}$
+iii) $\quad \sqrt{\dfrac{[T]}{[\mu]}} = \dfrac{[L]}{[T]}$
 
 iv) $\quad \sqrt{[\mu][T]} \quad (9)$
 
-Since the dimensions must match both terms of the equation, the correct equation is
+Since the dimensions must match in the two terms of the equation, the correct equation is
 
 $$\text{iii)} \quad v = \sqrt{\frac{T}{\mu}} \quad (10)$$
 
-(d) From the expression (10) we can clear the voltage,
+d) Starting from expression (10), we can isolate the voltage,
 
 $$T = \mu \cdot v^2 \quad (11)$$
 
-The mass density per unit volume $\rho$ and the mass density per unit length $\mu$ are
-related to the $S$ section of the rope, so that
+The mass density per unit volume $\rho$ and the mass density per unit length $\mu$ are related to the cross-section $S$ of the string, such that
 
 $$\mu = \rho \cdot S \;\Rightarrow\; \mu = \rho \cdot \pi\left(\frac{D}{2}\right)^2 \quad (12)$$
 
-Substituting in equation (11) is obtained
+Substituting into equation (11) gives
 
 $$T = \pi\rho\left(\frac{D}{2}\right)^2 v^2 \;\Rightarrow\; T = 221{,}4\ \text{N} \quad (13)$$
 
-(e) The violin string is held by its ends, so that those ends are at rest, and therefore
-They're nodes in the stationary wave. Taking $x = 0$ at the left end, the wave equation
-stationary is
+e) The violin string is held at its ends, so those ends are at rest, and therefore
+They are nodes of the standing wave. Taking $x = 0$ at the left end, the equation of the standing wave is
 
 $$y(x,t) = A\,\text{sen}\,Kx\;\text{sen}(\omega t + \phi_0) \quad (14)$$
 
-The value of
-$\phi_0$ is obtained from the initial situation. In $t=0$ the string is in its equilibrium position,
-$y(x,0) = 0$, so that
+The value of $\phi_0$ is obtained from the initial situation. In $t=0$, the string is in its equilibrium position, $y(x,0) = 0$, so
 
 $$0 = A\,\text{sen}\,Kx\;\text{sen}\,\phi_0 \quad (15)$$
 
-As
-$A \neq 0$ and generally
-$\text{sen}\,Kx \neq 0$ (only zero at the nodes), it follows that
+Since $A \neq 0$ and, in general, $\text{sen}\,Kx \neq 0$ (which is zero only at the nodes), it follows that
 
 $$\text{sen}\,\phi_0 = 0 \;\Rightarrow\; \phi_0 = \begin{cases} 0 \\ \pi\ \text{rad} \end{cases} \quad (16)$$
 
-Since the exercise does not give us any more information, we can choose either, so
-We take the simplest one,
-$\phi_0 = 0$.
-The values of $K$ and $\omega$ are given by
+Since the exercise does not give us any more information, we can choose either of the two, so we take the simpler one, $\phi_0 = 0$. The values of $K$ and $\omega$ are given by
 
 $$K = \frac{2\pi}{\lambda} = \frac{2\pi}{v}\,f \approx 2\pi\cdot 3\ \text{rad/m}, \qquad \omega = 2\pi f = 1760\pi\ \text{rad/s} \quad (17)$$
 
-So that
+so that
 
 $$y(x,t) = 12{,}7\cdot 10^{-3}\,\text{sen}\left(2\pi\cdot 3\,x\right)\text{sen}(1760\pi t)\ \text{m} \quad (18)$$
 
-(f) The transverse vibration velocity of the points of the rope is determined by
+f) The transverse vibration velocity of the points of the string is determined by
 
 $$v_t(x,t) = \frac{\mathrm{d}\,y(x,t)}{\mathrm{d}t} = \frac{\mathrm{d}\left[A\,\text{sen}\,Kx\;\text{sen}\,\omega t\right]}{\mathrm{d}t} = A\omega\,\text{sen}\,Kx\;\cos\omega t \quad (19)$$
 
-The maximum transverse speed shall occur when
-$\cos\omega t = 1$, that is to say,
+The maximum transverse velocity will occur when $\cos\omega t = 1$, that is,
 
 $$v_{t\,\text{max}}(x) = A\omega\,\text{sen}\,Kx \quad (20)$$
 
-So that
+so that
 
 $$v_{t\,\text{max}}\!\left(x = \frac{\lambda}{2}\right) = A\omega\,\text{sen}\left(K\frac{\lambda}{2}\right) = A\omega\,\text{sen}\,\pi = 0 \quad (21)$$
 
-As expected, given that in the position $x = \lambda/2$ there is a oscillation node for that
-frequency.
+As expected, since an oscillation node for that frequency appears at position $x = \lambda/2$.
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1UaxomltixM7jARUskPOIsQLA3pL8aVw6/view)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2023 — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Fisica Moderna,object/mirror"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2023 — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Fisica Moderna,object/mirror,topic/special-relativity,topic/nuclear-e-particle-physics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -1175,151 +1109,104 @@ $$h = h_0 + s = 6870\ \text{m}$$
 
 <div class="qlang-split" data-lang="it"></div>
 
-P3. Einstein e la velocità della luce.
-Nella sua visita a Saragoza, Einstein ha tenuto due conferenze presso il Paraninfo dell'Università. La prima
-di queste le dedicò a esporre la sua teoria della Relatività Speciale. Uno dei più importanti postulati di
-Questa teoria è che la velocità della luce nel vuoto, $c$, è costante e indipendente dal movimento relativo
-tra emittente, ricevente e osservatore. Con un semplice esperimento mentale possiamo dedurre alcune delle
-Le conseguenze di tale pretesa.
-Considera un treno in movimento a velocità continua $v$. Una
-giovane studente di fisica che si imbarca in treno (Fig. 1) osserva
-che emette un impulso di luce da un foco situato sul suolo verso
-uno specchio posto sul tetto del treno, ad un'altezza $L$ dal
-il terreno, così la luce si riflette e ritorna al fuoco.
+P3. Einstein e la velocità della luce. Durante la sua visita a Saragozza, Einstein tenne due conferenze nell'Auditorium Magno dell'Università. La prima di esse la dedicò a esporre la sua teoria della Relatività Speciale. Uno dei postulati più importanti di questa teoria è che la velocità della luce nel vuoto, $c$, è costante e indipendente dal moto relativo tra emettitore, ricevitore e osservatori. Con un semplice esperimento mentale possiamo dedurre alcune delle conseguenze di tale postulato. Si consideri un treno in movimento a velocità costante $v$. Una giovane studentessa di fisica che viaggia a bordo del treno (Fig. 1) osserva che un impulso di luce viene emesso da una sorgente posta sul pavimento verso uno specchio collocato sul soffitto del treno, a un'altezza $L$ dal pavimento, in modo che la luce si rifletta e torni alla sorgente.
 
 a) Calcola il tempo
-$\Delta t$ que, desde el punto de vista de la
-studente, il polso dura da quando esce dal fuoco fino a quando
-Torna allo stesso.
+$\Delta t$ che, dal punto di vista dell'studente, il polso impiega tempo dal momento in cui esce dal fuoco fino a quando vi ritorna.
 
-Un suo compagno, che sta guardando il treno passare, osserva che
-La luce descrive un percorso diverso (Fig. 2), anche se secondo il
-postulato da Einstein, la velocità della luce, $c$, è la stessa per lui
-che quella che guarda la sua compagna sul treno. Per lui, quindi, il
-pulso ci vorrà un po '
-$\Delta t_0 > \Delta t$ en volver al foco.
+Un suo compagno, che sta guardando il treno passare, osserva che la luce descrive una traiettoria diversa (Fig. 2), sebbene, secondo il postulato di Einstein, la velocità della luce, $c$, sia per lui la stessa di quella osservata dalla sua compagna sul treno. Pertanto, per lui, l'impulso impiegherà un tempo $\Delta t_0 > \Delta t$ per tornare al fuoco.
 
-b) Calcolazione in base al tempo
-$\Delta t_0$ la distanza $D$ percorsa
-la luce dal foco allo specchio dal punto di vista del
-studente in riposo.
+b) Calcola in funzione del tempo
+$\Delta t_0$ la distanza $D$ che la luce percorre dalla sorgente allo specchio dal punto di vista dello studente a riposo.
 
 c) Calcola, in funzione di $v$, $c$ e $L$, il tempo
-$\Delta t_0$ que, desde el punto de vista del estudiante en reposo, tarda
-il polso dal momento in cui esce dal fuoco fino a quando ritorna al suo stesso.
+$\Delta t_0$ quanto tempo, dal punto di vista dello studente in quiete, impiega l'impulso dal momento in cui esce dal fuoco fino a quando vi ritorna.
 
-d) Espresso
-$\Delta t$ in funzione del
-$\Delta t_0$.
+d) Espressa
+$\Delta t$ in funzione di $\Delta t_0$.
 
-L'espressione
-che hai ottenuto in d) corrisponde alla dilatazione temporale
-Relativista: un orologio in movimento si ritardano rispetto ad un altro in riposo.
-Questo effetto permette di raggiungere la superficie della Terra particelle come i pioni carichi
-$\pi^\pm$, che
-si producono nelle alte strati dell'atmosfera dal costante bombardamento di particelle cariche
-(principalmente protoni e nuclei di atomi più pesanti) che arrivano dallo spazio esterno, noti
-Come i raggi cosmici. I pioni in riposo hanno una vita media di 25 ns prima di disintegrarsi.
-In altre particelle, quindi non avrebbero avuto il tempo di raggiungere la superficie terrestre. Tuttavia,
-Grazie alla dilatazione temporale che si verifica quando si osservano muoversi a grande velocità, sono stati
-I primi sono stati rilevati nel 1947 al Laboratorio di Fisica dei Raggi Cosmici di Chacaltaya (Bolivia),
-situato a 5200 m sul livello del mare. Supponiamo che i pioni viaggiino nell'atmosfera a una velocità
-costante
-$v$ vicino a quella della luce,
-$v = 0{,}99999c$.
+L'espressione che hai ottenuto in d) corrisponde alla dilatazione temporale relativistica: un orologio in movimento rimane indietro rispetto a un altro che è in quiete. Questo effetto consente a particelle come i pioni carichi $\pi^\pm$ di raggiungere la superficie della Terra; tali pioni si producono negli strati alti dell'atmosfera a causa del bombardamento costante da parte di particelle cariche (principalmente protoni e nuclei di atomi più pesanti) che provengono dallo spazio esterno e sono note come raggi cosmici. I pioni a riposo hanno un tempo di vita media di 25 ns prima di disintegrarsi in altre particelle, per cui difficilmente avrebbero il tempo di raggiungere la superficie terrestre. Tuttavia, grazie alla dilatazione temporale che si verifica quando vengono osservati in movimento a grande velocità, essi poterono essere rilevati per la prima volta nel 1947 presso il Laboratorio di Fisica dei Raggi Cosmici di Chacaltaya (Bolivia), situato a 5200 m sul livello del mare. Supponiamo che i pioni viaggino attraverso l'atmosfera a una velocità costante $v$ prossima a quella della luce, $v = 0{,}99999c$.
 
-e) Determina il tempo di vita medio dei pignoni a tale velocità che un osservatore in
+e) Determina il tempo di vita media dei pioni a tale velocità, che sarà misurato da un osservatore nel
 laboratorio.
 
-f) Calcola l'altezza media sul livello del mare a cui sono stati generati questi pioni nell'atmosfera.
+f) Calcola l'altitudine media sul livello del mare a cui questi pioni sono stati prodotti nell'atmosfera.
 
 $c = 3\cdot 10^5\ \text{km/s}$
 
 P3. Soluzione
 
-a) Per l'osservatore montato sul treno, il pulso di luce percorre una distanza $2L$ e si muove a velocità
+a) Per l'osservatrice a bordo del treno, l'impulso luminoso percorre una distanza $2L$ e si muove con velocità
 $c$, per cui
 
 $$\Delta t = \frac{2L}{c} \quad (1)$$
 
-b) Per l'osservatore che sta osservando il treno a $v$, la distanza $s$ da cui il treno passa
-che il polso di luce esce dal foco fino a quando non torna allo stesso viene dato da
+b) Per l'osservatore che vede il treno passare a una velocità di $v$, la distanza $s$ percorsa dal treno da
+Il periodo dell'impulso luminoso, dal momento in cui l'impulso esce dal fuoco fino a quando vi ritorna, è dato da
 
 $$s = v\,\Delta t_0 \quad (2)$$
 
-Applicando il teorema di Pitagora (Fig. 3), la distanza $D$ tra la luce
-Il fuoco e lo specchio sono
+Applicando il teorema di Pitagora (Fig. 3), la distanza $D$ percorsa dalla luce tra il fuoco e lo specchio è
 
 $$D = \sqrt{L^2 + \left(\frac{s}{2}\right)^2} \;\Rightarrow\; D = \sqrt{L^2 + \left(\frac{v\,\Delta t_0}{2}\right)^2} \quad (3)$$
 
-c) Per l'osservatore a riposo, il pulso di luce percorre una distanza $2D$ e, secondo il postulato di
-Einstein, si muove anche a velocità $c$, quindi
+c) Per l'osservatore in quiete, l'impulso di luce percorre una distanza $2D$ e, secondo il postulato di
+Einstein, se si muove anche con velocità $c$, per cui
 
 $$\Delta t_0 = \frac{2D}{c} \quad (4)$$
 
-Rimpiazzando (4) con (3) troviamo la seguente relazione,
+Sostituendo (4) in (3) si ottiene la seguente relazione,
 
 $$\Delta t_0 = \frac{2}{c}\sqrt{L^2 + \left(\frac{v\,\Delta t_0}{2}\right)^2} \quad (5)$$
 
-Passando $c/2$ moltiplicando a sinistra e sollevando entrambi i termini al quadrato possiamo rimuovere la radice
-quadrato,
+Passando $c/2$, moltiplicando a sinistra ed elevando entrambi i termini al quadrato, possiamo eliminare la radice quadrata,
 
 $$\frac{c^2}{4}\,\Delta t_0^2 = L^2 + \left(\frac{v\,\Delta t_0}{2}\right)^2 \quad (6)$$
 
-Da dove, con un po' di algebra, possiamo chiarire
-$\Delta t_0$,
+Da cui, con un po' di algebra, possiamo isolare $\Delta t_0$,
 
 $$\Delta t_0 = \frac{2L}{\sqrt{c^2 - v^2}} \quad (7)$$
 
-Per poter confrontare il valore di
-$\Delta t$ ottenuto per l'osservatore in movimento, espressione (7) è
-può scrivere in forma
+Per poter confrontare con il valore di $\Delta t$ ottenuto per l'osservatrice in movimento, l'espressione (7) può essere scritta nella forma
 
 $$\Delta t_0 = \frac{2L}{c}\frac{1}{\sqrt{1 - \left(\dfrac{v}{c}\right)^2}} \quad (8)$$
 
-d) L'espressione (8) ci permette di scrivere:
+d) A partire dall'espressione (8), possiamo scrivere,
 
 $$\Delta t_0\sqrt{1 - \left(\frac{v}{c}\right)^2} = \frac{2L}{c} \quad (9)$$
 
-Confrontando l'espressione (9) con la (1) si ottiene
+Confrontando l'espressione (9) con la (1), si ottiene
 
 $$\Delta t = \Delta t_0\sqrt{1 - \left(\frac{v}{c}\right)^2} \quad (10)$$
 
-e) Nel sistema di riferimento del pion (in movimento a velocità)
-$v = 0{,}99999c$ per quanto riguarda il laboratorio)
-La sua media vita è
-$\Delta t = 25$ ns. Per l'osservatore in laboratorio, che sta a riposo, il tempo
-di vita media del pion,
-$\Delta t_0$, può essere ottenuto chiarendo l'equazione (10),
+e) Nel sistema di riferimento del pion (in movimento con velocità
+$v = 0{,}99999c$ rispetto al laboratorio) sul tempo di vita media è $\Delta t = 25$ ns. Per l'osservatore nel laboratorio, che è in quiete, il tempo di vita media del pione, $\Delta t_0$, si può ottenere isolando dalla equazione (10),
 
 $$\Delta t_0 = \frac{\Delta t}{\sqrt{1 - (v/c)^2}} \;\Rightarrow\; \Delta t_0 = 5590\ \text{ns} \quad (11)$$
 
-f) La distanza media tra i pioni più lontani da quando si producono fino al punto di
-Il sistema di controllo, $s$, verrà fornito da
+f) La distanza media percorsa dai pioni più lontani dal momento della loro produzione fino al punto di rilevamento, $s$, sarà data da
 
 $$s = v \cdot \Delta t_0 \quad (12)$$
 
-Quindi
+Cosicché
 
 $$s = 0{,}99999c \cdot \Delta t_0 \;\Rightarrow\; s = 1670\ \text{m} \quad (13)$$
 
-Come il laboratorio di Chacaltaya si trova ad un'altitudine
-$h_0 = 5200\ \text{m}$, altezza media sul livello
-Il mare dove vengono prodotti questi pioni è
+Poiché il laboratorio di Chacaltaya si trova a un'altitudine di $h_0 = 5200\ \text{m}$, l'altitudine media sul livello del mare a cui si producono questi pioni è
 
 $$h = h_0 + s = 6870\ \text{m}$$
 
 <!--fig:start-->
 ![[_attachments/2023 34 OAF 2023 PRUEBA TEORICA/2023 34 OAF 2023 PRUEBA TEORICA_p10_f4.png]]
-*Luminazione verticale nel treno (Figura 1) *
+*Luce verticale nel treno (Figura 1)*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2023 34 OAF 2023 PRUEBA TEORICA/2023 34 OAF 2023 PRUEBA TEORICA_p10_f5.png]]
-*Luce diagonale D osservatore fermo (Figura 2) *
+*Luce diagonale D, osservatore fermo (Figura 2)*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2023 34 OAF 2023 PRUEBA TEORICA/2023 34 OAF 2023 PRUEBA TEORICA_p11_f6.png]]
-*Triangolo pitagorico percorso luce (Figura 3) *
+*Triangolo pitagorico del percorso della luce (Figura 3)*
 <!--fig:end-->
 
 **Topic:** [[Special Relativity]], [[Nuclear & Particle Physics]]
@@ -1425,3 +1312,7 @@ $$h = h_0 + s = 6870\ \text{m}$$
 ![[_attachments/2023 34 OAF 2023 PRUEBA TEORICA/2023 34 OAF 2023 PRUEBA TEORICA_p11_f6.png]]
 *Right triangle for light path (Figure 3)*
 <!--fig:end-->
+**Topic:** [[Special Relativity]], [[Nuclear & Particle Physics]]
+**Metodi:** [[Lorentz Transformation (metodo)|Lorentz Transformation]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Mirror (object)|Mirror]]

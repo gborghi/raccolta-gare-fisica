@@ -214,190 +214,58 @@ L’ampiezza dell’onda gravitazionale emessa dal sistema binario in C.5 è pro
 
 <div class="qlang-split" data-lang="en"></div>
 
-Theory
-Q2-1
-Italian (Italy)
-Neutron stars (10 points)
-In this problem we discuss the stability of large nuclei and we estimate theoretically and
-We're experimenting with the mass of neutron stars.
-Part A. Mass and stability of the cores (2.5 points)
-The energy at rest of a nucleus m ((Z, N) c2 consisting of Zprotons and Neutrons is less than the sum of the
-The resting energy of protons and neutrons, hereinafter referred to as nucleons, for the bond energy B(Z, N),
-where there is the speed of light in the vacuum. The energy of the energy of the energy of the energy of the energy of the energy of the energy of the energy of the energy of the energy of the energy of the energy of the energy of the energy of the energy of the energy of the energy of the energy of the energy of the energy of the energy of the energy of the energy of the energy of the energy of the energy of the energy of the energy of the energy of the energy of the energy of the energy of the energy of the energy of the energy of the energy of the energy of the energy of the energy of the energy of the energy of the energy of the energy of the energy of the energy of the energy of the energy.
-The following is the list of the coefficients of the coulomb energy of the coulomb energy of the coulomb energy of the coulomb energy of the coulomb energy of the coulomb energy of the coulomb energy of the coulomb energy of the coulomb energy of the coulomb energy of the coulomb energy of the coulomb energy of the coulomb energy of the coulomb energy of the coulomb energy of the coulomb energy of the coulomb energy of the coulomb energy of the coulomb energy of the coulomb energy of the coulomb energy of the coulomb energy of the coulomb energy of the coulomb energy of the coulomb energy of the coulomb energy of the coulomb energy of the coulomb energy of the coulomb energy of the coulomb
-asymmetry as follows:
-m(Z, N)c2 = AmNc2 $-B(Z$, N),
-B(Z, N) = $aVA-aSA2/3 -aC$
-Z2
-A1/3 $-asym$
-$(N-Z)2$
-A
-,
-(1)
-where A=Z+N is the mass number and mN is the mass of a nucleon. In the calculations, use $aV\approx15.8$ MeV,
-$aS\approx17.8$ MeV, $aC\approx0.711$ MeV, e asym $\approx23.7$ MeV (MeV = 106 elettronvolt).
+Theory Q2-1 Italian (Italy) Neutron Stars (10 points) In this problem, we discuss the stability of large nuclei and estimate the mass of neutron stars theoretically and experimentally. Part A. Mass and Stability of Nuclei (2.5 points) The rest energy of a nucleus m(Z, N)c2 consisting of Z protons and N neutrons is less than the sum of the rest energies of the protons and neutrons, hereafter called nucleons, by the binding energy B(Z, N), where c is the speed of light in a vacuum. Ignoring minor corrections, we can express the binding energy in terms of the volume coefficient aV, the surface coefficient aS, the Coulomb energy coefficient aC, and the symmetry energy coefficient asym as follows: m(Z, N)c2 = AmNc2 $-B(Z$, N), B(Z, N) = $aVA-aSA2/3 -aC$ Z2 A1/3 $-asym$ $(N-Z)2$ A , (1) where A= Z+N is the mass number and mN is the mass of a nucleon. In the calculations, use $aV\approx15.8$ MeV, $aS\approx17.8$ MeV, $aC\approx0.711$ MeV, and asym $\approx23.7$ MeV (MeV = 106 electronvolts).
 A.1
-Given the condition Z=N, determine Aper to maximize the energy of
-The following is the list of the chemical substances used in the preparation of the product:
-0.9pt
+Given the condition Z = N, determine A to maximize the binding energy per nucleon, B/A. 0.9pt
 A.2
-For a given value of A, the atomic number Z of the most stable nucleus is
-determined by maximizing B(Z, $A-Z$). For A=197, calculate using Z
-The following equation is used:
-0.9pt
+For a given value of A, the atomic number Z∗ of the most stable nucleus is determined by maximizing B(Z, $A-Z$). For A = 197, calculate Z∗ using equation (1). 0.9pt
 A.3
-A nucleus with Agrande divides into lighter nuclei through fission, at the
-The aim is to minimize total energy at rest. For simplicity's sake, let's consider one of the
-The number of ways of dividing a nucleus (Z, N) into two equal nuclei, which are
-may verify when the following energy report is valid:
-m(Z, N)c2 > 2m(Z/2, N/2)c2.
-When this report is written as
-Z2/A> Cfission
-aS
-aC
-,
-determine Cfission with two significant digits.
-0.7pt
-Part B. Neutron star as a giant nucleus (1.5 points)
-In the case of large cores with a sufficiently large mass number A> Acdove Ac
-The energy of the nuclear fission is the energy of the nuclear fission.
-The weight of the material is not less than the weight of the material.
+A nucleus with a large A splits into lighter nuclei through fission in order to minimize the total rest energy. For simplicity, let us consider one of the many ways of splitting a nucleus (Z, N) into two identical nuclei; this can occur when the following energy relation holds: m(Z, N)c² > 2m(Z/2, N/2)c². When this relation is written as Z²/A > Cfission aS aC, determine Cfission to two significant figures. 0.7 pt Part B. Neutron star as a giant nucleus (1.5 points) In the case of large nuclei with a sufficiently large mass number A > Ac, where Ac is a threshold value, these nuclei remain stable against nuclear fission owing to the sufficiently large binding energy due to gravity.
 
-Theory
-Q2-2
-Italian (Italy)
+Theory Q2-2 Italian (Italy)
 B.1
-Suppose that N=Ea Z=0 is realized in the case of Sufficiently
-So we're going to have to do this. (1) continues to be valid with the addition of energy from
-gravitational bonding. The gravitational bond energy is
-Bgrav = 3
-5
-GM2
-R
-,
-where M=mNAe R=R0A1/3 with R0 $\simeq1.1 \times 10-15$ m = 1.1 fm are
-the mass and radius of the nucleus respectively.
-For Bgrav = agravA5/3, determine agrav in the MeV unit with a significant figure. Then, ignoring the surface term, estimate Accon a significant figure. In the calculations, use mNc2 $\simeq939$ MeV and G= ħc/M2
-Pcome MPc2 $\simeq$
-1.22 $\times$ 1022 MeV e $ħc\simeq197$ MeV $\cdot fm$.
-1.5pt
-Part C. Neutron star in a binary system (6.0 points)
-Some neutron stars are pulsars that regularly emit periodic electromagnetic waves
-And this is the constant, which we call light here for simplicity. Neutron stars often form binary systems
-with a white Nana. Consider the star configuration shown in Fig. 1, where a pulse
-Light from a neutron star N to Earth E passes near the White Nana W of the binary system. La
-Measurement of these pulses, influenced by the star's gravity, leads to an accurate estimate of the mass
-of W, as explained below, and therefore to the estimate of the mass of N.
-- What? 1: Configuration of the path of the light pulse.
+We assume that N = Ae and Z = 0 occur for sufficiently large A, and we assume that Eq. (1) continues to hold with the addition of the gravitational binding energy. The gravitational binding energy is Bgrav = 3 5 GM2 R, where M = mNAe and R = R0A1/3, with R0 $\simeq1.1 \times 10-15$ m = 1.1 fm being respectively the mass and the radius of the nucleus. For Bgrav = agravA5/3, determine agrav in units of MeV to one significant figure. Then, ignoring the surface term, estimate Accon to one significant figure. In the calculations, use mNc2 $\simeq939$ MeV and G = ħc/M2 P as MPc2 $\simeq$ 1.22 $\times$ 1022 MeV and $ħc\simeq197$ MeV $\cdot fm$. 1.5pt Part C. Neutron star in a binary system (6.0 points) Some neutron stars are pulsars that regularly emit electromagnetic waves of constant period, which we here call "light" for simplicity. Neutron stars often form binary systems with a white dwarf. We consider the stellar configuration shown in Fig. 1, where a light pulse from a neutron star N to Earth E passes close to the white dwarf W of the binary system. The measurement of these pulses, which are influenced by the star's gravity, leads to an accurate estimate of the mass of W, as explained below, and hence to an estimate of the mass of N. Fig. 1: Configuration of the light-pulse path.
 
-Theory
-Q2-3
-Italian (Italy)
+Theory Q2-3 Italian (Italy)
 C.1
-As shown in the following figure, under constant gravitational acceleration we are going to find the two levels I and II with a difference in height $\Delta h(>$ 0. Identical clocks are placed in I, II and F (free fall system) and shown respectively
-with clock-I, clock-II and clock-F.
-The setting of the mental experiment.
-Assume that an observer in solidarity with the F-watch is initially resting at the same height as the I-watch and adjust the F-watch so that its
-The time units $\DeltaτFe$ of the clock-I are $uguali\DeltaτF= \DeltaτI$. Let's leave now
-The reference time in which the clock is placed is considered to be inertial.
-It is at rest) passing near the clock-II at a speed of v. The time unit of the F-clock remains $\DeltaτI$. At this moment, the clock-II moves respectfully
-The time-flow is upwards at v speed, so that the time dilation can be
-It's not going to be determined using Lorentz transformations. $Sia\DeltaτI$ the unit of time
-$\DeltaτII$ of the clock-II measured from the reference F.
-Determine $\DeltaτII$ in terms of $\DeltaτI$ in the first order function of $\Deltaφ/c2$, where $\Deltaφ= g\Delta hè$ is the difference in gravitational potential, i.e. the difference in
-gravitational potential energy per unit of mass.
-1.0pt
+As shown in the following figure, under the constant gravitational acceleration g, we fix the two levels I and II with a height difference $\Delta h(>$ 0). Identical clocks are placed at I, at II, and at F (a freely falling system), and are denoted respectively as clock-I, clock-II, and clock-F. Setup of the thought experiment. We assume that an observer co-moving with clock-F is initially at rest at the same height as clock-I, and we set clock-F so that its time unit $\DeltaτFe$ and that of clock-I are $uguali\DeltaτF= \DeltaτI$. We now let clock-F fall freely (consider the frame in which it is at rest to be inertial); it passes near clock-II with velocity v. The time unit of clock-F remains $\DeltaτI$. At this instant, clock-II moves upward relative to clock-F with velocity v, so that time dilation can be determined using the Lorentz transformations. $Sia\DeltaτI$ the time unit $\DeltaτII$ of clock-II measured from the F frame. Determine $\DeltaτII$ in terms of $\DeltaτI$ to first order in $\Deltaφ/c2$, where $\Deltaφ= g\Delta hè$ is the gravitational potential difference, that is, the difference in gravitational potential energy per unit mass. 1.0pt
 C.2
-Due to the gravitational potential φ, time delays change the actual speed of light, ceff, observed infinitely even if the speed of light is
-Local is c. If φ(r= $\infty$) = 0, ceff can be given to the first order according to
-φ/c2 as
-ceff $\approx(1$ + 2φ
-c2 ) c
-which includes the effect of spatial distortion not present in C.1.
-Please note that the path of light can be approximated to a line
-I'm going to tell you.
-As shown in Fig. 1, we take the axis along the path of light from
-And we put x is equal to 0 at the point where the White dwarf
-W is the minimum distance from the path of the light. Whether xN(< 0) the xdi coordinate
-N, xE(> 0) that of E and the distance between W and the light path.
-Estimate the change in arrival time $\Delta tdi$ of a light pulse from N to E
-causata dalla presenza della Nana Bianca di massa MWD ed esprimere la risposta in forma semplificata, cioè trascurando termini di ordine superiore nelle seguenti piccole quantità: d/|xN| $\ll1$, $d/xE\ll1$, e GMWD/(c2d) $\ll1$. If necessary
-use the following formula.
-$\int$
-dx
-$\sqrt{}$
-x2 + d2 = 1
-2 logs
-$\sqrt{}$
-x2 + d2 + x
-$\sqrt{}$
-x2 + d2 $-x$
-) + C.
-(log is the natural logarithm)
-1.8pt
+Due to the gravitational potential φ, temporal delays modify the effective speed of light, ceff, observed at infinity even though the local speed of light is c. If φ(r= $\infty$) = 0, ceff can be given to first order in terms of φ/c2 as ceff $\approx(1$ + 2φ c2 ) c, which includes the effect of spatial distortion that was not present in C.1. Note that the light path can be approximated by a straight line. As shown in Fig. 1, we take the x-axis along the light path from the neutron star N to the Earth E and set x= 0 at the point where the white dwarf W is at its minimum distance from the light path. Let xN(< 0) be the x-coordinate of N, xE(> 0) that of E, and d be the distance between W and the light path. Estimate the variation $\Delta tdi$ of the arrival time of a light pulse from N to E caused by the presence of the white dwarf of mass MWD, and express the result in simplified form, that is, by neglecting higher-order terms in the following small quantities: d/|xN| $\ll1$, $d/xE\ll1$, and GMWD/(c2d) $\ll1$. If necessary, use the following formula. $\int$ dx $\sqrt{}$ x2 + d2 = 1 2 log( $\sqrt{}$ x2 + d2 + x $\sqrt{}$ x2 + d2 $-x$ ) + C. (log is the natural logarithm) 1.8pt
 
-Theory
-Q2-4
-Italian (Italy)
+Theory Q2-4 Italian (Italy)
 C.3
-As shown below, in a binary star system, N and W are assumed to be
-They move in circular orbits, that is, with eccentricity of nothing, around the center of the Earth.
-mass G on the plane of orbit. Either the angle of orbital inclination measured by the
-The plane of the orbit in the direction of the direction of the Earth's orbit; both the distance between N and W and MWD
-The white dwarf mass. In the following, we assume $ε\ll1$.
-The binary star system.
-From a distance of N, the light pulses are observed.
-From N to E. The path of light to E varies over time depending on the
-of the reciprocal position of N and W. The delay of time taken by each pulse to reach E assumes the maximum value $\Delta tmax$ for $xN\simeq-Le$ the value
-The minimum $\Delta tmin$ for $xN\simeq L$. Calculate $\Delta tmax -\Delta tmin$ in simplified form, i.e.
-By disregarding higher order terms in the following small quantities, as
-made in C.2. It is assumed that the effects due to the gravity of different stellar objects
-from W to $\Delta tmax -\Delta tmin$.
-1.8pt
+As shown below, in a binary star system, N and W are assumed to move in circular orbits—that is, with zero eccentricity—around the center of mass G in the orbital plane. Let ε be the orbital inclination angle measured from the orbital plane to the directed line GE; let L be the distance between N and W, and let MWD be the mass of the white dwarf. In what follows, we assume $ε\ll1$. Binary star system. From an observation point far from N, consider the light pulses that travel from N to E. The path of the light to E varies over time depending on the relative positions of N and W. The delay in the time taken by each pulse to reach E attains the maximum value $\Delta tmax$ for $xN\simeq-Le$ and the minimum value $\Delta tmin$ for $xN\simeq L$. Calculate $\Delta tmax -\Delta tmin$ in simplified form—that is, by neglecting higher-order terms in the following small quantities, as done in C.2. Assume that the effects due to the gravity of stellar objects other than W cancel out in $\Delta tmax -\Delta tmin$. 1.8pt
 C.4
-The following figure shows the arrival time delays observed in relation to the orbital phase φ for the binary star system with $L\approx6 \times$ 106 km and cos $ε\approx$
-0.99989. Estimate MWD in solar mass units M and determine the ratio
-MWD/M with a significant figure. In this case, the report may be used
-approssimata GM⊙/c3 $\approx5$ μs.
-Arrival time delay $\Delta tosservato$ depending on the orbital phase
-φ
-(see figure C.3) to locate N and W in orbits.
-0.8pt
+The following figure shows the observed arrival-time delays as a function of orbital phase φ for the binary star system with $L\approx6 \times$ 106 km and cos $ε\approx$ 0.99989. Estimate MWD in units of solar mass M⊙ and determine the ratio MWD/M⊙ to one significant figure. In this case, the approximate relation GM⊙/c3 $\approx5$ μs may be used. Arrival-time delay $\Delta tosservato$ as a function of orbital phase φ (see the figure in C.3) to locate N and W on the orbits. 0.8pt
 
-Theory
-Q2-5
-Italian (Italy)
+Theory Q2-5 Italian (Italy)
 C.5
-In a binary neutron star system, the two stars yield energy and angular momentum through the emission of gravitational waves and finally collide
-until it melts. For simplicity, let's consider a circular motorcycle with a King beam
-angle velocity ω, so that by ignoring the relativistic effects we have ω= χRpcon
-The constant χche does not depend on either ωne or R. Determine the value of p.
-0.4pt
+In a binary neutron-star system, the two stars lose energy and angular momentum through the emission of gravitational waves and ultimately collide and merge. For simplicity, let us consider circular motion with radius Re and angular velocity ω; thus, neglecting relativistic effects, we have ω = χRp, where χ is a constant that depends on neither ω nor R. Determine the value of p. 0.4pt
 C.6
-The amplitude of the gravitational wave emitted by the binary system in C.5 is proportional to R2ω2. The following figure qualitatively shows four different temporal profiles
+The amplitude of the gravitational wave emitted by the binary system in C.5 is proportional to R2ω2. The following figure qualitatively shows four different temporal profiles.
 
 <!--fig:start-->
-**p.2** — Configurazione del percorso dell'impulso luminoso
+**p.2** — Configuration of the light pulse path
 ![[_attachments/exam-theory-Q2-italiano_4/exam-theory-Q2-italiano_4_p2_f1.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.3**  Set the mind experiment with three watches
+**p.3** — Setup of the thought experiment with three clocks
 ![[_attachments/exam-theory-Q2-italiano_4/exam-theory-Q2-italiano_4_p3_f2.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.4** — Sistema stellare binario, orbita ellittica
+**p.4** — Binary star system, elliptical orbit
 ![[_attachments/exam-theory-Q2-italiano_4/exam-theory-Q2-italiano_4_p4_f3.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.4**  Arrival time delay depending on the orbital phase
+**p.4** — Delay in arrival time as a function of orbital phase
 ![[_attachments/exam-theory-Q2-italiano_4/exam-theory-Q2-italiano_4_p4_f4.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.5** — Profili temporali delle onde gravitazionali osservate
+**p.5** — Temporal profiles of observed gravitational waves
 ![[_attachments/exam-theory-Q2-italiano_4/exam-theory-Q2-italiano_4_p5_f5.png]]
 <!--fig:end-->
 

@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="PLANCKS 2024 — Dublin — Quesito 1" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/rotational-dynamics,argomento/meccanica,difficolta/5,multidisciplina/mono"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="PLANCKS 2024 — Dublin — Quesito 1" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/rotational-dynamics,argomento/meccanica,difficolta/5,multidisciplina/mono,topic/mathematics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -45,24 +45,24 @@ For example, a 6-gon lamina (i.e. a hexagon) would be formed of six isosceles tr
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Momento di inerzia**
+**Momento d'inerzia**
 
-La questione riguarda il momento di inerzia, $I_G$, di una lamina uniforme di massa $m$, intorno ad un asse perpendicolare al piano della lamina, passando attraverso il centro di massa, $G$.
+Questa domanda riguarda il momento d'inerzia, $I_G$, di una lamina uniforme di massa $m$, rispetto a un asse perpendicolare al piano della lamina e passante per il centro di massa, $G$.
 
-La figura 1 mostra $ABC$, un triangolo a uguali stelle con due lati di lunghezza $r$ e un terzo lato $2a$.
+La Figura 1 mostra $ABC$, un triangolo isoscele con due lati di lunghezza $r$ e il terzo lato di lunghezza $2a$.
 
 ![[PLANCKS_2024_p1_f1.png]]
-*Figura 1: triangolo a parice con angolo semivertico $\theta$ e momento di inerzia $I_G$.*
+*Figura 1: Triangolo isoscele con angolo semiverticale $\theta$ e momento d'inerzia $I_G$.*
 
-**(a)** [6 punti] Mostra che la formula per il momento di inerzia intorno al centro di massa è
+**(a)** [6 punti] Dimostrare che la formula per il momento d'inerzia rispetto al centro di massa è
 
 $$I_G = \frac{1}{18} m r^2 \,(2 - \cos 2\theta).$$
 
-Si consideri ora una lamina di $n$-gon regolare composta da triangoli di $n$ eusoceles. Il diametro del $n$-gon sarà $2r$ e il suo centro di massa è indicato come $G'$. Si può prendere la massa totale della lamina $n$-gon a $M$.
+Si consideri ora una lamina a forma di $n$-gono regolare composta da $n$ triangoli isosceli. Il diametro dell'$n$-gono sarà $2r$ e il suo baricentro è indicato con $G'$. Si può assumere che la massa totale della lamina a forma di $n$-gono sia $M$.
 
-Ad esempio, una lamina a 6 goni (cioè un esagono) sarebbe formato da sei triangoli a uguale di mancia, con i loro apici che si toccano. Ciascun triangolo ha due lati di lunghezza $r$.
+Ad esempio, una lamina esagonale (ossia un esagono) sarebbe formata da sei triangoli isosceli, i cui vertici coincidono. Ciascuno di questi triangoli ha due lati di lunghezza $r$.
 
-**(b)** [4 punti] Trova un'espressione per il momento di inerzia di una lamina di massa regolare $n$-gon circa il suo centro di massa $G'$ e mostra che nel limite $n \to \infty$ viene recuperato il risultato per un cerchio, cioè $\frac{1}{2} M r^2$.
+**(b)** [4 punti] Trova un'espressione per il momento d'inerzia di una lamina poligonale regolare a $n$ lati rispetto al suo centro di massa $G'$ e dimostra che, nel limite $n \to \infty$, si ottiene il risultato relativo al cerchio, cioè $\frac{1}{2} M r^2$.
 
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1CwwUdPEUeMbRrHpO__l9BdjGpmZJsYeY/view)
 **Topic:** [[Rotational Dynamics]], [[Mathematics]]
@@ -144,22 +144,19 @@ $$q = \frac{\pi}{5} i + \frac{4\pi}{15} k.$$
 
 **Quaternioni**
 
-Tutti sanno come funzionano i numeri complessi. Ogni numero complesso è costituito da un doppio di numeri reali:
+Tutti[^1] sanno come funzionano i numeri complessi. Ogni numero complesso è costituito da una coppia di numeri reali:
 
 $$z_1 = a_1 + i b_1, \qquad z_2 = a_2 + i b_2$$
 
-dove $i^2 = -1$. Per essere utili, bisogna essere in grado di sommare e moltiplicare numeri complessi:
+dove $i^2 = -1$. Per essere utili, bisogna essere in grado di sommare e moltiplicare i numeri complessi:
 
-$$z_1 + z_2 = (a_1 + a_2) + i(b_1 + b_2)$$
-$$z_1 z_2 = (a_1 a_2 - b_1 b_2) + i(a_1 b_2 + b_1 a_2).$$
+$$z_1 + z_2 = (a_1 + a_2) + i(b_1 + b_2)$$ $$z_1 z_2 = (a_1 a_2 - b_1 b_2) + i(a_1 b_2 + b_1 a_2).$$
 
-Fondamentalmente, per essere considerate somma e moltiplicazione, queste definizioni dovrebbero soddisfare le norme di associazione e distribuzione.
+Fondamentalmente, affinché siano considerate addizione e moltiplicazione, queste definizioni dovrebbero soddisfare le consuete regole di associatività e di distribuzione.
 
-$$(z_1 + z_2) + z_3 = z_1 + (z_2 + z_3)$$
-$$(z_1 z_2) z_3 = z_1 (z_2 z_3)$$
-$$z_1 (z_2 + z_3) = z_1 z_2 + z_1 z_3,$$
+$$(z_1 + z_2) + z_3 = z_1 + (z_2 + z_3)$$ $$(z_1 z_2) z_3 = z_1 (z_2 z_3)$$ $$z_1 (z_2 + z_3) = z_1 z_2 + z_1 z_3,$$
 
-che può essere facilmente dimostrato vero per i numeri complessi. Inoltre, si desidera essere in grado di associare con un numero complesso un numero reale noto come la sua magnitudine
+che si può facilmente dimostrare essere vero per i numeri complessi. Inoltre, si vorrebbe poter associare a un numero complesso un numero reale noto come modulo di tale numero
 
 $$|z_1|^2 = a_1^2 + b_1^2,$$
 
@@ -167,35 +164,35 @@ che, tra l'altro, dovrebbe soddisfare la regola
 
 $$|z_1 z_2| = |z_1| |z_2|.$$
 
-Nel 1843, Hamilton voleva estendere i "coppie" (numeri complessi) a "tripli"  numeri della forma
+Nel 1843, Hamilton volle estendere le 'coppie' (numeri complessi) alle 'terne' — numeri della forma
 
 $$z = a + i b + j c$$
 
-in cui $i^2 = -1$ e $j^2 = -1$ (ma $i \neq j$). L'idea è che se si può comporre una radice quadrata "immaginaria" di $-1$, perché non comporre un'altra in una direzione "perpendicolare". Purtroppo la realtà si è rivelata meno entusiasta di questa idea. A quanto pare, i figli di Hamilton gli chiedevano ogni mattina alla colazione: "Papà, puoi ancora moltiplicare il triplo?" a cui egli rispondeva con tristezza: "No, posso solo aggiungere e sottrarre". Nell'ottobre di quell'anno, mentre andava a fare una passeggiata, finalmente la risposta gli venne da lui. Ha graffitiato la risposta sul Brougham Bridge. Il graffiti è svanito negli anni, ma ora c'è una targa che commemora l'evento se si desidera visitarla mentre si è a Dublino.
+dove $i^2 = -1$ e $j^2 = -1$ (ma $i \neq j$). L'idea è che, se si può inventare una radice quadrata 'immaginaria' di $-1$, perché non inventarne un'altra in una direzione 'perpendicolare'? Purtroppo, la realtà si è rivelata meno entusiasta di questa idea. A quanto pare, i figli di Hamilton gli chiedevano a colazione ogni mattina: "Papà, sai già moltiplicare le terne?", e lui rispondeva tristemente: "No, so solo sommarle e sottrarle". Nell'ottobre di quell'anno, mentre era a passeggio, finalmente gli venne la risposta. Scarabocchiò la risposta sul Brougham Bridge. Nel corso degli anni, la scritta è sbiadita, ma ora c'è una targa che commemora l'evento, se si desidera visitarla mentre si è a Dublino.
 
-Almeno, tutti quelli che arrivano alla finale di PANCKS.
+[^1]: Almeno tutti coloro che arrivano a una finale di PLANCKS.
 
-**(a)** [1 segno] Dimostra che $ij = -ji$, ovvero le diverse radici quadrate di $-1$ devono essere anti-commute.
+**(a)** [1 punto] Dimostra che $ij = -ji$, cioè le diverse radici quadrate di $-1$, devono anticommutare.
 
-**(b)** [2 punti] Prova che se si scrive $k = ij$, allora $k^2 = -1$, cioè $k$ è un'altra radice quadrata di $-1$. Prove inoltre che $k$ non può essere scritto come "triplice", ovvero $k \neq \alpha + \beta i + \gamma j$ per $\alpha, \beta, \gamma$ reale.
+**(b)** [2 punti] Dimostra che, se si scrive $k = ij$, allora $k^2 = -1$, cioè $k$ è un'altra radice quadrata di $-1$. Dimostra inoltre che $k$ non può essere scritto come una 'tripla', cioè $k \neq \alpha + \beta i + \gamma j$ per $\alpha, \beta, \gamma$ reale.
 
-Ora hai dimostrato che i 'tripli' non esistono se si vuole un'algebra coerente compresa la moltiplicazione  devono essere estesi in quaternioni.
+Ora hai dimostrato che i 'tripli' non esistono se si vuole un'algebra coerente che includa la moltiplicazione: devono essere estesi in quaternioni.
 
-Hamilton aveva una notazione per i quaternioni
+Hamilton aveva una notazione per i quaternioni.
 
 $$q = (s, \vec{v}) = s + v_x i + v_y j + v_z k,$$
 
-dove ha chiamato la parte reale del quaternion $s$ la parte "scalare", e le parti immaginarie del quaternion $\vec{v}$ la parte vettore. In questa notazione, considerate $q_1 = (0, \vec{v}_1)$ e $q_2 = (0, \vec{v}_2)$. Vale la pena di notare storicamente che il concetto moderno di prodotto scalare e vettoriale non era stato ancora inventato quando Hamilton sviluppò per la prima volta la sua teoria dei quaternioni.
+dove chiamò la parte reale del quaternion $s$ parte 'scalare', e le parti immaginarie del quaternion $\vec{v}$ parte vettoriale. In questa notazione, si considerino $q_1 = (0, \vec{v}_1)$ e $q_2 = (0, \vec{v}_2)$. Merita di essere registrato storicamente il fatto che il concetto moderno di prodotto scalare e vettoriale non era ancora stato inventato quando Hamilton sviluppò per la prima volta la sua teoria dei quaternioni.
 
-Dalle regole che avete precedentemente derivato sul moltiplicare i quaternioni, dimostrate che
+**(c)** [2 punti] Partendo dalle regole riguardanti la moltiplicazione dei quaternioni che hai ricavato in precedenza, dimostra che
 
 $$q_1 q_2 = (-\vec{v}_1 \cdot \vec{v}_2, \; \vec{v}_1 \times \vec{v}_2).$$
 
-**(d)** [5 punti] Calcolare $e^q$ se
+**(d)** [5 punti] Calcola $e^q$ se
 
 $$q = \frac{\pi}{5} i + \frac{4\pi}{15} k.$$
 
-*Suggetta: * Innanzitutto, scopri perché non è banale. In secondo luogo, è più facile elaborare la formula generale per $e^q$, dove $q$ è un quaternion, e quindi sostituirla nel valore specifico dato.
+*Suggerimento:* Per prima cosa, determina perché questo non è banale. In secondo luogo, potrebbe risultarti più facile calcolare prima la formula generale per $e^q$, dove $q$ è un quaternione, e poi sostituire il valore specifico fornito.
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1CwwUdPEUeMbRrHpO__l9BdjGpmZJsYeY/view)
 **Topic:** [[Mathematics]]
@@ -205,7 +202,7 @@ $$q = \frac{\pi}{5} i + \frac{4\pi}{15} k.$$
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="PLANCKS 2024 — Dublin — Quesito 3" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/mono,object/electron"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="PLANCKS 2024 — Dublin — Quesito 3" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/mono,object/electron,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -272,7 +269,7 @@ Indicate le ipotesi che avete formulato per arrivare alle vostre risposte.
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="PLANCKS 2024 — Dublin — Quesito 4" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/newtonian-mechanics,argomento/meccanica,difficolta/5,multidisciplina/mono,object/sphere"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="PLANCKS 2024 — Dublin — Quesito 4" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/newtonian-mechanics,argomento/meccanica,difficolta/5,multidisciplina/mono,object/sphere,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -317,7 +314,7 @@ Senza calcoli dettagliati (ma con argomenti di fisica solida), stimare quanto la
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="PLANCKS 2024 — Dublin — Quesito 5" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/electromagnetic-induction,argomento/elettromagnetismo,difficolta/5,multidisciplina/multi,object/coil,object/magnet"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="PLANCKS 2024 — Dublin — Quesito 5" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/electromagnetic-induction,argomento/elettromagnetismo,difficolta/5,multidisciplina/multi,object/coil,object/magnet,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -384,7 +381,7 @@ Dati utili:
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="PLANCKS 2024 — Dublin — Quesito 6" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/nuclear-particle-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/photon,object/nucleus"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="PLANCKS 2024 — Dublin — Quesito 6" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/nuclear-particle-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/photon,object/nucleus,topic/nuclear-e-particle-physics,topic/mathematics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -452,58 +449,58 @@ The diagram in Figure 8 shows the Stag's scan, with a diffuse "background" uptak
 
 <div class="qlang-split" data-lang="it"></div>
 
-Scanner di Medicina Nucleare
+**Scintigrafia in medicina nucleare**
 
-I cervi rossi sono nativi dell'Irlanda; man mano che invecchiano i cervi maschi crescono corna molto grandi. Un giovane cervo voleva vedere se le sue corna crescevano uniformemente. Quindi, lo Stag ha visitato l'ospedale di St. James a Dublino. Ha ricevuto una scansione di medicina nucleare, in cui gli è stato iniettato un radionuclido emettente fotoni che si accumula principalmente, ma non esclusivamente, nelle aree di crescita ossea (le sue corna).
+Il cervo rosso è originario dell'Irlanda; con l'avanzare dell'età, i maschi sviluppano palchi molto grandi. Un giovane cervo voleva verificare se i suoi palchi in formazione stessero crescendo in modo uniforme. Così, il cervo maschio si recò all'Ospedale St James di Dublino. Gli fu eseguito uno studio di medicina nucleare, nel corso del quale gli fu iniettato un radionuclide emettitore di fotoni che si accumula principalmente, ma non esclusivamente, nelle zone di accrescimento osseo (i suoi palchi).
 
-Il segnale della radioattività misurato da un rilevatore posto al di fuori di un oggetto dipenderà sia dall'attività presente che dalla distribuzione dei coefficienti di attenuazione dei fotoni.
+Il segnale derivante dalla radioattività misurata con un rilevatore collocato all'esterno di un oggetto dipenderà sia dall'attività presente sia dalla distribuzione dei coefficienti di attenuazione dei fotoni.
 
-Considera un oggetto con una distribuzione dei coefficienti di attenuazione $\mu(x, y)$ e la distribuzione della radioattività $A(x, y)$ come mostrato alla figura 5.
+Si consideri un oggetto con una distribuzione dei coefficienti di attenuazione $\mu(x, y)$ e una distribuzione della radioattività $A(x, y)$, come mostrato nella Figura 5.
 
 ![[PLANCKS_2024_p6_f1.png]]
-*Figura 5: oggetti con distribuzione arbitraria dell'attività $A(x, y)$ e distribuzione del coefficiente di attenuazione $\mu(x, y)$.*
+*Figura 5: Oggetto con distribuzione dell'attività arbitraria $A(x, y)$ e distribuzione del coefficiente di attenuazione $\mu(x, y)$.*
 
-Supponiamo che il rilevatore abbia un'efficienza del 100% (cioè che tutti i fotoni che lo colpiscono sono rilevati) e che sia collimato (cioè che rilevera solo i fotoni emessi lungo una linea sottile). I fotoni emessi da una fonte puntaria in una direzione specifica sono proporzionali, per un fattore $k < 1$, al numero totale di fotoni emessi.
+Si assuma che il rivelatore abbia un'efficienza del 100% (ossia che tutti i fotoni che lo colpiscono vengano rivelati) e che sia collimato (ossia che riveli solo i fotoni emessi lungo una linea sottile). I fotoni emessi, da una sorgente puntiforme, in una direzione specifica sono proporzionali, con un fattore $k < 1$, al numero totale di fotoni emessi.
 
-Ricorda che la variazione di intensità per un raggio che attraversa uno spessore infinitesimalmente piccolo $dt$ è
+Ricorda che la variazione di intensità per un fascio che attraversa uno spessore infinitesimale $dt$ è
 
 $$dI = -\mu I \, dt.$$
 
-**(a)** [1 segno] In assenza di attenuazione, il segnale misurato lungo una linea arbitraria $\ell$ viene dato da
+**(a)** [1 punto] In assenza di attenuazione, il segnale misurato lungo una linea arbitraria $\ell$ è dato da
 
 $$I = k \int_0^{\ell} A(x, y) \, ds.$$
 
-Come si potrebbe modificare questo quando si tiene conto dell'attuazione? Supponiamo che non vi sia alcuna correzione geometrica per la distanza del punto di emissione dal rilevatore.
+In che modo questo verrebbe modificato quando si tiene conto dell'attenuazione? Si assuma che non vi sia alcuna correzione geometrica per la distanza tra il punto di emissione e il rilevatore.
 
-Considera ora la parte superiore del cranio dello Stag, approssimata da un'ellisse con semi-asse $a$ e $b$, distribuzione arbitraria della radioattività $A(R, \vartheta)$ nelle coordinate polari e un costante coefficiente di attenuazione $\mu$ (vedi figura 6).
+Si consideri ora la parte superiore del cranio del cervo, approssimata da un'ellisse con semiassi $a$ e $b$, una distribuzione arbitraria della radioattività $A(R, \vartheta)$ in coordinate polari e un coefficiente di attenuazione costante $\mu$ (vedi Figura 6).
 
 ![[PLANCKS_2024_p6_f2.png]]
-*Figura 6: Ellisse con distribuzione arbitraria dell'attività e costante coefficiente di attenuazione.*
+*Figura 6: Ellisse con distribuzione dell'attività arbitraria e coefficiente di attenuazione costante.*
 
-**(b)** [3 segni] Scrivere un'espressione, in coordinate polari, per il segnale misurato da una linea che attraversa l'origine degli assi ad un angolo $\vartheta$ all'asse $x$.
+**(b)** [3 punti] Scrivi un'espressione, in coordinate polari, per il segnale misurato da una retta che passa per l'origine degli assi formando un angolo $\vartheta$ con l'asse $x$.
 
-Finora abbiamo assunto un rilevatore a puntine con risoluzione angolare infinita (cioè, rileva solo i fotoni emessi lungo una linea molto sottile). Il rilevatore ha ora un'apertura circolare di raggio $R$, come mostrato alla figura 7.
+Finora abbiamo supposto un rilevatore puntiforme con risoluzione angolare infinita (ossia rileverà solo i fotoni emessi lungo una linea molto sottile). Ora il rilevatore presenta un'apertura circolare di raggio $R$, come mostrato nella Figura 7.
 
 ![[PLANCKS_2024_p6_f3.png]]
-*Figura 7: Distribuzione dell'attività in un piano, con apertura circolare del rilevatore.*
+*Figura 7: Distribuzione dell'attività in un piano, con apertura del rilevatore circolare.*
 
-Possiamo supporre che la radioattività sia ancora distribuita in un piano, ma che i fotoni siano emessi isotropicamente in una sfera.
+Possiamo supporre che la radioattività sia ancora distribuita in un piano, ma che i fotoni siano emessi in modo isotropo all'interno di una sfera.
 
-**(c)** [3 punti] Come cambierebbe la soluzione della parte b se avessimo un rilevatore con apertura circolare di raggio $R$?
+**(c)** [3 punti] In che modo cambierebbe la tua soluzione alla parte b se avessimo un rilevatore con un'apertura circolare di raggio $R$?
 
-Il diagramma della figura 8 mostra la scansione dello Stag, con un diffuso assorbimento "di fondo" di radionuclide e due "punti" che rappresentano i ciocchini di corna.
+Il diagramma della Figura 8 mostra la scansione del Cervo, con un'uptake diffusa di radionuclide a "fondo" e due "punti" che rappresentano le gemme delle corna.
 
 ![[PLANCKS_2024_p6_f4.png]]
-*Figura 8: Diagramma della scansione dello Stag.*
+*Figura 8: Diagramma della scansione del Cervo.*
 
-- I numeri del rilevatore misurati lungo le due linee parallele sono $I_1 = 1.23 \ \mathrm{s^{-1}}$ e $I_2 = 1.15 \ \mathrm{s^{-1}}$.
-- Le due ciocche cornali possono essere trattate come puntate, con assorbimenti di radioattività $A_1$ e $A_2$. Se $A_1 = A_2$, le corna erano in crescita uniforme e lo Stag ora avrà sviluppato un paio di corna simmetriche.
-- La radioattività/lunga dell'unità nel resto del cranio è $A_0 = 3000 \ \mathrm{Bq\,cm^{-1}}$.
-- Il coefficiente di attenuazione del tessuto della testa è $0.27 \ \mathrm{cm^{-1}}$.
+- I conteggi rilevati lungo le due linee parallele sono $I_1 = 1.23 \ \mathrm{s^{-1}}$ e $I_2 = 1.15 \ \mathrm{s^{-1}}$.
+- I due boccioli delle corna possono essere considerati puntiformi, con assorbimenti di radioattività pari a $A_1$ e $A_2$. Se $A_1 = A_2$, le corna stavano crescendo in modo uniforme e ora il Cervo avrà sviluppato una coppia di corna simmetriche.
+- La radioattività per unità di lunghezza nel resto del cranio è $A_0 = 3000 \ \mathrm{Bq\,cm^{-1}}$.
+- Il coefficiente di attenuazione del tessuto cerebrale è $0.27 \ \mathrm{cm^{-1}}$.
 - $\ell_1 = 5.25$ cm, $\ell_2 = 11$ cm, $z_1 = 24.5$ cm e $z_2 = 12.5$ cm.
-- Per questa parte della domanda, supponiamo di nuovo un rilevatore perfettamente collimato, con il rapporto tra i fotoni emessi nella direzione del rilevatore / fotoni totali emessi in ogni punto $k = 10^{-4}$.
+- Per questa parte della domanda, si supponga di nuovo un rivelatore perfettamente collimato, con il rapporto tra i fotoni emessi nella direzione del rivelatore e i fotoni totali emessi in ciascun punto pari a $k = 10^{-4}$.
 
-**(d)** [3 punti] Sulla base delle quantità sopra indicate, calcolare $A_1$ e $A_2$ e determinare se le corna del Stag crescevano uniformemente al momento della scansione.
+**(d)** [3 punti] Sulla base delle quantità sopra indicate, calcola $A_1$ e $A_2$ e determina se le corna del cervo stavano crescendo in modo uniforme al momento della scansione.
 
 **Fonte:** [Testo (PDF) — p.20](https://drive.google.com/file/d/1CwwUdPEUeMbRrHpO__l9BdjGpmZJsYeY/view)
 **Topic:** [[Nuclear & Particle Physics]], [[Mathematics]]
@@ -513,7 +510,7 @@ Il diagramma della figura 8 mostra la scansione dello Stag, con un diffuso assor
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="PLANCKS 2024 — Dublin — Quesito 7" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/astrophysics,argomento/gravitazione-e-astrofisica,difficolta/5,multidisciplina/multi,object/black-hole,object/star,object/planet"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="PLANCKS 2024 — Dublin — Quesito 7" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/astrophysics,argomento/gravitazione-e-astrofisica,difficolta/5,multidisciplina/multi,object/black-hole,object/star,object/planet,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -639,7 +636,7 @@ Ora immaginate che questo icosaedro fosse un componente in un circuito, dove ogn
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="PLANCKS 2024 — Dublin — Quesito 9" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/thermodynamics,argomento/termodinamica,difficolta/5,multidisciplina/multi"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="PLANCKS 2024 — Dublin — Quesito 9" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/thermodynamics,argomento/termodinamica,difficolta/5,multidisciplina/multi,topic/biology"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -698,7 +695,7 @@ La regola finale significa che il modello è un "giubbotto a singolo termine"  c
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="PLANCKS 2024 — Dublin — Quesito 10" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/thermodynamics,argomento/termodinamica,difficolta/5,multidisciplina/multi,object/star,object/photon"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="PLANCKS 2024 — Dublin — Quesito 10" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/thermodynamics,argomento/termodinamica,difficolta/5,multidisciplina/multi,object/star,object/photon,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 

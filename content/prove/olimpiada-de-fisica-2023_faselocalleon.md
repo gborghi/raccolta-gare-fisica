@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2023 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Gravitazione e Astrofisica"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2023 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Gravitazione e Astrofisica,topic/newtonian-mechanics,topic/conservation-of-energy,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -62,7 +62,7 @@ In a dangerous curve, with a speed limit of 40 km/h, a car A is driving at 36 km
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2023 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Gravitazione e Astrofisica,object/wire,object/electron"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2023 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Gravitazione e Astrofisica,object/wire,object/electron,topic/magnetism,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -126,7 +126,7 @@ The electron charge: $e = -1{,}60 \cdot 10^{-19}$ C
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2023 — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Gravitazione e Astrofisica,object/satellite,object/spring"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2023 — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Gravitazione e Astrofisica,object/satellite,object/spring,topic/gravitation,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -165,25 +165,25 @@ Masa de la Estación Espacial Internacional: $m_{\text{EEI}} = 420 \cdot 10^3$ k
 
 <div class="qlang-split" data-lang="it"></div>
 
-Recentemente, i leoniani Pablo Álvarez Fernández e Sara García Alonso sono stati selezionati dall'Agenzia Spaziale Europea (ESA) per far parte delle nuove squadre europee nello spazio. Probabilmente in una delle loro missioni visitano la Stazione Spaziale Internazionale (SISS), che ogni giorno fa 15 giri e mezzo intorno alla Terra in un'orbita circolare.
+**3 e 4.** Recentemente, i leonesi Pablo Álvarez Fernández e Sara García Alonso sono stati selezionati dall'Agenzia Spaziale Europea (ESA) per far parte delle nuove equipaggi europee nello Spazio. È probabile che, in una delle loro missioni, visitino la Stazione Spaziale Internazionale (ISS), la quale, ogni giorno, compie 15 giri e mezzo attorno alla Terra su un'orbita approssimativamente circolare.
 
-- **A.** Quando si trovano nell'EEA, a che distanza saranno dalla superficie terrestre?
-- **B.** Qual è l'energia cinetica di traslazione dell'EEA?
-- **C.** Se un tornello si allontana dall'EEA, quanto tempo ci vorrà per cadere sulla superficie terrestre?
+- **A.** Quando si troveranno nella EEI, a che distanza saranno dalla superficie terrestre?
+- **B.** Qual è l'energia cinetica di traslazione della EEI?
+- **C.** Se una vite si stacca dall'EEI, quanto tempo ci vorrà perché cada sulla superficie terrestre?
 
-Anche sulla ISS gli astronauti si mantengono in forma e, a tal fine, devono controllare il proprio peso. Poiché nello spazio non c'è forza di gravità, Pablo e Sara dovranno misurare la propria massa corporea mediante un BMMD, che è una sella anatomica montata su un telaio. L'astronauta vi si siede e si assicura saldamente con delle cinghie. Il meccanismo corrispondente mette in moto la sella, la quale inizia a oscillare in modo ritmico grazie a una molla interna.
+Gli astronauti restano in forma anche sulla ISS, e per farlo devono controllare il proprio peso. Poiché nello spazio aperto non c'è forza di gravità, Pablo e Sara dovranno misurare la propria massa corporea mediante un BMMD, che è una sella anatomica montata su un telaio. L'astronauta vi si siede e si assicura saldamente con delle cinghie. Il meccanismo corrispondente mette in moto la sella, la quale inizia a oscillare in modo ritmico grazie a una molla interna.
 
-Se, quando il sedile oscilla con l'astronauta, il periodo di oscillazione è il triplo del periodo che aveva quando oscillava solo con la sua massa,
+Sì, quando la sella oscilla insieme all'astronauta, il periodo di oscillazione è il triplo del periodo che aveva quando oscillava solo con la propria massa,
 
-d) determinare quante volte la massa dell'astronauta è maggiore di quella del sedile.
-e) Calcolare l'ampiezza dell'oscillazione se l'accelerazione massima che l'astronauta si trova a "pesare" è $g/2$ quando la frequenza di oscillazione è di 1 Hz.
-f) Con le condizioni precedenti, calcola la massa dell'astronauta, sapendo che l'energia dell'oscilatore è di 221 J.
+d) determina di quante volte la massa dell'astronauta è maggiore di quella della sella.
+e) Calcola l'ampiezza dell'oscillazione se l'accelerazione massima a cui l'astronauta è sottoposto quando si "pesa" è $g/2$, quando la frequenza di oscillazione è 1 Hz.
+f) Con le condizioni precedenti, calcoli la massa dell'astronauta, sapendo che l'energia dell'oscillatore è 221 J.
 
 **Dati:**
 
-Costante di gravità universale: $G = 6{,}67 \cdot 10^{-11}$ N m2 kg$^{-2}$
+Costante di gravitazione universale: $G = 6{,}67 \cdot 10^{-11}$ N m² kg$^{-2}$
 
-Radiosfera della Terra: $R_T = 6{,}37 \cdot 10^3$ km
+Raggio della Terra: $R_T = 6{,}37 \cdot 10^3$ km
 
 Massa della Terra: $M_T = 5{,}98 \cdot 10^{24}$ kg
 
@@ -197,27 +197,27 @@ Massa della Stazione Spaziale Internazionale: $m_{\text{EEI}} = 420 \cdot 10^3$ 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**3 y 4.** Recientemente, los leoneses Pablo Álvarez Fernández y Sara García Alonso fueron seleccionados por la Agencia Espacial Europea (ESA) para formar parte de las nuevas tripulaciones europeas en el Espacio. They are likely to visit the International Space Station (ISS) on one of their missions, which makes 15 and a half rounds around the Earth each day in an approximately circular orbit.
+**3 and 4.** Recently, Leonese residents Pablo Álvarez Fernández and Sara García Alonso were selected by the European Space Agency (ESA) to be part of the new European crews in space. It is likely that, on one of their missions, they will visit the International Space Station (ISS), which completes 15 and a half orbits around the Earth each day in an approximately circular orbit.
 
-- **A.** When they are in the EEZ, how far away from the Earth's surface will they be?
-- **B.** What is the kinetic energy of the transition of the EMS?
-- **C.** If a screw is detached from the EIA, how long will it take to fall to the earth's surface?
+- **A.** When they are in the ISS, how far will they be from the Earth's surface?
+- **B.** What is the translational kinetic energy of the ISS?
+- **C.** If a screw comes loose from the EEI, how long will it take for it to fall to the Earth's surface?
 
-Astronauts are also keeping fit at ISS, so they need to control their weight. Since there is no gravitational force in outer space, Paul and Sara will have to measure their body mass using a BMMD, which is an anatomical sill mounted on a frame. The astronaut sits on it and holds tightly with harnesses. The corresponding mechanism sets the sill in motion and it starts to oscillate rhythmically thanks to an internal spring.
+Astronauts also stay fit on the ISS, and to do so they must monitor their weight. Since there is no gravitational force in outer space, Pablo and Sara will have to measure their body mass using a BMMD, which is an anatomical saddle mounted on a frame. The astronaut sits on it and secures themselves firmly with harnesses. The corresponding mechanism sets the saddle in motion, and thanks to an internal spring, it begins to oscillate rhythmically.
 
-If, when the saddle oscillates with the astronaut, the oscillation period is three times the period it had when it oscillated with its own mass alone,
+Yes, when the seat oscillates together with the astronaut, the oscillation period is three times the period it had when it oscillated with its own mass alone,
 
-(d) determine how many times the mass of the astronaut is greater than that of the saddle.
-(e) Calculate the amplitude of the oscillation if the maximum acceleration the astronaut is subjected to when 'weighing' is $g/2$ when the oscillation frequency is 1 Hz.
-(f) Under the above conditions, calculate the astronaut's mass, knowing that the oscillator's energy is 221 J.
+d) determine how many times the astronaut's mass is greater than the saddle's mass.
+e) Calculate the amplitude of the oscillation if the maximum acceleration experienced by the astronaut when "weighing themselves" is $g/2$ when the oscillation frequency is 1 Hz.
+f) Under the preceding conditions, calculate the astronaut's mass, given that the energy of the oscillator is 221 J.
 
 **Data:**
 
-Constante de gravitación universal: $G = 6{,}67 \cdot 10^{-11}$ N m² kg$^{-2}$
+Universal gravitational constant: $G = 6{,}67 \cdot 10^{-11}$ N m² kg$^{-2}$
 
-Radius of the Earth: $R_T = 6{,}37 \cdot 10^3$ km
+Earth's radius: $R_T = 6{,}37 \cdot 10^3$ km
 
-The weight of the earth: $M_T = 5{,}98 \cdot 10^{24}$ kg
+Mass of the Earth: $M_T = 5{,}98 \cdot 10^{24}$ kg
 
 Mass of the International Space Station: $m_{\text{EEI}} = 420 \cdot 10^3$ kg
 

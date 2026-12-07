@@ -42,13 +42,14 @@ processo?
 <div class="qlang-split" data-lang="en"></div>
 
 1. Variation of pressure with altitude
-1.1. Assume that the air temperature is uniform and equal to $T_0$. Write the expression for atmospheric pressure $p$ as a function of altitude $z$.
-1.2. Assume that the atmospheric temperature depends on altitude according to the relation:
-$$T(z) = T(0) - \Lambda z$$, where $\Lambda$ is a constant, called the atmospheric temperature lapse rate (the vertical temperature gradient is $-\Lambda$).
-1.2.1. Write the expression for atmospheric pressure $p$ as a function of height $z$.
-1.2.2. When air density increases with altitude, a process known as free convection occurs. For what values of $\Lambda$ does this process occur?
+1.1. Suppose that the air temperature is uniform and equal to $T_0$. Write the expression for atmospheric pressure $p$ as a function of altitude $z$. 1.2. Assume that the atmospheric temperature depends on altitude according to the relation: $$T(z) = T(0) - \Lambda z$$, where $\Lambda$ is a constant called the atmospheric temperature lapse rate (the vertical temperature gradient is $-\Lambda$). 1.2.1. Write the expression for atmospheric pressure $p$ as a function of height $z$. 1.2.2. When air density increases with height, a process called free convection occurs. For which values of $\Lambda$ does this process occur?
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1dm2tVp8CW_TmTzff03Oq60Uz43lfLKtq/view)
+**Topic:** [[Fluid Mechanics]], [[Thermodynamics]]
+**Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Differential Equations (metodo)|Differential Equations]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Gas (object)|Gas]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1ubxtlhgYNOqeIM_RGlcqhTzJQW1QFQru/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1dm2tVp8CW_TmTzff03Oq60Uz43lfLKtq/view)
 
 
 
@@ -163,24 +164,8 @@ stabile in funzione di $\Lambda$ e di $\Gamma$.
 
 <div class="qlang-split" data-lang="en"></div>
 
-3. The atmospheric stability
-In this part, we assume that $T$ depends linearly on altitude.
-3.1. Consider an initial air mass in equilibrium with the surrounding air at
-a height $z_0$, i.e. a mass having a temperature equal to that of the air
-around. If the mass moves slightly up and down (e.g. for turbulence
-The atmospheric pressure of the air is the same as that of the atmospheric pressure.
-- The air mass returns to the initial altitude, $z_0$: the mass balance is stable.
-The atmosphere is called stable.
-- The mass continues to move in the same direction: the mass balance is
-It's unstable. The atmosphere is unstable.
-- The air mass remains in the new position: the mass balance is
-It's not that important. The atmosphere is called neutral.
-Quale condizione deve soddisfare $\Lambda$ affinché l’atmosfera sia stabile, instabile, o
-Neutral?
-3.2. A mass has its soil temperature $T_\text{parcel}(0)$ greater than the temperature
-$T(0)$ of the surrounding air. The air-static thrust will raise the mass. You were collecting
-The maximum altitude the mass can reach in the case of atmosphere
-stable in terms of $\Lambda$ and $\Gamma$.
+3. Atmospheric stability
+In this part, we assume that $T$ depends linearly on altitude. 3.1. Consider an air mass initially in equilibrium with the surrounding air at an altitude of $z_0$, that is, a mass having a temperature equal to that of the surrounding air. If the mass moves slightly up and down (e.g., due to atmospheric turbulence), one of the following three cases occurs: - The air mass returns to the initial altitude, $z_0$: the equilibrium of the mass is stable. The atmosphere is said to be stable. - The mass continues to move in the same direction: the equilibrium of the mass is unstable. The atmosphere is unstable. - The air mass remains in the new position: the equilibrium of the mass is indifferent. The atmosphere is said to be neutral. What condition must $\Lambda$ satisfy for the atmosphere to be stable, unstable, or neutral? 3.2. A mass has a ground-level temperature $T_\text{parcel}(0)$ greater than the temperature $T(0)$ of the surrounding air. Buoyancy will cause the mass to rise. Derive the expression for the maximum height that the mass can reach in the case of a stable atmosphere, in terms of $\Lambda$ and $\Gamma$.
 
 **Topic:** [[Fluid Mechanics]], [[Thermodynamics]], [[Newtonian Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -242,24 +227,11 @@ Dati registrati da un pallone alle 7:00 di mattina in un giorno di Novembre ad H
 <div class="qlang-split" data-lang="en"></div>
 
 4. Mixing height
-4.1. Table 1 shows the air temperatures recorded by a radio ball
-At 7:00 a.m. on a November day in Hanoi. The change in temperature
-with height can be described approximately by the formula $T(z) = T(0) - \Lambda z$
-with different fall rates $\Lambda$ in three layers: 0 < z < 96 m, 96 m < z < 119 m, 119 m < z <
-215 m.
-Consider a mass of air with a temperature of $T_\text{parcel}(0) = 22\ ^\circ\text{C}$ rising from the ground.
-Based on the data provided in Table 1 and using the linear approximation mentioned above,
-The mass temperature at altitudes of 96 m and 119 m shall be calculated.
-4.2. Determine the maximum altitude $H$ that the mass can reach and the maximum altitude
-The mass temperature is $T_\text{parcel}(H)$.
-$H$ is called mixing height. In this layer the pollutants
-The resulting emissions to the soil can be mixed with air in the atmosphere (e.g. by wind,
-Turbulence and dispersion) and they dilute.
+4.1. Table 1 shows the air temperatures recorded by a radiosonde at 7:00 a.m. on a November day in Hanoi. The variation of temperature with height can be approximately described by the formula $T(z) = T(0) - \Lambda z$, with different lapse rates $\Lambda$ in the three layers: 0 < z < 96 m, 96 m < z < 119 m, 119 m < z < 215 m. Consider an air mass with temperature $T_\text{parcel}(0) = 22\ ^\circ\text{C}$ rising from the ground. Based on the data provided in Table 1 and using the linear approximation mentioned above, calculate the temperature of the mass at altitudes of 96 m and 119 m. 4.2. Determine the maximum altitude $H$ that the mass can reach and the temperature $T_\text{parcel}(H)$ of the mass. $H$ is called the mixing height. In this layer, pollutants emitted at the ground can mix with the air in the atmosphere (for example, due to wind, turbulence, and dispersion) and become diluted.
 
-The following table shows the following:
-Data recorded from a balloon at 7:00 a.m. on a November day in Hanoi.
+Table 1: Data recorded by a balloon at 7:00 a.m. on a November day in Hanoi.
 
-| Altitudine, m | Temperatura, $^\circ\text{C}$ | Altitudine, m | Temperatura, $^\circ\text{C}$ |
+| Altitude, m | Temperature, $^\circ\text{C}$ | Altitude, m | Temperature, $^\circ\text{C}$ |
 |---|---|---|---|
 | 5 | 21.5 | 136 | 20.3 |
 | 60 | 20.6 | 145 | 20.4 |
@@ -357,4 +329,8 @@ Data: $L = 15$ km, $W = 8$ km, $u = 1$ m/s.
 ![[_attachments/Teorico 3 Hanoi/Teorico 3 Hanoi_p5_f1.png]]
 <!--fig:end-->
 
+**Topic:** [[Fluid Mechanics]], [[Thermodynamics]]
+**Metodi:** [[Differential Equations (metodo)|Differential Equations]], [[Physical Modeling (metodo)|Physical Modeling]], [[Continuity Equation (metodo)|Continuity Equation]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Gas (object)|Gas]]
 **Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1dm2tVp8CW_TmTzff03Oq60Uz43lfLKtq/view)

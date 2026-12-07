@@ -5,8 +5,6 @@ concept_id: method_conservation_laws
 tags:
   - graph/method
 ---
-<img class="concept-icon" src="../static/concept-icons/conservation-laws-metodo.svg" alt="" loading="lazy">
-
 
 
 *Method* — **614** problemi/quesiti.

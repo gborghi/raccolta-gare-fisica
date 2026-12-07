@@ -11,6 +11,8 @@ pdf: gare di altri paesi/Brasile/2006-2011/OBF2006_F3_exp_8a_gab.pdf
 cluster: Gravitazione e Astrofisica
 n_problemi: '5'
 tags:
+  - topic/fluid-mechanics
+  - topic/newtonian-mechanics
   - kg/prova
   - anno/2006
   - paese/Brasile

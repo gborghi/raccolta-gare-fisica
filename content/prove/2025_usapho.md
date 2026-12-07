@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="USAPhO 2025 — Quesito 1" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,object/cylinder,object/droplet"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="USAPhO 2025 — Quesito 1" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,object/cylinder,object/droplet,topic/rotational-dynamics,topic/fluid-mechanics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -68,10 +68,11 @@ d. Lo scosso richiede energia, che possiamo modellare in modo crudo come l'energ
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Cylinder (object)|Cylinder]], [[Droplet (object)|Droplet]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1Y59OHIDkv_paFc_wJTOWOSFG_SwqBSFl/view)
+**Risposta:** **a) a = ARω²√(A² sen⁴(ωt) + cos²(ωt)) · b) ω² ∼ σ/(ρr²R) · c) n = −1/6 · d) l'asciugatura all'aria conviene solo per M ≳ 3 × 10¹⁸ kg (massa da asteroide): in pratica per nessun mammifero**
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="USAPhO 2025 — Quesito 2" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,object/star,object/black-hole"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="USAPhO 2025 — Quesito 2" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,object/star,object/black-hole,topic/gravitation,topic/astrophysics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -136,10 +137,11 @@ g. Trova il valore di $n$. Per semplicità, supponiamo che le energie totali dei
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Star (object)|Star]], [[Black Hole (object)|Black Hole]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1Y59OHIDkv_paFc_wJTOWOSFG_SwqBSFl/view)
+**Risposta:** **a) R (ogni punto descrive una circonferenza di raggio R, traslata rispetto all'orbita) · b) g_T ≈ 2GMr/R³ · c) R = r(2M/m)^(1/3) ≈ 9 × 10¹⁰ m, R/R_s ≈ 30 · d) 0.5 · e) v_f = (2M/m)^(1/6)√(Gm/r) ≈ 5 × 10⁶ m/s · f) T_f = 2π√(a³/(GM)) = 2π√(r³/(2Gm))·√(M/m) ≈ 7 × 10⁶ s ≈ 80 giorni · g) n = 5/3**
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="USAPhO 2025 — Quesito 3" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,object/solenoid,object/wire,object/coil"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="USAPhO 2025 — Quesito 3" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,object/solenoid,object/wire,object/coil,topic/electromagnetism,topic/magnetism,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -188,10 +190,11 @@ e. Estimare il valore numerico del campo magnetico massimo che può essere raggi
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Solenoid (object)|Solenoid]], [[Wire (object)|Wire]], [[Coil (object)|Coil]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1Y59OHIDkv_paFc_wJTOWOSFG_SwqBSFl/view)
+**Risposta:** **a) P = B²/(2µ₀) · b) B ≤ √((π/2)(t/a)σµ₀) · c) B ≈ 2.2 T · d) B² ≤ (π/2)σµ₀ ln(b/a) · e) B ≈ 23.3 T**
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="USAPhO 2025 — Quesito 4" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,object/disk"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="USAPhO 2025 — Quesito 4" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,object/disk,topic/rotational-dynamics,topic/newtonian-mechanics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -242,10 +245,11 @@ c. Ora ci sono due formiche sul disco! La seconda formica (anche di massa $m$) i
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Disk (object)|Disk]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1Y59OHIDkv_paFc_wJTOWOSFG_SwqBSFl/view)
+**Risposta:** **a) v/2 · b) v′ = v/4 (con ω_d = −v/R, ω_cm = v/(2R); la soluzione ufficiale scrive R/4 per refuso) · c) solo θ = 0**
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="USAPhO 2025 — Quesito 5" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="USAPhO 2025 — Quesito 5" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,topic/oscillations-e-waves,topic/thermodynamics,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -279,33 +283,29 @@ d. If the plane travels slower without changing direction, its sonic boom could 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema B2: dov'è il Kaboom?
+**Problema B2: Dov'è il Boom?**
 
-Un aereo vola orizzontalmente a velocità costante $v$ e altitudine $z = H$. La velocità del suono ad altitudine $z$ è data da
-$$c(z) = \alpha\sqrt{T(z)},$$
-in cui $\alpha$ è una costante. Supponiamo $v > c(H)$, e definire il numero di Mach come
-$$\mathcal{M} \equiv \frac{v}{c(H)} > 1.$$
-Se $c(z)$ è costante per tutti $z$, allora l'envelope è un cono con mezzo angolo $\theta$ dove $\sin\theta = \frac{1}{\mathcal{M}}$ e si propaga con la velocità del suono $c$.
+Un aereo vola orizzontalmente a velocità costante $v$ e a quota $z = H$. La velocità del suono alla quota $z$ è data da $$c(z) = \alpha\sqrt{T(z)},$$, dove $\alpha$ è una costante. Si supponga $v > c(H)$ e si definisca il numero di Mach come $$\mathcal{M} \equiv \frac{v}{c(H)} > 1.$$. Se $c(z)$ è costante per tutti gli $z$, allora l'involucro è un cono con angolo semplano $\theta$, dove $\sin\theta = \frac{1}{\mathcal{M}}$, e si propaga alla velocità del suono $c$.
 
-a. Segna la busta.
+a. Disegna a mano libera l'involucro.
 
 b. Ora, la velocità del suono dipende dall'altitudine perché la temperatura non è uniforme. Per le altitudini che ci interessano, il seguente modello lineare funziona bene:
-$$T(z) = T_0 - \beta z,$$
-in cui $\beta > 0$ è una costante. Segna la busta del boom.
+$$T(z) = T_0 - \beta z,$$, dove $\beta > 0$ è una costante. Traccia l'involucro del braccio.
 
-c. Se il numero di Mach è abbastanza grande, il boom sonore colpisce il terreno. Supponiamo che sia abbastanza grande. Sul terreno, ci sono due sensori a $z = 0$ e $z = h$, uno direttamente sopra l'altro. Supponiamo $h \ll H$ e $\beta h \ll T_0$. Al momento $t_1$, il sensore superiore riceve il segnale sonoro e in un momento successivo, il sensore inferiore riceve anche il segnale. Esprimere il numero di Mach $\mathcal{M}$ dell'aereo in termini di $H$, $h$, $t$, $T_0$, $\alpha$, $\beta$, dove $t = t_2 - t_1$.
+c. Se il numero di Mach è sufficientemente grande, il bang sonico raggiunge il suolo. Si assuma che sia sufficientemente grande. A terra, ci sono due sensori in $z = 0$ e $z = h$, uno direttamente sopra l'altro. Si assumano $h \ll H$ e $\beta h \ll T_0$. Al tempo $t_1$, il sensore superiore riceve il segnale del bang sonico e, in un momento successivo, anche il sensore inferiore riceve il segnale. Si esprima il numero di Mach $\mathcal{M}$ dell'aereo in funzione di $H$, $h$, $t$, $T_0$, $\alpha$, $\beta$, dove $t = t_2 - t_1$.
 
-d. Se l'aereo viaggia più lentamente senza cambiare direzione, il suo boom sonore potrebbe non più essere udito dal suolo per il numero di Mach $1 < \mathcal{M} < \mathcal{M}_{\max}$. Qual è il limite superiore per il numero di Mach $\mathcal{M}_{\max}$ per il quale può verificarsi questo? Esprimere la risposta in termini di $T_0$, $H$, $\alpha$, $\beta$. Non è necessaria necessariamente la necessità di tutti questi parametri.
+d. Se l'aereo viaggia più lentamente senza cambiare direzione, per il numero di Mach $1 < \mathcal{M} < \mathcal{M}_{\max}$ il suo boom sonico potrebbe non essere più udibile dal suolo. Qual è il limite superiore per il numero di Mach $\mathcal{M}_{\max}$ per cui ciò può verificarsi? Esprimi la risposta in termini di $T_0$, $H$, $\alpha$, $\beta$. Non è necessario utilizzare necessariamente tutti questi parametri.
 
 **Topic:** [[Oscillations & Waves]], [[Thermodynamics]], [[Geometric Optics]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[Ray Tracing (metodo)|Ray Tracing]], [[Snell's Law (metodo)|Snell's Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1Y59OHIDkv_paFc_wJTOWOSFG_SwqBSFl/view)
+**Risposta:** **a) un cono di semiapertura θ con sen θ = 1/M · b) per la legge di Snell sen θ(z)/c(z) = 1/v: il fronte si incurva, meno ripido vicino al suolo · c) M = [(1 − βH/T₀)(1 − α²t²T₀/h²)]^(−1/2) ≈ (1 + βH/(2T₀))(1 + α²t²T₀/(2h²)) · d) M_max = c(0)/c(H) = √(T₀/(T₀ − βH)) (con β = 6.5 K/km, H = 11 km, T₀ = 300 K: ≈ 1.146)**
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="USAPhO 2025 — Quesito 6" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,object/mirror"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="USAPhO 2025 — Quesito 6" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,object/mirror,topic/wave-optics,topic/oscillations-e-waves,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -354,41 +354,39 @@ e. The uncertainty principle states $\Delta x\,\Delta p \geq \dfrac{\hbar}{2}$. 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Problema B3: bloccato e modificato**
+**Problema B3: Bloccato e Modato**
 
-a. Considerate due specchi rivolti l'uno all'altro separati da una distanza $L$ (un risonatore FabryPérot). La cavità (lo spazio tra i due specchi) è in vuoto (indice di rifrazione $n = 1$, nessuna dispersione), e i specchi hanno elevate riflettività, in modo che la condizione principale di risonanza è che un numero intero multiplo di mezza lunghezza d'onda si inserisca nella cavità. Un impulso luminoso contenente molteplici frequenze diverse viaggia tra i specchi e interferisce con se stesso.
+a. Si considerino due specchi uno di fronte all'altro, separati da una distanza $L$ (un risonatore di Fabry–Pérot). La cavità (lo spazio compreso tra i due specchi) è nel vuoto (indice di rifrazione $n = 1$, nessuna dispersione), e gli specchi hanno elevate riflettività, cosicché la condizione di risonanza principale è che un multiplo intero di semilunghezze d'onda stia all'interno della cavità. Un impulso luminoso contenente più frequenze diverse si propaga tra gli specchi e interferisce con se stesso.
 
-   i. Indicare la condizione di risonanza in termini di $L$ e lunghezza d'onda $\lambda$.
+i. Enunciare la condizione per la risonanza in termini di $L$ e della lunghezza d'onda $\lambda$.
 
-   ii. Scrivere un'espressione per le frequenze angolari risonanti $\omega_m$, con $m$ che conti ogni possibile risonanza.
+ii. Scrivi un'espressione per le frequenze angolari di risonanza $\omega_m$, con $m$ che conta ciascuna delle possibili risonanze.
 
-iii. Qual è l'intervallo di frequenza angolare $\Delta\omega \equiv \omega_{m+1} - \omega_m$ tra le frequenze angolari adiacenti?
+iii. Qual è la spaziatura in frequenza angolare $\Delta\omega \equiv \omega_{m+1} - \omega_m$ tra frequenze angolari adiacenti?
 
-b. Il campo elettrico degli antinodi delle onde in piedi nel risonatore è una sovrapposizione di oscillazioni alle frequenze angolari risonanti ed è dato da:
-$$E_{\text{before}}(t) = \sum_{k=-\infty}^{+\infty} E_k \cos\!\left(k\,\Delta\omega\, t\right).$$
-Ora supponiamo di introdurre un mezzo di guadagno (come un cristallo dopato) nella cavità laser. Il mezzo di guadagno assorbe completamente la luce in arrivo e la emette nuovamente su un intervallo finito di frequenze angolari $N$ incentrate intorno a una frequenza angolare $\omega_0$, che coincide con uno dei valori $\omega_m$ definiti sopra. All'interno di questa larghezza di banda, il mezzo di guadagno amplifica e supporta le oscillazioni di tutti $\omega_m$ che rientrano nell'intervallo. (Supponiamo che $N$ sia un numero impar.)
+b. Il campo elettrico nei punti antinodali delle onde stazionarie nel risonatore è una sovrapposizione di oscillazioni alle frequenze angolari di risonanza ed è dato da:
+$$E_{\text{before}}(t) = \sum_{k=-\infty}^{+\infty} E_k \cos\!\left(k\,\Delta\omega\, t\right).$$ Ora supponiamo di introdurre un mezzo di guadagno (come un cristallo drogato) nella cavità laser. Il mezzo di guadagno assorbe completamente la luce in arrivo e la riemette su un intervallo finito di $N$ frequenze angolari centrato attorno a una certa frequenza angolare $\omega_0$, che coincide con uno dei valori di $\omega_m$ determinati sopra. All'interno di questa larghezza di banda, il mezzo di guadagno amplifica e sostiene le oscillazioni a tutte le $\omega_m$ che ricadono nell'intervallo. (Si assuma che $N$ sia un numero dispari.)
 
-Supponiamo che ciascuna di queste frequenze angolari $N$, anche denominate modi, abbia la stessa ampiezza $E_0$, e che le loro fasi siano bloccate in modo tale che vi sia una fase relativa zero tra di loro a $t = 0$. Questa condizione è nota come **locking mode**. Impostare la loro fase comune in modo che tutti i campi elettrici siano espressi come funzioni cosini, coerenti con la forma di $E_{\text{before}}(t)$.
+Si assuma che ciascuna di queste $N$ frequenze angolari—note anche come modi—abbia la stessa ampiezza $E_0$, e che le loro fasi siano bloccate in modo tale che a $t = 0$ la fase relativa tra di esse sia nulla. Questa condizione è nota come **mode locking**. Si imposti la loro fase comune in modo che tutti i campi elettrici siano espressi come funzioni coseno, in accordo con la forma di $E_{\text{before}}(t)$.
 
-   i. Scrivere un'espressione per il campo elettrico totale $E_{\text{after}}(t)$ come la somma di queste $N$ frequenze angolari spaziate ugualmente (con fase relativa zero).
+i. Scrivi un'espressione per il campo elettrico totale $E_{\text{after}}(t)$ come somma di questi $N$, a frequenze angolari equispaziate (con fase relativa nulla).
 
-   ii. Mostra che nel limite di molte frequenze angolari ($\Delta\omega \ll \omega_0$, $N \gg 1$), il campo elettrico a seconda del tempo assume circa la seguente forma:
-$$E_{\text{after}}(t) \approx E_0\, f(\omega_0, t)\, \frac{\sin\!\left(\dfrac{N\,(\Delta\omega)\,t}{2}\right)}{\sin\!\left(\dfrac{(\Delta\omega)\,t}{2}\right)}$$
-e determinare la funzione $f(\omega_0, t)$.
+ii. Dimostrare che, nel limite di molte frequenze angolari ($\Delta\omega \ll \omega_0$, $N \gg 1$), il campo elettrico dipendente dal tempo assume approssimativamente la seguente forma: $$E_{\text{after}}(t) \approx E_0\, f(\omega_0, t)\, \frac{\sin\!\left(\dfrac{N\,(\Delta\omega)\,t}{2}\right)}{\sin\!\left(\dfrac{(\Delta\omega)\,t}{2}\right)}$$, e determinare la funzione $f(\omega_0, t)$.
 
-c. Per rispondere alla parte successiva del problema, supponiamo che $N$ sia impar e troviamo il seguente limite quando $a = \pi m$, dove $m$ è un intero:
+c. Per rispondere alla parte successiva del problema, si assuma che $N$ sia dispari e si determini il seguente limite quando $a = \pi m$, dove $m$ è un numero intero:
 $$\lim_{x \to a} \frac{\sin(Nx)}{\sin x}.$$
 
-d. Il blocco in modalità può aumentare notevolmente l'intensità massima $I$ della uscita laser. Per rispondere alle seguenti domande, utilizzare l'espressione $I = \gamma E^2$, dove $\gamma$ è una costante nota.
+d. Il bloccaggio del modo può aumentare drasticamente l'intensità di picco $I$ dell'emissione laser. Utilizzare l'espressione $I = \gamma E^2$, in cui $\gamma$ è una costante nota, per rispondere alle seguenti domande.
 
-   i. Determinare l'intensità istantanea totale $I_{\text{after}}(t)$ del campo elettrico.
+i. Determinare l'intensità istantanea totale $I_{\text{after}}(t)$ del campo elettrico.
 
-   ii. Qual è l'intensità massima possibile del campo totale e a che ora viene raggiunto?
+ii. Qual è l'intensità massima possibile del campo totale, e in quali istanti viene raggiunta?
 
-e. Il principio di incertezza indica $\Delta x\,\Delta p \geq \dfrac{\hbar}{2}$. In ottica, ci interessa più la durata del pulso che la sua estensione spaziale; i due sono correlati via $\Delta x = c\,\Delta t$. Considerate il problema di impostare un impulso laser molto breve. Utilizzare il principio di incertezza per stimare la larghezza di banda richiesta (intervallo di frequenze). Confrontate questo con la relazione tra durata del pulso e larghezza di banda che stiamo ottenendo in questo problema.
+e. Il principio di indeterminazione afferma $\Delta x\,\Delta p \geq \dfrac{\hbar}{2}$. In ottica, di solito ci interessa di più la durata dell'impulso piuttosto che la sua estensione spaziale; i due aspetti sono correlati tramite $\Delta x = c\,\Delta t$. Si consideri il problema della generazione di un impulso laser molto breve. Si utilizzi il principio di indeterminazione per stimare la larghezza di banda richiesta (l'intervallo di frequenze). Si confronti tale stima con la relazione tra durata dell'impulso e larghezza di banda del guadagno che stiamo ottenendo in questo problema.
 
 **Topic:** [[Wave Optics]], [[Oscillations & Waves]], [[Modern-Quantum Physics]]
 **Metodi:** [[Superposition Principle (metodo)|Superposition Principle]], [[Wave Equation (metodo)|Wave Equation]], [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1Y59OHIDkv_paFc_wJTOWOSFG_SwqBSFl/view)
+**Risposta:** **a) i) mλ/2 = L · ii) ω_m = mπc/L · iii) Δω = πc/L · b) i) E_after(t) = E₀ Σ cos((ω₀ + kΔω)t), k da −(N − 1)/2 a (N − 1)/2 · ii) f(ω₀, t) = cos(ω₀t) · c) N · d) i) I_after(t) = γE₀² cos²(ω₀t)·[sen(NΔωt/2)/sen(Δωt/2)]² · ii) I_max = γN²E₀², per t = 2πm/Δω · e) ΔtΔω ≥ 1; qui la banda è NΔω e la durata dell'impulso t ∼ 1/(NΔω), in accordo con il principio di indeterminazione**

@@ -261,37 +261,37 @@ List of dates of the peaks of 7 meteor showers: 12 Aug, 1 Sep, 21 Oct, 17 Nov, 1
 
 <div class="qlang-split" data-lang="it"></div>
 
-L'orbita terrestre interseca le orbite di diverse comete attorno al Sole. Mentre la Terra passa attraverso un tale punto di intersezione in un determinato giorno dell'anno ("data di picco"), la traccia di detriti lasciati dalla cometa produce un gran numero di meteori in poche ore. Questi eventi sono noti come "piogge di meteori". Le tracce di tutti i meteoriti sembrano divergere da un punto fisso nel cielo, chiamato "punto radiante". La doccia prende il nome dalla costellazione in cui si trova questo punto radiante.
+L'orbita terrestre interseca le orbite di diversi cometi attorno al Sole. Quando la Terra attraversa un tale punto di intersezione in un determinato giorno dell'anno ("data di picco"), la scia di detriti lasciata dal cometa genera un gran numero di meteore nell'arco di poche ore. Questi eventi sono noti come "piogge di meteore". Le tracce di tutte le meteore sembrano divergere da un punto fisso nel cielo, chiamato "punto radiante". La piogga prende il nome dalla costellazione in cui si trova questo punto radiante.
 
-(a) **[7]** I punti radianti di 7 piogge di meteore proeminenti sono indicati dai triangoli e etichettati come lettere da A a G nella mappa celeste di seguito. Identifica queste docce tra quelle elencate nella tabella e scrivi l'etichetta nella riga corrispondente (potresti ignorare le docce che non sono mostrate sulla mappa). Non devi scrivere alcuna giustificazione.
+(a) **[7]** I punti radianti di 7 importanti piogge di meteore sono indicati dai triangoli e contrassegnati con le lettere da A a G nella mappa celeste sottostante. Identifica queste piogge tra quelle elencate nella tabella e scrivi l'etichetta nella riga corrispondente (puoi ignorare le piogge non mostrate sulla mappa). Non è necessario fornire alcuna motivazione.
 
-Queste piogge di meteoriti si verificano quando la Terra attraversa la traccia di detriti lasciati da qualche cometa nel piano eclittico. Chiaramente, questo è correlato alla posizione del Sole in quel momento. Le linee verticali della data schematica indicano l'Ascensione destra (RA)  una coordinata celeste (simile alle longitudini in geografia), espressa in "ore" che vanno da 0h a 24h, che viene utilizzata per specificare la posizione di un oggetto nel cielo. Le stelle lontane hanno un'AR fissa, ma gli oggetti vicini come il Sole cambiano la loro RA a causa della rivoluzione della Terra. La RA del Sole è di 0h all'equinozio vernale (primavera) e aumenta nel corso dell'anno, spazzando l'intero intervallo, mentre il Sole passa attraverso le costellazioni zodiacali. Ad esempio, il Sole si trova nella costellazione dello Scorpione a novembre.
+Queste piogge di meteore si verificano quando la Terra attraversa la scia di detriti lasciata da una cometa nel piano eclittico. Chiaramente, ciò è correlato alla posizione del Sole in quel momento. Le linee verticali nella mappa celeste fornita indicano l'ascensione retta (AR), una coordinata celeste (simile alle longitudini in geografia), espressa in "ore" comprese tra 0h e 24h, utilizzata per specificare la posizione di un oggetto nel cielo. Le stelle lontane hanno un'ascensione retta fissa, ma gli oggetti vicini come il Sole ne cambiano l'ascensione retta a causa della rivoluzione terrestre. L'ascensione retta del Sole è pari a 0h all'equinozio di primavera e aumenta nel corso dell'anno, percorrendo l'intero intervallo, mentre il Sole attraversa le costellazioni dello zodiaco. Ad esempio, in novembre il Sole si trova nella costellazione dello Scorpione.
 
-b) **[7]** Con le informazioni di cui sopra, identificare le date di picco delle 7 piogge di meteoriti tra le liste di seguito indicate e scrivere nella tabella data. Non devi scrivere alcuna giustificazione.
+(b) **[7]** Utilizzando le informazioni sopra riportate, individua le date di picco delle 7 piogge di meteore tra quelle elencate di seguito e scrivile nella tabella fornita. Non è necessario fornire alcuna giustificazione.
 
-Elenco delle date dei picchi di 7 piogge di meteoriti: 12 agosto, 1 settembre, 21 ottobre, 17 novembre, 19 dicembre, 8 febbraio, 14 marzo.
+Elenco delle date dei picchi di 7 piogge di meteore: 12 ago, 1 set, 21 ott, 17 nov, 19 dic, 8 feb, 14 mar.
 
 <!--fig:start-->
-**Quesito 5**
+**Domanda 5**
 ![[IOQA2022-PartII-Questions-en_p4_f1.png]]
 <!--fig:end-->
 
-*Figura 1: Qui i cerchi/punti pieni rappresentano le stelle, i triangoli pieni rappresentano i radianti delle piogge di meteori e la curva sinusoidale rappresenta il percorso annuale del Sole (Ecliptica).*
+*Figura 1: Qui i cerchi/punti pieni rappresentano le stelle, i triangoli pieni rappresentano i radianti delle piogge di meteore e la curva sinusoidale rappresenta il percorso annuale del Sole (eclittica).*
 
-♬ Nome della doccia di meteoriti ♬ Etichetta alfabetica ♬ Data di picco ♬
+| Nomi delle piogge di meteore | Etichetta alfabetica | Data del picco |
 | --- | --- | --- |
-♬ Alpha Capricornio ♬
-♬ Alpha Centaurids ♬
-# Le origini #
-# Diciembre Leonis Minorids #
-# Dragoni #
- Gamma Normids 
-♬ Gamma Ursae Minorids ♬
-♬ Gemini ♬
-# Leoni #
-# Le liriche #
-# Orionidi #
-Perseids.
+| Alfa Capricornidi | | |
+| Alfa Centauridi | | |
+| Aurigidi | | |
+| Dicembre Leonis Minoridi | | |
+| Draconidi | | |
+| Gamma Normidi | | |
+| Gamma Ursae Minoridi | | |
+| Geminidi | | |
+| Leonidi | | |
+| Liridi | | |
+| Orionidi | | |
+| Perseidi | | |
 
 **Topic:** [[Astrophysics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]

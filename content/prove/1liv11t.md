@@ -36,14 +36,20 @@ Qual è l'ordine di grandezza delle somme che il computer riesce a fare nel temp
 
 A laptop performs about 30 million additions per second.
 
-What is the order of magnitude of the additions that the computer can do in the time you have available to answer the questionnaire?
+What is the order of magnitude of the sums that the computer can perform in the time you have available to answer the questionnaire?
 
 - **A.** $10^{9}$
 - **B.** $10^{11}$
 - **C.** $10^{13}$
 - **D.** $10^{15}$
 - **E.** $10^{17}$
-**Answer:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
+
+**Topic:** [[Order-of-Magnitude Estimation]]
+**Metodi:** [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
+**Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/12RyqYyBn_UvpYXvbBMP7iZIb8Cgdc_X4/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
 
 
 
@@ -76,7 +82,7 @@ Qual è il modulo della velocità $v$ del carrello da 2 kg dopo l'urto?
 
 <div class="qlang-split" data-lang="en"></div>
 
-Two carts move along a straight line and collide. The relevant data are shown in the figure (at the top). After the collision the two carts move as shown in the lower part of the figure.
+Two carts move along a straight line and collide. The relevant data are shown in the figure (at the top). After the collision, the two carts move as shown in the lower part of the figure.
 
 What is the magnitude of the velocity $v$ of the 2 kg cart after the collision?
 
@@ -89,7 +95,13 @@ What is the magnitude of the velocity $v$ of the 2 kg cart after the collision?
 ![[_attachments/1liv11T/1liv11T_p3_f1.png]]
 *Before/after collision, two carts*
 <!--fig:end-->
-**Answer:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
+
+**Topic:** [[Conservation of Momentum]], [[Newtonian Mechanics]]
+**Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Cart (object)|Cart]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/12RyqYyBn_UvpYXvbBMP7iZIb8Cgdc_X4/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
 
 
 
@@ -118,16 +130,22 @@ Trovare a che distanza dall'oggetto si forma l'immagine.
 
 <div class="qlang-split" data-lang="en"></div>
 
-An object is located at a distance $p = 10\text{ cm}$ from a converging lens with focal length $f = 30\text{ cm}$.
+An object is located at a distance of $p = 10\text{ cm}$ from a converging lens with a focal length of $f = 30\text{ cm}$.
 
-Find at what distance from the object the image is formed.
+Find the distance from the object at which the image is formed.
 
 - **A.** 5 cm
 - **B.** 10 cm
 - **C.** 15 cm
 - **D.** 20 cm
 - **E.** 25 cm
-**Answer:** **A** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
+
+**Topic:** [[Geometric Optics]]
+**Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Lens (object)|Lens]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/12RyqYyBn_UvpYXvbBMP7iZIb8Cgdc_X4/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
 
 
 
@@ -160,9 +178,9 @@ Qual è l'automobile che ha l'accelerazione più grande in modulo, nell'interval
 
 <div class="qlang-split" data-lang="en"></div>
 
-The diagram represents the velocity-time trend of five different cars, A, B, C, D and E.
+The diagram shows the speed-time behavior of five different cars, A, B, C, D, and E.
 
-Which car has the greatest acceleration in magnitude, in the time interval from 10 s to 15 s?
+Which car has the greatest magnitude of acceleration in the time interval from 10 s to 15 s?
 
 - **A.** A
 - **B.** B
@@ -173,7 +191,13 @@ Which car has the greatest acceleration in magnitude, in the time interval from 
 ![[_attachments/1liv11T/1liv11T_p3_f2.png]]
 *Velocity-time graph for five cars*
 <!--fig:end-->
-**Answer:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Graph Linearization (metodo)|Graph Linearization]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/12RyqYyBn_UvpYXvbBMP7iZIb8Cgdc_X4/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
 
 
 
@@ -206,9 +230,9 @@ Quale dei grafici seguenti rappresenta meglio la sua velocità in funzione del t
 
 <div class="qlang-split" data-lang="en"></div>
 
-A balloon, after being inflated by mouth, is dropped from the ceiling of a school gymnasium to the floor, 10 meters below.
+A balloon, after being inflated by blowing into it, is released from the ceiling of a school gymnasium and allowed to fall to the floor 10 meters below.
 
-Which of the following graphs best represents its velocity as a function of time?
+Which of the following graphs best represents your speed as a function of time?
 
 - **A.** A
 - **B.** B
@@ -217,9 +241,15 @@ Which of the following graphs best represents its velocity as a function of time
 - **E.** E
 <!--fig:start-->
 ![[_attachments/1liv11T/1liv11T_p3_f3.png]]
-*Five v(t) graphs for falling balloon*
+*Five v(t) graphs for a falling balloon*
 <!--fig:end-->
-**Answer:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
+
+**Topic:** [[Newtonian Mechanics]], [[Fluid Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Ball (object)|Ball]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/12RyqYyBn_UvpYXvbBMP7iZIb8Cgdc_X4/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
 
 
 
@@ -246,14 +276,20 @@ Due automobili hanno peso diverso e viaggiano a velocità diverse su un rettilin
 
 <div class="qlang-split" data-lang="en"></div>
 
-Two cars have different weights and travel at different speeds on a flat straight road. To stop the two cars in the same time interval, two different forces are needed. In any case, the greater force is the one required to stop the car that has greater ...
+Two cars have different weights and travel at different speeds on a straight, level road. To bring the two cars to a stop in the same time interval, two different forces are required. In any case, the greater force is the one needed to stop the car with the greater ...
 
 - **A.** ... kinetic energy.
 - **B.** ... mass.
 - **C.** ... weight.
 - **D.** ... momentum.
 - **E.** ... speed.
-**Answer:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
+
+**Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]]
+**Metodi:** [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/12RyqYyBn_UvpYXvbBMP7iZIb8Cgdc_X4/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
 
 
 
@@ -286,9 +322,9 @@ Qual è la velocità della sciatrice nel punto più alto (B) del secondo rilievo
 
 <div class="qlang-split" data-lang="en"></div>
 
-A 50 kg skier lets herself go, from the side of a small hill (point A in the figure), at a height $h_1 = 20.4\text{ m}$, passing over a second rise of height $h_2 = 8\text{ m}$ and arriving on flat ground at point C. Along this entire path, friction can be considered negligible.
+A 50 kg skier lets herself go from the side of a small hill (point A in the figure), at a height of $h_1 = 20.4\text{ m}$, passes over a second rise of height $h_2 = 8\text{ m}$, and reaches level ground at point C. Over the entire course, friction can be regarded as negligible.
 
-What is the skier's speed at the highest point (B) of the second rise?
+What is the speed of the skier at the highest point (B) of the second rise?
 
 - **A.** $9.64\text{ m s}^{-1}$
 - **B.** $11.2\text{ m s}^{-1}$
@@ -299,7 +335,13 @@ What is the skier's speed at the highest point (B) of the second rise?
 ![[_attachments/1liv11T/1liv11T_p4_f4.png]]
 *Ski slope with points A, B, C*
 <!--fig:end-->
-**Answer:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
+
+**Topic:** [[Conservation of Energy]], [[Newtonian Mechanics]]
+**Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/12RyqYyBn_UvpYXvbBMP7iZIb8Cgdc_X4/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
 
 
 
@@ -328,16 +370,22 @@ Quanto vale il valor medio della forza frenante nel tratto CD?
 
 <div class="qlang-split" data-lang="en"></div>
 
-With reference to the previous question, once she has reached point C, the skier brakes and stops after 48 m, at point D.
+With reference to the previous question, having reached point C, the skier brakes and comes to a stop after 48 m, at point D.
 
-What is the average value of the braking force over the segment CD?
+What is the average value of the braking force on section CD?
 
 - **A.** 86.1 N
 - **B.** 208 N
 - **C.** 282 N
 - **D.** 328 N
 - **E.** 490 N
-**Answer:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
+
+**Topic:** [[Conservation of Energy]], [[Newtonian Mechanics]]
+**Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/12RyqYyBn_UvpYXvbBMP7iZIb8Cgdc_X4/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
 
 
 
@@ -370,9 +418,9 @@ Quanto vale la f.e.m. $\mathcal{E}$ della batteria?
 
 <div class="qlang-split" data-lang="en"></div>
 
-In the electrical circuit shown in the figure, powered by a battery that can be treated as an ideal generator, the current through the resistor from $2\,\Omega$ is 3 A.
+In the electrical circuit shown in the figure, which is powered by a battery that can be treated as an ideal generator, the current through the resistor of $2\,\Omega$ is 3 A.
 
-How much is the f.e.m. worth? $\mathcal{E}$ della batteria?
+What is the emf $\mathcal{E}$ of the battery?
 
 - **A.** 51 V
 - **B.** 42 V
@@ -383,6 +431,7 @@ How much is the f.e.m. worth? $\mathcal{E}$ della batteria?
 ![[_attachments/1liv11T/1liv11T_p4_f5.png]]
 *Resistor network with battery*
 <!--fig:end-->
+
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -417,16 +466,22 @@ Qual è, sullo schermo, la distanza tra il massimo centrale e quello del primo o
 
 <div class="qlang-split" data-lang="en"></div>
 
-A monochromatic light ray, with wavelength $5.8\times10^{-7}\text{ m}$, strikes perpendicularly two slits that are $2.0\times10^{-4}\text{ m}$ apart. On a screen 2.0 m from the slits, placed parallel to the plane of the slits, an interference pattern is formed.
+A monochromatic beam of light with wavelength $5.8\times10^{-7}\text{ m}$ strikes two slits spaced $2.0\times10^{-4}\text{ m}$ apart perpendicularly. On a screen located 2.0 m from the slits and arranged parallel to the plane of the slits, an interference pattern is formed.
 
-What is, on the screen, the distance between the central maximum and the first-order one?
+On the screen, what is the distance between the central maximum and the first-order maximum?
 
 - **A.** $5.8\times10^{-11}\text{ m}$
 - **B.** $1.5\times10^{-3}\text{ m}$
 - **C.** $5.8\times10^{-3}\text{ m}$
 - **D.** $1.16\times10^{-1}\text{ m}$
 - **E.** $6.9\times10^{2}\text{ m}$
-**Answer:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
+
+**Topic:** [[Wave Optics]]
+**Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Superposition Principle (metodo)|Superposition Principle]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Slit (object)|Slit]], [[Screen (object)|Screen]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/12RyqYyBn_UvpYXvbBMP7iZIb8Cgdc_X4/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
 
 
 
@@ -455,7 +510,7 @@ Quanto vale l'intensità della forza risultante che ha agito sull'automobile dur
 
 <div class="qlang-split" data-lang="en"></div>
 
-A car of mass $m = 1.2\times10^{3}\text{ kg}$ accelerates uniformly, on a straight stretch of road, from $v_1 = 10\text{ m s}^{-1}$ to $v_2 = 20\text{ m s}^{-1}$ in 5 s.
+An automobile with a mass of $m = 1.2\times10^{3}\text{ kg}$ accelerates uniformly on a straight section of road from $v_1 = 10\text{ m s}^{-1}$ to $v_2 = 20\text{ m s}^{-1}$ in 5 s.
 
 What is the magnitude of the resultant force that acted on the car during this time interval?
 
@@ -464,7 +519,13 @@ What is the magnitude of the resultant force that acted on the car during this t
 - **C.** $4.8\times10^{3}\text{ N}$
 - **D.** $1.2\times10^{4}\text{ N}$
 - **E.** $2.4\times10^{4}\text{ N}$
-**Answer:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/12RyqYyBn_UvpYXvbBMP7iZIb8Cgdc_X4/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
 
 
 
@@ -486,14 +547,14 @@ La valvola entrerebbe in funzione se la bombola raggiungesse una temperatura di 
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Gas (object)|Gas]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/12RyqYyBn_UvpYXvbBMP7iZIb8Cgdc_X4/view)
 **Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-An air cylinder used by a diver is filled at a pressure of 20 MPa, at a temperature of 20°C. The safety valve of the cylinder is set to open when the pressure reaches 24.5 MPa. The full cylinder is left in the sun.
+An air cylinder used by a diver is filled to a pressure of 20 MPa at a temperature of 20°C. The cylinder's safety valve is set to open when the pressure reaches 24.5 MPa. The full cylinder is left in the sun.
 
 The valve would activate if the cylinder reached a temperature of ...
 
@@ -502,7 +563,13 @@ The valve would activate if the cylinder reached a temperature of ...
 - **C.** ... 104°C
 - **D.** ... 125°C
 - **E.** ... 137°C
-**Answer:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
+
+**Topic:** [[Thermodynamics]], [[Kinetic Theory]]
+**Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Gas (object)|Gas]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/12RyqYyBn_UvpYXvbBMP7iZIb8Cgdc_X4/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
 
 
 
@@ -535,9 +602,9 @@ Quale diagramma mostra correttamente il punto (Im) in cui si forma l'immagine de
 
 <div class="qlang-split" data-lang="en"></div>
 
-An object, schematically represented by an arrow, is placed in front of a concave mirror. Let C be the center of curvature of the mirror, and F the focus.
+An object, schematically represented by an arrow, is placed in front of a concave mirror. Let C be the center of curvature of the mirror, and F be the focal point.
 
-Which diagram correctly shows the point (Im) at which the image of the tip of the arrow forms?
+Which diagram correctly shows the point (Im) at which the image of the tip of the arrow is formed?
 
 - **A.** A
 - **B.** B
@@ -548,7 +615,13 @@ Which diagram correctly shows the point (Im) at which the image of the tip of th
 ![[_attachments/1liv11T/1liv11T_p5_f6.png]]
 *Five concave mirror ray diagrams*
 <!--fig:end-->
-**Answer:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
+
+**Topic:** [[Geometric Optics]]
+**Metodi:** [[Ray Tracing (metodo)|Ray Tracing]], [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Mirror (object)|Mirror]]
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/12RyqYyBn_UvpYXvbBMP7iZIb8Cgdc_X4/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
 
 
 
@@ -583,9 +656,9 @@ Quali cambiamenti avvengono alla sua energia potenziale gravitazionale $U$ e al 
 
 <div class="qlang-split" data-lang="en"></div>
 
-An asteroid in an elliptical orbit moves from the point closest to the Sun (point P: perihelion), traveling, in a certain time interval, a quarter of its orbit to point Q.
+An asteroid in an elliptical orbit moves from the point closest to the Sun (point P: perihelion), traversing, over a certain interval of time, a quarter of its orbit to point Q.
 
-What changes occur in its gravitational potential energy $U$ and in the magnitude of its angular momentum $L$ (calculated with respect to the Sun) between points P and Q?
+What changes occur to its gravitational potential energy $U$ and to the magnitude of its angular momentum $L$ (calculated with respect to the Sun) between points P and Q?
 
 | | $U$ | $L$ |
 |---|---|---|
@@ -598,7 +671,13 @@ What changes occur in its gravitational potential energy $U$ and in the magnitud
 ![[_attachments/1liv11T/1liv11T_p5_f7.png]]
 *Elliptical orbit with perihelion P and point Q*
 <!--fig:end-->
-**Answer:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
+
+**Topic:** [[Gravitation]], [[Conservation of Momentum]]
+**Metodi:** [[Conservation Laws (metodo)|Conservation Laws]], [[Kepler's Laws (metodo)|Kepler's Laws]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]]
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/12RyqYyBn_UvpYXvbBMP7iZIb8Cgdc_X4/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
 
 
 
@@ -632,7 +711,13 @@ The electric charge on an object could take one of the following values. Which o
 - **C.** $-1.8\times10^{-18}\text{ C}$
 - **D.** $-0.80\times10^{-19}\text{ C}$
 - **E.** $-1.6\times10^{-20}\text{ C}$
-**Answer:** **A** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
+
+**Topic:** [[Electrostatics]], [[Modern-Quantum Physics]]
+**Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Unit Conversion (competenza)|Unit Conversion]]
+**Objects:** [[Point Charge (object)|Point Charge]]
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/12RyqYyBn_UvpYXvbBMP7iZIb8Cgdc_X4/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
 
 
 
@@ -665,7 +750,7 @@ Quanto vale il modulo $F$ della forza?
 
 <div class="qlang-split" data-lang="en"></div>
 
-A 3 kg block is tied to another 5 kg block which in turn is pulled by a horizontal force $\vec{F}$ that makes the two blocks move on a frictionless plane. The acceleration of the two blocks is $1.8\text{ m s}^{-2}$.
+A 3 kg block is tied to another 5 kg block, which in turn is pulled by a horizontal force $\vec{F}$ that causes the two blocks to move on a frictionless plane. The acceleration of the two blocks is $1.8\text{ m s}^{-2}$.
 
 What is the magnitude $F$ of the force?
 
@@ -676,9 +761,15 @@ What is the magnitude $F$ of the force?
 - **E.** 14.4 N
 <!--fig:start-->
 ![[_attachments/1liv11T/1liv11T_p5_f8.png]]
-*Two blocks connected with horizontal force*
+*Two blocks connected by a horizontal force*
 <!--fig:end-->
-**Answer:** **E** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Block (object)|Block]]
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/12RyqYyBn_UvpYXvbBMP7iZIb8Cgdc_X4/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
 
 
 
@@ -707,16 +798,22 @@ Quale, tra le affermazioni seguenti, descrive meglio come variano l'energia cine
 
 <div class="qlang-split" data-lang="en"></div>
 
-A solid sample is heated and its temperature is observed to increase, but the solid does not melt.
+A solid sample is heated, and it is observed that its temperature rises, but the solid does not melt.
 
-Which of the following statements best describes how the average kinetic energy and the average potential energy of the molecules of the sample vary during heating?
+Which of the following statements best describes how the average kinetic energy and the average potential energy of the molecules in the sample vary during heating?
 
-- **A.** The potential energy decreases and the kinetic energy increases.
-- **B.** The potential energy increases and the kinetic energy remains constant.
-- **C.** The potential energy remains constant and the kinetic energy decreases.
-- **D.** The potential energy remains constant and the kinetic energy increases.
-- **E.** Both the potential energy and the kinetic energy decrease.
-**Answer:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
+- **A.** Potential energy decreases and kinetic energy increases.
+- **B.** Potential energy increases and kinetic energy remains constant.
+- **C.** Potential energy remains constant, and kinetic energy decreases.
+- **D.** Potential energy remains constant, and kinetic energy increases.
+- **E.** Both potential energy and kinetic energy decrease.
+
+**Topic:** [[Thermodynamics]], [[Kinetic Theory]]
+**Metodi:** [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/12RyqYyBn_UvpYXvbBMP7iZIb8Cgdc_X4/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
 
 
 
@@ -749,7 +846,7 @@ Quale dei seguenti vettori rappresenta meglio la forza elettrostatica agente sul
 
 <div class="qlang-split" data-lang="en"></div>
 
-Two plastic tips are identical and both equally charged with negative charge; they are arranged at equal distance from a positively charged small sphere, as shown in the figure.
+Two plastic tips are identical and both carry the same negative charge; they are situated at equal distances from a positively charged small sphere, as shown in the figure.
 
 Which of the following vectors best represents the electrostatic force acting on the small sphere?
 
@@ -762,7 +859,13 @@ Which of the following vectors best represents the electrostatic force acting on
 ![[_attachments/1liv11T/1liv11T_p6_f9.png]]
 *Two negative charges and positive sphere*
 <!--fig:end-->
-**Answer:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
+
+**Topic:** [[Electrostatics]]
+**Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Superposition Principle (metodo)|Superposition Principle]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Point Charge (object)|Point Charge]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/12RyqYyBn_UvpYXvbBMP7iZIb8Cgdc_X4/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
 
 
 
@@ -791,16 +894,22 @@ Il lavoro di estrazione dello zinco ...
 
 <div class="qlang-split" data-lang="en"></div>
 
-Photons with an energy of 7.9 eV strike a zinc plate, causing the emission of electrons whose kinetic energy has a maximum value of 4.0 eV.
+Photons with an energy of 7.9 eV strike a zinc plate, causing the emission of electrons whose maximum kinetic energy is 4.0 eV.
 
-The work function of zinc ...
+The work of zinc extraction ...
 
 - **A.** ... is 11.9 eV.
 - **B.** ... is 7.9 eV.
 - **C.** ... is 4.0 eV.
 - **D.** ... is 3.9 eV.
 - **E.** ... cannot be determined with the available data.
-**Answer:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
+
+**Topic:** [[Modern-Quantum Physics]]
+**Metodi:** [[Photon Energy Relation (metodo)|Photon Energy Relation]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Photon (object)|Photon]], [[Electron (object)|Electron]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/12RyqYyBn_UvpYXvbBMP7iZIb8Cgdc_X4/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
 
 
 
@@ -829,16 +938,22 @@ Dopo 20 minuti ...
 
 <div class="qlang-split" data-lang="en"></div>
 
-1.5 L of water are at atmospheric pressure and at a temperature of 20°C. Subsequently the water is heated by a kettle that supplies it with 2.2 kJ of energy per second. Assume that the heat lost and the evaporation of the water that occurs below the boiling point can be neglected.
+1.5 L of water are at atmospheric pressure and a temperature of 20°C. The water is then heated by a kettle that supplies it with 2.2 kJ of energy per second. Suppose that the heat lost and the evaporation of the water that occurs below the boiling point can be neglected.
 
 After 20 minutes ...
 
-- **A.** ... the temperature of the water has reached 22.4°C.
-- **B.** ... the temperature of the water has reached 84.3°C.
-- **C.** ... the water is boiling and 550 cm³ of liquid remain.
-- **D.** ... the water is boiling and 50 cm³ of liquid remain.
-- **E.** ... all the water has turned into steam.
-**Answer:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
+- **A.** ... the water temperature reached 22.4°C.
+- **B.** ... the water temperature reached 84.3°C.
+- **C.** ... the water is boiling, and 550 cm³ of liquid remain.
+- **D.** ... the water is boiling, and 50 cm³ of liquid remains.
+- **E.** ... all the water has turned into vapor.
+
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/12RyqYyBn_UvpYXvbBMP7iZIb8Cgdc_X4/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
 
 
 
@@ -864,7 +979,7 @@ Quale coppia di punti si muove in fase?
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Superposition Principle (metodo)|Superposition Principle]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/12RyqYyBn_UvpYXvbBMP7iZIb8Cgdc_X4/view)
 **Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
 
@@ -884,7 +999,13 @@ Which pair of points moves in phase?
 ![[_attachments/1liv11T/1liv11T_p6_f10.png]]
 *Progressive wave on string with labeled points*
 <!--fig:end-->
-**Answer:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
+
+**Topic:** [[Oscillations & Waves]]
+**Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Superposition Principle (metodo)|Superposition Principle]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Rope-String (object)|Rope/String]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/12RyqYyBn_UvpYXvbBMP7iZIb8Cgdc_X4/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
 
 
 
@@ -913,16 +1034,22 @@ A parità di temperatura dell'ambiente esterno e del forno, la sostituzione ha m
 
 <div class="qlang-split" data-lang="en"></div>
 
-The door of an industrial oven has a thermal conductivity coefficient $K = 46\text{ W m}^{-1}\text{K}^{-1}$ and a thickness of 3 mm. The door is replaced by another door with thermal conductivity $K' = 109\text{ W m}^{-1}\text{K}^{-1}$ and thickness 9 mm.
+The door of an industrial oven has a thermal conductivity coefficient of $K = 46\text{ W m}^{-1}\text{K}^{-1}$ and a thickness of 3 mm. The door is replaced by another door with a thermal conductivity of $K' = 109\text{ W m}^{-1}\text{K}^{-1}$ and a thickness of 9 mm.
 
-With the external environment and oven temperature unchanged, the replacement multiplied the thermal power dissipated through the door by a factor of ...
+At the same temperature of the outside environment and the oven, the replacement multiplied the thermal power dissipated through the door by a factor of ...
 
 - **A.** ... 0.15
 - **B.** ... 0.79
 - **C.** ... 1
 - **D.** ... 1.38
 - **E.** ... 1.84
-**Answer:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
+
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/12RyqYyBn_UvpYXvbBMP7iZIb8Cgdc_X4/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
 
 
 
@@ -948,16 +1075,16 @@ Sapendo che la tensione del filo è di 70 N, determinare la massa dell'uccello.
 **Topic:** [[Rigid Body Statics]], [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/12RyqYyBn_UvpYXvbBMP7iZIb8Cgdc_X4/view)
 **Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-A bird lands exactly at the midpoint of a 6 m long wire, of negligible mass, stretched between two supports; at that point, due to its weight, the bird makes the wire sag by 10 cm.
+A bird lands exactly at the midpoint of a 6 m-long, negligibly massive string stretched between two supports; at that point, due to the bird's weight, the string sags by 10 cm.
 
-Knowing that the tension of the wire is 70 N, determine the mass of the bird.
+Knowing that the tension in the string is 70 N, determine the mass of the bird.
 
 - **A.** 121 g
 - **B.** 232 g
@@ -968,7 +1095,13 @@ Knowing that the tension of the wire is 70 N, determine the mass of the bird.
 ![[_attachments/1liv11T/1liv11T_p7_f11.png]]
 *Bird on wire with sag geometry*
 <!--fig:end-->
-**Answer:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
+
+**Topic:** [[Rigid Body Statics]], [[Newtonian Mechanics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Rope-String (object)|Rope/String]]
+**Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/12RyqYyBn_UvpYXvbBMP7iZIb8Cgdc_X4/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
 
 
 
@@ -997,16 +1130,22 @@ Quale delle seguenti affermazioni è falsa?
 
 <div class="qlang-split" data-lang="en"></div>
 
-Consider a reversible adiabatic transformation of a system consisting of a certain amount of ideal gas.
+Consider a reversible adiabatic transformation of a system consisting of a certain quantity of ideal gas.
 
 Which of the following statements is false?
 
-- **A.** There is no heat flow from outside the system, nor toward the outside.
+- **A.** There is no heat flow from outside the system, nor to the outside.
 - **B.** The entropy of the initial state is equal to that of the final state.
-- **C.** The change in internal energy of the gas is equal to $-\int P\,dV$.
+- **C.** The change in the internal energy of the gas is equal to $-\int P\,dV$.
 - **D.** The mechanical work done by the gas is given by $\int P\,dV$.
 - **E.** The temperature of the gas remains constant.
-**Answer:** **E** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
+
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Gas (object)|Gas]]
+**Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/12RyqYyBn_UvpYXvbBMP7iZIb8Cgdc_X4/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
 
 
 
@@ -1039,20 +1178,26 @@ Quando la luce passa dal mezzo A al mezzo B:
 
 <div class="qlang-split" data-lang="en"></div>
 
-The figure shows a light ray passing from one medium to another.
+The figure shows a ray of light passing from one medium to another.
 
 When light passes from medium A to medium B:
 
-- **A.** both the speed and the frequency decrease.
-- **B.** the speed decreases, the frequency does not change.
-- **C.** both the speed and the frequency remain unchanged.
-- **D.** both the speed and the frequency increase.
-- **E.** the speed increases, the frequency does not change.
+- **A.** Both the speed and the frequency decrease.
+- **B.** The speed decreases, and the frequency does not change.
+- **C.** Both the speed and the frequency remain unchanged.
+- **D.** Both the speed and the frequency increase.
+- **E.** The speed increases, and the frequency does not change.
 <!--fig:start-->
 ![[_attachments/1liv11T/1liv11T_p7_f12.png]]
 *Light ray passing from medium A to B*
 <!--fig:end-->
-**Answer:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
+
+**Topic:** [[Geometric Optics]], [[Wave Optics]]
+**Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/12RyqYyBn_UvpYXvbBMP7iZIb8Cgdc_X4/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
 
 
 
@@ -1078,27 +1223,33 @@ Quali, tra le seguenti relazioni di velocità e pressione, nei due punti indicat
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Continuity Equation (metodo)|Continuity Equation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/12RyqYyBn_UvpYXvbBMP7iZIb8Cgdc_X4/view)
 **Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-A homogeneous and incompressible fluid flows in steady state within a horizontally arranged pipe that, as in the figure, has a narrowing.
+A homogeneous, incompressible fluid flows in a steady state through a horizontally arranged pipe that, as shown in the figure, has a constriction.
 
-Which, among the following relations of velocity and pressure, at the two points indicated in the figure, are both correct?
+Which of the following relationships between velocity and pressure at the two points indicated in the figure are both correct?
 
-- **A.** $v_1 < v_2$ and $p_1 = p_2$
-- **B.** $v_1 < v_2$ and $p_1 > p_2$
-- **C.** $v_1 = v_2$ and $p_1 < p_2$
-- **D.** $v_1 > v_2$ and $p_1 = p_2$
-- **E.** $v_1 > v_2$ and $p_1 > p_2$
+- **A.** $v_1 < v_2$ e $p_1 = p_2$
+- **B.** $v_1 < v_2$ e $p_1 > p_2$
+- **C.** $v_1 = v_2$ e $p_1 < p_2$
+- **D.** $v_1 > v_2$ e $p_1 = p_2$
+- **E.** $v_1 > v_2$ e $p_1 > p_2$
 <!--fig:start-->
 ![[_attachments/1liv11T/1liv11T_p7_f13.png]]
 *Horizontal tube with constriction*
 <!--fig:end-->
-**Answer:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
+
+**Topic:** [[Fluid Mechanics]]
+**Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Continuity Equation (metodo)|Continuity Equation]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
+**Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/12RyqYyBn_UvpYXvbBMP7iZIb8Cgdc_X4/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
 
 
 
@@ -1131,9 +1282,9 @@ Sapendo che la distanza tra gli assi è di 3 m determinare la distanza in orizzo
 
 <div class="qlang-split" data-lang="en"></div>
 
-A small truck is weighed on a road scale: the weight is 10000 N and of this 8000 N bears on the rear axle.
+A small truck is weighed on a road scale: the weight is 10000 N, and of this, 8000 N acts on the rear axle.
 
-Knowing that the distance between the axles is 3 m, determine the horizontal distance ($x$ in the figure) between the rear axle and the center of mass of the small truck.
+Knowing that the distance between the axles is 3 m, determine the horizontal distance ($x$ in the figure) between the rear axle and the center of mass of the pickup truck.
 
 - **A.** 0.6 m
 - **B.** 0.8 m
@@ -1144,7 +1295,13 @@ Knowing that the distance between the axles is 3 m, determine the horizontal dis
 ![[_attachments/1liv11T/1liv11T_p8_f14.png]]
 *Truck on scale with axle forces*
 <!--fig:end-->
-**Answer:** **A** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
+
+**Topic:** [[Rigid Body Statics]]
+**Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Wheel (object)|Wheel]]
+**Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/12RyqYyBn_UvpYXvbBMP7iZIb8Cgdc_X4/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
 
 
 
@@ -1171,14 +1328,20 @@ Per costruire un voltmetro si può pensare di utilizzare la bobina di un galvano
 
 <div class="qlang-split" data-lang="en"></div>
 
-To build a voltmeter, one can consider using the coil of a galvanometer (which is used to measure small currents passing through it) together with a suitable resistance.
+To build a voltmeter, one could consider using the coil of a galvanometer (which is used to measure the small currents passing through it) together with an appropriate resistor.
 
-- **A.** A large resistance in series with the galvanometer is needed.
-- **B.** A small resistance in series with the galvanometer is needed.
-- **C.** A large resistance in parallel with the galvanometer is needed.
-- **D.** A small resistance in parallel with the galvanometer is needed.
-- **E.** A voltmeter cannot be obtained using a galvanometer.
-**Answer:** **A** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
+- **A.** A large series resistance is required in the galvanometer circuit.
+- **B.** A small series resistance is required in the galvanometer circuit.
+- **C.** A large resistance is required in parallel with the galvanometer.
+- **D.** A small resistor is needed in parallel with the galvanometer.
+- **E.** It is impossible to obtain a voltmeter using a galvanometer.
+
+**Topic:** [[Circuits]], [[Electromagnetism]]
+**Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Galvanometer (object)|Galvanometer]], [[Resistor (object)|Resistor]], [[Coil (object)|Coil]]
+**Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/12RyqYyBn_UvpYXvbBMP7iZIb8Cgdc_X4/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
 
 
 
@@ -1209,7 +1372,7 @@ Quale, tra i grafici mostrati, rappresenta la relazione che sussiste, in un gas 
 
 <div class="qlang-split" data-lang="en"></div>
 
-Which, among the graphs shown, represents the relationship that exists, in a perfect gas, between the average value of the kinetic energy of a molecule, $E_c$, and its absolute temperature, $T$?
+Which of the graphs shown represents the relationship that exists in an ideal gas between the average value of a molecule's kinetic energy, $E_c$, and its absolute temperature, $T$?
 
 - **A.** A
 - **B.** B
@@ -1220,7 +1383,13 @@ Which, among the graphs shown, represents the relationship that exists, in a per
 ![[_attachments/1liv11T/1liv11T_p8_f15.png]]
 *Five graphs of Ec vs temperature*
 <!--fig:end-->
-**Answer:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
+
+**Topic:** [[Kinetic Theory]], [[Thermodynamics]]
+**Metodi:** [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]], [[Graph Linearization (metodo)|Graph Linearization]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Gas (object)|Gas]]
+**Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/12RyqYyBn_UvpYXvbBMP7iZIb8Cgdc_X4/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
 
 
 
@@ -1253,9 +1422,9 @@ In quale tratto, tra quelli indicati con A, B, C, D od E, la velocità del corpo
 
 <div class="qlang-split" data-lang="en"></div>
 
-The graph in the figure represents, as a function of time, the position of an object moving along the $x$ axis.
+The graph in the figure shows, as a function of time, the position of an object moving along the $x$ axis.
 
-In which segment, among those indicated with A, B, C, D or E, is the velocity of the body positive while its acceleration is negative?
+In which segment, among those labeled A, B, C, D, or E, is the body's velocity positive while its acceleration is negative?
 
 - **A.** A
 - **B.** B
@@ -1266,7 +1435,13 @@ In which segment, among those indicated with A, B, C, D or E, is the velocity of
 ![[_attachments/1liv11T/1liv11T_p8_f16.png]]
 *Position vs time graph with labeled segments*
 <!--fig:end-->
-**Answer:** **E** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Graph Linearization (metodo)|Graph Linearization]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/12RyqYyBn_UvpYXvbBMP7iZIb8Cgdc_X4/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
 
 
 
@@ -1299,7 +1474,7 @@ Quanto lavoro si compie per allungare questa molla di 40 cm?
 
 <div class="qlang-split" data-lang="en"></div>
 
-The graph represents the elastic force of a spring as a function of the elongation of the spring itself.
+The graph represents the elastic force of a spring as a function of the spring's extension.
 
 How much work is done to stretch this spring by 40 cm?
 
@@ -1312,7 +1487,13 @@ How much work is done to stretch this spring by 40 cm?
 ![[_attachments/1liv11T/1liv11T_p8_f17.png]]
 *Spring force vs elongation graph*
 <!--fig:end-->
-**Answer:** **A** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
+
+**Topic:** [[Oscillations & Waves]], [[Conservation of Energy]]
+**Metodi:** [[Hooke's Law (metodo)|Hooke's Law]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Spring (object)|Spring]]
+**Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/12RyqYyBn_UvpYXvbBMP7iZIb8Cgdc_X4/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
 
 
 
@@ -1338,14 +1519,14 @@ La densità del liquido è
 **Topic:** [[Fluid Mechanics]], [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Unit Conversion (competenza)|Unit Conversion]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/12RyqYyBn_UvpYXvbBMP7iZIb8Cgdc_X4/view)
 **Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-A student must determine the density of a liquid. The measurements taken are the following:
+A female student must determine the density of a liquid. The measurements taken are as follows:
 
 - Volume of liquid in a beaker: 20.0 mL
 - Mass of the empty beaker: 30.0 g
@@ -1358,7 +1539,13 @@ The density of the liquid is
 - **C.** $7.5\times10^{2}\text{ kg m}^{-3}$
 - **D.** $0.75\text{ kg m}^{-3}$
 - **E.** $3.75\times10^{3}\text{ kg m}^{-3}$
-**Answer:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
+
+**Topic:** [[Fluid Mechanics]], [[Order-of-Magnitude Estimation]]
+**Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Unit Conversion (competenza)|Unit Conversion]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
+**Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/12RyqYyBn_UvpYXvbBMP7iZIb8Cgdc_X4/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
 
 
 
@@ -1387,16 +1574,22 @@ Quanto vale la forza d'attrito tra le ruote e la strada, se l'automobile riesce 
 
 <div class="qlang-split" data-lang="en"></div>
 
-A 900 kg car slowly travels around a curve with a constant radius of 25 m, the road being slippery. The magnitude of its speed is equal to $5\text{ m s}^{-1}$ while the coefficient of friction between the wheels and the road is 0.51.
+A 900 kg automobile is moving slowly around a curve with a constant radius of 25 m, as the road is slippery. The magnitude of its velocity is $5\text{ m s}^{-1}$, while the coefficient of friction between the wheels and the road is 0.51.
 
-What is the value of the friction force between the wheels and the road, if the car manages to complete the curve?
+What is the value of the frictional force between the wheels and the road if the car manages to complete the turn?
 
 - **A.** $1.13\times10^{5}\text{ N}$
 - **B.** $9.80\times10^{4}\text{ N}$
 - **C.** $4.4\times10^{4}\text{ N}$
 - **D.** $4.5\times10^{3}\text{ N}$
 - **E.** $0.9\times10^{3}\text{ N}$
-**Answer:** **E** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Wheel (object)|Wheel]]
+**Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/12RyqYyBn_UvpYXvbBMP7iZIb8Cgdc_X4/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
 
 
 
@@ -1422,7 +1615,7 @@ Quale vettore indica la direzione e il verso in cui si sta muovendo il punto P i
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/12RyqYyBn_UvpYXvbBMP7iZIb8Cgdc_X4/view)
 **Risposta:** **A** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
 
@@ -1442,7 +1635,13 @@ Which vector indicates the direction and sense in which point P is moving at thi
 ![[_attachments/1liv11T/1liv11T_p9_f18.png]]
 *Transverse pulse on string with point P*
 <!--fig:end-->
-**Answer:** **A** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
+
+**Topic:** [[Oscillations & Waves]]
+**Metodi:** [[Wave Equation (metodo)|Wave Equation]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Rope-String (object)|Rope/String]]
+**Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/12RyqYyBn_UvpYXvbBMP7iZIb8Cgdc_X4/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
 
 
 
@@ -1471,16 +1670,22 @@ Quale, tra i valori indicati, può esprimere la spinta idrostatica sul pallone a
 
 <div class="qlang-split" data-lang="en"></div>
 
-A helium-filled hot-air balloon, with a total mass of 1.5 kg, is rising quickly, at a constant vertical speed, up to a height of 100 m from the ground.
+An aerostatic balloon, filled with helium and having a total mass of 1.5 kg, is rising rapidly at a constant vertical speed to an altitude of 100 m above the ground.
 
-Which of the indicated values can express the buoyant force on the balloon at a height of 50 m?
+Which of the indicated values can represent the hydrostatic thrust on the balloon at an altitude of 50 m?
 
 - **A.** 0 N
 - **B.** 1.47 N
 - **C.** 2.2 N
 - **D.** 14.7 N
 - **E.** 22 N
-**Answer:** **E** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
+
+**Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
+**Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/12RyqYyBn_UvpYXvbBMP7iZIb8Cgdc_X4/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
 
 
 
@@ -1509,16 +1714,22 @@ Se al satellite è applicata solo la forza gravitazionale $F_g$, la sua velocit�
 
 <div class="qlang-split" data-lang="en"></div>
 
-A satellite of mass $m$ orbits around the Earth. The orbit is circular and has radius $R$.
+A satellite with mass $m$ orbits the Earth. The orbit is circular and has a radius of $R$.
 
-If only the gravitational force $F_g$ is applied to the satellite, its speed is given by:
+If only the gravitational force $F_g$ acts on the satellite, its velocity is given by:
 
 - **A.** $\sqrt{\frac{F_g R}{m}}$
 - **B.** $\frac{F_g R}{m}$
 - **C.** $\sqrt{\frac{F_g m}{R}}$
 - **D.** $\frac{F_g m}{R}$
 - **E.** $F_g m R$
-**Answer:** **A** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
+
+**Topic:** [[Gravitation]], [[Newtonian Mechanics]]
+**Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Satellite (object)|Satellite]], [[Planet (object)|Planet]]
+**Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/12RyqYyBn_UvpYXvbBMP7iZIb8Cgdc_X4/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
 
 
 
@@ -1551,9 +1762,9 @@ Qual è il modulo della velocità $\vec{v}$ delle particelle che attraversano lu
 
 <div class="qlang-split" data-lang="en"></div>
 
-A well-collimated beam of particles, of mass $m$ and electric charge $q$, passes through a small hole, into a chamber of length $L$. Inside the chamber there are an electric field $\vec{E}$ and a magnetic field $\vec{B}$, both uniform, constant and oriented as in the figure.
+A well-collimated beam of particles, with mass $m$ and electric charge $q$, passes through a small hole into a chamber of length $L$. Inside the chamber, there are an electric field $\vec{E}$ and a magnetic field $\vec{B}$, both uniform, constant, and oriented as shown in the figure.
 
-What is the magnitude of the velocity $\vec{v}$ of the particles that travel along a straight line through the entire chamber and exit from the second small hole on the opposite wall?
+What is the magnitude of the velocity $\vec{v}$ of the particles that travel in a straight line through the entire chamber and emerge from the second small hole located on the opposite wall?
 
 - **A.** $\sqrt{EqL/m}$
 - **B.** $\sqrt{EqL/m + B^2q^2L^2/m^2}$
@@ -1564,7 +1775,13 @@ What is the magnitude of the velocity $\vec{v}$ of the particles that travel alo
 ![[_attachments/1liv11T/1liv11T_p9_f19.png]]
 *Velocity selector chamber with E and B fields*
 <!--fig:end-->
-**Answer:** **E** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
+
+**Topic:** [[Electromagnetism]], [[Magnetism]]
+**Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Particle Beam (object)|Particle Beam]]
+**Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/12RyqYyBn_UvpYXvbBMP7iZIb8Cgdc_X4/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
 
 
 
@@ -1596,9 +1813,9 @@ Si vuol sapere qual è l'accelerazione dell'oggetto dopo essere caduto per 6.0 s
 
 <div class="qlang-split" data-lang="en"></div>
 
-On planet X, which has no atmosphere, a body has mass $m = 15\text{ kg}$ and weight $W = 60\text{ N}$. The body is released in free fall in an area near the surface of the planet.
+On planet X, which has no atmosphere, a body has a mass of $m = 15\text{ kg}$ and a weight of $W = 60\text{ N}$. The body is released to fall freely in an area near the planet's surface.
 
-We want to know what the acceleration of the object is after it has fallen for 6.0 s.
+You want to know what the acceleration of the object is after it has fallen for 6.0 s.
 
 - **A.** $0.25\text{ m s}^{-2}$
 - **B.** $4.0\text{ m s}^{-2}$
@@ -1608,7 +1825,13 @@ We want to know what the acceleration of the object is after it has fallen for 6
 ![[_attachments/1liv11T/1liv11T_p10_f21.png]]
 *Hydrogen absorption spectra, 5 options*
 <!--fig:end-->
-**Answer:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
+
+**Topic:** [[Newtonian Mechanics]], [[Gravitation]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Planet (object)|Planet]]
+**Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/12RyqYyBn_UvpYXvbBMP7iZIb8Cgdc_X4/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
 
 
 
@@ -1628,51 +1851,7 @@ Che cosa rappresenta la pendenza di questo grafico?
 - **D.** L'intensità del campo elettrico
 - **E.** La differenza di potenziale
 <!--fig:start-->
-
-
-<figure class="tikz-fig">
-<!-- This file was generated by dvisvgm 3.2.2 -->
-<svg version='1.1' xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='156.507541pt' height='131.558255pt' viewBox='-68.015691 -68.01525 156.507541 131.558255'>
-<defs>
-<path id='g0-21' d='M3.556663-2.909091C3.965131-1.863014 4.443337-.33873 4.60274-.109589C4.762142 .109589 4.861768 .109589 5.13076 .109589H5.349938C5.449564 .099626 5.459527 .039851 5.459527 .009963S5.439601-.039851 5.409714-.079701C5.310087-.18929 5.250311-.33873 5.180573-.537983L3.148194-6.206725C2.938979-6.784558 2.400996-6.914072 1.932752-6.914072C1.882939-6.914072 1.753425-6.914072 1.753425-6.804483C1.753425-6.724782 1.833126-6.704857 1.843088-6.704857C2.171856-6.645081 2.241594-6.585305 2.49066-5.907846L3.457036-3.198007L.707347-.468244C.587796-.348692 .52802-.288917 .52802-.159402C.52802 .009963 .667497 .129514 .826899 .129514S1.075965 .019925 1.155666-.079701L3.556663-2.909091Z'/>
-<path id='g1-65' d='M3.965131-6.933998C3.915318-7.063512 3.895392-7.13325 3.73599-7.13325S3.5467-7.073474 3.496887-6.933998L1.43462-.976339C1.255293-.468244 .856787-.318804 .318804-.308842V0C.547945-.009963 .976339-.029888 1.334994-.029888C1.643836-.029888 2.161893-.009963 2.480697 0V-.308842C1.982565-.308842 1.733499-.557908 1.733499-.816936C1.733499-.846824 1.743462-.946451 1.753425-.966376L2.211706-2.271482H4.672478L5.200498-.747198C5.210461-.707347 5.230386-.647572 5.230386-.607721C5.230386-.308842 4.672478-.308842 4.403487-.308842V0C4.762142-.029888 5.459527-.029888 5.838107-.029888C6.266501-.029888 6.724782-.019925 7.143213 0V-.308842H6.963885C6.366127-.308842 6.22665-.37858 6.117061-.707347L3.965131-6.933998ZM3.437111-5.818182L4.562889-2.580324H2.321295L3.437111-5.818182Z'/>
-<path id='g1-66' d='M2.211706-3.646326V-6.097136C2.211706-6.425903 2.231631-6.495641 2.699875-6.495641H3.935243C4.901619-6.495641 5.250311-5.648817 5.250311-5.120797C5.250311-4.483188 4.762142-3.646326 3.656289-3.646326H2.211706ZM4.562889-3.556663C5.529265-3.745953 6.216687-4.383562 6.216687-5.120797C6.216687-5.987547 5.300125-6.804483 4.004981-6.804483H.358655V-6.495641H.597758C1.364882-6.495641 1.384807-6.386052 1.384807-6.027397V-.777086C1.384807-.418431 1.364882-.308842 .597758-.308842H.358655V0H4.26401C5.589041 0 6.485679-.886675 6.485679-1.823163C6.485679-2.689913 5.668742-3.437111 4.562889-3.556663ZM3.945205-.308842H2.699875C2.231631-.308842 2.211706-.37858 2.211706-.707347V-3.427148H4.084682C5.070984-3.427148 5.489415-2.500623 5.489415-1.833126C5.489415-1.125778 4.971357-.308842 3.945205-.308842Z'/>
-</defs>
-<g id='page1'>
-<path d='M-67.617186-36.637V-67.816H88.2926V-36.637Z' stroke='#000' fill='none' stroke-width='.3985'/>
-<path d='M-2.1367-36.637V-67.816' stroke='#000' fill='none' stroke-width='.3985'/>
-<path d='M50.8746-36.637V-67.816' stroke='#000' fill='none' stroke-width='.3985'/>
-<path d='M66.4646-36.637V-67.816' stroke='#000' fill='none' stroke-width='.3985'/>
-<path d='M71.1406-36.637V-67.816' stroke='#000' fill='none' stroke-width='.3985'/>
-<path d='M-44.2305-27.281H-67.218748' stroke='#000' fill='none' stroke-width='.3985'/>
-<path d='M-65.3438-24.89063C-65.7227-26.324226-66.566454-27.003914-67.418016-27.281257C-66.566454-27.562507-65.7227-28.238289-65.3438-29.67188' stroke='#000' fill='none' stroke-width='.3985' stroke-linecap='round' stroke-linejoin='round'/>
-<g transform='matrix(1 0 0 1 8.7873 -136.1153)'>
-<use x='-67.616449' y='119.271847' xlink:href='#g0-21'/>
-</g>
-<path d='M-67.617186 25.7266V-5.453H88.2926V25.7266Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-67.617186 .781V-14.809H-52.0273V.781Z' stroke='#000' fill='none' stroke-width='.79701' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 4.0594 -122.88186)'>
-<use x='-67.616449' y='119.271847' xlink:href='#g1-65'/>
-</g>
-<path d='M-2.1367 25.7266V-5.453' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M50.8746 25.7266V-5.453' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M66.4646 25.7266V-5.453' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M71.1406 25.7266V-5.453' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-44.2305 35.082H-67.218748' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-65.3438 37.47262C-65.7227 36.039028-66.566454 35.35934-67.418016 35.081997C-66.566454 34.800747-65.7227 34.124965-65.3438 32.69137' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10' stroke-linecap='round' stroke-linejoin='round'/>
-<g transform='matrix(1 0 0 1 8.7873 -73.752)'>
-<use x='-67.616449' y='119.271847' xlink:href='#g0-21'/>
-</g>
-<path d='M-67.617186 56.9102H88.2926' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-67.617186 63.1445V47.5547H-52.0273V63.1445Z' stroke='#000' fill='none' stroke-width='.79701' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 4.2669 -60.5185)'>
-<use x='-67.616449' y='119.271847' xlink:href='#g1-66'/>
-</g>
-</g>
-</svg>
-</figure>
-
-
+![[_attachments/1liv11T/1liv11T_p10_f20.png]]
 *Work vs charge in electrostatic field*
 <!--fig:end-->
 **Topic:** [[Electrostatics]]
@@ -1685,64 +1864,26 @@ Che cosa rappresenta la pendenza di questo grafico?
 
 <div class="qlang-split" data-lang="en"></div>
 
-The graph shows the relationship that was found between the charge of a body and the work done by an external force, when the body is moved between two fixed points A and B, in an electrostatic field (in the absence of other types of interaction).
+The graph shows the relationship found between the charge of a body and the work done by an external force when the body is moved between two fixed points A and B in an electrostatic field (in the absence of other types of interaction).
 
 What does the slope of this graph represent?
 
 - **A.** Power
 - **B.** Electric current
 - **C.** The magnitude of the electric force
-- **D.** The strength of the electric field
+- **D.** The electric field strength
 - **E.** The potential difference
 <!--fig:start-->
-
-
-<figure class="tikz-fig">
-<!-- This file was generated by dvisvgm 3.2.2 -->
-<svg version='1.1' xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='156.507541pt' height='131.558255pt' viewBox='-68.015691 -68.01525 156.507541 131.558255'>
-<defs>
-<path id='g0-21' d='M3.556663-2.909091C3.965131-1.863014 4.443337-.33873 4.60274-.109589C4.762142 .109589 4.861768 .109589 5.13076 .109589H5.349938C5.449564 .099626 5.459527 .039851 5.459527 .009963S5.439601-.039851 5.409714-.079701C5.310087-.18929 5.250311-.33873 5.180573-.537983L3.148194-6.206725C2.938979-6.784558 2.400996-6.914072 1.932752-6.914072C1.882939-6.914072 1.753425-6.914072 1.753425-6.804483C1.753425-6.724782 1.833126-6.704857 1.843088-6.704857C2.171856-6.645081 2.241594-6.585305 2.49066-5.907846L3.457036-3.198007L.707347-.468244C.587796-.348692 .52802-.288917 .52802-.159402C.52802 .009963 .667497 .129514 .826899 .129514S1.075965 .019925 1.155666-.079701L3.556663-2.909091Z'/>
-<path id='g1-65' d='M3.965131-6.933998C3.915318-7.063512 3.895392-7.13325 3.73599-7.13325S3.5467-7.073474 3.496887-6.933998L1.43462-.976339C1.255293-.468244 .856787-.318804 .318804-.308842V0C.547945-.009963 .976339-.029888 1.334994-.029888C1.643836-.029888 2.161893-.009963 2.480697 0V-.308842C1.982565-.308842 1.733499-.557908 1.733499-.816936C1.733499-.846824 1.743462-.946451 1.753425-.966376L2.211706-2.271482H4.672478L5.200498-.747198C5.210461-.707347 5.230386-.647572 5.230386-.607721C5.230386-.308842 4.672478-.308842 4.403487-.308842V0C4.762142-.029888 5.459527-.029888 5.838107-.029888C6.266501-.029888 6.724782-.019925 7.143213 0V-.308842H6.963885C6.366127-.308842 6.22665-.37858 6.117061-.707347L3.965131-6.933998ZM3.437111-5.818182L4.562889-2.580324H2.321295L3.437111-5.818182Z'/>
-<path id='g1-66' d='M2.211706-3.646326V-6.097136C2.211706-6.425903 2.231631-6.495641 2.699875-6.495641H3.935243C4.901619-6.495641 5.250311-5.648817 5.250311-5.120797C5.250311-4.483188 4.762142-3.646326 3.656289-3.646326H2.211706ZM4.562889-3.556663C5.529265-3.745953 6.216687-4.383562 6.216687-5.120797C6.216687-5.987547 5.300125-6.804483 4.004981-6.804483H.358655V-6.495641H.597758C1.364882-6.495641 1.384807-6.386052 1.384807-6.027397V-.777086C1.384807-.418431 1.364882-.308842 .597758-.308842H.358655V0H4.26401C5.589041 0 6.485679-.886675 6.485679-1.823163C6.485679-2.689913 5.668742-3.437111 4.562889-3.556663ZM3.945205-.308842H2.699875C2.231631-.308842 2.211706-.37858 2.211706-.707347V-3.427148H4.084682C5.070984-3.427148 5.489415-2.500623 5.489415-1.833126C5.489415-1.125778 4.971357-.308842 3.945205-.308842Z'/>
-</defs>
-<g id='page1'>
-<path d='M-67.617186-36.637V-67.816H88.2926V-36.637Z' stroke='#000' fill='none' stroke-width='.3985'/>
-<path d='M-2.1367-36.637V-67.816' stroke='#000' fill='none' stroke-width='.3985'/>
-<path d='M50.8746-36.637V-67.816' stroke='#000' fill='none' stroke-width='.3985'/>
-<path d='M66.4646-36.637V-67.816' stroke='#000' fill='none' stroke-width='.3985'/>
-<path d='M71.1406-36.637V-67.816' stroke='#000' fill='none' stroke-width='.3985'/>
-<path d='M-44.2305-27.281H-67.218748' stroke='#000' fill='none' stroke-width='.3985'/>
-<path d='M-65.3438-24.89063C-65.7227-26.324226-66.566454-27.003914-67.418016-27.281257C-66.566454-27.562507-65.7227-28.238289-65.3438-29.67188' stroke='#000' fill='none' stroke-width='.3985' stroke-linecap='round' stroke-linejoin='round'/>
-<g transform='matrix(1 0 0 1 8.7873 -136.1153)'>
-<use x='-67.616449' y='119.271847' xlink:href='#g0-21'/>
-</g>
-<path d='M-67.617186 25.7266V-5.453H88.2926V25.7266Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-67.617186 .781V-14.809H-52.0273V.781Z' stroke='#000' fill='none' stroke-width='.79701' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 4.0594 -122.88186)'>
-<use x='-67.616449' y='119.271847' xlink:href='#g1-65'/>
-</g>
-<path d='M-2.1367 25.7266V-5.453' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M50.8746 25.7266V-5.453' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M66.4646 25.7266V-5.453' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M71.1406 25.7266V-5.453' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-44.2305 35.082H-67.218748' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-65.3438 37.47262C-65.7227 36.039028-66.566454 35.35934-67.418016 35.081997C-66.566454 34.800747-65.7227 34.124965-65.3438 32.69137' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10' stroke-linecap='round' stroke-linejoin='round'/>
-<g transform='matrix(1 0 0 1 8.7873 -73.752)'>
-<use x='-67.616449' y='119.271847' xlink:href='#g0-21'/>
-</g>
-<path d='M-67.617186 56.9102H88.2926' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-67.617186 63.1445V47.5547H-52.0273V63.1445Z' stroke='#000' fill='none' stroke-width='.79701' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 4.2669 -60.5185)'>
-<use x='-67.616449' y='119.271847' xlink:href='#g1-66'/>
-</g>
-</g>
-</svg>
-</figure>
-
-
+![[_attachments/1liv11T/1liv11T_p10_f20.png]]
 *Work vs charge in electrostatic field*
 <!--fig:end-->
-**Answer:** **E** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
+
+**Topic:** [[Electrostatics]]
+**Metodi:** [[Electric Potential Method (metodo)|Electric Potential Method]], [[Graph Linearization (metodo)|Graph Linearization]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Point Charge (object)|Point Charge]]
+**Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/12RyqYyBn_UvpYXvbBMP7iZIb8Cgdc_X4/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
 
 
 
@@ -1773,15 +1914,21 @@ Tenendo conto che nel disegnare i successivi 5 diagrammi, identificati con le le
 
 <div class="qlang-split" data-lang="en"></div>
 
-The diagram on the right shows four absorption lines obtained with a spectroscope, by passing white light through a container containing hydrogen atoms, in a laboratory.
+The diagram on the right shows four absorption lines obtained with a spectrometer by passing white light through a vessel containing hydrogen atoms in a laboratory.
 
-Observing a certain star that is moving away from the Earth, an analogous spectrum is recorded due to the absorption of the emitted light by the hydrogen present in the atmosphere of that star.
+When observing a particular star that is moving away from Earth, an analogous spectrum is recorded, arising from the absorption of the light emitted by the star by the hydrogen present in that star's atmosphere.
 
-Taking into account that in drawing the subsequent 5 diagrams, identified with the letters A, B, C, D and E, the same wavelength interval was considered and exactly the same scale was used (increasing toward the left), which of these can represent the observed spectrum of the star?
+Given that, when drawing the next 5 diagrams labeled A, B, C, D, and E, the same wavelength interval was considered and exactly the same scale (increasing toward the left) was used, which of these can represent the observed spectrum of the star?
 
 - **A.** A
 - **B.** B
 - **C.** C
 - **D.** D
 - **E.** E
-**Answer:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)
+
+**Topic:** [[Modern-Quantum Physics]], [[Astrophysics]], [[Special Relativity]]
+**Metodi:** [[Photon Energy Relation (metodo)|Photon Energy Relation]], [[Bohr Model & Quantization (metodo)|Bohr Model & Quantization]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Atom (object)|Atom]], [[Star (object)|Star]], [[Photon (object)|Photon]]
+**Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/12RyqYyBn_UvpYXvbBMP7iZIb8Cgdc_X4/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/1hI2-wZ3R2dihKW6h5tnJjuP4s6Fn_SWW/view)

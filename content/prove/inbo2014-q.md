@@ -10,6 +10,9 @@ pdf: gare di altri paesi/India/biologia/inbo2014-Q.pdf
 cluster: Meccanica
 n_problemi: '1'
 tags:
+  - topic/conservation-of-energy
+  - topic/oscillations-e-waves
+  - topic/thermodynamics
   - kg/prova
   - anno/2014
   - paese/India

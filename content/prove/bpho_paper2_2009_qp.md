@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="BPhO 2009 Locale Round 1 — Quesito 1" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/calorimeter,object/droplet,object/lens,object/spring,object/capacitor"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="BPhO 2009 Locale Round 1 — Quesito 1" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/calorimeter,object/droplet,object/lens,object/spring,object/capacitor,topic/newtonian-mechanics,topic/oscillations-e-waves,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -105,10 +105,14 @@ Compulsory question, with brief independent sub-questions:
 ![[_attachments/BPhO_Paper2_2009_QP/BPhO_Paper2_2009_QP_p3_f1.png]]
 *Oscilloscope traces with radar signal*
 <!--fig:end-->
+**Topic:** [[Newtonian Mechanics]], [[Oscillations & Waves]], [[Modern-Quantum Physics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Photon Energy Relation (metodo)|Photon Energy Relation]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Calorimeter (object)|Calorimeter]], [[Droplet (object)|Droplet]], [[Lens (object)|Lens]], [[Spring (object)|Spring]], [[Capacitor (object)|Capacitor]]
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="BPhO 2009 Locale Round 1 — Quesito 2" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/ball,object/projectile"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="BPhO 2009 Locale Round 1 — Quesito 2" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/ball,object/projectile,topic/newtonian-mechanics,topic/conservation-of-momentum,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -134,20 +138,26 @@ b)
 
 <div class="qlang-split" data-lang="en"></div>
 
-A spherical stone is released from the top of a cliff of height $h$ at time $t = 0$. At the same instant, another identical stone is thrown vertically upward from the base of the cliff with a positive velocity $u$, along the same vertical line as the first stone.
+A spherical stone is dropped from the top of a cliff of height $h$ at time $t = 0$. At the same instant, another identical stone is thrown vertically upward from the base of the cliff with a *positive* velocity $u$, along the same vertical line as the first stone.
 
 a)
 - (i) After what time, $T_c$, do the stones collide?
-- (ii) If the stones have equal speeds (in magnitude) at collision, what are the values of $u$ and $T_c$?
+- (ii) If the stones have equal speeds (in magnitude) at the collision, what are the values of $u$ and $T_c$?
 - (iii) If the collision in (ii) is elastic, determine the time interval between the impacts of the stones on the ground.
 
 b)
-- (i) Draw a completely labeled velocity-time graph for the motion of both stones on the same plot, using a solid curve for the stone released from the top and a dashed curve for the stone thrown upward from the base.
-- (ii) Draw a completely labeled height-time graph for both stones using the notation specified in (i).
+- (i) Draw a fully labeled velocity-time graph for the motion of the two stones, on the same graph, using a continuous curve for the stone dropped from the top and a dashed curve for the stone thrown upward from the bottom.
+- (ii) Draw a fully labeled height-time graph for the two stones using the notation specified in (i).
+
+**Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]], [[Conservation of Energy]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Ball (object)|Ball]], [[Projectile (object)|Projectile]]
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1xH8l9ivRhN2zw3tAnN_1mLAjww5M5IX6/view)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="BPhO 2009 Locale Round 1 — Quesito 3" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/spring"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="BPhO 2009 Locale Round 1 — Quesito 3" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/spring,topic/newtonian-mechanics,topic/conservation-of-energy,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -170,18 +180,20 @@ b) Determinare i valori massimi dell'uomo per: (i) la velocità; (ii) l'accelera
 
 <div class="qlang-split" data-lang="en"></div>
 
-a) An man of height $h_0 = 2{,}00\ \text{m}$ and mass $m$ must perform a bungee jump from a platform located at height $h = 25{,}0\ \text{m}$ above a lake. One end of an elastic cord is attached to his foot, and the other end is fixed to the platform. He falls vertically downward. The natural (unstretched) length of the cord is $l_0$, and its spring constant is $k$. The cord is chosen so that his speed becomes zero exactly at the instant his head reaches the water surface. When at rest in equilibrium, with the cord fully extended, his head is located $8{,}00\ \text{m}$ above the water surface. Assume that the man’s center of gravity lies at the midpoint of his body.
+a) A man of height $h_0 = 2{,}00\ \text{m}$ and mass $m$ must bungee jump from a platform situated at a height $h = 25{,}0\ \text{m}$ above a lake. One end of an elastic cord is attached to his foot, and the other end is fixed to the platform. He falls vertically. The natural length of the cord is $l_0$, and its spring constant is $k$. The cord is chosen so that his speed reduces to zero exactly at the instant his head reaches the water surface. When he is at rest in equilibrium at the end of the cord, his head is $8{,}00\ \text{m}$ above the water. Assume that the man's center of gravity is at the midpoint of his body.
+Write an algebraic expression for: - (i) the energy equation at its lowest point; - (ii) the forces equation at equilibrium; - (iii) determine $l_0$ numerically.
 
-Write an algebraic expression for:
-- (i) the energy equation at his lowest point;
-- (ii) the force equilibrium equation;
-- (iii) determine $l_0$ numerically.
+b) Determine the maximum values for humans for: (i) velocity; (ii) acceleration.
 
-b) Determine the maximum values for: (i) velocity; (ii) acceleration.
+**Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]], [[Oscillations & Waves]]
+**Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Spring (object)|Spring]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1xH8l9ivRhN2zw3tAnN_1mLAjww5M5IX6/view)
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="BPhO 2009 Locale Round 1 — Quesito 4" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/nucleus"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="BPhO 2009 Locale Round 1 — Quesito 4" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/nucleus,topic/nuclear-e-particle-physics"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -205,16 +217,22 @@ c) Una sorgente puntiforme di raggi $\gamma$ ha emivita di $30$ minuti. Il tasso
 <div class="qlang-split" data-lang="en"></div>
 
 a)
-(i) Determine the relationship between the decay constant $\lambda$ and the half-life $\tau$ of a radioactive source.
-(ii) How long would it take for $87{,}5\%$ of the atoms of $\text{Pb}^{209}$, with a half-life of $3{,}3$ hours, to decay?
+- (i) Determine the relationship between the decay constant $\lambda$ and the half-life $\tau$ of a radioactive source.
+- (ii) How long would it take for the $87{,}5\%$ of $\text{Pb}^{209}$ atoms, with a half-life of $3{,}3$ hours, to decay?
 
-b) A small volume of solution containing a radioactive isotope of sodium has an activity of $1200$ disintegrations per minute when injected into the bloodstream of a patient. After $30$ hours, the activity of a blood sample of volume $1{,}00\ \text{cc}$ is $0{,}50$ disintegrations per minute. If the half-life of the sodium isotope is $15$ hours, determine the volume of blood in the patient's body.
+b) A small volume of solution containing a radioactive isotope of sodium has an activity of $1200$ disintegrations per minute when injected into a patient's bloodstream. After $30$ hours, the activity of a blood sample of $1{,}00\ \text{cc}$ is $0{,}50$ disintegrations per minute. If the half-life of the sodium isotope is $15$ hours, determine the volume of blood in the patient's body.
 
-c) A point source of $\gamma$ rays has a half-life of $30$ minutes. The initial count rate, measured by a Geiger counter placed at $2{,}0\ \text{m}$ from the source, is $360\ \text{s}^{-1}$. The distance between the counter and the source is changed. After $90$ minutes, the count rate is $5{,}0\ \text{s}^{-1}$. What is the distance between the source and the counter?
+c) A point source of $\gamma$ rays has a half-life of $30$ minutes. The initial count rate, determined by a Geiger counter placed at a distance of $2{,}0\ \text{m}$ from the source, is $360\ \text{s}^{-1}$. The distance between the counter and the source has changed. After $90$ minutes, the count rate is $5{,}0\ \text{s}^{-1}$. What is the distance between the source and the counter?
+
+**Topic:** [[Nuclear & Particle Physics]]
+**Metodi:** [[Radioactive Decay Law (metodo)|Radioactive Decay Law]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Nucleus (object)|Nucleus]]
+**Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1xH8l9ivRhN2zw3tAnN_1mLAjww5M5IX6/view)
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="BPhO 2009 Locale Round 1 — Quesito 5" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/disk,object/rod"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="BPhO 2009 Locale Round 1 — Quesito 5" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/disk,object/rod,topic/newtonian-mechanics,topic/rigid-body-statics,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -326,3 +344,7 @@ b) An uniform rod $OP$ of length $l$ and mass $M$ is leaning with $P$ against a 
 **Problem 8** — Orbital transfer between circle and ellipse
 ![[_attachments/BPhO_Paper2_2009_QP/BPhO_Paper2_2009_QP_p11_f6.png]]
 <!--fig:end-->
+**Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]], [[Rotational Dynamics]]
+**Metodi:** [[Symmetry Argument (metodo)|Symmetry Argument]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Disk (object)|Disk]], [[Rod (object)|Rod]]

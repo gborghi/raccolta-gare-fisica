@@ -224,7 +224,7 @@ grande deviazione angolare, se ne calcolino i coefficienti. Si calcoli in quale 
 **Topic:** [[Geometric Optics]], [[Wave Optics]], [[Oscillations & Waves]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Graph Linearization (competenza)|Graph Linearization]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1giT0VQd1iqJnf2kIQi6LxSmck3_bFXlw/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1SAia3L9MOqLCZaPu73Fs-jNqYQiQkPyi/view)
 
@@ -389,4 +389,8 @@ Assume that the beam enters the tank from a side wall, at a point immediately be
 ![[_attachments/Naz15T/Naz15T_p6_f3.png]]
 <!--fig:end-->
 
+**Topic:** [[Geometric Optics]], [[Wave Optics]], [[Oscillations & Waves]]
+**Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Graph Linearization (competenza)|Graph Linearization]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1SAia3L9MOqLCZaPu73Fs-jNqYQiQkPyi/view)

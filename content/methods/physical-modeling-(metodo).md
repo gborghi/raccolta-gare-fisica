@@ -5,8 +5,6 @@ concept_id: method_physical_modeling
 tags:
   - graph/method
 ---
-<img class="concept-icon" src="../static/concept-icons/physical-modeling-metodo.svg" alt="" loading="lazy">
-
 
 
 *Method* — **4327** problemi/quesiti.

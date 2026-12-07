@@ -10,6 +10,17 @@ pdf: gare di altri paesi/India/chimica/NSEC_2024_Question.pdf
 cluster: Meccanica
 n_problemi: '60'
 tags:
+  - topic/thermodynamics
+  - topic/fluid-mechanics
+  - topic/kinetic-theory
+  - topic/electrostatics
+  - topic/circuits
+  - topic/modern-quantum-physics
+  - topic/astrophysics
+  - topic/electromagnetism
+  - topic/magnetism
+  - topic/order-of-magnitude-estimation
+  - topic/conservation-of-energy
   - kg/prova
   - anno/2024
   - paese/India

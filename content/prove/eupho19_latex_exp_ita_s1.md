@@ -52,51 +52,40 @@ Qual è la più bassa potenza ricevuta misurabile (in mW)?
 **Topic:** [[Oscillations & Waves]], [[Electromagnetism]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1fz3SVJPdTu30Liq0lsh-6UkGMPo86mfP/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1PlOmCtFHyL-z-cC8D_bPRbV9cJpRqDw6/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Propagation of radio waves**
+**Experimental Problem — EuPhO 2019 — Radio Wave Propagation**
 
-Electromagnetic waves play an important role in our lives. Many technological advances are built on the propagating properties of these waves. In this experiment you are to study the propagation of radio waves in water, in air and in waveguides.
+Electromagnetic waves play an important role in our lives. Many technological innovations rely on the propagation properties of these waves. In this experiment, you will have to study the propagation of radio waves in water, in air, and in waveguides.
 
-**Tools.**
+**Tools** - A monochromatic radio wave source housed in a watertight enclosure marked "A" in Figure 1 (the frequency varies in the range from 200 MHz to 5 GHz); the position of the source within the vessel is shown by a dashed line. It is paired with a receiver "B" that measures the power of the received electromagnetic wave $P$ and displays the result in decibels: $\text{lettura in dBm} = 10\log_{10}\!\left(\frac{P}{1\,\text{mW}}\right)$. The receiver takes a reading every 15 seconds. The sensor's position on the device is marked with a red triangle. NB! The receiver is not waterproof! The transmitter enclosure is waterproof and sealed; you must not open it! - A series of metal tubes "C" of various diameters (inner diameters $d_1 = 41\,\text{mm}$, $d_2 = 46\,\text{mm}$, $d_3 = 59\,\text{mm}$, $d_4 = 100\,\text{mm}$). - A plastic tube "D" with one end sealed by a cap. - A plastic box "E" with a flat bottom. The phase shift of radio waves passing through the walls of the box is small enough to be neglected. - A roll of aluminum "F". - Four pieces of polystyrene "G" with which a screening holder for the transmitter can be constructed following the suggestion in Figure 2. - A ruler "H". - A plastic bucket of water "I", a pitcher "J", a plastic glass "K", and fabrics "L". - A thin cord "M", a clip "N", a roll of tape "O", elastic bands "P", and a wooden rod "Q".
 
-- Emitter of monochromatic radio waves in a waterproof housing (the frequency is in the range from 200 MHz to 5 GHz) marked with label "A" in Figure 1; the wave source position is shown as a dashed line in the figure. It is paired with a receiver "B" which measures the received electromagnetic wave power $P$ and shows the result in decibels: $\text{reading in decibels} = 10\log_{10}\!\left(\frac{P}{1\,\text{mW}}\right)$. The receiver takes a reading every 15 seconds. The sensor position is marked with a red triangle on the device. NB! The receiver is not waterproof! The emitter housing is waterproof and sealed, and you must not open it!
-- A set of metallic tubes "C" of various diameters (inner diameters $d_1 = 41\,\text{mm}$, $d_2 = 46\,\text{mm}$, $d_3 = 59\,\text{mm}$, $d_4 = 100\,\text{mm}$).
-- A plastic tube "D" which has one end sealed with a cap.
-- A plastic box "E" with a flat bottom. The phase shift of radio waves passing through the walls of the box can be assumed to be negligibly small.
-- A roll of aluminium foil "F".
-- Four pieces of foam "G" from which you can build a screening holder for the emitter as shown in Figure 2.
-- A ruler "H".
-- A plastic bucket with water "I", a jug "J", a plastic cup "K", and tissues "L".
-- A thin rope "M", a clip "N", a roll of tape "O", rubber bands "P" and a wooden rod "Q".
+Your transmitter is associated with your receiver, and the receiver eliminates the signal from all other transmitters. However, remember that radio waves are reflected by all objects in the room, including the human body, resulting in wave interference. For example, by bringing your hand closer to the receiver or moving, you can affect the receiver's reading. The received power also depends on the orientation of the receiver and the transmitter. Be careful with shielding made with aluminum foil: even small holes or gaps (for example, between the foil and the box in Figure 2) could cause signal loss.
 
-Your emitter is paired with your receiver, and the receiver filters out the signal of all the other emitters. However, you should keep in mind that the radio waves are reflected from all the objects in the room, including human bodies, giving rise to interference of waves. So, bringing your hand near to the receiver or moving your body may affect the reading of the receiver. The received power depends also on the orientations of the receiver and the emitter. Be careful with shielding made from aluminum foil: even tiny holes and gaps (e.g. between the foil and the box in Figure 2) may cause leakage of waves.
+Tasks 1 to 4 are independent and may be carried out in any order. Draw all assemblies of the equipment used, highlight any important assembly details, note all formulas used, record all measured data in tables, and draw graphs where appropriate. There is no need to estimate measurement uncertainties, but try to perform the measurements as precisely as possible.
 
-The tasks 1–4 are independent and can be done in arbitrary order. Sketch all the experimental setups used, emphasize important design details, write down all the used formulae, tabulate all the measured data, and make graphs where appropriate. There is no need to estimate uncertainties, but try to perform measurements as precise as possible.
-
-**Task 1. Sensitivity of receiver (1 p)**
+**Activity 1. Receiver Sensitivity (1 pt)**
 
 What is the lowest measurable received power (in mW)?
 
 <!--fig:start-->
 ![[_attachments/EuPhO19_LaTeX_EXP_ITA_S1/EuPhO19_LaTeX_EXP_ITA_S1_p1_f1.png]]
-*Figure 1: emitter A and receiver B*
+*Transmitter A and receiver B, experimental setup*
 <!--fig:end-->
-
 <!--fig:start-->
 ![[_attachments/EuPhO19_LaTeX_EXP_ITA_S1/EuPhO19_LaTeX_EXP_ITA_S1_p1_f2.png]]
-*Figure 2: screening holder for the emitter*
+*Shielded support with polystyrene, Fig. 2*
 <!--fig:end-->
 
 **Topic:** [[Oscillations & Waves]], [[Electromagnetism]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1fz3SVJPdTu30Liq0lsh-6UkGMPo86mfP/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1PlOmCtFHyL-z-cC8D_bPRbV9cJpRqDw6/view)
 
@@ -160,35 +149,33 @@ Determina il coefficiente di attenuazione in acqua. **Suggerimento:** le onde ra
 **Topic:** [[Oscillations & Waves]], [[Electromagnetism]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1fz3SVJPdTu30Liq0lsh-6UkGMPo86mfP/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1PlOmCtFHyL-z-cC8D_bPRbV9cJpRqDw6/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Task 3. Attenuation in water (3 p)**
+**Activity 3. Attenuation in Water (3 pts)**
 
-In the following tasks you will study the propagation of waves in metallic tubes filled with medium (water or air) in which case
+In the upcoming activities, you will study the propagation of waves in metal tubes filled with a substance (water or air); in that case
 
 $$\vec{E} = \vec{E}_0(r,\phi)\,e^{-\alpha z}\,e^{i(kz-\omega t)},\quad (1)$$
 
-where $\vec{E}$ stands for the electric field vector, $\alpha$ describes the attenuation due to dissipation in the medium (for water $\alpha > 0$, for air $\alpha = 0$), and we have used cylindrical coordinates $r, \phi, z$.
+where $\vec{E}$ represents the electric field vector, $\alpha$ describes the attenuation due to dissipation in the medium (for water, $\alpha > 0$; for air, $\alpha = 0$), and we have used cylindrical coordinates $r, \phi, z$.
 
-The function $\vec{E}_0(r,\phi)$ represents a standing wave across the cross-section of the waveguide. Different standing waves in the cross-section correspond to different propagation modes of the wave in the waveguide. The dispersion relation for the waves in a waveguide is given by
+The function $\vec{E}_0(r,\phi)$ represents a standing wave across the cross-section of the waveguide. Different standing waves in the cross-section correspond to different wave propagation modes in the waveguide. The dispersion relation for waves in a waveguide is given by
 
-$$\omega^2 = (k_\star^2 + k^2)\,c^2,\quad (2)$$
+$$\omega^2 = (k_\star^2 + k^2)c^2,\quad (2)$$
 
-where $c$ is the speed of light in the medium filling the waveguide, and $k_\star$ is a positive constant depending only on the diameter of the tube and on the propagation mode. In your experiment, all the other propagation modes except for the mode with the smallest value of $k_\star$ can be ignored. Pay attention to the fact that a wave can propagate along the waveguide without attenuation (with a real-valued wave vector $k$) only if the oscillation frequency is high enough, $\omega \geq c\,k_\star$. Equations (1) and (2) remain valid for lower frequencies yielding purely imaginary $k = i\mu$ which corresponds to a decaying (evanescent) mode.
+where $c$ is the speed of light in the medium filling the waveguide, and $k_\star$ is a positive constant that depends only on the tube diameter and the propagation mode. In the experiment, consider only the propagation mode with the smallest value of $k_\star$, ignoring all other propagation modes. Note that a wave can propagate along the waveguide without attenuation (with a wave vector $k$ that, in that case, takes a real value) only if the oscillation frequency is high enough, $\omega \geq c\,k_\star$. Equations (1) and (2) remain valid for the lower frequencies that make $k$, $k = i\mu$ purely imaginary; this corresponds to an attenuated (evanescent) propagation mode.
 
-Determine the attenuation coefficient $\alpha$ in water.
-
-**Hint:** the radio waves can propagate along the plastic tube when it is filled with water and wrapped tightly with aluminium foil; use tape to prevent the tube from falling over.
+Determine the attenuation coefficient in water. **Hint:** Radio waves can propagate along the plastic tube when it is filled with water and tightly wrapped with aluminum foil; use adhesive tape to prevent the tube from falling.
 
 **Topic:** [[Oscillations & Waves]], [[Electromagnetism]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1fz3SVJPdTu30Liq0lsh-6UkGMPo86mfP/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1PlOmCtFHyL-z-cC8D_bPRbV9cJpRqDw6/view)
 
@@ -209,7 +196,7 @@ Metti l'emettitore nel tubo di alluminio del diametro $d_1 = 46\,\text{mm}$ e st
 **Topic:** [[Oscillations & Waves]], [[Electromagnetism]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1fz3SVJPdTu30Liq0lsh-6UkGMPo86mfP/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1PlOmCtFHyL-z-cC8D_bPRbV9cJpRqDw6/view)
 
@@ -225,7 +212,7 @@ Put the emitter into the aluminium tube of diameter $d_1 = 46\,\text{mm}$ and st
 **Topic:** [[Oscillations & Waves]], [[Electromagnetism]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1fz3SVJPdTu30Liq0lsh-6UkGMPo86mfP/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1PlOmCtFHyL-z-cC8D_bPRbV9cJpRqDw6/view)
 
@@ -244,7 +231,7 @@ Esegui una serie di misurazioni per determinare in che modo il parametro $\mu$ d
 **Topic:** [[Oscillations & Waves]], [[Electromagnetism]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1fz3SVJPdTu30Liq0lsh-6UkGMPo86mfP/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1PlOmCtFHyL-z-cC8D_bPRbV9cJpRqDw6/view)
 
@@ -258,7 +245,7 @@ Perform a series of measurements to determine how the parameter $\mu$ depends on
 **Topic:** [[Oscillations & Waves]], [[Electromagnetism]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1fz3SVJPdTu30Liq0lsh-6UkGMPo86mfP/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1PlOmCtFHyL-z-cC8D_bPRbV9cJpRqDw6/view)
 

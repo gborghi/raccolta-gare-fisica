@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Colombia 2005 — Quesito 1" data-tags="kg/prova,paese/Colombia,comp/Colomb,cluster/Gravitazione e Astrofisica,object/inclined-plane,object/block,object/ball,object/bubble,object/droplet"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Colombia 2005 — Quesito 1" data-tags="kg/prova,paese/Colombia,comp/Colomb,cluster/Gravitazione e Astrofisica,object/inclined-plane,object/block,object/ball,object/bubble,object/droplet,topic/newtonian-mechanics,topic/fluid-mechanics,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -186,163 +186,37 @@ Prueba Selectiva 2005
 
 <div class="qlang-split" data-lang="it"></div>
 
-XXI Olimpiada colombiana di fisica
-Istruzioni generali
-1. Non aprire questo volantino, non farlo indicare.
-2. Le prove sono etichettate con il nome del partecipante, ma riempi l'informazione
-richiesto negli spazi assegnati. Non scrivete sul codice a barre.
-2. Questa è una prova di conoscenza generale della fisica a livello secondario. I risultati non saranno utilizzati per classificare le scuole, il loro scopo principale è motivare lo studio della fisica
-e scoprire studenti particolarmente dotati per questo argomento.
-3. Ha due ore per risolvere la prova.
-4. Valori per l'uso durante la prova di calcolatori, regole di calcolo, tabelle trigonometriche
-e di logaritmi, strumenti di scrittura e fogli bianchi. Non sono permessi i biglietti
-Le domande di formazione sono state presentate in classe, in libri o in consultazione con altri studenti o docenti.
-5. Fare i suoi calcoli preliminari su un foglio separato, e inserire nello spazio assegnato per
-Ogni problema che tu. - Se lo giudichi necessario.
-6. Se necessario per la gravità, prendere $10\ \text{m/s}^2$, densità dell'acqua
-$1\cdot10^3\ \text{kg}\cdot\text{m}^{-3}$ e pressione atmosferica $1\cdot10^5$ Pa.
-7. Il giurato qualificante si riserva il diritto di non considerare soluzioni confuse o illeggibili.
-8. Il comitato organizzatore si riserva il diritto di riesaminare ogni studente prima di
-accettare il suo punteggio come ufficiale.
-XXI Olimpiada colombiana di fisica
-Prova selettiva
-9 settembre 2005
-Appellati
-NOMI
-GRADO:
-Scuola
-DIRECZIONE PERSONALE
-Telefono
-Città
-¡I M P O R T A N T E!
-Con la mia firma cerco che questo è il mio lavoro personale e non ho ricevuto alcun collaborazione esterna.
-Firma del partecipante
-Non scrivere qui.
+XXI Olimpiade Colombiana di Fisica ISTRUZIONI GENERALI 1. NON APRIRE QUESTO FASCICOLO FINO A QUANDO NON VI VIENE INDICATO. 2. Le prove sono contrassegnate con il nome del partecipante; tuttavia, compilate le informazioni richieste negli spazi assegnati. NON SCRIVERE SUL CODICE A BARRE. 2. Questa è una prova di conoscenze generali di fisica a livello di scuola secondaria. I vostri risultati non saranno utilizzati per classificare le scuole; lo scopo principale è stimolare lo studio della fisica e individuare studenti particolarmente dotati in questa materia. 3. Si dispone di 2 ore per svolgere la prova. 4. Durante la prova è consentito l'uso di calcolatrici, regoli calcolatori, tavole trigonometriche e logaritmiche, strumenti di scrittura e fogli bianchi. Non sono ammessi appunti di lezione, libri o consultazioni con altri studenti o insegnanti. 5. Eseguite i calcoli preliminari su un foglio a parte e, nello spazio assegnato a ciascun problema, riportate quanto ritenete necessario. 6. Laddove necessario per la gravità, assumete il valore $10\ \text{m/s}^2$, la densità dell'acqua $1\cdot10^3\ \text{kg}\cdot\text{m}^{-3}$ e la pressione atmosferica $1\cdot10^5$ Pa. 7. La commissione di valutazione si riserva il diritto di non prendere in considerazione soluzioni confuse o illeggibili. 8. Il comitato organizzatore si riserva il diritto di riesaminare qualsiasi studente prima di accettare il suo punteggio come ufficiale. XXI OLIMPIADE COLOMBIANA DI FISICA Prova selettiva 9 settembre 2005 COGNOME NOME CLASSE: SCUOLA INDIRIZZO PERSONALE TELEFONO CITTÀ IMPORTANTE! Con la mia firma certifico che questo è il mio lavoro personale e che non ho ricevuto alcun contributo esterno. Firma del partecipante Non scrivere qui
 
-Prova selettiva 2005
-Problemi proposti
-1) Un pato è in mezzo a un stagno circolare, in acqua tranquilla.
-Sfortunatamente, sulla riva c'è una puttana che lo sta cercando. Per sollevare il volo
-Il pato deve essere sulla terra, non può farlo dall'acqua. Se la velocità
-La velocità minima deve essere determinata dal passo in acqua pari a 1 m/s.
-raggiungere la puttana per catturare in sicurezza l'uccello, sapendo che la puttana non
-può entrare nell'acqua.
+Prova Selettiva 2005 Problemi Proposti 1) Un'anatra si trova al centro di uno stagno circolare, in acqua calma. Purtroppo, sulla riva c'è una volpe che la osserva in attesa. Per poter spiccare il volo, l'anatra deve trovarsi sulla terraferma, poiché dall'acqua non può farlo. Se la velocità dell'anatra in acqua è pari a 1 m/s, determina la velocità minima che la volpe deve raggiungere per catturare l'uccello in modo sicuro, sapendo che la volpe non può entrare in acqua.
 
-XXI Olimpiada colombiana di fisica
-2) Nel grafico allegato sono rappresentati 4 diversi movimenti rettilini.
-Completa la tabella di seguito, scrivendo per ogni movimento il tempo totale del
-movimento (t), spostamento totale (x) del movimento, velocità finale ($v_f$) e
-l'accelerazione (a).
-t, s
-v, m/s
-1
-1
-2
-2
-3
-3
-4
-4
-5
-5
-6
-6
-7
-7
-8
-8
-9
-9
-10
-10
-I
-II
-III
-IV
-I
-II
-III
-IV
-t, s
-x, m
-$v_f$, m/s
-$a$, m/s$^2$
+XXI Olimpiade Colombiana di Fisica 2) Nel grafico allegato sono rappresentati 4 diversi moti rettilinei. Compili la tabella sottostante, indicando per ciascun moto il tempo totale del moto (t), lo spostamento totale (x) del moto, la velocità finale ($v_f$) e l'accelerazione (a). t, s v, m/s 1 1 2 2 3 3 4 4 5 5 6 6 7 7 8 8 9 9 10 10 I II III IV I II III IV t, s x, m $v_f$, m/s $a$, m/s$^2$
 
-Prova selettiva 2005
-3) Un aereo da decollo deve raggiungere una velocità di 252 km/h. Determina
-quanto tempo richiesto e l'accelerazione media se la lunghezza della pista è di 980 m.
+Prova Selettiva 2005 3) Per decollare, un aereo deve raggiungere una velocità di 252 km/h. Determinare quanto tempo occorre e l'accelerazione media, se la lunghezza della pista è di 980 m.
 b) Calcolo dell'accelerazione
 a) Calcolo del tempo
 
-XXI Olimpiada colombiana di fisica
-4) Un elicottero che si trova ad una certa altezza inizia a
-scendere verticalmente con un'accelerazione $0{,}2\ \text{m/s}^2$. I suoi
-le aspe hanno una lunghezza di 5 m e effettuano 300 rpm
-(rivoluzioni al minuto).
-a) Determinare il numero di giri effettuati dalle strisce mentre il
-Elicottero scende a 40 metri.
-- **B.** Calcola la velocità lineare delle estremità delle aspe.
-- **C.** Calcola l'accelerazione centripeta dell'estremità delle aspa.
+XXI Olimpiade Colombiana di Fisica 4) Un elicottero che si trova a una certa altezza inizia a scendere verticalmente con un'accelerazione di $0{,}2\ \text{m/s}^2$. Le sue pale hanno una lunghezza di 5 m e compiono 300 giri al minuto.
+a) Determinare il numero di giri compiuti dalle pale mentre il
+L'elicottero scende di 40 m.
+- **B.** Calcoli la velocità lineare delle estremità delle pale.
+- **C.** Calcoli l'accelerazione centripeta dell'estremità delle pale.
 
-Prova selettiva 2005
-5) Che forza deve applicare la persona alla scatola rappresentata nella figura per far sì che
-Non è scappato? Il peso della scatola è di 200 N e il coefficiente di rasatura con il piano
-es $\dfrac{\sqrt{3}}{6}$.
+Prova Selettiva 2005 5) Quale forza deve applicare la persona alla cassa rappresentata nella figura affinché non scivoli? Il peso della cassa è 200 N e il coefficiente di attrito con il piano è $\dfrac{\sqrt{3}}{6}$.
 
 $30^\circ$
 
-XXI Olimpiada colombiana di fisica
-6) Su un percorso rettilineo un treno si avanza a una velocità di 20 m/s. Un
-studente su un planchone che si avanza a velocità di 25 m/s lancia verso il treno una
-a velocità di 10 m/s rispetto a lui (cioè di 35 m/s rispetto a
-- Piano). La palla colpisce l'ultimo vagone e rimbalza elasticamente. A che velocità?
-Vedi lo studente che si avvicina il pallone dopo il rimbalzo? (Sprega l'effetto
-della gravità, cioè la palla non scende.)
-20 m/s
-35 m/s
-25 m/s
+XXI Olimpiade Colombiana di Fisica 6) Su una traiettoria rettilinea, un treno avanza con una velocità di 20 m/s. Uno studente, su una tavola che avanza a 25 m/s, lancia verso il treno una palla con una velocità di 10 m/s rispetto a sé (ossia di 35 m/s rispetto al suolo). La palla colpisce l'ultimo vagone e rimbalza elasticamente. Con quale velocità lo studente vede avvicinarsi a sé la palla dopo il rimbalzo? (Si trascuri l'effetto della gravità, cioè la palla non scende.) 20 m/s 35 m/s 25 m/s
 
-Prova selettiva 2005
-7) Qual è la potenza che si può ottenere
-di un generatore in una centrale idroelettrica, se le
-le pallette o le palle della turbina arrivano $250\ \text{m}^3$ di
-acqua in 1 secondo da un'altezza di 96 m
-in caduta libera.
+Prova Selettiva 2005 7) Qual è la potenza che si può ottenere da un generatore in una centrale idroelettrica, se alle pale o agli alette della turbina arrivano $250\ \text{m}^3$ di acqua in 1 secondo da un'altezza di 96 m in caduta libera?
 
-XXI Olimpiada colombiana di fisica
-8) Un cubo laterale $L$ di densità $2\ \text{g/cm}^3$ flotta immerso fino a metà in
-un liquido di densità $4\ \text{g/cm}^3$ come mostrato in figura 1. Uno studente versò acqua
-di densità $1\ \text{g/cm}^3$ fino a quando non copre appena il cubo come mostra la figura 2.
-Quale frazione di L rimane immersa nel liquido denso? (Acqua e liquido non si
-(Sono un'operazione di ricambio).
-Figura 1
-Figura 2
+XXI Olimpiade Colombiana di Fisica 8) Un cubo di lato $L$ e densità $2\ \text{g/cm}^3$ galleggia immerso fino a metà in un liquido di densità $4\ \text{g/cm}^3$, come mostrato nella figura 1. Uno studente versa acqua di densità $1\ \text{g/cm}^3$ finché questa copre appena il cubo, come mostrato nella figura 2. Quale frazione di L rimane immersa nel liquido denso? (Acqua e liquido non si mescolano.) Figura 1 Figura 2
 
-Prova selettiva 2005
-9) Molte cose nella natura assumono la forma sferica. Per esempio, i
-I granelli di sabbia, le bolle di sapone, le gocce d'acqua, la stessa terra, la
-La luna e anche il sole sono sferici. Spiega, almeno in questi casi, perché questi
-I corpi adottano questa forma.
+Prova Selettiva 2005 9) Molte cose in natura assumono forma sferica. Ad esempio, i granelli di sabbia, le bolle di sapone, le gocce d'acqua, la Terra stessa, la Luna e persino il Sole sono sferici. Spieghi, almeno in questi casi, perché questi corpi assumono questa forma.
 
-XXI Olimpiada colombiana di fisica
-10) Nel deserto (3 000 m sopra il
-Il livello del mare) c'è una cabina con
-grandi finestre di vetro con il suo
-interno isolato dall'esterno,
-ha un sistema di
-il riscaldamento. Al livello del mare c'è una
-casa con grandi finestre di
-vetro altrettanto isolato dall'esterno
-- E' un sistema di aria.
-- In condizione.
-Descrivi in ciascuno di questi casi
-Come si sfumano i rispettivi
-vetri di queste abitazioni, indicando
-le cause per cui questo succede
-e spiegando le sue caratteristiche e
-effetti.
+XXI Olimpiade Colombiana di Fisica 10) Sul paramo (3.000 m sul livello del mare) c'è una capanna con grandi vetrate di vetro, il cui interno è isolato dall'esterno poiché dispone di un efficiente sistema di riscaldamento. Al livello del mare c'è una casa con grandi vetrate di vetro, anch'essa isolata dall'esterno poiché dispone di un sistema di condizionamento dell'aria. In ciascuno di questi casi, descriva come si appannano i rispettivi vetri di queste abitazioni, indicando le cause per cui ciò accade e spiegandone le caratteristiche e gli effetti.
 
-Prova selettiva 2005
+Prova Selettiva 2005
 
 **Topic:** [[Newtonian Mechanics]], [[Fluid Mechanics]], [[Thermodynamics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -352,100 +226,40 @@ Prova selettiva 2005
 
 <div class="qlang-split" data-lang="en"></div>
 
-XXI Colombian Physics Olympiad
-GENERAL INSTRUCTIONS
+XXI Colombian Physics Olympiad GENERAL INSTRUCTIONS 1. DO NOT OPEN THIS BOOKLET UNTIL INSTRUCTED TO DO SO. 2. The tests are labeled with the participant's name; however, fill in the requested information in the designated spaces. DO NOT WRITE ON THE BARCODE. 2. This is a general physics knowledge test at the secondary level. Your results will not be used to rank schools; its main purpose is to encourage the study of physics and to identify students with particular aptitude for this subject. 3. You have 2 hours to complete the test. 4. During the test, you may use calculators, slide rules, trigonometric and logarithmic tables, writing instruments, and blank sheets. Class notes, books, or consultation with other students or teachers are not permitted. 5. Perform your preliminary calculations on a separate sheet, and enter in the space designated for each problem whatever you deem necessary. 6. Where necessary for gravity, use the value $10\ \text{m/s}^2$, the density of water $1\cdot10^3\ \text{kg}\cdot\text{m}^{-3}$, and the atmospheric pressure $1\cdot10^5$ Pa. 7. The grading jury reserves the right not to consider unclear or illegible solutions. 8. The Organizing Committee reserves the right to re-examine any student before accepting their score as official. XXI COLOMBIAN PHYSICS OLYMPIAD Selection Test September 9, 2005 SURNAMES GIVEN NAMES GRADE: SCHOOL ADDRESS PERSONAL TELEPHONE CITY IMPORTANT! By my signature, I certify that this is my own work and that I received no outside assistance. Participant's signature Do not write here
 
-1. DO NOT OPEN THIS BULLETIN UNTIL YOU ARE INSTRUCTED TO DO SO.
-2. The test papers are labeled with the participant's name, but please fill in the requested information in the designated spaces. DO NOT WRITE ON THE BARCODE.
-3. This is a general physics knowledge test at the secondary school level. Your results will not be used to rank schools; its main purpose is to encourage the study of physics and identify students especially gifted in this subject.
-4. You have 2 hours to complete the test.
-5. During the exam, you may use calculators, slide rules, trigonometric and logarithmic tables, writing instruments, and blank sheets of paper. Class notes, textbooks, or communication with other students or teachers are not permitted.
-6. Perform your preliminary calculations on a separate sheet, and record in the space provided for each problem what you consider necessary.
-7. Use $10\ \text{m/s}^2$ for the acceleration due to gravity, $1\cdot10^3\ \text{kg}\cdot\text{m}^{-3}$ for the density of water, and $1\cdot10^5$ Pa for atmospheric pressure where needed.
-8. The grading committee reserves the right not to accept unclear or illegible solutions.
-9. The Organizing Committee reserves the right to re-examine any student before accepting their score as official.
+2005 Selective Exam Proposed Problems 1) A duck is in the middle of a circular pond, in still water. Unfortunately, on the shore there is a fox lying in wait for it. To take flight, the duck must be on land, since it cannot fly from the water. If the duck's speed in the water is 1 m/s, determine the minimum speed the fox must attain to safely catch the bird, given that the fox cannot enter the water.
 
-XXI COLOMBIAN PHYSICS OLYMPIAD
-Selection Test
-September 9, 2005
+XXI Colombian Physics Olympiad 2) The attached graph depicts 4 different rectilinear motions. Complete the table below by writing, for each motion, the total time of the motion (t), the total displacement (x) of the motion, the final velocity ($v_f$), and the acceleration (a). t, s v, m/s 1 1 2 2 3 3 4 4 5 5 6 6 7 7 8 8 9 9 10 10 I II III IV I II III IV t, s x, m $v_f$, m/s $a$, m/s$^2$
 
-LAST NAME
-FIRST NAME
-GRADE:
-SCHOOL
-PERSONAL ADDRESS
-PHONE NUMBER
-CITY
-
-¡I M P O R T A N T E!
-By my signature, I certify that this is my personal work and that I received no external assistance.
-Participant's signature
-Do not write here
-
-Selective Test 2005
-Proposed Problems
-
-1) A duck is located at the center of a circular pond, in calm water. Unfortunately, a fox is waiting on the shore, watching it. In order to take flight, the duck must be on land, as it cannot do so from water. If the duck's speed in water is 1 m/s, determine the minimum speed the fox must achieve to safely catch the duck, knowing that the fox cannot enter the water.
-
-XXI Colombian Physics Olympiad
-
-2) The attached graph shows four different rectilinear motions.
-Complete the table below by writing for each motion: the total time of motion (t), the total displacement (x), the final velocity ($v_f$), and the acceleration (a).
-
-t, s  | v, m/s
-1     | 1
-2     | 2
-3     | 3
-4     | 4
-5     | 5
-6     | 6
-7     | 7
-8     | 8
-9     | 9
-10    | 10
-
-I     II    III   IV
-I     II    III   IV
-
-t, s  | x, m  | $v_f$, m/s | $a$, m/s $^2$
-
-Selective Test 2005
-
-3) An airplane must reach a speed of 252 km/h to take off. Determine how much time it requires and the average acceleration, given that the runway length is 980 m.
+2005 Selective Exam 3) To take off, an airplane must reach a speed of 252 km/h. Determine how much time is required and the average acceleration, given that the runway length is 980 m.
 b) Calculation of acceleration
 a) Calculation of time
 
-XXI Colombian Physics Olympiad
-4) A helicopter initially at a certain height begins to descend vertically with acceleration $0{,}2\ \text{m/s}^2$. Its blades have a length of 5 m and rotate at 300 rpm (revolutions per minute).
-a) Determine the number of revolutions the blades have made while the helicopter descends 40 m.
-- **B.** Calculate the linear speed of the blade tips.
+XXI Colombian Physics Olympiad 4) A helicopter at a certain height begins to descend vertically with an acceleration of $0{,}2\ \text{m/s}^2$. Its blades are 5 m long and rotate at 300 rpm (revolutions per minute).
+a) Determine the number of revolutions made by the blades while the
+The helicopter descends 40 m.
+- **B.** Calculate the linear velocity of the blade tips.
 - **C.** Calculate the centripetal acceleration at the tip of the blades.
 
-Selective Exam 2005
-5) What force must the person apply to the box shown in the figure so that it does not slip? The weight of the box is 200 N and the coefficient of friction with the plane is $\dfrac{\sqrt{3}}{6}$.
+Selective Exam 2005 5) What force must the person apply to the box shown in the figure so that it does not slip? The weight of the box is 200 N, and the coefficient of friction with the plane is $\dfrac{\sqrt{3}}{6}$.
 
 $30^\circ$
 
-XXI Colombian Physics Olympiad
-6) Along a straight trajectory, a train moves at 20 m/s. A student on a skateboard moving at 25 m/s throws a ball toward the train with a speed of 10 m/s relative to himself (i.e., 35 m/s relative to the ground). The ball hits the last car and rebounds elastically. What speed does the student observe for the ball approaching him after the rebound? (Neglect the effect of gravity, i.e., the ball does not fall.)
-20 m/s
-35 m/s
-25 m/s
+XXI Colombian Physics Olympiad 6) Along a straight path, a train moves at a speed of 20 m/s. A student on a flat sled moving at 25 m/s throws a ball toward the train with a speed of 10 m/s relative to the student (that is, 35 m/s relative to the ground). The ball hits the last car and rebounds elastically. At what speed does the student see the ball approaching him after the rebound? (Neglect the effect of gravity; that is, the ball does not descend.) 20 m/s 35 m/s 25 m/s
 
-Selective Exam 2005
-7) What is the power that can be obtained from a generator in a hydroelectric plant, if $250\ \text{m}^3$ of water reach the turbine blades per second from a height of 96 m in free fall?
+Selective Examination 2005 7) What power can be obtained from a generator at a hydroelectric power plant if $250\ \text{m}^3$ of water reaches the turbine blades or vanes in 1 second from a height of 96 m in free fall?
 
-XXI Colombian Physics Olympiad
-8) A cube of side $L$, with density $2\ \text{g/cm}^3$, floats submerged exactly halfway into a liquid of density $4\ \text{g/cm}^3$, as shown in Figure 1. A student pours water of density $1\ \text{g/cm}^3$ until it just covers the cube, as shown in Figure 2.
-What fraction of L remains submerged in the dense liquid? (Water and liquid do not mix.)
-Figure 1
-Figure 2
+XXI Colombian Physics Olympiad 8) A cube with side $L$ and density $2\ \text{g/cm}^3$ floats submerged halfway in a liquid of density $4\ \text{g/cm}^3$, as shown in Figure 1. A student pours in water of density $1\ \text{g/cm}^3$ until the water just covers the cube, as shown in Figure 2. What fraction of L remains submerged in the dense liquid? (Water and the liquid do not mix.) Figure 1 Figure 2
 
-Selective Test 2005
-9) Many things in nature take on a spherical shape. For example, sand grains, soap bubbles, water droplets, even Earth, the Moon, and the Sun are spherical. Explain, at least in these cases, why such bodies adopt this shape.
+Selective Exam 2005 9) Many things in nature take on a spherical shape. For example, grains of sand, soap bubbles, drops of water, the Earth itself, the Moon, and even the Sun are spherical. Explain, at least in these cases, why these bodies take on this shape.
 
-XXI Colombian Physics Olympiad
-10) In the páramo (3,000 m above sea level), there is a cabin with large glass windows, its interior thermally isolated from the outside because it has an efficient heating system. At sea level, there is a house with large glass windows similarly isolated from the outside because it has an air conditioning system.
-Describe, in each of these cases, how the glass windows become fogged up, indicating the causes for this phenomenon and explaining their characteristics and effects.
+XXI Colombian Physics Olympiad 10) On the páramo (3,000 m above sea level), there is a cabin with large glass windows, and its interior is isolated from the outside because it has an efficient heating system. At sea level, there is a house with large glass windows; this house is likewise isolated from the outside because it has an air-conditioning system. In each of these cases, describe how the respective glass panes of these dwellings become fogged, indicating the reasons why this happens and explaining their characteristics and effects.
 
-Selective Test 2005
+2005 Selective Examination
+
+**Topic:** [[Newtonian Mechanics]], [[Fluid Mechanics]], [[Thermodynamics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Inclined Plane (object)|Inclined Plane]], [[Block (object)|Block]], [[Ball (object)|Ball]], [[Bubble (object)|Bubble]], [[Droplet (object)|Droplet]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1ZB234tOS6xBkGnTMPFIfvGKJuLvvLev9/view)

@@ -9,7 +9,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Germany 2019 — Quesito 1" data-tags="kg/prova,paese/Germany,comp/Germany,object/tank-container,object/rope-string"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Germany 2019 — Quesito 1" data-tags="kg/prova,paese/Germany,comp/Germany,object/tank-container,object/rope-string,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="de"></div>
 
@@ -41,7 +41,7 @@ How does the cork move relative to the bucket immediately after the rope and thr
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/15cWia_5qcPIIwU_24vuKXL4H1EtGSj0T/view)
 
 
@@ -73,7 +73,7 @@ Come si muove il canne rispetto al secchio immediatamente dopo che la corda e il
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/15cWia_5qcPIIwU_24vuKXL4H1EtGSj0T/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -104,12 +104,12 @@ How does the cork move relative to the bucket immediately after the rope and thr
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/15cWia_5qcPIIwU_24vuKXL4H1EtGSj0T/view)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Germany 2019 — Quesito 2" data-tags="kg/prova,paese/Germany,comp/Germany"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Germany 2019 — Quesito 2" data-tags="kg/prova,paese/Germany,comp/Germany,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="de"></div>
 
@@ -162,9 +162,9 @@ Il grafico di $a(t)$ e le quattro opzioni $v(t)$ sono figure embedded nel PDF; f
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Problem 2 — Motion! (MC problem) (5 points)**
+**Task 2 — Movement! (Multiple-Choice Task) (5 pts.)**
 
-**German.** The graph opposite shows the acceleration $a$ of a body during a one-dimensional motion as a function of time $t$.
+**German.** The graph alongside shows the acceleration $a$ of a body in one-dimensional motion as a function of time $t$.
 
 Which of the following graphs correctly represents the velocity $v$ of the body as a function of time?
 
@@ -174,11 +174,18 @@ Which of the following graphs correctly represents the speed $v$ of the body as 
 
 *(The graph of $a(t)$ and the four options $v(t)$ are figures embedded in the PDF; refer to the original PDF page.)*
 
+
 ---
 
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Calculus-Integration (metodo)|Calculus-Integration]]
+**Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/15cWia_5qcPIIwU_24vuKXL4H1EtGSj0T/view)
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Germany 2019 — Quesito 3" data-tags="kg/prova,paese/Germany,comp/Germany"></span>
+
+<span class="atom-split" id="q03" data-atom="q03" data-title="Germany 2019 — Quesito 3" data-tags="kg/prova,paese/Germany,comp/Germany,topic/gravitation,topic/circuits,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="de"></div>
 
@@ -226,13 +233,13 @@ $$\text{(D)}\quad P = \frac{32}{5}\,\frac{G^4 m^5}{c^5 r^5}$$
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Testione 3  onde gravitazionali (Testione MC)**
+**Compito 3 — Onde gravitazionali (compito a scelta multipla)**
 
-La teoria della relatività generale prevede l'esistenza di onde gravitazionali, ovvero onde nella struttura dello spazio-tempo. Queste onde sono prodotte da masse accelerate e si diffondono alla velocità della luce.
+**Tedesco.** La teoria della relatività generale predice l'esistenza delle onde gravitazionali, cioè di onde nella struttura dello spaziotempo. Queste onde sono generate da masse accelerate e si propagano alla velocità della luce.
 
-Per due corpi di massa uguale $m$ che si circondano a distanza $r$, la potenza emessa dalle onde gravitazionali $P$ può essere espressa con la costante gravitazionale $G$ e la velocità di luce a vuoto $c$.
+Per due corpi di massa uguale $m$ che orbitano l'uno attorno all'altro a una distanza $r$, la potenza $P$ irradiata sotto forma di onde gravitazionali può essere espressa mediante la costante di gravitazione universale $G$ e la velocità della luce nel vuoto $c$.
 
-Qual è la seguente espressione che potrebbe essere appropriata per il prestito $P$?
+Quale delle seguenti espressioni potrebbe rappresentare un'espressione adeguata per la potenza $P$?
 
 $$\text{(A)}\quad P = \frac{32}{5}\,\frac{G^5 m^5}{c^5 r^4}$$
 
@@ -242,11 +249,11 @@ $$\text{(C)}\quad P = \frac{32}{5}\,\frac{G^5 m^4}{c^5 r^5}$$
 
 $$\text{(D)}\quad P = \frac{32}{5}\,\frac{G^4 m^5}{c^5 r^5}$$
 
-Il problema (Inglese translation). onde nella struttura dello spazio-tempo. Queste onde sono generate da masse accelerate e si propagano alla velocità della luce.
+**Problema (traduzione in inglese).** La teoria della relatività generale prevede l'esistenza delle onde gravitazionali, cioè onde nella struttura dello spaziotempo. Queste onde sono generate da masse accelerate e si propagano alla velocità della luce.
 
-Per due corpi con la stessa massa $m$, che circolano a distanza $r$, la potenza $P$ irradiata da onde gravitazionali può essere espressa con l'aiuto della costante gravitazionale $G$ e della velocità di vuoto della luce $c$.
+Per due corpi aventi la stessa massa $m$, che orbitano l'uno attorno all'altro a una distanza $r$, la potenza $P$ irradiata dalle onde gravitazionali può essere espressa con l'ausilio della costante gravitazionale $G$ e della velocità della luce nel vuoto $c$.
 
-Quale delle seguenti espressioni potrebbe essere una espressione adatta per la potenza $P$?
+Quale delle seguenti espressioni potrebbe essere un'espressione adeguata per la potenza $P$?
 
 $$\text{(A)}\quad P = \frac{32}{5}\,\frac{G^5 m^5}{c^5 r^4}$$
 
@@ -267,13 +274,13 @@ $$\text{(D)}\quad P = \frac{32}{5}\,\frac{G^4 m^5}{c^5 r^5}$$
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following is the list of the main types of measurements performed by the manufacturer:
+**Task 3 — Gravitational Waves (Multiple-Choice Task)**
 
-The general theory of relativity predicts the existence of gravitational waves, i.e. waves in the structure of space-time. These waves are produced by accelerated masses and propagate at the speed of light.
+**German.** General relativity predicts the existence of gravitational waves—that is, waves in the fabric of spacetime. These waves are generated by accelerated masses and propagate at the speed of light.
 
-For two bodies of equal mass $m$ circling at a distance $r$, the power emitted by gravitational waves $P$ can be expressed by means of the gravitational constant $G$ and the vacuum light speed $c$.
+For two bodies of equal mass $m$ orbiting one another at a distance $r$, the power $P$ radiated via gravitational waves can be expressed using the gravitational constant $G$ and the speed of light in vacuum $c$.
 
-Which of the following terms could be a suitable term for the performance $P$?
+Which of the following expressions could represent a suitable expression for the performance $P$?
 
 $$\text{(A)}\quad P = \frac{32}{5}\,\frac{G^5 m^5}{c^5 r^4}$$
 
@@ -283,9 +290,9 @@ $$\text{(C)}\quad P = \frac{32}{5}\,\frac{G^5 m^4}{c^5 r^5}$$
 
 $$\text{(D)}\quad P = \frac{32}{5}\,\frac{G^4 m^5}{c^5 r^5}$$
 
-The general theory of relativity predicts the existence of gravitational waves, i.e. Waves in the structure of space-time. These waves are generated by accelerated masses and propagate at the speed of light.
+**Problem (English translation).** General relativity predicts the existence of gravitational waves, i.e., waves in the structure of spacetime. These waves are generated by accelerated masses and propagate at the speed of light.
 
-For two bodies with the same mass $m$, which circle each other at a distance $r$, the power $P$ radiated by gravitational waves can be expressed with the help of the gravitational constant $G$ and the vacuum speed of light $c$.
+For two bodies with the same mass $m$, which orbit each other at a distance $r$, the power $P$ radiated by gravitational waves can be expressed with the help of the gravitational constant $G$ and the vacuum speed of light $c$.
 
 Which of the following expressions might be a suitable expression for the power $P$?
 
@@ -308,7 +315,7 @@ $$\text{(D)}\quad P = \frac{32}{5}\,\frac{G^4 m^5}{c^5 r^5}$$
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Germany 2019 — Quesito 5" data-tags="kg/prova,paese/Germany,comp/Germany,object/battery,object/resistor,object/galvanometer"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Germany 2019 — Quesito 5" data-tags="kg/prova,paese/Germany,comp/Germany,object/battery,object/resistor,object/galvanometer,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="de"></div>
 
@@ -414,7 +421,7 @@ The diagram of the five resistance areas with the values of the resistance is an
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Germany 2019 — Quesito 7" data-tags="kg/prova,paese/Germany,comp/Germany,object/resistor,object/capacitor,object/inductor"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="Germany 2019 — Quesito 7" data-tags="kg/prova,paese/Germany,comp/Germany,object/resistor,object/capacitor,object/inductor,topic/circuits,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -475,7 +482,7 @@ Il grafico $I(f)$ e il quattro schemi di circuiti sono figure embedded nel PDF; 
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="Germany 2019 — Quesito 9" data-tags="kg/prova,paese/Germany,comp/Germany,object/gas"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="Germany 2019 — Quesito 9" data-tags="kg/prova,paese/Germany,comp/Germany,object/gas,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="de"></div>
 
@@ -593,7 +600,7 @@ The following table shows the results of the study:
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="Germany 2019 — Quesito 10" data-tags="kg/prova,paese/Germany,comp/Germany,object/resistor,object/tank-container"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="Germany 2019 — Quesito 10" data-tags="kg/prova,paese/Germany,comp/Germany,object/resistor,object/tank-container,topic/thermodynamics,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="de"></div>
 
@@ -629,35 +636,44 @@ The heating elements are designed in such a way that they heat the entire mass o
 **Topic:** [[Thermodynamics]], [[Circuits]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Resistor (object)|Resistor]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Resistor (object)|Resistor]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/15cWia_5qcPIIwU_24vuKXL4H1EtGSj0T/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Problema 10 — Sciogliere il ghiaccio (domanda a scelta multipla)**
+**Compito 10 — Scioglimento del ghiaccio (compito a scelta multipla)**
 
-**Italiano.** In un freddo giorno invernale, tre scatole di legno identiche e non isolate sono poste davanti alla casa, ognuna riempita con la stessa quantità di ghiaccio alla temperatura $0{,}0\ ^\circ\text{C}$. Per sciogliere il ghiaccio, in ciascuna scatola viene inserito un elemento riscaldante elettrico. Gli elementi riscaldanti sono identici, ma vengono alimentati con tensioni diverse.
+**Tedesco.** In una fredda giornata invernale, davanti alla casa ci sono tre casse di legno identiche e non isolate; ciascuna viene riempita con la stessa quantità di ghiaccio alla temperatura $0{,}0\ ^\circ\text{C}$. Per far sciogliere il ghiaccio, in ciascuna cassa viene inserito un elemento riscaldante elettrico. Gli elementi riscaldanti sono identici, ma vengono alimentati con tensioni diverse.
 
-Nella prima scatola, l'elemento riscaldante viene alimentato con una tensione di $80\ \text{V}$. L'intero ghiaccio nella scatola si scioglie in $20{,}0$ minuti. All'elemento riscaldante della seconda scatola viene applicata una tensione di $120\ \text{V}$, con il risultato che il ghiaccio si scioglie completamente in soli $4{,}0$ minuti. Nella terza scatola viene utilizzata una tensione di $40\ \text{V}$ per l'elemento riscaldante.
+Nella prima cassa, l'elemento riscaldante funziona con una tensione di $80\ \text{V}$. Tutto il ghiaccio nella cassa si scioglie poi in $20{,}0$ minuti. All'elemento riscaldante della seconda cassa viene applicata una tensione di $120\ \text{V}$, dopodiché il ghiaccio si scioglie completamente in soli $4{,}0$ minuti. Nella terza cassa, per l'elemento riscaldante si utilizza una tensione di $40\ \text{V}$.
 
-Gli elementi riscaldanti sono progettati in modo da scaldare contemporaneamente tutta la massa di ghiaccio contenuta nella rispettiva scatola. Si assuma che l'acqua di fusione non venga riscaldata dall'elemento riscaldante. Quale delle seguenti affermazioni è corretta riguardo allo scioglimento del ghiaccio nella terza scatola?
+Gli elementi riscaldanti sono progettati in modo da riscaldare contemporaneamente tutta la massa di ghiaccio presente in ciascuna cassa. Supponi che l'acqua di fusione non venga riscaldata dall'elemento riscaldante. Quale delle seguenti affermazioni è allora corretta per quanto riguarda la fusione del ghiaccio nella terza cassa?
 
-- (A) Per sciogliere tutto il ghiaccio nella terza scatola sono necessari circa $80$ minuti.
-- (B) Per sciogliere tutto il ghiaccio nella terza scatola sono necessari circa $100$ minuti.
-- (C) Per sciogliere tutto il ghiaccio nella terza scatola sono necessari circa $130$ minuti.
+- (A) Per far sciogliere tutto il ghiaccio nella terza cassa occorrono circa $80$ minuti.
+- (B) Per far sciogliere tutto il ghiaccio nella terza cassa occorrono circa $100$ minuti.
+- (C) Per far sciogliere tutto il ghiaccio nella terza cassa occorrono circa $130$ minuti.
 - (D) Con la tensione utilizzata, non è possibile sciogliere tutto il ghiaccio.
 
-**Problema (traduzione italiana).** In un freddo giorno invernale si trovano davanti alla casa tre scatole di legno identiche, non isolate, ognuna riempita con la stessa quantità di ghiaccio alla temperatura di $0.0\ ^\circ\text{C}$. Per fondere il ghiaccio, in ciascuna scatola viene inserito un elemento riscaldante elettrico. Gli elementi riscaldanti sono identici, ma funzionano con tensioni diverse.
+**Problema (traduzione in italiano).** In una fredda giornata invernale, davanti alla casa ci sono tre scatole di legno identiche e non isolate, ciascuna riempita con la stessa quantità di ghiaccio a una temperatura di $0.0\ ^\circ\text{C}$. Per far sciogliere il ghiaccio, in ciascuna delle scatole viene inserito un elemento riscaldante elettrico. Gli elementi riscaldanti sono identici, ma vengono alimentati con tensioni diverse.
 
-Nella prima scatola, l'elemento riscaldante è alimentato con una tensione di $80\ \text{V}$. In questo caso, tutto il ghiaccio nella scatola si scioglierà in $20.0$ minuti. Nella seconda scatola, viene applicata una tensione di $120\ \text{V}$ all'elemento riscaldante, e il ghiaccio si scioglie completamente in soli $4.0$ minuti. Nella terza scatola, viene utilizzata una tensione di $40\ \text{V}$ per l'elemento riscaldante.
+Nella prima scatola, l'elemento riscaldante funziona con una tensione di $80\ \text{V}$. Successivamente, tutto il ghiaccio nella scatola si scioglierà in $20.0$ minuti. Una tensione di $120\ \text{V}$ viene applicata all'elemento riscaldante della seconda scatola; di conseguenza, il ghiaccio si scioglie completamente in appena $4.0$ minuti. Nella terza scatola, per l'elemento riscaldante si utilizza una tensione di $40\ \text{V}$.
 
-Gli elementi riscaldanti sono progettati in modo tale da scaldare contemporaneamente tutta la massa di ghiaccio contenuta nella rispettiva scatola. Si assuma che l'acqua di fusione non venga riscaldata dall'elemento riscaldante. Quale delle seguenti affermazioni è allora vera per la fusione del ghiaccio nella terza scatola?
+Gli elementi riscaldanti sono progettati in modo tale da riscaldare simultaneamente l'intera massa di ghiaccio presente nella rispettiva scatola. Si assuma che l'acqua di fusione non venga riscaldata dall'elemento riscaldante. Quale delle seguenti affermazioni è allora vera per la fusione del ghiaccio nella terza scatola?
 
-- (A) Per fondere tutto il ghiaccio nella terza scatola occorrono circa $80$ minuti.
-- (B) Per fondere tutto il ghiaccio nella terza scatola occorrono circa $100$ minuti.
-- (C) Per fondere tutto il ghiaccio nella terza scatola occorrono circa $130$ minuti.
-- (D) Con la tensione utilizzata, non è possibile fondere tutto il ghiaccio.
+- (A) Ci vogliono circa $80$ minuti per sciogliere tutto il ghiaccio nella terza scatola.
+- (B) Ci vogliono circa $100$ minuti per sciogliere tutto il ghiaccio nella terza scatola.
+- (C) Ci vorranno circa $130$ minuti per sciogliere tutto il ghiaccio nella terza scatola.
+- (D) Con la tensione utilizzata, non è possibile sciogliere tutto il ghiaccio.
+
+
+---
+
+**Topic:** [[Thermodynamics]], [[Circuits]]
+**Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Resistor (object)|Resistor]], [[Tank-Container (object)|Tank/Container]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/15cWia_5qcPIIwU_24vuKXL4H1EtGSj0T/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -691,12 +707,12 @@ The heating elements are designed in such a way that they heat the entire mass o
 **Topic:** [[Thermodynamics]], [[Circuits]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Resistor (object)|Resistor]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Resistor (object)|Resistor]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/15cWia_5qcPIIwU_24vuKXL4H1EtGSj0T/view)
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="Germany 2019 — Quesito 11" data-tags="kg/prova,paese/Germany,comp/Germany,object/capacitor,object/resistor"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="Germany 2019 — Quesito 11" data-tags="kg/prova,paese/Germany,comp/Germany,object/capacitor,object/resistor,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="de"></div>
 
@@ -796,7 +812,7 @@ Note: It is not known to which voltages the capacitor was charged in the two exp
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="Germany 2019 — Quesito 12" data-tags="kg/prova,paese/Germany,comp/Germany,object/photon,object/star"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="Germany 2019 — Quesito 12" data-tags="kg/prova,paese/Germany,comp/Germany,object/photon,object/star,topic/special-relativity,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="de"></div>
 
@@ -832,44 +848,51 @@ $$E = 9.38\ \text{TeV} = 9.38 \times 10^{12}\ \text{eV}.$$
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Quesito 12 — Supernova nella galassia di Barnard**
+**Compito 12 — Supernova nella Galassia di Barnard**
 
-**Tedesco.** In una supernova nella galassia di Barnard, una galassia vicina alla nostra Via Lattea, un fotone e un protone partono contemporaneamente verso la Terra. Lì il protone viene registrato $72$ ore più tardi del fotone. L'energia totale del protone è
+**Tedesco.** In una supernova nella Galassia di Barnard, una galassia vicina della nostra Via Lattea, un fotone e un protone partono simultaneamente alla volta della Terra. Lì, il protone viene registrato $72$ ore dopo del fotone. L'energia totale del protone è
 
 $$E = 9{,}38\ \text{TeV} = 9{,}38 \times 10^{12}\ \text{eV}.$$
 
 - (A) Mostra che l'energia totale del protone è circa $10\,000$ volte la sua energia a riposo.
-- (B) Calcola a quale distanza dalla Terra è avvenuta la supernova. Fornisci il tuo risultato in anni luce.
-- (C) Determina quanto è durato il viaggio del protone nel suo sistema di riferimento.
+- (B) Calcola a quale distanza dalla Terra si è verificata la supernova. Esprimi il risultato in anni luce.
+- (C) Determina quanto è durata, nel suo sistema di riferimento, la traversata del protone.
 
-**Problema (traduzione inglese).** Nel caso di una supernova nella galassia di Barnard, una galassia vicina alla nostra Via Lattea, un fotone e un protone viaggiano verso la Terra contemporaneamente. Lì il protone viene registrato $72$ ore più tardi del fotone. L'energia totale del protone è
+**Problema (traduzione in inglese).** Nel caso di una supernova nella Galassia di Barnard, una galassia vicina alla nostra Via Lattea, un fotone e un protone viaggiano verso la Terra nello stesso momento. Lì, il protone viene registrato $72$ ore dopo il fotone. L'energia totale del protone è
 
 $$E = 9.38\ \text{TeV} = 9.38 \times 10^{12}\ \text{eV}.$$
 
-- (A) Mostra che l'energia totale del protone è circa $10\,000$ volte la sua energia a riposo.
-- (B) Calcola la distanza dalla Terra a cui è avvenuta la supernova. Fornisci il tuo risultato in anni luce.
-- (C) Determina quanto è durato il viaggio del protone nel suo sistema di riferimento.
+- (A) Dimostra che l'energia totale del protone è circa $10\,000$ volte la sua energia a riposo.
+- (B) Calcola la distanza dalla Terra a cui è avvenuta la supernova. Esprimi il risultato in anni luce.
+- (C) Determina quanto è durata la traiettoria del protone nel suo sistema di riferimento.
+
 
 ---
 
+**Topic:** [[Special Relativity]], [[Astrophysics]]
+**Metodi:** [[Relativistic Energy-Momentum (metodo)|Relativistic Energy-Momentum]], [[Lorentz Transformation (metodo)|Lorentz Transformation]], [[Mass-Energy Equivalence (metodo)|Mass-Energy Equivalence]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Photon (object)|Photon]], [[Star (object)|Star]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/15cWia_5qcPIIwU_24vuKXL4H1EtGSj0T/view)
+
 <div class="qlang-split" data-lang="en"></div>
 
-**Aufgabe 12 — Supernova in Barnards Galaxie**
+Task 12 — Supernova in Barnard's Galaxy
 
-**Deutscher.** Bei einer Supernova in Barnards Galaxie, einer Nachbargalaxie unserer Milchstraße, gehen ein Photon und ein Proton gleichzeitig auf die Reise zur Erde. Dort wird das Proton $72$ Stunden später registriert als das Photon. The total energy of the proton is
+**German.** In a supernova in Barnard's Galaxy, a neighboring galaxy of our Milky Way, a photon and a proton set off for Earth at the same time. There, the proton is recorded $72$ hours after the photon. The total energy of the proton is
 
 $$E = 9{,}38\ \text{TeV} = 9{,}38 \times 10^{12}\ \text{eV}.$$
 
-- (A) Show that the total energy of the proton is about $10\,000$ times its rest energy.
-- (B) Calculate the distance from Earth to which the supernova occurred. Give your result in light years.
-- (C) Determine how long the proton has travelled in its reference system.
+- (A) Show that the total energy of the proton is approximately $10\,000$ times its rest energy.
+- (B) Calculate how far from Earth the supernova occurred. State your result in light-years.
+- (C) Determine how long the proton's journey lasted in its reference frame.
 
 **Problem (English translation).** In the case of a supernova in Barnard's galaxy, a neighboring galaxy to our Milky Way, a photon and a proton travel to Earth at the same time. There the proton is registered $72$ hours later than the photon. The total energy of the proton is
 
 $$E = 9.38\ \text{TeV} = 9.38 \times 10^{12}\ \text{eV}.$$
 
 - (A) Show that the total energy of the proton is about $10\,000$ times its rest energy.
-- (B) Calculate the distance from the earth at which the supernova occurred. Give your result in light years.
+- (B) Calculate the distance from Earth at which the supernova occurred. Give your result in light-years.
 - (C) Determine how long the proton's journey took in its frame of reference.
 
 
@@ -883,7 +906,7 @@ $$E = 9.38\ \text{TeV} = 9.38 \times 10^{12}\ \text{eV}.$$
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="Germany 2019 — Quesito 13" data-tags="kg/prova,paese/Germany,comp/Germany"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="Germany 2019 — Quesito 13" data-tags="kg/prova,paese/Germany,comp/Germany,topic/thermodynamics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="de"></div>
 
@@ -952,7 +975,7 @@ Nel corso della mattina, i pacchetti d'aria sul terreno sono riscaldati dai ragg
 
 Quando la temperatura negli air parcels raggiunge il cosiddetto dew point, l'umidità nell'aria inizia a condensi e formano nuvole. Il dew point è la temperatura alla quale l'aria di una certa umidità deve essere raffreddata a pressione costante per ottenere la condensazione. Il punto di rugiada è pressuribondo e quindi cambia anche con l'altezza sopra il suolo. Supponiamo che il punto di rugiada nell'aria che si trova sulla superficie della Terra sia $\vartheta_T = 7.0\ ^\circ\text{C}$ e diminuisca con altezza a un ritmo $\gamma_T = 0.0018\ \text{K\,m}^{-1}$.
 
-- (B) I primi cumuli cumulativi compaiono nel corso della mattinata. Determina la temperatura dei pacchetti d'aria al suolo quando compaiono i primi cumuli.
+- (B) Le prime nuvole cumulative appaiono nel corso della mattina. Determina la temperatura degli air parcels on the ground when the first cumulus clouds appear.
 
 Il calore di condensazione rilasciato durante la condensazione riduce il tasso di raffreddamento dei parcelle di aria in aumento al tasso di lapse adiabatico saturo $\gamma_m = 0.0060\ \text{K\,m}^{-1}$. Nel pomeriggio, la temperatura dell'aria a terra è $\vartheta_2 = 26\ ^\circ\text{C}$ e il punto di rugiada è ancora $7.0\ ^\circ\text{C}$. Alcune nuvole cumulative possono essere viste nel cielo.
 

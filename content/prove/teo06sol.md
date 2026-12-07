@@ -38,18 +38,22 @@ $$\omega = \sqrt{\frac{6g}{5L}(1 - \cos\theta)} \quad (1)$$
 
 <div class="qlang-split" data-lang="en"></div>
 
-PROBLEM no. 1 – Watch out for the glue!
-100 points
-Question no. 1.
-Since friction is negligible, energy is conserved. Measuring the gravitational potential energy from the horizontal plane passing through the axis of rotation, the law of conservation of energy is written as:
+Problem No. 1 – Watch out for the glue!
+100 Points
+Question No. 1. Since friction is negligible, energy is conserved. When the gravitational potential energy is measured from the horizontal plane passing through the axis of rotation, the law of conservation of energy is written as:
 
 $$mg\left(\frac{2}{3}L\cos\theta\right) + \frac{1}{2}m\omega^2\left(\frac{2}{3}L\right)^2 - mg\left(\frac{1}{3}L\cos\theta\right) + \frac{1}{2}m\omega^2\left(\frac{1}{3}L\right)^2 = \frac{2}{3}L\,mg - \frac{1}{3}L\,mg$$
 
-Simplifying, we can derive the angular velocity, $\omega$:
+Simply put, we can derive the angular velocity, $\omega$:
 
 $$\omega = \sqrt{\frac{6g}{5L}(1 - \cos\theta)} \quad (1)$$
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1JNoK0SW8jTnkaQtfQBRKRJqP8HfWP5G6/view)
+**Topic:** [[Rotational Dynamics]], [[Conservation of Energy]], [[Newtonian Mechanics]]
+**Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Rod (object)|Rod]], [[Sphere (object)|Sphere]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1JNoK0SW8jTnkaQtfQBRKRJqP8HfWP5G6/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1JNoK0SW8jTnkaQtfQBRKRJqP8HfWP5G6/view)
 
 
 
@@ -146,80 +150,68 @@ $$\alpha = \frac{d\omega}{dt} = \frac{d\omega}{d\theta}\frac{d\theta}{dt} = \fra
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question No. 2.
-Let's write the second law of dynamics for the sphere 1, farther away from the axis of rotation. Because
-The forces acting on it are the weight, $\vec{P}$, and the force $\vec{F}$ exerted by the axle, we have:
+Question No. 2. Let us write the second law of dynamics for small sphere 1, which is farther from the axis of rotation. Since the forces acting on it are its weight, $\vec{P}$, and the force $\vec{F}$ exerted by the rod, we have:
 
 $$\vec{P} + \vec{F} = m\vec{a}$$
 
-If we break down the radial and tangential directions, we have:
+Decomposing along the radial and tangential directions, we have:
 
 $$\begin{cases} mg\cos\theta + F_r = ma_c \\ mg\,\text{sen}\,\theta + F_t = ma_t \end{cases} \quad (2)$$
 
-where $a_c$ and $a_t$ indicate the centrifugal and the tangential components of the acceleration respectively.
-Let's get to the radial component first. The centripede acceleration is as follows:
+where $a_c$ and $a_t$ denote respectively the centripetal and tangential components of the acceleration. Let us first consider the radial component. The centripetal acceleration is:
 
 $$a_c = \omega^2\left(\frac{2}{3}L\right) = \frac{4}{5}g(1 - \cos\theta)$$
 
-Substituting this value in the first of the (2) easily gives the expression
-given in the text:
+Substituting this value into the first of (2) readily yields the expression given in the text:
 
 $$F_r = \frac{1}{5}mg(4 - 9\cos\theta)$$
 
-Let's now consider the tangential component. The manoeuvre as a whole
-is a rigid body with moment of inertia:
+Let us now consider the tangential component. The handlebar as a whole is a rigid body with a moment of inertia:
 
 $$I = m\left(\frac{1}{3}L\right)^2 + m\left(\frac{2}{3}L\right)^2 = \frac{5}{9}mL^2 \quad (3)$$
 
-and its total weight (of $2mg$) can be thought of as concentrated in the centre of the
-mass, the distance from the axis of rotation, $d$, is (v. Figure:
+And its total weight (of modulus $2mg$) can be regarded as concentrated at the centre of mass, whose distance from the axis of rotation, $d$, is (see figure):
 
 $$d = \frac{m(2/3)L - m(1/3)L}{2m} = \frac{1}{6}L \quad (4)$$
 
-The only external force, agent on the handlebar, which has a non-zero momentum relative to the axis of rotation
-It's the total weight. The equation of rotation of the handle then follows:
+The only external force acting on the handlebar that has a non-zero moment about the axis of rotation is the total weight. The equation for the rotation of the handlebar is then:
 
 $$2mg\,d\,\text{sen}\,\theta = I\alpha$$
 
-where $\alpha$ indicates angular acceleration. Using (3) and (4) we can obtain $\alpha$:
+where $\alpha$ denotes angular acceleration. Using (3) and (4), we can derive $\alpha$:
 
 $$\alpha = \frac{3g}{5L}\text{sen}\,\theta \quad (5)$$
 
-And as a result:
+And consequently:
 
 $$a_t = \alpha\left(\frac{2}{3}L\right) = \frac{2}{5}g\,\text{sen}\,\theta \quad (6)$$
 
-Substituting (6) for the second of (2) gives:
+Substituting (6) into the second of (2) gives:
 
 $$F_t = -\frac{3}{5}mg\,\text{sen}\,\theta$$
 
-NOTE: Alternative solutions for the calculation of $F_t$
-Let's write the tangential component of the second law of dynamics for sphere 2:
+NOTE: Alternative solutions for calculating $F_t$ Let us write the tangential component of Newton's second law for sphere 2:
 
 $$-mg\,\text{sen}\,\theta + F_{t2} = ma_{t2} \quad (1')$$
 
-Since sphere 2 is halfway from the first relative to the axis of rotation, it follows:
+Since the small sphere 2 is at half the distance of the first one from the axis of rotation, it follows that:
 
 $$a_{t2} = \frac{1}{2}a_t \quad (2')$$
 
-In addition, since the auction has negligible mass, its weight and momentum are negligible.
-It follows that the moment of the external forces applied to it must be zero, and therefore:
+Furthermore, since the rod has negligible mass, its weight and its moment of inertia are also negligible. It follows that the moment of the external forces applied to it must be zero, and therefore:
 
 $$F_{t2} = -2F_t \quad (3')$$
 
-Substituting the (2') and the (3') in the (1') we get:
+Substituting (2') and (3') into (1') gives:
 
 $$-mg\,\text{sen}\,\theta - 2F_t = \frac{1}{2}ma_t$$
 
-Putting this equation into the system with the second of the (2) is easy to obtain the desired result.
-A third way to obtain the desired result is to obtain the expression (5) of acceleration
-angular $\alpha$ by deriving the angular velocity, expressed in (1) in terms of the angle $\theta$, from time.
-It 's there .
+By combining this equation with the second of (2), it is easy to obtain the required result. A third way to arrive at the required result is to derive expression (5) for the angular acceleration $\alpha$ by differentiating the angular velocity with respect to time; the angular velocity is expressed in (1) in terms of the angle $\theta$. One finds
 
 $$\alpha = \frac{d\omega}{dt} = \frac{d\omega}{d\theta}\frac{d\theta}{dt} = \frac{d\omega}{d\theta}\omega = \frac{6g\,\text{sen}\,\theta/(5L)}{2\omega}\omega = \frac{3g}{5L}\text{sen}\,\theta.$$
 
 <!--fig:start-->
-**p.1**  Tilted handle with spheres 1 and 2, angle theta
+**p.1** — Inclined handlebar with balls 1 and 2, angle theta
 ![[_attachments/Teo06sol/Teo06sol_p1_f1.png]]
 <!--fig:end-->
 
@@ -265,12 +257,11 @@ $$\cos\theta_d = -0.514 \quad\Rightarrow\quad \theta_d = 121^\circ$$
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question No. 3.
-We can now get the $\vec{F}$ form:
+Question No. 3. We can now derive the modulus of $\vec{F}$:
 
 $$F = \sqrt{F_r^2 + F_t^2} = \frac{1}{5}mg\sqrt{72\cos^2\theta - 72\cos\theta + 25}$$
 
-The detachment of sphere 1 occurs when
+The detachment of spherelet 1 occurs when
 
 $$\frac{1}{5}mg\sqrt{72\cos^2\theta - 72\cos\theta + 25} = 1.8\,mg$$
 
@@ -323,21 +314,19 @@ Il moto della sferetta 2 è dunque un'oscillazione di ampiezza angolare $145^\ci
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question No. 4.
-When the sphere 1 is detached, the other sphere has a velocity:
+Question No. 4. At the moment the small sphere 1 separates, the other small sphere has a velocity:
 
 $$v_{2,d} = \omega_d\frac{1}{3}L = \sqrt{\frac{6g}{5L}(1 - \cos\theta_d)}\frac{L}{3} = \sqrt{\frac{2}{15}Lg(1 - \cos\theta_d)} \quad (7)$$
 
-Even during the maneuver of the monkey, energy is conserved. Equating the energy between the instant
-The difference between the detachment and the reverse engine is:
+Even during the motion of the "stubbed" handlebar, energy is conserved. By equating the energy at the instant of detachment and at the instant of reversal of motion, we have:
 
 $$-mg\frac{L}{3}\cos\theta_d + \frac{1}{2}mv_{2,d}^2 = -mg\frac{L}{3}\cos\theta_i$$
 
-If we put (7) and simplify this expression, we get:
+By substituting (7) into this expression and simplifying, we obtain:
 
 $$\cos\theta_i = \frac{1}{5}(6\cos\theta_d - 1) = -0.817 \quad\Rightarrow\quad \theta_i = 145^\circ$$
 
-The motion of the sphere 2 is therefore an oscillation of angular width $145^\circ$.
+The motion of sphere 2 is therefore an oscillation with angular amplitude $145^\circ$.
 
 **Topic:** [[Conservation of Energy]], [[Rotational Dynamics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Conservation Laws (metodo)|Conservation Laws]]
@@ -387,28 +376,23 @@ vincolo esercita sull'asta è anch'essa di $4.63\,mg$, e dunque il rapporto rich
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question No. 5.
-Equating the energy of sphere 2 between the moment of stopping and the moment it passes through the most
-below its trajectory (where it has its maximum speed, $v_{2,\text{max}}$) we have:
+Question No. 5. By equating the energy of the small sphere 2 between the instant of stop and the instant at which it passes through the lowest point of its trajectory (where it has its maximum speed, $v_{2,\text{max}}$), we have:
 
 $$-mg\frac{L}{3}\cos\theta_i = \frac{1}{2}mv_{2,\text{max}}^2 - mg\frac{L}{3}$$
 
-of which:
+from which:
 
 $$v_{2,\text{max}}^2 = \frac{2}{3}gL(1 - \cos\theta_i)$$
 
-Let's write the second law of dynamics for the sphere:
+Let's write Newton's second law for the small sphere:
 
 $$\vec{P} + \vec{F} = m\vec{a}$$
 
-In the point considered the three vectors have a single radial component, and the previous equation is written:
+At the point under consideration, the three vectors have a single radial component, and the preceding equation can be written as:
 
 $$F = m\frac{v_{2,\text{max}}^2}{L/3} + mg = (3 - 2\cos\theta_i)\,mg = 4.63\,mg$$
 
-For the third principle of dynamics, this is also the form of the force that the sphere exerted on the axis
-In this position. Since the auction has negligible mass, the only other force acting on it is the
-The resulting force must be zero. It follows that the force that the
-The bond on the auction is also $4.63\,mg$, and therefore the required ratio is 4.63.
+According to Newton's third law of motion, this is also the magnitude of the force that the small sphere exerts on the rod in this position. Since the rod has negligible mass, the only other force acting on it is the force exerted by the constraint, and the resultant of the two forces must be zero. It follows that the force exerted by the constraint on the rod is also of $4.63\,mg$, and therefore the required ratio is 4.63.
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]], [[Rotational Dynamics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -464,13 +448,11 @@ $$\mathcal{N}_A = \frac{R\,T\,\Delta t}{\pi\eta a\,\langle\ell^2\rangle} = 6.3 \
 
 <div class="qlang-split" data-lang="en"></div>
 
-PROBLEM no. 2 Zig-zagging. . .
-50 points
-Question no. 1.
-Consider 10 consecutive displacements starting from any point, for example, from the position indicated with the number 1. A measurement of their length in grid squares, having estimated the quarter of a grid square, and converted into their actual scale is reported in the table below.
-First position used: no. 1
+PROBLEM No. 2 Zigzagging...
+50 Points
+Question No. 1. Consider 10 consecutive displacements starting from any point, for example, from the position indicated by number 1. A measure of their length in squares, after estimating a quarter of a square, converted to their actual scale, is given in the table below. First position used: No. 1
 
-| Position | Displacement no. | length in figure (grid squares) | actual length $\ell$ ($\mu\text{m}$) | $\ell^2$ ($\mu\text{m}^2$) |
+| Position | Displacement No. | Length in figure (grid squares) | Actual length $\ell$ ($\mu\text{m}$) | $\ell^2$ ($\mu\text{m}^2$) |
 | --- | --- | --- | --- | --- |
 | 1 | - | - | - | - |
 | 2 | 1 | 3.25 | 10.40 | 108.16 |
@@ -486,12 +468,16 @@ First position used: no. 1
 
 $$\Sigma\,\ell^2 = 712.3 \times 10^{-12}\ \text{m}^2$$
 
-The mean square displacement is $\langle\ell^2\rangle = \Sigma\,\ell^2/10 = 71.23 \times 10^{-12}\ \text{m}^2$.
-Substituting $\langle\ell^2\rangle$ and $\Delta t = 30$ s into Einstein's formula, one obtains an estimate of Avogadro's Number
+The root-mean-square displacement is $\langle\ell^2\rangle = \Sigma\,\ell^2/10 = 71.23 \times 10^{-12}\ \text{m}^2$. By substituting $\langle\ell^2\rangle$ and $\Delta t = 30$ s into Einstein's formula, an estimate of Avogadro's number is obtained.
 
 $$\mathcal{N}_A = \frac{R\,T\,\Delta t}{\pi\eta a\,\langle\ell^2\rangle} = 6.3 \times 10^{23}\ \text{mol}^{-1}.$$
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1JNoK0SW8jTnkaQtfQBRKRJqP8HfWP5G6/view)
+**Topic:** [[Kinetic Theory]], [[Thermodynamics]]
+**Metodi:** [[Statistical Averaging (metodo)|Statistical Averaging]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1JNoK0SW8jTnkaQtfQBRKRJqP8HfWP5G6/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1JNoK0SW8jTnkaQtfQBRKRJqP8HfWP5G6/view)
 
 
 
@@ -534,26 +520,7 @@ $$\delta = \sqrt{\delta_\text{lett}^2 + \delta_\text{stat}^2}.$$
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question No. 2.
-The experimental uncertainty of the measurement depends on the inaccurate reading of the movements in the graph
-And the statistical error.
-In the previous solution the first type of error ($\delta_\text{lett}$) was assumed to be of the order of 1/4 square.
-This uncertainty, linked to the determination of the position in the grid of each point considered,
-is essentially random and produces a relative error variable of at least 6 % (1/4 of a square)
-on a shift of 4.00 squares in a table) to a maximum of 20% (1/4 of a square on a table)
-The number of units in the table is 1.25 squares.
-For the statistical error ($\delta_\text{stat}$) it must be noted that the $\langle\ell^2\rangle = 6D\,\Delta t$ report is valid if:
-che $\langle\ell^2\rangle$ sia calcolato su un gran numero di spostamenti della particella, e quindi l'incertezza dipende dal
-The number of moves used in the calculation is finite and actually small (10). Such uncertainty
-The measurement series can be estimated by repeating the series of measures several times over different sequences of movements with the
-the same number of points. According to the statistical error analysis, for a set of $n$ repeated measures, the
-best estimate of the size of which the whole of the measures taken is a sample  is
-The average is the best estimate of the uncertainty from the standard deviation of the mean.
-Other causes of uncertainty (such as the values of the starting constants, the
-The image is perfectly consistent, and so on, which in this context are certainly negligible respect
-a $\delta_\text{lett}$ e $\delta_\text{stat}$. In the latter case, if one of them is much smaller than the other, it may also be neglected;
-If not, it is two uncertainties of a random and non-systematic nature, and conceptually
-independent of each other, an overall estimate of the measurement uncertainty $\delta$ can be given by
+Question No. 2. The experimental uncertainty of the measurement depends on the imprecision of reading the displacements on the graph and on the statistical error. In the previous solution, the first type of error ($\delta_\text{lett}$) was assumed to be of the order of 1/4 of a small square. This uncertainty, which is associated with determining the position in the grid of each point considered, is essentially random and gives rise to a relative error varying from a minimum of 6% (1/4 of a small square for a displacement of 4.00 small squares in the table) to a maximum of 20% (1/4 of a small square for a displacement of 1.25 small squares in the table). Regarding the statistical error ($\delta_\text{stat}$), it should be borne in mind that the relation $\langle\ell^2\rangle = 6D\,\Delta t$ holds provided that $\langle\ell^2\rangle$ is calculated from a large number of particle displacements; therefore, the uncertainty depends on the fact that the number of displacements used in the calculation is finite and in fact small (10). This uncertainty can be estimated by repeating the series of measurements several times on different sequences of displacements with the same number of points. According to the statistical analysis of errors, for a set of $n$ repeated measurements, the best estimate of the quantity—of which the set of measurements taken constitutes a sample—is given by the arithmetic mean, and the best estimate of the uncertainty is given by the standard deviation of the mean. Other sources of uncertainty (such as the values of the initial constants, the imperfect conformity of the image, and so on) may be neglected; in this context, they are certainly negligible compared with $\delta_\text{lett}$ and $\delta_\text{stat}$. Among these latter uncertainties, if one of them turns out to be much smaller than the other, it may also be neglected; otherwise, since they are two uncertainties of a random rather than a systematic nature and are conceptually independent of each other, an overall estimate of the measurement uncertainty $\delta$ can be given by
 
 $$\delta = \sqrt{\delta_\text{lett}^2 + \delta_\text{stat}^2}.$$
 
@@ -585,10 +552,15 @@ PROBLEMA n. 3 – Pierino in laboratorio
 
 <div class="qlang-split" data-lang="en"></div>
 
-PROBLEM no. 3 – Pierino in the laboratory
-100 points
+Problem No. 3 – Pierino in the Laboratory
+100 Points
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1JNoK0SW8jTnkaQtfQBRKRJqP8HfWP5G6/view)
+**Topic:** [[Electromagnetism]], [[Magnetism]]
+**Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1JNoK0SW8jTnkaQtfQBRKRJqP8HfWP5G6/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1JNoK0SW8jTnkaQtfQBRKRJqP8HfWP5G6/view)
 
 
 
@@ -618,13 +590,11 @@ $$a = \frac{q}{m}\sqrt{(E - v_zB)^2 + v_x^2B^2}$$
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question No. 1.
-The force produced on the ion by the electric and magnetic fields and its acceleration are, in terms of
-Vektors:
+Question No. 1. The force exerted on the ion by the electric and magnetic fields, and its acceleration, are, in vector terms:
 
 $$\vec{F} = q(\vec{E} + \vec{v} \wedge \vec{B}) = m\vec{a} \quad\Rightarrow\quad \vec{a} = \frac{q}{m}(E\,\hat{\imath} - v_zB\,\hat{\imath} + v_xB\,\hat{k})$$
 
-The acceleration model is therefore
+The magnitude of the acceleration is therefore
 
 $$a = \frac{q}{m}\sqrt{(E - v_zB)^2 + v_x^2B^2}$$
 
@@ -703,16 +673,10 @@ a sinistra.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question No. 3.
-Draw a straight Cartesian axis, the two plates of the capacitor shall be parallel
-al piano $y - z$ e l'asse del solenoide parallelo all'asse $y$. Because you want to have the same space region
-If both fields are present, there are two alternatives:
-condenser or insert the condenser into the inner part of the solenoid;
-The text of the problem can only be made in the first sentence, as shown in the following figure,
-- Right to left.
+Question No. 3. With a set of three mutually perpendicular Cartesian axes drawn, the two plates of the capacitor must be parallel to the $y - z$ plane, and the axis of the solenoid must be parallel to the $y$ axis. Since it is desired for both fields to be present in the same region of space, there are two alternatives: to place the solenoid between the capacitor plates or to insert the capacitor inside the solenoid; given the conditions stated in the problem text, only the first arrangement can be realized, as shown in the following figure on the left.
 
 <!--fig:start-->
-**p.5**  Cartesian axes and two solenoid-condenser circuits
+**p.5** — Cartesian axes and two capacitor-solenoid circuits
 ![[_attachments/Teo06sol/Teo06sol_p5_f2.png]]
 <!--fig:end-->
 
@@ -747,11 +711,7 @@ resistenza del solenoide sono nulle sia la d.d.p. che la carica sul condensatore
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question No. 4.
-The serial configuration (center in the figure above) allows the capacitor to be loaded, but the
-The current at the current is zero (and therefore $B = 0$); the current at the parallel (right) allows a current
-The following is the list of the following: Induced is nothing and being nothing is the
-The solenoid resistance is zero and the D.D.P. che la carica sul condensatore (quindi $E = 0$).
+Question No. 4. The series configuration (in the center in the previous figure) allows the capacitor to be charged, but the steady-state current is zero (and consequently $B = 0$); the parallel configuration (on the right) allows a non-zero, constant steady-state current in the solenoid: consequently, the induced emf is zero, and since the resistance of the solenoid is zero, both the voltage across the capacitor and the charge on the capacitor are zero (so $E = 0$).
 
 **Topic:** [[Circuits]], [[Electrostatics]], [[Magnetism]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Ampère's Law (metodo)|Ampère's Law]], [[Electric Potential Method (metodo)|Electric Potential Method]]
@@ -799,23 +759,26 @@ notare che è indipendente da $V$.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem no. 5.
-In order for the capacitor to be charged at steady state while current flows in the solenoid, one of the two circuits must nevertheless be modified by adding a resistor. This can be done in two ways: in the "series" circuit (in the center) the resistor must be added in parallel with the capacitor; in the "parallel" circuit (on the right) it must be added in series with the inductor. The circuit used is the one shown in the figure.
-However, in both ways, at steady state, the current in the solenoid is
+Question No. 5. To ensure that, in steady state, the capacitor is charged while current flows through the solenoid, one of the two circuits still needs to be modified by adding a resistor. This can be done in two ways: in the "series" circuit (in the middle), the resistor must be added in parallel with the capacitor; in the "parallel" circuit (on the right), it must be added in series with the inductance. The circuit used is the one shown in the figure. However, in both cases, in steady state, the current in the solenoid is
 
 $$I = \frac{V}{R + r} \quad\Rightarrow\quad B = \frac{\mu_0 V N}{(R + r)\,\ell}$$
 
-and the potential difference across the capacitor is equal to that across the resistance $R$, that is
+And the voltage across the capacitor is equal to the voltage across the resistor $R$, that is
 
 $$V_C = RI = V\frac{R}{R + r} \quad\Rightarrow\quad E = \frac{V R}{(R + r)\,d}$$
 
-The velocity (minimum if directed along the axis $z$) is therefore
+The velocity (minimum if directed along the $z$ axis) is therefore
 
 $$v = \frac{E}{B} = \frac{R\,\ell}{\mu_0\,d\,N};$$
 
-note that it is independent of $V$.
+Note that it is independent of $V$.
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1JNoK0SW8jTnkaQtfQBRKRJqP8HfWP5G6/view)
+**Topic:** [[Circuits]], [[Electrostatics]], [[Magnetism]]
+**Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Ampère's Law (metodo)|Ampère's Law]], [[Electric Potential Method (metodo)|Electric Potential Method]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Capacitor (object)|Capacitor]], [[Solenoid (object)|Solenoid]], [[Resistor (object)|Resistor]]
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1JNoK0SW8jTnkaQtfQBRKRJqP8HfWP5G6/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1JNoK0SW8jTnkaQtfQBRKRJqP8HfWP5G6/view)
 
 
 
@@ -891,9 +854,7 @@ direzione radiale.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem no. 7.
-It can be observed that, with the given values, $r \ll R$ and therefore set in the previous expressions $R + r \approx R$.
-The energy dissipated by the resistance is that stored in steady state in the circuit; it is given by the sum of two terms relating to the capacitor and the inductance:
+Question No. 7. It can be observed that, with the given values, $r \ll R$ and hence $R + r \approx R$ can be substituted into the preceding expressions. The energy dissipated by the resistor is the energy stored in the circuit at steady state; it is given by the sum of two terms relating to the capacitor and the inductor:
 
 $$U = U_\text{el} + U_\text{m} = \frac{1}{2}C V^2 + \frac{1}{2}LI^2$$
 
@@ -901,15 +862,20 @@ where
 
 $$C = \varepsilon_0\frac{S}{d}, \qquad L = \mu_0\frac{\pi a^2 N^2}{\ell} \qquad \text{e} \qquad I = \frac{V}{R}$$
 
-hence
+from which
 
 $$U_\text{J} = \frac{1}{2}V^2\left(\frac{\varepsilon_0 S}{d} + \frac{\mu_0 \pi a^2 N^2}{\ell R^2}\right) = 0.24\ \mu\text{J}$$
 
-PROBLEM no. 4 – Lights and shadows
-50 points
+Problem No. 4 – Lights and Shadows
+50 Points
 The light that strikes the vertical face passes through it without being deflected, at any height. It therefore strikes the curved surface horizontally. The normal to this surface simply has the radial direction.
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1JNoK0SW8jTnkaQtfQBRKRJqP8HfWP5G6/view)
+**Topic:** [[Circuits]], [[Electrostatics]], [[Electromagnetism]]
+**Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Capacitor (object)|Capacitor]], [[Solenoid (object)|Solenoid]], [[Resistor (object)|Resistor]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1JNoK0SW8jTnkaQtfQBRKRJqP8HfWP5G6/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1JNoK0SW8jTnkaQtfQBRKRJqP8HfWP5G6/view)
 
 
 
@@ -953,18 +919,7 @@ $$x = 1.71\ \text{cm}.$$
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question No. 1.
-Consider a beam of light that hits the curved surface at a height $r\,\text{sen}\,\alpha$, so with a
-angle of incidence $\alpha$ (see figure to the left). For values of $\alpha$ higher, total reflection is given, and the
-Light, after multiple reflections, falls under the cylinder. For values $\alpha$ below the limit value
-For total reflection, the light emerges deflected downward and then hits the table. The smaller the $\alpha$,
-The smaller the downward deviation, the further away the incidence on the table plane.
-And this is also evident in the study of causticity.
-The reference angle for total reflection $\alpha_\text{lim}$ is therefore to be found. It is given by $\text{sen}\,\alpha_\text{lim} = 1/n$. Il
-The outgoing light beam is tangent to the surface and, said $x$ the distance required by the problem, between the edge
-The rear of the cylinder and the position of the impact of this beam on the table surface shall be:
-The figure on the left) is $(r + x)\cos\alpha_\text{lim} = r$.
-By replacing it, you have that
+Question No. 1. Consider a light ray that strikes the curved surface at a height $r\,\text{sen}\,\alpha$, thus at an angle of incidence $\alpha$ (see the figure on the left). For the higher values of $\alpha$, total internal reflection occurs, and after multiple reflections the light falls beneath the cylinder. For values of $\alpha$ below the critical value for total internal reflection, the light emerges deflected downward and thus strikes the table. The smaller $\alpha$ is, the smaller the downward deflection and the farther away the point of incidence on the tabletop is, as is also shown in a study of a caustic. Therefore, the task is to find the critical angle for total internal reflection, $\alpha_\text{lim}$. It is given by $\text{sen}\,\alpha_\text{lim} = 1/n$. The emerging light ray is tangent to the surface, and if $x$ denotes the distance, asked for in the problem, between the rear edge of the cylinder and the point where this ray strikes the tabletop, then (see again the figure on the left) $(r + x)\cos\alpha_\text{lim} = r$. Substituting, we have that
 
 $$x = r\left(\frac{n}{\sqrt{n^2 - 1}} - 1\right)$$
 
@@ -973,7 +928,7 @@ from which
 $$x = 1.71\ \text{cm}.$$
 
 <!--fig:start-->
-**p.6**  Cylinder refraction and equivalent thin lens
+**p.6** — Refraction in the cylinder and the equivalent thin lens
 ![[_attachments/Teo06sol/Teo06sol_p6_f3.png]]
 <!--fig:end-->
 
@@ -1110,46 +1065,29 @@ $$\mathcal{N}_A = 5.89 \times 10^{23}\ \text{mol}^{-1}.$$
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem no. 2.
-For decreasing values of $\alpha$ below $\alpha_\text{lim}$ there is a progressive moving away of the point of incidence, and the most distant incidence must occur for very small values of $\alpha$.
-For very small values we can consider the portion of the prism traversed as: a plate with plane and parallel faces (which does not influence the direction of the light rays orthogonal to it) plus a plano-convex lens which, for sufficiently small $\alpha$, we can consider thin (see figure, on the right).
-The problem is then to find the focal length $f$ of this lens, which in the limit turns out to be positioned right on the rear edge of the cylinder. For a thin lens, from the lens makers' equation one obtains
+Question No. 2. For decreasing values of $\alpha$ below $\alpha_\text{lim}$, the point of incidence gradually moves away, and the most distant incidence must occur for very small values of $\alpha$. For very small values, we can regard the portion of the prism that is traversed as: a slab with plane, parallel faces (which does not affect the direction of light rays orthogonal to it) plus a plano-convex lens which, for sufficiently small values of $\alpha$, we can treat as thin (see the figure on the right). We must then find the focal length $f$ of this lens, which, in the limit, is located precisely on the rear edge of the cylinder. For a thin lens, from the lensmaker's equation we obtain
 
 $$\frac{1}{f} = \frac{n - 1}{r},$$
 
-i.e. $f = 10$ cm.
-The light therefore strikes the table in a band between 1.71 and 10.0 cm from the rear edge of the cylinder.
-NOTE: Alternative solution to Question 2
-To find the farthest possible point of incidence, one must find that position for $\alpha$ very small, that is, one can calculate the point of incidence of a generic beam corresponding to an angle $\alpha$, taking the limit as $\alpha \to 0$.
-For $\alpha$ sufficiently small (that is, neglecting terms in $\alpha^2$ and higher in the series expansions of the trigonometric functions involved) the point of incidence of the beam on the curved surface of the cylinder is at a height $r\,\text{sen}\,\alpha \approx r\alpha$ from the plane of the table, on the vertical through the rear edge of the cylinder (that is, at a distance from the axis equal to $r\cos\alpha \approx r$). The angle of refraction is (by Snell's law, taking the limit)
-$\arcsin(n\,\text{sen}\,\alpha) \approx n\alpha$ and therefore the angle between this ray and the surface of the table is $n\alpha - \alpha = (n - 1)\alpha$.
-The distance $x$ from the edge of the cylinder at which the refracted ray strikes the table is given by the relation
+or $f = 10$ cm. The light thus falls on the table in a strip between 1.71 and 10.0 cm from the rear edge of the cylinder. NOTE: Alternative solution to Question 2. To find the point of incidence that is as far as possible, one must determine this position for a very small $\alpha$; that is, one can calculate the point of incidence of a generic beam corresponding to an angle $\alpha$ by taking the limit as $\alpha \to 0$. For sufficiently small $\alpha$ (that is, by neglecting the terms in $\alpha^2$ and higher in the series expansions of the trigonometric functions involved), the point of incidence of the beam on the curved surface of the cylinder is at a height $r\,\text{sen}\,\alpha \approx r\alpha$ above the tabletop, on the vertical line through the rear edge of the cylinder (that is, at a distance from the axis equal to $r\cos\alpha \approx r$). The angle of refraction is (by Snell's law, in the limit) $\arcsin(n\,\text{sen}\,\alpha) \approx n\alpha$, and therefore the angle between this ray and the table surface is $n\alpha - \alpha = (n - 1)\alpha$. The distance $x$ from the edge of the cylinder at which the refracted ray strikes the table is given by the relation
 
 $$r\alpha = x\tan[(n - 1)\alpha] \approx x(n - 1)\alpha,$$
 
-therefore
+So
 
 $$x = \frac{r}{n - 1} = 10\ \text{cm},$$
 
-as had been obtained with the previous solution.
-Material produced by the group
-PROGETTO OLIMPIADI
-Segreteria Olimpiadi Italiane della Fisica presso Liceo Scientifico "U. Morin"
-VENEZIA MESTRE fax: 041.584.1272 e-mail: olifis@libero.it
+As had been achieved with the previous solution. Material produced by the PROGETTO OLIMPIADI group, Secretariat of the Italian Physics Olympiads at the "U. Morin" Scientific Lyceum, VENEZIA MESTRE, fax: 041.584.1272, e-mail: olifis@libero.it
 
-Zanichelli editore
+Zanichelli Publisher
 
-The National Competition is made possible with the support of
-Ministry of Education, Universities and Research
-Municipality of Senigallia
-Scientific High School "E. Medi" of Senigallia
+The National Competition is held with the support of the Ministry of Education, University and Research, Comune di Senigallia, and Liceo Scientifico "E. Medi" of Senigallia.
 
-PROBLEM no. 2 Zig-zagging. . .
+Problem No. 2: Zigzagging...
 50 Points
-Measurements of all displacements in the figure.
-The following table lists all the values of Avogadro's Number, obtained starting from successive initial positions.
+Measurements of all the displacements in the figure. The following table lists all the values of Avogadro's number obtained starting from successive initial positions.
 
-| Position | Displacement no. | length (squares) | effective length $\ell$ ($\mu\text{m}$) | $\ell^2$ ($\mu\text{m}^2$) | $\Sigma\ell^2$ ($\mu\text{m}^2$) | $\mathcal{N}_A$ ($10^{23}\ \text{mol}^{-1}$) |
+| Position | Displacement No. | Length (squares) | Effective length $\ell$ ($\mu\text{m}$) | $\ell^2$ ($\mu\text{m}^2$) | $\Sigma\ell^2$ ($\mu\text{m}^2$) | $\mathcal{N}_A$ ($10^{23}\ \text{mol}^{-1}$) |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | - | - | - | - | | |
 | 2 | 1 | 3.25 | 10.400 | 108.16 | | |
@@ -1200,8 +1138,13 @@ The following table lists all the values of Avogadro's Number, obtained starting
 | 47 | 46 | 5.25 | 16.800 | 282.24 | 946.56 | 4.72 |
 | 48 | 47 | 2.25 | 7.2000 | 51.840 | 957.44 | 4.66 |
 
-The Avogadro Number obtained by averaging the 47 values of $\ell^2$ gives the result
+The Avogadro number obtained by averaging the 47 values of $\ell^2$ yields the result
 
 $$\mathcal{N}_A = 5.89 \times 10^{23}\ \text{mol}^{-1}.$$
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1JNoK0SW8jTnkaQtfQBRKRJqP8HfWP5G6/view)
+**Topic:** [[Geometric Optics]]
+**Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]], [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Lens (object)|Lens]]
+**Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1JNoK0SW8jTnkaQtfQBRKRJqP8HfWP5G6/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1JNoK0SW8jTnkaQtfQBRKRJqP8HfWP5G6/view)

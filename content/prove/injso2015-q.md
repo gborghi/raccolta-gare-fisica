@@ -62,6 +62,7 @@ Osservare attentamente i grafici e dedurre quale delle seguenti opzioni di segui
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 
@@ -114,6 +115,7 @@ Tra le dichiarazioni precedenti
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 
@@ -152,6 +154,7 @@ L'acciaio è una lega di carbonio e ferro che viene utilizzata in molti utensili
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 
@@ -190,6 +193,7 @@ Una pianta (materna) che porta fiori rossi si autoimpollina e si ottengono due t
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 
@@ -228,6 +232,7 @@ Un gas viene ottenuto mediante distillazione frazionaria di aria liquida. Lo ste
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 
@@ -276,6 +281,7 @@ iv) L'energia dei fotoni diminuisce.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Photon (object)|Photon]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 
@@ -334,6 +340,7 @@ Rajesh stava eseguendo la titrazione termometrica con potassio caustico e olio d
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 
@@ -372,6 +379,7 @@ Il cavolo, il broccoli, i germogli di Bruxelles sono tutti derivati da una speci
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 
@@ -420,6 +428,7 @@ L'aria di densità $\rho$, che si muove con velocità $v$ colpisce normalmente u
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Wedge (object)|Wedge]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 
@@ -458,6 +467,7 @@ Le forme virulenti (resistenti alla meticilina) del batterio *Staphylococcus aur
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 
@@ -492,15 +502,15 @@ Difference in heat content of reactant and product for reaction 2 $= -111$ kJ/mo
 
 <div class="qlang-split" data-lang="it"></div>
 
-Nella domanda mondiale di energia di oggi aumenta ogni giorno. È pertanto necessario individuare macchine inefficienti e correggerle. In forno vengono effettuate due reazioni seguenti:
+Nel mondo di oggi, la domanda di energia aumenta di giorno in giorno. Pertanto, è necessario individuare le macchine inefficienti e correggerle. Nell'ambito di un forno vengono condotte le due reazioni seguenti:
 
 1) $\text{C}_{(s)} + \text{O}_{2(g)} \longrightarrow \text{CO}_{2(g)}$
-Differenze di contenuto di calore del reagente e del prodotto per la reazione 1 $= -394$ kJ/mol
+Differenza nel contenuto termico del reagente e del prodotto per la reazione 1 $= -394$ kJ/mol
 
 2) $\text{C}_{(s)} + \tfrac{1}{2}\text{O}_{2(g)} \longrightarrow \text{CO}_{(g)}$
-Differenze di contenuto di calore del reagente e del prodotto per la reazione 2 $= -111$ kJ/mol
+Differenza nel contenuto termico del reagente e del prodotto per la reazione 2 $= -111$ kJ/mol
 
-100 kg di campione impuro di carbone contenente l'80% di carbonio vengono bruciati fornendo insufficiente ossigeno, in modo che il 60% di carbonio sia convertito in $\text{CO}_2$ e il 40% di carbonio sia convertito in CO. Il calore totale generato sarà
+Viene bruciata un campione di carbone impuro di 100 kg, contenente l'80 % di carbonio, fornendo una quantità di ossigeno insufficiente, cosicché il 60 % del carbonio venga convertito in $\text{CO}_2$ e il 40 % del carbonio venga convertito in CO. Allora il calore totale generato sarà
 
 - (a) $-2340\times10^3$ kJ
 - (b) $-1872\times10^3$ kJ
@@ -512,6 +522,7 @@ Differenze di contenuto di calore del reagente e del prodotto per la reazione 2 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 
@@ -564,6 +575,7 @@ Ora ripete l'esperimento con lo stesso gas, nello stesso volume, ma con una mass
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 
@@ -602,6 +614,7 @@ Il seme di un angiospermo è composto da cellule
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 
@@ -640,6 +653,7 @@ Se il numero atomico di un elemento di gas nobile è Z, allora l'elemento che ha
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 
@@ -688,6 +702,7 @@ Una massa appesa con una molla sospesa dal soffitto viene abbassata e rilasciata
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 
@@ -740,6 +755,7 @@ Quanti percentuali dell'energia contenuta nel cibo della pipistrella vengono eff
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 
@@ -788,6 +804,7 @@ La figura che segue mostra una piccola barca, contenente alcune palle di ferro, 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 
@@ -826,6 +843,7 @@ Sudha stava studiando la reazione tra alluminio e iodio utilizzando 1,2 g di all
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 
@@ -864,6 +882,7 @@ Gli studenti stavano studiando processi cellulari come l'osmosi e la plasmolisi.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 
@@ -947,6 +966,7 @@ In Maiz non si può effettuare con successo il trapianto delle piante perché in
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 
@@ -1005,6 +1025,7 @@ iv) La corrente in senso orario sarà impostata nel ciclo, nella situazione dell
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 
@@ -1043,6 +1064,7 @@ Il braccio minuto e l'ora di un orologio si uniscono dopo ogni 65 minuti, come m
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 
@@ -1136,6 +1158,7 @@ Il diagramma di raggi di cui sopra rappresenta
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 
@@ -1174,6 +1197,7 @@ Una bottiglia di 200 ml di perossido di idrogeno è stata accidentalmente lascia
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 
@@ -1222,6 +1246,7 @@ Tre lampadine a filamento realizzate in metallo con un basso coefficiente di res
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 
@@ -1274,6 +1299,7 @@ Alka camminava attraverso una foresta. Una sanguisughe ha preso una delle sue ga
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 
@@ -1322,6 +1348,7 @@ Un obiettivo equiconvex di distanza focale f viene tagliato in due metà uguali 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 
@@ -1360,6 +1387,7 @@ Sunanda stava sperimentando una cella elettrolitica. Prendendo una soluzione acq
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 
@@ -1403,30 +1431,30 @@ The unicellular yeast *Saccharomyces cerevisiae* divides by budding off a small 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Sezione B (interrogazioni analisiche e lunghe).** Le domande da 31 a 42 hanno 5 punti ciascuno. Le domande contengono anche segni se sono costituite da più di una parte.
+**Sezione B (domande analitiche lunghe).** Le domande da 31 a 42 valgono 5 punti ciascuna. Se una domanda comprende più di una parte, anche il punteggio sarà indicato all'interno della domanda stessa.
 
-**Questione teorica basata sulla necessità di diverse dimensioni delle cellule.** I requisiti metabolici di una cellula impongono limiti superiori alla sua dimensione che sono pratici per una singola cellula. La membrana plasmatica **** funziona come barriera selettiva che consente il passaggio di ossigeno, nutrienti e rifiuti per servire la cellula. Per ogni micrometro quadrato di membrana, solo una quantità limitata di materiale può attraversare al secondo, quindi il rapporto tra superficie e volume è critico. L'esercizio seguente ti chiede di calcolare il volume e le superfici di due cellule reali  una cellula di lievito matura e una cellula che ne germoglia.
+**Domanda teorica basata sulla necessità di cellule di dimensioni diverse.** I requisiti metabolici di una cellula impongono limiti massimi alla dimensione praticabile per una singola cellula. La **membrana plasmatica** funziona da barriera selettiva che consente il passaggio di ossigeno, nutrienti e scarti per sostenere le attività cellulari. Per ogni micrometro quadrato di membrana, ogni secondo può attraversarla solo una quantità limitata di materiale; pertanto, il rapporto tra area superficiale e volume è cruciale. Il seguente esercizio chiede di calcolare il volume e le aree superficiali di due cellule reali: una cellula di lievito matura e una cellula che da essa germoglia.
 
-Il lievito unicellulare *Saccharomyces cerevisiae* si divide spuntando una piccola nuova cellula che poi cresce fino a raggiungere la sua dimensione. Durante la sua crescita, la nuova cellula sintetizza un nuovo citoplasma, che aumenta il suo volume e una nuova membrana plasmatica, che aumenta la sua superficie. In un esperimento le cellule dei lieviti sono state coltivate in condizioni che promuovevano la divisione con la germogliatura. Le cellule sono state poi viste con un microscopio di luce a contrasto di interferenza differenziale e fotografate. Il disegno che segue mostra un lievito che sta per essere rilasciato dalla cellula madre matura.
+Il lievito unicellulare *Saccharomyces cerevisiae* si divide per gemmazione, producendo una piccola cellula nuova che poi raggiunge le dimensioni definitive. Durante la sua crescita, la cellula nuova sintetizza nuovo citoplasma, il che ne aumenta il volume, e una nuova membrana plasmatica, il che ne aumenta l'area superficiale. In un esperimento, le cellule di lievito sono state coltivate in condizioni che favorivano la divisione per gemmazione. Le cellule sono state poi osservate al microscopio ottico a contrasto di interferenza differenziale e fotografate. Il disegno sottostante mostra una cellula di lievito in gemmazione poco prima di staccarsi dalla cellula madre matura.
 
 <!--fig:start-->
-**Quesito 31**
+**Domanda 31**
 ![[injso2015-Q_p13_f1.png]]
 <!--fig:end-->
 
-- basandosi sulla figura di cui sopra, calcolare il volume della cellula madre matura e della cellula di lievito in fiore. Per i calcoli la forma di ciascuna cella può essere considerata una sfera. ($V = 4/3\ \pi r^3$). Risposte da arrotondare a numeri interi. **[1 segno]**
+(i) Sulla base della figura sopra riportata, calcolare il volume della cellula madre matura e della cellula di lievito in gemmazione. Per i calcoli, la forma di ciascuna cellula può essere considerata sferica. ($V = 4/3\ \pi r^3$). Le risposte devono essere arrotondate agli interi. **[1 punto]**
 
-- sulla base della figura sopra indicata calcolare l'area superficiale della cellula madre matura e della cellula fermentatrice in fiore. ($A = 4\pi r^2$) **[0,5 punti]**
+(ii) Sulla base della figura sopra riportata, calcolare l'area superficiale della cellula madre matura e della cellula di lievito in gemmazione. ($A = 4\pi r^2$) **[0,5 punti]**
 
-(iii) Calcolare il rapporto superficie/volume di una cellula di lievito matura? **[0,5 punti]**
+(iii) Calcolare il rapporto tra area superficiale e volume per una cellula di lievito matura? **[0,5 punti]**
 
-(iv) Compilare i vuoti della scelta data: **[2 punti]**
-a) Man mano che la cellula in erba aumenta di dimensioni, la sua superficie aumenta proporzionalmente ____________ (*meno / più*) rispetto al suo volume.
-b) Una cella più piccola ha un rapporto di superficie/volume di ____________ (*minore/> maggiore*) rispetto a una cella più grande.
-c) Le cellule che scambiano molto materiale con il loro ambiente si prevede che abbiano ____________ (un rapporto **alto di superficie/volume / un rapporto alto di volume/volume**)
-d) Tra le cellule intestinali e mesofilli, le cellule ____________ (**intestinale / mesofilli**) hanno un rapporto più elevato di superficie al volume.
+(iv) Completa gli spazi vuoti scegliendo tra le opzioni fornite: **[2 punti]**
+a) Man mano che la cellula in via di sviluppo aumenta di dimensioni, la sua superficie cresce in proporzione ____________ (*meno / più*) del suo volume.
+b) Una cellula più piccola ha un rapporto tra area superficiale e volume ____________ (*minore / maggiore*) rispetto a una cellula più grande.
+c) Ci si aspetta che le cellule che scambiano molta materia con l'ambiente circostante abbiano ____________ (un **elevato rapporto tra area di superficie e volume / un elevato rapporto tra volume e area di superficie**)
+d) Tra le cellule intestinali e quelle del mesofillo, le cellule ____________ (**intestinali / del mesofillo**) hanno un rapporto superficie/volume più elevato.
 
-(v) Nove piccole celle hanno lo stesso volume (occupano lo stesso spazio) di una certa grande cellula. Che ha più membrana cellulare per i nutrienti e i rifiuti? (**la singola grande cellula / le nove cellule più piccole**) **[1 segno]**
+(v) Nove cellule piccole hanno lo stesso volume (occupano lo stesso spazio) di una certa cellula grande. Quale ha una membrana cellulare più estesa per il passaggio di nutrienti e scarti? (**la cellula grande / le nove cellule più piccole**) **[1 punto]**
 
 **Topic:** [[Biology]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -1505,14 +1533,11 @@ Una resistenza di scatto è ora collegata parallela al galvanometro in modo che 
 
 <div class="qlang-split" data-lang="it"></div>
 
-(a) Jiya aveva un pezzo di soldata di idraulico di peso di 3,0 g. La sciolse in acido nitrico diluito e la soluzione risultante trattata con $\text{di}\text{H}_2\text{SO}_4$. Ha ottenuto precipitati di solfato di piombo che dopo averlo lavato e asciugato pesava 2,93 grammi. Dal filtro ha ottenuto l'acido stannico. Ha riscaldato l'acido stannico per ottenere l'ossido stannico. Il rendimento dell'ossido di stannico era di 1,27 g. Aiuta Jiya a scoprire la percentuale di piombo e stanno nel pezzo della soldata del idraulico. **[3 Marchi]**
+(a) Jiya aveva un pezzo di stagno da stagnino del peso di 3,0 g. Lo ha sciolto in acido nitrico diluito e ha trattato la soluzione risultante con $\text{di}\text{H}_2\text{SO}_4$. Ha ottenuto un precipitato di solfato di piombo che, dopo lavaggio e essiccazione, pesava 2,93 g. Dal filtrato ha ottenuto acido stannico. Ha riscaldato l'acido stannico per ottenere ossido stannico. La resa dell'ossido stannico è stata di 1,27 g. Aiuta Jiya a determinare la percentuale di piombo e di stagno bivalente nel pezzo di stagno da stagnino. **[3 punti]**
 
-b) L'arancia metilica e la fenolftalaina sono due indicatori comunemente utilizzati per le titrazioni di neutralizzazione. Gli indicatori di base acida sono acidi deboli che possono essere rappresentati come HIn. Questi indicatori si dissociano in mezzo alcalino per dare la forma anionica (In−).
+(b) Il metilarancio e la fenolftaleina sono due indicatori comunemente utilizzati nelle titolazioni di neutralizzazione. Gli indicatori acido-base sono acidi deboli che possono essere rappresentati come HIn. Tali indicatori si dissociano in ambiente alcalino, formando la forma anionica (In⁻).
 
-  i. Scrivi l'equazione per la dissociazione dell'indicatore. **[0,5 Marchio]**
-  ii. Studiare l'espressione per la costante di dissociazione (Kln) per l'indicatore. **[0,5 Marchio]**
-iii. Dall'espressione ottenuta al punto ii) deriva un'espressione per il pH dell'indicatore in termini di $\text{p}K_\text{In}$. **[0,5 Marchio]**
-  iv. Se il valore della costante di dissociazione di un indicatore è $1 \times 10^{-9}$, calcolare il pH della soluzione al punto in cui la concentrazione della forma anionica e la forma non dissociata dell'indicatore diventano uguali. **[0,5 Marchio]**
+i. Scrivere l'equazione di dissociazione dell'indicatore. **[0.5 punto]** ii. Studiare l'espressione della costante di dissociazione (Kln) per l'indicatore. **[0.5 punto]** iii. A partire dall'espressione ottenuta in (ii), ricavare un'espressione per il pH dell'indicatore in funzione di $\text{p}K_\text{In}$. **[0.5 punto]** iv. Se il valore della costante di dissociazione di un indicatore è $1 \times 10^{-9}$, calcolare il pH della soluzione nel punto in cui la concentrazione della forma anionica e quella della forma non dissociata dell'indicatore diventano uguali. **[0.5 punto]**
 
 **Topic:** [[Chemistry]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -1575,43 +1600,42 @@ The **understory** layer lies between the canopy and the forest floor. The plant
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Raccontare alle seguenti domande.**
+**Rispondete alle seguenti domande.**
 
-(i) Studiare la seguente rete alimentare e rispondere alle domande. **[3 Marchi]**
+(i) Studia la seguente rete alimentare e rispondi alle domande. **[3 punti]**
 
 <!--fig:start-->
 **Quesito 34**
 ![[injso2015-Q_p15_f1.png]]
 <!--fig:end-->
 
-a) Indicare i produttori:
-b) Quali organismi sono i principali consumatori?
-c) Quali organismi riceveranno la massima energia nell'ecosistema?
-d) Quali organismi rappresentano carnivori di livello superiore?
+a) Indica i produttori:
+b) Quali organismi sono consumatori primari?
+c) Quali organismi riceveranno l'energia massima nell'ecosistema?
+d) Quali organismi rappresentano i carnivori di livello più elevato?
 e) Quali organismi occupano più di un livello trofico nella rete alimentare data?
 
-- il bioma della foresta pluviale tropicale è costituito da quattro strati molto distinti di alberi. Questi strati sono stati identificati come strato emergente, copertura, sottosuolo e pavimento forestale.
+(ii) Il bioma della foresta pluviale tropicale è costituito da quattro strati arborei molto distinti. Tali strati sono stati identificati come strato emergente, chioma, sottobosco e letto forestale.
 
-Lo strato emergente **** contiene un piccolo numero di alberi molto grandi chiamati **emergenti**, che crescono sopra il dosso generale, raggiungendo altezze di 4555 metri o anche maggiori. Sopportano le temperature calde e i forti venti che si verificano sopra il dosaggio in alcune zone.
+Lo **strato emergente** contiene un numero ridotto di alberi molto grandi, chiamati **alberi emergenti**, che crescono al di sopra della chioma generale, raggiungendo altezze comprese tra 45 e 55 metri, o anche di più. Essi resistono alle temperature elevate e ai venti forti che in alcune zone si verificano al di sopra della chioma.
 
-Lo strato **canopy** contiene alberi, di solito da 30 a 45 metri di altezza. Le piante qui sono adattate per svolgere la fotosintesi in modo efficiente alla luce del sole. La luce è facilmente disponibile in alto di questo strato, ma riduce notevolmente la quantità di luce sotto di esso.
+Lo strato della **chioma** contiene alberi, tipicamente alti da 30 a 45 metri. Le piante presenti in questo strato sono adattate a svolgere la fotosintesi in modo efficiente sotto la luce solare intensa. In cima a questo strato la luce è facilmente disponibile, ma al di sotto di esso la quantità di luce diminuisce notevolmente.
 
-Lo strato **sottosetto** si trova tra il copricapo e il pavimento forestale. Le piante qui sono adattate a crescere in condizioni che promuovono la crescita di specie tolleranti all'ombra. Si fotosintesificano adeguatamente utilizzando la piccola quantità di luce che raggiunge le loro foglie. Spesso sono in grado di usare lunghezze d'onda che il canopy tree ha caduto e creato un'apertura. Il pavimento forestale ****, di solito riceve solo il 2% della luce solare che effettivamente incide sulla superficie terrestre. Solo le piante adatte a scarse luci possono crescere in questa regione. Molte letti cadono sul terreno e vengono decomposti da decomponenti.
+Lo strato del **sottobosco** si trova tra la chioma e il suolo forestale. Le piante che vi crescono sono adattate a svilupparsi in condizioni che hanno favorito la crescita delle specie tolleranti all'ombra. Svolgono la fotosintesi in modo adeguato utilizzando la scarsa quantità di luce che raggiunge le loro foglie. Spesso sono in grado di utilizzare le lunghezze d'onda quando un albero della chioma cade e crea un'apertura. Il **suolo forestale** di solito riceve solo il 2% della luce solare che effettivamente incide sulla superficie terrestre. Solo le piante adattate a condizioni di scarsa luminosità possono crescere in questa zona. Molta lettiera cade al suolo, dove viene decomposta dai decompositori.
 
-**Raccontate alle domande di seguito.**
+**Rispondi alle domande riportate di seguito.**
 
-a) È stato condotto uno studio per scoprire le differenze fisiologiche tra gli alberi della canopra e le piante sotterranee. Rate di fotosintesi a vari livelli di irradiazione (ad esempio: fotoni di luce che colpiscono la foglia misurata in $\mu\text{mol m}^{-1}\text{s}^{-1}$) sono stati misurati e un grafico è stato tracciato per ottenere una curva di risposta alla fotosintesi per una foglia di una pianta dal copricapo e quella da un sotterraneo come mostrato di seguito (il tasso di fotosintesi è misurato come evoluzione netta $\text{O}_2$).
+a) È stato condotto uno studio per individuare le differenze fisiologiche tra gli alberi della chioma e le piante del sottobosco. È stata misurata la velocità di fotosintesi a vari livelli di irraggiamento (ossia i fotoni di luce che colpiscono la foglia, misurati in $\mu\text{mol m}^{-1}\text{s}^{-1}$), e è stato tracciato un grafico per ottenere la curva di risposta fotosintetica di una foglia di una pianta della chioma e di una foglia di una pianta del sottobosco, come mostrato di seguito (la velocità di fotosintesi è misurata come evoluzione netta di $\text{O}_2$).
 
 <!--fig:start-->
 **Quesito 34**
 ![[injso2015-Q_p16_f1.png]]
 <!--fig:end-->
 
-Quale curva mostra il tasso di fotosintesi di una foglia di pianta che cresce nel sottosortimento? ____________ **[1Mark]**
+Quale curva mostra il tasso di fotosintesi di una foglia di una pianta che cresce nel sottobosco? ____________ **[1Mark]**
 
-b) Indicare se le seguenti affermazioni sono vere o false. **[1 Marchio]**
-bi) Entrambe le curve si allontanano (arrivano al punto di saturazione) dopo un certo livello di irradiazione, poiché la reazione a luce dipendente è limitata dai prodotti prodotti durante la reazione a luce indipendente.
-Bi) In media, il tasso di fotosintesi è più elevato per la curva A rispetto alla curva B a un livello inferiore di irradiazione.
+b) Indicate se le seguenti affermazioni sono vere o false. **[1 punto]**
+bi) Entrambe le curve si appiattiscono (raggiungono il punto di saturazione) dopo un certo livello di irradianza, poiché la reazione dipendente dalla luce viene limitata dai prodotti generati durante la reazione indipendente dalla luce. bii) In media, il tasso di fotosintesi è più elevato per la curva A rispetto alla curva B a un livello di irradianza inferiore.
 
 **Topic:** [[Biology]], [[Earth & Environmental Science]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -1634,7 +1658,7 @@ Bi) In media, il tasso di fotosintesi è più elevato per la curva A rispetto al
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Snell's Law (metodo)|Snell's Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Lens (object)|Lens]], [[Cylinder (object)|Cylinder]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Lens (object)|Lens]], [[Cylinder (object)|Cylinder]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.17](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
 
 
@@ -1647,7 +1671,7 @@ b) L'immagine più nitida del sole realizzata da una lente convergente con una l
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Snell's Law (metodo)|Snell's Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Lens (object)|Lens]], [[Cylinder (object)|Cylinder]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Lens (object)|Lens]], [[Cylinder (object)|Cylinder]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.17](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
 
 
@@ -1673,11 +1697,9 @@ Decay of organic matter such as vegetation or chemical reaction with sulphur con
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il decadimento di sostanze organiche come la vegetazione o la reazione chimica con minerali contenenti zolfo nella roccia e nel suolo produce gas che ha odore di uova marcite. Calcolare la dissociazione percentuale del gas prodotta dai batteri riduttori del zolfo se la costante di dissociazione (Kc) del gas è $1.0 \times 10^{-6}$. Ci sono 0,1 mol di gas in un recipiente $1.6\ \text{dm}^3$.
+La decomposizione della materia organica, come la vegetazione, o una reazione chimica con minerali contenenti zolfo presenti nella roccia e nel suolo producono un gas dall'odore di uova marce. Calcolare la percentuale di dissociazione del gas prodotto dai batteri riduttori dello zolfo, se la costante di dissociazione (Kc) del gas è $1.0 \times 10^{-6}$. In un recipiente di $1.6\ \text{dm}^3$ ci sono 0,1 moli del gas.
 
-  i. Scrivi l'equazione per la dissociazione del gas prodotto nella reazione. **[1 Marchio]**
-  ii. Se x mol del gas sono dissociati, scrivete l'espressione per la costante di equilibrio in termini di x. (Trasporto previsto) **[2 Marks]**
-iii. Calcolare il valore di x e quindi la dissociazione percentuale. **[2 Marchi]**
+i. Scrivi l'equazione di dissociazione del gas prodotto nella reazione. **[1 punto]** ii. Se x moli del gas si dissociano, scrivi l'espressione della costante di equilibrio in funzione di x. (Si richiede una dimostrazione dettagliata) **[2 punti]** iii. Calcola il valore di x e, di conseguenza, la percentuale di dissociazione. **[2 punti]**
 
 **Topic:** [[Chemistry]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -1728,31 +1750,31 @@ Answer ____________ **[0.5 mark]**
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Raccontare alle seguenti domande.**
+**Rispondi alle seguenti domande.**
 
-- Indicare la regione del canale alimentare in cui si svolge la massima digestione dei carboidrati. **[0,5 punto]**
+(i) Indica la regione del canale alimentare in cui avviene la massima digestione dei carboidrati. **[0,5 punti]**
 
-(ii) Indicare la regione del canale alimentare in cui inizia la digestione dei lipidi. **[0,5 punto]**
+(ii) Indica il nome della regione del canale alimentare in cui inizia la digestione dei lipidi. **[0,5 punti]**
 
-(iii) Quale dei seguenti eventi non sarebbe probabilmente avvenuto nello stomaco?
-a) Inaattivazione dell' amilasa salivaria
-b) Denaturazione delle proteine che aiuta nella loro successiva digestione
-c) Attivazione dell' amilasa saliva
-d) Attivazione di pepsina **[0,5 punto]**
+(iii) Quale dei seguenti eventi molto probabilmente non si verificherebbe nello stomaco?
+a) Inattivazione dell'amilasi salivare
+b) Denaturazione delle proteine che facilita la loro successiva digestione
+c) Attivazione dell'amilasi salivare
+d) Attivazione della pepsina **[0,5 punti]**
 
-(iv) Un biochimico ha isolato l'enzima attiva di amilasa dalla saliva umana. Era interessata a analizzare l'attività enzimatica dell'amilasa. Quale dei seguenti buffer sceglierà probabilmente?
+(iv) Una biochimica ha isolato l'enzima amilasi attivo dalla saliva umana. Era interessata a determinare l'attività enzimatica dell'amilasi. Quale dei seguenti tamponi è quello che più probabilmente sceglierà?
 
-# Il nome del buffer # # Buffer di aceto di sodio # # Buffer di fosfato di sodio # Buffer di Tris-Hcl # Buffer di CAPS #
+| Nome del tampone | Tampone di acetato di sodio | Tampone di fosfato di sodio | Tampone Tris-HCl | Tampone CAPS |
 |---|---|---|---|---|
-♬ pH a temperatura ambiente 2.00 ♬ 6.8 ♬ 8.10 ♬ 9.7 ♬
+| pH a temperatura ambiente | 2.00 | 6.8 | 8.10 | 9.7 |
 
-Risposta ____________ **[0,5 punto]**
+Risposta ____________ **[0,5 punti]**
 
-(v) Un corridore di sprint digiunava una notte prima dell'evento di corsa per ragioni spirituali. Anche il giorno dell'evento non ha fatto colazione e ha scelto di correre a stomaco vuoto. Dopo aver completato la corsa, gli furono dati 300 ml di soluzione di glucosio al 10% da bere. Se l'efficienza di assorbimento del glucosio attraverso l'intestino è del 10%, calcola il numero totale e la mole di ATP che verrà generata dal glucosio che ha preso. Considera che l'ossidazione completa di una molecola di glucosio genera 36 ATP. **[3 punti]**
+(v) Un corridore di sprint era a digiuno la notte precedente la gara di corsa per motivi spirituali. Anche il giorno della gara non fece colazione e scelse di correre a stomaco vuoto. Dopo aver terminato la corsa, gli fu dato da bere 300 ml di soluzione glucosica al 10%. Se l'efficienza di assorbimento del glucosio attraverso il suo intestino è del 10%, calcolare il numero totale e il numero di moli di ATP che verranno prodotti dal glucosio che aveva assunto. Si consideri che l'ossidazione completa di una molecola di glucosio genera 36 ATP. **[3 punti]**
 
-[Instruzioni: M.W. glucosio: 180; M.W. ATP: 507, Considera 1 mole $= 6 \times 10^{23}$ molecole]
+[Istruzioni: P.M. del glucosio: 180; P.M. dell'ATP: 507; si consideri 1 mole di molecole $= 6 \times 10^{23}$]
 
-**Importante: mostrare i passaggi dei calcoli in quanto contengono segni**
+**Importante: mostra i passaggi dei tuoi calcoli, poiché valgono punti**
 
 **Topic:** [[Biology]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -1775,7 +1797,7 @@ Risposta ____________ **[0,5 punto]**
 **Topic:** [[Magnetism]], [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Magnet (object)|Magnet]], [[Rope/String (object)|Rope/String]], [[Sphere (object)|Sphere]]
+**Objects:** [[Magnet (object)|Magnet]], [[Rope-String (object)|Rope/String]], [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.19](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
 
 
@@ -1788,7 +1810,7 @@ b) Un pacchetto di cibo di massa di 20 kg viene scaricato da un elicottero in ri
 **Topic:** [[Magnetism]], [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Magnet (object)|Magnet]], [[Rope/String (object)|Rope/String]], [[Sphere (object)|Sphere]]
+**Objects:** [[Magnet (object)|Magnet]], [[Rope-String (object)|Rope/String]], [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.19](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
 
 
@@ -1863,33 +1885,33 @@ From the following statements given below, predict the statements supporting sch
 
 <div class="qlang-split" data-lang="it"></div>
 
-L'origine della vita sulla terra risale a circa 3 miliardi di anni fa. Oparin (1924), e John Haldane (1929), hanno suggerito indipendentemente che se l'atmosfera primitiva si riduceva (a differenza di quella ricca di ossigeno), e se ci fosse un adeguato approvvigionamento di energia, come il fulmine o la luce ultravioletta, allora una vasta gamma di composti organici potrebbe essere sintetizzata. La loro ipotesi fu provata dal famoso esperimento Miller e Urey. Utilizzando scintille elettriche ad alta tensione, potevano generare in modo sperimentale biomolecole a partire da gas elementari. Questi esperimenti ci hanno aiutato a capire il sequenza di eventi che potrebbero aver contribuito all'origine della vita sulla terra.
+L'origine della vita sulla Terra risale a circa 3 miliardi di anni fa. Oparin (1924) e John Haldane (1929), indipendentemente l'uno dall'altro, suggerirono che, se l'atmosfera primitiva fosse stata riducente (invece che ricca di ossigeno) e se fosse stata disponibile una quantità adeguata di energia, come quella fornita dai fulmini o dalla luce ultravioletta, allora si sarebbe potuta sintetizzare una vasta gamma di composti organici. La loro ipotesi fu confermata dal celebre esperimento di Miller e Urey. Utilizzando scintille elettriche ad alta tensione, essi riuscirono a generare sperimentalmente biomolecole a partire da gas elementari. Questi esperimenti ci hanno aiutato a comprendere la sequenza degli eventi che potrebbero aver contribuito all'origine della vita sulla Terra.
 
-- tenendo conto delle informazioni sopra indicate; prevedere quale delle seguenti combinazioni costituisce la sequenza appropriata di formazione di biomolecole e di organelli subcellulari. **[1 segno]**
-a) aminoacidoproteine clorofilla
-b) clorofila amidone glicogeno
-c) acido nucleicoacido aminoclorofilo
-d) clorofila acido nucleico acido amino
+(i) Tenendo conto delle informazioni di cui sopra, prevedi quale delle seguenti combinazioni costituisce la sequenza appropriata di formazione delle biomolecole e degli organelli subcellulari. **[1 punto]**
+a) amminoacido—proteina—clorofilla
+b) clorofilla — amido — glicogeno
+c) acido nucleico—amminoacido—clorofilla
+d) clorofilla — acido nucleico — amminoacido
 
-(ii) Quale delle seguenti componenti potrebbe essere logicamente più abbondante nella terra primitiva? **[1 segno]**
-a) Ammonio e elio
-b) Vapore idrico giovanile
+(ii) Quale dei seguenti componenti potrebbe essere, logicamente, il più abbondante sulla Terra primitiva? **[1 punto]**
+a) Ammoniaca ed elio
+b) Vapore acqueo giovanile
 c) Ossigeno
 d) Idrogeno e metano
 
-(iii) Quale delle seguenti fonti di energia potrebbe aver contribuito al massimo alla formazione della prima forma di vita sulla terra? **[1 segno]**
+(iii) Quale delle seguenti fonti di energia potrebbe aver contribuito al massimo alla formazione della prima forma di vita sulla Terra? **[1 punto]**
 a) Luce solare
-b) raggi UV e energia luminosa
+b) Raggi UV ed energia di illuminazione
 c) Pressione idrostatica dell'acqua di mare
 d) Tutti questi
 
-(iv) Il DNA o l'RNA è il materiale genetico per gli organismi. Mentre l'RNA è il materiale genetico è principalmente limitato a alcuni virus, il DNA forma il materiale genetico dai batteri agli organismi superiori. La differenza tra DNA e RNA è notevole nel zucchero pentoso (desoxy-ribose per DNA e ribose per RNA). Questa differenza fondamentale porta anche a differenze nella loro stabilità nell'acqua. Il 2' OH dell'RNA (che non fa parte della catena RNA) agisce come nucleofilo e rende l'RNA instabile in acqua. Al contrario, l'assenza del 2' OH (invece della presenza di un 2' H nel DNA) rende il DNA più stabile nell'acqua. L'ipotesi per l'origine della vita tiene conto del DNA e/o dell'RNA come materiale genetico. Ci sono due scuole di pensiero riguardo all'origine della vita. Una scuola di pensiero ipotizza che la vita abbia avuto origine nell'acqua. In questo processo, diverse biomolecole primarie dopo la loro formazione sono state immerse in acqua per formare una zuppa primordiale calda. La seconda scuola propone che la vita abbia avuto origine da un mezzo ricco di azoto.
+(iv) Il DNA o l'RNA è il materiale genetico degli organismi. Mentre l'RNA come materiale genetico è limitato principalmente ad alcuni virus, il DNA costituisce il materiale genetico dagli batteri agli organismi superiori. La differenza marcata tra DNA e RNA risiede nello zucchero pentoso (deossiribosio per il DNA e ribosio per l'RNA). Questa differenza di base comporta anche una differenza nella loro stabilità in acqua. Il gruppo 2' OH dell'RNA (che non fa parte della catena dell'RNA) agisce come nucleofilo e rende l'RNA instabile in acqua. Al contrario, l'assenza del gruppo 2' OH (e la presenza, invece, di un 2'H nel DNA) rende il DNA più stabile in acqua. L'ipotesi sull'origine della vita tiene conto del DNA e/o dell'RNA come materiale genetico. Esistono due correnti di pensiero riguardo all'origine della vita. Una corrente di pensiero ipotizza che la vita abbia avuto origine in acqua. In questo processo, diverse biomolecole primarie, dopo la loro formazione, furono immerse in acqua per formare una zuppa primordiale calda. La seconda corrente propone che la vita abbia avuto origine in un qualche ambiente ricco di azoto.
 
-Dalle seguenti dichiarazioni riportate di seguito, prevedi le dichiarazioni a sostegno della scuola 1 e le dichiarazioni a sostegno della scuola 2. Scrivi una scuola 1 o 2 nello spazio previsto per le tue risposte. **[2 punti]**
-a) Il DNA fu il primo materiale genetico
-b) L'RNA è stato il primo materiale genetico
-c) Il DNA è chimicamente stabile e fa la scelta ovvia per diventare il materiale genetico
-d) L'RNA è instabile all'interno della succhia cellulare
+A partire dalle seguenti affermazioni, individua le affermazioni a sostegno della scuola 1 e quelle a sostegno della scuola 2. Scrivi oppure scuola 1 oppure 2 nello spazio previsto per le tue risposte. **[2 punti]**
+a) Il DNA è stato il primo materiale genetico____________
+b) L'RNA è stato il primo materiale genetico____________
+c) Il DNA è chimicamente stabile e rappresenta la scelta ovvia per diventare il materiale genetico____________
+d) L'RNA è instabile all'interno del succo cellulare____________
 
 **Topic:** [[Biology]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -1917,7 +1939,7 @@ d) L'RNA è instabile all'interno della succhia cellulare
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Conservation of Energy (metodo)|Conservation of Energy]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Ball (object)|Ball]], [[Inclined Plane (object)|Inclined Plane]], [[Pulley (object)|Pulley]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Ball (object)|Ball]], [[Inclined Plane (object)|Inclined Plane]], [[Pulley (object)|Pulley]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.21](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
 
 
@@ -1935,7 +1957,7 @@ b) Masse di 300 g e 500 g sono appese alle estremità opposte di una corda poco 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Conservation of Energy (metodo)|Conservation of Energy]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Ball (object)|Ball]], [[Inclined Plane (object)|Inclined Plane]], [[Pulley (object)|Pulley]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Ball (object)|Ball]], [[Inclined Plane (object)|Inclined Plane]], [[Pulley (object)|Pulley]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.21](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
 
 
@@ -1961,11 +1983,9 @@ Aruna was studying the interaction between various chemicals. She found that whe
 
 <div class="qlang-split" data-lang="it"></div>
 
-Aruna stava studiando l'interazione tra varie sostanze chimiche. Ha scoperto che quando ha mescolato il bromato di potassio ($\text{KBrO}_3$) con il bromuro di potassio (KBr) e acidificato la soluzione con $\text{H}_2\text{SO}_4$, si sono sviluppati vapori di $\text{Br}_2$. Dopo l' aggiunta di KI alla miscela di reazione, è stato ottenuto un colore marrone profondo a causa della formazione di iodio, che potrebbe essere titolato con tiosulfato di sodio ($\text{Na}_2\text{S}_2\text{O}_3$) utilizzando l' indicatore di amido.
+Aruna stava studiando l'interazione tra vari prodotti chimici. Scoprì che, quando mescolava il bromato di potassio ($\text{KBrO}_3$) con il bromuro di potassio (KBr) e acidificava la soluzione con $\text{H}_2\text{SO}_4$, si sviluppavano vapori di $\text{Br}_2$. Aggiungendo KI al miscuglio di reazione, si otteneva un colore bruno intenso a causa della formazione di iodio, e questo poteva essere titolato con tiosolfato di sodio ($\text{Na}_2\text{S}_2\text{O}_3$) utilizzando l'amido come indicatore.
 
-  i. Scrivi la reazione equilibrata che si verifica in ogni fase. **[3 Marchi]**
-  ii. In che proporzione molare $\text{KBrO}_3$ e KBr devono essere mescolati? **[1 Marchio]**
-iii. A partire da 10 ml di 0,01 M $\text{KBrO}_3$ e utilizzando un eccesso di KBr, $\text{H}_2\text{SO}_4$ e KI, quale volume di 0,05 M $\text{Na}_2\text{S}_2\text{O}_3$ sarà richiesto? **[1 Marchio]**
+i. Scrivere la reazione bilanciata che avviene in ciascuna fase. **[3 punti]** ii. In quale proporzione molare si devono miscelare $\text{KBrO}_3$ e KBr? **[1 punto]** iii. Partendo da 10 ml di $\text{KBrO}_3$ 0,01 M e utilizzando KBr in eccesso, $\text{H}_2\text{SO}_4$ e KI, quale volume di $\text{Na}_2\text{S}_2\text{O}_3$ 0,05 M sarà necessario? **[1 punto]**
 
 **Topic:** [[Chemistry]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]

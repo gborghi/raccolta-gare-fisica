@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2010 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/cylinder"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2010 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/cylinder,topic/geometric-optics,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -39,15 +39,15 @@ Meça as dimensões do semi-cilindro de acrílico como indicado na figura abaixo
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PARTICO I  PROPERTIE GEOMETRIche**
+**PARTE I – PROPRIETÀ GEOMETRICHE**
 
-Misura le dimensioni del semicilindro di acrilico come indicato nella figura seguente. Utilizzare $R$ = raggio e $H$ = altezza. Esprimere i suoi valori in cm, indicandoli nella tabella corrispondente.
+Misura le dimensioni del semicilindro di acrilico come indicato nella figura sottostante. Utilizza $R$ = raggio e $H$ = altezza. Esprimi i loro valori in cm, indicandoli nella tabella corrispondente.
 
-*(Visto superiore: misura il raggio $R$ e l'altezza $H$ del semicilindro) *
+*(Vista superiore: misurare il raggio $R$ e l'altezza $H$ del semicilindro)*
 
 <!--fig:start-->
 ![[_attachments/OBF2010_F3_1ano_exp/OBF2010_F3_1ano_exp_p4_f1.png]]
-Visto superiore semicilindro acrilico, raggio R
+*Vista superiore del semicilindro acrilico, raggio R*
 <!--fig:end-->
 
 **Topic:** [[Geometric Optics]], [[Elasticity & Materials]]
@@ -58,20 +58,26 @@ Visto superiore semicilindro acrilico, raggio R
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PART I – GEOMETRIC PROPERTIES**
+PART I – GEOMETRIC PROPERTIES
 
-Measure the dimensions of the acrylic semi-cylinder as indicated in the figure below. Use $R$ = radius and $H$ = height. Express your values in cm, indicating them in the corresponding table.
+Measure the dimensions of the acrylic half-cylinder as indicated in the figure below. Use $R$ = radius and $H$ = height. Express their values in cm and enter them in the corresponding table.
 
-*(Top view: measure radius $R$ and height $H$ of the semi-cylinder)*
+*(Top view: measure the radius $R$ and the height $H$ of the half-cylinder)*
 
 <!--fig:start-->
 ![[_attachments/OBF2010_F3_1ano_exp/OBF2010_F3_1ano_exp_p4_f1.png]]
-*Top view acrylic semi-cylinder, radius R*
+*Top view of acrylic semi-cylinder, radius R*
 <!--fig:end-->
 
+**Topic:** [[Geometric Optics]], [[Elasticity & Materials]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
+**Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Significant Figures (competenza)|Significant Figures]]
+**Objects:** [[Cylinder (object)|Cylinder]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1q_JNKXOLJIn5-QHSHlpAuVfiB5BvDp6M/view)
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2010 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/cylinder"></span>
+
+<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2010 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/cylinder,topic/geometric-optics,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -102,13 +108,19 @@ Dalle dimensioni si determina il volume del semicilindro acrilico. Rispondi in c
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PART I – GEOMETRICAL PROPERTIES**
+PART I – GEOMETRIC PROPERTIES
 
-Using the dimensions, determine the volume of the acrylic semi-cylinder. Give your answer in cm³.
+Using the given dimensions, determine the volume of the acrylic half-cylinder. Give your answer in cm³.
+
+**Topic:** [[Geometric Optics]], [[Elasticity & Materials]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Significant Figures (competenza)|Significant Figures]]
+**Objects:** [[Cylinder (object)|Cylinder]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1q_JNKXOLJIn5-QHSHlpAuVfiB5BvDp6M/view)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2010 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/cylinder"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2010 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/cylinder,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -141,11 +153,17 @@ Determina la massa del semicilindro in grassi.
 
 **PART I – GEOMETRIC PROPERTIES**
 
-Determine the mass of the semi-cylinder in grams.
+Determine the mass of the half-cylinder in grams.
+
+**Topic:** [[Elasticity & Materials]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
+**Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Significant Figures (competenza)|Significant Figures]]
+**Objects:** [[Cylinder (object)|Cylinder]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1q_JNKXOLJIn5-QHSHlpAuVfiB5BvDp6M/view)
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2010 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/slit"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2010 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/slit,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -173,17 +191,17 @@ A partir do desenho da montagem meça o valor do ângulo $\alpha$ em graus.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PARTICO II  DIVERGENZA DEL FONTE**
+**PARTE II – DIVERGENZA DALLA FONTE**
 
-Considerando che il LED è una fonte puntaria, la luce che attraversa la fessura di uscita avrà una certa divergenza che indicheremo con $\alpha$. Metti la fonte di luce sul foglio del libretto di risposte. Sfruttate la fonte, identificandola, e tracciate i due raggi più esterni, insieme al raggi centrale.
+Considerando il LED come sorgente puntiforme, la luce, nel attraversare la fenditura di uscita, presenterà una certa divergenza che indicheremo con $\alpha$. Colloca la sorgente luminosa sul foglio del quaderno delle risposte. Traccia il contorno della sorgente, identificandola, e traccia i due raggi più esterni insieme al raggio centrale.
 
-Dal disegno dell'assemblaggio misurare il valore dell'angolo $\alpha$ in gradi.
+A partire dal disegno di montaggio, misura il valore dell'angolo $\alpha$ in gradi.
 
-*(Visto superiore della fonte: tracciare i due raggi estremi del fascio e il raggio centrale, misurare $\alpha$) *
+*(Vista superiore da fonte: tracciare i due raggi estremi del fascio e il raggio centrale, misurare $\alpha$)*
 
 <!--fig:start-->
 ![[_attachments/OBF2010_F3_1ano_exp/OBF2010_F3_1ano_exp_p4_f2.png]]
-*Visto superiore fonte di luce, angolo di divergenza α*
+*Vista superiore della sorgente luminosa, angolo di divergenza α*
 <!--fig:end-->
 
 **Topic:** [[Geometric Optics]]
@@ -194,22 +212,28 @@ Dal disegno dell'assemblaggio misurare il valore dell'angolo $\alpha$ in gradi.
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PART II – DIVERGENCE FROM THE SOURCE**
+PART II – SOURCE DIVERGENCE
 
-Considering the LED as a point source, the light passing through the exit slit will have a certain divergence which we will denote by $\alpha$. Place the light source on the answer notebook sheet. Trace the outline of the source, identifying it, and draw the two outermost rays, together with the central ray.
+Considering the LED as a point source, as the light passes through the exit slit, it will have a certain divergence, which we will denote by $\alpha$. Place the light source on the sheet of the answer booklet. Trace the outline of the source, identify it, and draw the two outermost rays along with the central ray.
 
-From the drawing of the setup, measure the value of the angle $\alpha$ in degrees.
+Using the assembly drawing, measure the value of angle $\alpha$ in degrees.
 
 *(Top view of the source: draw the two extreme rays of the beam and the central ray, measure $\alpha$)*
 
 <!--fig:start-->
 ![[_attachments/OBF2010_F3_1ano_exp/OBF2010_F3_1ano_exp_p4_f2.png]]
-*Top view of the light source, divergence angle α*
+*Top view of light source, divergence angle α*
 <!--fig:end-->
 
+**Topic:** [[Geometric Optics]]
+**Metodi:** [[Ray Tracing (metodo)|Ray Tracing]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Slit (object)|Slit]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1q_JNKXOLJIn5-QHSHlpAuVfiB5BvDp6M/view)
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2010 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/cylinder"></span>
+
+<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2010 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/cylinder,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -237,17 +261,17 @@ Faça três desenhos para montagens diferentes. Nestas três montagens use valor
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PARTICO III  METTAZIONE DELLE SCEPTI ANGLIARE**
+**PARTE III – MISURA DELLO SCOSTAMENTO ANGOLARE**
 
-Un fascio di luce che attraversa un semicilindro inclinato subirà una deviazione angolare, che denoteremo con $r$. Si veda il diagramma di montaggio illustrato nella figura seguente, che deve essere riprodotto sperimentalmente nella scheda di risposta.
+Un fascio di luce, nel attraversare un semicilindro inclinato, subirà una deviazione angolare che indicheremo con $r$. Si veda lo schema di montaggio rappresentato nella figura sottostante, il quale dovrà essere riprodotto sperimentalmente sul foglio di risposta.
 
-Fate tre disegni per montature diverse. In questi tre assemblaggi utilizzare valori diversi per l'inclinazione $i$ del semicilindro rispetto al fascio. Disegna solo il fascio di luce centrale. Fate il contorno della fonte e del semicilindro acrilico. Determina per questi tre assemblaggi i valori $i$ (grado) e $r$ (grado), indicandoli nella tabella.
+Realizza tre disegni per montaggi diversi. In questi tre montaggi, utilizza valori diversi per l'inclinazione $i$ del semicilindro rispetto al fascio. Disegna solo il fascio luminoso centrale. Traccia il contorno della sorgente e quello del semicilindro di acrilico. Determina, per questi tre montaggi, i valori di $i$ (gradi) e $r$ (gradi), indicandoli nella tabella.
 
-*(Visto superiore: normale sulla superficie, angolo di incidenza $i$, angolo di rifrazione $r$, fonte di luce) *
+*(Vista superiore: normale alla superficie, angolo di incidenza $i$, angolo di rifrazione $r$, sorgente luminosa)*
 
 <!--fig:start-->
 ![[_attachments/OBF2010_F3_1ano_exp/OBF2010_F3_1ano_exp_p4_f3.png]]
-*Vista superiore semicilindro, angoli i e r di rifrazione*
+*Vista superiore del semicilindro, angoli i e r di rifrazione*
 <!--fig:end-->
 
 **Topic:** [[Geometric Optics]]
@@ -258,17 +282,17 @@ Fate tre disegni per montature diverse. In questi tre assemblaggi utilizzare val
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PARTE III – MEDIDA DO DESVIO ANGULAR**
+PART III – MEASUREMENT OF ANGULAR DEVIATION
 
-A beam of light passing through an inclined semicircular will experience an angular deviation, which we will denote by $r$. See the assembly scheme shown in the figure below, which should be reproduced experimentally in the reply sheet.
+When a beam of light passes through an inclined semi-cylinder, it will undergo an angular deviation, which we will denote by $r$. See the diagram of the setup shown in the figure below; this diagram must be reproduced experimentally on the answer sheet.
 
-Make three drawings for different assemblies. In these three assemblies use different values for the slope $i$ of the semi-cylinder relative to the beam. Draw only the central beam of light. Make the contour of the fountain and the semi-acrylic cylinder. Determine for these three assemblies the values of $i$ (grade) and $r$ (grade), indicating them in the table.
+Make three drawings for different setups. In these three setups, use different values for the inclination $i$ of the semi-cylinder relative to the beam. Draw only the central light beam. Draw the outlines of the source and of the acrylic semi-cylinder. For these three setups, determine the values of $i$ (degrees) and $r$ (degrees), and indicate them in the table.
 
-*(Vista superior: normal à superfície, ângulo de incidência $i$, ângulo de refração $r$, fonte de luz)*
+*(Top view: normal to the surface, angle of incidence $i$, angle of refraction $r$, light source)*
 
 <!--fig:start-->
 ![[_attachments/OBF2010_F3_1ano_exp/OBF2010_F3_1ano_exp_p4_f3.png]]
-*Semi-cylinder upper view, angles i and r of refraction*
+*Semi-cylindrical top view, refraction angles i and r*
 <!--fig:end-->
 
 **Topic:** [[Geometric Optics]]
@@ -279,7 +303,7 @@ Make three drawings for different assemblies. In these three assemblies use diff
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2010 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/cylinder"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2010 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/cylinder,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -328,7 +352,7 @@ $$n = \frac{\sin(i)}{\sin(r)}$$
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2010 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/cylinder,object/lens"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2010 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/cylinder,object/lens,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -354,15 +378,15 @@ Faça as duas montagens como representado na figura abaixo usando o semi-cilindr
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PARTIVO  METTA DELFOCALE**
+**PARTE IV – MISURA DEL FUOCO**
 
-Fate entrambi i montaggi come illustrato nella figura seguente usando il semicilindro come lente piano-convexa. Disegna il fascio centrale negli spazi riservati. Misura $F$ e indica i suoi valori nella tabella.
+Esegui le due montaggi come rappresentato nella figura sottostante, utilizzando il semicilindro come lente piano-convessa. Disegna il fascio centrale negli spazi riservati. Misura $F$ e indica i suoi valori nella tabella.
 
-*(Visto superiore: fonte di luce, semicilindro come lente piano-convexa, distanza focale $F$) *
+*(Vista superiore: sorgente luminosa, semicilindro come lente piano-convessa, distanza focale $F$)*
 
 <!--fig:start-->
 ![[_attachments/OBF2010_F3_1ano_exp/OBF2010_F3_1ano_exp_p5_f4.png]]
-*Vista superiore lente piano-convexa, distanza focale F*
+*Vista superiore della lente piano-convessa, distanza focale F*
 <!--fig:end-->
 
 **Topic:** [[Geometric Optics]]
@@ -373,15 +397,15 @@ Fate entrambi i montaggi come illustrato nella figura seguente usando il semicil
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PARTE IV – MEDIDA DO FOCO**
+PART IV – FOCUS MEASUREMENT
 
-Make both mountings as shown in the figure below using the semicylinder as a flat-convex lens. Draw the central beam in the reserved spaces. Measure $F$ and indicate its values in the table.
+Assemble both setups as shown in the figure below, using the semi-cylinder as a plano-convex lens. Draw the central beam in the designated spaces. Measure $F$ and enter its values in the table.
 
-*(Vista superior: fonte de luz, semi-cilindro como lente plano-convexa, distância focal $F$)*
+*(Top view: light source, semi-cylinder acting as a plano-convex lens, focal length $F$)*
 
 <!--fig:start-->
 ![[_attachments/OBF2010_F3_1ano_exp/OBF2010_F3_1ano_exp_p5_f4.png]]
-*Vista superior lente plano-convexa, distância focal F*
+*Top view of plano-convex lens, focal length F*
 <!--fig:end-->
 
 **Topic:** [[Geometric Optics]]
@@ -392,7 +416,7 @@ Make both mountings as shown in the figure below using the semicylinder as a fla
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2010 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/cylinder,object/lens"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2010 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/cylinder,object/lens,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -447,7 +471,7 @@ where $R$ is the radius of the half-cylinder.
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2010 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2010 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 

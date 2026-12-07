@@ -32,31 +32,31 @@ Si trovi la deviazione angolare subita dal fascio nel liquido, dal fondo fino al
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Conservation Laws (metodo)|Conservation Laws]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/10hIW4NhBa1k0vTkM4P-qEvxKCbsM-rf9/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1SAia3L9MOqLCZaPu73Fs-jNqYQiQkPyi/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Miraggio parabolico** — Punti 100
+Parabolic Mirage — 100 Points
 
-When above a horizontal plane the temperature varies with altitude, remaining uniform at the same altitude from the ground, the refractive index of the air also varies and this causes the light rays to be diverted from a straight path, giving rise to the well-known mirage phenomenon.
+When, above a horizontal plane, the temperature varies with altitude while remaining uniform at the same height above the ground, the refractive index of air also varies; this causes light rays to be deflected from a straight path, giving rise to the well-known phenomenon of mirages.
 
-A similar phenomenon will be studied here. Consider a laser beam of light entering a vessel with flat, transparent walls. In the tank there is a water and sugar solution in which the concentration gradually decreases with the height $z$: it reaches the saturation value on the bottom of the container and is virtually nothing at the highest level.
+An analogous phenomenon will be studied here. Consider a beam of laser light entering a small tank with flat, transparent walls. Inside the tank is a solution of water and sugar in which the concentration decreases progressively with height $z$: it reaches the saturation value at the bottom of the container and is practically zero at the highest level.
 
-The refractive index $n$ depends on the concentration and therefore also varies with the quota, but the function $n(z)$ is not known, as the concentration variation at $z$ is not known: only is it known that at the bottom the value of $n$ is that of a water and sugar saturated solution ($n_0 = 1.46$) while at the highest level, where there is the horizontal surface of the liquid, $n_h = 1.33$. Above is air, whose refractive index can be approximated to $n_a = 1$.
+The refractive index $n$ depends on the concentration and therefore also varies with altitude, but the function $n(z)$ is not known, since the variation of the concentration as $z$ changes is not known: all that is known is that at the bottom the value of $n$ is that of a saturated water-and-sugar solution ($n_0 = 1.46$), whereas at the highest level, where the horizontal liquid surface is located, $n_h = 1.33$. Above that is air, whose refractive index can be approximated by $n_a = 1$.
 
-The purpose of this problem is to understand, by using some simplified assumptions, the behavior of the beam of light.
+The purpose of this problem is to understand, by adopting certain simplifying assumptions, the behavior of the light beam.
 
-Start by bringing the light beam in from the bottom of the tank, straight up from the bottom. Sia $\alpha_0$ l'angolo che il raggio forma con l'asse $z$ appena entrato nel liquido. Consider a Cartesian system $(x, z)$ in the vertical plane as determined by the radius and axis $z$, and place the origin at the entry point.
+One begins by letting the light beam enter from the bottom of the trough, directed from bottom to top. Let $\alpha_0$ be the angle that the ray makes with the axis $z$ just after entering the liquid. Consider a Cartesian system $(x, z)$ in the vertical plane defined by the ray and the axis $z$, and place the origin at the point of entry.
 
-The angular deviation from the beam in the liquid, from the bottom to the upper surface of air separation, is given by $\alpha_0 = 30°$.
+Find the angular deviation undergone by the beam in the liquid, from the bottom up to the upper interface with air, assuming $\alpha_0 = 30°$.
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Conservation Laws (metodo)|Conservation Laws]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/10hIW4NhBa1k0vTkM4P-qEvxKCbsM-rf9/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1SAia3L9MOqLCZaPu73Fs-jNqYQiQkPyi/view)
 
@@ -73,7 +73,7 @@ Si trovi qual è il valore minimo che deve avere l'angolo d'ingresso $\alpha_0$ 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/10hIW4NhBa1k0vTkM4P-qEvxKCbsM-rf9/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1SAia3L9MOqLCZaPu73Fs-jNqYQiQkPyi/view)
 
@@ -85,7 +85,7 @@ Find out what the minimum value of the entry angle $\alpha_0$ must be if the bea
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/10hIW4NhBa1k0vTkM4P-qEvxKCbsM-rf9/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1SAia3L9MOqLCZaPu73Fs-jNqYQiQkPyi/view)
 
@@ -106,7 +106,7 @@ per una incidenza all'angolo limite calcolato al punto 2, supponendo che l'altez
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/10hIW4NhBa1k0vTkM4P-qEvxKCbsM-rf9/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1SAia3L9MOqLCZaPu73Fs-jNqYQiQkPyi/view)
 
@@ -122,7 +122,7 @@ for an incidence at the boundary angle calculated in point 2, assuming that the 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/10hIW4NhBa1k0vTkM4P-qEvxKCbsM-rf9/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1SAia3L9MOqLCZaPu73Fs-jNqYQiQkPyi/view)
 
@@ -141,7 +141,7 @@ Lo si calcoli per $z = 5\,\text{cm}$, $z = 10\,\text{cm}$, $z = 15\,\text{cm}$ e
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Differential Equations (metodo)|Differential Equations]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Graph Linearization (competenza)|Graph Linearization]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/10hIW4NhBa1k0vTkM4P-qEvxKCbsM-rf9/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1SAia3L9MOqLCZaPu73Fs-jNqYQiQkPyi/view)
 
@@ -155,7 +155,7 @@ The calculation is done for $z = 5\,\text{cm}$, $z = 10\,\text{cm}$, $z = 15\,\t
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Differential Equations (metodo)|Differential Equations]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Graph Linearization (competenza)|Graph Linearization]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/10hIW4NhBa1k0vTkM4P-qEvxKCbsM-rf9/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1SAia3L9MOqLCZaPu73Fs-jNqYQiQkPyi/view)
 
@@ -176,23 +176,23 @@ Si calcoli l'angolo $\beta_0$ che il raggio forma con l'asse $x$ sul fondo e la 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/10hIW4NhBa1k0vTkM4P-qEvxKCbsM-rf9/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1SAia3L9MOqLCZaPu73Fs-jNqYQiQkPyi/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-In the examples considered so far the deviation from the straight path is very small. In other conditions, however, it can become very substantial, and the path of the beam may resemble that of a water jet shot horizontally.
+In the examples considered so far, the deviation from the straight-line path is very small. Under other conditions, however, it can become quite substantial, and the path of the ray may resemble that of a jet of water shot horizontally.
 
-Suppose the beam enters the tank from a side wall, at a point immediately below the surface, then in $z = h$ and $x = 0$. Suppose the angle of entry into the liquid is $\beta_h = 2°$ with respect to the axis $x$, downward, and the beam reaches the bottom before hitting the opposite vertical wall.
+Suppose that the beam enters the tank from a side wall, at a point immediately below the surface, and thus at $z = h$ and $x = 0$. Suppose that the angle of entry into the liquid is $\beta_h = 2°$ relative to the $x$ axis, downward, and that the ray reaches the bottom before striking the opposite vertical wall.
 
-The angle $\beta_0$ the beam forms with the axis $x$ on the bottom and the angular deviation $\Delta\beta$ within the liquid shall be calculated.
+Calculate the angle $\beta_0$ that the ray forms with the axis $x$ at the bottom, and the angular deviation $\Delta\beta$ experienced inside the liquid.
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/10hIW4NhBa1k0vTkM4P-qEvxKCbsM-rf9/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1SAia3L9MOqLCZaPu73Fs-jNqYQiQkPyi/view)
 
@@ -211,7 +211,7 @@ Si calcoli in quale punto $x$ il raggio arriva sul fondo della vaschetta.
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[Snell's Law (metodo)|Snell's Law]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/10hIW4NhBa1k0vTkM4P-qEvxKCbsM-rf9/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1SAia3L9MOqLCZaPu73Fs-jNqYQiQkPyi/view)
 
@@ -225,6 +225,6 @@ Calculate at which point $x$ the beam reaches the bottom of the tank.
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[Snell's Law (metodo)|Snell's Law]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/10hIW4NhBa1k0vTkM4P-qEvxKCbsM-rf9/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1SAia3L9MOqLCZaPu73Fs-jNqYQiQkPyi/view)

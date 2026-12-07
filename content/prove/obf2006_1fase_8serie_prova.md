@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2006 · Fase 1 · 8ª serie — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2006 · Fase 1 · 8ª serie — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/conservation-of-energy,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -39,14 +39,12 @@ Qual é a fonte de energia primária mais abundante na Terra?
 
 <div class="qlang-split" data-lang="it"></div>
 
-1) Forse non avete mai pensato che nel nostro quotidiano l'energia che usiamo per
-camminare, riscaldare l'acqua, accendere una lampada e illuminare la nostra stanza, proviene
-basicamente da una fonte primaria che subisce varie trasformazioni fino a quando non la utilizziamo.
-Qual è la fonte di energia primaria più abbondante sulla Terra?
-- **A** Energia elettrica.
-- B. Energia solare.
-- **C** Energia eolica.
-- **D** Energia meccanica.
+1) Forse non hai mai pensato che, nella nostra vita quotidiana, l'energia che utilizziamo per
+Andare, riscaldare l'acqua, accendere una lampada e illuminare la nostra stanza derivano fondamentalmente da una fonte primaria che subisce diverse trasformazioni prima che la utilizziamo. Qual è la fonte di energia primaria più abbondante sulla Terra?
+- **A.** Energia Elettrica.
+- **B.** Energia Solare.
+- **C.** Energia eolica.
+- **D.** Energia meccanica.
 - **E.** Nessuna delle alternative precedenti.
 
 **Topic:** [[Conservation of Energy]], [[Thermodynamics]]
@@ -54,28 +52,28 @@ Qual è la fonte di energia primaria più abbondante sulla Terra?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Risposta:** **B**
 
 <div class="qlang-split" data-lang="en"></div>
 
-1) Maybe you never thought that in our day-to-day energy we use to
-walking, heating water, lighting a lamp and lighting up our room, comes from
-basically from a primary source that undergoes several transformations until we use it.
-What is the most abundant primary energy source on Earth?
-- A. Electrical power.
-- The energy efficiency of the system shall be determined by the following criteria:
-- **C** Wind power.
-- Mechanical energy.
-- **E.** None of the above alternatives.
+1) Perhaps you have never thought that in our daily lives, the energy we use to
+Walking, heating water, turning on a lamp and lighting up our room—all of this essentially comes from a primary source that undergoes several transformations before we use it. What is the most abundant primary energy source on Earth?
+- **A.** Electrical Energy.
+- **B.** Solar Energy.
+- **C.** Wind Energy.
+- **D.** Mechanical Energy.
+- **E.** None of the preceding options.
 
 **Topic:** [[Conservation of Energy]], [[Thermodynamics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Conservation Laws (metodo)|Conservation Laws]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Answer:** **B**
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2006 · Fase 1 · 8ª serie — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2006 · Fase 1 · 8ª serie — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -102,15 +100,12 @@ direta de qual forma de energia citada abaixo:
 
 <div class="qlang-split" data-lang="it"></div>
 
-2) Una centrale idroelettrica produce energia elettrica dall'acqua conservata nella sua centrale
-- Il serbatoio. L'acqua immagazzinata nel serbatoio ha la capacità di spostare le
-Generatori elettrici che si trovano nella parte inferiore del diga del
-- Il serbatoio. Quindi l'energia elettrica prodotta dalla centrale viene ottenuta attraverso la trasformazione
-di quale forma di energia si tratta:
-- **A** Termica.
+2) Una centrale idroelettrica produce energia elettrica a partire dall'acqua immagazzinata nel suo
+Serbatoio. L'acqua immagazzinata nel serbatoio ha la capacità di azionare i generatori elettrici che si trovano nella parte più bassa della diga del serbatoio. Pertanto, l'energia elettrica prodotta dalla centrale si ottiene dalla trasformazione diretta di quale forma di energia è indicata di seguito:
+- **A.** Termica.
 - **B.** Meccanica.
-- **C** Solari.
-- D. Chimica.
+- **C.** Solare.
+- **D.** Chimica.
 - **E.** nessuna delle alternative precedenti.
 
 **Topic:** [[Conservation of Energy]]
@@ -118,29 +113,28 @@ di quale forma di energia si tratta:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Risposta:** **B**
 
 <div class="qlang-split" data-lang="en"></div>
 
-2) A hydroelectric power plant produces electricity from water stored in its
-The reservoir. The water stored in the reservoir has the capacity to move the
-Electrical generators located at the bottom of the dam
-The reservoir. So the electricity produced by the plant is obtained by the transformation
-direct to which energy form is given below:
-- A thermal.
-- Mechanical equipment.
-- The energy efficiency of the system is determined by the energy efficiency of the system.
-- D. Chemical.
-- **E.** none of the above alternatives.
+2) A hydroelectric power plant generates electricity from the water stored in its
+Reservoir. The water stored in the reservoir has the capacity to drive the electric generators located at the lowest part of the reservoir dam. Thus, the electrical energy produced by the plant is obtained through the direct transformation of which of the forms of energy mentioned below:
+- **A.** Thermal.
+- **B.** Mechanics.
+- **C.** Solar.
+- **D.** Chemistry.
+- **E.** None of the above options.
 
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Answer:** **B**
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2006 · Fase 1 · 8ª serie — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/planet"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2006 · Fase 1 · 8ª serie — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/planet,topic/gravitation,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -191,6 +185,7 @@ O) fenomeno (s) direttamente correlato (s) alla posizione della Luna rispetto al
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Risposta:** **A**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -214,10 +209,11 @@ O) a phenomenon (s) directly related to the position of the Moon relative to the
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Answer:** **A**
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2006 · Fase 1 · 8ª serie — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2006 · Fase 1 · 8ª serie — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -254,6 +250,7 @@ pari al peso del fluido spostato da questo corpo. Questa affermazione è nota co
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Risposta:** **E**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -270,10 +267,11 @@ equal to the weight of the fluid displaced by this body. This statement is known
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Answer:** **E**
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2006 · Fase 1 · 8ª serie — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/rod"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2006 · Fase 1 · 8ª serie — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/rod,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -316,6 +314,7 @@ I trasferimenti di calore che si verificano in questi fenomeni sono rispettivame
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Risposta:** **A**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -335,10 +334,11 @@ The heat transfer occurring in these phenomena is respectively:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Answer:** **A**
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2006 · Fase 1 · 8ª serie — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/planet"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2006 · Fase 1 · 8ª serie — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/planet,topic/gravitation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -363,41 +363,41 @@ a esta força, podemos afirmar que:
 
 <div class="qlang-split" data-lang="it"></div>
 
-6) La luna è in orbita intorno alla Terra a causa di una forza di attrazione reciproca che agisce su entrambi
-i corpi, conosciuti come forza gravitazionale, proposto da Isaac Newton. Relativamente
-a tale forza, possiamo affermare che:
-La sua magnitudo è pari alla forza con cui il Sole attira la Terra.
+6) La Luna è in orbita attorno alla Terra a causa di una forza di attrazione mutua che agisce su entrambi.
+i corpi, nota come forza gravitazionale, proposta da Isaac Newton. Riguardo a questa forza, possiamo affermare che:
+- **A.** La sua grandezza è uguale a quella della forza con cui il Sole attrae la Terra.
 - **B.** Dipende solo dalla massa dei pianeti.
-È la stessa natura della forza che fa cadere un frutto da un albero.
-- MSK1/>D.
-- **E.** nessuna delle alternative precedenti è corretta.
+- **C.** È della stessa natura della forza che fa cadere un frutto da un albero.
+- **D.** È una forza di natura nucleare.
+- **E.** Nessuna delle alternative precedenti è corretta.
 
 **Topic:** [[Gravitation]], [[Newtonian Mechanics]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
-6) The moon is in orbit around the Earth due to a mutual attraction force acting on both
-The bodies, known as gravitational force, proposed by Isaac Newton. In relation to
-to this force, we can state that:
-Its magnitude is equal to the force with which the Sun attracts the Earth.
-- It depends only on the mass of the planets.
-It's the same kind of force that makes a fruit fall from a tree.
-- MSK1/>D is a force of nuclear nature.
-- **E.** none of the above alternatives is correct.
+6) The Moon is in orbit around the Earth due to a mutual attractive force acting on both.
+bodies, known as gravitational force, proposed by Isaac Newton. With regard to this force, we can state that:
+- **A.** Its magnitude is equal to that of the force with which the Sun attracts the Earth.
+- **B.** It depends only on the mass of the planets.
+- **C.** It is of the same nature as the force that causes a fruit to fall from a tree.
+- **D.** It is a force of a nuclear nature.
+- **E.** None of the preceding options is correct.
 
 **Topic:** [[Gravitation]], [[Newtonian Mechanics]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Answer:** **C**
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2006 · Fase 1 · 8ª serie — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/block"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2006 · Fase 1 · 8ª serie — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/block,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -438,6 +438,7 @@ Non c'è forza tra i corpi.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Risposta:** **D**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -456,10 +457,11 @@ It can be stated that in a module, the force A exerts on B is:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Answer:** **D**
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2006 · Fase 1 · 8ª serie — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2006 · Fase 1 · 8ª serie — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -530,6 +532,7 @@ III - L'oro flotta nel mercurio e si fonda nell'acqua.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Risposta:** **B**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -563,10 +566,11 @@ III - Gold floats in mercury and sinks in water.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Answer:** **B**
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2006 · Fase 1 · 8ª serie — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/planet"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2006 · Fase 1 · 8ª serie — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/planet,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -596,51 +600,41 @@ formação de estações durante o ano.
 
 <div class="qlang-split" data-lang="it"></div>
 
-9) Considerate le affermazioni seguenti relative all'insorgenza delle stazioni durante il periodo di
-anno.
-I  L'emergere di stazioni è dovuto al movimento della rotazione della Terra.
-II  Le stazioni sorgono solo a causa del movimento di traslazione della Terra.
-III  Le stazioni sorgono perché l'asse di rotazione della Terra è inclinato con
-il suo piano di traduzione.
-In relazione alle affermazioni precedenti, quale delle alternative di seguito rappresenta meglio la
-formazione delle stazioni durante l'anno.
-- **A.** solo l'affirmativo I è corretto.
-- **B.** solo l'affirmativo II è corretto.
-- **C.** solo l'affirmativo III è corretto
-- **D.** le affermazioni I e III sono corrette.
-- **E** nessuna delle affermazioni è corretta.
+9) Considerare le seguenti affermazioni relative alla comparsa delle stagioni durante il
+ano. I – La comparsa delle stagioni è dovuta al moto di rotazione della Terra. II – Le stagioni sorgono esclusivamente a causa del moto di rivoluzione della Terra. III – Le stagioni sorgono perché l'asse di rotazione della Terra è inclinato rispetto al suo piano di rivoluzione. Riguardo alle affermazioni precedenti, quale delle seguenti alternative rappresenta meglio la formazione delle stagioni nel corso dell'anno?
+- **A.** Solo l'affermazione I è corretta.
+- **B.** Solo l'affermativa II è corretta.
+- **C.** Solo l'affermativa III è corretta
+- **D.** Le affermazioni I e III sono corrette.
+- **E.** Nessuna delle affermazioni è corretta.
 
 **Topic:** [[Astrophysics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
-9) Consider the following statements relating to the emergence of seasons during the
-year.
-I  The emergence of seasons is due to the rotational motion of the Earth.
-II  The stations arise only due to the earth's translational motion.
-III  The stations arise because the Earth's axis of rotation is tilted with
-the relationship between your translation plan.
-In relation to the above statements which of the alternatives below best represents the
-the formation of seasons throughout the year.
-- **A** only the affirmative I is correct.
-- **B.** only affirmative II is correct.
-- **C.** only affirmative III is correct
-- **D** the affirmations I and III are correct.
-- **E** none of the affirmations is correct.
+9) Consider the statements below relating to the emergence of the seasons during the
+Statement I – The seasons arise due to the Earth's rotation. Statement II – The seasons arise solely due to the Earth's revolution. Statement III – The seasons arise because the Earth's axis of rotation is tilted relative to its orbital plane. With regard to the above statements, which of the following options best represents the formation of the seasons throughout the year?
+- **A.** Only statement I is correct.
+- **B.** Only statement II is correct.
+- **C.** Only statement III is correct
+- **D.** Statements I and III are correct.
+- **E.** None of the statements is correct.
 
 **Topic:** [[Astrophysics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Answer:** **C**
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2006 · Fase 1 · 8ª serie — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/projectile"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2006 · Fase 1 · 8ª serie — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/projectile,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -677,6 +671,7 @@ di questa pietra durante l'ascesa e la discesa:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Risposta:** **D**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -693,10 +688,11 @@ of this stone, during the ascent and descent:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Answer:** **D**
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2006 · Fase 1 · 8ª serie — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/planet"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2006 · Fase 1 · 8ª serie — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/planet,topic/gravitation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -737,6 +733,7 @@ quanto sulla Terra.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Risposta:** **A**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -755,10 +752,11 @@ as on Earth.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Answer:** **A**
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2006 · Fase 1 · 8ª serie — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2006 · Fase 1 · 8ª serie — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -797,6 +795,7 @@ Una palla. Il foglio di carta massaggiato è arrivato prima al pavimento, perch�
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -814,10 +813,11 @@ A ball. The paper that was pulled down first, why?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Answer:** **C**
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="OBF 2006 · Fase 1 · 8ª serie — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="OBF 2006 · Fase 1 · 8ª serie — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -856,27 +856,28 @@ durata delle lezioni di questo giorno al college era:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Risposta:** **E**
 
 <div class="qlang-split" data-lang="en"></div>
 
-13) A school's classes start at 7.30am every day. On a certain day
-The clock was malfunctioning and the end signal sounded at 1:15:20 p.m. A
-The duration of the classes on this day at the college was:
-- MSK1/> 6h 15min 20s.
-- MSK1/> 6h 45min 20s.
-- MSK1/C. Exactly 6 hours.
-- MSK1/> 5h 45min 40s.
-- MSK1/> 5h 45min 20s.
+13) The classes at a school start at 7:30 a.m. every day. On a particular day, the
+The clock malfunctioned, and the end signal sounded at 13:15:20. The duration of the classes at the school on that day was:
+- **A.** 6h 15min 20s.
+- **B.** 6h 45min 20s.
+- **C.** Exactly 6 hours.
+- **D.** 5h 45min 40s.
+- **E.** 5h 45min 20s.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Answer:** **E**
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="OBF 2006 · Fase 1 · 8ª serie — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="OBF 2006 · Fase 1 · 8ª serie — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -913,6 +914,7 @@ se si tratta di un'incidenza, è corretto affermare che la forza che il carro es
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Risposta:** **D**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -929,10 +931,11 @@ In the event of a collision, it is correct to state that the force exerted by th
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Answer:** **D**
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="OBF 2006 · Fase 1 · 8ª serie — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="OBF 2006 · Fase 1 · 8ª serie — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -971,6 +974,7 @@ Spesa da B a C.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -988,10 +992,11 @@ expenditure from B to C.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Answer:** **C**
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="OBF 2006 · Fase 1 · 8ª serie — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="OBF 2006 · Fase 1 · 8ª serie — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1017,34 +1022,41 @@ representa o movimento corpo descrito pela equação horária anterior.
 
 <div class="qlang-split" data-lang="it"></div>
 
-16) Un corpo in movimento uniforme può essere descritto dalla funzione oraria: $s(t)=4t$,
-dove s rappresenta la posizione del corpo e t il tempo, entrambi misurati in unità del sistema
-Il numero di persone che si trovano in questo paese è di circa un milione di persone. Indicare quale delle alternative di seguito sia meglio
-rappresenta il movimento del corpo descritto dall'equazione oraria precedente.
-- **A.** il corpo parte ($t=0$) dalla provenienza ($s=0$) del percorso.
-- **B.** la velocità media del corpo è di 4m/s.
-- **C** in $t=2$s il corpo è a 8 m dall'origine.
-- **D** in $t=4$s il corpo è a 16 m dall'origine.
-- **E.** tutte le alternative precedenti sono corrette.
+16) Un corpo in moto uniforme può essere descritto dalla legge oraria: $s(t)=4t$,
+Dove s rappresenta la posizione del corpo e t il tempo, entrambi misurati in unità del Sistema Internazionale (metri e secondi). Indichi quale delle alternative sottostanti rappresenta meglio il moto del corpo descritto dall'equazione oraria precedente.
+- **A.** o corpo parte ($t=0$) ha origine ($s=0$) da traiettoria.
+- **B.** La velocità media del corpo è di 4 m/s.
+- **C.** em $t=2$s o il corpo è a 8 m dall'origine.
+- **D.** em $t=4$s o il corpo è a 16 m dall'origine.
+- **E.** Tutte le alternative precedenti sono corrette.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Risposta:** **E**
 
 <div class="qlang-split" data-lang="en"></div>
 
-16) A body in uniform motion can be described by the time function: $s(t)=4t$, where s represents the position of the body and t the time, both measured in international system units (meters and seconds). Indicate which of the alternatives below best represents the motion of the body described by the previous time equation.
-- **A.** the body starts ($t=0$) from the origin ($s=0$) of the trajectory.
-- **B.** the average velocity of the body is 4m/s.
-- **C.** at $t=2$s the body is 8m from the origin.
-- **D.** at $t=4$s the body is 16m from the origin.
-- **E.** all the previous alternatives are correct.
+16) A body in uniform motion can be described by the time-dependent function: $s(t)=4t$,
+Where s represents the position of the body and t represents time, both measured in International System of Units (meters and seconds). Indicate which of the options below best represents the motion of the body described by the preceding equation of motion.
+- **A.** The body part ($t=0$) starts from the origin ($s=0$) of the trajectory.
+- **B.** The average speed of the body is 4 m/s.
+- **C.** In $t=2$s, the body is 8 m from the origin.
+- **D.** In $t=4$s, the body is 16 m from the origin.
+- **E.** All of the preceding options are correct.
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Answer:** **E**
 
 
 
-<span class="atom-split" id="q17" data-atom="q17" data-title="OBF 2006 · Fase 1 · 8ª serie — Quesito 17" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q17" data-atom="q17" data-title="OBF 2006 · Fase 1 · 8ª serie — Quesito 17" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1073,10 +1085,8 @@ e) 125 km/h.
 
 <div class="qlang-split" data-lang="it"></div>
 
-17) Una vettura da corsa percorre una pista che ha la forma di un quadrato con
-12 chilometri di lato. Il primo lato è percorso a una velocità scalare media di 120 km/h,
-Il secondo e il terzo a 240 km/h e il quarto a 120 km/h. Qual è la velocità media della macchina
-percorrendo il perimetro del quadrato:
+17) Un'auto da corsa percorre una pista che ha la forma di un quadrato con
+12 km di lato. Il primo lato viene percorso a una velocità scalare media di 120 km/h, il secondo e il terzo a 240 km/h e il quarto a 120 km/h. Qual è la velocità media dell'auto nel percorrere il perimetro del quadrato:
 a) 100 km/h.
 
 b) 150 km/h.
@@ -1095,10 +1105,8 @@ e) 125 km/h.
 
 <div class="qlang-split" data-lang="en"></div>
 
-17) A race car runs on a track that is shaped like a square with
-12 miles to the side. The first side is travelled at an average speed of 120 km/h,
-The second and third at 240 km/h and the fourth at 120 km/h. What is the average speed of the car
-When crossing the perimeter of the square:
+17) A racing car travels around a track that is shaped like a square with
+12 km per side. The first side is covered at an average speed magnitude of 120 km/h, the second and third at 240 km/h, and the fourth at 120 km/h. What is the average speed of the car as it travels around the perimeter of the square:
 a) 100 km/h.
 
 b) 150 km/h.
@@ -1117,7 +1125,7 @@ e) 125 km/h.
 
 
 
-<span class="atom-split" id="q18" data-atom="q18" data-title="OBF 2006 · Fase 1 · 8ª serie — Quesito 18" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q18" data-atom="q18" data-title="OBF 2006 · Fase 1 · 8ª serie — Quesito 18" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1158,6 +1166,7 @@ Indicare l'alternativa corretta rispetto all'interpretazione del grafico precede
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Risposta:** **A**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -1176,10 +1185,11 @@ Please indicate the correct alternative to the interpretation of the previous ch
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Answer:** **A**
 
 
 
-<span class="atom-split" id="q19" data-atom="q19" data-title="OBF 2006 · Fase 1 · 8ª serie — Quesito 19" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q19" data-atom="q19" data-title="OBF 2006 · Fase 1 · 8ª serie — Quesito 19" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1207,11 +1217,8 @@ automóveis?
 
 <div class="qlang-split" data-lang="it"></div>
 
-19) Due auto A e B, entrambe con movimento uniforme, percorrono una trajectoria
-Rettinatura come mostrato nella figura seguente. Em $t=0$s, suas posições na trajetória são
-A e B, rispettivamente. Le velocità scalari nello stesso senso sono rispettivamente
-$V_A = 50$m/s e $V_B = 30$m/s. A che punto della tragittoria si troverà l'incontro tra i due
-Automobili?
+19) Due automobili A e B, entrambe in moto uniforme, percorrono una traiettoria
+La traiettoria è rettilinea, come mostra la figura seguente. In $t=0$s, le loro posizioni sulla traiettoria sono rispettivamente A e B. Le velocità scalari nello stesso verso sono rispettivamente $V_A = 50$ m/s e $V_B = 30$ m/s. In quale punto della traiettoria avverrà l'incontro dei due automobili?
 
 - **A.** 200m.
 - **B.** 225m.
@@ -1224,14 +1231,12 @@ Automobili?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Risposta:** **D**
 
 <div class="qlang-split" data-lang="en"></div>
 
-19) Two cars A and B, both moving uniformly, travel on a trajectory
-the retina as shown in the figure below. Em $t=0$s, suas posições na trajetória são
-A and B respectively. The scalar velocities in the same direction are respectively
-$V_A = 50$m/s e $V_B = 30$m/s. At what point in the trajectory will the two meet
-- What about cars?
+19) Two cars, A and B, both in uniform motion, travel along a path
+rectilinear, as shown in the following figure. In $t=0$s, their positions on the path are A and B, respectively. Their scalar speeds in the same direction are $V_A = 50$ m/s and $V_B = 30$ m/s, respectively. At which point on the path will the two cars meet?
 
 - **A.** 200m.
 - **B.** 225m.
@@ -1244,10 +1249,11 @@ $V_A = 50$m/s e $V_B = 30$m/s. At what point in the trajectory will the two meet
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Answer:** **D**
 
 
 
-<span class="atom-split" id="q20" data-atom="q20" data-title="OBF 2006 · Fase 1 · 8ª serie — Quesito 20" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q20" data-atom="q20" data-title="OBF 2006 · Fase 1 · 8ª serie — Quesito 20" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1340,20 +1346,20 @@ Para uso do Professor – Total de acertos_________________
 
 <div class="qlang-split" data-lang="it"></div>
 
-20) Un treno merci lungo 240 m, che ha una velocità costante di
-20 m/s, impiega 30 s per attraversare completamente un tunnel. La lunghezza del tunnel è:
-- **A.** 160 m.
-- **B.** 200 m.
-- **C.** 240 m.
-- **D.** 300 m.
-- **E.** 360 m.
+20) Un treno merci lungo 240 m, che ha la velocità costante di
+20 m/s, impiega 30 s per attraversare completamente una galleria. La lunghezza della galleria è di:
+- **A.** 160m.
+- **B.** 200m.
+- **C.** 240m.
+- **D.** 300m.
+- **E.** 360m.
 Olimpiade Brasiliana di Fisica 2006
 
-FOGLIO RISPOSTE 1a FASE – 8a serie
+FOGLIO DELLE RISPOSTE 1ª FASE – 8ª classe
 
-COMPILARE IN STAMPATELLO
+COMPILARE A STAMPATELLO
 
-Nome_______________________________________________________Classe_____________
+Nome_______________________________________________________Serie_____________
 
 Scuola________________________________________________________________________
 
@@ -1363,17 +1369,11 @@ Comune__________________________________________Stato______________________
 
 Firma______________________________________________
 
-Nota- Leggere attentamente le istruzioni nel fascicolo delle domande prima di iniziare a compilare questo foglio.
+Obs- Leggi attentamente le istruzioni presenti nel quaderno delle domande prima di iniziare a compilare questo foglio.
 
- Alternativa
+Alternativa
 
-Quesito
-A
-B
-C
-D
-E
-1
+Domanda A B C D E 1
 
 2
 
@@ -1413,24 +1413,31 @@ E
 
 20
 
-Per uso del Docente – Totale delle risposte corrette_________________
+Per l'uso del Professore – Totale di risposte corrette_________________
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Risposta:** **E**
 
 <div class="qlang-split" data-lang="en"></div>
 
-20) A freight train 240m long, which has a constant speed of
-20m/s, takes 30s to completely cross a tunnel. The length of the tunnel is:
+20) A freight train 240 m long, which has a constant speed of
+20 m/s; it takes 30 s to traverse a tunnel completely. The length of the tunnel is:
 - **A.** 160m.
 - **B.** 200m.
 - **C.** 240m.
 - **D.** 300m.
 - **E.** 360m.
-Brazilian Physics Olympiad 2006
+2006 Brazilian Physics Olympiad
 
-ANSWER SHEET 1st PHASE – 8th grade
+ANSWER SHEET, 1ST PHASE – 8TH GRADE
 
-FILL IN WITH BLOCK LETTERS
+Fill in in block letters
 
-Name_______________________________________________________Grade_____________
+Name_______________________________________________________Series_____________
 
 School________________________________________________________________________
 
@@ -1440,17 +1447,11 @@ Municipality__________________________________________State_____________________
 
 Signature______________________________________________
 
-Note- Read the instructions in the question booklet carefully before starting to fill out this sheet.
+Note: Read the instructions in the question booklet carefully before beginning to fill out this sheet.
 
- Alternative
+Alternative
 
-Question
-A
-B
-C
-D
-E
-1
+Question A B C D E 1
 
 2
 
@@ -1490,4 +1491,11 @@ E
 
 20
 
-For the Teacher's use – Total correct answers_________________
+For Teacher Use – Total Number of Correct Answers_________________
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Answer:** **E**

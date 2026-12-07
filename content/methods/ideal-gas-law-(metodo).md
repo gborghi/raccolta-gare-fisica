@@ -5,8 +5,6 @@ concept_id: method_ideal_gas_law
 tags:
   - graph/method
 ---
-<img class="concept-icon" src="../static/concept-icons/ideal-gas-law-metodo.svg" alt="" loading="lazy">
-
 
 
 *Method* — **961** problemi/quesiti.

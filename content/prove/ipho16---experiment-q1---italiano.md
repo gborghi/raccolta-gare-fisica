@@ -59,35 +59,35 @@ tags:
 
 <div class="qlang-split" data-lang="en"></div>
 
-1. Lead sheet coated with graphite
+1. Graphite-coated conductive sheet
 
 <!--fig:start-->
-The test results shall be presented in accordance with the following formula:
+**p.2** — Additional instrumentation for the experiment
 ![[_attachments/IPhO16 - Experiment Q1 - Italiano/IPhO16 - Experiment Q1 - Italiano_p2_f1.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-The following table shows the results of the tests:
+**p.4** — 4-point probe circuit diagram 4PP
 ![[_attachments/IPhO16 - Experiment Q1 - Italiano/IPhO16 - Experiment Q1 - Italiano_p4_f2.png]]
 <!--fig:end-->
 
 <!--fig:start-->
- Three-dimensional conductive rod, resistive rho
+**p.6** — Three-dimensional conductive bar, resistivity rho
 ![[_attachments/IPhO16 - Experiment Q1 - Italiano/IPhO16 - Experiment Q1 - Italiano_p6_f4.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-Other, of a kind used for the manufacture of goods of heading 8406
+**p.6** — Two-dimensional conducting lamina, sheet resistivity
 ![[_attachments/IPhO16 - Experiment Q1 - Italiano/IPhO16 - Experiment Q1 - Italiano_p6_f5.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.8**  Contact sample, configurations (a) and (b)
+**p.8** — Sample with contacts, configurations (a) and (b)
 ![[_attachments/IPhO16 - Experiment Q1 - Italiano/IPhO16 - Experiment Q1 - Italiano_p8_f6.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-The sample shall be measured in accordance with the following formula:
+**p.10** — Van der Pauw measurement setup for the sample
 ![[_attachments/IPhO16 - Experiment Q1 - Italiano/IPhO16 - Experiment Q1 - Italiano_p10_f7.png]]
 <!--fig:end-->
 
@@ -406,188 +406,27 @@ Nell’industria dei semi
 
 <div class="qlang-split" data-lang="en"></div>
 
-5. Other, of a width of not more than 15 mm
-Important precautions
-• The silicon wafer provided can be easily broken if it falls or is folded . I 'm not .
-touch or scratch the polished metal surface.
-Instructions
-• In the experiment, the signal generator is used as a continuous voltage source. In
-This mode , the signal generator gives a constant voltage output between the voltage input
-(5) and land acquisition GND (7) . The numbers refer to the photograph shown in the instructions for
-general character.
-• The voltage (range: 0-5 V) can be adjusted with the left power meter labeled adjust
-voltage (3) using the screwdriver .
-• When performing this experiment, make sure that the signal generator section that
-The speaker driver is off, using the switch (8). This can be achieved by measuring the voltage between the speaker amplitude monitor socket (6) and the ground GND socket (7). If the pilot part
-The speaker is off, the voltage between the two sockets is zero.
-Experiments
-Italian (Italy)
-Q1-3
-Experiments
-Italian (Italy)
-Q1-4
-Part A. Measurements with the four-point probe (4PP) (1.2 points)
-For accurate measurement of the resistivity of a sample, the contacts used for measuring the voltage
-and the contacts used to inject the current must be separated .
-This technique is called four-point-probe technique (4PP) (four-point probe technique). The four
-The contact is arranged in a symmetrical geometry that is as simple as possible: the current enters the
-sample through one of the external contacts (called source), then flow over all possible paths
-In the sample and out through the other contact (harvest). In the middle, the voltage is measured on
-a certain path length on the sample
-It all becomes pretty simple if we have a symmetric configuration, that is, with the same distance from all the contacts and contacts in the center of the sample, as shown in the following diagram:
-V
-+_
-Other
-I
-I 'm in touch .
-Sample
-I 'm in touch .
-s
-s
-s
-The Irispectus curve to represents the $I-Vdel$ sample characteristic and allows the determination of the
-the resistance of this segment of the sample. We will only use 4PP in the following. For starters,
-We'll use the linear equidistant arrangement of four of the eight probes (contacts) shown in the photo.
-Figure 2: Acrylic glass disc for 4PP measurement with four rubber feet and eight
-contact or probe.
-For the following measurement, use the entire sheet of lead paper.
-Experiments
-Italian (Italy)
-Q1-5
-Important information for all of the following measures:
-• The long side of the sheet is the reference side. The four probes must be aligned.
-parallel to this side.
-• Be careful not to use the brown back of the paper, but the coated (black) side! You can
-mark the correct orientation with coloured stickers.
-• Check that there are no holes or cuts in the paper.
-• For these measures, place the contacts as close as possible to the centre of the sample.
-• Press contacts with sufficient force to ensure good contact for each of them. I
-plastic feet must touch the surface.
+5. Colored stickers
+Important Precautions • The supplied silicon wafer can be easily broken if dropped or if bent. Do not touch or scratch the shiny metallic surface. Instructions • In the experiment, the signal generator is used as a DC voltage source. In this mode, the signal generator outputs a constant voltage between the voltage terminal (5) and the GND ground terminal (7). The numbers refer to the photograph shown in the general instructions. • The voltage (range: 0–5 V) can be adjusted with the left potentiometer labeled adjust voltage (3) using the screwdriver. • When carrying out this experiment, make sure that the section of the signal generator that drives the speaker is switched off using switch (8). This can be verified by measuring the voltage between the speaker amplitude monitor terminal (6) and the GND ground terminal (7). If the part that drives the speaker is switched off, the voltage between the two terminals is zero. Experiment Italiano (Italy) Q1-3 Experiment Italiano (Italy) Q1-4 Part A. Measurements with the four-point probe (Four-point-probe-4PP) (1.2 points) To measure the resistivity of a sample accurately, the contacts used for voltage measurement and the contacts used to inject current must be separated. This technique is called the four-point-probe technique (4PP) (four-point probe technique). The four contacts are arranged in the simplest possible symmetric geometry: the current I enters the sample through one of the outer contacts (called the source), then flows along all possible paths within the sample and exits through the other contact (the sink). In between, the voltage V is measured over a certain path length s on the sample. Everything becomes fairly simple if we have a symmetric configuration, that is, with the same spacing s between all the contacts and the contacts at the center of the sample, as shown in the following diagram: V +_ Battery I Rcontact Sample Rcontact s s s The curve of I versus V represents the $I-Vdel$ characteristic of the sample and makes it possible to determine the resistance of this segment of the sample. In what follows, we will use only the 4PP technique. To begin with, we will use the linear equidistant arrangement of four of the eight probes (contacts) indicated in the photograph. Figure 2: Acrylic glass disc for 4PP measurement, with the four rubber feet and the eight contacts or probes. For the following measurement, use the entire sheet of conductive paper. Experiment Italiano (Italy) Q1-5 Important instructions for all the following measurements: • The long side of the paper sheet is the reference side. The four probes must be aligned parallel to this side. • Make sure to use the coated (black) side, not the brown back side of the paper! The correct orientation can be marked with colored stickers. • Check that there are no holes or cuts in the paper. • For these measurements, position the contacts as close as possible to the center of the sample. • Press the contacts with enough force to ensure good contact for each one. The plastic feet must touch the surface.
 A.1
-Measurement with the four-point probe (4PP): Measurement of the potential difference
-On a segment of length without current function I which passes along
-the segment. Take at least four values in total, make a table of the difference
-of potential V to current Inel Graph A.1.
-0.6pt
+Measurement using the four-point probe (4PP): measure the potential difference Vs across a segment of length s as a function of the current I flowing along the segment. Take at least 4 values in total, and create a table of the potential difference Vr versus the current I in Graph A.1. 0.6pt
 A.2
-Determine the resistance R=V
-The data can be obtained from Chart A.1.
-0.2pt
+Determine the resistance R = V / I, which can be obtained from Graph A.1. 0.2 pt
 A.3
-Use Graph A.1 to determine the uncertainty $\Delta Rsul$ value of R in the measurement
-with 4PP technique
-0.4pt
-Experiments
-Italian (Italy)
-Q1-6
-Part B. Laminated resistivity (0.3 points)
-Resistivity $\rho$ is a property of the material through which the resistance can be calculated
-of a three-dimensional sample of given dimensions and geometry.
-Here we consider a bar of length l, width w and thickness t:
-l
-w
-t
-$\rho$
-I
-The electrical resistance R of the three-dimensional conductor shown above is given by:
-R= R3D = $ρ\cdot$
-l
-$w\cdot t$
-(1)
-On the same basis, the resistance of a two-dimensional conductor of $t\ll we t\lll$ thickness can be defined.
-l
-w
-t
-$\rho☐$
-R= R2D = $ρ□\cdot l$
-w,
-(2)
-using the laminar resistivity $\rho□≡\rho/t$ (rho box). Its unit is given in Ohm: $[\rho□]=1 \Omega$.
-I'm not sure. 2 is valid only for a homogeneous current density and a constant potential on
-normal sections of the driver. In the case of pointed contact on a surface, this does not hold.
-The resistance of the sheet is related to the resistance in this case by the
-report
-ρ□=
-π
-ln(2) $\cdot R$
-(3)
-for l, $w\gg t$.
+Use Graph A.1 to determine the uncertainty $\Delta Rsul$ of the value of R in the measurement using the 4PP 0.4pt Experiment Italiano (Italy) Q1-6 Part B technique. Sheet resistivity (0.3 points) The resistivity $\rho$ represents a material property by means of which the resistance of a three-dimensional sample with given dimensions and geometry can be calculated. Here we consider a bar of length l, width w, and thickness t: l w t $\rho$ I The electrical resistance R of the three-dimensional conductor shown above is given by: R= R3D = $ρ\cdot$ l $w\cdot t$ (1) On the same basis, the resistance of a two-dimensional conductor of thickness $t\ll we t\lll$ l w t $\rho☐$ can be defined as R= R2D = $ρ□\cdot l$ w, (2), using the sheet resistivity $\rho□≡\rho/t$ ("rho box"). Its unit is given in ohms: $[\rho□]=1 \Omega$. Important: Eq. 2 is valid only for a uniform current density and a constant potential across the cross-sections normal to the conductor. In the case of a point contact on a surface, this does not hold. Instead, it can be shown that, in this case, the resistivity of the sheet is related to the resistance by the relation ρ□= π ln(2) $\cdot R$ (3) for l, $w\gg t$.
 B.1
-The laminar resistivity ρ□ of the sheet is calculated using the 4PP measures shown in
-Part A. Chiameremo questo particolare valore come $ρ\infty(e R\infty la$ resistenza
-measured in Part A) because the sample size of the sheet
-The whole is much larger than the space between the contacts s: l, $w\gg s$.
-0.3pt
-Experiments
-Italian (Italy)
-Q1-7
-Experiments
-Italian (Italy)
-Q1-8
-Part C. Measurements for different sample sizes (3.2 points)
-So far the finite dimensions of the sample w and l have not been taken into account. If the sample
-If the voltage is maintained constant, it can lead to less current.
-The voltage between the two point-form contacts (white circles), the current flows over all possible paths that
-The longer the curves are the smaller the curve is the smaller the curve.
-current as indicated by the thickness of the lines. For a small sample (b) and with the same difference
-The total current decreases because there are fewer possible paths. So the resistance
-measured shall be greater:
+Calculate the sheet resistivity ρ□ of the sheet from the 4PP measurements seen in Part A. We will call this particular value $ρ\infty(e R\infty la$, the resistance measured in Part A), because the dimensions of the sample consisting of the entire sheet are much larger than the spacing between the contacts s: l, $w\gg s$. 0.3pt Experiment Italiano (Italy) Q1-7 Experiment Italiano (Italy) Q1-8 Part C. Measurements for Different Sample Sizes (3.2 points) So far, the finite dimensions w and l of the sample have not been taken into account. If the sample becomes smaller, less current may flow if the voltage is kept constant: when a voltage is applied between the two point contacts (white circles), current flows along all possible non-intersecting paths, as shown by the curves in the figure; the longer the curves, the smaller the current, as indicated by the thickness of the lines. For a small sample (b) and with the same potential difference, the total current decreases because there are fewer possible paths. Thus, the measured resistance will be greater:
 (a)
 (b)
-The laminar resistivity does not change according to the sample size. So to convert the resistance measure to the resistance measure, using equation 3, you have to introduce a correction factor
-f(w/s):
-ρ□=
-π
-ln(2) $\cdot R(w/s$)
-f(w/s) .
-(4)
-For a length sample $l\gg sil$ the f-factor depends only on the w/sed ratio greater than 1:
-f(w/s) $\geq1$. We simply focus on the dependence on width and we only make sure that we are
-the sample is long enough to be measured. Let's assume that the value is close to that.
-corrected ρ□ for large sizes:
-R(w/s) = $R\infty\cdot f(w/s$)
-with
-$f(w/s\to\infty$) $\to1.0$.
-(5)
+The sheet resistivity does not vary with the sample size. Thus, to convert the resistance measurement to a resistivity measurement using Equation 3, a correction factor f(w/s) must be introduced: ρ□= π ln(2) $\cdot R(w/s$) f(w/s) . (4) For a sample of length $l\gg sil$, the factor f depends only on the w/s ratio and is greater than 1: f(w/s) $\geq1$. For simplicity, we focus on the dependence on the width w, ensuring only that the sample is long enough to perform the measurement. We assume that the value approaches the correct value ρ□ for large dimensions: R(w/s) = $R\infty\cdot f(w/s$) with $f(w/s\to\infty$) $\to1.0$. (5)
 C.1
-Using the 4PP method, measure the resistance and R(w, s) by 4 values w/speed ranging from 0.3 to 5.0 and record your results in Table C.1. Make sure that the
-length of the sample greater than 5 times the distance between the probes: l> 5s
-The length of the sample is always taken along the same side (that is, the length of the sample is always taken along the same side).
-length) of the paper.
-For each w/smix value the difference in potential for 4 different values of
-current and calculates the average resistance R(w/s) from the 4 measurements. Put your results in .
-in Table C.1.
-3.0pt
+Using the 4PP method, measure the resistance R(w, s) for 4 values of w/s in the interval from 0.3 to 5.0, and record your results in Table C.1. Ensure that the sample length is greater than 5 times the probe spacing: l > 5s, and that the sample length l is always measured along the same side (the longer side) of the sheet of paper. For each value of w/s, measure the potential difference for 4 different current values and calculate the average resistance R(w/s) from the 4 measurements. Enter your results in Table C.1. 3.0pt
 C.2
-Calculate f(w/s) for each of these measures
-0.2pt
-Experiments
-Italian (Italy)
-Q1-9
-Part D. Geometric correction factor: scaling law (1.9 points).
-It was seen in Part C that the measured resistivity depends on the ratio of sample width
-and the distance between the w/s probes. Based on the data in Part C, we choose the following function:
-Generic to describe data in the measurement range:
-General fit function:
-f(w/s) = 1.0 + $a\cdot(w$
-s)
-b
-(6)
-Note that for high values of w/s, f(w/s) must be equal to 1.0.
+Calculate f(w/s) for each of these measurements: 0.2 pt Experiment Italiano (Italy) Q1-9 Part D. Geometric correction factor: scaling law (1.9 points). In Part C, it was seen that the measured resistivity depends on the ratio of the sample width to the probe spacing, w/s. Starting from the data acquired in Part C, we choose the following generic function to describe the data within the measurement range: Generic fitting function: f(w/s) = 1.0 + $a\cdot(w$ s) b (6). Note that for high values of w/s, f(w/s) must equal 1.0.
 D.1
-For the purpose of making the curve fit using the Eq. 6 and data f(w/s), taken
-In Part C, choose the most appropriate chart paper (linear Chart D.1a,
-semi-logarithmic Graph D.1b, or log-log Graph D1.c) to represent
-The data.
-1.0pt
+In order to fit the curve using Eq. 6 and the f(w/s) data taken from Part C, choose the most appropriate graph paper (linear Graph D.1a, semi-logarithmic Graph D.1b, or log-log Graph D1.c) to represent the data. 1.0pt
 D.2
-Subtract parameters a and b from your fit.
-0.9pt
-Experiments
-Italian (Italy)
-Q1-10
-Part E. The silicon wafer and the van der Pauw method (3.4 points)
-In the seed industry
+Derive parameters a and b from your fit. 0.9pt Experiment Italiano (Italy) Q1-10 Part E. The silicon wafer and the van der Pauw method (3.4 points) In the semiconductor industry
 
 **Topic:** [[Circuits]], [[Electrostatics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Curve Fitting (metodo)|Curve Fitting]], [[Error Propagation (metodo)|Error Propagation]]

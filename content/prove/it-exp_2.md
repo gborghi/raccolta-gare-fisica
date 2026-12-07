@@ -143,137 +143,137 @@ dove $m$ è l'ordine di diffrazione e $d$ è la distanza tra le fenditure del re
 **Topic:** [[Fluid Mechanics]], [[Geometric Optics]], [[Newtonian Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Ray Tracing (metodo)|Ray Tracing]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Error Propagation (competenza)|Error Propagation]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Cylinder (object)|Cylinder]], [[Screen (object)|Screen]], [[Diffraction Grating (object)|Diffraction Grating]], [[Mirror (object)|Mirror]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Cylinder (object)|Cylinder]], [[Screen (object)|Screen]], [[Diffraction Grating (object)|Diffraction Grating]], [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1VGN1yAdRsD-t4AGiU8bbD2VtY1lrmtAt/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**LIQUIDO IN ROTAZIONE**
+**LIQUID IN ROTATION**
 
-*IPhO 2001 — Gara Sperimentale — Sabato 30 giugno 2001*
+*IPhO 2001 — Experimental Competition — Saturday, 30 June 2001*
 
 This experiment consists of three main parts:
 
-1. Study of the surface profile of the rotating liquid and determination of gravitational acceleration.
-2. Study of the rotating fluid as an optical system.
+1. Study of the profile of the surface of a rotating liquid and determination of the acceleration due to gravity.
+2. Study of the rotating liquid as an optical system.
 3. Determination of the refractive index of the liquid.
 
-When a cylindrical container filled with liquid rotates around the vertical axis passing through its center, with a constant angular velocity $\omega$, the surface of the liquid becomes parabolic. At equilibrium, the tangent to the surface at the point $P(x,y)$ forms an angle $\alpha$ with the horizontal, such that
+When a cylindrical container filled with liquid rotates about the vertical axis passing through its center at a constant angular velocity $\omega$, the liquid surface becomes parabolic. At equilibrium, the tangent to the surface at point $P(x,y)$ makes an angle $\alpha$ with the horizontal, such that
 
 $$\tan\alpha = \frac{\omega^2 x}{g}, \quad (1)$$
 
-where $R$ is the container radius and $g$ is the acceleration of gravity.
+where $R$ is the radius of the container and $g$ is the acceleration due to gravity.
 
 It can be shown that, for $\omega < \omega_{\max}$ (where $\omega_{\max}$ is the speed at which the center of the liquid reaches the bottom), for
 
 $$x = x_0 = \frac{R}{\sqrt{2}} \quad (2)$$
 
-si ha che $y(x_0) = h_0$, cioè l'altezza del liquido è la stessa come se il liquido non rotasse.
+It follows that $y(x_0) = h_0$, that is, the height of the liquid is the same as if the liquid were not rotating.
 
 The profile of the rotating liquid is a parabola described by the equation
 
 $$y = y_0 + \frac{\omega^2}{2g}\,x^2, \quad (3)$$
 
-where the summit is in $V(0,\,y_0)$ and the fire is in $F\!\left(0,\,y_0+C\right)$. The parallel light rays to the symmetry axis (optical axis) reflected from the parabolic surface shall be focused at $F$.
+where the vertex is at $V(0,\,y_0)$ and the focus is at $F\!\left(0,\,y_0+C\right)$. The light rays parallel to the axis of symmetry (optical axis), reflected by the parabolic surface, are focused at the point $F$.
 
 ---
 
-**Appliance and material available**
+**Equipment and Materials Available**
 
-- A cylindrical rigid plastic container containing liquid glycerin. Millimeter scales shall be applied to the bottom and to the walls of the container.
-- A rotating platform powered by a small engine powered by a variable voltage, which controls the angular velocity.
-- A transparent horizontal screen on which transparent or semi-transparent millimeter stairs can be supported. The position of the screen can be adjusted either vertically or horizontally.
-- A laser mounted on a support. The position of the laser can be adjusted. The laser head can be changed.
-- Additional laser test (produces a divergent beam of a well defined shape instead of a narrow beam).
-- A reel.
-- A highlighted pin.
-- A timepiece.
-- Diffraction lattice, with 500 or 1000 lines/mm.
-- It's a level of air bubble.
-- Protective glasses.
+- A cylindrical rigid plastic container holding liquid glycerin. Millimetre scales are applied to the bottom and walls of the container.
+- A rotating platform driven by a small motor powered by a variable voltage, which controls the angular velocity.
+- A horizontal transparent screen on which transparent or semi-transparent millimeter scales can be placed. The position of the screen can be adjusted both vertically and horizontally.
+- A laser mounted on a support. The position of the laser can be adjusted. The laser head can be replaced.
+- Additional laser head (produces a diverging beam of well-defined shape instead of a narrow beam).
+- A ruler.
+- A highlighter pen.
+- A stopwatch.
+- Diffraction grating, with 500 or 1000 lines/mm.
+- Bubble level.
+- Protective goggles.
 
-> **ICHTE NOTES:** Do not look directly at the laser beam. The laser light can be dangerous even when reflected from a bright surface. Use the provided glasses. Carefully handle the container with the glycerin. The rotating platform is already horizontal; use the bubble level only to horizontally position the screen. Change the speed gradually and wait for the liquid to reach equilibrium before performing the measurements.
+**IMPORTANT NOTES:** DO NOT LOOK DIRECTLY AT THE LASER BEAM. THE LASER LIGHT CAN BE DANGEROUS EVEN WHEN IT IS REFLECTED BY A GLOSSY SURFACE. USE THE PROVIDED GOGGLES. HANDLE THE CONTAINER WITH GLYCERIN CAREFULLY. THE ROTATING PLATFORM IS ALREADY SET HORIZONTALLY; USE THE SPIRIT LEVEL ONLY TO SET THE SCREEN HORIZONTALLY. CHANGE THE SPEED GRADUALLY AND WAIT FOR THE LIQUID TO REACH EQUILIBRIUM BEFORE TAKING MEASUREMENTS.
 
 ---
 
-Part 1 Determination of $g$ using a rotating liquid \[7,5 pt\]
+### PART 1 — Determination of $g$ Using a Rotating Liquid \[7.5 pt\]
 
-1. Show the equation (1).
+1. Prove Equation (1).
 2. Measure the height $h_0$ of the liquid in the container and the internal diameter $2R$ of the container.
-3. Put the screen between the light source and the container. Measure the $H$ distance between the screen and the rotating platform.
-4. Align the laser so that the beam points vertically downwards and hits the surface of the liquid at a distance $x_0 = R/\!\sqrt{2}$ from the center of the container.
-5. Slowly rotate the platform. Make sure the center of the rotating liquid does not touch the bottom of the container.
-6. It is known that at the distance $x_0 = R/\!\sqrt{2}$ the height of the liquid remains at the original value $h_0$ regardless of $\omega$. Using this fact and measuring the $\alpha$ angle of the surface for different values of $\omega$, run an experiment to determine gravitational acceleration $g$.
-7. It represents in the table the measured quantities and the calculated quantities for each $\omega$ value.
+3. Place the screen between the light source and the container. Measure the distance $H$ between the screen and the rotating platform.
+4. Align the laser so that the beam points vertically downward and strikes the liquid surface at a distance $x_0 = R/\!\sqrt{2}$ from the center of the container.
+5. Rotate the platform slowly. Make sure that the center of the rotating liquid does not touch the bottom of the container.
+6. It is known that, at the distance $x_0 = R/\!\sqrt{2}$, the liquid height remains at the original value $h_0$ regardless of $\omega$. Using this fact and measuring the angle $\alpha$ of the surface for different values of $\omega$, carry out an experiment to determine the gravitational acceleration $g$.
+7. Present in a table the measured and calculated quantities for each value of $\omega$.
 8. Draw the graph needed to calculate $g$.
 9. Calculate the value of $g$ and the corresponding experimental error.
-10. Riporta i valori $2R$, $x_0$, $h_0$, $H$, il valore sperimentale di $g$ e il suo errore sul foglio risposte.
+10. Record the values $2R$, $x_0$, $h_0$, $H$, the experimental value of $g$, and its error on the answer sheet.
 
 ---
 
-### Part 2  Optical system
+### PART 2 — Optical System
 
-In this part of the experiment, the rotating fluid will be treated like an optical system that forms an image. Since the curvature of the liquid surface varies with angular velocity, the focal length of this optical system depends on $\omega$.
+In this part of the experiment, the rotating liquid will be treated as an optical system that forms an image. Since the curvature of the liquid surface varies with the angular velocity, the focal length of this optical system depends on $\omega$.
 
-Determination of the focal length
+#### 2a) Determination of the focal length  \[5.5 pt\]
 
-1. Align the laser so that the beam is directed vertically downwards in the center of the container. It counters the point $P$ where the beam hits the screen: the straight line passing through this point and through the center of the container is the optical axis of this system.
-2. Since the surface of the liquid behaves like a parabolic mirror, any incident ray parallel to the optical axis will pass, after reflection, through the $F$ focus on the optical axis.
-3. Adjust the rotation speed so that the fire is on the screen. Measure the angular speed $\omega$ and the distance $H$ between the screen and the rotating plate.
+1. Align the laser so that the beam is directed vertically downward at the center of the container. Mark the point $P$ where the beam strikes the screen: the straight line passing through this point and the center of the container is the optical axis of this system.
+2. Since the liquid surface behaves like a parabolic mirror, every incident ray parallel to the optical axis will, after reflection, pass through the focus $F$ on the optical axis.
+3. Adjust the rotational speed so that the flame is on the screen. Measure the angular velocity $\omega$ and the distance $H$ between the screen and the rotating plate.
 4. Repeat the previous steps for different values of $H$.
-5. Returns the measured values for $2R$ and $h_0$ and the value of $\omega$ for each $H$ value on the reply sheet.
-6. Using an appropriate graph, find the relationship between focal length and angular velocity $\omega$. Put your data back on the answer sheet.
+5. On the answer sheet, record the measured values for $2R$ and $h_0$, and the value of $\omega$, for each value of $H$.
+6. With the help of an appropriate graph, find the relationship between the focal length and the angular velocity $\omega$. Record your data on the answer sheet.
 
-##### 2b) Image analysis
+#### 2b) Image Analysis  \[3.5 pts\]
 
-In this section, the properties of the "image" (which can be seen on the screen) produced by this optical system are analyzed.
+In this part, the properties of the "image" (what can be observed on the screen) produced by this optical system are analyzed.
 
-1. Remove the laser head by rotating it clockwise.
-2. He mounted the new head and turned it clockwise: the laser now produced a divergent beam of well-defined shape instead of a narrow beam.
-3. Adjusts the position of the laser so that the beam, almost vertical, is directed towards the center of the bottom of the container.
-4. On the horizontal screen, placed directly above the container, place a semi-transparent sheet of paper so that the beam of direct light does not hit the paper, but that the paper is hit by the reflected beam.
-5. Observe the size and orientation of the image produced by both the laser beam and the beam reflected by the fluid when it does not rotate.
-6. Rotate the liquid and gradually increase $\omega$ to the maximum possible, looking at the screen. The $\omega$ growth observes different frequency ranges where the image properties are distinctly different. To describe the observations, complete the table in the answer sheet by adding a row for each interval, using the following notations:
-- **Orientation** (in relation to the figure of the incident beam): Inverted = INV, Direct = ER
-- **Variation of size** to increase of $\omega$: Increase = I, Decrease = D, No Change = NC
-- Indicates if the screen is above or below the fire.
+1. Remove the laser head by rotating it counterclockwise.
+2. Install the new rotating head by turning it clockwise: the laser now produces a divergent beam with a well-defined shape instead of a narrow beam.
+3. Adjust the position of the laser so that the nearly vertical beam is directed toward the center of the bottom of the container.
+4. On the horizontal screen positioned immediately above the container, place a semi-transparent sheet of paper so that the direct beam of light does not strike the paper, but the reflected beam does strike the paper.
+5. Observe the size and orientation of the image produced both by the beam emerging from the laser and by the beam reflected from the liquid when the liquid is not rotating.
+6. Put the liquid into rotation and gradually increase $\omega$ up to the maximum achievable value while observing the screen. As $\omega$ increases, different frequency intervals are observed in which the image properties differ markedly. To describe the observations, complete the table in the answer sheet by adding a row for each interval, using the following notations:
+- **Orientation** (relative to the incident beam figure): Inverted = INV, Direct = ER
+- **Variation in dimensions** as $\omega$ increases: Increase = I, Decrease = D, No Change = NC
+- Indicates whether the screen is above or below the fire.
 
 ---
 
-The rate of refraction of the sample is calculated as follows:
+### PART 3 — Refractive Index \[3.5 pts\]
 
-In this part the refractive index of the liquid will be determined using a diffractive mesh. When a wavelength radiation $\lambda$ is perpendicular to a lattice, the maximum diffraction figures are observed at angles $\theta_m$ given by the report
+In this part, the refractive index of the liquid will be determined using a diffraction grating. When radiation with wavelength $\lambda$ strikes a grating perpendicularly, the maxima of the diffraction pattern are observed at angles $\theta_m$ given by the relation
 
 $$d\sin\theta_m = m\lambda, \quad (4)$$
 
-where $m$ is the order of diffraction and $d$ is the distance between the cracks of the reticulum.
+where $m$ is the diffraction order and $d$ is the distance between the slits of the grating.
 
-1. Use the lattice to determine the laser wavelength. Report the result on the reply sheet.
-2. Soak the mesh, positioning it vertically, in the centre of the container.
-3. It aligns the laser beam so that it enters the liquid through a wall of the container and hits the mesh perpendicularly.
-4. Observe the diffraction figure produced on a millimeter scale applied to the opposite wall of the container.
-5. Perform any length measurement required.
-6. Calcola l'indice di rifrazione $n$ del liquido usando le tue misure. (Ignorates the effect of the container on the path of light.)
-7. Report the result of your experiment on the answer sheet.
+1. Use the grid to determine the wavelength of the laser. Record the result on the answer sheet.
+2. Immerse the grid, positioning it vertically, in the center of the container.
+3. Align the laser beam so that it enters the liquid through a wall of the container and strikes the grating perpendicularly.
+4. Observe the diffraction pattern produced on a millimetre-scale ruler affixed to the opposite wall of the container.
+5. Perform each required length measurement.
+6. Calculate the refractive index $n$ of the liquid using your measurements. (Ignore the effect of the container on the light path.)
+7. Record the result of your experiment on the answer sheet.
 
 <!--fig:start-->
-**p.7** — Profilo parabolico del liquido rotante
+**p.7** — Parabolic profile of the rotating liquid
 ![[_attachments/IT-EXP_2/IT-EXP_2_p7_f1.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.8** — Dispositivo sperimentale laser schermo contenitore rotante
+**p.8** — Laser experimental setup, screen, rotating container
 ![[_attachments/IT-EXP_2/IT-EXP_2_p8_f2.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.9**  View from the top of the mesh submerged in the liquid
+**p.9** — Top view of the lattice immersed in the liquid
 ![[_attachments/IT-EXP_2/IT-EXP_2_p9_f3.png]]
 <!--fig:end-->
 
 **Topic:** [[Fluid Mechanics]], [[Geometric Optics]], [[Newtonian Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Ray Tracing (metodo)|Ray Tracing]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Error Propagation (competenza)|Error Propagation]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Cylinder (object)|Cylinder]], [[Screen (object)|Screen]], [[Diffraction Grating (object)|Diffraction Grating]], [[Mirror (object)|Mirror]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Cylinder (object)|Cylinder]], [[Screen (object)|Screen]], [[Diffraction Grating (object)|Diffraction Grating]], [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1VGN1yAdRsD-t4AGiU8bbD2VtY1lrmtAt/view)

@@ -161,137 +161,39 @@ massa degli atomi sia uguale a 87 uni
 
 <div class="qlang-split" data-lang="en"></div>
 
-Theory
-Q3-1
-Italian (Italy)
-Particles and waves (10 points)
-One of the central concepts of quantum mechanics states that every particle can be described
-Like a wave and vice versa. In this problem, we will rely on this notion and only on some
-Other basic prerequisites for exploring a selection of quantum phenomena covering the two distinct
-The type of particles in the micro-world: fermions and bosons.
-Part A. Quantum particle in a box (1.4 points)
-Consider a mass particle m that moves into a one-dimensional potential hole, where
-Its potential energy V(x) is given by
-V(x) = {0,
-0 $\leq x\leq L$;
-$\infty$,
-x< 0 o x> L.
-(1)
-Whereas the classical particle can move at such a potential with any kinetic energy, for the
-Quantum particles are only allowed to have certain discrete levels of positive energy. In any
-of such permitted states, the particle can be described as a de Broglie stationary wave with nodes
-- The walls.
+Theory Q3-1 Italian (Italy) Particles and Waves (10 points) One of the central concepts of quantum mechanics states that every particle can be described as a wave and vice versa. In this problem, we will rely on this notion and only on a few other basic assumptions to explore a selection of quantum phenomena covering the two distinct types of particles in the microscopic world: fermions and bosons. Part A. Quantum Particle in a Box (1.4 points) Consider a particle of mass m moving in a one-dimensional potential well, where its potential energy V(x) is given by V(x) = {0, 0 $\leq x\leq L$; $\infty$, x< 0 or x> L. (1) While a classical particle can move in such a potential with any kinetic energy, for the quantum particle only certain specific discrete levels of positive energy are allowed. In any such allowed state, the particle can be described as a standing de Broglie wave with nodes at the walls.
 A.1
-Determine the minimum possible energy eminence of the quantum particle in the
-The hole. Express the answer as a function of m, L, and Planck's constant h.
-0.4pt
-The state of the particle with the least energy possible is called the fundamental state and all the other
-The states allowed are called excited states. We're sorting all the possible energy values in increasing order.
-And let's denote them as En, starting with E1 for the base state.
+Determine the minimum possible energy Emin of the quantum particle in the well. Express the answer in terms of m, L, and Planck's constant h. 0.4pt The state of the particle with the minimum possible energy is called the ground state, and all other allowed states are called excited states. Order all possible energy values in ascending order and denote them as En, starting with E1 for the ground state.
 A.2
-Find the general expression for the energy En with n = 1, 2, 3, ...).
-0.6pt
+Find the general expression for the energy En (with n = 1, 2, 3, ...). 0.6pt
 A.3
-The particle can only undergo an instantaneous transition from one state to another
-by emitting or absorbing a photon of the corresponding energy difference.
-Find the λ21 wavelength of the photon emitted during the transition of the
-Particle from first excited state (E2) to base state (E1).
-0.4pt
-Part B. Optical properties of molecules (2.1 points)
-In this part, we will study several optical properties of the cyane molecule Cy5, a widely used coloring molecule, shown in Fig. 1a. Its optical properties are mainly determined by the main structure formed by carbon, composed of alternating bonds
-The carbon atomic number of the carbon atom is shown in Figure 1. 1b, while the influence of the rings at the ends of the
-The R-radicals are much smaller. Three of the four valence electrons of each C atom (and of the
-The atoms in the main structure form chemical bonds, while the remaining valence electrons are
-shared and can move along the entire main structure. Net potential energy of each
-of these electrons is shown with a thin oscillating line in Fig. 1c, with minimum corresponding to
-positions of the C and N atoms.
+A particle can undergo an instantaneous transition from one state to another only by emitting or absorbing a photon corresponding to the energy difference between the states. Find the wavelength λ21 of the photon emitted during the particle's transition from the first excited state (E2) to the ground state (E1). 0.4pt Part B. Optical Properties of Molecules (2.1 points) In this part, we will study various optical properties of the cyanine molecule Cy5, a widely used dye molecule, shown schematically in Fig. 1a. Its optical properties are determined mainly by the main carbon-based structure, which consists of alternating single and double bonds between carbon atoms, as shown in Fig. 1b, whereas the influence of the rings at the ends of the molecule and of the R radicals is much smaller. Three of the four valence electrons of each C atom (and of each N atom) in the main structure form chemical bonds, while the remaining valence electrons are "shared" and can move along the entire main structure. The net potential energy of each of these electrons is shown by an oscillating thin line in Fig. 1c, with minima corresponding to the positions of the C and N atoms.
 
-Theory
-Q3-2
-Italian (Italy)
-Figure 1 is shown. (a) Chemical structure of cyanine molecule Cy5 (for simplicity, hydrogen atoms are not shown and R denotes some radicals). (b) The main structure of the molecule
-Cy5, with mean interatomic distance l. (c) Potential energy of the electron along the structure
-The main (thin line) and its approximation by the step function given by Eq. 1
-(Texas)
-For simplicity, we approximate this potential energy profile with a simple function given in the
-eq. 1 with width L=10.5 l. 1c), where l=140 pm is the interatomic distance
-The average of the two samples is approximately 0. 1b). This results in the electron gas consisting of 10 electrons (7 C atoms,
-2 from the N atom and 1 from the N+ ion) moving into a one-dimensional potential hole discussed in the
-Part A. In our assessment, we can overlook the interaction of these electrons; however,
-We should realize that electrons are fermions and therefore obey the principle of
-excluding Pauli. We also trace the influence of other electrons as well as the movement of nuclei.
+Theory Q3-2 Italiano (Italy) Figure 1. (a) Chemical structure of the cyanine Cy5 molecule (for simplicity, hydrogen atoms are not shown and R denotes certain radicals). (b) The main structure of the Cy5 molecule, with average interatomic distance l. (c) The potential energy of the electron along the main structure (thin line) and its approximation using the step function given by Eq. 1 (thick line). For simplicity, this potential energy profile is approximated by a simple function given in Eq. 1 with width L = 10.5l (see thick line in Fig. 1c), where l = 140 pm is the average interatomic distance (see also Fig. 1b). This yields the "electronic gas" consisting of 10 electrons (7 from C atoms, 2 from the N atom, and 1 from the N+ ion), which moves in a one-dimensional potential well discussed in Part A. In our assessment, we can neglect the mutual interaction of these electrons; however, we should take into account that the electrons are fermions and therefore obey the Pauli exclusion principle. We also neglect the influence of other electrons as well as the motion of the nuclei.
 B.1
-Assess the maximum wavelength of the photon that can be absorbed
-The molecular formula Cy5 is the same as the molecular formula Cy5, assuming that the electron system is initially at the base state. Express the answer in terms of l, physical constants and
-And then we calculate the numerical value.
-0.8pt
+Evaluate the maximum wavelength λ of the photon that can be absorbed by the Cy5 molecule, assuming that the electron system is initially in the ground state. Express the answer in terms of l, physical constants, and some numerical factor, and then calculate the numerical value. 0.8pt
 B.2
-Another colouring molecule Cy3 has a similar structure, but its structure is
-The main one is shorter than two carbon atoms. Its absorption spectrum
-Is it shifted to the spectral region bluer or reder than the Cy5 molecule? Values numerically the $\Deltaλdi$ width of this spectral shift.
-You can assume that removing two carbon atoms doesn't change the shape of the molecule and just shorten the length of the main structure by two.
-The distance between the atoms.
-0.4pt
-Being in an excited state the molecule can spontaneously decay to the fundamental state by the emission of a photon. The average rate of these events (i.e. the relative variation in the
-number of molecules present in the excited state, dN/N, in the time interval dt, K=
-1
-N
-dN
-(d) depends on the
-The electron is the electron emitted by the electron by the transition period.
-of the order $d\simeq el$, where the elementary charge is) as well as the dielectric constant ε0 and the constant
-of Planck h.
+Another Cy3 dye molecule has a similar structure, but its main chain is 2 carbon atoms shorter. Is its absorption spectrum shifted toward the bluer or the redder spectral region relative to the Cy5 molecule? Numerically evaluate the magnitude $\Deltaλdi$ of this spectral shift. You may assume that the removal of two carbon atoms does not change the shape of the molecule and merely shortens the length of the main chain by two interatomic distances. 0.4pt When in an excited state, the molecule can undergo spontaneous decay to the ground state by emitting a photon. The average rate Kdi of these events (that is, the relative change in the number of molecules in the excited state, dN/N, over the time interval dt, K= 1 N dN dt) depends on the wavelength λ of the emitted photon, on the electric dipole moment d of the transition (which is on the order of $d\simeq el$, where e is the elementary charge), as well as on the dielectric constant ε0 and Planck's constant h.
 
-Theory
-Q3-3
-Italian (Italy)
+Theory Q3-3 Italian (Italy)
 B.3
-Using dimensional analysis, determine the expression for the spontaneous emission rate in terms of ε0, h, λe d. The numerical factor of the expression
-is k=16
-3 π3.
-0.7pt
+Using dimensional analysis, determine the expression for the spontaneous emission rate in terms of ε0, h, λe, and d. The numerical factor in the expression is k = 16/3 π³. 0.7pt
 B.4
-For the molecule Cy5, $d\approx2.4el$. Evaluate the average fluorescence duration of the fluorescent medium
-lowest excited state of the Cy5 molecule, τCy5 which is the reciprocal of the rate of the
-its emissive transition to the ground state.
-0.2pt
-Part C. The total value of the input data shall be the sum of the input data.
-This part is not directly related to Parts A and B. We're going to study collective behavior here.
-The boson particles. The bosons do not respect the Pauli exclusion principle and, at low temperatures,
-or high density, they experience a dramatic phenomenon known as Bose-Einstein condensation.
-(BEC) This is a phase transition to an intriguing quantum collective state: a large number of
-The particles of the same type condense into a single quantum state and begin to behave like a
-One wave. The transition is typically achieved by cooling a fixed number of particles to
-below the critical temperature. In principle, it can also be induced by keeping the
-The temperature and density of the particles are beyond their critical value.
-Let's start by exploring the relationship between temperature and particle density at the transition. As it turns out, the estimates of their critical values can be deduced from a simple observation: Bose-Einstein condensation occurs when de Broglie's wavelength corresponds to the square velocity
-The mean of the particles is equal to the characteristic distance between the particles in a gas .
+For the Cy5 molecule, $d\approx2.4el$. Evaluate the mean lifetime of the lowest excited state of the Cy5 molecule, τCy5, which is the reciprocal of the rate of its emissive transition to the ground state. 0.2pt Part C. Bose-Einstein Condensation (1.5 points) This part is not directly related to Parts A and B. Here we will study the collective behavior of bosonic particles. Bosons do not obey the Pauli exclusion principle and, at low temperatures or high densities, undergo a dramatic phenomenon known as Bose-Einstein condensation (BEC). This is a phase transition to an intriguing collective quantum state: a large number of identical particles "condense" into a single quantum state and begin to behave like a single wave. The transition is typically achieved by cooling a fixed number of particles below the critical temperature. In principle, it can also be induced by keeping the temperature fixed and driving the particle density beyond its critical value. Let us begin by exploring the relationship between temperature and particle density at the transition. As it turns out, estimates of their critical values can be derived from a simple observation: Bose-Einstein condensation occurs when the de Broglie wavelength corresponding to the root-mean-square speed of the particles is equal to the characteristic distance between particles in a gas.
 C.1
-Given a non-interacting gas of 87Rb atoms in thermal equilibrium, write the following:
-Expressions for their typical motion quantity for the typical wavelength of
-De Broglie λdB in terms of the mass of the atom m, temperature
-I'm not a physicist.
-0.4pt
+Given a non-interacting gas of 87Rb atoms in thermal equilibrium, write the expressions for their typical momentum pe and their typical de Broglie wavelength λdB as functions of the atomic mass m, the temperature Te, and physical constants. 0.4pt
 C.2
-Calculate the typical distance between particles in a gas, l, in terms of density
-of particles n. Then deduce the critical temperature Tcin function of mass
-of atoms, their density and physical constants.
-0.5pt
-To produce BEC in the laboratory, the experimenters must cool the gases to temperatures up to Tc
-= 100 nK.
+Calculate the typical distance l between particles in a gas as a function of the particle density n. Then deduce the critical temperature Tc as a function of the atomic mass, the atomic density, and the physical constants. 0.5 pt To achieve BEC in the laboratory, experimenters must cool the gases to temperatures as low as Tc = 100 nK.
 C.3
-What is the particle density of the Rb gas when the transition occurs at this temperature? For comparison, calculate also the particle density ordinaryn0
-of a gas at standard temperature and pressure (STP), i.e. T0 = 300 K
-e p0 = 105 Pa. How many times is the normal gas denser? You can assume that the
-atomic mass equal to 87
+What is the particle density of the Rb gas if the transition occurs at that temperature? For comparison, also calculate the "ordinary" particle density n0 of an ideal gas at standard temperature and pressure (STP), namely T0 = 300 K and p0 = 105 Pa. How many times denser is the "normal" gas? You may assume that the mass of the atoms is equal to 87 u.
 
 <!--fig:start-->
- Cyanine chain structure and potential hole
+**p.2** — Cyanine chain structure and potential well
 ![[_attachments/exam-theory-Q3-italiano_2/exam-theory-Q3-italiano_2_p2_f1.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.4** — Hexagonal lattice, vectors and energy surface
+**p.4** — Hexagonal lattice, vectors, and energy surface
 ![[_attachments/exam-theory-Q3-italiano_2/exam-theory-Q3-italiano_2_p4_f2.png]]
 <!--fig:end-->
 

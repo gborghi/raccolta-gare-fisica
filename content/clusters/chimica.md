@@ -5,8 +5,6 @@ concept_id: cluster_chimica
 tags:
   - graph/cluster
 ---
-<img class="concept-icon" src="../static/concept-icons/chimica.svg" alt="" loading="lazy">
-
 
 
 *Area* — quesiti collegati via backlink.

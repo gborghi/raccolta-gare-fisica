@@ -30,26 +30,31 @@ Il "meccanismo elicoidale", costruito sulla base degli studi e dei disegni origi
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]], [[Rotational Dynamics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Gear (object)|Gear]], [[Rope/String (object)|Rope/String]], [[Cylinder (object)|Cylinder]]
+**Objects:** [[Gear (object)|Gear]], [[Rope-String (object)|Rope/String]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/17G1H2ovlHsGiOgoLoxvmb_8Fq5-IEObP/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/16NR7JezlH-_z8SJ3G_KFzoWKm2cjRzbl/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Milestones 1: … dedicated to Leonardo** — 40 points
+**Milestone 1: … dedicated to Leonardo** — 40 points
 
-The "helical mechanism", built on the basis of Leonardo da Vinci's studies and original drawings (Codex of Madrid I, sheet 17), serves to lift an object of mass $M$ by employing a force (applied to the wooden crank) lower than the weight of the object; in this sense one can speak of a "useful" machine.
+The "helical mechanism", built on the basis of Leonardo da Vinci's original studies and drawings (Codex Madrid I, folio 17), is used to lift an object of mass $M$ by applying a force (applied to the wooden crank) that is less than the object's weight; in this sense, it can be described as a "useful" machine.
 
-**1.** After having read the entire text of the problem and having identified a solution strategy, use the diagram of the apparatus (attached) to determine all the measurements of the components necessary to provide the numerical answers required in the following. Assume as the unit of measurement the radius $r$ of the cylinder on which the rope that supports the object is wound.
+**1.** After reading the entire problem text and identifying a solution strategy, use the apparatus diagram (attached) to determine all the component dimensions needed to provide the numerical answers required below. Assume the radius $r$ of the cylinder around which the rope supporting the object is wound as the unit of measurement.
 
-**2.** Assuming that all friction can be neglected, the work done to move the crank by an infinitesimal amount $d\ell$ determines the lifting of the object by an amount $dz$. Assume that the lifting is sufficiently slow that the kinetic energies of the various components can be neglected. Determine the minimum force $F$ to be applied to the crank to lift the object, using the necessary quantities obtained from the image, and say why it is a "useful" machine.
+**2.** Assuming that all friction can be neglected, the work done in moving the crank through an infinitesimal displacement $d\ell$ causes the object to be raised by a displacement $dz$. Suppose that the lifting is slow enough that the kinetic energies of the various components can be neglected. Determine the minimum force $F$ to be applied to the crank in order to lift the object, using the necessary quantities obtained from the image, and state why this is a "useful" machine.
 
-**3.** Assuming now that $75\%$ of the power employed is dissipated in friction and deformations of the parts, say whether the machine is still "useful".
+**3.** Assuming now that the $75\%$ of the power used is dissipated in friction and deformation of the parts, state whether the machine is still "useful".
 
-**4.** Consider now the case of a not very slow operation, with the mass lifted at constant speed $v$, so that the various parts of the machine have acquired a certain kinetic energy. Assume that all the wooden parts of the machine are made of the same wood with density $\rho$ (homogeneous material), that the thickness of the toothed wheel is equal to $1/12$ of its diameter (excluding the teeth); for simplicity, neglect the presence of the teeth of the larger wheel and consider the shape of the worm screw and that of the crank to be cylindrical. Estimate which part among the toothed wheel (without the contribution of the teeth), the worm screw, and the crank has acquired the greatest kinetic energy, showing the necessary calculation.
+**4.** Consider now the case of not-very-slow operation, with the mass being lifted at a constant speed $v$, so that the various parts of the machine have acquired a certain kinetic energy. Suppose that all the wooden parts of the machine are made from the same wood with density $\rho$ (a homogeneous material), and that the thickness of the gear wheel equals $1/12$ of its diameter (excluding the teeth); for simplicity, ignore the presence of the teeth on the larger wheel, and assume that the worm and the crank are cylindrical in shape. Estimate which of the gear wheel (excluding the contribution of the teeth), the worm, and the crank has acquired the greatest kinetic energy, showing the necessary calculation.
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/16NR7JezlH-_z8SJ3G_KFzoWKm2cjRzbl/view)
+**Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]], [[Rotational Dynamics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Gear (object)|Gear]], [[Rope-String (object)|Rope/String]], [[Cylinder (object)|Cylinder]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/17G1H2ovlHsGiOgoLoxvmb_8Fq5-IEObP/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/16NR7JezlH-_z8SJ3G_KFzoWKm2cjRzbl/view)
 
 
 
@@ -94,31 +99,32 @@ e si determini il valore del numero puro $\eta$.
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Milestones 2: The Planck kilogram** — Points 60
+Milestones 2: The Planck Kilogram — Points 60
 
-Since 20 May 2019, the kilogram is defined in terms of three fundamental constants: the speed of light $c$, the frequency $\Delta\nu$ of the hyperfine transition of caesium-133 and the Planck constant $h$.
+Since 20 May 2019, the kilogram has been defined in terms of three fundamental constants: the speed of light $c$, the frequency $\Delta\nu$ of the hyperfine transition of cesium-133, and Planck's constant $h$.
 
-**1.** Show that the unit "kilogram" can be expressed as
-$$1\,\mathrm{kg} = \eta\, f(h,\, c,\, \Delta\nu)$$ and determine the value of the pure number $\eta$.
+**1.** Show that the unit "kilogram" can be expressed as $$1\,\mathrm{kg} = \eta\, f(h,\, c,\, \Delta\nu)$$, and determine the value of the pure number $\eta$.
 
-**2.** Show that action has the same dimensions as:
-- a length times a momentum,
-- an angular momentum,
-- the product of an electric charge times a magnetic flux.
+**2.** Show that the action has the same dimensions as: - a length times a momentum, - an angular momentum, - the product of an electric charge and a magnetic flux.
 
-**3.** Consider a small ball of mass $m$ that, in the absence of gravity and friction, moves at constant speed perpendicularly to two parallel walls at a distance $2\ell$ apart, bouncing elastically. The motion is periodic with period $T$ and can be represented as a cycle in the $(x, p)$ plane (phase space), where the area of the cycle measures the action $A$ of the ball in one period of the motion. Having set an axis $x$ orthogonal to the two walls with origin at the midpoint, so that the two walls have coordinate $x = \pm\ell$, represent graphically the closed cycle in phase space and determine the action $A$.
+**3.** Consider a ball of mass $m$ that, in the absence of gravity and friction, moves at a constant velocity perpendicular to two parallel walls spaced $2\ell$ apart, bouncing elastically. The motion is periodic with period $T$ and can be represented as a cycle in the $(x, p)$ plane (phase space), where the area of the cycle measures the action $A$ of the ball over one period of the motion. With an $x$ axis orthogonal to the two walls and having its origin at the midpoint, so that the two walls have coordinate $x = \pm\ell$, graphically represent the closed cycle in phase space and determine the action $A$.
 
-**4.** Max Planck discovered that the action associated with one period of motion can only take values that are multiples of $h$: $A = nh$, with $n$ a positive integer. For $m = 50\,\mathrm{g}$, $\ell = 1\,\mathrm{m}$ and $T = 4\,\mathrm{s}$, find the order of magnitude of the integer $n$ and explain why it is not possible to detect the effects of the quantization of action for this system.
+**4.** Max Planck discovered that the action associated with one period of motion can take only values that are multiples of $h$: $A = nh$, where $n$ is a positive integer. For $m = 50\,\mathrm{g}$, $\ell = 1\,\mathrm{m}$, and $T = 4\,\mathrm{s}$, find the order of magnitude of the integer $n$ and explain why it is impossible to detect the effects of action quantization for this system.
 
-**5.** Repeat the calculation for a proton moving with speed $v \approx 270\,\mathrm{m\,s}^{-1}$ and confined to move between two walls at a distance $2\ell$ with $\ell = 1.1\,\mathrm{nm}$. Explain why in this case the quantum effects are detectable.
+**5.** Repeat the calculation for a proton moving with velocity $v \approx 270\,\mathrm{m\,s}^{-1}$ and confined to moving between two walls spaced $2\ell$ apart, with $\ell = 1.1\,\mathrm{nm}$. Explain why, in this case, quantum effects are observable.
 
-**6.** Show that the quantization of action implies the quantization of energy, that is, the fact that, once $\ell$ is fixed, the energy of the proton can only take discrete values $E_n$ with $n$ a positive integer. Determine these values as a function of $n$, for a proton confined to move between two walls at distance $\ell = 1.1\,\mathrm{nm}$.
+**6.** Prove that the quantization of action implies the quantization of energy, that is, the fact that, given $\ell$, the energy of the proton can take only discrete values $E_n$ with $n$ a positive integer. Determine such values as a function of $n$ for a proton confined to moving between two walls separated by a distance $\ell = 1.1\,\mathrm{nm}$.
 
-**7.** A proton in the energy level $n = 2$ decays to the level $n = 1$; can the emitted photon be detected in the visible region of the spectrum?
+**7.** A proton in the energy level $n = 2$ decays to level $n = 1$; can the emitted photon be detected in the visible region of the spectrum?
 
-**8.** Consider the phenomenon of standing waves between fixed ends in the space between the two walls at distance $2\ell$. Derive the relation between the possible values $\lambda$ of the wavelength of a standing wave between the two walls and the possible values $p$ of the momentum of the proton between the same walls.
+**8.** Consider the phenomenon of standing waves between fixed ends in space, between the two walls spaced $2\ell$ apart. Derive the relationship between the possible values $\lambda$ of the wavelength of a standing wave between the two walls and the possible values $p$ of the momentum of the proton between the same walls.
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/16NR7JezlH-_z8SJ3G_KFzoWKm2cjRzbl/view)
+**Topic:** [[Modern-Quantum Physics]], [[Oscillations & Waves]]
+**Metodi:** [[Bohr Model & Quantization (metodo)|Bohr Model & Quantization]], [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Photon Energy Relation (metodo)|Photon Energy Relation]], [[de Broglie Relation (metodo)|de Broglie Relation]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Ball (object)|Ball]], [[Photon (object)|Photon]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/17G1H2ovlHsGiOgoLoxvmb_8Fq5-IEObP/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/16NR7JezlH-_z8SJ3G_KFzoWKm2cjRzbl/view)
 
 
 
@@ -163,30 +169,29 @@ $$\Phi = \frac{1}{2}\pi R^2 B_0.$$
 
 <div class="qlang-split" data-lang="en"></div>
 
-**There, where the solenoid ends**  Points 100
+**There, where the solenoid ends** — Points 100
 
-A circular spiral travelling by a current $i$ generates a magnetic field. The plane containing the spiral is a symmetry plane for the system: by operating a reflection relative to this plane, the spiral, the direction of the current and therefore also the magnetic field remain unchanged. It follows that all magnetic field lines are geometric curves symmetrical to this plane; similarly, the magnetic field intensities at two points $Q$ and $Q'$, symmetrical to the plane of the sphere, are the same.
+A circular loop carrying a current $i$ generates a magnetic field. The plane containing the loop is a plane of symmetry for the system: under a reflection across this plane, the loop, the direction of the current, and hence also the magnetic field remain unchanged. It follows that all magnetic field lines are geometric curves symmetric with respect to this plane; similarly, the magnitudes of the magnetic field at two points $Q$ and $Q'$ that are symmetric with respect to the plane of the loop are equal.
 
-**1.** A field line other than that which matches the axis of the spire shall be considered, and on it two points $Q$ and $Q'$, symmetrical to the plane of the spire. The magnetic field vectors in $\vec{B}$ and $\vec{B}'$ are $Q$ and $Q'$ respectively. The ratio of the components perpendicular to the axis of the spire to the parallel components of the same axis is deduced (without calculation). The considerations shall also be repeated for two points $P$ and $P'$ on the axis of the spire.
+**1.** Consider a field line different from the one coinciding with the axis of the loop, and on this line consider two points $Q$ and $Q'$ that are symmetric with respect to the plane of the loop. Let $\vec{B}$ and $\vec{B}'$ be the magnetic field vectors at $Q$ and $Q'$, respectively. Deduce (without performing any calculations) the relationship between their components perpendicular to the axis of the loop and the relationship between their components parallel to the same axis. Repeat the considerations for two points $P$ and $P'$ on the axis of the loop as well.
 
-Consider a long solenoid of $R$ radius and length $L$, with $L \gg R$, traveled by an electric current; the envelope is very compact so that each spire can be considered negligible thickness and perpendicular to the axis. The point $P$ is located on the axis of the solenoid in the plane $\pi$ containing the spiral at one end of the solenoid. At the $C$ point, the intersection between the solenoid axis and its median plane, the magnetic field is $B_0$.
+Consider now a long solenoid of radius $R$ and length $L$, with $L \gg R$, through which an electric current flows; the winding is very compact, so that each turn can be regarded as having negligible thickness and being perpendicular to the axis. The point $P$ lies on the axis of the solenoid, in the plane $\pi$ that contains the turn at one end of the solenoid. At the point $C$, the intersection of the solenoid's axis and its midplane, the magnetic field has a magnitude of $B_0$.
 
-**2.** Using only considerations of system symmetry, prove that the magnetic field generated by the solenoid at any point of its axis is parallel to the axis itself.
+**2.** Using only considerations of the system's symmetry, prove that the magnetic field produced by the solenoid at any point on its axis is parallel to the axis itself.
 
-**3.** The magnetic field in $P$ is said to be $\vec{B}$, determine the magnetic field $\vec{B}'$ at the symmetric point $P'$ of $P$ with respect to the median plane of the solenoid.
+**3.** Given the magnetic field $\vec{B}$ in $P$, determine the magnetic field $\vec{B}'$ at the point $P'$, which is the point symmetric to $P$ with respect to the midplane of the solenoid.
 
-**4.** Determine the magnetic field $\vec{B}$ at the $P$ point (end of the axis) in terms of $B_0$.
+**4.** Determine the magnetic field $\vec{B}$ at point $P$ (the end of the axis) in terms of $B_0$.
 
-**5.** Demonstrate that the flow of the magnetic field through the $\sigma$ section of the solenoid contained in the plane $\pi$ is
-$$\Phi = \frac{1}{2}\pi R^2 B_0.$$
+**5.** Prove that the magnetic flux through the cross-section $\sigma$ of the solenoid contained in the plane $\pi$ is equal to $$\Phi = \frac{1}{2}\pi R^2 B_0.$$.
 
-**6.** What is the magnetic field flow through the portion of the solenoid side surface between the $\pi$ plane and the median plane of the solenoid?
+**6.** What is the value of the magnetic flux through the portion of the lateral surface of the solenoid that lies between the plane $\pi$ and the midplane of the solenoid?
 
-**7.** Two lines of field passing through the ends of a diameter of the last spire (the one lying on the plane $\pi$) are taken into account. What is the distance between the two points $S_1$ and $S_2$ where these field lines intersect the median plane of the solenoid?
+**7.** Consider two field lines that pass through the endpoints of a diameter of the outermost turn (the one lying in the $\pi$ plane). What is the distance between the two points $S_1$ and $S_2$ at which these field lines intersect the midplane of the solenoid?
 
-**8.** In the response sheet, a qualitative outline of the magnetic field lines is drawn, including the distance between the $S_1$ and $S_2$ points.
+**8.** On the answer sheet, sketch a qualitative diagram of the magnetic field lines, also indicating the distance between points $S_1$ and $S_2$.
 
-*Suggest: it may be useful to remember that the component of the magnetic field parallel to the axis of the solenoid undergoes a discontinuity equal to $B_0$ (excluding edge points) passing from the inside to the outside of the solenoid.*
+*Suggestion: It may be helpful to remember that the component of the magnetic field parallel to the solenoid axis undergoes a discontinuity equal to $B_0$ (excluding the boundary points) when passing from inside to outside the solenoid.
 
 **Topic:** [[Magnetism]], [[Electromagnetic Induction]]
 **Metodi:** [[Symmetry Argument (metodo)|Symmetry Argument]], [[Gauss's Law (metodo)|Gauss's Law]], [[Superposition Principle (metodo)|Superposition Principle]]
@@ -241,33 +246,29 @@ dove $y$ è l'angolo di deviazione e $x$ l'angolo di incidenza. Determinare il c
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Luce dal ghiaccio: un alone per il Sole** — Punti 100
+Light from Ice: A Halo for the Sun — 100 Points
 
-The solar halo is a thin ring of light that surrounds the Sun, visible in a clear sky under particular weather conditions: in the inner area near the ring, the sky appears darker, while in the outer area, a faint brightness is observed that gradually decreases until it connects with the usual blue color of the clear sky. This is due to the presence in the sky of a cloud of tiny ice crystals shaped like hexagonal prisms.
+The solar halo is a thin luminous ring surrounding the Sun; it is visible on a clear sky under particular weather conditions: in the inner region near the ring, the sky appears darker, while in the outer region a faint glow is observed, gradually diminishing until it blends into the usual blue color of a clear sky. The phenomenon is caused by the presence in the sky of a cloud of tiny ice crystals shaped like hexagonal prisms.
 
-For simplicity's sake, only crystals whose axis is perpendicular to the plane defined by an incident and the deviated radius reaching the observer are considered. The deviation angle $\delta$ is defined together with the angle of incidence $i$, the angle of internal refraction $r$, the angle of internal refraction $i'$ and the angle of external refraction $r'$. By normal incidence on the lateral face "e", all rays emerge from the opposite face "p" without being deflected. For $0^\circ < i < 90^\circ$ the rays may emerge from the parallel face "p", from one of the adjacent faces "c", or from the faces "s" adjacent to the entrance face "e".
+For simplicity, only crystals are considered whose axis is perpendicular to the plane defined by an incident ray and the deflected ray that reaches the observer. The deviation angle $\delta$ is defined together with the angle of incidence $i$, the internal refraction angle $r$, the internal angle of incidence $i'$, and the external refraction angle $r'$. For normal incidence on the lateral face "e", all rays emerge from the opposite face "p" without being deflected. For $0^\circ < i < 90^\circ$, the rays could emerge from the parallel face "p", from one of the adjacent faces "c", or from the faces "s" adjacent to the entrance face "e".
 
-**1.** Determine the minimum value $n_{\min}$ of the refractive index for which any incident ray on the face 'e' and refracted to the face 's' does not exit from 's'.
+**1.** Determine the minimum value $n_{\min}$ of the refractive index for which any ray incident on face "e" and refracted toward face "s" does not emerge from "s".
 
-**2.** Considering a uniform beam of light that hits the face 'e' with an angle of incidence $i$, calculate the fraction $\eta$ of this that is reflected directly towards the face 'p' (without internal reflections on other faces), according to $i$ and $n$.
+**2.** Considering a uniform beam of light incident on face "e" at an angle of incidence $i$, calculate the fraction $\eta$ of this beam that is refracted directly toward face "p" (without undergoing internal reflections on other faces), as a function of $i$ and $n$.
 
-*Da qui in poi si considerano solo i raggi rifratti verso la faccia "c".*
+*From here on, only the rays refracted toward face "c" are considered.*
 
-**3.** Knowing that the refractive index $n$ of the ice for visible light is on average $1.310$, calculate the minimum value of the angle of incidence $i$ for which some rays of refractive light towards the face "c" can emerge from it. Also calculate the corresponding angle of deviation $\delta$. *(Accuratezza richiesta: $0.01^\circ$.)*
+**3.** Given that the refractive index $n$ of ice for visible light is on average $1.310$, calculate the minimum value of the angle of incidence $i$ for which some ray refracted toward face "c" can emerge from that face. Also calculate the corresponding deviation angle $\delta$. *(Required accuracy: $0.01^\circ$.)*
 
-**4.** Sfruttando il principio di reversibilità del cammino ottico — "se per andare da un punto A a un punto B la luce segue un certo percorso, allora partendo da B può giungere ad A percorrendo in senso inverso lo stesso percorso" — determinare gli angoli ($i$, $r'$ e $\delta$) corrispondenti al massimo valore dell'angolo di incidenza per il quale qualche raggio può emergere dalla faccia "c".
+**4.** Using the principle of optical path reversibility—"if, to go from point A to point B, light follows a certain path, then, starting from B, it can reach A by following the same path in reverse"—determine the angles ($i$, $r'$, and $\delta$) corresponding to the maximum value of the angle of incidence for which some ray can emerge from face "c".
 
-**5.** Determine the angle of incidence $i_0$ for which $\delta$ takes its extreme value $\delta_0$ (angle radius of the halo), and tell whether it is a minimum or a maximum.
+**5.** Determine the angle of incidence $i_0$ for which $\delta$ takes its extreme value $\delta_0$ (the angular radius of the halo), and state whether this is a minimum or a maximum.
 
-**6.** The $\delta(i)$ function is given by
-$$\delta(i) = i + \arcsin\!\left[\frac{\sqrt{3}}{2}\sqrt{n^2 - \sin^2 i} - \frac{1}{2}\sin i\right] - 60^\circ.$$
-In a circle of $\delta_0$ approximates to the second degree polynomial
-$$y(x) = ax^2 + bx + c, \qquad b = -0.6889,\quad c = 35.93^\circ,$$
-where $y$ is the angle of deflection and $x$ the angle of incidence. Determine the coefficient $a$ and verify, for at least two values different from $i$, that the relative approximation error is less than $1\%$ in the $30^\circ \le i \le 55^\circ$ range.
+**6.** The function $\delta(i)$ is given by $$\delta(i) = i + \arcsin\!\left[\frac{\sqrt{3}}{2}\sqrt{n^2 - \sin^2 i} - \frac{1}{2}\sin i\right] - 60^\circ.$$. In a neighbourhood of $\delta_0$, it is approximated by the second-degree polynomial $$y(x) = ax^2 + bx + c, \qquad b = -0.6889,\quad c = 35.93^\circ,$$, where $y$ is the deviation angle and $x$ is the angle of incidence. Determine the coefficient $a$ and, for at least two different values of $i$, verify that the relative error of the approximation is less than the $1\%$ over the interval $30^\circ \le i \le 55^\circ$.
 
-**7.** Assuming that the crystals are very large in number $N$ and randomly oriented (uniform statistical distribution of $i$), and using the polynomial approximation, determine the ratio between the width of the incidence angle range for which the deviation differs from $\delta_0$ by less than $0.01^\circ$ and the width of the range for which the deviation differs from $\delta_0$ between $1.0^\circ$ and $1.01^\circ$.
+**7.** Assuming that the crystals are very numerous $N$ and randomly oriented (with a uniform statistical distribution of $i$), and using the polynomial approximation, determine the ratio between the width of the interval of incidence angles for which the deviation differs from $\delta_0$ by less than $0.01^\circ$ and the width of the interval for which the deviation differs from $\delta_0$ between $1.0^\circ$ and $1.01^\circ$.
 
-**8.** Explain how the halo radius is connected to the minimum angular deviation value $\delta_0$.
+**8.** Explain how the radius of the halo is related to the minimum value of the angular deviation $\delta_0$.
 
 **Topic:** [[Geometric Optics]], [[Wave Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[Ray Tracing (metodo)|Ray Tracing]], [[Physical Modeling (metodo)|Physical Modeling]]

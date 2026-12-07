@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="IZhO 2024 — Quesito 1" data-tags="kg/prova,paese/Kazakhstan,comp/IZhO,cluster/Oscillations &amp; Waves,topic/oscillations-waves"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="IZhO 2024 — Quesito 1" data-tags="kg/prova,paese/Kazakhstan,comp/IZhO,cluster/Oscillations &amp; Waves,topic/oscillations-waves,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -116,88 +116,90 @@ Place the threads at a distance of $a = 20$ cm. Investigate the mixed oscillatio
 
 **Sovrapposizione di oscillazioni**
 
-*Prova sperimentale — 10 gennaio 2024 (XX IZhO). La prova sperimentale consiste in un problema e dura 3 ore.*
+*Gara sperimentale — 10 gennaio 2024 (XX IZhO). La gara sperimentale consiste in un unico problema. Questa parte della gara dura 3 ore.*
 
-**Strumenti e materiali:** treppiede, pendolo complesso, righello da 30 cm, cronometro elettronico.
+**Dispositivi e attrezzature:** treppiede, pendolo complesso, riga da 30 cm, cronometro elettronico.
 
 ![[IZhO-2024-PhysExp_2024_p2_f1.png]]
 
-Il sistema oscillante è un pendolo di torsione, costituito da un’asta metallica filettata 1, sospesa su due fili 2 e 3 di uguale lunghezza; questi fili sono collegati a un’asta orizzontale 4, fissata su una gamba del treppiede. Sull’asta mobile 1 sono posizionate due dadi filettati allungati 5 e 6, che possono muoversi liberamente lungo l’asta.
+Il sistema oscillatorio è un pendolo torsionale, costituito da una barra metallica filettata 1, sospesa su due fili 2 e 3 di uguale lunghezza; i fili sono legati a una barra orizzontale 4, fissata nella gamba del treppiede. Sulla barra mobile 1 si trovano due dadi filettati allungati 5 e 6, che possono essere spostati liberamente lungo la barra.
 
-In tutti gli esperimenti, la lunghezza dei fili deve rimanere invariata e devono essere rigorosamente verticali nello stato di equilibrio, posizionandosi in modo simmetrico rispetto al centro dell’asta $C$. La distanza tra i due fili viene indicata con $a$.
+In tutti gli esperimenti, le lunghezze dei fili devono rimanere invariate, e i fili stessi devono essere rigorosamente verticali in uno stato di equilibrio e disposti simmetricamente rispetto al centro della sbarra $C$. Indichiamo con $a$ la distanza tra i fili.
 
-Anche i dadi filettati devono essere disposti in modo simmetrico rispetto al centro dell’asta. La loro posizione è determinata dalla distanza $z$ dal centro dell’asta al centro del dado. Per un posizionamento preciso dei dadi si consiglia di sfruttare la filettatura dell’asta, con passo di 1,0 mm. Per comodità, su una delle facce del dado è incollata una striscia di carta su cui è chiaramente segnato il suo punto medio; ogni giro del dado corrisponde a un movimento di 1,0 mm lungo l’asta.
+Anche le dadi a vite devono essere posizionati simmetricamente rispetto al centro della barra. La posizione dei dadi è determinata dalla distanza $z$ dal centro della barra al centro del dado. Per posizionare con precisione i dadi, si raccomanda di utilizzare una filettatura della barra con passo di 1,0 mm. Per comodità, una delle facce del dado è sigillata con una striscia di carta sulla quale il centro del dado è chiaramente indicato, in modo che, quando il dado viene girato di un giro, si sposti lungo la barra di una distanza di 1,0 mm.
 
-In questo esperimento si devono studiare due tipi di oscillazioni dell’asta:
-- oscillazioni longitudinali (1 nella figura seguente), in cui l’asta e i fili si muovono sempre nello stesso piano verticale;
-- oscillazioni di torsione (2 nella figura seguente), in cui l’asta ruota attorno a un asse verticale fisso che passa per il centro dell’asta.
+In questo esperimento è necessario studiare due tipi di oscillazioni dell'asta: - oscillazioni longitudinali (1 nella figura sottostante), in cui l'asta e i fili si muovono sempre nello stesso piano verticale; - oscillazioni torsionali (2 nella figura sottostante), in cui l'asta ruota attorno a un asse verticale fisso che passa per il centro dell'asta.
 
 ![[IZhO-2024-PhysExp_2024_p2_f2.png]]
 
-Se l’asta viene deviata in un piano verticale e poi rilasciata, esegue oscillazioni longitudinali. Se invece l’asta viene ruotata di un certo angolo attorno all’asse verticale e poi rilasciata, esegue oscillazioni torsionali.
+Se la barra viene deviata in un piano verticale e poi rilasciata, compie oscillazioni longitudinali. Se la barra viene ruotata di un certo angolo attorno all'asse verticale e poi rilasciata, compie oscillazioni torsionali.
 
 ![[IZhO-2024-PhysExp_2024_p2_f3.png]]
 
-Inoltre, questo esperimento ha lo scopo di studiare la sovrapposizione delle oscillazioni longitudinali e torsionali, che si possono eccitare spostando l’asta lungo il suo asse e ruotandolo di un certo angolo rispetto all’asse verticale. Chiamiamo tali oscillazioni miste.
+Inoltre, questo esperimento ha lo scopo di studiare la sovrapposizione di oscillazioni longitudinali e torsionali, che possono essere eccitate spostando la sbarra lungo il suo asse e ruotandola di un certo angolo rispetto all'asse verticale. Definiamo tali oscillazioni miste.
 
-Per comodità, fissare il pendolo su un treppiede in modo che l’asta si muova in prossimità della superficie del tavolo. Posizionare un foglio di carta sul tavolo e tracciare una linea retta corrispondente alla posizione di equilibrio dell’asta. Durante le oscillazioni longitudinali, l’asta deve muoversi lungo questa linea retta; durante le oscillazioni torsionali, il centro dell’asta deve trovarsi sulla stessa verticale.
+Per comodità, fissare il pendolo su un treppiede in modo che la sbarra si muova in prossimità della superficie del tavolo. Porre un foglio di carta sul tavolo, sul quale si deve tracciare una linea retta corrispondente alla posizione di equilibrio della sbarra. Durante le oscillazioni longitudinali, la sbarra deve muoversi lungo questa linea retta; durante le oscillazioni torsionali, il centro della sbarra deve trovarsi sulla stessa verticale.
 
-Durante gli esperimenti, gli angoli di deviazione dei fili rispetto alla verticale durante le oscillazioni longitudinali e gli angoli di rotazione dell’asta durante le oscillazioni torsionali dovrebbero rimanere compresi nell’intervallo di 20°-30°.
+Durante gli esperimenti, gli angoli di deviazione dei fili dalla verticale durante le oscillazioni longitudinali e gli angoli di rotazione dell'asta durante le oscillazioni torsionali dovrebbero rientrare nell'intervallo 20°-30°.
 
-> ***Per completare con successo questo esperimento sono necessarie misurazioni estremamente precise, quindi è necessario essere estremamente attenti e accurati! Lasciare andare l’asta senza alcuna spinta aggiuntiva!***
+> ***Per completare con successo questo esperimento sono necessarie misurazioni di alta precisione, quindi fate estrema attenzione e siate estremamente precisi! Rilasciate l'asta senza alcuna spinta aggiuntiva!***
 
-### Parte 1. Osservazione dell’effetto e sua descrizione teorica
+### Parte 1. Osservazione dell'effetto e sua descrizione teorica
 
-Disporre i fili a una distanza di $a = 20$ cm; la loro lunghezza dovrebbe essere approssimativamente di $L = 45$ cm, mentre i dadi devono essere posizionate alle estremità dell’asta mobile. Indurre oscillazioni miste nell’asta e osservare attentamente il movimento di una delle sue estremità. Poiché, con i parametri del sistema selezionati, le frequenze delle oscillazioni longitudinali e torsionali sono vicine, la forma della traiettoria dell’estremità dell’asta cambia lentamente e in modo regolare, tornando periodicamente alla forma iniziale. Chiamiamo il processo di ripristino sequenziale della forma originale della traiettoria un ciclo; il tempo corrispondente a questo processo è definito tempo di ciclo $T_C$, mentre il numero di oscillazioni longitudinali complete che lo compongono è indicato con $N_C$.
+Posizionare i fili a una distanza di $a = 20$ cm; la loro lunghezza dovrebbe essere approssimativamente di $L = 45$ cm, e le dadi delle viti devono essere collocate alle estremità della barra mobile. Eccitare oscillazioni miste della barra e osservare attentamente il movimento di una delle sue estremità. Poiché, con i parametri del sistema selezionati, le frequenze delle oscillazioni longitudinali e torsionali sono vicine, la forma della traiettoria dell'estremità della barra cambia in modo lento e regolare, tornando periodicamente a quella iniziale. Chiamiamo processo di ripristino sequenziale della forma originale della traiettoria un ciclo, il tempo corrispondente il tempo di ciclo $T_C$, e il numero di oscillazioni longitudinali complete corrispondenti ad esso $N_C$.
 
-**1.1** Disegnare diverse forme caratteristiche della traiettoria dell’estremità dell’asta nel corso di un ciclo.
+**1.1** Disegna diverse forme caratteristiche successive delle traiettorie delle estremità delle aste in un ciclo.
 
 ![[IZhO-2024-PhysExp_2024_p3_f4.png]]
 
-Introduciamo un sistema di coordinate sul piano orizzontale: l’asse $x$ è orientato lungo l’asta nella posizione di equilibrio, l’asse $y$ è perpendicolare ad esso, e l’origine si trova sotto il centro dell’asta nella stessa posizione di equilibrio.
+Introduciamo un sistema di coordinate sul piano orizzontale: l'asse $x$ è orientato lungo la sbarra nella sua posizione di equilibrio, l'asse $y$ è perpendicolare ad esso, e l'origine è posta sotto il centro della sbarra nella sua posizione di equilibrio.
 
-Denotiamo inoltre l’angolo di deviazione dei fili durante le oscillazioni longitudinali con $\alpha$, l’angolo di rotazione dell’asta durante le oscillazioni torsionali con $\beta$, il periodo delle oscillazioni longitudinali con $T_0$, il periodo delle oscillazioni torsionali con $T_1$, la lunghezza dei fili con $L$ e la lunghezza dell’asta con $l$.
+Indichiamo inoltre con $\alpha$ l'angolo di deviazione delle filettature durante le oscillazioni longitudinali, con $\beta$ l'angolo di rotazione della barra durante le oscillazioni torsionali, con $T_0$ il periodo delle oscillazioni longitudinali, con $T_1$ il periodo delle oscillazioni torsionali, con $L$ la lunghezza delle filettature e con $l$ la lunghezza della barra.
 
-**1.2** Scrivere le espressioni precise che legano le coordinate dell’estremità dell’asta, $x(t)$ e $y(t)$, al tempo $t$, e ottenere successivamente le formule approssimative corrispondenti alle condizioni di questo esperimento.
+**1.2** Scrivere le dipendenze esatte delle coordinate delle estremità della sbarra $x(t)$ e $y(t)$ dal tempo $t$, e poi ricavare le corrispondenti espressioni approssimate per le condizioni di questo esperimento.
 
-**1.3** Nel quadro del modello proposto, determinare una formula per il periodo del ciclo $T_C$, esprimendolo in termini dei periodi delle oscillazioni longitudinali $T_0$ e torsionali $T_1$.
+**1.3** Nell'ambito del modello proposto, si ottenga una formula per il periodo del ciclo $T_C$, esprimendolo tramite i periodi delle oscillazioni longitudinali $T_0$ e torsionali $T_1$.
 
-**1.4** Scrivere la formula per il numero di oscillazioni longitudinali in un ciclo, $N_C$, esprimendola in funzione dei periodi $T_0$ e $T_1$.
+**1.4** Scrivi la formula per il numero di oscillazioni longitudinali nel ciclo $N_C$, esprimendola in termini dei periodi $T_0$ e $T_1$.
 
 ### Parte 2. Oscillazioni longitudinali
 
-**2.1** Misurare il periodo delle oscillazioni longitudinali $T_0$ con l’errore minimo possibile. Calcolare gli errori strumentale, casuale e totale $\Delta T_0$ del valore misurato del periodo.
+**2.1** Misura il periodo delle oscillazioni longitudinali $T_0$ con l'errore minimo possibile. Calcola gli errori strumentale, casuale e totale del valore misurato del periodo $\Delta T_0$.
 
 ### Parte 3. Oscillazioni torsionali
 
-Il periodo delle oscillazioni torsionali può essere descritto dalla seguente formula:
+Il periodo delle oscillazioni torsionali può essere descritto dalla formula:
 
 $$\frac{T_1}{T_0} = a^q F(z), \qquad (1)$$
 
-dove $z$ rappresenta la distanza dal centro dell’asta ai centri dei dadi, e $F(z)$ indica una funzione che dipende esclusivamente da $z$.
+dove $z$ indica la distanza dal centro della barra ai centri delle dadi, e $F(z)$ rappresenta una funzione che dipende unicamente da $z$.
 
-**3.1** Misurare la dipendenza del periodo delle oscillazioni torsionali $T_1$ dalla distanza tra i fili $a$, e tracciare un grafico di tale relazione. Effettuare le misurazioni quando i dadi si trovano alle estremità dell’asta, quindi con $z = 17$ cm.
+**3.1** Misura la dipendenza del periodo delle oscillazioni torsionali $T_1$ dalla distanza tra le filettature $a$, traccia un grafico della dipendenza risultante. Effettua le misurazioni quando le dadi si trovano alle estremità della barra con $z = 17$ cm.
 
-**3.2** Sulla base dei dati sperimentali, dimostrare la validità della formula (1) e determinare l’esponente $q$. Non è richiesta una stima dell’errore.
+**3.2** Sulla base dei dati sperimentali, dimostra la validità della formula (1) e determina l'esponente $q$. Qui non è richiesta una stima dell'errore.
 
 Si può dimostrare che la funzione $F(z)$ nella formula (1) ha la seguente forma
 
 $$F(z) = \sqrt{A + Bz^2}, \qquad (2)$$
 
-dove $A$, $B$ indicano valori costanti indipendenti dai parametri $a$ e $z$.
+dove $A, B$ si riferiscono ad alcuni valori costanti indipendenti dai parametri $a$ e $z$.
 
-**3.3** Fissare i fili di sospensione a una distanza di $a = 10$ cm. Misurare il periodo delle oscillazioni torsionali in funzione della posizione dei dadi $z$. Tracciare un grafico che rappresenti questa relazione. Non è necessario effettuare misurazioni quando i dadi si trovano più vicini al centro dell’asta rispetto ai fili.
+**3.3** Fissa i filetti di sospensione a una distanza di $a = 10$ cm. Misura il periodo delle oscillazioni torsionali in funzione della posizione delle viti a dado $z$. Traccia un grafico della relazione risultante. Non è necessario effettuare misurazioni quando le viti a dado sono più vicine al centro della sbarra rispetto ai filetti.
 
-**3.4** Dimostrare l’applicabilità della formula (2) per descrivere i dati sperimentali ottenuti.
+**3.4** Dimostra l'applicabilità della formula (2) per descrivere i tuoi dati sperimentali.
 
-**3.5** Calcolare i valori dei coefficienti $A$, $B$ e stimare gli errori associati. Si noti che i valori di $a$, $z$ devono essere misurati in centimetri.
+**3.5** Calcolare i valori dei coefficienti $A$, $B$ e stimare i loro errori. Si noti che i valori di $a$, $z$ devono essere misurati in centimetri.
 
 ### Parte 4. Oscillazioni miste
 
-Posizionare i fili a una distanza di $a = 20$ cm. Studiare le oscillazioni miste descritte nella Parte 1 per diverse posizioni dei dadi, con $z > 10$ cm.
+Posizionare i fili a una distanza di $a = 20$ cm. Indagare le oscillazioni miste descritte nella Parte 1 per diverse posizioni delle dadi, con $z > 10$ cm.
 
-**4.1** Misurare la dipendenza del numero di oscillazioni longitudinali nel ciclo $N_C$ dalla posizione dei dadi $z$. Potrebbe non essere possibile effettuare questa misura per tutti i valori di $z$!
+**4.1** Misura la dipendenza del numero di oscillazioni longitudinali nel ciclo $N_C$ dalla posizione delle dadi $z$. Potresti non riuscire a farlo per tutti i valori di $z$!
 
-**4.2** Sulla base dei risultati delle parti 2 e 3, calcolare i periodi delle oscillazioni torsionali per tutti i valori di $z$ per cui sono state effettuate le misurazioni nella parte 4.1.
+**4.2** Sulla base dei risultati delle parti 2 e 3, calcolare i periodi delle oscillazioni torsionali per tutti i valori di $z$ ai quali sono state effettuate le misurazioni nella sezione 4.1.
 
-**4.3** Presentare i risultati delle misurazioni in forma grafica in modo che confermino la validità della formula per il valore di $N_C$ ottenuto nella Parte 1.
+**4.3** Presentare i risultati delle misurazioni in una forma grafica tale da confermare la validità della formula per il valore di $N_C$ ottenuto nella parte 1.
+
+**Topic:** [[Oscillations & Waves]]
+**Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Superposition Principle (metodo)|Superposition Principle]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Error Propagation (competenza)|Error Propagation]]

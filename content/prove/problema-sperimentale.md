@@ -106,33 +106,33 @@ d) Calcolare i valori numerici di $a$ e $\Delta a$ con $R_{B,0}$ espresso in $\O
 
 <div class="qlang-split" data-lang="en"></div>
 
-## Section 2  Measurement of the filament temperature
+## Section 2 — Measurement of Filament Temperature
 
-The electrical resistance $R_B$ of a conductive filament is given by:
+The electrical resistance $R_B$ of a conductive filament is given by
 
 $$R_B = \frac{\rho\, l}{S} \quad (4)$$
 
-where $\rho$ is the resistance of the conductor, $l$ the length and $S$ the cross section of the filament.
+where $\rho$ is the resistivity of the conductor, $l$ is the length, and $S$ is the cross-sectional area of the filament.
 
-For tungsten, in the range 300 K  3655 K, the resistivity follows the empirical law (in SI):
+For tungsten, in the range 300 K–3655 K, the resistivity follows the empirical law (in SI units):
 
 $$\rho = a\, T^{1{,}209} \quad (5)$$
 
-By neglecting thermal dilation, the following results are obtained:
+Ignoring thermal expansion, we obtain:
 
 $$R_B = a\, T^{1{,}209} \quad (6)$$
 
-To measure $T$ it is necessary to determine $a$, which is obtained by measuring $R_{B,0}$ at room temperature $T_0$.
+To measure $T$, it is necessary to determine $a$, which is obtained by measuring $R_{B,0}$ at ambient temperature $T_0$.
 
-# # Questions #
+### Questions
 
-(a) Measure the ambient temperature $T_0$ with a multimeter.
+a) Measure the ambient temperature $T_0$ using a multimeter.
 
-(b) It is not a good idea to use the ohm to measure $R_{B,0}$ at $T_0$ temperature because it introduces a small undetermined current that increases the filament temperature. Instead, connect the battery to the power meter and take a sufficient number of current readings for voltages between the lowest values to be achieved up to 1 V (at least 15 measurements below 100 mV). Find $R_B$ for each pair of values $V$ and $I$. Draw a graph of $R_B$ as a function of $I$.
+b) It is not a good idea to use the ohmmeter to measure $R_{B,0}$ at temperature $T_0$, because it introduces a small indeterminate current that raises the filament temperature. Instead, connect the battery to the potentiometer and take a sufficient number of current readings for voltages ranging from the lowest achievable values up to 1 V (at least 15 measurements below 100 mV). Determine $R_B$ for each pair of values $V$ and $I$. Draw a graph of $R_B$ as a function of $I$.
 
-(c) From the graph in point (b), select an appropriate point range on which to construct a linear fit to obtain, by extrapolation, the value $R_{B,0}$ when $I = 0$. Ricavare $R_{B,0}$ e $\Delta R_{B,0}$.
+c) From the graph in part b), select an appropriate range of points on which to construct a linear fit in order to obtain, by extrapolation, the value $R_{B,0}$ when $I = 0$. Derive $R_{B,0}$ and $\Delta R_{B,0}$.
 
-(d) Calculate the numerical values of $a$ and $\Delta a$ with $R_{B,0}$ expressed in $\Omega$ and $T_0$ in K, using the relation (6).
+d) Calculate the numerical values of $a$ and $\Delta a$, with $R_{B,0}$ expressed in $\Omega$ and $T_0$ in K, using relation (6).
 
 **Topic:** [[Modern-Quantum Physics]], [[Circuits]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Error Propagation (metodo)|Error Propagation]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -252,39 +252,39 @@ e) Dal grafico, sapendo che $c_2 = hc/k$, calcolare $h$ e $\Delta h$ con qualsia
 
 <div class="qlang-split" data-lang="en"></div>
 
-## Section 4  Photoresistor properties (LDR) and determination of the Planck constant
+## Section 4 — Properties of the Photoresistor (LDR) and Determination of Planck's Constant
 
-The tungsten filament of the bulb emits light according to Planck's law. For wavelengths $\lambda$ much smaller than the maximum wavelength of the spectrum, the Wien approximation shall apply:
+The tungsten filament of the light bulb emits light according to Planck's law. For wavelengths $\lambda$ much smaller than the wavelength at the maximum of the spectrum, the Wien approximation applies:
 
 $$u(\lambda, T) \approx c_1\,\lambda^{-5}\,e^{-c_2/(\lambda T)} \quad (2)$$
 
 where $c_2 = hc/k$ is the reduced Planck constant (to be determined).
 
-The $R$ resistance of the photoresistor (LDR) follows the law:
+The resistance $R$ of the photoresistor (LDR) follows the law:
 
 $$R = b\,E^{-\gamma} \quad (7)$$
 
-where $E$ is the illumination and $\gamma$ is an additional parameter ($\gamma < 1$ in the real case). Combining with the dependence on the filament temperature, the following results are obtained:
+where $E$ is the illuminance and $\gamma$ is a dimensionless parameter ($\gamma < 1$ in the real case). Combining this with the temperature dependence of the filament yields:
 
 $$R = c_3\,T^{-1{,}209\,\gamma}\,e^{\gamma c_2/(\lambda_0 T)} \quad (3)$$
 
-To determine $\gamma$: measure $R$ without a grey filter, then insert the grey filter (transmission rate 51,2%), measure $R'$. Because $E' = 0{,}512\,E$:
+To determine $\gamma$: measure $R$ without the gray filter, then insert the gray filter (transmittance 51.2%), and measure $R'$. Since $E' = 0{,}512\,E$:
 
 $$\gamma = \frac{\ln(R'/R)}{\ln(E/E')} = \frac{\ln(R'/R)}{\ln(1/0{,}512)} \quad (8)$$
 
-# # Questions #
+### Questions
 
-(a) Ensure that the LDR remains completely dark for at least 10 minutes. Connect the battery to the power meter and slowly increase the voltage of the bulb. Measure the $(V, I)$ pairs with $9{,}50\,\text{V} \leq V \leq 11{,}50\,\text{V}$ (at least 12 measurements); wait 10 minutes after $V > 9{,}5$ V before the first measurement, and 5 minutes between subsequent measurements. The LDR shall be $R$ for each pair.
+a) Ensure that the LDR remains in complete darkness for at least 10 minutes. Connect the battery to the potentiometer and slowly increase the voltage across the lamp. Measure the $(V, I)$ pairs with $9{,}50\,\text{V} \leq V \leq 11{,}50\,\text{V}$ (at least 12 measurements); wait 10 minutes after $V > 9{,}5$ V before the first measurement, and wait 5 minutes between subsequent measurements. Determine the $R$ of the LDR for each pair.
 
-(b) Once the minimum $R$ is reached, insert the gray filter, cover the base and record the new $R'$ resistance. Calculate $\gamma$ and $\Delta\gamma$ using (8).
+b) Once the minimum value of $R$ has been obtained, insert the gray filter, cover the base, and record the new resistance $R'$. Calculate $\gamma$ and $\Delta\gamma$ using (8).
 
-(c) Change the Eq. (3) to obtain the linear dependence of $\ln R$ on $1/T$. Write the equation as Eq. (9).
+c) Modify Eq. (3) to obtain the linear dependence of $\ln R$ on $1/T$. Write the resulting equation as Eq. (9).
 
-(d) Using the data in point (a), construct the table and draw the graph of the equation. (9) ($\ln R$ in funzione di $1/T$).
+d) Using the data from point a), construct the table and draw the graph of Eq. (9) ($\ln R$ as a function of $1/T$).
 
-(e) From the graph, knowing that $c_2 = hc/k$, calculate $h$ and $\Delta h$ by any method (statistical functions of the calculator are allowed).
+e) From the graph, knowing that $c_2 = hc/k$, calculate $h$ and $\Delta h$ by any method (calculator statistical functions are permitted).
 
-*Dati:* velocità della luce $c = 2{,}998 \times 10^8\,\text{m s}^{-1}$; costante di Boltzmann $k = 1{,}381 \times 10^{-23}\,\text{J K}^{-1}$.
+*Data:* speed of light $c = 2{,}998 \times 10^8\,\text{m s}^{-1}$; Boltzmann constant $k = 1{,}381 \times 10^{-23}\,\text{J K}^{-1}$.
 
 **Topic:** [[Modern-Quantum Physics]], [[Thermodynamics]], [[Circuits]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Error Propagation (metodo)|Error Propagation]], [[Photon Energy Relation (metodo)|Photon Energy Relation]]

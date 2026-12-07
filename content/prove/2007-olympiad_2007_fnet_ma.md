@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="USA 2007 — Quesito 1" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="USA 2007 — Quesito 1" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -58,10 +58,11 @@ in cui $r$ è in metri e $t$ in secondi. Quando l'oggetto attraversa l'asse x?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="USA 2007 — Quesito 2" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/cart"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="USA 2007 — Quesito 2" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/cart,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -108,10 +109,11 @@ Il grafico mostra la velocità come funzione del tempo per un'auto. Qual era l'a
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** [[Cart (object)|Cart]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="USA 2007 — Quesito 3" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="USA 2007 — Quesito 3" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -148,10 +150,11 @@ La coordinata di un oggetto è data come funzione del tempo da $x = 8t - 3t^2$, 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="USA 2007 — Quesito 4" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="USA 2007 — Quesito 4" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -188,10 +191,11 @@ Un oggetto viene rilasciato dal riposo e cade a una distanza $h$ durante il prim
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="USA 2007 — Quesito 5" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/block,object/cart,object/inclined-plane"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="USA 2007 — Quesito 5" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/block,object/cart,object/inclined-plane,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -228,10 +232,11 @@ Una scatola di giocattoli rimane a riposo su uno sciodo mentre lo sciodo viene t
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]], [[Cart (object)|Cart]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="USA 2007 — Quesito 6" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/cart"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="USA 2007 — Quesito 6" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/cart,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -268,10 +273,11 @@ Al tempo $t = 0$ un drag racer parte dal riposo all'origine e si muove lungo una
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cart (object)|Cart]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="USA 2007 — Quesito 7" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/battery,object/cart"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="USA 2007 — Quesito 7" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/battery,object/cart,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -308,10 +314,11 @@ L'energia chimica potenziale immagazzinata in una batteria viene convertita in e
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Battery (object)|Battery]], [[Cart (object)|Cart]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="USA 2007 — Quesito 8" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/star"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="USA 2007 — Quesito 8" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/star,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -348,10 +355,11 @@ Quando due stelle sono molto distanti, la loro energia potenziale gravitazionale
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="USA 2007 — Quesito 9" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/block,object/wedge,object/inclined-plane"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="USA 2007 — Quesito 9" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/block,object/wedge,object/inclined-plane,topic/newtonian-mechanics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -398,10 +406,11 @@ Una grande cucina si posa su una superficie orizzontale senza attrito, come most
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]], [[Wedge (object)|Wedge]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="USA 2007 — Quesito 10" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/wheel"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="USA 2007 — Quesito 10" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/wheel,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -448,10 +457,11 @@ Due ruote con nodi fissi, ciascuna di una massa di 1 kg, partono da riposo e ven
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Wheel (object)|Wheel]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="USA 2007 — Quesito 11" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/disk,object/sphere"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="USA 2007 — Quesito 11" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/disk,object/sphere,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -498,10 +508,11 @@ Un disco uniforme, un piccolo cerchio e una sfera uniforme, tutti con la stessa 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Disk (object)|Disk]], [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="USA 2007 — Quesito 12" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/rod,object/rope-string"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="USA 2007 — Quesito 12" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/rod,object/rope-string,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -523,14 +534,14 @@ A 2-kg rock is suspended by a massless string from one end of a uniform 1-meter 
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rod (object)|Rod]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rod (object)|Rod]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
 **Risposta:** **C** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Una roccia di 2 kg è sospesa da una corda senza massa da una estremità di un metro uniforme di 1 metro. Qual è la massa del metro se è bilanciato da una forza di supporto al punto di 0,20 metri?
+Una roccia di 2 kg è sospesa da una corda senza massa da una estremità di un bastone di misura uniforme di 1 metro. Qual è la massa del bastone di misura se è bilanciato da una forza di supporto al punto di 0,20 metri?
 
 - **A.** 0.20 kg
 - **B.** 1.00 kg
@@ -546,12 +557,13 @@ Una roccia di 2 kg è sospesa da una corda senza massa da una estremità di un m
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rod (object)|Rod]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rod (object)|Rod]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="USA 2007 — Quesito 13" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="USA 2007 — Quesito 13" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -588,7 +600,7 @@ Una particella si muove lungo l'asse x. Colpisce elasticamente di fronte ad una 
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="USA 2007 — Quesito 14" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/cart,object/wheel"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="USA 2007 — Quesito 14" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/cart,object/wheel,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -635,10 +647,11 @@ Quando la velocità di un'auto a motore posteriore aumenta su una strada orizzon
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cart (object)|Cart]], [[Wheel (object)|Wheel]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="USA 2007 — Quesito 15" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/disk,object/rope-string,object/block"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="USA 2007 — Quesito 15" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/disk,object/rope-string,object/block,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -660,7 +673,7 @@ A uniform disk ($I = \frac{1}{2}MR^2$) of mass 8.0 kg can rotate without frictio
 **Topic:** [[Rotational Dynamics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Disk (object)|Disk]], [[Rope/String (object)|Rope/String]], [[Block (object)|Block]]
+**Objects:** [[Disk (object)|Disk]], [[Rope-String (object)|Rope/String]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
 **Risposta:** **B** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
@@ -683,12 +696,13 @@ Un disco uniforme ($I = \frac{1}{2}MR^2$) di massa 8,0 kg può ruotare senza att
 **Topic:** [[Rotational Dynamics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Disk (object)|Disk]], [[Rope/String (object)|Rope/String]], [[Block (object)|Block]]
+**Objects:** [[Disk (object)|Disk]], [[Rope-String (object)|Rope/String]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="USA 2007 — Quesito 16" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/ball"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="USA 2007 — Quesito 16" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/ball,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -735,10 +749,11 @@ Una palla da baseball viene gettata sulla palla da basket. Il basket colpisce il
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 
-<span class="atom-split" id="q17" data-atom="q17" data-title="USA 2007 — Quesito 17" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/projectile"></span>
+<span class="atom-split" id="q17" data-atom="q17" data-title="USA 2007 — Quesito 17" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/projectile,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -775,10 +790,11 @@ Un piccolo oggetto di tipo punto viene gettato orizzontalmente da un edificio al
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 
-<span class="atom-split" id="q18" data-atom="q18" data-title="USA 2007 — Quesito 18" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/inclined-plane,object/block"></span>
+<span class="atom-split" id="q18" data-atom="q18" data-title="USA 2007 — Quesito 18" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/inclined-plane,object/block,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -825,10 +841,11 @@ Un piccolo pezzo di ghiaccio cade dal riposo in un ghiaccio parabolico senza att
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Inclined Plane (object)|Inclined Plane]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 
-<span class="atom-split" id="q19" data-atom="q19" data-title="USA 2007 — Quesito 19" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/spring,object/pulley,object/block"></span>
+<span class="atom-split" id="q19" data-atom="q19" data-title="USA 2007 — Quesito 19" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/spring,object/pulley,object/block,topic/conservation-of-energy,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -875,10 +892,11 @@ Una molla non Hookean ha forza $F = -kx^2$, dove $k$ è la costante della molla 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Spring (object)|Spring]], [[Pulley (object)|Pulley]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 
-<span class="atom-split" id="q20" data-atom="q20" data-title="USA 2007 — Quesito 20" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/block"></span>
+<span class="atom-split" id="q20" data-atom="q20" data-title="USA 2007 — Quesito 20" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/block,topic/conservation-of-energy,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -915,10 +933,11 @@ Una massa a punto si muove orizzontalmente tra due pareti su una superficie senz
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 
-<span class="atom-split" id="q21" data-atom="q21" data-title="USA 2007 — Quesito 21" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/sphere"></span>
+<span class="atom-split" id="q21" data-atom="q21" data-title="USA 2007 — Quesito 21" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/sphere,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -955,10 +974,11 @@ Se l'inerzia rotazionale di una sfera attorno ad un asse attraverso il centro de
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 
-<span class="atom-split" id="q22" data-atom="q22" data-title="USA 2007 — Quesito 22" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica"></span>
+<span class="atom-split" id="q22" data-atom="q22" data-title="USA 2007 — Quesito 22" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,topic/newtonian-mechanics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -995,10 +1015,11 @@ Due razzi sono nello spazio in un campo gravitazionale trascurabile. Tutte le os
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 
-<span class="atom-split" id="q23" data-atom="q23" data-title="USA 2007 — Quesito 23" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/planet"></span>
+<span class="atom-split" id="q23" data-atom="q23" data-title="USA 2007 — Quesito 23" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/planet,topic/newtonian-mechanics,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1022,7 +1043,7 @@ If a planet of radius $R$ spins with an angular velocity $\omega$ about an axis 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Se un pianeta di raggio $R$ ruota con una velocità angolare $\omega$ attorno a un asse passante per il Polo Nord, qual è il rapporto tra la forza normale sperimentata da una persona all'equatore e quella sperimentata da una persona al Polo Nord? Si assuma un campo gravitazionale costante $g$ e che entrambe le persone siano ferme rispetto al pianeta e si trovino al livello del mare.
+Se un pianeta di raggio $R$ ruota con una velocità angolare $\omega$ attorno a un asse che passa per il Polo Nord, qual è il rapporto tra la forza normale subita da una persona all'equatore e quella subita da una persona al Polo Nord? Si assuma un campo gravitazionale costante $g$ e si supponga che entrambe le persone siano ferme rispetto al pianeta e si trovino al livello del mare.
 
 - **A.** $\dfrac{\omega^2 R}{g}$
 - **B.** $\dfrac{\omega^2 R}{g}$
@@ -1030,9 +1051,16 @@ Se un pianeta di raggio $R$ ruota con una velocità angolare $\omega$ attorno a 
 - **D.** $1 + \dfrac{\omega^2 R}{g}$
 - **E.** $1 + \dfrac{\omega^2 R}{g}$
 
+**Topic:** [[Newtonian Mechanics]], [[Gravitation]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Planet (object)|Planet]]
+**Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
-<span class="atom-split" id="q24" data-atom="q24" data-title="USA 2007 — Quesito 24" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/ball,object/projectile"></span>
+
+<span class="atom-split" id="q24" data-atom="q24" data-title="USA 2007 — Quesito 24" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/ball,object/projectile,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1069,10 +1097,11 @@ Si lancia in aria una palla di massa $m$. Ignorare la resistenza dell'aria, ma s
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Ball (object)|Ball]], [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 
-<span class="atom-split" id="q25" data-atom="q25" data-title="USA 2007 — Quesito 25" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/block"></span>
+<span class="atom-split" id="q25" data-atom="q25" data-title="USA 2007 — Quesito 25" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/block,topic/oscillations-e-waves,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1109,10 +1138,11 @@ Trova il periodo di piccole oscillazioni di un pogo di acqua, che è un bastone 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 
-<span class="atom-split" id="q26" data-atom="q26" data-title="USA 2007 — Quesito 26" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/inclined-plane"></span>
+<span class="atom-split" id="q26" data-atom="q26" data-title="USA 2007 — Quesito 26" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/inclined-plane,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1149,10 +1179,11 @@ Un bagliotto carico di bambini parte dal riposo e scivola su una pendenza inneva
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 
-<span class="atom-split" id="q27" data-atom="q27" data-title="USA 2007 — Quesito 27" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/satellite"></span>
+<span class="atom-split" id="q27" data-atom="q27" data-title="USA 2007 — Quesito 27" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/satellite,topic/rotational-dynamics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1199,10 +1230,11 @@ Una stazione spaziale è costituita da due moduli vivi collegati a un hub centra
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Satellite (object)|Satellite]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 
-<span class="atom-split" id="q28" data-atom="q28" data-title="USA 2007 — Quesito 28" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/wheel"></span>
+<span class="atom-split" id="q28" data-atom="q28" data-title="USA 2007 — Quesito 28" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/wheel,topic/rigid-body-statics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1257,10 +1289,11 @@ Qual è il valore massimo di $\mu$ in modo che entrambi i pneumatici rimangano i
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Wheel (object)|Wheel]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 
-<span class="atom-split" id="q29" data-atom="q29" data-title="USA 2007 — Quesito 29" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/wheel"></span>
+<span class="atom-split" id="q29" data-atom="q29" data-title="USA 2007 — Quesito 29" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/wheel,topic/rigid-body-statics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1297,10 +1330,11 @@ Qual è il valore massimo di $\mu$ in modo che entrambi i pneumatici rimangano i
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Wheel (object)|Wheel]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 
-<span class="atom-split" id="q30" data-atom="q30" data-title="USA 2007 — Quesito 30" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/wheel"></span>
+<span class="atom-split" id="q30" data-atom="q30" data-title="USA 2007 — Quesito 30" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/wheel,topic/rigid-body-statics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1341,10 +1375,11 @@ Supponiamo che entrambe le gomme scivolassero: scivolavano senza ruotare. Qual �
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Wheel (object)|Wheel]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 
-<span class="atom-split" id="q31" data-atom="q31" data-title="USA 2007 — Quesito 31" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/rod"></span>
+<span class="atom-split" id="q31" data-atom="q31" data-title="USA 2007 — Quesito 31" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/rod,topic/rotational-dynamics,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1385,10 +1420,11 @@ Trova il rapporto $L/d$. (3 punti)
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 
-<span class="atom-split" id="q32" data-atom="q32" data-title="USA 2007 — Quesito 32" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/rod,object/pendulum"></span>
+<span class="atom-split" id="q32" data-atom="q32" data-title="USA 2007 — Quesito 32" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/rod,object/pendulum,topic/oscillations-e-waves,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1429,10 +1465,11 @@ Trova un'espressione per $\beta$ in termini di $k$. (7 punti)
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rod (object)|Rod]], [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 
-<span class="atom-split" id="q33" data-atom="q33" data-title="USA 2007 — Quesito 33" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/rod,object/pendulum"></span>
+<span class="atom-split" id="q33" data-atom="q33" data-title="USA 2007 — Quesito 33" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/rod,object/pendulum,topic/oscillations-e-waves,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1469,10 +1506,11 @@ Trova il valore massimo di $\beta$. 5 punti)
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rod (object)|Rod]], [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 
-<span class="atom-split" id="q34" data-atom="q34" data-title="USA 2007 — Quesito 34" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/cylinder,object/rope-string"></span>
+<span class="atom-split" id="q34" data-atom="q34" data-title="USA 2007 — Quesito 34" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/cylinder,object/rope-string,topic/rotational-dynamics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1496,7 +1534,7 @@ What is the angular momentum of the object with respect to the axis of the cylin
 **Topic:** [[Rotational Dynamics]], [[Conservation of Momentum]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Conservation Laws (metodo)|Conservation Laws]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Cylinder (object)|Cylinder]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
 **Risposta:** **B** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
@@ -1521,12 +1559,13 @@ Qual è il momento angolare dell'oggetto rispetto all'asse del cilindro nel mome
 **Topic:** [[Rotational Dynamics]], [[Conservation of Momentum]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Conservation Laws (metodo)|Conservation Laws]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Cylinder (object)|Cylinder]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 
-<span class="atom-split" id="q35" data-atom="q35" data-title="USA 2007 — Quesito 35" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/cylinder,object/rope-string"></span>
+<span class="atom-split" id="q35" data-atom="q35" data-title="USA 2007 — Quesito 35" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/cylinder,object/rope-string,topic/rotational-dynamics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1543,7 +1582,7 @@ What is the kinetic energy of the object at the instant that the rope breaks? (4
 **Topic:** [[Rotational Dynamics]], [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Cylinder (object)|Cylinder]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
 **Risposta:** **A** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
@@ -1561,12 +1600,13 @@ Qual è l'energia cinetica dell'oggetto nel momento in cui la corda si rompe? (4
 **Topic:** [[Rotational Dynamics]], [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Cylinder (object)|Cylinder]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 
-<span class="atom-split" id="q36" data-atom="q36" data-title="USA 2007 — Quesito 36" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/cylinder,object/rope-string"></span>
+<span class="atom-split" id="q36" data-atom="q36" data-title="USA 2007 — Quesito 36" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/cylinder,object/rope-string,topic/rotational-dynamics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1583,7 +1623,7 @@ What is the length (not yet wound) of the rope at the instant it breaks? (6 pts)
 **Topic:** [[Rotational Dynamics]], [[Conservation of Momentum]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Conservation Laws (metodo)|Conservation Laws]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Cylinder (object)|Cylinder]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
 **Risposta:** **D** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
@@ -1601,12 +1641,13 @@ Qual è la lunghezza della corda quando si rompe? 6 punti)
 **Topic:** [[Rotational Dynamics]], [[Conservation of Momentum]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Conservation Laws (metodo)|Conservation Laws]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Cylinder (object)|Cylinder]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 
-<span class="atom-split" id="q37" data-atom="q37" data-title="USA 2007 — Quesito 37" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/spring,object/block"></span>
+<span class="atom-split" id="q37" data-atom="q37" data-title="USA 2007 — Quesito 37" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/spring,object/block,topic/conservation-of-momentum,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1647,10 +1688,11 @@ Trova $v_f/v_0$. (7 punti)
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Spring (object)|Spring]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.15](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 
-<span class="atom-split" id="q38" data-atom="q38" data-title="USA 2007 — Quesito 38" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/spring,object/block"></span>
+<span class="atom-split" id="q38" data-atom="q38" data-title="USA 2007 — Quesito 38" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/spring,object/block,topic/conservation-of-energy,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1687,3 +1729,4 @@ Trova il rapporto tra l'energia cinetica totale del sistema di due masse dopo la
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Spring (object)|Spring]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.15](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)

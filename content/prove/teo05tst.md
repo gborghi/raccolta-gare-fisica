@@ -71,49 +71,48 @@ Dati necessari (e sufficienti): rapporto tra le masse della Terra e della Luna $
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Trittico lunare (chiaro di Luna, orbita, influenza lunare)**
+Lunar Triptych (Moonlight, Orbit, Lunar Influence)
 
-**PROBLEMA n. 1  Lunar triangle** *(100 points)*
+**PROBLEM No. 1 — Lunar Triptych** *(100 Points)*
 
-**A — Al chiaro di Luna...** *(30 Punti)*
+**A — In the Moonlight...** *(30 Points)*
 
-The apparent visual magnitude $m$ of a celestial body is a measure of the amount of light energy that, per unit time and surface, reaches the Earth; this amount is $\Phi$ and that of a body with (by convention) zero magnitude is $\Phi_0$, defined as:
-$$m = -2.5\log\frac{\Phi}{\Phi_0} \qquad \text{dove }\log\text{ indica il logaritmo in base 10.}$$
+The apparent visual magnitude $m$ of a celestial body is a measure of the amount of light energy that reaches Earth per unit time and per unit area; let $\Phi$ denote this quantity and $\Phi_0$ the quantity corresponding to a body having (by convention) a magnitude of zero; then $$m = -2.5\log\frac{\Phi}{\Phi_0} \qquad \text{dove }\log\text{ indica il logaritmo in base 10.}$$ is defined as:
 
-Assuming as a simplified assumption that the Moon reflects sunlight isotropically in the semispace of the illuminated surface and using only the observational data below, estimate the mean Moon surface reflectivity coefficient, defined as the $K$ ratio between diffused light and that incident.
+Assuming, as a simplifying hypothesis, that the Moon reflects sunlight isotropically in the half-space of the illuminated surface, and using only the observational data given below, estimate the mean reflectivity coefficient of the lunar surface, defined as the ratio $K$ of scattered light to incident light.
 
-DATES: apparent visual magnitude of the Sun $m_{\mathrm S} = -26.7$; apparent visual magnitude of the Full Moon $m_{\mathrm L} = -12.7$; apparent angular diameter of the Moon $\delta \approx 32'$.
+DATA: apparent visual magnitude of the Sun $m_{\mathrm S} = -26.7$; apparent visual magnitude of the full Moon $m_{\mathrm L} = -12.7$; apparent angular diameter of the Moon $\delta \approx 32'$.
 
-*NOTA: Tener conto del fatto che la distanza Terra–Luna è molto minore della distanza Sole–Terra.*
+*NOTE: Keep in mind that the Earth–Moon distance is much smaller than the Sun–Earth distance.*
 
-**B — L'orbita lunare** *(40 Punti)*
+**B — The Lunar Orbit** *(40 Points)*
 
-Suppose that the planets move in uniform circular motion around the Sun and the satellites in uniform circular motion around the planets; consider also known planar and in the same direction.
+Assume that the planets move in uniform circular motion around the Sun and that the satellites move in uniform circular motion around the planets; furthermore, assume that they are known to be coplanar and to move in the same direction.
 
-Under these conditions, in an inertial reference in solidarity with the Sun (hence heliocentric), the satellite describes a curve called an "epicycloid" whose appearance varies according to the geometric and kinematic parameters of the motions.
+Under these conditions, in an inertial frame of reference fixed to the Sun (hence heliocentric), the satellite traces a curve called an "epicycloid," whose appearance varies depending on the geometric and kinematic parameters of the motions.
 
-It is quite common to find illustrations of the Moon's trajectory in the heliocentric reference that show: (a) sinusoidal curves of motion, oscillating around the Earth's orbit; (b) curves that form "twistles" around the same orbit.
+It is fairly common to find illustrations of the Moon's trajectory in the heliocentric reference frame that show: (a) curves with a sinusoidal pattern, oscillating around Earth's orbit; (b) curves that form "curls" around the same orbit.
 
-The following are examples of the two curves, the concave of which is always facing the Earth, one of which is both **wrong** in the case of the Moon.
+The figure shows examples of the two curves, whose concavity always faces toward Earth; one of them—both of them are **incorrect** in the case of the Moon.
 
-1. Determine the dynamic and kinematic conditions under which each of these two situations occurs, expressing them in terms of the $\mu$ ratio between the masses of the central body and that of the satellite and the $\rho$ ratio between the planetary and satellite orbital rays ($\mu = m/M$ and $\rho = R/r$).
-2. Using the following table, identify an example for each of the two trajectories described above and with particular geometric characteristics instead present the moon described epicycloid, giving it a qualitative graphical representation.
+1. Determine the dynamic and kinematic conditions under which each of these two situations occurs, expressing them in terms of the ratio $\mu$ between the mass of the central body and the mass of the satellite, and in terms of the ratio $\rho$ between the radii of the planet's and the satellite's orbits ($\mu = m/M$ and $\rho = R/r$).
+2. Using the following table, identify an example for each of the two trajectories described above; instead, the epicycloid traced by the Moon has particular geometric characteristics, and provide a qualitative graphical representation of it.
 
-*[Tabella con $m/M$, $R$ in UA, satelliti e $r$ in $10^{-4}$ UA per Terra (Luna), Marte (Phobos), Giove (Io, Callisto), Saturno (Mimas, Titano).]*
+*[Table with $m/M$, $R$ in UA, satellites and $r$ in $10^{-4}$ UA for Earth (Moon), Mars (Phobos), Jupiter (Io, Callisto), Saturn (Mimas, Titan).]*
 
-**C — Influenza lunare** *(30 Punti)*
+**C — Lunar Influenza** *(30 Points)*
 
-The duration of the year (properly called tropical) is the interval between two successive spring equinoxes; these are the moments when the Earth's equatorial plane passes through the center of the Sun. The duration of the year (from the center of the Earth), crosses the celestial equator at the coinciding gamma point. Among the many factors that determine variations in the length of the year is also estimating the contribution of the Moon which, according to a mass not negligible compared to that of the Earth, appreciably disturbs the motion of the Earth's center; remember that the rotation of the Moon around the Earth takes place in the same direction as the Earth's rotation around the Sun.
+The duration of the year (properly speaking, the tropical year) is the interval between two successive vernal equinoxes; these are the instants at which the Earth's equatorial plane passes through the center of the Sun. The duration of the year (of the Earth's center) crosses the celestial equator at the coincident gamma point. Among the numerous factors that determine variations in the duration of the year is also the estimation of the Moon's contribution: given that the Moon has a mass not negligible relative to that of the Earth, it perturbs the motion of the Earth's center in a appreciable manner; it should be remembered that the Moon's rotation around the Earth occurs in the same direction as the Earth's rotation around the Sun.
 
-Simplifying the real situation strongly assumes that the center of mass of the EarthLunar system moves uniformly around the Sun, that the Moon moves uniformly around the Earth, on the same plane, completing (about) 12 and a half laps each year.
+By greatly simplifying the real situation, assume that the center of mass of the Earth–Moon system moves in uniform circular motion around the Sun, and that the Moon moves in uniform circular motion relative to the Earth, in the same plane, completing (approximately) twelve and a half revolutions per year.
 
-1. Show that the year lasts longer on average if the day of the Spring Equinox coincides with the First Quarter phase of the Moon.
-2. Assess the difference in minutes between that year and the next.
+1. Show that, on average, the year lasts longer if the day of the Spring Equinox coincides with the first quarter phase of the Moon.
+2. Evaluate the difference in minutes between that year and the following year.
 
-Necessary (and sufficient) data: Earth-Moon mass ratio $M/m = 81$; Moon orbit radius $r = 3.8\times 10^5\ \text{km}$; Earth speed $v\approx 30\ \text{km/s}$.
+Necessary (and sufficient) data: the ratio of the masses of the Earth and the Moon $M/m = 81$; the radius of the Moon's orbit $r = 3.8\times 10^5\ \text{km}$; the speed of the Earth $v\approx 30\ \text{km/s}$.
 
 <!--fig:start-->
-**p.1** — Traiettorie del satellite attorno al Sole
+**p.1** — Satellite trajectories around the Sun
 ![[_attachments/Teo05tst/Teo05tst_p1_f1.png]]
 <!--fig:end-->
 
@@ -162,23 +161,28 @@ Si facciano i calcoli numerici utilizzando i seguenti valori: diametro dello spe
 
 **Solar engine (spherical mirror and heat engine)**
 
-**PROBLEM no. 2 — Solar engine** *(100 points)*
+**PROBLEM No. 2 — Solar Engine** *(100 Points)*
 
-To drive a solar-powered engine, a large concave spherical mirror is used, with its axis oriented toward the Sun. A mechanism maintains this orientation over the course of the day. The sunlight is collected on the base of a black equilateral metal cylinder (that is, with height equal to the diameter) located at the focus of the mirror. The diameter of the cylinder has the minimum dimensions to collect all the reflected sunlight.
+To operate a solar-powered engine, a large concave spherical mirror is used, with its axis pointed toward the Sun. A mechanism maintains this orientation throughout the day. Sunlight is collected on the base of a black equilateral metal cylinder (that is, one whose height equals its diameter) located at the focal point of the mirror. The diameter of the cylinder is the minimum size needed to collect all the reflected sunlight.
 
-From the cylinder, by means of a coil inside it, heat is drawn that drives a heat engine whose lower thermostat is at ambient temperature $T_0$ and whose efficiency $\eta$ is 30% of that of a Carnot engine operating between the same thermostats. The cylinder also loses heat by radiation.
+Heat is extracted from the cylinder by means of a coil inside it; this heat drives a heat engine whose lower thermostat is at ambient temperature $T_0$ and whose efficiency $\eta$ is 30% of that of a Carnot engine operating between the same thermostats. The cylinder also loses heat by radiation.
 
 1. What is the diameter $e$ of the cylinder?
-2. What is the optical power that falls on the cylinder?
-3. Find an equation that relates the steady-state temperature $T$ of the cylinder (assumed constant throughout its volume) to the mechanical power $W$ generated by the heat engine.
-4. If the temperature of the cylinder is maintained at $1600\degree\text{C}$, what is the mechanical power delivered by the engine?
-5. Numerically, also describing the procedure followed, find the value to which the temperature of the cylinder should be stabilized so that the mechanical power delivered is – within 1% – the maximum possible, and by calculation the corresponding value of that mechanical power.
+2. What is the optical power incident on the cylinder?
+3. Find an equation relating the steady-state temperature $T$ of the cylinder (assumed constant throughout its volume) to the mechanical power $W$ generated by the heat engine.
+4. If the temperature of the cylinder is maintained at $1600\degree\text{C}$, what is the mechanical power delivered by the machine?
+5. By numerical means, also describing the procedure followed, determine the value to which the cylinder temperature should be stabilized so that the mechanical power delivered is, within 1%, the maximum possible, and, in the calculations, determine the corresponding value of that mechanical power.
 
-Perform the numerical calculations using the following values: diameter of the mirror $D_{\mathrm s} = 1.39\ \text{Gm}$; astronomical unit (Earth–Sun distance) $u = 150\ \text{Gm}$; solar irradiance at ground level $S = 900\ \text{W/m}^2$; radius of curvature of the mirror $R = 20.0\ \text{m}$; diameter of the mirror $d = 8.00\ \text{m}$; ambient temperature $T_0 = 20.0\degree\text{C}$; Stefan constant $\sigma = 56.7\ \text{nW m}^{-2}\text{K}^{-4}$.
+Carry out the numerical calculations using the following values: mirror diameter $D_{\mathrm s} = 1.39\ \text{Gm}$; astronomical unit (Earth–Sun distance) $u = 150\ \text{Gm}$; solar irradiance at ground level $S = 900\ \text{W/m}^2$; mirror radius of curvature $R = 20.0\ \text{m}$; mirror diameter $d = 8.00\ \text{m}$; ambient temperature $T_0 = 20.0\degree\text{C}$; Stefan constant $\sigma = 56.7\ \text{nW m}^{-2}\text{K}^{-4}$.
 
-*NOTE: Neglect the aberrations of the spherical mirror, the reflection losses on the mirror, the non-radiative losses by the cylinder, the shading produced by its supports, the heating of the cylinder by direct sunlight.*
+*NOTE: Ignore the aberrations of the spherical mirror, the reflection losses at the mirror, the non-radiative losses from the cylinder, the shading caused by its supports, and the heating of the cylinder by direct sunlight.*
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1fK3L6uika0gScRj0cqfcTLsPwyxm_Una/view)
+**Topic:** [[Geometric Optics]], [[Thermodynamics]]
+**Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Mirror (object)|Mirror]], [[Cylinder (object)|Cylinder]], [[Heat Engine (object)|Heat Engine]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1G6OLpgpbf4_RXz9QVLNclMa6G1Y5AXw_/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1fK3L6uika0gScRj0cqfcTLsPwyxm_Una/view)
 
 
 
@@ -212,31 +216,37 @@ Per i calcoli si usino i seguenti valori numerici: $\ell = 20.0\ \text{cm}$; $R 
 **Topic:** [[Electromagnetic Induction]], [[Circuits]], [[Magnetism]]
 **Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Wheel (object)|Wheel]], [[Battery (object)|Battery]], [[Block (object)|Block]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Wheel (object)|Wheel]], [[Battery (object)|Battery]], [[Block (object)|Block]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1G6OLpgpbf4_RXz9QVLNclMa6G1Y5AXw_/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1fK3L6uika0gScRj0cqfcTLsPwyxm_Una/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Weight lifting (electric wheel motor in a magnetic field)**
+Weightlifting (electric motor with wheel in a magnetic field)
 
-**PROBLEM no. 3 — Weight lifting** *(100 points)*
+**PROBLEM No. 3 — Weightlifting** *(100 Points)*
 
-A very elementary prototype of an electric motor can be made from a conducting wheel placed in a magnetic field. The wheel shown in the figure consists of a rim with 4 equal spokes of length $\ell$, each with resistance $R$, while the resistance of the rest of the circuit is negligible. Two sliding contacts connect the axle and the rim to a battery with electromotive force $V$. The magnetic field $\vec B$ is uniform and perpendicular to the plane of the wheel, as shown in the figure.
+A very elementary prototype of an electric motor can consist of a conducting wheel placed in a magnetic field. The wheel shown in the figure is made up of a rim with 4 equal spokes of length $\ell$, each having a resistance of $R$, while the resistance of the rest of the circuit is negligible. Two slip contacts connect the axle and the rim to a battery with an e.m.f. of $V$. The magnetic field $\vec B$ is uniform and perpendicular to the plane of the wheel, as shown in the figure.
+
 
 1. Determine the polarity of the battery and the value $V_0$ of the battery's emf so that the motor keeps the object of mass $M$ lifted as shown in the figure.
-2. Show that when the wheel moves at angular velocity $\omega$, across the ends of each spoke an induced emf $\mathcal{E} = \tfrac12\,\ell^2 B\omega$ is produced, indicating its direction, depending on whether the rotation makes the object hanging from the thread rise or descend.
-3. Once the motor is set in motion, with $V > V_0$, after a very brief transient phase the object is lifted at constant velocity; calculate this velocity.
+2. Prove that when the wheel moves with angular velocity $\omega$, an induced emf $\mathcal{E} = \tfrac12\,\ell^2 B\omega$ is generated across the ends of each spoke, indicating its direction depending on whether the rotation causes the object suspended from the string to rise or fall.
+3. Once the motor has been started, with $V > V_0$, after a very brief transient phase the object is raised at a constant speed; calculate this speed.
 4. Calculate the efficiency of the machine.
-5. If at a certain instant the generator is disconnected by moving the switch from position 1 to 2, the falling motion of the object also stops. Calculate the velocity in the braked falling motion.
-6. During operation the motor wheel heats up; assuming that the heat transferred to the outside can be neglected, assess whether the temperature increase of the wheel per revolution is greater when the object is being lifted or when it falls braked.
+5. If, at a given instant, the generator is disengaged by moving the switch from position 1 to position 2, the object's descent also comes to a halt. Calculate the velocity in the decelerated descent.
+6. During operation, the motor wheel heats up; assuming that the heat transferred to the surroundings can be neglected, determine whether the temperature rise of the wheel per revolution is greater when the object is being lifted or when it falls under deceleration.
 
-For the calculations use the following numerical values: $\ell = 20.0\ \text{cm}$; $R = 20\ \text{m}\Omega$; $V = 0.25\ \text{V}$; $B = 0.250\ \text{T}$; $M = 85\ \text{g}$; $g = 9.81\ \text{m s}^{-2}$.
+For the calculations, use the following numerical values: $\ell = 20.0\ \text{cm}$; $R = 20\ \text{m}\Omega$; $V = 0.25\ \text{V}$; $B = 0.250\ \text{T}$; $M = 85\ \text{g}$; $g = 9.81\ \text{m s}^{-2}$.
 
 <!--fig:start-->
-**p.3** — Conducting wheel in the magnetic field with mass
+**p.3** — Conducting wheel in a magnetic field with mass
 ![[_attachments/Teo05tst/Teo05tst_p3_f2.png]]
 <!--fig:end-->
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1fK3L6uika0gScRj0cqfcTLsPwyxm_Una/view)
+**Topic:** [[Electromagnetic Induction]], [[Circuits]], [[Magnetism]]
+**Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Wheel (object)|Wheel]], [[Battery (object)|Battery]], [[Block (object)|Block]], [[Rope-String (object)|Rope/String]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1G6OLpgpbf4_RXz9QVLNclMa6G1Y5AXw_/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1fK3L6uika0gScRj0cqfcTLsPwyxm_Una/view)

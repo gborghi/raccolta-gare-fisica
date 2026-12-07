@@ -39,7 +39,7 @@ Determina il valore dei coefficienti $c_i$ che caratterizzano le oscillazioni de
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]]
-**Objects:** [[Pendulum (object)|Pendulum]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1GrEtzKubhXwgReswPNItlrHNPMdI5U2N/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1D1M3LBmZsHDCGjjY1GjH7MHeQwllyXxi/view)
 
@@ -48,29 +48,29 @@ Determina il valore dei coefficienti $c_i$ che caratterizzano le oscillazioni de
 
 **Q.1.1** [40 p.]
 
-**Part I  The normal modes of oscillation**
+PART ONE – THE NORMAL MODES OF OSCILLATION
 
-The experimental apparatus consists of two coupled pendulums (M12 wires of equal mass $M$, suspended from a short wire with an interacting distance $d$) attached to a horizontal support wire. The characteristic lengths are: $L$ (length of the pendulums), $\ell_z$ (length of the centre of the support wire between the two attachment points), $d$ (distance between the two pendulums).
+The experimental setup consists of two coupled pendulums (M12 nuts with equal mass $M$, suspended from a short string with a center-to-center distance of $d$), fixed to a horizontal support string. The characteristic lengths are: $L$ (the length of the pendulums), $\ell_z$ (the length of the central section of the support string between the two attachment points), and $d$ (the distance between the two pendulums).
 
 It can be shown that the periods of the two normal modes of oscillation are:
 
 $$T_i = 2\pi\sqrt{\frac{L + c_i\,\ell_z}{g}}, \quad i = 1, 2 \quad (1)$$
 
-where $c_1$ characterises normal mode 1 (stage suspension) and $c_2$ normal mode 2 (counter-stage suspension).
+where $c_1$ characterizes normal mode 1 (pendulums in phase) and $c_2$ characterizes normal mode 2 (pendulums in antiphase).
 
-Determine the value of the coefficients $c_i$ that characterize the oscillations of normal mode 1 and normal mode 2. Set the apparatus so that $L = (40{,}0 \pm 0{,}1)\,\text{cm}$ and $d = (15{,}0 \pm 0{,}1)\,\text{cm}$ are fixed. It works for $\ell_z \geq 10\,\text{cm}$. The estimation of uncertainties is not required.
+Determine the value of the coefficients $c_i$ that characterize the oscillations of normal mode 1 and normal mode 2. Set up the apparatus so that $L = (40{,}0 \pm 0{,}1)\,\text{cm}$ and $d = (15{,}0 \pm 0{,}1)\,\text{cm}$ are fixed. Proceed for $\ell_z \geq 10\,\text{cm}$. No uncertainty estimation is required.
 
-*Suggest: it is recommended to work for increments of $\ell_z$ greater than or equal to 2 cm and to use at least 30 oscillations for period measurements.*
+*Suggestion: It is recommended to work in increments of $\ell_z$ that are greater than or equal to 2 cm and, for period measurements, to use at least 30 oscillations.*
 
 <!--fig:start-->
 ![[_attachments/NazSp26T/NazSp26T_p4_f1.png]]
-*Fig.3: lengths of the appliance by hanging them together*
+*Fig.3: lengths of the coupled pendulum apparatus*
 <!--fig:end-->
 
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]]
-**Objects:** [[Pendulum (object)|Pendulum]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1GrEtzKubhXwgReswPNItlrHNPMdI5U2N/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1D1M3LBmZsHDCGjjY1GjH7MHeQwllyXxi/view)
 
@@ -95,7 +95,7 @@ Effettua le misure di periodo necessarie per trovare la funzione $c_2 = f_1(d)$.
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]]
-**Objects:** [[Pendulum (object)|Pendulum]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1GrEtzKubhXwgReswPNItlrHNPMdI5U2N/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1D1M3LBmZsHDCGjjY1GjH7MHeQwllyXxi/view)
 
@@ -115,7 +115,7 @@ Performs the period measurements necessary to find the $c_2 = f_1(d)$ function. 
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]]
-**Objects:** [[Pendulum (object)|Pendulum]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1GrEtzKubhXwgReswPNItlrHNPMdI5U2N/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1D1M3LBmZsHDCGjjY1GjH7MHeQwllyXxi/view)
 

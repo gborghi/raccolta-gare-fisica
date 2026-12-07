@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="USA 2008 — Quesito 1" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/capacitor,object/wire,object/battery"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="USA 2008 — Quesito 1" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/capacitor,object/wire,object/battery,topic/electrostatics,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -74,7 +74,7 @@ Supponiamo, in ogni caso, che una differenza di potenziale positiva significhi c
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="USA 2008 — Quesito 2" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/gas,object/cylinder,object/piston,object/heat-engine"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="USA 2008 — Quesito 2" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/gas,object/cylinder,object/piston,object/heat-engine,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -127,7 +127,7 @@ d. Qual è l'efficienza di questo ciclo?
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="USA 2008 — Quesito 3" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/planet"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="USA 2008 — Quesito 3" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/planet,topic/thermodynamics,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -178,7 +178,7 @@ b. Trova un'espressione per la differenza di temperatura tra la superficie del p
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="USA 2008 — Quesito 4" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="USA 2008 — Quesito 4" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -249,7 +249,7 @@ d. From what height $h$ was the tape recorder dropped?
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="USA 2008 — Quesito 5" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/spring"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="USA 2008 — Quesito 5" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/spring,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -302,7 +302,7 @@ d. L'esperimento di cui sopra è possibile solo se il rapporto di massa $r$ è i
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="USA 2008 — Quesito 6" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/capacitor,object/ball,object/pendulum"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="USA 2008 — Quesito 6" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/capacitor,object/ball,object/pendulum,topic/electrostatics,topic/circuits,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -375,7 +375,7 @@ iii. Se invece le piastre sono collegate a una fonte di potenziale di CA in modo
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="USA 2008 — Quesito 7" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/lens,object/droplet"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="USA 2008 — Quesito 7" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/lens,object/droplet,topic/geometric-optics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -413,27 +413,27 @@ where $n_\text{liquid}$ and $n_\text{air}$ are the refractive indices of the liq
 
 <div class="qlang-split" data-lang="it"></div>
 
-La Società Optica d'America Domanda Bonus
+**Domanda bonus della Optical Society of America**
 
-I ricercatori hanno sviluppato una lente fatta di liquido. L'obiettivo sferico è costituito da una goccia di liquido trasparente che riposa su una superficie elettricamente controllabile. Quando la tensione della superficie viene modificata, la goccia stessa cambia forma; o cerca di "ball-up" più forte o diventa più piatta. La figura seguente è uno schema della lente liquida e di diversi parametri che la descrivono, tra cui lo spessore della lente ($t$), il raggio di curvatura della superficie superiore ($R$) e l'angolo di contatto ($\theta$), che rappresenta l'angolo tra la superficie piatta sotto la goccia e la tangente alla superficie curva al punto di contatto.
+I ricercatori hanno sviluppato una lente fatta di liquido. La lente sferica è costituita da una goccia di liquido trasparente che poggia su una superficie elettricamente controllabile. Quando si modifica la tensione della superficie, la goccia stessa cambia forma: o tende a "sfericizzarsi" con maggiore forza, oppure diventa più piatta. La figura sottostante è uno schizzo della lente liquida e di diversi parametri che la descrivono, tra cui lo spessore della lente ($t$), il raggio di curvatura della superficie superiore ($R$) e l'angolo di contatto ($\theta$), che rappresenta l'angolo tra la superficie piana sottostante la goccia e la tangente alla superficie curva nel punto di contatto.
 
-a. Quando viene applicata una certa tensione, aumentano sia l'angolo di contatto che lo spessore della lente (e la lente diventa più curva). In questo caso, il liquido è attratto o respinto dalla superficie?
+a. Quando viene applicata una determinata tensione, sia l'angolo di contatto sia lo spessore della lente aumentano (e la lente diventa più curva). In questo caso, il liquido viene attratto o respinto dalla superficie?
 
-b. Esprimere l'angolo di contatto come funzione di $R$ e $t$.
+b. Esprimi l'angolo di contatto in funzione di $R$ e $t$.
 
-c. Il volume totale della lente liquida è un parametro importante perché, man mano che la lente liquida cambia forma, il suo volume viene conservato. Calcolare il volume della lente in funzione di $R$ e $t$.
+c. Il volume totale della lente liquida è un parametro importante perché, man mano che la lente liquida cambia forma, il suo volume rimane costante. Calcolare il volume della lente in funzione di $R$ e $t$.
 
-d. Utilizzare il risultato della parte (b) per eliminare la variabile $t$ dall'espressione del volume e trovare $V(R, \theta)$.
+d. Usa il risultato ottenuto per la parte (b) per eliminare la variabile $t$ dall'espressione del volume e determina $V(R, \theta)$.
 
-e. Cambiando la tensione sulla superficie di controllo, si può modificare l'angolo di contatto $\theta$, che a sua volta modifica la distanza focale della lente $f$. La formula del lentigno può essere utilizzata per calcolare la distanza focale e viene data da
+e. Modificando la tensione sulla superficie di controllo, è possibile modificare l'angolo di contatto $\theta$, il quale a sua volta modifica la lunghezza focale della lente $f$. La formula del costruttore di lenti può essere utilizzata per calcolare la lunghezza focale ed è data da
 
 $$\frac{1}{f} = (n_\text{liquid} - n_\text{air})\left(\frac{1}{R_1} - \frac{1}{R_2}\right),$$
 
-dove $n_\text{liquid}$ e $n_\text{air}$ sono gli indici di rifrazione del liquido nella lente e dell'aria che la circonda, e $R_1$ e $R_2$ sono i raggi di curvatura delle due superfici della lente. Nella figura, $R_1$ è la faccia curva e $R_2$ è la faccia piatta. Utilizzare la formula del produttore di obiettivi per calcolare la distanza focale della lente in termini di volume totale del liquido, angolo di contatto e indici di rifrazione pertinenti.
+dove $n_\text{liquid}$ e $n_\text{air}$ sono gli indici di rifrazione del liquido all'interno della lente e dell'aria che la circonda, e $R_1$ e $R_2$ sono i raggi di curvatura delle due superfici della lente. Nella figura, $R_1$ è la faccia curva e $R_2$ è la faccia piana. Utilizzare la formula del costruttore di lenti per calcolare la lunghezza focale della lente in funzione del volume totale del liquido, dell'angolo di contatto e degli indici di rifrazione rilevanti.
 
 <!--fig:start-->
 ![[_attachments/2008 olympiad_2008_semi-final/2008 olympiad_2008_semi-final_p11_f5.png]]
-*L'obiettivo liquido con parametri R, t, theta*
+*Goccia di lente liquida con parametri R, t, theta*
 <!--fig:end-->
 
 **Topic:** [[Geometric Optics]], [[Fluid Mechanics]]

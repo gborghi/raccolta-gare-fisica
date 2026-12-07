@@ -10,6 +10,12 @@ pdf: gare di altri paesi/Germania/Rund2/46_IPhO_2015_2Rd_Aufgaben_Loesungen.pdf
 generator: llm-extracted
 tags:
   - kg/prova
+  - topic/newtonian-mechanics
+  - topic/rotational-dynamics
+  - topic/geometric-optics
+  - topic/thermodynamics
+  - topic/fluid-mechanics
+  - topic/oscillations-e-waves
 title: '[IPhO-DE 2015 Round 2]'
 ---
 

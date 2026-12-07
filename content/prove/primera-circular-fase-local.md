@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2014 · Prima circolare · fase locale — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2014 · Prima circolare · fase locale — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,topic/gravitation,topic/oscillations-e-waves,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -114,122 +114,74 @@ atentamente un saludo
 
 **Elena Giménez Martín**
 
-UNIVERSIDAD DE JAÉN
-Dipartimento di Fisica
+Università di Jaén Dipartimento di Fisica
 
-Elena Giménez Martín
-Dipartimento di Fisica
-Scuola Politecnica Superiore (A3‐418)
-UNIVERSIDAD DE JAÉN
-23071 JAÉN
-Telefono: +34 953 21 24 29
+Elena Giménez Martín Dipartimento di Fisica Scuola Politecnica Superiore (A3-418) UNIVERSITÀ DI JAÉN 23071 JAÉN Telefono: +34 953 21 24 29
 
 Fax: +34 953 21 28 38 egimenez@ujaen.es
 
-Campus Las Lagunillas, s/n. Edificio A3 – Telefono 953 21 24 29 – Fax 953 21 24 20 -23071- JAÉN
-Jaén, 30 gennaio 2014
+Campus Las Lagunillas, s/n. Edificio A3 – Telefono 953 21 24 29 – Fax 953 21 24 20 -23071- JAÉN Jaén 30 gennaio 2014 Sig. Responsabile del Dipartimento di Fisica e Chimica
 
-Sig. Responsabile del Dipartimento di Fisica e Chimica
+Caro amico e compagno:
 
-Caro amico e collega:
+Ti scrivo in questo periodo, come negli anni precedenti, per chiederti di nuovo il tuo impegno e la tua collaborazione affinché tu partecipi insieme ai tuoi alunni all'Olimpiade di Fisica. La data di svolgimento della fase locale, che, come ricorderai, avevamo concordato nella riunione tenutasi il 3 dicembre, sarà il prossimo 7 marzo, venerdì; come l'anno scorso, l'orario sarà dalle 17:00 alle 20:30. La prova si svolgerà nell'aula 6 dell'edificio B4, nel Campus de las Lagunillas dell'Università di Jaén. Il programma d'esame per la prova corrisponderà ai moduli di Gravitazione, Vibrazioni e Onde, ed Elettromagnetismo. È inoltre importante ripassare i contenuti del primo anno di Bachillerato relativi alla Cinematica, alla Dinamica e al Lavoro ed Energia, sia sotto l'aspetto teorico sia per quanto riguarda l'applicazione a problemi. La prova avrà due parti distribuite come segue: 1. Prima parte: un problema e quattro quesiti teorici (di ragionamento) dalle 17:00 alle 18:30. 2. Seconda parte: due problemi dalle 19:00 alle 20:30. Intendo avere pronti, nella settimana successiva allo svolgimento della prova, i risultati e la classifica con le medaglie, così da disporre di almeno tre pomeriggi per poter rivedere con gli studenti selezionati alcuni aspetti della prova sperimentale che non sono inclusi nei vostri programmi d'esame e che sono importanti in vista della parte pratica della Fase Nazionale. La Fase Nazionale si svolgerà a A Coruña dal 4 al 7 aprile; ringraziamo ancora una volta l'Università di Jaén per l'impegno che profonde nel coprire le spese di viaggio dei primi tre classificati e dell'insegnante accompagnatore. In questo messaggio ti invio in allegato la prima circolare. Approfitto di questo punto precedente per chiederti di discutere con i tuoi alunni che intendono partecipare del loro impegno, per quanto possibile, a portare avanti il percorso fino in fondo, cioè fino alla Fase Nazionale, così da poter preparare sia il viaggio sia il soggiorno con sufficiente anticipo. L'importanza e la grande esperienza che derivano dalla partecipazione alla Fase Nazionale saranno illustrate all'inizio della prova dallo studente di Ingegneria Jose Antonio Moral, che l'anno scorso è stato vincitore della Fase Locale, ha ottenuto la medaglia d'argento nella Fase Nazionale e ha ricevuto una menzione d'onore per il miglior approccio teorico, e che sta frequentando il Corso di Laurea in Ingegneria Industriale presso l'Università di Jaén. Credo che sia la persona che può meglio trasmettere ai partecipanti il significato di questa esperienza. Colgo l'occasione per indicarti che tutte le informazioni relative alle Olimpiadi di Fisica sono raccolte in questo link della Real Sociedad Española de Física: http://www.rsef.es/oef/ e che le informazioni relative alla Fase Locale di Jaén saranno aggiornate nella scheda Olimpiada 2014 del link, http://www10.ujaen.es/conocenos/departamentos/fisica/ponencia
 
-Ti scrivo in queste date, come negli anni precedenti, per chiederti nuovamente il tuo impegno e collaborazione affinché i tuoi studenti partecipino alla Olimpiade di Fisica. La data della fase locale, che ricorderai aver concordato nella riunione tenutasi il 3 dicembre, sarà venerdì 7 marzo prossimo e, come l'anno scorso, la durata sarà dalle 17.00 alle 20.30. La prova si svolgerà nell'aula 6 dell'edificio B4 del Campus Las Lagunillas dell'Università di Jaén.
+Università di Jaén Dipartimento di Fisica
 
-Il programma per la prova riguarderà i blocchi relativi alla Gravitazione, alle Vibrazioni e Onde ed all'Elettromagnetismo. È altrettanto importante rivedere i contenuti del primo anno del Biennio relativi alla Cinematica, Dinamica e Lavoro ed Energia, sia dal punto di vista teorico che applicativo in problemi.
-
-La prova sarà suddivisa in due parti, distribuite come segue:
-1. Prima parte: un problema e quattro domande teoriche (di ragionamento) dalle 17.00 alle 18.30.
-2. Seconda parte: due problemi dalle 19.00 alle 20.30.
-
-È mia intenzione avere i risultati e la classifica finale elaborata nella settimana successiva alla prova, al fine di poter disporre, almeno, di tre pomeriggi per ripassare con gli studenti selezionati alcuni aspetti della prova sperimentale non trattati nei vostri programmi e che sono importanti per la fase pratica della Fase Nazionale.
-
-La Fase Nazionale si svolgerà ad A Coruña dal 4 al 7 aprile, e nuovamente ringraziamo l'Università di Jaén per lo sforzo compiuto nel coprire le spese di viaggio dei primi tre classificati e del docente accompagnatore. In questo messaggio ti invio in allegato la prima circolare.
-
-Approfittando di questo punto, ti chiedo di comunicare ai tuoi studenti che potrebbero partecipare il loro impegno, nella misura del possibile, a raggiungere la conclusione del processo, ovvero la Fase Nazionale, al fine di poter organizzare con sufficiente anticipo sia il viaggio che il soggiorno.
-L'importanza e la grande esperienza di partecipare alla Fase Nazionale verranno illustrate all'inizio della prova dallo studente di Ingegneria, José Antonio Moral, vincitore della Fase Locale lo scorso anno, medaglia d'argento alla Fase Nazionale e menzione d'onore per il miglior approccio teorico, che sta frequentando la Laurea in Ingegneria Industriale all'Università di Jaén. Credo che sia la persona più adatta a trasmettere ai partecipanti il significato di questa esperienza.
-
-Approfitto per informarla che tutta l'informazione relativa alle Olimpiadi di Fisica è raccolta nel seguente link della Real Sociedad Española de Física: http://www.rsef.es/oef/ e che le informazioni relative alla Fase Locale di Jaén verranno aggiornate nella scheda Olimpiada 2014 del link http://www10.ujaen.es/conocenos/departamentos/fisica/ponencia.
-
-UNIVERSIDAD DE JAÉN
-Dipartimento di Fisica
-
-Elena Giménez Martín
-Dipartimento di Fisica
-Scuola Politecnica Superiore (A3‐418)
-UNIVERSIDAD DE JAÉN
-23071 JAÉN
-Telefono: +34 953 21 24 29
+Elena Giménez Martín Dipartimento di Fisica Scuola Politecnica Superiore (A3-418) UNIVERSITÀ DI JAÉN 23071 JAÉN Telefono: +34 953 21 24 29
 
 Fax: +34 953 21 28 38 egimenez@ujaen.es
 
 Campus Las Lagunillas, s/n. Edificio A3 – Telefono 953 21 24 29 – Fax 953 21 24 20 -23071- JAÉN
 
-Le ricordo che gli studenti partecipanti dovranno presentarsi muniti di D.N.I. e del modulo d'iscrizione originale. A supporto della prova potranno utilizzare soltanto una calcolatrice non programmabile, essendo vietato durante l'esame l'uso di qualsiasi dispositivo elettronico.
+Ti ricordo che gli studenti partecipanti dovranno presentarsi muniti di D.N.I. e dell'originale della scheda di iscrizione. Come materiale di supporto potranno utilizzare soltanto una calcolatrice non programmabile; durante l'esame è vietato l'uso di qualsiasi dispositivo elettronico.
 
-Le iscrizioni si effettueranno compilando il modulo allegato e inviandolo via email a:
-egimenez@ujaen.es, indicando nell'oggetto "PARTICIPAZIONE OLIMPIADE DI FISICA". Nel messaggio si dovrà spuntare la casella e richiedere la conferma di lettura. Il termine per le iscrizioni sarà dal lunedì 24 febbraio al mercoledì 5 marzo.
+Le iscrizioni si effettueranno compilando il modulo allegato e inviandolo per e-mail a: egimenez@ujaen.es, indicando nell'oggetto "PARTECIPAZIONE ALL'OLIMPIADE DI FISICA". Nel messaggio si dovrà selezionare la casella e richiedere la conferma di lettura. Il termine per l'iscrizione sarà dal lunedì 24 febbraio al mercoledì 5 marzo.
 
-Nel ringraziare profondamente per il tuo contributo e sperando di poter contare nuovamente, come negli anni precedenti, sulla tua ampia e qualificata partecipazione,
+Nella speranza di poter contare ancora per un anno sulla tua ampia e qualificata partecipazione, e ringraziandoti profondamente per la tua collaborazione,
 
-con i miei saluti distinti
+Cordiali saluti
+
+**Topic:** [[Gravitation]], [[Oscillations & Waves]], [[Electromagnetism]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1aKH-BzQ9ZyheUstU5ElUD0P04DGUZDMo/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
 **Elena Giménez Martín**
 
-UNIVERSITY OF JAÉN
-Department of Physics
+University of Jaén Department of Physics
 
-Elena Giménez Martín
-Department of Physics
-School of Polytechnic Engineering (A3‐418)
-UNIVERSITY OF JAÉN
-23071 JAÉN
-Phone: +34 953 21 24 29
+Elena Giménez Martín, Department of Physics, Higher Polytechnic School (A3-418), UNIVERSITY OF JAÉN, 23071 JAÉN, Phone: +34 953 21 24 29
 
 Fax: +34 953 21 28 38 egimenez@ujaen.es
 
-Campus Las Lagunillas, s/n. Building A3 – Phone 953 21 24 29 – Fax 953 21 24 20 -23071- JAÉN
-Jaén, January 30, 2014
+Campus Las Lagunillas, s/n. Building A3 – Telephone 953 21 24 29 – Fax 953 21 24 20 -23071- JAÉN Jaén 30 January 2014 Mr. Head of the Department of Physics and Chemistry
 
-Dear Department Head of Physics and Chemistry,
+Dear friend and colleague:
 
-I am writing to you at this time, as in previous years, to kindly request your continued effort and collaboration in involving your students in the Physics Olympiad. The local phase of the competition, which as you recall was agreed upon during our meeting on December 3rd, will take place next Friday, March 7th, from 5:00 p.m. to 8:30 p.m., just as last year. The exam will be held in classroom 6 of building B4 on the Las Lagunillas Campus of the University of Jaén.
+I am writing to you at this time, as in previous years, to once again ask for your efforts and cooperation in having your students take part in the Physics Olympiad. The date for the local round—which, as you will recall, we agreed on at our meeting on 3 December—will be next Friday, 7 March; as last year, the session will run from 5:00 p.m. to 8:30 p.m. The test will be held in Room 6 of Building B4, at the Las Lagunillas Campus of the University of Jaén. The syllabus for the test will cover the topics in the Gravitation, Vibrations and Waves, and Electromagnetism sections. It is also important to review the first-year Baccalaureate content on Kinematics, Dynamics, and Work and Energy, both in theoretical terms and in terms of problem-solving applications. The test will have two parts, arranged as follows: 1. First part: one problem and four theoretical (reasoning) questions, from 5:00 p.m. to 6:30 p.m. 2. Second part: two problems, from 7:00 p.m. to 8:30 p.m. My intention is to have the results and the classification medal standings prepared within the week following the test, so that we have at least three afternoons to review with the selected students certain aspects of the experimental test that are not included in your syllabi and that are important for the practical part of the National Round. The National Round will take place in A Coruña from 4 to 7 April, and once again we thank the University of Jaén for its efforts in covering the travel expenses of the top three finishers and of the accompanying teacher. In this message, I am sending you the first circular as an attachment. I will take this opportunity to ask you to discuss with your students who are thinking of taking part their commitment, as far as possible, to see the process through to the end—that is, to the National Round—so that both the trip and the stay can be arranged with sufficient time. The importance of and the great experience offered by participation in the National Round will be discussed at the start of the test by Jose Antonio Moral, an engineering student who was the winner of the Local Round last year, won a silver medal at the National Round, and received an honorable mention for the best theoretical approach; he is currently studying for a degree in Industrial Engineering at the University of Jaén. I believe he is the person best able to convey to the participants what this experience means. I take this opportunity to let you know that all information relating to the Physics Olympiads is collected at this link of the Royal Spanish Society of Physics: http://www.rsef.es/oef/, and that information relating to the Local Phase in Jaén will be updated in the 2014 Olympiad tab at the link http://www10.ujaen.es/conocenos/departamentos/fisica/ponencia.
 
-The exam syllabus will cover the topics in Gravitation, Vibrations and Waves, and Electromagnetism. Additionally, it is important to review the first-year Bachillerato content on Kinematics, Dynamics, and Work and Energy, both from a theoretical standpoint and in terms of problem-solving applications.
+University of Jaén Department of Physics
 
-The exam will consist of two parts, distributed as follows:
-1. First part: one problem and four theoretical questions (reasoning-based) from 5:00 p.m. to 6:30 p.m.
-2. Second part: two problems from 7:00 p.m. to 8:30 p.m.
-
-It is my intention to have the results and the ranking medal list prepared in the following week after the exam, so as to have at least three afternoons available to review with the selected students certain aspects of the experimental exam not covered in your syllabi, which are important for the practical part of the National Phase.
-
-The National Phase will take place in A Coruña from April 4th to 7th, and once again we thank the University of Jaén for its effort in covering travel expenses for the top three ranked students and their accompanying teacher. I am sending you, as an attachment to this message, the first circular.
-
-I take this opportunity to kindly ask you to discuss with your students who intend to participate, emphasizing their commitment—wherever possible—to go through the entire process up to the National Phase, so that we can adequately prepare both travel arrangements and accommodation in sufficient time.
-The importance and extensive experience of participating in the National Phase will be discussed at the beginning of the exam by Jose Antonio Moral, an Engineering student who won the Local Phase last year, earned a silver medal in the National Phase, and received an honorable mention for the best theoretical approach. He is currently pursuing a degree in Industrial Engineering at the University of Jaén. I believe he is best suited to convey to participants what this experience entails.
-
-I take the opportunity to inform you that all information regarding the Physics Olympiads can be found in this link from the Real Sociedad Española de Física: http://www.rsef.es/oef/, and that information about the Jaén Local Phase will be updated in the "Olimpiada 2014" tab of this link: http://www10.ujaen.es/conocenos/departamentos/fisica/ponencia.
-
-UNIVERSITY OF JAÉN
-Department of Physics
-
-Elena Giménez Martín
-Department of Physics
-School of Polytechnic Engineering (A3‐418)
-UNIVERSITY OF JAÉN
-23071 JAÉN
-Phone: +34 953 21 24 29
+Elena Giménez Martín Department of Physics Higher Polytechnic School (A3-418) UNIVERSITY OF JAÉN 23071 JAÉN Phone: +34 953 21 24 29
 
 Fax: +34 953 21 28 38 egimenez@ujaen.es
 
-Campus Las Lagunillas, s/n. Building A3 – Phone 953 21 24 29 – Fax 953 21 24 20 -23071- JAÉN
+Campus Las Lagunillas, s/n. Building A3 – Telephone 953 21 24 29 – Fax 953 21 24 20 -23071- JAÉN
 
-I remind you that participating students must bring their D.N.I. as well as the original copy of the registration form. As supporting materials, only non-programmable calculators will be allowed; the use of any electronic device during the exam is strictly prohibited.
+I remind you that participating students must attend bearing their D.N.I. as well as the original of the registration form. As supplementary material, they may use only a non-programmable calculator; the use of any electronic device during the exam is prohibited.
 
-Registrations will be carried out by completing the attached form and sending it via email to:
-egimenez@ujaen.es, indicating in the subject line PARTICIPATION IN PHYSICS OLYMPIAD. In the message, you must check the box and request a read receipt. The registration period will run from Monday 24 February to Wednesday 5 March.
+Registrations will be made by completing the attached form and sending it by email to: egimenez@ujaen.es, indicating "PARTICIPATION IN THE PHYSICS OLYMPIAD" in the subject line. In the message, the box must be checked and a read receipt requested. The registration period will run from Monday, 24 February to Wednesday, 5 March.
 
-Looking forward once again to counting on your broad and qualified participation, and sincerely thanking you for your collaboration,
+Looking forward to once again counting on your broad and qualified participation for another year, and expressing our deep gratitude for your collaboration,
 
-best regards
+Best regards
+
+**Topic:** [[Gravitation]], [[Oscillations & Waves]], [[Electromagnetism]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1aKH-BzQ9ZyheUstU5ElUD0P04DGUZDMo/view)

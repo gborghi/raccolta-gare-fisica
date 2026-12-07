@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 2018 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Elettromagnetismo,object/sphere,object/calorimeter"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 2018 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Elettromagnetismo,object/sphere,object/calorimeter,topic/thermodynamics,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -46,23 +46,15 @@ Calor específico del agua: $c_\text{agua} = 4180$ J/(kg K)
 
 <div class="qlang-split" data-lang="it"></div>
 
-Una sfera di ferro di 890 g ha un diametro di 6 cm e è di 0,05 mm più grande della sfera di ferro di 890 g.
-diametro di un buco che si trova in una piastra di rame di 89 g. Entrambe le masse
-sono a una temperatura di $30\ ^\circ\text{C}$.
+Una sfera di ferro di 890 g ha un diametro di 6 cm ed è 0,05 mm più grande del diametro di un foro presente in una piastra di rame di 89 g. Entrambe le masse si trovano a una temperatura di $30\ ^\circ\text{C}$.
 
-Se il sistema sfera-placca viene inserito in un recipiente adiabatico con 280 g di acqua a
-$60\ ^\circ\text{C}$
-- **A.** Qual è la temperatura di equilibrio finale?
-- **B.** La sfera passerà attraverso il buco quando il sistema raggiungerà l'equilibrio?
-- **C.** Che temperatura di equilibrio finale è richiesta per far passare la sfera attraverso il
-- Un buco?
+Se il sistema sfera-placca viene introdotto in un recipiente adiabatico con 280 g di acqua a $60\ ^\circ\text{C}$
+- **A.** Qual è la temperatura finale di equilibrio?
+- **B.** La sfera passerà attraverso il foro quando il sistema raggiungerà l'equilibrio?
+- **C.** Quale temperatura finale di equilibrio è richiesta affinché la sfera passi attraverso il
+buco?
 
-Dati utili:
-Coefficiente di dilatazione del rame: $\alpha_\text{cu} = 1{.}7\times10^{-5}\ ^\circ\text{C}^{-1}$
-Coefficiente di dilatazione del cervo: $\alpha_\text{fe} = 1{.}2\times10^{-5}\ ^\circ\text{C}^{-1}$
-Calore specifico del rame: $c_\text{cu} = 390$ J/(kg K)
-Calore specifico del ferro: $c_\text{fe} = 450$ J/(kg K)
-Calore specifico dell'acqua: $c_\text{agua} = 4180$ J/(kg K)
+Dati utili: Coefficiente di dilatazione del rame: $\alpha_\text{cu} = 1{.}7\times10^{-5}\ ^\circ\text{C}^{-1}$ Coefficiente di dilatazione del ferro: $\alpha_\text{fe} = 1{.}2\times10^{-5}\ ^\circ\text{C}^{-1}$ Calore specifico del rame: $c_\text{cu} = 390$ J/(kg K) Calore specifico del ferro: $c_\text{fe} = 450$ J/(kg K) Calore specifico dell'acqua: $c_\text{agua} = 4180$ J/(kg K)
 
 **Topic:** [[Thermodynamics]], [[Elasticity & Materials]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Stress-Strain Analysis (metodo)|Stress-Strain Analysis]]
@@ -72,23 +64,15 @@ Calore specifico dell'acqua: $c_\text{agua} = 4180$ J/(kg K)
 
 <div class="qlang-split" data-lang="en"></div>
 
-A 890 g iron sphere has a diameter of 6 cm and is 0.05 mm larger than the
-diameter of a hole located on an 89 g copper plate. Both masses
-are at a temperature of $30\ ^\circ\text{C}$.
+An iron sphere weighing 890 g has a diameter of 6 cm and is 0.05 mm larger than the diameter of a hole in a copper plate weighing 89 g. Both masses are at a temperature of $30\ ^\circ\text{C}$.
 
-If the sphere-plate system is inserted into an adiabatic container with 280 g of water to
-$60\ ^\circ\text{C}$
-- **A** What is the final equilibrium temperature?
+If the sphere-plate system is placed into an adiabatic container containing 280 g of water at $60\ ^\circ\text{C}$
+- **A.** What is the final equilibrium temperature?
 - **B.** Will the sphere pass through the hole when the system reaches equilibrium?
-- **C.** What is the final equilibrium temperature required for the sphere to pass through the
-What's the hole?
+- **C.** What final equilibrium temperature is required for the sphere to pass through the
+hole?
 
-Useful data:
-Copper dilation coefficient: $\alpha_\text{cu} = 1{.}7\times10^{-5}\ ^\circ\text{C}^{-1}$
-Coeficiente de dilatación del hiero: $\alpha_\text{fe} = 1{.}2\times10^{-5}\ ^\circ\text{C}^{-1}$
-The copper specific heat: $c_\text{cu} = 390$ J/(kg K)
-The specific heat of the iron: $c_\text{fe} = 450$ J/(kg K)
-The specific heat of the water: $c_\text{agua} = 4180$ J/(kg K)
+Useful data: Coefficient of thermal expansion of copper: $\alpha_\text{cu} = 1{.}7\times10^{-5}\ ^\circ\text{C}^{-1}$ Coefficient of thermal expansion of iron: $\alpha_\text{fe} = 1{.}2\times10^{-5}\ ^\circ\text{C}^{-1}$ Specific heat capacity of copper: $c_\text{cu} = 390$ J/(kg K) Specific heat capacity of iron: $c_\text{fe} = 450$ J/(kg K) Specific heat capacity of water: $c_\text{agua} = 4180$ J/(kg K)
 
 **Topic:** [[Thermodynamics]], [[Elasticity & Materials]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Stress-Strain Analysis (metodo)|Stress-Strain Analysis]]
@@ -98,7 +82,7 @@ The specific heat of the water: $c_\text{agua} = 4180$ J/(kg K)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 2018 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Elettromagnetismo,object/resistor,object/battery"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 2018 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Elettromagnetismo,object/resistor,object/battery,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -144,7 +128,7 @@ Consider the circuit of the figure and find:
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 2018 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Elettromagnetismo,object/gas,object/piston,object/spring,object/cylinder"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 2018 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Elettromagnetismo,object/gas,object/piston,object/spring,object/cylinder,topic/thermodynamics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -195,37 +179,28 @@ Constante de los gases $R = 8{,}31$ J/(mol K)
 
 <div class="qlang-split" data-lang="it"></div>
 
-Considerate il sistema della figura che consiste in una camera divisa in due parti per
-mezzo di un pistone di massa disprezzo. La camera sulla destra contiene 5 molli di
-un gas ideale monoatomo a $348\ ^\circ\text{C}$. La lunghezza della camera è $L = 1$ m e la sua sezione
-transversal es $A = 0{,}25\ \text{m}^2$. La camera sinistra è aperta e possiede un
-la resorsa (solo a parete) di lunghezza naturale $L_0 = 0{.}5$ m e costante
-$k = 10000\ \text{kg/s}^2$. Non c'è friczione tra il pistone e la camera.
+Si consideri il sistema della figura, costituito da una camera divisa in due parti mediante un pistone di massa trascurabile. La camera di destra contiene 5 moli di un gas ideale monoatomico a $348\ ^\circ\text{C}$. La lunghezza della camera è di $L = 1$ m e la sua sezione trasversale è $A = 0{,}25\ \text{m}^2$. La camera di sinistra è aperta e contiene una molla (vincolata unicamente alla parete) di lunghezza naturale $L_0 = 0{.}5$ m e costante elastica $k = 10000\ \text{kg/s}^2$. Non c'è attrito tra il pistone e la camera.
 
-a) Trova la posizione di equilibrio iniziale del pistone.
+a) Determini la posizione di equilibrio iniziale del pistone.
 
-Se ora l'estremità destra della camera si mette in contatto con una fonte a
-Temperatura $T_1$
+Ora, se l'estremità destra della camera entra in contatto con una sorgente a temperatura $T_1$
 
-b) Qual è la temperatura necessaria per far sì che, nello stato di equilibrio, la temperatura di
-ha la sua lunghezza naturale?
+b) Quale deve essere questa temperatura, affinché, nello stato di equilibrio, la molla
+Tenga su longitud naturale?
 
-Successivamente un agente esterno comprime ulteriormente il gas quasi staticamente.
-fino a raggiungere una pressione pari alla pressione di equilibrio di cui al punto (a) ($P_a$), seguendo:
-la retta:
+Successivamente, un agente esterno comprime ulteriormente il gas in modo quasi statico fino a raggiungere una pressione pari alla pressione di equilibrio del punto a) ($P_a$), seguendo la retta:
 
 $$P = \alpha V + 2{.}10^5\ \text{Pa}$$
 
 c)
-Calcolare la variazione di energia interna del gas in questo processo.
+Calcoli la variazione di energia interna del gas in questo processo.
 
-Il gas si espandono quasi staticamente dalla posizione di equilibrio del
-Se il volume di equilibrio di cui al punto (a) ($V_a$) è a pressione costante,
+Infine, il gas si espande in modo quasi statico dalla posizione di equilibrio del punto b) fino al volume di equilibrio del punto a) ($V_a$), a pressione costante.
 
 d) Determina il calore scambiato in quest'ultimo processo, indicando esplicitamente se
-viene assorbito o consegnato.
+es. assorbito o consegnato.
 
-e) Grafici il ciclo descritto nei passaggi b-d.
+e) Tracciare il grafico del ciclo descritto nei passaggi da b a d.
 
 Dati utili: Pressione atmosferica $P_0 = 1{,}013\times10^5\ \text{Pa}$
 
@@ -239,41 +214,32 @@ Costante dei gas $R = 8{,}31$ J/(mol K)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Consider the system of the figure consisting of a chamber divided into two parts by
-half a piston of despicable mass. The camera on the right contains 5 moles of
-a monoatomic ideal gas at $348\ ^\circ\text{C}$. The length of the chamber is $L = 1$ m and its section
-The cross-sectional dimension is $A = 0{,}25\ \text{m}^2$. The chamber on the left is open and has a
-spring (wall only) of natural length $L_0 = 0{.}5$ m and constant
-$k = 10000\ \text{kg/s}^2$. There is no friction between the piston and the camera.
+Consider the system shown in the figure, which consists of a chamber divided into two parts by a piston of negligible mass. The right-hand chamber contains 5 moles of a monatomic ideal gas at $348\ ^\circ\text{C}$. The length of the chamber is $L = 1$ m, and its cross-sectional area is $A = 0{,}25\ \text{m}^2$. The left-hand chamber is open and contains a spring (attached only to the wall) with a natural length of $L_0 = 0{.}5$ m and a spring constant of $k = 10000\ \text{kg/s}^2$. There is no friction between the piston and the chamber.
 
-(a) Find the starting equilibrium position of the piston.
+a) Find the initial equilibrium position of the piston.
 
-If now the right end of the camera is in contact with a source to
-temperatura $T_1$
+If now the right end of the chamber comes into contact with a source at temperature $T_1$
 
-(b) What is the temperature required to be used to ensure that the spring is in equilibrium?
-have its natural length?
+b) What must this temperature be for, in the equilibrium state, the spring
+Should it retain its natural length?
 
-Subsequently, an external agent further compresses the gas quasi-statically.
-Until a pressure equal to the equilibrium pressure of subparagraph (a) ($P_a$) is reached, following:
-the straight line:
+Subsequently, an external agent compresses the gas quasi-statically even further until a pressure equal to the equilibrium pressure of subparagraph a) ($P_a$) is reached, following the straight line:
 
 $$P = \alpha V + 2{.}10^5\ \text{Pa}$$
 
 c)
-Calculate the variation in the internal energy of the gas in this process.
+Calculate the change in internal energy of the gas in this process.
 
-Finally, the gas is almost statically expanded from the equilibrium position of the
-(b) to the equilibrium volume of (a) ($V_a$) at constant pressure.
+Finally, the gas is expanded quasi-statically from the equilibrium position in sub-item b) to the equilibrium volume in sub-item a) ($V_a$) at constant pressure.
 
-(d) Determine the heat exchanged in the latter process, explicitly indicating whether the heat exchanged in the latter process is
-It's absorbed or delivered.
+d) Determine the heat exchanged in this latter process, explicitly stating whether
+is absorbed or delivered.
 
-(e) Draw the cycle described in steps (b) to (d).
+e) Graph the cycle described in steps b–d.
 
-Useful data: atmospheric pressure $P_0 = 1{,}013\times10^5\ \text{Pa}$
+Useful data: Atmospheric pressure $P_0 = 1{,}013\times10^5\ \text{Pa}$
 
-The gas constant $R = 8{,}31$ J/(mol K)
+Gas constant $R = 8{,}31$ J/(mol K)
 
 **Topic:** [[Thermodynamics]], [[Newtonian Mechanics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[Hooke's Law (metodo)|Hooke's Law]]

@@ -10,6 +10,8 @@ pdf: gare di altri paesi/Brasile/OBF2015_Provas_Experimentais/OIFProvaExp1.pdf
 cluster: Meccanica
 n_problemi: '1'
 tags:
+  - topic/elasticity-e-materials
+  - topic/newtonian-mechanics
   - kg/prova
   - anno/2015
   - paese/Brasile

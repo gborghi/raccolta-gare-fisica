@@ -51,28 +51,33 @@ Two identical source of coherent monochromatic waves with the wavelength $\lambd
 
 **Problema 1 (10,0 punti)**
 
-*Competizione teorica – 14 gennaio 2017 (XIII IZhO). La competizione teorica dura 4 ore e comprende tre problemi.*
+*Competizione teorica — 14 gennaio 2017 (XIII IZhO). La competizione teorica dura 4 ore; ci sono tre problemi.*
 
 Questo problema è composto da tre parti indipendenti.
 
 ### Problema 1A (3,0 punti)
 
-Viene testata una nuova mitragliatrice a canne multiple ad alta cadenza di fuoco in grado di sparare $n = 100$ colpi al secondo. La velocità di volo di un proiettile è $u = 1000\ \mathrm{m/s}$ e la sua massa è $m = 10\ \mathrm{g}$. L’obiettivo è una scatola di sabbia con massa $M = 1000\ \mathrm{kg}$, sospesa verticalmente a una fune. Supponendo che tutti i proiettili rimangano conficcati nella scatola, calcolare l’angolo massimo di deviazione della scatola rispetto alla verticale dopo l’inizio del fuoco.
+Viene testata una nuova mitragliatrice multicanne a fuoco rapido per fornire $n = 100\ \text{shots/s}$. La velocità di volo di un proiettile è $u = 1000\ \mathrm{m/s}$ e la sua massa è pari a $m = 10\ \mathrm{g}$. Il bersaglio è una sabbiera di massa $M = 1000\ \mathrm{kg}$ sospesa verticalmente con una corda. Considerando che tutti i proiettili restano conficcati nella sabbiera, valutare l'angolo di deviazione massimo della sabbiera rispetto alla verticale dopo l'inizio della sparatoria.
 
 ### Problema 1B (4,0 punti)
 
-In uno spazio libero si trova una bolla con raggio $R_1$. Con l’aiuto di un ionizzatore esterno, la pellicola di sapone viene caricata rapidamente fino ad assumere un valore positivo di carica. Dopo un certo periodo di tempo, il raggio della bolla smette di cambiare e diventa uguale a $R_2 = 2R_1$. Calcolare la carica elettrica $q$ acquisita dalla pellicola di sapone, assumendo che sia trascurabile sia la sua capacità termica che la sua conducibilità termica. La tensione superficiale $\sigma$ della pellicola di sapone non dipende dalla temperatura, e l’aria viene considerata un gas ideale biatomico.
+Nello spazio libero, da qualche parte, c'è una bolla di raggio $R_1$. Con l'ausilio di un ionizzatore esterno, la pellicola di sapone viene rapidamente caricata fino a raggiungere un certo valore positivo; successivamente, dopo un certo intervallo di tempo, il raggio della bolla smette di variare e diventa uguale a $R_2 = 2R_1$. Determinare la carica elettrica $q$ acquisita dalla pellicola di sapone, sapendo che sia la sua capacità termica sia la sua conducibilità termica sono entrambe trascurabili. La tensione superficiale $\sigma$ della pellicola di sapone non dipende dalla temperatura. L'aria è considerata un gas ideale diatomico.
 
 ### Problema 1C (3,0 punti)
-*(La scheda separata con i punti $S_1$, $S_2$, $A_1$, $A_2$ e l’area ovale non è inclusa nel PDF ufficiale.)*
 
-Due sorgenti identiche di onde monocromatiche coerenti, con lunghezza d’onda $\lambda$, sono posizionate ai punti $S_1$ e $S_2$ (vedi la scheda separata fornita per questo sottoproblema). Sulla stessa scheda, la lunghezza d’onda corrisponde alle dimensioni dei due quadrati disegnati. I ricevitori delle onde sono situati ai punti $A_1$ e $A_2$. Ogni sorgente emette onde con la stessa intensità $I_0$, tale che il cambiamento dell’ampiezza dell’onda possa essere trascurato al variare della distanza dalle sorgenti. Sulla stessa scheda, tracciare i punti dell’area ovale evidenziata in cui va posta una terza sorgente per sopprimere completamente i segnali nei punti $A_1$ e $A_2$ contemporaneamente. Qual deve essere l’intensità dell’onda emessa dalla terza sorgente? Tutte le sorgenti emettono onde con la stessa fase e polarizzazione perpendicolare al piano della figura.
+<!-- Kepler: il foglio separato con S1, S2, A1, A2 e l'ovale non è nel PDF ufficiale. -->
+*(Il foglio separato contenente i punti $S_1$, $S_2$, $A_1$, $A_2$ e l'area ovale è stato distribuito durante la competizione; non è incluso nel PDF ufficiale.)*
 
-> **Attenzione!** Fare tutti i disegni necessari sulla stessa scheda fornita per questo sottoproblema, consegnarla insieme ai fogli risposta (Writing sheets) inserendola nella numerazione complessiva. In caso contrario, la risposta non verrà valutata.
+Due sorgenti identiche di onde monocromatiche coerenti con lunghezza d'onda $\lambda$ sono collocate nei punti $S_1$ e $S_2$ (per questo sottoproblema, si veda il foglio di carta separato fornito). Sul foglio di carta fornito, una lunghezza d'onda corrisponde alla dimensione dei due quadrati. I ricevitori delle onde si trovano nei punti $A_1$ e $A_2$. Ciascuna sorgente emette onde con la stessa intensità $I_0$, in modo tale che la variazione dell'ampiezza dell'onda possa essere trascurata al variare della distanza dalle sorgenti. Sullo stesso foglio di carta, per questo sottoproblema, tracciare i punti nell'area ovale evidenziata in cui si dovrebbe collocare una terza sorgente per sopprimere completamente, contemporaneamente, i segnali nei punti $A_1$ e $A_2$. Quale dovrebbe essere l'intensità dell'onda proveniente dalla terza sorgente? Tutte le sorgenti emettono onde con la stessa fase e con una polarizzazione perpendicolare al piano della figura.
+
+> **Attenzione!** Eseguite tutti i disegni necessari sullo stesso foglio di carta previsto per questo sottoproblema, raccoglietelo insieme ai fogli delle risposte, i fogli di scrittura, inserendolo nella numerazione complessiva. Altrimenti, la vostra risposta a questo sottoproblema non sarà valutata!
+
+**Topic:** [[Conservation of Momentum]], [[Electrostatics]], [[Wave Optics]]
+**Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Electric Potential Method (metodo)|Electric Potential Method]], [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 
 
 
-$n=100\\text{shots/s}$
 <span class="atom-split" id="q02" data-atom="q02" data-title="IZhO 2017 — Quesito 2" data-tags="kg/prova,paese/Kazakhstan,comp/IZhO,cluster/Newtonian Mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
@@ -139,58 +144,59 @@ Successfully passing the obstacle, the captain and his crew have discovered that
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Problema 2 (10,0 punti) — Un fantastico viaggio attraverso l’Universo**
+**Problema 2 (10,0 punti) — Viaggio fantastico attraverso l'Universo**
 
-Una navicella spaziale da ricognizione di una civiltà molto avanzata esplora l’universo. In questo problema vi viene chiesto di analizzare alcune situazioni legate a questo tipo di viaggi interstellari dal punto di vista fisico. Per tutti i calcoli numerici si utilizzi la costante gravitazionale nota, pari a $G = 6{,}672\times10^{-11}\ \mathrm{m^3/(kg\cdot s^2)}$.
+Una navicella spaziale da ricognizione della civiltà ben sviluppata solca l'universo. In questo problema, ti si chiede di considerare, dal punto di vista fisico, alcune situazioni di quel viaggio interstellare. Per tutti i calcoli numerici, considera la costante gravitazionale nota e pari a $G = 6.672\times10^{-11}\ \mathrm{m^3/(kg\cdot s^2)}$.
 
-### 1. Pianeti con forme strane (3,9 punti)
+### 1. Pianeti dalle forme strane (3,9 punti)
 
-A una certa distanza dalla navicella, il comandante scopre il primo pianeta la cui forma è quella di un parallelepipedo con base quadrata di lato $a$ e spessore molto piccolo, tale che $h \ll a$. Il comandante ordina di proseguire verso il centro del pianeta, come mostrato nella figura sottostante.
+A una certa distanza dal veicolo spaziale, il capitano dell'equipaggio scopre il primo pianeta, che ha una forma strana di parallelepipedo con base quadrata di lato $a$ e uno spessore molto piccolo, $h \ll a$. Il capitano dà l'ordine di seguire una rotta verso il centro del pianeta, come mostrato nella figura sottostante.
 
 ![[IZhO-2017-Theory_eng_p3_f1.png]]
 
-È stato scoperto che, dopo lo spegnimento del motore, l’accelerazione di caduta libera $g$ della navicella spaziale, fornita dal pianeta a distanze molto maggiori di $h$, rimane proporzionale all’angolo solido $\Omega$ con cui il pianeta viene visto dalla navicella, cioè:
+Dopo aver spento il motore, è stato rivelato che l'accelerazione della caduta libera $g$ dell'astronave, che il pianeta fornisce a distanze molto maggiori $h$, rimane proporzionale all'angolo solido $\Omega$ sotto il quale il pianeta è visto dall'astronave, vale a dire:
 
 $$g = \alpha\Omega.$$
 
-L’angolo solido $\Omega$ è una porzione dello spazio che unisce tutti i raggi che partono da un dato punto (il vertice) e intersecano una superficie (chiamata superficie sottendente l’angolo solido). Il confine dell’angolo solido è rappresentato da una certa superficie conica.
-L’angolo solido viene misurato in base al rapporto tra la superficie $S$ della sfera centrata nel vertice e tagliata da questo angolo solido, e il quadrato del raggio della sfera:
-$$\Omega = \frac{S}{R^2}.$$
-Gli angoli solidi vengono misurati con quantità astratte e senza dimensioni. L’unità di misura dell’angolo solido è lo steradiante; nel SI, uno steradiante corrisponde all’angolo solido che taglia una superficie di area $R^2$ da una sfera di raggio $R$. L’intera sfera corrisponde all’angolo solido di $4\pi$ steradianti, considerando qualsiasi vertice situato all’interno della sfera, in particolare il suo centro.
+>L'angolo solido $\Omega$ è una parte dello spazio che raccoglie tutti i raggi emessi da un dato punto (il vertice) e che intersecano una superficie (detta superficie sottendente l'angolo solido). Il contorno dell'angolo solido è una certa superficie conica. >L'angolo solido si misura mediante il rapporto tra l'area $S$ della sfera avente centro nel vertice, area che viene tagliata da tale angolo solido, e il quadrato del raggio della sfera: > $$\Omega = \frac{S}{R^2}.$$ > Gli angoli solidi si misurano mediante grandezze astratte adimensionali. L'unità di misura dell'angolo solido è lo steradiano, che, nelle unità SI, è uguale all'angolo solido che delimita un'area di superficie pari a $R^2$ su una sfera di raggio $R$. L'intera sfera corrisponde all'angolo solido di $4\pi$ steradiani (angolo solido totale) a partire da qualsiasi vertice situato all'interno della sfera, in particolare dal centro della sfera.
 
 ![[IZhO-2017-Theory_eng_p3_f2.png]]
 
-Dopo essere atterrati sulla superficie del pianeta e aver raccolto dei campioni di terreno, gli scienziati riferirono al capitano che il pianeta era composto da un materiale omogeneo la cui densità era pari a $\rho_1 = 3000\ \mathrm{kg/m^3}$, e che l’accelerazione di caduta libera vicino al centro geometrico del pianeta rimaneva quasi costante, uguale a $g_1 = 9{,}81\times10^{-2}\ \mathrm{m/s^2}$.
+Dopo essere atterrati sulla superficie del pianeta e aver prelevato i campioni di suolo, gli scienziati hanno riferito al capitano che il pianeta è composto da un materiale omogeneo con densità $\rho_1 = 3000\ \mathrm{kg/m^3}$ e che l'accelerazione di caduta libera nei pressi del centro geometrico della superficie del pianeta rimane quasi costante ed è pari a $g_1 = 9{,}81\times10^{-2}\ \mathrm{m/s^2}$.
 
-**1.1** [0,7 punti] Trovare e calcolare lo spessore $h$ del pianeta.
+**1.1** [0,7 punti] Trova e calcola lo spessore del pianeta $h$.
 
-**1.2** [0,5 punti] Trovare e calcolare il coefficiente $\alpha$.
+**1.2** [0,5 punti] Trova e calcola il coefficiente $\alpha$.
 
-Dopo aver lasciato il primo pianeta, il capitano e la sua squadra incontrarono un altro pianeta esotico la cui forma ricordava una piramide regolare con base quadrata di lato $a = 10000\ \mathrm{km}$ e altezza pari a $\frac{a}{2}$.
+Dopo aver lasciato il primo pianeta, il capitano e il suo equipaggio incontrano un altro pianeta esotico che dà forma a una piramide regolare con base quadrata di lato $a = 10000\ \mathrm{km}$ e di altezza $\frac{a}{2}$.
 
-**1.3** [0,7 punti] Trovare e calcolare l’accelerazione di caduta libera $g_2$ misurata sulla sommità di questo pianeta piramidale, dato che la sua densità era uguale a $\rho_2 = 4500\ \mathrm{kg/m^3}$.
+**1.3** [0,7 punti] Trova e calcola l'accelerazione di caduta libera $g_2$ misurata alla sommità del pianeta piramidale uniforme, se la sua densità è uguale a $\rho_2 = 4500\ \mathrm{kg/m^3}$.
 
-La navicella spaziale lasciò il pianeta piramidale dalla sua sommità, partendo con una velocità parabolica caratteristica di $v_1 = 3{,}45\ \mathrm{km/s}$. Il prossimo pianeta che la navicella incontrò lungo il suo percorso era un cubo perfettamente regolare con lato $a$. Dopo misurazioni precise, il capitano e la sua squadra scoprirono che la densità di questo pianeta cubico era pari a $\rho_3 = 5000\ \mathrm{kg/m^3}$.
+Il veicolo spaziale ha lasciato il pianeta piramidale dalla sua sommità, partendo con la caratteristica velocità parabolica $v_1 = 3{,}45\ \mathrm{km/s}$. Il prossimo pianeta che il veicolo spaziale ha incontrato lungo il suo percorso è quello a forma di cubo perfetto e uniforme con lato $a$. Dopo misurazioni accurate, il capitano e il suo equipaggio hanno scoperto che la densità del pianeta cubico è $\rho_3 = 5000\ \mathrm{kg/m^3}$.
 
-**1.4** [2,0 punti] Trovare e calcolare la velocità parabolica $v_2$ necessaria affinché la navicella spaziale parta da uno dei vertici del pianeta cubico.
+**1.4** [2,0 punti] Trova e calcola la velocità parabolica $v_2$ necessaria per la navicella spaziale per partire da uno dei vertici del pianeta cubico.
 
 ### 2. Nube polverosa (6,1 punti)
 
-La navicella spaziale incontra una nube di polvere molto estesa e massiccia, il cui raggio è pari a $R = 1{,}50\times10^{7}\ \mathrm{km}$ e la cui densità è omogenea, con valore $\rho_4 = 50{,}0\ \mathrm{kg/m^3}$. La velocità della navicella spaziale a una grande distanza dalla nube raggiunge il valore di $v_\infty = 100\ \mathrm{km/s}$, e il parametro d’impatto, misurato dal centro della nube, è uguale a $b = 1{,}50\times10^{8}\ \mathrm{km}$. Il motore rimane spento.
+Il veicolo spaziale incontra una nube di polvere molto grande e massiccia, con raggio $R = 1{,}50\times10^{7}\ \mathrm{km}$ e densità omogenea $\rho_4 = 50{,}0\ \mathrm{kg/m^3}$. A grande distanza dalla nube, la velocità del veicolo spaziale raggiunge il valore $v_\infty = 100\ \mathrm{km/s}$, e il parametro d'impatto misurato a partire dal centro della nube è pari a $b = 1{,}50\times10^{8}\ \mathrm{km}$. Il motore rimane spento.
 
 ![[IZhO-2017-Theory_eng_p4_f3.png]]
 
-**2.1** [2,5 punti] Trovare e calcolare la coordinata del punto in cui la navicella spaziale entra nella nube di polvere, caratterizzata dall’angolo $\theta$.
+**2.1** [2,5 punti] Trova e calcola la coordinata dell'ingresso dell'astronave nella nube di polvere, caratterizzata dall'angolo $\theta$.
 
-**2.2** [2,0 punti] Trovare e calcolare la distanza minima $r_{min}$ alla quale la navicella spaziale passa dal centro della nube. La resistenza al movimento causata dalle particelle della nube può essere trascurata.
+**2.2** [2,0 punti] Determina e calcola la distanza minima $r_{min}$ a cui la navicella spaziale sorvola il centro della nube. Si può trascurare la resistenza al moto della navicella spaziale causata dalle particelle della nube.
 
-Essendo impossibile evitare una collisione con la nube, il comandante della navicella decide di accendere i motori, aumentando così la velocità $v_\infty$.
+Assicurandosi che sia impossibile evitare una collisione con la nube, il comandante dell'astronave decide di accendere il motore, aumentando così la velocità $v_\infty$.
 
-**2.3** [1,0 punti] Trovare e calcolare la velocità minima $v_{\infty,min}$ alla quale la navicella spaziale può passare in sicurezza accanto alla nube di polvere.
+**2.3** [1,0 punti] Trova e calcola la velocità minima $v_{\infty,min}$ alla quale la navicella spaziale sorvola senza pericoli la nube di polvere.
 
-Dopo aver superato con successo questo ostacolo, il comandante e il suo equipaggio scoprono che le particelle della nube di polvere contengono elementi preziosi.
+Dopo aver superato con successo l'ostacolo, il capitano e il suo equipaggio hanno scoperto che le particelle delle nubi di polvere contengono elementi preziosi.
 
-**2.4** [0,6 punti] Trovare il lavoro minimo $A$ necessario per trasportare gradualmente tutte le particelle di polvere in un impianto di lavorazione molto lontano.
+**2.4** [0,6 punti] Determina il lavoro minimo $A$ che deve essere compiuto per portare gradualmente tutte le particelle di polvere in un impianto di lavorazione molto remoto.
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Kepler's Laws (metodo)|Kepler's Laws]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 
 
 
@@ -291,78 +297,82 @@ Consider an arbitrary lateral edge, except zeroth ($k = 0$) and the last ($k = N
 
 ### 1. Introduzione matematica (3,0 punti)
 
-Per definizione, si dice che i termini di una sequenza numerica seguono una relazione ricorsiva quando ciascun termine successivo può essere espresso in termini dei termini precedenti. Ad esempio, in una progressione geometrica ben nota, si ha
+Per definizione, si ritiene che i termini della successione numerica obbediscano alla relazione di ricorrenza se ciascun termine successivo viene espresso tramite i precedenti. Ad esempio, per una nota progressione geometrica si ha
 
 $$x_k = \lambda x_{k-1}, \qquad (1)$$
 
-dove $k = 1, 2, 3, \ldots$, $\lambda$ rappresenta un numero fisso e il termine zero della sequenza numerica ha il valore $A$, cioè $x_0 = A$.
+dove $k = 1, 2, 3, \ldots$, $\lambda$ indica un numero fisso e il termine di ordine zero della successione numerica ha un certo valore di $A$, cioè $x_0 = A$.
 
-**1.1** [0,2 punti] Ottenere una formula esplicita per qualsiasi termine della sequenza $x_k$, cioè esprimerlo in funzione del numero d’ordine $k$, del valore iniziale $A$ e di $\lambda$.
+**1.1** [0,2 punti] Ottieni una formula esplicita per un termine arbitrario della successione $x_k$, cioè esprimilo tramite il numero successivo $k$, il valore iniziale $A$ e $\lambda$.
 
 Consideriamo il numero $\lambda = 2 + \sqrt{3}$. Elevandolo alla potenza naturale $k$, il risultato può essere espresso nella seguente forma
 
 $$\lambda^k = p_k + q_k\sqrt{3}, \qquad (2)$$
 
-dove $p_k, q_k$ indicano alcuni numeri interi.
+dove $p_k, q_k$ denotano alcuni numeri interi.
 
-**1.2** [0,4 punti] Trovare le relazioni di ricorsione che esprimono i valori di $p_k, q_k$ in termini dei valori precedenti $p_{k-1}, q_{k-1}$. Trovare anche le relazioni inverse che esprimono $p_{k-1}, q_{k-1}$ in termini di $p_k, q_k$.
+**1.2** [0,4 punti] Determina le relazioni di ricorrenza che esprimono i valori di $p_k, q_k$ in funzione dei valori precedenti di $p_{k-1}, q_{k-1}$. Determina inoltre le relazioni inverse che esprimono $p_{k-1}, q_{k-1}$ in funzione di $p_k, q_k$.
 
-**1.3** [0,7 punti] Calcolare i valori numerici dei coefficienti $p_k, q_k$ per $k = 1, 2, 3, 4, 5$.
+**1.3** [0,7 punti] Calcola i valori numerici dei coefficienti $p_k, q_k$ per $k = 1, 2, 3, 4, 5$.
 
-**1.4** [0,2 punti] Esprimere il numero $\lambda^{-k} = \left(2 + \sqrt{3}\right)^{-k}$ in termini di $p_k, q_k$.
+**1.4** [0,2 punti] Esprimi il numero $\lambda^{-k} = \left(2 + \sqrt{3}\right)^{-k}$ in funzione di $p_k, q_k$.
 
-Siano i termini di una certa successione numerica legati dalla relazione ricorsiva
+Si faccia sì che i termini di una certa successione numerica obbediscano alla relazione di ricorrenza
 
 $$x_{k+1} = 4x_k - x_{k-1}, \quad k = 1, \ldots, N-1, \qquad (3)$$
 
-dove è noto che $N$ è un numero intero, $x_0 = A$ e $x_N = B$, dove $A, B$ indicano valori specifici.
+Dove si sa che $N$ è un certo numero intero, $x_0 = A$ e $x_N = B$, $A, B$ indicano alcuni valori.
 
-**1.5** [1,0 punti] Ottenere una formula esplicita per qualsiasi termine $x_k$ della sequenza (3), cioè esprimerlo in termini del numero $k$ e dei valori $A, B, N$.
+**1.5** [1,0 punti] Ottieni una formula esplicita per un termine arbitrario $x_k$ della successione (3), cioè esprimi tale termine in funzione del numero $k$ e dei valori $A, B, N$.
 
-**1.6** [0,5 punti] Ottenere una formula esplicita per qualsiasi termine $x_k$ della sequenza (3) utilizzando i valori $p_k, q_k$ determinati nelle parti 1.2-1.3.
+**1.6** [0,5 punti] Ottenere una formula esplicita per un termine arbitrario $x_k$ della successione (3) tramite $p_k, q_k$, trovato in 1.2-1.3.
 
-> **Suggerimento.** La soluzione alla relazione ricorsiva (3) deve essere cercata nella forma $x_k = C\lambda^k$, dove $C$ è una costante. Determinare per quali valori di $\lambda$ questa formula sia valida e costruire una soluzione esatta che soddisfi tutte le condizioni richieste.
+> **Suggerimento.** La soluzione della relazione di ricorrenza (3) va cercata nella forma $x_k = C\lambda^k$, dove $C$ è una costante. Determina per quali valori di $\lambda$ ciò è possibile e costruisci una soluzione esatta che soddisfi tutte le condizioni sopra enunciate.
 
-### 2. Telaio di filo a forma di prisma (7,0 punti)
+### 2. Telaio a filo a forma di prisma (7,0 punti)
 
-Sono molto comuni problemi in cui si deve calcolare la resistenza elettrica di una semplice telaio di filo. Di seguito è mostrato un esempio di tale telaio a forma di cubo; supponiamo che la resistenza elettrica di ciascuno spigolo sia uguale a $R_0$.
+Sono ben noti i problemi in cui si deve determinare la resistenza elettrica di una semplice struttura a telaio filiforme. Di seguito è riportato un esempio di tale struttura, a forma di cubo. Si supponga che la resistenza elettrica di ciascun spigolo sia pari a $R_0$.
 
 ![[IZhO-2017-Theory_eng_p6_f4.png]]
 
-**2.1** [0,8 punti] Calcolare la resistenza totale del cubo quando la sorgente elettrica è collegata a due vertici adiacenti del cubo, come mostrato a destra.
+**2.1** [0,8 punti] Determina la resistenza totale del cubo quando la sorgente è collegata ai due vertici adiacenti del cubo, come mostrato a destra.
 
-Ora consideriamo un caso più generale: un telaio di filo nella forma di un prisma regolare con un numero arbitrario $N$ di facce laterali. Determiniamo la sua resistenza elettrica quando la sorgente è collegata ai vertici adiacenti di uno spigolo laterale, come mostrato nella figura seguente. La resistenza di ciascuno spigolo del telaio è uguale a $R_0$.
+Consideriamo ora un caso più generale del telaio filare sotto forma di prisma regolare con un numero arbitrario $N$ di facce laterali, e determiniamo la sua resistenza elettrica quando la sorgente è collegata ai vertici adiacenti del spigolo laterale, come mostrato nella figura sottostante. La resistenza di ciascun spigolo del telaio è pari a $R_0$.
 
-Per comodità, i vertici del prisma e i loro potenziali elettrici sulle basi superiore e inferiore sono numerati in successione e indicati come mostrato nella figura. Una sorgente di tensione continua viene applicata ai vertici di indice zero, in modo che tali potenziali siano rispettivamente $x_0 = +\varphi_0$ e $y_0 = -\varphi_0$.
+Per comodità, i vertici del prisma e i loro potenziali elettrici sulle facce superiore e inferiore vengono di conseguenza numerati e indicati, come mostrato nella figura sottostante. Una sorgente di tensione continua viene applicata ai vertici di ordine zero in modo che la sorgente imposti i potenziali dei vertici uguali rispettivamente a $x_0 = +\varphi_0$ e $y_0 = -\varphi_0$.
 
 ![[IZhO-2017-Theory_eng_p6_f5.png]]
 
-*Telaio di filo a forma di prisma*
+*Filigrana a forma di prisma*
 
 ![[IZhO-2017-Theory_eng_p6_f6.png]]
 
 *Numerazione e indicazione dei potenziali dei vertici*
 
-**2.2** [0,2 punti] Trovare la relazione tra i potenziali $x_k$ e $y_k$. Trovare la relazione tra i potenziali $x_k$ e $x_{N-k}$.
+**2.2** [0,2 punti] Determina la relazione tra i potenziali $x_k$ e $y_k$. Determina la relazione tra i potenziali $x_k$ e $x_{N-k}$.
 
-Si consideri un qualsiasi spigolo laterale, ad eccezione di quello di indice zero ($k = 0$) e dell’ultimo ($k = N-1$). Il relativo diagramma elettrico è mostrato di seguito.
+Si consideri un qualsiasi spigolo laterale, ad eccezione di quello di ordine zero ($k = 0$) e di quello ultimo ($k = N-1$). Lo schema di circuito corrispondente è mostrato di seguito.
 
 ![[IZhO-2017-Theory_eng_p6_f7.png]]
 
-**2.3** [1,0 punti] Trovare una relazione di ricorsione per il potenziale $x_k$, espresso in termini dei potenziali dei vertici adiacenti, per $k = 1, 2 \ldots N-2$.
+**2.3** [1,0 punti] Trova una relazione di ricorrenza per il potenziale $x_k$, espressa in funzione dei potenziali dei vertici vicini per $k = 1, 2 \ldots N-2$.
 
-**2.4** [0,2 punti] Determinare le condizioni al contorno per $k = 0$ e $k = N-1$, necessarie per determinare in modo univoco il potenziale $x_k$.
+**2.4** [0,2 punti] Determinare le condizioni al contorno in $k = 0$ e $k = N-1$ necessarie per la determinazione non ambigua del potenziale $x_k$.
 
-**2.5** [0,2 punti] Trovare espressioni esplicite per i potenziali $x_k$ e $y_k$ per tutti i valori possibili di $k = 0, 1, 2 \ldots N-1$.
+**2.5** [0,2 punti] Trovare espressioni esplicite per i potenziali $x_k$ e $y_k$ per tutti i numeri $k = 0, 1, 2 \ldots N-1$ possibili.
 
-**2.6** [0,4 punti] Esprimere la corrente della sorgente in termini di $\varphi_0, R_0, N$. Utilizzare i valori appropriati $p_k, q_k$ ottenuti nell’introduzione matematica a questo problema.
+**2.6** [0,4 punti] Esprimi la corrente di sorgente in termini di $\varphi_0, R_0, N$. Utilizza i valori numerici appropriati $p_k, q_k$ ottenuti nell'introduzione matematica a questo problema.
 
-**2.7** [0,2 punti] Ricavare una formula esplicita per la resistenza $R_N$ del telaio, espressa in termini di $R_0, p_N, q_N$.
+**2.7** [0,2 punti] Deriva una formula esplicita per la resistenza $R_N$ del telaio metallico, espressa in termini di $R_0, p_N, q_N$.
 
-**2.8** [1,0 punti] Calcolare e tabulare i valori esatti delle resistenze del telaio per $N = 1, 2, 3, 4, 5$.
+**2.8** [1,0 punti] Trovare e tabulare i valori esatti delle resistenze del telaio per $N = 1, 2, 3, 4, 5$.
 
-**2.9** [0,5 punti] Disegnare i circuiti equivalenti per i prismi esotici con $N = 1$ e $N = 2$.
+**2.9** [0,5 punti] Disegna i circuiti equivalenti per i prismi esotici con $N = 1$ e $N = 2$.
 
-**2.10** [1,0 punti] Calcolare la resistenza $R_\infty$ del telaio quando $N \to \infty$.
+**2.10** [1,0 punti] Determina la resistenza $R_\infty$ della struttura a telaio di filo a $N \to \infty$.
 
-**2.11** [1,5 punti] Determinare il valore minimo di $N$ per cui la deviazione della resistenza del prisma rispetto a $R_\infty$ non superi il 2%.
+**2.11** [1,5 punti] Determina il valore minimo di $N$ al quale la deviazione della resistenza del prisma rispetto a $R_\infty$ non supera il 2%.
+
+**Topic:** [[Circuits]]
+**Metodi:** [[Calculus-Integration (metodo)|Calculus-Integration]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]

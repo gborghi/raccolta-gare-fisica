@@ -9,7 +9,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 1" data-tags="kg/prova,paese/Canada,comp/CAP-HS"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 1" data-tags="kg/prova,paese/Canada,comp/CAP-HS,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -56,7 +56,7 @@ e) Il pettine non ha carica netta, la carta ha carica positiva.
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 2" data-tags="kg/prova,paese/Canada,comp/CAP-HS,object/satellite"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 2" data-tags="kg/prova,paese/Canada,comp/CAP-HS,object/satellite,topic/special-relativity"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -99,7 +99,7 @@ d) Questo scenario è possibile, ma solo se i viaggiatori viaggiano più velocem
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 3" data-tags="kg/prova,paese/Canada,comp/CAP-HS"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 3" data-tags="kg/prova,paese/Canada,comp/CAP-HS,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -142,7 +142,7 @@ d) La tensione alla testa e alla coda è aumentata di una stessa quantità.
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 4" data-tags="kg/prova,paese/Canada,comp/CAP-HS"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 4" data-tags="kg/prova,paese/Canada,comp/CAP-HS,topic/oscillations-e-waves,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -189,7 +189,7 @@ e) $\dfrac{6}{\pi}$ W
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 5" data-tags="kg/prova,paese/Canada,comp/CAP-HS,object/ball"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 5" data-tags="kg/prova,paese/Canada,comp/CAP-HS,object/ball,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -236,7 +236,7 @@ e) $4d$
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 6" data-tags="kg/prova,paese/Canada,comp/CAP-HS,object/rod"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 6" data-tags="kg/prova,paese/Canada,comp/CAP-HS,object/rod,topic/newtonian-mechanics,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -263,7 +263,7 @@ e) 75 cm
 
 <div class="qlang-split" data-lang="it"></div>
 
-Tieni le braccia estese e ti schieri davanti. Si posa un metro sulle mani, con il segno di 0 cm sulla mano sinistra e il segno di 75 cm sulla mano destra. Lentamente e tenendo le mani in piattaforma, riunite le mani. Quando le mani si toccano, saranno al punto di:
+Tieni le braccia estese e ti schieri davanti. Si posa un bastone di misura sulle mani, con il segno di 0 cm sulla mano sinistra e il segno di 75 cm sulla mano destra. Lentamente e tenendo le mani in piattaforma, riunite le mani. Quando le mani si toccano, saranno al punto di:
 
 a) 0 cm
 
@@ -283,7 +283,7 @@ e) 75 cm
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 7" data-tags="kg/prova,paese/Canada,comp/CAP-HS,object/star"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 7" data-tags="kg/prova,paese/Canada,comp/CAP-HS,object/star,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -330,7 +330,7 @@ e) $1000\ \text{m/s}^2$
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 8" data-tags="kg/prova,paese/Canada,comp/CAP-HS,object/satellite,object/planet"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 8" data-tags="kg/prova,paese/Canada,comp/CAP-HS,object/satellite,object/planet,topic/gravitation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -357,7 +357,7 @@ Una nave spaziale si muove attorno a un pianeta in orbita circolare. In questo i
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 9" data-tags="kg/prova,paese/Canada,comp/CAP-HS,object/electron,object/slit,object/screen"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 9" data-tags="kg/prova,paese/Canada,comp/CAP-HS,object/electron,object/slit,object/screen,topic/modern-quantum-physics,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -404,7 +404,7 @@ d) Non è possibile dire quale esperimento è stato ad alta energia e quale ad b
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 10" data-tags="kg/prova,paese/Canada,comp/CAP-HS"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 10" data-tags="kg/prova,paese/Canada,comp/CAP-HS,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -455,7 +455,7 @@ d) L'aria fredda è trattenuta tra due strati di aria più calda.
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 11" data-tags="kg/prova,paese/Canada,comp/CAP-HS"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 11" data-tags="kg/prova,paese/Canada,comp/CAP-HS,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -482,7 +482,7 @@ e) $A = 15^\circ\text{C}$ and $B = 1/3\ \text{min}^{-1}$
 
 <div class="qlang-split" data-lang="it"></div>
 
-La legge di raffreddamento di Newton può essere utilizzata per dimostrare che la temperatura come funzione del tempo assume la forma $T(t) = A(1 - e^{-Bt})$. Le misurazioni della temperatura di un oggetto che è stato rimosso dal congelatore e messo in una stanza calda sono mostrate in un grafico. Quali delle seguenti sono le migliori stime per i valori di $A$ e $B$?
+La legge di raffreddamento di Newton può essere utilizzata per mostrare che la temperatura in funzione del tempo assume la forma $T(t) = A(1 - e^{-Bt})$. Le misurazioni della temperatura di un oggetto che è stato tolto da un congelatore e collocato in una stanza tiepida sono riportate in un grafico. Quali delle seguenti sono le migliori stime per i valori di $A$ e $B$?
 
 a) $A = 20^\circ\text{C}$ e $B = 1/5\ \text{min}^{-1}$
 
@@ -502,7 +502,7 @@ e) $A = 15^\circ\text{C}$ e $B = 1/3\ \text{min}^{-1}$
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 12" data-tags="kg/prova,paese/Canada,comp/CAP-HS,object/sphere"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 12" data-tags="kg/prova,paese/Canada,comp/CAP-HS,object/sphere,topic/thermodynamics,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -549,7 +549,7 @@ e) $210^\circ\text{C}$
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 13" data-tags="kg/prova,paese/Canada,comp/CAP-HS"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 13" data-tags="kg/prova,paese/Canada,comp/CAP-HS,topic/electromagnetism,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -596,7 +596,7 @@ e) $250\ \text{m}^2$
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 14" data-tags="kg/prova,paese/Canada,comp/CAP-HS"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 14" data-tags="kg/prova,paese/Canada,comp/CAP-HS,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -623,17 +623,17 @@ e) Torque per unit time
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il lavoro in movimento rotazionale è dato da:
+Il lavoro nel moto rotatorio è dato da:
 
-a) Torque volte frequenza angolare
+a) Coppia per frequenza angolare
 
-b) Torque volte frequenza
+b) Coppia per frequenza
 
-c) Torque volte spostamento angolare nei radiani
+c) Coppia per lo spostamento angolare in radianti
 
-d) Torque volte spostamento angolare in gradi
+d) Coppia per lo spostamento angolare in gradi
 
-e) Torsi per unità di tempo
+e) Coppia per unità di tempo
 
 **Topic:** [[Rotational Dynamics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
@@ -643,7 +643,7 @@ e) Torsi per unità di tempo
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 15" data-tags="kg/prova,paese/Canada,comp/CAP-HS,object/tank-container"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 15" data-tags="kg/prova,paese/Canada,comp/CAP-HS,object/tank-container,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -664,7 +664,7 @@ e) $3g$
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1qXJs_-4rGGKCoQZV8F7BCBOHVAR1GbMV/view)
 
 
@@ -685,12 +685,12 @@ e) $3g$
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1qXJs_-4rGGKCoQZV8F7BCBOHVAR1GbMV/view)
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 16" data-tags="kg/prova,paese/Canada,comp/CAP-HS,object/inductor,object/resistor"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 16" data-tags="kg/prova,paese/Canada,comp/CAP-HS,object/inductor,object/resistor,topic/electromagnetic-induction,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -717,7 +717,7 @@ Il circuito mostrato di seguito è collegato e lasciato intatto fino a quando la
 
 
 
-<span class="atom-split" id="q17" data-atom="q17" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 17" data-tags="kg/prova,paese/Canada,comp/CAP-HS,object/beam"></span>
+<span class="atom-split" id="q17" data-atom="q17" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 17" data-tags="kg/prova,paese/Canada,comp/CAP-HS,object/beam,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -744,7 +744,7 @@ Un raggio di metallo conico è posto tra due superfici a temperatura costante. L
 
 
 
-<span class="atom-split" id="q18" data-atom="q18" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 18" data-tags="kg/prova,paese/Canada,comp/CAP-HS,object/wheel"></span>
+<span class="atom-split" id="q18" data-atom="q18" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 18" data-tags="kg/prova,paese/Canada,comp/CAP-HS,object/wheel,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -791,7 +791,7 @@ e) 0,5 rotazioni al secondo nella direzione opposta alla rotazione effettiva.
 
 
 
-<span class="atom-split" id="q19" data-atom="q19" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 19" data-tags="kg/prova,paese/Canada,comp/CAP-HS"></span>
+<span class="atom-split" id="q19" data-atom="q19" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 19" data-tags="kg/prova,paese/Canada,comp/CAP-HS,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -818,7 +818,7 @@ Supponendo una temperatura costante dell'acqua in un oceano, quale di questi gra
 
 
 
-<span class="atom-split" id="q20" data-atom="q20" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 20" data-tags="kg/prova,paese/Canada,comp/CAP-HS"></span>
+<span class="atom-split" id="q20" data-atom="q20" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 20" data-tags="kg/prova,paese/Canada,comp/CAP-HS,topic/newtonian-mechanics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -865,7 +865,7 @@ e) $|v_{1,i}| < |v_{1,f}|$
 
 
 
-<span class="atom-split" id="q21" data-atom="q21" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 21" data-tags="kg/prova,paese/Canada,comp/CAP-HS,object/sphere,object/projectile"></span>
+<span class="atom-split" id="q21" data-atom="q21" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 21" data-tags="kg/prova,paese/Canada,comp/CAP-HS,object/sphere,object/projectile,topic/rotational-dynamics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -912,7 +912,7 @@ e) $2.5\ \text{m/s}$
 
 
 
-<span class="atom-split" id="q22" data-atom="q22" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 22" data-tags="kg/prova,paese/Canada,comp/CAP-HS"></span>
+<span class="atom-split" id="q22" data-atom="q22" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 22" data-tags="kg/prova,paese/Canada,comp/CAP-HS,topic/special-relativity"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -959,7 +959,7 @@ e) $L_A/L_B = 16/25$
 
 
 
-<span class="atom-split" id="q23" data-atom="q23" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 23" data-tags="kg/prova,paese/Canada,comp/CAP-HS,object/gas,object/tank-container"></span>
+<span class="atom-split" id="q23" data-atom="q23" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 23" data-tags="kg/prova,paese/Canada,comp/CAP-HS,object/gas,object/tank-container,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -976,7 +976,7 @@ c) $T' < T$
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1qXJs_-4rGGKCoQZV8F7BCBOHVAR1GbMV/view)
 
 
@@ -993,12 +993,12 @@ c) $T' < T$
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1qXJs_-4rGGKCoQZV8F7BCBOHVAR1GbMV/view)
 
 
 
-<span class="atom-split" id="q24" data-atom="q24" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 24" data-tags="kg/prova,paese/Canada,comp/CAP-HS,object/wire"></span>
+<span class="atom-split" id="q24" data-atom="q24" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 24" data-tags="kg/prova,paese/Canada,comp/CAP-HS,object/wire,topic/magnetism,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1025,17 +1025,17 @@ e) Into the page and of magnitude $\dfrac{MLg}{2I}$
 
 <div class="qlang-split" data-lang="it"></div>
 
-È desideroso che un filo di rame flessibile passi in linea retta tra due supporti. Il filo ha una massa $M$, una lunghezza $L$ e porta una corrente $I$. Tuttavia, a causa della forza di gravità sul filo, tende a sbassare tra i due supporti. È possibile correggere questa attenuazione aggiungendo un campo magnetico alla regione tra i supporti. Per questo, il campo magnetico deve essere:
+Si desidera che un filo di rame flessibile passi in linea retta tra due supporti. Il filo ha una massa $M$, una lunghezza $L$ e conduce una corrente $I$. Tuttavia, a causa della forza di gravità che agisce sul filo, questo tenderà a incurvarsi verso il basso tra i due supporti. È possibile correggere questa flessione aggiungendo un campo magnetico alla regione compresa tra i supporti. A tal fine, il campo magnetico dovrebbe essere:
 
-a) In pagina e di magnitudo $\dfrac{Mg}{LI}$
+a) All'interno della pagina e di grandezza $\dfrac{Mg}{LI}$
 
-b) fuori pagina e di magnitudo $\dfrac{Mg}{LI}$
+b) Fuori dalla pagina e di grandezza $\dfrac{Mg}{LI}$
 
-c) In pagina e di magnitudo $\dfrac{Mg}{2LI}$
+c) All'interno della pagina e di grandezza $\dfrac{Mg}{2LI}$
 
-d) fuori pagina e di magnitudo $\dfrac{Mg}{2LI}$
+d) Fuori dalla pagina e di grandezza $\dfrac{Mg}{2LI}$
 
-e) In pagina e di magnitudo $\dfrac{MLg}{2I}$
+e) All'interno della pagina e di grandezza $\dfrac{MLg}{2I}$
 
 **Topic:** [[Magnetism]], [[Electromagnetism]]
 **Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -1045,7 +1045,7 @@ e) In pagina e di magnitudo $\dfrac{MLg}{2I}$
 
 
 
-<span class="atom-split" id="q25" data-atom="q25" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 25" data-tags="kg/prova,paese/Canada,comp/CAP-HS,object/mirror,object/screen"></span>
+<span class="atom-split" id="q25" data-atom="q25" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 25" data-tags="kg/prova,paese/Canada,comp/CAP-HS,object/mirror,object/screen,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1092,7 +1092,7 @@ e) $2\omega r$
 
 
 
-<span class="atom-split" id="q26" data-atom="q26" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 26" data-tags="kg/prova,paese/Canada,comp/CAP-HS,object/mirror"></span>
+<span class="atom-split" id="q26" data-atom="q26" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 26" data-tags="kg/prova,paese/Canada,comp/CAP-HS,object/mirror,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1119,7 +1119,7 @@ Uno specchio circolare di raggio $R = 20\ \text{cm}$ e centro $C$ è riempito di
 
 
 
-<span class="atom-split" id="q27" data-atom="q27" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 27" data-tags="kg/prova,paese/Canada,comp/CAP-HS,object/spring"></span>
+<span class="atom-split" id="q27" data-atom="q27" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 27" data-tags="kg/prova,paese/Canada,comp/CAP-HS,object/spring,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1150,7 +1150,7 @@ Calcolare il periodo completo dei suoi salti e del piano con scale adeguatamente
 
 
 
-<span class="atom-split" id="q28" data-atom="q28" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 28" data-tags="kg/prova,paese/Canada,comp/CAP-HS,object/bubble,object/droplet,object/pipe-tube"></span>
+<span class="atom-split" id="q28" data-atom="q28" data-title="[CAP-HS 2017 National Prize Exam] — Quesito 28" data-tags="kg/prova,paese/Canada,comp/CAP-HS,object/bubble,object/droplet,object/pipe-tube,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1169,7 +1169,7 @@ c) Estimate how long it would take for one ball to completely absorb the other.
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]], [[Bernoulli's Equation (metodo)|Bernoulli's Equation]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
-**Objects:** [[Bubble (object)|Bubble]], [[Droplet (object)|Droplet]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Bubble (object)|Bubble]], [[Droplet (object)|Droplet]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1qXJs_-4rGGKCoQZV8F7BCBOHVAR1GbMV/view)
 
 
@@ -1188,5 +1188,5 @@ c) Calcolare quanto tempo ci vorrebbe per una palla per assorbire completamente 
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]], [[Bernoulli's Equation (metodo)|Bernoulli's Equation]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
-**Objects:** [[Bubble (object)|Bubble]], [[Droplet (object)|Droplet]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Bubble (object)|Bubble]], [[Droplet (object)|Droplet]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1qXJs_-4rGGKCoQZV8F7BCBOHVAR1GbMV/view)

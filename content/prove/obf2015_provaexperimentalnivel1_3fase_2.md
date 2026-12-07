@@ -12,6 +12,7 @@ pdf: >-
 cluster: Gravitazione e Astrofisica
 n_problemi: '8'
 tags:
+  - topic/order-of-magnitude-estimation
   - kg/prova
   - anno/2015
   - paese/Brasile

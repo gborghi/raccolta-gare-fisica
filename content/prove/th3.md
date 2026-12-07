@@ -130,105 +130,73 @@ $$\int_{-\infty}^{+\infty}\frac{dx}{(x^2+a^2)^{3/2}} = \frac{2}{a^2}.$$
 
 <div class="qlang-split" data-lang="en"></div>
 
-Theoretical problem 3
+Theoretical Problem 3
 
-Gravitational waves and gravitational effects on light.
+Gravitational waves and the effects of gravity on light.
 
 Part A
 
-This part deals with the difficulties of revealing the gravitational waves that are generated as a result.
-The astronomical events. It should be noted that the explosion of a distant supernova can
-produce on the surface of the Earth fluctuations in the gravitational field of the entity
-of the order $10^{-19}\ \text{N kg}^{-1}$.
+This part deals with the difficulties of detecting gravitational waves generated as a result of astronomical events. Note that the explosion of a distant supernova can produce, at the Earth's surface, fluctuations in the gravitational field on the order of $10^{-19}\ \text{N kg}^{-1}$.
 
-A gravitational wave detector model (see Figure 3.1) consists of two bars of
-metal lengths of 1 m each, at right angles to each other. One end of each
-The bar is optically mirrored and the other end is rigidly fixed. La
-The position of one of the two bars is adjusted so that the photocell receives a
-The signal is minimal (see Figure 3.1).
+A gravitational-wave detector model (see Figure 3.1) consists of two metal bars, each 1 m long, arranged at right angles to each other. One end of each bar is optically polished to form a mirror, and the other end is rigidly fixed. The position of one of the two bars is adjusted so that the photocell receives a minimum of the signal (see Figure 3.1).
 
-The following information is provided:
+FIGURE 3.1
 
-A piezoelectric device sends a short pulse to the bars with very steep fronts.
-As a result, the free ends of the bars oscillate with a longitudinal width
-$\Delta x_t$, where
+A piezoelectric device sends a brief pulse with very steep edges to the bars. Consequently, the free ends of the bars oscillate with a longitudinal amplitude of $\Delta x_t$, where
 
 $$\Delta x_t = a\,e^{-\mu t}\cos(\omega t + \varphi)$$
 
-and $a$, $\mu$, $\omega$ and $\varphi$ are constants.
+And $a$, $\mu$, $\omega$ and $\varphi$ are constants.
 
 (a)
-Determine the value of $\mu$ knowing that the engine width decreases by 20% in a
-50 s interval.
+Determine the value of $\mu$, given that the amplitude of the motion decreases by 20% over an interval of 50 s.
 
 (b)
-Knowing that the longitudinal wave velocity is $v = \sqrt{\dfrac{E}{\rho}}$, it determines the maximum
-small pulse value $\omega$ if the bars are made of aluminium with density $\rho =
-2700\ \text{kg.m}^{-3}$ e modulo di Young $E = 7.1\times10^{10}$ Pa.
+Knowing that the speed of longitudinal waves is $v = \sqrt{\dfrac{E}{\rho}}$, determine the smallest value of the angular frequency $\omega$, if the bars are made of aluminum with density $\rho = 2700\ \text{kg.m}^{-3}$ and Young's modulus $E = 7.1\times10^{10}$ Pa.
 
 (c)
-Since it is not possible to build bars of exactly the same length, the
-The photocell signal is pulsed at a frequency of 0.005 Hz. Find the one
-the difference in length between the two bars.
+Since it is not possible to manufacture bars of exactly the same length, the photoelectric cell signal exhibits beats at a frequency of 0.005 Hz. Find the difference in length between the two bars.
 
 (d)
-The length of the bars given $l$ gives an algebraic expression of the variation
-length, $\Delta l$, due to a change, $\Delta g$, in the acceleration of gravity in terms of
-of $l$ and other constant characteristics of the material from which the bar is made. The detector
-It gives a signal to respond to this variation in the direction of only one bar.
+Given $l$, the length of the bars, derive an algebraic expression for the change in length, $\Delta l$, due to a change, $\Delta g$, in the acceleration of gravity, in terms of $l$ and other constants characteristic of the material of which the bar is made. The detector produces a response signal to this change in the direction of only one of the bars.
 
 (e)
-The laser light in the figure is monochrome with a wavelength of 656 nm. What is it?
-The minimum length value $l$ required to detect variations of $g$ of the order
-of $10^{-19}\ \text{N kg}^{-1}$ if the minimum fringe displacement that can be measured is $10^{-4}$
-times the laser wavelength?
+The laser light in the figure is monochromatic, with a wavelength of 656 nm. What is the minimum value of the length $l$ required to detect variations in $g$ on the order of $10^{-19}\ \text{N kg}^{-1}$, if the minimum fringe displacement that can be measured is $10^{-4}$ times the laser wavelength?
 
 Part B
 
 This part deals with the effect of the gravitational field on the propagation of light.
 
 (a)
-A photon emitted from the surface of the Sun (mass $M$, radius $R$) undergoes red-shift.
-Assuming that the photon energy corresponds to the particle's rest mass
-And using Newton's theory of gravitation, it shows that the frequency of the
-The photon measured at a great distance from the Sun is reduced by a factor $(1 - GM/Rc^2)$
-This is called red-shift.
+A photon emitted from the surface of the Sun (mass $M$, radius $R$) undergoes red-shift. Assuming that the photon's energy corresponds to the rest mass of the particle itself and using Newton's theory of gravitation, it is shown that the frequency of the photon measured at a great distance from the Sun is reduced by a factor of $(1 - GM/Rc^2)$ relative to its emission frequency—this is what is termed red-shift.
 
 (b)
-A decrease in the frequency of the photon equals an increase in the period,
-That is, using the photon as a reference clock, to a dilation of the
-Time is running out. It is also possible to show that the time extension is always accompanied by
-The length factor is the same as the length factor.
+A reduction in the photon frequency is equivalent to an increase in the period; that is, using the photon as a reference clock, it amounts to time dilation. Furthermore, it can be shown that time dilation is always accompanied by a contraction of lengths by the same factor.
 
-We shall now try to study the effect this has on the spread of the
-Light near the sun. Cominciamo col definire con $n_r$ l’indice di rifrazione efficace in
-a point $r$ from the centre of the Sun. It 's either it or it 's not .
+Now we will try to study the effect that this has on the propagation of light near the Sun. Let us begin by defining, with $n_r$, the effective refractive index at a point at a distance $r$ from the center of the Sun. Let it be
 
 $$n_r = \frac{c}{c_r'},$$
 
-Where $c$ indicates the speed of light measured in a remote reference system
-The gravitational influence of the Sun ($r \to \infty$), and $c_r'$ is the speed of light in a
-point $r$ from the centre of the Sun.
+Where $c$ denotes the speed of light measured in a reference frame far from the gravitational influence of the Sun ($r \to \infty$), and $c_r'$ is the speed of light at a point at a distance $r$ from the center of the Sun.
 
-It shows that $n_r$ can be expressed approximately as:
+Show that $n_r$ can be expressed approximately by:
 
 $$n_r = 1 + \frac{\alpha\,GM}{rc^2},$$
 
-for small values of the term $GM/rc^2$, where $\alpha$ is a constant that you have to determine.
+For small values of the term $GM/rc^2$, where $\alpha$ is a constant that you must determine.
 
 (c)
-Using the previous expression for $n_r$, calculate the value in radians of the
-The deflection of a ray of light when it passes near the Sun.
+Using the preceding expression for $n_r$, calculate the value, in radians, of the deflection of a light ray when it passes close to the Sun.
 
-The following data:
+Data:
 
-Universal gravity constant, $G = 6.67\times10^{-11}\ \text{N m}^2\,\text{kg}^{-2}$
+Universal gravitational constant, $G = 6.67\times10^{-11}\ \text{N m}^2\,\text{kg}^{-2}$.
 
-The mass of the Sun, $M = 1.99\times10^{30}$ kg.
+Mass of the Sun, $M = 1.99\times10^{30}$ kg.
 
-The sun's rays, $R = 6.95\times10^8$ m.
+Solar radius, $R = 6.95\times10^8$ m.
 
-The speed of light, $c = 3.00\times10^8\ \text{m s}^{-1}$.
+Speed of light, $c = 3.00\times10^8\ \text{m s}^{-1}$.
 
 You may need the value of this integral.
 

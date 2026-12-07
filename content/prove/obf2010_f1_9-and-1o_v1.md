@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2010 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/pipe-tube"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2010 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/pipe-tube,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -50,7 +50,7 @@ Um estudante realizou um experimento de análise do movimento de uma formiga. Pa
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/18tdU4_pcd0myD4n5UEmh6C7Bw3QZFn8D/view)
 
 
@@ -87,7 +87,7 @@ TABELLA: posizione vs tempo
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/18tdU4_pcd0myD4n5UEmh6C7Bw3QZFn8D/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -119,10 +119,14 @@ A student carried out an experiment to analyze the motion of an ant. To collect 
 ![[_attachments/OBF2010_F1_9&1o_v1/OBF2010_F1_9&1o_v1_p2_f1.png]]
 *Table: ant position vs time*
 <!--fig:end-->
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2010 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/pipe-tube"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2010 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/pipe-tube,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -139,7 +143,7 @@ A student carried out an experiment to analyze the motion of an ant. To collect 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/18tdU4_pcd0myD4n5UEmh6C7Bw3QZFn8D/view)
 
 
@@ -156,7 +160,7 @@ A student carried out an experiment to analyze the motion of an ant. To collect 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/18tdU4_pcd0myD4n5UEmh6C7Bw3QZFn8D/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -172,12 +176,12 @@ A student carried out an experiment to analyze the motion of an ant. To collect 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/18tdU4_pcd0myD4n5UEmh6C7Bw3QZFn8D/view)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2010 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/pipe-tube"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2010 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/pipe-tube,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -194,7 +198,7 @@ A student carried out an experiment to analyze the motion of an ant. To collect 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/18tdU4_pcd0myD4n5UEmh6C7Bw3QZFn8D/view)
 
 
@@ -211,7 +215,7 @@ A student carried out an experiment to analyze the motion of an ant. To collect 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/18tdU4_pcd0myD4n5UEmh6C7Bw3QZFn8D/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -227,12 +231,12 @@ A student carried out an experiment to analyze the motion of an ant. To collect 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/18tdU4_pcd0myD4n5UEmh6C7Bw3QZFn8D/view)
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2010 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/pipe-tube"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2010 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/pipe-tube,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -249,7 +253,7 @@ A student carried out an experiment to analyze the motion of an ant. To collect 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/18tdU4_pcd0myD4n5UEmh6C7Bw3QZFn8D/view)
 
 
@@ -266,7 +270,7 @@ Qual è il tempo indicato di seguito che meglio rappresenta il tempo in cui l'an
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/18tdU4_pcd0myD4n5UEmh6C7Bw3QZFn8D/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -282,12 +286,12 @@ Which of the times below best represents the time in which the ant reversed its 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/18tdU4_pcd0myD4n5UEmh6C7Bw3QZFn8D/view)
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2010 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/pipe-tube"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2010 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/pipe-tube,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -304,7 +308,7 @@ Which of the times below best represents the time in which the ant reversed its 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/18tdU4_pcd0myD4n5UEmh6C7Bw3QZFn8D/view)
 
 
@@ -321,7 +325,7 @@ Which of the times below best represents the time in which the ant reversed its 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/18tdU4_pcd0myD4n5UEmh6C7Bw3QZFn8D/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -337,12 +341,12 @@ Which of the times below best represents the time in which the ant reversed its 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/18tdU4_pcd0myD4n5UEmh6C7Bw3QZFn8D/view)
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2010 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2010 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -397,7 +401,7 @@ In the Earth-Sun system, the Sun can be considered an inertial reference centre.
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2010 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/ball"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2010 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/ball,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -467,7 +471,7 @@ The following table shows the results of the tests:
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2010 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2010 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -510,7 +514,7 @@ The following table shows the results of the tests:
 
 <div class="qlang-split" data-lang="en"></div>
 
-**08)** You would like to measure the depth $h$ of a well by dropping a coin and measuring the time between the start of the fall and the return of the sound due to the collision with the bottom. For a measured time of 2 s, what is the depth $h$? (Disregard the effect of the finite speed of sound.)
+**08)** Would you like to measure the depth $h$ of a well by dropping a coin and measuring the time between the start of the fall and the return of the sound produced by the collision with the bottom? For a measured time of 2 s, what is the depth $h$? (Ignore the effect of the finite speed of sound.)
 
 (use $g = 10$ m/s²)
 
@@ -520,9 +524,15 @@ The following table shows the results of the tests:
 - **D.** 40 m
 - **E.** 50 m
 
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/18tdU4_pcd0myD4n5UEmh6C7Bw3QZFn8D/view)
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2010 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+
+<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2010 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -583,7 +593,7 @@ The following table shows the results of the tests:
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2010 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2010 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -653,7 +663,7 @@ The following table shows the results of the tests:
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2010 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2010 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -708,7 +718,7 @@ The motion of the Earth-Moon-Sun system is explained by Newton's laws.
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2010 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2010 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -830,7 +840,9 @@ The position of a moving object was recorded as a function of time, and the resu
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/18tdU4_pcd0myD4n5UEmh6C7Bw3QZFn8D/view)
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="OBF 2010 — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+
+
+<span class="atom-split" id="q13" data-atom="q13" data-title="OBF 2010 — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -885,7 +897,7 @@ The position of a moving object was recorded as a function of time, and the resu
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="OBF 2010 — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="OBF 2010 — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -940,7 +952,7 @@ The speed of the mobile device shall be determined in $t = 5$ s.
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="OBF 2010 — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="OBF 2010 — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -995,7 +1007,7 @@ The speed of the mobile device shall be determined.
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="OBF 2010 — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="OBF 2010 — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1050,7 +1062,7 @@ If the mass of the furniture is 10 g, what force is acting on it?
 
 
 
-<span class="atom-split" id="q17" data-atom="q17" data-title="OBF 2010 — Quesito 17" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q17" data-atom="q17" data-title="OBF 2010 — Quesito 17" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1105,7 +1117,7 @@ If the mass of the furniture is 10 g, what force is acting on it?
 
 
 
-<span class="atom-split" id="q18" data-atom="q18" data-title="OBF 2010 — Quesito 18" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/sphere,object/inclined-plane"></span>
+<span class="atom-split" id="q18" data-atom="q18" data-title="OBF 2010 — Quesito 18" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/sphere,object/inclined-plane,topic/conservation-of-energy,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1181,7 +1193,7 @@ The sphere is at rest at a height $h$.
 
 
 
-<span class="atom-split" id="q19" data-atom="q19" data-title="OBF 2010 — Quesito 19" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/rope-string,object/block"></span>
+<span class="atom-split" id="q19" data-atom="q19" data-title="OBF 2010 — Quesito 19" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/rope-string,object/block,topic/newtonian-mechanics,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1205,7 +1217,7 @@ O sistema consiste em uma massa de 2 kg suspensa por duas cordas: corda 1 horizo
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Block (object)|Block]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/18tdU4_pcd0myD4n5UEmh6C7Bw3QZFn8D/view)
 
 
@@ -1229,14 +1241,14 @@ Il sistema consiste in una massa di 2 kg sospesa da due corde: corda 1 orizzonta
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Block (object)|Block]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/18tdU4_pcd0myD4n5UEmh6C7Bw3QZFn8D/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Find the voltage $T_2$ on string 2 for the balancing system in the figure below. ($\cos 60° = 0{,}5$; $\sin 60° = 0{,}87$)
+**19)** Find the tension $T_2$ in string 2 for the system in equilibrium shown in the figure below. ($\cos 60° = 0{,}5$; $\sin 60° = 0{,}87$)
 
-The system consists of a mass of 2 kg suspended by two ropes: rope 1 horizontal and rope 2 at 60° with the horizontal.
+The system consists of a 2 kg mass suspended by two ropes: rope 1 is horizontal, and rope 2 makes an angle of 60° with the horizontal.
 
 - **A.** 19,6 N
 - **B.** 39,2 N
@@ -1246,18 +1258,18 @@ The system consists of a mass of 2 kg suspended by two ropes: rope 1 horizontal 
 
 <!--fig:start-->
 ![[_attachments/OBF2010_F1_9&1o_v1/OBF2010_F1_9&1o_v1_p5_f6.png]]
-The following table shows the results of the calculations for the calculation of the value of the underlying equation.
+*Two-cord equilibrium system with 60° angle*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Block (object)|Block]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/18tdU4_pcd0myD4n5UEmh6C7Bw3QZFn8D/view)
 
 
 
-<span class="atom-split" id="q20" data-atom="q20" data-title="OBF 2010 — Quesito 20" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q20" data-atom="q20" data-title="OBF 2010 — Quesito 20" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1296,7 +1308,7 @@ In laboratorio, due quantità dello stesso liquido vengono mescolate. La massa d
 
 <div class="qlang-split" data-lang="en"></div>
 
-In the laboratory, two quantities of the same liquid are mixed. The mass of the hotest liquid $m_1$ is twice the mass of the coldest liquid $m_2$. Similarly, the temperature of the hotest liquid $T_1$ is twice the temperature of the coldest liquid $T_2 = 30°$ C. Determine the equilibrium temperature of the mixture.
+**20)** In the laboratory, two quantities of the same liquid are mixed. The mass of the hotter liquid $m_1$ is twice the mass of the colder liquid $m_2$. Likewise, the temperature of the hotter liquid $T_1$ is twice the temperature of the colder liquid $T_2 = 30°$ °C. Determine the equilibrium temperature of the mixture.
 
 - **A.** 40° C
 - **B.** 45° C
@@ -1312,7 +1324,7 @@ In the laboratory, two quantities of the same liquid are mixed. The mass of the 
 
 
 
-<span class="atom-split" id="q21" data-atom="q21" data-title="OBF 2010 — Quesito 21" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q21" data-atom="q21" data-title="OBF 2010 — Quesito 21" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1382,7 +1394,7 @@ Temperature vs heat graphs for bodies A and B
 
 
 
-<span class="atom-split" id="q22" data-atom="q22" data-title="OBF 2010 — Quesito 22" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q22" data-atom="q22" data-title="OBF 2010 — Quesito 22" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1421,7 +1433,7 @@ Temperature vs heat graphs for bodies A and B
 
 <div class="qlang-split" data-lang="en"></div>
 
-**22)** A thermometer with a linear but arbitrary scale (indicated as X) marks 10° X at the melting point of the ice and 200° X at the boiling point of the water. What is the reading of this thermometer at the boiling point of ethyl alcohol $T_e = 78°$ C?
+**22)** A thermometer with a linear but arbitrary scale (denoted as X) reads 10° X at the freezing point of ice and 200° X at the boiling point of water. What is the reading on this thermometer at the boiling point of ethyl alcohol $T_e = 78°$ C?
 
 - **A.** 100° X
 - **B.** 158° X
@@ -1437,7 +1449,7 @@ Temperature vs heat graphs for bodies A and B
 
 
 
-<span class="atom-split" id="q23" data-atom="q23" data-title="OBF 2010 — Quesito 23" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q23" data-atom="q23" data-title="OBF 2010 — Quesito 23" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/thermodynamics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1492,7 +1504,7 @@ A cook knows that using a pressure vessel greatly reduces the cooking time of fo
 
 
 
-<span class="atom-split" id="q24" data-atom="q24" data-title="OBF 2010 — Quesito 24" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q24" data-atom="q24" data-title="OBF 2010 — Quesito 24" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1541,17 +1553,17 @@ A cook knows that using a pressure vessel greatly reduces the cooking time of fo
 
 <div class="qlang-split" data-lang="en"></div>
 
-**24)** Consider the water phase diagram shown in the figure below. At what temperature and pressure can we find water in the three states: liquid, steam and solid?
+**24)** Consider the phase diagram of water shown in the figure below. At what temperature and pressure can we find water in all three states: liquid, vapor, and solid?
 
-- **A** 0° C and 4,5 Torr
-- **B** 0° C and 10 Torr
-- **C** 10° C and 10 Torr
-- **D** −10° C and 2 Torr
-- **E** 8° C and 8 Torr
+- **A.** 0° C and 4.5 Torr
+- **B.** 0° C and 10 Torr
+- **C.** 10° C and 10 Torr
+- **D.** −10° C and 2 Torr
+- **E.** 8° C and 8 Torr
 
 <!--fig:start-->
 ![[_attachments/OBF2010_F1_9&1o_v1/OBF2010_F1_9&1o_v1_p7_f8.png]]
-The following table shows the results of the analysis of the data and the results of the analysis.
+*Phase diagram of water (triple point)*
 <!--fig:end-->
 
 **Topic:** [[Thermodynamics]]
@@ -1562,7 +1574,7 @@ The following table shows the results of the analysis of the data and the result
 
 
 
-<span class="atom-split" id="q25" data-atom="q25" data-title="OBF 2010 — Quesito 25" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/wire"></span>
+<span class="atom-split" id="q25" data-atom="q25" data-title="OBF 2010 — Quesito 25" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/wire,topic/thermodynamics,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1617,7 +1629,7 @@ The electricity transmission lines use wires of conductive material (metals such
 
 
 
-<span class="atom-split" id="q26" data-atom="q26" data-title="OBF 2010 — Quesito 26" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q26" data-atom="q26" data-title="OBF 2010 — Quesito 26" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/order-of-magnitude-estimation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1678,7 +1690,7 @@ Make an estimate of how many steps a marathon runner takes during a race (rememb
 
 
 
-<span class="atom-split" id="q27" data-atom="q27" data-title="OBF 2010 — Quesito 27" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q27" data-atom="q27" data-title="OBF 2010 — Quesito 27" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1733,7 +1745,7 @@ How many cereal barrels are required as a reference for measuring a 100 m line?
 
 
 
-<span class="atom-split" id="q28" data-atom="q28" data-title="OBF 2010 — Quesito 28" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q28" data-atom="q28" data-title="OBF 2010 — Quesito 28" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1788,7 +1800,7 @@ Quanto tempo (in ore) ci vuole per contare fino a un milione?
 
 
 
-<span class="atom-split" id="q29" data-atom="q29" data-title="OBF 2010 — Quesito 29" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q29" data-atom="q29" data-title="OBF 2010 — Quesito 29" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/order-of-magnitude-estimation,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1843,7 +1855,7 @@ What is the total energy a human being consumes during his life in Joules? ($1$ 
 
 
 
-<span class="atom-split" id="q30" data-atom="q30" data-title="OBF 2010 — Quesito 30" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q30" data-atom="q30" data-title="OBF 2010 — Quesito 30" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/order-of-magnitude-estimation,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 

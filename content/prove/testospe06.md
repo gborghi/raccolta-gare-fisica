@@ -113,42 +113,36 @@ Resistances and magnetic fields.
 
 EXPLANATORY NOTE
 
-When the pair of coils available is traversed by electric current, a magnetic field is produced whose vector Bb is directed parallel to the axis of the coils themselves, and has a magnitude directly proportional to the intensity of the current. In the space between the coils, this magnetic field is to a good approximation uniform, given the particular distance between the coils themselves, which is approximately equal to their average radius.
-N.B. To carry out the test it is not necessary to know any formula relating the constant of proportionality between magnetic field and current to the geometric characteristics of the coils.
+When electric current flows through the pair of coils available, a magnetic field is produced whose Bb vector is directed parallel to the axis of the coils themselves and whose magnitude is directly proportional to the current intensity. In the space between the coils, this magnetic field is, to a good approximation, uniform, given the particular distance between the coils themselves, which is roughly equal to their mean radius. N.B. For carrying out the test, there is no need to know any formula relating the proportionality constant between the magnetic field and the current to the geometric characteristics of the coils.
 
-The battery available has an internal resistance RP , which can be considered constant as the delivered current varies, if the overall resistance of the circuit is not too low, as will be specified in the text at point 2. Regarding the electromotive force e.m.f. of the battery, the value 1.5 V is only indicative.
-The resistance of the connecting wires can be considered negligible; however, the resistance of the long copper wires that make up the two windings is not negligible. Moreover, between these, to limit the current delivered by the battery, an additional resistor has been connected in series which is not accessible. The resistances of the coils, of the additional resistor, and of the battery, connected in series, are equivalent to a single resistance RT which is an integral part of the circuit. RT is constant if RP is.
+The available cell has an internal resistance RP, which can be regarded as constant as the delivered current varies, provided the total resistance of the circuit is not too low—as will be specified in the text at point 2. As regards the cell's electromotive force (e.m.f.), the value 1.5 V is merely indicative. The resistance of the connecting leads can be regarded as negligible; however, the resistance of the long copper wires that make up the two windings is not negligible. Moreover, in order to limit the current delivered by the cell, an additional resistor that is not accessible has been connected in series between them. The resistances of the coils, of the additional resistor, and of the cell, connected in series, are equivalent to a single resistance RT that is an integral part of the circuit. RT is constant if RP is constant.
 
-1. a) Determine the resistance RX of resistor X as accurately as possible using the materials available to you. Express the measurement of RX as "value $\pm$ uncertainty".
+1. a) Determine the resistance RX of resistor X with the greatest possible precision by means of
+Of the material available to you. Express the measurement of RX as “value $\pm$ uncertainty”.
 
-b) Briefly explain the procedure. Draw the diagram of the electrical circuit you set up.
+b) Briefly describe the procedure. Draw a diagram of the electrical circuit that has been set up.
 
-c) Did you follow any criteria in positioning the compass and the pair of coils? If so, for what reason?
+c) Did you follow any criteria when arranging the compass and the pair of coils? If so, with
+What reason?
 
-2. a) Now set resistor X aside. Insert a length of nichrome wire into the circuit in series with the coils; vary the length of the wire gradually without cutting it, but by moving the connection point. In this way, the value of the resistance Rn of the inserted length of wire will vary gradually and consequently the total resistance of the circuit will also vary. If
-Rn>10Ω, the emf and RP can be considered constant.
-Determine the relationship between the magnitude Bb of the magnetic field vector Bb created by the current in the space between the coils and the inserted resistance RN. Express the relationship in the simplest possible way with a function of the type Bb = f (Bto, Rn), where Bto indicates the magnitude of the horizontal component Bto of the Earth's magnetic field. If any constant appears in the formula, specify its value and unit of measurement.
+2. a) Now set resistor X aside. Insert a length of nichrome wire into the circuit in
+A series circuit with the coils: gradually vary the length of the wire without cutting it, but by moving the connection point. In this way, the value of the resistance Rn of the inserted length of wire will vary gradually, and consequently so will the total resistance of the circuit. If Rn > 10 Ω, the e.m.f. and RP can be regarded as constant. Determine the relationship between the magnitude Bb of the magnetic field vector Bb created by the current in the space between the coils and the inserted resistance RN. Express the relationship in the simplest possible form as a function of the type Bb = f(Bto, Rn), where Bto denotes the magnitude of the horizontal component Bto of the Earth's magnetic field. If any constants appear in the formula, specify their values and units of measurement.
 
-b) Briefly explain the procedure, with the data processing. Draw the diagram of the electrical circuit you set up.
+b) Briefly describe the procedure, including data processing. Draw the diagram of the
+Electrical circuit implemented.
 
-c) Did you follow any criteria in positioning the compass and the pair of coils? If so, for what reason?
+c) Did you follow any criteria when arranging the compass and the pair of coils? If so, with
+What reason?
 
-MATERIALS AND INSTRUCTIONS
+Materials and Instructions
 
-o "flashlight" type battery. When assembling the circuit elements, leave the battery for last. Before closing the circuit, check that there is no path from one terminal of the battery to the other made only of connecting wires (short circuit), otherwise the battery will run down very soon and you cannot continue the test.
-Close the circuit only during measurements.
-o Resistor X. Do not tamper in any way with its black protective sheath.
-o Nichrome wire about 2 m long, with resistance per unit length equal to
-$137\pm1$ Ω/m. Begin unwinding the wire from the point indicated by the arrow. Unwind only the length of wire you need to use, fixing it to the paper meter with the clips. The meter can in turn be fixed to the table with insulating tape. Leave the rest of the wire wound on the spool, blocking it if necessary with a piece of insulating tape.
-Try not to twist the wire, so as not to create knots.
-o Two coils of copper wire in series with each other and with an additional resistor. The connection to the coils must be made exclusively to the two fork terminals. Do not tamper in any way with the "coil block". The distance between the inner faces of the coil supports must be 30 mm; if necessary, adjust it yourself.
-o Compass to be inserted between the coils, leaving the small cover protruding to the side.
-o Rectangular cardboard support for the compass.
-o Polar coordinate paper, to be placed if necessary under the compass to make it easier to read, or to position the compass between the coils.
-o 6 paper clips: 2 act as electrodes for the battery, 2 can be used for fixed or movable contact on the nichrome wire, also keeping it adherent to the paper meter, 2 are spare. The electrical resistance of the paper clips is negligible.
-o 6 connecting wires o Paper meter o 50 cm ruler o Scissors o Insulating tape
+o Torch-style battery. When assembling the circuit components, leave the battery until last. Before closing the circuit, check that there is no path from one terminal of the battery to the other made solely of connecting wires (a short circuit); otherwise, the battery will discharge very quickly and you will not be able to continue the test. Close the circuit only during measurements. o Resistor X. Do not tamper with its black protective sheath in any way. o Nichrome wire about 2 m long, with a resistance per unit length of $137\pm1$ Ω/m. Start unwinding the wire from the point indicated by the arrow. Unwind only the length of wire you need to use, and secure it to the paper ruler with the paper clips. The ruler, in turn, can be secured to the table with insulating tape. Leave the rest of the wire wound on the spool, possibly holding it in place with a small piece of insulating tape. Try not to twist the wire so as not to create knots. o Two coils of copper wire connected in series with each other and with an additional resistor. Connect to the coils exclusively at the two fork terminals. Do not tamper with the "coil assembly" in any way. The distance between the inner faces of the coil supports must be 30 mm; if necessary, adjust it yourself. o A compass to be inserted between the coils, with the small lid protruding to the side. o A rectangular cardboard backing for the compass. o Polar-coordinate paper, to be placed optionally under the compass to make it easier to read, or to position the compass between the coils. o 6 paper clips: 2 serve as electrodes for the battery, 2 can be used for fixed or movable contact on the nichrome wire, also keeping it adhered to the paper ruler, and 2 are spares. The electrical resistance of the paper clips is negligible. o 6 connecting wires o Paper ruler o 50 cm ruler o Scissors o Insulating tape
 
-On the service table:
-o Flashlights o Graph paper
+On the service table: either electric torches or graph paper
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/16ZKloqdGV9KbLJDyiTUBsdiZUyRuG0d_/view)
+**Topic:** [[Circuits]], [[Magnetism]]
+**Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Error Propagation (competenza)|Error Propagation]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
+**Objects:** [[Resistor (object)|Resistor]], [[Coil (object)|Coil]], [[Battery (object)|Battery]], [[Wire (object)|Wire]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1D54TPCVRvbi9a_RRMlp27orkNWjDNt1l/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/16ZKloqdGV9KbLJDyiTUBsdiZUyRuG0d_/view)

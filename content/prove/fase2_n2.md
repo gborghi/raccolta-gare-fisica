@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Brasile 2024 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Brasile 2024 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -43,20 +43,11 @@ parede?
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 1 (esclusiva per i bambini della prima elementare).
-Una persona sta progettando di costruire un muro di mattoni
-Massicci per chiudere completamente un vuoto di $4{,}40$ m
-di larghezza $3{,}50$ m di altezza. Os tijolos têm dimensões de $20{,}0$ cm $\times$ $10{,}0$ cm $\times$ $5{,}00$ cm. Il muro deve avere
-spessore $10{,}0$ cm in modo che i mattoni siano
-a posizioni con il lato più alto in direzione della lunghezza
-Il muro e il minor verso l'altezza. I mattoni devono essere appoggiati con un grattaio di densità
-$1900\ \text{kg/m}^3$ che li lasciano separati da una distanza
-$d$. Considera che la trama riempie completamente il
-spazio tra i mattoni.
-- **A.** Se $d$ è scarsa, quante mattoni circa vengono utilizzati per il muro?
-- **B.** In caso di $d = 2{,}00$ cm, quante mattoni sono utilizzati circa per il muro?
-- **C.** Caso $d = 2{,}00$ cm, che massa di argamassa in kg circa, è utilizzata in
-- Un muro?
+Domanda 1 (esclusiva per gli studenti del 1° anno). Una persona intende costruire un muro in mattoni pieni per chiudere completamente un vano largo $4{,}40$ m e alto $3{,}50$ m. I mattoni hanno dimensioni di $20{,}0$ cm $\times$ $10{,}0$ cm $\times$ $5{,}00$ cm. Il muro deve avere uno spessore di $10{,}0$ cm, in modo che i mattoni debbano essere disposti con il lato maggiore nella direzione della lunghezza del muro e il lato minore nella direzione dell'altezza. I mattoni devono essere disposti utilizzando una malta di densità $1900\ \text{kg/m}^3$ che li lascia separati da una distanza $d$. Si consideri che la malta riempie completamente lo spazio tra i mattoni.
+- **A.** Se il caso $d$ è trascurabile, quanti mattoni, approssimativamente, vengono utilizzati nel muro?
+- **B.** Nel caso $d = 2{,}00$ cm, quanti mattoni vengono utilizzati, approssimativamente, nel muro?
+- **C.** Caso $d = 2{,}00$ cm, qual è la massa di malta, approssimativamente in kg, utilizzata nella
+parete?
 
 **Topic:** [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -66,20 +57,11 @@ spazio tra i mattoni.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 1 (exclusive for first graders).
-A person plans to build a brick wall
-Massive to completely close a gap of $4{,}40$ m
-of a width of $3{,}50$ m in height. The dimensions of the bricks are $20{,}0$ cm $\times$ $10{,}0$ cm $\times$ $5{,}00$ cm. The wall must have
-thickness of $10{,}0$ cm such that the bricks must be
-Seated with the largest side in the direction of length
-The wall and the smaller one in the direction of height. The bricks shall be laid using a density grinder
-$1900\ \text{kg/m}^3$ which leave them separated by a distance
-$d$. Consider that the sludge completely fills the
-space between the bricks.
-- **A.** If $d$ is despicable, how many bricks are used on the wall?
-- **B.** In the case of $d = 2{,}00$ cm, how many bricks are used approximately on the wall?
-- **C** In the case of $d = 2{,}00$ cm, which is the mass of the alloy approximately in kg, used in the
-The wall?
+Question 1 (exclusive to 1st-year students). A person plans to build a solid brick wall to completely close off an opening measuring $4{,}40$ m wide by $3{,}50$ m high. The bricks measure $20{,}0$ cm $\times$ $10{,}0$ cm $\times$ $5{,}00$ cm. The wall must be $10{,}0$ cm thick, and the bricks must be laid with the longest side in the direction of the wall's length and the shortest side in the direction of the height. The bricks must be laid using mortar with a density of $1900\ \text{kg/m}^3$, which leaves them spaced apart by a distance of $d$. Assume that the mortar completely fills the space between the bricks.
+- **A.** If case $d$ is negligible, approximately how many bricks are used in the wall?
+- **B.** In case $d = 2{,}00$ cm, approximately how many bricks are used in the wall?
+- **C.** In case of $d = 2{,}00$ cm, what is the approximate mass, in kg, of the mortar used in the
+wall?
 
 **Topic:** [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -89,7 +71,7 @@ The wall?
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Brasile 2024 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Brasile 2024 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -112,13 +94,10 @@ a água?
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 2 (esclusiva per la prima elementare).
-Ana e Beatriz sono studenti di fisica e sono alti su un ponte alto 30 metri.
-Ana abandona uma pedra e $0{,}50$ s depois Beatriz lança outra verticalmente para baixo. As
-le pietre colpiscono l'acqua del fiume in basso contemporaneamente. Non considerare la resistenza dell'aria.
-(a) Qual è l'istante in cui, rispetto al momento in cui è stato rilasciato, la prima pietra raggiunge il
+Domanda 2 (esclusiva per gli studenti del 1° anno). Ana e Beatriz sono studentesse di fisica e si trovano in cima a un ponte alto 30 metri. Ana lascia cadere una pietra e, dopo $0{,}50$ s, Beatriz lancia un'altra pietra verticalmente verso il basso. Le pietre colpiscono l'acqua del fiume sottostante simultaneamente. Si trascuri la resistenza dell'aria.
+(a) In quale istante, in s, rispetto al momento in cui è stata lasciata andare, la prima pietra raggiunge
 l'acqua?
-b) Qual è la velocità di lancio, in m/s, della seconda pietra?
+(b) Qual è la velocità di lancio, in m/s, della seconda pietra?
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -128,13 +107,10 @@ b) Qual è la velocità di lancio, in m/s, della seconda pietra?
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 2 (exclusive for first graders).
-Ana and Beatriz are physics students and they're standing on a 30-meter-high bridge.
-Ana abandona uma pedra e $0{,}50$ s depois Beatriz lança outra verticalmente para baixo. As
-The rocks hit the water of the river below simultaneously. Disregard the air resistance.
-(a) When, in s, the first stone touches the ground relative to the time when it was released
-the water?
-(b) What is the launch speed in m/s of the second stone?
+Question 2 (exclusive to 1st-year students). Ana and Beatriz are physics students and are at the top of a 30-meter-high bridge. Ana drops a stone, and $0{,}50$ s later, Beatriz throws another stone vertically downward. The stones hit the water in the river below at the same time. Ignore air resistance.
+(a) At what instant, in s, relative to the moment when it was released, does the first stone reach
+Water?
+(b) What is the launch speed, in m/s, of the second stone?
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -144,7 +120,7 @@ the water?
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Brasile 2024 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni,object/rope-string"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Brasile 2024 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni,object/rope-string,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -164,51 +140,45 @@ unidade de comprimento da corda. Considere uma corda de violão de aço de compr
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1TeNe_F6s2vATPjXHNodkwWb0T5bGZAWk/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 3 (esclusiva per i bambini della prima elementare). La velocità di diffusione $V$ di una
-l'onda su una corda vibrante è data da:
+Domanda 3 (esclusiva per gli studenti del 1° anno). La velocità $V$ di propagazione di un'onda in una corda vibrante è data da:
 
 $$V = \sqrt{\frac{T}{\mu}}$$
 
-dove $T$ è la tensione della corda e $\mu$ è la densità lineare di massa della corda, cioè la massa per
-unità di lunghezza della corda. Considerate una corda di chitarra in acciaio di lunghezza di
-650 mm e diametro $0{,}40$ mm in cui $V = 400$ m/s. Sapendo che la densità dell'acciaio è $8\,000\ \text{kg/m}^3$, determina:
+dove $T$ è la tensione nella corda e $\mu$ è la densità lineare di massa della corda, cioè la massa per unità di lunghezza della corda. Si consideri una corda d'acciaio per chitarra, di lunghezza 650 mm e diametro $0{,}40$ mm, nella quale $V = 400$ m/s. Sapendo che la densità dell'acciaio è $8\,000\ \text{kg/m}^3$, determinare:
 - **A.** $\mu$, em kg/m.
 - **B.** $T$, em N.
 
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1TeNe_F6s2vATPjXHNodkwWb0T5bGZAWk/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 3 (exclusive for first graders). The $V$ spread rate of a
-The wave on a vibrant rope is given by:
+Question 3 (exclusive to 1st-year students). The propagation speed $V$ of a wave in a vibrating string is given by:
 
 $$V = \sqrt{\frac{T}{\mu}}$$
 
-where $T$ is the tension on the rope and $\mu$ is the linear density of the rope mass, i.e. the mass per
-unit of length of rope. Consider a steel guitar string of length
-650 mm and a diameter of $0{,}40$ mm in which $V = 400$ m/s. Knowing that the density of the steel is $8\,000\ \text{kg/m}^3$, determine:
-- **A.** $\mu$, em kg/m.
-- **B.** $T$, em N.
+where $T$ is the tension in the string and $\mu$ is the linear mass density of the string, that is, the mass per unit length of the string. Consider a steel guitar string with a length of 650 mm and a diameter of $0{,}40$ mm, for which $V = 400$ m/s. Given that the density of steel is $8\,000\ \text{kg/m}^3$, determine:
+- **A.** $\mu$, in kg/m.
+- **B.** $T$, in N.
 
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1TeNe_F6s2vATPjXHNodkwWb0T5bGZAWk/view)
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Brasile 2024 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Brasile 2024 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -235,17 +205,10 @@ Alberto cruza o carro de Bruno.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Question 4 (esclusiva per i bambini della prima elementare).
-Alberto e Bruno vivono in città collegate da una strada che si estende per 300 chilometri.
-Un giorno Alberto decide di fare una visita sorpresa a Bruno e inizia il suo viaggio alle 8.00
-- La mattina.
-Accidentalmente Bruno ha la stessa idea, e parte verso la città di
-Alberto alle 8:27 del mattino. Sapendo che Alberto e Bruno guidano durante questo percorso
-le loro auto con velocità di scala media di 60 km/h e 80 km/h, rispettivamente;
-determinare:
-(a) L'intervallo di tempo, in minuti, contato dall'inizio del viaggio, in cui la macchina di
-Alberto attraversa la macchina di Bruno.
-(b) Distanza in chilometri percorsa dalla macchina di Bruno fino al punto in cui si sono incrociati.
+Domanda 4 (esclusiva per gli studenti del 1st Year). Alberto e Bruno abitano in città collegate da una strada lunga 300 km. Un certo giorno, Alberto decide di fare una visita a sorpresa a Bruno e inizia il suo viaggio alle 8:00 del mattino. Casualmente, anche Bruno ha la stessa idea e parte in direzione della città di Alberto alle 8:27 del mattino. Sapendo che Alberto e Bruno guidano le rispettive automobili lungo questo percorso con velocità scalari medie di 60 km/h e 80 km/h, determina:
+(a) L'intervallo di tempo, in minuti, calcolato a partire dall'inizio del suo viaggio, in cui l'auto di
+Alberto attraversa il carro di Bruno.
+(b) La distanza, in km, percorsa dall'auto di Bruno fino al punto in cui si sono incrociati.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -255,17 +218,10 @@ Alberto attraversa la macchina di Bruno.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 4 (exclusive for first-graders).
-Alberto and Bruno live in cities that are connected by a 300-kilometer-long road.
-One day, Alberto decides to make a surprise visit to Bruno and begins his journey at 8:00
-In the morning.
-Coincidentally, Bruno has the same idea, and he heads towards the city of
-Alberto at 8:27 in the morning. Knowing that Alberto and Bruno drive on this route
-their vehicles with average speed of 60 km/h and 80 km/h respectively,
-determine:
-(a) The time interval in minutes after the start of the journey in which the car of the person concerned has travelled
+Question 4 (exclusive to 1st-year students). Alberto and Bruno live in cities connected by a road 300 km long. One day, Alberto decides to pay Bruno a surprise visit and starts his journey at 8:00 a.m. Coincidentally, Bruno has the same idea and sets off toward Alberto's city at 8:27 a.m. Given that Alberto and Bruno drive their cars along this route at average scalar speeds of 60 km/h and 80 km/h, respectively, determine:
+(a) The time interval, in minutes, measured from the start of its journey, during which the car of
 Alberto crosses Bruno's car.
-(b) The distance in km travelled by Bruno's car to the point where they crossed.
+(b) The distance, in km, traveled by Bruno's car to the point where they met.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -275,7 +231,7 @@ Alberto crosses Bruno's car.
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Brasile 2024 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni,object/disk"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Brasile 2024 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni,object/disk,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -307,22 +263,11 @@ imediatamente antes e depois da colisão com essa beirada.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quinta domanda. In un laboratorio di fisica c'è una tavola orizzontale con piccoli fori per i capelli
-che uscivano aerei (simile a quello usato nel gioco di hockey da tavolo). In questo modo un disco
-la plastica può scivolare su di essa con una forza di attrito dispregiata.
-Il tavolo ha un bordo
-alti rispetto al piano di movimento per impedire il cadimento del disco. Uno studente lancia
-un disco con velocità perpendicolare a un lato della tavola, in modo che il disco realizzi un
-movimento di battuta e di ritorno unidimensionario, poiché la velocità inverte il suo senso quando si schianta
-Con un'artiglieria. Si esegue una misurazione della posizione del centro del disco in funzione del
-tempo che vengono mostrati nel grafico. I bordi del tavolo sono di gomma e, in genere,
-restituiscono quasi tutta l'energia al disco in un colpisso. Tuttavia, lo studente ha ottenuto un
-a bordo del tavolo con una cinta leggermente ammortizzante.
-(a) Qual è la distanza $d$ in cm percorsa dal disco durante l'intervallo da 0 a 3 secondi mostrato
-sul grafico?
-(b) Determina il coefficiente di restituzione della collisione con il bordo della tavola coperta di
-- Cose. È definito da $e = \dfrac{v_f}{v_i}$ dove $v_i$ e $v_f$ sono rispettivamente le velocità scalari
-immediatamente prima e dopo l'incontro con quella sponda.
+Domanda 5. In un laboratorio di fisica c'è un tavolo orizzontale con piccoli fori da cui fuoriescono getti d'aria (simile a quello usato nel gioco dell'hockey da tavolo). In questo modo, un disco di plastica può scivolare sul tavolo con una forza di attrito trascurabile. Il tavolo ha un bordo rialzato rispetto al piano di movimento per impedire che il disco cada. Uno studente lancia un disco con una velocità perpendicolare a un lato del tavolo, in modo che il disco compia un moto unidimensionale di andata e ritorno, poiché la velocità inverte il suo verso quando il disco urta un bordo del tavolo. Lo studente effettua misure della posizione del centro del disco in funzione del tempo, misure che sono riportate nel grafico. I bordi del tavolo sono di gomma e, in generale, restituiscono al disco quasi tutta l'energia in un urto. Tuttavia, lo studente ha ricoperto un bordo del tavolo con un nastro leggermente ammortizzante.
+(a) Qual è la distanza $d$, in cm, percorsa dal disco durante l'intervallo da 0 a 3 s mostrato?
+Nessun grafico?
+(b) Determinare il coefficiente di restituzione della collisione con il bordo del tavolo ricoperto di
+fita. È definito da $e = \dfrac{v_f}{v_i}$, dove $v_i$ e $v_f$ sono rispettivamente le velocità scalari immediatamente prima e dopo la collisione con questo bordo.
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Conservation Laws (metodo)|Conservation Laws]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -332,22 +277,11 @@ immediatamente prima e dopo l'incontro con quella sponda.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question five. In a physics lab there is a horizontal table with small holes in the hair
-which are air jets (similar to the one used in the game of table hockey). This way a record
-plastic can slide over it with negligible friction force.
-The table has a sidewalk
-The vehicle is designed to be raised above the plane of motion to prevent the disc from falling. A student throws
-a disk with a speed perpendicular to one side of the table, so that the disk performs a
-One-dimensional beat and spin motion, as the speed reverses its direction when it collides
-With a tablecloth. It performs position measurements of the center of the disc according to the
-time that are shown on the graph. The edges of the table are rubber and generally
-They'll return almost all the energy to the disk in a collision. However, the student recovered a
-edge of the table with a slightly cushioning tape.
-(a) What is the distance $d$ in cm travelled by the disc during the interval of 0 to 3 s shown
-on the chart?
-(b) Determine the coefficient of return of the collision with the edge of the table covered with
-- It's not a tape. It is defined by $e = \dfrac{v_f}{v_i}$ where $v_i$ and $v_f$ are the scalar velocities respectively
-immediately before and after the collision with that edge.
+Question 5. In a physics laboratory, there is a horizontal table with small holes through which jets of air emerge (similar to the table used in table hockey). This allows a plastic disc to slide across it with negligible frictional force. The table has an elevated edge relative to the plane of motion to prevent the disc from falling off. A student launches a disc with a velocity perpendicular to one side of the table, so that the disc undergoes one-dimensional back-and-forth motion, since its velocity reverses direction when it collides with an edge of the table. The student takes measurements of the position of the disc's center as a function of time; these measurements are shown in the graph. The table's edges are made of rubber and, in general, return almost all of the disc's energy in a collision. However, the student covered one of the table's edges with slightly dampening tape.
+(a) What is the distance $d$, in cm, traveled by the disc during the interval from 0 to 3 s shown?
+No graph?
+(b) Determine the coefficient of restitution for the collision with the edge of the table covered with
+Tape. It is defined by $e = \dfrac{v_f}{v_i}$, where $v_i$ and $v_f$ are, respectively, the scalar speeds immediately before and after the collision with this edge.
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Conservation Laws (metodo)|Conservation Laws]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -357,7 +291,7 @@ immediately before and after the collision with that edge.
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Brasile 2024 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni,object/cylinder,object/tank-container"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Brasile 2024 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni,object/cylinder,object/tank-container,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -375,47 +309,37 @@ do nível de água, conforme mostra a figura ao lado.
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Cylinder (object)|Cylinder]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1TeNe_F6s2vATPjXHNodkwWb0T5bGZAWk/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quesito 6.
-Considerare un recipiente cilindrico di $R = 4{,}00$ cm di radio e
-altezza $H = 6{,}00$ cm, pareti sottili e massa $m = 160$ g.
-Quando è completamente vuoto flotta in un vasello
-con acqua con il bordo del recipiente ad un'altezza superiore a $h$
-di livello dell'acqua, come mostra la figura qui accanto.
-- **A** Qual è la altezza $h$ in cm?
-- **B.** Qual è la massima massa d'acqua in g che si può aggiungere al recipiente in modo che continui a fluttuare?
+Domanda 6. Si consideri un recipiente cilindrico di raggio $R = 4{,}00$ cm e altezza $H = 6{,}00$ cm, con pareti sottili e massa $m = 160$ g. Quando è completamente vuoto, galleggia in una vaschetta contenente acqua, con il bordo del recipiente a una altezza $h$ sopra il livello dell'acqua, come mostrato nella figura accanto.
+- **A.** Qual è l'altezza $h$, in cm?
+- **B.** Qual è la massa massima d'acqua, in g, che può essere aggiunta al recipiente affinché questo continui a galleggiare?
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Cylinder (object)|Cylinder]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1TeNe_F6s2vATPjXHNodkwWb0T5bGZAWk/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question number six.
-Consider a cylindrical container with a radius $R = 4{,}00$ cm and
-Height $H = 6{,}00$ cm, thin walls and mass $m = 160$ g.
-When completely empty it floats in a vase
-with water with the edge of the container at a height $h$ above
-the water level, as shown in the figure next to it.
-- **A.** Qual a altura $h$, em cm?
-- **B.** What is the maximum water mass in g that can be added to the container so that it continues to float?
+Question 6. Consider a cylindrical container with radius $R = 4{,}00$ cm and height $H = 6{,}00$ cm, having thin walls and a mass of $m = 160$ g. When completely empty, it floats in a vessel containing water, with the rim of the container at a height of $h$ above the water level, as shown in the figure beside.
+- **A.** What is the height $h$, in cm?
+- **B.** What is the maximum mass of water, in g, that can be added to the container so that it continues to float?
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Cylinder (object)|Cylinder]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1TeNe_F6s2vATPjXHNodkwWb0T5bGZAWk/view)
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Brasile 2024 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="Brasile 2024 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -441,14 +365,7 @@ o qual os carros fazem as curvas sem derrapar, nos casos:
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quesito 7. Una curva di strada è compensata quando il piano di rotta si inclina in
-direzione al centro di curvatura di un angolo $\theta$ rispetto al orizzontale. In figura (fora di
-escala) o eixo vertical $y$ passa pelo centro da trajetória circular de raio $R$ executada pelo carro.
-Se $\theta = 0^\circ$ la curva non è compensata.
-Un ingegnere sta progettando una strada in cui il coefficiente di attrito statico tra i due
-I pneumatici e il pavimento sono $\mu = 0{,}60$ e sta valutando il caso in cui le auto si spostino con
-velocità di modulo costante di $V = 108$ km/h. Determina il valore minimo di $R$, in m, con
-che le auto fanno le curve senza scivolare, nei casi:
+Domanda 7. Una curva stradale è compensata quando il piano di rotolamento si inclina verso il centro di curvatura di un angolo $\theta$ rispetto all'orizzontale. Nella figura (non in scala), l'asse verticale $y$ passa per il centro della traiettoria circolare di raggio $R$ percorsa dall'auto. Se $\theta = 0^\circ$, la curva non è compensata. Un ingegnere sta progettando una strada in cui il coefficiente di attrito statico tra gli pneumatici e il pavimento è $\mu = 0{,}60$ e sta considerando il caso in cui le auto percorrono la curva con velocità di modulo costante pari a $V = 108$ km/h. Determina il valore minimo di $R$, in m, con cui le auto percorrono le curve senza slittare, nei casi:
 - **A.** $\theta = 0$.
 - **B.** $\theta = 15^\circ$.
 
@@ -460,14 +377,7 @@ che le auto fanno le curve senza scivolare, nei casi:
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question seven. A road curve is compensated when the road plan slopes in
-direction to the center of curvature of an angle $\theta$ with respect to the horizontal. In the figure (outside of
-The vertical axis $y$ passes through the centre of the circular path of radius $R$ run by the car.
-If $\theta = 0^\circ$ the curve is not offset.
-An engineer is planning a road where the static friction coefficient between the two
-The tyre and pavement is $\mu = 0{,}60$ and is considering the case where cars are
-velocidade de módulo constante de $V = 108$ km/h. Determine the lowest value of $R$ in m, with
-which the cars make the curves without slipping in the case of:
+Question 7. A road curve is superelevated when the roadway surface is inclined toward the center of curvature by an angle $\theta$ relative to the horizontal. In the figure (not to scale), the vertical axis $y$ passes through the center of the circular path of radius $R$ followed by the car. If $\theta = 0^\circ$, the curve is not superelevated. An engineer is planning a road in which the coefficient of static friction between the tires and the pavement is $\mu = 0{,}60$, and is considering the case in which cars travel at a constant speed of magnitude $V = 108$ km/h. Determine the smallest value of $R$, in m, with which the cars negotiate the curves without skidding, in the cases:
 - **A.** $\theta = 0$.
 - **B.** $\theta = 15^\circ$.
 
@@ -479,7 +389,7 @@ which the cars make the curves without slipping in the case of:
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="Brasile 2024 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni,object/wire,object/pulley,object/block"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="Brasile 2024 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni,object/wire,object/pulley,object/block,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -507,18 +417,10 @@ fio pode apresentar.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 8.
-La figura accanto mostra un filo che passa attraverso
-due poli ideali e che è tenso da due
-blocchi di massa $M = 6{,}00$ kg che sono bloccati
-alle loro estremità. Il tratto orizzontale del
-il filo ha $L = 0{,}90$ m di lunghezza e il gruppo
-è in equilibrio statico. Il diametro del filo è
-$0{,}40$ mm e la densità dell'acciaio è $8\,000\ \text{kg/m}^3$.
-Determina:
+Domanda 8. La figura accanto mostra un filo che passa attraverso due pulegge ideali ed è teso da due blocchi di massa $M = 6{,}00$ kg fissati alle sue estremità. Il tratto orizzontale del filo ha lunghezza $L = 0{,}90$ m e l'insieme è in equilibrio statico. Il diametro del filo è $0{,}40$ mm e la densità dell'acciaio è $8\,000\ \text{kg/m}^3$. Determinate:
 - **A.** La densità lineare di massa del filo, in g/m.
-- **B.** La frequenza di onda stazionaria trasversale inferiore a quella orizzontale del
-il filo può presentare.
+- **B.** La frequenza più bassa, in Hz, dell'onda stazionaria trasversale che il tratto orizzontale del
+fio può presentare.
 
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -528,18 +430,10 @@ il filo può presentare.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question eight.
-The figure next to it shows a thread that passes through
-two ideal polishes and which is tensioned by two
-blocks of mass $M = 6{,}00$ kg that are stuck
-to their ends. The horizontal section of the
-wire has a length $L = 0{,}90$ m and the assembly
-It's in static equilibrium. The diameter of the wire is
-$0{,}40$ mm e a densidade do aço é $8\,000\ \text{kg/m}^3$.
-Determine:
-- **A.** The linear density of the wire mass in g/m.
-- **B** The lower frequency, in Hz, of the transverse stationary wave than the horizontal stretch of the
-The wire can present.
+Question 8. The figure beside shows a rope passing over two ideal pulleys and being tensioned by two blocks of mass $M = 6{,}00$ kg attached to its ends. The horizontal section of the rope has a length of $L = 0{,}90$ m, and the system is in static equilibrium. The diameter of the rope is $0{,}40$ mm, and the density of steel is $8\,000\ \text{kg/m}^3$. Determine:
+- **A.** The linear mass density of the wire, in g/m.
+- **B.** The lower frequency, in Hz, of the transverse standing wave that the horizontal section of the
+fio may present.
 
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -549,7 +443,7 @@ The wire can present.
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="Brasile 2024 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni,object/disk,object/wheel"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="Brasile 2024 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni,object/disk,object/wheel,topic/conservation-of-energy,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -577,17 +471,10 @@ Qual a intensidade de $F$ em N?
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 9. Facendo un tracciato con la bicicletta, un ciclista scende una rampa con una
-velocità costante di $6{,}0$ m/s. La figura a sinistra, in cui $H = 9{,}00$ m e $L = 12{,}0$ m, mostra la rampa e la figura a destra, in basso, mostra il sistema di frenatura a disco installato nei
-due ruote della bicicletta. Quando si attiva il freino con la ruota in movimento, la parte A applica una
-forza dissipativa di intensità $F$ sul disco ad una distanza media di $R = 80$ mm dall'asse di
-rotazione. In questa bicicletta le ruote hanno un diametro di 700 mm, i dischi sono di acciaio (calore)
-di $0{,}100\ \text{cal/g}\ ^\circ\text{C}$) e ciascuna ha una massa di 150 g. Non considerare l'azione delle
-troppe forze dissipatorie. Il peso del gruppo ciclista-bicicletta è di 80 kg.
-(a) Considera che il 60% dell'energia meccanica dissipata durante la discesa sia convertita in
-calore trasferito ai dischi (il restante 40% viene trasferito nell'ambiente, dal vento,
-radiazioni, ecc.) Qual è la variazione della temperatura dei dischi in $^\circ\text{C}$?
-b) Considerare che il freno sia applicato su due ruote in modo uniforme durante tutta la discesa.
+Domanda 9. Mentre percorre un sentiero in bicicletta, un ciclista scende da una rampa con una velocità costante di $6{,}0$ m/s. La figura in basso a sinistra, in cui $H = 9{,}00$ m e $L = 12{,}0$ m, mostra la rampa, mentre la figura in basso a destra mostra il sistema di freni a disco installato sulle due ruote della bicicletta. Quando si aziona il freno con la ruota in movimento, il componente A applica al disco una forza dissipativa di intensità $F$, a una distanza media di $R = 80$ mm dall'asse di rotazione. Su questa bicicletta le ruote hanno un diametro di 700 mm, i dischi sono realizzati in acciaio (calore specifico di $0{,}100\ \text{cal/g}\ ^\circ\text{C}$) e ciascuno ha una massa di 150 g. Si trascuri l'azione delle altre forze dissipative. La massa del complesso ciclista-bicicletta è di 80 kg.
+(a) Si consideri che il 60% dell'energia meccanica dissipata durante la discesa venga convertito in
+Calore trasferito ai dischi (il 40% restante viene trasferito all'ambiente, per effetto del vento, della radiazione, ecc.). Qual è la variazione della temperatura dei dischi in $^\circ\text{C}$?
+(b) Si consideri che il freno viene applicato a entrambe le ruote in modo uniforme per tutta la discesa.
 Qual è l'intensità di $F$ in N?
 
 **Topic:** [[Conservation of Energy]], [[Thermodynamics]]
@@ -598,15 +485,21 @@ Qual è l'intensità di $F$ in N?
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 9. While riding his bicycle down a ramp, a cyclist descends at a constant speed of $6{,}0$ m/s. The figure on the left below, where $H = 9{,}00$ m and $L = 12{,}0$ m are given, shows the ramp; the figure on the right illustrates the disc brake system installed on both wheels of the bicycle. When braking is applied while the wheel is rotating, part A applies a dissipative force of magnitude $F$ at an average distance of $R = 80$ mm from the wheel's axis of rotation. In this bicycle, the wheels have a diameter of 700 mm, the discs are made of steel (specific heat capacity of $0{,}100\ \text{cal/g}\ ^\circ\text{C}$), and each disc has a mass of 150 g. Neglect the effect of all other dissipative forces. The total mass of the cyclist-bicycle system is 80 kg.
+Question 9. While cycling along a trail, a cyclist descends a ramp at a constant speed of $6{,}0$ m/s. The figure on the left below, in which $H = 9{,}00$ m and $L = 12{,}0$ m, shows the ramp, and the figure on the right below shows the disc brake system fitted to both wheels of the bicycle. When the brake is applied with the wheel in motion, part A applies a dissipative force of magnitude $F$ to the disc at an average distance of $R = 80$ mm from the axis of rotation. On this bicycle, the wheels have a diameter of 700 mm, the discs are made of steel (specific heat of $0{,}100\ \text{cal/g}\ ^\circ\text{C}$), and each disc has a mass of 150 g. Ignore the action of the other dissipative forces. The mass of the cyclist-bicycle system is 80 kg.
+(a) Assume that 60% of the mechanical energy dissipated during the descent is converted into
+Heat transferred to the discs (the remaining 40% is transferred to the environment via wind, radiation, etc.). What is the change in the temperature of the discs at $^\circ\text{C}$?
+(b) Assume that the brake is applied uniformly to both wheels throughout the descent.
+What is the magnitude of $F$ in N?
 
-(a) Assume that 60% of the mechanical energy dissipated during descent is converted into heat transferred to the discs (the remaining 40% is transferred to the environment via wind, radiation, etc.). What is the temperature change of the discs in $^\circ\text{C}$?
+**Topic:** [[Conservation of Energy]], [[Thermodynamics]]
+**Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Disk (object)|Disk]], [[Wheel (object)|Wheel]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1TeNe_F6s2vATPjXHNodkwWb0T5bGZAWk/view)
 
-(b) Assume that braking force is applied uniformly to both wheels throughout the descent. What is the magnitude of $F$ in N?
 
 
-
-<span class="atom-split" id="q10" data-atom="q10" data-title="Brasile 2024 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="Brasile 2024 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni,topic/newtonian-mechanics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -658,7 +551,7 @@ Just consider the movement of the fish's center of mass and disregard the air re
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="Brasile 2024 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni,object/pipe-tube"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="Brasile 2024 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni,object/pipe-tube,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -676,47 +569,37 @@ de bomba CV30.
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Continuity Equation (metodo)|Continuity Equation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1TeNe_F6s2vATPjXHNodkwWb0T5bGZAWk/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-- Quesito 11. Un proprietario di campagna scava un cisterna nella sua casa e usa una bomba
-perimetrale per elevare l'acqua raccolta a 20 m di altezza rispetto alla superficie dell'acqua in
-- Cisterna. Per trasportare l'acqua usa un tubo cilindrico di sezione trasversale
-$3{,}00\ \text{cm}^2$. Il grafico seguente mostra come la pressione manometrica varia a seconda del flusso di
-l'acqua all'uscita del tubo per diversi modelli di pompa. Il proprietario ha installato il modello
-di pompa CV30.
-Qual è la potenza minima della pompa in W?
-- **B.** Qual è la velocità dell'acqua nel tubo, in m/s?
+Domanda 11. Un proprietario terriero scava una cisterna presso la propria abitazione e utilizza una pompa periferica per sollevare l'acqua raccolta a un'altezza di 20 m rispetto alla superficie dell'acqua nella cisterna. Per trasportare l'acqua, usa un tubo flessibile cilindrico con area della sezione trasversale $3{,}00\ \text{cm}^2$. Il grafico sottostante mostra come varia la pressione manometrica in funzione della portata dell'acqua all'uscita della tubazione per diversi modelli di pompa. Il proprietario ha installato il modello di pompa CV30.
+- **A.** Qual è la potenza minima della pompa, in W?
+- **B.** Qual è la velocità dell'acqua nel tubo flessibile, in m/s?
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Continuity Equation (metodo)|Continuity Equation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1TeNe_F6s2vATPjXHNodkwWb0T5bGZAWk/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question number 11. A country landlord digging a cistern in his home and uses a bomb
-peripheral to raise the collected water to a height of 20 m above the water surface in the
-The tank. To carry the water he uses a cylindrical hose with cross section area
-$3{,}00\ \text{cm}^2$. The following graph shows how the pressure varies with the flow of the
-water at the outlet of the piping for different pump models. The owner installed the model
-of a capacity of not more than 300 g/m2
-- What is the minimum power of the pump in W?
-- **B.** What is the water speed in the hose in m/s?
+Question 11. A rural landowner digs a cistern at their residence and uses a peripheral pump to lift the collected water to a height of 20 m above the water surface in the cistern. To transport the water, they use a cylindrical hose with a cross-sectional area of $3{,}00\ \text{cm}^2$. The graph below shows how the gauge pressure varies with the water flow rate at the pipe outlet for different pump models. The landowner installed the CV30 pump model.
+- **A.** What is the minimum power of the pump, in W?
+- **B.** What is the speed of the water in the hose, in m/s?
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Continuity Equation (metodo)|Continuity Equation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1TeNe_F6s2vATPjXHNodkwWb0T5bGZAWk/view)
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="Brasile 2024 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="Brasile 2024 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -740,14 +623,10 @@ fases líquida e sólida.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 12.
-Un bar di 200 g di una sostanza a temperatura iniziale $T_i = 0\ ^\circ\text{C}$ viene riscaldato all'interno di un recipiente che trasmette energia in forma di calore a
-un tasso costante. La figura accanto mostra la variazione della temperatura della sostanza in funzione del
-tempo. Sapendo che alla fine di 18 minuti erano
-trasferiti $453{,}6$ kJ, determinare:
+Domanda 12. Una barra di 200 g di una sostanza alla temperatura iniziale $T_i = 0\ ^\circ\text{C}$ viene riscaldata all'interno di un recipiente che le trasferisce energia sotto forma di calore a un tasso costante. La figura accanto mostra la variazione della temperatura della sostanza in funzione del tempo. Sapendo che al termine di 18 minuti sono stati trasferiti $453{,}6$ kJ, determina:
 - **A.** Il calore latente di fusione di questa sostanza in cal/g.
-- **B.** Il rapporto $c_l/c_s$ in cui $c_l$ e $c_s$ sono rispettivamente le calorie specifiche di questa sostanza nelle
-Fase liquide e solide.
+- **B.** Il rapporto $c_l/c_s$, dove $c_l$ e $c_s$ sono rispettivamente i calori specifici di questa sostanza alle
+fasi liquida e solida.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
@@ -757,14 +636,10 @@ Fase liquide e solide.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 12
-A 200 g bar of a substance at initial temperature $T_i = 0\ ^\circ\text{C}$ is heated inside a container that transfers energy to it in the form of heat to
-a constant rate. The figure next to the table shows the change in the temperature of the substance according to the
-time. Knowing that at the end of 18 minutes they were
-transferred $453{,}6$ kJ, determine:
-- **A.** The latent heat of fusion of this substance in cal/g.
-- **B.** The ratio $c_l/c_s$ where $c_l$ and $c_s$ are the specific calories of this substance in the
-liquid and solid phases.
+Question 12. A 200 g bar of a substance at an initial temperature of $T_i = 0\ ^\circ\text{C}$ is heated inside a container that transfers energy to it in the form of heat at a constant rate. The figure alongside shows the variation of the substance's temperature with time. Given that $453{,}6$ kJ were transferred after 18 minutes, determine:
+- **A.** The latent heat of fusion of this substance, in cal/g.
+- **B.** The ratio $c_l/c_s$ where $c_l$ and $c_s$ are respectively the specific heats of this substance at the
+Liquid and solid phases.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]

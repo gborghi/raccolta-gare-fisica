@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Indonesia 2020 — Quesito 1" data-tags="kg/prova,paese/Indonesia,comp/Indonesia,cluster/Meccanica,object/wire"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Indonesia 2020 — Quesito 1" data-tags="kg/prova,paese/Indonesia,comp/Indonesia,cluster/Meccanica,object/wire,topic/newtonian-mechanics,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -36,11 +36,7 @@ that the the object is in steady position!
 <div class="qlang-split" data-lang="it"></div>
 
 1. (8 punti)
-Un oggetto A può muoversi senza attrito lungo un filo a forma di parabola che soddisfa il
-equazione $y = ax^2$ con $x$ come distanza orizzontale dall'asse simmetrico del filo,
-e $y$ è l'altezza dell'oggetto dal punto più basso. Se il filo è rotato con
-velocità angolare $\omega$ con $y$ come suo asse, determinare il valore $\omega$ (dichiarato in $g$ e $a$) in modo tale
-che l'oggetto è in posizione stabile!
+Un oggetto A può muoversi senza attrito lungo un filo a forma parabolica che soddisfa l'equazione $y = ax^2$, con $x$ come distanza orizzontale dall'asse di simmetria del filo, e $y$ è l'altezza dell'oggetto rispetto al punto più basso. Se il filo viene fatto ruotare con velocità angolare $\omega$, con $y$ come asse di rotazione, determina il valore $\omega$ (indicato in $g$ e $a$) affinché l'oggetto si trovi in posizione stazionaria!
 
 **Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -50,7 +46,7 @@ che l'oggetto è in posizione stabile!
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Indonesia 2020 — Quesito 2" data-tags="kg/prova,paese/Indonesia,comp/Indonesia,cluster/Meccanica"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Indonesia 2020 — Quesito 2" data-tags="kg/prova,paese/Indonesia,comp/Indonesia,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -82,19 +78,17 @@ what time will he arrived at school after the bell rang.
 <div class="qlang-split" data-lang="it"></div>
 
 2. (10 punti)
-Per quattro giorni consecutivi, un bambino ha iniziato a uscire di casa camminando verso la scuola e ha sempre partito nello stesso momento. La campanella della scuola è regolata per suonare sempre nello stesso orario.
+Per quattro giorni di fila, un bambino ha iniziato a uscire di casa a piedi per andare a scuola e è sempre uscito alla stessa ora. La campanella della scuola è impostata per suonare sempre alla stessa ora. $\cdot$ Il primo giorno, il bambino ha iniziato a camminare con una velocità iniziale di 50 metri al minuto e ha accelerato con un'accelerazione costante di 2 metri al minuto. È successo che sia arrivato 5 minuti dopo che la campanella era suonata. $\cdot$ Il secondo giorno, il bambino ha iniziato a camminare con una velocità iniziale di 150 metri al minuto e ha decelerato con una decelerazione costante di 2 metri al minuto. È successo che sia arrivato 5 minuti prima che la campanella suonasse. $\cdot$ Il terzo giorno, il bambino ha deciso di camminare con una velocità costante (il cui valore è superiore a 100 metri al minuto) fino a quando non è arrivato a scuola. È successo che sia arrivato in tempo. Se il quarto giorno avesse camminato con una velocità costante di 100 metri al minuto, a che ora sarebbe arrivato a scuola dopo che la campanella fosse suonata?
 
-$\cdot$ Nel primo giorno, il bambino ha iniziato a camminare con una velocità iniziale di 50 metri al minuto e ha accelerato con un'accelerazione costante di 2 metri al minuto quadrato. È capitato che arrivasse 5 minuti dopo che la campanella aveva suonato.
-
-$\cdot$ Nel secondo giorno, il bambino ha iniziato a camminare con una velocità iniziale di 150 metri al minuto e ha decelerato con un'accelerazione negativa costante di 2 metri al minuto quadrato. È capitato che arrivasse 5 minuti prima che la campanella suonasse.
-
-$\cdot$ Nel terzo giorno, il bambino ha deciso di camminare con una velocità costante (il cui valore è maggiore di 100 metri al minuto) fino a quando non fosse arrivato alla scuola. È capitato che arrivasse esattamente all'ora giusta.
-
-Se nel quarto giorno camminasse con una velocità costante di 100 metri al minuto, in che momento arriverebbe alla scuola rispetto all'ora di suono della campanella?
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1_uxMUZkUS3uXAV-b18K-XYumNKJ0CaVQ/view)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Indonesia 2020 — Quesito 3" data-tags="kg/prova,paese/Indonesia,comp/Indonesia,cluster/Meccanica,object/ball,object/projectile"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Indonesia 2020 — Quesito 3" data-tags="kg/prova,paese/Indonesia,comp/Indonesia,cluster/Meccanica,object/ball,object/projectile,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -120,23 +114,18 @@ $t_B$)!
 <div class="qlang-split" data-lang="it"></div>
 
 3. (10 punti)
-Due bambini volevano lanciare palle per colpire un punto sul bordo di una scogliera.
-Sono in un punto di lancio a una certa distanza dall'obiettivo. - E' il mio amico.
-le palle con la stessa velocità iniziale allo stesso tempo, ma con un angolo diverso di
-elevazione in modo che il tempo necessario per la palla uno e palla due per colpire l'obiettivo sia $t_A$
-e $t_B$ rispettivamente. Si sa che l'accelerazione della gravità in quel luogo è $g$.
-Determinare la distanza PQ dal punto di lancio all'obiettivo (dichiarato in $t_A$ e
-$t_B$)!
+Due bambini volevano lanciare delle palle in modo che colpissero un punto sul bordo di una scogliera. Si trovano in un punto di lancio a una certa distanza dal bersaglio. Lanciano le palle con la stessa velocità iniziale e nello stesso istante, ma con un angolo di elevazione diverso, così che i tempi necessari affinché la palla uno e la palla due colpiscano il bersaglio siano rispettivamente $t_A$ e $t_B$. Si sa che l'accelerazione di gravità in quel luogo è $g$. Determinare la distanza PQ dal punto di lancio al bersaglio (dichiarata in $t_A$ e $t_B$)!
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]], [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1_uxMUZkUS3uXAV-b18K-XYumNKJ0CaVQ/view)
+**Risposta:** **½ g t_A t_B** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Indonesia 2020 — Quesito 4" data-tags="kg/prova,paese/Indonesia,comp/Indonesia,cluster/Meccanica,object/wire"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Indonesia 2020 — Quesito 4" data-tags="kg/prova,paese/Indonesia,comp/Indonesia,cluster/Meccanica,object/wire,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -165,17 +154,11 @@ the particle at point B which is $v'$
 <div class="qlang-split" data-lang="it"></div>
 
 4. (12 punti)
-Un monte è modellato come un cono con altezza H e angolo di apertura medio di $\theta$, dove
-$\sin\theta = \tfrac{1}{4}$. Un percorso che circonda la montagna è fatto per collegare il punto A alla
-il fondo della montagna e il punto B sulla superficie della montagna, dove la cima della montagna (punto P), il punto A e il punto B sono situati in una certa retta
-- La linea. La lunghezza del segmento AB è $h = \dfrac{H}{\sqrt{15}}$. Il percorso è realizzato con un filo con
-lunghezza minima che circonda la montagna. Una particella che può muoversi liberamente senza
-L'attrito lungo il percorso del filo viene sparata dal punto A e si muove verso B. Declare il tuo
-risposta in H e accelerazione della gravità $g$.
-a. Determinare la velocità iniziale minima della particella al punto A, che è $v$ in modo che
+Una montagna è modellata come un cono con altezza H e semiangolo di apertura pari a $\theta$, dove $\sin\theta = \tfrac{1}{4}$. Un percorso che gira attorno alla montagna viene realizzato per collegare il punto A, situato alla base della montagna, e il punto B, situato sulla superficie della montagna, dove la cima della montagna (punto P), il punto A e il punto B giacciono su una certa linea retta. La lunghezza del segmento AB è $h = \dfrac{H}{\sqrt{15}}$. Il percorso viene realizzato usando un filo di lunghezza minima che gira attorno alla montagna. Una particella, che può muoversi liberamente e senza attrito lungo il percorso del filo, viene lanciata dal punto A e si muove verso B. Esprimi la tua risposta in termini di H e di accelerazione di gravità $g$.
+a. Determina la velocità iniziale minima della particella nel punto A, che è $v$, affinché essa
 può raggiungere il punto B.
-b. Se la particella viene sparata dal punto A con la velocità $v$ seguente, calcolare la velocità di
-la particella al punto B che è $v'$
+b. Se la particella viene sparata dal punto A con la seguente velocità $v$, calcolare la velocità di
+la particella nel punto B che è $v'$
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Calculus-Integration (metodo)|Calculus-Integration]]
@@ -185,7 +168,7 @@ la particella al punto B che è $v'$
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Indonesia 2020 — Quesito 5" data-tags="kg/prova,paese/Indonesia,comp/Indonesia,cluster/Meccanica,object/block"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Indonesia 2020 — Quesito 5" data-tags="kg/prova,paese/Indonesia,comp/Indonesia,cluster/Meccanica,object/block,topic/newtonian-mechanics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -219,22 +202,15 @@ the volume of the object is very small compared to the distance they have travel
 <div class="qlang-split" data-lang="it"></div>
 
 5. (15 punti)
-Se l'oggetto di massa $m_1$ e $m_2$ ($m_1 > m_2$) è collineare e si trova sopra un piano accidentato
-superficie con lo stesso coefficiente di attrito statico e cinetico, il cui valore è $\mu$. Inizialmente
-l'oggetto 1 si trova sul lato sinistro dell'oggetto 2, cioè stazionario, con distanza L e
-ha impartito una velocità con magnitudine $v_1$ a destra.
-a. Determinare il requisito necessario per la prima collisione dell'oggetto con il
-secondo oggetto. Se il requisito è soddisfatto, l'oggetto 1 colpirà con l'oggetto 2.
-Supponiamo che la collisione sia avvenuta istantaneamente in modo che la collisione sia perfetta
-- Elastico.
+L'oggetto di masse $m_1$ e $m_2$ ($m_1 > m_2$) è collineare e si trova al di sopra di una superficie piana ruvida con lo stesso coefficiente di attrito statico e cinetico, il cui valore è $\mu$. Inizialmente l'oggetto 1 si trova sul lato sinistro dell'oggetto 2, che è fermo, a una distanza L, e gli viene impressa una velocità di modulo $v_1$ verso destra.
+a. Determina il requisito necessario affinché il primo oggetto entri in collisione con il
+Secondo oggetto. Se il requisito è soddisfatto, allora l'oggetto 1 colliderà con l'oggetto 2. Si supponga che la collisione sia avvenuta istantaneamente, in modo che la collisione sia perfettamente elastica.
 b.
-Determinare la posizione finale dell'oggetto 1 considerando la collisione
-La posizione come centro delle coordinate!
+Determina dove si trova la posizione finale dell'oggetto 1 considerando la posizione dell'urto come centro delle coordinate!
 c.
-Determinare la posizione finale dell'oggetto 2 considerando la collisione
-La posizione come centro delle coordinate!
-d. Qual è la distanza tra i due oggetti quando si sono fermati? Supponiamo che
-il volume dell'oggetto è molto piccolo rispetto alla distanza percorsa.
+Determina dove si trova la posizione finale dell'oggetto 2 considerando la posizione dell'urto come centro delle coordinate!
+d. Qual è la distanza tra i due oggetti quando si sono fermati? Si assuma che
+Il volume dell'oggetto è molto piccolo rispetto alla distanza che hanno percorso.
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -244,7 +220,7 @@ il volume dell'oggetto è molto piccolo rispetto alla distanza percorsa.
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Indonesia 2020 — Quesito 6" data-tags="kg/prova,paese/Indonesia,comp/Indonesia,cluster/Meccanica"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Indonesia 2020 — Quesito 6" data-tags="kg/prova,paese/Indonesia,comp/Indonesia,cluster/Meccanica,topic/conservation-of-energy,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -279,23 +255,13 @@ $\int \cos x \, dx = \sin x + C$
 <div class="qlang-split" data-lang="it"></div>
 
 6. (15 punti)
-Una particella con massa m scorre su un metallo liscio curvo ABC (punto B è
-situato al punto più basso della traiettoria che è formato da mezzo cerchio con raggio
-R (vedi figura). Durante il passaggio della particella attraverso la curva, due forze $\vec{F}_1$ e $\vec{F}_2$
-che agiscono sulla particella. È noto che la grandezza di entrambe le forze è costante,
-la direzione di $\vec{F}_1$ è sempre tangente alla curva, mentre la direzione di $\vec{F}_2$ è sempre
-costante e di angolo $\beta$ con orizzontale. Se la particella viene rilasciata dal punto
-A, e l'accelerazione della gravità è $g$, determinare:
+Una particella di massa m scivola sulla superficie superiore di un metallo curvo e liscio ABC (il punto B si trova nel punto più basso della traiettoria, che ha la forma di un semicerchio di raggio R (vedi figura)). Durante lo scivolamento della particella lungo la curva, sulla particella agiscono due forze $\vec{F}_1$ e $\vec{F}_2$. Si sa che l'intensità di entrambe le forze è costante, che la direzione di $\vec{F}_1$ è sempre tangente alla curva, mentre la direzione di $\vec{F}_2$ è sempre costante e forma un angolo $\beta$ con l'orizzontale. Se la particella viene lasciata partire dal punto A e l'accelerazione di gravità è $g$, determinare:
 a.
-Il lavoro totale di $\vec{F}_1$ e $\vec{F}_2$ quando la particella è arrivata al punto B. Declare il tuo
-Risposte in $F_1$, $F_2$, $R$, $m$, $g$ e $\beta$.
-b. La magnitudine della forza di contatto tra la massa m e la curva del punto B. B.
+Il lavoro totale compiuto da $\vec{F}_1$ e $\vec{F}_2$ quando la particella è giunta nel punto B. Dichiara la tua risposta in $F_1$, $F_2$, $R$, $m$, $g$ e $\beta$.
+b. L'entità della forza di contatto tra la massa m e la curva nel punto B. B.
 Dichiara la tua risposta in $F_1$, $F_2$, $R$, $m$, $g$ e $\beta$.
-c. La forza di forza $\vec{F}_2$ se la velocità della particella al punto C è pari a zero.
-Declare la tua risposta in $F_1$ e $\beta$.
-- Insignia:
-$\int \sin x \, dx = -\cos x + C$ e
-$\int \cos x \, dx = \sin x + C$
+c. L'intensità della forza $\vec{F}_2$ se la velocità della particella nel punto C è uguale a zero.
+Dichiara la tua risposta in $F_1$ e $\beta$. Suggerimento: $\int \sin x \, dx = -\cos x + C$ e $\int \cos x \, dx = \sin x + C$
 
 **Topic:** [[Conservation of Energy]], [[Newtonian Mechanics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -305,7 +271,7 @@ $\int \cos x \, dx = \sin x + C$
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Indonesia 2020 — Quesito 7" data-tags="kg/prova,paese/Indonesia,comp/Indonesia,cluster/Meccanica,object/pendulum,object/rope-string,object/ball"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="Indonesia 2020 — Quesito 7" data-tags="kg/prova,paese/Indonesia,comp/Indonesia,cluster/Meccanica,object/pendulum,object/rope-string,object/ball,topic/newtonian-mechanics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -326,33 +292,27 @@ b. The maximum value of the tension and the velocity at that point.
 **Topic:** [[Newtonian Mechanics]], [[Oscillations & Waves]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Pendulum (object)|Pendulum]], [[Rope/String (object)|Rope/String]], [[Ball (object)|Ball]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Rope-String (object)|Rope/String]], [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1_uxMUZkUS3uXAV-b18K-XYumNKJ0CaVQ/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
 7. (15 punti)
-Una barra di massa $m_1$ si trova sopra una superficie liscia. Nel bar c' è una ditta
-pollo con altezza H che può essere ignorato. Esiste un sistema di pendolo che
-costituito da una piccola sfera di massa $m_2$ sospesa da una corda ferma senza massa
-con lunghezza L (< H). Il pendolo può oscillare liberamente senza attrito in cima
-il bordo del palo. Inizialmente la posizione della corda è parallela con l'orizzontale, quindi
-il sistema si muove senza velocità iniziale. L'accelerazione della gravità $g$ è diretta al
-- Al fondo. Determinazione:
-a. La tensione della corda in funzione di $\theta$ che è un angolo tra la corda e
-il palo;
+Un'asta di massa $m_1$ si trova sopra una superficie liscia. Nell'asta è presente un'asta rigida di altezza H la cui massa può essere trascurata. Esiste un sistema pendolare costituito da una piccola sfera di massa $m_2$, sospesa tramite una corda rigida priva di massa e di lunghezza L (< H). Il pendolo può oscillare liberamente senza attrito sul bordo superiore dell'asta. Inizialmente la corda è parallela all'orizzontale; successivamente il sistema si muove senza velocità iniziale. L'accelerazione di gravità $g$ è diretta verso il basso. Determinare:
+a. La tensione della corda in funzione di $\theta$, che è un angolo tra la corda e
+il polo;
 b. Il valore massimo della tensione e della velocità in quel punto.
 
 **Topic:** [[Newtonian Mechanics]], [[Oscillations & Waves]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Pendulum (object)|Pendulum]], [[Rope/String (object)|Rope/String]], [[Ball (object)|Ball]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Rope-String (object)|Rope/String]], [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1_uxMUZkUS3uXAV-b18K-XYumNKJ0CaVQ/view)
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="Indonesia 2020 — Quesito 8" data-tags="kg/prova,paese/Indonesia,comp/Indonesia,cluster/Meccanica,object/spring"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="Indonesia 2020 — Quesito 8" data-tags="kg/prova,paese/Indonesia,comp/Indonesia,cluster/Meccanica,object/spring,topic/newtonian-mechanics,topic/elasticity-e-materials,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -389,25 +349,11 @@ following rubber as the configuration I or configuration II!
 <div class="qlang-split" data-lang="it"></div>
 
 8. (15 punti)
-Slingshot è un giocattolo per bambini che viene utilizzato per sparare a piccole rocce. Comune slingshot è
-realizzato con una maniglia a doppio ramificato, entrambe le estremità legate con una gomma (primavera).
-Nel disegnare una slingshot esistono due configurazioni (vedi figura). In configurazione
-Io, la lunghezza naturale della primavera è più breve della distanza dal ramo alla
-cuscinetto ($l_0 < d$). In configurazione II, la lunghezza naturale della molla è superiore a
-la distanza dal ramo al cuscinetto ($l_0 > d$). Per sparare una roccia con massa m, un
-il bambino tira il cuscinetto della roccia con massa M alla distanza y con forza $F_a$, quindi
-- Lo rilascio. Supponiamo che la gomma abbia un coefficiente di primavera k e soddisfi i Hookes
-- La legge.
+La fionda è un giocattolo per bambini utilizzato per lanciare piccole pietre. Di solito la fionda è costituita da un manico a doppia forca, le cui due estremità sono collegate da una gomma (molla). Nella progettazione di una fionda esistono due configurazioni (vedi figura). Nella configurazione I, la lunghezza naturale della molla è inferiore alla distanza dal ramo al perno di aggancio ($l_0 < d$). Nella configurazione II, la lunghezza naturale della molla è maggiore della distanza dal ramo al perno di aggancio ($l_0 > d$). Per lanciare una pietra di massa m, un bambino tira il perno di aggancio della pietra di massa M fino alla distanza y con una forza $F_a$, per poi rilasciarlo. Si assuma che la gomma abbia coefficiente elastico k e che obbedisca alla legge di Hooke.
 a.
-Trova la velocità del lancio di roccia $v$ nel caso estremo nella configurazione I
-($l_0 \ll d$) e configurazione II ($l_0 \gg d$)! Indicare la risposta in variabile $F_a$, $k$, $m$,
-e $M$!
-b. Il coefficiente di molla della gomma della slingshot può essere dichiarato anche con l'equazione
-$k = EA/L$, dove E è un coefficiente che dipende dal materiale della gomma
-(modulo Youngs), A è l'area della sezione trasversale della gomma e L è la superficie del
-lunghezza della sezione  della gomma. Se il bambino ha utilizzato lo stesso materiale e
-la stessa area della sezione trasversale, determinare se è meglio che il bambino tagli la
-in gomma di configurazione I o di configurazione II!
+Trova la velocità del lancio della pietra $v$ nel caso estremo nella configurazione I ($l_0 \ll d$) e nella configurazione II ($l_0 \gg d$)! Dichiara la tua risposta nelle variabili $F_a$, $k$, $m$ e $M$!
+b. Il coefficiente di molla della gomma della fionda può essere dichiarato anche mediante l'equazione.
+$k = EA/L$, dove E è un coefficiente che dipende dal materiale della gomma (modulo di Young), A è l'area della sezione trasversale della gomma e L è la lunghezza della "Sezione" della gomma. Se il bambino ha utilizzato lo stesso materiale e la stessa area della sezione trasversale, determina se per il bambino sia meglio tagliare la gomma seguente secondo la configurazione I oppure la configurazione II!
 
 **Topic:** [[Newtonian Mechanics]], [[Elasticity & Materials]], [[Conservation of Energy]]
 **Metodi:** [[Hooke's Law (metodo)|Hooke's Law]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Physical Modeling (metodo)|Physical Modeling]]

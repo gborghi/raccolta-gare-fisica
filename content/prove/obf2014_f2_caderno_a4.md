@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2014 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2014 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,topic/gravitation,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -104,81 +104,13 @@ Olimpíada Brasileira de Física 2014
 
 <div class="qlang-split" data-lang="it"></div>
 
-L'accordo di cooperazione tra i paesi dell'Europa centrale e orientale è stato firmato nel corso del periodo precedente.
-Leggi attentamente prima di iniziare a riempirla
-1 - Questo libretto contiene quattro pagine. Controlla prima di iniziare a risolvere la prova. Qualsiasi problema,
-Chiama il procuratore.
-2 - Le questioni scelte devono essere risolute in ordine crescente nei spazi riservati al presente libro.
-Indicare il numero corrispondente alla domanda nello spazio riservato.
-3 - La risposta alle domande di risposta diretta deve essere indicata nell'area esclusiva per tali domande. A
-La risoluzione con la risposta alle domande di risposta aperta deve essere indicata nella spazio esclusivo per tali domande.
-- Le domande. L'indicazione del tipo di questione è riportata nelle istruzioni del Quaderno di domande.
-4 - Solo una penna e una riga sono consentiti in questo libro. Tutti gli sviluppi e le risposte devono essere
-- Sono in canetta.
-5 - Il studente deve avere il suo documento d'identità con FOTO RECENTE. Se ha lo stesso
-documentazione fotografica che non consente il riconoscimento, può essere richiesto un'indagine successiva
-Il comitato di esame.
-6 - Non è consentito l'uso di qualsiasi tipo di calcolatore e di cellulare che dovesse rimanere
-non sono stati attivati durante la prova.
-7 - Solo il Libro delle Risoluzioni deve essere restituito al procuratore/professore alla fine del test.
-8 - Lo studente deve rimanere in sala per almeno 90 minuti.
-Pagina 1 di 4
-DRAFT QUESTION
-Nota
-o
-Domanda N
-Risposta:
-Questa area del Libro delle Risoluzioni è riservata alle risposte
-di questioni indicate come questioni di risposta diretta
-Serial:
-Il numero e il tipo di documento d'identità presentato:
-Nome:
-Nome della scuola:
-E-mail:
-Telefono:
-Città della scuola:
-Firma:
-Stato:
-Nota
-o
-Domanda N
-Risposta:
-Nota
-o
-Domanda N
-Risposta:
-Nota
-o
-Domanda N
-Risposta:
-Nota finale
-Olimpiada Brasile in fisica 2014
+Quaderno delle Soluzioni - 2ª Fase Leggere attentamente prima di iniziare a compilarlo 1 - Questo quaderno contiene QUATTRO pagine. Verificare prima di iniziare a svolgere la prova. In caso di problemi, chiamare il sorvegliante. 2 - Le domande scelte devono essere svolte in ordine crescente negli spazi riservati in questo quaderno. Indicare il numero corrispondente alla domanda nello spazio riservato. 3 - La risposta delle Domande a Risposta Diretta deve essere indicata nello spazio riservato esclusivamente a tali domande. La soluzione con la risposta delle Domande a Risposta Aperta deve essere indicata nello spazio riservato esclusivamente a tali domande. L'indicazione del tipo di domanda si trova nelle istruzioni del Quaderno delle Domande. 4 - In questo quaderno è consentito l'uso solo di penna e righello. Tutte le risposte e le svolgimenti devono essere scritti a PENNA. 5 - Lo studente deve essere in possesso del proprio documento d'identità con FOTO RECENTE. Se il documento d'identità presentato non consentirà l'identificazione, la Commissione d'Esame potrà richiedere una verifica successiva. 6 - Non è consentito l'uso di alcun tipo di calcolatrice né di telefoni cellulari, i quali devono rimanere spenti durante la prova. 7 - Alla fine della prova, solo il Quaderno delle Soluzioni dovrà essere restituito al sorvegliante/professore. 8 - Lo studente dovrà rimanere in aula per almeno 90 minuti. Pagina 1 di 4 DOMANDE A RISPOSTA DIRETTA Nota Domanda N Risposta: Questa area del Quaderno delle Soluzioni è riservata esclusivamente alle risposte delle domande indicate come Domande a Risposta Diretta Serie: N. e tipo di documento d'identità presentato: Nome: Nome della Scuola: E-mail: Telefono: ( ) Città della Scuola: Firma: Stato: Nota Domanda N Risposta: Nota Domanda N Risposta: Nota Domanda N Risposta: Voto Finale Olimpiade Brasiliana di Fisica 2014
 
-Pagina 2 su 4
-o
-Domanda N
-Nota
-Domanda di risposta aperta
-o
-Domanda N
-Nota
-Domanda di risposta aperta
-Olimpiada Brasile in fisica 2014
+Pagina 2 di 4 o Domanda N Punteggio Domanda a risposta aperta o Domanda N Punteggio Domanda a risposta aperta Olimpiade Brasiliana di Fisica 2014
 
-o
-Domanda N
-Nota
-Domanda di risposta aperta
-o
-Domanda N
-Nota
-Domanda di risposta aperta
-Pagina 3 su 4
-Olimpiada Brasile in fisica 2014
+o Domanda N Nota Domanda a risposta aperta o Domanda N Nota Domanda a risposta aperta Pagina 3 di 4 Olimpiade Brasiliana di Fisica 2014
 
-Pagina 4 di 4
-E S PA Ç O PA R A R A S C U N H O - N Ã O S E R Á C O N S I D E R A D O N A C O R R E Ç Ã O
-Olimpiada Brasile in fisica 2014
+Pagina 4 di 4 SPAZIO PER LE ABBOZZATURE - NON SARÀ TENUTO IN CONSIDERAZIONE NELLA CORREZIONE Olimpiade Brasiliana di Fisica 2014
 
 **Topic:** [[Gravitation]], [[Astrophysics]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]]
@@ -188,62 +120,16 @@ Olimpiada Brasile in fisica 2014
 
 <div class="qlang-split" data-lang="en"></div>
 
-Resolution Booklet - 2nd Phase
-Read carefully before you begin filling it in
-1 - This booklet contains FOUR pages. Check it before you start solving the exam. If there is any problem, call the invigilator.
-2 - The chosen questions must be solved in increasing order in the spaces reserved in this booklet.
-Indicate the number corresponding to the question in the reserved space.
-3 - The answer to the Direct Answer Questions must be indicated in the space exclusively for those questions. The solution with the answer to the Open Answer Questions must be indicated in the space exclusively for those questions. The indication of the question type is in the instructions of the Question Booklet.
-4 - Only the use of a pen and ruler is allowed in this booklet. All answers and work must be in PEN.
-5 - The student must be in possession of their identification document with a RECENT PHOTO. If they have documentation with a photo that does not allow recognition, a later verification may be requested by the Examining Committee.
-6 - The use of any type of calculator and cell phones is not allowed, and they must remain turned off during the exam.
-7 - Only the Resolution Booklet must be returned to the invigilator/teacher at the end of the exam.
-8 - The student must remain in the room for at least 90 minutes.
-Page 1 of 4
-DIRECT ANSWER QUESTIONS
-Grade o
-Question N
-Answer:
-This area of the Resolution Booklet is reserved only for the answers to the questions indicated as Direct Answer Questions
-Series:
-In the type of identification document presented:
-Name:
-School Name:
-Email:
-Telephone: ( )
-School City:
-Signature:
-State:
-Grade
-Question No.
-Answer:
-Grade
-Question No.
-Answer:
-Grade
-Question No.
-Answer:
-Final Grade
-Brazilian Physics Olympiad 2014
+Answer Booklet - 2nd Phase Read carefully before beginning to fill it out 1 - This booklet contains FOUR pages. Check before starting to work on the exam. If you encounter any problems, call the invigilator. 2 - The selected questions must be solved in ascending order in the spaces provided in this booklet. Indicate the question number in the designated space. 3 - The answer to Direct-Response Questions must be entered in the space reserved exclusively for such questions. The solution, including the answer, for Open-Response Questions must be entered in the space reserved exclusively for such questions. Information on the type of question can be found in the instructions in the Question Booklet. 4 - Only pens and rulers may be used in this booklet. All answers and working must be written in pen. 5 - The candidate must have their identification document with a recent photograph. If the document presented has a photograph that does not allow identification, the Examination Committee may request a subsequent verification. 6 - The use of any type of calculator or mobile phone is not permitted; mobile phones must remain switched off during the exam. 7 - Only the Answer Booklet must be returned to the invigilator/teacher at the end of the exam. 8 - The student must remain in the room for at least 90 minutes. Page 1 of 4 DIRECT-RESPONSE QUESTIONS Score Question N Answer: This area of the Answer Booklet is reserved solely for the answers to questions marked as Direct-Response Questions Series: No. and type of identification document presented: Name: School Name: Email: Phone: ( ) School City: Signature: State: Score Question N Answer: Score Question N Answer: Score Question N Answer: Final Score Brazilian Physics Olympiad 2014
 
-Page 2 of 4
-Question No.
-Grade
-Open answer question
-Question No.
-Grade
-Open answer question
-Brazilian Physics Olympiad 2014
+Page 2 of 4 or Question N Score Open-response question or Question N Score Open-response question Brazilian Physics Olympiad 2014
 
-Question No.
-Grade
-Open answer question
-Question No.
-Grade
-Open answer question
-Page 3 of 4
-Brazilian Physics Olympiad 2014
+o Question N Score Open-ended question o Question N Score Open-ended question Page 3 of 4 Brazilian Physics Olympiad 2014
 
-Page 4 of 4
-SPACE FOR ROUGH WORK - WILL NOT BE CONSIDERED IN THE GRADING
-Brazilian Physics Olympiad 2014
+Page 4 of 4 SPACE FOR DRAFT - WILL NOT BE CONSIDERED IN MARKING Brazilian Physics Olympiad 2014
+
+**Topic:** [[Gravitation]], [[Astrophysics]]
+**Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]]
+**Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1B8E0APB6rJ0MEgkL2ZiLqEvyJmcuLh-o/view)

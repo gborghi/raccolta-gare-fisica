@@ -10,6 +10,8 @@ pdf: gare di altri paesi/India/biologia/inbo2010-Q.pdf
 cluster: Meccanica
 n_problemi: '1'
 tags:
+  - topic/thermodynamics
+  - topic/kinetic-theory
   - kg/prova
   - anno/2010
   - paese/India

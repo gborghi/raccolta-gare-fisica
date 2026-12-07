@@ -9,7 +9,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="[VsOSh 2025 Final] — Quesito 1" data-tags="kg/prova,paese/Russia,comp/VsOSh"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="[VsOSh 2025 Final] — Quesito 1" data-tags="kg/prova,paese/Russia,comp/VsOSh,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="ru"></div>
 
@@ -58,21 +58,27 @@ $$C \qquad A \qquad B$$
 
 <div class="qlang-split" data-lang="en"></div>
 
-**9-T1. Mach Number (Mach Number)**
+**9-T1. Дал Маха (Число Маха)** Микрофон, установленный в точке $A$ горизонтальной поверхности, зафиксировал сигнал от сверхзвукового самолёта спустя время $t$ после его пролёта над этой точкой. Ещё через время $t$ звук начал регистрироваться микрофоном, расположенным в точке $B$.
 
-A microphone located at point $A$ on a horizontal surface recorded a signal from a supersonic aircraft after time $t$ following the aircraft's passage directly overhead this point. After an additional time interval $t$, sound began to be registered by a microphone located at point $B$.
-
-It is known that the first signal recorded by microphone $B$ was emitted by the aircraft from point $C$. The aircraft flew at constant speed along a straight line in the same vertical plane as the microphones.
+Известно, что первый сигнал, зарегистрированный микрофоном $B$, был испущен самолётом из точки $C$. Самолёт двигался равномерно и прямолинейно в одной вертикальной плоскости с микрофонами.
 
 $$C \qquad A \qquad B$$
 
-1. Using geometric constructions, reconstruct the flight trajectory of the aircraft and determine its positions at the moments when sound signals were detected by the microphones.
+1. С помощью геометрических построений восстановите траекторию полёта самолёта и определите его местоположения в моменты регистрации звуковых сигналов микрофонами.
 
-*Note.* Standard geometric construction procedures are considered known.
+*Примечание.* Стандартные процедуры геометрических построений считайте известными.
+
+---
+
+**Topic:** [[Oscillations & Waves]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Symmetry Argument (metodo)|Symmetry Argument]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Y1kT-NSvEw68UUef5hO1T7uWc5mV3Qge/view)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="[VsOSh 2025 Final] — Quesito 2" data-tags="kg/prova,paese/Russia,comp/VsOSh,object/cylinder"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="[VsOSh 2025 Final] — Quesito 2" data-tags="kg/prova,paese/Russia,comp/VsOSh,object/cylinder,topic/newtonian-mechanics,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="ru"></div>
 
@@ -113,17 +119,23 @@ La tavola si muove con una costante accelerazione orizzontale $a$, orientata ver
 
 <div class="qlang-split" data-lang="en"></div>
 
-**9-T2. Singularity**
+**9-T2. Сингулярность** На горизонтальной поверхности находятся два тела: длинная доска высотой $h$ и однородный цилиндр радиусом $R = 2h$, которые касаются друг друга. Масса цилиндра равна $M$. Коэффициенты трения между цилиндром и поверхностью, а также между самими телами, одинаковы и равны $\mu$.
 
-On a horizontal surface, there are two bodies: a long board of height $h$ and a uniform cylinder of radius $R = 2h$, touching each other. The mass of the cylinder is $M$. The coefficients of friction between the cylinder and the surface, as well as between the two bodies themselves, are equal and amount to $\mu$.
+Доска движется с постоянным горизонтальным ускорением $a$, направленным перпендикулярно линии контакта с цилиндром. Ускорение свободного падения равно $g$.
 
-The board moves with a constant horizontal acceleration $a$, directed perpendicular to the line of contact with the cylinder. The acceleration due to gravity is $g$.
+1. При каких значениях ускорения $a$ доски цилиндр не будет поворачиваться вокруг горизонтальной оси, если коэффициент трения $\mu$ может принимать любые значения больше нуля?
 
-1. For what values of the board's acceleration $a$ will the cylinder not rotate about a horizontal axis, if the coefficient of friction $\mu$ can take any positive values?
+---
+
+**Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Vector Decomposition (metodo)|Vector Decomposition]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Cylinder (object)|Cylinder]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1Y1kT-NSvEw68UUef5hO1T7uWc5mV3Qge/view)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="[VsOSh 2025 Final] — Quesito 3" data-tags="kg/prova,paese/Russia,comp/VsOSh"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="[VsOSh 2025 Final] — Quesito 3" data-tags="kg/prova,paese/Russia,comp/VsOSh,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="ru"></div>
 
@@ -192,31 +204,37 @@ Nota: tutti gli oggetti possono essere considerati punti di forza, non sono in f
 
 <div class="qlang-split" data-lang="en"></div>
 
-**9-T3. Three-Body Problem**
+**9-T3. Задача трёх тел** В далёкой-далёкой галактике станции инопланетян способны притягивать космические корабли, находящиеся в зоне их действия. Сила притяжения $\vec{F}$ прямо пропорциональна расстоянию $\vec{r}$ от станции до корабля: $\vec{F} = -P\vec{r}$, где $P$ — коэффициент силы станции.
 
-In a faraway galaxy, alien stations are capable of attracting spacecraft within their range of influence. The attractive force $\vec{F}$ is directly proportional to the distance $\vec{r}$ between the station and the spacecraft: $\vec{F} = -P\vec{r}$, where $P$ is the force coefficient of the station.
+Три такие станции расположены в вершинах прямоугольного треугольника с углом $30°$ и гипотенузой длиной $l$. Две станции, находящиеся в вершинах острых углов, характеризуются коэффициентом силы $P$, а станция в вершине прямого угла — коэффициентом силы $2P$.
 
-Three such stations are located at the vertices of a right triangle with an angle $30°$ and hypotenuse of length $l$. The two stations at the vertices of the acute angles have a force coefficient $P$, while the station at the right-angle vertex has a force coefficient $2P$.
+В пунктах 1–3 космические станции неподвижны.
 
-In parts 1–3, the space stations are stationary.
+1. Определите расстояния от каждой станции до точки, в которой корабль будет находиться в равновесии.
 
-1. Determine the distances from each station to the point at which the spacecraft will be in equilibrium.
+В начальный момент времени космический корабль массой $m$ находится на середине гипотенузы треугольника, в вершинах которого находятся станции. Скорость корабля равна нулю, двигатели не работают.
 
-At the initial moment, a spacecraft of mass $m$ is located at the midpoint of the hypotenuse of the triangle, where the stations are situated. The spacecraft's initial velocity is zero and its engines are not operating.
+2. Определите максимальную скорость корабля $v_{\max}$ в процессе дальнейшего движения.
 
-2. Determine the maximum speed $v_{\max}$ of the spacecraft during its subsequent motion.
+3. На какое минимальное расстояние в процессе движения корабль приблизится к станции, находящейся в вершине прямого угла?
 
-3. What is the minimum distance the spacecraft will approach the station located at the right-angle vertex during its motion?
+Космический корабль вновь оказывается в середине гипотенузы с нулевой начальной скоростью. Однако в этот момент времени станция в вершине прямого угла начинает двигаться с постоянной скоростью $u = 2v_{\max}$ вдоль прямой, перпендикулярной начальному направлению на корабль. Станции, находящиеся в вершинах острых углов, остаются неподвижными.
 
-The spacecraft again finds itself at the midpoint of the hypotenuse with zero initial velocity. However, at this moment, the station located at the right-angle vertex begins to move with constant velocity $u = 2v_{\max}$ along a straight line perpendicular to the initial direction toward the spacecraft. The stations at the vertices of the acute angles remain stationary.
+4. Спустя какое время и на каком расстоянии от начального положения корабль впервые остановится?
 
-4. After what time and at what distance from the initial position will the ship stop for the first time?
+*Примечание:* все объекты можно считать точечными, на корабль не действуют другие силы, кроме сил притяжения со стороны станций.
 
-*Note:* all objects may be considered point-like, and no other forces act on the ship besides the gravitational forces from the stations.
+---
+
+**Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
+**Metodi:** [[Conservation Laws (metodo)|Conservation Laws]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1Y1kT-NSvEw68UUef5hO1T7uWc5mV3Qge/view)
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="[VsOSh 2025 Final] — Quesito 4" data-tags="kg/prova,paese/Russia,comp/VsOSh"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="[VsOSh 2025 Final] — Quesito 4" data-tags="kg/prova,paese/Russia,comp/VsOSh,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="ru"></div>
 
@@ -265,21 +283,27 @@ Il grafico delle unità è costituito da un'ossina $N_{\text{ср}}$; si possono
 
 <div class="qlang-split" data-lang="en"></div>
 
-**9-T4. Hot–Cold**
+**9-T4. Горячо–холодно** На рисунке приведён фрагмент графика зависимости от времени $\tau$ средней мощности $N_{\text{ср}}$, равной отношению суммарного количества теплоты, переданного слитку серебра массой $m = 50$ г, ко времени его теплообмена с внешними телами. Через некоторое время после начала теплообмена температура слитка в состоянии $A$ увеличилась до $t_A = 40\,°C$, а спустя ещё $2{,}2$ мин (в состоянии $B$) она вновь оказалась равна $t_A$. Удельная теплоёмкость серебра $c = 240\,\frac{\text{Дж}}{\text{кг}\cdot°C}$.
 
-The figure shows a fragment of the graph depicting time dependence of $\tau$, the average power $N_{\text{ср}}$, defined as the ratio of the total amount of heat transferred to a silver ingot of mass $m = 50$ g to the time of heat exchange with external bodies. After some time following the start of heat exchange, the ingot's temperature in state $A$ increased to $t_A = 40\,°C$, and after another $2{,}2$ minutes (in state $B$), it again became equal to $t_A$. The specific heat capacity of silver is $c = 240\,\frac{\text{Дж}}{\text{кг}\cdot°C}$.
+На графике в единицах Вт отложена ось $N_{\text{ср}}$; на ней видны точки $A$, $C$, $D$, $B$ при $N_{\text{ср}} = 4{,}0$ Вт.
 
-On the graph, the axis $N_{\text{ср}}$ is marked in watts; points $A$, $C$, $D$, and $B$ are visible at $N_{\text{ср}} = 4{,}0$ W.
+1. Восстановите координатные оси графика и их масштаб, если известно, что начало оси времени нагрева совпадает с началом оси $N_{\text{ср}}$.
 
-1. Restore the coordinate axes and their scale on the graph, given that the beginning of the time axis for heating coincides with the origin of axis $N_{\text{ср}}$.
+2. Найдите начальную температуру $t_0$ слитка серебра (при $\tau = 0$).
 
-2. Find the initial temperature $t_0$ of the silver ingot (at $\tau = 0$).
+3. Найдите температуры слитка, средние и мгновенные мощности теплообмена с внешними телами в состояниях, соответствующих точкам $C$ и $D$.
 
-3. Find the temperature of the ingot, as well as the average and instantaneous heat exchange powers with external bodies in states corresponding to points $C$ and $D$.
+---
+
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1Y1kT-NSvEw68UUef5hO1T7uWc5mV3Qge/view)
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="[VsOSh 2025 Final] — Quesito 5" data-tags="kg/prova,paese/Russia,comp/VsOSh,object/resistor"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="[VsOSh 2025 Final] — Quesito 5" data-tags="kg/prova,paese/Russia,comp/VsOSh,object/resistor,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="ru"></div>
 
@@ -340,27 +364,31 @@ Le resistenze dei resistori $R_1$, $R_2$ e $R_3$, nonché i coefficienti $\alpha
 
 <div class="qlang-split" data-lang="en"></div>
 
-**9-T5. Non-lamp Diode**
+**9-T5. Неламповый диод** На рисунке изображена схема электрической цепи с регулируемым источником тока $I_0$, резисторами $R_1$, $R_2$, $R_3$ и амперметром. Такой источник выдаёт во внешнюю цепь электрический ток заданной силы, а напряжение на его выходах подстраивается под параметры внешней цепи.
 
-The figure shows an electrical circuit with a controllable current source $I_0$, resistors $R_1$, $R_2$, $R_3$, and an ammeter. Such a source delivers to the external circuit an electric current of a specified magnitude, while the voltage at its terminals adjusts according to the parameters of the external circuit.
+При подключении к контактам $A$ и $B$ последовательно соединённых диода и лампы показания амперметра равны нулю при двух ненулевых значениях силы тока через источник $I_{01}$ и $I_{02}$.
 
-When connecting in series a diode and a lamp between terminals $A$ and $B$, the ammeter reads zero for two non-zero values of current through the source $I_{01}$ and $I_{02}$.
+Сила тока $I_{\text{л}}$, протекающего через лампу, и напряжение на ней связаны соотношением: $$I_{\text{л}} = \alpha U_{\text{л}}^{2/3}.$$
 
-The current $I_{\text{л}}$ through the lamp and the voltage across it are related by:
-$$I_{\text{л}} = \alpha U_{\text{л}}^{2/3}.$$
+Для диода сила тока $I_{\text{д}}$ пропорциональна квадрату напряжения на нём: $$I_{\text{д}} = \beta U_{\text{д}}^{2}.$$
 
-For the diode, the current $I_{\text{д}}$ is proportional to the square of the voltage across it:
-$$I_{\text{д}} = \beta U_{\text{д}}^{2}.$$
+Сопротивления резисторов $R_1$, $R_2$ и $R_3$, а также коэффициенты $\alpha$ и $\beta$ неизвестны.
 
-The resistances of resistors $R_1$, $R_2$, and $R_3$, as well as the coefficients $\alpha$ and $\beta$, are unknown.
+1. При каком ненулевом значении силы тока $I_{03}$ источника показания амперметра будут равны нулю, если к точкам $A$ и $B$ подключить только лампу?
 
-1. At what non-zero value of current $I_{03}$ from the source will the ammeter read zero if only the lamp is connected between terminals $A$ and $B$?
+2. При каком ненулевом значении силы тока $I_{04}$ источника показания амперметра будут равны нулю, если к точкам $A$ и $B$ подключить только диод?
 
-2. At what non-zero value of current $I_{04}$ from the source will the ammeter read zero if only the diode is connected between terminals $A$ and $B$?
+---
+
+**Topic:** [[Circuits]]
+**Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Resistor (object)|Resistor]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1Y1kT-NSvEw68UUef5hO1T7uWc5mV3Qge/view)
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="[VsOSh 2025 Final] — Quesito 6" data-tags="kg/prova,paese/Russia,comp/VsOSh"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="[VsOSh 2025 Final] — Quesito 6" data-tags="kg/prova,paese/Russia,comp/VsOSh,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="ru"></div>
 
@@ -413,23 +441,29 @@ Dal punto $A$, situato su una riva di fiume di larghezza $l$, si trasporta sulla
 
 <div class="qlang-split" data-lang="en"></div>
 
-**10-T1. Crossing**
+**10-T1. Переправа** Из пункта $A$, расположенного на одном берегу реки шириной $l$, переправляется на противоположный берег небольшая моторная лодка. Берега реки параллельны друг другу. Скорость течения реки везде одинакова и равна $u$. На противоположном берегу реки на одном перпендикуляре к берегам с пунктом $A$ расположен пункт $B$. Скорость лодки относительно воды постоянна по величине и равна $2u$, а её вектор в течение всего времени переправы перпендикулярен прямой $BC$, где $C$ — центр лодки. В некоторый момент времени $t_1$ скорость лодки относительно берега перпендикулярна линии берега.
 
-A small motorboat departs from point $A$ located on one bank of a river with width $l$ and crosses to the opposite bank. The banks of the river are parallel to each other. The speed of the river current is everywhere constant and equal to $u$. On the opposite bank, along the same perpendicular to the banks as point $A$, lies point $B$. The speed of the boat relative to the water is constant in magnitude and equal to $2u$, and its velocity vector remains perpendicular to the straight line $BC$ throughout the entire crossing time, where $C$ is the center of the boat. At some moment in time $t_1$, the velocity of the boat relative to the bank becomes perpendicular to the riverbank.
+1. В каком направлении лодка начала движение из пункта $A$: по течению или против течения? Ответ обоснуйте.
 
-1. In which direction did the boat start moving from point $A$: downstream or upstream? Justify your answer.
+2. Найдите угол $\angle ABC$ в момент времени $t_1$.
 
-2. Find the angle $\angle ABC$ at time $t_1$.
+3. На каком расстоянии от пункта $B$ будет находиться лодка, когда она достигнет противоположного берега реки?
 
-3. At what distance from point $B$ will the boat be when it reaches the opposite bank of the river?
+4. На каком расстоянии от пункта $B$ будет находиться лодка в момент времени $t_1$?
 
-4. At what distance from point $B$ will the boat be at time $t_1$?
+5. Найдите радиус кривизны траектории лодки в системе отсчёта берега для двух случаев: а) в момент старта из пункта $A$; б) в момент времени $t_1$.
 
-5. Find the radius of curvature of the boat’s trajectory in the reference frame of the bank for two cases: a) at the moment of departure from point $A$; b) at time $t_1$.
+---
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Differential Equations (metodo)|Differential Equations]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1Y1kT-NSvEw68UUef5hO1T7uWc5mV3Qge/view)
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="[VsOSh 2025 Final] — Quesito 7" data-tags="kg/prova,paese/Russia,comp/VsOSh,object/wedge,object/block,object/pulley"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="[VsOSh 2025 Final] — Quesito 7" data-tags="kg/prova,paese/Russia,comp/VsOSh,object/wedge,object/block,object/pulley,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="ru"></div>
 
@@ -478,21 +512,27 @@ Uspрение свободного падения равно $g$.
 
 <div class="qlang-split" data-lang="en"></div>
 
-**10-T2. Prism**
+**10-T2. Призма** На шероховатой горизонтальной поверхности стола находится система, состоящая из призмы массой $m$, снабжённой лёгким блоком, и бруска массой $M = 2m$. Боковая поверхность призмы является гладкой, а угол между гранью, на которой находится брусок, и поверхностью стола равен $\alpha$ ($\sin\alpha = 3/5$). К бруску привязана лёгкая нерастяжимая нить, перекинутая через блок, к противоположному концу которой приложена горизонтальная сила $F$. Известно, что ускорение призмы не зависит от величины этой силы.
 
-On a rough horizontal surface of a table, there is a system consisting of a prism of mass $m$ equipped with a light pulley, and a block of mass $M = 2m$. The lateral surface of the prism is smooth, and the angle between the face on which the block rests and the tabletop equals $\alpha$ ($\sin\alpha = 3/5$). A light inextensible string is attached to the block, runs over the pulley, and a horizontal force $F$ is applied to its opposite end. It is known that the prism's acceleration does not depend on the magnitude of this force.
+Наклонный отрезок нити параллелен левой боковой грани призмы. Трение в оси блока отсутствует.
 
-The inclined segment of the string is parallel to the left lateral face of the prism. Friction in the pulley's axle is absent.
+1. Определите возможные значения коэффициента трения $\mu$ между призмой и поверхностью стола.
 
-1. Determine the possible values of the coefficient of friction $\mu$ between the prism and the tabletop.
+2. Для каждого из полученных в пункте 1 значений $\mu$ найдите ускорение призмы $a$.
 
-2. For each value obtained in part 1, $\mu$, find the acceleration of the prism $a$.
+Ускорение свободного падения равно $g$.
 
-The acceleration due to gravity is $g$.
+---
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Conservation Laws (metodo)|Conservation Laws]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Wedge (object)|Wedge]], [[Block (object)|Block]], [[Pulley (object)|Pulley]]
+**Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1Y1kT-NSvEw68UUef5hO1T7uWc5mV3Qge/view)
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="[VsOSh 2025 Final] — Quesito 8" data-tags="kg/prova,paese/Russia,comp/VsOSh,object/piston,object/gas,object/cylinder"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="[VsOSh 2025 Final] — Quesito 8" data-tags="kg/prova,paese/Russia,comp/VsOSh,object/piston,object/gas,object/cylinder,topic/thermodynamics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="ru"></div>
 
@@ -553,27 +593,33 @@ Condizioni: * la capacità di trasporto e di trasporto di energia è molto bassa
 
 <div class="qlang-split" data-lang="en"></div>
 
-**10-T3. Falling Piston**
+**10-T3. Падающий поршень** В цилиндрическом сосуде, установленном вертикально в поле силы тяжести, под массивным горизонтальным поршнем массой $m = 100$ кг содержится одноатомный идеальный газ. Над поршнем — вакуум. Поршень находится в равновесии и может перемещаться вдоль стенок сосуда практически без трения.
 
-In a vertically oriented cylindrical vessel in the gravitational field, an ideal monoatomic gas is enclosed below a massive horizontal piston of mass $m = 100$ kg. Above the piston there is vacuum. The piston is in equilibrium and can move along the vessel walls with negligible friction.
+Поршень закрепляют в этом равновесном положении, после чего кладут на него гирю массой $M$. Затем поршень освобождают. При дальнейшем движении поршня с гирей его минимальное расстояние $h_{\min}$ до дна сосуда в два раза меньше исходного расстояния $h_0 = 1{,}0$ м.
 
-The piston is fixed at this equilibrium position, after which a weight of mass $M$ kg is placed on it. Then the piston is released. During its subsequent motion with the weight, the minimum distance $h_{\min}$ of the piston from the bottom of the vessel is half the original distance $h_0 = 1{,}0$ m.
+Определите:
 
-Determine:
+1. массу гири $M$;
 
-1. the mass of the weight $M$;
+2. модуль максимального ускорения $a_{\max}$ поршня с гирей в процессе движения;
 
-2. the magnitude of the maximum acceleration $a_{\max}$ of the piston with the weight during motion;
+3. модуль максимальной скорости $v_{\max}$ поршня с гирей в процессе движения.
 
-3. the magnitude of the maximum velocity $v_{\max}$ of the piston with the weight during motion.
+4. Через длительное время поршень остановился. Найдите расстояние $h$ до дна сосуда, на котором будет находиться поршень в состоянии нового термодинамического равновесия.
 
-4. After a long time, the piston comes to rest. Find the distance $h$ from the bottom of the vessel at which the piston will be located in its new thermodynamic equilibrium.
+*Условия:* теплоёмкость сосуда и поршня пренебрежимо мала, теплоотдача в окружающую среду отсутствует. При движении поршня от исходного положения до его первой остановки процессы в газе можно считать равновесными. Масса газа много меньше массы поршня. Ускорение свободного падения $g = 10\,\text{м/с}^2$.
 
-*Assumptions:* The heat capacity of the vessel and piston is negligible; there is no heat exchange with the environment. During motion from the initial position to its first stop, processes in the gas may be considered quasi-static. The mass of the gas is much smaller than that of the piston. Acceleration due to gravity $g = 10\,\text{м/с}^2$.
+---
+
+**Topic:** [[Thermodynamics]], [[Newtonian Mechanics]]
+**Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Piston (object)|Piston]], [[Gas (object)|Gas]], [[Cylinder (object)|Cylinder]]
+**Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1Y1kT-NSvEw68UUef5hO1T7uWc5mV3Qge/view)
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="[VsOSh 2025 Final] — Quesito 9" data-tags="kg/prova,paese/Russia,comp/VsOSh"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="[VsOSh 2025 Final] — Quesito 9" data-tags="kg/prova,paese/Russia,comp/VsOSh,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="ru"></div>
 
@@ -630,25 +676,31 @@ I punti $O$, $O'$, $A$, $B$ e $C$ si trovano nella stessa area della figura pert
 
 <div class="qlang-split" data-lang="en"></div>
 
-**10-T4. Square vs Circle**
+**10-T4. Square vs Circle** Five shapes of different forms and sizes were cut from a thin, non-conducting flat plate. Each of them was given an electric charge with a constant, positive surface charge density that was the same for all the shapes.
 
-From a thin, non-conducting flat plate, five figures of different shapes and sizes were cut out. Each figure was given an electric charge with a constant, positive, and identical surface charge density for all figures.
+**Фигура 1** — квадрат со стороной $2a$, от которого с одного из углов отрезали квадрат со стороной $a$ (рис. 1). Модуль напряжённости электрического поля, созданного в точке $O$ (в вырезанном углу), равен $E_0$.
 
-**Figure 1** — a square with side $2a$, from which a smaller square of side $a$ was removed from one corner (Figure 1). The magnitude of the electric field created at point $O$ (in the cut-out corner) is equal to $E_0$.
+1. Чему равно отношение $E'/E_0$, где $E'$ — модуль напряжённости поля в точке $O'$ **второй фигуры**, имеющей форму квадрата со стороной $2\lambda a$, от которого с одного из углов отрезали квадрат со стороной $\lambda a$ (рис. 2)? $\lambda$ — некоторое положительное число.
 
-1. Find the ratio $E'/E_0$, where $E'$ is the magnitude of the electric field at point $O'$ **of the second figure**, which has the shape of a square with side $2\lambda a$, from which a square of side $\lambda a$ was removed from one corner (Figure 2). $\lambda$ is some positive number.
+2. Определите модуль и направление вектора напряжённости $\vec{E}_A$ поля в точке $A$ **третьей фигуры** — квадрат со стороной $8a$, от которого с одного из углов отрезали квадрат со стороной $a$ (рис. 3). Модуль $|\vec{E}_A|$ выразите через $E_0$.
 
-2. Determine the magnitude and direction of the electric field vector $\vec{E}_A$ at point $A$ **of the third figure** — a square with side $8a$, from which a square of side $a$ was removed from one corner (Figure 3). Express the magnitude $|\vec{E}_A|$ in terms of $E_0$.
+3. Определите модуль и направление вектора напряжённости $\vec{E}_B$ поля в точке $B$ **четвёртой фигуры** — четверть кольца (рис. 4) с внутренним радиусом $a$ и внешним $2a$. Модуль $|\vec{E}_B|$ выразите через $E_0$.
 
-3. Determine the magnitude and direction of the electric field vector $\vec{E}_B$ at point $B$ **of the fourth figure** — a quarter of an annular ring (Figure 4) with inner radius $a$ and outer radius $2a$. Express the magnitude $|\vec{E}_B|$ in terms of $E_0$.
+4. Определите модуль и направление вектора напряжённости $\vec{E}_C$ поля в точке $C$ **пятой фигуры** — трапеция (рис. 5) с основаниями $a$ и $2a$, углами при большем основании $60°$. Модуль $|\vec{E}_C|$ выразите через $E_0$.
 
-4. Determine the magnitude and direction of the electric field vector $\vec{E}_C$ at point $C$ **of the fifth figure** — a trapezoid (Figure 5) with bases $a$ and $2a$, and angles at the larger base equal to $60°$. Express the magnitude $|\vec{E}_C|$ in terms of $E_0$.
+Точки $O$, $O'$, $A$, $B$ и $C$ находятся в одной плоскости с соответствующей фигурой.
 
-Points $O$, $O'$, $A$, $B$, and $C$ lie in the same plane as their respective figures.
+---
+
+**Topic:** [[Electrostatics]]
+**Metodi:** [[Superposition Principle (metodo)|Superposition Principle]], [[Symmetry Argument (metodo)|Symmetry Argument]], [[Calculus-Integration (metodo)|Calculus-Integration]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1Y1kT-NSvEw68UUef5hO1T7uWc5mV3Qge/view)
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="[VsOSh 2025 Final] — Quesito 10" data-tags="kg/prova,paese/Russia,comp/VsOSh,object/battery,object/resistor"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="[VsOSh 2025 Final] — Quesito 10" data-tags="kg/prova,paese/Russia,comp/VsOSh,object/battery,object/resistor,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="ru"></div>
 
@@ -701,23 +753,29 @@ In una corrente elettrica infinita, un frammento del schema che è rappresentato
 
 <div class="qlang-split" data-lang="en"></div>
 
-**10-T5. The Wai Code!**
+**10-T5. Вай кодамо!** В бесконечной электрической цепи, фрагмент схемы которой представлен на рисунке, каждая треугольная ячейка содержит три источника с одинаковыми внутренними сопротивлениями $r$, но разными ЭДС ($\mathcal{E}$, $2\mathcal{E}$ и $3\mathcal{E}$), причём полярность подключения источников с одной и той же ЭДС периодически меняется.
 
-In an infinite electric circuit, a fragment of the circuit is shown in the figure. Each triangular cell contains three sources with identical internal resistances $r$, but different electromotive forces (EMFs) $\mathcal{E}$, $2\mathcal{E}$ and $3\mathcal{E}$, with the polarity of connection for sources having the same EMF changing periodically.
+1. Чему равны разности потенциалов $(\varphi_+ - \varphi_-)$ между плюсом и минусом каждого источника в данной цепи?
 
-1. What is the potential difference $(\varphi_+ - \varphi_-)$ between the positive and negative terminals of each source in this circuit?
+2. Определите силы токов через все источники в данной цепи.
 
-2. Determine the currents through all sources in this circuit.
+3. Какое сопротивление $R_1$ покажет омметр при подключении к плюсу и минусу источника с ЭДС $\mathcal{E}$, находящегося в данной цепи? Какие сопротивления $R_2$ и $R_3$ покажет прибор, если сделать то же самое с источниками $2\mathcal{E}$ и $3\mathcal{E}$ соответственно? Будут ли зависеть показания омметра от полярности его подключения?
 
-3. What resistance $R_1$ will an ohmmeter indicate when connected to the positive and negative terminals of the source with EMF $\mathcal{E}$ located in this circuit? What resistances $R_2$ and $R_3$ will the instrument indicate if the same is done for sources $2\mathcal{E}$ and $3\mathcal{E}$, respectively? Will the ohmmeter readings depend on the polarity of its connection?
+4. Один из источников с ЭДС $2\mathcal{E}$ заменили другим источником с ЭДС, равной $\mathcal{E}$, и внутренним сопротивлением $r/2$. Какова в этом случае будет сила тока $I$, текущего через заменённый источник?
 
-4. One source with EMF $2\mathcal{E}$ is replaced by another source with EMF equal to $\mathcal{E}$ and internal resistance $r/2$. What will be the current $I$ through the replaced source in this case?
+Величины $\mathcal{E}$ и $r$ считайте известными. Сопротивлением соединительных проводов можно пренебречь.
 
-Assume that values $\mathcal{E}$ and $r$ are known. The resistance of connecting wires may be neglected.
+---
+
+**Topic:** [[Circuits]]
+**Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Superposition Principle (metodo)|Superposition Principle]], [[Symmetry Argument (metodo)|Symmetry Argument]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Battery (object)|Battery]], [[Resistor (object)|Resistor]]
+**Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1Y1kT-NSvEw68UUef5hO1T7uWc5mV3Qge/view)
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="[VsOSh 2025 Final] — Quesito 11" data-tags="kg/prova,paese/Russia,comp/VsOSh,object/projectile"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="[VsOSh 2025 Final] — Quesito 11" data-tags="kg/prova,paese/Russia,comp/VsOSh,object/projectile,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="ru"></div>
 
@@ -758,19 +816,23 @@ Determina la grandezza di questo angolo $\varphi$ e la distanza tra le pietre $l
 
 <div class="qlang-split" data-lang="en"></div>
 
-**11-T1. Two Stones**
+**11-T1. Два камня** С вершины башни высоты $h$ с одинаковыми скоростями $v$, направленными перпендикулярно одна к другой, под разными углами к горизонту одновременно брошены два камня так, что их движение происходит в одной вертикальной плоскости. Через некоторое время после броска, как раз непосредственно перед падением одного камня на землю, оказалось, что векторы скоростей камней направлены под одинаковыми углами к горизонту.
 
-From the top of a tower of height $h$, two stones are simultaneously thrown at the same speed $v$ in directions perpendicular to each other, and at different angles relative to the horizontal, such that their motion occurs in one vertical plane. After some time following the throw—just immediately before one stone hits the ground—it turns out that the velocity vectors of both stones are directed at identical angles relative to the horizontal.
+Определите величину этого угла $\varphi$ и расстояние между камнями $l$ в этот момент времени.
 
-Determine the value of this angle $\varphi$ and the distance between the stones $l$ at that moment.
-
-It is known that initially both stones move away from the ground surface, and just before one stone hits the ground, the other stone is also approaching the ground. The tower stands on a horizontal surface. The acceleration due to gravity is $g$. Air resistance may be neglected.
+Известно, что в начальный момент времени оба камня удаляются от поверхности земли, а непосредственно перед падением одного камня на землю другой камень тоже приближается к поверхности земли. Башня расположена на горизонтальной поверхности. Ускорение свободного падения равно $g$. Сопротивление воздуха не учитывайте.
 
 ---
 
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Conservation of Energy (metodo)|Conservation of Energy]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Projectile (object)|Projectile]]
+**Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1Y1kT-NSvEw68UUef5hO1T7uWc5mV3Qge/view)
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="[VsOSh 2025 Final] — Quesito 12" data-tags="kg/prova,paese/Russia,comp/VsOSh,object/gas"></span>
+
+<span class="atom-split" id="q12" data-atom="q12" data-title="[VsOSh 2025 Final] — Quesito 12" data-tags="kg/prova,paese/Russia,comp/VsOSh,object/gas,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="ru"></div>
 
@@ -823,23 +885,27 @@ Temperature dei tre punti del ciclo: $T_1 = T_3 = 2T_0$, $T_4 = T_0$. In punto 4
 
 <div class="qlang-split" data-lang="en"></div>
 
-**11-T2. Cycle, as a cycle**
+**11-T2. Цикл, как цикл** В архиве лорда Кельвина нашли записки о цикле, состоящем из четырёх последовательно совершаемых классическим идеальным многоатомным газом квазистатических процессов $1{-}2$, $2{-}3$, $3{-}4$ и $4{-}1$. График цикла оказался утерян, но стало известно, что: - в процессах $1{-}2$ и $3{-}4$ на любом малом участке изменение внутренней энергии было точно равно работе газа; - в процессах $2{-}3$ и $4{-}1$ на любом малом участке изменение внутренней энергии было точно равно работе внешних сил над газом.
 
-In Lord Kelvin's archives, notes were found about a cycle composed of four sequentially performed quasistatic processes by a classical ideal polyatomic gas: $1{-}2$, $2{-}3$, $3{-}4$, and $4{-}1$. The cycle's graph was lost, but it became known that:
-- in processes $1{-}2$ and $3{-}4$, on any small segment, the change in internal energy was exactly equal to the work done by the gas;
-- in processes $2{-}3$ and $4{-}1$, on any small segment, the change in internal energy was exactly equal to the work done by external forces on the gas.
+Температуры трёх точек цикла заданы: $T_1 = T_3 = 2T_0$, $T_4 = T_0$. В точке 4 давление и объём равны соответственно $p_4 = p_0$, $V_4 = V_0$.
 
-The temperatures of three points of the cycle are given: $T_1 = T_3 = 2T_0$, $T_4 = T_0$. At point 4, the pressure and volume are respectively $p_4 = p_0$, $V_4 = V_0$.
+1. Чему была равна температура газа $T_2$ в точке 2?
 
-1. What was the temperature of the gas $T_2$ at point 2?
+2. Восстановите график цикла в координатах $\log_2\dfrac{p}{p_0}$ от $\log_2\dfrac{V}{V_0}$.
 
-2. Reconstruct the cycle's graph in coordinates $\log_2\dfrac{p}{p_0}$ versus $\log_2\dfrac{V}{V_0}$.
+3. Определите КПД цикла.
 
-3. Determine the efficiency of the cycle.
+---
+
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Gas (object)|Gas]]
+**Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1Y1kT-NSvEw68UUef5hO1T7uWc5mV3Qge/view)
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="[VsOSh 2025 Final] — Quesito 13" data-tags="kg/prova,paese/Russia,comp/VsOSh,object/cylinder,object/disk"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="[VsOSh 2025 Final] — Quesito 13" data-tags="kg/prova,paese/Russia,comp/VsOSh,object/cylinder,object/disk,topic/electrostatics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="ru"></div>
 
@@ -898,26 +964,31 @@ Poi hanno tagliato un piccolo anello e lo hanno rimosso. In questo caso il centr
 
 <div class="qlang-split" data-lang="en"></div>
 
-**11-T3. Electrostatic Levitation**
+**11-T3. Электростатическая левитация** Вертикальный полубесконечный сплошной однородный диэлектрический цилиндр радиуса $R$ заряжен с постоянной по объёму плотностью заряда $\rho$. От цилиндра отрезали тонкий диск толщиной $d$ ($d \ll R$), затем прислонили его обратно и отпустили. Диск остался неподвижным, причём единственная сила взаимодействия между диском и цилиндром — это сила электростатического отталкивания, равная по модулю: $$F_0 = \frac{4}{3}\,\frac{\rho^2 R^3 d}{\varepsilon_0}.$$
 
-A vertical semi-infinite solid homogeneous dielectric cylinder of radius $R$ is uniformly charged throughout its volume with a constant volumetric charge density $\rho$. A thin disk of thickness $d$ ($d \ll R$) is cut from the cylinder, then reattached and released. The disk remains stationary, with the only force of interaction between the disk and cylinder being the electrostatic repulsion force, whose magnitude is:
-$$F_0 = \frac{4}{3}\,\frac{\rho^2 R^3 d}{\varepsilon_0}.$$
+1. Найдите плотность материала цилиндра $D$.
 
-1. Find the density of the material of the cylinder $D$.
+2. Диску сообщают такую скорость $v_0$, направленную вертикально вверх, что он совершает малые колебания, двигаясь поступательно. Определите период этих колебаний.
 
-2. The disk is given a velocity $v_0$ directed vertically upward, such that it performs small oscillations while moving translationally. Determine the period of these oscillations.
+Далее от диска отрезали небольшое кольцо и удалили его. При этом центр диска остался на оси цилиндра, а новый радиус составляет $R' = R - \Delta R$, где $\Delta R \ll R$.
 
-Next, a small ring is cut from the disk and removed. The center of the disk remains on the cylinder's axis, and the new radius is $R' = R - \Delta R$, where $\Delta R \ll R$.
+3. Определите положение равновесия диска радиуса $R'$. В ответе укажите ширину зазора $z_0$ между диском и цилиндром в положении равновесия.
 
-3. Determine the equilibrium position of the disk of radius $R'$. In your answer, indicate the width of the gap $z_0$ between the disk and cylinder in equilibrium.
+4. Пусть диск радиуса $R'$ находится в положении равновесия. Определите период малых колебаний диска при его поступательном движении вдоль оси цилиндра после сообщения скорости $v_0$, направленной вертикально вверх. Если вы не выполнили пункт 3, считайте $z_0 > 0$ известной величиной.
 
-4. Suppose a disk of radius $R'$ is in equilibrium. Determine the period of small oscillations of the disk during its translational motion along the cylinder's axis after being given a velocity $v_0$ directed vertically upward. If you did not solve part 3, assume $z_0 > 0$ is known.
+*Примечания.* Ускорение свободного падения равно $g$. Считайте, что диск может двигаться только поступательно вдоль оси симметрии системы, а основания диска горизонтальны. Все силы трения отсутствуют. Любые возможные соударения абсолютно упругие. Гравитационное взаимодействие диска и цилиндра, магнетизм и электромагнитное излучение не учитывать. Диэлектрик считайте неполяризующимся.
 
-*Notes.* The acceleration due to gravity is $g$. Assume that the disk can move only translationally along the symmetry axis of the system, and that the bases of the disk are horizontal. All friction forces are absent. Any possible collisions are perfectly elastic. Do not consider gravitational interaction between the disk and cylinder, magnetism, or electromagnetic radiation. Consider the dielectric to be non-polarizable.
+---
+
+**Topic:** [[Electrostatics]], [[Oscillations & Waves]]
+**Metodi:** [[Gauss's Law (metodo)|Gauss's Law]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Disk (object)|Disk]]
+**Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1Y1kT-NSvEw68UUef5hO1T7uWc5mV3Qge/view)
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="[VsOSh 2025 Final] — Quesito 14" data-tags="kg/prova,paese/Russia,comp/VsOSh,object/capacitor,object/droplet,object/battery"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="[VsOSh 2025 Final] — Quesito 14" data-tags="kg/prova,paese/Russia,comp/VsOSh,object/capacitor,object/droplet,object/battery,topic/electrostatics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="ru"></div>
 
@@ -970,23 +1041,29 @@ In uno degli esperimenti il condensatore di Gluca è stato collegato successivam
 
 <div class="qlang-split" data-lang="en"></div>
 
-**11-T4. Gluk's Capacitor**
+**11-T4. Конденсатор Глюка** В самом начале карьеры экспериментатора Глюк увлекался разработкой новых устройств. Одним из них был конденсатор довольно необычной конструкции.
 
-At the very beginning of his career, experimenter Gluk was fascinated by developing new devices. One such device was a capacitor of rather unusual design.
+На двух поверхностях прямоугольной стеклянной пластинки толщиной $h = 0{,}5$ мм было нанесено металлическое покрытие (П), игравшее роль обкладок конденсатора. При этом одна сторона пластинки была покрыта металлом полностью, вторая — лишь частично. На свободный от покрытия участок помещалась маленькая капелька проводящей жидкости (К), полностью несмачивающей стекло. Подсоединённый к обкладке с жидкостью проводник раздваивался так, что одна его часть была подсоединена к участку с покрытием, второй конец был погружен в каплю жидкости.
 
-Metallic coatings (P), serving as the capacitor plates, were applied to two surfaces of a rectangular glass plate with thickness $h = 0{,}5$ mm. One side of the plate was fully covered with metal, while the other was only partially coated. A small droplet of conducting liquid (K), which does not wet glass, was placed on the uncovered region. A conductor connected to the plate with liquid branched such that one part was attached to the coated region, and the other end was immersed in the droplet.
+В одном из экспериментов конденсатор Глюка подключался последовательно с другим конденсатором постоянной ёмкости (опорным) к регулируемому источнику напряжения. Напряжение источника плавно увеличивалось от нулевого значения, при этом исследовалась зависимость напряжения на опорном конденсаторе $U_C$ от напряжения источника $U$. График зависимости состоял из двух линейных участков, при этом напряжение на опорном конденсаторе в точке излома составляло треть от напряжения источника $U_1$, соответствующего этой точке.
 
-In one experiment, Gluk's capacitor was connected in series with another capacitor of constant capacitance (reference), to a voltage source whose output could be smoothly adjusted. The source voltage was gradually increased from zero, and the dependence of the voltage across the reference capacitor $U_C$ on the source voltage $U$ was studied. The resulting graph consisted of two linear segments, and at the point of inflection, the voltage across the reference capacitor was one-third of the source voltage $U_1$ corresponding to that point.
+1. Чему равнялось напряжение на опорном конденсаторе при напряжении источника $U = 2U_1$?
 
-1. What was the voltage across the reference capacitor when the source voltage was $U = 2U_1$?
+2. Определите коэффициент поверхностного натяжения использованной Глюком жидкости, если $U_1 = 5{,}9$ кВ.
 
-2. Determine the surface tension coefficient of the liquid used by Gluk, if $U_1 = 5{,}9$ kV.
+*Дано:* $\varepsilon_0 = 8{,}85 \times 10^{-12}$ Ф/м; диэлектрическая проницаемость стекла $\varepsilon = 7$; толщина стеклянной пластинки мала по сравнению с её размерами; коэффициенты поверхностного натяжения жидкости на границе с воздухом и со стеклом одинаковы; влиянием силы тяжести можно пренебречь.
 
-*Given:* $\varepsilon_0 = 8{,}85 \times 10^{-12}$ F/m; dielectric constant of glass $\varepsilon = 7$; thickness of the glass plate is small compared to its dimensions; coefficients of surface tension of the liquid at the interface with air and with glass are equal; effect of gravitational force may be neglected.
+---
+
+**Topic:** [[Electrostatics]], [[Fluid Mechanics]]
+**Metodi:** [[Electric Potential Method (metodo)|Electric Potential Method]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Capacitor (object)|Capacitor]], [[Droplet (object)|Droplet]], [[Battery (object)|Battery]]
+**Fonte:** [Testo (PDF) — p.15](https://drive.google.com/file/d/1Y1kT-NSvEw68UUef5hO1T7uWc5mV3Qge/view)
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="[VsOSh 2025 Final] — Quesito 15" data-tags="kg/prova,paese/Russia,comp/VsOSh,object/lens,object/screen"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="[VsOSh 2025 Final] — Quesito 15" data-tags="kg/prova,paese/Russia,comp/VsOSh,object/lens,object/screen,topic/geometric-optics,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="ru"></div>
 
@@ -1051,24 +1128,28 @@ L' schermo è fissato a una distanza $L_4 = 40F/9$ dalla fonte.
 
 <div class="qlang-split" data-lang="en"></div>
 
-**11-T5. Two Halves**
+**11-T5. Две половинки** На главной оптической оси (ГОО) тонкой собирающей линзы с фокусным расстоянием $F$ находится точечный монохроматический источник света $S$ с длиной волны $\lambda$. Диаметр линзы равен $D$, причём $\sqrt{\lambda F} \ll D \ll F$.
 
-A point monochromatic light source $S$ with wavelength $\lambda$ is located on the main optical axis (MOA) of a thin converging lens with focal length $F$. The diameter of the lens is $D$, with $\sqrt{\lambda F} \ll D \ll F$.
+Линзу разрезают на две одинаковые половинки (полулинзы), которые смещают параллельно исходным положениям вдоль ГОО. Одна половинка (верхняя) оказывается на расстоянии $d_1 = 4F/3$ от источника, а другая (нижняя) — на расстоянии $d_2 = 2F$.
 
-The lens is cut into two identical halves (half-lenses), which are displaced parallel to their original positions along the MOA. One half (upper) is located at a distance $d_1 = 4F/3$ from the source, and the other half (lower) is located at a distance $d_2 = 2F$.
+1. Найдите расстояния $l_1$ и $l_2$ от источника до изображений в верхней и нижней половинках линзы.
 
-1. Find the distances $l_1$ and $l_2$ from the source to the images formed by the upper and lower halves of the lens, respectively.
+Перпендикулярно ГОО размещают экран на некотором расстоянии $L$ от источника.
 
-Perpendicular to the MOA, a screen is placed at some distance $L$ from the source.
+2. Опишите картину, которая наблюдается на экране (изобразите её схематически и определите величины существенных характеристик) при $L_1 = 3F$ и $L_2 = 6F$.
 
-2. Describe the pattern observed on the screen (sketch it schematically and determine values of essential characteristics) for $L_1 = 3F$ and $L_2 = 6F$.
+3. При каком расстоянии $L_3 > 2F$ на экране наблюдается изображение в форме круга?
 
-3. At what distance $L_3 > 2F$ from the source will a circular-shaped image be observed on the screen?
+Экран закрепляют на расстоянии $L_4 = 40F/9$ от источника.
 
-The screen is fixed at distance $L_4 = 40F/9$ from the source.
+4. Опишите качественно и объясните картину, которая наблюдается на экране, указав все характерные детали.
 
-4. Qualitatively describe and explain the pattern observed on the screen, indicating all characteristic features.
+5. Пройдём из точки пересечения экрана с ГОО вверх, до края наблюдаемой картины. Определите, сколько на этом пути окажется интервалов, на которых освещённость экрана будет возрастать? Для расчёта используйте значения: $F = 4$ м, $\lambda = 650$ нм, $D = 5$ см.
 
-5. Moving from the point where the screen intersects the MOA upward to the edge of the observable pattern, determine how many intervals along this path will exhibit increasing screen illumination? Use the values: $F = 4$ m, $\lambda = 650$ nm, $D = 5$ cm.
+*Условия:* исходная линза была идеальной: она обладала свойством таутохронизма (лучи от одного источника, прошедшие через разные её точки, достигают новой точки пересечения за одинаковое время) и при прохождении через её фокус фаза световой волны скачком изменялась на $\pi$. Все лучи, не попадающие непосредственно от источника на полулинзы, обрезаются диафрагмами.
 
-*Conditions:* the original lens was ideal: it possessed tautochronism (rays from one source, passing through different points of the lens, reach a new point of intersection in equal time) and upon passing through its focus, the phase of the light wave abruptly changed by $\pi$. All rays not directly reaching the semilens from the source are blocked by diaphragms.
+**Topic:** [[Geometric Optics]], [[Wave Optics]]
+**Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Superposition Principle (metodo)|Superposition Principle]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Lens (object)|Lens]], [[Screen (object)|Screen]]
+**Fonte:** [Testo (PDF) — p.16](https://drive.google.com/file/d/1Y1kT-NSvEw68UUef5hO1T7uWc5mV3Qge/view)

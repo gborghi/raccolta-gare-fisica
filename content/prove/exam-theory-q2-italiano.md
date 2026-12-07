@@ -233,180 +233,103 @@ al variare della temperatura.
 
 <div class="qlang-split" data-lang="en"></div>
 
-2. at $t = 0$ the electron speed is $\vec{u}(0) = -(3E_0/B_0)\,\hat{x}$.
+2. At time $t = 0$, the electron's speed is $\vec{u}(0) = -(3E_0/B_0)\,\hat{x}$.
 
 1.5pt
 
-Now let's resume the magnetron analysis. The distance between the cathode and the anode is $15\ \text{mm}$. It is assumed that,
-The maximum kinetic energy of the
-electrons not more than $K_\text{max} = 800\ \text{eV}$. The intensity of the static magnetic field is $B_0 = 0.3\ \text{T}$. La
-The mass and charge of the electron are $m = 9.1 \cdot 10^{-31}\ \text{kg}$ and $-e = -1.6 \cdot 10^{-19}\ \text{C}$ respectively.
+Let us now resume the analysis of the magnetron. The distance between the cathode and the anode is $15\ \text{mm}$. Assume that, due to energy loss toward the periodically varying field, the maximum kinetic energy of the electrons does not exceed the value $K_\text{max} = 800\ \text{eV}$. The strength of the static magnetic field is $B_0 = 0.3\ \text{T}$. The mass and charge of the electron are $m = 9.1 \cdot 10^{-31}\ \text{kg}$ and $-e = -1.6 \cdot 10^{-19}\ \text{C}$, respectively.
 
 A.3
-The maximum radius $r$ of the trajectory of the electron in the
-The reference system in which it is approximately circular, assuming
-that the reference system is approximately inertial.
-0.4pt
+Numerically estimate the maximum radius $r$ of the electron's trajectory in the reference frame in which the trajectory is approximately circular, assuming that this reference frame is approximately inertial. 0.4pt
 
-Theory
-Q2-3
-Italian (Italy)
+Theory Q2-3 Italian (Italy)
 
 Figure 2
 
 A.4
-Figure 2 shows the lines of the variable electric field in the region between
-The electric field is not represented. In the Answer Sheet, for electrons placed in points A, B, C, D and E in the instant
-The represented indicates whether the drift speed is directed towards the cathode, towards
-the anode or perpendicular to the radius.
-1.2pt
+Figure 2 shows the lines of the time-varying electric field in the region between the cathode and the anode at a given instant (the static electric field is not shown). On the Answer Sheet, for the electrons located at points A, B, C, D, and E at the instant shown, indicate whether the drift velocity is directed toward the cathode, toward the anode, or perpendicular to the radius. 1.2pt
 
 Figure 3
 
-Figure 3 shows the lines of the electric field variable in the region between the cathode and anode at a
-The static electric field is not represented. The position of six electrons at that instant
-is indicated by A, B, C, D E and F. All the electrons are at the same distance from the cathode.
+Figure 3 shows the lines of the time-varying electric field in the region between the cathode and the anode at a given instant (the static electric field is not shown). The positions of six electrons at that instant are indicated by A, B, C, D, E, and F. All the electrons are at the same distance from the cathode.
 
-Theory
-Q2-4
-Italian (Italy)
+Theory Q2-4 Italian (Italy)
 
 A.5
-Consider the situation shown in Figure 3. For each of the six couples
-The resulting electron speed shall be expressed in terms of the number of electrons AB, AC, BC, DE, DF, EF, and shall be indicated on the response sheet if, at the moment represented, the drift speed causes a decrease or increase.
-angle between their vectors (measured from the centre of the cathode)
-O).
-1.2pt
+Consider the situation shown in Figure 3. For each of the six pairs of electrons AB, AC, BC, DE, DF, EF, on the answer sheet indicate whether, at the instant depicted, the drift velocity causes a decrease or an increase in the angle between their position vectors (measured from the center of the cathode O). 1.2pt
 
 Figure 4
 
-The trend highlighted in Question A.5 works as a focusing mechanism, concentrating in some rotating languages the electrons of the inner region of the magnetron. Figure 4 shows that
-one of these languages, marked with an S.
+The behavior highlighted in Question A.5 acts as a focusing mechanism, concentrating the electrons from the magnetron in the inner region within certain rotating tongues. Figure 4 shows one of these tongues, designated S.
 
 A.6
-In the Answer Sheet, the other languages rotating at the same time are represented. Si
-You can point them in the direction of rotation with arrows and calculate their speed.
-The mean angular $\omega_s$.
-0.8pt
+On the Answer Sheet, represent the other rotating languages at the same instant. Indicate their direction of rotation with arrows, and calculate their average angular velocity $\omega_s$. 0.8pt
 
-Consider the approximation in which the total electric field at half-distance points between the cathode and anode is
-is equal to the mean value of the static electric field between the cathode and anode along a radial direction. Si
-Consider also that the rotating languages in which the electrons are concentrated are approximately
-radials at these points. Figure 4 also shows the radius of the cathode and the internal radius of the anode.
-(rispettivamente $a$ e $b$).
+Consider the approximation in which the total electric field at points halfway between the cathode and the anode is equal to the mean value of the static electric field between the cathode and the anode along a radial direction. Also consider that the rotating tongues in which the electrons are concentrated are approximately radial at those points. Figure 4 also shows the cathode radius and the inner radius of the anode ($a$ and $b$, respectively).
 
 A.7
-An approximate expression is given for the static voltage $V_0$ required to make
-The magnetron shall operate as described (the resulting expression will provide an approximation of the minimum value necessary for the operation of the magnetron).
-The maximum voltage is slightly higher).
-1.1pt
+Find an approximate expression for the static voltage $V_0$ required to operate the magnetron as described (the expression obtained will provide an approximation of the minimum value needed for magnetron operation; the optimal voltage is slightly higher). 1.1pt
 
-Theory
-Q2-5
-Italian (Italy)
+Theory Q2-5 Italian (Italy)
 
-Part B: Interaction of microwave radiation with water molecules (3.4 points)
+Part B: The Interaction of Microwave Radiation with Water Molecules (3.4 points)
 
-This part concerns the use of microwave radiation (irradiated by the magnetron antenna in the oven)
-To heat a dispersible dielectric material such as water, pure or salted (which is a model of ours)
-for a soup).
+This part concerns the use of microwave radiation (emitted by the magnetron antenna in the oven) to heat a dispersive dielectric material such as water—whether pure or salted—which serves as our model for a soup.
 
-An electric dipole is a configuration of two equal and opposite electric charges $q$ and $-q$ located at one
-small distance $d$ from each other. The electric dipole vector goes from negative to positive charge and
-its width is $p = qd$.
+An electric dipole is a configuration of two equal and opposite electric charges $q$ and $-q$ situated a small distance $d$ from each other. The electric dipole vector points from the negative charge to the positive charge, and its magnitude is $p = qd$.
 
-A time-dependent electric field, $\vec{E}(t) = E(t)\,\hat{x}$, is applied to a single dipole having
-momento $\vec{p}(t)$ e intensità costante $p_0 = |\vec{p}(t)|$. The angle between the dipole and the electric field is $\theta(t)$.
+A time-dependent electric field, $\vec{E}(t) = E(t)\,\hat{x}$, is applied to a single dipole having a moment $\vec{p}(t)$ and a constant magnitude $p_0 = |\vec{p}(t)|$. The angle between the dipole and the electric field is $\theta(t)$.
 
 B.1
-Write the expressions of the torque $\tau(t)$ applied by the electric field to the dipole and the power $H_i(t)$ transmitted by the field to the dipole, as
-of $p_0$, $E(t)$, $\theta(t)$ and their derivatives.
-0.5pt
+Write the expressions for the magnitude of the torque $\tau(t)$ exerted by the electric field on the dipole and for the power $H_i(t)$ transferred by the field to the dipole, in terms of $p_0$, $E(t)$, $\theta(t)$, and their derivatives. 0.5pt
 
-Water molecules are polar, and they can be treated like electric dipoles. Because of the strong ties
-Hydrogen between water molecules, in liquid state, cannot be treated as independent dipoles.
-Instead, we should refer to the polarization vector $\vec{P}(t)$, which is the moment density
-of dipol (i.e. the mean dipol moment per unit volume of a set of water molecules). La
-Polarization $\vec{P}(t)$ is a vector parallel to the local variable electric field of microwave radiation,
-$\vec{E}(t)$, and oscillates over time at an amplitude that is proportional to the amplitude of the local electric field, but
-with a phase delay $\delta$.
+Water molecules are polar and can be treated as electric dipoles. Due to the strong hydrogen bonds between water molecules, in the liquid state they cannot be treated as independent dipoles. Rather, one should refer to the polarization vector $\vec{P}(t)$, which is the dipole moment density (that is, the average dipole moment per unit volume of an ensemble of water molecules). The polarization $\vec{P}(t)$ is a vector parallel to the time-varying local electric field of the microwave radiation, $\vec{E}(t)$, and oscillates in time with an amplitude proportional to the amplitude of the local electric field but with a phase lag $\delta$.
 
-The local variable electric field at a given position within the water is $\vec{E}(t) = E_0 \sin(\omega t)\,\hat{x}$,
-where $\omega = 2\pi f$, giving rise to the polarization $\vec{P}(t) = \beta\varepsilon_0 E_0 \sin(\omega t - \delta)\,\hat{x}$. The dimensionless constant $\beta$
-It's a property of water.
+The local time-varying electric field at a given position within the water is $\vec{E}(t) = E_0 \sin(\omega t)\,\hat{x}$, where $\omega = 2\pi f$, giving rise to the polarization $\vec{P}(t) = \beta\varepsilon_0 E_0 \sin(\omega t - \delta)\,\hat{x}$. The dimensionless constant $\beta$ is a property of water.
 
 B.2
-Find an expression for the mean power per unit volume $\langle H(t)\rangle$ which is
-It was absorbed by the water.
-The mean time for a periodic variable $f(t)$ that depends on the time in
-a period $T$ is defined by
-$$\langle f(t)\rangle = \frac{1}{T}\int_{t_0}^{t_0+T} f(t)\, dt. \quad (1)$$
-0.5pt
+Find an expression for the average power per unit volume $\langle H(t)\rangle$ that has been absorbed by the water. The time average for a periodic variable $f(t)$ that depends on time over a period $T$ is defined by $$\langle f(t)\rangle = \frac{1}{T}\int_{t_0}^{t_0+T} f(t)\, dt. \quad (1)$$ 0.5pt
 
-Consider the propagation of radiation in water. The relative dielectric constant of water (to a
-The frequency of the electromagnetic radiation (EMR) is $\varepsilon_r$ and the corresponding refractive index
-The water content is $n = \sqrt{\varepsilon_r}$. The instantaneous energy density of the electric field is given by $\frac{1}{2}\varepsilon_r\varepsilon_0 E^2$. In a period of time,
-The energy density of the electric field and the magnetic field are equal.
+Consider the propagation of radiation in water. The relative dielectric constant of water (at a given frequency of electromagnetic radiation) is $\varepsilon_r$, and the corresponding refractive index of water is $n = \sqrt{\varepsilon_r}$. The instantaneous energy density of the electric field is given by $\frac{1}{2}\varepsilon_r\varepsilon_0 E^2$. Over one period, the average energy densities of the electric field and the magnetic field are equal.
 
 B.3
-Radiation (average power transferred from electromagnetic radiation per unit area) is indicated by $I(z)$. Here $z$ is the depth of penetration into water when radiation is propagated in the direction $z$. Finding an Expression
-for $I(z)$ in the function of $z$. This expression may include irradiation on the
-surface of water $I(0)$.
-1.1pt
+Let $I(z)$ denote irradiance (the average power transferred by electromagnetic radiation per unit area). Here, $z$ is the penetration depth in water when the radiation propagates in the $z$ direction. Find an expression for $I(z)$ in terms of $z$. This expression may include the irradiance at the water surface, $I(0)$. 1.1pt
 
-The phase difference $\delta$ is the result of the interaction between water molecules. It depends on the dimensionless dielectric dispersion coefficient $\varepsilon_\ell$ and the relative dielectric constant $\varepsilon_r$ by the ratio
+The phase difference $\delta$ is the result of the interaction between water molecules. It depends on the dimensionless dielectric dispersion coefficient $\varepsilon_\ell$ and the relative dielectric constant $\varepsilon_r$ through the relation
 
-Theory
-Q2-6
-Italian (Italy)
+Theory Q2-6 Italian (Italy)
 
-$\tan\delta = \varepsilon_\ell/\varepsilon_r$. Both $\varepsilon_\ell$ and $\varepsilon_r$ are dependent on the pulse $\omega$ and the temperature. When $\delta$
-is sufficiently small, the depth of penetration $z$ in water of the electric field is given by:
-$$\vec{E}(z, t) = \vec{E}_0\, e^{-\frac{1}{2} n k_0 z \tan\delta} \sin(n k_0 z - \omega t) \quad (2)$$
-where $k_0 = \omega/c$ and $c = 3.0 \cdot 10^8\ \text{m/s}$ is the speed of light in vacuum.
+$\tan\delta = \varepsilon_\ell/\varepsilon_r$. Both quantities $\varepsilon_\ell$ and $\varepsilon_r$ depend on the angular frequency $\omega$ and on temperature. When $\delta$ is sufficiently small, the penetration depth $z$ in water of the electric field is given by: $$\vec{E}(z, t) = \vec{E}_0\, e^{-\frac{1}{2} n k_0 z \tan\delta} \sin(n k_0 z - \omega t) \quad (2)$$ where $k_0 = \omega/c$ and $c = 3.0 \cdot 10^8\ \text{m/s}$ is the speed of light in a vacuum.
 
 B.4
-Consider the approximation in which $\tan\delta \approx \sin\delta$ is found and an expression for the
-The coefficient $\beta$, as defined in Question B.2, in terms of other parameters.
-0.6pt
+Consider the approximation in which $\tan\delta \approx \sin\delta$, and find an expression for the coefficient $\beta$, defined in Question B.2, in terms of the other parameters. 0.6pt
 
-Figure 5 is shown. The arrows represent the temperature change in the various curves from $0\ ^\circ\text{C}$ to
-$100\ ^\circ\text{C}$.
+Figure 5. The arrows represent the change in temperature across the various curves from $0\ ^\circ\text{C}$ to $100\ ^\circ\text{C}$.
 
-Figure 5 shows $\varepsilon_\ell$ (in blue) and $\varepsilon_r$ (in red) for distilled water (continuous lines) and a solution of
-Water and salt (drawn lines) according to the wavelength or frequency of the electric field
-It's a different temperature. Radiation corresponding to the pulse $\omega = 2\pi \cdot 2.45 \cdot 10^9\ \text{s}^{-1}$ is indicated
-from a thicker vertical line. In the following, only microwaves of this frequency are considered.
+Figure 5 shows $\varepsilon_\ell$ (in blue) and $\varepsilon_r$ (in red) for distilled water (solid lines) and for a water-and-salt solution (dashed lines), as a function of the wavelength or frequency of the electric field at various temperatures. The radiation corresponding to the angular frequency $\omega = 2\pi \cdot 2.45 \cdot 10^9\ \text{s}^{-1}$ is indicated by a thicker vertical line. In what follows, only microwaves of this frequency shall be considered.
 
-Theory
-Q2-7
-Italian (Italy)
+Theory Q2-7 Italian (Italy)
 
 B.5
-Figure 5 is used to answer the following questions:
-1. For distilled water at $20\ ^\circ\text{C}$, the penetration depth $z_{1/2}$ at
-where the power transmitted per unit volume is reduced to half its
-valore a $z = 0$.
-2. Indicate on the Answer Sheet whether the depth of penetration of microwave radiation in distilled water increases, decreases or remains unchanged
-The temperature changes.
+Use Figure 5 to answer the following questions: 1. For distilled water at $20\ ^\circ\text{C}$, find the penetration depth $z_{1/2}$ at which the power transmitted per unit volume is reduced to half its value at $z = 0$. 2. On the Answer Sheet, indicate whether the penetration depth of microwave radiation in distilled water increases, decreases, or remains unchanged as the temperature varies.
 
 <!--fig:start-->
-**p.1**  Section of the magnetron, as seen in (a) and (b)
+**p.1** — Magnetron section, views (a) and (b)
 ![[_attachments/exam-theory-Q2-italiano/exam-theory-Q2-italiano_p1_f1.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.3**  Line of electric field variable cathode-anode
+**p.3** — Lines of the varying electric field, cathode to anode
 ![[_attachments/exam-theory-Q2-italiano/exam-theory-Q2-italiano_p3_f2.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.3**  Electric field lines between cathode and anode
+**p.3** — Electric field lines between the cathode and the anode
 ![[_attachments/exam-theory-Q2-italiano/exam-theory-Q2-italiano_p3_f3.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.4** — Magnetron con punto di sella S
+**p.4** — Magnetron with saddle point S
 ![[_attachments/exam-theory-Q2-italiano/exam-theory-Q2-italiano_p4_f4.png]]
 <!--fig:end-->
 
@@ -444,12 +367,11 @@ rimane invariata al variare della temperatura.
 
 <div class="qlang-split" data-lang="en"></div>
 
-3. The answer sheet shall indicate whether the depth of penetration of the microwaves in the soup (water and salt solution) increases, decreases or
-The temperature varies and the temperature remains unchanged.
-0.7pt
+3. On the Answer Sheet, indicate whether the depth of microwave penetration into the soup (a solution of water and salt) increases, decreases, or
+It remains unchanged as the temperature varies. 0.7pt
 
 <!--fig:start-->
- Permitted water vs. wavelength and temperature
+**p.6** — Permittivity of water vs wavelength and temperature
 ![[_attachments/exam-theory-Q2-italiano/exam-theory-Q2-italiano_p6_f5.png]]
 <!--fig:end-->
 

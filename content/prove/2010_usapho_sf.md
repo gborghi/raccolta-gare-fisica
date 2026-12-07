@@ -45,6 +45,8 @@ b. Per questo problema supponiamo che $\mu_s = 0.5$, $\alpha = 0.2$ rad/s$^2$, e
 **Objects:** [[Disk (object)|Disk]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) - p.3](https://drive.google.com/file/d/1thWNEskxbTg6abQ1G5TfUdawyCCintBp/view)
 
+**Risposta:** **a) v = √(R√(µ_s²g² − α²R²)) · b) 263°**
+
 
 
 <span class="atom-split" id="q02" data-atom="q02" data-title="USAPhO 2010 Semifinal - Quesito 2" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Elettromagnetismo,topic/electrostatics,argomento/elettromagnetismo,difficolta/5,multidisciplina/mono,object/point-charge,object/conducting-sphere"></span>
@@ -65,7 +67,14 @@ A spherical shell of inner radius $a$ and outer radius $b$ is made of a material
 
 <div class="qlang-split" data-lang="it"></div>
 
-Una calotta sferica di raggio interno $a$ e raggio esterno $b$ è realizzata con un materiale di resistività $\rho$ e attività dielettrica trascurabile. Una singola carica puntiforme $q_0$ è posizionata al centro della calotta. All'istante $t = 0$ tutto il materiale della calotta è elettricamente neutro, comprese le superfici interna ed esterna. Qual è la carica totale sulla superficie esterna della calotta in funzione del tempo per $t > 0$? Trascurare ogni effetto dovuto al magnetismo o alla radiazione; non assumere che $b - a$ sia piccolo.
+Una conchiglia sferica con raggio interno $a$ e raggio esterno $b$ è costituita da un materiale avente resistività $\rho$ e un'attività dielettrica trascurabile. Una singola carica puntiforme $q_0$ è posta al centro della conchiglia. Al tempo $t = 0$, tutto il materiale della conchiglia è elettricamente neutro, comprese sia la superficie interna sia quella esterna. Qual è la carica totale sulla superficie esterna della conchiglia in funzione del tempo per $t > 0$? Si trascurino gli effetti dovuti al magnetismo o alla radiazione; non si assuma che $b - a$ sia piccolo.
+
+**Topic:** [[Electrostatics]]
+**Metodi:** [[Gauss's Law (metodo)|Gauss's Law]], [[Differential Equations (metodo)|Differential Equations]], [[Electric Potential Method (metodo)|Electric Potential Method]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Point Charge (object)|Point Charge]], [[Conducting Sphere (object)|Conducting Sphere]]
+**Fonte:** [Testo (PDF) - p.3](https://drive.google.com/file/d/1thWNEskxbTg6abQ1G5TfUdawyCCintBp/view)
+**Risposta:** **q₀(1 − exp(−t/(ε₀ρ)))** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 
 
@@ -107,9 +116,11 @@ c. Qual è la temperatura dell'aria alla fine del processo B?
 **Objects:** [[Piston (object)|Piston]], [[Gas (object)|Gas]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) - p.3](https://drive.google.com/file/d/1thWNEskxbTg6abQ1G5TfUdawyCCintBp/view)
 
+**Risposta:** **a) diagramma P-V: isoterma, adiabatica, isoterma, isocora · b) W = nRT ln(V₀/V₁) = 6870 J · c) T₂ = 275 K**
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="USAPhO 2010 Semifinal - Quesito 4" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Fisica Moderna,topic/nuclear-and-particle-physics,argomento/fisica-moderna,difficolta/4,multidisciplina/mono,object/nucleus,object/photon,object/electron,object/star"></span>
+
+<span class="atom-split" id="q04" data-atom="q04" data-title="USAPhO 2010 Semifinal - Quesito 4" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Fisica Moderna,topic/nuclear-and-particle-physics,argomento/fisica-moderna,difficolta/4,multidisciplina/mono,object/nucleus,object/photon,object/electron,object/star,topic/nuclear-e-particle-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -165,23 +176,23 @@ e. In which of the reaction steps is the energy carried by any given product the
 
 <div class="qlang-split" data-lang="it"></div>
 
-L'energia irradiata dal Sole viene generata principalmente dalla fusione dell'idrogeno in elio-4. Nelle stelle della dimensione del Sole, il meccanismo primario attraverso il quale si verifica la fusione è la catena protone-protone. La catena inizia con le seguenti reazioni:
+L'energia irradiata dal Sole è prodotta principalmente dalla fusione dell'idrogeno in elio-4. Nelle stelle delle dimensioni del Sole, il meccanismo principale mediante cui avviene la fusione è la catena protone-protone. La catena inizia con le seguenti reazioni:
 
 $$2p \rightarrow X_1 + e^+ + X_2 \quad (0.42\ \text{MeV})$$
 
 $$p + X_1 \rightarrow X_3 + \gamma \quad (5.49\ \text{MeV})$$
 
-Le quantità elencate tra parentesi rappresentano l'energia cinetica totale trasportata dai prodotti, compresi i raggi gamma. $p$ è un protone, $e^+$ è un positrone, $\gamma$ è un raggio gamma, e $X_1$, $X_2$ e $X_3$ sono particelle da identificare.
+Le quantità indicate tra parentesi rappresentano l'energia cinetica totale trasportata dai prodotti, compresi i raggi gamma. $p$ è un protone, $e^+$ è un positrone, $\gamma$ è un raggio gamma, e $X_1$, $X_2$ e $X_3$ sono particelle che dovete identificare.
 
-La densità degli elettroni nel nucleo del Sole è sufficiente a far annientare quasi immediatamente il positrone, rilasciando un'energia $x$:
+La densità di elettroni nel nucleo del Sole è tale che il positrone viene annichilato quasi immediatamente, liberando un'energia $x$:
 
 $$e^+ + e^- \rightarrow 2\gamma \quad (x)$$
 
-Successivamente, due processi principali si verificano contemporaneamente. Il "pp I rami" è la reazione singola
+Successivamente, avvengono simultaneamente due processi principali. Il 'ramo pp I' è la singola reazione.
 
 $$2X_3 \rightarrow {}^{4}\text{He} + 2X_4 \quad (y)$$
 
-che rilascia un'energia $y$. Il "filiale pp II" è costituito da tre reazioni:
+che rilascia un'energia $y$. Il 'ramo pp II' è costituito da tre reazioni:
 
 $$X_3 + {}^{4}\text{He} \rightarrow X_5 + \gamma$$
 
@@ -189,27 +200,28 @@ $$X_5 + e^- \rightarrow X_6 + X_7 \quad (z)$$
 
 $$X_6 + X_4 \rightarrow 2\,{}^{4}\text{He}$$
 
-dove $z$ è l'energia rilasciata in fase A4-6 (la seconda di queste tre reazioni).
+dove $z$ è l'energia rilasciata nella fase A4-6 (la seconda di queste tre reazioni).
 
-a. Identificare $X_1$ attraverso $X_7$. $X_2$ e $X_7$ sono particelle neutre di massa trascurabile. È utile sapere che i primi pochi elementi, nell'ordine del numero atomico, sono H, He, Li, Be, B, C, N, O.
+a. Identificare $X_1$ tramite $X_7$. $X_2$ e $X_7$ sono particelle neutre di massa trascurabile. È utile sapere che i primi elementi, in ordine di numero atomico, sono H, He, Li, Be, B, C, N, O.
 
-b. La massa dell'elettrone è $0.51$ MeV/$c^2$, la massa del protone è $938.27$ MeV/$c^2$ e la massa del nucleo dell'elio-4 è $3727.38$ MeV/$c^2$. Trova l'energia rilasciata durante la produzione di un nucleo di elio-4, compresa l'energia cinetica di tutti i prodotti e tutta l'energia trasportata dai raggi gamma.
+b. La massa dell'elettrone è $0.51$ MeV/$c^2$, la massa del protone è $938.27$ MeV/$c^2$, e la massa del nucleo di elio-4 è $3727.38$ MeV/$c^2$. Determina l'energia rilasciata durante la produzione di un nucleo di elio-4, includendo l'energia cinetica di tutti i prodotti e tutta l'energia trasportata dai raggi gamma.
 
-c. Trova le energie sconosciute $x$ e $y$ sopra.
+c. Determina le energie sconosciute $x$ e $y$ sopra.
 
-d. La fase (A4-6) non procede come segue perché non c'è energia sufficiente.
+d. Il passo (A4-6) non procede come segue poiché l'energia è insufficiente.
 
 $$X_5 \rightarrow X_6 + e^+ + X_7$$
 
-Qual è la limitazione che questo fatto impone a $z$?
+Quale vincolo impone questo fatto su $z$?
 
-e. In quali fasi della reazione l'energia trasportata da un prodotto è la stessa ogni volta che si verifica il passo? Supponiamo che l'energia cinetica trasportata dai reagenti in ogni fase sia trascurabile e che i prodotti siano in stato di base.
+e. In quale delle fasi della reazione l'energia trasportata da un dato prodotto è la stessa ogni volta che la fase si verifica? Si assuma che l'energia cinetica apportata dai reagenti in ciascuna fase sia trascurabile e che i prodotti si trovino nello stato fondamentale.
 
 **Topic:** [[Nuclear & Particle Physics]]
 **Metodi:** [[Mass-Energy Equivalence (metodo)|Mass-Energy Equivalence]], [[Conservation Laws (metodo)|Conservation Laws]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Nucleus (object)|Nucleus]], [[Photon (object)|Photon]], [[Electron (object)|Electron]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) - p.4](https://drive.google.com/file/d/1thWNEskxbTg6abQ1G5TfUdawyCCintBp/view)
+**Risposta:** **a) X₁ = ²H, X₂ = neutrino elettronico, X₃ = ³He, X₄ = ¹H (protone), X₅ = ⁷Be, X₆ = ⁷Li, X₇ = neutrino elettronico · b) 26.72 MeV (reazione complessiva 4p + 2e⁻ → ⁴He + 2ν_e) · c) x = 1.02 MeV, y = 12.86 MeV · d) z < 1.02 MeV · e) nelle reazioni A4-2, A4-3, A4-5, A4-6 e A4-7 (quelle con due soli prodotti)**
 
 
 
@@ -263,6 +275,8 @@ c. Determina il valore massimo del rapporto tra l'accelerazione centripetale del
 **Objects:** [[Rod (object)|Rod]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) - p.6](https://drive.google.com/file/d/1thWNEskxbTg6abQ1G5TfUdawyCCintBp/view)
 
+**Risposta:** **a) θ₀ = √(3m/M) · b) T = 2π/ω con ω² = g/k = (2g/L)√(3m/M) · c) a_c/a = θ₀² sin²ωt ≤ θ₀² = 3m/M**
+
 
 
 <span class="atom-split" id="q06" data-atom="q06" data-title="USAPhO 2010 Semifinal - Quesito 6" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Elettromagnetismo,topic/electromagnetic-induction,topic/electromagnetism,argomento/elettromagnetismo,difficolta/5,multidisciplina/multi,object/rod,object/wire,object/resistor"></span>
@@ -291,7 +305,7 @@ b. A fuse is composed of a cylindrical wire with length $L$ and radius $r \ll L$
 c. A fuse will break when it reaches its melting point. We know from modern physics that a hot object will radiate energy (approximately) according to the black body law $P = \sigma A T^4$, where $T$ is the temperature in Kelvin, $A$ the surface area, and $\sigma$ is the Stefan-Boltzmann constant. If $T_f = 500$ K is the melting point of the metal for the fuse wire, with resistivity $\rho_f = 120\ \text{n}\Omega \cdot \text{m}$, and $I_f = 5$ A is the desired breaking current, what should be the radius of the wire $r$?
 
 **Topic:** [[Electromagnetic Induction]], [[Electromagnetism]]
-**Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Ampere's Law (metodo)|Ampere's Law]], [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]]
+**Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Ampère's Law (metodo)|Ampere's Law]], [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rod (object)|Rod]], [[Wire (object)|Wire]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) - p.7](https://drive.google.com/file/d/1thWNEskxbTg6abQ1G5TfUdawyCCintBp/view)
@@ -320,7 +334,9 @@ b. Un fusibile è composto da un filo cilindrico di lunghezza $L$ e di raggio $r
 c. Un fusibile si romperà quando raggiungerà il punto di fusione. Sappiamo dalla fisica moderna che un oggetto caldo irradia energia (circa) secondo la legge del corpo nero $P = \sigma A T^4$, dove $T$ è la temperatura in Kelvin, $A$ l'area superficiale, e $\sigma$ è la costante di Stefan-Boltzmann. Se $T_f = 500$ K è il punto di fusione del metallo per il filo di fusione, con resistività $\rho_f = 120\ \text{n}\Omega \cdot \text{m}$, e $I_f = 5$ A è la corrente di rottura desiderata, quale dovrebbe essere il raggio del filo $r$?
 
 **Topic:** [[Electromagnetic Induction]], [[Electromagnetism]]
-**Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Ampere's Law (metodo)|Ampere's Law]], [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]]
+**Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Ampère's Law (metodo)|Ampere's Law]], [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rod (object)|Rod]], [[Wire (object)|Wire]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) - p.7](https://drive.google.com/file/d/1thWNEskxbTg6abQ1G5TfUdawyCCintBp/view)
+
+**Risposta:** **a) i) m = F/g = 0.18 kg (F = ILB = 1.8 N) · ii) v = FR/(B²L²) = 3.5 m/s · b) i) E = Iρ_f/(πr²), diretto lungo il fusibile · ii) B = µ₀I/(2πr), lungo la circonferenza · iii) S = EB/µ₀ = I²ρ_f/(2π²r³), diretto verso l'interno del filo (potenza totale P = 2πrL·S = I²R_f) · c) r = ∛(I_f²ρ_f/(2π²σT_f⁴)) = 0.35 mm**

@@ -77,7 +77,7 @@ dove $\operatorname{arcsinh}x \equiv \ln\!\left(x + \sqrt{1+x^2}\right)$.
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Differential Equations (metodo)|Differential Equations]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Cylinder (object)|Cylinder]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1OLha_oW7YUyuMg1lEVJ2BhzC4rtGUoMO/view)
 **Risposta:** **πR√(1+(πμ)²)+(R/μ)arcsinh(πμ)** · [Soluzioni (PDF)](https://drive.google.com/file/d/1xsJ3vr5tw2RF4V4fBa7QcLigYdYEAbv2/view)
 
@@ -97,7 +97,7 @@ where $\operatorname{arcsinh}x \equiv \ln\!\left(x + \sqrt{1+x^2}\right)$.
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Differential Equations (metodo)|Differential Equations]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Cylinder (object)|Cylinder]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1OLha_oW7YUyuMg1lEVJ2BhzC4rtGUoMO/view)
 **Answer:** **πR√(1+(πμ)²)+(R/μ)arcsinh(πμ)** · [Soluzioni (PDF)](https://drive.google.com/file/d/1xsJ3vr5tw2RF4V4fBa7QcLigYdYEAbv2/view)
 
@@ -143,25 +143,25 @@ c. Determina la differenza dei coefficienti di rifrazione $\Delta n \equiv n_V -
 
 <div class="qlang-split" data-lang="en"></div>
 
-**T3: Glass ball**
+**T3: A Glass Sphere**
 
-The first photo here is taken with a digital camera and shows a glass ball, backlit with diffuse dichromatic light which has only two narrow spectral lines (red 630 nm and violet 400 nm). This diffuse light comes from the white floor (marked with '1' in the figure) and the white walls (marked with '2'), both illuminated with violet and red LED lamps. The sensor of the camera has only red, blue and green sensors so that violet light appears in the photo as blue. The photo is taken from a distance much greater than the radius of the ball. On the back side of the ball, a very narrow opaque thread is glued to the glass surface, forming an arc of a great circle on the ball. In the photo, the thread is obstructed by the ball and cannot be seen directly. However, hugely deformed images of a very short segment of the thread are seen as blue (marked with 'b') and red ('r') ellipses. The letter 'p' indicates purple-coloured areas in the photo.
+The first photo next to this one was taken with a digital camera and shows a glass sphere, backlit by diffuse bicromatic light that has only two narrow spectral lines (red at 630 nm and violet at 400 nm). The diffuse light comes from the white floor (marked "1" in the figure) and the white walls (marked "2"); both are illuminated by violet and red LED lamps. The camera sensor has only red-, blue-, and green-sensitive sensors; consequently, the violet light appears as blue in the photo. The photo was taken from a distance much greater than the sphere's radius.
 
-In the first photo, the centre of the ball is marked with a cross, and the perimeter of the ball is traced with a dashed line. You can find a larger version of the first photo on a separate sheet. You may take distance measurements there. In the larger photo, the boundary between the red and purple regions is also traced with a dashed line.
+On the back of the sphere, a very thin, opaque thread is glued to the glass surface, forming, on the sphere, an arc of a great circle. In the photo, the thread is covered by the sphere and cannot be observed directly. However, extremely distorted images of a very short segment of the thread are seen as blue ellipses (marked "b") and red ellipses ("r"). The letter "p" indicates the purple areas in the photo.
 
-The second photo is taken while illuminating with a white LED with the ball turned so that the thread can be seen directly.
+In the first photo, the center of the sphere is marked with a cross, and the perimeter of the sphere is drawn with a dashed line. You can find a larger version of the first photo on a separate sheet. You can take length measurements on this image. In the larger photo, the boundary between the red and purple regions is also indicated with a dashed line.
 
-a. Explain qualitatively using a ray diagram why a segment of the thread is seen as a closed loop in the first photo.
+The second photo was taken while the scene was illuminated with a white LED, with the sphere rotated so that the thread could be seen directly.
 
-b. Determine the coefficient of refraction $n_R$ for the red light.
+a. Explain qualitatively, using a ray diagram, why a segment of the thread appears as a closed loop in the first photo.
 
-c. Determine the difference of the coefficients of refraction $\Delta n \equiv n_V - n_R$ for the red and violet light (with $n_V$ denoting the coefficient of refraction for the violet light).
+b. Determine the refractive index $n_R$ for red light.
 
+c. Determine the difference in the refractive indices $\Delta n \equiv n_V - n_R$ for violet and red light (where $n_V$ denotes the refractive index for violet light).
 <!--fig:start-->
 ![[_attachments/EuPhO_2021_theory_ITA/EuPhO_2021_theory_ITA_p2_f1.png]]
-*Glass ball backlit with red and violet light (first photo)*
+Glass sphere with bicolour backlight, wire images
 <!--fig:end-->
-
 <!--fig:start-->
 ![[_attachments/EuPhO_2021_theory_ITA/EuPhO_2021_theory_ITA_p2_f2.png]]
 *Sphere with wire visible under white LED*

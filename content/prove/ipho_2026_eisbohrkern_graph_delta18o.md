@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2026 Round 1 Teorica — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2026 Round 1 Teorica — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,topic/thermodynamics,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -53,3 +53,6 @@ The file contains a single experimental diagram (no problem text): the isotopic 
 The diagram is used to determine the calibration relationship between the oxygen-18 isotopic ratio in ice and the formation temperature, forming the basis of ice core paleothermometry.
 
 > ⚠️ Note: The PDF contains only the diagram; the complete problem text is not present in this file. Open the source to read the graph.
+**Topic:** [[Thermodynamics]], [[Order-of-Magnitude Estimation]]
+**Metodi:** [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Curve Fitting (metodo)|Curve Fitting]]
+**Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Curve Fitting (competenza)|Curve Fitting]]

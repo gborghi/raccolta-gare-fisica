@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2022 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/planet,object/satellite"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2022 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/planet,object/satellite,topic/gravitation,topic/conservation-of-momentum,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -579,546 +579,66 @@ FASE DE ARAGÓN
 
 <div class="qlang-split" data-lang="it"></div>
 
-P1. Guarda in alto.
-Nel film "Non guardare sopra" (2021), la dottoressa Kate Dibiasky scopre che
-L'orbita di Giove è un meteorite, che prende il nome dal suo scopritore, e che si dirige direttamente verso la Terra.
-Terra, di 10 km di diametro, simile a quella del meteorito che ha prodotto l'estinzione dei dinosauri. Per
-per evitare l'impatto del meteorito Dibiasky con la Terra è programmata il lancio di un insieme di navi che
-Dovranno sbattersi contro di lui e deviare il loro percorso. Cercheremo di analizzare la fattibilità di una missione del genere.
-Considera (Figura 1) che un meteorito di massa m cade radialmente verso il centro della Terra, partendo
-con velocità pari a zero ad una grande distanza da essa (per semplicità, disprezziamo l'interazione
-gravità del meteorito con il resto dei corpi del Sistema Solare). A r distanza dalla Terra un satellite
-di intercepzione di comete, di massa m, descrive un'orbita circolare. Il satellite e il meteorito hanno una
-Colpissione completamente inelastica, uscendo insieme dopo di esso, spostando l'oggetto insieme C in
-un'orbita che è rasata verso la Terra e che quindi evita l'impatto con la Terra (Figura 2).
+P1. Guarda in alto. Nel film "Don't Look Up" (2021), la dottoranda Kate Dibiasky scopre, vicino all'orbita di Giove, un meteorite, che viene battezzato con il nome della sua scopritrice, e che si dirige direttamente verso la Terra; il meteorite ha un diametro di 10 km, una dimensione simile a quella del meteorite che causò l'estinzione dei dinosauri. Per evitare l'impatto del meteorite Dibiasky con la Terra, si programma il lancio di un insieme di navicelle che devono schiantarsi contro di esso e deviare la sua traiettoria. Cercheremo di analizzare la fattibilità di una missione del genere. Si consideri (Figura 1) che un meteorite di massa m cade radialmente verso il centro della Terra, partendo con velocità nulla da una grande distanza da essa (per semplicità, trascuriamo l'interazione gravitazionale del meteorite con il resto dei corpi del Sistema Solare). A una distanza r dalla Terra, un satellite per l'intercettazione delle comete, di massa m', descrive un'orbita circolare. Il satellite e il meteorite subiscono una collisione completamente anelastica e, dopo di essa, escono insieme, con l'oggetto congiunto C che si muove su un'orbita tangente alla superficie della Terra e che, pertanto, evita l'urto con la Terra stessa (Figura 2).
 a)
-Qual è la velocità del meteorito e del satellite immediatamente prima della collisione?
+Qual è la velocità del meteorite e del satellite immediatamente prima della collisione?
 b)
-Qual è la velocità vettoriale dell'oggetto C immediatamente dopo la collisione? Utilizza un vettore unitario
-radial e un vettore unitario tangenziale al percorso circolare del satellite
+Qual è il vettore velocità dell'oggetto C immediatamente dopo la collisione? Utilizza un vettore unitario radiale e un vettore unitario tangenziale alla traiettoria circolare del satellite.
 c)
-Trova la velocità di C nel perigeo.
+Trova la velocità di C al perigeo.
 d)
-Sulla base della conservazione dell'energia di C, si calcola la massa m del satellite interceptor necessario per
-che il meteorito non colpisca la terra, a seconda del raggio r dell'orbita circolare iniziale del satellite.
-Considera che il meteorito dibiasky ha una forma circa sferica e una densità
-3
-2,5 g/cm
-$\rho$ =
-. L'intercettazione avviene a distanza
-6
-4 10 km
-r
+Partendo dalla conservazione dell'energia di C, calcola la massa m’ del satellite intercettore necessaria affinché il meteorite non impatti sulla Terra, in funzione del raggio r dell'orbita circolare iniziale del satellite. Si consideri che il meteorite Dibiasky ha una forma approssimativamente sferica e una densità di 3 2,5 g/cm $\rho$ = . L'intercettazione avviene a una distanza di 6 4 10 km r
 
 e)
-Calcola la massa m del meteorito.
-f)
-Determina numericamente la massa m che il satellite deve avere. Rite possibile mettere in orbita tale
-massa?
-Data: Radio Terra:
-3
-6,37 10 km
-T
-R =
-$\cdot$
-m'
-m
-RT
-r
-m+m’
-RT
-r
-Fig. 1
-Fig. 2
-C
-33 Olimpiadi di Fisica in Spagna
-Fase di ARAGON
-P1. Soluzione
+Calcola la massa m del meteorite. f) Determina numericamente la massa m’ che deve avere il satellite. Ritieni fattibile mettere in orbita tale massa? Dato: raggio della Terra: 3 6,37 10 km T R = $\cdot$ m' m RT r m+m’ RT r Fig. 1 Fig. 2 C 33 OLIMPIADE SPAGNOLA DI FISICA FASE D'ARAGONA P1. Soluzione
 a)
-Per l'asteroide
-2
-1
-0
-2
-ast
-Mm
-G
-mv
-r
-$-$
-+
-=
-$\Rightarrow$
-2
-ast
-M
-v
-G r
-=
-(1)
-dove M è la massa della Terra. Per il satellite,
-2
-2
-sat
-v
-Mm
-G
-m
-r
-r
-$'$
-$'$
-=
-$\Rightarrow$
-sat
-M
-v
-G r
-=
-(2)
-b) In una collisione il momento lineare viene conservato.
-Considerando un vettore unitario radial,
-ru , la cui direzione passa attraverso il centro della Terra e il cui senso
-E' un vettore unitario tangenziale.
-Tu , tangente alla traiettoria circolare del
-radio r satellite e applicando la conservazione del tempo lineare:
-2
-(
-)
-(
-)
-r
-t
-f oggetto
-M
-M
-m
-G
-u
-m
-G
-u
-m
-m v
-r
-r
-$'$
-$'$
-$-$
-+
-=
-+
+Per l'asteroide 2 1 0 2 ast Mm G mv r $-$ + = $\Rightarrow$ 2 ast M v G r = (1), dove M è la massa della Terra. Per il satellite, 2 2 sat v Mm G m r r $'$ $'$ = $\Rightarrow$ sat M v G r = (2)
+b) In una collisione, la quantità di moto lineare si conserva.
+Considerando un vettore unitario radiale, ru, la cui direzione passa per il centro della Terra e il cui verso è rivolto verso l'esterno di essa, e un vettore unitario tangenziale, tu, tangente alla traiettoria circolare del satellite di raggio r, e applicando la conservazione della quantità di moto: 2 ( ) ( ) r t f oggetto M M m G u m G u m m v r r $'$ $'$ $-$ + = +
 
-2
-(
-)
-(
-)
-(
-)
-f oggetto
-r
-t
-m
-M
-m
-M
-v
-G
-u
-G
-u
-m
-m
-r
-m
-m
-r
-$'$
-=
-$-$
-+
-$'$
-$'$
-+
-+
+2 ( ) ( ) ( ) f oggetto r t m M m M v G u G u m m r m m r $'$ = $-$ + $'$ $'$ + +
 
 (3)
 c)
-L'oggetto si muove sotto l'azione della forza della gravità, orientata verso il centro della Terra. El
-Il momento di questa forza rispetto al centro della Terra è zero per sempre, quindi si conserva il
-momento angolare.
-Dopo la collisione il momento angolare è
-(
-)
-2
-(
-)
-(
-)
-(
-)
-r
-r
-t
-m
-M
-m
-M
-L
-m
-m ru
-G
-u
-G
-u
-m
-m
-r
-m
-m
-r
-GM
-m r
-k
-m
-GMrk
-r
+L'oggetto si muove sotto l'azione della forza di gravità, orientata verso il centro della Terra. Il momento di questa forza rispetto al centro della Terra è permanentemente nullo; pertanto, il momento angolare si conserva. Dopo la collisione, il momento angolare è ( ) 2 ( ) ( ) ( ) r r t m M m M L m m ru G u G u m m r m m r GM m r k m GMrk r
 
-$'$
-$'$
-=
-+
-$\times$
-$-$
-+
+$'$ $'$ = + $\times$ $-$ +
 
-$'$
-$'$
-+
-+
+$'$ $'$ + +
 
-$'$
-$'$
-=
-=
+$'$ $'$ = =
 
-(4)
-essendo k
+(4) essendo k
 
-un vettore unitario perpendicolare al piano della figura 2 e rivolto verso il lettore.
-Nel perigeo il vettore di velocità sarà perpendicolare alla direzione radial e il vettore angolare del momento sarà
-(
-)
-p
-T
-p
-L
-R
-m
-m v k
-$'$
-=
-+
+un vettore unitario perpendicolare al piano della figura 2 e diretto verso l'osservatore. Al perigeo, il vettore velocità sarà perpendicolare alla direzione radiale e il vettore momento angolare sarà ( ) p T p L R m m v k $'$ = +
 
-(5)
-Per la conservazione del momento angolare,
-p
-L
-L
-=
+(5) Per la conservazione del momento angolare, p L L =
 
-(
-)
-T
-p
-m
-GMr
-R
-m
-m v
-$'$
-$'$
-=
-+
-$\Rightarrow$
-(
-)
-p
-T
-m
-v
-GMr
-m
-m R
-$'$
-=
-$'$
-+
-(6)
+( ) T p m GMr R m m v $'$ $'$ = + $\Rightarrow$ ( ) p T m v GMr m m R $'$ = $'$ + (6)
 d)
-A partire dalla velocità di C ottenuta nell'equazione (3), l'energia meccanica di C al punto di impatto
-es
-2
-2
-2
-2
-(
-)
-1
-2
-(
-)
-2
-(
-)
-(
-)
-4
-2
-mec
-M m
-m
-m
-GM
-m
-GM
-E
-G
-m
-m
-r
-r
-r
-m
-m
-m
-m
-Mm
-m
-m
-G
-r
-m
-m
+A partire dalla velocità di C ottenuta nell'equazione (3), l'energia meccanica di C nel punto d'impatto è 2 2 2 2 ( ) 1 2 ( ) 2 ( ) ( ) 4 2 mec M m m m GM m GM E G m m r r r m m m m Mm m m G r m m
 
-$'$
-$'$
-+
-$'$
-= $-$
-+
-+
-+
-=
+$'$ $'$ + $'$ = $-$ + + + =
 
-$'$
-$'$
-+
-+
+$'$ $'$ + +
 
-$'$
-$'+$
+$'$ $'+$
 
 = $-$
 
-$'$
-+
+$'$ +
 
-(7)
-33 Olimpiadi di Fisica in Spagna
-Fase di ARAGON
-La nuova orbita, dopo la collisione, conserva l'energia meccanica, in modo che la conservazione di
-l'energia tra il punto di impatto e il perigeo si ha
-2
-4
-(
-)
-1 (
-)
-2
-2
-(
-)
-T
-T
-Mm
-m
-m
-M m
-m
-m
-G
-G
-m
-m
-GMr
-r
-m
-m
-R
-m
-m R
+(7) 33ª OLIMPIADE SPAGNOLA DI FISICA FASE D'ARAGONA Nella nuova orbita, dopo la collisione, l'energia meccanica si conserva, cosicché, dalla conservazione dell'energia tra il punto d'impatto e il perigeo, si ha 2 4 ( ) 1 ( ) 2 2 ( ) T T Mm m m M m m m G G m m GMr r m m R m m R
 
-$'$
-$'$
-$'$
-$'$
-+
-+
+$'$ $'$ $'$ $'$ + +
 
-$'$
-$-$
-= $-$
-+
-+
+$'$ $-$ = $-$ + +
 
-$'$
-$'$
-+
-+
+$'$ $'$ + +
 
-(8)
-Arrangendo e semplificando l'espressione (8) otteniamo un'equazione di secondo grado per m,
-(
-)
-(
-)
-2
-2
-2
-4
-2
-0
-T
-T
-T
-T
-R
-r
-m
-mR
-R
-r m
-rR m
-$'$
-$'$
-$-$
-+
-$-$
-$-$
-=
-(9)
-Da dove
-(
-)
-2
-2
-4
-2
-T
-T
-T
-T
-R
-R
-rR
-m
-m
-r
-R
-$\pm$
-+
-$'$ =
-$-$
-(10)
-Come r > RT, la soluzione con - non ha senso fisico perché darebbe un valore negativo di m, quindi,
-(
-)
-2
-2
-4
-2
-0,06
-T
-T
-T
-T
-R
-R
-rR
-m
-m
-m
-r
-R
-+
-+
-$'$ =
-=
-$-$
-(11)
+(8) Riorganizzando e semplificando l'espressione (8), otteniamo un'equazione di secondo grado per m', ( ) ( ) 2 2 2 4 2 0 T T T T R r m mR R r m rR m $'$ $'$ $-$ + $-$ $-$ = (9) Da cui ( ) 2 2 4 2 T T T T R R rR m m r R $\pm$ + $'$ = $-$ (10) Poiché r > RT, la soluzione con il segno “-” non ha significato fisico, poiché darebbe un valore negativo di m'; pertanto, ( ) 2 2 4 2 0,06 T T T T R R rR m m m r R + + $'$ = = $-$ (11)
 e)
-Il radio del meteorito Dibiasky è
-3
-5km
-5 10 m
-D
-R
-=
-= $\cdot$
-e la densità è
-3
-3
-3
-2,5g/cm
-2,5 10 kg / m
-$\rho$ =
-=
-$\cdot$
-. Il volume verrà dato da
-3
-4
-3
-D
-V
-R
-$\pi$
-=
-(12)
-Quindi la sua massa sarà
-3
-4
-3
-D
-m
-V
-R
-$\rho$
-$\pi\rho$
-=
-=
-$\Rightarrow$
-15
-1,3 10
-kg
-m =
-$\cdot$
-(13)
-f)
-Substituendo m nell'espressione (11) otteniamo
-13
-7,8 10
-kg
-$m'$ =
-$\cdot$
-La tecnologia attuale non permette di mettere in orbita una massa così grande. Una possibile soluzione alternativa, che
-Il film suggerisce che non guardate sopra, sarebbe inviare cariche nucleari che esplodono sulla superficie del pianeta.
-La meteorite, così che il materiale ejectato nell'esplosione produce un impulso che porta a una
-- Basta deviare. In ogni caso, ci stiamo muovendo nei limiti della fantascienza, anche se attualmente
-si provano tecniche di deviazione, come il progetto DART della NASA.
-33 Olimpiadi di Fisica in Spagna
-Fase di ARAGON
+Il raggio del meteorite Dibiasky è 3 5 km 5 10 m D R = = $\cdot$ e la sua densità è 3 3 3 2,5 g/cm 2,5 10 kg/m $\rho$ = = $\cdot$ . Il suo volume sarà dato da 3 4 3 D V R $\pi$ = (12) Pertanto la sua massa sarà 3 4 3 D m V R $\rho$ $\pi\rho$ = = $\Rightarrow$ 15 1,3 10 kg m = $\cdot$ (13) f) Sostituendo m nell'espressione (11) otteniamo 13 7,8 10 kg $m'$ = $\cdot$ La tecnologia attuale non consente di mettere in orbita una massa così grande. Una possibile soluzione alternativa, suggerita nel film “Don't Look Up”, sarebbe inviare cariche nucleari che esplodano sulla superficie del meteorite, in modo che il materiale espulso dall'esplosione produca un impulso tale da provocare una deviazione sufficiente. In ogni caso, ci muoviamo entro i limiti della fantascienza, sebbene attualmente si stiano sperimentando tecniche di deviazione, come nel caso del progetto DART della NASA. 33 OLIMPIADE SPAGNOLA DI FISICA FASE D'ARAGONA
 
 
 <!--fig:start-->
@@ -1495,10 +1015,14 @@ PHASE OF ARAGÓN
 ![[_attachments/2022 33_oaf_2022_prueba_teorica/2022 33_oaf_2022_prueba_teorica_p2_f2.png]]
 *Intercepting satellite in circular orbit*
 <!--fig:end-->
+**Topic:** [[Gravitation]], [[Conservation of Momentum]], [[Conservation of Energy]]
+**Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation Laws (metodo)|Conservation Laws]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Planet (object)|Planet]], [[Satellite (object)|Satellite]]
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2022 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/sphere,object/rod,object/point-charge"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2022 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/sphere,object/rod,object/point-charge,topic/electrostatics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -1819,310 +1343,38 @@ FASE DE ARAGÓN
 
 <div class="qlang-split" data-lang="it"></div>
 
-P2. Carico oscilante.
-Considera due piccole sfere attaccate alle estremità di un bastone non conduttore di lunghezza 2d
-(Figura 1). Una terza sfera C ha massa m e può scivolare senza rottura sul bastone. Le tre sfere sono
-Le parti di questo sistema sono di tipo non conduttore e ognuna ha una carica elettrica distribuita sulla sua superficie. Separazione della sfera C una
-Distanza x dalla posizione di equilibrio O.
-Fig. 1
+P2. Carica oscillante. Si considerino due piccole sfere fissate alle estremità di una sbarra non conduttrice di lunghezza 2d (Figura 1). Una terza sfera C ha massa m e può scorrere senza attrito sulla sbarra. Le tre sfere sono non conduttrici e ciascuna ha una carica elettrica q distribuita sulla sua superficie. Si allontana la sfera C di una distanza x dalla posizione di equilibrio O. Fig. 1
 a)
-Trova l'espressione della forza che agisce sulla sfera C quando si trova a distanza x dalla posizione
-di equilibrio.
+Trova l'espressione della forza che agisce sulla sfera C quando si trova a una distanza x dalla posizione di equilibrio.
 b)
-Qual è l'espressione della forza sulla sfera C se si considera che x << d ?
-La sfera C viene spostata fino a un punto A, a una distanza x = d/20 verso la destra di O, come si osserva
-nella figura, e si libera.
+Qual è l'espressione della forza agente sulla sfera C se si considera che x << d? Si sposta la sfera C fino a un punto A, a una distanza x = d/20 verso destra rispetto a O, come si osserva nella figura, e poi la si lascia andare.
 c)
-Calcola la velocità che la sfera C porterà quando passerà attraverso la posizione di equilibrio O.
+Calcola la velocità che avrà la sfera C quando passerà per la posizione di equilibrio O.
 d)
 Calcola la frequenza angolare di oscillazione della sfera C attorno alla posizione di equilibrio.
 e)
-Quanto tempo ci vorrà per la sfera C di andare da A a O.
-f)
-Per
-10 nC
-q =
-,
-10 cm
-d =
-y
-1g
-m =
-, calcola il valore del periodo T di un'oscillazione completa della
-sfera C intorno al punto O.
-Data: * Costante di Coulomb,
-9
-2
--2
-1
-9 10 N m
-C
-4
-o
-$\pi\epsilon$
-=
-$\cdot$
-$\cdot$
-$\cdot$
-*
-9
-1nC
-10
-C
-$-$
-=
-x
-q
-q
-q
-d
-d
-O
-C
-A
-33 Olimpiadi di Fisica in Spagna
-Fase di ARAGON
-P2. Soluzione
+Quanto tempo ci vorrà perché la sfera C vada da A a O? f) Per 10 nC q = , 10 cm d = e 1g m = , calcola il valore del periodo T di un'oscillazione completa della sfera C attorno al punto O. Dati: * Costante di Coulomb, 9 2 -2 1 9 10 N m C 4 o $\pi\epsilon$ = $\cdot$ $\cdot$ $\cdot$ * 9 1nC 10 C $-$ = x q q q d d O C A 33 OLIMPIADE SPAGNOLA DI FISICA FASE D'ARAGONA P2. Soluzione
 a)
-La forza sulla sfera carica C sarà la somma delle forze prodotte su di essa da ciascuna delle
-sfere cariche dalle estremità,
-1
-2
-F
-F
-F
-=
-+
+La forza sulla sfera carica C sarà la somma delle forze esercitate su di essa da ciascuna delle sfere cariche alle estremità: 1 2 F F F = +
 
-. Entrambe le forze sono ripugnanti. La forza esercitata da ogni
-una sfera sopra la sfera C è la stessa che si eserciterebbe tra due carichi puntiali,
-2
-2
-2
-2
-1
-1
-4
-4
-(
-)
-(
-)
-o
-o
-q
-q
-F
-d
-x
-d
-x
-$\pi\epsilon$
-$\pi\epsilon$
-=
-$-$
-+
-$-$
-$\Rightarrow$
-2
-2
-2
-1
-4
-$\cdot$
-4
-(
-) (
-)
-o
-q d x
-F
-d
-x
-d
-x
-$\pi\epsilon$
-= $-$
-$-$
-+
-(1)
-b) Se x << d, possiamo avvicinare
-2
-2
-(
-)
-x
-d
-d $-$
-$\approx$
-y
-2
-2
-(
-)
-x
-d
-d +
-$\approx$
-in espressione (1) in modo che
-2
-3
-1
-4
-4
-o
-q x
-F
-d
-$\pi\epsilon$
-$\approx-$
-(2)
+Entrambe le forze sono repulsive. La forza che ciascuna delle sfere esercita sulla sfera C è la stessa che si eserciterebbe tra due cariche puntiformi, 2 2 2 2 1 1 4 4 ( ) ( ) o o q q F d x d x $\pi\epsilon$ $\pi\epsilon$ = $-$ + $-$ $\Rightarrow$ 2 2 2 1 4 $\cdot$ 4 ( ) ( ) o q d x F d x d x $\pi\epsilon$ = $-$ $-$ + (1)
+b) Se x << d, possiamo approssimare
+2 2 ( ) x d d $-$ $\approx$ y 2 2 ( ) x d d + $\approx$ nell'espressione (1) in modo che 2 3 1 4 4 o q x F d $\pi\epsilon$ $\approx-$ (2)
 c)
-La forza elettrica sulla carica q è conservatrice, quindi l'energia meccanica viene conservata tra A e A.
-y O.
-2
-2
-2
-2
-1
-1
-1
-1
-2
-4
-4
-4
-2
-20
-20
-o
-o
-o
-q
-q
-q
-mv
-d
-d
-d
-d
-d
-$\pi\epsilon$
-$\pi\epsilon$
-$\pi\epsilon$
-+
-=
-+
+La forza elettrica agente sulla carica q è conservativa; pertanto, tra A e O si conserva l'energia meccanica. 2 2 2 2 1 1 1 1 2 4 4 4 2 20 20 o o o q q q mv d d d d d $\pi\epsilon$ $\pi\epsilon$ $\pi\epsilon$ + = +
 
-+
-$-$
++ $-$
 
-$\Rightarrow$
-2
-1
-0,1 4
-o
-q
-v
-md
-$\pi\epsilon$
-=
-(3)
+$\Rightarrow$ 2 1 0,1 4 o q v md $\pi\epsilon$ = (3)
 d)
-Nella espressione (2) si osserva che la forza F è proporzionale alla distanza x di separazione della posizione
-di equilibrio, e di senso contrario, simile a una forza elastica F
-Kx
-= $-$
-, da quanto possiamo
-determinare la costante elastica K del sistema,
-2
-3
-1
-4
-4
-o
-q x
-Kx
-d
-$\pi\epsilon$
-=
-$\Rightarrow$
-2
-3
-1
-4
-4
-o
-q
-K
-d
-$\pi\epsilon$
-=
-(4)
-Frequenza angolare
-di oscillazione intorno alla posizione di equilibrio verrà data da
-K
-m
-$\omega$ =
-$\Rightarrow$
-2
-3
-1
-4
-4
-o
-q
-md
-$\omega$
-$\pi\epsilon$
-=
-(5)
+Nell'espressione (2) si osserva che la forza F è proporzionale alla distanza x di separazione dalla posizione di equilibrio, e ha verso opposto, in modo simile a una forza elastica F Kx = $-$; da ciò possiamo determinare la “costante elastica” K del sistema, 2 3 1 4 4 o q x Kx d $\pi\epsilon$ = $\Rightarrow$ 2 3 1 4 4 o q K d $\pi\epsilon$ = (4) La frequenza angolare di oscillazione attorno alla posizione di equilibrio sarà data da K m $\omega$ = $\Rightarrow$ 2 3 1 4 4 o q md $\omega$ $\pi\epsilon$ = (5)
 e)
-Il tempo che ci vorrà per la particella C di andare da A a O sarà un quarto del periodo T, tempo che ci vorrà per
-fare un'oscillazione completa e tornare a A. L'espressione (5) è
-3
-2
-(1/ 4
-)
-o
-md
-T
-q
-$\pi$
-$\pi$
-$\omega$
-$\pi\epsilon$
-=
-=
-(6)
-Quindi il tempo per andare da A a O sarà
-4
-T
-t =
-$\Rightarrow$
-3
-4
-(1/ 4
-)
-o
-md
-t
-q
-$\pi$
-$\pi\epsilon$
-=
-(7)
-f)
-Esprimendo q, m e d in unità del Sistema Internazionale e sostituendo in espressione (6) otteniamo
-3,31s
-T =
-33 Olimpiadi di Fisica in Spagna
-Fase di ARAGON
+Il tempo che la particella C impiegherà per andare da A a O sarà un quarto del periodo T, il tempo che impiega per compiere un'oscillazione completa e tornare ad A. Partendo dall'espressione (5) si ottiene 3 2 (1/ 4 ) o md T q $\pi$ $\pi$ $\omega$ $\pi\epsilon$ = = (6) Pertanto il tempo per andare da A a O sarà 4 T t = $\Rightarrow$ 3 4 (1/ 4 ) o md t q $\pi$ $\pi\epsilon$ = (7) f) Esprimendo q, m e d in unità del Sistema Internazionale e sostituendo nell'espressione (6) si ottiene 3,31s T = 33 OLIMPIADE SPAGNOLA DI FISICA FASE D'ARAGONA
 
 
 <!--fig:start-->
 ![[_attachments/2022 33_oaf_2022_prueba_teorica/2022 33_oaf_2022_prueba_teorica_p5_f3.png]]
-*Tre sfere carica la sua asta non conduttrice*
+*Tre sfere cariche su asta non conduttrice*
 <!--fig:end-->
 
 **Topic:** [[Electrostatics]], [[Oscillations & Waves]]
@@ -2320,10 +1572,14 @@ ARAGON REGIONAL ROUND
 ![[_attachments/2022 33_oaf_2022_prueba_teorica/2022 33_oaf_2022_prueba_teorica_p5_f3.png]]
 *Three charged spheres on a non-conducting rod*
 <!--fig:end-->
+**Topic:** [[Electrostatics]], [[Oscillations & Waves]]
+**Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Sphere (object)|Sphere]], [[Rod (object)|Rod]], [[Point Charge (object)|Point Charge]]
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2022 — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/pipe-tube"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2022 — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/pipe-tube,topic/geometric-optics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -2903,577 +2159,50 @@ una cuantización de los posibles ángulos de propagación de la luz respecto al
 **Topic:** [[Geometric Optics]], [[Oscillations & Waves]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1YHxsQLC0x15NRB82OW60QvWvOYRAuOqV/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-P3. Un approccio alle fibre ottiche0F1.
-Le fibre ottiche hanno rivoluzionato il mondo delle telecomunicazioni negli ultimi decenni. Su
-La funzione è basata sulle leggi della riflessione e della refraczione (legge di Snell), in particolare in
-Il fenomeno della riflessione totale. Schematicamente (Figura 1) una fibra ottica è un filo di materiale sottile
-Il nucleo, chiamato nucleo, attraverso il quale la luce si diffonde subendo successive riflessioni totali, perché è
-circondato da un altro materiale, chiamato rivestimento, di minore indice di rifrazione.
+P3. Un approccio alle fibre ottiche0F1. Le fibre ottiche hanno rivoluzionato il mondo delle telecomunicazioni negli ultimi decenni. Il loro funzionamento si basa sulle leggi della riflessione e della rifrazione (legge di Snell), in particolare sul fenomeno della riflessione totale. In modo schematico (figura 1), una fibra ottica è un sottile filo di materiale trasparente, chiamato nucleo, attraverso il quale la luce si propaga subendo successive riflessioni totali, poiché è circondata da un altro materiale, chiamato rivestimento, avente un indice di rifrazione inferiore.
 a)
-Si
-465
-,1
-nuc =
-n
-y
-460
-,1
-rev =
-n
-, determina l'angolo massimo rispetto all'asse,
-Max
-$\theta$
-, con cui può viaggiare
-la luce all'interno del nucleo per produrre riflessi totali quando raggiunge il rivestimento. A cosa?
-angolo di illuminazione,
-Max
-$\alpha$
-, dall'esterno (
-000
-,1
-aria =
-n
-) corrisponde a questa situazione?
-Tutti i raggi che incidono sull'entrata del nucleo con
-Max
-0
-$\alpha$
-$\alpha \leq$
-$\leq$
-si diffonderanno in modo confinato
-La fibra, ma seguendo percorsi diversi, e quindi impiegando tempi diversi per raggiungere l'estremità
-di uscita. Data: velocità della luce nel vuoto,
-m/s
-10
-998
-,
-2
-8
-$\times$
-=
-c
-.
+Si 465 ,1 nuc = n y 460 ,1 rev = n , determina l'angolo massimo rispetto all'asse, max $\theta$ , con cui la luce può propagarsi all'interno del nucleo affinché si verifichino riflessioni interne totali quando raggiunge il rivestimento. A quale angolo di illuminazione, max $\alpha$ , dall'esterno ( 000 ,1 aire = n ), corrisponde questa situazione? Tutti i raggi che incidono sull'ingresso del nucleo con max 0 $\alpha$ $\alpha \leq$ $\leq$ si propagheranno in modo confinato attraverso la fibra, ma seguendo percorsi diversi e quindi impiegando tempi diversi per raggiungere l'estremità di uscita. Dato: velocità della luce nel vuoto, m/s 10 998 , 2 8 $\times$ = c .
 b)
-Calcola le lunghezze,
-0
-L
-y
-Max
-L
-viaggiati in luce in casi estremi
-0
-=
-$\alpha$
-y
-Max
-$\alpha$
-$\alpha$ =
-, e i
-i corrispondenti tempi di transito,
-0t
-y
-Max
-t
-, per una lunghezza di fibra L = 1000 m.
-La luce che viaggia attraverso la fibra è prodotta da un LED o diodo laser che
-illumina la sua entrata in un ampio margine di angoli di incidenza. Il segnale a
-trasmettere (ad esempio, una connessione internet o una conversazione telefonica)
-codifica digitalmente attraverso una rapida successione di pulsi di luce, bits (figura
-2), secondo un codice binario pre-impostato, in modo che un sistema di
-La fibra può riconoscere questi pulsi luminosi e decifrare il
-il messaggio che trasportano.
-Il secondo comma ha rilevato che il tempo di transito della luce attraverso la fibra dipende dall'angolo di
-diffusione. Questo fenomeno, chiamato dispersione, è indesiderabile per scopi pratici di comunicazione
-La misurazione del sistema di accelerazione è più elevata, in quanto aumenta i polsi trasmessi e tende a superponiere due successivi, in modo che il rilevatore
-si può non distinguere e l'informazione viene persa.
+Calcola le lunghezze, 0 L e max L, percorse dalla luce nei casi estremi 0 = $\alpha$ e max $\alpha$ $\alpha$ = , e i tempi di transito corrispondenti, 0t e max t , per una lunghezza di fibra L =1000 m. La luce che viaggia lungo la fibra è prodotta da un LED o da un diodo laser che illumina la sua entrata entro un ampio intervallo di angoli di incidenza. Il segnale da trasmettere (ad esempio, una connessione Internet o una conversazione telefonica) viene codificato digitalmente mediante una rapida successione di impulsi luminosi, "bit" (figura 2), secondo un codice binario prestabilito, in modo che un sistema rilevatore collocato all'estremità della fibra possa riconoscere questi impulsi luminosi e decifrare (decodificare) il messaggio che trasportano. Nel secondo paragrafo si è visto che il tempo di transito della luce lungo la fibra dipende dall'angolo di propagazione. Questo fenomeno, chiamato dispersione, è indesiderabile per gli scopi pratici delle comunicazioni digitali, poiché allarga gli impulsi trasmessi e tende a sovrapporre due impulsi consecutivi, cosicché il rilevatore può arrivare a non distinguerli e l'informazione va perduta.
 c)
-Supponiamo che i pulsi luminosi che incidono sulla fibra coprono l'intero margine di angoli di incidenza,
-Entrate
-0
-=
-$\alpha$
-y
-Max
-$\alpha$
-$\alpha$ =
-. Se la durata iniziale dei polsi è
-ns
-5
-0 =
-T
-, come indicato in figura 2,
-Calcola la durata totale dei pulsi di uscita, T.
+Supponi che gli impulsi luminosi che incidono sulla fibra coprano l'intero intervallo di angoli di incidenza, tra 0 = $\alpha$ e max $\alpha$ $\alpha$ = . Se la durata iniziale degli impulsi è ns 5 0 = T, come indica la figura 2, calcola la durata totale degli impulsi in uscita, T.
 d)
-Calcola la frequenza massima di trasmissione dei polsi,
-Max
-f
-, in modo che possano essere distinguiti dal
-il rilevatore all'uscita della fibra. Per aumentare la capacità di trasmissione del sistema, è interessante che questa
-Frequenza massima possibile. Come modificare i dati di design della fibra per ottenere questo?
-1 Questo problema è stato proposto alla 24a Olimpiada spagnola di fisica celebrata nel 2013 presso l'Università di Lleida.
-Fig. 1
-$\theta$
-$\alpha$
-Cernello
-Cappello
-L
-Fig. 2
-t
-33 Olimpiadi di fisica in Spagna
-Fase di ARAGON
-P3. Soluzione
-Quando la luce incide da un mezzo di indice n verso un altro di indice n, la legge di Snell stabilisce che
-$\epsilon$
-$\epsilon$
-$'$
-$'$
-=
-sen
-sen
-n
-n
-(1)
-dove $\epsilon$ e $\epsilon'$ sono gli angoli di incidenza e di refraczione rispetto al normale per entrambe le superfici. Si
-n
-n <
-$'$
-, dovrà
-$\epsilon$
-$\epsilon$
-sen
-sen
->
-$'$
-, e quindi
-$\epsilon$
-$\epsilon$ >
-$'$
-(Figura 3). L'angolo limite
-$l\epsilon$ è definito come tale
-il quale corrisponde all'angolo di rifrazione massimo,
-2
-/
-$\pi$
-$\epsilon$ =
-$'$
-(Figura 4), cioè:
-n
-n
-l
-$'$
-=
-$\epsilon$
-sen
-$\Rightarrow$
-)
-/
-(
-sen
-arc
-n
-n
-l
-$'$
-=
-$\epsilon$
-(2)
-Per incidenti con angolo superiore al limite,
-$l\epsilon$
-$\epsilon$ >
-, l'equazione (1) non ha una soluzione reale per $\epsilon'$, poiché
-Sarebbe necessario che
-1
-sen
->
-$'$
-$\epsilon$
-. In queste circostanze non esiste un raggio refrattato; tutta l'energia luminosa è
-riflette sulla superficie di separazione tra i due media, con angolo di riflessione pari a quello di incidenza,
-è il fenomeno noto di "riflessione totale".
+Calcola la frequenza massima di trasmissione degli impulsi, max f, affinché possano essere distinti dal rilevatore all'uscita della fibra. Per aumentare la capacità di trasmissione del sistema, è auspicabile che questa frequenza sia il più alta possibile. Come modificheresti i dati di progetto della fibra per ottenerlo? 1 Questo problema è stato proposto alla 24ª Olimpiade Spagnola di Fisica, tenutasi nel 2013 presso l'Università di Lleida. Fig. 1 $\theta$ $\alpha$ Nucleo Rivestimento L Fig. 2 t 33 OLIMPIADE SPAGNOLA DI FISICA FASE DI ARAGONA P3. Soluzione Quando la luce incide da un mezzo di indice n verso un altro di indice n', la legge di Snell stabilisce $\epsilon$ $\epsilon$ $'$ $'$ = sen sen n n (1) dove $\epsilon$ e $\epsilon'$ sono gli angoli di incidenza e di rifrazione rispetto alla normale a entrambe le superfici. Se n n < $'$ , si avrà che $\epsilon$ $\epsilon$ sen sen > $'$ , e quindi $\epsilon$ $\epsilon$ > $'$ (figura 3). L'angolo limite $l\epsilon$ è definito come quello a cui corrisponde il massimo angolo di rifrazione, 2 / $\pi$ $\epsilon$ = $'$ (figura 4), cioè n n l $'$ = $\epsilon$ sen $\Rightarrow$ ) / ( sen arc n n l $'$ = $\epsilon$ (2) Per un'incidenza con angolo superiore al limite, $l\epsilon$ $\epsilon$ > , l'equazione (1) non ammette soluzione reale per $\epsilon'$ , poiché sarebbe necessario che 1 sen > $'$ $\epsilon$ . In queste circostanze non esiste raggio rifratto; tutta l'energia luminosa si riflette sulla superficie di separazione tra i due mezzi, con angolo di riflessione uguale a quello di incidenza. Questo è il noto fenomeno della "riflessione totale".
 a)
-Nel nostro problema, la luce incide dal nucleo verso il rivestimento, con
-460
-,1
-465
-,1
-rev
-Nuovo
-=
-=
-$'$
->
-=
-=
-n
-n
-n
-n
-Si verifica quindi una riflessione totale quando l'angolo di
-l'incidenza è superiore al limite, che può essere calcolato
-considerando (2). Si ottiene
-o
-265
-,
-85
-=
-$l\epsilon$
-L'angolo richiesto, $\theta$ , è il complementare di $\epsilon$ , (figura
-5). Per avere riflessioni totali è necessario
-o
-265
-,
-85
-=
->
-$l\epsilon$
-$\epsilon$
+Nel nostro problema, la luce incide dal nucleo verso il rivestimento, con 460 ,1 465 ,1 rev nuc = = $'$ > = = n n n n Pertanto, si avrà riflessione totale quando l'angolo di incidenza sarà maggiore del limite, che può essere calcolato tenendo conto di (2). Si ottiene o 265 , 85 = $l\epsilon$ L'angolo richiesto, $\theta$ , è il complementare di $\epsilon$ , (figura 5). Affinché si verifichino riflessioni totali, deve essere o 265 , 85 = > $l\epsilon$ $\epsilon$
 
-$\Rightarrow$
-o
-735
-,
-4
-Max =
-$\theta$
-L'angolo di diffusione rispetto all'asse, $\theta$ , è l'angolo di refrazione rispetto all'ingresso della luce in
-il nucleo della fibra, proveniente dall'aria. Poiché l'indice dell'aria è l'unità, si soddisferà
-l
-n
-n
-$\epsilon$
-$\theta$
-$\alpha$
-cos
-sen
-sen
-Nuovo
-Max
-Nuovo
-Max
-=
-=
-$\Rightarrow$
-o
-946
-,
-6
-Max =
-$\alpha$
-Fig. 4
-$\epsilon$
-Raggiustato
-Raggi riflessi
-$\epsilon$
-Raggi incidente
-Raggi incidente
-Raggi riflessi
-Fig. 3
-Raggiustato
-Fig. 5
-Cappello
-Cappello
-Air
-Cernello
-33 Olimpiadi di Fisica in Spagna
-Fase di ARAGON
+$\Rightarrow$ o 735 , 4 max = $\theta$ L'angolo di propagazione rispetto all'asse, $\theta$ , è l'angolo di rifrazione rispetto all'ingresso della luce nel nucleo della fibra, proveniente dall'aria. Poiché l'indice dell'aria è l'unità, sarà soddisfatta l n n $\epsilon$ $\theta$ $\alpha$ cos sen sen nuc max nuc max = = $\Rightarrow$ o 946 , 6 max = $\alpha$ Fig. 4 $\epsilon$ Raggio rifratto Raggio riflesso $\epsilon$ Raggio incidente Raggio incidente Raggio riflesso Fig. 3 Raggio rifratto Fig. 5 Rivestimento Rivestimento Aria Nucleo 33 OLIMPIADE SPAGNOLA DI FISICA FASE D'ARAGONA
 b)
-I raggi che incitano dall'aria sul nucleo con
-0
-=
-$\alpha$
-viaggiano attraverso la fibra con
-0
-=
-$\theta$
-, in parallelo
-L'acciaio e la rivestimento non sono completamente riflessi. Quindi, devono percorrere una distanza
-m
-1000
-0
-=
-= L
-L
-La velocità di diffusione della luce all'interno del nucleo è
-Nuovo
-/n
-c
-v =
-, dove
-m/s
-10
-00
-,3
-8
-$\times$
-=
-c
-es la
-velocità della luce nel vuoto. Quindi, il tempo che i raggi di luce impiegano per attraversare la fibra, per
-0
-=
-$\alpha$
-, es
-c
-n
-L
-v
-L
-t
-Nuovo
-0
-0
-=
-=
-$\Rightarrow$
-s
-887
-,
-4
-0
-$\mu$
-=
-t
-I raggi che incitano dall'aria sul nucleo con
-Max
-$\alpha$
-$\alpha$ =
-viaggiano attraverso la fibra con
-Max
-$\theta$
-$\theta$ =
-, de
-modo che la lunghezza realmente percorso è
-L
-n
-n
-L
-L
-L
-l
-Max
-Max
-rev
-Nuovo
-sen
-cos
-=
-=
-=
-$\epsilon$
-$\theta$
-$\Rightarrow$
-m
-4
-,
-1003
-Max =
-L
-Il tempo di percorrenza della fibra per
-Max
-$\alpha$
-$\alpha$ =
-sarà, quindi,
-0
-rev
-Nuovo
-Nuovo
-Max
-Max
-Max
-t
-n
-n
-c
-n
-L
-v
-L
-t
-=
-=
-=
-$\Rightarrow$
-s
-903
-,
-4
-Max
-$\mu$
-=
-t
+I raggi che incidono dall'aria sul nucleo con 0 = $\alpha$ viaggeranno attraverso la fibra con 0 = $\theta$, parallelamente all'asse y e senza subire riflessioni totali nel rivestimento. Pertanto, devono percorrere una distanza m 1000 0 = = L L La velocità di propagazione della luce all'interno del nucleo è nuc /n c v = , dove m/s 10 00 ,3 8 $\times$ = c è la velocità della luce nel vuoto. Pertanto, il tempo che i raggi di luce impiegheranno a percorrere la fibra, per 0 = $\alpha$, è c n L v L t nuc 0 0 = = $\Rightarrow$ s 887 , 4 0 $\mu$ = t I raggi che incidono dall'aria sul nucleo con max $\alpha$ $\alpha$ = viaggeranno attraverso la fibra con max $\theta$ $\theta$ = , in modo che la lunghezza effettivamente percorsa sia L n n L L L l max max rev nuc sen cos = = = $\epsilon$ $\theta$ $\Rightarrow$ m 4 , 1003 max = L Il tempo di percorrenza attraverso la fibra per max $\alpha$ $\alpha$ = sarà, pertanto, 0 rev nuc nuc max max max t n n c n L v L t = = = $\Rightarrow$ s 903 , 4 max $\mu$ = t
 c)
-Ogni pulso di luce viene trasmesso dalla fibra attraverso raggi corrispondenti a tutto il margine di
-l'ingresso,
-Max
-0
-$\alpha$
-$\alpha \leq$
-$\leq$
-, in modo che la luce che è entrata nella fibra in un certo istante t
-arriva alla fine tra
-0t
-t +
-y
-Max
-t
-t +
-, per un periodo di tempo
-ns
-16
-0
-Max
-$\approx$
-$-$
-=
-$\Delta$
-t
-t
-t
-Come i polsi hanno una durata iniziale
-ns
-5
-0 =
-T
-, all'uscita della fibra saranno molto più larghi,
-con durata
-t
-T
-T
-$\Delta$
-+
-=
-0
-$\Rightarrow$
-ns
-21
-$\approx$
-T
-Inoltre, saranno meno intense, poiché l'energia iniezionata viene distribuita in un intervallo di tempo più lungo.
+Ogni impulso di luce viene trasmesso attraverso la fibra mediante raggi corrispondenti all'intero margine di accettazione all'ingresso, max 0 $\alpha$ $\alpha \leq$ $\leq$, in modo che la luce entrata nella fibra in un certo istante t giunga all'estremità tra 0t t + y max t t +, durante un intervallo di tempo ns 16 0 max $\approx$ $-$ = $\Delta$ t t t Poiché gli impulsi hanno una durata iniziale ns 5 0 = T, all'uscita della fibra saranno molto più larghi, con una durata t T T $\Delta$ + = 0 $\Rightarrow$ ns 21 $\approx$ T Inoltre, saranno meno intensi, poiché l'energia iniettata si distribuisce su un intervallo di tempo maggiore.
 d)
-La minima separazione temporale tra due pulsi consecutivi, per non sovrapporsi nel rilevatore, è
-Proprio T. Questo corrisponde a una frequenza massima di trasmissione di polsi
-T
-f
-1
-Max =
-$\Rightarrow$
-MHz
-47
-Max $\approx$
-f
-Per aumentare
-Max
-f
-è necessario ridurre T , cioè
-t
-$\Delta$.
-(
-)
-rev
-Nuovo
-rev
-Nuovo
-rev
-Nuovo
-0
-0
-Max
-1
-n
-n
-n
-c
-n
-L
-n
-n
-t
-t
-t
-t
-$-$
-=
+La separazione temporale minima tra due impulsi consecutivi, affinché non si sovrappongano nel rilevatore, è esattamente T. Ciò corrisponde a una frequenza massima di trasmissione degli impulsi T f 1 max = $\Rightarrow$ MHz 47 max $\approx$ f Per aumentare max f è necessario ridurre T, cioè t $\Delta$. ( ) rev nuc rev nuc rev nuc 0 0 max 1 n n n c n L n n t t t t $-$ =
 
-$-$
-=
-$-$
-=
-$\Delta$
-Per un dato L, un aumento della frequenza
-Max
-f
-richiede:
-Riduzione del differenziale di indici tra il nucleo e il rivestimento,
-rev
-Nuovo
-n
-n
-$-$
-.
-Nel nostro problema,
-005
-,
-0
-rev
-Nuovo
-=
-$-n$
-n
-. Se, per esempio, la differenza fosse
-001
-0
-rev
-Nuovo
-,
-n
-n
-=
-$-$
-,
-t
-$\Delta$
-si ridurrebbe di un fattore 5 e,
-Max
-f
-aumenterebbe a circa 120 MHz.
-33 Olimpiadi di Fisica in Spagna
-Fase di ARAGON
-Nota: nelle fibre reali la luce non può viaggiare confinata ad ogni angolo
-Max
-$\theta$
-$\theta$ <
-, ma solo per
-I campioni di produzione sono stati rilevati in base alle seguenti indicazioni: Per
-La nostra capacità di comprendere qualitativamente questo fenomeno è sufficiente a porre il problema dal punto di vista di un
-un osservatore che viaggiasse in parallelo all'asse della fibra e con la stessa velocità di avanzamento della luce al
-lungo tale asse. Questo osservatore vedrebbe la luce viaggiare in un percorso rettilineo perpendicolare all'asse e
-La riforma delle linee di controllo delle frontiere nucleare-rivestimento (upward and downward in the
-Figura 1). L'interferenza di queste onde sarebbe costruttiva solo se si soddisfa una condizione di
-tipo di onda stazionaria per la luce nelle dimensioni trasversali del nucleo. Questa condizione porta a
-una quantificazione dei possibili angoli di diffusione della luce rispetto all'asse della f
+$-$ = $-$ = $\Delta$ Pertanto, per una L data, un aumento della frequenza max f richiede: ridurre la differenza di indici tra nucleo e rivestimento, rev nuc n n $-$ . Nel nostro problema, 005 , 0 rev nuc = $-n$ n . Se, per esempio, la differenza fosse 001 0 rev nuc , n n = $-$ , t $\Delta$ si ridurrebbe di un fattore 5 e max f aumenterebbe a circa 120 MHz. 33 OLIMPIADE SPAGNOLA DI FISICA FASE DI ARAGONA Nota: nelle fibre reali la luce non può propagarsi confinata per qualsiasi angolo max $\theta$ $\theta$ < , ma solo per alcuni angoli specifici, corrispondenti ai cosiddetti modi di propagazione della fibra. Per comprendere qualitativamente questo fenomeno, basta affrontare il problema dal punto di vista di un osservatore che viaggiasse parallelamente all'asse della fibra e con la stessa velocità di avanzamento della luce lungo tale asse. Questo osservatore vedrebbe la luce propagarsi lungo una traiettoria rettilinea perpendicolare all'asse e subire riflessioni ripetute ai confini nucleo-rivestimento (verso l'alto e verso il basso nella figura 1). L'interferenza di queste onde sarebbe costruttiva solo quando fosse soddisfatta una condizione di tipo onda stazionaria per la luce nelle dimensioni trasversali del nucleo. Questa condizione porta a una quantizzazione degli angoli possibili di propagazione della luce rispetto all'asse di f
 
 
 <!--fig:start-->
 ![[_attachments/2022 33_oaf_2022_prueba_teorica/2022 33_oaf_2022_prueba_teorica_p7_f4.png]]
-*Sezione trasversale di fibra ottica con angoli*
+*Sezione trasversale della fibra ottica con angoli*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2022 33_oaf_2022_prueba_teorica/2022 33_oaf_2022_prueba_teorica_p7_f5.png]]
-*Tempo di grafico pulso luminoso*
+*Diagramma temporale degli impulsi luminosi*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2022 33_oaf_2022_prueba_teorica/2022 33_oaf_2022_prueba_teorica_p8_f6.png]]
-*Rifrazione luce a interfaccia (n<n') *
+*Rifrazione della luce all'interfaccia (n<n')*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2022 33_oaf_2022_prueba_teorica/2022 33_oaf_2022_prueba_teorica_p8_f7.png]]
-*Riflessione totale a interfaccia (n>n') *
+*Riflessione totale all'interfaccia (n>n')*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2022 33_oaf_2022_prueba_teorica/2022 33_oaf_2022_prueba_teorica_p8_f8.png]]
@@ -3483,7 +2212,7 @@ una quantificazione dei possibili angoli di diffusione della luce rispetto all'a
 **Topic:** [[Geometric Optics]], [[Oscillations & Waves]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1YHxsQLC0x15NRB82OW60QvWvOYRAuOqV/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -3832,3 +2561,7 @@ $\theta$ <
 ![[_attachments/2022 33_oaf_2022_prueba_teorica/2022 33_oaf_2022_prueba_teorica_p8_f8.png]]
 *Total internal reflection in optical fiber*
 <!--fig:end-->
+**Topic:** [[Geometric Optics]], [[Oscillations & Waves]]
+**Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]

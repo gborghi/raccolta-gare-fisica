@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="HKPhO 2021 — Quesito 1" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/3,multidisciplina/mono,object/spring,object/block"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="HKPhO 2021 — Quesito 1" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/3,multidisciplina/mono,object/spring,object/block,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -45,6 +45,7 @@ Una massa $m$ è appesa a una molla senza massa collegata al tetto di un ascenso
 - **(E)** $\omega$ aumenterà o diminuirà a seconda dei valori di $m$ e della costante di molla della molla senza massa.
 
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1rlf1jlUSgNXaAhg3T-vOpjARn4Bib997/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/0bd1138693e75ce148795be1fcbe38f3.pdf)
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -360,7 +361,7 @@ An ice is floating on water in a cup. At the beginning, part of the ice submerge
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -378,7 +379,7 @@ Un ghiaccio galleggia sull'acqua in una tazza. All'inizio, una parte del ghiacci
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 
 
 
@@ -517,7 +518,7 @@ Una particella che scivola su una pista curva (simile alla superficie di una cio
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="HKPhO 2021 — Quesito 12" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/3,multidisciplina/mono,object/rope-string"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="HKPhO 2021 — Quesito 12" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/3,multidisciplina/mono,object/rope-string,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -539,7 +540,7 @@ Consider a pulse with an upward displacement of a half-cosine shape is travellin
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -555,11 +556,12 @@ Considera che un impulso con uno spostamento verso l'alto di forma di mezzo cosi
 - **(E)** Nessuna delle seguenti.
 
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1rlf1jlUSgNXaAhg3T-vOpjARn4Bib997/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/0bd1138693e75ce148795be1fcbe38f3.pdf)
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 
 
 
@@ -589,7 +591,7 @@ A ball of radius $R$ and mass $m$ is put inside a cylindrical shell of the same 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Una sfera di raggio $R$ e massa $m$ viene inserita all'interno di un guscio cilindrico della stessa massa e raggio $2R$. Il sistema è a riposo su una superficie orizzontale senza attrito inizialmente. Quando la palla viene rilasciata all'interno del guscio, si muove lungo il guscio e alla fine si ferma in fondo al guscio. Qual è il spostamento finale $a$ se il guscio si muove dal suo punto di contatto iniziale con la superficie?
+Una sfera di raggio $R$ e massa $m$ viene inserita all'interno di un guscio cilindrica della stessa massa e raggio $2R$. Il sistema è a riposo su una superficie orizzontale senza attrito inizialmente. Quando la palla viene rilasciata all'interno del guscio, si muove lungo il guscio e alla fine si ferma in fondo al guscio. Qual è il spostamento finale $a$ se il guscio si muove dal suo punto di contatto iniziale con la superficie?
 
 ![[_attachments/HKPhO_2021/HKPhO_2021_p9_f2.png]]
 
@@ -646,6 +648,7 @@ Un proiettile viene lanciato a velocità $v$ dal bordo di una scogliera di altez
 - **(E)** Informazioni insufficienti. A seconda dei valori di $h$ e $v$.
 
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1rlf1jlUSgNXaAhg3T-vOpjARn4Bib997/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/0bd1138693e75ce148795be1fcbe38f3.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -676,7 +679,7 @@ A massless rope passes over a frictionless pulley. Particles of mass $m$ and $m 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Pulley (object)|Pulley]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Pulley (object)|Pulley]]
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -692,11 +695,12 @@ Una corda senza massa passa sopra una polla senza attrito. Le particelle di mass
 - **(E)** Aumenta fino all'infinito
 
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1rlf1jlUSgNXaAhg3T-vOpjARn4Bib997/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/0bd1138693e75ce148795be1fcbe38f3.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Pulley (object)|Pulley]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Pulley (object)|Pulley]]
 
 
 
@@ -738,6 +742,7 @@ Se il sistema solare si riduce in modo tale che la distanza media tra la terra e
 - **(E)** $4$ anni
 
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1rlf1jlUSgNXaAhg3T-vOpjARn4Bib997/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/0bd1138693e75ce148795be1fcbe38f3.pdf)
 
 **Topic:** [[Gravitation]]
 **Metodi:** [[Kepler's Laws (metodo)|Kepler's Laws]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
@@ -784,6 +789,7 @@ Un blocco di massa $m$ viene lanciato orizzontalmente su una cuccia curva di mas
 - **(E)** $\dfrac{M}{m+M}\dfrac{v^2}{2g}$
 
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1rlf1jlUSgNXaAhg3T-vOpjARn4Bib997/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/0bd1138693e75ce148795be1fcbe38f3.pdf)
 
 **Topic:** [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -1038,7 +1044,7 @@ Two ropes suspended from the roof at points M and N are joint at point P with a 
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Block (object)|Block]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Block (object)|Block]]
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1058,11 +1064,11 @@ Due corde sospese dal tetto ai punti M e N sono unite al punto P con un angolo r
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Block (object)|Block]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Block (object)|Block]]
 
 
 
-<span class="atom-split" id="q24" data-atom="q24" data-title="HKPhO 2021 — Quesito 24" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/3,multidisciplina/mono,object/sphere,object/spring"></span>
+<span class="atom-split" id="q24" data-atom="q24" data-title="HKPhO 2021 — Quesito 24" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/3,multidisciplina/mono,object/sphere,object/spring,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1088,7 +1094,7 @@ Inside a rigid spherical shell of mass $M = 10\ \mathrm{kg}$, a rigid sphere of 
 
 <div class="qlang-split" data-lang="it"></div>
 
-All'interno di un guscio sferico rigido di massa $M = 10\ \mathrm{kg}$, una sfera rigida di massa $m = 2\ \mathrm{kg}$ è collegata da due molle identiche aventi costante elastica $k = 0.5\ \mathrm{N/m}$, come mostrato nella figura. Qual è la frequenza di risonanza quando si tiene la struttura e la si scuote lateralmente lungo la direzione delle molle?
+All'interno di un guscio sferico rigido di massa $M = 10\ \mathrm{kg}$, una sfera rigida di massa $m = 2\ \mathrm{kg}$ è collegata da due molle identiche aventi costante elastica $k = 0.5\ \mathrm{N/m}$, come mostrato nella figura. Qual è la frequenza di risonanza quando si tiene e scuote la struttura lateralmente lungo la direzione della primavera?
 
 ![[_attachments/HKPhO_2021/HKPhO_2021_p15_f2.png]]
 

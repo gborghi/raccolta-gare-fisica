@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2026 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Onde e Oscillazioni,object/planet"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2026 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Onde e Oscillazioni,object/planet,topic/gravitation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -44,25 +44,17 @@ Correct answer:
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 1 Caduta libera su un esopianeta (problema a scelta multipla)
-(2ª fase della selezione per la IPhO 2022, gruppo di problemi della PhysicsOlympiad - Thomas Hellerl)
+Problema 1: Caduta libera su un esopianeta (problema MC) (2° turno verso l'IPhO 2022, gruppo dei problemi dell'Olimpiade di Fisica - Thomas Hellerl) Sulla superficie di un pianeta extrasolare, in breve esopianeta, il tempo di caduta di un corpo da una piccola altezza $h$, trascurando tutti gli effetti dell'attrito, è esattamente il doppio di quello sulla Terra. Quale delle seguenti affermazioni è compatibile con ciò, supponendo una struttura sfericamente simmetrica dell'esopianeta? L'esopianeta ha . . . A . . . metà della massa della Terra e il doppio del raggio della Terra. B . . . esattamente la massa della Terra e quattro volte il raggio della Terra. C . . . il doppio della massa della Terra e il doppio del raggio della Terra. D . . . quattro volte la massa della Terra e quattro volte il raggio della Terra. Sezione delle risposte: Calcoli e spiegazioni Risposta corretta:
 
-Sulla superficie di un pianeta extrasolare – per brevità esopianeta – il tempo di caduta di un corpo da una piccola altezza $h$, trascurando tutti gli effetti di attrito, è esattamente il doppio rispetto a quello sulla Terra.
-Quale delle seguenti affermazioni è coerente con questo dato, supponendo una struttura sfericamente simmetrica dell'esopianeta?
-
-L'esopianeta ha...
-A ...metà della massa terrestre e il doppio del raggio terrestre.
-B ...esattamente la stessa massa della Terra e quattro volte il suo raggio.
-C ...il doppio della massa terrestre e il doppio del raggio terrestre.
-D ...quattro volte la massa terrestre e quattro volte il raggio terrestre.
-
-Sezione risposta
-Calcoli ed spiegazioni
-Risposta corretta:
+**Topic:** [[Gravitation]], [[Newtonian Mechanics]]
+**Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Planet (object)|Planet]]
+**Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1tG5BAqy-TuNiDM4fbKxWNHu7Xg7FUOdo/view)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2026 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Onde e Oscillazioni,object/pendulum,object/rope-string,object/pulley"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2026 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Onde e Oscillazioni,object/pendulum,object/rope-string,object/pulley,topic/newtonian-mechanics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -89,39 +81,23 @@ Correct answer:
 **Topic:** [[Newtonian Mechanics]], [[Oscillations & Waves]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pendulum (object)|Pendulum]], [[Rope/String (object)|Rope/String]], [[Pulley (object)|Pulley]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Rope-String (object)|Rope/String]], [[Pulley (object)|Pulley]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1tG5BAqy-TuNiDM4fbKxWNHu7Xg7FUOdo/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 2 Pendolo in ascensore (problema MC)
-(II round towards IPhO 2022)
-Due ascensori di masse $m_A$ e $m_B$ con $m_A < m_B$ pendono dalle estremità di una lunga corda che è guidata su una polla fissa.
-La massa della polla e della corda può essere trascurata. In la macchina sinistra appeso un semplice pendolo di
-lunghezza $\ell$. Quando le auto sono a riposo e per piccoli spostamenti,
-il periodo del pendolo è $T$.
-Quando le auto vengono rilasciate, si muovono senza attrito sotto l'influenza della gravità.
-Come deve essere la lunghezza $\ell'$ del pendolo semplice nella carrozza di sinistra
-essere scelto in modo che, dopo il rilascio della macchina, oscilla con il
-Periodo $T$?
-A $\ell' = \dfrac{m_A}{m_B}\,\ell$
-B $\ell' = \dfrac{2\,m_A}{m_A+m_B}\,\ell$
-C $\ell' = \dfrac{2\,m_B}{m_A+m_B}\,\ell$
-D $\ell' = \dfrac{m_B}{m_A}\,\ell$
-Answer section
-Calcoli e spiegazioni
-Corretta risposta:
+Problema 2 Pendolo in un ascensore (problema MC) (2° turno verso l'IPhO 2022) Due cabine di ascensore di masse $m_A$ e $m_B$, con $m_A < m_B$, pendono dalle estremità di una lunga fune che passa sopra una puleggia fissa. La massa della puleggia e quella della fune possono essere trascurate. Nella cabina di sinistra è sospeso un pendolo semplice di lunghezza $\ell$. Quando le cabine sono ferme e per piccoli spostamenti, il periodo del pendolo è $T$. Quando le cabine vengono lasciate andare, si muovono senza attrito sotto l'azione della gravità. Come si deve scegliere la lunghezza $\ell'$ del pendolo semplice nella cabina di sinistra affinché, dopo che la cabina è stata lasciata andare, esso oscilli con periodo $T$? A $\ell' = \dfrac{m_A}{m_B}\,\ell$ B $\ell' = \dfrac{2\,m_A}{m_A+m_B}\,\ell$ C $\ell' = \dfrac{2\,m_B}{m_A+m_B}\,\ell$ D $\ell' = \dfrac{m_B}{m_A}\,\ell$ Sezione risposte Calcoli e spiegazioni Risposta corretta:
 
 **Topic:** [[Newtonian Mechanics]], [[Oscillations & Waves]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pendulum (object)|Pendulum]], [[Rope/String (object)|Rope/String]], [[Pulley (object)|Pulley]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Rope-String (object)|Rope/String]], [[Pulley (object)|Pulley]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1tG5BAqy-TuNiDM4fbKxWNHu7Xg7FUOdo/view)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2026 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Onde e Oscillazioni,object/spring"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2026 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Onde e Oscillazioni,object/spring,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -162,37 +138,17 @@ Correct answer:
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 3 Pendolo con doppia molla (problema a scelta multipla)
-(5 punti)
-(Secondo turno per la IPhO 2023, idea: gruppo dei problemi della PhysicsOlympiad – Thomas Hellerl)
+Problema 3 Pendolo a molle doppie (problema MC) (5 punti) (2° turno verso l'IPhO 2023, idea: gruppo dei problemi dell'Olimpiade di Fisica - Thomas Hellerl) In ciascuno dei due pendoli a molla mostrati nella figura, un corpo di massa $m$ oscilla senza attrito. Tuttavia, le costanti elastiche $D_1$ e $D_2$ delle due molle di Hooke sono diverse. Pertanto, dopo essere stati spostati, i corpi oscillano con frequenze diverse $f_1$ e $f_2$. $m$ $D_1$ $f_1 = 1{,}2$ Hz $m$ $D_2$ $f_2 = 1{,}6$ Hz Qual è la frequenza di oscillazione (frequenza naturale) del sistema mostrato di seguito, in cui le molle sono accoppiate? $m$ $D_1$ $D_2$ $f = ?$ A 1,4 Hz B 2,0 Hz C 2,4 Hz D 2,8 Hz Sezione delle risposte Calcoli e spiegazioni Risposta corretta:
 
-In ciascuno dei due pendoli con molla mostrati nella figura, un corpo di massa $m$ oscilla senza attrito. Tuttavia, le costanti delle molle $D_1$ e $D_2$ dei due sistemi elastici di Hooke sono diverse. Di conseguenza, i corpi, dopo essere stati spostati, oscillano con frequenze diverse
-$f_1$ e $f_2$.
-$m$
-$D_1$
-$f_1 = 1{,}2$ Hz
-$m$
-$D_2$
-$f_2 = 1{,}6$ Hz
-
-Qual è la frequenza di oscillazione (frequenza naturale) del sistema mostrato qui sotto, in cui le molle sono accoppiate?
-$m$
-$D_1$
-$D_2$
-$f = ?$
-
-A 1,4 Hz
-B 2,0 Hz
-C 2,4 Hz
-D 2,8 Hz
-
-Sezione risposta
-Calcoli e spiegazioni
-Risposta corretta:
+**Topic:** [[Oscillations & Waves]]
+**Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Hooke's Law (metodo)|Hooke's Law]], [[Superposition Principle (metodo)|Superposition Principle]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Spring (object)|Spring]]
+**Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1tG5BAqy-TuNiDM4fbKxWNHu7Xg7FUOdo/view)
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="IPhO 2026 — Quesito 4" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Onde e Oscillazioni,object/inductor,object/capacitor"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="IPhO 2026 — Quesito 4" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Onde e Oscillazioni,object/inductor,object/capacitor,topic/circuits,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -230,28 +186,7 @@ Correct answer:
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 4 Circuiti di risonanza (problema MC)
-(II round towards IPhO 2024, problem group of the PhysicsOlympiad - Thomas Hellerl & Rolf Faßbender)
-Un circuito composto da una bobina ideale e da un condensatore ideale è chiamato circuito risonante. I due circuiti elettrici risonanti mostrati sopra, con la stessa inductanza $L$ ma diversi
-capacità $C_i$, oscillazione completamente senza resistenza alle frequenze indicate.
-$C_1$
-$L$
-$f_1 = f$
-$L$
-$C_2$
-$f_2 = \dfrac{4}{3}f$
-Qual è la frequenza di oscillazione $f_{12}$ (frequenza naturale) del seguente sistema accoppiato?
-$L$
-$C_2$
-$C_1$
-$f_{12} = ???$
-A $\dfrac{2}{3}f$
-B $\dfrac{3}{4}f$
-C $\dfrac{4}{5}f$
-D $\dfrac{5}{4}f$
-Answer section
-Calcoli e spiegazioni
-Corretta risposta:
+Problema 4 Circuiti risonanti (problema a scelta multipla) (2° turno verso l'IPhO 2024, gruppo di problemi dell'Olimpiade di Fisica - Thomas Hellerl & Rolf Faßbender) Un circuito costituito da una bobina ideale e da un condensatore ideale è detto circuito risonante. I due circuiti risonanti elettrici mostrati sopra, con la stessa induttanza $L$ ma capacità $C_i$ diverse, oscillano completamente senza resistenza alle frequenze indicate. $C_1$ $L$ $f_1 = f$ $L$ $C_2$ $f_2 = \dfrac{4}{3}f$ Qual è la frequenza di oscillazione $f_{12}$ (frequenza naturale) del seguente sistema accoppiato? $L$ $C_2$ $C_1$ $f_{12} = ???$ A $\dfrac{2}{3}f$ B $\dfrac{3}{4}f$ C $\dfrac{4}{5}f$ D $\dfrac{5}{4}f$ Sezione delle risposte Calcoli e spiegazioni Risposta corretta:
 
 **Topic:** [[Circuits]], [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
@@ -261,7 +196,7 @@ Corretta risposta:
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="IPhO 2026 — Quesito 5" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Onde e Oscillazioni,object/conducting-sphere"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="IPhO 2026 — Quesito 5" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Onde e Oscillazioni,object/conducting-sphere,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -290,19 +225,7 @@ Correct answer:
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 5 Forza di Coulomb (problema MC)
-1o round towards IPhO 2017
-Due sfere di metallo caricate di dimensioni uguali si trovano a una grande distanza l'una dall'altra.
-La carica di una sfera è tre volte più grande di quella dell'altra. La forza che le sfere esercitano l'una sull'altra è $F$. Ora le sfere sono messe in contatto tra loro e poi
-posizionato a una distanza due volte maggiore dell'inizio.
-Cosa c'è ora circa la forza tra loro?
-A $0{,}25\,F$
-B $0{,}33\,F$
-C $0{,}50\,F$
-D La forza rimane la stessa.
-Answer section
-Calcoli e spiegazioni
-Corretta risposta:
+Problema 5 Forza di Coulomb (problema MC) (1° turno verso l'IPhO 2017) Due sfere metalliche cariche di uguali dimensioni si trovano a una distanza molto grande l'una dall'altra. La carica di una sfera è tre volte quella dell'altra. La forza che le sfere esercitano l'una sull'altra è $F$. Ora le sfere vengono messe a contatto e poi posizionate a una distanza doppia rispetto a quella iniziale. Qual è ora, approssimativamente, la forza tra di esse? A $0{,}25\,F$ B $0{,}33\,F$ C $0{,}50\,F$ D La forza rimane la stessa. Sezione delle risposte Calcoli e spiegazioni Risposta corretta:
 
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Conservation Laws (metodo)|Conservation Laws]]
@@ -312,7 +235,7 @@ Corretta risposta:
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="IPhO 2026 — Quesito 6" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Onde e Oscillazioni,object/resistor,object/capacitor,object/inductor"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="IPhO 2026 — Quesito 6" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Onde e Oscillazioni,object/resistor,object/capacitor,object/inductor,topic/circuits,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -372,50 +295,7 @@ Correct answer:
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 6 Circuito alternativo corrente (problema MC)
-(II round towards IPhO 2019, problem group of the PhysicsOlympiad - Stefan Petersen)
-Un resistore con valore di resistenza $R$,
-un condensatore di capacità $C$ e una bobina di induttanza $L$ sono collegati a una fonte di voltaggio alternativo. L'ampiezza della volta alternata
-è $U$ e i componenti possono essere presunti
-Perfetto.
-Il grafico seguente mostra l'amplitude
-$I$ del corrente nel circuito come a
-funzione della frequenza $f$ della sinusoidale volta alternata.
-Quale dei seguenti schemi di circuito rappresenta correttamente
-Il circuito usato?
-100
-200
-300
-400
-50
-100
-150
-200
-$f$ / kHz
-$I$ / mA
-$R$
-$C$
-$L$
-$U$
-A
-$R$
-$L$
-$C$
-$U$
-B
-$L$
-$C$
-$R$
-$U$
-C
-$R$
-$C$
-$L$
-$U$
-D
-Answer section
-Calcoli e spiegazioni
-Corretta risposta:
+Problema 6 Circuito a corrente alternata (problema MC) (2° turno verso l'IPhO 2019, gruppo di problemi dell'Olimpiade di Fisica - Stefan Petersen) Un resistore con valore di resistenza $R$, un condensatore di capacità $C$ e una bobina di induttanza $L$ sono collegati a una sorgente di tensione alternata. L'ampiezza della tensione alternata è $U$ e si può supporre che i componenti siano ideali. Il seguente grafico mostra l'ampiezza $I$ della corrente nel circuito in funzione della frequenza $f$ della tensione alternata sinusoidale. Quale dei seguenti schemi del circuito rappresenta correttamente il circuito utilizzato? 100 200 300 400 50 100 150 200 $f$ / kHz $I$ / mA $R$ $C$ $L$ $U$ A $R$ $L$ $C$ $U$ B $L$ $C$ $R$ $U$ C $R$ $C$ $L$ $U$ D Sezione delle risposte Calcoli e spiegazioni Risposta corretta:
 
 **Topic:** [[Circuits]], [[Oscillations & Waves]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
@@ -425,7 +305,7 @@ Corretta risposta:
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="IPhO 2026 — Quesito 7" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Onde e Oscillazioni,object/gas"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="IPhO 2026 — Quesito 7" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Onde e Oscillazioni,object/gas,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -475,40 +355,7 @@ Correct answer:
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 7 Ciclo termodinamico (problema MC)
-(II round towards IPhO 2019)
-Il gas ideale subisce un processo ciclico. Partendo dallo stato A, è stato riscaldato a
-volume costante a uno stato B, poi si espandono senza un cambiamento di temperatura a uno stato C e finalmente vengono compresse isobaricamente indietro allo stato iniziale A.
-Let $p$, $V$ and $T$ denotano la pressione, il volume e la temperatura del gas.
-Quali dei seguenti grafici rappresentano correttamente il processo ciclico?
-I
-0
-A
-B
-C
-$V$
-$p$
-II
-0
-A
-B
-C
-$p$
-$T$
-III
-0
-A
-B
-C
-$T$
-$V$
-A Only grafici I e II.
-B Only grafici I e III.
-C Only grafici II e III.
-D Tutti e tre i grafici.
-Answer section
-Calcoli e spiegazioni
-Corretta risposta:
+Problema 7 Ciclo termodinamico (problema MC) (2° turno verso l'IPhO 2019) Un gas ideale subisce un processo ciclico. Partendo dallo stato A, per prima cosa viene riscaldato a volume costante fino allo stato B, poi si espande senza variazione di temperatura fino allo stato C e infine viene compresso a pressione costante tornando allo stato iniziale A. Siano $p$, $V$ e $T$ la pressione, il volume e la temperatura del gas. Quali dei seguenti grafici rappresentano correttamente il processo ciclico? I 0 A B C $V$ $p$ II 0 A B C $p$ $T$ III 0 A B C $T$ $V$ A Solo i grafici I e II. B Solo i grafici I e III. C Solo i grafici II e III. D Tutti e tre i grafici. Sezione delle risposte Calcoli e spiegazioni Risposta corretta:
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
@@ -518,7 +365,7 @@ Corretta risposta:
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="IPhO 2026 — Quesito 8" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Onde e Oscillazioni,object/lens"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="IPhO 2026 — Quesito 8" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Onde e Oscillazioni,object/lens,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -557,33 +404,17 @@ Result for the focal length of the lens:
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 8 Immagine spostata (1ª fase della IPhO 2017)
-Una lente sottile produce, come mostrato nella figura, un'immagine di un oggetto.
-Lente
-Oggetto
-Immagine
--5
--4
--3
--2
--1
-0
-1
-2
-3
-4
-5
-Righello
+Problema 8 Immagine spostata (1° turno verso l'IPhO 2017) Una lente sottile produce, come mostrato nella figura, l'immagine di un oggetto. Lente Oggetto Immagine -5 -4 -3 -2 -1 0 1 2 3 4 5 Righello Determina la distanza focale della lente. Usa il righello disegnato come scala a tale scopo. Inoltre, disegna l'immagine risultante quando una seconda lente identica viene posta direttamente dietro la prima. Sezione delle risposte Calcoli e spiegazioni Risultato per la distanza focale della lente:
 
-Determinare la lunghezza focale della lente. Utilizzare il righello disegnato come scala per questo calcolo. Inoltre, disegnare l'immagine risultante quando una seconda lente identica viene posta direttamente dietro la prima.
-
-Sezione delle risposte
-Calcoli e spiegazioni
-Risultato per la lunghezza focale della lente:
+**Topic:** [[Geometric Optics]]
+**Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Ray Tracing (metodo)|Ray Tracing]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Lens (object)|Lens]]
+**Fonte:** [Testo (PDF) — p.19](https://drive.google.com/file/d/1tG5BAqy-TuNiDM4fbKxWNHu7Xg7FUOdo/view)
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="IPhO 2026 — Quesito 9" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Onde e Oscillazioni,object/lens,object/screen"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="IPhO 2026 — Quesito 9" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Onde e Oscillazioni,object/lens,object/screen,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -630,46 +461,17 @@ Result for the shift of the screen:
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 9 Qualche spostamento (primo turno della IPhO 2023, gruppo di problemi della Olimpiade di Fisica)
+Problema 9 In qualche modo spostato (1° turno verso l'IPhO 2023, gruppo di problemi dell'Olimpiade di Fisica) Una sottile lente convergente forma un'immagine nitida di un oggetto situato a $140{,}0$ cm di distanza su uno schermo collocato a $16{,}8$ cm dietro la lente. 9.a) Determinare la lunghezza focale della lente. Ora, come schematizzato nella figura, tra la lente e lo schermo viene posta una lastra di vetro piano-parallela dello spessore di $3{,}0$ cm e con indice di rifrazione $n = 1{,}50$. Per ottenere di nuovo un'immagine nitida sullo schermo, lo schermo viene spostato di una distanza $\Delta b$. ? $3{,}0$ cm $140{,}0$ cm Schermo Lastra di vetro Lente Oggetto Fig. 1. Schizzo dell'assetto, non in scala. 9.b) Spiegare quale effetto produce la lastra di vetro su un raggio di luce che non la colpisce perpendicolarmente. Utilizzare questa osservazione per argomentare se, al fine di ottenere un'immagine nitida, lo schermo debba essere spostato più vicino alla lente o più lontano da essa. 9.c) Determinare il valore $\Delta b$ dello spostamento necessario dello schermo. Per semplicità, si può supporre che nel processo di formazione dell'immagine siano coinvolti solo i raggi parassiali. Sezione delle risposte 9.a) Calcoli e spiegazioni Risultato per la lunghezza focale della lente: 9.b) Calcoli e spiegazioni 9.c) Calcoli e spiegazioni Risultato per lo spostamento dello schermo:
 
-Una lente convergente sottile forma un'immagine nitida di un oggetto posto a $140{,}0$ cm di distanza su uno schermo posizionato a una distanza di $16{,}8$ cm dietro la lente.
-
-9.a) Determinare la lunghezza focale della lente.
-
-Ora, come mostrato in figura, viene inserita tra la lente e lo schermo una piastra di vetro piano-parallela spessa $3{,}0$ cm con indice di rifrazione $n = 1{,}50$. Per ottenere nuovamente un'immagine nitida sullo schermo, lo schermo viene spostato di una distanza $\Delta b$.
-
-?
-$3{,}0$ cm
-$140{,}0$ cm
-Schermo
-Piastra di vetro
-Lente
-Oggetto
-Fig. 1. Schizzo dell’impianto, non in scala.
-
-9.b) Spiegare quale effetto ha la piastra di vetro su un raggio luminoso che non colpisce perpendicolarmente.
-
-Utilizzare questo per argomentare se, al fine di ottenere un'immagine nitida, lo schermo debba essere spostato più vicino alla lente o più lontano da essa.
-
-9.c) Determinare il modulo $\Delta b$ dello spostamento necessario dello schermo.
-
-Per semplicità, si può assumere che nel processo di formazione dell’immagine siano coinvolti solo raggi parassiali.
-
-Sezione delle risposte
-9.a)
-Calcoli e spiegazioni
-Risultato per la lunghezza focale della lente:
-
-9.b)
-Calcoli e spiegazioni
-
-9.c)
-Calcoli e spiegazioni
-Risultato per lo spostamento dello schermo:
+**Topic:** [[Geometric Optics]]
+**Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Lens (object)|Lens]], [[Screen (object)|Screen]]
+**Fonte:** [Testo (PDF) — p.20](https://drive.google.com/file/d/1tG5BAqy-TuNiDM4fbKxWNHu7Xg7FUOdo/view)
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="IPhO 2026 — Quesito 10" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Onde e Oscillazioni,object/photon"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="IPhO 2026 — Quesito 10" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Onde e Oscillazioni,object/photon,topic/special-relativity,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -702,23 +504,7 @@ Result for the duration of the proton's journey in its reference frame:
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 10 Race between photon and proton
-(II round towards IPhO 2019, problem group of the PhysicsOlympiad - Richard Reindl & Thomas Hellerl)
-In una supernova nella galassia di Barnard, una galassia vicina della nostra Via Lattea, un fotone e un protone partono nel viaggio verso la Terra allo stesso tempo. Il protone è registrato 72 ore dopo
-che il fotone. La energia totale del protone è $9{,}38$ TeV $= 9{,}38 \cdot 10^{12}$ eV.
-10. (a) Mostra che l'energia totale del protone è circa 10.000 volte la sua energia restante. (Punto di riferimento)
-10. (b) Calcolare a che distanza dalla Terra si è verificata la supernova. Give your result
-- In anni luce. (5,0 p. d.)
-10.c) Determina quanto tempo il viaggio del protone è durato nel suo frame di riferimento. (punto 2.0)
-Answer section
-10.a)
-Calcoli e spiegazioni
-10.b)
-Calcoli e spiegazioni
-Risultato per la distanza dalla Terra a cui si è verificata la supernova:
-10.c)
-Calcoli e spiegazioni
-Risultato per la durata del viaggio del protone nel suo frame di riferimento:
+Problema 10: Gara tra fotone e protone (2° turno verso l'IPhO 2019, gruppo dei problemi dell'Olimpiade di Fisica - Richard Reindl & Thomas Hellerl) In una supernova nella Galassia di Barnard, una galassia vicina alla nostra Via Lattea, un fotone e un protone partono contemporaneamente verso la Terra. Lì, il protone viene registrato 72 ore dopo il fotone. L'energia totale del protone è $9{,}38$ TeV $= 9{,}38 \cdot 10^{12}$ eV. 10.a) Dimostra che l'energia totale del protone è circa 10.000 volte la sua energia a riposo. (3,0 punti) 10.b) Calcola a quale distanza dalla Terra si è verificata la supernova. Esprimi il risultato in anni luce. (5,0 punti) 10.c) Determina quanto è durato il viaggio del protone nel suo sistema di riferimento. (2,0 punti) Risposta alla sezione 10.a) Calcoli e spiegazioni 10.b) Calcoli e spiegazioni Risultato per la distanza dalla Terra a cui si è verificata la supernova: 10.c) Calcoli e spiegazioni Risultato per la durata del viaggio del protone nel suo sistema di riferimento:
 
 **Topic:** [[Special Relativity]], [[Astrophysics]]
 **Metodi:** [[Relativistic Energy-Momentum (metodo)|Relativistic Energy-Momentum]], [[Lorentz Transformation (metodo)|Lorentz Transformation]], [[Mass-Energy Equivalence (metodo)|Mass-Energy Equivalence]]
@@ -728,7 +514,7 @@ Risultato per la durata del viaggio del protone nel suo frame di riferimento:
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="IPhO 2026 — Quesito 11" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Onde e Oscillazioni,object/atom,object/photon"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="IPhO 2026 — Quesito 11" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Onde e Oscillazioni,object/atom,object/photon,topic/modern-quantum-physics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -775,37 +561,7 @@ Calculations and explanations
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 11 Fondamenti del laser cooling
-(3rd round towards IPhO 2017, based on a problem from IPhO 2009)
-In questo problema è stata studiata la base del raffreddamento di un gas con l'aiuto di laser.
-Per questo, considerate un atomo che si muove con una velocità $v$ in una direzione. Per semplicità, in
-Dopo la discussione ci limitiamo anche a questa dimensione. L'atomo ha due stati di energia interna ed è inizialmente in stato di base. La differenza di energia tra i due stati è
-$h f_0$.
-$v$
-$f_{Ph}$
-Un fascio laser di frequenza $f_{Ph}$ viaggia opposto alla direzione di movimento dell'atomo. Con un
-con una scelta adeguata della frequenza $f_{Ph}$, l'atomo può assorbire un fotone del fascio laser e
-E poi lo emettono spontaneamente. L'emissione allora si verifica con uguale probabilità in
-Oppure contro la direzione del movimento dell'atomo.
-Di seguito, supponiamo che la velocità $v$ sia molto inferiore alla velocità della luce $c$
-e che la quantità di moto dell'atomo è molto più grande della quantità di moto di un singolo fotone.
-11. (a) Determina il cambiamento medio nell'energia cinetica dell'atomo nel laboratorio quando
-Assorbe un fotone e lo emette di nuovo. Quindi calcola il medio
-cambiamento della velocità dell'atomo in un processo simile.
-In laser cooling of atoms, un ulteriore raggio laser è ora usato nella direzione della velocità dell'atomo, i cui fotoni hanno anche la frequenza $f_{Ph}$. A dettaglio
-L'investigazione del meccanismo di raffreddamento è più coinvolta. L'investigazione precedente, tuttavia, consente di
-Per capire il principio di base del raffreddamento laser.
-11.b) Spiegare qualitativamente come l'arrangimento descritto possa essere utilizzato per il raffreddamento, cioè per il rallentamento,
-- Gli atomi. In questo modo, anche indicare se la frequenza $f_{Ph}$ dei fotoni
-deve essere scelto più grande di, più piccolo di, o uguale alla frequenza di eccitazione $f_0$ degli atomi.
-Answer section
-11.a)
-Calcoli e spiegazioni
-11.b)
-Calcoli e spiegazioni (continuato)
-Risultato per i cambiamenti di energia e velocità cinetica:
-11.c)
-Calcoli e spiegazioni
+Problema 11 Fondamenti del raffreddamento laser (3ª tornata verso l'IPhO 2017, basato su un problema dell'IPhO 2009) In questo problema si indaga il principio di base del raffreddamento di un gas con l'ausilio dei laser. A tal fine, si consideri un atomo che si muove con una velocità $v$ in una direzione. Per semplicità, nella discussione che segue ci limiteremo anch'essi a questa unica dimensione. L'atomo ha due stati energetici interni ed è inizialmente nello stato fondamentale. La differenza di energia tra i due stati è $h f_0$. $v$ $f_{Ph}$ Un fascio laser di frequenza $f_{Ph}$ viaggia in direzione opposta a quella del moto dell'atomo. Con una scelta appropriata della frequenza $f_{Ph}$, l'atomo può assorbire un fotone del fascio laser e poi emetterlo spontaneamente. L'emissione avviene quindi con uguale probabilità nella direzione del moto dell'atomo o in direzione opposta. In seguito, si assuma che la velocità $v$ sia molto minore della velocità della luce $c$ e che la quantità di moto dell'atomo sia molto maggiore della quantità di moto di un singolo fotone. 11.a) Determinare la variazione media dell'energia cinetica dell'atomo nel sistema di riferimento del laboratorio quando esso assorbe un fotone e poi lo emette di nuovo. Calcolare inoltre la variazione media della velocità dell'atomo in tale processo. Nel raffreddamento laser degli atomi, si utilizza ora un fascio laser aggiuntivo nella direzione della velocità dell'atomo; i suoi fotoni hanno anch'essi la frequenza $f_{Ph}$. Un'indagine dettagliata del meccanismo di raffreddamento è più complessa. L'indagine precedente, tuttavia, consente di comprendere il principio di base del raffreddamento laser. 11.b) Spiegare qualitativamente come la configurazione descritta possa essere utilizzata per raffreddare, cioè per rallentare, gli atomi. Nel farlo, indicare inoltre se la frequenza $f_{Ph}$ dei fotoni debba essere scelta maggiore, minore o uguale alla frequenza di eccitazione $f_0$ degli atomi. Risposta alla sezione 11.a) Calcoli e spiegazioni 11.b) Calcoli e spiegazioni (continuazione) Risultato per le variazioni dell'energia cinetica e della velocità: 11.c) Calcoli e spiegazioni
 
 **Topic:** [[Modern-Quantum Physics]], [[Oscillations & Waves]]
 **Metodi:** [[Photon Energy Relation (metodo)|Photon Energy Relation]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]]
@@ -815,7 +571,7 @@ Calcoli e spiegazioni
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="IPhO 2026 — Quesito 12" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Onde e Oscillazioni,object/pendulum,object/rope-string"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="IPhO 2026 — Quesito 12" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Onde e Oscillazioni,object/pendulum,object/rope-string,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -896,86 +652,16 @@ Result:
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pendulum (object)|Pendulum]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.26](https://drive.google.com/file/d/1tG5BAqy-TuNiDM4fbKxWNHu7Xg7FUOdo/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 12 PENDULO Semplice
-(Opuscolo di accompagnamento del 1° turno per la 50ª IPhO 2019)
-Da un filo sottile e un peso piccolo, come una vite o una nut,
-Un semplice pendolo può essere costruito. Se l'estensione del peso è molto piccola rispetto alla lunghezza del filo $\ell$, allora per il periodo $T$ del pendolo a piccoli spostamenti
-$$T = 2\pi\sqrt{\dfrac{\ell}{g}}\,.$$
-Qui $g$ indica l'accelerazione gravitazionale sulla Terra. In teoria, il $T^2$ dovrebbe quindi essere un
-funzione lineare della lunghezza del filo $\ell$.
-La tabella seguente presenta i valori dei periodi di oscillazione $T$ misurati in un esperimento,
-insieme al periodo di oscillazione medio $\bar{T}$ e al quadrato di questa quantità.
-Thread length
-Time for 10 oscillation periods
-Valore medio
-$\ell$ / cm
-$10\,T$ / s
-$\bar{T}$ / s
-$\bar{T}^2$ / s$^2$
-67.2
-16.62
-16.87
-15.43
-17.50
-17.61
-1.68
-2.82
-55.5
-15.12
-13.94
-16.18
-15.04
-15.53
-1.51
-2.29
-47.0
-13.79
-12.60
-13.37
-14.41
-14.80
-1.38
-1.90
-34.5
-11.93
-13.02
-10.77
-12.18
-11.72
-1.19
-1.42
-22.0
-9.50
-11.44
-9.24
-9.59
-8.73
-0.97
-0.94
-13.4
-7.91
-6.38
-8.32
-8.91
-7.89
-0.79
-0.62
-Usando un grafico appropriato, controllare se i dati sperimentali si adattano teoricamente
-atteso comportamento, e determinare il valore dell'accelerazione gravitazionale $g$.
-Answer section
-Calcoli e spiegazioni
-Grafico
-Calcoli e spiegazioni (continuato)
-Risultato:
+Problema 12 Pendolo semplice (Opuscolo complementare del 1° turno verso la 50ª IPhO 2019) Con un filo sottile e un piccolo peso, come una vite o un dado, si può costruire un pendolo semplice. Se le dimensioni del peso sono molto piccole rispetto alla lunghezza del filo $\ell$, allora per il periodo $T$ del pendolo a piccole ampiezze $$T = 2\pi\sqrt{\dfrac{\ell}{g}}\,.$$ Qui $g$ indica l'accelerazione di gravità sulla Terra. Teoricamente, $T^2$ dovrebbe quindi essere una funzione lineare della lunghezza del filo $\ell$. La tabella seguente presenta i valori dei periodi di oscillazione $T$ misurati in un esperimento, insieme al periodo di oscillazione medio $\bar{T}$ e al quadrato di questa grandezza. Lunghezza del filo Tempo per 10 periodi di oscillazione Valore medio $\ell$ / cm $10\,T$ / s $\bar{T}$ / s $\bar{T}^2$ / s$^2$ 67.2 16.62 16.87 15.43 17.50 17.61 1.68 2.82 55.5 15.12 13.94 16.18 15.04 15.53 1.51 2.29 47.0 13.79 12.60 13.37 14.41 14.80 1.38 1.90 34.5 11.93 13.02 10.77 12.18 11.72 1.19 1.42 22.0 9.50 11.44 9.24 9.59 8.73 0.97 0.94 13.4 7.91 6.38 8.32 8.91 7.89 0.79 0.62 Utilizzando un grafico appropriato, verificare se i dati sperimentali sono coerenti con il comportamento previsto teoricamente e determinare il valore dell'accelerazione di gravità $g$. Sezione delle risposte Calcoli e spiegazioni Grafico Calcoli e spiegazioni (continuazione) Risultato:
 
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pendulum (object)|Pendulum]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.26](https://drive.google.com/file/d/1tG5BAqy-TuNiDM4fbKxWNHu7Xg7FUOdo/view)

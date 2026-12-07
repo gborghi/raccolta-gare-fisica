@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="BPhO 2010 — Quesito 1" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="BPhO 2010 — Quesito 1" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -56,7 +56,7 @@ Supponendo che il tasso di perdita di energia rimanga costante e che il calore s
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="BPhO 2010 — Quesito 2" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/rope-string"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="BPhO 2010 — Quesito 2" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/rope-string,topic/newtonian-mechanics,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -67,7 +67,7 @@ One end of a rope is fixed to a vertical wall, making an angle of 30° with the 
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1BCPArNma90FHI4NxHm-d5dGkTT-bnp9x/view)
 **Risposta:** **3.53 kg** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
@@ -79,12 +79,13 @@ Un'estremità di una corda è fissata a una parete verticale, facendo un angolo 
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1BCPArNma90FHI4NxHm-d5dGkTT-bnp9x/view)
+**Risposta:** **3.53 kg** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="BPhO 2010 — Quesito 3" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/disk"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="BPhO 2010 — Quesito 3" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/disk,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -111,7 +112,7 @@ Un CD contiene 650 MB (megabyte) di informazioni. Calcolare l'area di un bit sul
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="BPhO 2010 — Quesito 4" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/lens,object/photon"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="BPhO 2010 — Quesito 4" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/lens,object/photon,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -138,7 +139,7 @@ Una fotocamera, con un obiettivo di diametro di 2,0 cm, fotografa una lampada a 
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="BPhO 2010 — Quesito 5" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/resistor"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="BPhO 2010 — Quesito 5" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/resistor,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -163,10 +164,11 @@ Un filamento di tungsteno di 250 W, 230 V ha una resistenza di 20 $\Omega$ a 273
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1BCPArNma90FHI4NxHm-d5dGkTT-bnp9x/view)
+**Risposta:** **2.2×10³ K** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="BPhO 2010 — Quesito 6" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="BPhO 2010 — Quesito 6" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -193,7 +195,7 @@ Un'onda di luce monocromatica di ampiezza $a$ si verifica normalmente su un fogl
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="BPhO 2010 — Quesito 7" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/planet"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="BPhO 2010 — Quesito 7" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/planet,topic/gravitation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -220,7 +222,7 @@ Determinare un'espressione per la velocità di fuga di un corpo di massa $m$ da 
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="BPhO 2010 — Quesito 8" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/mirror"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="BPhO 2010 — Quesito 8" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/mirror,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -245,10 +247,11 @@ Un specchio a piano ruota intorno ad un asse verticale nel suo piano a 35 giri s
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1BCPArNma90FHI4NxHm-d5dGkTT-bnp9x/view)
+**Risposta:** **3.0×10⁸ m/s** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="BPhO 2010 — Quesito 9" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/battery,object/resistor"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="BPhO 2010 — Quesito 9" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/battery,object/resistor,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -287,7 +290,7 @@ Una batteria, con resistenza interna $r$ e emf $E$, guida una corrente di 3,0 A 
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="BPhO 2010 — Quesito 10" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/gas"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="BPhO 2010 — Quesito 10" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/gas,topic/newtonian-mechanics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -322,7 +325,7 @@ Un razzo sta verticalmente sul suo lancio. Prima di accendere la massa del razzo
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="BPhO 2010 — Quesito 11" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/gas"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="BPhO 2010 — Quesito 11" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/gas,topic/kinetic-theory,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -349,7 +352,7 @@ Quali sono le proprietà delle molecole di un gas ideale? In che cosa differisco
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="BPhO 2010 — Quesito 12" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="BPhO 2010 — Quesito 12" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -376,7 +379,7 @@ Una barca può viaggiare a una velocità di 3,0 m s$^{-1}$ su un stagno. Un barc
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="BPhO 2010 — Quesito 13" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/ball,object/rope-string"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="BPhO 2010 — Quesito 13" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/ball,object/rope-string,topic/electrostatics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -391,7 +394,7 @@ A small positively charged ball B, mass $m$, is suspended by an insulating threa
 **Topic:** [[Electrostatics]], [[Newtonian Mechanics]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Ball (object)|Ball]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Ball (object)|Ball]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BCPArNma90FHI4NxHm-d5dGkTT-bnp9x/view)
 
 
@@ -406,12 +409,12 @@ Una piccola palla B carica positivamente, di massa $m$, è sospesa da un filo is
 **Topic:** [[Electrostatics]], [[Newtonian Mechanics]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Ball (object)|Ball]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Ball (object)|Ball]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BCPArNma90FHI4NxHm-d5dGkTT-bnp9x/view)
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="BPhO 2010 — Quesito 14" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/capacitor"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="BPhO 2010 — Quesito 14" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/capacitor,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -458,7 +461,7 @@ V) Determinare la forza tra le piastre del condensatore direttamente o confronta
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="BPhO 2010 — Quesito 15" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/rope-string"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="BPhO 2010 — Quesito 15" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/rope-string,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -469,7 +472,7 @@ A student rotates a whistle, of frequency 256 Hz, at the end of a 1.2 m length o
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1BCPArNma90FHI4NxHm-d5dGkTT-bnp9x/view)
 
 
@@ -480,12 +483,12 @@ Uno studente ruota un fischio, di frequenza 256 Hz, alla fine di una corda lunga
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1BCPArNma90FHI4NxHm-d5dGkTT-bnp9x/view)
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="BPhO 2010 — Quesito 16" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/electron"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="BPhO 2010 — Quesito 16" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/electron,topic/magnetism,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 

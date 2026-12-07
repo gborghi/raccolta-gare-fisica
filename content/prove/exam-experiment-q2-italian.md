@@ -242,203 +242,33 @@ sul supporto superiore situato nel piedistallo (Figura 4).
 **Topic:** [[Elasticity & Materials]], [[Fluid Mechanics]], [[Thermodynamics]]
 **Metodi:** [[Hooke's Law (metodo)|Hooke's Law]], [[Differential Equations (metodo)|Differential Equations]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Graph Linearization (competenza)|Graph Linearization]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Spring (object)|Spring]], [[Mirror (object)|Mirror]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Spring (object)|Spring]], [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1dPAVaRN1NXptPeJXDT1klqOPXB5qmNdl/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-Experiments
-Q2-1
-Italian (Italy)
-Viscoelasticity of a polymer wire (10 points)
-Note: The wire must not be stretched before the start of the experiment!
-Turn on the balance immediately (heating time is about 10 minutes). Do not change the
-the balance sheet.
-Introduction
-When a solid material is subjected to an external force, it deforms. For small force
-The deformation is proportional to the force (Hooke's law) and is reversible, so the material returns
-It's going to be in its original form if you remove the force.
-For a solid, it is appropriate to describe the phenomenon using the concepts of stress and deformation. The stress σ
-is defined as the ratio of the force Fe to the surface S on which it acts, whereas the deformation ε is the
-relative change in length:
-σ= F
-S
-e
-ε= $l-l0$
-l0
-,
-(1)
-where l0 is the final and initial length respectively. In the elasticity range, the stress is simply proportional to the deformation: σ=Eε (Hooke's law) and the proportionality factor, E,
-It's called Young's form.
-The elastic behaviour described by Hooke's law is an approximation valid only for sufficiently small deformations. For larger deformations the variations become gradually irreversible and you enter the plasticity zone, where molecular movements begin to be no longer
-It's like a viscous fluid. In other words, whether in the case of drawing
-In both the compression and the elasticity limits, the material becomes asynchronously fluid.
-Other, of a kind used for the manufacture of textile materials
-Some materials combine elements of an elastic solid with features similar to those of viscous fluids,
-And that's why they're called viscoelastic.
-In viscoelastic materials it is therefore reasonable to consider purely elastic behaviour and viscous additional behaviour separately; this implies that the total effort required to
-The resulting deformation date ε is the sum of a purely elastic term σ0 = E0 ε0 and a
-Viscoelastic term σ1:
-σ= σ0 + σ1
-(2)
-Both stress terms correspond to the same deformation (ε= ε0 = ε1). However, the deformation ε1 corresponding to the viscoelastic term is usually modeled as the sum of a
-a purely elastic deformation, εe
-1 = σ1/E1, and of a purely viscous, εv
-1 (both subject to the
-the same stress σ1 = σe
-1 = σv
-1):
-ε1 = εe
-1 + εv
-1
-(3)
+Experiment Q2-1 Italian (Italy) Viscoelasticity of a Polymer Thread (10 points) Attention: The thread must not be stretched before the experiment begins! Turn on the balance immediately (the warm-up time is about 10 minutes). Do not change the balance settings. Introduction When a solid material is subjected to an external force, it deforms. For forces of small magnitude, the deformation is proportional to the force (Hooke's law) and is reversible; therefore, if the force is removed, the material returns to its original shape. For a solid, it is advisable to describe the phenomenon using the concepts of stress and strain. Stress σ is defined as the ratio of the force F to the surface area S over which it acts, while strain ε is the relative change in length: σ= F S and ε= $l-l0$ l0 , (1) where l0 are respectively the final and initial lengths. Within the elastic range, stress is simply proportional to strain: σ= Eε (Hooke's law), and the proportionality factor, E, is called Young's modulus. The elastic behavior described by Hooke's law is an approximation valid only for sufficiently small deformations. For larger deformations, the changes gradually become irreversible, and the material enters the plastic region, in which molecular motions begin to be no longer constrained, similarly to what happens in a viscous fluid. In other words, whether in tension or in compression, beyond the elastic limit the material becomes asymptotically fluid. Viscoelastic Materials Some materials combine aspects of an elastic solid with characteristics similar to those of viscous fluids and are therefore called viscoelastic. In viscoelastic materials, it is therefore reasonable to consider separately the purely elastic behavior and the additional viscous behavior; this implies that the total stress σ required to produce a given strain ε is the sum of a purely elastic term σ0 = E0 ε0 and a viscoelastic term σ1: σ= σ0 + σ1 (2) Both stress terms correspond to the same strain (ε= ε0 = ε1). However, the strain ε1 corresponding to the viscoelastic term is usually modeled as the sum of a purely elastic strain, εe 1 = σ1/E1, and a purely viscous strain, εv 1 (both subject to the same stress σ1 = σe 1 = σv 1): ε1 = εe 1 + εv 1 (3)
 
-Experiments
-Q2-2
-Italian (Italy)
-In the purely viscous process, a linear relationship is assumed between the stress and the deformation derivative relative to time (similar to that in viscous fluids):
-σ1 = η1
-Dεv
-1
-dt,
-where η1 is the viscosity coefficient.
-This phenomenological model is the so-called standard linear model for solids, and is illustrated in the following table:
-Figure 1: the springs represent the purely elastic components and the cup the purely elastic component
-It's very viscous.
-Figure 1 is shown. Standard linear model for linear viscoelasticity of solids.
-The following report is obtained from the previous equations:
-dε1
-dt= 1
-E1
-dσ1
-dt+ σ1
-η1
-(4)
-Therefore, in the standard linear model for solid viscoelasticity, it is possible to demonstrate that
-σ= E0 ε+ τ1(E0 + E1)dε
-$dt-τ1$
-dσ
-dt
-(5)
-where τ1 = η1/E1. This differential equation shows that the relationship between stress and deformation is not
-It's linear, and that deformation and stress are both, in general, functions of time. To obtain
-ε(t) the σ(t function must be specified and vice versa.
-There are two special cases of practical interest, where either dε/dt=0 or dσ/dt=0, commonly known as stress relaxation condition and slow stretching condition respectively. In the condition
-The material is subjected to a sudden deformation ε which is maintained
+Experiment Q2-2 Italian (Italy) In the purely viscous process, a linear relationship is assumed between stress and the time derivative of strain (analogously to what holds for viscous fluids): σ1 = η1 dεv 1 dt, where η1 is the viscosity coefficient. This phenomenological model is the so-called standard linear model for solids, and it is illustrated in Figure 1: the springs represent the purely elastic components, and the dashpot represents the purely viscous component. Figure 1. Standard linear model for the linear viscoelasticity of solids. From the preceding equations, the following relationship is obtained: dε1 dt= 1 E1 dσ1 dt+ σ1 η1 (4) Therefore, in the standard linear model for the viscoelasticity of solids, it can be shown that σ= E0 ε+ τ1(E0 + E1)dε $dt-τ1$ dσ dt (5) where τ1 = η1/E1. This differential equation shows that the relationship between stress and strain is not linear, and that, in general, both strain and stress are functions of time. To obtain ε(t), the function σ(t) must be specified, and vice versa. There are two special cases of practical interest in which either dε/dt= 0 or dσ/dt= 0, commonly known respectively as the stress relaxation condition and the slow extension condition. In the stress relaxation condition, a sudden strain ε is applied to the material and is maintained
 
-Experiments
-Q2-3
-Italian (Italy)
-It's constant over time, so dε/dt is equal to 0. In this case, the σ(t) function depends therefore only on the
-The viscoelastic parameters of the material and the solution to the equation (5) are:
-σ(t) = ε(E0 + $E1e-t/τ1$)
-(6)
-where t=0 is assumed to be only elastic components contributing to stress and thus σ(t=0) =
-ε(E0+E1). This solution shows that viscoelastic stress decreases exponentially over time, with the
-a time constant τ1.
-Multi-viscoelastic processes
-The standard linear model can be easily extended to many viscoelastic processes, such as
-This is shown in Figure 2.
-Figure two. Generalised model for multiviscoelastic processes.
-Therefore, having regard to the different viscoelastic components,
-σ= σ0 + $\sum$
-k
-σk,
-k= 1, 2, ⋯, N
-(7)
-Where dεk
-dt=
-1
-Ek
-Other
-dt+ σk
-ηke, as above, dε0
-D = d
-dt= dε
-dt.
-The equation (5) can therefore be generalized as follows:
-σ= E0ε+ ηt
-dε
-$dt-\sum$
-k
-τk
-Other
-dt,
-k= 1, 2, ⋯, N
-(8)
-where ηt = $\sum kηk$, and τk = ηk/Ek.
+Experiment Q2-3 Italian (Italy) constant in time, so that dε/dt = 0. In this case, the function σ(t) therefore depends only on the viscoelastic parameters of the material, and the solution of equation (5) is: σ(t) = ε(E0 + $E1e-t/τ1$) (6), where it is assumed that at t = 0 only the elastic components contribute to the stress and therefore σ(t = 0) = ε(E0+E1). This solution shows that the viscoelastic stress decays exponentially with time, with a time constant τ1. Multiviscoelastic processes The standard linear model can be easily extended to the case of many viscoelastic processes, as suggested by Figure 2. Figure 2. Generalized model for multiviscoelastic processes. Thus, considering N different viscoelastic components, σ = σ0 + $\sum$ k σk, k = 1, 2, ⋯, N (7), where dεk/dt = 1/Ek dσk/dt + σk/ηke, as above, and dε0/dt = dεk/dt = dε/dt. Equation (5) can therefore be generalized in this way: σ = E0ε + ηt dε $dt-\sum$ k τk dσk/dt, k = 1, 2, ⋯, N (8), where ηt = $\sum kηk$, and τk = ηk/Ek.
 
-Experiments
-Q2-4
-Italian (Italy)
-Under constant deformation, each viscoelastic stress should still decay exponentially over time, σk= $Ake-t/τke$ would therefore be the solution:
-σ(t) = ε(E0 + $\sum$
-k
-$Eke-t/τk$) ,
-k= 1, 2, ⋯, N
-(9)
-where it is assumed that for t=0 only the elastic components contribute to the total stress and therefore
-σ0 = ε(E0 + $\sum kEk$). The resulting viscoelastic response is obviously nonlinear.
+Experiment Q2-4 Italian (Italy) Under conditions of constant deformation, each viscoelastic stress should still decay exponentially with time; σk= $Ake-t/τke$, so one would have the solution: σ(t) = ε(E0 + $\sum$ k $Eke-t/τk$), k= 1, 2, ⋯, N (9), where it has been assumed that at t= 0 only the elastic components contribute to the total stress and hence σ0 = ε(E0 + $\sum kEk$). The resulting viscoelastic response is evidently nonlinear.
 
-Experiments
-Q2-5
-Italian (Italy)
+Experiment Q2-5 Italian (Italy)
 
-Equipment
-The following equipment is provided for the experiment (Figure 3):
-1. 1 pedestal, with a support system for positioning a laser pointer and other support
-The upper part to hold the strung wire vertically with a constant deformation above the balance;
-2. 1 mass, consisting of a cable cylinder and a screw for attaching the wire;
-3. 1 long wire of thermoplastic polyurethane (TPU) attached to the mass and other screw used for
-hang the wire from the upper support;
-4. 1 short TPU thread attached to a single screw;
-5. 1 laser pointer with the support;
-6. 1 digital balance sheet;
-7. 2 flat mirrors;
-8. 1 timepiece;
-9. 1 reel;
-10. 1 metre of metallic tape;
-11. 1 sheet of A4 paper to be used as a screen;
-12. 1 spring stop to hold the laser in position and to turn it on;
+Equipment: The following equipment is provided for the experiment (Figure 3): 1. 1 pedestal, with a support system for positioning a laser pointer and another upper support for holding the taut string vertically with a constant deformation above the scale; 2. 1 weight, consisting of a hollow cylinder and a screw for securing the string; 3. 1 long thermoplastic polyurethane (TPU) string attached to the weight and to another screw used to hang the string from the upper support; 4. 1 short TPU string secured to a single screw; 5. 1 laser pointer with its associated support; 6. 1 digital scale; 7. 2 plane mirrors; 8. 1 stopwatch; 9. 1 ruler; 10. 1 metal tape measure; 11. 1 A4 sheet of paper to be used as a screen; 12. 1 spring clip for holding the laser in position and for turning it on;
 
-Experiments
-Q2-6
-Italian (Italy)
+Experiment Q2-6 Italian (Italy)
 
-Figure 3 is shown. Equipment for the experimental problem.
+Figure 3. Equipment for the experimental problem.
 
-Experiments
-Q2-7
-Italian (Italy)
-Part A: Strength relaxation measures (1.9 points)
-Please note: the wire must not be stretched before the start of the experiment! If the wire is
-If you are unwittingly stretched, ask for another, but keep in mind that this will require a
-You'll have less time for your experiment.
-Read carefully the instructions in Part D: Data analysis before you start the
-measures, in order to plan how you will conduct the experiment.
+Experiment Q2-7 Italian (Italy) Part A: Stress Relaxation Measurements (1.9 points) Attention: the string must not be stretched before the experiment begins! If, by any chance, the string is accidentally stretched, ask for another one, but keep in mind that this will take some time and, consequently, you will have less time for your experiment. Carefully read the instructions given in "Part D: Data Analysis" before starting the measurements, in order to plan how you will carry out the experiment.
 A.1
-Measure the length of the wire between the heads of the screws when it is not stretched. To obtain the total length of the wire l0, including the length between the screws, add
-5 mm for each screw. Write down the value you measured for
-I0 and its uncertainty.
-0.3pt
+Measure the length of the wire between the screw heads when the wire is not under tension. To obtain the total length of the wire l0, including the length between the screws, add 5 mm for each screw. On the answer sheet, write the value you measured for l0 and its uncertainty. 0.3pt
 A.2
-Measures the total mass weight, P0, in units of gram-force (gf). Remember that
-1 gram-force is the force corresponding to the weight of a mass of 1 gram
-(1 gf = 9.80 $\times 10-3$ N). Write down the measured value on the answer sheet, and an estimate
-of its uncertainty.
-0.3pt
-The experimental observation of the various relaxation components requires the measurement of the stress.
-For a long enough time. In this case, it is sufficient to sample the evolution of the effort
-for about 45 minutes.
-Now you have to do two simultaneous actions: 1 and 2. Read the instructions carefully before you
-I'm going to start.
-Important: if for any reason the experiment is interrupted it cannot be resumed.
-We have to start with another thread. In that case, ask one.
-It shall simultaneously carry out the following two actions:
-1. Holding the weight plate, stretch the wire by fixing the screw fixed at the end
-The upper support in the pedestal (Figure 4).
-2. At the same time, start the
+Measure the total weight of the small mass, P0, in gram-force (gf) units. Remember that 1 gram-force is the force corresponding to the weight of a mass of 1 gram (1 gf = 9.80 $\times 10-3$ N). Write the measured value and an estimate of its uncertainty on the answer sheet. 0.3pt To experimentally observe the various components of relaxation, it is necessary to measure the stress for a sufficiently long time. In this case, it is sufficient to sample the evolution of the stress for about 45 minutes. Now you must carry out two actions simultaneously: 1 and 2. Read the instructions carefully before starting. Important: if, for any reason, the experiment is interrupted, it cannot be resumed. You must start over with another thread. In that case, ask for one. Carry out these two actions simultaneously: 1. While holding the small mass on the scale pan, tension the thread by adjusting the screw fixed at the end onto the upper support located in the base (Figure 4). 2. At the same time, start the
 
 <!--fig:start-->
 **p.2** — Standard linear model of the solid
@@ -446,32 +276,32 @@ The upper support in the pedestal (Figure 4).
 <!--fig:end-->
 
 <!--fig:start-->
-**p.3** — Generalized model of multiviscoelastic processes
+**p.3** — Generalized model for multiviscoelastic processes
 ![[_attachments/exam-experiment-Q2-italian/exam-experiment-Q2-italian_p3_f2.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-The test results shall be presented in accordance with the following formula:
+**p.6** — Equipment for the experimental problem
 ![[_attachments/exam-experiment-Q2-italian/exam-experiment-Q2-italian_p6_f3.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.8**  Hang the wire to the support and start measurements
+**p.8** — Attach the thread to the support and start measurements
 ![[_attachments/exam-experiment-Q2-italian/exam-experiment-Q2-italian_p8_f4.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-The laser is switched on using the spring plug.
+**p.9** — Turn on the laser using the spring clip
 ![[_attachments/exam-experiment-Q2-italian/exam-experiment-Q2-italian_p9_f5.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-The following conditions shall apply:
+**p.10** — Mounting the TPU thread on the fixing screw
 ![[_attachments/exam-experiment-Q2-italian/exam-experiment-Q2-italian_p10_f6.png]]
 <!--fig:end-->
 
 **Topic:** [[Elasticity & Materials]], [[Fluid Mechanics]], [[Thermodynamics]]
 **Metodi:** [[Hooke's Law (metodo)|Hooke's Law]], [[Differential Equations (metodo)|Differential Equations]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Graph Linearization (competenza)|Graph Linearization]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Spring (object)|Spring]], [[Mirror (object)|Mirror]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Spring (object)|Spring]], [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1dPAVaRN1NXptPeJXDT1klqOPXB5qmNdl/view)

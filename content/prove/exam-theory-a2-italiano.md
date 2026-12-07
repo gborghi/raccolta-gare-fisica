@@ -107,76 +107,55 @@ zuppa
 
 <div class="qlang-split" data-lang="en"></div>
 
-**English (United States)**
+**Italian (Italy)**
 
-Theory
-A2-1
-English (United States)
-The physics of a microwave oven – Answer sheet
-Part A: The structure and operation of a magnetron (6.6 points)
-
+Theory A2-1 Italian (Italy) The Physics of a Microwave Oven - Answer Sheet Part A: The Structure and Operation of a Magnetron (6.6 points)
 A.1 (0.4 pt)
+
 $f_\text{est} =$
+A.2 (1.5 pts)
+1. For $\vec{u}(0) = (3E_0/B_0)\,\hat{x}$, we have $\vec{u}_D =$
 
-A.2 (1.5 pt)
-1. For $\vec{u}(0) = (3E_0/B_0)\,\hat{x}$, one obtains $\vec{u}_D =$
-
-2. For $\vec{u}(0) = -(3E_0/B_0)\,\hat{x}$, one obtains $\vec{u}_D =$
+2. For $\vec{u}(0) = -(3E_0/B_0)\,\hat{x}$, we have $\vec{u}_D =$
 
 A.3 (0.4 pt)
+
 $r =$
 
-Theory
-A2-2
-English (United States)
+Theory A2-2 Italian (Italy)
 A.4 (1.2 pt)
-direction toward the anode toward the cathode perpendicular to the radius
-A
-B
-C
-D
-E
-
+point toward the anode, toward the cathode, perpendicular to the ray A B C D E
 A.5 (1.2 pt)
-points the angle decreases the angle increases indeterminate change
-AB
-BC
-CA
-DE
-EF
-DF
+points the angle decreases the angle increases indeterminate variation AB BC CA DE EF DF
 
-Theory
-A2-3
-English (United States)
+Theory A2-3 Italian (Italy)
 A.6 (0.8 pt)
 $\omega_s =$
-
 A.7 (1.1 pt)
-$V_0 =$
 
-Part B: The interaction of microwave radiation with water molecules (3.4 points)
+$V_0 =$ Part B: The Interaction of Microwave Radiation with Water Molecules (3.4 points)
 
-Theory
-A2-4
-English (United States)
+Theory A2-4 Italian (Italy)
 B.1 (0.5 pt)
+
 $\tau(t) =$
+
 $H_i(t) =$
-
 B.2 (0.5 pt)
+
 $\langle H(t)\rangle =$
-
 B.3 (1.1 pt)
+
 $I(z) =$
-
 B.4 (0.6 pt)
+
 $\beta =$
+B.5 (0.7 pts)
+$z_{1/2} =$ material $z_{1/2}$ increases with temp. $z_{1/2}$ decreases with temp. $z_{1/2}$ remains unchanged, watery soup
 
-B.5 (0.7 pt)
-$z_{1/2} =$ material
-$z_{1/2}$ increases with temperature
-$z_{1/2}$ decreases with temperature
-$z_{1/2}$ remains unchanged water soup
-
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/10kT-p8BsyHkFE12sDYnF_I3iMtKHTuIT/view)
+**Topic:** [[Electromagnetism]], [[Magnetism]], [[Oscillations & Waves]]
+**Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1a-H7F9JDdneflKmTw1xWpQyfmmLQnGse/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/10kT-p8BsyHkFE12sDYnF_I3iMtKHTuIT/view)

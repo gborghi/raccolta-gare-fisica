@@ -33,10 +33,15 @@ Marco ha un orologio molto particolare: la lancetta che segna l'ora ruota in sen
 
 **Back to the future**
 
-Marco has a very particular clock: the hand that indicates the hour rotates counterclockwise, while the minute hand rotates normally. If, at a certain instant, the two hands are perfectly overlapping, after how much time will they realign again?
+Marco has a very unusual clock: the hour hand rotates counterclockwise, while the minute hand rotates normally. If, at a given instant, the two hands are perfectly superimposed, how long will it take before they realign?
 
 *Unit of measurement:* s. *Required precision:* 0.5%.
 
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1P-zj6ceZswp7OlBy5G70UjjWvjNOZSGu/view)
 **Answer:** **3.3231×10^3 s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)
 
 
@@ -166,6 +171,10 @@ Antonio wants to throw a rubber ball to Bruno, who lives three floors below him.
 *two parallel walls windows A B C bounce*
 <!--fig:end-->
 
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Conservation of Energy (metodo)|Conservation of Energy]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Ball (object)|Ball]]
 **Answer:** **1.3183×10^1 m/s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)
 
 
@@ -254,6 +263,10 @@ A cylinder with base radius $r$ is placed on two identical cubic blocks with sid
 *cylinder on two cubes at distance d=r*
 <!--fig:end-->
 
+**Topic:** [[Rigid Body Statics]], [[Newtonian Mechanics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Block (object)|Block]]
 **Answer:** **5.7740×10^-1** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)
 
 
@@ -279,7 +292,7 @@ In figura è illustrata una schematizzazione della *fontana di Erone*, dispositi
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Continuity Equation (metodo)|Continuity Equation]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1P-zj6ceZswp7OlBy5G70UjjWvjNOZSGu/view)
 **Risposta:** **4.3595×10^-2 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)
 
@@ -301,9 +314,11 @@ The figure illustrates a schematic representation of *Hero's Fountain*, a device
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Continuity Equation (metodo)|Continuity Equation]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1P-zj6ceZswp7OlBy5G70UjjWvjNOZSGu/view)
 **Answer:** **4.3595×10^-2 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)
+
+
 
 <span class="atom-split" id="q08" data-atom="q08" data-title="GaS 2025 Allenamento Quiz — Problema 8" data-tags="nazione/italia,tipo-gara/squadre,livello/allenamento,difficolta/2,multidisciplina/mono,topic/wave-optics,argomento/meccanica,object/slit,object/screen"></span>
 
@@ -357,6 +372,8 @@ In a laboratory, the double-slit experiment is carried out using a monochromatic
 **Objects:** [[Slit (object)|Slit]], [[Screen (object)|Screen]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1P-zj6ceZswp7OlBy5G70UjjWvjNOZSGu/view)
 **Answer:** **5.9029×10^-7 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)
+
+
 
 <span class="atom-split" id="q09" data-atom="q09" data-title="GaS 2025 Allenamento Quiz — Problema 9" data-tags="nazione/italia,tipo-gara/squadre,livello/allenamento,difficolta/2,multidisciplina/bi,topic/electrostatics,topic/gravitation,argomento/meccanica,object/conducting-sphere"></span>
 
@@ -460,16 +477,16 @@ In un dato sistema di riferimento inerziale, due particelle relativistiche si mu
 
 <div class="qlang-split" data-lang="en"></div>
 
-All in line
+Everyone in a line
 
-In a given inertial reference system, two relativistic particles move in a uniform straight-line motion. The first has speed $0.43\,c$, where $c$ is the speed of light, directed as the axis $y$, while the second moves at speed $0.27\,c$ along an inclined direction of $\phi = 42°$ with respect to the first, as outlined in the figure. What speed should an observer $O'$, moving along the $x$ axis, have so that he can see the two particles moving in parallel lines with each other? Provide the response in units of the speed of light $c$.
+In a given inertial reference frame, two relativistic particles move with uniform rectilinear motion. The first has a velocity of $0.43\,c$, where $c$ is the speed of light and the velocity is directed along the $y$ axis, while the second moves with a velocity of $0.27\,c$ along a direction inclined by $\phi = 42°$ relative to that of the first, as schematically shown in the figure. What velocity should an observer $O'$, moving along the $x$ axis, have in order to be able to see the two particles moving along lines parallel to each other? Provide the answer in units of the speed of light $c$.
 
 
-The measuring unit: * additional dimension. The following information is provided:
+*Unit of measurement:* dimensionless. *Required precision:* 0.5%.
 
 <!--fig:start-->
 ![[_attachments/all_sanvito_2025t/all_sanvito_2025t_p5_f5.png]]
-The speed of the vehicle shall be determined by the following:
+*velocity vectors v1 v2, observer O', x-axis*
 <!--fig:end-->
 
 **Topic:** [[Special Relativity]]
@@ -513,21 +530,27 @@ Dal bocchettone di un pozzo artesiano, avente apertura circolare di raggio $7.5\
 
 <div class="qlang-split" data-lang="en"></div>
 
-**In San Vito**
+In the area of San Vito
 
-From the mouth of an artesian well, having a circular opening of radius $7.5\ \text{mm}$, a water flow with a flow rate of $5.4\ \text{l/min}$ comes out. We want to place under the tap a square-mesh net, with side $6\ \text{mm}$, that does not disturb the water flow, as schematized in the figure. Assuming the air resistance and the viscosity of the water to be negligible, what is the minimum vertical distance that must be between the mouth of the tap and the grid?
+From the mouth of an artesian well, which has a circular opening of radius $7.5\ \text{mm}$, a flow of water with a discharge rate of $5.4\ \text{l/min}$ emerges. We want to place a square-mesh screen, with side length $6\ \text{mm}$, under the tap in such a way that it does not disturb the water flow, as schematically shown in the figure. Assuming that air resistance and water viscosity are negligible, what is the minimum vertical distance that must exist between the tap outlet and the grid?
+
 
 *Unit of measurement:* m. *Required precision:* 0.5%.
 
 <!--fig:start-->
 ![[_attachments/all_sanvito_2025t/all_sanvito_2025t_p6_f6.png]]
-*water jet tap square-mesh net*
+*water jet, tap, network, square meshes*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/all_sanvito_2025t/all_sanvito_2025t_p6_f7.png]]
 *hyperbolic orbit asteroid planet parameter b*
 <!--fig:end-->
 
+**Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
+**Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Continuity Equation (metodo)|Continuity Equation]], [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1P-zj6ceZswp7OlBy5G70UjjWvjNOZSGu/view)
 **Answer:** **5.0336×10^-1 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)
 
 

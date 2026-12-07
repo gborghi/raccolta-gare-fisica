@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="ASOE 2009 — Quesito 1" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="ASOE 2009 — Quesito 1" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -22,11 +22,16 @@ tags:
 Question 1
 A large container ship is coming in to port and must be pushed by a tugboat. While the tug
 and the container ship being pushed are speeding up to cruising speed,
-- **A.** the amount of force with which the tug pushes against the container ship is equal to the amount of force with which the container ship pushes back against the tug.
-- **B.** the amount of force with which the tug pushes against the container ship is smaller than the amount of force with which the container ship pushes back against the tug.
-- **C.** the amount of force with which the tug pushes against the container ship is greater than the amount of force with which the container ship pushes back against the tug.
-- **D.** the tug’s engine is running so the tug pushes against the container ship, but the container ship’s engine is not running so it can’t push back against the tug.
-- **E.** neither the tug nor the container ship exert any force on the other. The container ship is pushed forward simply because it is in the way of the tug.
+(A) the amount of force with which the tug pushes against the container ship is equal to the
+amount of force with which the container ship pushes back against the tug.
+(B) the amount of force with which the tug pushes against the container ship is smaller than
+the amount of force with which the container ship pushes back against the tug.
+(C) the amount of force with which the tug pushes against the container ship is greater than
+the amount of force with which the container ship pushes back against the tug.
+(D) the tug’s engine is running so the tug pushes against the container ship, but the container
+ship’s engine is not running so it can’t push back against the tug.
+(E) neither the tug nor the container ship exert any force on the other. The container ship is
+pushed forward simply because it is in the way of the tug.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -37,12 +42,17 @@ and the container ship being pushed are speeding up to cruising speed,
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 1
-Una grande nave container sta arrivando al porto e deve essere spinta da un rimorchiatore. Mentre il remucchio
-e la nave contenitore che viene spinta si sta accelerando alla velocità di crociera,
-- **A.** la forza con cui il rimorchio spinge contro la nave contenitore è pari alla forza di la forza con cui la nave container spinge contro il rimorchio. b) la forza con cui il rimorchio spinge contro la nave contenitore è inferiore a la forza con cui la nave container spinge contro il rimorchio. C) la forza con cui il remucchio spinge contro la nave contenitore è superiore a la forza con cui la nave container spinge contro il rimorchio.
-- **D.** il motore dei remolchi è in funzione, quindi il remolco spinge contro la nave contenitore, ma il contenitore Il motore della nave non funziona, quindi non può respingere il rimorchio.
-- **E.** né il rimorchio né la nave contenitore esercitano alcuna forza sull'altro. La nave container è Il sistema di trasporto è stato spinto in avanti semplicemente perché si trovava in mezzo al remucchio.
+Domanda 1 Una grande nave portacontainer sta entrando in porto e deve essere spinta da una rimorchiatrice. Mentre la rimorchiatrice e la nave portacontainer spinta stanno accelerando fino a raggiungere la velocità di crociera,
+(A) la forza con cui il rimorchiatore spinge contro la nave portacontainer è uguale alla
+L'entità della forza con cui la nave portacontainer esercita una spinta di reazione contro il rimorchiatore.
+(B) la forza con cui il rimorchiatore spinge contro la nave portacontainer è inferiore a
+L'intensità della forza con cui la nave portacontainer respinge il rimorchiatore.
+(C) l'intensità della forza con cui il rimorchiatore spinge contro la nave portacontainer è maggiore di
+L'intensità della forza con cui la nave portacontainer respinge il rimorchiatore.
+(D) Il motore del rimorchiatore è acceso, perciò il rimorchiatore spinge contro la nave portacontainer, ma il container
+Il motore della nave non è in funzione, quindi non può spingere all'indietro contro il rimorchiatore.
+(E) Né il rimorchiatore né la nave portacontainer esercitano alcuna forza l'uno sull'altra. La nave portacontainer è
+Spinto in avanti semplicemente perché intralcia il rimorchiatore.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -52,7 +62,7 @@ e la nave contenitore che viene spinta si sta accelerando alla velocità di croc
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="ASOE 2009 — Quesito 2" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="ASOE 2009 — Quesito 2" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,topic/newtonian-mechanics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -61,11 +71,16 @@ e la nave contenitore che viene spinta si sta accelerando alla velocità di croc
 Question 2
 A large container ship is coming in to port and must be pushed by a tugboat. After the tug and
 the container ship being pushed have reached a constant cruising speed,
-- **A.** the amount of force with which the tug pushes against the container ship is equal to the amount of force with which the container ship pushes back against the tug.
-- **B.** the amount of force with which the tug pushes against the container ship is smaller than the amount of force with which the container ship pushes back against the tug.
-- **C.** the amount of force with which the tug pushes against the container ship is greater than the amount of force with which the container ship pushes back against the tug.
-- **D.** the tug’s engine is running so the tug pushes against the container ship, but the container ship’s engine is not running so it can’t push back against the tug.
-- **E.** neither the tug nor the container ship exert any force on the other. The container ship is pushed forward simply because it is in the way of the tug.
+(A) the amount of force with which the tug pushes against the container ship is equal to the
+amount of force with which the container ship pushes back against the tug.
+(B) the amount of force with which the tug pushes against the container ship is smaller than
+the amount of force with which the container ship pushes back against the tug.
+(C) the amount of force with which the tug pushes against the container ship is greater than
+the amount of force with which the container ship pushes back against the tug.
+(D) the tug’s engine is running so the tug pushes against the container ship, but the container
+ship’s engine is not running so it can’t push back against the tug.
+(E) neither the tug nor the container ship exert any force on the other. The container ship is
+pushed forward simply because it is in the way of the tug.
 
 If $y = mx + b$ then a plot of $y$ versus $x$ is a straight line with slope $m$. For the next two questions,
 consider the equation
@@ -80,16 +95,19 @@ $$l + l_0 = \frac{2n-1}{4}\,\frac{v_s}{f} .$$
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 2
-Una grande nave container sta arrivando al porto e deve essere spinta da un rimorchiatore. Dopo il traino e
-il container che viene spinto ha raggiunto una velocità di crociera costante,
-- **A.** la forza con cui il rimorchio spinge contro la nave contenitore è pari alla forza di la forza con cui la nave container spinge contro il rimorchio. b) la forza con cui il rimorchio spinge contro la nave contenitore è inferiore a la forza con cui la nave container spinge contro il rimorchio. C) la forza con cui il remucchio spinge contro la nave contenitore è superiore a la forza con cui la nave container spinge contro il rimorchio.
-- **D.** il motore dei remolchi è in funzione, quindi il remolco spinge contro la nave contenitore, ma il contenitore Il motore della nave non funziona, quindi non può respingere il rimorchio.
-- **E.** né il rimorchio né la nave contenitore esercitano alcuna forza sull'altro. La nave container è Il sistema di trasporto è stato spinto in avanti semplicemente perché si trovava in mezzo al remucchio.
+Domanda 2 Una grande nave portacontainer sta entrando in porto e deve essere spinta da una rimorchiatrice. Dopo che la rimorchiatrice e la nave portacontainer spinta hanno raggiunto una velocità di crociera costante,
+(A) la forza con cui il rimorchiatore spinge contro la nave portacontainer è uguale alla
+L'entità della forza con cui la nave portacontainer respinge il rimorchiatore.
+(B) la forza con cui il rimorchiatore spinge contro la nave portacontainer è inferiore a
+L'intensità della forza con cui la nave portacontainer respinge il rimorchiatore.
+(C) la forza con cui il rimorchiatore spinge contro la nave portacontainer è maggiore di
+L'intensità della forza con cui la nave portacontainer respinge il rimorchiatore.
+(D) Il motore del rimorchiatore è acceso, quindi il rimorchiatore spinge contro la nave portacontainer, ma il container
+Il motore della nave non è in funzione, quindi non può spingere in senso contrario rispetto al rimorchiatore.
+(E) Né il rimorchiatore né la nave portacontainer esercitano alcuna forza l'uno sull'altra. La nave portacontainer è
+Spinto in avanti semplicemente perché intralcia il rimorchiatore.
 
-Se $y = mx + b$, allora un tratto di $y$ contro $x$ è una linea retta con pendenza $m$. Per le prossime due domande,
-Considerare l'equazione
-$$l + l_0 = \frac{2n-1}{4}\,\frac{v_s}{f} .$$
+Se $y = mx + b$, allora il grafico di $y$ in funzione di $x$ è una retta con pendenza $m$. Per le prossime due domande, si consideri l'equazione $$l + l_0 = \frac{2n-1}{4}\,\frac{v_s}{f} .$$
 
 **Topic:** [[Newtonian Mechanics]], [[Oscillations & Waves]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -99,7 +117,7 @@ $$l + l_0 = \frac{2n-1}{4}\,\frac{v_s}{f} .$$
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="ASOE 2009 — Quesito 3" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="ASOE 2009 — Quesito 3" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -138,10 +156,11 @@ Le dimensioni superiori sono costanti.
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/134axmjR0GWM6jmtXj5k8U4B-TPqZzMsr/view)
+**Risposta:** **D**
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="ASOE 2009 — Quesito 4" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="ASOE 2009 — Quesito 4" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -182,7 +201,7 @@ Le dimensioni superiori sono costanti.
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="ASOE 2009 — Quesito 5" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="ASOE 2009 — Quesito 5" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,topic/conservation-of-momentum,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -223,10 +242,11 @@ il pollo e il piano di carta subiscono il minor cambiamento di impulso?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/134axmjR0GWM6jmtXj5k8U4B-TPqZzMsr/view)
+**Risposta:** **C**
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="ASOE 2009 — Quesito 6" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/resistor,object/battery"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="ASOE 2009 — Quesito 6" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/resistor,object/battery,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -255,13 +275,7 @@ currents $I_1$, $I_2$ and $I_3$ compare?
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 6
-Qualcuno che analizza un circuito elettrico ottiene le equazioni
-$$10\ \text{V} - I_1(15\ \Omega) - I_3(5\ \Omega) = 0 ,$$
-$$2\ \text{V} - I_1(5\ \Omega) - I_3(7\ \Omega) = 0 ,$$
-$$I_1 + I_3 = I_2 .$$
-Si noti che V è l'unità volti e $\Omega$ è l'unità Ohms. Come si fanno le magnitudini dei tre
-le correnti $I_1$, $I_2$ e $I_3$ si confrontano?
+Domanda 6: qualcuno che analizza un circuito elettrico ottiene le equazioni $$10\ \text{V} - I_1(15\ \Omega) - I_3(5\ \Omega) = 0 ,$$ $$2\ \text{V} - I_1(5\ \Omega) - I_3(7\ \Omega) = 0 ,$$ $$I_1 + I_3 = I_2 .$$. Si noti che V è l'unità di misura volt, e $\Omega$ è l'unità di misura ohm. Come si confrontano tra loro le grandezze delle tre correnti $I_1$, $I_2$ e $I_3$?
 - **A.** $|I_3| > |I_1| > |I_2|$
 - **B.** $|I_2| > |I_3| > |I_1|$
 - **C.** $|I_2| > |I_1| > |I_3|$
@@ -273,10 +287,11 @@ le correnti $I_1$, $I_2$ e $I_3$ si confrontano?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Resistor (object)|Resistor]], [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/134axmjR0GWM6jmtXj5k8U4B-TPqZzMsr/view)
+**Risposta:** **E**
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="ASOE 2009 — Quesito 7" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="ASOE 2009 — Quesito 7" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,topic/wave-optics,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -309,32 +324,23 @@ Which of these statements is/are true?
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 7
-Se guardi attraverso un pezzo di vetro colorato rosso, tutto si vede in sfumature di rosso. Allo stesso modo, se
-se guardi attraverso un pezzo di vetro colorato blu, tutto verrà visto in sfumature di blu. Considerate
-le seguenti dichiarazioni:
-I) Il processo di tintura consente al vetro di assorbire il colore corrispondente, cioè vetro colorato rosso
-assorbe fortemente la luce rossa, facendo sembrare tutto rosso.
-- il processo di tintura consente di assorbire tutti i colori, eccetto il colore corrispondente,
-i.e. il vetro colorato rosso assorbe fortemente il blu e il verde, ma non il rosso.
-(III) Se si accumulano i pezzi di vetro colorati rosso e blu e si guardano attraverso di loro, tutto si rivela
-Sembra piuttosto scuro.
-Quali di queste affermazioni sono/sono vere?
+Domanda 7 Se si guarda attraverso un pezzo di vetro colorato di rosso, tutto appare in tonalità di rosso. Allo stesso modo, se si guarda attraverso un pezzo di vetro colorato di blu, tutto apparirà in tonalità di blu. Si considerino le seguenti affermazioni: (I) Il processo di colorazione fa sì che il vetro assorba il colore corrispondente, cioè il vetro colorato di rosso assorbe fortemente la luce rossa, facendo apparire tutto rosso. (II) Il processo di colorazione fa sì che il vetro assorba tutti i colori tranne il colore corrispondente, cioè il vetro colorato di rosso assorbe fortemente il blu e il verde, ma non il rosso. (III) Se si sovrappongono i pezzi di vetro colorati di rosso e di blu e si guarda attraverso di essi, tutto apparirà piuttosto scuro. Quale o quali di queste affermazioni sono vere?
 - **A.** I e II
 - **B.** I e III
 - **C.** II e III
-- **D.** Solo
-- solo **E.** II
+- **D.** Solo io
+- **E.** Solo II
 
 **Topic:** [[Wave Optics]], [[Geometric Optics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Superposition Principle (metodo)|Superposition Principle]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/134axmjR0GWM6jmtXj5k8U4B-TPqZzMsr/view)
+**Risposta:** **C**
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="ASOE 2009 — Quesito 8" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="ASOE 2009 — Quesito 8" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -347,9 +353,23 @@ Since the plot was unlabeled the teacher has to ask the class if anyone thinks i
 out whose assignment it came from. Even though they won’t get many marks for an unlabeled
 plot five students claim it as their work, making the following statements. To whom does it
 belong?
-- **A.** I plotted the number of birds on the island versus time over many years. The number was constant for the first few years but then decreased greatly over a single year because of a disease. After that the number increased more slowly until eventually it was greater than it had originally been. - **B.** I plotted the height of a swing above the ground against horizontal distance. - **C.** I plotted the volume of water in a jug as I poured out a glass of water, then stopped pouring, then poured another and so on until I had poured four glasses and then filled up the jug from the tap so it had enough water for another four glasses.
-- **D.** I added different masses of compound A to some of compound B so the total initial mass was fixed and measured how much of A was left after they reacted. I plotted the amount of A left against the amount of A I added. When I only added a little A there wasn’t much left at the end, but as I added more the amount left first increased and then decreased before increasing again.
-- **E.** I plotted the temperature of my water and ice mixture versus time. First I had room temperature water, then I added ice and stirred until the mixture reached $0\ ^\circ\text{C}$. It stayed at $0\ ^\circ\text{C}$ until the ice had all melted and then slowly increased back up to room temperature.
+(A) I plotted the number of birds on the island versus time over many years. The number was
+constant for the first few years but then decreased greatly over a single year because of a
+disease. After that the number increased more slowly until eventually it was greater than
+it had originally been.
+- **B.** I plotted the height of a swing above the ground against horizontal distance.
+- **C.** I plotted the volume of water in a jug as I poured out a glass of water, then stopped
+pouring, then poured another and so on until I had poured four glasses and then filled up
+the jug from the tap so it had enough water for another four glasses.
+(D) I added different masses of compound A to some of compound B so the total initial mass
+was fixed and measured how much of A was left after they reacted. I plotted the amount
+of A left against the amount of A I added. When I only added a little A there wasn’t
+much left at the end, but as I added more the amount left first increased and then
+decreased before increasing again.
+(E) I plotted the temperature of my water and ice mixture versus time. First I had room
+temperature water, then I added ice and stirred until the mixture reached $0\ ^\circ\text{C}$. It stayed
+at $0\ ^\circ\text{C}$ until the ice had all melted and then slowly increased back up to room
+temperature.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
@@ -360,16 +380,16 @@ belong?
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 8
-Un insegnante raccoglie progetti scientifici da una classe e scopre che una pagina è caduta. Tutto questo
-contiene questa traccia senza etichette o scale di asse.
-Poiché il complotto non è stato etichettato l'insegnante deve chiedere alla classe se qualcuno pensa che sia il suo lavoro
-- E' stato il mio primo lavoro. Anche se non otterranno molti voti per un non etichettato
-Cinque studenti lo rivendicano come loro lavoro, facendo le seguenti dichiarazioni. A chi è successo ?
-- Che cosa?
-- **A.** Ho tracciato il numero di uccelli sull'isola rispetto al tempo per molti anni. Il numero era La crescita dei prezzi è stata costante per i primi anni, ma è diminuita notevolmente in un solo anno a causa di un aumento del tasso di cambio. - Malattia. Dopo questo il numero è aumentato più lentamente fino a quando alla fine è stato superiore a Era stato originariamente. - **B.** Ho tracciato l'altezza di uno swing sopra il terreno contro la distanza orizzontale. - **C.** Ho tracciato il volume di acqua in un vaso mentre versò un bicchiere d'acqua, poi mi sono fermata versando, poi versando un altro e così via fino a quando non avevo versato quattro bicchieri e poi riempito la ciotola del rubinetto, così che avesse abbastanza acqua per altri quattro bicchieri.
-- **D.** Ho aggiunto diverse masse di composto A a alcune di composto B così la massa iniziale totale La quantità di A rimasta dopo la reazione è stata fissata e misurata. Ho tracciato l'importo di A sinistra rispetto all'importo di A I aggiunto. Quando ho aggiunto solo un piccolo A non c'era E' stato molto meno alla fine, ma quando ho aggiunto di più, la quantità rimasta è aumentata prima e poi diminuito prima di aumentare di nuovo.
-- **E.** Ho tracciato la temperatura della mia miscela di acqua e ghiaccio rispetto al tempo. Prima avevo spazio. l'acqua a temperatura, poi aggiungo ghiaccio e mescolato fino a quando la miscela raggiunge $0\ ^\circ\text{C}$. E' rimasto . a $0\ ^\circ\text{C}$ fino a quando il ghiaccio non si era sciolto e poi lentamente aumentato fino alla stanza temperatura.
+Domanda 8: Un insegnante raccoglie i progetti di scienze di una classe e scopre che una pagina è caduta via. Tutto ciò che contiene è questo grafico, senza etichette sugli assi né scale. Poiché il grafico non era etichettato, l'insegnante deve chiedere alla classe se qualcuno ritiene che sia il proprio, per capire di chi sia il compito da cui proviene. Anche se per un grafico non etichettato non otterranno molti punti, cinque studenti lo rivendicano come proprio lavoro e fanno le seguenti dichiarazioni. A chi appartiene?
+(A) Ho tracciato il grafico del numero di uccelli sull'isola in funzione del tempo, nel corso di molti anni. Il numero era
+Costante per i primi anni, ma poi diminuito notevolmente nell'arco di un solo anno a causa di una malattia. Successivamente, il numero è aumentato più lentamente, finché alla fine non è risultato superiore a quanto era inizialmente.
+- **B.** Ho tracciato il grafico dell'altezza di un'altalena rispetto al suolo in funzione della distanza orizzontale.
+- **C.** Ho tracciato il grafico del volume d'acqua in una brocca mentre versavo un bicchiere d'acqua, poi mi sono fermato
+Versando, poi ho versato un altro bicchiere e così via finché non ho versato quattro bicchieri, e poi ho riempito il bricco dal rubinetto, così c'era abbastanza acqua per altri quattro bicchieri.
+(D) Ho aggiunto masse diverse del composto A ad alcune porzioni del composto B, in modo che la massa iniziale totale
+È stato fissato e si è misurata quanta A era rimasta dopo che avevano reagito. Ho tracciato un grafico della quantità di A rimasta in funzione della quantità di A che avevo aggiunto. Quando aggiungevo solo un po' di A, alla fine non ne restava molta; ma aggiungendone di più, la quantità rimasta dapprima è aumentata e poi è diminuita, prima di aumentare di nuovo.
+(E) Ho tracciato il grafico della temperatura della mia miscela di acqua e ghiaccio in funzione del tempo. Inizialmente avevo spazio
+Temperatura dell'acqua; poi ho aggiunto il ghiaccio e ho mescolato finché il miscuglio non ha raggiunto $0\ ^\circ\text{C}$. È rimasto a $0\ ^\circ\text{C}$ finché tutto il ghiaccio non si è sciolto, dopodiché è aumentato lentamente di nuovo fino alla temperatura ambiente.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
@@ -379,7 +399,7 @@ Cinque studenti lo rivendicano come loro lavoro, facendo le seguenti dichiarazio
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="ASOE 2009 — Quesito 9" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="ASOE 2009 — Quesito 9" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,topic/newtonian-mechanics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -398,11 +418,22 @@ After complaining to her physicist mother, and making her mother observe one of 
 tosses, Delightra is told that it is completely implausible for Gladell to be cheating in this
 manner, as the coin rotates once for each coin-length it moves upwards. Which of the following
 is the best explanation of why?
-- **A.** Although Gladell can flip the coin to the same height each time and accurately judge this height, quantum mechanics tells us that there will be some inherent uncertainty in the coin’s and her hand’s position, and the sum of these is greater than a coin length so the coin may flip an extra time.
-- **B.** Even if Gladell tries to flick the coin exactly the same way each time, the small differences in the initial vertical velocity mean that the height of the toss isn’t accurate to within a coin length, so it might flip an extra time before she catches it.
-- **C.** Because the coin rotates once per coin length, the chaotic eddy currents in the air slow the coin’s spin, so although Gladell can get the position right to within a coin length, the coin may have flipped an extra time.
-- **D.** Although Gladell can flick the coin to the same height within a coin length each time, she cannot measure that constant height to within a coin length and so she can’t calculate where to put her hand.
-- **E.** Even if Gladell flicks the coin to the same height within a coin length each time, she will give it some slight horizontal velocity, so the time for which the coin is in the air changes and it might flip an extra time before she catches it.
+(A) Although Gladell can flip the coin to the same height each time and accurately judge this
+height, quantum mechanics tells us that there will be some inherent uncertainty in the
+coin’s and her hand’s position, and the sum of these is greater than a coin length so the
+coin may flip an extra time.
+(B) Even if Gladell tries to flick the coin exactly the same way each time, the small differences
+in the initial vertical velocity mean that the height of the toss isn’t accurate to within a
+coin length, so it might flip an extra time before she catches it.
+(C) Because the coin rotates once per coin length, the chaotic eddy currents in the air slow
+the coin’s spin, so although Gladell can get the position right to within a coin length, the
+coin may have flipped an extra time.
+(D) Although Gladell can flick the coin to the same height within a coin length each time, she
+cannot measure that constant height to within a coin length and so she can’t calculate
+where to put her hand.
+(E) Even if Gladell flicks the coin to the same height within a coin length each time, she will
+give it some slight horizontal velocity, so the time for which the coin is in the air changes
+and it might flip an extra time before she catches it.
 
 **Topic:** [[Newtonian Mechanics]], [[Oscillations & Waves]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -413,24 +444,17 @@ is the best explanation of why?
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 9
-Delightra e sua sorella Gladell hanno comprato un nuovo libro insieme, e si stanno litigando su chi può
-Leggilo prima. Gladell si offre di lanciare una moneta, ma Delightra è sospettosa perché Gladell sembra
-Ho vinto un sacco di lanci di monete ultimamente. Delightra dice che sei un truffatore.
-Qualunque cosa chiami, sai se prenderlo un po' prima o non per assicurarti che tu
-- Vengono. La tua moneta ruota sempre allo stesso ritmo, e devi sapere esattamente quale posizione
-Capisci. Gladell è indignato e risponde: "Non posso credere che tu pensi che io stia ingannando! Sì, la mia moneta.
-ruota sempre allo stesso ritmo, ma non mi fa essere un truffatore. Sei solo geloso perché
-Sono più fortunato di te!
-Dopo aver lamentato la sua madre fisica, e aver fatto osservare una delle monete di Gladell
-Delightra ha detto che è completamente improbabile che Gladell stia tradendo in questo
-La moneta ruota una volta per ogni lunghezza, si muove verso l'alto. Qual è di seguito indicato:
-e' la migliore spiegazione del perché?
-- **A.** Anche se Gladell può girare la moneta alla stessa altezza ogni volta e giudicare con precisione questo L'altezza, la meccanica quantistica ci dice che ci sarà una certa incertezza intrinseca nel Le monete e la posizione della mano, e la somma di questi è maggiore di una lunghezza di moneta così la La moneta potrebbe essere spinta un'altra volta.
-- **B.** Anche se Gladell cerca di girare la moneta esattamente nello stesso modo ogni volta, le piccole differenze In questo caso, la velocità verticale iniziale significa che l'altezza del lancio non è accurata a lunghezza della moneta, quindi potrebbe girare un tempo in piu' prima che la catturi.
-- **C.** Poiché la moneta ruota una volta per ogni lunghezza, le correnti caotiche nell'aria rallentano la moneta gira, quindi anche se Gladell può ottenere la posizione destra entro una lunghezza della moneta, la La moneta potrebbe aver fatto un tempo in più.
-- **D.** Anche se Gladell può spostare la moneta alla stessa altezza all'interno di una lunghezza di moneta ogni volta, lei non può misurare quella altezza costante entro una lunghezza di moneta e quindi non può calcolare Dove metterla la mano.
-- **E.** Anche se Gladell lancia la moneta alla stessa altezza all'interno di una moneta lunghezza ogni volta, dare una leggera velocità orizzontale, così il tempo per il quale la moneta è in aria cambia E potrebbe cambiare un po' di tempo prima che la catturi.
+Domanda 9: Delightra e sua sorella Gladell hanno comprato insieme un libro nuovo e stanno litigando su chi lo leggerà per prima. Gladell propone di lanciare una moneta, ma Delightra è sospettosa perché ultimamente sembra che Gladell abbia vinto un sacco di lanci di moneta. Delightra dice: «Gladell, sei una baraonda. Qualunque cosa io indovini, tu sai se afferrare la moneta un po' prima oppure no, così da assicurarti la vittoria. La tua moneta gira sempre alla stessa velocità, e tu devi sapere esattamente in quale posizione afferrarla». Gladell è indignata e risponde: «Non posso credere che tu pensi che baro! Sì, la mia moneta gira sempre alla stessa velocità, ma questo non fa di me una baraonda. Sei solo invidiosa perché ho più fortuna di te!». Dopo essersi lamentata con sua madre, che è fisica, e dopo aver fatto osservare a sua madre uno dei lanci di moneta di Gladell, Delightra viene informata che è del tutto implausibile che Gladell bari in questo modo, poiché la moneta compie una rotazione per ogni lunghezza della moneta di cui si sposta verso l'alto. Quale delle seguenti è la migliore spiegazione del perché?
+(A) Sebbene Gladell possa lanciare la moneta alla stessa altezza ogni volta e giudicare con precisione questo
+altezza, la meccanica quantistica ci dice che ci sarà una certa incertezza intrinseca nella posizione della moneta e di quella della sua mano, e la somma di queste incertezze è maggiore di una lunghezza della moneta, quindi la moneta potrebbe capovolgersi un'altra volta.
+(B) Anche se Gladell prova a far schioccare la moneta esattamente nello stesso modo ogni volta, le piccole differenze
+La velocità verticale iniziale fa sì che l'altezza del lancio non sia precisa entro la lunghezza di una moneta, quindi il proiettile potrebbe capovolgersi un'altra volta prima che lei lo afferri.
+(C) Poiché la moneta ruota una volta per ogni sua lunghezza, le caotiche correnti parassite nell'aria la rallentano
+La rotazione della moneta: quindi, sebbene Gladell possa determinare la posizione con un errore non superiore alla lunghezza di una moneta, la moneta potrebbe essersi girata un'altra volta.
+(D) Sebbene Gladell possa far schizzare via la moneta alla stessa altezza, entro un'estensione pari alla lunghezza di una moneta, ogni volta, lei
+Non si può misurare quell'altezza costante con una precisione pari alla lunghezza di una moneta, e quindi lei non può calcolare dove mettere la mano.
+(E) Anche se Gladell lancia la moneta alla stessa altezza, entro un'estensione pari a quella di una moneta, ogni volta, lei sarà
+Conferiscigli una leggera velocità orizzontale, così il tempo in cui la moneta rimane in aria cambierà e potrebbe capovolgersi un'altra volta prima che lei la afferri.
 
 **Topic:** [[Newtonian Mechanics]], [[Oscillations & Waves]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -440,7 +464,7 @@ e' la migliore spiegazione del perché?
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="ASOE 2009 — Quesito 10" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/gas"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="ASOE 2009 — Quesito 10" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/gas,topic/kinetic-theory,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -471,15 +495,7 @@ dimensionally correct?
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 10
-Un'equazione è dimensionalmente corretta se le quantità su entrambi i lati hanno la stessa fisica
-dimensioni, ad esempio: lunghezza (L), massa (M), tempo (T) e combinazioni. Per esempio, la distanza, $d$, è
-una lunghezza e velocità, $v$, è una lunghezza per unità di tempo, quindi $d = vt$ è dimensionalmente corretta se $t$ rappresenta
-- Un tempo. Le equazioni non possono essere corrette fisicamente se non sono corrette dimensionalmente.
-La velocità media $v$ di una particella in un gas ideale dipende solo dalla massa della particella $m$,
-la pressione $P$ e la densità numerica (numero di particelle per unità di volume) $n$ delle particelle in
-Il gas. La pressione ha le dimensioni $M\,L^{-1}\,T^{-2}$. Qual è l'equazione seguente
-Dimensionalmente corretta?
+Domanda 10 Un'equazione è dimensionalmente corretta se le grandezze presenti su entrambi i lati hanno le stesse dimensioni fisiche, ad esempio lunghezza (L), massa (M), tempo (T) e combinazioni di queste. Per esempio, la distanza, $d$, è una lunghezza, e la velocità, $v$, è una lunghezza per unità di tempo; quindi $d = vt$ è dimensionalmente corretta se $t$ rappresenta un tempo. Le equazioni non possono essere fisicamente corrette se non sono dimensionalmente corrette. La velocità media $v$ di una particella in un gas ideale dipende solo dalla massa della particella $m$, dalla pressione $P$ e dalla densità numerica (numero di particelle per unità di volume) $n$ delle particelle nel gas. La pressione ha le dimensioni $M\,L^{-1}\,T^{-2}$. Quale delle seguenti equazioni è dimensionalmente corretta?
 - **A.** $v = \left(\dfrac{nm}{P}\right)^{1/2}$
 - **B.** $v = \dfrac{P}{nm^{2/3}}$
 - **C.** $v = \left(\dfrac{P}{nm}\right)^{1/2}$
@@ -491,10 +507,11 @@ Dimensionalmente corretta?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/134axmjR0GWM6jmtXj5k8U4B-TPqZzMsr/view)
+**Risposta:** **C**
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="ASOE 2009 — Quesito 11" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="ASOE 2009 — Quesito 11" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -531,27 +548,14 @@ of the forces acting on the boy by the size of the arrows you draw to represent 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 11
-Tempo di lavoro: 15 minuti
-Un oggetto solido galleggia nell'acqua se la sua densità media è inferiore a quella dell'acqua. Se la sua media
-La densità è maggiore della densità dell'acqua che affonda. Se la densità media è pari a quella di
-l'acqua non ha forza di rete che agisce su di essa quando è sommersa.
-Un ragazzo che galleggia in una piscina nota che può galleggiare facilmente se tiene il respiro ma
-che mentre respira fuori, non importa quanto lentamente lo faccia, finisce appena sotto l'acqua
-ha finito di esaltare. Se si esalta soffia un flusso di aria diretto verso l'alto
-E' ancora più veloce e finisce più sotto l'acqua e si sta ancora spostando verso il basso.
-il fondo della piscina dopo aver finito di esaltare.
-La differenza tra il volume di aria nei polmoni quando è pieno e vuoto è $V_l$ e ha massa
-$m$. La densità dell'acqua è $\rho_w$ e la densità dell'aria è molto inferiore a quella dell'acqua.
-(a) Disegna un diagramma del corpo libero che mostra le forze che agiscono sul ragazzo quando i polmoni sono vuoti
-dopo aver respiro lentamente. Indicare l'entità delle forze che agiscono sul ragazzo
-dimensioni delle frecce che disegni per rappresentare le forze.
-- **B.** Qual è la densità media del ragazzo quando i polmoni sono vuoti? Spiega la tua risposta.
-- **C.** Qual è la densità media del ragazzo quando i polmoni sono pieni?
-- **D.** Disegna un diagramma del corpo libero del ragazzo mentre si muove verso il basso appena ha finito
-svuotando i polmoni soffiando un flusso veloce di aria verso l'alto. Indicare ancora una volta la grandezza
-delle forze che agiscono sul ragazzo per la dimensione delle frecce che disegni per rappresentare le forze.
-e) Perché il ragazzo finisce più in profondità in questo caso?
+Domanda 11 Tempo suggerito: 15 minuti Un corpo solido galleggia nell'acqua se la sua densità media è inferiore a quella dell'acqua. Se la sua densità media è maggiore della densità dell'acqua, affonda. Se la sua densità media è uguale a quella dell'acqua, allora, quando è immerso, non subisce alcuna forza risultante. Un ragazzo che galleggia in una piscina nota di poter galleggiare facilmente se trattiene il respiro, ma che, quando espira, indipendentemente da quanto lentamente lo faccia, finisce appena sotto la superficie dell'acqua una volta terminata l'espirazione. Se espira soffiando un getto d'aria rapido direttamente verso l'alto, va sott'acqua ancora più presto, finisce più in profondità sott'acqua e, dopo aver terminato l'espirazione, continua a muoversi verso il fondo della piscina. La differenza tra il volume d'aria nei suoi polmoni quando sono pieni e quando sono vuoti è $V_l$, e la sua massa è $m$. La densità dell'acqua è $\rho_w$, e la densità dell'aria è molto inferiore a quella dell'acqua.
+(a) Disegna un diagramma del corpo libero che mostri le forze che agiscono sul ragazzo quando i suoi polmoni sono vuoti.
+dopo aver espirato lentamente. Indica l'entità delle forze che agiscono sul ragazzo in base alle dimensioni delle frecce che tracci per rappresentare le forze.
+- **B.** Qual è la densità media del ragazzo quando i suoi polmoni sono vuoti? Spiega la tua risposta.
+- **C.** Qual è la densità media del ragazzo quando i suoi polmoni sono pieni?
+- **D.** Disegna il diagramma del corpo libero del ragazzo mentre si muove verso il basso subito dopo che ha finito.
+Svuotando i polmoni soffiando un getto d'aria rapido verso l'alto. Indica di nuovo l'entità delle forze che agiscono sul ragazzo mediante le dimensioni delle frecce che tracci per rappresentare le forze.
+(e) Perché in questo caso il ragazzo finisce più in profondità sott'acqua?
 
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
@@ -561,7 +565,7 @@ e) Perché il ragazzo finisce più in profondità in questo caso?
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="ASOE 2009 — Quesito 12" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/cart,object/inclined-plane,object/block"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="ASOE 2009 — Quesito 12" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/cart,object/inclined-plane,object/block,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -603,32 +607,13 @@ make an approximation you must demonstrate that it is valid.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 12
-Tempo di lavoro: 25 minuti
-Ben ha costruito una macchina da giocattoli. Ha lavorato sodo per ridurre la friczione nelle ruote, tanto che
-che può essere considerata trascurabile. Tuttavia, l'auto è soggetta a una forza di trazione $F_d = \kappa v^2$ in cui
-$v$ è la velocità della vettura e $\kappa = 0.030\ \text{kg}\ \text{m}^{-1}$. La massa del veicolo è $m = 2.5\ \text{kg}$ e la sezione trasversale
-area $A = 0.06\ \text{m}^2$. Prendete l'accelerazione dovuta alla gravità come $g = 9.8\ \text{m}\ \text{s}^{-2}$.
-Ben pone l'auto in cima ad una rampa di lunghezza $s = 1.2\ \text{m}$ inclinata ad un angolo $\theta = 30^\circ$ verso il
-- L'orizzontale. La spinge per un tempo $t = 0.25\ \text{s}$ con una forza tale che la forza risultante che agisce sul
-auto è $F_p = 20.0\ \text{N}$. Poi lascia che l'auto scenda la rampa e percorra una pista piatta.
-(a) Considerare l'auto al tempo $t$, quando Ben smette di spingere e trova
-(i) $v_t$, la velocità della vettura e
-(ii) $s_t$, la distanza percorsa dal veicolo.
-b) Trova un'espressione per $v_b$, la velocità dell'auto quando raggiunge la parte inferiore della rampa.
-Disegnare un diagramma del corpo libero dell'auto ti aiuterà. Nota che $v_b$ è approssimativamente
-$4\ \text{m}\ \text{s}^{-1}$.
-(c) Dopo aver rilasciato l'auto, Ben nota che c'è un grande blocco sulla pista, un blocco che si sta
-Distanza $d = 12.5\ \text{m}$ dalla parte inferiore della rampa. Trova $v$, la velocità dell'auto quando si
-- Colpisce il blocco.
-Informazioni utili
-Se l'accelerazione di un corpo, $a$, è correlata alla velocità di $a = kv^2$, la velocità è correlata a
-la posizione, $x$ per $v = le^{kx}$ per una costante, $l$.
-In fisica è spesso utile fare approssimazioni. Questo può semplificare i vostri calcoli, e se
-L'approssimazione che si fa è appropriata, non cambierà significativamente il risultato. Per
-Ad esempio, se sapete che $A = B + C$ e che $C$ è molto, molto più piccolo di $B$, potreste essere
-able to say that $A = B$ and get the same result as you would have using $A = B + C$. Se tu
-- che si deve dimostrare che è valida.
+Domanda 12 Tempo suggerito: 25 minuti Ben ha costruito un'automobilina giocattolo. Ha lavorato sodo per ridurre l'attrito nelle ruote, al punto che quest'ultimo può essere considerato trascurabile. L'automobilina è tuttavia sottoposta a una forza di resistenza dell'aria $F_d = \kappa v^2$, dove $v$ è la velocità dell'automobilina e $\kappa = 0.030\ \text{kg}\ \text{m}^{-1}$. L'automobilina ha massa $m = 2.5\ \text{kg}$ e area della sezione trasversale $A = 0.06\ \text{m}^2$. Si assuma che l'accelerazione di gravità sia $g = 9.8\ \text{m}\ \text{s}^{-2}$. Ben posiziona l'automobilina in cima a una rampa di lunghezza $s = 1.2\ \text{m}$, inclinata di un angolo $\theta = 30^\circ$ rispetto all'orizzontale. La spinge per un tempo $t = 0.25\ \text{s}$ con una forza tale che la forza risultante agente sull'automobilina sia $F_p = 20.0\ \text{N}$. Poi lascia che l'automobilina scenda lungo la rampa e prosegua su un binario pianeggiante.
+(a) Si consideri l'auto al tempo $t$, quando Ben smette di spingere e si trova
+(i) $v_t$, la velocità dell'auto e (ii) $s_t$, la distanza percorsa dall'auto.
+(b) Trova un'espressione per $v_b$, la velocità dell'auto quando raggiunge il fondo della rampa.
+Disegnare un diagramma del corpo libero dell'auto ti sarà d'aiuto. Nota che $v_b$ è approssimativamente $4\ \text{m}\ \text{s}^{-1}$.
+(c) Dopo che ha lasciato andare l'auto, Ben nota che c'è un grosso blocco sulla pista, un
+Distanza $d = 12.5\ \text{m}$ dal fondo della rampa. Determina $v$, la velocità dell'auto nel momento in cui colpisce il blocco. Informazioni utili: se l'accelerazione di un corpo, $a$, è legata alla velocità da $a = kv^2$, la velocità è legata alla posizione, $x$, da $v = le^{kx}$, per una certa costante, $l$. In fisica spesso è utile fare delle approssimazioni. Ciò può semplificare i calcoli e, se l'approssimazione adottata è appropriata, non modificherà in modo apprezzabile il risultato. Per esempio, se sai che $A = B + C$ e che $C$ è molto, molto più piccolo di $B$, potresti riuscire a dire che $A = B$ e ottenere lo stesso risultato che avresti ottenuto usando $A = B + C$. Se fai un'approssimazione, devi dimostrare che è valida.
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
@@ -638,7 +623,7 @@ able to say that $A = B$ and get the same result as you would have using $A = B 
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="ASOE 2009 — Quesito 13" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/pendulum"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="ASOE 2009 — Quesito 13" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/pendulum,topic/oscillations-e-waves,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -679,31 +664,11 @@ it is different.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 13
-Tempo di lavoro: 15 minuti
-Elizabeth vuole trovare la forza del campo gravitazionale nella sua camera da letto usando un pendolo. Il
-L'equazione che userà presuppone che il pendolo sia costituito da una corda senza massa attaccata a una
-finisce ad un punto fisso e all'altro ad una massa puntaria, cioè una massa che non ha volume. Anche
-presuppone che l'angolo tra la corda e la verticale sia sempre piccolo.
-Prende una nastro di capelli, lunga circa 20 cm, lo misura con un righello e poi le lega una estremità
-spazzola per capelli. Si rende conto che non ha abbastanza mani per fare l'esperimento da sola,
-Quindi chiede a sua sorella Claire di tenere l'altra estremità del nastro. Elizabeth chiede a Claire di riposarsi
-il braccio su una custodia per assicurarsi che tenga il nastro molto ferma. Questo forma Elizabeths
-pendolo.
-Elizabeth tira il pennello di capelli a lato e conta che passa quattro libri spessi mentre tira
-it. Poi lo rilascia e lo lascia svolgere. Lei prende il cellulare e usa l'orologio
-- E' il momento di mettere il pendolo. Moltiplica dieci periodi invece di uno perché pensa che questo sarà
-- Più accurata. Guarda per vedere quando il pendolo raggiunge il quarto libro perché è
-Si muove molto lentamente qui, cosi' ha piu' tempo per premere il pulsante del suo telefono.
-Pensando che ottenga un risultato migliore se prende più dati e traccia un grafico, ripete il
-sperimentare con nastri di lunghezza diversa, tirando oltre gli stessi quattro libri spessi prima
-- E' che ogni volta la lasci andare.
-(a) Considerate il metodo sperimentale di Elizabeth. Cosa ha fatto che potrebbe aver causato danni
-ha influenzato i suoi risultati? Suggerire una semplice modifica all'esperimento che potrebbe risolvere
-ogni problema.
-b) Estimare l'incertezza percentuale nella lunghezza di un nastro da 20 cm e di un nastro da 1 m
-- Il nastro che utilizza il metodo originale di Elizabeth. Ripetere la stima del metodo rivisto, se
-- E' diverso.
+Domanda 13 Tempo suggerito: 15 minuti Elizabeth vuole determinare l'intensità del campo gravitazionale nella sua camera da letto usando un pendolo. L'equazione che userà presuppone che il pendolo sia costituito da un filo privo di massa, fissato a un'estremità a un punto fisso e all'altra estremità a una massa puntiforme, cioè una massa priva di volume. Presuppone inoltre che l'angolo tra il filo e la verticale sia sempre piccolo. Prende un nastro per capelli lungo circa 20 cm, lo misura con un righello e poi lega un'estremità al proprio spazzolino per capelli. Si rende conto di non avere abbastanza mani per fare l'esperimento da sola, così chiede a sua sorella Claire di tenere l'altra estremità del nastro. Elizabeth chiede a Claire di appoggiare il braccio a una libreria per assicurarsi che tenga il nastro ben fermo. Questo costituisce il pendolo di Elizabeth. Elizabeth tira di lato lo spazzolino per capelli e conta che, mentre lo tira, esso superi quattro libri spessi. Poi lo lascia andare e lo lascia oscillare. Prende il proprio cellulare e usa il cronometro integrato per misurare il tempo del pendolo. Misura il tempo di dieci periodi invece di uno, perché pensa che così sarà più preciso. Osserva per vedere quando il pendolo raggiunge il quarto libro, poiché in quel punto si muove molto lentamente e quindi ha più tempo per premere il pulsante sul telefono. Pensando che otterrà un risultato migliore se raccoglierà più dati e traccerà un grafico, ripete l'esperimento con nastri di lunghezze diverse, tirando ogni volta il nastro oltre gli stessi quattro libri spessi prima di lasciarlo andare.
+(a) Considera il metodo sperimentale di Elizabeth. Cosa ha fatto lei che avrebbe potuto avere effetti negativi
+Ha influenzato i suoi risultati? Suggerisci una modifica semplice all'esperimento che potrebbe risolvere ciascun problema.
+(b) Stimare l'incertezza percentuale sulla lunghezza per un nastro di 20 cm e per uno di 1 m.
+nastro utilizzando il metodo originale di Elizabeth. Ripeti la stima per il tuo metodo rivisto, se è diverso.
 
 **Topic:** [[Oscillations & Waves]], [[Gravitation]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Error Propagation (metodo)|Error Propagation]]
@@ -713,7 +678,7 @@ b) Estimare l'incertezza percentuale nella lunghezza di un nastro da 20 cm e di 
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="ASOE 2009 — Quesito 14" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/tank-container"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="ASOE 2009 — Quesito 14" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/tank-container,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -845,144 +810,40 @@ X, in $\text{kJ}\ \text{kg}^{-1}$.
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/134axmjR0GWM6jmtXj5k8U4B-TPqZzMsr/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 14
-Tempo di lavoro: 30 minuti
-Joseph vuole misurare il calore latente della vaporizzazione della sostanza X, che è la quantità di
-energia necessaria per unità di massa per trasformare la sostanza X da liquido in gas al punto di ebollizione. He
-inizia mettendo circa 200 ml di liquido X in una tazza su una caldaie combinata e
-- La scala. Inserisce un termometro, accende la placca a $t = 0$ min e registra i liquidi
-temperatura e massa combinata del liquido, del calice e del termometro ogni minuto.
-Dopo 24 minuti, non c'è più liquido nella tazza. I risultati di Joseph sono riportati nella tabella
-- Qui sotto.
-Tempo (min)
-0
-1
-2
-3
-4
-5
-6
-7
-8
-Temperatura ($^\circ$C)
-24
-25
-28
-37
-50
-64
-77
-90
-102
-Massa (g)
-310
-310
-310
-310
-310
-310
-310
-310
-310
-Tempo (min)
-9
-10
-11
-12
-13
-14
-15
-16
-17
-Temperatura ($^\circ$C)
-113
-124
-134
-143
-152
-158
-160
-160
-159
-Massa (g)
-310
-310
-307
-307
-305
-302
-288
-264
-241
-Tempo (min)
-18
-19
-20
-21
-22
-23
-24
-Temperatura ($^\circ$C)
-160
-160
-160
-161
-160
-161
--
-Massa (g)
-214
-190
-165
-138
-110
-79
-69
-Joseph nota che la temperatura aumenta a velocità diverse a temperature diverse. To
-mostrare questa variazione, traccia la differenza tra due successive misurazioni di temperatura
-diviso per il tempo tra di loro, cioè il tasso di variazione della temperatura, rispetto al
-la temperatura al primo di questi tempi di misurazione. Il suo grafico (grafico 1) è mostrato sopra il
-pagina, insieme a un grafico (grafico 2) della temperatura del liquido in funzione del tempo.
-(a) Spiega la forma del grafico 1 fornendo le ragioni dell'aumento iniziale,
-il calo su un ampio intervallo di temperature e la forte diminuzione vicino a $160\ ^\circ\text{C}$. (Signore: grafico 2
-(per esempio, la definizione di un'area di riferimento può essere utilizzata per la definizione di una regione di riferimento, che può essere utilizzata per interpretare le regioni della grafica 1.)
-b) Tracciando un grafico appropriato, si trova la velocità media di bollio del liquido X, in
+Domanda 14 Tempo suggerito: 30 minuti Joseph vuole misurare il calore latente di vaporizzazione della sostanza X, che è la quantità di energia necessaria per unità di massa per trasformare la sostanza X da liquida a gassosa al suo punto di ebollizione. Inizia versando circa 200 mL di liquido X in un becher posto su una piastra riscaldante combinata con una bilancia. Inserisce un termometro, accende la piastra riscaldante dopo $t = 0$ min e registra ogni minuto la temperatura del liquido nonché la massa complessiva del liquido, del becher e del termometro. Dopo 24 minuti, nel becher non c'è più liquido. I risultati di Joseph sono riportati nella tabella seguente. Tempo (min) 0 1 2 3 4 5 6 7 8 Temperatura ($^\circ$°C) 24 25 28 37 50 64 77 90 102 Massa (g) 310 310 310 310 310 310 310 310 310 Tempo (min) 9 10 11 12 13 14 15 16 17 Temperatura ($^\circ$°C) 113 124 134 143 152 158 160 160 159 Massa (g) 310 310 307 307 305 302 288 264 241 Tempo (min) 18 19 20 21 22 23 24 Temperatura ($^\circ$°C) 160 160 160 161 160 161 Massa (g) 214 190 165 138 110 79 69 Joseph osserva che la temperatura aumenta con velocità diverse a temperature diverse. Per mostrare questa variazione, traccia il grafico della differenza tra due misurazioni successive della temperatura divisa per l'intervallo di tempo tra di esse, cioè la velocità di variazione della temperatura, in funzione della temperatura al primo dei due istanti di misurazione. Il suo grafico (Grafico 1) è riportato nella pagina a fianco, insieme a un grafico (Grafico 2) della temperatura del liquido in funzione del tempo.
+(a) Spiega la forma del Grafico 1, fornendo le ragioni dell'aumento iniziale, del graduale
+Decrescono in un ampio intervallo di temperature e subiscono una marcata diminuzione vicino a $160\ ^\circ\text{C}$. (Suggerimento: il Grafico 2 potrebbe aiutarti a interpretare le regioni del Grafico 1.)
+(b) Tracciando un grafico appropriato, determina il tasso medio con cui il liquido X bolle, in
 $\text{kg}\ \text{min}^{-1}$.
-(c) In un esperimento precedente, Joseph ha misurato la capacità termico specifica del liquido X per
-$2.19\ \text{kJ}\ \text{kg}^{-1}\ \text{K}^{-1}$. Ciò significa che ci vuole 2,19 kJ di energia per aumentare la temperatura di 1 °C.
-kg di liquido X per 1 K (equivalente a $1\ ^\circ\text{C}$).
-- Selezionare il punto del grafico 1 che fornisce la maggior quantità di informazioni sul tasso di
-il calore viene trasferito al liquido al punto di ebollizione. Spiegami come hai scelto questo.
-Il punto di vista e il motivo per cui è il più appropriato.
-(ii) Sfruttando le informazioni di cui sopra e la risposta alla parte (i), si può trovare che la potenza è
-trasferito al liquido X in modo fervente, in $\text{kJ}\ \text{min}^{-1}$.
-(d) Usando le risposte alle parti precedenti, trovare il calore latente della vaporizzazione della sostanza
+(c) In un esperimento precedente, Joseph ha misurato la capacità termica specifica del liquido X risultando pari a
+$2.19\ \text{kJ}\ \text{kg}^{-1}\ \text{K}^{-1}$. Ciò significa che occorrono 2,19 kJ di energia per aumentare di 1 K la temperatura di 1 kg di liquido X (il che equivale a $1\ ^\circ\text{C}$). (i) Scegli sul Grafico 1 il punto che fornisce le maggiori informazioni sulla velocità con cui il calore viene trasferito al liquido al suo punto di ebollizione. Spiega come hai scelto questo punto e perché è il più appropriato. (ii) Utilizzando le informazioni di cui sopra e la tua risposta alla parte (i), determina la potenza trasferita al liquido X mentre bolle, in $\text{kJ}\ \text{min}^{-1}$.
+(d) Utilizzando le risposte alle parti precedenti, determina il calore latente di vaporizzazione della sostanza.
 X, in $\text{kJ}\ \text{kg}^{-1}$.
 
 <!--fig:start-->
 ![[_attachments/2009-asoe-physics-exam/2009-asoe-physics-exam_p11_f1.png]]
-*dT/dt vs temperatura liquido X *
+*dT/dt vs temperatura del liquido X*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2009-asoe-physics-exam/2009-asoe-physics-exam_p11_f2.png]]
-*temperatura liquida X vs tempo *
+*temperatura del liquido X rispetto al tempo*
 <!--fig:end-->
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/134axmjR0GWM6jmtXj5k8U4B-TPqZzMsr/view)
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="ASOE 2009 — Quesito 15" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/electron,object/nucleus,object/point-charge"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="ASOE 2009 — Quesito 15" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/electron,object/nucleus,object/point-charge,topic/electrostatics,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1035,43 +896,13 @@ evidence of collusion or other academic dishonesty. Markers’ decisions are fin
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 15
-Tempo di lavoro: 20 minuti
-L'intensità, potenza per unità di superficie, della luce che cade su una superficie in tre dimensioni può essere
-che viene da una fonte di luce in tutte le direzioni. Il totale
-la potenza della luce che cade su una determinata superficie è proporzionale al numero di raggi che colpiscono quella superficie
-superficie. L'intensità di un certo punto è quindi proporzionale alla densità dei raggi, o come
-molti raggi passano attraverso una determinata area. Numero totale di raggi che usciranno dalla fonte del punto
-Dipende solo dalla potenza totale emessa da tale fonte.
-Una delle conseguenze di questo è che l'intensità dovuta a una singola fonte di punto è inversa
-proporzionale al quadrato della distanza dalla fonte,
-$$I \propto P_0\,\frac{1}{r^2} , \quad (1)$$
-in cui $P_0$ è la potenza emessa dalla fonte. Questo perché al raggio $r$, un numero costante di
-I raggi devono essere distribuiti su una superficie di $4\pi r^2$ (la superficie della sfera di raggio $r$), dando un
-densità dei raggi proporzionale a $P_0/(4\pi r^2)$.
-(a) Come dipenderebbe l'intensità dalla distanza in un universo con solo due dimensioni spaziali,
-Come un foglio di carta? Spiega la tua risposta.
-Questo concetto funziona per alcune altre quantità fisiche, come le linee di campo elettrico. Lo stesso
-si applicano argomenti; la forza del campo elettrico a causa di una carica di un singolo punto è inversa
-proporzionale al quadrato della distanza dalla carica $Q$. La forza elettrostatica su un
-l'oggetto con carica $q$ a causa del campo elettrico di una carica puntaria $Q$ è
-$$F = \frac{qQ}{4\pi\varepsilon_0 r^2} , \quad (2)$$
-in cui $\varepsilon_0$ è una costante. Le cariche del segno opposto attirano, e le cariche dello stesso segno respingono uno
-- Un altro.
-b) Un oggetto si muoverà in movimento circolare uniforme solo se una forza centripeta (cioè una forza
-La circolazione si svolge in direzione del centro del cerchio. La dimensione di questa forza deve essere
-$$F = \frac{mv^2}{R} , \quad (3)$$
-se $m$ è la massa dell'oggetto, $v$ è la sua velocità e $R$ è il raggio del cerchio.
-Se un elettrone di massa $m_e$ e carica $-e$ orbita intorno a un nucleo di elio con carica $2e$ al
-Il raggio $R$, qual sarà la velocità orbitale dell'orbita? Supponiamo che l'orbita sia circolare.
-(c) Se due elettroni orbitano intorno al nucleo di elio, ancora a raggio $R$, la loro velocità orbitale sarà
-essere più grande o più piccolo di quello di un singolo elettrone in orbita? Spiega la tua risposta.
-L'integrità della concorrenza
-Per garantire l'integrità del concorso e identificare studenti eccezionali,
-gli organizzatori del concorso si riserva il diritto di riesaminare o squalificare qualsiasi
-prima di determinare un premio o un premio, se esiste
-prova di collusione o di altra disonestà accademica. Le decisioni sui marcatori sono definitive.
-© Australian Science Innovations Incorporated ABN 81 731 558 309
+Domanda 15 Tempo suggerito: 20 minuti L'intensità, ovvero la potenza per unità di area, della luce che incide su una superficie in tre dimensioni può essere compresa considerando i raggi luminosi che provengono da una sorgente puntiforme in tutte le direzioni. La potenza totale della luce che incide su una data superficie è proporzionale al numero di raggi che colpiscono quella superficie. Pertanto, l'intensità in un certo punto è proporzionale alla densità dei raggi, ovvero al numero di raggi che attraversano una data area. Il numero totale di raggi che escono dalla sorgente puntiforme dipende solo dalla potenza totale emessa da tale sorgente. Una delle conseguenze di ciò è che l'intensità dovuta a una singola sorgente puntiforme è inversamente proporzionale al quadrato della distanza dalla sorgente, $$I \propto P_0\,\frac{1}{r^2} , \quad (1)$$, dove $P_0$ è la potenza emessa dalla sorgente. Ciò avviene perché, a raggio $r$, un numero costante di raggi deve essere distribuito su un'area di $4\pi r^2$ (l'area superficiale della sfera di raggio $r$), il che determina una densità di raggi proporzionale a $P_0/(4\pi r^2)$.
+(a) Come dipenderebbe l'intensità dalla distanza in un universo con sole due dimensioni spaziali,
+Come un foglio di carta? Spiega la tua risposta. Questo concetto vale per alcune altre grandezze fisiche, come le linee di campo elettrico. Valgono gli stessi argomenti; l'intensità del campo elettrico dovuto a una singola carica puntiforme è inversamente proporzionale al quadrato della distanza dalla carica $Q$. La forza elettrostatica che agisce su un oggetto di carica $q$ a causa del campo elettrico di una carica puntiforme $Q$ è $$F = \frac{qQ}{4\pi\varepsilon_0 r^2} , \quad (2)$$, dove $\varepsilon_0$ è una costante. Le cariche di segno opposto si attraggono, mentre le cariche dello stesso segno si respingono a vicenda.
+(b) Un oggetto si muoverà di moto circolare uniforme solo se una forza centripeta (ossia una forza
+Viene applicata una forza diretta verso il centro del cerchio. L'intensità di questa forza deve essere $$F = \frac{mv^2}{R} , \quad (3)$$, dove $m$ è la massa dell'oggetto, $v$ è la sua velocità e $R$ è il raggio del cerchio. Se un elettrone di massa $m_e$ e carica $-e$ orbita attorno a un nucleo di elio di carica $2e$ a un raggio di $R$, quale sarà la velocità orbitale dell'orbita? Si assuma che l'orbita sia circolare.
+(c) Se due elettroni orbitano attorno al nucleo dell'elio, ancora a un raggio di $R$, la loro velocità orbitale sarà
+Sarà più grande o più piccolo di quello di un singolo elettrone in orbita? Spiega la tua risposta. Integrità della competizione Per garantire l'integrità della competizione e identificare gli studenti meritevoli, gli organizzatori della competizione si riservano il diritto di riesaminare o squalificare qualsiasi studente o gruppo di studenti prima di determinare un voto o un premio, qualora vi siano prove di collusione o di altra disonestà accademica. Le decisioni dei correttori sono definitive. © Australian Science Innovations Incorporated ABN 81 731 558 309
 
 **Topic:** [[Electrostatics]], [[Geometric Optics]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Symmetry Argument (metodo)|Symmetry Argument]]

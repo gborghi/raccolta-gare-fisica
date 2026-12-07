@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="USA 2013 — Quesito 1" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/pipe-tube"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="USA 2013 — Quesito 1" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/pipe-tube,topic/thermodynamics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -41,40 +41,40 @@ Find $\Delta T_f$ in terms of the other given parameters.
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Differential Equations (metodo)|Differential Equations]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1k4DPOOrds9haH9csM49w2HGJD7Z7hSn7/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-La domanda A1
+**Domanda A1**
 
-Il flusso di calore attraverso un materiale può essere descritto mediante la conducibilità termica $\kappa$. Se le due facce di una lastra di materiale con conducibilità termico $\kappa$, superficie $A$ e spessore $d$ sono tenute a temperature diverse di $\Delta T$, la potenza termico $P$ trasferita attraverso la lastra è
+Il flusso di calore attraverso un materiale può essere descritto tramite la conducibilità termica $\kappa$. Se le due facce di una lastra di materiale con conducibilità termica $\kappa$, area $A$ e spessore $d$ vengono mantenute a temperature che differiscono di $\Delta T$, la potenza termica $P$ trasferita attraverso la lastra è
 
 $$P = \kappa A \frac{\Delta T}{d}$$
 
-Lo scambio di calore è un dispositivo che trasmette il calore tra un fluido caldo e un fluido freddo; sono comuni nelle applicazioni industriali come centrali elettriche e sistemi di riscaldamento. L'eschangitore di calore mostrato di seguito è costituito da due tubi rettangolari di lunghezza $l$, larghezza $w$ e altezza $h$. I tubi sono separati da una parete di metallo di spessore $d$ e di conduttività termica $\kappa$. Originariamente il fluido caldo scorre attraverso il tubo inferiore a una velocità $v$ da destra a sinistra, e originariamente il fluido freddo scorre attraverso il tubo superiore nella direzione opposta (da sinistra a destra) alla stessa velocità. La capacità termico per unità di volume di entrambi i fluidi è $c$.
+Uno scambiatore di calore è un dispositivo che trasferisce calore tra un fluido caldo e un fluido freddo; tali dispositivi sono comuni nelle applicazioni industriali, come le centrali elettriche e i sistemi di riscaldamento. Lo scambiatore di calore mostrato di seguito è costituito da due tubi rettangolari di lunghezza $l$, larghezza $w$ e altezza $h$. I tubi sono separati da una parete metallica dello spessore $d$ e con conducibilità termica $\kappa$. Inizialmente, il fluido caldo scorre attraverso il tubo inferiore a una velocità $v$ da destra verso sinistra, mentre inizialmente il fluido freddo scorre attraverso il tubo superiore nella direzione opposta (da sinistra verso destra) alla stessa velocità. La capacità termica per unità di volume di entrambi i fluidi è $c$.
 
-Il liquido caldo entra nello scambiatore di calore ad una temperatura superiore a quella del liquido freddo; la differenza tra le temperature dei liquidi che entrano è $\Delta T_i$. Quando i fluidi usciranno dallo scambiatore di calore, la differenza è stata ridotta a $\Delta T_f$. (È possibile che il fluido uscente, originariamente freddo, abbia una temperatura superiore a quella del fluido uscente originariamente caldo, nel qual caso $\Delta T_f < 0$.)
+Il fluido caldo entra nello scambiatore di calore a una temperatura superiore a quella del fluido freddo; la differenza tra le temperature dei fluidi in ingresso è $\Delta T_i$. Quando i fluidi escono dallo scambiatore di calore, la differenza è stata ridotta a $\Delta T_f$. (È possibile che il fluido in uscita, originariamente freddo, abbia una temperatura superiore a quella del fluido in uscita, originariamente caldo; in tal caso, $\Delta T_f < 0$.)
 
-Supponiamo che la temperatura di ciascun tubo dipenda solo dalla posizione longitudinale e consideriamo il trasferimento di calore solo a causa della conduzione nel metallo e a causa del movimento a granellamento del fluido. Secondo le ipotesi di questo problema, mentre la temperatura di ogni fluido varia lungo la lunghezza dello scambio, la differenza di temperatura attraverso la parete è la stessa ovunque. Non devi provarlo.
+Si assuma che la temperatura in ciascun tubo dipenda solo dalla posizione lungo l'asse longitudinale, e si consideri il trasferimento di calore dovuto unicamente alla conduzione nel metallo e al movimento di massa del fluido. Nelle ipotesi di questo problema, mentre la temperatura di ciascun fluido varia lungo la lunghezza dello scambiatore, la differenza di temperatura attraverso la parete è la stessa ovunque. Non è necessario dimostrarlo.
 
-Trova $\Delta T_f$ in termini di altri parametri dati.
+Determina $\Delta T_f$ in funzione degli altri parametri forniti.
 
 <!--fig:start-->
 ![[_attachments/2013 Semifinal/2013 Semifinal_p3_f1.png]]
-*Sezione trasversale dello scambio di calore a flusso contrario*
+*Sezione trasversale dello scambiatore di calore a controcorrente*
 <!--fig:end-->
 
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Differential Equations (metodo)|Differential Equations]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1k4DPOOrds9haH9csM49w2HGJD7Z7hSn7/view)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="USA 2013 — Quesito 2" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/inclined-plane"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="USA 2013 — Quesito 2" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/inclined-plane,topic/rotational-dynamics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -121,7 +121,7 @@ b. Espressioni derivate per l'accelerazione lineare dell'oggetto lungo la rampa 
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="USA 2013 — Quesito 3" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/particle-beam"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="USA 2013 — Quesito 3" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/particle-beam,topic/magnetism,topic/special-relativity,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -180,7 +180,7 @@ $$\gamma = \frac{1}{\sqrt{1 - v^2/c^2}}$$
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="USA 2013 — Quesito 4" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/tank-container"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="USA 2013 — Quesito 4" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/tank-container,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -202,7 +202,7 @@ Water has a density of 1.00 g/mL; the density of air is negligible, as are surfa
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1k4DPOOrds9haH9csM49w2HGJD7Z7hSn7/view)
 **Risposta:** **0.77 g/mL**
 
@@ -225,12 +225,13 @@ L'acqua ha una densità di 1,00 g/ml; la densità dell'aria è trascurabile, com
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1k4DPOOrds9haH9csM49w2HGJD7Z7hSn7/view)
+**Risposta:** **0.77 g/mL**
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="USA 2013 — Quesito 5" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/cart,object/wheel"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="USA 2013 — Quesito 5" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/cart,object/wheel,topic/conservation-of-energy,topic/newtonian-mechanics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -270,29 +271,29 @@ b. Answer the previous questions for the upwind case.
 
 <div class="qlang-split" data-lang="it"></div>
 
-La domanda B1
+**Domanda B1**
 
-Sotto è il Blackbird, un veicolo costruito nel 2009.
+Qui sotto è mostrato il Blackbird, un veicolo costruito nel 2009.
 
-Non c'è fonte di energia immagazzinata come una batteria o un motore a benzina; tutta la potenza utilizzata per muovere l'auto viene dal vento. L'unico meccanismo importante dell'auto è una casella di ingranaggi che può trasferire potenza tra le ruote e l'elica.
+Non c'è alcuna fonte di energia immagazzinata, come una batteria o un motore a benzina; tutta l'energia impiegata per far muovere l'auto proviene dal vento. L'unico meccanismo importante nell'auto è un cambio che può trasferire la potenza tra le ruote e l'elica.
 
-Il Blackbird fu spinto sia direttamente verso il vento che verso l'alto, come mostrato di seguito. In ogni caso la macchina rimase esattamente parallela (o antiparallel) al vento senza girare. Le prove sono state effettuate su terreno piatto, con vento stabile e uniforme, e sono state continuate abbastanza a lungo da raggiungere lo stato di stabilità.
+Il Blackbird è stato spinto sia direttamente a valle del vento sia direttamente a monte del vento, come mostrato di seguito. In entrambi i casi, l'auto è rimasta esattamente parallela (o antiparallela) al vento senza virare. I test sono stati condotti su terreno pianeggiante, con vento costante e uniforme, e sono proseguiti abbastanza a lungo da raggiungere lo stato stazionario.
 
-a. Considerate prima il vento a bassa più veloce del vento.
+a. Si consideri innanzitutto il caso in cui, con vento a favore, la velocità è superiore a quella del vento.
 
-- La mozione è davvero possibile come si dice? Se no, offri una breve spiegazione!
-- Se il movimento è possibile, la potenza viene trasferita dalla ecrina alle ruote o viceversa?
-- Se il movimento è possibile, quale velocità di terra si raggiunge? Per questa domanda, supponiamo che quando si trasferisce potenza in entrambe le direzioni tra l'elica e le ruote, si perda una frazione $\eta$ del lavoro utile; lasciamo che la velocità del vento sia $v_w$. Lasciare perdere tutte le altre perdite di energia.
+- Il moto è davvero possibile come si afferma? In caso contrario, fornisci una breve spiegazione!
+- Se il movimento è possibile, la potenza viene trasferita dall'elica alle ruote o viceversa?
+- Se il moto è possibile, quale velocità al suolo si raggiunge? Per questa domanda, si supponga che, quando si trasferisce potenza in entrambe le direzioni tra l'elica e le ruote, venga persa una frazione $\eta$ del lavoro utile; si ponga la velocità del vento pari a $v_w$. Si trascurino tutte le altre perdite di energia.
 
-b. Rispondi alle domande precedenti per il caso di vento.
+b. Rispondi alle domande precedenti per il caso a vento contrario.
 
 <!--fig:start-->
 ![[_attachments/2013 Semifinal/2013 Semifinal_p7_f3.png]]
-Foto di veicolo a motore eolico Blackbird
+*Foto del veicolo a energia eolica Blackbird*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2013 Semifinal/2013 Semifinal_p7_f4.png]]
-*Diagrammi di guida a vento verso il basso e verso l'alto*
+*Diagrammi di guida sottovento e sopravento*
 <!--fig:end-->
 
 **Topic:** [[Conservation of Energy]], [[Newtonian Mechanics]], [[Fluid Mechanics]]
@@ -303,7 +304,7 @@ Foto di veicolo a motore eolico Blackbird
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="USA 2013 — Quesito 6" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/rod,object/capacitor,object/solenoid,object/disk"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="USA 2013 — Quesito 6" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/rod,object/capacitor,object/solenoid,object/disk,topic/electromagnetism,topic/electrostatics,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -356,9 +357,9 @@ $$\vec{S} = \frac{1}{\mu_0} \vec{E} \times \vec{B}$$
 
 In ogni parte di questo problema, l'ultima sottoparte ti chiede di verificare che il tasso di trasferimento di energia sia conforme alla formula per il vettore di Poynting. Pertanto, non è opportuno utilizzare la formula per il vettore di Poynting prima dell'ultima sottoparte!
 
-a. Una lunga asta cilindrica isolante ha un raggio $R$ e una densità di carica di volume uniforme $\rho$. Un campo elettrico esterno uniforme $E$ esiste nella direzione del suo asse. L'asta si muove nella direzione del suo asse a velocità $v$.
+a. Una lunga asta cilindrica isolante ha un raggio $R$ e una densità di carica di volume uniforme $\rho$. Un campo elettrico esterno uniforme $E$ esiste nella direzione del suo asse. La canna si muove nella direzione del suo asse a velocità $v$.
 
-   i. Qual è la potenza per unità di lunghezza $P$ fornita all'asta?
+   i. Qual è la potenza per unità di lunghezza $P$ fornita alla asta?
    ii. Qual è il campo magnetico $B$ sulla superficie dell'asta? Disegna la direzione su un diagramma.
 iii. Calcolare il vettore di Poynting, disegnare la sua direzione su un diagramma e verificare che sia conforme al tasso di trasferimento di energia.
 

@@ -45,25 +45,10 @@ Valore del rapporto carica-massa in Coulomb su chilogrammo
 
 <div class="qlang-split" data-lang="en"></div>
 
-IPhO 2000
-Country Student No. Question No. PageNo Total No.
-Of pages
+IPhO 2000 Country Student No. Question No. PageNo Total No. Of pages ANSWER SHEET: PROBLEM NO. 2 2.a [3 points] Expression for the electron charge-to-mass ratio: 2.b [1.5 points] Exposed region (write A or B) 2.c [2 points] Maximum value of the particle's energy in eV 2.d [3.5 points] Expression for the quantity plotted on the horizontal axis (x) Expression for the quantity plotted on the vertical y-axis (y) Value of the charge-to-mass ratio in coulombs per kilogram
 
-ANSWER SHEET: PROBLEM N.2
-2.a
-[3 points]
-Expression for the electron's charge-to-mass ratio:
-
-2.b
-[1.5 points]
-Exposed region (write A or B)
-
-2.c
-[2 points]
-Maximum value of the particle's energy in eV
-
-2.d
-[3.5 points]
-Expression for the quantity plotted on the horizontal axis (x)
-Expression for the quantity plotted on the vertical axis (y)
-Value of the charge-to-mass ratio in Coulomb per kilogram
+**Topic:** [[Electromagnetism]], [[Electrostatics]], [[Modern-Quantum Physics]]
+**Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Electric Potential Method (metodo)|Electric Potential Method]]
+**Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Electron (object)|Electron]], [[Point Charge (object)|Point Charge]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1ALPKm-vqFL-jF3TFjGZ2yqzCkA_u-V3E/view)

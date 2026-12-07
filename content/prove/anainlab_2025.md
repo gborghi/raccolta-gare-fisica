@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Anacleto 2025 Nazionale Sperimentale — Problema 1" data-tags="kg/prova,nazione/italia,comp/anacleto,cluster/Meccanica"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Anacleto 2025 Nazionale Sperimentale — Problema 1" data-tags="kg/prova,nazione/italia,comp/anacleto,cluster/Meccanica,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -40,7 +40,7 @@ With what mass configuration (referring to the heights $h$ of the disks/squares 
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Anacleto 2025 Nazionale Sperimentale — Problema 2" data-tags="kg/prova,nazione/italia,comp/anacleto,cluster/Meccanica"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Anacleto 2025 Nazionale Sperimentale — Problema 2" data-tags="kg/prova,nazione/italia,comp/anacleto,cluster/Meccanica,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -67,7 +67,7 @@ Describe the results you have obtained for the stability of the tower as the hei
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Anacleto 2025 Nazionale Sperimentale — Problema 3" data-tags="kg/prova,nazione/italia,comp/anacleto,cluster/Meccanica"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Anacleto 2025 Nazionale Sperimentale — Problema 3" data-tags="kg/prova,nazione/italia,comp/anacleto,cluster/Meccanica,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -94,7 +94,7 @@ What do the two curves have in common (fall angle in $h$ for the two materials) 
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Anacleto 2025 Nazionale Sperimentale — Problema 4" data-tags="kg/prova,nazione/italia,comp/anacleto,cluster/Meccanica"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Anacleto 2025 Nazionale Sperimentale — Problema 4" data-tags="kg/prova,nazione/italia,comp/anacleto,cluster/Meccanica,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -111,7 +111,7 @@ Dal vostro grafico determinate quali altezze dovrebbero avere i dischi/quadrati 
 
 <div class="qlang-split" data-lang="en"></div>
 
-From your chart, determine what heights the disks/squares should have so that the angle of fall is $50{,}0°$.
+From your graph, determine what heights the discs/squares should have so that the angle of fall equals $50{,}0°$.
 
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -121,7 +121,7 @@ From your chart, determine what heights the disks/squares should have so that th
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Anacleto 2025 Nazionale Sperimentale — Problema 5" data-tags="kg/prova,nazione/italia,comp/anacleto,cluster/Meccanica"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Anacleto 2025 Nazionale Sperimentale — Problema 5" data-tags="kg/prova,nazione/italia,comp/anacleto,cluster/Meccanica,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -148,7 +148,7 @@ Consider the two situations in which the tower is at its most stable. Are the in
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Anacleto 2025 Nazionale Sperimentale — Problema 6" data-tags="kg/prova,nazione/italia,comp/anacleto,cluster/Meccanica"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Anacleto 2025 Nazionale Sperimentale — Problema 6" data-tags="kg/prova,nazione/italia,comp/anacleto,cluster/Meccanica,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -165,7 +165,7 @@ Considerate nel grafico le configurazioni che corrispondono allo stesso angolo d
 
 <div class="qlang-split" data-lang="en"></div>
 
-Consider the configurations in the graph that correspond to the same angle of fall, but related to different materials. Are the masses inserted in both cases the same? In particular, what are the masses of the configurations for a $50{,}0°$ angle of fall? Just consider the two cases before the maximum of the curve. Explain your conclusions, perhaps with examples.
+In the graph, consider the configurations that correspond to the same angle of fall but relate to different materials. Are the masses entered in the two cases equal? In particular, what are the masses of the configurations corresponding to an angle of fall of $50{,}0°$? Limit yourself to considering the two cases before the maximum of the curve. Explain your conclusions, possibly also using examples.
 
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
@@ -175,7 +175,7 @@ Consider the configurations in the graph that correspond to the same angle of fa
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Anacleto 2025 Nazionale Sperimentale — Problema 7" data-tags="kg/prova,nazione/italia,comp/anacleto,cluster/Meccanica"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="Anacleto 2025 Nazionale Sperimentale — Problema 7" data-tags="kg/prova,nazione/italia,comp/anacleto,cluster/Meccanica,topic/rigid-body-statics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -213,4 +213,3 @@ The hull of traditional sailboats has a particular shape: the submerged part has
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.22](https://drive.google.com/file/d/1lOiEKC-_zuD1dEANSO6yflgren6lh5hv/view)
-

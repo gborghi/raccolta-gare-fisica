@@ -12,6 +12,9 @@ pdf: >-
 cluster: Meccanica
 n_problemi: '11'
 tags:
+  - topic/elasticity-e-materials
+  - topic/oscillations-e-waves
+  - topic/newtonian-mechanics
   - kg/prova
   - anno/2015
   - paese/Brasile

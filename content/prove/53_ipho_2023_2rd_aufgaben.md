@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2023 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2023 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -58,7 +58,7 @@ Corretta risposta:
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2023 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/coil"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2023 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/coil,topic/electromagnetic-induction"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -109,40 +109,12 @@ Correct answer:
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 2 Induzione nei loops di condotta (problema MC)
-(cfr.
-I quattro circuiti di conduzione mostrati nella figura (a a d)
-ogni singolo gruppo ha lunghezze di bordo $\ell$ o $2\ell$. Si muovono
-a velocità costante $v$ into a sharply bounded
-regione contenente un campo magnetico uniforme di densità di flusso
-$B$, orientato verso il piano del disegno.
-Come fare i voltaggi $U_a$ to $U_d$ induciuti nei loops
-direttamente all'entrata nella regione con
-il campo magnetico si confronta?
-A $|U_a| = |U_b| = |U_c| = |U_d|$
-B $|U_a| < |U_b| < |U_c| < |U_d|$
-C $|U_a| = |U_b| < |U_c| = |U_d|$
-D $|U_a| < |U_b| = |U_c| < |U_d|$
-Regione con campo magnetico
-$B$
-$v$
-d
-$v$
-c
-$v$
-b
-$v$
-a
-$2\ell$
-$\ell$
-Answer section
-Calcoli e spiegazioni
-Corretta risposta:
+Problema 2: Induzione in spire conduttrici (problema a scelta multipla) (5 punti) Le quattro spire conduttrici mostrate nella figura (da a a d) hanno ciascuna lunghezze dei lati pari a $\ell$ o $2\ell$. Si muovono con velocità costante $v$ verso l'interno di una regione dai confini netti che contiene un campo magnetico uniforme di densità di flusso $B$, orientato perpendicolarmente verso l'interno del piano del disegno. In che modo si confrontano tra loro le tensioni $U_a$-$U_d$ indotte nelle spire nel momento in cui entrano direttamente nella regione in cui è presente il campo magnetico? A $|U_a| = |U_b| = |U_c| = |U_d|$ B $|U_a| < |U_b| < |U_c| < |U_d|$ C $|U_a| = |U_b| < |U_c| = |U_d|$ D $|U_a| < |U_b| = |U_c| < |U_d|$ Regione con campo magnetico $B$ $v$ d $v$ c $v$ b $v$ a $2\ell$ $\ell$ Sezione delle risposte Calcoli e spiegazioni Risposta corretta:
 
 
 <!--fig:start-->
 ![[_attachments/53_IPhO_2023_2Rd_Aufgaben/53_IPhO_2023_2Rd_Aufgaben_p3_f1.png]]
-*Four loops moving towards a magnetic field*
+*Quattro anelli che si muovono verso un campo magnetico*
 <!--fig:end-->
 
 **Topic:** [[Electromagnetic Induction]]
@@ -153,7 +125,7 @@ Corretta risposta:
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2023 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/resistor,object/battery"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2023 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/resistor,object/battery,topic/circuits,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -192,28 +164,12 @@ Correct answer:
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 3 Risistore di riscaldamento (problema MC)
-(cfr.
-Due resistori di design identico sono collegati in parallelo a una fonte di tensione con una tensione di $2{,}6\ \text{V}$. A
-il flusso totale di $310\ \text{mA}$. L'immagine adiacente del circuito è
-presa con una fotocamera infrarossa. Dopo la calibrazione, la macchina fotografica può
-Quindi, determinare le temperature superficiali dei due resistori. Sono $33\ ^\circ\text{C}$ e $67\ ^\circ\text{C}$. Il
-la temperatura ambientale è $21\ ^\circ\text{C}$.
-Quali sono i valori approssimativi dei due resistori?
-Fig. 1. Immagine infrarossa del
-- I resistori.
-A $1{,}7\ \Omega$ e $6{,}7\ \Omega$
-B $12\ \Omega$ e $30\ \Omega$
-C $10\ \Omega$ e $45\ \Omega$
-D $20\ \Omega$ e $80\ \Omega$
-Answer section
-Calcoli e spiegazioni
-Corretta risposta:
+Problema 3 Riscaldamento di resistori (problema MC) (5 punti) Due resistori di identica costruzione sono collegati in parallelo a una sorgente di tensione con una tensione di $2{,}6\ \text{V}$. Circola una corrente totale di $310\ \text{mA}$. L'immagine adiacente del circuito è stata ripresa con una telecamera a infrarossi. Dopo la calibrazione, la telecamera può anche determinare le temperature superficiali dei due resistori. Queste sono $33\ ^\circ\text{C}$ e $67\ ^\circ\text{C}$. La temperatura ambiente è $21\ ^\circ\text{C}$. Quali sono i valori approssimativi dei due resistori? Fig. 1. Immagine a infrarossi dei resistori. A $1{,}7\ \Omega$ e $6{,}7\ \Omega$ B $12\ \Omega$ e $30\ \Omega$ C $10\ \Omega$ e $45\ \Omega$ D $20\ \Omega$ e $80\ \Omega$ Sezione delle risposte Calcoli e spiegazioni Risposta corretta:
 
 
 <!--fig:start-->
 ![[_attachments/53_IPhO_2023_2Rd_Aufgaben/53_IPhO_2023_2Rd_Aufgaben_p4_f2.png]]
-*Termografia infrarossa dei resistori*
+*Termografia a infrarossi delle resistenze*
 <!--fig:end-->
 
 **Topic:** [[Circuits]], [[Thermodynamics]]
@@ -224,7 +180,7 @@ Corretta risposta:
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="IPhO 2023 — Quesito 4" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/spring"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="IPhO 2023 — Quesito 4" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/spring,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -270,30 +226,7 @@ Correct answer:
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 4 PENDULA DEL PRIMPIO DEL PRINCIPIO (problema MC)
-(cfr.
-In ciascuno dei due pendoli a molla mostrati nella figura, un corpo di massa $m$ oscilla.
-senza attrito. Tuttavia, le costanti elastiche $D_1$ e $D_2$ delle due molle di Hooke sono diverse. Pertanto, dopo essere stati spostati, i corpi oscillano a frequenze diverse.
-$f_1$ e $f_2$.
-$m$
-$D_1$
-$f_1 = 1{,}2\ \text{Hz}$
-$m$
-$D_2$
-$f_2 = 1{,}6\ \text{Hz}$
-Qual è la frequenza di oscillazione (natural frequency) del sistema mostrato qui sotto, in cui il sistema oscillazione è
-le molle sono accoppiate?
-$m$
-$D_1$
-$D_2$
-$f = ?$
-A $1{,}4\ \text{Hz}$
-B $2{,}0\ \text{Hz}$
-C $2{,}4\ \text{Hz}$
-D $2{,}8\ \text{Hz}$
-Answer section
-Calcoli e spiegazioni
-Corretta risposta:
+Problema 4 Pendolo a molle doppio (problema MC) (5 punti) In ciascuno dei due pendoli a molla mostrati nella figura, un corpo di massa $m$ oscilla senza attrito. Tuttavia, le costanti elastiche $D_1$ e $D_2$ delle due molle di Hooke sono diverse. Pertanto, dopo essere stati spostati, i corpi oscillano con frequenze diverse $f_1$ e $f_2$. $m$ $D_1$ $f_1 = 1{,}2\ \text{Hz}$ $m$ $D_2$ $f_2 = 1{,}6\ \text{Hz}$ Qual è la frequenza di oscillazione (frequenza naturale) del sistema mostrato di seguito, in cui le molle sono accoppiate? $m$ $D_1$ $D_2$ $f = ?$ A $1{,}4\ \text{Hz}$ B $2{,}0\ \text{Hz}$ C $2{,}4\ \text{Hz}$ D $2{,}8\ \text{Hz}$ Sezione delle risposte Calcoli e spiegazioni Risposta corretta:
 
 
 <!--fig:start-->
@@ -309,7 +242,7 @@ Corretta risposta:
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="IPhO 2023 — Quesito 5" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/planet"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="IPhO 2023 — Quesito 5" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/planet,topic/astrophysics,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -358,39 +291,7 @@ Correct answer:
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 5 Risoluzione del problema del sistema di riscaldamento del mare
-(cfr.
-Sebbene un'épace strata di ghiaccio rifletta la maggior parte dell'incidente di luce solare sulla luna di Saturno Enceladus, la sonda spaziale Cassini è stata in grado di fotografare acqua plume a diverse centinaia di chilometri di altezza sulla sua superficie. La luna attira l'energia necessaria per questo da
-Le forze di marea che lo riscaldano quando vengono convertite in lavoro fratturoso.
-Consider a celestial body of radius $r$ orbiting a planet of mass $M_P$ on an orbit
-con semi-major axis $a$ e eccentricità $e$. Per le orbite chiuse, l'eccentricità
-è un valore con $0 \leq e < 1$, indicando quanto l'orbita deviasse da un'orbita circolare.
-La potenza termica ricevuta dal corpo si può esprimere come
-$$P \approx \frac{21}{100}\, r^5\, e^2\, \frac{G^\alpha M_P^\beta}{a^\gamma}.$$
-Quali sono i valori degli esponenti $\alpha$, $\beta$ e $\gamma$?
-A
-$\alpha = -3/2$,
-$\beta = 5/2$
-e
-$\gamma = -15/2$.
-B
-$\alpha = 3/2$,
-$\beta = 5/2$
-e
-$\gamma = -15/2$.
-C
-$\alpha = 3/2$,
-$\beta = -5/2$
-e
-$\gamma = 15/2$.
-D
-$\alpha = -3/2$,
-$\beta = 5/2$
-e
-$\gamma = 15/2$.
-Answer section
-Calcoli e spiegazioni
-Corretta risposta:
+Problema 5 Riscaldamento mareale (problema MC) (5 punti). Sebbene uno spesso strato di ghiaccio rifletta la maggior parte della luce solare che incide su Encelado, luna di Saturno, la sonda spaziale Cassini è riuscita a fotografare sul suo suolo pennacchi d'acqua alti diverse centinaia di chilometri. La luna trae l'energia necessaria a questo processo dalle forze mareali, che la riscaldano quando vengono convertite in lavoro di attrito. Si consideri un corpo celeste di raggio $r$ che orbita attorno a un pianeta di massa $M_P$ su un'orbita con semiasse maggiore $a$ ed eccentricità $e$. Per le orbite chiuse, l'eccentricità è un valore con $0 \leq e < 1$, che indica quanto l'orbita si discosta da un'orbita circolare. La potenza termica subita dal corpo può essere espressa come $$P \approx \frac{21}{100}\, r^5\, e^2\, \frac{G^\alpha M_P^\beta}{a^\gamma}.$$ Quali sono i valori degli esponenti $\alpha$, $\beta$ e $\gamma$? A $\alpha = -3/2$, $\beta = 5/2$ e $\gamma = -15/2$. B $\alpha = 3/2$, $\beta = 5/2$ e $\gamma = -15/2$. C $\alpha = 3/2$, $\beta = -5/2$ e $\gamma = 15/2$. D $\alpha = -3/2$, $\beta = 5/2$ e $\gamma = 15/2$. Sezione delle risposte Calcoli e spiegazioni Risposta corretta:
 
 **Topic:** [[Astrophysics]], [[Gravitation]]
 **Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Kepler's Laws (metodo)|Kepler's Laws]]
@@ -400,7 +301,7 @@ Corretta risposta:
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="IPhO 2023 — Quesito 6" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/wire,object/cylinder"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="IPhO 2023 — Quesito 6" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/wire,object/cylinder,topic/magnetism,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -486,10 +387,14 @@ Risposta corretta:
 ![[_attachments/53_IPhO_2023_2Rd_Aufgaben/53_IPhO_2023_2Rd_Aufgaben_p7_f4.png]]
 *Cross-section of two coaxial cables*
 <!--fig:end-->
+**Topic:** [[Magnetism]], [[Electromagnetism]]
+**Metodi:** [[Ampère's Law (metodo)|Ampère's Law]], [[Symmetry Argument (metodo)|Symmetry Argument]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Wire (object)|Wire]], [[Cylinder (object)|Cylinder]]
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="IPhO 2023 — Quesito 7" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="IPhO 2023 — Quesito 7" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -565,12 +470,15 @@ Svolgere i seguenti tre problemi anche negli spazi forniti. A differenza dei pro
 
 <!--fig:start-->
 ![[_attachments/53_IPhO_2023_2Rd_Aufgaben/53_IPhO_2023_2Rd_Aufgaben_p8_f5.png]]
-*Raggio laser nel blocco di vetro*
+*Laser beam in the glass block*
 <!--fig:end-->
+**Topic:** [[Geometric Optics]]
+**Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]], [[Vector Decomposition (metodo)|Vector Decomposition]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="IPhO 2023 — Quesito 8" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/cylinder"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="IPhO 2023 — Quesito 8" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/cylinder,topic/geometric-optics,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -630,26 +538,7 @@ Result for refractive index of the liquid:
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 8 Laser rangefinder
-15 punti)
-I laser sono spesso utilizzati per misurare le stanze. Rango-sensori laser
-disponibili in hardware stores possono solitamente determinare distanze che vanno da pochi centimetri fino ad circa $50\ \text{m}$ con un'accuratezza di pochi millimetri. Per misurare la distanza, il dispositivo emette un raggio laser e riceve il raggio riflesso da un oggetto.
-8.a) Calcolare il tempo di viaggio della luce laser a una distanza di misurazione di $50{,}0\ \text{cm}$. Determine come
-Precisamente questo tempo di viaggio dovrebbe essere necessario per
-raggiungere una accuratezza di misurazione di $\pm 2\ \text{mm}$. (4,0 p.)
-Tale alta risoluzione non è raggiunta da tipici laser rangefinders. Invece, la distanza è determinata dal passaggio di fase tra il segnale emesso e ricevuto.
-Tuttavia, questo non è rilevante per i seguenti problemi.
-L'accuratezza della misurazione è, tuttavia, influenzata anche da ciò che è situato lungo il percorso della luce.
-8.b) Vuoi misurare la lunghezza di un acquario a sottili pareti pieno di acqua.
-Spiega qualitativamente perché una misurazione attraverso l'acquario dà valori diversi
-che una misurazione con un righello. (punto 2.0)
-Questo effetto può essere utilizzato per determinare l'indice di refraczione di un materiale trasparente con un rangefinder laser.
-Nell'esperimento sketched adjacent, un rangefinder laser a montaggio fisso è usato per misurare la distanza verso il fondo di un cilindro di vetro.
-partialmente riempito di un liquido. I valori di distanza visualizzati dal laser rangefinder per vari volumi di liquidi sono mostrati nella tabella seguente. Il diametro interno del cilindro di vetro è $8{,}00\ \text{cm}$.
-8.c) Usando la serie di misure, determinare l'indice di refrazione $n$ del
-liquido. Per farlo, creare un grafico appropriato. (9,0 p.s.)
-Valori misurati della distanza $\ell$ misurati dal telemetro laser in funzione del volume del liquido $V$
-contenuti nel cilindro
+Problema 8 Telemetro laser (15 punti). I telemetri laser sono spesso utilizzati per misurare le stanze. I telemetri laser disponibili nei negozi di ferramenta di solito possono determinare distanze comprese tra pochi centimetri e circa $50\ \text{m}$, con una precisione di pochi millimetri. Per misurare la distanza, il dispositivo emette un fascio laser e riceve il fascio riflesso da un oggetto. 8.a) Calcola il tempo di percorrenza della luce laser a una distanza di misura di $50{,}0\ \text{cm}$. Determina quanto precisa dovrebbe essere questa misura del tempo di percorrenza per ottenere una precisione di misura di $\pm 2\ \text{mm}$. (4,0 punti) I telemetri laser tipici non raggiungono una risoluzione temporale così elevata. Invece, la distanza viene determinata dallo spostamento di fase tra il segnale emesso e quello ricevuto. Tuttavia, ciò non è rilevante per i problemi seguenti. La precisione della misura è però influenzata anche da ciò che si trova lungo il percorso ottico. 8.b) Si vuole misurare la lunghezza di un acquario dalle pareti sottili pieno d'acqua. Spiega qualitativamente perché una misura effettuata attraverso l'acquario fornisce valori diversi da quelli ottenuti con un righello. (2,0 punti) Questo effetto può essere utilizzato per determinare l'indice di rifrazione di un materiale trasparente con un telemetro laser. Nell'esperimento raffigurato nello schizzo accanto, si usa un telemetro laser montato fissamente per misurare la distanza dal fondo di un cilindro di vetro parzialmente riempito di liquido. I valori di distanza visualizzati dal telemetro laser per vari volumi di liquido sono riportati nella tabella seguente. Il diametro interno del cilindro di vetro è $8{,}00\ \text{cm}$. 8.c) Utilizzando la serie di misure, determina l'indice di rifrazione $n$ del liquido. A tal fine, crea un grafico appropriato. (9,0 punti) Valori misurati della distanza $\ell$ misurata dal telemetro laser in funzione del volume $V$ del liquido contenuto nel cilindro
 
 | $V$ / L | $\ell$ / m | $V$ / L | $\ell$ / m |
 | --- | --- | --- | --- |
@@ -662,18 +551,7 @@ contenuti nel cilindro
 | 0,67 | 0,647 | 1,85 | 0,727 |
 | 0,77 | 0,657 | 1,93 | 0,733 |
 
-Answer section
-8.a)
-Calcoli e spiegazioni
-Calcoli e spiegazioni (continuato)
-Result for travel time:
-Risultato per l'accuratezza della misurazione del tempo di viaggio:
-8.b)
-Calcoli e spiegazioni
-8.c)
-Grafico
-Calcoli e spiegazioni
-Result for refractive index of the liquid:
+Risposta alla sezione 8.a) Calcoli e spiegazioni Calcoli e spiegazioni (continuazione) Risultato per il tempo di percorrenza: Risultato per l'accuratezza della misurazione del tempo di percorrenza: 8.b) Calcoli e spiegazioni 8.c) Grafico Calcoli e spiegazioni Risultato per l'indice di rifrazione del liquido:
 
 **Topic:** [[Geometric Optics]], [[Wave Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -683,7 +561,7 @@ Result for refractive index of the liquid:
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="IPhO 2023 — Quesito 9" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/projectile,object/planet,object/satellite,object/star"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="IPhO 2023 — Quesito 9" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/projectile,object/planet,object/satellite,object/star,topic/newtonian-mechanics,topic/gravitation,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -809,115 +687,12 @@ Result for time:
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 9 Lanci di razzi e satelliti
-(cfr.
-Il numero di lanci di razzi è aumentato notevolmente negli ultimi anni.
-Nel 2021 ci sono stati più di 140 lanci che hanno lo scopo di raggiungere l'orbita terrestre.
-Durante la fase di lancio, i razzi e i loro carichi sono esposti a enormi
-- Loads. Il carico aerodinamico dovuto a
-La friczione nell'atmosfera gioca un ruolo importante.
-Come modello semplice, considerate un razzo con una punta a forma di cono
-che ha un diametro di $d$ e un angolo di apertura di $\alpha$ alla punta del cono. Il razzo vola a velocità $v$ attraverso il
-atmosfera, che all'altitudine corrente ha una densità di $\rho_\text{atm}$. Tu
-può supporre che il movimento delle molecole d'aria nell'atmosfera sia insignificante rispetto alla velocità del razzo. Attraverso
-Le collisioni della punta del razzo con le molecole d'aria, trattate per semplicità come elastica, il razzo sperimenta una forza di attrito.
-9.a) Ricava un'espressione per la forza di attrito che agisce sul razzo
-come a function of the parameters $d$, $\alpha$, $v$, and $\rho_\text{atm}$. Determinazione
-la magnitudo della forza di attrito per i valori $d = 3{,}7\ \text{m}$, $\alpha = 90^\circ$,
-$v = 2{,}0\ \text{km/s}$ e $\rho_\text{atm} = 1{,}0 \cdot 10^{-3}\ \text{kg/m}^3$. (4,0 p.)
-R
-O
-C
-K
-E
-T
-S
-C
-I
-E
-N
-C
-E
-$v$
-$d$
-$\alpha$
-La forza di attrito che agisce su un razzo cambia durante il volo del razzo. Il seguente
-Figure mostrano la velocità di un razzo dopo il lancio come funzione di
-L'altitudine di volo (sinistra) e la pressione atmosferica a funzione dell'altitudine sopra il suolo
-(Ritto) Si presume per semplicità che la temperatura dell'atmosfera sia costante.
-10
-20
-30
-40
-50
-0,5
-1,0
-1,5
-2,0
-$h$ / km
-$v$ / km s$^{-1}$
-10
-20
-30
-40
-50
-0,1
-0,2
-0,3
-0,4
-0,5
-0,6
-0,7
-0,8
-0,9
-1,0
-$h$ / km
-$p_\text{atm}$ / $1 \cdot 10^5$ Pa
-Fig. 4. Velocità $v$ del razzo (a sinistra) e pressione dell'aria $p_\text{atm}$ dell'atmosfera (a destra) come a
-funzione dell'altitudine $h$ sopra il suolo.
-9.b) Usando i dati dei grafici, stimare l'altitudine sopra il terreno a cui il
-La forza di attrito sul razzo è massima. (6,0 p.p.)
-Questo punto, critico durante un lancio, è chiamato Max Q e designa il luogo e l'ora
-di maggiore carico aerodinamico sul razzo.
-Per mettere i satelliti in orbita terrestre, il razzo deve accelerare ulteriormente. Let
-$m_E = 5{,}97 \cdot 10^{24}\ \text{kg}$ indica la massa della Terra e $R_E = 6{,}37 \cdot 10^6\ \text{m}$ il raggio della Terra.
-9.c) Determina la velocità alla quale il razzo deve accelerare prima che i motori siano spenti per orbitare la Terra in un'orbita terrestre bassa fuori dall'atmosfera
-senza schiantarsi sulla Terra. Quindi, afferma il periodo orbitale dell'orbita. (Punto di riferimento)
-9.d) Determinare anche la velocità minima alla quale il razzo deve accelerare prima che i motori siano spenti per poter sfuggire completamente all'influenza terrestre.
-State il rapporto di questa velocità con quello determinato nella parte precedente.
-(Punto di riferimento)
-Ora supponiamo che un satellite orbita il Sole in un'orbita il cui raggio corrisponde alla media
-Radius orbitale della Terra intorno al Sole di circa $1{,}5 \cdot 10^{11}\ \text{m}$. Il satellite è lontano dal
-Terra e tutti gli altri corpi celesti. La massa del Sole è circa $m_S = 1{,}99 \cdot 10^{30}\ \text{kg}$ e
-Il raggio del Sole può essere considerato molto piccolo rispetto al raggio orbitale della Terra.
-All'improvviso il satellite arriva a un completo stop rispetto al Sole.
-9.e) Estimare quanto tempo ci vorrà prima che il satellite crolla nel Sole. In base all'approccio di soluzione,
-Le leggi di Kepler potrebbero essere utili per questo. (4,0 p.)
-Answer section
-9.a)
-Calcoli e spiegazioni
-Calcoli e spiegazioni (continuato)
-Espressione per la forza di attrito:
-Valore della forza di attrito:
-9.b)
-Calcoli e spiegazioni
-Grafico
-Calcoli e spiegazioni (continuato)
-Risultato per altitudine a massimo attrito:
-9.c)
-Calcoli e spiegazioni
-Result for velocity and orbital period:
-9.d)
-Calcoli e spiegazioni
-Risultato per velocità e velocità ratio:
-9.e)
-Calcoli e spiegazioni
-Result for time:
+Problema 9 Lanci di razzi e satelliti (20 punti) Il numero di lanci di razzi è aumentato bruscamente negli ultimi anni: nel 2021 ci sono stati più di 140 lanci miranti a raggiungere un'orbita terrestre. Durante la fase di lancio, i razzi e i loro carichi utili sono sottoposti a sollecitazioni enormi. Il carico aerodinamico dovuto all'attrito nell'atmosfera svolge un ruolo fondamentale. Come modello semplice, si consideri un razzo con una punta a forma di cono che ha un diametro di $d$ e un angolo di apertura di $\alpha$ all'apice del cono. Il razzo vola a una velocità di $v$ attraverso l'atmosfera, la quale, all'altitudine attuale, ha una densità di $\rho_\text{atm}$. Si può supporre che il moto delle molecole d'aria nell'atmosfera sia trascurabile rispetto alla velocità del razzo. A causa delle collisioni tra la punta del razzo e le molecole d'aria, trattate per semplicità come elastiche, il razzo subisce una forza di attrito. 9.a) Derivare un'espressione per la forza di attrito che agisce sul razzo in funzione dei parametri $d$, $\alpha$, $v$ e $\rho_\text{atm}$. Determinare il modulo della forza di attrito per i valori $d = 3{,}7\ \text{m}$, $\alpha = 90^\circ$, $v = 2{,}0\ \text{km/s}$ e $\rho_\text{atm} = 1{,}0 \cdot 10^{-3}\ \text{kg/m}^3$. (4,0 punti) R O C C E T T E C I E N Z A $v$ $d$ $\alpha$ La forza di attrito che agisce su un razzo varia durante il volo del razzo. Le figure seguenti mostrano la velocità di un razzo dopo il lancio in funzione dell'altitudine di volo (a sinistra) e la pressione atmosferica in funzione dell'altitudine sopra il suolo (a destra). Per semplicità, si assume che la temperatura dell'atmosfera sia costante. 10 20 30 40 50 0,5 1,0 1,5 2,0 $h$ / km $v$ / km s$^{-1}$ 10 20 30 40 50 0,1 0,2 0,3 0,4 0,5 0,6 0,7 0,8 0,9 1,0 $h$ / km $p_\text{atm}$ / $1 \cdot 10^5$ Pa Fig. 4. Velocità $v$ del razzo (a sinistra) e pressione dell'aria $p_\text{atm}$ dell'atmosfera (a destra) in funzione dell'altitudine $h$ sopra il suolo. 9.b) Utilizzando i dati dei grafici, stimare l'altitudine sopra il suolo a cui la forza di attrito sul razzo è massima. (6,0 punti) Questo punto, critico durante un lancio, è chiamato Max Q e indica il luogo e il momento in cui il carico aerodinamico sul razzo è massimo. Per mettere i satelliti in un'orbita terrestre, il razzo deve accelerare ulteriormente. Sia $m_E = 5{,}97 \cdot 10^{24}\ \text{kg}$ la massa della Terra e $R_E = 6{,}37 \cdot 10^6\ \text{m}$ il raggio della Terra. 9.c) Determinare la velocità a cui il razzo deve accelerare prima che i motori vengano spenti, al fine di orbitare attorno alla Terra in un'orbita terrestre bassa al di fuori dell'atmosfera senza schiantarsi sulla Terra. Indicare inoltre il periodo orbitale dell'orbita. (3,0 punti) 9.d) Determinare analogamente la velocità minima a cui il razzo deve accelerare prima che i motori vengano spenti, al fine di sfuggire completamente all'influenza terrestre. Indicare il rapporto tra questa velocità e quella determinata nella parte precedente. (3,0 punti) Ora si supponga che un satellite orbiti attorno al Sole su un'orbita il cui raggio corrisponda al raggio medio dell'orbita terrestre attorno al Sole, pari a circa $1{,}5 \cdot 10^{11}\ \text{m}$. Il satellite si trova a grande distanza dalla Terra e da tutti gli altri corpi celesti. La massa del Sole è di circa $m_S = 1{,}99 \cdot 10^{30}\ \text{kg}$ e si può supporre che il raggio del Sole sia molto piccolo rispetto al raggio dell'orbita terrestre. Improvvisamente il satellite si ferma completamente rispetto al Sole. 9.e) Stimare quanto tempo occorre affinché il satellite si schianti sul Sole. A seconda dell'approccio adottato per la soluzione, le leggi di Keplero potrebbero essere utili a tale scopo. (4,0 punti) Risposta alla sezione 9.a) Calcoli e spiegazioni Calcoli e spiegazioni (continuazione) Espressione per la forza di attrito: Valore della forza di attrito: 9.b) Calcoli e spiegazioni Grafico Calcoli e spiegazioni (continuazione) Risultato per l'altitudine al massimo dell'attrito: 9.c) Calcoli e spiegazioni Risultato per la velocità e il periodo orbitale: 9.d) Calcoli e spiegazioni Risultato per la velocità e il rapporto tra le velocità: 9.e) Calcoli e spiegazioni Risultato per il tempo:
 
 
 <!--fig:start-->
 ![[_attachments/53_IPhO_2023_2Rd_Aufgaben/53_IPhO_2023_2Rd_Aufgaben_p13_f6.png]]
-*Rocket velocity and air density vs altitude*
+*Velocità del razzo e densità dell'aria in funzione dell'altitudine*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]], [[Gravitation]], [[Astrophysics]]
@@ -928,7 +703,7 @@ Result for time:
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="IPhO 2023 — Quesito 10" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/manometer,object/pipe-tube,object/gas,object/tank-container"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="IPhO 2023 — Quesito 10" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/manometer,object/pipe-tube,object/gas,object/tank-container,topic/fluid-mechanics,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -991,68 +766,26 @@ Graph paper
 **Topic:** [[Fluid Mechanics]], [[Thermodynamics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Manometer (object)|Manometer]], [[Pipe/Tube (object)|Pipe/Tube]], [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Manometer (object)|Manometer]], [[Pipe-Tube (object)|Pipe/Tube]], [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.19](https://drive.google.com/file/d/1mon2WlFqN_uAImAm2fKQgcKMJdtVCjbP/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 10 Barometro di Goethe
-15 punti)
-Un barometro di Goethe può essere utilizzato per misurare i cambiamenti nella pressione dell'aria. Consiste in una nave
-chiuso in cima, pieno di aria nella parte superiore e acqua nella parte inferiore. Questo
-la parte inferiore è collegata all'atmosfera attraverso un tubo riser verticale aperto in cima.
-A causa di variazioni della pressione dell'aria esterna, il livello di acqua nello "spout" del
-Barometro di cassa o di rissi. A temperatura ambiente costante, il cambiamento di pressione dell'aria $\Delta p$ è la causa sola
-di un cambiamento di livello di acqua $\Delta h$ nel tubo riser.
-Considerate un semplice barometro Goethe, come mostrato nello schizzo. Le aree cross-sectionali del
-riser tube and the vessel are $A = 0{,}30\ \text{cm}^2$ and $A_i = 20\ \text{cm}^2$, respectively. At an air pressure of
-$p = 1000\ \text{hPa}$, la differenza tra i livelli di acqua nel tubo riser e il recipiente è
-$h = 3{,}0\ \text{cm}$, e il volume di aria chiuso nel recipiente a pressione $p_i$ è $V_i = 100\ \text{cm}^3$. Il
-la pressione di vapore dell'acqua deve essere trascurata.
-Quando la pressione dell'aria aumenta di $\Delta p$, il livello dell'acqua nel tubo riser scende. Let $p'$, $V_i'$,
-$p_i'$, e $h'$ denotano le quantità che risultano alla pressione dell'aria cambiata, secondo la figura.
-(a) Photo of a Goethe barometer, CC BY-SA 3.0)
-$V_i, p_i$
-$V_i', p_i'$
-$A_i$
-$A$
-$\Delta h < 0$
-$\Delta h_i > 0$
-$p, p', \Delta p = p' - p > 0$
-$h$
-$h'$
-(b) Barometro Goethe semplice con sezioni incrociate costanti.
-Le frecce rosse indicano il spostamento a causa di un aumento di pressione.
-Fig. 5. Meteo e barometri
-10.a) Derivare una relazione tra il cambiamento di pressione dell'aria $\Delta p$ e il corrispondente cambiamento di livello dell'acqua $\Delta h$ nel tubo riser. Calcolare il valore del cambiamento di pressione dell'aria quando
-il livello di acqua nel tubo riser si riduce a $1{,}0\ \text{cm}$. Per la densità di uso dell'acqua
-$\rho = 1{,}00 \cdot 10^3\ \text{kg/m}^3$ e per l'accelerazione gravitazionale $g = 9{,}81\ \text{m/s}^2$. (cfr.
-10.b) Determina approssimativamente quanto grande sarebbe il cambiamento del livello di acqua nel tubo riser per lo stesso
-Cambiamento di pressione per un barometro di Goethe ridotto da un fattore di 1:2. (4,0 p.)
-Nota: per $x \ll 1$ si può usare l'approssimazione $(1 - x)^n \approx 1 - n\,x$.
-Answer section
-10.a)
-Calcoli e spiegazioni
-Calcoli e spiegazioni (continuato)
-Relazione tra cambiamento di pressione dell'aria e corrispondente cambiamento di livello dell'acqua:
-Valore del cambiamento di pressione dell'aria:
-10.b)
-Calcoli e spiegazioni
-Cambiamento di livello d'acqua nel tubo riser per un barometro Goethe scaled-down:
-Ulteriori fogli di lavoro
-Ulteriori fogli di lavoro
-Ulteriori fogli di lavoro
-Carta grafica
+Problema 10 Barometro di Goethe (15 punti) Un barometro di Goethe può essere utilizzato per misurare le variazioni della pressione atmosferica. Consiste in un recipiente chiuso nella parte superiore, riempito d'aria nella parte superiore e d'acqua nella parte inferiore. Questa parte inferiore è collegata all'atmosfera tramite un tubo di risalita verticale aperto nella parte superiore. A causa delle variazioni della pressione atmosferica esterna, il livello dell'acqua nel "beccuccio" del barometro scende o sale. A temperatura ambiente costante, la variazione di pressione dell'aria $\Delta p$ è l'unica causa della variazione del livello dell'acqua $\Delta h$ nel tubo di risalita. Si consideri un semplice barometro di Goethe, come mostrato nello schizzo. Le aree della sezione trasversale del tubo di risalita e del recipiente sono rispettivamente $A = 0{,}30\ \text{cm}^2$ e $A_i = 20\ \text{cm}^2$. A una pressione dell'aria di $p = 1000\ \text{hPa}$, la differenza tra i livelli dell'acqua nel tubo di risalita e nel recipiente è $h = 3{,}0\ \text{cm}$, e il volume d'aria racchiuso nel recipiente a una pressione di $p_i$ è $V_i = 100\ \text{cm}^3$. Si deve trascurare la pressione di vapore dell'acqua. Quando la pressione dell'aria aumenta di $\Delta p$, il livello dell'acqua nel tubo di risalita scende. Si indichino con $p'$, $V_i'$, $p_i'$ e $h'$ le grandezze che si ottengono alla pressione dell'aria modificata, secondo la figura.
+(a) Foto di un barometro di Goethe, CC BY-SA 3.0)
+$V_i, p_i$ $V_i', p_i'$ $A_i$ $A$ $\Delta h < 0$ $\Delta h_i > 0$ $p, p', \Delta p = p' - p > 0$ $h$ $h'$
+(b) Barometro di Goethe semplice con sezioni trasversali costanti.
+Le frecce rosse indicano lo spostamento in seguito a un aumento della pressione. Fig. 5. Barometro a tubo o barometro di Goethe 10.a) Deriva una relazione tra la variazione della pressione dell'aria $\Delta p$ e la corrispondente variazione del livello dell'acqua $\Delta h$ nel tubo risalitore. Calcola il valore della variazione della pressione dell'aria quando il livello dell'acqua nel tubo risalitore diminuisce di $1{,}0\ \text{cm}$. Per la densità dell'acqua usa $\rho = 1{,}00 \cdot 10^3\ \text{kg/m}^3$ e per l'accelerazione di gravità usa $g = 9{,}81\ \text{m/s}^2$. (11,0 punti) 10.b) Determina approssimativamente quanto grande sarebbe la variazione del livello dell'acqua nel tubo risalitore per la stessa variazione di pressione, nel caso di un barometro di Goethe ridotto in scala con un fattore 1:2. (4,0 punti) Nota: per $x \ll 1$ puoi usare l'approssimazione $(1 - x)^n \approx 1 - n\,x$. Risposta alla sezione 10.a) Calcoli e spiegazioni Calcoli e spiegazioni (continuazione) Relazione tra la variazione della pressione dell'aria e la corrispondente variazione del livello dell'acqua: Valore della variazione della pressione dell'aria: 10.b) Calcoli e spiegazioni Variazione del livello dell'acqua nel tubo risalitore per un barometro di Goethe ridotto in scala: Foglio di lavoro aggiuntivo Foglio di lavoro aggiuntivo Foglio di lavoro aggiuntivo Carta millimetrata
 
 
 <!--fig:start-->
 ![[_attachments/53_IPhO_2023_2Rd_Aufgaben/53_IPhO_2023_2Rd_Aufgaben_p19_f7.png]]
-*Goethe barometer photo and diagram*
+*Foto e diagramma del barometro di Goethe*
 <!--fig:end-->
 
 **Topic:** [[Fluid Mechanics]], [[Thermodynamics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Manometer (object)|Manometer]], [[Pipe/Tube (object)|Pipe/Tube]], [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Manometer (object)|Manometer]], [[Pipe-Tube (object)|Pipe/Tube]], [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.19](https://drive.google.com/file/d/1mon2WlFqN_uAImAm2fKQgcKMJdtVCjbP/view)

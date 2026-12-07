@@ -47,23 +47,23 @@ cada sullo schermo.
 
 <div class="qlang-split" data-lang="en"></div>
 
-**fall on the screen**
+**each on the screen**
 
-1. Turn on the laser source and adjust both mirrors so that the laser bright spot
-It's on the screen.
+1. Turn on the laser source and adjust both mirrors so that the laser's bright spot
+Each on the screen.
 
 <!--fig:start-->
-The following information is provided by the manufacturer:
+**p.1** — Photo of the diffraction pattern on the screen
 ![[_attachments/FINAL_Question_Paper_E_I_it/FINAL_Question_Paper_E_I_it_p1_f1.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-The test shall be carried out in accordance with the following conditions:
+**p.1** — Complete E-I experimental setup
 ![[_attachments/FINAL_Question_Paper_E_I_it/FINAL_Question_Paper_E_I_it_p1_f2.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-The manufacturer shall provide the manufacturer with the following information:
+**p.2** — Laser source with sample holder
 ![[_attachments/FINAL_Question_Paper_E_I_it/FINAL_Question_Paper_E_I_it_p2_f3.png]]
 <!--fig:end-->
 
@@ -167,21 +167,27 @@ di diffrazione.
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Diffraction**
+of diffraction
 
-4. Turn off the laser source. Fix on the screen, using clips, a sheet for detecting diffraction patterns.
+4. Turn off the laser source. Using clips, attach a sheet for recording the figures to the screen.
+of diffraction.
 
 <!--fig:start-->
-**p.3** — Diffraction pattern from a cylinder
+**p.3** — Diagram of diffraction by a cylinder
 ![[_attachments/FINAL_Question_Paper_E_I_it/FINAL_Question_Paper_E_I_it_p3_f7.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.4** — Array of thin parallel wires
+**p.4** — A set of thin parallel threads
 ![[_attachments/FINAL_Question_Paper_E_I_it/FINAL_Question_Paper_E_I_it_p4_f8.png]]
 <!--fig:end-->
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1pg4sO_OpQ-BFblJ01aGG9F4PLkC_hCYx/view)
+**Topic:** [[Wave Optics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
+**Objects:** [[Screen (object)|Screen]], [[Wire (object)|Wire]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1yyMLiJDln2-HBOFeSmy38VnN23v_sp00/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1pg4sO_OpQ-BFblJ01aGG9F4PLkC_hCYx/view)
 
 
 
@@ -211,13 +217,13 @@ nuovamente il laser.
 
 <div class="qlang-split" data-lang="en"></div>
 
-The laser is again MSK1/>
+The laser again
 
-5. Fix the equipped flat mirror on the screen using the plastic springs and turn on
+5. Secure the supplied plane mirror to the screen using the plastic clips and turn it on.
 The laser again.
 
 <!--fig:start-->
-**p.2**  Left mirror and screen
+**p.2** — Left mirror and screen
 ![[_attachments/FINAL_Question_Paper_E_I_it/FINAL_Question_Paper_E_I_it_p2_f5.png]]
 <!--fig:end-->
 
@@ -254,11 +260,11 @@ alla sorgente. Quando l’allineamento è completo, togli lo specchio.
 
 <div class="qlang-split" data-lang="en"></div>
 
-6. Adjust the screen so that the laser beam travels backwards in its path and backwards
+6. Adjust the screen so that the laser beam retraces its path backward and returns.
 At the source. When the alignment is complete, remove the mirror.
 
 <!--fig:start-->
-The following table shows the dimensions of the screen:
+**p.3** — Alternative screen arrangement with cylinder
 ![[_attachments/FINAL_Question_Paper_E_I_it/FINAL_Question_Paper_E_I_it_p3_f6.png]]
 <!--fig:end-->
 
@@ -567,4 +573,8 @@ Determine the angle from the X-shaped figure.
 ![[_attachments/FINAL_Question_Paper_E_I_it/FINAL_Question_Paper_E_I_it_p6_f11.png]]
 <!--fig:end-->
 
+**Topic:** [[Wave Optics]], [[Geometric Optics]]
+**Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
+**Objects:** [[Spring (object)|Spring]], [[Wire (object)|Wire]], [[Screen (object)|Screen]]
 **Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1pg4sO_OpQ-BFblJ01aGG9F4PLkC_hCYx/view)

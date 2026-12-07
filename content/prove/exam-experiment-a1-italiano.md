@@ -209,44 +209,27 @@ Italiano (Italy)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Experiments
-A1-1
-Italian (Italy)
-Optical measurements - Sheet replies
-Part A. The refractive index of a disc (5.5 points)
+Experiment A1-1 Italian (Italy) Optics Measurements - Answer Sheet Part A. The Refractive Index of a Disk (5.5 points)
 A.1 (1.0 pt)
-A schematic drawing of the experimental apparatus for N= 3
+A schematic diagram of the experimental setup for N = 3
 
 Complete Table 1 on the following page.
 A.2 (1.0 pt)
-If necessary, continue to fill in Table 1 on the following page.
-Draw a well-made chart on the millimeter paper in the kit.
-The chart analysis:
+If necessary, continue completing Table 1 on the next page. Draw a well-made graph on the graph paper provided. Graph analysis:
 
-The results:
+Results:
 
 n=
 
 $\Delta n=$
 
-Experiments
-A1-2
-Italian (Italy)
-Table 1, to be used to answer questions A1 and A2:
-α
-$\Deltaα$
-δ
-$\Deltaδ$
+Experiment A1-2 Italian (Italy) Table 1, to be used to answer questions A1 and A2: α $\Deltaα$ δ $\Deltaδ$
 
-Experiments
-A1-3
-Italian (Italy)
+Experiment A1-3 Italian (Italy)
 
-Experiments
-A1-4
-Italian (Italy)
+Experiment A1-4 Italian (Italy)
 A.3 (0.5 pt)
-Graphically represent δin function of α on the millimeter paper in the kit.
+Graphically represent δin as a function of α on the supplied graph paper.
 
 δmin =
 
@@ -255,58 +238,41 @@ Graphically represent δin function of α on the millimeter paper in the kit.
 A.4 (0.7 pt)
 Equations used to find the refractive index using some preferred angle of incidence:
 
-Experiments
-A1-5
-Italian (Italy)
+Experiment A1-5 Italian (Italy)
 
-Experiments
-A1-6
-Italian (Italy)
+Experiment A1-6 Italian (Italy)
 A.5 (0.8 pt)
-A diagram of the disc and the path of the light beam, indicating the magnitude
-which have been measured:
+A schematic diagram of the disk and the path of the light ray, with indications of the quantities that have been measured:
 
-Measurements made with N= 3:
+Measurements carried out with N=3:
 
-Experiments
-A1-7
-Italian (Italy)
-A.5 (c) The following points are added:
+Experiment A1-7 Italian (Italy)
+A.5 (cont.)
 Analysis and results:
 
 n=
 
-Experiments
-A1-8
-Italian (Italy)
-A.6 (1.5 pt)
-Measurements made with N= 4:
+Experiment A1-8 Italian (Italy)
+A.6 (1.5 pts)
+Measurements carried out with N=4:
 
 Analysis and results:
 
 n=
 
-Experiments
-A1-9
-Italian (Italy)
-A.6 (c) The following points are added:
-Measurements made with N= 5:
+Experiment A1-9 Italian (Italy)
+A.6 (cont.)
+Measurements taken with N=5:
 
 Analysis and results:
 
-n=
-Average refractive index obtained using measurements with N=3, N=4 and N=5:
+n= Mean refractive index obtained using the measurements with N= 3, N= 4, and N= 5:
 
 $\langle n\rangle=$
 
-Experiments
-A1-10
-Italian (Italy)
-Part B. The step of a diffraction lattice (2.5 points)
-B.1 (0.7 pt)
-Identification of the network equipped:
-The cube and table, a sketch of the appliance used for measuring λ/d:
-Measurements carried out for m= 1:
+Experiment A1-10 Italian (Italy) Part B. The grating spacing (2.5 points)
+B.1 (0.7 pts)
+Supplied grid ID: The cubicle and the table, a sketch of the apparatus used to measure λ/d: Measurements carried out for m = 1:
 
 Analysis and results:
 
@@ -314,11 +280,9 @@ Analysis and results:
 
 λ/d=
 
-Experiments
-A1-11
-Italian (Italy)
+Experiment A1-11 Italian (Italy)
 B.1 (cont.)
-Measurements carried out for m= 2:
+Measurements carried out for m=2:
 
 Analysis and results:
 
@@ -326,12 +290,9 @@ Analysis and results:
 
 λ/d=
 
-Experiments
-A1-12
-Italian (Italy)
+Experiment A1-12 Italian (Italy)
 B.2 (1.8 pt)
-The cube and the table, a sketch of the device used to measure λ/dcon m= 3:
-Measurements carried out with m= 3:
+The cubiculum and the table, a sketch of the apparatus used to measure λ/d with m = 3: Measurements conducted with m = 3:
 
 Analysis and results:
 
@@ -339,12 +300,9 @@ Analysis and results:
 
 λ/d=
 
-Experiments
-A1-13
-Italian (Italy)
-B.2 (c) The following points shall be added:
-The cube and the table, a sketch of the device used to measure λ/dcon m= 4:
-Measurements carried out with m= 4:
+Experiment A1-13 Italian (Italy)
+B.2 (cont.)
+The cubicle and the table, a sketch of the apparatus used to measure λ/d with m=4: Measurements conducted with m=4:
 
 Analysis and results:
 
@@ -352,44 +310,28 @@ Analysis and results:
 
 λ/d=
 
-Experiments
-A1-14
-Italian (Italy)
-Part C. The refractive index of a triangular prism (2.0 points)
+Experiment A1-14 Italian (Italy) Part C. The refractive index of a triangular prism (2.0 points)
 C.1 (0.4 pt)
-Equations used to find the refractive index of the prism:
+Equations used to determine the refractive index of the prism:
 
-C.2 (1.6 pt)
-Table of findings:
-Analysis and results:
+C.2 (1.6 pts)
+Measurement Table: Analysis and Results:
 
 n=
 
 $\Delta n=$
 
-Experiments
-A1-15
-Italian (Italy)
+Experiment A1-15 Italian (Italy)
 
-Experiments
-A1-16
-Italian (Italy)
+Experiment A1-16 Italian (Italy)
 
-Experiments
-A1-17
-Italian (Italy)
+Experiment A1-17 Italian (Italy)
 
-Experiments
-A1-18
-Italian (Italy)
+Experiment A1-18 Italian (Italy)
 
-Experiments
-A1-19
-Italian (Italy)
+Experiment A1-19 Italian (Italy)
 
-Experiments
-A1-20
-Italian (Italy)
+Experiment A1-20 Italian (Italy)
 
 **Topic:** [[Geometric Optics]], [[Wave Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Error Propagation (metodo)|Error Propagation]]

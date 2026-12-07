@@ -5,8 +5,6 @@ concept_id: method_kirchhoff's_laws
 tags:
   - graph/method
 ---
-<img class="concept-icon" src="../static/concept-icons/kirchhoffs-laws-metodo.svg" alt="" loading="lazy">
-
 
 
 *Method* — **1139** problemi/quesiti.

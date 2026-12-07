@@ -178,7 +178,7 @@ Aditya is fascinated by the famous 'infinity corridor' of IITB. The corridor is 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Aditya è affascinato dal famoso "corridoio infinito" dell'IITB. Il corridoio è un percorso lungo, retto e copricapo che collega i diversi dipartimenti. Il tetto del corridoio è sostenuto da pilastri quadrati di larghezza $b$ su entrambi i lati. $D$ è la distanza tra i pilastri consecutivi sullo stesso lato e $L$ è la larghezza del percorso (vedi figura).
+Aditya è affascinato dal famoso "corridoio dell'infinito" dell'IITB. Il corridoio è un percorso molto lungo, rettilineo e coperto che collega diversi dipartimenti. Il tetto del corridoio è sostenuto, su entrambi i lati, da pilastri quadrati di larghezza $b$. Sia $D$ la distanza tra pilastri consecutivi sullo stesso lato e $L$ la larghezza del percorso (vedi figura).
 
 ```tikz
 \begin{document}
@@ -210,11 +210,11 @@ Aditya è affascinato dal famoso "corridoio infinito" dell'IITB. Il corridoio è
 \end{document}
 ```
 
-(a) (8 punti) Un giorno Aditya era in piedi al punto M (vedi figura), nel mezzo del corridoio, guardando avanti lungo il sentiero. Ha scoperto che non vede alcun oggetto al di fuori del corridoio oltre il pilastro $n^{\text{th}}$ su entrambi i lati. Derivare un'espressione per n.
+(a) (8 punti) Un giorno Aditya si trovava in piedi nel punto M (vedi figura), al centro del corridoio, e guardava avanti lungo il percorso. Si accorse di non poter vedere alcun oggetto all'esterno del corridoio, oltre la colonna $n^{\text{th}}$ su ciascun lato rispetto a lui. Deriva un'espressione per n.
 
-b) (3 punti) Supponiamo che lo spazio tra i pilastri successivi sia $D = 3$ m, la larghezza di ciascun pilastro sia $b = 0.3$ m e la larghezza del corridoio sia $L = 5$ m. Trova il valore numerico di n.
+(b) (3 punti) Si supponga che lo spazio tra i pilastri successivi sia di $D = 3$ m, che la larghezza di ciascun pilastro sia di $b = 0.3$ m e che la larghezza del corridoio sia di $L = 5$ m. Determinare il valore numerico di n.
 
-(c) (4 punti) Come cambierà la risposta nella parte (b) se Aditya si trovava in posizione N invece di M (vedi figura) e guardava attraverso pilastri lungo la riga superiore della figura?
+(c) (4 punti) In che modo cambierà la risposta della parte (b) se Aditya si trovasse nella posizione N invece che in M (vedi figura) e guardasse attraverso i pilastri lungo la riga superiore della figura?
 
 **Topic:** [[Geometric Optics]], [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Small-Angle Approximation (metodo)|Small-Angle Approximation]], [[Physical Modeling (metodo)|Physical Modeling]]

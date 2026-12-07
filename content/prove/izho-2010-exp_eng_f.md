@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="IZhO 2010 — Quesito 1" data-tags="kg/prova,paese/Kazakhstan,comp/IZhO,cluster/Fluid Mechanics,topic/fluid-mechanics,topic/newtonian-mechanics,topic/elasticity-materials"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="IZhO 2010 — Quesito 1" data-tags="kg/prova,paese/Kazakhstan,comp/IZhO,cluster/Fluid Mechanics,topic/fluid-mechanics,topic/newtonian-mechanics,topic/elasticity-materials,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -96,72 +96,72 @@ Make error estimation of the obtained values.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Lento movimento**
+**Ripresa al rallentatore**
 
-Lo scopo di questo lavoro è studiare il movimento dei corpi in un mezzo viscoso.
+Lo scopo di questo lavoro è studiare il moto dei corpi in un mezzo viscoso.
 
-## Elenco degli strumenti:
+## Elenco dell'equipaggiamento:
 
-1. Treppiede  
-2. Righello da 30 cm  
-3. Cronometro  
-4. Siringhe monouso da 10 ml  
-5. Gel liquido (sapone liquido) - 20 ml  
-6. Tubo di vetro con diametro interno D=4,6 mm  
-7. Stecche di legno (diametro 3 mm)  
-8. Un insieme di barre metalliche, lunghezza 4 cm, diametri d= 2,5; 3,0; 3,5; 4,0 mm  
-9. Vetro monouso  
-10. Fazzoletti per pulire il tavolo e le mani
+1. Treppiede
+2. Righello da 30 cm
+3. Cronometro
+4. Siringhe monouso da 10 ml
+5. Gel liquido (sapone liquido) - 20 ml
+6. Tubo di vetro con diametro interno – D=4,6 mm
+7. Bastoncini di legno (diametro 3 mm)
+8. Un insieme di barre metalliche, lunghe 4 cm, con diametri d= 2,5; 3,0; 3,5; 4,0 mm
+9. Vetro monouso
+10. Salviette per pulire il tavolo e le mani
 
-## Apparato sperimentale
+## Apparato
 
-In questo esperimento utilizzate la seguente configurazione: il tubo di vetro viene incollato alla punta della siringa, che a sua volta viene fissata al righello con nastro adesivo. Utilizzando la siringa si può riempire il tubo con il gel. Questa struttura può essere fissata verticalmente sul treppiede, sia con il tubo rivolto verso l’alto che verso il basso. All’interno del tubo si possono inserire barre metalliche o di legno, il movimento delle quali verrà studiato.
+In questo esperimento, utilizzare la seguente installazione. Il tubo di vetro è incollato all'estremità della siringa. Il tubo con la siringa è fissato alla riga con del nastro adesivo. Utilizzando la siringa, si può riempire il tubo con il gel. Questa configurazione può essere fissata verticalmente al treppiede, con il tubo rivolto verso l'alto o verso il basso. All'interno del tubo si possono collocare aste metalliche o di legno, il cui moto si esplorerà.
 
-Per completare con successo l’esperimento, seguite rigorosamente le istruzioni seguenti:
+Per completare con successo l'esperimento, seguite scrupolosamente le istruzioni qui di seguito:
 
-1. Assicuratevi che il tubo sia completamente riempito con il gel e che non ci siano bolle d’aria al suo interno;  
-2. Cambiate il gel nella siringa e nel tubo solo quando necessario;  
-3. Una volta inserita una barra metallica (o di legno) nel tubo, aspettate che inizi a muoversi regolarmente; per questo deve percorrere una distanza di circa 4-5 cm;  
-4. I risultati delle misurazioni presentano notevoli dispersioni, quindi tutte le misurazioni devono essere ripetute più volte;  
-5. Fate attenzione ai bordi taglienti del tubo!
+1. Assicurarsi che il tubo sia completamente riempito di gel e che all'interno non ci siano bolle d'aria;
+2. Sostituire il gel nella siringa e nel tubo solo quando necessario;
+3. Una volta inserita una barra metallica (o un bastoncino di legno) nel ricevitore, attendi che inizi a muoversi in modo regolare; per farlo, deve percorrere una distanza di circa 4-5 cm;
+4. I risultati delle misurazioni delle caratteristiche del moto presentano una dispersione significativa, pertanto tutte le misurazioni dovrebbero essere effettuate più volte;
+5. Fai attenzione al bordo affilato del tubo!
 
 ## Parte 1. Metallo
 
-Posizionate il tubo verticalmente con l’estremità aperta rivolta verso l’alto, in modo da poter inserire le barre metalliche al suo interno. Se necessario, eseguite un secondo esperimento semplicemente capovolgendo il tubo: quando la barra inizia a scendere, capovolgete il tubo e potete ripetere la misurazione.
+Posiziona il tubo in verticale con l'estremità aperta rivolta verso l'alto, in modo da poter inserire le aste metalliche nel tubo. Se necessario, esegui un secondo esperimento semplicemente capovolgendo il tubo: quando l'asta affonda, capovolgi il tubo e potrai ripetere la misurazione.
 
 ![[IZhO-2010-Exp_eng_f_p2_f1.png]]
 
-1. Dimostrate sperimentalmente che il movimento della barra all’interno del tubo è uniforme.
-In questo caso utilizzate esclusivamente barre metalliche di diametro $4,0\,\text{mm}$.
-Determinate con la massima precisione possibile la velocità della barra mentre scende nel gel. Calcolate l’errore nella misurazione della velocità.
+1. Dimostra sperimentalmente che il moto della sbarra all'interno del tubo è uniforme.
+In questo caso, utilizzare solo una barra metallica di diametro $4.0\,\text{mm}$. Determinare con la massima precisione possibile la velocità con cui la barra affonda nel gel. Calcolare l'errore della velocità misurata.
 
-2. Misurate la dipendenza della velocità delle barre (con lo stesso lunghezza) dal loro diametro.
-Disegnate un grafico che rappresenti questa dipendenza.
+2. Misura la dipendenza della velocità delle aste (della stessa lunghezza) dai loro diametri.
+Traccia un grafico della dipendenza ottenuta.
 
-3. Teoricamente, possiamo dimostrare che la velocità $V$ della barra dipende dall’espessore $h$ dello spazio tra le pareti del tubo e la superficie laterale della barra (se lo spazio è piccolo rispetto al raggio del tubo) secondo la seguente legge:
+3. Teoricamente, possiamo dimostrare che la velocità $V$ della sbarra dipende dallo spessore $h$ dello spazio tra le pareti del tubo e la superficie laterale della sbarra (se lo spazio è piccolo rispetto al raggio del tubo) secondo la legge
 
 $$
-V = C h^{\gamma},
-\tag{1}
+V = C h^{\gamma}, \tag{1}
 $$
 
-dove $C$ è una costante.
-Utilizzando i vostri dati sperimentali, verificate se questa dipendenza corrisponde alla realtà.
+dove $C$ è una costante. Utilizzando i tuoi dati sperimentali, verifica se questa dipendenza vale.
 
-4. Determinate l’indice di potenza $\gamma$ nella formula (1) che meglio si adatta ai dati sperimentali.
-Fate un’estimazione dell’errore nel valore ottenuto per questo indice di potenza $\gamma$.
+4. Determinare l'indice di potenza $\gamma$ nella formula (1) che si adatta nel modo più accurato ai dati sperimentali.
+Stima l'errore del valore ottenuto di questo indice di potenza $\gamma$.
 
-5. Fornire una breve spiegazione teorica del risultato ottenuto nel quesito 4.
+5. Fornire una breve giustificazione teorica del risultato ottenuto nella Domanda 4.
 
 **Parte 2. Legno**
 
-Capovolgete la siringa con il tubo rivolto verso il basso. Inserite una barra di legno nel tubo (dall’interno) e osservate come si muove lentamente. La barra di legno deve essere completamente immersa nel fluido durante il movimento.
+Capovolgi la siringa con il tubo rivolto verso il basso. Inserisci un'asta di legno nel tubo (dal basso); poi l'asta emergerà lentamente. Devi studiare il moto dell'asta di legno. Quando si muove, l'asta di legno deve essere completamente immersa nel fluido.
 
-1. Dimostrate sperimentalmente che il movimento della barra all’interno del tubo è uniforme.
-Misurate con la massima precisione possibile la velocità della barra nel gel. Fate un’estimazione dell’errore nella misurazione della velocità.
-Per eseguire questo esperimento, utilizzate una stecca il più lunga possibile.
+1. Dimostra sperimentalmente che il moto della sbarra all'interno del tubo è uniforme.
+Misura la velocità dell'asta nel gel con la massima precisione possibile. Stima l'errore del valore di velocità ottenuto. Per condurre questo esperimento, utilizza un'asta di lunghezza massima.
 
-2. Indaguate sulla dipendenza della velocità della barra dal suo lunghezza. Disegnate un grafico che rappresenti questa dipendenza.
-Fate un’estimazione dell’errore nei valori ottenuti.
+2. Indaga la dipendenza della velocità dell'asta dalla sua lunghezza. Traccia un grafico della dipendenza ottenuta.
+Effettua la stima dell'errore dei valori ottenuti.
 
-3. Fornire una breve spiegazione teorica del risultato ottenuto nel quesito 2.
+3. Fornisci una breve spiegazione teorica del risultato ottenuto nella Domanda 2.
+
+**Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]], [[Elasticity & Materials]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]

@@ -10,6 +10,9 @@ pdf: gare di altri paesi/Brasile/OBF2023_Provas/fase2_gab_v2.pdf
 cluster: Meccanica
 n_problemi: '1'
 tags:
+  - topic/newtonian-mechanics
+  - topic/oscillations-e-waves
+  - topic/circuits
   - kg/prova
   - anno/2023
   - paese/Brasile

@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2018 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2018 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Onde e Oscillazioni,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -106,82 +106,22 @@ Intensity of the reflected signal
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 1 (10 punti)
-Diagnostiche ad ultrasuoni
-In medicina, le onde ultrasuoni vengono utilizzate per l'imaging inviandole nel corpo e analizzando le riflessioni che si verificano ai confini tra diversi tessuti. Quando un'onda sonora colpisce un limite perpendicolare, una frazione dell'intensità del suono viene riflessa. Le quantità $Z_1$ e $Z_2$ indicano le impedanze acustiche dei due tipi di tessuto. Per una buona approssimazione, l'impedenza acustica di un tessuto può essere calcolata come il prodotto della velocità del suono in esso e della sua densità.
-Le informazioni sul tempo di viaggio del segnale riflesso e la sua intensità consentono quindi di trarre conclusioni sulla regione del corpo sotto esame. La tabella seguente elenca le densità e le velocità di suono di diversi media e tipici tessuti corporei.
-a) Calcolare la frazione di intensità del suono incidente che si riflette al passaggio da tessuto adiposo a tessuto muscolare, e spiegare perché un gel basato sull'acqua è solitamente applicato alla pelle prima di un esame ultrasound.
-Le onde ultrasonore sono attenuate esponenzialmente nel tessuto corporeo, dove, a buona approssimazione, l'attenuazione è proporzionale alla frequenza dell'onda ultrasonora. Nella colonna a destra della tabella troverete alcune costanti tipiche di attenuazione. D'altra parte, una frequenza più alta porta a una migliore risoluzione spaziale. Pertanto, la frequenza massima di ultrasuoni a cui il segnale rilevato non è ancora troppo debole per l'evaluare è solitamente scelta per l'esame.
-b) Considerare un strato di muscolo di 10 cm di spessore. Determina la frequenza massima che un'onda ad ultrasuoni può avere se la sua intensità, dopo aver attraversato lo strato, deve essere almeno un migliaio del valore iniziale. Estimare la potenza di risoluzione raggiungibile con questo, assumendo che la risoluzione corrisponda approssimativamente alla lunghezza d'onda dell'ultrasuono.
-Ora puoi provare il tuo primo semplice esame ad ultrasuoni. The adjacent figure shows a body in water that is to be examined using ultrasound waves. Per fare questo, la sonda ultrasuonica è posizionata a uno dei punti A a D ed emette onde sonore di frequenza $3{,}5\ \text{MHz}$ in brevi impulsi lungo la direzione della freccia.
-Il grafico mostra il profilo di intensità del polso di ultrasuono riflesso misurato dal campione di ultrasuoni.
-c) Determinare da quale dei punti A a D è stata effettuata l'esame e giustificare se il corpo è più probabile fatto di tessuto adiposo o muscolare.
-Medium/
-Tissue
-Densità
-in $\text{g/cm}^3$
-Velocità del suono
-in $\text{m/s}$
-Attenuazione costante
-in $\text{m}^{-1}\,\text{MHz}^{-1}$
-Air
-0.0012
-340
-38
-Grasso
-0.92
-1450
-11
-Acqua
-1.00
- 1480
-0.05
-Muscolo
-1.07
-1580
-25
-Bone
-1.6
-4080
-200
-Registrare ora a
-www.ipho.info
-per il
-La concorrenza!
-0
-2
-4
-6
-8
-10 12 14 16
-mm
-A
-B
-C
-D
-Acqua
-Il piede del bambino come immagine ad ultrasuoni.
-2
-4
-6
-8
-10
-12
-14
-16
-18
-20
-Tempo / $\mu\text{s}$
-Intensità del segnale riflesso
+Problema 1 (10 punti) Diagnostica ecografica In medicina, le onde ultrasonore vengono utilizzate per l'imaging inviandole all'interno del corpo e analizzando i riflessi che si verificano ai confini tra tessuti diversi. Quando un'onda sonora incide perpendicolarmente su tale confine, una frazione dell'intensità sonora viene riflessa. Le grandezze $Z_1$ e $Z_2$ indicano le impedenze acustiche dei due tipi di tessuto. Con buona approssimazione, l'impedenza acustica di un tessuto può essere calcolata come il prodotto della velocità del suono al suo interno per la sua densità. Le informazioni sul tempo di percorrenza del segnale riflesso e sulla sua intensità consentono quindi di trarre conclusioni sulla regione corporea esaminata. La tabella seguente elenca le densità e le velocità del suono di diversi mezzi e di tessuti corporei tipici.
+a) Calcola la frazione dell'intensità sonora incidente che viene riflessa al passaggio dal tessuto adiposo al tessuto muscolare, e spiega perché, prima di un esame ecografico, di solito si applica sulla pelle un gel a base d'acqua.
+Le onde ultrasoniche vengono attenuate in modo esponenziale nel tessuto corporeo, dove, con buona approssimazione, l'attenuazione è proporzionale alla frequenza dell'onda ultrasonica. Nella colonna di destra della tabella si trovano alcune costanti di attenuazione tipiche. D'altra parte, una frequenza più elevata comporta una migliore risoluzione spaziale. Pertanto, per l'esame si sceglie di solito la frequenza ultrasonica massima alla quale il segnale rilevato non è ancora troppo debole per essere valutato.
+b) Si consideri uno strato di tessuto muscolare spesso 10 cm. Si determini la frequenza massima che può avere un'onda ultrasonica affinché, dopo aver attraversato lo strato, la sua intensità sia almeno un millesimo del valore iniziale. Si stimi la capacità risolutiva ottenibile con ciò, supponendo che la risoluzione corrisponda approssimativamente alla lunghezza d'onda dell'onda ultrasonica.
+Ora puoi tentare il tuo primo semplice "esame ecografico". La figura adiacente mostra un corpo immerso nell'acqua che deve essere esaminato mediante onde ultrasoniche. A tal fine, la sonda ecografica viene posizionata in uno dei punti da A a D ed emette, in brevi impulsi, onde sonore di frequenza $3{,}5\ \text{MHz}$ lungo la direzione della freccia. Il grafico mostra il profilo di intensità dell'impulso ultrasonico riflesso misurato dalla sonda ecografica.
+c) Determina da quale dei punti da A a D è stato effettuato l'esame e motiva se il corpo è più probabilmente composto da tessuto adiposo o da tessuto muscolare.
+Densità media/tissutale in $\text{g/cm}^3$ Velocità del suono in $\text{m/s}$ Costante di attenuazione in $\text{m}^{-1}\,\text{MHz}^{-1}$ Aria 0.0012 340 38 Grasso 0.92 1450 11 Acqua 1.00 1480 0.05 Muscolo 1.07 1580 25 Osso 1.6 4080 200 Iscriviti ora su www.ipho.info per la competizione! 0 2 4 6 8 10 12 14 16 mm A B C D Acqua Piede del neonato come immagine ecografica. 2 4 6 8 10 12 14 16 18 20 Tempo / $\mu\text{s}$ Intensità del segnale riflesso
 
 
 <!--fig:start-->
 ![[_attachments/49_IPhO_2018_1Rd_Handzettel_web/49_IPhO_2018_1Rd_Handzettel_web_p2_f1.png]]
-*Body in water, points A B C D *
+*Corpo nell'acqua, punti A B C D*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/49_IPhO_2018_1Rd_Handzettel_web/49_IPhO_2018_1Rd_Handzettel_web_p2_f2.png]]
-*Reflected ultrasound intensity vs time*
+*Intensità dell'ultrasuono riflesso in funzione del tempo*
 <!--fig:end-->
 
 **Topic:** [[Oscillations & Waves]]
@@ -192,7 +132,7 @@ Intensità del segnale riflesso
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2018 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Onde e Oscillazioni,object/nucleus,object/atom"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2018 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Onde e Oscillazioni,object/nucleus,object/atom,topic/nuclear-e-particle-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -227,7 +167,7 @@ Supponiamo che solo $\alpha$ e $\beta$ decadi si verificino nella catena di deca
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2018 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Onde e Oscillazioni,object/block"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2018 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Onde e Oscillazioni,object/block,topic/newtonian-mechanics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -261,7 +201,7 @@ Determine quando e a quale punto sul binario si è verificato il collasso delle 
 
 <!--fig:start-->
 ![[_attachments/49_IPhO_2018_1Rd_Handzettel_web/49_IPhO_2018_1Rd_Handzettel_web_p3_f3.png]]
-*Posizioni delle casse A e B sulla rotaia*
+*Positions of boxes A and B on the rail*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]]
@@ -272,7 +212,7 @@ Determine quando e a quale punto sul binario si è verificato il collasso delle 
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="IPhO 2018 — Quesito 4" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Onde e Oscillazioni,object/tank-container"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="IPhO 2018 — Quesito 4" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Onde e Oscillazioni,object/tank-container,topic/geometric-optics,topic/thermodynamics,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -345,78 +285,24 @@ We need them, these young scientific talents. Young people should learn to deal 
 **Topic:** [[Geometric Optics]], [[Thermodynamics]], [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1wSo7yiIMbVg1Pm5bey5w4xocThRVXK1L/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 4 (10 punti)
-Sciacca di scambio
-Una canna è immersa nel mezzo di un bicchiere partialmente riempito di un liquido trasparente. Quando si osserva il vetro dal lato e si muove la canna perpendicolare alla linea di vista e lungo il diametro, la canna all'interno del liquido sembra essere spostata rispetto alla canna sopra il liquido.
-La foto, equipaggiata con una scala, mostra la situazione in cui la parte dello stucco nel liquido sembra essere appena separata dalla parte sopra.
-Il diametro del vetro a sottile parete utilizzato è $14{,}4$ cm. Supponiamo che il vetro sia visto da una distanza che è grande rispetto al diametro del vetro.
-Determina circa l'indice di refraczione del liquido.
-Problema minore (10 punti)
-Dieta di ghiaccio
-"Che diavolo stai facendo?" Hanna chiede al vicino, che torna a casa con un intero cartone di gelato. "A partire da oggi, sto seguendo una dieta con gelato", risponde. "Mi scusi?"
-"Quasi semplice", spiega Tom, e mostra la confezione. "Il gelato ha un valore energetico di circa 350 kJ per 100 g. Ma per riscaldarsi e far fondere l'icone mentre lo mangia, il mio corpo deve spendere molto più energia. Così posso mangiare il più gelato che voglio e persino perdere peso nel processo!"
-- Questo può funzionare? Hanna rimane scettica.
-Usando estimate adeguate, giudicate se il piano di dieta di Tom può avere successo. Cerca qualsiasi valore numerico aggiuntivo che ti serve in un libro o su Internet.
-0
-10
-20
-30
-40
-50
-60
-70
-80 x/cm
-Cassa A
-Cassa B
-0
-1
-2
-3
-4
-5
-cm
-sciencesolymppiaden.de
-Mostra il tuo talento!
-Chi è l'IPhO mirato?
-Alunni
-Se sei un allievo, l'IPhO e la PhysicsOlympic in Germania ti offrono molte opportunità per impegnarti intensamente con i problemi della fisica, per sperimentare la fisica come una disciplina scientifica eccitante, per testare i tuoi limiti e, non ultimo, per incontrare persone interessanti.
-Per prepararsi ai 3 e 4 round, si svolge un training di problem solving in cui ricevi consigli dettagliati sul tuo lavoro e puoi quindi migliorare le tue capacità di problem solving ancora una volta.
-Anche se non si arriva a quel punto, semplicemente passare il primo round è già un risultato speciale e una vera distinzione.
-Bene, be brave!
-Docenti
-Come insegnante, puoi usare i problemi della competizione di selezione per offrire una sfida agli studenti che sono particolarmente capaci o interessati alla fisica, e incoraggiarli verso un impegno più profondo con i temi della fisica. In questo modo l'IPhO può servire come strumento di sostegno individuale. I problemi del primo round in particolare non sono solo adatti al meglio in una classe di abitur. Piuttosto, si scopre che un coinvolgimento precoce con i problemi della concorrenza è un importante elemento di costruzione per la partecipazione successiva, e può anche essere molto divertente lungo il percorso.
-Quindi sentitevi liberi di incoraggiare i vostri alunni a presentare soluzioni anche ai problemi individuali, perché solo coloro che non partecipano possono veramente perdere.
-Scuole
-Incoraggiando la partecipazione a competizioni, le scuole possono accentuare il loro profilo e utilizzare questi, nel senso di arricchimento, come complemento alle offerte scolastiche. Le competizioni forniscono così ambienti di apprendimento diversificati e differenziati per gli studenti partecipanti. Nel settore delle materie STEM, le olimpiadi, almeno nelle fasi successive, rappresentano una competizione rivolta a giovani particolarmente motivati e ad alto rendimento. Tuttavia, partecipare ai round di entrata non solo vale la pena, ma può anche contribuire a una motivazione duratura per i temi STEM.
-In molti stati federali, comunque, la partecipazione può essere riconosciuta come un'impresa speciale di apprendimento o come un documento di tema/seminario per l'abito dei vostri alunni.
-Interessato in più della fisica?
-L'IPhO è uno dei sei concorsi scientifici nazionali per gli studenti organizzati dall'IPNthe ScienceOlympics. Oltre alle competizioni di selezione per le Olimpiadi internazionali in Biologia (IBO), Chimica (IChO) e Fisica (IPhO), queste includono l'International Junior Science Olympiad (IJSO), l'European Science Olympiad (EUSO) e il Federal Environment Competition (BUW). Insieme si rivolge agli studenti dall'inizio della scuola secondaria fino alla fine del loro anno scolastico e, attraverso una stretta rete, offre la possibilità di sostenere duratamente le abilità e gli interessi scientifici.
-Ulteriori informazioni sulle ScienceOlympiaden si trovano su www.scienceolympiaden.de.
-Cari studenti, cari genitori, cari insegnanti,
-coloro che amano risolvere problemi matematici, che si divertono con la fisica, la biologia e la chimica, che sono affascinati dalla tecnologia, sono esattamente nel posto giusto ai ScienceOlympiads dell'Istituto Leibniz. Solvendo problemi eccitanti e difficili, i giovani talenti acquisiscono informazioni sulla ricerca scientifica. Nell'ambito del concorso federale per l'ambiente, sviluppano inoltre le proprie idee e progetti su temi ambientali o di sostenibilità.
-Per molti anni, il Ministero federale dell'Educazione e della Ricerca si è impegnato ad aiutare i bambini e i giovani a scoprire il mondo delle scienze naturali e le loro possibilità. Perché la scienza non è una fortezza di fatti, ma un processo dinamico, alimentato dalla curiosità e dalla gioia della scoperta. Le persone con conoscenze scientifiche possono fare domande più precise, per esempio sul cambiamento climatico o sull'ingegneria genetica. Ecco perché vogliamo svegliare coscientemente il fascino che emana dalla scienza e dalla ricerca, e sosteniamo varie competizioni giovanili su argomenti STEM: matematica, informatica, scienze naturali e tecnologia. Vogliamo incoraggiare gli studenti a dimostrare le loro capacità al di là delle lezioni di materia.
+Problema 4 (10 punti) Paglia spostata Una paglia viene immersa nel centro di un bicchiere parzialmente pieno di un liquido trasparente. Quando si osserva il bicchiere di lato e si sposta la paglia perpendicolarmente alla linea di vista e lungo il diametro, la paglia all'interno del liquido sembra spostata rispetto alla paglia sopra il liquido. La foto, dotata di scala, mostra la situazione in cui la parte della paglia immersa nel liquido sembra appena staccarsi dalla parte sopra il liquido. Il diametro del bicchiere dalle pareti sottili utilizzato qui è di $14{,}4$ cm. Si assuma che il bicchiere venga osservato da una distanza grande rispetto al diametro del bicchiere. Determinare approssimativamente l'indice di rifrazione del liquido. Problema per studenti più giovani (10 punti) Dieta al gelato "Ma che diavolo stai facendo?" chiede Hanna al suo vicino, che torna a casa con un'intera confezione di gelato. "Da oggi inizio una dieta a base di gelato," risponde lui. "Come, scusa?" "È molto semplice," spiega Tom, mostrandole la confezione. "Il gelato ha un valore energetico di circa 350 kJ per 100 g. Ma per riscaldare e far sciogliere il gelato mentre lo mangio, il mio corpo deve spendere molta più energia. In questo modo posso mangiare tutto il gelato che voglio e persino perdere peso nel frattempo!" Può davvero funzionare? Hanna resta scettica. Usando stime appropriate, valuta se il piano dietetico di Tom può avere successo. Cerca su un libro o su Internet eventuali valori numerici aggiuntivi di cui hai bisogno. 0 10 20 30 40 50 60 70 80 x/cm Scatola A Scatola B 0 1 2 3 4 5 cm scienceolympiaden.de Mostra il tuo talento! A chi è rivolta l'IPhO? Studenti Se sei uno studente, l'IPhO e la PhysikOlympiade in Germania ti offrono molte opportunità per confrontarti intensamente con problemi di fisica, per vivere la fisica come una disciplina scientifica entusiasmante, per mettere alla prova i tuoi limiti e, non da ultimo, per incontrare persone interessanti. Per prepararti ai 3° e 4° turni, si tiene un addestramento alla risoluzione dei problemi in cui ricevi suggerimenti dettagliati sul tuo lavoro e puoi così migliorare ancora una volta le tue capacità di risoluzione dei problemi. Anche se non riesci ad arrivare fin lì, il semplice superamento del primo turno è già un risultato speciale e un vero riconoscimento. Quindi, sii coraggioso! Insegnanti In qualità di insegnante, puoi usare i problemi della competizione di selezione per offrire una sfida agli studenti particolarmente capaci o interessati alla fisica, e per incoraggiarli a impegnarsi più a fondo con gli argomenti di fisica. In questo modo, l'IPhO può fungere da strumento di sostegno individuale. In particolare, i problemi del 1° turno non sono adatti soltanto ai migliori di una classe che sostiene l'Abitur. Anzi, si scopre che un primo contatto con i problemi della competizione costituisce un elemento fondamentale per una partecipazione riuscita in seguito e può anche risultare molto divertente lungo il percorso. Quindi, sentitevi liberi di incoraggiare i vostri alunni a inviare soluzioni anche per singoli problemi; infatti, solo chi non partecipa può davvero perdere. Scuole: incoraggiando la partecipazione alle competizioni, le scuole possono affinare il proprio profilo e utilizzare tali competizioni, in senso di arricchimento, come complemento all'offerta scolastica. Le competizioni offrono così agli alunni partecipanti ambienti di apprendimento vari e differenziati. Nel campo delle materie STEM, le Olimpiadi — almeno nei turni successivi — rappresentano una competizione rivolta a giovani particolarmente motivati e di alto rendimento. Ciononostante, anche la partecipazione ai turni di ingresso non è solo opportuna, ma può contribuire a una motivazione duratura per le tematiche STEM. Tra l'altro, in molti Länder la partecipazione può essere riconosciuta come risultato di apprendimento speciale oppure come elaborato di materia/seminario per l'Abitur dei vostri alunni. Siete interessati a qualcosa di più della fisica? L'IPhO è una delle sei competizioni scientifiche nazionali per gli alunni organizzate dall'IPN: le ScienceOlympiaden. Oltre alle competizioni di selezione per le Olimpiadi internazionali di biologia (IBO), di chimica (IChO) e di fisica (IPhO), queste comprendono l'International Junior Science Olympiad (IJSO), l'European Science Olympiad (EUSO) e il Federal Environment Competition (BUW). Insieme, si rivolgono agli alunni dall'inizio della scuola secondaria fino a dopo la fine dei loro anni scolastici e, grazie a una stretta rete di collaborazione, offrono la possibilità di un sostegno duraturo per le capacità e gli interessi scientifici. Ulteriori informazioni sulle ScienceOlympiaden sono disponibili su www.scienceolympiaden.de. Cari alunni, cari genitori, cari insegnanti: coloro che amano risolvere problemi matematici, che si divertono con la fisica, la biologia e la chimica, che sono affascinati dalla tecnologia, si trovano esattamente nel posto giusto alle ScienceOlympiaden dell'Istituto Leibniz. Mentre risolvono problemi entusiasmanti e impegnativi, i giovani talenti acquisiscono conoscenze sulla ricerca scientifica. Nell'ambito del Federal Environment Competition, sviluppano inoltre idee e progetti propri su temi ambientali o di sostenibilità. Da molti anni, il Ministero federale dell'Istruzione e della Ricerca si impegna ad aiutare bambini e giovani a scoprire il mondo delle scienze naturali e le possibilità che esse offrono. La scienza, infatti, non è una fortezza di fatti, bensì un processo dinamico, alimentato dalla curiosità e dal piacere della scoperta. Le persone che possiedono conoscenze scientifiche possono porre domande più precise, ad esempio sul cambiamento climatico o sull'ingegneria genetica. Ecco perché vogliamo risvegliare consapevolmente il fascino che emana dalla scienza e dalla ricerca, e sosteniamo varie competizioni per giovani su temi STEM: matematica, informatica, scienze naturali e tecnologia. Vogliamo incoraggiare gli alunni a dimostrare le proprie capacità al di là delle lezioni disciplinari.
 
-Grazie a tutti i nostri insegnanti e genitori che ispirano i giovani alle scienze naturali e li sostengono in progetti e concorsi. La Germania ha bisogno di giovani talenti scientifici che guidino il progresso e contribuiscano a plasmare il nostro futuro. Spero che molti studenti saranno colpiti dal desiderio di partecipare ai concorsi, e auguro loro tutti grandi successi.
-Prof. Dr. Johanna Wanka
-Ministro federale dell'istruzione e della ricerca
-Cari studenti, cari insegnanti, cari genitori,
-Le ScienceOlympiades sono una grande opportunità per provare, promuovere e dimostrare interesse scientifico e talento anche più intensamente e indipendentemente di quanto spesso sia possibile nelle lezioni. Competitions like the ScienceOlympiads support our pupils in unfolding and further developing their individual talents. Li motivano a realizzare risultati straordinari. Ma trasmettono anche che la partecipazione vale la pena in se stessa, indipendentemente dal risultato personale. La Conferenza permanente dei ministri dell'istruzione e degli affari culturali raccomanda quindi con piacere la partecipazione ai vari concorsi delle ScienceOlympics. Migliaia di studenti già partecipano anno dopo anno.
-Abbiamo bisogno di loro, di questi giovani talenti scientifici. I giovani dovrebbero imparare a trattare in modo responsabile la natura, l'ambiente e la tecnologia. Dovrebbero riconoscere la dimensione scientifica della nostra esistenza e contribuire a risolvere i problemi dell'umanità come il cambiamento climatico, la scarsità di energia e la minaccia alle condizioni di vita naturali. Per questo hanno bisogno di conoscenze e competenze scientifiche. Le ScienceOlympics fanno un importante contributo a questo
+Ringrazio gli insegnanti e i genitori che ispirano i giovani verso le scienze naturali e li sostengono nei progetti e nelle competizioni. La Germania ha bisogno di giovani talenti scientifici che spingano avanti il progresso e contribuiscano a plasmare il nostro futuro. Spero che molti alunni siano presi dal desiderio di partecipare alle competizioni e auguro a tutti loro un grande successo. Prof.ssa Dr.ssa Johanna Wanka, Ministra federale dell'Istruzione e della Ricerca. Cari alunni, cari insegnanti, cari genitori, le ScienceOlympiaden rappresentano una grande opportunità per sperimentare, coltivare e dimostrare interesse e talento scientifici, in modo ancora più intenso e autonomo di quanto sia spesso possibile durante le lezioni. Competizioni come le ScienceOlympiaden sostengono i nostri alunni nello sviluppare e nel coltivare ulteriormente i loro talenti individuali. Li motivano a raggiungere risultati straordinari. Ma trasmettono anche il messaggio che la partecipazione vale di per sé, indipendentemente dal risultato personale. La Conferenza permanente dei ministri dell'Istruzione e degli Affari culturali raccomanda pertanto con piacere la partecipazione alle varie competizioni delle ScienceOlympiaden. Migliaia di alunni vi partecipano già di anno in anno. Abbiamo bisogno di loro, di questi giovani talenti scientifici. I giovani dovrebbero imparare a rapportarsi in modo responsabile con la natura, l'ambiente e la tecnologia. Dovrebbero riconoscere la dimensione scientifica della nostra esistenza e dovrebbero contribuire a risolvere i problemi dell'umanità, come il cambiamento climatico, la scarsità di energia e la minaccia alle condizioni naturali di vita. A tal fine, hanno bisogno di solide conoscenze e competenze scientifiche. Le ScienceOlympiaden danno un contributo importante a questo fine.
 
 
 <!--fig:start-->
 ![[_attachments/49_IPhO_2018_1Rd_Handzettel_web/49_IPhO_2018_1Rd_Handzettel_web_p3_f4.png]]
-Foto di stalla in vetro con scala
+*Foto di paglia in un bicchiere con una scala*
 <!--fig:end-->
 
 **Topic:** [[Geometric Optics]], [[Thermodynamics]], [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1wSo7yiIMbVg1Pm5bey5w4xocThRVXK1L/view)

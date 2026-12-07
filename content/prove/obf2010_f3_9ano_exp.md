@@ -136,7 +136,7 @@ with specific instructions.
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2010 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Ottica,object/block"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2010 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Ottica,object/block,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -202,87 +202,85 @@ PARTE I – PROPRIEDADES GEOMÉTRICAS
 
 <div class="qlang-split" data-lang="it"></div>
 
-04) La durata di questa prova è di due ore e trenta minuti, e l'alunno deve rimanere in aula per almeno novanta minuti.
+04) La durata di questa prova è di due ore e trenta minuti, e lo studente deve
+Rimanere nella sala per almeno novanta minuti.
 
-Osservazione:
-Alla fine di questo fascicolo puoi trovare una tabella con i valori della funzione seno tra
-$0$ e $90^\circ$.
+Nota: alla fine di questo quaderno puoi trovare una tabella con i valori della funzione seno tra $0$ e $90^\circ$.
 
-PROPRIETÀ OTTICHE DI ELEMENTI IN ACRILICO
+Proprietà ottiche degli elementi in acrilico
 
-Introduzione (leggere attentamente):
-L'acrilico o polimetilmetacrilato è un materiale termoplastico rigido e trasparente. Ha densità media di
-$1{,}19\ \text{g/cm}^3$. L'acrilico è la plastica più utilizzata nella fabbricazione di elementi ottici di precisione. La sua trasparenza è di circa il 92% e superiore ad altri tipi di plastica.
-L'obiettivo di questa pratica è determinare le proprietà ottiche dell'acrilico, più precisamente il suo indice di rifrazione. L'indice di rifrazione ($n$) è il rapporto tra la velocità della luce nel vuoto ($c$) e la velocità della luce in un determinato mezzo ($v$). La proprietà è descritta dalla seguente relazione:
+Introduzione (leggere attentamente): L'acrilico, o polimetilmetacrilato, è un materiale termoplastico rigido e trasparente. Ha una densità media di $1{,}19\ \text{g/cm}^3$. L'acrilico è la plastica più utilizzata nella fabbricazione di elementi ottici di precisione. La sua trasparenza è di circa il 92% ed è superiore a quella di altri tipi di plastica. L'obiettivo di questa pratica è determinare le proprietà ottiche dell'acrilico, più precisamente il suo indice di rifrazione. L'indice di rifrazione ($n$) è il rapporto tra la velocità della luce nel vuoto ($c$) e la velocità della luce in un determinato mezzo ($v$). La proprietà è descritta dalla seguente relazione:
 
 $$n = \frac{c}{v}$$
 
-La Legge della Rifrazione, nota come legge di Snell-Descartes, mostra la relazione tra gli indici di rifrazione dei materiali e gli angoli di rifrazione di un fascio di luce quando attraversa l'interfaccia tra due materiali diversi. La relazione è scritta come:
+La Legge della Rifrazione, nota come legge di Snell-Descartes, mostra la relazione tra gli indici di rifrazione dei materiali e gli angoli di rifrazione di un fascio di luce quando attraversa l'interfaccia tra due materiali diversi. La relazione è espressa come:
 
 $$n_1 \times \operatorname{sen}(\theta_1) = n_2 \times \operatorname{sen}(\theta_2)$$
 
-Kit sperimentale:
-Il kit sperimentale è composto dalle seguenti parti:
+Kit sperimentale: Il kit sperimentale è composto dalle seguenti parti:
 
-1 – Sorgente di luce collimata – composta da un cilindro di alluminio e un LED (diodo a emissione di luce) bianco al suo interno. La sorgente è alimentata da due pile AA da $1{,}5$ Volt. Per accendere la sorgente è necessario che le pile siano inserite con le polarità corrette nel portapile. La sorgente deve essere utilizzata su una superficie piana, ed è possibile seguire il percorso del fascio luminoso su un foglio di carta bianca. I disegni che saranno richiesti devono essere fatti sui fogli di carta del quaderno delle soluzioni.
-Osservazione: Prima di collegare le pile verificate la polarità (+ o -) nel portapile e sulle pile. Se le pile vengono inserite in modo errato il LED non si accenderà.
-Attenzione: Non tirate i fili di alimentazione della sorgente perché potrebbero staccarsi dal portapile e/o dal LED.
+1 – Fonte di luce collimata – composta da un cilindro di alluminio e da un LED (diodo emettitore di luce) bianco all'interno. La fonte è alimentata da due pile AA da $1{,}5$ volt. Per accendere la fonte, è necessario inserire le pile nel supporto per pile con le polarità corrette. La fonte deve essere utilizzata su una superficie piana; è possibile seguire il percorso del fascio luminoso su un foglio di carta bianca. I disegni che saranno richiesti devono essere eseguiti sui fogli di carta del quaderno delle soluzioni. Nota: prima di collegare le pile, verificare la polarità (+ o -) sul supporto e sulle pile. Se le pile vengono inserite in modo errato, il LED non si accenderà. Attenzione: non tirare i fili di alimentazione della fonte, poiché potrebbero staccarsi dal supporto e/o dal LED.
 
-2 – Strumenti di misura: un righello da $20\ \text{cm}$; un goniometro da $180^\circ$ e una matita.
+2 – Strumenti di misura: un righello di $20\ \text{cm}$; un goniometro di $180^\circ$ e una matita.
 
 3 – Elemento Ottico – Una barra quadrata di acrilico.
 
-Tutto il materiale è riposto in una cartelletta di plastica trasparente. Maneggiate con cura e identificate le parti. Al termine della prova riponete tutto il materiale nuovamente dentro la cartelletta e consegnatela al commissario. È espressamente proibito portare via il materiale.
+Tutto il materiale è riposto in una cartella di plastica trasparente. Maneggiarlo con cura e identificare le parti. Al termine della prova, rimettere tutto il materiale nella cartella e consegnarla al sorvegliante. È espressamente vietato portare con sé il materiale.
 
-FOTO DEL KIT E DEL FUNZIONAMENTO DELLA SORGENTE
+FOTO DEL KIT E DELL'OPERAZIONE DELLA FONTE
 
-SORGENTE DI LUCE
+FONTE DI LUCE
 
 PARTE I – PROPRIETÀ GEOMETRICHE
 
+**Topic:** [[Geometric Optics]]
+**Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
+**Objects:** [[Block (object)|Block]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1lPJoLOa67zdWSwuZbSffIYqPKO57n-GB/view)
+
 <div class="qlang-split" data-lang="en"></div>
 
-04) The duration of this exam is two hours and thirty minutes, and the student must remain in the room for at least ninety minutes.
+04) The duration of this test is two hours and thirty minutes, and the student must
+Remain in the room for at least ninety minutes.
 
-Note:
-At the end of this booklet you can find a table with values of the sine function between
-$0$ and $90^\circ$.
+Note: At the end of this workbook, you may find a table of sine function values between $0$ and $90^\circ$.
 
-OPTICAL PROPERTIES OF ACRYLIC ELEMENTS
+Optical Properties of Acrylic Elements
 
-Introduction (read carefully):
-Acrylic or polymethyl methacrylate is a rigid and transparent thermoplastic material. It has an average density of
-$1{,}19\ \text{g/cm}^3$. Acrylic is the plastic most used in the manufacture of precision optical elements. Its transparency is about 92% and higher than other types of plastic.
-The objective of this practice is to determine the optical properties of acrylic, more precisely its refractive index. Refractive index ($n$) is the ratio between the speed of light in vacuum ($c$) and the speed of light in a given medium ($v$). The property is described by the following relation:
+Introduction (read carefully): Acrylic or polymethyl methacrylate is a rigid, transparent thermoplastic material. It has an average density of $1{,}19\ \text{g/cm}^3$. Acrylic is the most widely used plastic in the manufacture of precision optical components. Its transparency is about 92% and is higher than that of other types of plastic. The aim of this experiment is to determine the optical properties of acrylic, more precisely its refractive index. Refractive index ($n$) is the ratio of the speed of light in a vacuum ($c$) to the speed of light in a given medium ($v$). The property is described by the following relationship:
 
 $$n = \frac{c}{v}$$
 
-The Law of Refraction, known as the Snell-Descartes law, shows the relationship between the refractive indices of materials and the refraction angles of a light beam when crossing the interface between two different materials. The relation is written as:
+The Law of Refraction, known as Snell-Descartes' law, shows the relationship between the refractive indices of materials and the refraction angles of a beam of light as it passes through the interface between two different materials. The relationship is written as:
 
 $$n_1 \times \operatorname{sen}(\theta_1) = n_2 \times \operatorname{sen}(\theta_2)$$
 
-Experimental kit:
-The experimental kit consists of the following parts:
+Experimental kit: The experimental kit consists of the following parts:
 
-1 – Collimated light source – consisting of an aluminum cylinder and a white LED (light-emitting diode) inside it. The source is powered by two AA batteries of $1{,}5$ Volts. To turn on the source, the batteries must be inserted with the correct polarities in the battery holder. The source is to be used on a flat surface, and it is possible to follow the path of the light beam on a sheet of white paper. The drawings that will be requested must be made on the sheets of paper in the solutions notebook.
-Note: Before connecting the batteries, check the polarity (+ or -) on the holder and on the batteries. If the batteries are inserted incorrectly, the LED will not turn on.
-Caution: Do not pull the power wires of the source because they may become disconnected from the holder and/or the LED.
+1 – Collimated light source – consisting of an aluminum cylinder with a white LED (light-emitting diode) inside it. The source is powered by two AA batteries of $1{,}5$ volts. To turn the source on, the batteries must be inserted into the battery holder with the correct polarity. The source is to be used on a flat surface; it is possible to trace the path of the light beam on a sheet of white paper. The drawings that will be requested must be done on the sheets of paper from the solutions booklet. Note: Before connecting the batteries, check the polarity (+ or -) on the holder and on the batteries. If the batteries are inserted incorrectly, the LED will not light up. Caution: Do not pull the power wires from the source, as they may become disconnected from the holder and/or the LED.
 
 2 – Measuring instruments: a ruler of $20\ \text{cm}$; a protractor of $180^\circ$ and a pencil.
 
-3 – Optical element – A square acrylic bar.
+3 – Optical Element – A square acrylic bar.
 
-All the material is packed in a transparent plastic folder. Handle with care and identify the parts. At the end of the exam, place all the material back inside the folder and hand it to the invigilator. It is strictly forbidden to take the material with you.
+All materials are stored in a transparent plastic folder. Handle with care and identify the parts. At the end of the exam, put all the materials back in the folder and hand it to the invigilator. It is strictly forbidden to take the materials with you.
 
-PHOTOS OF THE KIT AND OF THE OPERATION OF THE SOURCE
+PHOTOS OF THE KIT AND OF THE POWER SUPPLY OPERATION
 
 LIGHT SOURCE
 
-PART I – GEOMETRICAL PROPERTIES
+PART I – GEOMETRIC PROPERTIES
+
+**Topic:** [[Geometric Optics]]
+**Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
+**Objects:** [[Block (object)|Block]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1lPJoLOa67zdWSwuZbSffIYqPKO57n-GB/view)
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2010 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Ottica,object/block"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2010 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Ottica,object/block,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -321,13 +319,8 @@ Vettura laterale
 
 <div class="qlang-split" data-lang="en"></div>
 
-1) Measure the dimensions of the rectangular acrylic bar as shown in the figure below. Express your values in
-cm, indicating them in the corresponding table.
-$L$
-$D_2$
-$D_1$
-Other articles of heading 810
-Other, of a kind used for the manufacture of goods
+1) Measure the dimensions of the rectangular acrylic bar as indicated in the figure below. Express their values in
+cm, indicating them in the corresponding table. $L$ $D_2$ $D_1$ Top view Side view
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -337,7 +330,7 @@ Other, of a kind used for the manufacture of goods
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2010 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Ottica,object/block"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2010 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Ottica,object/block,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -374,7 +367,7 @@ Other, of a kind used for the manufacture of goods
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2010 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Ottica,object/block"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2010 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Ottica,object/block,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -406,18 +399,11 @@ Feixe de luz
 
 3) Determina la massa della barra in grammi.
 
-PARTE II  DIVERGENZA DEL FONTE
+PARTE II – DIVERGENZA DALLA FONTE
 
-Considerando che il LED è una fonte puntaria, la luce che attraversa la fessura di uscita avrà una certa divergenza
-che si denoterà con $\theta$. Metti la fonte di luce sul foglio (pagina 3) del libretto di risposte. Fate il conto
-di origine, identificandola, e tracciando i due raggi più esterni come indicato nella figura seguente, insieme al raggi
-centrale.
+Considerando il LED come una sorgente puntiforme, la luce, nel attraversare la fenditura di uscita, presenterà una certa divergenza che indicheremo con $\theta$. Posiziona la sorgente luminosa sul foglio (pagina 3) del quaderno delle risposte. Traccia il contorno della sorgente, identificandola, e traccia i due raggi più esterni come indicato nella figura sottostante, insieme al raggio centrale.
 
-$\theta$
-Vestile superiore
-della fonte
-Fonte di luce
-Fonte di luce
+$\theta$ Vista superiore da fonte Fascio di luce Fascio di luce
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Ray Tracing (metodo)|Ray Tracing]]
@@ -429,18 +415,11 @@ Fonte di luce
 
 3) Determine the mass of the bar in grams.
 
-Part II  Source divergence
+PART II – SOURCE DIVERGENCE
 
-Considering the LED as a point source, when the light passes through the output crack, it will have a certain divergence to the
-which we shall denote $\theta$. Place the light source on the sheet (page 3) of the answer book. Make the outline
-the source, identifying it, and tracing the two outermost rays as shown in the figure below, together with the ray
-The central.
+Considering the LED as a point source, as the light passes through the exit slit, it will have a certain divergence, which we will denote by $\theta$. Place the light source on the sheet (page 3) of the answer booklet. Trace the outline of the source, identify it, and draw the two outermost rays as indicated in the figure below, together with the central ray.
 
-$\theta$
-Other articles of heading 810
-from the source
-Light beam
-Light beam
+$\theta$ Top view of the source Light beam Light beam
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Ray Tracing (metodo)|Ray Tracing]]
@@ -450,7 +429,7 @@ Light beam
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2010 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Ottica,object/block"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2010 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Ottica,object/block,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -479,19 +458,13 @@ Normal a superfície
 
 <div class="qlang-split" data-lang="it"></div>
 
-1) Misurare dal tuo disegno il valore dell'angolo $\theta$ in gradi.
+1) A partire dal tuo disegno, misura il valore dell'angolo $\theta$ in gradi.
 
-PARTE III  misurazione del decollo lineare
+PARTE III – MISURA DELLO SCARTAMENTO LINEARE
 
-Un fascio di luce attraversando una barra di facce parallele e inclinate subirà una deviazione lineare con
-Relazione a questo, che indicheremo con $d$. Si veda il diagramma di montaggio illustrato nella figura seguente, che
-deve essere riprodotto sperimentalmente sulla scheda di risposta.
+Un fascio di luce, nel attraversare una barra a facce piane parallele e inclinata, subirà una deviazione lineare rispetto a questa, che indicheremo con $d$. Si veda lo schema dell'allestimento rappresentato nella figura sottostante, il quale dovrà essere riprodotto sperimentalmente sul foglio di risposta.
 
-Vestile superiore
-Fonte di luce
-$d$
-$\theta$
-Normalmente la superficie
+Vista superiore Fonte de Luz $d$ $\theta$ Normale alla superficie
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Ray Tracing (metodo)|Ray Tracing]], [[Snell's Law (metodo)|Snell's Law]]
@@ -501,19 +474,13 @@ Normalmente la superficie
 
 <div class="qlang-split" data-lang="en"></div>
 
-1) From your drawing measure the angle $\theta$ in degrees.
+1) Using your drawing, measure the value of angle $\theta$ in degrees.
 
-Part III  Measurement of the linear flow
+PART III – MEASUREMENT OF LINEAR DEVIATION
 
-A beam of light passing through a bar of parallel and inclined flat faces will experience a linear deviation with
-the ratio to this, which we shall denote by $d$. See the assembly scheme shown in the figure below, which
-The test results shall be reproduced experimentally on the response sheet.
+When a beam of light passes through an inclined parallel-plane-bar, it will undergo a linear deviation relative to this beam; we will denote this deviation by $d$. See the assembly diagram shown in the figure below; this diagram must be reproduced experimentally on the answer sheet.
 
-Other articles of heading 810
-Source of Light
-$d$
-$\theta$
-Normal surface area
+Top View Light Source $d$ $\theta$ Normal to Surface
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Ray Tracing (metodo)|Ray Tracing]], [[Snell's Law (metodo)|Snell's Law]]
@@ -523,7 +490,7 @@ Normal surface area
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2010 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Ottica,object/block"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2010 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Ottica,object/block,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -543,10 +510,8 @@ $\theta$ (graus) e $d$ (cm), indicando-os na tabela da página 4.
 
 <div class="qlang-split" data-lang="it"></div>
 
-1) Fare tre disegni per montare diverse cose (pagine 5, 6 e 7). In questi tre assemblaggi utilizzare valori
-diversi per l'inclinazione $\theta$ della barra rispetto al fascio. Disegnare solo il fascio di luce centrale sul foglio di
-Risoluzioni. Fai il contorno della fontana e della barra acrilica. Determina per questi tre montamenti i valori di
-$\theta$ (gradi) e $d$ (cm), indicati nella tabella di pagina 4.
+1) Realizza tre disegni per tre montaggi diversi (alle pagine 5, 6 e 7). In questi tre montaggi, utilizza dei valori.
+diversi per l'inclinazione $\theta$ della barra rispetto al fascio. Disegni solo il fascio luminoso centrale sulla scheda delle risoluzioni. Tracci il contorno della sorgente e quello della barra di acrilico. Per queste tre configurazioni, determini i valori di $\theta$ (gradi) e $d$ (cm), indicandoli nella tabella a pagina 4.
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Ray Tracing (metodo)|Ray Tracing]], [[Snell's Law (metodo)|Snell's Law]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -556,10 +521,8 @@ $\theta$ (gradi) e $d$ (cm), indicati nella tabella di pagina 4.
 
 <div class="qlang-split" data-lang="en"></div>
 
-1) Draw three drawings for different assemblies (pages 5, 6, and 7). Use values in these three assemblies
-different for the slope $\theta$ of the bar relative to the beam. Draw only the centre beam of light on the sheet of
-Resolutions. Make the contour of the fountain and the acrylic bar. Determine for these three assemblies the values of
-$\theta$ (grades) and $d$ (cm), as indicated in the table on page 4.
+1) Make three drawings for different assemblies (on pages 5, 6, and 7). In these three assemblies, use values
+Different for the inclination $\theta$ of the bar relative to the beam. Draw only the central light beam on the solutions sheet. Outline the source and the acrylic bar. For these three setups, determine the values of $\theta$ (degrees) and $d$ (cm), and enter them in the table on page 4.
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Ray Tracing (metodo)|Ray Tracing]], [[Snell's Law (metodo)|Snell's Law]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -569,7 +532,7 @@ $\theta$ (grades) and $d$ (cm), as indicated in the table on page 4.
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2010 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Ottica,object/block"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2010 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Ottica,object/block,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -649,22 +612,18 @@ Tabela de valores da função seno
 
 <div class="qlang-split" data-lang="it"></div>
 
-2) Considerando che l'indice di refrazione dell'aria determina l'indice di refrazione della barra per le tre misure.
-Usa l'espressione qui sotto. Vedere lo schema di seguito e ottenere il valore di $\theta_1$ e $\theta_2$ dei montamenti e con il
-Aiuti per gli strumenti di misurazione.
+2) Considerando pari a 1 l'indice di rifrazione dell'aria, determina l'indice di rifrazione della barra per le tre misure.
+Utilizzare l'espressione sottostante. Osservare lo schema della figura sottostante e ottenere il valore di $\theta_1$ e $\theta_2$ degli assemblaggi con l'ausilio degli strumenti di misura.
 
 $$n = \frac{\operatorname{sen}(\theta_1)}{\operatorname{sen}(\theta_2)}$$
 
-$d$
-$D$
-$\theta_1$
-$\theta_2$
+$d$ $D$ $\theta_1$ $\theta_2$
 
-Indicare i valori ottenuti per n nella tabella di pagina 4. Calcola il valore medio per l'indice di refrazione dell'acrilico.
+Indichi i valori ottenuti per n nella tabella a pagina 4. Calcoli il valore medio dell'indice di rifrazione dell'acrilico.
 
-Tavola dei valori della funzione seno
+Tabella dei valori della funzione seno
 
-| $\theta$ (graus) | $\operatorname{sen}(\theta)$ | $\theta$ (graus) | $\operatorname{sen}(\theta)$ |
+| $\theta$ (gradi) | $\operatorname{sen}(\theta)$ | $\theta$ (gradi) | $\operatorname{sen}(\theta)$ |
 |---|---|---|---|
 | 0 | 0,0000 | 47 | 0,7311 |
 | 1 | 0,0174 | 48 | 0,7429 |
@@ -722,70 +681,66 @@ Tavola dei valori della funzione seno
 
 <div class="qlang-split" data-lang="en"></div>
 
-2) Considering that 1 the air refractive index determines the bar refractive index for the three measurements.
-Use the expression below. See the diagram below and get the $\theta_1$ and $\theta_2$ values of the assemblies and with the
-aid for measuring instruments.
+2) Considering the refractive index of air to be 1, determine the refractive index of the bar for the three measurements.
+Use the expression below. Refer to the diagram in the figure below and obtain the values of $\theta_1$ and $\theta_2$ for the assemblies with the aid of measuring instruments.
 
 $$n = \frac{\operatorname{sen}(\theta_1)}{\operatorname{sen}(\theta_2)}$$
 
-$d$
-$D$
-$\theta_1$
-$\theta_2$
+$d$ $D$ $\theta_1$ $\theta_2$
 
-Please indicate the values obtained for n in the table on page 4. Calculate the mean value for the refractive index of the acrylic.
+Indicate the values obtained for n in the table on page 4. Calculate the average value for the refractive index of acrylic.
 
 Table of values of the sine function
 
-| $\theta$ (graus) | $\operatorname{sen}(\theta)$ | $\theta$ (graus) | $\operatorname{sen}(\theta)$ |
+| $\theta$ (degrees) | $\operatorname{sen}(\theta)$ | $\theta$ (degrees) | $\operatorname{sen}(\theta)$ |
 |---|---|---|---|
-| 0 | 0,0000 | 47 | 0,7311 |
-| 1 | 0,0174 | 48 | 0,7429 |
-| 2 | 0,0349 | 49 | 0,7544 |
-| 3 | 0,0523 | 50 | 0,7658 |
-| 4 | 0,0697 | 51 | 0,7769 |
-| 5 | 0,0871 | 52 | 0,7877 |
-| 6 | 0,1045 | 53 | 0,7984 |
-| 7 | 0,1218 | 54 | 0,8087 |
-| 8 | 0,1391 | 55 | 0,8189 |
-| 9 | 0,1564 | 56 | 0,8288 |
-| 10 | 0,1736 | 57 | 0,8384 |
-| 11 | 0,1907 | 58 | 0,8478 |
-| 12 | 0,2078 | 59 | 0,8569 |
-| 13 | 0,2248 | 60 | 0,8658 |
-| 14 | 0,2418 | 61 | 0,8744 |
-| 15 | 0,2587 | 62 | 0,8827 |
-| 16 | 0,2755 | 63 | 0,8908 |
-| 17 | 0,2922 | 64 | 0,8986 |
-| 18 | 0,3089 | 65 | 0,9061 |
-| 19 | 0,3254 | 66 | 0,9133 |
-| 20 | 0,3419 | 67 | 0,9203 |
-| 21 | 0,3582 | 68 | 0,9270 |
-| 22 | 0,3744 | 69 | 0,9334 |
-| 23 | 0,3905 | 70 | 0,9395 |
-| 24 | 0,4065 | 71 | 0,9453 |
-| 25 | 0,4224 | 72 | 0,9509 |
-| 26 | 0,4382 | 73 | 0,9561 |
-| 27 | 0,4538 | 74 | 0,9611 |
-| 28 | 0,4693 | 75 | 0,9658 |
-| 29 | 0,4846 | 76 | 0,9701 |
-| 30 | 0,4998 | 77 | 0,9742 |
-| 31 | 0,5148 | 78 | 0,9780 |
-| 32 | 0,5297 | 79 | 0,9815 |
-| 33 | 0,5444 | 80 | 0,9847 |
-| 34 | 0,5589 | 81 | 0,9876 |
-| 35 | 0,5733 | 82 | 0,9902 |
-| 36 | 0,5875 | 83 | 0,9925 |
-| 37 | 0,6016 | 84 | 0,9944 |
-| 38 | 0,6154 | 85 | 0,9961 |
-| 39 | 0,6291 | 86 | 0,9975 |
-| 40 | 0,6425 | 87 | 0,9986 |
-| 41 | 0,6558 | 88 | 0,9994 |
-| 42 | 0,6689 | 89 | 0,9998 |
-| 43 | 0,6817 | 90 | 1,0000 |
-| 44 | 0,6944 |  |  |
-| 45 | 0,7068 |  |  |
-| 46 | 0,7191 |  |  |
+| 0 | 0.0000 | 47 | 0.7311 |
+| 1 | 0.0174 | 48 | 0.7429 |
+| 2 | 0.0349 | 49 | 0.7544 |
+| 3 | 0.0523 | 50 | 0.7658 |
+| 4 | 0.0697 | 51 | 0.7769 |
+| 5 | 0.0871 | 52 | 0.7877 |
+| 6 | 0.1045 | 53 | 0.7984 |
+| 7 | 0.1218 | 54 | 0.8087 |
+| 8 | 0.1391 | 55 | 0.8189 |
+| 9 | 0.1564 | 56 | 0.8288 |
+| 10 | 0.1736 | 57 | 0.8384 |
+| 11 | 0.1907 | 58 | 0.8478 |
+| 12 | 0.2078 | 59 | 0.8569 |
+| 13 | 0.2248 | 60 | 0.8658 |
+| 14 | 0.2418 | 61 | 0.8744 |
+| 15 | 0.2587 | 62 | 0.8827 |
+| 16 | 0.2755 | 63 | 0.8908 |
+| 17 | 0.2922 | 64 | 0.8986 |
+| 18 | 0.3089 | 65 | 0.9061 |
+| 19 | 0.3254 | 66 | 0.9133 |
+| 20 | 0.3419 | 67 | 0.9203 |
+| 21 | 0.3582 | 68 | 0.9270 |
+| 22 | 0.3744 | 69 | 0.9334 |
+| 23 | 0.3905 | 70 | 0.9395 |
+| 24 | 0.4065 | 71 | 0.9453 |
+| 25 | 0.4224 | 72 | 0.9509 |
+| 26 | 0.4382 | 73 | 0.9561 |
+| 27 | 0.4538 | 74 | 0.9611 |
+| 28 | 0.4693 | 75 | 0.9658 |
+| 29 | 0.4846 | 76 | 0.9701 |
+| 30 | 0.4998 | 77 | 0.9742 |
+| 31 | 0.5148 | 78 | 0.9780 |
+| 32 | 0.5297 | 79 | 0.9815 |
+| 33 | 0.5444 | 80 | 0.9847 |
+| 34 | 0.5589 | 81 | 0.9876 |
+| 35 | 0.5733 | 82 | 0.9902 |
+| 36 | 0.5875 | 83 | 0.9925 |
+| 37 | 0.6016 | 84 | 0.9944 |
+| 38 | 0.6154 | 85 | 0.9961 |
+| 39 | 0.6291 | 86 | 0.9975 |
+| 40 | 0.6425 | 87 | 0.9986 |
+| 41 | 0.6558 | 88 | 0.9994 |
+| 42 | 0.6689 | 89 | 0.9998 |
+| 43 | 0.6817 | 90 | 1.0000 |
+| 44 | 0.6944 |  |  |
+| 45 | 0.7068 |  |  |
+| 46 | 0.7191 |  |  |
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Statistical Averaging (metodo)|Statistical Averaging]]

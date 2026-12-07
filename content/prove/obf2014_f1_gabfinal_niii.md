@@ -10,6 +10,20 @@ pdf: gare di altri paesi/Brasile/2006-2011/OBF2014_F1_Gabfinal_NIII.pdf
 cluster: ''
 n_problemi: '20'
 tags:
+  - topic/conservation-of-energy
+  - topic/fluid-mechanics
+  - topic/astrophysics
+  - topic/order-of-magnitude-estimation
+  - topic/thermodynamics
+  - topic/geometric-optics
+  - topic/newtonian-mechanics
+  - topic/rotational-dynamics
+  - topic/oscillations-e-waves
+  - topic/nuclear-e-particle-physics
+  - topic/modern-quantum-physics
+  - topic/circuits
+  - topic/electromagnetic-induction
+  - topic/electromagnetism
   - kg/prova
   - anno/2014
   - paese/Brasile

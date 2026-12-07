@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2006 · Fase 3 · 8ª serie · Sperimentale — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/sphere"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2006 · Fase 3 · 8ª serie · Sperimentale — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/sphere,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -35,12 +35,8 @@ v nos espaços correspondentes da tabela.
 
 <div class="qlang-split" data-lang="it"></div>
 
-1) Misura il tempo corrispondente del passaggio della sfera attraverso sei marcature
-consecutive, completando la tabella del libro di risposta con i valori misurati
-di spazio e tempo. a partire da questi valori, determinare le variazioni di spazio $(\Delta s$) e
-tempo $(\Delta t$) tra due misure consecutive, calcolando il valore della velocità
-media (v) per l'intervallo di tempo corrispondente. Immettere i valori di $\Delta s$, $\Delta t$ e
-v nei corrispondenti spazi della tabella.
+1) Misura il tempo corrispondente al passaggio della sfera attraverso sei segnalazioni.
+Consecutive, compilando la tabella nel quaderno delle risposte con i valori misurati di spazio e tempo. A partire da questi valori, determina le variazioni di spazio $(\Delta s$) e di tempo $(\Delta t$) tra due misure consecutive, calcolando il valore della velocità media (v) per l'intervallo di tempo corrispondente. Inserisci i valori di $\Delta s$, $\Delta t$ e v negli spazi corrispondenti della tabella.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -50,12 +46,8 @@ v nei corrispondenti spazi della tabella.
 
 <div class="qlang-split" data-lang="en"></div>
 
-1) Measure the corresponding time of the sphere's passage through six markings
-consecutive, filling in the table in the answer book with the measured values
-of space and time. From these values, determine the space variations $(\Delta s$) and
-time $(\Delta t$) between two consecutive measurements, calculating the value of the speed
-average (v) for the corresponding time interval. Enter the values of $\Delta s$, $\Delta t$ and
-v in the corresponding spaces of the table.
+1) Measure the corresponding time for the sphere's passage through six markings.
+Consecutive measurements: fill in the table in the answer booklet with the measured values of distance and time. Using these values, determine the changes in distance $(\Delta s$) and time $(\Delta t$) between two consecutive measurements, and calculate the value of the average speed (v) for the corresponding time interval. Enter the values of $\Delta s$, $\Delta t$, and v in the corresponding spaces in the table.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -65,7 +57,7 @@ v in the corresponding spaces of the table.
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2006 · Fase 3 · 8ª serie · Sperimentale — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/sphere"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2006 · Fase 3 · 8ª serie · Sperimentale — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/sphere,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -105,7 +97,7 @@ taking into account the total space travelled and the corresponding total time i
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2006 · Fase 3 · 8ª serie · Sperimentale — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/sphere"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2006 · Fase 3 · 8ª serie · Sperimentale — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/sphere,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -127,12 +119,8 @@ retas que representam os pontos em ambos os gráficos.
 
 <div class="qlang-split" data-lang="it"></div>
 
-3) Usando i valori della tabella di questione 1, fate un grafico dello spazio in funzione del
-tempo e un'altra velocità in ogni intervallo come funzione del tempo in
-I dati di cui al libro di risposta (questione 3) sono quadrati. Il grafico di
-velocità in funzione del tempo, utilizzare il tempo medio dell'intervallo corrispondente
-come valore dell'ordine nel grafico. Traccia con un'unica riga le migliori
-linee rette che rappresentano i punti in entrambi i grafici.
+3) Utilizzando i valori della tabella della domanda 1, traccia un grafico dello spazio in funzione del
+Tempo e altro della velocità in ciascun intervallo in funzione del tempo nei reticoli indicati nel quaderno delle risposte (domanda 3). Nel grafico della velocità in funzione del tempo, utilizza il tempo medio dell'intervallo corrispondente come valore dell'ordinata nel grafico. Traccia, con l'ausilio di un righello, le migliori rette che rappresentano i punti in entrambi i grafici.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
@@ -142,12 +130,8 @@ linee rette che rappresentano i punti in entrambi i grafici.
 
 <div class="qlang-split" data-lang="en"></div>
 
-3) Using the values in question 1 table, draw a graph of the space in terms of the
-time and other velocity at each interval as a function of the time in
-The following table shows the number of questions to be answered: In the graph of the
-speed as a function of time, use the mean time of the corresponding interval
-as the order value on the graph. Drawing the best with the help of a rule
-straight lines representing the points on both graphs.
+3) Using the values from the table in Question 1, plot a graph of space as a function of the
+Time and another for velocity in each interval as a function of time in the grids indicated in the answer booklet (Question 3). On the graph of velocity as a function of time, use the average time of the corresponding interval as the y-coordinate value on the graph. Using a ruler, draw the best straight lines representing the points on both graphs.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
@@ -157,7 +141,7 @@ straight lines representing the points on both graphs.
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2006 · Fase 3 · 8ª serie · Sperimentale — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/sphere"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2006 · Fase 3 · 8ª serie · Sperimentale — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/sphere,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -188,12 +172,18 @@ significato del coefficiente angolare della reta spaziale in funzione del tempo.
 
 <div class="qlang-split" data-lang="en"></div>
 
-4) Determine the slope of the position-versus-time graph.
-Compare it with the value of the average velocity obtained in question 2. Draw a conclusion about the meaning of the slope of the position-versus-time line.
+4) Determine the slope of the graph of position as a function of time.
+Compare it with the value of the average velocity obtained in Question 2. Conclude on the meaning of the slope of the line representing displacement as a function of time.
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Graph Linearization (metodo)|Graph Linearization]]
+**Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Sphere (object)|Sphere]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1xupYbWwsquCa8J45nvRoiPHbLWA1Ckmp/view)
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2006 · Fase 3 · 8ª serie · Sperimentale — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/sphere"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2006 · Fase 3 · 8ª serie · Sperimentale — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/sphere,topic/newtonian-mechanics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 

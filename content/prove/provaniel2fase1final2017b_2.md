@@ -10,6 +10,15 @@ pdf: gare di altri paesi/Brasile/OBF2017_Provas/ProvaNiel2Fase1final2017b.pdf
 cluster: Meccanica
 n_problemi: '25'
 tags:
+  - topic/newtonian-mechanics
+  - topic/conservation-of-energy
+  - topic/oscillations-e-waves
+  - topic/conservation-of-momentum
+  - topic/rigid-body-statics
+  - topic/thermodynamics
+  - topic/kinetic-theory
+  - topic/fluid-mechanics
+  - topic/geometric-optics
   - kg/prova
   - anno/2017
   - paese/Brasile

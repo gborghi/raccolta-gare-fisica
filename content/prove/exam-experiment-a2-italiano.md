@@ -184,29 +184,15 @@ Italiano (Italy)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Experiments
-A2-1
-Italian (Italy)
-Wiedemann-Franz Law - Answer Sheet
-Part A. Electrical conductivity of copper, aluminium and brass (1.5 points)
+Experiment A2-1 Italian (Italy) Wiedemann-Franz Law - Answer Sheet Part A. Electrical Conductivity of Copper, Aluminum, and Brass (1.5 points)
 A.1 (1.0 pt)
-Time of fall of the magnet:
-Repeat
-Other
-Other, of a kind used for the manufacture of goods
-Other, of a kind used for the manufacture of textile materials
+Magnet fall time: Repeat Copper Aluminum Brass
 A.2 (0.5 pt)
-Other
-Other, of a kind used for the manufacture of goods
-Other, of a kind used for the manufacture of textile materials
-Electrical conductivity
-Part B: Thermal conductivity of copper (3.0 points)
+Copper Aluminum Brass Electrical Conductivity Part B: Thermal Conductivity of Copper (3.0 points)
 B.1 (0.1 pt)
-Barrel temperature #1:
+Barretta #1 Temperature:
 
-Experiments
-A2-2
-Italian (Italy)
+Experiment A2-2 Italian (Italy)
 B.2 (0.5 pt)
 
 B.3 (0.1 pt)
@@ -214,44 +200,28 @@ B.3 (0.1 pt)
 P=
 
 B.4 (0.5 pt)
-Time
-T1
-T2
-T3
-T4
-T5
-T6
-T7
-T8
+Time T1 T2 T3 T4 T5 T6 T7 T8
 B.5 (1.0 pt)
-Draw a temperature chart on a millimeter sheet of paper according to the position
+Draw on a sheet of graph paper the graph of temperature as a function of position.
 
-Experiments
-A2-3
-Italian (Italy)
+Experiment A2-3 Italian (Italy)
 B.6 (0.5 pt)
 
 κ0 =
 
-$\Delta T$
-$\Delta t=$
+$\Delta T$ $\Delta t=$
 
 B.7 (0.3 pt)
-Look for the right answer:
+Circle the correct answer:
 
 κ> κ0 o κ< κ0 o κ= κ0
 
-Experiments
-A2-4
-Italian (Italy)
-Part C: Estimate of heat dispersion and specific heat of copper (4.0 points)
+Experiment A2-4 Italian (Italy) Part C: Estimation of Heat Dispersion and Specific Heat of Copper (4.0 points)
 C.1 (1.0 pt)
 
-Experiments
-A2-5
-Italian (Italy)
+Experiment A2-5 Italian (Italy)
 C.2 (1.0 pt)
-Draw a temperature chart on a millimeter sheet of paper
+Draw on a sheet of graph paper the graph of temperature as a function of time.
 C.3 (1.0 pt)
 Expression:
 
@@ -259,7 +229,7 @@ cp=
 
 Ploss=
 
-The value:
+Value:
 
 cp=
 
@@ -268,78 +238,50 @@ Ploss=
 C.4 (1.0 pt)
 Expression:
 
-κCopper=
+κRame=
 
-The value:
+Value:
 
-κCopper=
+κRame=
 
-Part D: Thermal conductivity of brass and aluminium (1,0 points)
+Part D: Thermal Conductivity of Brass and Aluminum (1.0 points)
 D.1 (0.1 pt)
 
-Bar #2: T is equal to
+Barretta #2: T=
 
-Experiments
-A2-6
-Italian (Italy)
+Experiment A2-6 Italian (Italy)
 D.2 (0.2 pt)
 
 Reading time:
 
-T1
-T2
-T3
-T4
-T5
-T6
-T7
-T8
-$\Delta TRame-1/\Delta x$
-$\Delta TOttone/\Delta x$
-$\Delta TAlluminio/\Delta x$
-$\Delta TRame-2/\Delta x$
+T1 T2 T3 T4 T5 T6 T7 T8 $\Delta TRame-1/\Delta x$ $\Delta TOttone/\Delta x$ $\Delta TAlluminio/\Delta x$ $\Delta TRame-2/\Delta x$
 D.3 (0.7 pt)
 
 Expression:
 
-Other materials of heading 8106
+κAluminum=
 
-Cotton
+κBrass=
 
-The value:
+Value:
 
-Other materials of heading 8106
+κAluminium=
 
-Cotton
+κBrass=
 
-Part E: The Wiedemann-Franz law (0.5 points)
+Part E: The Wiedemann-Franz Law (0.5 points)
 E.1 (0.5 pt)
-Other
-Other, of a kind used for the manufacture of goods
-Other, of a kind used for the manufacture of textile materials
-Electrical conductivity
-Heat conductivity
-The Lorenz coefficient
+Copper Aluminum Brass Electrical conductivity Thermal conductivity Lorenz coefficient
 
-Experiments
-A2-7
-Italian (Italy)
+Experiment A2-7 Italian (Italy)
 
-Experiments
-A2-8
-Italian (Italy)
+Experiment A2-8 Italian (Italy)
 
-Experiments
-A2-9
-Italian (Italy)
+Experiment A2-9 Italian (Italy)
 
-Experiments
-A2-10
-Italian (Italy)
+Experiment A2-10 Italian (Italy)
 
-Experiments
-A2-11
-Italian (Italy)
+Experiment A2-11 Italian (Italy)
 
 **Topic:** [[Thermodynamics]], [[Electromagnetism]], [[Magnetism]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Graph Linearization (metodo)|Graph Linearization]]

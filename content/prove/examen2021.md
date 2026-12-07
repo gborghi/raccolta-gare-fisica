@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2021 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,object/coil,object/battery,object/magnet,object/spring,object/point-charge"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2021 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,object/coil,object/battery,object/magnet,object/spring,object/point-charge,topic/magnetism,topic/oscillations-e-waves,topic/electromagnetic-induction"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -154,131 +154,87 @@ Discútalo.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Prova di: elettromagnetismo
-Fase locale della XXXII Olimpiada spagnola di fisica
-Cordoba, 22 febbraio 2021
+Prova di: ELETTROMAGNETISMO Fase locale della XXXII Olimpiade spagnola di fisica Cordova, 22 febbraio 2021
 
-Il problema è:
+PROBLEMA:
 
 (Questo problema riguarda cariche in movimento deviate da un campo magnetico)
 
-Si fa passare un protone con velocità
-m/s per il seno di un campo
-Magnetico uniforme di
-, come mostrato in Figura 1. 1a.
-- **A.** Calcolare il modulo della forza magnetica esercitata su tale protone.
-- **B.** Calcolare la distanza d da cui il protone rimbalza.
+Si fa passare un protone con velocità m/s attraverso l'interno di un campo magnetico uniforme di , come mostrato nella Fig. 1a.
+- **A.** Calcolare il modulo della forza magnetica che agisce su tale protone.
+- **B.** Calcolare la distanza d a cui il protone viene respinto all'indietro.
 - **C.** La Fig. 1b mostra la particella che entra con la stessa velocità ma con un
-angolo
-$^{\circ}$. Determinare la nuova distanza con cui il protone esce dal
-campo magnetico.
-Dati:
- kg,
+angolo $^{\circ}$. Determinare la nuova distanza d’ con cui il protone esce dal campo magnetico. Dati: kg,
  C.
 
 Figura
 
-Domande:
+QUESTIONI:
 
-1. (Questa domanda riguarda i campi magnetici generati da correnti
-continu)
+1. (Questa domanda riguarda i campi magnetici generati dalle correnti
+continue)
 
-Un elettromane può essere costruito facilmente con
-un cavo conduttore (involto in plastica), un
-un chiodo di ferro e una pila. Basta che si incolla il
-il cavo intorno al chiodo e lo collegare alla pila,
-e come viene mostrato nella foto qui allegata.
+Un elettromagnete può essere costruito facilmente con un filo conduttore (rivestito di plastica), un chiodo di ferro e una pila. Basta avvolgere il filo attorno al chiodo e collegarlo alla pila, come mostrato nella fotografia allegata.
 
-Nome:
+Cognomi: Nome:
 
-a) Quali sono i vantaggi che pensate che abbiano gli elettromanti rispetto ai magneti
-- Conventionali? Indica almeno due di loro.
-b) Cosa accadrebbe se il cavo di guida non avesse la copertura di plastica? Per il
-- Cosa?
-c) Come influirebbe sul numero di clip che posso catturare (vedi foto) se
-invertiamo il senso della corrente, e perché? E se aumentassimo il numero?
-di giri intorno al cavo?
+a) Quali vantaggi pensi che abbiano gli elettromagneti rispetto ai magneti?
+Convenzionali? Indica almeno due di esse.
+b) Cosa accadrebbe se il cavo conduttore non avesse la guaina di plastica? Perché
+Cosa?
+c) In che modo influirebbe sul numero di clip che posso catturare (vedi fotografia) se
+Invertiamo il verso della corrente, e perché? E se aumentassimo il numero di spire attorno al cavo?
 
-2. (Questa domanda è sull'induzione elettromagnetica)
-La figura seguente mostra un esperimento in cui si fa cadere un magnete
-(convenzionale) dal punto A. Durante la caduta, il magnete attraversa un spiro
-Conduzione di una certa resistenza (vedi figura 2a). Un sensore connesso al
-Il computer ci mostra il corrente elettrica nel spirale durante il caduta
-(Figura 2b).
+2. (Questa domanda riguarda l'induzione elettromagnetica)
+La figura seguente mostra un esperimento in cui si lascia cadere un magnete (convenzionale) dal punto A. Durante la caduta, il magnete attraversa una spira conduttrice con una certa resistenza (vedi Figura 2a). Un sensore collegato al computer ci mostra la corrente elettrica nella spira durante la caduta (Figura 2b).
 
 Figura 1
-- **A.** Perché è stata generata una corrente nel spirale?
-- MSK1/>B Perché il corrente cambia direzione? Perché, per valore assoluto, l'altezza
-Il secondo picco è più grande del primo? (cfr. figura 2b)
-c) L'immagine colpisce il suolo con un'energia cinetica di Ec < mgh, essendo la
-massa del magnete, g l'accelerazione della gravità e h l'altezza da cui si lascia
-- cadere. Perché, apparentemente, non si conserva l'energia? Dove si trova
-producono le dissipazioni?
+- **A.** Perché si è generata una corrente nella spira?
+- **B.** Perché la corrente cambia direzione? Perché, in valore assoluto, l'altezza
+Quella del secondo picco è maggiore di quella del primo? (vedi Fig. 2b)
+c) L'immane impatta sul suolo con un'energia cinetica Ec < mgh, dove m è la
+massa dell'imano, g l'accelerazione di gravità e h l'altezza da cui si lascia cadere. Perché, apparentemente, l'energia non si conserva? Dove avvengono le dissipazioni?
 
-L'Onda  sperimentazione scientifica
-Fase locale della XXXII Olimpiada spagnola di fisica
-Cordoba, 22 febbraio 2021
+ONDAS – SPERIMENTAZIONE SCIENTIFICA Fase Locale della XXXII Olimpiade Spagnola di Fisica Cordova, 22 febbraio 2021
 
-Movimento ondulativo
+MOTO ONDULATORIO
 
-PROBLEMA: L'equazione dell'onda che si diffonde transversalmente attraverso una corda
-espressa in unità dell'SI es:
+PROBLEMA: L'equazione dell'onda che si propaga trasversalmente lungo una corda, espressa in unità del S.I., è:
 
-(
-)
-(
-) (in unità di S.I.)
+( ) ( ) (in unità del S.I.)
 
 a) Determina l'ampiezza, la frequenza, il periodo, la lunghezza d'onda e la velocità
-di diffusione dell'onda.
-b) Calcolare la velocità e l'accelerazione trasversale al punto x = 1 m e al punto
-istante t = 0 s.
-c) Trova la differenza di fase tra due punti separati 2 m in un istante
-Qualsiasi
-d) Rappresenta in un grafico lo allungamento corrispondente ai tempi t =
-0 s e t = 0,5 s lungo l'asse X, di almeno una lunghezza d'onda.
+di propagazione dell'onda.
+b) Calcoli la velocità e l'accelerazione trasversale nel punto x = 1 m e in il
+Istante t = 0 s.
+c) Calcolare la differenza di fase tra due punti distanti 2 m in un istante
+qualunque
+d) Rappresenti, su un unico grafico, l'elongazione corrispondente ai tempi t =
+0 s y t = 0,5 s lungo l'asse X, per almeno una lunghezza d'onda.
 
-DOMANDA: Due ponti identici, posizionati orizzontalmente su un tavolo, sono
-uniscono due corpi di massa identica (vedi figura). Se uno si estende 10 cm e l'altro 5 cm, e si
-Eppure, lasciano andare, e considerano disprezzo il taglio con la tavola,
-quale di loro raggiunge la posizione di equilibrio in primo luogo? Raziona la risposta
+QUESTIONE: A due molle identiche, disposte orizzontalmente su un tavolo, vengono collegati due corpi di massa identica (vedi figura). Se una molla viene allungata di 10 cm e l'altra di 5 cm, e i corpi vengono lasciati liberi contemporaneamente, supponendo trascurabile l'attrito con il tavolo, quale dei due raggiunge per primo la posizione di equilibrio? Motivi la risposta.
 
-Nome:
+Cognomi: Nome:
 
-L'esercizio di questo tipo di attività è stato
+SPERIMENTAZIONE SCIENTIFICA
 
-In un esperimento idealizzato, supponiamo che un corpo possa spostarsi nello spazio.
-(s) per un piano inclinato a 30° angolo senza rottura in un determinato tempo (t).
-Considerando la cinematica del problema e il fatto che il corpo parte dal riposo, la
-il rapporto tra lo spazio percorso e il tempo impiegato è:
+In un esperimento idealizzato, supponiamo che un corpo possa percorrere una distanza (s) lungo un piano inclinato con angolo di 30° senza attrito, in un tempo determinato (t). Tenendo conto della cinematica del problema e del fatto che il corpo parte da fermo, la relazione tra la distanza percorsa e il tempo impiegato è:
 
-(
-)
+( )
 
 Dove g è la gravità.
 
-La procedura utilizzata consiste nel misurare il tempo per diversi spazi. I dati
-Le informazioni ottenute sono raccolte nella tabella seguente.
+La procedura adottata consiste nel misurare il tempo per diversi spazi. I dati ottenuti sono riportati nella tabella seguente.
 
-s (m)
-t (s)
-0,50
-0,46
-0,75
-0,55
-1,00
-0,65
-1,25
-0,71
+s (m) t (s) 0,50 0,46 0,75 0,55 1,00 0,65 1,25 0,71
 
-a) Rendere adeguatamente presenti, su carta millimetrica, i dati della Commissione;
-tabella precedente, secondo la legge fisica dell'esperimento.
-- **B.** Traccia sul grafico una linea retta il più possibile ai dati sperimentali.
-- **C.** Scegli due punti nella retta per effettuare una stima della pendenza.
-- **D.** Dal punto c, stima anche l'incertezza.
-- **E.** Calcola ragionevolmente il valore di gravità terrestre.
-f) Valutare il valore dell'ordine di origine. Ha senso il valore ottenuto?
-Parlate di questo.
+a) Realizzi una rappresentazione adeguata, su carta millimetrata, dei dati della
+Tabella precedente, in accordo con la legge fisica dell'esperimento.
+- **B.** Traccia sul grafico una retta il più possibile aderente ai dati sperimentali.
+- **C.** Scelga due punti sulla retta per effettuare una stima della pendenza.
+- **D.** Dalla retta del punto c, stimi inoltre l'incertezza.
+- **E.** Calcoli in modo ragionato il valore dell'accelerazione di gravità terrestre.
+f) Stimi il valore dell'ordinata all'origine. Il valore ottenuto ha senso? Discutetene.
 
 **Topic:** [[Magnetism]], [[Oscillations & Waves]], [[Electromagnetic Induction]]
 **Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Wave Equation (metodo)|Wave Equation]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
@@ -288,97 +244,90 @@ Parlate di questo.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Test: ELECTROMAGNETISM
-Local Phase of the XXXII Spanish Physics Olympiad
-Córdoba, February 22, 2021
+Test in: ELECTROMAGNETISM, Local Phase of the XXXII Spanish Physics Olympiad, Córdoba, 22 February 2021
 
 PROBLEM:
 
 (This problem is about moving charges deflected by a magnetic field)
 
-A proton with velocity m/s passes through the region of a uniform magnetic field of
-, as shown in Fig. 1a.
-- **A.** Calculate the magnitude of the magnetic force acting on this proton.
-- **B.** Calculate the distance d at which the proton exits after being reflected.
-- **C.** Fig. 1b shows the particle entering with the same velocity but at an angle
-$^{\circ}$. Determine the new distance d′ at which the proton exits the magnetic field.
-
-Data:
- kg,
+A proton moving at a speed of m/s is passed through a uniform magnetic field of , as shown in Fig. 1a.
+- **A.** Calculate the magnitude of the magnetic force exerted on said proton.
+- **B.** Calculate the distance d at which the proton bounces off.
+- **C.** Fig. 1b shows the particle entering with the same velocity but with a
+angle $^{\circ}$. Determine the new distance d’ at which the proton exits the magnetic field. Data: kg,
  C.
 
 Figure
 
 QUESTIONS:
 
-1. (This question is about magnetic fields generated by steady currents)
+1. (This question is about magnetic fields generated by currents
+continuous)
 
-An electromagnet can be easily built using a conducting wire (insulated with plastic), an iron nail, and a battery. One only needs to wind the wire around the nail and connect it to the battery, as shown in the attached photograph.
+An electromagnet can be easily constructed using a conducting wire (coated in plastic), an iron nail, and a battery. All you have to do is wind the wire around the nail and connect it to the battery, as shown in the attached photograph.
 
-Last names: First name:
+Surnames: First name:
 
-a) What advantages do you think electromagnets have over conventional magnets? Mention at least two.
-b) What would happen if the conducting wire did not have the plastic insulation? Why?
-c) How would reversing the current direction affect the number of paper clips you can pick up (see photograph)? Why? And what if we increase the number of turns around the wire?
+a) What advantages do you think electromagnets have over magnets?
+Conventional ones? Indicate at least two of them.
+b) What would happen if the conductor cable did not have the plastic sheath? Why
+What?
+c) How would it affect the number of clips I can catch (see photograph) if
+We reversed the direction of the current—why? What if we increase the number of turns around the wire?
 
 2. (This question is about electromagnetic induction)
-
-The following figure shows an experiment in which a conventional magnet is released from point A. During its fall, the magnet passes through a conducting loop of certain resistance (see Figure 2a). A sensor connected to the computer displays the electric current in the loop during the fall (Figure 2b).
+The following figure shows an experiment in which a (conventional) magnet is dropped from point A. During the fall, the magnet passes through a conducting loop with a certain resistance (see Figure 2a). A sensor connected to the computer shows us the electric current in the loop during the fall (Figure 2b).
 
 Figure 1
-- **A.** Why has a current been generated in the loop?
-- **B.** Why does the current change direction? Why, in absolute value, is the height of the second peak greater than that of the first? (see Fig. 2b)
-c) The magnet hits the ground with a kinetic energy Ec < mgh, where m is the mass of the magnet, g is the acceleration due to gravity, and h is the height from which it was released. Why does energy apparently not appear to be conserved? Where are the dissipations occurring?
+- **A.** Why has a current been induced in the loop?
+- **B.** Why does the current change direction? Why, in absolute value, the height
+Is that of the second peak greater than that of the first? (see Fig. 2b)
+c) The magnet strikes the ground with kinetic energy Ec < mgh, where m is the
+m is the mass of the magnet, g is the acceleration due to gravity, and h is the height from which it is dropped. Why does energy apparently not appear to be conserved? Where do the dissipations occur?
 
-WAVES – SCIENTIFIC EXPERIMENTATION
-Local Phase of the XXXII Spanish Physics Olympiad
-Córdoba, February 22, 2021
+ONDAS – SCIENTIFIC EXPERIMENTATION Local Phase of the 32nd Spanish Physics Olympiad Córdoba, 22 February 2021
 
-WAVE MOTION
+Oscillatory Motion
 
-PROBLEM: The wave equation for a transverse wave propagating along a string, expressed in SI units, is:
+PROBLEM: The equation of the wave propagating transversely along a string, expressed in SI units, is:
 
-(
-)
-(
-) (in SI units)
+( ) ( ) (in SI units)
 
-a) Determine the amplitude, frequency, period, wavelength, and wave propagation speed.
-b) Calculate the transverse velocity and acceleration at point x = 1 m and instant t = 0 s.
-c) Find the phase difference between two points separated by 2 m at any given instant.
-d) Plot on the same graph the displacement corresponding to times t = 0 s and t = 0.5 s along the X-axis, covering at least one wavelength.
+a) Determine the amplitude, frequency, period, wavelength, and speed
+of wave propagation.
+b) Calculate the transverse velocity and acceleration at the point x = 1 m and at the
+Instant t = 0 s.
+c) Find the phase difference between two points 2 m apart at an instant
+anyone
+d) Represent the elongation corresponding to the times t = on a single graph
+0 s y t = 0.5 s along the X-axis, of at least one wavelength.
 
-QUESTION: Two identical springs are placed horizontally on a table and connected to two bodies of equal mass (see figure). If one spring is stretched 10 cm and the other 5 cm, and both are released simultaneously with negligible friction on the table,
-which one reaches equilibrium position first? Justify your answer.
+QUESTION: Two identical springs, placed horizontally on a table, are attached to two bodies of identical mass (see figure). If one spring is stretched by 10 cm and the other by 5 cm, and the bodies are released at the same time, assuming friction with the table is negligible, which body reaches the equilibrium position first? Reason your answer.
 
-Last names: First name:
+Surnames: Given name:
 
 SCIENTIFIC EXPERIMENTATION
 
-In an idealized experiment, suppose a body can travel a distance (s) down an inclined plane at angle 30° without friction in a given time (t).
-Considering the kinematics of the problem and that the body starts from rest, the relationship between distance traveled and time taken is:
+In an idealized experiment, suppose that a body can travel a distance (s) along an inclined plane with an angle of 30° and no friction in a given time (t). Taking into account the kinematics of the problem and the fact that the body starts from rest, the relationship between the distance traveled and the time taken is:
 
-(
-)
+( )
 
-where g is gravity.
+Where g is gravity.
 
-The procedure involves measuring the time for various distances. The data obtained are recorded in the following table.
+The procedure used consists of measuring the time for several intervals. The data obtained are presented in the following table.
 
-s (m)
-t (s)
-0.50
-0.46
-0.75
-0.55
-1.00
-0.65
-1.25
-0.71
+s (m) t (s) 0,50 0,46 0,75 0,55 1,00 0,65 1,25 0,71
 
-a) Make an appropriate representation, on millimeter paper, of the data from the previous table according to the physical law underlying the experiment.
-- **B.** On the graph, draw a straight line as closely fitted as possible to the experimental data points.
-- **C.** Select two points on the line obtained in part c to estimate its slope.
-- **D.** From the line in part c, also estimate the uncertainty.
-- **E.** Reasonably calculate the value of terrestrial gravity.
-f) Estimate the value of the y-intercept. Does the obtained value make sense? Discuss it.
+a) Produce an appropriate representation, on graph paper, of the data from the
+Previous table, in accordance with the physical law of the experiment.
+- **B.** On the graph, draw a straight line that fits the experimental data as closely as possible.
+- **C.** Choose two points on the line to estimate the slope.
+- **D.** For the straight line from section c, also estimate the uncertainty.
+- **E.** Calculate the value of Earth's gravity in a reasoned manner.
+f) Estimate the value of the y-intercept. Does the value obtained make sense? Discuss it.
+
+**Topic:** [[Magnetism]], [[Oscillations & Waves]], [[Electromagnetic Induction]]
+**Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Wave Equation (metodo)|Wave Equation]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]]
+**Objects:** [[Coil (object)|Coil]], [[Battery (object)|Battery]], [[Magnet (object)|Magnet]], [[Spring (object)|Spring]], [[Point Charge (object)|Point Charge]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1MtnHxPQBBlzCOIH4qNOzZE8BA_g_3d5K/view)

@@ -348,3 +348,7 @@ Note that this drawing does not show the multimeters
 **p.6** — Power supply circuit with bulbs B and C
 ![[_attachments/sp1/sp1_p6_f4.png]]
 <!--fig:end-->
+**Topic:** [[Wave Optics]], [[Thermodynamics]], [[Circuits]]
+**Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
+**Objects:** [[Diffraction Grating (object)|Diffraction Grating]]

@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="ASOE 2019 — Quesito 1" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/block"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="ASOE 2019 — Quesito 1" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/block,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -52,10 +52,11 @@ la forza normale del pavimento sulla scatola (azione)?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1tZRpwbNO8XkOH8h5FKm6TQ90Zfty_HTL/view)
+**Risposta:** **B**
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="ASOE 2019 — Quesito 2" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/block"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="ASOE 2019 — Quesito 2" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/block,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -98,7 +99,7 @@ Una scatola di 5 kg di massa si trova a riposo su un pavimento orizzontale. Una 
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="ASOE 2019 — Quesito 3" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="ASOE 2019 — Quesito 3" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -127,28 +128,24 @@ c⃝Australian Science Innovations 2019 ABN 81731558309
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 3
-Un ascensore si muove verso l'alto con costante accelerazione verso l'alto. In qualche punto dell'ascensore
-movimento, un bullone si scatta e cade dal soffitto. Qual è il movimento del bullone visto da un
-osservatore che sta all'interno dell'ascensore? Ignora la resistenza dell'aria.
-- **A.** Il bullone si muove immediatamente verso il basso, a velocità costante.
-- **B.** Il bullone si muove inizialmente verso l'alto, poi rallenta, inverte la direzione e si muove verso il basso.
+Domanda 3 Un ascensore si muove verso l'alto con un'accelerazione verso l'alto costante. In un certo momento del moto dell'ascensore, un bullone si stacca e cade dal soffitto. Qual è il moto del bullone visto da un osservatore che si trova all'interno dell'ascensore? Si trascuri la resistenza dell'aria.
+- **A.** Il bullone si sposta immediatamente verso il basso a velocità costante.
+- **B.** Il bullone inizialmente si muove verso l'alto, poi rallenta, inverte la direzione e si muove verso il basso.
 - **C.** Il bullone si muove immediatamente verso il basso, con un'accelerazione inferiore a g.
-- **D.** Il bullone si muove immediatamente verso il basso, con un'accelerazione pari a g.
-- **E.** Il bullone si muove immediatamente verso il basso, con un'accelerazione superiore a g.
-Pagina 2 di 12
-Esame delle Olimpiadi di Scienze australiane 2019  Fisica
-cAustralia Science Innovations 2019 ABN 81731558309
+- **D.** Il bullone si muove immediatamente verso il basso con un'accelerazione pari a g.
+- **E.** Il bullone si muove immediatamente verso il basso, con un'accelerazione maggiore di g.
+Pagina 2 di 12 Esame delle Olimpiadi Australiane di Scienze 2019 – Fisica c⃝Australian Science Innovations 2019 ABN 81731558309
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1tZRpwbNO8XkOH8h5FKm6TQ90Zfty_HTL/view)
+**Risposta:** **E**
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="ASOE 2019 — Quesito 4" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/cart,object/block"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="ASOE 2019 — Quesito 4" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/cart,object/block,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -202,43 +199,26 @@ Fapplied
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 4
-Trish sta spostando scatole di carta fotocopiata su un carrello. La parte superiore del
-il carrello è piatto e su di esso si trova una scatola come mostrato. Trish spinge il carrello,
-Accelerando verso sinistra, come mostrato. Qual è il diagramma di cui sopra?
-indica correttamente le forze che agiscono sulla scatola mentre si accelera verso il
-- A sinistra? La lunghezza delle frecce di forza è proporzionale alla dimensione della
-- La forza. Ignora la resistenza dell'aria.
+Domanda 4: Trish sta spostando delle scatole di carta per fotocopie su un carrello. La superficie superiore del carrello è piana e una scatola vi è appoggiata, come mostrato. Trish spinge il carrello, facendolo accelerare verso sinistra, come mostrato. Quale dei seguenti diagrammi rappresenta correttamente le forze che agiscono sulla scatola mentre questa accelera verso sinistra? La lunghezza delle frecce che rappresentano le forze è proporzionale all'intensità della forza. Si trascuri la resistenza dell'aria.
 a.
-Fgravitazione
-Fnormale
+F gravitazionale F normale
 b.
-Fgravitazione
-Fnormale
-Friczione
+F gravitazionale F normale F attrito
 c.
-Fgravitazione
-Fnormale
-Friczione
+F gravitazionale F normale F attrito
 d.
-Fgravitazione
-Fnormale
-Friczione
-Fappellato
+Fgravitazionale Fnormale Fattrito Fapplicata
 e.
-Fgravitazione
-Fnormale
-Friczione
-Fappellato
+F gravitazionale F normale F attrito F applicata
 
 
 <!--fig:start-->
 ![[_attachments/2019-asoe-physics-exam/2019-asoe-physics-exam_p3_f1.png]]
-*Trolley con scatola su rampa*
+*Carrello con scatola su rampa*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2019-asoe-physics-exam/2019-asoe-physics-exam_p3_f2.png]]
-5 diagrammi forze sulla scatola Q4
+*Cinque diagrammi delle forze sulla scatola Q4*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]]
@@ -249,7 +229,7 @@ Fappellato
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="ASOE 2019 — Quesito 5" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/cart,object/block"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="ASOE 2019 — Quesito 5" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/cart,object/block,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -299,39 +279,22 @@ c⃝Australian Science Innovations 2019 ABN 81731558309
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 5
-Una volta che il carrello è alla velocità desiderata, Trish lo tiene a quella velocità costante. Qual è di seguito indicato:
-I diagrammi mostrano correttamente le forze che agiscono sulla scatola mentre si muove a velocità costante verso sinistra? Il
-la lunghezza delle frecce di forza è proporzionale alla dimensione della forza. Ignora la resistenza dell'aria.
+Domanda 5 Una volta che il carrello raggiunge la velocità desiderata, Trish lo mantiene a quella velocità costante. Quale dei seguenti diagrammi rappresenta correttamente le forze che agiscono sulla scatola mentre questa si muove a velocità costante verso sinistra? La lunghezza delle frecce che rappresentano le forze è proporzionale all'intensità della forza. Si trascuri la resistenza dell'aria.
 a.
-Fgravitazione
-Fnormale
+F gravitazionale F normale
 b.
-Fgravitazione
-Fnormale
-Friczione
+F gravitazionale F normale F attrito
 c.
-Fgravitazione
-Fnormale
-Friczione
+F gravitazionale F normale F attrito
 d.
-Fgravitazione
-Fnormale
-Friczione
-Fappellato
+Fgravitazionale Fnormale Fattrito Fapplicata
 e.
-Fgravitazione
-Fnormale
-Friczione
-Fappellato
-Pagina 3 di 12
-Esame delle Olimpiadi di Scienze australiane 2019  Fisica
-cAustralia Science Innovations 2019 ABN 81731558309
+Fgravitazionale Fnormale Fattrito Fapplicata Pagina 3 di 12 2019 Esame delle Olimpiadi Australiane di Scienze – Fisica c⃝Australian Science Innovations 2019 ABN 81731558309
 
 
 <!--fig:start-->
 ![[_attachments/2019-asoe-physics-exam/2019-asoe-physics-exam_p3_f3.png]]
-5 diagrammi forze sulla scatola Q5
+*Cinque diagrammi delle forze sulla scatola Q5*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]]
@@ -342,7 +305,7 @@ cAustralia Science Innovations 2019 ABN 81731558309
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="ASOE 2019 — Quesito 6" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/spring"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="ASOE 2019 — Quesito 6" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/spring,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -379,14 +342,17 @@ line of best fit to the data that also passes through the origin.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 6
-Ali e Beatrice fanno un esperimento per misurare la costante elastica $k$ di una molla. La costante elastica dice quanto una molla è rigida, cioè quanto si allunga. Ali userà un metodo statico, con l'equazione $k = F_{\mathrm{applied}}/s = mg/s$, dove $m$ è la massa di un peso appeso alla molla e $s$ è di quanto la molla si allunga.
-Quale metodo darà ad Ali il valore di $k$ più accurato e più preciso?
-a. Si appende un solo peso alla molla e si misura di quanto si allunga. Si inserisce questa coppia di valori nell'equazione.
-b. Si appendono due pesi diversi alla molla (uno alla volta) e si misura di quanto ciascuno la allunga. Si inseriscono le due coppie di valori nell'equazione e si fa la media dei risultati.
-c. Si appendono almeno tre pesi diversi alla molla (uno alla volta) e si misura di quanto ciascuno la allunga. Si inseriscono queste coppie di valori nell'equazione e si fa la media dei risultati.
-d. Si appendono almeno tre pesi diversi alla molla (uno alla volta) e si misura di quanto ciascuno la allunga. Si traccia un grafico di $m$ in funzione di $s$ e si ricava $k$ dalla pendenza della retta che meglio si adatta ai dati.
-e. Si appendono almeno tre pesi diversi alla molla (uno alla volta) e si misura di quanto ciascuno la allunga. Si traccia un grafico di $m$ in funzione di $s$ e si ricava $k$ dalla pendenza della retta che meglio si adatta ai dati e passa anche per l'origine.
+Domanda 6: Ali e Beatrice stanno conducendo un esperimento per misurare la costante elastica, k, di una molla. La costante elastica è una misura di quanto una molla sia rigida o elastica. Ali userà un metodo statico, basato sull'equazione k = Fapplicata/s = mg/s, dove m è la massa di un peso attaccato alla molla sospesa e s è la distanza di allungamento della molla. Quale metodo fornirà ad Ali il risultato più accurato e preciso per k?
+a. Appendi un peso alla molla e misura di quanto si allunga la molla. Riporta questa coppia di valori
+nell'equazione.
+b. Appendi due pesi diversi alla molla (uno alla volta) e misura di quanto ciascun peso
+Tira la molla. Inserisci queste due coppie di valori nell'equazione e calcola la media dei risultati.
+c. Agganciare almeno tre pesi diversi alla molla (uno alla volta) e misurare di quanto si sposta ciascuno
+Il peso allunga la molla. Inserisci queste coppie di valori nell'equazione e calcola la media dei risultati.
+d. Appendi almeno tre pesi diversi alla molla (uno alla volta) e misura di quanto si allunga ciascuno
+Il peso allunga la molla. Traccia un grafico di m in funzione di s e determina il valore di k a partire dalla pendenza di una retta di miglior adattamento per i dati.
+e. Appendi almeno tre pesi diversi alla molla (uno alla volta) e misura di quanto si allunga ciascuno
+Il peso allunga la molla. Traccia un grafico di m in funzione di s e determina il valore di k a partire dalla pendenza di una retta di miglior adattamento ai dati che passi anche per l'origine.
 
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Hooke's Law (metodo)|Hooke's Law]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
@@ -396,7 +362,7 @@ e. Si appendono almeno tre pesi diversi alla molla (uno alla volta) e si misura 
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="ASOE 2019 — Quesito 7" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/spring"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="ASOE 2019 — Quesito 7" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/spring,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -425,28 +391,24 @@ c⃝Australian Science Innovations 2019 ABN 81731558309
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 7
-Ali ha passato troppo tempo a decidere cosa fare, e prende solo un paio di misure. Misura
-la massa del peso deve essere $(100\pm5$) g e il tratto, s, quando viene appeso alla molla
-$(5.0\pm0.5$) cm. Sulla base di questi dati, la costante elastica è:
+Domanda 7 Ali ha impiegato troppo tempo a decidere cosa fare e effettua una sola coppia di misurazioni. Misura la massa del peso, risultante pari a $(100\pm5$) g, e l'allungamento, s, quando lo appende alla molla, risultante pari a $(5.0\pm0.5$) cm. Sulla base di questi dati, la costante elastica della molla è:
 - **A.** $(20.0\pm0.2$) N/m
 - **B.** $(20\pm3$) N/m
 - **C.** $(20\pm6$) N/m
 - **D.** $(200\pm20$) N/m
 - **E.** $(200\pm30$) N/m
-Pagina 4 di 12
-Esame delle Olimpiadi di Scienze australiane 2019  Fisica
-cAustralia Science Innovations 2019 ABN 81731558309
+Pagina 4 di 12 Esame delle Olimpiadi australiane di scienze 2019 – Fisica c⃝Australian Science Innovations 2019 ABN 81731558309
 
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Hooke's Law (metodo)|Hooke's Law]], [[Error Propagation (metodo)|Error Propagation]]
 **Competenze:** [[Error Propagation (competenza)|Error Propagation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1tZRpwbNO8XkOH8h5FKm6TQ90Zfty_HTL/view)
+**Risposta:** **B**
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="ASOE 2019 — Quesito 8" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/spring"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="ASOE 2019 — Quesito 8" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/spring,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -483,27 +445,17 @@ m
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 8
-Beatrice ha deciso di usare un metodo dinamico per trovare $k$ della sua molla. Essa misura il periodo, T, di
-oscillazione per una massa, m, su una molla per una serie di masse diverse. L'equazione che riguarda il periodo
-massa è: T = $2\pi$! m
-k . Se Beatrice traccia un grafico di T vs m, quale dei seguenti grafici traccia il suo grafico
-- Come?
+Domanda 8: Beatrice ha deciso di usare un metodo dinamico per trovare k per la sua molla. Misura il periodo, T, di oscillazione di una massa, m, appesa a una molla, per una serie di masse diverse. L'equazione che lega il periodo alla massa è: T = $2\pi$! m k. Se Beatrice traccia un grafico di T in funzione di m, quale dei seguenti grafici sarà simile a quello che traccerà?
 a.
-T
-m
+T m
 b.
-T
-m
+T m
 c.
-T
-m
+T m
 d.
-T
-m
+T m
 e.
-T
-m
+T m
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
@@ -513,7 +465,7 @@ m
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="ASOE 2019 — Quesito 9" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/spring"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="ASOE 2019 — Quesito 9" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/spring,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -562,7 +514,9 @@ k .
 **Objects:** [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1tZRpwbNO8XkOH8h5FKm6TQ90Zfty_HTL/view)
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="ASOE 2019 — Quesito 10" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica"></span>
+
+
+<span class="atom-split" id="q10" data-atom="q10" data-title="ASOE 2019 — Quesito 10" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -591,19 +545,13 @@ Throughout, take the acceleration due to gravity to be 9.8 $ms-2$.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 10
-Un ascensore si muove verso l'alto a una velocità costante. Ignorando qualsiasi attrito, quale affermazione è corretta?
+Domanda 10 Un ascensore si muove verso l'alto a velocità costante. Trascurando ogni attrito, quale affermazione è corretta?
 - **A.** L'energia cinetica dell'ascensore è costante.
-- **B.** L'energia potenziale gravitazionale del sistema Terra-ascensore è costante.
-- **C.** L'energia meccanica del sistema Terra-ascensore è costante.
-- **D.** a e c sono entrambe corrette, ma b non è corretta.
+- **B.** L'energia potenziale gravitazionale del sistema Terra-Ascensore è costante.
+- **C.** L'energia meccanica del sistema Terra-Ascensore è costante.
+- **D.** a e c sono entrambi corretti, ma b non è corretto.
 - **E.** a, b e c sono tutti corretti.
-Pagina 5 di 12
-Esame delle Olimpiadi di Scienze australiane 2019  Fisica
-cAustralia Science Innovations 2019 ABN 81731558309
-PARTE B: Risposte scritte
-Utilizzate il volantino di risposta fornito
-Per tutto il periodo, si deve considerare che l'accelerazione dovuta alla gravità sia di 9,8 $ms-2$.
+Pagina 5 di 12 Esame delle Olimpiadi Australiane di Scienze 2019 – Fisica c⃝Australian Science Innovations 2019 ABN 81731558309 SEZIONE B: DOMANDE CON RISPOSTA SCRITTA UTILIZZARE IL LIBRETTO DELLE RISPOSTE FORNITO In tutto il compito, si assuma l'accelerazione di gravità pari a 9,8 $ms-2$.
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -613,7 +561,7 @@ Per tutto il periodo, si deve considerare che l'accelerazione dovuta alla gravit
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="ASOE 2019 — Quesito 11" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="ASOE 2019 — Quesito 11" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,topic/conservation-of-momentum,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -700,77 +648,15 @@ c⃝Australian Science Innovations 2019 ABN 81731558309
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 11
-Zara e Jackie sono entusiaste delle loro nuove sedie da scrivania. Zara sta pensando di sedersi e fare fisica confortevolmente.
-Jackie sta pensando di muoversi su una sedia senza toccare il terreno o altro. Ma questo è
-- Non è fisicamente possibile! Jackie risponde: "No! L'ho gia' fatto. Mi appoggio in avanti molto lentamente,
-Jackie mostra a Zara come farlo, e lei vuole capirlo.
-Zara chiama il corpo di Jackie dalla vita verso l'alto, l'oggetto 1, e le gambe di Jackie, dalla vita verso il basso, e la
-Cittura combinata Object 2. Zara modella la parte veloce del movimento di Jackie usando il principio della conservazione
-di impulso. In altre parole, pensa che la dinamica totale di Jackie e della sedia (oggetto 1 +
-L'oggetto 2 rimane invariato mentre Jackie si inclina indietro. (Signore: impulso p = mv)
-Zara identifica tre momenti importanti nel suo modello
-• t1 quando Jackie è fermo poco prima di appoggiarsi,
-• t2 quando Jackie sta reclinando, e
-• t3 quando la schiena di Jackie colpisce la schiena della sedia.
-Modello Zara a t1
-Jackie al T3
-M
-m
-Modello Zara a t2
-M
-m
-v
-V
-Modello Zara a t3
-M
-m
-Jackie al T1
-Oggetto
-Mass
-impulso a t1
-velocità a t2
-velocità dopo t3
-spostamento da t1 a t3
-1
-m = 25 kg
-pm1 =
-vm2 = $-0.5 ms-1$
-vm3 =
-sm = $-30$ cm
-2
-M = 35 kg
-pM1 =
-vM2 =
-vM3 =
-sM =
-1+2
-m+M =
-Ptot1 =
-Vcm2 =
-Vcm3 =
-scm =
-scm è la posizione del centro di massa, che è la posizione media di tutta la massa, e vcm2 e vcm3
-sono le velocità di questo punto rispettivamente a volte t2 e t3.
+Domanda 11 Zara e Jackie sono entusiaste delle loro nuove sedie da scrivania. Zara intende sedersi e studiare fisica comodamente. Jackie intende muoversi in giro su una sedia senza toccare il suolo né nient'altro. «Ma è fisicamente impossibile!», dice Zara. Jackie risponde: «No! L'ho già fatto. Mi sposto in avanti molto lentamente e poi mi appoggio all'indietro il più velocemente possibile». Jackie mostra a Zara come si fa, e Zara vuole capirlo. Zara chiama Oggetto 1 il corpo di Jackie dalla vita in su, e chiama Oggetto 2 le gambe di Jackie dalla vita in giù insieme alla sedia. Zara modella la fase veloce del moto di Jackie usando il principio di conservazione della quantità di moto. In altre parole, ritiene che la quantità di moto totale di Jackie e della sedia (Oggetto 1 + Oggetto 2) rimanga invariata mentre Jackie si appoggia all'indietro. (Suggerimento: quantità di moto p = mv) Zara individua tre istanti importanti nel suo modello: • t1, quando Jackie è ferma subito prima di appoggiarsi all'indietro; • t2, quando Jackie è nel processo di appoggiarsi all'indietro; • t3, quando la schiena di Jackie urta lo schienale della sedia. Modello di Zara a t1 Jackie a t3 M m Modello di Zara a t2 M m v V Modello di Zara a t3 M m Jackie a t1 Oggetto Massa quantità di moto a t1 velocità a t2 velocità dopo t3 spostamento da t1 a t3 1 m = 25 kg pm1 = vm2 = $-0.5 ms-1$ vm3 = sm = $-30$ cm 2 M = 35 kg pM1 = vM2 = vM3 = sM = 1+2 m+M = ptot1 = vcm2 = vcm3 = scm = scm è la posizione del centro di massa, che è la posizione media di tutta la massa, e vcm2 e vcm3 sono le velocità di questo punto rispettivamente agli istanti t2 e t3.
 a)
-- Applicando il principio di conservazione dell'impulso, completare la copia della tabella
-sopra di cui è su p. 2 del libro di risposte. Mostrate il vostro ragionamento sotto il tavolo.
-- spiegare perché, nel modello di Zara, la posizione del centro di massa di Jackie e della sedia
-Non cambia mai, indipendentemente da quanto lontano o veloce Jackie si muova.
-Pagina 6 di 12
-Esame delle Olimpiadi di Scienze australiane 2019  Fisica
-cAustralia Science Innovations 2019 ABN 81731558309
+(i) Applicando il principio di conservazione della quantità di moto, completa la copia della tabella sopra riportata che si trova a p. 2 del Quaderno delle risposte. Esponi il tuo ragionamento sotto la tabella. (ii) Spiega perché, nel modello di Zara, la posizione del centro di massa di Jackie e della sedia non cambia mai, indipendentemente da quanto lontano o velocemente si muova Jackie. Pagina 6 di 12 Esame delle Olimpiadi australiane di scienze 2019 – Fisica c⃝Australian Science Innovations 2019 ABN 81731558309
 b)
-- Descrivere la mozione degli obiettivi 1 e 2 mentre Jackie si inclina molto lentamente.
-(ii) Spiega il movimento di Jackie, appoggiandosi molto lentamente, utilizzando idee della fisica.
-c) Identificare eventuali effetti fisici aggiuntivi che Zara dovrebbe includere nel suo modello e come questi influenzano il
-movimento previsto. Se non vi sono, state gli effetti che avete considerato e perché possono essere trascurati.
-d) Segnare le posizioni dell'oggetto 1, dell'oggetto 2, nonché il centro di posizione di massa di Jackie e del
-la sedia attraverso un ciclo di pensione verso l'avanguardia molto lentamente e poi di pensione verso l'indietro rapidamente. Utilizzare
-assi su p. 3 del libro di risposte.
-Pagina 7 di 12
-Esame delle Olimpiadi di Scienze australiane 2019  Fisica
-cAustralia Science Innovations 2019 ABN 81731558309
+(i) Descrivi il moto degli Oggetti 1 e 2 mentre Jackie si piega in avanti molto lentamente. (ii) Fornisci una spiegazione del moto di Jackie mentre si piega molto lentamente, avvalendoti di concetti della fisica.
+c) Identificare eventuali effetti fisici aggiuntivi che Zara dovrebbe includere nel proprio modello e il modo in cui questi influenzano il
+Movimento previsto. Se non ce ne sono, indica gli effetti che hai preso in considerazione e spiega perché si possono trascurare.
+d) Disegna le posizioni dell'Oggetto 1, dell'Oggetto 2, nonché la posizione del centro di massa di Jackie e il
+Sedia: attraverso un ciclo in cui ci si piega in avanti molto lentamente e poi ci si appoggia all'indietro rapidamente. Utilizzare gli assi a p. 3 del Quaderno delle risposte. Pagina 7 di 12 Esame delle Olimpiadi australiane di scienze 2019 – Fisica c⃝Australian Science Innovations 2019 ABN 81731558309
 
 **Topic:** [[Conservation of Momentum]], [[Newtonian Mechanics]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation Laws (metodo)|Conservation Laws]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -780,7 +666,7 @@ cAustralia Science Innovations 2019 ABN 81731558309
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="ASOE 2019 — Quesito 12" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/bubble,object/sphere"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="ASOE 2019 — Quesito 12" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/bubble,object/sphere,topic/geometric-optics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -871,80 +757,40 @@ c⃝Australian Science Innovations 2019 ABN 81731558309
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 12
-Daphne, la Ragna della Campana subacquea, è in escursione alla superficie della sua piscina nella foresta. L'acqua di
-La piscina è molto limpida. Sediata in alto su una roccia in una mattinata sole, Daphne può osservare molte linee luminose
-separati da regioni più scure che si muovono intorno al fondo piatto della piscina. Le linee luminose, mostrate di seguito,
-sono conosciute come caustiche e possono essere spiegate dalla rifrazione dei raggi luminosi sulla superficie irregolare della
-- La piscina. Quando un raggio di luce viaggia dall'aria all'acqua si rifracta, piegando così che l'angolo tra il raggio
-e una linea perpendicolare alla superficie (chiamata normale) è più piccola nell'acqua.
-Aereo
-Acqua
-Normalmente
-superficie
-$\theta a$
-$\theta w$
-Caustica al fondo della piscina
-Rifrazione della luce in un'interfaccia aria-acqua.
-a) Un'originaria parte della piscina forestale è riportata di seguito. Una serie di raggi di luce parallele è mostrata
-essere rifractata sulla superficie diseguale della piscina.
-(i) Completa il diagramma disegnando i raggi mancanti su p. 4 del libro di risposte.
-- Segnare l'intensità della luce sul fondo della piscina. Utilizzare gli assi forniti su p. 4 of
-il libretto delle risposte.
-superficie
-di piscina
-Pagina 8 di 12
-Esame delle Olimpiadi di Scienze australiane 2019  Fisica
-cAustralia Science Innovations 2019 ABN 81731558309
-A mezzogiorno, con il sole proprio sopra la piscina, Daphne si avventura sulla superficie tranquilla e piatta di
-- La piscina. Mentre si trova vicino al bordo superficiale della piscina, dove il fondo è piatto, chiede al suo compagno Mavis di
-la morsa volerà sopra di noi e osserverà. Mavis riferisce che l'ombra di Daphne sul fondo della piscina è molto
-grande.
-b) Sulla base di questa osservazione, selezionare se Daphne fa il Profile 1 o il Profile 2 quando è
-sulla superficie della piscina, e spiegare la vostra scelta utilizzando parole e diagrammi. Entrambe le superfici
-i profili sono disegnati su p. 4 del Libro delle risposte per l' uso.
-Profile 1
-Profile 2
-c) Mavis può anche vedere un anello luminoso attorno all'ombra di Daphne
-sul fondo della laguna. Un diagramma schematico del
-l'ombra a bordo luminoso è indicata a destra. Spiegare
-l'origine di questo anello luminoso.
-Daphne decide di tornare al fondo della piscina, prendendo una bolla
-dell'aria con lei. Il principio di Archimede afferma che la forza galleggiante
-un oggetto è uguale al peso del volume di fluido spostato da tale
-- Oggetto. La bolla di Daphne può essere modellata come 0,9 di una sfera con raggio
-rB e nessuna massa, mentre Daphne è emisferica con un raggio di
-rs e massa ms (vedere a destra). L'acqua ha una densità $\rho$.
-d) Trova il più grande rB tale che Daphne possa affondare al fondo del
-- La piscina.
-Pagina 9 di 12
-Esame delle Olimpiadi di Scienze australiane 2019  Fisica
-cAustralia Science Innovations 2019 ABN 81731558309
+Domanda 12 Daphne, il ragno campana da immersione, è in escursione verso la superficie della sua piscina nella foresta. L'acqua della piscina è molto limpida. Seduta in alto su una roccia in una mattinata soleggiata, Daphne può osservare molte linee luminose, separate da regioni più scure, che si muovono attorno al fondo piatto della piscina. Le linee luminose, mostrate di seguito, sono note come caustiche e possono essere spiegate dalla rifrazione dei raggi di luce sulla superficie irregolare della piscina. Quando un raggio di luce passa dall'aria all'acqua, si rifrange, curvandosi in modo che l'angolo tra il raggio e una linea perpendicolare alla superficie (detta normale) sia più piccolo nell'acqua. Aria Acqua Normale alla superficie $\theta a$ $\theta w$ Caustiche sul fondo della piscina Rifrazione della luce all'interfaccia aria-acqua.
+a) Qui sotto è mostrata una 'fetta' della vasca forestale in un dato istante. È mostrata una serie di raggi di luce paralleli.
+venendo rifratti sulla superficie irregolare della piscina. (i) Completa il diagramma tracciando i raggi mancanti a p. 4 del Quaderno delle risposte. (ii) Disegna uno schizzo dell'intensità della luce sul fondo della piscina. Usa gli assi forniti a p. 4 del Quaderno delle risposte. superficie della piscina Pagina 8 di 12 Esame delle Olimpiadi australiane di scienze 2019 – Fisica c⃝Australian Science Innovations 2019 ABN 81731558309 A mezzogiorno, con il sole direttamente sopra la piscina, Daphne si avventura sulla superficie ormai calma e piatta della piscina. Mentre si trova vicino al bordo poco profondo della piscina, dove il fondo è piatto, chiede al suo compagno Mavis, la falena, di volare sopra di lei e di osservare. Mavis riferisce che l'ombra di Daphne sul fondo della piscina è molto grande.
+b) Sulla base di questa osservazione, scegli se Daphne crea il Profilo 1 o il Profilo 2 quando è
+sulla superficie della piscina, e spiega la tua scelta usando parole e diagrammi. Entrambi i profili di superficie sono disegnati a p. 4 del Quaderno delle risposte, per il tuo utilizzo. Profilo 1 Profilo 2
+c) Mavis può anche vedere un anello luminoso attorno all'ombra di Daphne.
+Sul fondo della pozza. A destra è mostrato uno schema della ombra dal bordo luminoso. Spiega l'origine di questo anello luminoso. Daphne decide di tuffarsi di nuovo sul fondo della piscina, portando con sé una bolla d'aria. Il principio di Archimede afferma che la forza di galleggiamento su un oggetto è uguale al peso del volume di fluido spostato da quell'oggetto. La bolla di Daphne può essere modellata come 0,9 di una sfera di raggio rB e priva di massa, mentre Daphne ha forma semisferica, con raggio rs e massa ms (vedi a destra). L'acqua ha densità $\rho$.
+d) Trova il più grande rB tale che Daphne possa affondare fino al fondo del
+pool. Pagina 9 di 12 Esame delle Olimpiadi Australiane di Scienze 2019 – Fisica c⃝Australian Science Innovations 2019 ABN 81731558309
 
 
 <!--fig:start-->
 ![[_attachments/2019-asoe-physics-exam/2019-asoe-physics-exam_p8_f4.png]]
-Foto caustiche fondo piscina
+*Foto caustiche del fondo della piscina*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2019-asoe-physics-exam/2019-asoe-physics-exam_p8_f5.png]]
-Rifrazione luce interfaccia aria-acqua
+*Rifrazione della luce all'interfaccia aria-acqua*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2019-asoe-physics-exam/2019-asoe-physics-exam_p8_f6.png]]
-Raggi luce nella fetta di piscina
+*Raggi di luce nella fetta di piscina*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2019-asoe-physics-exam/2019-asoe-physics-exam_p9_f7.png]]
-*Profilo 1 e Profilo 2 superficie ragno*
+*Profilo 1 e Profilo 2 superficie spider*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2019-asoe-physics-exam/2019-asoe-physics-exam_p9_f8.png]]
-*Schema sola ombra luminosa Daphne*
+*Schema autonomo luminoso ombra Daphne*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2019-asoe-physics-exam/2019-asoe-physics-exam_p9_f9.png]]
-*Geometria bolla emisferica raggio rB*
+*Geometria della bolla emisferica di raggio rB*
 <!--fig:end-->
 
 **Topic:** [[Geometric Optics]], [[Fluid Mechanics]]
@@ -955,7 +801,7 @@ Raggi luce nella fetta di piscina
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="ASOE 2019 — Quesito 13" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/magnet"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="ASOE 2019 — Quesito 13" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/magnet,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1029,63 +875,26 @@ c⃝Australian Science Innovations 2019 ABN 81731558309
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 13
-Maggie ha due magneti identici. Il magnetismo del frigorifero
-Magnete possono essere considerati come dovuti a molti piccoli magneti di barre. Un magnete a barre ha un polo nord e un polo sud, e un campo magnetico che circonda
-come mostrato a destra. Le linee di campo più vicine indicano un forte
-campo magnetico, mentre le frecce indicano la direzione del
-campo. Come i poli respingono e i poli opposti attirano.
-Il campo magnetico di due magneti è la sovrapposizione dell'individuo
-Magnete, diventando più forti quando i due contributi sono nello stesso
-direzioni e più deboli dove sono in direzioni opposte.
-a) Applicare il principio della sovrapposizione al disegno
-diagrammi di linea del campo magnetico per le due disposizione di magneti a barre mostrati a p. 6 of
-il libretto delle risposte.
-I magneti del frigorifero di Maggie si attacceranno solo al frigorifero
-Da un lato il lato nero e i due frigoriferi
-i magneti si attaccano più fortemente quando il
-I lati neri si toccano. Non si attacceranno a ognuno di loro.
-Altri, se i due lati della foto si toccano. Questo
-che porta Maggie a credere che sul lato nero di un
-Magnete frigorifero il campo magnetico è molto forte, e
-Dall'altra parte è molto debole.
-N
-S
-b) Mostra come i magneti a barre possano essere disposti per creare un campo molto forte su un lato e un campo debole
-- Dall'altra parte. Non è necessario includere un diagramma completo di linea del campo magnetico con la vostra disposizione,
-ma deve indicare dove la sovrapposizione dei campi produce un campo più forte o più debole, e
-la direzione approssimativa del campo.
-Quando i due magneti del frigorifero di Maggie sono bloccati
-insieme con i loro lati neri che si toccano,
-sono più facilmente scivolate a distanza verticalmente rispetto a
-- per orizzontalmente.
-Maggie nota anche che
-scivolare a pezzi nella direzione orizzontale si sente
-con i magneti alternati tra
-attraendo e respingendo l'un l'altro.
-Scorreggiano senza problemi e facilmente
-Più difficile da scivolare, con scosse e
-punti in cui i magneti si sentono bloccati
-c) sul diagramma di p. 7 del libro di risposte, disegnare come piccoli magneti a barre potrebbero essere disposti,
-Come griglia, righe o colonne, in uno dei magneti frigoriferi di Maggie. Potete usare quanti, o
-pochi, dei diagrammi come hai bisogno di descrivere l'arrangimento. Puoi disegnare i magneti a barre come
-frecce per semplificare i tuoi diagrammi.
-Pagina 10 di 12
-Esame delle Olimpiadi di Scienze australiane 2019  Fisica
-cAustralia Science Innovations 2019 ABN 81731558309
+Domanda 13: Maggie ha due calamite da frigorifero identiche. Si può considerare che il magnetismo delle calamite da frigorifero sia dovuto a molti piccolissimi magneti a barra. Un magnete a barra ha un polo nord e un polo sud, e il campo magnetico che lo circonda è quello mostrato a destra. Le linee di campo più vicine tra loro indicano un campo magnetico più intenso, mentre le frecce indicano la direzione del campo magnetico. I poli uguali si respingono e i poli opposti si attraggono. Il campo magnetico di due magneti è la sovrapposizione dei campi dei singoli magneti; esso diventa più intenso nei punti in cui i due contributi hanno la stessa direzione, e più debole nei punti in cui hanno direzioni opposte.
+a) Applica il principio di sovrapposizione al disegno.
+Diagrammi delle linee del campo magnetico per le due disposizioni di magneti a barra mostrate a p. 6 del Quaderno delle risposte. I magneti da frigorifero di Maggie aderiranno al frigorifero solo da un lato, quello nero; inoltre, i due magneti da frigorifero aderiranno tra loro con la massima forza quando i lati neri saranno a contatto. Non aderiranno affatto tra loro se i due lati con l'immagine saranno a contatto. Ciò porta Maggie a credere che sul lato nero di un magnete da frigorifero il campo magnetico sia molto intenso, mentre sull'altro lato sia molto debole. N S
+b) Mostra come si potrebbero disporre le barre magnetiche per creare un campo molto intenso da un lato e un campo debole dall'altro.
+D'altra parte. Non è necessario includere un diagramma completo delle linee del campo magnetico insieme alla tua disposizione, ma dovresti indicare dove la sovrapposizione dei campi produce un campo più intenso o più debole, nonché la direzione approssimativa del campo. Quando i due magneti da frigorifero di Maggie sono attaccati insieme con i lati neri a contatto, è più facile farli scivolare allontanandoli verticalmente rispetto che orizzontalmente. Maggie nota anche che allontanarli scivolando in orizzontale dà una sensazione a scossoni, con i magneti che si alternano tra una leggera attrazione e una repulsione reciproca. Scivolano in modo fluido e facile. È più difficile farli scivolare: ci sono scossoni e punti in cui i magneti sembrano incollati.
+c) Sul diagramma a p. 7 del Quaderno delle risposte, disegna come potrebbero essere disposti dei piccoli magneti a barra,
+Sia come griglia, righe o colonne, in uno dei magneti da frigorifero di Maggie. Puoi utilizzare tutti i diagrammi di cui hai bisogno, o solo alcuni, per descrivere la disposizione. Puoi disegnare i magneti a barra come frecce per semplificare i tuoi diagrammi. Pagina 10 di 12 Esame delle Olimpiadi Australiane di Scienze 2019 – Fisica c⃝Australian Science Innovations 2019 ABN 81731558309
 
 
 <!--fig:start-->
 ![[_attachments/2019-asoe-physics-exam/2019-asoe-physics-exam_p10_f10.png]]
-Foto calamita da frigorifero
+*Foto di calamite da frigorifero*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2019-asoe-physics-exam/2019-asoe-physics-exam_p10_f11.png]]
-*Linee campo magnetico NS configurazione*
+*Linee del campo magnetico, configurazione NS*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2019-asoe-physics-exam/2019-asoe-physics-exam_p10_f12.png]]
-* Calamite che scorrono su un'altra parte *
+*Aimanti che scorrono l'uno sull'altro*
 <!--fig:end-->
 
 **Topic:** [[Magnetism]]
@@ -1096,7 +905,7 @@ Foto calamita da frigorifero
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="ASOE 2019 — Quesito 14" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/ball,object/bubble,object/gas"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="ASOE 2019 — Quesito 14" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/ball,object/bubble,object/gas,topic/thermodynamics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1155,49 +964,15 @@ c⃝Australian Science Innovations 2019 ABN 81731558309
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 14
-L'aria applica una forza a causa della sua pressione uniformemente su qualsiasi superficie che essa contatta. Un muro allungato richiede
-una certa quantità di forza per espandersi, e applica una forza all'aria all'interno, aumentando la pressione interna
-- E' necessario mantenere l'aria contenuta. Ecco perché un palloncino si allunga e se lo si sgancia, l'aria viene spinta fuori.
-Una grande palla ferma è piena di aria. La palla ha una piccola bolla fatta di un muro allungato che
-inizia vuoto.
-palla
-palla
-allungato
-patch
-bolla (inflata)
-patto allungato)
-Qualcuno stringe la palla in modo tale che applicano una pressione aggiuntiva costante e crescente sulla palla e
-di conseguenza l'aria che ne è all'interno. Dopo poco tempo la bolla inizia a gonfiarsi. Una volta che inizia a gonfiarsi, rapidamente
-- aumentano le dimensioni. La dimensione della palla ferma non cambia quasi per tutto.
+Domanda 14: L'aria esercita una forza, dovuta alla sua pressione, in modo uniforme su qualsiasi superficie con cui entra in contatto. Una parete elastica richiede una certa quantità di forza per espandersi ed esercita una forza sull'aria all'interno, aumentando la pressione interna necessaria per trattenere l'aria. Ecco perché un palloncino si allarga e, se lo si scioglie, l'aria viene spinta fuori. Una grande palla rigida è piena d'aria. La palla ha una piccola bolla costituita da una parete elastica attaccata ad essa e inizialmente vuota. palla palla zona elastica bolla (zona elastica gonfiata) Qualcuno schiaccia la palla in modo da applicare alla palla, e quindi all'aria al suo interno, una pressione aggiuntiva che aumenta costantemente. Dopo poco tempo, la bolla inizia a gonfiarsi. Una volta che inizia a gonfiarsi, la bolla aumenta rapidamente di dimensioni. Nel corso di tutto il processo, le dimensioni della palla rigida cambiano appena.
 a)
-(i) Segnare la pressione all'interno della palla rispetto al tempo trascorso dall'inizio della compressione.
-(ii) Sketta, approssimativamente, il volume della bolla rispetto al tempo che è passato dall'inizio della compressione.
-- Sketta, approssimativamente, la forza applicata per superficie della piccola bolla rispetto al suo volume.
-- Sfoglio, approssimativamente, della forza applicata per superficie della piccola bolla rispetto alla quantità di gas in
-la piccola bolla.
-b) Se invece di spremere la palla, viene riscaldata a velocità costante, spiegare se si desidera o meno
-- Si aspettano che i tuoi schizzi cambiino. Potresti trovare la seguente relazione tra temperatura T,
-pressione p e volume V per un gas ideale utile: pV = AT dove A è una costante dipendente
-solo sulla quantità di gas. A è direttamente proporzionale alla quantità di gas.
-Un gruppo di studenti è stato incaricato di progettare un esperimento per misurare il cambiamento
-la forza applicata per superficie da una parete allungante in funzione della sua dimensione. Hanno a loro disposizione una serie di
-oggetti comuni, compresi riscaldatori, scale, pompe d'aria e strumenti di misurazione di base, ma non dotati di un grande
-budget o spazi di laboratorio appositamente costruiti.
-c) Progettare un esperimento da eseguire che gli studenti possano utilizzare. Include ciò di cui avresti bisogno
-misura e come.
-d) Per il vostro progetto, quali sono le fonti di incertezza più probabili nei vostri risultati?
-- Da dove viene? Ricordate di pensare a tutte le parti dell'esperimento, non solo alla risoluzione della vostra
-strumenti.
-Pagina 11 di 12
-Esame delle Olimpiadi di Scienze australiane 2019  Fisica
-cAustralia Science Innovations 2019 ABN 81731558309
-Integrità della concorrenza
-Se ci sono prove di collusione o di altre disonestà accademiche, gli studenti saranno
-Disqualificato. Le decisioni sui marcatori sono definitive.
-Pagina 12 di 12
-Esame delle Olimpiadi di Scienze australiane 2019  Fisica
-cAustralia Science Innovations 2019 ABN 81731558309
+(i) Disegna uno schizzo della pressione all'interno della sfera in funzione del tempo trascorso dall'inizio della compressione. (ii) Disegna uno schizzo, in modo approssimativo, del volume della bolla in funzione del tempo trascorso dall'inizio della compressione. (iii) Disegna uno schizzo, in modo approssimativo, della forza applicata per unità di area della piccola bolla in funzione del suo volume. (iv) Disegna uno schizzo, in modo approssimativo, della forza applicata per unità di area della piccola bolla in funzione della quantità di gas contenuta nella piccola bolla.
+b) Se, invece di comprimere la palla, la si riscalda a un tasso costante, spiega se lo faresti o no.
+Aspettatevi che i vostri schizzi cambino. Potreste trovare utile la seguente relazione tra temperatura T, pressione p e volume V per un gas ideale: pV = AT, dove A è una costante che dipende solo dalla quantità di gas. A è direttamente proporzionale alla quantità di gas. A un gruppo di studenti viene proposta la sfida di progettare un esperimento per misurare la variazione della forza per unità di area esercitata dalla parete elastica in funzione delle sue dimensioni. Hanno a disposizione una serie di oggetti comuni, tra cui riscaldatori, bilance, pompe per l'aria e strumenti di misura di base, ma non dispongono di un budget elevato né di spazi di laboratorio appositamente realizzati.
+c) Progetta un esperimento da svolgere che gli studenti possano utilizzare. Indica ciò di cui avresti bisogno per
+misura e modo.
+d) Per la tua progettazione, dove pensi che si troveranno le fonti di incertezza più probabili nei tuoi risultati?
+Da dove proviene? Ricorda di considerare tutte le parti dell'esperimento, non solo la risoluzione dei tuoi strumenti. Pagina 11 di 12 2019 Esame delle Olimpiadi Australiane di Scienze – Fisica c⃝Australian Science Innovations 2019 ABN 81731558309 Integrità della competizione Se vi sono prove di collusione o di altra disonestà accademica, gli studenti saranno squalificati. Le decisioni dei correttori sono definitive. Pagina 12 di 12 2019 Esame delle Olimpiadi Australiane di Scienze – Fisica c⃝Australian Science Innovations 2019 ABN 81731558309
 
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Physical Modeling (metodo)|Physical Modeling]]

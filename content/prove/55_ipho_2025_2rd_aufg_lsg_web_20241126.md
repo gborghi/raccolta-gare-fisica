@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2025 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Ottica,object/conducting-sphere"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2025 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Ottica,object/conducting-sphere,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -87,64 +87,7 @@ Stating the correct solution
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 1 Sfere cariche (problema MC)
-(5,0 p. d.)
-(Problema group of the PhysicsOlympiad - Stefan Petersen)
-Di tre sfere metalliche di dimensioni uguali mostrate, sfera A è carica di una carica $Q$.
-Le sfere B e C sono inizialmente non cariche. Prima di tutto,
-Le due sfere A e B sono state portate in conduzione
-Contact and then separated again.
-A
-$Q$
-B
-C
-Lo stesso viene poi fatto a sua volta con sfere A e C e finalmente con sfere B e C.
-Si può supporre che solo le due sfere sono state messe in contatto a un dato tempo
-l'uno l'altro, mentre il terzo è a grande distanza.
-Che carica porta la sfera C alla fine?
-A $\frac{1}{4} Q$
-B $\frac{1}{3} Q$
-C $\frac{3}{8} Q$
-D $\frac{1}{2} Q$
-Soluzione
-Calcoli e spiegazioni
-A ogni contatto, l'equalizzazione di carica si svolge tra le sfere metalliche conduttrici. Il
-la tabella seguente mostra i costi risultanti delle sfere dopo ogni ridistribuzione di carico.
-Contatto
-Carga di sfera A
-Carga di sfera B
-Charge of sphere C
-Nessuna
-$Q$
-0
-0
-A-B
-$\frac{1}{2} Q$
-$\frac{1}{2} Q$
-0
-A-C
-$\frac{1}{4} Q$
-$\frac{1}{2} Q = \frac{4}{8} Q$
-$\frac{1}{4} Q = \frac{2}{8} Q$
-B-C
-$\frac{1}{4} Q$
-$\frac{3}{8} Q$
-$\frac{3}{8} Q$
-Il carico di sfera C è quindi $\frac{3}{8} Q$ all'inizio.
-Corretta risposta: C
-Remark: Answer option A results if one assumes that sphere B and
-C condivide metà della carica. Answer option B corrisponde ad un'equal distribution of the charge over
-Le tre sfere. Risposta opzione D segue se si assume che metà della carica di
-La sfera con più carica passa sempre a quella con meno carica.
-Grading - Sfere cariche (problema MC)
-Punti
-Recognizing that a complete charge equalization takes place at each contact
-1.0
-Determinare i carichi dopo i singoli processi di trasferimento di carichi
-3.0
-Stating the correct solution
-1.0
-5.0
+Problema 1 Sfere cariche (problema a scelta multipla) (5,0 punti) (Gruppo di problemi dell'Olimpiade di Fisica - Stefan Petersen) Delle tre sfere metalliche di uguali dimensioni mostrate, la sfera A è caricata con una carica $Q$. Le sfere B e C sono inizialmente scariche. Per prima cosa, le due sfere A e B vengono messe a contatto conduttivo e poi separate di nuovo. A $Q$ B C Successivamente si procede allo stesso modo, in successione, con le sfere A e C e infine con le sfere B e C. Si può assumere che, in un dato momento, solo le due sfere messe a contatto si influenzino a vicenda, mentre la terza si trovi a grande distanza. Quale carica porta la sfera C alla fine? A $\frac{1}{4} Q$ B $\frac{1}{3} Q$ C $\frac{3}{8} Q$ D $\frac{1}{2} Q$ Soluzione Calcoli e spiegazioni A ogni contatto, tra le sfere metalliche conduttrici avviene un'equalizzazione della carica. La tabella seguente mostra le cariche risultanti delle sfere dopo ciascuna ridistribuzione della carica. Contatto Carica della sfera A Carica della sfera B Carica della sfera C nessuno $Q$ 0 0 A-B $\frac{1}{2} Q$ $\frac{1}{2} Q$ 0 A-C $\frac{1}{4} Q$ $\frac{1}{2} Q = \frac{4}{8} Q$ $\frac{1}{4} Q = \frac{2}{8} Q$ B-C $\frac{1}{4} Q$ $\frac{3}{8} Q$ $\frac{3}{8} Q$ Pertanto, alla fine la carica della sfera C è $\frac{3}{8} Q$. Risposta corretta: C Osservazione: l'opzione di risposta A si ottiene se si assume che le sfere B e C condividano a metà la carica. L'opzione di risposta B corrisponde a una distribuzione uniforme della carica tra le tre sfere. L'opzione di risposta D deriva se si assume che sempre metà della carica della sfera con carica maggiore passi a quella con carica minore. Valutazione - Sfere cariche (problema a scelta multipla) Punti Riconoscere che a ogni contatto avviene un'equalizzazione completa della carica 1,0 Determinare le cariche dopo ciascun processo di trasferimento di carica 3,0 Indicare la soluzione corretta 1,0 5,0
 
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Conservation Laws (metodo)|Conservation Laws]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -154,7 +97,7 @@ Stating the correct solution
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2025 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Ottica"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2025 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Ottica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -220,61 +163,17 @@ In this case the point for the expression of the final falling distance should n
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 2 Pietra in caduta (problema a scelta multipla)
-(5.0 punti)
-(Gruppo di problemi della FisicaOlimpiade - Stefan Petersen)
+Problema 2: Pietra in caduta (problema a scelta multipla) (5,0 punti) (Gruppo di problemi dell'Olimpiade di Fisica - Stefan Petersen) Una pietra cade verticalmente verso il basso. Nei primi tre secondi di caduta percorre la stessa distanza che percorre nell'ultimo secondo prima dell'impatto. Si trascuri l'attrito durante la caduta. Con quale velocità la pietra colpisce il suolo? A circa 50 $\text{km h}^{-1}$ B circa 120 $\text{km h}^{-1}$ C circa 140 $\text{km h}^{-1}$ D circa 180 $\text{km h}^{-1}$ Soluzione Calcoli e spiegazioni La distanza di caduta $s$ percorsa nei primi tre secondi, con $t = 1{,}0$ s, è data da $$s = \frac{1}{2} g (3 t)^2 .$$ (2.1). Questa distanza deve essere uguale alla distanza percorsa nell'ultimo secondo di caduta. Pertanto vale anche $$s = \frac{1}{2} g \left( T^2 - (T - t)^2 \right) ,$$ (2.2), dove $T$ indica il tempo totale di caduta. Uguagliando (2.1) e (2.2) si ottiene, per il tempo di caduta, $$9 t^2 = 2 t T - t^2$$ e quindi $$T = 5 t = 5{,}0 \text{ s} .$$ (2.3). Da ciò segue, per la velocità dopo il tempo di caduta $T$ all'impatto, $$v = g T = 9{,}81\ \text{m s}^{-2} \cdot 5{,}0\ \text{s} \approx 49\ \text{m s}^{-1} \approx 177\ \text{km h}^{-1} .$$ (2.4). La velocità d'impatto corrisponde quindi, tra le alternative di risposta fornite, più strettamente a 180 $\text{km h}^{-1}$. Risposta corretta: D Osservazione: l'alternativa A si ottiene se la velocità d'impatto è espressa in $\text{m s}^{-1}$. L'alternativa B deriva dal valore ottenuto con la formula errata $v = \frac{1}{2} g T^2$, senza conversione in $\text{km h}^{-1}$. L'alternativa C è il valore della velocità d'impatto per un tempo di caduta di $3\text{ s} + 1\text{ s} = 4\text{ s}$. Valutazione - Pietra in caduta (problema a scelta multipla) Punti Enunciare un'espressione per la distanza iniziale di caduta (2.1) 1,0 Enunciare un'espressione per la distanza finale di caduta (2.2) 1,0 Uguagliare le distanze di caduta e determinare il tempo di caduta (2.3) 1,0 Enunciare un'espressione per la velocità in (2.4) 1,0 Enunciare la soluzione corretta 1,0 5,0 Nota sulla valutazione: se la distanza determinata in (2.1) viene utilizzata per determinare la velocità senza tenere conto dell'accelerazione nell'ultimo secondo prima dell'impatto, tramite $v = s/t$, si ottiene circa 160 $\text{km h}^{-1}$ e i partecipanti potrebbero giungere anche all'alternativa D. In questo caso non si dovrebbe assegnare il punto relativo all'espressione della distanza finale di caduta.
 
-Una pietra cade verticalmente verso il basso. Nello spazio dei primi tre secondi di caduta percorre la stessa distanza che nell'ultimo secondo prima dell'impatto. Si trascura l’attrito durante la caduta.
-
-A quale velocità la pietra colpisce il suolo?
-A circa 50 $\text{km h}^{-1}$
-B circa 120 $\text{km h}^{-1}$
-C circa 140 $\text{km h}^{-1}$
-D circa 180 $\text{km h}^{-1}$
-
-Soluzione
-Calcoli e spiegazioni
-
-La distanza percorsa in caduta $s$ nei primi tre secondi, con $t = 1{,}0$ s, è data da
-$$s = \frac{1}{2} g (3 t)^2 .$$ (2.1)
-
-Questa distanza deve essere uguale alla distanza percorsa nell’ultimo secondo della caduta. Pertanto vale anche
-$$s = \frac{1}{2} g \left( T^2 - (T - t)^2 \right) ,$$ (2.2)
-dove $T$ indica il tempo totale di caduta. Uguagliando (2.1) e (2.2) si ottiene per il tempo di caduta
-$$9 t^2 = 2 t T - t^2$$ e quindi
-$$T = 5 t = 5{,}0 \text{ s} .$$ (2.3)
-
-Da questo segue per la velocità dopo il tempo di caduta $T$ all’impatto
-$$v = g T = 9{,}81\ \text{m s}^{-2} \cdot 5{,}0\ \text{s} \approx 49\ \text{m s}^{-1} \approx 177\ \text{km h}^{-1} .$$ (2.4)
-
-La velocità all’impatto corrisponde quindi più da vicino, tra le opzioni fornite, a
-180 $\text{km h}^{-1}$.
-
-Risposta corretta: D
-
-Osservazione: L’opzione A si ottiene se la velocità all’impatto viene espressa in $\text{m s}^{-1}$.
-L’opzione B deriva dal valore ottenuto con la formula errata $v = \frac{1}{2} g T^2$ senza conversione in $\text{km h}^{-1}$.
-L’opzione C è il valore della velocità all’impatto per un tempo di caduta di $3\text{ s} + 1\text{ s} = 4\text{ s}$.
-
-Valutazione - Pietra in caduta (problema a scelta multipla)
-Punti
-Formulazione di un’espressione per la distanza iniziale percorsa (2.1)
-1.0
-Formulazione di un’espressione per la distanza finale percorsa (2.2)
-1.0
-Uguaglianza delle distanze e determinazione del tempo di caduta (2.3)
-1.0
-Espressione della velocità in (2.4)
-1,0
-Soluzione corretta
-1,0
-5,0
-Osservazione sulla valutazione: Se viene utilizzata la distanza determinata in (2.1) per calcolare la velocità senza tenere conto dell'accelerazione nell'ultimo secondo prima dell'impatto, tramite $v = s/t$, si ottiene circa 160 $\text{km h}^{-1}$ e i partecipanti potrebbero arrivare anche alla scelta D.
-In questo caso, il punto relativo all'espressione della distanza finale di caduta non deve essere assegnato.
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1vB4HmSUJ5GCTMHpfaqizNQMAsWSWC2yB/view)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2025 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Ottica,object/magnet"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2025 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Ottica,object/magnet,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -418,10 +317,14 @@ Affermare la soluzione corretta
 ![[_attachments/55_IPhO_2025_2Rd_Aufg_Lsg_web_20241126/55_IPhO_2025_2Rd_Aufg_Lsg_web_20241126_p5_f1.png]]
 *Force on magnet vs position x*
 <!--fig:end-->
+**Topic:** [[Magnetism]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Symmetry Argument (metodo)|Symmetry Argument]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Magnet (object)|Magnet]]
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="IPhO 2025 — Quesito 4" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Ottica,object/gas"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="IPhO 2025 — Quesito 4" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Ottica,object/gas,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -496,64 +399,12 @@ Stating the correct solution
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 4 Gas expansion (problema MC)
-(5,0 p. d.)
-Una quantità di gas ideale si espandono da uno stato iniziale a uno stato con doppio volume.
-Il gas funziona meglio se l'espansione è isobarica, cioè a pressione costante, o isotermica, cioè a temperatura costante?
-A. Il gas non funziona più nell'espansione isobarica.
-B Il gas non funziona più nell'espansione isotermica.
-C Il gas funziona allo stesso modo in entrambi i casi.
-D Con le informazioni fornite non si può decidere in quale caso più lavoro
-- E' finita.
-Soluzione
-Calcoli e spiegazioni
-Let $p$ denota la pressione e $V$ il volume del gas ideale. Il lavoro fatto dal gas sul
-Circondanze durante l'espansione può essere determinato come l'area sotto la curva dello stato in
-$p$-$V$ diagramma$^a$. La figura seguente mostra le due curve per l'isobaric
-e isothermal change of state from the initial state with pressure $p_0$ and volume $V_0$ to a
-Stato con doppio volume.
-Isobaric
-$V_0$
-$2 V_0$
-0
-$p_0$
-$V$
-$p$
-Isotermici
-$V_0$
-$2 V_0$
-0
-$p_0$
-$V$
-$p$
-Da queste grafiche è chiaramente visibile che l'area chiusa con l'asse è più grande nel caso del
-l'espansione isobarica e che quindi si fa più lavoro sul contesto.
-Nota: Questo risultato può anche essere raggiunto da altre considerazioni equivalenti, ad esempio: La
-- La prossima. In una espansione isotermico, la pressione diminuisce con volume crescente secondo il
-Equazione ideale del gas di stato. Pertanto, allo stesso volume, la forza che agisce sul limite
-di volume è inferiore all'espansione isobarica e il lavoro fatto è complessivo
-- Piu' piccolo.
-Risposta corretta: A
-$^a$Per una piccola espansione $\Delta V$ del volume, il gas compie un lavoro $\Delta W = p\, \Delta V$ sull'ambiente circostante. Il
-Total work done then results from summing up, cioè: integrazione, tutti i contributi.
-Gradamento - Gas expansion (problema MC)
-Punti
-Usando che il lavoro fatto corrisponde all'area sotto la curva dello stato
-1.0
-Indicazione (es. graficamente) dell'area nel caso isobarico
-1.0
-Stating (es. Graficamente) l'area nel caso isotermale
-1.0
-Comparando le due aree
-1.0
-Stating the correct solution
-1.0
-5.0
+Problema 4 Espansione di un gas (problema a scelta multipla) (5,0 punti) Una certa quantità di gas ideale si espande da uno stato iniziale a uno stato in cui il volume è il doppio. Il gas compie più lavoro se l'espansione è isobara, cioè a pressione costante, oppure isoterma, cioè a temperatura costante? A Il gas compie più lavoro nell'espansione isobara. B Il gas compie più lavoro nell'espansione isoterma. C Il gas compie lo stesso lavoro in entrambi i casi. D Con le informazioni fornite, non si può stabilire in quale caso si compia più lavoro. Soluzione Calcoli e spiegazioni Sia $p$ la pressione e $V$ il volume del gas ideale. Il lavoro compiuto dal gas sull'ambiente circostante durante l'espansione può essere determinato come l'area sottostante la curva di stato nel diagramma $p$-$V$$^a$. La figura seguente mostra le due curve per la trasformazione di stato isobara e isoterma dallo stato iniziale, caratterizzato da pressione $p_0$ e volume $V_0$, a uno stato in cui il volume è il doppio. Isobara $V_0$ $2 V_0$ 0 $p_0$ $V$ $p$ Isoterma $V_0$ $2 V_0$ 0 $p_0$ $V$ $p$ Dai grafici si vede chiaramente che l'area delimitata dall'asse è maggiore nel caso dell'espansione isobara e che pertanto si compie più lavoro sull'ambiente circostante. Nota: Si può giungere a questo risultato anche mediante altre considerazioni equivalenti, ad esempio le seguenti. In un'espansione isoterma, la pressione diminuisce all'aumentare del volume secondo l'equazione di stato del gas ideale. Pertanto, allo stesso volume, la forza che agisce sul contorno del volume è minore che nell'espansione isobara e il lavoro compiuto è complessivamente minore. Risposta corretta: A $^a$ Per una piccola espansione $\Delta V$ del volume, il gas compie un lavoro $\Delta W = p\, \Delta V$ sull'ambiente circostante. Il lavoro totale compiuto si ottiene allora sommando, cioè integrando, tutti i contributi. Valutazione - Espansione di un gas (problema a scelta multipla) Punti Utilizzando il fatto che il lavoro compiuto corrisponde all'area sottostante la curva di stato 1,0 Indicando (ad esempio graficamente) l'area nel caso isobaro 1,0 Indicando (ad esempio graficamente) l'area nel caso isotermo 1,0 Confrontando le due aree 1,0 Indicando la soluzione corretta 1,0 5,0
 
 
 <!--fig:start-->
 ![[_attachments/55_IPhO_2025_2Rd_Aufg_Lsg_web_20241126/55_IPhO_2025_2Rd_Aufg_Lsg_web_20241126_p7_f2.png]]
-*p-V diagram isobaric and isothermal*
+*Diagramma p-V isobarico e isotermo*
 <!--fig:end-->
 
 **Topic:** [[Thermodynamics]]
@@ -564,7 +415,7 @@ Stating the correct solution
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="IPhO 2025 — Quesito 5" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Ottica,object/lens"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="IPhO 2025 — Quesito 5" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Ottica,object/lens,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -783,10 +634,14 @@ Affermazione della soluzione corretta
 ![[_attachments/55_IPhO_2025_2Rd_Aufg_Lsg_web_20241126/55_IPhO_2025_2Rd_Aufg_Lsg_web_20241126_p10_f4.png]]
 *Longitudinal section of ring image*
 <!--fig:end-->
+**Topic:** [[Geometric Optics]]
+**Metodi:** [[Ray Tracing (metodo)|Ray Tracing]], [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Lens (object)|Lens]]
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="IPhO 2025 — Quesito 6" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Ottica"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="IPhO 2025 — Quesito 6" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Ottica,topic/special-relativity"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -981,10 +836,13 @@ Affermazione della soluzione corretta
 ![[_attachments/55_IPhO_2025_2Rd_Aufg_Lsg_web_20241126/55_IPhO_2025_2Rd_Aufg_Lsg_web_20241126_p13_f6.png]]
 *World lines of twins from Earth (quantitative)*
 <!--fig:end-->
+**Topic:** [[Special Relativity]]
+**Metodi:** [[Lorentz Transformation (metodo)|Lorentz Transformation]], [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="IPhO 2025 — Quesito 7" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Ottica,object/wire"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="IPhO 2025 — Quesito 7" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Ottica,object/wire,topic/magnetism,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1189,12 +1047,16 @@ Lavora sui seguenti tre problemi anche negli spazi appositi. A differenza dei pr
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/55_IPhO_2025_2Rd_Aufg_Lsg_web_20241126/55_IPhO_2025_2Rd_Aufg_Lsg_web_20241126_p15_f8.png]]
-*Configurazione equivalente dei conduttori nel cubo*
+*Equivalent configuration of conductors in the cube*
 <!--fig:end-->
+**Topic:** [[Magnetism]], [[Electromagnetism]]
+**Metodi:** [[Biot-Savart Law (metodo)|Biot-Savart Law]], [[Superposition Principle (metodo)|Superposition Principle]], [[Symmetry Argument (metodo)|Symmetry Argument]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Wire (object)|Wire]]
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="IPhO 2025 — Quesito 8" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Ottica,object/spring"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="IPhO 2025 — Quesito 8" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Ottica,object/spring,topic/oscillations-e-waves,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1661,10 +1523,14 @@ Utilizzare il comportamento di una molla e affermare
 ![[_attachments/55_IPhO_2025_2Rd_Aufg_Lsg_web_20241126/55_IPhO_2025_2Rd_Aufg_Lsg_web_20241126_p19_f10.png]]
 *Graph T² of elevator oscillation periods*
 <!--fig:end-->
+**Topic:** [[Oscillations & Waves]], [[Elasticity & Materials]]
+**Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Hooke's Law (metodo)|Hooke's Law]], [[Graph Linearization (metodo)|Graph Linearization]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Graph Linearization (competenza)|Graph Linearization]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Spring (object)|Spring]]
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="IPhO 2025 — Quesito 9" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Ottica,object/photon"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="IPhO 2025 — Quesito 9" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Ottica,object/photon,topic/modern-quantum-physics,topic/geometric-optics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1833,158 +1699,7 @@ Computing the (inverse) force ratio (9.13)
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 9 Stretcher ottico
-(5,0 pts.)
-(Florian Jung)
-I raggi laser possono essere utilizzati per manipolare oggetti microscopici, come cellule, in modo mirato.
-Uno strumento per questo è il cosiddetto stretcher ottico, che viene utilizzato per indagare l'elastic
-proprietà delle cellule. In questo problema, devi indagare su come funziona.
-Per questo, considerate una cella, assumita per la semplicità di essere a forma di cubo, con una lunghezza di $l =
-10\ \mu\text{m}$ and a refractive index of $n_2 = 1{,}45$. La cellula è in acqua, che ha un
-Indice di refrazione di $n_1 = 1{,}33$.
-Un fascio laser con una potenza $P = 500$ mW colpisce la cellula perpendicolare, come schizzolato accanto. All'interfaccia,
-Un trasferimento di quantità di moto avviene attraverso la riflessione. La frazione $R$ di
-gli incident fotoni riflessi all'interfaccia tra due
-media with refractive indices $n$ and $n'$ is
-$$R = \left( \frac{n - n'}{n + n'} \right)^2 .$$
-Supponiamo che non si verifichi alcun tipo di assorbimento e che molteplici riflessioni nella cellula possano essere trascurate.
-$l$
-$n_1$
-$n_2$
-$n_1$
-Fig. 8. Un laser beam colpisce
-- La cella.
-Let $E$ denota l'energia di un fotone nel fascio laser e $p$ la sua quantità di moto. Con
-Costante di Planck $h$: valgono le seguenti affermazioni indipendentemente dal mezzo in cui si trova il fotone.
-$$E = h f \quad \text{and} \quad p = \frac{h}{\lambda} .$$
-Qui $f$ e $\lambda$ indicano la frequenza e la lunghezza d'onda del fotone, rispettivamente.
-9. (a) Sosteni, utilizzando le relazioni sopra, che la quantità di moto del fotone in un mezzo
-con index refractive $n$ può essere scritto come
-$$p = \frac{n E}{c} ,$$
-dove $c$ indica la velocità di vuoto della luce. (punto 2.0)
-9.b) Considerare i fotoni del fascio laser che colpisce la parete della cella frontale e determinare un'espressione per il trasferimento di quantità di moto $\Delta p_1$ alla parete della cella. (4,0 p.)
-9.c) Derivo di un'espressione per ciascuna delle forze $F_1$ e $F_2$ che agiscono sul fronte e sul retro
-cell wall, rispettivamente. (4,0 p.)
-Le due forze conducono entrambi ad un'accelerazione della cellula come un tutto e a un
-deformazione della cellula lungo il raggio laser.
-9.d) Descrivere in che modo la cellula è deformata dalle forze. Calcolare entrambi
-la forza totale $F_1 + F_2$ sulla cellula e la forza di deformazione $F_D$. Quindi dare il
-rapporto della forza totale alla forza di deformazione. (5,0 p. d.)
-In pratica, vengono utilizzati due laser a contropropagazione di uguale frequenza e potenza.
-Di conseguenza, la forza totale sulla cellula viene cancellata e rimane solo una forza deformante.
-Soluzione
-9.a)
-Calcoli e spiegazioni
-Per la propagazione di un'onda di luce in un mezzo con indice refraettivo $n$
-$$\lambda f = \frac{c}{n} \quad \text{i.e.} \quad \lambda = \frac{c}{n f} .$$
-(9.1)
-La frequenza dell'onda è indipendente dall'indice di refraczione del mezzo. Pertanto, il
-la lunghezza d'onda in mezzo è inferiore alla lunghezza d'onda in vuoto di un fattore $\frac{1}{n}$.
-Usando le relazioni indicate nel problema, si ottiene la quantità di moto del
-fotone
-$$p = \frac{h}{\lambda} = \frac{h n f}{c} = \frac{n E}{c} .$$
-(9.2)
-9.b)
-Calcoli e spiegazioni
-Sulla parete frontale della cella, una frazione $R$ dei fotoni viene riflessa, dove
-$$R = \left( \frac{n_1 - n_2}{n_1 + n_2} \right)^2 \approx 1{,}86 \cdot 10^{-3} .$$
-(9.3)
-Sia ora $E$ l'energia di tutti i fotoni che colpiscono la parete della cella, e $p$ la loro
-quantità di moto totale. Poi, con (9.2), in analogia alla considerazione di fotoni individuali, si afferma che
-$$p = \frac{n_1 E}{c} .$$
-(9.4)
-Le quantità di moto $p_r$ e $p_t$ dei fotoni riflessi e trasmessi al muro cellulare, rispettivamente,
-sono, d'altra parte,
-$$p_r = -R \frac{n_1 E}{c} \quad \text{and} \quad p_t = (1 - R) \frac{n_2 E}{c} .$$
-(9.5)
-Dal momento che la quantità di moto totale prima e dopo l'interazione con il muro cellulare deve essere la stessa.
-$$\Delta p_1 = p - p_r - p_t = \frac{E}{c} \left\{ (1 + R) n_1 - (1 - R) n_2 \right\} .$$
-(9.6)
-è stato trasferito al muro della cellula anteriore. L'espressione può essere riscritta con l'espressione per $R$
-to
-$$\Delta p_1 = \frac{E}{c} \left\{ (n_1 - n_2) + R (n_1 + n_2) \right\} = -2 \frac{n_1 E}{c} \frac{n_2 - n_1}{n_2 + n_1} .$$
-(9.7)
-Il trasferimento di quantità di moto è negativo e quindi orientato verso sinistra nella figura.
-9.c)
-Calcoli e spiegazioni
-Solo una frazione $1 - R$ dei fotoni raggiunge la parete posteriore della cella. Dal momento che la transizione avviene ora
-il medium con index refractive $n_2$ into the medium with index refractive $n_1$,
-Le due indici sono interscambiate in (9.6). Il coefficiente di riflessione rimane identico,
-così che il trasferimento di quantità di moto $\Delta p_2$ al rear cell wall è data da
-$$\Delta p_2 = \frac{E}{c} \left\{ (n_2 - n_1) + R (n_2 + n_1) \right\} = 2 \frac{n_2 E}{c} \frac{n_2 - n_1}{n_2 + n_1} .$$
-(9.8)
-Le forze sulle pareti cellulari risultano come trasferimento di quantità di moto per unità di tempo come
-$$F_1 = \frac{\Delta p_1}{\Delta t} = \frac{P}{c} \left\{ (n_1 - n_2) + R (n_1 + n_2) \right\} = -2 \frac{n_1 P}{c} \frac{n_2 - n_1}{n_2 + n_1}$$
-(9.9)
-e
-$$F_2 = \frac{\Delta p_2}{\Delta t} = \frac{P}{c} \left\{ (n_2 - n_1) + R (n_2 + n_1) \right\} = 2 \frac{n_2 P}{c} \frac{n_2 - n_1}{n_2 + n_1} .$$
-(9.10)
-Here the power $P$ dà l'energia per unità di tempo che colpisce il muro della cella anteriore.
-9.d)
-Calcoli e spiegazioni
-Le due forze sono orientate all'esterno dalla cella. La cellula è quindi, come disegnato insieme,
-stretched along the laser beam.
-La forza totale sulla cella è
-$$F_1 + F_2 = \frac{2 P}{c} \frac{(n_2 - n_1)^2}{n_2 + n_1} \approx 1{,}7 \cdot 10^{-11} \text{ N} .$$
-(9.11)
-$F_1$
-$F_2$
-$l$
-$n_1$
-$n_2$
-$n_1$
-Fig. 9. Deformazione della cellula
-- Il laser.
-La forza di deformazione $F_D$ che agisce su ciascuna delle pareti cellulari, d'altra parte, è
-$$F_D = \frac{|F_2| + |F_1|}{2} = \frac{F_2 - F_1}{2} = \frac{P}{c} (n_2 - n_1) \approx 2{,}0 \cdot 10^{-10} \text{ N} .$$
-(9.12)
-Il fattore $1/2$ si verifica perché la forza di deformazione agisce a metà su ciascuna delle due pareti cellulari.
-Per il rapporto delle forze che finalmente segue
-$$\frac{F_1 + F_2}{F_D} = 2 \frac{n_2 - n_1}{n_2 + n_1} \approx 0{,}085 .$$
-(9.13)
-Per il rapporto inverso, si ottiene un valore di circa 12.
-Grading - Stretcher ottico
-Punti
-9.a)
-Usando $\lambda f = c/n$ (9.1)
-1.0
-Deriving the result (9.4)
-1.0
-9.b)
-Determinare la quantità di moto dei fotoni riflessi in (9.5)
-1.0
-Determinare la quantità di moto dei fotoni trasmessi in (9.5)
-1.0
-Usando la conservazione della quantità di moto
-1.0
-Determinando il trasferimento di quantità di moto al muro della cella anteriore (9.6) o (9.7)
-1.0
-(solo 0,5 pts. se la direzione non è riconosciuta)
-9.c)
-Poiché solo una frazione $1 - R$ dei fotoni raggiunge la parete posteriore della cella
-0.5
-Recognizing that $R$ does not change
-0.5
-Determinare il trasferimento di quantità di moto alla parete posteriore della cella (9.8)
-1.0
-L'idea che le forze corrispondono alla variazione nel tempo delle quantità di moto
-1.0
-Espressioni di determinazione per $F_1$ (9.9) e $F_2$ (9.10)
-1.0
-9.d)
-Esplorare la deformazione
-1.0
-Deriving an expression for the total force (9.11)
-1.0
-Calcolo del valore della forza totale (9.11)
-0.5
-Derivazione di un'espressione per la forza di deformazione (9.12) (con o senza 1/2)
-1.0
-Calcolo del valore della forza di deformazione (9.12)
-0.5
-Calcolo del rapporto di forza (inverse) (9.13)
-1.0
-15.0
+Problema 9 Allungatore ottico (15,0 punti) (Gruppo di problemi dell'Olimpiade di Fisica - Florian Jung) I fasci laser possono essere utilizzati per manipolare in modo mirato oggetti microscopici, come le cellule. Uno strumento a tale scopo è il cosiddetto allungatore ottico, impiegato per indagare le proprietà elastiche delle cellule. In questo problema si deve studiare il suo funzionamento. A tal fine, si consideri una cellula, ipotizzata per semplicità a forma di cubo, con lato di lunghezza $l = 10\ \mu\text{m}$ e indice di rifrazione $n_2 = 1{,}45$. La cellula si trova in acqua, che ha indice di rifrazione $n_1 = 1{,}33$. Un fascio laser di potenza $P = 500$ mW incide perpendicolarmente sulla cellula, come schematizzato accanto. Alle interfacce avviene un trasferimento di quantità di moto tramite riflessione. La frazione $R$ dei fotoni incidenti riflessi all'interfaccia tra due mezzi con indici di rifrazione $n$ e $n'$ è $$R = \left( \frac{n - n'}{n + n'} \right)^2 .$$ Si assuma che non vi sia assorbimento e che le riflessioni multiple all'interno della cellula possano essere trascurate. $l$ $n_1$ $n_2$ $n_1$ Fig. 8. Un fascio laser incide sulla cellula. Sia $E$ l'energia di un fotone nel fascio laser e $p$ la sua quantità di moto. Con la costante di Planck $h$, valgono le seguenti relazioni indipendentemente dal mezzo in cui si trova il fotone $$E = h f \quad \text{and} \quad p = \frac{h}{\lambda} .$$ Qui $f$ e $\lambda$ denotano rispettivamente la frequenza e la lunghezza d'onda del fotone. 9.a) Utilizzando le relazioni sopra indicate, dimostrare che la quantità di moto del fotone in un mezzo con indice di rifrazione $n$ può essere espressa come $$p = \frac{n E}{c} ,$$ dove $c$ denota la velocità della luce nel vuoto. (2,0 punti) 9.b) Si considerino i fotoni del fascio laser che incidono sulla parete frontale della cellula e si determini un'espressione per il trasferimento di quantità di moto $\Delta p_1$ sulla parete della cellula. (4,0 punti) 9.c) Si ricavi un'espressione per ciascuna delle forze $F_1$ e $F_2$ agenti rispettivamente sulla parete frontale e su quella posteriore della cellula. (4,0 punti) Entrambe le forze determinano sia un'accelerazione della cellula nel suo insieme sia una deformazione della cellula lungo il fascio laser. 9.d) Descrivere in che modo le forze deformano la cellula. Calcolare sia la forza totale $F_1 + F_2$ agente sulla cellula sia la forza di deformazione $F_D$. Dare inoltre il rapporto tra la forza totale e la forza di deformazione. (5,0 punti) In pratica si utilizzano due fasci laser di uguale frequenza e potenza che si propagano in verso opposto. Di conseguenza, la forza totale agente sulla cellula si annulla e rimane solo una forza di deformazione. Soluzione 9.a) Calcoli e spiegazioni Per la propagazione di un'onda luminosa in un mezzo con indice di rifrazione $n$ vale $$\lambda f = \frac{c}{n} \quad \text{i.e.} \quad \lambda = \frac{c}{n f} .$$ (9.1) La frequenza dell'onda è indipendente dall'indice di rifrazione del mezzo. Pertanto, la lunghezza d'onda nel mezzo è minore della lunghezza d'onda nel vuoto di un fattore $\frac{1}{n}$. Utilizzando le relazioni fornite nel problema, si ottiene per la quantità di moto del fotone $$p = \frac{h}{\lambda} = \frac{h n f}{c} = \frac{n E}{c} .$$ (9.2) 9.b) Calcoli e spiegazioni Alla parete frontale della cella, una frazione $R$ dei fotoni viene riflessa, dove $$R = \left( \frac{n_1 - n_2}{n_1 + n_2} \right)^2 \approx 1{,}86 \cdot 10^{-3} .$$ (9.3) Sia ora $E$ l'energia di tutti i fotoni che colpiscono la parete della cella e $p$ la loro quantità di moto totale. Allora, con (9.2), in analogia all'analisi dei singoli fotoni, vale $$p = \frac{n_1 E}{c} .$$ (9.4) Le quantità di moto $p_r$ e $p_t$ dei fotoni riflessi e trasmessi presso la parete della cella, rispettivamente, sono invece $$p_r = -R \frac{n_1 E}{c} \quad \text{and} \quad p_t = (1 - R) \frac{n_2 E}{c} .$$ (9.5) Poiché la quantità di moto totale prima e dopo l'interazione con la parete della cella deve essere la stessa, una quantità di moto $$\Delta p_1 = p - p_r - p_t = \frac{E}{c} \left\{ (1 + R) n_1 - (1 - R) n_2 \right\} .$$ (9.6) viene trasferita alla parete frontale della cella. L'espressione può essere riscritta utilizzando l'espressione per $R$ come $$\Delta p_1 = \frac{E}{c} \left\{ (n_1 - n_2) + R (n_1 + n_2) \right\} = -2 \frac{n_1 E}{c} \frac{n_2 - n_1}{n_2 + n_1} .$$ (9.7) Il trasferimento di quantità di moto è negativo e quindi orientato verso sinistra nella figura. 9.c) Calcoli e spiegazioni Solo una frazione $1 - R$ dei fotoni raggiunge la parete posteriore della cella. Poiché ora la transizione avviene dal mezzo con indice di rifrazione $n_2$ al mezzo con indice di rifrazione $n_1$, i due indici vengono scambiati in (9.6). Il coefficiente di riflessione rimane identico, cosicché il trasferimento di quantità di moto $\Delta p_2$ alla parete posteriore della cella è dato da $$\Delta p_2 = \frac{E}{c} \left\{ (n_2 - n_1) + R (n_2 + n_1) \right\} = 2 \frac{n_2 E}{c} \frac{n_2 - n_1}{n_2 + n_1} .$$ (9.8) Le forze sulle pareti della cella risultano come trasferimento di quantità di moto per unità di tempo: $$F_1 = \frac{\Delta p_1}{\Delta t} = \frac{P}{c} \left\{ (n_1 - n_2) + R (n_1 + n_2) \right\} = -2 \frac{n_1 P}{c} \frac{n_2 - n_1}{n_2 + n_1}$$ (9.9) e $$F_2 = \frac{\Delta p_2}{\Delta t} = \frac{P}{c} \left\{ (n_2 - n_1) + R (n_2 + n_1) \right\} = 2 \frac{n_2 P}{c} \frac{n_2 - n_1}{n_2 + n_1} .$$ (9.10) Qui la potenza $P$ rappresenta l'energia per unità di tempo che colpisce la parete frontale della cella. 9.d) Calcoli e spiegazioni Le due forze sono ciascuna orientate verso l'esterno rispetto alla cella. La cella è quindi, come schizzato accanto, allungata lungo il fascio laser. La forza totale sulla cella è $$F_1 + F_2 = \frac{2 P}{c} \frac{(n_2 - n_1)^2}{n_2 + n_1} \approx 1{,}7 \cdot 10^{-11} \text{ N} .$$ (9.11) $F_1$ $F_2$ $l$ $n_1$ $n_2$ $n_1$ Fig. 9. Deformazione della cella dovuta al fascio laser. La forza di deformazione $F_D$ che agisce su ciascuna delle pareti della cella è invece $$F_D = \frac{|F_2| + |F_1|}{2} = \frac{F_2 - F_1}{2} = \frac{P}{c} (n_2 - n_1) \approx 2{,}0 \cdot 10^{-10} \text{ N} .$$ (9.12) Il fattore $1/2$ sorge perché la forza di deformazione agisce per metà su ciascuna delle due pareti della cella. Per il rapporto tra le forze si ottiene infine $$\frac{F_1 + F_2}{F_D} = 2 \frac{n_2 - n_1}{n_2 + n_1} \approx 0{,}085 .$$ (9.13) Per il rapporto inverso si ottiene un valore di circa 12. Valutazione - Optical Stretcher Punti 9.a) Utilizzando $\lambda f = c/n$ (9.1) 1.0 Derivazione del risultato (9.4) 1.0 9.b) Determinazione della quantità di moto dei fotoni riflessi in (9.5) 1.0 Determinazione della quantità di moto dei fotoni trasmessi in (9.5) 1.0 Utilizzo della conservazione della quantità di moto 1.0 Determinazione del trasferimento di quantità di moto alla parete frontale della cella (9.6) o (9.7) 1.0 (solo 0,5 punti se la direzione non viene riconosciuta) 9.c) Poiché solo una frazione $1 - R$ dei fotoni raggiunge la parete posteriore della cella 0.5 Riconoscendo che $R$ non cambia 0.5 Determinazione del trasferimento di quantità di moto alla parete posteriore della cella (9.8) 1.0 Idea secondo cui le forze corrispondono alla variazione temporale delle quantità di moto 1.0 Determinazione delle espressioni per $F_1$ (9.9) e $F_2$ (9.10) 1.0 9.d) Spiegazione della deformazione 1.0 Derivazione di un'espressione per la forza totale (9.11) 1.0 Calcolo del valore della forza totale (9.11) 0.5 Derivazione di un'espressione per la forza di deformazione (9.12) (con o senza 1/2) 1.0 Calcolo del valore della forza di deformazione (9.12) 0.5 Calcolo del rapporto di forza (inverso) (9.13) 1.0 15.0
 
 **Topic:** [[Modern-Quantum Physics]], [[Geometric Optics]], [[Newtonian Mechanics]]
 **Metodi:** [[Photon Energy Relation (metodo)|Photon Energy Relation]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Snell's Law (metodo)|Snell's Law]]
@@ -1994,7 +1709,7 @@ Calcolo del rapporto di forza (inverse) (9.13)
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="IPhO 2025 — Quesito 10" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Ottica,object/resistor,object/inductor,object/capacitor"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="IPhO 2025 — Quesito 10" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Ottica,object/resistor,object/inductor,object/capacitor,topic/circuits,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -2173,168 +1888,20 @@ $$Z_{C\,II} = \frac{(R + i \omega L) \left( R - \dfrac{i}{\omega C} \right)}{2 R
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 10 Circuit Jumble
-(% di 20%)
-In una collezione di fisica ben ordinata ci sono tre piccoli
-scatole, ciascuna con due terminali elettrici. Le scatole contengono circuiti fatti di componenti identici: resistori
-con resistenza $R$, inductors with inductance $L$ e capacitors with capacitance $C$. In caselle A e B, esattamente una di ciascuna
-di the components is installed, while in box C
-additional resistor with resistance value $R$, i.e. a totale di quattro
-elementi, sono collegati.
-A
-B
-C
-Per scoprire come i componenti delle scatole sono collegati, le scatole sono collegate a
-una fonte di tensione AC con frequenza variabile e la magnitudine di impedanza,
-i.e. la magnitudine dell'impedenza complessa, è determinata. Le seguenti grafiche mostrano il comportamento del
-modulo dell'impedenza $|Z|$ delle box in funzione della frequenza angolare $\omega$ della tensione alternata.
-A
-20
-40
-60
-80 100 120 140
-100
-200
-300
-400
-500
-$\omega$ / $10^3\ \text{s}^{-1}$
-$|Z|$ / $\Omega$
-B
-20
-40
-60
-80 100 120 140
-100
-200
-300
-400
-500
-$\omega$ / $10^3\ \text{s}^{-1}$
-$|Z|$ / $\Omega$
-C
-20
-40
-60
-80 100 120 140
-100
-200
-300
-400
-500
-$\omega$ / $10^3\ \text{s}^{-1}$
-$|Z|$ / $\Omega$
-Fig. 10. Grafici delle magnitudini di impedanza $|Z|$ dei tre box a funzione della frequenza angolare
-$\omega$ della volta applicata AC.
-Potete assumere che tutti i componenti siano ideali e che gli elementi presenti nel
-Le scatole non sono né short-circuited né hanno terminali aperti. Circuiti che differiscono solo da
-scambiando l'ordine degli elementi in una connessione in serie o la disposizione dei
-Gli individui di una connessione parallela possono essere considerati equivalenti e
-Non è necessario considerarlo separatamente.
-10. (a) Elencare tutti i possibili schizzi distinti di circuito per la costruzione delle tre scatole A, B e
-C che sono compatibili con i rispettivi comportamenti delle magnitudini di impedanza. Justify
-I circuiti e il perché di altri non sono possibili. (cfr.
-10.b) Usando i grafici, determinare i valori $R$, $L$ e $C$. (5,0 p. d.)
-Se le scatole A e B sono collegate in serie, la magnitudine di impedanza del circuito
-è esattamente $2 R$ a certe frequenze angolari della volta applicata.
-10.c) Determina i valori di queste frequenze angolari. (4,0 p.)
-Soluzione
-10.a)
-Calcoli e spiegazioni
-Per le resistenze o impedanze complesse dei tre componenti considerati come una funzione della frequenza angolare $\omega$ del voltage,
-$$Z_R = R , \quad Z_L = i \omega L , \quad Z_C = \frac{1}{i \omega C} = -\frac{i}{\omega C} .$$
-(10.1)
-Un resistore ohmico mostra quindi un comportamento indipendente dalla frequenza angolare della tensione AC. L'impedenza dell'induttore, d'altra parte, è una funzione lineare del
-la frequenza angolare e quella del condensatore si comportano inversamente proporzionate. Per le basse frequenze, un induttore ha quindi una bassa impedenza e per le alte frequenze una alta. Per il
-Capacitore, è esattamente l'inverso.
-Quando i componenti sono collegati, le impedanze a valore complesso aggiungono secondo le regole per le resistenze note dalle reti DC. Per la magnitude di impedanza $|Z|$, sia la parte reale che l'immaginaria dell'impedenza devono essere prese in considerazione.
-- il conto.
-Cassa A
-Per frequenze angolari molto alte e molto basse, la magnitudine di impedanza di box A
-tende verso un valore costante di circa 100 $\Omega$. In questi ranghi, quindi, solo l'ohmic
-resistor acts, il cui valore di resistenza è determinato. L'induttore e il condensatore
-devono essere disposti paralleli e in serie con il resistore, in modo che in ogni caso
-uno dei rami paralleli è conduttivo a frequenze angolari molto alte o molto basse
-e il comportamento è determinato dal resistente.
-Il circuito in box A è quindi già fixed e deve corrispondere al circuito
-Le informazioni disponibili sono state riportate in Fig. 11. Scambiando l'ordine dei componenti
-Il sistema di controllo è stato modificato per la prima volta nel corso del periodo di controllo.
-A una frequenza angolare di circa $40 \cdot 10^3\ \text{s}^{-1}$, l'impedenza magnitude di box A diventa così grande
-che non può più essere mostrato nel grafico. Questo comportamento è quindi adatto
-un circuito resonante $L C$ in cui l'induttore e il condensatore sono collegati in parallelo.
-R
-L
-C
-Cassa A
-R
-L
-C
-Cassa B
-R
-L
-R
-C
-Cassa C - Tipo I
-R
-L
-C
-R
-Cassa C - Tipo II
-Fig. 11. Sketch dei circuiti nelle tre scatole
-A, B e C compatibili con i dati forniti. Scambiare l'ordine dei componenti è
-Considerato equivalente e non indicato separatamente.
-Cassa B
-Per le piccole frequenze angolari, la magnitudine di impedanza di box B diventa arbitraramente grande, per le grandi
-aumenta in modo lineare circa con frequenza. Per le piccole frequenze angolari, il comportamento del condensatore domina quindi e per le grandi quello dell'induttore. Questo comportamento assintatico può essere solo
-ottenuto con una connessione serie dell'induttore e del capacitore, su un circuito resonante serie $L C$.
-Senza il resistore ohmico, a una certa frequenza, la frequenza risonante del circuito, l'impedenza e quindi anche la magnitudine dell'impedenza sarebbe diventata
-- Non c'è niente.
-Invece, tuttavia, osserviamo a una frequenza angolare di circa $40 \cdot 10^3\ \text{s}^{-1}$ a minimum
-di impedance magnitude of box B of about 100 $\Omega$. Questo può essere spiegato solo dal fatto che
-Il resistore ohmico è anche organizzato in serie con gli altri due componenti.
-Quindi il circuito in casella B deve corrispondere al circuito mostrato in 11. Interscambio
-l'ordine dei componenti non porta a circuiti qualitativamente diversi
-e è quindi considerato equivalente.
-Cassa C
-La magnitudine di impedanza di box C è, indipendentemente dalla frequenza angolare, di circa 100 $\Omega$. It
-è noto che in the box due resistors with resistance value $R$ e un induttore
-con induttanza $L$ e un condensatore con capacità $C$ sono installati.
-In primo luogo, si può notare che nessuno degli elementi non ohmici (capacitore e induttore) può essere installato direttamente tra i terminali in una connessione serie o parallela,
-Poiché questo porterebbe ad una magnitudine di impedenza arbitraramente alta o vanishingly small a frequenze basse o alte, rispettivamente. Analogamente, nessuno dei
-Le resistori ohmici possono essere installate in questo modo, poiché altrimenti la magnitudine totale di impedanza
-di circuito sarebbe più grande o più piccolo della resistenza
-$R$ determinato nelle prime caselle. Quindi il circuito deve essere una combinazione di connessioni parallele e serie
-di ogni elemento. I due tipi di circuito mostrati qui di seguito
-- Non è vero.
-Tipo I
-Tipo II
-Fig. 12. Sketch dei due possibili tipi di circuito in box C. I cerchi pieni
-ciascun stand per uno dei componenti (resistor, capacitore o induttore).
-I circuiti possibili sono ulteriormente limitati dal fatto che l'induttore e il condensatore non possono essere installati direttamente in serie o in parallelo, poiché altrimenti formerebbero undamped
-circuiti di risonanza che, per alcune frequenze, hanno magnitudini di impedanza arbitrarmente elevati (circuito di risonanza parallela) o arbitraramente piccoli (circuito di risonanza serie), che
-non si adatta al comportamento. Le due possibilità di circuito rimanenti
-sono schizziati nella riga inferiore della figura 11.
-Infatti, entrambi i circuiti possono riprodurre il comportamento di frequenza osservato della magnitudine di impedanza, che è mostrato nel seguente.
-L'impedenza del circuito di tipo I in figura 11 è, secondo le regole per le connessioni parallele e serie,
-$$Z_{C\,I} = \frac{\dfrac{i R \omega L}{R + i \omega L} - \dfrac{i R}{\omega C}}{R - \dfrac{i}{\omega C}} = R \frac{\dfrac{2 L}{C} + i R \left( \omega L - \dfrac{1}{\omega C} \right)}{R^2 + \dfrac{L}{C} + i R \left( \omega L - \dfrac{1}{\omega C} \right)} .$$
-(10.2)
-Per $R = \sqrt{\dfrac{L}{C}}$ questa espressione è indipendente dalla frequenza angolare. L'impedenza è in
-questo caso dato da $Z_{C\,I} = R$, che si adatta al valore osservato della magnitudine di impedanza.
-L'impedenza del circuito di tipo II, d'altra parte, è
-$$Z_{C\,II} = \frac{(R + i \omega L) \left( R - \dfrac{i}{\omega C} \right)}{2 R + i \left( \omega L - \dfrac{1}{\omega C} \right)} = \frac{(R + i \omega L) \left( R - \dfrac{i}{\omega C} \right)}{2 R - i \left( \omega L - \dfrac{1}{\omega C} \right)}$$
+Problema 10 Intreccio di circuiti (20,0 punti). In una collezione di fisica ben ordinata ci sono tre piccole scatole, ciascuna con due morsetti elettrici. Le scatole contengono circuiti realizzati con componenti identici: resistori con valore di resistenza $R$, induttori con induttanza $L$ e condensatori con capacità $C$. Nelle scatole A e B è installato esattamente un esemplare di ciascun tipo di componente, mentre nella scatola C un resistore aggiuntivo con valore di resistenza $R$, cioè in totale quattro elementi, sono collegati tra loro. A B C Per scoprire come sono collegati i componenti nelle scatole, le scatole vengono collegate a una sorgente di tensione alternata a frequenza variabile e si determina il modulo dell'impedenza, cioè il modulo dell'impedenza complessa. I grafici seguenti mostrano il comportamento dei moduli dell'impedenza $|Z|$ delle scatole in funzione della pulsazione $\omega$ della tensione alternata. A 20 40 60 80 100 120 140 100 200 300 400 500 $\omega$ / $10^3\ \text{s}^{-1}$ $|Z|$ / $\Omega$ B 20 40 60 80 100 120 140 100 200 300 400 500 $\omega$ / $10^3\ \text{s}^{-1}$ $|Z|$ / $\Omega$ C 20 40 60 80 100 120 140 100 200 300 400 500 $\omega$ / $10^3\ \text{s}^{-1}$ $|Z|$ / $\Omega$ Fig. 10. Grafici dei moduli dell'impedenza $|Z|$ delle tre scatole in funzione della pulsazione $\omega$ della tensione alternata applicata. Si può assumere che tutti i componenti siano ideali e che gli elementi nelle scatole non siano in cortocircuito né abbiano morsetti aperti. I circuiti che differiscono solo per lo scambio dell'ordine degli elementi in un collegamento in serie o per la disposizione dei singoli rami in un collegamento in parallelo possono essere considerati equivalenti e non devono essere considerati separatamente. 10.a) Enuncia tutti gli schemi di circuito possibili e distinti per la costruzione delle tre scatole A, B e C che siano compatibili con i rispettivi comportamenti dei moduli dell'impedenza. Giustifica i tuoi circuiti e spiega perché non sono possibili altri circuiti. (11,0 punti) 10.b) Utilizzando i grafici, determina i valori $R$, $L$ e $C$. (5,0 punti) Se le scatole A e B sono collegate in serie, il modulo dell'impedenza del circuito è esattamente $2 R$ a certe pulsazioni della tensione applicata. 10.c) Determina i valori di queste pulsazioni. (4,0 punti) Soluzione 10.a) Calcoli e spiegazioni Per le resistenze complesse o le impedenze dei tre componenti considerati in funzione della pulsazione $\omega$ della tensione, vale $$Z_R = R , \quad Z_L = i \omega L , \quad Z_C = \frac{1}{i \omega C} = -\frac{i}{\omega C} .$$ (10.1) Pertanto, un resistore ohmico mostra un comportamento indipendente dalla pulsazione della tensione alternata. L'impedenza dell'induttore, d'altra parte, è una funzione lineare della frequenza angolare, mentre quella del condensatore varia in modo inversamente proporzionale. Pertanto, a basse frequenze l'induttore ha un'impedenza bassa, mentre ad alte frequenze ne ha una alta. Per il condensatore vale esattamente il contrario. Quando i componenti sono collegati, le impedenze a valori complessi si sommano secondo le regole per le resistenze note dai circuiti a corrente continua. Per il modulo dell'impedenza $|Z|$, occorre tenere conto sia della parte reale sia di quella immaginaria dell'impedenza. Casella A: per frequenze angolari molto alte e molto basse, il modulo dell'impedenza della casella A tende a un valore costante di circa 100 $\Omega$. In questi intervalli, quindi, agisce soltanto il resistore ohmico, il cui valore di resistenza viene così determinato. L'induttore e il condensatore devono essere disposti in parallelo tra loro e in serie con il resistore, in modo che, in ciascun caso, uno dei rami in parallelo sia conduttivo a frequenze angolari molto alte o molto basse e il comportamento sia determinato dal resistore. Il circuito nella casella A è così già fissato e deve corrispondere al circuito mostrato nella Figura 11. Lo scambio dell'ordine dei componenti non produce un circuito qualitativamente diverso e pertanto è considerato equivalente. A una frequenza angolare di circa $40 \cdot 10^3\ \text{s}^{-1}$, il modulo dell'impedenza della casella A diventa così grande da non poter più essere rappresentato nel grafico. Questo comportamento è coerente anche con un circuito risonante $L C$ in cui l'induttore e il condensatore sono collegati in parallelo. R L C Casella A R L C Casella B R L R C Casella C - Tipo I R L C R Casella C - Tipo II Fig. 11. Schizzo dei circuiti nelle tre caselle A, B e C, compatibile con i dati forniti. Lo scambio dell'ordine dei componenti è considerato equivalente e non viene mostrato separatamente. Casella B: per piccole frequenze angolari, il modulo dell'impedenza della casella B diventa arbitrariamente grande; per quelle grandi, aumenta approssimativamente in modo lineare con la frequenza. Pertanto, a piccole frequenze angolari domina il comportamento del condensatore, mentre a quelle grandi domina quello dell'induttore. Questo comportamento asintotico può essere ottenuto solo con un collegamento in serie dell'induttore e del condensatore, cioè con un circuito risonante in serie $L C$. Senza il resistore ohmico, a una certa frequenza, la frequenza di risonanza del circuito, l'impedenza e quindi anche il modulo dell'impedenza diventerebbero zero. Tuttavia, a una frequenza angolare di circa $40 \cdot 10^3\ \text{s}^{-1}$, osserviamo un minimo del modulo dell'impedenza della scatola B, pari a circa 100 $\Omega$. Ciò può essere spiegato solo dal fatto che la resistenza ohmmica è anch'essa disposta in serie con gli altri due componenti. Pertanto, il circuito nella scatola B deve corrispondere al circuito mostrato in 11. Lo scambio dell'ordine dei componenti non porta a un circuito qualitativamente diverso e viene quindi considerato equivalente. Scatola C Il modulo dell'impedenza della scatola C è, indipendentemente dalla frequenza angolare, pari a circa 100 $\Omega$. È noto che nella scatola sono installate due resistenze con valore di resistenza $R$, nonché un induttore con induttanza $L$ e un condensatore con capacità $C$. Innanzitutto, si può notare che nessuno degli elementi non ohmmici (condensatore e induttore) può essere installato direttamente tra i morsetti in connessione in serie o in parallelo, poiché ciò porterebbe a un modulo dell'impedenza arbitrariamente elevato o tendente a zero, rispettivamente a basse o ad alte frequenze. Analogamente, nessuna delle resistenze ohmmiche può essere installata in questo modo, poiché altrimenti il modulo dell'impedenza totale del circuito sarebbe o maggiore o minore della resistenza $R$ determinata nelle prime scatole. Pertanto, il circuito deve essere una combinazione di connessioni in parallelo e in serie dei singoli elementi. I due tipi di circuito mostrati di seguito vengono quindi presi in considerazione. Tipo I Tipo II Fig. 12. Schizzo dei due possibili tipi di circuito nella scatola C. I cerchi pieni rappresentano ciascuno uno dei componenti (resistenza, condensatore o induttore). I possibili circuiti sono ulteriormente limitati dal fatto che l'induttore e il condensatore non possono essere installati direttamente in serie o in parallelo, poiché altrimenti formerebbero circuiti risonanti non smorzati che, per certe frequenze, avrebbero moduli dell'impedenza arbitrariamente elevati (circuito risonante in parallelo) o arbitrariamente piccoli (circuito risonante in serie), il che non è compatibile con il comportamento osservato. Le due possibilità di circuito rimanenti sono schizzate nella riga inferiore della Figura 11. In effetti, entrambi i circuiti possono riprodurre il comportamento in frequenza osservato del modulo dell'impedenza, come mostrato di seguito. L'impedenza del circuito di Tipo I nella Figura 11 è, secondo le regole per le connessioni in parallelo e in serie, $$Z_{C\,I} = \frac{\dfrac{i R \omega L}{R + i \omega L} - \dfrac{i R}{\omega C}}{R - \dfrac{i}{\omega C}} = R \frac{\dfrac{2 L}{C} + i R \left( \omega L - \dfrac{1}{\omega C} \right)}{R^2 + \dfrac{L}{C} + i R \left( \omega L - \dfrac{1}{\omega C} \right)} .$$ (10.2). Per $R = \sqrt{\dfrac{L}{C}}$, questa espressione è indipendente dalla frequenza angolare. In questo caso, l'impedenza è data da $Z_{C\,I} = R$, il che è coerente con il valore osservato del modulo dell'impedenza. L'impedenza del circuito di Tipo II, d'altra parte, è $$Z_{C\,II} = \frac{(R + i \omega L) \left( R - \dfrac{i}{\omega C} \right)}{2 R + i \left( \omega L - \dfrac{1}{\omega C} \right)} = \frac{(R + i \omega L) \left( R - \dfrac{i}{\omega C} \right)}{2 R - i \left( \omega L - \dfrac{1}{\omega C} \right)}$$
 
 
 <!--fig:start-->
 ![[_attachments/55_IPhO_2025_2Rd_Aufg_Lsg_web_20241126/55_IPhO_2025_2Rd_Aufg_Lsg_web_20241126_p25_f11.png]]
-*Impedances of three boxes vs frequency*
+*Impedenze di tre scatole in funzione della frequenza*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/55_IPhO_2025_2Rd_Aufg_Lsg_web_20241126/55_IPhO_2025_2Rd_Aufg_Lsg_web_20241126_p27_f12.png]]
-*Schema dei circuiti nei tre riquadri A B C*
+*Schema dei circuiti nelle tre caselle A B C*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/55_IPhO_2025_2Rd_Aufg_Lsg_web_20241126/55_IPhO_2025_2Rd_Aufg_Lsg_web_20241126_p28_f13.png]]
-*circuiti di tipo I e di tipo II*
+*Tipi di circuito: Tipo I e Tipo II*
 <!--fig:end-->
 
 **Topic:** [[Circuits]], [[Oscillations & Waves]]

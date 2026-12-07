@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 1" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/spring"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 1" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/spring,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -36,13 +36,7 @@ $$\frac{W'}{W_0} = \frac{3}{2} \implies \boxed{B}$$
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 1
-In origine, esisteva solo un insieme di sorgenti di costante $k$, il che significa che un peso $W$ avrebbe portato a un
-compressione di $W/k$. Dopo l'aggiunta del nuovo set di molle, la costante di molle effettiva è
-$$\frac{1}{k_\text{eff}} = \frac{1}{k} + \frac{1}{2k} \implies k_\text{eff} = \frac{2k}{3}$$
-che significa che un peso $W_0$ avrebbe come risultato una compressione totale di $3W_0/(2k)$. Pertanto:
-$$\frac{W'}{k} = \frac{3W_0}{2k}$$
-$$\frac{W'}{W_0} = \frac{3}{2} \implies \boxed{B}$$
+Problema 1 Inizialmente, c'è un solo insieme di molle con costante $k$, il che significa che un peso $W$ produrrebbe una compressione di $W/k$. Dopo aver aggiunto il nuovo insieme di molle, la costante elastica effettiva è $$\frac{1}{k_\text{eff}} = \frac{1}{k} + \frac{1}{2k} \implies k_\text{eff} = \frac{2k}{3}$$, il che significa che un peso $W_0$ produrrebbe una compressione totale di $3W_0/(2k)$. Pertanto: $$\frac{W'}{k} = \frac{3W_0}{2k}$$ $$\frac{W'}{W_0} = \frac{3}{2} \implies \boxed{B}$$
 
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Hooke's Law (metodo)|Hooke's Law]], [[Physical Modeling (metodo)|Physical Modeling]], [[Superposition Principle (metodo)|Superposition Principle]]
@@ -52,7 +46,7 @@ $$\frac{W'}{W_0} = \frac{3}{2} \implies \boxed{B}$$
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 2" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/rope-string"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 2" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/rope-string,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -68,28 +62,23 @@ $$t = \frac{7\pi a}{2v} + \frac{6\pi a}{2v} + \cdots + \frac{2\pi a}{2v} + \frac
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/16kZUrakGy96pas3Pl_crCIKzE6c371Is/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 2
-Si noti che la corda non dispone di alcun modo di dissiparsi l'energia, quindi la velocità rimane costante $v$.
-Tra le collisioni consecutive della corda con ogni angolo, la lunghezza della corda è costante,
-la massa subisce un movimento circolare uniforme. Pertanto, il tempo totale è la somma dei tempi impiegati
-per attraversare ogni arco circolare, che è
-$$t = \frac{7\pi a}{2v} + \frac{6\pi a}{2v} + \cdots + \frac{2\pi a}{2v} + \frac{\pi a}{2v} = \frac{14\pi a}{v} \implies \boxed{B}$$
+Problema 2 Si noti che la corda non ha alcun modo di dissipare energia, quindi la velocità rimane costante a $v$. Tra due urti consecutivi della corda con ciascun angolo, la lunghezza della corda è costante, perciò la massa compie un moto circolare uniforme. Pertanto, il tempo totale è la somma dei tempi impiegati per percorrere ciascun arco di cerchio, che è $$t = \frac{7\pi a}{2v} + \frac{6\pi a}{2v} + \cdots + \frac{2\pi a}{2v} + \frac{\pi a}{2v} = \frac{14\pi a}{v} \implies \boxed{B}$$
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/16kZUrakGy96pas3Pl_crCIKzE6c371Is/view)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 3" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/tank-container"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 3" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/tank-container,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -105,28 +94,23 @@ Since $h \propto v^2$, $h' = N^2 h \implies \boxed{D}$
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Continuity Equation (metodo)|Continuity Equation]], [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/16kZUrakGy96pas3Pl_crCIKzE6c371Is/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 3
-L'altezza massima è raggiunta dal foro in cui l'acqua scorre dritta. Se l'inizio
-La velocità dell'acqua attraverso il buco è $v$, quindi per continuità, la nuova velocità $v'$ dell'acqua che attraversa un
-il buco singolare è
-$$Nv = v'$$
-Dal momento che $h \propto v^2$, $h' = N^2 h \implies \boxed{D}$
+Problema 3 L'altezza massima si raggiunge nel foro in cui l'acqua fuoriesce sparando dritta verso l'alto. Se la velocità iniziale dell'acqua che passa attraverso il foro è $v$, allora, per la continuità, la nuova velocità $v'$ dell'acqua che passa attraverso un foro singolare è $$Nv = v'$$ Poiché $h \propto v^2$, $h' = N^2 h \implies \boxed{D}$
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Continuity Equation (metodo)|Continuity Equation]], [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/16kZUrakGy96pas3Pl_crCIKzE6c371Is/view)
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 4" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/pipe-tube"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 4" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/pipe-tube,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -143,29 +127,23 @@ $\boxed{E}$.
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/16kZUrakGy96pas3Pl_crCIKzE6c371Is/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 4
-Consideriamo il quadro di riferimento rotativo del tubo a quattro vie. Quando l'acqua inizia a partire,
-ha una velocità $v$ parallela a una delle tubi. In seguito, viene colpita da un coriolis.
-Accelerazione $-2\vec{\omega} \times \vec{v}$ che punta nella direzione opposta della rotazione. Si noti che la forma della
-l'acqua relativa ai tubi deve essere la stessa in tutti i quadri di riferimento. Pertanto, l'unica scelta
-che soddisfa sia la velocità di uscita parallela che la bobina nella direzione opposta della rotazione è
-$\boxed{E}$.
+Problema 4 Consideriamo il sistema di riferimento rotante del tubo a quattro vie. Quando l'acqua esce inizialmente, ha una velocità $v$ parallela a uno dei tubi. Successivamente, è soggetta a un'accelerazione di Coriolis $-2\vec{\omega} \times \vec{v}$ diretta in verso opposto rispetto alla rotazione. Si noti che la forma dell'acqua rispetto ai tubi dovrebbe essere la stessa in tutti i sistemi di riferimento. Pertanto, l'unica opzione che soddisfa sia la velocità di uscita parallela sia l'avvolgimento in verso opposto rispetto alla rotazione è $\boxed{E}$.
 
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/16kZUrakGy96pas3Pl_crCIKzE6c371Is/view)
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 5" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/projectile"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 5" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/projectile,topic/conservation-of-energy,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -186,11 +164,7 @@ the crater will be $2^{1/4}$ larger, and its volume will be $2^{3/4}$ times larg
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 5
-La quantità di energia necessaria per estrarre un cratere cubico di lunghezza $L$ è proporzionale a
-$$E \propto mgL \propto \rho L^3 gL$$
-Un meteorite con il doppio della massa sarà in grado di fornire il doppio dell'energia. Pertanto, la dimensione lineare di
-il cratere sarà $2^{1/4}$ più grande e il suo volume sarà $2^{3/4}$ volte più grande, implicando $\boxed{D}$.
+Problema 5 La quantità di energia necessaria per creare un cratere cubico di lato $L$ è proporzionale a $$E \propto mgL \propto \rho L^3 gL$$. Un meteorite con una massa doppia sarà in grado di fornire il doppio dell'energia. Pertanto, le dimensioni lineari del cratere saranno maggiori di $2^{1/4}$, e il suo volume sarà $2^{3/4}$ volte più grande, il che implica $\boxed{D}$.
 
 **Topic:** [[Conservation of Energy]], [[Newtonian Mechanics]]
 **Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -200,7 +174,7 @@ il cratere sarà $2^{1/4}$ più grande e il suo volume sarà $2^{3/4}$ volte pi�
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 6" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/cylinder"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 6" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/cylinder,topic/newtonian-mechanics,topic/rotational-dynamics,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -225,15 +199,7 @@ $$\Delta Q = Pt = 0.6t \implies \boxed{A}$$
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 6
-Il peso del cilindro è trascurabile, quindi la forza normale totale del terreno sul cilindro
-is 10 N. Per simmetria, la pressione normale è uguale a tutti i punti di contatto e la forza di attrito
-è uguale in magnitudo in tutti i punti, puntando nella direzione opposta alla cilindrata
-- La rotazione. Pertanto, riassumendo tutte le operazioni di attrito di ciascun punto, la velocità totale di calore
-si sta disperdendo è
-$$P = \mu N v = \mu N \omega R$$
-Pertanto
-$$\Delta Q = Pt = 0.6t \implies \boxed{A}$$
+Problema 6 Il peso del cilindro è trascurabile, quindi la forza normale totale esercitata dal suolo sul cilindro è pari a 10 N. Per simmetria, la pressione normale è uguale in tutti i punti di contatto e anche la forza di attrito ha la stessa intensità in tutti i punti, con direzione opposta a quella della rotazione del cilindro. Pertanto, sommando i lavori di attrito di ciascun punto, la velocità totale con cui viene dissipata il calore è $$P = \mu N v = \mu N \omega R$$ Pertanto $$\Delta Q = Pt = 0.6t \implies \boxed{A}$$
 
 **Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]], [[Thermodynamics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -243,7 +209,7 @@ $$\Delta Q = Pt = 0.6t \implies \boxed{A}$$
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 7" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/block"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 7" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/block,topic/rigid-body-statics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -268,15 +234,7 @@ $$a/b \leq 4 \implies \boxed{C}$$
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 7
-La torre sarà stabile se il suo centro di massa si trova all'interno della sua area di supporto. Se impostare il
-l'origine del nostro sistema di coordinate per essere l'angolo inferiore sinistro, che equivale a dire
-$$x_\text{cm} \leq b$$
-Calcolo $x_\text{cm}$:
-$$x_\text{cm} = \frac{b/2 + b/2 + a/2}{3} = \frac{2b + a}{6}$$
-Rendizioni:
-$$2b + a \leq 6b$$
-$$a/b \leq 4 \implies \boxed{C}$$
+Problema 7 La torre sarà stabile se il suo centro di massa si trova all'interno della sua area di appoggio. Se poniamo l'origine del nostro sistema di coordinate nell'angolo in basso a sinistra, ciò equivale a dire $$x_\text{cm} \leq b$$ Calcolo di $x_\text{cm}$: $$x_\text{cm} = \frac{b/2 + b/2 + a/2}{3} = \frac{2b + a}{6}$$ Dà: $$2b + a \leq 6b$$ $$a/b \leq 4 \implies \boxed{C}$$
 
 **Topic:** [[Rigid Body Statics]], [[Newtonian Mechanics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -286,7 +244,7 @@ $$a/b \leq 4 \implies \boxed{C}$$
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 8" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/rod"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 8" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/rod,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -313,17 +271,7 @@ $$\theta \approx 53^\circ \implies \boxed{B}$$
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 8
-Supponiamo che l'asta abbia un angolo $\phi$ con l'orizzontale. In un tempo $t$, la perla percorrerà una distanza
-$$d = \frac{1}{2}at^2 = \frac{1}{2}gt^2 \sin \phi$$
-lungo l'asta. Ora consideriamo l'insieme di punti che possono essere raggiunti da P in un tempo $t$. Quella serie di
-I punti hanno una distanza radial $r \propto \sin \phi$, che si può riconoscere come la forma polare di un cerchio! In
-In particolare, l'insieme di punti raggiungibili in tempo $t$ è un cerchio con P come punto superiore.
-Da queste informazioni possiamo determinare che il tempo più breve è raggiunto se l'asta è posta al punto
-il punto di tangenza di due cerchi: il cerchio centrato all'origine, e il cerchio il cui superiore più
-Il punto è P ed è tangente al cerchio centrato all'origine. Usando la geometria, possiamo determinare
-che
-$$\theta \approx 53^\circ \implies \boxed{B}$$
+Problema 8 Supponiamo che la sbarra formasse un angolo $\phi$ con l'orizzontale. In un tempo $t$, la perla percorrerebbe una distanza $$d = \frac{1}{2}at^2 = \frac{1}{2}gt^2 \sin \phi$$ lungo la sbarra. Ora consideriamo l'insieme dei punti raggiungibili da P in un tempo $t$. Quell'insieme di punti ha una distanza radiale $r \propto \sin \phi$, che potresti riconoscere come la forma polare di un cerchio! In particolare, l'insieme dei punti raggiungibili in un tempo $t$ è un cerchio con P come punto più alto. Da queste informazioni, possiamo stabilire che il tempo minimo si ottiene se la sbarra viene collocata nel punto di tangenza di due cerchi: il cerchio centrato nell'origine e il cerchio il cui punto più alto è P e che è tangente al cerchio centrato nell'origine. Utilizzando la geometria, possiamo determinare che $$\theta \approx 53^\circ \implies \boxed{B}$$
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]], [[Calculus-Integration (metodo)|Calculus-Integration]]
@@ -333,7 +281,7 @@ $$\theta \approx 53^\circ \implies \boxed{B}$$
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 9" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/tank-container"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 9" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/tank-container,topic/fluid-mechanics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -349,28 +297,23 @@ $$F = \frac{dp}{dt} = \frac{dm}{dt} v = \rho A v^2 = 2\rho g h A = 12\ \text{N} 
 **Topic:** [[Fluid Mechanics]], [[Conservation of Momentum]]
 **Metodi:** [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Conservation Laws (metodo)|Conservation Laws]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/16kZUrakGy96pas3Pl_crCIKzE6c371Is/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 9
-Supponiamo che il piccolo buco abbia una superficie $A$. Poco prima di rompersi, la nastro sente una forza
-$$6\ \text{N} = PA = (\rho g h)A$$
-Dopo la rottura, l'acqua esce a una velocità di $\sqrt{2gh}$. Per la conservazione della quantità di moto, la forza che la
-esorsione dell'acqua sull'acqua rimanente è
-$$F = \frac{dp}{dt} = \frac{dm}{dt} v = \rho A v^2 = 2\rho g h A = 12\ \text{N} \implies \boxed{D}$$
+Problema 9 Supponiamo che il foro piccolo abbia area $A$. Subito prima della rottura, il nastro subisce una forza $$6\ \text{N} = PA = (\rho g h)A$$. Dopo la rottura, l'acqua fuoriesce con una velocità di $\sqrt{2gh}$. Per la conservazione della quantità di moto, la forza che l'acqua in uscita esercita sull'acqua rimanente è $$F = \frac{dp}{dt} = \frac{dm}{dt} v = \rho A v^2 = 2\rho g h A = 12\ \text{N} \implies \boxed{D}$$.
 
 **Topic:** [[Fluid Mechanics]], [[Conservation of Momentum]]
 **Metodi:** [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Conservation Laws (metodo)|Conservation Laws]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/16kZUrakGy96pas3Pl_crCIKzE6c371Is/view)
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 10" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/disk"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 10" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/disk,topic/rotational-dynamics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -393,13 +336,7 @@ $$\omega = \frac{9}{11}\omega_0 \implies \boxed{E}$$
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 10
-Con la conservazione del momento angolare,
-$$I_\text{cm}\omega_0 = I\omega$$
-È noto che $I_\text{cm} = MR^2/2$, e dal teorema dell'asse parallelo
-$$I = I_\text{cm} + M(R/3)^2 = \frac{11}{18}MR^2$$
-Pertanto:
-$$\omega = \frac{9}{11}\omega_0 \implies \boxed{E}$$
+Problema 10 Per la conservazione del momento angolare, $$I_\text{cm}\omega_0 = I\omega$$ È noto che $I_\text{cm} = MR^2/2$, e per il teorema degli assi paralleli $$I = I_\text{cm} + M(R/3)^2 = \frac{11}{18}MR^2$$ Pertanto: $$\omega = \frac{9}{11}\omega_0 \implies \boxed{E}$$
 
 **Topic:** [[Rotational Dynamics]], [[Conservation of Momentum]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Conservation Laws (metodo)|Conservation Laws]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -409,7 +346,7 @@ $$\omega = \frac{9}{11}\omega_0 \implies \boxed{E}$$
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 11" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/gas"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 11" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/gas,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -431,12 +368,7 @@ $$\frac{\rho_g}{\rho_1} = 2\% \implies \boxed{E}$$
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 11
-Supponiamo che il solido a bassa densità che stiamo cercando di misurare abbia un volume $V$. Chiamiamo la densità di
-il gas $\rho_g$. Il peso reale del solido è $\rho_1 V$, ma la scala produce la misura di un peso
-$$(\rho_1 - \rho_g)V$$
-Pertanto, l'errore relativo è
-$$\frac{\rho_g}{\rho_1} = 2\% \implies \boxed{E}$$
+Problema 11 Supponiamo che il solido a bassa densità che stiamo cercando di misurare abbia un volume $V$. Chiamiamo $\rho_g$ la densità del gas. Il peso reale del solido è $\rho_1 V$, ma i risultati della bilancia rappresentano la misura di un peso $$(\rho_1 - \rho_g)V$$. Pertanto, l'errore relativo è $$\frac{\rho_g}{\rho_1} = 2\% \implies \boxed{E}$$.
 
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -446,7 +378,7 @@ $$\frac{\rho_g}{\rho_1} = 2\% \implies \boxed{E}$$
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 12" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/rod"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 12" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/rod,topic/rigid-body-statics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -478,22 +410,7 @@ $$y = L \sin \theta - x \tan \theta = 0.15\ \text{m} \implies \boxed{A}$$
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 12
-La scala sperimenta 5 forze: due forze normali, due forze di attrito e il peso della
-operaio di costruzione. Tuttavia, per evitare che l'altezza massima scivoli, le forze di attrito saranno
-massimizza a $\mu N$, quindi possiamo combinare ciascuna delle friczioni + coppie normali per ottenere 3 effettivi
-- Le forze. Infine, ciascuna delle linee delle forze "3", se estesa, deve incrociare in un singolo punto di
-ordinare per la coppia da essere bilanciato, perché altrimenti possiamo prendere la coppia circa il punto di intersezione
-di due forze e trovare una coppia non zero.
-Troviamo la posizione del costruttore in questo scenario. Supponiamo che la scala sia situata
-nel primo quadrante, e gli assi $x$ e $y$ sono rispettivamente il terreno e la parete. Le linee che il
-Le forze della parete e del terreno fanno
-$$y = L \sin \theta + \mu x$$
-$$y = -\frac{1}{\mu}(x - L \cos \theta)$$
-rispettivamente. Queste linee si intersecano a un valore $x$ di
-$$x = \frac{L(\cos \theta - \mu \sin \theta)}{1 + \mu^2}$$
-che corrisponde a un valore $y$ sulla scala di
-$$y = L \sin \theta - x \tan \theta = 0.15\ \text{m} \implies \boxed{A}$$
+Problema 12 La scala è soggetta a 5 forze: due forze normali, due forze di attrito e il peso dell'operaio edile. Tuttavia, affinché, alla massima altezza, la scala non scivoli, le forze di attrito saranno massimizzate fino a $\mu N$; quindi, in realtà, possiamo combinare ciascuna delle coppie forza di attrito+forza normale per ottenere 3 forze efficaci. Infine, ciascuna delle rette delle 3 forze, se prolungate, deve intersecarsi in un unico punto affinché il momento torcente sia bilanciato, poiché altrimenti si può calcolare il momento torcente rispetto al punto di intersezione di due forze e si ottiene un momento torcente non nullo. Troviamo la posizione dell'operaio edile in questa situazione. Supponiamo che la scala si trovi nel primo quadrante e che gli assi $x$ e $y$ siano rispettivamente il suolo e il muro. Le rette descritte dalle forze esercitate dal muro e dal suolo sono rispettivamente $$y = L \sin \theta + \mu x$$ e $$y = -\frac{1}{\mu}(x - L \cos \theta)$$. Queste rette si intersecano per un valore di $x$ pari a $$x = \frac{L(\cos \theta - \mu \sin \theta)}{1 + \mu^2}$$, il quale corrisponde a un valore di $y$ sulla scala pari a $$y = L \sin \theta - x \tan \theta = 0.15\ \text{m} \implies \boxed{A}$$.
 
 **Topic:** [[Rigid Body Statics]], [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -503,7 +420,7 @@ $$y = L \sin \theta - x \tan \theta = 0.15\ \text{m} \implies \boxed{A}$$
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 13" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/tank-container"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 13" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/tank-container,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -517,7 +434,7 @@ $$F = PA = \frac{1}{2}\rho g H^2 L \implies \boxed{C}$$
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/16kZUrakGy96pas3Pl_crCIKzE6c371Is/view)
 
 
@@ -531,12 +448,12 @@ $$F = PA = \frac{1}{2}\rho g H^2 L \implies \boxed{C}$$
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/16kZUrakGy96pas3Pl_crCIKzE6c371Is/view)
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 14" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/spring,object/block"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 14" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/spring,object/block,topic/oscillations-e-waves,topic/conservation-of-energy,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -562,16 +479,7 @@ $$H > \frac{mg}{2k} \implies \boxed{C}$$
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 14
-Mentre cade, entrambe le masse cadono allo stesso ritmo. Pertanto, la massa all'interno rimane in equilibrio
-posizione durante l'autunno. Quando la scatola colpisce il terreno, si rallenta immediatamente fino a fermarsi, mentre la scatola
-la massa all'interno ha ancora una velocità $\sqrt{2gH}$. La compressione massima raggiunta dalla massa all'interno
-può essere determinata mediante la conservazione dell'energia:
-$$\frac{1}{2}kx^2 = mgH$$
-$$x = \sqrt{\frac{2mgH}{k}}$$
-Per che la scatola salti in su dopo, $kx$ deve essere superiore a $mg$:
-$$kx = \sqrt{2mgHk} > mg$$
-$$H > \frac{mg}{2k} \implies \boxed{C}$$
+Problema 14 Durante la caduta, entrambe le masse cadono con la stessa accelerazione. Pertanto, la massa interna rimane nella sua posizione di equilibrio durante la caduta. Quando la scatola colpisce il suolo, si ferma immediatamente, mentre la massa interna ha ancora una velocità $\sqrt{2gH}$. La compressione massima raggiunta dalla massa interna può essere determinata mediante la conservazione dell'energia: $$\frac{1}{2}kx^2 = mgH$$ $$x = \sqrt{\frac{2mgH}{k}}$$ Affinché la scatola poi salti verso l'alto, $kx$ deve essere maggiore di $mg$: $$kx = \sqrt{2mgHk} > mg$$ $$H > \frac{mg}{2k} \implies \boxed{C}$$
 
 **Topic:** [[Oscillations & Waves]], [[Conservation of Energy]], [[Newtonian Mechanics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
@@ -581,7 +489,7 @@ $$H > \frac{mg}{2k} \implies \boxed{C}$$
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 15" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/disk"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 15" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/disk,topic/rotational-dynamics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -602,7 +510,7 @@ $$\frac{d\omega}{dt} = -\frac{dI}{dt}\frac{\omega}{I} = -\frac{1}{2}(0.2 \cdot \
 <div class="qlang-split" data-lang="it"></div>
 
 Il problema 15
-La quantità di moto angolare è conservata durante tutto questo processo, quindi
+L'impulso angolare è conservato durante tutto questo processo, quindi
 $$\frac{d}{dt}L = \frac{d}{dt}(I\omega) = \frac{dI}{dt}\omega + I\frac{d\omega}{dt} = 0$$
 $$\frac{d\omega}{dt} = -\frac{dI}{dt}\frac{\omega}{I} = -\frac{1}{2}(0.2 \cdot \pi 1^2)1^2 \cdot \frac{10}{(1/2)^2 \cdot 1^2} = -\pi \implies \boxed{D}$$
 
@@ -614,7 +522,7 @@ $$\frac{d\omega}{dt} = -\frac{dI}{dt}\frac{\omega}{I} = -\frac{1}{2}(0.2 \cdot \
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 16" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 16" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,topic/conservation-of-momentum,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -639,15 +547,7 @@ below the black curve. From these two facts alone, we can eliminate all other ch
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 16
-L'impulso totale, che viene conservato, è di 0. Pertanto, il centro di massa è stazionario. Da
-l'ispezione, sappiamo che il centro di massa è inizialmente all'interno della curva nera, quindi deve sempre essere
-sotto la curva nera. Solo da questi due fatti possiamo eliminare tutte le altre scelte:
-• La scelta A soddisfa entrambe le esigenze. $\implies \boxed{A}$
-• La scelta B ha momenti in cui il centro di massa è sopra la curva nera.
-• L'impulso iniziale della scelta C non soddisfa nemmeno i requisiti del problema.
-• Neppure la dinamica iniziale della scelta D.
-• Nella scelta E, l'impulso diventa rapidamente non zero.
+Problema 16 La quantità di moto totale, che è conservata, è 0. Pertanto, il centro di massa è fermo. Dall'osservazione, sappiamo che inizialmente il centro di massa si trova all'interno della curva nera, quindi deve trovarsi sempre al di sotto della curva nera. Solo in base a questi due fatti, possiamo escludere tutte le altre opzioni: • L'opzione A soddisfa entrambi questi requisiti. $\implies \boxed{A}$ • Nell'opzione B ci sono istanti in cui il centro di massa si trova al di sopra della curva nera. • La quantità di moto iniziale dell'opzione C non soddisfa nemmeno i requisiti del problema. • Lo stesso vale per la quantità di moto iniziale dell'opzione D. • Nell'opzione E, la quantità di moto diventa rapidamente diversa da zero.
 
 **Topic:** [[Conservation of Momentum]], [[Newtonian Mechanics]]
 **Metodi:** [[Conservation Laws (metodo)|Conservation Laws]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -657,7 +557,7 @@ sotto la curva nera. Solo da questi due fatti possiamo eliminare tutte le altre 
 
 
 
-<span class="atom-split" id="q17" data-atom="q17" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 17" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/projectile"></span>
+<span class="atom-split" id="q17" data-atom="q17" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 17" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/projectile,topic/newtonian-mechanics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -680,13 +580,7 @@ then decrease $\implies \boxed{C}$.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 17
-Nel quadro di riferimento accelerato del centro di massa del fuoco, il fuoco scoppe in
-una sfera in cui ogni parte del fuochi d'artificio ha la stessa velocità. Dal momento che i frammenti di uguale altezza in
-la sfera colpirà il terreno allo stesso tempo, il numero di frammenti che colpiranno il terreno a
-un certo tempo è proporzionale alla circonferenza della sezione incrociata circolare della sfera che
-si incrocia con il terreno. Pertanto, il numero di frammenti aumenterà, raggiungendo il massimo,
-in seguito diminuire $\implies \boxed{C}$.
+Problema 17 Nel sistema di riferimento in accelerazione del centro di massa del fuoco d'artificio, il fuoco d'artificio esplode formando una sfera in cui ciascuna porzione del fuoco d'artificio ha la stessa velocità. Poiché i frammenti che all'interno della sfera hanno la stessa altezza colpiranno il suolo nello stesso istante, il numero di frammenti che colpiscono il suolo in un determinato istante è proporzionale alla circonferenza della sezione trasversale circolare della sfera che interseca il suolo. Pertanto, il numero di frammenti aumenterà, raggiungerà un massimo e poi diminuirà $\implies \boxed{C}$.
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -696,7 +590,7 @@ in seguito diminuire $\implies \boxed{C}$.
 
 
 
-<span class="atom-split" id="q18" data-atom="q18" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 18" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/spring"></span>
+<span class="atom-split" id="q18" data-atom="q18" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 18" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/spring,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -724,18 +618,7 @@ $$N = 11 \implies \boxed{D}$$
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 18
-Aggiungere le sorgenti dall'alto al basso è fastidioso da calcolare. Invece, possiamo considerare ciascuna
-l'iteramento è equivalente a prendere l'apparecchio esistente e appenderlo su una nuova massa, quindi
-appendere questo nuovo apparecchio con una molla. In questo modo è chiaro che l'aumento della lunghezza per
-ogni iterazione del processo è uguale alla lunghezza della molla superiore.
-La lunghezza della molla superiore per l'iteratura delle molle $N$ è:
-$$l_0 + \Delta x = l_0 + \frac{Nmg}{k}$$
-Quindi la lunghezza totale delle sorgenti è:
-$$\sum_{i=1}^{N}\left(l_0 + \frac{img}{k}\right) = Nl_0 + \frac{N(N-1)}{2}\frac{mg}{k}$$
-Impostare questa lunghezza totale a essere maggiore o uguale all'altezza della stanza produce un quadratico
-con soluzione
-$$N = 11 \implies \boxed{D}$$
+Problema 18: sommare le molle dall'alto verso il basso è fastidioso da calcolare. Invece, possiamo considerare ciascuna iterazione equivalente a prendere il congegno esistente e appenderlo a una nuova massa, per poi appendere questo nuovo congegno con una molla. In questo modo, è chiaro che l'aumento di lunghezza in ciascuna iterazione del processo è uguale alla lunghezza della molla in cima. La lunghezza della molla in cima per l'iterazione di $N$ molle è: $$l_0 + \Delta x = l_0 + \frac{Nmg}{k}$$ Quindi la lunghezza totale delle molle è: $$\sum_{i=1}^{N}\left(l_0 + \frac{img}{k}\right) = Nl_0 + \frac{N(N-1)}{2}\frac{mg}{k}$$ Impostando questa lunghezza totale in modo che sia maggiore o uguale all'altezza della stanza, si ottiene un'equazione quadratica la cui soluzione è $$N = 11 \implies \boxed{D}$$
 
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Hooke's Law (metodo)|Hooke's Law]], [[Physical Modeling (metodo)|Physical Modeling]], [[Calculus-Integration (metodo)|Calculus-Integration]]
@@ -745,7 +628,7 @@ $$N = 11 \implies \boxed{D}$$
 
 
 
-<span class="atom-split" id="q19" data-atom="q19" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 19" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/spring,object/rod"></span>
+<span class="atom-split" id="q19" data-atom="q19" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 19" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/spring,object/rod,topic/oscillations-e-waves,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -777,22 +660,7 @@ Therefore $\omega = \omega_0 \implies \boxed{C}$.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 19
-Si noti che, poiché il centro di massa della tabella è stazionario, tutte le oscillazioni descritte in questo
-Il problema eccita solo una modalità normale. Quando il punto A viene spinto verso il basso, il movimento è equivalente a
-di un'asta, con due sorgenti di costante $2k$ ad ogni estremità, e la parte opposta della tavola si alternano
-- Su e giù. Per una piccola inclinazione dall'angolo orizzontale $\theta$, l'equazione della coppia circa la
-centro di massa diventa
-$$\frac{1}{12}ma^2 \ddot{\theta} = -4k a \frac{\theta}{2} \cdot \frac{a}{2}$$
-$$\omega_0 = \sqrt{\frac{12k}{m}}$$
-Quando il punto B viene premuto verso il basso, il movimento è tale che gli angoli opposti si alternano verso l'alto
-E giù. Si noti che il momento di inerzia attraverso la diagonale del quadrato, perpendicolare
-teorema dell'asse, è uguale al momento di inerzia intorno ad un asse nel piano del quadrato che divide
-i due lati opposti. Tuttavia, ci sono due sorgenti coinvolte invece di quattro, il braccio leva è un
-un fattore di $\sqrt{2}$ superiore e l'allungamento lineare delle sorgenti per unità $\theta$ è un fattore di $\sqrt{2}$ superiore,
-la frequenza di oscillazione è quindi
-$$\omega = \sqrt{\frac{12k}{m}}$$
-Pertanto $\omega = \omega_0 \implies \boxed{C}$.
+Problema 19: Si noti che, poiché il centro di massa del tavolo è fermo, tutte le oscillazioni descritte in questo problema eccitano un solo modo normale. Quando il punto A viene spinto verso il basso, il moto è equivalente a quello di una sbarra, con due molle di costante $2k$ a ciascuna estremità, e i lati opposti del tavolo salgono e scendono alternativamente. Per una piccola inclinazione rispetto all'orizzontale di angolo $\theta$, l'equazione del momento rispetto al centro di massa diventa $$\frac{1}{12}ma^2 \ddot{\theta} = -4k a \frac{\theta}{2} \cdot \frac{a}{2}$$ $$\omega_0 = \sqrt{\frac{12k}{m}}$$. Quando il punto B viene premuto verso il basso, il moto è tale che gli angoli opposti salgono e scendono alternativamente. Si noti che il momento d'inerzia lungo la diagonale del quadrato, per il teorema degli assi perpendicolari, è uguale al momento d'inerzia rispetto a un asse giacente nel piano del quadrato che biseca i due lati opposti. Tuttavia, sono coinvolte due molle invece di quattro, il braccio di leva è maggiore di un fattore $\sqrt{2}$, e l'allungamento lineare nelle molle per unità $\theta$ è maggiore di un fattore $\sqrt{2}$; pertanto anche la frequenza di oscillazione è $$\omega = \sqrt{\frac{12k}{m}}$$. Quindi $\omega = \omega_0 \implies \boxed{C}$.
 
 **Topic:** [[Oscillations & Waves]], [[Rotational Dynamics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -802,7 +670,7 @@ Pertanto $\omega = \omega_0 \implies \boxed{C}$.
 
 
 
-<span class="atom-split" id="q20" data-atom="q20" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 20" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/disk"></span>
+<span class="atom-split" id="q20" data-atom="q20" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 20" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/disk,topic/rotational-dynamics,topic/newtonian-mechanics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -840,28 +708,7 @@ afterwards. Therefore, the final separation is 0.9 m $\implies \boxed{A}$.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 20
-Se non vi è alcuna interazione di attrito tra gli anelli, le rotazioni di ogni anello non influenzano la
-velocità della collisione. Inoltre, durante la collisione, la frizione dal terreno non ha
-E' ora di agire sugli anelli. Pertanto, le velocità lineari cambiano esattamente come se si trattasse di una collisione elastica.
-Da questo fatto, la premessa diventa chiara. Inizialmente, entrambi gli anelli ruotano senza scivolare fino a quando il
-collisione, quando i rapporti di velocità lineare e di rotazione sono compensati, che consente alla frizione di agire su
-- Gli anelli. Se la frizione è sufficiente, può causare il movimento di uno degli anelli nella direzione opposta,
-causando una seconda collisione o forse anche più.
-Poiché le masse sono uguali, le velocità $v_1$ e $v_2$ semplicemente si scambiano. Dopo la prima collisione, l'anello
-A sta improvvisamente ruotando troppo velocemente $(\omega_1 = 10/R > v/R)$ per la sua velocità lineare; pertanto, i punti di attrito
-le forze per rallentare la velocità angolare e accelerare la velocità lineare:
-$$ma = +\mu mg \implies a = +\mu g$$
-$$mR^2\alpha = -\mu mgR \implies R\alpha = -\mu g$$
-Entrambe le accelerazioni si fermano quando $\omega = v/R$, indicando il rotolamento senza scivolare. Si noti che a causa di
-La configurazione è bella, $a = -R\alpha$, quindi $v$ e $R\omega$ si incontrano semplicemente alla loro media, che è di 6 m/s. Il lineare
-la distanza percorsa durante questo tempo è data dall'equazione cinematica
-$$v_f^2 = v_i^2 + 2ad_A$$
-$$d_A = \frac{7^2 - 4^2}{2\mu g} = 1.65\ \text{m}$$
-Un analisi simile sull'anello B mostra che finisce anche a 6 m/s dopo la collisione e l'attrito
-L'anello B percorre una distanza $d_B = 2.55$ m. Da quando
-Entrambi finiscono con la stessa velocità dopo la prima collisione, la separazione dei due anelli rimane costante
-- dopo. Pertanto, la separazione finale è di 0,9 m $\implies \boxed{A}$.
+Problema 20 Se non c'è interazione per attrito tra gli anelli, le rotazioni di ciascun anello non influenzano le velocità della collisione. Inoltre, durante la collisione, l'attrito del suolo non ha il tempo di agire sugli anelli. Pertanto, le velocità lineari cambiano esattamente come se si trattasse di una collisione elastica. Da questo fatto, la premessa diventa chiara. Inizialmente, entrambi gli anelli rotolano senza slittamento fino alla collisione, momento in cui il rapporto tra velocità lineare e velocità angolare risulta sfasato, il che consente all'attrito di agire sugli anelli. Se l'attrito è sufficiente, può accadere che uno degli anelli si muova in direzione opposta, causando una seconda collisione o forse anche di più. Poiché le masse sono uguali, le velocità $v_1$ e $v_2$ semplicemente si scambiano. Dopo la prima collisione, l'anello A ruota improvvisamente troppo velocemente $(\omega_1 = 10/R > v/R)$ rispetto alla sua velocità lineare; pertanto, l'attrito punta in avanti per decelerare la sua velocità angolare e accelerare la sua velocità lineare: $$ma = +\mu mg \implies a = +\mu g$$ $$mR^2\alpha = -\mu mgR \implies R\alpha = -\mu g$$ Entrambe le accelerazioni cessano quando $\omega = v/R$, il che indica un rotolamento senza slittamento. Si noti che, grazie alla bella configurazione, $a = -R\alpha$, quindi $v$ e $R\omega$ si incontrano semplicemente nel loro valore medio, pari a 6 m/s. La distanza lineare percorsa durante questo intervallo di tempo è data dall'equazione cinematica $$v_f^2 = v_i^2 + 2ad_A$$ $$d_A = \frac{7^2 - 4^2}{2\mu g} = 1.65\ \text{m}$$ Un'analisi simile sull'anello B mostra che anche esso finisce a 6 m/s dopo la collisione e l'azione dell'attrito, ma nello stesso intervallo di tempo l'anello B percorre una distanza di $d_B = 2.55$ m. Poiché entrambi finiscono con la stessa velocità dopo la prima collisione, in seguito la separazione tra i due anelli rimane costante. Pertanto, la separazione finale è di 0,9 m $\implies \boxed{A}$.
 
 **Topic:** [[Rotational Dynamics]], [[Newtonian Mechanics]], [[Conservation of Momentum]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]]
@@ -871,7 +718,7 @@ Entrambi finiscono con la stessa velocità dopo la prima collisione, la separazi
 
 
 
-<span class="atom-split" id="q21" data-atom="q21" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 21" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica"></span>
+<span class="atom-split" id="q21" data-atom="q21" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 21" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,topic/conservation-of-momentum,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -895,14 +742,7 @@ $$\int \frac{dx}{v} = \int_0^{L_0} \frac{dx}{v_0}\left(1 + \frac{\delta m}{m}\fr
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 21
-Poiché la nuvola è uniforme, la quantità di polvere raccolta è proporzionale alla distanza percorsa $x$.
-Supponiamo che la lunghezza che può essere percorsa nel tempo $T_0$ senza polvere sia $L_0$. In questo caso, $m(x)$ è
-$$m(x) = m + \delta m \frac{x}{L_0}$$
-Per la conservazione della quantità di moto $mv$ è costante. Pertanto:
-$$v(x) = v_0\frac{m}{m(x)}$$
-Il tempo necessario per attraversare la lunghezza $L_0$ è
-$$\int \frac{dx}{v} = \int_0^{L_0} \frac{dx}{v_0}\left(1 + \frac{\delta m}{m}\frac{x}{L_0}\right) = \frac{L_0}{v_0} + \frac{\delta m}{mv_0 L_0}\frac{L_0^2}{2} = T_0\left(1 + \frac{\delta m}{2m}\right) = 1.01T_0 \implies \boxed{B}$$
+Problema 21 Poiché la nube è uniforme, la quantità di polvere raccolta è proporzionale alla distanza $x$ percorsa. Supponiamo che la lunghezza che si può percorrere nel tempo $T_0$ senza polvere sia $L_0$. Allora $m(x)$ è $$m(x) = m + \delta m \frac{x}{L_0}$$ Per conservazione della quantità di moto, $mv$ è costante. Pertanto: $$v(x) = v_0\frac{m}{m(x)}$$ Il tempo necessario per percorrere la lunghezza $L_0$ è $$\int \frac{dx}{v} = \int_0^{L_0} \frac{dx}{v_0}\left(1 + \frac{\delta m}{m}\frac{x}{L_0}\right) = \frac{L_0}{v_0} + \frac{\delta m}{mv_0 L_0}\frac{L_0^2}{2} = T_0\left(1 + \frac{\delta m}{2m}\right) = 1.01T_0 \implies \boxed{B}$$
 
 **Topic:** [[Conservation of Momentum]], [[Newtonian Mechanics]]
 **Metodi:** [[Conservation Laws (metodo)|Conservation Laws]], [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Calculus-Integration (metodo)|Calculus-Integration]]
@@ -912,7 +752,7 @@ $$\int \frac{dx}{v} = \int_0^{L_0} \frac{dx}{v_0}\left(1 + \frac{\delta m}{m}\fr
 
 
 
-<span class="atom-split" id="q22" data-atom="q22" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 22" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica"></span>
+<span class="atom-split" id="q22" data-atom="q22" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 22" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,topic/conservation-of-momentum,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -936,14 +776,7 @@ $$T = \frac{L_0}{v} \approx T_0\left(1 + \frac{\delta m}{2m}\right) = 1.01T_0$$
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 22
-Si noti che il calcolo è necessario solo per la soluzione esatta. Per una soluzione approssimativa, si noti che
-al primo ordine, $v(x)$ è
-$$v(x) \approx v_0\left(1 - \frac{\delta m}{m}\frac{x}{L_0}\right)$$
-che è una funzione lineare con velocità media
-$$v \approx v_0\left(1 - \frac{\delta m}{2m}\right)$$
-Dopo di che riceviamo una risposta simile a quella precedente:
-$$T = \frac{L_0}{v} \approx T_0\left(1 + \frac{\delta m}{2m}\right) = 1.01T_0$$
+Problema 22 Si noti che il calcolo è necessario solo per la soluzione esatta. Per una soluzione approssimata, si noti che al primo ordine $v(x)$ è $$v(x) \approx v_0\left(1 - \frac{\delta m}{m}\frac{x}{L_0}\right)$$, che è una funzione lineare con velocità media $$v \approx v_0\left(1 - \frac{\delta m}{2m}\right)$$. Dopodiché otteniamo una risposta simile a quella precedente: $$T = \frac{L_0}{v} \approx T_0\left(1 + \frac{\delta m}{2m}\right) = 1.01T_0$$
 
 **Topic:** [[Conservation of Momentum]], [[Newtonian Mechanics]]
 **Metodi:** [[Conservation Laws (metodo)|Conservation Laws]], [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Calculus-Integration (metodo)|Calculus-Integration]]
@@ -953,7 +786,7 @@ $$T = \frac{L_0}{v} \approx T_0\left(1 + \frac{\delta m}{2m}\right) = 1.01T_0$$
 
 
 
-<span class="atom-split" id="q23" data-atom="q23" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 23" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/satellite,object/planet"></span>
+<span class="atom-split" id="q23" data-atom="q23" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 23" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/satellite,object/planet,topic/gravitation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -974,11 +807,7 @@ which by AM-GM is minimized when $v = \sqrt{GM/4R} \implies \boxed{A}$
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 23
-La spinta necessaria per mantenere la nave spaziale in tale posizione è
-$$F_\text{net} = F - \frac{GMm_f}{4R^2} = \frac{dp}{dt} = \frac{dm}{dt} v = \mu v$$
-$$F = \frac{GM(m_0 + \mu R/v)}{4R^2} + \mu v = \text{const.} + \mu\left(\frac{GM}{4Rv} + v\right)$$
-che per AM-GM viene ridotta al minimo quando $v = \sqrt{GM/4R} \implies \boxed{A}$
+Problema 23 La spinta necessaria per mantenere la nave spaziale in quella posizione è $$F_\text{net} = F - \frac{GMm_f}{4R^2} = \frac{dp}{dt} = \frac{dm}{dt} v = \mu v$$ $$F = \frac{GM(m_0 + \mu R/v)}{4R^2} + \mu v = \text{const.} + \mu\left(\frac{GM}{4Rv} + v\right)$$, la quale, per la disuguaglianza AM-GM, raggiunge il valore minimo quando $v = \sqrt{GM/4R} \implies \boxed{A}$
 
 **Topic:** [[Gravitation]], [[Newtonian Mechanics]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Conservation Laws (metodo)|Conservation Laws]], [[Calculus-Integration (metodo)|Calculus-Integration]]
@@ -988,7 +817,7 @@ che per AM-GM viene ridotta al minimo quando $v = \sqrt{GM/4R} \implies \boxed{A
 
 
 
-<span class="atom-split" id="q24" data-atom="q24" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 24" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/planet,object/star"></span>
+<span class="atom-split" id="q24" data-atom="q24" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 24" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/planet,object/star,topic/gravitation,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1021,7 +850,7 @@ $$\frac{2\pi a}{T} = \frac{2\pi \times 1.5 \times 10^{11}\ \text{m}}{365 \times 
 
 
 
-<span class="atom-split" id="q25" data-atom="q25" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 25" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/rope-string"></span>
+<span class="atom-split" id="q25" data-atom="q25" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 25" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/rope-string,topic/rotational-dynamics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1046,30 +875,16 @@ $$T = \frac{1}{2}m\frac{18J^2}{m^2a^2}\frac{\sqrt{2}a}{6} = \frac{3\sqrt{2}J^2}{
 **Topic:** [[Rotational Dynamics]], [[Newtonian Mechanics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/16kZUrakGy96pas3Pl_crCIKzE6c371Is/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 25
-L'impulso angolare intorno al centro di massa del quadrato dovuto all'impulso $J$ ha magnitudo
-$Ja/\sqrt{2}$. Questo fa sì che il quadrato ottenga una velocità angolare
-$$\omega = \frac{Ja}{I\sqrt{2}}$$
-dove $I$ è il momento di inerzia del quadrato attraverso la diagonale. Si noti che per la perpendicolare
-Teorema dell'asse, il momento di inerzia su una diagonale di un quadrato uniforme è uguale al momento
-di inerzia attraverso un asse che divide due lati opposti. Pertanto $I = (2m)a^2/12$ e
-$$\omega = \frac{3\sqrt{2}J}{ma}$$
-Ora, si rivolge alla dinamica di rotazione dopo l'impulso. Le tensioni devono fornire il centripetal
-l'accelerazione di ciascun triangolo per tenerlo in rotazione a una velocità $\omega$. L'equazione appropriata è
-$$2T = m\omega^2 r_\text{cm}$$
-È noto che il centro di massa di un triangolo uniforme si trova al suo centroide, che
-per geometria si può trovare una distanza radial $r_\text{cm} = \sqrt{2}a/6$ dal centro di rotazione.
-Pertanto
-$$T = \frac{1}{2}m\frac{18J^2}{m^2a^2}\frac{\sqrt{2}a}{6} = \frac{3\sqrt{2}J^2}{2ma} \implies \boxed{???}$$
+Problema 25 L'impulso angolare rispetto al centro di massa del quadrato, dovuto all'impulso $J$, ha modulo $Ja/\sqrt{2}$. Ciò fa sì che il quadrato acquisisca una velocità angolare $$\omega = \frac{Ja}{I\sqrt{2}}$$, dove $I$ è il momento d'inerzia del quadrato rispetto alla diagonale. Si noti che, per il teorema degli assi perpendicolari, il momento d'inerzia rispetto a una diagonale di un quadrato uniforme è uguale al momento d'inerzia rispetto a un asse che biseca due lati opposti. Pertanto $I = (2m)a^2/12$ e $$\omega = \frac{3\sqrt{2}J}{ma}$$ Ora passiamo alla dinamica rotazionale dopo l'impulso. Le tensioni devono fornire l'accelerazione centripeta di ciascun triangolo per mantenerli in rotazione a una velocità $\omega$. L'equazione appropriata è $$2T = m\omega^2 r_\text{cm}$$ È ben noto che il centro di massa di un triangolo uniforme si trova nel suo baricentro, il quale, per via geometrica, può risultare a una distanza radiale $r_\text{cm} = \sqrt{2}a/6$ dal centro di rotazione. Pertanto $$T = \frac{1}{2}m\frac{18J^2}{m^2a^2}\frac{\sqrt{2}a}{6} = \frac{3\sqrt{2}J^2}{2ma} \implies \boxed{???}$$
 
 **Topic:** [[Rotational Dynamics]], [[Newtonian Mechanics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/16kZUrakGy96pas3Pl_crCIKzE6c371Is/view)

@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2003 — Teorica — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/gravitation,argomento/gravitazione-e-astrofisica,difficolta/5,multidisciplina/mono,object/satellite,object/planet"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2003 — Teorica — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/gravitation,argomento/gravitazione-e-astrofisica,difficolta/5,multidisciplina/mono,object/satellite,object/planet,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -73,39 +73,39 @@ $$mr^2\frac{d}{dt}\theta = \text{constant} \qquad \cdots\cdots (2)$$
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Transferimento in orbita del satellite**
+**Trasferimento orbitale del satellite**
 
-In un futuro prossimo potremmo partecipare noi stessi al lancio di un satellite che, dal punto di vista fisico, richiede solo l'uso di semplici meccaniche.
+Nel prossimo futuro, potremmo noi stessi partecipare al lancio di un satellite che, dal punto di vista della fisica, richiede soltanto l'uso della meccanica semplice.
 
 ![[APhO_2003_theory/APhO_2003_theory_Q1_p1_f1.png]]
 
-**a)** Un satellite di massa $m$ sta attualmente girando intorno alla Terra di massa $M$ in un'orbita circolare di raggio $R_0$. Qual è la velocità ($u_0$) della massa $m$ in termini di $M$, $R_0$ e della costante gravitazionale universale $G$?
+**a)** Un satellite di massa $m$ sta attualmente orbitando attorno alla Terra, di massa $M$, su un'orbita circolare di raggio $R_0$. Qual è la velocità ($u_0$) della massa $m$ in funzione di $M$, $R_0$ e della costante di gravitazione universale $G$?
 
-*(1 punto) *
+*(1 punto)*
 
-**b)** Dobbiamo mettere questo satellite in una traiettoria che lo porterà al punto P a distanza $R_1$ dal centro della Terra aumentando (quasi istantaneamente) la sua velocità al punto Q da $u_0$ a $u_1$. Qual è il valore di $u_1$ in termini di $u_0$, $R_0$, $R_1$?
+**b)** Dobbiamo mettere questo satellite su una traiettoria che lo porterà al punto P, distante $R_1$ dal centro della Terra, aumentando (quasi istantaneamente) la sua velocità nel punto Q da $u_0$ a $u_1$. Qual è il valore di $u_1$ in funzione di $u_0$, $R_0$, $R_1$?
 
-*(2 punti) *
+*(2 punti)*
 
-**c)** Riduzione del valore minimo di $u_1$ in termini di $u_0$ che consentirà al satellite di lasciare completamente l'influenza terrestre.
+**c)** Deduci il valore minimo di $u_1$ in funzione di $u_0$ che consentirà al satellite di uscire completamente dall'influenza terrestre.
 
-*(1 punto) *
+*(1 punto)*
 
-**d)** (Rifigurazione della parte b.) Qual è la velocità ($u_2$) del satellite al punto P in termini di $u_0$, $R_0$, $R_1$?
+**d)** (Con riferimento alla parte b.) Qual è la velocità ($u_2$) del satellite nel punto P in funzione di $u_0$, $R_0$, $R_1$?
 
-*(1 punto) *
+*(1 punto)*
 
-**e)** Ora, vogliamo cambiare l'orbita del satellite al punto P in un'orbita circolare di raggio $R_1$ aumentando il valore di $u_2$ (quasi istantaneamente) a $u_3$. Qual è la magnitudine di $u_3$ in termini di $u_2$, $R_0$, $R_1$?
+**e)** Ora vogliamo trasformare l'orbita del satellite nel punto P in un'orbita circolare di raggio $R_1$, aumentando (quasi istantaneamente) il valore di $u_2$ fino a $u_3$. Qual è il modulo di $u_3$ in funzione di $u_2$, $R_0$, $R_1$?
 
-*(1 punto) *
+*(1 punto)*
 
 **f)**
 
 ![[APhO_2003_theory/APhO_2003_theory_Q1_p2_f1.png]]
 
-Se il satellite è leggermente e istantaneamente perturbato nella direzione radial in modo tale che si allontana dalla sua orbita perfettamente circolare di raggio $R_1$, derivare il periodo di oscillazione $T$ di $r$ circa la distanza media $R_1$.
+Se il satellite viene perturbato leggermente e istantaneamente nella direzione radiale in modo da deviare dalla sua precedente orbita perfettamente circolare di raggio $R_1$, determina il periodo della sua oscillazione $T$ di $r$ attorno alla distanza media $R_1$.
 
-**Signore:** Gli studenti possono utilizzare (se necessario) l'equazione di movimento di un satellite in orbita:
+**Suggerimento:** Gli studenti possono utilizzare (se necessario) l'equazione del moto di un satellite in orbita:
 
 $$m\left[\frac{d^2}{dt^2}r - \left(\frac{d}{dt}\theta\right)^2 r\right] = -G\frac{Mm}{r^2} \qquad \cdots\cdots (1)$$
 
@@ -113,11 +113,11 @@ e la conservazione del momento angolare:
 
 $$mr^2\frac{d}{dt}\theta = \text{constant} \qquad \cdots\cdots (2)$$
 
-*(3 punti) *
+*(3 punti)*
 
-**g)** Fornire uno sketch approssimativo dell'intera orbita perturbata insieme a quella non perturbata.
+**g)** Fornisci uno schizzo approssimativo dell'intera orbita perturbata insieme a quella non perturbata.
 
-*(1 punto) *
+*(1 punto)*
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1W_p3_Na-90jJwZ6ao8dH0hb9_gqKngLT/view)
 
@@ -128,7 +128,7 @@ $$mr^2\frac{d}{dt}\theta = \text{constant} \qquad \cdots\cdots (2)$$
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="APhO 2003 — Teorica — Quesito 2" data-tags="kg/prova,paese/Asia,comp/APhO,topic/wave-optics,argomento/ottica,difficolta/5,multidisciplina/multi"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="APhO 2003 — Teorica — Quesito 2" data-tags="kg/prova,paese/Asia,comp/APhO,topic/wave-optics,argomento/ottica,difficolta/5,multidisciplina/multi,topic/special-relativity"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -184,45 +184,45 @@ The second scheme of the Optical Gyroscope is Ring Laser Gyroscope (RLG). This c
 
 <div class="qlang-split" data-lang="it"></div>
 
-Girocopia ottica
+**Giroscopio ottico**
 
-Nel 1913 Georges Sagnac (1869-1926) considerò l'uso di un risonatore anello per cercare la deriva dell'etere relativa a un telaio rotante. Tuttavia, come spesso accade, i suoi risultati si sono rivelati utili come non si sarebbe mai immaginato. Una di queste applicazioni è il Giroscopio a Fibre-Optico (FOG), che si basa su un semplice fenomeno, osservato per la prima volta da Sagnac. La fisica essenziale associata all'effetto Sagnac è dovuta al cambiamento di fase causato da due fasci di luce coerenti che vengono inviati intorno a un anello rotante di fibra ottica nelle direzioni opposte. Questo spostamento di fase viene utilizzato anche per determinare la velocità angolare dell'anello.
+Nel 1913 Georges Sagnac (1869-1926) prese in considerazione l'uso di un risonatore ad anello per cercare la deriva dell'etere rispetto a un sistema di riferimento in rotazione. Tuttavia, come accade spesso, i suoi risultati si rivelarono utili in modi che lo stesso Sagnac non aveva mai nemmeno immaginato. Una di queste applicazioni è il giroscopio a fibra ottica (FOG), basato su un fenomeno semplice osservato per la prima volta da Sagnac. La fisica essenziale associata all'effetto Sagnac è dovuta allo spostamento di fase causato dal fatto che due fasci di luce coerenti vengono inviati in direzioni opposte lungo un anello rotante di fibra ottica. Questo spostamento di fase viene utilizzato anche per determinare la velocità angolare dell'anello.
 
-Come mostrato in un diagramma schematico in Figura. 1, un'onda luminosa entra in un percorso circolare di luce in fibra ottica di raggio $R$ al punto P della piattaforma rotante con una velocità angolare uniforme $\Omega$, in senso orario. Qui l'onda luminosa è divisa in due onde che viaggiano nelle direzioni opposte, nel senso orario (CW) e nel senso contro orario (CCW), attraverso l'anello. L'indice di rifrazione del materiale in fibra ottica è $\mu$. Supponendo che la luce che viaggia all'interno del cavo a fibra ottica sia un percorso circolare liscio di raggio $R$.
+Come mostrato in uno schema riportato nella Fig. 1, un'onda luminosa entra nel percorso luminoso di una fibra ottica circolare, di raggio $R$, nel punto P sulla piattaforma rotante che si muove con una velocità angolare uniforme $\Omega$, in senso orario. Qui l'onda luminosa si divide in due onde che si propagano in direzioni opposte, in senso orario (CW) e in senso antiorario (CCW), attraverso l'anello. L'indice di rifrazione del materiale della fibra ottica è $\mu$. Si assume che la luce che si propaga all'interno del cavo in fibra ottica percorra una traiettoria circolare regolare di raggio $R$.
 
 ![[APhO_2003_theory/APhO_2003_theory_Q2_p1_f1.png]]
 
-**a)** In pratica, la velocità orbitale dell'anello è molto inferiore alla velocità della luce, in modo che $(R\Omega)^2 \ll c^2$, trovi la differenza di tempo $\Delta t = t' - t''$ dove $t'$ e $t''$ indicano rispettivamente il tempo di transito di andata e ritorno del fascio CW e del fascio CCW. Rispondi in termini di superficie $A$ connessa all'anello.
+**a)** In pratica, la velocità orbitale dell'anello è molto inferiore alla velocità della luce, tale che $(R\Omega)^2 \ll c^2$; determina la differenza di tempo $\Delta t = t' - t''$, dove $t'$ e $t''$ indicano rispettivamente il tempo di transito di andata e ritorno del fascio in senso orario e del fascio in senso antiorario. Esprimi la risposta in termini dell'area $A$ racchiusa dall'anello.
 
-*(2 punti) *
+*(2 punti)*
 
-**b)** Trova la differenza di percorso ottico, $\Delta L$, per i fasci CW e CCW per completare un viaggio di ritorno della luce all'interno dell'anello rotante.
+**b)** Determina la differenza di cammino ottico, $\Delta L$, per i fasci in senso orario e antiorario affinché la luce compia un andata e ritorno all'interno dell'anello rotante.
 
-*(2 punti) *
+*(2 punti)*
 
-**c)** Per una fibra ottica circolare di raggio $R = 1$ m, qual è il valore massimo di $\Delta L$ per la rotazione della terra? Con $\mu = 1.5$.
+**c)** Per una fibra ottica circolare di raggio $R = 1$ m, qual è il valore massimo di $\Delta L$ per la rotazione della Terra? Dato $\mu = 1.5$.
 
-*(1 punto) *
+*(1 punto)*
 
-**d)** Nella parte b), la misurazione potrebbe essere amplificata aumentando il numero di giri in bobina a fibra ottica, $N$, trovare la differenza di fase, $\Delta\Phi$, per le luci per completare le giri.
+**d)** Nella parte b), la misura potrebbe essere amplificata aumentando il numero di spire della bobina in fibra ottica, $N$; determina la differenza di fase, $\Delta\Phi$, affinché le luci completino le spire.
 
-*(1 punto) *
+*(1 punto)*
 
-Il secondo schema del giroscopio ottico è il giroscopio laser anello (RLG). Questo potrebbe essere ottenuto mediante l'inserimento di una cavità laser attiva in un anello triangolare equilaterale, di lunghezza totale $L$, come illustrato nella figura 2. La sorgente laser qui genererà due sorgenti di luce coerenti amplificate che si propagano nelle direzioni opposte. *Per sostenere l'oscillazione laser in questo risonatore anello triangolare, il perimetro dell'anello deve essere uguale al multiplo intero della lunghezza d'onda $\lambda$.* Etalon, componente aggiuntivo inserito nell'anello, può causare perdite selettive di frequenza nel risonatore anello, in modo da poter ammortizzare e sopprimere le modalità indesiderate.
+Il secondo schema del giroscopio ottico è il giroscopio laser ad anello (RLG). Ciò potrebbe essere realizzato inserendo una cavità laser attiva in un anello triangolare equilatero di lunghezza totale $L$, come illustrato nella Fig.2. Qui la sorgente laser genererà due sorgenti di luce coerente amplificata che si propagano in direzioni opposte. *Per sostenere l'oscillazione laser in questo risonatore ad anello triangolare, il perimetro dell'anello deve essere uguale a un multiplo intero della lunghezza d'onda $\lambda$.* L'etalon, componente aggiuntivo inserito nell'anello, può provocare perdite selettive in frequenza nel risonatore ad anello, in modo che le modalità indesiderate possano essere smorzate e soppresse.
 
 ![[APhO_2003_theory/APhO_2003_theory_Q2_p2_f1.png]]
 
-*Fig.2: illustrazione schematica del giroscopio laser anello*
+*Fig.2: Illustrazione schematica del giroscopio laser ad anello*
 
-*Fig. 3: Illustrazione del Giroscopio Laser Ring discusso in questo problema*
+*Fig. 3: Illustrazione del giroscopio laser ad anello trattato in questo problema*
 
-**e)** Trova la differenza di tempo del transito in senso orario e in senso contrario, $\Delta t$, per il caso dell'anello triangolare come mostrato nella figura 2. Rispondi in termini di $\Omega$ e di area $A$ connessa all'anello. Mostrare che questo risultato è lo stesso di quello dell'anello circolare.
+**e)** Determina la differenza di tempo del transito in senso orario e antiorario, $\Delta t$, nel caso dell'anello triangolare come mostrato nella figura 2. Esprimi il risultato in termini di $\Omega$ e dell'area $A$ delimitata dall'anello. Dimostra che questo risultato coincide con quello dell'anello circolare.
 
-*(2 punti) *
+*(2 punti)*
 
-**f)** Se l'anello ruota con una frequenza angolare $\Omega$ come mostrato nella figura. 2, ci sarà una differenza di frequenza tra le misurazioni CW e CCW. Qual è la frequenza di battito osservata, $\Delta\nu$, tra i fasci CW e CCW in termini di $L$, $\Omega$, $\lambda$.
+**f)** Se l'anello ruota con una frequenza angolare $\Omega$ come mostrato nella Fig. 2, ci sarà una differenza di frequenza tra le misurazioni in senso orario e in senso antiorario. Qual è la frequenza di battimento osservata, $\Delta\nu$, tra i fasci in senso orario e in senso antiorario in termini di $L$, $\Omega$, $\lambda$?
 
-*(2 punti) *
+*(2 punti)*
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1Ci-IuzpL5K31v77x_joLRf4G1EYCYSqi/view)
 
@@ -233,7 +233,7 @@ Il secondo schema del giroscopio ottico è il giroscopio laser anello (RLG). Que
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="APhO 2003 — Teorica — Quesito 3" data-tags="kg/prova,paese/Asia,comp/APhO,topic/electromagnetism,argomento/elettromagnetismo,difficolta/5,multidisciplina/multi,object/particle-beam,object/electron"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="APhO 2003 — Teorica — Quesito 3" data-tags="kg/prova,paese/Asia,comp/APhO,topic/electromagnetism,argomento/elettromagnetismo,difficolta/5,multidisciplina/multi,object/particle-beam,object/electron,topic/special-relativity"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 

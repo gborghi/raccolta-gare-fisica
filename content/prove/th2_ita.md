@@ -218,4 +218,3 @@ Theoretical competition. Tuesday, 15 July 2014 3/3 W. Thomson showed that satura
 **Objects:** [[Gas (object)|Gas]], [[Droplet (object)|Droplet]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1cgGPlAQZEYzn9pKIDkrexLytBy8Zl17P/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1dKtjIKBi5rSL4D5RiqGiQT3fdqMBaDJJ/view)
-

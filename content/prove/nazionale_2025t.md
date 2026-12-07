@@ -24,7 +24,7 @@ Fabio sta cercando di accordare una corda della sua chitarra. Per farlo, si aiut
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Superposition Principle (metodo)|Superposition Principle]], [[Wave Equation (metodo)|Wave Equation]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tuning Fork (object)|Tuning Fork]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Tuning Fork (object)|Tuning Fork]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BYQ8b3CJbc-ZLhJ-FDMdNgW1YHNz95D_/view)
 **Risposta:** **4.3885×10^2 Hz** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
 
@@ -40,7 +40,7 @@ The unit of measurement: * Hz. The following information is provided:
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Superposition Principle (metodo)|Superposition Principle]], [[Wave Equation (metodo)|Wave Equation]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tuning Fork (object)|Tuning Fork]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Tuning Fork (object)|Tuning Fork]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BYQ8b3CJbc-ZLhJ-FDMdNgW1YHNz95D_/view)
 **Answer:** **4.3885×10^2 Hz** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
 
@@ -70,14 +70,19 @@ Un satellite viene lanciato dalla superficie terrestre in direzione radiale, con
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Escape velocity**
+Escape velocity
 
-A satellite is launched from the Earth's surface in the radial direction, with the minimum speed necessary to move away indefinitely. How much time is needed for it to travel a distance equal to the radius of the Earth?
+A satellite is launched from the Earth's surface in a radial direction with the minimum speed required to move away indefinitely. How much time is needed for it to travel a distance equal to the Earth's radius?
 
-*Note: ignore the effects of the Earth's rotation and atmospheric resistance.*
+*Note: ignore the effects of Earth's rotation and atmospheric resistance.*
 
 *Unit of measurement:* s. *Required precision:* 0.5%.
 
+**Topic:** [[Gravitation]]
+**Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Differential Equations (metodo)|Differential Equations]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Satellite (object)|Satellite]], [[Planet (object)|Planet]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BYQ8b3CJbc-ZLhJ-FDMdNgW1YHNz95D_/view)
 **Answer:** **6.9493×10^2 s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
 
 
@@ -104,7 +109,7 @@ Un contenitore sigillato, a forma di "J" con angoli squadrati come in figura (si
 **Topic:** [[Fluid Mechanics]], [[Thermodynamics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Bubble (object)|Bubble]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Bubble (object)|Bubble]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BYQ8b3CJbc-ZLhJ-FDMdNgW1YHNz95D_/view)
 **Risposta:** **1.9613×10^3 Pa** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
 
@@ -127,7 +132,7 @@ The unit of measurement: * Pa. The following information is provided:
 **Topic:** [[Fluid Mechanics]], [[Thermodynamics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Bubble (object)|Bubble]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Bubble (object)|Bubble]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BYQ8b3CJbc-ZLhJ-FDMdNgW1YHNz95D_/view)
 **Answer:** **1.9613×10^3 Pa** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
 
@@ -167,6 +172,8 @@ A spherical shell with an outer radius of $r$, a thickness of $2\ \text{mm}$, an
 **Objects:** [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BYQ8b3CJbc-ZLhJ-FDMdNgW1YHNz95D_/view)
 **Answer:** **2.2899×10^-1 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
+
+
 
 <span class="atom-split" id="q05" data-atom="q05" data-title="GaS 2025 Nazionale Quiz — Problema 5" data-tags="nazione/italia,tipo-gara/squadre,livello/nazionale,difficolta/4,multidisciplina/bi,topic/special-relativity,topic/oscillations-e-waves,argomento/meccanica,object/mirror"></span>
 
@@ -232,16 +239,16 @@ Un punto materiale di massa $100\ \text{g}$, immerso nel campo gravitazionale te
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following table shows the number of conical conical cones:
+Trajectories on the Cone
 
-A material point of mass $100\ \text{g}$, immersed in the Earth's gravitational field, is bound to move without friction on the surface of a semiaperitoneal cone $\alpha = 15°$, as shown in Figure 1. The axis of the cone is vertical, its tip points downwards and its height is sufficient to prevent the object from coming out. The latter is set in motion at a speed $v_0 = 0.5\ \text{m/s}$ directed horizontally, at a vertical altitude of $h = 10\ \text{cm}$ with respect to the top of the cone. What is the value of the difference between the maximum and minimum altitude the object reaches during its motorcycle?
+A point particle of mass $100\ \text{g}$, immersed in the Earth's gravitational field, is constrained to move without friction on the surface of a cone with half-angle $\alpha = 15°$, as shown in the figure. The axis of the cone is vertical, its vertex points downward, and its height is sufficient to prevent the object from coming off the cone. The object is set in motion with a speed $v_0 = 0.5\ \text{m/s}$ directed horizontally, at a vertical height of $h = 10\ \text{cm}$ relative to the vertex of the cone. What is the magnitude of the difference between the maximum and minimum heights reached by the object during its motion?
 
 <!--fig:start-->
 ![[_attachments/nazionale_2025t/nazionale_2025t_p4_f2.png]]
-*Lower-top cone, vertical axis, half-open $\alpha$; mass $m$ at height $h$ with horizontal speed $\vec v_0$.*
+Cone with its vertex at the bottom, vertical axis, half-opening $\alpha$; mass $m$ at elevation $h$ with horizontal velocity $\vec v_0$.
 <!--fig:end-->
 
-The following is the list of the measurement units: The following information is provided:
+*Unit of measurement:* m. *Required precision:* 0.5%.
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Conservation Laws (metodo)|Conservation Laws]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -402,6 +409,8 @@ Two point charges of opposite sign, $q_1$ and $q_2 = -10q_1$, are positioned at 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1BYQ8b3CJbc-ZLhJ-FDMdNgW1YHNz95D_/view)
 **Answer:** **4.5103×10^-1 rad** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
 
+
+
 <span class="atom-split" id="q11" data-atom="q11" data-title="GaS 2025 Nazionale Quiz — Problema 11" data-tags="nazione/italia,tipo-gara/squadre,livello/nazionale,difficolta/4,multidisciplina/bi,topic/astrophysics,topic/newtonian-mechanics,argomento/meccanica,object/planet"></span>
 
 <div class="qlang-switch" data-default="it"></div>
@@ -503,16 +512,16 @@ Una porta di larghezza $2L = 0.80\ \text{m}$ (rappresentata in figura con una pr
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following information shall be provided:
+Closing a door
 
-A door of $2L = 0.80\ \text{m}$ width (represented in the figure with a view from above) is enclosed in a wall, and is initially fixed and completely open, i.e. $\theta = 0°$. A spring of zero rest length and constant elastic $2 \times 10^3\ \text{N/m}$ connects the centre of the door horizontally to a point on the wall, at a distance $L$ from the bolt. The spring keeps the door open. Luke wants to close the door: if he can change the angle from $\theta = 0°$ to $\theta = 180°$, a mechanism will keep it closed. The vehicle is capable of exerting a constant force of $F$, and can choose the point and direction of application at any time. What is the minimum value of $F$ required for Luke to be able to close the door?
+A door of width $2L = 0.80\ \text{m}$ (shown in the figure in a top-down perspective) is hinged to a wall and is initially at rest and fully open, that is, $\theta = 0°$. A spring with zero natural length and spring constant $2 \times 10^3\ \text{N/m}$ connects the center of the door horizontally to a point on the wall at a distance $L$ from the hinge. The spring keeps the door open. Luca wants to close the door: if he manages to change its angle from $\theta = 0°$ to $\theta = 180°$, a mechanism will keep it closed. Luca is able to apply a force of constant magnitude $F$, and can at any instant choose the point and direction of application. What is the minimum value of $F$ needed for Luca to be able to close the door?
 
 <!--fig:start-->
 ![[_attachments/nazionale_2025t/nazionale_2025t_p5_f3.png]]
-*View from above: wall-incardinated door length $2L$, forming an angle $\theta$; constant spring $k$ connecting the center of the door to a point of the wall at a distance $L$ from the bolt.*
+*Viewed from above: a door of length $2L$ hinged to the wall, forming an angle $\theta$; a spring with constant $k$ connecting the center of the door to a point on the wall at a distance $L$ from the hinge.*
 <!--fig:end-->
 
-The following is the list of the measurement units: The following information is provided:
+*Unit of measurement:* N. *Required precision:* 0.5%.
 
 **Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Calculus-Integration (metodo)|Calculus-Integration]]

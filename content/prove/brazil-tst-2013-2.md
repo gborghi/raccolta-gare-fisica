@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Brazil 2013 — Quesito 1" data-tags="kg/prova,paese/Brazil,comp/Brazil,cluster/Meccanica,object/spinning-top,object/sphere,object/disk,object/cylinder"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Brazil 2013 — Quesito 1" data-tags="kg/prova,paese/Brazil,comp/Brazil,cluster/Meccanica,object/spinning-top,object/sphere,object/disk,object/cylinder,topic/rotational-dynamics,topic/newtonian-mechanics,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -117,93 +117,66 @@ to occur?
 
 <div class="qlang-split" data-lang="it"></div>
 
-1. Il movimento di una cima
+1. Il moto di una trottola
 
-L'aspetto più affascinante dei top è il fatto che possono temporaneamente sfidare
-la gravità si muove avanti e indietro, e si alza e scende fino a quando alla fine cadono.
-Inoltre, se può girare abbastanza velocemente, può rimanere in posizione stazionaria dove il suo asse di
-la rotazione rimane verticale.
+L'aspetto più affascinante dei trottole è il fatto che possono sfidare temporaneamente la gravità muovendosi avanti e indietro, salendo e scendendo, finché alla fine non cadono. Inoltre, se riescono a girare abbastanza velocemente, possono rimanere in una posizione ferma in cui il loro asse di rotazione resta verticale.
 
-In questo problema, esamineremo il modello di una parte superiore che ha una punta sferica e che
-esegue un movimento di precisione attorno ad un asse fisso. Alla fine, indaghiamo su un
-modello grezzo nel caso in cui si consideri l'attrito.
+In questo problema, esamineremo il modello di una trottola che ha una punta sferica e compie un moto di precessione attorno a un asse fisso. Infine, esamineremo un modello approssimato nel caso in cui si tenga conto dell'attrito.
 
-1.1 Rollo senza attrito
+1.1 Rotolamento senza attrito
 
-Considerate la figura in alto. È composto da una sfera di raggio r in
-la sua base, con un disco di raggio R e spessore d e una barra molto sottile di lunghezza L e
-area trasversale A. Ogni elemento è incollato l'uno sopra l'altro, come mostrato di seguito.
+Si consideri la struttura sommitale mostrata nella figura sottostante. Essa è composta da una sfera di raggio r alla base, da un disco di raggio R e spessore d, e da una sbarra molto sottile di lunghezza L e area trasversale A. Ciascun elemento è incollato sopra l'altro, come mostrato di seguito.
 
-Si consideri che tutta la parte superiore sia fatta di un materiale di densità $\rho$.
+Si consideri che l'intera parte superiore è realizzata con un materiale di densità $\rho$.
 
-Nella prima figura (1a) abbiamo un diagramma della parte superiore. Nella seconda, paragrafo 1b,
-movimento della precisione della parte superiore con l'asse principale x_2 che punta verso l'esterno del piano
-- Il giornale.
+Nella prima figura (1a), abbiamo uno schema del piombino. Nella seconda (1b), un movimento di precessione del piombino, con l'asse principale x_2 rivolto verso l'esterno del piano del foglio.
 
-a) Determinare la distanza D del centro di massa (CM) della parte superiore al centro della
-- La sfera.
-b) Determinare i momenti di inerzia I_1, I_2 e I_3 della parte superiore rispetto al suo asse principale
-e
-mostrato alla figura 1a.
+a) Determina la distanza D tra il centro di massa (CM) del trottolino e il centro del
+sfera.
+b) Determinare i momenti d'inerzia I_1, I_2 e I_3 del trottolino rispetto al suo asse principale
+e mostrati nella figura 1a.
 
-Considerate la figura 1b che mostra solo la sfera e tutto il resto della parte superiore è indicato da un
-- Il bar. La parte superiore esegue un movimento di precisione in cui il CM ruota intorno a un cerchio di
-radius R. Il punto di contatto tra la sfera e il suolo ruota intorno a un cerchio di
-radius a. Le velocità angolari di precisione sono indicate nella figura 1b.
+Si consideri la figura 1b, che mostra solo la sfera e in cui il resto della sommità è indicato da una barra. La sommità compie un moto di precessione in cui il CM ruota attorno a un cerchio di raggio R. Il punto di contatto tra la sfera e il suolo ruota attorno a un cerchio di raggio a. Le velocità angolari di precessione sono indicate nella figura 1b.
 
-c) Considerando che il raggio della sfera è piccolo, in modo che si possa considerare l'asse principale
-i dati riportati nella figura 1b determinano la componente $\omega_3$ della velocità angolare superiores nell'asse
-x_3 e il momento angolare L_3 in questo asse.
+c) Considerando che il raggio della sfera è piccolo, cosicché l'asse principale può essere considerato
+Quelli mostrati nella figura 1b: determinate la componente $\omega_3$ della velocità angolare del top sull'asse x_3 e il momento angolare L_3 su tale asse.
 
-d) Determinare la forza di attrito F necessaria per mantenere il movimento.
+d) Determina la forza di attrito F necessaria per mantenere il moto.
 
-e) Scrivere l'equazione di movimento della parte superiore nell'asse x_2.
+e) Scrivere l'equazione del moto del trottolino sull'asse x_2.
 
-f) Qual è la condizione tra $\omega$ e $\Omega$ per ottenere il laminamento puro?
+f) Qual è la condizione tra $\omega$ e $\Omega$ affinché vi sia rotolamento puro?
 
-g) Qual è la condizione di $\omega$ per consentire il movimento?
+g) Qual è la condizione su $\omega$ affinché il movimento sia possibile?
 
-h) Determinare il valore della velocità angolare di precisione $\Omega$ come funzione dell'angolo $\theta$,
-la velocità angolare $\omega$ e le altre quantità importanti di questo problema.
+h) Determinare il valore della velocità angolare di precessione $\Omega$ in funzione dell'angolo $\theta$, della velocità angolare $\omega$ e delle altre grandezze importanti in questo problema.
 
-i) indagare il caso in cui $\omega>>\Omega$.
+i) Indagare il caso in cui $\omega>>\Omega$.
 
-1.2 Rollo con frattura
+1.2 Rotolamento con attrito
 
-In questa parte del problema faremo una rapida visita al problema del rollolamento di un sistema di
-il corpo quando consideriamo la forza di attrito.
+In questa parte del problema faremo una rapida incursione nel problema del rotolamento di un corpo quando consideriamo la forza di attrito.
 
-Nella figura a sinistra (2a) abbiamo il modello classico di un cilindro che ruota senza
-- Scorreva. Nella figura a destra (2b) abbiamo un modello più preciso.
-j) Determinare, secondo la figura 2a, quale sia la condizione di rotolamento puro per un cilindro
-di raggio R quando il suo CM si muove in avanti con velocità v e la velocità angolare circa
-il CM è $\omega$.
+Nella figura a sinistra (2a), abbiamo il modello classico di un cilindro che rotola senza strisciare. Nella figura a destra (2b), abbiamo un modello più accurato. j) Secondo la figura 2a, determinare quale sia la condizione di rotolamento puro per un cilindro di raggio R quando il suo CM si muove in avanti con velocità v e la velocità angolare rispetto al CM è $\omega$.
 
-Quando una forza di attrito F agisce sul cilindro, per la figura 2a, tende a modificare sia il
-velocità del CM e velocità angolare del cilindro.
+Quando una forza di attrito F agisce sul cilindro, per la figura 2a, tende a modificare sia la velocità del CM sia la velocità angolare del cilindro.
 
-k) Indicare nella figura 2a dove agisce la forza di attrito e mostrare che se la coppia di questa
-la forza è considerata incompatibile con la condizione di rotolamento pura
-ottenuto in j).
+k) Indica in fig. 2a dove agisce la forza di attrito e dimostra che, se si considera la coppia di questa forza, ciò diventa incompatibile con la condizione di rotolamento puro ottenuta in j).
 
-Per risolvere il problema riscontrato nella domanda precedente, possiamo adottare il regime indicato
-nella figura 2b, quando la forza normale sul cilindro ha un spostamento orizzontale
-rispetto al CM.
+Per risolvere il problema riscontrato nella domanda precedente, possiamo adottare lo schema mostrato nella figura 2b, in cui la forza normale agente sul cilindro presenta uno spostamento orizzontale rispetto al CM.
 
-L) A che distanza d deve essere la forza normale N in modo che la condizione di rotolamento pura sia
-soddisfatto?
+l) A quale distanza d deve trovarsi la forza normale N affinché sia soddisfatta la condizione di rotolamento puro?
 
-m) Qual è il valore minimo del coefficiente di attrito statico $\mu$ per il movimento
-che si verificherà?
+m) Quale deve essere il valore minimo del coefficiente di attrito statico $\mu$ affinché il moto abbia luogo?
 
 
 <!--fig:start-->
 ![[_attachments/Brazil-TST-2013-2/Brazil-TST-2013-2_p1_f1.png]]
-*diagramma di trottole (1a e 1b) *
+*diagramma trottola (1a e 1b)*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/Brazil-TST-2013-2/Brazil-TST-2013-2_p2_f2.png]]
-* cilindro che rotola senza/con attrito*
+*cilindro che rotola senza/con attrito*
 <!--fig:end-->
 
 **Topic:** [[Rotational Dynamics]], [[Newtonian Mechanics]], [[Rigid Body Statics]]
@@ -214,7 +187,7 @@ che si verificherà?
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Brazil 2013 — Quesito 2" data-tags="kg/prova,paese/Brazil,comp/Brazil,cluster/Meccanica,object/solenoid,object/magnet"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Brazil 2013 — Quesito 2" data-tags="kg/prova,paese/Brazil,comp/Brazil,cluster/Meccanica,object/solenoid,object/magnet,topic/magnetism,topic/electromagnetism,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -329,95 +302,55 @@ mass m and magnetic moment
 
 <div class="qlang-split" data-lang="it"></div>
 
-2. Levitazione diamagnetico
+2. Levitazione diamagnetica
 
-Oltre alla nostra intuizione, sostanze che apparentemente non sono magnetiche possono levitare in
-la presenza di campi magnetici. La maggior parte delle sostanze è debole di diamagnetic
-e le piccole forze associate a loro rendono possibile la levitata. Creature viventi
-sono costituiti essenzialmente da sostanze diamagnetico (come acqua e proteine) e possono essere
-Levità o sensazione di debolezza gravità.
-Con questo in mente, i fisici Andre Geim e Michael Berry hanno levitato una rana, come
-Il numero di persone che hanno ricevuto il certificato di autorizzazione è indicato nella figura precedente. Hanno vinto il premio Ig Nobel, un premio che viene assegnato a persone che
-ottenere risultati scientifici che fanno ridere le persone e poi pensare
-scienza. Un fatto curioso è che il fisico Andre Geim ha vinto il premio Nobel nel
-Fisica nel 2010 per il suo lavoro con il grafeno, una scheda stabile perfettamente bidimensionale formata
-per gli atomi di carbonio.
+Oltre alla nostra intuizione, le sostanze che apparentemente non sono magnetiche possono levitare in presenza di campi magnetici. La maggior parte delle sostanze è debolmente diamagnetica, e le piccole forze ad esse associate rendono possibile la levitazione. Gli esseri viventi sono costituiti fondamentalmente da sostanze diamagnetiche (come l'acqua e le proteine) e possono levitare oppure avvertire deboli "gravità". Tenendo conto di ciò, i fisici Andre Geim e Michael Berry hanno fatto levitare una rana, come mostrato nella figura sopra. Hanno vinto l'Ig Nobel, un premio assegnato a persone che conseguono risultati scientifici capaci di far ridere le persone e poi di farle riflettere sulla scienza. Un fatto curioso è che il fisico Andre Geim ha vinto il Premio Nobel per la fisica nel 2010 per il suo lavoro sul grafene, una lamina stabile perfettamente bidimensionale formata da atomi di carbonio.
 
 2.1 Energia
 
-Considera un solenoide come mostrato nella figura 4. Il campo magnetico in posizione
- is
-con magnitudo data da
-, e l'accelerazione gravitazionale è g.
+Si consideri una solenoide come mostrato nella Figura 4. Il campo magnetico nella posizione in questione ha intensità data da , e l'accelerazione di gravità è g.
 
-L'oggetto da levitare ha massa M e volume V (densità $\rho=M/V$) e
-sensibilità $\chi$.
+L'oggetto da levitare ha massa M e volume V (densità $\rho=M/V$) e suscettività $\chi$.
 
-Il momento magnetico
-di un corpo sottoposto a un campo magnetico
- is
-data dall'espressione
-in cui $\mu_0$ è la permeabilità magnetica del vuoto e $\chi$ è la sua magneticità
-sensibilità.
+Il momento magnetico di un corpo sottoposto a un campo magnetico è dato dall'espressione in cui $\mu_0$ è la permeabilità magnetica del vuoto e $\chi$ è la sua suscettività magnetica.
 
-a) Qual è il segno della sensibilità di un corpo diamagnetico?
+a) Qual è il segno della suscettività di un corpo diamagnetico?
 
-Supponiamo che il campo magnetico sul corpo si incrementi lentamente da zero a
+Supponiamo che il campo magnetico agente sul corpo aumenti lentamente da zero a
 
-b) Trova il lavoro eseguito sul corpo per acquisire un momento magnetico
-,
-come funzione del campo
-alla quale è sottoposto.
+b) Determina il lavoro compiuto sul corpo affinché esso acquisisca un momento magnetico.
+, in funzione del campo a cui viene sottoposto.
 
-Figura 4: Solenoide. All'interno di esso c'è un corpo diamagnetico che sarà levitato.
+Figura 4: Solenoide. All'interno di esso si trova un corpo diamagnetico che sarà levitato.
 
-c) Considerando l'energia potenziale gravitazionale m*g*z, annotare l'espressione per
-l'energia totale del corpo.
-d) Trova la forza netta sul corpo in funzione dei dati del problema e del
+c) Considerando l'energia potenziale gravitazionale m*g*z, scrivi l'espressione per
+L'energia totale del corpo.
+d) Determinare la forza risultante agente sul corpo in funzione dei dati del problema e di
 
-e) Supponendo che il campo magnetico dipenda solo da z, cioè:
-, trovare la condizione su
-in modo che il corpo
-rimane in equilibrio.
+e) Supponendo che il campo magnetico dipenda solo da z, cioè,
+, determina la condizione su affinché il corpo rimanga in equilibrio.
 
 2.2 Condizioni di stabilità
 
-Il teorema di Earnshaw dice che non è possibile per una particella di rimanere in stabilità
-equilibrio solo a causa di forze che scala con l'inverso del quadrato del
-Distanza, cioè 1/r^2. Lo stesso risultato vale per i magneti permanenti
-(ferromagneti) e corpi paramagnetistici, ma questo non vale per i corpi diamagnetistici.
+Il teorema di Earnshaw afferma che non è possibile che una particella rimanga in equilibrio stabile solo per effetto di forze che variano in proporzione all'inverso del quadrato della distanza, cioè 1/r^2. Lo stesso risultato vale per i magneti permanenti (ferromagneti) e per i corpi paramagnetici, ma non vale per i corpi diamagnetici.
 
-Supponiamo che in una regione di campo magnetico
-c'è un corpo magnetico con
-momento magnetico dato da
+Si supponga che, in una regione di campo magnetico, vi sia un corpo magnetico con momento magnetico dato da
 
-f) Partendo dall'espressione dell'energia di interazione tra il magnete e il
-Il campo magnetico, trovare qual è la condizione su
-come funzione di $\eta$ per
-il corpo per rimanere in equilibrio stabile nella posizione
+f) Partendo dall'espressione dell'energia di interazione tra il magnete e il campo magnetico, determina quale sia la condizione su $\eta$ affinché il corpo rimanga in equilibrio stabile nella posizione
 
-g) Qual è la condizione di
-per la stabilità che si verifichi in
-la direzione verticale? E l'orizzontale? Scrivi la tua risposta come funzione di $\eta$.
+g) Qual è la condizione su affinché si verifichi la stabilità nella direzione verticale? E l'orizzontale? Scrivi la tua risposta in funzione di $\eta$.
 
-Se consideriamo la simmetria cilindrica del solenoide, è possibile ottenere
-Relazioni tra i derivati del campo magnetico sia nella direzione radial
-e la direzione verticale
+Se si considera la simmetria cilindrica della bobina solenoide, è possibile ottenere relazioni tra le derivate del campo magnetico sia nella direzione radiale sia in quella verticale.
 
-Supponiamo che il campo sia dato da
-dove
+Si supponga che il campo sia dato da, dove
 
-con i derivati presi nel punto in cui il corpo levitano.
+con le derivate calcolate nel punto in cui il corpo è in levitazione.
 
-h) Verificare se l'equazione
-è soddisfatto dei termini indicati.
+h) Verificare se l'equazione è soddisfatta con i termini dati.
 
-Nota: Ricorda che la simmetria cilindrica deve essere presa in considerazione.
+Nota: Ricorda che bisogna tenere conto della simmetria cilindrica.
 
-i) Riscrevere le condizioni di equilibrio sia nella direzione verticale che orizzontale
-come funzioni di B_0, B_1 e B_2 solo. In questa domanda, si consideri che il corpo ha
-massa m e momento magnetico
-. La gravità locale è g.
+i) Riscrivi le condizioni di equilibrio sia nella direzione verticale sia in quella orizzontale come funzioni di B_0, B_1 e B_2 soltanto. In questa domanda, considera che il corpo abbia massa m e momento magnetico . La gravità locale è g.
 
 
 <!--fig:start-->
@@ -426,7 +359,7 @@ massa m e momento magnetico
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/Brazil-TST-2013-2/Brazil-TST-2013-2_p5_f4.png]]
-* solenoide con corpo diamagnetico levitante *
+*solenoide con corpo diamagnetico levitante*
 <!--fig:end-->
 
 **Topic:** [[Magnetism]], [[Electromagnetism]], [[Conservation of Energy]]
@@ -437,7 +370,7 @@ massa m e momento magnetico
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Brazil 2013 — Quesito 3" data-tags="kg/prova,paese/Brazil,comp/Brazil,cluster/Meccanica,object/electron,object/magnet"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Brazil 2013 — Quesito 3" data-tags="kg/prova,paese/Brazil,comp/Brazil,cluster/Meccanica,object/electron,object/magnet,topic/special-relativity,topic/electromagnetic-induction,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -565,113 +498,68 @@ n so that both movements (z direction and radial) have the same period.
 
 3. Il Betatron
 
-Un betatron è un equipaggiamento che può essere utilizzato per accelerare le particelle cariche fino ad alti livelli
-velocità con l'applicazione di un campo magnetico variabile. In questo problema
-studiare l'accelerazione degli elettroni ultrarrelativistici (elettroni con velocità che
-avvicinarsi alla velocità della luce nel vuoto c) sotto l'influenza di un campo magnetico.
+Un betatrone è un dispositivo che può essere utilizzato per accelerare le particelle cariche a velocità elevate mediante l'applicazione di un campo magnetico variabile. In questo problema esamineremo l'accelerazione di elettroni ultrarelativistici (elettroni la cui velocità si avvicina alla velocità della luce nel vuoto c) sotto l'azione di un campo magnetico.
 
-Il betatron consente di accelerare gli elettroni in un'orbita circolare di costante
-radius R varia solo il flusso del campo magnetico sul cerchio descritto dalla
-- Il suo numero è di 5 milioni. Un schema di questa attrezzatura è mostrato nella figura seguente.
-Nel punto A, gli elettroni vengono espulsi da un filamento e poi viaggiano attraverso un
-orbita circolare di raggio R. Poiché il flusso magnetico nel cerchio varia, la velocità della
-L'elettrone aumenta.
+Il betatrone consente di accelerare gli elettroni su un'orbita circolare di raggio costante R, variando soltanto il flusso del campo magnetico sul cerchio descritto dall'elettrone. Nella figura sottostante è riportato uno schema di questo apparato. Nel punto A, gli elettroni vengono espulsi da un filamento e poi percorrono un'orbita circolare di raggio R. Man mano che il flusso magnetico nel cerchio varia, la velocità dell'elettrone aumenta.
 
 3.1 Velocità massima dell'elettrone
 
-Supponiamo, salvo diversa indicazione, che gli elettroni trattati siano ultrarrelativistici, che
-La loro velocità è vicina a c. Considerate la figura 6 che mostra il movimento del
-l'elettrone nel betatron.
+Si supponga, salvo diversa indicazione, che gli elettroni trattati siano ultrarelativistici, ossia che la loro velocità sia prossima a c. Si consideri la figura 6, che mostra il moto dell'elettrone nel betatrone.
 
-a) Determinazione del fattore Lorentz
-di un elettrone come
-funzione del suo raggio orbitale R e del campo magnetico
-perpendicolare alla
-piano dell'orbita e nella posizione r=R, dove il raggio r è misurato in relazione a
-il centro dell'orbita degli elettroni. Se necessario, utilizzare costanti naturali di base come il
--e e la massa m_e dell'elettrone e la velocità della luce nel vuoto c.
+a) Determina il fattore di Lorentz
+dell'elettrone in funzione del suo raggio orbitale R e del campo magnetico perpendicolare al piano dell'orbita, nella posizione r=R, dove il raggio r è misurato rispetto al centro dell'orbita dell'elettrone. Se necessario, utilizzare costanti naturali fondamentali come la carica -e, la massa m_e dell'elettrone e la velocità della luce nel vuoto c.
 
-b) Determinazione del campo elettrico
-tangente all'orbita dell'elettrone come funzione
-di costanti di base e di variazione temporale
-di un campo magnetico medio misurato nel cerchio dell'orbita degli elettroni, e
-di raggio R della sua orbita.
+b) Determina il campo elettrico
+tangente all'orbita dell'elettrone in funzione delle costanti fondamentali e della variazione temporale del campo magnetico medio misurato nel cerchio dell'orbita dell'elettrone, nonché del raggio R della sua orbita.
 
 c) Determinare quale deve essere la relazione tra il campo magnetico B_z nel
-L'orbita degli elettroni e il valore medio
-nel cerchio descritto dall'elettrone.
+L'orbita dell'elettrone e il valore medio nella circonferenza descritta dall'elettrone.
 
-d) Per esempio, mostrare che se il campo è dato da
+d) Ad esempio, dimostrare che, se il campo è dato da
 
-la domanda precedente.
+Soddisferà la condizione ottenuta nella domanda precedente.
 
-Supponiamo che l'elettrone irradia energia secondo la formula di Larmor:
+Si supponga che l'elettrone irradi energia secondo la formula di Larmor:
 
-dove a è l'accelerazione percepita dall'elettrone nel suo frame di riposo.
-La potenza media non cambia quando la osserviamo dal quadro del laboratorio.
-sebbene l'accelerazione degli elettroni cambie.
+dove a è l'accelerazione percepita dall'elettrone nel suo sistema di riferimento a riposo. La potenza media non cambia quando la osserviamo dal sistema di riferimento del laboratorio, sebbene l'accelerazione dell'elettrone cambi.
 
 e) Determina l'accelerazione a_L subita dall'elettrone rispetto al laboratorio
-l'accelerazione del sistema di calcolo è a. Scrivere a_L come funzione di a e $\gamma$.
+Sistema di riferimento in quiete se l'accelerazione nel sistema di riferimento in quiete è a. Scrivi a_L come funzione di a e $\gamma$.
 
-f) Determinare quale deve essere il valore massimo di $\gamma$ ottenuto dall'elettrone durante il processo di
-l'accelerazione. Scrivi la tua risposta in termini di variazione temporale
-di cui al
-campo medio nel cerchio dell'orbita, del campo magnetico B_z nell'orbita, del
-radius R dell'orbita e delle costanti fondamentali.
+f) Determina quale deve essere il valore massimo di $\gamma$ ottenuto dall'elettrone durante l'accelerazione. Scrivi la tua risposta in termini della variazione temporale del campo medio nel cerchio dell'orbita, del campo magnetico B_z sull'orbita, del raggio R dell'orbita e delle costanti fondamentali.
 
 3.2 Condizione di stabilità
 
-Non consideriamo ora che l'elettrone irradia energia durante l'accelerazione. Ancora
-Considerate che abbiamo a che fare con elettroni ultrarelativi.
+Ora non consideriamo che l'elettrone irradia energia durante l'accelerazione. Consideriamo comunque che abbiamo a che fare con elettroni ultrarelativistici.
 
-In questo modo si può vedere come si muove l'elettrone se viene leggermente disturbato dal suo
-Orbita di equilibrio quando i piccoli spostamenti sono nella direzione z o radial
-direzione. Considerate che vi è solo uno spostamento in una direzione alla volta (per
-ad esempio, quando viene disturbata nella direzione radial rimane in z=0).
-Considera che il campo magnetico a cui l'elettrone è sottoposto può essere scritto come
+Indagheremo come si muoverà l'elettrone se viene leggermente perturbato dalla sua orbita di equilibrio, quando gli spostamenti piccoli avvengono nella direzione z o nella direzione radiale. Si consideri che vi sia uno spostamento in una sola direzione alla volta (ad esempio, quando viene perturbato nella direzione radiale, rimane in z=0). Si consideri che il campo magnetico a cui è sottoposto l'elettrone può essere scritto come
 
-Definire anche l'indice di gradiente del campo magnetico, n, come
+Definire inoltre l'indice di gradiente del campo magnetico, n, come
 
-che indica la variazione della componente z del campo magnetico che agisce sul
-- Il suo numero è di 5 milioni.
+che indica la variazione della componente z del campo magnetico che agisce sull'elettrone.
 
-g) Scrivere l'equazione radial di movimento per l'elettrone come funzione di
-e delle costanti fondamentali.
+g) Scrivere l'equazione del moto radiale per l'elettrone in funzione di e delle costanti fondamentali.
 
-Lascia che
-essere lo spostamento dell'elettrone nel radiale
-direzione, rispetto alla sua posizione di equilibrio.
+Sia lo spostamento dell'elettrone in direzione radiale, rispetto alla sua posizione di equilibrio.
 
-h) Trova l'equazione di movimento di x come funzione della frequenza angolare
-di un'unità di massa di 0,0 mm, di un'unità di massa di 0,0 mm, di un'unità di massa di 0,0 mm, di un'unità di massa di 0,0 mm, di un'unità di massa di 0,0 mm, di un'unità di massa di 0,0 mm, di un'unità di massa di 0,0 mm, di un'unità di massa di 0,0 mm, di un'unità di massa di 0,0 mm, di un'unità di massa di 0,0 mm, di un'unità di massa di 0,0 mm, di un'unità di massa di 0,0 mm, di un'unità di massa di 0,0 mm, di un'unità di massa di 0,0 mm, di un'unità di massa di 0,0 mm, di un'unità di massa di 0,0 mm, di un'unità di massa di 0,0 mm, di un'unità di massa di 0,0 mm, di un'unità di massa di 0,0 mm, di un'unità di massa di 0,0 mm, di un'unità di un'unità di
-.
+h) Trovare l'equazione del moto di x in funzione della frequenza angolare dell'elettrone, di B_0, del raggio R della sua orbita iniziale e di .
 
-i) Qual è la condizione dell'indice n per la stabilità dell'orbita?
+i) Qual è la condizione sull'indice n affinché l'orbita sia stabile?
 
-Supponiamo che l'elettrone sia leggermente spostato nella direzione z, mantenendo il
-lo stesso raggio R della sua orbita.
+Supponiamo ora che l'elettrone venga leggermente spostato nella direzione z, mantenendo lo stesso raggio R della sua orbita.
 
-j) Scrivere l'equazione di movimento per z come funzione di
-e di
-,
-E anche delle costanti fondamentali.
+j) Scrivere l'equazione del moto per z in funzione di e di , e anche delle costanti fondamentali.
 
-k) Sapendo che nelle coordinate cilindriche
-è nullo nel piano dell'orbita degli elettroni, mostrare che
+k) Sapendo che in coordinate cilindriche è nullo nel piano dell'orbita dell'elettrone, dimostrare che
 
-L) Riscrittere il risultato della domanda j) e determinare la condizione dell'indice n per il
-l'orbita deve essere stabile.
+l) Riscrivi il risultato della domanda j) e determina la condizione sull'indice n affinché l'orbita sia stabile.
 
-m) Determinare il periodo dei movimenti sia nella direzione radial che verticale
-direzione come funzioni di n e $\omega_0$. Il periodo di riferimento è sempre maggiore del periodo di riferimento.
-periodo orbitale dell'elettrone nel betatron. Determina anche qual è la condizione
-n in modo che entrambi i movimenti (direzione z e radial) abbiano lo stesso periodo.
+m) Determina il periodo dei moti sia in direzione radiale sia in direzione verticale come funzioni di n e di $\omega_0$. Dimostra che questo periodo è sempre maggiore del periodo orbitale dell'elettrone nel betatrone. Determina inoltre quale condizione deve soddisfare n affinché entrambi i moti (in direzione z e radiale) abbiano lo stesso periodo.
 
 
 <!--fig:start-->
 ![[_attachments/Brazil-TST-2013-2/Brazil-TST-2013-2_p8_f5.png]]
-*schema orbita circolare betatrone*
+*schema dell'orbita circolare del betatrone*
 <!--fig:end-->
 
 **Topic:** [[Special Relativity]], [[Electromagnetic Induction]], [[Magnetism]]

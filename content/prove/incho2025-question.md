@@ -10,6 +10,12 @@ pdf: gare di altri paesi/India/chimica/INChO2025-Question.pdf
 cluster: Termodinamica
 n_problemi: '5'
 tags:
+  - topic/conservation-of-energy
+  - topic/oscillations-e-waves
+  - topic/thermodynamics
+  - topic/astrophysics
+  - topic/nuclear-e-particle-physics
+  - topic/modern-quantum-physics
   - kg/prova
   - anno/2025
   - paese/India

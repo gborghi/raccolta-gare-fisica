@@ -9,7 +9,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 2014 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,object/pulley,object/rope-string,object/spring,object/block"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 2014 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,object/pulley,object/rope-string,object/spring,object/block,topic/newtonian-mechanics,topic/rigid-body-statics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -49,7 +49,7 @@ h) Calcule el estiramiento del resorte cuando el sistema está en equilibrio.
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]], [[Conservation of Momentum]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Hooke's Law (metodo)|Hooke's Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Pulley (object)|Pulley]], [[Rope/String (object)|Rope/String]], [[Spring (object)|Spring]], [[Block (object)|Block]]
+**Objects:** [[Pulley (object)|Pulley]], [[Rope-String (object)|Rope/String]], [[Spring (object)|Spring]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1yV6TXIudBtWP0W_7-E6vpaol1UjxRV1T/view)
 
 
@@ -89,7 +89,7 @@ h) Calcolare il tratto della molla quando il sistema è in equilibrio.
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]], [[Conservation of Momentum]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Hooke's Law (metodo)|Hooke's Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Pulley (object)|Pulley]], [[Rope/String (object)|Rope/String]], [[Spring (object)|Spring]], [[Block (object)|Block]]
+**Objects:** [[Pulley (object)|Pulley]], [[Rope-String (object)|Rope/String]], [[Spring (object)|Spring]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1yV6TXIudBtWP0W_7-E6vpaol1UjxRV1T/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -128,12 +128,12 @@ In the previous situation (mass pulleys $M = 2\ \text{kg}$), the rope holding th
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]], [[Conservation of Momentum]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Hooke's Law (metodo)|Hooke's Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Pulley (object)|Pulley]], [[Rope/String (object)|Rope/String]], [[Spring (object)|Spring]], [[Block (object)|Block]]
+**Objects:** [[Pulley (object)|Pulley]], [[Rope-String (object)|Rope/String]], [[Spring (object)|Spring]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1yV6TXIudBtWP0W_7-E6vpaol1UjxRV1T/view)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 2014 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,object/rod,object/lever"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 2014 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,object/rod,object/lever,topic/newtonian-mechanics,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -209,7 +209,7 @@ $$F_x = \frac{1}{x}\left[(m_c + m_b)\,g\,L_1 - \frac{1}{2}\,m_b\,g\,L\right]$$
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 2014 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,object/inclined-plane,object/projectile"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 2014 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,object/inclined-plane,object/projectile,topic/newtonian-mechanics,topic/conservation-of-momentum,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -285,7 +285,7 @@ A point particle of mass $m_1$ falls down a ramp from a height $h$ and impacts a
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Argentina 2014 — Quesito 4" data-tags="kg/prova,paese/Argentina,comp/Argent,object/beam,object/rope-string"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Argentina 2014 — Quesito 4" data-tags="kg/prova,paese/Argentina,comp/Argent,object/beam,object/rope-string,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -335,19 +335,19 @@ f) Compare los valores del módulo de Young encontrados ($E_1$, $E_2$, $E_3$) y 
 **Topic:** [[Elasticity & Materials]]
 **Metodi:** [[Stress-Strain Analysis (metodo)|Stress-Strain Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Error Propagation (competenza)|Error Propagation]]
-**Objects:** [[Beam (object)|Beam]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Beam (object)|Beam]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1yV6TXIudBtWP0W_7-E6vpaol1UjxRV1T/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-*(Parte sperimentale  Problema sperimentale) *
+*(Parte Sperimentale — Problema Sperimentale)*
 
-**Objective:** Determinare il modulo di Young $E$ di un materiale plastico.
+**Obiettivo:** Determinare il modulo di Young $E$ di un materiale plastico.
 
-**Breve descrizione.** Un viglio inserito da una delle sue estremità e volando sperimenta sforzi che producono la sua flessione; il viglio si arca. Se supporta, oltre al proprio peso, un carico extra, la flessione aumenta. Se le deformazioni sono elastiche, al cessare gli sforzi la viga riprende la sua forma originale.
+**Breve descrizione.** Una trave incastrata da un'estremità e in aggetto subisce sollecitazioni che ne provocano la flessione; la trave si arcua. Se, oltre al proprio peso, sostiene un carico aggiuntivo, la flessione aumenta. Se le deformazioni sono elastiche, quando le sollecitazioni cessano la trave riprende la sua forma originale.
 
-Per un viglio "senza peso" di sezione rettangolare ($a \times b$) e lunghezza $L$, inserito, al quale viene applicata una forza $F$ all'estremità libera, l'estremità libera discende da una quantità $z$ (arcia) data da:
+Per una trave "senza peso" a sezione rettangolare ($a \times b$) e lunghezza $L$, incastrata, alla quale viene applicata all'estremità libera una forza $F$, l'estremità libera si abbassa di una quantità $z$ (freccia) data da:
 
 $$z = \frac{F\,L^3}{3\,E\,I}$$
 
@@ -355,48 +355,43 @@ con
 
 $$I = \frac{a\,b^3}{12}$$
 
-dove $a$ e $b$ sono le dimensioni della sezione trasversale del vigno (se $b$ è la dimensione nella direzione di flexion) e $E$ è il modulo di Young del materiale.
+dove $a$ e $b$ sono le dimensioni della sezione trasversale della trave (con $b$ che rappresenta la dimensione nella direzione della flessione) e $E$ è il modulo di Young del materiale.
 
-**Consigna.** Implementare un dispositivo simile a quello riportato in figura, utilizzando come vigia una regola di plastica di almeno 30 cm di lunghezza. Utilizzando diverse masse conosciute, determinare la freccia $z$ corrispondente a diverse lunghezze di "volto" $L$. Determinare il coefficiente di elasticità corrispondente alla plastica con cui è costruita la regola.
+**Istruzioni.** Implementare un dispositivo simile a quello della figura, utilizzando come trave una riga di plastica di almeno 30 cm di lunghezza. Utilizzando diverse masse note, determinare la freccia $z$ corrispondente a diverse lunghezze di "volo" $L$. Determinare il coefficiente di elasticità corrispondente alla plastica con cui è costruita la riga.
 
-**Elementi disponibili:**
-- Un paio di regole di plastica.
-- Fiocchi finti e resistenti o di pesca, circa 0,5 m.
-- Fascia adesiva di carta.
-- stampa di tipo nocivo o sistema di sostituzione (contrapeso di libri o di mattoni, ecc.).
-- Pese o sistema di sostituzione (contenitore con acqua, "graduato" o graduabile con una siringa graduata).
+**Elementi disponibili:** - Una o due righe di plastica. - Fili sottili e resistenti o lenza da pesca, circa 0,5 m. - Nastro adesivo di carta. - Morsa a noce o sistema sostitutivo (contrappeso costituito da libri o mattoni, ecc.). - Pesi o sistema sostitutivo (recipiente con acqua, "graduato" o graduabile mediante una siringa graduata).
 
-Nota: è importante garantire che le regole (la vigia usata e quella di riferimento) siano sempre allo stesso livello in assenza di carico.
+**Nota:** È importante garantire che le regole (quella utilizzata come trave e quella di riferimento) siano sempre allo stesso livello in assenza di carico.
 
 **Suggerimenti:**
 
-a) Misurare l'arcia $z$ quando il vigno è sottoposto a forze diverse; utilizzare 5 forze diverse. Costruisci una tabella con i risultati.
+a) Esegua misurazioni della freccia $z$ quando sottopone la trave all'azione di forze diverse; utilizzi 5 forze distinte. Costruisca una tabella con i risultati.
 
-b) Configgere un grafico forza vs. Arrow e determina il valore del modulo Young della plastica (lamella $E_1$).
+b) Costruisca un grafico forza vs. freccia e determini il valore del modulo di Young della plastica (lo chiami $E_1$).
 
-c) Con ciascuna delle forze utilizzate, eseguire le misurazioni dell'arcia per "vive" di diverse lunghezze; utilizzare 5 lunghezze. Costruisci una tabella con i risultati.
+c) Con ciascuna delle forze utilizzate, effettui misurazioni della freccia per "travi" di lunghezze diverse; utilizzi 5 lunghezze. Costruisca una tabella con i risultati.
 
-d) Confezionare grafici (quanti siano necessari) di $L^3$ vs. $z$ e determinare il valore del modulo Young della plastica (lamella $E_2$).
+d) Elabori grafici (quanti siano necessari) di $L^3$ rispetto a $z$ e determini il valore del modulo di Young della plastica (lo chiami $E_2$).
 
-e) Costruire una tabella con i prodotti $F \cdot L^3$ e creare un grafico $F\,L^3$ vs. Arrow. Determina il valore del modulo Young della plastica (lambro $E_3$).
+e) Costruisca una tabella con i prodotti $F \cdot L^3$ e realizzi un grafico $F\,L^3$ in funzione della freccia. Determini il valore del modulo di Young della plastica (lo chiami $E_3$).
 
-f) Confronta i valori del modulo di Young trovati ($E_1$, $E_2$, $E_3$) e dice se sono indistingubili (justifique).
+f) Confronti i valori del modulo di Young trovati ($E_1$, $E_2$, $E_3$) e dica se sono o meno indistinguibili (giustifichi).
 
 **Topic:** [[Elasticity & Materials]]
 **Metodi:** [[Stress-Strain Analysis (metodo)|Stress-Strain Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Error Propagation (competenza)|Error Propagation]]
-**Objects:** [[Beam (object)|Beam]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Beam (object)|Beam]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1yV6TXIudBtWP0W_7-E6vpaol1UjxRV1T/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-*(Parte Experimental — Problema Experimental)*
+*(Experimental Part — Experimental Problem)*
 
-**Objetivo:** Determinar el módulo de Young $E$ de un material plástico.
+**Objective:** To determine the Young's modulus $E$ of a plastic material.
 
-**Short description.** A beam embedded at one end and in a folding position experiences forces that produce its bending; the beam is arched. If you carry an extra load in addition to your own weight, the bending increases. If the deformations are elastic, the beam restores its original shape when the stresses stop.
+**Brief description.** A beam that is fixed at one end and is cantilevered experiences stresses that cause it to bend; the beam arches. If, in addition to its own weight, it supports an extra load, the bending increases. If the deformations are elastic, when the stresses cease, the beam returns to its original shape.
 
-For a 'weightless' beam of rectangular section ($a \times b$) and length $L$, embedded, to which a force $F$ is applied at the free end, the free end shall descend a quantity $z$ (arrow) given by:
+For a "weightless" beam with a rectangular cross-section ($a \times b$) and length $L$, fixed at one end, to which a force $F$ is applied at the free end, the free end deflects downward by an amount $z$ (deflection), given by:
 
 $$z = \frac{F\,L^3}{3\,E\,I}$$
 
@@ -404,35 +399,30 @@ with
 
 $$I = \frac{a\,b^3}{12}$$
 
-where $a$ and $b$ are the dimensions of the cross section of the beam (being $b$ the dimension in the direction of bending) and $E$ is the Young module of the material.
+where $a$ and $b$ are the dimensions of the beam's cross-section (with $b$ being the dimension in the bending direction), and $E$ is the Young's modulus of the material.
 
-**Consigns.** Implement a device similar to that shown in the figure, using as beam a plastic rule of at least 30 cm in length. Using different known masses, determine the arrow $z$ corresponding to different "flying" lengths $L$. Determine the elasticity coefficient for the plastic with which the rule is constructed.
+**Instruction.** Implement a device similar to that shown in the figure, using a plastic ruler at least 30 cm long as the beam. Using different known masses, determine the deflection $z$ corresponding to different "span" lengths $L$. Determine the elasticity coefficient corresponding to the plastic from which the ruler is made.
 
-**Available equipment:**
-- One or two plastic rules.
-- Fine and durable yarn or fishing linen, approximately 0.5 m.
-- It's a paper tape.
-- Nut type press or replacement system (book or brick counterweight, etc.).
-- Weights or replacement system (water container, "graduated" or graded by a graduated syringe).
+**Available elements:** - One or two plastic rulers. - Fine, strong thread or fishing line, approximately 0.5 m. - Paper adhesive tape. - Nut-type press or alternative system (counterweight of books or bricks, etc.). - Weights or alternative system (container with water, "graduated" or adjustable using a graduated syringe).
 
-**Nota:** Es importante garantizar que las reglas (la usada como viga y la de referencia) estén siempre al mismo nivel en ausencia de carga.
+**Note:** It is important to ensure that the rules (the one used as a beam and the reference rule) are always at the same level when no load is applied.
 
-**Hints:**
+**Suggestions:**
 
-(a) Measure the arrow $z$ when subjecting the beam to different forces; use 5 different forces. Build a table with the results.
+a) Take measurements of the deflection $z$ when subjecting the beam to the effect of different forces; use 5 different forces. Create a table with the results.
 
-(b) Construct a force vs. force graph. arrow and determine the value of the Young module of the plastic (label $E_1$).
+b) Prepare a force-versus-deflection graph and determine the value of the Young's modulus of the plastic (call it $E_1$).
 
-(c) With each force used, make measurements of the arrow for "swings" of different lengths; use 5 lengths. Build a table with the results.
+c) For each of the forces used, measure the deflection for "beams" of different lengths; use 5 lengths. Create a table with the results.
 
-(d) Make graphs (as many as necessary) of $L^3$ vs. $z$ and determine the value of the Young module of the plastic (label $E_2$).
+d) Prepare graphs (as many as are necessary) of $L^3$ versus $z$ and determine the value of the Young's modulus of the plastic (call it $E_2$).
 
-(e) Build a table with the $F \cdot L^3$ products and make a graph $F\,L^3$ vs. Arrow. Determine the value of the Young module of the plastic (measure $E_3$).
+e) Construct a table for the products $F \cdot L^3$ and create a graph of $F\,L^3$ versus deflection. Determine the value of the Young's modulus of the plastic (call it $E_3$).
 
-f) Compare the values of the Young module found ($E_1$, $E_2$, $E_3$) and say whether or not they are indistinguishable (justifique).
+f) Compare the obtained Young's modulus values ($E_1$, $E_2$, $E_3$) and state whether they are indistinguishable or not (justify).
 
 **Topic:** [[Elasticity & Materials]]
 **Metodi:** [[Stress-Strain Analysis (metodo)|Stress-Strain Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Error Propagation (competenza)|Error Propagation]]
-**Objects:** [[Beam (object)|Beam]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Beam (object)|Beam]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1yV6TXIudBtWP0W_7-E6vpaol1UjxRV1T/view)

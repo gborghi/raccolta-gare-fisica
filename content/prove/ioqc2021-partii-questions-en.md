@@ -10,6 +10,10 @@ pdf: gare di altri paesi/India/chimica/IOQC2021-PartII-Questions-en.pdf
 cluster: Termodinamica
 n_problemi: '5'
 tags:
+  - topic/electrostatics
+  - topic/thermodynamics
+  - topic/geometric-optics
+  - topic/nuclear-e-particle-physics
   - kg/prova
   - anno/2021
   - paese/India

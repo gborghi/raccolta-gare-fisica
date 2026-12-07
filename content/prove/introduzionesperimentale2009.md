@@ -68,45 +68,36 @@ dove $\lambda$ è la lunghezza d'onda del fascio laser e $\Delta_\mathrm{I}$, $\
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Experimental problem 1  Determination of the wavelength of a laser diode**
+**Experimental Problem 1 — Determination of the Wavelength of a Laser Diode**
 
-The purpose of this experiment is to measure the wavelength of a laser diode. The particular feature of this measurement is that precise micrometric scales (such as prefabricated diffraction lattices) are not used. The smallest lengths you can measure are in the order of a millimeter. The wavelength is determined by using the diffraction of light produced by the sharp profile of a razor blade.
+The purpose of this experiment is to measure the wavelength of a laser diode. The particular feature of this measurement is that precise micrometer scales are not used (such as prefabricated diffraction gratings, for example). The smallest lengths you will be able to measure are on the order of a millimeter. The wavelength is determined using the diffraction of light produced by the sharp edge of a razor blade.
 
-After the laser beam (A) has been reflected onto the mirror (B), it must be passed through the lens (C), which has a focal length of a few centimetres. Consider fire as a pointed light source that emits a spherical wave. After the lens, and along the path of light, the beam hits the sharp edge of a razor blade, which is an obstacle. Consequently, the edge can be considered as a light source that emits a cylindrical wave. These two waves interfere with each other in the direction of propagation, giving rise to a distribution of interference fringes observable on a screen.
+After the laser beam (A) has been reflected by the mirror (B), it must be passed through the lens (C), which has a focal length of a few centimeters. Consider the focal point as a point source of light emitting a spherical wave. After the lens and along the path of the light, the beam strikes the sharp edge of a razor blade positioned as an obstacle. Consequently, the edge can be regarded as a light source emitting a cylindrical wave. These two waves interfere with each other in the direction of propagation, giving rise to a distribution of interference fringes observable on a screen.
 
 Two cases are to be considered:
 
-- **Case I**: the razor blade is placed * before the lens flame (B before F).
-- **Case II**: the razor blade is placed * after the lens flame (B after F).
+- **Case I**: the razor blade is placed *before* the lens fire (B before F).
+- **Case II**: the razor blade is placed *after* the lens fire (B after F).
 
-The five basic lengths are:
-- $L$: distance from the fire to the screen.
-- $b_\mathrm{I}$: distance from the screen razor blade, case I.
-- $b_\mathrm{II}$: distance from the screen razor blade, case II.
-- $y_n^\mathrm{I}$: position of the $n$-eighth dark fringe for Case I.
-- $y_n^\mathrm{II}$: position of the $n$-eighth dark fringe for Case II.
+The five fundamental lengths are: - $L$: the distance from the focal point to the screen. - $b_\mathrm{I}$: the distance from the razor blade to the screen, Case I. - $b_\mathrm{II}$: the distance from the razor blade to the screen, Case II. - $y_n^\mathrm{I}$: the position of the $n$-th dark fringe for Case I. - $y_n^\mathrm{II}$: the position of the $n$-th dark fringe for Case II.
 
-For both cases, the first black fringe is the widest and corresponds to $n = 0$.
+In both Cases, the first black fringe is the widest and corresponds to $n = 0$.
 
-The condition for obtaining a dark fringe is, for Case I:
-$$\Delta_\mathrm{I} = \left(n + \tfrac{1}{2}\right)\lambda, \quad n = 0, 1, 2, \ldots \quad (1.1)$$
-and for Case II:
-$$\Delta_\mathrm{II} = \left(n + \tfrac{1}{2}\right)\lambda, \quad n = 0, 1, 2, \ldots \quad (1.2)$$
-where $\lambda$ is the laser beam wavelength and $\Delta_\mathrm{I}$, $\Delta_\mathrm{II}$ are the optical path differences for each of the two cases.
+The condition for obtaining a dark fringe is, for Case I: $$\Delta_\mathrm{I} = \left(n + \tfrac{1}{2}\right)\lambda, \quad n = 0, 1, 2, \ldots \quad (1.1)$$, and for Case II: $$\Delta_\mathrm{II} = \left(n + \tfrac{1}{2}\right)\lambda, \quad n = 0, 1, 2, \ldots \quad (1.2)$$, where $\lambda$ is the wavelength of the laser beam and $\Delta_\mathrm{I}$, $\Delta_\mathrm{II}$ are the optical path differences for each of the two cases.
 
-**Task 1.1** (1.0 point): Designs the experimental arrangement on the optical bench to obtain the distribution of the interference fringes. Draw the diagram with the component labels and the path of the laser beam; report the beam height $h$ to the optical bench plane.
+**Task 1.1** (1.0 point): Design the experimental setup on the optical bench to obtain the interference fringe patterns. Draw the diagram with the LABELS of the components and the laser beam path; state the height $h$ of the beam relative to the optical bench plane.
 
-**Task 1.2** (0.5 points): Assuming $b_\mathrm{I} \gg L$ for Case I and $b_\mathrm{II} \gg L$ for Case II in equations (1.3) and (1.4), it collects the approximate expressions for $\Delta_\mathrm{I}$ and $\Delta_\mathrm{II}$ in a function of $L$. Use the $\sqrt{1+x} \approx 1 + x/2$ approximation if $x \ll 1$.
+**Task 1.2** (0.5 points): Assuming $b_\mathrm{I} \gg L$ for Case I and $b_\mathrm{II} \gg L$ for Case II in equations (1.3) and (1.4), derive the approximate expressions for $\Delta_\mathrm{I}$ and $\Delta_\mathrm{II}$ in terms of $L$. Use the approximation $\sqrt{1+x} \approx 1 + x/2$ if $x \ll 1$.
 
-**Task 1.3** (3.25 points): For both Cases I and II, measure the positions of the dark rims $y_n^\mathrm{I}$ and $y_n^\mathrm{II}$ according to the number of the rim $n$ (not less than 8 measurements per case). Also report the positions of the blade $b_\mathrm{I}$ and $b_\mathrm{II}$ and indicate the instrument used with its ETIQUOTE.
+**Task 1.3** (3.25 points): For both Cases I and II, measure the positions of the dark fringes $y_n^\mathrm{I}$ and $y_n^\mathrm{II}$ as a function of the fringe number $n$ (no fewer than 8 measurements for each case). Also record the positions of the blade $b_\mathrm{I}$ and $b_\mathrm{II}$, and indicate the instrument used along with its LABEL.
 
-**Task 1.4** (3.25 points): A procedure is chosen to obtain the values of the offset and of the $\lambda$ constants. Include error analysis and graphing of variables analyzed on millimeter paper.
+**Task 1.4** (3.25 points): Devise a procedure for obtaining the values of the offset constants and of $\lambda$. Include an error analysis and a graph of the variables analyzed on graph paper.
 
-**Task 1.5** (2.0 points): Returns the calculated value of $\lambda$ with its uncertainty and the analysis used to obtain it.
+**Task 1.5** (2.0 points): Report the calculated value of $\lambda$ together with its uncertainty and the analysis used to obtain it.
 
 <!--fig:start-->
 ![[_attachments/IntroduzioneSperimentale2009/IntroduzioneSperimentale2009_p3_f1.png]]
-*Figure 0: Laser and orientation mirror setup*
+*Figure 0: laser and adjustable mirror setup*
 <!--fig:end-->
 
 **Topic:** [[Wave Optics]], [[Geometric Optics]]
@@ -175,46 +166,41 @@ dove il valore di $L$ (in micrometri) è scritto sul cilindro che contiene la mi
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Problema Sperimentale 2 — Birifrangenza della mica**
+**Experimental Problem 2 — Birefringence of Mica**
 
-In this experiment, you'll measure the bifurcation of mica, a crystal often used for polarizing optical components.
+In this experiment, you will measure the birefringence of mica, a crystal often used for polarizing optical components.
 
-Light is a transverse electromagnetic wave. If the electric field is constantly oscillating in the same direction, the wave is linearly polarized. A polarizing filter transmits the polarized light along its privileged axis (+).
+Light is a transverse electromagnetic wave. If the electric field oscillates constantly in the same direction, the wave is linearly polarized. A polarizing filter transmits light polarized along its preferred axis (+).
 
-A mica sheet has two characteristic orthogonal axes, Axis 1 and Axis 2, with refractive indices $n_1$ and $n_2$ respectively. This gives rise to the phenomenon of **birfrangence** $|\Delta n| = |n_1 - n_2|$.
+A mica sheet has two characteristic orthogonal axes, Axis 1 and Axis 2, with refractive indices $n_1$ and $n_2$, respectively. This gives rise to the phenomenon of **birefringence** $|\Delta n| = |n_1 - n_2|$.
 
-When polarized light normally hits the mica strip with the axis 1 forming an angle $\theta$ with the direction of polarization, the transmitted wave can be broken down into two components with intensity:
+When polarized light strikes the mica plate normally, with Axis 1 forming an angle $\theta$ with the polarization direction, the transmitted wave can be resolved into two components with intensities:
 
 $$I_\parallel \propto \cos^2\theta \cos^2\!\left(\tfrac{\delta}{2}\right) + \sin^2\theta \sin^2\!\left(\tfrac{\delta}{2}\right) \quad (2.3)$$
 
 $$I_\perp \propto \sin^2\theta \cos^2\!\left(\tfrac{\delta}{2}\right) + \cos^2\theta \sin^2\!\left(\tfrac{\delta}{2}\right) \quad (2.4)$$
 
-where $\delta$ is the phase difference between parallel and perpendicular transmitted waves, given by:
+where $\delta$ is the phase difference between the parallel and perpendicular transmitted waves, given by:
 
 $$\delta = \frac{2\pi}{\lambda} L |\Delta n| \quad (2.5)$$
 
-with $L$ the thickness of the mica strip, $\lambda$ the wavelength of the incident radiation and $|\Delta n|$ the bifurcation.
+with $L$ the thickness of the mica sheet, $\lambda$ the wavelength of the incident radiation, and $|\Delta n|$ the birefringence.
 
-**Task 2.1** (1.0 total point): Designs the experimental assembly to measure the intensities $I_\parallel$ and $I_\perp$ of the transmitted wave according to the angle $\theta$ of one of the optical axes. It shall show the drawing of the optical bench with the component labels and the signs (+) and (-) of the polarizers:
-- **(a)** (0.5 pt) Assembly for the measurement of $I_\parallel$.
-- **(b)** (0.5 pt) Assembly for the measurement of $I_\perp$.
+**Task 2.1** (1.0 total point): Design the experimental setup for measuring the intensities $I_\parallel$ and $I_\perp$ of the transmitted wave as a function of the angle $\theta$ of one of the optical axes. Present the drawing of the optical bench with the LABELS of the components and the (+) and (-) signs of the polarizers:
+- **(a)** (0.5 pt) Assembly for measuring $I_\parallel$.
+- **(b)** (0.5 pt) Assembly for measuring $I_\perp$.
 
-**Task 2.2** (0.25 points): The cylinder containing mica has a regular grading. Determine the value in degrees that corresponds to the minimum interval (arc between two consecutive lines).
+**Task 2.2** (0.25 points): The cylinder containing the mica has a regular scale. Determine the value in degrees corresponding to the smallest interval (the arc between two consecutive lines).
 
-**Task 2.3** (3.0 points): Measures the intensities $I_\parallel$ and $I_\perp$ for a sufficiently high number of angles $\theta'$ (angles measured from a provisional origin). Report the measures in Table I.
+**Task 2.3** (3.0 points): Measure the intensities $I_\parallel$ and $I_\perp$ for a sufficiently large number of angles $\theta'$ (angles measured relative to a provisional origin). Record the measurements in Table I.
 
-**Task 2.4** (1.0 points): Find an appropriate zero for $\theta$. The position of the axis 1 defines the zero of $\theta$. Determine the $\theta_0$ deviation graphically or numerically (using parabolic approximation around a maximum or minimum), so that $\theta = \theta' - \theta_0$. Returns the value of $\theta_0$ in degrees.
+**Task 2.4** (1.0 point): Find an appropriate zero for $\theta$. The position of Axis 1 defines the zero of $\theta$. Determine the deviation $\theta_0$ graphically or numerically (using parabolic approximation around a maximum or minimum), so that $\theta = \theta' - \theta_0$. Report the value of $\theta_0$ in degrees.
 
-**Task 2.5** (0.5 points): Select the appropriate ratio of variables to determine the phase difference $\delta$ and describe the method.
+**Task 2.5** (0.5 points): Choose the appropriate relationship between the variables to determine the phase difference $\delta$, and describe the method.
 
-**Compito 2.6** (3.25 punti totali): 
-- (1.0 pt) Complete Table II with the values of the selected variables, using the correct angles $\theta$, and draw the graph on millimeter paper.
-- (1.75 pt) Develops data analysis to obtain the $\delta$ measurement with uncertainties; reports the formulas used and graphic analysis.
-- (0.5 pt) Calculates the value of $\delta$ in radiants with its uncertainty, in the range $[0, 2\pi)$.
+**Task 2.6** (3.25 total points): - (1.0 pt) Complete Table II with the chosen variable values, using the correct angles $\theta$, and draw the graph on graph paper. - (1.75 pt) Carry out the data analysis to obtain the measured value of $\delta$ along with its uncertainties; report the formulas used and the graphical analysis. - (0.5 pt) Calculate the value of $\delta$ in radians together with its uncertainty, within the interval $[0, 2\pi)$.
 
-**Compito 2.7** (1.0 punto): Calcola la birifrangenza $|\Delta n|$. Note that adding $2\pi N$ ($N$ whole) to $\delta$ or changing the $\delta$ sign does not change the intensities but changes $|\Delta n|$. Use the report:
-$$|\Delta n| = \frac{\lambda \delta}{2\pi L}$$
-where the value of $L$ (in micrometres) is written on the mica-containing cylinder (uncertainty $\Delta L = 1\,\mu\text{m}$). For $\lambda$ use the value found in Problem 1 or the mean value between $620\,\text{nm}$ and $750\,\text{nm}$ (red band).
+**Task 2.7** (1.0 point): Calculate the birefringence $|\Delta n|$. Note that adding $2\pi N$ (an integer $N$) to $\delta$ or changing the sign of $\delta$ does not alter the intensities but does change $|\Delta n|$. Use the relation: $$|\Delta n| = \frac{\lambda \delta}{2\pi L}$$, where the value of $L$ (in micrometres) is written on the cylinder containing the mica (uncertainty $\Delta L = 1\,\mu\text{m}$). For $\lambda$, use the value found in Problem 1 or the average value between $620\,\text{nm}$ and $750\,\text{nm}$ (red band).
 
 **Topic:** [[Wave Optics]], [[Electromagnetism]]
 **Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]

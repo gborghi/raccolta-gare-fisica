@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Brasile 2024 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni,object/rope-string"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Brasile 2024 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni,object/rope-string,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -34,19 +34,14 @@ a onda sonora produzida. É correto afirmar que:
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
 **Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-- Quesito 1. Una corda di chitarra è affine girando la corrispondente targa situata nella
-la testa del violino che modifica la tensione della corda. Considera che inizialmente la corda di un
-il violino è leggermente distaccato e quando si suona il suo primo armonico di lunghezza di
-L'onda $\lambda_{c,0}$ produce onde sonore di lunghezza d'onda $\lambda_{s,0}$. Girando la tarata in modo da
-aumentare la tensione della corda queste dimensioni diventano: $\lambda_c$ per l'onda della corda e $\lambda_s$ per
-l'onda sonora prodotta. È corretto affermare che:
+Domanda 1. Una corda di chitarra viene accordata girando la relativa meccanica di accordatura situata sulla paletta, il che modifica la tensione della corda. Si consideri che inizialmente la corda di una chitarra è leggermente scordata e, quando viene suonata, il suo primo armonico di lunghezza d'onda $\lambda_{c,0}$ produce onde sonore di lunghezza d'onda $\lambda_{s,0}$. Girando la meccanica di accordatura in modo da aumentare la tensione della corda, queste grandezze diventano: $\lambda_c$ per l'onda sulla corda e $\lambda_s$ per l'onda sonora prodotta. È corretto affermare che:
 - **A.** $\lambda_c = \lambda_{c,0}$ e $\lambda_s > \lambda_{s,0}$.
 - **B.** $\lambda_c = \lambda_{c,0}$ e $\lambda_s < \lambda_{s,0}$.
 - **C.** $\lambda_c = \lambda_{c,0}$ e $\lambda_s = \lambda_{s,0}$.
@@ -56,17 +51,13 @@ l'onda sonora prodotta. È corretto affermare che:
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
+**Risposta:** **B**
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question number one. A guitar string is tuned by rotating the corresponding track located on the
-the head of the guitar which changes the tension of the string. Consider that initially the rope of a
-The guitar is slightly off-key and when you play your first harmonica of length
-The $\lambda_{c,0}$ wave produces sound waves of $\lambda_{s,0}$ wavelength. Turning the tractor in the shape of
-increase the tension on the rope these quantities are changed to: $\lambda_c$ for the wave on the rope and $\lambda_s$ for
-the sound wave produced. It is correct to state that:
+Question 1. A guitar string is tuned by turning the corresponding tuning peg located on the guitar's headstock, which changes the string's tension. Suppose that initially a guitar string is slightly out of tune and that, when plucked, its first harmonic with wavelength $\lambda_{c,0}$ produces sound waves with wavelength $\lambda_{s,0}$. By turning the tuning peg so as to increase the string's tension, these quantities become: $\lambda_c$ for the wave on the string and $\lambda_s$ for the sound wave produced. It is correct to state that:
 - **A.** $\lambda_c = \lambda_{c,0}$ e $\lambda_s > \lambda_{s,0}$.
 - **B.** $\lambda_c = \lambda_{c,0}$ e $\lambda_s < \lambda_{s,0}$.
 - **C.** $\lambda_c = \lambda_{c,0}$ e $\lambda_s = \lambda_{s,0}$.
@@ -76,12 +67,13 @@ the sound wave produced. It is correct to state that:
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
+**Answer:** **B**
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Brasile 2024 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Brasile 2024 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni,topic/newtonian-mechanics,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -109,13 +101,7 @@ quando o lápis se encontra em equilíbrio estático é:
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quesito 2.
-Un matita è appoggiato sulla superficie rugosa di un tavolo, come mostrato in figura
-- Al fianco. La freccia verticale rappresenta la forza gravitazionale applicata al centro del matita e la forza esterna applicata da una persona.
-all'estremità superiore della matita. Le figure di seguito rappresentano possibili
-diagrama di corpo libero (DCL) della matita, in cui la freccia nera rappresenta
-la forza $\vec{F}_m$ applicata dal tavolo alla matita. La figura che meglio rappresenta $\vec{F}_m$
-quando il matita è in equilibrio statico:
+Domanda 2. Una matita è appoggiata sulla superficie ruvida di un tavolo, come mostrato nella figura accanto. La freccia verticale rappresenta la forza gravitazionale applicata al baricentro della matita, mentre quella orizzontale rappresenta una forza esterna applicata da una persona all'estremità superiore della matita. Le figure sottostanti rappresentano possibili diagrammi del corpo libero (DCL) della matita, nei quali la freccia nera rappresenta la forza $\vec{F}_m$ che il tavolo applica sulla matita. La figura che rappresenta meglio $\vec{F}_m$ quando la matita è in equilibrio statico è:
 (a)
 (b)
 (c)
@@ -130,13 +116,7 @@ quando il matita è in equilibrio statico:
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question two.
-A pencil is supported on the rough surface of a table, as shown in Figure
-Right next to me. The vertical arrow represents the gravitational force applied to the center of the pencil and the horizontal an external force applied by a person.
-on the top end of the pencil. The figures below represent possible
-free-body diagram (DCL) of the pencil, in which the black arrow represents
-the $\vec{F}_m$ force applied to the pencil by the table. The figure that best represents $\vec{F}_m$
-When the pencil is in static equilibrium it is:
+Question 2. A pencil is resting on the rough surface of a table, as shown in the figure beside. The vertical arrow represents the gravitational force acting on the center of mass of the pencil, and the horizontal arrow represents an external force applied by a person at the upper end of the pencil. The figures below show possible free-body diagrams (FBD) of the pencil, in which the black arrow represents the force $\vec{F}_m$ that the table exerts on the pencil. The figure that best represents $\vec{F}_m$ when the pencil is in static equilibrium is:
 (a)
 (b)
 (c)
@@ -151,7 +131,7 @@ When the pencil is in static equilibrium it is:
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Brasile 2024 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Brasile 2024 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -177,10 +157,7 @@ depois de ter atingido os lados. A velocidade da onda, em m/s, é aproximadament
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 3. Uma pessoa lança uma pedra em uma piscina quadrada de lado $L = 6{,}00\ \text{m}$ com
-acqua inizialmente tranquilla. La pietra cade verticalmente nel centro della piscina e provoca un
-onde circolari che si diffondono sulla superficie dell'acqua. L'onda raggiunge i vertici della piscina in 0,5 secondi
-dopo aver colpito i lati. La velocità d'onda, in m/s, è approssimativamente:
+Domanda 3. Una persona lancia una pietra in una piscina quadrata di lato $L = 6{,}00\ \text{m}$, con acqua inizialmente calma. La pietra cade verticalmente al centro della piscina e genera un'onda circolare che si propaga sulla superficie dell'acqua. L'onda raggiunge i vertici della piscina 0,5 s dopo aver raggiunto i lati. La velocità dell'onda, in m/s, è approssimativamente:
 - **A.** 1,2
 - **B.** 2,0
 - **C.** 2,4
@@ -192,13 +169,11 @@ dopo aver colpito i lati. La velocità d'onda, in m/s, è approssimativamente:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question three. Uma pessoa lança uma pedra em uma piscina quadrada de lado $L = 6{,}00\ \text{m}$ com
-Initially calm water. The stone falls vertically in the center of the pool and causes a
-a circular wave that spreads over the surface of the water. The wave reaches the peaks of the pool 0.5 s
-After you hit the sides. The speed of the wave in m/s is approximately:
+Question 3. A person throws a stone into a square pool with side $L = 6{,}00\ \text{m}$, where the water is initially still. The stone falls vertically to the center of the pool and creates a circular wave that propagates across the water surface. The wave reaches the corners of the pool 0.5 s after it reaches the sides. The speed of the wave, in m/s, is approximately:
 - **A.** 1,2
 - **B.** 2,0
 - **C.** 2,4
@@ -210,10 +185,11 @@ After you hit the sides. The speed of the wave in m/s is approximately:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
+**Answer:** **C**
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Brasile 2024 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Brasile 2024 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -242,13 +218,7 @@ O número da figura que melhor representa o feixe transmitido pelo conjunto de p
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quattro. La prima figura a sinistra rappresenta un insieme di tre placche polarizzanti.
-in cui le linee gialle indicano la direzione di polarizzazione. La scheda B (direzione di polarizzazione $45^\circ$ con la orizzontale) è posizionata tra le schede A (polarizzazione orizzontale) e C
-(polarizzazione verticale). Considera che un fascio di luce non polarizzata incide perpendicolare
-sulla serie di targhe. Le regioni diverse del gruppo possono trasmettere luce con intensità
-$I$ diversi che, nelle figure numerate da 1 a 5, sono associati a diversi toni di grigio:
-$I_\text{branco} > I_\text{cinza claro} > I_\text{cinza escuro} > I_\text{preto} = 0$.
-Il numero della figura che meglio rappresenta il fascio trasmesso dal set di schede polarizzanti è:
+Domanda 4. La prima figura a sinistra rappresenta un insieme di tre lastre polarizzatrici, in cui le linee gialle indicano la direzione di polarizzazione. La lastra B (direzione di polarizzazione $45^\circ$ rispetto all'orizzontale) è posizionata tra le lastre A (polarizzazione orizzontale) e C (polarizzazione verticale). Si consideri che un fascio di luce non polarizzata incida perpendicolarmente sull'insieme delle lastre. Regioni diverse dell'insieme possono trasmettere la luce con intensità $I$ diverse che, nelle figure numerate da 1 a 5, sono associate a diverse tonalità di grigio: $I_\text{branco} > I_\text{cinza claro} > I_\text{cinza escuro} > I_\text{preto} = 0$. Il numero della figura che rappresenta meglio il fascio trasmesso dall'insieme delle lastre polarizzatrici è:
 - **A.** 1
 - **B.** 2
 - **C.** 3
@@ -260,16 +230,11 @@ Il numero della figura che meglio rappresenta il fascio trasmesso dal set di sch
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
+**Risposta:** **B**
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question four. The first figure on the left represents a set of three polarizing plates,
-where the yellow lines indicate the direction of polarization. Plate B (polarization direction $45^\circ$ with horizontal) is positioned between plates A (horizontal polarization) and C
-(vertical polarization) Consider that a beam of unpolarized light incides perpendicularly
-in the set of plates. Different regions of the set can transmit light with intensities
-$I$ different which, in figures numbered 1 to 5, are associated with different shades of grey:
-$I_\text{branco} > I_\text{cinza claro} > I_\text{cinza escuro} > I_\text{preto} = 0$.
-The number of the figure best representing the beam transmitted by the set of polarizing plates is:
+Question 4. The first figure on the left shows a set of three polarizing plates, in which the yellow lines indicate the direction of polarization. Plate B (polarization direction $45^\circ$ with the horizontal) is positioned between plates A (horizontal polarization) and C (vertical polarization). Suppose an unpolarized light beam strikes the set of plates perpendicularly. Different regions of the set may transmit the light with different intensities $I$, which, in the figures numbered from 1 to 5, are associated with different shades of gray: $I_\text{branco} > I_\text{cinza claro} > I_\text{cinza escuro} > I_\text{preto} = 0$. The number of the figure that best represents the beam transmitted by the set of polarizing plates is:
 - **A.** 1
 - **B.** 2
 - **C.** 3
@@ -281,10 +246,11 @@ The number of the figure best representing the beam transmitted by the set of po
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
+**Answer:** **B**
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Brasile 2024 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni,object/gas"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Brasile 2024 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni,object/gas,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -325,6 +291,7 @@ Se si effettua un'espansione adiabatica quasi statica, è corretto affermare che
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
+**Risposta:** **E**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -343,10 +310,11 @@ When performing an almost static adiabatic expansion, it is correct to state tha
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
+**Answer:** **E**
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Brasile 2024 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Brasile 2024 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni,topic/special-relativity,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -383,6 +351,7 @@ Quesito 6. Qualche affermazione sulla velocità di diffusione della luce nel vuo
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
+**Risposta:** **E**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -399,10 +368,11 @@ Is that right?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
+**Answer:** **E**
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Brasile 2024 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni,object/resistor,object/switch"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="Brasile 2024 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni,object/resistor,object/switch,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -443,28 +413,27 @@ la chiave S, è corretto affermare che:
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Resistor (object)|Resistor]], [[Switch (object)|Switch]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
+**Risposta:** **D**
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question seven.
-The three resistors, A, B and C, of the circuit
-The resistance shown in the figure is the same. The power dissipation in resistors A and B shall be $P_A$ and $P_B$ respectively. When closing
-the key S, it is correct to state that:
-- **A** $P_A$ decreases, $P_B$ decreases.
-- **B** $P_A$ increases, $P_B$ increases.
-- **C** $P_A$ increases, $P_B$ decreases and $P_A + P_B$ decreases.
-- **D** $P_A$ increases, $P_B$ decreases and $P_A + P_B$ increases.
-- **E.** $P_A$ decreases, $P_B$ increases and $P_A + P_B$ remains constant.
+Question 7. The three resistors, A, B, and C, in the circuit shown in the figure have the same resistance. Let $P_A$ and $P_B$ be the powers dissipated in resistors A and B, respectively. When switch S is closed, it is correct to state that:
+- **A.** $P_A$ decreases, $P_B$ decreases.
+- **B.** $P_A$ increases, $P_B$ increases.
+- **C.** $P_A$ increases, $P_B$ decreases, and $P_A + P_B$ decreases.
+- **D.** $P_A$ increases, $P_B$ decreases, and $P_A + P_B$ increases.
+- **E.** $P_A$ decreases, $P_B$ increases, and $P_A + P_B$ remains constant.
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Resistor (object)|Resistor]], [[Switch (object)|Switch]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
+**Answer:** **D**
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="Brasile 2024 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="Brasile 2024 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -490,10 +459,7 @@ aceleração $a$ da partícula são:
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 8. In un esperimento di fisica, un gruppo di studenti ha mostrato che l'equazione
-l'orario di una particella in movimento reticolare uniformemente variabile può essere scritto in
-forma $x(t) = 10(3t - 5)(2t - 1)$, con $x$ in cm e $t$ in s. I valori di velocità iniziale $v_0$ e di
-l'accelerazione $a$ della particella sono:
+Domanda 8. In un esperimento di fisica, un gruppo di studenti ha dimostrato che l'equazione oraria di una particella in moto rettilineo uniformemente variato può essere scritta nella forma $x(t) = 10(3t - 5)(2t - 1)$, con $x$ in cm e $t$ in s. I valori della velocità iniziale $v_0$ e dell'accelerazione $a$ della particella sono:
 - **A.** $v_0 = -130$ cm/s e $a = 60\ \text{cm/s}^2$.
 - **B.** $v_0 = -130$ cm/s e $a = 120\ \text{cm/s}^2$.
 - **C.** $v_0 = 10$ cm/s e $a = 6\ \text{cm/s}^2$.
@@ -505,28 +471,27 @@ l'accelerazione $a$ della particella sono:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
+**Risposta:** **B**
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question eight. In a physics experiment, a group of students showed that the equation
-The time of a uniformly varying reticle-moving particle can be written in
-Form $x(t) = 10(3t - 5)(2t - 1)$, with $x$ in cm and $t$ in s. The values of the initial speed $v_0$ and the
-The acceleration $a$ of the particle is:
-- **A.** $v_0 = -130$ cm/s e $a = 60\ \text{cm/s}^2$.
-- **B.** $v_0 = -130$ cm/s e $a = 120\ \text{cm/s}^2$.
-- **C.** $v_0 = 10$ cm/s e $a = 6\ \text{cm/s}^2$.
-- **D.** $v_0 = 50$ cm/s e $a = 60\ \text{cm/s}^2$.
-- **E.** $v_0 = 50$ cm/s e $a = 120\ \text{cm/s}^2$.
+Question 8. In a physics experiment, a group of students showed that the equation of motion for a particle undergoing uniformly varied rectilinear motion can be written in the form $x(t) = 10(3t - 5)(2t - 1)$, with $x$ in cm and $t$ in s. The values of the initial velocity $v_0$ and the acceleration $a$ of the particle are:
+- **A.** $v_0 = -130$ cm/s and $a = 60\ \text{cm/s}^2$.
+- **B.** $v_0 = -130$ cm/s and $a = 120\ \text{cm/s}^2$.
+- **C.** $v_0 = 10$ cm/s and $a = 6\ \text{cm/s}^2$.
+- **D.** $v_0 = 50$ cm/s and $a = 60\ \text{cm/s}^2$.
+- **E.** $v_0 = 50$ cm/s and $a = 120\ \text{cm/s}^2$.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
+**Answer:** **B**
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="Brasile 2024 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni,object/spring,object/coil"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="Brasile 2024 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni,object/spring,object/coil,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -565,6 +530,7 @@ la preponderanza combinata di queste interazioni tra le spirali produce:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Spring (object)|Spring]], [[Coil (object)|Coil]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
+**Risposta:** **A**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -582,10 +548,11 @@ The combined predominant of these interactions between the spindles produces:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Spring (object)|Spring]], [[Coil (object)|Coil]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
+**Answer:** **A**
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="Brasile 2024 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="Brasile 2024 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -624,12 +591,11 @@ Quessione 10. Una barca parte da un molo e naviga 2 km verso est, poi 4 km verso
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question number ten. A boat part of a dockyard and sails two kilometers east, then four kilometers to
-North, then five kilometers west. What distance, in km, is it from
-Docking room?
+Question 10. A motorboat departs from a dock and travels 2 km east, then 4 km north, then 5 km west. Approximately how many kilometers is it from the dock?
 - **A.** 3
 - **B.** 4
 - **C.** 5
@@ -641,10 +607,11 @@ Docking room?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
+**Answer:** **C**
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="Brasile 2024 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni,object/cylinder,object/point-charge"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="Brasile 2024 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni,object/cylinder,object/point-charge,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -678,24 +645,16 @@ região periférica de carga negativa $-|q_i|$.
 
 <div class="qlang-split" data-lang="it"></div>
 
-- Quesito 11.
-La figura, fuori scala, mostra un cilindro metallico di
-radius $R$ e spessore $h < R$ inizialmente scaricato. Nota
-che il piano $xy$ del sistema di coordinate adottato contiene la superficie $S$ della parte superiore del cilindro e che l'asse $z$ coincida
-con l'asse del cilindro. Considera che un carico punteforme negativo $q_1 < 0$ sia fissato a un punto sul
-L'asse $z$ vicino a $S$. Se $\sigma = \sigma(r)$ la densità superficiale di carico indotto (carico indotto per unità di
-area) in $S$. Per quanto riguarda la funzione $\sigma(r)$ è corretto affermare che:
-- **A.** $\sigma(r) = 0$. Non si verifica carico indotto a $S$.
-- **B.** $\sigma(r) = -|q_i|/(\pi R^2)$. La carica totale indotta negativa $-|q_i|$ è distribuita uniformemente in
+Domanda 11. La figura, non in scala, mostra un cilindro metallico di raggio $R$ e spessore $h < R$ inizialmente scarico. Si noti che il piano $xy$ del sistema di coordinate adottato contiene la superficie $S$ della sommità del cilindro e l'asse $z$ coincide con l'asse del cilindro. Si consideri che una carica puntiforme negativa $q_1 < 0$ è fissata in un punto sull'asse $z$ vicino a $S$. Sia $\sigma = \sigma(r)$ la densità superficiale di carica indotta (carica indotta per unità di area) in $S$. Riguardo alla funzione $\sigma(r)$, è corretto affermare che:
+- **A.** $\sigma(r) = 0$. Non c'è carica indotta in $S$.
+- **B.** $\sigma(r) = -|q_i|/(\pi R^2)$. La carica totale indotta negativa $-|q_i|$ si distribuisce uniformemente in
 $S$.
-(c) $\sigma(r) = +|q_i|/(\pi R^2)$. La carica totale indotta positiva $+|q_i|$ è distribuita uniformemente in
+(c) $\sigma(r) = +|q_i|/(\pi R^2)$. La carica totale indotta positiva $+|q_i|$ si distribuisce uniformemente in
 $S$.
-(d) $\sigma(r)$ è una funzione positiva e decrescente di $r$. La carica totale indotta positiva $+|q_i|$ se
-distribuisce in modo non uniforme in $S$. È più concentrata nella regione centrale che nella regione di
-- La periferia.
-(e) $\sigma(r \approx 0) > 0$ e $\sigma(r \approx R) < 0$. La carica totale indotta in $S$ è zero e $\sigma(r)$ è una funzione
-non uniforme che cambia segnale. La regione centrale è indotta da carico positivo $|q_i|$ e la regione centrale è indotta da
-la regione periferica di carico negativo $-|q_i|$.
+(d) $\sigma(r)$ è una funzione positiva e decrescente di $r$. La carica totale indotta positiva $+|q_i|$ si
+Si distribuisce in modo non uniforme in $S$. È più concentrata nella regione centrale che in quella periferica.
+(e) $\sigma(r \approx 0) > 0$ e $\sigma(r \approx R) < 0$. Il carico totale indotto in $S$ è nullo e $\sigma(r)$ è una funzione
+Non uniforme e di segno alternato. Nella regione centrale si ha l'induzione di carica positiva $|q_i|$, mentre nella regione periferica si ha l'induzione di carica negativa $-|q_i|$.
 
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Gauss's Law (metodo)|Gauss's Law]], [[Symmetry Argument (metodo)|Symmetry Argument]]
@@ -705,24 +664,16 @@ la regione periferica di carico negativo $-|q_i|$.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question number 11.
-The figure, out of scale, shows a metallic cylinder of
-radius $R$ and thickness $h < R$ initially unloaded. Note:
-that the $xy$ plane of the adopted coordinate system contains the $S$ surface of the top of the cylinder and the $z$ axis coincides
-with the cylinder axis. Consider that a negative pointing load $q_1 < 0$ is fixed at a point on the
-the $z$ axis near $S$. Seja $\sigma = \sigma(r)$ a densidade superficial de carga induzida (carga induzida por unidade de
-área) em $S$. The function $\sigma(r)$ is correct to state that:
-- **A.** $\sigma(r) = 0$. There is no induced load at $S$.
-- **B.** $\sigma(r) = -|q_i|/(\pi R^2)$. The total negative induced load $-|q_i|$ is evenly distributed over
+Question 11. The figure, not to scale, shows a metallic cylinder with radius $R$ and initial thickness $h < R$, initially uncharged. Note that the plane $xy$ of the chosen coordinate system contains the surface $S$ of the top of the cylinder, and the axis $z$ coincides with the cylinder's axis. Consider that a negative point charge $q_1 < 0$ is fixed at a point on the axis $z$ near $S$. Let $\sigma = \sigma(r)$ be the induced surface charge density (induced charge per unit area) at $S$. Regarding the function $\sigma(r)$, it is correct to state that:
+- **A.** $\sigma(r) = 0$. There is no induced charge in $S$.
+- **B.** $\sigma(r) = -|q_i|/(\pi R^2)$. The total induced negative charge $-|q_i|$ is distributed uniformly over
 $S$.
-(c) $\sigma(r) = +|q_i|/(\pi R^2)$. The positive total induced load $+|q_i|$ is evenly distributed over
+(c) $\sigma(r) = +|q_i|/(\pi R^2)$. The total positive induced charge $+|q_i|$ is distributed uniformly over
 $S$.
-(d) $\sigma(r)$ is a positive and decreasing function of $r$. The positive total induced load $+|q_i|$ if
-Distribute unevenly in $S$. It's more concentrated in the central region than in the
-The periphery.
-(e) $\sigma(r \approx 0) > 0$ e $\sigma(r \approx R) < 0$. The total induced load in $S$ is zero and $\sigma(r)$ is a function
-Not uniforms that switch signals. In the central region there is positive charge induction $|q_i|$ and in the
-região periférica de carga negativa $-|q_i|$.
+(d) $\sigma(r)$ is a positive and decreasing function of $r$. The total positive induced charge $+|q_i|$ se
+It is distributed non-uniformly in $S$. It is more concentrated in the central region than in the peripheral region.
+(e) $\sigma(r \approx 0) > 0$ and $\sigma(r \approx R) < 0$. The total charge induced in $S$ is zero, and $\sigma(r)$ is a function
+Non-uniform and sign-changing. In the central region, positive charge $|q_i|$ is induced, and in the peripheral region, negative charge $-|q_i|$ is induced.
 
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Gauss's Law (metodo)|Gauss's Law]], [[Symmetry Argument (metodo)|Symmetry Argument]]
@@ -732,7 +683,7 @@ região periférica de carga negativa $-|q_i|$.
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="Brasile 2024 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni,object/ball"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="Brasile 2024 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni,object/ball,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -765,17 +716,7 @@ da bola que colide com o caibro?
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 12. Una persona lancia un pallone di gomma verticalmente su un
-zona in cui è presente un pergolato (coperta decorativa scaricabile, tranne per la presenza di caprioli)
-(di cui sopra: I lanci sono fatti con la stessa altezza e velocità iniziali, ma a partire da
-di posizioni orizzontali diverse. Quindi, mentre sali, la bolla può o non colpirsi con un caibro
-del pergolato. Quando non si colpisce, il movimento è identico a quello di un lancio verticale e la
-la palla raggiunge un'altezza massima $h$ che è doppia rispetto alla altezza del pergolato. Quando colpisce, la palla
-mantenere la velocità e invertire il senso di movimento (la velocità di scambio del segnale). Le figure
-Qui sotto sono grafici della posizione verticale della palla in funzione del tempo. La curva tracciata
-in ciascuna figura corrisponde al caso in cui non vi sia collisione.
-Qual è il numero della figura che presenta, in linea solida, correttamente il grafico di movimento
-della palla che colpisce il capro?
+Domanda 12. Una persona lancia verticalmente verso l'alto una pallina di gomma in una zona in cui c'è un pergolato (una copertura decorativa a giorno, salvo la presenza di travi orizzontali). I lanci vengono effettuati con la stessa altezza e la stessa velocità iniziale, ma partendo da posizioni orizzontali diverse. Pertanto, durante la salita, la pallina può collidere oppure no con una trave del pergolato. Quando non collide, il moto è identico a quello di un lancio verticale e la palla raggiunge un'altezza massima $h$ pari al doppio dell'altezza del pergolato. Quando collide, la palla conserva la rapidità e inverte il verso del moto (la velocità cambia segno). Le figure sottostanti mostrano i grafici della posizione verticale della pallina in funzione del tempo. La curva tratteggiata in ciascuna figura corrisponde al caso in cui non c'è collisione. Qual è il numero della figura che presenta, con una linea continua, correttamente il grafico del moto della palla che collide con la trave?
 - **A.** 1
 - **B.** 2
 - **C.** 3
@@ -787,20 +728,11 @@ della palla che colpisce il capro?
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
+**Risposta:** **E**
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 12 A person throws a rubber ball vertically up on a
-region where there is a pergolat (leaked decorative cover except for the presence of cavities)
-(including horizontal) The launches are made at the same initial height and speed, but from
-of different horizontal positions. So, as you climb up, the ball may or may not collide with a caibro.
-The pergolas. When not colliding, the motion is identical to that of a vertical launch and the
-The ball reaches a maximum height $h$ which is twice the height of the pergolade. When it collides, the ball
-maintains speed and reverses direction of movement (signal exchange speed). The figures
-Below are graphs of the vertical position of the ball according to the time. The curve drawn
-in each figure corresponds to the case where there is no collision.
-What is the figure number that correctly shows the motion graph in a solid line
-The ball that hits the head?
+Question 12. A person throws a small rubber ball vertically upward in an area where there is a pergola (a decorative openwork roof except for the presence of horizontal purlins). The throws are made with the same initial height and initial speed but from different horizontal positions. Therefore, as it rises, the ball may or may not collide with a purlin of the pergola. When it does not collide, the motion is identical to that of a vertical throw, and the ball reaches a maximum height $h$ that is twice the height of the pergola. When it does collide, the ball retains its speed and reverses the direction of its motion (the velocity changes sign). The figures below show graphs of the ball's vertical position as a function of time. The dashed curve in each figure corresponds to the case where there is no collision. Which figure number shows, with a solid line, the correct graph of the motion of the ball that collides with the purlin?
 - **A.** 1
 - **B.** 2
 - **C.** 3
@@ -812,10 +744,11 @@ The ball that hits the head?
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
+**Answer:** **E**
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="Brasile 2024 — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni,object/tank-container"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="Brasile 2024 — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni,object/tank-container,topic/newtonian-mechanics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -839,60 +772,46 @@ ambiente no qual as fotos foram tiradas?
 **Topic:** [[Newtonian Mechanics]], [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
 **Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 13.
-Un bicchiere parzialmente pieno di acqua e colorante
-può essere usato come un prumo rudimentare. Guardando il livello dell'acqua, con la bottiglia a riposo,
-si può determinare la direzione verticale. Le figure del
-Il lato mostra foto che sono state prese dalla bottiglia
-a riposo in posizioni diverse. - Le foto
-Le frecce sono state sovrapposte. Quali delle frecce indicano:
-Approximativamente, la direzione verticale e sopra il
-ambiente in cui le foto sono state scattate?
-- **A** solo 2 e 4.
-- **B** solo 2 e 5.
+Domanda 13. Una bottiglia parzialmente piena d'acqua e colorante può essere usata come piombino rudimentale. Osservando il livello dell'acqua, con la bottiglia a riposo, si può determinare la direzione verticale. Le figure accanto mostrano fotografie scattate della bottiglia a riposo in posizioni diverse. Sulle fotografie sono state sovrapposte delle frecce. Quali delle frecce indicano, approssimativamente, la direzione verticale e verso l'alto dell'ambiente in cui sono state scattate le fotografie?
+- **A.** solo 2 e 4.
+- **B.** solo 2 e 5.
 - **C.** solo 3 e 4.
-- **D** solo 12 e 3.
+- **D.** solo 1, 2 e 3.
 - **E.** solo 1, 3 e 4.
 
 **Topic:** [[Newtonian Mechanics]], [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
+**Risposta:** **E**
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question number 13.
-A bottle partially filled with water and dye
-It can be used as a rudimentary plum. Looking at the water level, with the bottle at rest,
-the vertical direction can be determined. The figures in the
-Side shows pictures that were taken from the bottle
-resting in different positions. About the photos
-They've overlaid arrows. Which arrows indicate,
-approximately the vertical direction and up the
-the environment in which the photos were taken?
-- **A** only 2 and 4.
-- **B** only 2 and 5.
-- **C** only 3 and 4.
-- **D** only 12 and 3.
-- **E** only 1, 3 and 4.
+Question 13. A bottle partially filled with water and dye can be used as a rudimentary plumb line. By observing the water level when the bottle is at rest, one can determine the vertical direction. The figures alongside show photographs taken of the bottle at rest in different positions. Arrows have been superimposed on the photographs. Which of the arrows approximately indicate the vertical direction and the upward direction in the environment in which the photographs were taken?
+- **A.** only 2 and 4.
+- **B.** only 2 and 5.
+- **C.** only 3 and 4.
+- **D.** only 1, 2, and 3.
+- **E.** only 1, 3, and 4.
 
 **Topic:** [[Newtonian Mechanics]], [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
+**Answer:** **E**
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="Brasile 2024 — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni,object/rope-string"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="Brasile 2024 — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni,object/rope-string,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -919,24 +838,13 @@ vermelha na primeira figura de cada alternativa mostra a perturbação inicial.)
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Superposition Principle (metodo)|Superposition Principle]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quattro.
-Un filo ideale è tenso orizzontalmente tra una
-parete e un asse verticale.
-Una delle sue estremità
-è fissata al muro e l'altra è attaccata ad un anello che
-può muoversi lungo l'asse verticale. In istante $t_0$
-si disturba il filo, distortendone la regione centrale in base a
-mostra la figura fuori scala. Sono rispettivamente:
-$t_1 > t_0$ e $t_2 > t_1$ i momenti prima e immediatamente dopo
-Le prime riflessioni dei polsi formati.
-Qual è l'alternativa che rappresenta correttamente il filo in $t_1$ e $t_2$? (Linea puntata)
-il colore rosso nella prima figura di ogni alternativa mostra la perturbazione iniziale.)
+Domanda 14. Un filo ideale è teso orizzontalmente tra un muro e un asse verticale. Una delle sue estremità è fissata al muro e l'altra è collegata a un anello che può muoversi lungo l'asse verticale. Nel istante $t_0$ si perturba il filo deformando la sua regione centrale come mostrato nella figura non in scala. Siano, rispettivamente, $t_1 > t_0$ e $t_2 > t_1$ gli istanti prima e immediatamente dopo le prime riflessioni degli impulsi formatisi. Quale opzione rappresenta correttamente il filo negli istanti $t_1$ e $t_2$? (La linea tratteggiata rossa nella prima figura di ciascuna opzione mostra la perturbazione iniziale.)
 (a)
 (b)
 (c)
@@ -946,23 +854,12 @@ il colore rosso nella prima figura di ogni alternativa mostra la perturbazione i
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Superposition Principle (metodo)|Superposition Principle]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question number fourteen.
-An ideal wire is tense horizontally between a
-wall and a vertical axis.
-One of its ends
-It 's attached to the wall and the other one 's attached to a ring that
-It can move along the vertical axis. In the instant $t_0$
-The wire is disturbed by deforming its central region according to the following:
-It shows the figure off scale. They are, respectively,
-$t_1 > t_0$ and $t_2 > t_1$ the moments before and immediately after
-The first reflexes of the formed wrists.
-What is the correct alternative to the thread in $t_1$ and $t_2$? (The dotted line is
-Red in the first figure of each alternative shows the initial disturbance.)
+Question 14. An ideal string is stretched horizontally between a wall and a vertical axis. One of its ends is fixed to the wall, and the other is attached to a ring that can move along the vertical axis. At time $t_0$, the string is disturbed by deforming its central region as shown in the not-to-scale figure. Let $t_1 > t_0$ and $t_2 > t_1$ be, respectively, the instants before and immediately after the first reflections of the pulses that are formed. Which option correctly represents the string at times $t_1$ and $t_2$? (The red dashed line in the first figure of each option shows the initial disturbance.)
 (a)
 (b)
 (c)
@@ -972,12 +869,12 @@ Red in the first figure of each alternative shows the initial disturbance.)
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Superposition Principle (metodo)|Superposition Principle]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="Brasile 2024 — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni,object/heat-engine,object/resistor"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="Brasile 2024 — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni,object/heat-engine,object/resistor,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1006,13 +903,7 @@ Considerando que os dispositivos operam idealmente, é correto afirmar que:
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quesito 15. Un ambiente di una casa può essere riscaldato da un condizionatore in ciclo
-caldo o un serra elettrico. Il principio di funzionamento della serra è l'effetto Joule presente
-nei resistori elettrici che trasformano l'energia elettrica in calore. Il condizionatore d'aria nel ciclo
-il caldo è una specie di macchina termico. Considerare il coefficiente di prestazione $C = Q/E$, dove
-$Q$ è il calore che riscalda l'ambiente e $E$ l'energia consumata dal dispositivo. Se, $C_e$ e
-$C_{ac}$, rispettivamente, i loro valori per il serbatoio elettrico e l'aria condizionata nel ciclo caldo.
-Considerando che i dispositivi funzionano perfettamente, è corretto affermare che:
+Domanda 15. Un ambiente di una casa può essere riscaldato da un condizionatore in ciclo di riscaldamento o da una stufa elettrica. Il principio di funzionamento della stufa è l'effetto Joule presente nelle resistenze elettriche, le quali trasformano l'energia elettrica in calore. Il condizionatore in ciclo di riscaldamento è un tipo di macchina termica. Si consideri il coefficiente di prestazione $C = Q/E$, dove $Q$ è il calore che riscalda l'ambiente e $E$ è l'energia consumata dal dispositivo. Siano $C_e$ e $C_{ac}$, rispettivamente, i valori di tale coefficiente per la stufa elettrica e per il condizionatore in ciclo di riscaldamento. Considerando che i dispositivi operano in modo ideale, è corretto affermare che:
 - **A.** $C_e = C_{ac} = 1$.
 - **B.** $C_e = C_{ac} \approx 4{,}2$.
 - **C.** $C_e = 1$ e $C_{ac} < 1$.
@@ -1024,16 +915,11 @@ Considerando che i dispositivi funzionano perfettamente, è corretto affermare c
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Heat Engine (object)|Heat Engine]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
+**Risposta:** **D**
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question number 15. A home's environment can be heated by an air conditioner in the cycle
-hot or an electric greenhouse. The principle of operation of the greenhouse is the Joule effect present
-in electrical resistors that convert electrical energy into heat. The air conditioning in the cycle
-hot is a kind of thermal machine. Consider the performance coefficient $C = Q/E$ where
-$Q$ is the heat that warms the environment and $E$ the energy consumed by the device. whether or not $C_e$ and
-$C_{ac}$, respectively, their values for the electrical and air conditioning greenhouse in the hot cycle.
-Whereas the devices operate ideally, it is correct to state that:
+Question 15. A room in a house can be heated by an air conditioner in heating mode or by an electric heater. The heater operates on the Joule effect present in electrical resistors, which convert electrical energy into heat. The air conditioner in heating mode is a type of heat engine. Consider the coefficient of performance $C = Q/E$, where $Q$ is the heat that warms the room and $E$ is the energy consumed by the device. Let $C_e$ and $C_{ac}$ be its values for the electric heater and the air conditioner in heating mode, respectively. Assuming the devices operate ideally, it is correct to state that:
 - **A.** $C_e = C_{ac} = 1$.
 - **B.** $C_e = C_{ac} \approx 4{,}2$.
 - **C.** $C_e = 1$ e $C_{ac} < 1$.
@@ -1045,10 +931,11 @@ Whereas the devices operate ideally, it is correct to state that:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Heat Engine (object)|Heat Engine]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
+**Answer:** **D**
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="Brasile 2024 — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="Brasile 2024 — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1077,16 +964,10 @@ sobre a variação das distâncias $d_1$ e $d_2$:
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quesito 16.
-In un laboratorio di fisica ci sono quattro pezzi di metallo, un pezzo curvo è il formato di una
-lettera C e tre pezzi retti. I pezzi sono posti su una base di ceramica orizzontale in
-configurazione mostrata nella figura. L'insieme viene attentamente portato in un forno e riscaldato
-de $300\ ^\circ\text{C}$.
-Considerando che la dilatazione della ceramica è scarsa rispetto a quella del metallo, è corretto affermare che
-sulla variazione delle distanze $d_1$ e $d_2$:
-- **A** entrambi aumentano.
-- **B** entrambi diminuiscono.
-- **C.** entrambi rimangono costanti.
+Domanda 16. In un laboratorio di fisica ci sono 4 pezzi metallici: un pezzo curvo a forma di lettera C e tre pezzi dritti. I pezzi vengono posti su una base orizzontale di ceramica nella configurazione mostrata nella figura. L'insieme viene portato con cura in un forno e riscaldato da $300\ ^\circ\text{C}$. Considerando che la dilatazione della ceramica è trascurabile rispetto a quella del metallo, è corretto affermare, riguardo alla variazione delle distanze $d_1$ e $d_2$:
+- **A.** entrambe aumentano.
+- **B.** entrambe diminuiscono.
+- **C.** entrambe rimangono costanti.
 - **D.** $d_1$ aumenta e $d_2$ diminuisce.
 - **E.** $d_1$ diminuisce e $d_2$ aumenta.
 
@@ -1095,31 +976,27 @@ sulla variazione delle distanze $d_1$ e $d_2$:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
+**Risposta:** **D**
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 16 is:
-In a physics lab there are four metal pieces, and one piece is curved in the shape of a
-letter C and three straight pieces. The parts are placed on a horizontal ceramic base in the
-configuration as shown in Figure 1. The whole is carefully taken to an oven and heated
-de $300\ ^\circ\text{C}$.
-Since the dilatation of ceramics is negligible compared with that of metal, it is correct to state that the
-on the variation of distances $d_1$ and $d_2$:
-- MSK1/>A both increase.
-- MSK0/>B both decrease.
-- **C.** both remain constant.
-- **D** $d_1$ increases and $d_2$ decreases.
-- **E** $d_1$ decreases and $d_2$ increases.
+Question 16. In a physics laboratory, there are 4 metal pieces: one curved piece shaped like the letter C and three straight pieces. The pieces are placed on a horizontal ceramic base in the configuration shown in the figure. The assembly is carefully placed in an oven and heated from $300\ ^\circ\text{C}$. Assuming that the expansion of the ceramic is negligible compared with that of the metal, it is correct to state regarding the change in the distances $d_1$ and $d_2$:
+- **A.** Both increase.
+- **B.** Both decrease.
+- **C.** Both remain constant.
+- **D.** $d_1$ increases and $d_2$ decreases.
+- **E.** $d_1$ decreases and $d_2$ increases.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
+**Answer:** **D**
 
 
 
-<span class="atom-split" id="q17" data-atom="q17" data-title="Brasile 2024 — Quesito 17" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q17" data-atom="q17" data-title="Brasile 2024 — Quesito 17" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1146,45 +1023,39 @@ Em relação ao instante do início da frenagem é correto afirmar, aproximadame
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 17. Un autista sta guidando su un tratto reticolo di una strada. All'improvviso,
-Quando la macchina è a velocità di 20 m/s, si accorge che la strada è
-completamente bloccato da un albero caduto e spinge i freni con la macchina a 30 metri di fronte
-di lei. Considerare che il frenaggio produce un'accelerazione di intensità costante di $5\ \text{m/s}^2$.
-Per quanto riguarda l'istante di inizio del frenaggio, è corretto affermare, approssimativamente, che:
-- Dopo 1,5 secondi la macchina si è fermata.
-- Dopo 2,0 secondi la macchina si incontra sull'albero.
-- **C** dopo 2,0 secondi la macchina, con una velocità di 10 m/s, si schianta contro l'albero.
-- Dopo 4,0 secondi la macchina si è fermata.
-- Dopo 6,0 secondi la macchina si è fermata.
+Domanda 17. Un automobilista sta guidando in un tratto rettilineo di una strada. All'improvviso, quando l'auto ha una velocità scalare (rapidità) di 20 m/s, si accorge che la strada è completamente bloccata da un albero caduto e preme i freni con l'auto a 30 m di distanza da esso. Si consideri che la frenata produce un'accelerazione di intensità costante pari a $5\ \text{m/s}^2$. Rispetto all'istante in cui inizia la frenata, è corretto affermare, approssimativamente, che:
+- **A.** Dopo 1,5 s, l'auto si ferma.
+- **B.** Dopo 2,0 s, l'auto si ferma andando a sbattere contro l'albero.
+- **C.** Dopo 2,0 s, l'auto, con una velocità di 10 m/s, collide con l'albero.
+- **D.** Dopo 4,0 s, l'auto si ferma.
+- **E.** Dopo 6,0 s, l'auto si ferma.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question number 17. A driver is driving on a straight stretch of a road. All of a sudden,
-When the car is at a climbing speed of 20 m/s, it realizes that the road is
-It's completely blocked by a fallen tree and it's driving the brakes with the car 30 meters ahead.
-- It's her. Consider that the braking produces a constant intensity acceleration of $5\ \text{m/s}^2$.
-In relation to the moment of braking it is correct to state approximately that:
-- After 1.5 seconds the car stopped.
-- After 2.0 seconds the car will be leaning against the tree.
-- After 2.0 seconds the car, at a speed of 10 m/s, collides with the tree.
-- MSK1/ after 4.0 seconds the car stopped.
-- MSK1/ after 6.0 seconds the car stopped.
+Question 17. A driver is driving on a straight section of a road. Suddenly, when the car is traveling at a scalar speed of 20 m/s, the driver realizes that the road is completely blocked by a fallen tree and applies the brakes while the car is 30 m ahead of the tree. Assume that the braking produces a constant-magnitude acceleration of $5\ \text{m/s}^2$. With respect to the instant when braking begins, it is correct to state, approximately, that:
+- **A.** After 1.5 s, the car stops.
+- **B.** After 2.0 s, the car comes to a stop, coming to rest against the tree.
+- **C.** After 2.0 s, the car, traveling at 10 m/s, collides with the tree.
+- **D.** After 4.0 s, the car stops.
+- **E.** After 6.0 s, the car stops.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
+**Answer:** **C**
 
 
 
-<span class="atom-split" id="q18" data-atom="q18" data-title="Brasile 2024 — Quesito 18" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni,object/projectile,object/block"></span>
+<span class="atom-split" id="q18" data-atom="q18" data-title="Brasile 2024 — Quesito 18" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni,object/projectile,object/block,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1215,15 +1086,7 @@ conjunto imediatamente após colisão é:
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 18.
-Un proiettile di massa $m$ viene lanciato contro
-un blocco di massa $M$ che è a riposo
-appoggiato su una superficie orizzontale senza
-- lo scatto. La figura A mostra il proiettile con
-velocità di intensità $V_i$ poco prima
-di raggiungere il blocco. Dopo un colpisso istantaneo, il proiettile si trova nel blocco.
-secondo la figura B. La velocità $V_f$ del
-un'insieme immediatamente dopo il colpiscimento è:
+Domanda 18. Un proiettile di massa $m$ viene sparato contro un blocco di massa $M$ che è in quiete e appoggiato su una superficie orizzontale priva di attrito. La figura A mostra il proiettile con una velocità di intensità $V_i$ poco prima di colpire il blocco. Dopo una collisione istantanea, il proiettile rimane conficcato nel blocco, come mostrato nella figura B. La velocità $V_f$ del sistema immediatamente dopo la collisione è:
 - **A.** $\dfrac{m}{M} V_i$
 - **B.** $\dfrac{m}{M+m} V_i$
 - **C.** $\sqrt{\dfrac{m}{M}}\, V_i$
@@ -1235,18 +1098,11 @@ un'insieme immediatamente dopo il colpiscimento è:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Projectile (object)|Projectile]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
+**Risposta:** **B**
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question number 18.
-A mass projectile $m$ is fired at
-a block of mass $M$ that is at rest
-supported on a horizontal surface without
-I'm going to rub it. Figure A shows the projectile with
-speed of intensity $V_i$ just before
-to hit the block. After an instant collision, the projectile is housed in the block,
-as shown in Figure B. The speed $V_f$ of the
-assembly immediately after collision is:
+Question 18. A projectile of mass $m$ is fired at a block of mass $M$ that is at rest on a horizontal frictionless surface. Figure A shows the projectile with a speed of magnitude $V_i$ just before it strikes the block. After an instantaneous collision, the projectile becomes embedded in the block, as shown in Figure B. The velocity $V_f$ of the combined system immediately after the collision is:
 - **A.** $\dfrac{m}{M} V_i$
 - **B.** $\dfrac{m}{M+m} V_i$
 - **C.** $\sqrt{\dfrac{m}{M}}\, V_i$
@@ -1258,10 +1114,11 @@ assembly immediately after collision is:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Projectile (object)|Projectile]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
+**Answer:** **B**
 
 
 
-<span class="atom-split" id="q19" data-atom="q19" data-title="Brasile 2024 — Quesito 19" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q19" data-atom="q19" data-title="Brasile 2024 — Quesito 19" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1292,53 +1149,39 @@ afirmar que
 
 <div class="qlang-split" data-lang="it"></div>
 
-- Quesito 19.
-Un corpo sospeso inizialmente in
-equilibrio statico è posto a oscillare
-in semplice movimento armonico nel
-il momento $t = 0$. A figura mostra o gráfico de seu deslocamento vertical $y$ em
-Relazione alla posizione di equilibrio iniziale
-in funzione del tempo $t$.
-Il movimento del corpo è corretto
-affermare che
-- **A.** la fase iniziale è nulla.
-- **B.** il periodo è di circa 5 s.
-- **C.** la frequenza è di circa 0,4 s.
-- **D.** la larghezza è di circa 2 cm.
-- **E.** la larghezza è di circa 6 cm.
+Domanda 19. Un corpo sospeso, inizialmente in equilibrio statico, viene messo a oscillare con moto armonico semplice nell'istante $t = 0$. La figura mostra il grafico del suo spostamento verticale $y$ rispetto alla posizione di equilibrio iniziale in funzione del tempo $t$. Riguardo al moto del corpo, è corretto affermare che
+- **A.** La fase iniziale è nulla.
+- **B.** Il periodo è di circa 5 s.
+- **C.** La frequenza è di circa 0,4 s.
+- **D.** L'ampiezza è di circa 2 cm.
+- **E.** L'ampiezza è di circa 6 cm.
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
+**Risposta:** **B**
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question number 19.
-A suspended body initially in
-The static balance is set to oscillate
-in simple harmonic motion in the
-instante $t = 0$. The figure shows the graph of its vertical displacement $y$ in
-the ratio to the starting balance position
-the time value $t$.
-About the movement of the body is correct
-to state that
-- **A** the initial phase is zero.
-- **B.** the period is approximately 5 s.
-- **C.** frequency is approximately 0.4 s.
-- **D.** the width is approximately 2 cm.
-- **E.** the width is approximately 6 cm.
+Question 19. A body initially suspended in static equilibrium is set to oscillate in simple harmonic motion at time $t = 0$. The figure shows the graph of its vertical displacement $y$ relative to the initial equilibrium position as a function of time $t$. Regarding the motion of the body, it is correct to state that
+- **A.** The initial phase is null.
+- **B.** The period is approximately 5 s.
+- **C.** The frequency is approximately 0.4 s.
+- **D.** The amplitude is approximately 2 cm.
+- **E.** The amplitude is approximately 6 cm.
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
+**Answer:** **B**
 
 
 
-<span class="atom-split" id="q20" data-atom="q20" data-title="Brasile 2024 — Quesito 20" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q20" data-atom="q20" data-title="Brasile 2024 — Quesito 20" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Onde e Oscillazioni,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1367,42 +1210,32 @@ Seja $d_o$ a distância horizontal real do peixe até a beirada,
 
 <div class="qlang-split" data-lang="it"></div>
 
-- Quessione 20.
-Una persona al bordo di una piscina in un giorno
-Il sole che guarda un pesce. Il punto O della figura indica:
-la posizione di osservazione (occhi) della persona e l'immagine
-il pesce è visto a una distanza orizzontale $d$ dal bordo.
-Se $d_o$ è la distanza orizzontale reale dal pesce al bordo,
-è corretto affermare che:
-- **A** $d_o > d$, a causa della refrazione della luce proveniente dal pesce.
-- **B.** $d_o < d$, a causa della refrazione della luce proveniente dal pesce.
-- **C.** $d_o < d$, a causa della refrazione della luce del sole.
-- **D.** $d_o > d$, a causa della refrazione della luce del sole.
-- **E.** $d_o = d$, poiché la rifrazione riguarda solo la distanza verticale (appearance depth).
+Domanda 20. Una persona in piedi sul bordo di una piscina in una giornata soleggiata osserva un pesce. Il punto O nella figura indica la posizione di osservazione (gli occhi) della persona, e l'immagine del pesce è vista a una distanza orizzontale $d$ dal bordo. Sia $d_o$ la distanza orizzontale reale del pesce dal bordo; è corretto affermare che:
+- **A.** $d_o > d$, a causa della rifrazione della luce proveniente dal pesce.
+- **B.** $d_o < d$, a causa della rifrazione della luce proveniente dal pesce.
+- **C.** $d_o < d$, a causa della rifrazione della luce proveniente dal sole.
+- **D.** $d_o > d$, a causa della rifrazione della luce proveniente dal sole.
+- **E.** $d_o = d$, poiché la rifrazione influisce solo sulla distanza verticale (profondità apparente).
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
+**Risposta:** **A**
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question number 20.
-A person standing on the edge of a pool in one day
-Sunny looking at a fish. The point O of the figure indicates
-the person's observation position (eyes) and image
-the fish is seen at a horizontal distance $d$ from the edge.
-The actual horizontal distance from the fish to the edge is $d_o$,
-it is correct to state that:
-- **A** $d_o > d$ due to the refraction of light from the fish.
-- **B** $d_o < d$ due to refraction of light from the fish.
-- **C** $d_o < d$, due to the refraction of sunlight.
-- **D** $d_o > d$, due to the refraction of sunlight.
-- **E.** $d_o = d$, as the refraction only affects the vertical distance (apparent depth).
+Question 20. A person standing at the edge of a swimming pool on a sunny day observes a fish. Point O in the figure indicates the person's observation position (eyes), and the image of the fish is seen at a horizontal distance of $d$ from the edge. Let $d_o$ be the actual horizontal distance from the fish to the edge; it is correct to state that:
+- **A.** $d_o > d$, due to the refraction of light coming from the fish.
+- **B.** $d_o < d$, due to the refraction of light coming from the fish.
+- **C.** $d_o < d$, due to the refraction of light coming from the sun.
+- **D.** $d_o > d$, due to the refraction of light coming from the sun.
+- **E.** $d_o = d$, since refraction affects only the vertical distance (apparent depth).
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
+**Answer:** **A**

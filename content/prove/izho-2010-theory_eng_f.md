@@ -54,23 +54,29 @@ Questo problema è composto da tre parti non correlate.
 
 ### 1A (3 punti)
 
-Un’estremità di un’asta rigida omogenea, con massa $m$ e lunghezza $l$, è sospesa su un supporto verticale tramite un giunto ideale, mentre l’altra estremità pende da un filo in modo che l’asta rimanga in posizione orizzontale. In un certo momento il filo viene tagliato. Determinare la dipendenza della forza di reazione del giunto dall’angolo $\alpha$ con cui l’asta si discosta dalla posizione orizzontale.
+Una estremità di una sbarra rigida omogenea di massa $m$ e lunghezza $l$ è sospesa al supporto verticale mediante un giunto ideale, mentre l'altra estremità pende da un filo in modo che la sbarra si trovi in posizione orizzontale. In un certo istante, il filo viene tagliato. Determinare la dipendenza della forza di reazione del giunto dall'angolo $\alpha$ di deviazione della sbarra dalla posizione orizzontale.
 
 ![[IZhO-2010-Theory_eng_f_p2_f1.png]]
 
 ### 1B (4 punti)
 
-Un liquido viene versato in un contenitore cilindrico chiuso con pareti spesse. L’altezza del livello del liquido è $H$. La densità di massa del liquido diminuisce linearmente con l’altezza, da $\rho_{\text{max}}$ fino a un valore piccolo che può essere considerato nullo. Una sottile pellicola di vapore è saturata sulla superficie del liquido, ma la sua pressione può essere trascurata rispetto alla pressione idrostatica del liquido stesso. Al fondo del contenitore viene posizionata una provetta capovolta, con volume $V_0$. La massa $M$ della provetta è concentrata nella sua parte superiore, e la sua lunghezza è molto inferiore a $H$. All’interno della provetta viene inserito un gas con volume $V_1$ e massa trascurabile. La temperatura del sistema rimane costante. È possibile che la provetta rimanga ferma nel liquido, a una certa altezza dal fondo? Se sì, quali condizioni devono essere soddisfatte? Qual è l’altezza della provetta rispetto al fondo in questo caso? Questo stato è stabile? Il volume delle pareti della provetta è molto inferiore a $V_1$.
+Il liquido viene versato in un recipiente cilindrico chiuso dalle pareti spesse. L'altezza del livello del liquido è $H$. La densità di massa del liquido diminuisce linearmente con l'altezza, da $\rho_{\text{max}}$ a un valore piccolo che si può assumere nullo. Sulla superficie del liquido è presente uno strato sottile di vapore saturo, ma la sua pressione può essere trascurata rispetto alla pressione idrostatica del liquido. Sul fondo del recipiente viene collocata una provetta rovesciata di volume $V_0$. La massa $M$ della provetta è concentrata nel suo collo, e la sua lunghezza è piccola rispetto a $H$. All'interno della provetta si trova un gas di volume $V_1$ e di massa trascurabile. La temperatura del sistema viene mantenuta costante. La provetta può rimanere ferma nel liquido a una certa altezza dal fondo? Se ciò è possibile, quali condizioni devono essere soddisfatte? Qual è, in questo caso, l'altezza della posizione della provetta rispetto al fondo? Questo stato è stabile? Il volume delle pareti della provetta è piccolo rispetto a $V_1$.
 
 ![[IZhO-2010-Theory_eng_f_p2_f2.png]]
 
 ### 1C (3 punti)
 
-Una sorgente luminosa rettangolare, di dimensioni $c \times b$, è fissata al soffitto di una stanza alta $L = 3,0\,m$.
+Una sorgente luminosa rettangolare di dimensioni $c \times b$ è fissata al soffitto della stanza alta $L = 3.0\,m$.
 
 ![[IZhO-2010-Theory_eng_f_p2_f3.png]] ![[IZhO-2010-Theory_eng_f_p2_f4.png]]
 
-Una lastra quadrata opaca, con lato $a = 10\,\text{cm}$, viene posizionata orizzontalmente sotto la sorgente luminosa, a un’altezza $h$ dal pavimento (Fig. 1). La Fig. 2 mostra schematicamente la forma dell’ombra proiettata dalla lastra sul pavimento della stanza. L’ombra è costituita da un rettangolo scuro circondato da un rettangolo più chiaro; avvicinandosi ai bordi del rettangolo esterno, l’ombra diventa meno scura. La scala utilizzata nella Fig. 2 è di $1,0\,\text{cm}$. Determinare le dimensioni della sorgente luminosa ($b$ e $c$) e l’altezza $h$ alla quale la lastra è posizionata. Specificare anche l’esatta orientazione della sorgente luminosa rispetto all’ombra proiettata dalla lastra.
+Una piastra quadrata opaca con lato $a = 10\,\text{cm}$ è disposta orizzontalmente sotto la lampada, a un'altezza $h$ dal pavimento (Fig. 1). La Fig. 2 mostra schematicamente la forma dell'ombra proiettata dalla piastra sul pavimento della stanza. L'ombra è costituita da un rettangolo scuro circondato da un rettangolo più chiaro; avvicinandosi ai bordi del rettangolo esterno, la tonalità diventa più chiara. Il valore della divisione della scala nella Fig. 2 è $1.0\,\text{cm}$. Determina le dimensioni.
+
+della sorgente luminosa $b$ e $c$, e l'altezza $h$ della posizione della piastra. Specificare l'orientamento esatto della sorgente luminosa rispetto all'ombra della piastra.
+
+**Topic:** [[Rotational Dynamics]], [[Fluid Mechanics]], [[Geometric Optics]]
+**Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Ray Tracing (metodo)|Ray Tracing]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 
 
 
@@ -136,6 +142,9 @@ Una lunga bobina di raggio $r$ e lunghezza $h$ ha un momento d’inerzia $J_0$. 
 7. [3 punti] Il flusso $S$ di energia elettromagnetica attraverso un’unità di superficie è determinato dal vettore di Poynting (nel testo «Pointing»), che è perpendicolare sia al campo elettrico che a quello magnetico; il modulo di $S$ è dato da $S = \dfrac{1}{\mu_0} EB \sin\alpha$, dove $\vec{E}$ rappresenta la intensità del campo elettrico, $\vec{B}$ quella della induzione magnetica e $\alpha$ l’angolo tra loro (vedi la figura a destra). Determina l’energia elettromagnetica $W$ che passa attraverso la superficie laterale nel periodo in cui la corrente aumenta, nonché l’energia $W'$ che passa attraverso la stessa superficie nel periodo in cui la corrente diminuisce. Esprimi le tue risposte in termini di $\ell, r, M, J, n, R, m_e, e, \mu_0$.
 
 ![[IZhO-2010-Theory_eng_f_p3_f6.png]]
+**Topic:** [[Electromagnetic Induction]], [[Rotational Dynamics]], [[Circuits]]
+**Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Differential Equations (metodo)|Differential Equations]], [[Calculus-Integration (metodo)|Calculus-Integration]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 
 
 
@@ -221,69 +230,64 @@ Starting from the obtained results, determine the maximum energy of protons in c
 
 <div class="qlang-split" data-lang="it"></div>
 
-### La radiazione residua e i raggi cosmici
+### La radiazione reliquia e i raggi cosmici
 
-Secondo la cosmologia moderna, il nostro universo è pieno di radiazione elettromagnetica rimasta dopo il Big Bang e chiamata radiazione **residua** cosmica, o radiazione cosmica di fondo a microonde (in breve, CMB). Con buona precisione, la CMB è omogenea e isotropa nel sistema di riferimento associato alla nostra Galassia, che consideriamo come sistema di riferimento del laboratorio. La distribuzione di frequenza della CMB coincide con lo spettro di un corpo nero a temperatura $T = 2.7\ K$. La scoperta e lo studio delle proprietà della CMB hanno portato alla consegna dei Premi Nobel per la Fisica nel 1978 e nel 2006.
+Secondo la cosmologia moderna, il nostro universo è pervaso da radiazione elettromagnetica rimasta dopo il Big Bang, chiamata radiazione **relicta** cosmica o fondo cosmico di microonde (in breve, CMB). Con buona precisione, il CMB è omogeneo e isotropo nel sistema di riferimento associato alla nostra Galassia, che assumiamo come sistema di riferimento di laboratorio. La distribuzione in frequenza del CMB coincide con lo spettro di un corpo nero a temperatura $T = 2.7\ K$. La scoperta e lo studio delle proprietà del CMB sono stati premiati con i Premi Nobel per la Fisica nel 1978 e nel 2006.
 
-I fotoni residui sono estremamente numerosi e, pertanto, possono influenzare la radiazione della Galassia di altra natura chiamata **raggi cosmici** (in breve, CR). Si ritiene che i CR si formino nelle esplosioni stellari. I CR sono composti principalmente da protoni il cui energia può superare di molti ordini l’energia degli acceleratori terrestri. Il meccanismo di generazione dei CR ad alta energia non è del tutto chiaro, ma la distribuzione energetica osservata sperimentalmente dei CR è limitata al di sopra dell’energia $E_p^{max} = 10^{21}\ eV$. In questa domanda si assume che questo limite sia causato dalla perdita di energia nel processo di interazione tra protoni e CMB. I protoni possono partecipare alla diffusione di Compton
+I fotoni relitti sono estremamente numerosi e, pertanto, possono influenzare la radiazione galattica di altra natura detta **raggi cosmici** (in breve, CR). Si ritiene che i CR si formino nelle esplosioni stellari. I CR sono costituiti principalmente da protoni la cui energia può superare di molti ordini di grandezza l'energia degli acceleratori terrestri. Il meccanismo di generazione dei CR a energia ultraelevata non è del tutto chiaro, ma la distribuzione energetica dei CR osservata sperimentalmente è limitata superiormente dall'energia $E_p^{max} = 10^{21}\ eV$. In questo problema si assume che tale limitazione sia dovuta alla perdita di energia nel processo di interazione tra i protoni e la CMB. I protoni possono partecipare alla diffusione di Compton
 
 $$
-p + \gamma \rightarrow p + \gamma
-\tag{1}
+p + \gamma \rightarrow p + \gamma \tag{1}
 $$
 
 e causare la reazione
 
 $$
-p + \gamma \rightarrow \Delta \rightarrow \pi^0 + p
-\tag{2}
+p + \gamma \rightarrow \Delta \rightarrow \pi^0 + p \tag{2}
 $$
 
-dove $p$ è un protone, $\gamma$ è un fotone residuo, $\Delta$ è il barione più leggero rispetto ai nucleoni, con una massa a riposo $m_\Delta = 1.232 \times 10^6\ eV/c^2$, che si degrada rapidamente in un mesone pi $\pi^0$ e un protone $p$. ($\Delta$-particella decade anche in un mesone $\pi^+$ e un neutrone. Il neutrone si trasforma rapidamente in protone attraverso decadimento $\beta$, quindi la considerazione di questo canale di reazione non è essenziale in questa domanda). A causa della nascita delle particelle $\Delta$, la probabilità di interazione dei protoni con i quanti $\gamma$ aumenta notevolmente.
+dove $p$ è un protone, $\gamma$ è un fotone relitto, $\Delta$ è il barione più leggero, rispetto al nucleone, con massa a riposo $m_\Delta = 1.232 \times 10^6\ eV/c^2$, il quale decade rapidamente in mesone pi $\pi^0$ e protone $p$. (La particella $\Delta$ decade anche in mesone $\pi^+$ e neutrone. Il neutrone si trasforma rapidamente in protone mediante decadimento $\beta$, perciò la considerazione di questo canale di reazione non è essenziale in questo Problema). A causa della nascita delle particelle $\Delta$, la probabilità di interazione dei protoni con i quanti $\gamma$ aumenta drasticamente.
 
-Lo scopo di questa domanda è determinare il limite superiore dello spettro energetico osservato dei CR, assumendo che la reazione (2) sia il principale meccanismo di perdita di energia dei CR, e confrontare la perdita di energia dei protoni nelle reazioni (1) e (2).
+Lo scopo di questo problema è determinare il limite superiore dello spettro energetico osservato dei raggi cosmici, supponendo che la reazione (2) sia il meccanismo principale di perdita di energia dei raggi cosmici, e confrontare la perdita di energia dei protoni nelle reazioni (1) e (2).
 
-Nelle seguenti domande, dovrai misurare l’energia in elettroni-volt $eV$ e i momenti in $eV/c$, dove $c$ è la velocità della luce nel vuoto. La massa a riposo del protone è $m_p = 938 \times 10^6\ eV/c^2$, la massa a riposo del mesone pi è $m_\pi = 140 \times 10^6\ eV/c^2$. La costante di Boltzmann è $k = 1.38 \times 10^{-23}\ J/K$.
+Nelle seguenti domande, si deve misurare l'energia in elettronvolt $eV$ e i momenti in $eV/c$, dove $c$ è la velocità della luce nel vuoto. La massa a riposo del protone è $m_p = 938 \times 10^6\ eV/c^2$, la massa a riposo del mesone pi è $m_\pi = 140 \times 10^6\ eV/c^2$. La costante di Boltzmann è $k = 1.38 \times 10^{-23}\ J/K$.
 
-1. Stima l’energia più probabile $E_\gamma$ e la corrispondente quantità di moto $p_\gamma$ dei fotoni residui, dato che corrispondono alla radiazione di corpo nero a temperatura $T = 2.7\ K$. Nelle seguenti domande si assume che il fotone iniziale nelle reazioni (1) e (2) abbia l’energia e la quantità di moto trovati nella Domanda 1.
+1. Stimare l'energia più probabile $E_\gamma$ e la quantità di moto corrispondente $p_\gamma$ dei fotoni relitti, sapendo che essi corrispondono alla radiazione di corpo nero a temperatura $T = 2.7\ K$. Nelle domande successive si assume che il fotone iniziale nelle reazioni (1) e (2) abbia l'energia e la quantità di moto trovate nella Domanda 1.
 
-2. La massa a riposo $m$ di una particella è relativa all’energia relativistica totale $E$ e alla quantità di moto $\vec{p}$ di questa particella in un qualsiasi sistema di riferimento inerziale come $E^2/c^2 - \vec{p}^2 = m^2 c^2$. Qui, la quantità $mc^2$ non dipende dal sistema di riferimento ed è l’energia interna totale della particella. Scrivi un’espressione corrispondente per l’energia interna totale di un sistema costituito da due particelle non interagenti (cioè, l’energia totale nel sistema di riferimento in cui il momento totale del sistema fisico è uguale a zero) che hanno le energie totali $E_1$, $E_2$ e i momenti $\vec{p}_1$, $\vec{p}_2$.
+2. La massa a riposo $m$ di una particella è relativa all’energia relativistica totale $E$ e alla quantità di moto $\vec{p}$ di questa particella in un qualsiasi sistema di riferimento inerziale come $E^2/c^2 - \vec{p}^2 = m^2 c^2$. Qui, la grandezza $mc^2$ non dipende dal sistema di riferimento ed è l'energia interna totale della particella. Scrivi un'espressione corrispondente per l'energia interna totale di un sistema costituito da due particelle non interagenti (ossia l'energia totale nel sistema di riferimento in cui il totale
 
-Per un’analisi più approfondita, potresti aver bisogno della legge di trasformazione relativistica della quantità di moto e dell’energia della particella. Nel passaggio dal sistema di riferimento inerziale $S$ a un sistema di riferimento inerziale $S'$, che si muove lungo la direzione positiva dell’asse $Z$ ($OZ \uparrow\uparrow OZ$) con la velocità $V_0$ nel sistema di riferimento, energia e quantità di moto si trasformano come le coordinate del punto dello spazio-tempo $(x,y,z,t) \to (x',y',z',t')$:
+momento del sistema fisico è uguale a zero) aventi le energie totali $E_1$, $E_2$ e i momenti $\vec{p}_1$, $\vec{p}_2$.
 
-$$
-p_z c = G(p'_z c + \frac{V_0}{c} E'),
-$$
+Per un'analisi ulteriore, potrebbe essere necessaria la legge relativistica di trasformazione della quantità di moto e dell'energia della particella. Nel passaggio dal sistema di riferimento inerziale $S$ a un sistema inerziale $S'$, che si muove lungo la direzione positiva dell'asse $Z$ ($OZ \uparrow\uparrow OZ$) con la velocità $V_0$ nel sistema di riferimento, l'energia e la quantità di moto si trasformano come le coordinate del punto dello spaziotempo $(x,y,z,t) \to (x',y',z',t')$:
 
-$$
-p_x = p_x',
-$$
+$$ p_z c = G(p'_z c + \frac{V_0}{c} E'), $$
 
-$$
-p_y = p_y',
-$$
+$$ p_x = p_x', $$
+
+$$ p_y = p_y', $$
 
 $$
-E = G(E' c + \frac{V_0}{c} p_z' c).
-\tag{3}
+E = G(E' c + \frac{V_0}{c} p_z' c). \tag{3}
 $$
 
 Qui,
 
-$$
-E'/c = \sqrt{m^2 c^2 + p_x'^2 + p_y'^2 + p_z'^2}, \quad G = 1/\sqrt{1 - (V/c)^2}.
-$$
+$$ E'/c = \sqrt{m^2 c^2 + p_x'^2 + p_y'^2 + p_z'^2}, \quad G = 1/\sqrt{1 - (V/c)^2}. $$
 
-3. Determina l’energia minima possibile del protone per cui la reazione (2) diventa possibile:
+3. Determina l'energia più bassa possibile del protone a partire dalla quale la reazione (2) diventa possibile:
 
-a) nel centro di massa del protone e del fotone $p + \gamma$ (cioè, il sistema di riferimento in cui la quantità di moto totale del protone e del fotone è zero);
+a) nel centro di massa del protone e del fotone $p + \gamma$ (ossia nel sistema di riferimento in cui la quantità di moto totale del protone e del fotone è nulla);
 
-b) nel sistema di riferimento della Galassia.
+b) nel sistema di riferimento galattico.
 
-Partendo dai risultati ottenuti, determina l’energia massima dei protoni nei raggi cosmici.
+Partendo dai risultati ottenuti, determina l'energia massima dei protoni nei raggi cosmici.
 
-4. Assumendo che nel sistema di riferimento della Galassia un protone abbia l’energia massima $E_p^{max}$ e subisca una collisione frontale con un fotone residuo, determina la quantità di moto del mesone pi $\pi^0$ nella reazione (2) in questo sistema di riferimento per il caso in cui le particelle emesse si muovano lungo o contro la direzione del momento iniziale del protone. Qual è la variazione del momento del protone in questo caso?
+4. Ipotizzando che nel sistema Galattico un protone abbia l'energia massima $E_p^{max}$ e subisca una collisione frontale con un fotone relitto, determina la quantità di moto del pi-mesone $\pi^0$ nella reazione (2) in questo sistema di riferimento, nel caso in cui le particelle emesse si muovano lungo la direzione della quantità di moto iniziale del protone o in verso opposto ad essa. Qual è la variazione della quantità di moto del protone in questo caso?
 
-5. Qual è il valore della quantità di moto del fotone uscente nella diffusione di Compton (1) nelle stesse condizioni della Domanda 4?
+5. Qual è il valore della quantità di moto del fotone emesso nello scattering di Compton (1) nelle stesse condizioni della Domanda 4?
 
-6. È possibile la reazione (2) con la radiazione residua cosmica, se le quantità di moto iniziali del protone e del fotone sono parallele nel sistema di riferimento della Galassia? Se la reazione è possibile, qual è il valore minimo della quantità di moto del fotone nel sistema di riferimento della Galassia?
+6. È possibile la reazione (2) con la radiazione della reliquia cosmica, se i momenti iniziali del protone e del fotone sono paralleli nel sistema galattico? Se la reazione è possibile, qual è il valore minimo della quantità di moto del fotone nel sistema di riferimento della Galassia?
+
+**Topic:** [[Special Relativity]], [[Astrophysics]], [[Modern-Quantum Physics]]
+**Metodi:** [[Relativistic Energy-Momentum (metodo)|Relativistic Energy-Momentum]], [[Photon Energy Relation (metodo)|Photon Energy Relation]], [[Mass-Energy Equivalence (metodo)|Mass-Energy Equivalence]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]

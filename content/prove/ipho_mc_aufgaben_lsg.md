@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO · Soluzioni · scelta multipla — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO · Soluzioni · scelta multipla — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -52,10 +52,11 @@ Quando un corpo solido di densità $1{,}80\,\text{g\,cm}^{-3}$ si scende a veloc
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO · Soluzioni · scelta multipla — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/tank-container,object/rope-string"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO · Soluzioni · scelta multipla — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/tank-container,object/rope-string,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -75,7 +76,7 @@ How does the cork move relative to the bucket immediately after the rope and the
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 **Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
@@ -96,12 +97,13 @@ Come si muove il canne rispetto al secchio immediatamente dopo che la corda e il
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO · Soluzioni · scelta multipla — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/tank-container,object/rope-string"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO · Soluzioni · scelta multipla — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/tank-container,object/rope-string,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -123,7 +125,7 @@ To bring the balance back into equilibrium, one must …
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 **Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
@@ -132,20 +134,27 @@ To bring the balance back into equilibrium, one must …
 
 **Problema 3 – Pietra in un bicchiere d'acqua**
 
-Un bicchiere pieno di acqua con densità $1000\,\text{kg\,m}^{-3}$ è posto su una bilancia. Aggiungendo un peso, la bilancia viene portata in equilibrio.
+Un bicchiere pieno d'acqua di densità $1000\,\text{kg\,m}^{-3}$ si trova su una bilancia. Posizionando un peso sopra di esso, la bilancia viene portata in equilibrio.
 
-Ora si immerge una pietra di volume $300\,\text{cm}^3$ e densità $3000\,\text{kg\,m}^{-3}$ nell'acqua, appesa a un sottile filo fissato a un supporto, senza toccare il fondo.
+Ora una pietra con volume $300\,\text{cm}^3$ e densità $3000\,\text{kg\,m}^{-3}$ è immersa nell'acqua, sospesa a un filo sottile fissato a un supporto, senza toccare il fondo.
 
-Per ripristinare l'equilibrio della bilancia, si deve...
+Per riportare l'equilibrio in uno stato di equilibrio, bisogna …
 
-- **A.** … non fare nulla, poiché la bilancia rimane in equilibrio.
-- **B.** … aggiungere un peso di massa $0{,}3\,\text{kg}$ sul lato sinistro della bilancia.
-- **C.** … aggiungere un peso di massa $0{,}6\,\text{kg}$ sul lato sinistro della bilancia.
-- **D.** … aggiungere un peso di massa $0{,}9\,\text{kg}$ sul lato sinistro della bilancia.
+- **A.** … non fare nulla, poiché l'equilibrio rimane stabile.
+- **B.** … colloca un peso di massa $0{,}3\,\text{kg}$ sul lato sinistro della bilancia.
+- **C.** … colloca un peso di massa $0{,}6\,\text{kg}$ sul lato sinistro della bilancia.
+- **D.** … collocare un peso di massa $0{,}9\,\text{kg}$ sul lato sinistro della bilancia.
+
+**Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
+**Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Rope-String (object)|Rope/String]]
+**Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="IPhO · Soluzioni · scelta multipla — Quesito 4" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/tank-container,object/bubble"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="IPhO · Soluzioni · scelta multipla — Quesito 4" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/tank-container,object/bubble,topic/fluid-mechanics,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -165,7 +174,7 @@ What can be said about the water levels in the glasses immediately after the ice
 **Topic:** [[Fluid Mechanics]], [[Thermodynamics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Conservation of Energy (metodo)|Conservation of Energy]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Bubble (object)|Bubble]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Bubble (object)|Bubble]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 **Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
@@ -186,12 +195,13 @@ Cosa si può dire dei livelli d'acqua nei bicchieri immediatamente dopo che i cu
 **Topic:** [[Fluid Mechanics]], [[Thermodynamics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Conservation of Energy (metodo)|Conservation of Energy]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Bubble (object)|Bubble]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Bubble (object)|Bubble]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="IPhO · Soluzioni · scelta multipla — Quesito 5" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/cylinder,object/rod"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="IPhO · Soluzioni · scelta multipla — Quesito 5" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/cylinder,object/rod,topic/newtonian-mechanics,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -220,18 +230,25 @@ By what distance has the ruler moved relative to the table when the can has comp
 
 **Problema 5 – Spostamento della riga**
 
-L'estremità di una riga poggia su un barattolo cilindrico, che a sua volta poggia su un tavolo. La riga viene spostata orizzontalmente in modo che il barattolo rotoli sul tavolo. Durante il processo né la riga né il barattolo scivolano.
+L'estremità di una riga poggia su una lattina cilindrica, che a sua volta poggia su un tavolo. La riga viene spostata orizzontalmente in modo che la lattina rotoli sul tavolo. Nel corso dell'operazione, né la riga né la lattina scivolano.
 
-Di quale distanza si è spostata la riga rispetto al tavolo quando il barattolo ha compiuto un giro completo?
+Di quanto si è spostato il righello rispetto al tavolo quando la lattina ha compiuto una rotazione completa?
 
-- **A.** La metà della circonferenza del barattolo
-- **B.** La circonferenza del barattolo
-- **C.** Il doppio della circonferenza del barattolo
-- **D.** Più del doppio della circonferenza del barattolo
+- **A.** Metà della circonferenza della lattina
+- **B.** La circonferenza della lattina
+- **C.** Il doppio della circonferenza della lattina
+- **D.** Più del doppio della circonferenza della lattina
+
+**Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Rod (object)|Rod]]
+**Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="IPhO · Soluzioni · scelta multipla — Quesito 6" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="IPhO · Soluzioni · scelta multipla — Quesito 6" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -258,7 +275,7 @@ Which of the following graphs correctly represents the velocity $v$ of the body 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Problema 6 – Moto!**
+**Problema 6 – Movimento!**
 
 Il grafico accanto mostra l'accelerazione $a$ di un corpo in moto unidimensionale in funzione del tempo $t$.
 
@@ -269,9 +286,16 @@ Quale dei seguenti grafici rappresenta correttamente la velocità $v$ del corpo 
 - **C.** Grafico C
 - **D.** Grafico D
 
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="IPhO · Soluzioni · scelta multipla — Quesito 7" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/block,object/inclined-plane"></span>
+
+<span class="atom-split" id="q07" data-atom="q07" data-title="IPhO · Soluzioni · scelta multipla — Quesito 7" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/block,object/inclined-plane,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -314,10 +338,11 @@ Le scatole prendono lo stesso tempo per slide down the inclined planes.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="IPhO · Soluzioni · scelta multipla — Quesito 8" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/tank-container"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="IPhO · Soluzioni · scelta multipla — Quesito 8" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/tank-container,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -339,7 +364,7 @@ Which of the graphs correctly represents the distance $x$ of the impact point as
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 **Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
@@ -362,12 +387,13 @@ Qual è il grafico che rappresenta correttamente la distanza $x$ del punto di im
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="IPhO · Soluzioni · scelta multipla — Quesito 9" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/disk,object/rope-string,object/rod"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="IPhO · Soluzioni · scelta multipla — Quesito 9" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/disk,object/rope-string,object/rod,topic/newtonian-mechanics,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -387,7 +413,7 @@ How does the orbital speed of the puck behave during the motion?
 **Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Disk (object)|Disk]], [[Rope/String (object)|Rope/String]], [[Rod (object)|Rod]]
+**Objects:** [[Disk (object)|Disk]], [[Rope-String (object)|Rope/String]], [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 **Risposta:** **A** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
@@ -408,12 +434,13 @@ Come si comporta la velocità orbitale del puck durante il movimento?
 **Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Disk (object)|Disk]], [[Rope/String (object)|Rope/String]], [[Rod (object)|Rod]]
+**Objects:** [[Disk (object)|Disk]], [[Rope-String (object)|Rope/String]], [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="IPhO · Soluzioni · scelta multipla — Quesito 10" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/planet"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="IPhO · Soluzioni · scelta multipla — Quesito 10" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/planet,topic/gravitation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -444,20 +471,27 @@ The exoplanet has …
 
 **Problema 10 – Caduta su un esopianeta**
 
-Sulla superficie di un pianeta extrasolare (esopianeta), il tempo di caduta di un corpo da un’altezza piccola $h$, trascurando tutti gli effetti di attrito, è esattamente il doppio rispetto a quello sulla Terra.
+Sulla superficie di un pianeta extrasolare (esopianeta), il tempo di caduta di un corpo da una piccola altezza $h$, trascurando tutti gli effetti dell'attrito, è esattamente il doppio di quello sulla Terra.
 
-Quale delle seguenti affermazioni è coerente con questo fatto, supponendo una struttura sfericamente simmetrica dell’esopianeta?
+Quale delle seguenti affermazioni è coerente con ciò, supponendo una struttura sfericamente simmetrica dell'esopianeta?
 
-L’esopianeta ha…
+L'esopianeta ha …
 
-- **A.** … metà della massa terrestre e il doppio del raggio terrestre.
-- **B.** … esattamente la massa terrestre e quattro volte il raggio terrestre.
-- **C.** … il doppio della massa terrestre e il doppio del raggio terrestre.
-- **D.** … quattro volte la massa terrestre e quattro volte il raggio terrestre.
+- **A.** … metà della massa della Terra e il doppio del raggio della Terra.
+- **B.** … esattamente la massa della Terra e quattro volte il raggio della Terra.
+- **C.** … il doppio della massa della Terra e il doppio del raggio della Terra.
+- **D.** … quattro volte la massa della Terra e quattro volte il raggio della Terra.
+
+**Topic:** [[Gravitation]], [[Newtonian Mechanics]]
+**Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Planet (object)|Planet]]
+**Fonte:** [Testo (PDF) — p.15](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="IPhO · Soluzioni · scelta multipla — Quesito 11" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="IPhO · Soluzioni · scelta multipla — Quesito 11" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -504,10 +538,14 @@ Qual è il momento d'inerzia corrispondente di un cubo realizzato dello stesso m
 ![[_attachments/IPhO_MC_Aufgaben_Lsg/IPhO_MC_Aufgaben_Lsg_p16_f1.png]]
 *Cube with axis of rotation*
 <!--fig:end-->
+**Topic:** [[Rotational Dynamics]]
+**Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="IPhO · Soluzioni · scelta multipla — Quesito 12" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/rope-string,object/pulley,object/pendulum"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="IPhO · Soluzioni · scelta multipla — Quesito 12" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/rope-string,object/pulley,object/pendulum,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -529,7 +567,7 @@ How must the length $\ell'$ of the string pendulum in the left cabin be chosen s
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Pulley (object)|Pulley]], [[Pendulum (object)|Pendulum]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Pulley (object)|Pulley]], [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.17](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 **Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
@@ -538,20 +576,27 @@ How must the length $\ell'$ of the string pendulum in the left cabin be chosen s
 
 **Problema 12 – Pendolo in un ascensore**
 
-Due cabine dell'ascensore di masse $m_A$ e $m_B$ con $m_A < m_B$ sono appese agli estremi di una lunga fune che passa sopra una carrucola fissa. La massa della carrucola e della fune può essere trascurata. Nella cabina di sinistra è appeso un pendolo semplice di lunghezza $\ell$. Quando le cabine sono ferme e per piccole oscillazioni, il periodo del pendolo è $T$.
+Due cabine di ascensore di masse $m_A$ e $m_B$, con $m_A < m_B$, pendono dalle estremità di una lunga fune che passa sopra una puleggia fissa. Si possono trascurare la massa della puleggia e quella della fune. Nella cabina di sinistra è sospeso un pendolo a filo di lunghezza $\ell$. Quando le cabine sono in quiete e per piccoli spostamenti, il periodo del pendolo è $T$.
 
 Quando le cabine vengono rilasciate, si muovono senza attrito sotto l'azione della gravità.
 
-Come deve essere scelta la lunghezza $\ell'$ del pendolo nella cabina di sinistra affinché, dopo il rilascio della cabina, esso oscilli con periodo $T$?
+Come si deve scegliere la lunghezza $\ell'$ del pendolo a filo nella cabina di sinistra affinché, dopo il rilascio della cabina, esso oscilli con periodo $T$?
 
 - **A.** $\ell' = \dfrac{m_A}{m_B}\,\ell$
 - **B.** $\ell' = \dfrac{2m_A}{m_A+m_B}\,\ell$
 - **C.** $\ell' = \dfrac{2m_B}{m_A+m_B}\,\ell$
 - **D.** $\ell' = \dfrac{m_B}{m_A}\,\ell$
 
+**Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
+**Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Pulley (object)|Pulley]], [[Pendulum (object)|Pendulum]]
+**Fonte:** [Testo (PDF) — p.17](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="IPhO · Soluzioni · scelta multipla — Quesito 13" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/planet"></span>
+
+<span class="atom-split" id="q13" data-atom="q13" data-title="IPhO · Soluzioni · scelta multipla — Quesito 13" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/planet,topic/gravitation,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -594,10 +639,11 @@ Indicare quale delle cifre sia corretta e giustificare la tua risposta.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.18](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="IPhO · Soluzioni · scelta multipla — Quesito 14" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/black-hole,object/star"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="IPhO · Soluzioni · scelta multipla — Quesito 14" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/black-hole,object/star,topic/gravitation,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -644,10 +690,11 @@ La massa del buco nero corrisponde più strettamente a …
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Black Hole (object)|Black Hole]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.19](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="IPhO · Soluzioni · scelta multipla — Quesito 15" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/pendulum,object/ball"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="IPhO · Soluzioni · scelta multipla — Quesito 15" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/pendulum,object/ball,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -678,20 +725,27 @@ Which of the following figures shows the position of the ball $1{,}5\,\text{s}$ 
 
 **Problema 15 – Oscillazione con un ostacolo**
 
-Una piccola sfera metallica è appesa al soffitto da un filo sottile di lunghezza $L$. Quando questo pendolo viene spostato leggermente di lato e rilasciato, oscilla parallelamente al muro con un periodo $T = 1{,}0\,\text{s}$.
+Una piccola sfera metallica pende dal soffitto appesa a un filo sottile di lunghezza $L$. Quando questo pendolo viene spostato leggermente di lato e lasciato andare, oscilla parallelamente al muro con un periodo di oscillazione pari a $T = 1{,}0\,\text{s}$.
 
-Ora viene piantato un chiodo nel muro a una distanza $\tfrac{3}{4}L$ dal soffitto. Mentre oscilla verso destra, il filo del pendolo colpisce il chiodo e viene bloccato da esso. La sfera viene rilasciata dalla posizione mostrata nella figura a destra.
+Ora un chiodo viene conficcato saldamente nel muro a una distanza di $\tfrac{3}{4}L$ dal soffitto. Mentre oscilla verso destra, il filo del pendolo urta il chiodo e viene bloccato da esso. La sfera viene rilasciata dalla posizione mostrata nella figura a destra.
 
-Quale delle seguenti figure mostra la posizione della sfera $1{,}5\,\text{s}$ dopo il rilascio?
+Quale delle seguenti figure mostra la posizione della palla $1{,}5\,\text{s}$ dopo il rilascio?
 
 - **A.** Posizione A
 - **B.** Posizione B
 - **C.** Posizione C
 - **D.** Posizione D
 
+**Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
+**Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Ball (object)|Ball]]
+**Fonte:** [Testo (PDF) — p.21](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="IPhO · Soluzioni · scelta multipla — Quesito 16" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/spring"></span>
+
+<span class="atom-split" id="q16" data-atom="q16" data-title="IPhO · Soluzioni · scelta multipla — Quesito 16" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/spring,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -720,9 +774,9 @@ What is the oscillation frequency (natural frequency) of the system shown below,
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Problema 16 Pendolo a molla doppia**
+**Problema 16  Double spring pendulum**
 
-In ciascuno dei due pendoli a molla mostrati, un corpo di massa $m$ oscilla senza attrito. Tuttavia, le costanti elastiche $D_1$ e $D_2$ delle due molle di Hooke sono diverse. Di conseguenza, dopo essere stati spostati, i corpi oscillano con frequenze diverse, $f_1$ e $f_2$.
+In each of the two spring pendulums shown, a body of mass $m$ oscillates without friction. Tuttavia, le costanti di primavera $D_1$ e $D_2$ delle due Hookean springs sono diverse. Come risultato, i corpi oscillavano a diverse frequenze $f_1$ e $f_2$ dopo essere stati spostati.
 
 $$f_1 = 1{,}2\,\text{Hz}, \quad f_2 = 1{,}6\,\text{Hz}$$
 
@@ -738,10 +792,11 @@ Qual è la frequenza di oscillazione (frequenza naturale) del sistema mostrato q
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.22](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 
-<span class="atom-split" id="q17" data-atom="q17" data-title="IPhO · Soluzioni · scelta multipla — Quesito 17" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/conducting-sphere"></span>
+<span class="atom-split" id="q17" data-atom="q17" data-title="IPhO · Soluzioni · scelta multipla — Quesito 17" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/conducting-sphere,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -784,10 +839,11 @@ Cosa c'è ora circa la forza tra loro?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Conducting Sphere (object)|Conducting Sphere]]
 **Fonte:** [Testo (PDF) — p.24](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 
-<span class="atom-split" id="q18" data-atom="q18" data-title="IPhO · Soluzioni · scelta multipla — Quesito 18" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/wire,object/cylinder"></span>
+<span class="atom-split" id="q18" data-atom="q18" data-title="IPhO · Soluzioni · scelta multipla — Quesito 18" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/wire,object/cylinder,topic/magnetism,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -834,10 +890,11 @@ A quanti dei punti segnati A, B e C si differenziano i campi magnetici prodotti 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Wire (object)|Wire]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.25](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 
-<span class="atom-split" id="q19" data-atom="q19" data-title="IPhO · Soluzioni · scelta multipla — Quesito 19" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/point-charge"></span>
+<span class="atom-split" id="q19" data-atom="q19" data-title="IPhO · Soluzioni · scelta multipla — Quesito 19" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/point-charge,topic/electromagnetism,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -868,20 +925,27 @@ What is the voltage $U$ with which the particle was initially accelerated?
 
 **Problema 19 – Campi**
 
-Una particella leggera carica viene accelerata attraverso una differenza di potenziale $U$. Successivamente penetra in una regione permeata da un campo magnetico costante, perpendicolare alla direzione del moto della particella. In questa regione la particella descrive un arco circolare di raggio $r = 1{,}50\,\text{cm}$.
+Una particella carica molto leggera viene accelerata attraverso una tensione di $U$. Successivamente, si dirige in una regione permeata da un campo magnetico costante perpendicolare alla direzione del moto della particella. In questa regione, la particella descrive un arco di cerchio di raggio $r = 1{,}50\,\text{cm}$.
 
-Ora viene acceso un campo elettrico di intensità costante $E = 4{,}40 \cdot 10^4\,\text{V\,m}^{-1}$, orientato perpendicolarmente sia al campo magnetico che alla direzione istantanea del moto della particella. Di conseguenza, la particella continua a muoversi in linea retta.
+Ora viene attivato un campo elettrico di intensità costante $E = 4{,}40 \cdot 10^4\,\text{V\,m}^{-1}$, orientato perpendicolarmente sia al campo magnetico sia alla direzione istantanea del moto della particella. Di conseguenza, la particella continua a muoversi in linea retta.
 
-Qual è il valore della differenza di potenziale $U$ con cui la particella era inizialmente accelerata?
+Qual è la tensione $U$ con cui la particella è stata inizialmente accelerata?
 
 - **A.** $110\,\text{V}$
 - **B.** $220\,\text{V}$
 - **C.** $330\,\text{V}$
 - **D.** $440\,\text{V}$
 
+**Topic:** [[Electromagnetism]], [[Electrostatics]]
+**Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Point Charge (object)|Point Charge]]
+**Fonte:** [Testo (PDF) — p.26](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
-<span class="atom-split" id="q20" data-atom="q20" data-title="IPhO · Soluzioni · scelta multipla — Quesito 20" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/point-charge"></span>
+
+<span class="atom-split" id="q20" data-atom="q20" data-title="IPhO · Soluzioni · scelta multipla — Quesito 20" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/point-charge,topic/electrostatics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -924,10 +988,11 @@ Qual è la velocità di una delle particelle di polvere cariche positivamente ri
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.27](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 
-<span class="atom-split" id="q21" data-atom="q21" data-title="IPhO · Soluzioni · scelta multipla — Quesito 21" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/coil"></span>
+<span class="atom-split" id="q21" data-atom="q21" data-title="IPhO · Soluzioni · scelta multipla — Quesito 21" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/coil,topic/electromagnetic-induction"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -954,20 +1019,27 @@ How do the voltages $U_a$ to $U_d$ induced in the loops directly upon entering t
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Problema 21 – Induzione in anelli conduttori**
+**Problema 21 – Induzione nei circuiti conduttori**
 
-I quattro anelli conduttori mostrati (a a d) hanno ciascuno lunghezze di spigolo $\ell$ o $2\ell$. Essi si muovono con velocità costante $v$ in una regione nettamente delimitata con un campo magnetico omogeneo di densità di flusso $B$, orientato verso il piano del disegno.
+I quattro circuiti conduttori mostrati (a-d) hanno ciascuno lunghezze dei lati pari a $\ell$ o $2\ell$. Si muovono con velocità costante $v$ verso una regione dai contorni netti, in cui è presente un campo magnetico omogeneo di densità di flusso $B$, orientato perpendicolarmente al piano del disegno, verso l'interno di tale piano.
 
-Come si confrontano tra loro le tensioni $U_a$ e $U_d$ indotte negli anelli immediatamente all’entrata nella regione con il campo magnetico?
+In che modo le tensioni $U_a$-$U_d$ indotte negli avvolgimenti non appena questi entrano direttamente nella regione in cui è presente il campo magnetico si confrontano tra loro?
 
 - **A.** $|U_a| = |U_b| = |U_c| = |U_d|$
 - **B.** $|U_a| < |U_b| < |U_c| < |U_d|$
 - **C.** $|U_a| = |U_b| < |U_c| = |U_d|$
 - **D.** $|U_a| < |U_b| = |U_c| < |U_d|$
 
+**Topic:** [[Electromagnetic Induction]]
+**Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Coil (object)|Coil]]
+**Fonte:** [Testo (PDF) — p.29](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
-<span class="atom-split" id="q22" data-atom="q22" data-title="IPhO · Soluzioni · scelta multipla — Quesito 22" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/magnet,object/pipe-tube"></span>
+
+<span class="atom-split" id="q22" data-atom="q22" data-title="IPhO · Soluzioni · scelta multipla — Quesito 22" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/magnet,object/pipe-tube,topic/electromagnetic-induction,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1002,7 +1074,7 @@ What value for the electrical conductivity $\sigma_\text{Messing}$ is obtained a
 **Topic:** [[Electromagnetic Induction]], [[Circuits]]
 **Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
-**Objects:** [[Magnet (object)|Magnet]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Magnet (object)|Magnet]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.30](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 **Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
@@ -1034,10 +1106,15 @@ Quale valore per la conducibilità elettrica $\sigma_\text{Messing}$ viene otten
 ![[_attachments/IPhO_MC_Aufgaben_Lsg/IPhO_MC_Aufgaben_Lsg_p30_f2.png]]
 *Magnet falls in three tubes*
 <!--fig:end-->
+**Topic:** [[Electromagnetic Induction]], [[Circuits]]
+**Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Magnet (object)|Magnet]], [[Pipe-Tube (object)|Pipe/Tube]]
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 
-<span class="atom-split" id="q23" data-atom="q23" data-title="IPhO · Soluzioni · scelta multipla — Quesito 23" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/coil"></span>
+<span class="atom-split" id="q23" data-atom="q23" data-title="IPhO · Soluzioni · scelta multipla — Quesito 23" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/coil,topic/electromagnetic-induction,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1080,10 +1157,11 @@ Quale dei grafici mostra un processo fisicamente possibile?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Coil (object)|Coil]]
 **Fonte:** [Testo (PDF) — p.31](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 
-<span class="atom-split" id="q24" data-atom="q24" data-title="IPhO · Soluzioni · scelta multipla — Quesito 24" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/battery,object/resistor,object/galvanometer"></span>
+<span class="atom-split" id="q24" data-atom="q24" data-title="IPhO · Soluzioni · scelta multipla — Quesito 24" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/battery,object/resistor,object/galvanometer,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1126,10 +1204,11 @@ Qual è la più piccola grandezza di corrente che scorre attraverso l'ammetro in
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Battery (object)|Battery]], [[Resistor (object)|Resistor]], [[Galvanometer (object)|Galvanometer]]
 **Fonte:** [Testo (PDF) — p.34](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 
-<span class="atom-split" id="q25" data-atom="q25" data-title="IPhO · Soluzioni · scelta multipla — Quesito 25" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/battery"></span>
+<span class="atom-split" id="q25" data-atom="q25" data-title="IPhO · Soluzioni · scelta multipla — Quesito 25" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/battery,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1172,10 +1251,11 @@ Quale dichiarazione è corretta se due di queste batterie sono usate per operare
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.35](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 
-<span class="atom-split" id="q26" data-atom="q26" data-title="IPhO · Soluzioni · scelta multipla — Quesito 26" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/resistor"></span>
+<span class="atom-split" id="q26" data-atom="q26" data-title="IPhO · Soluzioni · scelta multipla — Quesito 26" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/resistor,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1206,9 +1286,9 @@ Which resistance values best match the measured values shown?
 
 **Problema 26 – Diodo e resistori**
 
-Un diodo è un componente elettronico che, in termini semplificati, agisce come un isolante completo in una direzione (direzione inversa). Nella direzione opposta (direzione diretta) il diodo lascia passare quasi nessuna corrente fino a una certa tensione; al di sopra di tale tensione si comporta approssimativamente come un conduttore ideale.
+Una diodo è un componente elettronico che, in termini semplificati, funziona come un isolante perfetto in una direzione (direzione inversa). Nella direzione opposta (direzione diretta), la diodo non lascia passare quasi alcuna corrente fino a un certo valore di tensione; al di sopra di tale tensione, si comporta approssimativamente come un conduttore ideale.
 
-Un circuito contiene un diodo e due resistori con valori di resistenza $R_1$ e $R_2$. Il grafico accanto mostra i valori misurati della corrente $I$ nel circuito in funzione della tensione applicata $U$.
+Un circuito contiene una diodo e due resistori con valori di resistenza $R_1$ e $R_2$. Il grafico accanto mostra i valori misurati della corrente $I$ nel circuito in funzione della tensione applicata $U$.
 
 Quali valori di resistenza corrispondono meglio ai valori misurati mostrati?
 
@@ -1217,9 +1297,16 @@ Quali valori di resistenza corrispondono meglio ai valori misurati mostrati?
 - **C.** $R_1 = 470\,\Omega$ e $R_2 = 220\,\Omega$
 - **D.** $R_1 = 470\,\Omega$ e $R_2 = 150\,\Omega$
 
+**Topic:** [[Circuits]]
+**Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]]
+**Objects:** [[Resistor (object)|Resistor]]
+**Fonte:** [Testo (PDF) — p.36](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
-<span class="atom-split" id="q27" data-atom="q27" data-title="IPhO · Soluzioni · scelta multipla — Quesito 27" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/inductor,object/capacitor"></span>
+
+<span class="atom-split" id="q27" data-atom="q27" data-title="IPhO · Soluzioni · scelta multipla — Quesito 27" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/inductor,object/capacitor,topic/oscillations-e-waves,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1250,7 +1337,7 @@ What is the oscillation frequency $f_{12}$ (natural frequency) of the following 
 
 **Problema 27  Circuiti oscillanti**
 
-Un circuito costituito da un induttore ideale e da un condensatore ideale è chiamato circuito oscillatore (LC). I due circuiti oscillanti elettrici superiori con la stessa induttanza $L$ ma con capacità diverse $C_i$ oscillavano senza resistenza alle frequenze indicate:
+Un circuito costituito da un induttore ideale e da un capacitore ideale è chiamato circuito oscillatore (LC). I due circuiti oscillanti elettrici superiori con la stessa induttanza $L$ ma con capacità diverse $C_i$ oscillavano senza resistenza alle frequenze indicate:
 
 $$f_1 = f, \quad f_2 = \frac{4}{3}f$$
 
@@ -1266,10 +1353,11 @@ Qual è la frequenza di oscillazione $f_{12}$ (natural frequency) del seguente s
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Inductor (object)|Inductor]], [[Capacitor (object)|Capacitor]]
 **Fonte:** [Testo (PDF) — p.38](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 
-<span class="atom-split" id="q28" data-atom="q28" data-title="IPhO · Soluzioni · scelta multipla — Quesito 28" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/resistor,object/capacitor,object/inductor"></span>
+<span class="atom-split" id="q28" data-atom="q28" data-title="IPhO · Soluzioni · scelta multipla — Quesito 28" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/resistor,object/capacitor,object/inductor,topic/circuits,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1316,10 +1404,11 @@ Quale dei seguenti diagrammi di circuito rappresenta correttamente il circuito u
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** [[Resistor (object)|Resistor]], [[Capacitor (object)|Capacitor]], [[Inductor (object)|Inductor]]
 **Fonte:** [Testo (PDF) — p.40](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 
-<span class="atom-split" id="q29" data-atom="q29" data-title="IPhO · Soluzioni · scelta multipla — Quesito 29" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/disk"></span>
+<span class="atom-split" id="q29" data-atom="q29" data-title="IPhO · Soluzioni · scelta multipla — Quesito 29" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/disk,topic/thermodynamics,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1362,10 +1451,11 @@ Cosa succede durante il riscaldamento?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Disk (object)|Disk]]
 **Fonte:** [Testo (PDF) — p.42](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 
-<span class="atom-split" id="q30" data-atom="q30" data-title="IPhO · Soluzioni · scelta multipla — Quesito 30" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo"></span>
+<span class="atom-split" id="q30" data-atom="q30" data-title="IPhO · Soluzioni · scelta multipla — Quesito 30" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1392,9 +1482,9 @@ Which temperature in $°\text{C}$ corresponds most closely to $0\,\text{Nups}$?
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Problema 30 – Unità di temperatura**
+**Problema 30 – Unità di misura della temperatura**
 
-L'unità di temperatura fittizia Nups è definita fissando $0\,\text{K} = 1000\,\text{Nups}$, $0\,°\text{C} = 400\,\text{Nups}$ e una variazione lineare con la temperatura.
+L'unità di temperatura fittizia Nups è definita impostando $0\,\text{K} = 1000\,\text{Nups}$, $0\,°\text{C} = 400\,\text{Nups}$ e una variazione lineare con la temperatura.
 
 Quale temperatura in $°\text{C}$ corrisponde più da vicino a $0\,\text{Nups}$?
 
@@ -1403,9 +1493,16 @@ Quale temperatura in $°\text{C}$ corrisponde più da vicino a $0\,\text{Nups}$?
 - **C.** $180\,°\text{C}$
 - **D.** $210\,°\text{C}$
 
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.42](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
-<span class="atom-split" id="q31" data-atom="q31" data-title="IPhO · Soluzioni · scelta multipla — Quesito 31" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo"></span>
+
+<span class="atom-split" id="q31" data-atom="q31" data-title="IPhO · Soluzioni · scelta multipla — Quesito 31" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1432,20 +1529,27 @@ Which substance has the highest specific heat capacity?
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Problema 31 – Calore specifico**
+**Problema 31 – Capacità termica**
 
-La stessa quantità di energia termica viene fornita a quattro campioni di sostanze diverse. La temperatura di $3\,\text{g}$ di sostanza A aumenta di $8\,\text{K}$, la temperatura di $4\,\text{g}$ di sostanza B aumenta di $5\,\text{K}$, la temperatura di $6\,\text{g}$ di sostanza C aumenta di $9\,\text{K}$, e la temperatura di $7\,\text{g}$ di sostanza D aumenta di $4\,\text{K}$.
+La stessa quantità di energia termica viene fornita a quattro campioni di sostanze diverse. La temperatura di $3\,\text{g}$ della sostanza A aumenta di $8\,\text{K}$, la temperatura di $4\,\text{g}$ della sostanza B aumenta di $5\,\text{K}$, la temperatura di $6\,\text{g}$ della sostanza C aumenta di $9\,\text{K}$, e la temperatura di $7\,\text{g}$ della sostanza D aumenta di $4\,\text{K}$.
 
-Quale sostanza ha la capacità termica specifica più alta?
+Quale sostanza ha la capacità termica specifica più elevata?
 
 - **A.** A
 - **B.** B
 - **C.** C
 - **D.** D
 
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.43](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
-<span class="atom-split" id="q32" data-atom="q32" data-title="IPhO · Soluzioni · scelta multipla — Quesito 32" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo"></span>
+
+<span class="atom-split" id="q32" data-atom="q32" data-title="IPhO · Soluzioni · scelta multipla — Quesito 32" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1474,18 +1578,25 @@ What was the mass of the ice cube when it was dropped into the water?
 
 **Problema 32 – Bollitore con cubetto di ghiaccio**
 
-L'acqua viene riscaldata in un bollitore. Durante il riscaldamento, un cubetto di ghiaccio alla temperatura $\vartheta_0 = 0\,°\text{C}$ viene gettato nell'acqua. La Figura 7 mostra la temperatura dell'acqua in funzione del tempo. La potenza di riscaldamento del bollitore è $900\,\text{W}$. Il calore specifico dell'acqua è $c = 4{,}2\,\text{kJ\,kg}^{-1}\,\text{K}^{-1}$ e il calore latente di fusione del ghiaccio è $h = 335\,\text{kJ\,kg}^{-1}$.
+L'acqua viene riscaldata in un bollitore. Durante il riscaldamento, un cubetto di ghiaccio a temperatura $\vartheta_0 = 0\,°\text{C}$ viene immerso nell'acqua. La Figura 7 mostra la temperatura dell'acqua in funzione del tempo. La potenza termica del bollitore è $900\,\text{W}$. Il calore specifico dell'acqua è $c = 4{,}2\,\text{kJ\,kg}^{-1}\,\text{K}^{-1}$ e il calore latente specifico di fusione del ghiaccio è $h = 335\,\text{kJ\,kg}^{-1}$.
 
-Qual era la massa del cubetto di ghiaccio al momento in cui è stato gettato nell'acqua?
+Qual era la massa del cubetto di ghiaccio quando fu gettato nell'acqua?
 
 - **A.** $16\,\text{g}$
 - **B.** $26\,\text{g}$
 - **C.** $56\,\text{g}$
 - **D.** $145\,\text{g}$
 
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.44](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
-<span class="atom-split" id="q33" data-atom="q33" data-title="IPhO · Soluzioni · scelta multipla — Quesito 33" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/tank-container"></span>
+
+<span class="atom-split" id="q33" data-atom="q33" data-title="IPhO · Soluzioni · scelta multipla — Quesito 33" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/tank-container,topic/thermodynamics,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1507,29 +1618,36 @@ Which of the following statements is then correct for the melting of the ice in 
 **Topic:** [[Thermodynamics]], [[Circuits]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Physical Modeling (metodo)|Physical Modeling]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.46](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 **Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Problema 33 – Ghiaccio che si scioglie**
+**Problema 33 – Fusione del ghiaccio**
 
-In un freddo giorno invernale, tre scatole di legno identiche e non isolate si trovano all'esterno della casa, ognuna riempita con la stessa quantità di ghiaccio alla temperatura $0{,}0\,°\text{C}$. Per fondere il ghiaccio, in ciascuna scatola è inserito un elemento riscaldante elettrico. Gli elementi riscaldanti sono identici, ma funzionano a tensioni diverse.
+In una fredda giornata invernale, all'esterno della casa si trovano tre scatole di legno identiche e non isolate; ciascuna è piena della stessa quantità di ghiaccio alla temperatura $0{,}0\,°\text{C}$. Per far sciogliere il ghiaccio, in ciascuna scatola viene collocato un elemento riscaldante elettrico. Gli elementi riscaldanti sono identici, ma vengono alimentati con tensioni diverse.
 
-Nella prima scatola, l'elemento riscaldante è alimentato con una tensione di $80\,\text{V}$. Tutto il ghiaccio si scioglie in $20{,}0\,\text{min}$. Una tensione di $120\,\text{V}$ viene applicata all'elemento riscaldante della seconda scatola, dopo di che il ghiaccio si scioglie completamente in soli $4{,}0\,\text{min}$. Nella terza scatola, viene utilizzata una tensione di $40\,\text{V}$ per l'elemento riscaldante.
+Nella prima scatola, l'elemento riscaldante funziona a una tensione di $80\,\text{V}$. Successivamente, tutto il ghiaccio si scioglie in $20{,}0\,\text{min}$. All'elemento riscaldante della seconda scatola viene applicata una tensione di $120\,\text{V}$; dopo di ciò, il ghiaccio si scioglie completamente in soli $4{,}0\,\text{min}$. Nella terza scatola, per l'elemento riscaldante si utilizza una tensione di $40\,\text{V}$.
 
-Quale delle seguenti affermazioni è corretta per lo scioglimento del ghiaccio nella terza scatola?
+Quale delle seguenti affermazioni è allora corretta per la fusione del ghiaccio nella terza scatola?
 
-- **A.** Lo scioglimento di tutto il ghiaccio nella terza scatola richiede circa $80\,\text{min}$.
-- **B.** Lo scioglimento di tutto il ghiaccio nella terza scatola richiede circa $100\,\text{min}$.
-- **C.** Lo scioglimento di tutto il ghiaccio nella terza scatola richiede circa $130\,\text{min}$.
-- **D.** Con la tensione utilizzata, non è possibile sciogliere tutto il ghiaccio.
+- **A.** Per sciogliere tutto il ghiaccio nella terza scatola occorrono circa $80\,\text{min}$.
+- **B.** Per sciogliere tutto il ghiaccio nella terza scatola occorrono circa $100\,\text{min}$.
+- **C.** Per sciogliere tutto il ghiaccio nella terza scatola occorrono circa $130\,\text{min}$.
+- **D.** Con la tensione impiegata, non è possibile sciogliere tutto il ghiaccio.
+
+**Topic:** [[Thermodynamics]], [[Circuits]]
+**Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Physical Modeling (metodo)|Physical Modeling]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
+**Fonte:** [Testo (PDF) — p.46](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 
-<span class="atom-split" id="q34" data-atom="q34" data-title="IPhO · Soluzioni · scelta multipla — Quesito 34" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/rod"></span>
+<span class="atom-split" id="q34" data-atom="q34" data-title="IPhO · Soluzioni · scelta multipla — Quesito 34" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/rod,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1560,24 +1678,31 @@ How do the heat powers $P_\text{I}$, $P_\text{II}$, and $P_\text{III}$ transmitt
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Problema 34 – Conduzione del calore**
+**Problema 34 – Conduzione termica**
 
-Gli estremi di tre barre metalliche cilindriche realizzate con lo stesso materiale vengono mantenuti a temperature costanti:
+Le estremità di tre barre metalliche circolari, realizzate con un materiale identico, sono ciascuna mantenute a temperature costanti:
 
 - Barra I: diametro $2{,}0\,\text{cm}$, lunghezza $20\,\text{cm}$, temperature: $50\,°\text{C}$ e $20\,°\text{C}$
 - Barra II: diametro $3{,}0\,\text{cm}$, lunghezza $50\,\text{cm}$, temperature: $60\,°\text{C}$ e $30\,°\text{C}$
 - Barra III: diametro $4{,}0\,\text{cm}$, lunghezza $80\,\text{cm}$, temperature: $70\,°\text{C}$ e $40\,°\text{C}$
 
-Come si confrontano le potenze termiche $P_\text{I}$, $P_\text{II}$ e $P_\text{III}$ trasmesse attraverso le barre per conduzione termica?
+In che modo si confrontano tra loro le potenze termiche $P_\text{I}$, $P_\text{II}$ e $P_\text{III}$ trasmesse attraverso le aste per conduzione termica?
 
 - **A.** $P_\text{I} < P_\text{II} = P_\text{III}$
 - **B.** $P_\text{I} = P_\text{II} < P_\text{III}$
 - **C.** $P_\text{II} < P_\text{I} = P_\text{III}$
 - **D.** $P_\text{III} < P_\text{II} < P_\text{I}$
 
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Rod (object)|Rod]]
+**Fonte:** [Testo (PDF) — p.48](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
-<span class="atom-split" id="q35" data-atom="q35" data-title="IPhO · Soluzioni · scelta multipla — Quesito 35" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/resistor"></span>
+
+<span class="atom-split" id="q35" data-atom="q35" data-title="IPhO · Soluzioni · scelta multipla — Quesito 35" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/resistor,topic/circuits,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1622,12 +1747,17 @@ Quali sono i valori approssimati dei due resistori?
 
 <!--fig:start-->
 ![[_attachments/IPhO_MC_Aufgaben_Lsg/IPhO_MC_Aufgaben_Lsg_p49_f3.png]]
-*Immagine a infrarossi delle resistenze*
+*Infrared image of the resistors*
 <!--fig:end-->
+**Topic:** [[Circuits]], [[Thermodynamics]]
+**Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Resistor (object)|Resistor]]
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 
-<span class="atom-split" id="q36" data-atom="q36" data-title="IPhO · Soluzioni · scelta multipla — Quesito 36" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo"></span>
+<span class="atom-split" id="q36" data-atom="q36" data-title="IPhO · Soluzioni · scelta multipla — Quesito 36" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1670,10 +1800,11 @@ Qual è la potenza irradiata quando la temperatura del metallo è sollevata a $1
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.51](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 
-<span class="atom-split" id="q37" data-atom="q37" data-title="IPhO · Soluzioni · scelta multipla — Quesito 37" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/planet,object/star"></span>
+<span class="atom-split" id="q37" data-atom="q37" data-title="IPhO · Soluzioni · scelta multipla — Quesito 37" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/planet,object/star,topic/thermodynamics,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1702,18 +1833,25 @@ By approximately how much could the mean temperature $T$ at the Earth's surface,
 
 **Problema 37 – Fermare il riscaldamento globale**
 
-Il folle scienziato Knox ha trovato un metodo per fermare il riscaldamento globale. A questo scopo, vuole aumentare il raggio $r$ dell'orbita terrestre, supposta circolare, di un valore $1{,}0\,\%$.
+Il folle scienziato Knox ha trovato un metodo per fermare il riscaldamento globale. A tal fine, vuole aumentare il raggio $r$ dell'orbita terrestre, supposta circolare, di $1{,}0\,\%$.
 
-Di circa quanto potrebbe diminuire la temperatura media $T$ alla superficie terrestre, che attualmente è di circa $15\,°\text{C}$, come conseguenza?
+Di quanto, all'incirca, potrebbe diminuire la temperatura media $T$ alla superficie terrestre, attualmente pari a circa $15\,°\text{C}$, a seguito di ciò?
 
 - **A.** circa $0{,}7\,\text{K}$
 - **B.** circa $1{,}4\,\text{K}$
 - **C.** circa $2{,}8\,\text{K}$
 - **D.** circa $5{,}6\,\text{K}$
 
+**Topic:** [[Thermodynamics]], [[Astrophysics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
+**Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]]
+**Fonte:** [Testo (PDF) — p.52](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
-<span class="atom-split" id="q38" data-atom="q38" data-title="IPhO · Soluzioni · scelta multipla — Quesito 38" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/gas"></span>
+
+<span class="atom-split" id="q38" data-atom="q38" data-title="IPhO · Soluzioni · scelta multipla — Quesito 38" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/gas,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1760,10 +1898,11 @@ Quali dei seguenti grafici rappresentano correttamente il processo ciclico?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.53](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 
-<span class="atom-split" id="q39" data-atom="q39" data-title="IPhO · Soluzioni · scelta multipla — Quesito 39" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/gas"></span>
+<span class="atom-split" id="q39" data-atom="q39" data-title="IPhO · Soluzioni · scelta multipla — Quesito 39" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/gas,topic/thermodynamics,topic/kinetic-theory"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1794,20 +1933,27 @@ How much water vapour (in $\text{g\,m}^{-3}$) is present in the air in the bathr
 
 **Problema 39 – Aria umida nel bagno**
 
-Dopo un lungo doccia, la temperatura nel bagno è $28\,°\text{C}$ e l'umidità relativa è $80\,\%$.
+Dopo una lunga doccia, la temperatura nel bagno è $28\,°\text{C}$ e l'umidità relativa è $80\,\%$.
 
-La figura accanto mostra la curva della pressione di saturazione del vapore acqueo. Essa fornisce la massima pressione parziale di vapore acqueo $p_\text{sat}$ possibile a una temperatura $\vartheta$ prima che il vapore acqueo nell'aria si condensi.
+La figura adiacente mostra la curva della pressione di saturazione del vapore acqueo. Essa fornisce la pressione massima del vapore acqueo $p_\text{sat}$ possibile a una temperatura $\vartheta$ prima che il vapore acqueo presente nell'aria condensi.
 
-Quanta quantità di vapore acqueo (in $\text{g\,m}^{-3}$) è presente nell'aria del bagno? Utilizzare il valore $M_\text{Wasser} = 18{,}0\,\text{g\,mol}^{-1}$ per la massa molare dell'acqua.
+Quanta vapore acqueo (in $\text{g\,m}^{-3}$) è presente nell'aria del bagno? Utilizza il valore $M_\text{Wasser} = 18{,}0\,\text{g\,mol}^{-1}$ per la massa molare dell'acqua.
 
 - **A.** circa $22\,\text{g\,m}^{-3}$
 - **B.** circa $27\,\text{g\,m}^{-3}$
 - **C.** circa $2{,}3 \cdot 10^2\,\text{g\,m}^{-3}$
 - **D.** circa $3{,}0 \cdot 10^3\,\text{g\,m}^{-3}$
 
+**Topic:** [[Thermodynamics]], [[Kinetic Theory]]
+**Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Gas (object)|Gas]]
+**Fonte:** [Testo (PDF) — p.54](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
-<span class="atom-split" id="q40" data-atom="q40" data-title="IPhO · Soluzioni · scelta multipla — Quesito 40" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo"></span>
+
+<span class="atom-split" id="q40" data-atom="q40" data-title="IPhO · Soluzioni · scelta multipla — Quesito 40" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1854,10 +2000,11 @@ Angolo di incidenza: $45°$
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.55](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 
-<span class="atom-split" id="q41" data-atom="q41" data-title="IPhO · Soluzioni · scelta multipla — Quesito 41" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo"></span>
+<span class="atom-split" id="q41" data-atom="q41" data-title="IPhO · Soluzioni · scelta multipla — Quesito 41" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1900,10 +2047,11 @@ Qual è la distanza $x$ del punto di ingresso dalla superficie di confine superi
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.57](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 
-<span class="atom-split" id="q42" data-atom="q42" data-title="IPhO · Soluzioni · scelta multipla — Quesito 42" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/lens"></span>
+<span class="atom-split" id="q42" data-atom="q42" data-title="IPhO · Soluzioni · scelta multipla — Quesito 42" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/lens,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1946,10 +2094,11 @@ A che distanza dalla lente si forma l'immagine quando la distanza tra l'oggetto 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.59](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 
-<span class="atom-split" id="q43" data-atom="q43" data-title="IPhO · Soluzioni · scelta multipla — Quesito 43" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/lens"></span>
+<span class="atom-split" id="q43" data-atom="q43" data-title="IPhO · Soluzioni · scelta multipla — Quesito 43" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/lens,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -2012,10 +2161,11 @@ Quali obiettivi sono stati usati in ciascun esperimento?
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.60](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 
-<span class="atom-split" id="q44" data-atom="q44" data-title="IPhO · Soluzioni · scelta multipla — Quesito 44" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/lens"></span>
+<span class="atom-split" id="q44" data-atom="q44" data-title="IPhO · Soluzioni · scelta multipla — Quesito 44" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/lens,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -2051,11 +2201,11 @@ What is the focal length of the lens? (Positive focal lengths denote converging 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Problem 44 – Two Images**
+**Problema 44 – Due immagini**
 
-È stata scattata con una fotocamera di smartphone una foto di una bottiglia da bere posta a una distanza di circa $35\,\text{cm}$ dalla fotocamera. Nella foto, lo sfondo, distante circa $5{,}8\,\text{m}$, appare sfocato. Se ora un obiettivo è posizionato direttamente davanti alla fotocamera, nella foto lo sfondo appare nitido attraverso l'obiettivo.
+Con la fotocamera di uno smartphone si scatta una foto a una bottiglia per bevande posta a una distanza di circa $35\,\text{cm}$ dalla fotocamera. Nella foto, lo sfondo, situato a circa $5{,}8\,\text{m}$ di distanza, appare sfocato. Se ora si posiziona una lente direttamente davanti alla fotocamera, nella foto lo sfondo appare nitido attraverso la lente.
 
-Qual è la lunghezza focale della lente? (Lenti di convergenza e di divergenza)
+Qual è la lunghezza focale della lente? (Le lunghezze focali positive indicano lenti convergenti, quelle negative lenti divergenti.)
 
 - **A.** circa $-35\,\text{cm}$
 - **B.** circa $-18\,\text{cm}$
@@ -2068,7 +2218,7 @@ Qual è la lunghezza focale della lente? (Lenti di convergenza e di divergenza)
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/IPhO_MC_Aufgaben_Lsg/IPhO_MC_Aufgaben_Lsg_p62_f5.png]]
-*Photo with lens, background sharp*
+*Foto con obiettivo, sfondo nitido*
 <!--fig:end-->
 
 **Topic:** [[Geometric Optics]]
@@ -2076,10 +2226,11 @@ Qual è la lunghezza focale della lente? (Lenti di convergenza e di divergenza)
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.62](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 
-<span class="atom-split" id="q45" data-atom="q45" data-title="IPhO · Soluzioni · scelta multipla — Quesito 45" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/diffraction-grating,object/screen"></span>
+<span class="atom-split" id="q45" data-atom="q45" data-title="IPhO · Soluzioni · scelta multipla — Quesito 45" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/diffraction-grating,object/screen,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -2117,11 +2268,11 @@ What is the wavelength of the laser light emitted by the second laser?
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Problema 45  Interferenza**
+**Problema 45 – Interferenza**
 
-In un esperimento, la luce laser monocromatica cade perpendicularmente su una griglia ottica con $300\,\text{Linien\,mm}^{-1}$. Behind the grating, il pattern di interferenza è osservato su uno schermo. La distanza dallo schermo alla griglia è molto grande rispetto all'entità del modello di interferenza.
+In un esperimento, la luce laser monocromatica incide perpendicolarmente su un reticolo ottico con $300\,\text{Linien\,mm}^{-1}$. Dietro il reticolo, il pattern di interferenza viene osservato su uno schermo. La distanza tra lo schermo e il reticolo è molto grande rispetto all'estensione del pattern di interferenza.
 
-Le immagini adiacenti a scala di grigio mostrano i pattern di interferenza prodotti sullo schermo quando si utilizzano due laser con lunghezze d'onda diverse. La lunghezza d'onda del primo laser è $650\,\text{nm}$.
+Le immagini in scala di grigi adiacenti mostrano i motivi di interferenza prodotti sullo schermo quando si utilizzano due laser con lunghezze d'onda diverse. La lunghezza d'onda del primo laser è $650\,\text{nm}$.
 
 Qual è la lunghezza d'onda della luce laser emessa dal secondo laser?
 
@@ -2132,11 +2283,11 @@ Qual è la lunghezza d'onda della luce laser emessa dal secondo laser?
 
 <!--fig:start-->
 ![[_attachments/IPhO_MC_Aufgaben_Lsg/IPhO_MC_Aufgaben_Lsg_p64_f6.png]]
-*Interference pattern, laser da 650 nm*
+*Schema di interferenza, laser da 650 nm*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/IPhO_MC_Aufgaben_Lsg/IPhO_MC_Aufgaben_Lsg_p64_f7.png]]
-*Interference pattern, second laser*
+*Schema di interferenza, secondo laser*
 <!--fig:end-->
 
 **Topic:** [[Wave Optics]]
@@ -2144,10 +2295,11 @@ Qual è la lunghezza d'onda della luce laser emessa dal secondo laser?
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Diffraction Grating (object)|Diffraction Grating]], [[Screen (object)|Screen]]
 **Fonte:** [Testo (PDF) — p.64](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 
-<span class="atom-split" id="q46" data-atom="q46" data-title="IPhO · Soluzioni · scelta multipla — Quesito 46" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo"></span>
+<span class="atom-split" id="q46" data-atom="q46" data-title="IPhO · Soluzioni · scelta multipla — Quesito 46" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,topic/wave-optics,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -2178,20 +2330,27 @@ At what rate does the thickness $d$ of the water layer on the glass decrease?
 
 **Problema 46 – Riflessione da uno strato d'acqua**
 
-La superficie di una lastra di vetro liscia e orizzontale è ricoperta da uno strato sottile e piano d'acqua. Una luce monocromatica di lunghezza d'onda $680\,\text{nm}$ incide dall'alto sulla superficie dell'acqua con un angolo $\alpha = 30°$ rispetto alla normale alla superficie. L'indice di rifrazione della lastra di vetro è $1{,}50$ e quello dell'acqua è $1{,}33$.
+La superficie di una lastra di vetro liscia e orizzontale è ricoperta da uno strato sottile e piatto d'acqua. Una luce monocromatica di lunghezza d'onda $680\,\text{nm}$ incide dall'alto sulla superficie dell'acqua con un angolo $\alpha = 30°$ rispetto alla normale alla superficie. L'indice di rifrazione della lastra di vetro è $1{,}50$ e quello dell'acqua è $1{,}33$.
 
-A causa dell'evaporazione dell'acqua, l'intensità della luce riflessa varia periodicamente. Tra due massimi di intensità si verifica un intervallo di tempo $15\,\text{min}$.
+A causa dell'evaporazione dell'acqua, l'intensità della luce riflessa varia periodicamente. Tra due massimi di intensità trascorre un intervallo di tempo pari a $15\,\text{min}$.
 
-A quale velocità diminuisce lo spessore $d$ dello strato d'acqua sul vetro?
+Con quale tasso diminuisce lo spessore $d$ dello strato d'acqua sul vetro?
 
 - **A.** circa $0{,}3\,\mu\text{m\,h}^{-1}$
 - **B.** circa $1\,\mu\text{m\,h}^{-1}$
 - **C.** circa $3\,\mu\text{m\,h}^{-1}$
 - **D.** circa $9\,\mu\text{m\,h}^{-1}$
 
+**Topic:** [[Wave Optics]], [[Geometric Optics]]
+**Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Snell's Law (metodo)|Snell's Law]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.65](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
-<span class="atom-split" id="q47" data-atom="q47" data-title="IPhO · Soluzioni · scelta multipla — Quesito 47" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo"></span>
+
+<span class="atom-split" id="q47" data-atom="q47" data-title="IPhO · Soluzioni · scelta multipla — Quesito 47" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,topic/wave-optics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -2234,10 +2393,11 @@ Qual è la frequenza $f$ della radiazione?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.67](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 
-<span class="atom-split" id="q48" data-atom="q48" data-title="IPhO · Soluzioni · scelta multipla — Quesito 48" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo"></span>
+<span class="atom-split" id="q48" data-atom="q48" data-title="IPhO · Soluzioni · scelta multipla — Quesito 48" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,topic/nuclear-e-particle-physics,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -2280,10 +2440,11 @@ Quanto deve essere spessa la finestra di vetro di piombo in modo che l'intensit�
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.68](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 
-<span class="atom-split" id="q49" data-atom="q49" data-title="IPhO · Soluzioni · scelta multipla — Quesito 49" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/atom"></span>
+<span class="atom-split" id="q49" data-atom="q49" data-title="IPhO · Soluzioni · scelta multipla — Quesito 49" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/atom,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -2320,18 +2481,25 @@ Gli atomi di un elemento fittizio occupano stati ai livelli energetici
 
 $$E_n = -\frac{C}{n^2} \quad \text{mit} \quad n = 1, 2, \ldots$$
 
-dove $C$ è una costante. Solo le righe della serie di transizioni allo stato fondamentale $n = 1$ si trovano nell'intervallo ottico, ma queste giacciono interamente al suo interno.
+dove $C$ è una costante. Solo le righe della serie di transizioni verso lo stato fondamentale $n = 1$ ricadono nell'intervallo ottico, ma queste vi ricadono interamente.
 
-Quale degli spettri mostrati qui sotto, opportunamente scalato in lunghezza d'onda, rappresenta correttamente le righe di emissione dell'elemento descritto?
+Quale dei spettri mostrati di seguito, scalati linearmente in lunghezza d'onda, rappresenta correttamente le righe di emissione dell'elemento descritto?
 
 - **A.** Spettro A
 - **B.** Spettro B
 - **C.** Spettro C
 - **D.** Spettro D
 
+**Topic:** [[Modern-Quantum Physics]]
+**Metodi:** [[Bohr Model & Quantization (metodo)|Bohr Model & Quantization]], [[Photon Energy Relation (metodo)|Photon Energy Relation]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Atom (object)|Atom]]
+**Fonte:** [Testo (PDF) — p.69](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
-<span class="atom-split" id="q50" data-atom="q50" data-title="IPhO · Soluzioni · scelta multipla — Quesito 50" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/nucleus"></span>
+
+<span class="atom-split" id="q50" data-atom="q50" data-title="IPhO · Soluzioni · scelta multipla — Quesito 50" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/nucleus,topic/nuclear-e-particle-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -2386,10 +2554,11 @@ Quale delle tre coppie di nuclidi appartiene a quale diagramma?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Nucleus (object)|Nucleus]]
 **Fonte:** [Testo (PDF) — p.70](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 
-<span class="atom-split" id="q51" data-atom="q51" data-title="IPhO · Soluzioni · scelta multipla — Quesito 51" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo"></span>
+<span class="atom-split" id="q51" data-atom="q51" data-title="IPhO · Soluzioni · scelta multipla — Quesito 51" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,topic/special-relativity"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -2432,10 +2601,11 @@ Quanto tempo dovranno aspettare gli abitanti della Terra tra il lancio della nav
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.72](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 
-<span class="atom-split" id="q52" data-atom="q52" data-title="IPhO · Soluzioni · scelta multipla — Quesito 52" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo"></span>
+<span class="atom-split" id="q52" data-atom="q52" data-title="IPhO · Soluzioni · scelta multipla — Quesito 52" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,topic/newtonian-mechanics,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -2488,10 +2658,11 @@ Che potenza è resa disponibile dal vento alla turbina quando la velocità del v
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.73](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 
-<span class="atom-split" id="q53" data-atom="q53" data-title="IPhO · Soluzioni · scelta multipla — Quesito 53" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo"></span>
+<span class="atom-split" id="q53" data-atom="q53" data-title="IPhO · Soluzioni · scelta multipla — Quesito 53" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,topic/special-relativity,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -2538,10 +2709,11 @@ Quale delle seguenti espressioni potrebbe essere una espressione adatta per la p
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.74](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 
-<span class="atom-split" id="q54" data-atom="q54" data-title="IPhO · Soluzioni · scelta multipla — Quesito 54" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/planet,object/satellite"></span>
+<span class="atom-split" id="q54" data-atom="q54" data-title="IPhO · Soluzioni · scelta multipla — Quesito 54" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/planet,object/satellite,topic/gravitation,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -2576,7 +2748,7 @@ What are the values of the exponents $\alpha$, $\beta$, and $\gamma$?
 
 Sebbene un'épace strata di ghiaccio rifletta una grande parte dell'incidente di luce solare sulla luna di Saturno Enceladus, la sonda spaziale Cassini è stata in grado di fotografare fonti d'acqua diverse centinaia di chilometri di altezza sulla sua superficie. La luna ottiene l'energia necessaria per questo dalle forze del marea.
 
-Considerare un corpo celeste di radius $r$ orbitando un pianeta di massa $M_P$ in un'orbita con semi-asse maggiore $a$ e eccentricità $e$. La potenza di riscaldamento sperimentato dal corpo può essere espresso come:
+Considerare un corpo celeste di radius $r$ orbitando un pianeta di massa $M_P$ in un'orbita con semi-asse maggiore $a$ e eccentricità $e$. Il potere di riscaldamento sperimentato dal corpo può essere espresso come:
 
 $$P \approx \frac{21}{100}\, r^5\, e^2\, G^\alpha\, M_P^\beta\, a^\gamma$$
 
@@ -2592,10 +2764,11 @@ Quali sono i valori degli esponenti $\alpha$, $\beta$ e $\gamma$?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Planet (object)|Planet]], [[Satellite (object)|Satellite]]
 **Fonte:** [Testo (PDF) — p.75](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 
-<span class="atom-split" id="q55" data-atom="q55" data-title="IPhO · Soluzioni · scelta multipla — Quesito 55" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo"></span>
+<span class="atom-split" id="q55" data-atom="q55" data-title="IPhO · Soluzioni · scelta multipla — Quesito 55" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,topic/modern-quantum-physics,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -2622,13 +2795,20 @@ Which of the following expressions could be a suitable expression for the force 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Problema 55 – Due lastre nel vuoto**
+**Problema 55 – Due piastre nel vuoto**
 
-Due lastre conduttrici parallele di area $A$ si trovano a una distanza $d$ l'una dall'altra nel vuoto. A causa dell’effetto Casimir quantistico-meccanico, tra le lastre agisce una forza che dipende dalla velocità della luce $c$ nel vuoto e dalla costante di Planck ridotta $\hbar = \dfrac{h}{2\pi}$.
+Due piastre conduttrici parallele di area $A$ sono disposte a una distanza di $d$ l'una dall'altra nel vuoto. A causa dell'effetto Casimir di natura quantomeccanica, tra le piastre agisce una forza che dipende dalla velocità della luce $c$ nel vuoto e dalla costante di Planck ridotta $\hbar = \dfrac{h}{2\pi}$.
 
-Quale delle seguenti espressioni potrebbe essere un'espressione adeguata per la forza $F$ con cui le lastre sono spinte insieme?
+Quale delle seguenti espressioni potrebbe essere un'espressione adeguata per la forza $F$ con cui le piastre vengono spinte l'una contro l'altra?
 
 - **A.** $F = \dfrac{\pi^2\, \hbar c}{240\, d^3\, A}$
 - **B.** $F = \dfrac{\pi^2\, \hbar c}{240\, d^3\, A^2}$
 - **C.** $F = \dfrac{\pi^2\, \hbar c}{240\, d^4\, A}$
 - **D.** $F = \dfrac{\pi^2\, \hbar c}{240\, d^4\, A^2}$
+
+**Topic:** [[Modern-Quantum Physics]], [[Electrostatics]]
+**Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.77](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)

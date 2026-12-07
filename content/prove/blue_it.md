@@ -48,11 +48,9 @@ Trova $\alpha$, $\beta$ e $\gamma$ usando l'analisi dimensionale.
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Fundamental Constants and Dimensional Analysis**
+**Fundamental Constants and Dimensional Analysis** **1.1** *(0.8 pt)* Find, in terms of the dimensions of length, mass, time, and temperature, the dimensions of the fundamental constants: Planck's constant $\hbar$, the speed of light $c$, the universal gravitational constant $G$, and Boltzmann's constant $k_B$.
 
-**1.1** *(0.8 pt)*  Find, in terms of the dimensions of length, mass, time, and temperature, the dimensions of the fundamental constants: Planck's constant $\hbar$, the speed of light $c$, the universal gravitational constant $G$, and Boltzmann's constant $k_B$.
-
-**1.2** *(0.5 pt)*  The Stefan-Boltzmann law states that the power emitted by a black body — i.e., the energy radiated per unit time per unit surface area — is given by
+**1.2** *(0.5 pt)* The Stefan-Boltzmann law states that the emission power of a black body—that is, the energy radiated per unit time per unit surface area—is equal to
 
 $$\frac{P}{A} = \sigma\, T^4,$$
 
@@ -60,13 +58,22 @@ where $\sigma$ is the Stefan-Boltzmann constant and $T$ is the absolute temperat
 
 Determine the dimensions of the Stefan-Boltzmann constant $[\sigma]$ in terms of the dimensions of length, mass, time, and temperature.
 
-**1.3** *(1.0 pt)*  The Stefan-Boltzmann constant is not a fundamental constant and thus can be expressed in terms of the fundamental constants as
+**1.3** *(1.0 pt)* The Stefan-Boltzmann constant is not a fundamental constant and therefore can be expressed in terms of the fundamental constants in the form
 
 $$\sigma \sim \hbar^{\alpha}\, c^{\beta}\, k_B^{\gamma}.$$
 
-In this relation, $\sim$ denotes a dimensionless factor whose value is of the order of unity (which we take to be 1).
+In this report, $\sim$ denotes a dimensionless factor whose value is of order unity (which we set equal to 1).
 
 Find $\alpha$, $\beta$, and $\gamma$ using dimensional analysis.
+
+
+---
+
+**Topic:** [[Thermodynamics]], [[Order-of-Magnitude Estimation]]
+**Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1oNRGVJiad7mYNCSatM1KE965t_H1ogo_/view)
 
 
 
@@ -112,29 +119,23 @@ Trova $\alpha$, $\beta$, $\gamma$ e $\delta$.
 
 <div class="qlang-split" data-lang="en"></div>
 
-**La Fisica dei Buchi Neri**
-> In this part of the problem we propose to find some properties of black holes using dimensional analysis. According to a physical law known as the "bald theorem", all the characteristics of the black hole that will be considered in this problem depend only on the mass of the black hole.
->
-> A characteristic of a black hole is the area of its **event horizon**: the outline of the black hole beyond which gravity is so intense that not even light can escape.
->
-> We want to find a relationship between the mass of the black hole $M$ and the area $A$ of its event horizon. This area depends on the black hole mass, the speed of light $c$ and the universal gravitational constant $G$. It will then be written:
-> $$A \sim M^{a}\, c^{b}\, G^{d}.$$
+**The Physics of Black Holes** > In this part of the problem, we aim to find some properties of black holes using dimensional analysis. According to a physical law known as the "baldness theorem," all characteristics of the black hole that will be considered in this problem depend solely on the black hole's mass. > > One characteristic of a black hole is the area of its **event horizon**: the boundary of the black hole beyond which gravity is so intense that not even light can escape. > > We want to find a relationship between the black hole's mass $M$ and the area $A$ of its event horizon. This area depends on the black hole's mass, the speed of light $c$, and the universal gravitational constant $G$. Therefore, we will write: > $$A \sim M^{a}\, c^{b}\, G^{d}.$$
 
-**2.1** *(0.8 pt)*  Usa l'analisi dimensionale per trovare $a$, $b$ e $d$.
+**2.1** *(0.8 pt)* Use dimensional analysis to find $a$, $b$, and $d$.
 
-**2.2** *(0.2 pt) * From the result found in point 2.1, it is clear that the event horizon area increases with the black hole mass. From the classical physics point of view, nothing can come out of a black hole and so the area of its event horizon can only grow. In analogy with the second principle of thermodynamics, Bekenstein proposed assigning a black hole an entropy $S$ proportional to the area of its event horizon: $S \propto A$.
+**2.2** *(0.2 pt)* From the result obtained in point 2.1, it is clear that the area of the event horizon increases with the mass of the black hole. From the standpoint of classical physics, nothing can escape from a black hole, and thus the area of its event horizon can only increase. By analogy with the second law of thermodynamics, Bekenstein proposed assigning to a black hole an entropy $S$ proportional to the area of its event horizon: $S \propto A$.
 
 Use the thermodynamic definition of entropy
 
 $$dS = \frac{dQ}{T}$$
 
-to find the entropy size ($dQ$ is the heat exchanged, $T$ is the absolute temperature of the system).
+To find the dimensions of entropy ($dQ$ represents the heat exchanged, and $T$ is the absolute temperature of the system).
 
-**2.3** *1.1 pt) * As you did in point 1.3, express the dimension constant $\eta$ (such as $S = \eta\, A$) as a function of the fundamental constants $\hbar$, $c$, $G$ and $k_B$:
+**2.3** *(1.1 pt)* As you did in point 1.3, express the dimensional constant $\eta$ (such that $S = \eta\, A$) in terms of the fundamental constants $\hbar$, $c$, $G$, and $k_B$:
 
 $$\eta \sim \hbar^{\alpha}\, c^{\beta}\, G^{\gamma}\, k_B^{\delta}.$$
 
-Trova $\alpha$, $\beta$, $\gamma$ e $\delta$.
+Find $\alpha$, $\beta$, $\gamma$ and $\delta$.
 
 
 ---
@@ -238,20 +239,24 @@ in funzione della massa stessa $M$, della temperatura della radiazione cosmica d
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Black Holes and Cosmic Microwave Background Radiation**
+**Black Holes and Cosmic Microwave Background Radiation** > Consider a black hole exposed to the cosmic microwave background radiation. The cosmic microwave background radiation is blackbody radiation with a temperature of $T_0$ that fills the entire universe. An object with an area of $A$ will therefore receive, per unit time, an energy equal to $\sigma T_0^4 A$. Thus, a black hole loses energy due to Hawking radiation and instead absorbs energy from the cosmic microwave background radiation.
 
-Consider a black hole exposed to the cosmic microwave background radiation. The cosmic microwave background radiation is blackbody radiation with temperature $T_0$, filling the entire universe. An object of area $A$ therefore receives energy per unit time equal to $\sigma T_0^4 A$. A black hole thus loses energy due to Hawking radiation and simultaneously absorbs energy from the cosmic microwave background radiation.
-
-**4.1** *(0.8 pt)* Find the rate of change of the mass of a black hole,
+**4.1** *(0.8 pt)* Find the rate at which the mass of a black hole changes,
 
 $$\frac{dM}{dt} = f\!\left(M,\, T_0,\, \hbar,\, c,\, G,\, k_B\right),$$
 
-as a function of its own mass $M$, the temperature of the cosmic microwave background radiation $T_0$, and fundamental constants.
+as a function of the mass itself $M$, the temperature of the cosmic microwave background radiation $T_0$, and the universal constants.
 
-**4.2** *(0.4 pt)* For a certain value of mass $M^*$, the rate of change of mass vanishes. Find $M^*$ and express it in terms of $T_0$ and fundamental constants.
+**4.2** *(0.4 pt)* For a certain value of the mass $M^*$, the rate of change of the mass vanishes. Find $M^*$ and express it in terms of $T_0$ and the fundamental constants.
 
-**4.3** *(0.2 pt)* Based on your result in part 4.2, substitute $M^*$ into your answer to question 4.1 and express the rate of change of mass of a black hole in terms of $M$, $M^*$, and fundamental constants.
+**4.3** *(0.2 pt)* Based on what you found in point 4.2, substitute $M^*$ in your answer to question 4.1 and express the rate at which the mass of a black hole changes in terms of $M$, $M^*$, and the fundamental constants.
 
 **4.4** *(0.4 pt)* Find the Hawking temperature $T_H^*$ for a black hole in thermal equilibrium with the cosmic microwave background radiation.
 
-**4.5** *(0.6 pt)* Is the equilibrium mentioned in the previous point stable or unstable? Why? (Express your answer mathematically.)
+**4.5** *(0.6 pt)* Is the equilibrium mentioned in the preceding point stable or unstable? Why? (Express your answer in mathematical form.)
+
+**Topic:** [[Thermodynamics]], [[Gravitation]], [[Astrophysics]]
+**Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Differential Equations (metodo)|Differential Equations]], [[Physical Modeling (metodo)|Physical Modeling]], [[Conservation Laws (metodo)|Conservation Laws]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Black Hole (object)|Black Hole]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1oNRGVJiad7mYNCSatM1KE965t_H1ogo_/view)

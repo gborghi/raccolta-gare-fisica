@@ -53,7 +53,7 @@ Una particella subatomica appena scoperta, il mesone $S$, ha una massa $M$. Quan
 
 a. In un quadro di riferimento in cui il mesone $S$ è a riposo, determinare
 - i. l'energia cinetica,
-- ii. la quantità di moto; e
+- ii. l'impulso; e
 - III. la velocità
 
 di ogni particella di mesone $P$ in termini di $M$, $\alpha$, velocità di luce $c$ e di eventuali costanti numeriche.
@@ -72,6 +72,8 @@ Scrivere le risposte in termini di $M$, velocità della luce $c$ e qualsiasi cos
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Particle (object)|Particle]]
 **Fonte:** [Testo (PDF) - p.3](https://drive.google.com/file/d/1MOX_sOaCTmhCoKAi0PQi2RCgsvE5YD9V/view)
+
+**Risposta:** **a) i) K = (½ − α)Mc² · ii) p = Mc√(¼ − α²) · iii) v = c√(1 − 4α²) · b) i) v = c/√(1 + α⁻²) con α = d/(cτ) = 1, quindi v = c/√2 · ii) K = (√2 − 1)Mc²**
 
 
 
@@ -153,6 +155,8 @@ c. Qual è $\gamma$ per questo gas?
 **Objects:** [[Heat Engine (object)|Heat Engine]]
 **Fonte:** [Testo (PDF) - p.3](https://drive.google.com/file/d/1MOX_sOaCTmhCoKAi0PQi2RCgsvE5YD9V/view)
 
+**Risposta:** **a) η = 1 − γ(α^(1/γ) − 1)/(α − 1) · b) grafico di log P (verticale) in funzione di log T (orizzontale), perché P ∝ T^(γ/(γ−1)): retta di pendenza γ/(γ − 1) · c) pendenza ≈ 3.5, quindi γ ≈ 1.4**
+
 
 
 <span class="atom-split" id="q03" data-atom="q03" data-title="USAPhO 2012 - Quesito 3" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Elettromagnetismo,topic/electromagnetism,argomento/elettromagnetismo,difficolta/5,multidisciplina/mono,object/cylinder"></span>
@@ -179,7 +183,7 @@ b. Determine the magnetic field for all regions.
 
 **Topic:** [[Electromagnetism]]
 **Metodi:** [[Gauss's Law (metodo)|Gauss's Law]]
-**Metodi:** [[Ampere's Law (metodo)|Ampere's Law]]
+**Metodi:** [[Ampère's Law (metodo)|Ampere's Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Cylinder (object)|Cylinder]]
@@ -207,11 +211,13 @@ b. Determinare il campo magnetico per tutte le regioni.
 
 **Topic:** [[Electromagnetism]]
 **Metodi:** [[Gauss's Law (metodo)|Gauss's Law]]
-**Metodi:** [[Ampere's Law (metodo)|Ampere's Law]]
+**Metodi:** [[Ampère's Law (metodo)|Ampere's Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) - p.4](https://drive.google.com/file/d/1MOX_sOaCTmhCoKAi0PQi2RCgsvE5YD9V/view)
+
+**Risposta:** **a) E = (λ/(2πε₀r))·r̂ × f(r), con f = 0 per r < a; 1 per a < r < 2a; 1/κ per 2a < r < 3a; 1 per 3a < r < 4a; 0 per r > 4a · b) B = (µ₀ωλ_i/2π)·ẑ × g(r), con λ_i = (1 − 1/κ)λ e g = 0 per r < 2a; 1 per 2a < r < 3a; 0 per r > 3a**
 
 
 
@@ -273,6 +279,8 @@ d. Qual è la distanza minima raggiunta tra le masse lungo il loro percorso?
 **Objects:** -
 **Fonte:** [Testo (PDF) - p.4](https://drive.google.com/file/d/1MOX_sOaCTmhCoKAi0PQi2RCgsvE5YD9V/view)
 
+**Risposta:** **a) le masse non possono collidere, a meno che v₀ = 0 (conservazione del momento angolare) · b) Gm/(v₀²l) = 2 · c) orbite chiuse se Gm/(v₀²l) > 1 · d) con α = Gm/(v₀²l): distanza minima d = l per α ≤ 2; d = l/(α − 1) per α > 2**
+
 
 
 <span class="atom-split" id="q05" data-atom="q05" data-title="USAPhO 2012 - Quesito 5" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,topic/newtonian-mechanics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/spring,object/particle"></span>
@@ -316,27 +324,27 @@ c. A second, identical particle begins at position $x(0) = 0$ with velocity $v(0
 
 <div class="qlang-split" data-lang="it"></div>
 
-La domanda B1
+**Domanda B1**
 
-Una particella di massa $m$ si muove con una forza simile a quella di una molla ideale, tranne che la forza respinga la particella dall'origine:
+Una particella di massa $m$ si muove sotto l'azione di una forza simile a quella di una molla ideale, con la differenza che la forza respinge la particella dall'origine:
 
 $$F = +m\alpha^2 x$$
 
-In semplice movimento armonico, la posizione della particella come funzione del tempo può essere scritta
+Nel moto armonico semplice, la posizione della particella in funzione del tempo può essere scritta
 
 $$x(t) = A \cos(\omega t) + B \sin(\omega t)$$
 
-In questo caso, abbiamo
+Allo stesso modo, nel caso di specie abbiamo
 
 $$x(t) = A\, f_1(t) + B\, f_2(t)$$
 
 per alcune funzioni appropriate $f_1$ e $f_2$.
 
-a. $f_1(t)$ e $f_2(t)$ possono essere scelti per avere la formula $e^{rt}$. Quali sono i due valori appropriati di $r$?
+a. $f_1(t)$ e $f_2(t)$ possono essere scelti in modo da avere la forma $e^{rt}$. Quali sono i due valori appropriati di $r$?
 
-b. Supponiamo che la particella inizia alla posizione $x(0) = x_0$ e alla velocità $v(0) = 0$. Che cos'è $x(t)$?
+b. Supponiamo che la particella parta dalla posizione $x(0) = x_0$ con velocità $v(0) = 0$. Qual è $x(t)$?
 
-c. Una seconda particella identica inizia alla posizione $x(0) = 0$ con velocità $v(0) = v_0$. La seconda particella si avvicina sempre di più alla prima con il passare del tempo. Che cos'è $v_0$?
+c. Una seconda particella identica parte dalla posizione $x(0) = 0$ con velocità $v(0) = v_0$. Col passare del tempo, la seconda particella si avvicina sempre di più alla prima. Qual è $v_0$?
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Differential Equations (metodo)|Differential Equations]]
@@ -346,6 +354,7 @@ c. Una seconda particella identica inizia alla posizione $x(0) = 0$ con velocit�
 **Objects:** [[Spring (object)|Spring]]
 **Objects:** [[Particle (object)|Particle]]
 **Fonte:** [Testo (PDF) - p.6](https://drive.google.com/file/d/1MOX_sOaCTmhCoKAi0PQi2RCgsvE5YD9V/view)
+**Risposta:** **a) r = ±α · b) x(t) = (x₀/2)(e^(αt) + e^(−αt)) · c) v₀ = αx₀**
 
 
 
@@ -401,31 +410,31 @@ $$\int_{0}^{\pi} \sin^4\theta\, d\theta = \frac{3\pi}{8}$$
 
 <div class="qlang-split" data-lang="it"></div>
 
-La domanda B2
+**Domanda B2**
 
-Per questo problema, supponiamo l'esistenza di una particella ipotetica nota come un monopolio magnetico. Una tale particella avrebbe una "carica magnetica" $q_m$, e in analogia a una particella carica elettricamente produrrebbe un campo magnetico radialmente diretto di magnitudine
+Per questo problema, si assuma l'esistenza di una particella ipotetica nota come monopolo magnetico. Una tale particella avrebbe una 'carica magnetica' $q_m$ e, per analogia con una particella carica elettricamente, produrrebbe un campo magnetico diretto radialmente di intensità
 
 $$B = \frac{\mu_0}{4\pi}\frac{q_m}{r^2}$$
 
-e sono soggetti a una forza (in assenza di campi elettrici)
+e essere soggetti a una forza (in assenza di campi elettrici)
 
 $$F = q_m B$$
 
-Un monopole magnetico di massa $m$ e carica magnetica $q_m$ è costretto a muoversi su una pista verticale, non magnetica, isolante e senza attrito a forma di U. In fondo alla pista si trova un circuito di filo il cui raggio $b$ è molto inferiore alla larghezza della "U" della pista. La sezione di pista vicino al circuito può quindi essere approssimata come una lunga linea retta. Il filo che costituisce il circuito ha un raggio $a \ll b$ e una resistività $\rho$. Il monopole viene rilasciato dal riposo ad un'altezza $H$ sopra la parte inferiore della pista.
+Un monopolo magnetico di massa $m$ e carica magnetica $q_m$ è vincolato a muoversi su un binario a forma di U, verticale, non magnetico, isolante e privo di attrito. In fondo al binario si trova un anello di filo il cui raggio $b$ è molto inferiore alla larghezza della parte a 'U' del binario. La sezione del binario vicino all'anello può quindi essere approssimata come una lunga linea retta. Il filo che costituisce l'anello ha raggio $a \ll b$ e resistività $\rho$. Il monopolo viene lasciato partire da fermo a un'altezza $H$ sopra il fondo del binario.
 
-Ignorare l'auto-induzione del ciclo, e supporre che il monopolio passa attraverso il ciclo molte volte prima di venire a un riposo.
+Si trascuri l'autoinduttanza del circuito e si supponga che il monopolo attraversi il circuito molte volte prima di fermarsi.
 
-a. Supponiamo che il monopolio sia una distanza $x$ dal centro del ciclo. Qual è il flusso magnetico $\phi_B$ attraverso il ciclo?
+a. Supponiamo che il monopolo si trovi a una distanza $x$ dal centro del loop. Qual è il flusso magnetico $\phi_B$ attraverso il loop?
 
-b. Supponiamo inoltre che il monopole stia viaggiando a una velocità $v$. Qual è l'emf $\mathcal{E}$ nel ciclo?
+b. Supponiamo inoltre che il monopolo si muova con una velocità $v$. Qual è la fem $\mathcal{E}$ nel circuito?
 
-c. Trova la variazione della velocità $\Delta v$ del monopolio in un solo viaggio attraverso il ciclo.
+c. Determina la variazione di velocità $\Delta v$ del monopolo in un singolo passaggio attraverso il loop.
 
-d. Quante volte il monopolio passa attraverso il ciclo prima di riposare?
+d. Quante volte il monopolo attraversa l'anello prima di fermarsi?
 
-e. Approccio alternativo: invece, è possibile scegliere di trovare le risposte sopra indicate all'interno di una costante moltiplicativa senza dimensioni (come $\frac{2}{3}$ o $\frac{\pi}{2}$). Se si effettua solo questo approccio, si potrà ottenere fino al 60% del punteggio possibile per ciascuna parte di questa domanda.
+e. Approccio alternativo: in alternativa, puoi scegliere di trovare le risposte sopra indicate entro un errore pari a una costante moltiplicativa adimensionale (come $\frac{2}{3}$ o $\frac{\pi}{2}$). Se adotti solo questo approccio, potrai ottenere fino al 60% del punteggio possibile per ciascuna parte di questa domanda.
 
-Potrebbe essere meglio usare l'integrale
+Potresti voler fare uso dell'integrale
 
 $$\int_{-\infty}^{\infty} \frac{du}{(1 + u^2)^3} = \frac{3\pi}{8}$$
 
@@ -442,3 +451,4 @@ $$\int_{0}^{\pi} \sin^4\theta\, d\theta = \frac{3\pi}{8}$$
 **Objects:** [[Coil (object)|Coil]]
 **Objects:** [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) - p.7](https://drive.google.com/file/d/1MOX_sOaCTmhCoKAi0PQi2RCgsvE5YD9V/view)
+**Risposta:** **a) Φ_B = (µ₀q_m/2)(1 − cos θ₀) = (µ₀q_m/2)(1 − x/√(b² + x²)) · b) ε = (µ₀q_mv/2)·b²/(b² + x²)^(3/2) = (µ₀q_mv/2b) sin³θ · c) Δv = −(3π/64)·µ₀²q_m²a²/(b²mρ) (negativo, per la legge di Lenz) · d) N = √(2gH)/|Δv| = 64√2·b²mρ√(gH)/(3π µ₀²q_m²a²) · e) approccio alternativo: risultati a meno di una costante moltiplicativa adimensionale**

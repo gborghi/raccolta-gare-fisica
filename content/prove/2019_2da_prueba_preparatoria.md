@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 2019 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/tank-container,object/gas,object/block"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 2019 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/tank-container,object/gas,object/block,topic/thermodynamics,topic/kinetic-theory"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -57,7 +57,7 @@ $R = 8{,}31\ \text{J mol}^{-1}\,\text{K}^{-1}$
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Conservation of Energy (metodo)|Conservation of Energy]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Gas (object)|Gas]], [[Block (object)|Block]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Gas (object)|Gas]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1GDngoBRFe8vXnCkCeAOmqb_ADynP3EyP/view)
 
 
@@ -65,78 +65,57 @@ $R = 8{,}31\ \text{J mol}^{-1}\,\text{K}^{-1}$
 
 Problema 1
 
-In un thermos di 10 l di volume, ci sono 5 litri di azoto liquido (LN2) in equilibrio con il suo gas. Il sistema si trova a una temperatura di 77 K, a una pressione di 1 atm assicurata mediante una valvola.
+In un thermos con un volume di 10 l, ci sono 5 litri di azoto liquido (LN2) in equilibrio con il suo gas. Il sistema si trova a una temperatura di 77 K e a una pressione di 1 atm, mantenuta da una valvola.
 
-Si apre rapidamente il thermos e vi si lascia cadere un cubo di alluminio di 100 g di massa, che è inizialmente a una temperatura di 300 K. Supponiamo che l'azoto gassoso si comporti come un gas ideale e che lo scambio di calore con l'esterno, quando si lascia cadere il cubo, sia trascurabile.
+Se si apre rapidamente il termos e si lascia cadere al suo interno un cubo di alluminio di massa 100 g, inizialmente a una temperatura di 300 K. Si suppone che l'azoto gassoso si comporti come un gas ideale e che lo scambio termico con l'esterno, quando si lascia cadere il cubo, sia trascurabile.
 
-a) Determinate la massa di LN2 e di N2 gassoso che inizialmente si trovano nel thermos.
+a) Determina la massa di LN2 e di N2 gassoso presente inizialmente nel thermos.
 
 Dopo che è stato introdotto il cubo di alluminio:
 
-b) Calcolate la quantità di LN2 che rimane nel thermos.
+b) Calcoli la quantità di LN2 che rimane nel thermos.
 
-c) Calcolate la quantità di N2 gassoso dentro il thermos.
+c) Calcoli la quantità di N2 gassoso all'interno del termos.
 
-d) Calcolate la massa di azoto che è uscita.
+d) Calcoli la massa di azoto che è uscita.
 
-Dati
-Densità del $LN_2$: $807\ \text{g l}^{-1}$
-Calore di vaporizzazione del $LN_2$: $202\ \text{kJ Kg}^{-1}$
-Calore specifico del $N_2$ gassoso: $20{,}7\ \text{J mol}^{-1}\,\text{K}^{-1}$
-Massa atomica N: $14{,}0067$ uma
-Densità dell'alluminio a 300 K: $2{,}7\ \text{g cm}^{-3}$
-Calore specifico dell'alluminio: $0{,}214\ \text{cal g}^{-1}\,\text{K}^{-1}$ (supporre indipendente dalla temperatura)
-Coefficiente di dilatazione lineare dell'alluminio: $23\times10^{-6}\ \text{K}^{-1}$ (supporre indipendente dalla temperatura)
-1 uma = $1{,}6605\times10^{-27}$ kg.
-Numero di Avogadro: $6{,}022\times10^{23}\ \text{mol}^{-1}$.
-$R = 8{,}31\ \text{J mol}^{-1}\,\text{K}^{-1}$
-
-<div class="qlang-split" data-lang="en"></div>
-
-The problem is 1
-
-In a 10 l thermos of volume, there are 5 litres of liquid nitrogen (LN2) in equilibrium with
-his gas. The system is at 77 K, pressure of 1 atm.
-secured by a valve.
-
-The thermos is opened quickly and a 100 g mass aluminum cube is dropped on it.
-It's initially at a temperature of 300 K. Suppose the gas nitrogen
-The use of heat exchangers is not a problem.
-He's a little disrespectful.
-
-(a) Determine the mass of LN2 and N2 gaseous initially in the thermos.
-
-After the aluminium cube is inserted:
-
-(b) Calculate the amount of LN2 remaining in the thermos.
-
-(c) Calculate the amount of gaseous N2 in the thermos.
-
-(d) Calculate the mass of nitrogen that came out.
-
-The data
-Densidad del $LN_2$: $807\ \text{g l}^{-1}$
-The heat of vaporization of $LN_2$: $202\ \text{kJ Kg}^{-1}$
-Specific heat of the gaseous $N_2$: $20{,}7\ \text{J mol}^{-1}\,\text{K}^{-1}$
-The atomic mass N: $14{,}0067$ one
-Aluminium density at 300 K: $2{,}7\ \text{g cm}^{-3}$
-The specific heat of aluminium: $0{,}214\ \text{cal g}^{-1}\,\text{K}^{-1}$ (assuming independent of the
-(including temperature)
-Aluminium linear dilation coefficient: $23\times10^{-6}\ \text{K}^{-1}$ (assuming independent of
-the temperature)
-1 una = $1{,}6605\times10^{-27}$ kg.
-Avogadro number: $6{,}022\times10^{23}\ \text{mol}^{-1}$
-$R = 8{,}31\ \text{J mol}^{-1}\,\text{K}^{-1}$
+Dati: Densità del $LN_2$: $807\ \text{g l}^{-1}$ Calore di vaporizzazione del $LN_2$: $202\ \text{kJ Kg}^{-1}$ Calore specifico del $N_2$ gassoso: $20{,}7\ \text{J mol}^{-1}\,\text{K}^{-1}$ Massa atomica N: $14{,}0067$ uma Densità dell'alluminio a 300 K: $2{,}7\ \text{g cm}^{-3}$ Calore specifico dell'alluminio: $0{,}214\ \text{cal g}^{-1}\,\text{K}^{-1}$ (supporre indipendente dalla temperatura) Coefficiente di dilatazione lineare dell'alluminio: $23\times10^{-6}\ \text{K}^{-1}$ (supporre indipendente dalla temperatura) 1 uma = $1{,}6605\times10^{-27}$ kg. Numero di Avogadro: $6{,}022\times10^{23}\ \text{mol}^{-1}$. $R = 8{,}31\ \text{J mol}^{-1}\,\text{K}^{-1}$
 
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Conservation of Energy (metodo)|Conservation of Energy]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Gas (object)|Gas]], [[Block (object)|Block]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Gas (object)|Gas]], [[Block (object)|Block]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1GDngoBRFe8vXnCkCeAOmqb_ADynP3EyP/view)
+
+<div class="qlang-split" data-lang="en"></div>
+
+Problem 1
+
+In a thermos with a volume of 10 L, there are 5 liters of liquid nitrogen (LN2) in equilibrium with its gas. The system is at a temperature of 77 K and a pressure of 1 atm maintained by a valve.
+
+The thermos flask is quickly opened, and an aluminum cube with a mass of 100 g, initially at a temperature of 300 K, is dropped into it. We assume that the gaseous nitrogen behaves as an ideal gas and that, when the cube is dropped, the heat exchange with the surroundings is negligible.
+
+a) Determine the mass of LN2 and gaseous N2 initially present in the thermos.
+
+After the aluminum cube is introduced:
+
+b) Calculate the amount of LN2 remaining in the thermos.
+
+c) Calculate the amount of gaseous N2 inside the thermos.
+
+d) Calculate the mass of nitrogen that came out.
+
+Data: Density of $LN_2$: $807\ \text{g l}^{-1}$; Heat of vaporization of $LN_2$: $202\ \text{kJ Kg}^{-1}$; Specific heat of gaseous $N_2$: $20{,}7\ \text{J mol}^{-1}\,\text{K}^{-1}$; Atomic mass N: $14{,}0067$ u; Density of aluminum at 300 K: $2{,}7\ \text{g cm}^{-3}$; Specific heat of aluminum: $0{,}214\ \text{cal g}^{-1}\,\text{K}^{-1}$ (assumed independent of temperature); Linear expansion coefficient of aluminum: $23\times10^{-6}\ \text{K}^{-1}$ (assumed independent of temperature); 1 u = $1{,}6605\times10^{-27}$ kg; Avogadro's number: $6{,}022\times10^{23}\ \text{mol}^{-1}$. $R = 8{,}31\ \text{J mol}^{-1}\,\text{K}^{-1}$
+
+**Topic:** [[Thermodynamics]], [[Kinetic Theory]]
+**Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Conservation of Energy (metodo)|Conservation of Energy]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Gas (object)|Gas]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1GDngoBRFe8vXnCkCeAOmqb_ADynP3EyP/view)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 2019 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/atom"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 2019 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/atom,topic/electrostatics,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -195,89 +174,19 @@ Se desprecia la aceleración de la gravedad.
 
 Problema 2
 
-Si utilizza uno spettrometro di massa per studiare la composizione isotopia di una
-campione di magnesio. I tre isotopi stabili del magnesio sono $^{24}$Mg ($23{,}985$ uma),
-$^{25}$Mg ($24{,}986$ uma) e $^{26}$Mg ($25{,}983$ uma). Per questo studio si utilizza uno spettrometro di
-massa composta da tre fasi (vedi figura):
-- Una camera di ionizzazione in cui
-Gli atomi sono a carico netto
-de $+e$.
-- Una camera in cui si genera un
-campo
-elettrico
-applicando
-Una
-differenziazione di potenziale di 3000 V.
-- Una camera dove c'è un campo
-Magnetico di $0{,}1$ T, la cui direzione è
-perpendicolare alla velocità dei
-Atomi.
+Si utilizza uno spettrometro di massa per studiare la composizione isotopica di un campione di magnesio. I tre isotopi stabili del magnesio sono $^{24}$Mg ($23{,}985$ u.m.a.), $^{25}$Mg ($24{,}986$ u.m.a.) e $^{26}$Mg ($25{,}983$ u.m.a.). Per questo studio si utilizza uno spettrometro di massa costituito da tre stadi (vedi figura): - Una camera di ionizzazione in cui gli atomi assumono una carica netta di $+e$. - Una camera in cui si genera un campo elettrico applicando una differenza di potenziale di 3000 V. - Una camera in cui è presente un campo magnetico di $0{,}1$ T, la cui direzione è perpendicolare alla velocità degli atomi.
 
-a) Calcolare la velocità di ciascun isotopo alla fine della zona in cui si trova il
+a) Calcoli la velocità di ciascuno degli isotopi alla fine della zona in cui si trova il
 campo elettrico.
 
-b) Determina il raggio di movimento circolare che fa ciascuno degli isotopi
-a causa del campo magnetico.
+b) Determina il raggio del moto circolare compiuto da ciascun isotopo
+A causa del campo magnetico.
 
-Dopo l'analisi si osserva l'esistenza di un'impurità che genera un segnale
-corrispondente a un circolo di $49{,}9$ cm di raggio.
+Dopo l'analisi, si osserva l'esistenza di un'impurità che genera un segnale corrispondente a un cerchio di raggio $49{,}9$ cm.
 
 c) Determina la massa atomica di questa impurità.
 
-Datossegna
-1 una = $1{,}6605\times10^{-27}$ kg.
-Carga di elettrone: $-1{,}602\times10^{-19}$ C
-Si disprezza l'accelerazione della gravità.
-
-
-<!--fig:start-->
-![[_attachments/2019_2da_prueba_preparatoria/2019_2da_prueba_preparatoria_p3_f1.png]]
-*spettometro di massa con camera*
-<!--fig:end-->
-
-**Topic:** [[Electrostatics]], [[Magnetism]]
-**Metodi:** [[Electric Potential Method (metodo)|Electric Potential Method]], [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Conservation of Energy (metodo)|Conservation of Energy]]
-**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Atom (object)|Atom]]
-**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1GDngoBRFe8vXnCkCeAOmqb_ADynP3EyP/view)
-
-<div class="qlang-split" data-lang="en"></div>
-
-Problem 2
-
-A mass spectrometer is used to study the isotopic composition of a
-sample of magnesium. The three stable isotopes of magnesium are $^{24}$Mg ($23{,}985$ uma),
-$^{25}$Mg ($24{,}986$ uma) y $^{26}$Mg ($25{,}983$ uma). For this study a spectrometer of
-a mass consisting of three stages (see figure):
-- An ionization chamber in which
-The atoms are left with a net charge.
-de $+e$.
-- A camera in which a
-field
-Electrical
-applying
-One of them
-The power difference is 3000 V.
-- A camera with a field
-a magnetic field of $0{,}1$ T whose direction is
-perpendicular to the speed of the
-The atomic number is 0.
-
-(a) Calculate the speed of each isotope at the end of the zone where the
-electric field.
-
-(b) Determine the radius of circular motion of each isotope
-Because of the magnetic field.
-
-After the analysis, an impurity is observed that generates a signal
-a diameter of $49{,}9$ cm.
-
-(c) Determine the atomic mass of this impurity.
-
-The data
-1 una = $1{,}6605\times10^{-27}$ kg.
-The electron charge: $-1{,}602\times10^{-19}$ C
-The acceleration of gravity is despised.
+Dati: 1 uma = $1{,}6605\times10^{-27}$ kg. Carica dell'elettrone: $-1{,}602\times10^{-19}$ C. Si trascura l'accelerazione di gravità.
 
 
 <!--fig:start-->
@@ -291,9 +200,39 @@ The acceleration of gravity is despised.
 **Objects:** [[Atom (object)|Atom]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1GDngoBRFe8vXnCkCeAOmqb_ADynP3EyP/view)
 
+<div class="qlang-split" data-lang="en"></div>
+
+Problem 2
+
+A mass spectrometer is used to study the isotopic composition of a magnesium sample. The three stable isotopes of magnesium are $^{24}$Mg ($23{,}985$ u), $^{25}$Mg ($24{,}986$ u), and $^{26}$Mg ($25{,}983$ u). For this study, a mass spectrometer consisting of three stages is used (see figure): - An ionization chamber in which the atoms have a net charge of $+e$. - A chamber in which an electric field is generated by applying a potential difference of 3000 V. - A chamber containing a magnetic field of $0{,}1$ T whose direction is perpendicular to the velocity of the atoms.
+
+a) Calculate the velocity of each of the isotopes at the end of the zone where the
+Electric field.
+
+b) Determine the radius of the circular motion of each isotope.
+Due to the magnetic field.
+
+Following the analysis, the presence of an impurity is observed; this impurity produces a signal corresponding to a circle with a radius of $49{,}9$ cm.
+
+c) Determine the atomic mass of this impurity.
+
+Data: 1 uma = $1{,}6605\times10^{-27}$ kg. Electron charge: $-1{,}602\times10^{-19}$ C. The acceleration due to gravity is neglected.
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 2019 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/point-charge,object/electron"></span>
+<!--fig:start-->
+![[_attachments/2019_2da_prueba_preparatoria/2019_2da_prueba_preparatoria_p3_f1.png]]
+*mass spectrometer with chambers*
+<!--fig:end-->
+
+**Topic:** [[Electrostatics]], [[Magnetism]]
+**Metodi:** [[Electric Potential Method (metodo)|Electric Potential Method]], [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Conservation of Energy (metodo)|Conservation of Energy]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Atom (object)|Atom]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1GDngoBRFe8vXnCkCeAOmqb_ADynP3EyP/view)
+
+
+
+<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 2019 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/point-charge,object/electron,topic/electrostatics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -801,30 +740,19 @@ mfLN
 
 Problema 3
 
-Due carichi punteggi negativi ($Q_1$) sono separati da una distanza $2a$. Per il punto
-La metà del segmento che li unisce viene tracciata in un piano perpendicolare al segmento. Su questo
-in piano, una carica $Q_2$ sta effettuando un movimento circolare uniforme di radio $a$.
+Due cariche puntiformi negative ($Q_1$) sono distanziate di $2a$. Nel punto medio del segmento che le unisce si traccia un piano perpendicolare a tale segmento. Su questo piano, una carica $Q_2$ sta compiendo un moto circolare uniforme di raggio $a$.
 
-a) Se $Q_1$ è un elettrone e $a$ è uguale a 1 nm, qual è il modulo e la direzione del campo
-elettrico generato dalle due cariche $Q_1$ sul sito di carica $Q_2$?
+a) Se $Q_1$ è un elettrone e $a$ è uguale a 1 nm, quali sono il modulo e la direzione del campo
+Campo elettrico generato dalle due cariche $Q_1$ nel punto in cui si trova la carica $Q_2$?
 
-b) Qual è il segno della carica $Q_2$ per consentire il movimento?
-circolare descritto?
+b) Quale deve essere il segno della carica $Q_2$ affinché questa compia il moto
+descripto circolare?
 
-Se il valore assoluto della carica $Q_2$ è equivalente a quello dell'elettrone, il suo segno è il
-determinato al punto precedente e la sua massa è equivalente a quella di un protone:
+Se il valore assoluto della carica $Q_2$ è equivalente a quello dell'elettrone, il suo segno è quello determinato nel punto precedente e la sua massa è equivalente a quella di un protone:
 
-c) qual è la velocità di carico $Q_2$?
+c) Qual è la velocità del carico $Q_2$?
 
-Datossegna
-Carga di elettrone: $-1{,}602\times10^{-19}$ C
-Massa dell'elettrone: $9{,}109\times10^{-31}$ kg
-Massa del protone: $1{,}673\times10^{-27}$ kg
-$k = 8{,}988\times10^{9}\ \text{N m}^2/\text{C}^2$
-1 Nm = $10^{-9}$ m (nanometro).
-Problema teorico 1
-Pagina di risposta
-Inciso
+Dati: Carica dell'elettrone: $-1{,}602\times10^{-19}$ C Massa dell'elettrone: $9{,}109\times10^{-31}$ kg Massa del protone: $1{,}673\times10^{-27}$ kg $k = 8{,}988\times10^{9}\ \text{N m}^2/\text{C}^2$ 1 Nm = $10^{-9}$ m (nanometro). Problema Teorico 1 Foglio di Risposta Inciso
 
 Punteggio
 a)
@@ -834,9 +762,7 @@ b)
 c)
 
 d)
-Problema teorico 2
-Pagina di risposta
-Inciso
+Problema Teorico 2 Foglio di Risposta Inciso
 
 Punteggio
 a)
@@ -844,9 +770,7 @@ a)
 b)
 
 c)
-Problema teorico 3
-Pagina di risposta
-Inciso
+Problema Teorico 3 Foglio di Risposta Inciso
 
 Punteggio
 a)
@@ -854,112 +778,38 @@ a)
 b)
 
 c)
-Olimpiada Argentina di Fisica
+Olimpiade Argentina di Fisica
 
-Prove di preparazione
-Secondo test:
-Termodinamica, elettricità e magnetismo
-Parte sperimentale
+Prove Preparatorie - Seconda Prova: Termodinamica, Elettricità e Magnetismo - Parte Sperimentale
 
-Nome: ................................................ (di cui sopra)
+Nome: ..................................................................
 
-DNI: ................................................ è stato fatto il primo giorno di una riunione di lavoro.
+DNI: ......................................................................
 
-Scuola: ...................................
+Scuola: .................................................................
 
-- Prima di iniziare a risolvere il test, leggi attentamente TUTTO
-la sua frase.
-- Scrivi il tuo nome e il tuo numero di identificazione in quel posto indicato. No
-non scriva il suo nome in nessun altro posto della prova.
-- Non scrivere risposte sui fogli della frase, perché non saranno
-considerate.
-- Scrivi su un solo lato delle foglie.
-Algo de $calorimetría\dots$ un “casi-calorímetro” de Bunsen!!!
+- Prima di iniziare a svolgere la prova, leggete attentamente TUTTO
+l'enunciato dello stesso. - Scriva il suo nome e il suo numero di DNI nello spazio indicato. Non scriva il suo nome in nessun altro punto della prova. - Non scriva risposte sulle pagine dell'enunciato, poiché non saranno prese in considerazione. - Scriva su un solo lato delle pagine. Qualcosa di $calorimetría\dots$ un “quasi-calorimetro” di Bunsen!!!
 
-Un calorimetro è un dispositivo di misurazione con cui si possono effettuare
-gli esperimenti necessari per determinare la capacità calorica di una sostanza;
-In altre parole, serve per misurare la calore.
+Un calorimetro è uno strumento di misura con cui si possono eseguire gli esperimenti necessari per determinare la capacità termica di una sostanza; in altre parole, serve a misurare il "calore".
 
-Tra i numerosi calometri che
-- Si sono inventati. - Si', è quello di Bunsen. El
-è costituito da un contenitore pieno
-di ghiaccio in fusione, che ha nel suo
-interno una "bubbia" di vetro (porta)
-campione), che è in contatto
-termico con il ghiaccio. Il ghiaccio che si fonda
-sta in contatto con il mercurio che arriva
-fino al capillario. E a sua volta, TUTTO
-è immerso nel ghiaccio che si fonda.
+Tra i numerosi calorimetri che sono stati inventati c'è quello di Bunsen. Esso consiste in un recipiente pieno di ghiaccio in fusione, all'interno del quale si trova una "bolla" di vetro (porta-campione), che è a contatto termico con il ghiaccio. Il ghiaccio in fusione è a contatto con il mercurio, il quale arriva fino al tubo capillare. A sua volta, TUTTO è immerso nel ghiaccio in fusione.
 
-Quando un campione viene inserito a una temperatura $T_i$, nella porta di campionamento, parte della
-il ghiaccio si fonde e il campione raggiunge $0\ ^\circ\text{C}$; il mix acqua-ghiaccio cambia di volume
-Perché il ghiaccio è meno denso dell'acqua. Questo cambiamento di volume è determinato
-La differenza tra i livelli di mercurio e quelli di mercurio è che il menisco di mercurio è in grado di cambiare la posizione del menisco di mercurio nel tubo capillare.
-che 1 g di acqua a $0\ ^\circ\text{C}$ occupa $1\ \text{cm}^3$, mentre 1 g di ghiaccio $1{,}09\ \text{cm}^3$. Di questo
-in modo da determinare la quantità di calore che il campione ha fornito e così si può determinare
-la sua capacità calorica.
+Quando un campione viene introdotto a una temperatura $T_i$, sul portacampione, parte del ghiaccio si scioglie e il campione raggiunge i $0\ ^\circ\text{C}$; la miscela acqua-ghiaccio cambia di volume perché il ghiaccio è meno denso dell'acqua. Questa variazione di volume viene determinata tramite la variazione della posizione del menisco di mercurio nel tubo capillare; ricordiamo che 1 g di acqua a $0\ ^\circ\text{C}$ occupa $1\ \text{cm}^3$, mentre 1 g di ghiaccio occupa $1{,}09\ \text{cm}^3$. In questo modo si determina la quantità di calore ceduta dal campione e così si può determinare la sua capacità termica.
 
-PARTE A
-Analizzare il principio di funzionamento del calometro di Bunsen, trovare l'espressione
-La calore specifica della sostanza che compone il campione è legata al calore specifico della sostanza che compone il campione.
-spostamento del menisco (cambiamento di volume della miscela acqua-ghiaccio).
+PARTE A Analizzi il principio di funzionamento del calorimetro di Bunsen, trovi l'espressione matematica che lega il calore specifico della sostanza che compone il campione e lo spostamento del menisco (variazione di volume della miscela di acqua e ghiaccio).
 
-PARTE B: Costruzione del calorifero di BUNSEN.
-Per farlo è possibile utilizzare:
-- come contenitore di ghiaccio in fumo: un materasso a bocca larga o un frasco di
-confezione di latte o di caffè, la cui copertura avrebbe fornito i buchi necessari per installare il
-porta campione e capillario.
-- come capillare: un tubo fino trasparente (il più sottile disponibile), può essere
-essere quello che contiene l'inchiostro in una penna/pietra/portacieme o manguelette molto
-- Le cose sono molto delicate. La disposizione ottimale del tubo è orizzontale (recomandata), anche se
-può essere installato anche verticalmente.
-- come porta mostra: può essere un tubo di prova, un piccolo tubo di plastica, la
-copertura di una penna di labbra, di trucco, di un tubo di boligoma, di una siringa
-Il punto di incontro è il punto di incontro, il punto di incontro è il punto di incontro.
-con le perdite).
-- come sigillante per evitare la perdita di miscela fondente:
-di silicone, cera di vela, mascia, plastilina, ecc. I posti della copertura del frasco in
-che hanno installato il cappello e il tubo portatore di campioni e la copertura stessa,
-devono essere ben sigillati.
-- per ridurre al minimo le perdite di calore, deve immergere il dispositivo costruito
-fino a questo punto in un altro miscela di acqua e ghiaccio. Per questo si può usare un taglio
-di gran numero di telgofor, di plastica o di una pentola. OJO: bocca capillare e
-non devono essere immersi.
-Nota B1: a differenza del calometro Bunsen originale, non useremo mercurio.
-Per misurare il cambiamento di volume, il nostro caloriometro di
-Bunsen, l'acqua della miscela agirà come un pistone e un indicatore nel tubo capillare.
-Nota B2: se lo ritiene necessario, può inserire un tappo per la porta
-mostra.
-Nota B3: ci vorrà molto ghiaccio.
+PARTE B: COSTRUZIONE DEL “QUASI-CALORIMETRO” DI BUNSEN. Per realizzarlo, si può utilizzare: - come contenitore per il ghiaccio fuso: un pallone a bocca larga oppure un barattolo per marmellate/caffè, nel cui tappo si praticheranno i fori necessari per installare il portacampione e il capillare. - come capillare: un tubetto sottile trasparente (il più sottile disponibile); può essere quello che contiene l'inchiostro in una penna a sfera/penna stilografica/penna a mina oppure dei tubetti molto sottili. La disposizione ottimale del tubo è orizzontale (consigliata), anche se può essere installato in posizione verticale. - come portacampione: può essere una provetta, un piccolo tubetto di plastica, il tappo di un rossetto o di un prodotto di trucco, un tubetto di “boligoma”, una siringa tappata in cui va l'ago e senza stantuffo (ATTENZIONE: nei casi come l'ultimo, fare attenzione alle perdite). - come sigillante per evitare la perdita della miscela fusibile: colla da falegname, silicone, cera di candela, stucco, plastilina, ecc. I punti del tappo del barattolo in cui sono stati installati il capillare e il tubo portacampione, nonché il tappo stesso, devono risultare correttamente sigillati. - per minimizzare le perdite di calore, si dovrà immergere il dispositivo costruito finora in un'altra miscela di acqua e ghiaccio. A tal fine si può utilizzare un contenitore medio/grande di polistirolo espanso, di plastica oppure una pentola. ATTENZIONE: l'apertura del capillare e del portacampione non deve restare sommersa. Nota B1: a differenza del calorimetro originale di Bunsen, non utilizzeremo il mercurio. Per effettuare la misurazione della variazione di volume, nel nostro “quasi-calorimetro” di Bunsen, l'acqua della miscela fungerà da “pistone” e da indicatore nel tubo capillare. Nota B2: se lo si ritiene necessario, si può predisporre un tappo per il portacampione. Nota B3: sarà necessario molto ghiaccio.
 
-PARTE C: Utilizzare il calorifero costruito.
-1) Misurare utilizzando determinate masse di acqua a temperatura
-nota, ad esempio a $100\ ^\circ\text{C}$. Ripeti le misurazioni per ogni massa, usa il
-meno 5 masse diverse.
-2) Verificare che il spostamento del menisco di acqua nel tubo capillare sia il
-L'esistenza di una specie di massa è stata osservata per le diverse masse usate. Calibra il caloriometro considerando:
-la capacità calorica specifica dell'acqua e il calore di fusione del ghiaccio.
-3) Misurare utilizzando determinate masse di olio di cucina o di
-un altro liquido, a temperatura nota (ad esempio $100\ ^\circ\text{C}$). Ripeti le parole
-misurazioni per ogni massa.
-4) Determina il calore specifico dell'olio di cucina o del liquido utilizzato.
+PARTE C: UTILIZZARE IL CALORIMETRO COSTRUITO. 1) Effettui misurazioni utilizzando masse determinate di acqua a temperatura nota, ad esempio a $100\ ^\circ\text{C}$. Ripeta le misurazioni per ogni massa, utilizzando almeno 5 masse diverse. 2) Verifichi che lo spostamento del "menisco dell'acqua" nel tubo capillare sia quello atteso per le diverse masse utilizzate. Calibri il calorimetro considerando note la capacità termica specifica dell'acqua e il calore di fusione del ghiaccio. 3) Effettui misurazioni utilizzando masse determinate di olio da cucina o di qualche altro liquido, a temperatura nota (ad esempio $100\ ^\circ\text{C}$). Ripeta le misurazioni per ogni massa. 4) Determini il calore specifico dell'olio da cucina o del liquido che ha utilizzato.
 
-Nota C1: Per determinare la massa dei liquidi campionati si può utilizzare un
-una bilancia o una siringa o una pipetta, purché conosca le densità di
-- Gli stessi.
-Nota C2: per riscaldare il liquido del campione fino a $100\ ^\circ\text{C}$, può essere utilizzato un bagno
-Maria, come sei?
-Nota C3: non utilizzare liquidi infiammabili.
-Problema sperimentale
-Pagina di risposte.
-Inciso
+Nota C1: Per determinare la massa dei liquidi campione, si può utilizzare una bilancia, una siringa o una pipetta, purché si conoscano le loro densità. Nota C2: Per riscaldare il “liquido campione” fino a $100\ ^\circ\text{C}$, si può utilizzare un bagno maria. Nota C3: non utilizzare liquidi infiammabili. Problema sperimentale: foglio delle risposte. Inciso
 
-Punteggio
-PARTE A
+Punteggio PARTE A
 
-Parte B
+PARTE B
 
-Parte C
+PARTE C
 
 1)
 
@@ -967,209 +817,75 @@ Parte C
 
 3)
 
-4)
-Problema teorico 1
-Pagina di risposta
-Inciso
+4) Problema Teorico 1 Foglio di Risposta Inciso
 
 Punteggio
 a)
 
-Due punti.
+2 punti.
 b)
 
-Tre punti.
+3 punti.
 c)
 
-Tre punti.
+3 punti.
 d)
 
-Due punti.
-Problema teorico 2
-Pagina di risposta
-Inciso
+2 punti. Problema Teorico 2 Foglio di Risposta Inciso
 
 Punteggio
 a)
 
-Tre punti.
+3 punti.
 b)
 
-Tre punti.
+3 punti.
 c)
 
-Quattro punti.
-Problema teorico 3
-Pagina di risposta
-Inciso
+4 punti. Problema Teorico 3 Foglio di Risposta Inciso
 
 Punteggio
 a)
 
-Quattro punti.
+4 punti.
 b)
 
-Due punti.
+2 punti.
 c)
 
-Quattro punti.
-Prove di preparazione
+4 punti. Prove preparatorie
 
-Risoluzione Problema teorico 1.
+Soluzione del Problema teorico 1.
 
-In tutti i calcoli è necessario uniformizzare le unità.
+In tutti i calcoli è necessario uniformare le unità di misura.
 a)
-La massa di azoto liquido è
+La massa dell'azoto liquido è
 
-kg
-l
-l
-kg
-V
-m
-NL
-NL
-NL
-035
-,4
-5
-807
-,0
-2
-2
-2
+kg l l kg V m NL NL NL 035 ,4 5 807 ,0 2 2 2
 
-La massa di azoto gassoso è
+La massa dell'azoto gassoso è
 
-molli
-K
-K
-Mol
-J
-l
-ATM
-T
-R
-V
-P
-nN
-791
-,0
-77
-31
-,8
-5
-1
-2
+moli K K mol J l atm T R V P nN 791,0 77 31,8 5 1 2
 
-kg
-Una
-kg
-Mol
-Una
-Mol
-mN
-022
-,0
-10
-6605
-,1
-10
-022
-,6
-0067
-,
-14
-2
-791
-,0
-27
-1
-23
-2
+kg uma kg mol uma mol mN 022 ,0 10 6605 ,1 10 022 ,6 0067 , 14 2 791 ,0 27 1 23 2
 
 b)
-Il calore rilasciato dall'alluminio quando si raffredda vaporizza LN2.
+Il calore ceduto dall'alluminio durante il raffreddamento fa vaporizzare l'LN2.
 
-0
-1
-)
-(
-2
+0 1 ) ( 2
 
-v
-N
-i
-f
-Al
-Al
-C
-m
-T
-T
-C
-m
+v N i f Al Al C m T T C m
 
-Dove m1N2 è la massa di LN2 che viene vaporizzata. Se questa massa è inferiore alla massa totale
-di LN2 allora lo stato finale sarà parte del nitrogeno in stato liquido, parte in
-stato gassoso e il cubo di alluminio tutto a una temperatura di 77 K. In caso di
-se la massa è superiore alla massa iniziale di LN2, si deve presentare l'equazione tenendo conto di:
-si conta la vaporizzazione dell'intera massa iniziale di LN2 e il riscaldamento del gas N2.
-kg
-kg
-kJ
-K
-K
-K
-g
-cal
-g
-C
-T
-T
-C
-m
-m
-v
-i
-f
-Al
-Al
-N
-099
-,0
-202
-)
-300
-77
-(
-214
-,0
-100
-)
-(
-1
-2
+Dove m1N2 è la massa di LN2 che vaporizza. Se questa massa è inferiore alla massa totale di LN2, allora lo stato finale sarà costituito da una parte dell'azoto in stato liquido, una parte in stato gassoso e il cubo di alluminio, tutti a una temperatura di 77 K. Nel caso in cui la massa sia maggiore della massa iniziale di LN2, si dovrà formulare l'equazione tenendo conto della vaporizzazione di tutta la massa iniziale di LN2 e del riscaldamento del gas N2. kg kg kJ K K K g cal g C T T C m m v i f Al Al N 099 ,0 202 ) 300 77 ( 214 ,0 100 ) ( 1 2
 
-Poiché questa massa è inferiore alla massa iniziale di LN2 allora vediamo che quando si introduce il
-Il cubo di alluminio si vaporizza solo una parte dell'LN2. Allora, nel termico rimane
+Poiché questa massa è inferiore alla massa iniziale di LN2, vediamo che, introducendo il cubo di alluminio, solo una parte dell'LN2 si vaporizza. Quindi, nel termos rimane
 
-kg
-kg
-kg
-Fabbricazione
-936
-,3
-099
-,0
-035
-,4
-2
+kg kg kg mfLN 936 ,3 099 ,0 035 ,4 2
 
 
 <!--fig:start-->
 ![[_attachments/2019_2da_prueba_preparatoria/2019_2da_prueba_preparatoria_p4_f2.png]]
-*geometria due carica Q1 e orbita Q2*
+*geometria di due cariche Q1 e orbita Q2*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2019_2da_prueba_preparatoria/2019_2da_prueba_preparatoria_p21_f4.png]]
@@ -1177,7 +893,7 @@ Fabbricazione
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2019_2da_prueba_preparatoria/2019_2da_prueba_preparatoria_p21_f5.png]]
-*Total campo elettrico ET nel pianoforte*
+*campo elettrico totale ET nel piano*
 <!--fig:end-->
 
 **Topic:** [[Electrostatics]], [[Newtonian Mechanics]]
@@ -1186,98 +902,98 @@ Fabbricazione
 **Objects:** [[Point Charge (object)|Point Charge]], [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1GDngoBRFe8vXnCkCeAOmqb_ADynP3EyP/view)
 
-## Figurare
+## Figure
 
-## Figurare
+## Figure
 
-## Figurare
+## Figure
 
-## Figurare
+## Figure
 
-## Figurare
+## Figure
 
-## Figurare
+## Figure
 
-## Figurare
+## Figure
 
-## Figurare
+## Figure
 
-## Figurare
+## Figure
 
-## Figurare
+## Figure
 
-## Figurare
+## Figure
 
-## Figurare
+## Figure
 
-## Figurare
+## Figure
 
 <!--fig:start-->
-**p.9**  caloriometro di Bunsen sezione trasversale
+**p.9** — calorimetro di Bunsen sezione trasversale
 <!--fig:end-->
 
 <!--fig:start-->
-**p.25**  curva di calibrazione caloriometro Qi vs Delta L
+**p.25** — curva di calibrazione calorimetro Qi vs Delta L
 <!--fig:end-->
 
 <!--fig:start-->
-**p.27**  foto coperchio barattolo con cannuccia
+**p.27** — foto coperchio barattolo con cannuccia
 <!--fig:end-->
 
 <!--fig:start-->
-**p.28**  fototermometro barattolo con termometro
+**p.28** — foto calorimetro barattolo con termometro
 <!--fig:end-->
 
 <!--fig:start-->
-**p.29**  foto barattolo caloriometro completo
+**p.29** — foto barattolo calorimetro completo
 <!--fig:end-->
 
 <!--fig:start-->
-**p.30**  foto coperchio dal basso con cannuccia
+**p.30** — foto coperchio dal basso con cannuccia
 <!--fig:end-->
 
 <!--fig:start-->
-**p.31**  fotocalorimetro in secchio di ghiaccio
+**p.31** — foto calorimetro in secchio di ghiaccio
 <!--fig:end-->
 
 <!--fig:start-->
-**p.32**  fototermometro immerso nel ghiaccio
+**p.32** — foto calorimetro immerso nel ghiaccio
 <!--fig:end-->
 
 <!--fig:start-->
-**p.33**  foto secchio ghiaccio con cannuccia
+**p.33** — foto secchio ghiaccio con cannuccia
 <!--fig:end-->
 
 <!--fig:start-->
-**p.34**  foto cannuccia capillare misurazione
+**p.34** — foto cannuccia capillare misurazione
 <!--fig:end-->
 
 <!--fig:start-->
-**p.35**  illustrazione becco Bunsen con fiamma
+**p.35** — illustrazione becco Bunsen con fiamma
 <!--fig:end-->
 
 <!--fig:start-->
-**p.36**  becco Bunsen originale disegno storico
+**p.36** — becco Bunsen originale disegno storico
 <!--fig:end-->
 
 <!--fig:start-->
-**p.36**  spettroscopio Kirchhoff e Bunsen originale
+**p.36** — spettroscopio Kirchhoff e Bunsen originale
 <!--fig:end-->
 
 <!--fig:start-->
-**p.37**  caloriometri Lavoisier e Bunsen storici
+**p.37** — calorimetri Lavoisier e Bunsen storici
 <!--fig:end-->
 
 <!--fig:start-->
-**p.37**  caloriometro vapore Bunsen sezione
+**p.37** — calorimetro vapore Bunsen sezione
 <!--fig:end-->
 
 <!--fig:start-->
-**p.38**  dispositivo Draper e pile Bunsen
+**p.38** — dispositivo Draper e pila Bunsen
 <!--fig:end-->
 
 <!--fig:start-->
-**p.38**  Bunsen stack al carbonio disegno storico
+**p.38** — pila Bunsen al carbonio disegno storico
 <!--fig:end-->
 
 <!--fig:start-->
@@ -1285,72 +1001,62 @@ Fabbricazione
 <!--fig:end-->
 
 <!--fig:start-->
-**p.39**  apparecchio filtrazione sotto vuoto Bunsen
+**p.39** — apparato filtrazione sotto vuoto Bunsen
 <!--fig:end-->
 
 <!--fig:start-->
-**p.40**  fornello gas camping tipo Bunsen
+**p.40** — fornello gas camping tipo Bunsen
 <!--fig:end-->
 
 <!--fig:start-->
-**p.41**  tubo di sezione e foto
+**p.41** — trompa di vacuo sezione e foto
 <!--fig:end-->
 
 <div class="qlang-split" data-lang="en"></div>
 
 Problem 3
 
-Two negative point charges ($Q_1$) are separated by a distance $2a$. Through the midpoint of the segment joining them, a plane perpendicular to it is drawn. On this plane, a charge $Q_2$ is performing a uniform circular motion of radius $a$.
+Two negative point charges ($Q_1$) are separated by a distance $2a$. Through the midpoint of the line segment joining them, a plane perpendicular to that segment is drawn. On this plane, a charge $Q_2$ is undergoing uniform circular motion with radius $a$.
 
-a) If $Q_1$ is an electron and $a$ is equal to 1 nm, what is the magnitude and direction of the electric field generated by the two charges $Q_1$ at the location of the charge $Q_2$?
+a) If $Q_1$ is an electron and $a$ equals 1 nm, what are the magnitude and direction of the field
+Electric field generated by the two charges $Q_1$ at the location of charge $Q_2$?
 
-b) What must be the sign of the charge $Q_2$ for it to perform the circular motion described?
+b) What must be the sign of the charge $Q_2$ for this to produce the motion?
+circular descripto?
 
-If the absolute value of the charge $Q_2$ is equivalent to that of the electron, its sign the one determined in the previous point and its mass is equivalent to that of a proton:
+If the absolute value of the charge $Q_2$ is equivalent to that of the electron, its sign is determined in the preceding point, and its mass is equivalent to that of a proton:
 
-c) what is the velocity of the charge $Q_2$?
+c) What is the speed of the charge $Q_2$?
 
-Data
-Electron charge: $-1{,}602\times10^{-19}$ C
-Electron mass: $9{,}109\times10^{-31}$ kg
-Proton mass: $1{,}673\times10^{-27}$ kg
-$k = 8{,}988\times10^{9}\ \text{N m}^2/\text{C}^2$
-1 Nm = $10^{-9}$ m (nanometer).
-Theoretical Problem 1
-Answer Sheet
-Part
+Electron Charge Data: $-1{,}602\times10^{-19}$ C Electron Mass: $9{,}109\times10^{-31}$ kg Proton Mass: $1{,}673\times10^{-27}$ kg $k = 8{,}988\times10^{9}\ \text{N m}^2/\text{C}^2$ 1 Nm = $10^{-9}$ m (nanometer). Theoretical Problem 1 Answer Sheet Part
 
-Score a)
+Score
+a)
 
 b)
 
 c)
 
 d)
-Theoretical Problem 2
-Answer Sheet
-Part
+Theoretical Problem 2 Answer Sheet Subsection
 
-Score a)
+Score
+a)
 
 b)
 
 c)
-Theoretical Problem 3
-Answer Sheet
-Part
+Theoretical Problem 3 Answer Sheet Subsection
 
-Score a)
+Score
+a)
 
 b)
 
 c)
 Argentine Physics Olympiad
 
-Preparatory Tests
-Second Test:
-Thermodynamics, Electricity and Magnetism
-Experimental Part
+Preparatory Exams, Second Exam: Thermodynamics, Electricity and Magnetism, Experimental Part
 
 Name: ..................................................................
 
@@ -1358,48 +1064,24 @@ DNI: ......................................................................
 
 School: .................................................................
 
-- Before starting to solve the test, read carefully ALL the statement of the test.
-- Write your name and your ID number in the indicated place. Do not write your name in any other place on the test.
-- Do not write answers on the statement sheets, as they will not be considered.
-- Write on only one side of the sheets.
-Something about $calorimetría\dots$ a Bunsen "almost-calorimeter"!!!
+- Before starting to work on the test, read EVERYTHING carefully
+the statement thereof. - Write your name and your DNI number in the indicated place. Do not write your name anywhere else on the test. - Do not write answers on the pages of the statement, as they will not be considered. - Write on only one side of the pages. Something of $calorimetría\dots$ a Bunsen "quasi-calorimeter"!!!
 
-A calorimeter is a measuring instrument with which the necessary experiments can be carried out to determine the heat capacity of some substance; in other words, it serves to measure "heat".
+A calorimeter is a measuring instrument with which the experiments necessary to determine the heat capacity of a substance can be carried out; in other words, it is used to measure "heat".
 
-Among the numerous calorimeters that have been invented is Bunsen's. It consists of a vessel filled with melting ice, which has inside it a glass "bubble" (sample holder), which is in thermal contact with the ice. The melting ice is in contact with mercury that reaches up to the capillary tube. In turn, EVERYTHING is submerged in melting ice.
+Among the numerous calorimeters that have been invented is the Bunsen calorimeter. It consists of a vessel filled with melting ice, inside which there is a glass "bubble" (sample holder) that is in thermal contact with the ice. The melting ice is in contact with mercury that reaches the capillary tube. In turn, EVERYTHING is immersed in the melting ice.
 
-When a sample is introduced at a temperature $T_i$ into the sample holder, part of the ice melts and the sample reaches $0\ ^\circ\text{C}$; the water-ice mixture changes volume because ice is less dense than water. This volume change is determined by the change in the position of the mercury meniscus in the capillary tube; let us recall that 1 g of water at $0\ ^\circ\text{C}$ occupies $1\ \text{cm}^3$, while 1 g of ice occupies $1{,}09\ \text{cm}^3$. In this way, the amount of heat given off by the sample is determined, and thus its heat capacity can be determined.
+When a sample is introduced at a temperature of $T_i$ onto the sample holder, part of the ice melts and the sample reaches $0\ ^\circ\text{C}$; the water-ice mixture changes in volume because ice is less dense than water. This change in volume is determined by the change in the position of the mercury meniscus in the capillary tube; let us recall that 1 g of water at $0\ ^\circ\text{C}$ occupies $1\ \text{cm}^3$, whereas 1 g of ice occupies $1{,}09\ \text{cm}^3$. In this way, the amount of heat given off by the sample is determined, and thus its heat capacity can be determined.
 
-PART A
-Analyze the operating principle of the Bunsen calorimeter, find the mathematical expression that links the specific heat of the substance that makes up the sample and the displacement of the meniscus (change in volume of the water-ice mixture).
+PART A: Analyze the operating principle of the Bunsen calorimeter, and find the mathematical expression that relates the specific heat of the substance making up the sample to the meniscus displacement (the change in volume of the water-ice mixture).
 
-PART B: CONSTRUCTION OF THE BUNSEN “ALMOST-CALORIMETER”.
-To do this, you can use:
-- as a container for melting ice: a wide-mouth flask or a jam/coffee jar, in whose lid the necessary holes will be made to install the sample holder and the capillary.
-- as a capillary: a thin transparent tube (the thinnest available), it can be the one that contains the ink in a pen/ballpoint pen/mechanical pencil or very thin small tubes. The optimal arrangement of the tube is horizontal (recommended), although it can also be installed vertically.
-- as a sample holder: it can be a test tube, a small plastic tube, the cap of a lipstick, of makeup, a small tube of "glue stick", a syringe capped where the needle goes and without a plunger (NOTE: in cases like the latter, be careful with losses).
-- as a sealant to prevent loss of the molten mixture: wood glue, silicone, candle wax, putty, modeling clay, etc. The places on the jar lid where the capillary and the sample holder tube were installed and the lid itself must be properly sealed.
-- to minimize heat losses, you must immerse the device built so far in another mixture of water and ice. For this you can use a medium/large styrofoam, plastic container or a pot. NOTE: the mouth of the capillary and of the sample holder must not be submerged.
-Note B1: unlike Bunsen's original calorimeter, we will not use mercury.
-To carry out the measurement of the volume change, in our Bunsen "almost-calorimeter", the water of the mixture will act as a "piston" and indicator in the capillary tube.
-Note B2: if you consider it necessary, you can implement a lid for the sample holder.
-Note B3: you will need a lot of ice.
+PART B: CONSTRUCTION OF THE BUNSEN "QUASI-CALORIMETER". To do this, you can use: - as a container for the melting ice: a wide-mouth flask or a jam/coffee jar, in the lid of which the necessary holes will be made to install the sample holder and the capillary. - as the capillary: a thin transparent tube (the thinnest one available); it could be the tube containing ink in a ballpoint pen/pen/mechanical pencil, or very thin tubing. The optimal arrangement for the tube is horizontal (recommended), although it can also be installed vertically. - as the sample holder: it could be a test tube, a small plastic tube, the cap of a lipstick or makeup product, a small "boligoma" tube, or a capped syringe with the needle in place and no plunger (CAUTION: in cases like the last one, watch out for leaks). - as a sealant to prevent loss of the melting mixture: carpenter's glue, silicone, candle wax, putty, plasticine, etc. The areas of the jar lid where the capillary and the sample holder tube were installed, as well as the lid itself, must be properly sealed. - to minimize heat loss, you must submerge the device constructed so far in another mixture of water and ice. For this, you can use a medium/large polystyrene foam bucket, a plastic bucket, or a pot. CAUTION: the openings of the capillary and the sample holder must not be submerged. Note B1: unlike the original Bunsen calorimeter, we will not use mercury. To measure the change in volume in our Bunsen "quasi-calorimeter", the water in the mixture will act as a "piston" and indicator in the capillary tube. Note B2: if you consider it necessary, you can provide a cap for the sample holder. Note B3: you will need a lot of ice.
 
-PART C: USE THE CALORIMETER YOU BUILT.
-1) Take measurements using determined masses of water at a known temperature, for example at $100\ ^\circ\text{C}$. Repeat the measurements for each mass, use at least 5 different masses.
-2) Verify that the displacement of the "water meniscus" in the capillary tube is the expected one for the different masses used. Calibrate the calorimeter considering the specific heat capacity of water and the heat of fusion of ice as known.
-3) Take measurements using determined masses of cooking oil or some other liquid, at a known temperature (for example $100\ ^\circ\text{C}$). Repeat the measurements for each mass.
-4) Determine the specific heat of the cooking oil or of the liquid you used.
+PART C: USE THE CONSTRUCTED CALORIMETER. 1) Take measurements using specified masses of water at a known temperature, for example at $100\ ^\circ\text{C}$. Repeat the measurements for each mass; use at least 5 different masses. 2) Verify that the displacement of the "water meniscus" in the capillary tube is as expected for the different masses used. Calibrate the calorimeter assuming the specific heat capacity of water and the heat of fusion of ice are known. 3) Take measurements using specified masses of cooking oil or some other liquid at a known temperature (for example, $100\ ^\circ\text{C}$). Repeat the measurements for each mass. 4) Determine the specific heat of the cooking oil or of the liquid you used.
 
-Note C1: To determine the mass of the sample liquids you may use a balance or a syringe or a pipette, as long as you know their densities.
-Note C2: To heat the "sample liquid" up to $100\ ^\circ\text{C}$, you may use a water bath.
-Note C3: do not use flammable liquids.
-Experimental Problem
-Answer sheet.
-Item
+Note C1: To determine the mass of the sample liquids, you can use a balance, a syringe, or a pipette, provided you know their densities. Note C2: To heat the "sample liquid" up to $100\ ^\circ\text{C}$, you can use a water bath. Note C3: Do not use flammable liquids. Experimental Problem Answer Sheet. Subclause
 
-Score
-PART A
+PART A Score
 
 PART B
 
@@ -1411,164 +1093,71 @@ PART C
 
 3)
 
-4)
-Theoretical Problem 1
-Answer Sheet
-Item
+4) Theoretical Problem 1 Answer Sheet Subsection
 
-Score a)
+Score
+a)
 
-2 points
+2 pts.
 b)
 
-3 points
+3 pts.
 c)
 
-3 points
+3 pts.
 d)
 
-2 points
-Theoretical Problem 2
-Answer Sheet
-Item
+2 pts. Theoretical Problem 2 Answer Sheet Subpart
 
-Score a)
+Score
+a)
 
-3 points
+3 pts.
 b)
 
-3 points
+3 pts.
 c)
 
-4 points
-Theoretical Problem 3
-Answer Sheet
-Item
+4 pts. Theoretical Problem 3 Answer Sheet Subpart
 
-Score a)
+Score
+a)
 
-4 points
+4 pts.
 b)
 
-2 points
+2 pts.
 c)
 
-4 points
-Preparatory Tests
+4 pts. Preliminary Tests
 
 Solution to Theoretical Problem 1.
 
-In all calculations it is necessary to standardize the units.
+In all calculations, it is necessary to standardize the units.
 a)
 The mass of liquid nitrogen is
 
-kg l l kg
-V m
-NL
-NL
-NL
-035
-,4
-5
-807
-,0
-2
-2
-2
+kg l l kg V m NL NL NL 035 ,4 5 807 ,0 2 2 2
 
 The mass of gaseous nitrogen is
 
-moles
-K
-K mol
-J l atm
-T
-R
-V
-P nN
-791
-,0
-77
-31
-,8
-5
-1
-2
+moles K K mol J l atm T R V P nN 791.0 77 31.8 5 1 2
 
-kg uma kg mol uma mol mN
-022
-,0
-10
-6605
-,1
-10
-022
-,6
-0067
-,
-14
-2
-791
-,0
-27
-1
-23
-2
+kg uma kg mol uma mol mN 022 ,0 10 6605 ,1 10 022 ,6 0067 , 14 2 791 ,0 27 1 23 2
 
 b)
-The heat given off by the aluminum upon cooling vaporizes LN2.
+The heat given off by the aluminum as it cools vaporizes LN2.
 
-0
-1
-)
-(
-2
+0 1 ) ( 2
 
-v
-N i f
-Al
-Al
-C m
-T
-T
-C m
+v N i f Al Al C m T T C m
 
-Where m1N2 is the mass of LN2 that vaporizes. If this mass is less than the total mass of LN2 then the final state will be part of the nitrogen in the liquid state, part in the gaseous state, and the aluminum cube entirely at a temperature of 77 K. In the event that the mass is greater than the initial mass of LN2, the equation must be set up taking into account the vaporization of the entire initial mass of LN2 and the heating of the N2 gas.
-kg kg kJ
-K
-K
-K g cal g
-C
-T
-T
-C m m v i f
-Al
-Al
-N
-099
-,0
-202
-)
-300
-77 (
-214
-,0
-100
-)
-(
-1
-2
+Where m1N2 is the mass of LN2 that vaporizes. If this mass is less than the total mass of LN2, then the final state will consist of part of the nitrogen in the liquid state, part in the gaseous state, and the aluminum cube, all at a temperature of 77 K. If the mass is greater than the initial mass of LN2, the equation must be set up taking into account the vaporization of the entire initial mass of LN2 and the heating of the N2 gas. kg kg kJ K K K g cal g C T T C m m v i f Al Al N 099 ,0 202 ) 300 77 ( 214 ,0 100 ) ( 1 2
 
-Since this mass is less than the initial mass of LN2, we see that when the aluminum cube is introduced only a part of the LN2 vaporizes. Then in the thermos remains
+Since this mass is less than the initial mass of LN2, we see that when the aluminum cube is introduced, only part of the LN2 vaporizes. So, in the thermos, there remains
 
-kg kg kg mfLN
-936
-,3
-099
-,0
-035
-,4
-2
+kg kg kg mfLN 936 ,3 099 ,0 035 ,4 2
+
 
 <!--fig:start-->
 ![[_attachments/2019_2da_prueba_preparatoria/2019_2da_prueba_preparatoria_p4_f2.png]]
@@ -1583,7 +1172,11 @@ kg kg kg mfLN
 *total electric field ET in the plane*
 <!--fig:end-->
 
-## Figure
+**Topic:** [[Electrostatics]], [[Newtonian Mechanics]]
+**Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Point Charge (object)|Point Charge]], [[Electron (object)|Electron]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1GDngoBRFe8vXnCkCeAOmqb_ADynP3EyP/view)
 
 ## Figure
 
@@ -1609,86 +1202,88 @@ kg kg kg mfLN
 
 ## Figure
 
+## Figure
+
 <!--fig:start-->
-**p.9** — Bunsen calorimeter cross-section
+**p.9** — calorimetro di Bunsen sezione trasversale
 <!--fig:end-->
 
 <!--fig:start-->
-**p.25** — calorimeter calibration curve Qi vs Delta L
+**p.25** — curva di calibrazione calorimetro Qi vs Delta L
 <!--fig:end-->
 
 <!--fig:start-->
-**p.27** — photo of jar lid with straw
+**p.27** — foto coperchio barattolo con cannuccia
 <!--fig:end-->
 
 <!--fig:start-->
-**p.28** — photo of jar calorimeter with thermometer
+**p.28** — foto calorimetro barattolo con termometro
 <!--fig:end-->
 
 <!--fig:start-->
-**p.29** — photo of complete jar calorimeter
+**p.29** — foto barattolo calorimetro completo
 <!--fig:end-->
 
 <!--fig:start-->
-**p.30** — photo of lid from below with straw
+**p.30** — foto coperchio dal basso con cannuccia
 <!--fig:end-->
 
 <!--fig:start-->
-**p.31** — photo of calorimeter in ice bucket
+**p.31** — foto calorimetro in secchio di ghiaccio
 <!--fig:end-->
 
 <!--fig:start-->
-**p.32** — photo of calorimeter immersed in ice
+**p.32** — foto calorimetro immerso nel ghiaccio
 <!--fig:end-->
 
 <!--fig:start-->
-**p.33** — photo of ice bucket with straw
+**p.33** — foto secchio ghiaccio con cannuccia
 <!--fig:end-->
 
 <!--fig:start-->
-**p.34** — photo of capillary straw measurement
+**p.34** — foto cannuccia capillare misurazione
 <!--fig:end-->
 
 <!--fig:start-->
-**p.35** — illustration of Bunsen burner with flame
+**p.35** — illustrazione becco Bunsen con fiamma
 <!--fig:end-->
 
 <!--fig:start-->
-**p.36** — original Bunsen burner historical drawing
+**p.36** — becco Bunsen originale disegno storico
 <!--fig:end-->
 
 <!--fig:start-->
-**p.36** — original Kirchhoff and Bunsen spectroscope
+**p.36** — spettroscopio Kirchhoff e Bunsen originale
 <!--fig:end-->
 
 <!--fig:start-->
-**p.37** — historical Lavoisier and Bunsen calorimeters
+**p.37** — calorimetri Lavoisier e Bunsen storici
 <!--fig:end-->
 
 <!--fig:start-->
-**p.37** — Bunsen steam calorimeter cross-section
+**p.37** — calorimetro vapore Bunsen sezione
 <!--fig:end-->
 
 <!--fig:start-->
-**p.38** — Draper apparatus and Bunsen battery
+**p.38** — dispositivo Draper e pila Bunsen
 <!--fig:end-->
 
 <!--fig:start-->
-**p.38** — historical drawing of carbon Bunsen battery
+**p.38** — pila Bunsen al carbonio disegno storico
 <!--fig:end-->
 
 <!--fig:start-->
-**p.39** — Sprengel and Bunsen vacuum pumps
+**p.39** — pompe Sprengel e Bunsen per vuoto
 <!--fig:end-->
 
 <!--fig:start-->
-**p.39** — Bunsen vacuum filtration apparatus
+**p.39** — apparato filtrazione sotto vuoto Bunsen
 <!--fig:end-->
 
 <!--fig:start-->
-**p.40** — Bunsen-type camping gas stove
+**p.40** — fornello gas camping tipo Bunsen
 <!--fig:end-->
 
 <!--fig:start-->
-**p.41** — vacuum trompe cross-section and photo
+**p.41** — trompa di vacuo sezione e foto
 <!--fig:end-->

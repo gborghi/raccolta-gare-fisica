@@ -40,19 +40,19 @@ $$\vec{E}(x) =$$
 
 <div class="qlang-split" data-lang="it"></div>
 
-Un condensatore di piastra parallela con superficie di piastra $A$ e separazione $d$ (dimensioni laterali $d \ll$) è riempito di un dielettrico di costante dielettrica $k = e^{\alpha x}$ dove $\alpha$ è una costante ($\alpha > 0$) e la piastra è a $x = 0$. Il condensatore è caricato a un potenziale $V$. [Marchi: 5]
+Un condensatore a piastre parallele con area delle piastre $A$ e distanza tra le piastre $d$ (dimensioni laterali $d \ll$) è riempito con un dielettrico di costante dielettrica $k = e^{\alpha x}$, dove $\alpha$ è una costante ($\alpha > 0$) e la piastra è a $x = 0$. Il condensatore viene caricato a un potenziale di $V$. [Punti: 5]
 
 (a) Ottenere la capacità $C$. [2]
 
 $$C =$$
 
-b) Sketch $C$ vs $d$. [1]
+(b) Disegno schematico di $C$ rispetto a $d$. [1]
 
-(c) Ottenere la carica sulle targhe. [1]
+(c) Determina la carica sulle placche. [1]
 
 $$\text{Charge} =$$
 
-d) Ottenere il campo elettrico $\vec{E}(x)$. [1]
+(d) Ottenere il campo elettrico $\vec{E}(x)$. [1]
 
 $$\vec{E}(x) =$$
 
@@ -96,20 +96,20 @@ $$d =$$
 
 <div class="qlang-split" data-lang="it"></div>
 
-La figura seguente raffigura il riflesso di onde monocromatiche normalmente incidenti da due atomi di superficie vicini di cristallo. L'angolo di riflessione e la distanza più vicina sono rispettivamente $\phi$ e $d$. [Marchi: 5]
+La figura sottostante mostra la riflessione di un'onda monocromatica incidente normalmente da parte di due atomi superficiali vicini di un cristallo. L'angolo di riflessione e la distanza tra i primi vicini sono rispettivamente $\phi$ e $d$. [Punti: 5]
 
 <!--fig:start-->
-**Quesito 2**
+**Domanda 2**
 ![[inpho2013-Q_p5_f1.png]]
 <!--fig:end-->
 
-Due onde riflesse interferiranno. L'interferenza è dovuta all'onda deBroglie dell'elettrone accelerata dal riposo di meno di 1 keV.
+Due onde riflesse interferiranno. L'interferenza è dovuta all'onda di de Broglie dell'elettrone accelerato da fermo con un'energia inferiore a 1 keV.
 
-(a) Ottenere un rapporto tra $\phi, d$ e l'energia cinetica ($K$) dell'elettrone con massa di riposo $m_0$ nel caso di interferenze costruttive. [3]
+(a) Ottenere una relazione tra $\phi, d$ e l'energia cinetica ($K$) dell'elettrone avente massa a riposo $m_0$ nel caso di interferenza costruttiva. [3]
 
 $$\phi =$$
 
-b) Calcolare $d$ se il primo massimo si verifica a $\phi = 30\deg$ per $K = 100$ elettrone eV. [2]
+(b) Calcola $d$ se il primo massimo si verifica a $\phi = 30\deg$ per un elettrone di $K = 100$ eV. [2]
 
 $$d =$$
 
@@ -157,24 +157,24 @@ $$a_m =$$
 
 <div class="qlang-split" data-lang="it"></div>
 
-Considera una bicicletta in posizione verticale che accelera in avanti senza scivolare su una strada orizzontale dritta. La massa combinata della bicicletta e del pilota è $M$ e la grandezza della coppia di accelerazione applicata alla ruota posteriore dal sistema di pedali e ingranaggi è $\tau$. Il raggio e il momento di inerzia di ciascuna ruota sono rispettivamente $R$ e $I$ (rispetto all'asse). L'accelerazione dovuta alla gravità è $g$. [Marchi: 8]
+Si consideri una bicicletta in posizione verticale che accelera in avanti senza slittare su una strada rettilinea orizzontale. La massa complessiva della bicicletta e del ciclista è $M$, e il modulo della coppia acceleratrice applicata alla ruota posteriore dal sistema di pedali e ingranaggi è $\tau$. Il raggio e il momento d'inerzia di ciascuna ruota sono rispettivamente $R$ e $I$ (rispetto all'asse). L'accelerazione di gravità è $g$. [Punti: 8]
 
-a) Disegnare il diagramma della carrozzeria libera del sistema (bicicletta e ciclista). [2]
+(a) Disegna il diagramma del corpo libero del sistema (bicicletta e ciclista). [2]
 
 <!--fig:start-->
-**Quesito 3**
+**Domanda 3**
 ![[inpho2013-Q_p7_f1.png]]
 <!--fig:end-->
 
-b) Ottenere l'accelerazione $a$ in termini di quantità sopra menzionate. [2]
+(b) Ottenere l'accelerazione $a$ in funzione delle grandezze sopra menzionate. [2]
 
 $$a =$$
 
-c) Per semplicità, supponiamo che il centro di massa del sistema sia all'altezza $R$ dal terreno e equidistante a $2R$ dal centro di ciascuna delle due ruote. Il $\mu$ deve essere il coefficiente di attrito (statico e dinamico) tra le ruote e il terreno. Considerare $M \gg I/R^2$ e non scorreggere. Ottenere le condizioni per l'accelerazione massima $a_m$ della moto. [3]
+(c) Per semplicità, si assuma che il centro di massa del sistema si trovi a un'altezza $R$ dal suolo e a una distanza $2R$, uguale per entrambi i lati, dal centro di ciascuna delle due ruote. Sia $\mu$ il coefficiente di attrito (sia statico sia dinamico) tra le ruote e il suolo. Si consideri $M \gg I/R^2$ e si prescinda dallo slittamento. Si determinino le condizioni per l'accelerazione massima $a_m$ della bicicletta. [3]
 
 $$a_m =$$
 
-d) Per $\mu = 1.0$ calcolare $a_m$. [1]
+(d) Per $\mu = 1.0$, calcolare $a_m$. [1]
 
 $$a_m =$$
 
@@ -221,23 +221,23 @@ $$k =$$
 
 <div class="qlang-split" data-lang="it"></div>
 
-La figura seguente raffigura uno specchio concavo con centro di curvatura $C$ foco $F$ e un $OFC$ disegnato orizzontalmente come asse ottico. Il raggio di curvatura è $R$ ($OC = R$) e $OF = R/2$. Un raggio di luce $QP$, parallelo all'asse ottico e a una distanza perpendicolare $w$ ($w \le R/2$) da esso, incide sullo specchio a $P$. Si riflette al punto $B$ sull'asse ottico, in modo che $BF = k$. Qui $k$ è una misura di aberrazione laterale. [Marchi: 8]
+La figura sottostante rappresenta uno specchio concavo con centro di curvatura $C$, fuoco $F$, e un $OFC$ tracciato orizzontalmente come asse ottico. Il raggio di curvatura è $R$ ($OC = R$) e $OF = R/2$. Un raggio di luce $QP$, parallelo all'asse ottico e a una distanza perpendicolare $w$ ($w \le R/2$) da esso, incide sullo specchio in $P$. Viene riflesso verso il punto $B$ sull'asse ottico, in modo tale che $BF = k$. Qui $k$ è una misura dell'aberrazione laterale. [Punti: 8]
 
 <!--fig:start-->
-**Quesito 4**
+**Domanda 4**
 ![[inpho2013-Q_p9_f1.png]]
 <!--fig:end-->
 
-a) Esprimere $k$ in termini di $\{w, R\}$. [3]
+(a) Esprimi $k$ in funzione di $\{w, R\}$. [3]
 
 $$k =$$
 
-b) Sketch $k$ vs $w$ per $w \in [0, R/2]$. [2]
+(b) Disegna uno schizzo di $k$ rispetto a $w$ per $w \in [0, R/2]$. [2]
 
-c) Considerare i punti $P_1, P_2, \ldots P_n$ dello specchio concavo che sono sempre più lontani dal centro ottico $O$ e approssimativamente a distanza uguale l'uno dall'altro (vedere figura seguente). I raggi paralleli all'asse ottico sono incidenti a $P_1, P_2, \ldots P_n$ e riflessi ai punti dell'asse ottico. Considerare i punti in cui questi raggi riflessi da $P_n, P_{n-1}, \ldots P_2$ intersecano rispettivamente i raggi riflessi da $P_{n-1}, P_{n-2}, \ldots P_1$. Descrivere qualitativamente il luogo di riferimento di questi punti nella figura seguente per uno specchio (indicato con una linea solida) con raggio di curvatura $2\,\text{cm}$. [3]
+(c) Si considerino i punti $P_1, P_2, \ldots P_n$ sullo specchio concavo, che sono progressivamente più lontani dal centro ottico $O$ e approssimativamente equidistanti tra loro (vedi la figura sottostante). I raggi paralleli all'asse ottico incidono in $P_1, P_2, \ldots P_n$ e vengono riflessi verso punti sull'asse ottico. Si considerino i punti in cui questi raggi, riflessi da $P_n, P_{n-1}, \ldots P_2$, intersecano rispettivamente i raggi riflessi da $P_{n-1}, P_{n-2}, \ldots P_1$. Tracciare qualitativamente, nella figura sottostante, il luogo geometrico di questi punti per uno specchio (rappresentato con una linea continua) avente raggio di curvatura $2\,\text{cm}$. [3]
 
 <!--fig:start-->
-**Quesito 4**
+**Domanda 4**
 ![[inpho2013-Q_p10_f1.png]]
 <!--fig:end-->
 
@@ -279,18 +279,18 @@ $$\phi =$$
 
 <div class="qlang-split" data-lang="it"></div>
 
-Due lunghi fili paralleli nel piano $yz$ a distanza $2a$ da loro portano una corrente costante $I$ in direzioni opposte. Nel mezzo tra i fili è un ciclo rettangolare di filo $2b \times d$ con corrente $I$ come mostrato nella figura ($b < a < 2b$). Il circuito può ruotare liberamente intorno all'asse $z$ e le correnti rimangono fisse a $I$ indipendentemente dal movimento relativo tra il circuito e il filo. [Marchi: 8]
+Due fili lunghi e paralleli, situati nel piano $yz$ e distanti $2a$ l'uno dall'altro, trasportano una corrente costante $I$ in direzioni opposte. A metà strada tra i fili si trova un circuito rettangolare di filo $2b \times d$ percorso da una corrente $I$, come mostrato nella figura ($b < a < 2b$). Il circuito può ruotare liberamente attorno all'asse $z$, e le correnti rimangono fisse a $I$ indipendentemente dal moto relativo tra il circuito e il filo. [Punti: 8]
 
 <!--fig:start-->
-**Quesito 5**
+**Domanda 5**
 ![[inpho2013-Q_p11_f1.png]]
 <!--fig:end-->
 
-(a) Ottenere la coppia che tende a ruotare il ciclo rettangolare intorno al suo asse come funzione di $\phi$. Qui $\phi$ è l'angolo che il piano di loop fa con il piano di fili. [5]
+(a) Si determini la coppia che tende a far ruotare il circuito rettangolare attorno al suo asse in funzione di $\phi$. Qui $\phi$ è l'angolo che il piano del circuito forma con il piano dei fili. [5]
 
-Torque è
+La coppia è
 
-b) Ottenere il valore di $\phi$ per il quale la coppia è massima? [3]
+(b) Determinare il valore di $\phi$ per cui la coppia è massima? [3]
 
 $$\phi =$$
 
@@ -373,7 +373,7 @@ $$n =$$
 
 <div class="qlang-split" data-lang="it"></div>
 
-Un pianeta di massa $m$ sta orbitando intorno a una stella di massa $M$ ($M \gg m$) sotto l'influenza di una forza centrale. Una forza centrale ($F(r)\hat{r}$) è una forza che viene diretta dalla particella verso (o lontano da) un punto fisso nello spazio, il centro, e la cui magnitudine dipende solo dalla distanza dal pianeta al centro. La forza gravitazionale è quindi la forza centrale e si sa generalmente che l'orbita è una sezione conica di un corpo sotto l'influenza della forza gravitazionale. La posizione del pianeta in un certo punto $P$ può essere mostrata in coordinate polari ($r, \theta$) come mostrato nella figura seguente:
+Un pianeta di massa $m$ orbita attorno a una stella di massa $M$ ($M \gg m$) sotto l'azione di una forza centrale. Una forza centrale ($F(r)\hat{r}$) è una forza diretta dalla particella verso un punto fisso nello spazio, il centro, oppure allontanandosi da esso, e la cui intensità dipende soltanto dalla distanza del pianeta dal centro. Pertanto, la forza gravitazionale è una forza centrale e è generalmente noto che l'orbita di un corpo sottoposto all'azione della forza gravitazionale è una sezione conica. La posizione del pianeta in un certo istante $P$ può essere rappresentata in coordinate polari ($r, \theta$) come mostrato nella figura sottostante:
 
 ```tikz
 \begin{document}
@@ -389,43 +389,43 @@ Un pianeta di massa $m$ sta orbitando intorno a una stella di massa $M$ ($M \gg 
 \end{document}
 ```
 
-La posizione del pianeta ($\vec{r}$), la velocità ($\vec{v}$) e l'accelerazione ($\vec{a}$) possono essere scritte come
+La posizione ($\vec{r}$), la velocità ($\vec{v}$) e l'accelerazione ($\vec{a}$) del pianeta possono essere espresse come
 
 $$\vec{r} = r\hat{r}, \qquad \vec{v} = \dot{r}\hat{r} + r\dot{\theta}\hat{\theta}, \qquad \vec{a} = (\ddot{r} - r\dot{\theta}^2)\hat{r} + (2\dot{r}\dot{\theta} + r\ddot{\theta})\hat{\theta}$$
 
-Considera la forza centrale come forza gravitazionale per le parti (ch). [Marchi: 13]
+Per le parti da c a h, si consideri la forza centrale come forza gravitazionale. [Punti: 13]
 
-(a) Si può scrivere la forma scalar della seconda legge di Newton come
+(a) Si può scrivere la forma scalare della seconda legge di Newton come
 
 $$\frac{d^2 r}{dt^2} = g(r, \theta, \dot{r}, \dot{\theta})$$
 
-Ottenere $g(r, \theta, \dot{r}, \dot{\theta})$. [1]
+Ottieni $g(r, \theta, \dot{r}, \dot{\theta})$. [1]
 
 $$g(r, \theta, \dot{r}, \dot{\theta}) =$$
 
-b) Mostra che la magnitudine del momento angolare ($L$) del pianeta è costante. [1/2]
+(b) Dimostra che il modulo della quantità di moto angolare ($L$) del pianeta è costante. [1/2]
 
-(c) Ottenere l'energia totale ($E$) del pianeta a distanza $r$ dal centro della forza. Prendiamo l'energia potenziale per essere zero in grande $r$. [1]
+(c) Ottenere l'energia totale ($E$) del pianeta a una distanza $r$ dal centro della forza. Si assuma che l'energia potenziale sia nulla a grandi $r$. [1]
 
 $$E =$$
 
-d) Indicare la parte energetica $V(r) = E - m\dot{r}^2/2$ in termini di $L$ e di altri quantitativi. [2]
+(d) Esprimi la parte energetica $V(r) = E - m\dot{r}^2/2$ in termini di $L$ e di altre grandezze. [2]
 
 $$V(r) =$$
 
-e) Sketch $V(r)$. [1½]
+(e) Schizzo $V(r)$. [1½]
 
-f) Commento sulle regioni e sulla forma dell'orbita consentite se l'energia del pianeta è $E > 0$ e $E < 0$. [2]
+(f) Commenta le regioni ammissibili e la forma dell'orbita se l'energia del pianeta è $E > 0$ e $E < 0$. [2]
 
-g) Ottenere il raggio ($r_0$) dell'orbita circolare in termini di $L, m$ e di quantità correlate. [1]
+(g) Determina il raggio ($r_0$) dell'orbita circolare in funzione di $L, m$ e delle grandezze correlate. [1]
 
 $$r_0 =$$
 
-h) Da qui in avanti si assume che l'orbita è circolare di raggio $r_0$ e il pianeta è leggermente disturbato dalla sua posizione in modo che la sua posizione è $r = r_0 + \delta$ dove $\delta/r_0 \ll 1$. Mostra che il pianeta oscilla armonicamente intorno alla posizione media $r_0$. Ottenere il periodo di tempo ($T_r$) per queste oscillazioni radiali. [2]
+(h) D'ora in poi si assume che l'orbita sia circolare con raggio $r_0$ e che il pianeta sia leggermente perturbato rispetto alla sua posizione, in modo che la sua posizione sia $r = r_0 + \delta$, dove $\delta/r_0 \ll 1$. Dimostrare che il pianeta oscillerà con moto armonico semplice attorno alla posizione media $r_0$. Determinare il periodo temporale ($T_r$) di queste oscillazioni radiali. [2]
 
 $$T(r) =$$
 
-(i) Per questa parte supponiamo che il pianeta si muova sotto la forza espressibile come potenza di $r$ come $F = -cr^n$ dove $c$ ($c > 0$) è una costante. Per quali valori di $n$ è possibile un'orbita stabile? [2]
+(i) Per questa parte si assume che il pianeta si muova sotto l'azione di una forza esprimibile come una potenza di $r$ pari a $F = -cr^n$, dove $c$ ($c > 0$) è una costante. Per quali valori di $n$ è possibile un'orbita stabile? [2]
 
 $$n =$$
 
@@ -481,31 +481,37 @@ $$\tau =$$
 
 <div class="qlang-split" data-lang="it"></div>
 
-Oscillazioni di Brunt-Väisälä: Un pallone contenente gas inerte Elio viene usato per studiare il tempo atmosferico. Esso sale e si ferma a un'altezza di equilibrio nell'atmosfera, dove il suo peso è esattamente bilanciato dalla forza di galleggiamento verso l'alto. Assumeremo che la legge dei gas ideali valga per tutti i processi e trascureremo la massa del pallone. Se il pallone viene spostato verticalmente, si osserva spesso che oscilla attorno alla posizione di equilibrio. La frequenza di questa oscillazione è chiamata frequenza di "Brunt-Väisälä". Indagheremo questo fenomeno. [Punti: 13]
+Oscillazioni di Brunt-Väisälä: Per studiare il tempo meteorologico si utilizza un pallone aerostatico contenente elio, un gas inerte. Il pallone sale e si stabilizza a un'altezza di equilibrio nell'atmosfera, dove il suo peso è esattamente bilanciato dalla forza di galleggiamento verso l'alto. Supporremo che la legge dei gas ideali valga per tutti i processi e trascureremo la massa del pallone. Se il pallone viene spostato verticalmente, spesso si osserva che oscilla attorno alla posizione di equilibrio. La frequenza di questa oscillazione è detta frequenza di Brunt-Väisälä. Indagheremo questo fenomeno. [Punti: 13]
 
-(a) Supponiamo che il pallone venga spostato verso l'alto adiabaticamente dalla posizione di equilibrio. Nella posizione spostata, siano $T_b$ e $m_b$ la temperatura e la massa molare del gas nel pallone. Siano $T_a$ e $m_a$ la temperatura e la massa molare dell'atmosfera esterna allo stesso livello. Siano $dT_b/dz$ e $dT_a/dz$ il tasso di variazione della temperatura con l'altezza per il gas nel pallone e per l'aria esterna rispettivamente, dove l'asse $z$ positivo è verticale verso l'alto e $z$ è l'altezza dal suolo.
-Derivare e Calcolare il gradiente termico verticale ($\Gamma_a = dT_a/dz$) per l'atmosfera, dato che la massa molare dell'aria è $29\ \text{kg}\cdot\text{kmol}^{-1}$ e la costante dei gas è $R = 8.31\ \text{J}\cdot\text{K}^{-1}\cdot\text{mol}^{-1}$. Assumere che l'accelerazione di gravità ($g$) rimanga costante e che tutti i processi dell'aria siano adiabatici. [1]
+(a) Si supponga che il pallone venga spostato verso l'alto in modo adiabatico dalla posizione di equilibrio. Nella posizione spostata, si indichino con $T_b$ e $m_b$ la temperatura e la massa molare del gas all'interno del pallone. Si indichino con $T_a$ e $m_a$ la temperatura e la massa molare dell'atmosfera esterna allo stesso livello. Si indichino con $dT_b/dz$ e $dT_a/dz$ i tassi di variazione della temperatura in funzione dell'altezza per il gas all'interno del pallone e per l'aria esterna, rispettivamente, dove l'asse $z$ è orientato positivamente verso l'alto in direzione verticale e $z$ è l'altezza rispetto al suolo.
+Deriva e calcola il gradiente termico verticale ($\Gamma_a = dT_a/dz$) per l'atmosfera, sapendo che la massa molare dell'aria è $29\ \text{kg}\cdot\text{kmol}^{-1}$ e la costante dei gas è $R = 8.31\ \text{J}\cdot\text{K}^{-1}\cdot\text{mol}^{-1}$. Si assuma che l'accelerazione di gravità ($g$) rimanga costante e che tutti i processi dell'aria siano adiabatici. [1]
 
 $$\Gamma_a =$$
 
-(b) Assumendo che la pressione all'interno del pallone sia la stessa di quella esterna, ricavare un'espressione per $\Gamma_b = dT_b/dz$ in termini del calore specifico molare a pressione costante ($C_b$) del gas nel pallone. [2]
+(b) Ipotizzando che la pressione all'interno del pallone sia uguale a quella all'esterno, ricava un'espressione per $\Gamma_b = dT_b/dz$ in funzione del calore specifico molare a pressione costante ($C_b$) del gas contenuto nel pallone. [2]
 
 $$\Gamma_b =$$
 
-(c) Ottenere un'espressione per l'accelerazione verticale ($\ddot{z}$) del pallone in termini di temperature e masse molari. [2]
+(c) Ottenere un'espressione per l'accelerazione verticale ($\ddot{z}$) del pallone in funzione delle temperature e delle masse molari. [2]
 
 $$\ddot{z} =$$
 
-(d) Trovare l'altezza di equilibrio ($z_0$) in termini di masse molari, $C_b$ e grandezze rilevanti? Assumere che sia per il pallone sia per l'aria, $T = T_0$ a $z = 0$. [2]
+(d) Determinare l'altezza di equilibrio ($z_0$) in funzione delle masse molari, $C_b$ e delle grandezze rilevanti? Si assuma che, sia per il pallone sia per l'aria, $T = T_0$ a $z = 0$. [2]
 
 $$z_0 =$$
 
-(e) Enunciare la condizione affinché il pallone oscilli in modo armonico semplice. Ottenere inoltre la frequenza di oscillazione ($\omega$) per il pallone. [4]
+(e) Indicare la condizione affinché il pallone oscilli con moto armonico semplice. Determinare inoltre la frequenza di oscillazione ($\omega$) del pallone. [4]
 
 Condizione:
 
 $$\omega =$$
 
-(f) Calcolare approssimativamente il periodo di oscillazione ($\tau$) del pallone oscillante se $T_0 = 300\ \text{K}$ in un pallone costituito da una miscela Ar-He in rapporto di massa 1:1 (Pesi Atomici di Ar = 36 amu e He = 4 amu). [2]
+(f) Calcola approssimativamente il periodo ($\tau$) dell'oscillazione del pallone se $T_0 = 300\ \text{K}$, in un pallone costituito da una miscela Ar-He con rapporto di massa 1:1 (pesi atomici dell'Ar = 36 amu e dell'He = 4 amu). [2]
 
 $$\tau =$$
+
+**Topic:** [[Thermodynamics]], [[Oscillations & Waves]]
+**Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Gas (object)|Gas]]
+**Fonte:** [Testo (PDF) — p.16](https://drive.google.com/file/d/1SXp9KcMytqseqvE3QwkcquUhGAgu0kvv/view)

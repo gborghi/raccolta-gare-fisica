@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="ASOE 2016 — Quesito 1" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/droplet"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="ASOE 2016 — Quesito 1" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/droplet,topic/newtonian-mechanics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -50,10 +50,11 @@ La resistenza all'aria bilancia la forza di gravità.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Droplet (object)|Droplet]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1UvrYokqW_Vj6Iy1UadhVyGzv8TSxrEu5/view)
+**Risposta:** **B**
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="ASOE 2016 — Quesito 2" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/planet,object/satellite"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="ASOE 2016 — Quesito 2" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/planet,object/satellite,topic/newtonian-mechanics,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -92,10 +93,11 @@ la Terra sulla Luna?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]], [[Satellite (object)|Satellite]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1UvrYokqW_Vj6Iy1UadhVyGzv8TSxrEu5/view)
+**Risposta:** **D**
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="ASOE 2016 — Quesito 3" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/ball"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="ASOE 2016 — Quesito 3" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/ball,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -124,28 +126,23 @@ Which of the following options will minimise David’s slice?
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 3
-Slice è il nome dato alla deviazione angolare dalla direzione dritta che un golfista
-produce quando colpiscono una palla da golf fuori dalla tee. David deriva la seguente formula per la sua fetta:
-$$\phi = \frac{(1-P)}{(H-L)\sin\theta}.$$
-In questa formula, la fetta di David, $\phi$, dipende da tre valori positivi (P, H e L) che sono tutti inferiori a uno,
-con H > L e un angolo $\theta$ (misurato in gradi) che può variare tra $0^\circ$ e $180^\circ$.
-Quale delle seguenti opzioni ridurrà al minimo la fetta di David?
-- **A.** Rendere P il più piccolo possibile, mantenendo le altre variabili costanti.
-- **B.** Rendere il H il più piccolo possibile, mantenendo le altre variabili costanti.
-- **C.** Rendere L il più piccolo possibile, mantenendo le altre variabili costanti.
-- **D.** Rendere $\theta$ il più piccolo possibile, mantenendo le altre variabili costanti.
-Nessuna delle cose sopra ha aiutato David a ridurre al minimo la sua fetta.
+Domanda 3: "Slice" è il nome dato alla deviazione angolare rispetto alla direzione di tiro in linea retta che un golfista produce quando colpisce una palla da golf dal tee. David ricava la seguente formula per il proprio slice: $$\phi = \frac{(1-P)}{(H-L)\sin\theta}.$$ In questa formula, lo slice di David, $\phi$, dipende da tre valori positivi (P, H e L), tutti inferiori a uno, con H > L, e da un angolo $\theta$ (misurato in gradi) che può variare tra $0^\circ$ e $180^\circ$. Quale delle seguenti opzioni ridurrà al minimo lo slice di David?
+- **A.** Rendi P il più piccolo possibile, mantenendo costanti le altre variabili.
+- **B.** Rendi H il più piccolo possibile, mantenendo costanti le altre variabili.
+- **C.** Rendi L il più piccolo possibile, mantenendo costanti le altre variabili.
+- **D.** Rendi $\theta$ il più piccolo possibile, mantenendo costanti le altre variabili.
+- **E.** Nessuna delle opzioni sopra elencate aiuterà David a ridurre al minimo la sua fetta.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1UvrYokqW_Vj6Iy1UadhVyGzv8TSxrEu5/view)
+**Risposta:** **C**
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="ASOE 2016 — Quesito 4" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="ASOE 2016 — Quesito 4" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -171,25 +168,23 @@ external observer (i.e. one located outside the elevator)?
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 4
-Un ascensore a pareti di vetro si sta muovendo verso l'alto con costante accelerazione. In qualche punto dell'ascensore
-movimento, un bullone si scatta e cade dal soffitto. Qual è il movimento del bullone visto da un
-osservatore esterno (ad esempio: uno situato fuori dall'ascensore)?
+Domanda 4 Un ascensore con pareti di vetro si muove verso l'alto con accelerazione costante. In un certo momento del moto dell'ascensore, un bullone si stacca e cade dal soffitto. Qual è il moto del bullone visto da un osservatore esterno (ossia da un osservatore situato all'esterno dell'ascensore)?
 - **A.** Il bullone si muove verso l'alto a velocità costante.
-- **B.** Il carattere grasso inizia a salire, poi rallenta, inverte la direzione e si muove verso il basso.
+- **B.** Il grassetto inizialmente si muove verso l'alto, poi rallenta, inverte la direzione e si muove verso il basso.
 - **C.** Il bullone sembra rimanere fermo.
-- **D.** Il bullone si muove immediatamente verso il basso, accelerando con la sua avanzata.
-- **E.** Il bullone si muove immediatamente verso il basso, a velocità costante.
+- **D.** Il bullone si sposta immediatamente verso il basso, accelerando man mano.
+- **E.** Il bullone si muove immediatamente verso il basso a velocità costante.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1UvrYokqW_Vj6Iy1UadhVyGzv8TSxrEu5/view)
+**Risposta:** **B**
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="ASOE 2016 — Quesito 5" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/planet,object/satellite"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="ASOE 2016 — Quesito 5" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/planet,object/satellite,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -216,26 +211,23 @@ and the Moon equal to zero?
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 5
-La Terra e la Luna esercitano entrambi forze gravitazionali sugli oggetti nelle loro vicinanze. Immaginate una linea che si unisce
-la Terra alla Luna, e si estende da entrambi i lati, come mostrato di seguito (non a scala). Considera di inserire un
-l'oggetto lungo questa linea. Dove lungo questa linea è la forza gravitazionale netta sull'oggetto dovuto alla Terra
-e la Luna è uguale a zero?
-- MSK1/>A. Sul lato più lontano della Terra dalla Luna.
+Domanda 5: La Terra e la Luna esercitano entrambe forze gravitazionali sugli oggetti che si trovano nelle loro vicinanze. Immagina una linea che unisce la Terra alla Luna e si estende da entrambi i lati, come mostrato di seguito (non in scala). Considera la collocazione di un oggetto lungo questa linea. Dove, lungo questa linea, la forza gravitazionale risultante sull'oggetto dovuta alla Terra e alla Luna è uguale a zero?
+- **A.** Sul lato della Terra opposto rispetto alla Luna.
 - **B.** Tra la Terra e la Luna, ma più vicino alla Terra che alla Luna.
 - **C.** A metà strada tra la Terra e la Luna.
 - **D.** Tra la Terra e la Luna, ma più vicino alla Luna che alla Terra.
-- **E.** In nessun luogo lungo la linea.
+- **E.** In nessun punto della linea.
 
 **Topic:** [[Gravitation]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Symmetry Argument (metodo)|Symmetry Argument]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]], [[Satellite (object)|Satellite]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1UvrYokqW_Vj6Iy1UadhVyGzv8TSxrEu5/view)
+**Risposta:** **D**
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="ASOE 2016 — Quesito 6" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/point-charge"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="ASOE 2016 — Quesito 6" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/point-charge,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -264,13 +256,7 @@ What are the units of the constant $\epsilon_0$?
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 6
-La forza elettrostatica $F_e$ che un oggetto di carica Q esercita su un altro oggetto di carica q è data da
-Legge di Coulomb:
-$$F_e = \frac{1}{4\pi\epsilon_0}\frac{Qq}{r^2},$$
-dove le cariche dei due oggetti, Q e q, sono misurate in unità di coulomb (C), e r è la
-Distanza che separa i due oggetti.
-Quali sono le unità della costante $\epsilon_0$?
+Domanda 6 La forza elettrostatica $F_e$ che un oggetto di carica Q esercita su un altro oggetto di carica q è data dalla legge di Coulomb: $$F_e = \frac{1}{4\pi\epsilon_0}\frac{Qq}{r^2},$$, dove le cariche dei due oggetti, Q e q, sono misurate in unità di coulomb (C), e r è la distanza che separa i due oggetti. Quali sono le unità di misura della costante $\epsilon_0$?
 - **A.** $\text{kg}\cdot\text{m}^3\cdot\text{s}^{-2}\cdot\text{C}^2$
 - **B.** $\text{kg}\cdot\text{m}^{-3}\cdot\text{s}^2\cdot\text{C}^{-2}$
 - **C.** $\text{kg}\cdot\text{m}\cdot\text{s}^2\cdot\text{C}^{-2}$
@@ -282,10 +268,11 @@ Quali sono le unità della costante $\epsilon_0$?
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1UvrYokqW_Vj6Iy1UadhVyGzv8TSxrEu5/view)
+**Risposta:** **D**
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="ASOE 2016 — Quesito 7" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/ball"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="ASOE 2016 — Quesito 7" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/ball,topic/conservation-of-energy,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -313,12 +300,7 @@ the altitude y of the ball?
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 7
-Una palla è tenuta ad un'altezza H sopra un pavimento, come disegnato nel diagramma sul
-- Sì, certo. Poi viene rilasciato e cade a terra. Se la resistenza dell'aria può essere ignorata,
-quale dei cinque grafici di seguito (indicato a. to e. sotto ogni grafico) correttamente
-dà l'energia meccanica $E_\text{mech}$ del sistema di sfere terrestri come funzione di
-l'altitudine y della palla?
+Domanda 7 Una palla viene tenuta a un'altezza H sopra il pavimento, come illustrato nello schema a destra. Poi viene lasciata andare e cade sul pavimento. Se si può trascurare la resistenza dell'aria, quale dei cinque grafici sottostanti (contrassegnati con a.–e. sotto ciascun grafico) rappresenta correttamente l'energia meccanica $E_\text{mech}$ del sistema Terra-palla in funzione dell'altitudine y della palla?
 
 
 <!--fig:start-->
@@ -334,7 +316,7 @@ l'altitudine y della palla?
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="ASOE 2016 — Quesito 8" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/spring"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="ASOE 2016 — Quesito 8" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/spring,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -363,19 +345,15 @@ of the period of oscillation.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 8
-Alcuni studenti stanno facendo un esperimento per calcolare la costante di primavera di una particolare primavera. Come parte di
-In questo esperimento, sospendono un oggetto dalla sorgente, lo tirano verso il basso e lo lasciano andare. L'oggetto allora
-oscilla su e giù, con un periodo di circa 2 secondi. Gli studenti utilizzano un orologio per misurare il
-periodo di oscillazione. Il modo migliore per ottenere una misurazione accurata e precisa del periodo sarebbe:
-- **A.** misurare il tempo impiegato per una singola oscillazione 10 volte e media i risultati.
-- **B.** misurare il tempo impiegato per 10 oscillazioni e dividere per 10.
-- **C.** misura il tempo impiegato per una singola oscillazione 10 volte e media i risultati. Ripeti questo .
-La misurazione è triplice e la media dei risultati.
-d. misura il tempo impiegato per 10 oscillazioni e divide per 10. Ripetere questa misurazione tre volte,
-e la media dei risultati.
-e. Tutti i metodi di misura sono equivalenti e si tradurranno nella stessa precisione
-di un periodo di oscillazione.
+Domanda 8 Alcuni studenti stanno conducendo un esperimento per calcolare la costante elastica di una molla specifica. Nell'ambito di questo esperimento, sospendono un oggetto alla molla, lo tirano verso il basso e lo lasciano andare. L'oggetto poi oscilla su e giù con un periodo di circa 2 secondi. Gli studenti usano un cronometro per misurare il periodo di oscillazione. Il modo migliore per ottenere una misura accurata e precisa del periodo sarebbe:
+- **A.** misurare 10 volte il tempo impiegato da una singola oscillazione e calcolare la media dei risultati.
+- **B.** misura il tempo impiegato per 10 oscillazioni e dividi per 10.
+- **C.** misurare 10 volte il tempo impiegato per una singola oscillazione e calcolare la media dei risultati. Ripetere questa operazione.
+Misura tre volte e calcola la media dei risultati.
+d. misura il tempo impiegato per 10 oscillazioni e dividi per 10. Ripeti questa misurazione tre volte,
+e calcola la media dei risultati.
+e. Tutti i metodi sopra indicati sono equivalenti e daranno luogo alla stessa precisione nella misurazione.
+del periodo di oscillazione.
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -385,7 +363,7 @@ di un periodo di oscillazione.
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="ASOE 2016 — Quesito 9" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/cart,object/tank-container"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="ASOE 2016 — Quesito 9" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/cart,object/tank-container,topic/conservation-of-momentum,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -404,7 +382,7 @@ resistance, as the water drains out the car will:
 **Topic:** [[Conservation of Momentum]], [[Newtonian Mechanics]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation Laws (metodo)|Conservation Laws]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Cart (object)|Cart]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Cart (object)|Cart]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1UvrYokqW_Vj6Iy1UadhVyGzv8TSxrEu5/view)
 **Risposta:** **B**
 
@@ -424,12 +402,13 @@ resistenza, come l'acqua drena fuori la macchina:
 **Topic:** [[Conservation of Momentum]], [[Newtonian Mechanics]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation Laws (metodo)|Conservation Laws]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Cart (object)|Cart]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Cart (object)|Cart]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1UvrYokqW_Vj6Iy1UadhVyGzv8TSxrEu5/view)
+**Risposta:** **B**
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="ASOE 2016 — Quesito 10" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/particle-beam"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="ASOE 2016 — Quesito 10" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/particle-beam,topic/conservation-of-energy,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -459,29 +438,25 @@ any question – everyone is different.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 10
-La velocità di una particella che si muove lungo l'asse x cambia da $v_i$ a $v_f$. Per quale di questi valori $v_i$
-e $v_f$ aumenta la massima energia cinetica della particella?
+Domanda 10 La velocità di una particella che si muove lungo l'asse x varia da $v_i$ a $v_f$. Per quali di questi valori di $v_i$ e $v_f$ l'energia cinetica della particella aumenta di più?
 - **A.** $v_i = 5\ \text{m s}^{-1}$, $v_f = 2\ \text{m s}^{-1}$
 - **B.** $v_i = 5\ \text{m s}^{-1}$, $v_f = -2\ \text{m s}^{-1}$
 - **C.** $v_i = -5\ \text{m s}^{-1}$, $v_f = -2\ \text{m s}^{-1}$
 - **D.** $v_i = -5\ \text{m s}^{-1}$, $v_f = 2\ \text{m s}^{-1}$
 - **E.** $v_i = 2\ \text{m s}^{-1}$, $v_f = -5\ \text{m s}^{-1}$
 
-PARTE B: Risposte scritte
-Utilizzate il volantino di risposta fornito
-Nota: I tempi suggeriti sono forniti per la sezione B solo come guida generale. Potrebbe richiedere più o meno tempo per
-Qualsiasi domanda... tutti sono diversi.
+SEZIONE B: DOMANDE CON RISPOSTA SCRITTA: UTILIZZARE IL LIBRETTO DELLE RISPOSTE FORNITO Nota: i tempi suggeriti per la Sezione B sono indicati solo a titolo di linea guida generale. Puoi impiegare più o meno tempo per qualsiasi domanda: ognuno è diverso.
 
 **Topic:** [[Conservation of Energy]], [[Newtonian Mechanics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Particle Beam (object)|Particle Beam]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1UvrYokqW_Vj6Iy1UadhVyGzv8TSxrEu5/view)
+**Risposta:** **E**
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="ASOE 2016 — Quesito 11" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/star,object/planet"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="ASOE 2016 — Quesito 11" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/star,object/planet,topic/thermodynamics,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -554,69 +529,24 @@ $1366\ \text{W/m}^2$
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 11
-Tempo stimato: 25 min
-Le seguenti parti di questo quesito sono indipendenti e possono essere svolte in qualsiasi ordine. Si noti che i dati forniti nella pagina successiva possono essere utilizzati per qualsiasi parte, se necessario. È richiesta un'esplicazione dettagliata del ragionamento per ciascuna parte.
+Domanda 11 Tempo suggerito: 25 min Le seguenti parti di questa domanda sono non correlate e pertanto possono essere svolte in qualsiasi ordine. Si noti che i dati forniti nella pagina successiva possono essere utilizzati per qualsiasi parte, se necessario. Per ciascuna parte, è necessario spiegare il proprio ragionamento.
+- **A.** Calcola la quantità di energia per grammo di grasso.
+- **B.** Il computer da ufficio tipico viene utilizzato solo per un terzo del tempo durante l'orario di lavoro. Oggi un
+Un tipico computer da ufficio consuma circa 130 W di potenza. Stimare il risparmio sui costi e la riduzione delle emissioni di gas serra nell'arco di un anno, qualora tutti i 60 dipendenti di un ufficio spegnessero i propri computer quando non li usano, invece di lasciarli sempre accesi, anche nel fine settimana.
+c) Stimare l'efficienza energetica della conversione della luce solare in canna da zucchero.
+d) "Per chilogrammo, gli esseri umani producono più calore del Sole." Questa affermazione è vera?
 
-- **A.** Calcolare l'energia disponibile per grammo di grasso.
-- **B.** Il computer tipico da ufficio viene utilizzato solo un terzo del tempo durante gli orari di lavoro. Oggi, un computer tipico da ufficio consuma circa 130 W di potenza.
-Stimare i risparmi economici e la riduzione delle emissioni di gas serra in un anno, nel caso in cui tutti i 60 dipendenti di un ufficio spegnessero i propri computer quando non li usano, invece di lasciarli accesi tutto il tempo, anche nei fine settimana.
-- **C.** Stimare l'efficienza energetica della conversione della luce solare in zucchero di canna.
-- **D.** “Un chilogrammo di umani produce più calore del Sole.” Questa affermazione è vera?
+Adulto australiano tipico: massa tipica dell'adulto $65\ \text{kg}$ altezza tipica dell'adulto $1.7\ \text{m}$ Linee guida alimentari: apporto energetico raccomandato $8700\ \text{kJ/day}$ apporto giornaliero raccomandato di grassi: 30% dell'energia (70 g/giorno) apporto giornaliero raccomandato di carboidrati (zuccheri, farina, ecc.): 45–65% dell'energia (230–310 g/giorno) Dati sull'elettricità: prezzo tipico 15 c/kWh emissioni tipiche di gas serra $0.87\ \text{kg(CO}_2\text{ equiv.)/kWh}$ Nota: 1 kWh = 1 kilowattora Dati sulla canna da zucchero australiana: resa media della canna da zucchero $9.2\ \text{kg/m}^2$ contenuto tipico di zucchero 15% contenuto tipico di bagassa 30% contenuto tipico di acqua 55% contenuto energetico tipico della bagassa $19.2\ \text{MJ/kg}$ Nota: la bagassa è il sottoprodotto della frantumazione della canna da zucchero per estrarre lo zucchero ed è spesso utilizzata come combustibile. Dati sul Sistema Solare: distanza Terra-Sole $1.5\times10^{11}\ \text{m}$ raggio del Sole $7.0\times10^5\ \text{km}$ massa del Sole $2.0\times10^{30}\ \text{kg}$ raggio della Terra $6.4\times10^3\ \text{km}$ massa della Terra $6.0\times10^{24}\ \text{kg}$ intensità tipica della luce solare sulla Terra $1366\ \text{W/m}^2$
 
-Adulto tipico australiano:
-Massa adulto tipico
-$65\ \text{kg}$
-Altezza adulto tipico
-$1.7\ \text{m}$
-
-Linee guida per l'alimentazione:
-Apporto energetico raccomandato
-$8700\ \text{kJ/day}$
-Intake giornaliero raccomandato di grassi
-30% dell'energia (70 g/giorno)
-Intake giornaliero raccomandato di carboidrati (zuccheri, farina, ecc.)
-45–65% dell'energia (230–310 g/giorno)
-
-Dati sull'elettricità:
-Prezzo tipico
-15 c/kWh
-Emissioni di gas serra tipiche
-$0.87\ \text{kg(CO}_2\text{ equiv.)/kWh}$
-
-Nota: 1 kWh = 1 chilowattora
-
-Dati sulla canna da zucchero australiana:
-Resa media della canna da zucchero
-$9.2\ \text{kg/m}^2$
-Contenuto tipico di zucchero
-15%
-Contenuto tipico di bagassa
-30%
-Contenuto tipico di acqua
-55%
-Contenuto energetico tipico della bagassa
-$19.2\ \text{MJ/kg}$
-
-Nota: la bagassa è il sottoprodotto della lavorazione della canna da zucchero per estrarre lo zucchero ed è spesso utilizzata come combustibile.
-
-Dati del sistema solare:
-Distanza Terra-Sole
-$1.5\times10^{11}\ \text{m}$
-Raggio del Sole
-$7.0\times10^5\ \text{km}$
-Massa del Sole
-$2.0\times10^{30}\ \text{kg}$
-Raggio della Terra
-$6.4\times10^3\ \text{km}$
-Massa della Terra
-$6.0\times10^{24}\ \text{kg}$
-Intensità tipica della luce solare alla Terra
-$1366\ \text{W/m}^2$
+**Topic:** [[Thermodynamics]], [[Order-of-Magnitude Estimation]]
+**Metodi:** [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Star (object)|Star]], [[Planet (object)|Planet]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1UvrYokqW_Vj6Iy1UadhVyGzv8TSxrEu5/view)
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="ASOE 2016 — Quesito 12" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/wheel"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="ASOE 2016 — Quesito 12" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/wheel,topic/newtonian-mechanics,topic/rotational-dynamics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -658,32 +588,15 @@ square wheeled bicycles.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 12
-Tempo di programmazione: 25 minuti
-Angus, il contabile, decide di cambiare carriera e inizia un'attività di costruzione di biciclette. Per fargli
-le biciclette si distinguono costruisce con le ruote quadrate, assicurandosi che entrambe le ruote possano sedersi con un lato
-- Piatto a terra allo stesso tempo.
-Angus cavalca orgogliosamente la sua prima bicicletta fuori dal suo capanno girando i suoi pedali a ritmo costante.
+Domanda 12 Tempo suggerito: 25 min Angus, il contabile, decide di cambiare mestiere e avvia un'attività di costruzione di biciclette. Per far sì che le sue biciclette si distinguessero, le costruisce con ruote quadrate, facendo in modo che entrambe le ruote possano appoggiarsi di lato, con una faccia piana a terra, nello stesso momento. Angus esce orgogliosamente dal suo capanno in sella alla sua prima bicicletta, girando i pedali a velocità costante.
 a)
-(i) Segnare la traiettoria del centro della ruota anteriore nello spazio a p. 4 della risposta
-- Il libretto.
-- sullo stesso diagramma disegnare la traiettoria del centro di massa della bicicletta. Nel mondo
-In seguito al diagramma spiegate come la traiettoria del centro di massa sia correlata al
-la traiettoria del centro della ruota anteriore e il motivo per cui si tratta di tale.
-- per ciascuna ruota, etichettare il punto di rotazione.
-- etichettare i punti della traiettoria in cui il centro di massa della bicicletta si sta muovendo in avanti
-- E' il piu' veloce. Spiegate il vostro ragionamento nel quadro di seguito.
-b) Calcolare il rapporto tra la lunghezza del percorso seguito dal centro di massa e la distanza percorsa
-lungo la strada.
-Angus dona generosamente a Sam una delle sue biciclette a ruote quadrate per il suo compleanno. Sam è molto pigro e...
-si impara a guidare la bicicletta in modo che stia solo pedalando abbastanza duramente per sostituire l'energia persa
-dalla bici. La moto ha quindi un'energia costante.
-c) Descrivere le differenze e le somiglianze tra il movimento della bicicletta quando Sam guida
-- rispetto a quando Angus cavalca.
-Dopo aver visto Sam guidare la bicicletta Angus si rende conto dell'errore dei suoi modi, e decide di costruire un
-pista di corsa, specificamente per le sue biciclette quadrate.
-d) Disegnare una vista laterale della forma della superficie della pista per garantire la guida più fluida su una delle piste
-biciclette a ruote quadrate.
+(i) Traccia la traiettoria del centro della ruota anteriore nello spazio a p. 4 del quaderno delle risposte. (ii) Sullo stesso disegno, traccia la traiettoria del centro di massa della bicicletta. Nello spazio sotto il disegno, spiega in che modo la traiettoria del centro di massa è correlata alla traiettoria del centro della ruota anteriore e perché ciò accade. (iii) Per ciascuna ruota, indica il punto attorno al quale essa ruota. (iv) Indica i punti sulla traiettoria in cui il centro di massa della bicicletta si muove in avanti con la massima velocità. Spiega il tuo ragionamento nello spazio fornito sotto il disegno.
+b) Calcola il rapporto tra la lunghezza del percorso seguito dal centro di massa e la distanza percorsa.
+Lungo la strada. Angus regala generosamente a Sam, per il suo compleanno, una delle sue biciclette a ruote quadre. Sam è molto pigra e impara da sola a andare in bicicletta in modo da pedalare appena abbastanza forte da compensare l'energia persa dalla bicicletta. La bicicletta, quindi, ha energia costante.
+c) Descrivi le differenze e le somiglianze tra il movimento della bicicletta quando Sam la guida
+Rispetto a quando Angus va in sella. Dopo aver visto Sam andare in bicicletta, Angus si rende conto dell'errore del proprio modo di fare e decide di costruire un circuito di gara appositamente per le sue biciclette quadrate.
+d) Disegna una vista laterale della forma della superficie dell'autodromo per garantire la percorrenza più fluida su uno dei
+Biciclette con ruote quadrate.
 
 **Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]], [[Conservation of Energy]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -693,7 +606,7 @@ biciclette a ruote quadrate.
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="ASOE 2016 — Quesito 13" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="ASOE 2016 — Quesito 13" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,topic/newtonian-mechanics,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -740,36 +653,22 @@ p. 7 of the answer booklet. Please point out any important features of the path.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 13
-Tempo di programmazione: 25 minuti
-Dopo aver perso la barca per Rio 2016, Emily e Joshua sono determinate a qualificarsi per l'inverno
-Le Olimpiadi del 2018 si terranno a PyeongChang, in Corea del Sud.
-Emily, essendo una sciatrice novata, si scivola su una pendice e cerca disperatamente di rallentare usando un
-- Fermo il foglio. La pendenza sciistica fa un angolo $\theta$ con l'orizzontale. Scavando i bordi interni di
-con gli sci nella neve, mantenendoli in forma di V, Emily può fermarsi completamente. Le forze dovute a
-Questo movimento di aratura agisce su ogni sci perpendicolare allo sci e lungo la pendizione. Ciascuna di queste forze
-ha una magnitudo $F_P$. Emily ha un mass m.
+Domanda 13 Tempo suggerito: 25 min Dopo aver perso l'occasione per Rio 2016, Emily e Joshua sono determinati a qualificarsi invece per le Olimpiadi invernali del 2018, che si terranno a PyeongChang, in Corea del Sud. Essendo una sciatrice principiante, Emily scivola giù per un pendio e cerca disperatamente di rallentare usando una frenata a vomere. Il pendio da sci forma un angolo $\theta$ con l'orizzontale. Incastrando i bordi interni degli sci nella neve e mantenendoli a forma di V, Emily può fermarsi del tutto. Le forze dovute a questo movimento di vomere agiscono su ciascuno sci perpendicolarmente allo sci e lungo il pendio. Ciascuna di queste forze ha intensità $F_P$. Emily ha massa m.
 a)
-(i) In quale direzione sarà la forza totale dovuta al movimento di aratura?
-(ii) Spiegare perché la grandezza della forza totale dovuta al movimento di aratura è $2F_P \sin\frac{\alpha}{2}$ quando
-l'angolo tra gli sci di Emily è $\alpha$.
-b) Disegnare tutte le forze come vettori che agiscono su Emily mentre aregge verso il basso sul diagramma a p. 6 of
-il libretto di risposte. Include l'effetto combinato delle forze di aratura come singolo vettore.
+(i) In quale direzione sarà orientata la forza totale dovuta al moto di aratura? (ii) Spiega perché il modulo della forza totale dovuta al moto di aratura è $2F_P \sin\frac{\alpha}{2}$ quando l'angolo tra gli sci di Emily è $\alpha$.
+b) Disegna tutti i vettori delle forze che agiscono su Emily mentre ara in discesa, nel diagramma a p. 6 di
+Il quaderno delle risposte. Includere l'effetto combinato delle forze di aratura come un unico vettore.
 c) Con quale angolo $\alpha$ tra gli sci Emily continuerà a scendere lungo il pendio a velocità costante?
-Joshua pensa di poter partecipare al slalom, quindi ha praticato le curve.
-d) Joshua sciga per la pendiente con gli sci puntati verso il basso e improvvisamente gira gli sci in modo che
-- Sottolineano la pendice.
-(i) Segnare un diagramma che mostri il percorso di Giosuè una volta che ha girato gli sci sul diagramma a p. 7
-della brochure delle risposte.
-(ii) Spiegate brevemente il vostro ragionamento. Nota: un altro diagramma potrebbe aiutare la tua spiegazione.
-e) Giosuè decide di praticare un altro giro. Scende sulla stessa collina e poi improvvisamente si gira
-gli sci di $45^\circ$ e poi li tiene puntati nella stessa direzione. Disegna un diagramma del suo percorso su
-p. 7 del foglio di risposta. Per favore, indicate le caratteristiche importanti del percorso.
+Joshua pensa che potrebbe provare a gareggiare nello slalom, quindi si è allenato a fare curve strette.
+d) Joshua scia giù per il pendio con gli sci rivolti verso valle e all'improvviso gira gli sci in modo che
+Stanno indicando in direzione trasversale al pendio. (i) Disegna uno schema che mostri il percorso di Joshua dopo che ha girato gli sci, sullo schema a p. 7 del libretto delle risposte. (ii) Spiega brevemente il tuo ragionamento. Nota: un altro schema potrebbe aiutare la tua spiegazione.
+e) Joshua decide di provare una virata diversa. Scia giù per lo stesso pendio e poi gira improvvisamente il suo
+Sci per mezzo di $45^\circ$ e poi li mantiene orientati nella stessa direzione. Disegna uno schema del suo percorso a p. 7 del libretto delle risposte. Indica, per favore, le caratteristiche importanti del percorso.
 
 
 <!--fig:start-->
 ![[_attachments/2016-asoe-physics-exam/2016-asoe-physics-exam_p9_f2.png]]
-*Emily scende pendio con schema snowplow*
+*Emily scende il pendio con lo schema a paleo*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]]
@@ -780,7 +679,7 @@ p. 7 del foglio di risposta. Per favore, indicate le caratteristiche importanti 
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="ASOE 2016 — Quesito 14" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/pendulum"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="ASOE 2016 — Quesito 14" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/pendulum,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -822,31 +721,20 @@ in the allocated space on p. 9 of the answer booklet.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 14
-Tempo di programmazione: 25 minuti
-I metroni sono strumenti che a volte i musicisti usano per rendere il loro tempo più coerente quando
-suonare un pezzo di musica. Il tempo è il numero di battiti al minuto. Il metronomo riportato di seguito
-è impostato a 138 battiti al minuto. Quando il braccio verticale va avanti e indietro produce clic su entrambi i punti
-fine del swing. Il tempo viene modificato spostando il peso verso l'alto o verso il basso del braccio di metallo fino alla cima del
-il peso si allinea con il marchio per il tempo desiderato.
-a) Spiegate come si potrebbe usare l'immagine di cui sopra per determinare y, che è la distanza dalla parte superiore di
-il braccio verticale verso l'alto del peso scorrevole, per qualsiasi impostazione del tempo del metronomo.
-- **B.** Utilizzare questo metodo per completare la tabella dei tempi e delle distanze y su p. 8 del libro di risposte.
-- **C.** Un grafico di y contro il tempo è stato tracciato su p. 9 del foglio di risposta. Tuttavia, uno o due di
-i punti non sono stati tracciati correttamente.
-- Completa il grafico aggiungendo le etichette e le marcature necessarie.
-- correggere i punti non corretamente tracciati.
-- disegnare una linea che si adatti al meglio ai dati.
-d) Calcolare la pendenza del grafico e spiegare quali informazioni questo fornisce sul metronomo.
-e) Qual è il ritmo più basso a cui si può impostare il metronomo? Spiegate il vostro ragionamento.
-f) I punti di dati illustrati non si trovano esattamente sulla linea di migliore adempimento. Suggerire la ragione più probabile
-Perché questo può essere così e dare una spiegazione dettagliata ma concisa dei motivi dei vostri suggerimenti
-nello spazio assegnato a p. 9 del foglio di risposta.
+Domanda 14 Tempo suggerito: 25 min Il metronomo è uno strumento talvolta utilizzato dai musicisti per aiutare a rendere più costante il proprio tempo quando eseguono un brano musicale. Il tempo è il numero di battiti al minuto. Il metronomo raffigurato qui sotto è impostato su 138 battiti al minuto. Quando il braccio verticale oscilla avanti e indietro, produce dei clic alle due estremità dell'oscillazione. Il tempo si modifica facendo scorrere il peso su e giù lungo il braccio metallico finché la parte superiore del peso non si allinea con il segno corrispondente al tempo desiderato.
+a) Spiega come potresti utilizzare l'immagine sopra per determinare y, che è la distanza dalla parte superiore di
+Il braccio verticale fino alla sommità del peso scorrevole, per qualsiasi impostazione del tempo del metronomo.
+- **B.** Utilizzare questo metodo per completare la tabella dei tempi e delle distanze y a p. 8 del libretto delle risposte.
+- **C.** Sulla p. 9 del libretto delle risposte è stato tracciato un grafico di y in funzione del tempo. Tuttavia, uno o due di
+I punti non sono riportati correttamente sul grafico. (i) Completa il grafico aggiungendo le etichette e le indicazioni necessarie. (ii) Correggi tutti i punti che non sono stati riportati correttamente. (iii) Traccia una retta di miglior adattamento per i dati.
+d) Calcola la pendenza del grafico e spiega quali informazioni essa fornisce sul metronomo.
+e) Qual è il tempo più basso a cui si potrebbe impostare il metronomo? Spiega il tuo ragionamento.
+f) I punti dati rappresentati nel grafico non giacciono esattamente sulla retta di miglior adattamento. Suggerisci le ragioni più probabili per cui ciò può verificarsi e fornisci, nello spazio assegnato a p. 9 del libretto delle risposte, una spiegazione dettagliata ma concisa delle ragioni alla base dei tuoi suggerimenti.
 
 
 <!--fig:start-->
 ![[_attachments/2016-asoe-physics-exam/2016-asoe-physics-exam_p10_f3.png]]
-*fotografia metronomo con tempi scala*
+*fotografia di un metronomo con scala dei tempi*
 <!--fig:end-->
 
 **Topic:** [[Oscillations & Waves]]

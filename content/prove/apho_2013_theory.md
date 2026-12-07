@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2013 — Teorica — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/electrostatics,argomento/elettromagnetismo,difficolta/5,multidisciplina/mono,object/cylinder,object/battery"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2013 — Teorica — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/electrostatics,argomento/elettromagnetismo,difficolta/5,multidisciplina/mono,object/cylinder,object/battery,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -90,7 +90,7 @@ $$\int \frac{dx}{x^2 + a^2} = \arctan\frac{x}{a} + \text{const}$$
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="APhO 2013 — Teorica — Quesito 2" data-tags="kg/prova,paese/Asia,comp/APhO,topic/special-relativity,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/satellite,object/planet"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="APhO 2013 — Teorica — Quesito 2" data-tags="kg/prova,paese/Asia,comp/APhO,topic/special-relativity,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/satellite,object/planet,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -218,11 +218,11 @@ Now let consider a GPS satellite that orbiting the Earth with a period of 12 hou
 
 **Correzione relativistica sul satellite GPS**
 
-Il Sistema di Posizionamento Globale (GPS) è una tecnologia di navigazione che usa segnali dai satelliti per determinare la posizione di un oggetto (per esempio un aereo). Tuttavia, a causa del moto ad alta velocità dei satelliti in orbita, dovrebbe esserci una correzione relativistica ristretta, e a causa della loro elevata altitudine, dovrebbe esserci una correzione relativistica generale. Entrambe le correzioni sembrano piccole ma sono molto importanti per una misura precisa della posizione. Esploreremo entrambe le correzioni in questo problema.
+Il Global Positioning System (GPS) è una tecnologia di navigazione che utilizza i segnali provenienti dai satelliti per determinare la posizione di un oggetto (ad esempio un aereo). Tuttavia, a causa del movimento ad alta velocità dei satelliti sull'orbita, dovrebbe essere applicata una correzione relativistica speciale; inoltre, a causa della loro elevata altitudine, dovrebbe essere applicata una correzione relativistica generale. Entrambe le correzioni sembrano piccole, ma sono molto importanti per la misurazione precisa della posizione. In questo problema esamineremo entrambe le correzioni.
 
-Per prima cosa studieremo l'effetto relativistico ristretto su una particella accelerata. Consideriamo due tipi di sistema di riferimento: il primo è il sistema di quiete (chiamato $S$ o sistema della Terra), dove la particella è inizialmente a riposo. L'altro è il sistema proprio (chiamato $S'$), un sistema che si muove istantaneamente insieme alla particella accelerata. Nota che questo non è un sistema accelerato, è un sistema a velocità costante che in un particolare istante ha la stessa velocità della particella accelerata. In quel breve istante, il ritmo del tempo sperimentato dalla particella è lo stesso del ritmo del tempo del sistema proprio. Naturalmente questo sistema proprio è valido solo per un tempo infinitesimamente breve, e poi dobbiamo definire un nuovo sistema proprio in seguito. All'inizio sincronizziamo l'orologio della particella con l'orologio nel sistema di quiete azzerandoli, $t = \tau = 0$ ($t$ è il tempo nel sistema di quiete, e $\tau$ è il tempo indicato dall'orologio della particella).
+Innanzitutto esamineremo l'effetto della relatività ristretta su una particella accelerata. Consideriamo due tipi di sistema di riferimento: il primo è il sistema di riferimento a riposo (chiamato $S$ o sistema di riferimento terrestre), in cui la particella è inizialmente a riposo. L'altro è il sistema di riferimento proprio (chiamato $S'$), un sistema di riferimento che si muove istantaneamente insieme alla particella accelerata. Si noti che questo non è un sistema di riferimento accelerato, bensì un sistema di riferimento a velocità costante che, in un dato istante, ha la stessa velocità della particella accelerata. In quell'istante brevissimo, il ritmo temporale sperimentato dalla particella è lo stesso del ritmo temporale del sistema di riferimento proprio. Naturalmente, questo sistema di riferimento proprio è valido solo per un intervallo di tempo infinitamente breve; successivamente, quindi, dobbiamo definire un nuovo sistema di riferimento proprio. All'inizio sincronizziamo l'orologio della particella con l'orologio del sistema di riferimento a riposo ponendoli entrambi a zero, $t = \tau = 0$ ($t$ è il tempo nel sistema di riferimento a riposo, e $\tau$ è il tempo indicato dall'orologio della particella).
 
-Applicando il principio di equivalenza, possiamo ottenere gli effetti relativistici generali dai risultati relativistici ristretti, il che non comporta complicati calcoli con il tensore metrico. Combinando gli effetti relativistici ristretti e generali, possiamo calcolare le correzioni necessarie a un satellite GPS (sistema di posizionamento globale) per fornire un posizionamento accurato.
+Applicando il principio di equivalenza, possiamo ricavare gli effetti della relatività generale dai risultati della relatività ristretta, senza dover eseguire complicati calcoli sul tensore metrico. Combinando gli effetti della relatività ristretta e di quella generale, possiamo calcolare le correzioni necessarie affinché un satellite del GPS (sistema di posizionamento globale) fornisca una localizzazione precisa.
 
 **Alcune formule matematiche che potrebbero essere utili**
 
@@ -234,97 +234,89 @@ Applicando il principio di equivalenza, possiamo ottenere gli effetti relativist
 - $\displaystyle\int \frac{dx}{(1 - x^2)^{3/2}} = \frac{x}{\sqrt{1 - x^2}} + C$
 - $\displaystyle\int \frac{dx}{1 - x^2} = \ln\sqrt{\frac{1 + x}{1 - x}} + C$
 
-### Parte A. Singola particella accelerata (2.8 punti)
+### Parte A. Singola particella accelerata (2,8 punti)
 
-Considera una particella con massa a riposo $m$ sotto un campo di forza costante e uniforme $F$ (definito nel sistema di quiete) diretto nella direzione $x$ positiva. Inizialmente ($t = \tau = 0$) la particella è a riposo nell'origine ($x = 0$).
+Si consideri una particella con massa a riposo $m$ sottoposta a un campo di forze costante e uniforme $F$ (definito nel sistema di riferimento a riposo), orientato nella direzione positiva $x$. Inizialmente ($t = \tau = 0$) la particella è ferma all'origine ($x = 0$).
 
-1. **(0.5 pts)** Quando la velocità della particella è $v$, calcola l'accelerazione della particella, $a$ (rispetto al sistema di quiete).
+1. **(0,5 punti)** Quando la velocità della particella è $v$, calcolare l'accelerazione della particella, $a$ (rispetto al sistema di riferimento in quiete).
 
-2. **(0.5 pts)** Calcola la velocità della particella $\beta(t) = \dfrac{v(t)}{c}$ al tempo $t$ (nel sistema di quiete), in termini di $F$, $m$, $t$ e $c$.
+2. **(0.5 punti)** Calcola la velocità della particella $\beta(t) = \dfrac{v(t)}{c}$ al tempo $t$ (nel sistema di riferimento a riposo), in funzione di $F$, $m$, $t$ e $c$.
 
-3. **(0.3 pts)** Calcola la posizione della particella $x(t)$ al tempo $t$, in termini di $F$, $m$, $t$ e $c$.
+3. **(0,3 punti)** Calcola la posizione della particella $x(t)$ al tempo $t$, in termini di $F$, $m$, $t$ e $c$.
 
-4. **(0.7 pts)** Mostra che l'accelerazione propria della particella, $a_0 \equiv g = F/m$, è una costante. L'accelerazione propria è l'accelerazione della particella misurata nel sistema proprio istantaneo.
+4. **(0,7 punti)** Dimostra che l'accelerazione propria della particella, $a_0 \equiv g = F/m$, è una costante. L'accelerazione propria è l'accelerazione della particella misurata nel sistema di riferimento proprio istantaneo.
 
-5. **(0.4 pts)** Calcola la velocità della particella $\beta(\tau)$, quando il tempo sperimentato dalla particella è $\tau$. Esprimi la risposta in $g$, $\tau$ e $c$.
+5. **(0,4 punti)** Calcola la velocità della particella $\beta(\tau)$ quando il tempo sperimentato dalla particella è $\tau$. Esprimi il risultato in $g$, $\tau$ e $c$.
 
-6. **(0.4 pts)** Calcola inoltre il tempo $t$ nel sistema di quiete in termini di $g$, $\tau$ e $c$.
+6. **(0.4 punti)** Calcola inoltre il tempo $t$ nel sistema di riferimento a riposo in funzione di $g$, $\tau$ e $c$.
 
-### Parte B. Tempo di volo (2.0 punti)
+### Parte B. Tempo di volo (2,0 punti)
 
-La prima parte non ha tenuto conto del tempo di volo dell'informazione per arrivare all'osservatore. Questa parte è l'unica parte in tutto il problema in cui si considera il tempo di volo. La particella si muove come nella parte A.
+La prima parte non ha tenuto conto del tempo di percorrenza dell'informazione fino all'osservatore. Questa è l'unica parte dell'intero problema in cui si considera il tempo di percorrenza. La particella si muove come nella parte A.
 
-1. **(1.2 pts)** In un certo istante, il tempo sperimentato dalla particella è $\tau$. Quale lettura $t_0$ su un orologio stazionario posto in $x = 0$ sarà osservata dalla particella? Dopo un lungo periodo di tempo, la lettura osservata $t_0$ tende a un certo valore? Se sì, qual è il valore?
+1. **(1.2 pts)** In un certo istante, il tempo vissuto dalla particella è $\tau$. Quale lettura $t_0$ su un orologio fermo situato in $x = 0$ sarà osservata dalla particella? Dopo un lungo intervallo di tempo, la lettura osservata $t_0$ si avvicina a un certo valore? In tal caso, qual è il valore?
 
-2. **(0.8 pts)** Considera ora il punto di vista opposto. Se un osservatore nel punto iniziale ($x = 0$) sta osservando l'orologio della particella quando il tempo dell'osservatore è $t$, qual è la lettura dell'orologio della particella $\tau_0$? Dopo un lungo periodo di tempo, questa lettura tenderà a un certo valore? Se sì, qual è il valore?
+2. **(0,8 punti)** Ora si consideri il punto di vista opposto. Se un osservatore nel punto iniziale ($x = 0$) sta osservando l'orologio della particella quando il tempo dell'osservatore è $t$, qual è la lettura dell'orologio della particella $\tau_0$? Dopo un lungo intervallo di tempo, questa lettura si avvicinerà a un certo valore? In tal caso, qual è il valore?
 
-### Parte C. Diagramma di Minkowski (1.0 punti)
+### Parte C. Diagramma di Minkowski (1,0 punti)
 
-In molte occasioni, è molto utile illustrare gli eventi relativistici usando un diagramma, chiamato diagramma di Minkowski. Per costruire il diagramma, basta usare la trasformazione di Lorentz tra il sistema di quiete $S$ e il sistema in moto $S'$ che si muove con velocità $v = \beta c$ rispetto al sistema di quiete.
+In molte occasioni, è molto utile illustrare gli eventi relativistici mediante un diagramma chiamato diagramma di Minkowski. Per costruire il diagramma, dobbiamo semplicemente utilizzare la trasformazione di Lorentz tra il sistema di riferimento a riposo $S$ e il sistema di riferimento in moto $S'$, che si muove con velocità $v = \beta c$ rispetto al sistema di riferimento a riposo.
 
-$$x = \gamma(x' + \beta c t'),$$
-$$ct = \gamma(c t' + \beta x'),$$
-$$x' = \gamma(x - \beta c t),$$
-$$ct' = \gamma(ct - \beta x).$$
-$$\gamma = \frac{1}{\sqrt{1 - \dfrac{v^2}{c^2}}}$$
+$$x = \gamma(x' + \beta c t'),$$ $$ct = \gamma(c t' + \beta x'),$$ $$x' = \gamma(x - \beta c t),$$ $$ct' = \gamma(ct - \beta x).$$ $$\gamma = \frac{1}{\sqrt{1 - \dfrac{v^2}{c^2}}}$$
 
-Scegliamo $x$ e $ct$ come assi ortogonali. Un punto $(x', ct') = (1,0)$ nel sistema in moto $S'$ ha coordinata $(x, ct) = (\gamma, \gamma\beta)$ nel sistema di quiete $S$. La retta che congiunge questo punto e l'origine definisce l'asse $x'$. Un altro punto $(x', ct') = (0,1)$ nel sistema in moto $S'$ ha coordinata $(x, ct) = (\gamma\beta, \gamma)$ nel sistema di quiete $S$. La retta che congiunge questo punto e l'origine definisce l'asse $ct'$. L'angolo tra l'asse $x$ e l'asse $x'$ è $\theta$, dove $\tan\theta = \beta$. Un'unità di lunghezza nel sistema in moto $S'$ è uguale a $\gamma\sqrt{1 + \beta^2} = \sqrt{\dfrac{1 + \beta^2}{1 - \beta^2}}$ nel sistema di quiete $S$.
+Scegliamo $x$ e $ct$ come assi ortogonali. Un punto $(x', ct') = (1,0)$ nel sistema di riferimento in moto $S'$ ha una coordinata $(x, ct) = (\gamma, \gamma\beta)$ nel sistema di riferimento a riposo $S$. La retta che congiunge questo punto con l'origine definisce l'asse $x'$. Un altro punto $(x', ct') = (0,1)$ nel sistema di riferimento in moto $S'$ ha una coordinata $(x, ct) = (\gamma\beta, \gamma)$ nel sistema di riferimento a riposo $S$. La retta che congiunge questo punto con l'origine definisce l'asse $ct'$. L'angolo tra l'asse $x$ e l'asse $x'$ è $\theta$, dove $\tan\theta = \beta$. Una lunghezza unitaria nel sistema di riferimento in moto $S'$ equivale a $\gamma\sqrt{1 + \beta^2} = \sqrt{\dfrac{1 + \beta^2}{1 - \beta^2}}$ nel sistema di riferimento a riposo $S$.
 
-Per capire meglio il diagramma di Minkowski, guardiamo questo esempio. Considera un'asta di lunghezza propria $L$ in un sistema in moto $S'$. Vogliamo trovare la lunghezza dell'asta nel sistema di quiete $S$. Considera la figura seguente.
+Per comprendere meglio il diagramma di Minkowski, diamo un'occhiata a questo esempio. Si consideri un'asta di lunghezza propria $L$ in un sistema di riferimento in movimento $S'$. Vorremmo determinare la lunghezza dell'asta nel sistema di riferimento a riposo $S$. Si consideri la figura sottostante.
 
 ![[APhO_2013_theory/APhO_2013_theory_Q2_p3_f1.png]]
 
-L'asta è rappresentata dal segmento $AC$. La lunghezza $AC$ è uguale a $\sqrt{\dfrac{1 + \beta^2}{1 - \beta^2}}\,L$ nel sistema $S$. La lunghezza dell'asta nel sistema $S$ è rappresentata dal segmento $AB$.
+Il bastone è rappresentato dal segmento $AC$. La lunghezza $AC$ è uguale a $\sqrt{\dfrac{1 + \beta^2}{1 - \beta^2}}\,L$ nel sistema di riferimento $S$. La lunghezza del bastone nel sistema di riferimento $S$ è rappresentata dalla linea $AB$.
 
 ![[APhO_2013_theory/APhO_2013_theory_Q2_p4_f1.png]]
 
 $$
 \begin{aligned}
-AB &= AD - BD \\
-   &= AC\cos\theta - AC\sin\theta\tan\theta \\
-   &= L\sqrt{1 - \beta^2}
+AB &= AD - BD \\ &= AC\cos\theta - AC\sin\theta\tan\theta \\ &= L\sqrt{1 - \beta^2}
 \end{aligned}
 $$
 
-1. **(0.5 pts)** Usando un diagramma di Minkowski, calcola la lunghezza di un'asta di lunghezza propria $L$ nel sistema di quiete, come misurata nel sistema in moto.
+1. **(0,5 punti)** Utilizzando un diagramma di Minkowski, calcola la lunghezza di un'asta con lunghezza propria $L$ nel sistema di riferimento a riposo, così come misurata nel sistema di riferimento in moto.
 
-2. **(0.5 pts)** Considera ora il caso della parte A. Traccia il tempo $ct$ in funzione della posizione $x$ della particella. Disegna l'asse $x'$ e l'asse $ct'$ quando $\dfrac{v}{c} = 1$ nello stesso grafico usando la scala di lunghezza $x\,(c^2/g)$ e $ct\,(c^2/g)$.
+2. **(0,5 punti)** Ora si consideri il caso della parte A. Si tracci il grafico del tempo $ct$ in funzione della posizione $x$ della particella. Si disegnino l'asse $x'$ e l'asse $ct'$ quando $\dfrac{v}{c} = 1$ nello stesso grafico, utilizzando la scala di lunghezza $x\,(c^2/g)$ e $ct\,(c^2/g)$.
 
-### Parte D. Due particelle accelerate (2.3 punti)
+### Parte D. Due particelle accelerate (2,3 punti)
 
-Per questa parte, considereremo due particelle accelerate, entrambe con la stessa accelerazione propria $g$ nella direzione $x$ positiva, ma la prima particella parte da $x = 0$, mentre la seconda particella parte da $x = L$. Ricorda, NON considerare il tempo di volo in questa parte.
+Per questa parte, considereremo due particelle accelerate; entrambe hanno la stessa accelerazione propria $g$ nella direzione positiva $x$, ma la prima particella parte da $x = 0$, mentre la seconda parte da $x = L$. Ricorda: in questa parte NON considerare il tempo di volo.
 
-1. **(0.3 pts)** Dopo un po', un osservatore nel sistema di quiete effettua un'osservazione. L'orologio della prima particella indica il tempo $\tau_1$. Qual è la lettura del secondo orologio $\tau_2$, secondo l'osservatore nel sistema di quiete.
+1. **(0,3 punti)** Dopo un po', un osservatore nel sistema di riferimento a riposo effettua un'osservazione. L'orologio della prima particella indica il tempo $\tau_1$. Qual è la lettura del secondo orologio $\tau_2$, secondo l'osservatore nel sistema di riferimento a riposo?
 
-2. **(1.0 pts)** Considera ora l'osservazione dal sistema della prima particella. In un certo istante, un osservatore che si muove insieme alla prima particella osserva che la lettura del proprio orologio è $\tau_1$. Nello stesso istante, osserva l'orologio della seconda particella, e la lettura è $\tau_2$. Mostra che
-$$\sinh\frac{g}{c}(\tau_1 - \tau_2) = C_1\sinh\frac{g\tau_1}{c},$$
-dove $C_1$ è una costante. Determina $C_1$.
+2. **(1,0 punti)** Ora si consideri l'osservazione nel sistema di riferimento della prima particella. In un certo istante, un osservatore che si muove insieme alla prima particella ha osservato che la lettura del proprio orologio è $\tau_1$. Nello stesso istante, ha osservato l'orologio della seconda particella, e la lettura è $\tau_2$. Dimostrare che
+$$\sinh\frac{g}{c}(\tau_1 - \tau_2) = C_1\sinh\frac{g\tau_1}{c},$$, dove $C_1$ è una costante. Determina $C_1$.
 
-3. **(1.0 pts)** La prima particella vedrà la seconda particella allontanarsi da essa. Mostra che il tasso di variazione della distanza tra le due particelle secondo la prima particella è
-$$\frac{dL'}{d\tau_1} = C_2\,\frac{\sinh\dfrac{g\tau_1}{c}}{\cosh\dfrac{g}{c}(\tau_1 - \tau_2)},$$
-dove $C_2$ è una costante. Determina $C_2$.
+3. **(1,0 punti)** La prima particella vedrà la seconda particella allontanarsi da essa. Dimostra che il tasso di variazione della distanza tra le due particelle, secondo la prima particella, è
+$$\frac{dL'}{d\tau_1} = C_2\,\frac{\sinh\dfrac{g\tau_1}{c}}{\cosh\dfrac{g}{c}(\tau_1 - \tau_2)},$$, dove $C_2$ è una costante. Determinare $C_2$.
 
-### Parte E. Sistema uniformemente accelerato (2.7 punti)
+### Parte E. Sistema di riferimento a accelerazione uniforme (2,7 punti)
 
-In questa parte disporremo l'accelerazione propria delle particelle in modo che la distanza tra le due particelle sia costante secondo ciascuna particella. Inizialmente entrambe le particelle sono a riposo, la prima particella è in $x = 0$, mentre la seconda particella è in $x = L$.
+In questa parte organizzeremo l'accelerazione propria delle particelle in modo che la distanza tra entrambe le particelle rimanga costante per ciascuna particella. Inizialmente entrambe le particelle sono in quiete: la prima particella si trova in $x = 0$, mentre la seconda particella si trova in $x = L$.
 
-1. **(0.8 pts)** La prima particella ha accelerazione propria $g_1$ nella direzione $x$ positiva. Mentre viene accelerata, esiste un punto fisso nel sistema di quiete in $x = x_p$ che ha una distanza costante dalla prima particella, secondo la prima particella durante tutto il moto. Determina $x_p$.
+1. **(0,8 punti)** La prima particella ha un'accelerazione propria $g_1$ nella direzione positiva $x$. Mentre viene accelerata, nel sistema di riferimento a riposo esiste un punto fisso in $x = x_p$ che, secondo la prima particella, mantiene una distanza costante da essa per tutta la durata del moto. Determina $x_p$.
 
-2. **(1.3 pts)** Data l'accelerazione propria della prima particella $g_1$, determina l'accelerazione propria della seconda particella $g_2$, così che la distanza tra le due particelle sia costante secondo la prima particella.
+2. **(1,3 punti)** Dato che l'accelerazione propria della prima particella è $g_1$, determina l'accelerazione propria della seconda particella $g_2$, in modo che la distanza tra le due particelle sia costante secondo la prima particella.
 
-3. **(0.6 pts)** Qual è il rapporto tra il ritmo del tempo della seconda particella e quello della prima particella $\dfrac{d\tau_2}{d\tau_1}$, secondo la prima particella.
+3. **(0,6 punti)** Qual è il rapporto tra il tasso temporale della seconda particella e quello della prima particella $\dfrac{d\tau_2}{d\tau_1}$, secondo la prima particella?
 
-### Parte F. Correzione per il GPS (2.2 punti)
+### Parte F. Correzione per il GPS (2,2 punti)
 
-La Parte E indica che il ritmo del tempo di orologi a diversa altitudine non sarà lo stesso, anche se non c'è moto relativo tra tali orologi. Secondo il principio di equivalenza in relatività generale, un osservatore in una piccola stanza chiusa non potrebbe distinguere tra un'attrazione gravitazionale $g$ e la forza fittizia da un sistema accelerato con accelerazione $g$. Quindi possiamo concludere che due orologi a diverso potenziale gravitazionale avranno ritmi diversi.
+La Parte E indica che la velocità di trascorrenza del tempo degli orologi a diverse altitudini non sarà la stessa, anche se non c'è alcun movimento relativo tra tali orologi. Secondo il principio di equivalenza nella relatività generale, un osservatore all'interno di una piccola stanza chiusa non potrebbe distinguere tra una forza di gravità $g$ e la forza fittizia derivante da un sistema di riferimento accelerato con accelerazione $g$. Possiamo quindi concludere che due orologi a potenziali gravitazionali diversi avranno velocità di trascorrenza del tempo differenti.
 
-Consideriamo ora un satellite GPS che orbita attorno alla Terra con un periodo di 12 ore.
+Ora consideriamo un satellite GPS che orbita attorno alla Terra con un periodo di 12 ore.
 
-1. **(0.6 pts)** Se l'accelerazione gravitazionale alla superficie della Terra è $9.78\ \mathrm{m\,s^{-2}}$, e il raggio della Terra è $6380\ \mathrm{km}$, qual è il raggio dell'orbita del satellite GPS? Qual è la velocità del satellite? Calcola i valori numerici del raggio e della velocità.
+1. **(0,6 punti)** Se l'accelerazione di gravità sulla superficie terrestre è $9.78\ \mathrm{m\,s^{-2}}$ e il raggio della Terra è $6380\ \mathrm{km}$, qual è il raggio dell'orbita del satellite GPS? Qual è la velocità del satellite? Calcola i valori numerici del raggio e della velocità.
 
-2. **(1.2 pts)** Dopo un giorno, la lettura dell'orologio sulla superficie della Terra e quella del satellite differiranno a causa di entrambi gli effetti relativistici, ristretto e generale. Calcola la differenza dovuta a ciascun effetto per un giorno. Calcola la differenza totale per un giorno. Quale orologio è più veloce, un orologio sulla superficie della Terra o l'orologio del satellite?
+2. **(1,2 punti)** Dopo un giorno, la lettura dell'orologio sulla superficie terrestre e quella dell'orologio sul satellite saranno diverse a causa sia degli effetti relativistici speciali sia di quelli generali. Calcola la differenza dovuta a ciascun effetto per un giorno. Calcola la differenza totale per un giorno. Quale orologio va più veloce: quello sulla superficie terrestre o quello del satellite?
 
-3. **(0.4 pts)** Dopo un giorno, stima l'errore di posizione dovuto a questo effetto?
+3. **(0,4 punti)** Dopo un giorno, stimare l'errore di posizione dovuto a questo effetto?
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/103s-Bu3FY7GM_xWySsvcIQxwzBkAAtMK/view)
 
@@ -335,7 +327,7 @@ Consideriamo ora un satellite GPS che orbita attorno alla Terra con un periodo d
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="APhO 2013 — Teorica — Quesito 3" data-tags="kg/prova,paese/Asia,comp/APhO,topic/magnetism,argomento/elettromagnetismo,difficolta/5,multidisciplina/multi,object/atom"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="APhO 2013 — Teorica — Quesito 3" data-tags="kg/prova,paese/Asia,comp/APhO,topic/magnetism,argomento/elettromagnetismo,difficolta/5,multidisciplina/multi,object/atom,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -422,76 +414,59 @@ where $t$ is the duration after leaving the screen $SC_1$ and $\Delta x$ is the 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Fisica del spin
+**Fisica dello spin**
 
-Tutta la materia nell'universo ha proprietà fondamentali chiamate spin, oltre alla loro massa e carica. La rotazione è una forma intrinseca di impulso angolare trasportata dalle particelle. Nonostante il fatto che la meccanica quantistica sia necessaria per un completo trattamento dello spin, possiamo ancora studiare la fisica dello spin utilizzando il solito formalismo classico. In questo problema, stiamo studiando l'influenza del campo magnetico sul spin utilizzando il suo analogo classico.
+Tutta la materia nell'universo possiede, oltre alla massa e alla carica, delle proprietà fondamentali chiamate spin. Lo spin è una forma intrinseca di momento angolare trasportata dalle particelle. Nonostante sia necessaria la meccanica quantistica per trattare compiutamente lo spin, possiamo comunque studiare la fisica dello spin utilizzando il consueto formalismo classico. In questo problema, stiamo indagando l'influenza del campo magnetico sullo spin servendoci del suo analogo classico.
 
-L'equazione classica della coppia di spin è data da
-$$\boldsymbol{\tau} = \frac{d\mathbf{L}}{dt} = \boldsymbol{\mu} \times \mathbf{B}.$$
-In questo caso, il momento angolare $\mathbf{L}$ rappresenta il spin "intrinseco" delle particelle, $\boldsymbol{\mu}$ è il momento magnetico delle particelle e $\mathbf{B}$ è il campo magnetico. Il spin di una particella è associato a un momento magnetico attraverso l'equazione
-$$\boldsymbol{\mu} = -\gamma\mathbf{L}$$
-dove $\gamma$ è il rapporto giromagnetico.
+L'equazione classica della coppia di torsione dello spin è data da $$\boldsymbol{\tau} = \frac{d\mathbf{L}}{dt} = \boldsymbol{\mu} \times \mathbf{B}.$$ In questo caso, il momento angolare $\mathbf{L}$ rappresenta lo spin "intrinseco" delle particelle, $\boldsymbol{\mu}$ è il momento magnetico delle particelle e $\mathbf{B}$ è il campo magnetico. Lo spin di una particella è associato a un momento magnetico tramite l'equazione $$\boldsymbol{\mu} = -\gamma\mathbf{L}$$ dove $\gamma$ è il rapporto giromagnetico.
 
-In questo problema, il termine "frequenza" significa frequenza angolare (rad/s), che è una quantità scalare. Tutte le lettere in grasso rappresentano vettori; altrimenti rappresentano scalari.
+In questo problema, il termine "frequenza" indica la frequenza angolare (rad/s), che è una grandezza scalare. Tutte le lettere in grassetto rappresentano vettori; altrimenti rappresentano scalari.
 
 ### Parte A. Precessione di Larmor (1,6 punti)
 
-1. **(0,8 pts)** Dimostra che la magnitudine del momento magnetico $\mu$ è sempre costante sotto l'influenza di un campo magnetico $\mathbf{B}$. Per un caso speciale di campo magnetico stazionario (constantino), indicare anche che l'angolo tra $\boldsymbol{\mu}$ e $\mathbf{B}$ è costante.
-(Signore: puoi usare le proprietà dei prodotti vettoriali.)
+1. **(0,8 punti)** Dimostra che il modulo del momento magnetico $\mu$ rimane sempre costante sotto l'azione di un campo magnetico $\mathbf{B}$. Per un caso particolare di campo magnetico stazionario (costante), dimostra inoltre che l'angolo tra $\boldsymbol{\mu}$ e $\mathbf{B}$ è costante.
+(Suggerimento: puoi utilizzare le proprietà dei prodotti vettoriali.)
 
-2. **(0,8 pts)** Esiste un campo magnetico uniforme $\mathbf{B}$ che produce un angolo $\phi$ con il momento magnetico di una particella $\boldsymbol{\mu}$. A causa della coppia del campo magnetico, il momento magnetico $\boldsymbol{\mu}$ ruota intorno al campo $\mathbf{B}$, noto anche come precessione di Larmor. Determinare la frequenza di precisione di Larmor $\omega_0$ del momento magnetico rispetto a $\mathbf{B} = B_0\mathbf{k}$.
+2. **(0,8 punti)** Esiste un campo magnetico uniforme $\mathbf{B}$ che forma un angolo $\phi$ con il momento magnetico $\boldsymbol{\mu}$ di una particella. A causa della coppia esercitata dal campo magnetico, il momento magnetico $\boldsymbol{\mu}$ ruota attorno al campo $\mathbf{B}$; tale fenomeno è noto anche come precessione di Larmor. Determina la frequenza di precessione di Larmor $\omega_0$ del momento magnetico rispetto a $\mathbf{B} = B_0\mathbf{k}$.
 
-### Parte B. Quadro rotativo (3,4 punti)
+### Parte B. Sistema di riferimento rotante (3,4 punti)
 
-In questa sezione, scegliamo un quadro rotativo $S'$ come nostro quadro di riferimento. Il telaio rotante $S' = (x', y', z')$ ruota con una velocità angolare $\omega\mathbf{k}$ osservata da un osservatore nel telaio di laboratorio $S = (x, y, z)$, dove gli assi $x', y', z'$ si intersecano con $x, y, z$ al tempo $t = 0$. Qualsiasi vettore $\mathbf{A} = A_x\mathbf{i} + A_y\mathbf{j} + A_z\mathbf{k}$ in un quadro di laboratorio può essere scritto come $\mathbf{A} = A_{x'}\mathbf{i'} + A_{y'}\mathbf{j'} + A_{z'}\mathbf{k'}$ nel quadro di rotazione $S'$. La derivata temporale del vettore diventa
-$$\frac{d\mathbf{A}}{dt} = \frac{dA_{x'}}{dt}\mathbf{i'} + \frac{dA_{y'}}{dt}\mathbf{j'} + \frac{dA_{z'}}{dt}\mathbf{k'} + A_{x'}\frac{d\mathbf{i'}}{dt} + A_{y'}\frac{d\mathbf{j'}}{dt} + A_{z'}\frac{d\mathbf{k'}}{dt}$$
-$$\left(\frac{d\mathbf{A}}{dt}\right)_{\mathrm{lab}} = \left(\frac{d\mathbf{A}}{dt}\right)_{\mathrm{rot}} + \omega\mathbf{k} \times \mathbf{A},$$
-dove $\left(\dfrac{d\mathbf{A}}{dt}\right)_{\mathrm{lab}}$ è la derivata temporale del vettore $\mathbf{A}$ osservato da un osservatore nel quadro di laboratorio, e $\left(\dfrac{d\mathbf{A}}{dt}\right)_{\mathrm{rot}}$ è la derivata temporale osservata da un osservatore nel quadro di rotazione. Per tutti i seguenti problemi di questa parte, le risposte sono riportate nel quadro rotativo $S'$.
+In questa sezione, scegliamo un sistema di riferimento rotante $S'$ come nostro sistema di riferimento. Il sistema di riferimento rotante $S' = (x', y', z')$ ruota con una velocità angolare $\omega\mathbf{k}$, secondo quanto osservato da un osservatore nel sistema di riferimento del laboratorio $S = (x, y, z)$, dove gli assi $x', y', z'$ intersecano $x, y, z$ al tempo $t = 0$. Qualsiasi vettore $\mathbf{A} = A_x\mathbf{i} + A_y\mathbf{j} + A_z\mathbf{k}$ nel sistema di riferimento del laboratorio può essere espresso come $\mathbf{A} = A_{x'}\mathbf{i'} + A_{y'}\mathbf{j'} + A_{z'}\mathbf{k'}$ nel sistema di riferimento rotante $S'$. La derivata temporale del vettore diventa $$\frac{d\mathbf{A}}{dt} = \frac{dA_{x'}}{dt}\mathbf{i'} + \frac{dA_{y'}}{dt}\mathbf{j'} + \frac{dA_{z'}}{dt}\mathbf{k'} + A_{x'}\frac{d\mathbf{i'}}{dt} + A_{y'}\frac{d\mathbf{j'}}{dt} + A_{z'}\frac{d\mathbf{k'}}{dt}$$ $$\left(\frac{d\mathbf{A}}{dt}\right)_{\mathrm{lab}} = \left(\frac{d\mathbf{A}}{dt}\right)_{\mathrm{rot}} + \omega\mathbf{k} \times \mathbf{A},$$, dove $\left(\dfrac{d\mathbf{A}}{dt}\right)_{\mathrm{lab}}$ è la derivata temporale del vettore $\mathbf{A}$ osservata da un osservatore nel sistema di riferimento del laboratorio, e $\left(\dfrac{d\mathbf{A}}{dt}\right)_{\mathrm{rot}}$ è la derivata temporale osservata da un osservatore nel sistema di riferimento rotante. Per tutti i problemi successivi di questa parte, le risposte sono riferite al sistema di riferimento rotante $S'$.
 
-1. **(0,8 pts)** Mostra che l'evoluzione temporale del momento magnetico segue l'equazione
-$$\left(\frac{d\boldsymbol{\mu}}{dt}\right)_{\mathrm{rot}} = -\gamma\,\boldsymbol{\mu} \times \mathbf{B}_{\mathrm{eff}},$$
-dove $\mathbf{B}_{\mathrm{eff}} = \mathbf{B} - \dfrac{\omega}{\gamma}\mathbf{k'}$ è il campo magnetico effettivo.
+1. **(0,8 punti)** Dimostrare che l'evoluzione temporale del momento magnetico segue l'equazione
+$$\left(\frac{d\boldsymbol{\mu}}{dt}\right)_{\mathrm{rot}} = -\gamma\,\boldsymbol{\mu} \times \mathbf{B}_{\mathrm{eff}},$$, dove $\mathbf{B}_{\mathrm{eff}} = \mathbf{B} - \dfrac{\omega}{\gamma}\mathbf{k'}$ è il campo magnetico efficace.
 
-2. **(0,4 pts)** Per $\mathbf{B} = B_0\mathbf{k}$, qual è la nuova frequenza di precisione $\Delta$ in termini di $\omega_0$ e $\omega$?
+2. **(0.4 pts)** Per $\mathbf{B} = B_0\mathbf{k}$, qual è la nuova frequenza di precessione $\Delta$ in termini di $\omega_0$ e $\omega$?
 
-3. **(1.2 pts)** Ora, consideriamo il caso di un campo magnetico variabile nel tempo. Oltre a un campo magnetico costante, applichiamo anche un campo magnetico rotante $\mathbf{b}(t) = b(\cos\omega t\,\mathbf{i} + \sin\omega t\,\mathbf{j})$, quindi $\mathbf{B} = B_0\mathbf{k} + \mathbf{b}(t)$. Mostrare che la nuova frequenza di precisione di Larmor del momento magnetico è
+3. **(1,2 punti)** Ora, consideriamo il caso di un campo magnetico variabile nel tempo. Oltre a un campo magnetico costante, applichiamo anche un campo magnetico rotante $\mathbf{b}(t) = b(\cos\omega t\,\mathbf{i} + \sin\omega t\,\mathbf{j})$, quindi $\mathbf{B} = B_0\mathbf{k} + \mathbf{b}(t)$. Dimostrare che la nuova frequenza di precessione di Larmor del momento magnetico è
 $$\Omega = \gamma\sqrt{\left(B_0 - \frac{\omega}{\gamma}\right)^2 + b^2}.$$
 
-4. Invece di applicare il campo $\mathbf{b}(t) = b(\cos\omega t\,\mathbf{i} + \sin\omega t\,\mathbf{j})$, ora applichiamo $\mathbf{b}(t) = b(\cos\omega t\,\mathbf{i} - \sin\omega t\,\mathbf{j})$, che ruota nella direzione opposta e quindi $\mathbf{B} = B_0\mathbf{k} + b(\cos\omega t\,\mathbf{i} - \sin\omega t\,\mathbf{j})$. Qual è il campo magnetico efficace $\mathbf{B}_{\mathrm{eff}}$ per questo caso (in termini di vettori unitari $\mathbf{i'}, \mathbf{j'}, \mathbf{k'}$)? Qual è la sua media temporale, $\overline{\mathbf{B}_{\mathrm{eff}}}$ (ricordate che $\overline{\cos 2\pi t/T} = \overline{\sin 2\pi t/T} = 0$)?
+4. **(1,0 punti)** Invece di applicare il campo $\mathbf{b}(t) = b(\cos\omega t\,\mathbf{i} + \sin\omega t\,\mathbf{j})$, ora applichiamo $\mathbf{b}(t) = b(\cos\omega t\,\mathbf{i} - \sin\omega t\,\mathbf{j})$, che ruota in direzione opposta, e di conseguenza $\mathbf{B} = B_0\mathbf{k} + b(\cos\omega t\,\mathbf{i} - \sin\omega t\,\mathbf{j})$. Qual è il campo magnetico efficace $\mathbf{B}_{\mathrm{eff}}$ in questo caso (in termini dei versori $\mathbf{i'}, \mathbf{j'}, \mathbf{k'}$)? Qual è la sua media temporale, $\overline{\mathbf{B}_{\mathrm{eff}}}$ (si ricordi che $\overline{\cos 2\pi t/T} = \overline{\sin 2\pi t/T} = 0$)?
 
 ### Parte C. Oscillazione di Rabi (3,0 punti)
 
-Per un insieme di particelle $N$ sotto l'influenza di un grande campo magnetico, lo spin può avere due stati quantistici: "alto" e "in basso". Di conseguenza, la popolazione totale di spin up $N_\uparrow$ e down $N_\downarrow$ obbedisce all'equazione
-$$N_\uparrow + N_\downarrow = N.$$
-La differenza tra popolazione spin up e popolazione spin down produce la magnetizzazione macroscopica lungo l'asse $z$:
-$$M = (N_\uparrow - N_\downarrow)\mu = N\mu_z.$$
-In un esperimento reale, di solito vengono applicati due campi magnetici, un campo di bias grande $B_0\mathbf{k}$ e un campo oscillante con ampiezza $2b$ perpendicolare al campo di bias ($b \ll B_0$). Inizialmente viene applicato solo il grande bias, causando che tutte le particelle si trovino negli stati di spin up ($\boldsymbol{\mu}$ è orientata nella direzione $z$ a $t = 0$). In seguito, il campo oscillante viene attivato, dove la sua frequenza $\omega$ viene scelto per essere in risonanza con la frequenza di precisione di Larmor $\omega_0$, cioè $\omega = \omega_0$. In altre parole, il campo totale dopo il tempo $t = 0$ è dato da
-$$\mathbf{B}(t) = B_0\mathbf{k} + 2b\cos\omega_0 t\,\mathbf{i}.$$
+Per un insieme di $N$ particelle sottoposte all'azione di un forte campo magnetico, lo spin può assumere due stati quantici: "su" e "giù". Di conseguenza, la popolazione totale degli stati di spin su $N_\uparrow$ e di spin giù $N_\downarrow$ obbedisce all'equazione $$N_\uparrow + N_\downarrow = N.$$ La differenza tra la popolazione degli stati di spin su e quella degli stati di spin giù dà la magnetizzazione macroscopica lungo l'asse $z$: $$M = (N_\uparrow - N_\downarrow)\mu = N\mu_z.$$ In un esperimento reale, di solito si applicano due campi magnetici: un forte campo di polarizzazione $B_0\mathbf{k}$ e un campo oscillante con ampiezza $2b$ perpendicolare al campo di polarizzazione ($b \ll B_0$). Inizialmente si applica solo il forte campo di polarizzazione, il che fa sì che tutte le particelle si trovino negli stati di spin su ($\boldsymbol{\mu}$ è orientato nella direzione $z$ a $t = 0$). Successivamente, si attiva il campo oscillante, la cui frequenza $\omega$ viene scelta in risonanza con la frequenza di precessione di Larmor $\omega_0$, cioè $\omega = \omega_0$. In altre parole, il campo totale dopo il tempo $t = 0$ è dato da $$\mathbf{B}(t) = B_0\mathbf{k} + 2b\cos\omega_0 t\,\mathbf{i}.$$
 
-1. **(1.2 pts)** Nel quadro rotativo $S'$, mostrare che il campo effettivo può essere approssimato da
-$$\mathbf{B}_{\mathrm{eff}} \approx b\,\mathbf{i'},$$
-che è comunemente conosciuta come approssimazione delle onde rotanti. Qual è la frequenza di precisione $\Omega$ nel quadro $S'$?
+1. **(1.2 punti)** Nel sistema di riferimento rotante $S'$, dimostrare che il campo efficace può essere approssimato da
+$$\mathbf{B}_{\mathrm{eff}} \approx b\,\mathbf{i'},$$, comunemente nota come approssimazione dell'onda rotante. Qual è la frequenza di precessione $\Omega$ nel sistema di riferimento $S'$?
 
-2. **(0,6 pts)** Determina l'angolo $\alpha$ che $\boldsymbol{\mu}$ fa con $\mathbf{B}_{\mathrm{eff}}$. Inoltre, dimostrare che la magnetizzazione varia con il tempo come
+2. **(0,6 punti)** Determina l'angolo $\alpha$ che $\boldsymbol{\mu}$ forma con $\mathbf{B}_{\mathrm{eff}}$. Inoltre, dimostra che la magnetizzazione varia nel tempo come
 $$M(t) = N\mu\cos\Omega t.$$
 
-3. **(1.2 pts)** Con l'applicazione del campo magnetico descritto sopra, determinare la popolazione frazionaria di ogni spin su $P_\uparrow = N_\uparrow/N$ e spin verso il basso $P_\downarrow = N_\downarrow/N$ in funzione del tempo. Il plot $P_\uparrow(t)$ e $P_\downarrow(t)$ sullo stesso grafico vs. tempo $t$. La rotazione alterna in alto e in basso della popolazione in funzione del tempo si chiama oscillazione Rabi.
+3. **(1,2 punti)** Sotto l'applicazione del campo magnetico descritto sopra, determina la frazione di popolazione di ciascuno stato di spin up $P_\uparrow = N_\uparrow/N$ e di spin down $P_\downarrow = N_\downarrow/N$ in funzione del tempo. Rappresenta graficamente $P_\uparrow(t)$ e $P_\downarrow(t)$ sullo stesso grafico in funzione del tempo $t$. L'alternanza della popolazione di spin up e spin down in funzione del tempo è chiamata oscillazione di Rabi.
 
-### Parte D. Incompatibilità della misurazione (2,0 punti)
+### Parte D. Incompatibilità delle misure (2,0 punti)
 
-Spin è infatti una quantità vettoriale; ma a causa delle sue proprietà quantistiche, non possiamo misurare ogni componente contemporaneamente (cioè Possiamo conoscere sia $|\boldsymbol{\mu}|$ che $\mu_z$ come nei problemi precedenti; ma non tutti $|\boldsymbol{\mu}|, \mu_x, \mu_y,$ e $\mu_z$ contemporaneamente). In questo problema, faremo un calcolo basato sul principio di incertezza di Heisenberg (usando la relazione $\Delta p_q\,\Delta q \geq \hbar$) per mostrare come queste misurazioni siano incompatibili tra loro.
+Lo spin è in effetti una grandezza vettoriale; ma, a causa delle sue proprietà quantistiche, non possiamo misurare ciascuna delle sue componenti simultaneamente (cioè possiamo conoscere sia $|\boldsymbol{\mu}|$ sia $\mu_z$ come nei problemi sopra; ma non tutti gli $|\boldsymbol{\mu}|, \mu_x, \mu_y,$ e gli $\mu_z$ contemporaneamente). In questo problema, effettueremo un calcolo basato sul principio di indeterminazione di Heisenberg (utilizzando la relazione $\Delta p_q\,\Delta q \geq \hbar$) per mostrare come queste misurazioni siano incompatibili tra loro.
 
-1. **(1.0 pts)** Consideriamo una fonte di forno di atomi d'argento, che ha una piccola apertura. Gli atomi scorrono dall'apertura lungo la direzione $-y$ (vedi figura seguente) e sperimentano un campo variabile spaziale $\mathbf{B}_1$. Il campo $\mathbf{B}_1$ ha una componente di campo di forte bias nella direzione $z$, dove gli atomi con un momento magnetico diverso $\mu_z = \pm\gamma\hbar$ sono divisi nella direzione $z$. A distanza $D$ dalla fonte del forno, si pone uno schermo $SC_1$ che permetta di passare solo gli atomi a spin (bloccando gli atomi a spin down). Così, all'istante dopo aver superato lo schermo, gli atomi sono preparati in stati di spin up. Dopo lo schermo, gli atomi entrano in una regione di campo non omogeneo $\mathbf{B}_2$ dove gli atomi percepiscono una forza
-$$F_x = \mu_x C.$$
-Il campo $\mathbf{B}_2$ ha una componente di campo di forte bias nella direzione $x$, dove gli atomi hanno il momento magnetico $\mu_x = \pm\gamma\hbar$.
+1. **(1.0 pts)** Consideriamo una sorgente a forno di atomi d'argento, dotata di una piccola apertura. Gli atomi fuoriescono dall'apertura lungo la direzione $-y$ (vedi la figura sottostante) e subiscono un campo variabile nello spazio $\mathbf{B}_1$. Il campo $\mathbf{B}_1$ presenta una forte componente di campo di polarizzazione nella direzione $z$, dove gli atomi con momento magnetico diverso $\mu_z = \pm\gamma\hbar$ vengono separati nella direzione $z$. A una distanza $D$ dalla sorgente a forno, viene collocato uno schermo $SC_1$ per consentire il passaggio solo agli atomi con spin verso l'alto (bloccando gli atomi con spin verso il basso). Pertanto, nell'istante successivo al passaggio attraverso lo schermo, gli atomi vengono preparati in stati di spin verso l'alto. Dopo lo schermo, gli atomi entrano in una regione di campo non omogeneo $\mathbf{B}_2$, dove subiscono una forza
+$$F_x = \mu_x C.$$ Il campo $\mathbf{B}_2$ presenta una forte componente di campo di polarizzazione nella direzione $x$, dove gli atomi hanno un momento magnetico $\mu_x = \pm\gamma\hbar$.
 
 ![[APhO_2013_theory/APhO_2013_theory_Q3_p4_f1.png]]
 
-Per determinare $\mu_x$ osservando la divisione in direzione $x$, dimostrare che la seguente condizione deve essere soddisfatta:
-$$\frac{1}{\hbar}|\mu_x|\,\Delta x\,C t \gg 1,$$
-dove $t$ è la durata dopo aver lasciato lo schermo $SC_1$ e $\Delta x$ è la larghezza di apertura su $SC_1$.
+Al fine di determinare $\mu_x$ osservando la separazione nella direzione $x$, dimostrare che deve essere soddisfatta la seguente condizione: $$\frac{1}{\hbar}|\mu_x|\,\Delta x\,C t \gg 1,$$, dove $t$ è la durata dopo l'uscita dallo schermo $SC_1$ e $\Delta x$ è l'ampiezza di apertura su $SC_1$.
 
-2. **(1.0 pts)** Gli atomi sono inizialmente preparati nello stato di spin up subito dopo aver lasciato lo schermo, dove $\mu_z = \gamma\hbar = |\mu_x|$. Ciò significa che gli atomi precesseranno a velocità che coprono una gamma di valori $\Delta\omega$ rispetto alla componente $x$ di $\mathbf{B}_2$, in particolare $B_{2x} = B_0 + Cx$. Prove che lo spread nell'angolo di precisione $\Delta\omega t$ è così grande e quindi non possiamo misurare simultaneamente $\mu_x$ e $\mu_z$. In altre parole, la misurazione di $\mu_x$ distrugge le informazioni su $\mu_z$.
+2. **(1.0 pts)** Gli atomi vengono inizialmente preparati negli stati di spin verso l'alto subito dopo aver lasciato lo schermo, dove $\mu_z = \gamma\hbar = |\mu_x|$. Ciò significa che gli atomi precesseranno con tassi che coprono un intervallo di valori $\Delta\omega$ rispetto alla componente $x$ di $\mathbf{B}_2$, in particolare $B_{2x} = B_0 + Cx$. Dimostra che la dispersione dell'angolo di precessione $\Delta\omega t$ è così grande e che pertanto non possiamo misurare simultaneamente sia $\mu_x$ sia $\mu_z$. In altre parole, la misura di $\mu_x$ distrugge l'informazione su $\mu_z$.
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1G94XcS6v7yNRnCtL-t6k_OPawTwvbLAS/view)
 

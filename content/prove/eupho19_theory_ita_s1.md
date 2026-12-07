@@ -52,30 +52,29 @@ Utilizza $c_\text{acqua} = 4.2\,\text{kJ\,kg}^{-1}\text{K}^{-1}$ per il calore s
 
 <div class="qlang-split" data-lang="en"></div>
 
-**1 Ice pellets**
+Ice granules
 
-An interesting weather phenomenon can occur when the temperature profile in the atmosphere shows an inversion. The solid blue line in figure 1 shows such a temperature profile. The inversion occurs at heights between 1 km and 2 km.
+An interesting meteorological phenomenon can occur when the temperature profile in the atmosphere exhibits an inversion. The solid blue line in Figure 1 shows this temperature profile. The inversion occurs at altitudes between 1 km and 2 km.
 
-Under these conditions snow falling through the atmosphere (partially) melts in the warmer layer and (partially) freezes again before reaching the ground in the form of "ice pellets".
+Under these conditions, as snow falls through the atmosphere, it melts (partially) when it passes through the warmer layer and refreezes (partially) again before reaching the ground in the form of "ice granules".
 
-<!--fig:start-->
-![[_attachments/EuPhO19_theory_ITA_S1/EuPhO19_theory_ITA_S1_p1_f1.png]]
-*Figure 1: Atmospheric temperature T vs. height h above the ground*
-<!--fig:end-->
-
-Assume that a small, spherical ice droplet almost completely melts while falling through the atmospheric layer between $h_A$ and $h_B$ where the temperature is above freezing point.
+Suppose that a small spherical droplet of ice melts almost completely as it falls through the atmospheric layer between $h_A$ and $h_B$, where the temperature is above freezing.
 
 a. Determine the mass fraction of the droplet that freezes before reaching the ground.
 
-b. Find, as precisely as possible, the temperature of the droplet at ground level if there were no inversion and the temperature profile followed the dashed line below a height of 2 km.
+b. Find, as precisely as possible, the temperature of the drop at ground level if there were no inversion and if the temperature profile followed the dashed line shown in the figure below the 2 km level.
 
-Neglect evaporation, condensation and size changes of the droplet. Assume that water and ice have very high thermal conductivity and that the density of the atmosphere is constant with height.
+Evaporation, condensation, and changes in the droplet's size can be neglected. It is also assumed that water and ice have a very high thermal conductivity and that the density of the atmosphere is constant with altitude.
 
-Use $c_\text{water} = 4.2\,\text{kJ\,kg}^{-1}\text{K}^{-1}$ for the specific heat of water and $c_\text{ice} = 2.1\,\text{kJ\,kg}^{-1}\text{K}^{-1}$ for that of ice. The specific latent heat for the melting of ice is $L = 334\,\text{kJ\,kg}^{-1}$.
+Use $c_\text{acqua} = 4.2\,\text{kJ\,kg}^{-1}\text{K}^{-1}$ for the specific heat of water and $c_\text{ghiaccio} = 2.1\,\text{kJ\,kg}^{-1}\text{K}^{-1}$ for that of ice. The latent heat of fusion of ice is $L = 334\,\text{kJ\,kg}^{-1}$.
 
 <!--fig:start-->
+![[_attachments/EuPhO19_theory_ITA_S1/EuPhO19_theory_ITA_S1_p1_f1.png]]
+*Atmospheric temperature T vs height h*
+<!--fig:end-->
+<!--fig:start-->
 ![[_attachments/EuPhO19_theory_ITA_S1/EuPhO19_theory_ITA_S1_p1_f2.png]]
-*Figure 2: Shape of the water stream at a certain moment in time (problem 3)*
+*Shape of the water jet at a given instant*
 <!--fig:end-->
 
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
@@ -149,22 +148,22 @@ Usando questa figura, determina la velocità d'uscita $v$ dell'acqua se l'accele
 **Topic:** [[Newtonian Mechanics]], [[Fluid Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1R3AZ7KipvUr8N2VaBtDZ_VbqDsWKKDqT/view)
 **Risposta:** **≈ 12 m/s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AME_jcq5jvUUiornE3WMcwCrRCjoB0va/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**3 Water hose**
+A water hose
 
-A stream of water exits from the nozzle of a hose with a constant unknown speed $v$. A child plays with the hose by rotating it randomly in a fixed vertical $x$-$y$ plane. The nozzle is kept at $x = y = 0\,\text{m}$, and the angle between the nozzle's axis and the horizon is never less than $45°$. At each moment in time, the stream in the air has an irregular shape. The shape at one instant is shown in the figure below (Figure 2).
+A jet of water emerges from the nozzle of a hose at a constant velocity $v$. A child plays with the hose, tilting it randomly in a fixed vertical plane $x$-$y$. The nozzle is held in position $x = y = 0\,\text{m}$, and the angle between the nozzle's axis and the horizontal plane is never less than $45°$. At every instant, the jet of water in the air has an irregular shape. The shape at a given instant is shown in Figure 2.
 
-Using this figure, determine the exit speed $v$ if the free fall acceleration is $g = 9.8\,\text{m/s}^2$.
+Using this figure, determine the exit velocity $v$ of the water if the acceleration due to gravity is $g = 9.8\,\text{m/s}^2$.
 
 **Topic:** [[Newtonian Mechanics]], [[Fluid Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1R3AZ7KipvUr8N2VaBtDZ_VbqDsWKKDqT/view)
 **Answer:** **≈ 12 m/s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AME_jcq5jvUUiornE3WMcwCrRCjoB0va/view)

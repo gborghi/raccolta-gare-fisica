@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="INAO 2024 — Quesito 1" data-tags="kg/prova,paese/India,comp/INAO,cluster/Onde e Oscillazioni,object/planet,object/star,object/satellite"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="INAO 2024 — Quesito 1" data-tags="kg/prova,paese/India,comp/INAO,cluster/Onde e Oscillazioni,object/planet,object/star,object/satellite,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="hi"></div>
 
@@ -144,6 +144,11 @@ Una tabella completa dei picchi di emissione (nella stessa unità arbitraria di 
 
 *Tabella 1: Linee di emissione*
 
+**Topic:** [[Astrophysics]]
+**Metodi:** [[Kepler's Laws (metodo)|Kepler's Laws]], [[Physical Modeling (metodo)|Physical Modeling]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]], [[Satellite (object)|Satellite]]
+
 <div class="qlang-split" data-lang="en"></div>
 
 Answer each of the following sub-questions with a brief justification —
@@ -203,9 +208,14 @@ A complete table of emission peaks (in same arbitrary length unit as in the abov
 
 *Table 1: Emission lines*
 
+**Topic:** [[Astrophysics]]
+**Metodi:** [[Kepler's Laws (metodo)|Kepler's Laws]], [[Physical Modeling (metodo)|Physical Modeling]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]], [[Satellite (object)|Satellite]]
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="INAO 2024 — Quesito 2" data-tags="kg/prova,paese/India,comp/INAO,cluster/Onde e Oscillazioni,object/star,object/planet"></span>
+
+<span class="atom-split" id="q02" data-atom="q02" data-title="INAO 2024 — Quesito 2" data-tags="kg/prova,paese/India,comp/INAO,cluster/Onde e Oscillazioni,object/star,object/planet,topic/astrophysics,topic/gravitation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="hi"></div>
 
@@ -344,7 +354,7 @@ Hint: You may find it useful to use the sine rule here.
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="INAO 2024 — Quesito 3" data-tags="kg/prova,paese/India,comp/INAO,cluster/Onde e Oscillazioni,object/tank-container"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="INAO 2024 — Quesito 3" data-tags="kg/prova,paese/India,comp/INAO,cluster/Onde e Oscillazioni,object/tank-container,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="hi"></div>
 
@@ -377,63 +387,77 @@ $f_{n+1}$ और $f_n$ के बीच एक पुनरावर्ती �
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Differential Equations (metodo)|Differential Equations]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1AkgADhUSvhljAYBxBdcB-ECIcoXKnCMp/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Considera due contenitori A e B, entrambi con la stessa quantità di liquido di volume $V$. Inizialmente, A contiene solo latte e B contiene solo acqua. Si trasferiscono i liquidi avanti e indietro tra i due contenitori. Un trasferimento è definito come l'esecuzione completa di entrambi i seguenti passi:
+3. $A$ e $B$ sono due recipienti che contengono una quantità di liquido pari a un volume $V$. All'inizio, in $A$ c'è solo latte e in $B$ c'è solo acqua. Tra i due recipienti, preleviamo una certa quantità di liquido e la trasferiamo mescolandola. Un'operazione di trasferimento è definita come il completamento delle due fasi seguenti:
 
-- **Passo 1:** Prendere un volume fisso $L$ dal contenitore A, versarlo nel B e mescolare bene.
-- **Passo 2:** Prendere lo stesso volume $L$ del liquido mescolato dal contenitore B e versarlo nuovamente nel A, mescolando bene.
+- चरण 1: बर्तन $A$ से कुछ निश्चित आयतन मात्रा ($L$) लें, उसे $B$ में डालें और अच्छी तरह मिलाएँ।
 
-Al termine di ogni trasferimento, entrambi i contenitori contengono liquidi con esattamente lo stesso volume $V$. Indichiamo con $C^A_M(n)$ la concentrazione di latte nel contenitore A al termine del $n$-esimo trasferimento. Qui definiamo la concentrazione come
+- चरण 2: बर्तन $B$ से समान मात्रा ($L$) में मिश्रित तरल पदार्थ लें और इसे वापस $A$ में डालें और अच्छी तरह मिलाएँ।
 
-$$C^A_M(n) = \frac{\text{Volume di latte nel contenitore A}}{\text{Volume totale nel contenitore A}} \quad \text{dopo } n \text{ trasferimenti completi}$$
+प्रत्येक स्थानांतरण क्रिया के अंत में दोनों बर्तनों में तरल पदार्थ की मात्रा बिल्कुल समान यानी $V$ होती है। मान लीजिए की $n$-वें स्थानांतरण क्रिया के अंत में बर्तन $A$ में दूध की सांद्रता को $C_M^A(n)$ से चिन्हित किया जाता है। यहाँ हम सांद्रता को इस प्रकार परिभाषित करते हैं :
 
-In modo analogo, è possibile definire $C^A_W$, $C^B_M$ e $C^B_W$.
+$C_M^A(n) = \frac{\text{बर्तन } A \text{ में दूध की मात्रा}}{\text{बर्तन } A \text{ में कुल तरल पदार्थ की मात्रा}} \quad \text{(n पूर्ण स्थानांतरण क्रियाओं के बाद)}$
 
-(a) **[4]** Scrivere l'espressione per la concentrazione di latte nel contenitore A al termine del primo trasferimento. Esporre la concentrazione $C^A_M(1)$, dopo il primo trasferimento, in termini dei volumi $L$ e $V$.
+इसी प्रकार, आप $C_W^A$, $C_M^B$ एवं $C_W^B$ को भी परिभाषित कर सकते हैं।
 
-(b) **[8]** Sia $\varepsilon = \dfrac{L}{V}$. Scrivere la relazione di ricorrenza per $C^A_M(n)$, in termini della concentrazione al termine del $(n-1)$-esimo trasferimento, cioè $C^A_M(n-1)$ e $\varepsilon$.
+(a) (4 punti) Alla fine della prima operazione di trasferimento, scrivete l'espressione della concentrazione del latte, cioè $C_M^A(1)$, nel recipiente $A$, in funzione dei volumi $L$ e $V$.
 
-(c) **[3]** Se si effettua un numero abbastanza grande di trasferimenti, la concentrazione di latte in uno qualsiasi dei contenitori raggiungerà un valore praticamente costante, che è una funzione di $\varepsilon$. Qual è il valore di questa concentrazione all’equilibrio?
+(b) (8 punti) Definiremo $\epsilon$ come $\epsilon = \frac{L}{V}$. Avvalendoci di $\epsilon$, formuliamo una relazione di ricorrenza che esprima il legame tra le concentrazioni del latte presenti nel recipiente $A$ dopo le operazioni $C_M^A(n)$ e $C_M^A(n - 1)$, ossia $n$ e $n - 1$.
 
-(d) **[5]** Definire una nuova variabile $f_n$ tale che,
+(c) (3 punti) Dopo aver effettuato molte operazioni di trasferimento (in numero molto elevato), la concentrazione del latte nei due recipienti raggiunge approssimativamente il valore di equilibrio, che può essere espresso come funzione di $\epsilon$. Quale sarà il valore di questa concentrazione all'equilibrio?
 
-$$f_n = C^A_M(n) - 1/2$$
+(d) (5 punti) Definiremo una nuova variabile $f_n$ nel modo seguente,
 
-e semplificare la relazione di ricorrenza tra $f_{n+1}$ e $f_n$ per esprimere $C^A_M(n)$ come funzione di $\varepsilon$ e $n$.
+$f_n = C_M^A(n) - 1/2$
+
+$f_{n+1}$ और $f_n$ के बीच एक पुनरावर्ती सूत्र की रचना करें, और इस सूत्र की सहायता से $C_M^A(n)$ को $\epsilon$ और $n$ के एक सरल फलन के रूप में व्यक्त करें।
+
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Differential Equations (metodo)|Differential Equations]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1AkgADhUSvhljAYBxBdcB-ECIcoXKnCMp/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Consider two containers A and B both with the same amount of liquid of volume $V$. Initially, A only has milk and B only has water. We transfer liquids back and forth between the two containers. One transfer is defined as completion of both the following steps:
+3. $A$ and $B$ are two containers that each hold a quantity of liquid equal to volume $V$. Initially, $A$ contains only milk and $B$ contains only water. We remove a certain amount of liquid from one of the two containers and transfer it, together, to the other. A transfer operation is defined as the completion of both of the following steps:
 
-- **Step 1:** Take some fixed volume $L$ from container A, put it in B and mix it well.
-- **Step 2:** Take the same volume $L$ of the mixed fluid from container B and put it back in A and mix it well.
+- चरण 1: बर्तन $A$ से कुछ निश्चित आयतन मात्रा ($L$) लें, उसे $B$ में डालें और अच्छी तरह मिलाएँ।
 
-At the end of each transfer, both containers have liquids with exactly the same volume $V$. Let $C^A_M(n)$ denote the concentration of milk in container A at the end of the $n$-th transfer. Here we define concentration as
+- चरण 2: बर्तन $B$ से समान मात्रा ($L$) में मिश्रित तरल पदार्थ लें और इसे वापस $A$ में डालें और अच्छी तरह मिलाएँ।
 
-$$C^A_M(n) = \frac{\text{Volume of milk in container A}}{\text{Total Volume in container A}} \quad \text{after } n \text{ complete transfers}$$
+प्रत्येक स्थानांतरण क्रिया के अंत में दोनों बर्तनों में तरल पदार्थ की मात्रा बिल्कुल समान यानी $V$ होती है। मान लीजिए की $n$-वें स्थानांतरण क्रिया के अंत में बर्तन $A$ में दूध की सांद्रता को $C_M^A(n)$ से चिन्हित किया जाता है। यहाँ हम सांद्रता को इस प्रकार परिभाषित करते हैं :
 
-Similarly, you may define $C^A_W$, $C^B_M$ and $C^B_W$.
+$C_M^A(n) = \frac{\text{बर्तन } A \text{ में दूध की मात्रा}}{\text{बर्तन } A \text{ में कुल तरल पदार्थ की मात्रा}} \quad \text{(n पूर्ण स्थानांतरण क्रियाओं के बाद)}$
 
-(a) **[4]** Write down the expression for the concentration of milk in container A at the end of the first transfer. Express the concentration $C^A_M(1)$, after the first transfer, in terms of volumes $L$ and $V$.
+इसी प्रकार, आप $C_W^A$, $C_M^B$ एवं $C_W^B$ को भी परिभाषित कर सकते हैं।
 
-(b) **[8]** Let us define $\varepsilon$ as, $\varepsilon = \dfrac{L}{V}$. Write down the recursion relation for $C^A_M(n)$, in terms of the concentration at the end of the $(n-1)$th transfer i.e., $C^A_M(n-1)$ and $\varepsilon$.
+(a) (4 marks) At the end of the first transfer operation, write the expression for the concentration of milk, i.e. $C_M^A(1)$, in vessel $A$ as a function of the volumes $L$ and $V$.
 
-(c) **[3]** If one does fairly large number of transfers, then the concentration of milk in either of the container will reach almost equilibrium value which is a function of $\varepsilon$. What will be the value of this equilibrium concentration?
+(b) (8 marks) We will define $\epsilon$ as $\epsilon = \frac{L}{V}$. With the help of $\epsilon$, construct a recursion relation that expresses the relationship between the concentrations of milk found in vessel $A$ after the operations $C_M^A(n)$ and $C_M^A(n - 1)$—that is, after the operations $n$ and $n - 1$.
 
-(d) **[5]** Define a new variable $f_n$ such that,
+(c) (3 marks) After carrying out transfer operations many times (in very large numbers), the milk concentration in both vessels reaches approximately the equilibrium value, which can be written as a function of $\epsilon$. What will the value of this equilibrium concentration be?
 
-$$f_n = C^A_M(n) - 1/2$$
+(d) (5 marks) We will define a new variable $f_n$ as follows,
 
-and simplify the recursion relation between $f_{n+1}$ and $f_n$ to express $C^A_M(n)$ as a function of $\varepsilon$ and $n$.
+$f_n = C_M^A(n) - 1/2$
+
+$f_{n+1}$ और $f_n$ के बीच एक पुनरावर्ती सूत्र की रचना करें, और इस सूत्र की सहायता से $C_M^A(n)$ को $\epsilon$ और $n$ के एक सरल फलन के रूप में व्यक्त करें।
+
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Differential Equations (metodo)|Differential Equations]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1AkgADhUSvhljAYBxBdcB-ECIcoXKnCMp/view)
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="INAO 2024 — Quesito 4" data-tags="kg/prova,paese/India,comp/INAO,cluster/Onde e Oscillazioni,object/mirror,object/rod,object/star"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="INAO 2024 — Quesito 4" data-tags="kg/prova,paese/India,comp/INAO,cluster/Onde e Oscillazioni,object/mirror,object/rod,object/star,topic/astrophysics,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="hi"></div>
 
@@ -477,32 +501,34 @@ $\Delta m = m_1 - m_2 = -2.5 \log_{10} \left( \frac{F_1}{F_2} \right)$
 
 <div class="qlang-split" data-lang="it"></div>
 
-La differenza di magnitudini $m_1$ e $m_2$ di due oggetti celesti con flusso (energia ricevuta dall'oggetto per unità di superficie per unità di tempo) rispettivamente $F_1$ e $F_2$, è data dalla relazione di Pogson come
+4. Secondo la formula di Pogson, la relazione tra le magnitudini apparenti $m_1$ e $m_2$ di due corpi celesti si esprime nel modo seguente.
 
-$$\Delta m = m_1 - m_2 = -2.5 \log_{10} \left(\frac{F_1}{F_2}\right)$$
+$\Delta m = m_1 - m_2 = -2.5 \log_{10} \left( \frac{F_1}{F_2} \right)$
 
-(a) **[3]** Calcolare l'energia totale per unità di tempo ricevuta nel primo specchio principale di diametro 6 pollici (1 pollice = 2,54 cm) di un telescopio dalla stella Sirio (magnitudine $m_\text{sirius} = -1.46$). Il flusso della stella Vega, che ha magnitudine $m_\text{vega} = +0.03$, è pari a $2.19\times10^{-8}\ \text{W/m}^2$.
+Qui $F_1$ e $F_2$ indicano il flusso, che è la misura dell'energia ricevuta da un corpo per unità di area e per unità di tempo.
 
-Si consideri un telescopio newtoniano a riflessione ((a) vista laterale, (b) vista dall'alto e (c) vista dal basso mostrate nella figura qui sotto), con uno specchio primario concavo di diametro 6 pollici. Uno specchio secondario, montato su un disco piano di diametro $d_\text{disc} = 3.7$ cm, è mantenuto in posizione sull'asse del tubo del telescopio da tre aste sottili di spessore $b_\text{rod} = 0.3$ cm, come mostrato nella figura (b) qui sotto.
+(a) (3 punti) Calcolare l'energia totale ricevuta dallo specchio principale (specchio primario) di un telescopio dal diametro di 6 pollici (1 pollice = 2,54 cm), proveniente dalla stella Sirio. La magnitudine della stella Vega è $m_{\text{vega}} = +0.03$ e il flusso ricevuto da essa è $2.19 \times 10^{-8} \text{ W/m}^2$.
+
+Utilizzeremo un telescopio riflettore newtoniano dotato di uno specchio primario concavo di 6 pollici di diametro. Nella figura sottostante, la struttura di questo telescopio è mostrata da diverse prospettive: (a) di lato, (b) frontalmente e (c) da dietro. Sull'asse ottico principale del telescopio, uno specchio secondario, montato su una piastra circolare piana di diametro $d_{\text{disc}} = 3.7 \text{ cm}$, è collegato al tubo del telescopio tramite tre sottili aste, come mostrato nella figura (b) sottostante. Lo spessore delle aste è $b_{\text{rod}} = 0.3 \text{ cm}$.
 
 <!--fig:start-->
-**Quesito 4**
+**Domanda 4**
 ![[INAO2024-Question_p7_f1.png]]
 <!--fig:end-->
 
-(b) **[3]** Calcolare la riduzione percentuale del flusso al primo specchio dovuta alla struttura di sostegno dello specchio secondario.
+(b) (3 punti) Calcolare di quanto percentuale diminuirà il flusso ricevuto dallo specchio primario a causa della struttura di supporto che mantiene in posizione lo specchio secondario.
 
-L'asse ottico dello specchio primario e l'asse del tubo del telescopio dovrebbero coincidere. A volte, però, possono allinearsi in modo errato a causa di maneggiamenti impropri o altri problemi.
+L'asse ottico dello specchio principale e l'asse del tubo del telescopio devono essere allineati. Tuttavia, a volte, a causa di un uso errato del telescopio o per altri motivi, non rimangono allineati. Nelle domande seguenti, si trascurino gli effetti dello specchio secondario e della struttura ausiliaria che lo mantiene fisso in posizione. Si supponga che il diametro dello specchio principale sia approssimativamente pari al diametro del tubo del telescopio.
 
-(c) **[3]** Supponiamo che a causa di un'allineamento errato, l'angolo tra i due assi sia $\theta = 5^\circ$. Calcolare la variazione percentuale del flusso ricevuto allo specchio primario dovuta a questo difetto. Per questo punto si trascurino gli effetti dello specchio secondario e della sua struttura di sostegno. Si assuma che il diametro dello specchio primario sia molto vicino a quello del tubo del telescopio.
+(c) (3 punti) Si supponga che l'angolo tra il tubo del telescopio e l'asse ottico dello specchio principale sia $\theta = 5^{\circ}$. Calcolare di quanto percentuale diminuirà il flusso ricevuto dallo specchio principale a causa di questo difetto.
 
-L'allineamento dell'asse dello specchio primario viene effettuato tramite tre viti di livellamento, $S_1$, $S_2$ e $S_3$, nella parte inferiore del telescopio. Come mostrato nella vista dal basso (figura (c)), queste viti formano un triangolo equilatero di lato $l = 3$ pollici. L'asse ottico dello specchio primario è perpendicolare al piano del foglio nella figura (c) e passa per il baricentro O di questo triangolo.
+L'allineamento dell'asse ottico dello specchio principale viene effettuato tramite tre viti di livellamento (levelling screw), $S_1$, $S_2$ e $S_3$, situate nella parte inferiore del telescopio, come mostrato nella figura (c) sopra riportata. Queste tre viti formano un triangolo equilatero, il cui lato misura $l = 3$ pollici. Nella figura (c), l'asse ottico dello specchio principale è perpendicolare al piano del foglio e passa per il baricentro O di questo triangolo.
 
-(d) **[4]** Supponiamo che il tilt di $5^\circ$ dell'asse dello specchio descritto sopra avvenga nel piano contenente l'asse del tubo e la linea $OS_1$ (vedi figura (c)). È quindi possibile correggere il tilt e riallineare gli assi spostando soltanto la vite $S_1$, senza disturbare $S_2$ o $S_3$. Se il passo della vite $S_1$ è 1,15 mm, quanti giri di questa vite sono necessari per riportare lo specchio in allineamento?
+(d) (4 punti) Si supponga che l'inclinazione $5^{\circ}$ dell'asse dello specchio descritto sopra sia avvenuta nel piano formato dall'asse del tubo e dalla linea $OS_1$ (figura (c)). Pertanto, per correggere l'inclinazione senza deviare $S_2$ o $S_3$, dovrebbe essere possibile riallineare gli assi spostando unicamente la vite $S_1$. Se il passo della vite $S_1$ è di 1,15 mm, quante rotazioni saranno necessarie per allineare l'asse dello specchio?
 
-La luminosità massima di una sorgente che può essere osservata con un telescopio di dato diametro è limitata dalla tolleranza dell'occhio umano alla luce intensa. L'oggetto più luminoso che può essere osservato in sicurezza con il nostro telescopio (diametro dello specchio primario di 6 pollici) ha magnitudine $-10.50$. Per osservare qualsiasi sorgente più luminosa di questo limite, la quantità di luce che raggiunge lo specchio primario deve essere ridotta diminuendo il diametro efficace del telescopio. Ciò viene realizzato coprendo la parte superiore del telescopio con un coperchio che ha un foro (apertura) più piccolo di dimensione opportuna.
+Quando si osserva una sorgente con qualsiasi telescopio, la luminosità massima di tale sorgente è limitata dalle dimensioni del diametro del telescopio (dimensione dell'apertura, aperture size) e dalla tolleranza dell'occhio umano alla luce intensa. Si supponga che la rappresentazione visiva $-10.50$ corrisponda all'oggetto più luminoso che si possa osservare in modo sicuro con il nostro telescopio (diametro dello specchio principale: 6 pollici). Per osservare qualsiasi sorgente più luminosa di questa, occorre ridurre l'apertura efficace del telescopio per limitare la quantità di luce che raggiunge lo specchio principale. Ciò si ottiene coprendo il telescopio con un diaframma e praticandovi un foro di dimensioni adeguate.
 
-(e) **[4]** Calcolare la dimensione di questo foro circolare più piccolo sul coperchio in modo che una supernova di magnitudine $-12.525$ possa essere osservata in sicurezza. Una volta ancora, si trascurino lo specchio secondario e la sua struttura di sostegno.
+(e) (4 punti) Calcolare il diametro di questo foro circolare situato sul lato sud, in modo che si possa osservare in sicurezza una supernova di magnitudine $-12.525$. Ancora una volta, si ignorino lo specchio secondario e la sua struttura di supporto.
 
 **Topic:** [[Astrophysics]], [[Geometric Optics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Ray Tracing (metodo)|Ray Tracing]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -512,32 +538,34 @@ La luminosità massima di una sorgente che può essere osservata con un telescop
 
 <div class="qlang-split" data-lang="en"></div>
 
-The difference in magnitudes $m_1$ and $m_2$ of two celestial objects with flux (energy received from the object per unit area per unit time) $F_1$ and $F_2$, respectively, is given by Pogson's relation as
+4. According to Pogson's formula, the relationship between the apparent magnitudes $m_1$ and $m_2$ of two celestial bodies is expressed as follows.
 
-$$\Delta m = m_1 - m_2 = -2.5 \log_{10} \left(\frac{F_1}{F_2}\right)$$
+$\Delta m = m_1 - m_2 = -2.5 \log_{10} \left( \frac{F_1}{F_2} \right)$
 
-(a) **[3]** Calculate the total energy per unit time received at the primary mirror of diameter 6 inches (1 inch = 2.54 cm) of a telescope from the star Sirius (magnitude $m_\text{sirius} = -1.46$). The flux of the star Vega, which has a magnitude $m_\text{vega} = +0.03$, is equal to $2.19\times10^{-8}\ \text{W/m}^2$.
+Here, $F_1$ and $F_2$ denote flux, which is a measure of the energy received from a body per unit area per unit time.
 
-Consider a Newtonian reflecting telescope ((a) side, (b) top and (c) bottom views shown in the figure below) with a concave primary mirror of diameter 6 inches. A secondary mirror, mounted on a flat disc of diameter $d_\text{disc} = 3.7$ cm, is held in place on the axis of the telescope tube by three thin rods of thickness $b_\text{rod} = 0.3$ cm, as shown in the figure (b) below.
+(a) (3 marks) Calculate the total energy received from the star Sirius on the primary mirror of a telescope with a diameter of 6 inches (1 inch = 2.54 cm). The visual magnitude of the star Vega is $m_{\text{vega}} = +0.03$, and the flux received from it is $2.19 \times 10^{-8} \text{ W/m}^2$.
+
+We will use a Newtonian reflecting telescope with a concave primary mirror 6 inches in diameter. In the figure below, the construction of this telescope is shown from different directions: (a) from the side, (b) from the front, and (c) from the rear. On the optical axis of the telescope, a secondary mirror—mounted on a flat circular plate of diameter $d_{\text{disc}} = 3.7 \text{ cm}$—is connected to the telescope tube by three thin rods, as shown in figure (b) below. The thickness of the rods is $b_{\text{rod}} = 0.3 \text{ cm}$.
 
 <!--fig:start-->
-**Quesito 4**
+**Question 4**
 ![[INAO2024-Question_p7_f1.png]]
 <!--fig:end-->
 
-(b) **[3]** Calculate the percentage reduction in flux at the primary mirror due to the supporting structure of the secondary mirror.
+(b) (3 marks) Calculate the percentage reduction in the flux received by the primary mirror due to the supporting structure that holds the secondary mirror in place.
 
-The optic axis of the primary mirror and the axis of the telescope tube are expected to be coincident. But sometimes, they may get misaligned due to mishandling or some other issues.
+The optical axis of the primary mirror and the axis of the telescope tube are expected to be collinear. However, sometimes, due to incorrect use of the telescope or for some other reasons, they may no longer be collinear. In the questions below, ignore the effects of the secondary mirror and the supporting structure that holds it in place. Assume that the diameter of the primary mirror is approximately the same as the diameter of the telescope tube.
 
-(c) **[3]** Suppose that due to a misalignment, the angle between the two axes is $\theta = 5^\circ$. Calculate the percentage change in the flux received at the primary due to this fault. For this part ignore the effects of the secondary mirror and its supporting structure. Assume that the diameter of the primary mirror is very close to that of the telescope tube.
+(c) (3 marks) Suppose that the angle between the telescope tube and the optical axis of the primary mirror is $\theta = 5^{\circ}$. Calculate the percentage reduction in the flux received by the primary mirror due to this defect.
 
-The alignment of the axis of the primary mirror is done by three levelling screws, $S_1$, $S_2$ and $S_3$ at the bottom of the telescope. As seen in the bottom view (figure (c)), these screws form an equilateral triangle of side $l = 3$ inches. The optic axis of the primary mirror is perpendicular to the plane of the paper in figure (c) and passes through the centroid O of this triangle.
+The alignment of the optical axis of the primary mirror is achieved by means of three levelling screws, $S_1$, $S_2$, and $S_3$, located in the lower part of the telescope, as shown in Figure (c) above. These three screws form an equilateral triangle, each side of which is $l = 3$ inches in length. In Figure (c), the optical axis of the primary mirror is perpendicular to the plane of the paper and passes through the centroid O of this triangle.
 
-(d) **[4]** Suppose that the $5^\circ$ tilt of the axis of the mirror described above has happened in the plane containing the axis of the tube and the line $OS_1$ (see figure (c)). Therefore, it should be possible to correct the tilt and realign the axes by moving the screw $S_1$ alone, without disturbing $S_2$ or $S_3$. If the pitch of the screw $S_1$ is 1.15 mm, how many turns of this screw are needed to bring the mirror back in alignment?
+(d) (4 marks) Suppose that the $5^{\circ}$ tilt of the axis of the mirror described above has occurred in the plane containing the axis of the tube and the line $OS_1$ (Figure (c)). Therefore, in order to correct the tilt without displacing $S_2$ or $S_3$, it should be possible to realign the axes by moving only screw $S_1$. If the pitch of screw $S_1$ is 1.15 mm, how many turns will this screw need to be turned in order to align the mirror's axis?
 
-The maximum brightness of a source that can be observed with a telescope of a given aperture is limited by the tolerance of the human eye to bright light. The brightest object that can be observed safely with our telescope (primary mirror diameter of 6 inches) is of magnitude $-10.50$. To observe any source brighter than this limit the amount of light that reaches the primary mirror must be restricted by reducing the effective aperture of the telescope. This is accomplished by covering the top of the telescope with a lid that has a smaller hole (aperture) of appropriate size.
+When viewing any source through any telescope, the maximum brightness of that source is limited by the telescope's aperture size and by the human eye's tolerance for bright light. Suppose that, with our telescope (main mirror diameter 6 inches), the visual impression $-10.50$ corresponds to the brightest object that can be viewed safely. To observe any source brighter than this, the amount of light reaching the main mirror must be limited by reducing the telescope's effective aperture. This is done by covering the telescope with a cap and making a large hole of an appropriate size in the cap.
 
-(e) **[4]** Calculate the size of this smaller circular aperture on the lid so that a supernova of magnitude $-12.525$ can be safely observed. Once again, ignore the secondary mirror and its supporting structure.
+(e) (4 marks) Calculate the diameter of this circular aperture formed on the south side so that the supernova with $-12.525$ visual magnitude can be observed safely. Once again, ignore the secondary mirror and its supporting structure.
 
 **Topic:** [[Astrophysics]], [[Geometric Optics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Ray Tracing (metodo)|Ray Tracing]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -547,7 +575,7 @@ The maximum brightness of a source that can be observed with a telescope of a gi
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="INAO 2024 — Quesito 5" data-tags="kg/prova,paese/India,comp/INAO,cluster/Onde e Oscillazioni,object/star"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="INAO 2024 — Quesito 5" data-tags="kg/prova,paese/India,comp/INAO,cluster/Onde e Oscillazioni,object/star,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="hi"></div>
 
@@ -679,6 +707,8 @@ L’immagine qui sotto mostra una porzione del cielo vicino all’orizzonte occi
 
 (f) **[2]** Nel luogo indicato, se la stella B della tabella sopra si immerge alle 18:01 ore tempo locale, determina l’approximativa ora locale alla quale si immerge un’altra stella, identificata dalle coordinate RA: $23^\text{h}\ 17^\text{m}$ e Dec: $3^\circ 49'$.
 
+![[INAO2024-Question-hi_Q05_f2.png]] ![[INAO2024-Question-hi_Q05_f3.png]]
+
 **Topic:** [[Astrophysics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -712,6 +742,8 @@ The image below shows a portion of the sky near the western horizon as observed 
 (e) **[3]** At the specified date and time, the coordinates of the (centre of the) Sun are RA: $23^\text{h}\ 54^\text{m}$ and Dec: $-0^\circ 36'$. On the image in your answersheet, accurately draw a disc of appropriate size representing the Sun at these coordinates.
 
 (f) **[2]** At the given location, if the star B in the table above sets at 18:01 hrs local time, determine the approximate local time at which another star, identified by coordinates RA: $23^\text{h}\ 17^\text{m}$ and Dec: $3^\circ 49'$, will set.
+
+![[INAO2024-Question-hi_Q05_f2.png]] ![[INAO2024-Question-hi_Q05_f3.png]]
 
 **Topic:** [[Astrophysics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]]

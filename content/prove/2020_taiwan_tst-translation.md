@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Taiwan 2020 — Quesito 1" data-tags="kg/prova,paese/Taiwan,comp/Taiwan,cluster/Meccanica,object/coil"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Taiwan 2020 — Quesito 1" data-tags="kg/prova,paese/Taiwan,comp/Taiwan,cluster/Meccanica,object/coil,topic/electromagnetic-induction,topic/newtonian-mechanics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -135,111 +135,63 @@ y
 
 <div class="qlang-split" data-lang="it"></div>
 
-1. L'induzione elettromagnetica e il movimento di una bobina
-(Punto: 20 punti)
-Come mostra la figura, una bobina rettangolare di lunghezza
-,
+1. L'induzione elettromagnetica e il moto di una bobina
+(Punteggio: 20 punti) Come mostra la figura, una bobina rettangolare di lunghezza ,
 
-  D
-larghezza
-, massa
-, viene inserito in un campo magnetico uniforme
-,
-  X
-  m
+D larghezza, massa, viene collocato in un campo magnetico uniforme, X m
 
-  B
-e il campo magnetico è perpendicolare alla superficie di
+B e il campo magnetico è perpendicolare alla superficie di
 
-la bobina. A tempo debito
-, la parte inferiore della bobina è
+la bobina. Al tempo , il lato inferiore della bobina è
 
-  t = 0
-
-situato al bordo del campo magnetico uniforme. Lascia che
-
-indicare la posizione relativa tra il lato superiore di
-(t)
-y
-
-la bobina e il bordo del campo magnetico. La condizione iniziale di cui sopra è quindi
-. Lascia che il
-
-  (0)
-y
-= D
-
-la direzione positiva della corrente è contraria alla direzione oraria e verso l'alto è la direzione positiva di y.
-Parte A
-La bobina viene rilasciata al
-, e supponiamo che
-è abbastanza grande da far raggiungere il terminale
-
-  t = 0
-
-  D
-
-velocità
-prima di uscire dal campo. L'induttanza della bobina è trascurabile e la sua resistenza è
-  vt
-
-. Rispondi alle seguenti domande con parametri
-e l'accelerazione dovuta a
-R
-
-, D, B ,
-, R, t
-X
-
-m
-
-gravità
-.
-g
-
-(i) Trova la magnitudine di
-.
-vt
-ii) Trovare il rapporto tra la velocità della bobina e il tempo prima che la bobina esci dal campo.
-- Trova il rapporto tra la potenza utilizzata dalla bobina e il tempo prima che la bobina esci dalla
-
-campo.
-(iv) Indicare l'energia totale utilizzata dalla bobina
-finché la bobina non esce dal campo.
 t = 0
 
-Parte B
-La bobina deve essere un superconduttore, ma la sua induttanza
-non è più trascurabile. Supponiamo
-is
+situato al bordo del campo magnetico uniforme. Lascia
 
-  L
+indicano la posizione relativa tra il lato superiore di (t) y
 
-  D
-abbastanza grande da non far cadere mai la bobina. Rispondi alle seguenti domande con parametri
+la bobina e il bordo del campo magnetico. La condizione iniziale di cui sopra è quindi . Sia
 
-e accelerazione gravitazionale
-.
-, D, B ,
-, L, t
-X
+(0) y = D
+
+Il verso positivo della corrente è antiorario, e il verso positivo dell'asse y è verso l'alto. Parte A La bobina viene rilasciata in , e si supponga che sia abbastanza grande affinché la bobina raggiunga il terminale
+
+t = 0
+
+D
+
+Velocità prima di uscire dal campo. L'induttanza della bobina è trascurabile e la sua resistenza è vt
+
+. Rispondi alle seguenti domande utilizzando i parametri e l'accelerazione dovuta a R
+
+, D, B , , R, t X
 
 m
 
-g
-(v) Provare che la bobina esegue SHM.
-(vi) Trova
-.
-(t)
-y
+gravità . g
 
-(vii) Trova l'energia cinetica massima della bobina.
-(viii) Trova l'energia massima immagazzinata nel campo magnetico della bobina e quando accade.
+(i) Determina il modulo di . vt (ii) Determina la relazione tra la velocità della bobina e il tempo prima che la bobina esca dal campo. (iii) Determina la relazione tra la potenza assorbita dalla bobina e il tempo prima che la bobina esca dal
+
+campo. (iv) Determinare l'energia totale assorbita dalla bobina da t = 0 fino all'uscita della bobina dal campo. t = 0
+
+Parte B Sia la bobina un superconduttore, ma la sua induttanza non sia più trascurabile. Si supponga che sia
+
+L
+
+D abbastanza grande affinché la bobina non cada mai fuori. Rispondi alle seguenti domande utilizzando i parametri.
+
+e accelerazione di gravità . , D, B , , L, t X
+
+m
+
+g (v) Dimostra che la bobina compie un MHS. (vi) Trova . (t) y
+
+(vii) Determina l'energia cinetica massima della bobina. (viii) Determina l'energia massima immagazzinata nel campo magnetico della bobina e indica quando si verifica.
 
 
 <!--fig:start-->
 ![[_attachments/2020_Taiwan_TST-Translation/2020_Taiwan_TST-Translation_p2_f1.png]]
-*bobina rettangolare in campo magnetico uniforme *
+*bobina rettangolare in un campo magnetico uniforme*
 <!--fig:end-->
 
 **Topic:** [[Electromagnetic Induction]], [[Newtonian Mechanics]], [[Oscillations & Waves]]
@@ -250,7 +202,7 @@ y
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Taiwan 2020 — Quesito 2" data-tags="kg/prova,paese/Taiwan,comp/Taiwan,cluster/Meccanica,object/pendulum"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Taiwan 2020 — Quesito 2" data-tags="kg/prova,paese/Taiwan,comp/Taiwan,cluster/Meccanica,object/pendulum,topic/oscillations-e-waves,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -309,47 +261,35 @@ the original length.
 
 <div class="qlang-split" data-lang="it"></div>
 
-2. Un pendolo lentamente accorciato (punto: 20 punti)
+2. Un pendolo che si accorcia lentamente (Punteggio: 20 punti)
 
-Un pendolo è appeso sotto il soffitto, con una massa puntata
-all'altra estremità, la tenuta delle corde
+Un pendolo è appeso sotto il soffitto, con una massa puntiforme all'altra estremità; la corda lo trattiene.
 
-  m
+m
 
-Le loro masse sono senza massa, e l'accelerazione gravitazionale è
-. Ora accorciamo la corda estremamente
+Essi sono privi di massa, e l'accelerazione di gravità è . Ora accorciamo estremamente la corda.
 
-  g
+g
 
-lentamente, quindi
-è molto più grande del periodo del pendolo.
-L ̇
-L
+Lentamente, quindi è molto maggiore del periodo del pendolo. L ̇ L
 
-(A) Quando la lunghezza della stringa è L e l'ampiezza è
+(A) Quando la lunghezza della corda è L e l'ampiezza è
 Qual è la tensione media di
 
-.
+. $\theta0$
+
+la stringa?
+(B) Quando la lunghezza della corda è L, e l'ampiezza è
+, la lunghezza viene accorciata di
+
 $\theta0$
 
-La corda?
-(B) Quando la lunghezza della stringa è L e l'ampiezza è
-, la lunghezza è accorciata da
+, l'ampiezza è cambiata di Qual è la variazione dell'energia meccanica L 0 $\Delta$ <
 
-  $\theta0$
-
-, l'ampiezza modificata da
-Qual è il cambiamento dell'energia meccanica
-L
-0
-$\Delta$
-<
-
-$\theta$ .
-$\Delta$ 0
+$\theta$ . $\Delta$ 0
 
 del pendolo?
-(C) Usando i risultati di cui sopra, trovare l'ampiezza quando la lunghezza della stringa è una metà di
+(C) Utilizzando i risultati sopra indicati, determina l'ampiezza quando la lunghezza della corda è la metà di
 
 la lunghezza originale.
 
@@ -361,7 +301,7 @@ la lunghezza originale.
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Taiwan 2020 — Quesito 3" data-tags="kg/prova,paese/Taiwan,comp/Taiwan,cluster/Meccanica,object/disk,object/coil"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Taiwan 2020 — Quesito 3" data-tags="kg/prova,paese/Taiwan,comp/Taiwan,cluster/Meccanica,object/disk,object/coil,topic/electromagnetism,topic/electromagnetic-induction,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -619,100 +559,67 @@ t = 0
 
 <div class="qlang-split" data-lang="it"></div>
 
-3. La distribuzione di cariche di un disco metallo in rotazione in un campo magnetico statico e la
+3. La distribuzione della carica di un disco metallico in rotazione in un campo magnetico statico e la
 
-Meccanismo del campo magnetico terrestre (punto: 20 punti)
+meccanismo del campo magnetico terrestre. (Punteggio: 20 punti)
 
 Parte A
 
-Come mostra la figura, in un magnetico esterno
+Come mostra la figura, in un campo magnetico esterno
 
-campo
-lungo l'asse z nella regione
-, a
-  B
+campo lungo l'asse z nella regione , un B
 
-  r $\leq a$
+r $\leq a$
 
-disco metallico neutro di raggio
-si sta girando
+Un disco metallico neutro di raggio sta ruotando lungo
 
-  a
+a
 
-un asse metallico con velocità angolare
-, il
+un asse metallico con velocità angolare , il
 
-  $\omega$
+$\omega$
 
-Il raggio di raggi dell'asse può essere ignorato e il
+Il raggio dell'asse può essere trascurato, e il
 
-la conducibilità del metallo è
-, quando la corrente
+La conduttività del metallo è , quando la corrente
 
-    $\sigma$
+$\sigma$
 
-e la distribuzione della carica è in uno stato stabile, noi
+e la distribuzione delle cariche è in uno stato stabile, noi
 
-trovare la differenza potenziale tra il bordo di
+Trova la differenza di potenziale tra il bordo di
 
-il
-piatto
-e l'asse è
-, rispondere al
+la piastra e l'asse è , rispondi alla
 
-  V
+V
 
-- le domande seguenti. La permissività del vuoto
+le seguenti domande. La permittività del vuoto
 
-is
-.
-$\epsilon0$
-- quando la distribuzione di corrente e carica è in stato stabile,
-is
+è . $\epsilon0$ (i) Quando la corrente e la distribuzione di carica sono in uno stato stazionario, si ponga che il campo elettrico di è
 
-  r, z)
-(
-$\to$
+r, z) ( $\to$
 
-, e il campo magnetico è
-, dedurre la relazione tra il campo elettrico e il campo magnetico
-E
-$\to$
+, e il campo magnetico è , deduci la relazione tra il campo elettrico e il campo magnetico E $\to$
 
-    B
-$\to$
+B $\to$
 
-campo, e poi trovare V.
+campo, e poi trova V.
 
-(ii) Ignorare gli effetti di confine e considerare il disco come un lungo cilindro, considerare il flusso di campo elettrico
+(ii) Ignora gli effetti al contorno e considera il disco come un cilindro lungo; considera il flusso del campo elettrico.
 
-tra il raggio e
-. Trova la distribuzione della carica nello stato stabile.
-r
-r
-r + d
+tra il raggio e . Determina la distribuzione della carica nello stato stabile. r r r + d
 
-(iii) Considerare il raggio di attraversamento corrente
-e
-, stima
-at
-, dove
-è il
-
-  r
+(iii) Si consideri il raggio di attraversamento corrente e , si stimi in , dove è il
 
 r
-r + d
 
-  dt
-$d\rho$
-  r, z)
-(
-$\to$
+r r + d
+
+dt $d\rho$ r, z) ( $\to$
 
 $\rho$
 
-densità di carica. Calcolare quanto tempo ci vuole per raggiungere la distribuzione della corrente e della carica
+densità di carica. Stimare quanto tempo occorre affinché la corrente e la distribuzione di carica raggiungano
 
 equilibrio, dal momento in cui inizia a girare.
 
@@ -720,133 +627,73 @@ Parte B
 
 Come mostra la figura, con una certa configurazione, possiamo , senza un
 
-campo esterno, alimentare la corrente prodotta dal disco di rotazione al
+campo esterno, alimenta con la corrente prodotta dal disco in rotazione il
 
-coniuga
-per creare un campo magnetico, finalmente ottenere un magnetico statico
-  $\Gamma$
+avvolgimento per creare un campo magnetico, ottenendo infine una $\Gamma$ magnetica statica
 
 campo. Questo è anche un modello semplice del campo magnetico terrestre. Il
 
-L'auto-induzione del circuito è L (principalmente da
-) e la resistenza
+L'autoinduttanza del circuito è L (per lo più da ) e la resistenza
 
-  $\Gamma$
+$\Gamma$
 
-is R. Per la bobina, ci sono
-rotazioni per unità di lunghezza, la lunghezza della
+è R. Per la bobina, ci sono spire per unità di lunghezza, la lunghezza del
 
-  n
+n
 
-la bobina è
-e il suo raggio è
-. Il momento di inerzia del disco e il
-    l
+la bobina è e il suo raggio è . Il momento d'inerzia del disco e la l
 
-    a
+a
 
-L'asse è
-, e il coefficiente di amortizzazione della rotazione è
-(la resistenza
+l'asse è , e il coefficiente di smorzamento di rotazione è (la resistenza
 
-  I
+I
 
-  $\gamma$
+$\gamma$
 
-la coppia è
-). Rispondete alle seguenti domande.
-$\omega$
-$-\gamma$
+la coppia è ). Rispondi alle seguenti domande. $\omega$ $-\gamma$
 
-(i) Supponiamo che la distanza tra la bobina e il disco sia trascurabile e che il campo prodotto da
+(i) Si supponga che la distanza tra la bobina e il disco sia trascurabile, e che il campo prodotto da
 
-la bobina è uniforme, uguale al campo prodotto al centro, trovare l'auto-induzione della bobina
+La bobina è uniforme e il suo campo è uguale a quello prodotto al centro; determinare l'autoinduttanza della bobina.
 
-, e l'inductanza reciproca tra la bobina e il disco. quando la velocità angolare di
-L
+, e l'induttanza mutua tra la bobina e il disco. quando la velocità angolare di L
 
-spinning è
-, e corrente nel circuito è , trovare la relazione di
-E ...
-$\omega$
-i
-, M, R, $\omega$
-L
+La rotazione è , e la corrente nel circuito è , trova la relazione tra e . $\omega$ i , M, R, $\omega$ L
 
 i
 
-(ii) Quando la corrente della bobina è
-- Trova la coppia sul disco. (considere la coppia verso l'alto come
+(ii) Quando la corrente della bobina è , determina la coppia agente sul disco. (considera la coppia rivolta verso l'alto come
 
-    i
+i
 
 positivo)
 
-(iii) Da i) e (ii) si può trovare l'equazione tra
-e
-, supponiamo una coppia costante
+(iii) Da (i) e (ii) possiamo ricavare l'equazione tra e , supponendo una coppia costante
 
-  i
-  $\omega$
+i $\omega$
 
-  $\tau$ 0
-agisce sull'asse per farla girare, e
-,
-. If
-, cosa è
+$\tau$ 0 agisce sull'albero per farlo ruotare, e , . Se , che cos'è
 
-$\pi\gamma$
-$\tau$ 0 > 2
-R
-M
-(0)
-$\omega$
-$\omega$
-=
-0 >
-M
-$2\pi R$     (0)
-i
-= 0
+$\pi\gamma$ $\tau$ 0 > 2 R M (0) $\omega$ $\omega$ = 0 > M $2\pi R$ (0) i = 0
 
-velocità angolare di equilibrio
-e il corrente
-? If
-, cosa è
-in quel
+la velocità angolare di equilibrio e la corrente? Se , che cos'è in quello?
 
-  $\omega e$
+$\omega e$
 
-  ie
-  (0)
-.01
-i
-= 0
+ie (0) .01 i = 0
 
- , i
-$\omega e$ e
+, i $\omega e$ e
 
-- Il caso?
+casi?
 
-(iv) Con la condizione
-, complotto
-grafico con condizioni iniziali diverse di
+(iv) Con la condizione , tracciare un grafico con condizioni iniziali diverse di
 
-$\pi\gamma$
-$\tau$ 0 > 2
-R
-M
-  $\omega -i$
+$\pi\gamma$ $\tau$ 0 > 2 R M $\omega -i$
 
-(0), $\omega(0$).
-i
+(0), $\omega(0$). i
 
-Nota: Considerate
-is
-a tempo
-.
-(0), $\omega(0$)
-i
+Note: Considera is al tempo . (0), $\omega(0$) i
 
 i(t), $\omega(t$)
 
@@ -855,11 +702,11 @@ t = 0
 
 <!--fig:start-->
 ![[_attachments/2020_Taiwan_TST-Translation/2020_Taiwan_TST-Translation_p3_f2.png]]
-*disco metallico rotante in campo magnetico esterno *
+*disco metallico rotante in un campo magnetico esterno*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2020_Taiwan_TST-Translation/2020_Taiwan_TST-Translation_p4_f3.png]]
-*disco e bobina per campo magnetico autoalimentato *
+*disco e bobina per campo magnetico autoalimentato*
 <!--fig:end-->
 
 **Topic:** [[Electromagnetism]], [[Electromagnetic Induction]], [[Circuits]]
@@ -870,7 +717,7 @@ t = 0
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Taiwan 2020 — Quesito 4" data-tags="kg/prova,paese/Taiwan,comp/Taiwan,cluster/Meccanica,object/pendulum"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Taiwan 2020 — Quesito 4" data-tags="kg/prova,paese/Taiwan,comp/Taiwan,cluster/Meccanica,object/pendulum,topic/rotational-dynamics,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1013,132 +860,66 @@ $\pi$
 
 <div class="qlang-split" data-lang="it"></div>
 
-4. Pendolo conico (punto: 20 punti)
-Considera un sistema di pendolo con massa puntalistica
-e una corda di lunghezza
-, come figura
+4. Pendolo conico (Punteggio: 20 punti)
+Si consideri un sistema pendolare costituito da una massa puntiforme e da un filo di lunghezza , come mostrato nella figura.
 
-  m
+m
 
-  d
+d
 
-- Le spettacoli. L'accelerazione gravitazionale è
-, ignorare la massa della corda e il giro della
+mostra. L'accelerazione di gravità è , si ignori la massa della corda e la rotazione del
 
-  g
+g
 
-La Terra. La condizione iniziale del sistema è:
-,
-, e la velocità della massa è
+Terra. La condizione iniziale del sistema è , , e la velocità della massa è
 
-    $\theta$ = $\theta0 \theta ̇$ = dt
-$d\theta$ = 0
+$\theta$ = $\theta0 \theta ̇$ = dt $d\theta$ = 0
 
-(quando il pendolo è sul piano x-z).
- y
-$-v0$ ˆ
+(quando il pendolo si trova sul piano x-z). y $-v0$ ˆ
 
-(A) Trova la dinamica angolare del sistema
-relativa al pivot
-Lz
-.
-O
+(A) Determina il momento angolare del sistema
+Rispetto al perno Lz . O
 
-(B) Trova l'energia totale del sistema
-, e esprime la tua risposta nei termini di
+(B) Determina l'energia totale del sistema
+, e esprimi la tua risposta in termini di
 
-  E0
+E0
 
-.
-,
-, $\phi$
-$\theta \dot{\theta}$  ̇
+. , , $\phi$ $\theta \dot{\theta}$ ̇
 
-C) Se il valore minimo di
-La mozione è
-, trovare
-$\theta$
-$\theta min$
-v0.
+(C) Se il valore minimo di
+Nel moto è , trova $\theta$ $\theta min$ v0.
 
-D) dimostrare che la forma di
-è dato dall'equazione differenziale
-$d\theta$
-$d\phi$
+(D) Dimostra che la forma di
+è dato dall'equazione differenziale $d\theta$ $d\phi$
 
-$d\theta$
-$d\phi$ =
-A
-Sin $\theta\sqrt{}mgd(cos \theta-cos \theta$ )sin $\theta$ + mv (sin $\theta-sin \theta$)
-0
-2
-2
-1
-2
-0
-2
-2
-0
+$d\theta$ $d\phi$ = A sin $\theta\sqrt{}mgd(cos \theta-cos \theta$ )sin $\theta$ + mv (sin $\theta-sin \theta$ ) 0 2 2 1 2 0 2 2 0
 
-e quindi calcolare .
-A
+e quindi calcolare . A
 
-(E) If
-, e
-, trovare
-, l'angolo ruotato intorno all'asse z per la massa per andare
+(E) Se
+, e , trova , l'angolo di rotazione attorno all'asse z affinché la massa vada
 
-<
-$\theta0$ <
-1
-  $\theta min$ = 2
-$\theta0$
+< $\theta0$ < 1 $\theta min$ = 2 $\theta0$
 
-$\phi$
-$\Delta$
+$\phi$ $\Delta$
 
-di
-to
-$\theta min$
-$\theta0$.
+da a $\theta min$ $\theta0$.
 
-(F) If
-non è più una piccola quantità, ma
-, trovare il valore di
-.
-$\theta0$
-$\alpha$
-< 1
-$\theta0 -\theta min$ =
-<
+(F) Se non è più una quantità piccola, ma , determina il valore di . $\theta0$ $\alpha$ < 1 $\theta0 -\theta min$ = <
 
-$\phi$
-$\Delta$
+$\phi$ $\Delta$
 
-Un'integrale utile:
+Un integrale utile:
 
 ,
 
-$\int$
-1
-2
-1
-dy
-$y\sqrt{}(1-y$ )(y $-$)
-2
-2
-4
-1 = $\pi \int$
-$\sqrt{}\alpha$
-0
-dz
-$\sqrt{}\alpha-z2$ = 2
-$\pi$
+$\int$ 1 2 1 dy $y\sqrt{}(1-y$ )(y $-$) 2 2 4 1 = $\pi \int$ $\sqrt{}\alpha$ 0 dz $\sqrt{}\alpha-z2$ = 2 $\pi$
 
 
 <!--fig:start-->
 ![[_attachments/2020_Taiwan_TST-Translation/2020_Taiwan_TST-Translation_p4_f4.png]]
-*pendolo conico 3D con assi x y z *
+*pendolo conico 3D con assi x y z*
 <!--fig:end-->
 
 **Topic:** [[Rotational Dynamics]], [[Newtonian Mechanics]], [[Conservation of Energy]]
@@ -1149,7 +930,7 @@ $\pi$
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Taiwan 2020 — Quesito 5" data-tags="kg/prova,paese/Taiwan,comp/Taiwan,cluster/Meccanica,object/spring,object/block"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Taiwan 2020 — Quesito 5" data-tags="kg/prova,paese/Taiwan,comp/Taiwan,cluster/Meccanica,object/spring,object/block,topic/elasticity-e-materials,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1350,190 +1131,94 @@ Mock APhO test - Time: 5 hours 150 marks total
 
 <div class="qlang-split" data-lang="it"></div>
 
-5. Effetto della massa su una molla (punto: 20%)
+5. L'effetto della massa su una molla (Punteggio: 20%)
 
-Come mostra la figura, la molla è considerata come
-massa puntaria di massa
-, collegato da molle di
+Come mostra la figura, si consideri la molla come una massa puntiforme di massa , collegata da molle di
 
-  N
-
-  $\mu$
-
-costante elastica
-, lunghezza naturale
-. Indicare la posizione delle particelle
-,
-
-  k
-
-  l0
-
-, u , .., u
-u1 2 .
- n
-ignorare qualsiasi movimento laterale.
-(A) La molla sopra
-è appeso al soffitto, e la superficie del soffitto sia
-,
-
-  u1
-
-  z = 0
-con la direzione positiva verso il basso. Appendici di massa
-di seguito
-,
-
-  M
-  uN
-e indicare la posizione della massa con
-, elenca l'equazione di movimento obbedita da
-
-  uN+1
-
-il
-- Particelle.
-N + 1
-
-(B) Quando
-il
-molla
-raggiunge
-equilibrio
-sotto
-il
-influenza
-of
-gravità,
-
-, trovare
-.
-j
-j(j
-)
-uj = $\eta j$ = a1 + a2
-+ 1
-, a
-a1 2
-
-(C) A partire da (B), si considera il limite di continuità,
-, sotto questo
-
-, $\mu$
-, j
-, N
-l0 $\to0$
-$\to0 \to\infty$
-$\to\infty$
-
-la circostanza, la lunghezza naturale della molla,
-, massa
-, e la molla
-
-l
-L0 = N 0
-
-$\mu$
-m = N
-
-costante
-si avvicinerà a una costante. Lascia che
-essere un parametro continuo,
-  K = k
 N
 
-l
-s = j 0
+$\mu$
 
-, e
-, trovare
-0 < s < L0
-(s)
-s
-s
-$\eta j \to\eta$
-= b1 + b2
-2
-, b .
-b1 2
+costante elastica, lunghezza naturale. Indichiamo con la posizione delle particelle,
 
-(D) Da (C) trovi la variazione della lunghezza della molla
-, e la posizione del centro di
+k
 
-L
-$\Delta$
+l0
 
-massa ,
-. Esprimi la tua risposta in termini di
-X0
-, M, g, K, L .
-m
+, u , .., u u1 2 . n ignora qualsiasi movimento laterale.
+(A) La molla sopra
+è appeso al soffitto, e si ponga che la superficie del soffitto sia ,
 
- 0
+u1
 
-(E) A partire da (A), si considera il limite di continuità,
+z = 0, con la direzione verso il basso che rappresenta la direzione positiva. Sospendi una massa puntiforme di massa al di sotto,
+
+M uN e denotano la posizione della massa con , elencare l'equazione del moto seguita da
+
+uN+1
+
+le particelle. N + 1
+
+(B) Quando
+La molla raggiunge l'equilibrio sotto l'influenza della gravità,
+
+, trova . j j(j ) uj = $\eta j$ = a1 + a2 + 1 , a a1 2
+
+(C) Da (B), si consideri il limite di continuità,
 , sotto questo
 
-, $\mu$
-, j
-, N
-l0 $\to0$
-$\to0 \to\infty$
-$\to\infty$
+, $\mu$ , j , N l0 $\to0$ $\to0 \to\infty$ $\to\infty$
 
-la densità è
-, modulo di Young
-, trovare un
+circostanza, la lunghezza naturale della molla, , massa , e molla
 
-  $\lambda$ = m
-L0
+l L0 = N 0
 
-L
-Y = K
+$\mu$ m = N
+
+Una costante si avvicinerà a una costante. Sia un parametro continuo, K = k N
+
+l s = j 0
+
+, e , trova 0 < s < L0 (s) s s $\eta j \to\eta$ = b1 + b2 2 , b . b1 2
+
+(D) Da (C), determina la variazione di lunghezza della molla
+, e la posizione del centro di
+
+L $\Delta$
+
+massa , . Esprimi la risposta in termini di X0 , M, g, K, L . m
+
 0
 
-equazione differenziale di
-.
-(s, )
-u
-t
+(E) Da (A), si consideri il limite di continuità,
+, sotto questo
 
-F) Mettete il sistema su una superficie liscia e lasciate che
-essere il centro di rotazione con
+, $\mu$ , j , N l0 $\to0$ $\to0 \to\infty$ $\to\infty$
 
-  s = 0
+circostanza, si ponga la densità uguale a , il modulo di Young uguale a , si determini a
 
-velocità angolare
-, trovare un'equazione differenziale di
-e la sua condizione di confine.
-$\Omega$
-(s, )
-u
-t
+$\lambda$ = m L0
 
-(G) Da (E), quando il sistema è in equilibrio stabile,
-, trovare
+L Y = K 0
 
-  (s, )
-$\eta(s$)
-Un peccato
-u
-t
-=
-=
-0
-0
+equazione differenziale di . (s, ) u t
 
-.
-, B
-A0
-0
-Test simulato APhO - Tempo: 5 ore 150 marks totali
+(F) Posizionare il sistema su una superficie piana e sia il centro di rotazione con
+
+s = 0
+
+velocità angolare, trovare un'equazione differenziale di e la sua condizione al contorno. $\Omega$ (s, ) u t
+
+(G) Da (E), quando il sistema è in equilibrio stabile, , trova
+
+(s, ) $\eta(s$) A sin(B s) u t = = 0 0
+
+. , B A0 0 Prova simulata APhO - Tempo: 5 ore, 150 punti in totale
 
 
 <!--fig:start-->
 ![[_attachments/2020_Taiwan_TST-Translation/2020_Taiwan_TST-Translation_p5_f5.png]]
-* catena di N massa collegate da molle *
+*catena di N masse collegate da molle*
 <!--fig:end-->
 
 **Topic:** [[Elasticity & Materials]], [[Oscillations & Waves]], [[Newtonian Mechanics]]
@@ -1544,7 +1229,7 @@ Test simulato APhO - Tempo: 5 ore 150 marks totali
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Taiwan 2020 — Quesito 6" data-tags="kg/prova,paese/Taiwan,comp/Taiwan,cluster/Meccanica,object/planet,object/photon"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Taiwan 2020 — Quesito 6" data-tags="kg/prova,paese/Taiwan,comp/Taiwan,cluster/Meccanica,object/planet,object/photon,topic/gravitation,topic/special-relativity,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1827,272 +1512,145 @@ a
 
 <div class="qlang-split" data-lang="it"></div>
 
-1. Deflezione della luce sotto lenti gravitazionali (50%)
-Secondo il principio di equivalenza nella Relatività Generale, le leggi della fisica in
+1. Deviazione della luce sotto l'effetto delle lenti gravitazionali (50%)
+Secondo il principio di equivalenza nella relatività generale, le leggi della fisica in
 
-un campo gravitazionale uniforme
-E' esattamente la stessa legge di un laboratorio con la stessa
+Un campo gravitazionale uniforme è esattamente uguale alle leggi in un laboratorio con lo stesso
 
-  g
+g
 
-Accelerazione.
-In un campo gravitazionale non uniforme, la dichiarazione può essere generalizzata come segue:
+accelerazione. In un campo gravitazionale non uniforme, l'affermazione può essere generalizzata come segue: in un
 
-La legge della fisica è la stessa di quella della fisica in particolare.
+Nel laboratorio in caduta libera, le leggi fisiche osservate sono le stesse delle leggi nella relatività speciale
 
-La relatività, senza gravità. Caduta libera significa l'unica forza esterna durante il movimento
+Relatività, senza gravità. La caduta libera significa che la forza esterna unica durante il moto
 
-è la gravità.
-- Considerare il caso di un campo gravitazionale uniforme
-, i due orologi hanno un'altezza
+è la gravità. (i) Si consideri il caso di un campo gravitazionale uniforme; i due orologi hanno un'altezza
 
-  g
+g
 
-differenze di
-, come mostrato nella figura.
-h
+differenza di , come mostrato nella figura. h
 
-È noto che la velocità della luce nel vuoto è
-, e A e B usano lo stesso orologio
+È noto che la velocità della luce nel vuoto è , e A e B utilizzano lo stesso orologio.
 
-  c
+c
 
-(orologio atomico). L'orologio non è influenzato dall'accelerazione. Ora, un segnale di luce di
+(orologio atomico). L'orologio non è influenzato dall'accelerazione. Ora, un segnale luminoso di
 
-frequenza
-è emesso da B, se vogliamo trovare
-, la frequenza A ricevuta, possiamo
-f B
-
-  f A
-
-Considerare un quadro di riferimento S a caduta libera. In S, entrambi gli orologi sono in accelerazione nel
-
-direzione da B a A (opposto al campo). Supponiamo che B sia in riposo rispetto a S quando
-
-ha emesso il segnale (in tempo
-).
-t = 0
-
-Secondo il principio di equivalenza, in S si applica la relatività speciale. It is
-
-si sa che in un campo gravitazionale, quando
-Il rapporto di spostamento del
-
-  h
-
-l'onda di luce può essere indicata come:
-fB
-f $-f$
-B
-A = $\alpha$ c2
-gh
-trovare
-.
-$\alpha$
-(ii) Supponiamo che gli stessi atomi, che irradiano la stessa frequenza di luce, siano utilizzati per fare il
-
-tempo, quindi la variazione di frequenza in (i) può essere vista come gli stessi orologi, ma corse
-
-In modo diverso a causa dei diversi campi gravitazionali. If
-è positivo in (i), possiamo vedere
-
-    $\alpha$
-
-il periodo di orologio a B,
-, è più lungo del periodo di A,
-(
-, tempo
-
-t
-$\Delta$ B
-
-t
-$\Delta$ A
-t
-t
-$\Delta$ B > $\Delta$ A
-
-dilata a B), quindi la frequenza dei fotoni da B, ricevuta a A, la sua frequenza
-is
+La frequenza viene emessa da B; se vogliamo trovare la frequenza A ricevuta, possiamo f B
 
 f A
 
-più piccole; altrimenti,
-Possiamo vederlo come il periodo dell'orologio a B,
-, è inferiore alla
+Si consideri un sistema di riferimento in caduta libera S. In S, entrambi gli orologi sono in accelerazione nel
 
-t
-$\Delta$ B
+direzione da B a A (opposta al campo). Supponiamo che B fosse a riposo rispetto a S quando
 
-periodo A,
-(
-, contratti temporali a B). Perché la relatività speciale è
+Ha emesso il segnale (al tempo ). t = 0
 
-t
-$\Delta$ A
-t
-t
-$\Delta$ B < $\Delta$ A
+Secondo il principio di equivalenza, in S la relatività ristretta è applicabile. È
 
-applicabile a S nella lettera i), pertanto, la dilatazione temporale deve avere lo stesso fattore di lunghezza
+È noto che in un campo gravitazionale, quando è abbastanza piccolo, il rapporto di spostamento del
 
-- La contrazione. Se la lunghezza d'onda che abbiamo trovato a A, B è
-, rispettivamente,
+h
 
-l , $\Delta l$
-$\Delta$ A
-B
+L'onda luminosa può essere indicata come: fB f $-f$ B A = $\alpha$ c2 gh find . $\alpha$ (ii) Si supponga che gli stessi atomi, che irradiano la stessa frequenza di luce, vengano utilizzati per fare il
 
-$\Delta l$ / $\Delta l$ )
-$\Delta t$ / $\Delta t$ )
-.
-(
-A
-B $\times$ (
-A
-B = 1
-lasciate
-, e la velocità della luce a A, B è
-rispettivamente, che cosa è
-t / $\Delta t$
-$\Delta$ B
-A = $\gamma$
-, c
-cA B
-/ c ?
-cA
-B
-(iii) Supponiamo che un pianeta possa essere visto come una sfera uniforme di massa
-, raggio
-, e il
+Tempo, allora lo spostamento di frequenza in (i) può essere considerato come gli stessi segnali di clock, ma funziona
 
-  M
-  R
+In modo diverso a causa dei diversi campi gravitazionali. Se è positivo in (i), possiamo vedere
 
-Il canter della sfera è l'origine delle coordinate polari.
-indica la gravità
+$\alpha$
 
-  G
+lo considera come il periodo dell'orologio in B, , è più lungo del periodo in A, ( , tempo
 
-costante, supponiamo
-. Dal risultato di i, se gli atomi sulla superficie della
+t $\Delta$ B
 
-M
-<
+t $\Delta$ A t t $\Delta$ B > $\Delta$ A
+
+si dilata in B), quindi la frequenza dei fotoni provenienti da B, ricevuti in A, la sua frequenza è
+
+f A
+
+più piccolo; altrimenti, possiamo considerarlo come il periodo del clock in B, , che è più breve del
+
+t $\Delta$ B
+
+periodo in A, ( , il tempo si contrae in B). Poiché la relatività speciale è
+
+t $\Delta$ A t t $\Delta$ B < $\Delta$ A
+
+Applicabile a S in (i); pertanto, la dilatazione del tempo deve essere accompagnata dallo stesso fattore di lunghezza.
+
+contrazione. Se le lunghezze d'onda che abbiamo trovato in A, B sono rispettivamente , allora
+
+l , $\Delta l$ $\Delta$ A B
+
+$\Delta l$ / $\Delta l$ ) $\Delta t$ / $\Delta t$ ) . ( A B $\times$ ( A B = 1 let , e la velocità della luce in A, B è rispettivamente, che cos'è t / $\Delta t$ $\Delta$ B A = $\gamma$ , c cA B / c ? cA B (iii) Si supponga che un pianeta possa essere considerato una sfera uniforme di massa , raggio , e il
+
+M R
+
+Il centro della sfera è l'origine delle coordinate polari. Denota la gravitazionale
+
 G
-<
-Rc2
 
-Il pianeta irradia un fotone di frequenza
-, quindi al punto di infinito (punto A), il
+costante, si supponga . Dal risultato di (i), se gli atomi sulla superficie di un
 
-  f R
+M < G < Rc2
 
-frequenza ricevuta,
-è uguale a
-f $\infty$
+Il pianeta irradia un fotone di frequenza , allora nel punto all'infinito (punto A), il
 
-1
-)f
-f $\infty=$ ( + k
-R
-R
-trovare costante
-.
-k
-(iv) Dalle lettere ii) e iii) è noto che la velocità della luce in gravità zero è uguale alla velocità di
+f R
 
-La velocità della luce nel vuoto, quindi, dai risultati di (ii) e (iii), qual è la velocità di
+La frequenza ricevuta è uguale a f $\infty$
+
+1 )f f $\infty=$ ( + k R R trova la costante . k (iv) Da (ii) e (iii), si sa che la velocità della luce in assenza di gravità è uguale alla
+
+velocità della luce nel vuoto, , allora, dai risultati di (ii) e (iii), qual è la velocità di
 
 c
 
-luce dove la distanza al centro del pianeta è
-,
-? Qual è la rifrazione
+luce dove la distanza dal centro del pianeta è , ? qual è il rifrattivo
 
-    r   (r)
-c
+r (r) c
 
-indice
-- In quel caso?
-(r)
-n
-r
+indice a in quel caso? (r) n r
 
-(v) A partire da (iv), l'angolo tra la direzione della luce e la radial deve essere
-,
-indicazioni
+(v) Da (iv), sia l'angolo tra la direzione della luce e la radiale, denota
 
-  $\theta$   r,
-)
-(
-$\phi$
+$\theta$ r, ) ( $\phi$
 
-Le coordinate polari in un piano, la lunghezza del percorso lungo la traiettoria della luce è s, come il
+Coordinate polari in un piano, la lunghezza del percorso lungo la traiettoria della luce è s, poiché la
 
-- la figura mostra.
-Secondo la formula di Bouguer, quando l'indice di rifrazione di un mezzo ha un'onda
+Come mostra la figura seguente. Secondo la formula di Bouguer, quando l'indice di rifrazione di un mezzo ha una sferica
 
-La simmetria, la legge di Snell, deve essere riformulata come:
-$n(r)sin\theta$
-(r)d
-- Sì, è vero.
-r
-= n
-= c
+Simmetria, la legge di Snell dovrebbe essere riformulata come: $n(r)sin\theta$ (r)d onst. r = n = c
 
-quando la luce spara con parametro di impatto
-dall'infinito a sinistra, a causa di
+quando la luce colpisce con parametro d'impatto provenendo da infinito sulla sinistra, a causa di
 
-  b > R
+b > R
 
-effetto di lente gravitazionale (ad esempio: la deflezione della luce), quando la luce si muove attraverso il
+effetto di lente gravitazionale (ossia la deviazione della luce), quando la luce si muove attraverso il
 
-pianeta (
-) e andare verso l'infinito a destra , la sua direzione si devia per un angolo
-  r $\approx R$
+pianeta ( ) e procedi verso l'infinito a destra; la sua direzione devierà di un angolo r $\approx R$
 
-.
-$\phi$
-$\Delta$
+. $\phi$ $\Delta$
 
-trovare l'equazione della traiettoria della luce (cioè trovare l'equazione
-(cfr.
+Trova l'equazione della traiettoria della luce (cioè trova l'equazione che essa soddisfa) e usala.
 
-dr
-$d\phi$
+dr $d\phi$
 
-per risolvere
-.
-$\phi$
-$\Delta$
+per risolvere rispetto a . $\phi$ $\Delta$
 
-Si noti che può essere utile la seguente formula matematica:
-il peccato
-d
-dx
-$-1$ x
-a =
-1
-$\sqrt{}a -x$
-2
-2
-(
-è nel primo o quarto quadrante.)
-in
-s
-$-1$ x
-a
+Si noti che la seguente formula matematica potrebbe essere utile: sin d dx $-1$ x a = 1 $\sqrt{}a -x$ 2 2 ( si trova nel primo o nel quarto quadrante.​) in s $-1$ x a
 
 
 <!--fig:start-->
 ![[_attachments/2020_Taiwan_TST-Translation/2020_Taiwan_TST-Translation_p7_f6.png]]
-*orologio A e B in campo gravitazionale, altezza h *
+*orologi A e B in campo gravitazionale, altezza h*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2020_Taiwan_TST-Translation/2020_Taiwan_TST-Translation_p9_f7.png]]
-*traiettoria luce deflessa da lente gravitazionale*
+*traiettoria della luce deviata da una lente gravitazionale*
 <!--fig:end-->
 
 **Topic:** [[Gravitation]], [[Special Relativity]], [[Geometric Optics]]
@@ -2103,7 +1661,7 @@ a
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Taiwan 2020 — Quesito 7" data-tags="kg/prova,paese/Taiwan,comp/Taiwan,cluster/Meccanica,object/electron,object/photon,object/atom"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="Taiwan 2020 — Quesito 7" data-tags="kg/prova,paese/Taiwan,comp/Taiwan,cluster/Meccanica,object/electron,object/photon,object/atom,topic/modern-quantum-physics,topic/oscillations-e-waves,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -2291,177 +1849,115 @@ z-direction, its mass is
 
 <div class="qlang-split" data-lang="it"></div>
 
-2. Interazione tra elettrone e luce nei laser ad elettroni liberi (50%)
-La luce può interagire con gli elettroni quando trasmette
+2. Interazione tra elettrone e luce nei laser a elettroni liberi (50%)
+La luce può interagire con gli elettroni quando è in trasmissione.
 
-in un mezzo, questo farà cambiare l'intensità. In a
+In un media, questo farà sì che l'intensità cambi. In un
 
-La vista microscopica, ci sono due importanti processi,
+A livello microscopico, ci sono due processi importanti,
 
-una è l'emissione spontanea, quando gli elettroni possono emettere
+Uno è l'emissione spontanea, quando gli elettroni possono emettere
 
-i fotoni spontaneamente e ritornano allo stato di base. Come ...
+I fotoni in modo spontaneo e tornano allo stato fondamentale. Come
 
-come un atomo a doppio stato eccitato (con livello di energia)
+come un atomo in doppio stato eccitato (con livello energetico
 
-<
-, l' energia del fotone è
-)
-E1
-  E2
+< , l'energia del fotone è ) E1 E2
 
-$\nu$
-h = E2 $-E1$
-può emettere spontaneamente un fotone come in figura a); l'altro
+$\nu$ h = E2 $-E1$ può emettere spontaneamente un fotone come in Fig(a); l'altro
 
-è stimolata l'emissione, quando gli elettroni in un'emissione eccitata
+è l'emissione stimolata, quando gli elettroni in uno stato eccitato
 
-Il suo stato è influenzato da fotoni della stessa energia già esistente nello spazio e emette un fotone, il
+lo stato è influenzato da un fotone della stessa energia che esisteva già nello spazio e emette un fotone, il
 
-la probabilità di emissione è proporzionale non solo alla probabilità di transizione degli elettroni, ma
+La probabilità di emissione è proporzionale non solo alla probabilità di transizione dell'elettrone, ma
 
-anche l'intensità della luce. Il suo processo inverso si chiama assorbimento stimolo, e soddisfa anche
+anche l'intensità della luce. Il suo processo inverso è chiamato assorbimento stimolato, e soddisfa anche
 
-lo stesso rapporto. Rispondete alle seguenti domande.
-(A) La legge di Planck può essere descritta anche come la densità di energia per unità di frequenza in un adiabatico
+La stessa relazione. Rispondi alle seguenti domande.
+(A) La legge di Planck può anche essere descritta come la densità di energia per unità di frequenza in un adiabatico
 
-cavità
-, quando la temperatura è
-,
-dove
-è il piano
+cavità, quando la temperatura è , dove si trova il planck's
 
-$(\nu$, T)
-u
+$(\nu$, T) u
 
-  T
-$(\nu$, T)
-u
+T $(\nu$, T) u
 
-=
-c3
-$8\pi h\nu3$
-1
-e
-$-1$
-$h\nu/k$ T
-B
-  h
+= c3 $8\pi h\nu3$ 1 e $-1$ $h\nu/k$ T B h
 
-costante e
-è la costante di Boltzmann. Ora consideriamo che ci sono anche N atomi a doppio stato come
+costante e rappresenta la costante di Boltzmann. Ora si consideri che ci sono anche N atomi a doppio stato come
 
-  kB
+kB
 
-nella figura a) nella cavità, supponiamo che la probabilità di emissioni spontanee sia
-, stimolato
+Nella Fig. (a), all'interno della cavità, si supponga che la probabilità di emissione spontanea sia , stimolata
 
-  A
-
-l'emissione è
-, l' assorbimento stimato è
-, quando il sistema è in equilibrio a
-
-  B21
-
-  B12
-
-temperatura
-, dedurre
-e
-- dalla legge di Planck.
-T
-/B
 A
-21
-/B
-A
-12
+
+l'emissione è , l'assorbimento stimolato è , quando il sistema è in equilibrio a
+
+B21
+
+B12
+
+temperatura, si deduce e dalla legge di Planck. T /B A 21 /B A 12
 
 (B) Da (A), luce di frequenza
-e intensità
-spara in un
+e l'intensità schizza verso un
 
 $\nu$
 
 I0
 
-media contenenti atomi a doppio stato, supponiamo atomi alla base
+Mezzo contenente atomi a doppio stato; si suppongano atomi nello stato inferiore
 
-stato energetico è
-, gli atomi allo stato di energia superiore sono
-, il
+lo stato energetico è , gli atomi nello stato energetico più elevato sono , il
 
-    N 1
+N 1
 
-    N 2
+N 2
 
-la distribuzione è uniforme. La sezione trasversale dei media è
-, il
+La distribuzione è uniforme. La sezione trasversale dei mezzi è , la
 
-    a
+a
 
-lunghezza è
-, trovare l'intensità fuori dal mezzo, e trovare la condizione in cui l'intensità può
-    l
+La lunghezza è , determina l'intensità all'esterno del mezzo e determina la condizione in cui l'intensità può l
 
-crescere esponenzialmente con .l
-Oltre al metodo di cui sopra, possiamo anche utilizzare un metodo di
+crescono esponenzialmente con .l Oltre al metodo sopra menzionato, possiamo anche utilizzare un
 
-campo elettrico esterno e campo magnetico per accelerare la
+campo elettrico esterno e campo magnetico per accelerare il
 
-L'elettrone, per permettergli di interagire con le onde di luce e amplificarlo,
+elettrone, per farlo interagire con le onde luminose e amplificarle, il
 
-L'esempio classico è il laser ad elettroni liberi, come mostra la figura.
+Un esempio classico è il laser a elettroni liberi, come mostra la figura.
 
-Il laser ad elettroni liberi utilizza un campo magnetico alternato (undulatore) per formare
-(
+Il laser a elettroni liberi utilizza un campo magnetico alternato (ondulatore) per formare (
 
-0,
-(sink)
-B
-$\to=$ (
-B
-u
-0
-, dove
-è il periodo del campo magnetico nello spazio), il campo può accelerare
-$\pi/\lambda$
-ku = 2
-u
-  $\lambda u$
+0, sin(k z), ) B $\to=$ ( B u 0 , dove è il periodo del campo magnetico nello spazio), il campo può accelerare $\pi/\lambda$ ku = 2 u $\lambda u$
 
-L'energia elettrica è stata generata da un'onda elettromagnetica.
+elettroni in arrivo per emettere luce, poi interagire con l'onda elettromagnetica per amplificarla di
 
-emissione stimolata. la posizione iniziale dell'elettrone è
-, velocità iniziale è
-nel
+Emissione stimolata. La posizione iniziale dell'elettrone è , la velocità iniziale è nel
 
-    0, 0, 0)
-(
+0, 0, 0) (
 
-    v0
+v0
 
-Z-direzione, la sua massa è
-, l' accusa è
-,
-, perché la velocità dell'elettrone è
+Direzione z: la sua massa è , la carica è , , poiché la velocità dell'elettrone è
 
-    m
-    $-e$
+m $-e$
 
 
 <!--fig:start-->
 ![[_attachments/2020_Taiwan_TST-Translation/2020_Taiwan_TST-Translation_p10_f8.png]]
-* livelli energetici atomici a due stati, emissioni *
+*livelli energetici atomo a due stati, emissione*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2020_Taiwan_TST-Translation/2020_Taiwan_TST-Translation_p10_f9.png]]
-*mezzo con atomi, luce di intensità I *
+*mezzo con atomi, luce di intensità I*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2020_Taiwan_TST-Translation/2020_Taiwan_TST-Translation_p10_f10.png]]
-* indulatore FEL con magneti alternati S-N *
+*Undulatore FEL con magneti alternati S-N*
 <!--fig:end-->
 
 **Topic:** [[Modern-Quantum Physics]], [[Oscillations & Waves]], [[Electromagnetism]]
@@ -2472,7 +1968,7 @@ Z-direzione, la sua massa è
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="Taiwan 2020 — Quesito 8" data-tags="kg/prova,paese/Taiwan,comp/Taiwan,cluster/Meccanica,object/electron"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="Taiwan 2020 — Quesito 8" data-tags="kg/prova,paese/Taiwan,comp/Taiwan,cluster/Meccanica,object/electron,topic/special-relativity,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -2523,7 +2019,7 @@ molto vicino alla velocità della luce
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="Taiwan 2020 — Quesito 9" data-tags="kg/prova,paese/Taiwan,comp/Taiwan,cluster/Meccanica,object/electron,object/particle-beam"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="Taiwan 2020 — Quesito 9" data-tags="kg/prova,paese/Taiwan,comp/Taiwan,cluster/Meccanica,object/electron,object/particle-beam,topic/special-relativity,topic/electromagnetism,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -3000,466 +2496,237 @@ Theoretical test 2 - Time: 4 hours, Total marks: 100
 
 <div class="qlang-split" data-lang="it"></div>
 
-1
-) )
->
-$\gamma$ = ( $-($ c
-v 2 $-2$
-1 >
-1
+1 ) ) > $\gamma$ = ( $-($ c v 2 $-2$ 1 > 1
 
-effetti. Rispondi alle seguenti domande:
-(C) Trovare il rapporto tra velocità trasversale e ,
-, come funzione di z,
-c
-e $\beta$
-$\beta x$
-y
-e quindi trovare la media di
-,
-. precisione
-, lo esprime con
-, dove
+effetti. Rispondi a quanto segue:
+(C) Trova il rapporto tra la velocità trasversale e ,
+, in funzione di z, c e $\beta$ $\beta x$ y e quindi trovare la media di , . con precisione di , esprimerla con , dove
 
 $\beta z \beta zˉ$
 
-$(\gamma$
-)
-O
-0
-$-2$
+$(\gamma$ ) O 0 $-2$
 
- , K
-$\gamma0$
+, K $\gamma0$
 
-- B / mck .
-K = e
-u
+B/mck . K = e u
 
-Alcune note utili:
-(1) La relazione tra il movimento dell'elettrone e il
+Alcune note utili: (1) La relazione tra il moto dell'elettrone e
 
-Il tempo proviene dalla coordinata z dell'elettrone.
- (2)
-x
-x
-$\sqrt{}1 -x$ = 1 $-2$
-1 + 8
-3 2 + $\cdot \cdot \cdot$
+Il tempo deriva dalla coordinata z dell'elettrone. (2) x x $\sqrt{}1 -x$ = 1 $-2$ 1 + 8 3 2 + $\cdot \cdot \cdot$
 
-(D) Da (C), perché l'effetto dell'alternativa
+(D) Da (C), poiché l'effetto dell'alternato
 
-Il campo magnetico, la sua coordinata x varia periodicamente, al
+campo magnetico, la sua coordinata x varia periodicamente, al
 
-allo stesso tempo, l'elettrone irradia luce perché si sta accelerando (questo è un'emissione spontanea),
+Allo stesso tempo, l'elettrone irradia luce perché è in accelerazione (questa è un'emissione spontanea),
 
-Questo è simile all'oscillazione forzata. Il raggio di elettroni delle onde elettromagnetiche si irradia perché
+Questo è simile all'oscillazione forzata. Il fascio elettronico dell'onda elettromagnetica irradia perché
 
-l'ondulatore sarà in risonanza. È noto che per le particelle con velocità vicine a
-, il
+L'ondulatore sarà in risonanza. È noto che, per le particelle la cui velocità è prossima a , il
 
-  c
+c
 
-La radiazione è concentrata in un cono molto piccolo, quindi possiamo dire che la direzione della radiazione è
+La radiazione è concentrata in un cono molto piccolo; pertanto, possiamo affermare che la direzione della radiazione è
 
-costante. Considerate l'onda irradiata da diversi elettroni in diversi luoghi, come la figura
+costante. Si consideri l'onda irradiata da elettroni diversi in posizioni diverse, come nella figura
 
-- Le spettacoli. La direzione è
-. Supponiamo
-può essere approssimato a
-, e ignorare il casuale
+mostra. La direzione è . Si supponga che si possa approssimare a , e trascurando il casuale
 
-  $\theta$
-  $\beta z$
+$\theta$ $\beta z$
 
- $\beta zˉ$
+$\beta zˉ$
 
-fase iniziale dell'onda, trovare la lunghezza d'onda risonante
-, precise per
-Quando
-.
+Nella fase iniziale dell'onda, determina la lunghezza d'onda di risonanza, con precisione di , quando .
 
-  $\lambda r$
+$\lambda r$
 
-$(\gamma$
-)
-O
-0
-$-2$
-  $\theta$ = 0
-Esprimete
-.
- , K
-$\gamma0$
+$(\gamma$ ) O 0 $-2$ $\theta$ = 0 Esprimilo con . , K $\gamma0$
 
-(E) Ora, gli elettroni sono influenzati anche dal campo elettrico che irradia. Supponiamo che l' elettrico
+(E) Ora, anche gli elettroni sono influenzati dal campo elettrico che esso irradia. Supponiamo che il campo elettrico
 
-campo dell'onda elettromagnetica è
-, dove
-. Quando il
+il campo dell'onda elettromagnetica è , dove . Quando il
 
-E cos(kz
-t
-), 0, 0)
-(
-0
-$-\omega$ + $\phi$
+E cos(kz t ), 0, 0) ( 0 $-\omega$ + $\phi$
 
-$2\pi/\lambda$
-k =
+$2\pi/\lambda$ k =
 
-punto di incidente è
-, l'interazione tra l'elettrone e l'elettromagnetico
+il punto di incidenza è , l'interazione tra l'elettrone e l'elettromagnetico
 
 , $\phi$
 
-z = 0
-= 0
+z = 0 = 0
 
-l'onda è la seguente:
-- Il tasso di variazione temporale dell'energia
-è proporzionale a
-. È noto che quando la z
+L'onda è la seguente: (i) Il tasso di energia variabile nel tempo è proporzionale a . È noto che quando il z
 
-dt
-d(mc $\gamma$)
-2
+dt d(mc $\gamma$) 2
 
-  dt
-$d\gamma$
+dt $d\gamma$
 
-La coordinata dell' elettrone è ,
-, trovare
-.
-z
-$[cos(\Phi$
-)
-os( $\Phi$
-)]
-dt
-$d\gamma$ = A
-+ $\phi$ + c
-ˉ + $\phi$
-, $\Phi$, $\Phi$
-A
- ˉ
+Le coordinate dell'elettrone sono , , trova . z $[cos(\Phi$ ) os( $\Phi$ )] dt $d\gamma$ = A + $\phi$ + c ˉ + $\phi$ , $\Phi$, $\Phi$ A ˉ
 
-- la media della velocità di variazione temporale degli elettroni (proporzionale alla velocità di variazione temporale degli elettroni)
-) per quanto riguarda
+(ii) la media del tasso variabile nel tempo di elettroni (proporzionale a ) rispetto a
 
-  dt
-$d\gamma$
+dt $d\gamma$
 
-coordinate
-è un indicatore dello scambio di energia tra l'elettrone e l'elettromagnetico
-  z
+La coordinata è un indicatore dello scambio di energia tra l'elettrone e il z elettromagnetico
 
-- La sua onda. Supponiamo
-può essere approssimato a
-, e
-in
-s espressione può essere
+onda. Si può approssimare a , e nell'espressione di può essere
 
-  $\beta z$
+$\beta z$
 
- $\beta zˉ$
+$\beta zˉ$
 
-  $\beta zˉ$
+$\beta zˉ$
 
- ,
+,
 
 $\Phi \Phiˉ$
 
-Approximato al caso in cui non vi sia onda elettromagnetica (cioè
-), precise per
+approssimato al caso in cui non c'è onda elettromagnetica (cioè ), preciso fino a
 
-  $\gamma \approx\gamma0$
+$\gamma \approx\gamma0$
 
-, trovare la lunghezza d'onda dell' onda elettromagnetica
-che può rendere la media di
-$(\gamma$
-)
-O
-0
-$-2$
+, determina la lunghezza d'onda dell'onda elettromagnetica che può rendere la media di $(\gamma$ ) O 0 $-2$
 
-  $\lambda m$
+$\lambda m$
 
-  dt
-$d\gamma$
-per quanto riguarda la coordinata, essere massimale.
-z
+dt $d\gamma$ rispetto alla coordinata è massimo. z
 
-(F) Per il fascio di elettrone, la fase di radiazione di ogni elettrone non è necessariamente uguale,
+(F) Per il fascio di elettroni, la fase della radiazione di ciascun elettrone non è necessariamente uguale,
 
-Quindi se vogliamo il campo elettromagnetico massimo irradiato, dovremo sincronizzare
+Pertanto, se vogliamo il campo elettromagnetico irradiato massimo, dovremo sincronizzare.
 
-per ogni radiazione di elettroni, la luce prodotta può essere a livello laser. È noto che
+La radiazione di ciascun elettrone: la luce emessa può quindi essere a livello laser. È noto che
 
-Gli elettroni all'interno di una lunghezza d'onda sono sincronizzati e il gruppo si verifica quando l'energia viene scambiata
+Gli elettroni all'interno di una lunghezza d'onda sono sincronizzati, e si verifica l'ammassamento quando avviene lo scambio di energia.
 
-La densità di un elettrone è periodicamente variabile in
+tra l'elettrone e l'onda elettromagnetica, che rendono periodica la densità elettronica in
 
-spazio con periodo
-. (i) Supponiamo che il fascio incidentale soddisfi
-, trovare
-quando il
+spazio con punto . (i) Supponiamo che il fascio incidente soddisfi , determina quando il
 
-  $\lambda0$
+$\lambda0$
 
 , $\phi$
 
-z = 0
-= 0
-  dt
-$d\gamma$
+z = 0 = 0 dt $d\gamma$
 
-coordinate z
-is
-Relativa
-to
-il
-- Non è così.
-(ii)
-Da
-che,
-deduzione
-of
-il
-radiati
+La coordinata z è relativa al galoppo. (ii) Da ciò, deduci di quello irradiato.
 
-  z0
+z0
 
-  $\lambda0$
-campo elettromagnetico quando si raggiunge la condizione di risonanza, e spiegare come l'effetto di cluster
+$\lambda0$ campo elettromagnetico quando si raggiunge la condizione di risonanza, e spiegare come l'effetto di raggruppamento
 
-può sincronizzare le onde elettromagnetiche irradiate.
-3. Potenziali di protezione delle cariche nel metallo e nelle condizioni dello stato di connessione elettronica (50%)
-Considerate un protone di carica
-costituita in un pezzo di metallo e il suo contributo agli elettroni
+possono sincronizzare le onde elettromagnetiche irraggiate. 3. Potenziale di schermatura delle cariche nel metallo e condizioni dello stato legato dell'elettrone (50%) Si consideri un protone di carica formatosi in un pezzo di metallo, e il suo contributo agli elettroni'
 
-  e
+e
 
-potenziale
-. È noto che il potenziale di un elettrone dovuto al protone nel vuoto è
+potenziale. È noto che il potenziale dell'elettrone dovuto al protone nel vuoto è
 
-(r)
-U
+(r) U
 
-, e la densità numerica di elettroni nel metallo è
-, massa di un elettrone è
-.
-(r)
-e /r
-U c
-= $-\kappa0$
-2
+, e la densità numerica degli elettroni nel metallo è , la massa di un elettrone è . (r) e /r U c = $-\kappa0$ 2
 
-    n0
+n0
 
-    m
-In primo luogo, si consideri un metallo senza carica esterna, quando il potenziale di
-. A causa di Pauli.
+m Innanzitutto, si consideri un metallo privo di carica esterna, quando il potenziale . A causa del principio di Pauli
 
-(r)
-U
-= 0
+(r) U = 0
 
-In base al principio di esclusione, ogni elettrone deve essere in uno stato diverso. Gli elettroni hanno due stati di spin,
+Principio di esclusione: ogni elettrone deve trovarsi in uno stato diverso. Gli elettroni hanno due stati di spin,
 
-quindi ogni vettore di numero d'onda
-può contenere due elettroni:
-k ,
-,
-)
-k
-$\to=$ ( x ky kz
+Pertanto, ogni vettore del numero d'onda può contenere due elettroni: k , , ) k $\to=$ ( x ky kz
 
 (A) Se la misura del metallo in una direzione (come x) è
-, quindi la funzione d' onda degli elettroni
+, poi la funzione d'onda dell'elettrone
 
-    L
+L
 
-è lo stesso a
-e
-, trovare la condizione di quantizzazione di
-x = 0
-x = L
-kx
-(B) Se la magnitudo massima di elettroni  numero di onde è
-, e
-,
+È lo stesso in e , trovare la condizione di quantizzazione di x = 0 x = L kx
+(B) Se il valore massimo del numero d'onda degli elettroni è
+, e ,
 
   k|
 |
-$\to$
-max = kF
-  n0   kF
-soddisfa la relazione
-, trovare
-. Quindi esprimere
-con
-, il corrispondente
+$\to$ max = kF n0 kF soddisfa la relazione , trova . Pertanto, esprimi con , il corrispondente
 
-k
-n0 = a b
-F
-  , b
-a
+k n0 = a b F , b a
 
-  n0
-  EF
+n0 EF
 
-energia di
-.
-kF
-Quando ci sono cariche esterne,
-non è più
+energia di . kF Quando ci sono cariche esterne, non è più
 
-(r)
-U
+(r) U
 
-zero, ma
-rimane costante, come mostra la figura.
+zero, ma rimane costante, come mostra la figura.
 
-  EF
-
-Quando questo accade, la densità della carica cambierà con
-
-lo spazio. Per le seguenti parti, utilizzare
-al posto di
-in
-
-  kF
-
-  n0
-
-le vostre risposte.
-C) Dal rapporto tra
-,
-, introdurre
-
-  n0   EF
-
-e scrivere la relazione tra
-e
-(r)
-U
-(r)
-n
-.
 EF
 
+Quando ciò accade, la densità di carica cambierà con
+
+spazio. Per le seguenti parti, utilizzare al posto di in
+
+kF
+
+n0
+
+le tue risposte.
+(C) Dalla relazione tra
+, , introdurre
+
+n0 EF
+
+e scrivi la relazione tra e (r) U (r) n . EF
+
 (D) Supponiamo
-e il cambiamento nello spazio di
-è abbastanza lento, così possiamo scrivere
+e la variazione nello spazio di è sufficientemente lenta, quindi possiamo scrivere
 
->
-(r)
-EF >
-U
+> (r) EF > U
 
-(r)
-U
+(r) U
 
-, allora
-, trovare
-(r)
-n(r)
-n
-= n0 + $\delta$
-n(r)
-$-U(r$)
-$\delta$
-= $\alpha$
-$.\alpha$
+, poi , trova (r) n(r) n = n0 + $\delta$ n(r) $-U(r$) $\delta$ = $\alpha$ $.\alpha$
 
-(E) Trova l'espressione di integrazione relativa
-e
-(r)
-U
-n(r).
-$\delta$
+(E) Trova l'espressione di integrazione che mette in relazione
+e (r) U n(r). $\delta$
 
-F) Rimpiazzare
-con
-e trovare l'espressione di integrazione di
-n(r)
-$\delta$
-(r)
-U
-(r).
-U
+(F) Sostituire con e trovare l'espressione di integrazione di n(r) $\delta$ (r) U (r). U
 
-(G) Moltiplicare il risultato da (F) per
-, e differenziare due volte rispetto a
-per ottenere
+(G) Moltiplica il risultato ottenuto in (F) per , e deriva due volte rispetto a per ottenere
 
-  r
+r
 
-  r
+r
 
-, trovare
-U
-dr2
-d U
-2
-+ r
-2
-dr
-dU = $\beta2$
-.
+, trova U dr2 d U 2 + r 2 dr dU = $\beta2$ . $\beta$
+
+(H) Come soluzione provvisoria, sostituisci nella soluzione di (G) e determina .
+
+(r) (r)U (r) U = f c
+
+(r) f
+
+È il potenziale di un elettrone dovuto a un protone nel vuoto. (r) e /r U c = $-\kappa0$ 2 (I) Si consideri se può legare un elettrone: se è il raggio dell'orbita dell'elettrone nello stato legato
+
+(r) U
+
+r0
+
+Stato, determina la condizione affinché l'energia del confine sia negativa.
+
+(J) Supponiamo di poter cambiare (o ) in modo continuo, in modo che questo sistema quantistico abbia solo uno
+
+n0 $\beta$
+
+Stato legato. A partire da come Bohr considera l'atomo di idrogeno, trova l'espressione di sotto questo
+
 $\beta$
 
-H) Come soluzione di prova, sostituire
-alla soluzione di (G) e trovare
-.
-
-(r)
-(r)U (r)
-U
-= f
-c
-
-(r)
-f
-
-è il potenziale di un elettrone dovuto a un protone nel vuoto.
-(r)
-e /r
-U c
-= $-\kappa0$
-2
-(I) Considerare se
-può vincolare un'elezione: se
-è il raggio di orbita dell'elettrone in linea di linea
-
-(r)
-U
-
-    r0
-
-stato, trovare la condizione per l'energia di confine di essere negativa.
-
-(J) Supponiamo di poter cambiare
-(or
-) continuamente, in modo che questo sistema quantistico abbia solo una
-
-  n0
-  $\beta$
-
-stato di confluenza. Dalla concezione di Bohr dell'atomo di idrogeno, trovi l'espressione di
-in questo
-
-  $\beta$
-
-condizione.
-Test teorico 2 - Tempo: 4 ore, punteggi totali: 100
+Condizione. Prova teorica 2 - Durata: 4 ore, Punteggio totale: 100
 
 
 <!--fig:start-->
 ![[_attachments/2020_Taiwan_TST-Translation/2020_Taiwan_TST-Translation_p12_f11.png]]
-L'efficienza di ferro e il potenziale di U) nel metallo
+*livello di Fermi EF e potenziale U(r) nel metallo*
 <!--fig:end-->
 
 **Topic:** [[Special Relativity]], [[Electromagnetism]], [[Oscillations & Waves]]
@@ -3470,7 +2737,7 @@ L'efficienza di ferro e il potenziale di U) nel metallo
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="Taiwan 2020 — Quesito 10" data-tags="kg/prova,paese/Taiwan,comp/Taiwan,cluster/Meccanica,object/photon"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="Taiwan 2020 — Quesito 10" data-tags="kg/prova,paese/Taiwan,comp/Taiwan,cluster/Meccanica,object/photon,topic/modern-quantum-physics,topic/oscillations-e-waves,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -3725,244 +2992,73 @@ $\phi$
 
 <div class="qlang-split" data-lang="it"></div>
 
-1. L'ottica quantistica (punto: 20%)
-La luce ha la dualità ondulazione-particellazione, quindi le onde luminose possono essere descritte da un oscillatore di una dimensione
-in meccanica classica. L'ottica quantistica utilizza la quantizzazione del campo elettromagnetico per
-descrivere lo stato quantistico dei fotoni per stato quantistico di un oscillatore a una dimensione.
-Parte A
-Considera l' onda elettromagnetica che trasmette in una cavità cubica laterale
-lunghezza
-, e volume
-, come mostra la figura. Il campo elettrico è
-L
-V
+1. Ottica quantistica (Punteggio: 20%)
+La luce presenta dualità onda-particella, pertanto le onde luminose possono essere descritte, nella meccanica classica, mediante un oscillatore unidimensionale. L'ottica quantistica utilizza la quantizzazione del campo elettromagnetico per descrivere lo stato quantistico dei fotoni tramite lo stato quantistico di un oscillatore unidimensionale. Parte A: si consideri un'onda elettromagnetica che si propaga in una cavità cubica di lato , e di volume , come mostrato nella figura. Il campo elettrico è L V
 
-(z, )
-$sin(kz)sin(\omega t$
-)
-Ex
-t = E0
-+ $\phi$
-dove
-è la magnitudo dell'oscillazione,
-E ' l' onda
-E0
-$\pi/\lambda$
-k = 2
+(z, ) $sin(kz)sin(\omega t$ ) Ex t = E0 + $\phi$ dove è l'ampiezza dell'oscillazione, è l'onda E0 $\pi/\lambda$ k = 2
 
-Vettore,
-è la frequenza angolare dell'oscillazione. Considerate le
-$\omega$
+vettore, è la frequenza angolare dell'oscillazione. Si consideri il $\omega$
 
-caso di
-nelle parti i) ~ iii).
+caso di in le parti (i) ~ (iii).
 
 $\phi$ = 0
 
-- il campo magnetico nella cavità può essere espresso come
-. Trova
-e il
-(z, )
-f(z, )
-By
-t = B0
-t
-/B
-E0
-0
+(i) Il campo magnetico all'interno della cavità può essere espresso come . Trova e il (z, ) f(z, ) Per t = B0 t /B E0 0
 
-funzione (z, )
-f
-t
-(ii) Trova l'energia totale del campo elettromagnetico nella cavità
-(t)
-E
+funzione (z, ) f t (ii) Determinare l'energia totale del campo elettromagnetico nella cavità (t) E
 
-- Ora introdurre due funzioni
-e
-soddisfa
-,
-. Allora
-(t)
-q
-p(t)
+(iii) Ora introduci due funzioni e siano soddisfatte , . Allora (t) q p(t)
 
-(t)
-$in(\omega t$)
-q
-$\propto s$
-(t)
-$os(\omega t$)
-p
-$\propto c$
+(t) $in(\omega t$) q $\propto s$ (t) $os(\omega t$) p $\propto c$
 
-può essere riscritta come
-. Trova
-, esprimere con
-(t)
-E
-(p
-q )
-E = 2
-1
-2 + $\omega2$
-2
-(t), q(t)
-p
+Può essere riscritto come . Trova , esprimili con (t) E (p q ) E = 2 1 2 + $\omega2$ 2 (t), q(t) p
 
-, E , $\omega$
-V
-0
+, E , $\omega$ V 0
 
-P.S. Ecco,
-,
-. L'equazione energetica di cui sopra può essere considerata come
-(t)
-q/dt
-p
-= d
-p/dt
-q(t)
-d
-= $-\omega2$
+P.S. Qui, , . L'equazione dell'energia sopra può essere considerata come la (t) q/dt p = d p/dt q(t) d = $-\omega2$
 
-energia di un oscillatore.
-Parte B
-Nella meccanica quantistica, l'energia di un oscillatore armonico semplice unidimensionale può essere scritta
-as
-n
-) $\omega$
- En = ( + 2
-1 ˉh
+energia di un oscillatore. Parte B In meccanica quantistica, l'energia di un oscillatore armonico semplice unidimensionale può essere espressa come n ) $\omega$ En = ( + 2 1 ˉh
 
-Ecco,
-può essere interpretata come il numero di fotoni,
-,
-è la costante di Planck.
-n
-$/2\pi$
-ˉh = h
-h
-q
-e
-Il principio di incertezza di Heisenberg è soddisfatto, in
-p
+Qui, può essere interpretato come il numero di fotoni, , è la costante di Planck. n $/2\pi$ ˉh = h h q e soddisfa il principio di indeterminazione di Heisenberg, il che significa che p
 
- $\Delta q\Delta p$
-/2
+$\Delta q\Delta p$ /2
 
 $\geqˉh$
 
-- E' vero. Ora, riscrivi il campo elettrico come
-(iv)
-e
-,
-.
-(z, )
-E $\sin(kz)\cos\phi$ X (t)
-$in\phi$ X (t) }
-Ex
-t $=\sqrt{}\epsilon$ V
-0
-4 $\omega$
-ˉh
-0
-1
-+ s
-2
-(t)
-q(t)
-X1
-= $\eta$
-(t)
-p(t)
-X2
-= $\xi$
+è vero. Ora, riscrivi il campo elettrico come (iv) e , . (z, ) E $\sin(kz)\cos\phi$ X (t) $in\phi$ X (t) } Ex t $=\sqrt{}\epsilon$ V 0 4 $\omega$ ˉh 0 1 + s 2 (t) q(t) X1 = $\eta$ (t) p(t) X2 = $\xi$
 
-Trova i parametri
-.
-, $\xi$
-$\eta$
-Nella ottica quantistica spesso usiamo il diagramma di fase (cioè
-grafico) per descrivere la quadratura
-X1 $-X2$
+Trova i parametri . , $\xi$ $\eta$ In ottica quantistica, spesso utilizziamo un diagramma fasoriale (ossia un grafico) per descrivere la quadratura X1 $-X2$
 
-di un campo elettrico. Lo stato quantistico dei fotoni
-può essere espressa come
-nel
-$\alpha$
-X
-$\alpha$ = X1 + i
-2
+del campo elettrico. Lo stato quantistico dei fotoni può essere espresso come in $\alpha$ X $\alpha$ = X1 + i 2
 
-diagramma di fase come mostrato nella pagina successiva.
-(v) Trova
-, che si esprime in termini di
-$\alpha|$
+Diagramma fasoriale come mostrato nella pagina seguente. (v) Trova , esprimilo in termini di $\alpha|$
 |
-, E , $\omega$.
-V
-0
+, E , $\omega$. V 0
 
-Vi) Considerare l'energia media dell'onda elettromagnetica,
-quando
-- Possiamo andare .
-. Trova la costante
-. Stritamente
->
-n >
-1
-$\alpha|$
+(vi) Si consideri l'energia media dell'onda elettromagnetica; quando , si può ottenere . Si determini la costante . Strictly > n > 1 $\alpha|$
 n = |
-a
-a
+a a
 
-Parlando, dobbiamo considerare il numero medio di fotoni in
-la cavità, cioè
-è espresso da
-.
-n
-nˉ
+Parlando, dobbiamo considerare il numero medio di fotoni nella cavità; il significato è espresso da . n nˉ
 
-(vii) Dall'equazione di energia quantistica di cui sopra, il sistema ha
-energia
-Anche quando non c'è nessun fotone all'interno della cavità, questo
- $\omega/2$
-ˉh
+(vii) Dall'equazione quantistica dell'energia sopra riportata, il sistema possiede energia anche quando non c'è alcun fotone all'interno della cavità; questo $\omega/2$ ˉh
 
-l'energia è chiamata energia a punto zero. Possiamo dire che l'esistenza
-di energia a punto zero è causata da fluttuazioni del vuoto. Se questo è il
-caso, trovare la fluttuazione del campo elettrico in vacuo evac.
+L'energia è chiamata energia del punto zero. Possiamo dire che l'esistenza dell'energia del punto zero è causata dalla fluttuazione del vuoto. Se è così, determina la fluttuazione del campo elettrico nel vuoto, Evac.
 
-(viii) Nel diagramma di fase, lo stato quantistico del fotone soddisfa
-. Trova
-X $\Delta X$
-$\Delta$
-1
-2 $\geq\gamma$
-$.\gamma$
+(viii) Nel diagramma dei fasori, lo stato quantico del fotone soddisfa . Trova X $\Delta X$ $\Delta$ 1 2 $\geq\gamma$ $.\gamma$
 
-(ix) L'incertezza dei phase può essere scritta anche come
-. Trova
-$n\Delta\phi$
+(ix) L'incertezza dei fasori può anche essere scritta come . Trova $n\Delta\phi$
 
-$\Delta$
-$\geq\zeta$
-$.\zeta$
-Questa disuguaglianza significa che i fotoni hanno un'incertezza sul numero di particelle
-e fase
-n
-.
-$\phi$
+$\Delta$ $\geq\zeta$ $.\zeta$ Questa disuguaglianza significa che i fotoni presentano un'incertezza riguardo al numero di particelle e alla fase n. $\phi$
 
 
 <!--fig:start-->
 ![[_attachments/2020_Taiwan_TST-Translation/2020_Taiwan_TST-Translation_p14_f12.png]]
-* cavità cubiche con onda elettromagnetica *
+*cavità cubica con onda elettromagnetica*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2020_Taiwan_TST-Translation/2020_Taiwan_TST-Translation_p15_f13.png]]
-*diagramma di fasore X1-X2 con incertezze*
+*diagramma fasoriale X1-X2 con incertezze*
 <!--fig:end-->
 
 **Topic:** [[Modern-Quantum Physics]], [[Oscillations & Waves]], [[Electromagnetism]]
@@ -3973,7 +3069,7 @@ $\phi$
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="Taiwan 2020 — Quesito 11" data-tags="kg/prova,paese/Taiwan,comp/Taiwan,cluster/Meccanica,object/electron"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="Taiwan 2020 — Quesito 11" data-tags="kg/prova,paese/Taiwan,comp/Taiwan,cluster/Meccanica,object/electron,topic/magnetism,topic/electrostatics,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -4119,135 +3215,40 @@ shows the data from a few Hall measurements. If the lattice constant of the meta
 
 <div class="qlang-split" data-lang="it"></div>
 
-2. Resistenza al gallo (punto: 20%)
-(A) Considerate una piastra metallica in un campo magnetico uniforme
-in direzione z come primo
-B
-$\to$
+2. Resistenza di Hall (Punteggio: 20%)
+(A) Si consideri una piastra metallica in un campo magnetico uniforme
+nella direzione z come il primo B $\to$
 
-- Le figure mostrano. È noto che l'equazione di movimento delle particelle cariche nel metallo è
-, dove
-è una costante che indica il tempo medio di collisione del
-p/dt
-$-/\tau$
-(t)
-d
-= p
-$\to$
-+ f
-$\to$
-$\tau$
+Come mostrato nella figura. È noto che l'equazione del moto delle particelle cariche nel metallo è , dove è una costante che indica il tempo medio di collisione di p/dt $-/\tau$ (t) d = p $\to$ + f $\to$ $\tau$
 
-particelle,
-indica la quantità di moto medio della particella e
-è la forza esterna.
-p
-$\to$
-(t)
-f
-$\to$
+particella, denota la quantità di moto media della particella, e è la forza esterna. p $\to$ (t) f $\to$
 
-La densità di corrente è definita come
-, dove
-è la velocità della particella,
-è il
-ev
-j
-$\to=$ n
-$\to$
-v
-$\to$
-n
+La densità di corrente è definita come , dove è la velocità della particella, è la ev j $\to=$ n $\to$ v $\to$ n
 
-densità di particelle. If
-è in stato di stabilità, e
-, così possiamo
-j ,
-,
-)
-j
-$\to=$ ( x jy jz
-E
-j
-$\to= \sigma$
-$\to$
+Densità numerica delle particelle. Se è in uno stato stazionario, e , quindi possiamo j , , ) j $\to=$ ( x jy jz E j $\to= \sigma$ $\to$
 
-scrivere come:
-j
-$\to$
+scrivi come: j $\to$
 
-E
-E
-E
- jx = $\sigma xx$
-x + $\sigma xy$
-y + $\sigma xz$
-z
-E
-E
-E
- jy = $\sigma yx$
-x + $\sigma yy$
-y + $\sigma yz$
-z
-E
-E
-E
- jz = $\sigma zx$
-x + $\sigma zy$
-y + $\sigma zz$
-z
-Trova tutte le
-termini in cui
-. e esprime la tua risposta con
-,
-$\sigma ij$
-,
-, ,
-i j = x y z
-e $\tau/m$
-$\sigma0$ = n 2
+E E E jx = $\sigma xx$ x + $\sigma xy$ y + $\sigma xz$ z E E E jy = $\sigma yx$ x + $\sigma yy$ y + $\sigma yz$ z E E E jz = $\sigma zx$ x + $\sigma zy$ y + $\sigma zz$ z Trova tutti i termini in cui . e esprimi la tua risposta con , $\sigma ij$ , , , i j = x y z e $\tau/m$ $\sigma0$ = n 2
 
-e
-B/m
-$\omega c$ = e
-$.\tau$
-(B) Riscritta come
-. Trova tutte le
-termini in cui
-j
-E
-$\to= \rho$
-$\to$
-$\rho ij$
-,
-, , .
-i j = x y z
-(C) nelle misurazioni di Hall, definire la resistenza di Hall come
-, dove
-è il
-/I
-Rxy = V y
-x
-V y
+e B/m $\omega c$ = e $.\tau$
+(B) Riscrivilo come
+. Trova tutti i termini in cui j E $\to= \rho$ $\to$ $\rho ij$ , , , . i j = x y z
+(C) Nelle misurazioni di Hall, definire la resistenza di Hall come
+, dove si trova il /I Rxy = V y x V y
 
-differenze potenziali nella direzione y,
-è il passaggio corrente. La seconda figura
-Ix
+La differenza di potenziale nella direzione y è la corrente che passa. La seconda figura Ix
 
-mostra i dati di alcune misurazioni di Hall. Se la costante della rete del metallo è
-, trovare il numero di particelle cariche per rete.
-.3926 nm
-0
+Mostra i dati di alcune misurazioni di Hall. Se la costante reticolare del metallo è , determina il numero di particelle cariche per reticolo. .3926 nm 0
 
 
 <!--fig:start-->
 ![[_attachments/2020_Taiwan_TST-Translation/2020_Taiwan_TST-Translation_p16_f14.png]]
-Piastra metallica in campo magnetico Bz, Hall
+*piastra metallica in un campo magnetico Bz, Hall*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2020_Taiwan_TST-Translation/2020_Taiwan_TST-Translation_p16_f15.png]]
-Rxy in funzione di B
+*grafico della resistenza di Hall Rxy in funzione di B*
 <!--fig:end-->
 
 **Topic:** [[Magnetism]], [[Electrostatics]], [[Circuits]]
@@ -4258,7 +3259,7 @@ Rxy in funzione di B
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="Taiwan 2020 — Quesito 12" data-tags="kg/prova,paese/Taiwan,comp/Taiwan,cluster/Meccanica,object/spring,object/capacitor"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="Taiwan 2020 — Quesito 12" data-tags="kg/prova,paese/Taiwan,comp/Taiwan,cluster/Meccanica,object/spring,object/capacitor,topic/rotational-dynamics,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -4493,220 +3494,73 @@ resonant frequency.
 
 3. La potenza di risoluzione del giroscopio vibrazionale
 
-Il giroscopo è un oggetto utilizzato per rilevare e mantenere
-l'orientamento di un sistema sulla Terra, di solito utilizza la legge
-di conservazione del momento angolare per mantenere il
-- l'orientamento. Oggi, i giroscopi vibrazionali sono spesso
-utilizzati nell'elettronica. La figura a destra è una semplificazione
-modello di giroscopio vibrazionale. Una massa di punto
-è messo
-m
+Il giroscopio è un oggetto utilizzato per rilevare e mantenere l'orientamento di un sistema sulla Terra; di solito sfrutta la legge di conservazione del momento angolare per mantenere l'orientamento. Oggigiorno, i giroscopi vibranti sono spesso impiegati nell'elettronica. La figura a destra è un modello semplificato di un giroscopio vibrante. Si colloca una massa puntiforme m
 
-su una piattaforma liscia e quadrata di lunghezza laterale
-, il punto
-a
-2
+su una piattaforma liscia e quadrata di lato , il punto a 2
 
-la massa è limitata da quattro molle di costante elastica
-a punti
-, il
-$\omega$
-/2
-m
-0
-2
-a, ), $(-$, ), (0, ), $(0,-$)
-(
-0
-a 0
-a
-a
+La massa è vincolata da quattro molle di costante elastica a dei punti , il $\omega$ /2 m 0 2 a, ), $(-$, ), (0, ), $(0,-$) ( 0 a 0 a a
 
-La vibrazione della massa puntalistica può essere utilizzata per rilevare la rotazione della piattaforma, che può
-Per conoscere l'orientamento (si richiede 3 giroscopi per conoscere pienamente il
-(cfr. punto 1.6.1) Supponiamo che le molle abbiano una lunghezza iniziale trascurabile, si prega di rispondere alla domanda
-di seguito:
-(A) Quando la piattaforma non ruota, e
-sistema di coordinate mostrato in
-y
-x
+La vibrazione della massa puntiforme può essere utilizzata per rilevare la rotazione della piattaforma, la quale può a sua volta essere impiegata per conoscere l'orientamento (per conoscere pienamente l'orientamento occorrono 3 giroscopi). Si supponga che le molle abbiano una lunghezza iniziale trascurabile; si prega di rispondere a quanto segue:
+(A) Quando la piattaforma non ruota, e in il
+sistema di coordinate mostrato in y x
 
-la figura, la posizione della massa puntaria è
-, scrivere l' equazione di
-x, )
-(
-y
+La figura: la posizione della massa puntiforme è , scrivi l'equazione di x, ) ( y
 
-movimento della massa del punto.
-(B) Quando la piattaforma ruota a velocità angolare
-- Lascia che il
-coordinate
-$\Omega$
-Y
-X
+Moto della massa puntiforme.
+(B) Quando la piattaforma ruota con velocità angolare
+, si ponga la coordinata $\Omega$ Y X
 
-Il sistema è un quadro inerziale. a tempo
-,
-e
-coincidono , quindi
-t = 0
-Y
-X
-y
-x
+Il sistema sia un sistema di riferimento inerziale. Al tempo , e coincidono, quindi t = 0 Y X y x
 
-. se la posizione della massa puntaria in
-sistema di coordinate è
-, e
-t
-$\theta$ = $\omega$
-y
-x
-x, )
-(
-y
+. se la posizione della massa puntiforme nel sistema di coordinate è , e t $\theta$ = $\omega$ y x x, ) ( y
 
-nel
-- il quadro, quindi
-,
-. trovare
-X,
-)
-(
-Y
-Y
-X
-cos $\theta$
-sin $\theta$
-x = X
-+ Y
-$-$
-sin $\theta$
-cos $\theta$
-y = X
-+ Y
+Nel telaio, poi , . Trova X, ) ( Y Y X cos $\theta$ sin $\theta$ x = X + Y $-$ sin $\theta$ cos $\theta$ y = X + Y
 
-l'equazione del movimento nel quadro rotativo, e spiegare come il movimento nel
-il quadro della piattaforma può essere visto come una massa puntaria sotto l'influenza di un potenziale
-(Lasciate che
-) e un campo magnetico uniforme
-che indica direttamente
-(x, )
-V
-y
-(0, )
-V
-0 = 0
-B
+L'equazione del moto nel sistema di riferimento in rotazione, e spiegare come il moto nel sistema di riferimento della piattaforma possa essere considerato quello di una massa puntiforme sottoposta all'influenza di un potenziale (Sia ) e di un campo magnetico uniforme diretto esattamente all'esterno (x, ) V y (0, ) V 0 = 0 B
 
-di carta(La carica equivalente della massa di punto è 1). Trova
-.
-(x, ), B
-V
-y
+di carta (Sia 1 la carica equivalente della massa puntiforme). Trova . (x, ), B V y
 
-(C) Quando il giroscopio gira con angolare
-velocità
-, il movimento della massa del punto può essere
-$\Omega$
+(C) Quando il giroscopio ruota con angolare
+velocità, il moto della massa puntiforme può essere $\Omega$
 
-descritto con
-or
-, come la figura sul
-x, )
-(
-y
-r,
-)
-(
-$\phi$
+descritto con o , come la figura su l'x, ) ( y r, ) ( $\phi$
 
-Le molle non sono mostrate per
-- la semplicità). Il momento angolare non è conservato
-a causa del campo magnetico equivalente. Possiamo
-generalizare l'andamento angolare è un certo modo di
-- che la rendano una quantità conservata,
-- la quantità conservata, esprimere la risposta con
-. per una certa velocità angolare la massa può eseguire una circolare stabile
-, $d\phi/dt$, m, $\Omega$
-r
+A destra si mostra (le molle non sono mostrate per semplicità). Il momento angolare non è conservato a causa del campo magnetico equivalente. Possiamo generalizzare il momento angolare in un certo modo per far sì che diventi una grandezza conservata, trovare la grandezza conservata, esprimere la risposta con . Per una certa velocità angolare la massa può compiere un moto circolare stabile, $d\phi/dt$, m, $\Omega$ r
 
-movimento, trovare la velocità angolare, esprimere la risposta con
-. Quando
-,
-, $\Omega$, $\omega$
-r m
+movimento, determina la velocità angolare, esprimi la risposta con . Quando , , $\Omega$, $\omega$ r m
 
 0
 
-la massa puntaria svolge un movimento circolare, in quali circostanze la
-Il movimento deve essere in una direzione? È diretto in senso orario o in senso contrario?
-(D) Per rendere il giroscopio in grado di rilevare la rotazione, caricare la massa puntologica con
-carico
-, e rendere la piattaforma un condensatore, mettendo due piastre di metallo cariche
-q
+La massa puntiforme compie un moto circolare; in quali circostanze il moto può avvenire in un'unica direzione? È diretto in senso orario o antiorario?
+(D) Per rendere il giroscopio in grado di rilevare la rotazione, carica la massa puntiforme con
+carica, e rendi la piattaforma un condensatore, mettendo due piastre metalliche cariche q
 
-on
-, per produrre un campo oscillante uniforme
-, se rilevamo il
-$\pm$
-x = a
-$cos\omega t$
-E0
+su , per produrre un campo oscillante uniforme , se rileviamo il $\pm$ x = a $cos\omega t$ E0
 
-il movimento della massa sull'asse y, possiamo sapere se la piattaforma sta girando o no.
-Supponiamo
-, e quando la massa si muove rispetto alla piattaforma, una
-$\omega0$ > $\Omega$
-forza di attenuazione
-viene esercitato sulla massa(
-),il coefficiente di ammortizzazione
-$-m\beta v$
-f
-$\to=$ 2
-$\to$
-$\beta$ > 0
+Dal moto della massa sull'asse y, possiamo sapere se la piattaforma sta ruotando o no. Supponiamo che, quando la massa si muove rispetto alla piattaforma, su di essa venga esercitata una forza di smorzamento a $\omega0$ > $\Omega$ ( ), il coefficiente di smorzamento $-m\beta v$ f $\to=$ 2 $\to$ $\beta$ > 0
 
-è abbastanza piccolo da permettere alla massa puntaria di eseguire un movimento oscillante.
-(i) Qual è la traiettoria del movimento stabile?
-(ii) Se vogliamo rilevare la rotazione, allora maggiore è l'ampiezza dell'asse y
-Il movimento della massa, meglio è. Questo può essere fatto cambiando la frequenza
-di campo elettrico alla frequenza di risonanza. Ignorare il contributo di
-, e
-$\beta$
+È abbastanza piccolo da permettere alla massa puntiforme di compiere comunque un moto oscillatorio. (i) Qual è la traiettoria del moto stabile? (ii) Se vogliamo rilevare la rotazione, allora maggiore è l'ampiezza del moto della massa sull'asse y, meglio è. Ciò si può ottenere modificando la frequenza del campo elettrico in modo che coincida con la frequenza di risonanza. Si trascuri il contributo di , e $\beta$
 
-trovare la frequenza di risonanza
-di questo sistema, e spiegare come questo può essere
-$\omega R$
+Trova la frequenza di risonanza del sistema e spiega come ciò possa essere $\omega R$
 
-utilizzato per rilevare la rotazione.
-(iii) Se possiamo rilevare la velocità angolare della rotazione dipende dalla
-fattore di qualità della risonanza
-, se la larghezza del picco è
-, allora
-Q
-$\omega$
-$\Delta$
+Utilizzato per rilevare la rotazione. (iii) La possibilità di rilevare la velocità angolare della rotazione dipende dal fattore di qualità della risonanza; se l'ampiezza del picco è , allora Q $\omega$ $\Delta$
 
-. Estimare il fattore di qualità di ciascuna frequenza di risonanza. Per
-$/\Delta\omega$
-Q = $\omega R$
+. Stimare il fattore di qualità di ciascuna frequenza di risonanza. Per $/\Delta\omega$ Q = $\omega R$
 
-, trovare quando è possibile ottenere la velocità angolare rotante dal
+, determina quando è possibile ottenere la velocità angolare di rotazione dal
 
-> 1
-Q >
+> 1 Q >
 
-frequenza di risonanza.
+Frequenza di risonanza.
 
 
 <!--fig:start-->
 ![[_attachments/2020_Taiwan_TST-Translation/2020_Taiwan_TST-Translation_p17_f16.png]]
-Girocopia vibrante, piattaforma quadrata con molle
+*giroscopio vibrante, piattaforma quadrata con molle*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2020_Taiwan_TST-Translation/2020_Taiwan_TST-Translation_p17_f17.png]]
-Mass su piattaforma con piastre condensatore, angolo phi
+*massa su piattaforma con piastre del condensatore, angolo phi*
 <!--fig:end-->
 
 **Topic:** [[Rotational Dynamics]], [[Oscillations & Waves]], [[Newtonian Mechanics]]
@@ -4717,7 +3571,7 @@ Mass su piattaforma con piastre condensatore, angolo phi
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="Taiwan 2020 — Quesito 13" data-tags="kg/prova,paese/Taiwan,comp/Taiwan,cluster/Meccanica"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="Taiwan 2020 — Quesito 13" data-tags="kg/prova,paese/Taiwan,comp/Taiwan,cluster/Meccanica,topic/special-relativity"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -4948,218 +3802,50 @@ $c'$
 <div class="qlang-split" data-lang="it"></div>
 
 4. Trasformazione tra lunghezza e tempo
-Come mostra la figura seguente, l'origine del quadro di riferimento inerziale
- is
-. Un regolare rigido ha
-S
-O
+Come mostra la figura sottostante, l'origine del sistema di riferimento inerziale è . Un righello rigido ha S O
 
-due marchi su
-e
-, l'origine del quadro di riferimento inerziale
-è fissato a
-, ci sono
-P *
-O*
-S*
-O*
+Due segni su e , l'origine del sistema di riferimento inerziale è fissata in , ci sono P * O* S* O*
 
-Due osservatori, uno è al
-, uno è a
-. l'asse x di entrambi i sistemi di coordinate sono collineari,
-O
-O*
+Due osservatori: uno si trova in , l'altro si trova in . Gli assi x di entrambi i sistemi di coordinate sono collineari, O O*
 
-e il movimento relativo tra i due quadri è lungo l'asse x, la velocità è una costante
-,
-v
-quando
-e
-coincide, il tempo all'origine dei due quadri è zero. La velocità della luce
-O
-O*
+E il moto relativo tra i due sistemi di riferimento è lungo l'asse x; la velocità è una costante, v, quando e coincidono; i tempi all'origine dei due sistemi di riferimento sono nulli. La velocità della luce O O*
 
-in vuoto è , e lasciare
-.
-c
-1
-/c )
-$\gamma$ = ( $-v2$
-2 $-1/2$
-Parte A
-- Inserire la regola
-.
-si muove nella direzione x positiva con velocità v, mentre
-Resti
-S*
-S*
-S
+Nel vuoto è , e sia . c 1 /c ) $\gamma$ = ( $-v2$ 2 $-1/2$ Parte A Fissa il righello in . muovilo nella direzione x positiva con velocità v, mentre rimane S* S* S
 
-- Stazionario. E ' il momento in cui
-e
-coincidono, misurati in cornice
-t
-P *
-O
-S
-Lascia che
-e
-indicare la lunghezza di
-misura in
-e
-rispettivamente.
- l
-l*
-O
-P *
-*
-S
-S*
-- trovare il rapporto tra e
-l
- l*
-- deve essere definito come sopra, e
-E ' il momento in cui
-e
-coincidono, misurati in cornice
-t
-t*
-P *
-O
+Stazionario. È il tempo in cui e coincidono, misurato nel sistema di riferimento t P * O S Siano e le lunghezze di e misurate in e rispettivamente. l l* O P * * S S* (i) Determinare il rapporto tra l e l*. (ii) Sia definito come sopra, e è il tempo in cui e coincidono, misurato nel sistema di riferimento t t* P * O
 
-, trovare il rapporto tra e
-S*
-t
-t*
-- La definizione di cui sopra indica che cosa è
-, che è quello che l' orologio su
-Legge in tempo
-t
-t*
-O*
+, trova il rapporto tra e S* t t* (iii) Sia definito come sopra; qual è , che è ciò che l'orologio su legge all'istante t t* O*
 
-O*
-t
-visto dall'osservatore a
-?
-O
-Parte B
-In questa parte, diversa dalla parte A, lasciamo
-essere il telaio stazionario e
-si sta spostando verso il
-S*
-S
+O* non visto dall'osservatore a ? O Parte B In questa parte, a differenza della Parte A, poniamo che sia il sistema di riferimento inerziale, e si muove verso S* S
 
-direzione x negativa con velocità
-. Quando
-e
-La data di origine delle due
-v
-O
-O*
+direzione x negativa con velocità . Quando e coincidono, il tempo all'origine dei due v O O*
 
-Le cornice sono ancora zero
-Sappiamo che nella situazione descritta, la durata di
-misurata con
-is
-,
-O
-P *
-*
-S*
-L* = l*
-rispondere:
-- nel caso sopra descritto, quando il termine di
-is
-, che ora è a O,
-S*
-tˉ* = t*
-O*
+I frame sono ancora zero. Sappiamo che, nella situazione descritta, la lunghezza misurata da è, O P * * S* L* = l*; rispondere a quanto segue: (iv) Nella situazione descritta sopra, quando il tempo su è, qual è il tempo in O, S* tˉ* = t* O*
 
 tˉ
 
-l'origine di
-?
-è quello che abbiamo in (iii), e è definito come sopra.
-S
-t*
-O*
+L'origine di ? è quella che abbiamo ottenuto in (iii) ed è definita come sopra. S t* O*
 
-(v) quale è l'ora
-quando
-raggiunge
-, misurato dall'osservatore al
-? Che ne dici della
-T *
-O
-P
+(v) Qual è l'istante in cui si raggiunge , misurato dall'osservatore in ? E per T * O P?
 
-*
-S*
+* S*
 
-tempo
-quando
-raggiunge
-, misurato dall'osservatore al
-? Quando il tempo di
- is
-- Cosa ?
-T
-O
-P
+tempo in cui si raggiunge , misurato dall'osservatore a ? Quando il tempo di è , che T O P
 
-*
-S
-S
-T
+* S S T
 
-E ' il momento
-all'origine di
-? Se la lunghezza misurata di
-is
-, cosa è
-?
-TO*
-*
-S*
-O
-P *
-*
-L
-/L
-L*
+È il tempo all'origine di ? Se la lunghezza misurata di è , qual è ? tˉO* * S* O P * * L /L L*
 
-(vi) quando il tempo di
- is
-, l'osservatore al
-invia un segnale per dire all'osservatore che
-che
-S
-T
-O
-O*
+(vi) quando l'istante è , l'osservatore in invia un segnale per comunicare all'osservatore in che S T O O*
 
-ha raggiunto
- . Il segnale viaggia con velocità
-in relazione al
-. Se vogliamo il segnale
-O
-P *
-$c'$
-S*
+ha raggiunto . Il segnale si propaga con velocità rispetto a . Se vogliamo il segnale O P * $c'$ S*
 
-per raggiungere prima del momento di
-is
-, qual è il valore minimo di
-?
-S*
-T *
-$c'$
+Per raggiungere prima del tempo di è , qual è il valore minimo di ? S* T * $c'$
 
 
 <!--fig:start-->
 ![[_attachments/2020_Taiwan_TST-Translation/2020_Taiwan_TST-Translation_p18_f18.png]]
-*>sistemi di riferimento S e S * con diritto *
+*sistemi di riferimento S e S* con righello*
 <!--fig:end-->
 
 **Topic:** [[Special Relativity]]
@@ -5170,7 +3856,7 @@ $c'$
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="Taiwan 2020 — Quesito 14" data-tags="kg/prova,paese/Taiwan,comp/Taiwan,cluster/Meccanica,object/diffraction-grating,object/atom"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="Taiwan 2020 — Quesito 14" data-tags="kg/prova,paese/Taiwan,comp/Taiwan,cluster/Meccanica,object/diffraction-grating,object/atom,topic/wave-optics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -5382,201 +4068,73 @@ $\beta$ = 1
 
 <div class="qlang-split" data-lang="it"></div>
 
-5. Modello di diffrazione del materiale chiral
-Utilizzando un modello di diffrazione per separare le molecole a sinistra e a destra:
-Prendiamo in considerazione il modello di diffrazione della rete unidimensional:
-(A) La figura mostra l'onda incidente (con onda)
-Numero
-), l'angolo di incidenza è
-, il diffractato
-k
-$\theta$
+5. Pattern di diffrazione di un materiale chirale
+Utilizzando il diagramma di diffrazione per separare le molecole mancine e destrorse: consideriamo innanzitutto il diagramma di diffrazione di un reticolo unidimensionale:
+(A) La figura mostra l'onda incidente (con onda
+numero ), l'angolo d'incidenza è , il k diffratto $\theta$
 
-L'onda ha vettore d'onda
-- Trova il
-k,
-,
- )
-$k'$
-$\to=$ (
-$\theta' \phi'$
+Una onda ha il vettore d'onda , trova il k, , ) $k'$ $\to=$ ( $\theta' \phi'$
 
-condizione
-per interferenze costruttive
-$\theta'$
+condizione per l'interferenza costruttiva a $\theta'$
 
-che accadono
-B) Se l'ampiezza dell'onda diffratta emessa da
-ogni punto della rete è proporzionale a quello dell'onda incidente e l'onda emessa è
-sferica, quindi l'onda diffratta è
-quando
-(R ){e
-/|r
+accadere
+(B) Se l'ampiezza dell'onda diffratta emessa da
+Ogni punto del reticolo è proporzionale a quello dell'onda incidente, e l'onda emessa è sferica; allora l'onda diffratta è quando (R ){e /|r
 |}
-(R ){e
-/|r|}
-$\psi inc$
-m
-$\to$
+(R ){e /|r|} $\psi inc$ m $\to$
 $ik|r-R$ |
-$\to$
-m
-$\to$
-$\to-Rm$
-$\to$
-$\approx\psi inc$
-m
-$\to$
+$\to$ m $\to$ $\to-Rm$ $\to$ $\approx\psi inc$ m $\to$
 $ik|r-R$ |
-$\to$
-m
-$\to$
-$\to$
+$\to$ m $\to$ $\to$
 
-- E' soddisfatto. L​et
-,
-, trovare l' onda diffratta totale
+È soddisfatto. Siano , , si determini l'onda diffratta totale
 r|
 |
-$\to\gg Rm$
-$\to$
-(r)
-e
-$\psi inc$
-$\to=$ i $k\cdot r$
-$\to\to$
-a z
-Rm
-$\to=$ m ˆ
+$\to\gg Rm$ $\to$ (r) e $\psi inc$ $\to=$ i $k\cdot r$ $\to\to$ a z Rm $\to=$ m ˆ
 
-$\psi D$
-di
-punto della rete.
+$\psi D$ dal punto del reticolo.
 
 N
-C) Indicare la condizione di interferenza costruttiva da
-.
-$\psi D$
-Si consideri la diffrazione da una rete simmetrica a sinistra/destra unidimensional:
-La figura a destra mostra un'unica dimensione
-Rettura con simmetria a destra, le piccole palle
-Rappresentano gli atomi, è il luogo che può produrre
-onde diffratte. Ignoriamo l'effetto di diffrazione di
-le barre di connessione per gli atomi, le barre sottili
-hanno lunghezza
-, e le barre vicine sono
-b
+(C) Trovare la condizione di interferenza costruttiva a partire da
+. $\psi D$ Si consideri la diffrazione da un reticolo simmetrico monodimensionale mancino/destro: la figura a destra mostra un reticolo monodimensionale con simmetria destrorsa; le piccole sfere rappresentano gli atomi; è il luogo in cui possono essere prodotte onde diffratte. Si trascura l'effetto diffrattivo delle aste di collegamento degli atomi; le aste sottili hanno lunghezza , e le aste vicine sono b
 
-separati per distanza
-. anche, come coordinata z
-a
+separati dalla distanza. Inoltre, come coordinata z, a
 
-aumenta, le sottili barre ruotano l'una rispetto all'altra con angolo
-.
-,
-$\phi$
-$\phi$
-$\Delta$
-= $\beta$
-0
-$\pm$
-$\beta$ = 1
-. La figura mostra il caso in cui
-(corrispondente alla rotazione in senso orario),
-$\pi/3$
-$\phi0$ = 2
-$-$
-$\beta$ = 1
+Aumenta, le aste sottili ruotano l'una rispetto all'altra con angolo . , $\phi$ $\phi$ $\Delta$ = $\beta$ 0 $\pm$ $\beta$ = 1 . La figura mostra il caso in cui (corrispondente a una rotazione in senso orario), $\pi/3$ $\phi0$ = 2 $-$ $\beta$ = 1
 
-- Un'altra beta rappresenta una chirallità diversa.
-D) la posizione dell'atomo è
-, trovare
-,
-non è ancora determinato.
-a z
-Rm
-$\to= \rho m$
-$\to+$ m ˆ
-$\rho m$
-$\to$
-$\beta$
+Beta diversi rappresentano chiralità diverse.
+(D) la posizione dell'atomo è
+, trova , non è ancora determinato. a z Rm $\to= \rho m$ $\to+$ m ˆ $\rho m$ $\to$ $\beta$
 
 (E) Uso
-, dove
-,
-è uguale a quello di (A),
-, trovare
-. Trova
-M
-m = 3
-+ j
-$,\pm$
-j = 0
-1
-k
-$\to$
-k,
-,
- )
-$k'$
-$\to=$ (
-$\theta' \phi'$
+, dove , è lo stesso che in ​(A)​, , trova . ​Trova M m = 3 + j $,\pm$ j = 0 1 k $\to$ k, , ) $k'$ $\to=$ ( $\theta' \phi'$
 
 $\psi D$
 
-la condizione di interferenza costruttiva da
-.
-$\psi D$
-F) Considerare il caso speciale di
-, e la condizione per la costruzione
-/2, a
+la condizione di interferenza costruttiva da . $\psi D$ (F) Si consideri il caso particolare di , e la condizione per interferenza costruttiva /2, a
 
-$\theta$ = $\pi$
- = b = $\lambda$
+$\theta$ = $\pi$ = b = $\lambda$
 
-Se l'interferenza è fissata al primo grado, si trova la relazione tra l'intensità dell'onda (
-I
-) e
-$\psi|$
-$\psi$
+L'interferenza è fissata al primo ordine; determina la relazione tra l'intensità dell'onda ( I ) e $\psi|$ $\psi$
 I = |
-2 = $\psi$
-*
-.
-$\phi'$
-G) Substituzione
-in
-, e dimostrare che
-è una funzione pari.
-/2
-$\phi'$ = $\phi$ + $\pi$
-$(\phi$)
-I
-$(\phi$)
-I
+2 = $\psi$ * . $\phi'$ (G) Sostituisci in , e dimostra che è una funzione pari. /2 $\phi'$ = $\phi$ + $\pi$ $(\phi$) I $(\phi$) I
 
-(H) Discussi della caratteristica di
-(or
-) per
+(H) Discutere la caratteristica di at (o ) per
 
 I
 
-$\phi \approx0$
-/2
-$\phi' \approx\pi$
-$\pm$ .
-$\beta$ = 1
+$\phi \approx0$ /2 $\phi' \approx\pi$ $\pm$ . $\beta$ = 1
 
 --------------------------------------------------------
 
 
 <!--fig:start-->
 ![[_attachments/2020_Taiwan_TST-Translation/2020_Taiwan_TST-Translation_p19_f19.png]]
-*reticolo 1D, vettori d'onda incidente e diffratto *
+*griglia 1D, vettori d'onda incidente e diffratto*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2020_Taiwan_TST-Translation/2020_Taiwan_TST-Translation_p20_f20.png]]
-*reticolo chiral destrorso con bastoncini rotanti*
+*rete chirale destrorsa con bastoncini rotanti*
 <!--fig:end-->
 
 **Topic:** [[Wave Optics]], [[Oscillations & Waves]]

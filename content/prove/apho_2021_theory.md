@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2021 — Teorica — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/fluid-mechanics,argomento/fluidi,difficolta/5,multidisciplina/mono,object/pipe-tube"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2021 — Teorica — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/fluid-mechanics,argomento/fluidi,difficolta/5,multidisciplina/mono,object/pipe-tube,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -116,54 +116,54 @@ Take fluid density $\rho_0$ and speed of propagation $c$ as constants. Let $n = 
 **Topic:** [[Fluid Mechanics]], [[Elasticity & Materials]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Continuity Equation (metodo)|Continuity Equation]], [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Wave Equation (metodo)|Wave Equation]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Graph Linearization (competenza)|Graph Linearization]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 
 ---
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-### Effetto del martello d'acqua
+### Effetto martello d'acqua
 
 #### Introduzione
 
-Questo problema studia le variazioni della pressione del fluido causate dalle onde di pressione in un tubo di flusso. I compiti proposti riguardano principalmente l'effetto martello idrico derivante sia da chiusure rapide che lente di una valvola di controllo del flusso nel tubo.
+Questo problema studia le variazioni della pressione del fluido causate da onde di pressione in una tubazione di flusso. I compiti proposti riguardano principalmente l'effetto martello d'acqua che deriva sia dalla chiusura rapida sia da quella lenta di una valvola di regolazione del flusso presente nella tubazione.
 
-Si considerano solo liquidi non viscosi e flussi liquidi che sono essenzialmente unidimensionali. Si presume che tutti i tubi, comprese le valvole, siano rigidi, ma non sempre i liquidi siano considerati incompressibili. Se un elemento liquido di volume $V_0$ in equilibrio sotto pressione $P_0$ è sottoposto a un cambiamento di pressione $\Delta P$, si presume che il suo cambiamento di volume $\Delta V$ sia proporzionale a $\Delta P$ in modo tale che
+Consideriamo solo liquidi non viscosi e flussi liquidi essenzialmente monodimensionali. Si assume che tutte le tubazioni, comprese le loro valvole, siano rigide, ma non si ritiene sempre che i liquidi siano incomprimibili. Se un elemento di liquido di volume $V_0$, in equilibrio sotto la pressione $P_0$, è sottoposto a una variazione di pressione $\Delta P$, si assume che la variazione del suo volume $\Delta V$ sia proporzionale a $\Delta P$, cosicché
 
 $$
 \Delta P = -B\,\frac{\Delta V}{V_0} \tag{1}
 $$
 
-La costante di proporzionalità $B$ rappresenta il modulo di massa del liquido. Per l'acqua, prendere $\rho_0 = 1.0 \times 10^3\ \text{kg/m}^3$ come densità di equilibrio e $B = 2.2\ \text{GPa}$.
+La costante di proporzionalità $B$ rappresenta il modulo di comprimibilità del liquido. Per l'acqua, si assuma $\rho_0 = 1.0 \times 10^3\ \text{kg/m}^3$ come sua densità di equilibrio e $B = 2.2\ \text{GPa}$.
 
-#### Parte A. Pressione eccessiva e diffusione dell'onda di pressione (2,2 punti)
+#### Parte A. Pressione in eccesso e propagazione dell'onda di pressione (2,2 punti)
 
-In un tubo cilindrico uniforme di lunghezza $L$, l'acqua scorre costantemente lungo la direzione $+x$ con velocità orizzontale $v_0$, densità $\rho_0$ e pressione $P_0$. Come mostrato nella figura. 1, il tubo è collegato a un serbatoio a una profondità $h$ e si apre nell'atmosfera a pressione $P_a$.
+In un condotto cilindrico uniforme di lunghezza $L$, l'acqua scorre in modo stazionario lungo la direzione $+x$ con velocità orizzontale $v_0$, densità $\rho_0$ e pressione $P_0$. Come mostrato nella Fig. 1, il condotto è collegato a un serbatoio a una profondità $h$ e sbocca nell'atmosfera a una pressione $P_a$.
 
-Supponiamo che la valvola T di controllo del flusso alla fine del tubo venga chiusa istantaneamente in modo che l'elemento liquido di fronte accanto alla valvola subisca sia un cambiamento di pressione $\Delta P_s \equiv P_1 - P_0$ che un cambiamento di velocità $\Delta v = v_1 - v_0$ con $v_1 \le 0$. Ciò provoca che un'onda longitudinale di pressione in eccesso $\Delta P_s$ si muova a monte nella direzione $-x$ con una velocità di propagazione $c$.
+Si supponga che la valvola di controllo del flusso T, posta all'estremità del tubo, venga poi chiusa istantaneamente, cosicché l'elemento liquido in avvicinamento, adiacente alla valvola, subisca sia una variazione di pressione $\Delta P_s \equiv P_1 - P_0$ sia una variazione di velocità $\Delta v = v_1 - v_0$ con $v_1 \le 0$. Ciò fa sì che un'onda longitudinale di sovrapressione $\Delta P_s$ si propaghi a monte nella direzione $-x$ con una velocità di propagazione $c$.
 
 <!--fig:start-->
 ![[APhO_2021_theory_Q1_p1_f1.png]]
-*Fig. 1: flusso costante in un tubo uniforme.*
+*Fig. 1: Flusso stazionario in una condotta uniforme.*
 <!--fig:end-->
 
-> **A.1** La pressione in eccesso $\Delta P_s$ è correlata al cambiamento di velocità $\Delta v$ da $\Delta P_s = \alpha\rho_0 c\,\Delta v$. La velocità di propagazione $c$ è data da $c = \beta + \sqrt{\gamma B/\rho_0}$. Trova $\alpha$, $\beta$ e $\gamma$. *(1.6pt)*
+> **A.1** La pressione in eccesso $\Delta P_s$ è legata alla variazione di velocità $\Delta v$ mediante $\Delta P_s = \alpha\rho_0 c\,\Delta v$. La velocità di propagazione $c$ è data da $c = \beta + \sqrt{\gamma B/\rho_0}$. Determinare $\alpha$, $\beta$ e $\gamma$. *(1.6pt)*
 
-> **A.2** Calcolare i valori di $c$ e $\Delta P_s$ per il caso del flusso d'acqua con $v_0 = 4.0\ \text{m/s}$ e $v_1 = 0$. *(0.6pt)*
+> **A.2** Calcolare i valori di $c$ e $\Delta P_s$ nel caso di flusso d'acqua con $v_0 = 4.0\ \text{m/s}$ e $v_1 = 0$. *(0.6pt)*
 
-#### Parte B. Modello della valvola di controllo del flusso (1,0 punti)
+#### Parte B. Un modello per la valvola di controllo del flusso (1,0 punti)
 
-Fig. - Cosa? 2 mostra un modello della valvola di controllo T e del flusso di liquido attraverso di essa. La valvola è considerata una sezione breve di lunghezza $\Delta L$ e di raggio interno $R$ vicino alla fine A del tubo. La sua uscita a forma di cono ha un orificio di raggio $r$ e si apre nell'atmosfera a pressione $P_a$. Gli effetti della gravità sull'efflusso devono essere trascurati.
+La Fig. 2 mostra un modello per la valvola di controllo T e per il flusso di liquido che la attraversa. Si considera la valvola come una breve sezione di lunghezza $\Delta L$ e raggio interno $R$, vicino all'estremità A del tubo. La sua uscita a forma di cono presenta un orifizio di raggio $r$ e si apre nell'atmosfera a pressione $P_a$. Si devono trascurare gli effetti della gravità sull'efflusso.
 
-Il liquido deve essere considerato incompressibile e il flusso deve essere considerato stabile con l'elemento liquido all'entrata della valvola, avendo velocità $v_{\text{in}}$, pressione $P_{\text{in}}$ e densità $\rho_0$. - In Fig. 2, le linee di flusso e le linee normali sono disegnate solo come aiuto per visualizzare il modello di flusso.
+Il liquido deve essere considerato incomprimibile e il flusso stazionario; l'elemento di liquido all'ingresso della valvola ha velocità $v_{\text{in}}$, pressione $P_{\text{in}}$ e densità $\rho_0$. Nella Fig. 2, le linee di corrente e le linee normali sono tracciate solo per aiutare a visualizzare il pattern del flusso.
 
 <!--fig:start-->
 ![[APhO_2021_theory_Q1_p2_f1.png]]
 *Fig. 2: Dimensioni della valvola e contrazione del getto.*
 <!--fig:end-->
 
-È noto che, dopo aver lasciato la valvola nell'atmosfera, la sezione trasversale del flusso si contraverrà fino a raggiungere un minimo in cui le linee di flusso sono nuovamente parallele. A questo punto minimo, la velocità di flusso è $v_c$ e la sezione trasversale del flusso ha un raggio $r_c = r\sqrt{C_c}$. Qui $C_c$, denominato coefficiente di contrazione ****, dipende dal rapporto $r/R$ e dall'angolo conico $\beta$ come mostrato nella tabella 1.
+È noto che, dopo essere uscito dalla valvola nell'atmosfera, la sezione trasversale del flusso si riduce fino a raggiungere un valore minimo in corrispondenza del quale le linee di corrente tornano a essere parallele. In questo punto di minimo, la velocità del flusso è $v_c$ e la sezione trasversale del flusso ha un raggio $r_c = r\sqrt{C_c}$. Qui $C_c$, chiamato **coefficiente di contrazione**, dipende dal rapporto $r/R$ e dall'angolo del cono $\beta$, come mostrato nella Tabella 1.
 
 | $r/R$ | $C_c\ (\beta = 45^\circ)$ | $C_c\ (\beta = 90^\circ)$ |
 | ----- | ------------------------- | ------------------------- |
@@ -173,62 +173,62 @@ Il liquido deve essere considerato incompressibile e il flusso deve essere consi
 | 0.40  | 0.749                     | 0.631                     |
 | 1.00  | 1.000                     | 1.000                     |
 
-*Tabella 1. Coefficienti di contrazione per gli orifici*
+*Tabella 1. Coefficienti di contrazione per gli orifizi*
 
-> **B.1** Trova la pressione in eccesso $\Delta P_{\text{in}} = P_{\text{in}} - P_a$ all'entrata della valvola dove le linee di flusso sono parallele. Rispondi con $\rho_0$, $v_{\text{in}}$, $r$, $R$ e $C_c$. *(1.0pt)*
+> **B.1** Determina la pressione in eccesso $\Delta P_{\text{in}} = P_{\text{in}} - P_a$ all'ingresso della valvola, dove le linee di corrente sono parallele. Esprimi la risposta in termini di $\rho_0$, $v_{\text{in}}$, $r$, $R$ e $C_c$. *(1.0pt)*
 
-Per tutti i compiti della parte C e della parte D, si considera il sistema di tubi di serbatoio nella figura. 1 e fare le seguenti ipotesi:
+Per tutti i compiti della Parte C e della Parte D, consideriamo il sistema serbatoio-tubo di fig. 1 e formuliamo le seguenti ipotesi:
 
-- La velocità di propagazione $c$ e la densità $\rho_0$ del liquido sono date costanti indipendenti dalla velocità di flusso. La pressione atmosferica ambientale $P_a$ e l'accelerazione della gravità $g$ sono costanti.
-- Inizialmente, la valvola è completamente aperta e il flusso nel tubo è costante con pressione del fluido $P_0$ e velocità $v_0$.
-- Come in Fig. 1 e Fig. 2, il tubo ha lunghezza $L$ e raggio $R$. La valvola T è un'apertura circolare di raggio variabile $r$ con angolo $\beta = 90^\circ$ e la sua lunghezza $\Delta L$ è trascurabile in modo che l'entrata della valvola sia effettivamente all'estremità A del tubo. Gli effetti della gravità sull'efflusso sono trascurabili.
-- Il liquido nel serbatoio è quasi-statico, in modo che la sua pressione $P_h$ vicino all'entrata del tubo B rimanga costante e presumiamo che la variazione della pressione del fluido attraverso il tubo sia trascurabile, in modo che il flusso sia unidimensionario in tutto il tubo.
-- Il modello descritto nella parte B può essere utilizzato per determinare la pressione in eccesso $\Delta P_{\text{in}} = P_{\text{in}} - P_a$ all' ingresso della valvola.
+- La velocità di propagazione $c$ e la densità $\rho_0$ del liquido sono costanti date, indipendenti dalla velocità di flusso. La pressione atmosferica ambiente $P_a$ e l'accelerazione di gravità $g$ sono costanti.
+- Inizialmente, la valvola è completamente aperta e il flusso nella tubazione è stazionario, con pressione del fluido $P_0$ e velocità $v_0$.
+- Come in Fig. 1 e Fig. 2, il tubo ha lunghezza $L$ e raggio $R$. La valvola T è un'apertura circolare di raggio variabile $r$ e con angolo $\beta = 90^\circ$; la sua lunghezza $\Delta L$ è trascurabile, cosicché l'ingresso della valvola si trova effettivamente all'estremità A del tubo. Gli effetti della gravità sull'efflusso sono trascurabili.
+- Il liquido nel serbatoio è quasi statico, cosicché la sua pressione $P_h$ vicino all'ingresso B della tubazione rimane costante; inoltre, si assume che la variazione di pressione del fluido lungo la tubazione sia trascurabile, cosicché il flusso sia monodimensionale in tutta la tubazione.
+- Il modello descritto nella Parte B può essere utilizzato per determinare la pressione in eccesso $\Delta P_{\text{in}} = P_{\text{in}} - P_a$ all'ingresso della valvola.
 
-#### Parte C. Effetto martello-acqua dovuto alla chiusura rapida della valvola di controllo del flusso (1,8 punti)
+#### Parte C. Effetto martello d'acqua dovuto alla chiusura rapida della valvola di regolazione del flusso (1,8 punti)
 
-Si riferisce al sistema di tubi di riserva in Figura. 1. Quando il flusso di liquido nel tubo viene ostacolato dalla chiusura completa o parziale della valvola, un'onda di pressione inizia a viaggiare a monte. Si riflette all'estremità del serbatoio della tubazione e si riporta alla valvola e si riflette lì. Poi viene generata un'altra onda di pressione e si ripete il processo appena descritto. Questo provoca una sequenza di improvvisi solti di pressione e di scarsezza per l'elemento liquido accanto alla valvola e viene indicato come **martellamento idrico**.
+Fare riferimento al sistema serbatoio-tubo in Fig. 1. Quando il flusso di liquido nel tubo viene ostacolato dalla chiusura totale o parziale della valvola, un'onda di pressione inizia a propagarsi a monte. L'onda viene riflessa all'estremità del tubo verso il serbatoio, ritorna verso la valvola e viene riflessa anche lì. Successivamente si genera un'altra onda di pressione e si ripete il processo appena descritto. Ciò provoca una sequenza di improvvisi picchi e cali di pressione per l'elemento di liquido adiacente alla valvola, e il fenomeno è noto come **colpo d'ariete**.
 
-> **C.1** Si riferisce alla figura. 1 e Fig. 2. Trova la pressione $P_0$ e la velocità $v_0$ del flusso costante nel tubo quando la valvola T è completamente aperta ($r = R$). Risposte in termini di $\rho_0$, $g$, $h$ e $P_a$. *(0.6pt)*
+> **C.1** Fare riferimento alla Fig. 1 e alla Fig. 2. Determinare la pressione $P_0$ e la velocità $v_0$ del flusso stazionario nel tubo quando la valvola T è completamente aperta ($r = R$). Fornire le risposte in termini di $\rho_0$, $g$, $h$ e $P_a$. *(0.6 pt)*
 
-> **C.2** Considera lo stesso flusso costante come nella attività C.1 con pressione $P_0$ e velocità di flusso $v_0$. Ora, a $t = 0$, la valvola viene chiusa ($r = 0$) istantaneamente. Un'onda di pressione si dirige verso il serbatoio con velocità di propagazione $c$. Si noti $P_h = P_0 + \rho_0 g h$. Lasciate $\tau = 2L/c$. Qual è la pressione del fluido $P(t)$ e la velocità di flusso $v(t)$ nel tubo quando $t$ si avvicina molto a ciascuno degli istanti $\tau/2$ e $\tau$? *(1.2pt)*
+> **C.2** Si consideri lo stesso flusso stazionario di quanto visto nel compito C.1, con pressione $P_0$ e velocità di flusso $v_0$. Ora, in corrispondenza di $t = 0$, la valvola viene chiusa ($r = 0$) istantaneamente. Un'onda di pressione si propaga verso il serbatoio con velocità di propagazione $c$. Si prenda nota di $P_h = P_0 + \rho_0 g h$. Si ponga $\tau = 2L/c$. Quali sono la pressione del fluido $P(t)$ e la velocità di flusso $v(t)$ nella tubazione quando $t$ si sta avvicinando molto a ciascuno degli istanti $\tau/2$ e $\tau$? *(1.2pt)*
 
-Parte D. Effetto martello-acqua dovuto alla lenta chiusura della valvola di controllo del flusso (5,0 punti)
+#### Parte D. Effetto martello d'acqua dovuto alla chiusura lenta della valvola di regolazione del flusso (5,0 punti)
 
-Considerare di nuovo lo stesso flusso costante come nella attività C.1 con pressione $P_0$ e velocità di flusso $v_0$. Ora chiudiamo lentamente la valvola e adottiamo un approccio a passaggi finiti per simulare il processo di chiusura.
+Si consideri di nuovo lo stesso flusso stazionario di quanto visto nel compito C.1, con pressione $P_0$ e velocità di flusso $v_0$. Ora chiudiamo lentamente la valvola e adottiamo un approccio a passi finiti per simulare il processo di chiusura.
 
-A partire dal tempo $t = 0$, la riduzione istantanea del raggio $r$ della valvola (vedi figura 1. 2) viene effettuata sequenzialmente ad intervallo temporale $\tau = 2L/c$. Subito dopo ogni riduzione istantanea del raggio, il flusso nella regione della valvola è stimato a essere costante come nella parte B. La pressione e la velocità della valvola sono quindi diverse da quelle del resto del flusso nel tubo.
+A partire dall'istante $t = 0$, la riduzione istantanea del raggio $r$ della valvola (vedi Fig. 2) viene effettuata in sequenza a intervalli di tempo $\tau = 2L/c$. Subito dopo ciascuna riduzione istantanea del raggio, il flusso nella regione della valvola viene approssimato come stazionario, come in Parte B. La pressione e la velocità in corrispondenza della valvola risultano quindi diverse da quelle del resto del flusso all'interno della tubazione.
 
-Per ogni fase di chiusura $n$, la sua durata e il raggio $r_n$ dell'apertura della valvola sono specificati nella tabella 2 insieme ai simboli utilizzati per rappresentare la corrispondente pressione del fluido $P_n$ e la velocità di flusso $v_n$ alla valvola.
+Per ciascun passo di chiusura $n$, la sua durata e il raggio $r_n$ dell'apertura della valvola sono specificati nella Tabella 2 insieme ai simboli utilizzati per rappresentare la pressione del fluido $P_n$ e la velocità di flusso $v_n$ corrispondenti presso la valvola.
 
-| closing step $n$ | time interval of step $n$ | ratio $r_n/R$ | pressure at valve when $t = (n-1)\tau$ | flow velocity at valve when $t = (n-1)\tau$ |
-| ---------------- | ------------------------- | ------------- | -------------------------------------- | ------------------------------------------- |
-| $n = 0$          | $t < 0$                   | 1.00          | $P_0$                                  | $v_0$                                       |
-| $n = 1$          | $0 \le t < \tau$          | 0.40          | $P_1$                                  | $v_1$                                       |
-| $n = 2$          | $\tau \le t < 2\tau$      | 0.30          | $P_2$                                  | $v_2$                                       |
-| $n = 3$          | $2\tau \le t < 3\tau$     | 0.20          | $P_3$                                  | $v_3$                                       |
-| $n = 4$          | $3\tau \le t < 4\tau$     | 0.00          | $P_4$                                  | $v_4 = 0$                                   |
+| fase di chiusura $n$ | intervallo temporale della fase $n$ | rapporto $r_n/R$ | pressione alla valvola quando $t = (n-1)\tau$ | velocità di flusso alla valvola quando $t = (n-1)\tau$ |
+| --------------------- | ----------------------------------- | -------------- | -------------------------------------- | ------------------------------------------- |
+| $n = 0$               | $t < 0$                            | 1.00           | $P_0$                                  | $v_0$                                       |
+| $n = 1$              | $0 \le t < \tau$                   | 0.40           | $P_1$                                  | $v_1$                                       |
+| $n = 2$              | $\tau \le t < 2\tau$         | 0.30           | $P_2$                                  | $v_2$                                       |
+| $n = 3$              | $2\tau \le t < 3\tau$        | 0.20           | $P_3$                                  | $v_3$                                       |
+| $n = 4$              | $3\tau \le t < 4\tau$        | 0.00           | $P_4$                                  | $v_4 = 0$                                   |
 
-*Tabella 2. Passi di chiusura della valvola*
+*Tabella 2. Fasi di chiusura della valvola*
 
-Prendi come costanti la densità del fluido $\rho_0$ e la velocità di propagazione $c$. Lasciate $n = 0, 1, 2, 3, 4$. Definire $\Delta P_n = P_n - P_0$ e $\Delta v_n = v_n - v_0$. Assicurarsi di applicare l'approssimazione $P_h = P_0$.
+Considera la densità del fluido $\rho_0$ e la velocità di propagazione $c$ come costanti. Sia $n = 0, 1, 2, 3, 4$. Definisci $\Delta P_n = P_n - P_0$ e $\Delta v_n = v_n - v_0$. Assicurati di applicare l'approssimazione $P_h = P_0$.
 
-> **D.1** Ottieni un'equazione che esprime $\Delta P_n/(\rho_0 c)$ in termini di $\Delta P_{n-1}/(\rho_0 c)$, $v_{n-1}$ e $v_n$. Deve essere valida per tutte le fasi $n > 0$ specificate nella tabella 2. Per $n = 1, 2, 3$, ottenere anche un'equazione che consente di calcolare $v_n$ se sono noti sia $v_{n-1}$ che $\Delta P_{n-1}/(\rho_0 c)$. *(3.0pt)*
+> **D.1** Ottenere un'equazione che esprima $\Delta P_n/(\rho_0 c)$ in funzione di $\Delta P_{n-1}/(\rho_0 c)$, $v_{n-1}$ e $v_n$. Essa deve essere valida per tutti i passaggi $n > 0$ specificati nella Tabella 2. Per $n = 1, 2, 3$, ottenere inoltre un'equazione che consenta di calcolare $v_n$ qualora siano noti sia $v_{n-1}$ sia $\Delta P_{n-1}/(\rho_0 c)$. *(3.0pt)*
 
-> **D.2** Applicare il risultato della attività D.1 al flusso d'acqua con $v_0 = 4.0\ \text{m/s}$. Utilizzare la carta grafica fornita nella scheda delle risposte per fare tutti i grafici di $\Delta P$ contro $\rho_0 c v$. Assicurarsi di disegnare linee e curve che si intersecano in punti con coordinate che danno i valori di $\rho_0 c v_n$ e $\Delta P_n$ per i passi $n = 1, 2, 3, 4$. Sul plotone, etichettare ogni punto di intersezione $(\rho_0 c v_n, \Delta P_n)$ con il valore di $n$ al quale corrisponde. Dal grafico, i valori stimati di $\rho_0 c v_n$ e $\Delta P_n$ (tutti in unità di MPa) per $n = 1, 2, 3, 4$. *(2.0pt)*
+> **D.2** Applica il risultato del compito D.1 al flusso d'acqua con $v_0 = 4.0\ \text{m/s}$. Usa il foglio millimetrato fornito nel Foglio delle risposte per realizzare tutti i grafici di $\Delta P$ in funzione di $\rho_0 c v$. Assicurati di tracciare rette e curve che si intersecano in punti le cui coordinate forniscono i valori di $\rho_0 c v_n$ e $\Delta P_n$ per i passi $n = 1, 2, 3, 4$. Sul grafico, etichetta ciascun punto di intersezione $(\rho_0 c v_n, \Delta P_n)$ con il valore di $n$ a cui esso corrisponde. Dal grafico, stima i valori di $\rho_0 c v_n$ e $\Delta P_n$ (entrambi in unità di MPa) per $n = 1, 2, 3, 4$. *(2.0pt)*
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1nEMdC8ClQZ7UfUIsg0RAGUoeO_T3XeBG/view)
 
 **Topic:** [[Fluid Mechanics]], [[Elasticity & Materials]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Continuity Equation (metodo)|Continuity Equation]], [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Wave Equation (metodo)|Wave Equation]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Graph Linearization (competenza)|Graph Linearization]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 
 ---
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="APhO 2021 — Teorica — Quesito 2" data-tags="kg/prova,paese/Asia,comp/APhO,topic/wave-optics,argomento/ottica,difficolta/5,multidisciplina/multi,object/photon"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="APhO 2021 — Teorica — Quesito 2" data-tags="kg/prova,paese/Asia,comp/APhO,topic/wave-optics,argomento/ottica,difficolta/5,multidisciplina/multi,object/photon,topic/modern-quantum-physics,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -327,86 +327,86 @@ Problem **C.3** shows that a photon may split into two photons which when passin
 
 <div class="qlang-split" data-lang="it"></div>
 
-### Tracciamento dei raggi e generazione di luce intricata
+### Tracciamento dei raggi e generazione di luce intrecciata
 
-**Figura utile:**
+**Formula utile:**
 
 $$\vec{A} \times (\vec{B} \times \vec{C}) = \vec{B}\,(\vec{A} \cdot \vec{C}) - \vec{C}\,(\vec{A} \cdot \vec{B})$$
 
 #### Introduzione
 
-Il campo elettrico è rappresentato da $\vec{E}$, il campo magnetico è rappresentato da $\vec{H}$, il campo elettrico è rappresentato da $\vec{D}$ e l'induzione magnetica è rappresentata da $\vec{B}$. Abbiamo $\vec{D} = \epsilon_0\vec{E} + \vec{P}$, con $\vec{P}$ che è la polarizzazione del mezzo e $\epsilon_0$ che è la permissività dello spazio libero. In questo problema vengono considerati solo i mezzi dielettrici non magnetici, quindi $\vec{B} = \mu_0\vec{H}$, con $\mu_0$ come permeabilità dello spazio libero. La densità di energia e la densità di flusso di energia associate al campo elettromagnetico sono indicate rispettivamente dal vettore $u_{em} = \tfrac{1}{2}(\vec{E} \cdot \vec{D} + \vec{H} \cdot \vec{B})$ e dal vettore $\vec{S} = \vec{E} \times \vec{H}$ di Poynting.
+Sia $\vec{E}$ il campo elettrico, $\vec{H}$ il campo magnetico, $\vec{D}$ la spostamento elettrico e $\vec{B}$ l'induzione magnetica. Si ha $\vec{D} = \epsilon_0\vec{E} + \vec{P}$, dove $\vec{P}$ è la polarizzazione del mezzo e $\epsilon_0$ è la permittività del vuoto. In questo problema si considerano solo mezzi dielettrici non magnetici; pertanto $\vec{B} = \mu_0\vec{H}$, con $\mu_0$ che rappresenta la permeabilità del vuoto. La densità di energia e la densità di flusso di energia associate al campo elettromagnetico sono date rispettivamente da $u_{em} = \tfrac{1}{2}(\vec{E} \cdot \vec{D} + \vec{H} \cdot \vec{B})$ e dal vettore di Poynting $\vec{S} = \vec{E} \times \vec{H}$.
 
-In media dielettrici omogenei, un'onda di luce monocromatica a piano può essere descritta con la sua frequenza angolare $\omega$, il vettore d'onda $\vec{k}$, $\vec{D}$ e $\vec{B}$. Secondo le equazioni di Maxwell, abbiamo $\vec{k} \times \vec{E} = \omega\vec{B}$ e $\vec{k} \times \vec{H} = -\omega\vec{D}$. Per tale onda, le variazioni di $\vec{D}$ e $\vec{B}$ con posizione $\vec{r}$ e tempo $t$ sono indicate dalle funzioni sinusoidali della fase $(\vec{k} \cdot \vec{r} - \omega t)$.
+Nei mezzi dielettrici omogenei, un'onda piana monocromatica di luce può essere descritta mediante la sua frequenza angolare $\omega$, il vettore d'onda $\vec{k}$, $\vec{D}$ e $\vec{B}$. Secondo le equazioni di Maxwell, si ha $\vec{k} \times \vec{E} = \omega\vec{B}$ e $\vec{k} \times \vec{H} = -\omega\vec{D}$. Per un'onda di questo tipo, le variazioni di $\vec{D}$ e $\vec{B}$ in funzione della posizione $\vec{r}$ e del tempo $t$ sono date da funzioni sinusoidali della fase $(\vec{k} \cdot \vec{r} - \omega t)$.
 
-#### Parte A. Propagazione della luce nei media dielettrici isotropi (1,0 punti)
+#### Parte A. Propagazione della luce nei mezzi dielettrici isotropi (1,0 punti)
 
-Se il mezzo è isotropo, abbiamo $\vec{P} = \chi\epsilon_0\vec{E}$ e $\vec{D} = \epsilon\vec{E}$, con $\chi$ e $\epsilon = \epsilon_0(1 + \chi)$ che sono rispettivamente la sensibilità elettrica e la permissività del mezzo. Per un'onda luminosa di frequenza angolare $\omega$ in tale mezzo, una data fase si propaga nella direzione $\vec{k}$ con una velocità (chiamata * velocità di fase*) $v_p = c/n$. Qui $c$ è la velocità della luce nel vuoto e $n$ è l'indice di rifrazione del mezzo. Si possono anche usare i raggi per rappresentare un tratto di onde di luce. La propagazione di un raggio luminoso è caratterizzata dalla direzione e dalla velocità $v_r$ del flusso di energia elettromagnetica.
+Se il mezzo è isotropo, si hanno $\vec{P} = \chi\epsilon_0\vec{E}$ e $\vec{D} = \epsilon\vec{E}$, con $\chi$ e $\epsilon = \epsilon_0(1 + \chi)$ che rappresentano rispettivamente la suscettività elettrica e la permittività del mezzo. Per un'onda luminosa di pulsazione angolare $\omega$ in un tale mezzo, una data fase si propagherà nella direzione $\vec{k}$ con una velocità (detta *velocità di fase*) $v_p = c/n$. Qui $c$ è la velocità della luce nel vuoto e $n$ è l'indice di rifrazione del mezzo. Si possono anche usare i raggi per rappresentare un treno d'onde luminose. La propagazione di un raggio di luce è caratterizzata dalla direzione e dalla velocità $v_r$ del flusso di energia elettromagnetica.
 
-Considera un'onda di luce a piana con frequenza angolare $\omega$ e vettore d'onda $\vec{k}$ in un mezzo dielettrico isotropo omogeneo.
+Si consideri un'onda piana di luce con frequenza angolare $\omega$ e vettore d'onda $\vec{k}$ in un mezzo dielettrico omogeneo e isotropo.
 
-> **A.1** Esprimere la sua velocità di fase $v_p$ in termini di $\epsilon$ e $\mu_0$. *(0.4pt)*
+> **A.1** Esprimi la sua velocità di fase $v_p$ in funzione di $\epsilon$ e $\mu_0$. *(0.4pt)*
 
 > **A.2** Qual è l'indice di rifrazione $n$ del mezzo dielettrico per l'onda? *(0.2pt)*
 
-> **A.3** Qual è la direzione $\hat{S} \equiv \vec{S}/S$ e la velocità $v_r$ del suo flusso di energia elettromagnetica? *(0.4pt)*
+> **A.3** Quali sono la direzione $\hat{S} \equiv \vec{S}/S$ e la velocità $v_r$ del suo flusso di energia elettromagnetica? *(0.4pt)*
 
-#### Parte B. Propagazione della luce in media dielettrici uniaxiali (4,8 punti)
+#### Parte B. Propagazione della luce nei mezzi dielettrici uniaxiali (4,8 punti)
 
-Ora supponiamo che il mezzo dielettrico sia uniaxiale, cioè che sia elettricamente anisotropo lungo una direzione particolare, fissa nel mezzo, detta *asse ottico*, che al momento indichiamo come direzione $z$. In tal caso, lo spostamento $\vec{D}$ e il campo elettrico $\vec{E}$ sono correlati da $D_x = \epsilon E_x$, $D_y = \epsilon E_y$ e $D_z = \epsilon' E_z$, dove gli assi $x$, $y$ e $z$ sono mutuamente ortogonali. Di conseguenza, la velocità di fase di un'onda luminosa è anisotropa e dipende ulteriormente dalle direzioni di $\vec{k}$ e $\vec{D}$. Siano $n_o = c\sqrt{\mu_0\epsilon}$ e $n_e = c\sqrt{\mu_0\epsilon'}$; rispondete alle seguenti domande: **B.1**, **B.2** e **B.3**.
+Ora assumiamo che il mezzo dielettrico sia uniaxiale, cioè che sia elettricamente anisotropo lungo una direzione particolare fissa nel mezzo, detta *asse ottico*, che al momento indichiamo come direzione $z$. In tal caso, lo spostamento $\vec{D}$ e il campo elettrico $\vec{E}$ sono legati da $D_x = \epsilon E_x$, $D_y = \epsilon E_y$ e $D_z = \epsilon' E_z$, dove gli assi $x$, $y$ e $z$ sono mutuamente ortogonali. Di conseguenza, la velocità di fase di un'onda luminosa è anisotropa e dipende inoltre dalle direzioni di $\vec{k}$ e $\vec{D}$. Siano $n_o = c\sqrt{\mu_0\epsilon}$ e $n_e = c\sqrt{\mu_0\epsilon'}$ a rispondere alle seguenti domande: **B.1**, **B.2** e **B.3**.
 
-> **B.1** Supponiamo che il vettore d'onda $\vec{k}$ di un'onda di luce a piano monocromatico sia nel piano $xz$ in modo che $\vec{k} = k(\sin\theta, 0, \cos\theta)$. In ciascun angolo $\theta$, quali direzioni di $\vec{D}$ e $\vec{B}$ sono ammesse per l'onda luminosa? Trova tutti gli indici di rifrazione possibili ed esprimere gli indici di rifrazione in termini di $\theta$, $n_o$ e $n_e$. Trova l'angolo $\theta$ per il quale è consentito un solo valore per l'indice di rifrazione. *(1.5pt)*
+> **B.1** Si supponga che il vettore d'onda $\vec{k}$ di un'onda luminosa piana monocromatica giaccia nel piano $xz$, cosicché $\vec{k} = k(\sin\theta, 0, \cos\theta)$. A ogni angolo $\theta$, quali direzioni di $\vec{D}$ e $\vec{B}$ sono ammissibili per l'onda luminosa? Si determinino tutti gli indici di rifrazione possibili ed si esprimano gli indici di rifrazione in funzione di $\theta$, $n_o$ e $n_e$. Si determini l'angolo $\theta$ per il quale è ammesso un solo valore dell'indice di rifrazione. *(1.5pt)*
 
-> **B.2** La polarizzazione di un'onda luminosa, cioè la direzione del suo campo elettrico $\vec{E}$, può essere perpendicolare (chiamata onda ordinaria o raggio *) o parallela (chiamata onda extraordinaria o raggio **) al piano $xz$. Per ciascuna delle onde di luce che si trovano in** B.1**, specificare la sua polarizzazione come vettore unitario e indicare se si tratta di un'onda ordinaria o straordinaria. Calcolare anche $\tan\alpha$, dove $\alpha$ è l'angolo tra $\vec{E}$ e $\vec{D}$ ($\alpha$ è positivo quando si passa da $\vec{E}$ a $\vec{D}$ è nel senso orario). *(0.8pt)***
+> **B.2** La polarizzazione di un'onda luminosa, cioè la direzione del suo campo elettrico $\vec{E}$, può essere o perpendicolare (detta *onda o raggio ordinario*) o parallela (detta *onda o raggio straordinario*) al piano $xz$. Per ciascuna delle onde luminose che hai trovato in **B.1**, specifica la sua polarizzazione come vettore unitario e indica se si tratta di un'onda ordinaria o straordinaria. Calcola inoltre $\tan\alpha$, dove $\alpha$ è l'angolo tra $\vec{E}$ e $\vec{D}$ ($\alpha$ è positivo quando il passaggio da $\vec{E}$ a $\vec{D}$ avviene in senso orario). *(0.8pt)*
 
-> **B.3** Estendere i risultati di **B.1** e **B.2** al caso generale quando l'angolo tra $\vec{k}$ e la direzione positiva $z$ è ancora $\theta$, ma $\vec{k}$ non è nel piano $xz$. Trova tutti i valori possibili degli indici di rifrazione e delle polarizzazioni corrispondenti. *(0.6pt)*
+> **B.3** Estendi i risultati di **B.1** e **B.2** al caso generale in cui l'angolo tra $\vec{k}$ e la direzione positiva di $z$ è ancora $\theta$, ma $\vec{k}$ non si trova nel piano $xz$. Determina tutti i valori possibili degli indici di rifrazione e le polarizzazioni corrispondenti. *(0.6pt)*
 
-In un mezzo uniaxiale, la direzione di $\vec{k}$ di un'onda luminosa può differire dalla direzione del raggio luminoso. La velocità di fase dell'onda è ancora data da $c/n$ con $n$ essendo l'indice di rifrazione lungo $\vec{k}$, mentre la velocità del raggio è definita congiuntamente dalla direzione e dal tasso di flusso di energia.
+In un mezzo uniassico, la direzione di $\vec{k}$ di un'onda luminosa può differire dalla direzione del raggio luminoso. La velocità di fase dell'onda è comunque data da $c/n$, con $n$ che rappresenta l'indice di rifrazione lungo $\vec{k}$, mentre la velocità del raggio è definita congiuntamente dalla direzione e dal tasso di flusso di energia.
 
-> **B.4** Dopo i problemi **B.1-3**, si deve considerare un'onda luminosa con $\vec{k} = k(\sin\theta, 0, \cos\theta)$. L'angolo tra $\hat{k} \equiv \vec{k}/k$ e la direzione del raggio, $\hat{S}$, sia $\alpha_r$ ($\alpha_r$ è positivo quando si passa da $\hat{S}$ a $\hat{k}$ in senso orario). Trova tutti i valori possibili di $\tan\alpha_r$, velocità $v_r$ del raggio e $\hat{S}$. Con questi risultati, esprimere l'indice di raggi $n_s = c/v_r$ in termini di $\hat{S}$, $\hat{x}$, $\hat{z}$, $n_o$ e $n_e$. *(0.8pt)*
+> **B.4** In seguito ai problemi **B.1-3**, si consideri un'onda luminosa con $\vec{k} = k(\sin\theta, 0, \cos\theta)$. Sia $\alpha_r$ l'angolo tra $\hat{k} \equiv \vec{k}/k$ e la direzione del raggio, $\hat{S}$ ($\alpha_r$ è positivo quando il passaggio da $\hat{S}$ a $\hat{k}$ avviene in senso orario). Determinare tutti i valori possibili di $\tan\alpha_r$, della velocità $v_r$ del raggio e di $\hat{S}$. Utilizzando questi risultati, esprimere l'indice del raggio $n_s = c/v_r$ in funzione di $\hat{S}$, $\hat{x}$, $\hat{z}$, $n_o$ e $n_e$. *(0.8pt)*
 
-Si consideri la propagazione di un raggio luminoso da A a B attraverso un'interfaccia tra un mezzo isotropo, etichettato 1, e un mezzo anisotropo, etichettato 2, come mostrato nella figura. 1. L'interfaccia coincide con il piano $yz$, mentre il piano di incidenza è il piano $xz$. L' angolo di incidenza deve essere $\theta_1$. L'indice di rifrazione del mezzo 1 è $n$, mentre gli indici di rifrazione del mezzo 2 per gli assi $z_2$, $y_2$, $x_2$ sono $n_e$, $n_o$ e $n_o$, rispettivamente. Qui l'asse $y_2$ coincide con l'asse $y$. Il principio di Fermat afferma che il tempo di propagazione per il percorso che il raggio di luce va da A a B è minimo. Per la luce con polarizzazione parallela al piano $xz$ e incidente all'angolo $\theta_1$, il principio di Fermat porta alla seguente equazione:
+Si consideri la propagazione di un raggio di luce da A a B attraverso un'interfaccia tra un mezzo isotropo, etichettato 1, e un mezzo anisotropo, etichettato 2, come mostrato nella Fig. 1. L'interfaccia coincide con il piano $yz$, mentre il piano d'incidenza è il piano $xz$. Sia $\theta_1$ l'angolo d'incidenza. L'indice di rifrazione del mezzo 1 è $n$, mentre gli indici di rifrazione del mezzo 2 per gli assi $z_2$, $y_2$, $x_2$ sono rispettivamente $n_e$, $n_o$ e $n_o$. Qui l'asse $y_2$ coincide con l'asse $y$. Il principio di Fermat afferma che il tempo di propagazione lungo il percorso seguito dal raggio di luce da A a B è minimo. Per la luce con polarizzazione parallela al piano $xz$ e incidente con l'angolo $\theta_1$, il principio di Fermat conduce alla seguente equazione:
 
 $$
 \bar{A}(\tan\theta_2)^2 + \bar{B}\tan\theta_2 + \bar{C} = 0 \tag{1}
 $$
 
-> **B.5** Trova $\bar{A}$, $\bar{B}$ e $\bar{C}$ in termini di $P_1$, $P_2$, $P_3$ e $n\sin\theta_1$, dove $P_1 = n_o^2\cos^2\phi + n_e^2\sin^2\phi$, $P_2 = n_o^2\sin^2\phi + n_e^2\cos^2\phi$ e $P_3 = (n_o^2 - n_e^2)\sin\phi\cos\phi$. - Da Eq. (1) trovare le corrispondenti $\tan\theta_2$ a due orientamenti speciali: $\phi = 0$ e $\phi = \pi/2$. *(1.1pt)*
+> **B.5** Determinare $\bar{A}$, $\bar{B}$ e $\bar{C}$ in funzione di $P_1$, $P_2$, $P_3$ e $n\sin\theta_1$, dove $P_1 = n_o^2\cos^2\phi + n_e^2\sin^2\phi$, $P_2 = n_o^2\sin^2\phi + n_e^2\cos^2\phi$ e $P_3 = (n_o^2 - n_e^2)\sin\phi\cos\phi$. Dall'Eq. (1), determinare il corrispondente $\tan\theta_2$ per due orientamenti speciali: $\phi = 0$ e $\phi = \pi/2$. *(1.1pt)*
 
 <!--fig:start-->
 ![[APhO_2021_theory_Q2_p3_f1.png]]
 *Fig. 1: Propagazione della luce da A a B attraverso un'interfaccia tra un mezzo isotropo 1 e un mezzo anisotropo 2.*
 <!--fig:end-->
 
-#### Parte C. Intraposizione della luce (4,2 punti)
+#### Parte C. Intreccio della luce (4,2 punti)
 
-In un mezzo non lineare, il campo elettrico $\vec{E}$ è correlato alla polarizzazione $\vec{P}$ da $P_i = (\epsilon - \epsilon_0)E_i + \sum_j \sum_k \chi^{(2)}_{ijk} E_j E_k$. Qui $i$, $j$, $k$ possono essere ognuna delle tre componenti $x$, $y$, $z$ e $\chi^{(2)}_{ijk}$, costanti che rappresentano la sensibilità non lineare di secondo ordine del mezzo. La non scomparsa di $\chi^{(2)}_{ijk}$ implica che, mentre un'onda luminosa attraversa un mezzo non lineare, può dividersi in due onde luminose.
+In un mezzo non lineare, il campo elettrico $\vec{E}$ è legato alla polarizzazione $\vec{P}$ mediante $P_i = (\epsilon - \epsilon_0)E_i + \sum_j \sum_k \chi^{(2)}_{ijk} E_j E_k$. Qui, $i$, $j$ e $k$ possono ciascuno assumere uno qualsiasi dei tre componenti $x$, $y$, $z$, e $\chi^{(2)}_{ijk}$ sono costanti che rappresentano la suscettività non lineare di secondo ordine del mezzo. Il fatto che $\chi^{(2)}_{ijk}$ non sia nullo implica che, mentre un'onda luminosa si propaga attraverso un mezzo non lineare, essa può suddividersi in due onde luminose.
 
-Supponiamo che, poiché $\chi^{(2)}_{ijk}$ non sono tutti zero, il campo elettrico nel mezzo sia costituito da una sovrapposizione di tre onde piane di frequenze angolari $\omega$, $\omega_1$ e $\omega_2$, che si propagano con vettori d'onda $\vec{k}$, $\vec{k}_1$ e $\vec{k}_2$, rispettivamente. Supponiamo $\omega \ge \omega_2$ e $\omega_1 \ge \omega_2$.
+Si supponga che, poiché $\chi^{(2)}_{ijk}$ non sono tutti nulli, il campo elettrico nel mezzo sia costituito da una sovrapposizione di tre onde piane aventi frequenze angolari $\omega$, $\omega_1$ e $\omega_2$, che si propagano con vettori d'onda $\vec{k}$, $\vec{k}_1$ e $\vec{k}_2$, rispettivamente. Si assuma che valgano $\omega \ge \omega_2$ e $\omega_1 \ge \omega_2$.
 
-> **C.1** Trovare tutte le possibili relazioni (conosciute come * condizioni di abbinamento di fase*) tra queste frequenze angolari e vettori d'onda. Considerando la luce come composta da fotoni, quali tipi di leggi di conservazione queste condizioni implicano per i tre fotoni coinvolti? Scrivere le equazioni che esprimono queste leggi di conservazione nel caso in cui un fotone con frequenza angolare $\omega$ e vettore d'onda $\vec{k}$ si divida in due fotoni di frequenze angolari $\omega_1$ e $\omega_2$, che si propaga con vettori d'onda $\vec{k}_1$ e $\vec{k}_2$, rispettivamente. *(0.8pt)*
+> **C.1** Trova tutte le possibili relazioni (note come *condizioni di accoppiamento di fase*) tra queste frequenze angolari e questi vettori d'onda. Considerando la luce come composta da fotoni, che tipi di leggi di conservazione implicano queste condizioni per i tre fotoni coinvolti? Scrivi le equazioni che esprimono queste leggi di conservazione nel caso in cui un fotone con frequenza angolare $\omega$ e vettore d'onda $\vec{k}$ si scinda in due fotoni di frequenze angolari $\omega_1$ e $\omega_2$, che si propagano con vettori d'onda $\vec{k}_1$ e $\vec{k}_2$, rispettivamente. *(0.8pt)*
 
-> **C.2** Considera un'onda di luce in un mezzo uniaxiale. Indicare un raggio ordinario come **o** e un raggio straordinario come **e**. Esistono otto possibili modi di divisione per l'onda luminosa: $\mathbf{o} \to \mathbf{o} + \mathbf{o}$, $\mathbf{o} \to \mathbf{e} + \mathbf{o}$, $\mathbf{o} \to \mathbf{o} + \mathbf{e}$, $\mathbf{o} \to \mathbf{e} + \mathbf{e}$, $\mathbf{e} \to \mathbf{o} + \mathbf{o}$, $\mathbf{e} \to \mathbf{e} + \mathbf{o}$, $\mathbf{e} \to \mathbf{o} + \mathbf{e}$ e $\mathbf{e} \to \mathbf{e} + \mathbf{e}$. Supponiamo che gli indici di rifrazione $n_o$ e $n_e$ siano entrambe funzioni di aumento di $\omega$. Utilizzando le stesse notazioni per i vettori d'onda come nel problema **C.1** e considerando che $\vec{k}$, $\vec{k}_1$ e $\vec{k}_2$ sono collineari, indicare quale dei 8 modi di divisione non è possibile. *(0.8pt)*
+> **C.2** Si consideri un'onda luminosa in un mezzo uniaxico. Si indichi un raggio ordinario con **o** e un raggio straordinario con **e**. Esistono 8 modi possibili di sdoppiamento per l'onda luminosa: $\mathbf{o} \to \mathbf{o} + \mathbf{o}$, $\mathbf{o} \to \mathbf{e} + \mathbf{o}$, $\mathbf{o} \to \mathbf{o} + \mathbf{e}$, $\mathbf{o} \to \mathbf{e} + \mathbf{e}$, $\mathbf{e} \to \mathbf{o} + \mathbf{o}$, $\mathbf{e} \to \mathbf{e} + \mathbf{o}$, $\mathbf{e} \to \mathbf{o} + \mathbf{e}$ e $\mathbf{e} \to \mathbf{e} + \mathbf{e}$. Si supponga che gli indici di rifrazione $n_o$ e $n_e$ siano entrambi funzioni crescenti di $\omega$. Utilizzando le stesse notazioni per i vettori d'onda impiegate nel problema **C.1** e considerando il caso in cui $\vec{k}$, $\vec{k}_1$ e $\vec{k}_2$ siano collineari, si indichino quali dei 8 modi di sdoppiamento non siano possibili. *(0.8pt)*
 
-Considera un raggio **e** che viaggia lungo la direzione $z'$ con il vettore d'onda $\vec{k}$ e $\omega = \Omega_p$ in un mezzo uniaxiale con indice di rifrazione $n_e < n_o$. Supponiamo che, in una divisione collineare $\mathbf{e} \to \mathbf{e} + \mathbf{o}$, le condizioni di abbinamento di fase siano realizzate con $k_1 = K_e$, $\omega_1 = \Omega_e$, $k_2 = K_o$ e $\omega_2 = \Omega_o$. Qui i sottoscrizioni 1 e 2 si riferiscono al raggio **e** e al raggio **o**. $\vec{k}_1$, $\vec{k}_2$ e $\vec{k}$ tutti punti nella direzione $z'$. Come mostrato nella figura. 2(a), l'asse ottico (OA) del mezzo si trova nel piano $x'z'$ e fa un angolo $\theta < \pi/2$ con l'asse $z'$. Pertanto, $n_e$ è una funzione di $\omega$ e $\theta$, cioè $n_e = n_e(\omega, \theta)$. Per lo stesso raggio **e** entrante con vettore d'onda $\vec{k}$ e $\omega = \Omega_p$, supponiamo che la sua divisione non collineare in raggi $\mathbf{e} + \mathbf{o}$ faccia separare questi ultimi due raggi ma rimanga su due coni con $\omega_1 = \omega_2 = \Omega$, $k_1 = k_2$, come mostrato alla figura. 2(b). Si noti che nella divisione collineare $\Omega_e$ è già vicino a $\Omega_o$, e qui $\Omega$ è solo leggermente inferiore a $\Omega_e$. In un piano perpendicolare a $\vec{k}$, due cerchi sui coni per $\vec{k}_1$ e $\vec{k}_2$ si intersecano nei punti $a$ e $b$ con la linea $\overline{ab}$ parallela all'asse $y'$. Come mostrato nella figura. 2(a), $\vec{k}_\alpha$ ($\alpha = 1, 2$) fa un angolo $\theta_\alpha$ con l'asse ottica e ha coordinate angolari $(\psi_\alpha, \phi_\alpha)$ con $\vec{k}_{\alpha\perp}$ che è la sua proiezione nel piano $x'y'$. Ogni vettore $\vec{k}_\alpha$ si allontana solo leggermente dall'asse $z'$ in modo che $|(\Omega - \Omega_e)/\Omega_e| \ll 1$, $|\vec{k}_{\alpha\perp}|/k_\alpha \ll 1$ e $|\theta_\alpha - \theta| \ll 1$. Usando approssimazioni che concordano con la componente $z'$ di $\vec{k}_\alpha$ in termini dell'ordine $k^2_{\alpha\perp}$ e l'angolo $\theta_\alpha$ a $(\theta_\alpha - \theta)^2$, si constata che $\vec{k}_{2\perp} = (q_{x'}, q_{y'})$ deve soddisfare $M(q_{x'} + N)^2 + M q^2_{y'} = L$.
+Si consideri un raggio **e** incidente che si propaga lungo la direzione $z'$ con vettore d'onda $\vec{k}$ e $\omega = \Omega_p$ in un mezzo uniaxico avente indice di rifrazione $n_e < n_o$. Si supponga che, in una separazione collineare $\mathbf{e} \to \mathbf{e} + \mathbf{o}$, le condizioni di accoppiamento di fase siano realizzate con $k_1 = K_e$, $\omega_1 = \Omega_e$, $k_2 = K_o$ e $\omega_2 = \Omega_o$. Qui gli indici 1 e 2 si riferiscono al raggio **e** e al raggio **o**. $\vec{k}_1$, $\vec{k}_2$ e $\vec{k}$ puntano tutti nella direzione $z'$. Come mostrato in Fig. 2(a), l'asse ottico (OA) del mezzo giace nel piano $x'z'$ e forma un angolo $\theta < \pi/2$ con l'asse $z'$. Pertanto, $n_e$ è una funzione di $\omega$ e $\theta$, cioè $n_e = n_e(\omega, \theta)$. Per lo stesso raggio **e** incidente con vettore d'onda $\vec{k}$ e $\omega = \Omega_p$, si supponga che la sua separazione non collineare in raggi $\mathbf{e} + \mathbf{o}$ faccia sì che gli ultimi due raggi si separino ma rimangano su due coni con $\omega_1 = \omega_2 = \Omega$, $k_1 = k_2$, come mostrato in Fig. 2(b). Si noti che nella separazione collineare, $\Omega_e$ è già vicino a $\Omega_o$, e qui $\Omega$ è solo leggermente inferiore a $\Omega_e$. In un piano perpendicolare a $\vec{k}$, due cerchi sui coni per $\vec{k}_1$ e $\vec{k}_2$ intersecano la retta $\overline{ab}$, parallela all'asse $y'$, nei punti $a$ e $b$. Come mostrato in Fig. 2(a), $\vec{k}_\alpha$ ($\alpha = 1, 2$) forma un angolo $\theta_\alpha$ con l'asse ottico e ha coordinate angolari $(\psi_\alpha, \phi_\alpha)$, con $\vec{k}_{\alpha\perp}$ che ne è la proiezione nel piano $x'y'$. Ogni vettore $\vec{k}_\alpha$ devia dall'asse $z'$ solo di poco, cosicché $|(\Omega - \Omega_e)/\Omega_e| \ll 1$, $|\vec{k}_{\alpha\perp}|/k_\alpha \ll 1$ e $|\theta_\alpha - \theta| \ll 1$. Utilizzando approssimazioni che concordano con la componente $z'$ di $\vec{k}_\alpha$ fino ai termini dell'ordine di $k^2_{\alpha\perp}$ e con l'angolo $\theta_\alpha$ fino a $(\theta_\alpha - \theta)^2$, si trova che $\vec{k}_{2\perp} = (q_{x'}, q_{y'})$ deve soddisfare $M(q_{x'} + N)^2 + M q^2_{y'} = L$.
 
-> **C.3** Lasciate $M > 0$. Valutare $M$, $N$ e $L$ in termini di $\Omega$, $\Omega_e$, $\Omega_o$, $K_e$, $K_o$ e $N_e(\omega, \theta) = \dfrac{1}{n_e(\omega,\theta)}\dfrac{dn_e(\omega,\theta)}{d\theta}$ e le velocità di gruppo $u_o = \dfrac{d\omega_2}{dk_2}$ e $u_e = \dfrac{d\omega_1}{dk_1}$ per i raggi **o** e **e**. Calcolare l'angolo tra l'asse del cono e $z'$, nonché l'angolo del cono in termini di $L$, $M$, $N$ e $K_o$. *(1.3pt)*
+> **C.3** Sia $M > 0$. Valuta $M$, $N$ e $L$ in termini di $\Omega$, $\Omega_e$, $\Omega_o$, $K_e$, $K_o$ e $N_e(\omega, \theta) = \dfrac{1}{n_e(\omega,\theta)}\dfrac{dn_e(\omega,\theta)}{d\theta}$ e delle velocità di gruppo $u_o = \dfrac{d\omega_2}{dk_2}$ e $u_e = \dfrac{d\omega_1}{dk_1}$ per i raggi **o** ed **e**. Stima l'angolo tra l'asse del cono e $z'$, nonché l'angolo del cono in termini di $L$, $M$, $N$ e $K_o$. *(1.3pt)*
 
 <!--fig:start-->
 ![[APhO_2021_theory_Q2_p4_f1.png]]
-*Fig. 2: a) Il vettore $\vec{k}_\alpha$ ha coordinate angolari $(\psi_\alpha, \phi_\alpha)$ nel sistema di coordinate $x'y'z'$ con $\vec{k}_{\alpha\perp}$ la sua proiezione nel piano $x'y'$. Si noti che $\vec{k}_\alpha$ fa un angolo $\theta_\alpha$ con OA. b) Divisione non collineare di un raggio $\mathbf{e}$ in raggi $\mathbf{e} + \mathbf{o}$ che formano due coni. La linea $\overline{ab}$ è parallela all'asse $y'$.*
+*Fig. 2: (a) Il vettore $\vec{k}_\alpha$ ha coordinate angolari $(\psi_\alpha, \phi_\alpha)$ nel sistema di coordinate $x'y'z'$, con $\vec{k}_{\alpha\perp}$ che ne rappresenta la proiezione sul piano $x'y'$. Si noti che $\vec{k}_\alpha$ forma un angolo $\theta_\alpha$ con OA. (b) Scomposizione non collineare di un raggio $\mathbf{e}$ in raggi $\mathbf{e} + \mathbf{o}$ che formano due coni. La retta $\overline{ab}$ è parallela all'asse $y'$.*
 <!--fig:end-->
 
-Il problema **C.3** mostra che un fotone può dividersi in due fotoni che, passando attraverso i punti $a$ e $b$, sono polarizzati in direzioni perpendicolari. Questi due fotoni sono chiamati *parete di fotoni intrappolati* perché se un fotone che passa $a$ (chiamato $a$-fotone) è polarizzato in una direzione $\hat{x}'$, l'altro che passa $b$ (chiamato $b$-fotone) sarà polarizzato nella direzione $\hat{y}' \perp \hat{x}'$, e se il $a$-fotone è polarizzato in $\hat{y}'$, allora il $b$-fotone sarà polarizzato in $\hat{x}'$. Lo stato di coppia di fotoni intrecciati può essere preparato sperimentalmente. Si tratta di una sovrapposizione dei due stati alternativi di cui sopra e può essere espressa come $\frac{1}{\sqrt{2}}(|\hat{x}'_a\rangle|\hat{y}'_b\rangle + |\hat{y}'_a\rangle|\hat{x}'_b\rangle)$. Qui $|\hat{x}'_a\rangle|\hat{y}'_b\rangle$ rappresenta lo stato in cui $a$-fotone è polarizzato in direzione $\hat{x}'$ e $b$-fotone è polarizzato in direzione $\hat{y}'$; un significato simile si applica a $|\hat{y}'_a\rangle|\hat{x}'_b\rangle$. Il coefficiente $1/\sqrt{2}$ può essere considerato il prodotto delle amplitudini del campo elettrico (espresse in unità appropriate) dei fotoni $a$- e $b$. Come illustrato in Figura 1. 3, due polarizzatori lineari 1 e 2 hanno assi di trasmissione rispettivamente a angoli $\alpha$ e $\beta$ rispetto a $\hat{x}'$. Possiamo usarle per eseguire la misurazione della coincidenza sui due fotoni che passano $a$ e $b$. La probabilità di trovare contemporaneamente due fotoni che passano attraverso i polarizzatori 1 e 2 sia $P(\alpha, \beta)$. In alternativa, $P(\alpha, \beta)$ può essere considerato anche proporzionale al prodotto delle intensità (dopo le superposizioni appropriate) della luce che attraversa i due polarizzatori. Denotare $\alpha + \pi/2$ e $\beta + \pi/2$ rispettivamente con $\alpha_\perp$ e $\beta_\perp$.
+Il problema **C.3** mostra che un fotone può suddividersi in due fotoni che, passando per i punti $a$ e $b$, sono polarizzati in direzioni perpendicolari. Questi due fotoni sono chiamati *coppia di fotoni intrecciati* perché, se un fotone che passa per $a$ (chiamato fotone $a$) è polarizzato in una direzione $\hat{x}'$, l'altro fotone che passa per $b$ (chiamato fotone $b$) sarà polarizzato nella direzione $\hat{y}' \perp \hat{x}'$; e se il fotone $a$ è polarizzato in $\hat{y}'$, allora il fotone $b$ sarà polarizzato in $\hat{x}'$. Lo stato della coppia di fotoni intrecciati può essere preparato sperimentalmente. Esso è una sovrapposizione dei due stati alternativi sopra indicati e può essere espresso come $\frac{1}{\sqrt{2}}(|\hat{x}'_a\rangle|\hat{y}'_b\rangle + |\hat{y}'_a\rangle|\hat{x}'_b\rangle)$. Qui $|\hat{x}'_a\rangle|\hat{y}'_b\rangle$ rappresenta lo stato in cui il fotone $a$ è polarizzato nella direzione $\hat{x}'$ e il fotone $b$ è polarizzato nella direzione $\hat{y}'$; un significato analogo vale per $|\hat{y}'_a\rangle|\hat{x}'_b\rangle$. Il coefficiente $1/\sqrt{2}$ può essere considerato come il prodotto delle ampiezze del campo elettrico (espresse in unità appropriate) dei fotoni $a$ e $b$. Come illustrato nella Fig. 3, due polarizzatori lineari 1 e 2 hanno assi di trasmissione inclinati rispettivamente di $\alpha$ e $\beta$ rispetto a $\hat{x}'$. Possiamo usarli per effettuare una misurazione di coincidenza sui due fotoni che passano per $a$ e $b$. Sia $P(\alpha, \beta)$ la probabilità di trovare simultaneamente due fotoni che passano attraverso i polarizzatori 1 e 2. In alternativa, $P(\alpha, \beta)$ può anche essere considerato proporzionale al prodotto delle intensità (dopo opportune sovrapposizioni) della luce che passa attraverso i due polarizzatori. Si indichino $\alpha + \pi/2$ e $\beta + \pi/2$ rispettivamente con $\alpha_\perp$ e $\beta_\perp$.
 
 <!--fig:start-->
 ![[APhO_2021_theory_Q2_p4_f2.png]]
-*Fig. 3: Due polarizzatori lineari 1 e 2 per la misurazione della coincidenza dei fotoni che passano $a$ e $b$.*
+*Fig. 3: Due polarizzatori lineari 1 e 2 per la misurazione di coincidenza dei fotoni che passano per $a$ e $b$.*
 <!--fig:end-->
 
-> **C.4** Considera il campo elettrico totale proiettato dai polarizzatori lineari. Trova le probabilità $P(\alpha, \beta)$, $P(\alpha, \beta_\perp)$, $P(\alpha_\perp, \beta)$ e $P(\alpha_\perp, \beta_\perp)$. *(0.8pt)*
+> **C.4** Si consideri il campo elettrico totale proiettato dai polarizzatori lineari. Si determinino le probabilità $P(\alpha, \beta)$, $P(\alpha, \beta_\perp)$, $P(\alpha_\perp, \beta)$ e $P(\alpha_\perp, \beta_\perp)$. *(0.8pt)*
 
-> **C.5** Assegna $\sigma_a = 1$ quando il polarizzatore 1 con angolo $\alpha$ trova un $a$-fotone e $\sigma_a = -1$ quando il polarizzatore 1 con angolo $\alpha_\perp$ trova un $a$-fotone. Allo stesso modo, $\sigma_\beta = 1$ o $-1$ viene assegnato quando il polarizzatore 2 con angolo $\beta$ o $\beta_\perp$ trova un fotone $b$. Se $E(\alpha, \beta)$ indica la media di $\sigma_a\sigma_b$, la quantità $S = |E(\alpha, \beta) - E(\alpha, \beta')| + |E(\alpha', \beta) + E(\alpha', \beta')|$ ha un significato importante. Per le teorie classiche della luce, $S \le 2$. Questa è una variante della disuguaglianza di Bell (la disuguaglianza Clauser-Horne-Shimony-Holt). Trova l'espressione di $S$ e valuta $S$ per il caso $\alpha = \dfrac{\pi}{4}$, $\alpha' = 0$, $\beta = -\dfrac{\pi}{8}$, $\beta' = \dfrac{\pi}{8}$. Indicare se $S$ è coerente con le teorie classiche. *(0.5pt)*
+> **C.5** Assegna $\sigma_a = 1$ quando il polarizzatore 1 con angolo $\alpha$ rileva un fotone $a$, e assegna $\sigma_a = -1$ quando il polarizzatore 1 con angolo $\alpha_\perp$ rileva un fotone $a$. Analogamente, si assegna $\sigma_\beta = 1$ o $-1$ quando il polarizzatore 2 con angolo $\beta$ o $\beta_\perp$ rileva un fotone $b$. Se $E(\alpha, \beta)$ denota la media di $\sigma_a\sigma_b$, la grandezza $S = |E(\alpha, \beta) - E(\alpha, \beta')| + |E(\alpha', \beta) + E(\alpha', \beta')|$ ha un significato importante. Per le teorie classiche della luce, $S \le 2$. Questa è una forma variante della disuguaglianza di Bell (la disuguaglianza di Clauser-Horne-Shimony-Holt). Trova l'espressione di $S$ e valuta $S$ per il caso $\alpha = \dfrac{\pi}{4}$, $\alpha' = 0$, $\beta = -\dfrac{\pi}{8}$, $\beta' = \dfrac{\pi}{8}$. Indica se $S$ è coerente con le teorie classiche. *(0.5pt)*
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/16-xyzJaTiJkXiW_uReEqSmJwF2_a4gqQ/view)
 
@@ -419,7 +419,7 @@ Il problema **C.3** mostra che un fotone può dividersi in due fotoni che, passa
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="APhO 2021 — Teorica — Quesito 3" data-tags="kg/prova,paese/Asia,comp/APhO,topic/magnetism,argomento/elettromagnetismo,difficolta/5,multidisciplina/multi,object/magnetic-dipole,object/magnet"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="APhO 2021 — Teorica — Quesito 3" data-tags="kg/prova,paese/Asia,comp/APhO,topic/magnetism,argomento/elettromagnetismo,difficolta/5,multidisciplina/multi,object/magnetic-dipole,object/magnet,topic/electromagnetism,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 

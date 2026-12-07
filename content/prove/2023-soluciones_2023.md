@@ -10,6 +10,10 @@ pdf: gare di altri paesi/Spagna/Samanca-locali/2023 Soluciones_2023.pdf
 cluster: Ottica
 n_problemi: '3'
 tags:
+  - topic/newtonian-mechanics
+  - topic/fluid-mechanics
+  - topic/gravitation
+  - topic/oscillations-e-waves
   - kg/prova
   - anno/2023
   - paese/Spagna

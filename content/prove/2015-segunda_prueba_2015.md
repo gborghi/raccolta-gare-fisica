@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2015 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,object/cylinder"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2015 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,object/cylinder,topic/geometric-optics,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -70,17 +70,17 @@ e) Haz una estimación de la incertidumbre de $n$.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema sperimentale. Legge di Snell.
+**Problema sperimentale. Legge di Snell.**
 
-Quando un'onda piatta che si diffonde attraverso un mezzo materiale incide sulla superficie piatta di un altro mezzo diverso, l'esperienza indica che appare un'onda trasmessa al secondo mezzo e un'altra che ritorna verso il primo. Queste onde ricevono i nomi di refratta e riflessa, rispettivamente. Si trova sperimentalmente che l'onda riflessa si diffonde in una direzione simmetrica a quella di incidenza rispetto alla normale (vedere la Figura 1. 1). La direzione di diffusione dell'onda refratta soddisfa la nota legge di Snell:
+Quando un'onda piana che si propaga in un mezzo materiale incide sulla superficie piana di un altro mezzo diverso, l'esperienza mostra che si forma un'onda trasmessa nel secondo mezzo e un'altra che ritorna verso il primo. Queste onde sono denominate rispettivamente onda rifratta e onda riflessa. Sperimentalmente si osserva che l'onda riflessa si propaga in una direzione simmetrica rispetto alla direzione di incidenza rispetto alla normale (vedi Fig. 1). La direzione di propagazione dell'onda rifratta soddisfa la nota legge di Snell:
 
 $$n_1 \sin\theta_i = n_2 \sin\theta_r \quad (1)$$
 
-In questa espressione, $\theta_i$ e $\theta_r$ sono rispettivamente gli angoli di incidenza e di refraczione, e le costanti addimensionali $n_1$ e $n_2$ sono gli indici di refraczione dei due media. L'indice di refraczione $n$ è una proprietà intrinseca di ogni materiale e caratterizza la velocità con cui la luce si diffonde in tale materiale. In particolare, $n = c/v$, dove $v$ e $c$ sono le velocità di luce in quel materiale e nel vuoto, rispettivamente.
+In questa espressione, $\theta_i$ e $\theta_r$ sono rispettivamente l'angolo di incidenza e l'angolo di rifrazione, e le costanti adimensionali $n_1$ e $n_2$ sono gli indici di rifrazione dei due mezzi. L'indice di rifrazione $n$ è una proprietà intrinseca di ciascun materiale e caratterizza la velocità con cui la luce si propaga in tale materiale. In particolare, $n = c/v$, dove $v$ e $c$ sono rispettivamente le velocità della luce in quel materiale e nel vuoto.
 
-Per determinare sperimentalmente l'indice di refraczione di un materiale trasparente si può utilizzare l'assemblaggio schematizzato in Fig. 2: un stretto raggio di luce laser incide sul centro della faccia piana di un semicilindro di tale materiale, che è appoggiato sul centro di una piattaforma circolare rotante e graduata (goniometro; strumento di misura degli angoli). Osservando la traccia del raggio laser prima e dopo la rifrazione sul lato piatto si possono misurare gli angoli di incidenza e di rifrazione. - La Fig. 3 mostra una fotografia di un'installazione reale di questo tipo, con cui sono state misurate le angolazioni della Tabella I.
+Per determinare sperimentalmente l'indice di rifrazione di un materiale trasparente si può utilizzare la disposizione schematizzata nella Fig. 2: un fascio stretto di luce laser incide sul centro della faccia piana di un semicilindro di tale materiale, il quale poggia sul centro di una piattaforma circolare girevole e graduata (goniometro; strumento per la misura degli angoli). Osservando la traccia del fascio laser prima e dopo la rifrazione sulla faccia piana, si possono misurare gli angoli di incidenza e di rifrazione. Nella Fig. 3 è mostrata una fotografia di una disposizione reale di questo tipo, con la quale sono stati misurati gli angoli riportati nella Tabella I.
 
-**Table I**
+**Tabella I**
 
 | $\theta_i$ (°) | $\theta_r$ (°) |
 |:-:|:-:|
@@ -93,23 +93,23 @@ Per determinare sperimentalmente l'indice di refraczione di un materiale traspar
 | 70 | 38 |
 | 80 | 41 |
 
-a) Spiega perché si utilizza un semicilindro e non un pezzo con una geometria diversa.
+a) Spiega perché si utilizza un semicilindro e non un pezzo con un'altra geometria.
 
-b) Rappresenta graficamente su carta millimetrica gli otto pari di valori $(x, y) = (\sin\theta_i,\, \sin\theta_r)$.
+b) Rappresenta graficamente sul foglio millimetrato le otto coppie di valori $(x, y) = (\sin\theta_i,\, \sin\theta_r)$.
 
-c) Aggiusta una linea retta a questi punti sperimentali.
+c) Adatta una linea retta a questi punti sperimentali.
 
-d) A partire da questo regolazione, determina l'indice di refraczione della parte, $n$. Considera che l'indice di refraczione dell'aria sia praticamente uguale a quello del vuoto.
+d) A partire da questa regolazione, determina l'indice di rifrazione del pezzo, $n$. Considera che l'indice di rifrazione dell'aria è praticamente uguale a quello del vuoto.
 
-e) Estimare l'incertezza di $n$.
+e) Fai una stima dell'incertezza di $n$.
 
 <!--fig:start-->
 ![[_attachments/2015 segunda_prueba_2015/2015 segunda_prueba_2015_p2_f1.png]]
-*Fig. 1: diagramma di riflessione e refrazione*
+*Fig. 1: diagramma di riflessione e rifrazione*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2015 segunda_prueba_2015/2015 segunda_prueba_2015_p2_f2.png]]
-*Fig. 2 e 3: setup di goniometro semicilindro*
+*Figg. 2 e 3: configurazione del goniometro a semicilindro*
 <!--fig:end-->
 
 **Topic:** [[Geometric Optics]], [[Wave Optics]]
@@ -120,15 +120,15 @@ e) Estimare l'incertezza di $n$.
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Experimental Problem. Snell's Law.**
+Experimental problem. Snell's law.
 
-When a plane wave propagating through a material medium strikes the flat surface of another different medium, experimental observation shows that a transmitted wave appears in the second medium and a reflected wave returns toward the first. These waves are called refracted and reflected, respectively. Experimentally it is found that the reflected wave propagates in a direction symmetric to that of incidence with respect to the normal (see Figure 1). The propagation direction of the refracted wave obeys the well-known Snell's Law:
+When a plane wave propagating through a material medium strikes the flat surface of another, different medium, experience shows that a wave is transmitted into the second medium and another wave returns toward the first medium. These waves are called the refracted wave and the reflected wave, respectively. Experimentally, it is found that the reflected wave propagates in a direction symmetric to the direction of incidence with respect to the normal (see Fig. 1). The direction of propagation of the refracted wave obeys the well-known Snell's Law:
 
 $$n_1 \sin\theta_i = n_2 \sin\theta_r \quad (1)$$
 
-In this expression, $\theta_i$ and $\theta_r$ are the angles of incidence and refraction, respectively, and the dimensionless constants $n_1$ and $n_2$ are the refractive indices of the two media. The refractive index $n$ is an intrinsic property of each material and characterizes the speed at which light propagates in that material. Specifically, $n = c/v$, where $v$ and $c$ are the speeds of light in that material and in vacuum, respectively.
+In this expression, $\theta_i$ and $\theta_r$ are the angle of incidence and the angle of refraction, respectively, and the dimensionless constants $n_1$ and $n_2$ are the refractive indices of the two media. The refractive index $n$ is an intrinsic property of each material and characterizes the speed at which light propagates in that material. Specifically, $n = c/v$, where $v$ and $c$ are the speeds of light in that material and in a vacuum, respectively.
 
-To experimentally determine the refractive index of a transparent material, the setup illustrated in Fig. 2 may be used: a narrow laser beam strikes the center of the flat face of a semicylindrical piece made from that material, which is placed on the center of a circular, rotatable and graduated platform (goniometer; an instrument for measuring angles). By observing the laser beam trace before and after refraction at the flat face, the incident and refracted angles can be measured. Figure 3 shows a photograph of an actual setup of this type, from which the angles in Table I were measured.
+To determine experimentally the refractive index of a transparent material, the setup sketched in Fig. 2 can be used: a narrow laser beam strikes the center of the flat face of a semicylinder made of that material; the semicylinder rests on the center of a circular, rotatable, graduated platform (goniometer; an angle-measuring instrument). By observing the path of the laser beam before and after refraction at the flat face, the angles of incidence and refraction can be measured. Fig. 3 shows a photograph of an actual setup of this type, using which the angles in Table I were measured.
 
 **Table I**
 
@@ -143,15 +143,15 @@ To experimentally determine the refractive index of a transparent material, the 
 | 70 | 38 |
 | 80 | 41 |
 
-a) Explain why a semicylinder is used, and not a piece with another geometry.
+a) Explain why a half-cylinder is used rather than a part with a different geometry.
 
-b) Plot graphically on millimeter paper the eight pairs of values $(x, y) = (\sin\theta_i,\, \sin\theta_r)$.
+b) Graphically represent the eight pairs of values $(x, y) = (\sin\theta_i,\, \sin\theta_r)$ on the graph paper.
 
 c) Fit a straight line to these experimental points.
 
-d) From this fit, determine the refractive index of the piece, $n$. Assume that the refractive index of air is practically equal to that of vacuum.
+d) Starting from this adjustment, determine the refractive index of the part, $n$. Assume that the refractive index of air is practically equal to that of a vacuum.
 
-e) Estimate the uncertainty in $n$.
+e) Estimate the uncertainty of $n$.
 
 <!--fig:start-->
 ![[_attachments/2015 segunda_prueba_2015/2015 segunda_prueba_2015_p2_f1.png]]
@@ -161,3 +161,9 @@ e) Estimate the uncertainty in $n$.
 ![[_attachments/2015 segunda_prueba_2015/2015 segunda_prueba_2015_p2_f2.png]]
 *Fig. 2 and 3: semicylinder goniometer setup*
 <!--fig:end-->
+
+**Topic:** [[Geometric Optics]], [[Wave Optics]]
+**Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Graph Linearization (metodo)|Graph Linearization]], [[Error Propagation (metodo)|Error Propagation]]
+**Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Error Propagation (competenza)|Error Propagation]]
+**Objects:** [[Cylinder (object)|Cylinder]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1LGdCbvpKVmBB08BIfBTG1Ovz7ho8qxkB/view)

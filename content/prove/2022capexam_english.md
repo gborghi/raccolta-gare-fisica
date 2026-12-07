@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="CAP 2022 — Quesito 1" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/projectile,object/block"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="CAP 2022 — Quesito 1" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/projectile,object/block,topic/conservation-of-momentum,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -50,10 +50,11 @@ Un proiettile colpisce un blocco in movimento di legno, che è stato gettato in 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Projectile (object)|Projectile]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1JA1NP33qXJlrYjnt12Wf99yRejvd1hTQ/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZYFI2UmBmUl3OFG2rq8k7npLuiNLVTdl/view)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="CAP 2022 — Quesito 2" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/rope-string"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="CAP 2022 — Quesito 2" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/rope-string,topic/conservation-of-momentum,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -70,7 +71,7 @@ Tom is riding a hot air balloon by himself. There is a rope ladder hanging from 
 **Topic:** [[Conservation of Momentum]], [[Newtonian Mechanics]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1JA1NP33qXJlrYjnt12Wf99yRejvd1hTQ/view)
 **Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZYFI2UmBmUl3OFG2rq8k7npLuiNLVTdl/view)
 
@@ -88,12 +89,13 @@ Tom sta guidando da solo un pallone ad aria calda. C'è una scala a corda appesa
 **Topic:** [[Conservation of Momentum]], [[Newtonian Mechanics]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1JA1NP33qXJlrYjnt12Wf99yRejvd1hTQ/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZYFI2UmBmUl3OFG2rq8k7npLuiNLVTdl/view)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="CAP 2022 — Quesito 3" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/ball"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="CAP 2022 — Quesito 3" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/ball,topic/conservation-of-momentum,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -134,10 +136,11 @@ Ann e Betty sono buone a lanciare e catturare palle. Possono sempre lanciare una
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1JA1NP33qXJlrYjnt12Wf99yRejvd1hTQ/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZYFI2UmBmUl3OFG2rq8k7npLuiNLVTdl/view)
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="CAP 2022 — Quesito 4" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="CAP 2022 — Quesito 4" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -174,10 +177,11 @@ Due oggetti si trovano a riposo su una superficie piatta e liscia. Supponiamo ch
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1JA1NP33qXJlrYjnt12Wf99yRejvd1hTQ/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZYFI2UmBmUl3OFG2rq8k7npLuiNLVTdl/view)
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="CAP 2022 — Quesito 5" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/satellite,object/planet"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="CAP 2022 — Quesito 5" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/satellite,object/planet,topic/gravitation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -212,10 +216,11 @@ La resistenza dell'aria colpisce un satellite che orbita la Terra in un'orbita q
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Satellite (object)|Satellite]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1JA1NP33qXJlrYjnt12Wf99yRejvd1hTQ/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZYFI2UmBmUl3OFG2rq8k7npLuiNLVTdl/view)
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="CAP 2022 — Quesito 6" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/rod,object/wire"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="CAP 2022 — Quesito 6" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/rod,object/wire,topic/electromagnetic-induction"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -260,10 +265,11 @@ Una barra di metallo di lunghezza $L$ è inclinata sulle rotaie in un campo magn
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rod (object)|Rod]], [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1JA1NP33qXJlrYjnt12Wf99yRejvd1hTQ/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZYFI2UmBmUl3OFG2rq8k7npLuiNLVTdl/view)
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="CAP 2022 — Quesito 7" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="CAP 2022 — Quesito 7" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -308,10 +314,11 @@ Il grafico seguente mostra i fronti d'onda di un'onda a piana con frequenza $3\,
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1JA1NP33qXJlrYjnt12Wf99yRejvd1hTQ/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZYFI2UmBmUl3OFG2rq8k7npLuiNLVTdl/view)
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="CAP 2022 — Quesito 8" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/wire,object/electron"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="CAP 2022 — Quesito 8" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/wire,object/electron,topic/circuits,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -348,10 +355,11 @@ Un filo uniforme di superficie trasversale $1\,\text{mm}^2$ ha una resistenza $3
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** [[Wire (object)|Wire]], [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1JA1NP33qXJlrYjnt12Wf99yRejvd1hTQ/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZYFI2UmBmUl3OFG2rq8k7npLuiNLVTdl/view)
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="CAP 2022 — Quesito 9" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/ball"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="CAP 2022 — Quesito 9" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/ball,topic/newtonian-mechanics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -388,10 +396,11 @@ Due palle di metallo dello stesso diametro ma di massa diversa vengono lanciate 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1JA1NP33qXJlrYjnt12Wf99yRejvd1hTQ/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZYFI2UmBmUl3OFG2rq8k7npLuiNLVTdl/view)
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="CAP 2022 — Quesito 10" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="CAP 2022 — Quesito 10" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -428,10 +437,11 @@ Nessuno può scendere in bici sulla collina a velocità costante senza frenare.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1JA1NP33qXJlrYjnt12Wf99yRejvd1hTQ/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZYFI2UmBmUl3OFG2rq8k7npLuiNLVTdl/view)
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="CAP 2022 — Quesito 11" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/bubble,object/pipe-tube"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="CAP 2022 — Quesito 11" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/bubble,object/pipe-tube,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -448,7 +458,7 @@ A level (a device for establishing a horizontal plane, which consists of a small
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Bubble (object)|Bubble]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Bubble (object)|Bubble]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1JA1NP33qXJlrYjnt12Wf99yRejvd1hTQ/view)
 **Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZYFI2UmBmUl3OFG2rq8k7npLuiNLVTdl/view)
 
@@ -466,12 +476,13 @@ Un livello (un dispositivo per stabilire un piano orizzontale, costituito da un 
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Bubble (object)|Bubble]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Bubble (object)|Bubble]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1JA1NP33qXJlrYjnt12Wf99yRejvd1hTQ/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZYFI2UmBmUl3OFG2rq8k7npLuiNLVTdl/view)
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="CAP 2022 — Quesito 12" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/cylinder"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="CAP 2022 — Quesito 12" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/cylinder,topic/newtonian-mechanics,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -516,10 +527,11 @@ La gente stava guardando un film che mostrava una macchina che guidava dentro un
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1JA1NP33qXJlrYjnt12Wf99yRejvd1hTQ/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZYFI2UmBmUl3OFG2rq8k7npLuiNLVTdl/view)
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="CAP 2022 — Quesito 13" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="CAP 2022 — Quesito 13" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -566,10 +578,11 @@ Un subacqueo illumina un fascio di luce da un laser a $80^\circ$ sulla superfici
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1JA1NP33qXJlrYjnt12Wf99yRejvd1hTQ/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZYFI2UmBmUl3OFG2rq8k7npLuiNLVTdl/view)
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="CAP 2022 — Quesito 14" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="CAP 2022 — Quesito 14" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -616,10 +629,11 @@ Se egli dirige il fascio (dalla domanda precedente) a $20^\circ$ verso la superf
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1JA1NP33qXJlrYjnt12Wf99yRejvd1hTQ/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZYFI2UmBmUl3OFG2rq8k7npLuiNLVTdl/view)
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="CAP 2022 — Quesito 15" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="CAP 2022 — Quesito 15" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -656,10 +670,11 @@ Stiamo usando raggi X (lunghezza d'onda dell'ordine di $0.1\,\text{nm}$) per mis
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1JA1NP33qXJlrYjnt12Wf99yRejvd1hTQ/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZYFI2UmBmUl3OFG2rq8k7npLuiNLVTdl/view)
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="CAP 2022 — Quesito 16" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/resistor"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="CAP 2022 — Quesito 16" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/resistor,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -706,10 +721,11 @@ Qual è la tensione del resistore $R_1$ nel circuito di seguito?
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1JA1NP33qXJlrYjnt12Wf99yRejvd1hTQ/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZYFI2UmBmUl3OFG2rq8k7npLuiNLVTdl/view)
 
 
 
-<span class="atom-split" id="q17" data-atom="q17" data-title="CAP 2022 — Quesito 17" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica"></span>
+<span class="atom-split" id="q17" data-atom="q17" data-title="CAP 2022 — Quesito 17" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -744,10 +760,11 @@ Un bambino seduto su un materasso gonfiabile in una piscina aveva con sé un pes
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1JA1NP33qXJlrYjnt12Wf99yRejvd1hTQ/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZYFI2UmBmUl3OFG2rq8k7npLuiNLVTdl/view)
 
 
 
-<span class="atom-split" id="q18" data-atom="q18" data-title="CAP 2022 — Quesito 18" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica"></span>
+<span class="atom-split" id="q18" data-atom="q18" data-title="CAP 2022 — Quesito 18" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,topic/wave-optics,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -794,10 +811,11 @@ Un polarizzatore è un dispositivo che permette alla componente di luce parallel
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1JA1NP33qXJlrYjnt12Wf99yRejvd1hTQ/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZYFI2UmBmUl3OFG2rq8k7npLuiNLVTdl/view)
 
 
 
-<span class="atom-split" id="q19" data-atom="q19" data-title="CAP 2022 — Quesito 19" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica"></span>
+<span class="atom-split" id="q19" data-atom="q19" data-title="CAP 2022 — Quesito 19" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,topic/special-relativity"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -844,10 +862,11 @@ La figura seguente mostra due navi spaziali rettangolari, una in riposo e l'altr
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1JA1NP33qXJlrYjnt12Wf99yRejvd1hTQ/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZYFI2UmBmUl3OFG2rq8k7npLuiNLVTdl/view)
 
 
 
-<span class="atom-split" id="q20" data-atom="q20" data-title="CAP 2022 — Quesito 20" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica"></span>
+<span class="atom-split" id="q20" data-atom="q20" data-title="CAP 2022 — Quesito 20" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -884,10 +903,11 @@ Un'auto ha un'accelerazione massima di $a$ e una decelerazione massima di $-a$. 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1JA1NP33qXJlrYjnt12Wf99yRejvd1hTQ/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZYFI2UmBmUl3OFG2rq8k7npLuiNLVTdl/view)
 
 
 
-<span class="atom-split" id="q21" data-atom="q21" data-title="CAP 2022 — Quesito 21" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/spring"></span>
+<span class="atom-split" id="q21" data-atom="q21" data-title="CAP 2022 — Quesito 21" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/spring,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -924,10 +944,11 @@ Una molla uniforme è fissata ad una estremità. Un'altra estremità è collegat
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1JA1NP33qXJlrYjnt12Wf99yRejvd1hTQ/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZYFI2UmBmUl3OFG2rq8k7npLuiNLVTdl/view)
 
 
 
-<span class="atom-split" id="q22" data-atom="q22" data-title="CAP 2022 — Quesito 22" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica"></span>
+<span class="atom-split" id="q22" data-atom="q22" data-title="CAP 2022 — Quesito 22" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,topic/newtonian-mechanics,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -964,10 +985,11 @@ Una macchina percorre una strada circolare su terreno piatto con velocità costa
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1JA1NP33qXJlrYjnt12Wf99yRejvd1hTQ/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZYFI2UmBmUl3OFG2rq8k7npLuiNLVTdl/view)
 
 
 
-<span class="atom-split" id="q23" data-atom="q23" data-title="CAP 2022 — Quesito 23" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica"></span>
+<span class="atom-split" id="q23" data-atom="q23" data-title="CAP 2022 — Quesito 23" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,topic/special-relativity,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1004,10 +1026,11 @@ Qual è la velocità di una particella osservata con un momento di $5\,\text{MeV
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1JA1NP33qXJlrYjnt12Wf99yRejvd1hTQ/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZYFI2UmBmUl3OFG2rq8k7npLuiNLVTdl/view)
 
 
 
-<span class="atom-split" id="q24" data-atom="q24" data-title="CAP 2022 — Quesito 24" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/lens"></span>
+<span class="atom-split" id="q24" data-atom="q24" data-title="CAP 2022 — Quesito 24" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/lens,topic/thermodynamics,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1044,10 +1067,11 @@ Cherie sta facendo un esperimento, deve riscaldare un piccolo campione a $700\,\
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1JA1NP33qXJlrYjnt12Wf99yRejvd1hTQ/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZYFI2UmBmUl3OFG2rq8k7npLuiNLVTdl/view)
 
 
 
-<span class="atom-split" id="q25" data-atom="q25" data-title="CAP 2022 — Quesito 25" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/wire,object/ball"></span>
+<span class="atom-split" id="q25" data-atom="q25" data-title="CAP 2022 — Quesito 25" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/wire,object/ball,topic/newtonian-mechanics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1080,7 +1104,7 @@ A bead slides on a wire with the shape of a helix as shown above, whose symmetry
 
 <div class="qlang-split" data-lang="it"></div>
 
-Una perla scivola su un filo con forma di elica come mostrato sopra, il cui asse di simmetria è orientato verticalmente. Quale grafico a destra rappresenta meglio l'accelerazione della perla in funzione del tempo?
+Una perla scorre su un filo a forma di elica, come mostrato sopra, il cui asse di simmetria è orientato verticalmente. Quale dei grafici a destra rappresenta meglio l'accelerazione della perla in funzione del tempo?
 
 - **A.** [grafico a]
 - **B.** [grafico b]
@@ -1090,11 +1114,11 @@ Una perla scivola su un filo con forma di elica come mostrato sopra, il cui asse
 
 <!--fig:start-->
 ![[_attachments/2022CAPexam_English/2022CAPexam_English_p7_f9.png]]
-*Perla su filo di elice verticale*
+*Perla sul filo elicoidale verticale*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2022CAPexam_English/2022CAPexam_English_p7_f10.png]]
-*Cinque opzioni di grafico di accelerazione contro tempo ae*
+*Cinque opzioni a–e per i grafici accelerazione-tempo*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]], [[Oscillations & Waves]]
@@ -1102,10 +1126,11 @@ Una perla scivola su un filo con forma di elica come mostrato sopra, il cui asse
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Wire (object)|Wire]], [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1JA1NP33qXJlrYjnt12Wf99yRejvd1hTQ/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZYFI2UmBmUl3OFG2rq8k7npLuiNLVTdl/view)
 
 
 
-<span class="atom-split" id="q26" data-atom="q26" data-title="CAP 2022 — Quesito 26" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/projectile,object/planet,object/star"></span>
+<span class="atom-split" id="q26" data-atom="q26" data-title="CAP 2022 — Quesito 26" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/projectile,object/planet,object/star,topic/gravitation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1148,7 +1173,7 @@ Infine, calcolare i valori di $v_1$, $v_2$ e $v_3$ utilizzando i valori della pa
 
 
 
-<span class="atom-split" id="q27" data-atom="q27" data-title="CAP 2022 — Quesito 27" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica"></span>
+<span class="atom-split" id="q27" data-atom="q27" data-title="CAP 2022 — Quesito 27" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,topic/oscillations-e-waves,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1183,10 +1208,11 @@ Un raggio molto stretto di suono proveniente da un altoparlante direzionale è s
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1JA1NP33qXJlrYjnt12Wf99yRejvd1hTQ/view)
+**Risposta:** **1500 m/s**
 
 
 
-<span class="atom-split" id="q28" data-atom="q28" data-title="CAP 2022 — Quesito 28" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/nucleus"></span>
+<span class="atom-split" id="q28" data-atom="q28" data-title="CAP 2022 — Quesito 28" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/nucleus,topic/nuclear-e-particle-physics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 

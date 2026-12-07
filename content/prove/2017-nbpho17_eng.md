@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Nordic-Baltic 2017 — Quesito 1" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Nordic-Baltic 2017 — Quesito 1" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -52,27 +52,13 @@ horizon from which this reflection can be seen?
 
 <div class="qlang-split" data-lang="it"></div>
 
-1. DRAGON (5 punti)  Aigar Vaigu. Ecco qua.
-è una foto di un drago sotto l'acqua (ci è un
-foto più grandi su un foglio separato). La lunghezza di
-il drago è $l = 8\ \text{cm}$ e la sua altezza è $h = 3\ \text{cm}$.
-Il diametro della parte inferiore della ciotola è $d = 10\ \text{cm}$ e l'angolo tra la tavola e la tavola
-lato della ciotola è $\alpha = 60^\circ$. L'indice di rifrazione dell'acqua è $n = 1.33$. La foto è stata
-presa in modo che la fotocamera puntasse direttamente
-lungo la superficie dell'acqua. Nelle seguenti domande l'angolo tra l'orizzonte quando si guarda a un punto dell'immagine del drago è
-definito come angolo tra la superficie orizzontale dell'acqua (o qualsiasi altra superficie orizzontale) e
-la linea retta dall'occhio a quel punto su
-l'immagine.
-i) (2 punti) Qual è l'angolo più grande sotto il
-orizzonte da cui il riflesso del drago
-dalla superficie dell'acqua si può vedere?
-(ii) (3 punti) Qual è l'angolo più alto sopra il
-l'orizzonte da cui si può vedere questo riflesso?
+1. DRAGO (5 punti) — Aigar Vaigu. Qui
+È una foto di un drago sott'acqua (c'è una foto più grande su un foglio separato). La lunghezza del drago è $l = 8\ \text{cm}$ e la sua altezza è $h = 3\ \text{cm}$. Il diametro del fondo della ciotola è $d = 10\ \text{cm}$ e l'angolo tra il tavolo e il lato della ciotola è $\alpha = 60^\circ$. L'indice di rifrazione dell'acqua è $n = 1.33$. La foto è stata scattata con la fotocamera puntata direttamente lungo la superficie dell'acqua. Nelle domande seguenti, l'angolo rispetto all'orizzonte quando si guarda un certo punto sull'immagine del drago è definito come l'angolo tra la superficie orizzontale dell'acqua (o qualsiasi altra superficie orizzontale) e la retta che va dall'occhio a quel punto sull'immagine. i) (2 punti) Qual è il più grande angolo al di sotto dell'orizzonte da cui si può vedere il riflesso del drago sulla superficie dell'acqua? ii) (3 punti) Qual è il più alto angolo al di sopra dell'orizzonte da cui si può vedere questo riflesso?
 
 
 <!--fig:start-->
 ![[_attachments/2017 NBPhO17_eng/2017 NBPhO17_eng_p1_f1.png]]
-Foto drago sott'acqua a Ciotola
+*Foto di un drago sott'acqua in una ciotola*
 <!--fig:end-->
 
 **Topic:** [[Geometric Optics]]
@@ -80,10 +66,11 @@ Foto drago sott'acqua a Ciotola
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1Tsq8RfQvzVaZml7jiODl5R9aPRcE8fjF/view)
+**Risposta:** **i) circa 45.0° sotto l'orizzonte · ii) α ≈ 10.2°**
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Nordic-Baltic 2017 — Quesito 2" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,object/planet,object/star"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Nordic-Baltic 2017 — Quesito 2" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,object/planet,object/star,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -113,29 +100,19 @@ comet’s distance to the Sun be less that $R_0$?
 
 <div class="qlang-split" data-lang="it"></div>
 
-2. COMET (8 punti)  Jaan Kalda. A
-L'orbita della cometa interseca l'orbita della Terra (che
-può essere presumita essere circolare di raggio $R_0 = 1.5\times10^8$ km) ad un angolo $\alpha = 45^\circ$. Le comete
-e le orbite della Terra si trovano sullo stesso piano.
-i) (3 punti) Trova la distanza $R_\text{min}$ delle comete
-perielio $P$ dal Sole (cioè
-il suo più breve
-Distanza).
-Distanza $R_\text{max}$ delle comete
-Afilione $A$ dal Sole (cioè La distanza più lunga) può essere presumita essere molto più grande di
-$R_0$.
-ii) (5 punti) Per quanti giorni $t$
-La distanza della cometa al Sole è inferiore a $R_0$?
+2. COMET (8 punti) — Jaan Kalda. A
+L'orbita della cometa interseca l'orbita terrestre (che si può supporre circolare con raggio $R_0 = 1.5\times10^8$ km) con un angolo $\alpha = 45^\circ$. Le orbite della cometa e della Terra giacciono nello stesso piano. i) (3 punti) Determina la distanza $R_\text{min}$ del perielio $P$ della cometa dal Sole (ossia la sua distanza minima). La distanza $R_\text{max}$ dell'afelio $A$ della cometa dal Sole (ossia la sua distanza massima) si può supporre molto maggiore di $R_0$. ii) (5 punti) Per quanti giorni $t$ la distanza della cometa dal Sole sarà inferiore a $R_0$?
 
 **Topic:** [[Gravitation]]
 **Metodi:** [[Kepler's Laws (metodo)|Kepler's Laws]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Conservation of Energy (metodo)|Conservation of Energy]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1Tsq8RfQvzVaZml7jiODl5R9aPRcE8fjF/view)
+**Risposta:** **i) R_min = R₀/2 · ii) circa 77 giorni**
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Nordic-Baltic 2017 — Quesito 3" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,object/battery,object/switch,object/resistor,object/capacitor"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Nordic-Baltic 2017 — Quesito 3" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,object/battery,object/switch,object/resistor,object/capacitor,topic/circuits,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -172,25 +149,13 @@ all the potentials to stabilize?
 
 <div class="qlang-split" data-lang="it"></div>
 
-3. Resistori e capacitori (5 punti)
- Mihkel Heidelberg.
-Un circuito è costituito da una batteria, un interruttore, resistori e condensatori come mostrato nell'immagine. Il
-le resistenze sono tutte di $R$, i condensatori
-tutte hanno una capacità di $C$ e la batteria ha
-una tensione di $U$. Il punto A è collegato alla
-il potenziale di $0\ \text{V}$. All'inizio il interruttore è aperto e tutti i condensatori
-Non sono accusati.
-i) (2 punti) Qual è il potenziale dei punti B e
-C dopo aver chiuso il interruttore e aspettato
-- Tutti i potenziali per stabilizzarsi?
-ii) (3 punti) Qual è il potenziale al punto D
-Dopo aver chiuso il interruttore e aspettato
-- Tutti i potenziali per stabilizzarsi?
+3. RESISTORI E CONDENSATORI (5 punti)
+— Mihkel Heidelberg. Un circuito è costituito da una batteria, un interruttore, resistori e condensatori come mostrato nell'immagine. Tutti i resistori hanno una resistenza di $R$, tutti i condensatori hanno una capacità di $C$ e la batteria ha una tensione di $U$. Il punto A è collegato a massa e pertanto ha un potenziale di $0\ \text{V}$. All'inizio l'interruttore è aperto e tutti i condensatori sono scarichi. i) (2 punti) Qual è il potenziale nei punti B e C dopo aver chiuso l'interruttore e aver atteso che tutti i potenziali si siano stabilizzati? ii) (3 punti) Qual è il potenziale nel punto D dopo aver chiuso l'interruttore e aver atteso che tutti i potenziali si siano stabilizzati?
 
 
 <!--fig:start-->
 ![[_attachments/2017 NBPhO17_eng/2017 NBPhO17_eng_p1_f2.png]]
-Circuito RC con batterie e interruttore
+*Circuito RC con batteria e interruttore*
 <!--fig:end-->
 
 **Topic:** [[Circuits]], [[Electrostatics]]
@@ -198,10 +163,11 @@ Circuito RC con batterie e interruttore
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Battery (object)|Battery]], [[Switch (object)|Switch]], [[Resistor (object)|Resistor]], [[Capacitor (object)|Capacitor]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1Tsq8RfQvzVaZml7jiODl5R9aPRcE8fjF/view)
+**Risposta:** **i) φ_B = 8U/13, φ_C = 11U/13 · ii) φ_D = 49U/78**
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Nordic-Baltic 2017 — Quesito 4" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,object/black-hole,object/planet"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Nordic-Baltic 2017 — Quesito 4" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,object/black-hole,object/planet,topic/gravitation,topic/oscillations-e-waves,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -245,26 +211,19 @@ this problem.
 
 <div class="qlang-split" data-lang="it"></div>
 
-4. ONDE GRAVITAZIONALI (7 punti) —
-Artūrs Bērziņš.
-La potenza irraggiata in onde gravitazionali da un sistema binario in orbita è data da $P(r,m_1,m_2) = \dfrac{32}{5}\dfrac{G^4}{c^5}\dfrac{(m_1m_2)^2(m_1+m_2)}{r^5}$, dove $r$ è la distanza tra i centri delle due masse in orbita $m_1$ e $m_2$. È noto che l'oggetto più compatto è un buco nero. La dimensione di un buco nero è definita dal suo raggio di Schwarzschild $r_s = \dfrac{2Gm}{c^2}$, dove $m$ è la massa del buco nero.
+4. Onde gravitazionali (7 punti) —
+Artūrs Bērziņš. La potenza irradiata sotto forma di onde gravitazionali da un sistema binario in orbita è data da $P(r,m_1,m_2) = \dfrac{32}{5}\dfrac{G^4}{c^5}\dfrac{(m_1m_2)^2(m_1+m_2)}{r^5}$, dove $r$ è la distanza tra i centri delle due masse in orbita $m_1$ e $m_2$. È noto che l'oggetto più compatto è un buco nero. Le dimensioni di un buco nero sono definite dal suo raggio di Schwarzschild $r_s = \dfrac{2Gm}{c^2}$, dove $m$ è la massa del buco nero. i) (2 punti) Stima il limite superiore della potenza che un sistema binario in orbita può mai emettere sotto forma di onde gravitazionali. I rilevatori di onde gravitazionali sulla Terra funzionano misurando nel tempo la cosiddetta deformazione da onda gravitazionale $\epsilon(t)$, che caratterizza la deformazione dello spaziotempo. L'elaborazione dei dati fornisce poi la deformazione massima $\epsilon$ e la corrispondente frequenza dell'onda $f$. Con l'aiuto di un modello teorico dello spaziotempo, si può quindi determinare la densità di energia $u$ associata all'onda. Utilizzeremo l'analogia dell'elasticità lineare per esaminare questo modello. ii) (1,5 punti) Deriva la densità di energia $u = u(\epsilon,E)$ in un elastico allungato uniformemente in funzione della deformazione $\epsilon$ e del modulo elastico (di Young) $E$. iii) (1,5 punti) Usa l'analisi dimensionale per stimare il modulo elastico dipendente dalla frequenza dello spaziotempo $E(f)$ in funzione della costante gravitazionale universale $G$, della velocità della luce $c$ e della frequenza delle onde gravitazionali $f$. iv) (2 punti) Stima la distanza massima $z = z(\epsilon,f)$ dalla Terra alla sorgente di onde gravitazionali in funzione della deformazione $\epsilon$ e della frequenza $f$. Usa i modelli derivati in precedenza in questo problema.
 
-i) (2 punti) Stimare il limite superiore della potenza che può mai essere emessa in onde gravitazionali da un sistema binario in orbita.
-
-I rilevatori di onde gravitazionali sulla Terra funzionano misurando la cosiddetta deformazione dell'onda gravitazionale $\epsilon(t)$ nel tempo, che caratterizza la deformazione dello spazio-tempo. Elaborando i dati si ottiene la massima deformazione $\epsilon$ e la corrispondente frequenza dell'onda $f$. Con l'aiuto di un modello teorico dello spazio-tempo, si può poi determinare la densità di energia $u$ associata all'onda.
-
-Utilizzeremo l'analogia con la elasticità lineare per esaminare questo modello.
-
-ii) (1,5 punti) Derivare la densità di energia $u = u(\epsilon,E)$ in una cintura elastica uniformemente allungata, espressa in termini della deformazione $\epsilon$ e del modulo elastico (di Young) $E$.
-
-iii) (1,5 punti) Usare l'analisi dimensionale per stimare il modulo elastico dipendente dalla frequenza dello spazio-tempo $E(f)$ in termini della costante gravitazionale universale $G$, della velocità della luce $c$ e della frequenza dell'onda gravitazionale $f$.
-
-iv) (2 punti) Stimare la massima distanza
-$z = z(\epsilon,f)$ dalla Terra alla sorgente delle onde gravitazionali in funzione della deformazione $\epsilon$ e della frequenza $f$. Utilizza i modelli derivati in precedenza in questo problema.
+**Topic:** [[Gravitation]], [[Oscillations & Waves]], [[Order-of-Magnitude Estimation]]
+**Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]], [[Stress-Strain Analysis (metodo)|Stress-Strain Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Black Hole (object)|Black Hole]], [[Planet (object)|Planet]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1Tsq8RfQvzVaZml7jiODl5R9aPRcE8fjF/view)
+**Risposta:** **i) P_max = c⁵/(80G) ≈ 4.5 × 10⁵⁰ W · ii) u = ½Eε² · iii) E = c²f²/G · iv) z = c/(√(160π) εf)**
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Nordic-Baltic 2017 — Quesito 5" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,object/ball,object/spring,object/tank-container"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Nordic-Baltic 2017 — Quesito 5" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,object/ball,object/spring,object/tank-container,topic/fluid-mechanics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -286,35 +245,26 @@ stopwatch, ruler, container with water.
 **Topic:** [[Fluid Mechanics]], [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Ball (object)|Ball]], [[Spring (object)|Spring]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Ball (object)|Ball]], [[Spring (object)|Spring]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1Tsq8RfQvzVaZml7jiODl5R9aPRcE8fjF/view)
 **Risposta:** **valore della soluzione ufficiale (sperimentale): m_v = m(T₂²/T₁² − 1) ≈ 98 g (m ≈ 720 g, T₁ ≈ 1.066 s, T₂ ≈ 1.136 s)**
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-5. L'AUTOR: L'AUTOR: L'AUTOR: L'AUTOR: L'AUTOR: L'AUTOR: L'AUTOR: L'AUTOR: L'AUTOR: L'AUTOR: L'AUTOR: L'AUTOR: L'AUTOR: L'AUTOR: L'AUTOR: L'AUTOR: L'AUTOR: L'AUTOR: L'AUTOR: L'AUTOR: L'AUTOR: L'AUTOR: L'AUTOR: L'AUTOR: L'AUTOR: L'AUTOR: L'AUTOR: L'AUTOR: L'AUTOR: L'AUTOR: L'AUTOR: L'AUTOR: L'AUTOR: L'AUTOR: L'AUTOR: L'AUTOR: L'AUTOR: L'AUTOR: L'AUTOR: L'AUTOR: L'AUTOR: L'AUTOR: L'AUTOR: L'AUTOR
-Quando un corpo si muove in un fluido, la massa inertiale effettiva sembra essere maggiore della massa di
-il corpo stesso, perché per accelerare il corpo
-- Anche parte del fluido deve essere accelerata.
-Questo aumento è chiamato massa aggiunta o massa virtuale.
-Misurare la quantità di massa virtuale $m_v$ che è
-aggiunta alla palla mentre si muove attraverso l'acqua. Il
-il diametro della palla è $d = 72.0\ \text{mm}$. Non lo sai.
-- dovete calcolare l'incertezza dei vostri risultati.
-Tuttavia, l'accuratezza dei metodi e dei risultati è importante e sarà valutata.
-Apparecchiature: palla fissata a una molla, supporto,
-orologio fermo, reggente, contenitore con acqua.
+5. MASSA VIRTUALE (10 punti) — Jaan Kalda.
+Quando un corpo si muove in un fluido, la massa inerziale effettiva sembra essere maggiore della massa del corpo stesso, poiché, per accelerare il corpo, è necessario accelerare anche una parte del fluido. Questo aumento è chiamato massa aggiunta o massa virtuale. Misura la quantità di massa virtuale $m_v$ che viene aggiunta alla palla mentre questa si muove nell'acqua. Il diametro della palla è $d = 72.0\ \text{mm}$. Non è necessario calcolare l'incertezza dei tuoi risultati; tuttavia, l'accuratezza dei tuoi metodi e dei tuoi risultati è importante e sarà valutata. Attrezzatura: palla fissata a una molla, supporto, cronometro, righello, contenitore con acqua.
 
 **Topic:** [[Fluid Mechanics]], [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Ball (object)|Ball]], [[Spring (object)|Spring]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Ball (object)|Ball]], [[Spring (object)|Spring]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1Tsq8RfQvzVaZml7jiODl5R9aPRcE8fjF/view)
+**Risposta:** **valore della soluzione ufficiale (sperimentale): m_v = m(T₂²/T₁² − 1) ≈ 98 g (m ≈ 720 g, T₁ ≈ 1.066 s, T₂ ≈ 1.136 s)**
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Nordic-Baltic 2017 — Quesito 6" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,object/wire,object/coil"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Nordic-Baltic 2017 — Quesito 6" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,object/wire,object/coil,topic/electromagnetic-induction,topic/circuits,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -367,52 +317,37 @@ the external field?
 
 <div class="qlang-split" data-lang="it"></div>
 
-6. LOOP (6 punti)  Lasse Franti. Un filo
-il ciclo galleggia nello spazio esterno (vacuo senza peso) con il suo piano parallelo al piano $xy$. In
-$x < 0$ esiste un campo magnetico omogeneo parallelo all'asse $z$. Il ciclo rigido rettangolare è
-$l = 10\ \text{cm}$ larghezza e $h = 30\ \text{cm}$ lunghezza. Il circuito è
-made of copper wire with a circular cross section (radius $r = 1.0\ \text{mm}$).
-A $t = 0\ \text{s}$ il campo magnetico esterno inizia a diminuire a un ritmo
-of $0.025\ \text{T/s}$.
-i) (3 punti) Trova l'accelerazione del ciclo
-immediatamente dopo $t = 0\ \text{s}$. La densità del flusso magnetico
-è inizialmente $B = 2.0\ \text{T}$ e il ciclo è immerso
-$d = 12\ \text{cm}$ nel campo esterno con il suo più breve
-lato parallelo all'asse $y$.
-ii) (3 punti) Possiamo cercare di aumentare l'accelerazione in molti modi. Come si ottiene il risultato di i)
-modificare se
-a) il circuito è realizzato con rame doppio di spessore
-il filo ($r = 2.0\ \text{mm}$)?
-b) il filo originale è rotto tre volte invece di una (con una bobina a corto circuito con
-tre avvolgimenti, le dimensioni del rettangolo
-restare lo stesso)?
-c) la massa della bobina è mantenuta costante mediante un filo con metà della sezione trasversale che è
-Poi ferito due volte (le dimensioni della
-il rettangolo rimane lo stesso)?
-d) il circuito è costituito da un metallo diverso?
-Qual è il metallo indicato nella tabella che dà
-miglior risultato?
+6. LOOP (6 punti) — Lasse Franti. Un filo
+Il loop fluttua nello spazio esterno (vuoto senza peso) con il proprio piano parallelo al piano $xy$. In $x < 0$ è presente un campo magnetico omogeneo parallelo all'asse $z$. Il loop rettangolare rigido è largo $l = 10\ \text{cm}$ e lungo $h = 30\ \text{cm}$. Il loop è realizzato con filo di rame a sezione circolare (raggio $r = 1.0\ \text{mm}$). In $t = 0\ \text{s}$ il campo magnetico esterno inizia a diminuire a una velocità di $0.025\ \text{T/s}$. i) (3 punti) Determina l'accelerazione del loop subito dopo $t = 0\ \text{s}$. La densità di flusso magnetico è inizialmente $B = 2.0\ \text{T}$ e il loop è immerso $d = 12\ \text{cm}$ nel campo esterno con il lato più corto parallelo all'asse $y$. ii) (3 punti) Possiamo provare ad aumentare l'accelerazione in molti modi. Come cambia il risultato del punto i) se
+a) il circuito è realizzato con rame due volte più spesso
+filo ($r = 2.0\ \text{mm}$)?
+b) il filo originale è avvolto tre volte invece di una (dando luogo a una bobina in cortocircuito con
+tre avvolgimenti, le dimensioni del rettangolo restano invariate)?
+c) la massa della bobina viene mantenuta costante utilizzando un filo con metà della sezione trasversale, il quale è
+Poi è stato avvolto due volte (le dimensioni del rettangolo restano invariate)?
+d) l'anello è fatto di un metallo diverso?
+Quale dei metalli indicati nella tabella dà il miglior risultato?
 
-| Metal | Resistivity $10^{-8}\ \Omega\,\text{m}$ | Density $10^3\ \text{kg/m}^3$ |
+| Metallo | Resistività $10^{-8}\ \Omega\,\text{m}$ | Densità $10^3\ \text{kg/m}^3$ |
 |---|---|---|
-♬ Ferro 9,71 ♬ 7,87 ♬
-# Copper # 1.67 # 8.96
-# L'alluminio # 2,65 # 2,70
-# Il litio # 8.55 # 0.53
+| Ferro | 9.71 | 7.87 |
+| Rame | 1.67 | 8.96 |
+| Alluminio | 2.65 | 2.70 |
+| Litio | 8.55 | 0.53 |
 
-e) E se usassimo il filo di rame più spessore ?
-per creare un ciclo doppio di grandezza ($r = 2.0\ \text{mm}$, $l = 20\ \text{cm}$, $h = 60\ \text{cm}$) e immergerlo $24\ \text{cm}$ in
-Il campo esterno?
+e) E se usassimo il filo di rame più spesso?
+Per creare un anello due volte più grande ($r = 2.0\ \text{mm}$, $l = 20\ \text{cm}$, $h = 60\ \text{cm}$) e immergerlo $24\ \text{cm}$ nel campo esterno?
 
 **Topic:** [[Electromagnetic Induction]], [[Circuits]], [[Electromagnetism]]
 **Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Lenz's Law (metodo)|Lenz's Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Wire (object)|Wire]], [[Coil (object)|Coil]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1Tsq8RfQvzVaZml7jiODl5R9aPRcE8fjF/view)
+**Risposta:** **i) a = A_l (dB/dt) l/(σρs²) ≈ 0.63 m/s² · ii) a) invariata · b) invariata · c) invariata · d) conta il prodotto resistività × densità: l'alluminio va bene, il litio è il migliore · e) raddoppiando le dimensioni a ≈ 1.25 m/s² (doppia)**
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Nordic-Baltic 2017 — Quesito 7" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,object/inductor"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="Nordic-Baltic 2017 — Quesito 7" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,object/inductor,topic/circuits,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -447,23 +382,13 @@ the current changes $\Delta I$ in the inductor.
 
 <div class="qlang-split" data-lang="it"></div>
 
-7. ZENER (7 punti)  Jaan Kalda. Un Zener
-la diodo è collegata a una fonte di corrente alternata come mostrato nella figura. La corrente è sinusoidale $I = I_0 \cos\omega t$ con un'ampiezza costante.
-L'induttanza $L$ dell'induttore è tale che
-$L\omega I_0 \gg V_1, V_2$, dove $V_1$ e $V_2$ sono le tensioni di rottura ($V_1 > V_2$). La corrente-voltaggio
-La caratteristica della dioda Zener è indicata nella tabella
-- Sì, certo. In quanto tali, si presume che un periodo molto lungo
-Il tempo è passato da quando la fonte corrente è stata prima
-- Si è accesa.
-i) (5 punti) Trova la corrente media $\langle I\rangle$ attraverso
-l'induttore.
-ii) (2 punti) Trova l'ampiezza da picco a picco di
-le variazioni di corrente $\Delta I$ nell'induttore.
+7. ZENER (7 punti) — Jaan Kalda. Un Zener
+Il diodo è collegato a una sorgente di corrente alternata come mostrato nella figura. La corrente è sinusoidale $I = I_0 \cos\omega t$ con ampiezza costante. L'induttanza $L$ dell'induttore è tale che $L\omega I_0 \gg V_1, V_2$, dove $V_1$ e $V_2$ sono le tensioni di rottura ($V_1 > V_2$). La caratteristica corrente-tensione del diodo Zener è mostrata nella figura. Nel seguito si assuma che sia trascorso un tempo molto lungo da quando la sorgente di corrente è stata accesa per la prima volta. i) (5 punti) Determinare la corrente media $\langle I\rangle$ che passa attraverso l'induttore. ii) (2 punti) Determinare l'ampiezza picco-picco delle variazioni di corrente $\Delta I$ nell'induttore.
 
 
 <!--fig:start-->
 ![[_attachments/2017 NBPhO17_eng/2017 NBPhO17_eng_p2_f3.png]]
-Circuito Zener con caratteristica I-V
+*Circuito Zener con caratteristica I-V*
 <!--fig:end-->
 
 **Topic:** [[Circuits]], [[Electromagnetism]]
@@ -471,10 +396,11 @@ Circuito Zener con caratteristica I-V
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Inductor (object)|Inductor]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1Tsq8RfQvzVaZml7jiODl5R9aPRcE8fjF/view)
+**Risposta:** **i) ⟨I⟩ = I₀ cos(πV₂/(V₁ + V₂)) · ii) ΔI = 2πV₁V₂/(ωL(V₁ + V₂))**
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="Nordic-Baltic 2017 — Quesito 8" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,object/beam"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="Nordic-Baltic 2017 — Quesito 8" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,object/beam,topic/elasticity-e-materials,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -526,31 +452,8 @@ is the area and $\Delta l/l$ is the relative lengthening.
 
 <div class="qlang-split" data-lang="it"></div>
 
-8. BEAMS (6 punti)  Andres Põldaru. Ecco qua.
-sono tre travi tra due assolutamente rigide
-- Le piastre. Peso delle lastre e dei travi
-- Non si può dimenticare. Il coefficiente di espansione termica dei fasci è $\alpha = 1.0\times10^{-5}\ \text{K}^{-1}$. Il
-tensione massima (cambiamento di lunghezza relativa rispetto alla cassa senza carico) prima di deformazioni inelastiche permanenti del materiale del fascio
-is $\beta = 0.40\%$. I travi possono sostenere un peso massimo sulla piastra superiore, a
-a che punto iniziano a verificarsi deformazioni permanenti in alcuni fasci.
-i) (2 punti) Inizialmente tutti i fasci sono uguali
-temperatura. Poi la temperatura del raggio
-in mezzo è aumentato di $\Delta T = 100\ \text{K}$. Rispetto al caso in cui i fasci erano uguali
-Le temperature, quale frazione del peso massimo originale i fasci possono ora supportare sul
-- Il top plate? Supponiamo che le proprietà dei materiali (in particolare la tensione massima e la
-modulo elastico) non cambiano durante il riscaldamento.
-(ii) (4 punti) Tutti i fascicoli sono originariamente
-temperatura $T_0 = 0\ ^\circ\text{C}$. Un carico del 20% del
-il carico massimo è posto sulla piastra superiore. Tenendo lo stesso carico, a quale temperatura può
-il fascio al centro deve essere riscaldato in modo tale che non
-si verificano deformazioni permanenti? Questa volta il
-modulo elastico del materiale varia a seconda della temperatura, come mostrato nella figura
-di seguito (un numero più ampio è indicato su un foglio extra).
-Suggerimento (aggiunto durante il concorso):
-il
-modulo elastico o modulo giovane $E$ è definito da:
-la formula $F/A = E\,\Delta l/l$, dove $F$ è la forza, $A$
-è l'area e $\Delta l/l$ è l'allungamento relativo.
+8. TRAVI (6 punti) — Andres Põldaru. Lì
+Ci sono tre travi tra due piastre assolutamente rigide. Il peso delle piastre e delle travi può essere trascurato. Il coefficiente di dilatazione termica delle travi è $\alpha = 1.0\times10^{-5}\ \text{K}^{-1}$. La deformazione massima (variazione relativa della lunghezza rispetto al caso a carico nullo) prima che nel materiale della trave si verifichino deformazioni inelastiche permanenti è $\beta = 0.40\%$. Le travi possono sostenere un peso massimo sulla piastra superiore; a quel punto, in alcune travi iniziano a verificarsi deformazioni permanenti. i) (2 punti) Inizialmente tutte le travi sono alla stessa temperatura. Poi la temperatura della trave centrale viene aumentata di $\Delta T = 100\ \text{K}$. Rispetto al caso in cui le travi avevano temperature uguali, quale frazione del peso massimo iniziale possono ora sostenere le travi sulla piastra superiore? Si assuma che le proprietà dei materiali (in particolare la deformazione massima e il modulo elastico) non cambino durante il riscaldamento. ii) (4 punti) Inizialmente tutte le travi sono alla temperatura $T_0 = 0\ ^\circ\text{C}$. Sulla piastra superiore viene applicato un carico pari al 20% del carico massimo. Mantenendo lo stesso carico applicato, fino a quale temperatura si può riscaldare la trave centrale affinché non si verifichino deformazioni permanenti? Questa volta il modulo elastico del materiale varia in funzione della temperatura come mostrato nella figura sottostante (una figura più grande è fornita su un foglio aggiuntivo). Suggerimento (aggiunto durante la competizione): il modulo elastico o modulo di Young $E$ è definito dalla formula $F/A = E\,\Delta l/l$, dove $F$ è la forza, $A$ è l'area e $\Delta l/l$ è l'allungamento relativo.
 
 
 <!--fig:start-->
@@ -559,7 +462,7 @@ la formula $F/A = E\,\Delta l/l$, dove $F$ è la forza, $A$
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2017 NBPhO17_eng/2017 NBPhO17_eng_p2_f5.png]]
-*Grafico modulo elastico E vs temperatura T *
+*Grafico del modulo elastico E in funzione della temperatura T*
 <!--fig:end-->
 
 **Topic:** [[Elasticity & Materials]], [[Thermodynamics]]
@@ -567,10 +470,11 @@ la formula $F/A = E\,\Delta l/l$, dove $F$ è la forza, $A$
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Beam (object)|Beam]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1Tsq8RfQvzVaZml7jiODl5R9aPRcE8fjF/view)
+**Risposta:** **i) circa 0.83 del carico massimo originale · ii) ΔT ≈ 420 °C**
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="Nordic-Baltic 2017 — Quesito 9" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,object/pipe-tube,object/gas"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="Nordic-Baltic 2017 — Quesito 9" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,object/pipe-tube,object/gas,topic/fluid-mechanics,topic/rotational-dynamics,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -592,35 +496,26 @@ such a tower?
 **Topic:** [[Fluid Mechanics]], [[Rotational Dynamics]], [[Thermodynamics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Differential Equations (metodo)|Differential Equations]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Gas (object)|Gas]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1Tsq8RfQvzVaZml7jiODl5R9aPRcE8fjF/view)
 **Risposta:** **i) p(r) = p₀ exp(µω²r²/(2RT)) · ii) p(h) = p₀ exp(−µgh/(RT))**
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-9. SPACECRAFT PRESSURE (6 punti)  Johan Runeson. Considerate una nave spaziale a forma di
-un tubo omogeneo, chiuso in entrambe le parti
-finisce. La sonda ruota intorno al suo centro di massa con velocità angolare $\omega$, intorno a un
-asse perpendicolare al tubo, per simulare la gravità. La sonda spaziale è piena di aria di
-massa molare $\mu$, che ha una pressione $p_0$ all'asse di rotazione. Il diametro della sonda spaziale è molto
-inferiore alla sua lunghezza. Aggiunto durante la gara: la temperatura è $T$.
-i) (4 punti) Calcolare la pressione $p$ in funzione della distanza $r$ dall'asse di rotazione.
-ii) (2 punti) Per un confronto, considerate una torre (non rotante) in un campo gravitazionale costante
-di resistenza $g$, riempita dello stesso gas. Se il
-la pressione del livello del terreno è $p_0$, qual è la pressione
-$p$ in funzione dell'altezza $h$ sopra il suolo in
-una torre del genere?
+9. PRESSIONE NELLA NAVE SPAZIALE (6 punti) — Johan Runeson. Si consideri una nave spaziale a forma di
+Un tubo omogeneo, chiuso alle due estremità. Il veicolo spaziale ruota attorno al proprio centro di massa con velocità angolare $\omega$, attorno a un asse perpendicolare al tubo, al fine di simulare la gravità. Il veicolo spaziale è riempito d'aria avente massa molare $\mu$, la quale ha pressione $p_0$ sull'asse di rotazione. Il diametro del veicolo spaziale è molto inferiore alla sua lunghezza. Aggiunto durante la competizione: la temperatura è $T$. i) (4 punti) Calcolare la pressione $p$ in funzione della distanza $r$ dall'asse di rotazione. ii) (2 punti) A titolo di confronto, si consideri una torre (non rotante) in un campo gravitazionale costante di intensità $g$, riempita dello stesso gas. Se la pressione al livello del suolo è $p_0$, qual è la pressione $p$ in funzione dell'altezza $h$ sopra il suolo in tale torre?
 
 **Topic:** [[Fluid Mechanics]], [[Rotational Dynamics]], [[Thermodynamics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Differential Equations (metodo)|Differential Equations]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Gas (object)|Gas]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1Tsq8RfQvzVaZml7jiODl5R9aPRcE8fjF/view)
+**Risposta:** **i) p(r) = p₀ exp(µω²r²/(2RT)) · ii) p(h) = p₀ exp(−µgh/(RT))**
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="Nordic-Baltic 2017 — Quesito 10" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,object/resistor,object/capacitor,object/battery,object/wire"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="Nordic-Baltic 2017 — Quesito 10" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,object/resistor,object/capacitor,object/battery,object/wire,topic/circuits,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -651,23 +546,12 @@ black box, multimeter, stopwatch, wires, graph paper.
 
 <div class="qlang-split" data-lang="it"></div>
 
-10. BOSSA NERA (10 punti)  Jaan Kalda,
-Siim Ainsaar. In una scatola nera con tre terminali (A, B e C) c'è una resistenza (resistenza)
-$R_1$), un condensatore (capacità $C$) e una serie
-connessione di una batteria (forza elettromotrice $\mathcal{E}$)
-con un'altra resistenza ($R_2$).
-i) (3 punti) Determinare il diagramma del circuito del
-- Cassa nera.
-(ii) (7 punti) Misurare la forza elettromotrice di
-la batteria, le resistenze delle resistenze, e
-la capacità del condensatore. Valutare il
-- Le incertezze. Indicare sempre il diagramma del circuito e le impostazioni del multimetro utilizzate per
-Le misure!
-Equipaggiamento:
-scatola nera, multimetro, orologio fermo, fili, carta grafica.
+10. BLACK BOX (10 punti) — Jaan Kalda,
+Siim Ainsaar. In una scatola nera con tre morsetti (A, B e C) si trovano un resistore (resistenza $R_1$), un condensatore (capacità $C$) e un collegamento in serie tra una pila (forza elettromotrice $\mathcal{E}$) e un altro resistore ($R_2$). i) (3 punti) Determina lo schema del circuito della scatola nera. ii) (7 punti) Misura la forza elettromotrice della pila, le resistenze dei resistori e la capacità del condensatore. Stima le incertezze. Indica sempre lo schema del circuito e le impostazioni del multimetro utilizzate per le misurazioni! Attrezzatura: scatola nera, multimetro, cronometro, fili, carta millimetrata.
 
 **Topic:** [[Circuits]], [[Electrostatics]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Electric Potential Method (metodo)|Electric Potential Method]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Resistor (object)|Resistor]], [[Capacitor (object)|Capacitor]], [[Battery (object)|Battery]], [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1Tsq8RfQvzVaZml7jiODl5R9aPRcE8fjF/view)
+**Risposta:** **valori della soluzione ufficiale (sperimentale): i) collegamento a stella: batteria in serie con un resistore su un ramo, l'altro resistore su un secondo ramo, il condensatore sul terzo (due varianti accettate) · ii) ℰ ≈ 1.57 V, R₂ ≈ 51 kΩ, R₁ ≈ 200 kΩ, C ≈ 330 µF**

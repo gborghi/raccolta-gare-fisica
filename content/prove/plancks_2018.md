@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="PLANCKS 2018 — Zagreb — Quesito 1" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/solenoid"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="PLANCKS 2018 — Zagreb — Quesito 1" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/solenoid,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -43,22 +43,22 @@ An infinite solenoid is piercing the $xy$ plane at $x = y = 0$. The solenoid is 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Oscillatore armonico (prof. dr. sc. Hrvoje Buljan, Università di Zagabria, Facoltà di Scienze, Dipartimento di Fisica)
+**Oscillatore armonico** (prof. dr. sc. Hrvoje Buljan, Università di Zagabria, Facoltà di Scienze, Dipartimento di Fisica)
 
-Considera una particella quantistica di massa $m$ e carica $q$ intrappolata in un potenziale oscillatore armonico bidimensionale ($2D$):
+Si consideri una particella quantistica di massa $m$ e carica $q$ intrappolata in un potenziale di oscillatore armonico bidimensionale ($2D$):
 
 $$V(x,y) = \tfrac{1}{2} m\omega^2 \left(x^2 + y^2\right).$$
 
-Un solenoide infinito sta perfora il piano $xy$ a $x = y = 0$. Il solenoide è infinitamente sottile; il suo campo magnetico è $\mathbf{B} = \Phi\,\delta(x)\delta(y)\,\hat{z}$.
+Un solenoide infinito penetra il piano $xy$ in $x = y = 0$. Il solenoide è infinitamente sottile; il suo campo magnetico è $\mathbf{B} = \Phi\,\delta(x)\delta(y)\,\hat{z}$.
 
-1. Scrivi l'equazione di Schrödinger per la particella se il potenziale vettoriale (in coordinate polari $(r,\phi)$) è scelto per essere $\mathbf{A}(\mathbf{r}) = \frac{\Phi}{2\pi r}\hat{\phi}$.
-Si consideri una trasformazione del calibro generata dalla funzione $\Lambda(\mathbf{r})$: $\mathbf{A}'(\mathbf{r}) = \mathbf{A} + \nabla\Lambda$. Qual è la relazione tra le funzioni d'onda $\psi$ e $\psi'$, che sono rispettivamente soluzioni dell'equazione di Schrödinger nel calibro $\mathbf{A}$ e $\mathbf{A}'$? **(3 punti)**
+1. Scrivi l'equazione di Schrödinger per la particella se il potenziale vettore (in coordinate polari $(r,\phi)$) viene scelto pari a $\mathbf{A}(\mathbf{r}) = \frac{\Phi}{2\pi r}\hat{\phi}$.
+Si consideri una trasformazione di gauge generata dalla funzione $\Lambda(\mathbf{r})$: $\mathbf{A}'(\mathbf{r}) = \mathbf{A} + \nabla\Lambda$. Qual è la relazione tra le funzioni d'onda $\psi$ e $\psi'$, che sono soluzioni dell'equazione di Schrödinger nella gauge $\mathbf{A}$ e $\mathbf{A}'$, rispettivamente? **(3 punti)**
 
-2. Si consideri una trasformazione singolare del calibro data da $\Lambda = -\frac{\Phi}{2\pi}\phi$. Scrivi l'equazione di Schrödinger per la particella in questo calibro. Trova la condizione di confine per la funzione d'onda della particella quando $\phi \to \phi + 2\pi$. Indicare che $z^n f(|z|)$, dove $z = x + \mathrm{i}y$, soddisfa questa condizione di confine per un valore appropriato di $\alpha$. Usando questo fatto, costruire uno stato proprio per questo sistema in questo calibro. Puoi sostenere che questo stato eigen è lo stato di base quando il flusso $\Phi$ è abbastanza piccolo? **(4 punti)**
+2. Si consideri una trasformazione di gauge singolare data da $\Lambda = -\frac{\Phi}{2\pi}\phi$. Si scriva l'equazione di Schrödinger per la particella in questa gauge. Si determini la condizione al contorno per la funzione d'onda della particella quando $\phi \to \phi + 2\pi$. Si dimostri che $z^n f(|z|)$, dove $z = x + \mathrm{i}y$, soddisfa questa condizione al contorno per un valore appropriato di $\alpha$. Servendosi di questo fatto, si costruisca uno stato proprio per questo sistema in questa gauge. Si può sostenere che questo stato proprio sia lo stato fondamentale quando il flusso $\Phi$ è sufficientemente piccolo? **(4 punti)**
 
-3. Scrivere la funzione d'onda del punto precedente nel calibro $\mathbf{A}(\mathbf{r}) = \frac{\Phi}{2\pi r}\hat{\phi}$ e calcolare il valore di attesa del momento angolare canonico e fisico $\langle \hat{L}_z \rangle$. **(1 punti)**
+3. Scrivi la funzione d'onda dell'item precedente nella gauge $\mathbf{A}(\mathbf{r}) = \frac{\Phi}{2\pi r}\hat{\phi}$ e calcola il valore atteso del momento angolare canonico e di quello fisico $\langle \hat{L}_z \rangle$. **(1 punto)**
 
-4. Se la corrente solenoide fosse improvvisamente spenta a zero a $t = 0$, quale sarebbe la funzione d'onda appropriata per descrivere il sistema a $t = 0^+$. Calcolare il valore di attesa del momento angolare canonico e fisico $\langle \hat{L}_z \rangle$ a $t = 0^+$ e spiegare il risultato. Qual è lo stato finale del sistema se il flusso viene disattivato adiabaticamente a zero? **(2 punti)**
+4. Se a $t = 0$ la corrente del solenoide venisse improvvisamente interrotta facendola scendere a zero, quale sarebbe la funzione d'onda appropriata per descrivere il sistema a $t = 0^+$? Calcola il valore atteso del momento angolare canonico e di quello fisico $\langle \hat{L}_z \rangle$ a $t = 0^+$ e spiega il risultato. Quale sarebbe lo stato finale del sistema se il flusso venisse portato adiabaticamente a zero? **(2 punti)**
 
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1_oHlHHyZf-EUCL1HPWO1cvPNlF7kApZF/view)
 **Topic:** [[Modern-Quantum Physics]], [[Electromagnetism]]
@@ -68,7 +68,7 @@ Si consideri una trasformazione del calibro generata dalla funzione $\Lambda(\ma
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="PLANCKS 2018 — Zagreb — Quesito 2" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/electron,object/atom"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="PLANCKS 2018 — Zagreb — Quesito 2" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/electron,object/atom,topic/chemistry"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -80,100 +80,7 @@ Si consideri una trasformazione del calibro generata dalla funzione $\Lambda(\ma
 
 > **Figure 1:** Basic structure of *trans*-polyacetylene.
 >
-> 
-
-<figure class="tikz-fig">
-<!-- This file was generated by dvisvgm 3.2.2 -->
-<svg version='1.1' xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='249.85141pt' height='76.254083pt' viewBox='-68.01566 -64.691655 249.85141 76.254083'>
-<defs>
-<path id='g0-67' d='M7.571606-6.924035C7.571606-6.953923 7.551681-7.023661 7.462017-7.023661C7.43213-7.023661 7.422167-7.013699 7.312578-6.90411L6.615193-6.136986C6.525529-6.276463 6.067248-7.023661 4.961395-7.023661C2.739726-7.023661 .498132-4.821918 .498132-2.510585C.498132-.86675 1.673724 .219178 3.198007 .219178C4.064757 .219178 4.821918-.179328 5.349938-.637609C6.276463-1.454545 6.445828-2.361146 6.445828-2.391034C6.445828-2.49066 6.346202-2.49066 6.326276-2.49066C6.266501-2.49066 6.216687-2.470735 6.196762-2.391034C6.107098-2.102117 5.877958-1.39477 5.190535-.816936C4.503113-.259029 3.875467-.089664 3.35741-.089664C2.460772-.089664 1.404732-.607721 1.404732-2.161893C1.404732-2.729763 1.613948-4.343711 2.610212-5.50934C3.217933-6.216687 4.154421-6.714819 5.041096-6.714819C6.057285-6.714819 6.645081-5.947696 6.645081-4.79203C6.645081-4.393524 6.615193-4.383562 6.615193-4.283935S6.724782-4.184309 6.764633-4.184309C6.894147-4.184309 6.894147-4.204234 6.94396-4.383562L7.571606-6.924035Z'/>
-<path id='g0-72' d='M7.601494-6.03736C7.691158-6.396015 7.711083-6.495641 8.438356-6.495641C8.697385-6.495641 8.777086-6.495641 8.777086-6.694894C8.777086-6.804483 8.667497-6.804483 8.637609-6.804483C8.358655-6.804483 7.641345-6.774595 7.362391-6.774595C7.073474-6.774595 6.366127-6.804483 6.07721-6.804483C5.997509-6.804483 5.88792-6.804483 5.88792-6.60523C5.88792-6.495641 5.977584-6.495641 6.166874-6.495641C6.1868-6.495641 6.37609-6.495641 6.545455-6.475716C6.724782-6.455791 6.814446-6.445828 6.814446-6.316314C6.814446-6.276463 6.804483-6.256538 6.774595-6.127024L6.176837-3.696139H3.138232L3.726027-6.03736C3.815691-6.396015 3.845579-6.495641 4.562889-6.495641C4.821918-6.495641 4.901619-6.495641 4.901619-6.694894C4.901619-6.804483 4.79203-6.804483 4.762142-6.804483C4.483188-6.804483 3.765878-6.774595 3.486924-6.774595C3.198007-6.774595 2.49066-6.804483 2.201743-6.804483C2.122042-6.804483 2.012453-6.804483 2.012453-6.60523C2.012453-6.495641 2.102117-6.495641 2.291407-6.495641C2.311333-6.495641 2.500623-6.495641 2.669988-6.475716C2.849315-6.455791 2.938979-6.445828 2.938979-6.316314C2.938979-6.276463 2.929016-6.246575 2.899128-6.127024L1.564134-.777086C1.464508-.388543 1.444583-.308842 .657534-.308842C.478207-.308842 .388543-.308842 .388543-.109589C.388543 0 .508095 0 .52802 0C.806974 0 1.514321-.029888 1.793275-.029888C2.002491-.029888 2.221669-.019925 2.430884-.019925C2.650062-.019925 2.86924 0 3.078456 0C3.158157 0 3.277709 0 3.277709-.199253C3.277709-.308842 3.188045-.308842 2.998755-.308842C2.630137-.308842 2.351183-.308842 2.351183-.488169C2.351183-.547945 2.371108-.597758 2.381071-.657534L3.058531-3.387298H6.097136C5.678705-1.733499 5.449564-.787049 5.409714-.637609C5.310087-.318804 5.120797-.308842 4.503113-.308842C4.353674-.308842 4.26401-.308842 4.26401-.109589C4.26401 0 4.383562 0 4.403487 0C4.682441 0 5.389788-.029888 5.668742-.029888C5.877958-.029888 6.097136-.019925 6.306351-.019925C6.525529-.019925 6.744707 0 6.953923 0C7.033624 0 7.153176 0 7.153176-.199253C7.153176-.308842 7.063512-.308842 6.874222-.308842C6.505604-.308842 6.22665-.308842 6.22665-.488169C6.22665-.547945 6.246575-.597758 6.256538-.657534L7.601494-6.03736Z'/>
-</defs>
-<g id='page1'>
-<path d='M-47.2148-14.37109H-37.3906V-23.17187H-47.2148Z' fill='#fff'/>
-<g transform='matrix(1 0 0 1 24.4302 3.4039)'>
-<use x='-70.650512' y='-18.770872' xlink:href='#g0-67'/>
-</g>
-<path d='M9.4766-14.37109H19.3047V-23.17187H9.4766Z' fill='#fff'/>
-<g transform='matrix(1 0 0 1 81.1238 3.4039)'>
-<use x='-70.650512' y='-18.770872' xlink:href='#g0-67'/>
-</g>
-<path d='M66.1715-14.37109H75.9965V-23.17187H66.1715Z' fill='#fff'/>
-<g transform='matrix(1 0 0 1 137.8174 3.4039)'>
-<use x='-70.650512' y='-18.770872' xlink:href='#g0-67'/>
-</g>
-<path d='M122.8635-14.37109H132.6915V-23.17187H122.8635Z' fill='#fff'/>
-<g transform='matrix(1 0 0 1 194.5115 3.4039)'>
-<use x='-70.650512' y='-18.770872' xlink:href='#g0-67'/>
-</g>
-<path d='M-18.8711-29.9609H-9.043V-38.7617H-18.8711Z' fill='#fff'/>
-<g transform='matrix(1 0 0 1 52.777 -12.1869)'>
-<use x='-70.650512' y='-18.770872' xlink:href='#g0-67'/>
-</g>
-<path d='M37.8245-29.9609H47.6485V-38.7617H37.8245Z' fill='#fff'/>
-<g transform='matrix(1 0 0 1 109.4706 -12.1869)'>
-<use x='-70.650512' y='-18.770872' xlink:href='#g0-67'/>
-</g>
-<path d='M94.5155-29.9609H104.3435V-38.7617H94.5155Z' fill='#fff'/>
-<g transform='matrix(1 0 0 1 166.1642 -12.1869)'>
-<use x='-70.650512' y='-18.770872' xlink:href='#g0-67'/>
-</g>
-<path d='M151.2105-29.9609H161.0355V-38.7617H151.2105Z' fill='#fff'/>
-<g transform='matrix(1 0 0 1 222.8575 -12.1869)'>
-<use x='-70.650512' y='-18.770872' xlink:href='#g0-67'/>
-</g>
-<path d='M-13.957-34.3633L14.3906-18.769531' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M42.7385-34.3633L71.0825-18.769531' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M99.4295-34.3633L127.7775-18.769531' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-42.3047-18.769531L-13.957-34.3633' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-40.0352-22.45703L-11.6875-38.0469' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M14.3906-18.769531L42.7385-34.3633' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M16.6562-22.45703L45.0035-38.0469' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M71.0825-18.769531L99.4295-34.3633' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M73.3515-22.45703L101.6995-38.0469' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M127.7775-18.769531L156.1245-34.3633' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M130.0465-22.45703L158.3905-38.0469' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-42.3047-18.769531L-67.81641-34.3633' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-38.6172-20.1875L-64.12891-35.7773' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M156.1245-34.3633L181.6365-18.769531' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M156.1245-33.793L181.6365-23.02344' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-13.957-34.3633V-54.2031' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 52.1481 -39.1163)'>
-<use x='-70.650512' y='-18.770872' xlink:href='#g0-72'/>
-</g>
-<path d='M42.7385-34.3633V-54.2031' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 108.8417 -39.1163)'>
-<use x='-70.650512' y='-18.770872' xlink:href='#g0-72'/>
-</g>
-<path d='M99.4295-34.3633V-54.2031' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 165.5354 -39.1163)'>
-<use x='-70.650512' y='-18.770872' xlink:href='#g0-72'/>
-</g>
-<path d='M156.1245-34.3633V-54.2031' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 222.2285 -39.1163)'>
-<use x='-70.650512' y='-18.770872' xlink:href='#g0-72'/>
-</g>
-<path d='M-42.3047-18.769531V1.0703' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 23.8013 30.3333)'>
-<use x='-70.650512' y='-18.770872' xlink:href='#g0-72'/>
-</g>
-<path d='M14.3906-18.769531V1.0703' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 80.49492 30.3333)'>
-<use x='-70.650512' y='-18.770872' xlink:href='#g0-72'/>
-</g>
-<path d='M71.0825-18.769531V1.0703' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 137.1885 30.3333)'>
-<use x='-70.650512' y='-18.770872' xlink:href='#g0-72'/>
-</g>
-<path d='M127.7775-18.769531V1.0703' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 193.8825 30.3333)'>
-<use x='-70.650512' y='-18.770872' xlink:href='#g0-72'/>
-</g>
-</g>
-</svg>
-</figure>
-
-
+> ![[PLANCKS_2018_p2_f1.png]]
 
 In the ground state, the polyacetylene is a dimerized chain with alternating short and long bonds between carbon atoms. The dimerization is a result of the Peierls instability. Each carbon atom has $p_z$ atomic orbital that is occupied by a **single electron**. There is an overlap between $p_z$ orbitals from the neighboring carbon atoms, which enables electrons to jump from one atom to another, and to propagate along the chain. The electron states to be addressed in this problem are composed of these $p_z$ orbitals. All other orbitals are fully occupied or empty and they can be neglected.
 
@@ -206,112 +113,7 @@ TBA equations represent the eigenvalue problem for the electron energies $e$. $|
 
    > **Figure 2:** Topologically different states of polyacetylene. For the sake of simplicity hydrogen atoms are omitted.
    >
-   > 
-
-<figure class="tikz-fig">
-<!-- This file was generated by dvisvgm 3.2.2 -->
-<svg version='1.1' xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='238.71086pt' height='65.64258pt' viewBox='-68.01368 -68.01368 238.71086 65.64258'>
-<defs>
-<path id='g0-67' d='M.557908-3.407223C.557908-1.344956 2.171856 .219178 4.024907 .219178C5.648817 .219178 6.625156-1.165629 6.625156-2.321295C6.625156-2.420922 6.625156-2.49066 6.495641-2.49066C6.386052-2.49066 6.386052-2.430884 6.37609-2.331258C6.296389-.9066 5.230386-.089664 4.144458-.089664C3.536737-.089664 1.58406-.428394 1.58406-3.39726C1.58406-6.37609 3.526775-6.714819 4.134496-6.714819C5.220423-6.714819 6.107098-5.808219 6.306351-4.353674C6.326276-4.214197 6.326276-4.184309 6.465753-4.184309C6.625156-4.184309 6.625156-4.214197 6.625156-4.423412V-6.784558C6.625156-6.953923 6.625156-7.023661 6.515567-7.023661C6.475716-7.023661 6.435866-7.023661 6.356164-6.90411L5.858032-6.166874C5.489415-6.525529 4.98132-7.023661 4.024907-7.023661C2.161893-7.023661 .557908-5.439601 .557908-3.407223Z'/>
-</defs>
-<g id='page1'>
-<path d='M-47.875001-62.04687L-19.5273-53.54297' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M-47.875001-59.21094L-19.5273-50.70703' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M8.8203-62.04687L37.168-53.54297' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M8.8203-59.21094L37.168-50.70703' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M65.5113-62.04687L93.8593-53.54297' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M65.5113-59.21094L93.8593-50.70703' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M122.2073-62.04687L150.5543-53.54297' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M122.2073-59.21094L150.5543-50.70703' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M-19.5273-52.125L8.8203-60.62891' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M37.168-52.125L65.5113-60.62891' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M93.8593-52.125L122.2073-60.62891' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M-47.875001-60.62891L-67.7148-67.7148' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M150.5543-52.125L170.3983-59.21094' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M-52.46875-56.230468H-43.28125V-65.03125H-52.46875Z' fill='#fff'/>
-<g transform='matrix(1 0 0 1 -3.5977 -.8479)'>
-<use x='-47.873651' y='-56.37768' xlink:href='#g0-67'/>
-</g>
-<path d='M-24.1211-47.72656H-14.9336V-56.527343H-24.1211Z' fill='#fff'/>
-<g transform='matrix(1 0 0 1 24.7491 7.6558)'>
-<use x='-47.873651' y='-56.37768' xlink:href='#g0-67'/>
-</g>
-<path d='M4.2266-56.230468H13.4141V-65.03125H4.2266Z' fill='#fff'/>
-<g transform='matrix(1 0 0 1 53.09595 -.8479)'>
-<use x='-47.873651' y='-56.37768' xlink:href='#g0-67'/>
-</g>
-<path d='M32.5742-47.72656H41.7617V-56.527343H32.5742Z' fill='#fff'/>
-<g transform='matrix(1 0 0 1 81.4427 7.6558)'>
-<use x='-47.873651' y='-56.37768' xlink:href='#g0-67'/>
-</g>
-<path d='M60.9183-56.230468H70.1093V-65.03125H60.9183Z' fill='#fff'/>
-<g transform='matrix(1 0 0 1 109.7896 -.8479)'>
-<use x='-47.873651' y='-56.37768' xlink:href='#g0-67'/>
-</g>
-<path d='M89.2653-47.72656H98.4533V-56.527343H89.2653Z' fill='#fff'/>
-<g transform='matrix(1 0 0 1 138.1364 7.6558)'>
-<use x='-47.873651' y='-56.37768' xlink:href='#g0-67'/>
-</g>
-<path d='M117.6133-56.230468H126.8003V-65.03125H117.6133Z' fill='#fff'/>
-<g transform='matrix(1 0 0 1 166.4827 -.8479)'>
-<use x='-47.873651' y='-56.37768' xlink:href='#g0-67'/>
-</g>
-<path d='M145.9613-47.72656H155.1483V-56.527343H145.9613Z' fill='#fff'/>
-<g transform='matrix(1 0 0 1 194.8297 7.6558)'>
-<use x='-47.873651' y='-56.37768' xlink:href='#g0-67'/>
-</g>
-<path d='M-47.875001-16.6914L-19.5273-8.1875' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M-47.875001-13.8555L-19.5273-5.3516' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M8.8203-16.6914L37.168-8.1875' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M8.8203-13.8555L37.168-5.3516' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M65.5113-16.6914L93.8593-8.1875' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M65.5113-13.8555L93.8593-5.3516' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M122.2073-16.6914L150.5543-8.1875' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M122.2073-13.8555L150.5543-5.3516' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M-19.5273-6.7695L8.8203-15.2734' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M37.168-6.7695L65.5113-15.2734' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M93.8593-6.7695L122.2073-15.2734' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M-47.875001-16.6914L-67.7148-23.7773' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M-47.875001-13.8555L-67.7148-20.9453' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M150.5543-8.1875L170.3983-15.2734' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M150.5543-5.3516L170.3983-12.4414' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M-52.46875-10.875H-43.28125V-19.6758H-52.46875Z' fill='#fff'/>
-<g transform='matrix(1 0 0 1 -3.5977 44.5072)'>
-<use x='-47.873651' y='-56.37768' xlink:href='#g0-67'/>
-</g>
-<path d='M-24.1211-2.3711H-14.9336V-11.1719H-24.1211Z' fill='#fff'/>
-<g transform='matrix(1 0 0 1 24.7491 53.01086)'>
-<use x='-47.873651' y='-56.37768' xlink:href='#g0-67'/>
-</g>
-<path d='M4.2266-10.875H13.4141V-19.6758H4.2266Z' fill='#fff'/>
-<g transform='matrix(1 0 0 1 53.09595 44.5072)'>
-<use x='-47.873651' y='-56.37768' xlink:href='#g0-67'/>
-</g>
-<path d='M32.5742-2.3711H41.7617V-11.1719H32.5742Z' fill='#fff'/>
-<g transform='matrix(1 0 0 1 81.4427 53.01086)'>
-<use x='-47.873651' y='-56.37768' xlink:href='#g0-67'/>
-</g>
-<path d='M60.9183-10.875H70.1093V-19.6758H60.9183Z' fill='#fff'/>
-<g transform='matrix(1 0 0 1 109.7896 44.5072)'>
-<use x='-47.873651' y='-56.37768' xlink:href='#g0-67'/>
-</g>
-<path d='M89.2653-2.3711H98.4533V-11.1719H89.2653Z' fill='#fff'/>
-<g transform='matrix(1 0 0 1 138.1364 53.01086)'>
-<use x='-47.873651' y='-56.37768' xlink:href='#g0-67'/>
-</g>
-<path d='M117.6133-10.875H126.8003V-19.6758H117.6133Z' fill='#fff'/>
-<g transform='matrix(1 0 0 1 166.4827 44.5072)'>
-<use x='-47.873651' y='-56.37768' xlink:href='#g0-67'/>
-</g>
-<path d='M145.9613-2.3711H155.1483V-11.1719H145.9613Z' fill='#fff'/>
-<g transform='matrix(1 0 0 1 194.8297 53.01086)'>
-<use x='-47.873651' y='-56.37768' xlink:href='#g0-67'/>
-</g>
-</g>
-</svg>
-</figure>
-
-
+   > ![[PLANCKS_2018_p2_f2.png]]
 
    The Hamiltonian for the periodic part of the Bloch wave function can be written as:
 
@@ -342,264 +144,57 @@ TBA equations represent the eigenvalue problem for the electron energies $e$. $|
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Trans-polyacetilene** (prof. dr. sc. Ivo Batistić, Università di Zagabria, Facoltà di Scienze, Dipartimento di Fisica)
+**Trans-poliacetilene** (prof. dr. sc. Ivo Batistić, Università di Zagabria, Facoltà di Scienze, Dipartimento di Fisica)
 
-Il trans-polyacetilene è un polimero, una molecola grande costituita da unità ripetute di carbonio e di idrogeno (CH), come mostrato alla figura (1):
+Il poliacetilene trans è un polimero, una molecola di grandi dimensioni costituita da unità ripetute formate da unità di carbonio e idrogeno (CH), come mostrato nella Figura (1):
 
-> **Figura 1:** Struttura di base di *trans*-poliacetilene.
->
-> 
+> **Figura 1:** Struttura di base del *trans*-poliacetilene. > > ![[PLANCKS_2018_p2_f1.png]]
 
-<figure class="tikz-fig">
-<!-- This file was generated by dvisvgm 3.2.2 -->
-<svg version='1.1' xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='249.85141pt' height='76.254083pt' viewBox='-68.01566 -64.691655 249.85141 76.254083'>
-<defs>
-<path id='g0-67' d='M7.571606-6.924035C7.571606-6.953923 7.551681-7.023661 7.462017-7.023661C7.43213-7.023661 7.422167-7.013699 7.312578-6.90411L6.615193-6.136986C6.525529-6.276463 6.067248-7.023661 4.961395-7.023661C2.739726-7.023661 .498132-4.821918 .498132-2.510585C.498132-.86675 1.673724 .219178 3.198007 .219178C4.064757 .219178 4.821918-.179328 5.349938-.637609C6.276463-1.454545 6.445828-2.361146 6.445828-2.391034C6.445828-2.49066 6.346202-2.49066 6.326276-2.49066C6.266501-2.49066 6.216687-2.470735 6.196762-2.391034C6.107098-2.102117 5.877958-1.39477 5.190535-.816936C4.503113-.259029 3.875467-.089664 3.35741-.089664C2.460772-.089664 1.404732-.607721 1.404732-2.161893C1.404732-2.729763 1.613948-4.343711 2.610212-5.50934C3.217933-6.216687 4.154421-6.714819 5.041096-6.714819C6.057285-6.714819 6.645081-5.947696 6.645081-4.79203C6.645081-4.393524 6.615193-4.383562 6.615193-4.283935S6.724782-4.184309 6.764633-4.184309C6.894147-4.184309 6.894147-4.204234 6.94396-4.383562L7.571606-6.924035Z'/>
-<path id='g0-72' d='M7.601494-6.03736C7.691158-6.396015 7.711083-6.495641 8.438356-6.495641C8.697385-6.495641 8.777086-6.495641 8.777086-6.694894C8.777086-6.804483 8.667497-6.804483 8.637609-6.804483C8.358655-6.804483 7.641345-6.774595 7.362391-6.774595C7.073474-6.774595 6.366127-6.804483 6.07721-6.804483C5.997509-6.804483 5.88792-6.804483 5.88792-6.60523C5.88792-6.495641 5.977584-6.495641 6.166874-6.495641C6.1868-6.495641 6.37609-6.495641 6.545455-6.475716C6.724782-6.455791 6.814446-6.445828 6.814446-6.316314C6.814446-6.276463 6.804483-6.256538 6.774595-6.127024L6.176837-3.696139H3.138232L3.726027-6.03736C3.815691-6.396015 3.845579-6.495641 4.562889-6.495641C4.821918-6.495641 4.901619-6.495641 4.901619-6.694894C4.901619-6.804483 4.79203-6.804483 4.762142-6.804483C4.483188-6.804483 3.765878-6.774595 3.486924-6.774595C3.198007-6.774595 2.49066-6.804483 2.201743-6.804483C2.122042-6.804483 2.012453-6.804483 2.012453-6.60523C2.012453-6.495641 2.102117-6.495641 2.291407-6.495641C2.311333-6.495641 2.500623-6.495641 2.669988-6.475716C2.849315-6.455791 2.938979-6.445828 2.938979-6.316314C2.938979-6.276463 2.929016-6.246575 2.899128-6.127024L1.564134-.777086C1.464508-.388543 1.444583-.308842 .657534-.308842C.478207-.308842 .388543-.308842 .388543-.109589C.388543 0 .508095 0 .52802 0C.806974 0 1.514321-.029888 1.793275-.029888C2.002491-.029888 2.221669-.019925 2.430884-.019925C2.650062-.019925 2.86924 0 3.078456 0C3.158157 0 3.277709 0 3.277709-.199253C3.277709-.308842 3.188045-.308842 2.998755-.308842C2.630137-.308842 2.351183-.308842 2.351183-.488169C2.351183-.547945 2.371108-.597758 2.381071-.657534L3.058531-3.387298H6.097136C5.678705-1.733499 5.449564-.787049 5.409714-.637609C5.310087-.318804 5.120797-.308842 4.503113-.308842C4.353674-.308842 4.26401-.308842 4.26401-.109589C4.26401 0 4.383562 0 4.403487 0C4.682441 0 5.389788-.029888 5.668742-.029888C5.877958-.029888 6.097136-.019925 6.306351-.019925C6.525529-.019925 6.744707 0 6.953923 0C7.033624 0 7.153176 0 7.153176-.199253C7.153176-.308842 7.063512-.308842 6.874222-.308842C6.505604-.308842 6.22665-.308842 6.22665-.488169C6.22665-.547945 6.246575-.597758 6.256538-.657534L7.601494-6.03736Z'/>
-</defs>
-<g id='page1'>
-<path d='M-47.2148-14.37109H-37.3906V-23.17187H-47.2148Z' fill='#fff'/>
-<g transform='matrix(1 0 0 1 24.4302 3.4039)'>
-<use x='-70.650512' y='-18.770872' xlink:href='#g0-67'/>
-</g>
-<path d='M9.4766-14.37109H19.3047V-23.17187H9.4766Z' fill='#fff'/>
-<g transform='matrix(1 0 0 1 81.1238 3.4039)'>
-<use x='-70.650512' y='-18.770872' xlink:href='#g0-67'/>
-</g>
-<path d='M66.1715-14.37109H75.9965V-23.17187H66.1715Z' fill='#fff'/>
-<g transform='matrix(1 0 0 1 137.8174 3.4039)'>
-<use x='-70.650512' y='-18.770872' xlink:href='#g0-67'/>
-</g>
-<path d='M122.8635-14.37109H132.6915V-23.17187H122.8635Z' fill='#fff'/>
-<g transform='matrix(1 0 0 1 194.5115 3.4039)'>
-<use x='-70.650512' y='-18.770872' xlink:href='#g0-67'/>
-</g>
-<path d='M-18.8711-29.9609H-9.043V-38.7617H-18.8711Z' fill='#fff'/>
-<g transform='matrix(1 0 0 1 52.777 -12.1869)'>
-<use x='-70.650512' y='-18.770872' xlink:href='#g0-67'/>
-</g>
-<path d='M37.8245-29.9609H47.6485V-38.7617H37.8245Z' fill='#fff'/>
-<g transform='matrix(1 0 0 1 109.4706 -12.1869)'>
-<use x='-70.650512' y='-18.770872' xlink:href='#g0-67'/>
-</g>
-<path d='M94.5155-29.9609H104.3435V-38.7617H94.5155Z' fill='#fff'/>
-<g transform='matrix(1 0 0 1 166.1642 -12.1869)'>
-<use x='-70.650512' y='-18.770872' xlink:href='#g0-67'/>
-</g>
-<path d='M151.2105-29.9609H161.0355V-38.7617H151.2105Z' fill='#fff'/>
-<g transform='matrix(1 0 0 1 222.8575 -12.1869)'>
-<use x='-70.650512' y='-18.770872' xlink:href='#g0-67'/>
-</g>
-<path d='M-13.957-34.3633L14.3906-18.769531' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M42.7385-34.3633L71.0825-18.769531' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M99.4295-34.3633L127.7775-18.769531' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-42.3047-18.769531L-13.957-34.3633' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-40.0352-22.45703L-11.6875-38.0469' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M14.3906-18.769531L42.7385-34.3633' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M16.6562-22.45703L45.0035-38.0469' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M71.0825-18.769531L99.4295-34.3633' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M73.3515-22.45703L101.6995-38.0469' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M127.7775-18.769531L156.1245-34.3633' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M130.0465-22.45703L158.3905-38.0469' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-42.3047-18.769531L-67.81641-34.3633' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-38.6172-20.1875L-64.12891-35.7773' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M156.1245-34.3633L181.6365-18.769531' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M156.1245-33.793L181.6365-23.02344' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-13.957-34.3633V-54.2031' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 52.1481 -39.1163)'>
-<use x='-70.650512' y='-18.770872' xlink:href='#g0-72'/>
-</g>
-<path d='M42.7385-34.3633V-54.2031' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 108.8417 -39.1163)'>
-<use x='-70.650512' y='-18.770872' xlink:href='#g0-72'/>
-</g>
-<path d='M99.4295-34.3633V-54.2031' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 165.5354 -39.1163)'>
-<use x='-70.650512' y='-18.770872' xlink:href='#g0-72'/>
-</g>
-<path d='M156.1245-34.3633V-54.2031' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 222.2285 -39.1163)'>
-<use x='-70.650512' y='-18.770872' xlink:href='#g0-72'/>
-</g>
-<path d='M-42.3047-18.769531V1.0703' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 23.8013 30.3333)'>
-<use x='-70.650512' y='-18.770872' xlink:href='#g0-72'/>
-</g>
-<path d='M14.3906-18.769531V1.0703' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 80.49492 30.3333)'>
-<use x='-70.650512' y='-18.770872' xlink:href='#g0-72'/>
-</g>
-<path d='M71.0825-18.769531V1.0703' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 137.1885 30.3333)'>
-<use x='-70.650512' y='-18.770872' xlink:href='#g0-72'/>
-</g>
-<path d='M127.7775-18.769531V1.0703' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 193.8825 30.3333)'>
-<use x='-70.650512' y='-18.770872' xlink:href='#g0-72'/>
-</g>
-</g>
-</svg>
-</figure>
+Nello stato fondamentale, il poliacetilene è una catena dimerizzata con legami tra gli atomi di carbonio alternati, corti e lunghi. La dimerizzazione è il risultato dell'instabilità di Peierls. Ogni atomo di carbonio possiede $p_z$ orbitali atomici, ciascuno occupato da un **singolo elettrone**. Vi è un sovrapposizione tra gli orbitali $p_z$ degli atomi di carbonio vicini, il che consente agli elettroni di saltare da un atomo all'altro e di propagarsi lungo la catena. Gli stati elettronici da considerare in questo problema sono composti da questi orbitali $p_z$. Tutti gli altri orbitali sono completamente occupati o vuoti e possono essere trascurati.
 
-
-
-In stato di base, il poliacetilene è una catena dimerizzata con legami alternativi brevi e lunghi tra atomi di carbonio. La dimerizzazione è il risultato dell'instabilità di Peierls. Ogni atomo di carbonio ha un'orbita atomica $p_z$ che è occupata da un singolo elettrone ****. C'è un sovrapposizione tra gli orbitali $p_z$ degli atomi di carbonio vicini, che consente agli elettroni di saltare da un atomo all'altro e di propagarsi lungo la catena. Gli stati elettronici da affrontare in questo problema sono composti da questi orbitali $p_z$. Tutti gli altri orbitali sono completamente occupati o vuoti e possono essere trascurati.
-
-Gli orbitali atomici non sono stati stazionari. Gli orbitali atomici hanno senso solo per gli atomi isolati. Per molecole, cristalli o polimeri la funzione d'onda di un elettrone può essere approssimata come una combinazione lineare di orbitali atomici. Ogni orbitale atomica entra nella combinazione lineare con un coefficiente/ampiezza $\psi_n$ ($n$ è l'indice atomico). In approssimazione a stretto legame (TBA), le ampiezze sconosciute $\psi_n$ soddisfano le seguenti equazioni (catena unidimensional):
+Gli orbitali atomici non sono stati stazionari. Gli orbitali atomici hanno senso solo per atomi isolati. Per molecole, cristalli o polimeri, la funzione d'onda di un elettrone può essere approssimata come combinazione lineare di orbitali atomici. Ciascun orbitale atomico entra nella combinazione lineare con un coefficiente/un'ampiezza $\psi_n$ ($n$ è l'indice atomico). Nell'approssimazione a legame forte (TBA), le ampiezze sconosciute $\psi_n$ soddisfano le seguenti equazioni (catena unidimensionale):
 
 $$e \cdot \psi_n = -t_{n,n-1}\,\psi_{n-1} - t_{n,n+1}\,\psi_{n+1} \qquad n = 0, \pm 1, \dots \text{ ($n$ is index of the atom)}$$
 
-Le equazioni TBA rappresentano il problema del valore proprio per le energie degli elettroni $e$. $|\psi_n|^2$ è la probabilità di trovare l'elettrone al $n$-esimo atomo. $t_{n,n\pm1}$ è un'ampiezza per l'elettronico che salta da $n$-th atom a $(n \pm 1)$-atom. Poiché il sovrapposizione tra gli orbitali atomici dipende dalla distanza tra gli atomi, le ampiezze di salto, $t_{n,n\pm1}$, sono anche dipendenti dalla distanza.
+Le equazioni TBA rappresentano il problema agli autovalori per le energie dell'elettrone $e$. $|\psi_n|^2$ è la probabilità di trovare l'elettrone all'$n$-esimo atomo. $t_{n,n\pm1}$ è un'ampiezza per il salto dell'elettrone dal $n$-esimo atomo all'$(n \pm 1)$-esimo atomo. Poiché la sovrapposizione tra gli orbitali atomici dipende dalla distanza tra gli atomi, anche le ampiezze di salto, $t_{n,n\pm1}$, dipendono dalla distanza.
 
-1. Applicare l'approssimazione a stretto legame al poliacetilene per gli elettroni in orbitali $p_z$ e annotare le corrispondenti equazioni TBA. **(1 punto)**
-Applicare il teorema di Bloch alle ampiezze delle funzioni d'onda e scrivere il problema del valore proprio per la parte periodica della funzione d'onda di Bloch. **(1 punto)**
-Scopri come l'energia degli elettroni, $e$, dipende dal numero di onde. **(1 punto)**
-Qual è il divario energetico tra gli stati occupati e quelli non occupati se le ampiezze di salto per i legami corti e lunghi sono rispettivamente $2.875$ eV e $2.125$ eV. **(1 punto)**
+1. Applica l'approssimazione a legami forti al poliacetilene per gli elettroni negli orbitali $p_z$, e scrivi le equazioni TBA corrispondenti. **(1 punto)**
+Applica il teorema di Bloch alle ampiezze delle funzioni d'onda e scrivi il problema agli autovalori per la parte periodica della funzione d'onda di Bloch. **(1 punto)** Determina in che modo l'energia dell'elettrone, $e$, dipende dal numero d'onda. **(1 punto)** Qual è il gap energetico tra stati occupati e non occupati se le ampiezze di salto per legami corti e lunghi valgono rispettivamente $2.875$ eV e $2.125$ eV? **(1 punto)**
 
-**Signore:** Il poliacetilene è una catena dimerizzata con periodicità di due unità (CH). Il numero d'onda deve essere definito rispetto alla cellula di unità con due atomi di carbonio. Supponiamo che ci siano due distinte ampiezze di salto per il legame corto e lungo, ad esempio, $t_1$ e $t_2$.
+**Suggerimento:** Il poliacetilene è una catena dimerizzata con periodicità di due unità (CH). Il numero d'onda dovrebbe essere definito rispetto alla cella elementare contenente due atomi di carbonio. Si assuma che esistano due ampiezze di salto distinte per il legame corto e per il legame lungo, ad esempio $t_1$ e $t_2$.
 
-2. Qual è l'energia media degli elettroni di **polyacetilene non dimerizzato**. **(1 punto)**
-Supponiamo che l'ampiezza di salto per la catena non dimerizzata sia $2.5$ eV.
-Qual è l'energia media degli elettroni del polyacetilene dimerizzato. **(1 punto)**
+2. Qual è l'energia media degli elettroni del poliacetilene **non dimerizzato**? **(1 punto)**
+Si assuma che l'ampiezza di salto per la catena non dimerizzata sia $2.5$ eV. Qual è l'energia media dell'elettrone nel poliacetilene dimerizzato? **(1 punto)**
 
-**Signore:** Integrale ellittica del secondo tipo
+**Suggerimento:** Integrale ellittico di seconda specie
 
-   $$E(k) = \int_0^{\pi/2} dx \,\sqrt{1 - k^2 \sin^2 x}$$
+$$E(k) = \int_0^{\pi/2} dx \,\sqrt{1 - k^2 \sin^2 x}$$
 
-L'espansione asimptotica per $k$ vicino ma inferiore a 1 ($k' = \sqrt{1-k^2}$):
+Lo sviluppo asintotico per $k$ vicino ma inferiore a 1 ($k' = \sqrt{1-k^2}$):
 
-   $$E(k) \approx 1 + \frac{k'^2}{2}\left(\ln\frac{4}{k'} - \frac{1}{2}\right).$$
+$$E(k) \approx 1 + \frac{k'^2}{2}\left(\ln\frac{4}{k'} - \frac{1}{2}\right).$$
 
-3. Il poliacetilene è un isolante topologico. Un stato topologicamente diverso viene ottenuto quando il legame lungo diventa breve e il legame breve diventa lungo. Entrambi gli stati topologici sono illustrati nella figura (2):
+3. Il poliacetilene è un isolante topologico. Si ottiene uno stato topologicamente diverso quando il legame lungo diventa corto e il legame corto diventa lungo. Entrambi gli stati topologici sono mostrati nella Figura (2):
 
-> **Figura 2:** Stati topologicamente diversi del poliacetilene. Per semplicità, gli atomi di idrogeno vengono omessi.
-   >
-   > 
+> **Figura 2:** Stati topologicamente diversi del poliacetilene. Per semplicità, gli atomi di idrogeno sono omessi. > > ![[PLANCKS_2018_p2_f2.png]]
 
-<figure class="tikz-fig">
-<!-- This file was generated by dvisvgm 3.2.2 -->
-<svg version='1.1' xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='238.71086pt' height='65.64258pt' viewBox='-68.01368 -68.01368 238.71086 65.64258'>
-<defs>
-<path id='g0-67' d='M.557908-3.407223C.557908-1.344956 2.171856 .219178 4.024907 .219178C5.648817 .219178 6.625156-1.165629 6.625156-2.321295C6.625156-2.420922 6.625156-2.49066 6.495641-2.49066C6.386052-2.49066 6.386052-2.430884 6.37609-2.331258C6.296389-.9066 5.230386-.089664 4.144458-.089664C3.536737-.089664 1.58406-.428394 1.58406-3.39726C1.58406-6.37609 3.526775-6.714819 4.134496-6.714819C5.220423-6.714819 6.107098-5.808219 6.306351-4.353674C6.326276-4.214197 6.326276-4.184309 6.465753-4.184309C6.625156-4.184309 6.625156-4.214197 6.625156-4.423412V-6.784558C6.625156-6.953923 6.625156-7.023661 6.515567-7.023661C6.475716-7.023661 6.435866-7.023661 6.356164-6.90411L5.858032-6.166874C5.489415-6.525529 4.98132-7.023661 4.024907-7.023661C2.161893-7.023661 .557908-5.439601 .557908-3.407223Z'/>
-</defs>
-<g id='page1'>
-<path d='M-47.875001-62.04687L-19.5273-53.54297' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M-47.875001-59.21094L-19.5273-50.70703' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M8.8203-62.04687L37.168-53.54297' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M8.8203-59.21094L37.168-50.70703' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M65.5113-62.04687L93.8593-53.54297' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M65.5113-59.21094L93.8593-50.70703' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M122.2073-62.04687L150.5543-53.54297' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M122.2073-59.21094L150.5543-50.70703' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M-19.5273-52.125L8.8203-60.62891' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M37.168-52.125L65.5113-60.62891' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M93.8593-52.125L122.2073-60.62891' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M-47.875001-60.62891L-67.7148-67.7148' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M150.5543-52.125L170.3983-59.21094' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M-52.46875-56.230468H-43.28125V-65.03125H-52.46875Z' fill='#fff'/>
-<g transform='matrix(1 0 0 1 -3.5977 -.8479)'>
-<use x='-47.873651' y='-56.37768' xlink:href='#g0-67'/>
-</g>
-<path d='M-24.1211-47.72656H-14.9336V-56.527343H-24.1211Z' fill='#fff'/>
-<g transform='matrix(1 0 0 1 24.7491 7.6558)'>
-<use x='-47.873651' y='-56.37768' xlink:href='#g0-67'/>
-</g>
-<path d='M4.2266-56.230468H13.4141V-65.03125H4.2266Z' fill='#fff'/>
-<g transform='matrix(1 0 0 1 53.09595 -.8479)'>
-<use x='-47.873651' y='-56.37768' xlink:href='#g0-67'/>
-</g>
-<path d='M32.5742-47.72656H41.7617V-56.527343H32.5742Z' fill='#fff'/>
-<g transform='matrix(1 0 0 1 81.4427 7.6558)'>
-<use x='-47.873651' y='-56.37768' xlink:href='#g0-67'/>
-</g>
-<path d='M60.9183-56.230468H70.1093V-65.03125H60.9183Z' fill='#fff'/>
-<g transform='matrix(1 0 0 1 109.7896 -.8479)'>
-<use x='-47.873651' y='-56.37768' xlink:href='#g0-67'/>
-</g>
-<path d='M89.2653-47.72656H98.4533V-56.527343H89.2653Z' fill='#fff'/>
-<g transform='matrix(1 0 0 1 138.1364 7.6558)'>
-<use x='-47.873651' y='-56.37768' xlink:href='#g0-67'/>
-</g>
-<path d='M117.6133-56.230468H126.8003V-65.03125H117.6133Z' fill='#fff'/>
-<g transform='matrix(1 0 0 1 166.4827 -.8479)'>
-<use x='-47.873651' y='-56.37768' xlink:href='#g0-67'/>
-</g>
-<path d='M145.9613-47.72656H155.1483V-56.527343H145.9613Z' fill='#fff'/>
-<g transform='matrix(1 0 0 1 194.8297 7.6558)'>
-<use x='-47.873651' y='-56.37768' xlink:href='#g0-67'/>
-</g>
-<path d='M-47.875001-16.6914L-19.5273-8.1875' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M-47.875001-13.8555L-19.5273-5.3516' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M8.8203-16.6914L37.168-8.1875' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M8.8203-13.8555L37.168-5.3516' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M65.5113-16.6914L93.8593-8.1875' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M65.5113-13.8555L93.8593-5.3516' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M122.2073-16.6914L150.5543-8.1875' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M122.2073-13.8555L150.5543-5.3516' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M-19.5273-6.7695L8.8203-15.2734' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M37.168-6.7695L65.5113-15.2734' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M93.8593-6.7695L122.2073-15.2734' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M-47.875001-16.6914L-67.7148-23.7773' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M-47.875001-13.8555L-67.7148-20.9453' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M150.5543-8.1875L170.3983-15.2734' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M150.5543-5.3516L170.3983-12.4414' stroke='#000' fill='none' stroke-width='.59776' stroke-miterlimit='10'/>
-<path d='M-52.46875-10.875H-43.28125V-19.6758H-52.46875Z' fill='#fff'/>
-<g transform='matrix(1 0 0 1 -3.5977 44.5072)'>
-<use x='-47.873651' y='-56.37768' xlink:href='#g0-67'/>
-</g>
-<path d='M-24.1211-2.3711H-14.9336V-11.1719H-24.1211Z' fill='#fff'/>
-<g transform='matrix(1 0 0 1 24.7491 53.01086)'>
-<use x='-47.873651' y='-56.37768' xlink:href='#g0-67'/>
-</g>
-<path d='M4.2266-10.875H13.4141V-19.6758H4.2266Z' fill='#fff'/>
-<g transform='matrix(1 0 0 1 53.09595 44.5072)'>
-<use x='-47.873651' y='-56.37768' xlink:href='#g0-67'/>
-</g>
-<path d='M32.5742-2.3711H41.7617V-11.1719H32.5742Z' fill='#fff'/>
-<g transform='matrix(1 0 0 1 81.4427 53.01086)'>
-<use x='-47.873651' y='-56.37768' xlink:href='#g0-67'/>
-</g>
-<path d='M60.9183-10.875H70.1093V-19.6758H60.9183Z' fill='#fff'/>
-<g transform='matrix(1 0 0 1 109.7896 44.5072)'>
-<use x='-47.873651' y='-56.37768' xlink:href='#g0-67'/>
-</g>
-<path d='M89.2653-2.3711H98.4533V-11.1719H89.2653Z' fill='#fff'/>
-<g transform='matrix(1 0 0 1 138.1364 53.01086)'>
-<use x='-47.873651' y='-56.37768' xlink:href='#g0-67'/>
-</g>
-<path d='M117.6133-10.875H126.8003V-19.6758H117.6133Z' fill='#fff'/>
-<g transform='matrix(1 0 0 1 166.4827 44.5072)'>
-<use x='-47.873651' y='-56.37768' xlink:href='#g0-67'/>
-</g>
-<path d='M145.9613-2.3711H155.1483V-11.1719H145.9613Z' fill='#fff'/>
-<g transform='matrix(1 0 0 1 194.8297 53.01086)'>
-<use x='-47.873651' y='-56.37768' xlink:href='#g0-67'/>
-</g>
-</g>
-</svg>
-</figure>
+L'hamiltoniana per la parte periodica della funzione d'onda di Bloch può essere scritta come:
 
+$$H(q) = \sigma_x\,h_x(q) + \sigma_y\,h_y(q).$$
 
+Scrivi le funzioni $h_x(q)$ e $h_y(q)$. **(1 punto)**
 
-L'Hamiltonian per la parte periodica della funzione di onde di Bloch può essere scritto come:
+Qual è il numero di avvolgimento attorno all'origine, $(0,0)$, della curva $(h_x(q), h_y(q))$ per ciascuno stato topologico, quando $q$ varia su tutti i vettori d'onda nella prima zona di Brillouin, dai valori negativi a quelli positivi? **(1 punto)**
 
-   $$H(q) = \sigma_x\,h_x(q) + \sigma_y\,h_y(q).$$
+**Suggerimento:** Matrici di Pauli:
 
-Scrittore delle funzioni $h_x(q)$ e $h_y(q)$. **(1 punto)**
+$$\sigma_x = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix} \qquad \sigma_y = \begin{pmatrix} 0 & -\mathrm{i} \\ \mathrm{i} & 0 \end{pmatrix}$$
 
-Qual è il numero di curvatura intorno all'origine, $(0,0)$, della curva $(h_x(q), h_y(q))$ per ogni stato topologico, quando $q$ corre su tutti i vettori d'onda nella prima zona di Brillouin, da valori negativi a valori positivi. **(1 punto)**
+4. Si consideri la catena di poliacetilene con un difetto che separa due stati topologici, come mostrato nella Figura (3):
 
-**Signore:** Matrici Pauli:
+> **Figura 3:** Due tipi di difetti topologici (indicati con dei cerchi) nel poliacetilene, che separano gli stati topologici diversi. > > ![[PLANCKS_2018_p2_f3.png]]
 
-   $$\sigma_x = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix} \qquad \sigma_y = \begin{pmatrix} 0 & -\mathrm{i} \\ \mathrm{i} & 0 \end{pmatrix}$$
-
-4. Considera la catena di poliacetilene con un difetto che separa due stati topologici, come mostrato alla figura (3):
-
-> **Figura 3:** Due tipi di difetti topologici (etichettati con cerchi) nel poliacetilene che separano i diversi stati topologici.
-   >
-   > ![[PLANCKS_2018_p2_f3.png]]
-
-Dimostrare l'esistenza dello stato di elettroni con l'energia $e = 0$ (all'interno del gap; chiamato anche **stato di bordo**), localizzata intorno al difetto per entrambi i tipi di difetto. **(2 punti)**
+Dimostrare l'esistenza dello stato elettronico con energia $e = 0$ (all'interno del gap; detto anche **stato di bordo**), localizzato attorno al difetto per entrambi i tipi di difetto. **(2 punti)**
 
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1_oHlHHyZf-EUCL1HPWO1cvPNlF7kApZF/view)
 **Topic:** [[Modern-Quantum Physics]], [[Chemistry]]
@@ -609,7 +204,7 @@ Dimostrare l'esistenza dello stato di elettroni con l'energia $e = 0$ (all'inter
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="PLANCKS 2018 — Zagreb — Quesito 3" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/special-relativity,argomento/fisica-moderna,difficolta/5,multidisciplina/multi"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="PLANCKS 2018 — Zagreb — Quesito 3" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/special-relativity,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -704,85 +299,85 @@ The purpose of this problem is to determine how this accelerated observer sees c
 
 <div class="qlang-split" data-lang="it"></div>
 
-**L'effetto Unruh** (Grgur Šimunić, mag. phys., University of Zagreb, Faculty of Science, Department of Physics)
+**L'effetto Unruh** (Grgur Šimunić, mag. phys., Università di Zagabria, Facoltà di Scienze, Dipartimento di Fisica)
 
-Si consideri uno spaziotempo piatto di dimensione $(1+1)$ con coordinate $(t,x)$ e metrica (useremo il termine metrica per il tensore metrico, non per la metrica vera e propria):
+Si consideri uno spaziotempo piatto di dimensione $(1+1)$ con coordinate $(t,x)$ e metrica (utilizzeremo il termine "metrica" per il tensore metrico, non per la metrica effettiva):
 
 $$
 g_{ab} = -(\mathrm{d}t)_a(\mathrm{d}t)_b + (\mathrm{d}x)_a(\mathrm{d}x)_b. \tag{1}
 $$
 
-Qui (e in quel che segue) usiamo la notazione a indici astratti per denotare i tipi tensoriali e $(\mathrm{d}t)_a$ e $(\mathrm{d}x)_a$ sono uno-forme di base coordinata nello spazio cotangente (una varietà ortonormale e il prodotto di 1-forme si intende come prodotto tensoriale). Utilizziamo inoltre il sistema di unità naturali ($c = G = \hbar = k_B = \epsilon_0 = 1$). Consideriamo poi un osservatore che si muove con accelerazione propria costante $a^a$ in questo spaziotempo e siano $(\tau,\xi)$ le coordinate misurate da questo osservatore. Inoltre, sia $a = \sqrt{|a^a a_a|}$.
+Qui (e in quanto segue) utilizziamo la notazione con indici astratti per denotare i tipi di tensore, e $(\mathrm{d}t)_a$ e $(\mathrm{d}x)_a$ sono 1-forme della base coordinata nello spazio cotangente (si intende che una varietà ortonormale e il prodotto di 1-forme costituiscano un prodotto tensoriale). Utilizziamo inoltre il sistema di unità naturali ($c = G = \hbar = k_B = \epsilon_0 = 1$). Successivamente, si consideri un osservatore che si muove con accelerazione propria costante $a^a$ in questo spaziotempo, e si ponga che $(\tau,\xi)$ siano le coordinate misurate da tale osservatore. Inoltre, si ponga $a = \sqrt{|a^a a_a|}$.
 
-Lo scopo di questo problema è determinare come questo osservatore accelerato vede certi effetti fisici. Più precisamente, se un osservatore inerziale vede un certo sistema fisico in uno stato fondamentale, determineremo in quale stato l'osservatore accelerato vedrà lo stesso sistema. Il sistema fisico di interesse qui sarà il sistema costituito da particelle elementari che descriviamo mediante certi campi. Qui considereremo solo il caso più semplice di particelle scalari prive di massa.
+Lo scopo di questo problema è determinare come questo osservatore accelerato percepisce alcuni effetti fisici. Più precisamente, se un osservatore inerziale osserva un certo sistema fisico in uno stato fondamentale, determineremo in quale stato l'osservatore accelerato osserverà lo stesso sistema. Il sistema fisico di interesse qui sarà il sistema costituito da particelle elementari che descriviamo mediante certi campi. Qui considereremo solo il caso più semplice delle particelle scalari prive di massa.
 
-1. Trovare le funzioni di transizione tra il riferimento di laboratorio e il riferimento dell'osservatore accelerato. Esprimere la metrica nelle coordinate $(\tau,\xi)$. Assumere le seguenti condizioni iniziali per l'osservatore accelerato:
+1. Trova le funzioni di transizione tra il sistema di riferimento del laboratorio e il sistema di riferimento dell'osservatore accelerato. Esprimi la metrica nelle coordinate $(\tau,\xi)$. Supponi le seguenti condizioni iniziali per l'osservatore accelerato:
 
-   $$
-   x^a(\tau = 0) = \left(0, \frac{1}{a}\right), \tag{2}
-   $$
+$$
+x^a(\tau = 0) = \left(0, \frac{1}{a}\right), \tag{2}
+$$
 
-   $$
-   \left.\frac{\mathrm{d}x^a}{\mathrm{d}\tau}\right|_{\tau = 0} = (1, 0). \tag{3}
-   $$
+$$
+\left.\frac{\mathrm{d}x^a}{\mathrm{d}\tau}\right|_{\tau = 0} = (1, 0). \tag{3}
+$$
 
-   **(1 point)**
+**(1 punto)**
 
-2. Trovare la funzione $\xi(\xi)$ tale che la metrica $g_{ab}$ sia proporzionale a $(-(\mathrm{d}\tau)_a(\mathrm{d}\tau)_b + (\mathrm{d}\xi)_a(\mathrm{d}\xi)_b)$ e determinare il fattore di proporzionalità (assumere $\xi(\xi = 0) = 0$). Quali sono le funzioni di transizione tra i riferimenti $(t,x)$ e $(\tau,\xi)$? **(1 point)**
+2. Trovare la funzione $\xi(\xi)$ tale che la metrica $g_{ab}$ sia proporzionale a $(-(\mathrm{d}\tau)_a(\mathrm{d}\tau)_b + (\mathrm{d}\xi)_a(\mathrm{d}\xi)_b)$ e determinare il fattore di proporzionalità (si assuma $\xi(\xi = 0) = 0$). Quali sono le funzioni di transizione tra i sistemi di riferimento $(t,x)$ e $(\tau,\xi)$? **(1 punto)**
 
-3. Si consideri un campo scalare reale privo di massa $\phi$ descritto dall'azione:
+3. Si consideri un campo scalare reale senza massa $\phi$ descritto dall'azione:
 
-   $$
-   S[\phi] = -\frac{1}{2}\int \mathrm{d}^2x \sqrt{-g}\,g^{ab}\nabla_a\phi(x)\nabla_b\phi(x), \tag{4}
-   $$
+$$
+S[\phi] = -\frac{1}{2}\int \mathrm{d}^2x \sqrt{-g}\,g^{ab}\nabla_a\phi(x)\nabla_b\phi(x), \tag{4}
+$$
 
-   dove $g$ denota il determinante della metrica. Mostrare che $\phi$ può essere espresso nella forma seguente:
+dove $g$ denota il determinante della metrica. Dimostrare che $\phi$ può essere espresso nella seguente forma:
 
-   $$
-   \phi(t,x) = \frac{1}{2\sqrt{\pi}}\int_{-\infty}^{\infty}\frac{\mathrm{d}k}{\sqrt{|k|}}\left(a_k^- e^{\mathrm{i}k x - \mathrm{i}|k|t} + a_k^+ e^{-\mathrm{i}k x + \mathrm{i}|k|t}\right), \tag{5}
-   $$
+$$
+\phi(t,x) = \frac{1}{2\sqrt{\pi}}\int_{-\infty}^{\infty}\frac{\mathrm{d}k}{\sqrt{|k|}}\left(a_k^- e^{\mathrm{i}k x - \mathrm{i}|k|t} + a_k^+ e^{-\mathrm{i}k x + \mathrm{i}|k|t}\right), \tag{5}
+$$
 
-   $$
-   \phi(\tau,\xi) = \frac{1}{2\sqrt{\pi}}\int_{-\infty}^{\infty}\frac{\mathrm{d}k}{\sqrt{|k|}}\left(b_k^- e^{\mathrm{i}k\xi - \mathrm{i}|k|\tau} + b_k^+ e^{-\mathrm{i}k\xi + \mathrm{i}|k|\tau}\right), \tag{6}
-   $$
+$$
+\phi(\tau,\xi) = \frac{1}{2\sqrt{\pi}}\int_{-\infty}^{\infty}\frac{\mathrm{d}k}{\sqrt{|k|}}\left(b_k^- e^{\mathrm{i}k\xi - \mathrm{i}|k|\tau} + b_k^+ e^{-\mathrm{i}k\xi + \mathrm{i}|k|\tau}\right), \tag{6}
+$$
 
-   dove $a_k^-, a_k^+, b_k^-, b_k^+ \in \mathbb{C}$. Sono $a_k^-$ e $a_k^+$ indipendenti? In caso affermativo, spiegare perché; in caso negativo, determinare la relazione tra loro. **(2 points)**
+dove $a_k^-, a_k^+, b_k^-, b_k^+ \in \mathbb{C}$. $a_k^-$ e $a_k^+$ sono indipendenti? In tal caso, spiega perché; in caso contrario, determina la relazione tra di esse. **(2 punti)**
 
-4. Eseguiamo una quantizzazione di questo campo rendendo $\phi, a_k^\pm, b_k^\pm$ operatori. Assumere le relazioni di commutazione canoniche:
+4. Effettuiamo una quantizzazione di questo campo costruendo operatori $\phi, a_k^\pm, b_k^\pm$. Si assumano le relazioni di commutazione canoniche:
 
-   $$
-   [\phi(t,x),\phi(t,y)] = [\dot{\phi}(t,x),\dot{\phi}(t,y)] = 0, \tag{7}
-   $$
+$$
+[\phi(t,x),\phi(t,y)] = [\dot{\phi}(t,x),\dot{\phi}(t,y)] = 0, \tag{7}
+$$
 
-   $$
-   [\phi(t,x),\dot{\phi}(t,y)] = \mathrm{i}\delta(x-y), \tag{8}
-   $$
+$$
+[\phi(t,x),\dot{\phi}(t,y)] = \mathrm{i}\delta(x-y), \tag{8}
+$$
 
-   dove il punto denota la derivazione rispetto a $t$. Come appaiono le relazioni di commutazione nelle coordinate $(\tau,\xi)$? Quali sono le relazioni di commutazione per $a_k^\pm$ e $b_k^\pm$? Quali di questi si possono identificare come operatori di creazione e quali come operatori di distruzione? **(1 point)**
+dove il punto denota la derivazione rispetto a $t$. Come appaiono le relazioni di commutazione nelle coordinate $(\tau,\xi)$? Quali sono le relazioni di commutazione per $a_k^\pm$ e $b_k^\pm$? Quali di questi possono essere identificati come operatori di creazione e quali come operatori di annichilazione? **(1 punto)**
 
-5. Esprimere il campo $\phi$ come funzione delle coordinate del cono luce:
+5. Esprimi il campo $\phi$ come funzione delle coordinate del cono luminoso:
 
-   $$
-   u = t - x, \ v = t + x, \tag{9}
-   $$
+$$
+u = t - x, \ v = t + x, \tag{9}
+$$
 
-   $$
-   \bar{u} = \tau - \bar{\xi}, \ \bar{v} = \tau + \bar{\xi}. \tag{10}
-   $$
+$$
+\bar{u} = \tau - \bar{\xi}, \ \bar{v} = \tau + \bar{\xi}. \tag{10}
+$$
 
-   **(1 point)**
+**(1 punto)**
 
-6. Mostrare che l'operatore $b_\Omega^-$ può essere espresso come:
+6. Dimostrare che l'operatore $b_\Omega^-$ può essere espresso come:
 
-   $$
-   b_\Omega^- = \int_0^\infty \mathrm{d}\omega \sqrt{\frac{\Omega}{\omega}}\left(a_\omega^- F(\omega,\Omega) + a_\omega^+ F(-\omega,\Omega)\right), \tag{11}
-   $$
+$$
+b_\Omega^- = \int_0^\infty \mathrm{d}\omega \sqrt{\frac{\Omega}{\omega}}\left(a_\omega^- F(\omega,\Omega) + a_\omega^+ F(-\omega,\Omega)\right), \tag{11}
+$$
 
-   dove $F$ è una certa funzione complessa di due variabili. Determinare la funzione $F$. **(1 point)**
+dove $F$ è una certa funzione complessa di due variabili. Determina la funzione $F$. **(1 punto)**
 
-7. Definire gli stati di vuoto per gli osservatori di laboratorio e accelerato. Se il campo è nello stato di vuoto dell'osservatore di laboratorio, determinare qual è la densità di particelle $n_\Omega$ di particelle con impulso $\Omega$ che l'osservatore accelerato misura. Come possiamo interpretare questi risultati?
+7. Definisci gli stati di vuoto per gli osservatori di laboratorio e per quelli in accelerazione. Se il campo si trova nello stato di vuoto dell'osservatore di laboratorio, determina quale sia la densità di particelle $n_\Omega$ delle particelle con momento $\Omega$ misurate dall'osservatore accelerato. Come possiamo interpretare questi risultati?
 
-   *Suggerimento:* Per calcolare $n_\Omega$, mostrare dapprima che $F(\omega,\Omega)$ e $F(-\omega,\Omega)$ sono proporzionali e determinare il fattore di proporzionalità. **(3 points)**
+*Suggerimento:* Per calcolare $n_\Omega$, mostra innanzitutto che $F(\omega,\Omega)$ e $F(-\omega,\Omega)$ sono proporzionali e determina il fattore di proporzionalità. **(3 punti)**
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1_oHlHHyZf-EUCL1HPWO1cvPNlF7kApZF/view)
 **Topic:** [[Special Relativity]], [[Modern-Quantum Physics]]
@@ -792,7 +387,7 @@ Lo scopo di questo problema è determinare come questo osservatore accelerato ve
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="PLANCKS 2018 — Zagreb — Quesito 4" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/astrophysics,argomento/gravitazione-e-astrofisica,difficolta/5,multidisciplina/multi,object/atom,object/star"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="PLANCKS 2018 — Zagreb — Quesito 4" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/astrophysics,argomento/gravitazione-e-astrofisica,difficolta/5,multidisciplina/multi,object/atom,object/star,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -823,21 +418,19 @@ A number of radio telescopes (e.g. LOFAR in the Netherlands; MWA in Australia; a
 
 <div class="qlang-split" data-lang="it"></div>
 
-Signale di 21 cm spostato in rosso dell'epoca della reionizzazione sc. Vibor Jelić, Istituto Ruđer Bošković)
+**Segnale a 21 cm spostato verso il rosso dall'Epoca della Reionizzazione** (dr. sc. Vibor Jelić, Istituto Ruđer Bošković)
 
-Numerosi radiotelescopi (es. LOFAR nei Paesi Bassi; MWA in Australia; e HERA in Sudafrica) mirano a rilevare la linea iperfina di idrogeno neutro di 21 cm spostata in rosso dall'Epoca della Reionizzazione (EoR), un periodo fondamentale nella storia dell'Universo durante il quale il gas cosmico onnipervasivo è stato ionizzato dalla radiazione delle prime "star".
+Diversi radiotelescopi (ad esempio LOFAR nei Paesi Bassi, MWA in Australia e HERA in Sudafrica) mirano a rilevare la riga iperfine a 21 cm, spostata verso il rosso, dell'idrogeno neutro proveniente dall'Epoca della Reionizzazione (EoR), un periodo cruciale nella storia dell'Universo durante il quale il gas cosmico onnipresente fu ionizzato dalla radiazione delle prime "stelle".
 
-1. Calcolare l'intervallo di frequenze al quale un radiotelescopio deve essere sensibile per rilevare il segnale cosmologico di 21 cm. Le attuali limitazioni di osservazione suggeriscono che l'Eor si è verificata approssimativamente nei spostamenti rossi di 6 e 15. **(2 punti)**
+1. Calcolare l'intervallo di frequenze a cui un radiotelescopio deve essere sensibile per rilevare il segnale cosmologico da 21 cm. I vincoli osservativi attuali suggeriscono che l'EoR si sia verificato approssimativamente nell'intervallo di spostamenti verso il rosso compreso tra 6 e 15. **(2 punti)**
 
-2. Scrivere l'equazione del trasferimento radiativo lungo una linea di visione attraverso una nube di idrogeno di profondità ottica **$\tau_\nu$, definita come l'integrale del coefficiente di assorbimento $(\alpha_\nu)$ lungo il percorso attraverso la nube. La luminosità * o l'intensità specifica * $I_\nu$ delle emissioni che emergono dalla nuvola a frequenza $\nu$ deve essere quantificata con la temperatura di luminosità * * $T_b(\nu)$ equivalente a quella $I_\nu = B_\nu(T_b)$, dove $B_\nu$ è la funzione Planck. Per l'emissione di fondo si considera solo l'emissione di fondo cosmico a microonde (CMB), l'emissione dell'universo come corpo nero. Supponiamo l'assenza di dispersioni lungo il sentiero. Per un'illustrazione, vedere figura 1.**(2 punti) 
+2. Scrivere l'equazione del trasferimento radiativo lungo una linea di vista che attraversa una nube di idrogeno avente una *profondità ottica* $\tau_\nu$, definita come l'integrale del coefficiente di assorbimento $(\alpha_\nu)$ lungo il percorso attraverso la nube. La *luminosità o intensità specifica* $I_\nu$ dell'emissione che emerge dalla nube alla frequenza $\nu$ deve essere quantificata mediante la *temperatura di luminosità* equivalente $T_b(\nu)$ tale che $I_\nu = B_\nu(T_b)$, dove $B_\nu$ è la funzione di Planck. Per l'emissione di fondo, si consideri solo il fondo cosmico di microonde (CMB), ossia l'emissione dell'universo come corpo nero. Si assuma l'assenza di qualsiasi scattering lungo il percorso. Per un'illustrazione, si veda la Figura 1. **(2 punti)**
 
-3. Risolvere l'equazione del trasferimento radiativo, ottenendo la temperatura di luminosità della radiazione emergente a frequenza $\nu$. Supponiamo una temperatura di eccitazione uniforme $T_{ex}$ attraverso una nuvola. La temperatura di eccitazione della linea di 21 cm è nota come temperatura di spin $T_S$. La temperatura di spin è definita attraverso il rapporto tra le densità numeriche $n_i$ degli atomi di idrogeno nei due livelli iperfini (1 singolo S, $n_0$, e livelli triplet 1S, $n_1$). Scrivere l'equazione per la temperatura di rotazione, se il rapporto dei fattori di degenerazione statistica dei due livelli è $g_1/g_0 = 3$. **(3 punti)**
+3. Risolvi l'equazione del trasferimento radiativo, ottenendo la temperatura di luminosità della radiazione emergente alla frequenza $\nu$. Assumi una temperatura di eccitazione uniforme $T_{ex}$ all'interno di una nube. La temperatura di eccitazione della riga da 21 cm è nota come temperatura di spin $T_S$. La temperatura di spin è definita tramite il rapporto tra le densità numeriche $n_i$ degli atomi di idrogeno nei due livelli iperfini (livello singoletto 1S, $n_0$, e livelli tripletti 1S, $n_1$). Scrivi l'equazione per la temperatura di spin, se il rapporto dei fattori di degenerazione statistica dei due livelli è $g_1/g_0 = 3$. **(3 punti)**
 
-4. Cosa succede se la nuvola intermedia e la radiazione cosmica di fondo a microonde sono in equilibrio termodinamico? Parlate se la misurazione in un caso simile rivela qualcosa di interessante sulla nube che interviene? In caso contrario, proporre le condizioni in cui la misurazione avrà successo. Spiegate il motivo. **(3 punti)**
+4. Cosa accade se la nube interponendosi e la radiazione cosmica di fondo a microonde sono in equilibrio termodinamico? Discuti se, in tal caso, la misura riveli qualcosa di interessante riguardo alla nube interponendosi. In caso contrario, proponi condizioni in cui la misura avrà successo. Spiega perché. **(3 punti)**
 
-> **Figura 4:** Un'illustrazione dei vari componenti rilevanti per il problema del trasferimento radiativo: la radiazione di fondo (CMB) che attraversa una nube di idrogeno di profondità ottica $\tau_\nu$ e emerge con la temperatura di luminosità $T_b$. La temperatura di eccitazione della linea di 21 cm associata alla nube di idrogeno è nota come temperatura di spin $T_S$.
->
-> ![[PLANCKS_2018_p4_f1.png]]
+> **Figura 4:** Un'illustrazione di vari componenti rilevanti per il problema del trasferimento radiativo: la radiazione di fondo (CMB) che attraversa una nube di idrogeno con profondità ottica $\tau_\nu$ e emerge con la temperatura di luminosità $T_b$. La temperatura di eccitazione della riga a 21 cm associata alla nube di idrogeno è nota come temperatura di spin $T_S$. > > ![[PLANCKS_2018_p4_f1.png]]
 
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1_oHlHHyZf-EUCL1HPWO1cvPNlF7kApZF/view)
 **Topic:** [[Astrophysics]], [[Thermodynamics]]
@@ -847,7 +440,7 @@ Numerosi radiotelescopi (es. LOFAR nei Paesi Bassi; MWA in Australia; e HERA in 
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="PLANCKS 2018 — Zagreb — Quesito 5" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/magnetism,argomento/elettromagnetismo,difficolta/5,multidisciplina/multi,object/point-charge,object/magnet"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="PLANCKS 2018 — Zagreb — Quesito 5" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/magnetism,argomento/elettromagnetismo,difficolta/5,multidisciplina/multi,object/point-charge,object/magnet,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -888,31 +481,31 @@ After following these steps, you have found all constants of motion and calculat
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Movimento della carica puntaria in presenza del monopolio magnetico** (dr. sc. Bruno Klajn, Università di Zagabria, Facoltà di Scienze, Dipartimento di Fisica)
+**Moto di una carica puntiforme in presenza del monopolo magnetico** (dr. sc. Bruno Klajn, Università di Zagabria, Facoltà di Scienze, Dipartimento di Fisica)
 
-Durante il corso di laurea in fisica, lo studente si familiarizza con sistemi fisici di fondamentale importanza, come il problema di Kepler e l'oscillato armonico, entrambi esattamente risolvibili. C'è tuttavia un altro sistema di importanza simile, che raramente viene menzionato nei libri di fisica standard: è il movimento della carica puntaria $q$ in presenza di un monopolio magnetico fisso $g$. In questo problema, esaminerete alcune proprietà elementari di questo sistema.
+Durante il corso di laurea triennale in fisica, lo studente viene familiarizzato con sistemi fisici di importanza fondamentale, come il problema di Keplero e l'oscillatore armonico, entrambi risolvibili esattamente. Esiste tuttavia un ulteriore sistema, di pari livello di importanza, di cui si parla raramente nei testi di fisica standard: si tratta del moto della carica puntiforme $q$ in presenza di un monopolo magnetico fisso $g$. In questo problema, si indagheranno alcune proprietà elementari di tale sistema.
 
-Il monopole magnetico $g$ deve essere fissato all'origine delle coordinate in modo da produrre il campo magnetostatico
+Sia il monopolo magnetico $g$ fissato all'origine delle coordinate in modo che generi il campo magnetostatico
 
 $$\vec{B} = \frac{\mu_0}{4\pi}\frac{g}{r^2}\hat{r},$$
 
-con $\hat{r}$ come vettore di posizione di un punto arbitrario nello spazio. Una particella puntata di carica elettrica $q$ e $m$ è libera di muoversi in presenza di questo campo. Supponiamo che tutto il movimento sia non relativistico.
+con $\hat{r}$ che rappresenta il vettore posizione di un punto arbitrario nello spazio. Una particella puntiforme di carica elettrica $q$ e $m$ può muoversi liberamente in presenza di questo campo. Si assuma che tutto il moto sia non relativistico.
 
-1. Dimostra che la forza di Lorentz che agisce sulla particella è perpendicolare alla sua velocità, $\vec{F} \perp \vec{v}$, e quindi, utilizzando questo fatto, dimostra che l'energia cinetica $T$ della particella è una costante di movimento. Inoltre, dimostrare che ciò implica che la particella si muove sempre a velocità costante, pari alla sua velocità iniziale $|\vec{v}| = v$. **(1 punto)**
+1. Dimostrare che la forza di Lorentz che agisce sulla particella è perpendicolare alla sua velocità, $\vec{F} \perp \vec{v}$, e poi, utilizzando questo fatto, mostrare che l'energia cinetica $T$ della particella è una costante del moto. Inoltre, mostrare che ciò implica che la particella si muove sempre a velocità costante, pari alla sua velocità iniziale $|\vec{v}| = v$. **(1 punto)**
 
-2. Allo stesso modo, mostrare che la forza di Lorentz è perpendicolare alla posizione istantanea della particella, $\vec{F} \perp \vec{r}$. Usando questo, e scrivendo il vettore di posizione della particella in termini di magnitudine e direzione, $\vec{r} = r\hat{r}$, derivi l'equazione differenziale per $r(t)$. Risolvi questa equazione con le condizioni iniziali a $t = 0$, $r(0) = r_{\min}$ e $\dot{r}(0) = 0$. Dal risolto $r(t)$, determinare il significato fisico di $r_{\min}$. **(2 punti)**
+2. Analogamente, dimostra che la forza di Lorentz è perpendicolare alla posizione istantanea della particella, $\vec{F} \perp \vec{r}$. Utilizzando ciò e scrivendo il vettore posizione della particella in termini di modulo e direzione, $\vec{r} = r\hat{r}$, ricava l'equazione differenziale per $r(t)$. Risolvi questa equazione con le condizioni iniziali in $t = 0$, $r(0) = r_{\min}$ e $\dot{r}(0) = 0$. A partire dalla soluzione $r(t)$, determina il significato fisico di $r_{\min}$. **(2 punti)**
 
-3. Mostrare che, sebbra la coppia $\vec{\tau}$ che agisce sulla particella non sia scomparsa, può tuttavia essere scritta come derivata di un certo vettore, $\vec{\tau} = -\mathrm{d}\vec{L}_{em}/\mathrm{d}t$, il che implica che la quantità conservata per questo movimento non è la stessa momentum angolare della particella $\vec{L}$, ma piuttosto la combinazione $\vec{J} = \vec{L} + \vec{L}_{em}$. Calcolare esplicitamente il vettore $\vec{L}_{em}$. Verificare che il vettore $\vec{L}_{em}$ sia, infatti, il momento angolare del campo elettromagnetico definito dall'integrale
+3. Dimostrare che, sebbene la coppia di torsione $\vec{\tau}$ agente sulla particella non sia nulla, essa può comunque essere espressa come derivata di un certo vettore, $\vec{\tau} = -\mathrm{d}\vec{L}_{em}/\mathrm{d}t$; ciò implica che la grandezza conservata per questo moto non è il momento angolare della particella $\vec{L}$ in sé, bensì la combinazione $\vec{J} = \vec{L} + \vec{L}_{em}$. Calcolare esplicitamente il vettore $\vec{L}_{em}$. Verificare che il vettore $\vec{L}_{em}$ sia in effetti il momento angolare del campo elettromagnetico definito dall'integrale
 
-   $$\epsilon_0 \int_{\mathbb{R}^3} \vec{r} \times \left[\vec{E}(\vec{r}') \times \vec{B}(\vec{r}')\right] \mathrm{d}V',$$
+$$\epsilon_0 \int_{\mathbb{R}^3} \vec{r} \times \left[\vec{E}(\vec{r}') \times \vec{B}(\vec{r}')\right] \mathrm{d}V',$$
 
-in cui $\vec{E}$ è, nell'approssimazione non relativistica, solo il campo elettrostatico di carica $q$. Concludere che il vettore $\vec{J}$ rappresenta il momento angolare totale del sistema e calcolare la sua magnitudine $J$ in termini di quantità e condizioni iniziali conosciute. **(3 punti)**
+dove $\vec{E}$, nell'approssimazione non relativistica, è semplicemente il campo elettrostatico della carica $q$. Si concluda che il vettore $\vec{J}$ rappresenta il momento angolare totale del sistema e si calcoli il suo modulo $J$ in termini di grandezze note e condizioni iniziali. **(3 punti)**
 
-4. Ora introdurre gli assi di coordinate con l'asse $z$ che punta lungo il vettore $\vec{J}$ e utilizzare le coordinate sferiche standard in quanto segue. Calcolare la quantità $\vec{r}\cdot\vec{J}$ e utilizzarla per trovare la dipendenza temporale dell'angolo zenit $\theta(t)$. In che tipo di superficie la particella è costretta a muoversi? Se sì, identificate la superficie in questione. **(2 punti)**
+4. Ora introduci gli assi coordinati con l'asse $z$ orientato lungo il vettore $\vec{J}$ e, nel seguito, utilizza le coordinate sferiche standard. Calcola la grandezza $\vec{r}\cdot\vec{J}$ e usala per determinare la dipendenza temporale dell'angolo zenitale $\theta(t)$. Su che tipo di superficie la particella è vincolata a muoversi? In tal caso, identifica la superficie in questione. **(2 punti)**
 
-5. Infine, dall'espressione $\vec{r}\times\vec{J}$ si determina l'equazione di movimento per $\dot{r}$. Riscrivere l'equazione ottenuta nel sistema di coordinate introdotto sopra e ottenere l'equazione differenziale per l'angolo azimuthal $\varphi(t)$. Risolvere l'equazione differenziale con la condizione iniziale $\varphi(0) = 0$. **(2 punti)**
+5. Infine, a partire dall'espressione $\vec{r}\times\vec{J}$, determina l'equazione del moto per $\dot{r}$. Riscrivi l'equazione ottenuta nel sistema di coordinate introdotto sopra e ottieni l'equazione differenziale per l'angolo azimutale $\varphi(t)$. Risolvi l'equazione differenziale con la condizione iniziale $\varphi(0) = 0$. **(2 punti)**
 
-Dopo aver seguito questi passaggi, hai trovato tutte le costanti di movimento e calcolato la traiettoria della particella. Pertanto, avete completamente risolto il problema del movimento delle particelle cariche in presenza di monopoli magnetici.
+Dopo aver seguito questi passaggi, hai trovato tutte le costanti del moto e calcolato la traiettoria della particella. Pertanto, hai risolto completamente il problema del moto di una particella carica in presenza di monopoli magnetici.
 
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1_oHlHHyZf-EUCL1HPWO1cvPNlF7kApZF/view)
 **Topic:** [[Magnetism]], [[Newtonian Mechanics]]
@@ -922,7 +515,7 @@ Dopo aver seguito questi passaggi, hai trovato tutte le costanti di movimento e 
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="PLANCKS 2018 — Zagreb — Quesito 6" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/astrophysics,argomento/gravitazione-e-astrofisica,difficolta/5,multidisciplina/multi"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="PLANCKS 2018 — Zagreb — Quesito 6" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/astrophysics,argomento/gravitazione-e-astrofisica,difficolta/5,multidisciplina/multi,topic/special-relativity"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -955,23 +548,23 @@ with $c$ being the speed of light and $R_0$ constant length parameter. We assume
 
 <div class="qlang-split" data-lang="it"></div>
 
-Magellan Cosmico (prof. dr. sc. Krešimir Kumerički, Università di Zagabria, Facoltà di Scienze, Dipartimento di Fisica)
+**Cosmic Magellan** (prof. dr. sc. Krešimir Kumerički, Università di Zagabria, Facoltà di Scienze, Dipartimento di Fisica)
 
-Immaginate che la propagazione della luce attraverso il nostro universo omogeneo e isotropo sia descritta dall'intervallo relativistico differenziale:
+Immagina che la propagazione della luce nel nostro universo omogeneo e isotropo sia descritta dall'intervallo relativistico differenziale:
 
 $$\mathrm{d}s^2 = c^2\mathrm{d}t^2 - a(t)^2\left[\mathrm{d}r^2 + R_0^2\sin^2\left(\frac{r}{R_0}\right)\left(\mathrm{d}\theta^2 + \sin^2\theta\,\mathrm{d}\phi^2\right)\right] = 0,$$
 
-dove $r$ è la coordinata radial (definita come *comoving*, il che significa che $r$ di un dato oggetto non cambia nel tempo), e $a(t)$ è il fattore di scala, che codifica l'espansione dell'universo con il tempo $t$ come
+dove $r$ è la coordinata radiale (definita come *comovente*, il che significa che $r$ di un dato oggetto non cambia nel tempo), e $a(t)$ è il fattore di scala, che codifica l'espansione dell'universo nel tempo $t$ come
 
 $$a(t) = \frac{c}{R_0}t,$$
 
-con $c$ che è la velocità della luce e $R_0$ parametro di lunghezza costante. Supponiamo che l'universo sia chiuso e finito, con valore massimo di $r$ uguale a $R_0\pi$.
+con $c$ che rappresenta la velocità della luce e $R_0$ parametro di lunghezza costante. Si assume che l'universo sia chiuso e finito, con valore massimo di $r$ pari a $R_0\pi$.
 
-1. In questo caso saremmo in linea di principio in grado di vedere l'intero quadro della nostra galassia da qualche parte nel cielo notturno, grazie alla sua luce che viaggia tutto il percorso intorno all'universo. Qual sarebbe il spostamento relativo (schiffo rosso) $z = \frac{\Delta\lambda}{\lambda}$ delle lunghezze d'onda di questa luce?
+1. In questo caso, in linea di principio, potremmo vedere l'intera immagine della nostra galassia da qualche parte nel cielo notturno, grazie al fatto che la sua luce viaggia attraverso tutto l'universo. Quale sarebbe lo spostamento relativo (spostamento verso il rosso) $z = \frac{\Delta\lambda}{\lambda}$ delle lunghezze d'onda di questa luce?
 
-*Signal: * $1 + z = a(t_0)/a(t_e)$, dove $t_e$ e $t_0$ indicano i tempi di emissione e di osservazione dei segnali luminosi. **(5 punti)**
+*Suggerimento:* $1 + z = a(t_0)/a(t_e)$, dove $t_e$ e $t_0$ indicano i tempi di emissione e di osservazione dei segnali luminosi. **(5 punti)**
 
-2. Altre galassie potremmo vedere almeno due volte: una volta attraverso la luce che prende il percorso più breve, con spostamento rosso $z_1$, e di nuovo, attraverso la luce che fa una volta la volta intorno all'universo, con spostamento rosso $z_2$. Indicare che questi due spostamenti rossi sono correlati a quello della parte (a) come $(1 + z_1)(1 + z_2) = (1 + z)$. **(5 punti)**
+2. Altre galassie potremmo vederle almeno due volte: una volta tramite la luce che percorre il percorso più breve, con spostamento verso il rosso $z_1$, e di nuovo tramite la luce che compie un giro attorno all'universo, con spostamento verso il rosso $z_2$. Dimostra che questi due spostamenti verso il rosso sono legati a quello della parte (a) come $(1 + z_1)(1 + z_2) = (1 + z)$. **(5 punti)**
 
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1_oHlHHyZf-EUCL1HPWO1cvPNlF7kApZF/view)
 **Topic:** [[Astrophysics]], [[Special Relativity]]
@@ -981,7 +574,7 @@ con $c$ che è la velocità della luce e $R_0$ parametro di lunghezza costante. 
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="PLANCKS 2018 — Zagreb — Quesito 7" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/nuclear-and-particle-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/nucleus,object/star"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="PLANCKS 2018 — Zagreb — Quesito 7" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/nuclear-and-particle-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/nucleus,object/star,topic/nuclear-e-particle-physics,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1031,40 +624,35 @@ where $Q$ is the Q-value of the first step in the cycle ($Q \approx 420$ keV), a
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Nutrino solari** (prof. dr. sc. Matko Milin, Università di Zagabria, Facoltà di Scienze, Dipartimento di Fisica)
+**Neutrini solari** (prof. dr. sc. Matko Milin, Università di Zagabria, Facoltà di Scienze, Dipartimento di Fisica)
 
-Nei nuclei del Sole e delle stelle simili, l'energia viene rilasciata principalmente attraverso il cosiddetto "ciclo di pPI", *, cioè.* le seguenti serie di reazioni nucleari:
+Nel nucleo del Sole e di stelle simili, l'energia viene rilasciata principalmente attraverso il cosiddetto "ciclo ppI", cioè la seguente serie di reazioni nucleari:
 
-$$\mathrm{p} + \mathrm{p} \to \mathrm{d} + \mathrm{e}^+ + \nu \ ,$$
-$$\mathrm{p} + \mathrm{d} \to {}^3\mathrm{He} + \gamma \ ,$$
-$$ {}^3\mathrm{He} + {}^3\mathrm{He} \to {}^4\mathrm{He} + 2\mathrm{p} \ .$$
+$$\mathrm{p} + \mathrm{p} \to \mathrm{d} + \mathrm{e}^+ + \nu \ ,$$ $$\mathrm{p} + \mathrm{d} \to {}^3\mathrm{He} + \gamma \ ,$$ $$ {}^3\mathrm{He} + {}^3\mathrm{He} \to {}^4\mathrm{He} + 2\mathrm{p} \ .$$
 
-> **Figura 5:** I neutrini prodotti nel ciclo ppI hanno lo spettro energetico indicato nella figura (tracciato da Bahcall e Ulrich, Rev. - Mod. Fisica. 60, 297, 1988.) - l'integrale di $\lambda(q)\mathrm{d}q$ è qui normalizzato all'unità per $\mathrm{d}q$ misurata in MeV.
->
-> ![[PLANCKS_2018_p7_f1.png]]
+> **Figura 5:** I neutrini prodotti nel ciclo ppI hanno lo spettro energetico riportato nella figura (tratto da Bahcall e Ulrich, Rev. Mod. Phys. 60, 297, 1988). L'integrale di $\lambda(q)\mathrm{d}q$ è qui normalizzato a uno per $\mathrm{d}q$ misurato in MeV. > > ![[PLANCKS_2018_p7_f1.png]]
 
-La teoria dei processi beta descrive la curva della figura approssimativamente con la formula:
+La teoria dei processi beta descrive approssimativamente la curva nella figura mediante la formula:
 
 $$\lambda = 193.985\ \mathrm{MeV}^{-5}\cdot q^2(Q + m_e c^2 - q)\sqrt{(Q + m_e c^2 - q)^2 - (m_e c^2)^2}\ ,$$
 
 dove $Q$ è il valore Q del primo passo del ciclo ($Q \approx 420$ keV), e $m_e c^2 \approx 511$ keV è l'energia corrispondente alla massa dell'elettrone.
 
-1. Trovare l'energia media dei neutrini prodotti nel ciclo? **(4 punti)**
-Se non riesci a calcolarlo, stima la cifra (come avrai bisogno di più tardi).
+1. Trova l'energia media dei neutrini prodotti nel ciclo? **(4 punti)**
+Se non riesci a calcolarlo, stimalo a partire dalla cifra (poiché ti servirà più avanti).
 
-2. Trova l'energia (media) che viene aggiunta al materiale del nucleo solare (plasma) per ogni nucleo ${}^4$He prodotto. Le masse delle particelle coinvolte nel ciclo ppI sono: $m(\mathrm{p}) = 1.6726\cdot10^{-27}\,\mathrm{kg}$, $m(\mathrm{d}) = 3.3445\cdot10^{-27}\,\mathrm{kg}$, $m({}^3\mathrm{He}) = 5.0082\cdot10^{-27}\,\mathrm{kg}$, $m({}^4\mathrm{He}) = 6.6465\cdot10^{-27}\,\mathrm{kg}$, $m(\mathrm{e}^+) = 9.1094\cdot10^{-31}\,\mathrm{kg}$. **(2 punti)**
+2. Determina l'energia (media) aggiunta al materiale del nucleo solare (plasma) per ogni nucleo di ${}^4$He prodotto. Le masse delle particelle coinvolte nel ciclo ppI sono: $m(\mathrm{p}) = 1.6726\cdot10^{-27}\,\mathrm{kg}$, $m(\mathrm{d}) = 3.3445\cdot10^{-27}\,\mathrm{kg}$, $m({}^3\mathrm{He}) = 5.0082\cdot10^{-27}\,\mathrm{kg}$, $m({}^4\mathrm{He}) = 6.6465\cdot10^{-27}\,\mathrm{kg}$, $m(\mathrm{e}^+) = 9.1094\cdot10^{-31}\,\mathrm{kg}$. **(2 punti)**
 
-3. La cosiddetta "constante solare" è il flusso medio della radiazione elettromagnetica solare per unità di area, misurata su una superficie perpendicolare ai raggi, una unità astronomica dal Sole (circa la distanza dal Sole alla Terra, $d \approx 150\cdot10^6\,$km). È facilmente misurata a $\approx 1360\ \mathrm{W/m}^2$. Quanta massa viene convertita in energia ogni secondo nel Sole, supponendo che tutta l'energia *solare* proviene dal ciclo ppI? **(0,5 punti)**
-Quanti cicli di PPI accadono ogni secondo? **(0,5 punti)**
+3. La cosiddetta "costante solare" è il flusso medio della radiazione elettromagnetica solare per unità di area, misurato su una superficie perpendicolare ai raggi, a una unità astronomica dal Sole (all'incirca la distanza tra il Sole e la Terra, $d \approx 150\cdot10^6\,$ km). Si misura facilmente che vale $\approx 1360\ \mathrm{W/m}^2$. Quanta massa viene convertita in energia ogni secondo nel Sole, supponendo che tutta l'energia *solare* provenga dal ciclo ppI? **(0,5 punti)**
+Quanti cicli ppI avvengono ogni secondo? **(0,5 punti)**
 
-4. Supponendo che il Sole convertirà il 10% del suo idrogeno iniziale in elio durante la sua evoluzione, stimare la durata della vita del Sole. La massa solare è $2\cdot10^{30}\,$kg e la massa iniziale dell'idrogeno è stata $\approx 75\%$ di tale numero. **(1 punto)**
+4. Ipotizzando che il Sole convertirà il 10% del suo idrogeno iniziale in elio durante la sua evoluzione, stima la vita del Sole. La massa solare è $2\cdot10^{30}\,$ kg e la massa iniziale dell'idrogeno era $\approx 75\%$ di quel numero. **(1 punto)**
 
 5. Quanti neutrini emette il Sole ogni secondo? **(0,5 punti)**
-Qual è il flusso di densità dei neutrini solari (*, cioè.* il numero di neutrini al secondo e per unità di superficie perpendicolare alla loro velocità) sulla Terra? **(0,5 punti)**
-Il numero ottenuto corrisponde al limite superiore del flusso di neutrini elettroni solari (il loro numero diventa più piccolo a causa delle oscillazioni dei neutrini).
+Qual è il flusso di densità dei neutrini solari (ossia il numero di neutrini al secondo e per unità di area perpendicolare alla loro velocità) sulla Terra? **(0,5 punti)** Il valore ottenuto corrisponde al limite superiore del flusso dei neutrini elettronici solari (il loro numero diminuisce a causa delle oscillazioni dei neutrini).
 
-6. Qual è il flusso di energia (energia per unità di area per unità di tempo) associato al flusso di densità dei neutrini solari sulla Terra? **(0,5 punti)**
-Quanta parte dell'energia totale emessa dal Sole proviene dai neutrini? **(0,5 punti)**
+6. Qual è il flusso energetico (energia per unità di area per unità di tempo) associato al flusso di densità dei neutrini solari sulla Terra? **(0,5 punti)**
+Quale quota dell'energia totale emessa proviene dal Sole tramite i neutrini? **(0,5 punti)**
 
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1_oHlHHyZf-EUCL1HPWO1cvPNlF7kApZF/view)
 **Topic:** [[Nuclear & Particle Physics]], [[Astrophysics]]
@@ -1074,7 +662,7 @@ Quanta parte dell'energia totale emessa dal Sole proviene dai neutrini? **(0,5 p
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="PLANCKS 2018 — Zagreb — Quesito 8" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/newtonian-mechanics,argomento/meccanica,difficolta/5,multidisciplina/mono"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="PLANCKS 2018 — Zagreb — Quesito 8" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/newtonian-mechanics,argomento/meccanica,difficolta/5,multidisciplina/mono,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1109,25 +697,23 @@ for $u, v \in [0, 2\pi)$ and $c > a$ (both $c$ and $a$ are positive constants). 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Movimento su un toro** (prof. dr. sc. Tamara Nikšić, Università di Zagabria, Facoltà di Scienze, Dipartimento di Fisica)
+**Moto su un toro** (prof. dr. sc. Tamara Nikšić, Università di Zagabria, Facoltà di Scienze, Dipartimento di Fisica)
 
-Un normale toro anello incastonato nello spazio tridimensionale può essere descritto dalle equazioni parametriche
+Un toro anulare ordinario immerso nello spazio tridimensionale può essere descritto mediante le equazioni parametriche
 
-$$x = (c + a\cos v)\cos u,$$
-$$y = (c + a\cos v)\sin u,$$
-$$z = a\sin v,$$
+$$x = (c + a\cos v)\cos u,$$ $$y = (c + a\cos v)\sin u,$$ $$z = a\sin v,$$
 
-per $u, v \in [0, 2\pi)$ e $c > a$ (sia $c$ che $a$ sono costanti positive). Alcune particelle di massa $m$ sono costrette a muoversi sulla superficie di tale toro e non sono soggette a forze esterne (ad esempio: gravità).
+Per $u, v \in [0, 2\pi)$ e $c > a$ (sia $c$ sia $a$ sono costanti positive). Una certa particella di massa $m$ è vincolata a muoversi sulla superficie di un tale toro e non è sottoposta a forze esterne (ad esempio la gravità).
 
-1. Scrivi il Lagrangian e le equazioni di movimento. **(1 punto)**
+1. Scrivi il Lagrangiano e le equazioni del moto. **(1 punto)**
 
-2. Derivare le costanti di movimento e ridurre l'equazione di movimento al problema equivalente unidimensionale. **(1 punto)**
+2. Deriva le costanti del moto e riduci l'equazione del moto al problema equivalente monodimensionale. **(1 punto)**
 
-3. Utilizzare il potenziale efficace per discutere della natura qualitativa delle orbite. Considerate tutti i possibili casi. **(3 punti)**
+3. Utilizzare il potenziale efficace per discutere la natura qualitativa delle orbite. Considerare tutti i casi possibili. **(3 punti)**
 
-4. Supponiamo che l'energia della particella sia uguale a $E = \dfrac{p_u^2}{2m(c-a)}$ ($p_u$ indica la quantità di moto generalizzato) e che la particella parte dal punto $v = 0$ ($u$ è arbitrario). Calcolare il tempo necessario per raggiungere la posizione $v = \pi$. **(3 punti)**
+4. Si assuma che l'energia della particella sia uguale a $E = \dfrac{p_u^2}{2m(c-a)}$ ($p_u$ denota la quantità di moto generalizzata) e che la particella parta dal punto $v = 0$ ($u$ è arbitrario). Calcolare il tempo necessario affinché la particella raggiunga la posizione $v = \pi$. **(3 punti)**
 
-5. Infine, supponiamo che il campo gravitazionale omogeneo sia acceso e discutete qualitativamente della sua influenza sulle orbite particolari. **(2 punti)**
+5. Infine, si supponga che il campo gravitazionale omogeneo venga attivato e si discuta qualitativamente la sua influenza sulle orbite particolari. **(2 punti)**
 
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1_oHlHHyZf-EUCL1HPWO1cvPNlF7kApZF/view)
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
@@ -1137,7 +723,7 @@ per $u, v \in [0, 2\pi)$ e $c > a$ (sia $c$ che $a$ sono costanti positive). Alc
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="PLANCKS 2018 — Zagreb — Quesito 9" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/rotational-dynamics,argomento/meccanica,difficolta/5,multidisciplina/mono,object/sphere"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="PLANCKS 2018 — Zagreb — Quesito 9" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/rotational-dynamics,argomento/meccanica,difficolta/5,multidisciplina/mono,object/sphere,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1170,19 +756,19 @@ A solid (three-dimensional) semi-ball is placed on ice (in the homegeneous gravi
 
 **Quasi oscillante** (doc. dr. sc. Nikola Poljak, Università di Zagabria, Facoltà di Scienze, Dipartimento di Fisica)
 
-Una semibolla solida (tridimensionale) viene collocata sul ghiaccio (nel campo gravitazionale omogene $\vec{g}$), in modo che non vi sia assolutamente alcun attrito tra l'oggetto e la superficie come nella figura.
+Un semisfero solido (tridimensionale) viene posto sul ghiaccio (nel campo gravitazionale omogeneo $\vec{g}$), in modo che non vi sia assolutamente alcun attrito tra l'oggetto e la superficie, come nella figura.
 
 > ![[PLANCKS_2018_p9_f1.png]]
 
-1. Determinare la posizione del centro di massa di una semicolletta di raggio di curvatura $r$. **(1,5 punti)**
+1. Determina la posizione del centro di massa di una semisfera di raggio di curvatura $r$. **(1,5 punti)**
 
-2. Determinare il momento di inerzia della semipolla intorno ad un asse che attraversa il centro di massa perpendicolare all'asse di simmetria della semipolla. La massa della semicolora è $m$. **(2,5 punti)**
+2. Determinare il momento d'inerzia della semisfera rispetto a un asse che passa per il centro di massa e è perpendicolare all'asse di simmetria della semisfera. La massa della semisfera è $m$. **(2,5 punti)**
 
-3. Scrivi l'energia totale della semipolla mentre si muove da sola e descrivi il movimento in parole. **(2 punti)**
+3. Scrivi l'energia totale del semisfero mentre viene lasciato muoversi da solo e descrivi il moto a parole. **(2 punti)**
 
-4. La semipolla eseguirà un movimento che oscilla quasi. Scrivi l'equazione di movimento della semicolletta. **(1,5 punti)**
+4. Il semisfero compirà un moto quasi oscillatorio. Scrivi l'equazione del moto del semisfero. **(1,5 punti)**
 
-5. La soluzione di questa equazione è molto complicata, tuttavia, la semicolo è quasi oscillante. Prima di tutto, supponiamo che le oscillazioni siano piccole. In seguito, supponiamo che la soluzione sia data da $\theta(t) = \theta_0\cos(\omega t)$. Collegare questa soluzione nell'equazione del movimento e ottenere la frequenza di oscillazione. $\theta$ è l'angolo tra l'asse di simmetria della semicolora e $\vec{g}$. **(2,5 punti)**
+5. La soluzione di questa equazione è molto complicata; tuttavia, il semisfero oscilla quasi. Innanzitutto, si supponga che le oscillazioni siano piccole. Successivamente, si supponga che la soluzione sia data da $\theta(t) = \theta_0\cos(\omega t)$. Si sostituisca questa soluzione nell'equazione del moto e si ottenga la frequenza di oscillazione. $\theta$ è l'angolo tra l'asse di simmetria del semisfero e $\vec{g}$. **(2,5 punti)**
 
 **Fonte:** [Testo (PDF) — p.15](https://drive.google.com/file/d/1_oHlHHyZf-EUCL1HPWO1cvPNlF7kApZF/view)
 **Topic:** [[Rotational Dynamics]], [[Oscillations & Waves]]
@@ -1192,7 +778,7 @@ Una semibolla solida (tridimensionale) viene collocata sul ghiaccio (nel campo g
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="PLANCKS 2018 — Zagreb — Quesito 10" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/thermodynamics,argomento/termodinamica,difficolta/5,multidisciplina/multi"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="PLANCKS 2018 — Zagreb — Quesito 10" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/thermodynamics,argomento/termodinamica,difficolta/5,multidisciplina/multi,topic/mathematics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1290,88 +876,86 @@ Answer the following questions with the above described network representation o
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Pase transitions in modelli di contagio utilizzando reti complesse** (Matija Medvidović, mag. - la fisica; dr. sc. Davor Horvatić, Università di Zagabria, Facoltà di Scienze, Dipartimento di Fisica)
+**Transizioni di fase nei modelli di contagio basati su reti complesse** (Matija Medvidović, mag. phys.; prof. dr. sc. Davor Horvatić, Università di Zagabria, Facoltà di Scienze, Dipartimento di Fisica)
 
-In questo problema, calcoleremo l'evoluzione temporale di una rete complessa descrivendo, ad esempio, la propagazione di una malattia attraverso una popolazione. Per cominciare, definiamo una rete complessa come un grafico da usare in questo problema. I grafici sono composti da:
+In questo problema, calcoleremo l'evoluzione nel tempo di una rete complessa che descrive, ad esempio, la propagazione di una malattia all'interno di una popolazione. Per iniziare, definiamo una rete complessa come un grafo da utilizzare in questo problema. I grafi sono costituiti da:
 
-- **Vertices** - punti etichettati in un piano, indicati, ad esempio, da $(i)$
-- **Edges** - linee etichettate che collegano due vertici, indicate, ad esempio, da $(i,j)$
+- **Vertici** - punti etichettati in un piano, indicati, ad esempio, con $(i)$
+- **Spigoli** - linee etichettate che collegano due vertici, indicate, ad esempio, da $(i,j)$
 
-I grafici possono essere considerati come reti cristalline generalizzate e irregolari. La loro struttura geometrica è catturata dalla matrice di adiacenza **** definita come:
+I grafi possono essere considerati reticoli cristallini generalizzati e irregolari. La loro struttura geometrica è rappresentata dalla **matrice di adiacenza**, definita come:
 
 $$
 A_{ij} = \begin{cases} 1 & \text{, if vertices } (i) \text{ and } (j) \text{ are connected by an edge} \\ 0 & \text{, otherwise} \end{cases} \tag{12}
 $$
 
-Inoltre, assegnamo una quantità chiamata **grado** $k_i$ a ciascun vertice $(i)$:
+Inoltre, assegniamo a ciascun vertice $(i)$ una quantità chiamata **grado** $k_i$:
 
 $$
 k_i = \sum_j A_{ij} \tag{13}
 $$
 
-In poche parole, $k_i$ è il numero di bordi attaccati alla verticale $(i)$.
+In parole povere, $k_i$ è il numero di spigoli collegati al vertice $(i)$.
 
-> ![[PLANCKS_2018_p10_f1.png]]
->
-> $$A = \begin{bmatrix} 0 & 1 & 1 & 0 & 0 & 0 \\ 1 & 0 & 0 & 1 & 1 & 0 \\ 1 & 0 & 0 & 0 & 0 & 1 \\ 0 & 1 & 0 & 0 & 0 & 0 \\ 0 & 1 & 0 & 0 & 0 & 0 \\ 0 & 0 & 1 & 0 & 0 & 0 \end{bmatrix} \quad \begin{aligned} &\to k_1 = 2 \\ &\to k_2 = 3 \\ &\to k_3 = 2 \\ &\to k_4 = 1 \\ &\to k_5 = 1 \\ &\to k_6 = 1 \end{aligned}$$
+> ![[PLANCKS_2018_p10_f1.png]] > > $$A = \begin{bmatrix} 0 & 1 & 1 & 0 & 0 & 0 \\ 1 & 0 & 0 & 1 & 1 & 0 \\ 1 & 0 & 0 & 0 & 0 & 1 \\ 0 & 1 & 0 & 0 & 0 & 0 \\ 0 & 1 & 0 & 0 & 0 & 0 \\ 0 & 0 & 1 & 0 & 0 & 0 \end{bmatrix} \quad \begin{aligned} &\to k_1 = 2 \\ &\to k_2 = 3 \\ &\to k_3 = 2 \\ &\to k_4 = 1 \\ &\to k_5 = 1 \\ &\to k_6 = 1 \end{aligned}$$
 
-Le proprietà statistiche delle reti sono comunemente descritte dalla distribuzione di gradi **** $p_k$ - è la probabilità che un vertice selezionato a caso da una data rete sarà di grado $k$.
+Le proprietà statistiche delle reti sono comunemente descritte dalla **distribuzione dei gradi** $p_k$: essa rappresenta la probabilità che un vertice scelto a caso in una data rete abbia grado $k$.
 
-Considera una rete con una distribuzione generale di gradi $p_k$. Ogni vertice $(i)$ deve avere una variabile interna aggiuntiva $\sigma_i = 0, 1$ che indica la sua "attività" ($\sigma_i = 0$ significa che il vertice è inattivo e $\sigma_i = 1$ significa che è attivo).
+Si consideri una rete con una distribuzione di grado generale $p_k$. Si supponga che ciascun vertice $(i)$ abbia una variabile interna aggiuntiva $\sigma_i = 0, 1$ che denota la sua "attività" ($\sigma_i = 0$ significa che il vertice è inattivo e $\sigma_i = 1$ significa che è attivo).
 
-Interpretare i vertici come persone individuali e i bordi come "in contatto" (vicinanza geografica, luogo di lavoro comune, ecc.). Se la persona $(i)$ non è colpita da una malattia (attiva) e viene a contatto con un numero sufficiente di persone malate (inactive), allora può ammalarsi da sola.
+Si interpretino i vertici come persone individuali e i bordi come "contatto" (prossimità geografica, luogo di lavoro comune, ecc.). Se la persona $(i)$ non è affetta da una malattia (attiva) e entra in contatto con un numero sufficiente di persone malate (inattive), allora potrebbe ammalarsi a sua volta.
 
-Definciamo i seguenti processi di trasmissione della malattia:
+Definiamo i seguenti processi di trasmissione della malattia:
 
-- Una persona sana può ammalarsi **internamente** durante l' intervallo di tempo $\Delta t$ con una probabilità costante $p_i\Delta t$.
-- Una persona sana può ammalarsi **esterne** durante l' intervallo di tempo $\Delta t$ con probabilità $r\Delta t$ se ha vicinati sani inferiori o uguali a $m$. Supponiamo che la rete sia abbastanza densa da contenere $m < \min(k_i)$ (di solito le reti sociali lo sono).
-- Una persona malata diventa sana durante l' intervallo di tempo $\Delta t$ con probabilità $q\Delta t$.
+- Una persona sana può ammalarsi **internamente** nell'intervallo di tempo $\Delta t$ con una probabilità costante $p_i\Delta t$.
+- Una persona sana può ammalarsi **esternamente** nell'intervallo di tempo $\Delta t$ con probabilità $r\Delta t$ se ha un numero di vicini sani pari o inferiore a $m$. Si assume che la rete sia abbastanza densa affinché valga $m < \min(k_i)$ (le reti sociali di solito lo sono).
+- Una persona malata guarisce nell'intervallo di tempo $\Delta t$ con probabilità $q\Delta t$.
 
-Quindi, per riassumere, definiamo due modi di ammalarsi, un certo modo di tornare sani introducendo quattro parametri: probabilità $p$, $r$, $q$ e un numero intero $m$ che definisce il numero di persone malate con cui si deve entrare in contatto per ammalarsi.
+Dunque, per riassumere, definiamo due modi di ammalarsi, un modo certo per guarire introducendo quattro parametri: le probabilità $p$, $r$, $q$ e un intero $m$ che definisce il numero di persone malate con cui si deve entrare in contatto per ammalarsi.
 
-Rispondere alle seguenti domande con la rappresentazione del problema descritta in rete:
+Rispondi alle seguenti domande utilizzando la rappresentazione in rete del problema descritta sopra:
 
-1. Indicare il numero di malati in tempo $t$ per $N_S(t)$ in una popolazione (rete) di persone $N$ e la frazione di malati in tempo $t$ per $x(t) = N_S(t)/N$. Si può approssimare la probabilità che un vertice scelto a caso sia malato da $x$.
+1. Indica con $N_S(t)$ il numero di persone malate al tempo $t$ in una popolazione (rete) di $N$ persone, e con $x(t) = N_S(t)/N$ la frazione di persone malate al tempo $t$. Puoi approssimare con $x$ la probabilità che un vertice scelto a caso sia malato.
 
-Supponendo che le persone malate e sane siano ben mescolate nella rete, annotare la probabilità approssimativa di un vertice scelto a caso di grado $k$ (connesso ad $k$ altre persone) per la parte periodica della funzione di onde di Bloch. Scopri la probabilità media che i vertici di grado $k$ siano **esattamente** $n$ vertici sani nel proprio quartiere in termini di $k$, $n$ e $x$. La distribuzione di $n$ che ne deriva ha un nome?
+Supponendo che le persone malate e quelle sane siano ben mescolate nella rete, scrivi la probabilità approssimativa che un vertice scelto a caso, di grado $k$ (collegato a $k$ altre persone), abbia la parte periodica della funzione d'onda di Bloch. Determina la probabilità media che i vertici di grado $k$ abbiano **esattamente** $n$ vertici sani nella propria vicinanza, in termini di $k$, $n$ e $x$. La distribuzione risultante di $n$ ha un nome?
 
 Tenendo conto di ciò, qual è la probabilità $\varphi_m^{(k)}(x)$ che nel vicinato di quel vertice ci siano meno o al massimo $m$ persone malate? **(1 punto)**
 
-2. Con tale risultato, annotare il numero previsto di malati $N_S$ al tempo $t + \Delta t$ utilizzando $N_S$ al passo temporale precedente $t$. In ogni fase, utilizzare
+2. Utilizzando tale risultato, scrivi il numero atteso di persone malate $N_S$ al tempo $t + \Delta t$, utilizzando $N_S$ al passo temporale precedente $t$. A ogni passo temporale, utilizza
 
-   $$
-   \varphi_m(x) = \langle\varphi_m^{(k)}(x)\rangle_k = \sum_k p_k\,\varphi_m^{(k)}(x) \tag{14}
-   $$
+$$
+\varphi_m(x) = \langle\varphi_m^{(k)}(x)\rangle_k = \sum_k p_k\,\varphi_m^{(k)}(x) \tag{14}
+$$
 
-come la probabilità che un vertice casuale abbia un soggetto sano di $m$ inferiore o uguale. **(2 punti)**
+in quanto probabilità che un vertice scelto a caso abbia al massimo $m$ vicini sani. **(2 punti)**
 
-3. Una volta raggiunto il tempo di rappresentazione discreta dell'equazione, mostrare che prendendo il limite $\Delta t \to 0$ si ottiene la seguente equazione dinamica per $x$:
+3. Una volta giunti alla rappresentazione a tempo discreto dell'equazione, mostra che, prendendo il limite $\Delta t \to 0$, si ottiene la seguente equazione dinamica per $x$:
 
-   $$
-   \frac{\mathrm{d}x}{\mathrm{d}t} = r(1-x)\varphi_m(x) + p(1-x) - qx \tag{15}
-   $$
+$$
+\frac{\mathrm{d}x}{\mathrm{d}t} = r(1-x)\varphi_m(x) + p(1-x) - qx \tag{15}
+$$
 
 **(1 punto)**
 
-4. Per semplicità, da ora in poi supponiamo che $q = 1$ e che la rete sottostante sia un grafico **regular**: ogni vertice è di grado $k_0$, esattamente (ha $k_0$ vicini). Questo è equivalente alla rete cubica con dimensione $d = k_0/2$ nella fisica della materia condensata. Qual è la distribuzione di gradi $p_k$ di un grafico del genere? Questa scelta semplifica l'espressione per $\varphi_m(x)$?
+4. Per semplicità, d'ora in poi si assuma che $q = 1$ e che la rete sottostante sia un **grafo regolare**: ogni vertice ha grado $k_0$, esattamente (ha $k_0$ vicini). Ciò equivale alla rete cubica di dimensionalità $d = k_0/2$ nella fisica della materia condensata. Qual è la distribuzione dei gradi $p_k$ di un tale grafo? Questa scelta semplifica l'espressione per $\varphi_m(x)$?
 
-- Per $m = k_0$, trovare i punti fissi $x_s(p, r)$ nello spazio parametrico definito da $\dot{x} = 0$.
+- Per $m = k_0$, trovare i punti fissi $x_s(p, r)$ nello spazio dei parametri definito da $\dot{x} = 0$.
 
-- Scrivere l'equazione per i punti fissi nel caso di $m = k_0 - 1$. Esiste sempre una soluzione non-zero? Trovare il valore critico $r_c = r_c(k_0)$ al quale l'equazione ottiene una soluzione non zeri per $p = 0$? **(3 punti)**
+- Scrivi l'equazione per i punti fissi nel caso di $m = k_0 - 1$. Esiste sempre una soluzione non nulla? Determina il valore critico $r_c = r_c(k_0)$ per cui l'equazione ammette una soluzione non nulla per $p = 0$? **(3 punti)**
 
 5. Infine, nel caso di $m = k_0 - 1$, definire gli esponenti critici $\beta$ e $\delta$ approssimando $x_s(r,p)$ vicino al punto critico ($r = r_c$ e $p = 0$, rispettivamente):
 
-   $$
-   x_s(r, p = 0)\propto|r - r_c|^\beta \tag{16}
-   $$
+$$
+x_s(r, p = 0)\propto|r - r_c|^\beta \tag{16}
+$$
 
-   $$
-   x_s(r = r_c, p)\propto p^{1/\delta} \tag{17}
-   $$
+$$
+x_s(r = r_c, p)\propto p^{1/\delta} \tag{17}
+$$
 
-*Signore:* Vale la pena notare che il valore di $x_s$ è piccolo vicino al punto critico $r = r_c$.
+*Suggerimento:* Vale la pena notare che il valore di $x_s$ è piccolo vicino al punto critico $r = r_c$.
 
-Quali sono i valori di $\beta$ e $\delta$? Qual è l'ordine di tale transizione di fase? Brevi commenti sulla differenza/similità tra questi valori e i ben noti esponenti di campo medio universale spesso incontrati nella fisica statistica. **(3 punti)**
+Quali sono i valori di $\beta$ e $\delta$? Qual è l'ordine di una tale transizione di fase? Commenta brevemente la differenza/somiglianza tra questi valori e gli noti esponenti universali a campo medio, spesso incontrati in fisica statistica. **(3 punti)**
 
 **Fonte:** [Testo (PDF) — p.16](https://drive.google.com/file/d/1_oHlHHyZf-EUCL1HPWO1cvPNlF7kApZF/view)
 **Topic:** [[Thermodynamics]], [[Mathematics]]

@@ -5,8 +5,6 @@ concept_id: method_bohr_model_&_quantization
 tags:
   - graph/method
 ---
-<img class="concept-icon" src="../static/concept-icons/bohr-model-quantization-metodo.svg" alt="" loading="lazy">
-
 
 
 *Method* — **109** problemi/quesiti.

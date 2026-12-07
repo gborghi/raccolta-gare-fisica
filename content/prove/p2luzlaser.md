@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2018 · Prova 2 · Luce laser — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,object/mirror,object/photon,object/atom"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2018 · Prova 2 · Luce laser — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,object/mirror,object/photon,object/atom,topic/wave-optics,topic/oscillations-e-waves,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -91,51 +91,120 @@ g) Si sólo se amplifican eficientemente las frecuencias con ganancia $\gamma$ s
 
 **P2 La luce laser**
 
-Quando nel 1917 Albert Einstein predisse il fenomeno della "emissione stimolata di radiazioni", era difficile immaginare che decenni dopo il laser sarebbe stato inventato e che avrebbe avuto applicazioni rivoluzionarie in campi molto diversi come la medicina, l'industria, il divertimento, le comunicazioni... o la ricerca scientifica. "Laser" è l'acronimo delle parole inglesi *Light Amplification by Stimulated Emission of Radiation* (amplificazione della luce mediante emissione stimolata di radiazioni), che descrivono il suo funzionamento.
+Quando nel 1917 Albert Einstein predisse il fenomeno dell'"emissione stimolata di radiazione", era difficile immaginare che decenni dopo si sarebbe inventato il laser e che questo avrebbe avuto applicazioni rivoluzionarie in settori molto diversi, come la medicina, l'industria, il tempo libero, le comunicazioni... o la ricerca scientifica. "Laser" è l'acronimo delle parole inglesi *Light Amplification by Stimulated Emission of Radiation* (amplificazione della luce mediante emissione stimolata di radiazione), che ne descrivono il funzionamento.
 
-Il laser ha tutte le proprietà della luce. Ma cosa la rende speciale rispetto alla luce emessa da altre fonti? La risposta è che la luce laser ha una grande direzionalità, una alta concentrazione di energia e un'elevata monocromaticità. Un "blitz" laser si presenta come un intenso fascio quasi cilindrico di pochi millimetri di diametro e molto poca divergenza, contenente onde di praticamente una sola frequenza.
+La radiazione laser possiede tutte le proprietà della luce. Ma allora, cosa la rende speciale rispetto alla luce emessa da altre sorgenti? La risposta è che la luce laser ha una forte direzionalità, un'elevata concentrazione energetica e un'elevata monocromaticità. Un "raggio" laser si presenta come un intenso fascio quasi cilindrico, del diametro di pochi millimetri e con una divergenza molto ridotta, che contiene onde di praticamente una sola frequenza.
 
-Queste straordinarie caratteristiche sono dovute al suo principio di funzionamento. Un laser tipico è costituito da tre elementi di base: 1) una cavità ottica risonante ****, costituita da due specchi di fronte, dove la luce viaggia ripetutamente in percorsi di andata e ritorno; 2) un **medio attivo** (solido, liquido o gassoso), che riempie la cavità tra i due specchi e la cui funzione è amplificare la luce che viaggia attraverso di esso; e 3) un **meccanismo di pompazione** che fornisce energia all'ambiente attivo per eccitare i suoi atomi o molecole a livelli energetici superiori al fondamentale.
+Queste caratteristiche straordinarie derivano dal suo stesso principio di funzionamento. Un laser tipico è costituito da tre elementi fondamentali: 1) una **cavità ottica risonante**, formata da due specchi affacciati, in cui la luce percorre ripetutamente traiettorie di andata e ritorno; 2) un **mezzo attivo** (solido, liquido o gassoso), che riempie la cavità tra i due specchi e il cui compito è amplificare la luce che vi si propaga; e 3) un **meccanismo di pompaggio** che fornisce energia al mezzo attivo per eccitare i suoi atomi o le sue molecole a livelli energetici superiori a quello fondamentale.
 
-L'effetto amplificatore del mezzo attivo è dovuto all'emissione stimolata scoperta da Einstein, consistente nel fatto che i fotoni emessi spontaneamente da alcuni degli atomi eccitati inducono (stimulano) l'emissione di fotoni da altri atomi, con la peculiarità che la radiazione stimolata ha la stessa frequenza, fase e direzione della radiazione incidente stimolante, in modo che entrambe interferiscano costruttivamente.
+L'effetto amplificatore del mezzo attivo è dovuto all'emissione stimolata scoperta da Einstein, consistente nel fatto che i fotoni emessi spontaneamente da alcuni degli atomi eccitati inducono (stimolano) l'emissione di fotoni da parte di altri atomi, con la particolarità che la radiazione stimolata ha la stessa frequenza, fase e direzione della radiazione incidente stimolante, cosicché entrambe interferiscono costruttivamente.
 
-All'interno della cavità si verifica la sovrapposizione delle onde elettromagnetiche che viaggiano in entrambe le direzioni. La distribuzione dell'ampiezza del campo elettrico nella cavità è dello stesso tipo di quella delle onde stazionarie trasversali su una corda tensa con le sue due estremità fisse (vedi Figura. 2).
+All'interno della cavità si verifica la sovrapposizione delle onde elettromagnetiche che si propagano in entrambe le direzioni. La distribuzione dell'ampiezza del campo elettrico nella cavità è dello stesso tipo di quella delle onde stazionarie trasversali in una corda tesa con entrambe le estremità fisse (vedi Fig. 2).
 
-Se la cavità è lunga $L$ e è riempita di un mezzo attivo di indice di refraczione $n$:
+Se la cavità ha lunghezza $L$ ed è riempita di un mezzo attivo con indice di rifrazione $n$:
 
-a) Deduce il rapporto tra le lunghezze d'onda della luce all'interno della cavità, $\lambda$, e nel vuoto, $\lambda_0$.
+a) Derivi la relazione tra le lunghezzze d'onda della luce all'interno della cavità, $\lambda$, e nel vuoto, $\lambda_0$.
 
-b) Ottieni l'espressione per la frequenza, $f_m$, della modalità $m$ della cavità e l'espressione per la separazione in frequenza, $\Delta f$, tra due modalità consecutive.
+b) Ottenga l'espressione per la frequenza, $f_m$, della modalità $m$ della cavità, e l'espressione per la separazione in frequenza, $\Delta f$, tra due modalità consecutive.
 
-Considereremo un laser di Helio-Neon (He-Ne) la cui cavità ha una lunghezza $L = 44{,}0$ cm e un indice di refraczione $n = 1{,}000$. Lo specchio semitransparente ha una riflessione energetica del 95%. Il laser emette luce con spettro focalizzato su una lunghezza d'onda $\lambda_0 = 632{,}8$ nm con una potenza di uscita di 10 mW, attraverso un foro di diametro $D_s = 2$ mm. Il fascio viaggia in senso positivo dell'asse OX. La velocità della luce nel vuoto è $c = 2{,}998 \times 10^8$ m/s.
+Consideriamo un laser elio-neon (He-Ne) la cui cavità ha una lunghezza di $L = 44{,}0$ cm e un indice di rifrazione di $n = 1{,}000$. Lo specchio semitrasparente ha una riflettanza energetica del 95%. Il laser emette luce con uno spettro centrato su una lunghezza d'onda di $\lambda_0 = 632{,}8$ nm e una potenza di uscita di 10 mW, attraverso un foro di diametro $D_s = 2$ mm. Il fascio si propaga nel verso positivo dell'asse OX. La velocità della luce nel vuoto è di $c = 2{,}998 \times 10^8$ m/s.
 
-c) Supponendo che il fascio sia perfettamente unidirezionale, calcola la sua intensità proprio all'uscita del laser e a una distanza di 10 m dall'uscita. Calcola anche l'intensità, all'interno della cavità, dell'onda che viaggia verso lo specchio di uscita (si disprezza l'assorbimento del mezzo di diffusione).
+c) Supponendo che il fascio sia perfettamente unidirezionale, calcoli la sua intensità subito all'uscita dal laser e a una distanza di 10 m dall'uscita. Calcoli inoltre l'intensità, all'interno della cavità, dell'onda che si propaga verso lo specchio di uscita (si trascura l'assorbimento del mezzo di propagazione).
 
-In realtà, a causa della diffrazione della luce nel foro del laser si verifica la divergenza del fascio. È noto che l'angolo di divergenza $\beta$ per un orificio circolare viene dato dalla espressione:
+In realtà, a causa della diffrazione della luce nell'apertura del laser, si verifica la divergenza del fascio. È noto che l'angolo di divergenza $\beta$ per un'apertura circolare è dato dall'espressione:
 
 $$\sin\frac{\beta}{2} = 1{,}22\,\frac{\lambda_0}{D_s} \quad (1)$$
 
-d) Ottenere il diametro del fascio $D(x)$ a una distanza $x$ dall'uscita del laser, in funzione di $D_s$ e $\lambda_0$. Si noti che gli angoli di divergenza sono molto piccoli. Calcola di nuovo l'intensità a 10 metri considerando la divergenza e che l'energia luminosa sia distribuita uniformemente nel fascio.
+d) Ottenga il diametro del fascio $D(x)$ a una distanza $x$ dall'uscita del laser, in funzione di $D_s$ e $\lambda_0$. Si tenga presente che gli angoli di divergenza sono molto piccoli. Calcoli di nuovo l'intensità a 10 metri tenendo conto della divergenza e del fatto che l'energia luminosa si distribuisce uniformemente nel fascio.
 
-L'intensità di un'onda elettromagnetica e la sua amplitude di campo elettrico sono correlate come:
+L'intensità di un'onda elettromagnetica e la sua ampiezza del campo elettrico sono correlate come segue:
 
 $$I = \frac{1}{2}\varepsilon_0 c\, E_0^2 \quad (2)$$
 
-dove la permissività del vuoto è $\varepsilon_0 = 8{,}85 \times 10^{-12}$ C$^2$ N$^{-1}$ m$^{-2}$.
+Da cui la permittività del vuoto è $\varepsilon_0 = 8{,}85 \times 10^{-12}$ C$^2$ N$^{-1}$ m$^{-2}$.
 
-e) Supponiamo che il laser sia cilindrico e monocromatico. Scrivi l'equazione dell'onda armonica emessa, calcolando il valore delle magnitudini coinvolte.
+e) Si supponga che il fascio laser sia cilindrico e monocromatico. Si scriva l'equazione dell'onda armonica emessa, calcolando il valore delle grandezze coinvolte.
 
 Torniamo alla cavità ottica risonante.
 
-f) Calcolare la frequenza del modo fondamentale della cavità, $f_1$, e la separazione tra due modi consecutivi, $\Delta f$, per i dati del laser di He-Ne. Dato $\lambda_0$, qual è il numero di ordine, $m$, del modo implicito?
+f) Calcoli la frequenza del modo fondamentale della cavità, $f_1$, e la separazione tra due modi consecutivi, $\Delta f$, per i dati del laser He-Ne. Data $\lambda_0$, qual è il numero d'ordine, $m$, del modo in questione?
 
-La radiazione prodotta nell'ambiente attivo non è assolutamente monocromatica e presenta uno spettro più o meno ampio. La cavità può amplificare la luce solo all'interno di un ristretto intervallo di frequenze, definito dalla sua curva di guadagno $\gamma(f)$, in cui $\gamma$ è la guadagno e $f$ la frequenza della luce. La curva di guadagno tipica è una funzione lorentziana della forma:
+La radiazione prodotta nel mezzo attivo non è assolutamente monocromatica e presenta uno spettro più o meno ampio. La cavità può amplificare la luce solo all'interno di un ristretto intervallo di frequenze, definito dalla sua curva di guadagno $\gamma(f)$, in cui $\gamma$ è il guadagno e $f$ è la frequenza della luce. La curva di guadagno tipica è una funzione lorentziana della forma:
 
 $$\gamma(f) = \frac{w}{2\pi} \cdot \frac{1}{(f - f_0)^2 + (w/2)^2} \quad (3)$$
 
-in cui $f_0$ è la frequenza per la quale si raggiunge il massimo guadagno, $\gamma_{\max}$, e $w$ è la larghezza della curva a metà della sua altezza. Per il laser He-Ne, il massimo della curva corrisponde alla lunghezza d'onda $\lambda_0 = 632{,}8$ nm e alla larghezza è $w = 341$ MHz.
+dove $f_0$ è la frequenza alla quale si raggiunge il guadagno massimo, $\gamma_{\max}$, e $w$ è l'ampiezza della curva a metà della sua altezza. Per il laser He-Ne, il massimo della curva corrisponde alla lunghezza d'onda $\lambda_0 = 632{,}8$ nm e l'ampiezza è $w = 341$ MHz.
 
-g) Se solo le frequenze con un guadagno $\gamma$ superiore al 10% di $\gamma_{\max}$ vengono amplificate in modo efficiente, quanti modi appariranno nella luce emessa dal laser? (Per semplicità, supponiamo che uno dei modi coinvolti sia perfettamente centrato sulla curva di profitto.)
+g) Se vengono amplificate in modo efficiente solo le frequenze con guadagno $\gamma$ superiore al 10% di $\gamma_{\max}$, quanti modi appariranno nella luce emessa dal laser? (Per semplicità, si supponga che uno dei modi coinvolti sia perfettamente centrato sulla curva di guadagno.)
+
+<!--fig:start-->
+![[_attachments/P2Luzlaser/P2Luzlaser_p1_f1.png]]
+*Cavità laser con specchi e mezzo attivo*
+<!--fig:end-->
+<!--fig:start-->
+![[_attachments/P2Luzlaser/P2Luzlaser_p2_f2.png]]
+*Modalità di onda stazionaria m nella cavità*
+<!--fig:end-->
+<!--fig:start-->
+![[_attachments/P2Luzlaser/P2Luzlaser_p3_f3.png]]
+*Curva di guadagno lorentziana di gamma in funzione della frequenza*
+<!--fig:end-->
+
+**Topic:** [[Wave Optics]], [[Oscillations & Waves]], [[Modern-Quantum Physics]]
+**Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Superposition Principle (metodo)|Superposition Principle]], [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Snell's Law (metodo)|Snell's Law]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Mirror (object)|Mirror]], [[Photon (object)|Photon]], [[Atom (object)|Atom]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1WJ9IaII5W8V-1stQJ5hnCgz5WptZ1Kxa/view)
+
+<div class="qlang-split" data-lang="en"></div>
+
+**P2 Laser Light**
+
+When, in 1917, Albert Einstein predicted the phenomenon of "stimulated emission of radiation," it was hard to imagine that decades later the laser would be invented and that it would have revolutionary applications in a wide variety of fields such as medicine, industry, leisure, communications... or scientific research. "Laser" is the acronym for the English words *Light Amplification by Stimulated Emission of Radiation* (light amplification by stimulated emission of radiation), which describe how it works.
+
+Laser radiation has all the properties of light. But then what makes it special compared with light emitted by other sources? The answer is that laser light is highly directional, has a high energy concentration, and is highly monochromatic. A laser "beam" appears as an intense, nearly cylindrical beam a few millimeters in diameter with very little divergence, containing waves of practically a single frequency.
+
+These extraordinary characteristics are due to its own operating principle. A typical laser consists of three basic elements: 1) an **optical resonant cavity**, formed by two facing mirrors, in which light travels repeatedly back and forth; 2) an **active medium** (solid, liquid, or gaseous), which fills the cavity between the two mirrors and whose function is to amplify the light that travels through it; and 3) a **pumping mechanism** that supplies energy to the active medium in order to excite its atoms or molecules to energy levels higher than the ground state.
+
+The amplifying effect of the active medium is due to the stimulated emission discovered by Einstein: photons spontaneously emitted by some of the excited atoms induce (stimulate) the emission of photons by other atoms, with the peculiarity that the stimulated radiation has the same frequency, phase, and direction as the stimulating incident radiation, so that the two interfere constructively.
+
+Inside the cavity, the electromagnetic waves traveling in both directions superpose. The distribution of the electric field amplitude within the cavity is of the same type as that of transverse standing waves in a taut string with both ends fixed (see Fig. 2).
+
+If the cavity has a length of $L$ and is filled with an active medium having a refractive index of $n$:
+
+a) Derive the relationship between the wavelengths of light inside the cavity, $\lambda$, and in a vacuum, $\lambda_0$.
+
+b) Obtain the expression for the frequency, $f_m$, of the $m$ mode of the cavity, and the expression for the frequency separation, $\Delta f$, between two consecutive modes.
+
+Let us consider a helium-neon (He-Ne) laser whose cavity has a length of $L = 44{,}0$ cm and a refractive index of $n = 1{,}000$. The semi-transparent mirror has an energy reflectance of 95%. The laser emits light with a spectrum centered at a wavelength of $\lambda_0 = 632{,}8$ nm and an output power of 10 mW, through an aperture with a diameter of $D_s = 2$ mm. The beam travels in the positive direction of the OX axis. The speed of light in a vacuum is $c = 2{,}998 \times 10^8$ m/s.
+
+c) Assuming the beam is perfectly unidirectional, calculate its intensity just at the laser output and at a distance of 10 m from the output. Also calculate, inside the cavity, the intensity of the wave traveling toward the output mirror (absorption by the propagation medium is neglected).
+
+In fact, due to the diffraction of light at the laser aperture, the beam diverges. It is known that the divergence angle $\beta$ for a circular aperture is given by the expression:
+
+$$\sin\frac{\beta}{2} = 1{,}22\,\frac{\lambda_0}{D_s} \quad (1)$$
+
+d) Obtain the diameter of the beam $D(x)$ at a distance $x$ from the laser output, as a function of $D_s$ and $\lambda_0$. Note that the divergence angles are very small. Recalculate the intensity at 10 meters, taking into account the divergence and the fact that the luminous energy is distributed uniformly within the beam.
+
+The intensity of an electromagnetic wave and its electric field amplitude are related as follows:
+
+$$I = \frac{1}{2}\varepsilon_0 c\, E_0^2 \quad (2)$$
+
+where the permittivity of free space is $\varepsilon_0 = 8{,}85 \times 10^{-12}$ C$^2$ N$^{-1}$ m$^{-2}$.
+
+e) Suppose the laser beam is cylindrical and monochromatic. Write the equation of the emitted harmonic wave, calculating the values of the quantities involved.
+
+Let's return to the resonant optical cavity.
+
+f) Calculate the frequency of the fundamental mode of the cavity, $f_1$, and the separation between two consecutive modes, $\Delta f$, for the data of the He-Ne laser. Given $\lambda_0$, what is the order number, $m$, of the mode involved?
+
+The radiation produced in the active medium is not absolutely monochromatic and has a more or less broad spectrum. The cavity can amplify light only within a narrow frequency range defined by its gain curve $\gamma(f)$, where $\gamma$ is the gain and $f$ is the frequency of the light. The typical gain curve is a Lorentzian function of the form:
+
+$$\gamma(f) = \frac{w}{2\pi} \cdot \frac{1}{(f - f_0)^2 + (w/2)^2} \quad (3)$$
+
+where $f_0$ is the frequency at which the maximum gain is achieved, $\gamma_{\max}$, and $w$ is the width of the curve at half its height. For the He-Ne laser, the peak of the curve corresponds to a wavelength of $\lambda_0 = 632{,}8$ nm, and the width is $w = 341$ MHz.
+
+g) If only frequencies with a gain $\gamma$ greater than 10% of $\gamma_{\max}$ are amplified efficiently, how many modes will appear in the light emitted by the laser? (For simplicity, assume that one of the modes involved is perfectly centered on the gain curve.)
 
 <!--fig:start-->
 ![[_attachments/P2Luzlaser/P2Luzlaser_p1_f1.png]]
@@ -147,76 +216,7 @@ g) Se solo le frequenze con un guadagno $\gamma$ superiore al 10% di $\gamma_{\m
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/P2Luzlaser/P2Luzlaser_p3_f3.png]]
-*Lorentzian gain curve gamma vs frequency*
-<!--fig:end-->
-
-**Topic:** [[Wave Optics]], [[Oscillations & Waves]], [[Modern-Quantum Physics]]
-**Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Superposition Principle (metodo)|Superposition Principle]], [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Snell's Law (metodo)|Snell's Law]]
-**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Mirror (object)|Mirror]], [[Photon (object)|Photon]], [[Atom (object)|Atom]]
-**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1WJ9IaII5W8V-1stQJ5hnCgz5WptZ1Kxa/view)
-
-<div class="qlang-split" data-lang="en"></div>
-
-The laser lighting
-
-When Albert Einstein predicted the phenomenon of "stimulated radiation emission" in 1917, it was hard to imagine that decades later the laser would be invented and that it would have revolutionary applications in very diverse fields such as medicine, industry, leisure, communications... or scientific research. "Laser" is the acronym for the English words *Light Amplification by Stimulated Emission of Radiation* (light amplification by stimulated emission of radiation), which describe its operation.
-
-Laser radiation has all the properties of light. But then, what makes it special about light emitted from other sources? The answer is that laser light has a high directionality, a high energy concentration, and a high monochromaticity. A laser "beam" is presented as an intense almost cylindrical beam a few millimeters in diameter and very little divergence, containing waves of virtually a single frequency.
-
-These extraordinary characteristics are due to their own principle of operation. A typical laser consists of three basic elements: 1) a resonant optical cavity (MSK1/>) formed by two mirrors facing each other, where light travels repeatedly in round-trip paths; 2) an active medium (solid, liquid or gaseous) (MSK3/>) (MSK2/>) (MSK3/>) (which fills the cavity between the mirrors and whose function is to amplify the light traveling through it; and 3) a pumping mechanism (MSK4/>) (MSK5/>) that provides energy to the active medium to excite its atoms or molecules at energy levels higher than the fundamental.
-
-The amplifying effect of the active medium is due to the stimulated emission discovered by Einstein, consisting of photons spontaneously emitted by some of the excited atoms inducing (stimulating) the emission of photons by other atoms, with the peculiarity that the stimulated radiation has the same frequency, phase and direction as the stimulating incident radiation, so that both interfere constructively.
-
-Inside the cavity, electromagnetic waves traveling in both directions overlap. The distribution of the amplitude of the electric field in the cavity is of the same type as that of the transverse stationary waves in a tense string with its two fixed ends (see Fig. 2).
-
-If the cavity is $L$ long and is filled with an active medium of refractive index $n$:
-
-(a) Subtract the ratio of the wavelengths of light within the cavity, $\lambda$, to the vacuum, $\lambda_0$.
-
-(b) Obtain the expression for frequency, $f_m$, from the $m$ cavity mode and the expression for frequency separation, $\Delta f$, between two consecutive modes.
-
-Let's consider a helium-neon laser (He-Ne) whose cavity has a length $L = 44{,}0$ cm and refractive index $n = 1{,}000$. The semitransparent mirror has a 95% energy reflection. The laser emits spectral light centred on a wavelength $\lambda_0 = 632{,}8$ nm with an output power of 10 mW through a hole of $D_s = 2$ mm diameter. The beam travels in the positive direction of the OX axis. The speed of light in vacuum is $c = 2{,}998 \times 10^8$ m/s.
-
-(c) Assuming that the beam is perfectly one-way, calculate its intensity just at the laser output and at a distance of 10 m from the output. Also calculate the intensity, inside the cavity, of the wave traveling towards the output mirror (the absorption of the propagating medium is neglected).
-
-In fact, due to the diffraction of light in the laser hole, the beam divergence occurs. The angle of divergence $\beta$ for a circular orifice is known to be given by the expression:
-
-$$\sin\frac{\beta}{2} = 1{,}22\,\frac{\lambda_0}{D_s} \quad (1)$$
-
-(d) Get the beam diameter $D(x)$ at a distance $x$ from the laser output, based on $D_s$ and $\lambda_0$. Please note that the angles of divergence are very small. Calculate the intensity at 10 meters again considering the divergence and that the light energy is evenly distributed in the beam.
-
-The intensity of an electromagnetic wave and its electric field amplitude are related as follows:
-
-$$I = \frac{1}{2}\varepsilon_0 c\, E_0^2 \quad (2)$$
-
-where the vacuum permittivity is $\varepsilon_0 = 8{,}85 \times 10^{-12}$ C$^2$ N$^{-1}$ m$^{-2}$.
-
-(e) Suppose the laser beam is cylindrical and monochrome. Write the equation of the harmonic wave emitted, calculating the value of the magnitudes involved.
-
-Back to the resonant optical cavity.
-
-(f) Calculate the frequency of the cavity fundamental mode, $f_1$, and the separation between two consecutive modes, $\Delta f$, for He-Ne laser data. Given $\lambda_0$, what is the order number, $m$, of the mode involved?
-
-The radiation produced in the active medium is not absolutely monochromatic and has a more or less broad spectrum. The cavity can only amplify light within a narrow frequency range, defined by its gain curve $\gamma(f)$, where $\gamma$ is the gain and $f$ the frequency of the light. The typical gain curve is a Lorentzian function of the form:
-
-$$\gamma(f) = \frac{w}{2\pi} \cdot \frac{1}{(f - f_0)^2 + (w/2)^2} \quad (3)$$
-
-where $f_0$ is the frequency for which the maximum gain is reached, $\gamma_{\max}$, and $w$ is the width of the curve halfway up its height. For the He-Ne laser, the maximum curve corresponds to the wavelength $\lambda_0 = 632{,}8$ nm and the width $w = 341$ MHz.
-
-(g) If only the frequencies with gain $\gamma$ greater than 10% of $\gamma_{\max}$ are efficiently amplified, how many modes will appear in the laser light? (For simplicity's sake, suppose one of the modes involved is perfectly centered on the profit curve.)
-
-<!--fig:start-->
-![[_attachments/P2Luzlaser/P2Luzlaser_p1_f1.png]]
-*Laser cavity with mirrors and active medium*
-<!--fig:end-->
-<!--fig:start-->
-![[_attachments/P2Luzlaser/P2Luzlaser_p2_f2.png]]
-The following table shows the results of the calculations:
-<!--fig:end-->
-<!--fig:start-->
-![[_attachments/P2Luzlaser/P2Luzlaser_p3_f3.png]]
-The following is the list of the main types of energy sources used in the production of energy:
+*Lorentzian gain curve: gamma vs. frequency*
 <!--fig:end-->
 
 **Topic:** [[Wave Optics]], [[Oscillations & Waves]], [[Modern-Quantum Physics]]

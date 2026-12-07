@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 1995 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/inclined-plane,object/projectile"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 1995 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/inclined-plane,object/projectile,topic/newtonian-mechanics,topic/conservation-of-energy,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -62,39 +62,23 @@ calor específico es de 1 cal/g. El equivalente mecánico de una caloría es igu
 
 <div class="qlang-split" data-lang="it"></div>
 
-PROBLEMA 1: Alaska, 5 gennaio 1936
+PROBLEMA 1: ALASKA, 5 GENNAIO 1936
 
-Un eschimale, che ha perso i suoi cani, vuole tornare all'iglo. Per farlo, deve attraversare un lago.
-congelato. Approfittando della declinazione della costa si monta sul suo scioglimento e, partendo dal riposo, si lascia
-scivolare liberamente verso il lago. L'impastamento tra la superficie della costa e il lago è morbido. La
-la massa del schizzo più quella dell'eschimale e il suo carico totale è $M = 100\ \text{kg}$.
-a) Arrivare alla superficie del lago, la velocità di scivolamento è di 10 m/s.
-Determina l'altezza, sulla superficie del lago, da dove ha iniziato a scivolare il baglione. Per
-Questo suppone che, per questo tratto del viaggio, il rasare possa essere considerato sconsiderato.
-b) Al massimo di 10 anni dalla scivolazione sulla superficie orizzontale del lago (con un'acciaio anche sconsiderato) l'eschimale deve gettare parte del suo carico per far cadere un orso che gli ostacola il suo cammino. El
-proiettolo, di massa $m = 2\ \text{kg}$, viene gettato avanti in direzione orizzontale e lascia la mano del
-Scalone con $v = 5$ m/s rispetto al treno.
-Calcola la velocità del schizzo dopo il lancio del proiettile.
-c) 10 anni dopo aver lanciato il proiettile il bagliore arriva all'altra costa.
-Calcola la lunghezza del cammino, sul lago, percorso dall'eschimale. Considera come istantaneo
-l'atto di lanciare il proiettile.
-d) Il raggio tra la superficie orizzontale del lago e l'altra costa è anche morbido. La
-La superficie (ghiaccio) della rampa di ascensione è piana, con una pendenza di $15^\circ$, ma presenta ora
-un rotturazione il cui coefficiente è $\mu = 0.75$.
-Calcola la massima altezza fino a cui la pista potrebbe salire, se la rampa ghiacciata fosse abbastanza lunga.
-e) In realtà, la rampa si alza solo fino a 1 m sopra la superficie del lago e poi si impalma
-con una superficie orizzontale.
-Considerando che la temperatura del ghiaccio della rampa di ascesa è inferiore a $0\ ^\circ\text{C}$, calcola la quantità di
-Il ghiaccio che si fonde nel passaggio del ghiaccio, supponendo che la temperatura dell'acqua risultante sia anche
-de $0\ ^\circ\text{C}$.
-f) Calcolare la velocità della scheda all'inizio del suo movimento sulla superficie
-- L'orizzonte finale.
+Un eschimese, che ha perso i suoi cani, desidera tornare al proprio iglù. Per farlo, deve attraversare una laguna ghiacciata. Sfruttando il declivio della costa, sale sul proprio slitta e, partendo da fermo, si lascia scivolare liberamente verso la laguna. Il raccordo tra la superficie della costa e la laguna è dolce. La massa della slitta più quella dell'eschimese e di tutto il suo carico è $M = 100\ \text{kg}$.
+a) Al raggiungimento della superficie della laguna, la velocità dello slittino è di 10 m/s.
+Determini l'altezza, rispetto alla superficie della laguna, da cui lo slittino ha iniziato a scivolare. A tal fine, si supponga che, per questo tratto del viaggio, l'attrito possa essere considerato trascurabile.
+b) Dopo 10 s di scivolamento sulla superficie orizzontale della laguna (con attrito anch'esso trascurabile), l'eschimese deve gettare via parte del proprio carico per allontanare un orso che gli ostacola il cammino. Il
+Un proiettile di massa $m = 2\ \text{kg}$ viene scagliato in avanti in direzione orizzontale e lascia la mano dell'eschimese con una velocità di $v = 5$ m/s rispetto al slitta. Calcoli la velocità della slitta dopo il lancio del proiettile.
+c) A 10 s dal lancio del proiettile, lo slittino raggiunge l'altra riva.
+Calcoli la lunghezza del percorso, sopra la laguna, che l'eschimese ha percorso. Si consideri istantaneo l'atto di lanciare il proiettile.
+d) Anche il raccordo tra la superficie orizzontale della laguna e questa altra costa è dolce. La
+La superficie (di ghiaccio) della “pista” di salita è piana, con una pendenza di $15^\circ$, ma ora presenta attrito il cui coefficiente è $\mu = 0.75$. Calcoli l'altezza massima fino alla quale lo slittino potrebbe risalire, se la pista ghiacciata fosse sufficientemente lunga.
+e) In realtà, la rampa si innalza solo fino a 1 m sopra la superficie della laguna e poi si raccorda.
+Dolcemente con una superficie orizzontale. Considerando che la temperatura del ghiaccio della rampa di salita fosse di $0\ ^\circ\text{C}$, calcoli la quantità di ghiaccio che si fonde per il passaggio dello slittino, supponendo che la temperatura dell'acqua risultante sia anch'essa di $0\ ^\circ\text{C}$. f) Infine, calcoli la velocità che avrà lo slittino all'inizio del suo movimento sulla superficie orizzontale finale.
 
-DATOSSI: Per i punti (d), (e) e (f) considera scarsa la partecipazione dei
-coniugare tra le superfici orizzontali e la rampa.
+DATI: Per i punti d), e) e f), si considerino trascurabili i contributi dei tratti di raccordo tra le superfici orizzontali e la rampa.
 
-Considerate l'accelerazione della gravità $g = 10$ m/s$^2$; il calore latente della fusione dell'acqua è di 80 cal/g e il suo
-calore specifico è di 1 cal/g. L'equivalente meccanico di una caloria è pari a 4.2 J.
+Si consideri l'accelerazione di gravità $g = 10$ m/s$^2$; il calore latente di fusione dell'acqua è di 80 cal/g e il suo calore specifico è di 1 cal/g. L'equivalente meccanico di una caloria è pari a 4,2 J.
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]], [[Thermodynamics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
@@ -104,39 +88,23 @@ calore specifico è di 1 cal/g. L'equivalente meccanico di una caloria è pari a
 
 <div class="qlang-split" data-lang="en"></div>
 
-PROBLEM 1: Alaska, January 5, 1936
+PROBLEM 1: ALASKA, JANUARY 5, 1936
 
-An Eskimo, who has lost his dogs, wants to return to his igloo. To do that, you must cross a gap.
-frozen. Taking advantage of the decline of the coast he climbs on his sled and, starting from rest, leaves
-Slide freely into the lagoon. The splicing between the shore surface and the lagoon is soft. La
-The mass of the sled plus the mass of the Eskimo and its total load is $M = 100\ \text{kg}$.
-(a) At the surface of the lagoon the speed of the sled is 10 m/s.
-Determine the height, above the surface of the lagoon, from where the sled began to slide. Stop
-This means that, for this part of the journey, the grating can be considered despicable.
-(b) At 10s of sliding down the horizontal surface of the lagoon (with also despicable rusting) the Eskimo must throw some of its load to stop a bear obstructing its path. El
-projectile, of $m = 2\ \text{kg}$ mass, is thrown forward in a horizontal direction and leaves the hand of the
-esquimal con $v = 5$ m/s respecto al trineo.
-Calculate the speed of the slide after the projectile is launched.
-(c) 10 years after the projectile was dropped, the sled reaches the other shore.
-Calculate the length of the path over the lagoon that the Eskimo traveled. Consider it instantaneous.
-The act of throwing the projectile.
-(d) The splicing between the horizontal surface of the lagoon and this other shore is also smooth. La
-surface (ice) of the ramp is flat, with a slope of $15^\circ$, but now presents
-a friction coefficient of $\mu = 0.75$.
-Calculate the maximum height the sled could climb to if the icy ramp was long enough.
-e) In reality, the ramp rises only up to 1 m above the surface of the lagoon and then splashes
-smoothly with a horizontal surface.
-Considering that the climb ramp ice temperature is outside $0\ ^\circ\text{C}$, calculate the amount of
-ice that melts through the slipway, assuming the resulting water temperature is also
-de $0\ ^\circ\text{C}$.
-(f) Finally, calculate the speed at which the sled will start its movement on the surface.
-The final horizontal.
+An Eskimo who has lost his dogs wishes to return to his igloo. To do so, he must cross a frozen lagoon. Taking advantage of the slope of the coast, he gets onto his sled and, starting from rest, lets himself slide freely toward the lagoon. The junction between the coastal surface and the lagoon is smooth. The mass of the sled plus the Eskimo's mass and all his load is $M = 100\ \text{kg}$.
+a) Upon reaching the surface of the lagoon, the speed of the sled is 10 m/s.
+Determine the height above the surface of the lagoon from which the sled began to slide. To do this, assume that, for this portion of the journey, friction can be regarded as negligible.
+b) After sliding for 10s across the horizontal surface of the lagoon (with friction also negligible), the Eskimo must jettison part of his load in order to drive away a bear blocking his path. The
+A projectile with mass $m = 2\ \text{kg}$ is thrown forward in a horizontal direction and leaves the Eskimo's hand at $v = 5$ m/s relative to the sled. Calculate the speed of the sled after the projectile is launched.
+c) 10 seconds after the projectile is thrown, the sled reaches the other shore.
+Calculate the length of the path over the lagoon that the Eskimo traveled. Treat the act of throwing the projectile as instantaneous.
+d) The junction between the horizontal surface of the lagoon and this other shore is also smooth. The
+The (ice) surface of the "ascending ramp" is flat, with a slope of $15^\circ$, but it now has friction with a coefficient of $\mu = 0.75$. Calculate the maximum height to which the sled could climb if the icy ramp were long enough.
+e) In fact, the ramp rises only to a height of 1 m above the surface of the lagoon and then connects.
+Gently with a horizontal surface. Assuming that the temperature of the ice on the ascending ramp is $0\ ^\circ\text{C}$, calculate the amount of ice that melts due to the sled's passage, assuming that the temperature of the resulting water is also $0\ ^\circ\text{C}$. f) Finally, calculate the speed the sled will have when it begins to move on the final horizontal surface.
 
-DATES: For points (d), (e) and (f) consider the contributions of the tranches of the
-wrap between the horizontal surfaces and the ramp.
+DATA: For points d), e), and f), consider the contributions from the transition sections between the horizontal surfaces and the ramp to be negligible.
 
-Consider the gravitational acceleration $g = 10$ m/s$^2$; the latent heat of water melting is 80 cal/g and its
-The specific heat is 1 cal/g. The mechanical equivalent of a calorie is equal to 4.2 J.
+Consider the acceleration due to gravity $g = 10$ m/s$^2$; the latent heat of fusion of water is 80 cal/g, and its specific heat is 1 cal/g. The mechanical equivalent of a calorie is equal to 4.2 J.
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]], [[Thermodynamics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
@@ -146,7 +114,7 @@ The specific heat is 1 cal/g. The mechanical equivalent of a calorie is equal to
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 1995 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/tank-container,object/resistor"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 1995 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/tank-container,object/resistor,topic/thermodynamics,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -185,7 +153,7 @@ DATOS: La densidad del agua se puede suponer constante con la temperatura e igua
 **Topic:** [[Thermodynamics]], [[Circuits]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Calculus-Integration (metodo)|Calculus-Integration]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Graph Linearization (competenza)|Graph Linearization]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Resistor (object)|Resistor]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1ZAZ-FUXe7gvK3rj_HSmfwn2IrPmwQB79/view)
 
 
@@ -193,60 +161,49 @@ DATOS: La densidad del agua se puede suponer constante con la temperatura e igua
 
 PROBLEMA 2: PRENDIAMO UN BUON MATE
 
-Un signore decise di prendere il mate. In un recipiente mise un litro d'acqua a $20\ ^\circ\text{C}$ e vi immerse un riscaldatore elettrico collegato a 220 V. Poiché desiderava riscaldare l'acqua fino a una temperatura di
-$80\ ^\circ\text{C}$ esattamente (perché la considera ottimale per prendere il mate) calcolò il tempo necessario per raggiungerla, per cui misurò la resistenza del riscaldatore immerso nell'acqua e ottenne $R = 38\ \Omega$.
-a) Sapendo che il recipiente utilizzato perde il 20 % dell'energia che gli viene fornita, quanto tempo lasciò il signore il riscaldatore collegato alla linea di 220 V affinché la temperatura dell'acqua raggiungesse i
-$80\ ^\circ\text{C}$ desiderati? (Il calore specifico dell'acqua è $c = 1$ cal/g$^\circ$C)
-b) Grande fu la sorpresa quando, trascorso il tempo calcolato, verificò che la temperatura dell'acqua era inferiore a $80\ ^\circ\text{C}$. Pensò di aver commesso qualche errore nella determinazione della resistenza del riscaldatore. Misurò allora nuovamente $R$ con il riscaldatore immerso nell'acqua calda e verificò che questa era aumentata. Per migliorare i suoi calcoli misurò nuovamente la resistenza del riscaldatore a tre temperature diverse e in base a quelle misurazioni suppose che tra $20\ ^\circ\text{C}$ e $40\ ^\circ\text{C}$, $R = 38\ \Omega$; tra
-$40\ ^\circ\text{C}$ e $60\ ^\circ\text{C}$, $R = 44\ \Omega$ e tra $40\ ^\circ\text{C}$ e $60\ ^\circ\text{C}$, $R = 50\ \Omega$, e ricalcolò il tempo necessario che doveva lasciare immerso il riscaldatore per elevare l'acqua da $20\ ^\circ\text{C}$ a $80\ ^\circ\text{C}$.
-Calcoli il nuovo tempo che ottenne il signore.
-c). Ripeté l'esperimento aspettando il tempo calcolato nel punto b) e misurò la temperatura dell'acqua ottenendo nuovamente un valore minore di $80\ ^\circ\text{C}$. Poiché aveva già osservato cambiamenti della resistenza del riscaldatore con la temperatura, decise di effettuare un maggior numero di misurazioni, a partire da $20\ ^\circ\text{C}$, aumentando ogni volta la temperatura a piccoli salti e ottenne che la resistenza variava con la temperatura secondo la legge mostrata nel grafico. Rappresenti, in quello stesso grafico, i valori della resistenza in funzione della temperatura, utilizzati nei punti a) e b).
-d) A partire dai valori di $R$ misurati nel punto precedente, calcoli ora il tempo esatto che bisogna aspettare per elevare la temperatura dell'acqua da $20\ ^\circ\text{C}$ a $80\ ^\circ\text{C}$, supponendo che in ogni momento la temperatura dell'acqua sia uguale alla temperatura della resistenza del riscaldatore.
+Un signore decise di bere mate. In un recipiente mise un litro d'acqua a $20\ ^\circ\text{C}$ e vi immerse un riscaldatore elettrico collegato a 220 V. Poiché desiderava riscaldare l'acqua fino a raggiungere esattamente una temperatura di $80\ ^\circ\text{C}$ (perché la riteneva ottimale per bere mate), calcolò il tempo necessario per raggiungerla; a tal fine, misurò la resistenza del riscaldatore immerso nell'acqua e ottenne $R = 38\ \Omega$.
+a) Sapendo che il recipiente utilizzato perde il 20% dell'energia che gli viene fornita, quanto tempo
+Il signore ha lasciato lo scaldabagno collegato alla linea da 220 V affinché la temperatura dell'acqua raggiunga i $80\ ^\circ\text{C}$ desiderati? (Il calore specifico dell'acqua è $c = 1$ cal/g$^\circ$C)
+b) Grande fu la sorpresa quando, al termine del tempo calcolato, constatò che la temperatura dell'acqua
+Era minore di $80\ ^\circ\text{C}$. Pensò di aver commesso qualche errore nella determinazione della resistenza del riscaldatore. Misurò allora di nuovo $R$ con il riscaldatore immerso nell'acqua calda e constatò che questa era aumentata. Per migliorare i suoi calcoli, misurò di nuovo la resistenza del riscaldatore a tre temperature diverse e, sulla base di tali misurazioni, suppose che tra $20\ ^\circ\text{C}$ e $40\ ^\circ\text{C}$ vi fosse $R = 38\ \Omega$; tra $40\ ^\circ\text{C}$ e $60\ ^\circ\text{C}$ vi fosse $R = 44\ \Omega$; e tra $40\ ^\circ\text{C}$ e $60\ ^\circ\text{C}$ vi fosse $R = 50\ \Omega$, e ricalcolò il tempo necessario per lasciare il riscaldatore immerso al fine di portare l'acqua da $20\ ^\circ\text{C}$ a $80\ ^\circ\text{C}$. Calcoli il nuovo tempo ottenuto dal signore.
+c). Ha ripetuto l'esperimento attendendo il tempo calcolato al punto b) e ha misurato la temperatura dell'acqua.
+Si ottiene nuovamente un valore minore di $80\ ^\circ\text{C}$. Poiché aveva già osservato variazioni della resistenza del riscaldatore in funzione della temperatura, decise di effettuare un numero maggiore di misurazioni, a partire da $20\ ^\circ\text{C}$, aumentando ogni volta la temperatura a piccoli salti, e constatò che la resistenza variava con la temperatura secondo la legge mostrata nel grafico. Rappresenti, nello stesso grafico, i valori della resistenza in funzione della temperatura utilizzati nei punti a) e b).
+d) A partire dai valori di $R$ misurati nel punto precedente, calcoli ora il tempo esatto che c'è
+Quanto tempo occorre per portare la temperatura dell'acqua da $20\ ^\circ\text{C}$ a $80\ ^\circ\text{C}$, supponendo che in ogni istante la temperatura dell'acqua sia uguale alla temperatura della resistenza del scaldabagno?
 
-DATI: La densità dell'acqua si può supporre costante con la temperatura e uguale a 1 g/cm$^2$; 1 cal
-= 4.2 J.
-
-<div class="qlang-split" data-lang="en"></div>
-
-Problem 2: We have a good mat
-
-A gentleman decided to take mate. In a container he placed a liter of water at $20\ ^\circ\text{C}$ and immersed it in
-an electric heater connected to 220 V. As I wanted to heat the water to a temperature of
-$80\ ^\circ\text{C}$ exactly (because it considers it optimal for taking mate) calculated the time needed to take
-The heater was then measured to the water and obtained $R = 38\ \Omega$.
-(a) Knowing that the container used loses 20% of the energy delivered to it, how long
-The heater was connected to the 220 V line so that the water temperature reached the
-$80\ ^\circ\text{C}$ desired? (The specific heat of the water is $c = 1$ cal/g$^\circ$C)
-(b) Great was the surprise when after calculated time he found that the water temperature
-was less than $80\ ^\circ\text{C}$. He thought he had made some mistake in determining the resistance of the
-Heater. He then measured again $R$ with the heater immersed in the hot water and checked
-That this one had increased. To improve his calculations he measured again the resistance of the heater to
-three different temperatures and based on these measurements assumed that between $20\ ^\circ\text{C}$ and $40\ ^\circ\text{C}$, $R = 38\ \Omega$;
-$40\ ^\circ\text{C}$ and $60\ ^\circ\text{C}$, $R = 44\ \Omega$ and between $40\ ^\circ\text{C}$ and $60\ ^\circ\text{C}$, $R = 50\ \Omega$, and recalculated the time required to leave the
-The heater is immersed to raise the water from $20\ ^\circ\text{C}$ to $80\ ^\circ\text{C}$.
-Calculate the new time the gentleman got.
-c). He repeated the experiment waiting for the time calculated at point b) and measured the water temperature
-the value of the sub-unit is less than $80\ ^\circ\text{C}$. As I had already observed changes in resistance
-the heater with temperature, decided to make a larger number of measurements, starting from $20\ ^\circ\text{C}$,
-The temperature increased in small leaps and he obtained that the resistance varied with the
-temperature according to the law shown in the graph. It represents, in that same graph, the values
-the resistance to temperature, used in points (a) and (b).
-(d) From the values of $R$ measured in the previous point, calculate now the exact time
-The water temperature of the water is expected to rise from $20\ ^\circ\text{C}$ to $80\ ^\circ\text{C}$, assuming that at any given time the water temperature is
-The temperature of the water is equal to the temperature of the resistance of the heater.
-
-DATES: The density of water can be assumed to be constant with temperature and equal to 1 g/cm$^2$; 1 cal
-= 4.2 J.
+DATI: Si può supporre che la densità dell'acqua sia costante al variare della temperatura e pari a 1 g/cm$^2$; 1 cal = 4,2 J.
 
 **Topic:** [[Thermodynamics]], [[Circuits]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Calculus-Integration (metodo)|Calculus-Integration]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Graph Linearization (competenza)|Graph Linearization]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Resistor (object)|Resistor]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Resistor (object)|Resistor]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1ZAZ-FUXe7gvK3rj_HSmfwn2IrPmwQB79/view)
+
+<div class="qlang-split" data-lang="en"></div>
+
+PROBLEM 2: LET'S HAVE A GOOD MATE
+
+A gentleman decided to have yerba mate. In a container, he placed one liter of water at $20\ ^\circ\text{C}$ and immersed in it an electric heater connected to 220 V. Since he wanted to heat the water to exactly $80\ ^\circ\text{C}$ (because he considered that temperature optimal for drinking yerba mate), he calculated the time needed to reach it; to do so, he measured the resistance of the heater when immersed in the water and obtained $R = 38\ \Omega$.
+a) Knowing that the vessel used loses 20% of the energy supplied to it, how long
+Did the gentleman leave the heater connected to the 220 V line so that the water temperature would reach the desired $80\ ^\circ\text{C}$? (The specific heat of water is $c = 1$ cal/g$^\circ$C)
+b) Great was the surprise when, at the end of the calculated time, he found that the temperature of the water
+It was less than $80\ ^\circ\text{C}$. He thought he had made some error in determining the resistance of the heater. He then measured $R$ again with the heater immersed in the hot water and found that it had increased. To improve his calculations, he measured the heater's resistance again at three different temperatures and, based on those measurements, assumed that between $20\ ^\circ\text{C}$ and $40\ ^\circ\text{C}$, $R = 38\ \Omega$; between $40\ ^\circ\text{C}$ and $60\ ^\circ\text{C}$, $R = 44\ \Omega$; and between $40\ ^\circ\text{C}$ and $60\ ^\circ\text{C}$, $R = 50\ \Omega$, and recalculated the time needed to leave the heater immersed in order to raise the water from $20\ ^\circ\text{C}$ to $80\ ^\circ\text{C}$. Calculate the new time that the gentleman obtained.
+c). They repeated the experiment while waiting for the time calculated in point b), and measured the water temperature.
+Again, a value less than $80\ ^\circ\text{C}$ was obtained. Since he had already observed changes in the heater's resistance with temperature, he decided to take more measurements starting from $20\ ^\circ\text{C}$, increasing the temperature in small steps each time, and found that the resistance varied with temperature according to the law shown in the graph. On that same graph, plot the resistance values as a function of temperature that were used in points a) and b).
+d) Based on the values of $R$ measured at the previous point, now calculate the exact time that exists
+What should be expected when raising the water temperature from $20\ ^\circ\text{C}$ to $80\ ^\circ\text{C}$, assuming that at each moment the water temperature equals the temperature of the heater resistor?
+
+DATA: The density of water can be assumed to be constant with temperature and equal to 1 g/cm$^2$; 1 cal = 4.2 J.
+
+**Topic:** [[Thermodynamics]], [[Circuits]]
+**Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Calculus-Integration (metodo)|Calculus-Integration]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Graph Linearization (competenza)|Graph Linearization]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1ZAZ-FUXe7gvK3rj_HSmfwn2IrPmwQB79/view)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 1995 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/gas"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 1995 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/gas,topic/geometric-optics,topic/thermodynamics,topic/kinetic-theory"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -299,43 +256,21 @@ PRUEBA EXPERIMENTAL.
 
 <div class="qlang-split" data-lang="it"></div>
 
-PROBLEMA 3: Codice X: Un UFO SORRETTO L'URITORCO (CERRO DELLORO)
+PROBLEMA 3: CODICE X: UN O.V.N.I. SOPRA L'URITORCO (CERRO DEL LORO)
 
-Gli agenti speciali, che si occupano dei file X, devono decifrare l'enigma della
-l'apparenza di un UFO. sull'Uritorco, nelle montagne di Cordoba: al tramonto di un giorno di
-forte insolazione, un gruppo di turisti situati a pochi chilometri dalla sponda orientale della collina,
-osservarono un disco luminoso di colore argento sopra.
+Gli agenti speciali, incaricati degli archivi X, devono decifrare il mistero dell'apparizione di un UFO sopra l'Uritorco, nelle Sierras de Córdoba: al tramonto di una giornata di forte insolazione, un gruppo di turisti situati a pochi chilometri dal versante orientale del monte osservò un disco luminoso di colore argenteo sopra lo stesso.
 
-L'esposizione proposta del fenomeno si basa sul mirismo di un piccolo lago case
-circolare, che si forma dopo la stagione delle piogge, a pochi chilometri dalla sponda occidentale dell'Uritorco.
-La radiazione solare sulla cima della collina, spogliata di vegetazione, induce, per riscaldamento, una
-La densità dell'aria in questo luogo varia fortemente, causando la stessa diminuzione dalla base del
-Cerco fino a una certa altezza sopra la cima.
+La spiegazione proposta del fenomeno si basa sull'illusione ottica di una piccola laguna di forma circolare, che si forma dopo la stagione delle piogge, a pochi chilometri dal versante occidentale dell'Uritorco. La radiazione solare sulla cima del colle, priva di vegetazione, induce, per effetto del riscaldamento, una forte variazione della densità dell'aria in loco, tale da far sì che questa diminuisca dalla base del colle fino a una certa altezza sopra la cima.
 
-È quindi possibile che la luce riflessa nel lago segua un percorso curvilineo passando sopra il
-la collina producendo un'immagine del lago per una persona sul lato est della collina. Questa immagine
-appare suggestivamente circolare e, a causa delle oscillazioni dell'aria nell'atmosfera, appare
-dotata di un movimento inconfondibilmente associato a quello di una nave extraterrestre a bordo.
-a) Supponendo che l'aria sia un gas ideale, scrivete la formula che esprime la variazione di densità
-dell'aria con la temperatura. Si può presumere che la pressione dell'aria non cambie apprezzabilmente da
-La base fino alla cima della collina, e che è uguale ad un'atmosfera.
-b) I turisti hanno visto il "plato volante" da una collina vicina, a 10 km a est di Uritorco,
-quando si trovavano a un livello di 75 metri sotto la cima di tale collina. La temperatura in
-Questo posto era $T_0$. Se $\phi_0$ è l'angolo che formavano i raggi luminosi provenienti da O.V.N.I.,
-rispetto alla verticale del luogo e $n_0$ è l'indice di refraczione dell'aria nello stesso luogo, calcola
-il prodotto $n_0 \operatorname{sen} \phi_0$.
-Sulla base della legge di Snell, troverete un'espressione che relaziona i valori dell'indice di
-rifrazione $n$ dell'aria e dell'angolo $\phi$ che forma un raggio luminoso con verticale, in qualsiasi punto di
-il percorso di quel raggio.
-(c) Qual è la temperatura dell'aria al punto più alto (sopra la cima dell'Uritorco) che
-raggiungono i raggi di luce che arrivano ai turisti, provenienti dal lago? E' così che
-- Un'esposizione ragionevole dell'O.V.N.I.? giustifica la tua risposta.
+È allora possibile che la luce riflessa nella laguna segua un percorso curvilineo passando sopra la collina e produca un'immagine della laguna per una persona sul lato orientale della collina. Quest'immagine appare suggestivamente circolare e, a causa delle oscillazioni proprie dell'aria nell'atmosfera, sembra dotata di un movimento inconfondibilmente associato a quelli di un'astronave extraterrestre con equipaggio.
+a) Supponendo che l'aria sia un gas ideale, scriva la formula che esprime la variazione della densità
+dell'aria con la temperatura. Si può supporre che la pressione dell'aria non cambi in modo apprezzabile dalla base alla cima del colle, e che sia pari a un'atmosfera.
+b) I turisti hanno avvistato il "disco volante" da una collina vicina, a 10 km a est dell'Uritorco,
+quando si trovavano a un livello di 75 m sotto la cima di detto colle. La temperatura in quel luogo era $T_0$. Se $\phi_0$ è l'angolo formato dai raggi luminosi provenienti dall'“O.V.N.I.” rispetto alla verticale del luogo e $n_0$ è l'indice di rifrazione dell'aria nello stesso luogo, calcoli il prodotto $n_0 \operatorname{sen} \phi_0$. Sulla base della legge di Snell, trovi un'espressione che metta in relazione i valori dell'indice di rifrazione $n$ dell'aria e dell'angolo $\phi$ che un raggio luminoso forma con la verticale, in qualsiasi punto della traiettoria di detto raggio.
+c) Qual è la temperatura dell'aria nel punto più elevato (sulla cima dell'Uritorco) che
+Raggiungono i raggi di luce che provengono dalla laguna e giungono ai turisti? È allora ragionevole la spiegazione dell'UFO? Giustifichi la sua risposta.
 
-DATI: nei suoi calcoli può supporre che l'indice di refraczione dell'aria dipenda dalla densità $\delta$
-di cui alla relazione $n = 1 + 0{,}00029\,\dfrac{\delta}{\delta_0}$, dove $\delta_0$ è la densità dell'aria sotto pressione
-e temperatura normale (pressione = 1 atmosfera e temperatura = 288 K). Temperatura $T_0 = 288$ K
-($15\ ^\circ\text{C}$).
-Prova sperimentale.
+DATI: Nei suoi calcoli può supporre che l'indice di rifrazione dell'aria dipenda dalla densità $\delta$ dell'aria stessa, secondo la relazione $n = 1 + 0{,}00029\,\dfrac{\delta}{\delta_0}$, dove $\delta_0$ è la densità dell'aria a pressione e temperatura normali (pressione = 1 atmosfera e temperatura = 288 K). La temperatura $T_0 = 288$ K ($15\ ^\circ\text{C}$). PROVA SPERIMENTALE.
 
 **Topic:** [[Geometric Optics]], [[Thermodynamics]], [[Kinetic Theory]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Snell's Law (metodo)|Snell's Law]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -345,43 +280,21 @@ Prova sperimentale.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 3: Code X: an UFO The LORROR CREE
+PROBLEM 3: CODE X: A UFO OVER URITORCO (CERRO DEL LORO)
 
-Special agents, in charge of the X-Files, have to solve the riddle of the
-The appearance of a UFO. on the Uritorco, in the mountains of Cordoba: At the setting of a day of
-A group of tourists located a few kilometers from the eastern slope of the hill,
-They observed a bright silver disc over it.
+The special agents responsible for the X-files must solve the mystery of the appearance of a UFO over Uritorco, in the Sierras de Córdoba: At dusk on a day of intense sun, a group of tourists located a few kilometers from the eastern slope of the hill observed a luminous, silvery disc above the hill.
 
-The proposed explanation of the phenomenon is based on the mirage of a small lagoon case.
-The area is formed after the rainy season, a few kilometres from the western slope of Uritorco.
-The solar radiation over the hilltop, stripped of vegetation, induces by heating, a
-The result is a large variation in the density of air at the site, which causes it to decrease from the base of the
-I climb to a certain height above the summit.
+The proposed explanation of the phenomenon is based on the mirage of a small, roughly circular lagoon that forms after the rainy season, a few kilometers from the western slope of Uritorco. Solar radiation on the treeless summit of the hill, through heating, induces a strong variation in air density at the site, causing the density to decrease from the base of the hill to a certain height above the summit.
 
-It is then possible that the light reflected in the lagoon will follow a curved path passing over the
-hill producing a picture of the lagoon for a person on the east side of the hill. This image
-It appears suggestively circular and due to the air oscillations in the atmosphere, it appears
-It is a movement that is unmistakably associated with that of a manned alien craft.
-(a) Assuming that air is an ideal gas, write the formula expressing the variation in density
-the air with the temperature. It can be assumed that the air pressure does not change appreciably from
-The base to the top of the hill, and that's equal to an atmosphere.
-(b) Tourists spotted the flying saucer from a nearby hill, 10 km east of Uritorco,
-when they were at a level of 75m below the top of that hill. The temperature in
-ese lugar era $T_0$. If $\phi_0$ is the angle formed by the light rays from O.V.N.I.,
-with respect to the vertical of the place and $n_0$ is the refractive index of air at that same place, calculate
-the product $n_0 \operatorname{sen} \phi_0$.
-Based on Snell's Law, find an expression that relates the values of the index to the
-$n$ refraction of the air and angle $\phi$ forming a light beam with the vertical, at any point of
-the trajectory of that beam.
-(c) What is the air temperature at the highest point (over the Uritorco summit) that
-Do the light rays reach the tourists from the lagoon? So it turns out
-The reason for the UFO? Justify your answer.
+It is then possible that the light reflected in the lagoon follows a curved path over the hill, producing an image of the lagoon for a person on the eastern side of the hill. This image appears suggestively circular and, owing to the oscillations inherent in the air in the atmosphere, seems to possess a motion unmistakably associated with that of a crewed extraterrestrial spacecraft.
+a) Assuming that air is an ideal gas, write the formula that expresses the variation of density.
+of the air with temperature. It can be assumed that the air pressure does not change appreciably from the base to the summit of the hill, and that it is equal to one atmosphere.
+b) Tourists spotted the "flying saucer" from a nearby hill, 10 km east of Uritorco,
+when they were at a level 75 m below the summit of that hill. The temperature at that location was $T_0$. If $\phi_0$ is the angle that the light rays coming from the “UFO” made with the vertical at that location, and $n_0$ is the refractive index of air at that same location, calculate the product $n_0 \operatorname{sen} \phi_0$. Based on Snell's Law, find an expression that relates the values of the refractive index $n$ of air and the angle $\phi$ that a light ray makes with the vertical, at any point along the path of that ray.
+c) What is the air temperature at the highest point (above the summit of Uritorco) that
+Do the rays of light that come from the lagoon reach the tourists? Is the UFO explanation therefore reasonable? Justify your answer.
 
-DATES: In your calculations you can assume that the refractive index of air depends on the density $\delta$
-of the same, according to the $n = 1 + 0{,}00029\,\dfrac{\delta}{\delta_0}$ ratio, where $\delta_0$ is the density of the pressurized air
-and normal temperature (pressure = 1 atmosphere and temperature = 288 K). The temperature $T_0 = 288$ K
-($15\ ^\circ\text{C}$).
-This is an experimental test.
+DATA: In your calculations, you may assume that the refractive index of air depends on the density $\delta$ of air, according to the relation $n = 1 + 0{,}00029\,\dfrac{\delta}{\delta_0}$, where $\delta_0$ is the density of air at normal pressure and temperature (pressure = 1 atmosphere and temperature = 288 K). The temperature is $T_0 = 288$ K ($15\ ^\circ\text{C}$). EXPERIMENTAL TEST.
 
 **Topic:** [[Geometric Optics]], [[Thermodynamics]], [[Kinetic Theory]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Snell's Law (metodo)|Snell's Law]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -391,7 +304,7 @@ This is an experimental test.
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Argentina 1995 — Quesito 4" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/spring,object/tank-container"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Argentina 1995 — Quesito 4" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/spring,object/tank-container,topic/fluid-mechanics,topic/newtonian-mechanics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -440,56 +353,42 @@ elástica $k$ esta expresado por la relación: $T^2 = 4\pi^2 ( m / k )$.
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]], [[Oscillations & Waves]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Error Propagation (metodo)|Error Propagation]]
 **Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Error Propagation (competenza)|Error Propagation]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Spring (object)|Spring]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Spring (object)|Spring]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ZAZ-FUXe7gvK3rj_HSmfwn2IrPmwQB79/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-PROBLEMA 4: Determinazione della densità di un corpo solido
+PROBLEMA 4: DETERMINAZIONE DELLA DENSITÀ DI UN CORPO SOLIDO
 
-Obiettivo: Si chiede di determinare la densità (assoluta o relativa) del campione fornito, in base a
-con le seguenti condizioni:
+Obiettivo: Si richiede di determinare la densità (assoluta o relativa) del campione fornito, in conformità con le seguenti condizioni.
 
-A- Ottenere la densità assoluta misurando la massa e il volume del campione. Per questo è possibile
-avere tutti gli elementi forniti.
+A- Ottenere la densità assoluta misurando la massa e il volume del campione. A tal fine, si può disporre di tutti gli elementi forniti.
 
-B- Determinare la densità del campione rispetto a quella dell'acqua, senza usare le seraghe o il
-- Un cronometro.
+B- Determinare la densità del campione, rispetto a quella dell'acqua, senza usare le siringhe né il cronometro.
 
-C- Determinare la densità del campione rispetto a quella dell'acqua, senza usare la regola o la siringa
-- Laureata.
+C- Determinare la densità del campione, rispetto a quella dell'acqua, senza usare la riga né la siringa graduata.
 
-Presenta i risultati in un rapporto contenente:
-- Descrizione dei metodi di misura utilizzati.
-- I valori sperimentali ottenuti da misurazioni dirette, effettuate da voi.
-- Trattamento dei valori misurati e calcolo degli errori.
-- I risultati finali con i loro errori corrispondenti.
+Presenti i tuoi risultati in un rapporto che contenga: - La descrizione dei metodi di misura utilizzati. - I valori sperimentali ottenuti mediante misurazioni dirette, effettuate da te. - L'elaborazione dei valori misurati e il calcolo degli errori. - I risultati finali con i relativi errori.
 
 Elementi forniti:
 
-* Un corpo la cui densità deve essere determinata (il campione).
-Un'iniezione graduata.
-Un'iniezione non graduata.
-* Un recipiente con acqua
-* Un contenitore vuoto.
-Un tubo di plastica perforato alla base.
-Un tubo simile a quello precedente, ma senza perforazione.
-Un tappo, per uno dei due tubi precedenti, con un orificio, un gancio per il colpo e un
-fedele.
-Un'acqua di primavera.
-Un supporto.
-Un'ordinatura graduata in millimetri.
-Un cronometro.
-* Un marcatore in inchiostro indelebile. Papero assorbente.
+* Un corpo la cui densità va determinata (il campione).
+* Una siringa graduata.
+* Una siringa non graduata.
+* Un contenitore con acqua
+* Un recipiente vuoto.
+* Un tubo di plastica perforato alla base.
+* Un tubo uguale al precedente ma non perforato.
+* Una copertura, per uno qualsiasi dei due tubi precedenti, con un foro, un gancio per appendere e un
+Fedele. * Una molla. * Un supporto. * Una riga graduata in millimetri. * Un cronometro. * Un pennarello a inchiostro indelebile. Carta assorbente.
 
-Informazioni utili: Periodo di oscillazione $T$ di una massa $m$ sospesa di una stazione di resortimento
-il rapporto $k$ è espresso dal rapporto: $T^2 = 4\pi^2 ( m / k )$.
+Informazioni utili: Il periodo di oscillazione $T$ di una massa $m$ sospesa a una molla di costante elastica $k$ è espresso dalla relazione: $T^2 = 4\pi^2 ( m / k )$.
 
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]], [[Oscillations & Waves]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Error Propagation (metodo)|Error Propagation]]
 **Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Error Propagation (competenza)|Error Propagation]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Spring (object)|Spring]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Spring (object)|Spring]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ZAZ-FUXe7gvK3rj_HSmfwn2IrPmwQB79/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -523,6 +422,5 @@ Useful information: The oscillation period $T$ of a mass $m$ suspended from a sp
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]], [[Oscillations & Waves]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Error Propagation (metodo)|Error Propagation]]
 **Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Error Propagation (competenza)|Error Propagation]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Spring (object)|Spring]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Spring (object)|Spring]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ZAZ-FUXe7gvK3rj_HSmfwn2IrPmwQB79/view)
-

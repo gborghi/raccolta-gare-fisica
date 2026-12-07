@@ -102,15 +102,15 @@ Consider each of the four answers and give at least one reason for each of them 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**[8 punti]** Prof. Saha ha dato il seguente problema a quattro studenti.
+**[8 punti]** Il Prof. Saha ha assegnato il seguente problema a quattro studenti.
 
-In questo problema il lavoro svolto da un sistema sul suo ambiente è considerato positivo. Un gas non ideale segue l'equazione di stato di Van der Waals
+In questo problema, il lavoro compiuto da un sistema sull'ambiente circostante è considerato positivo. Un gas non ideale segue l'equazione di stato di Van der Waals.
 
 $$\left(P + \frac{n^2 a}{V^2}\right)(V - nb) = nRT$$
 
-dove $P$, $V$ e $T$ indicano rispettivamente la pressione, il volume e la temperatura; $n$ è il numero di molli; $R$ è la costante universale del gas e $a$, $b$ sono costanti positive dimensionali. Questo gas si espandono adiabaticamente da una temperatura iniziale $T_i$ e di un volume $V_i$ a una temperatura finale $T_f$ e di un volume $V_f$. Il processo adiabatico è descritto con un'equazione della costante $f(P, V; n, a, b, \alpha) = $, dove $\alpha$ è un numero dimensionato superiore a 1. Si dà che $\alpha \to \gamma$ nel limite di gas ideale, dove $\gamma$ è l'esponente adiabatico. Qual è il lavoro ($W$) svolto dal gas nel processo?
+dove $P$, $V$ e $T$ denotano rispettivamente la pressione, il volume e la temperatura; $n$ è il numero di moli; $R$ è la costante dei gas universale e $a$, $b$ sono costanti dimensionali positive. Questo gas si espande adiabaticamente da una temperatura iniziale $T_i$ e un volume iniziale $V_i$ a una temperatura finale $T_f$ e un volume finale $V_f$. Il processo adiabatico è descritto da un'equazione della forma $f(P, V; n, a, b, \alpha) = $ costante, dove $\alpha$ è un numero adimensionale maggiore di 1. È dato che $\alpha \to \gamma$ nel limite del gas ideale, dove $\gamma$ è l'esponente adiabatico. Qual è il lavoro ($W$) compiuto dal gas nel processo?
 
-I quattro studenti risolverono il problema in modo indipendente e dicevano quattro risposte diverse. Le loro risposte erano:
+I quattro studenti hanno risolto il problema in modo indipendente e hanno fornito quattro risposte diverse. Le loro risposte sono state:
 
 (a) $W = \dfrac{nR}{\alpha - 1}(T_i - T_f) + n^2 a\,(V_f^{-1} - V_i^{-1})$
 
@@ -120,9 +120,9 @@ I quattro studenti risolverono il problema in modo indipendente e dicevano quatt
 
 (d) $W = \dfrac{nR}{\alpha - 1}(T_i - T_f)\left[1 - \left(\dfrac{V_f - nb}{V_i - nb}\right)^{\alpha-1}\right]$
 
-Ora, Prof. Saha aveva effettivamente fornito l'espressione esatta di $f(P, V; n, a, b, \alpha)$ agli studenti, ma non poteva ricordarla durante la valutazione. Tuttavia, egli poteva determinare che alcune o tutte le quattro risposte sopra devono essere errate, basandosi solo su argomenti fisici generali.
+Ora, il Prof. Saha aveva in realtà fornito agli studenti l'espressione esatta di $f(P, V; n, a, b, \alpha)$, ma durante la valutazione non riusciva a ricordarla. Ciononostante, poteva stabilire, basandosi unicamente su argomentazioni fisiche generali, che alcune o tutte e quattro le risposte sopra indicate dovevano essere errate.
 
-Considerate ciascuno dei quattro risposte e date almeno una ragione per ciascuna di esse che dimostra perché è sbagliato, o forse corretto. *Nota che non è necessario fornire una espressione corretta per $W$ o una derivazione dettagliata per esso in questa domanda.*
+Considera ciascuna delle quattro risposte e fornisci almeno un motivo per ognuna, mostrando perché è sbagliata oppure, eventualmente, perché potrebbe essere corretta. *Tieni presente che in questa domanda non sei tenuto a fornire un'espressione corretta per $W$ né una derivazione dettagliata di essa.*
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Calculus-Integration (metodo)|Calculus-Integration]]

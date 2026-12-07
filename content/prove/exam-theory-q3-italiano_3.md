@@ -128,4 +128,8 @@ Hint: The viscous resistance force acting on a given body is proportional to its
 ![[_attachments/exam-theory-Q3-italiano_3/exam-theory-Q3-italiano_3_p1_f1.png]]
 <!--fig:end-->
 
+**Topic:** [[Elasticity & Materials]], [[Special Relativity]], [[Oscillations & Waves]]
+**Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Stress-Strain Analysis (metodo)|Stress-Strain Analysis]], [[Lorentz Transformation (metodo)|Lorentz Transformation]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Rod (object)|Rod]], [[Cylinder (object)|Cylinder]], [[Sphere (object)|Sphere]]
 **Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1jvO9AqGyzqjTS9_rYg5eJKpajN4UzDpq/view)

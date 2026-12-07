@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="USA 2012 — Quesito 1" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/droplet"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="USA 2012 — Quesito 1" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/droplet,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -52,10 +52,11 @@ Una goccia colpisce il lavandino, una è in aria e un'altra sta per cadere. A ch
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Droplet (object)|Droplet]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="USA 2012 — Quesito 2" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/projectile"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="USA 2012 — Quesito 2" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/projectile,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -80,16 +81,24 @@ horizontal distance R that it will travel when it returns to the ground?
 
 <div class="qlang-split" data-lang="it"></div>
 
-2. Un proiettile viene lanciato con velocità iniziale di modulo $v_0$ su una superficie orizzontale. A quale angolo minimo $\theta_\text{min}$ rispetto all'orizzontale deve essere lanciato il proiettile perché raggiunga un'altezza H maggiore della distanza orizzontale R che percorrerà prima di tornare al suolo?
+2. Un proiettile di cannone viene lanciato con una velocità iniziale di modulo $v_0$ su una superficie orizzontale. A quale angolo minimo
+$\theta_\text{min}$ sopra l'orizzontale: la palla di cannone dovrebbe essere sparata in modo che raggiunga un'altezza H maggiore della distanza orizzontale R che percorrerà quando tornerà a terra?
 - **A.** $\theta_\text{min} = 76^\circ$
 - **B.** $\theta_\text{min} = 72^\circ$
 - **C.** $\theta_\text{min} = 60^\circ$
 - **D.** $\theta_\text{min} = 45^\circ$
-- **E.** Non esiste un tale angolo, poiché R > H per tutti i problemi di gittata.
+- **E.** Non esiste un angolo del genere, poiché R > H per tutti i problemi di portata.
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Projectile (object)|Projectile]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="USA 2012 — Quesito 3" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/inclined-plane"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="USA 2012 — Quesito 3" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/inclined-plane,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -128,10 +137,11 @@ Ma se il piano è abbastanza inclinato può sbalzarsi giù dalla collina. Qual �
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="USA 2012 — Quesito 4" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="USA 2012 — Quesito 4" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,topic/conservation-of-momentum,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -168,10 +178,11 @@ a un angolo retto l'uno verso l'altro con velocità uguale v. Qual è la velocit
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="USA 2012 — Quesito 5" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/block"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="USA 2012 — Quesito 5" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/block,topic/conservation-of-momentum,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -201,20 +212,26 @@ both fire. The muzzle velocity of the lower cannon is 25m/s and the muzzle veloc
 
 <div class="qlang-split" data-lang="it"></div>
 
-5. Un blocco di 12 kg si muove verso est a 4 m/s e urta frontalmente con un blocco di 6 kg che si muove verso ovest a 2 m/s. I due blocchi rimangono uniti dopo l'urto. Qual è la perdita di energia cinetica in questo urto?
+5. Un blocco di 12 kg che si muove verso est a 4 m/s collide frontalmente con un blocco di 6 kg che si muove verso ovest a 2 m/s. I due
+Dopo la collisione, i blocchi si muovono insieme. Qual è la perdita di energia cinetica in questa collisione?
 - **A.** 36 J
 - **B.** 48 J
 - **C.** 60 J
 - **D.** 72 J
 - **E.** 96 J
 
-Le informazioni seguenti si applicano ai quesiti 6 e 7
-Due cannoni sono disposti verticalmente, con il cannone inferiore puntato verso l'alto (verso il cannone superiore) e quello superiore puntato verso il basso (verso il cannone inferiore), a 200 m sopra il cannone inferiore. I due cannoni sparano simultaneamente. La velocità di bocca del cannone inferiore è 25 m/s e quella del cannone superiore è 55 m/s.
-200 metri
+Le seguenti informazioni si applicano alle domande 6 e 7. Due cannoni sono disposti verticalmente: il cannone inferiore è puntato verso l'alto (verso il cannone superiore), mentre il cannone superiore è puntato verso il basso (verso il cannone inferiore); il cannone superiore si trova a 200 m sopra il cannone inferiore. Simultaneamente, entrambi sparano. La velocità alla volata del cannone inferiore è di 25 m/s, mentre la velocità alla volata del cannone superiore è di 55 m/s. 200 metri
+
+**Topic:** [[Conservation of Momentum]], [[Conservation of Energy]]
+**Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Block (object)|Block]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="USA 2012 — Quesito 6" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/projectile"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="USA 2012 — Quesito 6" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/projectile,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -249,10 +266,11 @@ Due cannoni sono disposti verticalmente, con il cannone inferiore puntato verso 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="USA 2012 — Quesito 7" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/projectile"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="USA 2012 — Quesito 7" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/projectile,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -287,10 +305,11 @@ Due cannoni sono disposti verticalmente, con il cannone inferiore puntato verso 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="USA 2012 — Quesito 8" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/block,object/spring"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="USA 2012 — Quesito 8" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/block,object/spring,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -329,10 +348,11 @@ velocità di 2,0 m/s quando viene a contatto per la prima volta con la molla. Qu
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="USA 2012 — Quesito 9" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/planet"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="USA 2012 — Quesito 9" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/planet,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -369,10 +389,11 @@ la velocità di una particella dalla superficie del pianeta?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="USA 2012 — Quesito 10" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/ball,object/sphere,object/inclined-plane"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="USA 2012 — Quesito 10" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/ball,object/sphere,object/inclined-plane,topic/rotational-dynamics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -402,14 +423,8 @@ is measured. Which of the following statements is correct?
 
 <div class="qlang-split" data-lang="it"></div>
 
-10. Quattro oggetti sono posti in riposo in cima a un piano inclinato e consentiti di rotolare senza scivolare verso il basso
-in assenza di resistenza al rotolamento e resistenza all'aria.
-• L'oggetto A è una palla di ottone solida di diametro d.
-• L'oggetto B è una palla di ottone solida di diametro 2d.
-• L'oggetto C è una sfera di ottone vuota di diametro d.
-• L'oggetto D è una palla di alluminio solida di diametro d. (L'alluminio è meno denso del ottone.)
-Le palle sono posizionate in modo che i loro centri di massa viaggiino tutte la stessa distanza. In ciascun caso, il tempo di movimento T
-è misurata. Quale delle seguenti affermazioni è corretta?
+10. Quattro oggetti vengono posti a riposo in cima a un piano inclinato e vengono lasciati rotolare senza strisciare fino in fondo.
+In assenza di resistenza al rotolamento e di resistenza dell'aria. • L'oggetto A è una sfera solida di ottone di diametro d. • L'oggetto B è una sfera solida di ottone di diametro 2d. • L'oggetto C è una sfera cava di ottone di diametro d. • L'oggetto D è una sfera solida di alluminio di diametro d. (L'alluminio ha densità inferiore a quella dell'ottone.) Le sfere vengono disposte in modo che i loro centri di massa percorrano tutti la stessa distanza. In ciascun caso, si misura il tempo di moto T. Quale delle seguenti affermazioni è corretta?
 - **A.** $T_B > T_C > T_A = T_D$
 - **B.** $T_A = T_B = T_C > T_D$
 - **C.** $T_B > T_A = T_C = T_D$
@@ -421,10 +436,11 @@ Le palle sono posizionate in modo che i loro centri di massa viaggiino tutte la 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Ball (object)|Ball]], [[Sphere (object)|Sphere]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="USA 2012 — Quesito 11" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/rope-string,object/pulley,object/block"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="USA 2012 — Quesito 11" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/rope-string,object/pulley,object/block,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -443,32 +459,31 @@ is correct?
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Pulley (object)|Pulley]], [[Block (object)|Block]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Pulley (object)|Pulley]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
 **Risposta:** **B** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-11. Come mostrato di seguito, Lily sta usando la corda attraverso una polla fissa per spostare una scatola a velocità costante v. La dinamica
-il coefficiente di attrito tra la scatola e il terreno è $\mu < 1$; supponiamo che la polla fissa sia senza massa e che ci sia
-non vi sono frizioni tra la corda e la polla fissa. Poi, mentre la scatola si muove, quale delle seguenti affermazioni
-- E' corretto?
-- **A.** La forza sulla corda è costante.
-- **B.** L'entità della frizione tra il terreno e la scatola sta diminuendo.
-- **C.** L'entità della forza normale del terreno sulla scatola è in aumento.
-- **D.** La pressione della scatola sul terreno è in aumento.
-- **E.** La pressione della scatola sul terreno è costante.
+11. Come mostrato di seguito, Lily sta utilizzando la corda tramite una puleggia fissa per spostare una cassa a velocità costante v. La cinetica
+Il coefficiente di attrito tra la cassa e il suolo è $\mu < 1$; si assuma che la puleggia fissa sia priva di massa e che non vi sia attrito tra la fune e la puleggia fissa. Allora, mentre la cassa è in movimento, quale delle seguenti affermazioni è corretta?
+- **A.** L'intensità della forza esercitata sulla corda è costante.
+- **B.** L'intensità dell'attrito tra il suolo e la scatola sta diminuendo.
+- **C.** L'intensità della forza normale esercitata dal suolo sulla scatola è in aumento.
+- **D.** La pressione esercitata dalla scatola sul suolo sta aumentando.
+- **E.** La pressione esercitata dalla scatola sul suolo è costante.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Pulley (object)|Pulley]], [[Block (object)|Block]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Pulley (object)|Pulley]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="USA 2012 — Quesito 12" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/rope-string"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="USA 2012 — Quesito 12" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/rope-string,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -502,47 +517,37 @@ $T_1$ and $T_2$ in the two strings is correct?
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
 **Risposta:** **D** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-12. Un cerchio rigido può ruotare intorno al centro. Due stringhe senza massa sono attaccate al cerchio, una a A, l'altra a B.
-Queste corde sono legate insieme al centro del cerchio a O, e da quel punto viene sospesa una pesante G. Il
-le corde hanno una lunghezza fissa, indipendentemente dalla tensione, e il peso G è sostenuto solo dalle corde. Originariamente
-L'OA è orizzontale.
-A
-B
-G
-O
-$T_1$
-$T_2$
-Ora, l'orlo esterno inizierà a ruotare lentamente $90^\circ$ nel senso orario fino a quando OA diventerà verticale, mantenendo l'angolo
-tra le stringhe costanti e mantenere l'oggetto statico. Qual è la seguente dichiarazione sulle tensioni
-$T_1$ e $T_2$ nelle due stringhe è corretto?
+12. Un anello rigido può ruotare attorno al centro. Due corde prive di massa sono fissate all'anello, una in A e l'altra in B.
+Questi fili sono collegati tra loro al centro dell'anello, nel punto O, e da quel punto è sospeso un peso G. I fili hanno lunghezza fissa, indipendentemente dalla tensione, e il peso G è sostenuto unicamente dai fili. Inizialmente OA è orizzontale. A B G O $T_1$ $T_2$ Ora, l'anello esterno inizierà a ruotare lentamente $90^\circ$ in senso orario finché OA non diventerà verticale, mantenendo costante l'angolo tra i fili e tenendo l'oggetto statico. Quale delle seguenti affermazioni riguardo alle tensioni $T_1$ e $T_2$ nei due fili è corretta?
 - **A.** $T_1$ diminuisce sempre.
 - **B.** $T_1$ aumenta sempre.
 - **C.** $T_2$ aumenta sempre.
 - **D.** $T_2$ diventerà zero alla fine della rotazione.
-- **E.** $T_2$ aumenta prima e poi diminuisce.
+- **E.** $T_2$ prima aumenta e poi diminuisce.
 
 
 <!--fig:start-->
 ![[_attachments/2012 exam1-2012-unlocked/2012 exam1-2012-unlocked_p5_f1.png]]
-T1 T2 T1 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T2 T3 T2 T2 T2 T2 T3 T2 T2 T2 T2 T3 T3 T3 T3 T3 T3 T3 T3 T3 T3 T3 T3 T3 T3 T3 T3 T3 T3 T3 T3 T3 T3 T3 T3 T3 T3 T3 T3 T3 T3 T3 T3 T3 T3 T3 T T3 T3 T3 T T3 T T3 T T
+*cerchio con corde A B O G T1 T2*
 <!--fig:end-->
 
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="USA 2012 — Quesito 13" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/cart"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="USA 2012 — Quesito 13" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/cart,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -575,11 +580,8 @@ x (meters)
 
 <div class="qlang-split" data-lang="it"></div>
 
-13. In seguito è mostrato un grafico della componente x di forza contro posizione per un carrello di 4,0 kg costretto a muoversi in una
-dimensione sull'asse x. Al punto x = 0 il carrello ha una velocità di $-3.0$ m/s (in direzione negativa). Qual è il numero di
-la velocità massima del carrello è più vicina alla velocità massima del carrello?
-F (Newtons)
-x (metri)
+13. Qui sotto è riportato un grafico della componente x della forza in funzione della posizione per un carrello di 4,0 kg vincolato a muoversi in un'unica
+Dimensione sull'asse x. Per x = 0, il carrello ha una velocità di $-3.0$ m/s (in direzione negativa). Quale delle seguenti opzioni è la più vicina alla velocità massima del carrello? F (Newton) x (metri)
 - **A.** 1.6 m/s
 - **B.** 2.5 m/s
 - **C.** 3.0 m/s
@@ -589,7 +591,7 @@ x (metri)
 
 <!--fig:start-->
 ![[_attachments/2012 exam1-2012-unlocked/2012 exam1-2012-unlocked_p5_f2.png]]
-*grafico forza F vs posizione x *
+*grafico della forza F in funzione della posizione x*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
@@ -597,10 +599,11 @@ x (metri)
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cart (object)|Cart]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="USA 2012 — Quesito 14" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/cylinder"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="USA 2012 — Quesito 14" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/cylinder,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -634,12 +637,8 @@ of the force is closest to:
 
 <div class="qlang-split" data-lang="it"></div>
 
-14. Un cilindro uniforme di raggio a ha originariamente un peso di 80 N. Dopo aver perforato un buco cilindrico fuori asse a $2a/5$
-Attraverso di esso, pesa 65 N. Gli assi dei due cilindri sono paralleli e i loro centri sono a stessa altezza.
-$2a/5$
-a
-Una forza T viene applicata orizzontalmente sulla parte superiore del cilindro. Per mantenere il cilindro a riposo, la grandezza
-della forza è più vicina a:
+14. Un cilindro uniforme di raggio a ha inizialmente un peso di 80 N. Dopo che è stato praticato un foro cilindrico fuori asse in $2a/5$
+Attraversandolo, pesa 65 N. Gli assi dei due cilindri sono paralleli e i loro centri si trovano alla stessa altezza. $2a/5$ a Una forza T viene applicata orizzontalmente sulla sommità del cilindro. Per mantenere il cilindro in quiete, il modulo della forza è più vicino a:
 - **A.** 6 N
 - **B.** 10 N
 - **C.** 15 N
@@ -649,7 +648,7 @@ della forza è più vicina a:
 
 <!--fig:start-->
 ![[_attachments/2012 exam1-2012-unlocked/2012 exam1-2012-unlocked_p6_f3.png]]
-* cilindro con foro eccentrico 2a/5 *
+*cilindro con foro eccentrico 2a/5*
 <!--fig:end-->
 
 **Topic:** [[Rigid Body Statics]]
@@ -657,10 +656,11 @@ della forza è più vicina a:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="USA 2012 — Quesito 15" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/cart,object/inclined-plane"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="USA 2012 — Quesito 15" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/cart,object/inclined-plane,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -699,10 +699,11 @@ la velocità massima costante $v_\text{max}$ che questa vettura può guidare su 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cart (object)|Cart]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="USA 2012 — Quesito 16" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/cart,object/block,object/spring"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="USA 2012 — Quesito 16" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/cart,object/block,object/spring,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -733,9 +734,8 @@ of the block.
 
 <div class="qlang-split" data-lang="it"></div>
 
-16. All'interno di un carrello che accelera orizzontalmente ad accelerazione $\vec{a}$, c'è un blocco di massa M collegato a due luci
-le sorgenti delle costanti di forza $k_1$ e $k_2$. Il blocco può muoversi senza attrito orizzontalmente. Trova la frequenza delle vibrazioni
-- Di tutto il quartiere.
+16. All'interno di un carrello che accelera orizzontalmente con accelerazione $\vec{a}$, c'è un blocco di massa M collegato a due leggeri
+Molle con costanti elastiche di forza $k_1$ e $k_2$. Il blocco può muoversi orizzontalmente senza attrito. Determina la frequenza di vibrazione del blocco.
 - **A.** $\dfrac{1}{2\pi}\sqrt{\dfrac{k_1+k_2}{M}} + a$
 - **B.** $\dfrac{1}{2\pi}\sqrt{\dfrac{k_1 k_2}{(k_1+k_2)M}}$
 - **C.** $\dfrac{1}{2\pi}\sqrt{\dfrac{k_1 k_2}{(k_1+k_2)M}} + a$
@@ -745,7 +745,7 @@ le sorgenti delle costanti di forza $k_1$ e $k_2$. Il blocco può muoversi senza
 
 <!--fig:start-->
 ![[_attachments/2012 exam1-2012-unlocked/2012 exam1-2012-unlocked_p6_f4.png]]
-*carrello con blocco e debito molle*
+*carrello con blocco e due molle*
 <!--fig:end-->
 
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
@@ -753,10 +753,11 @@ le sorgenti delle costanti di forza $k_1$ e $k_2$. Il blocco può muoversi senza
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cart (object)|Cart]], [[Block (object)|Block]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)
 
 
 
-<span class="atom-split" id="q17" data-atom="q17" data-title="USA 2012 — Quesito 17" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica"></span>
+<span class="atom-split" id="q17" data-atom="q17" data-title="USA 2012 — Quesito 17" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -789,16 +790,13 @@ According to the data, the relationship between period T and amplitude A is best
 
 <div class="qlang-split" data-lang="it"></div>
 
-17. In seguito è mostrato un diagramma log/log per i dati raccolti di ampiezza e periodo di oscillazione per determinate zone non lineari.
-oscillatore.
-log (A)
-log (T)
-Secondo i dati, la relazione tra periodo T e ampiezza A è meglio data da
+17. Di seguito è riportato un grafico log/log dei dati raccolti sull'ampiezza e sul periodo di oscillazione per alcuni non lineari
+oscillatore. log (A) log (T) Secondo i dati, la relazione tra il periodo T e l'ampiezza A è meglio espressa da
 - **A.** $T = 1000 A^2$
 - **B.** $T = 100 A^3$
 - **C.** $T = 2A + 3$
 - **D.** $T = 3\sqrt{A}$
-- **E.** Il periodo è indipendente dall'ampiezza per i sistemi oscillanti
+- **E.** Per i sistemi oscillanti, il periodo è indipendente dall'ampiezza.
 
 
 <!--fig:start-->
@@ -811,10 +809,11 @@ Secondo i dati, la relazione tra periodo T e ampiezza A è meglio data da
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)
 
 
 
-<span class="atom-split" id="q18" data-atom="q18" data-title="USA 2012 — Quesito 18" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/spring,object/block"></span>
+<span class="atom-split" id="q18" data-atom="q18" data-title="USA 2012 — Quesito 18" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/spring,object/block,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -840,14 +839,12 @@ when the box is released? Ignore air resistance.
 
 <div class="qlang-split" data-lang="it"></div>
 
-18. Una massa appesa al soffitto di una scatola da una molla ideale. Con la scatola tenuta fissa, la massa viene data un'inizio
-velocità e oscilla con un movimento puramente verticale. Quando la massa raggiunge il punto più basso del suo movimento, la scatola
-viene rilasciato e viene permesso di cadere. all'osservatore all'interno della casella, quale delle seguenti quantità non cambia
-quando la scatola viene rilasciata? Ignora la resistenza dell'aria.
+18. Una massa è sospesa al soffitto di una scatola tramite una molla ideale. Tenendo la scatola fissa, alla massa viene impartita una condizione iniziale
+velocità e oscilla con un moto puramente verticale. Quando la massa raggiunge il punto più basso del suo moto, la scatola viene rilasciata e lasciata cadere. Per un osservatore all'interno della scatola, quale delle seguenti grandezze non cambia quando la scatola viene rilasciata? Si trascuri la resistenza dell'aria.
 - **A.** L'ampiezza dell'oscillazione
-- **B.** Il periodo di oscillazione
+- **B.** Il periodo dell'oscillazione
 - **C.** La velocità massima raggiunta dalla massa
-- **D.** L'altezza alla quale la massa raggiunge la velocità massima
+- **D.** L'altezza alla quale la massa raggiunge la sua velocità massima
 - **E.** L'altezza massima raggiunta dalla massa
 
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
@@ -855,10 +852,11 @@ quando la scatola viene rilasciata? Ignora la resistenza dell'aria.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Spring (object)|Spring]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)
 
 
 
-<span class="atom-split" id="q19" data-atom="q19" data-title="USA 2012 — Quesito 19" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/pipe-tube"></span>
+<span class="atom-split" id="q19" data-atom="q19" data-title="USA 2012 — Quesito 19" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/pipe-tube,topic/fluid-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -877,17 +875,15 @@ of the pipe? The density of water is $\rho = 1000\ \text{kg/m}^3$.
 **Topic:** [[Fluid Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Continuity Equation (metodo)|Continuity Equation]], [[Bernoulli's Equation (metodo)|Bernoulli's Equation]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
 **Risposta:** **D** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-19. Un motore da 1.500 watt viene utilizzato per pompare acqua ad un'altezza verticale di 2,0 metri da un seminterrato inondato attraverso un
-tubi cilindrici. L'acqua viene espulsa attraverso l'estremità del tubo a una velocità di 2,5 m/s. Ignorare l'attrito e
-presumendo che tutta l'energia del motore vada all'acqua, che di queste sia la più vicina al raggio
-della pipa? La densità dell'acqua è $\rho = 1000\ \text{kg/m}^3$.
+19. Un motore da 1.500 watt viene utilizzato per pompare acqua a una quota verticale di 2,0 metri fuori da un seminterrato allagato attraverso un
+Tubo cilindrico. L'acqua viene espulsa dall'estremità del tubo con una velocità di 2,5 m/s. Trascurando l'attrito e supponendo che tutta l'energia del motore vada all'acqua, quale delle seguenti opzioni si avvicina di più al raggio del tubo? La densità dell'acqua è $\rho = 1000\ \text{kg/m}^3$.
 - **A.** 1/3 cm
 - **B.** 1 cm
 - **C.** 3 cm
@@ -897,12 +893,13 @@ della pipa? La densità dell'acqua è $\rho = 1000\ \text{kg/m}^3$.
 **Topic:** [[Fluid Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Continuity Equation (metodo)|Continuity Equation]], [[Bernoulli's Equation (metodo)|Bernoulli's Equation]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)
 
 
 
-<span class="atom-split" id="q20" data-atom="q20" data-title="USA 2012 — Quesito 20" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/tank-container,object/block"></span>
+<span class="atom-split" id="q20" data-atom="q20" data-title="USA 2012 — Quesito 20" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/tank-container,object/block,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -931,21 +928,15 @@ What is the resulting reading on the scales?
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Block (object)|Block]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
 **Risposta:** **E** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-20. Un contenitore d'acqua è seduto sulla scala. In origine la scala è $M_1 = 45\ \text{kg}$. Un blocco di legno è sospeso
-da una seconda scala; originariamente la scala si leggeva $M_2 = 12\ \text{kg}$. La densità del legno è $0.60\ \text{g/cm}^3$; la densità del legno è di
-l'acqua è $1.00\ \text{g/cm}^3$. Il blocco di legno viene abbassato nell'acqua fino a quando la metà del blocco è sotto la superficie.
-Qual è la lettura che ne deriva sulle scale?
-45.0 kg
-??? kg
-??? kg
-12.0 kg
+20. Un contenitore d'acqua è posato su una bilancia. Inizialmente, la bilancia segna $M_1 = 45\ \text{kg}$. Un blocco di legno è sospeso
+Da una seconda bilancia; in origine la bilancia segnava $M_2 = 12\ \text{kg}$. La densità del legno è $0.60\ \text{g/cm}^3$; la densità dell'acqua è $1.00\ \text{g/cm}^3$. Il blocco di legno viene calato nell'acqua finché metà del blocco non si trova sotto la superficie. Qual è la lettura risultante sulla bilancia? 45.0 kg ??? kg ??? kg 12.0 kg
 - **A.** $M_1 = 45$ kg e $M_2 = 2$ kg.
 - **B.** $M_1 = 45$ kg e $M_2 = 6$ kg.
 - **C.** $M_1 = 45$ kg e $M_2 = 10$ kg.
@@ -955,18 +946,19 @@ Qual è la lettura che ne deriva sulle scale?
 
 <!--fig:start-->
 ![[_attachments/2012 exam1-2012-unlocked/2012 exam1-2012-unlocked_p8_f6.png]]
-* bilanci con blocco immersione in acqua*
+*bilance con blocco immerso in acqua*
 <!--fig:end-->
 
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Block (object)|Block]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)
 
 
 
-<span class="atom-split" id="q21" data-atom="q21" data-title="USA 2012 — Quesito 21" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/spring,object/ball"></span>
+<span class="atom-split" id="q21" data-atom="q21" data-title="USA 2012 — Quesito 21" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/spring,object/ball,topic/newtonian-mechanics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1000,12 +992,8 @@ The ball is placed here
 
 <div class="qlang-split" data-lang="it"></div>
 
-21. Un sistema di molla è installato come segue: una piattaforma di peso di 10 N è posta sopra due molli, ciascuna con molla
-costante 75 N/m. In cima alla piattaforma si trova una terza molla con una costante elastica di 75 N/m. Se una palla di peso di
-5.0 N viene quindi fissato alla parte superiore della terza molla e poi lentamente abbassato, per quanto l'altezza della molla
-Cambiamento del sistema di primavera?
-Altezza originale
-La palla è posta qui.
+21. Un sistema a molle è allestito nel modo seguente: una piattaforma del peso di 10 N si trova sopra due molle, ciascuna con costante elastica
+Costante 75 N/m. Sulla sommità della piattaforma c'è una terza molla con costante elastica 75 N/m. Se poi una sfera del peso di 5,0 N viene fissata alla sommità della terza molla e successivamente abbassata lentamente, di quanto varia l'altezza del sistema a molle? Altezza iniziale: la sfera viene posizionata qui.
 - **A.** 0.033 m
 - **B.** 0.067 m
 - **C.** 0.100 m
@@ -1015,7 +1003,7 @@ La palla è posta qui.
 
 <!--fig:start-->
 ![[_attachments/2012 exam1-2012-unlocked/2012 exam1-2012-unlocked_p8_f7.png]]
-*sistema di molle con piattaforma e palla *
+*sistema a molle con piattaforma e sfera*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]], [[Oscillations & Waves]]
@@ -1023,10 +1011,11 @@ La palla è posta qui.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Spring (object)|Spring]], [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)
 
 
 
-<span class="atom-split" id="q22" data-atom="q22" data-title="USA 2012 — Quesito 22" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica"></span>
+<span class="atom-split" id="q22" data-atom="q22" data-title="USA 2012 — Quesito 22" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,topic/oscillations-e-waves,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1063,10 +1052,11 @@ Metri e secondi, questo è equivalente a
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)
 
 
 
-<span class="atom-split" id="q23" data-atom="q23" data-title="USA 2012 — Quesito 23" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/spring,object/rod,object/inclined-plane,object/projectile,object/rope-string"></span>
+<span class="atom-split" id="q23" data-atom="q23" data-title="USA 2012 — Quesito 23" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/spring,object/rod,object/inclined-plane,object/projectile,object/rope-string,topic/newtonian-mechanics,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1083,7 +1073,7 @@ gravity (g)?
 **Topic:** [[Newtonian Mechanics]], [[Gravitation]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
-**Objects:** [[Spring (object)|Spring]], [[Rod (object)|Rod]], [[Inclined Plane (object)|Inclined Plane]], [[Projectile (object)|Projectile]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Spring (object)|Spring]], [[Rod (object)|Rod]], [[Inclined Plane (object)|Inclined Plane]], [[Projectile (object)|Projectile]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
 **Risposta:** **C** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)
 
@@ -1095,18 +1085,19 @@ gravità (g)?
 - **A.** Una scala di molla (che si legge in unità di forza) e una massa nota.
 - **B.** Una barra di lunghezza nota, di massa sconosciuta e un orologio fermo.
 - **C.** Un piano inclinato di inclinazione nota, diversi carri di diverse masse note e un orologio fermo.
-- **D.** Un lanciatore che lancia proiettili a velocità nota, un proiettile di massa nota e un metro.
+- **D.** Un lanciatore che lancia proiettili a velocità nota, un proiettile di massa nota e un bastone di misura.
 - **E.** Un motore con potenza di uscita nota, massa nota, un pezzo di corda di lunghezza sconosciuta e un orologio fermo.
 
 **Topic:** [[Newtonian Mechanics]], [[Gravitation]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
-**Objects:** [[Spring (object)|Spring]], [[Rod (object)|Rod]], [[Inclined Plane (object)|Inclined Plane]], [[Projectile (object)|Projectile]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Spring (object)|Spring]], [[Rod (object)|Rod]], [[Inclined Plane (object)|Inclined Plane]], [[Projectile (object)|Projectile]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)
 
 
 
-<span class="atom-split" id="q24" data-atom="q24" data-title="USA 2012 — Quesito 24" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/spring"></span>
+<span class="atom-split" id="q24" data-atom="q24" data-title="USA 2012 — Quesito 24" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/spring,topic/rotational-dynamics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1131,9 +1122,8 @@ masses form a triangle with side length 2l. What is the spring constant k of the
 
 <div class="qlang-split" data-lang="it"></div>
 
-24. Le tre masse di punto m sono collegate tra loro da sorgenti identiche. Quando posizionato a riposo su una superficie orizzontale, il
-le masse formano un triangolo con lunghezza laterale l. Quando l'assemblaggio è girato intorno al suo centro a velocità angolare $\omega$, il
-Le masse formano un triangolo con lato di lunghezza 2l. Qual è la costante elastica k delle molle?
+24. Tre masse puntiformi m sono collegate tra loro da molle identiche. Quando vengono poste a riposo su una superficie orizzontale, la
+Le masse formano un triangolo con lato di lunghezza l. Quando l'insieme viene ruotato attorno al proprio centro con velocità angolare $\omega$, le masse formano un triangolo con lato di lunghezza 2l. Qual è la costante elastica k delle molle?
 - **A.** $2m\omega^2$
 - **B.** $\dfrac{2}{\sqrt{3}}m\omega^2$
 - **C.** $\dfrac{2}{3}m\omega^2$
@@ -1145,10 +1135,11 @@ Le masse formano un triangolo con lato di lunghezza 2l. Qual è la costante elas
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)
 
 
 
-<span class="atom-split" id="q25" data-atom="q25" data-title="USA 2012 — Quesito 25" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/star,object/planet"></span>
+<span class="atom-split" id="q25" data-atom="q25" data-title="USA 2012 — Quesito 25" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/star,object/planet,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1181,11 +1172,8 @@ is correct?
 
 <div class="qlang-split" data-lang="it"></div>
 
-25. Considerate le due orbite intorno al Sole mostrate qui sotto. L'orbita P è circolare con raggio R, l'orbita Q è ellittica tale
-che il punto più lontano b sia tra 2R e 3R e il punto più vicino a R/3 e R/2. Considerate le
-magnitudini della velocità dell'orbita circolare $v_c$, la velocità della cometa nell'orbita ellittica nella più lontana
-punto $v_b$ e la velocità della cometa nell'orbita ellittica al punto più vicino $v_a$. Quali delle seguenti classifiche
-- E' corretto?
+25. Si considerino le due orbite attorno al Sole mostrate di seguito. L'orbita P è circolare con raggio R; l'orbita Q è ellittica tale
+Che il punto più lontano b si trovi tra 2R e 3R, e che il punto più vicino a si trovi tra R/3 e R/2. Si considerino le grandezze della velocità dell'orbita circolare $v_c$, della velocità della cometa sull'orbita ellittica nel punto più lontano $v_b$, e della velocità della cometa sull'orbita ellittica nel punto più vicino $v_a$. Quale dei seguenti ordinamenti è corretto?
 - **A.** $v_b > v_c > 2v_a$
 - **B.** $2v_c > v_b > v_a$
 - **C.** $10v_b > v_a > v_c$
@@ -1195,7 +1183,7 @@ punto $v_b$ e la velocità della cometa nell'orbita ellittica al punto più vici
 
 <!--fig:start-->
 ![[_attachments/2012 exam1-2012-unlocked/2012 exam1-2012-unlocked_p9_f8.png]]
-*orbita P circolari e Q ellittica*
+*orbite P circolare e Q ellittica*
 <!--fig:end-->
 
 **Topic:** [[Gravitation]]
@@ -1203,3 +1191,4 @@ punto $v_b$ e la velocità della cometa nell'orbita ellittica al punto più vici
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Star (object)|Star]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)

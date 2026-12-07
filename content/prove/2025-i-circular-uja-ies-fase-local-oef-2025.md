@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2025 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2025 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,topic/oscillations-e-waves,topic/gravitation,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -72,65 +72,56 @@ Departamento de Física de la Universidad de Jaén
 
 <div class="qlang-split" data-lang="it"></div>
 
-Campus Las Lagunillas, s/n. Edificio A3 – Telefono 953 21 27 82 – 23071- JAÉN
+Campus Las Lagunillas, s/n. Edificio A3 – Telefono 953 21 27 82 –23071- JAÉN
 
-UNIVERSIDAD DE JAÉN
-Dipartimento di Fisica
-José Juan López García
-Dipartimento di Fisica Scuola
-Politecnica Superiore (A3‐036)
-UNIVERSIDAD DE JAÉN
-23071 JAÉN
-Fax: +34 953 21 28 38 jjgarcia@ujaen.es
+UNIVERSITÀ DI JAÉN Dipartimento di Fisica José Juan López García Dipartimento di Fisica Scuola Politecnica Superiore (A3-036) UNIVERSITÀ DI JAÉN 23071 JAÉN Fax: +34 953 21 28 38 jjgarcia@ujaen.es
 
-A/A Direttore del Dipartimento di Fisica e Chimica
+A/A Capo del Dipartimento di Fisica e Chimica
 
 Jaén, 22 novembre 2024
 
-Caro amico e collega,
+Caro amico e collega:
 
-Ti scrivo come negli anni precedenti per chiederti nuovamente il tuo impegno e collaborazione affinché i tuoi studenti partecipino alla Olimpiada di Fisica. La RSEF non ha ancora pubblicato nulla riguardo alla Fase Nazionale, che come ben sai determina in gran parte le date per la realizzazione delle Fasi Locali. Tuttavia, per avere un'idea del numero di studenti interessati a partecipare alla Fase Locale dell'anno 2025, ci piacerebbe che compilassi il modulo con il link:
+Ti scrivo come negli anni precedenti per chiederti di nuovo il tuo impegno e la tua collaborazione affinché tu partecipi, insieme ai tuoi alunni, all'Olimpiade di Fisica. La RSEF non ha ancora pubblicato nulla riguardo alla Fase Nazionale, che, come ben sai, determina in larga misura le date per lo svolgimento delle Fasi Locali. Tuttavia, per iniziare a farci un'idea del numero di alunni interessati a partecipare alla Fase Locale del 2025, ci piacerebbe che compilassi il modulo con il link:
 
 https://forms.gle/vSSmuKhRWUWs96dK9
 
-Come negli anni precedenti, il programma per l'esame corrisponde ai blocchi di Gravitazione, Oscillazioni e Onde ed Elettromagnetismo. È inoltre importante rivedere i contenuti del primo anno del liceo relativi a Cinematica, Dinamica e Lavoro ed Energia, sia dal punto di vista teorico che applicativo in problemi. Nella convocazione sarà inoltre incluso un esercizio in cui, a partire dalla rappresentazione grafica di dati, dovranno essere estratti alcuni risultati e valutati errori, cercando di affrontare in qualche modo la prova sperimentale prevista nella Fase Nazionale (in questo caso non verrà effettuato alcun esperimento; saranno forniti solo i dati).
+Come negli anni precedenti, il programma d'esame corrisponderà ai moduli di Gravitazione, Vibrazioni e Onde, ed Elettromagnetismo. È inoltre importante ripassare i contenuti del primo anno del Bachillerato relativi alla Cinematica, alla Dinamica e al Lavoro e all'Energia, sia sotto l'aspetto teorico sia per quanto riguarda l'applicazione ai problemi. Nella sessione d'esame verrà proposto anche un esercizio in cui, partendo dalla rappresentazione grafica dei dati, si dovranno ottenere alcuni risultati e errori, cercando in qualche modo di confrontarsi con la prova sperimentale prevista nella Fase Nazionale (nel nostro caso l'esperimento non sarà eseguito; verranno forniti solo i dati). Ti chiederei, come negli anni precedenti, di chiedere agli studenti che parteciperanno di impegnarsi, per quanto possibile, a arrivare almeno alla Fase Nazionale, che, come nelle precedenti sessioni, si svolgerà tra marzo e aprile. Tutte le informazioni relative all'Olimpiade (deliberazioni ufficiali, circolari, norme statutarie, programmi d'esame, ecc.) sono disponibili sul sito web della RSEF (https://rsef.es/olimpiada-espanola-de-fisica). Nell'auspicio di poter contare sulla tua partecipazione, ti saluta distintamente
 
-Ti prego, come negli anni precedenti, di richiedere agli alunni che parteciperanno il loro impegno, nella misura del possibile, per raggiungere almeno la Fase Nazionale, che come negli anni precedenti si svolgerà tra marzo e aprile. Tutte le informazioni relative all'Olimpiade (risoluzioni ufficiali, circolari, norme statutarie, programmi, ecc.) sono disponibili sul sito web della RSEF (https://rsef.es/olimpiada-espanola-de-fisica).).
-
-Aspettando di contare sulla tua partecipazione, ti saluta cordialmente
-
-Firma: José Juan López García
+Firmato: José Juan López García
 
 Dipartimento di Fisica dell'Università di Jaén
 
+**Topic:** [[Oscillations & Waves]], [[Gravitation]], [[Electromagnetism]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Error Propagation (metodo)|Error Propagation]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Error Propagation (competenza)|Error Propagation]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/16JIeSoMZvivUd1xxyKDf4nSIS8WPTm3c/view)
+
 <div class="qlang-split" data-lang="en"></div>
 
-Campus Las Lagunillas, s/n. Building A3 – Phone: +34 953 21 27 82 – 23071- JAÉN
+Campus Las Lagunillas, s/n. Building A3 – Telephone 953 21 27 82 – 23071- JAÉN
 
-UNIVERSITY OF JAÉN
-Department of Physics
-José Juan López García
-Department of Physics, School of Engineering
-Superior Polytechnic School (A3‐036)
-UNIVERSITY OF JAÉN
-23071 JAÉN
-Fax: +34 953 21 28 38 jjgarcia@ujaen.es
+UNIVERSITY OF JAÉN Department of Physics José Juan López García Department of Physics Higher Polytechnic School (A3-036) UNIVERSITY OF JAÉN 23071 JAÉN Fax: +34 953 21 28 38 jjgarcia@ujaen.es
 
 To: Head of the Department of Physics and Chemistry
 
-Jaén, November 22, 2024
+Jaén, 22 November 2024
 
 Dear friend and colleague:
 
-As in previous years, I am writing to kindly request your continued effort and collaboration in encouraging your students to participate in the Physics Olympiad. The RSEF has not yet published any information regarding the National Phase, which as you well know largely determines the dates for holding the Local Phases. However, to gain an approximate idea of the number of students interested in participating in the 2025 Local Phase, we would appreciate it if you could complete the following form with the link:
+I am writing to you as in previous years to once again ask for your effort and cooperation in taking part, together with your students, in the Physics Olympiad. RSEF has not yet published anything about the National Phase, which, as you well know, largely determines the dates for holding the Local Phases. However, to start getting an idea of the number of students interested in taking part in the 2025 Local Phase, we would like you to fill out the form at the following link:
 
 https://forms.gle/vSSmuKhRWUWs96dK9
 
-As in previous years, the syllabus for the examination will correspond to the topics of Gravitation, Oscillations and Waves, and Electromagnetism. It is also important to review the first-year Bachillerato content on Kinematics, Dynamics, and Work and Energy, both from a theoretical standpoint and in terms of problem-solving applications. The examination will also include one exercise in which students must derive certain results and uncertainties from a graphical representation of data, attempting to simulate the experimental component featured in the National Phase (in our case, no actual experiment will be performed; only data will be provided).
-
-As in previous years, I kindly request that you ask participating students to commit, as much as possible, to reach at least the National Phase, which will take place in March or April, as in previous years. All information regarding the Olympiad (official resolutions, circulars, statutes, syllabi, etc.) can be found on the RSEF website (https://rsef.es/olimpiada-espanola-de-fisica).).
-
-Looking forward to your participation, I remain sincerely yours,
+As in previous years, the syllabus for the exam will correspond to the modules on Gravitation, Vibrations and Waves, and Electromagnetism. It is also important to review the content from the first year of Bachillerato covering Kinematics, Dynamics, and Work and Energy, both in theoretical terms and in terms of application to problems. The exam session will also include an exercise in which, starting from a graphical representation of data, participants must obtain certain results and errors, in an attempt—in some way—to engage with the experimental test administered at the National Phase (in our case, the experiment will not be carried out; only the data will be provided). As in previous years, I would ask you to request that the students who will take part commit, as far as possible, to progressing at least to the National Phase, which, as in previous sessions, will take place between March and April. All information relating to the Olympiad (official resolutions, circulars, statutory rules, syllabi, etc.) can be found on the RSEF website (https://rsef.es/olimpiada-espanola-de-fisica). Looking forward to your participation, I remain, with kind regards,
 
 Signed: José Juan López García
+
 Department of Physics, University of Jaén
+
+**Topic:** [[Oscillations & Waves]], [[Gravitation]], [[Electromagnetism]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Error Propagation (metodo)|Error Propagation]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Error Propagation (competenza)|Error Propagation]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/16JIeSoMZvivUd1xxyKDf4nSIS8WPTm3c/view)

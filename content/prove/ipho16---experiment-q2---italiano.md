@@ -39,15 +39,15 @@ tags:
 
 <div class="qlang-split" data-lang="en"></div>
 
-1. Other, of a kind used for the manufacture of goods of heading 8406
+1. Speaker assembly with a plastic cylinder mounted at the top
 
 <!--fig:start-->
-The following is the list of the parameters of the M order function of T:
+**p.1** — Order parameter M as a function of T
 ![[_attachments/IPhO16 - Experiment Q2 - Italiano/IPhO16 - Experiment Q2 - Italiano_p1_f1.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-The test results shall be presented in accordance with the following formula:
+**p.3** — Instrumentation of the experimental material
 ![[_attachments/IPhO16 - Experiment Q2 - Italiano/IPhO16 - Experiment Q2 - Italiano_p3_f2.png]]
 <!--fig:end-->
 
@@ -71,7 +71,7 @@ The test results shall be presented in accordance with the following formula:
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1fMHuKcDU3Fh6bYqVnYvfNgcdql7iD250/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1FaU6s1Rgg7j3-vN_nlkMpN9oiUmwiZDF/view)
 
@@ -83,7 +83,7 @@ The test results shall be presented in accordance with the following formula:
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1fMHuKcDU3Fh6bYqVnYvfNgcdql7iD250/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1FaU6s1Rgg7j3-vN_nlkMpN9oiUmwiZDF/view)
 
@@ -109,7 +109,12 @@ The test results shall be presented in accordance with the following formula:
 
 3. A glove
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1FaU6s1Rgg7j3-vN_nlkMpN9oiUmwiZDF/view)
+**Topic:** [[Oscillations & Waves]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1fMHuKcDU3Fh6bYqVnYvfNgcdql7iD250/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1FaU6s1Rgg7j3-vN_nlkMpN9oiUmwiZDF/view)
 
 
 
@@ -252,4 +257,3 @@ Determine the exponent be and estimate the uncertainty. 1.4pt
 **Objects:** [[Membrane (object)|Membrane]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1fMHuKcDU3Fh6bYqVnYvfNgcdql7iD250/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1FaU6s1Rgg7j3-vN_nlkMpN9oiUmwiZDF/view)
-

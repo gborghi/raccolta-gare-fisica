@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2019 · Prova 1 · La goccia — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/droplet"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2019 · Prova 1 · La goccia — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/droplet,topic/fluid-mechanics,topic/newtonian-mechanics,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -80,56 +80,52 @@ Por último, vamos a estudiar algunos aspectos energéticos de la gota. Consider
 
 <div class="qlang-split" data-lang="it"></div>
 
-Un goccio di nuvola
+**P1 Una goccia di nuvola**
 
-Una nuvola è un aggregato di gocce di acqua microscopiche (nuvole calde), piccoli cristalli di ghiaccio (nuvole fredde) o un misto di entrambi (nuvole miste), sospese nell'atmosfera. Le gocce in una nuvola si formano da condensazione di vapore d'acqua intorno a particelle microscopiche chiamate nuclei di condensazione (polvere, polenone, ecc.) quando l'aria raggiunge la sua umidità massima (aria satura) e non ammette più vapore d'acqua. Da allora, qualsiasi quantità di vapore d'acqua aggiuntiva forma gocce o cristalli di ghiaccio.
+Una nube è un aggregato di goccioline d'acqua microscopiche (nubi calde), di piccoli cristalli di ghiaccio (nubi fredde) o di una miscela dei due (nubi miste), in sospensione nell'atmosfera. Le goccioline all'interno di una nube si formano per condensazione del vapore acqueo attorno a particelle microscopiche chiamate nuclei di condensazione (polvere, polline, ecc.) quando l'aria raggiunge la propria umidità massima (aria satura) e non può più contenere altro vapore acqueo. Da quel momento in poi, qualsiasi quantità aggiuntiva di vapore acqueo forma goccioline o piccoli cristalli di ghiaccio.
 
-Le piccole gocce (o goccioline) che si formano all'interno delle nuvole variano da pochi micra a diverse decine di micra. Le gocce più piccole non cadono a causa delle correnti ascendenti all'interno del nuvo che controllano il loro peso, ma le più pesanti possono iniziare a cadere. Quando una goccia cade attraverso il nuvo colpisce le gocce che trova nel suo cammino e le cattura, così la goccia cresce gradualmente. Quando queste gocce lasciano il nuvo diventano gocce di pioggia, che raggiungono dimensioni di diversi millimetri.
+Le dimensioni delle piccole goccioline che si formano all'interno delle nuvole variano da poche micron a diverse decine di micron. Le gocce più piccole non cadono a causa delle correnti ascendenti all'interno della nuvola, le quali contrastano il loro peso, ma quelle più pesanti possono iniziare a cadere. Quando una goccia cade attraverso la nuvola, va a scontrarsi con le goccioline che incontra lungo il percorso e le cattura, cosicché la goccia cresce poco a poco. Quando queste gocce lasciano la nuvola, diventano gocce di pioggia, che raggiungono dimensioni di diversi millimetri.
 
-In questo problema, studiamo la fisica di una goccia che cresce mentre scende dentro una nuvola. Useremo un modello di goccia di acqua a sfera, di densità costante $\rho = 1\text{ g/cm}^3$ e di radio $r$, che cade a causa della gravità. Considereremo che la goccia ha un diametro di $100\,\mu\text{m}$ quando inizia il calo, e di $1\text{ mm}$ appena prima di uscire dal nuvo, dove cade a una velocità $v_f = 3\text{ m/s}$.
+In questo problema studieremo la fisica di una goccia che cresce mentre scende all'interno di una nube. Utilizzeremo un modello di goccia sferica d'acqua, a densità costante $\rho = 1\text{ g/cm}^3$ e raggio $r$, che cade per effetto della gravità. Supporremo che la goccia abbia un diametro di $100\,\mu\text{m}$ all'inizio della caduta, e di $1\text{ mm}$ subito prima di uscire dalla nube, dove cade con una velocità $v_f = 3\text{ m/s}$.
 
-**a)** Il movimento di caduta della goccia è opposto alla forza di frizione con l'aria, $F_\eta$, che viene espressa dalla legge di Stokes:
-$$F_\eta = 6\pi\eta r v$$
-dove $\eta = 1{,}83\times10^{-5}\text{ Pa·s}$ è il coefficiente di viscosità dell'aria e $v$ è la velocità di gocciolamento. Verifica che la forza di attrito è scarsa per le gocce studiate all'interno del nubo.
+**a)** Al movimento di caduta della goccia si oppone la forza di attrito con l'aria, $F_\eta$, che viene espressa dalla legge di Stokes:
+$$F_\eta = 6\pi\eta r v$$, dove $\eta = 1{,}83\times10^{-5}\text{ Pa·s}$ è il coefficiente di viscosità dell'aria e $v$ è la velocità della goccia. Verifichi che la forza di attrito sia trascurabile per le gocce studiate all'interno della nube.
 
-Quando la goccia esce dal nuvo diventa una goccia di pioggia e smette di crescere. Calcola la velocità limite uniforme che la goccia di pioggia avrebbe tendenza a raggiungere supponendo che la legge di Stokes sia valida.
+**b)** Quando la goccia esce dalla nube, diventa una goccia di pioggia e smette di crescere. Calcoli la velocità limite uniforme che la goccia di pioggia tenderebbe a raggiungere supponendo valida la legge di Stokes.
 
-Torniamo all'interno del nubo. Per quanto si conclude al punto (a), disprezziamo la resistenza dell'aria sulle gocce all'interno del nuvo nel resto del problema.
+Torniamo all'interno della nube. In base a quanto concluso nella sezione a), nel resto del problema trascureremo la resistenza dell'aria sulle gocce all'interno della nube.
 
-Considerate una goccia che, in un certo istante, ha massa $m$ e cade verticalmente a velocità $v$, a causa del suo peso $P$, e che colpisce una goccia a riposo di massa $\Delta m \ll m$. Dopo l'impatto, la massa della goccia è $m + \Delta m$ e la sua velocità $v + \Delta v$. Supponiamo che il tempo $\Delta t$ di collisione sia molto piccolo e che ci siano molte collisioni per unità di tempo, in modo che le variazioni di massa e velocità possano essere considerate processi continui.
+Si consideri una goccia che, in un certo istante, ha massa $m$ e cade verticalmente con velocità $v$, a causa del suo peso $P$, e che urta una gocciolina ferma di massa $\Delta m \ll m$. Dopo la collisione, la massa della goccia è $m + \Delta m$ e la sua velocità è $v + \Delta v$. Si supponga che il tempo $\Delta t$ durante il quale dura la collisione sia molto piccolo e che si verifichino molte collisioni per unità di tempo, in modo che le variazioni di massa e di velocità possano essere considerate processi continui.
 
-Applica la seconda legge di Newton, spiegando esplicitamente la variazione del momento lineare tra gli istanti precedenti e successivi alla collisione, e dimostra che l'accelerazione di caduta della goccia è
-$$a = g - \frac{v}{m}\frac{dm}{dt} \quad (1)$$
-*(Aiuto: Si noti che $\Delta m\,\Delta v \approx 0$, e che $\displaystyle\lim_{\Delta t\to 0}\frac{\Delta f}{\Delta t} = \frac{df}{dt}$.) *
+**c)** Applichi la 2ª legge di Newton, formulando esplicitamente la variazione della quantità di moto tra l'istante precedente e quello successivo all'urto, e dimostri che l'accelerazione di caduta della goccia è
+$$a = g - \frac{v}{m}\frac{dm}{dt} \quad (1)$$ *(Aiuto: si tenga presente che $\Delta m\,\Delta v \approx 0$, e che $\displaystyle\lim_{\Delta t\to 0}\frac{\Delta f}{\Delta t} = \frac{df}{dt}$.)*
 
-Il coefficiente $dm/dt$ riportato nell'equazione (1) è il ritmo di accrescimento della goccia (la quantità di massa che acquista per unità di tempo), e dipende da diversi fattori. Studieremo un modello semplice in cui più grande è la sezione e la velocità della goccia, e più acqua contiene il nuvo, più gocce colpiscono la goccia per unità di tempo. Si consideri quindi che il ritmo di accrescimento sia direttamente proporzionale all'area della sezione circolare della goccia, alla sua velocità di caduta e alla densità dell'acqua nel nuvo $\rho_n$.
+Il quoziente $dm/dt$ che compare nell'equazione (1) è il tasso di accrescimento della goccia (la quantità di massa che essa acquisisce per unità di tempo) e dipende da vari fattori. Studieremo un modello semplice in cui, quanto maggiore sono la sezione e la velocità della goccia, e quanto maggiore è la quantità d'acqua contenuta nella nube, tanto più goccioline urtano la goccia per unità di tempo. Pertanto, si consideri che il tasso di accrescimento è direttamente proporzionale all'area della sezione circolare della goccia, alla sua velocità di caduta e alla densità dell'acqua nella nube $\rho_n$.
 
-**d)** Dimostra che, secondo il modello di crescita proposto, la variazione nel tempo della massa della goccia all'interno della nuvola è
-$$\frac{dm}{dt} = \lambda\, m^{2/3}\, v \quad (2)$$
-in cui $\lambda$ è una costante di proporzionalità che dipende da $\rho$ e $\rho_n$.
+**d)** Dimostri che, secondo il modello di crescita proposto, la variazione nel tempo della massa della goccia all'interno della nube è
+$$\frac{dm}{dt} = \lambda\, m^{2/3}\, v \quad (2)$$, da cui $\lambda$ è una costante di proporzionalità che dipende da $\rho$ e $\rho_n$.
 
-Dal modello precedente, si può dimostrare che la velocità della goccia in funzione della sua massa (per valori iniziali di massa scarsa) è
-$$v = \left(\frac{6g}{7\lambda}\right)^{1/2} m^{1/6} \quad (3)$$
+Partendo dal modello precedente, si può dimostrare che la velocità della goccia in funzione della sua massa (per valori iniziali della massa trascurabili) è $$v = \left(\frac{6g}{7\lambda}\right)^{1/2} m^{1/6} \quad (3)$$
 
-**e)** Verifica che l'accelerazione (1) della goccia abbia un valore costante e determina tale valore. Determina anche la velocità di goccia in funzione del tempo, $v(t)$.
+**e)** Verifichi che l'accelerazione (1) di caduta della goccia abbia un valore costante e determini tale valore. Determini inoltre la velocità della goccia in funzione del tempo, $v(t)$.
 
-Infine, esamineremo alcuni aspetti energetici della goccia. Considera che la goccia sia scesa a una altezza $h$ all'interno del nuvo, partendo dal riposo.
+Infine, studieremo alcuni aspetti energetici della goccia. Si consideri che la goccia è scesa di un'altezza $h$ all'interno della nube, partendo da ferma.
 
 **f)** Determina l'energia cinetica finale della goccia dopo aver percorso la distanza verticale $h$.
 
-**g)** Determina il lavoro effettuato dalla forza di gravità sulla goccia durante il declino di altezza $h$.
+**g)** Determina il lavoro compiuto dalla forza di gravità sulla goccia durante la caduta da un'altezza di $h$.
 
-*(Aiuto: $\displaystyle\int x^3\,dx = \frac{x^4}{4} + \text{cte}$) *
+*(Aiuto: $\displaystyle\int x^3\,dx = \frac{x^4}{4} + \text{cte}$)*
 
-**h)** Confrontando i risultati dei due precedenti paragrafi, si ottiene come la temperatura della goccia varia in funzione dell'altezza $h$ discesa. Il calore specifico dell'acqua è $c$. Quali altri fattori non considerati riteni che potrebbero influenzare tale temperatura?
+**h)** Confrontando i risultati dei due paragrafi precedenti, determini come varia la temperatura della goccia in funzione dell'altezza $h$ di discesa. Il calore specifico dell'acqua è $c$. Secondo lei, quali altri fattori non presi in considerazione potrebbero influenzare tale temperatura?
 
 <!--fig:start-->
 ![[_attachments/P1_Lagota/P1_Lagota_p1_f1.png]]
-*Photograph of a cloud droplet formation*
+*Fotografia della formazione di una gocciolina di nube*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/P1_Lagota/P1_Lagota_p1_f2.png]]
-*Collisione diagramma: droplet accreting mass Δm*
+*Diagramma di collisione: goccia che accresce la massa di Δm*
 <!--fig:end-->
 
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]], [[Thermodynamics]]
@@ -140,48 +136,44 @@ Infine, esamineremo alcuni aspetti energetici della goccia. Considera che la goc
 
 <div class="qlang-split" data-lang="en"></div>
 
-**P1 Una gota de nube**
+**P1 A Drop of Cloud**
 
-A cloud is an aggregate of microscopic water droplets (hot clouds), small ice crystals (cold clouds) or a mixture of both (mixed clouds), suspended in the atmosphere. Droplets in a cloud are formed by condensation of water vapor around microscopic particles called condensation nuclei (dust, pollen, etc.) when the air reaches its maximum humidity (saturated air) and no longer admits water vapor. From then on, any additional amount of water vapor forms ice droplets or crystals.
+A cloud is an aggregate of microscopic water droplets (warm clouds), small ice crystals (cold clouds), or a mixture of both (mixed clouds), suspended in the atmosphere. The droplets in a cloud form through the condensation of water vapor around microscopic particles called condensation nuclei (dust, pollen, etc.) when the air reaches its maximum humidity (saturated air) and can no longer hold any more water vapor. From that point on, any additional amount of water vapor forms droplets or tiny ice crystals.
 
-The size of the tiny droplets (or droplets) that form within the clouds varies from a few microns to several dozen microns. The smallest droplets do not fall because of the upward currents within the cloud that counteract their weight, but the heaviest can begin to fall. When a drop falls through the cloud, it collides with the droplets it finds and catches them, so that the drop grows gradually. When these droplets leave the cloud, they become raindrops, reaching sizes of several millimeters.
+The size of the small drops (or droplets) that form inside clouds ranges from a few microns to several tens of microns. The smallest drops do not fall because of the updrafts within the cloud that counteract their weight, but the heavier ones can begin to fall. As a drop falls through the cloud, it collides with and captures the droplets it encounters along the way, so the drop gradually grows. When these drops leave the cloud, they become raindrops, which reach sizes of several millimeters.
 
-In this problem we're going to study the physics of a drop growing as it descends into a cloud. We'll use a model of spherical water drop, constant density $\rho = 1\text{ g/cm}^3$ and radius $r$, which falls by gravity. We'll consider that the drop has a diameter of $100\,\mu\text{m}$ when the drop starts, and $1\text{ mm}$ just before it leaves the cloud, where it falls at a speed of $v_f = 3\text{ m/s}$.
+In this problem, we will study the physics of a droplet that grows as it falls inside a cloud. We will use a model of a spherical water droplet with constant density $\rho = 1\text{ g/cm}^3$ and radius $r$, which falls under the action of gravity. We will assume that the droplet has a diameter of $100\,\mu\text{m}$ when it begins to fall, and a diameter of $1\text{ mm}$ just before it leaves the cloud, where it falls with a velocity of $v_f = 3\text{ m/s}$.
 
-**a)** The droplet's droplet motion is opposed by the air friction force, $F_\eta$, which is expressed by Stokes' law:
-$$F_\eta = 6\pi\eta r v$$
-where $\eta = 1{,}83\times10^{-5}\text{ Pa·s}$ is the coefficient of viscosity of the air and $v$ is the droplet velocity. Check that the friction force is negligible for the droplets studied inside the cloud.
+**a)** The frictional force with the air, $F_\eta$, opposes the motion of the droplet as it falls; this force is expressed by Stokes' law:
+$$F_\eta = 6\pi\eta r v$$, where $\eta = 1{,}83\times10^{-5}\text{ Pa·s}$ is the viscosity coefficient of air and $v$ is the droplet velocity. Verify that the frictional force is negligible for the droplets studied within the cloud.
 
-**b)** Cuando la gota sale de la nube se convierte en una gota de lluvia y deja de crecer. Calculate the uniform limit velocity that the rain drop would tend to reach assuming Stokes' law is valid.
+**b)** When the droplet leaves the cloud, it becomes a raindrop and stops growing. Calculate the uniform terminal velocity that the raindrop would tend to reach, assuming Stokes' law holds.
 
-Let's go back to the cloud. For the remainder of the problem, we shall disregard the resistance of the air over the droplets within the cloud.
+Let us return to the interior of the cloud. Based on what was concluded in subsection a), we will neglect air resistance on the droplets inside the cloud for the rest of the problem.
 
-Consider a droplet that at a certain moment has mass $m$ and falls vertically at speed $v$, due to its weight $P$, and that collides with a mass-resting droplet $\Delta m \ll m$. After the collision, the droplet mass is $m + \Delta m$ and its velocity $v + \Delta v$. Suppose the $\Delta t$ time of the collision is very small and that many collisions occur per unit time, so that the mass and velocity variations can be considered continuous processes.
+Consider a droplet that at a certain instant has mass $m$ and falls vertically with velocity $v$ due to its weight $P$, and that collides with a stationary droplet of mass $\Delta m \ll m$. After the collision, the mass of the droplet is $m + \Delta m$ and its velocity is $v + \Delta v$. Assume that the time $\Delta t$ during which the collision lasts is very small and that many collisions occur per unit time, so that the changes in mass and velocity can be regarded as continuous processes.
 
-**c)** Aplique la 2ª ley de Newton, planteando explícitamente la variación del momento lineal entre los instantes anterior y posterior a la colisión, y demuestre que la aceleración de caída de la gota es
-$$a = g - \frac{v}{m}\frac{dm}{dt} \quad (1)$$
-*(Help: Please note that $\Delta m\,\Delta v \approx 0$, and that $\displaystyle\lim_{\Delta t\to 0}\frac{\Delta f}{\Delta t} = \frac{df}{dt}$.)*
+**c)** Apply Newton's second law, explicitly stating the change in linear momentum between the instants before and after the collision, and prove that the drop's acceleration of fall is
+$$a = g - \frac{v}{m}\frac{dm}{dt} \quad (1)$$ *(Help: Please note that $\Delta m\,\Delta v \approx 0$, and that $\displaystyle\lim_{\Delta t\to 0}\frac{\Delta f}{\Delta t} = \frac{df}{dt}$.)*
 
-The $dm/dt$ coefficient in equation (1) is the rate of accretion of the droplet (the amount of mass it acquires per unit of time), and depends on several factors. Let's study a simple model where the larger the section and the velocity of the drop, and the more water the cloud contains, the more droplets collide with the drop per unit time. Thus, consider that the accretion rate is directly proportional to the area of the circular section of the droplet, its drop rate and the density of water in the cloud $\rho_n$.
+The quotient $dm/dt$ appearing in equation (1) is the accretion rate of the droplet (the amount of mass it acquires per unit time), and it depends on various factors. We will study a simple model in which, the larger the droplet's cross-section and velocity, and the more water the cloud contains, the more droplets collide with the droplet per unit time. Thus, consider that the accretion rate is directly proportional to the area of the droplet's circular cross-section, to its falling speed, and to the water density in the cloud $\rho_n$.
 
-**d)** Demonstrate that, according to the proposed growth model, the change over time in the droplet mass within the cloud is
-$$\frac{dm}{dt} = \lambda\, m^{2/3}\, v \quad (2)$$
-where $\lambda$ is a proportionality constant that depends on $\rho$ and $\rho_n$.
+**d)** Prove that, according to the proposed growth model, the variation over time of the mass of the droplet within the cloud is
+$$\frac{dm}{dt} = \lambda\, m^{2/3}\, v \quad (2)$$, where $\lambda$ is a proportionality constant that depends on $\rho$ and $\rho_n$.
 
-From the previous model, it can be proven that the droplet speed based on its mass (for initial values of negligible mass) is
-$$v = \left(\frac{6g}{7\lambda}\right)^{1/2} m^{1/6} \quad (3)$$
+Starting from the previous model, it can be shown that the velocity of the droplet as a function of its mass (for negligible initial mass values) is $$v = \left(\frac{6g}{7\lambda}\right)^{1/2} m^{1/6} \quad (3)$$
 
-**e)** Check that the drop drop acceleration (1) has a constant value and determine that value. Determine the time-speed of the droplet, $v(t)$.
+**e)** Verify that the acceleration (1) of the droplet's fall is constant, and determine that value. Also determine the droplet's velocity as a function of time, $v(t)$.
 
-Finally, let's look at some of the energy aspects of the drop. Consider that the drop has descended a height $h$ within the cloud, starting from the rest.
+Finally, we will examine some energy aspects of the droplet. Suppose the droplet has descended a height of $h$ inside the cloud, starting from rest.
 
-**f)** Determine the final kinetic energy of the droplet after the vertical distance $h$.
+**f)** Determine the final kinetic energy of the drop after it has traveled the vertical distance $h$.
 
-**g)** Determine the work done by the force of gravity on the drop during the fall from height $h$.
+**g)** Determine the work done by the gravitational force on the droplet during its fall through a height of $h$.
 
-*(Ayuda: $\displaystyle\int x^3\,dx = \frac{x^4}{4} + \text{cte}$)*
+*(Help: $\displaystyle\int x^3\,dx = \frac{x^4}{4} + \text{cte}$)*
 
-**h)** Comparing the results of the two previous paragraphs, obtain how the droplet temperature varies according to the $h$ drop height. The specific heat of the water is $c$. What other factors not taken into account do you think could affect this temperature?
+**h)** By comparing the results from the two preceding sections, determine how the temperature of the droplet varies with the descended height $h$. The specific heat of water is $c$. What other factors, not taken into account, do you think could affect that temperature?
 
 <!--fig:start-->
 ![[_attachments/P1_Lagota/P1_Lagota_p1_f1.png]]

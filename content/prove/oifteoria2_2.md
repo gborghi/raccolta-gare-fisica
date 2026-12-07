@@ -10,6 +10,15 @@ pdf: gare di altri paesi/Brasile/OBF2015_Provas_Teoricas/OIFTeoria2.pdf
 cluster: Meccanica
 n_problemi: '4'
 tags:
+  - topic/rotational-dynamics
+  - topic/conservation-of-momentum
+  - topic/newtonian-mechanics
+  - topic/circuits
+  - topic/electromagnetic-induction
+  - topic/oscillations-e-waves
+  - topic/magnetism
+  - topic/modern-quantum-physics
+  - topic/special-relativity
   - kg/prova
   - anno/2015
   - paese/Brasile

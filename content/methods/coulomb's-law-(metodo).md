@@ -5,8 +5,6 @@ concept_id: method_coulomb's_law
 tags:
   - graph/method
 ---
-<img class="concept-icon" src="../static/concept-icons/coulombs-law-metodo.svg" alt="" loading="lazy">
-
 
 
 *Method* — **488** problemi/quesiti.

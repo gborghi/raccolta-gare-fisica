@@ -48,6 +48,7 @@ Visto dalla Terra, le stelle sembrano luccicare, mentre i pianeti non perché,
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Star (object)|Star]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ylbegeOjDzqLAMwXYv7yr9gk3ZKiUIYR/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2010-S.pdf)
 
 
 
@@ -90,6 +91,7 @@ Quanti cubetti non hanno un lato dipinto? [3]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ylbegeOjDzqLAMwXYv7yr9gk3ZKiUIYR/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2010-S.pdf)
 
 
 
@@ -128,6 +130,7 @@ Quanti cubetti hanno esattamente due lati dipinti? [3]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ylbegeOjDzqLAMwXYv7yr9gk3ZKiUIYR/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2010-S.pdf)
 
 
 
@@ -166,6 +169,7 @@ Se si dovesse tagliare il cubo originale (di dimensioni 5 unità a ciascun lato)
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ylbegeOjDzqLAMwXYv7yr9gk3ZKiUIYR/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2010-S.pdf)
 
 
 
@@ -204,6 +208,7 @@ In un determinato orologio, la mano minuto e ora si uniscono successivamente esa
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ylbegeOjDzqLAMwXYv7yr9gk3ZKiUIYR/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2010-S.pdf)
 
 
 
@@ -242,6 +247,7 @@ Due fili paralleli che trasportano corrente in direzione opposta [3]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ylbegeOjDzqLAMwXYv7yr9gk3ZKiUIYR/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2010-S.pdf)
 
 
 
@@ -280,6 +286,7 @@ Se si tiene una lente di ingrandimento di 10 cm di lunghezza focale sotto la luc
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ylbegeOjDzqLAMwXYv7yr9gk3ZKiUIYR/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2010-S.pdf)
 
 
 
@@ -318,6 +325,7 @@ Durante un terremoto, un centro di monitoraggio terremotorio ha osservato che le
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ylbegeOjDzqLAMwXYv7yr9gk3ZKiUIYR/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2010-S.pdf)
 
 
 
@@ -356,6 +364,7 @@ Una certa persona soprannominata "Enthu", incontrò una scala automatica (cioè 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ylbegeOjDzqLAMwXYv7yr9gk3ZKiUIYR/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2010-S.pdf)
 
 
 
@@ -394,6 +403,7 @@ Due stelle di massa $M$ e $3M$ si girano rispettivamente, in orbite circolari vi
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ylbegeOjDzqLAMwXYv7yr9gk3ZKiUIYR/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2010-S.pdf)
 
 
 
@@ -415,7 +425,7 @@ If we throw a ball in a shallow water tank, propagation velocity of ripples on s
 **Topic:** [[Oscillations & Waves]], [[Fluid Mechanics]]
 **Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Ball (object)|Ball]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Ball (object)|Ball]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ylbegeOjDzqLAMwXYv7yr9gk3ZKiUIYR/view)
 **Risposta:** **a, b, c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2010-S.pdf)
 
@@ -434,8 +444,9 @@ Se lanciamo una palla in un serbatoio di acqua poco profonda, la velocità di pr
 **Topic:** [[Oscillations & Waves]], [[Fluid Mechanics]]
 **Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Ball (object)|Ball]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Ball (object)|Ball]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ylbegeOjDzqLAMwXYv7yr9gk3ZKiUIYR/view)
+**Risposta:** **a, b, c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2010-S.pdf)
 
 
 
@@ -474,6 +485,7 @@ Amit decise di sperimentare una palla di cannone facendola vuota e riempendola d
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]], [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ylbegeOjDzqLAMwXYv7yr9gk3ZKiUIYR/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2010-S.pdf)
 
 
 
@@ -512,6 +524,7 @@ Nel progresso dell'astronomia nel corso degli anni, troviamo diversi esempi di s
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ylbegeOjDzqLAMwXYv7yr9gk3ZKiUIYR/view)
+**Risposta:** **a, b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2010-S.pdf)
 
 
 
@@ -550,6 +563,7 @@ Due semplici pendole sono appese vicine l'una all'altra su un supporto sottile e
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1ylbegeOjDzqLAMwXYv7yr9gk3ZKiUIYR/view)
+**Risposta:** **a, b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2010-S.pdf)
 
 
 
@@ -585,11 +599,11 @@ An alien civilisation on a star far far away came to know about the Astronomy Ol
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Sezione C (quesiti analitici — 5 quesiti per un totale di 50 punti).**
+**Sezione C (domande analitiche — 5 domande per un totale di 50 punti).**
 
-Una civiltà aliena su una stella molto molto lontana è venuta a conoscenza dell'Esame delle Olimpiadi di Astronomia e voleva mettere alla prova l'intelligenza degli studenti. Hanno inviato i seguenti due messaggi segreti in codice. Decifrali.
+Una civiltà aliena situata su una stella molto, molto lontana venne a conoscenza dell'Esame delle Olimpiadi di Astronomia e volle mettere alla prova l'intelligenza degli studenti. Inviò i seguenti due messaggi segreti cifrati. Decifrali.
 
-(a) Il primo è un messaggio pittorico in bianco e nero. Lo hanno inviato su onde radio sotto forma di uno e zeri. Scopri cosa dice l'immagine. [5]
+(a) Il primo è un messaggio figurato in bianco e nero. Lo hanno trasmesso tramite onde radio sotto forma di uni e zeri. Scopri cosa dice l'immagine. [5]
 
 ```
 00000 00000 00000 00000 00000 00000 11111 01100 00100 00100 00011
@@ -598,9 +612,15 @@ Una civiltà aliena su una stella molto molto lontana è venuta a conoscenza del
 01001 11000 00000 00000 00000 00000 00000 000
 ```
 
-(b) Sorprendentemente, gli alieni sono anche esperti in inglese e il seguente messaggio in codice è in realtà una frase in lingua inglese. Nel foglio delle risposte, scrivi la frase in codice e anche il vero significato di ogni lettera dell'alfabeto nel codice. [5]
+(b) Sorprendentemente, anche gli alieni padroneggiano l'inglese, e il seguente messaggio codificato è in realtà una frase in lingua inglese. Sul foglio delle risposte, scrivi la frase codificata e anche il vero significato di ciascuna lettera dell'alfabeto nel codice. [5]
 
-> "Up tpmwf uif qsfwjpvt tvcrvftujpo uijol pg uif nfttbhf tfou cz uif bsfdjcp ufmftdpqf up bmjfot."
+> "Fino al 1st Level, la procedura di valutazione procederà secondo il metodo standard definito dalle linee guida ufficiali."
+
+**Topic:** [[Mathematics]], [[Astrophysics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Star (object)|Star]]
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1ylbegeOjDzqLAMwXYv7yr9gk3ZKiUIYR/view)
 
 
 
@@ -629,7 +649,7 @@ In the table below, the first column lists various optical phenomena / instrumen
 
 <div class="qlang-split" data-lang="it"></div>
 
-Nella tabella sottostante, la prima colonna elenca vari fenomeni / strumenti ottici, e la riga superiore fornisce vari effetti ottici che possono aiutare a spiegarli. Nel foglio delle risposte, spunta (×) tutti gli effetti ottici coinvolti in ciascun fenomeno nella riga appropriata. [8]
+Nella tabella sottostante, la prima colonna elenca vari fenomeni/instrumenti ottici, mentre la riga in alto riporta vari effetti ottici che possono aiutare a spiegarli. Nel foglio delle risposte, segna con una crocetta (×) tutti gli effetti ottici coinvolti in ciascun fenomeno, nella riga appropriata. [8]
 
 | | Dispersione apprezzabile | Riflessione interna | Riflessione | Rifrazione | Diffusione |
 |---|---|---|---|---|---|
@@ -638,6 +658,12 @@ Nella tabella sottostante, la prima colonna elenca vari fenomeni / strumenti ott
 | Arcobaleno | | | | | |
 | Specchio convesso liscio | | | | | |
 | Lente concava spessa | | | | | |
+
+**Topic:** [[Geometric Optics]]
+**Metodi:** [[Ray Tracing (metodo)|Ray Tracing]], [[Snell's Law (metodo)|Snell's Law]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Mirror (object)|Mirror]], [[Lens (object)|Lens]]
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1ylbegeOjDzqLAMwXYv7yr9gk3ZKiUIYR/view)
 
 
 
@@ -676,25 +702,25 @@ Study the following image of the night sky (bigger version is printed in your an
 
 <div class="qlang-split" data-lang="it"></div>
 
-Studiare la seguente immagine del cielo notturno (la versione più grande è stampata nella scheda delle risposte) per mezzanotte di un determinato giorno in un determinato luogo e rispondere alle domande che seguono. Tutte le risposte devono essere contrassegnate / scritte sulla scheda delle risposte.
+Studia la seguente immagine del cielo notturno (una versione più grande è stampata sul tuo foglio delle risposte) relativa alla mezzanotte di un determinato giorno e in un determinato luogo, e rispondi alle domande che seguono. Tutte le risposte devono essere segnate/scritte sul foglio delle risposte.
 
 <!--fig:start-->
 **Quesito 17**
 ![[inaoJr2010-Q_p6_f1.png]]
 <!--fig:end-->
 
-a) Segna tutte e quattro le direzioni della mappa. [2]
+(a) Segna tutte e quattro le direzioni sulla mappa. [2]
 
-(b) È situato nella parte settentrionale dell'India o nella parte meridionale? [1]
+(b) Questo luogo si trova nella parte settentrionale o in quella meridionale dell'India? [1]
 
-c) Marchio e nome 2 costellazioni, ciascuna delle due elenco seguenti: [3]
+(c) Segna e denomina 2 costellazioni per ciascuna delle due seguenti liste: [3]
 
-- 0,5 punti ciascuno; qualsiasi 2: Orione, Urso Maggiore, Toro, Leone, Cigno, Scorpione
-- 1 segno ciascuno; qualsiasi 2: Hydra, Corvus, Aquarius, Cancer, Canis Major, Aries
+- 0,5 punti ciascuno; qualsiasi 2: Orione, Orsa Maggiore, Toro, Leone, Cigno, Scorpione
+- 1 punto ciascuno; qualsiasi 2: Idra, Corvo, Acquario, Cancro, Canis Major, Ariete
 
-d) Segnare la fascia di eclittica, ovvero Il percorso apparente del Sole, della Luna e di tutti i pianeti nel cielo. [2]
+(d) Disegna a mano libera la fascia approssimativa dell'eclittica, cioè il percorso apparente del Sole, della Luna e di tutti i pianeti nel cielo. [2]
 
-(e) In quale mese il cielo apparirà così in questo momento? - Dica ragione in una riga. [2]
+(e) In quale mese il cielo apparirà così a questa ora? Indica il motivo in una riga. [2]
 
 **Topic:** [[Astrophysics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -769,31 +795,31 @@ A typical primary mirror used in a Newtonian telescope is a concave mirror. Sket
 **Topic:** [[Fluid Mechanics]], [[Geometric Optics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Spring (object)|Spring]], [[Mirror (object)|Mirror]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Spring (object)|Spring]], [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1ylbegeOjDzqLAMwXYv7yr9gk3ZKiUIYR/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Sketta grafici approssimativi per le seguenti situazioni:
+Abbozza grafici approssimativi per le seguenti situazioni:
 
-(a) Nella figura seguente, un serbatoio di acqua (altezza della colonna d'acqua $b$) è tenuto su una pesatura elettronica. Un cubo di metallo (laterale $a$ e densità inferiore a quella dell'acqua) viene appeso a un salto di molla e il salto di molla viene lentamente abbassato nel serbatoio fino a che non tocca il fondo del serbatoio. La distanza tra la parte superiore del serbatoio e la parte inferiore del cubo è indicata da $h$.
+(a) Nella figura sottostante, un serbatoio d'acqua (altezza della colonna d'acqua $b$) è posto su una bilancia elettronica. Un cubo di metallo (lato $a$ e densità inferiore a quella dell'acqua) è sospeso a una bilancia a molla, e la bilancia a molla viene abbassata lentamente all'interno del serbatoio finché non tocca il fondo di quest'ultimo. La distanza tra la sommità del serbatoio e il fondo del cubo è indicata con $h$.
 
 <!--fig:start-->
-**Quesito 19**
+**Domanda 19**
 ![[inaoJr2010-Q_p7_f1.png]]
 <!--fig:end-->
 
-Segnare il grafico di lettura della bilancia di molla in funzione di $h$. [4]
+Traccia il grafico della lettura sul dinamometro in funzione di $h$. [4]
 
-b) Per la situazione di cui sopra, disegnare il grafico di lettura su scala elettronica come funzione di $h$. [3]
+(b) Per la situazione sopra indicata, traccia il grafico della lettura sulla bilancia elettronica in funzione di $h$. [3]
 
-c) Per la situazione di cui sopra, disegnare il grafico della somma della lettura su scala elettronica e della lettura sul saldo di molla in funzione di $h$. [2]
+(c) Per la situazione sopra descritta, traccia il grafico della somma della lettura sulla bilancia elettronica e della lettura sulla bilancia a molla in funzione di $h$. [2]
 
-Uno specchio tipico primario utilizzato in un telescopio newtoniano è uno specchio concavo. Segna il grafico della distanza dell'oggetto, $u$ contro la distanza dell'immagine, $v$. Tutti i punti fisici devono essere contrassegnati sul grafico e indicare le loro coordinate.
+Un tipico specchio primario utilizzato in un telescopio Newtoniano è uno specchio concavo. Disegna lo schema del grafico della distanza dell'oggetto, $u$, in funzione della distanza dell'immagine, $v$. Tutti i punti fisici devono essere indicati sul grafico e occorre fornirne le coordinate.
 
 **Topic:** [[Fluid Mechanics]], [[Geometric Optics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Spring (object)|Spring]], [[Mirror (object)|Mirror]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Spring (object)|Spring]], [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1ylbegeOjDzqLAMwXYv7yr9gk3ZKiUIYR/view)

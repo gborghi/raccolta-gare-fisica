@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="USA 2022 — Quesito 1" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="USA 2022 — Quesito 1" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,topic/wave-optics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -37,14 +37,8 @@ where $I_\text{min}$ is the minimum intensity for any orientation of the polariz
 
 <div class="qlang-split" data-lang="it"></div>
 
-1. Considerate un raggio di luce parzialmente polarizzato, contenente un mix di luce non polarizzata e lineare polarizzata.
-L'intensità del fascio viene analizzata con un polarizzatore lineare.
-In particolare, il Consiglio ha adottato una decisione
-il polarizzatore, il fascio uscente ha l'intensità massima $I_\text{max}$.
-Rottura del polarizzatore con un angolo $30^\circ$
-riduce l'intensità del fascio uscente del 10%. Trova il grado di polarizzazione del raggio,
-$$V \equiv \frac{I_\text{max} - I_\text{min}}{I_\text{max} + I_\text{min}}$$
-dove $I_\text{min}$ è l'intensità minima per qualsiasi orientamento del polarizzatore.
+1. Si consideri un fascio di luce parzialmente polarizzata, che contiene una miscela di luce non polarizzata e luce polarizzata linearmente.
+L'intensità del fascio viene analizzata utilizzando un polarizzatore lineare. Per una particolare orientazione del polarizzatore, il fascio in uscita presenta l'intensità massima $I_\text{max}$. Ruotando il polarizzatore di un angolo $30^\circ$, l'intensità del fascio in uscita diminuisce del 10%. Determinare il grado di polarizzazione del fascio, $$V \equiv \frac{I_\text{max} - I_\text{min}}{I_\text{max} + I_\text{min}}$$, dove $I_\text{min}$ è l'intensità minima per qualsiasi orientazione del polarizzatore.
 
 **Topic:** [[Wave Optics]], [[Oscillations & Waves]]
 **Metodi:** [[Superposition Principle (metodo)|Superposition Principle]], [[Physical Modeling (metodo)|Physical Modeling]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]]
@@ -54,7 +48,7 @@ dove $I_\text{min}$ è l'intensità minima per qualsiasi orientamento del polari
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="USA 2022 — Quesito 2" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/resistor,object/battery"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="USA 2022 — Quesito 2" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/resistor,object/battery,topic/circuits,topic/thermodynamics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -86,16 +80,8 @@ stabilize, and the current through it instead oscillates. Find the period of the
 
 <div class="qlang-split" data-lang="it"></div>
 
-2. Secondo la legge di Newton, un oggetto caldo trasmette calore all'ambiente a un ritmo
-$$P = k(T_o - T_l),$$
-se $T_o$ è la temperatura dell'oggetto, $T_l$ è la temperatura dell'ambiente e $k$ è una costante.
-Considerare un elemento di circuito la cui resistenza $R$ dipende dalla sua temperatura $T$ come mostrato di seguito (non per
-scala), con capacità termico $C = 2$ J/K in laboratorio di temperatura $T_l = 270$ K. Si noti che la curva è
-- di valore multivaluato, che indica l'isteresi: la resistenza assume il valore inferiore quando aumenta da basso
-le temperature, e il valore più elevato quando diminuisce dalle temperature elevate.
-Quando questo componente viene messo in serie con una tensione $V_1 = 50$ V, la sua temperatura si stabilizza a
-$T_1 = 350$ K. Quando viene invece collocato in serie con una tensione $V_2 = 70$ V, la sua temperatura non è
-Stabilizzarsi, e la corrente che attraversa oscilla invece. Trova il periodo di queste oscillazioni.
+2. Secondo la legge di raffreddamento di Newton, un oggetto caldo cede calore all'ambiente a una velocità
+$$P = k(T_o - T_l),$$, dove $T_o$ è la temperatura dell'oggetto, $T_l$ è la temperatura dell'ambiente e $k$ è una costante. Si consideri un elemento di circuito la cui resistenza $R$ dipende dalla sua temperatura $T$ come mostrato di seguito (non in scala), con capacità termica $C = 2$ J/K in un laboratorio a temperatura $T_l = 270$ K. Si noti che la curva è multivaluta, il che indica isteresi: la resistenza assume il valore più basso quando si sale da temperature basse, e il valore più alto quando si scende da temperature alte. Quando questo componente viene collegato in serie con una tensione $V_1 = 50$ V, la sua temperatura si stabilizza a $T_1 = 350$ K. Quando invece viene collegato in serie con una tensione $V_2 = 70$ V, la sua temperatura non si stabilizza e la corrente che lo attraversa oscilla invece. Determinare il periodo di queste oscillazioni.
 
 
 <!--fig:start-->
@@ -111,7 +97,7 @@ Stabilizzarsi, e la corrente che attraversa oscilla invece. Trova il periodo di 
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="USA 2022 — Quesito 3" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="USA 2022 — Quesito 3" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -138,16 +124,13 @@ frequency are the speakers emitting?
 
 <div class="qlang-split" data-lang="it"></div>
 
-3. Due altoparlanti sono a 3,00 metri di distanza.
-Entrambe emettono sinusoidi perfetti, le cui frequenze differiscono per
-0.250 Hz. L'astronauta Fred, che si trova a 40,0 m di distanza nella direzione indicata nel diagramma, deve
-correre a 3,46 m/s per evitare battiti uditivi. La velocità del suono nell'aria è di 343 m/s. Circa che cosa
-la frequenza che i diffusori emettono?
+3. Due altoparlanti sono distanti 3,00 m.
+Entrambi emettono sinusoidi perfette, le cui frequenze differiscono di 0,250 Hz. L'astronauta Fred, che si trova a 40,0 m di distanza nella direzione indicata nel diagramma, deve correre a 3,46 m/s per evitare di sentire le battimenti. La velocità del suono nell'aria è di 343 m/s. A circa quale frequenza stanno emettendo gli altoparlanti?
 
 
 <!--fig:start-->
 ![[_attachments/2022_Theory_TST/2022_Theory_TST_p2_f2.png]]
-* schema dovuto altoparlanti e Fred*
+*schema con due altoparlanti e Fred*
 <!--fig:end-->
 
 **Topic:** [[Oscillations & Waves]]
@@ -158,7 +141,7 @@ la frequenza che i diffusori emettono?
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="USA 2022 — Quesito 4" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/resistor,object/capacitor"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="USA 2022 — Quesito 4" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/resistor,object/capacitor,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -183,9 +166,8 @@ You should assume $R_1 C_1 = R_2 C_2$, and simplify your answer as much as possi
 
 <div class="qlang-split" data-lang="it"></div>
 
-4. La tensione di ingresso è la differenza di tensione tra i punti I e II. Qual è la differenza di tensione
-tra i punti a e b del circuito di seguito come funzione del tempo?
-Dovreste assumere $R_1 C_1 = R_2 C_2$ e semplificare la vostra risposta il più possibile.
+4. La tensione di ingresso è la differenza di tensione tra i punti I e II. Qual è la differenza di tensione?
+tra i punti a e b nel circuito sottostante in funzione del tempo? Dovresti assumere $R_1 C_1 = R_2 C_2$ e semplificare la tua risposta il più possibile.
 
 
 <!--fig:start-->
@@ -201,7 +183,7 @@ Dovreste assumere $R_1 C_1 = R_2 C_2$ e semplificare la vostra risposta il più 
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="USA 2022 — Quesito 5" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/tank-container"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="USA 2022 — Quesito 5" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/tank-container,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -224,35 +206,30 @@ negligible compared to the speed at which water enters the glass.
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Continuity Equation (metodo)|Continuity Equation]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1IOAWfHqE-0RckmydENAPm5PS2qL8KvS_/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-5. Un vetro cilindrico vuoto di superficie trasversale $A$ si trova su un tavolo. Acqua di densità $\rho$ è lentamente
-versato nel vetro da una coppa, a un volume costante per unità di tempo $Q$.
-L'orticello del bicchiere è di $H$ altezza e l'acqua esce dal bicchiere con una velocità trascurabile. Lasciare $t = 0$
-Il momento in cui l'acqua colpisce per la prima volta il fondo del vetro. Trova la forza dell' acqua sul vetro come
-Una funzione del tempo, fino a quando il vetro si esagera. Supponiamo che l'acqua non si scaglia e l'atmosfera
-la pressione è $P_0$. Inoltre, supponiamo che il vetro sia largo, in modo che la velocità con cui il livello dell'acqua aumenta sia
-non è considerato importante rispetto alla velocità con cui l'acqua entra nel vetro.
+5. Un bicchiere cilindrico vuoto con area della sezione trasversale $A$ è appoggiato su un tavolo. L'acqua con densità $\rho$ viene lentamente
+Versato nel bicchiere da un becher, a un volume costante per unità di tempo $Q$. La bocca del becher si trova all'altezza $H$, e l'acqua esce dal becher con una velocità trascurabile. Sia $t = 0$ nel momento in cui l'acqua colpisce per la prima volta il fondo del bicchiere. Determina la forza esercitata dall'acqua sul bicchiere in funzione del tempo, fino a quando il bicchiere non trabocca. Si assuma che l'acqua non schizzi e che la pressione atmosferica sia $P_0$. Inoltre, si assuma che il bicchiere sia largo, cosicché la velocità con cui il livello dell'acqua sale sia trascurabile rispetto alla velocità con cui l'acqua entra nel bicchiere.
 
 
 <!--fig:start-->
 ![[_attachments/2022_Theory_TST/2022_Theory_TST_p3_f4.png]]
-*brocca versus acqua in bicchiere*
+*il bricco versa acqua nel bicchiere*
 <!--fig:end-->
 
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Continuity Equation (metodo)|Continuity Equation]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1IOAWfHqE-0RckmydENAPm5PS2qL8KvS_/view)
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="USA 2022 — Quesito 6" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/cylinder,object/rope-string"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="USA 2022 — Quesito 6" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/cylinder,object/rope-string,topic/newtonian-mechanics,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -267,27 +244,24 @@ of the string.
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Cylinder (object)|Cylinder]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1IOAWfHqE-0RckmydENAPm5PS2qL8KvS_/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-1. Un cilindro circolare senza attrito di raggio $R$ è posizionato con il suo asse orizzontale e un cilindro flessibile e inespandibile
-una corda di massa lineare uniforme $\lambda$ è avvolta intorno a essa. Quando la lunghezza della corda è leggermente
-Se il filo è più lungo di $2\pi R$, una parte della corda si abbassa sotto il cilindro. Ora supponiamo che la corda sia lenta
-ridotto, fino a quando l'intera corda tocca il cilindro. In questo momento, trova la tensione in cima
-della corda.
+1. Un cilindro circolare privo di attrito, di raggio $R$, viene collocato con l'asse orizzontale, e un elemento flessibile e inestensibile
+Un filo a densità lineare di massa uniforme $\lambda$ è avvolto attorno ad esso. Quando la lunghezza del filo è leggermente superiore a $2\pi R$, una parte del filo penderà verso il basso, al di sotto del cilindro. Ora si supponga che il filo venga accorciato lentamente, finché l'intero filo tocchi appena il cilindro. In questo istante, determinare la tensione in cima al filo.
 
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Cylinder (object)|Cylinder]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1IOAWfHqE-0RckmydENAPm5PS2qL8KvS_/view)
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="USA 2022 — Quesito 7" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/rope-string"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="USA 2022 — Quesito 7" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/rope-string,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -304,29 +278,24 @@ but it can be solved with a clever change of variable.)
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Differential Equations (metodo)|Differential Equations]], [[Conservation Laws (metodo)|Conservation Laws]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1IOAWfHqE-0RckmydENAPm5PS2qL8KvS_/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-2. Modellare un gancio da aggancio come massa puntaria $m$ attaccata alla fine di una catena uniforme di densità di massa lineare
-$\lambda$. Inizialmente, la catena è scivolamente avvolta sul terreno. Poi la massa viene lanciata direttamente verso l'alto da
-il terreno, con una velocità iniziale $v_0$. La catena è flessibile, in modo che quando la massa è a un'altezza $y$, un
-La lunghezza $y$ della catena pendolo direttamente sotto di essa, mentre il resto della catena rimane a riposo sulla
-- A terra. Trova l'altezza massima raggiunta dalla massa, supponendo che sia inferiore alla lunghezza della
-- La catena. (Signore: se calcoli direttamente l'accelerazione, troverai un'equazione differenziale intragiuntabile,
-ma può essere risolto con una cambiamento intelligente della variabile.)
+2. Modellare un rampone come una massa puntiforme $m$ fissata all'estremità di una catena uniforme avente densità lineare di massa
+$\lambda$. Inizialmente, la catena è avvolta in modo lasco sul suolo. Poi la massa viene lanciata direttamente verso l'alto dal suolo, con una velocità iniziale $v_0$. La catena è flessibile, cosicché quando la massa si trova a un'altezza $y$, una lunghezza $y$ della catena pende direttamente sotto di essa, mentre il resto della catena rimane fermo sul suolo. Determinare l'altezza massima raggiunta dalla massa, supponendo che tale altezza sia inferiore alla lunghezza della catena. (Suggerimento: se si calcola direttamente l'accelerazione, si otterrà un'equazione differenziale insormontabile, ma è possibile risolverla con un abile cambio di variabile.)
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Differential Equations (metodo)|Differential Equations]], [[Conservation Laws (metodo)|Conservation Laws]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1IOAWfHqE-0RckmydENAPm5PS2qL8KvS_/view)
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="USA 2022 — Quesito 8" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/rod"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="USA 2022 — Quesito 8" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/rod,topic/rigid-body-statics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -352,16 +321,10 @@ relativistic effects. The mass of the sun is $M_\odot = 2.0 \times 10^{30}$ kg, 
 
 <div class="qlang-split" data-lang="it"></div>
 
-3. Una barra uniforme di lunghezza $2R$ è collocata all'interno di una ciotola emisferica fissa e senza attrito di raggio $R$. In
-equilibrio, l'asta fa un angolo $\theta$ con l'orizzontale. Supponiamo che l'asta e la ciotola siano ideali
-La parte superiore della tavola è rigida, ma la parte superiore della tavola e la parte superiore dell'asta sono entrambi leggermente arrotondati, in modo che ci sia un
-direzione normale ben definita nei punti che toccano. Trova un'espressione analitica per $\theta$ e valuta
-- E' in grado di tre cifre significative.
+3. Una sbarra uniforme di lunghezza $2R$ viene collocata all'interno di una coppa emisferica fissa e priva di attrito, di raggio $R$. In
+In condizioni di equilibrio, la sbarra forma un angolo $\theta$ con l'orizzontale. Si supponga che la sbarra e la ciotola siano idealmente rigide, ma che sia il bordo della ciotola sia l'estremità della sbarra siano entrambi leggermente arrotondati, cosicché nei punti di contatto esista una direzione normale ben definita. Si determini un'espressione analitica per $\theta$ e la si valuti con tre cifre significative, in gradi.
 
-Lego Movie
-Le onde gravitazionali sono previste dalla relatività generale, ma possono essere modellate con la fisica newtonica e un
-- Poche ipotesi. In tutto questo problema, assumete la fisica newtoniana classica, e ignorate le speciali
-effetti relativistici. La massa del sole è $M_\odot = 2.0 \times 10^{30}$ kg e la luminosità del sole è $L_\odot = 3.8 \times 10^{26}$ W. In tutte le parti di questo problema, è possibile utilizzare le costanti fondamentali $c$ e $G$ nelle risposte.
+Le onde gravitazionali sono previste dalla relatività generale, ma possono essere modellate con la fisica newtoniana e alcune piccole ipotesi. In tutto questo problema, si assuma la fisica newtoniana classica e si trascurino gli effetti relativistici speciali. La massa del Sole è $M_\odot = 2.0 \times 10^{30}$ kg e la luminosità del Sole è $L_\odot = 3.8 \times 10^{26}$ W. In tutte le parti di questo problema, nelle proprie risposte si possono utilizzare le costanti fondamentali $c$ e $G$.
 
 **Topic:** [[Rigid Body Statics]], [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -371,7 +334,7 @@ effetti relativistici. La massa del sole è $M_\odot = 2.0 \times 10^{30}$ kg e 
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="USA 2022 — Quesito 9" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="USA 2022 — Quesito 9" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,topic/gravitation,topic/special-relativity"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -398,10 +361,11 @@ un corpo in modo tale che la velocità di fuga sia uguale alla velocità della l
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1IOAWfHqE-0RckmydENAPm5PS2qL8KvS_/view)
+**Risposta:** **2GM/c^2** · *risposta dedotta, non ufficiale*
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="USA 2022 — Quesito 10" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/black-hole"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="USA 2022 — Quesito 10" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/black-hole,topic/gravitation,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -438,7 +402,7 @@ radii per le masse 1 e 2. Trova la frequenza orbitale massima possibile $f_\text
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="USA 2022 — Quesito 11" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/black-hole"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="USA 2022 — Quesito 11" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/black-hole,topic/gravitation,topic/astrophysics,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -472,24 +436,16 @@ to the luminosity of the Sun?
 
 <div class="qlang-split" data-lang="it"></div>
 
-3. Vorremmo stimare il tasso di perdita di energia del sistema a causa dell'emissione di
-onde. Nell'elettromagnetismo classico, la forma più semplice di radiazione è la radiazione dipole, che si traduce in
-da una seconda derivata del momento di dipolo elettrico. Tuttavia, per la gravità l'analogio della
-Il momento di dipolo elettrico è il centro di massa, che si muove sempre a velocità costante per quantità di moto
-- La conservazione. La fonte principale di radiazioni gravitazionali è la radiazione quadrupola, che dipende
-su una derivata temporale del momento di inerzia. Tutte le parti di questa parte sono stime approssimative, che
-significa che è possibile eliminare i prefatori numerici come $\pi$.
-(a) La potenza irradiata in onde gravitazionali da un sistema con momento di inerzia $I$ assume la forma di
-$$P = kG^\alpha c^\beta \left(\frac{d^n I}{dt^n}\right)^2$$
-dove $k$ è una costante senza dimensioni. Determina $\alpha$, $\beta$ e $n$.
-b) per due buchi neri che orbitano in maniera circolare l'uno intorno all'altro nel piano $xy$, con centro di massa all'origine,
-trovare il momento di inerzia $I_y(t)$ sull'asse $y$ in termini di $M_1$, $M_2$, $R$ e della frequenza angolare
-$\omega$, che definisce l'origine del tempo in modo che $I_y(0) = 0$.
-(c) Estimare approssimativamente la potenza media irradiata in un periodo orbitale. La tua risposta finale dovrebbe essere:
-un prodotto delle potenze di $M_1$, $M_2$, $M$, $R$ e delle costanti fondamentali.
-d) La potenza massima irradiata si verifica quando $R = R_\text{min}$. Calcolare approssimativamente la potenza massima in
-il caso $M_1 = M_2$ in termini di costanti fondamentali. Qual è l'ordine di grandezza del suo rapporto
-alla luminosità del Sole?
+3. Vorremmo stimare la velocità con cui il sistema perde energia a causa dell'emissione di gravitazionali
+onde. Nell'elettromagnetismo classico, la forma più semplice di radiazione è la radiazione dipolare, che deriva dalla seconda derivata temporale del momento di dipolo elettrico. Tuttavia, in gravitazione, l'analogo del momento di dipolo elettrico è il centro di massa, il quale, per la conservazione della quantità di moto, si muove sempre a velocità costante. Pertanto, la fonte principale di radiazione gravitazionale è la radiazione quadrupolare, che dipende da una derivata temporale del momento d'inerzia. Tutte le sottoparti di questa parte sono stime approssimative, il che significa che si possono omettere i prefattori numerici come $\pi$.
+(a) La potenza irradiata sotto forma di onde gravitazionali da un sistema con momento d'inerzia $I$ assume la forma
+$$P = kG^\alpha c^\beta \left(\frac{d^n I}{dt^n}\right)^2$$, dove $k$ è una costante adimensionale. Determinare $\alpha$, $\beta$ e $n$.
+(b) Per due buchi neri che orbitano l'uno attorno all'altro in modo circolare nel piano $xy$, con il centro di massa all'origine,
+Trovare il momento d'inerzia $I_y(t)$ rispetto all'asse $y$ in funzione di $M_1$, $M_2$, $R$ e della frequenza angolare $\omega$, definendo l'origine del tempo in modo che $I_y(0) = 0$.
+(c) Stima approssimativamente la potenza media irradiata nell'arco di un periodo orbitale. La tua risposta finale dovrebbe essere
+Un prodotto di potenze di $M_1$, $M_2$, $M$, $R$ e di costanti fondamentali.
+(d) La potenza massima irradiata si verifica quando $R = R_\text{min}$. Stimare approssimativamente la potenza massima in
+Il caso $M_1 = M_2$ in termini di costanti fondamentali. Qual è l'ordine di grandezza del suo rapporto con la luminosità del Sole?
 
 **Topic:** [[Gravitation]], [[Astrophysics]], [[Rotational Dynamics]]
 **Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
@@ -499,7 +455,7 @@ alla luminosità del Sole?
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="USA 2022 — Quesito 12" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/black-hole"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="USA 2022 — Quesito 12" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/black-hole,topic/gravitation,topic/astrophysics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -538,23 +494,13 @@ ii. Estimate the chirp mass $M_c$, giving your answer as a multiple of the solar
 
 <div class="qlang-split" data-lang="it"></div>
 
-4. La perdita di energia dovuta all'emissione di onde gravitazionali provoca che i buchi neri in orbita si spiralizzino verso ciascun
-Altri, che cambiano la frequenza orbitale nel tempo. Supponiamo che l'orbita sia sempre circolare.
-(a) Supponendo che la perdita di energia sia lenta, si trova il tasso di variazione della frequenza orbitale $df/dt$ in termini di
-$f$, $M_1$ e $M_2$. Dovresti trovare che la tua risposta è semplicemente espressa in termini di massa di chirp $M_c$,
-definito come
-$$M_c = \left(\frac{M_1^3 M_2^3}{M_1 + M_2}\right)^{1/5}.$$
-Qui si prevede che si conservino i prefatori numerici. In particolare, secondo la relatività generale,
-il prefatore numerico corretto della parte 3 ((c) è 32/5.
+4. La perdita di energia dovuta all'emissione di onde gravitazionali fa sì che i buchi neri in orbita spiralingo l'uno verso l'altro
+altro, facendo variare la frequenza orbitale nel tempo. Si assuma che l'orbita sia sempre approssimativamente circolare.
+(a) Ipotizzando che la perdita di energia sia lenta, determina la velocità di variazione della frequenza orbitale $df/dt$ in termini di
+$f$, $M_1$ e $M_2$. Dovresti scoprire che la tua risposta si esprime semplicemente in termini della “massa chirp” $M_c$, definita come $$M_c = \left(\frac{M_1^3 M_2^3}{M_1 + M_2}\right)^{1/5}.$$. Qui ci si aspetta che tu mantenga i prefattori numerici. In particolare, secondo la relatività generale, il prefattore numerico corretto per la parte 3(c) è 32/5.
 - **B.** Qual è la frequenza $f_g$ delle onde gravitazionali emesse quando la frequenza orbitale è $f$?
-I rilevatori LIGO di Hanford, Washington e Livingston, Louisiana hanno osservato un buco nero binario.
-avvenimento di fusione il 14 settembre 2015. I loro dati sono riportati nei grafici con H1 e L1. Utilizzare
-dati H1 lisci (ombrelli) per rispondere alle domande di seguito. Non si prevede alcuna analisi dettagliata dei dati.
-Grafico scaricato dal LIGO Open Science Center, gestito dall'Istituto di Tecnologia della California e dal Massachusetts Institute of Technology
-E sostenuto dall'U. S. Fondazione Nazionale della Scienza: losc.ligo.org
-i. Calcolare la frequenza massima di onde gravitazionali e quindi calcolare la massa totale $M$,
-la risposta è un multiple della massa solare $M_\odot$.
-ii. Estima la massa chirp $M_c$, dando la risposta come un multiple della massa solare $M_\odot$.
+- **C.** I rilevatori LIGO di Hanford, Washington, e di Livingston, Louisiana, hanno osservato un sistema binario di buchi neri
+Evento di fusione il 14 settembre 2015. I loro dati sono mostrati nei grafici contrassegnati con H1 e L1. Utilizzare i dati H1 smussati (ombreggiati) per rispondere alle domande seguenti. Non è richiesta un'analisi dettagliata dei dati. Grafico scaricato dal LIGO Open Science Center, gestito dal California Institute of Technology e dal Massachusetts Institute of Technology e sostenuto dalla U.S. National Science Foundation: losc.ligo.org i. Stimare la frequenza massima delle onde gravitazionali e, di conseguenza, stimare la massa totale $M$, fornendo la risposta come multiplo della massa solare $M_\odot$. ii. Stimare la massa chirp $M_c$, fornendo la risposta come multiplo della massa solare $M_\odot$.
 
 
 <!--fig:start-->

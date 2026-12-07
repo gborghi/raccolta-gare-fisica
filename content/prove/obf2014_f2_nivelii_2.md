@@ -10,6 +10,16 @@ pdf: gare di altri paesi/Brasile/OBF214_Provas_2a_Fase/OBF2014_F2_NivelII.pdf
 generator: llm-retranscribed
 tags:
   - kg/prova
+  - topic/elasticity-e-materials
+  - topic/order-of-magnitude-estimation
+  - topic/wave-optics
+  - topic/oscillations-e-waves
+  - topic/newtonian-mechanics
+  - topic/conservation-of-energy
+  - topic/thermodynamics
+  - topic/kinetic-theory
+  - topic/gravitation
+  - topic/geometric-optics
 title: OBF 2014 · Fase 2 · Livello II
 ---
 

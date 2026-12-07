@@ -133,21 +133,23 @@ dove $T$ è la temperatura della superficie, $T_0$ la temperatura dell'ambiente 
 
 <div class="qlang-split" data-lang="en"></div>
 
-## Task 3 - Radiative heating (8 pts)
+## Question 3 — Radiative Heating (8 points)
 
-*The following task may be time consuming, plan your work accordingly.*
+*The following task may be time consuming; plan your work accordingly.*
 
-When light hits an object, some of it is absorbed. At moderate temperature differences between the object and the environment, we can model heat dissipation into the surroundings with the heat transfer coefficient $h$, in the form
+The following activity might take a lot of time, so plan your work well.
+
+When light strikes an object, part of it is absorbed. For small temperature differences between the object and the surroundings, we can model the dissipation of heat into the surroundings using the heat transfer coefficient $h$, in the following form:
 
 $$\frac{P}{A} = h(T - T_0)$$
 
-where $T$ is the temperature of the surface, $T_0$ the temperature of the surroundings, and $P/A$ denotes the power lost to the environment due to dissipation, per unit area.
+where $T$ is the surface temperature, $T_0$ is the ambient temperature, and $P/A$ denotes the power dissipated into the environment, per unit area.
 
-(a) Determine the heat transfer coefficient $h$ and the thermal conductivity $\lambda$ for the black plastic, and perform error analysis. Assume the material absorbs all received light and the incandescent light bulb emits all power in the form of electromagnetic radiation.
+*When light hits an object, some of it is absorbed. At moderate temperature differences between the object and the environment, we can model heat dissipation into the surroundings with the heat transfer coefficient $h$, in the form $P/A = h(T - T_0)$, where $T$ is the temperature of the surface, $T_0$ the temperature of the surroundings, and $P/A$ denotes the power lost to the environment due to dissipation, per unit area.*
 
-(b) Estimate the albedo (the fraction of the irradiance that is reflected instead of absorbed) of the white plastic and perform error analysis.
+(a) Determine the heat transfer coefficient $h$ and the thermal conductivity $\lambda$ for the black plastic, and perform an error analysis. Assume that the material absorbs all of the light received and that the incandescent lamp emits all of its power as electromagnetic radiation.
 
-Useful relations: An area of a segment of a sphere with radius $r$ between polar angles $\theta_1$ and $\theta_2$ with $0 \le \theta_1 \le \theta_2 \le \pi$ is $\Delta A = 2\pi r^2(\cos\theta_1 - \cos\theta_2)$.
+*(a) Determine the heat transfer coefficient $h$ and the thermal conductivity $\lambda$ for the black plastic, and perform error analysis. Assume the material absorbs all received light and the incandescent light bulb emits all power in the form of electromagnetic radiation.
 
 **Topic:** [[Thermodynamics]], [[Electromagnetism]], [[Newtonian Mechanics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]], [[Physical Modeling (metodo)|Physical Modeling]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]

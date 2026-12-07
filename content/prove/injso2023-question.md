@@ -49,6 +49,7 @@ Una delle principali sfide nella creazione di "Dolly", il primo organismo/animal
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1HIntvjlapwvC-2ATuOuVJVRzveZBfP9l/view)
+**Risposta:** **b**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1k-8LUpjTfcgmSm9rDcGpMPuXLhhtWmGW/view)
 
 
@@ -89,6 +90,7 @@ Quale di questi fenomeni non è ancora stato osservato nei scimpanzé selvatici?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1HIntvjlapwvC-2ATuOuVJVRzveZBfP9l/view)
+**Risposta:** **b**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1k-8LUpjTfcgmSm9rDcGpMPuXLhhtWmGW/view)
 
 
@@ -143,6 +145,7 @@ Sulla base dei modelli di crescita mostrati dopo 24 ore, scegliere la scelta cor
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1HIntvjlapwvC-2ATuOuVJVRzveZBfP9l/view)
+**Risposta:** **b**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1k-8LUpjTfcgmSm9rDcGpMPuXLhhtWmGW/view)
 
 
@@ -201,6 +204,7 @@ Ora, considerate la seguente dimostrazione immaginaria di una croce. Quali dei s
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1HIntvjlapwvC-2ATuOuVJVRzveZBfP9l/view)
+**Risposta:** **a**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1k-8LUpjTfcgmSm9rDcGpMPuXLhhtWmGW/view)
 
 
@@ -255,6 +259,7 @@ Secondo i risultati, quale di questi è vero?
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1HIntvjlapwvC-2ATuOuVJVRzveZBfP9l/view)
+**Risposta:** **b**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1k-8LUpjTfcgmSm9rDcGpMPuXLhhtWmGW/view)
 
 
@@ -311,6 +316,7 @@ I sali X e Y, rispettivamente, sono ...
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1HIntvjlapwvC-2ATuOuVJVRzveZBfP9l/view)
+**Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1k-8LUpjTfcgmSm9rDcGpMPuXLhhtWmGW/view)
 
 
@@ -355,6 +361,7 @@ I composti $\alpha$, $\beta$ e $\gamma$ sono:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1HIntvjlapwvC-2ATuOuVJVRzveZBfP9l/view)
+**Risposta:** **b**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1k-8LUpjTfcgmSm9rDcGpMPuXLhhtWmGW/view)
 
 
@@ -411,6 +418,7 @@ Di quanto sopra, la/le affermazioni vere sono/sono:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1HIntvjlapwvC-2ATuOuVJVRzveZBfP9l/view)
+**Risposta:** **a**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1k-8LUpjTfcgmSm9rDcGpMPuXLhhtWmGW/view)
 
 
@@ -451,6 +459,7 @@ Trova il numero di mole di gas idrogeno rilasciato quando 39 g di potassio sono 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1HIntvjlapwvC-2ATuOuVJVRzveZBfP9l/view)
+**Risposta:** **a**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1k-8LUpjTfcgmSm9rDcGpMPuXLhhtWmGW/view)
 
 
@@ -491,6 +500,7 @@ Un contenitore chiuso contiene una miscela di 48 g di idrossido di sodio, 52 g d
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1HIntvjlapwvC-2ATuOuVJVRzveZBfP9l/view)
+**Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1k-8LUpjTfcgmSm9rDcGpMPuXLhhtWmGW/view)
 
 
@@ -535,6 +545,7 @@ Se qualcuno osserva la Luna dall'equatore della Terra, ci vogliono quasi 2 minut
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Star (object)|Star]], [[Planet (object)|Planet]], [[Satellite (object)|Satellite]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1HIntvjlapwvC-2ATuOuVJVRzveZBfP9l/view)
+**Risposta:** **d**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1k-8LUpjTfcgmSm9rDcGpMPuXLhhtWmGW/view)
 
 
@@ -585,6 +596,7 @@ Due identiche sfere di ferro di massa 10 g ciascuno si muovono nello spazio a ve
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1HIntvjlapwvC-2ATuOuVJVRzveZBfP9l/view)
+**Risposta:** **a**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1k-8LUpjTfcgmSm9rDcGpMPuXLhhtWmGW/view)
 
 
@@ -625,6 +637,7 @@ Una vettura X inizia a muoversi con velocità iniziale $u$ e accelerazione $a$. 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1HIntvjlapwvC-2ATuOuVJVRzveZBfP9l/view)
+**Risposta:** **b**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1k-8LUpjTfcgmSm9rDcGpMPuXLhhtWmGW/view)
 
 
@@ -665,6 +678,7 @@ Una lente sottile e convexa forma una vera immagine di un oggetto su uno schermo
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1HIntvjlapwvC-2ATuOuVJVRzveZBfP9l/view)
+**Risposta:** **d**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1k-8LUpjTfcgmSm9rDcGpMPuXLhhtWmGW/view)
 
 
@@ -709,6 +723,7 @@ Al consumo di una certa dieta prescritta, si prevede che la temperatura corporea
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1HIntvjlapwvC-2ATuOuVJVRzveZBfP9l/view)
+**Risposta:** **a**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1k-8LUpjTfcgmSm9rDcGpMPuXLhhtWmGW/view)
 
 
@@ -767,6 +782,7 @@ Considerate le due piramidi mostrate di seguito e dalle opzioni, identificate co
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1HIntvjlapwvC-2ATuOuVJVRzveZBfP9l/view)
+**Risposta:** **c, d**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1k-8LUpjTfcgmSm9rDcGpMPuXLhhtWmGW/view)
 
 
@@ -810,25 +826,19 @@ Choose the correct option(s) that describe(s) the condition for each annotated p
 
 <div class="qlang-split" data-lang="it"></div>
 
-In laboratorio, i batteri vengono coltivati in un mezzo nutriente liquido. Si riproducono asexualmente attraverso cicli successivi di fissione binaria. Quando tali popolazioni vengono coltivate in un flacone, i batteri mostrano un modello di crescita prevedibile noto come curva di crescita. Il grafico seguente rappresenta una curva di crescita tipica con le diverse fasi di crescita, come indicato.
+In laboratorio, i batteri vengono coltivati in un terreno nutritivo liquido. Si riproducono asessualmente attraverso successivi cicli di scissione binaria. Quando tali popolazioni vengono coltivate in una provetta, i batteri mostrano un andamento di crescita prevedibile, noto come curva di crescita. Il grafico seguente rappresenta una tipica curva di crescita di questo tipo, con le diverse fasi di crescita, come indicato.
 
-Scegliere le opzioni corrette che descrivono la condizione di ogni punto annotato sul grafico:
+Scegli l'opzione o le opzioni corrette che descrivono la condizione per ciascun punto annotato sul grafico:
 
-- la concentrazione di sostanze nutritive più bassa, il tasso di crescita più elevato
-- numero più elevato di cellule batteriche, concentrazione più bassa di sostanze nutritive
-- numero minimo di cellule batteriche che dividono, tasso di crescita lento
-- tasso di crescita più elevato, sottoprodotti tossici meno elevati
-(v) Concentrazione di sostanze nutritive più elevata, numero di cellule batteriche più elevato
-- concentrazione più elevata di sostanze nutritive, basso numero di cellule batteriche
-- la concentrazione più elevata di sottoprodotti tossici, il minor numero di cellule batteriche che si dividono
+(i) Concentrazione di nutrienti più bassa, tasso di crescita più alto (ii) Numero più elevato di cellule batteriche, concentrazione di nutrienti più bassa (iii) Numero più basso di cellule batteriche in divisione, tasso di crescita lento (iv) Tasso di crescita più alto, sottoprodotti tossici minori (v) Concentrazione di nutrienti più alta, numero più elevato di cellule batteriche (vi) Concentrazione di nutrienti più alta, numero basso di cellule batteriche (vii) Concentrazione più alta di sottoprodotti tossici, numero minimo di cellule batteriche in divisione
 
-- a) p-  vii) q-  iv) r-  ii) s-  iii)
-- b) p-(vi) q-(i) r-(vii) s-(iii)
-- c) p-(vi) q-(iv) r-(ii) s-(vii)
-- d) p-  vi) q-  ii) r-  iii) s-  vii)
+- (a) p-(vii) q-(iv) r-(ii) s-(iii)
+- (b) p-(vi) q-(i) r-(vii) s-(iii)
+- (c) p-(vi) q-(iv) r-(ii) s-(vii)
+- (d) p-(vi) q-(ii) r-(iii) s-(vii)
 
 <!--fig:start-->
-**Quesito 17**
+**Domanda 17**
 ![[INJSO2023-Question_p8_f5.png]]
 <!--fig:end-->
 
@@ -837,6 +847,7 @@ Scegliere le opzioni corrette che descrivono la condizione di ogni punto annotat
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1HIntvjlapwvC-2ATuOuVJVRzveZBfP9l/view)
+**Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1k-8LUpjTfcgmSm9rDcGpMPuXLhhtWmGW/view)
 
 
@@ -877,6 +888,7 @@ Nelle regioni temperate, le piante boschive sono in condizioni di dorme per adat
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1HIntvjlapwvC-2ATuOuVJVRzveZBfP9l/view)
+**Risposta:** **a, b**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1k-8LUpjTfcgmSm9rDcGpMPuXLhhtWmGW/view)
 
 
@@ -941,6 +953,7 @@ La tabella seguente fornisce informazioni sugli isotopi stabili di tre elementi 
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1HIntvjlapwvC-2ATuOuVJVRzveZBfP9l/view)
+**Risposta:** **d**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1k-8LUpjTfcgmSm9rDcGpMPuXLhhtWmGW/view)
 
 
@@ -981,6 +994,7 @@ Con una soluzione di I$^-_{(aq)}$, il cloro (Cl$_2$) reagisce con maggiore forza
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1HIntvjlapwvC-2ATuOuVJVRzveZBfP9l/view)
+**Risposta:** **a, c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1k-8LUpjTfcgmSm9rDcGpMPuXLhhtWmGW/view)
 
 
@@ -1021,6 +1035,7 @@ Un membro dell'alkene serie X ha una massa molecolare di 28 amu. Una piccola qua
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1HIntvjlapwvC-2ATuOuVJVRzveZBfP9l/view)
+**Risposta:** **b, d**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1k-8LUpjTfcgmSm9rDcGpMPuXLhhtWmGW/view)
 
 
@@ -1061,6 +1076,7 @@ Un impulso sonoro viene generato al centro di una stanza di sezione trasversale 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1HIntvjlapwvC-2ATuOuVJVRzveZBfP9l/view)
+**Risposta:** **a, b, d**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1k-8LUpjTfcgmSm9rDcGpMPuXLhhtWmGW/view)
 
 
@@ -1111,6 +1127,7 @@ La figura mostra un elettrone proiettato da O, con velocità $v$ lungo l'asse X 
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1HIntvjlapwvC-2ATuOuVJVRzveZBfP9l/view)
+**Risposta:** **a, b, c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1k-8LUpjTfcgmSm9rDcGpMPuXLhhtWmGW/view)
 
 
@@ -1151,6 +1168,7 @@ Prajakta sta guidando la sua bici su una strada piatta. Applica il freno e il ci
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Wheel (object)|Wheel]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1HIntvjlapwvC-2ATuOuVJVRzveZBfP9l/view)
+**Risposta:** **b, d**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1k-8LUpjTfcgmSm9rDcGpMPuXLhhtWmGW/view)
 
 
@@ -1480,45 +1498,37 @@ vi. Isolate the bacteria with the desired recombinant plasmid
 
 <div class="qlang-split" data-lang="it"></div>
 
-[8] Un plasmido è un DNA extracromosomico presente nei batteri, che li conferisce una funzione aggiuntiva, ad esempio quelle conferite dai geni di resistenza agli antibiotici. Nella tecnologia del DNA ricombinante, un gene straniero di interesse viene generalmente inserito in un sito presente all'interno del gene di resistenza agli antibiotici. Questo aiuta a controllare le cellule batteriche che contengono il plasmido ricombinante progettato.
+[8] Un plasmide è un DNA extracromosomico presente nei batteri, che conferisce loro una funzione aggiuntiva, ad esempio quella derivante dai geni di resistenza agli antibiotici. Nella tecnologia del DNA ricombinante, un gene estraneo di interesse viene di solito inserito in un sito presente all'interno del gene di resistenza agli antibiotici. Ciò aiuta a selezionare le cellule batteriche che contengono il plasmide ricombinante modificato.
 
 <!--fig:start-->
-**Quesito 28**
+**Domanda 28**
 ![[INJSO2023-Question_p14_f8.png]]
 <!--fig:end-->
 
-In un esperimento, viene utilizzato il plasmido pBR322, che ha sia i geni di resistenza alla tetracciclina (tet) che all'ampicillina (amp). Un gene straniero viene inserito in questo plasmide in un sito presente all'interno del gene di resistenza alle tetraccicline.
+In un esperimento si utilizza il plasmide pBR322, che possiede sia il gene di resistenza alla tetraciclina (tet) sia il gene di resistenza all'ampicillina (amp). Un gene estraneo viene inserito in questo plasmide in un sito presente all'interno del gene di resistenza alla tetraciclina.
 
 <!--fig:start-->
 **Quesito 28**
 ![[INJSO2023-Question_p14_f9.png]]
 <!--fig:end-->
 
-(a) Le colture batteriche con questi plasmi ricombinanti sono state coltivate su piastre di supporto solide contenenti ciascuna una combinazione diversa di antibiotici. Sulla base delle osservazioni successive al periodo di crescita, indicare quale delle seguenti affermazioni sarebbe vera/falsa
+(a) Colture batteriche contenenti questi plasmidi ricombinanti sono state coltivate su piastre di terreno solido, ciascuna delle quali contenente una diversa combinazione di antibiotici. Sulla base delle osservazioni effettuate dopo il periodo di crescita, indicare quali delle seguenti affermazioni sarebbero vere o false–
 
-i. Le cellule batteriche con plasmido ricombinante crescono su supporti contenenti sia ampicillina che tetraciclina.
-ii. Le cellule batteriche con plasmide ricombinante crescono su supporti contenenti solo ampicillina.
-iii. Le cellule batteriche che perdono il plasmide crescono su supporti contenenti solo tetraciclina.
-iv. Le cellule batteriche con plasmi recombinanti cresceranno su supporti contenenti solo tetraciclina.
+i. Le cellule batteriche che possiedono un plasmide ricombinante crescono su terreni contenenti sia ampicillina che tetraciclina. ii. Le cellule batteriche che possiedono un plasmide ricombinante crescono su terreni contenenti solo ampicillina. iii. Le cellule batteriche che perdono il plasmide crescono su terreni contenenti solo tetraciclina. iv. Le cellule batteriche che possiedono plasmidi ricombinanti cresceranno su terreni contenenti solo tetraciclina.
 
-b) La crescita della coltura batterica su supporti contenenti ampicillina non sarebbe stata osservata in quale dei seguenti casi dello stesso esperimento
+(b) In quale dei seguenti casi dello stesso esperimento non si osserverebbe la crescita della coltura batterica su terreni contenenti ampicillina–
 
-- (a) Ricombinazione di successo in cui il DNA viene inserito al luogo previsto.
-- (b) Una ricombinazione fallita in cui il DNA viene inserito al di fuori di entrambi i geni di resistenza agli antibiotici.
-- (c) Nessuna ricombinazione.
-- (d) Perdizione completa di plasmido da tutte le cellule.
+- (a) Una ricombinazione riuscita in cui il DNA viene inserito nel locus previsto.
+- (b) Una ricombinazione fallita in cui il DNA viene inserito all'esterno di entrambi i geni di resistenza agli antibiotici.
+- (c) Nessuna ricombinazione in assoluto.
+- (d) Perdita completa del plasmide da tutte le cellule.
 
-c) In base al flusso sequenziale dell'esperimento di cui sopra, inserire i numeri romani corrispondenti per ciascuna delle seguenti affermazioni nei posti corretti del diagramma di seguito, come mostrato dagli esempi della figura.
+(c) Secondo il flusso sequenziale dell'esperimento sopra descritto, inserire i numeri romani corrispondenti per ciascuna delle seguenti affermazioni nei punti corretti nel diagramma sottostante, come mostrato dagli esempi nella figura.
 
-i. Genetici stranieri
-ii. Coltura batterica rivestita su una piastra media contenente anpicilina
-iii. Coltura batterica rivestita su supporti contenenti sia ampicillina che tetraciclina.
-iv. cellule batteriche con pBR322
-v. Purificare il plasmido e tagliare il gene Tet per l'ingegneria genetica
-vi. Isolare i batteri con il plasmido ricombinante desiderato
+i. Gene estraneo ii. Coltura batterica piastrata su piastra di terreno contenente ampicillina iii. Coltura batterica piastrata su terreno contenente sia ampicillina sia tetraciclina iv. Cellule batteriche con pBR322 v. Purificare il plasmide e tagliarlo nel gene Tet per l'ingegneria genetica vi. Isolare i batteri con il plasmide ricombinante desiderato
 
 <!--fig:start-->
-**Quesito 28**
+**Domanda 28**
 ![[INJSO2023-Question_p15_f10.png]]
 <!--fig:end-->
 
@@ -1862,7 +1872,7 @@ The spring balance, along with the cubical block suspended, is now arranged in s
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Spring (object)|Spring]], [[Block (object)|Block]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Spring (object)|Spring]], [[Block (object)|Block]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.20](https://drive.google.com/file/d/1HIntvjlapwvC-2ATuOuVJVRzveZBfP9l/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1k-8LUpjTfcgmSm9rDcGpMPuXLhhtWmGW/view)
 
@@ -1885,7 +1895,7 @@ b) Supponendo che la molla della molla si estenda linearmente con la forza appli
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Spring (object)|Spring]], [[Block (object)|Block]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Spring (object)|Spring]], [[Block (object)|Block]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.20](https://drive.google.com/file/d/1HIntvjlapwvC-2ATuOuVJVRzveZBfP9l/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1k-8LUpjTfcgmSm9rDcGpMPuXLhhtWmGW/view)
 

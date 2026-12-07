@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2017 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/block,object/spring,object/projectile,object/coil,object/rope-string"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2017 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/block,object/spring,object/projectile,object/coil,object/rope-string,topic/newtonian-mechanics,topic/gravitation,topic/electromagnetic-induction,topic/oscillations-e-waves,topic/electrostatics,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -150,278 +150,174 @@ Apellidos: Nombre:
 **Topic:** [[Newtonian Mechanics]], [[Gravitation]], [[Electromagnetic Induction]], [[Oscillations & Waves]], [[Electrostatics]], [[Magnetism]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Wave Equation (metodo)|Wave Equation]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Hooke's Law (metodo)|Hooke's Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Block (object)|Block]], [[Spring (object)|Spring]], [[Projectile (object)|Projectile]], [[Coil (object)|Coil]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Block (object)|Block]], [[Spring (object)|Spring]], [[Projectile (object)|Projectile]], [[Coil (object)|Coil]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1JU2lK1MbiyjQej7ErMsTc-k9pwfXrbK-/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Prova di: PECCI - DINAMICA
-Fase locale della XXVIII Olimpiada spagnola di fisica
-Cordoba, 20 febbraio 2017
+Prova di: GRAVITÀ - DINAMICA, Fase locale della XXVIII Olimpiade spagnola di fisica, Cordova, 20 febbraio 2017
 
-I problemi:
+PROBLEMI:
 
-1.- Una pallottola di massa di 12 g si muove a velocità di 400 m/s verso un blocco di 2 kg,
-attraversando il corpo come mostrato nella figura. El
-Blocco, che inizialmente era a riposo su una
-superficie senza rasatura apprezzabile, è legata a
-una molla la cui costante elastica è di 450 N/m. Si
-il blocco si muove a 5 cm di distanza dopo il
-l'impatto, determinare:
-a) Il lavoro svolto dalla pallottola per spostare il
+1.- Un proiettile di massa 12 g si muove a una velocità di 400 m/s verso un blocco di 2 kg, attraversandolo come mostrato nella figura. Il blocco, inizialmente in quiete su una superficie priva di attrito apprezzabile, è collegato a una molla la cui costante elastica è di 450 N/m. Se il blocco si sposta di 5 cm dopo l'impatto, determinate:
+a) Il lavoro compiuto dal proiettile per spostare il
 blocco.
-b) La velocità con cui la pallottola esce dal blocco.
+b) La velocità con cui il proiettile esce dal blocco.
 
-2.- Si vuole studiare la portata verticale di un proiettile lanciato dalla superficie di
-la Terra. Per questo un proiettile viene lanciato in direzione verticale a tre velocità diverse,
-5000 m/s, 10000 m/s y 12000 m/s.
-a) Considerando che l'accelerazione della gravità varia con l'altezza, calcolare l'altezza
-massimo raggiunto dal proiettile, in ogni caso. (Sprega il ruggine con l'aria)
-b) Ottieni il valore dell'accelerazione della gravità terrestre ad ogni altezza massima
-Calcolato al punto (a) e discute la percentuale di gravità persa rispetto al suo valore
-sulla superficie terrestre.
+2.- Se si vuole studiare la gittata verticale di un proiettile lanciato dalla superficie della Terra. A tal fine, un proiettile viene lanciato in direzione verticale a tre velocità diverse: 5000 m/s, 10000 m/s e 12000 m/s.
+a) Tenendo conto che l'accelerazione di gravità varia con l'altezza, calcoli l'altezza
+Velocità massima raggiunta dal proiettile, in tutti i casi. (Trascurare l'attrito con l'aria)
+b) Ottenga il valore dell'accelerazione di gravità terrestre a ciascuna altezza massima
+Calcolato nella sezione a) e discuta la percentuale di gravità persa rispetto al suo valore sulla superficie terrestre.
 
-Dati: $G = 6{,}67\times10^{-11}\ \text{N·m}^2/\text{kg}^2$; massa terrestre $= 5{,}97\times10^{24}\ \text{kg}$; radio terrestre $= 6370\ \text{km}$
+Dati: $G = 6{,}67\times10^{-11}\ \text{N·m}^2/\text{kg}^2$; massa della Terra $= 5{,}97\times10^{24}\ \text{kg}$; raggio terrestre $= 6370\ \text{km}$
 
-Domande:
+QUESTIONI:
 
-1.- Un bagliotto che parte dal riposo scivola su una pendenza che forma un angolo di $30^\circ$
-con la linea orizzontale in cui il ruggine è sconsiderato. Arrivati alla fine della pendenza
-inizia a scivolare su una superficie orizzontale rugosa.
-a) Esplora tutte le trasformazioni energetiche che si svolgono fino a quando il schizzo non è stato completato.
-- Si ferma.
-b) Determina il coefficiente di rottura della superficie orizzontale sapendo che il schizzo è stato
-si sposta per un spazio 7 volte più grande di quello che si sposta per la pendenza.
+1.- Una slitta che parte da ferma scivola su un piano inclinato che forma un angolo di $30^\circ$ con l'orizzontale, in cui l'attrito è trascurabile. Giunta alla fine del piano inclinato, inizia a scivolare su una superficie orizzontale ruvida.
+a) Spieghi tutte le trasformazioni energetiche che avvengono fino a quando lo slittino si
+detiene.
+b) Determina il coefficiente di attrito della superficie orizzontale sapendo che lo slittino
+Percorre, prima di fermarsi, uno spazio 7 volte maggiore di quello che ha percorso lungo il pendio.
 
-2.- (a) Definire velocità orbitale e velocità di uscita.
-b) Ragionevolmente deduce per un punto situato ad un'altezza "h" della superficie
-La velocità di uscita è maggiore, orbitale o di uscita.
+2.- a) Definisca la velocità orbitale e la velocità di fuga.
+b) Derivi, in modo ragionato, per un punto situato a un'altezza "h" dalla superficie
+Terrestre: quale velocità è maggiore, quella orbitale o quella di fuga?
 
-Nome:
+Cognomi: Nome:
 
-Prova di: elettromagnetismo
-Fase locale della XXVIII Olimpiada spagnola di fisica
-Cordoba, 20 febbraio 2017
+Prova di: ELETTROMAGNETISMO Fase locale della XXVIII Olimpiade spagnola di fisica Cordova, 20 febbraio 2017
 
-Il problema è:
+PROBLEMA:
 
-1.- La spira circolare di radio $R = 10\ \text{cm}$ della figura, che si trova sul piano della carta,
-è immersa in un campo magnetico uniforme $B$ (representato dal simbolo x, che indica
-che tale campo sia perpendicolare al piano del foglio e rivolto verso l'interno). Calcola il
-valore della forza elettromotrice indotta quando:
-a) Il campo $B$ aumenta linealmente con il tempo di
-in modo che $B = 10\cdot t$, dove $t$ (tempo) viene espresso in
-secondo e $B$ su Tesla.
-b) Il campo $B$ è mantenuto costante a 0,1 T e la spira
-si sposta a destra a velocità $v$.
-c) Il campo $B$ è mantenuto costante a 0,1 T e la spira
-gira su un asse che passa attraverso il suo centro e che è
-perpendicolare al campo $B$, con velocità angolare $\omega = \pi$
-RAD/s.
-(d) Come si modificherebbero i risultati dei paragrafi
-Se il raggio di spirale fosse doppio?
+1.- La spira circolare di raggio $R = 10\ \text{cm}$ della figura, che si trova nel piano del foglio, è immersa in un campo magnetico uniforme $B$ (rappresentato dal simbolo x, che indica che tale campo è perpendicolare al piano del foglio e diretto verso l'interno). Calcoli il valore della forza elettromotrice indotta quando:
+a) Il campo $B$ aumenta linearmente con il tempo di
+forma che $B = 10\cdot t$, da cui $t$ (tempo) è espresso in secondi e $B$ in Tesla.
+b) Il campo $B$ rimane costante a 0,1 T e l'espira
+Si sposta verso destra con velocità $v$.
+c) Il campo $B$ rimane costante a 0,1 T e l'espira
+Gira attorno a un asse che passa per il suo centro e è perpendicolare al campo $B$, con velocità angolare $\omega = \pi$ rad/s.
+d) In che modo verrebbero modificati i risultati delle sezioni
+Anteriori, se il raggio della spira fosse il doppio?
 
-Domande:
+QUESTIONI:
 
-1.- Una particella di massa $m$ e carico $+q$ si lascia cadere liberamente su
-un'altra sfera fissa caricata con una carica $+Q$ lungo un cilindro
-La struttura è stata riformata in un modo che non si è visto un'intera struttura. Considerando l'effetto del campo
-gravità (prende il valore di g costante, $g = 9{,}8\ \text{m/s}^2$) e disprezzando
-il ruggine con l'aria all'interno del cilindro, spiega
-e quindi, in modo ragionevole, come sarebbe il movimento della particella.
+1.- Una particella di massa $m$ e carica $+q$ viene lasciata cadere liberamente su un'altra sfera fissa caricata con una carica $+Q$ lungo un cilindro cavo verticale (vedi Figura). Tenendo conto dell'effetto del campo gravitatorio (si assuma g costante, $g = 9{,}8\ \text{m/s}^2$) e trascurando l'attrito con l'aria all'interno del cilindro, spieghi in modo motivato come sarebbe il moto della particella.
 
-2.- Diverse particelle con la stessa velocità $\vec{v}$ penetrano all'interno di una regione
-dove esiste un campo magnetico uniforme e costante simile a quello del problema 1, in modo che
-che il vettore velocità e il campo magnetico $\vec{B}$ sono
-Perpendicolari tra loro (vedi Figura). Tali particelle
-sperimentano tre comportamenti diversi e si separano in
-tre gruppi A, B e C.
-- Le particelle del gruppo A incidono tutte nello stesso punto senza
-deviare.
-- I particelli del gruppo B sono tutti incisivi nello stesso punto.
-Svolti verso l'alto.
-- Le particelle del gruppo C si allontanano verso il basso a diverse distanze nel
-schermo.
-Che dire delle proprietà delle particelle di ciascuno dei gruppi?
+2.- Diverse particelle che possiedono la stessa velocità $\vec{v}$ penetrano all'interno di una regione in cui è presente un campo magnetico uniforme e costante simile a quello del problema 1, in modo che il vettore velocità e il campo magnetico $\vec{B}$ siano perpendicolari tra loro (vedi Figura). Dette particelle presentano tre comportamenti diversi e si separano in tre gruppi A, B e C. - Le particelle del gruppo A impattano tutte nello stesso punto senza deviare. - Le particelle del gruppo B impattano tutte nello stesso punto deviando verso l'alto. - Le particelle del gruppo C deviano verso il basso e impattano sullo schermo a distanze diverse. Cosa si può dire delle proprietà delle particelle di ciascun gruppo?
 
-Nome:
+Cognomi: Nome:
 
-Prova di: MOVEMENTO ONDULATORE
-Fase locale della XXVIII Olimpiada spagnola di fisica
-Cordoba, 20 febbraio 2017
+Prova di: MOTO ONDULATORIO Fase locale della XXVIII Olimpiade spagnola di fisica Córdoba, 20 febbraio 2017
 
-Il problema è:
+PROBLEMA:
 
-1.- Una corda di lunghezza $L = 2\ \text{m}$ oscilla con le sue due estremità fisse in modo con
-due nodi interni. La frequenza di oscillazione è di 100 Hz e l'ampiezza massima è
-de 5 cm. Determina:
-a) L'onda di onde che si
-Si diffonde sulla corda.
-b) La velocità massima del punto in
-centro della corda e punto di posizione
-a $2L/3$ di una delle estremità fisse.
-(c) Qual è il valore della
-frequenza in modo che invece di due
-Se ci fossero tre nodi interni?
+1.- Una corda di lunghezza $L = 2\ \text{m}$ oscilla con entrambe le estremità fisse, in una modalità con due nodi interni. La frequenza di oscillazione è di 100 Hz e l'ampiezza massima è di 5 cm. Determini:
+a) La lunghezza d'onda dell'onda che si
+Si propaga nella corda.
+b) La velocità massima del punto nel
+centro della corda e del punto situato a $2L/3$ da uno degli estremi fissi.
+c) Quale dovrebbe essere il valore della
+Frequenza affinché, invece di due nodi interni, ce ne fossero tre?
 
-Domande:
+QUESTIONI:
 
-1.- Un corpo di massa $m$ è attaccato ad un molo di costante elastica $k$ (vedere figura). Se
-tira orizzontalmente il corpo spostandolo a una distanza $X$ rispetto al suo
-La posizione di equilibrio, e viene lasciata oscillare
-- Libero. In seguito si svolge il
-lo stesso esperimento spostando il corpo
-in questo caso una distanza $2X$. Deduci la
-Relazione esistente tra le velocità
-- In entrambi i casi, il massimo del corpo.
+1.- Un corpo di massa $m$ è collegato a una molla di costante elastica $k$ (vedi figura). Si tira orizzontalmente il corpo, spostandolo di una distanza $X$ rispetto alla sua posizione di equilibrio, e lo si lascia oscillare liberamente. Successivamente, si ripete lo stesso esperimento spostando il corpo, questa volta, di una distanza $2X$. Deduca la relazione che sussiste tra le velocità massime del corpo nei due casi.
 
-2.- Considerare la seguente equazione d'onda: $y(x,t) = A\,\text{sen}(bt - cx)$, in cui $y$
-rappresenta un spostamento in direzione perpendicolare all'asse OX.
-- **A.** Quali sono i coefficienti A, b e c? Quali sono le sue unità?
-- **B.** Che interpretazione avrebbe la funzione di essere "coseno" invece di "sino"? ¿Y
-che il segno all'interno della parentesi fosse + invece di ?
+2.- Si consideri la seguente equazione d'onda: $y(x,t) = A\,\text{sen}(bt - cx)$, in cui $y$ rappresenta uno spostamento in una direzione perpendicolare all'asse OX.
+- **A.** Cosa rappresentano i coefficienti A, b, c? Quali sono le loro unità di misura?
+- **B.** Quale interpretazione si dovrebbe dare se la funzione fosse "coseno" invece di "seno"? E
+che il segno all'interno della parentesi fosse + invece di –?
 
-Nome:
+Cognomi: Nome:
 
 **Topic:** [[Newtonian Mechanics]], [[Gravitation]], [[Electromagnetic Induction]], [[Oscillations & Waves]], [[Electrostatics]], [[Magnetism]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Wave Equation (metodo)|Wave Equation]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Hooke's Law (metodo)|Hooke's Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Block (object)|Block]], [[Spring (object)|Spring]], [[Projectile (object)|Projectile]], [[Coil (object)|Coil]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Block (object)|Block]], [[Spring (object)|Spring]], [[Projectile (object)|Projectile]], [[Coil (object)|Coil]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1JU2lK1MbiyjQej7ErMsTc-k9pwfXrbK-/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-The test shall be carried out in accordance with the following conditions:
-Local phase of the XXVIII Spanish Olympiad in Physics
-Cordoba, 20 February 2017
+Test in: GRAVITY - DYNAMICS, Local Phase of the 28th Spanish Physics Olympiad, Córdoba, 20 February 2017
 
-The problem is:
+PROBLEMS:
 
-1.- A bullet of 12 g mass moves at a speed of 400 m/s towards a block of 2 kg,
-and then the next step is to cross it as shown in the figure. El
-The first of these was the
-surface without appreciable rust, is attached to
-a spring whose elastic constant is 450 N/m. Si
-The block moves a distance of 5 cm behind the
-impact, determine:
-(a) The work done by the bullet to move the
-Block.
-(b) The speed at which the bullet exits the block.
+1.- A bullet with a mass of 12 g moves at a speed of 400 m/s toward a 2 kg block, passing through it as shown in the figure. The block, which was initially at rest on a surface with negligible friction, is attached to a spring with a spring constant of 450 N/m. If the block moves a distance of 5 cm after the impact, determine:
+a) The work done by the bullet to displace the
+block.
+b) The speed at which the bullet exits the block.
 
-2.- The vertical range of a projectile launched from the surface of a
-the Earth. For this purpose a projectile is launched in vertical direction at three different speeds,
-5000 m/s, 10000 m/s y 12000 m/s.
-(a) Considering that the acceleration of gravity varies with height, calculate the height
-maximum range of the projectile, in all cases. (Despite the air rubbing)
-(b) Gives the value of the acceleration of the earth's gravity at each maximum altitude
-calculated in subparagraph (a) and discusses the percentage of weight lost relative to its value
-on the earth's surface.
+2.- We want to study the vertical range of a projectile launched from the Earth's surface. To this end, a projectile is launched vertically at three different speeds: 5000 m/s, 10000 m/s, and 12000 m/s.
+a) Taking into account that the acceleration due to gravity varies with altitude, calculate the altitude.
+The maximum value attained by the projectile, in all cases. (Neglect air friction.)
+b) Obtain the value of the Earth's acceleration due to gravity at each maximum height.
+calculated in subsection a), and discuss the percentage of gravity lost relative to its value at the Earth's surface.
 
-The data are: $G = 6{,}67\times10^{-11}\ \text{N·m}^2/\text{kg}^2$; Earth mass $= 5{,}97\times10^{24}\ \text{kg}$; ground radius $= 6370\ \text{km}$
+Data: $G = 6{,}67\times10^{-11}\ \text{N·m}^2/\text{kg}^2$; mass of the Earth $= 5{,}97\times10^{24}\ \text{kg}$; Earth's radius $= 6370\ \text{km}$
 
-Question: What is the purpose of this report?
+QUESTIONS:
 
-1.- A slide that starts at rest slides over a slope forming an angle of $30^\circ$
-with the horizontal where the friction is despicable. When we get to the end of the slope
-It starts to slide over a rough horizontal surface.
-(a) Explain all the energy transformations that take place until the sleigh is completed.
-It stops.
-(b) Determine the friction coefficient of the horizontal surface, knowing that the slip
-It travels before stopping a space seven times larger than the one it traveled down the slope.
+1.- A sled starting from rest slides down an incline that makes an angle of $30^\circ$ with the horizontal, where friction is negligible. Upon reaching the end of the incline, it begins to slide on a rough horizontal surface.
+a) Explain all the energy transformations that take place until the sled is
+holds.
+b) Determine the coefficient of friction of the horizontal surface, knowing that the sled
+Before coming to a stop, it travels a distance seven times greater than the distance it covered downhill.
 
-2.- (a) Define orbital speed and escape speed.
-(b) Deducts, reasonably, for a point located at a height "h" from the surface
-Earth speed is higher, orbital or escape speed.
+2.- a) Define orbital velocity and escape velocity.
+b) Deduce, with reasoning, for a point located at a height "h" above the surface
+On Earth, which speed is greater—orbital speed or escape velocity?
 
-Family name:
+Surnames: First name:
 
-Test of: electromagnetism
-Local phase of the XXVIII Spanish Olympiad in Physics
-Cordoba, 20 February 2017
+Test in: ELECTROMAGNETISM, Local Phase of the 28th Spanish Physics Olympiad, Córdoba, 20 February 2017
 
-The problem is:
+PROBLEM:
 
-1.- The circular radius $R = 10\ \text{cm}$ of the figure, located on the paper plane,
-is immersed in a uniform magnetic field $B$ (represented by the symbol x, indicating
-The field is perpendicular to the plane of the paper and directed inwards. Calculate the
-the value of the induced electromotive force when:
-(a) The $B$ field increases linearly over time
-form $B = 10\cdot t$, where $t$ (time) is expressed in
-segundos y $B$ en Teslas.
-(b) The field $B$ is kept constant at 0.1 T and the spiral
-It moves to the right at $v$ speed.
-(c) The $B$ field is kept constant at 0.1 T and the spindle
-It spins on an axis that passes through its center and that is
-Perpendicular to the field $B$, with angular velocity $\omega = \pi$
-the following:
-(d) How would the results of the paragraphs be modified?
-Previously on the radio of the spire?
+1.- The circular loop of radius $R = 10\ \text{cm}$ in the figure, which lies in the plane of the paper, is immersed in a uniform magnetic field $B$ (represented by the symbol x, which indicates that this field is perpendicular to the plane of the paper and directed inward). Calculate the value of the induced electromotive force when:
+a) The field $B$ increases linearly with time of
+a form such that $B = 10\cdot t$, where $t$ (time) is expressed in seconds and $B$ in Teslas.
+b) The field $B$ remains constant at 0.1 T, and the loop
+It moves to the right at a speed of $v$.
+c) The field $B$ remains constant at 0.1 T, and the loop
+It rotates about an axis that passes through its center and is perpendicular to the field $B$, at an angular velocity of $\omega = \pi$ rad/s.
+d) How would the results of the sections be modified?
+Anterior ones if the radius of the loop were twice as large?
 
-Question: What is the purpose of this report?
+QUESTIONS:
 
-1.- A particle of mass $m$ and charge $+q$ is dropped freely on the
-Other fixed sphere loaded with a load $+Q$ along a cylinder
-The vertical hole (see Figure). Taking into account the effect of the field
-gravitational (take the constant g value, $g = 9{,}8\ \text{m/s}^2$) and disregarding
-the air friction inside the cylinder, explain
-reasonably what the motion of the particle would be like.
+1.- A particle with mass $m$ and charge $+q$ is released to fall freely onto another fixed sphere carrying a charge $+Q$ along a vertical hollow cylinder (see Figure). Taking into account the effect of the gravitational field (use a constant value of g, $g = 9{,}8\ \text{m/s}^2$) and neglecting air friction inside the cylinder, explain in a reasoned manner what the particle's motion would be like.
 
-2.- Several particles with the same speed $\vec{v}$ penetrate within a region
-where there is a uniform and constant magnetic field similar to that in problem 1, so
-where the velocity vector and magnetic field $\vec{B}$ are
-The two components are perpendicular to each other (see Figure). Such particles
-They experience three different behaviors and they separate into
-three groups A, B and C.
-- Group A particles all impact at the same point without
-I'm going to get out of the way.
-- Group B particles all hit the same spot
-It's just drifting upwards.
-- Group C particles are deflected downwards at different distances in the
-screen.
-What can be said about the properties of the particles of each of the groups?
+2.- Several particles having the same velocity $\vec{v}$ enter a region where a uniform and constant magnetic field similar to that in Problem 1 exists, such that the velocity vector and the magnetic field $\vec{B}$ are perpendicular to each other (see Figure). These particles exhibit three different behaviors and are separated into three groups, A, B, and C. - All the particles in group A strike the same point without deflecting. - All the particles in group B strike the same point while deflecting upward. - The particles in group C deflect downward and strike the screen at different distances. What can be said about the properties of the particles in each group?
 
-Family name:
+Surnames: First name:
 
-Test of: Wave movement
-Local phase of the XXVIII Spanish Olympiad in Physics
-Cordoba, 20 February 2017
+Test on: WAVE MOTION Local Phase of the 28th Spanish Physics Olympiad Córdoba, 20 February 2017
 
-The problem is:
+PROBLEM:
 
-1.- A length string $L = 2\ \text{m}$ oscillates with its two fixed ends in a mode with
-two internal nodes. The frequency of oscillation is 100 Hz and the maximum amplitude is
-de 5 cm. Determine:
-(a) The wavelength of the wave that is
-It's spreading on the rope.
-(b) The maximum speed of the point at the
-centre of the rope and the point of position
-a $2L/3$ of one of the fixed ends.
-(c) What should be the value of the
-frequency so that instead of two
-If there were three internal nodes?
+1.- A string of length $L = 2\ \text{m}$ oscillates with both ends fixed, in a mode having two internal nodes. The oscillation frequency is 100 Hz, and the maximum amplitude is 5 cm. Determine:
+a) The wavelength of the wave that is
+It propagates in the string.
+b) The maximum speed of the point at the
+Center of the chord and of the point located at $2L/3$ from one of the fixed ends.
+c) What should the value of the
+Frequency so that there would be three internal nodes instead of two?
 
-Question: What is the purpose of this report?
+QUESTIONS:
 
-1.- A mass body $m$ is attached to a constant elastic dock $k$ (see figure). Se
-pull horizontally from the body, displacing the body a distance $X$ from its
-position of equilibrium, and it is left to oscillate
-freely. The following is the
-The same experiment by displacing the body
-This time a distance $2X$. Subtract the
-The relationship between the speeds
-body maxima in both cases.
+1.- A body of mass $m$ is attached to a spring with spring constant $k$ (see figure). The body is pulled horizontally, displacing it by a distance $X$ from its equilibrium position, and then is allowed to oscillate freely. Next, the same experiment is carried out, this time displacing the body by a distance $2X$. Derive the relationship between the maximum speeds of the body in the two cases.
 
-2.- Consider the following wave equation: $y(x,t) = A\,\text{sen}(bt - cx)$, where $y$
-The value of the vehicle shall be the value of the vehicle's weight.
-- **A.** What are the coefficients A, b, c? What are your units?
-- **B.** What interpretation would the function have of being "cosene" instead of "sine"? ¿Y
-That the sign inside the parenthesis was + instead of ?
+2.- Consider the following wave equation: $y(x,t) = A\,\text{sen}(bt - cx)$, where $y$ represents a displacement in a direction perpendicular to the OX axis.
+- **A.** What do the coefficients A, b, and c represent? What are their units?
+- **B.** What interpretation would there be if the function were "cosine" instead of "sine"? And
+That the sign inside the parentheses was + instead of –?
 
-Family name:
+Surnames: First name:
 
 **Topic:** [[Newtonian Mechanics]], [[Gravitation]], [[Electromagnetic Induction]], [[Oscillations & Waves]], [[Electrostatics]], [[Magnetism]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Wave Equation (metodo)|Wave Equation]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Hooke's Law (metodo)|Hooke's Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Block (object)|Block]], [[Spring (object)|Spring]], [[Projectile (object)|Projectile]], [[Coil (object)|Coil]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Block (object)|Block]], [[Spring (object)|Spring]], [[Projectile (object)|Projectile]], [[Coil (object)|Coil]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1JU2lK1MbiyjQej7ErMsTc-k9pwfXrbK-/view)

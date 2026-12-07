@@ -147,78 +147,55 @@ Italiano (Italy)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Experiment
-A1-1
-Italian (Italy)
-Part A. Planet's Properties
-A.1 (2.0 points)
+Experiment A1-1 Italian (Italy) Part A. The Properties of the Planet
+A.1 (2.0 pts)
 
 $g=$
 
 $\Delta g=$
 
-Experiment
-A1-2
-Italian (Italy)
-A.1 (continued)
-A.2 (0.5 point)
+Experiment A1-2 Italian (Italy)
+A.1 (cont.)
+A.2 (0.5 pt)
 
 $R=$
 
-Experiment
-A1-3
-Italian (Italy)
-A.3 (0.5 point)
+Experiment A1-3 Italian (Italy)
+A.3 (0.5 pt)
 
 $M=$
 
 $\Delta M=$
 
-Check the effect that has the greatest influence on the accuracy of $M$.
-Air resistance acting on the sphere.
-Coriolis force $F_C = 2m\vec{v}\times\vec{\omega}$ acting on the sphere, where $m$, $\vec{v}$, and $\vec{\omega}$ denote respectively the mass and velocity of the ball and the angular velocity of the planet.
-Higher-order corrections to gravity from general relativity, whose relative strength is on the order of the angle by which a photon is deflected due to the planet's gravitational attraction.
-Centrifugal force acting on the sphere.
-Variations in $g$ due to changing distance from Earth during the fall.
+Check the effect that has the greatest influence on the accuracy of $M$. Air resistance acting on the sphere. Coriolis force $F_C = 2m\vec{v}\times\vec{\omega}$ acting on the sphere, with $m$, $\vec{v}$, and $\vec{\omega}$ denoting respectively the mass and the velocity of the ball and the angular velocity of the planet. Higher-order corrections to gravity from general relativity, whose relative magnitude is on the order of the angle by which a photon is deflected due to the planet's gravitational attraction. Centrifugal force acting on the sphere. Variations in $g$ due to the distance from Earth changing during the fall.
 
-Experiment
-A1-4
-Italian (Italy)
-Part B. Atmospheric Properties
-B.1 (2.0 points)
+Experiment A1-4 Italiano (Italy) Part B. Atmospheric Properties
+B.1 (2.0 pts)
 
 $u=$
 
 $\Delta u=$
 
-Experiment
-A1-5
-Italian (Italy)
-B.1 (continued)
+Experiment A1-5 Italian (Italy)
+B.1 (cont.)
 
-Experiment
-A1-6
-Italian (Italy)
-B.2 (1.0 point)
+Experiment A1-6 Italian (Italy)
+B.2 (1.0 pt)
 
 $\rho_{a0} =$
 
 $\Delta\rho_{a0} =$
 
-Experiment
-A1-7
-Italian (Italy)
-B.3 (3.0 points)
+Experiment A1-7 Italian (Italy)
+B.3 (3.0 pts)
 
 $H_0 =$
 
 $\Delta H_0 =$
 
-Experiment
-A1-8
-Italian (Italy)
-B.3 (continued)
-B.4 (0.5 point)
+Experiment A1-8 Italian (Italy)
+B.3 (cont.)
+B.4 (0.5 pt)
 
 $\mu=$
 
@@ -228,43 +205,29 @@ $p_0 =$
 
 $\Delta p_0 =$
 
-Experiment
-A1-9
-Italian (Italy)
-Part C. Length of a Day
-C.1 (2.5 points)
+Experiment A1-9 Italiano (Italy) Part C. The Duration of a Day
+C.1 (2.5 pt)
 
 $T_p=$
 
 $\Delta T_p=$
 
-Experiment
-A1-10
-Italian (Italy)
-C.1 (continued)
+Experiment A1-10 Italian (Italy)
+C.1 (cont.)
 
-Experiment
-A1-11
-Italian (Italy)
-Additional millimeter paper
+Experiment A1-11 Italian (Italy) Additional Graph Paper
 
-Experiment
-A1-12
-Italian (Italy)
-Additional millimeter paper
+Experiment A1-12 Italian (Italy) Additional graph paper
 
-Experiment
-A1-13
-Italian (Italy)
-Additional millimeter paper
+Experiment A1-13 Italian (Italy) Additional graph paper
 
-Experiment
-A1-14
-Italian (Italy)
-Additional millimeter paper
+Experiment A1-14 Italian (Italy) Additional graph paper
 
-Experiment
-A1-15
-Italian (Italy)
+Experiment A1-15 Italian (Italy)
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1KXuT6bDQq8jiG9IX-LCpWdWEAMX1ndDS/view)
+**Topic:** [[Newtonian Mechanics]], [[Gravitation]], [[Thermodynamics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]], [[Graph Linearization (metodo)|Graph Linearization]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Error Propagation (competenza)|Error Propagation]], [[Graph Linearization (competenza)|Graph Linearization]]
+**Objects:** [[Planet (object)|Planet]], [[Sphere (object)|Sphere]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/12-1W1hulZBOU-hEF9YDSnPGxI01xYP7f/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1KXuT6bDQq8jiG9IX-LCpWdWEAMX1ndDS/view)

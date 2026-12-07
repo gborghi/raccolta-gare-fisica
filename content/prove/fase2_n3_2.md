@@ -10,6 +10,14 @@ pdf: gare di altri paesi/Brasile/OBF2025_Provas/fase2_n3.pdf
 cluster: Fisica Moderna
 n_problemi: '8'
 tags:
+  - topic/conservation-of-energy
+  - topic/oscillations-e-waves
+  - topic/newtonian-mechanics
+  - topic/circuits
+  - topic/thermodynamics
+  - topic/geometric-optics
+  - topic/magnetism
+  - topic/rigid-body-statics
   - kg/prova
   - anno/2025
   - paese/Brasile

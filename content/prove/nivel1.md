@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Brasile 2006 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Brasile 2006 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -39,15 +39,27 @@ percorrer em um deslocamento em linha reta de P para C?
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quesito 1. Gli studenti stanno lavorando a un progetto con un robot mobile la cui posizione viene determinata tramite segnali ricevuti da tre stazioni fisse, A, B e C, posizionate in punti noti sul pavimento piatto e privo di ostacoli di un palazzetto sportivo, le cui posizioni sono indicate nel diagramma riportato sotto. Gli studenti controllano il robot da una stanza adiacente dalla quale non possono vederlo, pertanto devono prendere le loro decisioni soltanto in base alle informazioni ricevute dalle stazioni. In un certo istante, il robot si trova nel punto P e riceve segnali dalle stazioni A e B che comunicano rispettivamente le distanze del robot da tali stazioni, pari a $6{,}0\ \text{m}$ e $4{,}0\ \text{m}$. La stazione C è spenta e gli studenti devono pianificare una missione durante la quale il robot si sposta per accenderla (simulando una missione di riparazione a un guasto). Prima della partenza devono verificare se c'è energia sufficiente per coprire un tragitto. Qual è la massima distanza che il robot dovrà percorrere in uno spostamento rettilineo da P a C?
+Domanda 1. Gli studenti stanno lavorando a un progetto con un robot mobile la cui posizione viene determinata a partire dai segnali ricevuti da tre stazioni fisse, A, B e C, di posizioni note, disposte sul pavimento di una palestra piana e priva di ostacoli, le cui posizioni sono indicate nel diagramma sottostante. Gli studenti comandano il robot da una sala adiacente, in modo tale da non poterlo vedere; pertanto, devono prendere le proprie decisioni unicamente in base alle informazioni ricevute dalle stazioni. In un dato istante, il robot si trova nel punto P e riceve segnali dalle stazioni A e B che indicano che le sue distanze da tali stazioni sono, rispettivamente, $6{,}0\ \text{m}$ e $4{,}0\ \text{m}$. La stazione C è spenta e gli studenti devono pianificare una missione in cui il robot si sposta per accenderla (simulando una missione di riparazione di un guasto). Prima di partire, devono verificare se c'è energia sufficiente per coprire un percorso. Qual è la distanza massima che il robot dovrà percorrere in un spostamento in linea retta da P a C?
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Vector Decomposition (metodo)|Vector Decomposition]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/13t7TlWgul-LR1-phQRZKfArroqUJDVcL/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 1. Students are working on a project involving a mobile robot whose position is determined by signals received from three fixed stations, A, B, and C, located on the flat floor of a gymnasium with no obstacles. The positions of these stations are known and given according to the diagram below. The students control the robot from an adjacent room, where they cannot see it, so they must make their decisions based solely on information received from the stations. At a given instant, the robot is at point P and receives signals from stations A and B indicating that its distances to these stations are, respectively, $6{,}0\ \text{m}$ and $4{,}0\ \text{m}$. Station C is turned off, and the students must plan a mission in which the robot moves to turn it back on (simulating a repair task due to malfunction). Before departing, they must verify whether there is enough energy to cover the required journey. What is the maximum distance the robot will have to travel in a straight-line displacement from P to C?
+Question 1. Students are working on a project involving a mobile robot whose location is determined from signals received by three fixed stations, A, B, and C, with known positions; these stations are arranged on the floor of a flat, unobstructed gymnasium, and their positions are given as shown in the diagram below. The students control the robot from an adjoining room from which they cannot see it; therefore, they must make their decisions using only the information received from the stations. At a given instant, the robot is at point P and receives signals from stations A and B indicating that its distances from those stations are $6{,}0\ \text{m}$ and $4{,}0\ \text{m}$, respectively. Station C is turned off, and the students must plan a mission in which the robot moves to turn it on (simulating a repair mission for a malfunction). Before setting off, they must check whether there is enough energy to cover a route. What is the greatest distance the robot will have to travel on a straight-line movement from P to C?
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Vector Decomposition (metodo)|Vector Decomposition]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/13t7TlWgul-LR1-phQRZKfArroqUJDVcL/view)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Brasile 2006 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/planet,object/star"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Brasile 2006 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/planet,object/star,topic/astrophysics,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -73,12 +85,7 @@ $d_{ST}$ distância média Sol-Terra e $d_{TL}$ distância média Terra-Lua.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quesito 2. I fenomeni astronomici degli eclissi solari e lunari si verificherebbero se le distanze tra le due parti del Sole e la Luna fossero
-Terra-Sol e Terra-Luna sarebbero diverse? Qual è la distanza da cui la Terra-Luna dovrebbe essere sopra
-Non ci sarebbe più un'eclissi lunare? Considera orbite circolari e coplanari per il movimento
-della Terra intorno al Sole e della Luna intorno alla Terra. Per risolvere questo problema, utilizzare i
-dati rilevanti della tabella seguente, dove $R_S$ è il raggio del Sole, $R_T$ il raggio della Terra, $R_L$ il raggio della Luna,
-$d_{ST}$ distanza media Sole-Terra e $d_{TL}$ distanza media Terra-Luna.
+Domanda 2. I fenomeni astronomici delle eclissi solari e lunari si verificherebbero se le distanze Terra-Sole e Terra-Luna fossero diverse? Quale dovrebbe essere la distanza Terra-Luna al di sopra della quale l'eclissi lunare non si verificherebbe più? Si considerino orbite circolari e coplanari per il moto della Terra attorno al Sole e della Luna attorno alla Terra. Per risolvere questo problema, utilizzare i dati pertinenti della tabella sottostante, dove $R_S$ è il raggio del Sole, $R_T$ è il raggio della Terra, $R_L$ è il raggio della Luna, $d_{ST}$ è la distanza media Sole-Terra e $d_{TL}$ è la distanza media Terra-Luna.
 
 | $R_S$ (m) | $R_T$ (m) | $R_L$ (m) | $d_{ST}$ (m) | $d_{TL}$ (m) |
 | --- | --- | --- | --- | --- |
@@ -92,12 +99,7 @@ $d_{ST}$ distanza media Sole-Terra e $d_{TL}$ distanza media Terra-Luna.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question two. The astronomical phenomena of solar and lunar eclipses would occur if the distances of the
-Earth-Sun and Earth-Moon would be different? What should be the distance Earth-Moon above which
-Wouldn't there be another lunar eclipse? Consider circular and coplanar orbits for movement
-of the earth around the sun and the moon around the earth. To solve this problem use the
-relevant data from the table below, where $R_S$ is the radius of the Sun, $R_T$ radius of the Earth, $R_L$ radius of the Moon,
-$d_{ST}$ distância média Sol-Terra e $d_{TL}$ distância média Terra-Lua.
+Question 2. Would the astronomical phenomena of solar and lunar eclipses occur if the Earth-Sun and Earth-Moon distances were different? What should the Earth-Moon distance be, above which lunar eclipses would no longer occur? Consider circular and coplanar orbits for the Earth's motion around the Sun and the Moon's motion around the Earth. To solve this problem, use the relevant data from the table below, where $R_S$ is the Sun's radius, $R_T$ is the Earth's radius, $R_L$ is the Moon's radius, $d_{ST}$ is the mean Sun-Earth distance, and $d_{TL}$ is the mean Earth-Moon distance.
 
 | $R_S$ (m) | $R_T$ (m) | $R_L$ (m) | $d_{ST}$ (m) | $d_{TL}$ (m) |
 | --- | --- | --- | --- | --- |
@@ -111,7 +113,7 @@ $d_{ST}$ distância média Sol-Terra e $d_{TL}$ distância média Terra-Lua.
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Brasile 2006 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Brasile 2006 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -142,21 +144,7 @@ percorrida no menor tempo? (b) Existe alguma trajetória com $y_P$ no intervalo 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 3. Qual è il percorso liscio (senza attrito) che collega due punti A e B che si percorre nel
-La durata minima possibile quando utilizzata da una particella scivolante sotto l'azione di
-gravità? Questo problema è stato formulato da Johann Bernoulli nel 1696 ed è oggi noto come
-come il problema della brachistocrona (in greco classico questo termine significa meno tempo).
-Ci sono diverse soluzioni possibili a questo problema che, tuttavia, coinvolgono calcolo avanzato
-e quindi consideriamo una versione piuttosto semplificata. Nella figura seguente, la particella
-è inizialmente a riposo al punto A e la tragitura della particella deve necessariamente essere
-costituito da due tratti reticolari AP e PB. L'intersezione di AP è verticale e la particella scivola
-sulla stessa in caduta libera. Quando raggiunge P la particella, immediatamente e senza perdita di energia,
-si dirige verso il tratto PB per completare la trajectoria. Nota che se $y_P = 3$ m
-Il punto P coincide con A e la trajectoria è la più breve possibile. Se $y_P = 0$, la trajectory PB è
-un piano orizzontale. Questa è la trajectoria in cui la particella raggiunge la velocità massima più
-il più rapidamente possibile. (a) Tra le traiettorie definite da $y_P = 0$ o $y_P = 3$ m quale è la
-- In breve tempo? (b) C'è una trajectoria con $y_P$ nell'intervallo da 0 a 3 m che
-è percorso in un intervallo di tempo inferiore a quello di cui al precedente punto?
+Domanda 3. Qual è il percorso liscio (senza attrito) che collega due punti A e B e che viene percorso nell'intervallo di tempo più breve possibile quando è seguito da una particella che scivola sotto l'azione della gravità? Questo problema fu formulato da Johann Bernoulli nel 1696 e oggi è noto come il problema della brachistocrona (in greco classico questa parola significa "tempo minimo"). Esistono diverse soluzioni possibili per questo problema, le quali tuttavia richiedono il calcolo avanzato; perciò considereremo una versione notevolmente semplificata. Nella figura sottostante, inizialmente la particella è in quiete nel punto A e la traiettoria della particella deve necessariamente essere formata da due tratti rettilinei, AP e PB. Il tratto AP è verticale e la particella vi scivola in caduta libera. Raggiunto il punto P, la particella viene immediatamente e senza perdita di energia indirizzata verso il tratto PB affinché la traiettoria sia completata. Si noti che se $y_P = 3$ m, il punto P coincide con A e la traiettoria è la più breve possibile. Se $y_P = 0$, la traiettoria PB è un piano orizzontale. Questa è la traiettoria in cui la particella raggiunge la velocità massima nel modo più rapido possibile. (a) Tra le traiettorie definite da $y_P = 0$ o $y_P = 3$ m, qual è quella percorsa nel tempo più breve? (b) Esiste qualche traiettoria con $y_P$ nell'intervallo da 0 a 3 m che viene percorsa in un intervallo di tempo minore di quelli trovati nel punto precedente?
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -166,21 +154,7 @@ il più rapidamente possibile. (a) Tra le traiettorie definite da $y_P = 0$ o $y
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question three. What is the smooth (non-friction) path connecting two points A and B that is taken at the
-The shortest possible time interval when used by a sliding particle under the action of the
-What about gravity? This problem was formulated by Johann Bernoulli in 1696 and is now known as
-As the brachistochronic problem (in classical Greek this word means less time).
-There are several possible solutions to this problem which, however, involve advanced calculation
-And so we're going to consider a fairly simplified version. In the figure below, the particle
-is initially resting at point A and the particle trajectory must necessarily be
-consisting of two straight AP and PB sections. The AP stretch is vertical and the particle slides
-about the same in free fall. When the particle reaches P, immediately and without loss of energy,
-is directed to the PB section to complete the trajectory. Note that if $y_P = 3$ m
-point P coincides with A and the trajectory is as short as possible. If $y_P = 0$, the PB trajectory is
-a horizontal plane. This is the trajectory where the particle reaches its maximum velocity plus
-as quickly as possible. (a) Between the trajectories defined by $y_P = 0$ or $y_P = 3$ m which is the
-The shortest time? (b) There is some trajectory with $y_P$ in the range of 0 to 3 m which is
-is it travelled in a shorter time interval than those found in the previous item?
+Question 3. What is the smooth (frictionless) path connecting two points A and B that is traversed in the shortest possible time when used by a sliding particle under the action of gravity? This problem was formulated by Johann Bernoulli in 1696 and is now known as the brachistochrone problem (in Classical Greek, this word means "shortest time"). There are several possible solutions to this problem, but they involve advanced calculus; therefore, we will consider a rather simplified version. In the figure below, the particle is initially at rest at point A, and the particle's trajectory must necessarily consist of two straight-line segments, AP and PB. The AP segment is vertical, and the particle slides along it in free fall. Upon reaching P, the particle is immediately directed, without any loss of energy, toward the PB segment so that the trajectory is completed. Note that if $y_P = 3$ m, point P coincides with A, and the trajectory is the shortest possible. If $y_P = 0$, the PB trajectory is a horizontal plane. This is the trajectory on which the particle reaches its maximum speed as quickly as possible. (a) Among the trajectories defined by $y_P = 0$ or $y_P = 3$ m, which one is traversed in the shortest time? (b) Is there any trajectory with $y_P$ in the interval from 0 to 3 m that is traversed in a shorter time than those found in the previous part?
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -190,7 +164,7 @@ is it travelled in a shorter time interval than those found in the previous item
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Brasile 2006 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/tank-container,object/resistor"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Brasile 2006 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/tank-container,object/resistor,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -207,45 +181,33 @@ resistência é ligada e aquele em que h atinge o nível inferior.
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Graph Linearization (competenza)|Graph Linearization]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Resistor (object)|Resistor]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/13t7TlWgul-LR1-phQRZKfArroqUJDVcL/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quattro. In un laboratorio si usa un recipiente cilindrico per riscaldare l'acqua. Il contenitore
-ha una base di $100\ \text{cm}^2$ e una altezza totale di $20{,}0$ cm. Sul lato del recipiente ci sono due segni
-di livello separato da una distanza di $10{,}0$ cm. In fondo, quando è acceso, il recipiente ha un
-resistenza che fornisce una potenza costante di $500{,}0$ W. In questo recipiente viene posta l'acqua
-pure a temperatura ambiente $20\ ^\circ\text{C}$ fino al livello superiore. Fai un grafico con la stima
-di h del livello dell'acqua in funzione del tempo t, in minuti, tra i momenti in cui a
-la resistenza è collegata e quella in cui h raggiunge il livello inferiore.
+Domanda 4. In un laboratorio si utilizza un recipiente cilindrico per riscaldare l'acqua. Il recipiente ha una base di $100\ \text{cm}^2$ e un'altezza totale di $20{,}0$ cm. Sul lato del recipiente ci sono due segni di livello separati da una distanza di $10{,}0$ cm. Sul fondo, quando viene acceso, il recipiente ha una resistenza che fornisce una potenza costante di $500{,}0$ W. In questo recipiente si versa acqua pura alla temperatura ambiente di $20\ ^\circ\text{C}$ fino al livello superiore. Traccia un grafico con la stima dell'altezza h del livello dell'acqua in funzione del tempo t, in minuti, tra l'istante in cui la resistenza viene accesa e quello in cui h raggiunge il livello inferiore.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Graph Linearization (competenza)|Graph Linearization]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Resistor (object)|Resistor]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/13t7TlWgul-LR1-phQRZKfArroqUJDVcL/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question four. In a laboratory, a cylindrical container is used to heat water. The container
-has a base of $100\ \text{cm}^2$ and a total height of $20{,}0$ cm. On the side of the container are two marks
-of a level separated by a distance of $10{,}0$ cm. At the bottom, when connected, the container has a
-resistance providing a constant power of $500{,}0$ W. Water is put in this container
-pure at room temperature $20\ ^\circ\text{C}$ to the upper level. Make a chart with the estimate
-of water level height h in time t, in minutes, between the moments when a
-The resistance is connected and the one where h reaches the lower level.
+Question 4. In a laboratory, a cylindrical container is used to heat water. The container has a base area of $100\ \text{cm}^2$ and a total height of $20{,}0$ cm. On the side of the container, there are two level marks spaced $10{,}0$ cm apart. At the bottom, when switched on, the container has a heating element that supplies a constant power of $500{,}0$ W. Pure water at room temperature, $20\ ^\circ\text{C}$, is placed in this container up to the upper level. Draw a graph showing an estimate of the height h of the water level as a function of time t in minutes, between the instant when the heating element is switched on and the instant when h reaches the lower level.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Graph Linearization (competenza)|Graph Linearization]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Resistor (object)|Resistor]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/13t7TlWgul-LR1-phQRZKfArroqUJDVcL/view)
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Brasile 2006 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/projectile,object/tank-container"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Brasile 2006 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/projectile,object/tank-container,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -265,51 +227,33 @@ ponto B, quais devem ser os ajustes de v e $\theta$ para que o jogador marque um
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Projectile (object)|Projectile]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Projectile (object)|Projectile]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/13t7TlWgul-LR1-phQRZKfArroqUJDVcL/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quinta domanda. La figura qui sotto rappresenta la vista superiore di un gioco in cui tutti i movimenti
-si verificano su una superficie retangolare orizzontale di lato $a = 1{,}80$ m e $b = 0{,}90$ m. L'obiettivo
-Il gioco è di colpire i proiettili che vengono sparati dal cannone fisso al punto A e se si muovono
-con velocità di moduli costanti $V = 3{,}00$ m/s verso il lato b (linea tracciata)
-indica il percorso dei proiettili). Il contenitore da usare per catturare i proiettili se
-si muove in parallelo con l'orlo b con velocità modulo costante v e che può essere regolato
-per il giocatore. L'orientamento del recipiente, dato dall'angolo $\theta$, deve essere scelto anche dal
-giocatore, poiché il punto di contato si verifica solo se il proiettile raggiunge il fondo del contenitore senza
-toccare i suoi muri laterali. Il momento in cui il proiettile viene sparato e il contenitore è in
-punto B, quali sono i cambiamenti di v e $\theta$ per il giocatore a segnare un punto?
+Domanda 5. La figura sottostante rappresenta la vista in pianta di un gioco in cui tutti i movimenti avvengono su una superficie rettangolare orizzontale con lati di $a = 1{,}80$ m e $b = 0{,}90$ m. L'obiettivo del gioco è far finire nei contenitori i proiettili sparati dal cannone fisso nel punto A e che si muovono con velocità di modulo costante $V = 3{,}00$ m/s in direzione del lato b (la linea tratteggiata indica la traiettoria dei proiettili). Il contenitore che deve essere usato per catturare i proiettili si muove parallelamente al lato b con velocità di modulo costante v, che può essere regolata dal giocatore. Anche l'orientamento del contenitore, dato dall'angolo $\theta$, deve essere scelto dal giocatore, poiché il punto viene assegnato solo se il proiettile colpisce il fondo del contenitore senza toccare le sue pareti laterali. Nel momento in cui il proiettile viene sparato e il contenitore si trova nel punto B, quali devono essere le impostazioni di v e $\theta$ affinché il giocatore segni un punto?
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Projectile (object)|Projectile]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Projectile (object)|Projectile]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/13t7TlWgul-LR1-phQRZKfArroqUJDVcL/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question five. The figure below represents the upper view of a game in which all moves
-occur on a horizontal rectangular surface of the sides $a = 1{,}80$ m and $b = 0{,}90$ m. The objective
-The game is to hit the projectiles that are fired by the fixed cannon at point A and if they move
-with constant module speeds $V = 3{,}00$ m/s towards side b (traced line)
-The trajectory of the projectiles shall be indicated. The container to be used to capture the projectiles if:
-moves parallel to edge b with constant module speed v and which can be adjusted
-by the player. The orientation of the container given by the angle $\theta$ shall also be chosen by the
-player, as the point count only occurs if the projectile hits the bottom of the container without
-touch your side walls. The moment the projectile is fired and the container is in the
-point B, what are the v and $\theta$ adjustments to make a player score a point?
+Question 5. The figure below shows a top view of a game in which all movements take place on a horizontal rectangular surface with sides $a = 1{,}80$ m and $b = 0{,}90$ m. The objective of the game is to sink the projectiles fired by the fixed cannon at point A; these projectiles move with a constant speed magnitude of $V = 3{,}00$ m/s toward side b (the dashed line indicates the trajectory of the projectiles). The container to be used to catch the projectiles moves parallel to edge b with a constant speed magnitude v that can be adjusted by the player. The orientation of the container, given by the angle $\theta$, must also be chosen by the player, since a point is scored only if the projectile hits the bottom of the container without touching its side walls. At the instant the projectile is fired and the container is at point B, what should the settings for v and $\theta$ be for the player to score a point?
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Projectile (object)|Projectile]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Projectile (object)|Projectile]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/13t7TlWgul-LR1-phQRZKfArroqUJDVcL/view)
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Brasile 2006 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/tank-container"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Brasile 2006 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/tank-container,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -335,46 +279,33 @@ trocada nesse último processo.
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/13t7TlWgul-LR1-phQRZKfArroqUJDVcL/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quesito 6.
-Un'esperienza molto interessante e che può essere fatta a casa consiste
-portando l'acqua liquida a un stato di temperatura inferiore al punto di congelamento.
-Quando questo accade, diciamo che l'acqua è in uno stato super raffreddato. Questo è uno stato
-di equilibrio metastabile, poiché se disturbata l'acqua passa dallo stato liquido al solido quasi
-che istantaneamente. Forse avete già visto questo sorprendente fenomeno quando avete preso
-Una bevanda gelata che ha dimenticato nel congelatore. Per riprodurre questo fenomeno più facilmente
-È necessario lavorare con acqua distillata, perché sono le impurità dissolte nell'acqua che facilitano la produzione di
-il processo di formazione del ghiaccio. Supponiamo un recipiente A con un litro di acqua minerale e un litro di acqua minerale.
-contenitore B con un litro di acqua distillata, entrambi a temperatura ambiente $T_a = 20\ ^\circ\text{C}$. Questi
-i recipienti sono poi messi in un congelatore che è $T_c = -6\ ^\circ\text{C}$ e si aspetta un tempo
-sufficiente per contenere A a $-6\ ^\circ\text{C}$ di ghiaccio ma con l'acqua di B ancora liquida.
-Quali sono le quantità di calore scambiate tra il congelatore e (a) l'acqua di A e (b) l'acqua di
-B? Se B viene estratto dal congelatore e agitato leggermente si osserva che il liquido si solidifica
-- Non posso. (c) Questo processo emette o assorbe calore? (d) Calcolare la quantità di calore
-che è stata scambiata in quest'ultimo processo.
+Domanda 6. Un esperimento piuttosto interessante che si può fare a casa consiste nel portare l'acqua liquida a una temperatura inferiore al suo punto di congelamento. Quando ciò accade, si dice che l'acqua si trova in uno stato di sopraraffreddamento. Si tratta di uno stato di equilibrio metastabile: se lo si perturba, l'acqua passa dallo stato liquido a quello solido quasi istantaneamente. Forse hai già assistito a questo sorprendente fenomeno quando hai preso una bevanda fredda che avevi dimenticato nel congelatore. Per riprodurre più facilmente questo fenomeno, bisogna lavorare con acqua distillata, poiché sono le impurità disciolte nell'acqua a facilitare il processo di formazione del ghiaccio. Si supponga un recipiente A contenente un litro di acqua minerale e un recipiente B contenente un litro di acqua distillata, entrambi alla temperatura ambiente $T_a = 20\ ^\circ\text{C}$. Questi recipienti vengono poi messi in un congelatore che si trova a $T_c = -6\ ^\circ\text{C}$, e si attende un tempo sufficiente affinché A contenga ghiaccio a $-6\ ^\circ\text{C}$, ma con l'acqua di B ancora nello stato liquido. Quali sono le quantità di calore scambiate tra il congelatore e (a) l'acqua di A e (b) l'acqua di B? Se B viene estratto dal congelatore e agitato leggermente, si osserva che il liquido si solidifica immediatamente. (c) Questo processo emette o assorbe calore? (d) Stimare la quantità di calore scambiata in quest'ultimo processo.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/13t7TlWgul-LR1-phQRZKfArroqUJDVcL/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 6.
-An interesting experiment that can be done at home consists of bringing liquid water to a temperature below its freezing point.
-When this occurs, we say the water is in a supercooled state. This is a metastable equilibrium state because, if disturbed, the water rapidly transitions from liquid to solid. Perhaps you have already witnessed this surprising phenomenon when taking a cold drink that was accidentally left in the freezer. To reproduce this effect more easily, it is necessary to use distilled water, since dissolved impurities in the water facilitate ice formation. Suppose container A contains one liter of mineral water and container B contains one liter of distilled water, both initially at room temperature $T_a = 20\ ^\circ\text{C}$. These containers are then placed in a freezer maintained at $T_c = -6\ ^\circ\text{C}$, and sufficient time is allowed so that container A contains ice at $-6\ ^\circ\text{C}$ while the water in container B remains in the liquid state.
+Question 6. A rather interesting experiment that can be done at home consists of bringing liquid water to a temperature below its freezing point. When this happens, we say that the water is in a supercooled state. This is a metastable equilibrium state because, if disturbed, the water passes from the liquid state to the solid state almost instantaneously. You may have already witnessed this surprising phenomenon when you picked up a cold drink that you had forgotten in the freezer. To reproduce this phenomenon more easily, one must use distilled water, since it is the impurities dissolved in the water that facilitate the ice-formation process. Suppose container A holds one liter of mineral water and container B holds one liter of distilled water, both at ambient temperature $T_a = 20\ ^\circ\text{C}$. These containers are then placed in a freezer that is at $T_c = -6\ ^\circ\text{C}$, and enough time is allowed to pass for A to contain ice at $-6\ ^\circ\text{C}$ while the water in B is still in the liquid state. What are the amounts of heat exchanged between the freezer and (a) the water in A and (b) the water in B? If B is removed from the freezer and gently agitated, it is observed that the liquid solidifies immediately. (c) Does this process release or absorb heat? (d) Estimate the amount of heat exchanged in this last process.
 
-What are the amounts of heat exchanged between the freezer and (a) the water in container A and (b) the water in container B? If container B is removed from the freezer and gently shaken, the liquid immediately solidifies. (c) Does this process emit or absorb heat? (d) Estimate the amount of heat exchanged in this final process.
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/13t7TlWgul-LR1-phQRZKfArroqUJDVcL/view)
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Brasile 2006 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="Brasile 2006 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -394,10 +325,7 @@ piscina se forem usados, simultaneamente, a água da torneira e do poço?
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quesito 7. Una persona osserva che ci vogliono in media 20 ore per riempire una piscina al
-utilizzare un rubinetto collegato alla rete pubblica di approvvigionamento idrico e 12 ore se si utilizza l'acqua
-catturato da un pozzo con una bomba elettrica. Qual è il tempo medio di riempimento della
-se si utilizza contemporaneamente l'acqua del rubinetto e del pozzo?
+Domanda 7. Una persona osserva che, in media, ci vogliono 20 ore per riempire una piscina utilizzando un rubinetto collegato alla rete pubblica di approvvigionamento idrico, e 12 ore se si utilizza l'acqua prelevata da un pozzo tramite una pompa elettrica. Qual è il tempo medio di riempimento della piscina se si utilizzano contemporaneamente l'acqua del rubinetto e quella del pozzo?
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -407,10 +335,7 @@ se si utilizza contemporaneamente l'acqua del rubinetto e del pozzo?
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question seven. A person observes that it takes an average of 20 hours to fill a pool at
-use a tap connected to the public water supply network and 12 hours if water is used
-It was taken from a well by an electrical pump. What is the average filling time of the
-swimming pool if tap and well water are used simultaneously?
+Question 7. A person observes that, on average, it takes 20 hours to fill a swimming pool when using a tap connected to the public water supply network, and 12 hours when using water drawn from a well by means of an electric pump. What is the average time required to fill the swimming pool if both the tap water and the well water are used simultaneously?
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -420,7 +345,7 @@ swimming pool if tap and well water are used simultaneously?
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="Brasile 2006 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/inclined-plane"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="Brasile 2006 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/inclined-plane,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -447,17 +372,9 @@ que atinge o plano superior. (A figura abaixo ilustra a rampa.)
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 8. Considera un piccolo giocattolo che si può controllare
-- In remoto. La potenza del motore elettrico che spinge la macchina limita la massima inclinazione che
-il suo percorso può essere orizzontale in $30^\circ$. L'operatore della macchina desidera fare con
-che questo veicolo sali un'inclinazione $\theta = 45^\circ$ con la linea orizzontale e che separa due aree
-i piani orizzontali di un parco il cui livello è $h = 4{,}00$ m. È possibile far salire il giocattolo
-il tallone attraverso un movimento di zigzag usando una rampa pavimentata sopra il
-di altezza di $\ell = 2{,}00$ m di larghezza. L'operatore del carrello inizia il movimento dell'estremità
-Sotto destra (punto A) e eseguire manovre per salire la rampa con il tragitto di
-il più breve possibile. Determina la distanza percorsa dalla vettura sul rampa
-(b) la distanza che la vettura si trova dall'estremità superiore destra (punto B) all'istante
-che raggiunge il piano superiore. (La figura qui sotto illustra la rampa.)
+Domanda 8. Si consideri una piccola auto giocattolo il cui movimento può essere controllato a distanza. La potenza del motore elettrico che muove l'auto limita l'inclinazione massima che la sua traiettoria può avere rispetto all'orizzontale a $30^\circ$. L'operatore dell'auto desidera far sì che questo veicolo salga un pendio inclinato di $\theta = 45^\circ$ rispetto all'orizzontale e che separa due aree orizzontali di un parco il cui dislivello è pari a $h = 4{,}00$ m. È possibile far salire il giocattolo sul pendio mediante un movimento a zig-zag, utilizzando una rampa pavimentata sul pendio che ha una larghezza di $\ell = 2{,}00$ m. L'operatore del carrellino avvia il movimento dall'estremità inferiore destra (punto A) ed esegue manovre in modo da salire la rampa con la traiettoria di lunghezza minima possibile. Determinare (a) la distanza percorsa dall'auto sulla rampa
+(b) la distanza a cui l'auto si trova dall'estremità superiore destra (punto B) nell'istante
+che raggiunge il piano superiore. (La figura sottostante illustra la rampa.)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Vector Decomposition (metodo)|Vector Decomposition]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -467,17 +384,9 @@ che raggiunge il piano superiore. (La figura qui sotto illustra la rampa.)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question eight. Consider a small toy car whose movement can be controlled
-remotely. The power of the electric motor driving the car limits the maximum inclination that
-its trajectory may be horizontal in $30^\circ$. The car operator wishes to
-that this vehicle is mounted on a slope $\theta = 45^\circ$ with the horizontal and separates two areas
-horizontal of a park whose level deviation is $h = 4{,}00$ m. You can make the toy go up
-The slope through a zig-zag movement using a paved ramp over the
-a height of $\ell = 2{,}00$ m. The operator of the cart starts the movement of the end
-lower right (point A) and perform manoeuvres to climb the ramp with the trajectory of
-as short as possible. Determine the distance travelled by the car over the ramp
-(b) the distance the car is from the upper right end (point B) at the moment
-It's the one that reaches the top plane. (The figure below illustrates the ramp.)
+Question 8. Consider a small toy car whose movement can be controlled remotely. The power of the electric motor that drives the car limits the maximum inclination that its path can have relative to the horizontal to $30^\circ$. The operator of the car wishes to make this vehicle ascend a slope inclined at $\theta = 45^\circ$ to the horizontal, which separates two horizontal areas of a park whose elevation difference is $h = 4{,}00$ m. It is possible to make the toy car ascend the slope via a zigzag motion using a paved ramp on the slope that is $\ell = 2{,}00$ m wide. The operator of the cart starts the movement from the lower right end (point A) and carries out maneuvers so as to ascend the ramp along the shortest possible path. Determine (a) the distance traveled by the car on the ramp
+(b) the distance of the car from the upper right corner (point B) at the instant
+which reaches the upper plane. (The figure below illustrates the ramp.)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Vector Decomposition (metodo)|Vector Decomposition]], [[Kinematic Equations (metodo)|Kinematic Equations]]

@@ -47,26 +47,30 @@ In figure 1.3, positions are shown of the point light source $S$ and its image $
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Problema 1. Costruzioni grafiche (7 punti)**
+**Problema 1. Rappresentazione grafica (7 punti)**
 
-*Prova teorica — 13 gennaio 2015. La prova teorica dura 4 ore e comprende tre problemi.*  
+*Gara teorica — 13 gennaio 2015. La gara teorica dura 4 ore; ci sono tre problemi.*
 
-Per ciascuna parte di questo problema, si prega di utilizzare i fogli separati forniti, con le figure, sui quali vanno eseguite tutte le costruzioni grafiche richieste. Le costruzioni e la loro giustificazione devono essere realizzati su tali fogli separati.  
+Per ciascuna parte di questo problema, si prega di utilizzare i fogli di carta separati forniti, recanti le figure, sui quali si dovrà effettuare tutta la rappresentazione grafica necessaria. La rappresentazione grafica e la sua giustificazione devono essere realizzate sugli stessi fogli separati.
 
-<!-- Kepler: le figure 1.1, 1.2 e 1.3 stanno sui fogli separati consegnati in gara e non sono nel PDF ufficiale. -->  
-*(Le figure 1.1, 1.2 e 1.3 sono presenti nei fogli di risposta forniti durante la gara; non sono incluse nel PDF ufficiale.)*
+<!-- Kepler: le figure 1.1, 1.2 e 1.3 stanno sui fogli separati consegnati in gara e non sono nel PDF ufficiale. -->
+*(Le figure 1.1, 1.2 e 1.3 si trovano sui fogli di risposta separati distribuiti durante la competizione; non sono incluse nel PDF ufficiale.)*
 
-### Problema 1.1 (2,0 punti)  
+### Problema 1.1 (2,0 punti)
 
-Tre piccole sfere cariche positivamente (con cariche diverse) di masse $m$, $2m$ e $3m$ sono collegate tra loro con fili inestensibili e non conduttivi, in modo che siano disposte ai vertici di un triangolo equilatero $A_1A_2A_3$ (vedi figura 1.1). Quando i fili vengono tagliati (non contemporaneamente), tutte le sfere iniziano a muoversi nello stesso piano. Nella figura 1.1 sono indicate le posizioni $B_1$ e $B_2$ di due delle sfere in un determinato istante. Con l’ausilio di costruzioni geometriche, indicate la posizione $B_3$ della terza sfera nello stesso istante.
+Tre piccole sfere cariche positivamente (le cui cariche sono diverse), con masse $m$, $2m$, $3m$, sono collegate tra loro da fili inestensibili e non conduttori in modo che le sfere si trovino ai vertici del triangolo equilatero $A_1A_2A_3$ (vedi figura 1.1). Quando i fili che collegano le sfere sono stati tagliati (non simultaneamente), tutte le sfere iniziano a muoversi nello stesso piano. Nella figura 1.1 sono mostrate, in un certo istante, le posizioni $B_1$ e $B_2$ di due sfere. Con l'ausilio di costruzioni geometriche, indicare la posizione $B_3$ della terza sfera nello stesso istante.
 
 ### Problema 1.2 (2,0 punti)
 
-Nella figura 1.2 viene utilizzata una scala logaritmica per rappresentare le rette che descrivono due processi effettuati da un gas diatomico ideale ($P_0$, $V_0$ sono costanti). Tracciate un processo ciclico situato tra queste rette e che presenti il rendimento massimo. Nella stessa figura sono indicati i punti estremi di tale ciclo: $A_1$ rappresenta il punto di volume minimo, mentre $A_3$ è il punto di volume massimo del gas. Calcolate il rendimento del ciclo.
+Nella figura 1.2 si utilizza una scala logaritmica per mostrare le rette di due processi compiuti da un gas diatomico ideale ($P_0$, $V_0$ sono alcune costanti). Tracciare un processo ciclico compreso tra quelle rette, che abbia l'efficienza massima. Nella stessa figura sono indicati i punti estremi di tale ciclo, con $A_1$ che rappresenta il punto di volume minimo e $A_3$ che rappresenta il punto di volume massimo del gas. Determinare l'efficienza del ciclo.
 
 ### Problema 1.3 (3,0 punti)
 
-Nella figura 1.3 sono indicate le posizioni della sorgente luminosa puntiforme $S$ e della sua immagine $S'$ creata da una lente sottile. Nella stessa figura, $OO_1$ rappresenta l’asse ottico principale della lente. Tracciate un’immagine della sorgente luminosa puntiforme $S_1$, anch’essa creata dalla stessa lente sottile.
+Nella figura 1.3 sono mostrate le posizioni della sorgente luminosa puntiforme $S$ e della sua immagine $S'$ formata da una lente sottile. Nella stessa figura, $OO_1$ è l'asse ottico principale della lente. Traccia l'immagine della sorgente puntiforme $S_1$ formata dalla stessa lente sottile.
+
+**Topic:** [[Newtonian Mechanics]], [[Thermodynamics]], [[Geometric Optics]]
+**Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 
 
 
@@ -118,10 +122,13 @@ Ora si assuma che le pareti del recipiente e del tubo siano rivestite con un mat
 **4.** [1,0 punti] Determinare la temperatura $T_m$ alla quale l’aria all’interno del recipiente deve essere riscaldata per espellere completamente l’acqua dallo stesso. Esprimere la risposta in termini di $p_0, \rho, g, L, T_0$, e calcolarne il valore numerico.
 
 **5.** [2,5 punti] Determinare la quantità di calore $Q$ che occorre fornire all’aria nel recipiente per espellere completamente l’acqua dal recipiente. Esprimere la risposta in termini di $p_0, \rho, g, h, L, S$, e calcolarne il valore numerico.
+**Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
+**Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="IZhO 2015 — Quesito 3" data-tags="kg/prova,paese/Kazakhstan,comp/IZhO,cluster/Electromagnetic Induction,topic/electromagnetic-induction,topic/oscillations-waves,topic/electrostatics"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="IZhO 2015 — Quesito 3" data-tags="kg/prova,paese/Kazakhstan,comp/IZhO,cluster/Electromagnetic Induction,topic/electromagnetic-induction,topic/oscillations-waves,topic/electrostatics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -238,29 +245,29 @@ In the case of ideal conductivity of the disk the oscillations of the ball do no
 
 **Problema 3. Ritardo e attenuazione (16 punti)**
 
-In questo problema, non si deve tenere conto della finitezza della velocità di propagazione dell’interazione elettromagnetica.
+In questo problema, non tenere conto della finitezza della velocità di propagazione dell'interazione elettromagnetica.
 
 ## Parte 1: Magnete
 
 ### 1.1 Introduzione teorica
 
-Il campo magnetico generato da un cilindro ferromagnetico uniformemente magnetizzato (magnete permanente) è, a distanze molto grandi, equivalente al campo prodotto da una bobina circolare attraversata da una corrente elettrica costante.
+Il campo magnetico generato da un cilindro ferromagnetico magnetizzato in modo uniforme (magnete permanente) è, a distanze molto grandi, equivalente al campo prodotto da una bobina circolare percorsa da una corrente elettrica costante.
 
-Sia il cilindro magnetico che la bobina con corrente sono caratterizzati dal momento magnetico $p_m$, che per una spira di corrente è definito come il prodotto della corrente per l’area della spira,
+Il magnete cilindrico, così come la bobina con la corrente, è caratterizzato da un momento magnetico $p_m$, il quale, per il circuito percorso da corrente, è definito come il prodotto della corrente per l'area del circuito,
 
 $$p_m = IS.$$
 
-Una sorgente di campo magnetico del genere viene anche definita dipolo magnetico. La figura mostra le linee di campo magnetico di un tale dipolo.
+Una tale sorgente di campo magnetico è anche detta dipolo magnetico. La figura mostra le linee di campo magnetico di un tale dipolo.
 
 ![[IZhO-2015-Theory_eng_p3_f2.png]]
 
-**1.1.1.** [0,75 punti] Dimostrare che il campo magnetico $B_z$ sull’asse di un dipolo, a grandi distanze, è determinato dalla formula
+**1.1.1.** [0,75 punti] Dimostrare che il campo magnetico, $B_z$, sull'asse del dipolo è determinato a grandi distanze dalla formula
 
 $$B_z = b\,\frac{p_m}{z^{\beta}},$$
 
-dove $z$ è la coordinata misurata lungo l’asse del dipolo a partire dal suo centro. Determinare i valori dei parametri $b$ e $\beta$ nella formula sopra indicata.
+dove $z$ è la coordinata misurata lungo l'asse del dipolo a partire dal suo centro. Determinare i valori dei parametri $b$ e $\beta$ nella formula sopra indicata.
 
-**1.1.2.** [1 punto] Supponiamo che una bobina attraversata da corrente (cioè un dipolo magnetico) con momento magnetico $p_m$ sia soggetta a un campo magnetico non omogeneo e simmetrico rispetto all’asse; l’induzione magnetica lungo l’asse z dipenda dalla coordinata $z$ secondo la funzione $B_z(z)$. L’asse del dipolo coincide con l’asse di simmetria del campo. Dimostrare che la forza esercitata dal campo magnetico sul dipolo è data da
+**1.1.2.** [1 punto] Sia la bobina con una corrente (ossia il dipolo magnetico) avente momento magnetico $p_m$ sottoposta all'azione di un campo non omogeneo assialmente simmetrico, la cui induzione lungo l'asse z dipende da $z$ secondo la funzione $B_z(z)$. L'asse del dipolo coincide con l'asse di simmetria del campo. Dimostrare che la forza esercitata sul dipolo dal campo magnetico è data da
 
 $$F_z = -p_m\,\frac{dB_z}{dz}.$$
 
@@ -268,73 +275,70 @@ $$F_z = -p_m\,\frac{dB_z}{dz}.$$
 
 ### 1.2 Oscillazioni del magnete
 
-Un magnete cilindrico di massa $m$ e momento magnetico $p_m$ è collegato a una molla di costante elastica $k$, in modo che possa oscillare lungo l’asse orizzontale, che coincide con il verso del momento magnetico.
+Un magnete cilindrico di massa $m$ e momento magnetico $p_m$ è collegato a una molla di rigidità $k$ in modo tale da poter oscillare lungo l'asse orizzontale orientato secondo il momento magnetico.
 
-**1.2.1.** [0,25 punti] Determinare la frequenza $\omega_0$ delle oscillazioni libere del magnete in assenza di campi esterni.
+**1.2.1.** [0,25 punti] Determina la frequenza $\omega_0$ delle oscillazioni libere del magnete in assenza di campi esterni.
 
-A una certa distanza $z$ dalla posizione di equilibrio del magnete viene posto un piccolo disco metallico il cui asse coincide con quello del magnete. Il disco ha raggio $R$ e spessore $h$ ($h \ll R \ll z$); la resistività elettrica del materiale del disco è $\rho$, mentre la permeabilità magnetica viene considerata uguale a $\mu = 1$. Il magnete viene spostato dalla posizione di equilibrio e inizia a oscillare, il movimento essendo descritto dalla funzione $x(t)$, dove $x \ll z$.
+A una certa distanza $z$ dalla posizione di equilibrio dell'immane, viene collocato un piccolo disco metallico in modo che il suo asse coincida con l'asse dell'immane. Il disco ha raggio $R$ e spessore $h$ ($h \ll R \ll z$); la resistività elettrica del materiale del disco è $\rho$, e la permeabilità magnetica è posta uguale a $\mu = 1$. L'immane viene spostato dalla posizione di equilibrio e inizia a compiere piccole oscillazioni descritte dalla funzione $x(t)$, dove $x \ll z$.
 
-**1.2.2.** [2 punti] Determinare la forza $F(x, v)$ esercitata dal disco sul magnete in funzione della coordinata $x$ e della velocità $v$ di quest’ultimo. Scrivere l’equazione del moto del magnete.
+**1.2.2.** [2 punti] Determina la forza $F(x, v)$ esercitata dal disco sul magnete in funzione della sua coordinata $x$ e della sua velocità $v$. Scrivi l'equazione del moto del magnete.
 
 ![[IZhO-2015-Theory_eng_p4_f4.png]]
 
-**1.2.3.** [0,75 punti] Determinare la variazione relativa $\Delta\omega/\omega_0$ della frequenza di oscillazione del magnete causato dall’influenza del disco.
+**1.2.3.** [0.75 punti] Determina la variazione relativa $\Delta\omega/\omega_0$ della frequenza di oscillazione del magnete dovuta all'influenza del disco.
 
-**1.2.4.** [0,25 punti] Supponendo che l’attenuazione sia piuttosto debole, determinare il tempo caratteristico di attenuazione delle oscillazioni della sfera.
+**1.2.4.** [0,25 punti] Ipotizzando che l'attenuazione sia piuttosto debole, si determini il tempo caratteristico di attenuazione delle oscillazioni della palla.
 
-**1.2.5.** [1,5 punti] Dimostrare che la perdita di energia meccanica del magnete è uguale alla quantità di calore rilasciata nel disco nello stesso lasso di tempo.
+**1.2.5.** [1,5 punti] Dimostrare che la perdita di energia meccanica del magnete è uguale alla quantità di calore rilasciato nel disco nello stesso intervallo di tempo.
 
-> **Suggerimento matematico**
-> L’equazione delle oscillazioni attenuate
-> $$d^2x/dt^2 + 2\beta\,dx/dt + \omega_0^2 x = 0$$
-> ha la soluzione
-> $$x(t) = A\exp\left(-\frac{t}{\tau}\right)\cos(\omega t + \varphi),$$
-> dove $\omega = \sqrt{\omega_0^2 - \beta^2}$ è la frequenza delle oscillazioni attenuate, $\tau = 1/\beta$ è il tempo caratteristico di attenuazione, e i parametri $A, \varphi$ sono determinati dalle condizioni iniziali.
-> È noto che se $x \ll 1$, vale la relazione approssimata $(1 + x)^{\alpha} \approx 1 + \alpha x$.
+> **Suggerimento matematico** > L'equazione delle oscillazioni smorzate > $$d^2x/dt^2 + 2\beta\,dx/dt + \omega_0^2 x = 0$$ > ha la soluzione > $$x(t) = A\exp\left(-\frac{t}{\tau}\right)\cos(\omega t + \varphi),$$ > dove $\omega = \sqrt{\omega_0^2 - \beta^2}$ è la frequenza delle oscillazioni smorzate, $\tau = 1/\beta$ è il tempo caratteristico di smorzamento, e i parametri $A, \varphi$ sono determinati dalle condizioni iniziali. > È noto che, se $x \ll 1$, vale la seguente disuguaglianza approssimata $(1 + x)^{\alpha} \approx 1 + \alpha x$.
 
-## Parte 2: Elettrica
+## Parte 2: Elettrico
 
 ### 2.1 Introduzione teorica
 
-Il sistema costituito da due cariche elettriche identiche per grandezza ma opposte per segno, $(-q, +q)$, poste a una distanza fissa $l$ l’una dall’altra, è chiamato dipolo elettrico ed è caratterizzato dal momento di dipolo
+Il sistema costituito da due cariche $(-q, +q)$, identiche in modulo e opposte in segno, poste a una certa distanza fissa $l$ l'una dall'altra, è detto dipolo elettrico ed è caratterizzato dal momento di dipolo
 
 $$p_e = ql.$$
 
 ![[IZhO-2015-Theory_eng_p4_f5.png]]
 
-**2.1.1.** [0,75 punti] Il campo elettrico generato da un dipolo lungo il suo asse alla distanza $z \gg l$ è dato dalla formula
+**2.1.1.** [0.75 punti] Il campo elettrico generato dal dipolo sul suo asse alla distanza $z \gg l$ è definito dalla formula
 
 $$E = a\,\frac{p_e}{z^{\alpha}}.$$
 
-Determinare i parametri $a$ e $\alpha$ in questa formula.
+Ottieni i parametri $a, \alpha$ in questa formula.
 
-### 2.2 Oscillazioni di una sfera carica
+### 2.2 Fluttuazioni della sfera carica
 
-Una piccola sfera di massa $m$ con carica elettrica $q$ è fissata a una molla non conduttrice di costante elastica $k$, e può oscillare lungo l’asse orizzontale $x$. A una certa distanza $z$ dalla posizione di equilibrio della sfera, è fissato un piccolo disco metallico perfettamente conduttore il cui asse coincide con l’asse $x$. Il disco ha raggio $R$ e spessore $h$ ($h \ll R \ll z$).
+Una piccola sfera di massa $m$, portante la carica elettrica $q$, è collegata a una molla non conduttiva di rigidità $k$ e può oscillare lungo l'asse orizzontale $x$. A una certa distanza $z$ dalla posizione di equilibrio della sfera, è fissato un piccolo disco metallico perfettamente conduttore, in modo che il suo asse coincida con l'asse $x$. Il disco ha raggio $R$ e spessore $h$ ($h \ll R \ll z$).
 
 ![[IZhO-2015-Theory_eng_p4_f6.png]]
 
-**2.2.1.** [0,75 punti] Determinare lo spostamento della posizione di equilibrio della sfera causato dall’influenza del disco.
+**2.2.1.** [0,75 punti] Determina lo spostamento della posizione di equilibrio della palla causato dall'influenza del disco.
 
-**2.2.2.** [0,75 punti] Determinare la variazione relativa della frequenza di oscillazione della sfera, $\Delta\omega/\omega_0$, dovuto all’influenza del disco.
+**2.2.2.** [0,75 punti] Determinare la variazione relativa della frequenza di oscillazione della palla, $\Delta\omega/\omega_0$, causata dall'influenza del disco.
 
-Si assuma ora che la resistività elettrica del materiale del disco sia $\rho$ (non nulla).
+Supponiamo ora che la resistività elettrica del materiale del disco sia $\rho$ (diversa da zero).
 
-**2.2.3.** [1,5 punti] Ottenere un’equazione che descriva la variazione nel tempo del momento di dipolo indotto nel disco (cioè, l’equazione che lega il momento di dipolo $p$ del disco alla sua variazione temporale $dp/dt$).
+**2.2.3.** [1,5 punti] Ottenere un'equazione che descriva la variazione nel tempo del momento di dipolo indotto del disco (ossia l'equazione che lega il momento di dipolo del disco $p$ e la sua velocità di variazione nel tempo $dp/dt$).
 
-**2.2.4.** [0,25 punti] Supponendo che il disco sia un condensatore le cui armature siano collegate da un resistore, determinare il tempo caratteristico del circuito RC equivalente. Esprimere la risposta in termini della resistività $\rho$ del materiale del disco.
+**2.2.4.** [0,25 punti] Supponendo che il disco sia un condensatore le cui armature siano collegate tra loro da un resistore, determina il tempo caratteristico del circuito RC equivalente. Esprimi la risposta in termini di resistività $\rho$ del materiale del disco.
 
-Si assuma che il tempo caratteristico ottenuto in 2.2.4 sia molto più piccolo del periodo di oscillazione della sfera.
+Si assuma di seguito che il tempo caratteristico ottenuto in 2.2.4 sia molto minore del periodo di oscillazione della palla.
 
-**2.2.5.** [0,25 punti] Scrivere la relazione tra $\omega$ e $\rho$ che esprima l’ipotesi sopra enunciata.
+**2.2.5.** [0,25 punti] Scrivi la relazione tra $\omega$ e $\rho$ che esprime l'ipotesi sopra enunciata.
 
-Nel caso di conducibilità ideale del disco, le oscillazioni della sfera non si attenuano. Con una bassa resistività del materiale del disco, anche l’attenuazione delle oscillazioni dovrebbe essere piccola; in tal caso, tali oscillazioni possono essere approssimativamente considerate armoniche.
+Nel caso di conducibilità ideale del disco, le oscillazioni della sfera non si attenuano. Con bassa resistività del materiale del disco, anche l'attenuazione delle oscillazioni dovrebbe essere piccola, e tali oscillazioni possono essere considerate approssimativamente armoniche.
 
-**2.2.6.** [2 punti] Utilizzando questa approssimazione e l’equazione ottenuta in 2.2.3, determinare l’espressione del momento di dipolo $p$ del disco in funzione della coordinata $x$ e della velocità $v$ della sfera.
+**2.2.6.** [2 punti] Utilizzando questa approssimazione e l'equazione ricavata in 2.2.3, si ottenga l'espressione del momento di dipolo $p$ del disco in funzione della coordinata $x$ e della velocità $v$ della palla.
 
-**2.2.7.** [1,5 punti] Determinare l’espressione della forza esercitata dal disco sulla sfera. Scrivere l’equazione del moto della sfera.
+**2.2.7.** [1,5 punti] Trova l'espressione della forza esercitata dal disco sulla palla. Scrivi l'equazione del moto della palla.
 
-**2.2.8.** [0,25 punti] Determinare il tempo caratteristico di attenuazione delle oscillazioni della sfera.
+**2.2.8.** [0,25 punti] Determina il tempo di attenuazione caratteristico delle oscillazioni della palla.
 
-**2.2.9.** [1,5 punti] Dimostrare che la perdita di energia meccanica della sfera è uguale al calore generato nel disco nello stesso lasso di tempo.
-$a,\alpha$
+**2.2.9.** [1,5 punti] Dimostrare che la perdita di energia meccanica della palla è uguale al calore generato nel disco nello stesso intervallo di tempo.
+
+**Topic:** [[Electromagnetic Induction]], [[Oscillations & Waves]], [[Electrostatics]]
+**Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Differential Equations (metodo)|Differential Equations]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]

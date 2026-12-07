@@ -5,8 +5,6 @@ concept_id: method_dimensional_analysis
 tags:
   - graph/method
 ---
-<img class="concept-icon" src="../static/concept-icons/dimensional-analysis-metodo.svg" alt="" loading="lazy">
-
 
 
 *Method* — **729** problemi/quesiti.

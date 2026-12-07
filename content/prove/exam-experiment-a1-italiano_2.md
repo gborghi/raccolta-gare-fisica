@@ -140,66 +140,43 @@ Principale sorgente di errore (spunta):
 
 <div class="qlang-split" data-lang="en"></div>
 
-Experiments
-A1-1
-Italian (Italy)
-Non-ideal capacitors (10 points)
-Part A. The following conditions shall apply:
+Experiment A1-1 Italiano (Italy) Non-ideal Capacitors (10 points) Part A. Capacitors at Ambient Temperature (4.0 points)
 A.1 (2.3 pt)
-Graphs C1(U) and C2(U) on millimeter paper:
-Complete the table with the corresponding values:
-U
-C1
-C2
-0V
-3V
-6V
+Graphs C1(U) and C2(U) on graph paper: Fill in the table with the corresponding values: U C1 C2 0V 3V 6V
 
 C(U) =
 
-Conditions of the experiment:
+Experimental conditions:
 
-The card ID=
+Card ID=
 
-Troom is
+Troom =
 
-Experiments
-A1-2
-Italian (Italy)
+Experiment A1-2 Italiano (Italy)
 A.2 (0.5 pt)
-The change is
+Umax change =
 
-For the capacitor (point):
-□C1
-□C2
-A.3 (1.2 pt)
+For the capacitor (tick): □C1 □C2
+A.3 (1.2 pts)
 
 q1 =
 
-q2 =
-Part B. The NTC thermistor shall be measured at the level of the NTC thermistor.
+q2 = Part B. Calibration of the NTC thermistor (1.0 points)
 B.1 (1.0 pt)
 Formula:
 
 R0 =
 
-The value:
-R0 =
-$\Omega$
+Value: R0 = $\Omega$
 
-Experiments
-A1-3
-Italian (Italy)
-Part C. Condensers at different temperatures (3.0 points)
-C.1 (1.3 pt)
-Graphs C1(U) and C2(U) on millimeter paper:
+Experiment A1-3 Italiano (Italy) Part C. Capacitors at Different Temperatures (3.0 points)
+C.1 (1.3 pts)
+Graphs C1(U) and C2(U) on graph paper:
 
-Experiments
-A1-4
-Italian (Italy)
+Experiment A1-4 Italian (Italy)
 C.2 (0.5 pt)
-Graphs C1(T) and C2(T) on the millimeter paper:
-C.3 (1.2 pt)
+Graphs C1(T) and C2(T) on graph paper:
+C.3 (1.2 pts)
 C1(85∘C)/C1(40∘C)|0 V =
 
 C1(85∘C)/C1(40∘C)|6 V =
@@ -208,50 +185,17 @@ C2(85∘C)/C2(40∘C)|0 V =
 
 C2(85∘C)/C2(40∘C)|6 V =
 
-Experiments
-A1-5
-Italian (Italy)
-The following is the list of the following: Sources of measurement errors (2.0 points)
+Experiment A1-5 Italian (Italy) Part D. Sources of Measurement Errors (2.0 points)
 D.1 (1.0 pt)
-Possible positions of S1: C1, C2
-The power output of the connector shall be determined by the following:
-The initial settings:
-The following items are added:
-The following information shall be provided:
-The procedure:
-Number of the
-I 'm going through
-The following items are added:
-The following information shall be provided:
-Duration, s
-Measured variable
-Check this out:
+Possible S1 positions: C1, C2 Possible IN connector: +9V, -9V, GND, Free Initial settings: S1 position IN connector Process: Step number S1 position IN connector Duration, s Measured variable Verification:
 
-Main source of error (point):
-□Scatter current
-□Property of polarization of dielectric media of the capacitor
+Main source of error (check): □Leakage current □Polarization properties of the capacitor's dielectric media
 
-Experiments
-A1-6
-Italian (Italy)
+Experiment A1-6 Italian (Italy)
 D.2 (1.0 pt)
-Possible position S1: C1, C2
-The power output of the connector shall be determined by the following:
-The initial settings:
-The following items are added:
-The following information shall be provided:
-The procedure:
-Number of the
-I 'm going through
-The following items are added:
-The following information shall be provided:
-Duration, s
-Measured variable
-Check this out:
+Possible S1 position: C1, C2 Possible IN connector: +9V, -9V, GND, Free Initial settings: S1 position IN connector Process: Step number S1 position IN connector Duration, s Measured variable Verification:
 
-Main source of error (point):
-□Scatter current
-□Property of polarization of dielectric media of the capacitor
+Main source of error (tick): □Leakage current □Polarization properties of the capacitor's dielectric media
 
 **Topic:** [[Electrostatics]], [[Circuits]], [[Thermodynamics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Error Propagation (metodo)|Error Propagation]], [[Physical Modeling (metodo)|Physical Modeling]]

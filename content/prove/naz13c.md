@@ -58,11 +58,16 @@ Usa la striscia di plastica come se fosse una normale bilancia a bracci, e la pa
 
 <div class="qlang-split" data-lang="en"></div>
 
-Use the plastic strip as if it were a normal balance scale, and the remaining part of the aluminum foil, which you can cut and fold as you see fit. By means of the staple, of mass $0.198 \pm 0.002$ g, determine the mass (in grams) of each square centimeter of the aluminum foil, assuming that it has uniform thickness. What is it worth? How did you proceed?
+Use the plastic strip as if it were an ordinary beam balance, and use the remaining part of the aluminum foil, which you can cut out and fold however you like. Using the stapler staple, which has a mass of $0.198 \pm 0.002$ g, determine the mass (in grams) of each square centimeter of the aluminum foil, assuming that the foil has a uniform thickness. What is the value? How did you proceed?
 
 (Questions 1, 2 – 40 points. Answers on p. 1)
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IyC0r7q2DK_KUn1JOzC2RyM0_WG8vpZa/view)
+**Topic:** [[Newtonian Mechanics]], [[Elasticity & Materials]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Error Propagation (metodo)|Error Propagation]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Error Propagation (competenza)|Error Propagation]]
+**Objects:** [[Lever (object)|Lever]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1v41jP5F22XWBHF5b4LxwmwM0uHHwpeRl/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IyC0r7q2DK_KUn1JOzC2RyM0_WG8vpZa/view)
 
 
 
@@ -115,11 +120,16 @@ Dai tuoi dati sperimentali, ricava una formula che rappresenti la relazione tra 
 
 <div class="qlang-split" data-lang="en"></div>
 
-From your experimental data, derive a formula that represents the relationship between the magnitude of the electrodynamic force $\vec{F}$ and the magnitude of the current $I$. If any constants appear in the formula, specify their value and unit of measurement.
+From your experimental data, derive a formula that represents the relationship between the intensity of the electrodynamic force $\vec{F}$ and the current intensity $I$. If any constants appear in the formula, specify their values and units of measurement.
 
 (Questions 3, 4 – 80 points. Answers on pages 2 and 3)
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IyC0r7q2DK_KUn1JOzC2RyM0_WG8vpZa/view)
+**Topic:** [[Electromagnetism]], [[Magnetism]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Biot-Savart Law (metodo)|Biot-Savart Law]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Coil (object)|Coil]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1v41jP5F22XWBHF5b4LxwmwM0uHHwpeRl/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IyC0r7q2DK_KUn1JOzC2RyM0_WG8vpZa/view)
 
 
 
@@ -240,8 +250,13 @@ Individua qualche accorgimento per rendere più agevole la misurazione della cor
 
 <div class="qlang-split" data-lang="en"></div>
 
-Identify some expedients to make the measurement of the current $I$ required for equilibrium easier. You have available plastic and paper shims, which can help you. Briefly describe how you proceeded.
+Identify a few tricks to make it easier to measure the current $I$ required for equilibrium. You have plastic and paper shims available that can help you. Briefly describe how you proceeded.
 
 (Questions 5, 6, 7, 8 – 80 points. Answers on p. 4)
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IyC0r7q2DK_KUn1JOzC2RyM0_WG8vpZa/view)
+**Topic:** [[Electromagnetism]], [[Newtonian Mechanics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Coil (object)|Coil]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1v41jP5F22XWBHF5b4LxwmwM0uHHwpeRl/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IyC0r7q2DK_KUn1JOzC2RyM0_WG8vpZa/view)

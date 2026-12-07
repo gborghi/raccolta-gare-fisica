@@ -13,6 +13,10 @@ tags:
 
 <span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2025 — Teorica — Q2 — Quesito 1" data-tags="kg/prova,paese/International,comp/IPhO,tipo-gara/individuale,livello/internazionale,difficolta/5,multidisciplina/multi,topic/fluid-mechanics,topic/newtonian-mechanics,topic/thermodynamics,argomento/meccanica,object/pipe-tube,object/pulley,object/rope-string"></span>
 
+<div class="qlang-switch" data-default="en"></div>
+
+
+
 Cox's Timepiece (10 points)
 
 In 1765, British clockmaker James Cox invented a clock whose only source of energy is the fluctuations in atmospheric pressure. Cox's clock used two vessels containing mercury. Changes in atmospheric pressure caused mercury to move between the vessels, and the two vessels to move relative to each other. This movement acted as an energy source for the actual clock.
@@ -196,6 +200,194 @@ Credits:
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]], [[Thermodynamics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Physical Modeling (metodo)|Physical Modeling]], [[Error Propagation (metodo)|Error Propagation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Pulley (object)|Pulley]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Pulley (object)|Pulley]], [[Rope-String (object)|Rope/String]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1btNEa--kewT9exacZGxJ8Md8wa2j1qte/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HENXB2FVaGcLTN46WfrSwZAnBwO-sMEJ/view)
+
+
+<div class="qlang-split" data-lang="it"></div>
+
+Orologio di Cox (10 punti)
+
+Nel 1765, l'orologiaio britannico James Cox inventò un orologio la cui unica fonte di energia sono le fluttuazioni della pressione atmosferica. L'orologio di Cox utilizzava due recipienti contenenti mercurio. Le variazioni della pressione atmosferica facevano sì che il mercurio si spostasse tra i due recipienti e che questi si muovessero l'uno rispetto all'altro. Questo movimento fungeva da fonte di energia per l'orologio vero e proprio.
+
+Proponiamo un'analisi di questo dispositivo. Nel corso dell'analisi, assumiamo che
+
+- il campo gravitazionale terrestre $\vec{g} = -g\,\vec{u}_z$ è uniforme con $g = 9.8\ \text{m}\cdot\text{s}^{-2}$ e $\vec{u}_z$ vettore unitario;
+- tutti i liquidi sono incomprimibili e la loro densità è indicata con $\rho$;
+- non si terranno in considerazione gli effetti della tensione superficiale;
+- Si trascurano le variazioni della pressione atmosferica con l'altitudine;
+- La temperatura ambiente $T_a$ è uniforme e tutte le trasformazioni sono isoterme.
+
+Fig. 1. Veduta artistica dell'orologio di Cox
+
+### Parte A - Trazione su un tubo sommerso
+
+Consideriamo innanzitutto un bagno d'acqua che occupa lo spazio seminfinito $z \leq 0$. L'aria al di sopra di esso è a una pressione $P_a = P_0$. Un tubo cilindrico verticale di lunghezza $H = 1\ \text{m}$, area della sezione trasversale $S = 10\ \text{cm}^2$ e massa $m = 0.5\ \text{kg}$ viene immerso nel bagno. L'estremità inferiore del tubo è aperta, mentre l'estremità superiore è chiusa. Indichiamo con $h$ l'altitudine della sommità del tubo e con $z_\ell$ quella dell'acqua all'interno del tubo. Lo spessore delle pareti del tubo viene trascurato.
+
+Fig. 2. Schizzo del tubo in diverse configurazioni
+
+Partiamo dalla situazione in cui il tubo della Fig. 2 non contiene gas e la sua estremità superiore si trova al livello del bagno: in altre parole, $h = 0$ e $z_\ell = 0$ (caso a). Il tubo viene poi sollevato lentamente finché la sua estremità inferiore non raggiunge il livello del bagno. La forza di trazione esercitata sul tubo è indicata con $\vec{F} = F\,\vec{u}_z$.
+
+**A.1** Per la configurazione mostrata in Fig. 2 (caso b), esprimi la pressione $P_w$ nell'acqua in cima al tubo. Esprimi inoltre la forza $\vec{F}$ necessaria per mantenere il tubo in questa posizione. Le espressioni devono essere scritte in termini di $P_0$, $\rho$, $m$, $S$, $h$, $g$ e $\vec{u}_z$. *(0.2pt)*
+
+Vengono eseguiti tre esperimenti. In ciascuno di essi, il tubo viene sollevato dallo stato iniziale mostrato nella Fig. 2(a) alle condizioni specificate nella Tabella 1.
+
+| Esperimento | Liquido | $T_a$ ($^\circ$C) | $\rho$ ($\text{kg}\cdot\text{m}^{-3}$) | $P_\text{sat}$ (Pa) |
+|---|---|---|---|---|
+| 1 | Acqua | 20 | $1.00\times10^3$ | $2.34\times10^3$ |
+| 2 | Acqua | 80 | $0.97\times10^3$ | $47.4\times10^3$ |
+| 3 | Acqua | 99 | $0.96\times10^3$ | $99.8\times10^3$ |
+
+Tabella 1. Condizioni sperimentali e valori numerici delle grandezze fisiche per ciascun esperimento ($P_\text{sat}$ indica la pressione di vapore saturo del fluido puro)
+
+In ogni caso, studiamo l'evoluzione della forza $F$ che deve essere applicata per mantenere il tubo in equilibrio a un'altitudine $h$, con la pressione esterna fissata a $P_a = P_0 = 1.000\times10^5$ Pa. Sono possibili due comportamenti diversi.
+
+Comportamento A: $F$ aumenta linearmente da $F_0$ a $F_\text{max}$ mentre $h$ va da $0$ a $H$.
+
+Comportamento B: $F$ aumenta da $F_0$ a $F_\text{max}$ mentre $h$ passa da $0$ a $h^\star$, poi rimane costante a $F_\text{max}$ fino a $H$.
+
+**A.2** Per ogni esperimento, compilare la tabella nel foglio delle risposte per indicare il comportamento atteso e i valori numerici di $F_\text{max}$ e di $h^\star$ (quando pertinente), dove $F_\text{max}$ e $h^\star$ sono definiti nelle figure che illustrano i due comportamenti. *(0.8pt)*
+
+Quando sostituiamo l'acqua con il mercurio liquido (le cui proprietà sono riportate di seguito), si osserva il comportamento B.
+
+| Liquido | $T_a$ ($^\circ$C) | $\rho$ ($\text{kg}\cdot\text{m}^{-3}$) | $P_\text{sat}$ (Pa) |
+|---|---|---|---|
+| Mercurio | 20 | $13.5\times10^3$ | 0.163 |
+
+**A.3** Esprimi l'errore relativo, indicato con $\varepsilon$, commesso quando valutiamo la forza massima $F_\text{max}$ trascurando $P_\text{sat}$ rispetto a $P_0$. Indica il valore numerico di $\varepsilon$. *(0.3pt)*
+
+### Parte B - Tubo barometrico a due sezioni
+
+D'ora in poi, lavoriamo con il mercurio (densità $\rho = 13.5\times10^3\ \text{kg}\cdot\text{m}^{-3}$) alla temperatura ambiente $T_a = 20\ ^\circ\text{C}$ e prendiamo $P_\text{sat} = 0$.
+
+Consideriamo un tubo con un serbatoio in cima, modellato come due cilindri sovrapposti di dimensioni diverse, come mostrato nella Fig. 3.
+
+- la parte inferiore (ancora chiamata tubo) ha area della sezione trasversale $S_t$ e altezza $H_t = 80\ \text{cm}$;
+- La parte superiore (detta bulbo) ha area della sezione trasversale $S_b > S_t$ e altezza $H_b = 20\ \text{cm}$.
+
+Questo tubo a due sezioni viene immerso in un bagno liquido semi-infinito.
+
+Fig. 3. Schizzo del tubo barometrico a due parti
+
+Come nella Parte A, il sistema è predisposto in modo che il tubo non contenga aria. Individuiamo la posizione verticale del tubo mediante l'altitudine $h_t$ del punto di giunzione tra il tubo e il bulbo. L'altezza della colonna di mercurio è nuovamente indicata con $z_\ell$. La forza $\vec{F}$ che deve essere applicata per mantenere il tubo in equilibrio nella configurazione mostrata nella Fig. 3 può ora essere espressa come
+
+$$\vec{F} = \left(m_\text{tb} + m_\text{add}\right)g\,\vec{u}_z \quad (1)$$
+
+dove $m_\text{tb}$ è la massa totale del tubo a due parti (quando è vuoto di mercurio).
+
+**B.1** Sul foglio delle risposte, colora l'area corrispondente al volume di mercurio liquido responsabile della comparsa del termine $m_\text{add}$ nell'equazione (1). *(0.3pt)*
+
+La massa $m_\text{add}$ dipende sia dall'altezza $h_t$ sia dalla pressione atmosferica $P_a$. Per la domanda successiva, si assuma che la pressione atmosferica sia fissata a $P_a = P_0 = 1.000\times10^5$ Pa. Partendo dalla situazione in cui il sistema è completamente immerso, il tubo viene sollevato lentamente finché la sua base non risulta a filo con il bagno liquido.
+
+**B.2** Traccia l'andamento della massa $m_\text{add}$ in funzione di $h_t$ per $h_t \in [-H_b, H_t]$. Sul grafico, fornisci l'espressione delle pendenze dei diversi segmenti, nonché il valore analitico $h_t$ di eventuali punti angolosi, in termini di $P_0$, $\rho$, $g$, $S_b$, $S_t$, $H_b$ e $H_t$. *(1.4pt)*
+
+Quando il sistema viene sollevato mentre la pressione è di $P_a = P_0 = 10^5$ Pa, ci fermiamo quando la superficie libera del liquido si trova al centro della campana. Il valore di $h_t$ è fisso e poi osserviamo variazioni nella massa $m_\text{add}$ dovute alle variazioni della pressione atmosferica descritte da
+
+$$P_a(t) = P_0 + P_1(t) \quad (2)$$
+
+dove $P_0$ indica il valore medio e $P_1$ è un termine perturbativo. Modelliamo $P_1$ mediante una funzione triangolare periodica con ampiezza $A = 5\times10^2$ Pa e periodo $\tau_1$ di 1 settimana.
+
+Fig. 4. Modello semplificato del termine perturbativo $P_1(t)$
+
+**B.3** Dato che $S_t = 5\ \text{cm}^2$ e $S_b = 200\ \text{cm}^2$, esprimi l'ampiezza $\Delta m_\text{add}$ delle variazioni della massa $m_\text{add}$ nel tempo, poi indicane il valore numerico. *Si assuma che la superficie del liquido rimanga sempre all'interno del bulbo.* *(0.3pt)*
+
+### Parte C - Orologio di Cox
+
+Il vero meccanismo sviluppato da Cox è complesso (Fig. 5). Studiamo una versione semplificata, rappresentata nella Fig. 6 e descritta di seguito.
+
+- una cisterna di fondo cilindrica contenente un bagno di mercurio;
+- Un tubo barometrico a due parti, identico a quello studiato nella parte B e ancora completamente privo di aria, viene immerso nel bagno;
+- la cisterna e il tubo a due parti sono ciascuno sospesi da un cavo. Entrambi i cavi (supposti inestensibili e di massa trascurabile) passano attraverso un sistema di pulegge ideali e terminano fissati ai due lati della stessa massa $M$, la quale può scorrere su una superficie orizzontale;
+- Il volume totale di mercurio liquido contenuto nel sistema è $V_\ell = 5\ \text{L}$.
+
+L'altezza, la sezione trasversale e le masse di ciascuna parte sono riportate nella Tabella 2. La posizione della massa $M$ è specificata mediante la coordinata $x$ del suo centro di massa. Si considera l'attrito secco tra il supporto orizzontale e la massa $M$, senza distinzione tra coefficienti statici e dinamici; il modulo di questa forza quando si verifica lo scorrimento è indicato con $F_s$.
+
+Due fermi limitano lo spostamento della massa $M$ in modo che $-X \leq x \leq X$ (con $X > 0$). Si supponga che il valore di $X$ garantisca che
+
+- il fondo del tubo a due parti non tocca mai il fondo della cisterna né esce dal bagno liquido;
+- l'altitudine $z_\ell$ della colonna di mercurio si trova sempre nel bulbo superiore.
+
+Fig. 5. Orologio di Cox reale (senza mercurio)
+
+Fig. 6. Schizzo del sistema che modella l'orologio
+
+| Riferimento | Nome | Altezza | Area della sezione trasversale | Massa a vuoto |
+|---|---|---|---|---|
+| 1 | cisterna | $H_c = 30\ \text{cm}$ | $S_c = 210\ \text{cm}^2$ | $m_c$ |
+| 2 | parte tubolare del tubo barometrico | $H_t = 80\ \text{cm}$ | $S_t = 5\ \text{cm}^2$ | massa totale del tubo barometrico: $m_\text{tb}$ |
+| 2' | bulbo del tubo barometrico | $H_b = 20\ \text{cm}$ | $S_b = 200\ \text{cm}^2$ | |
+
+Tabella 2. Dimensioni e notazioni per il sistema modello
+
+Il sistema evolue in contatto con l'atmosfera, la cui pressione fluctua come in Fig. 4 (ancora con ampiezza $A = 5\times10^2$ Pa e periodo $\tau_1 = 1$ settimana). All'inizio $t = 0$, la massa $M$ è in quiete in $x = 0$ e le tensioni esercitate dalle due funi su entrambi i lati della massa $M$ sono in equilibrio mentre $P_1(0) = 0$. Definiamo
+
+$$\xi = \frac{S_b + S_c - S_t}{S_b S_c}\frac{F_s}{A} \simeq \frac{S_b + S_c}{S_b S_c}\frac{F_s}{A} \quad (3)$$
+
+dove l'ultima espressione utilizza quel $S_t \ll S_b, S_c$ (che supporremo valido fino alla fine del problema).
+
+**C.1** Determina la soglia $\xi^\star$ tale che $M$ rimanga indefinitamente in quiete quando $\xi > \xi^\star$. *(1pt)*
+
+Solo per la prossima domanda, si supponga che la massa $M$ sia temporaneamente bloccata a $x = X$.
+
+**C.2** Fornire un'espressione per la forza di tensione totale $\vec{T} = T\,\vec{u}_x$ che agisce sulla massa $M$ a causa della tensione in due cavi in questa posizione, quando $P_1 = 0$, in termini di $\rho$, $g$, $X$ e delle sezioni trasversali pertinenti. *(1pt)*
+
+Quando $\xi < \xi^\star$, ricominciando da $x = 0$ e $P_1 = 0$, per $t \geq 0$ si possono osservare due comportamenti diversi. Per distinguerli, dobbiamo introdurre un altro parametro.
+
+$$\lambda = \frac{2\left(S_b - S_t\right)}{S_b}\frac{\rho g X}{A} \simeq \frac{2\rho g X}{A} \quad (4)$$
+
+**C.3** Completa la tabella nel foglio delle risposte per indicare la condizione in cui si ottiene ciascun regime. Le condizioni devono essere espresse come disuguaglianze riguardanti $\xi$ e/o $\lambda$. Inoltre, traccia le variazioni di $x(t)/X$ in funzione di $t \in [0, 3\tau_1]$ che siano coerenti con le variazioni di $P_1(t)/A$ già presenti. *Non è richiesta la specificazione delle coordinate dei punti notevoli.* *(2 pt)*
+
+Nel vero orologio di Cox, l'energia fornita dal meccanismo viene immagazzinata mediante un sistema a cricchetti e utilizzata per sollevare un contrappeso, come in un orologio tradizionale. Nel modello semplificato qui studiato, l'energia recuperata dall'orologio corrisponde all'energia dissipata dalla forza di attrito esercitata dalla superficie orizzontale sulla massa $M$. D'ora in poi, si assume che il sistema sia dimensionato in modo da funzionare nel regime che consente all'orologio di recuperare energia. Si assume inoltre che sia stato raggiunto il regime permanente. Si denota con $W$ l'energia dissipata dalla forza di attrito solido durante un periodo $\tau_1$, la quale può essere espressa solo in termini di $F_s$ e $X$.
+
+A parità di altre condizioni, $F_s$ e $X$ possono essere regolati per massimizzare l'energia $W$; indichiamo con $F_s^\star$ e $X^\star$ i rispettivi valori nella situazione ottimale.
+
+**C.4** Considerando $S_b \simeq S_c$ e $S_t \ll S_b$, determina le espressioni per $F_s^\star$ e $X^\star$ in funzione di $\rho$, $g$, $S_c$ e $A$. Esprimi l'energia massima corrispondente $W^\star$, quindi calcola il suo valore numerico con $A = 5\times10^2$ Pa. *(1pt)*
+
+Indichiamo con $W^\star_\text{pr}$ il lavoro delle forze della pressione atmosferica ricevuto dal sistema nella situazione ottimale durante un intervallo $\tau_1$.
+
+**C.5** Esprimi $W^\star_\text{pr}$, poi calcola il rapporto $W^\star/W^\star_\text{pr}$. Potrebbe essere utile rappresentare l'evoluzione del sistema in un diagramma $(P, V)$, in cui $V$ è il volume del sistema. *(1.7pt)*
+
+Crediti: [1]: Bruno Vacaro; [2]: Victoria and Albert Museum, Londra.
+
+<!--fig:start-->
+**p.1** — Veduta artistica dell'orologio di Cox
+![[_attachments/exam-theory-Q2/exam-theory-Q2_p1_f1.png]]
+<!--fig:end-->
+
+<!--fig:start-->
+**p.1** — Schema del tubo in diverse configurazioni
+![[_attachments/exam-theory-Q2/exam-theory-Q2_p1_f2.png]]
+<!--fig:end-->
+
+<!--fig:start-->
+**p.2** — Comportamenti A e B della forza
+![[_attachments/exam-theory-Q2/exam-theory-Q2_p2_f3.png]]
+<!--fig:end-->
+
+<!--fig:start-->
+**p.3** — Schema del tubo barometrico bipartito
+![[_attachments/exam-theory-Q2/exam-theory-Q2_p3_f4.png]]
+<!--fig:end-->
+
+<!--fig:start-->
+**p.4** — Termine perturbativo triangolare semplificato
+![[_attachments/exam-theory-Q2/exam-theory-Q2_p4_f5.png]]
+<!--fig:end-->
+
+<!--fig:start-->
+**p.5** — Orologio di Cox reale senza mercurio
+![[_attachments/exam-theory-Q2/exam-theory-Q2_p5_f6.png]]
+<!--fig:end-->
+
+<!--fig:start-->
+**p.5** — Schema del sistema che modella l'orologio
+![[_attachments/exam-theory-Q2/exam-theory-Q2_p5_f7.png]]
+<!--fig:end-->
+
+**Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]], [[Thermodynamics]]
+**Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Physical Modeling (metodo)|Physical Modeling]], [[Error Propagation (metodo)|Error Propagation]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Pulley (object)|Pulley]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1btNEa--kewT9exacZGxJ8Md8wa2j1qte/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HENXB2FVaGcLTN46WfrSwZAnBwO-sMEJ/view)

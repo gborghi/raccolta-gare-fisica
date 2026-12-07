@@ -10,6 +10,17 @@ pdf: gare di altri paesi/Brasile/OBF2016_Provas/OBF_2016_F3_provas/TeoN2f3.pdf
 cluster: Meccanica
 n_problemi: '12'
 tags:
+  - topic/fluid-mechanics
+  - topic/rotational-dynamics
+  - topic/newtonian-mechanics
+  - topic/rigid-body-statics
+  - topic/thermodynamics
+  - topic/elasticity-e-materials
+  - topic/geometric-optics
+  - topic/oscillations-e-waves
+  - topic/conservation-of-energy
+  - topic/magnetism
+  - topic/conservation-of-momentum
   - kg/prova
   - anno/2016
   - paese/Brasile

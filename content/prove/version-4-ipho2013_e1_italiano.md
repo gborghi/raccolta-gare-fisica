@@ -418,4 +418,7 @@ Figure 1.8 How to place the laser distance meter on the angled iron profile
 ![[_attachments/Version 4 IPhO2013_E1_italiano/Version 4 IPhO2013_E1_italiano_p10_f10.png]]
 <!--fig:end-->
 
+**Topic:** [[Geometric Optics]], [[Wave Optics]], [[Oscillations & Waves]]
+**Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Ray Tracing (metodo)|Ray Tracing]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
 **Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1hzdHAhuYLQgwtcz2OAADmzpCH0pe8QkM/view)

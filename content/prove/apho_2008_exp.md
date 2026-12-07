@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2008 — Sperimentale — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/4,multidisciplina/mono,object/mirror,object/disk"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2008 — Sperimentale — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/4,multidisciplina/mono,object/mirror,object/disk,topic/oscillations-e-waves,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -198,105 +198,105 @@ where $c = 343\ \text{m/s}$ is the speed of sound in air in the audible range at
 
 <div class="qlang-split" data-lang="it"></div>
 
-La fisica dell'onda sonora (20 punti)
+### La fisica dell'onda sonora (20 punti)
 
-Il nostro ambiente è pieno di suoni e effetti sonori. Questo problema sperimentale è legato agli effetti ultrasuonici e sonori e consiste in quattro parti. Nella parte 1 si devono acquisire le caratteristiche del sistema di microfono ad ultrasuoni. In seguito osserveremo e spiegheremo i fenomeni di interferenza, poi studieremo l'effetto Doppler, e infine determineremo la soglia dell'udito umano e del potere di risoluzione.
+Il nostro ambiente è pieno di suoni ed effetti sonori. Questo problema sperimentale è legato agli effetti ultrasonici e sonici e si compone di quattro parti. Nella Parte 1 si devono acquisire le caratteristiche del sistema di microfoni ultrasonici. Successivamente osserveremo e spiegheremo i fenomeni di interferenza, poi studieremo l'effetto Doppler e infine determineremo la soglia dell'udito umano e la capacità risolutiva.
 
-#### Lista di apparecchi e materiali
+#### Elenco di apparecchiature e materiali
 
- etichetta Component Q'ty  etichetta Component Q'ty 
+| label | Component | Q'ty | label | Component | Q'ty |
 |---|---|---|---|---|---|
- Un Generatore di Funzioni  1  K  Porta Magnetico Specchio con regolare  1 
- B  Ultrasonic Amplifier  1  L  Disco rotativo 
-∙ C ∙ AC Millivoltmeter ∙ 1 ∙ M ∙ Un motore collegato alla panchina ottica ∙ 1 ∙
-♬ D ♬ Contiere frequenza 1 ♬ N ♬ Cable coaxiali di connessione 4 ♬
-♬ E ♬ Variabile alimentazione DC ♬ 1 ♬ O ♬ Tenitore rotante con angolo mititore ♬ 1 ♬
-♬ F ♬ Transduttore ad ultrasuoni per la fonte (Rossa etichettata) ♬ P ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F ♬ F  ♬ F   ♬ F      ♬ F           ♬ F                                                                                                                                                                                                          
-♬ G ♬ Microfono ad ultrasuoni per il rilevatore (tipo blu) ♬ 1 ♬ R ♬ Banchetta ottica ♬ 1 ♬
-♬ H ♬ Tenitore di sorgente ♬ 1 ♬ T ♬ Resistenza variabile ♬ 1 ♬
-# # Sono il detettore # # il governante #
-# J  Metal Mirror / Riflettore # 1 
+| A | Generatore di funzioni | 1 | K | Supporto magnetico per specchio con riga | 1 |
+| B | Amplificatore ultrasonico | 1 | L | Disco rotante | |
+| C | Millivoltmetro AC | 1 | M | Motore fissato alla bancata ottica | 1 |
+| D | Contatore di frequenza | 1 | N | Cavi coassiali di collegamento | 4 |
+| E | Alimentatore DC variabile | 1 | O | Supporto rotante con misuratore di angolo | 1 |
+| F | Trasduttore ultrasonico per sorgente (etichettato in rosso) | 1 | P | Cuffie stereo | 1 |
+| G | Microfono ultrasonico per rilevatore (etichettato in blu) | 1 | R | Bancata ottica | 1 |
+| H | Supporto per sorgente | 1 | T | Resistore variabile (reostato) | 1 |
+| I | Supporti per rilevatore | 1 | | Riga | |
+| J | Specchio metallico / Riflettore | 1 | | | |
 
 ![[APhO_2008_exp_p1_f1.png]]
-**Figura 1. Apparecchi e materiali**
+**Figura 1. Apparato e materiali**
 
-##### Notte per strumenti
+#### Note sugli strumenti
 
-**Generatore di funzioni sintetizzate (articolo A).** Il pulsante di alimentazione può essere premuto per "ON" e premuto di nuovo per "OFF". Selezionare la gamma di frequenze e usare il pulsante appropriato: per spostare il cursore nel display principale (punto di modifica della frequenza) utilizzare la chiave "4" o "5" dopo aver premuto la chiave SHIFT; per specificare l'unità di frequenza utilizzare la chiave "9" per kHz con la chiave SHIFT. La frequenza verrà visualizzata sul display principale. Per vedere la tensione del segnale prodotto dal generatore, utilizzare il pulsante V/F con il tasto SHIFT. Utilizzare il pulsante di regolazione della frequenza per regolare la frequenza appropriata. Per modificare l'ampiezza del segnale, utilizzare il pulsante di controllo dell'ampiezza. È necessario accendere la "Tap di controllo di uscita ON/OFF", altrimenti il generatore non invierà il segnale al microfono. Non utilizzare il "Controllo di dovere" nella situazione di onde sinusoide.
+**Generatore di funzioni sintetizzato (Oggetto A).** Il pulsante di accensione può essere premuto per l'"ON" e premuto di nuovo per l'"OFF". Selezionare l'intervallo di frequenza e utilizzare il pulsante appropriato: per spostare il cursore nel display principale (punto di modifica della frequenza), utilizzare il tasto "4" o "5" dopo aver premuto il tasto SHIFT; per specificare l'unità di frequenza, utilizzare il tasto "9" per kHz con il tasto SHIFT. La frequenza verrà visualizzata nel display principale. Per vedere la tensione del segnale prodotto dal generatore, utilizzare il pulsante V/F con il tasto SHIFT. Utilizzare la manopola di regolazione della frequenza per sintonizzare la frequenza appropriata. Per modificare l'ampiezza del segnale, utilizzare la manopola di controllo dell'ampiezza. È necessario attivare il "pulsante ON/OFF del controllo dell'uscita"; in caso contrario, il generatore non invierà il segnale al microfono. Non utilizzare il "controllo del rapporto di lavoro" nella situazione della forma d'onda sinusoidale.
 
-**Adaptor di amplificatore (punto B).** L'amplificatore stesso non fa nulla; funge semplicemente da adattatore per collegare i connettori che altrimenti non sarebbero compatibili.
+**Adattatore per amplificatore (oggetto B).** L'amplificatore in sé non fa nulla; serve semplicemente come adattatore per collegare spine che altrimenti non sarebbero compatibili.
 
-**AC Millivoltmeter (Item C).** Collegare un cavo di tipo BNC dall'Adaptor dell'Amplificatore al terminale INPUT. Imposta la gamma a $100\ \text{V}$ e accendi la potenza. Altere il interruttore del selettore RANGE fino a quando il puntatore si trova in una posizione $\geq 1/3$ della scala completa, in modo da poter facilmente prendere la lettura. Il numero scritto sul switch del selettore indica il valore massimo misurabile in tale gamma.
+**Millivoltmetro AC (Articolo C).** Collegare un cavo di tipo BNC dall'Adattatore dell'amplificatore al terminale INPUT. Impostare la PORTATA su $100\ \text{V}$ e accendere l'alimentazione. Modificare l'interruttore selettore della PORTATA finché la lancetta non si trova in una posizione corrispondente a $\geq 1/3$ della scala completa, in modo da poter effettuare agevolmente la lettura. Il numero riportato sull'interruttore selettore indica il valore massimo misurabile in quella portata.
 
-**Controlatore di frequenza (articolo D).** Collegare il cavo del segnale al connettore "Input di segnale". Accendi il contatore di frequenza. Presi il Freq. il pulsante" e il pulsante "Tempo"; il contatore di frequenza sarà pronto per la misurazione.
+**Contatore di frequenza (Articolo D).** Collegare il cavo del segnale al connettore "Ingresso segnale". Accendere il contatore di frequenza. Premere il "Pulsante Freq." e il "Pulsante Tempo"; il contatore di frequenza sarà pronto per la misurazione.
 
-> **Cauzione:** Assicurarsi di spegnere l'alimentazione dell'attrezzatura prima di collegare/ spegnere tutte le connessioni, altrimenti si verificheranno danni all'attrezzatura o ai sensori.
+> **Attenzione:** Assicurarsi di spegnere l'alimentazione dell'attrezzatura prima di collegare o scollegare tutte le connessioni; in caso contrario, si verificheranno danni all'attrezzatura o ai sensori.
 
 ---
 
-### PARTE 1 Caratteristiche del sistema di microfono (3 punti)
+### PARTE 1. Caratteristiche del sistema microfonico (3 punti)
 
-**Introduzione.** La proprietà chiamata piezoelettricità fornisce un conveniente accoppiamento tra oscillazioni meccaniche di un cristallo, che si verificano a una frequenza molto nettamente definita, e le proprietà elettriche di un circuito di cui il cristallo è parte. I materiali piezoelettrici sono utilizzati per convertire segnali elettrici e sonori tra loro. Ma si distinguono per la loro frequenza di lavoro ben specificata. Pertanto, in questa parte sperimentale, dobbiamo determinare le proprietà fisiche del microfono, che è fatto di materiale piezoelettrico, prima di usarlo.
+**Introduzione.** La proprietà detta piezoelettricità consente un accoppiamento comodo tra le oscillazioni meccaniche di un cristallo, che avvengono a una frequenza molto nettamente definita, e le proprietà elettriche di un circuito di cui il cristallo fa parte. I materiali piezoelettrici vengono utilizzati per convertire reciprocamente segnali elettrici e sonori. Tuttavia, si distinguono per il fatto di avere un intervallo di frequenze di funzionamento ben specificato. Pertanto, in questa parte sperimentale, prima di utilizzare il microfono, che è realizzato in materiale piezoelettrico, dobbiamo determinarne le proprietà fisiche.
 
-**Lista di componenti:** Generatore di funzione (FG); amplificatore ad ultrasuoni; AC Millivoltmeter (MV); tenitore di rotazione con angolo; trasduttore ad ultrasuoni per la fonte (S) con tenitore; microfono ad ultrasuoni per il rilevatore (D) con tenitore; due cavi coaxiali di connessione; calcolatore.
+**Elenco dei componenti:** Generatore di funzioni (FG); Amplificatore ultrasonico; Millivoltmetro a corrente alternata (MV); Supporto rotante con goniometro; Trasduttore ultrasonico per la sorgente (S) con supporto; Microfono ultrasonico per il rilevatore (D) con supporto; Due cavi coassiali di collegamento; Calcolatrice.
 
-**Esperimenti e procedure.** Utilizziamo due microfoni ad ultrasuoni, uno utilizzato come fonte di segnale (tipo rosso) e l'altro come ricevitore di segnale (tipo blu). La fonte riceve il segnale dal generatore di funzione (FG) attraverso l'amplificatore e converte il segnale in un'onda sonora. Il ricevitore di segnale (il rilevatore), collegato a un preamplificatore, riceve l'onda sonora emessa dalla fonte e la converte in un segnale elettrico. La tensione del segnale di uscita è misurata con il millivoltmeter AC.
+**Esperimenti e procedure.** Utilizzeremo due microfoni ultrasonici: uno di essi sarà impiegato come sorgente del segnale (etichettato in rosso) e l'altro come ricevitore del segnale (etichettato in blu). La sorgente riceve il segnale dal generatore di funzioni (FG) tramite l'amplificatore e converte il segnale in un'onda sonora. Il ricevitore del segnale (il rilevatore), collegato a un preamplificatore, riceve l'onda sonora emessa dalla sorgente e la converte in un segnale elettrico. La tensione del segnale di uscita viene misurata dal millivoltmetro a corrente alternata.
 
-> **Insigni:** La tensione del segnale dato alla fonte (S) deve essere regolata intorno a $1\ \text{V}$. Se è più di questo, l'onda ad ultrasuoni sarà satura e influenzerà il risultato. I microfoni sono collocati nel supporto rotante e collegati a un circuito elettrico con il sistema di amplificatore ad ultrasuoni. La distanza tra la fonte e il rilevatore non deve essere modificata durante l'esperimento. Assicurarsi che i microfoni siano posizionati paralleli alla base del supporto e che gli assi dei microfoni siano sulla stessa linea.
+> **Suggerimenti:** La tensione del segnale fornito alla sorgente (S) dovrebbe essere regolata intorno a $1\ \text{V}$. Se è superiore a questo valore, l'onda ultrasonica sarà saturata e ciò influenzerà il tuo risultato. I microfoni sono collocati nel supporto rotante e collegati a un circuito elettrico secondo lo schema dell'amplificatore ultrasonico. La distanza tra la sorgente e il rilevatore non deve essere modificata durante l'esperimento. Assicurati che i microfoni siano disposti parallelamente alla base del supporto e che gli assi dei microfoni giacciano sulla stessa linea.
 
-**1a. (1.5 punti)** Cambiando la frequenza del segnale dal FG, misurare la tensione del segnale di uscita convertito dal rilevatore. Misurare nella gamma di frequenza di ingresso da $30\ \text{kHz}$ a $50\ \text{kHz}$ e assicurarsi che la frequenza del segnale inviato alla fonte rimanga in questa gamma data. Altrimenti il microfono sarà danneggiato o fuori uso. Impostare la tensione del segnale proveniente dal FG intorno a $1\ \text{V}$. Introdurre i dati misurati nella tabella 1A. Tracciare il grafico utilizzando i dati misurati. Tracciare la tensione del segnale rms misurata vs. frequenza e determinare le frequenze di interruzione $f_1$, $f_2$ in cui la tensione del segnale rms misurata scende a $1/\sqrt{2}$ del valore massimo misurato. Determina quindi la larghezza di banda $\Delta f = f_2 - f_1$. Determinare la frequenza di lavoro $f_w$ (al quale la tensione del segnale del rilevatore è massima) a partire dai risultati ottenuti.
+**1a. (1,5 punti)** Modificando la frequenza del segnale proveniente dal FG, misura la tensione del segnale di uscita convertito dal rilevatore. Esegui le misurazioni nell'intervallo di frequenza di ingresso da $30\ \text{kHz}$ a $50\ \text{kHz}$, e assicurati che la frequenza del segnale inviato alla sorgente rimanga all'interno di questo intervallo specificato. In caso contrario, il microfono subirà danni o andrà fuori uso. Imposta la tensione del segnale proveniente dal FG intorno a $1\ \text{V}$. Inserisci i dati misurati nella Tabella 1A. Traccia il grafico utilizzando i dati misurati. Rappresenta graficamente la tensione efficace misurata del segnale in funzione della frequenza e determina le frequenze di taglio $f_1$, $f_2$, alle quali la tensione efficace misurata del segnale scende a $1/\sqrt{2}$ del valore massimo misurato. Di conseguenza, determina la larghezza di banda $\Delta f = f_2 - f_1$. A partire dai risultati ottenuti, determina la frequenza di funzionamento $f_w$ (a cui la tensione del segnale proveniente dal rilevatore raggiunge il valore massimo).
 
-**1b. 1, 5 punti)** Impostare la frequenza dal FG alla frequenza di lavoro. Determinare la dipendenza angolare dell'intensità del segnale di uscita dalla posizione del rilevatore rispetto alla sorgente. Scrivere i dati misurati nella tabella 1B. Tracciare un grafico della dipendenza del rapporto di tensione $A(\varphi)/A(0)$ sull'angolo $\varphi$, dove $A(\varphi)$ e $A(0)$ sono rispettivamente le tensioni del segnale di uscita all'angolo $\varphi$ e $0°$. La direzione $\varphi = 0°$ ha la massima rilevazione ed è chiamata asse della fonte. Trova i valori angolari a cui la tensione del segnale rilevato diminuisce 2 e 3 volte.
+**1b. (1,5 punti)** Imposta la frequenza proveniente dal FG sulla frequenza di lavoro. Determina la dipendenza angolare dell'intensità del segnale di uscita dalla posizione del rilevatore rispetto alla sorgente. Inserisci i dati misurati nella Tabella 1B. Traccia un grafico della dipendenza del rapporto di tensione $A(\varphi)/A(0)$ dall'angolo $\varphi$, dove $A(\varphi)$ e $A(0)$ sono le tensioni del segnale di uscita all'angolo $\varphi$ e all'angolo $0°$, rispettivamente. La direzione $\varphi = 0°$ presenta il rilevamento massimo ed è detta asse della sorgente. Determina i valori angolari ai quali la tensione del segnale rilevato diminuisce di 2 e di 3 volte.
 
 ---
 
 ### PARTE 2. Interferenza delle onde (6 punti)
 
-**Introduzione.** Un modello di onde in piedi è un modello vibrazionale creato all'interno di un mezzo quando le onde riflesse da uno specchio interferiscono con le onde incidenti dalla fonte. Le onde interferiscono in modo tale che ci siano punti di non spostamento prodotti nelle stesse posizioni lungo il mezzo. Questi punti lungo il mezzo sono noti come nodi ****. Ci sono altri punti lungo il mezzo che subiscono vibrazioni tra un grande spostamento positivo e un grande spostamento negativo. Questi punti sono noti come **antinodi**.
+**Introduzione.** Uno schema di onda stazionaria è uno schema vibrazionale che si forma all'interno di un mezzo quando le onde riflesse da uno specchio interferiscono con le onde incidenti provenienti dalla sorgente. Le onde interferiscono in modo tale che, lungo il mezzo, in posizioni identiche si formano punti di spostamento nullo. Questi punti lungo il mezzo sono noti come **nodi**. Lungo il mezzo vi sono altri punti che subiscono vibrazioni tra uno spostamento fortemente positivo e uno fortemente negativo. Questi punti sono noti come **ventri**.
 
-**Lista di componenti:** Generatore di funzione (A); amplificatore ad ultrasuoni (B); AC millivoltmeter (C); trasduttore ad ultrasuoni per fonte (F) con portatore (H); microfono ad ultrasuoni per rilevatore (G) con portatore (I); specchio metallico (J) e portatore magnetico con regola (K); banco ottico (R); due cavi coaxiali di connessione (N); calcolatore (X).
+**Elenco dei componenti:** Generatore di funzioni (A); Amplificatore ultrasonico (B); Millivoltmetro a corrente alternata (C); Trasduttore ultrasonico per la sorgente (F) con supporto (H); Microfono ultrasonico per il rilevatore (G) con supporto (I); Specchio metallico (J) e supporto magnetico con riga (K); Banco ottico (R); Due cavi coassiali di collegamento (N); Calcolatrice (X).
 
-Descrizione degli esperimenti
+#### Descrizione degli esperimenti
 
-**2a. Studi di interferenza d'onda (1,6 punti).** Con gli strumenti 18 mostrati nell'elenco di cui sopra, assemblare la configurazione sperimentale mostrata nella figura. 2.1 e studiare l'interferenza dell'onda. Per ridurre eventuali interferenze indesiderate, si deve essere cauti e mettere a distanza altri strumenti dal rilevatore. Connettere il generatore di funzioni alla sorgente e impostare la frequenza a $40\ \text{kHz}$.
+**2a. Studio dell'interferenza delle onde (1,6 punti).** Utilizzando gli strumenti 1–8 indicati nell'elenco sopra, montare il dispositivo sperimentale mostrato nella Fig. 2.1 e studiare l'interferenza dell'onda. Per ridurre eventuali interferenze indesiderate, prestare attenzione e collocare gli altri strumenti lontano dal rilevatore. Collegare il generatore di funzioni alla sorgente e impostare la frequenza a $40\ \text{kHz}$.
 
 ![[APhO_2008_exp_p6_f1.png]]
-**Fig. 2.1. Studi di interferenza delle onde.** Pozizione A: Il rilevatore è posizionato tra la sorgente e lo specchio. Pozizione B: Il rilevatore è posto dietro la Fonte. S  Fonte, M  Specchio, D  Detector.
+**Fig. 2.1. Studio dell'interferenza delle onde.** Posizione A: il rilevatore è collocato tra la sorgente e lo specchio. Posizione B: il rilevatore è collocato dietro la sorgente. S — sorgente, M — specchio, D — rilevatore.
 
-**2a.1.** Metti il rilevatore nella posizione A (visto nella figura 2.1) e osserva la dipendenza del livello di segnale rilevato dalle posizioni S, M e D. Quando il rilevatore è troppo vicino alla fonte si verificano effetti poco chiari, quindi non misurare a distanza vicina alla fonte. Ricordate che il rilevatore ha sensibilità angolare. Il rilevatore deve essere posizionato per una misurazione ottimale.
+**2a.1.** Posizionare il rilevatore in posizione A (mostrata nella Figura 2.1) e osservare la dipendenza del livello del segnale rilevato dalle posizioni di S, M e D. Quando il rilevatore è troppo vicino alla sorgente, si verificheranno effetti poco chiari; pertanto, non effettuare misurazioni a breve distanza dalla sorgente. Ricordare che il rilevatore ha sensibilità angolare. Il rilevatore dovrebbe essere posizionato per ottenere una misurazione ottimale.
 
-**2a.2.** Metti il rilevatore nella posizione B (visto nella figura 2.1) e osserva la dipendenza del livello di segnale rilevato dalle posizioni di M e D. La posizione di S deve essere fissata.
+**2a.2.** Posizionare il rilevatore in posizione B (mostrata nella Figura 2.1) e osservare la dipendenza del livello del segnale rilevato dalle posizioni di M e D. La posizione di S deve essere fissa.
 
-**2a.3. Come è stato fatto nell'esperimento 2a.1, fissando le posizioni di S e D e spostando M, determinare sperimentalmente la lunghezza d'onda $\lambda$ dell'onda ultrasuonica.**
+**2a.3. Misura della lunghezza d'onda.** Come hai fatto nell'esperimento 2a.1, fissando le posizioni di S e D e spostando M, determina sperimentalmente la lunghezza d'onda $\lambda$ dell'onda ultrasonica.
 
-**2b. (2.8 punti)** Trova sperimentale le risposte corrette alle seguenti affermazioni. Scrittore "✓" per le risposte corrette o "" per le risposte errate sotto l'etichetta delle affermazioni scelte nella scheda Risposte.
+**2b. (2,8 punti)** Trova sperimentalmente le risposte corrette alle seguenti affermazioni. Scrivi "✓" per le risposte corrette o "✗" per quelle errate sotto l'etichetta delle affermazioni scelte nel tuo foglio delle risposte.
 
-a. L'onda in piedi sarà osservata tra S e M (Fig. 2.1). Questa onda in piedi si verifica per qualsiasi valore della distanza tra S e M.
+a. L'onda stazionaria sarà osservata tra S e M (Fig. 2.1). Questa onda stazionaria si verificherà per qualsiasi valore della distanza tra S e M.
 
-b. L' onda in piedi sarà osservata tra S e M. Questa onda fermata si verifica solo quando la distanza tra S e M è uguale a $n\lambda/2$, dove $n$ è un numero intero.
+b. L'onda stazionaria sarà osservata tra S e M. Questa onda stazionaria si verificherà solo quando la distanza tra S e M sarà uguale a $n\lambda/2$, dove $n$ è un numero intero.
 
-c. In entrambe le posizioni A e B il rilevatore rileva nodi e antinodi delle onde in piedi. Può essere dimostrato spostando le posizioni di S e M.
+c. Sia nella posizione A sia nella posizione B, il rilevatore individuerà nodi e ventri delle onde stazionarie. Ciò può essere dimostrato spostando le posizioni di S e M.
 
-d. L'onda in piedi si verifica per qualsiasi valore della distanza tra S e M. Può essere osservato sperimentalmente spostando la posizione di D. In posizione B il rilevatore rileva un alto livello di segnale quando la distanza tra S e M è $SM = n\lambda/4$, dove $n$ è un numero intero imparato.
+d. L'onda stazionaria si verificherà per qualsiasi valore della distanza tra S e M. Si può osservare sperimentalmente spostando la posizione di D. In posizione B, il rilevatore rileverà un livello elevato del segnale quando la distanza tra S e M sarà $SM = n\lambda/4$, dove $n$ è un numero intero dispari.
 
-e. Le posizioni dei nodi e degli antinodi sono immobili rispetto al telaio (banch) del laboratorio quando S e M sono spostati.
+e. Le posizioni dei nodi e degli antinodi sono immobili rispetto al sistema di riferimento del laboratorio (il banco) quando S e M vengono spostati.
 
-f. Quando la distanza tra S e M è aumentata, il livello dell'onda riflessa nella posizione B sarà periodico con amplitudine diminuente.
+f. Quando la distanza tra S e M aumenta, il livello dell'onda riflessa in posizione B sarà periodico con ampiezza decrescente.
 
-g. L'onda in piedi si verificherà solo tra S e M, ma dietro la Fonte verranno osservate le onde riflesse.
+g. L'onda stazionaria si formerà solo tra S e M, ma dietro la sorgente si osserveranno le onde riflesse.
 
-**2c. Studi di onde in posizione (punto 1,6).** Nella posizione B, se M è spostata, il rilevatore rileva i valori massimi e minimi del livello del segnale. In questi casi, si deve individuare se si è verificato un nodo o un antinodo sulla superficie dello specchio e della fonte. Se si identifica un nodo scrivete "N" e se si identifica un antinodo scrivete "A" nella tabella.
+**2c. Studio dell'onda stazionaria (1,6 punti).** In posizione B, se M viene spostato, il rilevatore rileverà i valori massimi e minimi del livello del segnale. In questi casi, individua se sulla superficie dello Specchio e della Sorgente si è verificato un nodo o un ventre. Se individui un nodo, scrivi "N" nella tabella; se individui un ventre, scrivi "A" nella tabella.
 
-♬ Condizione ♬ Alla superficie dello specchio ♬ Alla superficie della fonte ♬
+| Condizione | Sulla superficie dello Specchio | Sulla superficie della Sorgente |
 |---|---|---|
-# Quando D rileva il massimo #
-# Quando D rileva il minimo #
+| Quando D rileva il massimo | | |
+| Quando D rileva il minimo | | |
 
 ---
 
-### PARTE 3 L'effetto Doppler (8 punti)
+### PARTE 3. L'effetto Doppler (8 punti)
 
-La frequenza osservata e misurata di un segnale cambia in virtù del movimento relativo tra la fonte e l'osservatore. Questo è noto come effetto Doppler. La frequenza osservata è data dalle formule:
+La frequenza osservata e misurata di un segnale varia in virtù del moto relativo tra la sorgente e l'osservatore. Questo fenomeno è noto come effetto Doppler. La frequenza osservata è data dalle formule:
 
 $$
 f = f_0\,\frac{c - v_d}{c + v_s} \qquad \text{(Source and Detector receding)} \tag{1}
@@ -306,69 +306,62 @@ $$
 f = f_0\,\frac{c + v_d}{c - v_s} \qquad \text{(Source and Detector approaching)} \tag{2}
 $$
 
-in cui $f_0$ è la frequenza dell'onda emessa dalla sorgente, $c$ la velocità del suono nell'aria, $v_d$ la velocità del rilevatore e $v_s$ la velocità della sorgente.
+dove $f_0$ è la frequenza dell'onda emessa dalla sorgente, $c$ è la velocità del suono nell'aria, $v_d$ è la velocità del rilevatore e $v_s$ è la velocità della sorgente.
 
-**Lista di componenti:** Generatore di funzione (FG); amplificatore ad ultrasuoni; AC Millivoltmeter (MV); contatore di frequenze (FC); trasduttore ad ultrasuoni per la fonte (S) con portatore; microfono ad ultrasuoni per il rilevatore (D) con portatore; motore; disco rotante; alimentazione di corrente continua; banco ottico; cavi coaxiali di connessione.
+**Elenco dei componenti:** Generatore di funzioni (FG); Amplificatore ultrasonico; Millivoltmetro a corrente alternata (MV); Contatore di frequenza (FC); Trasduttore ultrasonico per la sorgente (S) con supporto; Microfono ultrasonico per il rilevatore (D) con supporto; Motore; Disco rotante; Alimentatore a corrente continua; Banco ottico; Cavi coassiali di collegamento.
 
-**Descrizione dell'esperimento.** La fonte (S) viene posizionata in modo che l'ultra suono colpisca i denti del disco rotante dal lato, e il rilevatore viene posizionato in modo che l'ultra suono riflesso sia rilevato in modo più efficace. La fonte è collegata all'uscita del generatore di funzione e il rilevatore al milivoltmeter da misurare (che rileva il livello di intensità sonora), come spiegato nella parte 1. Prima di iniziare l'esperimento, si dovrebbe verificare i cambiamenti nel livello di intensità del suono spostando manualmente il disco avanti e indietro. Se i cambiamenti nel livello di intensità sonora sono piccoli, si dovrebbe regolare correttamente la posizione della fonte sonora e del ricevitore. Se l'apparecchio non è adeguatamente regolato, può verificarsi un errore nelle misurazioni del livello di intensità sonora e della frequenza.
+**Descrizione dell'esperimento.** La sorgente (S) è posizionata in modo che gli ultrasuoni colpiscano i denti del disco in rotazione dal lato, e il rilevatore è posizionato in modo che gli ultrasuoni riflessi vengano rilevati in modo più efficace. La sorgente è collegata all'uscita del generatore di funzioni, e il rilevatore al millivoltmetro di misura (che rileva il livello di intensità sonora), come spiegato nella Parte 1. Prima di iniziare l'esperimento, si dovrebbero verificare le variazioni del livello di intensità sonora spostando manualmente il disco in avanti e indietro. Se le variazioni del livello di intensità sonora sono piccole, allora si dovrebbe regolare adeguatamente la posizione della sorgente sonora e del ricevitore. Se l'apparecchiatura non è regolata correttamente, potrebbe verificarsi un errore nelle misurazioni del livello di intensità sonora e della frequenza.
 
 - Accendi il motore del disco rotante.
-- Osservare i cambiamenti nella frequenza sonora aumentando delicatamente la tensione sul motore del disco rotante.
-- È necessario preparare gli strumenti per la misurazione della parte 3; si consiglia di utilizzare i risultati della parte 1 e della parte 2 (ad esempio, per impostare la frequenza di lavoro). Se non è possibile determinare la frequenza di lavoro, utilizzare $40\ \text{kHz}$ come frequenza di lavoro. Assicurarsi che la tensione del segnale del FG non sia satura.
+- Osserva le variazioni della frequenza sonora aumentando gradualmente la tensione sul motore del disco rotante.
+- È necessario preparare gli strumenti per la misurazione della Parte 3; si consiglia di utilizzare i risultati della Parte 1 e della Parte 2 (ad esempio, per impostare la frequenza di lavoro). Se non sei riuscito a determinare la frequenza di lavoro, utilizza $40\ \text{kHz}$ come frequenza di lavoro. Assicurati che la tensione del segnale proveniente dall'FG non sia saturata.
 
-**3a. Formula per il spostamento del suono da Doppler dal disco rotante (1,5 punti).** Una onda sonora proveniente dalla sorgente si riflette sul dente di seggia del disco rotante (Figura 1) e si verifica l'effetto Doppler. Se indichiamo con $v$ la velocità di movimento del dente di sega nella direzione $R$, ottieni una formula per $f$ in termini di $v$, $c$ e $f_0$ per questo caso. Assicurarsi che nell'impostazione sperimentale la dipendenza da angolo sia trascurabile o che l'incidente e gli angoli riflessi siano inferiori a $5°$. Scribire una formula semplificata per $\Delta f / f_0$ come funzione di $v/c$ utilizzando l'abbreviazione $\Delta f = |f - f_0|$, per il caso $v \ll c$, dove $f_0$ è la frequenza di lavoro. L'intera procedura di derivazione deve essere scritta sulla scheda di risposta.
+**3a. Formule per lo spostamento Doppler del suono proveniente dal disco rotante (1,5 punti).** Un'onda sonora proveniente dalla sorgente si riflette sul dente di sega del disco rotante (Figura 1) e si verifica l'effetto Doppler. Se indichiamo con $v$ la velocità di moto del dente di sega nella direzione $R$, si ricavi una formula per $f$ in funzione di $v$, $c$ e $f_0$ per questo caso. Si assicuri che, nell'allestimento sperimentale, la dipendenza angolare sia trascurabile oppure che gli angoli di incidenza e di riflessione siano inferiori a $5°$. Dall'espressione ottenuta, si scriva una formula semplificata per $\Delta f / f_0$ in funzione di $v/c$ utilizzando l'abbreviazione $\Delta f = |f - f_0|$, per il caso $v \ll c$, dove $f_0$ è la frequenza di lavoro. L'intera procedura di derivazione va scritta sul foglio delle risposte.
 
 ![[APhO_2008_exp_p9_f1.png]]
-**Figura 1. Il dente di seggia del disco rotante**
+**Figura 1. Il dente di sega del disco rotante**
 
-**3b. Calcoli dell'effetto Doppler dal disco rotante (1,4 punti).** Derivare l'espressione della velocità radial $v$ del punto medio del dente di sega in termini di velocità angolare $\Omega$ del disco rotante e $\Delta l$. (L'altezza del dente di seggia è $\Delta l = 4.37 \pm 0.05\ \text{mm}$, per ulteriori calcoli.)
+**3b. Calcoli sull'effetto Doppler relativo al disco rotante (1,4 punti).** Deriva l'espressione per la velocità radiale $v$ del punto medio della sega in funzione della velocità angolare $\Omega$ del disco rotante e di $\Delta l$. (L'altezza della sega è $\Delta l = 4.37 \pm 0.05\ \text{mm}$, per ulteriori calcoli.)
 
-**3c. L'effetto Doppler in funzione della tensione del motore (2,8 punti).** Misurare la frequenza del segnale ultrasuonico rilevato dal rilevatore in funzione della tensione del motore fino a $16\ \text{V}$. Tracciare un grafico $\Delta f$ vs $U$. Dal grafico in generale $U$, determinare il valore della tensione soglia $U_t$ da cui la variazione di $\Delta f$ va a zero e la pendenza del grafico con errore di misura.
+**3c. L'effetto Doppler in dipendenza dalla tensione del motore (2,8 punti).** Misura la frequenza del segnale ultrasonico rilevato dal rilevatore in funzione della tensione del motore fino a $16\ \text{V}$. Traccia un grafico di $\Delta f$ in funzione di $U$. Dal grafico, per valori elevati di $U$, determina il valore della tensione di soglia $U_t$ a partire dalla quale la variazione di $\Delta f$ diventa nulla, nonché la pendenza del grafico, con l'errore di misura.
 
-> **Insigni:** Fa' girare il disco rotante in direzione Clockwise (CW) e non lo cambi dopo. Scegliere la posizione del rilevatore in modo che misura con maggiore stabilità ed efficacia. Per risparmiare tempo, si può misurare la corrente elettrica per la missione 3d contemporaneamente con la misura della tensione del motore. Assicurarsi che l'attrezzatura che utilizzi nella parte sperimentale sia calibrata e misurata molto bene prima di usarla. Ogni sistema ha una specifica specifica su un foglio speciale. Ad esempio, a tensione $10\ \text{V}$, il cambiamento di frequenza dell'effetto Doppler è indicato nella scheda di specifica. Usando questi risultati sperimentali, dovresti calibrare il tuo sistema. Altrimenti la misurazione sarà erronea.
+> **Suggerimenti:** Fai ruotare il disco rotante in senso orario (CW) e non modificarlo in seguito. Scegli la posizione del rilevatore in modo che effettui misurazioni più stabili ed efficaci. Per risparmiare tempo, puoi misurare la corrente elettrica per il compito 3d contemporaneamente alla misurazione della tensione del motore. Assicurati che l'attrezzatura utilizzata nella parte sperimentale sia calibrata e misurata molto accuratamente prima di usarla. Ogni sistema ha le proprie specifiche, riportate su una scheda speciale. Ad esempio, alla tensione di $10\ \text{V}$, lo spostamento di frequenza dell'effetto Doppler è indicato nella scheda delle specifiche. Utilizzando questi risultati sperimentali, dovresti calibrare il tuo sistema. Altrimenti, la misurazione sarà errata.
 
-**3d. La dipendenza lineare di $\Omega$ da $U$ (0,8 punti).** Nella scheda di specifica si trovano la velocità angolare $\Omega$, la tensione $U$ e la corrente elettrica $I$ con i loro errori di misurazione (per la direzione CW) e si calcolano i coefficienti numerici e gli errori per la dipendenza lineare di $\Omega$ da $U$. Supponiamo che ad elevate tensioni $\Omega$ sia approssimativamente proporzionale alla tensione. È necessario scrivere i valori ottenuti dalla specifica sulla scheda delle risposte.
+**3d. Dipendenza lineare di $\Omega$ da $U$ (0,8 punti).** Dalla scheda tecnica, ricavare la velocità angolare $\Omega$, la tensione $U$ e la corrente elettrica $I$ con i rispettivi errori di misura (per la direzione oraria) e calcolare i coefficienti numerici e gli errori per la dipendenza lineare di $\Omega$ da $U$. Si assuma che, a tensioni elevate, $\Omega$ sia approssimativamente proporzionale alla tensione. Si devono riportare sul foglio delle risposte i valori ottenuti dalla scheda tecnica.
 
-**3e. Velocità del suono nell'aria a causa dell'effetto Doppler (1,5 punti).** Riunire le dipendenze funzionali $\Delta f / f_0$ e $\Delta l$ e trovare da queste la velocità del suono nell'aria con un errore di misura. Usando i valori sperimentali e teorici della velocità del suono nell'aria, trova l'errore relativo del tuo esperimento:
+**3e. Velocità del suono nell'aria a partire dall'effetto Doppler (1,5 punti).** Combina le dipendenze funzionali $\Delta f / f_0$ e $\Delta l$ e, a partire da queste, determina la velocità del suono nell'aria con l'errore di misura. Utilizzando i valori sperimentali e teorici della velocità del suono nell'aria, determina l'errore relativo del tuo esperimento:
 
 $$\frac{c_{\text{exp}} - c_{\text{theor}}}{c_{\text{theor}}} \times 100\ \%$$
 
-dove $c_{\text{theor}} = 343\ \text{m/s}$ è la velocità del suono nell'aria nell'intervallo udibile a $20\ °\text{C}$. È possibile utilizzare questo valore solo in questa parte.
+dove $c_{\text{theor}} = 343\ \text{m/s}$ è la velocità del suono nell'aria nell'intervallo udibile a $20\ °\text{C}$. Puoi utilizzare questo valore solo in questa parte.
 
 ---
 
-### PARTE 4. Ponte di soglia e potenza decisiva dell'udito (3 punti)
+### PARTE 4. Soglia e potere risolutivo dell'udito (3 punti)
 
-La soglia dell'udito è l'intensità sonora (in $\text{W/m}^2$) a cui l'orecchio può a malapena sentirla. Questa soglia dipende dalla frequenza sonora. La soglia di audizione di circa $2000\ \text{Hz}$ è uguale a $10^{-12}\ \text{W/m}^2$. Il rapporto $\log_{10}(I/I_0)$ è chiamato livello di intensità sonora e viene misurato in unità di Bel (abbreviato B). In pratica è più conveniente utilizzare il rapporto $\beta\ (\text{in dB}) = 10\,\log_{10}(I/I_0)$. L'orecchio umano può sentire suoni da circa $20\ \text{Hz}$ a circa $20{,}000\ \text{Hz}$. Questo si chiama il range udibile.
+La soglia dell'udito è l'intensità sonora (in $\text{W/m}^2$) alla quale il nostro orecchio riesce a malapena a percepire il suono. Questa soglia dipende dalla frequenza sonora. La soglia dell'udito a circa $2000\ \text{Hz}$ è pari a $10^{-12}\ \text{W/m}^2$. Il rapporto $\log_{10}(I/I_0)$ è chiamato livello di intensità sonora ed è misurato in unità di Bel (abbreviato B). In pratica, è più comodo utilizzare il rapporto $\beta\ (\text{in dB}) = 10\,\log_{10}(I/I_0)$. L'orecchio umano può udire suoni da circa $20\ \text{Hz}$ a circa $20{,}000\ \text{Hz}$. Questo è chiamato intervallo udibile.
 
-**Lista di apparecchi e accessori:** Generatore di funzione (a); Milivoltmeter AC (b); connettori a cavo (c, d); resistore variabile (reostato) (e); cuffie (f).
+**Elenco di apparecchi e accessori:** Generatore di funzioni (a); Millivoltmetro in corrente alternata (b); Connettori per cavi (c, d); Resistore variabile (reostato) (e); Cuffia (f).
 
-**Preparazione.** 1. Collegare l'apparecchio sperimentale come mostrato alla figura 4.2. 2. Accendi la potenza del milivoltmetro AC e del generatore di funzione. 3. Gira il pulsante ADJ e imposta la posizione centrale.
+**Preparazione.** 1. Collegare l'apparecchiatura sperimentale come mostrato nella Figura 4.2. 2. Accendere l'alimentazione del millivoltmetro a corrente alternata e del generatore di funzioni. 3. Ruotare il pulsante ADJ e posizionarlo a metà.
 
-(Connezioni dei condotti al reostato: collegare il condotto rosso dal generatore di funzione alla presa rossa e il condotto nero alla presa nera; collegare il condotto rosso del milivoltmetro AC alla presa gialla e il condotto nero alla presa nera; e collegare il condotto delle cuffie alla presa acustica.)
+(Collegamenti dei conduttori al reostato: inserire il conduttore rosso del generatore di funzioni nella presa rossa e il conduttore nero nella presa nera; collegare il conduttore rosso del millivoltmetro a corrente alternata alla presa gialla e il conduttore nero alla presa nera; e inserire il conduttore delle cuffie nella presa per le cuffie.)
 
 #### Misure
 
-**4a. La regione di frequenza dell'udito (0,5 punti). Determinazione della frequenza più bassa da ascoltare, $f_{\text{low}}$; e B. Determinazione della frequenza più alta da ascoltare, $f_{\text{high}}$.**
-1. Impostare il volume dell'auricolare al massimo utilizzando il volume controller del reostato.
-2. Trova la frequenza più bassa, $f_{\text{low}}$, da ascoltare. Per farlo, è necessario modificare sia il livello del suono che la frequenza. Per modificare la frequenza, utilizzare il pulsante frequenza del Generatore di Funzioni. Per modificare il livello sonoro è possibile utilizzare il reostato e il pulsante AMPL ADJ del Generatore Funzione.
-3. Utilizzare una procedura simile e trovare $f_{\text{high}}$.
+**4a. La regione di frequenza dell'udito individuale (0,5 punti).** A. Determinazione della frequenza più bassa udibile, $f_{\text{low}}$; e B. Determinazione della frequenza più alta udibile, $f_{\text{high}}$. 1. Impostare il livello del volume delle cuffie al massimo utilizzando il regolatore di volume del reostato. 2. Trovare la frequenza più bassa, $f_{\text{low}}$, udibile. Per farlo, occorre modificare sia il livello sonoro sia la frequenza. Per modificare la frequenza, utilizzare il pulsante di frequenza del generatore di funzioni. Per modificare il livello sonoro, è possibile utilizzare il reostato e il pulsante AMPL ADJ del generatore di funzioni. 3. Utilizzare una procedura simile e trovare $f_{\text{high}}$.
 
-**4b. La regione di frequenza da ascoltare meglio (1 punto).** Riduce l'intensità sonora passo dopo passo. Per ciascun passo trovi $f_{\text{low}}$ e $f_{\text{high}}$. Trova una regione dove puoi sentire il più basso livello di intensità sonora, per quanto possibile. Il limite inferiore di questa regione è la frequenza più bassa della regione di frequenza più ascoltata, $f_{th1}$; e il limite superiore di questa regione è la frequenza più alta della regione di frequenza più ascoltata, $f_{th2}$. La media di questi due limiti, o la frequenza più sensibile da ascoltare, è
+**4b. La banda di frequenza che si sente meglio (1 punto).** Abbassa l'intensità sonora passo dopo passo. Per ogni passo, determina $f_{\text{low}}$ e $f_{\text{high}}$. Trova una regione in cui sia possibile percepire il livello più basso di intensità sonora, per quanto possibile. Il limite inferiore di questa regione è la frequenza più bassa della banda di frequenza che si sente meglio, $f_{th1}$; il limite superiore di questa regione è la frequenza più alta della banda di frequenza che si sente meglio, $f_{th2}$. La media di questi due limiti, ovvero la frequenza più sensibile da percepire, è
 
 $$f_{th} = \frac{f_{th1} + f_{th2}}{2}$$
 
-**4c. Potenza di risoluzione ($R$) dell'orecchio per diverse frequenze sonore (1,0 punto).** Potenza di risoluzione dell'orecchio è la capacità di distinguere due frequenze vicine.
-1. Impostare la frequenza del generatore a $f_{th}$.
-2. Mentre ascolti con l'auricolare, cambia l'intensità a un livello che puoi sentire bene.
-3. Cambiare un po' la frequenza. Se non riesci a sentire la differenza tra $f_{th}$ e la frequenza modificata, accresca la differenza un po' di più. Trova una frequenza che puoi sentire diversa da $f_{th}$. La differenza tra $f_{th}$ e la frequenza modificata è la frequenza risolvibile dell' orecchio a $f_{th}$.
-4. Calcolare la frequenza risolubile ($\Delta f$) e la potenza di risoluzione $R = f / \Delta f$ per $f_{th}$.
+**4c. Poter di risoluzione ($R$) dell'orecchio per diverse frequenze del suono (1,0 punto).** Il potere di risoluzione dell'orecchio è la capacità di distinguere due frequenze vicine. 1. Imposta la frequenza del generatore su $f_{th}$. 2. Ascoltando con le cuffie, regola l'intensità a un livello che ti permetta di sentire bene. 3. Modifica leggermente la frequenza. Se non riesci a percepire una differenza tra $f_{th}$ e la frequenza modificata, aumenta un po' la differenza. Trova una frequenza che riesci a percepire come diversa da $f_{th}$. La differenza tra $f_{th}$ e la frequenza modificata è la frequenza risolvibile del tuo orecchio a $f_{th}$. 4. Calcola la frequenza risolvibile ($\Delta f$) e il potere di risoluzione $R = f / \Delta f$ per $f_{th}$.
 
-**4d. (0,5 punti)** Trova la velocità minima dello specchio che dà un effetto Doppler rilevabile dalle proprie orecchie nella regione di frequenza sopra indicata. Valutare la velocità dello specchio e il suo errore utilizzando la seguente formula:
+**4d. (0,5 punti)** Determina la velocità minima dello specchio che produce un effetto Doppler rilevabile con le proprie orecchie nella regione di frequenza sopra indicata. Valuta la velocità dello specchio e il suo errore utilizzando la seguente formula:
 
 $$\frac{\Delta f}{f} = \frac{2v}{c}$$
 
-dove $c = 343\ \text{m/s}$ è la velocità del suono nell'aria nell'intervallo udibile a $20\ °\text{C}$. È possibile utilizzare questo valore solo in questa parte.
+dove $c = 343\ \text{m/s}$ è la velocità del suono nell'aria nell'intervallo udibile a $20\ °\text{C}$. Puoi utilizzare questo valore solo in questa parte.
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/17jTTv_tgGmt_7MLM9ev29ixwZc86Nz__/view)
 **Topic:** [[Oscillations & Waves]], [[Wave Optics]]

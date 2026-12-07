@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2017 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2017 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -56,7 +56,7 @@ Students should be familiar with and preferably use the units of the Internation
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2017 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2017 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -99,7 +99,7 @@ Questions on matters not included in the basic programme may be included and, wh
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2017 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2017 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics,topic/gravitation,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -154,25 +154,31 @@ G  Analisi degli errori nelle misure sperimentali.
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Section 3.1 — Fundamental Level (8th and 9th grades) — Level I**
+Section 3.1 — Basic Level (8º and 9º years) — Level I
 
-A — Basic mathematical foundations required: Fundamental algebra (includes solving first- and second-degree equations); Plane geometry (area calculation); Notions of solid geometry (volume calculation).
+A — Necessary mathematical foundations: Fundamental algebra (including solving equations of degree 1º and 2º); Plane geometry (area calculation); Basic solid geometry (volume calculation).
 
-B — Basic concepts of Kinematics: Uniform motion (with analysis of the equation of motion); Uniformly varied motion (with analysis of the equation of motion).
+B — Basic Concepts of Kinematics: Uniform Motion (with analysis of the equation of motion); Uniformly Accelerated Motion (with analysis of the equation of motion).
 
-C — Basic notions of Gravitation: Rotation and translation movements; Seasons of the year; Lunar phases; Eclipses.
+C — Basic Concepts of Gravitation: Rotational and Translational Motions; Seasons; Lunar Phases; Eclipses.
 
-D — Basic notions of Dynamics (Newton's Laws): Concept of mass and inertia; Formulation of Newton's 2nd and 3rd laws.
+D — Basic Concepts of Dynamics (Newton's Laws): The Concept of Mass and Inertia; Formulation of Newton's Second and Third Laws.
 
-E — Concept of Energy: Forms of energy; Conservation of energy; Heat and Temperature; Thermometric scales.
+E — Concept of Energy: Forms of Energy; Conservation of Energy; Heat and Temperature; Temperature Scales.
 
-F — Measurements of Time, Space and Temperature. Use of equipment for measuring physical quantities.
+F — Measures of Time, Space, and Temperature. Use of equipment for measuring physical quantities.
 
 G — Analysis of errors in experimental measurements.
 
+**Topic:** [[Newtonian Mechanics]], [[Gravitation]], [[Thermodynamics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1hCO1kzo36_WZWrmlvLTCMeor6rjmlVWJ/view)
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2017 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+
+<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2017 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics,topic/thermodynamics,topic/geometric-optics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -233,7 +239,7 @@ D  Oscillations and waves: simple pendulum, mass-moll system (simple harmonic os
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2017 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2017 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/electromagnetism,topic/modern-quantum-physics,topic/nuclear-e-particle-physics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -282,7 +288,7 @@ B  Basic notions of modern and contemporary physics: Restricted relativity; Bohr
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2017 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2017 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/order-of-magnitude-estimation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -349,24 +355,30 @@ Condizioni aggiuntive:
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Section 4 — Experimental Techniques in Physics (Level I and II)**
+Section 4 — Experimental Techniques in Physics (1st and 2nd Levels)
 
-The content presented for the theoretical exam serves as a basis for the experimental problems. To solve the problems proposed in the experimental exam, experimental measurements will be required. Questions covering topics from the Basic Program may be included, and when topics of higher levels are required, they will contain sufficient information for their solution.
+The material presented for the theoretical exam serves as the basis for the experimental problems. To work on the problems proposed in the experimental exam, it will be necessary to carry out experimental measurements. Questions covering topics from the Basic Program may be included, and where topics from higher levels are required, the questions will contain sufficient information for solving them.
 
-Problems with sophisticated equipment cannot dominate the content of the experimental exam questions. If any such equipment is used, the committee will provide the necessary information for its handling.
+Problems involving sophisticated equipment must not dominate the content of the experimental exam questions. If any such equipment is used, the committee will provide the necessary information for operating it.
 
 Additional conditions:
 
-1 — Knowledge of basic experimental techniques that allow the performance of experimental measurements of the physical quantities described in the theoretical part.
+1 — Knowledge of the basic experimental techniques that enable experimental measurements of the physical quantities described in the theoretical part.
 
-2 — Knowledge of the procedure for using simple laboratory equipment, such as: ruler, caliper, measuring tape, micrometer, thermometer, simple multimeter (for measuring potential differences, current and resistance), potentiometer, diode, transistors, simple optical devices (lens holders, rails and others).
+2 — Knowledge of the procedure for using simple laboratory equipment, such as: ruler, caliper, tape measure, micrometer, thermometer, simple multimeter (for measuring potential differences, current, and resistance), potentiometer, diode, transistors, simple optical devices (lens holders, rails, and others).
 
-3 — Relative and absolute errors, precision of equipment and measuring instruments, determination of the error of an experimental measurement, determination of the error of a series of experimental measurements (mean, standard deviation), propagation of experimental errors.
+3 — Relative and absolute errors, accuracy of measuring equipment and instruments, determination of the error of a single experimental measurement, determination of the error of a series of experimental measurements (mean, standard deviation), propagation of experimental errors.
 
 4 — Identification of sources of experimental errors and their influence on the final result.
 
-5 — Linearization of dependencies of experimental values, through the appropriate choice of variable transformation, curve fitting by the graphical method and by least squares.
+5 — Linearization of dependencies of experimental values, through the appropriate choice of variable transformation, and curve fitting by the graphical method and by the method of least squares.
 
 6 — Representation of the final results and their associated error with the correct use of the number of significant figures.
 
-7 — Appropriate use of graph scale papers (example: polar and logarithmic papers).
+7 — Appropriate use of graphical scale papers (e.g., polar papers and logarithmic papers).
+
+**Topic:** [[Order-of-Magnitude Estimation]], [[Newtonian Mechanics]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]], [[Graph Linearization (metodo)|Graph Linearization]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1hCO1kzo36_WZWrmlvLTCMeor6rjmlVWJ/view)

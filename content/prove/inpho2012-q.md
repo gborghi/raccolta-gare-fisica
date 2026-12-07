@@ -56,33 +56,33 @@ $$\omega^{*} =$$
 
 <div class="qlang-split" data-lang="it"></div>
 
-La figura (1) mostra un sistema meccanico privo di dissipazioni. Le due sfere ($A$ e $B$) hanno ciascuna massa uguale $m$, e una canna di connessione uniforme $AB$ di lunghezza $2r$ ha massa $4m$. Il collare è senza massa. Proprio sopra la posizione della sfera $A$ nella figura. (1) è un tunnel
+La Figura (1) mostra un sistema meccanico privo di qualsiasi dissipazione. Le due sfere ($A$ e $B$) hanno ciascuna la stessa massa $m$, e una biella uniforme $AB$ di lunghezza $2r$ ha massa $4m$. Il collare è privo di massa. Subito sopra la posizione della sfera $A$ nella Fig. (1) c'è una galleria.
 
 <!--fig:start-->
-**Quesito 1**
+**Domanda 1**
 ![[inpho2012-Q_p3_f1.png]]
 <!--fig:end-->
 
-da cui ogni sfera di massa $m$ cade verticalmente ad intervalli adeguati. Le palle cadenti fanno girare le barre e le sfere attaccate. La sfera $B$, quando raggiunge la posizione ora occupata dalla sfera $A$, subisce una collisione da un'altra palla cadente e così via. Poco prima di colpire, la palla cadente ha velocità $v$. Tutte le collisioni sono elastiche e le sfere così come le palle cadenti possono essere considerate masse puntate. [Marchi: 12]
+Da cui sfere, ciascuna di massa $m$, cadono verticalmente a intervalli opportuni. Le sfere in caduta fanno ruotare le aste e le sfere ad esse collegate. La sfera $B$, quando raggiunge la posizione attualmente occupata dalla sfera $A$, subisce l'urto di un'altra sfera in caduta, e così via. Poco prima dell'impatto, la sfera in caduta ha velocità $v$. Tutti gli urti sono elastici e sia le sfere sia le sfere in caduta possono essere considerate masse puntiformi. [Punti: 12]
 
-a) Trova la velocità angolare $\omega_{i+1}$ dell'assemblaggio in termini di $\{\omega_i,\ v,\ \text{and } r\}$ dopo che la palla $i^{th}$ l'ha colpita. [4]
+(a) Determina la velocità angolare $\omega_{i+1}$ dell'assieme in funzione di $\{\omega_i,\ v,\ \text{and } r\}$ dopo che la sfera $i^{th}$ lo ha colpito. [4]
 
 $$\omega_{i+1} =$$
 
-b) L'assemblaggio rotante assume infine una velocità angolare costante $\omega^{*}$. Ottenere $\omega^{*}$ in termini di $v$ e $r$ risolvendo l'equazione ottenuta nella parte (a). Argumentare come una costante $\omega^{*}$ non viola il risparmio energetico. [2]
+(b) L'assieme rotante finisce per assumere una velocità angolare costante $\omega^{*}$. Si determini $\omega^{*}$ in funzione di $v$ e $r$ risolvendo l'equazione ottenuta nella parte (a). Si argomenti in che modo un $\omega^{*}$ costante non viola la conservazione dell'energia. [2]
 
 $$\omega^{*} =$$
 
-Argumento:
+Argomento:
 
-c) Risolvere l'espressione ottenuta nella parte a) per ottenere $\omega_i$ in termini di $\{i,\ v,\ \text{and } r\}$. [4]
+(c) Risolvi l'espressione ottenuta nella parte (a) per ottenere $\omega_i$ in funzione di $\{i,\ v,\ \text{and } r\}$. [4]
 
 $$\omega_i =$$
 
-d) Se invece di un paio di sfere, abbiamo due coppie di sfere come mostrato nella figura seguente. Qual sarebbe la nuova velocità angolare costante $\omega^{*}$ dell'assemblaggio (cioè la risposta corrispondente alla lettera b). [2]
+(d) Se, invece di una coppia di sfere, abbiamo due coppie di sfere come mostrato nella figura sottostante. Quale sarebbe la nuova velocità angolare costante $\omega^{*}$ dell'insieme (ossia la risposta corrispondente alla parte (b)). [2]
 
 <!--fig:start-->
-**Quesito 1**
+**Domanda 1**
 ![[inpho2012-Q_p5_f2.png]]
 <!--fig:end-->
 
@@ -212,37 +212,37 @@ $$p_s =$$
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Condizione di formazione di nuvole**
+**Condizione di formazione delle nuvole**
 
-Prendiamo un modello semplificato della formazione di nuvole. L'aria calda che entra in contatto con la superficie terrestre contiene vapore idrico. Questa aria sale convectivamente fino a quando il contenuto del vapore d'acqua raggiunge la pressione di saturazione. Quando questo accade, il vapore d'acqua inizia a condensare e si formano goccioline. Estimeremo l'altezza a cui questo accade. Supponiamo che l'atmosfera sia composta da gas diatomici ossigeno e azoto nella proporzione di massa di 21,79 rispettivamente. Supponiamo inoltre che l'atmosfera sia un gas ideale, $g$ l'accelerazione dovuta alla gravità è costante e i processi dell'aria sono adiabatici. In base a queste ipotesi si può dimostrare che la pressione è data da
+Si consideri un modello semplificato di formazione delle nuvole. L'aria calda a contatto con la superficie terrestre contiene vapore acqueo. Questa aria sale per convezione finché il contenuto di vapore acqueo raggiunge la pressione di saturazione. Quando ciò accade, il vapore acqueo inizia a condensarsi e si formano delle goccioline. Stimeremo l'altezza a cui ciò avviene. Si assume che l'atmosfera sia costituita dai gas diatomici ossigeno e azoto nella proporzione in massa di 21:79 rispettivamente. Si assume inoltre che l'atmosfera sia un gas ideale, $g$ che l'accelerazione di gravità sia costante e che i processi dell'aria siano adiabatici. In base a queste ipotesi, si può dimostrare che la pressione è data da
 
 $$p = p_0 \left( \frac{T_0 - \Gamma z}{T_0} \right)^{\alpha} \quad (1)$$
 
-Qui $p_0$ e $T_0$ sono rispettivamente la pressione e la temperatura al livello del mare ($z = 0$), $\Gamma$ è il tasso di scadenza (magnitudo della variazione di temperatura $T$ con l'altezza $z$ sopra la superficie terrestre, cioè $\Gamma > 0$). [Marchi: 14]
+Qui, $p_0$ e $T_0$ rappresentano rispettivamente la pressione e la temperatura al livello del mare ($z = 0$); $\Gamma$ è il gradiente termico (l'entità della variazione della temperatura $T$ in funzione dell'altezza $z$ rispetto alla superficie terrestre, cioè $\Gamma > 0$). [Punti: 14]
 
-(a) Ottenere un'espressione per il tasso di mancato tempo $\Gamma$ in termini di $\gamma$, $R$, $g$ e $m_a$. Qui $\gamma$ è il rapporto tra calore specifico a pressione costante e calore specifico a volume costante; $R$, la costante del gas; e $m_a$, la relativa massa molare. [4]
-
-$$\Gamma =$$
-
-(b) Calcoli il cambiamento di temperatura quando saliamo ad un chilometro di altezza? [1]
+(a) Ottenere un'espressione per il gradiente termico verticale $\Gamma$ in funzione di $\gamma$, $R$, $g$ e $m_a$. Qui $\gamma$ è il rapporto tra il calore specifico a pressione costante e il calore specifico a volume costante; $R$ è la costante dei gas; e $m_a$ è la massa molare rilevante. [4]
 
 $$\Gamma =$$
 
-(c) Indicare che la pressione dipenderà dall'altezza data da Eq. (1). Trova un'espressione esplicita per l'esponente $\alpha$ in termini di $\gamma$. [3]
+(b) Stimare la variazione di temperatura quando si sale di un chilometro di altitudine? [1]
+
+$$\Gamma =$$
+
+(c) Dimostrare che la pressione dipenderà dall'altezza secondo quanto indicato dall'Eq. (1). Trovare un'espressione esplicita per l'esponente $\alpha$ in funzione di $\gamma$. [3]
 
 $$\alpha =$$
 
-d) Secondo questo modello, a che altezza si estende l'atmosfera? Prendi $T_0 = 300$ K e $p_0 = 1$ atm. [2]
+(d) Secondo questo modello, qual è l'altezza fino alla quale si estende l'atmosfera? Si assumano $T_0 = 300$ K e $p_0 = 1$ atm. [2]
 
-e) La pressione a cui vapore e liquido possono coesistere si chiama pressione di saturazione del vapore $p_s$. La dipendenza di temperatura di $p_s$ è data dall'equazione Clausius-Clapeyron
+(e) La pressione a cui vapore e liquido possono coesistere è chiamata pressione di vapore saturo $p_s$. La dipendenza da temperatura di $p_s$ è data dall'equazione di Clausius-Clapeyron.
 
 $$\frac{dp_s}{dT} = \frac{L}{T(v_2 - v_1)} \quad (2)$$
 
-Se $L$ è il calore latente della vaporizzazione, e $v_2$ e $v_1$ sono rispettivamente i volumi specifici (volumi per massa) del vapore e del liquido. Ottenere un'espressione per $p_s$ in termini di temperatura $T$, costante del gas $R$, massa molare del vapore d'acqua $m_v$ e $L$. Potreste presumere che anche il vapore idrico obbedisca alla legge dei gas ideali. È possibile anche utilizzare il fatto che $v_2 \gg v_1$ e ignorare $v_1$ in Eq. (2). [3]
+Dove $L$ è il calore latente di vaporizzazione e $v_2$ e $v_1$ sono i volumi specifici (volume per unità di massa) del vapore e del liquido rispettivamente. Ottenere un'espressione per $p_s$ in funzione della temperatura $T$, della costante dei gas $R$, della massa molare del vapore acqueo $m_v$ e di $L$. Si può supporre che il vapore acqueo obbedisca anche alla legge dei gas ideali. Si può inoltre utilizzare il fatto che $v_2 \gg v_1$ e si può trascurare $v_1$ nell'Eq. (2). [3]
 
 $$p_s =$$
 
-f) Indicare la condizione di condensazione in termini di altezza di condensazione $z_c$. [1]
+(f) Enunciare la condizione per la condensazione in termini di altezza di condensazione $z_c$. [1]
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
@@ -301,37 +301,37 @@ Lines of force:
 
 <div class="qlang-split" data-lang="it"></div>
 
-Un solenoide lungo di lunghezza $l = 2.0$ m, raggio $r = 0.1$ m e numero totale di giri $N = 1000$ porta una corrente $i_0 = 20.0$ A. L'asse del solenoide coincide con l'asse $z$. [Marchi: 14]
+Una lunga solenoide di lunghezza $l = 2.0$ m, raggio $r = 0.1$ m e numero totale di spire $N = 1000$ è percorsa da una corrente di $i_0 = 20.0$ A. L'asse della solenoide coincide con l'asse $z$. [Punti: 14]
 
-(a) Indicare l'espressione del campo magnetico del solenoide e calcolare il suo valore? [$1\tfrac{1}{2}$]
+(a) Enunciare l'espressione del campo magnetico della solenoide e calcolarne il valore? [$1\tfrac{1}{2}$]
 
 $$\text{Magnetic field} =$$
 
 $$\text{Value of magnetic field} =$$
 
-b) Ottenere l'espressione per l'autoinduzione ($L$) del solenoide. Calcola il suo valore. [$1\tfrac{1}{2}$]
+(b) Ottenere l'espressione per l'autoinduttanza ($L$) della bobina solenoide. Calcolarne il valore. [$1\tfrac{1}{2}$]
 
 $$L =$$
 
 $$\text{Value of } L =$$
 
-(c) Calcolare l'energia immagazzinata ($E$) quando il solenoide porta questa corrente? [1]
+(c) Calcolare l'energia immagazzinata ($E$) quando il solenoide conduce questa corrente? [1]
 
 $$E =$$
 
-d) La resistenza del solenoide deve essere $R$. È collegato a una batteria di emf $e$. Ottenere l'espressione della corrente ($i$) nel solenoide. [2]
+(d) Sia $R$ la resistenza della bobina. Essa è collegata a una batteria con forza elettromotrice $e$. Si determini l'espressione per la corrente ($i$) nella bobina. [2]
 
 $$i =$$
 
-e) Il solenoide con resistenza $R$ descritto nella parte (d) deve essere esteso a velocità costante $v$ (si aumenta $l$ ma $N$ e $r$ sono costanti). La seconda legge di Kirchhoff per questo caso. (Nota: non risolvere per la corrente.) [2]
+(e) Si supponga che la solenoide con resistenza $R$ descritta nella parte (d) venga allungata a velocità costante $v$ ($l$ aumenta, mentre $N$ e $r$ restano costanti). Enunciare la seconda legge di Kirchhoff per questo caso. (Nota: non determinare la corrente.) [2]
 
-(f) Considerare una corrente variabile nel tempo $i = i_0 \cos(\omega t)$ (dove $i_0 = 20.0$ A) che scorre nel solenoide. Ottenere un'espressione per il campo elettrico dovuto alla corrente nel solenoide. (Nota: la parte (e) non è operativa, cioè il solenoide non si sta allungando.) [3]
+(f) Si consideri una corrente variabile nel tempo $i = i_0 \cos(\omega t)$ (dove $i_0 = 20.0$ A) che scorre nel solenoide. Si ricavi un'espressione per il campo elettrico dovuto alla corrente nel solenoide. (Nota: la parte (e) non è operativa, cioè il solenoide non viene allungato.) [3]
 
 $$\text{Electric field} =$$
 
-g) Considerare $t = \pi/2\omega$ e $\omega = 200/\pi\ \text{rad·s}^{-1}$ nella parte precedente. Tracciare la grandezza del campo elettrico in funzione della distanza radial dal solenoide. Inoltre, disegna le linee di forza elettriche. [3]
+(g) Si considerino $t = \pi/2\omega$ e $\omega = 200/\pi\ \text{rad·s}^{-1}$ nella parte precedente. Si tracci il modulo del campo elettrico in funzione della distanza radiale dal solenoide. Si disegnino inoltre le linee di forza elettriche. [3]
 
-- Il film è stato un successo .
+Trama:
 
 Linee di forza:
 
@@ -398,13 +398,13 @@ $$F_0 =$$
 
 **Ionizzazione degli atomi**
 
-Un atomo idrogeno di Rydberg è uno in cui l'elettrone possiede un numero quantistico molto grande ad esempio. $n = 100$. Prendete la carica elettronica da $-e$ ($e > 0$). L'energia di legame dell'elettrone Rydberg può essere presa come $E_b = 10^{-3}$ eV. [Marchi: 14]
+Un atomo idrogenoide di Rydberg è un atomo in cui l'elettrone possiede un numero quantico molto grande, ad esempio $n = 100$. Si assuma che la carica dell'elettrone sia $-e$ ($e > 0$). L'energia di legame dell'elettrone di Rydberg può essere assunta pari a $E_b = 10^{-3}$ eV. [Punti: 14]
 
-(a) Un fotone di frequenza angolare $\omega_0 = 10^{10}\ \text{rad·s}^{-1}$ ionizzerebbe un tale atomo? [1]
+(a) Un fotone con frequenza angolare $\omega_0 = 10^{10}\ \text{rad·s}^{-1}$ ionizzerebbe un atomo del genere? [1]
 
-Ora consideriamo l'elettrone nell'atomo idrogeno di Rydberg come illimitato e libero per tutti gli scopi pratici. Supponendo che tali atomi di Rydberg siano iniettati uniformemente in un campo elettrico oscillante $F_0 \cos\omega t\,\hat{k}$ fornito da un'onda elettromagnetica. La velocità dell'elettrone al momento dell'iniezione ($t = 0$) deve essere $v = 0$.
+Ora si consideri l'elettrone nell'atomo idrogenoide di Rydberg come non vincolato e libero, a tutti gli effetti pratici. Supponendo che tali atomi di Rydberg vengano iniettati in modo uniforme in un campo elettrico oscillante $F_0 \cos\omega t\,\hat{k}$ fornito da un'onda elettromagnetica. Si ponga che la velocità dell'elettrone al momento dell'iniezione ($t = 0$) sia $v = 0$.
 
-b) Ottenere un'espressione della velocità dell'elettrone in un momento successivo $t$. [2]
+(b) Ottenere un'espressione per la velocità dell'elettrone a un tempo successivo $t$. [2]
 
 $$\text{Speed of electron} =$$
 
@@ -412,25 +412,25 @@ $$\text{Speed of electron} =$$
 
 $$\text{Average kinetic energy} =$$
 
-d) Supponendo che il criterio di fotonionizzazione sia che l'energia cinetica media superi $E_b$, si stima il valore del campo di ionizzazione ($F_0$) per le radiazioni a microonde di frequenza angolare $\omega_0 = 10^{10}\ \text{rad·s}^{-1}$. [2]
+(d) Ipotizzando che il criterio per la fotoionizzazione sia che l'energia cinetica media superi $E_b$, stimare il valore del campo ionizzante ($F_0$) per la radiazione a microonde con frequenza angolare $\omega_0 = 10^{10}\ \text{rad·s}^{-1}$. [2]
 
 $$F_0 =$$
 
-Prendiamo poi l'ionizzazione di un atomo da un campo elettrico costante. Considera un atomo di idrogeno in riposo (a $z = 0$) in un campo elettrico uniforme e stabile $F_0\hat{k}$. Prendiamo l'energia potenziale dovuta al campo elettrico a zero a $z = 0$.
+Si consideri ora l'ionizzazione di un atomo da parte di un campo elettrico costante. Si consideri un atomo di idrogeno fermo (in $z = 0$) in un campo elettrico uniforme e costante $F_0\hat{k}$. Si assume che l'energia potenziale dovuta al campo elettrico sia nulla in $z = 0$.
 
-(e) Scrivere l'espressione per l'energia potenziale dell'elettrone in questo campo. [1]
+(e) Scrivi l'espressione dell'energia potenziale dell'elettrone in questo campo. [1]
 
 $$\text{Potential energy} =$$
 
-f) Per questa e le parti successive si prenda $x = y = 0$. Sineografia dell'energia potenziale dovuta a questo campo lungo l'asse $z$ e tra $-1 < z < 1$. Identifica i punti importanti. Per fare questo grafico, selezionare un sistema di unità in cui $e = 1$, $4\pi\epsilon_0 = 1$ e $F_0 = 20$. [3]
+(f) Per questa e le parti successive, si prenda $x = y = 0$. Si tracci lo schizzo dell'energia potenziale dovuta a questo campo lungo l'asse $z$ e tra $-1 < z < 1$. Si individuino i punti importanti. Per realizzare questo grafico, si scelga un sistema di unità in cui $e = 1$, $4\pi\epsilon_0 = 1$ e $F_0 = 20$. [3]
 
-- Il film è stato un successo .
+Trama:
 
-g) L'energia dell'elettrone confinato nell'atomo sia $E$. At what $F_0$ would the atom ionize? [2]
+(g) Sia $E$ l'energia dell'elettrone confinato nell'atomo. A quale $F_0$ l'atomo si ionizzerebbe? [2]
 
 $$F_0 =$$
 
-h) Se prendiamo $E = 10^{-3}$ eV, stimare il valore di $F_0$. È fisicamente accettabile? [1]
+(h) Se prendiamo $E = 10^{-3}$ eV, stimiamo il valore di $F_0$. È fisicamente accettabile? [1]
 
 $$F_0 =$$
 

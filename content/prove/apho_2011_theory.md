@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2011 — Teorica — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/special-relativity,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/coil,object/point-charge,object/magnet"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2011 — Teorica — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/special-relativity,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/coil,object/point-charge,object/magnet,topic/electromagnetic-induction,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -81,59 +81,59 @@ C. (0.5 pts.) The surface charges on the wire, induced by the presence of the ex
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il Paradosso Shockley-James
+**Il paradosso di Shockley-James**
 
-Nell'anno 1905, Albert Einstein propose la teoria speciale della relatività per risolvere l'incoerenza tra la meccanica di Newton e l'elettromagnetismo di Maxwell. Una corretta comprensione della teoria ha portato alla risoluzione di molti apparenti paradossi. All'epoca, la discussione si concentrava principalmente sulla propagazione delle onde elettromagnetiche.
+Nel 1905, Albert Einstein propose la teoria della relatività ristretta per risolvere l'incoerenza tra la meccanica di Newton e l'elettromagnetismo di Maxwell. La corretta comprensione della teoria portò alla risoluzione di molti paradossi apparenti. All'epoca, la discussione si concentrava soprattutto sulla propagazione delle onde elettromagnetiche.
 
-In questa domanda, risolviamo un paradosso di un altro tipo. Per un sistema di tariffe piuttosto semplice proposto da W. Shockley e R. P. James nel 1967, per capire la conservazione della quantità di moto è necessaria una attenta analisi relativistica. Se una carica puntaria si trova vicino a un magnete di mutazione di magnetizzazione, c'è una forza elettrica indotta sulla carica, ma nessuna apparente reazione sul magnete. Il processo può essere abbastanza lento da rendersi trascurabile qualsiasi radiazione elettromagnetica (e qualsiasi impulso che essa trasporta). Quindi, a quanto pare, abbiamo un cannone senza ritiro.
+In questa domanda, risolviamo un paradosso di tipo diverso. Per un sistema di cariche piuttosto semplice proposto da W. Shockley e R. P. James nel 1967, la comprensione della conservazione della quantità di moto lineare richiede un'attenta analisi relativistica. Se una carica puntiforme si trova vicino a un magnete la cui magnetizzazione varia, sulla carica agisce una forza elettrica indotta, ma sul magnete non si osserva alcuna reazione apparente. Il processo può essere abbastanza lento da rendere trascurabile qualsiasi radiazione elettromagnetica (e qualsiasi quantità di moto trasportata da essa). Pertanto, apparentemente otteniamo un cannone senza rinculo.
 
-Nella nostra analisi di questo sistema, dimostreremo che nella meccanica relativistica, un corpo composto può mantenere una quantità di moto meccanica non nulla mentre rimane fermo.
+Nella nostra analisi di questo sistema, dimostreremo che, nella meccanica relativistica, un corpo composto può possedere una quantità di moto meccanica diversa da zero pur rimanendo fermo.
 
-### Parte I: Comprendere l'impulso sulla carica di punto (3,3 punti)
+### Parte I: Comprensione dell'impulso sulla carica puntiforme (3,3 punti)
 
-Considerate un ciclo di corrente circolare di raggio $r$ con corrente $I_1$ e un secondo ciclo di corrente più grande di raggio $R \gg r$, concentrico con il primo e situato nello stesso piano.
+Si consideri un anello circolare percorso da corrente, di raggio $r$, con corrente $I_1$, e un secondo anello percorso da corrente, di raggio $R \gg r$, più grande, concentrico con il primo e giacente nello stesso piano.
 
-**a. (1 pt.)** Una corrente $I_2$ che passa attraverso il ciclo 2 (il ciclo più grande) genera un flusso magnetico $\Phi_{B1}$ attraverso il ciclo 1. Trova il rapporto $M_{21} = \Phi_{B1}/I_2$. Si chiama coefficiente di induzione reciproca.
+**a. (1 pt.)** Una corrente $I_2$ che attraversa l'anello 2 (l'anello più grande) genera un flusso magnetico $\Phi_{B1}$ attraverso l'anello 1. Determina il rapporto $M_{21} = \Phi_{B1}/I_2$. Esso è chiamato coefficiente di mutua induttanza.
 
-**b. (0,8 pts.)** Dato che $M_{12} = \Phi_{B2}/I_1 = M_{21}$, ottenere la FEM totale indotta $\varepsilon_2$ nel ciclo più grande a seguito di una variazione $\dot{I}_1 = dI_1/dt$ della corrente nel ciclo più piccolo. Lascia perdere la corrente nel circuito più grande. *Signal: la FEM indotta è uguale al tasso di variazione del flusso magnetico attraverso il ciclo.*
+**b. (0,8 punti)** Dato $M_{12} = \Phi_{B2}/I_1 = M_{21}$, si determini la f.e.m. indotta totale $\varepsilon_2$ nel circuito più grande, dovuta a una variazione $\dot{I}_1 = dI_1/dt$ della corrente nel circuito più piccolo. Si trascuri la corrente nel circuito più grande. *Suggerimento: la f.e.m. indotta è uguale alla derivata rispetto al tempo del flusso magnetico che attraversa il circuito.*
 
-**c. (0,5 pts.)** La FEM che hai trovato nella parte (b) è dovuta alla componente tangenziale di un campo elettrico indotto. Ottenere un'espressione per il campo elettrico tangenziale $E$ al raggio $R$ come funzione del tasso di variazione $\dot{I}_1$ della corrente.
+**c. (0,5 punti)** La f.e.m. che hai trovato nella parte (b) è dovuta alla componente tangenziale di un campo elettrico indotto. Ottieni un'espressione per il campo elettrico tangenziale $E$ al raggio $R$ in funzione della velocità di variazione $\dot{I}_1$ della corrente.
 
 ![[APhO_2011_theory_Q1_p1_f1.png]]
-*Figura 1: Un circuito di corrente circolare e una carica di punto $Q$.*
+*Figura 1: Una spira circolare percorsa da corrente e una carica puntiforme $Q$.*
 
-Ora rimuoviamo il circuito corrente più grande, e invece mettiamo una carica di punto massiccia $Q$ al raggio $R$, come mostrato nella Figura 1. Si può presumere che l'imposta si muova molto poco durante i periodi di tempo pertinenti.
+Ora rimuoviamo il circuito a corrente più grande e, invece, collochiamo una carica puntiforme enorme $Q$ a una distanza radiale $R$, come mostrato nella Figura 1. Si può supporre che la carica si sposti molto poco durante gli intervalli di tempo rilevanti.
 
-**d. (1 pt.)** Trova l'impulso tangenziale totale $\Delta p$ ricevuto dalla carica di punto in quanto la corrente nel piccolo ciclo cambia da un valore iniziale $I_1 = I$ al valore finale $I_1 = 0$.
+**d. (1 pt.)** Determina l'impulso tangenziale totale $\Delta p$ ricevuto dalla carica puntiforme quando la corrente nel piccolo circuito chiuso varia da un valore iniziale $I_1 = I$ a un valore finale $I_1 = 0$.
 
-### Parte II: Comprendere il retrocesso del circuito corrente (4.4 punti)
+### Parte II: Comprendere il rinculo del circuito di corrente (4,4 punti)
 
-Ora capiremo l'origine del retrocesso del ciclo, utilizzando un ciclo di geometria diversa.
+Ora comprenderemo l'origine del rinculo dell'anello, utilizzando un anello di geometria diversa.
 
-**e. (1.1 pts.)** Considera un tubo vuoto con pareti realizzate in materiale isolante neutro di lunghezza $l$ e sezione trasversale $A$ con corrente elettrica $I$. La corrente è dovuta a particelle cariche di massa di riposo $m$ e carica $q$ distribuite in modo omogeneo all'interno del tubo con densità di numero $n$. Supponiamo che le particelle cariche si muovano tutte lungo il tubo con la stessa velocità. Trova il momento totale $p$ delle particelle cariche nel tubo, tenendo conto degli effetti di Relatività Speciale.
+**e. (1.1 pts.)** Si consideri un tubo cavo con pareti realizzate in un materiale isolante neutro, di lunghezza $l$ e sezione trasversale $A$, attraversato da una corrente elettrica $I$. La corrente è dovuta a particelle cariche aventi massa a riposo $m$ e carica $q$, distribuite omogeneamente all'interno del tubo con densità numerica $n$. Si assuma che tutte le particelle cariche si muovano lungo il tubo con la stessa velocità. Si determini la quantità di moto totale $p$ delle particelle cariche all'interno del tubo, tenendo conto degli effetti della relatività ristretta.
 
-**f. (3.3 punti)** Considera un ciclo di corrente quadrato con lato $l$. A una distanza $R \gg l$ dal ciclo, vi è una carica di punto $Q$; vedere figura 2. Il circuito porta corrente $I$. Modelleremo il circuito corrente come tubo neutro, come nella parte (e). I portatori di carica possono muoversi liberamente lungo il ciclo, collidendo elasticamente con le pareti e facendo elasticamente le curve a destra negli angoli. Ignorare tutte le interazioni tra i portatori di carica. Supponiamo anche che tutti i portatori di carica in una determinata sezione lungo il tubo si muovano sempre con la stessa velocità. Supponiamo che il circuito sia pesante e che il suo movimento possa essere trascurato. Calcolare il momento lineare totale $p_{hid}$ dei portatori di carica nel circuito. Si chiama "momento nascosto".
+**f. (3,3 punti)** Si consideri un circuito quadro percorso da corrente, con lato $l$. A una distanza $R \gg l$ dal circuito, si trova una carica puntiforme $Q$; vedi Figura 2. Il circuito è percorso da una corrente $I$. Modelleremo il circuito percorso da corrente come un tubo neutro, come nella parte (e). I portatori di carica possono muoversi liberamente lungo il circuito, urtando elasticamente contro le pareti e compiendo svolte a destra elastiche agli angoli. Si trascurino tutte le interazioni tra i portatori di carica. Si assuma inoltre che tutti i portatori di carica in una data sezione lungo il tubo si muovano sempre con la stessa velocità. Si assuma che il circuito sia pesante e che il suo moto possa essere trascurato. Calcolare la quantità di moto lineare totale $p_{hid}$ dei portatori di carica nel circuito. Essa è chiamata "momento nascosto".
 
 ![[APhO_2011_theory_Q1_p2_f2.png]]
-*Figura 2: Un ciclo di corrente quadrato e una carica di punto $Q$.*
+*Figura 2: Una spira quadrata percorsa da corrente e una carica puntiforme $Q$.*
 
-Quando la corrente si ferma, questa quantità di moto viene trasferita al circuito, e ottiene un impulso uguale a meno l'impulso ricevuto dalla carica di punto $Q$. Questo è il ritiro mancante che stavamo cercando (nota che nello stato iniziale c'è anche quantità di moto nel campo elettromagnetico; questo è importante per la conservazione della quantità di moto totale dell'intero sistema).
+Quando la corrente si interrompe, questa quantità di moto lineare viene trasferita all'anello, il quale riceve un impulso pari al negativo dell'impulso ricevuto dalla carica puntiforme $Q$. Questo è il rinculo mancante che stavamo cercando (si noti che nello stato iniziale c'è anche quantità di moto nel campo elettromagnetico; ciò è importante per la conservazione della quantità di moto totale dell'intero sistema).
 
-### Parte III: Riassunto dei risultati (2,3 punti)
+### Parte III: Sintesi dei risultati (2,3 punti)
 
-**g. (0.8 pts.)** I circuiti di corrente sono spesso caratterizzati dal loro momento magnetico $\mu = IS$, dove $I$ è la corrente e $S$ è l'area del circuito. Esprimere la risposta alla parte d) in termini di $\mu$, $r$, $R$ e $Q$. Allo stesso modo, esprimere la risposta alla parte (f) in termini di $\mu$, $l$, $R$ e $Q$. Si noti che le costanti elettriche e magnetiche sono correlate da:
+**g. (0,8 punti)** I circuiti a corrente sono spesso caratterizzati dal loro momento magnetico $\mu = IS$, dove $I$ è la corrente e $S$ è l'area del circuito. Esprimi la risposta alla parte (d) in termini di $\mu$, $r$, $R$ e $Q$. Allo stesso modo, esprimi la risposta alla parte (f) in termini di $\mu$, $l$, $R$ e $Q$. Si noti che le costanti elettriche e magnetiche sono legate da:
 
 $$\frac{4\pi k}{\mu_0} = \frac{1}{\varepsilon_0 \mu_0} = c^2$$
 
 dove $c$ è la velocità della luce.
 
-**h. (1.5 pts.)** In un modello più realistico, il circuito corrente è un filo conduttore e il campo della carica puntaria $Q$ non penetra nel conduttore. Supponiamo che la corrente sia ancora condotta da portatori di carica all'interno del filo. Decidi se ciascuno dei seguenti affermazioni è vero o falso e circolare l'opzione corretta nel modulo di risposta. Nota: Potete lasciare una dichiarazione indecisa, ma se decidete erroneamente, non riceverete alcun merito per la parte (h).
+**h. (1,5 punti)** In un modello più realistico, il circuito di corrente è un filo conduttore e il campo della carica puntiforme $Q$ non penetra nel conduttore. Si assume che la corrente sia ancora trasportata da portatori di carica all'interno del filo. Determina se ciascuna delle seguenti affermazioni è vera o falsa e circonda con un cerchio l'opzione corretta nel Modulo di risposta. Nota: puoi lasciare un'affermazione indecisa, ma se decidi in modo errato, non otterrai alcun punteggio per la parte (h).
 
-A. (0,5 punti) La dinamica lineare del loop corrente è zero.
+A. (0,5 punti) La quantità di moto lineare del circuito a spira è nulla.
 
-B. (0,5 pts) Quando la corrente totale del circuito cambia da $I$ a zero, i portatori di carica rallentano, causando correnti indotte nel materiale conduttore del filo. A causa di queste correnti indotte, la carica puntologica $Q$ non riceverà un impulso netto.
+B. (0,5 punti) Man mano che la corrente totale nel circuito chiuso passa da $I$ a zero, i portatori di carica decelerano, causando correnti indotte nel materiale conduttore del filo. A causa di queste correnti indotte, la carica puntiforme $Q$ non riceverà un impulso netto.
 
-C. (0,5 pts) Le cariche superficiali sul filo, indotte dalla presenza della carica esterna, sperimenteranno una forza elettrica quando la corrente cambia da $I$ a zero. In questo modo, il ciclo otterrà lo stesso impulso che si trova nella parte (f).
+C. (0,5 punti) Le cariche di superficie sul filo, indotte dalla presenza della carica esterna, subiranno una forza elettrica quando la corrente passerà da $I$ a zero. In questo modo, il circuito chiuso riceverà lo stesso impulso trovato nella parte (f).
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1wxiOZRCwnQ1oFR7D3FWnKr5G326R3iPv/view)
 
@@ -144,7 +144,7 @@ C. (0,5 pts) Le cariche superficiali sul filo, indotte dalla presenza della cari
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="APhO 2011 — Teorica — Quesito 2" data-tags="kg/prova,paese/Asia,comp/APhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/5,multidisciplina/multi,object/spring,object/block,object/cylinder"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="APhO 2011 — Teorica — Quesito 2" data-tags="kg/prova,paese/Asia,comp/APhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/5,multidisciplina/multi,object/spring,object/block,object/cylinder,topic/oscillations-e-waves,topic/newtonian-mechanics,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -216,61 +216,61 @@ where $G$ is a material property known as the shear modulus. Use the values $r =
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Porta a crepe**
+**Porta che scricchiola**
 
-Il fenomeno del crepitto è molto comune, e può essere trovato in porte, armadi, grido di gesso su una lavagna, suonare il violino, scarpe nuove, freni auto e altri sistemi della vita quotidiana. Qui in Israele, un fenomeno simile provoca violenti terremoti che durano diversi decenni. Queste si originano nella spaccatura del Mar Morto, che si trova proprio sopra la più profonda frattura conosciuta nella crosta terrestre.
+Il fenomeno dello scricchiolio è molto comune e si può riscontrare nelle porte, negli armadi, nel cigolio della gesso sulla lavagna, nell'esecuzione al violino, nelle scarpe nuove, nei freni delle automobili e in altri sistemi della vita quotidiana. Qui in Israele, un fenomeno simile provoca terremoti violenti con un periodo di diversi decenni. Questi hanno origine nella faglia del Mar Morto, situata proprio sopra la frattura più profonda conosciuta della crosta terrestre.
 
-Il meccanismo fisico per il creccaggio si basa sull'elasticità combinata con la differenza tra i coefficienti di attrito statico e cinetico. In questa domanda, esamineremo questo meccanismo e la sua applicazione al caso di una porta aperta.
+Il meccanismo fisico del cigolio si basa sull'elasticità combinata con la differenza tra i coefficienti di attrito statico e cinetico. In questa domanda, studieremo questo meccanismo e la sua applicazione al caso di una porta che si apre.
 
 ### Parte I: Modello generale (7,5 punti)
 
-Considerate il seguente sistema (vedi figura 1):
+Si consideri il seguente sistema (vedi Figura 1):
 
-Una scatola con massa $m$ è attaccata a una molla ideale lunga con costante elastica $k$, la cui altra estremità è guidata a velocità costante $u$. I coefficienti di attrito statico e cinetico tra la scatola e il pavimento sono indicati rispettivamente da $\mu_s$ e $\mu_k$, dove $\mu_k < \mu_s$.
+Una cassa di massa $m$ è collegata a una lunga molla ideale con costante elastica $k$, l'altro estremo della quale viene spinto con una velocità costante $u$. I coefficienti di attrito statico e cinetico tra la cassa e il pavimento sono rispettivamente $\mu_s$ e $\mu_k$, dove $\mu_k < \mu_s$.
 
-Vorremmo capire perché questa configurazione supporta due forme di movimento diverse:
+Vorremmo capire perché questa configurazione supporta due forme diverse di moto:
 
-1. L'attrito è sempre cinetico. Si chiama scorrimento puro.
-2. Attrito cinetico e statico si alternano. Questo è noto come modalità stick-slip. Il movimento di scivolamento è la fonte del grido che si verifica comunemente.
+1. L'attrito è sempre cinetico. Questo è noto come modalità di scorrimento puro.
+2. L'attrito dinamico e quello statico si alternano. Questo fenomeno è noto come modalità stick-slip. Il moto stick-slip è la causa del rumore di scricchiolio che si incontra comunemente.
 
-**a. (1 pt.)** Considerate il caso in cui al momento iniziale $t = 0$ la scatola scivola sul pavimento con velocità $v_0$ e la tensione della molla bilancia esattamente l'attrito cinetico. Supponiamo $0 < v_0 < u$. L'allungamento della molla **** $x$ oscilla come funzione di $t$.
+**a. (1 pt.)** Si consideri il caso in cui, all'istante iniziale $t = 0$, la scatola scivola sul pavimento con velocità $v_0$, e la tensione della molla bilancia esattamente l'attrito dinamico. Si assuma $0 < v_0 < u$. L'**allungamento della molla** $x$ oscillerà in funzione di $t$.
 
-&nbsp;&nbsp;&nbsp;&nbsp;**a1. (0,6 punti)** Trova il periodo $T_0$ e l'ampiezza $A$ di queste oscillazioni.
+&nbsp;&nbsp;&nbsp;&nbsp;**a1. (0,6 punti)** Determina il periodo $T_0$ e l'ampiezza $A$ di queste oscillazioni.
 
-Il valore di un'impresa è pari a quello di un'impresa. (0,4 punti)  Segnare un grafico qualitativo dell'allungamento della molla $x(t)$ per $0 < t < 3T_0$.
+&nbsp;&nbsp;&nbsp;&nbsp;**a2. (0,4 punti)** Disegna un grafico qualitativo dell'allungamento della molla $x(t)$ per $0 < t < 3T_0$.
 
-**b. (1.2 pts.)** Ora, considera il caso in cui alla $t = 0$ la scatola è a riposo, mentre l'allungamento iniziale della molla $x$ è lo stesso della parte (a). Segnare un grafico qualitativo della velocità $v(t)$ della scatola rispetto al pavimento per $0 < t < 3T_0$, dove $T_0$ è il (nuovo) periodo delle oscillazioni $v(t)$. Il movimento a destra corrisponde a un segno positivo di $v$. Indicare sulla tua grafica la linea orizzontale $v = u$.
+**b. (1,2 punti)** Ora, si consideri il caso in cui a $t = 0$ la scatola è ferma, mentre la deformazione iniziale della molla $x$ è la stessa di quella del punto (a). Disegna uno schizzo qualitativo del grafico della velocità $v(t)$ della scatola rispetto al pavimento per $0 < t < 3T_0$, dove $T_0$ è il (nuovo) periodo delle oscillazioni $v(t)$. Il moto verso destra corrisponde a un segno positivo di $v$. Indica approssimativamente sul tuo grafico la retta orizzontale $v = u$.
 
-**c. (0,5 pts.)** Per le condizioni iniziali di cui alla parte (b), si trova il valore medio temporale $\bar{x}$ dell'allungamento della molla dopo un tempo sufficientemente lungo.
+**c. (0,5 punti)** Per le condizioni iniziali della parte (b), determina il valore mediato nel tempo $\bar{x}$ dell'allungamento della molla dopo che è trascorso un tempo sufficientemente lungo.
 
 ![[APhO_2011_theory_Q2_p1_f1.png]]
-*Figura 1: Modello generale per la crepa*
+*Figura 1: Un modello generale per lo scricchiolio*
 
-**d. (2,4 punti)** Per le condizioni della parte (b), trovare il periodo $T$ delle oscillazioni $x(t)$.
+**d. (2,4 punti)** Per le condizioni della parte (b), determina il periodo $T$ delle oscillazioni $x(t)$.
 
-Generalmente, il movimento di stick-slip si ferma ad alte velocità di guida $u$. Ora parleremo di uno dei possibili meccanismi che hanno causato questo effetto.
+In generale, il moto a scatto e slittamento si arresta a elevate velocità di azionamento $u$. Ora discuteremo uno dei possibili meccanismi alla base di questo effetto.
 
-**e. (2,4 pts.)** Supponiamo che durante ogni periodo $T$, una piccola quantità di energia venga dissipata in calore nella molla, tramite un meccanismo aggiuntivo. Il valore $\eta = |\Delta A/A|$ deve essere la perdita di ampiezza frazionaria per periodo dovuta alla dissipazione in movimento di scivolamento puro. Per $\eta \ll 1$, trovare la velocità di guida critica $u_c$ al di sopra della quale il scivolamento periodico diventa impossibile. *I risultati della parte (e) non sono necessari per la parte II.*
+**e. (2,4 punti)** Si supponga che, durante ciascun periodo $T$, una piccola quantità di energia venga dissipata sotto forma di calore nella molla, tramite un meccanismo aggiuntivo. Sia $\eta = |\Delta A/A|$ la perdita frazionaria di ampiezza per periodo dovuta alla dissipazione nel moto a scorrimento puro. Per $\eta \ll 1$, si determini la velocità di comando critica $u_c$ al di sopra della quale il stick-slip periodico diventa impossibile. *I risultati della parte (e) non sono richiesti per la parte II.*
 
-### Parte II: Applicazione alla porta a craccaggio (2,5 punti)
+### Parte II: Applicazione alla porta che scricchiola (2,5 punti)
 
-Una cerniera di porta è un cilindro di metallo a bordo aperto vuoto con raggio $r$, altezza $h$ e spessore $\Delta r$. L'estremità inferiore del cilindro si trova su una base metallica attaccata alla parete (la zona di contatto è un anello di raggio $r$); vedere figura 2. I coefficienti di attrito statico e cinetico tra il cilindro e la sua base sono $\mu_s$ e $\mu_k$ rispettivamente, con $\mu_k < \mu_s$. L'estremità superiore del cilindro è attaccata alla porta, che può essere considerata perfettamente rigida. Una tipicamente porta appesa a due o tre cerniere, ma il suo peso è concentrato su una sola di esse. Il cilindro di quella cerniera si premesse sulla sua base metallica con il peso di tutta la porta, la cui massa è $M$.
+Una cerniera per porte è un cilindro metallico cavo e aperto alle estremità, con raggio $r$, altezza $h$ e spessore $\Delta r$. L'estremità inferiore del cilindro giace su una base metallica fissata al muro (l'area di contatto è un anello di raggio $r$); vedi la Figura 2. I coefficienti di attrito statico e cinetico tra il cilindro e la sua base sono rispettivamente $\mu_s$ e $\mu_k$, con $\mu_k < \mu_s$. L'estremità superiore del cilindro è fissata alla porta, che può essere considerata perfettamente rigida. Tipicamente, una porta poggia su due o tre cerniere di questo tipo, ma il suo peso è concentrato su una sola di esse: è questa la cerniera che cigolerà. Il cilindro di tale cerniera preme verso il basso sulla propria base metallica con il peso dell'intera porta, la cui massa è $M$.
 
 ![[APhO_2011_theory_Q2_p2_f2.png]]
 *Figura 2: Disegno schematico di una porta*
 
 ![[APhO_2011_theory_Q2_p2_f3.png]]
-*Figura 3: Il cilindro di cerniera torso*
+*Figura 3: Il cilindro cerniera torso*
 
-Il cilindro non è un corpo perfettamente rigido  può torcersi tangenzalmente senza cambiare la sua forma complessiva, in modo che i segmenti della linea verticale si inclinino con un angolo piccolo $\alpha$; vedere figura 3. La forza elastica su un elemento di superficie piccola $dS$ della base a causa di questa deformazione è data da:
+Il cilindro non è un corpo perfettamente rigido: può torcersi tangenzialmente senza modificare la propria forma complessiva, cosicché i segmenti di retta verticali diventano inclinati di un piccolo angolo $\alpha$; si veda la Figura 3. La forza elastica che agisce su un piccolo elemento di area $dS$ della base a causa di questa deformazione è data da:
 
 $$dF = G\alpha\,dS,$$
 
-in cui $G$ è una proprietà materiale nota come modulo di taglio. Utilizzare i valori $r = 5\,\text{mm}$, $h = 3\,\text{cm}$, $\Delta r = 1\,\text{mm}$, $\mu_s = 0.75$, $\mu_k = 0.55$, $G = 8 \cdot 10^{10}\,\text{Pa}$, $M = 30\,\text{kg}$, $g = 9.8\,\text{m/s}^2$. È possibile utilizzare l' approssimazione $\Delta r \ll r$.
+dove $G$ è una proprietà del materiale nota come modulo di taglio. Utilizzare i valori $r = 5\,\text{mm}$, $h = 3\,\text{cm}$, $\Delta r = 1\,\text{mm}$, $\mu_s = 0.75$, $\mu_k = 0.55$, $G = 8 \cdot 10^{10}\,\text{Pa}$, $M = 30\,\text{kg}$, $g = 9.8\,\text{m/s}^2$. È possibile utilizzare l'approssimazione $\Delta r \ll r$.
 
-**f. (1 pt.)** Cominciamo a ruotare la porta molto lentamente dall'equilibrio (torno zero). Per gli angoli di rotazione piccoli, si ottiene un'espressione per il coefficiente di torsione $\kappa = \tau/\theta$, dove $\tau$ è la coppia che deve essere applicata per ruotare la porta con un angolo $\theta$.
+**f. (1 pt.)** Iniziamo a far ruotare la porta molto lentamente a partire dall'equilibrio (coppia nulla). Per piccoli angoli di rotazione, si determini un'espressione per il coefficiente di torsione $\kappa = \tau/\theta$, dove $\tau$ è la coppia che deve essere applicata per far ruotare la porta di un angolo $\theta$.
 
-**g. (1,5 pts)** A velocità angolare molto bassa, quando si verifica una transizione da bastone a scivolo, viene emesso un impulso sonoro. Trova la velocità angolare $\Omega$ della porta per la quale la frequenza di questi impulsi entra nell'intervallo udibile a $f = 20\,\text{Hz}$. Supponiamo che la frequenza $f_0$ delle oscillazioni di scivolamento puro nella cerniera sia molto superiore: $f_0 \gg f$. Fornisci un'espressione e un risultato numerico.
+**g. (1,5 punti)** A velocità angolare molto bassa, quando si verifica una transizione da aderenza a scorrimento, viene emesso un impulso sonoro. Determinare la velocità angolare $\Omega$ della porta per cui la frequenza di questi impulsi rientra nell'intervallo udibile a $f = 20\,\text{Hz}$. Si assuma che la frequenza $f_0$ delle oscillazioni in condizioni di scorrimento puro nell'hinge sia molto più elevata: $f_0 \gg f$. Fornire un'espressione e un risultato numerico.
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1VtUXLVTOrt6D28o5_b4EAg6VmqtjHRe9/view)
 
@@ -281,7 +281,7 @@ in cui $G$ è una proprietà materiale nota come modulo di taglio. Utilizzare i 
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="APhO 2011 — Teorica — Quesito 3" data-tags="kg/prova,paese/Asia,comp/APhO,topic/elasticity-and-materials,argomento/meccanica,difficolta/5,multidisciplina/multi,object/cylinder,object/gas"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="APhO 2011 — Teorica — Quesito 3" data-tags="kg/prova,paese/Asia,comp/APhO,topic/elasticity-and-materials,argomento/meccanica,difficolta/5,multidisciplina/multi,object/cylinder,object/gas,topic/elasticity-e-materials,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -352,60 +352,60 @@ A more realistic inflating agent, such as a birthday boy, is unable to supply en
 
 <div class="qlang-split" data-lang="it"></div>
 
-Balone per il compleanno
+**Palloncino di compleanno**
 
-La foto mostra un lungo pallone di gomma, il tipo che è popolare alle feste di compleanno. Un palloncino parzialmente gonfiato di solito si divide in due domini di diversi raggi. In questa domanda consideriamo un modello semplificato per aiutarci a comprendere questo fenomeno. Considerate un palloncino con forma di un lungo cilindro omogeneo (escluse le estremità), con una boccetta attraverso la quale il palloncino può essere gonfiato. Tutti i processi saranno considerati isotermici a temperatura ambiente. In ogni momento, la pressione $P$ all'interno del palloncino supera di una piccola frazione la pressione atmosferica $P_0$, quindi l'aria può essere trattata come un fluido incompressibile. Anche la gravità e il peso del palloncino possono essere trascurati. L'inflazione è lenta e quasi costante. Le parti a) - d) indicano che il palloncino è gonfiato uniformemente per tutta la sua lunghezza. Indichiamo con $r_0$ e $L_0$ il raggio e la lunghezza del palloncino prima di essere gonfiato.
+L'immagine mostra un lungo palloncino di gomma, del tipo popolare alle feste di compleanno. Un palloncino parzialmente gonfiato di solito si divide in due domini di raggi diversi. In questa domanda, consideriamo un modello semplificato per aiutarci a comprendere questo fenomeno. Si consideri un palloncino a forma di lungo cilindro omogeneo (tranne che alle estremità), dotato di un imboccatura attraverso cui il palloncino può essere gonfiato. Tutti i processi saranno considerati isotermi a temperatura ambiente. In ogni istante, la pressione $P$ all'interno del palloncino supera la pressione atmosferica $P_0$ di una piccola frazione, per cui l'aria può essere trattata come un fluido incomprimibile. Si possono inoltre trascurare la gravità e il peso del palloncino. Il gonfiaggio è lento e quasi statico. Nelle parti (a)-(d), il palloncino viene gonfiato in modo uniforme lungo tutta la sua lunghezza. Con $r_0$ e $L_0$ indichiamo il raggio e la lunghezza del palloncino prima che venisse gonfiato.
 
 ![[APhO_2011_theory_Q3_p1_f1.png]]
-*Figura 1: Balone di compleanno parzialmente gonfiato.*
+*Figura 1: Un palloncino di compleanno parzialmente gonfiato.*
 
-**a. Il palloncino è tenuto dalla bocca, mentre le altre parti sono appese liberamente. Trova il rapporto $\sigma_L/\sigma_t$ tra la tensione superficiale longitudinale $\sigma_L$ (in direzione parallela all'asse del palloncino) e la tensione superficiale trasversale $\sigma_t$ (in direzione tangente alla sezione trasversale circolare del palloncino).**
+**a. (1,8 punti)** Il palloncino è tenuto dalla bocchetta, mentre le sue altre parti pendono liberamente. Determina il rapporto $\sigma_L/\sigma_t$ tra la tensione superficiale longitudinale $\sigma_L$ (nella direzione parallela all'asse del palloncino) e la tensione superficiale trasversale $\sigma_t$ (nella direzione tangente alla sezione trasversale circolare del palloncino).
 
-La tensione superficiale di un film di gomma è la forza che le parti adiacenti esercitano l'una sull'altra, per unità di lunghezza del confine.
+La tensione superficiale di una pellicola di gomma è la forza che le parti adiacenti esercitano l'una sull'altra, per unità di lunghezza del contorno.
 
-La Legge di Hooke è un'approssimazione lineare dell'elasticità del mondo reale per piccole tensioni. Supponiamo che la lunghezza del palloncino rimanga costante a $L_0$, mentre la tensione superficiale $\sigma_t$ dipende linearmente dal rapporto di inflazione $r/r_0$:
+La legge di Hooke è un'approssimazione lineare dell'elasticità nel mondo reale per tensioni piccole. Si supponga che la lunghezza del pallone rimanga costante a $L_0$, mentre la tensione superficiale $\sigma_t$ dipenda linearmente dal rapporto di gonfiaggio $r/r_0$:
 
 $$
 \sigma_t = k\left(\frac{r}{r_0} - 1\right) \tag{1}
 $$
 
-**b. (1 pt.)** Con queste ipotesi si ottiene un'espressione per la dipendenza della pressione $P$ all'interno del palloncino dal volume del palloncino $V$. Segnare un diagramma di $P - P_0$ come funzione di $V$. Qual è la pressione di inflazione massima $P_{max}$ risultante dalla approssimazione di elasticità di Hooke?
+**b. (1 pt.)** Con queste ipotesi, si ricavi un'espressione per la dipendenza della pressione $P$ all'interno del pallone dal volume $V$ del pallone. Si tracci uno schizzo del grafico di $P - P_0$ in funzione di $V$. Qual è la pressione di gonfiaggio massima $P_{max}$ che deriva dall'approssimazione elastica di Hooke?
 
-In realtà, poiché il rapporto di inflazione $r/r_0$ è grande (la figura 1 può osservare valori tipici di circa 5), occorre considerare il comportamento non lineare della gomma e le variazioni della lunghezza del palloncino. Questi effetti consentono pressioni inflazionistiche più elevate di quelle previste dalla parte b). In un tipico pallone, il grafico di $\sigma_t(r)$ è composto da tre pezzi:
+In realtà, poiché il rapporto di gonfiaggio $r/r_0$ è elevato (nella Figura 1 si possono osservare valori tipici dell'ordine di 5), bisogna tenere conto del comportamento non lineare della gomma e delle variazioni della lunghezza del pallone. Questi effetti consentono pressioni di gonfiaggio superiori a quelle previste dalla parte (b). In un pallone tipico, il grafico di $\sigma_t(r)$ è composto da tre tratti:
 
-1. Per i piccoli rapporti di inflazione, $\sigma_t(r)$ cresce in modo simile a Hooke.
-2. A $r - r_0 \sim r_0$, la lunghezza del palloncino $L$ inizia ad aumentare e $\sigma_t(r)$ raggiunge un lungo altopiano dove cresce molto lentamente.
-3. Con un rapporto di inflazione elevato, la gomma inizia a resistere fortemente a qualsiasi ulteriore estensione, il che porta ad un forte aumento di $\sigma_t(r)$.
+1. Per piccoli rapporti di inflazione, $\sigma_t(r)$ cresce in modo simile a quello di Hooke.
+2. In $r - r_0 \sim r_0$, la lunghezza $L$ del pallone inizia ad aumentare, e $\sigma_t(r)$ raggiunge una lunga piattaforma in cui cresce molto lentamente.
+3. A un certo rapporto di inflazione elevato, la gomma inizia a opporre una forte resistenza a qualsiasi ulteriore allungamento, il che determina un aumento brusco di $\sigma_t(r)$.
 
-Questo comportamento è raffigurato nella Figura 2.
+Questo comportamento è illustrato nella Figura 2.
 
 ![[APhO_2011_theory_Q3_p2_f2.png]]
-*Figura 2: $\sigma_t(r)$ per un pallone da festa realistico.*
+*Figura 2: $\sigma_t(r)$ per un palloncino da festa realistico.*
 
-**c. (1,3 punti)** Segnare un diagramma qualitativo della differenza di pressione $P - P_0$ come funzione di $V$ per un palloncino gonfiato uniformemente che si comporta secondo la figura 2. Indicate tutti i punti di estremazione locali sul vostro complotto. Indicare anche i punti corrispondenti a $r = 1\,\text{cm}$ e $r = 2.5\,\text{cm}$. Trova i valori di $P - P_0$ in questi due punti con una precisione del 10%.
+**c. (1,3 punti)** Disegna un grafico qualitativo della differenza di pressione $P - P_0$ in funzione di $V$ per un palloncino gonfiato uniformemente che si comporta secondo la Figura 2. Indica sul grafico eventuali punti di estremo locale. Indica inoltre i punti corrispondenti a $r = 1\,\text{cm}$ e $r = 2.5\,\text{cm}$. Determina i valori di $P - P_0$ in questi due punti con una precisione del 10%.
 
 ![[APhO_2011_theory_Q3_p2_f3.png]]
-*Figura 3: Un grafico dell'equazione (2). *
+*Figura 3: Un grafico dell'equazione (2).*
 
-Per esplorare le conseguenze del comportamento trovato nella parte (c), approssimare $P(V)$ per un palloncino gonfiato uniformemente con una funzione cubica:
+Per esplorare le conseguenze del comportamento che hai individuato nella parte (c), approssimiamo $P(V)$ per un palloncino gonfiato uniformemente mediante una funzione cubica:
 
 $$
 P - P_0 = a\big((V - u)^3 - b(V - u) + c\big) \tag{2}
 $$
 
-in cui $a$, $b$, $c$ e $u$ sono costanti positive. Supponiamo che il volume $V$ sia più grande del volume non gonfiato del palloncino $V_0$, e $c$ sia sufficientemente grande da rendere la funzione (2) positiva in tutto l'intero intervallo fisico $V > V_0$. V. Figura (3).
+dove $a$, $b$, $c$ e $u$ sono costanti positive. Si assuma che il volume $V$ sia maggiore del volume non gonfiato del pallone $V_0$, e che $c$ sia sufficientemente grande affinché la funzione (2) sia positiva in tutto l'intervallo fisico $V > V_0$. Vedere la Figura (3).
 
-Il palloncino è collegato a un grande serbatoio di aria mantenuto a una pressione controllabile $P$. Può accadere che alcuni valori di $P$ siano coerenti con più di un valore del volume $V$. Se il palloncino subisce occasionalmente perturbazioni (come lo stretching locale da forze esterne) mentre è tenuto a tale pressione di inflazione, può saltare a uno stato di volume diverso. Questo accadrà quando diventerà energeticamente favorevole per l'intero sistema, composto dal palloncino, dall'atmosfera e dalla macchina che mantiene la pressione $P$. Se la pressione è lentamente aumentata da $P_0$ e ci sono sufficienti perturbazioni ad ogni passo, questo salto di volume esplosivo si verifica a una certa pressione $P_c$ in cui l'energia necessaria per muoversi tra i due stati è zero. Sopra questa pressione, passare dal volume più piccolo al ramo più grande rilascia energia e viceversa. Questo tipo di discontinuità si trova spesso nella natura, e talvolta viene definito una "transizione di fase".
+Il pallone è collegato a un grande serbatoio d'aria mantenuto a una pressione controllabile $P$. Può accadere che alcuni valori di $P$ siano compatibili con più di un valore del volume $V$. Se il pallone subisce perturbazioni occasionali (come uno stiramento locale dovuto a forze esterne) mentre è mantenuto a tale pressione di gonfiaggio, può passare bruscamente a uno stato con volume diverso. Ciò avverrà quando per l'intero sistema, costituito dal pallone, dall'atmosfera e dalle macchine che mantengono la pressione $P$, diventerà energeticamente favorevole. Se la pressione viene aumentata lentamente a partire da $P_0$ e ad ogni passo sono presenti perturbazioni sufficienti, questo salto esplosivo di volume avverrà a una certa pressione $P_c$, alla quale l'energia necessaria per passare tra i due stati è nulla. Al di sopra di questa pressione, passando dal ramo del volume minore a quello del volume maggiore si libera energia, e viceversa. Questo tipo di discontinuità si riscontra spesso in natura e talvolta viene definito "transizione di fase".
 
-**d. (2,3 punti)** Considerando l'equazione (2), si ottiene il valore di $P_c$, il volume $V_1$ del palloncino prima del salto e il volume $V_2$ dopo il salto. Esprimere le risposte utilizzando $a$, $b$, $c$ e $u$.
+**d. (2,3 punti)** Considerando l'equazione (2), determina il valore di $P_c$, il volume $V_1$ del pallone prima del salto e il volume $V_2$ dopo il salto. Esprimi le risposte utilizzando $a$, $b$, $c$ e $u$.
 
-Un agente gonfiante più realistico, come un bambino di compleanno, non è in grado di fornire abbastanza aria per il cambiamento istantaneo del volume descritto sopra. Invece, l'aria viene pompata gradualmente nel palloncino, controllando efficacemente il volume del palloncino piuttosto che la pressione. In questo caso, diventa possibile un nuovo tipo di comportamento. Se contribuisce a ridurre al minimo l'energia totale del sistema, il pallone si dividerà (con sufficienti perturbazioni) in due domini cilindrici di diversi raggi, le cui lunghezze cambieranno gradualmente. Il confine di separazione richiede energia, che potresti trascurare. Non si deve considerare la lunghezza dello strato di confine (queste ipotesi sono valide per un pallone molto lungo).
+Un agente di gonfiaggio più realistico, come il festeggiato, non è in grado di fornire aria sufficiente per la variazione di volume istantanea descritta sopra. Invece, l'aria viene pompata gradualmente nel pallone, controllando di fatto il volume del pallone piuttosto che la pressione. In questo caso, diventa possibile un nuovo tipo di comportamento. Se ciò aiuta a minimizzare l'energia totale del sistema, il pallone si dividerà (dato che vi siano perturbazioni sufficienti) in due domini cilindrici di raggi diversi, le cui lunghezze cambieranno gradualmente. Il confine di separazione stesso richiede energia, che si può trascurare. Trascureremo inoltre la lunghezza dello strato limite (queste ipotesi sono valide per un pallone molto lungo).
 
-**e. (1 pt.)** Segnare un grafico qualitativo della differenza di pressione $P - P_0$ come funzione di $V$, tenendo conto della divisione. Indicare sui suoi assi la pressione $P_c - P_0$ e i volumi $V_1$ e $V_2$.
+**e. (1 pt.)** Disegna un grafico qualitativo della differenza di pressione $P - P_0$ in funzione di $V$, tenendo conto della separazione. Indica sugli assi la pressione $P_c - P_0$ e i volumi $V_1$ e $V_2$.
 
-**f. Il palloncino si trova nell'intervallo di volume che supporta due domini coesistenti. Trova la lunghezza $L_{thin}$ del dominio più sottile in funzione del volume totale di aria $V$. Esprimere la risposta in termini di $V_1$, $V_2$ e del raggio $r_1$ del dominio più sottile.**
+**f. (1,4 punti)** Il pallone si trova nell'intervallo di volume che consente la coesistenza di due domini. Determina la lunghezza $L_{thin}$ del dominio più sottile in funzione del volume totale dell'aria $V$. Esprimi il risultato in termini di $V_1$, $V_2$ e del raggio $r_1$ del dominio più sottile.
 
-**g. (1.2 pts.)** Il pallone è nell'intervallo di volume che supporta due domini coesistenti. Trova il lavoro latente $\Delta W/\Delta L_{thin}$ che deve essere eseguito sul pallone per convertire una lunghezza unitaria del dominio sottile nel dominio spessore. Esprimere la risposta in termini di $P_c$, $V_1$, $V_2$ e il raggio $r_1$ del dominio più sottile.
+**g. (1,2 punti)** Il pallone si trova nell'intervallo di volume che consente la coesistenza di due domini. Determina il lavoro latente $\Delta W/\Delta L_{thin}$ che deve essere compiuto sul pallone per convertire un'unità di lunghezza del dominio sottile nel dominio spesso. Esprimi la risposta in termini di $P_c$, $V_1$, $V_2$ e del raggio $r_1$ del dominio più sottile.
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/10skm8ViZGk_L_nyiA7SvHMa3cMiG8ynE/view)
 

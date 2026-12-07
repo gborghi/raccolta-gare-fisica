@@ -10,6 +10,14 @@ pdf: gare di altri paesi/India/chimica/incho2014-Q.pdf
 cluster: Fisica Moderna
 n_problemi: '6'
 tags:
+  - topic/thermodynamics
+  - topic/electrostatics
+  - topic/conservation-of-energy
+  - topic/kinetic-theory
+  - topic/geometric-optics
+  - topic/modern-quantum-physics
+  - topic/magnetism
+  - topic/nuclear-e-particle-physics
   - kg/prova
   - anno/2014
   - paese/India

@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OEF 2014 Locale Quiz — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/OEF,cluster/Elettromagnetismo,object/block,object/rope-string,object/pulley,object/inclined-plane"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OEF 2014 Locale Quiz — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/OEF,cluster/Elettromagnetismo,object/block,object/rope-string,object/pulley,object/inclined-plane,topic/newtonian-mechanics,topic/gravitation,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -36,7 +36,7 @@ Una nave spaziale è lanciata dalla superficie della Terra in direzione della Lu
 **Topic:** [[Newtonian Mechanics]], [[Gravitation]], [[Conservation of Energy]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Block (object)|Block]], [[Rope/String (object)|Rope/String]], [[Pulley (object)|Pulley]], [[Inclined Plane (object)|Inclined Plane]]
+**Objects:** [[Block (object)|Block]], [[Rope-String (object)|Rope/String]], [[Pulley (object)|Pulley]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1OmT-259axnKPLdxkcjX0M0YxtMHUIdk-/view)
 
 
@@ -59,12 +59,12 @@ A spacecraft is launched from the surface of the Earth in the direction of the M
 **Topic:** [[Newtonian Mechanics]], [[Gravitation]], [[Conservation of Energy]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Block (object)|Block]], [[Rope/String (object)|Rope/String]], [[Pulley (object)|Pulley]], [[Inclined Plane (object)|Inclined Plane]]
+**Objects:** [[Block (object)|Block]], [[Rope-String (object)|Rope/String]], [[Pulley (object)|Pulley]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1OmT-259axnKPLdxkcjX0M0YxtMHUIdk-/view)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OEF 2014 Locale Quiz — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/OEF,cluster/Elettromagnetismo,object/electron,object/capacitor,object/screen"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OEF 2014 Locale Quiz — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/OEF,cluster/Elettromagnetismo,object/electron,object/capacitor,object/screen,topic/electrostatics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -111,7 +111,7 @@ An electron penetrates the region shown in Figure, delimited by a trajectory lin
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OEF 2014 Locale Quiz — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/OEF,cluster/Elettromagnetismo,object/rope-string"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OEF 2014 Locale Quiz — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/OEF,cluster/Elettromagnetismo,object/rope-string,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -133,27 +133,26 @@ $$y(x,t) = 0{,}02\cos(100\pi - 5x)\quad (\text{S.I.})$$
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1OmT-259axnKPLdxkcjX0M0YxtMHUIdk-/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Blocco Ondas: onda su corda tesa, sovrapposizione, M.A.S.**
+Wave Block: wave on a stretched string, superposition, M.A.S.
 
-### Problem one
-If there is a wave that if it spreads its a string tesa data dall'equazione
-$$y(x,t) = 0{,}02\cos(100\pi - 5x)\quad (\text{S.I.})$$
+### Problem 1
+There is a wave propagating along a given taut string, given by the equation $$y(x,t) = 0{,}02\cos(100\pi - 5x)\quad (\text{S.I.})$$
 
-- a) Spiegare is a longitudinal or transverse wave.
-- calculate the frequency, period, wavelength and wave number, direction and direction of wave propagation.
-- to determine the velocity at a point of the rope for any moment of time. I'm going to start with this.
+- a) Explain whether it is a longitudinal or transverse wave.
+- b) Calculate the frequency, period, wavelength and wavenumber, and the direction and sense of propagation of the wave.
+- c) Determine the velocity at a point on the string at any given instant. <!--fig:start-->
 ![[examen2014_p4_f1.png]]
-*Profilo sinusoidale $y(x)$ dell'onda con indicazione del periodo e dell'ampiezza.*
+*Sinusoidal profile $y(x)$ of the wave, with the period and amplitude indicated.*
 <!--fig:end-->
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1OmT-259axnKPLdxkcjX0M0YxtMHUIdk-/view)

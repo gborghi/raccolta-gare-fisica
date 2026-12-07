@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2014 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/capacitor,object/battery,object/switch,object/inductor"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2014 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/capacitor,object/battery,object/switch,object/inductor,topic/circuits,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -85,10 +85,14 @@ Fig. 1: Schema del circuito per il convertitore di tensione "boost".
 ![[_attachments/45_IPhO_2014_2Rd_Aufgaben/45_IPhO_2014_2Rd_Aufgaben_p2_f1.png]]
 *circuit diagram of boost converter with L, S, C, R*
 <!--fig:end-->
+**Topic:** [[Circuits]], [[Electromagnetism]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Differential Equations (metodo)|Differential Equations]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Capacitor (object)|Capacitor]], [[Battery (object)|Battery]], [[Switch (object)|Switch]], [[Inductor (object)|Inductor]]
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2014 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/atom,object/spring,object/diffraction-grating,object/photon"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2014 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/atom,object/spring,object/diffraction-grating,object/photon,topic/oscillations-e-waves,topic/wave-optics,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -179,81 +183,19 @@ State what condition the wavelengths $\lambda$ and $\lambda_L$ must satisfy so t
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 2 Vibrazioni cristalline e diffrazione della luce
-(cfr.
-(idea: Manuel Bärenz)
-Caratteristico di un cristallo è l'arrangimento regolare dei suoi blocchi di costruzione, cioè i atomi o
-molecole di cui è composto. Questa regolarità consente fenomeni collettivi che non possono essere osservati nei singoli blocchi di costruzione. In questo problema si sono per indagare le eccitazioni vibrazionali di
-cristalli.
-Per questo, considerate per semplicità un cristallo unidimensional in cui un numero molto grande di
-Atomi sono disposti lungo
-in un asse, come nella figura adiacente. Gli atomi hanno massa m e sono posizionati in posizioni
-$x_i$ with $i \in \mathbb{Z}$. La posizione restante dell'atomo ith è at
-$i \cdot a$, dove a è la costante lattice del cristallo.
-Fig. 2: Schizzo degli atomi della unidimensionale
-Crystal at their respective rest positions.
-L'interazione degli atomi tra loro può, in una semplice approssimazione, essere modellata come la forza di una primavera di
-Prossima costante D tra atomi vicini. Il primo atomo così esercita
-sul $(i-1)$-th atomo a force of magnitude
-$$F_{i\to i-1} = D\,(x_i - x_{i-1} - a)\,.$$
-a) Impostazione dell'equazione del moto per la posizione dell'i-esimo atomo nella struttura reticolare cristallina e
-mostrare che le equazioni di movimento degli atomi sono risolte da onde in piedi del
-forma
-$$x_i(t) = \hat{x}\,\sin(i\,a\,k)\,\sin(\omega\,t) + i\,a\,.$$
-Per la soluzione, dare $\omega$ in termini di D, m, a e k, e determinare il
-il valore massimo di $\omega$ in termini dei parametri del cristallo. Inoltre,
-il comportamento di $\omega$ come funzione di k. (cfr.
-La quantità k è chiamata la frequenza d'onda e $\omega$ è la frequenza circolare o angolare dell'onda. - Sono
-sono correlati alla lunghezza d'onda $\lambda$ e alla frequenza f dell'oscillazione via
-$$|k| = \frac{2\pi}{\lambda}\,,$$
-e
-$$\omega = 2\pi f\,.$$
-Se la costante lattice del cristallo è molto piccola rispetto alla lunghezza d'onda, l'onda "senti"
-La disumogeneità della cristallina non è che molto. Si comporta quindi come luce in un medio omogeneo
-e $\omega$ è approssimativamente proporzionale a k. Così la velocità di propagazione $c = \dfrac{\partial\omega}{\partial k} \approx \dfrac{\omega}{k}$ del
-Le onde sono più o meno costanti e i pacchetti di onde possono diffondersi a più grandi distanze nel cristallo.
-Questo è il motivo per cui il suono può viaggiare attraverso solidi cristallini senza grandi
-- le distorsioni.
-b) Esprimere la velocità del suono c nel cristallo per lunghezze d'onda che sono grandi rispetto al
-spaziamento atomico a, in termini di quantità D, m e a. (1 pt.)
-In molti casi il suono non si presenta come un'onda in piedi ma come un'onda in viaggio.
-c) Sosteni che la standing wave considerata in parte a) può essere rappresentata come $i \cdot a$ più una combinazione di diverse onde viaggianti della forma
-$$x'_i = \hat{x}'\,\sin\!\left(\omega'\,t - i\,a\,k' - \phi'\right)$$
-I numeri d'onda $k'$ e le fasi $\phi'$ possono prendere qualsiasi valore reale, mentre le frequenze angolari $\omega'$ possono essere solo positive. - 2 punti
+Problema 2 Vibrazioni dei cristalli e diffrazione della luce (20 punti) (Idea: Manuel Bärenz) Una caratteristica dei cristalli è la disposizione regolare dei loro elementi costitutivi, cioè degli atomi o delle molecole di cui sono composti. Questa regolarità consente fenomeni collettivi che non possono essere osservati negli elementi costitutivi presi singolarmente. In questo problema si devono studiare le eccitazioni vibrazionali dei cristalli. A tal fine, per semplicità, si consideri un cristallo unidimensionale in cui un numero molto grande di atomi è disposto lungo un asse, come nella figura adiacente. Ciascun atomo ha massa m ed è situato nelle posizioni $x_i$ con $i \in \mathbb{Z}$. La posizione di equilibrio del i-esimo atomo è in $i \cdot a$, dove a è la costante reticolare del cristallo. Fig. 2: Schizzo degli atomi del cristallo unidimensionale nelle rispettive posizioni di equilibrio. L'interazione tra gli atomi può, in un'approssimazione semplice, essere modellata come la forza esercitata da una molla di costante elastica D tra atomi vicini. Il i-esimo atomo esercita quindi sul $(i-1)$-esimo atomo una forza di intensità $$F_{i\to i-1} = D\,(x_i - x_{i-1} - a)\,.$$
+a) Stabilire l'equazione del moto per la posizione dell'i-esimo atomo nella struttura reticolare cristallina e
+Mostrare che le equazioni del moto degli atomi sono soddisfatte da onde stazionarie della forma $$x_i(t) = \hat{x}\,\sin(i\,a\,k)\,\sin(\omega\,t) + i\,a\,.$$. Per la soluzione, esprimere $\omega$ in funzione di D, m, a e k, e determinare il valore massimo di $\omega$ in funzione dei parametri del cristallo. Inoltre, tracciare uno schizzo del comportamento di $\omega$ in funzione di k. (5 punti) La grandezza k è chiamata numero d'onda, e $\omega$ è la frequenza circolare o angolare dell'onda. Esse sono collegate alla lunghezza d'onda $\lambda$ e alla frequenza f dell'oscillazione tramite $$|k| = \frac{2\pi}{\lambda}\,,$$ nonché $$\omega = 2\pi f\,.$$. Se la costante reticolare del cristallo è molto piccola rispetto alla lunghezza d'onda, l'onda "percepisce" a malapena l'eterogeneità del reticolo cristallino. In tal caso, si comporta come la luce in un mezzo omogeneo e $\omega$ è approssimativamente proporzionale a k. Pertanto, la velocità di propagazione $c = \dfrac{\partial\omega}{\partial k} \approx \dfrac{\omega}{k}$ delle onde è pressoché costante e i pacchetti d'onda possono propagarsi per distanze maggiori all'interno del cristallo. Questo è il motivo per cui il suono può propagarsi attraverso i solidi cristallini senza grandi distorsioni.
+b) Esprimi la velocità del suono c nel cristallo per lunghezze d'onda grandi rispetto al
+Distanza interatomica a, in termini delle grandezze D, m e a. (1 p.) In molti casi il suono non si presenta come onda stazionaria, ma come onda viaggiante.
+c) Dimostrare che l'onda stazionaria considerata nella parte a) può essere rappresentata come $i \cdot a$ più una combinazione di diverse onde progressive della forma
+$$x'_i = \hat{x}'\,\sin\!\left(\omega'\,t - i\,a\,k' - \phi'\right)$$ I numeri d'onda $k'$ e le fasi $\phi'$ possono assumere qualsiasi valore reale, mentre le pulsazioni angolari $\omega'$ possono essere solo positive. (2 punti)
 
-Di seguito, onde sonore in un cristallo di diamante cuboidale
-sono ora considerati come un esempio concreto. Il diamante è da essere orientato in modo che i suoi bordi corrano paralleli a un sistema di coordinate cartesiane. Gli effetti della struttura tridimensionale del cristallo sono da essere
-Negliziati, in modo che i risultati precedenti possano essere utilizzati. Tu puoi
-utilizzare i seguenti valori per il cristallo di diamante:
-Spaziamento atomico nel cristallo di diamante:
-$a = 1{,}78 \cdot 10^{-10}\ \text{m}$
-Massa atomica per diamante:
-$m = 12{,}01\ \text{u}$
-(u è l'unità di massa atomica)
-Speed of sound in diamond:
-$c = 1{,}8 \cdot 10^4\ \text{m s}^{-1}$
-Indice refrattivo di diamante:
-$n = 2{,}42$
-Nel cristallo, una ondata di suono di frequenza $f = 1{,}0$ GHz è generata nella direzione z.
-d) Determine la lunghezza d'onda $\lambda$ della onda in piedi e mostra che alla data frequenza la proporzionalità tra la frequenza angolare $\omega$ e il numero d'onda k si mantiene a un buon
-Approximation. - 2 punti
-Il cristallo è ora irradiato ulteriormente lungo l'asse x con un raggio laser di lunghezza d'onda $\lambda_L = 630$ nm.
-Passando attraverso il cristallo, il fascio laser è sparso più fortemente nei luoghi dove il stand
-Sound wave is compressed than at other locations. Questi luoghi formano quindi
-una griglia ottica per il raggio laser.
-e) Determinare l'angolo rispetto al fascio non diffratto al quale si verifica il primo massimo principale di
-si può vedere il modello di diffrazione dietro il cristallo. - 4 punti
-Le onde sonore considerate possono anche essere interpretate quantum mechanically. Proprio come un raggio laser è composto da singoli quantitativi di luce, i fotoni, si immagina che l'onda sonora sia composta da un
-Numero di vibrazione quantica. Il quantum delle onde sonore è chiamato un "phonon". Per la situazione attuale, supponiamo che un fonone abbia le stesse proprietà che
-- Un fotone. In particolare, la sua energia dovrebbe essere correlata alla frequenza via $E = h f$,
-dove h indica la costante di Planck. I fotoni del fascio laser possono, con un
-- Certo probabilità, assorbire fononi.
-(f) Esplorare il massimo principale che si verifica sopra e sotto il fascio non sfocato con l'aiuto
-della macchine quantistiche. Determine, quindi per questo punto di vista, l'angolo
-a un fascio non frazionato, al quale il primo massimo principale del modello di diffrazione è stato
-Crystal può essere visto.
-Specificare quale condizione devono soddisfare le lunghezze d'onda $\lambda$ e $\lambda_L$ affinché l'angolo di diffrazione determinato classicamente concordi bene con quello derivante dalla considerazione della meccanica quantistica.
-(6 punti)
+Di seguito, le onde sonore in un cristallo di diamante di forma cuboidale vengono ora considerate come esempio concreto. Il diamante deve essere orientato in modo che i suoi spigoli siano paralleli a un sistema di coordinate cartesiane. Si devono trascurare gli effetti della struttura tridimensionale del cristallo, così da poter comunque utilizzare i risultati precedenti. Per il cristallo di diamante si possono usare i seguenti valori: distanza interatomica nel cristallo di diamante: $a = 1{,}78 \cdot 10^{-10}\ \text{m}$; massa atomica del diamante: $m = 12{,}01\ \text{u}$ (u è l'unità di massa atomica); velocità del suono nel diamante: $c = 1{,}8 \cdot 10^4\ \text{m s}^{-1}$; indice di rifrazione del diamante: $n = 2{,}42$. All'interno del cristallo, nella direzione z, viene generata un'onda sonora stazionaria di frequenza $f = 1{,}0$ GHz.
+d) Determina la lunghezza d'onda $\lambda$ dell'onda stazionaria e dimostra che, alla frequenza data, la proporzionalità tra la pulsazione angolare $\omega$ e il numero d'onda k vale entro limiti accettabili
+Approssimazione. (2 punti) Ora il cristallo viene inoltre irradiato lungo l'asse x con un fascio laser di lunghezza d'onda $\lambda_L = 630$ nm. Nel passare attraverso il cristallo, il fascio laser viene diffuso più intensamente nei punti in cui l'onda sonora stazionaria è compressa rispetto agli altri punti. Pertanto, tali punti formano un reticolo ottico per il fascio laser.
+e) Determinare l'angolo rispetto al fascio non diffratto al quale si verifica il primo massimo principale del
+Si può osservare il pattern di diffrazione dietro il cristallo. (4 punti) Le onde sonore prese in considerazione possono essere interpretate anche in chiave quantistica. Proprio come un fascio laser è costituito da quanti di luce individuali, i fotoni, si immagina che l'onda sonora sia composta da un certo numero di quanti di vibrazione. Il quanto delle onde sonore è chiamato "fonone". Per la situazione attuale, si supponga che un fonone abbia le stesse proprietà di un fotone. In particolare, la sua energia dovrebbe essere legata alla frequenza tramite $E = h f$, dove h denota la costante di Planck. I fotoni del fascio laser possono, con una certa probabilità, assorbire fononi. f) Spiega i massimi principali che si verificano al di sopra e al di sotto del fascio non diffratto avvalendoti della descrizione quantistica. Determina, anche da questo punto di vista, l'angolo rispetto al fascio non diffratto in corrispondenza del quale si può osservare il primo massimo principale del pattern di diffrazione dietro il cristallo. Indica quale condizione devono soddisfare le lunghezze d'onda $\lambda$ e $\lambda_L$ affinché l'angolo di diffrazione determinato classicamente concordi bene con quello ricavato dalla considerazione quantistica. (6 punti)
 
 **Topic:** [[Oscillations & Waves]], [[Wave Optics]], [[Modern-Quantum Physics]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Superposition Principle (metodo)|Superposition Principle]]
@@ -263,7 +205,7 @@ Specificare quale condizione devono soddisfare le lunghezze d'onda $\lambda$ e $
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2014 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/gas"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2014 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/gas,topic/thermodynamics,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -419,10 +361,14 @@ g) Quando il ciclone raggiunge la terraferma, il suo approvvigionamento energeti
 ![[_attachments/45_IPhO_2014_2Rd_Aufgaben/45_IPhO_2014_2Rd_Aufgaben_p5_f2.png]]
 *cross-section of tropical cyclone, z-r*
 <!--fig:end-->
+**Topic:** [[Thermodynamics]], [[Fluid Mechanics]], [[Newtonian Mechanics]]
+**Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[Ideal Gas Law (metodo)|Ideal Gas Law]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Gas (object)|Gas]]
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="IPhO 2014 — Quesito 4" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/ball"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="IPhO 2014 — Quesito 4" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fisica Moderna,object/ball,topic/newtonian-mechanics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -558,3 +504,7 @@ Il team della IPhO ti augura tanti divertimenti e successi nella seconda fase!
 ![[_attachments/45_IPhO_2014_2Rd_Aufgaben/45_IPhO_2014_2Rd_Aufgaben_p7_f3.png]]
 *audio recording of ping-pong ball bounces*
 <!--fig:end-->
+**Topic:** [[Newtonian Mechanics]], [[Fluid Mechanics]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Error Propagation (competenza)|Error Propagation]], [[Graph Linearization (competenza)|Graph Linearization]]
+**Objects:** [[Ball (object)|Ball]]

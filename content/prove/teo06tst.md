@@ -54,32 +54,32 @@ dove si sono assunti positivi rispettivamente il verso centripeto e quello delle
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Attenti alla colla!** — 100 Punti
+**Watch out for the glue!** — 100 Points
 
-A manubrium consists of two small spheres of equal mass $m$, glued to the ends of a thin rigid bolt, $L$ in length, with a mass negligible compared to that of the spheres. The spheres are treated as spherical.
+A dumbbell consists of two small spheres of equal mass $m$, glued to the ends of a thin rigid rod of length $L$, whose mass is negligible compared with that of the spheres. The spheres shall be treated as point masses.
 
-Il manubrio può ruotare liberamente, con attrito trascurabile, in un piano verticale, attorno ad un asse orizzontale passante per un punto dell'asticella distante $L/3$ da un'estremità, come in figura. Initially the handlebar is stationary in its unstable position of equilibrium. At a certain moment, due to a very small disturbance, the handlebar begins to rotate.
+The handlebar can rotate freely, with negligible friction, in a vertical plane about a horizontal axis passing through a point on the rod that is $L/3$ from one end, as shown in the figure. Initially, the handlebar is at rest in its position of unstable equilibrium. At a certain instant, due to a very small perturbation, the handlebar begins to rotate.
 
-1. The angular velocity is determined by $L$ and the angle $\theta$ that the longer part of the glass forms with the upward vertical (see figure).
+1. Determine the angular velocity as a function of $L$ and the angle $\theta$ that the longer part of the rod makes with the upward vertical (see figure).
 
-The sphere 1, further away from the axis of rotation, is badly glued, and during rotation, when the force holding it to the axle reaches a value of $1.8$ times the weight of the sphere, it is detached.
+The small sphere 1, which is farther from the axis of rotation, is poorly glued, and during rotation, when the force holding it to the rod reaches a value equal to $1.8$ times the weight of the small sphere, it comes loose.
 
-2. When $\vec{F}$ the force exerted by the shaft on the sphere 1, it is shown that its radial and tangential components are given by the following ratios respectively:
+2. Let $\vec{F}$ be the force that the rod exerts on sphere 1; prove that its radial and tangential components are given respectively by the following relations:
 
 $$F_r = \frac{1}{5}\,mg\,(4 - 9\cos\theta)$$
 
 $$F_t = -\frac{3}{5}\,mg\,\sin\theta$$
 
-where the centreflex and the $\theta$ rising lines were positive respectively.
+Where the centripetal direction and the direction of the increasing $\theta$ have respectively been taken as positive.
 
-3. The value $\theta_d$ of the angle at which the detachment occurs shall be found.
+3. Find the value $\theta_d$ of the angle at which detachment occurs.
 
-4. After detachment, the motion of the remaining sphere (sphere 2) is described, determining in particular the position $\theta_i$ in which it reverses its motion (assuming that this sphere does not detach).
+4. After the separation, describe the motion of the remaining small sphere (sphere 2), specifically determining the position $\theta_i$ at which it reverses its motion (assume that this small sphere does not separate).
 
-5. The ratio of the force exerted by the bond on the sphere when sphere 2 (after detachment of the first) passes through the lowest point of its trajectory and the weight of the sphere is calculated.
+5. Calculate the ratio between the force exerted by the constraint on the rod when sphere 2 (after the first sphere has detached) passes through the lowest point of its trajectory, and the weight of sphere 2.
 
 <!--fig:start-->
-**p.1**  Handle with hinges and theta angle
+**p.1** — Handlebar with small rod and angle theta
 ![[_attachments/Teo06tst/Teo06tst_p1_f1.png]]
 <!--fig:end-->
 
@@ -172,6 +172,8 @@ Einstein's theory was soon followed by J. Perrin's experimental confirmations (1
 **Objects:** [[Droplet (object)|Droplet]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1pvUJzKEu25EX1rQ7aWhCB4bOtSpXkaAF/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1JNoK0SW8jTnkaQtfQBRKRJqP8HfWP5G6/view)
+
+
 
 <span class="atom-split" id="q03" data-atom="q03" data-title="OII 2006 Nazionale — Problema 3" data-tags="kg/prova,nazione/italia,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/multi,topic/electromagnetism,topic/circuits,topic/magnetism,object/point-charge,object/capacitor,object/solenoid,object/resistor,object/battery"></span>
 
@@ -296,21 +298,21 @@ Un fascio collimato di luce monocromatica, assimilabile ad un'onda piana, incide
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following is the list of the categories of the categories of vehicles used:
+**Lights and Shadows** — 50 Points
 
-A monochrome, flat wave-like, collimated beam of light, which is orthogonal to the vertical flat surface of a polished glass component (refraction index: $n = 1.5$) shaped like a quarter cylinder of radius $r = 5\ \text{cm}$, resting with the other flat surface on a table (see figure). The light is deflected by refraction and it hits the surface of the table, where it forms an illuminated area, the width of which is equal to the height of the cylinder. Part of the light is also reflected on the table below the cylinder, but that's not what we're dealing with here.
+A collimated beam of monochromatic light, which can be regarded as a plane wave, strikes perpendicularly the vertical flat face of a polished glass component (refractive index: $n = 1.5$) shaped like a quarter-cylinder of radius $r = 5\ \text{cm}$, with its other flat face resting on a table (see figure). The light is deflected by refraction and strikes the table surface, where it forms an illuminated area whose width equals the height of the cylinder. Part of the light is also reflected onto the table beneath the cylinder, but in this problem we do not consider that part.
 
-1. What is the minimum distance from the rear edge of the cylinder ($x$ in figure) at which the surface of the table is illuminated? Among the beams that impact the table, the one that reaches the distance $x$ is the one initially higher on the table plane.
+1. What is the minimum distance, measured from the rear edge of the cylinder ($x$ in the figure), at which the table surface is illuminated? Among the rays that strike the table, the one that arrives at a distance of $x$ is the one that is initially highest above the table plane.
 
-2. And that maxim, which you get in the case of incoming rays coming at the table?
+2. And what about that maximum, which occurs in the case of rays arriving tangentially to the table?
 
 <!--fig:start-->
-**p.4**  Perspective view of the fourth cylinder on the table
+**p.4** — Perspective view of the quarter-cylinder on the table
 ![[_attachments/Teo06tst/Teo06tst_p4_f3.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.4**  Section with reflected rays, radius r and distance x
+**p.4** — Section with refracted rays, ray r, and distance x
 ![[_attachments/Teo06tst/Teo06tst_p4_f4.png]]
 <!--fig:end-->
 

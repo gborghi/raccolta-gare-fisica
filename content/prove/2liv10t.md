@@ -39,6 +39,7 @@ Knowing that the body moves at an acceleration of $2\,\text{m s}^{-2}$, calculat
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1uOtDtc7y-KZuQzkpwY-th090vgqL81mM/view)
+**Answer:** **18.7 N** \* · *doubtful answer: deduced, not official*
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1iAQKewu81dAv6KiHAsUDwmV8u_dY_J4F/view)
 
 
@@ -106,6 +107,7 @@ Knowing that the temperature has not changed, calculate how much (in percentage)
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1uOtDtc7y-KZuQzkpwY-th090vgqL81mM/view)
+**Answer:** **23.1 %** \* · *doubtful answer: deduced, not official*
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1iAQKewu81dAv6KiHAsUDwmV8u_dY_J4F/view)
 
 
@@ -140,6 +142,7 @@ Calculate the radius of curvature of the mirror.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1uOtDtc7y-KZuQzkpwY-th090vgqL81mM/view)
+**Answer:** **0.60 m** \* · *doubtful answer: deduced, not official*
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1iAQKewu81dAv6KiHAsUDwmV8u_dY_J4F/view)
 
 
@@ -190,7 +193,7 @@ Qual è la velocità di propagazione delle vibrazioni meccaniche longitudinali n
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Wave Equation (metodo)|Wave Equation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rod (object)|Rod]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rod (object)|Rod]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1uOtDtc7y-KZuQzkpwY-th090vgqL81mM/view)
 **Risposta:** **5.11·10³ m/s** \* · *risposta dubbia: dedotta, non ufficiale*
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1iAQKewu81dAv6KiHAsUDwmV8u_dY_J4F/view)
@@ -205,8 +208,9 @@ What is the rate of propagation of longitudinal mechanical vibrations in alumini
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Wave Equation (metodo)|Wave Equation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rod (object)|Rod]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rod (object)|Rod]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1uOtDtc7y-KZuQzkpwY-th090vgqL81mM/view)
+**Answer:** **5.11·10³ m/s** \* · *doubtful answer: deduced, not official*
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1iAQKewu81dAv6KiHAsUDwmV8u_dY_J4F/view)
 
 
@@ -229,7 +233,7 @@ Quanti litri d'acqua è necessario mettere nel recipiente?
 **Topic:** [[Rigid Body Statics]], [[Fluid Mechanics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Rod (object)|Rod]], [[Beam (object)|Beam]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Rod (object)|Rod]], [[Beam (object)|Beam]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1uOtDtc7y-KZuQzkpwY-th090vgqL81mM/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1iAQKewu81dAv6KiHAsUDwmV8u_dY_J4F/view)
 
@@ -248,7 +252,7 @@ How many liters of water do you need to put in the container?
 **Topic:** [[Rigid Body Statics]], [[Fluid Mechanics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Rod (object)|Rod]], [[Beam (object)|Beam]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Rod (object)|Rod]], [[Beam (object)|Beam]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1uOtDtc7y-KZuQzkpwY-th090vgqL81mM/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1iAQKewu81dAv6KiHAsUDwmV8u_dY_J4F/view)
 
@@ -317,6 +321,7 @@ How much work does the gas do?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1uOtDtc7y-KZuQzkpwY-th090vgqL81mM/view)
+**Answer:** **4.00 kJ** \* · *doubtful answer: deduced, not official*
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1iAQKewu81dAv6KiHAsUDwmV8u_dY_J4F/view)
 
 
@@ -391,15 +396,15 @@ Trovare il rapporto $a/b$.
 
 <div class="qlang-split" data-lang="en"></div>
 
-The ball runs away... The following points shall be added:
+The ball gets away... [22 points]
 
-An elastic ball is dropped vertically over a friction-free plane, tilted at an angle $\alpha$ to the horizontal. The ball performs a series of elastic bounces, as shown in the figure. The distance travelled by the ball on the plane between the first and second impact and between the second and third impact shall be $a$ and $b$ respectively.
+An elastic ball is dropped vertically onto a frictionless plane inclined at an angle $\alpha$ to the horizontal. The ball undergoes a series of elastic bounces, as shown in the figure. Let $a$ and $b$ be the distances traveled by the ball on the plane between the first and second impacts and between the second and third impacts, respectively.
 
-Find the $a/b$ ratio.
+Find the ratio $a/b$.
 
 <!--fig:start-->
 ![[_attachments/2LIV10T/2LIV10T_p6_f3.png]]
-Ball bouncing on frictionless inclined plane
+*Ball bouncing on a frictionless inclined plane*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]]
@@ -440,11 +445,11 @@ Un sistema costituito da $0{,}08\,\text{mol}$ di gas perfetto biatomico percorre
 
 <div class="qlang-split" data-lang="en"></div>
 
-**A reversible cycle. [11 points]**
+A reversible cycle. [11 points]
 
-A system consisting of $0{,}08\,\text{mol}$ of a diatomic ideal gas traverses clockwise — in a $(V, p)$ graph — a reversible cycle composed of two adiabatic transformations and two isochoric ones. The cycle is represented in the figure alongside. It is known that $t_C = 27\,°\text{C}$, $p_C = 101\,\text{kPa}$, $t_A = 977\,°\text{C}$, $V_A = 0{,}35\, V_C$.
+A system consisting of $0{,}08\,\text{mol}$ moles of diatomic ideal gas traverses, in a clockwise direction—in a $(V, p)$ diagram—a reversible cycle composed of two adiabatic processes and two isochoric processes. The cycle is shown in the figure beside. It is known that $t_C = 27\,°\text{C}$, $p_C = 101\,\text{kPa}$, $t_A = 977\,°\text{C}$, $V_A = 0{,}35\, V_C$.
 
-1. Calculate the thermodynamic coordinates (volume, pressure and temperature) of states $A$, $B$, $C$ and $D$.
+1. Calculate the thermodynamic coordinates (volume, pressure, and temperature) of states $A$, $B$, $C$, and $D$.
 2. Calculate the efficiency of the cycle.
 
 <!--fig:start-->
@@ -452,7 +457,13 @@ A system consisting of $0{,}08\,\text{mol}$ of a diatomic ideal gas traverses cl
 *V-p diagram of reversible cycle ABCD*
 <!--fig:end-->
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1iAQKewu81dAv6KiHAsUDwmV8u_dY_J4F/view)
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Gas (object)|Gas]], [[Heat Engine (object)|Heat Engine]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1uOtDtc7y-KZuQzkpwY-th090vgqL81mM/view)
+**Answer:** **1) A: V = 0.69 L, p = 1.20 MPa, T = 1250 K; B: V = 1.97 L, p = 277 kPa, T = 821 K; C: V = 1.97 L, T = 300 K (p_C given); D: V = 0.69 L, p = 439 kPa, T = 457 K · 2) η = (T_A − T_B + T_C − T_D)/(T_A − T_D) = 0.34 = 34 %**
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1iAQKewu81dAv6KiHAsUDwmV8u_dY_J4F/view)
 
 
 
@@ -489,20 +500,18 @@ Si lascia cadere una gocciolina di massa $q = 0{,}1\,\text{mg}$ di acido palmiti
 
 <div class="qlang-split" data-lang="en"></div>
 
-How big is a molecule? The following points shall be added:
+How "large" is a molecule? [7 points]
 
-The palmitic acid has a crude formula $\text{C}_{16}\text{H}_{32}\text{O}_2$ and the molecule consists of an elongated chain:
-$$\text{CH}_3-(\text{CH}_2)_{14}-\text{COOH}$$
-Its density is $\rho = 853\,\text{kg m}^{-3}$.
+Palmitic acid has the crude formula $\text{C}_{16}\text{H}_{32}\text{O}_2$, and its molecule consists of an elongated chain: $$\text{CH}_3-(\text{CH}_2)_{14}-\text{COOH}$$ Its density is $\rho = 853\,\text{kg m}^{-3}$.
 
-1. The mass of a molecule and the volume it occupies are determined.
+1. Determine the mass of a molecule and the volume occupied by it.
 
-A drop of $q = 0{,}1\,\text{mg}$ palmitic acid is dropped on a water surface. An oily stain is formed on the surface, which gradually widenes until the widening stops and the circular stain turns out to be $d = 20\,\text{cm}$ in diameter. Interferometric measurements show that the stain is of constant thickness, so it can be assumed that it is a monomolecular layer.
+A tiny droplet of palmitic acid with mass $q = 0{,}1\,\text{mg}$ is dropped onto a water surface. An oily spot forms on the surface and gradually spreads until the spreading stops and the spot, which is circular in shape, has a diameter of $d = 20\,\text{cm}$. Interferometric measurements indicate that the spot has a constant thickness; therefore, it can be assumed that it is a monomolecular layer.
 
-2. It is inferred from the data whether the molecules are on the surface of water with the chain oriented in a horizontal or vertical position.
+2. Infer from the data whether the molecules arrange themselves on the water surface with the chain oriented horizontally or vertically.
 <!--fig:start-->
 ![[_attachments/2LIV10T/2LIV10T_p7_f5.png]]
-The following table shows the results of the calculation of the total cost of the electricity consumption.
+*Circuit with generator, resistors, switches, capacitor*
 <!--fig:end-->
 
 **Topic:** [[Order-of-Magnitude Estimation]], [[Modern-Quantum Physics]]
@@ -510,6 +519,7 @@ The following table shows the results of the calculation of the total cost of th
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Droplet (object)|Droplet]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1uOtDtc7y-KZuQzkpwY-th090vgqL81mM/view)
+**Answer:** **1) m = 4.26 × 10⁻²⁵ kg, v = 4.99 × 10⁻²⁸ m³ · 2) vertical: the film thickness (3.7 nm) exceeds the side of the equivalent cube (0.79 nm)**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1iAQKewu81dAv6KiHAsUDwmV8u_dY_J4F/view)
 
 
@@ -562,4 +572,5 @@ $^*$ Means that the current in the voltmeter and the d.d.p. The head of the ampe
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Resistor (object)|Resistor]], [[Battery (object)|Battery]], [[Capacitor (object)|Capacitor]], [[Switch (object)|Switch]], [[Galvanometer (object)|Galvanometer]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1uOtDtc7y-KZuQzkpwY-th090vgqL81mM/view)
+**Answer:** **1) ℰ = 60 V, r = 5 Ω · 2) ΔI = 0.60 A (from 2.40 A to 3.00 A) · 3) 6.0 A**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1iAQKewu81dAv6KiHAsUDwmV8u_dY_J4F/view)

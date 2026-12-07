@@ -143,4 +143,3 @@ ut (x (t ))=ux(x (t)) xt(t ) (u (x )v (x )) '=u (x ) ' v (x )+u (x )v(x)' ( u(x)
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1p6-9Sao1tVfOdFvUCquYj00SSldrqpEU/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1dKtjIKBi5rSL4D5RiqGiQT3fdqMBaDJJ/view)
-

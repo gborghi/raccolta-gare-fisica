@@ -38,9 +38,9 @@ Quale delle seguenti espressioni è costante al variare della distanza $d$?
 
 <div class="qlang-split" data-lang="en"></div>
 
-A pointed and isotropic light source (i.e. one that emits light in the same way in all directions) and a light intensity measuring apparatus are shown in the figure. The intensity $I$ is determined by the distance $d$ from the source. The experiment is conducted in an otherwise dark room.
+The figure shows a point-like, isotropic light source (that is, one that emits light equally in all directions) and an apparatus for measuring luminous intensity. The aim is to determine how the intensity $I$ varies with the distance $d$ from the source. The experiment is carried out in a room that is otherwise dark.
 
-Which of the following is constant to the variation of the distance $d$?
+Which of the following expressions remains constant as the distance $d$ varies?
 
 - **A.** $I \cdot d$
 - **B.** $I \cdot d^2$
@@ -51,6 +51,7 @@ Which of the following is constant to the variation of the distance $d$?
 ![[_attachments/1liv15T def/1liv15T def_p3_f1.png]]
 *Point source and light intensity meter*
 <!--fig:end-->
+
 **Topic:** [[Geometric Optics]], [[Newtonian Mechanics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -85,16 +86,21 @@ Quale dei seguenti grafici descrive meglio la relazione tra la massa $m$ del pro
 
 <div class="qlang-split" data-lang="en"></div>
 
-In the book "From the Earth to the Moon" by Jules Verne, a very powerful cannon is imagined capable of firing a projectile all the way to the Moon.
+In Jules Verne's book "From the Earth to the Moon," a very powerful cannon capable of firing a projectile all the way to the Moon is imagined.
 
-Which of the following graphs best describes the relationship between the mass $m$ of the projectile and the distance $r$ from the Earth, in this hypothetical journey?
+Which of the following graphs best describes the relationship between the mass $m$ of the projectile and the distance $r$ from Earth on this hypothetical journey?
 
 <!--fig:start-->
 ![[_attachments/1liv15T def/1liv15T def_p3_f2.png]]
 *Five graphs of mass m vs distance r*
 <!--fig:end-->
 
-**Answer:** **A** · [[1liv15S def|Soluzioni]]
+**Topic:** [[Gravitation]], [[Newtonian Mechanics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Projectile (object)|Projectile]], [[Planet (object)|Planet]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1yjprt4eGFHl_wuSyHwi8PUnTXg7k9r4g/view)
+**Risposta:** **A** · [[1liv15S def|Soluzioni]]
 
 
 
@@ -123,7 +129,7 @@ Se $m = 0.010\,\text{kg}$ e $Q = 0.032\,\text{kJ}$, qual è il calore specifico 
 
 <div class="qlang-split" data-lang="en"></div>
 
-A mass $m$ of an unknown liquid is heated using a quantity $Q$ of heat, producing a temperature increase of $8.0\,°\text{C}$ without any phase change.
+A mass $m$ of an unknown liquid is heated using a quantity $Q$ of heat, resulting in a temperature increase of $8.0\,°\text{C}$ with no phase change.
 
 If $m = 0.010\,\text{kg}$ and $Q = 0.032\,\text{kJ}$, what is the specific heat of the liquid?
 
@@ -132,6 +138,7 @@ If $m = 0.010\,\text{kg}$ and $Q = 0.032\,\text{kJ}$, what is the specific heat 
 - **C.** $26\,\text{kJ kg}^{-1}\text{K}^{-1}$
 - **D.** $260\,\text{kJ kg}^{-1}\text{K}^{-1}$
 - **E.** $4.18\,\text{kJ kg}^{-1}\text{K}^{-1}$
+
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Unit Conversion (competenza)|Unit Conversion]]
@@ -171,6 +178,7 @@ Which of the following combinations of units of measurement is equivalent to the
 - **C.** $\text{T s m}^{-1}$
 - **D.** $\text{T s m}^{-2}$
 - **E.** $\text{T s}^2\text{m}^{-1}$
+
 **Topic:** [[Electromagnetism]]
 **Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]]
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -209,9 +217,9 @@ Se la velocità di sollevamento è costante, il tempo impiegato è di $5\,\text{
 
 <div class="qlang-split" data-lang="en"></div>
 
-The figure shows a high box $30\,\text{cm}$ which is laid on the ground and must be loaded onto a high bench $1.5\,\text{m}$.
+The figure shows a tall crate $30\,\text{cm}$ that is placed on the ground and must be loaded onto a high loading dock $1.5\,\text{m}$.
 
-If the lifting speed is constant, the time taken is $5\,\text{s}$ and the case weighs $1.0 \times 10^3\,\text{N}$, what power is required to lift it?
+If the lifting speed is constant, the time taken is $5\,\text{s}$ and the crate weighs $1.0 \times 10^3\,\text{N}$; what power is required to lift it?
 
 - **A.** $1.0 \times 10^3\,\text{W}$
 - **B.** $2.0 \times 10^2\,\text{W}$
@@ -220,8 +228,9 @@ If the lifting speed is constant, the time taken is $5\,\text{s}$ and the case w
 - **E.** $7.5 \times 10^3\,\text{W}$
 <!--fig:start-->
 ![[_attachments/1liv15T def/1liv15T def_p4_f3.png]]
-*Crates being lifted onto dock*
+*Crate being lifted onto dock*
 <!--fig:end-->
+
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -260,19 +269,18 @@ Quali delle precedenti affermazioni sono corrette?
 
 <div class="qlang-split" data-lang="en"></div>
 
-A monochrome beam of light hits two slits and the resulting figure is collected on a screen. The distance on the screen between two consecutive fringes where the constructive interference occurs...
+A beam of monochromatic light falls on two slits, and the resulting pattern is captured on a screen. The distance on the screen between two successive fringes where constructive interference occurs...
 
-1  ...increases when the screen is removed from the cleft plane.
-2  ...increases when a longer wavelength beam of light is used.
-3  ...increases as the distance between the cracks decreases.
+1 – ...increases when the screen is moved farther from the plane of the slits. 2 – ...increases when a light beam of greater wavelength is used. 3 – ...increases when the distance between the slits decreases.
 
-Which of the above statements is correct?
+Which of the preceding statements are correct?
 
-- **A** Only the 1.
-- **B** Only the 2.
-- **C.** Only 1 and 2.
-- **D.** Solo la 2 e la 3.
-- **E.** Tutte e tre.
+- **A.** Only the 1st.
+- **B.** Only the 2nd.
+- **C.** Only the 1st and 2nd.
+- **D.** Only the 2nd and 3rd.
+- **E.** All three.
+
 **Topic:** [[Wave Optics]]
 **Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Superposition Principle (metodo)|Superposition Principle]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -311,19 +319,18 @@ Quali delle affermazioni precedenti sono vere?
 
 <div class="qlang-split" data-lang="en"></div>
 
-The evaporation rate of a certain amount of water depends on...
+The evaporation rate of a given quantity of water depends...
 
-1  ...from the humidity of the air above the water.
-2  ...of the surface area of water in contact with air.
-3  ...from the water temperature.
+1 – ...from the humidity of the air above the water. 2 – ...from the area of the water surface in contact with the air. 3 – ...from the temperature of the water.
 
-Which of the above statements is true?
+Which of the preceding statements are true?
 
-- **A.** Tutte e tre.
-- **B.** Only the 1 and 2.
-- **C.** Only the 2 and 3.
-- **D.** Only the 1.
-- **E** Only the 3.
+- **A.** All three.
+- **B.** Only the 1st and 2nd.
+- **C.** Only the 2nd and 3rd.
+- **D.** Only the 1st.
+- **E.** Only the 3rd.
+
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
 **Metodi:** [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
@@ -358,15 +365,16 @@ Qual è l'intensità di ciascuna delle due forze?
 
 <div class="qlang-split" data-lang="en"></div>
 
-Two forces are applied to the same material point. The angle between them varies and the resulting intensity is $45\,\text{N}$ and $5\,\text{N}$.
+Two forces are applied to the same particle. As the angle between them varies, it is observed that the resultant has a maximum magnitude of $45\,\text{N}$ and a minimum magnitude of $5\,\text{N}$.
 
-What is the intensity of each of the two forces?
+What is the magnitude of each of the two forces?
 
 - **A.** $0$ e $45\,\text{N}$
 - **B.** $0$ e $50\,\text{N}$
 - **C.** $5\,\text{N}$ e $9\,\text{N}$
 - **D.** $5\,\text{N}$ e $45\,\text{N}$
 - **E.** $20\,\text{N}$ e $25\,\text{N}$
+
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Vector Decomposition (metodo)|Vector Decomposition]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -401,15 +409,16 @@ Qual è l'energia potenziale immagazzinata nella molla così compressa?
 
 <div class="qlang-split" data-lang="en"></div>
 
-A force of $0.2\,\text{N}$ applied to a spring comprises the tablet of $2\,\text{cm}$.
+A force of $0.2\,\text{N}$ applied to a spring compresses it by $2\,\text{cm}$.
 
-What is the potential energy stored in the compressed spring?
+What is the potential energy stored in the spring when compressed in this way?
 
 - **A.** $4 \times 10^{-3}\,\text{J}$
 - **B.** $2 \times 10^{-3}\,\text{J}$
 - **C.** $8 \times 10^{-5}\,\text{J}$
 - **D.** $4 \times 10^{-5}\,\text{J}$
 - **E.** $2 \times 10^{-5}\,\text{J}$
+
 **Topic:** [[Oscillations & Waves]], [[Conservation of Energy]]
 **Metodi:** [[Hooke's Law (metodo)|Hooke's Law]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -444,9 +453,9 @@ Quale osservatore, nell'istante cui si riferisce la figura, sente il suono di fr
 
 <div class="qlang-split" data-lang="en"></div>
 
-In the side view a diapason is oscillating and emitting a constant frequency sound while moving to the right at a constant speed $v$. The observers are located in the points shown in the figure.
+In the situation shown on the side, a tuning fork is oscillating and emitting a sound of constant frequency while moving to the right at a constant speed $v$. Observers are located at the points indicated in the figure.
 
-What observer, at the moment the figure is being referred to, hears the lowest frequency sound?
+Which observer, at the instant to which the figure refers, hears the sound with the lowest frequency?
 
 <!--fig:start-->
 ![[_attachments/1liv15T def/1liv15T def_p5_f4.png]]
@@ -487,15 +496,16 @@ La distanza totale percorsa in orizzontale dalla pallina durante il suo tempo di
 
 <div class="qlang-split" data-lang="en"></div>
 
-A machine throws a tennis ball in a direction that forms an angle of $45°$ with the horizontal. The ball has an initial speed with a vertical component equal to $9.0\,\text{m s}^{-1}$. The ball reaches its maximum height $0.92\,\text{s}$ after its launch and lands at the same height from which it was launched. Let's assume that friction with the air is negligible.
+A machine launches a tennis ball in a direction that makes an angle of $45°$ with the horizontal. The ball has an initial velocity with a vertical component equal to $9.0\,\text{m s}^{-1}$. The ball reaches its maximum height $0.92\,\text{s}$ after being launched and lands at the same height from which it was launched. Assume that air friction is negligible.
 
-The total distance travelled horizontally from the ball during its flight time is valid
+The total horizontal distance traveled by the ball during its flight time is
 
 - **A.** $2.9\,\text{m}$
 - **B.** $4.5\,\text{m}$
 - **C.** $8.3\,\text{m}$
 - **D.** $13\,\text{m}$
 - **E.** $17\,\text{m}$
+
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -530,15 +540,16 @@ Rispetto all'impulso subito dal primo uovo nell'impatto col terreno, quello subi
 
 <div class="qlang-split" data-lang="en"></div>
 
-A cook inadvertently droppes two eggs from the same height. The first one falls on the floor and breaks. The second falls on a rubber rug and stops without bouncing or breaking.
+A cook accidentally drops two eggs from the same height. The first one falls to the floor and breaks. The second one falls onto a foam rubber mat and comes to a stop without bouncing or breaking.
 
-Compared to the impulse of the first egg in the impact with the ground, the impulse of the second is...
+Compared to the impulse experienced by the first egg upon impact with the ground, the impulse experienced by the second egg is...
 
-- **A** ...minor but not zero.
-- **B** ... is equal.
-- **C** ... major.
-- **D.** ...nullo.
-- **E.** There are not enough data to answer.
+- **A.** ...smaller but not zero.
+- **B.** ...equal.
+- **C.** ...greater.
+- **D.** ...none.
+- **E.** There is insufficient data to respond.
+
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]]
 **Metodi:** [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -573,15 +584,16 @@ Quale tempo deve attribuire al vincitore per correggere il suo errore?
 
 <div class="qlang-split" data-lang="en"></div>
 
-In an athletics track the distance between the starter of a race of $200\,\text{m}$ and the timer is $110\,\text{m}$. The timer is mistakenly started when it hears the gunshot and not when it sees the flame of the gunshot. He stops the timer when the winner arrives and reads $23.0\,\text{s}$.
+On an athletics track, the distance between the starter of a $200\,\text{m}$ race and the timekeeper is $110\,\text{m}$. The timekeeper erroneously starts the stopwatch when he hears the gunshot rather than when he sees the flash of the shot. He stops the stopwatch when the winner crosses the finish line and reads $23.0\,\text{s}$.
 
-How much time must the winner give to correct his mistake?
+What time must he assign to the winner in order to correct his error?
 
 - **A.** $19.7\,\text{s}$
 - **B.** $22.4\,\text{s}$
 - **C.** $22.7\,\text{s}$
 - **D.** $23.3\,\text{s}$
 - **E.** $26.3\,\text{s}$
+
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -616,15 +628,16 @@ Il lavoro complessivo compiuto dalla forza è
 
 <div class="qlang-split" data-lang="en"></div>
 
-A student pushes a cart for $3\,\text{m}$ to the east and then for $4\,\text{m}$ to the north. The force applied to the cart by the student shall be $300\,\text{J}$ in the first stroke and $400\,\text{J}$ in the second stroke.
+A student pushes a cart for $3\,\text{m}$ eastward and then for $4\,\text{m}$ northward. The force applied by the student to the cart does work of $300\,\text{J}$ over the first segment and $400\,\text{J}$ over the second.
 
-The overall work done by force is
+The total work done by the force is
 
 - **A.** $100\,\text{J}$
 - **B.** $500\,\text{J}$
 - **C.** $700\,\text{J}$
 - **D.** $2500\,\text{J}$
 - **E.** $4900\,\text{J}$
+
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -662,17 +675,17 @@ Per quale cucchiaino si avrà la temperatura di equilibrio più bassa?
 
 <div class="qlang-split" data-lang="en"></div>
 
-An insulating cup keeps the coffee warm for a long time. But if we dip a very cold metal spoon in it, it heats up while the coffee cools down a little until both reach the same temperature. Consider five spoons made of different metals, of the same volume and initial temperature. The following table shows the specific heat and mass of the metal for each spoon.
+An insulating coffee cup keeps coffee hot for a long time. However, if we dip a very cold metal teaspoon into it, the teaspoon will warm up while the coffee cools slightly until both reach the same temperature. Consider five teaspoons made of different metals, with equal volume and initial temperature. In the table below, for each teaspoon, the specific heat of the metal and its mass are given.
 
-Which spoon will have the lowest equilibrium temperature?
+Which teaspoon will have the lowest equilibrium temperature?
 
-| metallo | $c\,[\text{kJ kg}^{-1}\text{K}^{-1}]$ | $m\,[\text{g}]$ |
+| Metal | $c\,[\text{kJ kg}^{-1}\text{K}^{-1}]$ | $m\,[\text{g}]$ |
 |---|---|---|
-This is the first time I've ever seen a single person in a movie.
-This is the first time I've ever seen this.
-This is the first time I've ever seen a black diamond.
-This is the first time I've ever seen a gold medal.
-This is a very good idea.
+| (A) Stainless steel | 0.45 | 15.8 |
+| (B) Aluminum | 0.89 | 5.4 |
+| (C) Silver | 0.24 | 21.0 |
+| (D) Gold | 0.13 | 39.0 |
+| (E) Copper | 0.38 | 17.9 |
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -708,15 +721,16 @@ Quanta corrente fluisce nel circuito primario?
 
 <div class="qlang-split" data-lang="en"></div>
 
-An electrical transformer is used to power a toy train. The primary circuit is powered by a network voltage ($220\,\text{V}$). The secondary circuit is induced with a voltage of $12\,\text{V}$ and a current of $5.5\,\text{A}$ is generated. The transformer has an efficiency of $\eta = 75\,\%$.
+An electrical transformer is used to run a toy train. The primary circuit is supplied with mains voltage ($220\,\text{V}$). A voltage of $12\,\text{V}$ is induced in the secondary circuit, and a current of $5.5\,\text{A}$ is generated. The transformer has an efficiency of $\eta = 75\,\%$.
 
-How much current is flowing in the primary circuit?
+How much current flows in the primary circuit?
 
 - **A.** $0.15\,\text{A}$
 - **B.** $0.40\,\text{A}$
 - **C.** $7.5\,\text{A}$
 - **D.** $75\,\text{A}$
 - **E.** $135\,\text{A}$
+
 **Topic:** [[Electromagnetic Induction]], [[Circuits]]
 **Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -764,6 +778,8 @@ If the magnitude of an object's velocity is doubled, which other quantity double
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1yjprt4eGFHl_wuSyHwi8PUnTXg7k9r4g/view)
 **Risposta:** **A** · [[1liv15S def|Soluzioni]]
 
+
+
 <span class="atom-split" id="q18" data-atom="q18" data-title="OII 2015 1° Livello — Quesito 18" data-tags="nazione/italia,tipo-gara/individuale,livello/1-livello,difficolta/1,multidisciplina/mono,topic/newtonian-mechanics,argomento/meccanica,object/projectile"></span>
 
 <div class="qlang-switch" data-default="it"></div>
@@ -789,15 +805,16 @@ Il tempo impiegato dal proiettile B a toccare terra è
 
 <div class="qlang-split" data-lang="en"></div>
 
-A bullet A is fired horizontally at $20\,\text{m s}^{-1}$ from the top of a hill and falls to the ground $3\,\text{s}$ later. Another B bullet is fired horizontally from the same point from which A was fired, but at a speed of $30\,\text{m s}^{-1}$.
+Projectile A is fired horizontally at a speed of $20\,\text{m s}^{-1}$ from the top of a hill and lands on the ground $3\,\text{s}$ later. Another projectile, B, is fired horizontally from the same point from which A was fired, but at a speed of $30\,\text{m s}^{-1}$.
 
-The time it takes the B bullet to touch the ground is
+The time taken by projectile B to hit the ground is
 
 - **A.** $1.5\,\text{s}$
 - **B.** $2\,\text{s}$
 - **C.** $3\,\text{s}$
 - **D.** $4.5\,\text{s}$
 - **E.** $10\,\text{s}$
+
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -832,7 +849,7 @@ Qual è la massa del carrello B?
 
 <div class="qlang-split" data-lang="en"></div>
 
-A cart A of mass $5\,\text{kg}$ is moving at $20\,\text{m s}^{-1}$ when it hits another cart B moving at $10\,\text{m s}^{-1}$ in the same direction as A. After impact A travels to $10\,\text{m s}^{-1}$ and B to $15\,\text{m s}^{-1}$. Before and after the impact, the two cars move in the same direction. You're neglecting the friction.
+Cart A, with mass $5\,\text{kg}$, is moving at $20\,\text{m s}^{-1}$ when it collides with another cart B that is moving at $10\,\text{m s}^{-1}$ in the same direction as A. After the collision, A moves at $10\,\text{m s}^{-1}$ and B at $15\,\text{m s}^{-1}$. Both before and after the collision, the two carts move in the same direction. Friction is neglected.
 
 What is the mass of cart B?
 
@@ -841,6 +858,7 @@ What is the mass of cart B?
 - **C.** $10\,\text{kg}$
 - **D.** $12\,\text{kg}$
 - **E.** $30\,\text{kg}$
+
 **Topic:** [[Conservation of Momentum]], [[Newtonian Mechanics]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -879,9 +897,9 @@ Se la grandezza della forza di attrito fra un adulto di $60\,\text{kg}$ e la par
 
 <div class="qlang-split" data-lang="en"></div>
 
-In an amusement park, the figure-shaped ride is sometimes found, formed by a cable cylinder that can rotate around its axis. Some people climb the wheel while the cylinder is still and lean against the side wall. The wheel then starts to spin. When it reaches a suitable speed $v$, the floor, which is mobile, drops but passengers remain "attached" to the side wall, suspended at a certain height from the floor.
+In an amusement park, the carousel illustrated in the figure can sometimes be found; it consists of a hollow cylinder that can rotate about its axis. Some people board the carousel while the cylinder is stationary and lean against the side wall. The carousel then starts to rotate. When it reaches an appropriate speed $v$, the movable floor lowers, but the passengers remain "stuck" to the side wall, suspended at a certain height above the floor.
 
-If the force of friction between an adult of $60\,\text{kg}$ and the cylinder wall is $F$, what is the force of friction between a child of $30\,\text{kg}$ and the wall?
+If the magnitude of the frictional force between an adult of $60\,\text{kg}$ and the wall of the cylinder is $F$, what is the value of the frictional force between a child of $30\,\text{kg}$ and the wall?
 
 - **A.** $F$
 - **B.** $F/2$
@@ -892,6 +910,7 @@ If the force of friction between an adult of $60\,\text{kg}$ and the cylinder wa
 ![[_attachments/1liv15T def/1liv15T def_p6_f5.png]]
 *Rotating cylinder amusement ride*
 <!--fig:end-->
+
 **Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -930,19 +949,20 @@ Dove si forma l'immagine della candela?
 
 <div class="qlang-split" data-lang="en"></div>
 
-A candle is placed above the center C of a concave spherical mirror with fire at the point F, as shown in the figure.
+A candle is placed beyond the center C of a concave spherical mirror whose focal point is at F, as shown in the figure.
 
-Where does the image of the candle form?
+Where is the image of the candle formed?
 
-- **A.** Dietro lo specchio.
-- **B.** Sullo specchio.
+- **A.** Behind the Mirror.
+- **B.** On the mirror.
 - **C.** Between the mirror and F.
 - **D.** Between F and C.
 - **E.** Between C and the position of the candle.
 <!--fig:start-->
 ![[_attachments/1liv15T def/1liv15T def_p7_f6.png]]
-*Concave mirror with candle beyond C*
+Concave mirror with candle beyond C
 <!--fig:end-->
+
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Ray Tracing (metodo)|Ray Tracing]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
@@ -975,13 +995,14 @@ Tra tutte le macchine termiche che scambiano calore con due sorgenti a temperatu
 
 <div class="qlang-split" data-lang="en"></div>
 
-Between all heat exchanging machines with two fixed temperature sources $T_1$ and $T_2$, the performance of those using the Carnot cycle...
+Among all heat engines that exchange heat with two heat reservoirs at fixed temperatures $T_1$ and $T_2$, the efficiency of those that utilize the Carnot cycle...
 
-- **A.** ... is equal to 1 (i.e. 100%).
-- **B** ...is the largest.
-- **C.** ...is the same as that of any other heat engine.
-- **D** ...is the minor.
+- **A.** ...is equal to 1 (that is, to 100%).
+- **B.** ...is the greater one.
+- **C.** ...is equal to that of any other heat engine.
+- **D.** ...is the younger one.
 - **E.** ...depends on the engine design.
+
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -1016,9 +1037,9 @@ Quale grafico rappresenta meglio la relazione tra l'intensità $E$ del campo tra
 
 <div class="qlang-split" data-lang="en"></div>
 
-A flat capacitor consists of two flat, parallel metal frames, held at a fixed distance.
+A parallel-plate capacitor consists of two flat, parallel metal plates held at a fixed distance from each other.
 
-Which graph best represents the relationship between the field intensity $E$ between the frames and the potential difference $V$ between them?
+Which graph best represents the relationship between the intensity $E$ of the field between the electrodes and the potential difference $V$ between the same electrodes?
 
 <!--fig:start-->
 ![[_attachments/1liv15T def/1liv15T def_p7_f7.png]]
@@ -1059,15 +1080,16 @@ Quanto deve valere, al minimo, il raggio della macchina se si vuole che possano 
 
 <div class="qlang-split" data-lang="en"></div>
 
-In a cyclotron the magnetic field intensity is $4.2\,\text{T}$.
+In a cyclotron, the magnetic field strength is $4.2\,\text{T}$.
 
-What is the minimum value of the radius of the machine if protons with a maximum kinetic energy of $2.40\,\text{MeV}$ are to be able to circulate?
+What must the radius of the machine be, at a minimum, if protons with a maximum kinetic energy of $2.40\,\text{MeV}$ are to be able to circulate?
 
 - **A.** $0.12\,\text{cm}$
 - **B.** $5.34\,\text{cm}$
 - **C.** $7.53\,\text{cm}$
 - **D.** $22.4\,\text{cm}$
 - **E.** $93.9\,\text{cm}$
+
 **Topic:** [[Magnetism]], [[Modern-Quantum Physics]]
 **Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Relativistic Energy-Momentum (metodo)|Relativistic Energy-Momentum]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -1106,9 +1128,9 @@ Il modulo della forza d'attrito tra blocco e piano è circa
 
 <div class="qlang-split" data-lang="en"></div>
 
-The figure represents a block of $10\,\text{N}$ weight that slides at a constant speed on a plane inclined by $30°$ to the horizontal.
+The figure shows a block weighing $10\,\text{N}$ sliding at a constant speed down an inclined plane that makes an angle of $30°$ with the horizontal.
 
-The modulus of friction between the block and the plane is approximately
+The magnitude of the frictional force between the block and the plane is approximately
 
 - **A.** $0\,\text{N}$
 - **B.** $5.0\,\text{N}$
@@ -1119,6 +1141,7 @@ The modulus of friction between the block and the plane is approximately
 ![[_attachments/1liv15T def/1liv15T def_p7_f8.png]]
 *Block sliding on inclined plane at 30°*
 <!--fig:end-->
+
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -1153,7 +1176,7 @@ Qual è la forza esercitata dal blocco sul dinamometro?
 
 <div class="qlang-split" data-lang="en"></div>
 
-A dynamometer marks $20\,\text{N}$ when used to drag a block of $5\,\text{kg}$ along a table.
+A dynamometer reads $20\,\text{N}$ when it is used to drag a block of $5\,\text{kg}$ along a board.
 
 What is the force exerted by the block on the dynamometer?
 
@@ -1162,6 +1185,7 @@ What is the force exerted by the block on the dynamometer?
 - **C.** $5\,\text{N}$
 - **D.** $20\,\text{N}$
 - **E.** $49\,\text{N}$
+
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -1198,13 +1222,14 @@ Quanto vale la massa di un secondo oggetto che accelera con accelerazione $7\vec
 
 A force $\vec{F}$ acting on an object of mass $m$ produces an acceleration $\vec{a}$.
 
-What is the mass of a second object accelerating with acceleration $7\vec{a}$ when a force $3\vec{F}$ is applied?
+What is the mass of a second object that accelerates with acceleration $7\vec{a}$ when a force $3\vec{F}$ is applied?
 
 - **A.** $3m/7$
 - **B.** $3m$
 - **C.** $7m/3$
 - **D.** $7m$
 - **E.** $21m$
+
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -1239,15 +1264,16 @@ Se l'intensità del fascio di luce che esce dal secondo polarizzatore è pari al
 
 <div class="qlang-split" data-lang="en"></div>
 
-An unpolarized beam of light passes through a first polarizing filter and then through a second polarizing filter (filters are treated as ideal).
+An unpolarized beam of light passes through a first polarizing filter and subsequently through a second polarizing filter (treat the filters as ideal).
 
-If the intensity of the beam of light coming out of the second polarizer is $12.5\%$ of that of the beam hitting the first polarizer, what is the angle formed by the axes of the two polarizing filters?
+If the intensity of the light beam emerging from the second polarizer is equal to $12.5\%$ of the intensity of the beam incident on the first polarizer, what is the angle between the axes of the two polarizing filters?
 
 - **A.** $7°$
 - **B.** $30°$
 - **C.** $42°$
 - **D.** $60°$
 - **E.** $83°$
+
 **Topic:** [[Wave Optics]], [[Electromagnetism]]
 **Metodi:** [[Superposition Principle (metodo)|Superposition Principle]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -1286,19 +1312,18 @@ Quali delle precedenti affermazioni sono sempre corrette?
 
 <div class="qlang-split" data-lang="en"></div>
 
-One student writes the following statements about electric fields.
+A student writes the following statements about electric fields.
 
-1  In an electric field, a force is applied to a charge.
-2  When an electric field is applied to a conductor, the free charges in the conductor move.
-3  When a charge moves in an electric field, work is done on the charge.
+1 – In an electric field, a force is exerted on a charge. 2 – When an electric field is applied to a conductor, the free charges in the conductor move. 3 – When a charge moves in an electric field, work is done on the charge.
 
-Which of the above statements is always correct?
+Which of the preceding statements are always correct?
 
-- **A** Only the 1.
-- **B** Only the 2.
-- **C.** Only the 1 and 2.
-- **D.** Only the 1 and 3.
-- **E.** Tutte e tre.
+- **A.** Only the 1st.
+- **B.** Only the 2nd.
+- **C.** Only the 1st and 2nd.
+- **D.** Only the 1st and the 3rd.
+- **E.** All three.
+
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Electric Potential Method (metodo)|Electric Potential Method]], [[Coulomb's Law (metodo)|Coulomb's Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -1331,13 +1356,14 @@ Il calore può fluire da una regione a temperatura più bassa verso una regione 
 
 <div class="qlang-split" data-lang="en"></div>
 
-Heat can flow from a lower-temperature region to a higher-temperature region if...
+Heat can flow from a region at a lower temperature to a region at a higher temperature if...
 
-- **A.** ...the specific heat of the coldest region is higher than that of the warmer region.
+- **A.** ...the specific heat of the coldest region is greater than that of the hottest region.
 - **B.** ...the temperature of the coldest region is close to absolute zero.
-- **C** ...work is being done to generate the heat flow.
-- **D.** ...the coldest region is liquid, the warmest region is solid.
-- **E.** ...the coldest source is placed below the hot one.
+- **C.** ...work is done to generate the heat flow.
+- **D.** ...the coldest region is in the liquid state, and the hottest region is in the solid state.
+- **E.** ...the coldest source is placed below the hottest one.
+
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -1365,26 +1391,27 @@ Quale massa dovrà avere il pesetto che si aggiunge ora alla provetta per fare i
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1yjprt4eGFHl_wuSyHwi8PUnTXg7k9r4g/view)
 **Risposta:** **B** · [[1liv15S def|Soluzioni]]
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-A test tube is fertilized so that it floats vertically in the water. If a weight of $5\,\text{g}$ is added, the test shall be reduced to $1\,\text{cm}$. The test is now floated in a different liquid with a density of $\rho_r = 1.2$ relative to water.
+A test tube is weighted so that it floats vertically in water. If a small weight of $5\,\text{g}$ is added, the test tube sinks by $1\,\text{cm}$. The test tube is now made to float in a different liquid whose relative density with respect to water is $\rho_r = 1.2$.
 
-What mass will the peset have to have now to be added to the test to make it go down $1\,\text{cm}$ into the new liquid?
+What mass must the small weight added now to the test tube have in order to make the test tube descend by $1\,\text{cm}$ in the new liquid?
 
 - **A.** $6.2\,\text{g}$
 - **B.** $6.0\,\text{g}$
 - **C.** $4.2\,\text{g}$
 - **D.** $4.0\,\text{g}$
 - **E.** $3.8\,\text{g}$
+
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1yjprt4eGFHl_wuSyHwi8PUnTXg7k9r4g/view)
 **Risposta:** **B** · [[1liv15S def|Soluzioni]]
 
@@ -1415,9 +1442,9 @@ Per quale di queste l'accelerazione media nell'intervallo di $6\,\text{s}$ è ma
 
 <div class="qlang-split" data-lang="en"></div>
 
-The graph shows the time trend of the speed of five cars A, B, C, D and E, which run along a straight road in the plain.
+The graph shows how the speed of five cars, A, B, C, D, and E, which are traveling along a straight road on level ground, varies over time.
 
-For which of these is the mean acceleration in the $6\,\text{s}$ range greater?
+For which of these is the average acceleration over the interval $6\,\text{s}$ greater?
 
 <!--fig:start-->
 ![[_attachments/1liv15T def/1liv15T def_p9_f9.png]]
@@ -1460,13 +1487,14 @@ Se, dopo $15\,\text{h}$, rimangono $10\,\text{g}$, qual era la quantità inizial
 
 A radioactive isotope has a half-life of $3\,\text{h}$.
 
-If, after $15\,\text{h}$, $10\,\text{g}$ remains, what was the initial amount of that isotope?
+If, after $15\,\text{h}$, $10\,\text{g}$ remain, what was the initial quantity of that isotope?
 
 - **A.** $50\,\text{g}$
 - **B.** $60\,\text{g}$
 - **C.** $160\,\text{g}$
 - **D.** $240\,\text{g}$
 - **E.** $320\,\text{g}$
+
 **Topic:** [[Nuclear & Particle Physics]]
 **Metodi:** [[Radioactive Decay Law (metodo)|Radioactive Decay Law]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -1505,19 +1533,20 @@ La figura fatta dallo studente è sbagliata perché...
 
 <div class="qlang-split" data-lang="en"></div>
 
-A student, in his report on an optical experiment, inserts the figure shown next to it. In it, a white beam of light is seen that hits a prism with angles $60°$. The limit angle of the glass from which the prism is made is $42°$.
+In their report on an optics experiment, a student includes the figure shown alongside. In it, a beam of white light is seen striking a prism with angles of $60°$. The critical angle of the glass from which the prism is made is $42°$.
 
-The student's figure is wrong because...
+The figure produced by the student is incorrect because...
 
-- **A** ...the red and purple ends of the spectrum have been exchanged.
-- **B.** ... on the first surface the beam shall be deflected.
-- **C.** ... on the first surface the beam widens fan-like, breaking down into various colours.
-- **D.** ...the beam is fully reflected in the prism.
-- **E** ...the beam emerges from the prism without any deviation.
+- **A.** ...the red and violet ends of the spectrum have been swapped.
+- **B.** ...on the first surface, the beam must be deflected.
+- **C.** ...on the first surface, the beam fans out, splitting into the various colors.
+- **D.** ...the beam undergoes total internal reflection within the prism.
+- **E.** ...the beam emerges from the prism without any deviation.
 <!--fig:start-->
 ![[_attachments/1liv15T def/1liv15T def_p9_f10.png]]
 *White light incident on 60° glass prism*
 <!--fig:end-->
+
 **Topic:** [[Geometric Optics]], [[Wave Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
@@ -1545,26 +1574,27 @@ Quanta ammoniaca deve evaporare per sottrarre dal sistema una quantità di calor
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1yjprt4eGFHl_wuSyHwi8PUnTXg7k9r4g/view)
 **Risposta:** **C** · [[1liv15S def|Soluzioni]]
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-A freezer uses the evaporation of ammonia (NH$_3$) in the syringes to cool the interior.
+A freezer uses the evaporation of ammonia (NH$_3$) in the coils to cool the interior environment.
 
-How much ammonia must be evaporated to remove $6850\,\text{kJ}$ heat from the system?
+How much ammonia must evaporate to remove a quantity of heat equal to $6850\,\text{kJ}$ from the system?
 
 - **A.** $0.20\,\text{kg}$
 - **B.** $0.29\,\text{kg}$
 - **C.** $5.0\,\text{kg}$
 - **D.** $21\,\text{kg}$
 - **E.** $1.4 \times 10^3\,\text{kg}$
+
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1yjprt4eGFHl_wuSyHwi8PUnTXg7k9r4g/view)
 **Risposta:** **C** · [[1liv15S def|Soluzioni]]
 
@@ -1607,20 +1637,24 @@ The diagram shows the potential energy of a system consisting of two molecules a
 
 Which of the following statements are true?
 
-1 – The potential energy is zero for $r = r_1$.
-2 – The potential energy decreases constantly as $r$ increases.
-3 – The force between the molecules is attractive for $r > r_2$ and repulsive for $r < r_2$.
+1 – The potential energy is zero for $r = r_1$. 2 – The potential energy decreases steadily as $r$ increases. 3 – The force between the molecules is attractive for $r > r_2$ and repulsive for $r < r_2$.
 
-- **A.** Only 1.
-- **B.** Only 3.
-- **C.** 1 and 2.
-- **D.** 1 and 3.
-- **E.** 2 and 3.
+- **A.** Only the 1st.
+- **B.** Only the 3rd.
+- **C.** The 1st and the 2nd.
+- **D.** The 1st and the 3rd.
+- **E.** The 2nd and 3rd.
 <!--fig:start-->
 ![[_attachments/1liv15T def/1liv15T def_p9_f11.png]]
 *Potential energy vs intermolecular distance r*
 <!--fig:end-->
-**Answer:** **D** · [[1liv15S def|Soluzioni]]
+
+**Topic:** [[Newtonian Mechanics]], [[Modern-Quantum Physics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Conservation of Energy (metodo)|Conservation of Energy]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1yjprt4eGFHl_wuSyHwi8PUnTXg7k9r4g/view)
+**Risposta:** **D** · [[1liv15S def|Soluzioni]]
 
 
 
@@ -1651,7 +1685,7 @@ In quale dei seguenti circuiti il generatore eroga meno corrente?
 
 <div class="qlang-split" data-lang="en"></div>
 
-In which of the following circuits does the generator deliver less current?
+In which of the following circuits does the generator deliver the least current?
 
 <!--fig:start-->
 ![[_attachments/1liv15T def/1liv15T def_p10_f12.png]]
@@ -1694,13 +1728,14 @@ Pierino si chiede quanto pesa approssimativamente una pagina strappata da un lib
 
 <div class="qlang-split" data-lang="en"></div>
 
-Pierino wonders how much a page torn from a school book weighs, but without ruining the book, he makes two calculations in his mind and finds
+Pierino wonders how much a page torn from a schoolbook weighs approximately, but without damaging the book, he does a quick mental calculation and finds
 
 - **A.** $4 \times 10^{-2}\,\text{N}$
 - **B.** $6 \times 10^{-3}\,\text{kg}$
 - **C.** $2 \times 10^{-1}\,\text{N}$
 - **D.** $6 \times 10^{-3}\,\text{g}$
 - **E.** $2\,\text{N}$
+
 **Topic:** [[Order-of-Magnitude Estimation]], [[Newtonian Mechanics]]
 **Metodi:** [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -1739,9 +1774,9 @@ La capacità termica $C$ del sistema (calorimetro+liquido) è approssimativament
 
 <div class="qlang-split" data-lang="en"></div>
 
-A liquid is heated using the equipment whose pattern is shown in the figure. The current in the liquid passes through $5\,\text{minuti}$, while the amperometer A marks $2\,\text{A}$ and the voltmeter $1.5\,\text{V}$. It is noted that the temperature of the liquid rises to $4°\text{C}$ and that the heat dissipated is a negligible fraction of that exchanged in the apparatus.
+A liquid is heated using the apparatus whose diagram is shown in the figure. The current in the liquid is $5\,\text{minuti}$, while ammeter A reads $2\,\text{A}$ and the voltmeter reads $1.5\,\text{V}$. It is observed that the temperature of the liquid rises by $4°\text{C}$ and that the heat dissipated is a negligible fraction of the heat exchanged in the apparatus.
 
-The thermal capacity $C$ of the system (calorometer+liquid) is approximately
+The heat capacity $C$ of the system (calorimeter + liquid) is approximately
 
 - **A.** $3\,\text{J K}^{-1}$
 - **B.** $50\,\text{J K}^{-1}$
@@ -1752,6 +1787,7 @@ The thermal capacity $C$ of the system (calorometer+liquid) is approximately
 ![[_attachments/1liv15T def/1liv15T def_p10_f13.png]]
 *Electrical heating calorimeter setup*
 <!--fig:end-->
+
 **Topic:** [[Thermodynamics]], [[Circuits]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -1781,9 +1817,9 @@ Quale pianeta ha il maggiore periodo di rivoluzione?
 
 <div class="qlang-split" data-lang="en"></div>
 
-A planetary system consists of one star and five planets, whose orbits are shown in the figure.
+A planetary system consists of a star and five planets, whose orbits are shown in the figure.
 
-Which planet has the longest period of revolution?
+Which planet has the longest orbital period?
 
 **Topic:** [[Astrophysics]], [[Gravitation]]
 **Metodi:** [[Kepler's Laws (metodo)|Kepler's Laws]], [[Physical Modeling (metodo)|Physical Modeling]]

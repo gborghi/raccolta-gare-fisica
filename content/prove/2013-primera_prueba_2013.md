@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2013 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/block"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2013 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/block,topic/conservation-of-energy,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -77,45 +77,45 @@ $$v_\text{max} = 30{,}2\ \text{m/s} = 109\ \text{km/h}$$
 
 P1 Soluzione
 
-1) Questa prima parte del problema, con una forza di frenata costante, può essere risolta cinematicamente, tenendo conto che i movimenti tra A e B e tra B e il suolo sono uniformemente accelerati. Tuttavia, è più semplice e diretto lavorare con le variazioni di energia del sistema.
+1) Questa prima parte del problema, con una forza di frenatura costante, può essere risolta in modo cinematico, tenendo conto che i moti tra A e B e tra B e il suolo sono uniformemente accelerati. Tuttavia, è più semplice e diretto lavorare con le variazioni di energia del sistema.
 
-1a) Il lavoro di tutte le forze che agiscono su $M$ deve essere pari alla variazione della loro energia cinetica. Poiché le velocità iniziali e finali sono zero, la somma dei lavori di peso e della forza di frenata tra A e terreno deve essere zero. Cioè,
+1a) Il lavoro di tutte le forze che agiscono su $M$ deve essere uguale alla variazione della sua energia cinetica. Poiché le velocità iniziale e finale sono nulle, la somma dei lavori del peso e della forza di frenatura tra A e il suolo deve essere zero. Cioè
 
 $$W(\text{peso})\Big|_A^{\text{suelo}} + W(F_\text{frenado})\Big|_A^{\text{suelo}} = 0 \quad\Rightarrow\quad M g H + (-F\,h_B) = 0$$
 
-Come $h_B = \dfrac{3}{5}H$ $\Rightarrow$ $F = \dfrac{5}{3}M g$
+Como $h_B = \dfrac{3}{5}H$ $\Rightarrow$ $F = \dfrac{5}{3}M g$
 
-1b) La forza di frenata precedente $F$ che inizia ad agire in B è superiore al peso, quindi la velocità massima di caduta sarà raggiunta proprio in B. Fino a quel punto il movimento è di caduta libera, poi
+1b) La forza frenante anteriore $F$, che inizia ad agire in B, è superiore al peso, per cui la velocità di caduta massima sarà raggiunta proprio in B. Fino a quel punto il moto è di caduta libera, poi
 
 $$v_\text{max} = \sqrt{2 g (H - h_B)} = \sqrt{2 g \left(H - \dfrac{3}{5}H\right)} \quad\Rightarrow\quad v_\text{max} = \sqrt{\dfrac{4}{5} g H}$$
 
-2a) Ancora una volta, il lavoro della forza di frenata deve essere pari alla variazione dell'energia potenziale gravitazionale. Questo lavoro, in valore assoluto, è la somma delle aree 1, 2 e 3 della figura 4. Quindi
+2a) Ancora una volta, il lavoro della forza di frenatura deve essere uguale alla variazione dell'energia potenziale gravitazionale. Questo lavoro, in valore assoluto, è la somma delle aree 1, 2 e 3 della figura 4. Pertanto
 
 $$M g H = \dfrac{1}{2}(h_B - h_C)F_m + \dfrac{1}{2}(h_C - 0)(F_m - Mg) + (h_C - 0)Mg$$
 
-Rimpiazzando $h_B = \dfrac{3}{5}H$ e $h_C = \dfrac{1}{5}H$ $\Rightarrow$ $F_m = 3M g$
+Sostituendo $h_B = \dfrac{3}{5}H$ e $h_C = \dfrac{1}{5}H$ $\Rightarrow$ $F_m = 3M g$
 
-2b) La velocità massima sarà raggiunta quando l'accelerazione è zero. Questo avviene al punto E, dove il peso è contrasto dalla forza di frenata, cioè quando $F = M g$.
+2b) La velocità massima sarà raggiunta quando l'accelerazione sarà nulla. Ciò avverrà nel punto E, in cui il peso è contrastato dalla forza di frenatura, cioè quando $F = M g$.
 
-Per determinare l'altezza del punto E, si stabilisce un rapporto di somiglianza tra il triangolo rettangolo base BC e l'ombra della figura 5.
+Per determinare l'altezza del punto E, stabiliamo una relazione di similitudine tra il triangolo rettangolo di base BC e l'area ombreggiata della figura 5.
 
 $$\dfrac{Mg}{3Mg} = \dfrac{h_B - h_E}{h_B - h_C} \quad\Rightarrow\quad h_E = \dfrac{7}{15}H$$
 
-Il valore della velocità massima in E viene ottenuto eguagliando il lavoro svolto da tutte le forze con la variazione di energia cinetica tra A e E.
+Il valore della velocità massima in E si ottiene uguagliando il lavoro compiuto da tutte le forze alla variazione di energia cinetica tra A ed E.
 
 $$M g (H - h_E) - \dfrac{1}{2}(h_B - h_E)M g = \dfrac{1}{2}M v_\text{max}^2 \quad\Rightarrow\quad v_\text{max} = \sqrt{\dfrac{14}{15}gH}$$
 
-2c) Rimpiazzando $H = 100\ \text{m}$ e $g = 9{,}8\ \text{m/s}^2$, si ottiene
+2c) Sostituendo $H = 100\ \text{m}$ e $g = 9{,}8\ \text{m/s}^2$, si ottiene
 
 $$v_\text{max} = 30{,}2\ \text{m/s} = 109\ \text{km/h}$$
 
 <!--fig:start-->
 ![[_attachments/2013 primera_prueba_2013/2013 primera_prueba_2013_p2_f1.png]]
-*torre caduta libera e frenata*
+*torre in caduta libera e frenata*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2013 primera_prueba_2013/2013 primera_prueba_2013_p2_f2.png]]
-*piattaforma con forza e massa*
+*piattaforma con forze e masse*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2013 primera_prueba_2013/2013 primera_prueba_2013_p2_f3.png]]
@@ -132,49 +132,49 @@ $$v_\text{max} = 30{,}2\ \text{m/s} = 109\ \text{km/h}$$
 
 P1 Solution
 
-1) This first part of the problem, with a constant braking force, can be solved kinematically, taking into account that the movements between A and B and between B and the ground are uniformly accelerated. However, it is simpler and more direct to work with the energy variations of the system.
+1) This first part of the problem, with a constant braking force, can be solved kinematically, bearing in mind that the motions between A and B and between B and the ground are uniformly accelerated. However, it is simpler and more direct to work with the variations in the system's energy.
 
-1a) The work of all forces acting on $M$ shall be equal to the change in their kinetic energy. Since the starting and end speeds are zero, the sum of the weight and braking force work between A and the ground must be zero. I mean,
+1a) The work done by all the forces acting on $M$ must equal the change in its kinetic energy. Since the initial and final velocities are zero, the sum of the works done by the weight and by the braking force between A and the ground must be zero. That is
 
 $$W(\text{peso})\Big|_A^{\text{suelo}} + W(F_\text{frenado})\Big|_A^{\text{suelo}} = 0 \quad\Rightarrow\quad M g H + (-F\,h_B) = 0$$
 
-Como $h_B = \dfrac{3}{5}H$ $\Rightarrow$ $F = \dfrac{5}{3}M g$
+As $h_B = \dfrac{3}{5}H$ $\Rightarrow$ $F = \dfrac{5}{3}M g$
 
-1b) The front braking force $F$, which starts to act at B, is greater than the weight, so the maximum drop speed will be reached precisely at B. Until that point the motion is free fall, then
+1b) The initial braking force $F$, which begins to act at B, is greater than the weight, so the maximum falling speed will be reached exactly at B. Up to that point, the motion is free fall; then
 
 $$v_\text{max} = \sqrt{2 g (H - h_B)} = \sqrt{2 g \left(H - \dfrac{3}{5}H\right)} \quad\Rightarrow\quad v_\text{max} = \sqrt{\dfrac{4}{5} g H}$$
 
-2a) Again, the work of the braking force must be equal to the variation in gravitational potential energy. This work, in absolute value, is the sum of areas 1, 2 and 3 of Figure 4. So, what?
+2a) Again, the work done by the braking force must equal the change in gravitational potential energy. In absolute value, this work is the sum of areas 1, 2, and 3 in Figure 4. Therefore
 
 $$M g H = \dfrac{1}{2}(h_B - h_C)F_m + \dfrac{1}{2}(h_C - 0)(F_m - Mg) + (h_C - 0)Mg$$
 
 Substituting $h_B = \dfrac{3}{5}H$ and $h_C = \dfrac{1}{5}H$ $\Rightarrow$ $F_m = 3M g$
 
-2b) The maximum speed shall be reached when the acceleration is zero. This will occur at point E, where the weight is counteracted by the braking force, i.e. when $F = M g$.
+2b) The maximum speed will be reached when the acceleration is zero. This will occur at point E, where the weight is counteracted by the braking force—that is, when $F = M g$.
 
-To determine the height of point E we establish a similarity ratio between the base rectangle triangle BC and the shading of Figure 5.
+To determine the height of point E, we establish a similarity relationship between the right-angled triangle with base BC and the shaded region in Figure 5.
 
 $$\dfrac{Mg}{3Mg} = \dfrac{h_B - h_E}{h_B - h_C} \quad\Rightarrow\quad h_E = \dfrac{7}{15}H$$
 
-The value of the maximum velocity in E is obtained by equating the work performed by all forces with the kinetic energy variation between A and E.
+The value of the maximum speed at E is obtained by equating the work done by all the forces with the change in kinetic energy between A and E.
 
 $$M g (H - h_E) - \dfrac{1}{2}(h_B - h_E)M g = \dfrac{1}{2}M v_\text{max}^2 \quad\Rightarrow\quad v_\text{max} = \sqrt{\dfrac{14}{15}gH}$$
 
-2c) Substituting $H = 100\ \text{m}$ and $g = 9{,}8\ \text{m/s}^2$ is obtained
+2c) By substituting $H = 100\ \text{m}$ and $g = 9{,}8\ \text{m/s}^2$, one obtains
 
 $$v_\text{max} = 30{,}2\ \text{m/s} = 109\ \text{km/h}$$
 
 <!--fig:start-->
 ![[_attachments/2013 primera_prueba_2013/2013 primera_prueba_2013_p2_f1.png]]
-*free-falling and braking tower*
+*tower in free fall and decelerated*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2013 primera_prueba_2013/2013 primera_prueba_2013_p2_f2.png]]
-*force and mass platform*
+*platform with forces and masses*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2013 primera_prueba_2013/2013 primera_prueba_2013_p2_f3.png]]
-*grafico forza frenante vs posizione*
+*graph of braking force vs. position*
 <!--fig:end-->
 
 **Topic:** [[Conservation of Energy]], [[Newtonian Mechanics]]
@@ -185,7 +185,7 @@ $$v_\text{max} = 30{,}2\ \text{m/s} = 109\ \text{km/h}$$
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2013 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/projectile,object/satellite,object/planet"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2013 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/projectile,object/satellite,object/planet,topic/gravitation,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -233,33 +233,33 @@ Como $h^2 \geq 0$ el numerador es mayor o igual que el denominador, y se obtiene
 
 P2 Soluzione
 
-a) La conservazione dell'energia meccanica del proiettolo e del suo momento angolare rispetto al centro della Terra consente di scrivere:
+a) La conservazione dell'energia meccanica del proiettile e del suo momento angolare rispetto al centro della Terra consente di scrivere:
 
 $$\dfrac{1}{2}m v_0^2 - G\dfrac{M_T m}{R_T} = \dfrac{1}{2}mv^2 - G\dfrac{M_T m}{R_T + h}$$
 
 $$m v_0 R_T \cos\phi = m v (R_T + h)$$
 
-b) Sbarazzando $v_0$ tra le precedenti equazioni e chiedendo $\cos^2\phi$ si ottiene l'espressione data:
+b) Eliminando $v_0$ tra le equazioni precedenti e isolando $\cos^2\phi$ si giunge all'espressione data:
 
 $$\cos^2\phi = \dfrac{v^2 (R_T + h)^3}{v^2 R_T^2 (R_T + h) + 2 G M_T h R_T} \qquad (1)$$
 
-c) La velocità, $v_s$, di un satellite di massa $m_s$ in un'orbita radiocircolare circolare $R_T + h$ è dedotta da:
+c) La velocità, $v_s$, di un satellite di massa $m_s$ in un'orbita circolare di raggio $R_T + h$ si ricava da
 
 $$G\dfrac{M_T m_s}{(R_T + h)^2} = m_s \dfrac{v_s^2}{R_T + h} \quad\Rightarrow\quad v_s^2 = \dfrac{G M_T}{R_T + h}$$
 
-d) Secondo l'ipotesi del cittadino, se il proiettile deve diventare un satellite artificiale in orbita radiocircolare $R_T + h$, la sua velocità deve essere pari a $v_s$. Quindi, facendo $v = v_s$ in (1) si ottiene:
+d) Secondo l'ipotesi del cittadino, se il proiettile deve trasformarsi in un satellite artificiale sull'orbita circolare di raggio $R_T + h$, la sua velocità dovrà essere uguale a $v_s$. Pertanto, ponendo $v = v_s$ in (1), si ottiene:
 
 $$\cos^2\phi = \dfrac{v_s^2 (R_T + h)^3}{v_s^2 R_T^2 (R_T + h) + 2 G M_T h R_T} \quad\Rightarrow\quad \cos^2\phi = \dfrac{\dfrac{G M_T}{R_T + h}(R_T + h)^3}{\dfrac{G M_T}{R_T + h} R_T^2 (R_T + h) + 2 G M_T h R_T}$$
 
-In termini semplici,
+Semplificando,
 
 $$\cos^2\phi = \dfrac{(R_T + h)^2}{R_T^2 + 2 h R_T} \quad\Rightarrow\quad \cos^2\phi = \dfrac{R_T^2 + h^2 + 2 h R_T}{R_T^2 + 2 h R_T}$$
 
-Come $h^2 \geq 0$ il numeratore è maggiore o uguale al denominatore, e si ottiene $\cos^2\phi \geq 1$. Ma $\cos^2\phi$ non può essere più grande dell'unità, quindi l'idea del cittadino non è valida, tranne che $h = 0$ e quindi $\phi = 0$. In questo caso, l'orbita circolare sarebbe rasata verso la superficie. Ma la Terra non è perfettamente liscia, altrimenti il proiettile, dopo poco più di 10 minuti di sparo, lo attaccherà da dietro.
+Poiché $h^2 \geq 0$ il numeratore è maggiore o uguale al denominatore, si ottiene $\cos^2\phi \geq 1$. Ma $\cos^2\phi$ non può essere maggiore dell'unità; quindi l'idea del cittadino non è valida, salvo che $h = 0$ e, di conseguenza, $\phi = 0$. In questo caso, l'orbita circolare sarebbe tangente alla superficie. Meno male che la Terra non è perfettamente liscia: altrimenti, dopo poco più di 10 minuti dal lancio, il proiettile attaccherebbe la Terra da dietro.
 
 <!--fig:start-->
 ![[_attachments/2013 primera_prueba_2013/2013 primera_prueba_2013_p4_f4.png]]
-*proiettile Terra in orbita circolare*
+*proiettile Terra orbita circolare*
 <!--fig:end-->
 
 **Topic:** [[Gravitation]], [[Conservation of Energy]]
@@ -272,21 +272,21 @@ Come $h^2 \geq 0$ il numeratore è maggiore o uguale al denominatore, e si ottie
 
 P2 Solution
 
-(a) The conservation of the projectile's mechanical energy and its angular momentum relative to the Earth's center allows for the writing of:
+a) The conservation of the projectile's mechanical energy and of its angular momentum about the center of the Earth allows us to write:
 
 $$\dfrac{1}{2}m v_0^2 - G\dfrac{M_T m}{R_T} = \dfrac{1}{2}mv^2 - G\dfrac{M_T m}{R_T + h}$$
 
 $$m v_0 R_T \cos\phi = m v (R_T + h)$$
 
-(b) By removing $v_0$ from the above equations and clearing $\cos^2\phi$, the given expression is obtained:
+b) By eliminating $v_0$ from the preceding equations and solving for $\cos^2\phi$, one arrives at the given expression:
 
 $$\cos^2\phi = \dfrac{v^2 (R_T + h)^3}{v^2 R_T^2 (R_T + h) + 2 G M_T h R_T} \qquad (1)$$
 
-(c) The speed, $v_s$, of a mass satellite $m_s$ in a circular radius orbit $R_T + h$ is derived from
+c) The speed, $v_s$, of a satellite of mass $m_s$ in a circular orbit of radius $R_T + h$ is derived from
 
 $$G\dfrac{M_T m_s}{(R_T + h)^2} = m_s \dfrac{v_s^2}{R_T + h} \quad\Rightarrow\quad v_s^2 = \dfrac{G M_T}{R_T + h}$$
 
-(d) According to the citizen's hypothesis, if the projectile is to be converted into an artificial satellite in circular radio orbit $R_T + h$, its speed shall be equal to $v_s$. Therefore, by making $v = v_s$ in (1) we have:
+d) According to the citizen's hypothesis, if the projectile is to become an artificial satellite in the circular orbit of radius $R_T + h$, its velocity must be equal to $v_s$. Therefore, by setting $v = v_s$ in (1), we have:
 
 $$\cos^2\phi = \dfrac{v_s^2 (R_T + h)^3}{v_s^2 R_T^2 (R_T + h) + 2 G M_T h R_T} \quad\Rightarrow\quad \cos^2\phi = \dfrac{\dfrac{G M_T}{R_T + h}(R_T + h)^3}{\dfrac{G M_T}{R_T + h} R_T^2 (R_T + h) + 2 G M_T h R_T}$$
 
@@ -294,11 +294,11 @@ Simply put,
 
 $$\cos^2\phi = \dfrac{(R_T + h)^2}{R_T^2 + 2 h R_T} \quad\Rightarrow\quad \cos^2\phi = \dfrac{R_T^2 + h^2 + 2 h R_T}{R_T^2 + 2 h R_T}$$
 
-As $h^2 \geq 0$ the numerator is greater than or equal to the denominator, and $\cos^2\phi \geq 1$ is obtained. But $\cos^2\phi$ cannot be greater than the unit, then the citizen's idea is not valid except $h = 0$ and therefore $\phi = 0$. In this case, the circular orbit would be flat to the surface. Unfortunately, the Earth is not perfectly smooth, otherwise the projectile, after a little over 10 minutes of firing, would attack you from behind.
+Since $h^2 \geq 0$ the numerator is greater than or equal to the denominator, and $\cos^2\phi \geq 1$ is obtained. But $\cos^2\phi$ cannot be greater than unity; therefore, the citizen's idea is not valid, unless $h = 0$ and consequently $\phi = 0$. In this case, the circular orbit would be tangential to the surface. Thank goodness the Earth is not perfectly smooth; otherwise, after a little more than 10 minutes from the launch, the projectile would attack it from the rear.
 
 <!--fig:start-->
 ![[_attachments/2013 primera_prueba_2013/2013 primera_prueba_2013_p4_f4.png]]
-The following table shows the results of the calculations:
+*projectile Earth circular orbit*
 <!--fig:end-->
 
 **Topic:** [[Gravitation]], [[Conservation of Energy]]
@@ -309,7 +309,7 @@ The following table shows the results of the calculations:
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2013 — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/point-charge"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2013 — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/point-charge,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -373,41 +373,41 @@ Esta distancia es $2^{1/3} = 1{,}26$ veces mayor que la distancia máxima $d_\te
 
 P3 Soluzione
 
-a) Poiché il punto P è a la stessa distanza tra le due cariche e queste hanno lo stesso valore assoluto, i moduli dei campi creati da ciascuna delle cariche saranno uguali
+a) Poiché il punto P è alla stessa distanza dalle due cariche e queste hanno lo stesso valore assoluto, i moduli dei campi creati da ciascuna delle cariche saranno uguali.
 
 $$E_{+Q} = E_{-Q} = K\dfrac{Q}{d^2 + (L/2)^2}$$
 
-Secondo la figura 3, i componenti verticali dei campi hanno sentimenti opposti e si cancella, mentre i componenti orizzontali si sommano, in modo da
+Secondo la figura 3, le componenti verticali dei campi hanno verso opposto e si annullano a vicenda, mentre le componenti orizzontali si sommano, cosicché
 
 $$E = 2 E_{+Q} \cos\theta = 2 K\dfrac{Q}{d^2 + (L/2)^2}\dfrac{L/2}{[d^2 + (L/2)^2]^{1/2}} \quad\Rightarrow\quad E = K\dfrac{Q L}{[d^2 + (L/2)^2]^{3/2}}$$
 
-b) Se $d \gg L$ si può considerare $d^2 + (L/2)^2 \approx d^2$, e il campo totale rimane
+b) Si $d \gg L$ possiamo considerare $d^2 + (L/2)^2 \approx d^2$, e il campo totale risulta
 
 $$E \approx K\dfrac{Q L}{d^3}$$
 
-Cioè, il campo è inversamente proporzionale al cubo di distanza.
+Cioè, il campo è inversamente proporzionale al cubo della distanza.
 
-c) Il valore della carica che produce un campo $E_\text{min}$ alla distanza $d_\text{max}$ è ottenuto chiarendo $Q$ dall'equazione precedente,
+c) Il valore del carico prodotto da un campo $E_\text{min}$ alla distanza $d_\text{max}$ si ottiene isolando $Q$ dall'equazione precedente,
 
 $$Q = \dfrac{E_\text{min}\, d_\text{max}^3}{K L} \quad\Rightarrow\quad Q = 1{,}54\cdot10^{-10}\ \text{C} = 9{,}6\cdot10^8\ e$$
 
-d) In questa nuova situazione abbiamo solo componenti orizzontali, in direzioni opposte, come mostra la figura 4.
+d) In questa nuova situazione abbiamo solo componenti in direzione orizzontale, in verso opposto, come mostra la figura 4.
 
 Il campo totale sarà ora
 
 $$E = K\left[\dfrac{Q}{(d - L/2)^2} - \dfrac{Q}{(d + L/2)^2}\right] \quad\Rightarrow\quad E = 2 K\dfrac{Q L d}{[d^2 - (L/2)^2]^2}$$
 
-e) Se $d \gg L$ possiamo considerare $d^2 - (L/2)^2 \approx d^2$, così che il campo totale rimane
+e) Si $d \gg L$ possiamo considerare che $d^2 - (L/2)^2 \approx d^2$, cosicché il campo totale risulta
 
 $$E \approx 2 K\dfrac{Q L}{d^3}$$
 
-Questo campo diminuisce anche con il cubo di distanza, ma è il doppio del calcolato al punto (b).
+Anche questo campo diminuisce con il cubo della distanza, ma è il doppio di quello calcolato nella sezione b).
 
-f) Dal modulo di $E$ si può chiarire la distanza $d_\text{max}$ in funzione degli altri parametri
+f) A partire dal modulo di $E$, si può isolare la distanza $d_\text{max}$ in funzione del resto dei parametri.
 
 $$d_\text{max} = \left(2 K\dfrac{Q L}{E_\text{min}}\right)^{1/3} \quad\Rightarrow\quad d_\text{max} = 25{,}2\ \text{m}$$
 
-La distanza è $2^{1/3} = 1{,}26$ volte superiore alla distanza massima $d_\text{max}$ di cui al punto (c).
+Questa distanza è $2^{1/3} = 1{,}26$ volte maggiore della distanza massima $d_\text{max}$ del paragrafo c).
 
 <!--fig:start-->
 ![[_attachments/2013 primera_prueba_2013/2013 primera_prueba_2013_p6_f5.png]]
@@ -415,7 +415,7 @@ La distanza è $2^{1/3} = 1{,}26$ volte superiore alla distanza massima $d_\text
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2013 primera_prueba_2013/2013 primera_prueba_2013_p6_f6.png]]
-*qualone e dipolo elettrico orizzontale*
+*squalo e dipolo elettrico orizzontale*
 <!--fig:end-->
 
 **Topic:** [[Electrostatics]]
@@ -428,49 +428,49 @@ La distanza è $2^{1/3} = 1{,}26$ volte superiore alla distanza massima $d_\text
 
 P3 Solution
 
-(a) Since the point P is at the same distance from the two charges and they have the same absolute value, the modules of the fields created by each charge will be equal.
+a) Since point P is equidistant from the two charges and the charges have the same absolute value, the magnitudes of the fields produced by each charge will be equal.
 
 $$E_{+Q} = E_{-Q} = K\dfrac{Q}{d^2 + (L/2)^2}$$
 
-As shown in Figure 3, the vertical components of the fields have opposite directions and cancel out, while the horizontal components are added together, so that
+According to Figure 3, the vertical components of the fields have opposite directions and cancel each other out, whereas the horizontal components add together, such that
 
 $$E = 2 E_{+Q} \cos\theta = 2 K\dfrac{Q}{d^2 + (L/2)^2}\dfrac{L/2}{[d^2 + (L/2)^2]^{1/2}} \quad\Rightarrow\quad E = K\dfrac{Q L}{[d^2 + (L/2)^2]^{3/2}}$$
 
-(b) If $d \gg L$ we can consider $d^2 + (L/2)^2 \approx d^2$, and the total field remains
+b) If $d \gg L$, we can consider $d^2 + (L/2)^2 \approx d^2$, and the total field becomes
 
 $$E \approx K\dfrac{Q L}{d^3}$$
 
-That is, the field is inversely proportional to the cube of distance.
+That is, the field is inversely proportional to the cube of the distance.
 
-(c) The value of the load produced by a field $E_\text{min}$ at the distance $d_\text{max}$ is obtained by clearing $Q$ from the above equation,
+c) The value of the charge that produces a field $E_\text{min}$ at the distance $d_\text{max}$ is obtained by isolating $Q$ from the preceding equation,
 
 $$Q = \dfrac{E_\text{min}\, d_\text{max}^3}{K L} \quad\Rightarrow\quad Q = 1{,}54\cdot10^{-10}\ \text{C} = 9{,}6\cdot10^8\ e$$
 
-(d) In this new situation we have only components in horizontal direction, in opposite directions, as shown in Figure 4.
+d) In this new situation, we have only components in the horizontal direction, in opposite directions, as shown in Figure 4.
 
 The total field will now be
 
 $$E = K\left[\dfrac{Q}{(d - L/2)^2} - \dfrac{Q}{(d + L/2)^2}\right] \quad\Rightarrow\quad E = 2 K\dfrac{Q L d}{[d^2 - (L/2)^2]^2}$$
 
-e) If $d \gg L$ we can consider that $d^2 - (L/2)^2 \approx d^2$, so that the total field remains
+e) If $d \gg L$, we can consider that $d^2 - (L/2)^2 \approx d^2$, so the total field becomes
 
 $$E \approx 2 K\dfrac{Q L}{d^3}$$
 
-This field decreases also with the distance cube, but is twice the one calculated in paragraph (b).
+This field also decreases with the cube of the distance, but it is twice the value calculated in section b).
 
-(f) From the $E$ module the $d_\text{max}$ distance can be cleared according to the other parameters
+f) Starting from the module of $E$, the distance $d_\text{max}$ can be isolated as a function of the remaining parameters.
 
 $$d_\text{max} = \left(2 K\dfrac{Q L}{E_\text{min}}\right)^{1/3} \quad\Rightarrow\quad d_\text{max} = 25{,}2\ \text{m}$$
 
-This distance is $2^{1/3} = 1{,}26$ times greater than the maximum distance $d_\text{max}$ of paragraph (c).
+This distance is $2^{1/3} = 1{,}26$ times greater than the maximum distance $d_\text{max}$ in section c).
 
 <!--fig:start-->
 ![[_attachments/2013 primera_prueba_2013/2013 primera_prueba_2013_p6_f5.png]]
-*vertical electric shaft and dipolo*
+*shark and vertical electric dipole*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2013 primera_prueba_2013/2013 primera_prueba_2013_p6_f6.png]]
-*shell and electric dipole orizzontale*
+*shark and horizontal electric dipole*
 <!--fig:end-->
 
 **Topic:** [[Electrostatics]]

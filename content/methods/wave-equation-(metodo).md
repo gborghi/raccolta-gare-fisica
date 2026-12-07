@@ -5,8 +5,6 @@ concept_id: method_wave_equation
 tags:
   - graph/method
 ---
-<img class="concept-icon" src="../static/concept-icons/wave-equation-metodo.svg" alt="" loading="lazy">
-
 
 
 *Method* — **517** problemi/quesiti.

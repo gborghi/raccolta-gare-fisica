@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2017 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2017 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -81,57 +81,57 @@ Finalmente, vamos a estudiar cómo escucha la conversación de los dos pastores 
 
 <div class="qlang-split" data-lang="it"></div>
 
-P2.- Il silbo gommaro
+**P2.- Il silbo gomero**
 
-Quando parliamo emettiamo i fonemi delle parole che ci permettono di comunicare. Ma possiamo anche ricorrere ad altri suoni, come i silbri (o silbri). Infatti, in Spagna, il detto silbo gomero è una lingua silbato che si parla tra i pastori dell'escarpada isola di La Gomera. Desce dagli abitanti originali delle Isole Canarie (i "guanchi"), che hanno inventato un sistema basato su silbos per poter parlare a lunghe distanze tra le cratere e le montagne proprie della regione.
+Quando parliamo, emettiamo i fonemi delle parole che ci permettono di comunicare. Ma possiamo anche ricorrere ad altri suoni, per esempio ai fischi (o sibili). Infatti, in Spagna, il cosiddetto silbo gomero è una lingua fischiata che viene parlata tra i pastori dell'aspra isola di La Gomera. Essa discende dagli abitanti originari delle Isole Canarie (i "guanches"), i quali inventarono un sistema basato sui fischi per poter parlare a grandi distanze tra i burroni e le montagne tipici della regione.
 
-Un vantaggio dei fischi è che possono raggiungere grandi distanze. Un messaggio parlato viene ascoltato e compreso a circa cento metri, mentre i sibilanti possono comunicare a diversi chilometri.
+Un vantaggio dei fischi è che possono arrivare a grandi distanze. Un messaggio parlato si sente e si comprende al massimo entro circa cento metri, mentre chi fischia può comunicare a diversi chilometri di distanza.
 
-Le lingue fischiate riproducono la lingua madre sostituendo i fonemi con suoni tonali. Nel silbo gomero le voci sono distinguite dal tono o dalla frequenza del suono emesso: circa 1500 Hz per i fonemi {/a/, /o/, /u/}, circa 2100 Hz per la /e/, e circa 2500 Hz per la /i/. Il range di frequenze per le consonanti varia da 1 a 4 kHz.
+Le lingue fischiate riproducono la lingua madre sostituendo i fonemi con suoni tonali. Nel silbo gomero, le vocali si distinguono per l'altezza tonale o la frequenza del suono emesso: circa 1500 Hz per i fonemi {/a/, /o/, /u/}, intorno a 2100 Hz per la /e/, e circa 2500 Hz per la /i/. L'intervallo di frequenze per le consonanti varia da 1 a 4 kHz.
 
-Immaginate che due pastori di La Gomera vogliano comunicare fischiando (Figura 1). Sono situate su colline a uguale altezza $h$ sul fondo della valle che le separa, e la distanza tra le due è $d$.
+Immagina che due pastori di La Gomera vogliano comunicare fischiando (figura 1). Si trovano su delle colline alla stessa altezza $h$ sopra il fondo della valle che li separa, e la distanza tra i due è $d$.
 
-Addirittura, per semplicità, le onde sonore emesse sono uniformemente distribuite in tutte le direzioni dello spazio (foco di emissione puntuale di onde sferiche). Supponiamo condizioni atmosferiche stabili e la velocità del suono nell'aria è $v = 343\ \text{m/s}$.
+Per semplicità, ammetteremo che le onde sonore emesse siano distribuite uniformemente in tutte le direzioni dello spazio (sorgente emissiva puntiforme di onde sferiche). Supporremo condizioni atmosferiche stabili e che la velocità del suono nell'aria sia $v = 343\ \text{m/s}$.
 
-Considerate, per ora, solo il suono che viaggia in linea retta tra i pastori (non si tenga conto del riflesso del suono nel fondo della valle, né di alcun tipo di dissipazione acustica).
+Per ora, consideri unicamente il suono che viaggia in linea retta tra i pastori (non tenga conto della riflessione del suono sul fondo della valle, né di alcun tipo di dissipazione acustica).
 
-Il pastore 1 fa silbire un messaggio con una potenza di 5 W, e i suoi suoni coprono uno spettro di frequenze focalizzato su $f_0 = 2{,}5\ \text{kHz}$, con un intervallo che va da 1 a 4 kHz (ambedui valori inclusi).
+Il pastore 1 fischia un messaggio con una potenza di 5 W, e i suoi suoni coprono uno spettro di frequenze centrato su $f_0 = 2{,}5\ \text{kHz}$, con un intervallo che va da 1 a 4 kHz (entrambi i valori inclusi).
 
-La figura 2 mostra il livello di intensità acustica (minimo udibile) dell'orecchio umano in funzione della frequenza.
+La figura 2 mostra il livello di intensità acustica soglia (minimo udibile) dell'orecchio umano in funzione della frequenza.
 
-Indicare ragionevolmente quale frequenza di fischiatura del pastore potrebbe essere udita più lontano. Calcola la distanza massima, $d_{\max}$, a cui il pastore 2 potrebbe arrivare a sentire la frequenza centrale $f_0$.
+**a)** Indichi, motivando la risposta, quale frequenza dei fischi del pastore potrebbe essere udita a maggiore distanza. Calcoli la distanza massima, $d_{\max}$, alla quale il pastore 2 potrebbe arrivare a udire la frequenza centrale $f_0$.
 
-La risoluzione del paragrafo precedente ha portato a un'enorme distanza, molto poco realistica. Per migliorare il modello è necessario considerare che l'energia sonora si dissipa mentre si diffonde, trasformandosi in calore a causa della friczione tra le molecole vibranti dell'aria. Considerate che, nei paragrafi seguenti, l'intensità sonora si attenua esponenzialmente con la distanza percorsa $r$ su un fattore $e^{-\alpha r}$, dove $\alpha$ è il cosiddetto coefficiente di attenuazione dell'aria.
+Risolvendo la sezione precedente, avrà ottenuto una distanza enorme, assai poco realistica. Per migliorare il modello, è necessario considerare che l'energia sonora si dissipa mentre si propaga, trasformandosi in calore a causa dell'attrito tra le molecole vibranti dell'aria. Nelle sezioni successive, consideri che l'intensità sonora si attenua in modo esponenziale con la distanza percorsa $r$ secondo un fattore $e^{-\alpha r}$, dove $\alpha$ è il cosiddetto coefficiente di attenuazione dell'aria.
 
-Se, in determinate condizioni atmosferiche, la distanza massima reale a cui il pastore 2 può sentire un silenzio di 2,5 kHz è $d_{\max} = 4{,}0\ \text{km}$, qual è il coefficiente di attenuazione dell'aria $\alpha$?
+**b)** Sì, in determinate condizioni atmosferiche, la distanza massima reale a cui il pastore 2 può udire un fischio di 2,5 kHz è $d_{\max} = 4{,}0\ \text{km}$; qual è il coefficiente di attenuazione dell'aria $\alpha$?
 
-Considera ora che al pastore 2 arriva il suono diretto e anche il riflesso speculare sul fondo della valle (figura 3). Supponiamo che il fattore di riflessione (frazione di energia riflessa) dell'onda sonora sul suolo sia del 50%.
+Si consideri ora che al pastore 2 giungono il suono diretto e anche quello riflesso specularmente sul fondo della valle (figura 3). Si supponga che il fattore di riflessione (frazione di energia riflessa) dell'onda sonora sul suolo sia del 50%.
 
-**c)** Per $d = 4{,}0\ \text{km}$, $h = 100\ \text{m}$ e $f = 2{,}5\ \text{kHz}$ calcolare l'intensità $I_r$ del suono riflesso sul suolo che arriva al pastore 2. Calcola anche l'intensità totale, somma di quella che arriva per i due sentieri. Esprimere il risultato in W/m2.
+**c)** Per i punti $d = 4{,}0\ \text{km}$, $h = 100\ \text{m}$ e $f = 2{,}5\ \text{kHz}$, calcoli l'intensità $I_r$ del suono riflesso sul suolo che giunge al pastore 2. Calcoli inoltre l'intensità totale, somma di quella che giunge attraverso i due percorsi. Esprima il risultato in W/m².
 
-Nel precedente paragrafo ha calcolato l'intensità totale ricevuta dal pastore come somma delle intensità che gli arrivano da due vie. Questa idea è corretta se il suono ha uno spettro di frequenze ampie. Ma se le onde emesse sono armoniche (una singola frequenza), si manifestano fenomeni di interferenza e l'intensità totale non può più essere ottenuta come semplice somma delle due intensità.
+Nella sezione precedente ha calcolato l'intensità totale ricevuta dal pastore come somma delle intensità che gli giungono attraverso i due percorsi. Questa idea è corretta se il suono ha uno spettro di frequenze ampio. Ma se le onde emesse sono armoniche (una singola frequenza), si verificano fenomeni di interferenza e l'intensità totale non può più essere ottenuta come semplice somma delle due intensità.
 
-Considera ora che il pastore 1 siffia la voce /i/ con una frequenza pura molto vicina al valore centrale $f_0 = 2{,}5\ \text{kHz}$.
+Si consideri ora che il pastore 1 fischia la vocale /i/ con una frequenza pura molto prossima al valore centrale $f_0 = 2{,}5\ \text{kHz}$.
 
-**d)** Con gli stessi valori di $d$ e $h$ del paragrafo precedente, determinare la frequenza più vicina a $f_0$ con cui il pastore deve fischiare la /i/ per produrre un'interferenza costruttiva delle due onde che arrivano al pastore 2.
+**d)** Con gli stessi valori di $d$ e $h$ di cui alla sezione precedente, determini la frequenza più vicina a $f_0$ con cui il pastore deve fischiare la /i/ affinché si verifichi un'interferenza costruttiva delle due onde che giungono al pastore 2.
 
-**e)** Calcola l'intensità totale del suono ricevuto dal Pastore 2 a questa frequenza.
+**e)** Calcoli l'intensità totale del suono ricevuto dal pastore 2 a questa frequenza.
 
-Infine, studiamo come un ciclista che si muove da un pastore all'altro nel fondo della valle ascolta la conversazione dei due pastori. Supponiamo che, approssimativamente, il suono giunga al ciclista nella stessa direzione in cui si muove. Il pastore 1 siffia beber e, in risposta, il pastore 2 siffia vivir. La voce /e/ è stata emessa a 2,1 kHz e la voce /i/ a 2,5 kHz. Il ciclista è un parlante del silbo gomero e è in grado di discriminare frequenze separate almeno un intervallo $\Delta f = 100\ \text{Hz}$.
+Infine, andiamo a studiare come un ciclista che si sposta da un pastore all'altro in fondo alla valle ascolta la conversazione dei due pastori. Si supponga che, approssimativamente, il suono giunga al ciclista nella stessa direzione in cui questi si sposta. Il pastore 1 fischia «beber» e, in risposta, il pastore 2 fischia «vivir». La vocale /e/ è stata emessa a 2,1 kHz e la vocale /i/ a 2,5 kHz. Il ciclista è parlante del silbo gomero ed è in grado di discriminare frequenze separate da almeno un intervallo $\Delta f = 100\ \text{Hz}$.
 
-**f)** Calcola le frequenze delle voci che il ciclista ascolta quando si dirige verso il pastore 1 a una velocità di 40 km/h. Che velocità massima avrebbe dovuto percorrere per poter distinguere le due parole fischiate dai pastori?
+**f)** Calcoli le frequenze delle vocali che il ciclista sente quando si sposta verso il pastore 1 a una velocità di 40 km/h. Quale velocità massima potrebbe mantenere per poter distinguere le due parole sibilate dai pastori?
 
 <!--fig:start-->
 ![[_attachments/P2completo2017/P2completo2017_p1_f1.png]]
-Due pastori in collina, valle tra di loro
+*Due pastori sulle colline, una valle tra loro*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/P2completo2017/P2completo2017_p2_f2.png]]
-*L'audizione/frequenza (grafico) *
+*Soglia uditiva vs frequenza (grafico)*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/P2completo2017/P2completo2017_p3_f3.png]]
-*Suono diretto e riflesso nella valle*
+*Suono diretto e riflesso in valle*
 <!--fig:end-->
 
 **Topic:** [[Oscillations & Waves]]
@@ -142,49 +142,49 @@ Due pastori in collina, valle tra di loro
 
 <div class="qlang-split" data-lang="en"></div>
 
-**P2. The Gomera Whistle**
+**P2.- El Silbo Gomero**
 
-When speaking, we produce phonemes that form the words enabling us to communicate. But we can also use other sounds, for example whistles (or whistling). In fact, in Spain, the so-called Gomera whistle is a whistled language spoken among shepherds on the steep island of La Gomera. It descends from the original inhabitants of the Canary Islands (the "guanches"), who invented a system based on whistles to communicate over long distances across the gorges and mountains typical of the region.
+When we speak, we produce the phonemes of words that enable us to communicate. But we can also use other sounds, such as whistles. In fact, in Spain, the so-called Silbo Gomero is a whistled language spoken by shepherds on the steep island of La Gomera. It derives from the original inhabitants of the Canary Islands (the "Guanches"), who invented a system based on whistles so that they could speak over long distances among the ravines and mountains characteristic of the region.
 
-One advantage of whistles is that they can travel long distances. A spoken message can be heard and understood at most up to about one hundred meters, whereas whistlers can communicate over several kilometers.
+One advantage of whistles is that they can carry over long distances. A spoken message can be heard and understood at most at a distance of about a hundred meters, whereas whistlers can communicate over several kilometers.
 
-Whistled languages replicate the mother tongue by replacing phonemes with tonal sounds. In Gomera whistle, vowels are distinguished by the tone or frequency of the emitted sound: approximately 1500 Hz for the phonemes {/a/, /o/, /u/}, around 2100 Hz for /e/, and about 2500 Hz for /i/. The frequency range for consonants varies between 1 and 4 kHz.
+Whistled languages replicate the mother tongue by substituting phonemes with tonal sounds. In Silbo Gomero, vowels are distinguished by the pitch or frequency of the sound produced: approximately 1500 Hz for the phonemes {/a/, /o/, /u/}, around 2100 Hz for /e/, and about 2500 Hz for /i/. The frequency range for consonants varies from 1 to 4 kHz.
 
-Imagine two shepherds from La Gomera wish to communicate by whistling (Figure 1). They are located on hills at the same height $h$ above the valley floor separating them, and the distance between both is $d$.
+Imagine that two shepherds from La Gomera want to communicate by whistling (Figure 1). They are situated on hills at the same height $h$ above the bottom of the valley that separates them, and the distance between them is $d$.
 
-We will assume, for simplicity, that the emitted sound waves are uniformly distributed in all directions of space (a point source emitting spherical waves). We assume stable atmospheric conditions and that the speed of sound in air is $v = 343\ \text{m/s}$.
+For simplicity, we will assume that the sound waves emitted are uniformly distributed in all directions in space (a point source emitting spherical waves). We will assume stable atmospheric conditions and that the speed of sound in air is $v = 343\ \text{m/s}$.
 
-For now, consider only the sound that travels in a straight line between the shepherds (ignore reflection of sound from the valley floor, and any kind of acoustic dissipation).
+For now, consider only the sound that travels in a straight line between the shepherds (do not take into account the reflection of the sound off the bottom of the valley, nor any kind of acoustic dissipation).
 
-Shepherd 1 whistles a message with a power of 5 W, and the sound covers a frequency spectrum centered at $f_0 = 2{,}5\ \text{kHz}$, ranging from 1 to 4 kHz (both values included).
+Shepherd 1 whistles a message with a power of 5 W, and their sounds cover a frequency spectrum centered at $f_0 = 2{,}5\ \text{kHz}$, with a range from 1 to 4 kHz (both values inclusive).
 
-Figure 2 shows the human ear's threshold of acoustic intensity (minimum audible) as a function of frequency.
+Figure 2 shows the threshold acoustic intensity level (minimum audible level) of the human ear as a function of frequency.
 
-**a)** Reasonably indicate which frequency among those whistled by the shepherd could be heard the farthest away. Calculate the maximum distance, $d_{\max}$, at which shepherd 2 could hear the central frequency $f_0$.
+**a)** Indicate, with reasoning, which frequency of the shepherd's whistles could be heard from farther away. Calculate the maximum distance, $d_{\max}$, at which shepherd 2 could manage to hear the central frequency $f_0$.
 
-After solving the previous subquestion, you will have obtained an extremely large distance—very unrealistic. To improve the model, it is necessary to consider that sound energy dissipates as it propagates, transforming into heat due to friction between the vibrating air molecules. In the following subquestions, assume that sound intensity attenuates exponentially with distance traveled $r$ by a factor $e^{-\alpha r}$, where $\alpha$ is known as the air attenuation coefficient.
+When you solved the previous section, you will have obtained an enormous distance—one that is highly unrealistic. To improve the model, it is necessary to take into account that sound energy dissipates as it propagates, turning into heat due to friction between the vibrating molecules of air. In the following sections, assume that the sound intensity attenuates exponentially with the distance traveled $r$ by a factor of $e^{-\alpha r}$, where $\alpha$ is the so-called air attenuation coefficient.
 
-**b)** If, under certain atmospheric conditions, the actual maximum distance at which shepherd 2 can hear a whistle of 2.5 kHz is $d_{\max} = 4{,}0\ \text{km}$, what is the air attenuation coefficient $\alpha$?
+**b)** If, under certain atmospheric conditions, the maximum actual distance at which Shepherd 2 can hear a 2.5 kHz whistle is $d_{\max} = 4{,}0\ \text{km}$, what is the attenuation coefficient of air $\alpha$?
 
-Now consider that to shepherd 2 arrives both the direct sound and also the specularly reflected sound from the bottom of the valley (Figure 3). Assume that the reflection factor (fraction of energy reflected) of the sound wave at the ground is 50%.
+Now consider that the direct sound, as well as the sound specularly reflected from the valley floor, reaches shepherd 2 (Figure 3). Assume that the reflection factor (the fraction of energy reflected) of the sound wave at the ground is 50%.
 
-**c)** For $d = 4{,}0\ \text{km}$, $h = 100\ \text{m}$ and $f = 2{,}5\ \text{kHz}$, calculate the intensity $I_r$ of the sound reflected from the ground that reaches shepherd 2. Also calculate the total intensity, obtained as the sum of the intensities arriving via the two paths. Express your result in W/m².
+**c)** For $d = 4{,}0\ \text{km}$, $h = 100\ \text{m}$, and $f = 2{,}5\ \text{kHz}$, calculate the intensity $I_r$ of the sound reflected from the ground that reaches shepherd 2. Also calculate the total intensity, which is the sum of the intensity arriving via the two paths. Express your result in W/m².
 
-In the previous section you calculated the total received intensity at the shepherd as the sum of the intensities arriving via the two paths. This approach is correct if the sound has a broad frequency spectrum. However, if the emitted waves are harmonic (a single frequency), interference phenomena appear and the total intensity can no longer be obtained as a simple sum of the two intensities.
+In the previous section, you calculated the total intensity received by the shepherd as the sum of the intensities that reach him via the two paths. This idea is correct if the sound has a broad frequency spectrum. But if the emitted waves are harmonic (a single frequency), interference phenomena occur, and the total intensity can no longer be obtained as a simple sum of the two intensities.
 
-Now consider that shepherd 1 whistles the vowel /i/ at a pure frequency very close to the central value $f_0 = 2{,}5\ \text{kHz}$.
+Now consider that shepherd 1 whistles the vowel /i/ with a pure frequency very close to the central value $f_0 = 2{,}5\ \text{kHz}$.
 
-**d)** Using the same values of $d$ and $h$ as in the previous section, determine the frequency closest to $f_0$ at which shepherd 2 must whistle the /i/ so that constructive interference occurs between the two waves arriving at him.
+**d)** Using the same values of $d$ and $h$ as in the previous subsection, determine the frequency closest to $f_0$ at which the shepherd must whistle the /i/ sound so that constructive interference occurs between the two waves reaching Shepherd 2.
 
-**e)** Calculate the total sound intensity received by shepherd 2 at this frequency.
+**e)** Calculate the total intensity of the sound received by Shepherd 2 at this frequency.
 
-Finally, we will study how a cyclist traveling from one shepherd to the other in the valley bottom hears the conversation between the two shepherds. Assume that, approximately, the sound reaches the cyclist traveling in the same direction as he moves. Shepherd 1 whistles "beber" and, in response, shepherd 2 whistles "vivir." The vowel /e/ is emitted at 2.1 kHz and the vowel /i/ at 2.5 kHz. The cyclist is a speaker of Gomera whistling and can distinguish frequencies separated by at least an interval $\Delta f = 100\ \text{Hz}$.
+Finally, we are going to study how a cyclist who is moving from one shepherd to the other at the bottom of the valley listens to the conversation between the two shepherds. Suppose that, approximately, the sound reaches the cyclist in the same direction in which the cyclist is moving. Shepherd 1 whistles "beber", and in response, Shepherd 2 whistles "vivir". The vowel /e/ was produced at 2.1 kHz, and the vowel /i/ at 2.5 kHz. The cyclist is a speaker of Silbo Gomero and is able to discriminate frequencies separated by at least an interval $\Delta f = 100\ \text{Hz}$.
 
-**f)** Calculate the frequencies of the vowels heard by the cyclist when moving toward shepherd 1 at a speed of 40 km/h. What is the maximum speed the cyclist could have to still be able to distinguish the two whistled words?
+**f)** Calculate the frequencies of the vowels heard by the cyclist as they move toward Shepherd 1 at a speed of 40 km/h. What maximum speed could they travel at in order to be able to distinguish the two words whistled by the shepherds?
 
 <!--fig:start-->
 ![[_attachments/P2completo2017/P2completo2017_p1_f1.png]]
-*Two shepherds on hills, valley between them*
+*Two shepherds on hills, a valley between them*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/P2completo2017/P2completo2017_p2_f2.png]]
@@ -192,5 +192,11 @@ Finally, we will study how a cyclist traveling from one shepherd to the other in
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/P2completo2017/P2completo2017_p3_f3.png]]
-*Direct and reflected sound in the valley*
+*Direct and reflected sound in a valley*
 <!--fig:end-->
+
+**Topic:** [[Oscillations & Waves]]
+**Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Superposition Principle (metodo)|Superposition Principle]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/152E0yguIwPdTxVSqW-ogA_5n0Z9cNA29/view)

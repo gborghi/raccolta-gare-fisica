@@ -10,6 +10,16 @@ pdf: gare di altri paesi/Brasile/OBF2025_Provas/fase1_n2.pdf
 cluster: Meccanica
 n_problemi: '20'
 tags:
+  - topic/astrophysics
+  - topic/gravitation
+  - topic/newtonian-mechanics
+  - topic/wave-optics
+  - topic/geometric-optics
+  - topic/conservation-of-energy
+  - topic/oscillations-e-waves
+  - topic/thermodynamics
+  - topic/fluid-mechanics
+  - topic/rigid-body-statics
   - kg/prova
   - anno/2025
   - paese/Brasile

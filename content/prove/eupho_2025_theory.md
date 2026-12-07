@@ -44,23 +44,28 @@ b) (5 pts) In the following figure some fingers are blocking some of the light f
 
 <div class="qlang-split" data-lang="it"></div>
 
-**T1: Sunny (10 punti)**
+**T1: Soleggiato (10 punti)**
 
-Ti viene chiesto di studiare le caratteristiche del cerchio luminoso e degli anelli scuri nelle figure seguenti. Esegui i calcoli per una situazione idealizzata: la gamba della sedia è rigorosamente cilindrica di raggio $a$, rigorosamente verticale, con una superficie perfettamente liscia, cilindrica e perfettamente riflettente. Puoi fare qualsiasi ulteriore ipotesi di modello e approssimazione che ritieni ragionevole e che semplificherà i tuoi calcoli.
+Ti si chiede di studiare le caratteristiche del cerchio fortemente illuminato e degli anelli scuri nelle figure sottostanti. Esegui i tuoi calcoli per una situazione idealizzata: la gamba della sedia è rigorosamente cilindrica, con raggio $a$, rigorosamente verticale, e presenta una superficie cilindrica perfettamente liscia e perfettamente riflettente. Puoi formulare qualsiasi ulteriore ipotesi di modello e approssimazione che ritenga ragionevoli e che semplifichino i tuoi calcoli.
 
-a) (5 punti) Determina come il surplus di illuminamento $I(r,\theta)$ all'interno del cerchio luminoso sul pavimento dipende dalle coordinate polari $r \gg a$ e $\theta$. L'illuminamento quantifica la quantità di luce incidente per area. Per "surplus" intendiamo l'illuminamento aggiuntivo introdotto a causa della presenza del cilindro. Esprimi la risposta in termini di $I_0$ definito come la differenza di illuminamento tra i punti A e B nella figura.
+a) (5 punti) Determina in che modo l'eccedenza di illuminanza $I(r,\theta)$ all'interno del cerchio fortemente illuminato sul pavimento dipende dalle coordinate polari $r \gg a$ e $\theta$. L'illuminanza quantifica la quantità di luce incidente per unità di area. Con "eccedenza" si intende l'illuminanza aggiuntiva introdotta a causa della presenza del cilindro. Esprimi la risposta in termini di $I_0$, definito come la differenza di illuminanza tra i punti A e B nella figura.
 
-b) (5 punti) Nella figura seguente alcune dita bloccano parte della luce che raggiunge la gamba della sedia. Sia $R(\theta)$ la distanza radiale dell'anello scuro centrale in funzione dell'angolo $\theta$ e sia $R_{\min}$ il valore minimo di $R(\theta)$. Determina $R(\theta) - R_{\min}$.
+b) (5 punti) Nella figura seguente, alcune dita impediscono a parte della luce di raggiungere la gamba della sedia. Sia $R(\theta)$ la distanza radiale dell'anello scuro centrale in funzione dell'angolo $\theta$, e sia $R_{\min}$ il valore minimo di $R(\theta)$. Determina $R(\theta) - R_{\min}$.
 
 <!--fig:start-->
 ![[_attachments/EuPhO_2025_theory/EuPhO_2025_theory_p1_f1.png]]
-*Brightly lit circle and dark rings around chair leg*
+*Cerchio fortemente illuminato e anelli scuri attorno alla gamba della sedia*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/EuPhO_2025_theory/EuPhO_2025_theory_p1_f2.png]]
-*Fingers blocking light, dark ring R(θ)*
+*Dita che bloccano la luce, anello scuro R(θ)*
 <!--fig:end-->
 
+**Topic:** [[Geometric Optics]], [[Wave Optics]]
+**Metodi:** [[Ray Tracing (metodo)|Ray Tracing]], [[Superposition Principle (metodo)|Superposition Principle]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Cylinder (object)|Cylinder]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1wtSbzc8AVx7cWl_qYUiIxoYuUTkyDV-l/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1YX6XKs1Ou7I9pAhUtxy0_lZESabvUXKQ/view)
 
 
@@ -112,7 +117,11 @@ Le masse delle catene e del telaio possono essere trascurate. Le catene sono pri
 *Floating table with chains, side view diagram*
 <!--fig:end-->
 
+**Topic:** [[Newtonian Mechanics]], [[Oscillations & Waves]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1YX6XKs1Ou7I9pAhUtxy0_lZESabvUXKQ/view)
+**Risposta:** **a) dimostrazione · b) T = 0.777 s**
 
 
 
@@ -159,4 +168,8 @@ b) (5 punti) Considera ora due fili infiniti, rettilinei e sottili (fili $X$ e $
 
 c) (4 punti) Sia $L$ la lunghezza di questa linea di campo tra P e il suo punto di massimo avvicinamento al filo $X$. Usando i valori $a = 10$ cm e $r = 1.0$ mm, calcola $L$ con un errore relativo entro il 20%.
 
+**Topic:** [[Magnetism]], [[Electromagnetism]]
+**Metodi:** [[Biot-Savart Law (metodo)|Biot-Savart Law]], [[Superposition Principle (metodo)|Superposition Principle]], [[Differential Equations (metodo)|Differential Equations]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Wire (object)|Wire]]
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1YX6XKs1Ou7I9pAhUtxy0_lZESabvUXKQ/view)

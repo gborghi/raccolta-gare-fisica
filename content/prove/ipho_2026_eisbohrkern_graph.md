@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2026 Locale Round 1 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fluidi,object/cylinder,object/tank-container"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2026 Locale Round 1 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Fluidi,object/cylinder,object/tank-container,topic/thermodynamics,topic/fluid-mechanics,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -61,7 +61,7 @@ Examination of the samples allows conclusions to be drawn about climate changes.
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]], [[Modern-Quantum Physics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]]
-**Objects:** [[Cylinder (object)|Cylinder]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/15J75OX3rUvJlwIePv0MmwUzVW-i6DsqE/view)
 
 
@@ -103,5 +103,9 @@ L'esame dei campioni consente di trarre conclusioni sui cambiamenti climatici. U
 
 <!--fig:start-->
 ![[_attachments/IPhO_2026_eisbohrkern_graph/IPhO_2026_eisbohrkern_graph_p1_f1.png]]
-*Densità vs. profondità nel carota di ghiaccio NEEM*
+*Density vs. depth in the NEEM ice core*
 <!--fig:end-->
+**Topic:** [[Thermodynamics]], [[Fluid Mechanics]], [[Modern-Quantum Physics]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Graph Linearization (metodo)|Graph Linearization]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Tank-Container (object)|Tank/Container]]

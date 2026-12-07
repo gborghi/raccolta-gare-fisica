@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Brazil 2013 — Quesito 1" data-tags="kg/prova,paese/Brazil,comp/Brazil,cluster/Meccanica,object/sphere"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Brazil 2013 — Quesito 1" data-tags="kg/prova,paese/Brazil,comp/Brazil,cluster/Meccanica,object/sphere,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -120,58 +120,63 @@ in first approximation, where there is loss of contact.
 
 <div class="qlang-split" data-lang="it"></div>
 
-1. Movimento di una particella su una superficie sferica
+1. Movimento di una particella su una sferica
+superficie
 
-Si consideri una particella di massa m posta su una superficie sferica di raggio R. Sia $\theta$ l'angolo, rispetto alla verticale, della posizione della particella in un dato istante di tempo.
-Vedere la figura riportata qui sotto.
+Si consideri una particella di massa m posta su una superficie sferica di raggio R. Sia $\theta$ l'angolo, rispetto alla verticale, della posizione della particella in un dato istante. Si veda la figura sottostante.
 
-Il movimento della particella è considerato solo nel piano del foglio.
+Il moto della particella è considerato solo nel piano del foglio.
 
-Si supponga che la particella venga inizialmente collocata a un angolo $\theta_0$ con velocità angolare $\omega_0=(d\theta/dt)_0$. Si assuma inoltre che il movimento sia sempre limitato alla regione -$\pi/2\leq\theta\leq\pi/2$, in modo da non dover preoccuparsi che la particella perda contatto con la superficie.
+Supponiamo che, inizialmente, la particella venga collocata in un angolo $\theta_0$ e abbia una velocità angolare $\omega_0=(d\theta/dt)_0$. Si supponga inoltre che il moto sia sempre confinato nella regione - $\pi/2\leq\theta\leq\pi/2$, così da non doversi preoccupare che la particella perda il contatto con la superficie.
 
-a) Calcolare la velocità angolare $\omega$ della particella quando si trova in un dato angolo $\theta$. Esporre il risultato in termini di $\omega_0$, $\theta_0$, del raggio R e dell'accelerazione di gravità locale g.
+a) Calcola la velocità angolare $\omega$ della particella quando si trova a un angolo dato
+$\theta$. Esprimi il risultato in termini di $\omega_0$, $\theta_0$, del raggio R e della gravità locale g.
 
-b) A quali intervalli sono limitati l’angolo e la velocità angolare in questo caso?
+b) A quali intervalli sono limitati, in questo caso, l'angolo e la velocità angolare?
 
-Ora si assume che esista un coefficiente di attrito dinamico $\mu(\theta$, il quale può dipendere dal punto, ma è una funzione continua dell’angolo.
+Ora supponiamo che esista un coefficiente di attrito dinamico $\mu(\theta$), che può dipendere dal punto, ma è una funzione continua dell'angolo.
 
-Supponiamo che la particella non rotoli, ma scivoli soltanto. Nelle domande successive risponderemo ai punti a) e b), ma includendo l'effetto dell’attrito:
+Supponiamo che la particella non rotoli, ma scivoli soltanto. Nelle domande successive, risponderemo alle domande a) e b), ma includendo l'effetto dell'attrito:
+c) Scrivere l'equazione differenziale che mette in relazione l'angolo $\theta$ della posizione della particella
+con il tempo t. Fai sì che dipenda solo dai parametri noti (forniti nel testo del problema). Ricorda che, poiché la direzione della forza di attrito dipende dalla direzione della velocità, avremo bisogno di due equazioni, per i casi in cui la particella si muove in senso orario o antiorario.
 
-c) Scrivere l’equazione differenziale che lega l’angolo $\theta$ della posizione della particella al tempo t. Farla dipendere soltanto dai parametri noti (forniti nel testo del problema). Ricordare che, a causa del fatto che la direzione della forza di attrito dipende dalla direzione della velocità, sarà necessario utilizzare due equazioni, per i casi in cui la particella si muove orariamente o antiorariamente.
+Dopo essere stato rilasciato dalla posizione iniziale $\theta_0>0$, partendo da fermo, inizierà a scendere lungo la superficie fino a fermarsi. Poi ci sono molte possibilità, a seconda del livello di attrito: è possibile che si fermi con un angolo positivo e, se l'attrito statico è in grado di sostenere la situazione, rimarrà fermo; è possibile che si fermi con un angolo negativo (vale a dire che oltrepasserà il punto più basso della cavità) ma rimanga fermo, se l'attrito statico è sufficiente; oppure può anche raggiungere un angolo negativo e scendere di nuovo, in senso antiorario, e poi si ripeterà una qualsiasi delle tre situazioni. Tuttavia, analizzeremo solo la prima parte del moto, quando la particella si muove in senso orario (prima della prima fermata).
 
-Dopo essere stata rilasciata dalla posizione iniziale $\theta_0>0$, partendo da ferma, comincerà a scendere lungo la superficie fino a fermarsi. A questo punto, esistono molteplici possibilità, in base al livello di attrito: è possibile che si fermi a un angolo positivo, e, se l’attrito statico è sufficiente, rimarrà ferma; è possibile che si fermi a un angolo negativo (cioè, abbia superato il punto più basso della cavità), ma rimanga ferma se l’attrito statico è sufficiente; oppure può raggiungere un angolo negativo e scendere nuovamente, in senso antiorario, ripetendo poi qualunque delle tre situazioni precedenti. Tuttavia, analizzeremo soltanto la prima fase del moto, quando la particella si muove in senso orario (prima della prima arresto).
+Potrebbe essere possibile rendersi conto che è piuttosto complicato risolvere direttamente l'equazione della domanda c). Tuttavia, vedremo che sarà molto più facile determinare la velocità angolare in funzione dell'angolo $(\omega=\omega(\theta$)) e poi, inizialmente, sarà possibile determinare $\theta(t$), o meglio, $t(\theta$), con l'integrale
 
-Potrebbe essere possibile rendersi conto che risolvere direttamente l'equazione del punto c) è abbastanza complesso. Tuttavia vedremo che sarà molto più semplice determinare la velocità angolare in funzione dell'angolo $(\omega=\omega(\theta$)) e, successivamente, sarà possibile determinare $\theta(t$), oppure meglio, $t(\theta$), tramite l'integrale
+d) Dimostrare che è possibile mettere in relazione la velocità angolare con l'angolo con il
+seguente equazione differenziale:
 
-d) Dimostrare che è possibile collegare la velocità angolare all'angolo mediante la seguente equazione differenziale:
+Un'equazione del genere è molto più semplice da risolvere (è nota come equazione differenziale lineare del primo ordine). L'idea per risolvere qualcosa di simile è provare a usare la regola della catena per raggruppare la funzione incognita (in questo caso $\omega^2$) in una singola derivata, così da poter integrare trivialmente l'equazione. Dai un'occhiata a un'equazione simile in cui si vede un'applicazione diretta dell'idea sopra: dove y=y(x) è la funzione incognita, x è la variabile indipendente e f, J sono funzioni note.
 
-Un’equazione di questo tipo è molto più semplice da risolvere (è nota come equazione differenziale lineare del primo ordine). L’idea per risolverne una simile consiste nel provare a utilizzare la regola della catena per raggruppare la funzione incognita (in questo caso $\omega^2$) in un’unica derivata, così da poter integrare banalmente l’equazione. Osserva un'equazione simile in cui viene mostrata direttamente l’applicazione dell’idea sopra descritta:
-dove y=y(x) è la funzione incognita, x è la variabile indipendente e f, J sono funzioni note.
+e) Risolvi l'equazione differenziale della domanda precedente. Non dimenticare che $\mu$ non è costante.
+Suggerimento: prova a moltiplicare l'equazione per una funzione $\lambda(\theta$) in modo da poter raggruppare i termini secondo quanto mostrato.
 
-e) Risolvere l’equazione differenziale del punto precedente. Non dimenticare che $\mu$ non è costante.
-Suggerimento: Prova a moltiplicare l’equazione per una funzione $\lambda(\theta$) in modo da poter raggruppare i termini secondo quanto mostrato.
-
-f) Cosa deve essere modificato nella soluzione ottenuta in precedenza per analizzare il caso in cui la particella si muove nel senso antiorario?
+f) Quali modifiche devono essere apportate alla soluzione ottenuta sopra per analizzare il caso in cui la particella si muove in senso antiorario?
 
 Ora facciamo una semplificazione, sufficientemente ragionevole, secondo cui il coefficiente di attrito $\mu$ è costante su tutta la superficie.
 
-g) Aggiungi questa semplificazione alla soluzione precedente, ottenendo il quadrato della velocità angolare $\omega^2(\theta$ come funzione dell'angolo $\theta$. Questa espressione diventa quella del punto a) quando abbiamo $\mu=0$?
+g) Aggiungi questa semplificazione alla soluzione ottenuta in precedenza, ottenendo il quadrato della velocità angolare $\omega^2(\theta$) in funzione dell'angolo $\theta$. Questa espressione diventa quella della domanda a) quando abbiamo $\mu=0$?
 
-Suggerimento: Potresti voler utilizzare il risultato dell'integrale seguente:
+Suggerimento: potresti voler utilizzare il risultato del seguente integrale:
 
-Per trarre alcune conclusioni rapide, senza dover ricorrere a metodi numerici, e che ci aiutino a comprendere l'effetto dell’attrito sul moto della particella, anche se già ne abbiamo un'idea molto chiara, supponiamo che l’attrito sia molto basso, ossia la superficie sia quasi liscia.
+Puntando a trarre alcune conclusioni rapide, senza dover ricorrere a metodi numerici, e che ci aiutino a comprendere l'effetto dell'attrito sul moto della particella, sebbene ne abbiamo già un'idea molto chiara, supponiamo che l'attrito sia molto basso, cioè che la superficie sia quasi liscia.
 
-h) Dimostra che, in ogni punto della superficie, la velocità angolare è minore rispetto al caso in cui l’attrito è assente.
+h) Dimostrare che, per ogni punto della superficie, la velocità angolare è inferiore rispetto al caso in cui l'attrito è assente.
 
-i) Dopo aver rilasciato la particella da $\theta_0$, e da fermo, essa scivolerà fino a fermarsi per la prima volta in un angolo $\theta_1$. Poiché una piccola parte della sua energia è stata dissipata dall’attrito, non riuscirà ad arrivare così lontano come farebbe in assenza di attrito. Calcola l’angolo $\delta\theta$ che la particella non riesce a raggiungere, rispetto al caso senza attrito.
+i) Dopo aver lasciato andare la particella da $\theta_0$, partendo da ferma, essa scivolerà finché non si fermerà per la prima volta, su un angolo $\theta_1$. Poiché un po' della sua energia è stata sottratta dall'attrito, non potrà arrivare tanto lontano quanto arriverebbe se non ci fosse l'attrito. Calcola l'angolo $\delta\theta$ che la particella non è in grado di raggiungere, rispetto al caso senza attrito.
 
-j) Ora considera che la superficie lungo cui scende la particella è convessa, invece di concava, come un igloo. Quali modifiche devono essere apportate alle formule per adattarle a questo caso?
+j) Ora, si consideri che la superficie lungo cui la particella scende è convessa anziché concava, come nel caso di un igloo. Quali modifiche vanno apportate alle formule per adattarle a questo caso? k) Si immagini qualcuno che scivola sulla superficie di questo igloo, avente un coefficiente di attrito $\mu<<1$, partendo dalla sommità con una velocità iniziale quasi nulla. Calcolare, in prima approssimazione, l'angolo $\theta_*$ in corrispondenza del quale si verifica la perdita di contatto.
 
-k) Immagina qualcuno che scivola sulla superficie di questo igloo, con coefficiente di attrito $\mu<<1$, che parte dalla cima e con velocità iniziale quasi nulla. Calcola l’angolo $\theta_*$, in prima approssimazione, dove si verifica la perdita di contatto.
+**Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Differential Equations (metodo)|Differential Equations]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Sphere (object)|Sphere]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1EoqymfVDezyLMPVXPuBxR_mOr0cF55fx/view)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Brazil 2013 — Quesito 2" data-tags="kg/prova,paese/Brazil,comp/Brazil,cluster/Meccanica,object/gas"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Brazil 2013 — Quesito 2" data-tags="kg/prova,paese/Brazil,comp/Brazil,cluster/Meccanica,object/gas,topic/thermodynamics,topic/kinetic-theory"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -247,62 +252,42 @@ question, and is known as the Schottky effect.
 
 2. Effetto Schottky
 
-Consideriamo un modello semplificato di un gas ideale composto da particelle N che possono
-essere trovati in due stati, con energie 0 o $\epsilon>0$. Per specificare lo stato microscopico di
-Questo sistema, la conoscenza del numero di particelle in ogni stato energetico è
-- E' necessario. Considerare il caso in cui le particelle N_1 sono nello stato di energia 0 e
-N_2=N-N_1 le particelle sono nello stato energetico $\epsilon>0$.
+Consideriamo un modello semplificato di un gas ideale costituito da N particelle che possono trovarsi in due stati, con energie pari a 0 o $\epsilon>0$. Per specificare lo stato microscopico di questo sistema, è necessario conoscere il numero di particelle in ciascuno stato energetico. Si consideri il caso in cui N_1 particelle si trovino nello stato di energia 0 e N_2=N-N_1 particelle si trovino nello stato energetico $\epsilon>0$.
 
-a) Considerando che tutte le particelle sono identiche e che l'unica forma di distinzione è
-che è per la loro energia, trovare in quanti modi W è possibile ottenere uno stato come
-che è descritta nel testo, come funzione di N, N_1 e N_2.
+a) Considerando che tutte le particelle sono identiche e che l'unica forma per distinguere
+Essi si riconoscono dalla loro energia; determina in quanti modi è possibile ottenere, in funzione di N, N_1 e N_2, uno stato come quello descritto nel testo, W.
 
-b) Esprimere il risultato ottenuto nella domanda precedente in funzione del totale
-energia $E=\epsilon(Ν-Ν_1$) del sistema, l'energia $\epsilon$ e il numero totale di particelle N di
-il campione.
+b) Esprimi il risultato ottenuto nella domanda precedente in funzione del totale
+energia $E=\epsilon(Ν-Ν_1$) del sistema, l'energia $\epsilon$ e il numero totale di particelle N del campione.
 
-L'entropia di un sistema è data dalla formula di Boltzmann, espressa nel suo
-la lapide sepolcrale come mostrato nella figura seguente:
-(In questa figura, log significa il logaritmo naturale, di base e.)
+L'entropia di un sistema è data dalla formula di Boltzmann, espressa sulla sua lapide come mostrato nella figura seguente: (In questa figura, "log" indica il logaritmo naturale, in base e.)
 
-c) Con la formula data, scrivere l'entropia S del sistema composto dai gas a due livelli.
+c) Utilizzando la formula fornita, scrivi l'entropia S del sistema costituito dal gas a due livelli.
 
-In generale, quando si tratta di sistemi termodinamici, ci interessa la
-Property per grandi popolazioni, cioè. quando N, N_1 e N_2 sono grandi numeri,
-ordinamento di 1 mol. In questo caso, possiamo usare approssimazioni che consentono un analisi
-Il problema è stato trattato senza perdere le sue caratteristiche fondamentali. Questi
-Le approssimative fanno parte di quello che di solito chiamiamo il limite termodinamico.
+In generale, quando trattiamo sistemi termodinamici, ci interessano le proprietà relative a popolazioni molto grandi, cioè quando N, N_1 e N_2 sono numeri grandi, dell'ordine di 1 mol. In questo caso, possiamo utilizzare approssimazioni che consentono di trattare analiticamente il problema senza perdere le sue caratteristiche fondamentali. Queste approssimazioni fanno parte di ciò che di solito chiamiamo limite termodinamico.
 
-Una delle principali approssimazioni utilizzate è la famosa espansione di Stirling, che è data
-by
+Una delle principali approssimazioni utilizzate è la famosa espansione di Stirling, data da
 
-quando i termini dell'ordine di log(x) possono essere trascurati nel limite termodinamico.
+dove i termini dell'ordine di log(x) possono essere trascurati nel limite termodinamico.
 
-d) Utilizzare l'espansione di Stirling per esprimere la densità di entropia del sistema s=S/N, come
-una funzione della costante di Boltzmann, l'energia $\epsilon$ e la densità energetica u=E/N di
-- Il sistema.
+d) Utilizzare lo sviluppo di Stirling per esprimere la densità di entropia del sistema s=S/N, come
+Una funzione della costante di Boltzmann, dell'energia $\epsilon$ e della densità energetica u=E/N del sistema.
 
-e) Ottenere la temperatura T del sistema come funzione di k, u e $\epsilon$. Se necessario, utilizzare:
+e) Ottenere la temperatura T del sistema in funzione di k, u e $\epsilon$. Se necessario, utilizzare:
 
-f) Con i risultati ottenuti nelle domande d) e e), disegnare il grafico di s come funzione di u.
+f) Utilizzando i risultati ottenuti nelle domande d) ed e), traccia il grafico di s in funzione di u.
 
-g) Cosa si può aspettare della temperatura quando $u>\epsilon/2$? Parlate del risultato.
+g) Cosa ci si aspetta riguardo alla temperatura quando $u>\epsilon/2$? Discuti il risultato.
 
-h) Determinare la densità energetica u come funzione di $\epsilon$ e il fattore Boltzmann $\beta=1/(kT$).
+h) Determinare la densità di energia u in funzione di $\epsilon$ e del fattore di Boltzmann $\beta=1/(kT$).
 
-i) Lo stesso risultato avrebbe potuto essere ottenuto utilizzando i fattori di Boltzmann P  0 e $P(\epsilon$), e
-una media ponderata, cioè
-. Determina quali sono questi Boltzmann
-fattori.
+i) Lo stesso risultato si sarebbe potuto ottenere utilizzando i fattori di Boltzmann P(0) e $P(\epsilon$), e una media ponderata, cioè . Determina quali sono questi fattori di Boltzmann.
 
-j) Segnare il grafico di u in funzione della temperatura T.
+j) Disegna lo schema del grafico di u in funzione della temperatura T.
 
-k) Trova il calore specifico c del sistema come funzione di $\beta$, $\epsilon$ e k.
+k) Determinare il calore specifico c del sistema in funzione di $\beta$, $\epsilon$ e k.
 
-l) Rendi un grafico del calore specifico c in funzione della temperatura di questo tipo di sistema.
-In un sketch, evidenziare i limiti $\beta\epsilon\to0$ e $\beta\epsilon\to\infty$.
-La firma di questo tipo di sistema è il grafico del calore specifico ottenuto nel precedente
-E' noto come effetto Schottky.
+l) Costruisci un grafico del calore specifico c in funzione della temperatura per questo tipo di sistema. Evidenzia nel tuo schizzo i limiti $\beta\epsilon\to0$ e $\beta\epsilon\to\infty$. La firma di questo tipo di sistema è il grafico del calore specifico ottenuto nella domanda precedente, ed è nota come effetto Schottky.
 
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
 **Metodi:** [[Statistical Averaging (metodo)|Statistical Averaging]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]]
@@ -312,7 +297,7 @@ E' noto come effetto Schottky.
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Brazil 2013 — Quesito 3" data-tags="kg/prova,paese/Brazil,comp/Brazil,cluster/Meccanica,object/mirror"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Brazil 2013 — Quesito 3" data-tags="kg/prova,paese/Brazil,comp/Brazil,cluster/Meccanica,object/mirror,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -364,42 +349,29 @@ image in this case?
 
 <div class="qlang-split" data-lang="it"></div>
 
-3. Specchio ellissoide
+3. Specchio ellissoidale
 
-In questo problema esamineremo le caratteristiche dell'immagine formata da uno specchio
-in forma di ellisse. Questo tipo di specchio ha la proprietà memorabile che ogni
-il raggio che parte da uno dei foci F o F, come mostrato nella figura, colpisce l'altro
-Concentrati. In questo caso, diciamo che i foci F e F sono una coppia di immagini oggetto, o
-punti coniugati.
+In questo problema esamineremo le caratteristiche dell'immagine formata da uno specchio a forma di ellisse. Questo tipo di specchio ha la notevole proprietà che ogni raggio che parte da uno dei fuochi F o F’, come mostrato nella figura, raggiunge l'altro fuoco. In questo caso, diciamo che i fuochi F e F’ costituiscono una coppia oggetto-immagine, ovvero punti coniugati.
 
-L'ellisse ha l'asse principale 2a e l'asse minore 2b.
+L'ellisse ha asse maggiore 2a e asse minore 2b.
 
-Un'ellisse è caratterizzata dai suoi foci F e F. La caratteristica principale di un'ellisse è
-che per molti punti P, come i punti A, B e C della figura, il
-Relazione
-è valido. Definciamo l'escentricità $\epsilon$ di un'ellisse come
+Un'ellisse è caratterizzata dai suoi fuochi F e F'. La caratteristica principale di un'ellisse è che, per molti punti P su di essa, come i punti A, B e C nella figura, la relazione è valida. Definiamo l'eccentricità $\epsilon$ di un'ellisse come
 
-Questa quantità indica quanto sia ovale l'ellisse. Supponiamo che un oggetto sia posto su
-il fuoco F dello specchio, come mostrato nella figura. Rispondi alle seguenti domande.
-a) Qual è la ingrandimento trasversale dello specchio se si considerano solo i raggi di luce
-che ha colpito lo specchio vicino al punto A? Fate un'illustrazione dell'immagine formata. Espresso
-il risultato in termini di eccentricità $\epsilon$ dell'ellisse. (Obs: il lato trasversale)
-l'ingrandimento è definito come il rapporto tra la lunghezza dell'immagine e la lunghezza
-di un oggetto quando l'oggetto è posizionato nella direzione perpendicolare all'ottica
-asse dello specchio).
+Questa grandezza indica quanto è ovale l'ellisse. Supponiamo che un oggetto venga collocato sul fuoco F dello specchio, come mostrato nella figura. Rispondi alle seguenti domande.
+a) Qual è l'ingrandimento trasversale dello specchio se consideriamo solo i raggi di luce?
+quelli che hanno colpito lo specchio vicino al punto A? Realizza un'illustrazione dell'immagine formata. Esprimi il tuo risultato in termini dell'eccentricità $\epsilon$ dell'ellisse. (Nota: l'ingrandimento trasversale è definito come il rapporto tra la lunghezza dell'immagine e la lunghezza dell'oggetto quando l'oggetto è collocato nella direzione perpendicolare all'asse ottico dello specchio).
 
-b) Ripetere ciò che è stato fatto in questione a) considerando i raggi che hanno colpito lo specchio vicino
+b) Ripeti quanto fatto nella domanda a), considerando i raggi che colpiscono lo specchio in prossimità
 punto B.
 
-c) Ripetere ciò che è stato fatto in questione a) considerando i raggi che hanno colpito lo specchio vicino
+c) Ripeti quanto fatto nella domanda a), considerando i raggi che colpiscono lo specchio nelle vicinanze.
 punto C.
 
-d) Sulla base delle domande precedenti, determinare quale sarebbe la
-ingrandimento di uno specchio ellissoide.
+d) Sulla base delle domande precedenti, determina quale sarebbe il trasversale
+Ingrandimento di uno specchio ellissoidale.
 
-e) Il cerchio è un caso particolare di ellisse, dove $\epsilon=0$. Determina la trasversale
-ingrandimento di uno specchio sferico, per un oggetto posto al punto F. Dov' è la
-immagine in questo caso?
+e) Il cerchio è un caso particolare dell'ellisse, in cui $\epsilon=0$. Determina il trasversale
+Ingrandimento di uno specchio sferico, per un oggetto collocato sul punto F. Dove si trova l'immagine in questo caso?
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Ray Tracing (metodo)|Ray Tracing]], [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Symmetry Argument (metodo)|Symmetry Argument]]

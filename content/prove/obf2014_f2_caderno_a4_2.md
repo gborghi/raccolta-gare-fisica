@@ -10,6 +10,8 @@ pdf: gare di altri paesi/Brasile/OBF214_Provas_2a_Fase/OBF2014_F2_caderno_A4.pdf
 cluster: Gravitazione e Astrofisica
 n_problemi: '1'
 tags:
+  - topic/astrophysics
+  - topic/gravitation
   - kg/prova
   - anno/2014
   - paese/Brasile

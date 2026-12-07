@@ -290,126 +290,27 @@ ag.
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Physics**
+**Fisi a**
 
-AIF
-{
-Olympiads of
-Physics
-2008
-ERRA
-T
-A-CORRIGE
-Race of
-2
-Æ
-Level
-{
-13
-February
-2008
-Errata-Corrige
-Solution of
-Problem no. 2
-Question no.
-3.
-Assuming as the time origin the instant of departure of the first runner, the second must start at the instant t
-2
-=
-T
-R t
-0
-1
-;
-the equation of motion of the first runner gives the position at the same instant:
-8
->
-<
->
-{
-s(t)
-=
-1
-2 at
-2 for s
+AIF { 2008 Physics Olympiad ERRATUM A-CORRIGE 2nd Level Competition { 13 February 2008 Errata-Corrige Solution to Problem No. 2 Question No. 3. Assuming the instant of departure of the first train as the time origin, the second train must arrive at the instant t2 = TR t01; the equation of motion of the first train gives its position at the same instant: s(t) = 1/2 at2 for s
 
-`
-0
-, t
+` 0 , t
 
-t
-1
-= r
-2`
-0 a s(t)
-=
-`
-0
-+ v
-0 (t t
-1
-)
-for s
+t 1 = r 2` 0 a s(t) = ` 0 + v 0 (t t 1 ) p er s
 
-`
-0
-, t
+` 0 , t
 
-t
-1
-To calculate the required distance d, one must therefore distinguish according to
+t 1 P to obtain the required distance d, one must therefore distinguish accordingly
 
-whether t
-2
+he t 2
 
-t
-1 or vice versa:
-with the condition
-`
-0
-=
-L=2 and with the numerical data of the problem it turns out t
-2
-= (9:74
- 4:11)
-s
-=
-5:63 s, while t
-1
-=
-6:50 s.
-Using then the first expression one finds s(t
-2
-)
-=
-37:6 m
-)
-d
-= (L
- D
-)
- s(t
-2
-)
-=
-42:4 m
-In the subsequent changes instead the runner
+Conversely: under the condition L=2 and with the numerical data from the problem, t2 = (9.74 4.11) s = 5.63 s, while t1 = 6.50 s. Using the first expression then gives s(t2) = 37.6 m, d = (L - D) s(t2) = 42.4 m. In the subsequent two cases, the corridor
 
-who is ahead moves with uniform motion at speed v and the distance is found by imposing
-D
-+ d
-= v t
-0
-1
-)
-d
-= v t
-0
-1
- D
-=
-20:0 m
-Pag.
-4
+He precedes; he moves with uniform motion at speed v; the distance is found by imposing D + d = v t₀₁; d = v t₀₁; D = 20.0 m; p. 4
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/17-6qDI1XyWvH4b5H0VrLGAVBH0QrgfGw/view)
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Conservation Laws (metodo)|Conservation Laws]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/15svEVYQnR6p5V3U08Ws6sqJ3LpK5jcP6/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/17-6qDI1XyWvH4b5H0VrLGAVBH0QrgfGw/view)

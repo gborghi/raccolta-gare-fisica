@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="USAPhO 2024 — Quesito 1" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,object/solenoid,object/conducting-sphere,object/wire,object/star"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="USAPhO 2024 — Quesito 1" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,object/solenoid,object/conducting-sphere,object/wire,object/star,topic/circuits,topic/astrophysics,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -167,114 +167,25 @@ Next, we consider some simple models of stars, where $\gamma$ can
 
 <div class="qlang-split" data-lang="it"></div>
 
-2024 USAPhO
-Istruzioni per il sorvegliante
-1
-Esame della USA Physics Olympiad
+2024 USAPhO Istruzioni per i sorveglianti 1 Esame della Olimpiade di Fisica USA NON DISTRIBUIRE QUESTA PAGINA Istruzioni importanti per il supervisore d'esame • Questo esame ha due parti. Ogni parte comprende tre quesiti e dura 90 minuti. • Per ogni studente, stampare una copia dell'esame e una copia dei fogli delle risposte. Stampare tutto su un solo lato e non graffare nulla. Suddividere l'esame nelle istruzioni (pagine 2–3), nei quesiti della Parte A (pagine 4–7) e nei quesiti della Parte B (pagine 8–10). La pagina 11 è una pagina con grafici, nel caso in cui gli studenti vogliano usarla come pagina aggiuntiva per il problema B3. • Iniziare consegnando agli studenti le istruzioni e tutti i fogli delle risposte. Lasciare che gli studenti leggano le istruzioni e compilino i propri dati sui fogli delle risposte. Possono conservare le istruzioni per entrambe le parti dell'esame. Consegnare inoltre agli studenti fogli di carta bianchi da usare come carta per gli schizzi durante tutto l'esame. • Gli studenti possono portare calcolatrici, ma non possono utilizzare le funzioni di calcolo simbolico, di programmazione o di grafica di tali calcolatrici. Le calcolatrici non possono essere condivise e la loro memoria deve essere svuotata da dati e programmi. Durante l'esame o finché sono presenti i fogli d'esame, non è consentito usare telefoni cellulari o altri dispositivi elettronici. Gli studenti non possono usare libri o altre fonti di riferimento. • Per iniziare l'esame, raccogliere la Politica di onestà firmata, consegnare agli studenti i quesiti della Parte A e concedere 90 minuti per completare la Parte A. Durante questo periodo, non consegnare agli studenti la Parte B, anche se finiscono con del tempo residuo. Al termine dei 90 minuti, raccogliere i quesiti della Parte A e i fogli delle risposte. • Poi concedere agli studenti una pausa di 5–10 minuti. Successivamente, consegnare loro i quesiti della Parte B e concedere 90 minuti per completare la Parte B. Non permettere agli studenti di tornare alla Parte A. • Al termine dell'esame, raccogliere tutto, compresi i quesiti, le istruzioni, i fogli delle risposte e la carta per gli schizzi. Consegnare loro la Certificazione del Codice d'onore e raccogliere i Codici firmati. Gli studenti non possono tenere i quesiti d'esame. • Dopo l'esame, ordinare i fogli delle risposte di ciascuno studente in base al numero di pagina. Scansionare ogni foglio delle risposte, compresi quelli vuoti. Tutti possono discutere dei quesiti dopo il 3 aprile. Fino al 19 aprile, conservare tutti i fogli delle risposte nel caso in cui le scansioni andassero perse o fossero illeggibili. Ringraziamo le seguenti persone per il loro contributo all'esame di quest'anno (in ordine alfabetico): Tengiz Bibilashvili, Kellan Colburn, Natalie LeBaron, Rishab Parthasarathy, Elena Yudovina e Kevin Zhou. Copyright ©2024 American Association of Physics Teachers
 
-NON DISTRIBUIRE QUESTA PAGINA
+2024 USAPhO Istruzioni per gli studenti 2 Istruzioni per l'esame della Olimpiade di Fisica degli Stati Uniti per gli studenti • Dovreste ricevere queste istruzioni, la tabella di riferimento nella pagina successiva, i fogli delle risposte e carta bianca per gli abbozzi. Leggete attentamente questa pagina prima che l'esame abbia inizio. • Potete usare una calcolatrice, ma la sua memoria deve essere svuotata di dati e programmi, e non potete usare le funzioni di calcolo simbolico, di programmazione o di grafico. Le calcolatrici non possono essere condivise. Durante l'esame o finché i fogli d'esame sono presenti, non si possono usare telefoni cellulari o altri dispositivi elettronici. Non potete usare libri o altre fonti esterne. • Quando l'esame inizia, il vostro sorvegliante vi consegnerà le domande della Parte A. Avrete 90 minuti per completare tre problemi. Ogni domanda vale 25 punti, ma non sono necessariamente di uguale difficoltà. Se completate tutte le domande, potete controllare il vostro lavoro, ma durante questo tempo non potete guardare la Parte B. • Dopo 90 minuti, il vostro sorvegliante raccoglierà le domande e i fogli delle risposte della Parte A. Potrete poi fare una breve pausa. • Poi lavorerete sulla Parte B. Avrete 90 minuti per completare tre problemi. Ogni domanda vale 25 punti. Durante questo tempo non guardate la Parte A. Quando l'esame termina, dovete restituire tutti i fogli al sorvegliante, comprese le domande d'esame. • Non discutete le domande di questo esame, né le loro soluzioni, fino al 4 aprile. La violazione di questa regola può comportare l'esclusione. Di seguito sono riportate le istruzioni per scrivere le vostre soluzioni. • Tutte le vostre soluzioni devono essere scritte sui fogli delle risposte ufficiali. Nulla al di fuori di questi fogli delle risposte sarà valutato. Prima che l'esame inizi, scrivete il vostro nome, il numero AAPT dello studente e il numero AAPT del sorvegliante come indicato sui fogli delle risposte. • Per ogni problema ci sono diversi fogli delle risposte. Se vi manca lo spazio per un problema, potete usare i fogli delle risposte aggiuntivi, che si trovano alla fine del pacchetto dei fogli delle risposte. Per assicurarvi che questo lavoro venga valutato, dovete indicare, in fondo all'ultimo foglio delle risposte relativo a quel problema, che state usando questi fogli delle risposte aggiuntivi. • Scrivete solo all'interno del riquadro di ciascun foglio delle risposte. Per semplificare la correzione, vi consigliamo di tracciare un riquadro attorno alla vostra risposta finale per ogni sottoparte. Dovreste organizzare il vostro lavoro in modo lineare e spiegare brevemente il vostro ragionamento; ciò vi aiuterà a ottenere punteggio parziale. Potete usare sia la matita sia la penna, ma assicuratevi di scrivere in modo chiaro affinché il vostro lavoro sia leggibile dopo la scansione. Copyright ©2024 American Association of Physics Teachers
 
-Istruzioni importanti per il responsabile d'esame
-• L’esame è composto da due parti. Ogni parte contiene tre domande e ha una durata di 90 minuti.
-• Per ogni studente, stampare una copia dell’esame e una copia dei fogli risposta. Stampare tutto in un solo lato del foglio, e non usare punti metallici per fissare i documenti. Dividere l’esame in: istruzioni (pagine 2–3), domande della Parte A (pagine 4–7) e domande della Parte B (pagine 8–10). La pagina 11 è un foglio con grafici, da fornire in caso lo studente voglia usarlo come pagina aggiuntiva per il problema B3.
-• Iniziare consegnando agli studenti le istruzioni e tutti i fogli risposta. Lasciare che gli studenti leggano le istruzioni e compilino i propri dati sui fogli risposta. Gli studenti possono tenere le istruzioni per entrambe le parti dell’esame. Inoltre, fornire agli studenti fogli di carta bianca da usare come spazio per i calcoli durante l’esame.
-• Gli studenti possono portare calcolatrici, ma non devono usare funzioni di algebra simbolica, programmazione o grafica. Le calcolatrici non possono essere condivise e il loro memoria deve essere cancellata da dati e programmi. I cellulari o altri dispositivi elettronici non possono essere usati durante l’esame, né quando i fogli della prova sono presenti. Gli studenti non possono usare libri o altri riferimenti.
-• Per iniziare l'esame, ritirare il modulo firmato del Codice di Onestà, consegnare agli studenti le domande della Parte A e concedere 90 minuti per completare la Parte A. Non consegnare agli studenti la Parte B durante questo periodo, anche se terminano con del tempo rimanente. Al termine dei 90 minuti, raccogliere le domande della Parte A e i fogli delle risposte.
-• Successivamente, concedere una pausa di 5 a 10 minuti. Poi consegnare agli studenti le domande della Parte B e concedere 90 minuti per completarla. Non permettere agli studenti di tornare alla Parte A.
-• Al termine dell'esame, raccogliere tutto: le domande, le istruzioni, i fogli delle risposte e la carta da scarto. Consegnare il modulo di dichiarazione del Codice d'Onore e raccogliere i moduli firmati. Gli studenti non possono tenere le domande dell'esame.
-• Dopo l'esame, ordinare i fogli delle risposte di ogni studente in base al numero di pagina. Scansionare ogni foglio delle risposte, compresi quelli vuoti. Dopo il 3 aprile, tutti possono discutere le domande. Fino al 19 aprile, conservare tutti i fogli delle risposte nel caso in cui le scansioni risultino perse o illeggibili.
+2024 USAPhO Istruzioni per gli studenti 3 Costanti fondamentali $g = 9.8\ \text{N/kg}$ $G = 6.67\times10^{-11}\ \text{N}\cdot\text{m}^2/\text{kg}^2$ $k = 1/4\pi\epsilon_0 = 8.99\times10^9\ \text{N}\cdot\text{m}^2/\text{C}^2$ $k_m = \mu_0/4\pi = 10^{-7}\ \text{T}\cdot\text{m/A}$ $c = 3.00\times10^8\ \text{m/s}$ $k_B = 1.38\times10^{-23}\ \text{J/K}$ $N_A = 6.02\times10^{23}\ (\text{mol})^{-1}$ $R = N_A k_B = 8.31\ \text{J/(mol}\cdot\text{K)}$ $\sigma = 5.67\times10^{-8}\ \text{J/(s}\cdot\text{m}^2\cdot\text{K}^4)$ $e = 1.602\times10^{-19}\ \text{C}$ $1\ \text{eV} = 1.602\times10^{-19}\ \text{J}$ $h = 6.63\times10^{-34}\ \text{J}\cdot\text{s} = 4.14\times10^{-15}\ \text{eV}\cdot\text{s}$ $m_e = 9.109\times10^{-31}\ \text{kg} = 0.511\ \text{MeV/c}^2$ Approssimazioni utili $(1 + x)^n \approx 1 + nx + n(n-1)x^2/2$ per $|nx| \ll 1$ $e^x \approx 1 + x + x^2/2 + x^3/6$ per $|x| \ll 1$ $\sin\theta \approx \theta - \theta^3/6$ per $|\theta| \ll 1$ $\cos\theta \approx 1 - \theta^2/2$ per $|\theta| \ll 1$ È possibile utilizzare questo foglio per entrambe le parti dell'esame. Fine delle istruzioni per lo studente NON APRIRE QUESTO TEST FINO A QUANDO NON VI VERRÀ DETTO DI INIZIARE Copyright ©2024 American Association of Physics Teachers
 
-Riconosciamo il contributo delle seguenti persone all'esame di quest'anno (in ordine alfabetico):
-Tengiz Bibilashvili, Kellan Colburn, Natalie LeBaron, Rishab Parthasarathy, Elena Yudovina e Kevin Zhou.
-
+2024 USAPhO Parte A 4 Parte A Domanda A1 Ping Pong Un filo sottile a resistenza trascurabile e lunghezza totale $D$ è avvolto per formare un sottile solenoide cilindrico di lunghezza $\ell \ll D$. A ciascuna estremità del solenoide è fissata una sfera conduttrice di raggio $R \ll \ell$. Inizialmente nel filo non circola corrente e le sfere hanno cariche $Q$ e $-Q$. Esprimi tutte le tue risposte in termini di $R$, $\ell$, $D$ e della velocità della luce $c = 1/\sqrt{\mu_0\epsilon_0}$.
+a. Si assuma che questo sistema possa essere modellato come un circuito LC. Qual è la frequenza angolare del suo
+Oscillazioni? Questo sistema perde energia perché emette radiazione elettromagnetica. Si consideri un dipolo elettrico costituito da cariche $\pm q_0\cos(\omega t)$ separate da una distanza $d$, il cui momento di dipolo oscilla con ampiezza $p_0 = q_0 d$. Se $d$ è molto minore della lunghezza d'onda $\lambda$ della radiazione prodotta, allora si può dimostrare che la potenza irradiata è all'incirca (cioè a meno di un fattore adimensionale dell'ordine di uno) $$P \sim \frac{\omega^4 p_0^2}{\epsilon_0 c^3}.$$ Per il resto del problema, le tue risposte devono essere solo stime approssimate analoghe.
+- **B.** Per questa configurazione, la formula sopra indicata è applicabile se $D \gg D_0$. Trova una stima approssimativa per $D_0$.
+- **C.** Ipotizzando $D \gg D_0$, stima il numero di oscillazioni che si verificano fino a quando non si perde metà dell'energia.
 Copyright ©2024 American Association of Physics Teachers
 
-2024 USAPhO
-Istruzioni per lo studente
-2
-Esame della USA Physics Olympiad
-Istruzioni per lo studente
-• Riceverai queste istruzioni, la tabella di riferimento nella pagina successiva, i fogli risposta e carta bianca per gli appunti. Leggi con attenzione questa pagina prima che l'esame abbia inizio.
-• Puoi usare una calcolatrice, ma la sua memoria deve essere cancellata da dati e programmi, e non puoi usare funzioni di algebra simbolica, programmazione o grafica. Le calcolatrici non possono essere condivise.
-I telefoni cellulari o altri dispositivi elettronici non possono essere usati durante l'esame o finché i fogli dell’esame sono presenti. Non puoi usare libri o altre fonti esterne.
-• Quando l’esame inizia, il sorvegliante ti fornirà le domande della Parte A. Avrai 90 minuti per completare tre problemi. Ogni domanda vale 25 punti, ma non sono necessariamente di uguale difficoltà. Se termini tutti i problemi, puoi controllare il tuo lavoro, ma non devi guardare la Parte B durante questo tempo.
-• Dopo 90 minuti, il sorvegliante raccoglierà le domande e i fogli risposta della Parte A. Puoi poi fare una breve pausa.
-• Successivamente lavorerai sulla Parte B. Hai 90 minuti per completare tre problemi. Ogni domanda vale 25 punti. Non devi guardare la Parte A durante questo tempo. Quando l’esame termina, devi restituire tutti i fogli al sorvegliante, comprese le domande dell’esame.
-• Non discutere le domande di questo esame, o le loro soluzioni, fino al 4 aprile.
-La violazione di questa regola può comportare la squalifica.
-Di seguito trovi le istruzioni per scrivere le tue soluzioni.
-• Tutte le tue soluzioni devono essere scritte sui fogli di risposta ufficiali. Nulla al di fuori di questi fogli sarà valutato. Prima dell'inizio della prova, scrivi il tuo nome, il numero di studente AAPT e il numero del responsabile AAPT come indicato sui fogli di risposta.
+2024 USAPhO Parte A 5 Domanda A2 Stabilità stellare Una stella in equilibrio idrostatico ha forze gravitazionali verso l'interno bilanciate dai gradienti di pressione. Sebbene la materia all'interno di una stella non sia semplicemente un gas ideale, in molti casi la sua pressione $P$ e la sua densità $\rho$ sono legate semplicemente da $P = K\rho^\gamma$, con costanti $K$ e $\gamma$. In tutto questo problema, si assuma che la stella sia sfericamente simmetrica, che la sua massa sia conservata e che gli effetti relativistici possano essere trascurati.
+a. Un guscio sottile della stella, al raggio $r_0$, ha densità $\rho_0$ e spessore $\Delta r$, e subisce una forza verso l'interno
+Campo gravitazionale di intensità $g_0$. i. Qual è la differenza di pressione $\Delta P_0$ attraverso il guscio in equilibrio? ii. Si supponga che l'intera stella si espanda uniformemente di un fattore $1 + x$, cosicché il guscio abbia ora raggio $r = r_0(1 + x)$. In termini di $\Delta P_0$, $x$ e $\gamma$, qual è la nuova differenza di pressione attraverso di esso? iii. Considerando le forze che agiscono sul guscio, si scriva un'espressione per $d^2r/dt^2$ valida quando $x$ è piccolo, in termini di $g_0$, $\gamma$ e $x$. Per quali valori di $\gamma$ la stella sarà stabile? Successivamente, consideriamo alcuni modelli semplici di stelle, in cui $\gamma$ può
 
-• Per ogni problema sono disponibili diversi fogli di risposta. Se ti viene meno lo spazio per un problema, puoi utilizzare i fogli aggiuntivi che si trovano alla fine del pacco di fogli di risposta. Per garantire che questo lavoro venga corretto, devi indicare in fondo all'ultimo foglio di risposta per quel problema che stai utilizzando i fogli aggiuntivi.
-
-• Scrivi solo all'interno del riquadro di ciascun foglio di risposta. Per semplificare la correzione, ti consigliamo di disegnare un quadrato intorno alla tua risposta finale per ciascuna sottosezione. Organizza il tuo lavoro in modo lineare e spiega brevemente le tue ragioni, il che ti aiuterà a ottenere punteggio parziale. Puoi usare penna o matita, ma assicurati di scrivere in modo chiaro perché il tuo lavoro deve essere leggibile dopo la scansione.
-
-Copyright ©2024 American Association of Physics Teachers
-
-2024 USAPhO
-Istruzioni per lo studente
-3
-Costanti fondamentali
-$g = 9.8\ \text{N/kg}$
-$G = 6.67\times10^{-11}\ \text{N}\cdot\text{m}^2/\text{kg}^2$
-$k = 1/4\pi\epsilon_0 = 8.99\times10^9\ \text{N}\cdot\text{m}^2/\text{C}^2$
-$k_m = \mu_0/4\pi = 10^{-7}\ \text{T}\cdot\text{m/A}$
-$c = 3.00\times10^8\ \text{m/s}$
-$k_B = 1.38\times10^{-23}\ \text{J/K}$
-$N_A = 6.02\times10^{23}\ (\text{mol})^{-1}$
-$R = N_A k_B = 8.31\ \text{J/(mol}\cdot\text{K)}$
-$\sigma = 5.67\times10^{-8}\ \text{J/(s}\cdot\text{m}^2\cdot\text{K}^4)$
-$e = 1.602\times10^{-19}\ \text{C}$
-$1\ \text{eV} = 1.602\times10^{-19}\ \text{J}$
-$h = 6.63\times10^{-34}\ \text{J}\cdot\text{s} = 4.14\times10^{-15}\ \text{eV}\cdot\text{s}$
-$m_e = 9.109\times10^{-31}\ \text{kg} = 0.511\ \text{MeV/c}^2$
-Approssimazioni utili
-$(1 + x)^n \approx 1 + nx + n(n-1)x^2/2$ per $|nx| \ll 1$
-$e^x \approx 1 + x + x^2/2 + x^3/6$ per $|x| \ll 1$
-$\sin\theta \approx \theta - \theta^3/6$ per $|\theta| \ll 1$
-$\cos\theta \approx 1 - \theta^2/2$ per $|\theta| \ll 1$
-Puoi usare questo foglio per entrambe le parti dell'esame.
-
-Fine delle istruzioni per lo studente
-NON APRIRE QUESTA PROVA FINCHÉ NON TI VIENE DETTO DI INIZIARE
-Copyright ©2024 American Association of Physics Teachers
-
-2024 USAPhO
-Parte A
-4
-Parte A
-Quesito A1
-Ping Pong
-
-Un filo sottile di resistenza trascurabile e lunghezza totale $D$ è avvolto per formare un solenoide cilindrico sottile di lunghezza $\ell \ll D$. Una sfera conduttrice di raggio $R \ll \ell$ è fissata a ciascuna estremità del solenoide.
-
-All'inizio non scorre corrente nel filo, e le sfere possiedono cariche $Q$ e $-Q$. Fornisci tutte le tue risposte in termini di $R$, $\ell$, $D$ e della velocità della luce $c = 1/\sqrt{\mu_0\epsilon_0}$.
-
-a. Supponi che questo sistema possa essere modellato come un circuito LC. Qual è la frequenza angolare delle sue oscillazioni?
-
-Questo sistema perde energia perché irradia radiazione elettromagnetica. Considera un dipolo elettrico formato da cariche $\pm q_0\cos(\omega t)$ separate da una distanza $d$, il cui momento di dipolo oscilla con ampiezza $p_0 = q_0 d$. Se $d$ è molto più piccolo della lunghezza d'onda $\lambda$ della radiazione emessa, si può dimostrare che la potenza irradiata è approssimativamente (cioè fino a un fattore dimensionale dell'ordine di uno)
-$$P \sim \frac{\omega^4 p_0^2}{\epsilon_0 c^3}.$$
-
-Per il resto del problema, le tue risposte devono essere stime approssimate della stessa precisione.
-
-- **B.** Per questo sistema, la formula precedente vale se $D \gg D_0$. Fornisci una stima approssimata di $D_0$.
-
-- **C.** Supponendo che $D \gg D_0$, stima il numero di oscillazioni che si verificano prima che sia persa metà dell'energia.
-
-Copyright ©2024 American Association of Physics Teachers
-
-2024 USAPhO
-Parte A
-5
-Quesito A2
-Stabilità stellare
-
-Una stella in equilibrio idrostatico ha forze gravitazionali rivolte verso il centro bilanciate dai gradienti di pressione.
-Anche se il materiale all'interno di una stella non è semplicemente un gas ideale, in molti casi la sua pressione $P$ e densità $\rho$ sono semplicemente legate da $P = K\rho^\gamma$ per costanti $K$ e $\gamma$. In tutta questa prova, si assuma che la stella sia sfericamente simmetrica, che la sua massa sia conservata e che gli effetti relativistici possano essere trascurati.
-
-a. Una sottile fetta della stella a raggio $r_0$ ha densità $\rho_0$ e spessore $\Delta r$, ed è soggetta a un campo gravitazionale rivolto verso il centro di intensità $g_0$.
-i. Qual è la differenza di pressione $\Delta P_0$ attraverso la fetta in equilibrio?
-ii. Supponiamo che l'intera stella si espanda uniformemente di un fattore $1 + x$, così che la fetta abbia ora raggio $r = r_0(1 + x)$. In termini di $\Delta P_0$, $x$ e $\gamma$, qual è la nuova differenza di pressione attraverso essa?
-iii. Considerando le forze agenti sulla fetta, scrivere un'espressione per $d^2r/dt^2$ valida quando $x$ è piccolo, in termini di $g_0$, $\gamma$ e $x$. Per quali valori di $\gamma$ la stella sarà stabile?
-
-In seguito, consideriamo alcuni semplici modelli di stelle, dove $\gamma$ può
+**Topic:** [[Circuits]], [[Astrophysics]], [[Order-of-Magnitude Estimation]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Solenoid (object)|Solenoid]], [[Conducting Sphere (object)|Conducting Sphere]], [[Wire (object)|Wire]], [[Star (object)|Star]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1aKdigoR5e6anD4loVMuRRe9J6ndlG-3K/view)

@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2009 — Teorica — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/rotational-dynamics,argomento/meccanica,difficolta/5,multidisciplina/mono,object/cylinder"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2009 — Teorica — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/rotational-dynamics,argomento/meccanica,difficolta/5,multidisciplina/mono,object/cylinder,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -49,27 +49,27 @@ A thin-walled cylinder of mass $M$ and rough inner surface of radius $R$ can rot
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Cilindri a rotoli**
+**Cilindri rotolanti**
 
-Un cilindro a pareti sottili di massa $M$ e superficie interna ruvida di raggio $R$ può ruotare intorno al suo asse centrale orizzontale fisso OZ. L'asse Z è perpendicolare verso e fuori la pagina. Un altro cilindro solido più piccolo, uniforme, di massa $m$ e di raggio $r$ ruota senza scivolare (ad eccezione della domanda 1.8) sulla superficie interna di $M$ intorno al suo asse centrale, parallelo all'OZ.
+Un cilindro a pareti sottili, di massa $M$ e con superficie interna ruvida, di raggio $R$, può ruotare attorno al proprio asse centrale orizzontale fisso OZ. L'asse Z è perpendicolare al piano del foglio ed esce dal foglio. Un altro cilindro solido uniforme più piccolo, di massa $m$ e raggio $r$, rotola senza strisciare (tranne che per la domanda 1.8) sulla superficie interna di $M$ attorno al proprio asse centrale, che è parallelo a OZ.
 
 ![[APhO_2009_theory_Q1_p1_f1.png]]
 
-**1.1)** La rotazione di $M$ deve essere avviata dal riposo all'istante $t = 0$ quando $m$ si riposa al punto più basso. In un secondo momento $t$ la posizione angolare del centro di massa di $m$ è $\theta$ e a quel punto $M$ ha attraversato un angolo $\varphi$ radiani. Quanti radiani (denominati $\psi$) avrebbero massa $m$ girata intorno al suo asse centrale rispetto a una linea fissa (ad esempio, l'asse Y negativo)? Rispondi in termini di $\theta$, $\varphi$, $R$ e $r$. *(0,8 punti) *
+**1.1)** La rotazione di $M$ deve essere avviata da fermo all'istante $t = 0$, quando $m$ è in riposo nel punto più basso. A un tempo successivo $t$, la posizione angolare del centro di massa di $m$ è $\theta$ e, a quel punto, $M$ ha ruotato di un angolo di $\varphi$ radianti. Di quanti radianti (indicati con $\psi$) sarebbe ruotato, rispetto a una linea fissa (ad esempio l'asse Y negativo), il corpo di massa $m$ attorno al proprio asse centrale? Esprimi la risposta in termini di $\theta$, $\varphi$, $R$ e $r$. *(0,8 punti)*
 
-**1.2)** Qual è l'accelerazione angolare di $m$, $\dfrac{d^2}{dt^2}\psi$, intorno al suo asse attraverso il suo centro di massa? Rispondi in termini di $R$, $r$ e derivati di $\theta$ e $\varphi$. *(0,2 punti) *
+**1.2)** Qual è l'accelerazione angolare di $m$, $\dfrac{d^2}{dt^2}\psi$ rispetto al proprio asse passante per il centro di massa? Esprimi la risposta in termini di $R$, $r$ e delle derivate di $\theta$ e $\varphi$. *(0,2 punti)*
 
-**1.3)** Derivare un'equazione per l'accelerazione angolare del centro di massa di $m$, $\dfrac{d^2}{dt^2}\theta$, in termini di $m$, $g$, $R$, $r$, $\dfrac{d^2}{dt^2}\varphi$, e del momento di inerzia $I_{CM}$ di $m$ attorno al suo asse centrale. *(1,8 punti) *
+**1.3)** Deriva un'equazione per l'accelerazione angolare del centro di massa di $m$, $\dfrac{d^2}{dt^2}\theta$, in funzione di $m$, $g$, $R$, $r$, $\dfrac{d^2}{dt^2}\varphi$ e del momento d'inerzia $I_{CM}$ di $m$ rispetto al proprio asse centrale. *(1,8 punti)*
 
-**1.4)** Qual è il periodo di piccola oscillazione di ampiezza di $m$ quando $M$ è costretto a girare a velocità angolare costante? Rispondi solo in termini di $R$, $r$ e $g$. *(1,3 punto) *
+**1.4)** Qual è il periodo dell'oscillazione a piccola ampiezza di $m$ quando $M$ è vincolato a ruotare con velocità angolare costante? Fornisci la risposta solo in termini di $R$, $r$ e $g$. *(1,3 punti)*
 
-**1.5)** Qual è il valore di $\theta$ per la posizione di equilibrio di $m$ nella domanda 1.4? *(0,2 punti) *
+**1.5)** Qual è il valore di $\theta$ per la posizione di equilibrio di $m$ nella questione 1.4? *(0,2 punti)*
 
-**1.6)** Qual è la posizione di equilibrio di $m$ quando $M$ ruota con un'accelerazione angolare costante $\alpha$? Rispondi in termini di $R$, $g$ e $\alpha$. *(0,7 punti) *
+**1.6)** Qual è la posizione di equilibrio di $m$ quando $M$ ruota con un'accelerazione angolare costante $\alpha$? Esprimi la risposta in termini di $R$, $g$ e $\alpha$. *(0,7 punti)*
 
-**1.7)** Ora $M$ può girare (oscillare) liberamente, senza vincoli, intorno al suo asse centrale OZ mentre $m$ esegue un'oscillazione di piccola ampiezza per semplice rotolamento sulla superficie interna di $M$. Trova il periodo di questa oscillazione. *(2,5 punti) *
+**1.7)** Ora $M$ può ruotare (oscillare) liberamente, senza vincoli, attorno al proprio asse centrale OZ, mentre $m$ compie un'oscillazione di piccola ampiezza mediante rotolamento puro sulla superficie interna di $M$. Determinare il periodo di questa oscillazione. *(2,5 punti)*
 
-**1.8)** Considerare la situazione in cui $M$ ruota costantemente a velocità angolare $\Omega$ e $m$ ruota (rollando) intorno al suo centro di massa stazionario, nella posizione di equilibrio trovata nella domanda 1.5. Il $M$ viene quindi interromputo improvvisamente. Qual è il valore più basso di $\Omega$ tale che $m$ si arrotoli e raggiunga il punto più alto della superficie cilindrica di $M$? Si presume che il coefficiente di attrito tra $m$ e $M$ sia sufficientemente elevato da consentire alla $m$ di iniziare a rotolare senza scivolare poco dopo un breve scivolamento subito dopo l'arresto di $M$. *(2,5 punti) *
+**1.8)** Si consideri la situazione in cui $M$ ruota stabilmente con velocità angolare $\Omega$ e $m$ ruota (rotola) attorno al proprio centro di massa fisso, nella posizione di equilibrio trovata nella domanda 1.5. $M$ viene poi fermato bruscamente. Quale deve essere il valore minimo di $\Omega$ affinché $m$ rotoli verso l'alto e raggiunga il punto più alto della superficie cilindrica di $M$? Si assume che il coefficiente di attrito tra $m$ e $M$ sia sufficientemente elevato perché $m$ inizi a rotolare senza strisciare poco dopo una breve fase di slittamento, subito dopo che $M$ viene fermato. *(2,5 punti)*
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1tCLHcDOeCfkA8ChrrY80EesIuQe2NAVk/view)
 
@@ -80,7 +80,7 @@ Un cilindro a pareti sottili di massa $M$ e superficie interna ruvida di raggio 
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="APhO 2009 — Teorica — Quesito 2" data-tags="kg/prova,paese/Asia,comp/APhO,topic/electromagnetic-induction,argomento/elettromagnetismo,difficolta/5,multidisciplina/mono,object/disk,object/solenoid,object/inductor"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="APhO 2009 — Teorica — Quesito 2" data-tags="kg/prova,paese/Asia,comp/APhO,topic/electromagnetic-induction,argomento/elettromagnetismo,difficolta/5,multidisciplina/mono,object/disk,object/solenoid,object/inductor,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -114,23 +114,23 @@ A metallic disc of radius $a$ mounted on a slender axle is rotating with a const
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Un'auto-escitazione magnetica**
+**Una dinamo magnetica autoeccitata**
 
-Un disco metallico di raggio $a$ montato su un asse sottile ruota a velocità angolare costante $\omega$ all'interno di un lungo solenoide di inductanza $L$ le cui estremità sono collegate al disco rotante da due contatti di spazzola come mostrato. La resistenza totale di tutto il circuito è $R$. Un piccolo disturbo magnetico può avviare la crescita di una forza elettromotrice indotta attraverso i terminali P, Q.
+Un disco metallico di raggio $a$, montato su un albero snello, ruota con una velocità angolare costante $\omega$ all'interno di un lungo solenoide di induttanza $L$, le cui due estremità sono collegate al disco rotante tramite due contatti a spazzola, come mostrato. La resistenza totale dell'intero circuito è $R$. Una piccola perturbazione magnetica può dare inizio all'aumento di una forza elettromotrice indotta ai morsetti P, Q.
 
 ![[APhO_2009_theory_Q2_p1_f1.png]]
 
-**2.1)** Scrivi l'equazione differenziale per $i(t)$, la corrente attraverso il circuito. Esprimere la risposta in termini di $L$, $R$ e l'e.m.f. indotta. $(E)$ attraverso i terminali P e Q. *(1,0 punto) *
+**2.1)** Scrivi l'equazione differenziale per $i(t)$, la corrente che scorre nel circuito. Esprimi la risposta in funzione di $L$, $R$ e della forza elettromotrice indotta $(E)$ ai capi dei terminali P e Q. *(1,0 punto)*
 
-**2.2)** Qual è il valore della densità del flusso magnetico $(B)$ in termini di $i$, $N$, $A$ e della permeabilità dello spazio libero $\mu_0$? Ignorare il campo magnetico generato dal disco e dall'asse. *(1,5 punti) *
+**2.2)** Qual è il valore della densità di flusso magnetico $(B)$ in termini di $i$, $N$, $A$ e della permeabilità del vuoto $\mu_0$? Si trascuri il campo magnetico generato dal disco e dall'asse. *(1,5 punti)*
 
-**2.3)** Qual è l'espressione per l' e.m.f. indotta? $(E)$ in termini di $\mu_0$, $N$, $a$, $\ell$, $i$ e della velocità angolare $\omega$? *(2,0 punti) *
+**2.3)** Qual è l'espressione della f.e.m. indotta $(E)$ in funzione di $\mu_0$, $N$, $a$, $\ell$, $i$ e della velocità angolare $\omega$? *(2,0 punti)*
 
-**2.4)** Risolvere l'equazione in questione 2.1 per corrente in qualsiasi momento $t$ in termini di corrente iniziale $i(0)$ e altri parametri. *(1,5 punti) *
+**2.4)** Risolvi l'equazione della questione 2.1 per la corrente in qualsiasi istante $t$ in funzione della corrente iniziale $i(0)$ e di altri parametri. *(1,5 punti)*
 
-**2.5)** Qual è il valore minimo della velocità angolare che permetterà alla corrente di crescere? Rispondere in termini di $R$, $\mu_0$, $N$, $a$ e $\ell$. *(2,0 punti) *
+**2.5)** Qual è il valore minimo della velocità angolare che consentirà alla corrente di crescere? Esprimi le risposte in termini di $R$, $\mu_0$, $N$, $a$ e $\ell$. *(2,0 punti)*
 
-**2.6)** Per mantenere una certa velocità angolare costante $\omega$, qual deve essere il valore della coppia applicata all'asse all'istante $t$? *(2,0 punti) *
+**2.6)** Al fine di mantenere una certa velocità angolare costante $\omega$, quale deve essere il valore della coppia applicata all'albero nell'istante $t$? *(2,0 punti)*
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/16VoF8DjsZ7wCOoSWpgkU95itez5zBMrE/view)
 
@@ -141,7 +141,7 @@ Un disco metallico di raggio $a$ montato su un asse sottile ruota a velocità an
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="APhO 2009 — Teorica — Quesito 3" data-tags="kg/prova,paese/Asia,comp/APhO,topic/fluid-mechanics,argomento/fluidi,difficolta/5,multidisciplina/multi,object/droplet,object/gas"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="APhO 2009 — Teorica — Quesito 3" data-tags="kg/prova,paese/Asia,comp/APhO,topic/fluid-mechanics,argomento/fluidi,difficolta/5,multidisciplina/multi,object/droplet,object/gas,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -191,39 +191,39 @@ where $C$ is an arbitrary constant of integration. *(0.5 point)*
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il fenomeno del gelo di Leiden
+**Il fenomeno di Leidenfrost**
 
-Lo scopo è di stimare la durata di una goccia (emisferica) di liquido che si trova sopra uno strato di vapore molto sottile che isola termicamente la goccia dalla piastra molto calda sotto.
+Lo scopo è stimare la durata di vita di una goccia (emisferica) di un liquido che si trova sopra uno strato molto sottile di vapore, il quale isola termicamente la goccia dalla piastra sottostante, molto calda.
 
 ![[APhO_2009_theory_Q3_p1_f1.png]]
 
-Si presume che il flusso di vapore sotto la goccia sia razionalizzato e si comporti come un fluido newtoniano con un coefficiente di viscosità $\eta$ e di conduttività termica $K$. Il calore latente specifico della vaporizzazione del liquido è $\ell$. E per un fluido newtoniano abbiamo la tensione di taglio $\dfrac{F}{A} = \eta \times$ il tasso di taglio $\dfrac{dv}{dz}$ dove $v$ è la velocità di flusso e $z$ è la distanza perpendicolare alla direzione del flusso, e la direzione di $F$ è tangenziale alla superficie $A$.
+Si assumerà qui che il flusso di vapore sotto la goccia sia a linee di corrente e si comporti come un fluido newtoniano con coefficiente di viscosità $\eta$ e conducibilità termica $K$. Il calore latente specifico di vaporizzazione del liquido è $\ell$. E per un fluido newtoniano si ha la tensione di taglio $\dfrac{F}{A} = \eta \times$ e la velocità di taglio $\dfrac{dv}{dz}$, dove $v$ è la velocità del flusso e $z$ è la distanza perpendicolare alla direzione del flusso, e la direzione di $F$ è tangente alla superficie $A$.
 
 ![[APhO_2009_theory_Q3_p1_f2.png]]
 
-$v$ è la velocità del vapore nella direzione radial all'altezza $z$ sopra il piano medio. La pressione $P$ all'interno del vapore deve essere superiore verso il centro O. Ciò causerà l'uscita di vapore e la forza che sostiene la caduta contro la forza di gravità. Lo spessore dello strato di vapore sotto equilibrio termico e meccanico è $b$.
+$v$ è la velocità del vapore in direzione radiale all'altezza $z$ sopra il piano medio. La pressione $P$ all'interno del vapore deve essere maggiore verso il centro O. Ciò comporterà l'efflusso del vapore e una forza che trattiene la goccia contro la trazione di gravità. Lo spessore dello strato di vapore in condizioni di equilibrio termico e meccanico è $b$.
 
-Per un flusso di vapore newtoniano possiamo approssimare che
+Per un flusso newtoniano di vapore, possiamo approssimare che
 
 $$\eta \frac{d}{dz}v = z\,\frac{dP}{dr}$$
 
-**3.1)** Mostra che
+**3.1)** Dimostra che
 
 $$\eta\, v(z) = \frac{z^2}{2}\frac{dP}{dr} + C$$
 
-dove $C$ è una costante di integrazione arbitraria. *(0,5 punto) *
+dove $C$ è una costante di integrazione arbitraria. *(0,5 punti)*
 
-**3.2)** Si riferisce alla figura 2, trova il valore di $C$ in termini di $\eta$, $\dfrac{dP}{dr}$ e $b$ utilizzando la condizione di confine $v = 0$ per $z = \pm\dfrac{b}{2}$. *(0,5 punto) *
+**3.2)** Si faccia riferimento alla figura 2 e si determini il valore di $C$ in funzione di $\eta$, $\dfrac{dP}{dr}$ e $b$ utilizzando la condizione al contorno $v = 0$ per $z = \pm\dfrac{b}{2}$. *(0,5 punti)*
 
-**3.3)** Calcolare il volume di flusso di vapore attraverso la superficie cilindrica definita da $r$. (Signore: il cilindro ha un raggio $r$ e un'altezza $b$ sotto la goccia). *(1,0 punto) *
+**3.3)** Calcolare la portata volumetrica del vapore attraverso la superficie cilindrica definita da $r$. (Suggerimento: il cilindro ha raggio $r$ e altezza $b$ al di sotto della goccia). *(1,0 punto)*
 
-**3.4)** Supponendo che il tasso di produzione di vapori di densità $\rho_V$ sia dovuto al flusso di calore dalla superficie calda alla goccia, si trova l'espressione per la pressione $P(r)$. Per rappresentare la pressione atmosferica utilizzare $P_a$ e per la differenza di temperatura tra quella della superficie calda e quella della goccia utilizzare $\Delta T$. Supponiamo che il sistema abbia raggiunto lo stato di stabilità. *(2,0 punti) *
+**3.4)** Ipotizzando che la velocità di produzione di vapore di densità $\rho_V$ sia dovuta al flusso di calore dalla superficie calda alla goccia, determina l'espressione per la pressione $P(r)$. Usa $P_a$ per rappresentare la pressione atmosferica e $\Delta T$ per la differenza di temperatura tra la temperatura della superficie calda e quella della goccia. Ipotizza che il sistema abbia raggiunto lo stato stazionario. *(2,0 punti)*
 
-**3.5)** Calcolare il valore di $b$ equiparando il peso della caduta alla forza netta dovuta alla differenza di pressione tra il fondo e la parte superiore della caduta. La densità della goccia è $\rho_0$. *(2,0 punti) *
+**3.5)** Calcolare il valore di $b$ uguagliando il peso della goccia alla forza risultante dovuta alla differenza di pressione tra il fondo e la sommità della goccia. La densità della goccia è $\rho_0$. *(2,0 punti)*
 
-Ora, qual è il tasso totale di vaporizzazione? *(2,0 punti) *
+**3.6)** Ora, qual è il tasso totale di vaporizzazione? *(2,0 punti)*
 
-Se si suppone che la goccia mantenga una forma emisfera, quale è la durata della goccia? *(2,0 punti) *
+**3.7)** Supponendo che la goccia mantenga una forma semisferica, qual è la durata di vita della goccia? *(2,0 punti)*
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1_hj_-ebXh4jjcozPaWXA3i6ZE--v4YDq/view)
 

@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Romania 2019 — Quesito 1" data-tags="kg/prova,paese/Romania,comp/Romania,cluster/Meccanica,object/ball"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Romania 2019 — Quesito 1" data-tags="kg/prova,paese/Romania,comp/Romania,cluster/Meccanica,object/ball,topic/newtonian-mechanics,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -67,44 +67,18 @@ University, Ias,i
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 1. Una palla che ruota su un muro verticale a volte sembra avere un comportamento bizzarro.
-I giocatori di golf sono spesso frustrati dal movimento di una palla che solo rassa il buco. Per semplificare il
-L'analisi quantitativa, il modello proposto è costituito dalle seguenti ipotesi:
-• la palla da golf è considerata omogenea, con massa $m$ e raggio $r$;
-• il buco è perfettamente cilindrico, di raggio $R$ e profondità $h$, misurato rispetto al suolo;
-• la palla ruota senza scivolare prima di entrare nel buco e continua a farlo sulla parete del buco;
-• mentre la palla si muove all'interno del buco, rimane in contatto con il muro;
-• la palla entra nel buco in modo pascolare; la sua velocità iniziale è tangente alla parete del buco e alla sua grandezza
-is $v_0$.
-La figura raffigura la palla da qualche parte sulla parete del buco. Il spostamento azimuthal della palla è
-misurata con l'angolo $\phi$, la velocità angolare della palla attorno all'asse verticale di simmetria del
-il buco è $\Omega$ e i vettori unitari delle direzioni radial, azimuthal e verticale sono $\hat{r}$, $\hat{\phi}$ e $\hat{z}$, rispettivamente.
-In base a queste ipotesi, determinare:
-A. l'espressione della componente verticale della velocità angolare della palla, $\omega_z$, quando si ruota
-La forma di espressione della componente azimuthal della
-la forza di attrito tra il buco e la parete;
-(2.40 p)
+Problema 1. Una palla che rotola su una parete verticale a volte sembra mostrare un comportamento bizzarro. I giocatori di golf sono spesso frustrati dal movimento di una palla che sfiora appena la buca. Per semplificare l'analisi quantitativa, il modello proposto consiste nelle seguenti ipotesi: • la palla da golf è considerata omogenea, con massa $m$ e raggio $r$; • la buca è perfettamente cilindrica, con raggio $R$ e profondità $h$, misurata rispetto al suolo; • la palla rotola senza strisciare prima di entrare nella buca e continua a rotolare senza strisciare sulla parete della buca; • mentre la palla si muove all'interno della buca, rimane a contatto con la parete; • la palla entra nella buca sfiorandola; la sua velocità iniziale è tangente alla parete della buca e il suo modulo è $v_0$. La figura mostra la palla in un punto qualsiasi della parete della buca. Lo spostamento azimutale della palla è misurato dall'angolo $\phi$, la velocità angolare della palla attorno all'asse di simmetria verticale della buca è $\Omega$, e i versori delle direzioni radiale, azimutale e verticale sono rispettivamente $\hat{r}$, $\hat{\phi}$, $\hat{z}$. In base a queste ipotesi, determinare:
+A. l'espressione della componente verticale della velocità angolare della palla, $\omega_z$, quando rotola
+senza scivolare sulla parete del foro, nonché l'espressione della componente azimutale della forza di attrito tra il foro e la parete; (2.40 p)
 
-B. l'espressione di $\Omega$, la velocità angolare della palla intorno all'asse verticale di simmetria del
-buco;
-(0.40 p)
-C. l'espressione della forza di reazione normale con cui la parete del foro agisce sulla palla, durante
-il suo movimento rotondo sulla parete;
-(0.40 p)
-D. la posizione verticale $z(t)$ della palla in funzione del tempo dopo che essa entra nel buco;
+B. l'espressione di $\Omega$, la velocità angolare della palla attorno all'asse verticale di simmetria del
+foro; (0,40 p)
+C. l'espressione della forza di reazione normale con cui la parete del foro agisce sulla sfera, durante
+il suo moto rotatorio sulla parete; (0,40 p)
+D. la posizione verticale $z(t)$ della palla in funzione del tempo, dopo che è entrata nella buca;
 (4.60 p)
-E. l'espressione che dà il valore minimo di $v_0$ in modo tale che la palla esci immediatamente dal buco;
-(1.00 p)
-F. la condizione matematica che $\mu$ (il coefficiente di attrito tra la palla e il buco) ha
-per soddisfare, in modo che la palla non scivoli mai.
-(1.20 p)
-Il valore dell'accelerazione gravitazionale, $g$, è noto.
-Nota:
-1. La derivata del prodotto di due funzioni, $f(x)$ e $g(x)$, è $\dfrac{d}{dx}(fg) = \dfrac{df}{dx}g + f\dfrac{dg}{dx}$;
-2. Le derivate temporali dei vettori unitari raffigurati nella figura sono $\dfrac{d\hat{r}}{dt} = \Omega\hat{\phi}$, $\dfrac{d\hat{\phi}}{dt} = -\Omega\hat{r}$ e
-$\dfrac{d\hat{z}}{dt} = \vec{0}$.
-Proposto da conf. - Univ. dr. Sebastian POPESCU, Facoltà di Fisica, Alexandru Ioan Cuza
-Università, Ias, i
+E. l'espressione che fornisce il valore minimo di $v_0$ tale che la palla esca immediatamente dalla buca;
+(1,00 p) F. la condizione matematica che $\mu$ (il coefficiente di attrito tra la sfera e il foro) deve soddisfare, in modo che la sfera non scivoli mai. (1,20 p) Il valore dell'accelerazione di gravità, $g$, è noto. Note: 1. La derivata del prodotto di due funzioni, $f(x)$ e $g(x)$, è $\dfrac{d}{dx}(fg) = \dfrac{df}{dx}g + f\dfrac{dg}{dx}$; 2. Le derivate temporali dei versori rappresentati nella figura sono $\dfrac{d\hat{r}}{dt} = \Omega\hat{\phi}$, $\dfrac{d\hat{\phi}}{dt} = -\Omega\hat{r}$ e $\dfrac{d\hat{z}}{dt} = \vec{0}$. Proposto dal prof. universitario dott. Sebastian POPESCU, Facoltà di Fisica, Università "Alexandru Ioan Cuza", Iași
 
 **Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -114,7 +88,7 @@ Università, Ias, i
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Romania 2019 — Quesito 2" data-tags="kg/prova,paese/Romania,comp/Romania,cluster/Meccanica,object/heat-engine"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Romania 2019 — Quesito 2" data-tags="kg/prova,paese/Romania,comp/Romania,cluster/Meccanica,object/heat-engine,topic/thermodynamics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -144,20 +118,17 @@ Faculty of Physics, West University of Timis,oara
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 2. Un motore termico ideale ha due fonti di capacità termico finita $C = 500$ J/K, con iniziale
-Temperature $T_H = 625$ K e $T_C = 289$ K. La potenza del motore diminuisce esponenzialmente nel tempo
-secondo la legge $P = P_0 e^{-k\tau}$, dove $P_0 = 960$ W è la potenza iniziale e $\tau$ è il tempo trascorso.
-A. Calcolare le temperature delle due fonti, quando il motore cessa di funzionare.
+Problema 2. Una macchina termica ideale ha due sorgenti di capacità termica finita $C = 500$ J/K, con temperature iniziali $T_H = 625$ K e $T_C = 289$ K. La potenza della macchina diminuisce esponenzialmente nel tempo secondo la legge $P = P_0 e^{-k\tau}$, dove $P_0 = 960$ W è la potenza iniziale e $\tau$ è il tempo trascorso.
+A. Calcolare le temperature delle due sorgenti quando il motore cessa di funzionare.
 (2.5 p)
-B. Calcolare il lavoro totale svolto dal motore.
+B. Calcola il lavoro totale compiuto dal motore.
 (1.5 p)
-C. Calcolare il tempo necessario per ridurre la potenza del motore alla metà.
+C. Calcolare il tempo necessario affinché la potenza del motore si riduca della metà.
 (2.5 p)
-D. Calcolare il tempo necessario per ridurre di metà l'efficienza del motore.
+D. Calcolare il tempo necessario affinché l'efficienza del motore si riduca della metà.
 (2 p)
-E. Calcolare il tempo necessario per ridurre di metà la differenza di temperatura tra le fonti. (1.5 p)
-Proposto da Assist. Cerco. dr. Gabriel PASCU e lezione. - Univ. dr. Adrian NECULAE,
-Facoltà di Fisica, Università Occidentale di Timis, Oara
+E. Calcolare il tempo necessario affinché la differenza di temperatura tra le sorgenti si riduca della metà. (1,5 p)
+Proposto da asist. cerc. dr. Gabriel PASCU e lect. univ. dr. Adrian NECULAE, Facoltà di Fisica, Università Occidentale di Timișoara
 
 **Topic:** [[Thermodynamics]], [[Conservation of Energy]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[Differential Equations (metodo)|Differential Equations]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -167,7 +138,7 @@ Facoltà di Fisica, Università Occidentale di Timis, Oara
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Romania 2019 — Quesito 3" data-tags="kg/prova,paese/Romania,comp/Romania,cluster/Meccanica,object/coil,object/battery"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Romania 2019 — Quesito 3" data-tags="kg/prova,paese/Romania,comp/Romania,cluster/Meccanica,object/coil,object/battery,topic/electromagnetic-induction,topic/magnetism,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -192,11 +163,17 @@ without friction. Under certain circumstances, the ring suddenly jumps, more or 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 3. Un esperimento analizzato approfonditamente negli ultimi due decenni è noto nella comunità scientifica col nome di "anello che salta", presentato per la prima volta nel 1887. L'analisi di questo esperimento ha portato all'emergere di dozzine di video dimostrativi, nonché di alcuni articoli scientifici. Il schema base dell'esperimento richiede la presenza di una bobina con nucleo di ferro (più lunga della bobina stessa), collegata a una sorgente di tensione e posizionata in modo che il suo asse di simmetria sia verticale. La bobina è costituita da spire circolari, e il nucleo di ferro ha una sezione trasversale circolare con diametro esterno $D$. Un anello conduttore, non magnetico, di diametro interno $D$, diametro esterno $D + 2x$, spessore $H$ e densità $\rho$ viene posto sopra la bobina, in modo da essere concentrico con essa e col suo nucleo di ferro. L'anello può muoversi verticalmente senza attrito. In certe condizioni, l'anello salta improvvisamente, più o meno.
+Problema 3. Un esperimento analizzato approfonditamente negli ultimi due decenni è noto nella comunità scientifica con il nome di "anello saltante", presentato per la prima volta nel 1887. L'analisi di questo esperimento ha portato alla comparsa di decine di clip dimostrative, nonché di alcuni articoli scientifici. Lo schema di base dell'esperimento richiede la presenza di una bobina con un nucleo di ferro (più lungo della bobina stessa), collegata a una sorgente di tensione e posizionata in modo che il suo asse di simmetria sia verticale. La bobina ha spire circolari, e il nucleo di ferro ha una sezione trasversale circolare con diametro esterno $D$. Un anello conduttore e non magnetico, con diametro interno $D$, diametro esterno $D + 2x$, spessore $H$ e densità $\rho$, viene collocato sopra la bobina in modo che sia concentrico con la bobina e con il suo nucleo di ferro. L'anello può muoversi verticalmente senza attrito. In certe circostanze, l'anello salta all'improvviso, più o meno.
+
+**Topic:** [[Electromagnetic Induction]], [[Magnetism]], [[Newtonian Mechanics]]
+**Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Lenz's Law (metodo)|Lenz's Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Coil (object)|Coil]], [[Battery (object)|Battery]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1nIWHT3-h-leYcU0Oc6fq4s0-Ijm0F7Em/view)
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Romania 2019 — Quesito 4" data-tags="kg/prova,paese/Romania,comp/Romania,cluster/Meccanica,object/coil,object/switch,object/battery"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Romania 2019 — Quesito 4" data-tags="kg/prova,paese/Romania,comp/Romania,cluster/Meccanica,object/coil,object/switch,object/battery,topic/electromagnetic-induction,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -237,7 +214,7 @@ C. Cosa succede se l'anello ha un piccolo gap, come è raffigurato nella seconda
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Romania 2019 — Quesito 5" data-tags="kg/prova,paese/Romania,comp/Romania,cluster/Meccanica,object/coil"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Romania 2019 — Quesito 5" data-tags="kg/prova,paese/Romania,comp/Romania,cluster/Meccanica,object/coil,topic/electromagnetic-induction,topic/magnetism,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -266,19 +243,12 @@ ring, calculate the forces that act upon it, as well as the average forces over 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Compito 2 (3.5 p):
-Considerando che la bobina è ora collegata a una fonte di tensione AC di frequenza angolare $\omega$ analizzare
-la differenza nel comportamento dell'anello dopo la chiusura del cambio, nelle due situazioni seguenti:
-D. Il nucleo di ferro fa sì che il campo magnetico prodotto dalla bobina sia perfettamente verticale sopra la bobina
-(fino a poco al di sotto dell'altezza massima del nucleo di ferro);
-(0.5 p)
+Compito 2 (3,5 p): Considerando che la bobina è ora collegata a una sorgente di tensione alternata con frequenza angolare $\omega$, analizzare la differenza nel comportamento dell'anello dopo la chiusura dell'interruttore, nelle due seguenti situazioni:
+D. Il nucleo di ferro fa sì che il campo magnetico prodotto dalla bobina sia perfettamente verticale sopra la bobina.
+(fino a poco sotto l'altezza massima del nucleo di ferro); (0,5 p)
 
-E. La condizione indicata a (D) non è soddisfatta (cioè il campo magnetico ha una componente orizzontale)
-- E' un'altra cosa.
-(3.0 p)
-Nota: quando si risolve il compito 2, è necessario tenere conto dei seguenti casi  l'anello è (1) puramente
-resistente (2) ha un'induttanza $L$. Per motivare ciò che pensi che succederà con il
-ring, calcola le forze che agiscono su di esso, nonché le forze medie per un periodo (della fonte di CA).
+E. La condizione indicata in (D) non è soddisfatta (vale a dire che il campo magnetico ha una componente orizzontale
+ecc.). (3,0 p) Nota: quando risolvi il Compito 2, devi tenere conto dei seguenti casi: l'anello è (1) puramente resistivo (2) ha un'induttanza $L$. Per motivare ciò che, a tuo avviso, accadrà all'anello, calcola le forze che agiscono su di esso, nonché le forze medie su un periodo (della sorgente di corrente alternata).
 
 **Topic:** [[Electromagnetic Induction]], [[Magnetism]], [[Oscillations & Waves]]
 **Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Physical Modeling (metodo)|Physical Modeling]], [[Superposition Principle (metodo)|Superposition Principle]]
@@ -288,7 +258,7 @@ ring, calcola le forze che agiscono su di esso, nonché le forze medie per un pe
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Romania 2019 — Quesito 6" data-tags="kg/prova,paese/Romania,comp/Romania,cluster/Meccanica,object/coil"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Romania 2019 — Quesito 6" data-tags="kg/prova,paese/Romania,comp/Romania,cluster/Meccanica,object/coil,topic/electromagnetic-induction,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -317,19 +287,7 @@ Cluj-Napoca
 
 <div class="qlang-split" data-lang="it"></div>
 
-Compito 3 (3.0 p):
-F. Che cosa differirebbe dal comportamento dell'anello, se fosse stato tenuto in azoto liquido prima di
-eseguire l'esperimento?
-(1.0 p)
-G. In base alle circostanze descritte al punto E, si può osservare che se il nucleo di ferro è sufficientemente
-L'anello si trova in posizione di equilibrio a una certa distanza sopra la bobina (che
-è accoppiato alla fonte di CA). Trova la forma della relazione tra l'inductanza dell'anello
-e lo spessore, se la posizione di equilibrio non dipende dal valore di $H$ (presumendo che il valore di equilibrio sia
-il materiale dell'anello è un buon conduttore elettrico).
-(2.0 p)
-Nota: Durante tutto il problema, la resistenza all'aria è trascurabile quando si analizza il movimento dell'anello.
-Proposto da lect. - Univ. dr. Mihai VASILESCU, Facoltà di Fisica, Babes, Bolyai University,
-Cluj-Napoca
+Compito 3 (3,0 p): F. Cosa cambierebbe nel comportamento dell'anello se esso venisse tenuto in azoto liquido prima di eseguire l'esperimento? (1,0 p) G. Nelle circostanze descritte in (E), si può osservare che, se il nucleo di ferro è sufficientemente lungo, esiste una posizione di equilibrio dell'anello a una certa distanza al di sopra della bobina (collegata alla sorgente di corrente alternata). Determina la forma della relazione tra l'induttanza dell'anello e il suo spessore, qualora la posizione di equilibrio non dipenda dal valore di $H$ (supponendo che il materiale dell'anello sia un conduttore elettrico molto buono). (2,0 p) Nota: nell'ambito dell'intero problema, la resistenza dell'aria è trascurabile nell'analisi del moto dell'anello. Proposto dal docente universitario dott. Mihai VASILESCU, Facoltà di Fisica, Università "Babeș-Bolyai", Cluj-Napoca
 
 **Topic:** [[Electromagnetic Induction]], [[Magnetism]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Differential Equations (metodo)|Differential Equations]]
@@ -339,7 +297,7 @@ Cluj-Napoca
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Romania 2019 — Quesito 7" data-tags="kg/prova,paese/Romania,comp/Romania,cluster/Meccanica,object/magnet,object/magnetic-dipole,object/wire,object/coil"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="Romania 2019 — Quesito 7" data-tags="kg/prova,paese/Romania,comp/Romania,cluster/Meccanica,object/magnet,object/magnetic-dipole,object/wire,object/coil,topic/magnetism,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -384,35 +342,7 @@ $A$, $\phi$ can be determined from initial conditions.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 4. Il campo magnetico appare vicino alle cariche in movimento. In un punto nello spazio, un campo magnetico esercita un
-forza su una carica in movimento situata in quel punto.
-Un segmento infinitesimalmente piccolo di un conduttore (una corrente $I$ fluisce attraverso di esso), di lunghezza $dl$, produce
- in un punto $P$ situato a una distanza $\vec{r}$ da esso  un campo magnetico di forza (dato dal Biot-Savart
-Legge) $\vec{dB} = \dfrac{\mu_0 I\, \vec{dl}\times\vec{r}}{4\pi r^3}$; nel piano che passa attraverso il punto $P$ e è perpendicolare alla direzione della
-con conduttore $\vec{dl}$, le linee del campo magnetico sono circolari.
-Il campo magnetico non ha fonti; le linee di campo sono chiuse. Per i magneti permanenti  oggetti con
-proprietà magnetiche  esiste un punto attraverso il quale le linee di campo (che sono linee chiuse) usciranno dall'oggetto,
-chiamato polo nord, e un punto attraverso il quale le linee di campo entrano nell'oggetto, chiamato polo sud. Permanente
-i magneti vengono trattati - a causa della loro descrizione dei poli  come strutture dipoliche. Per analogia con l'elettrico
-dipolo, un momento di dipolo magnetico può essere definito.
-Il campo magnetico non ha fonti; le linee di campo sono chiuse. Per i magneti permanenti  oggetti con
-proprietà magnetiche  esiste un punto attraverso il quale le linee di campo (che sono linee chiuse) usciranno dall'oggetto,
-chiamato polo nord, e un punto attraverso il quale le linee di campo entrano nell'oggetto, chiamato polo sud. Permanente
-i magneti vengono trattati - a causa della loro descrizione dei poli  come strutture dipoliche. Per analogia con l'elettrico
-dipolo, un momento di dipolo magnetico può essere definito.
-Il campo magnetico generato da un magnete permanente e cilindrico è equivalente  a distanze molto grandi  al campo magnetico prodotto da un ciclo circolare attraverso il quale scorre una corrente costante. Il
-il ciclo è caratterizzato dal suo momento di dipolo magnetico $\vec{p}_m$. La grandezza di questo vettore è definita come
-il prodotto tra l'intensità $I$ della corrente che scorre attraverso il circuito e la sua superficie $S$:
-$p_m = I \cdot S$.
-Una forza $\vec{dF} = I \cdot \vec{dl}\times\vec{B}$ agisce su un segmento infinitesimale $\vec{dl}$ di un filo conduttore, attraverso il quale
-un flusso di corrente $I$, e che si trova in un punto in cui esiste un campo magnetico di forza $\vec{B}$. Il
-il cambiamento della posizione di un ciclo circolare in un campo magnetico uniforme $\vec{B}$ richiede un certo lavoro meccanico,
-che rappresenta il cambiamento della sua energia potenziale. L'energia potenziale $U$ associata ad un oggetto di
-il momento di dipole $\vec{p}_m$ ha l'espressione $U = -\vec{p}_m \cdot \vec{B}$.
-Se lo riteni necessario, puoi considerare che l'equazione di movimento per oscillazioni umide,
-$\ddot{x} + 2 \cdot \beta \cdot \dot{x} + \omega_0^2 \cdot x = 0$, ha la soluzione $x(t) = A \cdot \exp(-t/\tau) \cdot \cos(\omega \cdot t + \phi)$, dove $\omega = \sqrt{\omega_0^2 - \beta^2}$
-è la frequenza angolare delle oscillazioni umedezzate e $\tau = 1/\beta$ è il tempo di umedezione. I parametri
-$A$, $\phi$ possono essere determinati dalle condizioni iniziali.
+Problema 4. Il campo magnetico compare vicino alle cariche in movimento. In un punto dello spazio, un campo magnetico esercita una forza su una carica in movimento situata in quel punto. Un tratto infinitesimale di un conduttore (attraverso il quale scorre una corrente $I$), di lunghezza $dl$, genera – in un punto $P$ situato a una distanza $\vec{r}$ da esso – un campo magnetico di intensità (data dalla legge di Biot-Savart) $\vec{dB} = \dfrac{\mu_0 I\, \vec{dl}\times\vec{r}}{4\pi r^3}$; nel piano che passa per il punto $P$ ed è perpendicolare alla direzione del conduttore $\vec{dl}$, le linee di campo magnetico sono circolari. Il campo magnetico non ha sorgenti; le linee di campo sono chiuse. Per i magneti permanenti – oggetti dotati di proprietà magnetiche – esiste un punto attraverso il quale le linee di campo (che sono linee chiuse) escono dall'oggetto, detto polo nord, e un punto attraverso il quale le linee di campo entrano nell'oggetto, detto polo sud. I magneti permanenti vengono trattati – in virtù della loro descrizione in termini di poli – come strutture dipolari. Per analogia con il dipolo elettrico, si può definire un momento di dipolo magnetico. Il campo magnetico non ha sorgenti; le linee di campo sono chiuse. Per i magneti permanenti – oggetti dotati di proprietà magnetiche – esiste un punto attraverso il quale le linee di campo (che sono linee chiuse) escono dall'oggetto, detto polo nord, e un punto attraverso il quale le linee di campo entrano nell'oggetto, detto polo sud. I magneti permanenti vengono trattati – in virtù della loro descrizione in termini di poli – come strutture dipolari. Per analogia con il dipolo elettrico, si può definire un momento di dipolo magnetico. Il campo magnetico generato da un magnete permanente cilindrico è equivalente – a distanze molto grandi – al campo magnetico prodotto da una spira circolare attraversata da una corrente costante. La spira è caratterizzata dal suo momento di dipolo magnetico $\vec{p}_m$. Il modulo di questo vettore è definito come il prodotto tra l'intensità $I$ della corrente che scorre nella spira e la sua area di superficie $S$: $p_m = I \cdot S$. Una forza $\vec{dF} = I \cdot \vec{dl}\times\vec{B}$ agisce su un tratto infinitesimale $\vec{dl}$ di un filo conduttore, attraverso il quale scorre una corrente $I$ e che è situato in un punto in cui esiste un campo magnetico di intensità $\vec{B}$. La variazione di posizione di una spira circolare in un campo magnetico uniforme $\vec{B}$ richiede un certo lavoro meccanico, il quale rappresenta la variazione della sua energia potenziale. L'energia potenziale $U$ associata a un oggetto di momento di dipolo $\vec{p}_m$ ha l'espressione $U = -\vec{p}_m \cdot \vec{B}$. Se lo ritieni necessario, puoi considerare che l'equazione del moto per le oscillazioni smorzate, $\ddot{x} + 2 \cdot \beta \cdot \dot{x} + \omega_0^2 \cdot x = 0$, abbia la soluzione $x(t) = A \cdot \exp(-t/\tau) \cdot \cos(\omega \cdot t + \phi)$, dove $\omega = \sqrt{\omega_0^2 - \beta^2}$ è la frequenza angolare delle oscillazioni smorzate e $\tau = 1/\beta$ è il tempo di smorzamento. I parametri $A$, $\phi$ possono essere determinati a partire dalle condizioni iniziali.
 
 **Topic:** [[Magnetism]], [[Oscillations & Waves]]
 **Metodi:** [[Biot-Savart Law (metodo)|Biot-Savart Law]], [[Superposition Principle (metodo)|Superposition Principle]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
@@ -422,7 +352,7 @@ $A$, $\phi$ possono essere determinati dalle condizioni iniziali.
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="Romania 2019 — Quesito 8" data-tags="kg/prova,paese/Romania,comp/Romania,cluster/Meccanica,object/magnetic-dipole,object/coil"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="Romania 2019 — Quesito 8" data-tags="kg/prova,paese/Romania,comp/Romania,cluster/Meccanica,object/magnetic-dipole,object/coil,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -457,25 +387,7 @@ and determine the value of the constant $c$.
 
 <div class="qlang-split" data-lang="it"></div>
 
-- La prima operazione:
-Per la Tarea 1, si consideri un dipolo magnetico costituito da un ciclo di corrente circolare. Il momento magnetico
-di questo dipolo ha una resistenza $p_m$. L'asse del dipolo è perpendicolare al piano del loop e
-passa proprio attraverso il suo centro. Poiché i campi magnetici non hanno fonti, il numero di linee di campo che
-attraversare qualsiasi superficie tridimensionale chiusa è nulla.
-1.A. Prove che la forza del campo magnetico creata dal dipolo in un punto $A$, situato sul
-L'asse del dipolo a grande distanza dal suo centro ha l'espressione
-$$B_z = \frac{a\, p_m}{z^\alpha} \quad (1)$$
-dove $z$ rappresenta la coordinata del punto $A$, misurata lungo l'asse del dipolo, rispetto
-al suo centro. Riduzione dei valori di $a$ e $\alpha$, che figurano nell'espressione della relazione (1).
-Supponiamo che il dipolo magnetico sia posto in vuoto $(\mu_0 = 4\pi \cdot 10^{-7}\ \text{H m}^{-1})$.
-(2.0 p)
-1.B. In seguito, si considera che il dipolo magnetico di cui sopra è posizionato in un campo magnetico con
-simmetria, ma che è inomogenea, la cui forza lungo l'asse $Oz$ è $B_z(z)$. Se l'asse
-di questo dipolo coincide con l'asse di simmetria del campo magnetico, dimostrando che l'espressione di
-la forza che il campo magnetico esercita sul dipolo è
-$$F_z = c \cdot p_m \cdot (dB_z(z)/dz) \quad (2)$$
-e determinare il valore della costante $c$.
-(1.5 p)
+Compito 1: Per il Compito 1, si consideri un dipolo magnetico costituito da una spira circolare percorsa da corrente. Il momento magnetico di questo dipolo ha intensità $p_m$. L'asse del dipolo è perpendicolare al piano della spira e passa esattamente per il suo centro. Poiché i campi magnetici non hanno sorgenti, il numero di linee di campo che attraversano qualsiasi superficie chiusa tridimensionale è nullo. 1.A. Dimostrare che l'intensità del campo magnetico creato dal dipolo in un punto $A$, situato sull'asse del dipolo a grande distanza dal suo centro, ha l'espressione $$B_z = \frac{a\, p_m}{z^\alpha} \quad (1)$$, dove $z$ rappresenta la coordinata del punto $A$, misurata lungo l'asse del dipolo rispetto al suo centro. Dedurre i valori di $a$ e $\alpha$, che compaiono nell'espressione ricavata dalla relazione (1). Si assuma che il dipolo magnetico sia collocato nel vuoto $(\mu_0 = 4\pi \cdot 10^{-7}\ \text{H m}^{-1})$. (2,0 p) 1.B. Successivamente, si consideri che il suddetto dipolo magnetico sia collocato in un campo magnetico a simmetria assiale, ma non omogeneo, il cui modulo lungo l'asse $Oz$ è $B_z(z)$. Se l'asse del dipolo coincide con l'asse di simmetria del campo magnetico, dimostrare che l'espressione della forza esercitata dal campo magnetico sul dipolo è $$F_z = c \cdot p_m \cdot (dB_z(z)/dz) \quad (2)$$ e determinare il valore della costante $c$. (1,5 p)
 
 **Topic:** [[Magnetism]]
 **Metodi:** [[Biot-Savart Law (metodo)|Biot-Savart Law]], [[Gauss's Law (metodo)|Gauss's Law]], [[Calculus-Integration (metodo)|Calculus-Integration]]
@@ -485,7 +397,7 @@ e determinare il valore della costante $c$.
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="Romania 2019 — Quesito 9" data-tags="kg/prova,paese/Romania,comp/Romania,cluster/Meccanica,object/magnet,object/spring,object/disk"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="Romania 2019 — Quesito 9" data-tags="kg/prova,paese/Romania,comp/Romania,cluster/Meccanica,object/magnet,object/spring,object/disk,topic/oscillations-e-waves,topic/electromagnetic-induction,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -555,60 +467,9 @@ Proposed by prof. univ. dr. Florea ULIU, University of Craiova.
 
 <div class="qlang-split" data-lang="it"></div>
 
-- La seconda missione:
-Nel compito 2, si analizzeranno le oscillazioni di un magnete cilindrico permanente di massa $m$ e
-momento di dipolo magnetico $p_m$. Il magnete è fissato ad una estremità di una molla con costante $k$. Il magnete
-può oscillarsi lungo un asse orizzontale, che ha lo stesso orientamento del momento magnetico. Lo farai.
-Si utilizzi la lettera $\xi$ per indicare l'allungamento dell'oscillazione. L'altra estremità della molla è fissa. Tutti
-le forze di attrito sono trascurabili.
-2.A. Determinare l'espressione della frequenza angolare $\omega_0$ che corrisponde alle piccole oscillazioni
-di sistema di molla magnetica, in assenza di campi magnetici esterni.
-(0.5 p)
-Ora, consideriamo che un piccolo disco metallico è posizionato a una distanza $z$ dalla posizione di equilibrio di
-il magnete, in modo tale che gli assi di simmetria del magnete e del disco coincidano (come illustrato
-La figura non è stata tracciata in scala).
-Il disco ha un raggio $R$ e uno spessore $h$ ($h \ll R \ll z$) ed è fissato. Il materiale del disco
-ha una conducibilità elettrica $\sigma$ e una permeabilità relativa $\mu_r \simeq 1$. Il magnete ha una piccola iniziale
-il spostamento dalla posizione di equilibrio e viene quindi rilasciato, causando le piccole oscillazioni di lieve attenuazione, descritte dalla legge $\xi(t)$, dove $\xi \ll z$.
-2.B. Riduzione dell'espressione della forza $F$ che il disco metallico esercita sul magnete, che subisce piccole oscillazioni di lieve attenuamento. Esprimere il risultato in termini di velocità del magnete,
-$v = \dfrac{d\xi}{dt}$ e altre quantità specificate nel corpo di problema.
-(4.0 p)
-2.C. Scrivere l'equazione dell'oscillazione del magnete, alle condizioni specificate al punto (2.B.). (1.0 p)
-2.D. Riduzione dell'espressione per la variazione relativa della frequenza angolare, $\dfrac{\Delta\omega}{\omega_0}$, in presenza di
-il disco metallico, rispetto alla frequenza angolare dell'oscillazione libera.
-(1.0 p)
-©Proposto da conf. - Univ. dr. Cristina MIRON e conf. - Univ. dr. Adrian DAFINEI
-Problema 5. A. Un interferometro con due onde (di stessa ampiezza) è illuminato con il rosso
-radiazioni di cadmio, con lunghezza d'onda $\lambda_0 = 6438.8\ \text{Å}$ e larghezza di linea spettrale $\Delta\lambda = 1.2 \cdot 10^{-3}\ \text{Å}$. On
-la scala di frequenza, la distribuzione dell'intensità spettrale della radiazione ha un profilo rettangolare,
-come illustrato nella figura.
-La differenza di percorso ottico tra le due onde che interferiscono al punto di osservazione $M$ è
-indicato da $L$ e $p \equiv L/\lambda_0$ è l'ordine di interferenza in quel punto.
-1. Esprimere l'intensità luminosa al punto $M$ come $I(M) = 2I_0[1 + V(p) \cos(2\pi p)]$ e spiegare - in
-i termini $\lambda_0$, $\Delta\lambda$ e $p$ - la significanza del grado di coerenza (visibilità) $V(p)$. (1.50 p)
-2.A. Determinare la lunghezza di coerenza $\Delta l$, definita come il valore più basso della differenza di percorso ottico
-per il quale i margini di interferenza scompaiono completamente (non si possono più osservare). Mostrami questo.
-il tempo di coerenza, $\Delta t = \Delta l/c$, è uguale all'inverso della fascia di frequenza $\Delta\nu = \nu_2 - \nu_1$,
-che è $\Delta t = 1/\Delta\nu$.
-(1.50 p)
-2.B. Determinare il valore massimo dell'ordine di interferenza $p$, in modo che la visibilità $V(p)$ della
-i margini osservati superano il 90%. Tenere conto del valore $\sin 45^\circ \approx 0.225\pi$.
-(0.75 p)
-B. L'esperimento viene eseguito ancora una volta. Ora, l'interferometro è illuminato da una lampada con
-vapori di sodio, che emettono due tipi di radiazioni di uguale intensità ($I_0$), di lunghezze d'onda $\lambda_1 = 5980\ \text{Å}$
-e $\lambda_2 = 5896\ \text{Å}$ e larghezza di linea spettrale uguale $\delta\lambda = 0.11\ \text{Å}$. La media aritmetica di $\lambda_1$ e $\lambda_2$ sia $\lambda_0$.
-1. Esprimere l'intensità luminosa al punto $M$ in modo simile a (A.1) e determinare il
-grado di coerenza corrispondente $V(p)$, in termini di ordine di interferenza $p = L/\lambda_0$, $\lambda_0$, $\delta\lambda$
-e $\Delta\lambda = \lambda_2 - \lambda_1$. Tracciare il grafico di $V(p)$ (qualitativamente).
-(3.25 p)
-2.A. Qual è l'ordine di interferenza $p_0$ che massimizza l'intensità luminosa al punto $M$? (0.50 p)
-2.B. Qual è l'ordine di interferenza $p_1$ tale che l'intensità luminosa al punto $M$ si dimezzi per il
-per la prima volta rispetto al valore raggiunto nelle circostanze di (B.2.A)?
-(0.75 p)
-2.C. Per quale ordine di interferenza $p_2$ il contrasto delle margini inizia a aumentare di nuovo, dopo
-che sono diminuite continuamente?
-(0.75 p)
-Proposto dal prof. - Univ. dr. Florea ULIU, Università di Craiova.
+Compito 2: Nel Compito 2, analizzerai le oscillazioni di un magnete cilindrico permanente di massa $m$ e momento di dipolo magnetico $p_m$. Il magnete è fissato a un'estremità di una molla di costante elastica $k$. Il magnete può oscillare lungo un asse orizzontale avente la stessa orientazione del momento magnetico. Userai la lettera $\xi$ per indicare l'elongazione dell'oscillazione. L'altra estremità della molla è fissa. Tutte le forze di attrito sono trascurabili. 2.A. Determina l'espressione della frequenza angolare $\omega_0$ corrispondente alle piccole oscillazioni del sistema magnete-molla, in assenza di qualsiasi campo magnetico esterno. (0,5 p) Ora, considera che un piccolo disco metallico venga collocato a una distanza $z$ dalla posizione di equilibrio del magnete, in modo che gli assi di simmetria del magnete e del disco coincidano (come illustrato nella figura, non disegnata in scala). Il disco ha raggio $R$ e spessore $h$ ($h \ll R \ll z$) ed è tenuto fisso. Il materiale del disco ha conducibilità elettrica $\sigma$ e permeabilità relativa $\mu_r \simeq 1$. Al magnete viene impresso un piccolo spostamento iniziale rispetto alla posizione di equilibrio e poi viene lasciato libero, cosicché compia piccole oscillazioni debolmente smorzate, descritte dalla legge $\xi(t)$, dove $\xi \ll z$. 2.B. Deduci l'espressione della forza $F$ che il disco metallico esercita sul magnete, il quale compie piccole oscillazioni debolmente smorzate. Esprimi il risultato in funzione della velocità del magnete, $v = \dfrac{d\xi}{dt}$, e di altre grandezze specificate nel testo del problema. (4,0 p) 2.C. Scrivi l'equazione dell'oscillazione del magnete, nelle condizioni specificate in (2.B.). (1,0 p) 2.D. Deduci l'espressione della variazione relativa della frequenza angolare, $\dfrac{\Delta\omega}{\omega_0}$, in presenza del disco metallico, rispetto alla frequenza angolare dell'oscillazione libera. (1,0 p) © Proposto da conf. univ. dr. Cristina MIRON e conf. univ. dr. Adrian DAFINEI Problema 5. A. Un interferometro a due onde (della stessa ampiezza) viene illuminato con la radiazione rossa del cadmio, avente lunghezza d'onda $\lambda_0 = 6438.8\ \text{Å}$ e larghezza di linea spettrale $\Delta\lambda = 1.2 \cdot 10^{-3}\ \text{Å}$. Sulla scala delle frequenze, la distribuzione dell'intensità spettrale della radiazione ha un profilo rettangolare, come mostrato nella figura. La differenza di cammino ottico tra le due onde che interferiscono nel punto di osservazione $M$ è indicata con $L$, e $p \equiv L/\lambda_0$ è l'ordine di interferenza in quel punto. 1. Esprimi l'intensità luminosa nel punto $M$ come $I(M) = 2I_0[1 + V(p) \cos(2\pi p)]$ e spiega, in termini di $\lambda_0$, $\Delta\lambda$ e $p$, il significato del grado di coerenza (visibilità) $V(p)$. (1,50 p) 2.A. Determina la lunghezza di coerenza $\Delta l$, definita come il valore più basso della differenza di cammino ottico per cui le frange di interferenza scompaiono completamente (non sono più osservabili). Mostra che il tempo di coerenza, $\Delta t = \Delta l/c$, è uguale all'inverso della banda di frequenza $\Delta\nu = \nu_2 - \nu_1$, cioè $\Delta t = 1/\Delta\nu$. (1,50 p) 2.B. Determina il valore massimo dell'ordine di interferenza $p$ tale che la visibilità $V(p)$ delle frange osservate superi il 90 %. Tieni conto che $\sin 45^\circ \approx 0.225\pi$. (0,75 p)
+B. L'esperimento viene ripetuto ancora una volta. Ora, l'interferometro viene illuminato da una lampada con
+Vapori di sodio, i quali emettono due tipi di radiazione di uguale intensità ($I_0$), di lunghezze d'onda $\lambda_1 = 5980\ \text{Å}$ e $\lambda_2 = 5896\ \text{Å}$ e con uguale larghezza di linea spettrale $\delta\lambda = 0.11\ \text{Å}$. Sia $\lambda_0$ la media aritmetica di $\lambda_1$ e $\lambda_2$. 1. Esprimi l'intensità luminosa nel punto $M$ in modo analogo a (A.1) e determina il corrispondente grado di coerenza $V(p)$, in termini dell'ordine di interferenza $p = L/\lambda_0$, $\lambda_0$, $\delta\lambda$ e $\Delta\lambda = \lambda_2 - \lambda_1$. Traccia il grafico di $V(p)$ (qualitativamente). (3.25 p) 2.A. Qual è l'ordine di interferenza $p_0$ che massimizza l'intensità luminosa nel punto $M$? (0.50 p) 2.B. Qual è l'ordine di interferenza $p_1$ tale che l'intensità luminosa nel punto $M$ si riduca della metà per la prima volta, rispetto al valore che raggiunge nelle circostanze di (B.2.A)? (0.75 p) 2.C. Per quale ordine di interferenza $p_2$ il contrasto delle frange inizia di nuovo ad aumentare, dopo essere diminuito in modo continuo? (0.75 p) Proposto dal prof. univ. dr. Florea ULIU, Università di Craiova.
 
 **Topic:** [[Oscillations & Waves]], [[Electromagnetic Induction]], [[Wave Optics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Differential Equations (metodo)|Differential Equations]]

@@ -10,6 +10,13 @@ pdf: gare di altri paesi/Germania/Rund1/54_IPhO_2024_1Rd_Aufgaben_Loesungen.pdf
 generator: llm-extracted
 tags:
   - kg/prova
+  - topic/fluid-mechanics
+  - topic/newtonian-mechanics
+  - topic/circuits
+  - topic/order-of-magnitude-estimation
+  - topic/gravitation
+  - topic/oscillations-e-waves
+  - topic/thermodynamics
 title: '[IPhO-DE 2024 Round 1]'
 ---
 

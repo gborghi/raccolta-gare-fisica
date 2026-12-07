@@ -85,63 +85,42 @@ Valore dell’Energia necessaria =
 
 <div class="qlang-split" data-lang="en"></div>
 
-Theory
-A1-1
-Italian (Italy)
-Permanent magnets (10 points)
-Part A. Interaction between magnets (4,5 points)
+Theory A1-1 Italian (Italy) Permanent Magnets (10 points) Part A. Interaction Between Magnets (4.5 points)
 A.1 (0.6 pt)
 
-Formula for F=
-F = value
+Formula for F= Value of F=
 A.2 (0.4 pt)
 
-Explanation (drawing if needed):
+Explanation (drawing, if necessary):
 
-Formula for I=
-Value of I=
+Formula for I= Value of I=
 A.3 (1.0 pt)
 
-Formula of F=
-F = value
+F formula = F value =
 A.4 (1.0 pt)
 
-Formula of l=
-Value of l=
+Formula for l= Value of l=
 A.5 (1.5 pt)
 
-Formula of B=
+Formula for B=
 
-Part B. Interaction with ferromagnetic agents (3,5 points)
+Part B. Interaction with Ferromagnets (3.5 points)
 
-Theory
-A1-2
-Italian (Italy)
+Theory A1-2 Italian (Italy)
 B.1 (1.0 pt)
-1
-2
-3
+1 2 3
 B.2 (1.0 pt)
 
-Formula of F=
-F = value
-B.3 (1.5 pt)
+F formula = F value =
+B.3 (1.5 pts)
 
-Formula of F=
-F = value
+F formula = F value =
 
-Theory
-A1-3
-Italian (Italy)
-Part C. The following is the list of the types of products which are used in the manufacture of the product:
-C.1 (0.8 pt)
-The correct type of order is underlined: ferromagnetic order; antiferromagnetic order
-Formula of energy required =
-Value of energy required =
-C.2 (1.2 pt)
-The correct type of order is underlined: ferromagnetic order; antiferromagnetic order
-Formula of energy required =
-Value of energy required =
+Theory A1-3 Italian (Italy) Part C. (Anti)ferromagnetic Order (2 points)
+C.1 (0.8 pts)
+Highlight the correct type of order: ferromagnetic order; antiferromagnetic order Formula for the required energy = Value of the required energy =
+C.2 (1.2 pts)
+Highlight the correct type of order: ferromagnetic order; antiferromagnetic order Formula for the required energy = Value of the required energy =
 
 **Topic:** [[Magnetism]], [[Electromagnetism]], [[Conservation of Energy]]
 **Metodi:** [[Biot-Savart Law (metodo)|Biot-Savart Law]], [[Ampère's Law (metodo)|Ampère's Law]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]

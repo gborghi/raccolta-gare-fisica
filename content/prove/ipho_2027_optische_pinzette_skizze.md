@@ -12,7 +12,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2027 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,object/sphere"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2027 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,object/sphere,topic/geometric-optics,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -48,10 +48,14 @@ Si consideri una sfera di polimero trasparente e fissa, con raggio $r = 12{,}0\,
 ![[_attachments/IPhO_2027_optische_pinzette_skizze/IPhO_2027_optische_pinzette_skizze_p1_f1.png]]
 *Polymer sphere radius r refractive index n laser offset d*
 <!--fig:end-->
+**Topic:** [[Geometric Optics]], [[Wave Optics]]
+**Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Sphere (object)|Sphere]]
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2027 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,object/sphere,object/photon"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2027 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,object/sphere,object/photon,topic/geometric-optics,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -83,10 +87,14 @@ Consideriamo un fotone del fascio laser avente modulo della quantità di moto $p
 ![[_attachments/IPhO_2027_optische_pinzette_skizze/IPhO_2027_optische_pinzette_skizze_p1_f2.png]]
 *Polymer sphere radius r refractive index n laser offset d*
 <!--fig:end-->
+**Topic:** [[Geometric Optics]], [[Modern-Quantum Physics]]
+**Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Photon Energy Relation (metodo)|Photon Energy Relation]], [[Vector Decomposition (metodo)|Vector Decomposition]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Sphere (object)|Sphere]], [[Photon (object)|Photon]]
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2027 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,object/sphere"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2027 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,object/sphere,topic/geometric-optics,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 

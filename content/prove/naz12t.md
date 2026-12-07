@@ -36,14 +36,11 @@ che $I$ sia uniforme e costante.
 
 <div class="qlang-split" data-lang="en"></div>
 
-1. The relationship between $b$ and the angle $\theta$ is found, i.e. the function $b(\theta)$ is found.
-The beam has a circular cross section whose radius is much greater than the radius $r$ of the particles and
-greater than the radius $R$ of the fixed sphere. Indicate the intensity of the beam, i.e. the number of particles, with $I$
-which, in the unit of time, affect the unit of area perpendicular to the beam, and are assumed to be
-that $I$ is uniform and constant.
+1. Find the relationship between $b$ and the angle $\theta$, that is, find the function $b(\theta)$.
+The beam has a circular cross-section whose radius is much greater than the radius $r$ of the particles and also greater than the radius $R$ of the fixed sphere. Let $I$ denote the beam intensity, that is, the number of particles that strike, per unit time, a unit area oriented perpendicular to the beam; assume that $I$ is uniform and constant.
 
 <!--fig:start-->
-**p.1**  Elastic diffusion: impact parameter and angle
+**p.1** — Elastic scattering: impact parameter and angle
 ![[_attachments/Naz12T/Naz12T_p1_f1.png]]
 <!--fig:end-->
 
@@ -84,17 +81,8 @@ alla figura 1.
 
 <div class="qlang-split" data-lang="en"></div>
 
-2. The number of diffuse particles $dn_d(\theta)$ in the unit of time is given at an angle between $\theta$ and $\theta + d\theta$.
-For what value of $\theta$ does the $dn_d(\theta)/d\theta$ function have a maximum?
-Now suppose we put a detector, that is, a device
-Count balls in transit through a certain area,
-at a distance $D$ from the fixed sphere and at an angle $\theta$ from the
-I'm not sure. Assume that the sensing area of the detector is
-It's a square that is obviously arranged perpendicular to the direction the particles are coming from.
-The side of the square, $\ell$, is much larger than the radii $R$ and $r$, and
-at the same time much less than $D$: $r, R \ll \ell \ll D$.
-Note that in Figure 2 the scale is very small compared to
-the figure 1.
+2. Find the number $dn_d(\theta)$ of scattered particles per unit time, with an angle between $\theta$ and $\theta + d\theta$.
+For which value of $\theta$ does the function $dn_d(\theta)/d\theta$ attain its maximum? Suppose now that a detector—that is, a device that counts the balls passing through a certain surface—is placed at a distance $D$ from the fixed sphere and at an angle $\theta$ relative to the incident beam. Suppose that the sensitive area of the detector is a square, which, of course, is oriented perpendicular to the direction from which the scattered particles come. Let the side of the square, $\ell$, be much greater than the radii $R$ and $r$ and at the same time much smaller than $D$: $r, R \ll \ell \ll D$. Note that in Figure 2 the scale is much smaller than in Figure 1.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Calculus-Integration (metodo)|Calculus-Integration]], [[Physical Modeling (metodo)|Physical Modeling]], [[Symmetry Argument (metodo)|Symmetry Argument]]
@@ -158,11 +146,11 @@ il tasso di conteggi ha il valore massimo? In che modo $n_r$ dipende da $D$?
 
 <div class="qlang-split" data-lang="en"></div>
 
-4. How does the count rate depend on the area of the detector's sensitive region? For which angle $\theta$
-The count rate is the maximum value? How does $n_r$ depend on $D$?
+4. How does the counting rate depend on the area of the sensitive region of the detector? For which angle $\theta$
+Does the counting rate have the maximum value? In what way does $n_r$ depend on $D$?
 
 <!--fig:start-->
-The following information shall be provided:
+**p.1** — Beam, D remote detector
 ![[_attachments/Naz12T/Naz12T_p1_f2.png]]
 <!--fig:end-->
 
@@ -259,42 +247,12 @@ $(T - T_\text{amb})$ anziché da $(T^4 - T_\text{amb}^4)$.
 
 <div class="qlang-split" data-lang="en"></div>
 
-The radiation balance of matter. 100 points.
+Radiation–matter equilibrium. 100 points.
 
-You may have often noticed that an object exposed to the sun warms up very quickly, especially if it is exposed to the sun.
-It's dark in color. To investigate the phenomenon, the following simple experiment was conducted:
- two identical cylindrical jars, with a thin metallic side wall painted outwardly in black and white paint respectively, were exposed, in identical lighting situations, to a light of a
-a filament lamp illuminating its side surface;
- Temperatures were recorded every 5 seconds by a thermometer sensor, placed in contact with the surface
-The data were collected in real time from a
-the calculator through an appropriate interface;
- after some time, when the temperatures of the two bottles appeared to have stabilized, the
-The lamp was turned off and turned off while the online temperature recording continued until
-When the temperatures showed to be back to normal.
-The results for the two bottles are shown in the graph shown on the following page.
+You will often have noticed that an object exposed to sunlight heats up very rapidly, especially if it is dark in color. To investigate the phenomenon, the following simple experiment was carried out: – two identical cylindrical jars, with thin metal side walls painted on the outside black and white respectively, were exposed, under identical lighting conditions, to the light of an incandescent-filament lamp that illuminated their side surfaces; – temperatures were recorded every 5 s by a temperature sensor placed in contact with the inner surface of each jar on the side of the illuminated part; the data were collected in real time by a computer through an appropriate interface; – after a certain time, when the temperatures of the two jars appeared to have roughly stabilized, the lamp was switched off and moved away, while online temperature recording continued until the temperatures appeared to have stabilized again. The results for the two jars are shown in the graph reproduced on the following page.
 
-1. The temperature changes with time for each bottle are carefully examined and the
-record on the summary sheet the relevant temperature and time values, with precision, respectively
-di $1\ ^\circ\text{C}$ e 10 s. In particular:
- the ambient temperature, assumed uniform, initial $T_\text{ai}$ and final $T_\text{af}$,
- the equilibrium temperature of the light bulb on $T_\text{eq}$,
- the half-life temperatures for both phases, i.e. the temperature $T_\text{risc}^{[1/2]}$ which is halfway between $T_\text{ai}$ and $T_\text{eq}$,
-and the $T_\text{raff}^{[1/2]}$ temperature that is halfway between the temperature at the time the cooling phase begins
-e $T_\text{af}$.
- the corresponding $\tau_\text{risc}$ and $\tau_\text{raff}$ halving times that pass until the temperature becomes that
-The temperature shall be reduced by half at each stage, starting from the moment when the temperature actually starts to rise or
-and then down.
-Let us consider the cooling phase first. To build a simplified model that allows
-The energy exchange rate for the energy supply is the same as for the energy supply.
-Table on which the bottle rests and irradiation table, while, to simplify the design, the ignition table
-The convection. For irradiation, it must be borne in mind that the barrel emits energy for irradiation to the
-The temperature $T$, but at the same time absorbs the energy radiated from the environment at $T_\text{amb}$. In
-The principle of radiation emission follows Stefan-Boltzmann's law, according to which the power emitted by the
-depends on $T^4$, where $T$ is the absolute temperature of the radiating body, so the balance between the energy emitted
-and that absorbed by irradiation is proportional to $(T^4 - T_\text{amb}^4)$, since the coefficient of proportionality
-It is the same for emission and absorption. However, given the small difference in temperature,
-dei barattoli e la temperatura $T_\text{amb}$ dell’ambiente, nel modello si può scrivere una semplice proporzionalità da
-$(T - T_\text{amb})$ instead of $(T^4 - T_\text{amb}^4)$.
+1. For each jar, carefully examine the temperature trend as a function of time, and
+They should record the relevant temperature and time values on the summary sheet, with accuracies of $1\ ^\circ\text{C}$ and 10 s, respectively. In particular: – the ambient temperature, assumed uniform, with initial value $T_\text{ai}$ and final value $T_\text{af}$; – the equilibrium temperature with the lamp on, $T_\text{eq}$; – the half-way temperatures for both phases, namely the temperature $T_\text{risc}^{[1/2]}$ that is halfway between $T_\text{ai}$ and $T_\text{eq}$, and the temperature $T_\text{raff}^{[1/2]}$ that is halfway between the temperature at the start of the cooling phase and $T_\text{af}$; – the corresponding half-way times $\tau_\text{risc}$ and $\tau_\text{raff}$, which elapse until the temperature reaches the half-way temperature in each phase, starting from when the temperature actually begins to rise or, respectively, to fall. Let us first consider the cooling phase. To construct a simplified model that makes it possible to interpret the temperature profile, only energy exchanges by conduction toward the table on which the jar rests and energy exchanges by radiation should be taken into account, while, to simplify the model, convection should be neglected. With regard to radiation, it must be borne in mind that the jar emits energy by radiation at temperature $T$ but, at the same time, absorbs energy radiated from the surroundings at temperature $T_\text{amb}$. In principle, radiation emission follows the Stefan-Boltzmann law, according to which the emitted power depends on $T^4$, where $T$ is the absolute temperature of the radiating body; hence the balance between the energy emitted and the energy absorbed by radiation is proportional to $(T^4 - T_\text{amb}^4)$, since the proportionality constant is the same for emission and absorption. However, taking into account the small difference between the temperature of the jars and the temperature $T_\text{amb}$ of the surroundings, in the model a simple proportionality based on $(T - T_\text{amb})$ can be written instead of one based on $(T^4 - T_\text{amb}^4)$.
 
 **Topic:** [[Thermodynamics]], [[Conservation of Energy]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
@@ -328,12 +286,8 @@ quello per l’irraggiamento.
 
 <div class="qlang-split" data-lang="en"></div>
 
-2. The total energy exchange in the unit of time is therefore expressed and, by introducing appropriate coefficients of proportionality for conduction and irradiation, the corresponding energy exchange is expressed as a percentage of the total energy exchange in the unit of time.
-the temperature change. The coefficients introduced are clearly defined and the expression of the function describing the temperature trend over time is obtained from the moment the temperature starts to rise.
-cooling.
-It may be helpful to remember that $\int dx/x = \ln x$.
-For clarity, please indicate the driving coefficient under $c$ and under $\beta$
-The radiation one.
+2. Therefore, write an expression for the total energy exchange per unit time and, by introducing appropriate proportionality coefficients for conduction and radiation, for the corresponding
+Temperature variation. Clearly define the coefficients introduced and derive the expression for the function that describes how the temperature varies over time, starting from the instant when cooling begins. It may be helpful to recall that $\int dx/x = \ln x$. For clarity, please denote the coefficient relating to conduction with the letter $c$ and the one relating to radiation with the letter $\beta$.
 
 **Topic:** [[Thermodynamics]], [[Conservation of Energy]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Differential Equations (metodo)|Differential Equations]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
@@ -367,11 +321,15 @@ per descrivere la potenza assorbita dalla radiazione proveniente dalla lampada.
 
 <div class="qlang-split" data-lang="en"></div>
 
-3. Write the ratio between the values of the half-life $\tau_\text{raff}$ of the two jars in terms of the coefficients respectively introduced for conduction and radiation, and give its numerical value.
-Here and in the following, please use the subscript B in the symbols concerning the white jar and the subscript N for the black one.
-Consider now the heating phase by constructing a similar model in which an additional term is introduced to describe the power absorbed from the radiation coming from the lamp.
+3. Write the ratio of the values of the half-life $\tau_\text{raff}$ of the two jars in terms of the coefficients.
+Respectively introduced for conduction and radiation, and their numerical value shall be given. Here and hereafter, please use subscript B in symbols relating to the white jar and subscript N for the black one. Consider now the heating phase by constructing an analogous model in which an additional term is introduced to describe the power absorbed from the radiation coming from the lamp.
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1vuc0nT_XQn2pfXwhJxskKqshPjf8tj0S/view)
+**Topic:** [[Thermodynamics]], [[Conservation of Energy]]
+**Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Cylinder (object)|Cylinder]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1yFjUapFQw8JYDAUlLA0wg2MsXAIzi8Dn/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1vuc0nT_XQn2pfXwhJxskKqshPjf8tj0S/view)
 
 
 
@@ -388,7 +346,7 @@ opportuno coefficiente di assorbimento di tale energia.
 **Topic:** [[Thermodynamics]], [[Conservation of Energy]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Differential Equations (metodo)|Differential Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1yFjUapFQw8JYDAUlLA0wg2MsXAIzi8Dn/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1vuc0nT_XQn2pfXwhJxskKqshPjf8tj0S/view)
 
@@ -402,7 +360,7 @@ appropriate coefficient of absorption of such energy.
 **Topic:** [[Thermodynamics]], [[Conservation of Energy]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Differential Equations (metodo)|Differential Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1yFjUapFQw8JYDAUlLA0wg2MsXAIzi8Dn/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1vuc0nT_XQn2pfXwhJxskKqshPjf8tj0S/view)
 
@@ -439,39 +397,29 @@ dove $\alpha$, $\beta$ e $B_0$ sono opportune costanti positive.
 **Topic:** [[Thermodynamics]], [[Conservation of Energy]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Coil (object)|Coil]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Coil (object)|Coil]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1yFjUapFQw8JYDAUlLA0wg2MsXAIzi8Dn/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1vuc0nT_XQn2pfXwhJxskKqshPjf8tj0S/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-5. Using the graph data and the calculated ratios between the various coefficients introduced, the ratio is estimated
-between the radiation absorption coefficients in the black and white bottle. Recalling that, for
-The absorption coefficients are equal to those of radiation emission, you estimate,
-In each bottle, the ratio of energy lost by conduction to that lost by irradiation.
+5. Using the data extracted from the graph and the ratios calculated among the various coefficients introduced, estimate the ratio.
+among the radiation absorption coefficients in the black jar and in the white jar. Recalling that, for the same body, the absorption coefficients are equal to the radiation emission coefficients, estimate, in each jar, the ratio of the energy lost by conduction to the energy lost by radiation.
 
-Floating in the magnetic field. 100 points.
+Floating in a magnetic field. 100 points.
 
-A small heavy conductive ring, of $m$ mass, $a$ radius and thickness
-It's placed in a symmetrical magnetic field region.
-That is, it is rotationally invariant with respect to a vertical axis.
-Whether this axis $z$ is oriented with the positive side upwards, i.e. opposite
-to $\vec{g}$, as shown in Figure 1, where the
-field $\vec{B}$ with its radial and axial components, which, at least in a finite region around the origin of the coordinates, can be approximated
-This way
-$$B_r = \beta r B_0 \qquad B_z = (1 - \alpha z) B_0$$
-where $\alpha$, $\beta$ and $B_0$ are appropriate positive constants.
+A small heavy conducting ring, of mass $m$, radius $a$, and negligible thickness, is placed in a region of a symmetric magnetic field—that is, a field invariant under rotations—with respect to a vertical axis. Let this be the axis $z$, oriented with the positive direction upward, that is, opposite to the direction of $\vec{g}$, as shown in the figure, which also depicts the field $\vec{B}$ with its radial and axial components; at least in a finite region around the origin of coordinates, these components can be approximated in this way $$B_r = \beta r B_0 \qquad B_z = (1 - \alpha z) B_0$$, where $\alpha$, $\beta$, and $B_0$ are suitable positive constants.
 
 <!--fig:start-->
-**p.3**  Temperature of black and white jars over time
+**p.3** — Temperature of black and white jars over time
 ![[_attachments/Naz12T/Naz12T_p3_f3.png]]
 <!--fig:end-->
 
 **Topic:** [[Thermodynamics]], [[Conservation of Energy]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Coil (object)|Coil]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Coil (object)|Coil]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1yFjUapFQw8JYDAUlLA0wg2MsXAIzi8Dn/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1vuc0nT_XQn2pfXwhJxskKqshPjf8tj0S/view)
 
@@ -518,7 +466,12 @@ As soon as the ring moves, the flux of the field $\vec{B}$, linked with the ring
 ![[_attachments/Naz12T/Naz12T_p4_f4.png]]
 <!--fig:end-->
 
+**Topic:** [[Magnetism]], [[Electromagnetic Induction]]
+**Metodi:** [[Gauss's Law (metodo)|Gauss's Law]], [[Symmetry Argument (metodo)|Symmetry Argument]], [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Coil (object)|Coil]]
 **Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1vuc0nT_XQn2pfXwhJxskKqshPjf8tj0S/view)
+**Answer:** **α = 2β** \* · *doubtful answer: taken from the solutions PDF, to be confirmed*
 
 
 
@@ -544,11 +497,8 @@ determinando, in presenza del campo $\vec{B}$, una forza non nulla sull’anello
 
 <div class="qlang-split" data-lang="en"></div>
 
-2. The circuit equation is written in terms of the current flowing in the $I(t)$ ring and the speed of the $v(t) = dz/dt$ ring.
-Consider, henceforth, that $R$ is completely negligible and therefore $R = 0$ is directly placed,
-Like you would with a superconducting ring. The ring shall be kept stationary in the position $z = 0$ and shall not be
-current flows; as soon as the ring is left free it starts moving and the current starts flowing into the ring
-determining, in the presence of the $\vec{B}$ field, a non-zero force on the ring.
+2. Write the equation of the circuit in terms of the current flowing in loop $I(t)$ and the velocity of loop $v(t) = dz/dt$.
+From now on, consider $R$ to be completely negligible and therefore set $R = 0$ directly, as would be the case for a superconducting ring. The ring is held fixed in position $z = 0$, and no current flows through it; as soon as the ring is released, it begins to move, and current starts to flow in the ring, thereby producing, in the presence of the field $\vec{B}$, a non-zero force on the ring.
 
 **Topic:** [[Electromagnetic Induction]], [[Circuits]]
 **Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Differential Equations (metodo)|Differential Equations]]
@@ -678,6 +628,7 @@ left unchanged in $z = 0$.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Coil (object)|Coil]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1yFjUapFQw8JYDAUlLA0wg2MsXAIzi8Dn/view)
+**Answer:** **z(t) = z₀(1 − cos ωt), z₀ = −mgL/(4π²β²B₀²a⁴), ω² = 4π²β²B₀²a⁴/(mL)** \* · *doubtful answer: taken from the solutions PDF, to be confirmed*
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1vuc0nT_XQn2pfXwhJxskKqshPjf8tj0S/view)
 
 
@@ -743,7 +694,8 @@ commerciali.
 
 <div class="qlang-split" data-lang="en"></div>
 
-7. Find the maximum value of the magnitude of the current $I(t)$ that flows in the ring and determine the position of the ring when this maximum is reached.
+7. Find the maximum value of the magnitude of the current $I(t)$ flowing in the loop, and determine the position.
+of the ring when this maximum is reached.
 
 Some Physical Constants ($\star$)
 
@@ -753,13 +705,13 @@ Some Physical Constants ($\star$)
 | Elementary charge | $e$ | $1.602 \times 10^{-19}$ | C |
 | Electron mass | $m_e$ | $9.11 \times 10^{-31}$ | kg |
 | | | $= 5.11 \times 10^2$ | $\text{keV } c^{-2}$ |
-| Permittivity of vacuum | $\epsilon_0$ | $8.85 \times 10^{-12}$ | $\text{F m}^{-1}$ |
-| Permeability of vacuum | $\mu_0$ | $1.257 \times 10^{-6}$ | $\text{H m}^{-1}$ |
+| Vacuum permittivity | $\epsilon_0$ | $8.85 \times 10^{-12}$ | $\text{F m}^{-1}$ |
+| Vacuum permeability | $\mu_0$ | $1.257 \times 10^{-6}$ | $\text{H m}^{-1}$ |
 | Proton mass | $m_p$ | $1.673 \times 10^{-27}$ | kg |
 | | | $= 9.38 \times 10^2$ | $\text{MeV } c^{-2}$ |
 | Planck constant | $h$ | $6.63 \times 10^{-34}$ | J s |
 | Universal gas constant | $R$ | 8.31 | $\text{J mol}^{-1}\,\text{K}^{-1}$ |
-| Avogadro number | $N$ | $6.02 \times 10^{23}$ | $\text{mol}^{-1}$ |
+| Avogadro's number | $N$ | $6.02 \times 10^{23}$ | $\text{mol}^{-1}$ |
 | Boltzmann constant | $k$ | $1.381 \times 10^{-23}$ | $\text{J K}^{-1}$ |
 | Faraday constant | $F$ | $9.65 \times 10^4$ | $\text{C mol}^{-1}$ |
 | Stefan–Boltzmann constant | $\sigma$ | $5.67 \times 10^{-8}$ | $\text{W m}^{-2}\,\text{K}^{-4}$ |
@@ -769,20 +721,24 @@ Some Physical Constants ($\star$)
 | Molar volume of an ideal gas under standard conditions ($p_0, T_0$) | $V_m$ | $2.24 \times 10^{-2}$ | $\text{m}^3\,\text{mol}^{-1}$ |
 | Atomic mass unit | $u$ | $1.661 \times 10^{-27}$ | kg |
 
-Other data that may be needed ($\star$)
+Other data that may be required ($\star$)
 
 | | SYMBOL | VALUE | UNIT |
 | --- | --- | --- | --- |
-| Average acceleration of gravity | $g$ | 9.81 | $\text{m s}^{-2}$ |
+| Average acceleration due to gravity | $g$ | 9.81 | $\text{m s}^{-2}$ |
 | Density of water | $d_a$ | $1.00 \times 10^3$ | $\text{kg m}^{-3}$ |
-| Specific heat of water | $c_a$ | $4.19 \times 10^3$ | $\text{J kg}^{-1}\,\text{K}^{-1}$ |
+| Specific heat capacity of water | $c_a$ | $4.19 \times 10^3$ | $\text{J kg}^{-1}\,\text{K}^{-1}$ |
 | Heat of fusion of water | $\lambda_f$ | $3.34 \times 10^5$ | $\text{J kg}^{-1}$ |
 | Heat of vaporization of water (at $100\ ^\circ\text{C}$) | $\lambda_v$ | $2.26 \times 10^6$ | $\text{J kg}^{-1}$ |
-| Specific heat of ice (at $0\ ^\circ\text{C}$) | $c_g$ | $2.11 \times 10^3$ | $\text{J kg}^{-1}\,\text{K}^{-1}$ |
+| Specific heat capacity of ice (at $0\ ^\circ\text{C}$) | $c_g$ | $2.11 \times 10^3$ | $\text{J kg}^{-1}\,\text{K}^{-1}$ |
 
 ($\star$) Rounded values, with relative error less than $10^{-3}$
 
-NOTE
-This material may be used, reproduced, distributed, and communicated to the public under the following two conditions: cite the source; do not use the material, even partially, for commercial purposes.
+PLEASE NOTE: This material may be used, reproduced, distributed, and communicated to the public under the following two conditions: citing the source; not using the material, even partially, for commercial purposes.
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1vuc0nT_XQn2pfXwhJxskKqshPjf8tj0S/view)
+**Topic:** [[Oscillations & Waves]], [[Electromagnetic Induction]]
+**Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Coil (object)|Coil]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1yFjUapFQw8JYDAUlLA0wg2MsXAIzi8Dn/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1vuc0nT_XQn2pfXwhJxskKqshPjf8tj0S/view)

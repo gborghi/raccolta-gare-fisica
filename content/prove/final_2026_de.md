@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Svizzera 2026 — Quesito 1" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Svizzera 2026 — Quesito 1" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,topic/oscillations-e-waves,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -33,13 +33,20 @@ Sekunden anzeigen.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Visualizzazione in secondi**
+**Mostra i secondi**
 
-1. Questo oscilloscopio può mostrare l'andamento della tensione per un intervallo temporale da 10 nanosecondi a 100 secondi.
+1. Questo oscilloscopio può rilevare l'andamento della tensione per una finestra temporale da 10 nanosecondi a 100
+Mostra i secondi.
+
+**Topic:** [[Oscillations & Waves]], [[Circuits]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.35](https://drive.google.com/file/d/1BmRnkYeejAopKLgifRAcXcvcqc66rJ8J/view)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Svizzera 2026 — Quesito 2" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Svizzera 2026 — Quesito 2" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,topic/oscillations-e-waves,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -61,12 +68,8 @@ Punkt 5 dieser Liste erläutert.
 
 <div class="qlang-split" data-lang="it"></div>
 
-2. Um eine stabile Kurve anzuzeigen (d. h. senza omerzuspringen), è necessario che tu non muoia
-Spannung in das Oszilloskop einspeisen, sondern auch einen geeigneten Trigger einstellen. Il Trigger
-E' il momento di scrivere il mio libro. Quando non si scatenano
-In questo caso, il sistema di controllo dei dati è stato modificato. h. - l'esito attuale non è affatto
-O la curva angelica sprint herum e non può essere abbagliata. Il Trigger viene inserito
-Il punto 5 della lista è erläutert.
+2. Per visualizzare una curva stabile (ossia senza saltellare qua e là), non devi solo la corrispondente
+Non solo si deve inviare la tensione all'oscilloscopio, ma si deve anche impostare un trigger adeguato. Il trigger comunica all'oscilloscopio quando deve essere disegnata la curva successiva. Se il trigger non è impostato correttamente, l'oscilloscopio o si "congela", cioè non si aggiorna affatto, oppure la curva visualizzata salta qua e là e non si riesce a leggere nulla. Il trigger viene spiegato nel punto 5 di questa lista.
 
 **Topic:** [[Oscillations & Waves]], [[Circuits]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -76,7 +79,7 @@ Il punto 5 della lista è erläutert.
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Svizzera 2026 — Quesito 3" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Svizzera 2026 — Quesito 3" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,topic/circuits,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -100,12 +103,18 @@ jeder Kanal entweder mit einer internen Terminierung $50\ \Omega$ oder mit hoher
 
 <div class="qlang-split" data-lang="it"></div>
 
-3. Collega inizialmente i cavi BNC ai canali che desideri visualizzare (CH1 e/o CH2).
-Attiva i relativi canali facendo clic sul pulsante F o G nella Figura Ax1.2. Dovrebbero comparire delle linee corrispondenti ai singoli canali (gialla per CH1 e blu per CH2). Se ciò non avviene, scollega il cavo e verifica se ora le linee compaiono (poiché può capitare che la tensione collegata sia al di fuori dell'intervallo visibile sullo schermo). Se le linee non compaiono, fai nuovamente clic sui pulsanti F e/o G corrispondenti. Nota che ogni canale può essere utilizzato con una terminazione interna $50\ \Omega$ oppure con un'impedenza elevata ($1\ \text{M}\Omega$). Scegli attentamente in base alle tue esigenze.
+3. Innanzitutto, collega i cavi BNC ai canali che desideri visualizzare (CH1 e/o CH2).
+Attiva i canali corrispondenti facendo clic sul pulsante F o G nella Figura Ax1.2. Dovrebbero apparire delle linee corrispondenti ai singoli canali (gialle per CH1 e blu per CH2). Se così non fosse, scollega il cavo e verifica se ora le linee appaiono (poiché può accadere che la tensione applicata sia al di fuori dell'intervallo della finestra). Se le linee non appaiono, fai di nuovo clic sui pulsanti F e/o G corrispondenti. Tieni presente che ciascun canale può essere utilizzato oppure con una terminazione interna $50\ \Omega$ oppure con alta impedenza ($1\ \text{M}\Omega$). Scegli con attenzione ciò di cui hai bisogno.
+
+**Topic:** [[Circuits]], [[Oscillations & Waves]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.35](https://drive.google.com/file/d/1BmRnkYeejAopKLgifRAcXcvcqc66rJ8J/view)
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Svizzera 2026 — Quesito 4" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Svizzera 2026 — Quesito 4" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,topic/circuits,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -134,7 +143,7 @@ an die Buchse EXT TRIG an.
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Svizzera 2026 — Quesito 5" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Svizzera 2026 — Quesito 5" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,topic/circuits,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -158,11 +167,20 @@ DC = Gleichstrom, auch Offset eingeschlossen).
 
 <div class="qlang-split" data-lang="it"></div>
 
-5. Il trigger corretto deve essere impostato. Il trigger identifica un particolare carattere nella curva della tensione e inizia la visualizzazione non appena tale carattere si verifica (in realtà già leggermente prima). Per impostarlo, premi il tasto L nella Figura Ax1.2 per aprire il menu del trigger, che dovrebbe ora comparire sul lato destro della finestra. Assicurati che il tipo sia impostato su "edge". Scegli il canale da utilizzare come trigger. Imposta o modifica la pendenza, ossia stabilisci se il trigger deve attivarsi quando la tensione cresce o decresce. Infine, verifica che il modo sia impostato su "Auto" e seleziona la modalità di accoppiamento (AC = corrente alternata, ogni offset viene eliminato, o DC = corrente continua, anche l'offset è incluso).
+5. Bisogna impostare il trigger corretto. Il trigger identifica una caratteristica specifica nella
+Curva di tensione e inizia la rappresentazione non appena compare questa caratteristica (in realtà addirittura un po' prima). Per configurarlo, premi il tasto L nella Figura Ax1.2 per aprire il menu di trigger, che ora dovrebbe apparire sul lato destro della finestra. Assicurati che il tipo sia impostato su "edge". Seleziona il canale che dovrà fungere da trigger. Imposta la pendenza/modificala,
+Cioè, se il trigger deve essere attivo quando la tensione aumenta o diminuisce. Poi assicurati che il
+La modalità "Auto" è attiva; scegli l'accoppiamento (AC = corrente alternata, ogni offset viene troncato, oppure DC = corrente continua, offset incluso).
+
+**Topic:** [[Circuits]], [[Oscillations & Waves]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.35](https://drive.google.com/file/d/1BmRnkYeejAopKLgifRAcXcvcqc66rJ8J/view)
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Svizzera 2026 — Quesito 6" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Svizzera 2026 — Quesito 6" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,topic/circuits,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -194,22 +212,8 @@ dies, indem Du den Kanal trennst), 2: Kurve von Kanal 1, 3: Kurve von Kanal 2, 4
 
 <div class="qlang-split" data-lang="it"></div>
 
-6. Non si possono fare le cose necessarie. Je nach Problem können die folgenden Schritte erforderlich
-Il termine "reconnessione" è:
-• Zu Beginn ist es in der Regel sinnvoll, die AUTO-Taste zu drücken, si veda M in Abbildung Ax1.2.
-Dies führt in der Regel zu einer ersten guten Einstellung, in alcuni casi schlägt dies jedoch fehl
-I sistemi di controllo sono stati modificati manualmente.
-• Per verificare se le modalità di attivazione (punto 5) non sono state modificate.
-• Stell den Triggerpegel ein/überprüfen ihn, d. h. Il tempo di scadenza è pari al tempo di scadenza. Il Triggerpegel può essere
-La direttiva J in Abbildung Ax1.2 è stata modificata.
-• Stelle den Spannungsbereich mit dem Drehknopf D1 oder D2 (je nach Kanal) in Abbildung Ax1.2
-- Un'altra. In particolare, il sistema di compensazione per ogni canale è stato istituito in base a un'ottica di compensazione per ogni canale.
-- Ax1.2 in arrivo.
-• Stelle den Zeitbereich durch Drehen des Knopfes H ein. Tu puoi essere il momento di non essere
-- Non lo so.
-Abbildung Ax1.1: Erläuterungen zur Oszilloskopanzeige: 1: Nullspannungslinie (beachte jedoch, dass die)
-Le varie forme verticali possono essere diverse e possibilmente possedere un loro nulo. Preparazione
-La cornice di un canale di navigazione è un'area di navigazione che si sviluppa in un'area di navigazione di un canale di navigazione.
+6. Esegui le impostazioni necessarie. A seconda del problema, potrebbero essere necessari i seguenti passaggi.
+Essere o essere ripetuti: • All'inizio, di norma, è sensato premere il tasto AUTO, vedi M nella figura Ax1.2. Di norma, ciò porta a una prima buona impostazione; in alcuni casi, tuttavia, l'operazione fallisce e le impostazioni devono essere effettuate manualmente. • Verifica che le impostazioni del trigger (punto 5) non siano cambiate. • Imposta/verifica il livello di trigger, cioè il momento in cui la tensione della sorgente di trigger supera questo valore corrisponde all'istante zero. Il livello di trigger può essere modificato con la manopola J nella figura Ax1.2. • Imposta l'intervallo di tensione con la manopola D1 o D2 (a seconda del canale) nella figura Ax1.2. Imposta inoltre lo offset per ciascun canale ruotando la manopola E1 o E2 nella figura Ax1.2. • Imposta l'intervallo di tempo ruotando la manopola H. Puoi anche spostare l'istante zero con la manopola I. Figura Ax1.1: Spiegazioni della visualizzazione dell'oscilloscopio: 1: linea della tensione zero (tieni però presente che i vari canali possono essere spostati verticalmente e potrebbero avere il proprio zero; verifica ciò disconnettendo il canale), 2: curva del canale 1, 3: curva del canale 2, 4: scala di tensione del canale
 
 **Topic:** [[Circuits]], [[Oscillations & Waves]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -219,7 +223,7 @@ La cornice di un canale di navigazione è un'area di navigazione che si sviluppa
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Svizzera 2026 — Quesito 7" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="Svizzera 2026 — Quesito 7" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,topic/circuits,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -236,11 +240,17 @@ La cornice di un canale di navigazione è un'area di navigazione che si sviluppa
 
 <div class="qlang-split" data-lang="it"></div>
 
-1. Il valore corrisponde a una tessera (cioè all'altezza dell'elemento 9, vedere sotto), 5: scala della tensione del canale
+1. Il valore corrisponde a una piastrella (ossia all'altezza dell'elemento 9, vedi sotto), 5: scala di tensione del canale
+
+**Topic:** [[Circuits]], [[Oscillations & Waves]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.36](https://drive.google.com/file/d/1BmRnkYeejAopKLgifRAcXcvcqc66rJ8J/view)
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="Svizzera 2026 — Quesito 8" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/wire,object/resistor"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="Svizzera 2026 — Quesito 8" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/wire,object/resistor,topic/oscillations-e-waves,topic/circuits,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -359,71 +369,26 @@ The reflection vanishes if the resistor meets the cab
 
 <div class="qlang-split" data-lang="it"></div>
 
-2. Il valore corrisponde a una tessera (cioè all'altezza del punto 9, vedere sotto), 6: scala temporale dei due canali, il valore corrisponde alla larghezza di ogni tessera (vedere 10), 7: impostazioni del trigger, qui viene utilizzato il canale 2 come trigger e si attiva sulla fronte discendente, quando il canale 2 supera la tensione di trigger (vedere anche punto 8). 8: livello del trigger (qui per il canale 2, vedere punto 7). 9: altezza di una tessera, corrisponde alla scala delle tensioni del punto 4 o del punto 5. 10: larghezza di una tessera, corrisponde alla scala temporale del punto 6. I punti 11-15 si applicano solo al menu canale: 11: accoppiamento, "onda": se l'offset DC viene eliminato (normalmente usato a elevate frequenze), linea continua sopra linea tratteggiata: includere anche l'offset DC, simbolo di massa: cortocircuito, nulla può essere misurato. 12: inversione della curva, dovrebbe essere spenta. 13: limitazione della banda passante, alcune filtrature (disattivazione in $20\ \text{MHz}$), normalmente spenta. 14: commutare tra tensione e corrente, scegliere tensione 1x. 15: tipo di zoom, "centro" dovrebbe essere preferibile.
-
-Figura Ax1.2: Spiegazione dei comandi e dei pulsanti dell'oscilloscopio: A: ingresso BNC canale 1, B: ingresso BNC
-Canale di ingresso 2, C: ingresso per trigger esterno (se utilizzato/ necessario), D1 e D2: rotella per modificare la scala della tensione verticale del rispettivo canale, E1 e E2: offset verticale del rispettivo canale, F: per attivare il canale 1, G: per attivare il canale 2, H: modifica della scala orizzontale per entrambi i canali, I: spostamento orizzontale delle due curve, J: livello di trigger, vedere anche 7 e 8 nella Figura Ax1.1, K: se l'oscilloscopio non si triggera, è possibile forzare il trigger. Ciò può fornire informazioni sulla curva e aiutare nella regolazione del trigger. L: menu di trigger, appare sulla destra dello schermo, M: tasto Auto, imposta tutti i parametri sui valori che l'oscilloscopio ritiene adatti. A volte una buona prima stima, a volte completamente errata.
-
-Allegato 2: Generatore di segnali
-Per questo esperimento potrebbe essere utile un segnale periodico. Il generatore di segnali disponibile permette diverse forme d'onda in un ampio intervallo di frequenze. Tuttavia, per l'esperimento potrebbe essere più opportuno un’altra impostazione: un segnale TTL, ossia una onda quadra con fronte particolarmente ripido. Questo segnale è disponibile sul connettore TTL, vedere didascalia della Figura Ax2.1. Assicurarsi che tutti i pulsanti siano premuti, in particolare DUTY (come impostato di default).
-
-Figura Ax2.1: Spiegazione generatore di segnali: 1: pulsante per accensione e spegnimento. 2: regolazione del...
-Fascia di frequenza. 3: Visualizzazione della frequenza. 4: Pulsante rotativo per regolare la frequenza grossolana, 5: Pulsante rotativo per il raffinamento fine della frequenza. 6: Uscita TTL.
-
-Allegato 3: Il multimetro
-Per misurazioni generali può essere utilizzato un multimetro, vedi Figura Ax3.1. Alcuni punti generali:
-• Un cavo deve sempre essere inserito nella presa COM. Questo rappresenta il punto di riferimento zero (di solito il cavo nero).
-• L'ingresso per la misurazione della tensione ha alta resistenza, cioè attraverso il multimetro circola praticamente nessuna corrente.
-• L'ingresso per la misurazione della corrente ha bassa resistenza, cioè può circolare una grande corrente attraverso il multimetro.
-• In generale, durante la misurazione delle correnti: la corrente passa attraverso il multimetro, che ha una resistenza molto più bassa rispetto alla misurazione della tensione. Di conseguenza, possono circolare correnti elevate e danneggiare il multimetro (o la fonte di tensione)! Pertanto, in questa configurazione il multimetro NON DEVE MAI essere collegato in parallelo alla fonte di tensione, ma soltanto in serie con un carico.
-
-Figura Ax3.1: Spiegazione dei vari punti: 1: Posizione spento, 2: Presa COM, 3: Presa per tensione e resistenza (e altre grandezze), 4: Collegamento per correnti piccole, 5: Presa per correnti elevate. 6: Misurazione di piccole tensioni (corrente alternata e corrente continua, per commutare usare 11).
-7: Tensioni continue, 8: Tensioni alternate, 9: Misura della resistenza ohmica, 10: Misurazioni di corrente (diversi campi), 11: Commutazione tra corrente continua e alternata per piccole tensioni (6) o piccole correnti (10). La configurazione attuale viene visualizzata sul display 12. 12: Display
-
-SOLUZIONE
-Esperimenti: Soluzioni
-Esperimento 3.1: Propagazione del segnale nei cavi coassiali
-
-Introduzione
-Questo esperimento studia la propagazione delle onde nei cavi coassiali. Questi cavi sono costituiti da due conduttori, un conduttore interno che normalmente trasmette il segnale e un conduttore esterno cilindrico che avvolge quello interno. Il conduttore esterno è di solito collegato a massa. Consideriamo lo standard BNC comunemente usato (una particolare realizzazione di cavi coassiali) e indicheremo il cavo utilizzato in seguito come cavo BNC.
-
-Per consentire un circuito chiuso, i cavi hanno di solito almeno due conduttori disposti in una geometria fissa rispetto all'altro. La geometria e i materiali impiegati determinano le proprietà di propagazione dei segnali nel cavo. Siano $L'$ e $C'$ l'induttanza e la capacità (cioè, induttanza e capacità per unità di lunghezza). Il rapporto tra l'ampiezza della corrente $I_0$ che scorre nei conduttori e la tensione $V_0$ tra i due conduttori è dato dall'impedenza caratteristica $Z_0$ (nel limite di alte frequenze) come
+2. Il valore corrisponde a una piastrella (ossia all'altezza del punto 9, vedi sotto), 6: scala temporale di entrambi i canali,
+Il valore corrisponde alla larghezza di ogni tassello (vedi 10); 7: Impostazioni del trigger: qui il canale 2 viene utilizzato come trigger e si attiva sul fronte discendente quando il canale 2 scende al di sotto della tensione di trigger (vedi anche il punto 8). 8: Livello di trigger (qui per il canale 2, vedi il punto 7). 9: Altezza di un tassello, corrisponde alla scala di tensione del punto 4 o del punto 5. 10: Larghezza di un tassello, corrisponde alla scala temporale del punto 6. I punti da 11 a 15 valgono solo per il menu dei canali: 11: Accoppiamento, "Onda": se l'offset DC viene tagliato (di solito si usa alle alte frequenze); linea retta sopra la linea tratteggiata: includere anche l'offset DC; simbolo di messa a terra: cortocircuito, non è possibile effettuare alcuna misurazione. 12: Inversione della curva; dovrebbe essere disattivata. 13: Limitazione della larghezza di banda, una certa filtrazione (disattivazione a $20\ \text{MHz}$); di solito disattivata. 14: Passare tra tensione e corrente; selezionare tensione 1x. 15: Tipo di zoom; "Center" dovrebbe essere migliore. Figura Ax1.2: Spiegazione dei regolatori e dei tasti dell'oscilloscopio: A: canale di ingresso BNC 1, B: canale di ingresso BNC 2, C: ingresso per trigger esterno (se utilizzato/necessario), D1 e D2: manopola per modificare la scala di tensione verticale del canale corrispondente, E1 ed E2: offset verticale del canale corrispondente, F: per attivare il canale 1, G: per attivare il canale 2, H: modifica della scala orizzontale per entrambi i canali, I: spostamento orizzontale delle due curve, J: livello di trigger; vedi anche 7 e 8 nella figura Ax1.1, K: se l'oscilloscopio non trigga, si può forzare il trigger. Ciò può fornire indicazioni sulla curva e aiutare nell'impostazione del trigger. L: menu del trigger, appare sul lato destro del display, M: tasto Auto, imposta tutti i parametri sui valori che l'oscilloscopio ritiene appropriati. A volte è una buona prima valutazione, a volte è del tutto sbagliata. .. Allegato 2: Generatore di segnali Per questo esperimento, un segnale periodico potrebbe essere utile. Il generatore di segnali disponibile consente varie forme d'onda in un ampio intervallo di frequenze. Per l'esperimento, tuttavia, un'altra impostazione potrebbe essere più sensata: un segnale TTL, cioè un'onda quadra con un fronte particolarmente netto. Questo segnale è disponibile sull'uscita TTL; vedi la didascalia della figura Ax2.1. Assicurati che tutti i pulsanti siano premuti, in particolare DUTY (impostato per default). Figura Ax2.1: Spiegazione del generatore di segnali: 1: pulsante per accendere e spegnere. 2: Impostazione dell'intervallo di frequenza. 3: Visualizzazione della frequenza. 4: Manopola per l'impostazione della frequenza grossolana, 5: Manopola per la sintonia fine della frequenza. 6: Uscita TTL. Allegato 3: Il multimetro. Per le misurazioni generali si può utilizzare un multimetro; vedere la Figura Ax3.1. Alcuni punti generali: • Uno dei cavi deve trovarsi sempre nella presa COM. Questo è il punto zero (di solito il cavo nero). • L'ingresso per la misurazione della tensione è ad alta impedenza, cioè attraverso il multimetro scorre appena corrente. • L'ingresso per la misurazione della corrente è a bassa impedenza, cioè attraverso il multimetro può scorrere una corrente elevata. • In generale, nella misurazione delle correnti: la corrente scorre attraverso il multimetro, il quale ha una resistenza molto inferiore rispetto alle misurazioni di tensione. Di conseguenza, possono scorrere correnti elevate e il multimetro (o la sorgente di tensione) può essere distrutto! Pertanto, in questa configurazione, il multimetro NON deve MAI essere collegato in parallelo alla sorgente di tensione, ma solo in serie con un carico! Figura Ax3.1: Spiegazione dei vari punti: 1: Posizione di spegnimento, 2: Presa COM, 3: Presa per tensione e resistenza (e altre grandezze), 4: Connessione per correnti piccole, 5: Presa per correnti elevate. 6: Misurazione di tensioni piccole (corrente alternata e corrente continua; per commutare, usare 11), 7: Tensioni continue, 8: Tensioni alternate, 9: Misurazione della resistenza ohmica, 10: Misurazioni di corrente (diversi intervalli), 11: Commutazione tra corrente continua e corrente alternata per tensioni piccole (6) o correnti (10). L'impostazione attuale viene visualizzata sul display 12. 12: Display SOLUZIONE Esperimenti: Soluzioni Esperimento 3.1: Propagazione del segnale nei cavi coassiali Introduzione Questo esperimento esamina la propagazione delle onde nei cavi coassiali. Questi cavi sono costituiti da due conduttori: un conduttore interno, che di norma trasmette il segnale, e un conduttore esterno cilindrico che racchiude quello interno. Questo conduttore esterno è di solito collegato a terra. Consideriamo lo standard BNC, di uso frequente (una particolare realizzazione dei cavi coassiali), e d'ora in poi indicheremo il cavo utilizzato come cavo BNC. Per consentire la formazione di un circuito chiuso, di norma i cavi hanno almeno due conduttori disposti l'uno rispetto all'altro secondo una geometria fissa. La geometria e i materiali utilizzati determinano le caratteristiche di propagazione dei segnali all'interno del cavo. Sei $L'$ e $C'$ l'induttanza e la capacità rispettivamente (ossia l'induttanza e la capacità per unità di lunghezza). Il rapporto tra l'ampiezza della corrente $I_0$ che fluisce nei conduttori e la tensione $V_0$ tra i conduttori è dato dall'impedenza caratteristica $Z_0$ (nel caso limite di alte frequenze) come
 
 $$\frac{V_0}{I_0} = Z_0 = \sqrt{\frac{L'}{C'}}$$
 
-dato e rappresenta una proprietà del cavo stesso.
-Se due cavi con diversa impedenza vengono collegati tra loro (o viene aggiunto un resistore ohmico all'estremità del cavo), l'onda può essere completamente trasmessa solo se le impedenze dei due cavi sono uguali. In caso contrario, si verifica una riflessione all'interfaccia, in modo che il rapporto tra corrente e tensione nei due cavi sia determinato dalle rispettive impedenze. Inoltre, la velocità $v_p$ con cui si propaga un'onda (velocità di fase) è data da
+È dato ed è una proprietà del cavo stesso. Se due cavi con impedenza diversa vengono collegati tra loro (oppure se a un'estremità del cavo viene collegata una resistenza ohmica), l'onda può essere trasmessa completamente solo se le impedenze dei due cavi sono uguali. Altrimenti, alla giunzione si verifica una riflessione, cosicché il rapporto tra corrente e tensione in entrambi i cavi è determinato dalle rispettive impedenze. Inoltre, la velocità $v_p$ con cui un'onda si propaga (velocità di fase) è determinata da
 
 $$v_p = \frac{1}{\sqrt{L'C'}}$$
 
-e indipendente dalla frequenza (nel quadro del semplice modello utilizzato qui).
-Di conseguenza, questa velocità coincide con la velocità di un segnale (velocità di gruppo).
+Dato e indipendente dalla frequenza (visto il modello semplice che utilizziamo qui). Di conseguenza, questa velocità coincide con la velocità di un segnale (velocità di gruppo). Per eseguire gli esperimenti, hai a disposizione i seguenti materiali: Materiale • Un generatore di segnali; per i dettagli, vedi l'allegato. Per questo esperimento, usa solo il connettore centrale denominato output TTL e non estrarre i pulsanti. In questo modo ottieni un segnale rettangolare che potrebbe rivelarsi utile. • Un oscilloscopio; per i dettagli, vedi l'allegato. Tieni presente che ciascun canale può essere utilizzato oppure con una $50\ \Omega$ terminazione interna oppure con alta impedenza ($1\ \text{M}\Omega$). Scegli con cura ciò di cui hai bisogno. • Un multimetro; per i dettagli, vedi l'allegato. • Cavi BNC di lunghezza $1\ \text{m}$, $2\ \text{m}$, $3\ \text{m}$ (2x). • Un cavo con morsetti all'estremità. • 2 pezzi per collegare un cavo BNC a un altro. • Un t di derivazione che può essere collegato all'oscilloscopio, e si possono collegare due cavi. • Un set di resistori diversi. Compiti Parte A. Misurazione dell'impedenza Qui vogliamo stimare l'impedenza d'onda $Z_0$ nei nostri cavi BNC. i. Progetta un montaggio sperimentale per determinare l'impedenza $Z_0$ del cavo. Documenta il tuo montaggio con un disegno e descrivi la procedura. Se hai difficoltà a ideare un esperimento, puoi ricevere un suggerimento, ma perderai i punti relativi a questo compito. Idea: fai propagare il segnale attraverso il cavo e modifica l'impedenza in uscita bloccando dei resistori all'estremità. (concedi punti se anche in modo implicito è chiaro) La riflessione scompare se il resistore incontra il cavo
 
-Per eseguire gli esperimenti ti sono forniti i seguenti materiali:
-Materiali
-• Un generatore di segnali, dettagli vedere allegato. Per questo esperimento utilizza soltanto il morsetto centrale contrassegnato "output TTL" e non estrarre i pulsanti. In questo modo otterrai un segnale rettangolare, che potrebbe risultare utile.
-• Un oscilloscopio, dettagli vedere allegato. Nota che ogni canale può essere utilizzato con una terminazione interna $50\ \Omega$ o con impedenza elevata ($1\ \text{M}\Omega$). Scegli attentamente ciò che ti serve.
-• Un multimetro, dettagli vedere allegato.
-• Cavi BNC di lunghezza $1\ \text{m}$, $2\ \text{m}$, $3\ \text{m}$ (2x).
-• Un cavo con morsetti all'estremità.
-• 2 pezzi per collegare un cavo BNC a un altro.
-• Un tubo T che può essere collegato all’oscilloscopio, al quale possono essere collegati due cavi.
-• Un insieme di diverse resistenze.
-
-Compiti
-Parte A. Misura dell’impedenza
-In questa parte vogliamo stimare l'impedenza d’onda $Z_0$ nei nostri cavi BNC.
-
-i. Proponi un montaggio sperimentale per determinare l’impedenza $Z_0$ del cavo. Documenta il tuo montaggio con un disegno e descrivi la procedura da seguire. Se hai difficoltà a ideare un esperimento, puoi richiedere un suggerimento, ma perderai i punti per questo compito.
-
-Idea: far propagare il segnale nel cavo e modificare l’impedenza di uscita collegando resistenze in estremità.
-(puoi ottenere punti anche se è implicito)
-
-La riflessione scompare se la resistenza corrisponde all’impedenza del cavo
+**Topic:** [[Oscillations & Waves]], [[Circuits]], [[Electromagnetism]]
+**Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Superposition Principle (metodo)|Superposition Principle]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Wire (object)|Wire]], [[Resistor (object)|Resistor]]
+**Fonte:** [Testo (PDF) — p.36](https://drive.google.com/file/d/1BmRnkYeejAopKLgifRAcXcvcqc66rJ8J/view)
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="Svizzera 2026 — Quesito 9" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/ball"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="Svizzera 2026 — Quesito 9" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/ball,topic/rotational-dynamics,topic/newtonian-mechanics,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -454,7 +419,7 @@ $$F > Mg - \mu_2 F \implies F > \frac{Mg}{1 + \mu_2} = \frac{4}{5}Mg.$$
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="Svizzera 2026 — Quesito 10" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/rope-string,object/spring,object/cylinder"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="Svizzera 2026 — Quesito 10" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/rope-string,object/spring,object/cylinder,topic/rotational-dynamics,topic/newtonian-mechanics,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -537,95 +502,35 @@ We divide our process into 3 steps.
 **Topic:** [[Rotational Dynamics]], [[Newtonian Mechanics]], [[Thermodynamics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Spring (object)|Spring]], [[Cylinder (object)|Cylinder]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Spring (object)|Spring]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.53](https://drive.google.com/file/d/1BmRnkYeejAopKLgifRAcXcvcqc66rJ8J/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-2. $M_R < 0$ (torno contro il senso orario): di conseguenza $-M_R < \mu_2 F r$. Quindi,
+2. $M_R < 0$ (coppia di torsione antioraria): Pertanto, $-M_R < \mu_2 F r$. Pertanto,
 
 $$F < G + \mu_2 F \implies F < \frac{Mg}{1 - \mu_2} = \frac{4}{3}Mg.$$
 
-Per la massa più piccola $m$, abbiamo $F_s = \frac{4}{5}Mg$ e $mg < F_s$. Quindi, per suggerimento,
+Per la massa più piccola $m$, abbiamo $F_s = \frac{4}{5}Mg$ e $mg < F_s$. Pertanto, secondo l'indizio,
 
 $$\frac{4}{5}Mg \leq mg\, e^{\mu_H \frac{\pi}{2}} \implies m \geq \frac{4}{5}M e^{-\mu_H \frac{\pi}{2}}.$$
 
-Per la massa più grande $m$, abbiamo $F_s = \frac{4}{3}Mg$ e $mg > F_s$. Quindi, per suggerimento,
+Per la massa più grande $m$, abbiamo $F_s = \frac{4}{3}Mg$ e $mg > F_s$. Pertanto, secondo l'indizio,
 
 $$\frac{4}{3}Mg \leq mg\, e^{-\mu_H \frac{\pi}{2}} \implies m \leq \frac{4}{3}M e^{\mu_H \frac{\pi}{2}}.$$
 
-Un'idea appropriata delle forze che agiscono sulla palla. Questo punto viene dato anche se il punto successivo è raggiunto.
-Espressione corretta per l'equilibrio della coppia (2) della grande palla.
-Corretta condizione della coppia per il caso 1 ($M_R < \mu_2 F r$).
-Espressione corretta per il limite inferiore su $F_s$ nel caso 1.
-Corretta condizione della coppia per il caso 2 ($-M_R < \mu_2 F r$).
-Espressione corretta per il limite superiore di $F_s$ nel caso 2.
-Corretta con il limite di $m$.
-Se è presente solo uno dei due limiti di $m$, deve essere indicato solo 0,5 punto. Non dedurre punti se $<$ invece di $\leq$
-è utilizzato.
-Kurzaufgabe 4.3: sicurezza sul tetto
-Bob der Baumeister ha un nuovo Klettergürtel zur Absturzsicherung auf dem Dach (Storte di sicurezza sul tetto)
-- E' stato comprato. Dazu appartiene a un sigillo, che saluta da un bolzen am First des Daches fixiert werden
-- Non lo so. Prima che Bob, tuttavia, si ritenga il suo vivere, sarà il suo sigillo sul suo pavimento
-- Testare.
-Per il test delle reti Seils mit Länge $l$ si ottiene un'ausiliare a radius $R$, con $R \ll l$. - Il mio
-Fass hat die selben Masse $m$ come Bob selbst und ist am Seil befestigt. Er stellt das Fass
-"Sono il primo dei fiocchi così, che il fiore rotativo delle fasi si fa cadere"
-Stand und lässt es nach unten rollen (vedi Skizze). Calle del Sigillo, non è possibile effettuare la prova
-Il mio amico e Bob devono prendere un nuovo caffè.
-i. Nimm an, das Seil hat eine Federkonstante $D$ und hat ohne Belastung eine Länge $l$. Continuare
-Se si è tenuta a mantenere la dimensione dei dacchi $L$ con una tendenza $\alpha$. La Fass vollführt eine reine Rollbewegung
-Senza Rutschen. Bob, che è il Segillo, quando vommo prima dal suo sottorollo, un massimo
-Länge $L$ erreicht, damit er nicht vom Dach herunterfällt. Gib die Länge des Seils $l$ senza
-La situazione in cui si trova la dipendenza da una variabile di cui sopra è così
-La misura massima $L$ è stata effettuata.
-Abbildung 1: Aufbau von Bobs Versuch. Fass befindet sich oben beim Primo (leggi a) Fass auf dem Weg (Sciglia sul cammino)
-nach unten (a destra)
-Forza che agisce sul barile prima di frenare: $F_\text{parallel} = mg \sin\alpha$
-Forza che agisce sul barile durante la frenata: $F_\text{tot} = F_\text{spring} - F_\text{parallel} = Dx - mg \sin\alpha$
-in cui $x = L - l$
-Espressione delle energie e utilizzo della conservazione dell'energia: $E_\text{before} = E_\text{while} \implies mg \sin\alpha\, l = \frac{1}{2}Dx^2 - mg \sin\alpha\, x$
-Se si inserisce $l = L - x$ si trova l'equazione quadrata: $\frac{1}{2}Dx^2 - mg \sin\alpha\, L = 0$
-Soluzione per $x$: $x = \pm\sqrt{\frac{2mg \sin\alpha}{D}}\, L$, dove la soluzione meno è non fisica.
-Soluzione per $l$: $l = L - x = L\left(1 - \sqrt{\frac{2mg \sin\alpha}{DL}}\right)$
-ii. Il sigillo è stato trasmesso a una forza $F$. Berechne die Kraft, die durch das Abbremsen des
-Fasses auf das Seil wirkt, und definiere eine untere Grenze für $F$ in Abhängigkeit von zuvor
-Variabili di cui al paragrafo 1.
-Forza della molla: $F_\text{spring} = Dx$ con $x$ da prima.
-Risultato (Punti solo se $>$!): $F > F_\text{spring} = \sqrt{2mg \sin\alpha\, DL}$
-iii. Da Bob sich nach diesem Experiment qualcosa per la fisica dietro questo esperimento
-Non è un problema che non si può trovare. - Non è vero.
-das Verhältnis von Rotationsenergie zu kinetischer Energie für einen Zylinder $1 : 2$ ist. Gib
-Das Trägheitsmoment $J$ des Zylinders in Abhängigkeit der zuvor sono citate variabili.
-Utilizzando $\frac{E_\text{rot}}{E_\text{kin}} = \frac{1}{2}$ si ottiene: $\frac{J\omega^2}{mv^2} = \frac{1}{2} \implies J = \frac{mv^2}{2\omega^2}$
-con la nota $\omega = \frac{v}{R}$ e con l'inserimento $J = \frac{1}{2}mR^2$
-iv. In primo luogo, il rapporto di parità tra le fasi e le distanze.
-Equilibrio di forza: $F_g = F_\text{spring} \implies mg \sin\alpha = Dx'$
-Risoluzione per $x'$: $x' = \frac{mg \sin\alpha}{D}$
-Risultato: $x = l + x' = l + \frac{mg \sin\alpha}{D}$
-Kurzaufgabe 4.4: Schmelzendes Eis
-An einem warmen Sommertag platzierst du einen Eisblock der Masse $m = 100\ \text{g}$ und
-La temperatura di un'acqua di $T_i = -10\ ^\circ\text{C}$ è di > 0,05 °C. La temperatura di produzione è di $T_a = 20\ ^\circ\text{C}$.
-Die spezifische Wärmekapazität von Eis beträgt $c_i = 2.05\ \text{J}\cdot\text{g}^{-1}\cdot\text{K}^{-1}$ und die spezifische
-La capacità di calore di Wasser è $c_w = 4.18\ \text{J}\cdot\text{g}^{-1}\cdot\text{K}^{-1}$. Die latente Wärme zum Schmelzen
-von Eis ist gegeben durch $L = 334\ \text{J}\cdot\text{g}^{-1}$.
-i. Wie gross ist die Entropieänderung des Universums, wenn wir den Eisblock auf $T_e = 10\ ^\circ\text{C}$
-Erhitzen? In ogni caso, la temperatura della zona rimane costante.
-Il cambiamento di entropia dell'universo è dato dalla somma dei cambiamenti di entropia del blocco di ghiaccio e del
-- Il mondo circostante.
-$$\Delta S_\text{univ} = \Delta S_\text{sys} + \Delta S_\text{surr}.$$
-Dividiamo il nostro processo in 3 fasi.
+Un disegno appropriato delle forze che agiscono sulla palla grande. Questo punto è fornito anche se si raggiunge il punto successivo. Espressione corretta per l'equilibrio delle coppie torcenti (2) della palla grande. Condizione corretta sul momento torcente per il caso 1 ($M_R < \mu_2 F r$). Espressione corretta per il limite inferiore di $F_s$ nel caso 1. Condizione corretta sul momento torcente per il caso 2 ($-M_R < \mu_2 F r$). Espressione corretta per il limite superiore di $F_s$ nel caso 2. Limite corretto per $m$. Assegna solo 0,5 punti se è presente solo uno dei due limiti di $m$. Non sottrarre punti se si usa $<$ invece di $\leq$. Esercizio breve 4.3: Sicurezza sul tetto. Bob il Costruttore ha acquistato una nuova cintura da arrampicata per la protezione contro le cadute sul tetto. Fa parte dell'equipaggiamento una corda che deve essere fissata tramite un perno sul colmo del tetto. Prima però di affidare la propria vita a tutto ciò, Bob vuole testare la corda sul tetto. Per testare la propria corda, di lunghezza $l$, Bob prende un barile di raggio $R$, dove $R \ll l$. Il barile ha la stessa massa $m$ di Bob ed è fissato alla corda. Bob colloca il barile in alto sul colmo del tetto in modo che l'asse di rotazione del barile sia perpendicolare alla linea di caduta, e lo lascia rotolare verso il basso (vedi disegno). Se la corda si rompe, il test non è superato e Bob deve comprarsi una corda nuova. i. Si supponga che la corda abbia una costante elastica $D$ e che, senza carico, abbia una lunghezza $l$. Inoltre, si supponga che la lunghezza del tetto sia $L$ con una pendenza $\alpha$. Il barile compie un moto puramente rotolante senza slittamento. Bob vuole che, quando rotola giù dal colmo, la corda raggiunga una lunghezza massima $L$, così da non cadere dal tetto. Si indichi la lunghezza della corda $l$ senza carico in funzione delle variabili menzionate in precedenza, in modo che nel test la corda venga allungata fino alla lunghezza massima $L$. Figura 1: Schema dell'esperimento di Bob. Il barile si trova in alto sul colmo (a sinistra). Il barile durante la discesa (a destra). Forza che agisce sul barile prima della frenata: $F_\text{parallel} = mg \sin\alpha$. Forza che agisce sul barile durante la frenata: $F_\text{tot} = F_\text{spring} - F_\text{parallel} = Dx - mg \sin\alpha$, dove $x = L - l$. Espressione delle energie e utilizzo della conservazione dell'energia: $E_\text{before} = E_\text{while} \implies mg \sin\alpha\, l = \frac{1}{2}Dx^2 - mg \sin\alpha\, x$. Sostituendo $l = L - x$, si ottiene un'equazione quadratica: $\frac{1}{2}Dx^2 - mg \sin\alpha\, L = 0$. Soluzione per $x$: $x = \pm\sqrt{\frac{2mg \sin\alpha}{D}}\, L$, dove la soluzione con il segno meno è non fisica. Soluzione per $l$: $l = L - x = L\left(1 - \sqrt{\frac{2mg \sin\alpha}{DL}}\right)$. ii. La corda si rompe a partire da una forza $F$. Calcolare la forza che, per effetto della frenata del barile, agisce sulla corda, e definire un limite inferiore per $F$ in funzione delle variabili menzionate in precedenza. Forza elastica: $F_\text{spring} = Dx$ con $x$ da prima. Risultato (punti solo se $>$!): $F > F_\text{spring} = \sqrt{2mg \sin\alpha\, DL}$ iii. Poiché dopo questo esperimento Bob si interessa un po' alla fisica che sta dietro a questo esperimento, vuole calcolare ancora alcune cose relative a questo esperimento. Supponi che il rapporto tra energia rotazionale ed energia cinetica per un cilindro sia $1 : 2$. Indica il momento d'inerzia $J$ del cilindro in funzione delle variabili menzionate in precedenza. Utilizzando $\frac{E_\text{rot}}{E_\text{kin}} = \frac{1}{2}$ si ottiene: $\frac{J\omega^2}{mv^2} = \frac{1}{2} \implies J = \frac{mv^2}{2\omega^2}$ Tenendo conto di $\omega = \frac{v}{R}$ e inserendo $J = \frac{1}{2}mR^2$ iv. Determina la posizione di equilibrio del barile come distanza dal colmo. Equilibrio delle forze: $F_g = F_\text{spring} \implies mg \sin\alpha = Dx'$ Risolvendo rispetto a $x'$: $x' = \frac{mg \sin\alpha}{D}$ Risultato: $x = l + x' = l + \frac{mg \sin\alpha}{D}$ Esercizio breve 4.4: Ghiaccio che si scioglie In una calda giornata estiva, esponi all'esterno un blocco di ghiaccio di massa $m = 100\ \text{g}$ e a una temperatura $T_i = -10\ ^\circ\text{C}$. La temperatura esterna è $T_a = 20\ ^\circ\text{C}$. Il calore specifico del ghiaccio è $c_i = 2.05\ \text{J}\cdot\text{g}^{-1}\cdot\text{K}^{-1}$ e il calore specifico dell'acqua è $c_w = 4.18\ \text{J}\cdot\text{g}^{-1}\cdot\text{K}^{-1}$. Il calore latente di fusione del ghiaccio è dato da $L = 334\ \text{J}\cdot\text{g}^{-1}$. i. Quanto è la variazione di entropia dell'universo se riscaldiamo il blocco di ghiaccio fino a $T_e = 10\ ^\circ\text{C}$? Supponi che la temperatura dell'ambiente rimanga costante. La variazione di entropia dell'universo è data dalla somma delle variazioni di entropia del blocco di ghiaccio e dell'ambiente circostante. $$\Delta S_\text{univ} = \Delta S_\text{sys} + \Delta S_\text{surr}.$$ Suddividiamo il nostro processo in 3 fasi.
 
 **Topic:** [[Rotational Dynamics]], [[Newtonian Mechanics]], [[Thermodynamics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Spring (object)|Spring]], [[Cylinder (object)|Cylinder]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Spring (object)|Spring]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.53](https://drive.google.com/file/d/1BmRnkYeejAopKLgifRAcXcvcqc66rJ8J/view)
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="Svizzera 2026 — Quesito 11" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="Svizzera 2026 — Quesito 11" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -652,7 +557,7 @@ Dividiamo il nostro processo in 3 fasi.
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="Svizzera 2026 — Quesito 12" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="Svizzera 2026 — Quesito 12" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -679,7 +584,7 @@ Dividiamo il nostro processo in 3 fasi.
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="Svizzera 2026 — Quesito 13" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/slit"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="Svizzera 2026 — Quesito 13" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/slit,topic/thermodynamics,topic/oscillations-e-waves,topic/special-relativity"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -839,147 +744,55 @@ Inserting this into the definition of space-time-interval gives: $(\Delta s)^2 =
 <div class="qlang-split" data-lang="it"></div>
 
 3. Riscaldamento dell'acqua da $0\ ^\circ\text{C}$ a $10\ ^\circ\text{C}$.
-Se $T$ è costante durante un processo la variazione di entropia è data da
+Se $T$ è costante durante un processo, la variazione di entropia è data da
 
 $$\Delta S = \frac{Q}{T},$$
 
-dove $\Delta Q = cm\Delta T$ per riscaldamento/raffreddamento e $\Delta Q = Lm$ per i cambiamenti di fase.
-Se $T$ non è costante durante un processo, possiamo dividere il processo in passi infinitesimi e integrare:
+dove $\Delta Q = cm\Delta T$ vale per il riscaldamento/raffreddamento e $\Delta Q = Lm$ per i cambi di fase. Se $T$ non è costante durante un processo, possiamo suddividere il processo in passi infinitesimi e integrare:
 
 $$\Delta S = \int dS = \int_{T_i}^{T_e} \frac{dQ}{T} = \int_{T_i}^{T_e} \frac{cm\, dT}{T} = cm \ln\left(\frac{T_e}{T_i}\right).$$
 
-Quindi $\Delta S_\text{univ} = \Delta S_{\text{univ},1} + \Delta S_{\text{univ},2} + \Delta S_{\text{univ},3}$ dove 1, 2, 3 indicano i tre processi. Perciò, calcoliamo:
+Sia $\Delta S_\text{univ} = \Delta S_{\text{univ},1} + \Delta S_{\text{univ},2} + \Delta S_{\text{univ},3}$, dove 1, 2, 3 indicano i tre processi. Pertanto, calcoliamo:
 
 $$
 \begin{aligned}
-\Delta S_\text{univ} &= \Delta S_{\text{sys},1} + \Delta S_{\text{surr},1} + \Delta S_{\text{sys},2} + \Delta S_{\text{surr},2} + \Delta S_{\text{sys},3} + \Delta S_{\text{surr},3} \\
-&= c_i m \ln\left(\frac{T_0}{T_i}\right) + \frac{-c_i m(T_0 - T_i)}{T_a} + \frac{Lm}{T_0} + \frac{-Lm}{T_a} + c_w m \ln\left(\frac{T_e}{T_0}\right) + \frac{-c_w m(T_e - T_0)}{T_a} \\
-&= m\left[c_i\left(\ln\left(\frac{T_0}{T_i}\right) - \frac{T_0 - T_i}{T_a}\right) + L\left(\frac{1}{T_0} - \frac{1}{T_a}\right) + c_w\left(\ln\left(\frac{T_e}{T_0}\right) - \frac{T_e - T_0}{T_a}\right)\right].
+\Delta S_\text{univ} &= \Delta S_{\text{sys},1} + \Delta S_{\text{surr},1} + \Delta S_{\text{sys},2} + \Delta S_{\text{surr},2} + \Delta S_{\text{sys},3} + \Delta S_{\text{surr},3} \\ &= c_i m \ln\left(\frac{T_0}{T_i}\right) + \frac{-c_i m(T_0 - T_i)}{T_a} + \frac{Lm}{T_0} + \frac{-Lm}{T_a} + c_w m \ln\left(\frac{T_e}{T_0}\right) + \frac{-c_w m(T_e - T_0)}{T_a} \\ &= m\left[c_i\left(\ln\left(\frac{T_0}{T_i}\right) - \frac{T_0 - T_i}{T_a}\right) + L\left(\frac{1}{T_0} - \frac{1}{T_a}\right) + c_w\left(\ln\left(\frac{T_e}{T_0}\right) - \frac{T_e - T_0}{T_a}\right)\right].
 \end{aligned}
 $$
 
-dove $T_0$ è la temperatura di fusione del ghiaccio in Kelvin.
-Numericamente, otteniamo
+dove $T_0$ è la temperatura di fusione del ghiaccio in kelvin. Numerically, we get
 
 $$\Delta S_\text{univ} = 9.78\ \text{J}\cdot\text{K}^{-1}.$$
 
-Notando che la variazione totale di entropia dell'universo è la somma delle variazioni di entropia del sistema e
-dell'ambiente circostante.
-Indicando esplicitamente i tre passi del processo.
-$\Delta S = \frac{Q}{T}$
-Trovando $\Delta Q$ per riscaldamento/raffreddamento e cambiamenti di fase.
-Trovando correttamente $\Delta S = cm \ln\left(\frac{T_e}{T_i}\right)$.
-Calcolando correttamente $\Delta S_\text{univ}$ come somma delle variazioni di entropia dei tre passi.
-Valore numerico corretto di $\Delta S_\text{univ} = 9.78\ \text{J}\cdot\text{K}^{-1}$.
-Esercizio breve 4.5: Fischi della marmotta
-Amdo, la marmotta, ama soprattutto fischiare a gara con i suoi amici. Nel farlo produce
-un'onda sonora con una frequenza di $1000\ \text{Hz}$. La velocità del suono in aria è
-$c = 330\ \text{m}\cdot\text{s}^{-1}$.
-Parte A. L'eco
-i. Amdo si esercita diligentemente a fischiare in montagna. Per determinare la sua frequenza, corre
-dritto verso una parete rocciosa, che produce un'eco perfetta. In questo modo Amdo sente
-il proprio fischio con un volume oscillante. Determina quanto velocemente Amdo deve correre verso la
-parete rocciosa affinché il volume sia massimo 10 volte al secondo.
-Camminando verso la parete, Amdo percepisce uno spostamento di frequenza dovuto all'effetto Doppler. La frequenza
-dell'onda riflessa può essere calcolata come
+Osservando che la variazione totale di entropia dell'universo è la somma delle variazioni di entropia del sistema e dell'ambiente circostante. Indicando esplicitamente i tre passaggi del processo. $\Delta S = \frac{Q}{T}$ Trovare $\Delta Q$ per riscaldamento/raffreddamento e cambiamenti di fase. Trovare correttamente $\Delta S = cm \ln\left(\frac{T_e}{T_i}\right)$. Calcolare correttamente $\Delta S_\text{univ}$ come somma delle variazioni di entropia dei tre passaggi. Valore numerico corretto di $\Delta S_\text{univ} = 9.78\ \text{J}\cdot\text{K}^{-1}$. Esercizio breve 4.5: Fischi dello marmotta Amdo, lo marmotta, fischia volentieri a gara con i suoi amici. In tal modo genera un'onda sonora con una frequenza di $1000\ \text{Hz}$. La velocità del suono nell'aria è di $c = 330\ \text{m}\cdot\text{s}^{-1}$. Parte A. L'eco i. Amdo si esercita assiduamente a fischiare in montagna. Per determinare la sua frequenza, corre dritto verso una parete rocciosa che produce un eco perfetto. Così Amdo sente il proprio fischio con un volume sonoro oscillante. Determina a che velocità Amdo deve correre verso la parete rocciosa affinché il volume sonoro raggiunga il massimo 10 volte al secondo. Mentre cammina verso la parete, Amdo percepisce uno spostamento di frequenza dovuto all'effetto Doppler. La frequenza dell'onda riflessa può essere calcolata come
 
 $$f' = f \cdot \frac{c + v_s}{c - v_s}.$$
 
-Ciò che Amdo sente è la sovrapposizione dell'onda originale e dell'onda riflessa. Questo è noto come frequenza di battimento,
-che può essere calcolata come
+Ciò che Amdo sente è la sovrapposizione dell'onda originale e dell'onda riflessa. Questo fenomeno è noto come frequenza di battimento, che può essere calcolata come
 
 $$f_\text{beat} = \frac{|f - f'|}{2} = f \cdot \frac{v_s}{c - v_s}.$$
 
-Nota inoltre che, poiché l'ampiezza del volume è sempre positiva, la frequenza di battimento è raddoppiata nella
-percezione. Quindi abbiamo $f_\text{beat} = 5\ \text{Hz}$, il che porta a
+Si noti inoltre che, poiché l'ampiezza del volume è sempre positiva, la frequenza di battimento viene percepita raddoppiata. Pertanto, abbiamo $f_\text{beat} = 5\ \text{Hz}$, il che porta a
 
 $$v_s = \frac{f_\text{beat} \cdot c}{f + f_\text{beat}} \approx 1.6\ \text{m/s}.$$
 
-Nota che uno spostamento Doppler si verifica quando Amdo si muove verso la parete.
-Calcolo della frequenza dell'onda riflessa usando l'effetto Doppler.
-Menzionare che si verifica una frequenza di battimento a causa della sovrapposizione dell'onda originale e di quella riflessa.
-Formula per la frequenza di battimento.
-Calcolo finale della velocità $v_s$.
-Risultato numerico corretto.
-Sottrarre 0.5 punti nel caso in cui lo studente assuma che $f_\text{beat} = 10\ \text{Hz}$ invece di $5\ \text{Hz}$, o non noti che la
-frequenza è raddoppiata nella percezione.
-Se si considerano entrambi gli effetti si ottiene lo stesso risultato e quindi si deve assegnare il punteggio pieno. (Quale
-metodo si sceglie dipende da come si definisce la frequenza di battimento.)
-Parte B. Ingresso nel bosco
-i. Amdo cammina lungo il bosco, in cui uno dei suoi amici fischia anch'esso a $1000\ \text{Hz}$.
-Il suo amico sta fermo, tuttavia tra Amdo e il suo amico si trovano due alberi,
-con un diametro $d = 0.2\ \text{m}$ e una distanza di $b = 0.9\ \text{m}$ l'uno dall'altro. Amdo cammina
-ora parallelamente agli alberi lungo il sentiero. Nel farlo sente un fischio pulsante.
-Determina in quanti punti lungo il sentiero Amdo non sente il fischio del suo amico,
-se gli alberi si trovano a una distanza $s \gg b$ dal sentiero.
-Sentiero
-b
-s
-L'amico di Amdo
-La lunghezza d'onda $\lambda$ dell'onda sonora può essere calcolata usando l'equazione delle onde:
+Si noti che si verifica uno spostamento Doppler quando Amdo si muove verso il muro. Si calcola la frequenza dell'onda riflessa utilizzando l'effetto Doppler. Si menziona che si verifica una frequenza di battimento a causa della sovrapposizione dell'onda originale e di quella riflessa. Formula per la frequenza di battimento. Calcolo finale della velocità $v_s$. Risultato numerico corretto. Sottrarre 0,5 punti nel caso in cui lo studente assuma che $f_\text{beat} = 10\ \text{Hz}$ invece di $5\ \text{Hz}$, oppure non si accorga che la frequenza viene raddoppiata nella percezione. Se entrambi gli effetti vengono considerati, si ottiene lo stesso risultato e pertanto si dovrebbero assegnare tutti i punti. (La scelta del metodo dipende da come viene definita la frequenza di battimento.) Parte B. Ingresso nel bosco i. Amdo corre lungo il bosco, nel quale uno dei suoi amici fischia anch'egli con $1000\ \text{Hz}$. Il suo amico sta fermo, tuttavia tra Amdo e il suo amico si trovano due alberi, con un diametro $d = 0.2\ \text{m}$ e una distanza reciproca di $b = 0.9\ \text{m}$. Ora Amdo corre parallelamente agli alberi lungo il sentiero. Durante la corsa, sente un fischio pulsante. Determina in quanti punti lungo il sentiero Amdo non sente il fischio del suo amico, se gli alberi si trovano a $s \gg b$ di distanza dal sentiero. Sentiero b s Amico di Amdo La lunghezza d'onda $\lambda$ dell'onda sonora può essere calcolata utilizzando l'equazione d'onda:
 
 $$\lambda = \frac{c}{f}.$$
 
-Per il principio di Babinet, la configurazione è equivalente ad avere due fenditure di larghezza $d$ e distanza $b$ tra loro.
-La configurazione rappresenta quindi un classico esperimento di interferenza a doppia fenditura, in cui la condizione per l'interferenza
-distruttiva è data da
+Secondo il principio di Babinet, la configurazione è equivalente all'avere due fenditure di larghezza $d$ e distanza tra loro pari a $b$. La configurazione rappresenta quindi un classico esperimento di interferenza a doppia fenditura, in cui la condizione per l'interferenza distruttiva è data da
 
 $$b \sin(\theta) = \left(n + \frac{1}{2}\right)\lambda \qquad n = 0, 1, 2, \dots,$$
 
-dove $\theta$ è l'angolo tra l'asse centrale e la direzione verso il punto di interferenza distruttiva. Per
-trovare il numero di punti lungo il sentiero in cui Amdo non sente alcun suono, dobbiamo trovare il valore massimo
-di $n$ tale che
+Dove $\theta$ è l'angolo tra l'asse centrale e la direzione verso il punto di interferenza distruttiva. Per determinare il numero di punti lungo il percorso in cui Amdo non sente alcun suono, dobbiamo trovare il valore massimo di $n$ tale che
 
 $$\sin(\theta) \leq 1 \implies \left(n + \frac{1}{2}\right)\lambda \leq b.$$
 
-Risolvendo per $n$, otteniamo
+Risolvendo rispetto a $n$, otteniamo
 
 $$n \leq \frac{b}{\lambda} - \frac{1}{2} = 2.2.$$
 
-Quindi, i possibili valori di $n$ sono 0, 1, 2, portando a un totale di 6 punti lungo il sentiero in cui Amdo non sente
-alcun suono, poiché ogni valore di $n$ corrisponde a due punti (uno su ciascun lato dell'asse centrale).
-Calcolo della lunghezza d'onda dell'onda sonora.
-Riconoscere la configurazione come un problema di interferenza a doppia fenditura usando il principio di Babinet.
-Scrivere la condizione per l'interferenza distruttiva.
-Risolvere per il valore massimo di $n$ che soddisfa la condizione di interferenza distruttiva.
-Risultato numerico finale corretto di 6 punti.
-Esercizio breve 4.6: Spazio-tempo
-La teoria della relatività ristretta di Albert Einstein si basa sul postulato fondamentale che
-nulla può propagarsi più velocemente della velocità della luce. In questo esercizio vogliamo
-mostrare l'invarianza dell'intervallo spazio-tempo con l'aiuto della velocità della luce.
-Parte A. Definizione
-Per prima cosa vogliamo dare delle definizioni, che useremo in seguito.
-i. L'intervallo spazio-tempo svolge un ruolo centrale nella relatività ristretta.
-Scrivi l'equazione per l'intervallo spazio-tempo $\Delta s$ tra due eventi $s$ e $s'$.
-Suggerimento: l'intervallo spazio-tempo è la differenza tra i quadrati delle distanze temporali
-e spaziali tra i due eventi.
-L'intervallo spazio-tempo è dato da: $(\Delta s)^2 = (c\Delta t)^2 - (\Delta x)^2 - (\Delta y)^2 - (\Delta z)^2$
-Oppure $ds^2 = c\, dt^2 - dx^2 - dy^2 - dz^2$ (Entrambe corrette)
-ii. Definisci la trasformazione di Lorentz in tutte e 4 le componenti spazio-tempo per un boost
-con velocità $v$ nella direzione $y$. Nota che un boost con velocità $\vec{v}$ è un
-passaggio a un sistema di riferimento che si muove con velocità $\vec{v}$ rispetto al sistema
-attuale.
-Suggerimento: usa il fattore di Lorentz $\gamma = \frac{1}{\sqrt{1-\beta^2}}$, con $\beta = \frac{v}{c}$.
-Per la componente temporale abbiamo: $t' = \gamma\left(t - \frac{v}{c^2}y\right)$
-Per la componente spaziale nella direzione del boost (y) abbiamo: $y' = \gamma(y - vt)$
-Per la componente spaziale nelle altre direzioni abbiamo: $x' = x$ e $z' = z$
-Sottrarre 0.5 punti se il boost è nella direzione sbagliata ma le definizioni sono corrette.
-Parte B. Velocità della luce
-Usiamo ora le definizioni della sotto-domanda precedente per eseguire dei calcoli.
-Consideriamo l'accensione di una lampada nel punto spazio-tempo $(0, 0, 0, 0)$.
-Poiché la luce si propaga in tutte le direzioni con la velocità della luce, forma una sfera.
-In un sistema di riferimento in cui la lampada si muove con velocità costante,
-anche la luce emessa si propaga in tutte le direzioni con la velocità della luce
-(questo è uno dei postulati della relatività ristretta). Nelle seguenti sotto-domande
-mostreremo che un intervallo spazio-tempo è invariante sotto una trasformazione
-di Lorentz.
-i. Considera la sfera di luce della lampada, che si propaga in tutte le dimensioni spaziali in un sistema di riferimento
-in quiete rispetto alla lampada. Considera i due eventi
-in $s_1 = (0, 0, 0, 0)$ e $s_2 = (t, x, y, z)$, quando la luce raggiunge per la prima volta il punto $(x, y, z)$, e
-calcola l'intervallo spazio-tempo. Mostra che l'intervallo spazio-tempo si annulla.
-Poniamo $\Delta t = t - t_0$ con $t_0 = 0$ quindi $\Delta t = t$ e lo stesso per x,y,z per una notazione più semplice. Per ogni punto
-sulla superficie della sfera al tempo $t$ possiamo mettere in relazione la velocità e la distanza come: $c \cdot t = \sqrt{x^2 + y^2 + z^2}$
-Inserendo questo nella definizione di intervallo spazio-tempo si ottiene: $(\Delta s)^2 = (\sqrt{x^2 + y^2 + z^2})^2 - x^2 - y^2 - z^2 = x^2 + y^2 + z^2 - x^2 - y^2 - z^2 = 0$ come desiderato.
+Pertanto, i valori possibili per $n$ sono 0, 1, 2, il che porta a un totale di 6 punti lungo il percorso in cui Amdo non sente alcun suono, poiché ciascun valore di $n$ corrisponde a due punti (uno su ciascun lato dell'asse centrale). Si calcola la lunghezza d'onda dell'onda sonora. Si riconosce che la configurazione costituisce un problema di interferenza a doppia fenditura, utilizzando il principio di Babinet. Si scrive la condizione per l'interferenza distruttiva. Si determina il valore massimo di $n$ che soddisfa la condizione di interferenza distruttiva. Risultato numerico finale corretto: 6 punti. Esercizio breve 4.6: Spazio-tempo. La teoria della relatività speciale di Albert Einstein si basa sul postulato fondamentale secondo cui nulla può propagarsi più velocemente della velocità della luce. In questo esercizio vogliamo dimostrare l'invarianza dell'intervallo spazio-temporale mediante la velocità della luce. Parte A. Definizione. Innanzitutto vogliamo fornire delle definizioni che utilizzeremo in seguito. i. L'intervallo spazio-temporale svolge un ruolo centrale nella teoria della relatività speciale. Scrivi l'equazione per l'intervallo spazio-temporale $\Delta s$ tra due eventi $s$ e $s'$. Nota: l'intervallo spazio-temporale è la differenza tra i quadrati delle distanze temporali e spaziali tra i due eventi. L'intervallo spazio-temporale è dato da: $(\Delta s)^2 = (c\Delta t)^2 - (\Delta x)^2 - (\Delta y)^2 - (\Delta z)^2$ oppure $ds^2 = c\, dt^2 - dx^2 - dy^2 - dz^2$ (entrambi corretti). ii. Definisci la trasformazione di Lorentz per tutte e 4 le componenti spazio-temporali, per un boost con velocità $v$ nella direzione $y$. Si noti che un boost con velocità $\vec{v}$ rappresenta un passaggio a un sistema di riferimento che si muove con velocità $\vec{v}$ rispetto al sistema attuale. Nota: utilizza il fattore di Lorentz $\gamma = \frac{1}{\sqrt{1-\beta^2}}$, con $\beta = \frac{v}{c}$. Per la componente temporale si ha: $t' = \gamma\left(t - \frac{v}{c^2}y\right)$. Per la componente spaziale nella direzione del boost (y) si ha: $y' = \gamma(y - vt)$. Per le componenti spaziali nelle altre direzioni si ha: $x' = x$ e $z' = z$. Si sottraggono 0,5 punti se il boost è nella direzione sbagliata ma le definizioni sono corrette. Parte B. Velocità della luce. Ora utilizziamo le definizioni della parte precedente per effettuare dei calcoli. Consideriamo l'accensione di una lampada nel punto spazio-temporale $(0, 0, 0, 0)$. Poiché la luce si propaga a velocità della luce in tutte le direzioni, forma una sfera. In un sistema di riferimento in cui la lampada si muove a velocità costante, anche la luce emessa si propaga in tutte le direzioni a velocità della luce (questo è uno dei postulati della teoria della relatività speciale). Nei seguenti sottoproblemi mostreremo che un intervallo spazio-temporale è invariante sotto una trasformazione di Lorentz. i. Si consideri la sfera luminosa della lampada, che in un sistema di riferimento fermo rispetto alla lampada si propaga in tutte le dimensioni spaziali. Si considerino i due eventi in $s_1 = (0, 0, 0, 0)$ e $s_2 = (t, x, y, z)$, quando la luce raggiunge per la prima volta il punto $(x, y, z)$, e si calcoli l'intervallo spazio-temporale. Si mostri che l'intervallo spazio-temporale si annulla. Diciamo $\Delta t = t - t_0$ con $t_0 = 0$, quindi $\Delta t = t$, e lo stesso per x, y, z per una notazione più semplice. Per qualsiasi punto sulla superficie della sfera al tempo $t$, possiamo mettere in relazione velocità e distanza come segue: $c \cdot t = \sqrt{x^2 + y^2 + z^2}$. Sostituendo ciò nella definizione dell'intervallo spazio-temporale si ottiene: $(\Delta s)^2 = (\sqrt{x^2 + y^2 + z^2})^2 - x^2 - y^2 - z^2 = x^2 + y^2 + z^2 - x^2 - y^2 - z^2 = 0$, come desiderato.
 
 **Topic:** [[Thermodynamics]], [[Oscillations & Waves]], [[Special Relativity]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Superposition Principle (metodo)|Superposition Principle]], [[Lorentz Transformation (metodo)|Lorentz Transformation]], [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]]

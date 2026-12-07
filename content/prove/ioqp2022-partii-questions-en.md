@@ -69,7 +69,7 @@ Compare the above times and distances by inserting an appropriate sign (from amo
 
 <div class="qlang-split" data-lang="it"></div>
 
-Un blocco di massa $m = 0.1\ \text{kg}$ è attaccato a una molla (una estremità fissata al muro) con costante molla $k = 50\ \text{N m}^{-1}$. Il blocco scivola su una tavolota' orizzontale lungo l'asse x. Supponiamo che sia i coefficienti di attrito cinetico $(\mu_k)$ che statico $(\mu_s)$ siano uguali e costanti $(\mu_k = \mu_s = \mu = 0.25)$. Il blocco viene inizialmente spostato a $x_0 = 0.1\ \text{m}$ dalla posizione non allungata (lunga normale della molla, $x = 0$) della molla e rilasciato dal riposo come mostrato di seguito. Non si deve prendere in considerazione alcuna resistenza all'aria. Prendete l'accelerazione $g$ dovuta alla gravità da $10\ \text{m/s}^2$.
+Un blocco di massa $m = 0.1\ \text{kg}$ è collegato a una molla (un'estremità fissata al muro) con costante elastica $k = 50\ \text{N m}^{-1}$. Il blocco scorre su un tavolo orizzontale ruvido lungo l'asse x. Si assuma che entrambi i coefficienti, quello di attrito dinamico $(\mu_k)$ e quello di attrito statico $(\mu_s)$, siano uguali e costanti $(\mu_k = \mu_s = \mu = 0.25)$. Inizialmente il blocco viene spostato di $x_0 = 0.1\ \text{m}$ rispetto alla posizione a molla non deformata (lunghezza naturale della molla, $x = 0$) e viene lasciato andare da fermo, come mostrato di seguito. Si trascuri ogni resistenza dell'aria. Si prenda l'accelerazione $g$ dovuta alla gravità pari a $10\ \text{m/s}^2$.
 
 ```tikz
 \begin{document}
@@ -79,7 +79,7 @@ Un blocco di massa $m = 0.1\ \text{kg}$ è attaccato a una molla (una estremità
   % wall (hatched)
   \draw[thick] (0,0) -- (0,1.4);
   \foreach \y in {0,0.2,...,1.3} {\draw (-0.25,\y) -- (0,\y+0.25);}
-% molla (a spirale)
+  % spring (coil)
   \draw[thick,decorate,decoration={coil,aspect=0.6,segment length=4mm,amplitude=3mm}] (0,0.9) -- (8.4,0.9);
   % connector to block
   \draw[thick] (8.4,0.9) -- (9.0,0.9);
@@ -95,23 +95,18 @@ Un blocco di massa $m = 0.1\ \text{kg}$ è attaccato a una molla (una estremità
 \end{document}
 ```
 
-a) [3 punti] Quante volte $(n)$ il blocco attraverserà la posizione non allungata prima di riposare definitivamente?
+(a) [3 punti] Quante volte $(n)$ il blocco attraverserà la posizione di riposo non deformata prima di fermarsi definitivamente?
 
-b) [1 marchio] Determinare la distanza totale $D$ percorsa dal blocco prima di riposare.
+(b) [1 punto] Determina la distanza totale $D$ percorsa dal blocco prima di fermarsi.
 
-(c) [6 punti] Dividiamo un'oscillazione completa del blocco, partendo da una condizione di molla completamente allungata, in quattro tratti distinti, che richiedono i seguenti tempi in ordine:
-(i) $t_1$: tempo necessario per il movimento del blocco dalla posizione completamente allungata alla posizione non allungata;
-(ii) $t_2$: tempo necessario per il blocco di spostarsi dalla posizione non allungata alla posizione completamente compressa,
-(iii) $t_3$: tempo necessario per il movimento del blocco da posizione completamente compressa a posizione non allungata;
-(iv) $t_4$: tempo necessario per il movimento del blocco dalla posizione non allungata alla posizione completamente allungata.
-La distanza percorsa durante gli intervalli di cui sopra deve essere rispettivamente $d_1$, $d_2$, $d_3$ e $d_4$. Inoltre, $T_1$ e $T_2$ siano il tempo necessario per completare rispettivamente le prime e le seconde oscillazioni, a partire dal spostamento iniziale, $x_0$.
-Confronta i tempi e le distanze di cui sopra inserendo un segno appropriato (solo fra $<$, $>$ o $=$) tra le quantità indicate in ciascuna delle caselle di seguito. Si noti che verrà penalizzato per 0,5 punti per ogni risposta errata in questa parte. Non devi giustificare la tua risposta.
+(c) [6 punti] Dividiamo un'oscillazione completa del blocco, partendo da una condizione di massima estensione della molla, in quattro tratti distinti, richiedendo i seguenti tempi in ordine:
+(i) $t_1$: tempo impiegato dal blocco per spostarsi dalla posizione completamente tesa a quella non tesa, (ii) $t_2$: tempo impiegato dal blocco per spostarsi dalla posizione non tesa a quella completamente compressa, (iii) $t_3$: tempo impiegato dal blocco per spostarsi dalla posizione completamente compressa a quella non tesa, (iv) $t_4$: tempo impiegato dal blocco per spostarsi dalla posizione non tesa a quella completamente tesa. Sia $d_1$, $d_2$, $d_3$ e $d_4$, rispettivamente, la distanza percorsa durante gli intervalli sopra indicati. Inoltre, siano $T_1$ e $T_2$ i tempi impiegati per completare la prima e la seconda oscillazione, rispettivamente, a partire dallo spostamento iniziale $x_0$. Confronta i tempi e le distanze sopra indicati inserendo un segno appropriato (solo tra $<$, $>$ o $=$) tra le grandezze date in ciascuna delle caselle sottostanti. Tieni presente che in questa parte verrai penalizzato di 0,5 punti per ogni risposta errata. Non è necessario giustificare la tua risposta.
 
 | $t_1$ $\square$ $t_2$ | $t_2$ $\square$ $t_3$ | $t_1$ $\square$ $t_3$ |
 |---|---|---|
 | $d_1$ $\square$ $d_2$ | $d_2$ $\square$ $d_4$ | $T_1$ $\square$ $T_2$ |
 
-d) [2 punti] Tracciare qualitativamente il spostamento $x$ dalla posizione non allungata rispetto al tempo $t$.
+(d) [2 punti] Traccia qualitativamente il grafico dello spostamento $x$ rispetto alla posizione a riposo in funzione del tempo $t$.
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -164,7 +159,7 @@ Density $\rho$ of air outside the fireball = $1.22\ \text{kg/m}^3$.
 
 <div class="qlang-split" data-lang="it"></div>
 
-La prima esplosione di una bomba atomica fu quella dell'esperimento Trinity nel Nuovo Messico nel 1945. Questa esplosione rilasciò una quantità molto grande di energia $E$, creando una palla di fuoco in espansione (conosciuta come la palla di fuoco di Trinity). Una foto di questa palla di fuoco, scattata $0.025\ \text{s}$ dopo l'esplosione, è mostrata nella foto qui sotto.
+La prima esplosione di una bomba atomica fu la prova della Trinità nel Nuovo Messico nel 1945. This explosion released a very large amount of energy $E$ which created an expanding fireball (known as the Trinity fireball). Una foto di questa palla di fuoco presa $0.025\ \text{s}$ dopo l'esplosione è mostrata nella foto qui sotto.
 
 <!--fig:start-->
 **Quesito 2**

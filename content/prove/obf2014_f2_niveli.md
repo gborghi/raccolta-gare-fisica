@@ -9,7 +9,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2014 Nível I — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,object/atom"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2014 Nível I — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,object/atom,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -64,7 +64,7 @@ b) Qual è la distanza tra gli atomi 1 e 3? (non dimenticare la unità di lunghe
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2014 Nível I — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,object/atom"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2014 Nível I — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,object/atom,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -113,7 +113,7 @@ Question 2
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2014 Nível I — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,object/atom"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2014 Nível I — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,object/atom,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -162,7 +162,7 @@ b) Quale è il terzo vicinato dell'atomo 1?
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2014 Nível I — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,object/sphere,object/disk"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2014 Nível I — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,object/sphere,object/disk,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -220,7 +220,7 @@ What is the highest packing density pattern?
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2014 Nível I — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2014 Nível I — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -263,7 +263,7 @@ Let's imagine a situation on the plan. What is the geometrical shape of the figu
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2014 Nível I — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2014 Nível I — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -302,13 +302,13 @@ b) Qual è la distanza tra i due torcedori (in linea retta)?
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 6 Two fans are in a football stadium when they see the referee whistling to determine the closing of the match. After $0{,}250\ \text{s}$, fan A hears the judge's whistle; fan B hears after $0{,}155\ \text{s}$. It is known that the lines of sight of the fans to the judge form between them $90°$. Calculate:
+**Question 6 –** Two fans are in a football stadium when they see the referee put the whistle to their mouth to signal the end of the match. After $0{,}250\ \text{s}$, fan A hears the referee's whistle; fan B, however, hears it after $0{,}155\ \text{s}$. It is known that the fans' lines of sight to the referee form an angle of $90°$ with each other. Calculate:
 
-(a) What is the distance from the fans to the judge?
+a) What are the distances from the fans to the referee?
 
-(b) What is the distance between the two fans (in a straight line)?
+b) What is the distance between the two fans (in a straight line)?
 
-*(Use: speed of sound in the air $= 340\ \text{m/s}$.) *
+*(Use: speed of sound in air $= 340\ \text{m/s}$.)*
 
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -318,7 +318,7 @@ Question 6 Two fans are in a football stadium when they see the referee whistlin
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2014 Nível I — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,object/ball"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2014 Nível I — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,object/ball,topic/conservation-of-energy,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -373,7 +373,7 @@ b) Qual è la velocità della palla immediatamente dopo l'impatto?
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2014 Nível I — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,object/droplet"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2014 Nível I — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,object/droplet,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 

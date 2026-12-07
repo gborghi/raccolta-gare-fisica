@@ -29,7 +29,7 @@ In seguito si mette in moto il sistema applicando, al cilindro di sinistra, una 
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Symmetry Argument (metodo)|Symmetry Argument]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Cylinder (object)|Cylinder]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1RqrohBHoaNS8_7Tke77qJZUINMwVPDXV/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1gFi1EOMfBGnilJvRN9Fpt5gjV0OVgCxD/view)
 
@@ -48,6 +48,10 @@ Subsequently, the system is set into motion by applying to the leftmost cylinder
 
 2. What is the range of values that the force accelerating the system can assume without causing the structure to collapse?
 
+**Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Symmetry Argument (metodo)|Symmetry Argument]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Rope-String (object)|Rope/String]]
 **Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1gFi1EOMfBGnilJvRN9Fpt5gjV0OVgCxD/view)
 
 
@@ -88,6 +92,10 @@ The volume of the gas is initially doubled through a quasi-static isothermal tra
 
 ![[teo08tst_Q02_f1.png]]
 
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[Ideal Gas Law (metodo)|Ideal Gas Law]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Gas (object)|Gas]], [[Heat Engine (object)|Heat Engine]]
 **Answer:** **13.4%** · [Soluzioni (PDF)](https://drive.google.com/file/d/1gFi1EOMfBGnilJvRN9Fpt5gjV0OVgCxD/view)
 
 
@@ -141,41 +149,39 @@ Nota: Può essere utile ricordare che $\frac{1}{1+x} \approx 1 - x$ quando $x \l
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PROBLEM no. 3 – Elasticity Tests** (100 Points)
+**PROBLEM No. 3 – Elasticity Tests** (100 Points)
 
-In this problem, a simplified model is used to study the elasticity of a crystalline material.  
-We suppose that in the absence of external forces, the material consists of a cubic lattice of atoms which interact via an interatomic potential energy that, as a function of the interatomic distance $r$, has this form:
+In this problem, we want to study the elasticity of a crystalline material using a simplified model. Suppose we have a material that, in the absence of external forces, consists of a cubic lattice of atoms interacting via an interatomic potential energy which, as the interatomic distance $r$ varies, has the following form:
 
-$$
-U(r) = U_0 \frac{r_0^4}{r^4} - 2 U_0 \frac{r_0^2}{r^2}
-$$
+$$ U(r) = U_0 \frac{r_0^4}{r^4} - 2 U_0 \frac{r_0^2}{r^2} $$
 
-with $U_0 = 5 \text{ eV}$; $r_0 = 0.3 \text{ nm}$.  
-For simplicity, only the interaction of each atom with its nearest neighbors is considered; thus, interactions between atoms located at opposite ends of a lattice diagonal are neglected. This is a rather drastic simplification, since it is precisely the interaction with second nearest neighbors that holds the solid together.
+with $U_0 = 5 \text{ eV}$; $r_0 = 0.3 \text{ nm}$. For simplicity, consider only the interaction of each atom with its nearest neighbours; thus, neglect the interaction between atoms located at the ends of a lattice diagonal. This is a rather drastic simplification, since it is precisely the interaction with the second-neighbour atoms that holds the solid together.
 
-1. Draw, in a qualitative manner and as a function of the interatomic distance $r$, the graph of the potential energy $U(r)$ and that of the corresponding interatomic force between neighboring atoms $f(r)$, which can be deduced from the first.
+1. Qualitatively, and as a function of the interatomic distance $r$, plot the graph of the potential energy $U(r)$ and that of the corresponding interaction force between neighboring atoms $f(r)$, which can be derived from the former.
+2. State what the equilibrium distance between the atoms is, and at which distances the force is attractive or repulsive.
 
-2. State what is the equilibrium distance between atoms, and for which distances the force becomes attractive or repulsive.
+When a tensile force perpendicular to a lattice plane is applied to one face of the crystal while the opposite face is fixed to a support, the crystal deforms and elongates in the direction of the force. Let $F$ be the magnitude of the force, $A$ be the area of the surface to which the force is applied, $L$ be the length of the crystal in the direction of the force, and $\Delta L$ be its elongation due to the applied force.
 
-By applying a tensile force perpendicular to a crystal plane, while the opposite face is fixed to a support, the crystal deforms by elongating in the direction of the force. Let $F$ be the magnitude of the force, $A$ the area of the surface to which the force is applied, $L$ the length of the crystal in the direction of the force, and $\Delta L$ the elongation caused by the applied force.
+The quantity $F/A$ is called “stress”, and the relative elongation $\Delta L/L$ is called “strain”. For small deformations, the ratio of these two quantities is constant and is a material property known as “Young's modulus”:
 
-The quantity $F/A$ is called "stress", and the relative elongation $\Delta L/L$ is called "strain". The ratio between these two quantities, for small deformations, is constant and represents a material property known as the "Young's modulus":
+$$ E = \left| \frac{F/A}{\Delta L/L} \right|. $$
 
-$$
-E = \left| \frac{F/A}{\Delta L/L} \right|.
-$$
+Calculate:
 
-Compute:
+3. the Young's modulus of the material;
+4. the deformation when the solid is at the point of rupture;
+5. The effort required to reach failure.
 
-3. the Young's modulus of the material;  
-4. the strain when the solid is at the point of fracture;  
-5. the stress required to reach fracture.
-
-Note: It may be useful to recall that $\frac{1}{1+x} \approx 1 - x$ when $x \ll 1$.
+Note: It may be helpful to remember that $\frac{1}{1+x} \approx 1 - x$ when $x \ll 1$.
 
 ![[teo08tst_Q03_f1.png]]
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1gFi1EOMfBGnilJvRN9Fpt5gjV0OVgCxD/view)
+**Topic:** [[Elasticity & Materials]], [[Newtonian Mechanics]]
+**Metodi:** [[Stress-Strain Analysis (metodo)|Stress-Strain Analysis]], [[Hooke's Law (metodo)|Hooke's Law]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Atom (object)|Atom]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1RqrohBHoaNS8_7Tke77qJZUINMwVPDXV/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1gFi1EOMfBGnilJvRN9Fpt5gjV0OVgCxD/view)
 
 
 
@@ -231,25 +237,25 @@ fax: 041.584.1272 e-mail: olifis@libero.it
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PROBLEM no. 4 – Ever-smaller Capacitors** (65 Points)
+**PROBLEM No. 4 – Ever Smaller Capacitors** (65 Points)
 
-The capacitance of a capacitor in which the thickness $d$ of the dielectric is very small compared to the dimensions of the plates (the condition may be stated as $d^2 \ll S$, with $S$ being the surface area of the plates) can always be calculated as that of a parallel-plate capacitor.
+The capacitance of a capacitor in which the thickness $d$ of the dielectric is very small relative to the dimensions of the plates (this condition can be stated as $d^2 \ll S$, with $S$ being the surface area of the plates) can always be calculated as that of a capacitor with flat, parallel plates.
 
-1. After having determined the expression for the capacitance of a spherical capacitor in vacuum ($\varepsilon_r = 1$) whose plates have radii $R_1$ and $R_2$, verify the previous statement when the condition $R_2 - R_1 \ll R_1$ is satisfied.
+1. After determining the expression for the capacitance of a spherical capacitor in a vacuum ($\varepsilon_r = 1$) whose electrodes have radii $R_1$ and $R_2$, verify the preceding statement when the condition $R_2 - R_1 \ll R_1$ is satisfied.
 
-Now consider a capacitor (for which the aforementioned condition holds, so that it may be regarded as a parallel-plate capacitor) in which half the volume is occupied by the plates and half by an insulating material characterized by a relative permittivity ($\varepsilon_r > 1$) and dielectric strength ($E_m$), defined as the maximum electric field that the dielectric can withstand without being punctured—and thus destroyed—by a discharge.
+Consider now a capacitor (for which the said condition holds, so that it can be treated as a parallel-plate capacitor) in which half of the volume consists of the plates and half of the insulating material characterized by the relative dielectric constant ($\varepsilon_r > 1$) and the dielectric strength ($E_m$), defined as the maximum electric field that the dielectric can withstand without a discharge passing through it—and thereby destroying it.
 
-A capacitor is in turn identified by two characteristic parameters: the capacitance $C$ and the maximum operating voltage $V_{\text{max}}$.
+A capacitor, in turn, is characterized by two parameters: the capacitance $C$ and the maximum operating voltage $V_{\text{max}}$.
 
-N.B. To avoid confusion between the voltage, i.e., the potential difference $V$ applied across the plates, and the volume of the capacitor, the latter will be indicated—uncommonly—with the letter $\Delta$.
+N.B. To avoid confusing the voltage, i.e. the potential difference $V$ applied between the electrodes, with the volume of the capacitor, the latter will be designated—unusually—by the letter $\Delta$.
 
-2. Show that the volume $\Delta$ of a capacitor with capacitance $C$ and maximum operating voltage $V_{\text{max}}$, cannot be less than a minimum value. Find $\Delta_{\text{min}}$ as a function of the two dielectric’s characteristic properties $\varepsilon_r$ and $E_m$.
+2. Show that the volume $\Delta$ of a capacitor with capacitance $C$ and maximum operating voltage $V_{\text{max}}$ cannot be less than a minimum. Find $\Delta_{\text{min}}$ as a function of the two characteristic properties of the dielectric, $\varepsilon_r$ and $E_m$.
 
-3. Which of the following dielectric materials would allow for the production of capacitors with minimum volume?
+3. Which of the following dielectric materials would make it possible to produce capacitors with the minimum volume?
 
 | Material | $\varepsilon_r$ | $E_m$ [kV/mm] |
 | :--- | :--- | :--- |
-| 1. Paraffined paper | 2.5 | 50 |
+| 1. Paraffinated paper | 2.5 | 50 |
 | 2. Ceramic | 60 | 15 |
 | 3. Mica | 8 | 90 |
 | 4. Polystyrene | 2.6 | 50 |
@@ -257,14 +263,17 @@ N.B. To avoid confusion between the voltage, i.e., the potential difference $V$ 
 | 6. Epoxy resin | 4 | 35 |
 | 7. Teflon | 2.2 | 20 |
 
-NOTE: The data reported in the table are purely indicative and, in some cases, refer to particular samples of different materials; for example, various types of resins or ceramics may have characteristics significantly different from those indicated here.
+NOTE: The data presented in the table are purely indicative and, in some cases, refer to particular samples of the various materials; for example, different types of resins or ceramics may have properties considerably different from those indicated here.
 
-4. Among those listed above, which dielectric material could be considered to have been used in the fabrication of a capacitor with capacitance $4.7\ \mu\text{F}$, able to withstand an operating voltage of $50\ \text{V}$, and having the shape of a small rectangular prism measuring $10 \times 10 \times 2\ \text{mm}^3$?
+4. Among those listed above, which dielectric can be considered to have been used to make a capacitor of $4.7\ \mu\text{F}$ that withstands an operating voltage of $50\ \text{V}$ and is shaped like a small parallelepiped of $10 \times 10 \times 2\ \text{mm}^3$?
 
 Material produced by the group
 
-Secretariat of the Italian Physics Olympiad  
-at Liceo Scientifico “U. Morin”, MESTRE (VE)  
-fax: 041.584.1272 e-mail: olifis@libero.it
+Secretariat of the Italian Physics Olympiads at the "U. Morin" Scientific Lyceum, MESTRE (VE) Fax: 041.584.1272 Email: olifis@libero.it
 
+**Topic:** [[Electrostatics]]
+**Metodi:** [[Gauss's Law (metodo)|Gauss's Law]], [[Electric Potential Method (metodo)|Electric Potential Method]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Capacitor (object)|Capacitor]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1RqrohBHoaNS8_7Tke77qJZUINMwVPDXV/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1gFi1EOMfBGnilJvRN9Fpt5gjV0OVgCxD/view)

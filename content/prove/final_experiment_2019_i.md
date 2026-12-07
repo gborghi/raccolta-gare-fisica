@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Svizzera 2019 — Quesito 1" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Ottica,object/pipe-tube,object/tank-container"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Svizzera 2019 — Quesito 1" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Ottica,object/pipe-tube,object/tank-container,topic/fluid-mechanics,topic/thermodynamics,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -105,7 +105,7 @@ cilindrica.
 **Topic:** [[Fluid Mechanics]], [[Thermodynamics]], [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Error Propagation (competenza)|Error Propagation]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1A7DlSpoDJlm499RCJ7FpZDmYIG8McGNT/view)
 
 
@@ -113,71 +113,55 @@ cilindrica.
 
 **Final**
 
-Physics Olympiad 2019
+2019 Physics Olympiad
 
 Final
 
-Aarau, March 16, 2019
+Aarau, 16.3.2019
 
-Experimental Exercise
-Determine the density of the oil
+Experimental Exercise: Determine the Density of Oil
 
-Duration: 150 minutes (2½ hours)
+Duration: 150 minutes (2 1⁄2 hours)
 
 Maximum points: 48
 
-Allowed aids
+Help permissions
 
 Non-programmable calculator
 
-Writing and drawing materials
+Materials for writing and drawing
 
-This experiment is based on an idea proposed during the APhO 2000. Part (c) was developed by the Physics Olympiad.
+This experiment is based on the idea proposed during APhO 2000. Part (c) was developed by the Physics Olympiads.
 
-Physics Olympiad 2019
-Experiment
-CH-2019 i
+2019 Physics Olympiad Experiment CH-2019 i
 
 Page 2 of 2
 
-Materials
-Test tube
-Container (capacity 1 liter, height 180 mm)
-Ruler (Aluminum)
-2 disposable pipettes
-Absorbent paper
-Water (density $1.00\cdot10^3\ \text{kg/m}^3$), in bottle
-Oil (in bottle), refractive index $n = 1.462$
-Graph paper (millimeter grid)
-Dice/bolts
-Multimeter with cable
-Beaker
+Material: test tube, container (capacity 1 liter, height 180 mm), ruler (aluminum), 2 disposable pipettes, absorbent paper, water (density $1.00\cdot10^3\ \text{kg/m}^3$), in a bottle, oil (in a bottle), refractive index $n = 1.462$, graph paper, nuts/bolts, multimeter with cable, beaker
 
-Exercise
-In this experiment, you must determine the density of the oil provided to you, without considering the dimensions of the test tubes. To achieve this goal, solve the following tasks:
+Exercise: In this experiment, you must determine the density of the oil provided to you, without taking the dimensions of the test tubes into account. To achieve this objective, solve the following tasks:
 
-(a) (12 Pt.) Observe how changing the amount of water in the test tube affects its depth of immersion. Plot this relationship graphically. For this part, use only water.
+(a) (12 pts.) Observe how a change in the amount of water in the test tube affects its
+Diving depth. Graphically represent this relationship. For this part, use only water.
 
-(b) (12 Pt.) Derive mathematically the relationship between the measured quantities in part (a). (A formal derivation procedure is required)
+(b) (12 pts.) Mathematically derive the relationship between the quantities measured in part (a). (Required
+a formal derivation procedure)
 
-In task (a), you will have noticed that the measurement range is limited by a stability issue.
+In task (a), you will have realized that the measurement range is limited by a stability problem.
 
-(c) (12 Pt) What measures can be adopted to extend the measurement range for the analysis described in (a)? Determine, using only water, the maximum achievable measurement range with these measures. Illustrate the results graphically.
+(c) (12 Pt) What measures can be used to extend the measurement range for
+The analysis described in (a)? Determine (using only water) the maximum possible measurement range thanks to these measures. Illustrate the results graphically.
 
-- **D.** (12 Pt.) Using the results obtained in tasks (a), **B**, and (c), determine the density of the oil under investigation by means of measurements, providing an error estimate for the obtained value.
+- **D.** (12 Pt.) Using the results obtained in tasks (a),
+- **B.** e (c), determine the density of the oil in
+question by means of measurements, with an estimate of the error for the value obtained.
 
-The solution must include:
-- Clear presentation of the theory used to evaluate measurement data (task (b), derivation with comments)
-- Description of the measurement method, highlighting key points
-- The obtained value for the oil’s density
-- An error estimate for the determined oil density (task (d))
-- Necessary graphical representations
+The solution must include a clear presentation of the theory for evaluating measurement data (task (b), derivation with comments), a description of the measurement method highlighting the important points, the value obtained for the oil density, an estimate of the error for the obtained oil density (task (d)), and the necessary graphical representations.
 
-Tips:
-First, read and study the entire exercise carefully. Plan your experiment!
-Water and oil must never be placed simultaneously in the test tube, nor mixed.
-Before pouring the oil into the test tube, ensure it is completely dry.
-The internal and external diameter of the test tube may be considered constant in its cylindrical section.
-All nuts/bolts have identical mass.
-Work carefully and cleanly. Oil is harmless (e.g., skin contact is safe).
-Do not drop any object into the test tube; it could be damaged.
+Tips: First of all, read/study the exercise thoroughly. Plan your experiment! Water and oil must never be put into the test tube at the same time, and must never be mixed. Before the oil is poured into the test tube, the test tube must be dried. In the cylindrical part, the inner and outer diameters of the test tube can be considered constant. All nuts/bolts have the same mass. Work neatly. The oil is harmless (e.g., contact with the skin). Do not let any objects fall into the test tube—it could be damaged.
+
+**Topic:** [[Fluid Mechanics]], [[Thermodynamics]], [[Order-of-Magnitude Estimation]]
+**Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Error Propagation (competenza)|Error Propagation]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Tank-Container (object)|Tank/Container]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1A7DlSpoDJlm499RCJ7FpZDmYIG8McGNT/view)

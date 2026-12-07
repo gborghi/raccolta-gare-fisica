@@ -12,6 +12,14 @@ pdf: gare di altri paesi/Germania/Rund1/49_IPhO_2018_1Rd_Aufgaben_Loesungen.pdf
 generator: llm-extracted
 tags:
   - kg/prova
+  - topic/oscillations-e-waves
+  - topic/fluid-mechanics
+  - topic/nuclear-e-particle-physics
+  - topic/newtonian-mechanics
+  - topic/conservation-of-momentum
+  - topic/conservation-of-energy
+  - topic/geometric-optics
+  - topic/thermodynamics
 title: '[IPhO-DE-1Rd 2018 Round 1]'
 ---
 

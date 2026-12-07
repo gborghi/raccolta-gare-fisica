@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2019 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,object/battery,object/resistor,object/pipe-tube"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2019 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,object/battery,object/resistor,object/pipe-tube,topic/geometric-optics,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -91,148 +91,148 @@ g) Mediante un tratamiento estadístico, calcula el valor más fiable de la tran
 **Topic:** [[Geometric Optics]], [[Circuits]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Statistical Averaging (metodo)|Statistical Averaging]], [[Error Propagation (metodo)|Error Propagation]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]]
-**Objects:** [[Battery (object)|Battery]], [[Resistor (object)|Resistor]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Battery (object)|Battery]], [[Resistor (object)|Resistor]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/19HeIsyvGYADA4dv3ehZ9-7UzOHwlpfsr/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Prova sperimentale: Assorbimento della luce da un filtro neutro**
+**Prova sperimentale: assorbimento della luce da parte di un filtro neutro**
 
 **Obiettivo**
 
-A volte è interessante ridurre l'intensità di un fascio di luce, per cui si può utilizzare un filtro commerciale di gelatina. Quando un fascio di luce di intensità $I_0$ incide su una delle facce piatte del filtro, parte della luce viene trasmessa e viene emessa dall'altra faccia con una intensità inferiore $I_1$.
+A volte è utile ridurre l'intensità di un fascio di luce; a tale scopo si può utilizzare un filtro in gelatina disponibile in commercio. Quando un fascio di luce di intensità $I_0$ incide su una delle facce piane del filtro, una parte della luce viene trasmessa ed esce dall'altra faccia con un'intensità inferiore, $I_1$.
 
-L'intensità luminosa è ridotta di un fattore $T$ inferiore all'unità, denominato **trasmissione** del filtro:
+L'intensità luminosa viene ridotta di un fattore $T$, minore di uno, denominato **trasmittanza** del filtro:
 
 $$T = \frac{I_1}{I_0} \quad (1)$$
 
-L'obiettivo di questo test sperimentale è determinare la trasmissione di un filtro neutro (con $T$ approssimativamente indipendente dalla lunghezza d'onda in visibile) da due diverse procedure.
+L'obiettivo di questa prova sperimentale è determinare la trasmittanza di un filtro neutro (con $T$ approssimativamente indipendente dalla lunghezza d'onda nel visibile) mediante due procedimenti diversi.
 
 **Modello teorico**
 
-Considerando (1), quando il fascio di luce passa attraverso un insieme di filtri $n$ uguali, l'intensità trasmessa finale è:
+Tenendo conto di (1), quando il fascio di luce attraversa un insieme di $n$ filtri identici, l'intensità trasmessa finale è:
 
 $$I_n = T^n I_0 \quad (2)$$
 
-Questa intensità trasmessa viene misurata con un fotodettore. Supponiamo che la differenza di potenziale $V$ tra i loro terminali di uscita sia direttamente proporzionale a tale intensità. In seguito, l'espressione (2) si trasforma in:
+Questa intensità trasmessa viene misurata con un fotodettore. Si supporrà che la differenza di potenziale $V$ tra i suoi terminali di uscita sia direttamente proporzionale a tale intensità. Di conseguenza, l'espressione (2) si trasforma in:
 
 $$V_n = T^n V_0 \quad (3)$$
 
-dove $V_n$ è la lettura del voltometro quando vengono inseriti $n$ filtri.
+dove $V_n$ è la lettura del voltmetro quando vengono interposti $n$ filtri.
 
-**Processo sperimentale**
+**Procedimento sperimentale**
 
-Il sistema è costituito da due circuiti: il primo è costituito da una pila, una resistenza e un led che agisce come emettitore di luce, e il secondo lo costituisce un altro led, che agisce come fotodettore, collegato a un polímetro in funzione di voltometro. I due circuiti sono accoppiati otticamente mediante un tubo per mantenere fissa la distanza tra emittente e rilevatore e per visualizzare la luce ambientale. Il tubo ha un foro trasversale in cui vengono inseriti i filtri.
+Il sistema è costituito da due circuiti: il primo è formato da una pila, una resistenza e un LED che funge da emettitore di luce; il secondo è costituito da un altro LED, che funge da fotodetettore, collegato a un multimetro impiegato come voltmetro. I due circuiti sono accoppiati otticamente mediante un tubo, per mantenere fissa la distanza tra emettitore e rilevatore e per schermare la luce ambientale. Il tubo presenta una fenditura trasversale in cui vengono inseriti i filtri.
 
 **Prima procedura per determinare $T$**
 
-Senza filtri nel tubo ($n = 0$) viene annotato il valore indicato dal voltometro, $V_0$. Si inserisce un filtro nella ranura ($n = 1$) e si misura $V_1$, ecc. fino a accumulare otto filtri. I risultati sono:
+Senza alcun filtro nella fessura del tubo ($n = 0$), si registra il valore indicato dal voltmetro, $V_0$. Si colloca un filtro nella fessura ($n = 1$) e si effettua la misurazione $V_1$, ecc., fino ad accumulare otto filtri. I risultati sono:
 
 | $n$ | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 |---|---|---|---|---|---|---|---|---|---|
 | $V_n$ (mV) | 277 | 192 | 131 | 89 | 60 | 40 | 26 | 17 | 11 |
 
-a) Trasforma l'espressione (3) per ottenere una dipendenza lineare tra una funzione di $V_n$ e $n$. (Aiuto: prendere logaritmi in (3).)
+a) Trasforma l'espressione (3) per ottenere una dipendenza lineare tra una funzione di $V_n$ e $n$. (Aiuto: prendi i logaritmi nell'espressione (3).)
 
-b) Rappresenta graficamente in carta millimetrica i punti corrispondenti a questa dipendenza lineare, con $n$ in abcissi.
+b) Rappresenta graficamente su carta millimetrata i punti corrispondenti a questa dipendenza lineare, con $n$ in ascisse.
 
-c) Determina la pendice $p$ della retta che meglio si adatta a tali punti.
+c) Determina la pendenza $p$ della retta che meglio si adatta a quei punti.
 
-d) Dalla risultato precedente, deduce il valore di trasmissione di un filtro, $T$.
+d) A partire dal risultato precedente, determina il valore della trasmittanza di un filtro, $T$.
 
-e) Estimare l'incertezza di $T$.
+e) Fai una stima dell'incertezza di $T$.
 
-**Seconda procedura per determinare $T$**
+Seconda procedura per determinare $T$
 
-La trasmissione di un filtro può anche essere determinata da due misure consecutive con filtri $n$ e $n+1$. Considerando (3), è evidente che:
+La trasmittanza di un filtro può essere determinata anche a partire da due misurazioni consecutive con filtri $n$ e $n+1$. Tenendo conto di (3), è evidente che:
 
 $$T = \frac{V_{n+1}}{V_n} \quad (4)$$
 
-f) Applicando (4) a coppie consecutive delle nove misure $V_0, V_1 \dots V_8$, si calcolano gli otto valori corrispondenti di $T$.
+f) Applicando (4) a coppie consecutive delle nove misure $V_0, V_1 \dots V_8$, calcola i corrispondenti otto valori di $T$.
 
-g) Calcola con un trattamento statistico il valore più affidabile della trasmissione $T$ di un filtro e il suo margine di incertezza.
+g) Mediante un trattamento statistico, calcola il valore più affidabile della trasmittanza $T$ di un filtro, e la sua fascia di incertezza.
 
 <!--fig:start-->
 ![[_attachments/2019 prueba_experimental_2019/2019 prueba_experimental_2019_p1_f1.png]]
-*Raggio di luce attraverso filtro gelatinoso: I0 a I1*
+*Raggio di luce attraverso un filtro di gelatina: I0 a I1*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2019 prueba_experimental_2019/2019 prueba_experimental_2019_p1_f2.png]]
-*Circuito: emittente LED, rilevatore LED, voltmeter*
+*Circuito: emettitore LED, rilevatore LED, voltmetro*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2019 prueba_experimental_2019/2019 prueba_experimental_2019_p2_f3.png]]
-*Optical coupling tube with filter slot*
+*Tubo di accoppiamento ottico con fessura per filtro*
 <!--fig:end-->
 
 **Topic:** [[Geometric Optics]], [[Circuits]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Statistical Averaging (metodo)|Statistical Averaging]], [[Error Propagation (metodo)|Error Propagation]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]]
-**Objects:** [[Battery (object)|Battery]], [[Resistor (object)|Resistor]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Battery (object)|Battery]], [[Resistor (object)|Resistor]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/19HeIsyvGYADA4dv3ehZ9-7UzOHwlpfsr/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Experimental test: Light absorption by a neutral filter**
+**Experimental test: Light absorption by a neutral-density filter**
 
 **Objective**
 
-It is sometimes useful to reduce the intensity of a beam of light, for which a commercial gelatin filter may be used. When a beam of light of $I_0$ intensity hits one of the flat faces of the filter, some of the light is transmitted and emerges from the other face with a lower intensity $I_1$.
+Sometimes it is desirable to reduce the intensity of a light beam, and a commercial gelatin filter can be used for this purpose. When a light beam of intensity $I_0$ strikes one of the flat faces of the filter, part of the light is transmitted and emerges from the other face with a lower intensity $I_1$.
 
-La intensidad luminosa se ve reducida en un factor $T$, menor que la unidad, denominado **transmitancia** del filtro:
+The luminous intensity is reduced by a factor $T$, which is less than unity and is called the filter's **transmittance**:
 
 $$T = \frac{I_1}{I_0} \quad (1)$$
 
-The objective of this experimental test is to determine the transmittance of a neutral filter (with $T$ approximately independent of the wavelength in the visible medium) by two different procedures.
+The purpose of this experimental test is to determine the transmittance of a neutral filter (with $T$ approximately independent of wavelength in the visible range) by two different methods.
 
-**Theoretical model**
+Theoretical Model
 
-Whereas (1) when the beam of light passes through a set of $n$ identical filters, the final transmitted intensity is:
+Taking (1) into account, when the light beam passes through a set of $n$ identical filters, the final transmitted intensity is:
 
 $$I_n = T^n I_0 \quad (2)$$
 
-This transmitted intensity is measured with a photodetector. Assume that the potential difference $V$ between their output terminals is directly proportional to that intensity. The expression (2) is therefore transformed into:
+This transmitted intensity is measured with a photodetector. We will assume that the potential difference $V$ between its output terminals is directly proportional to said intensity. Consequently, expression (2) becomes:
 
 $$V_n = T^n V_0 \quad (3)$$
 
-where $V_n$ is the read of the voltmeter when $n$ filters are intercepted.
+where $V_n$ is the voltmeter reading when $n$ filters are inserted.
 
 **Experimental procedure**
 
-The system consists of two circuits: the first is made up of a battery, a resistor and an LED that acts as a light emitting device, and the second is another LED, which acts as a photodetector, connected to a polymer in terms of voltmeter. The two circuits are optically coupled by a tube to maintain the distance between the emitter and detector and to screen the ambient light. The tube has a transverse groove into which the filters are placed.
+The system consists of two circuits: the first comprises a battery, a resistor, and an LED that acts as a light emitter; the second consists of another LED, which acts as a photodetector, connected to a multimeter operating as a voltmeter. The two circuits are optically coupled by means of a tube to keep the distance between the emitter and the detector fixed and to shield out ambient light. The tube has a transverse slot in which the filters are placed.
 
-**First procedure to determine $T$**
+First procedure for determining $T$
 
-Without any filter in the tube groove ($n = 0$) the value indicated by the voltmeter, $V_0$ is noted. A filter is placed in the slot ($n = 1$) and the measurement $V_1$ is taken, etc. I'm going to build up eight filters. The results are:
+With no filter in the tube slot ($n = 0$), the value indicated by the voltmeter, $V_0$, is recorded. A filter is placed in the slot ($n = 1$), and the measurement $V_1$ is taken, and so on until eight filters have been accumulated. The results are:
 
 | $n$ | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 |---|---|---|---|---|---|---|---|---|---|
 | $V_n$ (mV) | 277 | 192 | 131 | 89 | 60 | 40 | 26 | 17 | 11 |
 
-(a) Transform the expression (3) to obtain a linear dependence between a function of $V_n$ and $n$. (Help: take logarithms in (3).)
+a) Transform expression (3) to obtain a linear dependence between a function of $V_n$ and $n$. (Hint: take logarithms in (3).)
 
-(b) Graphically depicts on millimeter paper the points corresponding to this linear dependence, with $n$ in abscises.
+b) Graphically represent on graph paper the points corresponding to this linear relationship, with $n$ on the abscissas.
 
-(c) Determine the slope $p$ of the straight line that best fits those points.
+c) Determine the slope $p$ of the line that best fits those points.
 
-(d) From the previous result, deduct the transmittance value of a filter, $T$.
+d) Based on the previous result, deduce the value of the transmittance of a filter, $T$.
 
-(e) Estimate the uncertainty of $T$.
+e) Estimate the uncertainty of $T$.
 
-**Second procedure to determine $T$**
+Second Procedure for Determining $T$
 
-The transmittance of a filter can also be determined from two consecutive measurements with $n$ and $n+1$ filters. In view of (3), it is clear that:
+The transmittance of a filter can also be determined from two consecutive measurements with $n$ and $n+1$ filters. Taking (3) into account, it is evident that:
 
 $$T = \frac{V_{n+1}}{V_n} \quad (4)$$
 
-(f) Applying (4) to consecutive pairs of the nine measures $V_0, V_1 \dots V_8$, calculate the corresponding eight values of $T$.
+f) Applying (4) to consecutive pairs of the nine measurements $V_0, V_1 \dots V_8$, calculate the corresponding eight values of $T$.
 
-(g) By statistical treatment, calculate the most reliable value of the transmittance $T$ of a filter and its margin of uncertainty.
+g) Using statistical treatment, calculate the most reliable value of the transmittance $T$ of a filter, along with its uncertainty interval.
 
 <!--fig:start-->
 ![[_attachments/2019 prueba_experimental_2019/2019 prueba_experimental_2019_p1_f1.png]]
-*Light beam through gelatine filter: I0 to I1*
+*Light beam through gelatin filter: I0 to I1*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2019 prueba_experimental_2019/2019 prueba_experimental_2019_p1_f2.png]]
@@ -246,5 +246,5 @@ $$T = \frac{V_{n+1}}{V_n} \quad (4)$$
 **Topic:** [[Geometric Optics]], [[Circuits]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Statistical Averaging (metodo)|Statistical Averaging]], [[Error Propagation (metodo)|Error Propagation]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]]
-**Objects:** [[Battery (object)|Battery]], [[Resistor (object)|Resistor]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Battery (object)|Battery]], [[Resistor (object)|Resistor]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/19HeIsyvGYADA4dv3ehZ9-7UzOHwlpfsr/view)

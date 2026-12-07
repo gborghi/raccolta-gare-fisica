@@ -60,11 +60,11 @@ Questo problema è composto da tre parti indipendenti.
 
 ![[IZhO-2019-Theory_eng_p2_f1.png]]
 
-Un cilindro verticale di raggio $R$ è fissato su una superficie orizzontale liscia. Su di esso è avvolto strettamente un filo la cui estremità libera ha lunghezza $l_0$ ed è collegata a un piccolo dischetto di massa $m$. Inizialmente, al dischetto viene data una velocità orizzontale $v$, perpendicolare al filo (vedi figura). Quanto tempo ci vorrà perché il filo si rompa, se la massima forza di tensione che può sopportare è $T$?
+Un cilindro verticale di raggio $R$ è fissato su una superficie orizzontale liscia. Un filo è avvolto strettamente attorno al cilindro; l'estremità libera del filo ha lunghezza $l_0$ ed è attaccata a un piccolo dischetto di massa $m$. Inizialmente al dischetto viene impressa una velocità orizzontale $v$, perpendicolare al filo (vedi figura). Quanto tempo ci vorrà perché il filo si strappi, se la forza di tensione massima che il filo può sopportare è $T$?
 
 ### Problema 1B (3,0 punti)
 
-Un corpo si raffredda nell’aria in modo tale che la rapidità dello scambio di calore sia proporzionale alla differenza di temperatura tra il corpo e l’aria. Il grafico sottostante mostra la dipendenza della temperatura del corpo nel tempo. Determinare la temperatura dell’aria.
+Un corpo si raffredda nell'aria in modo che la velocità di trasferimento del calore sia proporzionale alla differenza di temperatura tra il corpo e l'aria. Il grafico sottostante mostra la dipendenza della temperatura del corpo dal tempo. Determina la temperatura dell'aria.
 
 ![[IZhO-2019-Theory_eng_p2_f2.png]]
 
@@ -72,7 +72,11 @@ Un corpo si raffredda nell’aria in modo tale che la rapidità dello scambio di
 
 ![[IZhO-2019-Theory_eng_p2_f3.png]]
 
-Il circuito equivalente di una sorgente reale di tensione alternata la cui frequenza è $\omega = 1,00\cdot10^{3}\ \mathrm{s^{-1}}$ è costituito da una sorgente ideale di tensione con ampiezza $U = 15,0\ \mathrm{V}$, da un resistore la cui resistenza è $r = 2019$ Ohm e da un condensatore la cui capacità è $C = 100\ \mu\mathrm{F}$. Diversi circuiti composti da resistori, condensatori e bobine possono essere collegati alla sorgente come carico. Proporre un circuito di carico che assicuri la massima potenza termica sviluppata nel carico stesso. Disegnare schematicamente il circuito di carico e stimare i parametri dei suoi elementi. Se si trovano più soluzioni, indicare la più semplice. Trovare anche la potenza massima che può essere sviluppata nel carico.
+Il circuito equivalente di una sorgente reale di tensione alternata di frequenza $\omega = 1.00\cdot10^{3}\ \mathrm{s^{-1}}$ è costituito da una sorgente di tensione ideale con ampiezza $U = 15.0\ \mathrm{V}$, da un resistore con resistenza $r = 2019$ ohm e da un condensatore con capacità $C = 100\ \mu\mathrm{F}$. Altre configurazioni di resistori, condensatori e bobine possono essere collegate alla sorgente come carico. Proponi un circuito di carico che assicuri il massimo della potenza termica dissipata all'interno dello stesso carico. Disegna in modo schematico il tuo circuito di carico e valuta i parametri dei suoi elementi. Se hai trovato diverse soluzioni, fornisci la più semplice. Determina inoltre la potenza massima che può essere generata nel carico.
+
+**Topic:** [[Newtonian Mechanics]], [[Thermodynamics]], [[Circuits]]
+**Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Differential Equations (metodo)|Differential Equations]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 
 
 
@@ -144,56 +148,60 @@ A thin ring of radius $R$ is charged uniformly along its length by a charge $q$.
 
 **Problema 2. Conduttori in un campo elettrico (10,0 punti)**
 
-Quando un conduttore viene posto in un campo elettrico esterno costante, sulla sua superficie appaiono cariche elettriche. Questo fenomeno è chiamato induzione elettrostatica, e le cariche stesse vengono definite indotte. Tale fenomeno si spiega con la presenza di un gran numero di portatori di carica liberi all’interno del conduttore, solitamente elettroni, i quali possono muoversi liberamente.
+Quando un conduttore viene collocato in un campo elettrico esterno costante, sulla sua superficie compaiono cariche elettriche. Questo fenomeno è chiamato induzione elettrostatica, e le cariche stesse vengono allora definite indotte. Il fenomeno si spiega con il gran numero di portatori di carica liberi presenti nel conduttore, di solito elettroni, i quali possono muoversi liberamente all'interno di esso.
 
-La distribuzione delle cariche indotte su un conduttore di forma arbitraria può essere piuttosto complessa, ma valgono le seguenti affermazioni:
+La distribuzione delle cariche indotte per un conduttore di forma arbitraria può essere piuttosto complessa, ma le seguenti affermazioni valgono:
 
-1) L’intensità del campo elettrico all’interno del conduttore è esattamente zero;
-2) L’intensità del campo elettrico vicino alla superficie del conduttore è diretta lungo la normale della superficie stessa;
-3) Le cariche indotte si trovano esclusivamente sulla superficie del conduttore;
-4) Tutti i punti del conduttore presentano lo stesso potenziale elettrico.
+1) L'intensità del campo elettrico all'interno del conduttore è esattamente zero;
+2) L'intensità del campo elettrico in prossimità della superficie del conduttore è diretta lungo la normale alla superficie;
+3) Le cariche indotte si trovano soltanto sulla superficie del conduttore;
+4) Tutti i punti del conduttore hanno lo stesso potenziale elettrico.
 
-In questo problema consideriamo diversi metodi per calcolare i campi elettrici in presenza di conduttori e li applichiamo a una situazione fisica specifica. Si consideri nota la costante dielettrica del vuoto $\varepsilon_0$.
+In questo problema, consideriamo diversi metodi per calcolare i campi elettrici in presenza di conduttori e li applichiamo a una specifica situazione fisica. Si consideri nota la permittività del vuoto $\varepsilon_0$.
 
 ### Sfera conduttiva e carica puntiforme
 
-Una sfera conduttrice di raggio $R$ è collegata alla terra e una carica puntiforme $q$ viene posta a una distanza $l$ da essa. In questo caso, come già accennato in precedenza, sulla superficie della sfera si formano cariche indotte che alterano il campo elettrico generato dalla carica puntiforme $q$. Per analizzare questa situazione è applicabile il metodo delle immagini, la cui essenza può essere descritta come segue: il campo elettrico esterno alla sfera può essere rappresentato come sovrapposizione del campo generato dalla carica puntiforme $q$ e di quello di una carica fittizia anch’essa puntiforme, denominata $Q$, posizionata all’interno della sfera a una distanza $a$ dal suo centro e lungo la linea che collega il punto in cui si trova la carica $q$ al centro stesso della sfera. Per calcolare il campo elettrico totale, utilizziamo il sistema di coordinate cartesiane nel piano rappresentato nella figura sottostante; tale sistema è sufficiente, poiché la situazione presenta simmetria assiale.
+Una sfera conduttrice di raggio $R$ è messa a terra e una carica puntiforme $q$ è posta a una distanza $l$ da essa. In questo caso, in accordo con quanto precede, sulla superficie della sfera compaiono cariche indotte che distorcono il campo elettrico della carica puntiforme $q$. Il metodo delle immagini è applicabile a questa situazione, la cui essenza è descritta come segue. Il campo elettrico all'esterno della sfera può essere rappresentato come sovrapposizione del campo della carica puntiforme $q$ e del campo di una certa carica puntiforme fittizia $Q$, posta da qualche parte all'interno della sfera a una distanza $a$ dal suo centro e sulla retta che congiunge la carica puntiforme $q$ con il centro della sfera. Per valutare il campo elettrico totale, utilizziamo il sistema di coordinate cartesiane sul piano mostrato nella figura sottostante. Ciò è del tutto sufficiente, poiché il sistema presenta simmetria assiale.
 
 ![[IZhO-2019-Theory_eng_p3_f4.png]]
 
-**2.1** Calcolare il potenziale del campo elettrico in un punto qualsiasi $A$ le cui coordinate sono $(x, y)$ e che si trova all’esterno della sfera. Esprimere la risposta in termini di $q, Q, l, a, x, y, \varepsilon_0$.
+**2.1** Calcola il potenziale del campo elettrico in un punto arbitrario $A$ avente coordinate $(x, y)$ e situato all'esterno della sfera. Esprimi il risultato in termini di $q, Q, l, a, x, y, \varepsilon_0$.
 
-**2.2** Utilizzando l’espressione ottenuta in 2.1, calcolare il potenziale del campo elettrico sulla superficie della sfera. Esprimere la risposta in termini di $q, Q, l, a, x, R, \varepsilon_0$.
+**2.2** Utilizzando l'espressione sopra indicata, calcola il potenziale del campo elettrico sulla superficie della sfera. Esprimi il risultato in termini di $q, Q, l, a, x, R, \varepsilon_0$.
 
-**2.3** Utilizzando la risposta ottenuta in 2.2, determinare la carica $Q$ e la distanza $a$, esprimendole in termini di $q, l, R$.
+**2.3** Utilizzando la tua risposta a 2.2, determina la carica $Q$ e la distanza $a$, esprimendole in termini di $q, l, R$.
 
-**2.4** Calcolare il lavoro $A$ necessario per spostare molto lentamente la carica puntiforme $q$ fino a l’infinito. Esprimere la risposta in termini di $q, l, R, \varepsilon_0$.
+**2.4** Calcola il lavoro $A$ che deve essere compiuto sulla carica puntiforme $q$ per spostarla molto lentamente all'infinito. Esprimi la risposta in funzione di $q, l, R, \varepsilon_0$.
 
-**2.5** Determinare l’energia di interazione $W$ delle cariche indotte tra loro ed esprimerla in termini di $q, l, R, \varepsilon_0$.
+**2.5** Determina l'energia di interazione $W$ delle cariche indotte tra loro ed esprimetela in funzione di $q, l, R, \varepsilon_0$.
 
 ### Sfera conduttrice in un campo elettrico uniforme
 
-Una sfera conduttrice di raggio $R$ viene posta in un campo elettrico esterno uniforme di intensità $E_0$. In questo caso, il campo delle cariche elettriche indotte può essere rappresentato come sovrapposizione dei campi di due sfere fittizie cariche uniformemente, dello stesso raggio $R$, poste a una distanza molto piccola $a \ll R$ l’una dall’altra. La carica netta di queste due sfere è, naturalmente, zero in base alla legge di conservazione della carica; pertanto, si può assumere che una delle due sia carica con la densità $\rho$ e l’altra con la densità $-\rho$.
+Una sfera conduttrice di raggio $R$ è collocata in un campo elettrico esterno uniforme di intensità $E_0$. In questo caso, il campo delle cariche elettriche indotte può essere rappresentato come sovrapposizione del campo di due sfere fittizie uniformemente cariche, aventi lo stesso raggio $R$ e poste a una distanza molto piccola $a \ll R$ l'una dall'altra. La carica netta di queste due sfere è, naturalmente, nulla per via della legge di conservazione della carica; pertanto, si può supporre che una di esse sia caricata con la densità di carica volumica $\rho$, mentre l'altra debba essere caricata con la densità di carica volumica $-\rho$.
 
 ![[IZhO-2019-Theory_eng_p4_f5.png]]
 
-**2.6** Calcolare l’intensità del campo elettrico $E_\rho$ all’interno di una sfera carica uniformemente, la cui densità di carica volumetrica è $\rho$, a una distanza $r$ dal suo centro. Esprimere la risposta in termini di $\rho, r, \varepsilon_0$.
+**2.6** Calcola l'intensità del campo elettrico $E_\rho$ all'interno di una sfera uniformemente carica con densità di carica volumica $\rho$, a una distanza $r$ dal suo centro. Esprimi il risultato in termini di $\rho, r, \varepsilon_0$.
 
-**2.7** Calcolare l’intensità del campo elettrico nella regione di intersezione delle due sfere fittizie descritte sopra. Esprimere la risposta in termini di $\rho, a, \varepsilon_0$.
+**2.7** Calcola l'intensità del campo elettrico nel punto di intersezione dei due globi fittizi menzionati sopra. Esprimi la risposta in termini di $\rho, a, \varepsilon_0$.
 
-**2.8** Determinare la densità di carica superficiale indotta $\sigma$ in funzione dell’angolo $\theta$ indicato nella figura sopra. Esprimere la risposta in termini di $E_0, \theta, \varepsilon_0$.
+**2.8** Determina la densità superficiale delle cariche indotte $\sigma$ in funzione dell'angolo $\theta$ mostrato nella figura sopra. Esprimi la risposta in termini di $E_0, \theta, \varepsilon_0$.
 
-**2.9** Calcolare il campo elettrico $E$ all’esterno della sfera, in prossimità del suo punto di superficie caratterizzato dall’angolo $\theta$. Esprimere la risposta in termini di $E_0, \theta$.
+**2.9** Determina il campo elettrico $E$ all'esterno della sfera e immediatamente vicino al suo punto di superficie caratterizzato dall'angolo $\theta$. Esprimi la risposta in termini di $E_0, \theta$.
 
-### Sfera conduttrice e anello carico
+### Sfera conduttiva e anello carico
 
-Un sottile anello di raggio $R$ è caricato uniformemente lungo tutta la sua lunghezza con una carica $q$. Una piccola sfera conduttrice non carica, di raggio $r$ e massa $m$, può scorrere senza attrito lungo un lungo ago non conduttore che coincide con l’asse dell’anello.
+Un anello sottile di raggio $R$ è caricato uniformemente lungo la propria lunghezza con una carica $q$. Una piccola sfera conduttrice non carica, di raggio $r$ e massa $m$, può scorrere senza attrito lungo l'asta lunga non conduttrice, che coincide con l'asse dell'anello.
 
 ![[IZhO-2019-Theory_eng_p4_f6.png]]
 
-**2.10** Calcolare la frequenza $\omega$ delle piccole oscillazioni della sfera vicino alla sua posizione di equilibrio sull’ago. Esprimere la risposta in termini di $q, R, r, m, \varepsilon_0$.
+**2.10** Calcola la frequenza $\omega$ delle piccole oscillazioni della sfera vicino alla sua posizione di equilibrio sull'ago. Esprimi la risposta in termini di $q, R, r, m, \varepsilon_0$.
 
-**2.11** La sfera si trova inizialmente al centro dell’anello ed è ferma. Determinare il lavoro $A$ che deve essere compiuto per spingere molto lentamente la sfera lungo l’ago fino all’infinito. Esprimere la risposta in termini di $q, R, r, \varepsilon_0$.
+**2.11** Inizialmente la sfera si trova al centro dell'anello ed è ferma. Determina il lavoro $A$ che deve essere compiuto per spingere molto lentamente la sfera lungo l'ago fino all'infinito. Esprimi la risposta in termini di $q, R, r, \varepsilon_0$.
+
+**Topic:** [[Electrostatics]]
+**Metodi:** [[Electric Potential Method (metodo)|Electric Potential Method]], [[Gauss's Law (metodo)|Gauss's Law]], [[Superposition Principle (metodo)|Superposition Principle]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 
 
 
@@ -441,3 +449,6 @@ In questa parte, assumiamo che il flusso di luce di pompaggio sia costante e non
 **3.13** Determinare il flusso laser in uscita dal risonatore in funzione del flusso di luce di pompaggio $I_0$, ed esprimerlo in termini del rapporto $\eta = I_0/I_{0,th}$, noto come «superamento della soglia», nonché delle caratteristiche molecolari. Tracciare un grafico del flusso laser in uscita dal risonatore in funzione di $\eta$.
 
 **3.14** Determinare il rendimento quantico $f = N_E/N_A$, cioè il rapporto tra il numero di fotoni $N_E$ che lasciano il risonatore per unità di tempo e il numero di fotoni $N_A$ assorbiti nel risonatore nello stesso lasso di tempo, in funzione del parametro $\eta$.
+**Topic:** [[Modern-Quantum Physics]], [[Wave Optics]]
+**Metodi:** [[Photon Energy Relation (metodo)|Photon Energy Relation]], [[Differential Equations (metodo)|Differential Equations]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]

@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Svizzera 2026 — Quesito 1" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Svizzera 2026 — Quesito 1" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -54,7 +54,7 @@ Calcola quanti litri di acqua cadono ogni anno nelle cascate del Reno.
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Svizzera 2026 — Quesito 2" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/planet"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Svizzera 2026 — Quesito 2" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/planet,topic/gravitation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -64,10 +64,13 @@ Calcola quanti litri di acqua cadono ogni anno nelle cascate del Reno.
 
 Three celestial objects approximated as point masses with the masses $m_1$, $m_2$ and $m_3$ are in a line at time $t_0$. The mass $m_2$ is in the centre. Between $m_1$ and $m_2$ and between $m_2$ and $m_3$ is a distance $r$, respectively. The initial velocities of $m_1$ and $m_3$ are opposite, perpendicular to the axis through the three centres of gravity, and have the same magnitude $v$. What is the maximum mass of $m_2$ so that a stable motion can be achieved?
 
-- **A.** $\dfrac{2Gc}{(m_1+m_3)^2 v^4}$
-- **B.** $\dfrac{Gc}{m_1 m_3 v^4}$
-- **C.** $\dfrac{m_1 m_3(m_1+m_3)\, r^4}{(m_1+m_3)\, Gv}$
-- **D.** None of the above answers are correct.
+(A) $\dfrac{2Gc}{(m_1+m_3)^2 v^4}$
+
+(B) $\dfrac{Gc}{m_1 m_3 v^4}$
+
+(C) $\dfrac{m_1 m_3(m_1+m_3)\, r^4}{(m_1+m_3)\, Gv}$
+
+(D) None of the above answers are correct.
 
 **Topic:** [[Gravitation]], [[Newtonian Mechanics]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Physical Modeling (metodo)|Physical Modeling]], [[Conservation of Energy (metodo)|Conservation of Energy]]
@@ -82,10 +85,13 @@ Three celestial objects approximated as point masses with the masses $m_1$, $m_2
 
 Tre oggetti celesti approssimati come masse puntine con le masse $m_1$, $m_2$ e $m_3$ sono in una linea temporale $t_0$. La massa $m_2$ è al centro. Tra $m_1$ e $m_2$ e tra $m_2$ e $m_3$ è una distanza $r$, rispettivamente. Le velocità iniziali di $m_1$ e $m_3$ sono opposte, perpendicolari all'asse attraverso i tre centri di gravità, e hanno la stessa magnitudine $v$. Qual è la massa massima di $m_2$ per ottenere un movimento stabile?
 
-- **A.** $\dfrac{2Gc}{(m_1+m_3)^2 v^4}$
-- **B.** $\dfrac{Gc}{m_1 m_3 v^4}$
-- **C.** $\dfrac{m_1 m_3(m_1+m_3)\, r^4}{(m_1+m_3)\, Gv}$
-- **D.** Nessuna delle risposte sopra esposte è corretta.
+(A) $\dfrac{2Gc}{(m_1+m_3)^2 v^4}$
+
+(B) $\dfrac{Gc}{m_1 m_3 v^4}$
+
+(C) $\dfrac{m_1 m_3(m_1+m_3)\, r^4}{(m_1+m_3)\, Gv}$
+
+(D) Nessuna delle risposte sopra esposte è corretta.
 
 **Topic:** [[Gravitation]], [[Newtonian Mechanics]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Physical Modeling (metodo)|Physical Modeling]], [[Conservation of Energy (metodo)|Conservation of Energy]]
@@ -95,7 +101,7 @@ Tre oggetti celesti approssimati come masse puntine con le masse $m_1$, $m_2$ e 
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Svizzera 2026 — Quesito 3" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/mirror"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Svizzera 2026 — Quesito 3" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/mirror,topic/geometric-optics,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -136,7 +142,7 @@ Due specchi semitransparenti, che riflettono ciascuno il 75% della luce incident
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Svizzera 2026 — Quesito 4" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Svizzera 2026 — Quesito 4" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -185,7 +191,7 @@ Una particella si muove in modo casuale tra le tre posizioni A, B e C. Da un pas
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Svizzera 2026 — Quesito 5" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/wheel"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Svizzera 2026 — Quesito 5" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/wheel,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -226,7 +232,7 @@ Una lavatrice ruota a 1500 rotazioni al minuto. Non appena viene spento, frenare
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Svizzera 2026 — Quesito 6" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/pendulum"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Svizzera 2026 — Quesito 6" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/pendulum,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -265,7 +271,7 @@ Un pendolo è sospeso al soffitto di un ascensore. Quando l'ascensore inizia ad 
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Svizzera 2026 — Quesito 7" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="Svizzera 2026 — Quesito 7" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,topic/newtonian-mechanics,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -330,7 +336,7 @@ Quali informazioni utilizza il powermeter per calcolare la potenza di Remco?
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="Svizzera 2026 — Quesito 8" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/beam,object/lever"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="Svizzera 2026 — Quesito 8" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/beam,object/lever,topic/rigid-body-statics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -379,7 +385,7 @@ Guarda la scala di raggi qui sotto. Cosa mostra la scala quando il peso sul lato
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="Svizzera 2026 — Quesito 9" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="Svizzera 2026 — Quesito 9" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -389,11 +395,15 @@ Guarda la scala di raggi qui sotto. Cosa mostra la scala quando il peso sul lato
 
 Alice goes up and down the Mont Blanc, rising $h = 4806\,\text{m}$ above sea level. On the ways up and down she averages a (horizontal) speed of $v_1$ and $v_2$ respectively. What can be said about the average speed $v$ of the whole trip?
 
-- **A.** $v = \dfrac{v_1 + v_2}{2}$
-- **B.** $v = \dfrac{v_1 + v_2}{2h}$
-- **C.** $v \leq \dfrac{v_1 + v_2}{2}$
-- **D.** $v > \dfrac{2v_1 v_2}{v_1 + v_2}$
-- **E.** $v < \dfrac{v_1 + v_2}{2h}$
+(A) $v = \dfrac{v_1 + v_2}{2}$
+
+(B) $v = \dfrac{v_1 + v_2}{2h}$
+
+(C) $v \leq \dfrac{v_1 + v_2}{2}$
+
+(D) $v > \dfrac{2v_1 v_2}{v_1 + v_2}$
+
+(E) $v < \dfrac{v_1 + v_2}{2h}$
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
@@ -404,15 +414,19 @@ Alice goes up and down the Mont Blanc, rising $h = 4806\,\text{m}$ above sea lev
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Question 1.9 (MC)**
+**Domanda 1.9 (MC)**
 
-Alice goes up and down the Mont Blanc, rising $h = 4806\,\text{m}$ above sea level. Per le rotte in su e in giù, ha una velocità media (orizzontale) rispettivamente di $v_1$ e $v_2$. Che cosa si può dire della velocità media $v$ di tutto il viaggio?
+Alice sale e scende dal Monte Bianco, raggiungendo un'altitudine di $h = 4806\,\text{m}$ sopra il livello del mare. Durante la salita e la discesa, la sua velocità (orizzontale) media è di $v_1$ e $v_2$ rispettivamente. Cosa si può dire della velocità media $v$ dell'intero viaggio?
 
-- **A.** $v = \dfrac{v_1 + v_2}{2}$
-- **B.** $v = \dfrac{v_1 + v_2}{2h}$
-- **C.** $v \leq \dfrac{v_1 + v_2}{2}$
-- **D.** $v > \dfrac{2v_1 v_2}{v_1 + v_2}$
-- **E.** $v < \dfrac{v_1 + v_2}{2h}$
+(A) $v = \dfrac{v_1 + v_2}{2}$
+
+(B) $v = \dfrac{v_1 + v_2}{2h}$
+
+(C) $v \leq \dfrac{v_1 + v_2}{2}$
+
+(D) $v > \dfrac{2v_1 v_2}{v_1 + v_2}$
+
+(E) $v < \dfrac{v_1 + v_2}{2h}$
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
@@ -422,7 +436,7 @@ Alice goes up and down the Mont Blanc, rising $h = 4806\,\text{m}$ above sea lev
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="Svizzera 2026 — Quesito 10" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/atom,object/electron,object/photon"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="Svizzera 2026 — Quesito 10" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/atom,object/electron,object/photon,topic/modern-quantum-physics,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -432,10 +446,13 @@ Alice goes up and down the Mont Blanc, rising $h = 4806\,\text{m}$ above sea lev
 
 When an electron in an excited atom makes a transition from a higher to a lower energy level, the atom emits light whose frequency is proportional to the energy difference between the two levels. Consider an atom with three energy states. Let the frequency of the light emitted during a transition from state $A$ to state $B$ be denoted by $f_{AB}$. What relationship holds among $f_{21}$, $f_{31}$ and $f_{32}$?
 
-- **A.** $f_{31} = f_{21} + f_{32}$
-- **B.** $2f_{31} = f_{32} + f_{21}$
-- **C.** $f_{31} = f_{32} - f_{21}$
-- **D.** $2f_{31} = f_{32} - f_{21}$
+(A) $f_{31} = f_{21} + f_{32}$
+
+(B) $2f_{31} = f_{32} + f_{21}$
+
+(C) $f_{31} = f_{32} - f_{21}$
+
+(D) $2f_{31} = f_{32} - f_{21}$
 
 **Topic:** [[Modern-Quantum Physics]], [[Astrophysics]]
 **Metodi:** [[Bohr Model & Quantization (metodo)|Bohr Model & Quantization]], [[Photon Energy Relation (metodo)|Photon Energy Relation]]
@@ -448,12 +465,15 @@ When an electron in an excited atom makes a transition from a higher to a lower 
 
 **Domanda 1.10 (MC)**
 
-Quando un elettrone in un atomo eccitato fa una transizione da un livello di energia più alto a un livello di energia più basso, l'atomo emette luce la cui frequenza è proporzionale alla differenza di energia tra i due livelli. Consideriamo un atomo con tre stati energetici. La frequenza della luce emessa durante la transizione dallo stato $A$ allo stato $B$ deve essere indicata da $f_{AB}$. Qual è la relazione tra $f_{21}$, $f_{31}$ e $f_{32}$?
+Quando un elettrone in un atomo eccitato compie una transizione da un livello energetico più alto a uno più basso, l'atomo emette luce la cui frequenza è proporzionale alla differenza di energia tra i due livelli. Si consideri un atomo con tre stati energetici. Sia $f_{AB}$ la frequenza della luce emessa durante una transizione dallo stato $A$ allo stato $B$. Quale relazione sussiste tra $f_{21}$, $f_{31}$ e $f_{32}$?
 
-- **A.** $f_{31} = f_{21} + f_{32}$
-- **B.** $2f_{31} = f_{32} + f_{21}$
-- **C.** $f_{31} = f_{32} - f_{21}$
-- **D.** $2f_{31} = f_{32} - f_{21}$
+(A) $f_{31} = f_{21} + f_{32}$
+
+(B) $2f_{31} = f_{32} + f_{21}$
+
+(C) $f_{31} = f_{32} - f_{21}$
+
+(D) $2f_{31} = f_{32} - f_{21}$
 
 **Topic:** [[Modern-Quantum Physics]], [[Astrophysics]]
 **Metodi:** [[Bohr Model & Quantization (metodo)|Bohr Model & Quantization]], [[Photon Energy Relation (metodo)|Photon Energy Relation]]
@@ -463,7 +483,7 @@ Quando un elettrone in un atomo eccitato fa una transizione da un livello di ene
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="Svizzera 2026 — Quesito 11" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="Svizzera 2026 — Quesito 11" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,topic/wave-optics,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -473,11 +493,15 @@ Quando un elettrone in un atomo eccitato fa una transizione da un livello di ene
 
 Why does the sky appear blue during the day?
 
-- **A.** Because nitrogen absorbs the other colours.
-- **B.** Because the sun emits blue light stronger than red light.
-- **C.** Because the water on earth makes the sky blue.
-- **D.** Because the ozone layer favours the transmission of blue light.
-- **E.** Because short-wavelength, visible light is scattered more strongly by the air molecules than long-wavelength light.
+(A) Because nitrogen absorbs the other colours.
+
+(B) Because the sun emits blue light stronger than red light.
+
+(C) Because the water on earth makes the sky blue.
+
+(D) Because the ozone layer favours the transmission of blue light.
+
+(E) Because short-wavelength, visible light is scattered more strongly by the air molecules than long-wavelength light.
 
 (F) Because violet is so strongly scattered that it is distributed in the sky and blue dominates.
 
@@ -518,7 +542,7 @@ D) Perché lo strato di ozono favorisce la trasmissione della luce blu.
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="Svizzera 2026 — Quesito 12" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="Svizzera 2026 — Quesito 12" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,topic/thermodynamics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -557,7 +581,7 @@ Un ghiacciaio si muove a una velocità costante sopra un sottosuolo. Considerate
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="Svizzera 2026 — Quesito 13" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="Svizzera 2026 — Quesito 13" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -612,7 +636,7 @@ Ti ricordi i miei resti del primo round? Non importa se non lo fai. Li ho riscal
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="Svizzera 2026 — Quesito 14" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="Svizzera 2026 — Quesito 14" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,topic/modern-quantum-physics,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -624,10 +648,13 @@ The heat capacity for solids is predicted by the Dulong-Petit law to be independ
 
 $$U(T) = 3N\hbar\omega_E\left(\frac{1}{2} + \frac{1}{\exp\!\left(\dfrac{\hbar\omega_E}{k_B T}\right)-1}\right) \quad (1)$$
 
-- **A.** $3Nk_B\left(\dfrac{\hbar\omega_E}{k_B T}\right) \exp\!\left(\dfrac{\hbar\omega_E}{k_B T}\right)$
-- **B.** $3Nk_B$
-- **C.** $3Nk_B\left(\dfrac{\hbar\omega_E}{k_B T}\right)^2 \dfrac{\exp\!\left(\dfrac{\hbar\omega_E}{k_B T}\right)}{\left[\exp\!\left(\dfrac{\hbar\omega_E}{k_B T}\right)-1\right]^2}$
-- **D.** $3Nk_B\left(\dfrac{\hbar\omega_E}{k_B T}\right)^2 \dfrac{\exp\!\left(\dfrac{\hbar\omega_E}{k_B T}\right)}{\exp\!\left(\dfrac{\hbar\omega_E}{k_B T}\right)-1}$
+(A) $3Nk_B\left(\dfrac{\hbar\omega_E}{k_B T}\right) \exp\!\left(\dfrac{\hbar\omega_E}{k_B T}\right)$
+
+(B) $3Nk_B$
+
+(C) $3Nk_B\left(\dfrac{\hbar\omega_E}{k_B T}\right)^2 \dfrac{\exp\!\left(\dfrac{\hbar\omega_E}{k_B T}\right)}{\left[\exp\!\left(\dfrac{\hbar\omega_E}{k_B T}\right)-1\right]^2}$
+
+(D) $3Nk_B\left(\dfrac{\hbar\omega_E}{k_B T}\right)^2 \dfrac{\exp\!\left(\dfrac{\hbar\omega_E}{k_B T}\right)}{\exp\!\left(\dfrac{\hbar\omega_E}{k_B T}\right)-1}$
 
 **Topic:** [[Modern-Quantum Physics]], [[Thermodynamics]]
 **Metodi:** [[Bohr Model & Quantization (metodo)|Bohr Model & Quantization]], [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]], [[Calculus-Integration (metodo)|Calculus-Integration]]
@@ -640,14 +667,17 @@ $$U(T) = 3N\hbar\omega_E\left(\frac{1}{2} + \frac{1}{\exp\!\left(\dfrac{\hbar\om
 
 **Domanda 1.14 (MC)**
 
-La capacità termica dei solidi è prevista dalla legge di Dulong-Petit come indipendente dalla temperatura. Tuttavia, gli esperimenti hanno dimostrato che a basse temperature, la capacità termico di un solido dipende dalla temperatura. Il modello di Einstein spiega queste osservazioni utilizzando la meccanica quantistica. Quale dei seguenti risultati è la capacità di calore nel modello di Einstein utilizzando l'energia interna data come in (1)?
+Secondo la legge di Dulong e Petit, la capacità termica dei solidi dovrebbe essere indipendente dalla temperatura. Tuttavia, gli esperimenti hanno mostrato che, a basse temperature, la capacità termica di un solido dipende comunque dalla temperatura. Il modello di Einstein spiega queste osservazioni facendo ricorso alla meccanica quantistica. Quale dei seguenti risultati rappresenta la capacità termica nel modello di Einstein, utilizzando l'energia interna come indicato in (1)?
 
 $$U(T) = 3N\hbar\omega_E\left(\frac{1}{2} + \frac{1}{\exp\!\left(\dfrac{\hbar\omega_E}{k_B T}\right)-1}\right) \quad (1)$$
 
-- **A.** $3Nk_B\left(\dfrac{\hbar\omega_E}{k_B T}\right) \exp\!\left(\dfrac{\hbar\omega_E}{k_B T}\right)$
-- **B.** $3Nk_B$
-- **C.** $3Nk_B\left(\dfrac{\hbar\omega_E}{k_B T}\right)^2 \dfrac{\exp\!\left(\dfrac{\hbar\omega_E}{k_B T}\right)}{\left[\exp\!\left(\dfrac{\hbar\omega_E}{k_B T}\right)-1\right]^2}$
-- **D.** $3Nk_B\left(\dfrac{\hbar\omega_E}{k_B T}\right)^2 \dfrac{\exp\!\left(\dfrac{\hbar\omega_E}{k_B T}\right)}{\exp\!\left(\dfrac{\hbar\omega_E}{k_B T}\right)-1}$
+(A) $3Nk_B\left(\dfrac{\hbar\omega_E}{k_B T}\right) \exp\!\left(\dfrac{\hbar\omega_E}{k_B T}\right)$
+
+(B) $3Nk_B$
+
+(C) $3Nk_B\left(\dfrac{\hbar\omega_E}{k_B T}\right)^2 \dfrac{\exp\!\left(\dfrac{\hbar\omega_E}{k_B T}\right)}{\left[\exp\!\left(\dfrac{\hbar\omega_E}{k_B T}\right)-1\right]^2}$
+
+(D) $3Nk_B\left(\dfrac{\hbar\omega_E}{k_B T}\right)^2 \dfrac{\exp\!\left(\dfrac{\hbar\omega_E}{k_B T}\right)}{\exp\!\left(\dfrac{\hbar\omega_E}{k_B T}\right)-1}$
 
 **Topic:** [[Modern-Quantum Physics]], [[Thermodynamics]]
 **Metodi:** [[Bohr Model & Quantization (metodo)|Bohr Model & Quantization]], [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]], [[Calculus-Integration (metodo)|Calculus-Integration]]
@@ -657,7 +687,7 @@ $$U(T) = 3N\hbar\omega_E\left(\frac{1}{2} + \frac{1}{\exp\!\left(\dfrac{\hbar\om
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="Svizzera 2026 — Quesito 15" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/wire"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="Svizzera 2026 — Quesito 15" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/wire,topic/circuits,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -698,7 +728,7 @@ Qual è la corrente che fluirà attraverso una linea elettrica aerea se viene ap
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="Svizzera 2026 — Quesito 16" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/point-charge"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="Svizzera 2026 — Quesito 16" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/point-charge,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -710,10 +740,13 @@ What force acts on the charge $Q$ when one of the charges $q$ is removed from th
 
 *(The configuration has $Q$ at the centre and five charges $q$ arranged symmetrically around it.)*
 
-- **A.** 0
-- **B.** $\dfrac{1}{4\pi\varepsilon_0}\dfrac{Qq}{r^2}$
-- **C.** $\dfrac{1}{4\pi\varepsilon_0}\dfrac{2Qq}{r^2}$
-- **D.** $\dfrac{1}{4\pi\varepsilon_0}\dfrac{\sqrt{5}\,Qq}{r^2}$
+(A) 0
+
+(B) $\dfrac{1}{4\pi\varepsilon_0}\dfrac{Qq}{r^2}$
+
+(C) $\dfrac{1}{4\pi\varepsilon_0}\dfrac{2Qq}{r^2}$
+
+(D) $\dfrac{1}{4\pi\varepsilon_0}\dfrac{\sqrt{5}\,Qq}{r^2}$
 
 <!--fig:start-->
 ![[_attachments/2nd_round_2026_en/2nd_round_2026_en_p6_f3.png]]
@@ -731,18 +764,21 @@ What force acts on the charge $Q$ when one of the charges $q$ is removed from th
 
 **Domanda 1.16 (MC)**
 
-Qual è la forza che agisce sulla carica $Q$ quando una delle cariche $q$ viene rimossa dalla configurazione seguente, dove $r$ è la distanza da $Q$ a ciascuna delle cariche $q$?
+Quale forza agisce sulla carica $Q$ quando una delle cariche $q$ viene rimossa dalla seguente configurazione, dove $r$ è la distanza da $Q$ a ciascuna delle cariche $q$?
 
-La configurazione ha $Q$ al centro e cinque cariche $q$ disposte simmetricamente intorno a essa.) *
+*(La configurazione ha $Q$ al centro e cinque cariche $q$ disposte simmetricamente attorno ad esso.)*
 
-- **A.** 0
-- **B.** $\dfrac{1}{4\pi\varepsilon_0}\dfrac{Qq}{r^2}$
-- **C.** $\dfrac{1}{4\pi\varepsilon_0}\dfrac{2Qq}{r^2}$
-- **D.** $\dfrac{1}{4\pi\varepsilon_0}\dfrac{\sqrt{5}\,Qq}{r^2}$
+(A) 0
+
+(B) $\dfrac{1}{4\pi\varepsilon_0}\dfrac{Qq}{r^2}$
+
+(C) $\dfrac{1}{4\pi\varepsilon_0}\dfrac{2Qq}{r^2}$
+
+(D) $\dfrac{1}{4\pi\varepsilon_0}\dfrac{\sqrt{5}\,Qq}{r^2}$
 
 <!--fig:start-->
 ![[_attachments/2nd_round_2026_en/2nd_round_2026_en_p6_f3.png]]
-*Quattro cariche q simmetricamente attorno alla carica centrale Q*
+*Cinque cariche q disposte simmetricamente attorno alla carica centrale Q*
 <!--fig:end-->
 
 **Topic:** [[Electrostatics]]
@@ -753,7 +789,7 @@ La configurazione ha $Q$ al centro e cinque cariche $q$ disposte simmetricamente
 
 
 
-<span class="atom-split" id="q17" data-atom="q17" data-title="Svizzera 2026 — Quesito 17" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/capacitor,object/point-charge"></span>
+<span class="atom-split" id="q17" data-atom="q17" data-title="Svizzera 2026 — Quesito 17" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/capacitor,object/point-charge,topic/electrostatics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -796,7 +832,7 @@ Una particella con massa $m = 3 \times 10^{-15}\,\text{kg}$ e carica $q = e$ ent
 
 
 
-<span class="atom-split" id="q18" data-atom="q18" data-title="Svizzera 2026 — Quesito 18" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica"></span>
+<span class="atom-split" id="q18" data-atom="q18" data-title="Svizzera 2026 — Quesito 18" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -855,7 +891,7 @@ F) II e III.
 
 
 
-<span class="atom-split" id="q19" data-atom="q19" data-title="Svizzera 2026 — Quesito 19" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/point-charge"></span>
+<span class="atom-split" id="q19" data-atom="q19" data-title="Svizzera 2026 — Quesito 19" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/point-charge,topic/magnetism,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -865,11 +901,15 @@ F) II e III.
 
 A charged particle with mass $m$ and charge $q$ is located on a circular path with radius $r$ in a homogeneous magnetic field of strength $B$. How does the radius of the particle's circular path change if its kinetic energy is doubled in the direction of movement?
 
-- **A.** $r' = \dfrac{1}{2}\,r$
-- **B.** $r' = \dfrac{1}{\sqrt{2}}\,r$
-- **C.** $r' = r$
-- **D.** $r' = \sqrt{2}\,r$
-- **E.** $r' = 2r$
+(A) $r' = \dfrac{1}{2}\,r$
+
+(B) $r' = \dfrac{1}{\sqrt{2}}\,r$
+
+(C) $r' = r$
+
+(D) $r' = \sqrt{2}\,r$
+
+(E) $r' = 2r$
 
 **Topic:** [[Magnetism]], [[Newtonian Mechanics]]
 **Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -884,11 +924,15 @@ A charged particle with mass $m$ and charge $q$ is located on a circular path wi
 
 Una particella carica con massa $m$ e carica $q$ si trova su un percorso circolare con raggio $r$ in un campo magnetico omogeneo di forza $B$. Come cambia il raggio del percorso circolare della particella se la sua energia cinetica è raddoppiata nella direzione del movimento?
 
-- **A.** $r' = \dfrac{1}{2}\,r$
-- **B.** $r' = \dfrac{1}{\sqrt{2}}\,r$
-- **C.** $r' = r$
-- **D.** $r' = \sqrt{2}\,r$
-- **E.** $r' = 2r$
+(A) $r' = \dfrac{1}{2}\,r$
+
+(B) $r' = \dfrac{1}{\sqrt{2}}\,r$
+
+(C) $r' = r$
+
+(D) $r' = \sqrt{2}\,r$
+
+(E) $r' = 2r$
 
 **Topic:** [[Magnetism]], [[Newtonian Mechanics]]
 **Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -898,7 +942,7 @@ Una particella carica con massa $m$ e carica $q$ si trova su un percorso circola
 
 
 
-<span class="atom-split" id="q20" data-atom="q20" data-title="Svizzera 2026 — Quesito 20" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/rope-string,object/pulley"></span>
+<span class="atom-split" id="q20" data-atom="q20" data-title="Svizzera 2026 — Quesito 20" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/rope-string,object/pulley,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -908,44 +952,52 @@ Una particella carica con massa $m$ e carica $q$ si trova su un percorso circola
 
 In the rope park, Emmy races from one tree to another on a zipline. The contact between the rope and the pulley creates a loud whirring sound with a frequency $f_\text{Emmy}$. An observer at the starting point of the zipline hears a frequency $f_0$ and an observer at the end point of the zipline hears a frequency $f_1$. How do the frequencies $f_\text{Emmy}$, $f_0$ and $f_1$ relate to each other?
 
-- **A.** $f_\text{Emmy} < f_0 < f_1$
-- **B.** $f_\text{Emmy} < f_1 < f_0$
-- **C.** $f_0 < f_\text{Emmy} < f_1$
-- **D.** $f_0 < f_1 < f_\text{Emmy}$
-- **E.** $f_1 < f_\text{Emmy} < f_0$
+(A) $f_\text{Emmy} < f_0 < f_1$
+
+(B) $f_\text{Emmy} < f_1 < f_0$
+
+(C) $f_0 < f_\text{Emmy} < f_1$
+
+(D) $f_0 < f_1 < f_\text{Emmy}$
+
+(E) $f_1 < f_\text{Emmy} < f_0$
 
 (F) $f_1 < f_0 < f_\text{Emmy}$
 
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Pulley (object)|Pulley]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Pulley (object)|Pulley]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1PAEysN9jHy9qA32SfLAiyBKJE72xcti-/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Domanda 1.20 (MC)**
+**Domanda 1.20 (SC)**
 
-Nel parco delle corde, Emmy corre da un albero all'altro su una zipline. Il contatto tra la corda e la polla crea un forte rumore di tormento con una frequenza $f_\text{Emmy}$. Un osservatore al punto di partenza della linea di ritiro sente una frequenza $f_0$ e un osservatore al punto finale della linea di ritiro sente una frequenza $f_1$. Come si relazionano le frequenze $f_\text{Emmy}$, $f_0$ e $f_1$?
+Nel parco delle corde, Emmy corre da un albero all'altro su una zip line. Il contatto tra la corda e la puleggia genera un forte ronzio con frequenza $f_\text{Emmy}$. Un osservatore nel punto di partenza della zip line percepisce una frequenza $f_0$, mentre un osservatore nel punto di arrivo della zip line percepisce una frequenza $f_1$. In che relazione stanno tra loro le frequenze $f_\text{Emmy}$, $f_0$ e $f_1$?
 
-- **A.** $f_\text{Emmy} < f_0 < f_1$
-- **B.** $f_\text{Emmy} < f_1 < f_0$
-- **C.** $f_0 < f_\text{Emmy} < f_1$
-- **D.** $f_0 < f_1 < f_\text{Emmy}$
-- **E.** $f_1 < f_\text{Emmy} < f_0$
+(A) $f_\text{Emmy} < f_0 < f_1$
+
+(B) $f_\text{Emmy} < f_1 < f_0$
+
+(C) $f_0 < f_\text{Emmy} < f_1$
+
+(D) $f_0 < f_1 < f_\text{Emmy}$
+
+(E) $f_1 < f_\text{Emmy} < f_0$
 
 (F) $f_1 < f_0 < f_\text{Emmy}$
 
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Pulley (object)|Pulley]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Pulley (object)|Pulley]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1PAEysN9jHy9qA32SfLAiyBKJE72xcti-/view)
 
 
 
-<span class="atom-split" id="q21" data-atom="q21" data-title="Svizzera 2026 — Quesito 21" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/pipe-tube"></span>
+<span class="atom-split" id="q21" data-atom="q21" data-title="Svizzera 2026 — Quesito 21" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/pipe-tube,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -955,15 +1007,18 @@ Nel parco delle corde, Emmy corre da un albero all'altro su una zipline. Il cont
 
 Three consecutive resonant frequencies of an organ pipe have the values 1310 Hz, 1834 Hz and 2358 Hz. Is this organ pipe closed at one end or open at both ends?
 
-- **A.** Both ends open, because the frequency difference is a multiple of the fundamental frequency.
-- **B.** Both ends open, as the pipe has short distances between the resonances, typical for open pipes.
-- **C.** One end closed, because the frequency difference is not a multiple of the fundamental frequency.
-- **D.** One end closed, as the frequencies increase linearly, which does not occur with a pipe where both ends are open.
+(A) Both ends open, because the frequency difference is a multiple of the fundamental frequency.
+
+(B) Both ends open, as the pipe has short distances between the resonances, typical for open pipes.
+
+(C) One end closed, because the frequency difference is not a multiple of the fundamental frequency.
+
+(D) One end closed, as the frequencies increase linearly, which does not occur with a pipe where both ends are open.
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Physical Modeling (metodo)|Physical Modeling]], [[Wave Equation (metodo)|Wave Equation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1PAEysN9jHy9qA32SfLAiyBKJE72xcti-/view)
 
 
@@ -973,21 +1028,23 @@ Three consecutive resonant frequencies of an organ pipe have the values 1310 Hz,
 
 Le tre frequenze di risonanza consecutive di un tubo di organo hanno i valori 1310 Hz, 1834 Hz e 2358 Hz. Questa tubazione di organo è chiusa da una parte o aperta da entrambe le estremità?
 
-- **A.** Entrambe le estremità sono aperte, perché la differenza di frequenza è un multiple della frequenza fondamentale.
-- **B.** Entrambe le estremità sono aperte, poiché il tubo ha brevi distanze tra le risonanze, tipiche per i tubi aperti.
-- **C.** Una estremità chiusa, perché la differenza di frequenza non è un multiple della frequenza fondamentale.
+(A) Entrambe le estremità sono aperte, perché la differenza di frequenza è un multiple della frequenza fondamentale.
+
+(B) Entrambe le estremità sono aperte, poiché il tubo ha brevi distanze tra le risonanze, tipiche per i tubi aperti.
+
+(C) Una estremità chiusa, perché la differenza di frequenza non è un multiple della frequenza fondamentale.
 
 D) Una estremità chiusa, poiché le frequenze aumentano linealmente, cosa che non si verifica con un tubo con entrambe le estremità aperte.
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Physical Modeling (metodo)|Physical Modeling]], [[Wave Equation (metodo)|Wave Equation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1PAEysN9jHy9qA32SfLAiyBKJE72xcti-/view)
 
 
 
-<span class="atom-split" id="q22" data-atom="q22" data-title="Svizzera 2026 — Quesito 22" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/pendulum,object/rod"></span>
+<span class="atom-split" id="q22" data-atom="q22" data-title="Svizzera 2026 — Quesito 22" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/pendulum,object/rod,topic/rotational-dynamics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -997,11 +1054,15 @@ D) Una estremità chiusa, poiché le frequenze aumentano linealmente, cosa che n
 
 Given are an ideal string pendulum and a homogeneous rod rotatably attached at one end. Both have the same mass $m$ and the same length $L$ and are initially fixed in a horizontal position. Then both pendulum bobs are released simultaneously. Which of the two pendulum bobs reaches the lowest point first?
 
-- **A.** String pendulum — it has a smaller moment of inertia $I$.
-- **B.** String pendulum — it has a greater moment of inertia $I$.
-- **C.** Rod — it has a smaller moment of inertia $I$.
-- **D.** Rod — it has a greater moment of inertia $I$.
-- **E.** Both at the same time — the mass $m$ and length $L$ are irrelevant.
+(A) String pendulum — it has a smaller moment of inertia $I$.
+
+(B) String pendulum — it has a greater moment of inertia $I$.
+
+(C) Rod — it has a smaller moment of inertia $I$.
+
+(D) Rod — it has a greater moment of inertia $I$.
+
+(E) Both at the same time — the mass $m$ and length $L$ are irrelevant.
 
 (F) Too little information provided — the solution depends on the effective length $L$.
 
@@ -1018,11 +1079,15 @@ La domanda 1.22 (MC)
 
 Si tratta di un pendolo a corda ideale e di una canna omogenea collegata in modo rotabile ad una estremità. Entrambe hanno la stessa massa $m$ e la stessa lunghezza $L$ e sono inizialmente fissate in posizione orizzontale. Poi entrambi i bobini del pendolo vengono rilasciati contemporaneamente. Quale delle due bobine di pendolo raggiunge il punto più basso per primo?
 
-- **A.** Pendole a stringhe  ha un momento di inerzia più piccolo $I$.
-- **B.** Pendole di corda  ha un momento di inerzia maggiore $I$.
-- **C.** Rod  ha un momento di inerzia più piccolo $I$.
-- **D.** Rod  ha un maggiore momento di inerzia $I$.
-- **E.** Sia allo stesso tempo  la massa $m$ che la lunghezza $L$ sono irrilevanti.
+(A) Pendole a stringhe  ha un momento di inerzia più piccolo $I$.
+
+(B) Pendole di corda  ha un momento di inerzia maggiore $I$.
+
+(C) Rod  ha un momento di inerzia più piccolo $I$.
+
+(D) Rod  ha un maggiore momento di inerzia $I$.
+
+(E) Sia allo stesso tempo  la massa $m$ che la lunghezza $L$ sono irrilevanti.
 
 F) Troppe informazioni fornite  la soluzione dipende dalla lunghezza effettiva $L$.
 
@@ -1034,7 +1099,7 @@ F) Troppe informazioni fornite  la soluzione dipende dalla lunghezza effettiva $
 
 
 
-<span class="atom-split" id="q23" data-atom="q23" data-title="Svizzera 2026 — Quesito 23" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/disk,object/droplet"></span>
+<span class="atom-split" id="q23" data-atom="q23" data-title="Svizzera 2026 — Quesito 23" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/disk,object/droplet,topic/fluid-mechanics,topic/rotational-dynamics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1096,48 +1161,47 @@ i. (1.5 pts) Calculate how far the water splashes from the centre of the umbrell
 
 **Problema lungo 2.1: Riflessioni su un ombrello** (16 punti)
 
-Facciamo dei calcoli sulle ombrellone e sull'acqua sulle ombrellone. Il modello dell'ombrello è un disco piatto e rotondo con massa $M$ e raggio $R$. Durante tutto il compito, trascuriamo la tensione superficiale dell'acqua in particolare.
+Eseguiamo alcuni calcoli sugli ombrelli e sull'acqua presente sugli ombrelli. Modelliamo l'ombrello come un disco piatto e circolare di massa $M$ e raggio $R$. Nel corso dell'intero compito, trascuriamo in particolare la tensione superficiale dell'acqua.
 
-**Parte A. Il parapluvia stazionario / Sta piovendo** (3,75 punti)
+**Parte A. L'ombrello fermo / Piove** (3,75 punti)
 
-Innanzitutto, consideriamo una goccia di pioggia che cade dal cielo. Le gocce di pioggia sono costituite da acqua (densità: $\rho$) e presumiamo che le gocce di pioggia siano sferiche. La resistenza dell'aria che agisce su una goccia di pioggia cadente in funzione della velocità è $F = -\gamma v^2 A$, dove $\gamma$ è una costante e $A$ è l'area trasversale della goccia di pioggia perpendicolare alla direzione di caduta.
+Innanzitutto, consideriamo una goccia di pioggia che cade dal cielo. Le gocce di pioggia sono composte da acqua (densità: $\rho$) e si assume che siano sferiche. La resistenza dell'aria che agisce su una goccia di pioggia in caduta, in funzione della velocità, è $F = -\gamma v^2 A$, dove $\gamma$ è una costante e $A$ è l'area della sezione trasversale della goccia di pioggia perpendicolare alla direzione della caduta.
 
-i. (1,5 pts) Determinare la velocità di caduta della goccia di pioggia in funzione del suo raggio $r_T$ quando colpisce l'ombrello.
+i. (1,5 punti) Determina la velocità di caduta della goccia di pioggia in funzione del suo raggio $r_T$ nel momento in cui colpisce l'ombrello.
 
-La pioggia è molto pesante. La quantità di pioggia in massa per unità di area e di tempo è $\dot{m}$.
+La pioggia è molto intensa. La quantità di pioggia in massa per unità di area e per unità di tempo è $\dot{m}$.
 
-ii. (1,25 pts) La forza che deve essere applicata per tenere il parapetto è $F_{RS}$. Determinare il raggio delle gocce di pioggia $r_T$ in funzione delle variabili pertinenti. Supponiamo che il peso dell'acqua che riposa sul parabrezza sia trascurabile.
+ii. (1,25 punti) La forza che deve essere applicata per tenere l'ombrello è $F_{RS}$. Determinare il raggio delle gocce di pioggia $r_T$ in funzione delle variabili rilevanti. Si assume che il peso dell'acqua che riposa sull'ombrello sia trascurabile.
 
-iii. (1 pt) Calcolare il numero di gocce sul parabrezza per unità di tempo come funzione di $g$, $\dot{m}$, $\gamma$, $\rho$ e di qualsiasi altra variabile utilizzata.
+iii. (1 pt) Calcolare il numero di gocce sull'ombrello per unità di tempo in funzione di $g$, $\dot{m}$, $\gamma$, $\rho$ e di qualsiasi altra variabile utilizzata.
 
-**Parte B. Il parapenone a rotazione** (10,75 punti)
+**Parte B. L'ombrello che gira** (10,75 punti)
 
-Mentre l'acqua si accumula sullo ombrello piatto di Davide e goccia giù dal bordo, Davide inizia a girare l'ombrello a una velocità angolare costante $\omega$, gettando via l'acqua. Mentre Davide camminava nella pioggia per molto tempo, si è raggiunto uno stato di equilibrio. Per calcoli semplificati, modelliamo il frattamento come segue: il frattamento nella direzione radiale tra l'acqua e l'ombrello è trascurabile, il frattamento tangenziale tra l'acqua e l'ombrello è infinito. Ciò significa che tutta l'acqua può muoversi solo in direzione radial rispetto all'ombrello. Allo stesso modo, si può immaginare l'acqua in solchi radiali sul parapello, che forzano l'acqua su un percorso puro radiale e retto (da una prospettiva di rotazione co-rotante).
+Mentre l'acqua si raccoglie sull'ombrello piatto di David e gocciola lungo il bordo, David inizia a far ruotare l'ombrello a una velocità angolare costante $\omega$, scagliando l'acqua via. Poiché David cammina sotto la pioggia da molto tempo, si è raggiunto uno stato simile all'equilibrio. Per semplificare i calcoli, modelliamo l'attrito nel modo seguente: l'attrito in direzione radiale tra l'acqua e l'ombrello è trascurabile, mentre l'attrito tangenziale tra l'acqua e l'ombrello è infinito. Ciò significa che tutta l'acqua può muoversi rispetto all'ombrello solo in direzione radiale. In modo equivalente, si può immaginare l'acqua all'interno di scanalature radiali sull'ombrello, le quali costringono l'acqua a seguire una traiettoria rettilinea puramente radiale (da una prospettiva solidale alla rotazione).
 
-i. (0.75 pts) Spiegate perché David deve esercitare sempre una coppia sul pulsante nonostante l'equilibrio di flusso e perché questo è compatibile con la conservazione dell'energia.
+i. (0,75 punti) Spiega perché David deve sempre applicare una coppia sull'ombrello nonostante l'equilibrio del flusso e perché ciò è compatibile con la conservazione dell'energia.
 
-ii. (0,5 pts) Con i risultati, le formule, i valori e le costanti del lavoro A, determinare la velocità di acqua gettata in massa per volta.
+ii. (0,5 punti) Utilizzando i risultati, le formule, i valori e le costanti del Compito A, determina la portata di acqua espulsa in termini di massa per unità di tempo.
 
-iii. (2.5 pts) Si considera una singola goccia d'acqua che colpisce l'ombrello a una distanza $r_i$ dal suo centro. Trova una semplice espressione per la velocità della goccia al bordo dell'ombrello nella direzione radiale se la goccia non è influenzata dal resto dell'acqua sull'ombrello.
+iii. (2,5 punti) Consideriamo una singola goccia d'acqua che colpisce l'ombrello a una distanza $r_i$ dal suo centro. Determinare una semplice espressione per la velocità della goccia, in direzione radiale, sul bordo dell'ombrello, qualora la goccia non sia influenzata dal resto dell'acqua presente sull'ombrello.
 
-iv. (2 pts) Ora torniamo alla situazione della pioggia torrente. È stato dimostrato che la velocità di un piccolo volume di acqua dipende esclusivamente da dove si trova sullo ombrello. In particolare, la velocità di flusso è indipendente da dove l'acqua è caduta sul paracadute. Trova una espressione per la velocità dell'acqua a distanza $r$ dal centro dell'ombrello che dipende solo da costanti oltre a $r$.
+iv. (2 punti) Torniamo ora alla situazione sotto la pioggia battente. È stato dimostrato che la velocità di un piccolo volume d'acqua dipende esclusivamente da dove esso si trova sull'ombrello. In particolare, la velocità di flusso è indipendente dal punto in cui l'acqua è caduta sull'ombrello. Trova un'espressione per la velocità dell'acqua a una distanza $r$ dal centro dell'ombrello, espressione che dipenda solo da costanti oltre a $r$.
 
-*Signore: l'acqua è costituita da molte gocce che si sono riunite in collisioni inelastiche. È consentito utilizzare la seguente identità senza giustificazione:*
-$$\int_0^a b(a^2 - b^2)\,db = \frac{a^3}{3}.$$
+*Suggerimento: l'acqua è composta da molte gocce che si sono unite in collisioni anelastiche. Puoi utilizzare la seguente identità senza giustificazione:* $$\int_0^a b(a^2 - b^2)\,db = \frac{a^3}{3}.$$
 
-v. (2 pts) Calcolare l'altezza dell'acqua sullo ombrello e mostrare che l'altezza è indipendente dal raggio.
+v. (2 punti) Calcola a che altezza si trova l'acqua sull'ombrello e dimostra che l'altezza è indipendente dal raggio.
 
-vi. (1 pt) Sulla base del risultato dell'ultimo sottoattività, calcolare il momento di massa di inerzia dell'ombrello, compreso l'acqua che ne è presente. Supponiamo che la massa del parabrezza stesso sia distribuita uniformemente.
+vi. (1 pt) Sulla base del risultato dell'ultimo sottocompito, calcola il momento d'inerzia massico dell'ombrello, compresa l'acqua che vi si trova sopra. Si assuma che la massa dell'ombrello stesso sia distribuita uniformemente.
 
-*Nota: Il momento di inerzia di massa di un cilindro con un asse di rotazione coassiale all'asse di rotazione attraverso il centro di gravità è $J = \frac{1}{2}MR^2$.*
+*Nota: Il momento d'inerzia massico di un cilindro con un asse di rotazione coassiale all'asse di rotazione passante per il centro di gravità è $J = \frac{1}{2}MR^2$.*
 
-- il numero di persone (1.5 pts) In un breve periodo di tempo $\Delta t$ viene gettata una certa quantità di acqua e viene aggiunta una certa quantità di acqua all'ombrello. Spiegate perché questa considerazione può essere usata per determinare la coppia che Davide deve esercitare sul parabrezza per mantenere la sua velocità di rotazione e calcolarla.
+vii. (1,5 punti) In un breve intervallo di tempo $\Delta t$, una certa quantità d'acqua viene espulsa e una certa quantità d'acqua viene aggiunta all'ombrello. Spiega perché questa considerazione può essere utilizzata per determinare la coppia che David deve applicare all'ombrello al fine di mantenerne la velocità angolare, e calcola tale coppia.
 
-- Il terzo. (0,5 pts) Calcolare l'energia di rotazione dell'intero ombrello, compresa l'acqua che ne è contenuta.
+viii. (0,5 punti) Calcola l'energia rotazionale dell'intero ombrello, compresa l'acqua che vi si trova sopra.
 
-**C. Parte C. Battaglia acquatica** (1,5 punti)
+**Parte C. Battaglia d'acqua** (1,5 punti)
 
-i. (1.5 punti) Calcolare la distanza tra la spilla dell'acqua e il centro del parabrezza quando viene girata ad un'altezza $h$ sopra il suolo.
+i. (1,5 punti) Calcola a che distanza dall'centro dell'ombrello schizza l'acqua quando l'ombrello viene fatto ruotare a un'altezza di $h$ sopra il suolo.
 
 **Topic:** [[Fluid Mechanics]], [[Rotational Dynamics]], [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Physical Modeling (metodo)|Physical Modeling]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -1147,7 +1211,7 @@ i. (1.5 punti) Calcolare la distanza tra la spilla dell'acqua e il centro del pa
 
 
 
-<span class="atom-split" id="q24" data-atom="q24" data-title="Svizzera 2026 — Quesito 24" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica"></span>
+<span class="atom-split" id="q24" data-atom="q24" data-title="Svizzera 2026 — Quesito 24" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,topic/geometric-optics,topic/wave-optics,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1215,57 +1279,55 @@ iv. (1.5 pts) Sketch the temperature $T(y)$ as a function of the height $y$.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Problema lungo 2.2: Mirage inferiore** (16 punti)
+**Problema lungo 2.2: Miraggio inferiore** (16 punti)
 
-**Parte A. Luce e supporto** (3 punti)
+**Parte A. Luce e media** (3 punti)
 
-i. (1 pt) Un raggio che si propaga nel mezzo 1 con indice di rifrazione $n_1$ colpisce un'interfaccia con un mezzo 2 con indice di rifrazione $n_2$ con un angolo $\theta_1$ rispetto alla superficie normale (vedi figura 2. A.1). Qual è la dipendenza dell'angolo di uscita $\theta_2$ rispetto a $\theta_1$, $n_1$ e $n_2$?
+i. (1 pt) Un raggio che si propaga nel mezzo 1 con indice di rifrazione $n_1$ incide su un'interfaccia con il mezzo 2, avente indice di rifrazione $n_2$, con un angolo $\theta_1$ rispetto alla normale alla superficie (vedi Fig. A.1). Qual è la dipendenza dell'angolo di uscita $\theta_2$ rispetto a $\theta_1$, $n_1$ e $n_2$?
 
-ii. (1.5 pts) Let there be $N$ many materials with parallel horizontal interfaces in between them. Ogni materiale $i$ ha un indice di rifrazione $n_i$. Un raggio di luce si propaga attraverso questo ammasso di materiali (non si presuppone riflessioni interne totali). Per ogni strato definiamo l'angolo $\theta_i$ come l'angolo tra la verticale e il raggio. Il sistema è visibile in Figura 1. A.2. Qual è la relazione in strato $i$ tra $\theta_i$ e l'angolo iniziale $\theta_1$?
+ii. (1,5 punti) Siano presenti $N$ materiali con interfacce orizzontali parallele tra loro. Ogni materiale $i$ ha un indice di rifrazione $n_i$. Un raggio di luce si propaga attraverso questo stack di materiali (si assuma che non vi siano riflessioni interne totali). Per ogni strato definiamo l'angolo $\theta_i$ come l'angolo tra la verticale e il raggio. Il sistema è visibile nella Fig. A.2. Qual è la relazione, nello strato $i$, tra $\theta_i$ e l'angolo iniziale $\theta_1$?
 
-iii. (0,5 punti) Trova una funzione $f(\theta_i, n_i)$ tale da $f(\theta_i, n_i) = f(\theta_1, n_1) = C = \text{constant}$.
+iii. (0,5 punti) Trovare una funzione $f(\theta_i, n_i)$ tale che $f(\theta_i, n_i) = f(\theta_1, n_1) = C = \text{constant}$.
 
-**Parte B. Indice di rifrazione** (5,5 punti)
+**Parte B. L'indice di rifrazione** (5,5 punti)
 
-Durante un cosiddetto miraggio inferiore la luce si piega a causa di un indice di rifrazione inomogeneo dell'aria. Questo è causato da un gradiente di temperatura tra il terreno caldo e l'aria più fredda sopra di esso. In giornate calde e soleggiate, ciò comporta strisce in strada, che sembrano bagnate o come uno specchio (vedi Figura 1). B.1).
+Durante la cosiddetta miraggio inferiore, la luce si piega a causa di un indice di rifrazione dell'aria non omogeneo. Ciò è dovuto a un gradiente termico tra il suolo caldo e l'aria più fredda che si trova sopra di esso. Nei giorni caldi e soleggiati, questo fenomeno produce delle strisce sulle strade, che appaiono bagnate o simili a uno specchio (vedi Fig. B.1).
 
-i. (1 pt) Trovare una relazione tra $n(y)$, $\theta(y)$ e $C$ (da A.iii). Supponiamo che $n(y)$ possa essere approssimato da parti orizzontali infinitesimalmente sottili di indice di rifrazione costante.
+i. (1 pt) Trova una relazione tra $n(y)$, $\theta(y)$ e $C$ (da A.iii). Supponi che $n(y)$ possa essere approssimato da fette orizzontali infinitamente sottili a indice di rifrazione costante.
 
-ii. (1 pt) Relazionare $\psi(y) = \frac{\pi}{2} - \theta(y)$ e la pendenza $\frac{dy}{dx}$ del percorso del raggio in un dato punto.
+ii. (1 pt) Metti in relazione $\psi(y) = \frac{\pi}{2} - \theta(y)$ e la pendenza $\frac{dy}{dx}$ della traiettoria del raggio in un punto qualsiasi.
 
-iii. (3.5 punti) Relazionare $n(y)$ dalla parte B.i e $\frac{dy}{dx}$ dalla parte B.ii eliminando $\theta(y)$. Non è necessario risolvere l'equazione differenziale risultante. Per i punteggi completi, è richiesto un risultato senza funzioni trigonometriche.
+iii. (3,5 punti) Metti in relazione $n(y)$ della parte B.i e $\frac{dy}{dx}$ della parte B.ii eliminando $\theta(y)$. Non è necessario risolvere l'equazione differenziale risultante. Per ottenere il punteggio pieno, è richiesto un risultato privo di funzioni trigonometriche.
 
-**C. Parte C. Il miraggio inferiore** (7,5 punti)
+**Parte C. Il miraggio inferiore** (7,5 punti)
 
-L'indice di rifrazione dell'aria dipende dalla pressione $P$ e dalla temperatura $T$ e è di forma
-$$n = 1 + 0.000293 \cdot \frac{P}{P_0}\frac{T_0}{T}$$
-(con $P_0 = 1\,\text{bar}$, $T_0 = 300\,\text{K}$). Un disegno del raggi risultante è mostrato nella figura. B.2. Nel seguente calcolo, supponiamo che $n(y) = a\cdot(b + y)$.
+L'indice di rifrazione dell'aria dipende dalla pressione $P$ e dalla temperatura $T$, ed è della forma $$n = 1 + 0.000293 \cdot \frac{P}{P_0}\frac{T_0}{T}$$ (con $P_0 = 1\,\text{bar}$, $T_0 = 300\,\text{K}$). Un disegno schematico del raggio risultante è mostrato nella Fig. B.2. Nei calcoli seguenti, si assume che $n(y) = a\cdot(b + y)$.
 
-Miranda è fuori in una giornata di sole. La pressione è di 1,013 bar e la temperatura a 170 cm di altezza è $35\,°\text{C}$. Miranda vede un'immagine bagnata da un miraggio inferiore 400 metri di fronte a lei. Un bozzetto può essere visto in Figura. B.2.
+Miranda è all'aperto in una giornata di sole. La pressione è di 1,013 bar e la temperatura all'altezza della testa, pari a 170 cm, è $35\,°\text{C}$. Miranda vede una chiazza simile a una macchia bagnata, prodotta da un miraggio inferiore, a 400 m davanti a lei. Uno schizzo è visibile nella Fig. B.2.
 
-i. Calcolare l'indice di rifrazione all'altezza della testa.
+i. (1 pt) Calcola l'indice di rifrazione all'altezza della sua testa.
 
-ii. (3.5 punti) Qual è l'indice di rifrazione minimo al pavimento?
+ii. (3,5 punti) Qual è l'indice di rifrazione minimo al pavimento?
 
-iii. 1, 5 pts) Qual è la temperatura massima al pavimento in $°\text{C}$?
+iii. (1,5 punti) Qual è la temperatura massima al pavimento in $°\text{C}$?
 
-iv. 1, 5 punti) Segnare la temperatura $T(y)$ in funzione dell'altezza $y$.
+iv. (1,5 punti) Traccia uno schizzo della temperatura $T(y)$ in funzione dell'altezza $y$.
 
 <!--fig:start-->
 ![[_attachments/2nd_round_2026_en/2nd_round_2026_en_p14_f4.png]]
-*Figura A.1 raggio luminoso all'interfaccia di due supporti*
+*Fig. A.1 raggio di luce all'interfaccia tra due mezzi*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2nd_round_2026_en/2nd_round_2026_en_p14_f5.png]]
-*Figura A.2 raggio luminoso attraverso N supporti paralleli*
+*Fig. A.2 raggio di luce che attraversa N mezzi paralleli*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2nd_round_2026_en/2nd_round_2026_en_p14_f6.png]]
-*Figura B.1 fotografia di miraggio inferiore su strada*
+*Fig. B.1 fotografia del miraggio inferiore sulla strada*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2nd_round_2026_en/2nd_round_2026_en_p14_f7.png]]
-*Fig B.2 Miranda seeing inferior mirage sketch*
+*Fig. B.2 Schizzo di Miranda che osserva il miraggio inferiore*
 <!--fig:end-->
 
 **Topic:** [[Geometric Optics]], [[Wave Optics]], [[Thermodynamics]]
@@ -1276,7 +1338,7 @@ iv. 1, 5 punti) Segnare la temperatura $T(y)$ in funzione dell'altezza $y$.
 
 
 
-<span class="atom-split" id="q25" data-atom="q25" data-title="Svizzera 2026 — Quesito 25" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/magnetic-dipole"></span>
+<span class="atom-split" id="q25" data-atom="q25" data-title="Svizzera 2026 — Quesito 25" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/magnetic-dipole,topic/thermodynamics,topic/modern-quantum-physics,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1355,68 +1417,57 @@ $$\text{for } -1 < x < 1:\quad \tanh\!\left(\frac{1}{2}\ln\frac{1-x}{1+x}\right)
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Problema lungo 2.3: cristallo paramagnetico** (16 punti)
+**Problema lungo 2.3: Cristallo paramagnetico** (16 punti)
 
-Un cristallo è costituito da $N$ particelle magnetiche identiche (ma distinguibili), non interagiscono, ognuna con un momento magnetico di intensità $\mu$. Queste particelle sono collocate in un campo magnetico esterno uniforme $B$. Ogni momento magnetico può indicare sia parallelo che antiparallelo alla direzione del campo magnetico. Un esempio di una possibile configurazione di questo cristallo è illustrato nella figura 1. L'energia associata a ciascuna particella dipende dalla sua orientamento: un momento magnetico allineato al campo magnetico ha energia $-\mu B$, mentre uno allineato al campo ha energia $+\mu B$.
+Un cristallo è costituito da $N$ particelle magnetiche identiche (ma distinguibili) e non interagenti, ciascuna delle quali possiede un momento magnetico di intensità $\mu$. Queste particelle sono collocate in un campo magnetico esterno uniforme $B$. Ogni momento magnetico può essere orientato parallelamente o antiparallelamente alla direzione del campo magnetico. Nella Figura 1 è illustrato un esempio di possibile configurazione di questo cristallo. L'energia associata a ciascuna particella dipende dalla sua orientazione: un momento magnetico allineato con il campo magnetico ha energia $-\mu B$, mentre uno allineato in opposizione al campo ha energia $+\mu B$.
 
-In questo problema, si studia come le proprietà termodinamiche macroscopiche del sistema emergono dalle configurazioni microscopiche delle particelle.
+In questo problema, indaghiamo come le proprietà termodinamiche macroscopiche del sistema emergano dalle configurazioni microscopiche delle particelle.
 
-*Signore: Per alcune attività si possono trovare utili identità alla fine del problema.*
+*Suggerimento: per alcuni compiti, potresti trovare utili delle identità alla fine del problema.*
 
 **Parte A. Energia del sistema** (4 punti)
 
-Prima di tutto studiamo l'energia del sistema. Chiamiamo $N_+$ e $N_-$ il numero di particelle con il momento magnetico allineato parallelo e antiparallelo rispettivamente alla direzione del campo magnetico.
+Inizialmente studiamo l'energia del sistema. Chiamiamo $N_+$ e $N_-$ il numero di particelle il cui momento magnetico è allineato parallelamente e antiparallelamente, rispettivamente, alla direzione del campo magnetico.
 
-i. (1 pt) Esprimere l'energia totale $E$ del sistema come funzione delle variabili indicate.
+i. (1 pt) Esprimi l'energia totale $E$ del sistema in funzione delle variabili date.
 
-ii. (2 punti) Per quali valori di $N_+$ e $N_-$ il valore assoluto dell'energia del sistema è massimo e per quali valori è minimo?
+ii. (2 punti) Per quali valori di $N_+$ e $N_-$ il valore assoluto dell'energia del sistema è massimo, e per quali valori è minimo?
 
-iii. (1 pt) Esprimere $N_+$ e $N_-$ come funzioni di $N$ e il parametro $\epsilon = \dfrac{E}{N\mu B}$.
+iii. (1 pt) Esprimi $N_+$ e $N_-$ in funzione di $N$ e del parametro $\epsilon = \dfrac{E}{N\mu B}$.
 
 **Parte B. Entropia e temperatura** (8 punti)
 
-Per un valore fisso dell'energia del sistema $E$ ci sono molteplici configurazioni diverse del cristallo che hanno questa energia. Chiamiamo questo numero di configurazioni per un dato valore di energia $\Omega(E)$.
+Per un valore fisso dell'energia del sistema $E$, esistono molteplici configurazioni diverse del cristallo che presentano questa energia. Chiamiamo questo numero di configurazioni, per un dato valore dell'energia $\Omega(E)$.
 
 i. (1 pt) Quali sono le unità di $\Omega(E)$?
 
-ii. (2 punti) Esprimere $\Omega(E)$ come funzione delle variabili indicate. Utilizzare i risultati della parte A e ricordare che le particelle sono distinguibili.
+ii. (2 punti) Esprimi $\Omega(E)$ in funzione delle variabili date. Usa i risultati ottenuti nella parte A e ricorda che le particelle sono distinguibili.
 
-iii. (2 punti) In fisica statistica l'entropia di un sistema isolato è
-$$S = k_B \ln \Omega(E)$$
-dove $\ln$ è il logaritmo naturale e $k_B = 1.38 \times 10^{-23}\,\text{J}\cdot\text{K}^{-1}$ è la costante di Boltzmann. Mostrare che l'entropia del cristallo è
-$$S = Nk_B H(\epsilon)$$
-dove
-$$H(x) = -\frac{1-x}{2}\ln\frac{1-x}{2} + \frac{1+x}{2}\ln\frac{1+x}{2}.$$
-Lavorare con l'ipotesi $N \gg 1$, in base alla quale si applica l'approssimazione di Stirling: $\ln(n!) \approx n\ln(n) - n$.
+iii. (2 punti) In fisica statistica, l'entropia di un sistema isolato è $$S = k_B \ln \Omega(E)$$, dove $\ln$ è il logaritmo naturale e $k_B = 1.38 \times 10^{-23}\,\text{J}\cdot\text{K}^{-1}$ è la costante di Boltzmann. Dimostrare che l'entropia del cristallo è $$S = Nk_B H(\epsilon)$$, dove $$H(x) = -\frac{1-x}{2}\ln\frac{1-x}{2} + \frac{1+x}{2}\ln\frac{1+x}{2}.$$. Lavorare con l'ipotesi $N \gg 1$, sotto la quale vale l'approssimazione di Stirling: $\ln(n!) \approx n\ln(n) - n$.
 
-iv. (2 pts) La temperatura statistica $T_S$ di un sistema isolato con entropia $S$ è definita da:
-$$\frac{1}{T_S} = \frac{dS}{dE}.$$
-Esprimere la temperatura del cristallo in termini di $\epsilon$.
+iv. (2 punti) La temperatura statistica $T_S$ di un sistema isolato con entropia $S$ è definita da $$\frac{1}{T_S} = \frac{dS}{dE}.$$ Esprimi la temperatura del cristallo in termini di $\epsilon$.
 
-v. (1 pt) Questa temperatura statistica può essere negativa? Se sì, spiegate in quali condizioni e cosa rappresenta fisicamente.
+v. (1 pt) Questa temperatura statistica può essere negativa? In caso affermativo, spiega in quali condizioni e cosa rappresenta fisicamente.
 
-**C. Parte C. Calore specifico** (3 punti)
+**Parte C. Calore specifico** (3 punti)
 
-i. (1 pt) Invertire l'espressione da attività B.iv per ottenere un'espressione per $E$ come funzione di $T_S$ e altre variabili.
+i. (1 pt) Inverti la tua espressione del compito B.iv per ottenere un'espressione per $E$ in funzione di $T_S$ e di altre variabili.
 
-ii. (1 pt) Esprimere il calore specifico $C$ del sistema.
+ii. (1 pt) Esprimi il calore specifico $C$ del sistema.
 
-iii. (1 p) Come si comporta $C$ come $T_S \to \infty$? Spiegate brevemente perché questo risultato ha senso fisicamente.
+iii. (1 pt) Come si comporta $C$ in qualità di $T_S \to \infty$? Spiega brevemente perché questo risultato ha senso dal punto di vista fisico.
 
 **Parte D. Dinamica** (1 punto)
 
-Ora consideriamo le dinamiche del sistema e le modelliamo come segue. Ogni intervallo temporale $\Delta t$ ha una probabilità del 50% che una delle particelle (una qualsiasi di esse) cambie il suo momento magnetico.
+Ora consideriamo la dinamica del sistema e la modelliamo come segue. Ogni intervallo di tempo $\Delta t$, c'è una probabilità del 50% che una delle particelle (qualunque di esse) cambi il proprio momento magnetico.
 
-i. (1 pt) Se lasciamo che la dinamica funzioni abbastanza (cioè nel limite $t \to \infty$), quale sarà l'energia del sistema? A quale configurazione corrisponde questo? Per giustificare la risposta, utilizzare un argomento termodinamico e il grafico della funzione $H(x)$ indicato nella figura D.1.
+i. (1 pt) Se lasciamo che la dinamica proceda a sufficienza (ossia nel limite $t \to \infty$), quale sarà l'energia del sistema? A quale configurazione corrisponde ciò? Utilizza un argomento termodinamico e il grafico della funzione $H(x)$ fornito nella Figura D.1 per giustificare la tua risposta.
 
-*Identifiche utili: *
-$$\tanh(x) = \frac{e^x - e^{-x}}{e^x + e^{-x}}$$
-$$\tanh'(x) = 1 - \tanh^2(x)$$
-$$\text{for } -1 < x < 1:\quad \tanh\!\left(\frac{1}{2}\ln\frac{1-x}{1+x}\right) = -x$$
+*Identità utili:* $$\tanh(x) = \frac{e^x - e^{-x}}{e^x + e^{-x}}$$ $$\tanh'(x) = 1 - \tanh^2(x)$$ $$\text{for } -1 < x < 1:\quad \tanh\!\left(\frac{1}{2}\ln\frac{1-x}{1+x}\right) = -x$$
 
 <!--fig:start-->
 ![[_attachments/2nd_round_2026_en/2nd_round_2026_en_p16_f8.png]]
-*Figura 1 cristallo paramagnetico nel campo B*
+*Figura 1: cristallo paramagnetico in un campo B*
 <!--fig:end-->
 
 **Topic:** [[Thermodynamics]], [[Modern-Quantum Physics]], [[Magnetism]]

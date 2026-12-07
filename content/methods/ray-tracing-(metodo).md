@@ -5,8 +5,6 @@ concept_id: method_ray_tracing
 tags:
   - graph/method
 ---
-<img class="concept-icon" src="../static/concept-icons/ray-tracing-metodo.svg" alt="" loading="lazy">
-
 
 
 *Method* — **775** problemi/quesiti.

@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2018 · Prova 3 · Tra Barlow e Faraday — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/disk,object/electron"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2018 · Prova 3 · Tra Barlow e Faraday — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/disk,object/electron,topic/electromagnetic-induction,topic/magnetism,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -55,27 +55,27 @@ e) ¿Podría obtenerse el mismo resultado que en el apartado anterior utilizando
 
 **P3 Tra Barlow e Faraday**
 
-Peter Barlow (1776-1862) e Michael Faraday (1791-1867) furono due fisici britannici pionieri nello sviluppo dei primi motori e generatori elettrici. Il primo di loro costruì, nel 1822, un motore elettrico noto come weda di Barlow. Poco dopo, nel 1831, Faraday sviluppò il primo generatore elettrico, noto come disco di Faraday. L'elemento di base, in entrambi, è una ruota conduttiva che ruota attorno al suo asse in presenza di un campo magnetico.
+Peter Barlow (1776–1862) e Michael Faraday (1791–1867) furono due fisici britannici pionieri nello sviluppo dei primi motori e generatori elettrici. Il primo di loro costruì, nel 1822, un motore elettrico noto come «ruota di Barlow». Poco dopo, nel 1831, Faraday sviluppò il primo generatore elettrico, noto come «disco di Faraday». L'elemento di base, in entrambi, è una ruota conduttrice che ruota attorno al proprio asse in presenza di un campo magnetico.
 
-Considerate un disco conduttore radio $a$ che ruota attorno al suo asse con velocità angolare $\omega$ in una regione in cui esiste un campo magnetico $\vec{B}$ uniforme e parallelo a tale asse. Guarda la figura.
+Si consideri un disco conduttore di raggio $a$ che ruota attorno al proprio asse con una velocità angolare $\omega$ in una regione in cui è presente un campo magnetico $\vec{B}$ uniforme e parallelo a tale asse. Si veda la figura.
 
-a) Determina la forza che il campo magnetico esercita su un elettrone, di carico $q_e = -e$, posizionato sull'asse $Y$ a distanza $y$ dal centro, come mostrato nella figura.
+a) Determina la forza che il campo magnetico esercita su un elettrone, di carica $q_e = -e$, collocato sull'asse $Y$ a distanza $y$ dal centro, come mostrato nella figura.
 
-b) Come conseguenza di tale forza gli elettroni si spostano. - Dove?
+b) A seguito di tale forza, gli elettroni si spostano progressivamente. Verso dove?
 
-c) Il spostamento degli elettroni provoca che la densità di carica sul disco non sia omogenea. Quando si raggiunge lo stato stazionario e gli elettroni cessano di muoversi, calcolare la forza elettrica su un elettrone posizionato nella stessa posizione della figura.
+c) Lo spostamento degli elettroni fa sì che la densità di carica nel disco non sia omogenea. Quando si raggiunge lo stato stazionario e gli elettroni smettono di muoversi, calcoli la forza elettrica agente su un elettrone collocato nella stessa posizione di quello della figura.
 
-d) Se un voltmeter di contatti scivolanti (in forma di spazzola) è collegato tra i punti $O$ e $A$ del disco, a quale dei due punti dovrebbe essere posto il polo positivo e a quale il polo negativo del voltmeter per dare una lettura positiva? Qual sarebbe la sua lettura? Si noti che il rapporto tra la forza elettromotrice, $\varepsilon$, e la forza elettrica, $\vec{F}_e$ è:
+d) Se si collega un voltmetro a contatti scorrevoli (a mo' di spazzole) tra i punti $O$ e $A$ del disco, in quale dei due punti andrebbe collegato il polo positivo e in quale il polo negativo del voltmetro affinché questo dia una lettura positiva? Quale sarebbe la sua lettura? Si tenga presente che la relazione tra la forza elettromotrice, $\varepsilon$, e la forza elettrica, $\vec{F}_e$, è:
 
 $$\varepsilon = -\frac{1}{q_e}\int_O^A \vec{F}_e \cdot d\vec{l} \quad (1)$$
 
-dove l'integrale viene calcolato lungo un percorso che unisce i punti $O$ e $A$, e $d\vec{l}$ è un vettore tangente al percorso in ogni punto e ha un modulo infinitesimale (quanti più piccolo si voglia).
+Da cui l'integrale si calcola lungo una traiettoria che unisce i punti $O$ e $A$, e $d\vec{l}$ è un vettore tangente alla traiettoria in ogni punto e ha modulo infinitesimale (piccolo quanto si vuole).
 
-e) Si potrebbe ottenere lo stesso risultato di cui al paragrafo precedente utilizzando la legge di induzione di Faraday su un settore circolare (quesito) del disco? giustifica la tua risposta facendo i calcoli matematici opportuni.
+e) Si potrebbe ottenere lo stesso risultato del paragrafo precedente utilizzando la legge di induzione di Faraday su un settore circolare («quesito») del disco? Giustifichi la sua risposta effettuando i calcoli matematici opportuni.
 
 <!--fig:start-->
 ![[_attachments/P3_BarlowFaraday/P3_BarlowFaraday_p1_f1.png]]
-*disco rotante di Faraday con asse e campo B*
+*Disco di Faraday rotante con asse e campo B*
 <!--fig:end-->
 
 **Topic:** [[Electromagnetic Induction]], [[Magnetism]], [[Electrostatics]]
@@ -88,27 +88,27 @@ e) Si potrebbe ottenere lo stesso risultato di cui al paragrafo precedente utili
 
 **P3 Between Barlow and Faraday**
 
-Peter Barlow (1776-1862) and Michael Faraday (1791-1867) were two British physicists pioneering the development of the first electric motors and generators. The first of these built, in 1822, an electric motor known as the Barlow wheel. Shortly thereafter, in 1831, Faraday developed the first electric generator, known as the Faraday disc. The basic element in both is a conductive wheel that rotates around its axis in the presence of a magnetic field.
+Peter Barlow (1776–1862) and Michael Faraday (1791–1867) were two British physicists who were pioneers in the development of the first electric motors and generators. The former built, in 1822, an electric motor known as the "Barlow wheel". Shortly afterward, in 1831, Faraday developed the first electric generator, known as the "Faraday disk". The basic element in both is a conducting wheel that rotates about its axis in the presence of a magnetic field.
 
-Consider a radio conducting disc $a$ that rotates around its axis at an angular velocity $\omega$ in a region where a uniform and parallel magnetic field $\vec{B}$ exists. Look at the figure.
+Consider a conducting disk of radius $a$ that rotates about its axis with an angular velocity $\omega$ in a region where a uniform magnetic field $\vec{B}$ exists and is parallel to that axis. See the figure.
 
-(a) Determine the force exerted by the magnetic field on an electron, of charge $q_e = -e$, placed on the $Y$ axis at a distance $y$ from the centre, as shown in Figure 1.
+a) Determine the force exerted by the magnetic field on an electron with charge $q_e = -e$, placed on the $Y$ axis at a distance $y$ from the center, as shown in the figure.
 
-(b) As a result of this force the electrons are displaced. Where's he going?
+b) As a consequence of said force, the electrons keep moving. In which direction?
 
-(c) The electron displacement causes the charge density on the disc to be non-homogeneous. When the stationary state is reached and the electrons stop moving, calculate the electrical force on an electron placed in the same position as the figure.
+c) The displacement of the electrons causes the charge density in the disk to be non-uniform. When the steady state is reached and the electrons stop moving, calculate the electric force on an electron placed at the same position as the one in the figure.
 
-(d) If a slip contact voltmeter (in brush form) is connected between the $O$ and $A$ points on the disc, which of the two points should the positive pole be placed and which of the negative pole of the voltmeter to give a positive reading? What would your reading be? Note that the ratio of electromotive force, $\varepsilon$, to electrical force, $\vec{F}_e$ is:
+d) If a sliding-contact voltmeter (acting like brushes) is connected between points $O$ and $A$ on the disk, at which of the two points should the positive pole and at which should the negative pole of the voltmeter be placed so that the voltmeter gives a positive reading? What would its reading be? Note that the relationship between the electromotive force, $\varepsilon$, and the electric force, $\vec{F}_e$, is:
 
 $$\varepsilon = -\frac{1}{q_e}\int_O^A \vec{F}_e \cdot d\vec{l} \quad (1)$$
 
-where the integral is calculated along a path linking the points $O$ and $A$, and $d\vec{l}$ is a tangent vector to the path at every point and has an infinitesimal module (as small as you want).
+where the integral is evaluated along a path connecting the points $O$ and $A$, and $d\vec{l}$ is a vector tangent to the path at every point and has an infinitesimal magnitude (as small as desired).
 
-(e) Could the same result as in the previous paragraph be obtained by using Faraday's law of induction on a circular sector (quesito) of the disc? Justify your answer by making the appropriate mathematical calculations.
+e) Could the same result as in the previous subsection be obtained by applying Faraday's law of induction to a circular sector ("pizza slice") of the disk? Justify your answer by performing the appropriate mathematical calculations.
 
 <!--fig:start-->
 ![[_attachments/P3_BarlowFaraday/P3_BarlowFaraday_p1_f1.png]]
-*Faraday rotating disk with axis and field B*
+*Rotating Faraday disk with axis and magnetic field B*
 <!--fig:end-->
 
 **Topic:** [[Electromagnetic Induction]], [[Magnetism]], [[Electrostatics]]

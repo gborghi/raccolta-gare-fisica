@@ -52,29 +52,10 @@ raggiunta dal cuneo.
 
 <div class="qlang-split" data-lang="en"></div>
 
-P1 Cuneo
-The following points shall be added:
-A cone of mass $M = 0.500\ \text{kg}$, having the triangle isosceles section of semiautomatic $\alpha = 7.5^\circ$, rests on two
-Pistons, each $m = 0.200\ \text{kg}$ in mass, which can flow within two horizontal guides. Piston walls
-When they come into contact with the cone, they have the same inclination as its faces. Each piston is in turn in contact with the other piston.
-with an ideal spring of constant $k = 800\ \text{N m}^{-1}$, the other end of which is fixed to a vertical wall.
-Any possible friction is assumed to be negligible. A horizontal $x$ axis and a vertical $y$ axis shall be adopted and
-It's downward facing.
-In the initial situation the Z-top of the cone is on the reference line AB, the springs have the
-their rest length $L$, and the pistons are locked in the position shown in Figure by two stops (not
-represented).
-1. Calculate, in the initial situation, the force modulus exerted by the cune on each piston.
-When the stalls are removed, the cuneiform is lowered very slowly until the system remains in balance.
-2. How much is each spring compressed and how much is the cone lowered?
-The cuneiform is raised again to its initial position and dropped.
-3. Calculate the force modulus that the cune, as soon as it is released, exerts on each piston
-And the forces that release and guide the piston.
-4. Assuming the height of the cone is large enough to allow it to perform a oscillating motion,
-demonstrate that it is a harmonic motion and calculate the width, period and maximum speed
-reached by the cuneo.
+P1 Wedge Points 100 A wedge of mass $M = 0.500\ \text{kg}$, having an isosceles-triangle cross-section with a half-opening angle of $\alpha = 7.5^\circ$, rests on two pistons, each of mass $m = 0.200\ \text{kg}$, which can slide within two horizontal guides. The walls of the pistons in contact with the wedge have the same inclination as its faces. Each piston is in turn in contact with an ideal spring of constant $k = 800\ \text{N m}^{-1}$, whose other end is fixed to a vertical wall. All possible frictions are assumed to be negligible. Let a horizontal axis $x$ and a vertical axis $y$ directed downward be adopted. In the initial situation, the vertex Z of the wedge lies on the reference line AB, the springs have their natural length, $L$, and the pistons are locked in the position shown in the figure by two stops (not shown). 1. In the initial situation, calculate the magnitude of the force that the wedge exerts on each piston. Once the stops are removed, the wedge is lowered very slowly as long as the system remains in equilibrium. 2. By how much is each spring compressed, and by how much does the wedge descend? The wedge is raised again to the initial position and then released to fall. 3. Calculate the magnitude of the force that the wedge, immediately after being released, exerts on each piston, and the magnitudes of the forces that the spring and the guide exert on the piston. 4. Assuming that the height of the wedge is large enough to allow it to perform oscillatory motion, prove that this is harmonic motion and calculate the amplitude, the period, and the maximum speed attained by the wedge.
 
 <!--fig:start-->
-**p.4**  Two-spring piston coupling
+**p.4** — Wedge on Two Pistons with Spring
 ![[_attachments/Naz18T/Naz18T_p4_f1.png]]
 <!--fig:end-->
 
@@ -83,6 +64,7 @@ reached by the cuneo.
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Wedge (object)|Wedge]], [[Piston (object)|Piston]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1t7SfTTeX8qgTiqGcUarrgn6vKk8HiqV0/view)
+**Answer:** **1) F_c = Mg/(2 sin α) = 18.78 N · 2) x_p = 2.33 cm, y_c = Mg/(2k tan² α) = 17.7 cm · 3) F_c = Mmg sin α/(M cos² α + 2m sin² α) = 0.257 N (guide reaction on the piston 1.995 N) · 4) harmonic motion: A = 17.7 cm, T = 2π√((M + 2m tan² α)/(2k tan² α)) = 0.850 s, v_max = 1.308 m/s**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1tbNNBBeVyXH7JpOqXs_-BGe29-dmEaqK/view)
 
 
@@ -134,7 +116,12 @@ A system consisting of a diatomic ideal gas performs, clockwise, the reversible 
 ![[_attachments/Naz18T/Naz18T_p5_f2.png]]
 <!--fig:end-->
 
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[Ideal Gas Law (metodo)|Ideal Gas Law]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Gas (object)|Gas]]
 **Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1tbNNBBeVyXH7JpOqXs_-BGe29-dmEaqK/view)
+**Answer:** **1) p_C = k^(7/5) p_A · 2) η = 1 − 7(k − 1)/(5(k^(7/5) − 1)) · 3) k ≈ 3.08 · 4) maximum entropy along the whole adiabat CA, minimum at B; S_max − S_min = (7/2) nR ln k**
 
 
 
@@ -203,51 +190,10 @@ $(*)$ Si intende la distanza in $\lambda$ tra i punti per cui la distribuzione v
 
 <div class="qlang-split" data-lang="en"></div>
 
-P3 Doppler expansion
-The following points shall be added:
-The light from a laser can never be strictly monochrome but is always distributed within a small
-The range of wavelengths, the width of which depends on many factors. This problem will be examined
-The classical Doppler effect, due to the thermal agitation motion of the atoms emitting the
-The lighting of the light, and other effects, will be completely ignored. So we can assume that if atoms were still, light would be
-The emission would be strictly monochrome, with a wavelength $\lambda_0$.
-Consider a He-Ne laser, diagrammatically represented in the figure; assume that the system is located in the
-at a temperature of 300 K. The light is generated by neon atoms that are located in the
-inside an optical cavity, which is intended to amplify the radiation propagating in a single
-direction (the direction of emission of the beam). Because of the different velocities of the atoms, radiation emitted by the
-Each atom is viewed by an outside observer, by the Doppler effect, with a slightly longer wavelength.
-The resulting effect is that of a line widening.
-spettrale attorno al valore $\lambda_0 = 632.816\ \text{nm}$.
-A $x$ axis shall be fixed in the direction and direction shown in Figure 1.
-1. The kinetic theory of gases shows that the average square velocity is $v_\text{qm} = \sqrt{<v^2>} = \sqrt{3kT/m}$,
-where $k$ is the Boltzmann constant, $m$ the mass of a molecule and $T$ the absolute temperature of the atoms of the
-The gas. The average square value of the $v_x$ component of neon atomic velocity is obtained (remember
-The neon is monoatomic.
-To assess the width of the spectral line, the distribution of the $v_x$ component of the
-The speed of neon atoms. In a very simplified theoretical model, we can assume that this is distributed
-uniformly within a range of $-v_0$ to $+v_0$.
-Speed distribution means a function $h(v)$ such that $h(v)\,dv$ represents the fraction of atoms
-a speed between $v$ and $v + dv$.
-2. In the case of the simplified model described above, the distribution $h(v_x)$ has a constant value within 
-The value of the $(-v_0; +v_0)$ range and nothing outside; the expression of this constant is determined by $v_0$.
-For a given speed distribution, the mean value of a function $f(v)$ is given by the integral
-$$<f> = \int f(v)\,h(v)\,dv \,.$$
-3. The width of the atomic velocity distribution range is determined so that the value of the
-average square of $v_x$ is equal to that found in point 1.
-4. Calculate the width of the laser-emitted wavelength range according to this simplified model.
-In a somewhat more sophisticated theoretical model, the $v_x$ component of atomic velocities can be considered as the
-It's distributed according to Maxwell-Boltzmann's law.
-$$h(v_x) = h_0 \exp\left(-\frac{mv_x^2}{2kT}\right),$$
-being by definition
-$$\exp(x) \equiv e^x$$
-and where $h_0$ is a constant opportunity.
-5. Analytically collect and schematically draw the distribution function $I(\lambda)$ of the light emitted by the
-laser, i.e. the function such that $I(\lambda)\,d\lambda$ represents the fraction of photons with wavelengths including
-between $\lambda$ and $\lambda + d\lambda$.
-6. Calculate the $(*)$ width of the laser-emitted wavelength range according to this model.
-$(*)$ The distance in $\lambda$ between the points for which the distribution is half the maximum.
+P3 Doppler Broadening Points 60 The light from a laser can never be strictly monochromatic; instead, it is always distributed over a small wavelength interval whose width depends on many factors. This problem will consider only one of these factors, the classical Doppler effect, which arises from the thermal agitation motion of the atoms emitting the light; other effects will be entirely ignored. It will therefore be possible to assume that, if the atoms were at rest, the light emitted would be strictly monochromatic, with a wavelength $\lambda_0$. Consider a He-Ne laser, shown schematically in the figure; assume that the system is in thermodynamic equilibrium at a temperature of 300 K. The light is generated by neon atoms located inside an optical cavity, whose purpose is to amplify the radiation propagating in a single direction (the direction in which the beam is emitted). Because the atoms have different velocities, the radiation emitted by each atom is seen by an external observer, due to the Doppler effect, as having a wavelength slightly different from that of the radiation emitted by the other atoms; thus the overall effect is a "broadening" of the spectral line around the value $\lambda_0 = 632.816\ \text{nm}$. Fix an $x$ axis in the direction and sense indicated in the figure. 1. From the kinetic theory of gases, it follows that the mean square speed is $v_\text{qm} = \sqrt{<v^2>} = \sqrt{3kT/m}$, where $k$ is Boltzmann's constant, $m$ is the mass of a molecule, and $T$ is the absolute temperature of the gas atoms. Derive the root-mean-square value of the $v_x$ component of the velocity of the neon atoms (recall that neon is monatomic). To evaluate the broadening of the spectral line, it is necessary to know the distribution of the $v_x$ component of the velocity of the neon atoms. In a highly simplified theoretical model, one can assume that this component is uniformly distributed over an interval ranging from $-v_0$ to $+v_0$. By "velocity distribution" is meant a function $h(v)$ such that $h(v)\,dv$ represents the fraction of atoms whose velocity lies between $v$ and $v + dv$. 2. In the case of the simplified model described above, the distribution $h(v_x)$ has a constant value within the interval $(-v_0; +v_0)$ and is zero outside it; determine the expression for this constant as a function of $v_0$. For a given velocity distribution, the mean value of a function $f(v)$ is given by the integral $$<f> = \int f(v)\,h(v)\,dv \,.$$ 3. Determine the width of the interval of the distribution of the atoms' velocities such that the root-mean-square value of $v_x$ is equal to that found in point 1. 4. Calculate the width of the interval of wavelengths emitted by the laser according to this simplified model. In a somewhat more sophisticated theoretical model, one can consider that the component $v_x$ of the atoms' velocities is distributed according to the Maxwell-Boltzmann law $$h(v_x) = h_0 \exp\left(-\frac{mv_x^2}{2kT}\right),$$, with $$\exp(x) \equiv e^x$$ by definition and where $h_0$ is a suitable constant. 5. Derive analytically and sketch schematically the distribution function $I(\lambda)$ of the light emitted by the laser, that is, the function such that $I(\lambda)\,d\lambda$ represents the fraction of photons whose wavelength lies between $\lambda$ and $\lambda + d\lambda$. 6. Calculate the width $(*)$ of the interval of wavelengths emitted by the laser according to this model. $(*)$ This is understood as the distance in $\lambda$ between the points at which the distribution has half its maximum value.
 
 <!--fig:start-->
-**p.6** — Schema del laser He-Ne
+**p.6** — He-Ne Laser Diagram
 ![[_attachments/Naz18T/Naz18T_p6_f3.png]]
 <!--fig:end-->
 
@@ -256,6 +202,7 @@ $(*)$ The distance in $\lambda$ between the points for which the distribution is
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]], [[Atom (object)|Atom]], [[Photon (object)|Photon]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1t7SfTTeX8qgTiqGcUarrgn6vKk8HiqV0/view)
+**Answer:** **1) v_x,rms = √(kT/m) = 351.6 m/s · 2) h_u = 1/(2v₀) · 3) Δv_x = 2v₀ = 2v_rms = 1218 m/s · 4) Δλ = 2λ₀v₀/c = 2.571 pm · 5) I(λ) Gaussian centred at λ₀, with maximum I₀ = ch₀/λ₀ · 6) Δλ = (2λ₀/c)√(2kT ln 2/m) = 1.748 pm**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1tbNNBBeVyXH7JpOqXs_-BGe29-dmEaqK/view)
 
 
@@ -307,33 +254,10 @@ per effetto Joule durante il moto in questo caso.
 
 <div class="qlang-split" data-lang="en"></div>
 
-P4 Triangular spindle
-The following points shall be added:
-In the triangle-shaped spiral isosceles (v. Figure 1) the major side is $2\ell$, the mass $m$ and the resistance
-elettrica $R$. The inductance of the spire and mechanical friction may be considered negligible.
-In the first part of this problem the spiral is moved horizontally at constant speed $\vec{v}_0$,
-Starting from a great distance, towards a semispace where a vertical and uniform magnetic field $\vec{B}$ is present,
-The direction of the plane is as shown in the figure.
-The position of the spire is determined by the coordinate $x$ of the point P relative to the origin O; it is indicated by $t = 0$
-The moment the P-top of the spire transits the point O ($x = 0$), so negative values of
-$t$ to describe the motion of the spire in the semispace $x < 0$.
-1. Determine the induced current in the spire as a function of time and report this function in a graph.
-2. After determining, depending on the position $x$, the external force to be applied to the spindle in the
-so that the engine is always uniform at $v_0$, calculate the total work done by this force.
-3. Verify that the energy dissipated by the Joule effect coincides with the work done by the external force.
-In the second part, the experiment is repeated, throwing the spire always at a great distance, and always at speed.
-$v_0$ ma, questa volta, senza applicare nessuna forza esterna.
-4. Explain why the speed of the spire can never become negative.
-In the phase where the spiral is entering the semispace $x > 0$, that is, while the spiral is only partially submerged
-In the magnetic field region, its velocity is related to the position by the relation
-$$v = v_0 - \frac{4B^2}{3Rm}\,x^3 \,.$$
-5. Verify that this law of speed satisfies the equation of motion (second law of dynamics) with the
-the correct initial conditions.
-6. Specify which speed values $v_0$ the spire reaches $x = 2\ell$ and calculate the energy dissipated
-The Joule effect during the engine in this case.
+P4 Triangular Loop, 100 Points In the loop shaped like an isosceles right triangle (see figure), the longest side is $2\ell$, the mass is $m$, and the electrical resistance is $R$. The inductance of the loop and mechanical friction can be regarded as negligible. In the first part of this problem, the loop is moved in a horizontal plane at a constant speed $\vec{v}_0$, starting from a great distance, toward a half-space in which there is a vertical, uniform magnetic field $\vec{B}$ directed as shown in the figure. Let the position of the loop be specified by the coordinate $x$ of point P relative to the origin O; let $t = 0$ denote the instant at which vertex P of the loop passes through point O ($x = 0$), so that negative values of $t$ must be used to describe the motion of the loop in the half-space $x < 0$. 1. Determine the induced current in the loop as a function of time and plot this function. 2. After determining, as a function of position $x$, the external force that must be applied to the loop so that the motion remains uniformly at speed $v_0$ at all times, calculate the total work done by this force. 3. Verify that the energy dissipated by Joule heating coincides with the work done by the external force. In the second part, the experiment is repeated: the loop is again launched from a great distance and again at speed $v_0$, but this time no external force is applied. 4. Explain why the speed of the loop can never become negative. In the phase in which the loop is entering the half-space $x > 0$, that is, while the loop is only partially immersed in the magnetic-field region, its speed is related to its position by the relation $$v = v_0 - \frac{4B^2}{3Rm}\,x^3 \,.$$. 5. Verify that this speed law satisfies the equation of motion (Newton's second law) with the correct initial conditions. 6. State for which values of speed $v_0$ the loop reaches position $x = 2\ell$, and calculate the energy dissipated by Joule heating during the motion in this case.
 
 <!--fig:start-->
-**p.7**  Triangular spiral and magnetic field
+**p.7** — Triangular coil and magnetic field
 ![[_attachments/Naz18T/Naz18T_p7_f4.png]]
 <!--fig:end-->
 
@@ -342,4 +266,5 @@ The Joule effect during the engine in this case.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Coil (object)|Coil]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1t7SfTTeX8qgTiqGcUarrgn6vKk8HiqV0/view)
+**Answer:** **1) |i(t)| = 2Bv₀²t/R for 0 < t < ℓ/v₀, then i = 0 · 2) F_ext = 4B²v₀x²/R; W = 4B²v₀ℓ³/(3R) · 3) U_J = 4B²v₀ℓ³/(3R) = W · 4) the magnetic force vanishes with the speed: the loop stops or enters completely and then moves uniformly · 5) check: −4B²x²v/R = ma · 6) v₀ > v_cr = 4B²ℓ³/(3Rm); U_J = (4B²ℓ³/(3R))(v₀ − 2B²ℓ³/(3Rm))**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1tbNNBBeVyXH7JpOqXs_-BGe29-dmEaqK/view)

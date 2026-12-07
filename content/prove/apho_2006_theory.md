@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2006 — Teorica — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/atom,object/photon"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2006 — Teorica — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/atom,object/photon,topic/kinetic-theory"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -84,29 +84,27 @@ $$
 
 <div class="qlang-split" data-lang="it"></div>
 
-### Raffreddamento laser di atomi
+### Raffreddamento laser degli atomi
 
 #### Introduzione teorica
 
-Considera un semplice modello a due livelli dell'atomo, con energia dello stato fondamentale $E_g$ ed energia dello stato eccitato $E_e$. La differenza di energia è $E_e - E_g = \hbar \omega_0$, la frequenza angolare del laser utilizzato è $\omega$, e il disaccordo (detuning) del laser è $\delta = \omega - \omega_0 \ll \omega_0$. Assumi che tutte le velocità degli atomi soddisfino $v \ll c$, dove $c$ è la velocità della luce. Puoi sempre limitarti ai primi ordini non banali nei piccoli parametri $v/c$ e $\delta/\omega_0$. La larghezza naturale dello stato eccitato $E_e$ dovuta al decadimento spontaneo è $\gamma \ll \omega_0$: per un atomo in uno stato eccitato, la probabilità di ritornare a uno stato fondamentale per unità di tempo è pari a $\gamma$. Quando un atomo ritorna a uno stato fondamentale, emette un fotone di frequenza vicina a $\omega_0$.
+Si consideri un semplice modello a due livelli dell'atomo, con energia dello stato fondamentale $E_g$ ed energia dello stato eccitato $E_e$. La differenza di energia è $E_e - E_g = \hbar \omega_0$, la frequenza angolare del laser utilizzato è $\omega$ e lo spostamento del laser è $\delta = \omega - \omega_0 \ll \omega_0$. Si supponga che tutte le velocità degli atomi soddisfino $v \ll c$, dove $c$ è la velocità della luce. Ci si può sempre limitare ai primi ordini non banali nei piccoli parametri $v/c$ e $\delta/\omega_0$. La larghezza naturale dello stato eccitato $E_e$ dovuta al decadimento spontaneo è $\gamma \ll \omega_0$: per un atomo in uno stato eccitato, la probabilità di tornare a uno stato fondamentale per unità di tempo è uguale a $\gamma$. Quando un atomo torna a uno stato fondamentale, emette un fotone di frequenza prossima a $\omega_0$.
 
-Si può mostrare in meccanica quantistica che, quando un atomo è soggetto a radiazione laser di bassa intensità, la probabilità di eccitare l'atomo per unità di tempo dipende dalla frequenza della radiazione nel sistema di riferimento dell'atomo, $\omega_a$, secondo
+Nella meccanica quantistica si può dimostrare che, quando un atomo è sottoposto a radiazione laser di bassa intensità, la probabilità di eccitare l'atomo per unità di tempo dipende dalla frequenza della radiazione nel sistema di riferimento dell'atomo, $\omega_a$, secondo
 
-$$
-\gamma_p = s_0 \, \frac{\gamma/2}{1 + 4(\omega_a - \omega_0)^2/\gamma^2} \ll \gamma ,
-$$
+$$ \gamma_p = s_0 \, \frac{\gamma/2}{1 + 4(\omega_a - \omega_0)^2/\gamma^2} \ll \gamma , $$
 
 dove $s_0 \ll 1$ è un parametro che dipende dalle proprietà degli atomi e dall'intensità del laser.
 
 ![Diagramma dei livelli energetici dell'atomo a due livelli](_attachments/APhO_2006_theory/APhO_2006_theory_Q1_p1_f1.png)
 
-Fig. 1. *Nota che i parametri mostrati non sono in scala.*
+Fig. 1. *Si noti che i parametri mostrati non sono in scala.*
 
-In questo problema si studiano le proprietà del gas di atomi di sodio trascurando l'interazione tra gli atomi. L'intensità del laser è abbastanza piccola, così che il numero di atomi nello stato eccitato è sempre molto minore del numero di atomi nello stato fondamentale. Puoi anche trascurare gli effetti della gravitazione, che negli esperimenti reali sono compensati da un ulteriore campo magnetico.
+In questo problema si studiano le proprietà del gas di atomi di sodio trascurando l'interazione tra gli atomi. L'intensità del laser è sufficientemente bassa affinché il numero di atomi nello stato eccitato sia sempre molto inferiore al numero di atomi nello stato fondamentale. Si possono inoltre trascurare gli effetti della gravitazione, i quali, negli esperimenti reali, vengono compensati da un campo magnetico aggiuntivo.
 
 **Valori numerici:**
 
-| Grandezza | Valore |
+| Quantità | Valore |
 |---|---|
 | Costante di Planck | $\hbar = 1.05 \cdot 10^{-34}\ \text{J s}$ |
 | Costante di Boltzmann | $k_B = 1.38 \cdot 10^{-23}\ \text{J K}^{-1}$ |
@@ -117,29 +115,27 @@ In questo problema si studiano le proprietà del gas di atomi di sodio trascuran
 
 #### Domande
 
-**a) [1 Punto]** Supponi che l'atomo si muova nella direzione $x$ positiva con velocità $v_x$, e che la radiazione laser di frequenza $\omega$ si propaghi nella direzione $x$ negativa. Qual è la frequenza della radiazione nel sistema di riferimento dell'atomo?
+**a) [1 punto]** Si supponga che l'atomo si muova nella direzione $x$ positiva con la velocità $v_x$, e che la radiazione laser a frequenza $\omega$ si propaghi nella direzione $x$ negativa. Qual è la frequenza della radiazione nel sistema di riferimento dell'atomo?
 
-**b) [2.5 Punti]** Supponi che l'atomo si muova nella direzione $x$ positiva con velocità $v_x$, e che due fasci laser identici illuminino lungo la direzione $x$ da lati diversi. Le frequenze dei laser sono $\omega$, e i parametri di intensità sono $s_0$. Trova l'espressione della forza media $F(v_x)$ che agisce su un atomo. Per $v_x$ piccola questa forza può essere scritta come $F(v_x) = -\beta v_x$. Trova l'espressione di $\beta$. Qual è il segno di $\delta = \omega - \omega_0$, se il valore assoluto della velocità dell'atomo diminuisce? Assumi che la quantità di moto di un atomo sia molto maggiore della quantità di moto di un fotone.
+**b) [2,5 punti]** Si supponga che l'atomo si muova nella direzione $x$ positiva con la velocità $v_x$, e che due fasci laser identici incidano lungo la direzione $x$ da lati diversi. Le frequenze dei laser sono $\omega$, e i parametri di intensità sono $s_0$. Si determini l'espressione della forza media $F(v_x)$ che agisce sull'atomo. Per piccoli valori di $v_x$, questa forza può essere scritta come $F(v_x) = -\beta v_x$. Si determini l'espressione per $\beta$. Qual è il segno di $\delta = \omega - \omega_0$ se il valore assoluto della velocità dell'atomo diminuisce? Si assuma che la quantità di moto dell'atomo sia molto maggiore della quantità di moto di un fotone.
 
-In quanto segue assumeremo che la velocità dell'atomo sia abbastanza piccola da poter usare l'espressione lineare per la forza media.
+Nel seguito supporremo che la velocità dell'atomo sia sufficientemente piccola da consentire l'uso dell'espressione lineare per la forza media.
 
-**c) [2.0 Punti]** Se si usano 6 laser lungo gli assi $x$, $y$ e $z$ nelle direzioni positiva e negativa, allora per $\beta > 0$ la forza dissipativa agisce sugli atomi, e la loro energia media diminuisce. Ciò significa che la temperatura del gas, definita attraverso l'energia media, diminuisce. Usando la concentrazione degli atomi data sopra, stima numericamente la temperatura $T_Q$ per la quale non si possono più considerare gli atomi come oggetti puntiformi a causa degli effetti quantistici.
+**c) [2,0 punti]** Se si utilizzano 6 laser lungo gli assi $x$, $y$ e $z$ nelle direzioni positive e negative, allora per $\beta > 0$ la forza dissipativa agisce sugli atomi e la loro energia media diminuisce. Ciò significa che la temperatura del gas, definita tramite l'energia media, diminuisce. Utilizzando la concentrazione degli atomi fornita sopra, stimare numericamente la temperatura $T_Q$ per cui non si possono considerare gli atomi come oggetti puntiformi a causa degli effetti quantistici.
 
-In quanto segue assumeremo che la temperatura sia molto maggiore di $T_Q$ e che si usino sei laser lungo le direzioni $x$, $y$ e $z$, come spiegato nel punto c).
+Nel seguito supporremo che la temperatura sia molto maggiore di $T_Q$ e che vengano utilizzati sei laser lungo le direzioni $x$, $y$ e $z$, come è stato spiegato nella parte c).
 
-Nel punto b) hai calcolato la forza media che agisce sull'atomo. Tuttavia, a causa della natura quantistica dei fotoni, in ciascun processo di assorbimento o emissione la quantità di moto dell'atomo cambia di un valore discreto e in direzione casuale, a causa del processo di rinculo.
+Nella parte b) hai calcolato la forza media che agisce sull'atomo. Tuttavia, a causa della natura quantistica dei fotoni, in ciascun processo di assorbimento o emissione la quantità di moto dell'atomo varia di un certo valore discreto e in una direzione casuale, a causa del processo di rinculo.
 
-**d) [0.5 Punti]** Determina numericamente il valore quadratico della variazione della quantità di moto dell'atomo, $(\Delta p)^2$, come risultato di un singolo evento di assorbimento o emissione.
+**d) [0,5 punti]** Determina numericamente il valore quadratico della variazione della quantità di moto dell'atomo, $(\Delta p)^2$, in seguito a un singolo evento di assorbimento o emissione.
 
-**e) [3.5 Punti]** A causa dell'effetto di rinculo, la temperatura media del gas dopo un lungo tempo non diventa lo zero assoluto, ma raggiunge un valore finito. L'evoluzione della quantità di moto dell'atomo può essere rappresentata come un cammino casuale nello spazio delle quantità di moto con passo medio $\sqrt{\langle \Delta p^2 \rangle}$, e un raffreddamento dovuto alla forza dissipativa. La temperatura di regime stazionario è determinata dall'effetto combinato di questi due diversi processi. Mostra che la temperatura di regime stazionario $T_d$ è della forma: $T_d = \eta\gamma\left(x + \dfrac{1}{x}\right)/(4 k_B)$. Determina $x$. Assumi che $T_d$ sia molto maggiore di $\langle \Delta p^2 \rangle/(2 k_B m)$.
+**e) [3,5 punti]** A causa dell'effetto di rinculo, la temperatura media del gas dopo molto tempo non raggiunge lo zero assoluto, ma arriva a un valore finito. L'evoluzione della quantità di moto dell'atomo può essere rappresentata come una camminata aleatoria nello spazio delle quantità di moto, con passo medio $\sqrt{\langle \Delta p^2 \rangle}$ e un raffreddamento dovuto alla forza dissipativa. La temperatura di regime è determinata dall'effetto congiunto di questi due processi diversi. Dimostrare che la temperatura di regime $T_d$ ha la forma: $T_d = \eta\gamma\left(x + \dfrac{1}{x}\right)/(4 k_B)$. Determinare $x$. Si assuma che $T_d$ sia molto maggiore di $\langle \Delta p^2 \rangle/(2 k_B m)$.
 
-**Nota:** Se i vettori $\mathbf{P}_1, \mathbf{P}_2, \dots, \mathbf{P}_n$ sono statisticamente scorrelati tra loro, il valore quadratico medio della loro somma è
+**Note:** Se i vettori $\mathbf{P}_1, \mathbf{P}_2, \dots, \mathbf{P}_n$ sono mutuamente non correlati statisticamente, il valore quadratico medio della loro somma è
 
-$$
-\langle (\mathbf{P}_1 + \mathbf{P}_2 + \dots + \mathbf{P}_n)^2 \rangle = \mathbf{P}_1^2 + \mathbf{P}_2^2 + \dots + \mathbf{P}_n^2
-$$
+$$ \langle (\mathbf{P}_1 + \mathbf{P}_2 + \dots + \mathbf{P}_n)^2 \rangle = \mathbf{P}_1^2 + \mathbf{P}_2^2 + \dots + \mathbf{P}_n^2 $$
 
-**f) [0.5 Punti]** Trova numericamente il minimo valore possibile della temperatura dovuto all'effetto di rinculo. Per quale rapporto $\delta/\gamma$ viene raggiunto?
+**f) [0,5 punti]** Determina numericamente il valore minimo possibile della temperatura dovuta all'effetto di rinculo. Per quale rapporto $\delta/\gamma$ si ottiene tale valore?
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1GC1pjkfX-A8-6JgAK_-MUVNaddGVpDEW/view)
 
@@ -150,7 +146,7 @@ $$
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="APhO 2006 — Teorica — Quesito 2" data-tags="kg/prova,paese/Asia,comp/APhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/5,multidisciplina/mono,object/spring,object/block,object/pendulum"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="APhO 2006 — Teorica — Quesito 2" data-tags="kg/prova,paese/Asia,comp/APhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/5,multidisciplina/mono,object/spring,object/block,object/pendulum,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -246,7 +242,7 @@ Quando si considera la resistenza a un movimento, di solito si tratta di due tip
 
 Come esempio specifico del secondo tipo, si può considerare un corpo solido su una superficie orizzontale alla fine di una molla, la cui altra estremità è fissata. La massa del corpo è $m$, il coefficiente di elasticità della molla è $k$, il coefficiente di attrito tra il corpo e la superficie è $\mu$. Supponiamo che il corpo si muova lungo una linea retta con la coordinata $x$ ($x = 0$ corrisponde alla sorgente che non è estesa). Supponiamo che i coefficienti di attrito statico e dinamico siano gli stessi. Al momento iniziale il corpo ha una posizione $x = A_0$ ($A_0 > 0$) e velocità zero.
 
-**B1. [0,8 punti]** Scrivere l'equazione di movimento dell'oscillato armonico attenuato dalla attrito scorrevole.
+**B1. [0,8 punti]** Scrivere l'equazione di movimento dell'oscillato armonico attenuato dalla frizione scorrevole.
 
 **B2. [2.0 punti]** Fare un tracciato della traiettoria di fase di questo oscillatore e trovare i punti di equilibrio.
 
@@ -271,7 +267,7 @@ $$
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="APhO 2006 — Teorica — Quesito 3" data-tags="kg/prova,paese/Asia,comp/APhO,topic/fluid-mechanics,argomento/fluidi,difficolta/5,multidisciplina/multi,object/piston,object/gas,object/capacitor,object/lens"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="APhO 2006 — Teorica — Quesito 3" data-tags="kg/prova,paese/Asia,comp/APhO,topic/fluid-mechanics,argomento/fluidi,difficolta/5,multidisciplina/multi,object/piston,object/gas,object/capacitor,object/lens,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 

@@ -211,187 +211,63 @@ tratta di particelle sferiche di raggio a. In ogni intervallo di tempo δ, ogni 
 
 <div class="qlang-split" data-lang="en"></div>
 
-Theory
-Q1-1
-Italian (Italy)
-Characterisation of soil colloids (10 points)
-Colloid science is useful for characterizing soil particles because many of them can be
-treated as colloidal particles of micrometric size. For example, the Brownian motion (motor)
-The coloidal particle size of the sample is calculated by measuring the particle size of the sample.
-Part A. The motion of colloidal particles (1.6 points)
-We're going to analyze the one-dimensional Brownian motion of a colloidal particle of mass M. The equation of the
-motor for its speed v(t) is:
-Ṁv= $-γv(t$) + F(t) + Fext(t),
-(1)
-where γ is the friction coefficient, F(t) is a force due to accidental collisions with water molecules and
-Fext(t) is an external force. In Part A, we're going to assume Fext(t) = 0.
+Theory Q1-1 Italian (Italy) Characterization of Soil Colloids (10 points) Colloid science is useful for characterizing soil particles because many of them can be treated as colloidal particles of micrometer size. For example, Brownian motion (the random motion of colloidal particles) can be used to measure particle sizes. Part A. Motion of Colloidal Particles (1.6 points) Let us analyze the one-dimensional Brownian motion of a colloidal particle of mass M. The equation of motion for its velocity v(t) is: Ṁv= $-γv(t$) + F(t) + Fext(t), (1) where γ is the friction coefficient, F(t) is a force due to random collisions with water molecules, and Fext(t) is an external force. In Part A, we will assume Fext(t) = 0.
 A.1
-Consider that a water molecule hits the particle at t=t0, giving a
-Pulse I0, and then F(t) = 0. If before the impact v(t) = 0, per t> t0
-v(t) = $v0e-(t-t0)/τ$. Determine v0 and τ using the parameters in the Eq
-(1).
-0.8pt
-The following answers can be used.
+Consider that a water molecule strikes the particle at t = t0, imparting an impulse I0, and that thereafter F(t) = 0. If v(t) = 0 before the collision, then for t > t0, v(t) = $v0e-(t-t0)/τ$. Determine v0 and τ using I0 and the parameters present in Eq. (1). 0.8pt In what follows, τ may be used in the answers.
 A.2
-In fact, water molecules collide with the particle one after the other. Suppose the i-th collision gives momentum and time to determine v
-condition that t> 0 and v(0) = 0. The inequality specifying the range of tics to be considered for a given t is also provided. In the reply sheet
-This interval need not be specified in the expression for v(t).
-0.8pt
-Part B. Effective equation of the motorcycle (1.8 points)
-The results so far imply that the particle velocities v(t) and $v(t'$) can be considered as
-Random and unrelated quantities if $|t-t'| \ggτ$. On this basis, we introduce a theoretical model to describe approximately one-dimensional Brownian motion where velocity changes randomly.
-and at each time interval $δ(\ggτ$), i.e.
-v(t) = vn
-$(tn-1$ < $t\leq tn$),
-(2)
-with tn=nδ(n=0, 1, 2, ) and there's a random quantity. The latter satisfies
-$\langle vn\rangle=$ 0,
-$\langle vnvm\rangle=$ {C
-(n= m),
-0
-$(n\neq m$),
-(3)
-where there is a dependent parameter of δ. Here, write $\langle X\rangle indica$ the mean of X. This means that
-If we take random numbers Xinfinite times, their mean value is $\langle X\rangle$.
-Now consider the displacement of the particle $\Delta x(t$) = $x(t)-x(0$) by t= Nδwhere N is an integer.
+In reality, water molecules collide with the particle one after another. Suppose that the i-th collision imparts an impulse Ii at time ti, to determine v(t) provided that t > 0 and v(0) = 0. Also provide the inequality that specifies the interval of t that must be considered for a given t. On the answer sheet, there is no need to specify this interval in the expression for v(t). 0.8pt Part B. Effective equation of motion (1.8 points) The results obtained so far imply that the particle velocities v(t) and $v(t'$) can be regarded as random, uncorrelated quantities if $|t-t'| \ggτ$. On this basis, we introduce a theoretical model to approximately describe one-dimensional Brownian motion, in which the velocity changes randomly at each time interval $δ(\ggτ$), that is, v(t) = vn $(tn-1$ < $t\leq tn$), (2) with tn = nδ (n = 0, 1, 2, ⋯) and vn is a random quantity. The latter satisfies $\langle vn\rangle=$ 0, $\langle vnvm\rangle=$ {C (n = m), 0 $(n\neq m$), (3) where C is a parameter depending on δ. Here the notation $\langle X\rangle indica$ denotes the mean value of X. This means that if we draw random numbers X infinitely many times, their mean value will be $\langle X\rangle$. Now consider the particle's displacement $\Delta x(t$) = $x(t)-x(0$) for t = Nδ, where N is an integer.
 B.1
-Determine the $\langle\Delta x(t)\rangle e \langle\Delta x(t)2\rangle in$ function of C, δ, and t.
-1.0pt
+Determine $\langle\Delta x(t)\rangle e \langle\Delta x(t)2\rangle in$ as a function of C, δ, and t. 1.0pt
 
-Theory
-Q1-2
-Italian (Italy)
+Theory Q1-2 Italian (Italy)
 B.2
-The amount $\langle\Delta x(t)2\rangle viene$ called average squared displacement (Mean)
-Square Displacement MSD). It is an observable characteristic quantity of brownian motion, corresponding to the limit case where $δ\to0$. This is the way to go.
-to show that $C\proptoδαe \langle\Delta x(t)2\rangle\propto tβ$. The values of αe β are determined.
-0.8pt
-Part C. Electrophoresis (2.7 points)
-The problem is that the electric field is the transport of charged particles. A colloidal particle suspension with mass Me charge Q(> 0) is placed in a narrow channel having
-a cross section A(Fig. 1(a)). We ignore the interaction between particles, the effects of walls, ions.
-It's there and gravity.
-Figure 1: Situation of Part C.
-Applying a uniform electric field in the direction x, the particles are affected by the field
-Electrical and their concentration n(x) (number of particles per unit volume) becomes non-uniform
-(Fig. 1 (b)) If Eviene is removed, this non-uniformity will gradually disappear. This is because of the bike.
-Brownish particles. If n(x) is not uniform, the number of particles moving to the right
-it may be different from that of the particles moving to the left (Fig.1(c)). This gives rise to a
-Particle flow JD(x), defined as the average number of particles per unit area crossed and for
-units of time at the point x that move along the x-axis. This flow satisfies the report
-JD(x) = $-Ddn$
-dx(x),
-(4)
-where it's called the spread coefficient.
-It is now assumed for simplicity that half of the particles have velocities + and the other half has velocities $-v$.
-Either N+(x0) the number of particles with velocity +v per unit of cross-sectional area and per unit of time which
-They're going through x0 from left to right. So that the particles with speed + pass through x0 in the range
-The time δ must be contained in the grey region of Fig.1(c). Since δ is small, you get
-n(x) $\simeq n(x0$) + $(x-x0$) dn
-dx(x0) in this region.
+The quantity $\langle\Delta x(t)2\rangle viene$ is called the mean square displacement (MSD). It is a characteristic observable quantity of Brownian motion, corresponding to the limiting case in which $δ\to0$. From this, it can be shown that $C\proptoδαe \langle\Delta x(t)2\rangle\propto tβ$. Determine the values of α and β. 0.8pt Part C. Electrophoresis (2.7 points) Here, electrophoresis is discussed—that is, the transport of charged particles due to an electric field. A suspension of colloidal particles with mass Me and charge Q (> 0) is placed in a narrow channel having cross-section A (Fig. 1(a)). We ignore the interaction between the particles, the effects of the walls, the ions present there, and gravity. Fig. 1: Situation for Part C. By applying a uniform electric field E in the x-direction, the particles are affected by the electric field, and their concentration n(x) (number of particles per unit volume) becomes non-uniform (Fig. 1(b)). If E is removed, this non-uniformity gradually disappears. This is due to the Brownian motion of the particles. If n(x) is not uniform, the number of particles moving to the right may differ from the number of particles moving to the left (Fig. 1(c)). This gives rise to a particle flux JD(x), defined as the average number of particles per unit cross-sectional area and per unit time at point x that move along the x-axis. This flux satisfies the relation JD(x) = $-Ddn$ dx(x), (4), where D is called the diffusion coefficient. Now, for simplicity, assume that half of the particles have velocity +v and the other half have velocity $-v$. Let N+(x0) be the number of particles with velocity +v per unit cross-sectional area and per unit time that cross x0 from left to right. For particles with velocity +v to cross x0 within the time interval δ, they must be contained within the gray region in Fig. 1(c). Since δ is small, in this region we obtain n(x) $\simeq n(x0$) + $(x-x0$) dn dx(x0).
 C.1
-N+(x0) shall be determined using the appropriate quantities between the following v, δ, n(x0),
-e dn
-dx(x0).
-0.5pt
-We define $N-(x0$) as the counterpart of N+(x0) for the speed $-v$. With that, we have JD(x0) = $\langle N+(x0)-$
-$N-(x0)\rangle$. According to Eq.(3), we have $\langle v2\rangle=$ C.
+Determine N+(x0) using the appropriate quantities from among the following: v, δ, n(x0), and dn/dx(x0). 0.5pt Let us define $N-(x0$) as the counterpart of N+(x0) for the velocity $-v$. Accordingly, we have JD(x0) = $\langle N+(x0)-$ $N-(x0)\rangle$. Based on Eq. (3), we have $\langle v2\rangle=$ C.
 
-Theory
-Q1-3
-Italian (Italy)
+Theory Q1-3 Italian (Italy)
 C.2
-Determine JD(x0) using the necessary quantities between the following C, δ, n(x0)
-e dn
-dx(x0). Using this relation and Eq.
-Ce δ, $e\langle\Delta x(t)2\rangle come$ funzione di De t.
-0.7pt
-Let us now discuss the effect of osmotic pressure $\Pi$. The result is given by $\Pi$ =
-n
-The following terms are used:
-Avogadro's constant NA, the universal gas constant R, the temperature T, and the Boltzmann constant
-k=
-R
-NA. Consider the non-uniform concentration caused by the electric field E(Fig.1(b)). Because
-n(x) depends on x, the same is true for $\Pi(x$). Then the forces caused by $\Pi(x$) and $\Pi(x+ \Delta x$) must be
-The resulting force is the total force of the Eche field acting on the particles (Fig. 2). This is assumed to be $\Delta x$
-So small, so that n(x) can be considered constant in this range, while n(x+ $\Delta x$) $-n(x$) $\simeq$
-$\Delta xdn$
-dx(x).
-Fig. 2: Balance of forces
+Determine JD(x0) using the necessary quantities among the following: C, δ, n(x0), and dn/dx(x0). Using this relation and Eq.(4), express D as a function of C and δ, and $e\langle\Delta x(t)2\rangle come$ as a function of D and t. 0.7pt We now discuss the effect of the osmotic pressure $\Pi$. It is given by $\Pi$ = n NART= nkT in terms of Avogadro's constant NA, the universal gas constant R, the temperature T, and Boltzmann's constant k= R NA. Consider the non-uniform concentration caused by the electric field E (Fig.1(b)). Since n(x) depends on x, the same holds for $\Pi(x$). Then the forces caused by $\Pi(x$) and $\Pi(x+ \Delta x$) must be balanced by the total force exerted by the field E on the particles (Fig.2). Here it is assumed that $\Delta x$ is small, so that n(x) can be regarded as constant over this interval, while n(x+ $\Delta x$) $-n(x$) $\simeq$ $\Delta xdn$ dx(x). Fig.2: Force equilibrium
 C.3
-It is expressed as
-dx(x) using n(x), T, Q, E, and k.
-0.5pt
-The current budget is being discussed. In addition to the JD(x) flow caused by the Brownian motion, a flow is present
-caused by the electric field JQ(x). It is given by
-JQ(x) = n(x)u,
-(5)
-where the particle's terminal velocity under the influence of the field is.
+Express dn/dx(x) using n(x), T, Q, E, and k. 0.5pt Now discuss the flux balance. In addition to the flux JD(x) caused by Brownian motion, there is a flux caused by the electric field, JQ(x). It is given by JQ(x) = n(x)u, (5), where u is the terminal velocity of the particles under the influence of the field.
 C.4
-To determine u, we use the equation Eq.(1) with Fext(t) = QE. Since v(t) fluctuates, we consider $\langle v(t)\rangle$. Assuming $\langle v(0)\rangle=$ 0 and using $\langle F(t)\rangle=$ 0, $\langle v(t)\rangle e$ is calculated
-The resulting value is u= $limt\to\infty\langle v(t)\rangle$.
-0.5pt
+To determine u, Eq. (1) is used with Fext(t) = QE. Since v(t) fluctuates, we consider $\langle v(t)\rangle$. Assuming $\langle v(0)\rangle=$ 0 and using $\langle F(t)\rangle=$ 0, calculate $\langle v(t)\rangle e$; u= $limt\to\infty\langle v(t)\rangle$ is obtained. 0.5pt
 C.5
-The flow balance equation implies JD(x) + JQ(x) = 0. The following is the
-Diffusion coefficient Din function of k, γ, and T.
-0.5pt
-Part D. Mean squared displacement (2.4 points)
-Suppose we observe the Brownian motion of an isolated, spherical colloidal particle with a radius of a=
-5.0 μm in water. Figure 3 shows histograms of the $\Delta xmisurati$ movements in the xa direction
-intervalli regolari $\Delta t=$ 60 s . The friction coefficient is given by γ= 6πaηcon viscosity of the water η=
-8.9 $\times 10-4$ Pa $\cdots$ e temperatura T= 25 ∘C.
+The flow balance equation implies JD(x) + JQ(x) = 0. Express the diffusion coefficient Din in terms of k, γ, and T. 0.5pt Part D. Mean square displacement (2.4 points) Suppose we observe the Brownian motion of an isolated spherical colloidal particle with radius a = 5.0 μm in water. Figure 3 shows the histograms of the displacements $\Delta xmisurati$ in the xa direction at regular intervals $\Delta t=$ of 60 s. The friction coefficient is given by γ = 6πaη, with water viscosity η = 8.9 $\times 10-4$ Pa $\cdots$ and temperature T = 25 °C.
 
-Theory
-Q1-4
-Italian (Italy)
-Figure 3: Istogram of the movements.
+Theory Q1-4 Italian (Italy) Fig.3: Histogram of displacements.
 D.1
-From Fig.3, estimate the value of NAf in two significant digits without
-So we're going to use the fact that this is Avogadro's constant. The gas constant is
-R= 8.31 J/K $\cdot mol$. Do not use the value of the Boltzmann constant given in the General Instructions. As for Avogadro's constant, you could
-obtain a value different from the one in the General Instructions.
-1.0pt
-Now we extend the model of Part B to describe the motion of a charged particle Qsotto
-The action of an electric field E. The velocity of the particle v(t) taken into account in Eq.
-replaced by v(t) = u+ $vn(tn-1$ < $t\leq tn$) where the Eq is satisfied. (3) and u is the speed limit considered
-in Eq.(5).
+From the data in Fig. 3, estimate the value of NAf to two significant figures without using the fact that it is Avogadro's constant. The gas constant is R = 8.31 J/K $\cdot mol$. Do not use the value of Boltzmann's constant kdata given in the General Instructions. As regards Avogadro's constant, a different value could be obtained from that given in the General Instructions. 1.0pt Now the model from Part B is extended to describe the motion of a particle carrying charge Q under the action of an electric field E. The particle velocity v(t) considered in Eq. (2) should be replaced by v(t) = u+ $vn(tn-1$ < $t\leq tn$), where vn satisfies Eq. (3) and u is the terminal velocity considered in Eq. (5).
 D.2
-Express the MSD (mean square displacement) $\langle\Delta x(t)2\rangle in$ terms of u, D
-And you got the asynthetic behavior for small values of your big values
-The time of the change shall be the time of the change.
-Draw an approximate MSD graph in a log-log graph, indicating
-the approximate position of t.
-0.8pt
-The following are the microbes that swim. 4 (a)), for simplicity in one dimension (Fig. 4(b)). Si
-It is spherical particles of radius a. In each time interval δ, each microbes
+Express the MSD (mean squared displacement) $\langle\Delta x(t)2\rangle in$ in terms of u, D, and te, and derive its asymptotic behavior for small values of te and large values of t, as well as the characteristic time t∗ at which this change occurs. Plot an approximate graph of the MSD on a log-log plot, indicating the approximate position of t∗. 0.8pt Then consider swimming microbes (Fig. 4(a)); for simplicity, in one dimension only (Fig. 4(b)). These are spherical particles of radius a. In each time interval δ, each microbe
 
 <!--fig:start-->
-**p.2** — Situazione della parte L, elettroforesi
+**p.2** — Status of Part L, electrophoresis
 ![[_attachments/exam-theory-Q1-italiano_4/exam-theory-Q1-italiano_4_p2_f1.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.3** — Forze agenti sulla particella colloidale
+**p.3** — Forces acting on the colloidal particle
 ![[_attachments/exam-theory-Q1-italiano_4/exam-theory-Q1-italiano_4_p3_f2.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.4** — Istogramma degli spostamenti
+**p.4** — Histogram of displacements
 ![[_attachments/exam-theory-Q1-italiano_4/exam-theory-Q1-italiano_4_p4_f3.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.5** — Movimento del microbo (a) e (b)
+**p.5** — Movement of the microbe (a) and (b)
 ![[_attachments/exam-theory-Q1-italiano_4/exam-theory-Q1-italiano_4_p5_f4.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.5** — Spostamento quadratico medio dei microbi
+**p.5** — Root mean square displacement of microbes
 ![[_attachments/exam-theory-Q1-italiano_4/exam-theory-Q1-italiano_4_p5_f5.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.6** — Cariche superficiali e definizione distanza d
+**p.6** — Surface charges and definition of distance d
 ![[_attachments/exam-theory-Q1-italiano_4/exam-theory-Q1-italiano_4_p6_f6.png]]
 <!--fig:end-->
 

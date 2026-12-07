@@ -48,6 +48,7 @@ Quale delle seguenti organele è il sito di sintesi del ribosoma?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 
@@ -90,6 +91,7 @@ $$3\,\mathrm{Br_2} + 6\,\mathrm{CO_3^{2-}} + 3\,\mathrm{H_2O} \rightarrow 5\,\ma
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 
@@ -128,6 +130,7 @@ Uno specchio piatto crea un'immagine virtuale del tuo viso. Quale dei seguenti e
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]], [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 
@@ -166,6 +169,7 @@ La variazione dell'entalpia ($\Delta H$) per la combustione del carburante è:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 
@@ -204,6 +208,7 @@ Il fosfolipido "cardiolipina" è unico nelle membrane cellulari di:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 
@@ -242,6 +247,7 @@ Durante la respirazione aerobica, l'energia viene rilasciata in modo graduale e 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 
@@ -290,6 +296,7 @@ Considerate il circuito di seguito:
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 
@@ -328,6 +335,7 @@ Tutte le molecole del seguente set sono allotropi di carbonio:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 
@@ -376,6 +384,7 @@ Un pendolo si muove avanti e indietro sotto l'influenza della gravità da $x = -
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 
@@ -414,6 +423,7 @@ Una soluzione di $\mathrm{H_2SO_4}$ è di peso dell'80% e ha una gravità specif
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 
@@ -452,6 +462,7 @@ Quali delle seguenti strutture complementari saranno prodotte durante la replica
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 
@@ -578,6 +589,7 @@ Date $1\,\mathrm{dm^3}$ di $0.15$ M HCl e $1\,\mathrm{dm^3}$ di $0.40$ M HCl. Qu
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 
@@ -630,6 +642,7 @@ vi. La vasodilatazione delle arteriole e l' aumento della permeabilità capillar
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 
@@ -668,6 +681,7 @@ Baban arriva nel tuo ufficio per una consulenza genetica. Il fratello di Baban, 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 
@@ -706,6 +720,7 @@ Nella domanda sopra, se il figlio di Baban Amar e la figlia di Suman Asha sono s
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 
@@ -754,6 +769,7 @@ Quattro masse sono localizzate come mostrato nella figura. L'accelerazione dovut
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 
@@ -792,6 +808,7 @@ Calcolare la massa del litio che contiene lo stesso numero di atomi che è prese
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 
@@ -830,6 +847,7 @@ Quali dei seguenti sono insolubbili in acqua ma si dissolvono in NaOH acquoso?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 
@@ -849,7 +867,7 @@ A large water tank is filled at a constant rate of 10litres/min. It has an outle
 **Topic:** [[Mathematics]]
 **Metodi:** [[Differential Equations (metodo)|Differential Equations]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
 
 
@@ -865,7 +883,7 @@ Un grande serbatoio d'acqua è riempito a velocità costante di 10 litri/min. Ha
 **Topic:** [[Mathematics]]
 **Metodi:** [[Differential Equations (metodo)|Differential Equations]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
 
 
@@ -905,6 +923,7 @@ La pressione sanguigna umana (BP) è rappresentata da ciò che si chiama "immagi
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 
@@ -943,6 +962,7 @@ Quale delle seguenti informazioni sarà utile per studiare i dettagli della stru
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 
@@ -971,14 +991,21 @@ $$\mathrm{N_2(g) + 3H_2(g) \rightleftharpoons 2NH_3(g)}$$
 
 <div class="qlang-split" data-lang="it"></div>
 
-L'aumento di pressione sposta l'equilibrio della reazione
+Un aumento della pressione sposta l'equilibrio della reazione
 
 $$\mathrm{N_2(g) + 3H_2(g) \rightleftharpoons 2NH_3(g)}$$
 
-- (a) per produrre più $\mathrm{N_2}$
-- (b) per produrre più $\mathrm{NH_3}$
-- (c) per ridurre la temperatura della reazione
-- (d) per produrre più $\mathrm{H_2}$
+- (a) produrre più $\mathrm{N_2}$
+- (b) produrre più $\mathrm{NH_3}$
+- (c) ridurre la temperatura della reazione
+- (d) produrre più $\mathrm{H_2}$
+
+**Topic:** [[Chemistry]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 
@@ -1017,6 +1044,7 @@ Una soluzione contenente $\mathrm{Na_2CO_3}$ + NaOH richiede 300 ml di 0,1 N HCl
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 
@@ -1069,6 +1097,7 @@ Un prisma invertito viene avvicinato a questo prisma come mostrato nella figura 
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Prism (object)|Prism]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 
@@ -1107,6 +1136,7 @@ Quale degli ossidi seguenti è un anhidruro acido?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 
@@ -1145,6 +1175,7 @@ in materiali dispersivi,
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 
@@ -1197,6 +1228,7 @@ Se due palle simili iniziano a muoversi alla stessa velocità uniforme allo stes
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 
@@ -1235,6 +1267,7 @@ Una molecola di DNA umana di 6800Å di lunghezza è stata tagliata in 5 pezzi di
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 
@@ -1273,6 +1306,7 @@ La relazione tra respirazione e fotosintesi è davvero complessa. Qual è l'effe
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 
@@ -1311,6 +1345,7 @@ Un nuclido radioattivo ha una semivita' di 8 ore. La mezza vita è il tempo in c
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Nucleus (object)|Nucleus]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 
@@ -1400,6 +1435,7 @@ iv. Il guinzardello degli uccelli porta le svelte che non sono presenti nel guin
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 
@@ -1438,6 +1474,7 @@ In una stanza ci sono quattro oggetti: un piatto di legno, un piatto di acciaio,
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 
@@ -1513,6 +1550,7 @@ Occasionalmente un bambino nasce con un difetto del setto del cuore. Una piccola
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 
@@ -1551,6 +1589,7 @@ Occasionalmente un bambino nasce con un difetto del setto del cuore. Una piccola
 **Competenze:** [[Significant Figures (competenza)|Significant Figures]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 
@@ -1589,6 +1628,7 @@ Gli elementi che conducono l'elettricità sono quelli in cui gli elettroni non s
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 
@@ -1627,6 +1667,7 @@ Secondo la teoria dell'evoluzione di Darwin, quale delle seguenti condizioni è 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 
@@ -1665,6 +1706,7 @@ Se la Terra smette di ruotare, il tuo peso sull'equatore sarà
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 
@@ -1703,6 +1745,7 @@ Una pianta di piselli nano viene trattata con un acido gibberellico ormonale. Si
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 
@@ -1741,6 +1784,7 @@ Il volume occupato da 1,6 g di ossigeno in condizioni di NTP è:
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 
@@ -1779,6 +1823,7 @@ Un pallone elastico perfettamente sferico di 0,2 metri di diametro è stato riem
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** [[Gas (object)|Gas]], [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 
@@ -1817,6 +1862,7 @@ Un solido cristallino incolore "B" facilmente dissoluto in acqua. Dopo l'aggiunt
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 
@@ -1865,6 +1911,7 @@ Un carrello si sposta dal punto P a Q lungo una pista, come mostra la figura. Al
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cart (object)|Cart]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 
@@ -1903,6 +1950,7 @@ Quale dei seguenti gruppi di piante non ha le pareti cellulari lignificate nella
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 
@@ -1941,6 +1989,7 @@ Quale di queste non è un semplice movimento armonico?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Pendulum (object)|Pendulum]], [[Spring (object)|Spring]], [[Planet (object)|Planet]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 
@@ -1979,6 +2028,7 @@ La cromatografia liquida a gas non può essere utilizzata per separare i compone
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 
@@ -2017,6 +2067,7 @@ Sappiamo che la quantità totale di DNA proveniente da mitocondrie e cloroplasti
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 
@@ -2055,6 +2106,7 @@ Quale delle seguenti affermazioni è vera riguardo alle leggi di Kirchoff?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 
@@ -2093,6 +2145,7 @@ Avete una grande provvista di lampadine e una batteria. Iniziate con una lampadi
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Battery (object)|Battery]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 
@@ -2131,6 +2184,7 @@ Avete una grande provvista di lampadine e una batteria. Iniziate con una lampadi
 **Competenze:** [[Significant Figures (competenza)|Significant Figures]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 
@@ -2169,6 +2223,7 @@ Si dice che le cellule staminali di un essere umano adulto siano pluripotenti pe
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 
@@ -2207,6 +2262,7 @@ Un raggio di luce si incide sul punto medio di una superficie di prisma di vetro
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Prism (object)|Prism]]
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 
@@ -2245,6 +2301,7 @@ Quale delle seguenti ha la dimensione più piccola?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 
@@ -2283,6 +2340,7 @@ Un tipico dicot possiede un sistema radicale di rubinetto che ha una radice prim
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 
@@ -2321,6 +2379,7 @@ L'energia di ionizzazione dell'azoto è superiore a quella dell'ossigeno a causa
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 
@@ -2396,6 +2455,7 @@ Il cuore umano, costituito da auriculi e ventriculi e valvole muscolari, è un i
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.15](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 
@@ -2436,27 +2496,27 @@ Answer the following questions using options (Yes/No).
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Sezione B (pieghe domande)**  Le domande da 61 a 68 sono di 5 punti ciascuno. Le domande sono inoltre segnalate se sono costituite da più di una parte.
+**Sezione B (domande lunghe)** — Le domande da 61 a 68 valgono 5 punti ciascuna. Se una domanda comprende più di una parte, anche i punti saranno indicati nella domanda stessa.
 
-Il cervello umano è diviso in emisferi cerebrali destri e sinistri. La parte esterna 2-4 mm degli emisferi cerebrali è conosciuta come corteccia cerebrale. È costituito da materia grigia.
+Il cervelletto umano è suddiviso nei emisferi cerebrali destro e sinistro. I 2-4 mm esterni degli emisferi cerebrali sono noti come corteccia cerebrale. Essa è costituita da materia grigia.
 
-Il lato sinistro della corteccia cerebrale riceve informazioni e controlla il movimento del lato destro del corpo e viceversa. Una spessa fascia di assi conosciuta come corpus callosum consente alle corti cerebrali destre e sinistra di comunicare. L'emisfero cerebrale sinistro è coinvolto nel riconoscimento dei volti.
+Il lato sinistro della corteccia cerebrale riceve informazioni dal lato destro del corpo e ne controlla i movimenti, e viceversa. Una spessa banda di assoni nota come corpo calloso consente alla corteccia cerebrale destra e a quella sinistra di comunicare. L'emisfero cerebrale sinistro è impegnato nel riconoscimento dei volti.
 
-In un particolare paziente il corpus callosum è stato rimosso chirurgicamente come trattamento di ultima istanza per la forma più estrema di epilessia in cui si verificava spesso fino a 30 minuti. Il paziente apparve normale dopo il recupero, ma ha mostrato un effetto di "split-brain".
+In un paziente specifico, il corpo calloso è stato asportato chirurgicamente come trattamento d'ultima istanza per la forma più estrema di epilessia, nella quale le crisi si verificavano con una frequenza tale da arrivare a una ogni 30 minuti. Dopo la guarigione, il paziente appariva normale, ma presentava un effetto di "cervello diviso".
 
-Rispondere alle seguenti domande con le opzioni (sì/no).
+Rispondi alle seguenti domande utilizzando le opzioni (Sì/No).
 
-1. Il paziente è legato gli occhi e gli viene dato un pettine nella mano sinistra. Poi la persona con gli occhi bandati viene chiesto di individuare il pettine in una miscela di oggetti (specchio, palla, penna, ecc.) con la mano sinistra. Riuscirà? [1]
+1. Al paziente vengono bendati gli occhi e gli viene data una pettine nella mano sinistra. Poi si chiede alla persona bendata di individuare il pettine, con la mano sinistra, all'interno di una miscela di oggetti (specchio, palla, penna, ecc.). Ci riuscirà? [1]
 
-2. Se il medico chiedesse al paziente con gli occhi bandati di dire quale fosse l'oggetto, sarebbe in grado di rispondere? [1]
+2. Se il medico chiedesse al paziente bendato di dire che cosa fosse l'oggetto, sarebbe in grado di rispondere? [1]
 
-3. Quando il medico chiede al paziente con gli occhi bandati di trovare il pettine nella miscela di oggetti con la mano destra. Avrebbe successo? [1]
+3. Quando il medico chiede al paziente bendato di trovare il pettine, tra la mescolanza di oggetti, con la mano destra. Riuscirebbe? [1]
 
-4. Quando al paziente con gli occhi bandati viene dato il pettine nella mano destra e gli viene chiesto di dire quale sia l'oggetto, sarà in grado di rispondere? [1]
+4. Quando al paziente bendato viene data la pettine nella mano destra e gli viene chiesto di dire che cos'è l'oggetto, sarà in grado di rispondere? [1]
 
-5. Se al paziente viene mostrata una fotografia di un viso familiare prima nel campo visivo sinistro e poi nel campo visivo destro, sarebbe in grado di mettere un nome al viso, in entrambi i campi? [1]
+5. Se al paziente viene mostrata per prima cosa, nel campo visivo sinistro, e poi nel campo visivo destro, una fotografia di un volto familiare, sarebbe in grado di associare un nome a quel volto in uno dei due campi visivi? [1]
 
-**Total 5 marchi**
+**Totale: 5 punti**
 
 **Topic:** [[Biology]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -2506,30 +2566,30 @@ f) State with reason whether the position of equilibrium can be altered using ca
 
 <div class="qlang-split" data-lang="it"></div>
 
-Considerate la seguente reazione ipotetica
+Si consideri la seguente reazione ipotetica
 
 $$\mathrm{A_2(g) + B_2(g) \rightleftharpoons 2AB(g)}$$
 
-e rispondono:
+e rispondi alle seguenti domande:
 
 <!--fig:start-->
-**Quesito 62**
+**Domanda 62**
 ![[injso2010-Q_p16_f1.png]]
 <!--fig:end-->
 
-a) Calcolare l'energia di attivazione delle reazioni in avanti e in ritardo. [1]
+a) Calcolare l'energia di attivazione per le reazioni diretta e inversa. [1]
 
-b) Calcolare $\Delta H$ (cambiamento di entalpia) per la reazione. [1]
+b) Calcolare $\Delta H$ (variazione di entalpia) per la reazione. [1]
 
-c) La curva puntata è la via di reazione in presenza del catalizzatore. Qual è la diminuzione dell'energia di attivazione in presenza del catalizzatore? [1]
+c) La curva tratteggiata rappresenta il percorso di reazione in presenza del catalizzatore. Di quanto si riduce l'energia di attivazione in presenza del catalizzatore? [1]
 
-d) Qual è l'effetto dell'aumento della pressione sull'equilibrio della reazione di cui sopra? [0.5]
+d) Quale sarà l'effetto dell'aumento della pressione sull'equilibrio della reazione sopra indicata? [0.5]
 
-e) Cosa accadrà se la temperatura è aumentata (alzata) di 10°C? [0.5]
+e) Cosa accadrà se la temperatura viene aumentata (innalzata) di 10°C? [0.5]
 
-f) Indicare ragionevolmente se la posizione di equilibrio può essere alterata utilizzando il catalizzatore. [1]
+f) Indica, motivando la risposta, se la posizione di equilibrio può essere modificata utilizzando un catalizzatore. [1]
 
-**Total 5 marchi**
+**Totale: 5 punti**
 
 **Topic:** [[Chemistry]], [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]

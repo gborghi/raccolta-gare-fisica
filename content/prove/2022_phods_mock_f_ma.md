@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="_q01" data-atom="_q01" data-title="F=ma 2022 — Quesito 1" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/spring"></span>
+<span class="atom-split" id="_q01" data-atom="_q01" data-title="F=ma 2022 — Quesito 1" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/spring,topic/newtonian-mechanics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -42,14 +42,8 @@ $k$
 
 <div class="qlang-split" data-lang="it"></div>
 
-1. Una scala semplice è costituita da due piattaforme di massa trascurabile montate insieme da sorgenti. Quando la scala
-Se il peso W viene misurato dalla deformazione delle molle. Supponiamo che tu sia ora
-si inseriscono nello stesso numero di sorgenti sulla piattaforma superiore, due volte più rigide delle sorgenti inferiori. Tu...
-Poi mettere un'altra piattaforma di massa trascurabile sulle sorgenti superiori e poi stare di nuovo sulla scala
-per far osservare alla scala un peso $W'$. Qual è il rapporto tra il nuovo peso osservato e l'originale,
-$W'/W_0$?
-$2k$
-$k$
+1. Una bilancia semplice è costituita da due piattaforme di massa trascurabile unite tra loro da molle. Quando la bilancia
+Viene posato a terra; il tuo peso W viene misurato tramite la deformazione delle molle. Supponi di montare ora lo stesso numero di molle sulla piattaforma superiore, con una rigidità doppia rispetto a quella delle molle inferiori. Poi poni un'altra piattaforma di massa trascurabile sulle molle superiori e ti metti di nuovo sulla bilancia, in modo che la bilancia rilevi un peso $W'$. Qual è il rapporto tra il nuovo peso rilevato e quello originale, $W'/W_0$? $2k$ $k$
 - **A.** 1/3
 - **B.** 3/2
 - **C.** 2/3
@@ -64,7 +58,7 @@ $k$
 
 
 
-<span class="atom-split" id="_q02" data-atom="_q02" data-title="F=ma 2022 — Quesito 2" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/rope-string"></span>
+<span class="atom-split" id="_q02" data-atom="_q02" data-title="F=ma 2022 — Quesito 2" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/rope-string,topic/newtonian-mechanics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -85,18 +79,14 @@ O
 **Topic:** [[Newtonian Mechanics]], [[Oscillations & Waves]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1yDQ8A0-4S0GN2_Ptkn1-bh4hbDLFlQXa/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-2. Una piccola massa viene posta all'estremità di una stringa ideale di lunghezza $8a$ che è fissata ad un vertice O su una
-piccolo cubo fisso di lunghezza laterale $a$. Il sistema di stringhe di massa è esteso alla sua lunghezza massima e messo
-parallelo ad un lato della piazza. La massa viene quindi data una velocità $v$ perpendicolare alla corda. In
-Quanto tempo ci vorrà per raggiungere il cubo?
-$v$
-O
+2. Una piccola massa viene posta all'estremità di una corda ideale di lunghezza $8a$, fissata a un vertice O su un
+Piccolo cubo fisso con lato di lunghezza $a$. Il sistema massa-filo viene esteso fino alla sua lunghezza massima e disposto parallelamente a un lato del quadrato. Alla massa viene poi impressa una velocità $v$ perpendicolare al filo. In quanto tempo la massa colpirà il cubo? $v$ O
 - **A.** $10\pi a/v$
 - **B.** $14\pi a/v$
 - **C.** $18\pi a/v$
@@ -106,12 +96,12 @@ O
 **Topic:** [[Newtonian Mechanics]], [[Oscillations & Waves]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1yDQ8A0-4S0GN2_Ptkn1-bh4hbDLFlQXa/view)
 
 
 
-<span class="atom-split" id="_q03" data-atom="_q03" data-title="F=ma 2022 — Quesito 3" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica"></span>
+<span class="atom-split" id="_q03" data-atom="_q03" data-title="F=ma 2022 — Quesito 3" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -136,10 +126,8 @@ covered? Assume the initial flow rate of water that enters the hemisphere never 
 
 <div class="qlang-split" data-lang="it"></div>
 
-3. Un sprinkler può essere modellato come un emisfero con $N$ buchi uniformemente divisi, dove l'acqua esce
-a velocità uguali. L'altezza massima che l'acqua raggiunge dal sprinkler è $h$. Che cos'è
-l'altezza massima possibile raggiunta dall'acqua quando tutti i fori della sprinkler, tranne uno, sono
-- Coperto? Supponiamo che il flusso iniziale di acqua che entra nell'emisfero non cambie mai con il tempo.
+3. Un irroratore può essere modellato come un emisfero con $N$ fori uniformemente distribuiti, da cui esce l'acqua.
+A velocità uguali. L'altezza massima raggiunta dall'acqua partendo dall'irrigatore è $h$. Qual è l'altezza massima possibile raggiunta dall'acqua quando tutti i fori dell'irrigatore, tranne uno, sono coperti? Si assuma che la portata iniziale dell'acqua che entra nell'emisfero non cambi mai nel tempo.
 - **A.** $N^{-1}h$
 - **B.** $h$
 - **C.** $Nh$
@@ -154,7 +142,7 @@ l'altezza massima possibile raggiunta dall'acqua quando tutti i fori della sprin
 
 
 
-<span class="atom-split" id="_q04" data-atom="_q04" data-title="F=ma 2022 — Quesito 4" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/pipe-tube"></span>
+<span class="atom-split" id="_q04" data-atom="_q04" data-title="F=ma 2022 — Quesito 4" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/pipe-tube,topic/rotational-dynamics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -183,16 +171,14 @@ watching from top?
 **Topic:** [[Rotational Dynamics]], [[Newtonian Mechanics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1yDQ8A0-4S0GN2_Ptkn1-bh4hbDLFlQXa/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-4. Considerate un'impostazione costituita da un piccolo tubo a quattro vie collegato da sotto a un tubo. La struttura
-rota a velocità angolare $\omega$ contro il senso dell'orologio e l'acqua scorre verso l'alto nel tubo a una costante velocità
-- Le tasse. Come sarebbe il modello dell'acqua che scorre dalle tubi da un osservatore a terra
-Guardando da sopra?
+4. Si consideri una configurazione costituita da un piccolo tubo a quattro vie collegato a un tubo dal basso. La struttura
+Ruota con una velocità angolare $\omega$ in senso antiorario e l'acqua fluisce verso l'alto all'interno del tubo a un regime costante. Che aspetto avrebbe, agli occhi di un osservatore a terra che guarda dall'alto, il pattern dell'acqua che fuoriesce dai tubi?
 (A)
 (C)
 (E)
@@ -202,22 +188,22 @@ Guardando da sopra?
 
 <!--fig:start-->
 ![[_attachments/2022_PhODS_Mock_F_ma_/2022_PhODS_Mock_F_ma__p3_f1.png]]
-*tubo a quattro vie rotante con omega *
+*tubo rotante a quattro vie con omega*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2022_PhODS_Mock_F_ma_/2022_PhODS_Mock_F_ma__p3_f2.png]]
-*schemi top-view pattern acqua (A-E) *
+*schemi del motivo in vista dall'alto per l'acqua (A-E)*
 <!--fig:end-->
 
 **Topic:** [[Rotational Dynamics]], [[Newtonian Mechanics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1yDQ8A0-4S0GN2_Ptkn1-bh4hbDLFlQXa/view)
 
 
 
-<span class="atom-split" id="_q05" data-atom="_q05" data-title="F=ma 2022 — Quesito 5" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/planet"></span>
+<span class="atom-split" id="_q05" data-atom="_q05" data-title="F=ma 2022 — Quesito 5" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/planet,topic/conservation-of-energy,topic/conservation-of-momentum,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -250,12 +236,8 @@ initial crater
 
 <div class="qlang-split" data-lang="it"></div>
 
-5. Un meteorito colpisce la luna e crea un cratere all'interno della terra. Il cratere può essere modellato come un
-buco cubo di lunghezza $L$, creato quando il materiale originariamente all'interno viene espulso dopo la collisione.
-Supponiamo che l'energia non venga persa durante la collisione. Se un meteorito di doppio massa del meteorito iniziale
-colpisce la luna alla stessa velocità, quanto è più grande il volume del cratere rispetto al
-- L'inizio? Supponiamo che tutto sulla luna abbia la stessa densità.
-cratere iniziale
+5. Un meteorite colpisce la Luna e crea un cratere nel suolo. Il cratere può essere modellato come un
+Cavo foro cubico di lunghezza $L$, creato quando il materiale che inizialmente si trovava al suo interno viene espulso all'esterno dopo l'impatto. Si assuma che l'energia non vada persa durante l'impatto. Se un meteorite con una massa doppia rispetto a quella del meteorite iniziale colpisce la Luna alla stessa velocità, di quanto è maggiore il volume del cratere rispetto a quello iniziale? Si assuma che tutto ciò che si trova sulla Luna abbia la stessa densità. cratere iniziale
 - **A.** 16
 - **B.** 4
 - **C.** 2
@@ -265,7 +247,7 @@ cratere iniziale
 
 <!--fig:start-->
 ![[_attachments/2022_PhODS_Mock_F_ma_/2022_PhODS_Mock_F_ma__p4_f3.png]]
-*crate cubico sezione trasversale*
+*cratere cubico sezione trasversale*
 <!--fig:end-->
 
 **Topic:** [[Conservation of Energy]], [[Conservation of Momentum]], [[Newtonian Mechanics]]
@@ -276,7 +258,7 @@ cratere iniziale
 
 
 
-<span class="atom-split" id="_q06" data-atom="_q06" data-title="F=ma 2022 — Quesito 6" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/cylinder"></span>
+<span class="atom-split" id="_q06" data-atom="_q06" data-title="F=ma 2022 — Quesito 6" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/cylinder,topic/rotational-dynamics,topic/newtonian-mechanics,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -307,10 +289,8 @@ due to friction after a time $t$?
 
 <div class="qlang-split" data-lang="it"></div>
 
-6. Un cilindro incrocio sottile di raggio $R = 10\ \text{cm}$ e spessore $\delta \ll R$, è situato verticalmente su un piano con
-coefficiente di attrito cinetico e statico 0,3. Si applica una forza $F = 10\ \text{N}$ normale sul piano, e la
-il cilindro è fatto per ruotare a velocità angolare costante $\omega = 2\ \text{rad/s}$. Quanto calore viene dissipato
-a causa di attrito dopo un tempo $t$?
+6. Un cilindro cavo sottile di raggio $R = 10\ \text{cm}$ e spessore $\delta \ll R$ è disposto verticalmente su un piano con
+Coefficiente di attrito cinetico e statico pari a 0,3. Viene applicata una forza $F = 10\ \text{N}$ perpendicolarmente al piano, e il cilindro viene fatto ruotare a una velocità angolare costante $\omega = 2\ \text{rad/s}$. Quanto calore viene dissipato a causa dell'attrito dopo un tempo $t$?
 - **A.** $0.6t$
 - **B.** $0.8t$
 - **C.** $1.2t$
@@ -320,7 +300,7 @@ a causa di attrito dopo un tempo $t$?
 
 <!--fig:start-->
 ![[_attachments/2022_PhODS_Mock_F_ma_/2022_PhODS_Mock_F_ma__p4_f4.png]]
-* cilindro cavo verticale con forza F e omega *
+*cilindro cavo verticale con forza F e omega*
 <!--fig:end-->
 
 **Topic:** [[Rotational Dynamics]], [[Newtonian Mechanics]], [[Thermodynamics]]
@@ -331,7 +311,7 @@ a causa di attrito dopo un tempo $t$?
 
 
 
-<span class="atom-split" id="_q07" data-atom="_q07" data-title="F=ma 2022 — Quesito 7" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/block"></span>
+<span class="atom-split" id="_q07" data-atom="_q07" data-title="F=ma 2022 — Quesito 7" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/block,topic/rigid-body-statics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -376,7 +356,7 @@ $b$
 
 
 
-<span class="atom-split" id="_q08" data-atom="_q08" data-title="F=ma 2022 — Quesito 8" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/rod"></span>
+<span class="atom-split" id="_q08" data-atom="_q08" data-title="F=ma 2022 — Quesito 8" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/rod,topic/newtonian-mechanics,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -407,16 +387,8 @@ $\vec{g}$
 
 <div class="qlang-split" data-lang="it"></div>
 
-8. In un piano verticale, dove la gravità agisce verso il basso, si pone all'origine un cerchio di raggio $R$ e una perla
-è posto al punto $P(3R, 8R)$. Se l'angolo di riferimento all'orizzontale misurato in senso antiorologio è $\theta$, a quale punto di
-l'angolo seguente può posizionare un punto Q sul cerchio in modo tale che, se una barra attraverso la quale il perla
-se si può scivolare liberamente senza attrito, si mette tra i punti P e Q, il tempo di viaggio sarà minimo?
-La velocità della perla è zero quando viene rilasciata.
-P
-$3R$
-$8R$
-$\theta$
-$\vec{g}$
+8. In un piano verticale, in cui la gravità agisce verso il basso, si colloca all'origine un cerchio di raggio $R$, e una perla
+È collocato nel punto $P(3R, 8R)$. Se l'angolo rispetto all'orizzontale, misurato in senso antiorario, è $\theta$, a quale dei seguenti angoli si può collocare un punto Q sulla circonferenza in modo che, se si pone una sbarra, lungo la quale la perla può scorrere liberamente senza attrito, tra i punti P e Q, il tempo di percorrenza sia minimo? La velocità della perla è nulla al rilascio. P $3R$ $8R$ $\theta$ $\vec{g}$
 - **A.** $\theta = 60^\circ$
 - **B.** $\theta = 53^\circ$
 - **C.** $\theta = 45^\circ$
@@ -431,7 +403,7 @@ $\vec{g}$
 
 
 
-<span class="atom-split" id="_q09" data-atom="_q09" data-title="F=ma 2022 — Quesito 9" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/tank-container"></span>
+<span class="atom-split" id="_q09" data-atom="_q09" data-title="F=ma 2022 — Quesito 9" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/tank-container,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -450,7 +422,7 @@ on the vessel just after the tape breaks.
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1yDQ8A0-4S0GN2_Ptkn1-bh4hbDLFlQXa/view)
 
 
@@ -469,12 +441,12 @@ sulla nave appena dopo che la nastro si è rotto.
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1yDQ8A0-4S0GN2_Ptkn1-bh4hbDLFlQXa/view)
 
 
 
-<span class="atom-split" id="_q10" data-atom="_q10" data-title="F=ma 2022 — Quesito 10" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/disk,object/rod"></span>
+<span class="atom-split" id="_q10" data-atom="_q10" data-title="F=ma 2022 — Quesito 10" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/disk,object/rod,topic/rotational-dynamics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -499,10 +471,8 @@ Assume disk is lying on a frictionless surface
 
 <div class="qlang-split" data-lang="it"></div>
 
-10. Un disco sottile di massa $M$ e di raggio $R$ ruota intorno al suo asse centrale a una velocità angolare $\omega_0$. Il
-il disco ha un buco molto piccolo, fatto a una distanza $R/3$ dal suo centro. Il buco è improvvisamente coperto da
-una canna e la canna rimane a riposo dopo. A che velocità angolare inizia a girare il disco ?
-Supponiamo che il disco sia sdraiato su una superficie senza attrito
+10. Un disco sottile di massa $M$ e raggio $R$ ruota attorno al proprio asse centrale con una velocità angolare $\omega_0$. Il
+Il disco presenta un foro molto piccolo, praticato a una distanza di $R/3$ dal suo centro. Il foro viene improvvisamente coperto da un'asta, e in seguito l'asta rimane ferma. Con quale velocità angolare il disco inizia a ruotare? Si assuma che il disco giace su una superficie priva di attrito.
 - **A.** $2\omega_0/3$
 - **B.** $5\omega_0/8$
 - **C.** $7\omega_0/13$
@@ -517,7 +487,7 @@ Supponiamo che il disco sia sdraiato su una superficie senza attrito
 
 
 
-<span class="atom-split" id="_q11" data-atom="_q11" data-title="F=ma 2022 — Quesito 11" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica"></span>
+<span class="atom-split" id="_q11" data-atom="_q11" data-title="F=ma 2022 — Quesito 11" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -542,10 +512,8 @@ which has a density of $10\ \text{kg/m}^3$?
 
 <div class="qlang-split" data-lang="it"></div>
 
-11. Per misurare la massa di un solido di densità molto bassa $0.5\ \text{g/cm}^3$ si utilizza un bilanciatore di fascio. Questo
-il solido viene inserito nella vasca a sinistra e i pesi metallici di densità molto elevata sono collocati sulla destra
-- Da parte. Qual è l'errore percentuale della massa del solido se la misura è effettuata in un gas denso
-che ha una densità di $10\ \text{kg/m}^3$?
+11. Una bilancia a bracci è utilizzata per misurare la massa di un solido che ha una densità molto bassa $0.5\ \text{g/cm}^3$. Questo
+Il solido viene collocato nel piatto di sinistra e dei pesi metallici di densità molto elevata vengono posti sul lato destro. Qual è l'errore percentuale della massa del solido se la misurazione viene effettuata in un gas denso avente una densità di $10\ \text{kg/m}^3$?
 - **A.** 1%
 - **B.** 1.2%
 - **C.** 1.5%
@@ -560,7 +528,7 @@ che ha una densità di $10\ \text{kg/m}^3$?
 
 
 
-<span class="atom-split" id="_q12" data-atom="_q12" data-title="F=ma 2022 — Quesito 12" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/lever"></span>
+<span class="atom-split" id="_q12" data-atom="_q12" data-title="F=ma 2022 — Quesito 12" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/lever,topic/rigid-body-statics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -601,7 +569,7 @@ Qual è l'altezza massima possibile che il lavoratore di costruzione può avere 
 
 
 
-<span class="atom-split" id="_q13" data-atom="_q13" data-title="F=ma 2022 — Quesito 13" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica"></span>
+<span class="atom-split" id="_q13" data-atom="_q13" data-title="F=ma 2022 — Quesito 13" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -640,7 +608,7 @@ dam. How much compressive force acts from the water on the dam? The density of w
 
 
 
-<span class="atom-split" id="_q14" data-atom="_q14" data-title="F=ma 2022 — Quesito 14" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/spring,object/block"></span>
+<span class="atom-split" id="_q14" data-atom="_q14" data-title="F=ma 2022 — Quesito 14" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/spring,object/block,topic/conservation-of-energy,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -666,11 +634,8 @@ enough such that the inner mass does not hit its walls.
 
 <div class="qlang-split" data-lang="it"></div>
 
-14. Una scatola di massa $m$ contiene una molla attaccata al suo soffitto con una massa oscillante $m$ attaccata sotto
-it. È rilasciato da un'altezza $H$ in cui la massa continua ad oscillare nel quadro della scatola.
-Quando si colpisce il terreno, tutta l'energia cinetica residuo della scatola viene dissipata dal calore. Che cos'è
-Altezza minima dalla quale la scatola deve essere rilasciata per rimbalzare dopo la collisione? La scatola è alta.
-abbastanza che la massa interna non colpisca le pareti.
+14. Una scatola di massa $m$ contiene una molla fissata al suo soffitto, con una massa oscillante $m$ attaccata sotto.
+Viene lasciato cadere da un'altezza $H$ in cui la massa continua a oscillare nel sistema di riferimento della scatola. All'impatto con il suolo, tutta l'energia cinetica residua della scatola viene dissipata sotto forma di calore. Qual è l'altezza minima da cui la scatola deve essere lasciata cadere affinché rimbalzi dopo la collisione? La scatola è abbastanza alta perché la massa interna non urti le sue pareti.
 - **A.** $mg/3k$
 - **B.** $mg/k$
 - **C.** $mg/2k$
@@ -685,7 +650,7 @@ abbastanza che la massa interna non colpisca le pareti.
 
 
 
-<span class="atom-split" id="_q15" data-atom="_q15" data-title="F=ma 2022 — Quesito 15" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/disk"></span>
+<span class="atom-split" id="_q15" data-atom="_q15" data-title="F=ma 2022 — Quesito 15" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/disk,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -713,13 +678,8 @@ acceleration in radians per second squared of the carousel immediately after the
 
 <div class="qlang-split" data-lang="it"></div>
 
-15. Un carosello in miniatura può essere modellato come un disco di massa $2\ \text{kg}$ e di raggio $1\ \text{m}$ che ruota a un
-velocità angolare $10\ \text{rad/s}$ circa un asse fisso attraverso il suo centro. La sabbia viene poi versata uniformemente
-il carosello in modo tale che la massa per unità di area per unità di tempo alla quale la sabbia colpisce il carosello
-is $0.2\ \text{kg} \cdot \text{m}^{-2} \cdot \text{s}^{-1}$.
-La sabbia si attacca alla superficie del carosello al contatto.
-Qual è l'angolare
-l'accelerazione nei radiani al secondo quadrato del carosello subito dopo che la sabbia è stata versata?
+15. Un carosello in miniatura può essere modellato come un disco di massa $2\ \text{kg}$ e raggio $1\ \text{m}$ che ruota a un
+Velocità angolare $10\ \text{rad/s}$ attorno a un asse fisso che passa per il suo centro. Successivamente, la sabbia viene versata in modo uniforme sull'intero carosello, in modo che la massa per unità di area e per unità di tempo con cui la sabbia impatta sul carosello sia $0.2\ \text{kg} \cdot \text{m}^{-2} \cdot \text{s}^{-1}$. La sabbia aderisce alla superficie del carosello al momento del contatto. Qual è l'accelerazione angolare, in radianti al secondo quadrato, del carosello immediatamente dopo che la sabbia è stata versata?
 - **A.** $\dfrac{3}{10\pi}$
 - **B.** $\dfrac{2}{9\pi}$
 - **C.** $\dfrac{8}{9\pi}$
@@ -734,7 +694,7 @@ l'accelerazione nei radiani al secondo quadrato del carosello subito dopo che la
 
 
 
-<span class="atom-split" id="_q16" data-atom="_q16" data-title="F=ma 2022 — Quesito 16" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica"></span>
+<span class="atom-split" id="_q16" data-atom="_q16" data-title="F=ma 2022 — Quesito 16" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,topic/conservation-of-momentum,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -782,37 +742,27 @@ A
 
 <div class="qlang-split" data-lang="it"></div>
 
-16. In un sistema isolato, due masse puntologiche A e B di $2m$ e $m$ interagiscono rispettivamente tra loro.
-Se al momento in questa immagine, la velocità di A è $v$ e la velocità di B è $-2v$, quale di
-Le seguenti grafiche rappresenterebbero la traiettoria di B?
-B
-A
-$v$
-$-2v$
+16. In un sistema isolato, due masse puntiformi A e B, di $2m$ e $m$ rispettivamente, interagiscono tra loro.
+Se in questo istante, in questa immagine, la velocità di A è $v$ e la velocità di B è $-2v$, quale dei seguenti grafici rappresenterebbe la traiettoria di B? B A $v$ $-2v$
 (A)
-B
-A
+B A
 (C)
-B
-A
+B A
 (E)
-B
-A
+B A
 (B)
-B
-A
+B A
 (D)
-B
-A
+B A
 
 
 <!--fig:start-->
 ![[_attachments/2022_PhODS_Mock_F_ma_/2022_PhODS_Mock_F_ma__p8_f5.png]]
-* massa di trasformazione A e B con velocità *
+*traiettorie delle masse A e B con velocità*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2022_PhODS_Mock_F_ma_/2022_PhODS_Mock_F_ma__p8_f6.png]]
-*traiettorie possibili massa B (A-E) *
+*traiettorie possibili massa B (A-E)*
 <!--fig:end-->
 
 **Topic:** [[Conservation of Momentum]], [[Newtonian Mechanics]]
@@ -823,7 +773,7 @@ A
 
 
 
-<span class="atom-split" id="_q17" data-atom="_q17" data-title="F=ma 2022 — Quesito 17" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/projectile"></span>
+<span class="atom-split" id="_q17" data-atom="_q17" data-title="F=ma 2022 — Quesito 17" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/projectile,topic/newtonian-mechanics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -857,24 +807,18 @@ $t$
 
 <div class="qlang-split" data-lang="it"></div>
 
-17. In una mostra di fuochi d'artificio, un fuochi d'artificio si alza in aria verticalmente e poi esplode in frammenti con
-velocità equivalente in tutte le direzioni ad una certa altezza. Qual è il grafico seguente che mostra il
-numero di frammenti $N$ che colpiscono il terreno rispetto al tempo $t$?
+17. In uno spettacolo pirotecnico, un fuoco d'artificio sale verticalmente nell'aria e poi esplode in frammenti con
+Velocità equivalente in tutte le direzioni a una certa altezza. Quale dei seguenti grafici rappresenta il numero di frammenti $N$ che colpiscono il suolo in funzione del tempo $t$?
 (A)
-$N$
-$t$
+$N$ $t$
 (C)
-$N$
-$t$
+$N$ $t$
 (E)
-$N$
-$t$
+$N$ $t$
 (B)
-$N$
-$t$
+$N$ $t$
 (D)
-$N$
-$t$
+$N$ $t$
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Conservation Laws (metodo)|Conservation Laws]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -884,7 +828,7 @@ $t$
 
 
 
-<span class="atom-split" id="_q18" data-atom="_q18" data-title="F=ma 2022 — Quesito 18" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/spring,object/block"></span>
+<span class="atom-split" id="_q18" data-atom="_q18" data-title="F=ma 2022 — Quesito 18" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/spring,object/block,topic/newtonian-mechanics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -927,7 +871,7 @@ Se la lunghezza di una sorgente rilassata è di 50 cm, quante sorgenti sono nece
 
 
 
-<span class="atom-split" id="_q19" data-atom="_q19" data-title="F=ma 2022 — Quesito 19" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/spring"></span>
+<span class="atom-split" id="_q19" data-atom="_q19" data-title="F=ma 2022 — Quesito 19" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/spring,topic/oscillations-e-waves,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -964,16 +908,8 @@ B
 
 <div class="qlang-split" data-lang="it"></div>
 
-19. Un tavolo allungato è costituito da un quadrato di massa $m$ e lunghezza laterale $a$ con gambe fisse di molle di
-costante $k$. Il tavolo è spinto verso il basso delicatamente al centro di uno dei bordi - punto A nella figura -
-e la frequenza angolare risultante è misurata a $\omega_0$. Qual è la frequenza angolare della tabella
-Quando viene messa a riposo e spinta in un angolo, B? Supponiamo che il centro di massa non
-si muove prima e dopo la compressione.
-vista laterale
-A
-vista in alto
-A
-B
+19. Un tavolo elastico è costituito da un quadrato di massa $m$ e lato $a$, con gambe fisse fatte di molle di
+costante $k$. Il tavolo viene spinto delicatamente verso il basso al centro di uno dei bordi: punto A nella figura, e la frequenza angolare risultante risulta essere $\omega_0$. Qual è la frequenza angolare del tavolo quando viene portato a riposo e ora viene spinto verso il basso all'angolo B? Si assuma che il centro di massa non si sposti affatto prima e dopo la compressione. vista laterale A vista dall'alto A B
 - **A.** $\sqrt{2}\,\omega_0$
 - **B.** $\sqrt{3}\,\omega_0$
 - **C.** $\omega_0$
@@ -983,7 +919,7 @@ B
 
 <!--fig:start-->
 ![[_attachments/2022_PhODS_Mock_F_ma_/2022_PhODS_Mock_F_ma__p10_f7.png]]
-*tavolo elastico vista laterale e dall'alto*
+*tavolo elastico, vista laterale e dall'alto*
 <!--fig:end-->
 
 **Topic:** [[Oscillations & Waves]], [[Rigid Body Statics]]
@@ -994,7 +930,7 @@ B
 
 
 
-<span class="atom-split" id="_q20" data-atom="_q20" data-title="F=ma 2022 — Quesito 20" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/wheel"></span>
+<span class="atom-split" id="_q20" data-atom="_q20" data-title="F=ma 2022 — Quesito 20" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/wheel,topic/newtonian-mechanics,topic/conservation-of-momentum,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1045,7 +981,7 @@ $v_2$
 
 
 
-<span class="atom-split" id="_q21" data-atom="_q21" data-title="F=ma 2022 — Quesito 21" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/satellite"></span>
+<span class="atom-split" id="_q21" data-atom="_q21" data-title="F=ma 2022 — Quesito 21" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/satellite,topic/newtonian-mechanics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1080,14 +1016,10 @@ time taken by the spaceship through the dust cloud?
 
 <div class="qlang-split" data-lang="it"></div>
 
-Le seguenti informazioni si applicano ai problemi 21-23.
-Una nave spaziale di massa $m$ incontra polvere cosmica di densità uniforme e bordi definiti. La polvere ha
-non ha energia cinetica iniziale e si attacca uniformemente alla nave spaziale e non cade dopo.
+Le seguenti informazioni si applicano ai problemi da 21 a 23. Un'astronave di massa $m$ incontra polvere cosmica a densità uniforme e con bordi ben definiti. La polvere non possiede energia cinetica iniziale, si attacca uniformemente all'astronave e non si stacca in seguito.
 
-21. Nel profondo dello spazio, la nave spaziale passa attraverso la nube di polvere.
-Dopo aver attraversato, la sua massa ha
-aumento del 2%. Se il tempo necessario per attraversare la stessa area senza polvere è $T_0$, qual è il
-tempo trascorso dalla nave spaziale attraverso la nube di polvere?
+21. Nello spazio profondo, la nave spaziale attraversa la nube di polvere.
+Dopo essere passato attraverso, la sua massa è aumentata del 2%. Se il tempo necessario per attraversare la stessa area senza polvere è $T_0$, qual è allora il tempo impiegato dalla nave spaziale per attraversare la nube di polvere?
 - **A.** $0.99T_0$
 - **B.** $1.01T_0$
 - **C.** $1.02T_0$
@@ -1097,7 +1029,7 @@ tempo trascorso dalla nave spaziale attraverso la nube di polvere?
 
 <!--fig:start-->
 ![[_attachments/2022_PhODS_Mock_F_ma_/2022_PhODS_Mock_F_ma__p10_f8.png]]
-* dovuta alla superficie di superficie di cui trattasi *
+*due anelli su superficie ruvida con asta*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]]
@@ -1108,7 +1040,7 @@ tempo trascorso dalla nave spaziale attraverso la nube di polvere?
 
 
 
-<span class="atom-split" id="_q22" data-atom="_q22" data-title="F=ma 2022 — Quesito 22" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/satellite,object/planet"></span>
+<span class="atom-split" id="_q22" data-atom="_q22" data-title="F=ma 2022 — Quesito 22" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/satellite,object/planet,topic/newtonian-mechanics,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1135,12 +1067,8 @@ Note: The thrust of a spaceship is also known as the force needed to propel itse
 
 <div class="qlang-split" data-lang="it"></div>
 
-22. La nave spaziale ora vola a velocità costante $v$ lontano dalla superficie della Terra, che ha un raggio di
-$R$ e massa $M$. La nave spaziale incontra polvere cosmica immediatamente dal decollo che si attacca a un
-velocità di massa costante di $\mu$ a qualsiasi velocità si muova la nave spaziale. Quando la nave spaziale è a un
-Distanza $2R$ dal centro della Terra. Trova il valore della velocità $v$ che minimizza la quantità di
-spinta esercitata dalla nave spaziale in questa posizione.
-Nota: La spinta di una nave spaziale è anche conosciuta come la forza necessaria per spingere se stessa.
+22. Ora la nave spaziale vola a una velocità costante $v$ allontanandosi dalla superficie della Terra, che ha un raggio
+$R$ e massa $M$. La nave spaziale incontra polvere cosmica fin da subito al decollo, e tale polvere si attacca a una velocità di accumulo di massa costante pari a $\mu$, indipendentemente dalla velocità a cui viaggia la nave spaziale. Quando la nave spaziale si trova a una distanza $2R$ dal centro della Terra, determinare il valore della velocità $v$ che minimizza la quantità di spinta esercitata dalla nave spaziale in questa posizione. Nota: la spinta di una nave spaziale è nota anche come la forza necessaria per propulsarsi.
 - **A.** $\sqrt{\dfrac{GM}{4R}}$
 - **B.** $\sqrt{\dfrac{GM}{R}}$
 - **C.** $\sqrt{\dfrac{2GM}{R}}$
@@ -1155,7 +1083,7 @@ Nota: La spinta di una nave spaziale è anche conosciuta come la forza necessari
 
 
 
-<span class="atom-split" id="_q23" data-atom="_q23" data-title="F=ma 2022 — Quesito 23" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/satellite,object/sphere"></span>
+<span class="atom-split" id="_q23" data-atom="_q23" data-title="F=ma 2022 — Quesito 23" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/satellite,object/sphere,topic/rotational-dynamics,topic/gravitation,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1182,12 +1110,8 @@ at an angular velocity $n\omega_0$ where $0 \ll n < 1$?
 
 <div class="qlang-split" data-lang="it"></div>
 
-23. In questa parte, supponiamo che la nave spaziale assume la forma di una sfera di densità uniforme $\rho_0$.
-Rimane .
-stazionari all'interno di una nuvola di polvere non rotante di densità $\rho \ll \rho_0$, rotanti a un angolo
-velocità $\omega_0$. Quando le particelle di polvere colpiscono la nave spaziale, si attaccano a essa. La nave spaziale cresce in massa in una
-in modo tale che la densità rimanga $\rho_0$. Quanto tempo ci vuole per iniziare a girare la nave spaziale
-a velocità angolare $n\omega_0$ dove $0 \ll n < 1$?
+23. In questa parte, si supponga che l'astronave abbia la forma di una sfera di densità uniforme $\rho_0$.
+Rimane fermo all'interno di una nube di polvere non rotante, che ha una densità di $\rho \ll \rho_0$ e ruota con una velocità angolare di $\omega_0$. Quando le particelle di polvere colpiscono la nave spaziale, vi aderiscono. La massa della nave spaziale aumenta in modo tale che la sua densità rimanga $\rho_0$. Quanto tempo occorre perché la nave spaziale inizi a ruotare con una velocità angolare di $n\omega_0$, dove $0 \ll n < 1$?
 - **A.** $\sqrt{\dfrac{3\pi(n^{-3/5}-1)}{16G\rho}}$
 - **B.** $\sqrt{\dfrac{3\pi(n^{-3/5}-1)\rho_0}{16G\rho^2}}$
 - **C.** $\sqrt{\dfrac{3\pi(n^{-3/5}-1)\rho}{64G\rho_0^2}}$
@@ -1202,7 +1126,7 @@ a velocità angolare $n\omega_0$ dove $0 \ll n < 1$?
 
 
 
-<span class="atom-split" id="_q24" data-atom="_q24" data-title="F=ma 2022 — Quesito 24" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/planet,object/star"></span>
+<span class="atom-split" id="_q24" data-atom="_q24" data-title="F=ma 2022 — Quesito 24" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/planet,object/star,topic/newtonian-mechanics,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1227,10 +1151,8 @@ effects occurring when speeds are near the speed of light.
 
 <div class="qlang-split" data-lang="it"></div>
 
-24. Una persona sta al British Royal Observatory di Greenwich in Inghilterra, che si trova a una latitudine di
-$53^\circ$N. La velocità del sole rispetto alla persona che viene misurata da lui alle 6 del mattino è vicino a quale di
-le seguenti? Il raggio di radio della Terra è di 6400 km e la distanza Terra-Sol è $1.5 \times 10^{11}\ \text{m}$. Ignorare
-effetti che si verificano quando le velocità sono vicine alla velocità della luce.
+24. Una persona si trova in piedi presso l'Osservatorio Reale Britannico a Greenwich, in Inghilterra, che si trova a una latitudine di
+$53^\circ$N. La velocità del Sole rispetto alla persona, misurata da quest'ultima alle 6 del mattino, è più vicina a quale delle seguenti opzioni? Il raggio della Terra è di 6400 km e la distanza Terra-Sole è $1.5 \times 10^{11}\ \text{m}$. Si trascurino gli effetti che si verificano quando le velocità sono prossime a quella della luce.
 - **A.** $1.1 \times 10^7\ \text{m/s}$
 - **B.** $3 \times 10^4\ \text{m/s}$
 - **C.** $4.7 \times 10^2\ \text{m/s}$
@@ -1245,7 +1167,7 @@ effetti che si verificano quando le velocità sono vicine alla velocità della l
 
 
 
-<span class="atom-split" id="_q25" data-atom="_q25" data-title="F=ma 2022 — Quesito 25" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/rod"></span>
+<span class="atom-split" id="_q25" data-atom="_q25" data-title="F=ma 2022 — Quesito 25" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/rod,topic/rotational-dynamics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1273,13 +1195,8 @@ $J$
 
 <div class="qlang-split" data-lang="it"></div>
 
-25. Un quadrato di lunghezza laterale $a$ e massa $2m$ è tagliato attraverso la sua diagonale che si trova nell'asse z. Due
-le barre di luce ideali di lunghezza trascurabile sono messe tra le due angoli che sono state tagliate. Un tangenziale
-L'impulso $J\,\hat{x}$ (in pagina) viene applicato all'angolo più esterno del quadrato. Qual è la tensione ?
-sviluppato nelle bacche?
-T
-T
-$J$
+25. Un quadrato di lato $a$ e massa $2m$ viene tagliato lungo la sua diagonale, che giace sull'asse z. Due
+Vengono inserite tra i due angoli che sono stati tagliati delle aste luminose ideali di lunghezza trascurabile. Un impulso tangenziale $J\,\hat{x}$ (verso l'interno della pagina) viene applicato all'angolo più esterno del quadrato. Qual è la tensione sviluppata nelle aste? T T $J$
 - **A.** $\dfrac{9(2-\sqrt{2})J^2}{ma}$
 - **B.** $\dfrac{27(2-\sqrt{2})J^2}{ma}$
 - **C.** $\dfrac{18(2-\sqrt{2})J^2}{ma}$

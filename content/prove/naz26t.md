@@ -70,47 +70,10 @@ distanza $L$ tra di essi.
 
 <div class="qlang-split" data-lang="en"></div>
 
-P1 The train whistle
-The following points shall be added:
-A sound source S, moving at constant speed $v$, emits a signal, at frequency $f_0$; a
-The sensor measures the frequency $f$. It is assumed that the sound speed $c = 340\ \text{m s}^{-1}$ is greater than that of the
-The source.
-1. What frequency $f$ will be recorded by a stationary sensor at a point P in front of the source if this is the
-Is he going to meet along the SP junction?
-More generally, the sensor is placed at a point P, very far from the source, such that the SP direction forms
-a $\varphi$ angle with the speed of the source itself.
-2. Determine the recorded frequency and tell which values of the angle $\varphi$ is greater, less or equal to
-The frequency of emission $f_0$. Determine the recorded expressions of $f_\text{max}$ and $f_\text{min}$.
-We are experimenting with a very narrow-circle test track for high-speed trains, where
-the tracks are properly tilted relative to the horizontal plane.
-The train, running several laps at constant speed $v$, shall transmit a continuous signal at constant frequency $f_0$;
-This is recorded by two sensors A and B, fixed to the ground at the same level as the test track, having
-The radius $r$. The graph shows the two curves obtained.
-The following answers shall be accompanied by a graphic representation of the situation under consideration,
-having a flat Cartesian reference system originating in the centre O of the $r$ radius path. For
-to start, select the $x$ axis along the centre junction with the sensor position A and assume for A
-the coordinates $(a, 0)$, with $a > r$.
-3. Determine the maximum frequency recorded by sensor A, according to $r$, $a$ and $f_0$ and, on the Cartesian plane,
-indicate with $M_1$ the point of the circular track where the train was at the time of the emission of the
-The signal that, after some delay, has been received at maximum frequency. Similarly, for the
-minimum frequency, indicate the point $M_2$. Clearly report the parameters $r$ and $a$ in the drawing, indicating
-with $\alpha$ the angle $\widehat{M_1OA}$.
-4. From the previous graph, which shows the recording of the two sensors, obtain the $f_0$ frequency of the signal
-the train is emitted and the train speed $v$.
-5. Calculate the radius $r$ of the circular path and the distances $a = OA$ and $M_1A$, explaining why, in this case,
-the delay in propagation of the sound signal can be ignored.
-6. Explain why the B sensor is certainly placed inside the train track. In a second figure,
-for sensor B, draw a map map similar to the previous one, in which the sensor B is placed in
-$(b, 0)$ con $b < r$. Determine the maximum and minimum frequency expressions recorded by the sensor
-B in the function of $f_0$, $r$ and its distance $b$ from the centre O of the track, then returning the points $N_1$ and $N_2$
-corresponding to the two train positions defined as above. The angle $\widehat{N_1OB}$ shall be indicated with $\beta$.
-7. The distances $b = OB$ and $N_1B$ shall be calculated.
-8. Utilizzando adesso un unico piano cartesiano, sul quale il sensore A sta di nuovo in $(a, 0)$, dopo aver
-The angle $\theta = \widehat{M_1ON_1}$ is determined, the correct position of the sensor B is returned to A and the
-The distance $L$ between them.
+P1 The Train Whistle Points 100 A sound source S, moving at a constant speed $v$, emits a signal at frequency $f_0$; a sensor measures its frequency as $f$. Assume the speed of sound is $c = 340\ \text{m s}^{-1}$, which is greater than the source's speed. 1. What frequency $f$ will be recorded by a stationary sensor at point P in front of the source if the source is moving toward the sensor along the line SP? More generally, the sensor is placed at point P, very far from the source, such that the direction SP forms an angle $\varphi$ with the source's velocity itself. 2. Determine the recorded frequency and state for which values of the angle $\varphi$ it is greater than, less than, or equal to the emitted frequency $f_0$. Determine the expressions for $f_\text{max}$ and $f_\text{min}$ of the recorded values. A circular test track with a very tight curvature is being tested for high-speed trains, in which the rails are appropriately inclined relative to the horizontal plane. As the train completes several laps at a constant speed $v$, it emits a continuous signal at a constant frequency $f_0$; this signal is recorded by two sensors A and B fixed to the ground at the same level as the test track, which has radius $r$. The graph shows the two curves obtained. In what follows, the answers must be accompanied by a graphical representation of the situation under consideration, having established a planar Cartesian reference system with origin at the center O of the track of radius $r$. To begin, choose the $x$ axis along the line joining the center to the position of sensor A, and assume that A has coordinates $(a, 0)$, with $a > r$. 3. Determine the maximum frequency recorded by sensor A as a function of $r$, $a$, and $f_0$, and on the Cartesian plane, denote by $M_1$ the point on the circular track where the train was located at the moment it emitted the signal that, after a certain delay, was received at the maximum frequency. Similarly, for the minimum frequency, indicate the point $M_2$. Clearly show in the drawing the parameters $r$ and $a$, and denote by $\alpha$ the angle $\widehat{M_1OA}$. 4. From the preceding graph, which shows the recordings from the two sensors, determine the frequency $f_0$ of the signal emitted by the train and the speed $v$ of the train. 5. Calculate the radius $r$ of the circular track and the distances $a = OA$ and $M_1A$, explaining why, in this case, the propagation delay of the sound signal can be ignored. 6. Explain why sensor B is certainly located inside the train track. In a second figure relating to sensor B, draw a Cartesian plane similar to the previous one, in which sensor B is located at $(b, 0)$ with $b < r$. Determine the expressions for the maximum and minimum frequencies recorded by sensor B as functions of $f_0$, $r$, and its distance $b$ from the center O of the track; then plot the points $N_1$ and $N_2$ corresponding to the two positions of the train defined as above. Denote the angle $\widehat{N_1OB}$ by $\beta$. 7. Calculate the distances $b = OB$ and $N_1B$. 8. Now using a single Cartesian plane on which sensor A is again at $(a, 0)$, after determining the angle $\theta = \widehat{M_1ON_1}$, plot the correct position of sensor B relative to A and calculate the distance $L$ between them.
 
 <!--fig:start-->
-**p.3**  Time-recorded frequency chart
+**p.3** — Graph of frequency recorded over time
 ![[_attachments/Naz26T/Naz26T_p3_f1.png]]
 <!--fig:end-->
 
@@ -119,6 +82,7 @@ The distance $L$ between them.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1RWEaN6IQFmgca_7t1c1MnlZ1U9eVaEsS/view)
+**Answer:** **1) f = f₀/(1 − v/c) > f₀ · 2) f(φ) = f₀/(1 − (v/c) cos φ): higher for cos φ > 0, lower for cos φ < 0, equal for φ = π/2 and 3π/2 · 3) f_A,max = f₀/(1 − v/c) at M₁ (φ = 0), f_A,min = f₀/(1 + v/c) at M₂ (φ = π) · 4) v = 68 m/s, f₀ = 1.32 kHz · 5) r = 390 m, a = 551 m, M₁A = 390 m · 6) outside the track max and min would equal those of A; f_B,max = f₀/(1 − (v/c)(b/r)), f_B,min = f₀/(1 + (v/c)(b/r)) · 7) b = 275 m, N₁B = 275 m · 8) θ = 123°, L = 739 m**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1trN4f0o9s734RrgsCyPWkYo39djazXzl/view)
 
 
@@ -219,82 +183,20 @@ massa e $R$ è il raggio. Sia $\delta = 7.85\times10^3\ \text{kg m}^{-3}$ la den
 
 <div class="qlang-split" data-lang="en"></div>
 
-P2
-Three in one
-The following points shall be added:
-A - The Leida bottle
-At the dawn of electricity research (c. 1750) only one person was known.
-A device for storing electrical energy, known as a bottle of
-Leida, named after the Dutch city of the same name. This is a glass container
-cylindrical shape on which the inner and outer surfaces, including the base, are
-Applied with aluminium foil. As in a flat capacitor you have then
-two metal surfaces isolated from each other. In this case, the distance between the two
-The surface is very thin, so the surface is very thin.
-The internal and external metals are considered to be virtually identical and the
-the effects on board may be neglected.
-Consider the following Leida bottle: the container was covered inside and outside with aluminium foil for a height of $h = 18.0\ \text{cm}$ and, similarly,
-the circular bottom with a radius $r = 4.2\ \text{cm}$ has been covered. The thickness of the glass
-è $d = 2.0\ \text{mm}$. The dielectric constant of the glass in this bottle is $\varepsilon_r = 8.1$.
-1. Calculate the $C$ capacity of this bottle of Leida.
-Dielectric rigidity is defined as the electric field limit value $E_\text{max}$, above which an
-conduction of electricity (electric discharge) through dielectric material. The dielectric stiffness of the glass is
-all’incirca $E_\text{max} = 30\times10^6\ \text{V m}^{-1}$.
-2. Calculate the maximum load $Q_\text{max}$ that can be accumulated on this bottle of Leida.
-After loading the Leida bottle to the top, the two metal surfaces are connected
-through a resistance $R = 100\ \Omega$.
-3. How long after $t_E$ has the Leida bottle been discharged up to 0.10% of the initial load?
-———————————
-B - Flight of a pointed-loaded particle
-The apparatus shown in Figure  where the proportions are clearly
-It is made up of a small conductive sphere
-a radius $a = 1\ \text{cm}$, positively charged (anode) at the centre of a
-a much larger sphere, with a radius $b = 1\ \text{m}$, negatively charged
-(Catholic) The difference in potential between the two spheres is established.
-$\Delta V = 50\ \text{kV}$.
-A positive, pointed particle with $k = q/m = 10^2\ \text{C kg}^{-1}$, held firm near the surface of the sphere
-Little girl, she's left and starts moving in the void towards the cathode.
-1. The expression of the particle velocity $v$, based on its distance $r$ from the centre of the system and the data of the
-I'm not sure.
-2. Determine the particle's flight time.
-————————
-The solution may be served with the following integral:
-$$\int \frac{dx}{\sqrt{1 - a/x}} = \sqrt{x (x - a)} + a \ln\left(\sqrt{x} + \sqrt{x - a}\right) + c \quad \text{per} \quad x > a > 0 .$$
-———————————
- Page 4 of 8 
-AIF  Physics Championships 2026
-National competition  17 April 2026  Theoretical proof
-C - Induced ring currents
-A large thin ring of conductive material of low conductivity, with a diameter $d = 1\ \text{m}$, is located
-It is positioned vertically on a horizontal floor and is bound so that it can rotate without friction
-around the $r$ axis consisting of the intersection of the plane of the ring with the horizontal plane. The ring has a section.
-trasversale $S = 1\ \text{cm}^2$.
-Being in unstable equilibrium, the ring begins to fall. In the region where the ring is located the magnetic field
-The ground axis can be considered horizontal, facing in the initial direction of the ring axis with a
-$B = 50\ \mu\text{T}$.
-1. Assuming that the effects of induced current in the ring can be overlooked, determine the
-of the F.E.M. induced by the angle $\theta$ between the vertical plane and the plane of the ring.
-2. Knowing that the resistance of the conductor is $\rho = 0.2\ \mu\Omega\,\text{m}$, what is the maximum value of the current circulating $I$
-In the ring as it falls to the ground?
-In the previous questions, the torque due to the magnetic field on the spindle was ignored.
-It's electric.
-3. This statement is later justified by a quantitative estimate of the ratio between the values of the
-Maximum of the magnetic moment and mechanical moment modules  calculated from the point of
-Contact  agents on the spire.
-It is recalled that the moment of inertia of a thin ring relative to a diameter axis is $\tfrac{1}{2}MR^2$, where $M$ is the
-mass and $R$ is the radius. The density of the conductive material shall be $\delta = 7.85\times10^3\ \text{kg m}^{-3}$.
+P2 Three-in-One Points 100 A - The Leyden Jar In the early days of electrical research (around 1750), only one device for "storing" electrical energy was known, known as the Leyden jar, after the Dutch city of the same name. This is a cylindrical glass container whose inner and outer surfaces, including the base, are covered with sheets of aluminum. Thus, as in a parallel-plate capacitor, there are two metallic surfaces isolated from each other. In this case, the distance between the two plates will simply be the very thin thickness of the glass; therefore, the inner and outer metallic surfaces are to be regarded as practically identical, and edge effects can be neglected. Consider the following Leyden jar: the container has been lined internally and externally with sheets of aluminum over a height of $h = 18.0\ \text{cm}$, and similarly the circular base, which has a radius of $r = 4.2\ \text{cm}$, has been lined. The thickness of the glass is $d = 2.0\ \text{mm}$. The dielectric constant of the glass in this jar is $\varepsilon_r = 8.1$. 1. Calculate the capacitance $C$ of this Leyden jar. Dielectric strength is defined as the limiting value of the electric field $E_\text{max}$ beyond which electrical conduction (an electric discharge) occurs through the dielectric material. The dielectric strength of glass is approximately $E_\text{max} = 30\times10^6\ \text{V m}^{-1}$. 2. Calculate the maximum charge $Q_\text{max}$ that can be accumulated on this Leyden jar. After charging the Leyden jar to the maximum found above, the two metallic surfaces are connected through a resistor $R = 100\ \Omega$. 3. After what time $t_E$ will the Leyden jar have discharged to 0.10% of its initial charge? ——————————— B - Flight of a Point-Like Charged Particle The apparatus shown in the figure—where, for clarity, the proportions are not respected—consists of a small conducting sphere of radius $a = 1\ \text{cm}$, positively charged (the anode), at the center of a much larger sphere of radius $b = 1\ \text{m}$, negatively charged (the cathode). A potential difference of $\Delta V = 50\ \text{kV}$ is established between the two spheres. A positively charged point-like particle with $k = q/m = 10^2\ \text{C kg}^{-1}$, held stationary near the surface of the small sphere, is released and begins to move through vacuum toward the cathode. 1. Derive the expression for the velocity $v$ of the particle as a function of its distance $r$ from the center of the system and of the data given in the problem. 2. Determine the particle's flight time. ———————— The following integral may be useful in the solution: $$\int \frac{dx}{\sqrt{1 - a/x}} = \sqrt{x (x - a)} + a \ln\left(\sqrt{x} + \sqrt{x - a}\right) + c \quad \text{per} \quad x > a > 0 .$$ ——————————— — Page 4 of 8 — AIF – Physics Championships 2026 National Competition – 17 April 2026 – Theoretical Test C - Induced Currents in a Falling Loop A large thin loop made of a low-conductivity conductive material, with diameter $d = 1\ \text{m}$, is in a vertical position on a horizontal floor and is constrained so that it can rotate without friction about the axis $r$ formed by the intersection of the loop's plane with the horizontal plane. The loop has a cross-section $S = 1\ \text{cm}^2$. Being in unstable equilibrium, the loop begins to fall. In the region where the loop is located, the Earth's magnetic field can be regarded as horizontal, directed along the initial direction of the loop's axis, with a magnitude of $B = 50\ \mu\text{T}$. 1. Assuming that the effects due to the induced current in the loop can be neglected, determine the magnitude of the induced emf as a function of the angle $\theta$ between the vertical plane and the loop's plane. 2. Knowing that the resistivity of the conductor is $\rho = 0.2\ \mu\Omega\,\text{m}$, what is the maximum value of the current $I$ flowing in the loop as it falls to the ground? In the preceding questions, the torque exerted by the magnetic field on the current-carrying loop was neglected. 3. Justify this statement a posteriori by giving a quantitative estimate of the ratio of the maximum values of the magnitudes of the magnetic moment and the mechanical moment—calculated with respect to the point of contact—acting on the loop. Recall that the moment of inertia of a thin loop about a diametral axis is $\tfrac{1}{2}MR^2$, where $M$ is the mass and $R$ is the radius. Let $\delta = 7.85\times10^3\ \text{kg m}^{-3}$ be the density of the conductive material.
 
 <!--fig:start-->
-**p.4** — Bottiglia di Leida cilindrica
+**p.4** — Cylindrical Leyden jar
 ![[_attachments/Naz26T/Naz26T_p4_f2.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.4** — Particella carica in orbita circolare
+**p.4** — Charged particle in circular orbit
 ![[_attachments/Naz26T/Naz26T_p4_f3.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.5**  Load ring that falls along the axis
+**p.5** — Loaded ring falling along the axis
 ![[_attachments/Naz26T/Naz26T_p5_f4.png]]
 <!--fig:end-->
 
@@ -303,6 +205,7 @@ mass and $R$ is the radius. The density of the conductive material shall be $\de
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Capacitor (object)|Capacitor]], [[Resistor (object)|Resistor]], [[Conducting Sphere (object)|Conducting Sphere]], [[Point Charge (object)|Point Charge]], [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1RWEaN6IQFmgca_7t1c1MnlZ1U9eVaEsS/view)
+**Answer:** **A1) C = 1.90 nF · A2) Q_max = 114 µC · A3) t_E = 1.31 µs · B1) v(r) = v₀√(1 − a/r), v₀ = √(2qΔV·b/(m(b − a))) · B2) T = 0.322 ms (with b ≫ a: 0.326 ms) · C1) |ℰ| = πR²B sin θ·√(4g(1 − cos θ)/(3R)) · C2) I_max = 32.0 mA (at θ = 90°) · C3) η ≈ 1.04 × 10⁻⁷**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1trN4f0o9s734RrgsCyPWkYo39djazXzl/view)
 
 
@@ -529,7 +432,7 @@ non usare il materiale, nemmeno parzialmente, per fini commerciali.
 **Topic:** [[Fluid Mechanics]], [[Oscillations & Waves]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Differential Equations (metodo)|Differential Equations]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1RWEaN6IQFmgca_7t1c1MnlZ1U9eVaEsS/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1trN4f0o9s734RrgsCyPWkYo39djazXzl/view)
 
@@ -705,4 +608,8 @@ do not use the material, even partially, for commercial purposes.
 ![[_attachments/Naz26T/Naz26T_p6_f6.png]]
 <!--fig:end-->
 
+**Topic:** [[Fluid Mechanics]], [[Oscillations & Waves]]
+**Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Differential Equations (metodo)|Differential Equations]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1trN4f0o9s734RrgsCyPWkYo39djazXzl/view)

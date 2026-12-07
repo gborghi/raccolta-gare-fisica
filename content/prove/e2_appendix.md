@@ -68,37 +68,37 @@ Con queste due correzioni l'accuratezza migliora a meno dell'1%, rispetto all'8%
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Wiedemann-Franz law  Appendix, Part A: quasi-stationary regime and correction of thermal conductivity**
+Wiedemann-Franz law – Appendix, Part A: quasi-stationary regime and correction of thermal conductivity
 
-A simple model is used to analyze the heat transfer through the barrel. A heater provides $P_0$ power to one end. In each case:
+A simple model is used to analyze heat transfer through the bar. A heater supplies power $P_0$ to one end. At every point, the following holds:
 
 $$P_T = -\kappa A \frac{\partial T}{\partial x}$$
 
-where $P_T$ is the heat current in $x$. Ideally $P_T$ should be constant along the bar. However, two mechanisms change this behaviour: (a) the power dissipated to change the temperature of the material; (b) the loss of power to the environment. The full equation is:
+where $P_T$ is the heat current at point $x$. Ideally, $P_T$ should be constant along the bar. However, two mechanisms modify this behavior: (a) the power dissipated to change the material's temperature; (b) the power loss to the environment. The complete equation is:
 
 $$\frac{\partial P}{\partial x} = -\rho c_p A \frac{\partial T}{\partial t} - K(T - T_0)$$
 
-where $c_p$ is the specific heat, $\rho$ the density, $K$ the radial thermal loss parameter per unit length, and $T_0$ the ambient temperature.
+where $c_p$ is the specific heat, $\rho$ is the density, $K$ is the radial heat-loss parameter per unit length, and $T_0$ is the ambient temperature.
 
-The heating time scale is 2 minutes and 30 seconds, so 95% of the final value is reached after 7 minutes and 30 seconds (as shown in the graph above). However, this is only valid for an ideal system. In the real system, the connection to the heat tank is not ideal and there are radial leaks. The system is modelled as a bar connected by thermal resistance to a short aluminium bar (representing the pot and the heat dissipator), which in turn is connected to a water tank.
+The timescale of the heating process is 2 minutes and 30 seconds, so 95% of the final value is reached after 7 minutes and 30 seconds (as shown in the graph above). However, this applies only to an ideal system. In the real system, the connection to the thermal tank is not ideal, and there are radial losses. The system is modeled as a rod connected via thermal resistance to a short aluminum rod (which represents the pot and the heat sink), which in turn is connected to a water tank.
 
-**Part A  Ideal system and first order correction**
+**Part A – Ideal System and First-Order Correction**
 
-For an ideal system (barrel connected only to an ideal tank), a constant temperature gradient is obtained:
+For an ideal system (a rod connected only to an ideal tank), a constant temperature gradient is obtained:
 
 $$\frac{\Delta T}{\Delta x} = -\frac{P}{\kappa A} \quad \Rightarrow \quad \kappa = \frac{P}{A \cdot \text{Slope}}$$
 
 which provides $\kappa = 385\,\mathrm{W/(m\cdot K)}$.
 
-The loss mechanisms affect the heat flow but there is always a local relationship between the temperature gradient and the local heat. The gradient near the heater is determined by $P$ power, while the gradient near the tank is determined by $P - P_{\text{loss}}$. The first-order correction of slope is:
+Loss mechanisms affect the heat flow, but there is always a local relationship between the temperature gradient and the local heat. The gradient near the heater is determined by the power $P$, whereas the gradient near the tank is determined by $P - P_{\text{loss}}$. The first-order correction to the slope is:
 
 $$\frac{\Delta T_1 / \Delta x_1}{\Delta T_2 / \Delta x_2} = \frac{P - P_{\text{absorb}} - P_{\text{loss}}}{P} = 1 - \frac{c_p m}{P}\frac{\partial T}{\partial t} - \frac{P_{\text{loss}}}{P}$$
 
-With these two corrections, accuracy improves to less than 1%, compared to 8% without correction.
+With these two corrections, the accuracy improves to less than 1%, compared with 8% without correction.
 
 <!--fig:start-->
 ![[_attachments/E2_appendix/E2_appendix_p1_f1.png]]
-The following table shows the temperature and time to steady state:
+Temperature vs. time toward steady state
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/E2_appendix/E2_appendix_p1_f2.png]]
@@ -106,7 +106,7 @@ The following table shows the temperature and time to steady state:
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/E2_appendix/E2_appendix_p2_f3.png]]
-*Accuracy of the first order correction*
+Accuracy of the first-order correction
 <!--fig:end-->
 
 **Topic:** [[Thermodynamics]], [[Electromagnetic Induction]]
@@ -178,48 +178,45 @@ A seconda del metodo, il risultato di $C$ può deviare del 5%, producendo un err
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Wiedemann-Franz law – Appendix, Part B: ciclo raffreddamento–riscaldamento–raffreddamento**
+Wiedemann-Franz law – Appendix, Part B: cooling–heating–cooling cycle
 
-The purpose of this section is to obtain the heat loss $P_{\text{loss}}$ and the heat capacity $C = c_p m$ of the bar in order to correct the error of 8% of the Part A result. Disconnect the bar from the heat tank, insulate the free end and heat up to about the previous section temperature.
+The purpose of this section is to obtain the heat loss $P_{\text{loss}}$ and the heat capacity $C = c_p m$ of the bar, in order to correct the 8% error in the result of Part A. The bar is disconnected from the thermal reservoir, its free end is insulated, and the bar is heated to approximately the temperature of the previous section.
 
-A **cooling** cycle is performed to obtain $c_p m$ and $P_{\text{loss}}$.
+A cooling–heating–cooling cycle is performed to obtain $c_p m$ and $P_{\text{loss}}$.
 
-**Method (a)  based on the slope of $T(t)$:**
+**Method (a) – based on the slope of $T(t)$:**
 
-During cooling:
-$$\left.\frac{\partial T_{\text{av}}}{\partial t}\right|_{\text{Cooling}} = -\frac{P_{\text{loss}}}{c_p m}$$
+During cooling: $$\left.\frac{\partial T_{\text{av}}}{\partial t}\right|_{\text{Cooling}} = -\frac{P_{\text{loss}}}{c_p m}$$
 
-During heating:
-$$\left.\frac{\partial T_{\text{av}}}{\partial t}\right|_{\text{Heating}} - \left.\frac{\partial T_{\text{av}}}{\partial t}\right|_{\text{Cooling}} = \frac{P_{\text{in}}}{c_p m}$$
+During the warm-up: $$\left.\frac{\partial T_{\text{av}}}{\partial t}\right|_{\text{Heating}} - \left.\frac{\partial T_{\text{av}}}{\partial t}\right|_{\text{Cooling}} = \frac{P_{\text{in}}}{c_p m}$$
 
-permettendo di ricavare $c_p \cdot m$.
+Allowing $c_p \cdot m$ to be derived.
 
-**Metodo (b) – basato sull'energia totale:**
+**Method (b) – based on total energy:**
 
-The total heat input during the heating interval, $P_{\text{in}} \cdot \Delta t_{\text{Heating}}$, is bound to $\Delta T_{\text{Heating}}$ (the vertical shift between the cooling lines $T(t)$ before and after heating) by the ratio:
+The total heat input during the heating interval, $P_{\text{in}} \cdot \Delta t_{\text{Heating}}$, is related to $\Delta T_{\text{Heating}}$ (the vertical displacement between the cooling lines $T(t)$ before and after heating) by the relation:
 
 $$P_{\text{in}} \Delta t_{\text{Heating}} = c_p m \,\Delta T_{\text{Heating}}$$
 
-Both methods reproduce thermal conductivity within 1%, with $c_p = 386\,\mathrm{J/(kg\cdot K)}$.
+Both methods reproduce the thermal conductivity within 1%, with $c_p = 386\,\mathrm{J/(kg\cdot K)}$.
 
-Total heat loss is:
-$$P_{\text{loss}} = -c_p \cdot m \cdot \left.\frac{\partial T_{\text{av}}}{\partial t}\right|_{\text{Cooling}} = 0.34\,\mathrm{J/s}$$
+The total heat loss is: $$P_{\text{loss}} = -c_p \cdot m \cdot \left.\frac{\partial T_{\text{av}}}{\partial t}\right|_{\text{Cooling}} = 0.34\,\mathrm{J/s}$$
 
-Note: a significant contribution to thermal capacity comes from insulation and other system components; therefore, an effective mass greater than the actual mass must be used. This is only relevant for the correct $c_p$, while for the rest of the experiment only the $c_p m$ product is used.
+Note: A significant contribution to the heat capacity comes from the insulation and other components of the system; therefore, an effective mass greater than the actual mass must be used. This is relevant only for obtaining the correct $c_p$, whereas for the rest of the experiment, only the product $c_p m$ is used.
 
-Depending on the method, the result of $C$ may deviate by 5%, resulting in a negligible error of less than 0,5% in the thermal conductivity result.
+Depending on the method, the result of $C$ may deviate by 5%, resulting in a negligible error of less than 0.5% in the thermal conductivity result.
 <!--fig:start-->
 ![[_attachments/E2_appendix/E2_appendix_p3_f4.png]]
-*Simulazione ciclo raffreddamento-riscaldamento-raffreddamento*
+*Cooling-heating-cooling cycle simulation*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/E2_appendix/E2_appendix_p3_f5.png]]
-*Typical cycle measurement with thermometers*
+*Typical measurement of the cycle using thermometers*
 <!--fig:end-->
 
 <!--fig:start-->
 ![[_attachments/E2_appendix/E2_appendix_p4_f6.png]]
-*T(t) with ΔT and Δt_Heating indicated*
+*T(t) graph with ΔT and Δt_Heating indicated*
 <!--fig:end-->
 
 **Topic:** [[Thermodynamics]]

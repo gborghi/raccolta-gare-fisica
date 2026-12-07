@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2022 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Gravitazione e Astrofisica,object/planet,object/star"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2022 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Gravitazione e Astrofisica,object/planet,object/star,topic/gravitation,topic/astrophysics,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -82,55 +82,53 @@ En la siguiente tabla se recogen los valores de velocidad de rotación media de 
 
 **Problema sperimentale. Pesare il Sole.**
 
-Vera Rubin è nata a Filadelfia, negli Stati Uniti, nel 1928 e è morta nel 2016. È stata nominata a più volte al premio Nobel per la fisica. Ha avuto una lunga carriera nel campo dell'astronomia e dell'astrofisica. In particolare, fu responsabile, insieme al suo collega Kent Ford, della misurazione delle velocità di rotazione delle stelle negli bracci di numerose galassie a spirale. Queste velocità sono determinate dall'effetto Doppler sulle linee spettrali osservate.
+Vera Rubin nacque a Filadelfia, negli Stati Uniti, nel 1928 e morì nel 2016. Fu nominata in varie occasioni per il Premio Nobel per la Fisica. Ebbe una lunga carriera nel campo dell'astronomia e dell'astrofisica. In particolare, insieme al collega Kent Ford, fu responsabile della misura delle velocità di rotazione delle stelle nei bracci di numerose galassie a spirale. Queste velocità vengono determinate mediante l'effetto Doppler sulle righe spettrali osservate.
 
-Le sue misurazioni nel raggio visibile, insieme a quelle di Albert Bosma in onde radio, evidenziarono che la dinamica delle galassie spirali non può essere spiegata con la materia luminosa che abbiamo identificato con i nostri telescopi. Hace falta otro tipo de materia, la **materia oscura**, que no emita ni absorba radiación electromagnética de la forma en que lo hace la materia ordinaria que conocemos.
+Le sue misurazioni nell'intervallo visibile, insieme a quelle di Albert Bosma nelle onde radio, hanno evidenziato che la dinamica delle galassie a spirale non può essere spiegata con la materia luminosa che identifichiamo tramite i nostri telescopi. È necessario un altro tipo di materia, la **materia oscura**, che non emetta né assorba radiazione elettromagnetica nel modo in cui lo fa la materia ordinaria che conosciamo.
 
-Ispirata al lavoro di Vera Rubin, una studentessa di primo anno del Dipartimento di Fisica decide di determinare per sé la massa del Sole a partire dalla misura delle velocità di rotazione dei pianeti del Sistema Solare.
+Ispirata dal lavoro di Vera Rubin, una studentessa del primo anno del corso di laurea in Fisica decide di determinare da sola la massa del Sole partendo dalla misura delle velocità di rotazione dei pianeti del Sistema Solare.
 
 **Modello teorico.**
 
-Se si considera che la dinamica di tutti i pianeti del Sistema Solare sia dominata dall'effetto del Sole, possiamo usare la terza legge di Kepler per orbite circolari, o il rapporto tra forza gravitazionale e forza centripetal, per ottenere il rapporto tra la velocità orbitale media di un pianeta, $v$, e la sua distanza media dal Sole, $r$, come:
+Se si ritiene che la dinamica di tutti i pianeti del Sistema Solare sia dominata dall'effetto del Sole, possiamo utilizzare la terza legge di Keplero per le orbite circolari, oppure la relazione tra forza gravitazionale e forza centripeta, per ottenere la relazione tra la velocità orbitale media di un pianeta, $v$, e la sua distanza media dal Sole, $r$, come:
 
 $$v(r) = \sqrt{\frac{GM}{r}} \quad (1)$$
 
 essendo $M$ la massa del Sole e $G$ la costante di gravitazione universale.
 
-A partire da (1) si può ottenere un rapporto lineare se si esprime $v$ in funzione di $r^{-1/2}$ in
+A partire da (1) si può ottenere una relazione lineare se esprimiamo $v$ in funzione di $r^{-1/2}$ nella forma
 
 $$v(r) = \sqrt{GM} \cdot r^{-1/2} \quad (2)$$
 
-L'inclinazione di questa retta è $\sqrt{GM}$, da cui possiamo ottenere il valore della massa del Sole, $M$.
+La pendenza di questa retta è $\sqrt{GM}$, a partire dalla quale possiamo ottenere il valore della massa del Sole, $M$.
 
 **Domande.**
 
-La tabella seguente raccoglie i valori di velocità di rotazione media di ogni pianeta attorno al Sole, $v$, insieme alla sua distanza media dal Sole, $r$, espressa in Unità Astronomiche (UA).
+Nella tabella seguente sono riportati i valori della velocità di rotazione media di ciascun pianeta attorno al Sole, $v$, insieme alla sua distanza media dal Sole, $r$, espressa in unità astronomiche (UA).
 
-| Planeta | $r$ (UA) | $v$ (km/s) |
+| Pianeta | $r$ (UA) | $v$ (km/s) |
 |---|---|---|
-# Mercurio # 0,39 # 47,56 #
-# Venus # 0,72 # 35,41
-# Marte # 1,52 # 24,64
-# 2,77 # 20,67 #
-➡️Giove ➡️Giove ➡️Giove ➡️Giove ➡️Giove ➡️Giove ➡️Giove ➡️Giove ➡️Giove ➡️Giove ➡️Giove ➡️Giove ➡️Giove ➡️Giove ➡️Giove ➡️Giove ➡️Giove ➡️Giove ➡️Giove ➡️Giove ➡️Giove ➡️Giove ➡️Giove ➡️Giove ➡️Giove ➡️Giove ➡️Giove ➡️Giove ➡️Giove ➡️Giove ➡️Giove ➡️Giove ➡️Giove ➡️Giove ➡️Giove ➡️Giove ➡️Giove ➡️Giove ➡️Giove ➡️Giove ➡️Giove ➡️Giove ➡️Giove ➡️Giove ➡️Giove ➡️Giove ➡️Giove ➡️Giove ➡️Giove ➡️Giove 
-# Saturno # 9,54 # 9,28
-➡️Urano ➡️ 19,18 ➡️ 6,25 ➡️
-# Neptuno # 30,06 # 8,25
-# Plutone # 39,44 # 6,26
+| Mercurio | 0,39 | 47,56 |
+| Venere | 0,72 | 35,41 |
+| Marte | 1,52 | 24,64 |
+| Cerere | 2,77 | 20,67 |
+| Giove | 5,20 | 15,57 |
+| Saturno | 9,54 | 9,28 |
+| Urano | 19,18 | 6,25 |
+| Nettuno | 30,06 | 8,25 |
+| Plutone | 39,44 | 6,26 |
 
-(a) Rappresenta graficamente i punti $(x, y) = (r^{-1/2},\, v)$ su carta millimetrica.
+(a) Rappresenta graficamente sul foglio millimetrato i punti $(x, y) = (r^{-1/2},\, v)$.
 
 (b) Determina il valore della pendenza $p$ della retta che meglio si adatta a questi punti.
 
-(c) Dal pendente $p$ e dall'espressione (2) deduce il valore della massa del Sole, $M$.
+(c) A partire dalla pendenza $p$ e dall'espressione (2), ricava il valore della massa del Sole, $M$.
 
-(d) Sottolineare ragionevolmente l'incertezza $\Delta p$ della pendenza ottenuta in (b).
+(d) Fornisci una stima motivata dell'incertezza $\Delta p$ della pendenza ottenuta nella sezione (b).
 
-(e) Considerando quanto sopra, calcoli l'incertezza $\Delta M$ del valore della massa del Sole ottenuto in (c).
+(e) Tenendo conto di quanto sopra, stima l'incertezza $\Delta M$ sul valore della massa del Sole che hai ottenuto in (c).
 
-**Dati:**
-- Costante di gravità universale: $G = 6{,}67 \times 10^{-11}\,\text{N}\cdot\text{m}^2/\text{kg}^2$
-- Unità astronomica (distanza media Terra-Sol): $1\,\text{UA} = 1{,}5 \times 10^{11}\,\text{m}$
+**Dati:** - Costante di gravitazione universale: $G = 6{,}67 \times 10^{-11}\,\text{N}\cdot\text{m}^2/\text{kg}^2$ - Unità astronomica (distanza media Terra-Sole): $1\,\text{UA} = 1{,}5 \times 10^{11}\,\text{m}$
 
 **Topic:** [[Gravitation]], [[Astrophysics]], [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Graph Linearization (metodo)|Graph Linearization]], [[Error Propagation (metodo)|Error Propagation]]
@@ -195,4 +193,3 @@ The following table lists the values of the mean orbital speed of each planet ar
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1pGrtYvdvaczcH4nfaylGSt_cvCxpZoMy/view)
-

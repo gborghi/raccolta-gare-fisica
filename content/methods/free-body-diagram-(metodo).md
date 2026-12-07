@@ -5,8 +5,6 @@ concept_id: method_free-body_diagram
 tags:
   - graph/method
 ---
-<img class="concept-icon" src="../static/concept-icons/free-body-diagram-metodo.svg" alt="" loading="lazy">
-
 
 
 *Method* — **3429** problemi/quesiti.

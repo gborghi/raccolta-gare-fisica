@@ -10,6 +10,18 @@ pdf: gare di altri paesi/Brasile/OBF2017_Provas/nivel3.pdf
 cluster: Meccanica
 n_problemi: '8'
 tags:
+  - topic/oscillations-e-waves
+  - topic/rigid-body-statics
+  - topic/newtonian-mechanics
+  - topic/geometric-optics
+  - topic/circuits
+  - topic/thermodynamics
+  - topic/rotational-dynamics
+  - topic/conservation-of-momentum
+  - topic/electromagnetic-induction
+  - topic/modern-quantum-physics
+  - topic/kinetic-theory
+  - topic/fluid-mechanics
   - kg/prova
   - anno/2017
   - paese/Brasile

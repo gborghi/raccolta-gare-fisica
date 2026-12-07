@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2024 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2024 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/order-of-magnitude-estimation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -43,20 +43,11 @@ parede?
 
 <div class="qlang-split" data-lang="it"></div>
 
-- Quesito 1.
-Una persona sta progettando di costruire un muro di mattoni
-Massicci per chiudere completamente un vuoto di 4,40 m
-di larghezza di 3,50 metri di altezza. Le mattoni hanno dimensioni $\times$ 10,0 cm $\times$ 5,00 cm. Il muro deve avere
-spessore di 10,0 cm in modo che i mattoni siano
-a posizioni con il lato più alto in direzione della lunghezza
-Il muro e il minimo verso l'altezza. I mattoni devono essere appoggiati con un'alligatoria di densità
-$1900\ \text{kg/m}^3$ che li lasciano separati da una distanza
-$d$. Considera che la scatola di scatola riempie completamente il
-spazio tra i mattoni.
-- **A.** Se $d$ è scarsa, quante mattoni circa vengono utilizzati per il muro?
-- **B.** In caso di $d = 2{,}00$ cm, quante mattoni sono utilizzati circa sul muro?
-- **C.** Caso $d = 2{,}00$ cm, che massa di argamassa in kg circa, è utilizzata in
-- Un muro?
+Domanda 1. Una persona intende costruire un muro in mattoni pieni per chiudere completamente un vano largo 4,40 m e alto 3,50 m. I mattoni hanno dimensioni 20,0 cm $\times$ 10,0 cm $\times$ 5,00 cm. Il muro deve avere uno spessore di 10,0 cm, cosicché i mattoni devono essere disposti con il lato maggiore nella direzione della lunghezza del muro e il lato minore nella direzione dell'altezza. I mattoni devono essere disposti usando una malta di densità $1900\ \text{kg/m}^3$ che li lascia separati da una distanza $d$. Si consideri che la malta riempie completamente lo spazio tra i mattoni.
+- **A.** Se il caso $d$ è trascurabile, quanti mattoni, all'incirca, vengono utilizzati nel muro?
+- **B.** Nel caso di $d = 2{,}00$ cm, quanti mattoni vengono utilizzati, approssimativamente, nel muro?
+- **C.** Caso $d = 2{,}00$ cm, qual è la massa di malta, approssimativamente in kg, utilizzata nella
+parete?
 
 **Topic:** [[Order-of-Magnitude Estimation]], [[Newtonian Mechanics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]]
@@ -66,20 +57,11 @@ spazio tra i mattoni.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question number one.
-A person plans to build a brick wall
-Massive to completely close a gap of 4.40 m
-of a width of 3,50 m in height. The dimensions of the bricks are 20,0 cm $\times$ 10,0 cm $\times$ 5,00 cm. The wall must have
-a thickness of 10,0 cm such that the bricks shall be
-Seated with the largest side in the direction of length
-The wall and the smaller one in the direction of height. The bricks shall be laid using a density grinder
-$1900\ \text{kg/m}^3$ which leave them separated by a distance
-$d$. Consider that the sludge completely fills the
-space between the bricks.
-- **A.** If $d$ is despicable, how many bricks are used on the wall?
-- **B.** In the case of $d = 2{,}00$ cm, how many bricks are used approximately on the wall?
-- **C** In the case of $d = 2{,}00$ cm, which is the mass of the alloy approximately in kg, used in the
-The wall?
+Question 1. A person plans to build a solid brick wall to completely close off an opening 4.40 m wide by 3.50 m high. The bricks measure 20.0 cm $\times$ 10.0 cm $\times$ 5.00 cm. The wall must be 10.0 cm thick, so the bricks must be laid with their longest side in the direction of the wall's length and their shortest side in the direction of the height. The bricks must be laid using a mortar with density $1900\ \text{kg/m}^3$ that leaves them separated by a distance $d$. Assume that the mortar completely fills the space between the bricks.
+- **A.** If case $d$ is negligible, approximately how many bricks are used in the wall?
+- **B.** In case $d = 2{,}00$ cm, approximately how many bricks are used in the wall?
+- **C.** In case of $d = 2{,}00$ cm, what is the approximate mass, in kg, of the mortar used in the
+wall?
 
 **Topic:** [[Order-of-Magnitude Estimation]], [[Newtonian Mechanics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]]
@@ -89,7 +71,7 @@ The wall?
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2024 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2024 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -116,17 +98,10 @@ Alberto cruza o carro de Bruno.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quesito 2.
-Alberto e Bruno vivono in città collegate da una strada che si estende per 300 chilometri.
-Un giorno Alberto decide di fare una visita sorpresa a Bruno e inizia il suo viaggio alle 8.00
-- La mattina.
-Accidentalmente Bruno ha la stessa idea, e parte verso la città di
-Alberto alle 8:27 del mattino. Sapendo che Alberto e Bruno guidano durante questo percorso
-le loro auto con velocità di scala media di 60 km/h e 80 km/h, rispettivamente;
-determinare:
-(a) L'intervallo di tempo, in minuti, contato dall'inizio del viaggio, in cui la macchina di
-Alberto attraversa la macchina di Bruno.
-(b) Distanza in chilometri percorsa dalla macchina di Bruno fino al punto in cui si sono incrociati.
+Domanda 2. Alberto e Bruno abitano in città collegate da una strada lunga 300 km. Un certo giorno, Alberto decide di fare una visita a sorpresa a Bruno e inizia il suo viaggio alle 8:00 del mattino. Casualmente, anche Bruno ha la stessa idea e parte in direzione della città di Alberto alle 8:27 del mattino. Sapendo che, durante questo percorso, Alberto e Bruno guidano le rispettive automobili con velocità scalari medie di 60 km/h e 80 km/h, determina:
+(a) L'intervallo di tempo, in minuti, calcolato a partire dall'inizio del suo viaggio, in cui l'auto di
+Alberto attraversa il carro di Bruno.
+(b) La distanza, in km, percorsa dall'auto di Bruno fino al punto in cui si sono incrociati.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -136,17 +111,10 @@ Alberto attraversa la macchina di Bruno.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question two.
-Alberto and Bruno live in cities that are connected by a 300-kilometer-long road.
-One day, Alberto decides to make a surprise visit to Bruno and begins his journey at 8:00
-In the morning.
-Coincidentally, Bruno has the same idea, and he heads towards the city of
-Alberto at 8:27 in the morning. Knowing that Alberto and Bruno drive on this route
-their vehicles with average speed of 60 km/h and 80 km/h respectively,
-determine:
-(a) The time interval in minutes after the start of the journey in which the car of the person concerned has travelled
+Question 2. Alberto and Bruno live in cities connected by a road 300 km long. One day, Alberto decides to pay Bruno a surprise visit and sets off at 8:00 a.m. Coincidentally, Bruno has the same idea and sets off toward Alberto's city at 8:27 a.m. Given that Alberto and Bruno drive their cars along this route at average scalar speeds of 60 km/h and 80 km/h, respectively, determine:
+(a) The time interval, in minutes, measured from the start of its journey, during which the car of
 Alberto crosses Bruno's car.
-(b) The distance in km travelled by Bruno's car to the point where they crossed.
+(b) The distance, in km, traveled by Bruno's car to the point where they met.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -156,7 +124,7 @@ Alberto crosses Bruno's car.
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2024 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/tank-container,object/cylinder"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2024 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/tank-container,object/cylinder,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -173,45 +141,33 @@ de modo que ele continue flutuando?
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Cylinder (object)|Cylinder]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1xsrWqaTxYtDGH_SxfnwJTaRv4mzW_4hW/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 3.
-Considerare un recipiente cilindrico di $R = 4{,}00$ cm di radio e
-altezza $H = 6{,}00$ cm, pareti sottili e massa $m = 160$ g.
-Quando è completamente vuoto flotta in un vasello
-con acqua, come riportato nella figura accanto. Qual è la massima
-massa di acqua, in g, può essere aggiunta al contenitore
-- cosi' che continui a fluttuare?
+Domanda 3. Si consideri un recipiente cilindrico di raggio $R = 4{,}00$ cm e altezza $H = 6{,}00$ cm, con pareti sottili e massa $m = 160$ g. Quando è completamente vuoto, galleggia in una vaschetta contenente acqua, come mostrato nella figura accanto. Qual è la massa massima di acqua, in g, che si può aggiungere al recipiente affinché questo continui a galleggiare?
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Cylinder (object)|Cylinder]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1xsrWqaTxYtDGH_SxfnwJTaRv4mzW_4hW/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question three.
-Consider a cylindrical container with a radius $R = 4{,}00$ cm and
-Height $H = 6{,}00$ cm, thin walls and mass $m = 160$ g.
-When completely empty it floats in a vase
-with water, as shown next to it. What's the maximum?
-water mass in g may be added to the container
-So he keeps floating?
+Question 3. Consider a cylindrical container with radius $R = 4{,}00$ cm and height $H = 6{,}00$ cm, having thin walls and a mass of $m = 160$ g. When completely empty, it floats in a vessel containing water, as shown in the figure beside. What is the maximum mass of water, in g, that can be added to the container such that it continues to float?
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Cylinder (object)|Cylinder]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1xsrWqaTxYtDGH_SxfnwJTaRv4mzW_4hW/view)
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2024 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2024 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -238,24 +194,21 @@ comparar medidas dadas em diferentes unidades é necessário fazer a devida conv
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quesito 4. Le unità di misura vengono scelte in base all'esperimento o all'osservazione che vengono effettuati. Per esempio, nel seguire il movimento di una lumaca lungo una parete può essere conveniente adottare come unità di lunghezza il centimetro (cm) e come unità di tempo il minuto (min), cosicché la velocità media della lumaca sarebbe espressa in cm/min. Nella nostra esperienza quotidiana con i mezzi di trasporto terrestri siamo abbastanza abituati a misurare la velocità in chilometri orari (km/h). Negli Stati Uniti, tra gli altri paesi, si usano pollici e miglia per misurare piccole e grandi distanze. Quando si desidera confrontare misure date in unità diverse è necessario fare la debita conversione. Dati:
-1 pollice = 2,54 cm e 1 miglio = 1600 m (approssimativamente).
+Domanda 4. Le unità di misura vengono scelte in base all'esperimento o all'osservazione che si effettuano. Ad esempio, nel seguire il movimento di una lumaca lungo una parete, può essere conveniente adottare come unità di lunghezza il centimetro (cm) e come unità di tempo il minuto (min), cosicché la velocità media della lumaca sarebbe espressa in cm/min. Nella nostra esperienza quotidiana con i mezzi di trasporto terrestre, siamo abbastanza abituati a misurare la velocità in chilometri all'ora (km/h). Negli Stati Uniti, tra gli altri paesi, si usano pollici e miglia per misurare distanze piccole e grandi. Quando si vuole confrontare misure espresse in unità diverse, è necessario effettuare la conversione opportuna. Dati: 1 pollice = 2,54 cm e 1 miglio = 1600 m (approssimativamente).
 - **A.** Qual è il fattore di conversione da cm/min a km/h (qual è il valore di 1 cm/min in km/h)?
-- **B.** Qual è il fattore di conversione da pol/min (pollice al minuto) a mph (miglio all'ora)?
+- **B.** Qual è il fattore di conversione da pol/min (pollici al minuto) a mph (miglia all'ora)?
+
+**Topic:** [[Order-of-Magnitude Estimation]]
+**Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]]
+**Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1xsrWqaTxYtDGH_SxfnwJTaRv4mzW_4hW/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question four. The units of measurement are chosen according to the experiment or observation
-They're made. For example, by tracking the movement of a braid along a
-The wall may be suitable to adopt as a unit of length the centimetre (cm) and
-time per minute (min), so that the average speed of the straw would be given in cm/min. Em
-Our everyday experience with ground transportation means we are quite used to.
-the speed measured in kilometres per hour (km/h). In the United States, among other countries,
-Inches and miles are used to measure small and large distances. When you wish
-The conversion is necessary to compare measurements given in different units. The data:
-1 inch = 2.54 cm and 1 mile = 1600 m (approximately).
+Question 4. Units of measurement are chosen according to the experiment or observation being carried out. For example, when tracking the movement of a snail along a wall, it may be convenient to use the centimeter (cm) as the unit of length and the minute (min) as the unit of time, so that the snail's average speed would be expressed in cm/min. In our everyday experience with land transportation, we are quite accustomed to measuring speed in kilometers per hour (km/h). In the United States, among other countries, inches and miles are used to measure small and large distances. When one wishes to compare measurements given in different units, the appropriate conversion must be carried out. Given: 1 inch = 2.54 cm and 1 mile = 1600 m (approximately).
 - **A.** What is the conversion factor from cm/min to km/h (what is the value of 1 cm/min in km/h)?
-- **B.** What is the conversion factor from pol/min (minute) to mph (mile per hour)?
+- **B.** What is the conversion factor from pol/min (inches per minute) to mph (miles per hour)?
 
 **Topic:** [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]]
@@ -265,7 +218,7 @@ The conversion is necessary to compare measurements given in different units. Th
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2024 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/wheel,object/disk"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2024 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/wheel,object/disk,topic/conservation-of-energy,topic/thermodynamics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -293,18 +246,10 @@ Qual a variação da temperatura dos discos em $^\circ\text{C}$?
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quinta domanda. Facendo un tracciato con la bicicletta, un ciclista scende una rampa con una
-velocità costante di 6,0 m/s. La figura di seguito a sinistra, in cui $H = 9{,}00$ m e $L = 12{,}0$
-m, mostra la rampa e la figura sotto a destra mostra il sistema di frenatura a disco installato nei
-due ruote della bicicletta. Quando si attiva il freino con la ruota in movimento, la parte A applica una
-la forza dissipativa, cioè trasforma l'energia meccanica in energia termica. Su questa bici
-i dischi sono in acciaio (calore specifico $0{,}100\ \text{cal/g}\ ^\circ\text{C}$) e ognuno ha una massa di 150
-g. Rispondere alle domande che vengono poste, senza considerare le altre forze dissipative (resistenza dell'aria, ecc.)
-- E' il prossimo. Il peso del gruppo ciclista-bicicletta è di 80 kg.
-- **A** Quanta energia meccanica viene dissipata nei freni, in J?
-- **B.** Considera che il 60% dell'energia meccanica dissipata sia convertita in calore trasferito
-La produzione di energia elettrica è stata aumentata in misura significativa.
-Qual è la variazione della temperatura dei dischi in $^\circ\text{C}$?
+Domanda 5. Mentre percorre un sentiero in bicicletta, un ciclista scende da una rampa con una velocità costante di 6,0 m/s. La figura in basso a sinistra, in cui $H = 9{,}00$ m e $L = 12{,}0$ m, mostra la rampa, mentre la figura in basso a destra mostra il sistema di freni a disco installato sulle due ruote della bicicletta. Quando si aziona il freno con la ruota in movimento, il pezzo A applica una forza dissipativa, cioè trasforma energia meccanica in energia termica. In questa bicicletta i dischi sono realizzati in acciaio (calore specifico di $0{,}100\ \text{cal/g}\ ^\circ\text{C}$) e ciascuno ha una massa di 150 g. Trascurando le altre forze dissipative (resistenza dell'aria, ecc.), rispondere alle seguenti domande. La massa dell'insieme ciclista-bicicletta è di 80 kg.
+- **A.** Quanta energia meccanica viene dissipata nei freni, in J?
+- **B.** Si consideri che il 60% dell'energia meccanica dissipata venga convertito in calore trasferito.
+ai dischi (il 40% restante viene trasferito all'ambiente tramite vento, radiazione, ecc.). Qual è la variazione della temperatura dei dischi in $^\circ\text{C}$?
 
 **Topic:** [[Conservation of Energy]], [[Thermodynamics]], [[Newtonian Mechanics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Conservation Laws (metodo)|Conservation Laws]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
@@ -314,18 +259,10 @@ Qual è la variazione della temperatura dei dischi in $^\circ\text{C}$?
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question five. Making a trail with his bike, a cyclist descends a ramp with a
-a constant speed of 6,0 m/s. Figure below left, where $H = 9{,}00$ m and $L = 12{,}0$
-m, shows the ramp and the figure below on the right shows the disc brake system installed on the
-Two wheels of the bicycle. When the brake is actuated with the wheel in motion, part A applies a
-The energy used in the process is the energy of the system. On this bike,
-discs are made of steel (specific heat of $0{,}100\ \text{cal/g}\ ^\circ\text{C}$) and each has a mass of 150
-g. The answer to the questions is that the air force is not a force of diffusion.
-Next one. The mass of the cyclist-bicycle set is 80 kg.
-- **A** How much mechanical energy is dissipated in the brakes in J?
-- **B.** Consider that 60% of the dissipated mechanical energy is converted into transferred heat
-The remaining 40% is transferred to the environment by wind, radiation, etc.
-What is the difference in the temperature of the discs in $^\circ\text{C}$?
+Question 5. While cycling along a trail, a cyclist descends a ramp at a constant speed of 6.0 m/s. The figure on the left below, in which $H = 9{,}00$ m and $L = 12{,}0$ m, shows the ramp, and the figure on the right below shows the disc brake system fitted to both wheels of the bicycle. When the brake is applied with the wheel in motion, part A applies a dissipative force—that is, it converts mechanical energy into thermal energy. On this bicycle, the discs are made of steel (specific heat of $0{,}100\ \text{cal/g}\ ^\circ\text{C}$), and each has a mass of 150 g. Ignoring all other dissipative forces (air resistance, etc.), answer the following questions. The mass of the cyclist-bicycle system is 80 kg.
+- **A.** How much mechanical energy is dissipated in the brakes, in J?
+- **B.** Assume that 60% of the dissipated mechanical energy is converted into transferred heat.
+to the discs (the remaining 40% is transferred to the environment by wind, radiation, etc.). What is the variation in the temperature of the discs at $^\circ\text{C}$?
 
 **Topic:** [[Conservation of Energy]], [[Thermodynamics]], [[Newtonian Mechanics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Conservation Laws (metodo)|Conservation Laws]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
@@ -335,7 +272,7 @@ What is the difference in the temperature of the discs in $^\circ\text{C}$?
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2024 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2024 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -362,24 +299,21 @@ comparar medidas dadas em diferentes unidades é necessário fazer a devida conv
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quesito 6. Le unità di misura vengono scelte in base all'esperimento o all'osservazione che vengono effettuati. Per esempio, nel seguire il movimento di una lumaca lungo una parete può essere conveniente adottare come unità di lunghezza il centimetro (cm) e di tempo il minuto (min), cosicché la velocità media della lumaca sarebbe espressa in cm/min. Nella nostra esperienza quotidiana con i mezzi di trasporto terrestri siamo abbastanza abituati a misurare la velocità in chilometri all'ora (km/h). Negli Stati Uniti, tra gli altri paesi, si usano pollici e miglia per misurare piccole e grandi distanze. Quando si desidera confrontare misure date in unità diverse è necessario fare la debita conversione. Dati:
-1 pollice = 2,54 cm e 1 miglio = 1600 m (approssimativamente).
+Domanda 6. Le unità di misura vengono scelte in base all'esperimento o all'osservazione che si effettuano. Ad esempio, nel seguire il movimento di una lumaca lungo una parete, può essere conveniente adottare come unità di lunghezza il centimetro (cm) e come unità di tempo il minuto (min), cosicché la velocità media della lumaca sarebbe espressa in cm/min. Nella nostra esperienza quotidiana con i mezzi di trasporto terrestre, siamo piuttosto abituati a misurare la velocità in chilometri all'ora (km/h). Negli Stati Uniti, tra gli altri paesi, si usano pollici e miglia per misurare distanze piccole e grandi. Quando si vuole confrontare misure espresse in unità diverse, è necessario effettuare la conversione appropriata. Dati: 1 pollice = 2,54 cm e 1 miglio = 1600 m (approssimativamente).
 - **A.** Qual è il fattore di conversione da cm/min a km/h (qual è il valore di 1 cm/min in km/h)?
-- **B.** Qual è il fattore di conversione da pol/min (pollice al minuto) a mph (miglio all'ora)?
+- **B.** Qual è il fattore di conversione da pol/min (pollici al minuto) a mph (miglia all'ora)?
+
+**Topic:** [[Order-of-Magnitude Estimation]]
+**Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]]
+**Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1xsrWqaTxYtDGH_SxfnwJTaRv4mzW_4hW/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question number six. The units of measurement are chosen according to the experiment or observation
-They're made. For example, by tracking the movement of a braid along a
-The wall may be suitable to adopt as a unit of length the centimetre (cm) and
-time per minute (min), so that the average speed of the straw would be given in cm/min. Em
-Our everyday experience with ground transportation means we are quite used to.
-the speed measured in kilometres per hour (km/h). In the United States, among other countries,
-Inches and miles are used to measure small and large distances. When you wish
-The conversion is necessary to compare measurements given in different units. The data:
-1 inch = 2.54 cm and 1 mile = 1600 m (approximately).
+Question 6. Units of measurement are chosen according to the experiment or observation being carried out. For example, when tracking the movement of a snail along a wall, it may be convenient to use the centimeter (cm) as the unit of length and the minute (min) as the unit of time, so that the snail's average speed would be expressed in cm/min. In our everyday experience with land transportation, we are quite accustomed to measuring speed in kilometers per hour (km/h). In the United States, among other countries, inches and miles are used to measure small and large distances. When one wishes to compare measurements given in different units, the appropriate conversion must be carried out. Given: 1 inch = 2.54 cm and 1 mile = 1600 m (approximately).
 - **A.** What is the conversion factor from cm/min to km/h (what is the value of 1 cm/min in km/h)?
-- **B.** What is the conversion factor from pol/min (minute) to mph (mile per hour)?
+- **B.** What is the conversion factor from pol/min (inches per minute) to mph (miles per hour)?
 
 **Topic:** [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]]
@@ -389,7 +323,7 @@ The conversion is necessary to compare measurements given in different units. Th
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2024 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/rope-string"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2024 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/rope-string,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -409,51 +343,45 @@ $\text{kg/m}^3$, determine:
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1xsrWqaTxYtDGH_SxfnwJTaRv4mzW_4hW/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quesito 7. La velocità $V$ di diffusione di un'onda su una corda vibrante è data da:
+Domanda 7. La velocità $V$ di propagazione di un'onda in una corda vibrante è data da:
 
 $$V = \sqrt{\dfrac{T}{\mu}}$$
 
-dove $T$ è la tensione della corda e $\mu$ è la densità lineare di massa della corda, cioè la massa per
-unità di lunghezza della corda. Considerate una corda di chitarra in acciaio di lunghezza di
-650 mm e diametro di 0,40 mm in cui $V = 400$ m/s. Sapendo che la densità dell'acciaio è $8\,000$
-$\text{kg/m}^3$, determina:
+dove $T$ è la tensione nella corda e $\mu$ è la densità lineare di massa della corda, cioè la massa per unità di lunghezza della corda. Si consideri una corda d'acciaio per chitarra, di lunghezza 650 mm e diametro 0,40 mm, nella quale $V = 400$ m/s. Sapendo che la densità dell'acciaio è $8\,000$ $\text{kg/m}^3$, si determini:
 - **A.** $\mu$, em kg/m.
 - **B.** $T$, em N.
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1xsrWqaTxYtDGH_SxfnwJTaRv4mzW_4hW/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question seven. The $V$ speed of propagation of a wave on a vibrating string is given by:
+Question 7. The propagation speed $V$ of a wave in a vibrating string is given by:
 
 $$V = \sqrt{\dfrac{T}{\mu}}$$
 
-where $T$ is the tension on the rope and $\mu$ is the linear density of the rope mass, i.e. the mass per
-unit of length of rope. Consider a steel guitar string of length
-650 mm and a diameter of 0,40 mm in which $V = 400$ m/s. Knowing that the density of the steel is $8\,000$
-$\text{kg/m}^3$, determine:
-- **A.** $\mu$, em kg/m.
-- **B.** $T$, em N.
+where $T$ is the tension in the string and $\mu$ is the linear mass density of the string, that is, the mass per unit length of the string. Consider a steel guitar string with a length of 650 mm and a diameter of 0.40 mm, in which $V = 400$ m/s. Given that the density of steel is $8\,000$ $\text{kg/m}^3$, determine:
+- **A.** $\mu$, in kg/m.
+- **B.** $T$, in N.
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1xsrWqaTxYtDGH_SxfnwJTaRv4mzW_4hW/view)
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2024 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/disk"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2024 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/disk,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -485,22 +413,11 @@ imediatamente antes e depois da colisão com essa beirada.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 8.
-In un laboratorio di fisica c'è una tavola orizzontale con piccoli fori attraverso i quali usciamo.
-jet aereo (simile a quello usato nel gioco di hockey da tavolo). In questo modo un disco di plastica
-può scivolare su di essa con una forza di attrito dispregiata. Il tavolo ha un bordo elevato in
-Relazione con il piano di movimento per impedire il cadimento del disco. Uno studente lancia un disco
-con velocità perpendicolare a un lato della tavola, in modo che il disco faccia un movimento
-di battuta e di ritorno unidimensionato, poiché la velocità inverte il suo senso quando si schianta con una
-- Al margine del tavolo. Si fa misura della posizione del centro del disco in funzione del tempo che
-sono illustrati nel grafico. I bordi del tavolo sono di gomma e generalmente restituiscono quasi
-tutta l'energia del disco in una collisione. Tuttavia, lo studente ha ricoperto un bordo della scrivania
-con una cinta leggermente ammortizzante.
-(a) Qual è la distanza $d$ in cm percorsa dal disco durante l'intervallo da 0 a 3 secondi mostrato
-sul grafico?
-(b) Determina il coefficiente di restituzione della collisione con il bordo della tavola coperta di
-- Cose. È definito da $e = \dfrac{v_f}{v_i}$ dove $v_i$ e $v_f$ sono rispettivamente le velocità scalari
-immediatamente prima e dopo l'incontro con quella sponda.
+Domanda 8. In un laboratorio di fisica c'è un tavolo orizzontale con piccoli fori da cui escono getti d'aria (simile a quello usato nel gioco dell'hockey da tavolo). In questo modo, un disco di plastica può scorrere su di esso con una forza di attrito trascurabile. Il tavolo ha un bordo rialzato rispetto al piano di movimento per impedire che il disco cada. Uno studente lancia un disco con una velocità perpendicolare a un lato del tavolo, in modo che il disco compia un moto unidimensionale di andata e ritorno, poiché la sua velocità inverte il verso quando urta un bordo del tavolo. Lo studente effettua misure della posizione del centro del disco in funzione del tempo, misure che sono riportate nel grafico. I bordi del tavolo sono di gomma e, in genere, restituiscono al disco quasi tutta l'energia durante una collisione. Tuttavia, lo studente ha ricoperto un bordo del tavolo con un nastro leggermente smorzante.
+(a) Qual è la distanza $d$, in cm, percorsa dal disco durante l'intervallo da 0 a 3 s mostrato?
+Nessun grafico?
+(b) Determinare il coefficiente di restituzione della collisione con il bordo del tavolo ricoperto di
+fita. È definito da $e = \dfrac{v_f}{v_i}$, dove $v_i$ e $v_f$ sono rispettivamente le velocità scalari immediatamente prima e dopo la collisione con questo bordo.
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -510,22 +427,11 @@ immediatamente prima e dopo l'incontro con quella sponda.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question eight.
-In a physics lab there's a horizontal table with little holes through which they come out.
-Air jets (similar to the one used in table hockey). This is a plastic disc.
-It can slip over it with a slight friction force. The table has a raised edge on the
-relative to the motion plane to prevent the disc from falling. A student releases a record
-with a speed perpendicular to one side of the table, so that the disc makes a movement
-The speed of the beating and the rotation is one-dimensional, as the speed reverses its direction when it collides with a
-I'm on the edge of the table. It performs position measurements of the center of the disc according to the time that
-are shown in the graph. The edges of the table are rubber and generally give back almost
-All the energy on the disc in a collision. However, the student recovered a rib from the table
-with a slightly cushioning tape.
-(a) What is the distance $d$ in cm travelled by the disc during the interval of 0 to 3 s shown
-on the chart?
-(b) Determine the coefficient of return of the collision with the edge of the table covered with
-- It's not a tape. It is defined by $e = \dfrac{v_f}{v_i}$ where $v_i$ and $v_f$ are the scalar velocities respectively
-immediately before and after the collision with that edge.
+Question 8. In a physics laboratory, there is a horizontal table with small holes through which jets of air emerge (similar to the table used in table hockey). This allows a plastic disc to slide across it with negligible frictional force. The table has an elevated edge relative to the plane of motion to prevent the disc from falling off. A student launches a disc with a velocity perpendicular to one side of the table, so that the disc undergoes one-dimensional back-and-forth motion, since its velocity reverses direction when it collides with an edge of the table. The student takes measurements of the disc's center position as a function of time; these are shown in the graph. The table edges are made of rubber and, in general, return almost all of the disc's energy during a collision. However, the student covered one of the table edges with slightly damping tape.
+(a) What is the distance $d$, in cm, traveled by the disc during the interval from 0 to 3 s shown?
+No graph?
+(b) Determine the coefficient of restitution for the collision with the edge of the table covered with
+Ribbon. It is defined by $e = \dfrac{v_f}{v_i}$, where $v_i$ and $v_f$ are, respectively, the scalar speeds immediately before and after the collision with this edge.
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]

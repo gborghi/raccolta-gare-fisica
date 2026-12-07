@@ -41,12 +41,7 @@ della figura a destra.
 
 <div class="qlang-split" data-lang="en"></div>
 
-1 – Shadow games
-[10 points]
-A rectangular light source, with sides b and c where $b > c$, is fixed to the ceiling of a room of height $L = 3.00\ \text{m}$. A square opaque screen of side $a = 10\ \text{cm}$, placed horizontally, is positioned below the lamp at a height h above the floor (see figure on the left). The sides of the source are parallel to those of the screen.
-The figure on the right schematically shows the shape and dimensions of the shadow cast by the screen on the floor of the room, consisting of a true shadow (umbra) surrounded by a penumbra region; for clarity, the boundaries between the various regions are drawn much sharper than they appear in reality.
-1. Determine the dimensions of the light source, b and c, and the screen height h.
-2. Specify the orientation of the lamp by clarifying whether its long side (b) is parallel to the x-axis or to the y-axis of the figure on the right.
+1 – Shadow Games [10 Points] A rectangular light source with sides b and c and $b > c$ is fixed to the ceiling of a room of height $L = 3.00\ \text{m}$. A square opaque screen with side $a = 10\ \text{cm}$, arranged horizontally, is placed below the lamp at a height h above the floor (see the figure on the left). The sides of the source are parallel to those of the screen. The figure on the right schematically shows the shape and dimensions of the shadow cast by the screen onto the floor of the room; the shadow consists of a true shadow surrounded by a penumbra region; for clarity, the boundaries between the various regions have been represented much more sharply than they appear in reality. 1. Determine the dimensions of the light source, b and c, and the height h of the screen. 2. Specify the orientation of the lamp, clarifying whether its long side (b) is parallel to the x-axis or the y-axis of the figure on the right.
 
 <!--fig:start-->
 ![[_attachments/2liv15T Def/2liv15T Def_p6_f4.png]]
@@ -93,16 +88,14 @@ Si consideri un sottile tratto d’acqua di larghezza $\Delta x$. In funzione de
 
 <div class="qlang-split" data-lang="en"></div>
 
-2 – Electric heater
-[10 points]
-An electric water heater consists of two coaxial metal cylinders of length L. The radius of the inner cylinder is r and s is the distance between the two cylinders, with $s \ll r$.
-The two cylinders are connected to a generator that supplies a low voltage $V_0$. The water flows between the two cylinders parallel to their axis with speed v and is heated by the electric current passing through it.
-1. Specify, giving reasons, whether the electric current flows: (a) parallel to the axis of the cylinders; (b) around the inner cylinder, describing circles perpendicular to the axis; (c) perpendicular to the axis of the cylinders, in the radial direction.
-Let $\delta$ denote the density of the water, $\rho$ its resistivity, and c its specific heat. Neglect the heat capacity of the two cylinders and the transfer of heat to the environment.
-Consider a thin section of water of width $\Delta x$. As a function of the given parameters, calculate:
-2. Its electrical resistance.
+2 – Electric Water Heater [10 Points] An electric water heater consists of two coaxial metal cylinders of length L. The radius of the inner cylinder is r, and s is the distance between the two cylinders, with $s \ll r$. The two cylinders are connected to a generator that supplies a low voltage $V_0$. The water flows between the two cylinders parallel to their axis at a velocity v and is heated by the electric current passing through it. 1. Specify, with justification, whether the electric current flows: (a) parallel to the axis of the cylinders; (b) around the inner cylinder, describing circles perpendicular to the axis; (c) perpendicular to the axis of the cylinders, in the radial direction. Let $\delta$ denote the density of the water, $\rho$ its resistivity, and c its specific heat capacity. Neglect the heat capacity of the two cylinders and the heat transfer to the surroundings. Consider a thin slice of water of width $\Delta x$. In terms of the given parameters, calculate: 2. Its electrical resistance.
 
-**Solution:** [[2liv15S Def|Soluzioni]]
+**Topic:** [[Circuits]], [[Electrostatics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Battery (object)|Battery]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1SIgoMrZg2kcRgBflx6z1lso1KtPs9do4/view)
+**Soluzione:** [[2liv15S Def|Soluzioni]]
 
 
 
@@ -170,13 +163,15 @@ verso l’alto.
 
 <div class="qlang-split" data-lang="en"></div>
 
-4. The temperature variation $\Delta T$ that it undergoes.
-3 – Trampoline
-[20 points]
-Valeria is a little girl jumping on the trampoline at the playground. She initially does a few simple vertical bounces, increasing the maximum height reached with each bounce.
-To study her motion, let us consider her center of mass (CoM) C. Let us fix a reference frame with the origin at the point where C is located at the instant of detachment from the trampoline and the y-axis vertical and oriented upward.
+4. The temperature change $\Delta T$ that it undergoes.
+3 – Trampoline [Points 20] Valeria is a little girl jumping on the trampoline at the playground. Initially, she makes a few simple vertical bounces, increasing the maximum height reached with each bounce. To study her motion, we consider her center of mass (CdM) C. We set up a reference frame with its origin at the point where C is located at the instant of detachment from the trampoline, and with the y-axis vertical and directed upward.
 
-**Solution:** [[2liv15S Def|Soluzioni]]
+**Topic:** [[Thermodynamics]], [[Circuits]]
+**Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Membrane (object)|Membrane]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1SIgoMrZg2kcRgBflx6z1lso1KtPs9do4/view)
+**Soluzione:** [[2liv15S Def|Soluzioni]]
 
 
 
@@ -209,17 +204,12 @@ capriola (salto mortale) in aria, ma si rende conto che se resta rigida ciò non
 
 <div class="qlang-split" data-lang="en"></div>
 
-1. Express the flight time $t_0$ (between one bounce and the other) and the speed $v_0$ at the time of detachment from the carpet
-The maximum height of the MQC is h. Calculate the numerical values of $t_0$
-and $v_0$ for $h = 2\ \text{m}$.
-In her jumps, Valeria stands upright vertically, holding her arms outstretched upwards. Very coarsenely,
-We can assimilate it to a rigid and uniform strip of length $\ell$ and mass m, as shown in Figure (a).
-At some point, when she thinks she has reached a sufficient maximum height, Valeria would like to make a
-Capriola (death leap) in the air, but he realizes that if he stays rigid that's not possible.
+1. Express the flight time $t_0$ (between one bounce and the next) and the velocity $v_0$ at the moment of detachment from the mat.
+Depending on the height h attained—that is, the change in elevation of the CdM—calculate the numerical values of $t_0$ and $v_0$ for $h = 2\ \text{m}$. During her jumps, Valeria remains upright vertically and keeps her arms stretched upward. Very roughly, we can treat her as a rigid, uniform rod of length $\ell$ and mass m, as shown in figure (a). At a certain point, when she judges that she has reached a sufficient maximum height, Valeria would like to perform a somersault in mid-air, but she realizes that if she remains rigid, this is not possible.
 
 <!--fig:start-->
 ![[_attachments/2liv15T Def/2liv15T Def_p7_f6.png]]
-*girl on rubber rug with corner *
+*little girl on a trampoline with a corner*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]]
@@ -254,12 +244,8 @@ d’inerzia I di un fattore 4. La sua velocità angolare diventa $\omega_1$.
 
 <div class="qlang-split" data-lang="en"></div>
 
-2. Why? Why?
-Valeria then makes sure to rotate (later we'll see how), right after a bounce, around an axis
-horizontal passing through its CdM, as shown in Figure (b). Let $\omega_0$ be its angular velocity.
-Valeria soon realizes, however, that she is spinning too slowly and will not be able to complete the capriola.
-Then it snaps, as shown in Figure (c) and thus manages to reduce its momentum
-The value of the input data is the value of the input data. Its angular velocity becomes $\omega_1$.
+2. Why?
+Valeria then arranges to rotate (we will see how later), immediately after a bounce, about a horizontal axis passing through her center of mass, as shown in figure (b). Let $\omega_0$ be her angular velocity. However, Valeria soon realizes that she is rotating too slowly and will not be able to complete the somersault. She then tucks in abruptly, as shown in figure (c), and in this way manages to reduce her moment of inertia I by a factor of 4. Her angular velocity becomes $\omega_1$.
 
 **Topic:** [[Rotational Dynamics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -332,16 +318,8 @@ suo centro vale $I = m\ell^2/12$.
 
 <div class="qlang-split" data-lang="en"></div>
 
-4. If the flight time is $t_0$, find the angular velocity $\omega_0$ according to the maximum height h and
-calculate the numerical value of $\omega_0$ for $h = 2\ \text{m}$.
-As we said above, to make the capriola Valeria makes sure to have an angular velocity already at the beginning
-of his jump. To get this, at the end of the previous jump you get on the carpet with a small angle $\alpha$
-And the vertical push that you get from the carpet is going to be a momentary impression.
-angular to the CdM, as shown in Figure (d).
-Suppose that the speed at which Valeria arrives on the carpet and leaves is in
-both cases $v_0$, and that before impact it is $\omega = 0$. Treat the carpet as an instantaneous. Remember that
-The moment of inertia I of a rigid and uniform axis relative to a perpendicular axis of the axis and passing through the axis
-its centre is $I = m\ell^2/12$.
+4. Recalling that the flight time is $t_0$, find the angular velocity $\omega_0$ as a function of the maximum height h and
+Calculate the numerical value of $\omega_0$ for $h = 2\ \text{m}$. As we said above, to perform the somersault, Valeria makes sure she has an angular velocity right at the beginning of her jump. To achieve this, at the end of the previous jump she lands on the mat at a small angle $\alpha$ relative to the vertical, because in this way the vertical force exerted on her by the mat imparts an angular momentum about the center of mass to her, as shown in figure (d). Suppose that the magnitude of the velocity with which Valeria lands on the mat and with which she leaves it again is $v_0$ in both cases, and that it is $\omega = 0$ before the impact. Treat the impact with the mat as instantaneous. Remember that the moment of inertia I of a rigid, uniform rod about an axis perpendicular to the rod and passing through its center is $I = m\ell^2/12$.
 
 **Topic:** [[Rotational Dynamics]], [[Conservation of Momentum]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Conservation Laws (metodo)|Conservation Laws]], [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]]
@@ -391,17 +369,15 @@ temperature $T_1 = 2000\ \text{K}$ e $T_2 = 1300\ \text{K}$.
 
 <div class="qlang-split" data-lang="en"></div>
 
-5. Derive $\alpha$ as a function of $\ell$ and h. Neglect the small inclination $\alpha$ that the girl has at the start and again consider a rotation of $360^\circ$; assuming that it is still $h = 2\ \text{m}$ and that it is $\ell = 1.80\ \text{m}$, calculate the numerical value of $\alpha$.
-4 – Thermal radiation
-[20 points]
-The term thermal radiation is used for those electromagnetic waves whose spectrum is continuous and depends above all on the temperature of the body that emits them, unlike what happens for other types of electromagnetic waves, such as radio waves or those of cell phones, which are characterized by discrete and well-defined frequencies, traceable to the characteristics of the devices that emit them.
-A useful quantity for characterizing the thermal radiation emitted by a body is the intensity of the radiation(∗). Let $\Delta E$ be the amount of energy emitted by a small portion of the body's surface of area $\Delta A$, in a small time interval $\Delta t$; the intensity I is the ratio $\Delta E/(\Delta A\, \Delta t)$. Its unit of measurement in the SI is therefore that of a power per unit area: $\text{W m}^{-2}$.
-To characterize in detail the phenomena of radiation emission, the most useful quantity is the spectral intensity, $I_s(\lambda)$, understood as the ratio between the intensity of the radiation contained in a small wavelength interval $\Delta\lambda$ (centered on a particular value of $\lambda$) and the width of the interval itself: $I_s = \Delta I/\Delta\lambda$;
-obviously, $I_s$ is a function of the wavelength.
-In general, the spectral intensity of the thermal radiation emitted by a body depends on the properties of the body, as well as on its temperature; however, in certain cases it has a trend close to that of a universal function, which is calculated theoretically on the basis of the body's temperature alone and is indeed independent of its properties: this function is called the black-body spectrum.
-ATTENTION: On a separate sheet, the graphs of the black-body spectral intensity at two different temperatures $T_1 = 2000\ \text{K}$ and $T_2 = 1300\ \text{K}$ are provided.
+5. Derive $\alpha$ as a function of $\ell$ and h. Ignore the small inclination $\alpha$ that the little girl has at the start, and
+Consider another rotation of $360^\circ$; assuming that it is still $h = 2\ \text{m}$ and that it is $\ell = 1.80\ \text{m}$, calculate the numerical value of $\alpha$. 4 – Thermal Radiation [20 Points] The term thermal radiation is used for those electromagnetic waves whose spectrum is continuous and depends mainly on the temperature of the body that emits them, unlike what happens with other types of electromagnetic waves, such as radio waves or those from mobile phones, which are characterized by discrete and well-defined frequencies attributable to the characteristics of the devices that emit them. A quantity useful for characterizing the thermal radiation emitted by a body is the radiation intensity(∗). Let $\Delta E$ be the amount of energy emitted by a small portion of the body's surface with area $\Delta A$ over a small time interval $\Delta t$; then the intensity I is the ratio $\Delta E/(\Delta A\, \Delta t)$. Its unit of measurement in the SI is therefore that of power per unit area: $\text{W m}^{-2}$. To characterize radiation emission phenomena in detail, the most useful quantity is the spectral intensity, $I_s(\lambda)$, understood as the ratio between the intensity of the radiation contained within a small wavelength interval $\Delta\lambda$ (centered on a particular value of $\lambda$) and the width of that interval itself: $I_s = \Delta I/\Delta\lambda$; obviously, $I_s$ is a function of wavelength. In general, the spectral intensity of the thermal radiation emitted by a body depends on the body's properties as well as on its temperature; however, in certain cases it follows a pattern close to that of a universal function, which is calculated theoretically on the basis of the body's temperature alone and is precisely independent of its properties: this function is called the blackbody spectrum. WARNING: On a separate sheet, graphs of the blackbody spectral intensity at two different temperatures, $T_1 = 2000\ \text{K}$ and $T_2 = 1300\ \text{K}$, are provided.
 
-**Solution:** [[2liv15S Def|Soluzioni]]
+**Topic:** [[Rotational Dynamics]], [[Conservation of Momentum]]
+**Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Conservation Laws (metodo)|Conservation Laws]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Rod (object)|Rod]]
+**Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1SIgoMrZg2kcRgBflx6z1lso1KtPs9do4/view)
+**Soluzione:** [[2liv15S Def|Soluzioni]]
 
 
 
@@ -437,20 +413,16 @@ appunto costante di Wien.
 
 <div class="qlang-split" data-lang="en"></div>
 
-1. Using these two graphs to determine the ratio of the spectral intensities of the radiation emitted,
-Wavelength of $4\ \mu\text{m}$, from two bodies at temperatures $T_1 = 2000\ \text{K}$ and $T_2 = 1300\ \text{K}$.
-An important law related to the black-body spectrum was derived in 1893 by Wilhelm Wien: he proved that,
-For a black body, the wavelength $\lambda_m$ to which the maximum spectral intensity corresponds is bound to the
-temperature T from the $\lambda_m = bT^n$ ratio, where n is an integer and b is a universal constant, called
-The same as the constant of Wien.
+1. Using these two graphs, determine the ratio between the spectral intensities of the emitted radiation, at the
+Wavelength of $4\ \mu\text{m}$, from two bodies at temperatures $T_1 = 2000\ \text{K}$ and $T_2 = 1300\ \text{K}$. An important law relating to the black-body spectrum was derived in 1893 by Wilhelm Wien: he showed that, for a black body, the wavelength $\lambda_m$ at which the spectral intensity reaches its maximum is related to the temperature T by the relation $\lambda_m = bT^n$, where n is an integer and b is a universal constant, precisely called Wien's constant.
 
 <!--fig:start-->
 ![[_attachments/2liv15T Def/2liv15T Def_p9_f7.png]]
-The black body spectrum T1=2000 K*
+*blackbody spectrum T1=2000 K*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2liv15T Def/2liv15T Def_p10_f8.png]]
-The black body spectrum T2=1300 K
+*blackbody spectrum T2=1300 K*
 <!--fig:end-->
 
 **Topic:** [[Thermodynamics]], [[Modern-Quantum Physics]]
@@ -485,12 +457,8 @@ universale, chiamata appunto costante di Stefan-Boltzmann.
 
 <div class="qlang-split" data-lang="en"></div>
 
-2. Determine the values of b and n using only the two charts provided.
-Another important law was derived, about the same time, from Joseph Stefan and, independently,
-By Ludwig Boltzmann: the law states that the intensity of radiation emitted by a black body, i.e. the intensity of the radiation emitted by a black body, is the
-The total radiation input of the various wavelengths is added to the total radiation input of the various wavelengths.
-d wave), is bound to temperature by the $I = \sigma T^m$ ratio, where m is an integer and $\sigma$ is a constant
-The first is the universal constant, called the Stefan-Boltzmann constant.
+2. Determine the values of b and n using only the two graphs provided.
+Another important law was derived, around roughly the same time, by Joseph Stefan and, independently, by Ludwig Boltzmann: the law states that the intensity of the radiation emitted by a black body—that is, the spectral intensity integrated over all wavelengths (by summing the radiation contributions from the various wavelengths)—is related to temperature by the relation $I = \sigma T^m$, where m is an integer and $\sigma$ is a universal constant, precisely known as the Stefan-Boltzmann constant.
 
 **Topic:** [[Thermodynamics]], [[Modern-Quantum Physics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]

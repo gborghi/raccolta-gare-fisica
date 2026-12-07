@@ -5,12 +5,10 @@ concept_id: topic_newtonian_mechanics
 tags:
   - graph/topic
 ---
-<img class="concept-icon" src="../static/concept-icons/newtonian-mechanics.svg" alt="" loading="lazy">
 
 
-
-*Topic* — **5967** problemi/quesiti.
+*Topic* — **5936** problemi/quesiti.
 
 ## Problemi e quesiti
 
-<div class="paged-list" data-src="cl/158.json" data-count="5936"></div>
+<div class="paged-list" data-src="cl/160.json" data-count="5905"></div>

@@ -5,8 +5,6 @@ concept_id: method_statistical_averaging
 tags:
   - graph/method
 ---
-<img class="concept-icon" src="../static/concept-icons/statistical-averaging-metodo.svg" alt="" loading="lazy">
-
 
 
 *Method* — **212** problemi/quesiti.

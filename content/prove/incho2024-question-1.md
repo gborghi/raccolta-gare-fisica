@@ -10,6 +10,13 @@ pdf: gare di altri paesi/India/chimica/INChO2024-Question-1.pdf
 cluster: Meccanica
 n_problemi: '5'
 tags:
+  - topic/thermodynamics
+  - topic/nuclear-e-particle-physics
+  - topic/conservation-of-energy
+  - topic/astrophysics
+  - topic/newtonian-mechanics
+  - topic/electrostatics
+  - topic/modern-quantum-physics
   - kg/prova
   - anno/2024
   - paese/India

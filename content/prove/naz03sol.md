@@ -73,71 +73,69 @@ $$T = 2\pi \sqrt{\frac{M_{tot}}{K}} \qquad \text{dove} \qquad K = \rho\, g\, A$$
 **Topic:** [[Fluid Mechanics]], [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Error Propagation (competenza)|Error Propagation]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1_dpHvz0NjAjh1NVN3VJ6EyO1HBh4zoxQ/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1_dpHvz0NjAjh1NVN3VJ6EyO1HBh4zoxQ/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**OLIMPIADI DI FISICA 2003 – TRACCIA PER LA CORREZIONE**
-**Experimental test: time available 31⁄2 h, evaluation of 200 points max**
-**GLACATION of a project immersed in water**
+**2003 PHYSICS OLYMPIAD – MARKING GUIDE** **Experimental Test: 3½ h available, maximum score 200 points** **FLOATING OF A TEST TUBE IMMERSED IN WATER**
 
-**Nota.** Ogni ragazzo dispone di una provetta, di vetro o di metallo, con una scala in mm fissata lateralmente per poter misurare la profondità di immersione. The density of tap water is not stated, but the children should know that it is very close to $1\ \mathrm{g/cm^3}$, even if it is not distilled water and if it is not $4\ ^\circ\mathrm{C}$. Based on this value they can find the mass of the probe and the mass of the spheres with good approximation (see below).
+**Note.** Each boy has a test tube—made of glass or metal—with a scale in mm fixed to the side so that the immersion depth can be measured. The density of tap water is not stated, but the boys should know that it is very close to $1\ \mathrm{g/cm^3}$, even though it is not distilled water and is not at $4\ ^\circ\mathrm{C}$. Based on this value, they can determine the mass of the test tube and the mass of the small spheres with a good approximation (see below).
 
-**(A1)** Il numero $n_o$ può essere determinato solo con una data incertezza, ad es. $n_o = (20 \pm 1)$ since the test is significantly vertical only for a number of high spheres and always the same inside it (hence the uncertainty on $n_o$). In fact, verticality is much better ensured the greater the number of spheres. When the $n < n_o$ probe is oblique, while floating motionless (if $n \ll n_o$ the probe touches the container walls) then to explain this new type of equilibrium a vector scheme based on Archimedes' thrust is applied in the center of mass of the volume of fluid displaced (called the thrust center) and directed upwards, and on the weight force of the probe, downwards, which two forces must be one on the vertical of the other when the probe is stationary. They are not required to consider forces when there are oscillations, in particular they are not required to talk about the metacenter (see A. Stay away from me, pg. 272, *Meccanica e Termodinamica*, Libreria Universitaria, Padova 1957).
+**(A1)** The number $n_o$ can be determined only with a given uncertainty, e.g. $n_o = (20 \pm 1)$, since the test tube assumes a substantially vertical position only when a large number of small spheres, always arranged in the same way, are inside it (hence the uncertainty regarding $n_o$). In fact, the greater the number of small spheres, the better verticality is ensured. When $n < n_o$ the test tube assumes an oblique position, even though it floats motionless (if $n \ll n_o$ the test tube touches the walls of the container), so to explain this new type of equilibrium one must draw a vector diagram based on Archimedes' buoyant force, applied at the center of mass of the displaced volume of liquid (called the center of buoyancy) and directed upward, and on the weight of the test tube, directed downward; these two forces must be one directly above the other along the vertical when the test tube is at rest. It is by no means required that they consider the forces when oscillations occur; in particular, they are not required to discuss the metacentre (see A. Rostagni, p. 272, *Meccanica e Termodinamica*, Libreria Universitaria, Padova 1957).
 
 
 
-**(A2)** La relazione sperimentale che si ottiene è sensibilmente lineare e può essere rappresentata con un'equazione del tipo $h = a + b\,n$. The structure of this relationship is in accordance with the theoretical equation obtained by considering the balance of the following forces: upward thrust due to Archimedes' force and test weight greater than the $n$ mass of steel spheres $m$. In the form:
+**(A2)** The experimental relationship obtained is substantially linear and can be represented by an equation of the form $h = a + b\,n$. The structure of this relationship is consistent with the theoretical equation obtained by considering the equilibrium of the following forces: the upward force due to Archimedes' force and the weight of the test tube plus the weight of the $n$ small steel balls of mass $m$. In formulas:
 
 $$\rho\, g\, h\, S = (M + n\,m)\, g$$
 
-This is what you get:
+From this, one obtains:
 
 $$h = \frac{M}{\rho S} + \frac{m}{\rho S}\, n$$
 
-This is the ratio used to express the numerical coefficients $a$ and $b$ of the above empirical ratio.
+This is the relation used to make explicit the numerical coefficients $a$ and $b$ of the empirical relation mentioned above.
 
-**(A3)** Dall'equazione della retta ricavata teoricamente si può calcolare la massa della provetta $M$, in quanto $\dfrac{M}{\rho S} = a$. The diameter $\varnothing$ of the test shall be measured very carefully to accurately assess the cross section area $S$, especially as it depends on $\varnothing^2$. Therefore, it is advisable to wrap the copper wire around the test several times and also take into account the diameter of the wire, otherwise an overvalued $\varnothing$ diameter would be found. The slope of the same line gives the mass $m$ of a single sphere, since $\dfrac{m}{\rho S} = b$. Of course, for the boys to get good results they must also take into account the pumped test. Since its shape is that of a spherical shell with a height of about 5-6 mm, they should assess the effective height of this shell, compared to the cylindrical shape initially assumed. More precisely, the boys will need to subtract 2-3 mm from each depth of immersion $h$, measured from the bottom of the pump. This correction can be found by the formula of the spherical coat or evaluated 'at face value'. Other causes of error:
+**(A3)** From the equation of the line obtained theoretically, the mass of the test tube $M$ can be calculated, since $\dfrac{M}{\rho S} = a$. The diameter $\varnothing$ of the test tube must be measured very carefully in order to accurately evaluate the cross-sectional area $S$, especially because this depends on $\varnothing^2$. Therefore, it is advisable to wind the copper wire around the test tube several times and also to take the diameter of the wire into account; otherwise, an overestimated diameter $\varnothing$ would be obtained. From the slope of the same line, the mass $m$ of a single small sphere is obtained, since $\dfrac{m}{\rho S} = b$. Obviously, for the students to obtain good results, they must also have taken the bulging of the test tube into account. Since its shape is that of a spherical cap with a height of about 5–6 mm, they must determine what the effective height of this cap is relative to the cylindrical shape assumed initially. More precisely, the students will need to subtract 2–3 mm from each value of the immersion depth $h$, measured from the bottom of the bulge. This correction can be found using the formula for a spherical cap or estimated "by eye". Other sources of error:
 
-- Menisco due to the surface tension: it contributes to a difficult reading of the size $h$ (accidental error, etc.); it also pulls the test down (system error, etc.)
-- slightly oblique floating, due to the random distribution of spheres, which distorts the reading of $h$ on the scale (e.g.
-- Density of water not exactly $1\ \mathrm{g/cm^3}$, as it depends somewhat on both its salinity and its temperature ($0{,}998\ \mathrm{g/cm^3}$ instead of 1, between $20\ ^\circ\mathrm{C}$ and $4\ ^\circ\mathrm{C}$) (e.g.)
-- The actual mass of the test tube is slightly higher because the paper scale absorbs water.
+- Meniscus due to surface tension: it contributes to difficult reading of the quantity $h$ (accidental error, e.g.); moreover, it pulls the test tube downward (systematic error, e.g.)
+- Slightly oblique floating, due to the random distribution of the small balls, which distorts the reading of $h$ on the scale (e.s.)
+- The density of water is not exactly $1\ \mathrm{g/cm^3}$, since it depends somewhat on both its salt content and its temperature ($0{,}998\ \mathrm{g/cm^3}$ instead of 1, between $20\ ^\circ\mathrm{C}$ and $4\ ^\circ\mathrm{C}$) (e.g.)
+- The actual mass of the test tube is slightly greater because the paper scale absorbs water.
 
-**(B1)** $\vec{F} = -\rho\, g\, S\, \vec{x}$ ($\vec{F}$ e $\vec{x}$ grandezze vettoriali)
+**(B1)** $\vec{F} = -\rho\, g\, S\, \vec{x}$ ($\vec{F}$ and $\vec{x}$ are vector quantities)
 
 **(B2)** $x(t) = x_o \cos \omega t$
 
-**(C1)** Il moto è armonico smorzato, anziché semplicemente armonico, per la presenza dell'attrito viscoso contro l'acqua. However, the 'period' changes little, in comparison to the situation without friction, more precisely increases by a little, but remains constant, from one oscillation to another, if the coefficient of friction is constant. In fact, within the experimental uncertainties, it can be verified that isochronism exists, as the amplitude of the oscillations varies, since the times for $2, 4, 6, 8\dots$ oscillations are directly proportional to the number of oscillations, for a given mass of the system, within the measurement uncertainties. The time graph $t$ according to the number of oscillations is therefore directly proportional.
+**(C1)** The motion is damped harmonic motion rather than simply harmonic motion, due to the presence of viscous friction against the water. However, the "period" changes only slightly compared with the situation without friction—more precisely, it increases a little—but it remains constant from one oscillation to the next if the damping coefficient is constant. Indeed, within experimental uncertainties, one can verify that isochronism holds as the oscillation amplitude varies, since the times for $2, 4, 6, 8\dots$ oscillations are directly proportional to the number of oscillations, for a given system mass, within measurement uncertainties. The graph of the time $t$ as a function of the number of oscillations is therefore one of direct proportionality.
 
-**(C2)** I valori sperimentali del "periodo" (con la loro incertezza!) risultano uguali ai valori ottenibili dalla relazione teorica del periodo di una uguale massa sottoposta a una forza di tipo elastico di richiamo, quale è quella scritta alla domanda (B1):
+**(C2)** The experimental values of "period" (along with their uncertainty!) turn out to be equal to the values obtainable from the theoretical relation for the period of an equal mass subjected to a restoring elastic force, such as the one written in question (B1):
 
 $$T = 2\pi \sqrt{\frac{M_{tot}}{K}} \qquad \text{dove} \qquad K = \rho\, g\, A$$
 
-It is a delicate measurement, requiring readiness for reflections, especially for measuring the time corresponding to 2 oscillations. In addition to accidental errors related to the timer, there is the systematic error related to the fact that theoretically it can be shown that the "period" is slightly higher than the period that would characterize the harmonic motion, i.e. without dampening. In addition, if the container is small, the water level rises when the probe sinks, and vice versa when the probe rises.
+It is a delicate measurement that requires quick reflexes, especially when measuring the time corresponding to 2 oscillations. In addition to accidental errors related to the stopwatch, there is a systematic error stemming from the fact that, in theory, it can be shown that the "period" is slightly greater than the period that would characterize simple harmonic motion—that is, motion without damping. Moreover, if the dimensions of the container are small, when the test tube sinks, the water level rises; conversely, when the test tube rises, the water level falls.
 
 
 <!--fig:start-->
-**p.1**  Tilted handle: S-push and P-weight
+**p.1** — Inclined test tube: force S and weight P
 ![[_attachments/naz03sol/naz03sol_p1_f1.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.1** — Grafico profondita immersione vs numero sferette
+**p.1** — Graph: immersion depth vs. number of small balls
 ![[_attachments/naz03sol/naz03sol_p1_f2.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.2** — Periodo oscillazione teorico e sperimentale
+**p.2** — Theoretical and experimental oscillation period
 ![[_attachments/naz03sol/naz03sol_p2_f3.png]]
 <!--fig:end-->
 
 **Topic:** [[Fluid Mechanics]], [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Error Propagation (competenza)|Error Propagation]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1_dpHvz0NjAjh1NVN3VJ6EyO1HBh4zoxQ/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1_dpHvz0NjAjh1NVN3VJ6EyO1HBh4zoxQ/view)

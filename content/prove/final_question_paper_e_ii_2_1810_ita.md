@@ -40,20 +40,25 @@ Muovi il sensore di luce lungo il binario scegliendo degli opportuni intervalli.
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Section C – Measurement of the angle $\alpha$ between the laser beam and the water surface**
+Part C – Measurement of the angle $\alpha$ between the laser beam and the water surface
 
 **Task C1**
 
-Move the light sensor along the rail, selecting appropriate intervals. Record the displacement along $X$ of the light sensor and the corresponding displacement $Y$ of the laser spot. Enter these data into Table C1. (Choose the appropriate range on the light intensity meter.)
+Move the light sensor along the track by selecting appropriate intervals. Record the displacement of the light sensor along $X$ and the corresponding displacement $Y$ of the laser spot. Enter these data in Table C1. (Select the appropriate range on the light intensity meter.)
 
 *(1.0 points)*
 
 <!--fig:start-->
 ![[_attachments/FINAL_Question_Paper_E_II_2_1810_ITA/FINAL_Question_Paper_E_II_2_1810_ITA_p4_f1.png]]
-*Diagram of laser angle measurement*
+*Laser surface angle measurement diagram*
 <!--fig:end-->
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1pg4sO_OpQ-BFblJ01aGG9F4PLkC_hCYx/view)
+**Topic:** [[Wave Optics]], [[Oscillations & Waves]]
+**Metodi:** [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1Ub_cydQpGmL2Nd7dMI0tfOl_LSlNmzlp/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1pg4sO_OpQ-BFblJ01aGG9F4PLkC_hCYx/view)
 
 
 
@@ -81,15 +86,20 @@ Traccia un opportuno grafico (nominalo Grafico C1) e dalla sua pendenza ricava l
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Section C – Measurement of the angle $\alpha$ between the laser beam and the water surface**
+Part C – Measurement of the angle $\alpha$ between the laser beam and the water surface
 
 **Task C2**
 
-Draw a suitable graph (label it Graph C1) and determine the angle $\alpha$ in degrees from its slope.
+Draw an appropriate graph (name it Graph C1) and, from its slope, determine the angle $\alpha$ in degrees.
 
 *(0.6 points)*
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1pg4sO_OpQ-BFblJ01aGG9F4PLkC_hCYx/view)
+**Topic:** [[Wave Optics]], [[Oscillations & Waves]]
+**Metodi:** [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1Ub_cydQpGmL2Nd7dMI0tfOl_LSlNmzlp/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1pg4sO_OpQ-BFblJ01aGG9F4PLkC_hCYx/view)
 
 
 
@@ -127,22 +137,22 @@ Misura la lunghezza $l_1$ tra l'apertura del sensore di luce e il bordo esterno 
 **Topic:** [[Wave Optics]], [[Oscillations & Waves]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]]
 **Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1Ub_cydQpGmL2Nd7dMI0tfOl_LSlNmzlp/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1pg4sO_OpQ-BFblJ01aGG9F4PLkC_hCYx/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Section D – Determination of the surface tension $\sigma$ of the provided water sample**
+**Part D – Determination of the surface tension $\sigma$ of the supplied water sample**
 
-From diffraction theory, the following expression can be derived:
+From the theory of diffraction, the expression can be derived.
 
 $$\sin\theta = \frac{\lambda_L}{\lambda_w} = \frac{\lambda_L}{2\pi} k \quad (1)$$
 
-where $k = 2\pi / \lambda_w$ is the wavenumber of surface waves, and $\lambda_w$ and $\lambda_L$ are respectively the wavelengths of the surface waves and of the laser. The angle $\theta$ is the angular distance between the central maximum and the first-order maximum.
+where $k = 2\pi / \lambda_w$ is the wavenumber of the surface tension waves, and $\lambda_w$ and $\lambda_L$ are respectively the wavelengths of the surface tension waves and of the laser. The angle $\theta$ is the angular distance between the central maximum and the first-order maximum.
 
-The vibration frequency $f$ of the waves is related to the wavenumber $k$ by the expression:
+The vibration frequency $f$ of the waves is related to the wave number $k$ by the expression
 
 $$f = q \sqrt{\frac{\sigma}{\rho}} \frac{k^{3/2}}{2\pi} \quad (2)$$
 
@@ -150,16 +160,21 @@ where $\sigma$ is the surface tension, $\rho$ is the density of water, and $q$ i
 
 **Task D1**
 
-Measure the length $l_1$ between the light sensor aperture and the outer edge of the water container. You will observe a segment where the laser strikes the water surface. The center of this segment is the point of incidence of the laser. Measure $l_2$, the distance from this point to the edge. Derive $L$ and record it on your answer sheet.
+Measure the length $l_1$ between the light sensor aperture and the outer edge of the tray containing water. You will observe a segment where the laser strikes the water surface. The center of this segment is the laser's point of incidence. Measure $l_2$, the distance from this point to the edge. Derive $L$ and record it on your answer sheet.
 
 *(0.3 points)*
 
 <!--fig:start-->
 ![[_attachments/FINAL_Question_Paper_E_II_2_1810_ITA/FINAL_Question_Paper_E_II_2_1810_ITA_p5_f2.png]]
-*Diagram of the surface wave diffraction apparatus*
+*Schematic of the surface wave diffraction apparatus*
 <!--fig:end-->
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1pg4sO_OpQ-BFblJ01aGG9F4PLkC_hCYx/view)
+**Topic:** [[Wave Optics]], [[Oscillations & Waves]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]]
+**Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1Ub_cydQpGmL2Nd7dMI0tfOl_LSlNmzlp/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1pg4sO_OpQ-BFblJ01aGG9F4PLkC_hCYx/view)
 
 
 
@@ -186,18 +201,18 @@ $$f = q \sqrt{\frac{\sigma}{\rho}} \frac{k^{3/2}}{2\pi} \quad (2)$$
 **Topic:** [[Wave Optics]], [[Oscillations & Waves]]
 **Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1Ub_cydQpGmL2Nd7dMI0tfOl_LSlNmzlp/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1pg4sO_OpQ-BFblJ01aGG9F4PLkC_hCYx/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Section D – Determination of the surface tension $\sigma$ of the provided water sample**
+**Part D – Determination of the surface tension $\sigma$ of the supplied water sample**
 
 **Task D2**
 
-Measure the distance between the maximum of the second-order fringe located above and that located below the central maximum. From this, calculate $x_1$. Record your data in Table D1. Repeat the procedure by increasing the frequency, choosing appropriate intervals.
+Measure the distance between the second-order maximum above and the one below the central maximum. From this, calculate $x_1$. Enter your data in Table D1. Repeat the procedure while increasing the frequency and selecting appropriate intervals.
 
 The reference equations are:
 
@@ -207,7 +222,12 @@ $$f = q \sqrt{\frac{\sigma}{\rho}} \frac{k^{3/2}}{2\pi} \quad (2)$$
 
 *(2.8 points)*
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1pg4sO_OpQ-BFblJ01aGG9F4PLkC_hCYx/view)
+**Topic:** [[Wave Optics]], [[Oscillations & Waves]]
+**Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1Ub_cydQpGmL2Nd7dMI0tfOl_LSlNmzlp/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1pg4sO_OpQ-BFblJ01aGG9F4PLkC_hCYx/view)
 
 
 
@@ -239,11 +259,11 @@ $$f = q \sqrt{\frac{\sigma}{\rho}} \frac{k^{3/2}}{2\pi} \quad (2)$$
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Section D – Determination of the surface tension $\sigma$ of the provided water sample**
+**Part D – Determination of the surface tension $\sigma$ of the supplied water sample**
 
 **Task D3**
 
-Identify appropriate variables to construct a suitable graph whose slope provides the value of $q$. Record the values of these variables in Table D2. Plot the graph to determine $q$ (label it Graph D1). Write equation (2) using an appropriate integer value for $q$.
+Identify appropriate variables to construct a suitable graph whose slope gives the value of $q$. Record the values of these variables in Table D2. Plot the graph to find $q$ (label it Graph D1). Write equation (2) using an appropriate integer value for $q$.
 
 Reference equation:
 
@@ -251,7 +271,12 @@ $$f = q \sqrt{\frac{\sigma}{\rho}} \frac{k^{3/2}}{2\pi} \quad (2)$$
 
 *(0.9 points)*
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1pg4sO_OpQ-BFblJ01aGG9F4PLkC_hCYx/view)
+**Topic:** [[Wave Optics]], [[Oscillations & Waves]]
+**Metodi:** [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1Ub_cydQpGmL2Nd7dMI0tfOl_LSlNmzlp/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1pg4sO_OpQ-BFblJ01aGG9F4PLkC_hCYx/view)
 
 
 
@@ -283,11 +308,11 @@ $$f = q \sqrt{\frac{\sigma}{\rho}} \frac{k^{3/2}}{2\pi} \quad (2)$$
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Section D – Determination of the surface tension $\sigma$ of the provided water sample**
+**Part D – Determination of the surface tension $\sigma$ of the supplied water sample**
 
 **Task D4**
 
-Considering equation (2), identify suitable variables to construct an appropriate graph whose slope provides the value of $\sigma$. Record the values of the variables in Table D3. Plot the graph to determine $\sigma$ (label it Graph D2). ($\rho = 1000\ \mathrm{kg \cdot m^{-3}}$)
+Considering equation (2), identify appropriate variables to construct a suitable graph whose slope yields the value of $\sigma$. Record the values of the variables in Table D3. Plot the graph to find $\sigma$ (label it Graph D2). ($\rho = 1000\ \mathrm{kg \cdot m^{-3}}$).
 
 Reference equation:
 
@@ -295,7 +320,12 @@ $$f = q \sqrt{\frac{\sigma}{\rho}} \frac{k^{3/2}}{2\pi} \quad (2)$$
 
 *(1.2 points)*
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1pg4sO_OpQ-BFblJ01aGG9F4PLkC_hCYx/view)
+**Topic:** [[Wave Optics]], [[Oscillations & Waves]]
+**Metodi:** [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1Ub_cydQpGmL2Nd7dMI0tfOl_LSlNmzlp/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1pg4sO_OpQ-BFblJ01aGG9F4PLkC_hCYx/view)
 
 
 
@@ -339,15 +369,15 @@ Riporta nella Tabella E1 i dati registrati in ogni intervallo (posizione del vib
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Section E – Determination of the attenuation constant $\beta$ and the viscosity $\eta$ of the liquid**
+Part E – Determination of the attenuation constant $\beta$ and the viscosity $\eta$ of the liquid
 
-Surface tension waves are damped due to the viscosity of water. The wave amplitude, $h$, decreases exponentially with increasing distance, $s$, measured from the vibrator:
+Surface tension waves are damped due to the viscosity of water. The wave amplitude, $h$, decreases exponentially as the distance, $s$, measured from the vibrator, increases:
 
 $$h = h_0 \, e^{-\beta s} \quad (3)$$
 
 where $h_0$ is the wave amplitude at the position of the vibrator and $\beta$ is the attenuation constant.
 
-Experimentally, the amplitude $h$ is related to the electric voltage $V_{\mathrm{rms}}$ applied to the vibrator by the expression:
+Experimentally, the amplitude $h$ is related to the electrical voltage $V_{\mathrm{rms}}$ applied to the vibrator by the expression:
 
 $$h \propto \sin(V_{\mathrm{rms}}) \quad (4)$$
 
@@ -359,11 +389,16 @@ where $\eta$ is the viscosity of the liquid.
 
 **Task E1**
 
-Record in Table E1 the data collected at each interval (position of the vibrator and corresponding value of $V_{\mathrm{rms}}$ to keep the luminous intensity meter reading constant).
+Enter in Table E1 the data recorded in each interval (the position of the vibrator and the corresponding value of $V_{\mathrm{rms}}$, so as to keep the reading of the luminous intensity meter constant).
 
 *(1.9 points)*
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1pg4sO_OpQ-BFblJ01aGG9F4PLkC_hCYx/view)
+**Topic:** [[Oscillations & Waves]], [[Fluid Mechanics]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1Ub_cydQpGmL2Nd7dMI0tfOl_LSlNmzlp/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1pg4sO_OpQ-BFblJ01aGG9F4PLkC_hCYx/view)
 
 
 
@@ -395,19 +430,24 @@ $$h = h_0 \, e^{-\beta s} \quad (3)$$
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Section E – Determination of the damping constant $\beta$ and viscosity $\eta$ of the liquid**
+Part E – Determination of the attenuation constant $\beta$ and the viscosity $\eta$ of the liquid
 
 **Task E2**
 
-Draw a suitable graph (label it Graph E1) and determine the damping constant $\beta$ from its slope.
+Draw a suitable graph (label it Graph E1) and, from its slope, determine the attenuation constant $\beta$.
 
 Reference equation:
 
 $$h = h_0 \, e^{-\beta s} \quad (3)$$
 
-*(1.0 point)*
+*(1.0 points)*
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1pg4sO_OpQ-BFblJ01aGG9F4PLkC_hCYx/view)
+**Topic:** [[Oscillations & Waves]], [[Fluid Mechanics]]
+**Metodi:** [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1Ub_cydQpGmL2Nd7dMI0tfOl_LSlNmzlp/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1pg4sO_OpQ-BFblJ01aGG9F4PLkC_hCYx/view)
 
 
 
@@ -439,11 +479,11 @@ $$\beta = \sqrt{\frac{2\eta k^2}{\rho \omega}} \quad (5)$$
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Section E – Determination of the attenuation constant $\beta$ and viscosity $\eta$ of the liquid**
+Part E – Determination of the attenuation constant $\beta$ and the viscosity $\eta$ of the liquid
 
 **Task E3**
 
-Calculate the viscosity $\eta$ of the provided water sample.
+Calculate the viscosity $\eta$ of the supplied water sample.
 
 Reference equation:
 
@@ -451,4 +491,9 @@ $$\beta = \sqrt{\frac{2\eta k^2}{\rho \omega}} \quad (5)$$
 
 *(0.3 points)*
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1pg4sO_OpQ-BFblJ01aGG9F4PLkC_hCYx/view)
+**Topic:** [[Oscillations & Waves]], [[Fluid Mechanics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1Ub_cydQpGmL2Nd7dMI0tfOl_LSlNmzlp/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1pg4sO_OpQ-BFblJ01aGG9F4PLkC_hCYx/view)

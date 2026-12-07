@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Nordic-Baltic 2014 · Testo — Quesito 1" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,object/battery,object/inductor,object/capacitor,object/resistor,object/switch"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Nordic-Baltic 2014 · Testo — Quesito 1" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,object/battery,object/inductor,object/capacitor,object/resistor,object/switch,topic/circuits,topic/electromagnetic-induction,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -68,54 +68,19 @@ variations on the resistor.
 
 <div class="qlang-split" data-lang="it"></div>
 
-1. Convertitore DC-DC (8 punti) In ordine
-per ottenere un'alimentazione ad alta tensione utilizzando una batteria,
-si utilizza il circuito seguente.
-Un interruttore elettromagnetico K1 collega una batteria di forza elettromotrice $\mathcal{E}$ a un induttore
-di induttanza L: è chiuso se non c'è corrente nell'induttore (una molla lo mantiene chiuso),
-ma se la corrente dell'induttore raggiunge un livello critico
-valore $I_0$, campo magnetico creato dall'induttore lo spinge ad aperto. A causa dell'inerzia, una volta che il
-la chiave è aperta, ci vuole un certo tempo $\tau_K$ per chiudere
-Anche se la corrente scende a zero.
-Per il diodo D si può presumere che
-la sua corrente è zero per qualsiasi tensione inversa
-($V_D < 0$), e anche per qualsiasi tensione anteriore
-smaller than the opening voltage $V_0$ (i.e. per
-$0 < V_D < V_0$). Per qualsiasi corrente in avanti non zero, la tensione di diodo $V_D$ rimane uguale a
-$V_0$.
-Potete esprimere le vostre risposte in termini
-di $L$, $\mathcal{E}$, $I_0$, $V_0$ e della capacità C (vedere
-(Figura 1).
-i) (1 punto) In primo luogo, lasciate aperta la chiave K2. If
-la corrente iniziale dell'induttore è zero, quanto tempo
-tempo $\tau_L$ ci vorrà aprire la chiave K1?
-(ii) (1 punto)
-Presupponendo (quindi e in che cosa
-Se si segue) che $L/R \ll \tau_K \ll \tau_L$, disegna la corrente dell'induttore come funzione del tempo t (per
-$0 \leq t < 3\tau_L$).
-iii) (1 punto) Qual è la tensione massima
-$V_\text{max}$ sulla resistenza R?
-iv) (2 punti)
-Se $V_\text{max} \gg V_0$,
-Qual è la media di dissipazione di potenza sul
-- Diodo?
-V) (2 punti) Ora, lasciate chiudere la chiave K2,
-e supponiamo in modo semplificato che $V_0 = 0$;
-anche $RC \gg \tau_L$ e $\tau_K > \pi\sqrt{LC}$. Supponiamo che
-Il circuito è stato funzionato per molto tempo
-- Il tempo. Trova la tensione media della resistenza.
-vi) (1 punto) Trova l'ampiezza della tensione
-variazioni della resistenza.
+1. CONVERTITORE DC-DC (8 punti) Al fine
+Per ottenere un'alimentazione ad alta tensione utilizzando una batteria, si impiega il seguente circuito. Un interruttore elettromagnetico K1 collega una batteria a forza elettromotrice $\mathcal{E}$ a un induttore di induttanza L: l'interruttore è chiuso se nell'induttore non circola corrente (una molla lo mantiene chiuso), ma se la corrente nell'induttore raggiunge un valore critico $I_0$, il campo magnetico generato dall'induttore lo apre. A causa dell'inerzia, una volta che l'interruttore è aperto, occorre un certo tempo $\tau_K$ perché si chiuda di nuovo, anche se la corrente scende a zero. Per il diodo D si può supporre che la sua corrente sia nulla per qualsiasi tensione inversa ($V_D < 0$), e anche per qualsiasi tensione diretta inferiore alla tensione di apertura $V_0$ (cioè per $0 < V_D < V_0$). Per qualsiasi corrente diretta diversa da zero, la tensione ai capi del diodo $V_D$ rimane uguale a $V_0$. Si possono esprimere le risposte in termini di $L$, $\mathcal{E}$, $I_0$, $V_0$ e della capacità C (vedi figura). i) (1 punto) Inizialmente, si supponga che l'interruttore K2 sia aperto. Se la corrente iniziale nell'induttore è nulla, quanto tempo $\tau_L$ occorrerà perché l'interruttore K1 si apra? ii) (1 punto) Supponendo (qui e in seguito) che $L/R \ll \tau_K \ll \tau_L$, si tracci la corrente nell'induttore in funzione del tempo t (per $0 \leq t < 3\tau_L$). iii) (1 punto) Qual è la tensione massima $V_\text{max}$ ai capi della resistenza R? iv) (2 punti) Supponendo che $V_\text{max} \gg V_0$, qual è la potenza dissipata in media sul diodo? v) (2 punti) Ora si supponga che l'interruttore K2 sia chiuso e si assuma, per semplicità, che $V_0 = 0$; inoltre, $RC \gg \tau_L$ e $\tau_K > \pi\sqrt{LC}$. Si supponga che il circuito sia stato utilizzato per un tempo molto lungo. Si determini la tensione media ai capi della resistenza. vi) (1 punto) Si determini l'ampiezza delle variazioni di tensione ai capi della resistenza.
 
 **Topic:** [[Circuits]], [[Electromagnetic Induction]], [[Electromagnetism]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Differential Equations (metodo)|Differential Equations]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Battery (object)|Battery]], [[Inductor (object)|Inductor]], [[Capacitor (object)|Capacitor]], [[Resistor (object)|Resistor]], [[Switch (object)|Switch]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1aBmExrEbP5NtEplxvuJBPkQ2tHJOMd-s/view)
+**Risposta:** **i) τ_L = LI₀/ℰ · ii) corrente a dente di sega periodica (cresce linearmente fino a I₀ in τ_L, poi crolla quasi istantaneamente a zero) · iii) V_max = RI₀ · iv) P = V₀I₀L/(Rτ_L) = V₀ℰ/R · v) V_av = I₀√(LR/(2τ_L)) = √(ℰI₀R/2) · vi) U₀ = τ_L V_av/(2RC) = (I₀L/(2C))√(I₀/(2ℰR))**
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Nordic-Baltic 2014 · Testo — Quesito 2" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,object/satellite,object/star,object/planet"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Nordic-Baltic 2014 · Testo — Quesito 2" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,object/satellite,object/star,object/planet,topic/gravitation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -169,53 +134,19 @@ than the Earth's radius?
 
 <div class="qlang-split" data-lang="it"></div>
 
-2. PROJECT DE DASTE (8 punti) Nel 2114,
-Il Parlamento europeo ha deciso che tutti i rifiuti radioattivi devono essere inviati al Sole, quindi
-per evitare la contaminazione della Terra e dello spazio orbitale. In quanto segue, si può usare il
-dati numerici seguenti: durata di uno
-anno $T = 365.25\ \text{days}$, velocità orbitale sulla Terra
-$v_0 = 29.8\ \text{km/s}$, diametro angolare del Sole come
-vista dalla Terra $\alpha = 0.5^\circ$, raggio di
-Terra $R = 6400\ \text{km}$, accelerazione di caduta libera a
-la superficie terrestre $g = 9.81\ \text{m/s}^2$.
-Secondo il progetto, i rifiuti vengono inviati
-per il sole utilizzando navi spaziali balistiche: il motore opera solo per un breve periodo di
-tempo durante il quale il trasferimento dei
-La nave spaziale rimane molto più breve della
-il raggio della Terra. Nel quadro di riferimento terrestre, la nave spaziale ottiene una velocità opposta alla velocità orbitale della Terra nel Sole
-quadro di riferimento. E poi la nave si muove.
-lungo una traiettoria balistica fino a quando non colpisce il
-Il sole. La traiettoria è tale da ridurre al minimo
-il consumo di carburante.
-i) (1 punto) Segnare la traiettoria della nave spaziale.
-Come prima approssimazione, i calcoli possono essere
-essere effettuata trascurando la dimensione angolare di
-Il sole (cioè con $\alpha \approx 0^\circ$); puoi usare
-Questo approccio per le due domande seguenti.
-(ii) (1,5 punti) Quanto tempo ci vorrà per il
-la nave spaziale per viaggiare dalla Terra al
-Il sole?
-iii) (1,5 punti)
-Qual è la velocità della
-nave spaziale nel quadro di riferimento terrestre
-quando la distanza dalla Terra è molto
-più grande del raggio terrestre, ma ancora molto
-più breve della distanza al Sole?
-(iv) (2,5 punti) Risposta alla domanda precedente
-senza effettuare l'approssimazione $\alpha \approx 0^\circ$.
-v) (1,5 punti) Qual è la velocità della nave spaziale nel quadro di riferimento terrestre quando
-La distanza dalla Terra è molto più piccola.
-che il raggio della Terra?
+2. PROGETTO RIFIUTI (8 punti) Nel 2114,
+Il Parlamento europeo ha deciso che tutti i rifiuti radioattivi devono essere inviati al Sole, così da evitare la contaminazione della Terra e dello spazio orbitale. Nel seguito, si possono utilizzare i seguenti dati numerici: durata di un anno $T = 365.25\ \text{days}$, velocità orbitale sulla Terra $v_0 = 29.8\ \text{km/s}$, diametro angolare del Sole visto dalla Terra $\alpha = 0.5^\circ$, raggio della Terra $R = 6400\ \text{km}$, accelerazione di caduta libera alla superficie della Terra $g = 9.81\ \text{m/s}^2$. Secondo il progetto, i rifiuti vengono inviati al Sole usando navicelle spaziali balistiche: il motore funziona solo per un breve intervallo di tempo durante il quale lo spostamento della navicella rimane molto inferiore al raggio della Terra. Nel sistema di riferimento terrestre, la navicella acquisisce una velocità opposta alla velocità orbitale della Terra nel sistema di riferimento solare. Inoltre, la navicella si muove lungo una traiettoria balistica finché non impatta sul Sole. La traiettoria è tale da minimizzare il consumo di carburante. i) (1 punto) Disegna uno schizzo della traiettoria della navicella spaziale. Come prima approssimazione, i calcoli si possono effettuare trascurando la dimensione angolare del Sole (ossia ponendo $\alpha \approx 0^\circ$); si può usare questo approccio per le due domande successive. ii) (1,5 punti) Quanto tempo ci vorrà perché la navicella spaziale viaggi dalla Terra al Sole? iii) (1,5 punti) Qual è la velocità della navicella spaziale nel sistema di riferimento terrestre quando la distanza dalla Terra è molto maggiore del raggio della Terra, ma comunque molto inferiore alla distanza dal Sole? iv) (2,5 punti) Rispondi alla domanda precedente senza fare l'approssimazione $\alpha \approx 0^\circ$. v) (1,5 punti) Qual è la velocità della navicella spaziale nel sistema di riferimento terrestre quando la distanza dalla Terra è molto minore del raggio della Terra?
 
 **Topic:** [[Gravitation]], [[Newtonian Mechanics]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Kepler's Laws (metodo)|Kepler's Laws]], [[Conservation of Energy (metodo)|Conservation of Energy]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Satellite (object)|Satellite]], [[Star (object)|Star]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1aBmExrEbP5NtEplxvuJBPkQ2tHJOMd-s/view)
+**Risposta:** **i) un'ellisse molto allungata con il perielio sulla superficie del Sole · ii) t = 2^(−5/2) T ≈ 64.6 giorni · iii) v ≈ v₀ = 29.8 km/s · iv) v_S = v₀√(2r_S/(R_E + r_S)) ≈ v₀√α ≈ 2.8 km/s nel sistema del Sole, quindi v_E = v₀ − v_S ≈ 27.0 km/s · v) u = √(v_E² + 2gR) ≈ 29.2 km/s**
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Nordic-Baltic 2014 · Testo — Quesito 3" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,object/magnet,object/pendulum"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Nordic-Baltic 2014 · Testo — Quesito 3" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,object/magnet,object/pendulum,topic/magnetism,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -243,27 +174,19 @@ find the value of the exponent n.
 
 <div class="qlang-split" data-lang="it"></div>
 
-3. Magnetti (6 punti) Per esplorare la forza
-tra due piccoli magneti, i seguenti:
-l'esperimento viene eseguito. Uno dei magneti è appeso a un filo di lunghezza
-$l = 1\ \text{m}$. Un altro magnete si avvicina lentamente
-mantenendo gli assi dei magneti sempre sulla stessa linea orizzontale.
-Al
-momento in cui la distanza tra i magneti è $d_1 = 4\ \text{cm}$ e il magnete appeso ha
-Se si spostano $x_1 = 1\ \text{cm}$ dalla posizione iniziale, si perde l'equilibrio e i magneti si riuniscono. By
-che la forza di attrazione
-tra i magneti $F_m$ dipende dalla distanza d secondo la relazione $F_m \propto d^{-n}$,
-trovare il valore dell'esponente n.
+3. MAGNETI (6 punti) Per esplorare la forza
+Tra due piccoli magneti, si esegue il seguente esperimento. Uno dei magneti viene sospeso a un filo di lunghezza $l = 1\ \text{m}$. L'altro magnete viene avvicinato lentamente, mantenendo sempre gli assi dei magneti sulla stessa linea orizzontale. Nel momento in cui la distanza tra i magneti è $d_1 = 4\ \text{cm}$ e il magnete sospeso si è spostato di $x_1 = 1\ \text{cm}$ rispetto alla posizione iniziale, l'equilibrio si perde e i magneti si attraggono. Supponendo che la forza di attrazione tra i magneti $F_m$ dipenda dalla distanza d secondo la relazione $F_m \propto d^{-n}$, si determini il valore dell'esponente n.
 
 **Topic:** [[Magnetism]], [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Magnet (object)|Magnet]], [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1aBmExrEbP5NtEplxvuJBPkQ2tHJOMd-s/view)
+**Risposta:** **4**
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Nordic-Baltic 2014 · Testo — Quesito 4" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,object/ball"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Nordic-Baltic 2014 · Testo — Quesito 4" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,object/ball,topic/conservation-of-momentum,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -300,36 +223,18 @@ $a_{k+1} = a_k\alpha+\beta$ has a general term $a_n = \alpha^n + \beta\dfrac{\al
 
 <div class="qlang-split" data-lang="it"></div>
 
-4.
-SUPERBALLS (5 punti)
-$n + 1$ elastici
-le palle sono cadute in modo che siano esattamente
-sopra di loro, con un piccolo spazio
-tra le due. la palla inferiore ha una massa $m_0$,
-la massa di $f m_0$ è superiore a quella di cui sopra, la massa successiva $f^2 m_0$
-e così via, fino alla palla più alta con massa
-$f^n m_0$, dove $f < 1$. In questo momento, quando il
-La palla inferiore tocca il terreno, tutte le palle
-si muovono con la velocità v.
-i) (1 punto) Dopo la collisione tra i
-due palle di fondo, qual è la velocità $v_1$
-della seconda palla dal basso?
-ii) (3 punti) Qual è la velocità della palla più alta $v_n$ dopo tutte le collisioni?
-iii) (1 punto) Quante volte più elevate
-che la palla muove rispetto alla goccia iniziale
-- L'altezza h? Prendete $f = 0.5$ e $n = 10$.
-Forse è utile che quella sequenza $a_0 = 1$,
-$a_{k+1} = a_k\alpha+\beta$ ha un termine generale $a_n = \alpha^n + \beta\dfrac{\alpha^{n-1}}{\alpha-1}$, dove $\alpha$ e $\beta$ sono costanti.
+4. SUPERBALLS (5 punti) Le sfere elastiche $n + 1$ vengono lasciate cadere in modo che siano esattamente una sopra l'altra, con uno spazio molto piccolo tra ciascuna. La sfera inferiore ha massa $m_0$, quella sopra ha massa $f m_0$, quella successiva $f^2 m_0$ e così via, fino alla sfera più in alto, con massa $f^n m_0$, dove $f < 1$. Nel momento in cui la sfera inferiore tocca il suolo, tutte le sfere si muovono con velocità v. i) (1 punto) Dopo la collisione tra le due sfere più in basso, qual è la velocità $v_1$ della seconda sfera partendo dal basso? ii) (3 punti) Qual è la velocità della sfera più in alto $v_n$ dopo tutte le collisioni? iii) (1 punto) Di quante volte la sfera supererebbe in altezza la quota di caduta iniziale h? Si prendano $f = 0.5$ e $n = 10$. Potrebbe essere utile sapere che la successione $a_0 = 1$, $a_{k+1} = a_k\alpha+\beta$ ha termine generale $a_n = \alpha^n + \beta\dfrac{\alpha^{n-1}}{\alpha-1}$, dove $\alpha$ e $\beta$ sono costanti.
 
 **Topic:** [[Conservation of Momentum]], [[Conservation of Energy]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Conservation Laws (metodo)|Conservation Laws]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1aBmExrEbP5NtEplxvuJBPkQ2tHJOMd-s/view)
+**Risposta:** **i) v₁ = (3 − f)v/(1 + f) · ii) v_n = (2(2/(1 + f))ⁿ − 1)v · iii) h_n/h₀ = (2(2/(1 + f))ⁿ − 1)² ≈ 1200**
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Nordic-Baltic 2014 · Testo — Quesito 5" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,object/resistor,object/battery"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Nordic-Baltic 2014 · Testo — Quesito 5" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,object/resistor,object/battery,topic/modern-quantum-physics,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -371,41 +276,19 @@ Estonian-Finnish Olympiad 2014
 
 <div class="qlang-split" data-lang="it"></div>
 
-5. CONSTANT del piano (8 punti)
-modello semplicistico, i diodi di emissione di luce possono essere
-considerato che passa solo corrente quando accesa, e
-in cui il livello di voltazione è di $V_t = \dfrac{E}{e}$ $E = hf$ è l'energia della
-quanti di luce emesse e $e = 1.60\times10^{-19}$ C
-è la carica elementare. Velocità della luce
-il vuoto $c = 3.00\times10^8$ m/s.
-Hai una varietà di diodi che emettono luce
-numerati 16, ognuno con serie $R = 680\ \Omega$
-resistore. Dalle schede dati è noto
-per le lunghezze d'onda di punta dei diodi
-be 940 nm, 620 nm, 590 nm, 525 nm, 470 nm,
-e 450 nm.
-i) (2 punti) Scopri quale lunghezza d'onda corrisponde a quale diodo.
-ii) (4 punti)
-Misurare la costante di Planck h che corrisponde al nostro semplificatore
-- Modello. Questo non deve corrispondere a
-la vera costante di Planck.
-iii) (2 punti) Estimare l'incertezza.
-Equipaggiamento:
-fonte di tensione (batterie)
-con una tensione sconosciuta, ammetro, diodi di emissione luminosa assorbiti con resistore di serie.
-Attenzione a non interrompere la batteria con
-Ammetro. Potresti ignorare le resistenze interne delle batterie e dell'ampie.
-Olimpiada estone-finlandese 2014
+5. COSTANTE DI PLANCK (8 punti) In un
+In un modello semplificato, si può considerare che i diodi emettitori di luce conducano corrente solo quando sono accesi e che, in tal caso, presentino una caduta di tensione costante $V_t = \dfrac{E}{e}$ ai loro capi. $E = hf$ è l'energia dei quanti di luce emessi, e $e = 1.60\times10^{-19}$ C è la carica elementare. La velocità della luce nel vuoto è $c = 3.00\times10^8$ m/s. Si dispone di diodi emettitori di luce assortiti, numerati da 1 a 6, ciascuno con una resistenza in serie di $R = 680\ \Omega$. Dai fogli dati si sa che le lunghezze d'onda di picco dei diodi sono 940 nm, 620 nm, 590 nm, 525 nm, 470 nm e 450 nm. i) (2 punti) Determinare quale lunghezza d'onda corrisponde a ciascun diodo. ii) (4 punti) Misurare la costante di Planck h corrispondente al nostro modello semplificato. Tale valore non deve necessariamente corrispondere alla costante di Planck reale. iii) (2 punti) Stimare l'incertezza. Strumentazione: sorgente di tensione (pile) con tensione sconosciuta, amperometro, diodi emettitori di luce assortiti con resistenza in serie. Prestare attenzione a non cortocircuitare la pila con l'amperometro. Si possono trascurare le resistenze interne delle pile e dell'amperometro. Olimpiade estone-finlandese 2014
 
 **Topic:** [[Modern-Quantum Physics]], [[Circuits]]
 **Metodi:** [[Photon Energy Relation (metodo)|Photon Energy Relation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Error Propagation (competenza)|Error Propagation]]
 **Objects:** [[Resistor (object)|Resistor]], [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1aBmExrEbP5NtEplxvuJBPkQ2tHJOMd-s/view)
+**Risposta:** **i) 940 nm infrarosso (invisibile), 620 nm rosso, 590 nm arancione, 525 nm verde, 470 nm blu, 450 nm viola · ii) dalla pendenza A della retta IR = ℰ − (hc/e)(1/λ): h = eA/c · iii) ΔA = ½(A_max − A_min), Δh = hΔA/A**
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Nordic-Baltic 2014 · Testo — Quesito 6" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Nordic-Baltic 2014 · Testo — Quesito 6" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -435,29 +318,19 @@ trajectory called?
 
 <div class="qlang-split" data-lang="it"></div>
 
-6. Correre sul ghiaccio (4 punti)
-Correre su un grande campo di ghiaccio con velocità
-$v = 5\ \text{m/s}$ toward the north. Il coefficiente di
-La friczione tra i piedi e il ghiaccio è $\mu = 0.1$.
-Supponiamo come una semplificazione che la reazione
-La forza tra il ragazzo e il ghiaccio rimane costante (in realtà varia con ogni spinta,
-Ma l'ipotesi è giustificata dal fatto che
-che il valore medio di un passo rimane
-(constante).
-I) (2 punti) Qual è il tempo minimo necessario per cambiare la direzione di movimento verso est in modo che la fine del
-La velocità è anche $v = 5\ \text{m/s}$?
-(ii) (2 punti) Qual è la forma dell'ottimale
-- La traiettoria è chiamata?
+6. CORSA SUL GHIACCIO (4 punti) Un ragazzo è
+Si muove di corsa su un vasto campo di ghiaccio con velocità $v = 5\ \text{m/s}$ verso nord. Il coefficiente di attrito tra i suoi piedi e il ghiaccio è $\mu = 0.1$. Si assuma, a titolo di semplificazione, che la forza di reazione tra il ragazzo e il ghiaccio rimanga costante (in realtà varia a ogni spinta, ma l'ipotesi è giustificata dal fatto che il valore mediato su un passo rimane costante). i) (2 punti) Qual è il tempo minimo necessario affinché egli cambi la direzione del proprio moto verso est, in modo che anche la velocità finale sia $v = 5\ \text{m/s}$? ii) (2 punti) Come si chiama la forma della traiettoria ottimale?
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1aBmExrEbP5NtEplxvuJBPkQ2tHJOMd-s/view)
+**Risposta:** **i) t = v√2/(µg) ≈ 7.2 s · ii) una parabola**
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Nordic-Baltic 2014 · Testo — Quesito 7" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,object/magnetic-dipole"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="Nordic-Baltic 2014 · Testo — Quesito 7" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,object/magnetic-dipole,topic/thermodynamics,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -491,33 +364,19 @@ C of the spin system.
 
 <div class="qlang-split" data-lang="it"></div>
 
-7. SISTEMA SORTI (8 punti) Considerate
-un sistema di N dipoli magnetici indipendenti
-(spins) in un campo magnetico B e temperatura
-T. Il nostro obiettivo è determinare alcune proprietà
-La teoria del sistema si basa sulla fisica statistica. It
-è noto che l'energia di un singolo spin è
-$E = \varepsilon m$, dove $m = \pm\dfrac{1}{2}$ e $\varepsilon = \alpha B$.
-i) (2 punti) Qual è la probabilità $p_\uparrow$ per
-un giro in stato di uscita, cioè avere un risultato positivo
-energia?
-(ii) (2 punti) Qual è il valore medio di
-l'energia totale $E_s$ del sistema di spin come
-funzioni di B e T?
-iii) (2 punti) Usando l'approssimazione ad alta temperatura $T \gg \dfrac{\alpha B m}{k}$, semplificare l'espressione di $E_s$.
-iv) (2 punti)
-Utilizzando l'approssimazione ad alta temperatura $T \gg \dfrac{\alpha B m}{k}$, si trova la capacità termico
-C del sistema di spin.
+7. SISTEMA SPIN (8 punti) Consideriamo
+Un sistema di N dipoli magnetici indipendenti (spin) in un campo magnetico B e a temperatura T. Il nostro obiettivo è determinare alcune proprietà di questo sistema utilizzando la fisica statistica. È noto che l'energia di uno spin singolo è $E = \varepsilon m$, dove $m = \pm\dfrac{1}{2}$ e $\varepsilon = \alpha B$. i) (2 punti) Qual è la probabilità $p_\uparrow$ che uno spin si trovi nello stato eccitato, cioè abbia energia positiva? ii) (2 punti) Qual è il valore medio dell'energia totale $E_s$ del sistema di spin in funzione di B e T? iii) (2 punti) Utilizzando l'approssimazione ad alta temperatura $T \gg \dfrac{\alpha B m}{k}$, semplificare l'espressione di $E_s$. iv) (2 punti) Utilizzando l'approssimazione ad alta temperatura $T \gg \dfrac{\alpha B m}{k}$, determinare la capacità termica C del sistema di spin.
 
 **Topic:** [[Thermodynamics]], [[Magnetism]]
 **Metodi:** [[Statistical Averaging (metodo)|Statistical Averaging]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Magnetic Dipole (object)|Magnetic Dipole]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1aBmExrEbP5NtEplxvuJBPkQ2tHJOMd-s/view)
+**Risposta:** **i) p↑ = e^(−ε/2kT)/(e^(−ε/2kT) + e^(ε/2kT)) · ii) E_s = −(Nε/2) tgh(ε/(2kT)) · iii) E_s ≈ −Nε²/(4kT) · iv) C = Nε²/(4kT²)**
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="Nordic-Baltic 2014 · Testo — Quesito 8" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,object/mirror,object/screen"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="Nordic-Baltic 2014 · Testo — Quesito 8" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,object/mirror,object/screen,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -557,39 +416,20 @@ around the point source. How many interference maxima can be observed?
 
 <div class="qlang-split" data-lang="it"></div>
 
-8.
-Interferenza dello specchio (5 punti)
-Una fonte di punto S emette luce coerente di
-lunghezza d'onda $\lambda$ isotropicamente in tutte le direzioni;
-Quindi i fronti d'onda sono sfere concentriche.
-Le onde riflettono da una superficie dielettrica
-posizionato a una distanza $l = N\lambda$ (dove N è un
-grande numero intero) dalla fonte di punto, e il
-il modello di interferenza è osservato su uno schermo
-che è posto a una distanza $L \gg l$ dal
-fonte di punti (vedi figura).
+8. INTERFERENZA DA SPECCHIO (5 punti) Una sorgente puntiforme S emette luce coerente di lunghezza d'onda $\lambda$ in modo isotropo in tutte le direzioni; pertanto, le fronti d'onda sono sfere concentriche. Le onde si riflettono da una superficie dielettrica posta a una distanza $l = N\lambda$ (dove N è un intero grande) dalla sorgente puntiforme, e il pattern di interferenza viene osservato su uno schermo collocato a una distanza $L \gg l$ dalla sorgente puntiforme (vedi figura).
 
-In quanto segue usiamo le coordinate x, y e z come definite nella figura. Lo schermo
-è parallelo allo specchio e si trova nel piano $y$-$z$.
-(i) (2 punti)
-Al quale i valori della coordinata y (per $z = 0$) sono l'interferenza
-- Maxima osservata sullo schermo? Puoi farlo.
-supponiamo che $y \ll L$.
-ii) (1 punto) Sniciare la forma di alcuni massimi di interferenza di dimensioni più piccole sullo schermo (in
-$y$-$z$-piano).
-iii) (2 punti) Ora viene sostituito lo schermo piatto
-con una schermata sferica di raggio L, centrata
-intorno alla fonte di punto. Quanti massimi di interferenza possono essere osservati?
+Nel seguito, utilizziamo le coordinate x, y e z come definite nella figura. Lo schermo è parallelo allo specchio e giace nel piano $y$-$z$. i) (2 punti) Per quali valori della coordinata y (per $z = 0$) si osservano i massimi di interferenza sullo schermo? Si può supporre che $y \ll L$. ii) (1 punto) Disegna lo schema della forma di alcuni dei massimi di interferenza di dimensioni più piccole sullo schermo (nel piano $y$-$z$). iii) (2 punti) Ora lo schermo piatto viene sostituito da uno sferico di raggio L, centrato attorno alla sorgente puntiforme. Quanti massimi di interferenza si possono osservare?
 
 **Topic:** [[Wave Optics]]
 **Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Superposition Principle (metodo)|Superposition Principle]], [[Wave Equation (metodo)|Wave Equation]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]], [[Screen (object)|Screen]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1aBmExrEbP5NtEplxvuJBPkQ2tHJOMd-s/view)
+**Risposta:** **i) y_n = L√((n + 0.5)/N), n = 0, 1, … ≪ N · ii) circonferenze concentriche con raggi proporzionali a √1, √3, √5, … · iii) m = 2N**
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="Nordic-Baltic 2014 · Testo — Quesito 9" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,object/gas"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="Nordic-Baltic 2014 · Testo — Quesito 9" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,object/gas,topic/thermodynamics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -655,65 +495,19 @@ the atmosphere surrounding the cube.
 
 <div class="qlang-split" data-lang="it"></div>
 
-9. Accelerazione termica (9 punti)
-Considerate un cubo di lunghezza laterale $a = 1\ \text{cm}$, realizzato
-di alluminio (densità $\rho = 2.7\ \text{g/cm}^3$, molare)
-massa $M_A = 23\ \text{g/mol}$). Capacità termico
-di un mole di alluminio è indicato come funzione di temperatura nel grafico seguente. Il
-velocità di luce $c = 3\times10^8$ m/s, gas universale
-costante $R = 8.31\ \text{J/(kg}\cdot\text{K)}$. La temperatura iniziale del cubo è $T_0 = 300\ \text{K}$.
-Cv
-R
-2R
-3R
-T(K)
-100
-200
-300
-0
-i) (1 punto) Qual è l'energia termica totale di
-un cubo di questo tipo alla temperatura iniziale $T_0$?
-ii) (3 punti)
-Ora,
-il cubo ha 5
-le facce dipinte in bianco (riflette tutte le facce pertinenti
-lunghezze d'onda) e una faccia dipinta in nero
-(assorbe tutte queste onde). Il cubo è circondato da vuoto a una temperatura molto bassa (quasi assoluta zero); non c'è gravità
-campo. Inizialmente, il cubo è in riposo; mentre si raffredda
-- Si', ma... - Si', ma...
-- Si muove. Calcolare la sua velocità terminale $v_1$.
-(iii) (2 punti)
-A temperature molto basse,
-la capacità termico dell'alluminio è proporzionale a $T^3$, dove T è la sua temperatura. Qual è la dipendenza funzionale $f(t)$ che descrive la temperatura come funzione del tempo
-[$T = A\cdot f(Bt)$, dove A e B sono costanti]
-per temperature così basse sotto il
-le ipotesi della domanda precedente?
-(c) (c) (c) (c) (c) (c) (c) (c) (c) (c) (d) (d) (d) (d) (d) (d) (d) (d) (d) (d) (d) (d) (d) (d) (d) (d) (d) (d) (d) (d) (d) (d) (d) (d) (d) (d) (d) (d) (d) (d) (d) (d) (d) (d) (d) (d) (d) (d) (d) (d) (d) (d) (d) (d) (d) (d) (d) (d) (d) (d) (d) (d) (d) (d) (d) (d) (d) (d) (d) (d) (d) (d)) (d) (d) (d) (d) (d)) (d) (d) (d) (d) (d) (d)) (d) (d)) (d)) (d) (d) (d) (d) (d) (d)) (d) (d)) (d) (d)) (d) (d) (d) (d)) (d)) (d) (d) (d))) (d) (d) (d) (d) (d)) (d) (d) (d)))) (d) (d) (d) (d) (d) (d) (d)) (d)) (d) (d) (d)) (d))) (d)) (d) (d) (d) (d) (d) (d)) (d) (d))) (d) (d) (d) (d) (d)) (d)) (d)) (d)) (d) (d) (d) (d) (d) (d) (d)) (d) (d)) (d) (d)
-Il cubo ha 5 facce.
-ricoperto di uno strato di isolamento termico (ti
-possono trascurare il trasferimento di calore attraverso questi
-(faccia). Un volto è rimasto scoperto. Il cubo
-è circondato dall'atmosfera idrogeno a
-una temperatura molto bassa (massa molare di molecole di idrogeno $M_H = 2\ \text{g/mol}$). Il cubo
-inizia a raffreddarsi a causa del trasferimento di calore
-il gas circostante; si può trascurare il
-radiazioni termiche. Inizialmente, il cubo è in riposo;
-mentre si raffredda, inizia a muoversi lentamente. Estimare l'ordine di grandezza del suo terminal
-velocità $v_2$. Supponiamo che il gas circostante
-La via libera di
-molecole è molto più grande di a. Supponiamo
-che $v_2 \ll c_s$ dove $c_s$ è la velocità sonora in
-l'atmosfera che circonda il cubo.
+9. ACCELERAZIONE TERMICA (9 punti)
+Si consideri un cubo di lato $a = 1\ \text{cm}$, fatto di alluminio (densità $\rho = 2.7\ \text{g/cm}^3$, massa molare $M_A = 23\ \text{g/mol}$). La capacità termica di una mole di alluminio è data in funzione della temperatura nel grafico sottostante. La velocità della luce è $c = 3\times10^8$ m/s, la costante dei gas universale è $R = 8.31\ \text{J/(kg}\cdot\text{K)}$. La temperatura iniziale del cubo è $T_0 = 300\ \text{K}$. Cv R 2R 3R T(K) 100 200 300 0 i) (1 punto) Qual è l'energia termica totale di un tale cubo alla temperatura iniziale $T_0$? ii) (3 punti) Ora, 5 facce del cubo sono dipinte di bianco (riflettono tutte le lunghezze d'onda rilevanti) e una faccia è dipinta di nero (assorbe tutte queste onde). Il cubo è circondato da vuoto a una temperatura molto bassa (vicina allo zero assoluto); non c'è campo gravitazionale. Inizialmente, il cubo è fermo; man mano che si raffredda a causa della radiazione termica, inizia a muoversi lentamente. Si stimi la sua velocità terminale $v_1$. iii) (2 punti) A temperature molto basse, la capacità termica dell'alluminio è proporzionale a $T^3$, dove T è la sua temperatura. Quale dipendenza funzionale $f(t)$ descrive la temperatura in funzione del tempo [$T = A\cdot f(Bt)$, dove A e B sono costanti] per tali temperature molto basse, nelle ipotesi della domanda precedente? iv) (3 punti) Ora, 5 facce del cubo sono ricoperte da uno strato di isolamento termico (si può trascurare il trasferimento di calore attraverso queste facce). Una faccia è lasciata scoperta. Il cubo è circondato da un'atmosfera di idrogeno a una temperatura molto bassa (massa molare delle molecole di idrogeno $M_H = 2\ \text{g/mol}$). Il cubo inizia a raffreddarsi a causa del trasferimento di calore verso il gas circostante; si può trascurare la radiazione termica. Inizialmente, il cubo è fermo; man mano che si raffredda, inizia a muoversi lentamente. Si stimi l'ordine di grandezza della sua velocità terminale $v_2$. Si assuma che il gas circostante sia rarefatto, cosicché la libera percorrenza media delle molecole sia molto maggiore di a. Si assuma che $v_2 \ll c_s$, dove $c_s$ è la velocità del suono nell'atmosfera che circonda il cubo.
 
 **Topic:** [[Thermodynamics]], [[Newtonian Mechanics]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Physical Modeling (metodo)|Physical Modeling]], [[Statistical Averaging (metodo)|Statistical Averaging]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1aBmExrEbP5NtEplxvuJBPkQ2tHJOMd-s/view)
+**Risposta:** **i) Q ≈ 546 J · ii) v₁ ≈ 0.67 mm/s (con il fattore esatto 1/3: ≈ 0.22 mm/s) · iii) T = A·e^(−Bt), decadimento esponenziale · iv) v₂ ~ 180 m/s (ordine di grandezza)**
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="Nordic-Baltic 2014 · Testo — Quesito 10" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,object/rope-string,object/screen"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="Nordic-Baltic 2014 · Testo — Quesito 10" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Elettromagnetismo,object/rope-string,object/screen,topic/elasticity-e-materials,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -757,49 +551,16 @@ YOUR EYES!
 **Topic:** [[Elasticity & Materials]], [[Wave Optics]]
 **Metodi:** [[Stress-Strain Analysis (metodo)|Stress-Strain Analysis]], [[Hooke's Law (metodo)|Hooke's Law]], [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Error Propagation (competenza)|Error Propagation]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Screen (object)|Screen]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Screen (object)|Screen]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1aBmExrEbP5NtEplxvuJBPkQ2tHJOMd-s/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-10.
-Il modulo di rubber dei giovani
-(12 punti)
-La legge lineare di Hooke per un
-si suppone che la corda fatta di un materiale elastico sia tenuta per piccole deformazioni relative
-$\epsilon = x/L$ (chiamato anche "sostento"), dove
-L è la lunghezza non deformata della corda, e x
-è la deformazione. Una volta che $\epsilon$ diventa troppo grande,
-la relazione forza-deformazione $F = kx$ è
-non più lineare; ciò che è "troppo grande" dipende
-sul materiale. Per materiali molto elastici
-Le diformazioni relative possono essere notevolmente superiori a una,
-la legge lineare di Hooke con una rigidità costante k fallisce, ma se prendiamo in considerazione il
-modifica dell'area trasversale S della
-corde con $k = ES/L$, dove E è il Young's
-modulo del materiale elastico, tale legge non lineare di Hooke rimane valida. In quel
-In questo caso possiamo dire che c'è ancora una linea
-Relazione stress-stress $\sigma = E\cdot\epsilon$, in cui il
-stress $\sigma = F/S$.
-i) (7 punti)
-Misurare la relazione
-tra la tensione $\sigma$ e la tensione $\epsilon$ in gomma
-string e tracciarlo.
-ii) (5 punti) Dalla vostra piattaforma determinare il
-Il modulo E di Young con la sua incertezza, e
-la tensione massima $\epsilon_m$ fino alla quale si applica.
-Nota: il diametro del filo deve essere
-misurata con la diffrazione della luce laser.
-Attrezzature: filo di gomma, supporto, nastro di misura, 15 noci di esame con massa nota,
-una borsa di plastica per appendere un insieme di noci al
-filo, laser verde ($\lambda = 532\ \text{nm}$), schermo.
-Avvertimento: non guardare
-Un raggio laser, questo può danneggiare
-I tuoi occhi!
+10. MODULO DI YOUNG DELLA GOMMA (12 punti) Si suppone che la legge di Hooke lineare per una corda fatta di materiale elastico valga per piccole deformazioni relative $\epsilon = x/L$ (chiamata anche "deformazione"), dove L è la lunghezza non deformata della corda e x è la deformazione. Quando $\epsilon$ diventa troppo grande, la relazione forza-deformazione $F = kx$ non è più lineare; ciò che si intende per "troppo grande" dipende dal materiale. Per materiali molto elastici che possono raggiungere deformazioni relative considerevolmente maggiori di uno, può accadere che la legge di Hooke lineare con una rigidità k costante non sia più valida, ma se si tiene conto della variazione dell'area della sezione trasversale S della corda con $k = ES/L$, dove E è il modulo di Young del materiale elastico, tale legge di Hooke non lineare rimane valida. In tal caso si può dire che esiste ancora una relazione lineare tra tensione e deformazione $\sigma = E\cdot\epsilon$, dove la tensione è $\sigma = F/S$. i) (7 punti) Misura la relazione tra la tensione $\sigma$ e la deformazione $\epsilon$ in un filo di gomma e rappresentala graficamente. ii) (5 punti) Dal tuo grafico determina il modulo di Young E con la sua incertezza, nonché la deformazione massima $\epsilon_m$ fino alla quale esso è valido. Nota: il diametro del filo va misurato utilizzando la diffrazione della luce laser. Attrezzatura: filo di gomma, supporto, nastro metrico, 15 dadi esagonali di massa nota, un sacchetto di plastica per appendere un insieme di dadi al filo, un laser verde ($\lambda = 532\ \text{nm}$), uno schermo. AVVERTENZA: EVITARE DI GUARDARE DIRETTAMENTE IL RAGGIO LASER: CIÒ POTREBBE DANNEGGIARE GLI OCCHI!
 
 **Topic:** [[Elasticity & Materials]], [[Wave Optics]]
 **Metodi:** [[Stress-Strain Analysis (metodo)|Stress-Strain Analysis]], [[Hooke's Law (metodo)|Hooke's Law]], [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Error Propagation (competenza)|Error Propagation]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Screen (object)|Screen]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Screen (object)|Screen]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1aBmExrEbP5NtEplxvuJBPkQ2tHJOMd-s/view)

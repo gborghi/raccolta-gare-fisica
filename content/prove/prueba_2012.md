@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 2012 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,object/block,object/spring"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 2012 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,object/block,object/spring,topic/newtonian-mechanics,topic/conservation-of-energy,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -166,109 +166,74 @@ q)
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema uno.
+Problema 1.
 
-Un corpo di massa $M_1$, che si trova inizialmente a riposo ad un'altezza $H$,
-scende per la superficie curva mostrata in Figura 1 e continua
-muovendo sulla superficie orizzontale e colpisce un altro corpo di massa $M_2$,
-che è a riposo al punto C.
+Un corpo di massa $M_1$, inizialmente in quiete a un'altezza $H$, scende lungo la superficie curva mostrata nella Figura 1 e continua a muoversi sulla superficie orizzontale, urtando un altro corpo di massa $M_2$, che è in quiete nel punto C.
 
-Considera che:
+Si consideri che:
 
-i)
-Tutti i movimenti sono realizzati in un piano verticale descritto dal
-piano $xy$ (della foglia) in Figura 1.
-ii)
-solo si verifica un'affrittazione tra $M_1$ e la pista nella zona segnata di
-lunghezza $d$ (seme per $M_2$);
-(iii)
-le masse sono puntuali;
-iv)
-tutti gli scatti sono elastici;
-v)
- $M_1 = M_2$.
+i) tutti i movimenti avvengono in un piano verticale descritto dal piano $xy$ (della lamina) nella Figura 1. ii) si ha attrito solo tra $M_1$ e la pista nella zona segnalata di lunghezza $d$ (lo stesso per $M_2$); iii) le masse sono puntiformi; iv) tutti gli urti sono elastici; v) $M_1 = M_2$.
 
-Studiare la diminuzione della massa $M_1$ prima di arrivare al punto C:
+Studi la diminuzione della massa $M_1$ prima di raggiungere il punto C:
 
-a) Sviluppa il diagramma delle forze di corpo isolato corrispondente al
-istante in cui $M_1$ è nel punto A e il momento corrispondente
-che si trova al punto B.
+a) Tracci il diagramma delle forze sul corpo isolato corrispondente al
+Istante in cui $M_1$ si trova nel punto A e istante corrispondente a quello in cui si trova nel punto B.
 
-b) Il vettore di accelerazione totale quando $M_1$ passa attraverso il punto A è uguale a
-- Zero? Se la risposta è negativa, disegni un vettore
-- Potenzialmente.
+b) Il vettore accelerazione totale quando $M_1$ passa per il punto A è uguale a
+zero? Se la sua risposta è negativa, disegni un vettore accelerazione possibile.
 
 c)
-Il vettore di accelerazione totale quando $M_1$ passa attraverso il punto B è uguale a
-- Zero? Se la risposta è negativa, calcola il vettore
-Accelerazione totale.
+Il vettore accelerazione totale quando $M_1$ passa per il punto B è uguale a zero? In caso di risposta negativa, calcoli il vettore accelerazione totale.
 
-d) Calcolare il lavoro effettuato su $M_1$ per forza di rottura,
-prima di arrivare al punto C.
+d) Calcoli il lavoro compiuto su $M_1$ dalla forza di attrito,
+Prima di arrivare al punto C.
 
-(e) Quanto vale l'energia cinetica di $M_1$ immediatamente prima del
-- Un colpo?
+e) Quanto vale l'energia cinetica di $M_1$ immediatamente prima del
+shock?
 
-f)
-Calcolare il vettore velocità $M_1$ appena prima di raggiungere il punto C e
-colpisce con $M_2$.
+f) Calcoli il vettore velocità di $M_1$ subito prima di raggiungere il punto C e di urtare contro $M_2$.
 
-Studiare il colpisce tra massa $M_1$ e massa $M_2$ e i risultati:
+Studi l'urto tra la massa $M_1$ e la massa $M_2$ e i suoi risultati:
 
-(g) Quanto vale l'energia cinetica di $M_1$ immediatamente dopo tale
-- Un colpo?
+g) Quanto vale l'energia cinetica di $M_1$ immediatamente dopo quell'urto?
 
-h) Descriva il movimento di $M_1$ dopo l'impatto.
+h) Descriva il moto di $M_1$ dopo l'urto.
 
-(i) Qual è l'energia totale della massa $M_2$ immediatamente prima dell'impatto
-contro la molla?
+i) Qual è l'energia totale della massa $M_2$ immediatamente prima di urtare contro la molla?
 
-j) Qual è l'energia cinetica della massa $M_2$ immediatamente prima di
-Colpire la molla?
-
-k) Di quanto la massa $M_2$ comprime la molla?
+j) Qual è l'energia cinetica della massa $M_2$ immediatamente prima di urtare contro la molla?
 
 k) Quanto comprime la massa $M_2$ la molla?
 
-Studiare il secondo colpo fra massa $M_1$ e massa $M_2$ e i suoi risultati:
+l) Fino a che punto arriva $M_2$ dopo essersi staccato dalla molla?
 
-m) Descriva il movimento di $M_2$ dopo l'impatto.
+Studi il secondo urto tra la massa $M_1$ e la massa $M_2$ e i suoi risultati:
 
-n) Descrive il movimento di $M_1$ dopo l'impatto. ¿Hasta donde llega $M_1$?
+m) Descriva il moto di $M_2$ dopo l'urto.
 
-o) Calcolare il lavoro totale effettuato su $M_1$ per forza di ruggine.
+n) Descriva il moto di $M_1$ dopo l'urto. Fino a che punto arriva $M_1$?
 
-Altre domande:
+o) Calcoli il lavoro totale compiuto sulla $M_1$ dalla forza di attrito.
 
-(p) Al di sotto di quale valore massimo del coefficiente di rottura $c$ la
-la massa $M_1$ raggiungerebbe la massa $M_2$ per la prima volta?
+Ma domande:
 
-q) Se si cambia il valore della costante elastica di molla $k$ per un valore
-cualquiera distinto $k'$ ¿Hasta donde llegará la masa $M_1$ después del segundo
-- Un colpo?
+p) Al di sotto di quale valore massimo del coefficiente di attrito $c$ la massa $M_1$ urterebbe per la prima volta la massa $M_2$?
+
+q) Se si modifica il valore della costante elastica della molla $k$ in un qualsiasi valore diverso $k'$, fino a che punto arriverà la massa $M_1$ dopo il secondo urto?
 
 Aiuti:
 
-Energia "stallata" da una molla sottoposta a compressione $x$
-è data da $E_r = \tfrac{1}{2}k(\Delta x)^2$
+L'energia "immagazzinata" da una molla che subisce una compressione $x$ è data da $E_r = \tfrac{1}{2}k(\Delta x)^2$
 
-La forza di rottura dinamica è data da $F_d = cN$ dove $N$ è la forza
-di reazione normale alla superficie di movimento, applicata sul corpo.
+La forza di attrito dinamico è data da $F_d = cN$, dove $N$ è la forza reattiva normale alla superficie di movimento, applicata sul corpo.
 
-In un colpo elastico l'impulso lineare e l'energia cinetica del sistema di
-i corpi si conservano.
+In uno urto elastico, la quantità di moto lineare e l'energia cinetica del sistema di corpi si conservano.
 
 Dati:
 
-$M_1 = M_2 = 1\ \text{kg}$
-$H = 5\ \text{m}$
-$c = 0{.}1$ (coefficiente di rasatura dinamica)
-$d = 30\ \text{m}$
-$g = 9{.}8\ \text{m/s}^2$ (accelerazione da gravità)
-$k = 784\ \text{N/m}$ (constante elastica della molla)
+$M_1 = M_2 = 1\ \text{kg}$ $H = 5\ \text{m}$ $c = 0{.}1$ (coefficiente di attrito dinamico) $d = 30\ \text{m}$ $g = 9{.}8\ \text{m/s}^2$ (accelerazione di gravità) $k = 784\ \text{N/m}$ (costante elastica della molla)
 
-Figura 1
-Pagina di risposta
+Figura 1 Foglio di risposta
 
 a)
 
@@ -312,109 +277,74 @@ q)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem number one.
+Problem 1.
 
-A mass body $M_1$, initially resting at a height $H$,
-descends down the curved surface shown in Figure 1 and continues
-moving over the horizontal surface and colliding with another mass body $M_2$,
-It's resting at point C.
+A body of mass $M_1$, initially at rest at a height $H$, descends along the curved surface shown in Figure 1 and continues to move along the horizontal surface, colliding with another body of mass $M_2$ that is at rest at point C.
 
 Consider that:
 
-i)
-All the movements are made in a vertical plane described by the
-plano $xy$ (de la hoja) en la Figura 1.
-ii)
-only friction occurs between $M_1$ and the track in the marked area of the
-length $d$ (the same for $M_2$);
-(iii) the following:
-the masses are pointed;
-iv)
-All the shocks are elastic;
-v)
- $M_1 = M_2$.
+i) All motions occur in a vertical plane defined by the plane $xy$ (of the sheet) in Figure 1. ii) Friction occurs only between $M_1$ and the track in the marked zone of length $d$ (the same for $M_2$); iii) The masses are point masses; iv) All collisions are elastic; v) $M_1 = M_2$.
 
-Study the decrease in mass $M_1$ before reaching point C:
+Study the decrease of mass $M_1$ before reaching point C:
 
-(a) Draw the chart of the individual body forces corresponding to the
-instant where $M_1$ is in point A and the instant corresponding
-where it is at point B.
+a) Draw the free-body diagram corresponding to the
+The instant in which $M_1$ is at point A and the instant corresponding to the instant in which it is at point B.
 
-(b) Is the total acceleration vector when $M_1$ passes through point A equal to
-What is it? If your answer is negative, draw a vector.
-the acceleration possible.
+b) Is the total acceleration vector when $M_1$ passes through point A equal to
+Zero? If your answer is no, draw a possible acceleration vector.
 
 c)
-Is the total acceleration vector when $M_1$ passes through point B equal to
-What is it? If your answer is negative, calculate the vector
-Full acceleration.
+Is the total acceleration vector when $M_1$ passes through point B equal to zero? If your answer is no, calculate the total acceleration vector.
 
-(d) Calculate the work done on $M_1$ by the friction force,
-before reaching point C.
+d) Calculate the work done on $M_1$ by the frictional force,
+Before reaching point C.
 
-(e) What is the kinetic energy of $M_1$ immediately before the
-What's the deal?
+e) What is the kinetic energy of $M_1$ immediately before the
+shock?
 
-f)
-Calculate the velocity vector of $M_1$ just before reaching point C and
-chocar con $M_2$.
+f) Calculate the velocity vector of $M_1$ just before reaching point C and colliding with $M_2$.
 
-Study the impact between mass $M_1$ and mass $M_2$ and its results:
+Study the collision between mass $M_1$ and mass $M_2$ and its outcomes:
 
-(g) What is the kinetic energy of $M_1$ immediately after that
-What's the deal?
+g) What is the kinetic energy of $M_1$ immediately after that collision?
 
-(h) Describe the movement of $M_1$ after impact.
+h) Describe the motion of $M_1$ after the collision.
 
-(i) What is the total mass energy $M_2$ immediately before impact
-against the spring?
+i) What is the total energy of mass $M_2$ immediately before it collides with the spring?
 
-(j) What is the kinetic energy of the mass $M_2$ immediately before
-crash into the spring?
+j) What is the kinetic energy of the mass $M_2$ immediately before it collides with the spring?
 
-k) How much mass $M_2$ compresses to the spring?
+k) How much does the mass $M_2$ compress the spring?
 
-(l) How far does $M_2$ go after separating from the spring?
+l) How far does $M_2$ travel after separating from the spring?
 
-Study the second mass $M_1$ and mass $M_2$ collision and its results:
+Study the second collision between mass $M_1$ and mass $M_2$ and its results:
 
-(m) Describe the movement of $M_2$ after impact.
+m) Describe the motion of $M_2$ after the collision.
 
-(n) Describe the movement of $M_1$ after the impact. ¿Hasta donde llega $M_1$?
+n) Describe the motion of $M_1$ after the collision. How far does $M_1$ go?
 
-(o) Calculate the total work done on $M_1$ by the friction force.
+o) Calculate the total work done on $M_1$ by the frictional force.
 
 More questions:
 
-(p) Below what maximum value of the coefficient of friction $c$ the
-would mass $M_1$ reach mass $M_2$ for the first time?
+p) Below which maximum value of the coefficient of friction $c$ would mass $M_1$ manage to collide with mass $M_2$ for the first time?
 
-(q) If the value of the spring elastic constant $k$ is changed by a value
-any other $k'$ How far will the mass $M_1$ go after the second
-What's the deal?
+q) If the value of the spring's elastic constant $k$ is changed to any different value $k'$, how far will the mass $M_1$ travel after the second collision?
 
-Aid:
+Aids:
 
-The energy 'stored' by a spring undergoing $x$ compression
-is given by $E_r = \tfrac{1}{2}k(\Delta x)^2$
+The "stored" energy of a spring undergoing a compression of $x$ is given by $E_r = \tfrac{1}{2}k(\Delta x)^2$
 
-The dynamic brushing force is given by $F_d = cN$ where $N$ is the force
-of normal reaction to the movement surface, applied to the body.
+The dynamic friction force is given by $F_d = cN$, where $N$ is the normal reaction force to the surface of motion, applied to the body.
 
-In an elastic shock the linear momentum and kinetic energy of the system
-bodies are preserved.
+In an elastic collision, the linear momentum and the kinetic energy of the system of bodies are conserved.
 
-The data:
+Data:
 
-$M_1 = M_2 = 1\ \text{kg}$
-$H = 5\ \text{m}$
- $c = 0{.}1$ (coeficiente de rozamiento dinámico)
-$d = 30\ \text{m}$
-$g = 9{.}8\ \text{m/s}^2$ (aceleración de la gravedad)
-$k = 784\ \text{N/m}$ (constante elástica del resorte)
+$M_1 = M_2 = 1\ \text{kg}$ $H = 5\ \text{m}$ $c = 0{.}1$ (dynamic friction coefficient) $d = 30\ \text{m}$ $g = 9{.}8\ \text{m/s}^2$ (acceleration due to gravity) $k = 784\ \text{N/m}$ (spring constant)
 
-Figure 1
-Answering sheet
+Figure 1 Response Sheet
 
 a)
 
@@ -458,7 +388,7 @@ q)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 2012 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,object/resistor,object/switch,object/battery,object/coil,object/magnet"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 2012 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,object/resistor,object/switch,object/battery,object/coil,object/magnet,topic/circuits,topic/thermodynamics,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -660,28 +590,15 @@ Parte 4.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema due .
+Problema 2: .
 
-Forno elettrico con controllo della temperatura.
-Si desidera riscaldare un corpo di ferro di 1 kg di massa ($M$) a una temperatura
-de $500\ ^\circ\text{C}$. Per questo è disponibile un forno elettrico con controllo della temperatura,
-che consiste in una cassa chiusa che non permette lo scambio di calore con
-l'esterno. All'interno del forno, il corpo viene posto su un supporto in acciaio di
-100 g di massa ($m$) come mostrato in figura 1.
+Forno elettrico con controllo della temperatura. Si desidera riscaldare un corpo di ferro di massa 1 kg ($M$) fino a una temperatura di $500\ ^\circ\text{C}$. A tale scopo si dispone di un forno elettrico con controllo della temperatura, il quale consiste in una cavità chiusa che non consente lo scambio di calore con l'esterno. All'interno del forno, il corpo viene collocato su un supporto d'acciaio di massa 100 g ($m$), come mostrato nella figura 1.
 
 Figura 1. Forno elettrico con controllo della temperatura.
 
-Per riscaldare il forno si utilizzano le piste di resistenza al riscaldamento che sono
-collegati a una fonte, ad una differenza di potenziale di $100\ \text{V}$, attraverso due
-(2) chiavi. Una chiave (Chiave 1, On/Off) è controllata dall'utente
-per accendere e spegnere il forno. La seconda chiave (chiave 2) è controllata da
-un termometro all'interno del forno. Entrambe le chiavi non possedono
-resistenza elettrica.
+Per riscaldare il forno si utilizzano due resistenze riscaldanti, ciascuna delle quali è collegata a una sorgente, a una differenza di potenziale di $100\ \text{V}$, tramite due (2) interruttori. Un interruttore (Interruttore 1, Acceso/Spento) è comandato dall'utente per accendere e spegnere il forno. Il secondo interruttore (Interruttore 2) è comandato da un termometro situato all'interno del forno. Entrambi gli interruttori non possiedono resistenza elettrica.
 
-Parte 1
-Il circuito primario, di cui fanno parte le resistenze di riscaldamento, è
-mostra la figura 2. I valori delle resistenze utilizzati sono:
-di seguito riportate,
+Parte 1 Il circuito primario, di cui fanno parte le resistenze riscaldanti, è mostrato nella figura 2. I valori delle resistenze utilizzate sono i seguenti,
 
 $R_1 = R_2 = 60\ \Omega$
 
@@ -689,125 +606,88 @@ $R_3 = R_4 = 100\ \Omega$
 
 $R_5 = R_6 = 60\ \Omega$
 
-Figura 2 Circuito primario.
+Figura 2. Circuito primario.
 
 1. Qual è la resistenza equivalente del circuito?
 
 Nel caso in cui entrambe le chiavi siano collegate,
 
-2. Che corrente circola attraverso la sorgente?
+2. Quale corrente circola nella sorgente?
 
-3. Che corrente circola per ciascuna delle resistenze?
+3. Quale corrente scorre attraverso ciascuna delle resistenze?
 
-4. Che potenza dissipa tutte le resistenze insieme?
+4. Quale potenza dissipano tutte le resistenze complessivamente?
 
-5. Supponiamo che quando si accende il forno la temperatura iniziale di tutto
-il sistema (forno- supporto- corpo di ferro) è di $20\ ^\circ\text{C}$,
-il sistema raggiunge la temperatura desiderata di $500\ ^\circ\text{C}$? Sprezzi il caldo
-Assorbita dall'aria, dalle resistenze e dal termometro. Il calore specifico del
-Il ferro è $c_{p,\text{Fe}} = 0{,}450\ \text{kJ}\,\text{kg}^{-1}\,^\circ\text{C}^{-1}$ e quello dell'acciaio è $c_{p,\text{acero}} = 0{,}447\ \text{kJ}\,\text{kg}^{-1}\,^\circ\text{C}^{-1}$.
+5. Si supponga che, nel momento in cui si accende il forno, la temperatura iniziale di tutto
+Il sistema (forno - supporto - corpo di ferro) è di $20\ ^\circ\text{C}$; quanto tempo impiega il sistema a raggiungere la temperatura desiderata di $500\ ^\circ\text{C}$? Si trascuri il calore assorbito dall'aria, dalle resistenze e dal termometro. Il calore specifico del ferro è $c_{p,\text{Fe}} = 0{,}450\ \text{kJ}\,\text{kg}^{-1}\,^\circ\text{C}^{-1}$ e quello dell'acciaio è $c_{p,\text{acero}} = 0{,}447\ \text{kJ}\,\text{kg}^{-1}\,^\circ\text{C}^{-1}$.
 
 Parte 2
 
-Il termometro connesso alla chiave 2 è un bimetalico formato da due lamine
-di metallo, strettamente unito tra loro, mediante un adesivo isolante elettrico,
-come mostrato in figura 3a. Uno degli estremi del bimetallico è fisso in
-una posizione data, a una distanza $h$ da un connettore, l'altra estremità è
-- E' libero.
-Una lamina è di argento, il cui coefficiente di dilatazione lineare è
- $\alpha_1 = 2{,}0\times10^{-5}\ ^\circ\text{C}^{-1}$, y la otra es de invar cuyo coeficiente de dilatación lineal es
- $\alpha_2 = 0{,}4\times10^{-5}\ ^\circ\text{C}^{-1}$. A $20\ ^\circ\text{C}$ di temperatura, entrambe le lamiere hanno una lunghezza
-$L_0 = 10\ \text{cm}$, uno spessore $e = 1\ \text{mm}$ e uno largo $d = 1\ \text{mm}$. Quando la temperatura del
-bimetallico cambia, le lastre si piegano perché hanno diverse
-i coefficienti di dilatazione lineare e che sono strettamente legati tra loro. Ogni
-la lamina si piega lungo una radius di circonferenza $R_1$ e $R_2$,
-rispettivamente, come illustrato in figura 3b. Supponiamo che le foglie non
-si verificano variazioni di spessore e di larghezza (la loro dilatazione è sconsiderata) e
-che la dilatation della linea centrale di ciascuna lamina soddisfi:
+Il termometro collegato alla valvola 2 è un termometro bimetallico costituito da due lamine metalliche unite saldamente tra loro mediante una colla isolante elettrica, come mostrato nella figura 3a. Uno degli estremi del bimetallo è fissato in una posizione data, a una distanza $h$ da un connettore; l'altro estremo è libero. Una lamina è d'argento, il cui coefficiente di dilatazione lineare è $\alpha_1 = 2{,}0\times10^{-5}\ ^\circ\text{C}^{-1}$, e l'altra è d'invar, il cui coefficiente di dilatazione lineare è $\alpha_2 = 0{,}4\times10^{-5}\ ^\circ\text{C}^{-1}$. A una temperatura di $20\ ^\circ\text{C}$, entrambe le lamine hanno una lunghezza di $L_0 = 10\ \text{cm}$, uno spessore di $e = 1\ \text{mm}$ e una larghezza di $d = 1\ \text{mm}$. Quando la temperatura del bimetallo cambia, le lamine si piegano perché hanno coefficienti di dilatazione lineare diversi e sono unite saldamente tra loro. Ciascuna lamina si piega lungo una circonferenza di raggio $R_1$ e $R_2$, rispettivamente, come mostrato nella figura 3b. Si supponga che le lamine non subiscano variazioni di spessore né di larghezza (la loro dilatazione è trascurabile) e che la dilatazione della linea centrale di ciascuna lamina soddisfi:
 
 $$L = L_0(1 + \alpha\,\Delta T) \quad (1)$$
 
-Figura 3 Bimetalico.
+Figura 3. Bimetallico.
 
 Quando il forno ha raggiunto la temperatura desiderata di $500\ ^\circ\text{C}$:
 
 6. Qual è la lunghezza di ciascuna lamina del bimetallico (linea centrale)?
 
-7. Qual è il valore dei raggi $R_1$ e $R_2$?
+7. Quali sono i valori dei raggi $R_1$ e $R_2$?
 
-8. Qual è il valore dell'angolo $\theta$ (angolo sostenuto tra le estremità del
+8. Quale valore assume l'angolo $\theta$ (Angolo sotteso tra le estremità del
 bimetallico)?
 
-9. A che distanza ($h$) si deve collocare il connettore A per poter contattare
-il bimetallico?
+9. A quale distanza ($h$) bisogna posizionare il connettore A affinché entri in contatto con
+l'elemento bimetallico?
 
 Parte 3
 
-Quando il bimetallico tocca il connettore A, viene attivato il circuito di controllo che
-si attiva la seconda chiave che viene schematizzata nella figura 4. Il circuito è
-formado por una pila, con una diferencia de potencial $\varepsilon = 1\ \text{mV}$, y una bobina de
-100 giri, a radio $r = 10\ \text{cm}$ e con resistenza elettrica $R_B = 8{,}5\ \text{m}\Omega$. La
-la bobina ha un nucleo di magneticità di permissività $\mu = 200\mu_0$ e $\mu_0$ è la
-la permisibilità magnetica del vuoto.
+Quando il bimetallico tocca il connettore A, si attiva il circuito di controllo che aziona il secondo interruttore schematicamente rappresentato nella figura 4. Il circuito è costituito da una pila, con una differenza di potenziale $\varepsilon = 1\ \text{mV}$, e da una bobina di 100 spire, di raggio $r = 10\ \text{cm}$ e con una resistenza elettrica $R_B = 8{,}5\ \text{m}\Omega$. La bobina possiede un nucleo di permeabilità magnetica $\mu = 200\mu_0$, essendo $\mu_0$ la permeabilità magnetica del vuoto.
 
-Figura 4 Circuito di controllo.
+Figura 4. Circuito di controllo.
 
-10. Calcolare la resistenza elettrica presente tra le estremità del bimetallico
-quando è a una temperatura di $20\ ^\circ\text{C}$ (supponiamo che il contatto elettrico sia
-(Gli effetti di questo prodotto sono uniformemente esposti su ogni estremità del bimetallo).
+10. Calcoli la resistenza elettrica che il bimetallico presenta tra le sue estremità.
+quando si trova a una temperatura di $20\ ^\circ\text{C}$ (si supponga che il contatto elettrico avvenga uniformemente su ciascuna estremità del bimetallico).
 
-11. Supponendo che la resistenza elettrica tra le estremità del bimetallico non sia
-cambia con la temperatura, calcola il corrente elettrica che circola nel circuito
-di controllo.
+11. Supponendo che la resistenza elettrica tra le estremità del bimetallico non
+Cambia con la temperatura; calcola la corrente elettrica che circola nel circuito di controllo.
 
-12. Calcolare il modulo del campo magnetico $B$ che si trova al centro di
+12. Calcoli il modulo del campo magnetico $B$ che si stabilisce al centro di
 la bobina
 
-13. Qual è la temperatura massima a cui può essere usato il forno senza che
+13. Qual è la temperatura massima a cui il forno può essere utilizzato senza che
 Il sistema di controllo della temperatura ha problemi?
 
 Parte 4
 
-La figura 5 mostra un schema della parte meccanica della chiave 2 (le chiavi di comando)
-i terminali $B_1$ e $B_2$ sono collegati al circuito di resistenza al riscaldamento).
+Nella figura 5 è mostrato uno schema della parte meccanica della chiave 2 (i morsetti $B_1$ e $B_2$ sono collegati al circuito delle resistenze riscaldanti).
 
-Il dispositivo è costituito da un magnete permanente soggetto all'estremità di una
-una barra di lunghezza $D = 4\ \text{cm}$, che può ruotare rispetto a un punto fisso p, e per
-una molla di costante elastica $k = 0{,}2\ \text{N}\,\text{m}^{-1}$, che collega l'asta a una
-struttura rigida. La molla è collegata all'asta a una distanza $d = 2\ \text{cm}$
-di cui al punto p. Sia l'immagine che la molla si muovono senza rughe all'interno di
-Guida orizzontale (parallelamente al suolo) che non consente di modificare le loro
-direzioni di movimento.
+Il dispositivo è costituito da un magnete permanente fissato all'estremità di una sbarra di lunghezza $D = 4\ \text{cm}$, la quale può ruotare rispetto a un punto fisso p, e da una molla di costante elastica $k = 0{,}2\ \text{N}\,\text{m}^{-1}$, che collega la sbarra a una struttura rigida. Detta molla è collegata alla sbarra a una distanza $d = 2\ \text{cm}$ dal punto p. Sia il magnete sia la molla si muovono senza attrito all'interno di guide orizzontali (parallele al suolo) che non permettono loro di modificare le proprie direzioni di movimento.
 
-Quando non circola corrente attraverso la bobina, il magnete viene attratto verso il connettore C
-- La molla. In questa situazione (caldazione accesa), la lunghezza del
-La molla è il 1% più lunga della sua lunghezza naturale.
+Quando la bobina non è percorsa da corrente, la calamita viene attratta verso il connettore C dalla molla. In questa situazione (riscaldatore acceso), la lunghezza della molla è superiore del 1% rispetto alla sua lunghezza naturale.
 
-Quando si circola corrente attraverso la bobina, il campo magnetico $B$ prodotto dalla bobina
-la bobina attira l'immagine, superando la resistenza imposta dalla molla. Di questa
-modo in cui il circuito di riscaldamento si apre (caldazione spenta). Quando questo
-La molla è il 1% più lunga della sua lunghezza naturale.
+Quando la corrente scorre nella bobina, il campo magnetico $B$ prodotto dalla bobina attrae il magnete, vincendo la resistenza imposta dalla molla. In questo modo il circuito di riscaldamento si apre (riscaldatore spento). Quando ciò accade, la molla si allunga di 1 cm rispetto alla sua lunghezza naturale.
 
-Figura 5 Schema chiave 2.
+Figura 5. Schema chiave 2.
 
-14. Determina la magnitudine della forza magnetica tra il magnete permanente e la
-bobina quando il circuito di riscaldamento è aperto. Realizza un schema della
-La situazione.
+14. Determina l'intensità della forza magnetica tra il magnete permanente e la
+Bobina quando il circuito di riscaldamento è aperto. Realizzi uno schema della situazione.
 
-15. Se si inverte la pila nel circuito, il controllo della
-Temperatura?
+15. Se si inverte la pila nel circuito, il controllo di continua a funzionare?
+temperatura?
 
-Costante.
+Costanti.
 
-| Material | Calor específico $C_p$ [$\text{kJ}\,\text{kg}^{-1}\,^\circ\text{C}^{-1}$] | Coef. Dilatación Lineal $\alpha\ [^\circ\text{C}^{-1}]$ | Temp. Fusión $T_f\ [^\circ\text{C}]$ | Resistividad [$\mu\Omega\cdot\text{cm}$] |
+| Materiale | Calore specifico $C_p$ [$\text{kJ}\,\text{kg}^{-1}\,^\circ\text{C}^{-1}$] | Coeff. di dilatazione lineare $\alpha\ [^\circ\text{C}^{-1}]$ | Temp. di fusione $T_f\ [^\circ\text{C}]$ | Resistività [$\mu\Omega\cdot\text{cm}$] |
 | --- | --- | --- | --- | --- |
-| Hierro | 0.450 | $12{,}0\times10^{-6}$ | 1539 | 9.7 |
-| Acero | 0.447 | $12{,}0\times10^{-6}$ | 1400 | 20 |
-| Plata | 0.235 | $2{,}0\times10^{-6}$ | 962 | 1.6 |
+| Ferro | 0.450 | $12{,}0\times10^{-6}$ | 1539 | 9.7 |
+| Acciaio | 0.447 | $12{,}0\times10^{-6}$ | 1400 | 20 |
+| Argento | 0.235 | $2{,}0\times10^{-6}$ | 962 | 1.6 |
 | Invar | 0.120 | $0{,}4\times10^{-5}$ | 1427 | 80 |
-| Cobre | 0.385 | $1{,}7\times10^{-5}$ | 1084,62 | 1.7 |
+| Rame | 0.385 | $1{,}7\times10^{-5}$ | 1084,62 | 1.7 |
 
-Pagina di risposta
+Foglio di Risposta
 
 Parte 1.
 
@@ -857,16 +737,13 @@ Parte 4.
 
 Problem 2: .
 
-Electric furnace with temperature control.
-It is desired to heat an iron body of 1 kg mass ($M$) to a temperature of $500\ ^\circ\text{C}$. For this purpose, an electric furnace with temperature control is available, which consists of a closed box that does not allow heat exchange with the outside. Inside the furnace, the body is placed on a steel support of
-100 g mass ($m$) as shown in figure 1.
+Electric oven with temperature control. It is desired to heat an iron body with a mass of 1 kg ($M$) to a temperature of $500\ ^\circ\text{C}$. For this purpose, an electric oven with temperature control is available; the oven consists of a closed chamber that does not allow heat exchange with the outside. Inside the oven, the body is placed on a steel support with a mass of 100 g ($m$), as shown in Figure 1.
 
-Figure 1. Electric furnace with temperature control.
+Figure 1. Electric oven with temperature control.
 
-To heat the furnace, two heating resistors are used, which are connected to a source, at a potential difference of $100\ \text{V}$, through two (2) switches. One switch (Switch 1, On/Off) is controlled by the user to turn the furnace on and off. The second switch (Switch 2) is controlled by a thermometer located inside the furnace. Both switches have no electrical resistance.
+To heat the oven, two heating resistors are used; these are connected to a power source at a potential difference of $100\ \text{V}$, via two (2) switches. One switch (Switch 1, On/Off) is controlled by the user to turn the oven on and off. The second switch (Switch 2) is controlled by a thermometer located inside the oven. Neither switch has electrical resistance.
 
-Part 1
-The primary circuit, of which the heating resistors are part, is shown in figure 2. The values of the resistors used are the following,
+Part 1 The primary circuit, of which the heating resistors are part, is shown in Figure 2. The values of the resistors used are as follows,
 
 $R_1 = R_2 = 60\ \Omega$
 
@@ -878,7 +755,7 @@ Figure 2. Primary circuit.
 
 1. What is the equivalent resistance of the circuit?
 
-For the case in which both switches are closed,
+In the case where both keys are connected,
 
 2. What current flows through the source?
 
@@ -886,64 +763,68 @@ For the case in which both switches are closed,
 
 4. What power do all the resistors dissipate together?
 
-5. Suppose that when the oven is turned on, the initial temperature of the entire system (oven-support-iron body) is $20\ ^\circ\text{C}$, how long does the system take to reach the desired temperature of $500\ ^\circ\text{C}$? Neglect the heat absorbed by the air, the resistors, and the thermometer. The specific heat of iron is $c_{p,\text{Fe}} = 0{,}450\ \text{kJ}\,\text{kg}^{-1}\,^\circ\text{C}^{-1}$ and that of steel is $c_{p,\text{acero}} = 0{,}447\ \text{kJ}\,\text{kg}^{-1}\,^\circ\text{C}^{-1}$.
+5. Suppose that at the moment the oven is turned on, the initial temperature of everything
+The system (furnace - support - iron body) has a value of $20\ ^\circ\text{C}$; how long does it take for the system to reach the desired temperature of $500\ ^\circ\text{C}$? Ignore the heat absorbed by the air, the resistors, and the thermometer. The specific heat of iron is $c_{p,\text{Fe}} = 0{,}450\ \text{kJ}\,\text{kg}^{-1}\,^\circ\text{C}^{-1}$, and that of steel is $c_{p,\text{acero}} = 0{,}447\ \text{kJ}\,\text{kg}^{-1}\,^\circ\text{C}^{-1}$.
 
 Part 2
 
-The thermometer connected to switch 2 is a bimetallic strip made of two metal sheets firmly joined to each other by an electrically insulating adhesive, as shown in Figure 3a. One of the ends of the bimetallic strip is fixed in a given position, at a distance $h$ from a connector, and the other end is free.
-One sheet is made of silver, whose coefficient of linear expansion is
- $\alpha_1 = 2{,}0\times10^{-5}\ ^\circ\text{C}^{-1}$, and the other is made of invar, whose coefficient of linear expansion is
- $\alpha_2 = 0{,}4\times10^{-5}\ ^\circ\text{C}^{-1}$. At $20\ ^\circ\text{C}$ of temperature, both sheets have a length
- $L_0 = 10\ \text{cm}$, a thickness $e = 1\ \text{mm}$, and a width $d = 1\ \text{mm}$. When the temperature of the bimetallic strip changes, the sheets bend because they have different coefficients of linear expansion and because they are firmly joined to each other. Each sheet bends along a circumference of radius $R_1$ and $R_2$, respectively, as shown in Figure 3b. Assume that the sheets do not undergo any change in thickness or width (their expansion is negligible) and that the expansion of the central line of each sheet satisfies:
+The thermometer connected to valve 2 is a bimetallic one made up of two metal strips firmly bonded to each other with an electrically insulating adhesive, as shown in Figure 3a. One end of the bimetallic strip is fixed in a given position, at a distance $h$ from a connector; the other end is free. One strip is made of silver, whose linear expansion coefficient is $\alpha_1 = 2{,}0\times10^{-5}\ ^\circ\text{C}^{-1}$, and the other is made of Invar, whose linear expansion coefficient is $\alpha_2 = 0{,}4\times10^{-5}\ ^\circ\text{C}^{-1}$. At a temperature of $20\ ^\circ\text{C}$, both strips have a length of $L_0 = 10\ \text{cm}$, a thickness of $e = 1\ \text{mm}$, and a width of $d = 1\ \text{mm}$. When the temperature of the bimetallic strip changes, the strips bend because they have different linear expansion coefficients and are firmly bonded to each other. Each strip bends along a circumference of radius $R_1$ and $R_2$, respectively, as shown in Figure 3b. Suppose that the strips do not undergo any change in thickness or width (their expansion is negligible) and that the expansion of the centerline of each strip satisfies:
 
 $$L = L_0(1 + \alpha\,\Delta T) \quad (1)$$
 
-Figure 3. Bimetallic strip.
+Figure 3. Bimetallic.
 
 When the oven has reached the desired temperature of $500\ ^\circ\text{C}$:
 
-6. What is the length of each sheet of the bimetallic strip (center line)?
+6. What is the length of each blade of the bimetallic element (centerline)?
 
 7. What are the values of the radii $R_1$ and $R_2$?
 
-8. What value does the angle $\theta$ take (angle subtended between the ends of the bimetallic strip)?
+8. What value does the angle $\theta$ (Angle subtended between the ends of the
+bimetallic)?
 
-9. At what distance ($h$) must connector A be located so that it makes contact with the bimetallic strip?
+9. At what distance ($h$) must connector A be positioned so that it makes contact with
+The bimetallic one?
 
 Part 3
 
-When the bimetallic strip touches connector A, the control circuit is activated, which operates the second switch schematized in figure 4. The circuit consists of a battery, with a potential difference $\varepsilon = 1\ \text{mV}$, and a coil of
-100 turns, of radius $r = 10\ \text{cm}$ and with an electrical resistance $R_B = 8{,}5\ \text{m}\Omega$. The coil has a core of magnetic permeability $\mu = 200\mu_0$, where $\mu_0$ is the magnetic permeability of vacuum.
+When the bimetallic element contacts connector A, the control circuit is activated, causing the second switch shown in Figure 4 to operate. The circuit consists of a battery with a potential difference of $\varepsilon = 1\ \text{mV}$ and a coil with 100 turns, a radius of $r = 10\ \text{cm}$, and an electrical resistance of $R_B = 8{,}5\ \text{m}\Omega$. The coil has a core with a magnetic permittivity of $\mu = 200\mu_0$, where $\mu_0$ is the magnetic permittivity of vacuum.
 
 Figure 4. Control circuit.
 
-10. Calculate the electrical resistance presented by the bimetallic strip between its ends when it is at a temperature of $20\ ^\circ\text{C}$ (assume that the electrical contact occurs uniformly over each end of the bimetallic strip).
+10. Calculate the electrical resistance presented by the bimetallic element between its ends.
+When it is at a temperature of $20\ ^\circ\text{C}$ (assume that electrical contact occurs uniformly across each end of the bimetallic element).
 
-11. Assuming that the electrical resistance between the ends of the bimetallic strip does not change with temperature, calculate the electric current flowing through the control circuit.
+11. Assuming that the electrical resistance between the ends of the bimetallic strip does not
+It varies with temperature; calculate the electric current flowing through the control circuit.
 
-12. Calculate the magnitude of the magnetic field $B$ that is established at the center of the coil
+12. Calculate the magnitude of the magnetic field $B$ established at the center of
+the coil
 
-13. What is the maximum temperature at which the oven can be used without the temperature control system having problems?
+13. What is the maximum temperature at which the oven can be used without
+Does the temperature control system have problems?
 
 Part 4
 
 Figure 5 shows a schematic of the mechanical part of switch 2 (terminals $B_1$ and $B_2$ are connected to the heating resistor circuit).
 
-The device consists of a permanent magnet attached to the end of a rod of length $D = 4\ \text{cm}$, which can rotate about a fixed point p, and a spring with spring constant $k = 0{,}2\ \text{N}\,\text{m}^{-1}$, which connects the rod to a rigid structure. Said spring is attached to the rod at a distance $d = 2\ \text{cm}$ from point p. Both the magnet and the spring move without friction inside horizontal guides (parallel to the ground) that do not allow their directions of motion to change.
+The device consists of a permanent magnet attached to the end of a rod of length $D = 4\ \text{cm}$, which can rotate about a fixed point p, and of a spring with spring constant $k = 0{,}2\ \text{N}\,\text{m}^{-1}$ that connects the rod to a rigid structure. The spring is attached to the rod at a distance $d = 2\ \text{cm}$ from point p. Both the magnet and the spring move without friction within horizontal guides (parallel to the ground) that do not allow their directions of motion to change.
 
 When no current flows through the coil, the magnet is attracted toward connector C by the spring. In this situation (heater on), the length of the spring is 1% greater than its natural length.
 
-When current flows through the coil, the magnetic field $B$ produced by the coil attracts the magnet, overcoming the resistance imposed by the spring. In this way the heating circuit opens (heater off). When this happens, the spring stretches 1 cm with respect to its natural length.
+When current flows through the coil, the magnetic field $B$ produced by the coil attracts the magnet, overcoming the resistance exerted by the spring. In this way, the heating circuit opens (the heater is off). When this happens, the spring stretches by 1 cm relative to its natural length.
 
-Figure 5. Schematic of switch 2.
+Figure 5. Key diagram 2.
 
-14. Determine the magnitude of the magnetic force between the permanent magnet and the coil when the heating circuit is open. Draw a schematic of the situation.
+14. Determine the magnitude of the magnetic force between the permanent magnet and the
+Coil when the heating circuit is open. Draw a diagram of the situation.
 
-15. If the battery in the circuit is reversed, does the temperature control still work?
+15. If the battery in the circuit is reversed, does the control of still work?
+temperature?
 
 Constants.
 
-| Material | Specific heat $C_p$ [$\text{kJ}\,\text{kg}^{-1}\,^\circ\text{C}^{-1}$] | Linear expansion coefficient $\alpha\ [^\circ\text{C}^{-1}]$ | Melting temp. $T_f\ [^\circ\text{C}]$ | Resistivity [$\mu\Omega\cdot\text{cm}$] |
+| Material | Specific heat $C_p$ [$\text{kJ}\,\text{kg}^{-1}\,^\circ\text{C}^{-1}$] | Linear expansion coeff. $\alpha\ [^\circ\text{C}^{-1}]$ | Melting temp. $T_f\ [^\circ\text{C}]$ | Resistivity [$\mu\Omega\cdot\text{cm}$] |
 | --- | --- | --- | --- | --- |
 | Iron | 0.450 | $12{,}0\times10^{-6}$ | 1539 | 9.7 |
 | Steel | 0.447 | $12{,}0\times10^{-6}$ | 1400 | 20 |
@@ -991,9 +872,15 @@ Part 4.
 
 15.
 
+**Topic:** [[Circuits]], [[Thermodynamics]], [[Electromagnetism]]
+**Metodi:** [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ampère's Law (metodo)|Ampère's Law]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Resistor (object)|Resistor]], [[Switch (object)|Switch]], [[Battery (object)|Battery]], [[Coil (object)|Coil]], [[Magnet (object)|Magnet]]
+**Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1QnVCfOYmrIrg7Y9RLq5lceoAe7J_RulU/view)
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 2012 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,object/cylinder,object/capacitor,object/coil"></span>
+
+<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 2012 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,object/cylinder,object/capacitor,object/coil,topic/fluid-mechanics,topic/newtonian-mechanics,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -1267,28 +1154,15 @@ Notas:
 
 Problema 3: .
 
-Il salto che fu un record.
-Pochi giorni fa, l'austriaco Félix
-Baumgartner si propose di raggiungere la velocità del suono, senza alcuna assistenza meccanica, cioè senza l'uso di alcun veicolo o dispositivo meccanico che lo portasse a quella velocità. Per questo una capsula appesa a un pallone aerostatico a elio, appositamente progettata, lo collocò a una grande altezza sopra la terra, da dove si lanciò (immagine).
+Il salto che fu un record. Pochi giorni fa, l'austriaco Félix Baumgartner si propose di raggiungere la velocità del suono senza alcun ausilio meccanico, vale a dire senza l'uso di alcuna nave o dispositivo meccanico che lo portasse a tale velocità. A tal fine, una capsula appesa a un pallone aerostatico a elio, appositamente progettata, lo collocò a grande altezza sopra la Terra, da dove si lanciò (immagine).
 
-Per la progettazione di questa impresa il Sig. Baumgartner ebbe la consulenza di vari specialisti, tra cui una persona che conosce la fisica, come Lei.
-In questo problema ci proponiamo di indagare alcuni aspetti che si dovettero tenere in conto per il successo di questa avventura.
-Nel corso di tutto questo problema assumeremo che l'accelerazione di gravità sia indipendente dall'altezza, e il suo valore è $9{,}8\ \text{m/s}^2$. Supporremo anche che la velocità del suono sia costante in tutta l'atmosfera e uguale a $340\ \text{m/s}$.
+Per la progettazione di questa impresa, il sig. Baumgartner ha potuto contare sul consiglio di diversi specialisti, tra cui una persona che conosce la fisica, come Lei. In questo problema ci proponiamo di indagare alcuni aspetti che è stato necessario prendere in considerazione per il successo di questa avventura. Nel corso di tutto questo problema supporremo che l'accelerazione di gravità sia indipendente dall'altezza e che il suo valore sia $9{,}8\ \text{m/s}^2$. Supporremo inoltre che la velocità del suono sia costante in tutta l'atmosfera e pari a $340\ \text{m/s}$.
 
-a) Supponendo che la caduta fosse libera, quanto tempo impiegherebbe
-Félix a raggiungere la velocità del suono?
+a) Supponendo che la caduta fosse libera, quanto tempo ci vorrebbe a
+Félix raggiungerà la velocità del suono?
 
-b) Quale distanza percorrerebbe in quell'intervallo di tempo?
-Tuttavia, su un oggetto che cade nell'atmosfera terrestre agiscono tre forze:
-i)
-La forza di gravità, $F_g$.
-ii)
-la forza di galleggiamento, $F_e$.
-iii)
-la forza di resistenza, $F_d$.
-Le ultime due forze si oppongono alla caduta libera del corpo.
-La forza di galleggiamento è uguale in modulo al peso del fluido – in questo caso l'aria dell'atmosfera – spostato dal corpo (Principio di Archimede).
-D'altra parte la forza di resistenza, che ha la stessa direzione e verso opposto al moto dell'oggetto, ha modulo
+b) Quale distanza percorrerebbe in quel lasso di tempo?
+Tuttavia, su un oggetto che cade nell'atmosfera terrestre agiscono tre forze: i) la forza di gravità, $F_g$. ii) la forza di galleggiamento, $F_e$. iii) la forza di trascinamento, $F_d$. Le ultime due forze oppongono resistenza alla caduta libera del corpo. La forza di galleggiamento ha intensità uguale al peso del fluido – in questo caso l'aria dell'atmosfera – spostato dal corpo (principio di Archimede). D'altra parte, la forza di trascinamento, che ha la stessa direzione e verso opposto rispetto al moto dell'oggetto, ha un'intensità
 
 $$F_d = \frac{C_d\,\rho_a\,v^2\,A}{2}$$
 
@@ -1300,51 +1174,44 @@ $\rho_a$ è la densità dell'atmosfera;
 
 $v$ è la velocità del corpo in movimento;
 
-$A$ è l'area del corpo trasversale alla direzione del moto.
-Indicheremo inoltre con $\rho$ la densità del corpo e con $m$ la sua massa.
+$A$ è l'area della sezione trasversale del corpo rispetto alla direzione del moto. Indicheremo inoltre con $\rho$ la densità del corpo e con $m$ la sua massa.
 
-c) Esprima il modulo della forza di galleggiamento $F_e$, in termini della densità dell'aria e della densità e massa del corpo.
+c) Espressi la magnitudo della forza di galleggiamento $F_e$, in termini della
+Densità dell'aria e densità e massa del corpo.
 
-d) Scriva l'equazione del moto di un corpo che cade nell'atmosfera.
-Se si suppone che la densità dell'atmosfera sia costante, allora per effetto dell'azione combinata delle tre forze menzionate sopra, e dopo un certo tempo dall'inizio della caduta, il corpo raggiunge una velocità finale, nota come velocità limite.
+d) Scriva l'equazione del moto di un corpo che cade nella
+atmosfera. Se si suppone che la densità dell'atmosfera sia costante, allora, per effetto dell'azione combinata delle tre forze sopra menzionate e dopo un certo tempo dall'inizio della caduta, il corpo raggiunge una velocità finale, nota come velocità limite.
 
-e) Trovare un'espressione per la velocità limite, sotto l'ipotesi che la densità dell'atmosfera sia costante.
-Al fine di poter rispondere ad alcune delle domande poste dall'avventuriero Félix, faremo le seguenti ipotesi:
+e) Trovi un'espressione per la velocità limite, sotto l'ipotesi
+che la densità dell'atmosfera sia costante. Al fine di poter rispondere ad alcune delle domande poste dall'avventuriero Félix, faremo le seguenti ipotesi:
 
-i)
-Félix, indossando la sua tuta "spaziale", è geometricamente simile a un cilindro di raggio $r = 40\ \text{cm}$, e di altezza $l = 1{,}85\ \text{m}$, e che la sua densità è uguale a quella dell'acqua: $\rho = 1\ \text{g/cm}^3$.
+i) Félix, indossando il suo abito "spaziale", è geometricamente simile a un cilindro di raggio $r = 40\ \text{cm}$ e di altezza $l = 1{,}85\ \text{m}$, e la sua densità è uguale a quella dell'acqua: $\rho = 1\ \text{g/cm}^3$.
 
-ii)
-Il coefficiente dinamico di Félix è $C_d = 1{,}5$.
+ii) Il coefficiente dinamico di Félix è $C_d = 1{,}5$.
 
-iii)
-La densità dell'atmosfera è costante a tratti, con i valori mostrati nella seguente tabella:
+iii) La densità dell'atmosfera è costante a tratti, con i valori mostrati nella tabella seguente:
 
-| Intervallo di altezza | 0-10 (km) | 10-20 (km) | 20-30 (km) | 30-40 (km) |
+| Fascia di altitudine | 0-10 (km) | 10-20 (km) | 20-30 (km) | 30-40 (km) |
 | --- | --- | --- | --- | --- |
 | $\rho_a$ (g/cm³) | 0.0012 | 0.0006 | 0.0003 | 0.00002 |
 
-iv)
-La velocità del suono è costante in tutta l'atmosfera e uguale a $340\ \text{m/s}$.
+iv) La velocità del suono è costante in tutta l'atmosfera ed è pari a $340\ \text{m/s}$.
 
-Tenendo conto di tutte queste ipotesi e dati,
+Tenendo conto di tutte queste supposizioni e di questi dati,
 
-f) Da quali intervalli di altezza tra quelli indicati nella tabella non si dovrebbe lanciare Félix se vuole raggiungere il suo obiettivo, cioè superare la velocità del suono? Giustificare la risposta.
-La pressione atmosferica diminuisce con l'altezza secondo l'espressione
+f) A partire da quali intervalli di altitudine, tra quelli indicati nella tabella, Félix non dovrebbe essere lanciato se vuole raggiungere il proprio obiettivo, cioè superare la velocità del suono? Giustifichi la sua risposta. La pressione atmosferica diminuisce con l'altitudine secondo l'espressione
 
 $$P(h) = P_0\, e^{-h/H} \quad (1)$$
 
-dove $P_0 = 760\ \text{mmHg} = 760\ \text{Torr}$ è la pressione atmosferica a livello del mare e $H$ è una costante chiamata scala di altezza e vale $H = 8{,}42\ \text{km}$.
+dove $P_0 = 760\ \text{mmHg} = 760\ \text{Torr}$ è la pressione atmosferica al livello del mare e $H$ è una costante chiamata scala di altezza, pari a $H = 8{,}42\ \text{km}$.
 
 Nella figura allegata è rappresentata la pressione di vapore dell'acqua in funzione della temperatura. Si ricordi che la pressione di vapore è la pressione alla quale coesistono la fase liquida e la fase gassosa di una sostanza.
 
-Pressione di vapore dell'acqua. 1 Torr equivale a 1 mmHg
+Pressione di vapore dell'acqua. 1 Torr equivale a 1 mmHg.
 
-Supponga che il sangue di Félix sia praticamente acqua e si trovi a
-$36\ ^\circ\text{C}$.
-Sulla base delle informazioni fornite e usando la figura, risponda
+Supponga che il sangue di Félix sia praticamente acqua e si trovi a $36\ ^\circ\text{C}$. Sulla base delle informazioni fornite e utilizzando la figura, risponda
 
-g) quale effetto subirebbe il sangue di Félix, se non usasse una tuta adeguatamente pressurizzata al momento di lanciarsi dalla capsula?
+g) Quale effetto subirebbe il sangue di Félix se, al momento di lanciarsi dalla capsula, non indossasse una tuta adeguatamente pressurizzata?
 
 Foglio di Risposta
 
@@ -1362,35 +1229,29 @@ f)
 
 g)
 
-Istanza Nazionale
-Prova Sperimentale
+Istanza Nazionale Prova Sperimentale
 
 Introduzione:
 
-Determinazione della permettività elettrica dell'aria
-Introduzione
-Un condensatore è un dispositivo che immagazzina energia in un campo elettrico.
-Questo dispositivo è formato da due superfici conduttrici (Armature)
-separate da un mezzo dielettrico come mostrato nella Figura 1.
+Determinazione della permittività elettrica dell'aria Introduzione Un condensatore è un dispositivo che immagazzina energia in un campo elettrico. Questo dispositivo è costituito da due superfici conduttrici (piastre) separate da un mezzo dielettrico, come mostrato nella Figura 1.
 
 Figura 1. Condensatore
 
-Quando si applica una differenza di potenziale tra i "terminali" di un condensatore, le sue armature conduttrici si caricano con carica $Q$ e $-Q$ rispettivamente. Il modulo della carica $Q$ è dato da,
+Quando si applica una differenza di potenziale tra i "terminali" di un condensatore, le sue placche conduttrici si caricano con carica $Q$ e $-Q$ rispettivamente. L'entità della carica $Q$ è data da,
 
- (1)
+(1)
 
-dove $C$ è una costante denominata capacità la cui unità è il Farad [F].
-La capacità dipende dalla forma geometrica e dalle dimensioni del condensatore, e dalla permettività elettrica $\epsilon$ del mezzo che separa le armature.
+dove $C$ è una costante chiamata capacità, la cui unità è il farad [F]. La capacità dipende dalla forma geometrica e dalle dimensioni del condensatore, e dalla permittività elettrica $\epsilon$ del mezzo che separa le placche.
 
-Tra i modi di collegare condensatori ve ne sono due molto usati:
+Tra le modalità di collegamento dei condensatori, ce ne sono due molto utilizzate:
 
 -Collegamento in serie
 
 Figura 2a. Collegamento in serie
 
-La capacità $C$ di un sistema formato da due condensatori di capacità e collegati in serie (Figura 2a) è tale che:
+La capacità $C$ di un sistema costituito da due condensatori di capacità e collegati in serie (Figura 2a) è tale che:
 
- (2)
+(2)
 
 -Collegamento in parallelo
 
@@ -1402,42 +1263,44 @@ La capacità $C$ di un sistema formato da due condensatori di capacità e colleg
 
 Condensatore cilindrico
 
-In questo tipo di condensatore, le armature metalliche sono cilindri disposti in modo coassiale come mostrato nella Figura 3.
+In questo tipo di condensatore, le piastre metalliche sono cilindri disposti coassialmente come mostrato nella Figura 3.
 
 Figura 3. Condensatore cilindrico.
 
-La capacità di un condensatore cilindrico di altezza $L$ e di raggio interno ed esterno ( ), con un mezzo di permettività elettrica $\epsilon$ (vedi Figura 3) è data da:
+La capacità di un condensatore cilindrico di altezza $L$ e di raggio interno e esterno ( ), con un mezzo di permittività elettrica $\epsilon$ (vedi Figura 3) è data da:
 
- (4)
+(4)
 
 Obiettivi:
 
-- Determinare la permettività elettrica dell'aria utilizzando un condensatore cilindrico di lunghezza variabile.
+- Determinare la permittività elettrica dell'aria utilizzando un condensatore
+Cilindrico di lunghezza variabile.
 
-- Determinare il valore di induttanza $L_B$ di una bobina.
+- Determinare il valore dell'induttanza $L_B$ di una bobina.
 
-Attrezzatura:
+Squadra:
 
 Figura 4. Attrezzatura sperimentale.
 
 Parte 1: Calibrazione del trasduttore Capacità-Frequenza.
 
-Il trasduttore capacità-frequenza è un dispositivo mediante il quale si può determinare la capacità ($C$) di un condensatore attraverso la misurazione della frequenza del segnale di tensione di uscita ($V_0$).
+Il trasduttore capacità-frequenza è un dispositivo mediante il quale è possibile determinare la capacità ($C$) di un condensatore tramite la misurazione della frequenza del segnale di tensione di uscita ($V_0$).
 
 Figura 5. Schema di collegamento Trasduttore Capacità-Frequenza
 
-Lo schema del dispositivo di misurazione è mostrato nella Figura 5. La frequenza ($f$) che indica il frequenzimetro collegato ai morsetti di uscita (morsetti C-
-D) è legata alla capacità ($C$) del condensatore collegato ai morsetti di ingresso (morsetti A-B) mediante l'equazione:
+Lo schema del dispositivo di misura è mostrato nella Figura 5. La frequenza ($f$) indicata dal frequenzimetro collegato ai morsetti di uscita (morsetti C-
+D) è correlata alla capacità ($C$) del condensatore collegato ai
+morsetti di ingresso (morsetti A-B) mediante l'equazione:
 
 (5)
 
-dove e sono costanti che dipendono dalla costruzione del trasduttore.
+dove y sono costanti che dipendono dalla costruzione del trasduttore.
 
 Elementi disponibili:
 
 - Trasduttore Capacità-Frequenza.
 
-- 3 Condensatori di capacità nota con un'incertezza relativa del
+- 3 condensatori a capacità nota con un'incertezza relativa di
 10%.
 
 | Colore | Capacità [pF] |
@@ -1448,47 +1311,37 @@ Elementi disponibili:
 
 - Connettore
 
-- Frequenzimetro (Multimetro).
+- Frequenzimetro (multimetro).
 
 - Foglio millimetrato.
 
-Utilizzando gli elementi forniti determinare le costanti e .
+Utilizzando gli elementi forniti, determini le costanti e .
 
 Procedura:
 
-1.1. Collegare dispositivi di capacità nota all'ingresso del trasduttore (morsetti A -B) e determinare la frequenza del segnale di tensione di uscita (morsetti
-C-D), utilizzando il frequenzimetro. Riportare i valori misurati in una tabella (Tabella 1). Per il collegamento dei condensatori all'ingresso del trasduttore, utilizzare il connettore fornito.
+1.1. Collegare dispositivi di capacità nota all'ingresso del trasduttore (morsetti A-B) e determinare la frequenza del segnale di tensione in uscita (morsetti C-D) utilizzando il frequenzimetro. Inserire i valori misurati in una tabella (Tabella 1). Per il collegamento dei condensatori all'ingresso del trasduttore, utilizzare il connettore fornito.
 
-Note:
-- Vedere l'Allegato per il collegamento del frequenzimetro.
--
+Note: - Vedere l'allegato per il collegamento del frequenzimetro. -
+
+**Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]], [[Thermodynamics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Differential Equations (metodo)|Differential Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Capacitor (object)|Capacitor]], [[Coil (object)|Coil]]
+**Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1QnVCfOYmrIrg7Y9RLq5lceoAe7J_RulU/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
 Problem 3: .
 
-The jump that was a record.
-A few days ago, the Austrian Felix
-Baumgartner set out to reach the speed of sound, without any mechanical assistance, that is, without the use of any craft or mechanical device that would take him to that speed. To do this, a specially designed capsule hanging from a helium hot-air balloon placed him at a great height above the ground, from where he threw himself (image).
+The jump that was a record. A few days ago, the Austrian Felix Baumgartner set out to reach the speed of sound without any mechanical assistance—that is, without using any spacecraft or mechanical device to carry him to that speed. To that end, a specially designed capsule suspended from a helium balloon placed him at a great height above the ground, from where he jumped (image).
 
-For the design of this feat, Mr. Baumgartner had the advice of several specialists, among them a person who knows physics, like you.
-In this problem we propose to investigate some aspects that had to be taken into account for the successful completion of this adventure.
-Throughout this entire problem we will assume that the acceleration of gravity is independent of height, and its value is $9{,}8\ \text{m/s}^2$. We will also assume that the speed of sound is constant throughout the atmosphere and equal to $340\ \text{m/s}$.
+For the design of this feat, Mr. Baumgartner received advice from several specialists, including a person who knows physics, like you. In this problem, we intend to investigate some aspects that had to be taken into account for the successful completion of this adventure. Throughout this entire problem, we will assume that the acceleration due to gravity is independent of height and that its value is $9{,}8\ \text{m/s}^2$. We will also assume that the speed of sound is constant throughout the atmosphere and equal to $340\ \text{m/s}$.
 
-a) Assuming the fall were free, how long would it take
-Felix to reach the speed of sound?
+a) Assuming the fall were a free fall, how long would it take for
+Félix reach the speed of sound?
 
-b) What distance would it travel in that time interval?
-However, three forces act on an object falling in the Earth's atmosphere:
-i)
-The force of gravity, $F_g$.
-ii)
-the buoyant force, $F_e$.
-iii)
-the drag force, $F_d$.
-The last two forces oppose the free fall of the body.
-The buoyant force is equal in magnitude to the weight of the fluid – in this case the air of the atmosphere – displaced by the body (Archimedes' Principle).
-On the other hand, the drag force, which is in the same direction and opposite in sense to the motion of the object, has a magnitude
+b) What distance would it travel in that period of time?
+However, three forces act on an object falling into the Earth's atmosphere: i) the force of gravity, $F_g$. ii) the buoyant force, $F_e$. iii) the drag force, $F_d$. The last two forces oppose the body's free fall. The buoyant force is equal in magnitude to the weight of the fluid—in this case, the atmospheric air—displaced by the body (Archimedes' principle). On the other hand, the drag force, which acts in the same direction as the motion of the object but in the opposite sense, has a magnitude
 
 $$F_d = \frac{C_d\,\rho_a\,v^2\,A}{2}$$
 
@@ -1500,51 +1353,44 @@ $\rho_a$ is the density of the atmosphere;
 
 $v$ is the velocity of the moving body;
 
-$A$ is the area of the body transverse to the direction of motion.
-We will also denote by $\rho$ the density of the body and by $m$ its mass.
+$A$ is the cross-sectional area of the body perpendicular to the direction of motion. We will also denote the density of the body by $\rho$ and its mass by $m$.
 
-c) Express the magnitude of the buoyant force $F_e$, in terms of the density of the air and of the density and mass of the body.
+c) Express the magnitude of the buoyant force $F_e$ in terms of the
+Air density and the density and mass of the body.
 
-d) Write the equation of motion of a body falling in the atmosphere.
-If the density of the atmosphere is assumed to be constant, then due to the combined action of the three forces mentioned above, and after a certain time from the beginning of its fall, the body reaches a final velocity, known as terminal velocity.
+d) Write the equation of motion of a body falling in the
+Atmosphere. If the density of the atmosphere is assumed to be constant, then, due to the combined effect of the three forces mentioned above, and after a certain amount of time has elapsed since the body began to fall, the body attains a final velocity known as terminal velocity.
 
-e) Find an expression for the terminal velocity, under the assumption that the density of the atmosphere is constant.
-In order to be able to answer some of the questions posed by the adventurer Félix, we will make the following assumptions:
+e) Find an expression for the terminal velocity, under the assumption
+that the density of the atmosphere is constant. In order to be able to answer some of the questions raised by the adventurer Félix, we will make the following assumptions:
 
-i)
-Félix, wearing his "space" suit, is geometrically similar to a cylinder of radius $r = 40\ \text{cm}$, and height $l = 1{,}85\ \text{m}$, and that his density is equal to that of water: $\rho = 1\ \text{g/cm}^3$.
+i) Félix, wearing his "space" suit, is geometrically similar to a cylinder with radius $r = 40\ \text{cm}$ and height $l = 1{,}85\ \text{m}$, and his density is equal to that of water: $\rho = 1\ \text{g/cm}^3$.
 
-ii)
-Félix's dynamic coefficient is $C_d = 1{,}5$.
+ii) Félix's dynamic coefficient is $C_d = 1{,}5$.
 
-iii)
-The density of the atmosphere is constant in segments, with the values shown in the following table:
+iii) The density of the atmosphere is constant in segments, with the values shown in the following table:
 
 | Height range | 0-10 (km) | 10-20 (km) | 20-30 (km) | 30-40 (km) |
 | --- | --- | --- | --- | --- |
 | $\rho_a$ (g/cm³) | 0.0012 | 0.0006 | 0.0003 | 0.00002 |
 
-iv)
-The speed of sound is constant throughout the atmosphere and equal to $340\ \text{m/s}$.
+iv) The speed of sound is constant throughout the entire atmosphere and is equal to $340\ \text{m/s}$.
 
-Taking into account all these assumptions and data,
+Taking all these assumptions and data into account,
 
-f) From which of the height ranges indicated in the table should Félix not be thrown if he wants to achieve his goal, that is, to exceed the speed of sound? Justify your answer.
-Atmospheric pressure decreases with height according to the expression
+f) From which ranges of altitude among those indicated in the table should Félix not be thrown if he wants to achieve his goal, namely to exceed the speed of sound? Justify your answer. Atmospheric pressure decreases with altitude according to the expression
 
 $$P(h) = P_0\, e^{-h/H} \quad (1)$$
 
-where $P_0 = 760\ \text{mmHg} = 760\ \text{Torr}$, is the atmospheric pressure at sea level and $H$ is a constant called the scale height and equals $H = 8{,}42\ \text{km}$.
+where $P_0 = 760\ \text{mmHg} = 760\ \text{Torr}$ is the atmospheric pressure at sea level and $H$ is a constant called the scale height, with a value of $H = 8{,}42\ \text{km}$.
 
-The attached figure represents the vapor pressure of water as a function of temperature. Remember that vapor pressure is the pressure at which the liquid phase and the gaseous phase of a substance coexist.
+The attached figure shows the vapor pressure of water as a function of temperature. Remember that vapor pressure is the pressure at which the liquid phase and the gas phase of a substance coexist.
 
-Water vapor pressure. 1 Torr equals 1 mmHg
+Water vapor pressure. 1 Torr is equivalent to 1 mmHg.
 
-Assume that Félix's blood is practically water and is at
-$36\ ^\circ\text{C}$.
-Based on the information provided and using the figure, answer
+Suppose that Félix's blood is practically water and is at $36\ ^\circ\text{C}$. Based on the information provided and using the figure, respond
 
-g) what effect would Félix's blood undergo, if he did not use a properly pressurized suit at the moment of launching himself from the capsule?
+g) What effect would Félix's blood experience if he did not wear a properly pressurized suit when he ejected from the capsule?
 
 Answer Sheet
 
@@ -1562,76 +1408,72 @@ f)
 
 g)
 
-National Instance
-Experimental Test
+National Experimental Test Instance
 
 Introduction:
 
-Determination of the electric permittivity of air
-Introduction
-A capacitor is a device that stores energy in an electric field.
-This device is formed by two conductive surfaces (Plates)
-separated by a dielectric medium as shown in Figure 1.
+Determination of the Electric Permittivity of Air Introduction A capacitor is a device that stores energy in an electric field. This device consists of two conductive surfaces (plates) separated by a dielectric medium, as shown in Figure 1.
 
 Figure 1. Capacitor
 
-When a potential difference is applied between the "terminals" of a capacitor, its conductive plates become charged with charge $Q$ and $-Q$ respectively. The magnitude of the charge $Q$ is given by,
+When a potential difference is applied across the "terminals" of a capacitor, its conducting plates become charged with charges $Q$ and $-Q$, respectively. The magnitude of the charge $Q$ is given by,
 
- (1)
+(1)
 
-where $C$ is a constant called capacitance whose unit is the Farad [F].
-The capacitance depends on the geometric shape and the dimensions of the capacitor, and on the electric permittivity $\epsilon$ of the medium that separates the plates.
+where $C$ is a constant called capacitance, with the unit farad [F]. Capacitance depends on the geometric shape and dimensions of the capacitor, and on the electric permittivity $\epsilon$ of the medium separating the plates.
 
-Among the ways of connecting capacitors, two are very commonly used:
+Among the ways of connecting capacitors, two very common ones are:
 
 -Series connection
 
 Figure 2a. Series connection
 
-The capacitance $C$ of a system formed by two capacitors of capacitance and connected in series (Figure 2a) is such that:
+The capacitance $C$ of a system consisting of two capacitors of capacitance and connected in series (Figure 2a) is such that:
 
- (2)
+(2)
 
 -Parallel connection
 
 Figure 2b. Parallel connection.
 
-The capacitance $C$ of a system formed by two capacitors of capacitance and connected in parallel (Figure 2b) is:
+The capacitance $C$ of a system consisting of two capacitors of capacitance and connected in parallel (Figure 2b) is:
 
 (3)
 
 Cylindrical capacitor
 
-In this type of capacitor, the metal plates are cylinders located coaxially as shown in Figure 3.
+In this type of capacitor, the metal plates are cylinders arranged coaxially as shown in Figure 3.
 
 Figure 3. Cylindrical capacitor.
 
-The capacitance of a cylindrical capacitor of height $L$ and of internal and external radius ( ), with a medium of electrical permittivity $\epsilon$ (see Figure 3) is given by:
+The capacitance of a cylindrical capacitor of height $L$ and internal and external radii ( ), with a medium of electric permittivity $\epsilon$ (see Figure 3), is given by:
 
- (4)
+(4)
 
 Objectives:
 
-- Determine the electrical permittivity of air using a cylindrical capacitor of variable length.
+- Determine the electric permittivity of air using a capacitor
+Cylindrical, with variable length.
 
 - Determine the value of inductance $L_B$ of a coil.
 
-Equipment:
+Team:
 
-Figure 4. Experimental equipment.
+Figure 4. Experimental setup.
 
-Part 1: Calibration of the Capacitance-Frequency transducer.
+Part 1: Calibration of the Capacity-Frequency Transducer.
 
-The capacitance-frequency transducer is a device by means of which the capacitance ($C$) of a capacitor can be determined through the measurement of the frequency of the output voltage signal ($V_0$).
+The capacitance-to-frequency transducer is a device by means of which the capacitance ($C$) of a capacitor can be determined by measuring the frequency of the output voltage signal ($V_0$).
 
-Figure 5. Connection diagram Capacitance-Frequency Transducer
+Figure 5. Transducer Capacity-Frequency Connection Diagram
 
-The diagram of the measuring device is shown in Figure 5. The frequency ($f$) indicated by the frequency meter connected to the output terminals (terminals C-
-D) is related to the capacitance ($C$) of the capacitor connected to the input terminals (terminals A-B) by the equation:
+The schematic of the measuring device is shown in Figure 5. The frequency ($f$) indicated by the frequency meter connected to the output terminals (terminals C-
+D) is related to the capacitance ($C$) of the capacitor connected at the
+input terminals (A-B terminals) by means of the equation:
 
 (5)
 
-where and are constants that depend on the construction of the transducer.
+where y are constants that depend on the construction of the transducer.
 
 Available elements:
 
@@ -1650,15 +1492,18 @@ Available elements:
 
 - Frequency meter (Multimeter).
 
-- Millimeter paper.
+- Millimeter-ruled sheet.
 
 Using the provided elements, determine the constants and .
 
 Procedure:
 
-1.1. Connect devices of known capacitance to the input of the transducer (terminals A -B) and determine the frequency of the output voltage signal (terminals
-C-D), using the frequency meter. Record the measured values in a table (Table 1). For connecting the capacitors to the input of the transducer, use the provided connector.
+1.1. Connect devices of known capacitance to the transducer input (terminals A-B) and determine the frequency of the output voltage signal (terminals C-D) using the frequency meter. Enter the measured values in a table (Table 1). For connecting the capacitors to the transducer input, use the supplied connector.
 
-Notes:
-- See Annex for frequency meter connection.
--
+Notes: - See Annex for frequency meter connection. -
+
+**Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]], [[Thermodynamics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Differential Equations (metodo)|Differential Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Capacitor (object)|Capacitor]], [[Coil (object)|Coil]]
+**Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1QnVCfOYmrIrg7Y9RLq5lceoAe7J_RulU/view)

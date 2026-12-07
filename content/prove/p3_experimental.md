@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2020 · Prova 3 · Campo magnetico terrestre — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2020 · Prova 3 · Campo magnetico terrestre — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -48,11 +48,18 @@ funzione di .
 
 **function of**
 
-1) Starting from expressions (1) and (2), write a new expression showing the dependence of I as a function of .
+1) Starting from expressions (1) and (2), write a new expression that shows a dependence of I on
+function of .
+
+**Topic:** [[Magnetism]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Biot-Savart Law (metodo)|Biot-Savart Law]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/17vuUgBsxSb6yEMPxRbURk9F_rkJ3JPY8/view)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2020 · Prova 3 · Campo magnetico terrestre — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,object/battery,object/coil"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2020 · Prova 3 · Campo magnetico terrestre — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,object/battery,object/coil,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -104,15 +111,12 @@ Helmholtz
 
 <div class="qlang-split" data-lang="it"></div>
 
-2) Appunto il dispositivo, si gira il potenziometro per misurare l'intensità elettrica, Per
-Ogni valore di intensità della compassa mostra un angolo . I risultati ottenuti in un determinato
-La località spagnola è mostrata nelle fotografie raccolte in figura 3, dove le intensità sono in
-Miliamperi.
+2) Una volta montato il dispositivo, si ruota il potenziometro per effettuare misurazioni dell'intensità elettrica, I. Per
+Per ogni valore dell'intensità, la bussola mostra un angolo. I risultati ottenuti in una determinata località spagnola sono mostrati nelle fotografie riportate nella figura 3, dove le intensità sono espresse in milliampere.
 
-Trasmettere i valori riportati nella figura 3 in una tabella come segue:
+Trasferisca i valori che compaiono nella figura 3 in una tabella come la seguente:
 
-I (A)
- (o)
+I (A) (o)
 
 1
 
@@ -122,24 +126,9 @@ I (A)
 
 $\dots$
 
-Figura 2
-BH
-A
-B
-Potenzimetro
-Brugola
-Pietra
-Miliampirimetro
+Figura 2 BH A B Potenziometro Bussola Pila Milliamperometro
 
-Potenzimetro
-Brugola
-Miliampirimetro
-Pietra
-Parete di bobine
-Helmholtz
-Parete di bobine
-Helmholtz
- = 0
+Potenziometro Bussola Milliamperometro Pila Coppia di bobine di Helmholtz Coppia di bobine di Helmholtz = 0
 
 **Topic:** [[Magnetism]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -149,12 +138,12 @@ Helmholtz
 
 <div class="qlang-split" data-lang="en"></div>
 
-2) After assembling the device, the potentiometer is adjusted to take measurements of electric current, I. For each value of current, the compass shows an angle . The results obtained in a specific location in Spain are shown in the photographs collected in Figure 3, where currents are given in milliamperes.
+2) Once the device has been set up, the potentiometer is turned to take measurements of the electric current, I. For
+For each intensity value, the compass shows an angle. The results obtained at a given location in Spain are shown in the photographs included in Figure 3, where the intensities are in milliamperes.
 
-Transfer the values appearing in Figure 3 to a table as follows:
+Transfer the values shown in Figure 3 to a table like the one below:
 
-I (A)
-θ (°)
+I (A) (o)
 
 1
 
@@ -164,26 +153,19 @@ I (A)
 
 $\dots$
 
-Figure 2
-BH
-A
-B
-Potentiometer
-Compass
-Battery
-Milliammeter
+Figure 2 BH A B Potentiometer Compass Battery Milliammeter
 
-Potentiometer
-Compass
-Milliammeter
-Battery
-Helmholtz coil pair
-Helmholtz coil pair
-θ = 0
+Potentiometer Compass Milliammeter Battery Helmholtz Coil Pair Helmholtz Coil Pair = 0
+
+**Topic:** [[Magnetism]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
+**Objects:** [[Battery (object)|Battery]], [[Coil (object)|Coil]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/17vuUgBsxSb6yEMPxRbURk9F_rkJ3JPY8/view)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2020 · Prova 3 · Campo magnetico terrestre — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2020 · Prova 3 · Campo magnetico terrestre — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -220,7 +202,7 @@ Helmholtz coil pair
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Spagna 2020 · Prova 3 · Campo magnetico terrestre — Quesito 4" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Spagna 2020 · Prova 3 · Campo magnetico terrestre — Quesito 4" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -266,7 +248,7 @@ on the order axis.
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Spagna 2020 · Prova 3 · Campo magnetico terrestre — Quesito 5" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Spagna 2020 · Prova 3 · Campo magnetico terrestre — Quesito 5" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -303,7 +285,7 @@ on the order axis.
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Spagna 2020 · Prova 3 · Campo magnetico terrestre — Quesito 6" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Spagna 2020 · Prova 3 · Campo magnetico terrestre — Quesito 6" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -340,7 +322,7 @@ on the order axis.
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Spagna 2020 · Prova 3 · Campo magnetico terrestre — Quesito 7" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,object/coil"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="Spagna 2020 · Prova 3 · Campo magnetico terrestre — Quesito 7" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,object/coil,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -380,7 +362,7 @@ horizontal magnetic field, BH, at the location where the measurements have been 
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="Spagna 2020 · Prova 3 · Campo magnetico terrestre — Quesito 8" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="Spagna 2020 · Prova 3 · Campo magnetico terrestre — Quesito 8" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -429,7 +411,7 @@ P3 Solution
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="Spagna 2020 · Prova 3 · Campo magnetico terrestre — Quesito 9" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="Spagna 2020 · Prova 3 · Campo magnetico terrestre — Quesito 9" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -676,396 +658,82 @@ terrestre en esa localidad (Salamanca).
 
 <div class="qlang-split" data-lang="it"></div>
 
-1) Sostituendo (1) in (2), si ottiene:
-0
-8 tan
-5 5
-H
-N I rB
+1) Sostituendo (1) in (2) si ottiene: 0 8 tan 5 5 H N I rB
 
-Esplicitando, si ricava l'intensità in funzione dell'angolo:
-0
-5 5 ( )
-tan (3)
-8
-H rB
-I
-N
+Semplificando, otteniamo l'intensità in funzione dell'angolo: 0 5 5 ( ) tan (3) 8 H rB I N
 
-2-3) Dalla figura 3 si leggono i valori dell'intensità, convertiti da milliampere in ampere, e i valori dell'angolo ricavati dalla lettura della bussola. La terza colonna è la funzione tangente dell'angolo.
+2-3) Dalla figura 3 leggiamo i valori di intensità, convertendoli da milliampere ad ampere, e i valori dell'angolo a partire dalla lettura della bussola. La terza colonna rappresenta la tangente dell'angolo.
 
-I (A)
-(°)
-tan
-
-1
-0
-0
-0,000
-
-2
-0,86 × 10⁻²
-30
-0,577
-
-3
-1,00 × 10⁻²
-35
-0,700
-
-4
-1,21 × 10⁻²
-40
-0,839
-
-5
-1,45 × 10⁻²
-45
-1,000
-
-6
-1,71 × 10⁻²
-50
-1,192
-
-7
-2,08 × 10⁻²
-55
-1,428
-
-8
-2,55 × 10⁻²
-60
-1,732
-
-9
-3,17 × 10⁻²
-65
-2,145
-
-10
-4,13 × 10⁻²
-70
-2,747
-
-11
-5,53 × 10⁻²
-75
-3,732
-
-12
-8,20 × 10⁻²
-80
-5,671
+I (A) (o) tan 1 0 0 0,000 2 0,86 10-2 30 0,577 3 1,00 10-2 35 0,700 4 1,21 10-2 40 0,839 5 1,45 10-2 45 1,000 6 1,71 10-2 50 1,192 7 2,08 10-2 55 1,428 8 2,55 10-2 60 1,732 9 3,17 10-2 65 2,145 10 4,13 10-2 70 2,747 11 5,53 10-2 75 3,732 12 8,20 10-2 80 5,671
 
 4) Rappresentazione grafica dei punti sperimentali:
 
-A
-B
+A B 5) Tracciamo la retta che meglio si adatta ai punti del grafico. Prendiamo due punti A e B distanti che giacciono su tale retta, e a partire da essi calcoliamo la pendenza: B A B A 0,076 0,000 5,20 0,00 0,0146 A e y p x x p
 
-5) Tracciamo la retta che meglio si adatta ai punti del grafico. Scegliamo due punti A e B distanti tra loro, che appartengano a tale retta, e da essi calcoliamo la pendenza:
-B
-A
-B
-A
-0,076
-0,000
-5,20
-0,00
-0,0146 A e y y p x x p
+Si ottiene lo stesso risultato utilizzando il metodo analitico dei “minimi quadrati”.
 
-Si ottiene lo stesso risultato utilizzando il metodo analitico dei "minimi quadrati".
+6) Di seguito viene presentata una stima grafica delle rette con pendenza massima e minima che si adattano ragionevolmente ai punti sperimentali. Si noti che le rette devono passare per l'origine delle coordinate, il punto (0, 0).
 
-6) Di seguito viene presentata un'analisi grafica delle rette con pendenza massima e minima che si adattano ragionevolmente ai punti sperimentali. Si osservi che le rette devono passare per l'origine degli assi, punto (0, 0).
-
-A partire dai valori della pendenza massima e minima si ricava l'incertezza:
-Bmax
-Amax max
-Bmax
-Amax
-Bmin
-Amin min
-Bmin
-Amin max min
-0,068
-0,000
-0,0151 A
-4,50
-0,00
-0,075
-0,000
-0,0144 A
-5,20
-0,00
-0,0151
-0,0144
-2
-2
-0,0004 A e y y p x x y y p x x p p p p
+A partire dai valori della pendenza massima e minima, otteniamo l'incertezza: Bmax Amax max Bmax Amax Bmin Amin min Bmin Amin max min 0,068 0,000 0,0151 A 4,50 0,00 0,075 0,000 0,0144 A 5,20 0,00 0,0151 0,0144 2 2 0,0004 A y y p x x y y p x x p p p p
 
 Pertanto, p = 0,0146 ± 0,0004 A
 
-Bmax
-Bmin
-Amax
-Amin
+Bmax Bmin Amax Amin 7) Dall'espressione (3), ottenuta nella sezione 1, si ha che la pendenza è 0 5 5 8 H rB p N
 
-7) Dall'espressione (3), ottenuta al punto 1, si ricava che la pendenza è
-0
-5 5
-8
-H rB p
-N
+Liberiamo la componente orizzontale del campo: 0 8 (4) 5 5 H N p B r
 
-Isoliamo la componente orizzontale del campo:
-0
-8 (4)
-5 5
-H
-N p
-B r
+Con i dati dell'enunciato e la pendenza ottenuta nella sezione 5, calcoliamo il valore numerico: 7 5 -2 -1 2 5 8 4 10 185 0,0146 2,56 10 NA m 5 5 9,50 10 2,56 10 T H H B B
 
-Utilizzando i dati del testo e la pendenza calcolata al punto 5, si determina il valore numerico:
-7
-5
--2
--1
-2
-5
-8 4
-10
-185 ± 0,0146
-2,56 × 10
- NA m
-5 5
-9,50 × 10
-2,56 × 10
- T
-H
-H
-B
-B
+8) Nell'espressione (4), le uniche incertezze riguardano la pendenza, p, e il raggio, r. Pertanto,
+2 2 2 2 5 5 0,0004 0,05 2,56 10 0,0146 9,50 0,07 10 T H H H H p r B B p r B B
 
-8) Nell'espressione (4), le uniche incertezze si riferiscono alla pendenza, p, e al raggio, r. Pertanto,
-2
-2
-2
-2
-5
-5
-0,0004
-0,05
-2,56 × 10
-0,0146
-9,50
-0,07 × 10
- T
-H
-H
-H
-H p r
-B
-B p r
-B
-B
+Pertanto, BH = (2,56 ± 0,07) 10⁻⁵ T
 
-Pertanto,
-BH = (2,56 ± 0,07) × 10⁻⁵ T
+Con la media di tre misurazioni effettuate con lo strumento "magnetometro" dell'applicazione Physics Toolbox Suite, si ottiene un valore di 2,53 10-5 T per la componente orizzontale del campo magnetico terrestre in quella località (Salamanca).
 
-Il valore medio di tre misurazioni effettuate con lo strumento "magnetometro" dell'applicazione Physics Toolbox Suite è di 2,53 × 10⁻⁵ T per la componente orizzontale del campo magnetico terrestre in quella località (Salamanca).
+**Topic:** [[Magnetism]]
+**Metodi:** [[Biot-Savart Law (metodo)|Biot-Savart Law]], [[Graph Linearization (metodo)|Graph Linearization]], [[Error Propagation (metodo)|Error Propagation]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Error Propagation (competenza)|Error Propagation]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/17vuUgBsxSb6yEMPxRbURk9F_rkJ3JPY8/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-1)
-Substituting (1) into (2), we obtain:
-0
-8 tan
-5 5
-H
-N I rB
+1) Substituting (1) into (2) gives: 0 8 tan 5 5 H N I rB
 
-Solving for the current in terms of the angle:
-0
-5 5 ( )
-tan (3)
-8
-H rB
-I
-N
+Clearing, we obtain the intensity as a function of the angle: 0 5 5 ( ) tan (3) 8 H rB I N
 
-2–3) From Figure 3, we read the current values (converted from milliamperes to amperes) and the angle values obtained from compass readings. The third column is the tangent of the angle.
+2-3) From Figure 3, we read the current values, converting from milliamperes to amperes, and read the angle values from the compass reading. The third column is the tangent of the angle.
 
-I (A)
-(°)
-tan
-1
-0
-0
-0.000
-2
-0.86 × 10⁻²
-30
-0.577
-3
-1.00 × 10⁻²
-35
-0.700
-4
-1.21 × 10⁻²
-40
-0.839
-5
-1.45 × 10⁻²
-45
-1.000
-6
-1.71 × 10⁻²
-50
-1.192
-7
-2.08 × 10⁻²
-55
-1.428
-8
-2.55 × 10⁻²
-60
-1.732
-9
-3.17 × 10⁻²
-65
-2.145
-10
-4.13 × 10⁻²
-70
-2.747
-11
-5.53 × 10⁻²
-75
-3.732
-12
-8.20 × 10⁻²
-80
-5.671
+I (A) (o) tan 1 0 0 0.000 2 0.86 10-2 30 0.577 3 1.00 10-2 35 0.700 4 1.21 10-2 40 0.839 5 1.45 10-2 45 1.000 6 1.71 10-2 50 1.192 7 2.08 10-2 55 1.428 8 2.55 10-2 60 1.732 9 3.17 10-2 65 2.145 10 4.13 10-2 70 2.747 11 5.53 10-2 75 3.732 12 8.20 10-2 80 5.671
 
-4)
-Graphical representation of the experimental points:
+4) Graphical representation of the experimental points:
 
-A
-B
+A B 5) We draw the line that best fits the points on the graph. We take two distant points A and B that lie on that line, and from them we calculate the slope: B A B A 0.076 0.000 5.20 0.00 0.0146 A and y p x x p
 
-5)
-We draw the straight line that best fits the points on the graph. We select two distant points A and B lying on this line, and from them we calculate the slope:
-B
-A
-B
-A
-0.076
-0.000
-5.20
-0.00
-0.0146 A and y y p x x p
+The same result is obtained by using the analytical "least squares" method.
 
-The same result is obtained using the analytical method of "least squares".
+6) Below is a graphical estimate of the straight lines with maximum and minimum slopes that fit the experimental points reasonably well. Note that the lines must pass through the origin of the coordinate system, the point (0, 0).
 
-6)
-Next, we present a graphical estimation of the lines with maximum and minimum slopes that reasonably fit the experimental points. Note that both lines must pass through the origin, point (0, 0).
-
-From the values of maximum and minimum slope we obtain the uncertainty:
-Bmax
-Amax max
-Bmax
-Amax
-Bmin
-Amin min
-Bmin
-Amin max min
-0.068
-0.000
-0.0151 A
-4.50
-0.00
-0.075
-0.000
-0.0144 A
-5.20
-0.00
-0.0151
-0.0144
-2
-2
-0.0004 A y y p x x y y p x x p p p p
+From the values of the maximum and minimum slope, we obtain the uncertainty: Bmax Amax max Bmax Amax Bmin Amin min Bmin Amin max min 0.068 0.000 0.0151 A 4.50 0.00 0.075 0.000 0.0144 A 5.20 0.00 0.0151 0.0144 2 2 0.0004 A y y p x x y y p x x p p p p
 
 Therefore, p = 0.0146 ± 0.0004 A
 
-Bmax
-Bmin
-Amax
-Amin
+Bmax Bmin Amax Amin 7) From expression (3), obtained in section 1, it follows that the slope is 0 5 5 8 H rB p N
 
-7) From expression (3), obtained in part 1, the slope is
+We clear the horizontal component of the field: 0 8 (4) 5 5 H N p B r
 
-0
-5 5
-8
-H rB p
-N
-
-Solving for the horizontal component of the magnetic field:
-
-0
-8 (4)
-5 5
-H
-N p
-B r
-
-Using the data from the statement and the slope obtained in part 5, we compute the numerical value:
-
-7
-5
--2
--1
-2
-5
-8 4
-10
-185 ± 0.0146
-2.56 × 10
-NA m
-5 5
-9.50 × 10
-2.56 × 10
-T
-H
-H
-B
-B
+Using the data given in the statement and the slope obtained in Section 5, we calculate the numerical value: 7 5 -2 -1 2 5 8 4 10 185 0.0146 2.56 10 NA m 5 5 9.50 10 2.56 10 T H H B B
 
 8) In expression (4), the only uncertainties correspond to the slope, p, and the radius, r. Thus,
+2 2 2 2 5 5 0,0004 0,05 2,56 10 0,0146 9,50 0,07 10 T H H H H p r B B p r B B
 
-2
-2
-2
-2
-5
-5
-0.0004
-0.05
-2.56 × 10
-0.0146
-9.50
-0.07 × 10
-T
-H
-H
-H
-H p r
-B
-B p r
-B
-B
+Therefore, BH = (2.56 ± 0.07) × 10⁻⁵ T
 
-Therefore,
-BH = (2.56 ± 0.07) × 10⁻⁵ T
+Using the average of three measurements taken with the "magnetometer" tool in the Physics Toolbox Suite, a value of 2.53 × 10⁻⁵ T is obtained for the horizontal component of the Earth's magnetic field at that location (Salamanca).
 
-The average of three measurements taken with the "magnetometer" tool from the Physics Toolbox Suite yields a value of 2.53 × 10⁻⁵ T for the horizontal component of Earth's magnetic field in that location (Salamanca).
+**Topic:** [[Magnetism]]
+**Metodi:** [[Biot-Savart Law (metodo)|Biot-Savart Law]], [[Graph Linearization (metodo)|Graph Linearization]], [[Error Propagation (metodo)|Error Propagation]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Error Propagation (competenza)|Error Propagation]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/17vuUgBsxSb6yEMPxRbURk9F_rkJ3JPY8/view)

@@ -10,6 +10,11 @@ pdf: gare di altri paesi/Spagna/Samanca-locali/2014 soluciones_13_14.pdf
 cluster: Gravitazione e Astrofisica
 n_problemi: '3'
 tags:
+  - topic/gravitation
+  - topic/conservation-of-energy
+  - topic/astrophysics
+  - topic/conservation-of-momentum
+  - topic/newtonian-mechanics
   - kg/prova
   - anno/2014
   - paese/Spagna

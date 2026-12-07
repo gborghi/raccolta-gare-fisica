@@ -5,8 +5,6 @@ concept_id: method_gauss's_law
 tags:
   - graph/method
 ---
-<img class="concept-icon" src="../static/concept-icons/gausss-law-metodo.svg" alt="" loading="lazy">
-
 
 
 *Method* — **261** problemi/quesiti.

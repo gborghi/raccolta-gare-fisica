@@ -5,12 +5,10 @@ concept_id: cluster_onde_e_oscillazioni
 tags:
   - graph/cluster
 ---
-<img class="concept-icon" src="../static/concept-icons/onde-e-oscillazioni.svg" alt="" loading="lazy">
 
 
-
-*Area* — **1048** problemi · **1** topic.
+*Area* — **1041** problemi · **1** topic.
 
 ## Topic dell'area
 
-<div class="paged-list" data-src="cl/9.json" data-count="147"></div>
+<div class="paged-list" data-src="cl/9.json" data-count="140"></div>

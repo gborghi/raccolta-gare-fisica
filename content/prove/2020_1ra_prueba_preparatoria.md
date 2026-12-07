@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 2020 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Gravitazione e Astrofisica,object/projectile"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 2020 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Gravitazione e Astrofisica,object/projectile,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -47,24 +47,17 @@ impacten en la muralla.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 1
-Si spara un proiettile con un cannone verso il muro di una città che è situata a 5
-A chilometri da dove si trova il cannone. I proiettili usciranno dalla bocca del cannone con
-una velocità di 200 m/s e formando un angolo di $30^\circ$ con la linea orizzontale. Supponendo che
-il modulo di accelerazione della gravità è uguale a $10\ \text{m/s}^2$ e disprezzando l'altezza di
-la bocca del cannone:
-a) Determina i componenti verticali e orizzontali dell'accelerazione, della velocità
-e la posizione del proiettile dal momento in cui viene sparato fino all'impatto.
-b) Facciamo tutti i calcoli necessari per dimostrare che i proiettili non sono
-arrivano a colpire il muro.
+Problema 1 Se si spara un proiettile con un cannone verso le mura di una città che si trova a 5 km da dove è posizionato il cannone. I proiettili escono dalla bocca del cannone con una velocità di 200 m/s e formando un angolo di $30^\circ$ con l'orizzontale. Supponendo che il modulo dell'accelerazione di gravità sia uguale a $10\ \text{m/s}^2$ e trascurando l'altezza della bocca del cannone:
+a) Determina le componenti verticali e orizzontali dell'accelerazione, della velocità
+y: posizione del proiettile dal momento dello sparo fino all'impatto.
+b) Esegua tutti i calcoli necessari per dimostrare che i proiettili non
+Raggiungono e colpiscono la muraglia.
 
-Per raggiungere l'obiettivo di abbattere il muro si colloca il cannone su un veicolo che si
-si muove in direzione orizzontale a velocità $v_x$. Il cannone viene sparato
-Esattamente quando la loro separazione dal muro è di 5 km.
-c) Determina ora quali sono i componenti verticali e orizzontali della
-Accelerazione, velocità e posizione del proiettile.
-d) Calcolare la velocità $v_x$ del veicolo per permettere ai proiettili di
-Colpisci il muro.
+Per raggiungere l'obiettivo di abbattere la muraglia, si colloca il cannone su un veicolo che si sposta in direzione orizzontale con una velocità di $v_x$. Si spara con il cannone esattamente quando la sua distanza dalla muraglia è di 5 km.
+c) Determina ora quali sono le componenti verticali e orizzontali della
+Accelerazione, velocità e posizione per il proiettile.
+d) Calcoli quale deve essere la velocità $v_x$ del veicolo affinché i proiettili
+Colpiscono la muraglia.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -74,24 +67,17 @@ Colpisci il muro.
 
 <div class="qlang-split" data-lang="en"></div>
 
-The problem is 1
-A projectile is fired from a cannon into the wall of a city that is located 5
-Miles from where the cannon is located. The projectiles come out of the cannon's mouth with
-a speed of 200 m/s and forming an angle of $30^\circ$ with the horizontal. Assuming that
-The acceleration module of gravity is $10\ \text{m/s}^2$ and the height of the
-the mouth of the canyon:
-(a) Determine the vertical and horizontal components of acceleration, speed
-and the position of the projectile from the time it is fired until it hits.
-(b) Make all the necessary calculations to demonstrate that the projectiles are not
-They hit the wall.
+Problem 1 A projectile is fired from a cannon toward the wall of a city located 5 km from the cannon's position. The projectiles leave the muzzle of the cannon with a speed of 200 m/s and at an angle of $30^\circ$ to the horizontal. Assuming that the magnitude of the acceleration due to gravity is equal to $10\ \text{m/s}^2$ and neglecting the height of the cannon muzzle:
+a) Determine the vertical and horizontal components of acceleration and velocity
+y position of the projectile from the moment it is fired until it impacts.
+b) Perform all the necessary calculations to demonstrate that the projectiles do not
+They come to strike the wall.
 
-To achieve the goal of knocking down the wall the cannon is placed on a vehicle that is
-It moves in the horizontal direction at a speed $v_x$. The cannon is fired.
-Exactly when their separation from the wall is 5 km.
-(c) Determine now which are the vertical and horizontal components of the
-Acceleration, speed and position for the projectile.
-(d) Calculate the vehicle speed $v_x$ to allow projectiles to be fired at the ground.
-Hit the wall.
+To achieve the goal of knocking down the wall, the cannon is placed on a vehicle that moves in the horizontal direction at a speed of $v_x$. The cannon is fired exactly when its distance from the wall is 5 km.
+c) Now determine what the vertical and horizontal components of the are
+Acceleration, velocity, and position for the projectile.
+d) Calculate what $v_x$ velocity the vehicle must have so that the projectiles
+They impact the wall.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -101,7 +87,7 @@ Hit the wall.
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 2020 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Gravitazione e Astrofisica,object/spring"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 2020 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Gravitazione e Astrofisica,object/spring,topic/newtonian-mechanics,topic/conservation-of-energy,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -139,27 +125,20 @@ necesarios.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 2
-Una persona, alta 1,80 m e di massa di 100 kg, si lascia cadere nel canale di un fiume
-da una piattaforma a 50 metri di altezza. I suoi piedi sono legati all'estremità di un
-una resorte di 35 m di lunghezza naturale e costante elastica $k = 500$ N/m. L'altra estremità del
-la primavera è saldamente legata alla piattaforma. Sprezzando il ruggine con l'aria e
-supponendo $g = 10\ \text{m/s}^2$.
-a) Calcolare la distanza da piattaforma
-è la posizione di equilibrio statico del
-- Non è vero.
+Problema 2 Una persona, alta 1,80 m e con una massa di 100 kg, si lascia cadere nel letto di un fiume da una piattaforma posta a 50 m di altezza. I suoi piedi sono uniti all'estremità di una molla di lunghezza naturale 35 m e costante elastica $k = 500$ N/m. L'altra estremità della molla è saldamente legata alla piattaforma. Trascurando l'attrito con l'aria e supponendo $g = 10\ \text{m/s}^2$.
+a) Calcoli a che distanza dalla piattaforma
+È la posizione di equilibrio statico dell'uomo.
 b) Determina la velocità massima che
-colpisce l'uomo nel cadere.
-c) Calcolare la massima estensione del
-Primavera.
+Raggiunge l'uomo nella caduta.
+c) Calcoli la massima estensione del
+molla.
 d) Determina se l'uomo si bagna
-facendo tutti i calcoli che sono
-necessaria.
+Effettuando tutti i calcoli necessari.
 
 
 <!--fig:start-->
 ![[_attachments/2020_1ra_prueba_preparatoria/2020_1ra_prueba_preparatoria_p3_f1.png]]
-*persona che salta in fiume*
+*persona che salta in un fiume*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]], [[Oscillations & Waves]]
@@ -181,10 +160,14 @@ d) Determine whether the man gets wet by making all necessary calculations.
 ![[_attachments/2020_1ra_prueba_preparatoria/2020_1ra_prueba_preparatoria_p3_f1.png]]
 *persona che salta in un fiume*
 <!--fig:end-->
+**Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]], [[Oscillations & Waves]]
+**Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Hooke's Law (metodo)|Hooke's Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Spring (object)|Spring]]
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 2020 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Gravitazione e Astrofisica,object/pendulum,object/spring,object/block,object/ball"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 2020 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Gravitazione e Astrofisica,object/pendulum,object/spring,object/block,object/ball,topic/newtonian-mechanics,topic/conservation-of-momentum,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -352,157 +335,91 @@ $v_x = \dfrac{5000\ \text{m}}{t_{f2}} - v_0 \cos(\alpha) = 76{,}795\ \text{m/s}$
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 3
-Una bambina arma il dispositivo che viene mostrato nella figura. Questo è composto da un
-pendolo formato da una massa puntante $m_1$ che è sospesa da un filo di massa
-scarsa e lunga $l_0$. Il pendolo si libera con il filo in posizione orizzontale e quando
-la massa raggiunge la parte inferiore del suo percorso colpisce elasticamente con un altro corpo $m_2$.
-Il corpo $m_2$ scivola una distanza $d$ sulla superficie orizzontale senza rottura fino a
-colpisce con una sorgente di costante elastica $k$ che si comprime fino a che si ferma. Poi
-la primavera si espandono facendo tornare il corpo verso il pendolo.
-a) Descriva qualitativamente il movimento dei corpi che li compongono
+Problema 3 Una bambina monta il dispositivo mostrato nella figura. Questo è composto da un pendolo formato da una massa puntiforme $m_1$, la quale è sospesa a un filo di massa trascurabile e lunghezza $l_0$. Il pendolo viene lasciato andare con il filo in posizione orizzontale e, quando la massa raggiunge la parte inferiore della sua traiettoria, urta elasticamente un altro corpo $m_2$. Il corpo $m_2$ scorre per una distanza $d$ sulla superficie orizzontale priva di attrito fino a impattare contro una molla di costante elastica $k$, compressa dal corpo fino all'arresto. Successivamente la molla si espande, facendo sì che il corpo torni verso il punto in cui si trova il pendolo.
+a) Descriva qualitativamente quale sarà il moto dei corpi che compongono
 il sistema.
-- **B.** Determina la velocità dei corpi dopo l'impatto.
-- **C.** Calcola la massima compressione della sorgente quando $m_2$ colpisce.
-- **D.** Determina quanto tempo ci vorrà per $m_2$ tornare alla posizione iniziale.
-- **E.** Indicare se il movimento di questo sistema sarà periodico e, se è così, analizzare
-se si può determinare il periodo di tale movimento e quale sarebbe il suo valore.
+- **B.** Determina la velocità dei corpi dopo l'urto.
+- **C.** Calcola quale sarà la massima compressione della molla quando $m_2$ la urterà.
+- **D.** Determina il tempo che $m_2$ impiegherà per tornare nuovamente nella posizione iniziale.
+- **E.** Si determini se il moto di questo sistema sarà periodico e, in caso affermativo, si analizzi
+Si può determinare il periodo di questo moto e quale sarebbe il suo valore?
 
-Data: $m_1 = m_2 = 5$ kg; $l_0 = 5$ m; $d = 50$ m; $k = 125$ N/m e $g = 10\ \text{m/s}^2$.
+Dati: $m_1 = m_2 = 5$ kg; $l_0 = 5$ m; $d = 50$ m; $k = 125$ N/m e $g = 10\ \text{m/s}^2$.
 
 Caduta libera e rimbalzi
 
-Parte I
-Introduzione
-Quando una palla rimbalza su una superficie rigida, la componente di velocità
-Perpendicolare alla superficie inverte il senso e diminuisce il valore, mentre la superficie
-la componente parallela è costante. Cioè, se la velocità del pallone prima
-di colpo è $\vec{v}$ e dopo il colpo è $\vec{u}$,
+Prima Parte Introduzione Quando una palla rimbalza su una superficie rigida, la componente della velocità perpendicolare alla superficie inverte il suo verso e il suo valore diminuisce, mentre la componente parallela rimane costante. Cioè, se la velocità della palla prima dell'urto è $\vec{v}$ e dopo l'urto è $\vec{u}$,
 
 $$u_x = v_x \quad (1)$$
 
 $$u_y = -e\,v_y \quad (2)$$
 
-Donde $e$ es el coeficiente de restitución con
-$0 < e < 1$.
+Dove $e$ è il coefficiente di restituzione con $0 < e < 1$.
 
-Se un pallone cade da un'altezza
-$h_0$, nei successivi rimbalzi perde energia e
-raggiunge altezze sempre più piccole fino a quando si ferma come si osserva
-in figura 1.
+Se una palla viene lasciata cadere da un'altezza $h_0$, nei rimbalzi successivi perde energia e raggiunge altezze sempre minori finché, alla fine, si ferma come si osserva nella figura 1.
 
-Figura 1: Sostenute rinfrescazioni di una palla che cade da un'altezza
-$h_0$.
+Figura 1: Rimbalzi successivi di una palla che cade da un'altezza $h_0$.
 
-Scrivendo l'equazione di movimento per la palla si può trovare che
+Scrivendo l'equazione del moto per la palla, si può scoprire che
 
 $$t_0 = \sqrt{\frac{2h_0}{g}} \quad (3)$$
 
 $$t_1 = (1 + 2e)\sqrt{\frac{2h_0}{g}} \quad (4)$$
 
-Dove $g$ è l'accelerazione della gravità.
-Obiettivo
-- Determinare il coefficiente di restituzione di una palla.
+Dove $g$ è l'accelerazione di gravità. Obiettivo: determinare il coefficiente di restituzione di una palla.
 
-Materiali
-- Palla
-- Cronometro
-- Cintura metrica
+Materiali - Palla - Cronometro - Nastro metrico
 
 Procedura
-a) Misurare il tempo
-$t_0$ y
-$t_1$ quando la palla viene lasciata cadere da un'altezza
-$h_0$. Ripeta
-le misure 10 volte per 5 altezze
-$h_0$ diversi. Determina il valore di
-$h_0$
-utilizzati nelle misurazioni.
-b) Grafico
-$t_0^2$ in funzione del
-$h_0$ e eseguire un regolazione lineare dei punti.
-c) Grafico
-$t_1^2$ in funzione del
-$h_0$ e eseguire un regolazione lineare dei punti.
-d) Sulla base delle equazioni (3) e (4) e degli aggiustamenti effettuati, determinare il valore
+a) Misura il tempo
+$t_0$ e $t_1$ quando la palla viene lasciata cadere da un'altezza $h_0$. Ripeta le misurazioni 10 volte per 5 altezze $h_0$ diverse. Determini il valore di $h_0$ utilizzati nelle misurazioni.
+b) Grafici
+$t_0^2$ in funzione di $h_0$ e effettui un adattamento lineare dei punti.
+c) Grafici
+$t_1^2$ in funzione di $h_0$ e esegua un adattamento lineare dei punti.
+d) A partire dalle equazioni (3) e (4) e dagli aggiustamenti effettuati, determini il valore
 de $e$.
 
-Parte II: Uso di un cronometro acustico (Applicazione gratuita di phyphox per
-Telefoni cellulari).
+Seconda Parte: Utilizzo di un cronometro acustico (applicazione gratuita phyphox per telefoni cellulari).
 
-Introduzione
-Si può dimostrare che il tempo
-$\Delta t_n = t_n - t_{n-1}$ che la palla passa in aria tra due
-rebot successivi è
+Introduzione Si può dimostrare che il tempo $\Delta t_n = t_n - t_{n-1}$ che la palla trascorre in aria tra due rimbalzi successivi è
 
 $$\Delta t_n = 2 t_0 e^n \quad (5)$$
 
-Dove
-$t_0$ è dato dall'equazione (3) e $n$ è il numero di rimbalzi.
+Dove $t_0$ è dato dall'equazione (3) e $n$ è il numero di rimbalzi.
 
-Prendendo logaritmo naturale su entrambi i membri dell'equazione (5) si ottiene che
+Prendendo il logaritmo naturale in entrambi i membri dell'equazione (5), si ottiene che
 
 $$\ln(\Delta t_n) = n\ln(e) + \ln(2 t_0) \quad (6)$$
 
-Quindi scegliendo come variabili $y = \ln(\Delta t_n)$ e $x = n$ si ottiene un rapporto lineare
-tra queste variabili.
+Quindi, scegliendo come variabili $y = \ln(\Delta t_n)$ e $x = n$, si ottiene una relazione lineare tra queste variabili.
 
-Obiettivo
-- Determinare il coefficiente di restituzione di una palla e l'accelerazione della palla
-gravità
+Obiettivo - Determinare il coefficiente di restituzione di una palla e l'accelerazione di gravità
 
-Materiali
-- Palla
-- Cronometro acustico (applicazione phyphox)
-- Cintura metrica
+Materiali - Palla - Cronometro acustico (applicazione phyphox) - Metro a nastro
 
 Procedura
-e) Lasciare cadere una palla da un'altezza
-$h_0$ e misurare il tempo tra i successivi rimbalzi.
-Per questo, utilizzare Temporatori > Cronometro acustico > Sequenza della
-Applicazione di phyphox.
-f) Determina l'altezza
-$h_0$ utilizzato nella misurazione.
-g) Rendi un grafico della variabile $y$ in base alla variabile $x$ proposta. Fate una
-regolazione lineare.
-h) A partire dalla pendenza e dall'ordinazione all'origine ottenuta dall'adeguamento,
-Valore di $g$ e di $e$.
+e) Lasci cadere una palla da una certa altezza
+$h_0$ e misuri il tempo tra rimbalzi successivi. A tale scopo, utilizzi l'opzione Timer > Cronometro acustico > Sequenza dell'applicazione phyphox. f) Determini l'altezza $h_0$ utilizzata nella misurazione. g) Tracci una rappresentazione grafica della variabile $y$ in funzione della variabile $x$ proposta. Esegua un adattamento lineare. h) A partire dalla pendenza e dall'ordinata all'origine ottenute dall'adattamento, determini il valore di $g$ e di $e$.
 
-Nota
-L'errore di $y = \ln(\Delta t_n)$ può essere determinato come $\sigma_y = \dfrac{\sigma_{\Delta t_n}}{\Delta t_n}$ dove $\sigma_{\Delta t_n}$ è l'errore di
-$\Delta t_n$.
+Nota: l'errore di $y = \ln(\Delta t_n)$ può essere determinato come $\sigma_y = \dfrac{\sigma_{\Delta t_n}}{\Delta t_n}$, dove $\sigma_{\Delta t_n}$ è l'errore di $\Delta t_n$.
 
-Problema teorico 1
-Pagina di risposta
-Inciso
+Problema Teorico 1 Foglio di Risposta Inciso
 
 Punteggio
 a)
-$a_x(t) = 0\ \text{m/s}^2$, $\quad a_y(t) = -g$
-$v_x(t) = v_0 \cos(\alpha)$, $\quad v_y(t) = -g\,t + v_0 \sin(\alpha)$
-$x(t) = v_0 \cos(\alpha)\,t$, $\quad y(t) = -\dfrac{g}{2}t^2 + v_0 \sin(\alpha)\,t$
-In cui $g = 10\ \text{m/s}^2$, $v_0 = 200$ m/s e $\alpha = 30^\circ$
-2
+$a_x(t) = 0\ \text{m/s}^2$, $\quad a_y(t) = -g$ $v_x(t) = v_0 \cos(\alpha)$, $\quad v_y(t) = -g\,t + v_0 \sin(\alpha)$ $x(t) = v_0 \cos(\alpha)\,t$, $\quad y(t) = -\dfrac{g}{2}t^2 + v_0 \sin(\alpha)\,t$ Dove $g = 10\ \text{m/s}^2$, $v_0 = 200$ m/s e $\alpha = 30^\circ$ 2
 b)
-$d = x(t_f) = v_0 \cos(\alpha)\,t_f = 3464{,}1\ \text{m} < 5000\ \text{m}$
-In questo modo si verifica che i proiettili non raggiungano la
-- Il muro.
-2
+$d = x(t_f) = v_0 \cos(\alpha)\,t_f = 3464{,}1\ \text{m} < 5000\ \text{m}$ In questo modo si verifica che i proiettili non arrivano fino alla cinta muraria. 2
 c)
-$a_x(t) = 0\ \text{m/s}^2$, $\quad a_y(t) = -g$
-$v_x(t) = v_0 \cos(\alpha) + v_x$, $\quad v_y(t) = -g\,t + v_0 \sin(\alpha)$
-$x(t) = [v_0 \cos(\alpha) + v_x]\,t$, $\quad y(t) = -\dfrac{g}{2}t^2 + v_0 \sin(\alpha)\,t$
-Dove i valori delle costanti sono gli stessi dei
-specificate all'articolo a).
-3
+$a_x(t) = 0\ \text{m/s}^2$, $\quad a_y(t) = -g$ $v_x(t) = v_0 \cos(\alpha) + v_x$, $\quad v_y(t) = -g\,t + v_0 \sin(\alpha)$ $x(t) = [v_0 \cos(\alpha) + v_x]\,t$, $\quad y(t) = -\dfrac{g}{2}t^2 + v_0 \sin(\alpha)\,t$ Dove i valori delle costanti sono gli stessi di quelli specificati nel punto a). 3
 d)
-$v_x = \dfrac{5000\ \text{m}}{t_{f2}} - v_0 \cos(\alpha) = 76{,}795\ \text{m/s}$
-3
+$v_x = \dfrac{5000\ \text{m}}{t_{f2}} - v_0 \cos(\alpha) = 76{,}795\ \text{m/s}$ 3
 
 
 <!--fig:start-->
 ![[_attachments/2020_1ra_prueba_preparatoria/2020_1ra_prueba_preparatoria_p4_f2.png]]
-*pendolo e massa sua molla orizzontale*
+*pendolo e massa su molla orizzontale*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]], [[Oscillations & Waves]]
@@ -636,10 +553,14 @@ $v_x = \dfrac{5000\ \text{m}}{t_{f2}} - v_0 \cos(\alpha) = 76{,}795\ \text{m/s}$
 ![[_attachments/2020_1ra_prueba_preparatoria/2020_1ra_prueba_preparatoria_p4_f2.png]]
 *pendulum and mass on horizontal spring*
 <!--fig:end-->
+**Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]], [[Oscillations & Waves]]
+**Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Spring (object)|Spring]], [[Block (object)|Block]], [[Ball (object)|Ball]]
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Argentina 2020 — Quesito 4" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Gravitazione e Astrofisica,object/projectile"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Argentina 2020 — Quesito 4" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Gravitazione e Astrofisica,object/projectile,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -737,67 +658,49 @@ Sí se moja
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 1: un proiettile viene lanciato con un cannone verso il muro di una città che è situata a 5
-A chilometri da dove si trova il cannone. I proiettili usciranno dalla bocca del cannone con una velocità
-di 200 m/s e formando un angolo di $30^\circ$ con la linea orizzontale. Supponendo che il modulo di accelerazione
-La gravità è uguale a $10\ \text{m/s}^2$ e disprezzando l'altezza della bocca del cannone:
+Problema 1: Si spara un proiettile con un cannone verso le mura di una città che si trova a 5 km da dove è posizionato il cannone. I proiettili escono dalla bocca del cannone con una velocità di 200 m/s e formando un angolo di $30^\circ$ con l'orizzontale. Supponendo che il modulo dell'accelerazione di gravità sia uguale a $10\ \text{m/s}^2$ e trascurando l'altezza della bocca del cannone:
 
-a) Determina le componenti verticali e orizzontali dell'accelerazione, della velocità e della posizione del veicolo
-proiettile dal momento in cui viene sparato fino all'impatto. (2 punti)
+a) Determina le componenti verticali e orizzontali dell'accelerazione, della velocità e della posizione del
+Proiettile, dal momento in cui viene sparato fino all'impatto. (2 punti)
 
-Tenendo conto del sistema di coordinate scelto, i componenti dei vettori sono:
+Tenendo conto del sistema di coordinate scelto, le componenti dei vettori sono:
 
-$a_x(t) = 0\ \text{m/s}^2$, $\quad a_y(t) = -g$
-$v_x(t) = v_0 \cos(\alpha)$, $\quad v_y(t) = -g\,t + v_0 \sin(\alpha)$
-$x(t) = v_0 \cos(\alpha)\,t$, $\quad y(t) = -\dfrac{g}{2}t^2 + v_0 \sin(\alpha)\,t$
+$a_x(t) = 0\ \text{m/s}^2$, $\quad a_y(t) = -g$ $v_x(t) = v_0 \cos(\alpha)$, $\quad v_y(t) = -g\,t + v_0 \sin(\alpha)$ $x(t) = v_0 \cos(\alpha)\,t$, $\quad y(t) = -\dfrac{g}{2}t^2 + v_0 \sin(\alpha)\,t$
 
-In cui $g = 10\ \text{m/s}^2$, $v_0 = 200$ m/s e $\alpha = 30^\circ$
+Da cui $g = 10\ \text{m/s}^2$, $v_0 = 200$ m/s e $\alpha = 30^\circ$
 
-b) Facciamo tutti i calcoli necessari per dimostrare che i proiettili non hanno un impatto sulla
-- Il muro.
-(2 punti)
+b) Esegua tutti i calcoli necessari per dimostrare che i proiettili non arrivano a impattare sulla
+mura. (2 punti)
 
-Per verificare questo, calcoliamo la portata del proiettile. Prima di tutto, determineremo il tempo di volo ($t_f$)
-e poi la distanza alla quale cade ($d = x(t_f)$)
+Per verificare questo, calcoleremo la gittata del proiettile. Per prima cosa determineremo il tempo di volo ($t_f$) e poi la distanza a cui cade ($d = x(t_f)$).
 
 $$y(t_f) = -\frac{g}{2}t_f^2 + v_0 \sin(\alpha)\,t_f = 0\ \text{m}$$
 
 Le soluzioni di questa equazione sono $t_1 = 0$ s e $t_2 = 20$ s, quindi $t_f = 20$ s
 
-Allora
+allora
 
 $$d = x(t_f) = v_0 \cos(\alpha)\,t_f = 3464{,}1\ \text{m} < 5000\ \text{m}$$
 
-In questo modo si verifica che i proiettili non raggiungano il muro.
+In questo modo si verifica che i proiettili non arrivino fino alle mura.
 
-Per raggiungere l'obiettivo di abbattere il muro si colloca il cannone su un veicolo che si muove in
-la direzione orizzontale con velocità $v_x$. Il cannone viene sparato esattamente quando la sua separazione da
-Il muro è di 5 km.
+Per raggiungere l'obiettivo di abbattere la muraglia, si colloca il cannone su un veicolo che si sposta in direzione orizzontale con una velocità di $v_x$. Si spara con il cannone esattamente quando la sua distanza dalla muraglia è di 5 km.
 
-c) Determina ora quali sono i componenti verticali e orizzontali dell'accelerazione, della velocità e della velocità
+c) Determina ora quali sono le componenti verticali e orizzontali dell'accelerazione, della velocità e
 posizione per il proiettile. (3 punti)
 
-I componenti sono gli stessi che prima, tranne che il componente x della velocità iniziale è stato
-aggiunge la velocità $v_x$ del veicolo, quindi
-$a_x(t) = 0\ \text{m/s}^2$, $\quad a_y(t) = -g$
-$v_x(t) = v_0 \cos(\alpha) + v_x$, $\quad v_y(t) = -g\,t + v_0 \sin(\alpha)$
-$x(t) = [v_0 \cos(\alpha) + v_x]\,t$, $\quad y(t) = -\dfrac{g}{2}t^2 + v_0 \sin(\alpha)\,t$
+Le componenti sono le stesse di prima, tranne che alla componente x della velocità iniziale viene aggiunta la velocità $v_x$ del veicolo; pertanto $a_x(t) = 0\ \text{m/s}^2$, $\quad a_y(t) = -g$ $v_x(t) = v_0 \cos(\alpha) + v_x$, $\quad v_y(t) = -g\,t + v_0 \sin(\alpha)$ $x(t) = [v_0 \cos(\alpha) + v_x]\,t$, $\quad y(t) = -\dfrac{g}{2}t^2 + v_0 \sin(\alpha)\,t$
 
-I valori delle costanti sono gli stessi di quelli specificati nell'articolo a).
+Da cui i valori delle costanti sono gli stessi di quelli specificati nel punto a).
 
-d) Calcolare la velocità $v_x$ del veicolo per far impattare le proiettili sul muro. (3
+d) Calcoli quale deve essere la velocità $v_x$ del veicolo affinché i proiettili colpiscano la muraglia. (3
 punti)
 
-Per questo, chiediamo che il raggio di lancio dei proiettili sia di 5000 m, cioè che si debba rispettare che
-per il tempo finale, che si denominerà $t_{f2}$, $x(t_{f2}) = 5000$ m e che $y(t_{f2}) = 0$ m. La seconda equazione è
-identica a quella risolta nell'articolo b), quindi il tempo di volo sarà $t_{f2} = 20$ s. Sbarazzando
-la prima equazione $v_x$ ci dà:
+A tal fine chiederemo che la gittata dei proiettili sia di 5000 m, vale a dire che si deve avere che, per il tempo finale, che indicheremo con $t_{f2}$, $x(t_{f2}) = 5000$ m e che $y(t_{f2}) = 0$ m. La seconda equazione è identica a quella che abbiamo risolto nel punto b), pertanto il tempo di volo sarà di $t_{f2} = 20$ s. Isolando $v_x$ dalla prima equazione, otteniamo:
 
 $$v_x = \frac{5000\ \text{m}}{t_{f2}} - v_0 \cos(\alpha) = 76{,}795\ \text{m/s}$$
 
-Problema teorico 2
-Pagina di risposta
-Inciso
+Problema Teorico 2 Foglio di Risposta Inciso
 
 Punteggio
 a)
@@ -805,13 +708,11 @@ $x_e = \dfrac{m g}{k} + l_0 = 37$ m
 
 3
 b)
-$v_m = 26{,}833$ m/s
-3
+$v_m = 26{,}833$ m/s 3
 c)
-La massima estensione della molla è di 49 m.
-2
+La massima estensione della molla è 49 m. 2
 d)
-Si bagna
+Sì se si bagna
 
 2
 
@@ -828,74 +729,78 @@ Si bagna
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 1: A projectile is fired from a cannon toward the wall of a city located 5 km from where the cannon is emplaced. The projectiles leave the muzzle of the cannon with a speed of 200 m/s and forming an angle of $30^\circ$ with the horizontal. Assuming that the magnitude of the acceleration due to gravity is equal to $10\ \text{m/s}^2$ and neglecting the height of the cannon muzzle:
+Problem 1: A projectile is fired from a cannon toward the wall of a city located 5 km from the cannon's position. The projectiles leave the muzzle of the cannon with a speed of 200 m/s and at an angle of $30^\circ$ to the horizontal. Assuming that the magnitude of the acceleration due to gravity is equal to $10\ \text{m/s}^2$ and neglecting the height of the cannon muzzle:
 
-a) Determine the vertical and horizontal components of the acceleration, velocity and position of the projectile from the moment it is fired until it impacts. (2 points)
+a) Determine the vertical and horizontal components of the acceleration, velocity, and position of the
+Projectile from the moment it is fired until it impacts. (2 points)
 
-Taking into account the chosen coordinate system, the components of the vectors are:
+Taking the chosen coordinate system into account, the components of the vectors are:
 
-$a_x(t) = 0\ \text{m/s}^2$, $\quad a_y(t) = -g$
-$v_x(t) = v_0 \cos(\alpha)$, $\quad v_y(t) = -g\,t + v_0 \sin(\alpha)$
-$x(t) = v_0 \cos(\alpha)\,t$, $\quad y(t) = -\dfrac{g}{2}t^2 + v_0 \sin(\alpha)\,t$
+$a_x(t) = 0\ \text{m/s}^2$, $\quad a_y(t) = -g$ $v_x(t) = v_0 \cos(\alpha)$, $\quad v_y(t) = -g\,t + v_0 \sin(\alpha)$ $x(t) = v_0 \cos(\alpha)\,t$, $\quad y(t) = -\dfrac{g}{2}t^2 + v_0 \sin(\alpha)\,t$
 
 Where $g = 10\ \text{m/s}^2$, $v_0 = 200$ m/s and $\alpha = 30^\circ$
 
-b) Perform all the necessary calculations to demonstrate that the projectiles do not reach the wall.
-(2 points)
+b) Perform all necessary calculations to demonstrate that the projectiles do not manage to strike the
+Wall. (2 points)
 
-To verify this we will calculate the range of the projectile. First we will determine the flight time ($t_f$)
-and then the distance at which it falls ($d = x(t_f)$)
+To verify this, we will calculate the projectile's range. First, we will determine the flight time ($t_f$), and then the distance at which it lands ($d = x(t_f)$).
 
 $$y(t_f) = -\frac{g}{2}t_f^2 + v_0 \sin(\alpha)\,t_f = 0\ \text{m}$$
 
-The solutions of this equation are $t_1 = 0$ s and $t_2 = 20$ s, therefore $t_f = 20$ s
+The solutions of this equation are $t_1 = 0$ s and $t_2 = 20$ s; therefore, $t_f = 20$ s
 
 then
 
 $$d = x(t_f) = v_0 \cos(\alpha)\,t_f = 3464{,}1\ \text{m} < 5000\ \text{m}$$
 
-In this way it is verified that the projectiles do not reach the wall.
+In this way, it is verified that the projectiles do not reach the wall.
 
-To achieve the objective of bringing down the wall, the cannon is placed on a vehicle that moves in the horizontal direction with a speed $v_x$. The cannon is fired exactly when its separation from the wall is 5 km.
+To achieve the goal of knocking down the wall, the cannon is placed on a vehicle that moves in the horizontal direction at a speed of $v_x$. The cannon is fired exactly when its distance from the wall is 5 km.
 
-c) Now determine the vertical and horizontal components of the acceleration, velocity, and position for the projectile. (3 points)
+c) Now determine what the vertical and horizontal components of the acceleration, velocity, and are
+Position for the projectile. (3 points)
 
-The components are the same as before except that the x-component of the initial velocity has the velocity $v_x$ of the vehicle added to it; therefore
-$a_x(t) = 0\ \text{m/s}^2$, $\quad a_y(t) = -g$
-$v_x(t) = v_0 \cos(\alpha) + v_x$, $\quad v_y(t) = -g\,t + v_0 \sin(\alpha)$
-$x(t) = [v_0 \cos(\alpha) + v_x]\,t$, $\quad y(t) = -\dfrac{g}{2}t^2 + v_0 \sin(\alpha)\,t$
+The components are the same as before, except that the velocity $v_x$ of the vehicle is added to the x-component of the initial velocity; therefore, $a_x(t) = 0\ \text{m/s}^2$, $\quad a_y(t) = -g$ $v_x(t) = v_0 \cos(\alpha) + v_x$, $\quad v_y(t) = -g\,t + v_0 \sin(\alpha)$ $x(t) = [v_0 \cos(\alpha) + v_x]\,t$, $\quad y(t) = -\dfrac{g}{2}t^2 + v_0 \sin(\alpha)\,t$
 
 Where the values of the constants are the same as those specified in item a).
 
-d) Calculate what the velocity $v_x$ of the vehicle must be for the projectiles to impact the wall. (3 points)
+d) Calculate what $v_x$ speed the vehicle must have in order for the projectiles to strike the wall. (3
+points)
 
-For this we will require that the range of the projectiles be 5000 m, that is, it must hold that at the final time, which we will call $t_{f2}$, $x(t_{f2}) = 5000$ m and that $y(t_{f2}) = 0$ m. The second equation is identical to the one we solved in item b); therefore the flight time will be $t_{f2} = 20$ s. Solving for $v_x$ from the first equation, we obtain:
+For this, we will request that the projectile range be 5000 m; that is, it must be the case that, for the final time, which we will denote as $t_{f2}$, $x(t_{f2}) = 5000$ m and that $y(t_{f2}) = 0$ m. The second equation is identical to the one we solved in item b); therefore, the flight time will be $t_{f2} = 20$ s. Solving the first equation $v_x$ for the unknown gives:
 
 $$v_x = \frac{5000\ \text{m}}{t_{f2}} - v_0 \cos(\alpha) = 76{,}795\ \text{m/s}$$
 
-Theoretical Problem 2
-Answer Sheet
-Item
+Theoretical Problem 2 Answer Sheet Subsection
 
-Score a)
+Score
+a)
 $x_e = \dfrac{m g}{k} + l_0 = 37$ m
 
-3 b)
-$v_m = 26{,}833$ m/s
-3 c)
-The maximum stretch of the spring is 49 m.
-2 d)
-Yes, it gets wet
+3
+b)
+$v_m = 26{,}833$ m/s 3
+c)
+The maximum extension of the spring is 49 m. 2
+d)
+Yes, if it gets wet
 
 2
+
 
 <!--fig:start-->
 *reference system and city wall*
 <!--fig:end-->
 
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Projectile (object)|Projectile]]
+**Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1IALwJQQhEZVrpqrjhhhHxTncvEjXdvRK/view)
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Argentina 2020 — Quesito 5" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Gravitazione e Astrofisica,object/spring"></span>
+
+<span class="atom-split" id="q05" data-atom="q05" data-title="Argentina 2020 — Quesito 5" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Gravitazione e Astrofisica,object/spring,topic/newtonian-mechanics,topic/conservation-of-energy,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -977,14 +882,11 @@ No se puede calcular
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 2: una persona di 1,80 m di altezza e 100 kg di massa si lascia cadere nel canale di un fiume da
-una piattaforma a 50 metri di altezza. I suoi piedi sono legati all'estremità di una molla di 35 m di
-lunghezza naturale e costante elastica $k = 500$ N/m. L'altra estremità della molla è saldamente legata a la
-piattaforma. Scommettere che il riscaldo con l'aria e supponendo $g = 10\ \text{m/s}^2$
+Problema 2: Una persona, alta 1,80 m e con una massa di 100 kg, si lascia cadere nel letto di un fiume da una piattaforma posta a 50 m di altezza. I suoi piedi sono uniti all'estremità di una molla di lunghezza naturale 35 m e costante elastica $k = 500$ N/m. L'altra estremità della molla è saldamente legata alla piattaforma. Trascurando l'attrito con l'aria e supponendo $g = 10\ \text{m/s}^2$
 
-a) Calcolare a che distanza di piattaforma si trova la posizione di equilibrio statico dell'uomo. (3 punti)
+a) Calcoli a che distanza dalla piattaforma si trova la posizione di equilibrio statico dell'uomo. (3 punti)
 
-Le forze che agiscono sulla persona sono il peso $P = mg$ e la forza della molla estesa $F_r = -k(x - l_0)$. In posizione di equilibrio $P + F_r = 0$
+Le forze che agiscono sulla persona sono il peso $P = mg$ e la forza della molla tesa $F_r = -k(x - l_0)$. Nella posizione di equilibrio $P + F_r = 0$
 
 $$m\,g - k(x_e - l_0) = 0$$
 
@@ -992,57 +894,41 @@ con $m = 100$ kg, $k = 500$ N/m, $l_0 = 35$ m e $g = 10\ \text{m/s}^2$. Risolven
 
 $$x_e = \frac{m g}{k} + l_0 = 37\ \text{m}$$
 
-b) Determina la velocità massima raggiunta dal uomo in caduta. (3 punti)
+b) Determina la velocità massima raggiunta dall'uomo durante la caduta. (3 punti)
 
-La velocità massima raggiunge quando passa attraverso la posizione di equilibrio. Come le forze che agiscono
-Le energie meccaniche del sistema sono conservate. In posizione iniziale, con
-L'uomo sulla piattaforma: l'energia cinetica iniziale è 0 J, l'energia potenziale della molla è 0 J, poiché
-La molla non è estesa, e l'energia potenziale gravitazionale è 0 J, per il sistema di coordinate.
-- E' stato scelto. Quindi l'energia meccanica del sistema è $E = 0$ J.
-Nella posizione di equilibrio l'energia del sistema è:
+Raggiunge la velocità massima quando passa per la posizione di equilibrio. Poiché le forze che agiscono sono conservative, l'energia meccanica del sistema si conserva. Nella posizione iniziale, con l'uomo sulla piattaforma, l'energia cinetica iniziale è 0 J, l'energia potenziale elastica della molla è 0 J, dato che la molla non è tesa, e l'energia potenziale gravitazionale è 0 J, in virtù del sistema di coordinate scelto. Pertanto, l'energia meccanica del sistema è $E = 0$ J. Nella posizione di equilibrio, l'energia del sistema è:
 
 $$E = \frac{1}{2} m\, v_m^2 + \frac{1}{2} k\,(x_e - l_0)^2 - m\,g\,x_e = 0\ \text{J}$$
 
-Sgomberando otteniamo $v_m = 26{,}833$ m/s
+Sottraendo otteniamo $v_m = 26{,}833$ m/s
 
-c) Calcolare il massimo allungamento della molla. (3 punti)
+c) Calcoli la massima estensione della molla. (3 punti)
 
-L'uomo sulla piattaforma: l'energia cinetica iniziale è 0 J, l'energia potenziale della molla è 0 J, poiché
-l'espressione dell'energia meccanica è
+La massima estensione della molla si verifica quando la velocità della persona è 0 m/s. In quella posizione, l'espressione dell'energia meccanica è
 
 $$E = \frac{1}{2} k\,(x_m - l_0)^2 - m\,g\,x_m = 0\ \text{J}$$
 
-Le soluzioni dell'equazione sono $x_{m1} = 25$ m e $x_{m2} = 49$ m. Poiché a 25 m la molla (o la corda elastica)
-non era ancora arrivata alla sua lunghezza naturale non è una soluzione valida per noi. Il
-La massima estensione della molla è di 49 m.
+Le soluzioni dell'equazione sono $x_{m1} = 25$ m e $x_{m2} = 49$ m. Poiché a 25 m la molla (o la corda elastica) non aveva ancora raggiunto la propria lunghezza naturale, tale soluzione non è valida per noi. Pertanto, la massima estensione della molla è 49 m.
 
-d) Determina se l'uomo si bagna facendo tutti i calcoli necessari. (1 punti)
+d) Determina se l'uomo si bagna effettuando tutti i calcoli necessari. (1 punto)
 
-Poiché l'altezza della persona è di 1,80 m, la molla legata ai suoi piedi ha una deformazione finale di 49.
-Il lancio è di 50 m. L'individuo si bagnerà perché si
-si immergerà circa 80 cm.
+Poiché l'altezza della persona è di 1,80 m, la molla legata ai suoi piedi ha una deformazione finale di 49 m e la distanza dalla piattaforma di lancio al fiume è di 50 m; l'individuo si bagnherà, poiché si immergerà di circa 80 cm.
 
-Problema teorico 3
-Pagina di risposta
-Inciso
+Problema Teorico 3 Foglio di Risposta Inciso
 
 Punteggio
 a)
-Spiegazione del movimento periodico e dei processi che si verificano
+Spiegazione del moto periodico e dei processi che avvengono
 
 1
 b)
-$v'_1 = 0$ m/s y $v'_2 = 10$ m/s
-3
+$v'_1 = 0$ m/s y $v'_2 = 10$ m/s 3
 c)
-$\Delta x = 2$ m.
-2
+$\Delta x = 2$ m. 2
 d)
-$t = 10{,}628$ s
-2
+$t = 10{,}628$ s 2
 e)
-Non si può calcolare
-2
+Non è possibile calcolare 2
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]], [[Oscillations & Waves]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Hooke's Law (metodo)|Hooke's Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -1052,59 +938,63 @@ Non si può calcolare
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 2: A person, 1.80 m tall and with a mass of 100 kg, is dropped into a riverbed from a platform located 50 m high. Their feet are attached to the end of a spring with a natural length of 35 m and spring constant $k = 500$ N/m. The other end of the spring is firmly tied to the platform. Neglecting air friction and assuming $g = 10\ \text{m/s}^2$
+Problem 2: A person, 1.80 m tall and weighing 100 kg, lets themselves fall into the riverbed from a platform situated 50 m above the riverbed. Their feet are attached to the end of a spring with a natural length of 35 m and a spring constant of $k = 500$ N/m. The other end of the spring is firmly tied to the platform. Neglecting air friction and assuming $g = 10\ \text{m/s}^2$
 
-a) Calculate at what distance from the platform the man's static equilibrium position is. (3 points)
+a) Calculate the distance from the platform at which the man's static equilibrium position lies. (3 points)
 
-The forces acting on the person are weight $P = mg$, and the force of the stretched spring $F_r = -k(x - l_0)$. In the equilibrium position $P + F_r = 0$
+The forces acting on the person are the weight $P = mg$ and the force of the stretched spring $F_r = -k(x - l_0)$. At the equilibrium position $P + F_r = 0$
 
 $$m\,g - k(x_e - l_0) = 0$$
 
-with $m = 100$ kg, $k = 500$ N/m, $l_0 = 35$ m and $g = 10\ \text{m/s}^2$. Solving this equation gives
+with $m = 100$ kg, $k = 500$ N/m, $l_0 = 35$ m and $g = 10\ \text{m/s}^2$. Solving this equation yields
 
 $$x_e = \frac{m g}{k} + l_0 = 37\ \text{m}$$
 
-b) Determine the maximum speed the man reaches during the fall. (3 points)
+b) Determine the maximum speed attained by the man during the fall. (3 points)
 
-He reaches maximum speed when he passes through the equilibrium position. Since the forces acting are conservative, therefore the mechanical energy of the system is conserved. In the initial position, with the man on the platform, the initial kinetic energy is 0 J, the potential energy of the spring is 0 J, since the spring is not stretched, and the gravitational potential energy is 0 J, due to the chosen coordinate system. Then the mechanical energy of the system is $E = 0$ J.
-In the equilibrium position the energy of the system is:
+It reaches its maximum speed when it passes through the equilibrium position. Since the forces acting are conservative, the mechanical energy of the system is therefore conserved. At the initial position, with the man on the platform, the initial kinetic energy is 0 J, the potential energy of the spring is 0 J because the spring is not stretched, and the gravitational potential energy is 0 J due to the chosen coordinate system. Thus, the mechanical energy of the system is $E = 0$ J. At the equilibrium position, the energy of the system is:
 
 $$E = \frac{1}{2} m\, v_m^2 + \frac{1}{2} k\,(x_e - l_0)^2 - m\,g\,x_e = 0\ \text{J}$$
 
-Solving gives $v_m = 26{,}833$ m/s
+Solving for it gives $v_m = 26{,}833$ m/s
 
-c) Calculate the maximum stretch of the spring. (3 points)
+c) Calculate the maximum extension of the spring. (3 points)
 
-The maximum stretch of the spring occurs when the person's velocity is 0 m/s. At that position the expression for the mechanical energy is
+The spring reaches its maximum extension when the person's speed is 0 m/s. At that position, the expression for the mechanical energy is
 
 $$E = \frac{1}{2} k\,(x_m - l_0)^2 - m\,g\,x_m = 0\ \text{J}$$
 
-The solutions to the equation are $x_{m1} = 25$ m and $x_{m2} = 49$ m. Since at 25 m the spring (or elastic cord) had not yet reached its natural length, it is not a valid solution for us. Therefore, the maximum stretch of the spring is 49 m.
+The solutions to the equation are $x_{m1} = 25$ m and $x_{m2} = 49$ m. Since at 25 m the spring (or elastic cord) had not yet reached its natural length, this is not a valid solution for us. Therefore, the maximum stretch of the spring is 49 m.
 
-d) Determine whether the man gets wet by making all necessary calculations. (1 point)
+d) Determine whether the man gets wet by performing all necessary calculations. (1 point)
 
-Since the person's height is 1.80 m, the spring tied to his feet has a final stretch of 49 m, and the distance from the launch platform to the river is 50 m, the individual will get wet because he will be submerged approximately 80 cm.
+Since the person's height is 1.80 m, the spring attached to their feet has a final extension of 49 m, and the distance from the launch platform to the river is 50 m; the individual will get wet because they will submerge by approximately 80 cm.
 
-Theoretical Problem 3
-Answer Sheet
-Part
+Theoretical Problem 3 Answer Sheet Subsection
 
-Score a)
-Explanation of the periodic motion and the processes that occur
+Score
+a)
+Explanation of periodic motion and the processes that occur
 
-1 b)
-$v'_1 = 0$ m/s and $v'_2 = 10$ m/s
-3 c)
-$\Delta x = 2$ m.
-2 d)
-$t = 10{,}628$ s
-2 e)
-It cannot be calculated
-2
+1
+b)
+$v'_1 = 0$ m/s y $v'_2 = 10$ m/s 3
+c)
+$\Delta x = 2$ m. 2
+d)
+$t = 10{,}628$ s 2
+e)
+2 cannot be calculated
+
+**Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]], [[Oscillations & Waves]]
+**Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Hooke's Law (metodo)|Hooke's Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Spring (object)|Spring]]
+**Fonte:** [Testo (PDF) — p.17](https://drive.google.com/file/d/1IALwJQQhEZVrpqrjhhhHxTncvEjXdvRK/view)
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Argentina 2020 — Quesito 6" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Gravitazione e Astrofisica,object/pendulum,object/spring,object/block,object/ball"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Argentina 2020 — Quesito 6" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Gravitazione e Astrofisica,object/pendulum,object/spring,object/block,object/ball,topic/newtonian-mechanics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -1816,66 +1706,64 @@ $\bar{t}$ [s] e $\sigma_{\bar{t}}$ [s] sono il tempo medio e la sua incertezza, 
 <!--fig:start-->
 **p.27** — grafico $\ln(\Delta t_n)$ in funzione di $n$
 <!--fig:end-->
+**Topic:** [[Newtonian Mechanics]], [[Oscillations & Waves]]
+**Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Error Propagation (competenza)|Error Propagation]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Spring (object)|Spring]], [[Block (object)|Block]], [[Ball (object)|Ball]]
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 3: A girl sets up the device shown in the figure. It consists of a pendulum made of a point mass $m_1$ suspended from a thread of negligible mass and length $l_0$. The pendulum is released with the thread in a horizontal position, and when the mass reaches the bottom of its trajectory it collides elastically with another body $m_2$. The body $m_2$ slides a distance $d$ on the horizontal frictionless surface until it hits a spring with spring constant $k$, which it compresses until it stops. Then the spring expands, causing the body to return to where the pendulum is.
-Data: $m_1 = m_2 = 5$ kg; $l_0 = 5$ m; $d = 50$ m; $k = 125$ N/m and $g = 10\ \text{m/s}^2$.
+Problem 3: A girl assembles the device shown in the figure. This device consists of a pendulum formed by a point mass $m_1$ suspended from a massless thread of length $l_0$. The pendulum is released with the thread in a horizontal position, and when the mass reaches the lowest point of its path, it collides elastically with another body $m_2$. The body $m_2$ slides a distance $d$ over a frictionless horizontal surface until it strikes a spring with spring constant $k$, compressing the spring until it comes to rest. The spring then expands, causing the body to return toward the position of the pendulum. Data: $m_1 = m_2 = 5$ kg; $l_0 = 5$ m; $d = 50$ m; $k = 125$ N/m and $g = 10\ \text{m/s}^2$.
 
-a) Describe qualitatively what the motion of the bodies that make up the system will be. (1 points)
+a) Describe qualitatively what the motion of the bodies that make up the system will be. (1
+points)
 
-The pendulum with mass $m_1$ descends performing circular motion. When it reaches its lowest point it collides with mass $m_2$ which is at rest. Since the collision is elastic, and both masses are equal, they will exchange their velocities and therefore mass $m_1$ will remain at rest and mass $m_2$ will begin to move with the velocity that mass $m_1$ had at the lowest point of its motion.
-Since there is no friction, mass $m_2$ will have uniform rectilinear motion until it comes into contact with the spring. Mass $m_2$ will compress the spring until it stops and then, due to the force exerted on it by the spring, it will begin to move in the opposite direction to the one it had. Since energy is conserved, it will detach from the spring with a velocity of equal magnitude, but in the opposite direction to the one it initially had. Once again it will travel the distance $d$ with uniform rectilinear motion until it collides again with mass $m_1$, once again exchanging velocities. Mass $m_2$ will remain at rest and mass
-$m_1$, since energy is conserved, will return to its initial position and everything will repeat again.
-Of course, all of this is valid if we neglect the friction of mass $m_1$ with the air and of mass $m_2$ with the floor.
+The pendulum with mass $m_1$ descends in a circular motion. When it reaches its lowest point, it collides with the mass $m_2$, which is at rest. Since the collision is elastic and both masses are equal, they will exchange their velocities; therefore, mass $m_1$ will come to rest, and mass $m_2$ will begin to move with the velocity that mass $m_1$ had at the lowest point of its motion. Because there is no friction, mass $m_2$ will undergo uniform rectilinear motion until it comes into contact with the spring. Mass $m_2$ will compress the spring until it comes to a stop and then, due to the force exerted on it by the spring, will begin to move in the opposite direction to the one in which it was moving. Since energy is conserved, it will separate from the spring with a velocity of equal magnitude but opposite direction to its initial velocity. It will again travel the distance $d$ with uniform rectilinear motion until it collides once more with mass $m_1$, again exchanging velocities. Mass $m_2$ will remain at rest, and mass $m_1$, since energy is conserved, will return to its initial position, and everything will happen again. Of course, all of this is valid provided we neglect the friction of mass $m_1$ with the air and of mass $m_2$ with the floor.
 
 b) Determine the velocity of the bodies after the collision. (3 points)
 
-First we will determine the speed with which the mass $m_1$ reaches the lowest part of the trajectory.
-Since the only force that does work on this mass is weight, the mechanical energy of the system will be conserved. Therefore
+First, we will determine the speed at which the mass $m_1$ reaches the lowest point of the trajectory. Since the only force doing work on this mass is its weight, the mechanical energy of the system will be conserved. Therefore
 
 $$E = \frac{1}{2} m\, v_1^2 = m\,g\,l_0$$
 
-Solving for it, we obtain $v_1 = 10$ m/s.
+Solving gives $v_1 = 10$ m/s.
 
-Now we analyze the collision process. In the collision, momentum is conserved, and since it is elastic, energy is also conserved; this can be summarized in the following equations:
+Now we analyze the collision process. In a collision, momentum is conserved, and since the collision is elastic, energy is also conserved; this can be summarized in the following equations:
 
 $$m_1 v_1 + m_2 v_2 = m_1 v'_1 + m_2 v'_2$$
 
-This equation states the conservation of linear momentum of the system in the collision, where $v_1 = 10$ m/s,
-$v_2 = 0$ m/s (speeds before the collision) and $v'_1$ and $v'_2$ will be the speeds of masses 1 and 2 after the collision, respectively.
+This equation expresses the conservation of the system's linear momentum in the collision in which $v_1 = 10$ m/s and $v_2 = 0$ m/s are the velocities before the collision, and $v'_1$ and $v'_2$ will be the velocities of masses 1 and 2 after the collision, respectively.
 
 $$v_1 - v_2 = -(v'_1 - v'_2)$$
 
-This equation is obtained from stating the conservation of energy of the system and is summarized by saying that in an elastic collision the relative speed of the bodies changes sign.
+This equation is derived by formulating the conservation of energy for the system, and it can be summarized by saying that in an elastic collision, the relative velocity of the bodies changes sign.
 
-Solving this system of equations gives as a result $v'_1 = 0$ m/s and $v'_2 = 10$ m/s. As we can see, they have exchanged their speeds.
+Solving this system of equations yields $v'_1 = 0$ m/s and $v'_2 = 10$ m/s. As we can see, they have exchanged their speeds.
 
 c) Calculate what the maximum compression of the spring will be when $m_2$ collides with it. (2 points)
 
-Since there is no friction, the energy of the system is conserved, and therefore the kinetic energy of the mass $m_2$ will be equal to the elastic energy of the spring at its maximum compression
+Since there is no friction, the energy of the system is conserved; therefore, the kinetic energy of mass $m_2$ will be equal to the elastic energy of the spring at its maximum compression.
 
 $$E = \frac{1}{2} m\, v'^2_2 = \frac{1}{2} K\,\Delta x^2$$
 
-Solving for it, we obtain $\Delta x = 2$ m.
+Clearing gives $\Delta x = 2$ m.
 
-d) Determine the time it will take $m_2$ to return again to the initial position.
+d) Determine the time it will take $m_2$ to return to the initial position again.
 
-The time it will take $m_2$ to return to the initial position will be the time $t_1$ it takes to travel the distance $d$ round trip plus the time $t_2$ it is in contact with the spring. Since it travels the distance $d$ round trip with the same speed magnitude, it will take the same time to go as to return.
+The time it will take $m_2$ to return to the initial position will be the time $t_1$ it takes to travel the distance $d$ back and forth, plus the time $t_2$ during which it is in contact with the spring. Since it covers the distance $d$ back and forth at the same speed magnitude, it will take the same amount of time to go as to return.
 
 $$t_1 = \frac{2d}{v'_2} = 10\ \text{s}$$
 
-The mass $m_2$ was in contact with the spring from when it was at its natural length until it reached its maximum compression plus the time it then takes to return to its natural length; and this corresponds to half the period of the spring. Then
+The mass $m_2$ was in contact with the spring from the time the spring was at its natural length until it reached its maximum compression plus the time it then took to return to its natural length; and this corresponds to half the period of the spring. So
 
 $$t_2 = \frac{1}{2}\,2\pi \sqrt{\frac{m}{k}} = 0{,}628\ \text{s}$$
 
-Then the total time it takes for mass $m_2$ to return to its initial position is $t = t_1 + t_2 = 10{,}628$ s.
+Thus, the total time it takes for mass $m_2$ to return to its initial position is $t = t_1 + t_2 = 10{,}628$ s.
 
-e) State whether the motion of this system will be periodic and, if so, analyze whether the period of this motion can be determined and what its value would be. (2 points)
-The motion of the system will be periodic and its period will be the time it takes for mass $m_2$ to return to its initial position plus the time it takes for mass $m_1$ to return to its initial position. Although we can calculate the time it takes for mass $m_2$ to return to its initial position, we cannot do the same for mass $m_1$ because the expression we know for the period of the pendulum is valid for small amplitudes and this is not the case presented to us. Therefore, with the knowledge the students have, it is not possible to calculate the period of the system.
+e) State whether the motion of this system will be periodic, and if so, analyze whether it is possible
+Determine the period of this motion and what its value would be. (2 points) The motion of the system will be periodic, and its period will be the time it takes mass $m_2$ to return to its initial position plus the time it takes mass $m_1$ to return to its initial position. Although we can calculate the time it takes mass $m_2$ to return to its initial position, we cannot do the same for mass $m_1$, since the expression we know for the period of a pendulum is valid for small amplitudes, and this is not the case presented to us. Therefore, with the knowledge that the students have, it is not possible to calculate the period of the system.
 
-We know that the equation of motion of a mathematical pendulum, assembled with a string of length
-$l$ (of negligible mass) from which a point mass of mass $m$ is suspended is:
+We know that the equation of motion of a mathematical pendulum, set up with a string of length $l$ (of negligible mass) from which a point mass $m$ is suspended, is:
 
 $$m\,l\,\frac{d^2\theta}{dt^2} = -m\,g\,\sin(\theta) \implies \frac{d^2\theta}{dt^2} = -\frac{g}{l}\sin(\theta)$$
 
@@ -1883,226 +1771,64 @@ This differential equation has no analytical solution, but if we approximate for
 
 $$\theta \ll 1 \implies \sin(\theta) \approx \theta$$
 
-Then the equation becomes:
+So the equation becomes:
 
 $$\frac{d^2\theta}{dt^2} = -\frac{g}{l}\theta$$
 
-which is that of a harmonic oscillator whose period is
+What is that of a harmonic oscillator whose period is
 
 $$T_0 = 2\pi \sqrt{\frac{l}{g}}$$
 
-A solution can be approximated for amplitudes greater than $\theta$ and for this general case the value of the period $T$ is
+A solution can be approximated for amplitudes greater than $\theta$, and in this general case the value of the period $T$ is
 
 $$T = T_0 \sum_{n=0}^{\infty} \left( \frac{(2n)!}{2^{2n}\,(n!)^2} \right)^2 \sin^{2n}\!\left(\frac{\theta}{2}\right)$$
 
-If we use this expression for our problem ($\theta = \pi/2$) and take the first 85 terms of the summation, for computational limitations, the period is
+If we use this expression for our problem ($\theta = \pi/2$) and take the first 85 terms of the summation, due to computational limitations, the period turns out to be
 
 $$T = T_0\,1{,}18034 = 1{,}48326\ \text{s}$$
 
 Therefore, the period of our system would be approximately $t = t_1 + T/2 = 10{,}74163$ s.
 
-Experimental Problem
-Answer sheet.
-First Part
+Experimental Problem Answer Sheet. First Part
 
-Item
+Inserted
 
-Score a)
-See Table 1.I
-10 pts b)
-See Table 1.II and Figure 1.1
-2 pts c)
-See Table 1.II and Figure 1.2
-2 pts d)
-$e = (0{,}54 \pm 0{,}05)$
-1 pt
+Score
+a)
+See Table 1.I, 10 points
+b)
+See Table 1.II and Figure 1.1, 2 points
+c)
+See Table 1.II and Figure 1.2, 2 points
+d)
+$e = (0{,}54 \pm 0{,}05)$ 1 pt
 
-Second Part
-Item
+Second Part Clause
 
-Score e)
-See Table 2.I
-1.5 pts f)
-$h_0 = (2{,}20 \pm 0{,}03)$ m
-0.5 pts g)
-See Figure 2.1
-1.5 pts h)
-$e = (0{,}603 \pm 0{,}003)$
+Score
+e)
+See Table 2.I 1.5 points f) $h_0 = (2{,}20 \pm 0{,}03)$ m 0.5 points g) See Figure 2.1 1.5 points h) $e = (0{,}603 \pm 0{,}003)$
 
-$g = (9{,}9 \pm 0{,}6)\ \text{m}\,\text{s}^{-2}$
-1.5 pts
-First Part.
+$g = (9{,}9 \pm 0{,}6)\ \text{m}\,\text{s}^{-2}$ 1.5 points, First Part.
 
-Table 1.I: Measurements of times $t_0$ and $t_1$ for different heights $h_0$.
-$h_0$ [cm]
-$\pm 3$ cm
-220
-188
-179
-148
-118
+Table 1.I: Measurements of times $t_0$ and $t_1$ for different heights $h_0$. $h_0$ [cm] $\pm 3$ cm 220 188 179 148 118
 
-$t_0$ [s]
-$\pm 0{,}05$ s
-$t_1$ [s]
-$\pm 0{,}05$ s
-$t_0$ [s]
-$\pm 0{,}05$ s
-$t_1$ [s]
-$\pm 0{,}05$ s
-$t_0$ [s]
-$\pm 0{,}05$ s
-$t_1$ [s]
-$\pm 0{,}05$ s
-$t_0$ [s]
-$\pm 0{,}05$ s
-$t_1$ [s]
-$\pm 0{,}05$ s
-$t_0$ [s]
-$\pm 0{,}05$ s
-$t_1$ [s]
-$\pm 0{,}05$ s
-1
-0.70
-1.59
-0.61
-1.45
-0.51
-1.43
-0.50
-1.30
-0.50
-1.18
-2
-0.67
-1.61
-0.63
-1.56
-0.64
-1.49
-0.59
-1.32
-0.52
-1.28
-3
-0.67
-1.60
-0.59
-1.47
-0.55
-1.51
-0.57
-1.42
-0.54
-1.21
-4
-0.61
-1.66
-0.63
-1.55
-0.63
-1.55
-0.59
-1.38
-0.42
-1.21
-5
-0.68
-1.43
-0.63
-1.45
-0.63
-1.42
-0.58
-1.32
-0.50
-1.25
-6
-0.71
-1.44
-0.57
-1.51
-0.64
-1.39
-0.53
-1.30
-0.50
-1.23
-7
-0.61
-1.70
-0.59
-1.50
-0.60
-1.50
-0.55
-1.33
-0.41
-1.22
-8
-0.65
-1.48
-0.67
-1.46
-0.62
-1.44
-0.48
-1.38
-0.43
-1.25
-9
-0.61
-1.51
-0.63
-1.41
-0.55
-1.47
-0.56
-1.36
-0.42
-1.19
-10
-0.65
-1.52
-0.65
-1.53
-0.57
-1.44
-0.56
-1.33
-0.43
-1.24
-$\bar{t}$ [s]
-0.66
-1.55
-0.62
-1.49
-0.59
-1.46
-0.55
-1.34
-0.47
-1.23
-$\sigma_{\bar{t}}$ [s]
-0.05
-0.09
-0.05
-0.05
-0.05
-0.05
-0.05
-0.05
-0.05
-0.05
+$t_0$ [s] $\pm 0{,}05$ s $t_1$ [s] $\pm 0{,}05$ s $t_0$ [s] $\pm 0{,}05$ s $t_1$ [s] $\pm 0{,}05$ s $t_0$ [s] $\pm 0{,}05$ s $t_1$ [s] $\pm 0{,}05$ s $t_0$ [s] $\pm 0{,}05$ s $t_1$ [s] $\pm 0{,}05$ s $t_0$ [s] $\pm 0{,}05$ s $t_1$ [s] $\pm 0{,}05$ s 1 0,70 1,59 0,61 1,45 0,51 1,43 0,50 1,30 0,50 1,18 2 0,67 1,61 0,63 1,56 0,64 1,49 0,59 1,32 0,52 1,28 3 0,67 1,60 0,59 1,47 0,55 1,51 0,57 1,42 0,54 1,21 4 0,61 1,66 0,63 1,55 0,63 1,55 0,59 1,38 0,42 1,21 5 0,68 1,43 0,63 1,45 0,63 1,42 0,58 1,32 0,50 1,25 6 0,71 1,44 0,57 1,51 0,64 1,39 0,53 1,30 0,50 1,23 7 0,61 1,70 0,59 1,50 0,60 1,50 0,55 1,33 0,41 1,22 8 0,65 1,48 0,67 1,46 0,62 1,44 0,48 1,38 0,43 1,25 9 0,61 1,51 0,63 1,41 0,55 1,47 0,56 1,36 0,42 1,19 10 0,65 1,52 0,65 1,53 0,57 1,44 0,56 1,33 0,43 1,24 $\bar{t}$ [s] 0,66 1,55 0,62 1,49 0,59 1,46 0,55 1,34 0,47 1,23 $\sigma_{\bar{t}}$ [s] 0,05 0,09 0,05 0,05 0,05 0,05 0,05 0,05 0,05 0,05
 
-The uncertainty of $h_0$ was taken as the radius of the ball used in the measurements.
-$\bar{t}$ [s] and $\sigma_{\bar{t}}$ [s] are the mean time and its uncertainty, respectively, of the times $t_0$ and $t_1$. The uncertainty $\sigma_{\bar{t}}$ [s] was taken as the uncertainty of the measurements since the standard deviation of the mean is smaller than said uncertainty, except for the measurements of $t_1$ corresponding to a height of 220 cm.
+The uncertainty of $h_0$ was taken as the radius of the ball used in the measurements. $\bar{t}$ [s] and $\sigma_{\bar{t}}$ [s] are the mean time and its uncertainty, respectively, of the times $t_0$ and $t_1$. The uncertainty $\sigma_{\bar{t}}$ [s] was taken as the uncertainty of the measurements, since the standard deviation of the mean is smaller than this uncertainty, except for the measurements of $t_1$ corresponding to a height of 220 cm.
+
 
 <!--fig:start-->
 ![[_attachments/2020_1ra_prueba_preparatoria/2020_1ra_prueba_preparatoria_p20_f5.png]]
 *pendulum and mass on a horizontal spring*
 <!--fig:end-->
 
+**Topic:** [[Newtonian Mechanics]], [[Oscillations & Waves]]
+**Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Error Propagation (competenza)|Error Propagation]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Spring (object)|Spring]], [[Block (object)|Block]], [[Ball (object)|Ball]]
+**Fonte:** [Testo (PDF) — p.20](https://drive.google.com/file/d/1IALwJQQhEZVrpqrjhhhHxTncvEjXdvRK/view)
+
 ## Figure
 
 ## Figure
@@ -2130,17 +1856,17 @@ $\bar{t}$ [s] and $\sigma_{\bar{t}}$ [s] are the mean time and its uncertainty, 
 ## Figure
 
 <!--fig:start-->
-**p.9** — height vs time successive bounces
+**p.9** — altezza vs tempo rimbalzi successivi
 <!--fig:end-->
 
 <!--fig:start-->
-**p.25** — graph of $t_0^{-2}$ as a function of $h_0$
+**p.25** — grafico $t_0^{-2}$ in funzione di $h_0$
 <!--fig:end-->
 
 <!--fig:start-->
-**p.26** — graph of $t_1^{-2}$ as a function of $h_0$
+**p.26** — grafico $t_1^{-2}$ in funzione di $h_0$
 <!--fig:end-->
 
 <!--fig:start-->
-**p.27** — graph of $\ln(\Delta t_n)$ as a function of $n$
+**p.27** — grafico $\ln(\Delta t_n)$ in funzione di $n$
 <!--fig:end-->

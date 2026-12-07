@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Svizzera 2019 — Quesito 1" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/photon,object/nucleus,object/projectile"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Svizzera 2019 — Quesito 1" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/photon,object/nucleus,object/projectile,topic/special-relativity,topic/conservation-of-momentum,topic/nuclear-e-particle-physics"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -88,45 +88,17 @@ una quantit`a di moto e $\text{MeV}/c^2$ per una massa.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 1: Pion Decay (16 points)
-A pion $(\pi^0)$ is an unstable particle with a rest energy $m_{\pi^0}c^2$ = 135 MeV that typically decays into two photons.
-Its mean lifetime is approximately $\tau$ = 8.52(18) $\times 10^{-17}$ s. To better understand this decay, we first consider a classical analogy.
+Exercise 1: Pion Decay (16 points) A pion $(\pi^0)$ is an unstable particle with a rest energy $m_{\pi^0}c^2$ = 135 MeV 1; it typically decays into two photons. Its mean lifetime is about $\tau$ = 8.52(18) $\times 10^{-17}$ s. To better understand this decay, let us first consider a similar classical example. Part A. A Classical Analogy (7 points) Consider a projectile consisting of two identical hemispheres of mass m = 10 kg. Inside the projectile is an explosive charge of negligible mass that transfers a total energy of 0.12 MJ to the hemispheres during the explosion. i. (0.5 pt) What is the energy of each hemisphere after the explosion, in the rest frame of the initial projectile? ii. (1.5 pt) What momentum does this correspond to? iii. (0.5 pt) Now consider another reference frame in which the projectile is moving at 540 km/h. In view of the pion decay, we will call this the laboratory reference frame. What must be the relative geometric orientation of the two flying hemispheres, in the laboratory reference frame, so that their energies are extreme? iv. (1.5 pt) What are the minimum and maximum energies of a hemisphere? v. (1 pt) What are the corresponding velocities in the laboratory reference frame? vi. (2 pt) The explosive charge detonates 15 $\pm$ 1 s after the projectile is fired. What distance is covered in the laboratory reference frame? Draw the probability distribution and label it as best as possible. Part B. The Particle Decay (XX points) Let us now consider the actual decay of a pion into two photons: $\pi^0 \to \gamma\gamma$ In this case, we will proceed as before: we will first make the initial considerations in the pion's reference frame and then consider the laboratory reference frame. Note: In particle physics, it is legitimate to use the units MeV for energy, MeV/c for momentum, and $\text{MeV}/c^2$ for mass; this can simplify the calculations. i. (0.5 pt) What energy does each photon receive in the rest frame? ii. (0.5 pt) What momentum does this correspond to? iii. (2 pt) A possible source of $\pi^0$ is the exchange of charges within a hydrogen nucleus. In this case, each $\pi^0$ receives a momentum equal to 28 MeV/c in the laboratory reference frame. Determine the corresponding energy and velocity. iv. (3 pts) In the laboratory reference frame, let us again consider the case in which the photon energy is extreme. Determine those extreme energies. v. (0.5 pts) Determine the corresponding photon velocity. vi. (2.5 pts) What distance is covered by the $\pi^0$ between their creation and their decay in the laboratory reference frame? Make a qualitative sketch of the probability distribution and label it as best as possible. 1 The unit of measurement, the electronvolt, is defined as the energy of an electron accelerated through one volt. 1 eV = 1.609 $\times 10^{-19}$ J, 1 MeV = 1.609 $\times 10^{-13}$ J. In particle physics, it is common to use MeV for energy, MeV/c for momentum, and $\text{MeV}/c^2$ for mass.
 
-Part A. Classical Analogy (7 points)
-Consider a projectile made of two identical hemispheres, each with mass m = 10 kg. Inside the projectile there is an explosive charge of negligible mass that delivers a total energy of 0.12 MJ to the hemispheres during explosion.
-
-i. (0.5 pt) What is the energy of each hemisphere after the explosion, in the rest frame of the initial projectile?
-
-ii. (1.5 pt) What is the corresponding momentum?
-
-iii. (0.5 pt) Now consider another reference frame in which the projectile moves at 540 km/h.
-In view of pion decay, we will call this the laboratory reference frame. What must be the relative geometric orientation of the two flying hemispheres in the laboratory frame so that their energies are extreme?
-
-iv. (1.5 pt) What are the minimum and maximum possible energies of one hemisphere?
-
-v. (1 pt) What are the corresponding velocities in the laboratory reference frame?
-vi. (2 pts) The detonation of the explosive charge occurs 15 $\pm$ 1 s after the projectile `e stato sparato. Qual ` and the distance covered in the laboratory reference frame? Draw the probability distribution and label it in the best possible way.
-Part B. The decay of the particle (XX points)
-Let us now consider the actual decay of a pion into two photons:
-$\pi^0 \to \gamma\gamma$
-In this case, we will proceed as before:
-let us first make some considerations in the pion reference frame, and then consider the laboratory reference frame.
-Note: In particle physics, the use of the units
-MeV for energy, MeV/c for momentum`a di moto e $\text{MeV}/c^2$ per la massa ` is legitimate and can simplify the calculations.
-i. (0.5 pts) What energy does each photon receive in the rest reference frame?
-ii. (0.5 pts) To what momentum does it correspond?
-iii. (2 pts) A possible source of $\pi^0$ `e lo scambio di cariche all’interno di un nucleo di idrogeno. In questo caso, ogni $\pi^0$ riceve una quantit` with momentum equal to 28 MeV/c in the laboratory reference frame. Determine the corresponding energy and speed.
-iv. (3 pts) In the laboratory reference frame, let us again consider the case in which the energy of the photons is extreme.
-Determine those extreme energies.
-v. (0.5 pts) Determine the corresponding speed of the photons.
-vi. (2.5 pts) What `e la distanza coperta dai $\pi^0$ tra la loro formazione e il loro decadimento, nel sistema di riferimento di laboratorio? Fai uno schizzo qualitativo della distribuzione di probabilit` and label it in the best possible way.
-1The unit`a di misura elettronvolt ` is defined as the energy of an electron that is accelerated by one volt.
-1 eV =
-1.609 $\times 10^{-19}$ J, 1 MeV = 1.609 $\times 10^{-13}$ J. In particle physics, `e comune usare MeV per un’energia, MeV/c per una quantit` momentum and $\text{MeV}/c^2$ for a mass.
+**Topic:** [[Special Relativity]], [[Conservation of Momentum]], [[Nuclear & Particle Physics]]
+**Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Relativistic Energy-Momentum (metodo)|Relativistic Energy-Momentum]], [[Error Propagation (metodo)|Error Propagation]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Error Propagation (competenza)|Error Propagation]]
+**Objects:** [[Photon (object)|Photon]], [[Nucleus (object)|Nucleus]], [[Projectile (object)|Projectile]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1GM6I_cMVfcsXiKT-ECoWhZxufkv-jVDI/view)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Svizzera 2019 — Quesito 2" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/prism,object/droplet"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Svizzera 2019 — Quesito 2" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/prism,object/droplet,topic/geometric-optics,topic/fluid-mechanics,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -235,65 +207,17 @@ Campo magnetico sulla superficie terrestre: $\vec{B}$ =
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 2: In the clouds (16 points)
-Note: The two parts of this problem are independent and can be solved separately.
-Part A. The halo phenomenon (11 points)
-Observing the sky, sometimes it is possible to see halos of light, as in Figure 1, caused by the refraction of solar rays through the ice crystals that form the cirrostratus, clouds located at an altitude of about 5.5 km. Figure 2 illustrates this phenomenon.
-Fig. 1: A halo, with the sun at the center.
-Ice crystal
-Sun
-Observer
-Halo
-Fig. 2: Diagram of the formation of the halo.
-We now propose to find the deviation angle
-$\theta_D$ and to understand this halo phenomenon.
-For the rest of this part, we will simply work in two dimensions. The convention will be
-$\theta_i$ the angle of incidence on the ice crystal,
-$\theta_r$ the angle of refraction upon exiting the crystal and
-$\theta_D$ the deflection angle between the incoming and outgoing ray (NB: the angles of incidence or refraction are always measured between the light ray and the normal to the surface of the crystal).
-i. (1 pt) Consider a hexagonal ice crystal. From which side will the refracted ray exit, so that a halo is formed? Reproduce the diagram below by drawing the path of the light until it exits the crystal, and indicate in particular the angles $\theta_i$ and $\theta_r$.
-Sun
-A
-B
-C ii. (2.5 pt) Give the algebraic expressions for $\theta_r$ and $\theta_D$ in terms of $\theta_i$, $n_\text{aria}$ and $n_\text{ghiaccio}$, where $n_i$ is the refractive index in the medium $i$.
-The following diagram shows the functions $\theta_r(\theta_i)$ and
-$\theta_D(\theta_i)$.
-Fig. 3: Refraction angles $\theta_r$ and deviation angles $\theta_D$ as functions of the incidence angle $\theta_i$.
-iii. (1.5 pt) How do you explain the empty field corresponding to $\theta_i \in [0^\circ, 13.5^\circ]$? Justify your answer with a calculation.
-iv. (1.5 pt) What is the angle $\theta_D$ of a halo?
-Justify your answer.
-v. (1.5 pt) In Figure 1, you can see that the area inside the halo is darker than outside.
-Why?
-vi. (1.5 pt) For an observer on the ground, the size of a halo should be given by $\theta_O$ (as in figure 2). Why is it reasonable to say that its size can be given by $\theta_D$?
-Hint: find a relation between the angles
-$\theta_O$, $\theta_S$ and $\theta_D$ shown in figure 2.
-vii. (1.5 pt) Careful observation of a halo allows the spectrum of light to be observed over the entire circumference. Between red and blue, which color is inside the halo, and which is outside?
-Justify your answer.
-Hint: In a transparent medium, the following relation can be established between the refractive index n and the wavelength $\lambda$ (Cauchy's equation): $n(\lambda)$ = A + $B/\lambda^2$, where A and B are two constants.
-Data (part A):
-$n_\text{aria}$ = 1,
-$n_\text{ghiaccio} \approx 1.31$
-Note: In this problem, only a two-dimensional crystal is used, but the ice crystals that form the cirrostratus are actually`a prismi a base esagonale. Cos`when a ray of light passes through a lateral face of this prism, but emerges from one of the bases, a second halo can sometimes be observed, larger than the one studied in the problem.
-Part B. Why a cloud does not fall (5 points)
-When we look at the sky, we can see that the clouds located at a certain altitude remain there`ı e non cadono mai sulla terra, nonostante siano soggette alla gravit`.
-i. (2 pts) First consider a cloud made up of a set of spherical water droplets and located at an altitude h = 2000 m from the ground.
-Subjected to gravity`a, la nuvola comincer`to fall, but thanks to friction, after a few moments it will reach`a un limite di velocit`a $v_\text{lim}$. Determine the algebraic expression of this speed limit.
-Note: The air friction`e qui caratterizzato da una forza $F = k\eta^\alpha r^\beta v^\gamma$, con k una costante senza dimensione chiamata ”coefficiente di forma”, $\eta$ la viscosit`of the air, r the radius of a water droplet and v its speed. $\alpha$, $\beta$, $\gamma \in \mathbb{Z}$ must be determined.
-ii. (1 pt) Calculate an order of magnitude for this speed limit. How long would it take for such a cloud to reach the ground? State the assumptions and simplifications that are made.
-iii. (2 pts) In reality, clouds never reach the ground. How can we explain that they remain at high altitude? Imagine and explain the main processes that can help solve this problem.
-Data (part B):
-Shape coefficient (sphere): k = $6\pi$
-Air viscosity: $\eta_\text{aria} \approx 1.8 \times 10^{-5}\ \text{kg}\cdot\text{s}^{-1}\cdot\text{m}^{-1}$
-$\rho_\text{acqua} \approx 1 \times 10^3\ \text{kg}\cdot\text{m}^{-3}$
-$\rho_\text{aria} \approx 1.3\ \text{kg}\cdot\text{m}^{-3}$
-Elementary charge: e = 1.602 $\times 10^{-19}$ C
-Electron mass: $m_e$ = 9.1 $\times 10^{-31}$ kg
-Magnetic field on the Earth's surface: $\vec{B}$ =
-4.7 $\times 10^{-5}$ T
+Exercise 2: In the Clouds (16 points) Note: The two parts of this exercise are independent and can be solved separately. Part A. The Halo Phenomenon (11 points) When observing the sky, it is sometimes possible to see halos of light, as in Figure 1, caused by the refraction of sunlight through ice crystals that form cirrostratus clouds, which are located at an altitude of about 5.5 km. Figure 2 illustrates this phenomenon. Fig. 1: A halo, with the Sun at the center. Ice crystal Sun Observer Halo Fig. 2: Schematic of the formation of the halo. We now propose to find the deviation angle $\theta_D$ and to understand this halo phenomenon. For the rest of this part, we will simply work in two dimensions. The convention will be that $\theta_i$ is the angle of incidence on the ice crystal, $\theta_r$ is the angle of refraction at the exit from the crystal, and $\theta_D$ is the deflection angle between the incoming ray and the outgoing ray (NB: the angles of incidence or refraction are always measured between the light ray and the normal to the crystal surface). i. (1 pt) Consider a hexagonal ice crystal. From which side will the refracted ray emerge so that a halo is formed? Reproduce the diagram below by drawing the path of the light until it exits the crystal, and in particular indicate the angles $\theta_i$ and $\theta_r$. Sun A B C ii. (2.5 pt) State the algebraic expressions for $\theta_r$ and $\theta_D$ in terms of $\theta_i$, $n_\text{aria}$, and $n_\text{ghiaccio}$, where $n_i$ is the refractive index in the medium $i$. The following diagram shows the functions $\theta_r(\theta_i)$ and $\theta_D(\theta_i)$. Fig. 3: Refraction angles $\theta_r$ and deviation angles $\theta_D$ as functions of the angle of incidence $\theta_i$. iii. (1.5 pt) How do you explain the empty region corresponding to $\theta_i \in [0^\circ, 13.5^\circ]$? Justify your answer with a calculation. iv. (1.5 pt) What is the angle $\theta_D$ of a halo? Justify your answer. v. (1.5 pt) In Figure 1, you can see that the area inside the halo is darker than the area outside it. Why? vi. (1.5 pt) For an observer on the ground, the size of a halo should be given by $\theta_O$ (as in Figure 2). Why is it reasonable to say that its size can be given by $\theta_D$? Hint: find a relationship among the angles $\theta_O$, $\theta_S$, and $\theta_D$ shown in Figure 2. vii. (1.5 pt) Careful observation of a halo makes it possible to observe the spectrum of light all around the circumference. Between red and blue, which color is found inside the halo, and which is found outside? Justify your answer. Hint: In a transparent medium, the following relationship can be established between the refractive index n and the wavelength $\lambda$ (Cauchy's equation): $n(\lambda)$ = A + $B/\lambda^2$, where A and B are two constants. Data (Part A): $n_\text{aria}$ = 1, $n_\text{ghiaccio} \approx 1.31$ Note: In this problem, only a two-dimensional crystal is used, but the ice crystals that form cirrostratus clouds are in fact hexagonal-prism crystals. Thus, when a ray of light passes through a lateral face of this prism but emerges from one of the bases, a second halo, larger than the one studied in the problem, can sometimes be observed. Part B. Why a Cloud Does Not Fall (5 points) When we look at the sky, we can see that clouds at a certain altitude remain there and never fall to the ground, even though they are subject to gravity. i. (2 pts) First, consider a cloud made up of a collection of spherical water droplets and located at an altitude h = 2000 m above the ground. Subject to gravity, the cloud will begin to fall, but thanks to friction, after a few moments it will reach a terminal velocity $v_\text{lim}$. Determine the algebraic expression for this terminal velocity. Note: Air friction here is characterized by a force $F = k\eta^\alpha r^\beta v^\gamma$, where k is a dimensionless constant called the "shape coefficient", $\eta$ is the viscosity of air, r is the radius of a water droplet, and v is its velocity. $\alpha$, $\beta$, $\gamma \in \mathbb{Z}$ must be determined. ii. (1 pt) Calculate an order of magnitude for this terminal velocity. How long would it take for such a cloud to reach the ground? State the assumptions and simplifications made. iii. (2 pts) In reality, clouds never reach the ground. How can we explain that they remain at high altitude? Imagine and explain the main processes that can help solve this problem. Data (Part B): Shape coefficient (sphere): k = $6\pi$ Viscosity of air: $\eta_\text{aria} \approx 1.8 \times 10^{-5}\ \text{kg}\cdot\text{s}^{-1}\cdot\text{m}^{-1}$ $\rho_\text{acqua} \approx 1 \times 10^3\ \text{kg}\cdot\text{m}^{-3}$ $\rho_\text{aria} \approx 1.3\ \text{kg}\cdot\text{m}^{-3}$ Elementary charge: e = 1.602 $\times 10^{-19}$ C Electron mass: $m_e$ = 9.1 $\times 10^{-31}$ kg Magnetic field at Earth's surface: $\vec{B}$ = 4.7 $\times 10^{-5}$ T
+
+**Topic:** [[Geometric Optics]], [[Fluid Mechanics]], [[Order-of-Magnitude Estimation]]
+**Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Prism (object)|Prism]], [[Droplet (object)|Droplet]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1GM6I_cMVfcsXiKT-ECoWhZxufkv-jVDI/view)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Svizzera 2019 — Quesito 3" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/gas,object/cylinder,object/piston,object/resistor"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Svizzera 2019 — Quesito 3" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/gas,object/cylinder,object/piston,object/resistor,topic/thermodynamics,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -356,36 +280,10 @@ dell’altezza di equilibrio del coperchio)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 3: Thermodynamics (16 points)
-A cylindrical tube with a glass lateral wall of thickness d (thermal conductivity `a termica k) viene chiuso ermeticamente con un coperchio di massa m in grado di scivolare verticalmente senza attrito. Il sistema si trova sotto l’influsso della gravit`). The lid and base are perfect thermal insulators. Inside the volume, n moles of a monatomic ideal gas are contained. Additionally, there is a filament resistor $R_W$ subjected to an electric voltage U.
-The external environment remains constantly at temperature $T_R$ and atmospheric pressure $P_\text{atm}$.
-Figure 4: Experimental setup.
-Let $h^*$ be the distance between base and lid at equilibrium, i.e., when all physical quantities are constant in time (steady state). The goal of the problem is to determine $h^*$. Proceed as follows:
+Exercise 3: Thermodynamics (16 points) A cylindrical tube with a glass side wall of thickness d (thermal conductivity k) is hermetically sealed with a lid of mass m that can slide vertically without friction. The system is subject to gravity. The lid and the base are perfect thermal insulators. The volume contains n moles of a monatomic ideal gas. Inside, there is also a filament resistor $R_W$ subjected to an electrical voltage U. The external environment is always at a constant temperature $T_R$ and at atmospheric pressure $P_\text{atm}$. Fig. 4: Experimental setup. Let $h^*$ be the distance between the base and the lid at equilibrium, that is, when the physical quantities are constant in time (steady state). The aim of the problem is to determine $h^*$. Proceed as follows: i. (0.75 pt) Determine the thermal power dissipated through the resistor. ii. (0.75 pt) What is the expression for the heat flow [J/s] exchanged by the system with the surroundings through the walls? iii. (1.5 pt) Determine the temperature inside the cylinder as a function of the quantities $P_\text{atm}$, m, r, n, and A, where A is the lateral surface area of the cylinder (bounded by the base and the lid). iv. (0.75 pt) How is the equilibrium condition expressed (all quantities constant in time)? v. (3.5 pt) Calculate $h^*$. vi. (0.75 pt) Give the numerical solution for $h^*$ when $P_\text{atm}$ = 1.0 bar, $T_R$ = $20\ ^\circ\text{C}$, n = 1.0 mol, m = 1.5 kg, d = 5.0 mm, r = 10 cm, U = 10 V, $R_W$ = 1.0 $\Omega$, k = 1.0 $\text{W}\cdot\text{K}^{-1}\cdot\text{m}^{-1}$, g = 9.81 $\text{m}\cdot\text{s}^2$, R = 8.314 $\text{l}\cdot\text{mol}^{-1}\cdot\text{K}^{-1}$. Assume that the system is in a steady state. At time t = 0, the experimenter completely wraps the tube with a thermal insulating sheet and ensures that the lid remains at the height $h^*$ by applying the necessary force to the lid. vii. (2.5 pt) The experimenter wants to keep the lid at the height $h^*$ for 3.0 s. To what maximum value will the force increase? Does the thickness d of the wall play a significant role in determining this force? viii. (1.5 pt) After t = 3.0 s, the experimenter releases the lid and simultaneously switches off the electrical voltage. Around which equilibrium position (height) will the lid oscillate? ix. (2 pt) Determine the speed of the lid as it passes through the equilibrium position. x. (2 pts) The experimenter measures an oscillation frequency of 10.5 Hz. How can you verify that a monatomic gas is indeed present in the tube? (The oscillation amplitude is small compared with the equilibrium height of the lid.)
 
-i. (0.75 pt) Determine the thermal power dissipated through the resistor.
-
-ii. (0.75 pt) What is the expression for the heat flux [J/s] exchanged by the system with the exterior through the walls?
-
-iii. (1.5 pt) Determine the temperature inside the cylinder as a function of $P_\text{atm}$, m, r, n, and A, where A is the lateral surface area of the cylinder (bounded by base and lid).
-
-iv. (0.75 pt) How is the equilibrium condition expressed (all quantities constant in time)?
-
-v. (3.5 pt) Calculate $h^*$.
-
-vi. (0.75 pt) Provide the numerical solution for $h^*$ when $P_\text{atm}$ = 1.0 bar, $T_R$ = $20\ ^\circ\text{C}$, n = 1.0 mol, m = 1.5 kg, d = 5.0 mm, r = 10 cm, U = 10 V,
-$R_W$ = 1.0 $\Omega$, k = 1.0 $\text{W}\cdot\text{K}^{-1}\cdot\text{m}^{-1}$, g = 9.81 $\text{m}\cdot\text{s}^2$,
-R = 8.314 $\text{l}\cdot\text{mol}^{-1}\cdot\text{K}^{-1}$.
-We assume the system is in a steady state. At time t = 0, the experimenter wraps the tube completely with thermal insulation and ensures the lid remains at height $h^*$ by applying the necessary force on the lid.
-
-vii. (2.5 points) The experimenter wants to hold the lid at height $h^*$ for 3.0 s.
-To what maximum value will the force increase?
-Does the wall thickness d play a significant role in determining this force?
-
-viii. (1.5 points) After t = 3.0 s, the experimenter releases the lid and simultaneously turns off the electric voltage.
-Around which equilibrium position (height) will the lid oscillate?
-
-ix. (2 points) Determine the velocity of the lid as it passes through the equilibrium position.
-
-x. (2 points) The experimenter measures an oscillation frequency of 10.5 Hz.
-How can you verify that the gas inside the tube is actually a monatomic gas?
-(Assume the oscillation amplitude is small compared to the equilibrium height of the lid)
+**Topic:** [[Thermodynamics]], [[Oscillations & Waves]], [[Newtonian Mechanics]]
+**Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Gas (object)|Gas]], [[Cylinder (object)|Cylinder]], [[Piston (object)|Piston]], [[Resistor (object)|Resistor]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1GM6I_cMVfcsXiKT-ECoWhZxufkv-jVDI/view)

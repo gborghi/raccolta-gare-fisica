@@ -40,39 +40,39 @@ Si assuma ora $m_2 = m_1$, $M_1 = 9 m_1$, $M_2 = 3 m_1$ e $R_1 = 2 R_2$.
 **Topic:** [[Rotational Dynamics]], [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pulley (object)|Pulley]], [[Disk (object)|Disk]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pulley (object)|Pulley]], [[Disk (object)|Disk]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1SfDPqfj8k3KqIFSZfoZT6S0wSu-Qb9Oq/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1_z1tIEy__Jm8JeXmjB5SSGINTq_kPUEo/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Chi sale, chi scende — doppia puleggia**
+Some go up, some go down — double pulley
 
-**PROBLEMA n. 1 — Chi sale, chi scende...** *(100 Punti)*
+**PROBLEM No. 1 — Some Go Up, Some Go Down...** *(100 Points)*
 
-A 'double cleaning' consists of two cylindrical discs, rigidly connected, of radius $R_1$ and $R_2$ and masses $M_1$ and $M_2$ respectively. Each disc carries a wrapped, unextensible, mass-negligible string to which a mass of $m_1$ and $m_2$ is attached, respectively, as shown in Figure 1. The ropes do not slip around the two disks while they are on their motorcycle.
+A "double pulley" consists of two cylindrical discs rigidly connected to each other, with radii $R_1$ and $R_2$ and masses $M_1$ and $M_2$, respectively. Each disc has an inextensible, negligible-mass rope wound around it, with a mass of $m_1$ and $m_2$, respectively, suspended from the end of the rope, as shown in the figure. The ropes do not slip as they move around the two discs.
 
 <!--fig:start-->
 ![[_attachments/naz03t/naz03t_p1_f1.png]]
-*Double threaded brush on $P$: on the outer disc of radius $R_1$ and mass $M_1$ the rope supporting $m_1$ is wrapped, on the inner disc of radius $R_2$ and mass $M_2$ the rope supporting $m_2$.*
+*Double pulley pivoted at $P$: on the outer disc of radius $R_1$ and mass $M_1$, the rope supporting $m_1$ is wound; on the inner disc of radius $R_2$ and mass $M_2$, the rope supporting $m_2$ is wound.*
 <!--fig:end-->
 
-1. Determine the condition that must be met between the quantities at stake so that there is mechanical balance.
+1. Determine the condition that must be satisfied among the quantities involved so that mechanical equilibrium exists.
 
-Si assuma ora $m_2 = m_1$, $M_1 = 9 m_1$, $M_2 = 3 m_1$ e $R_1 = 2 R_2$.
+Now assume $m_2 = m_1$, $M_1 = 9 m_1$, $M_2 = 3 m_1$, and $R_1 = 2 R_2$.
 
-2. With these values, which way do the pulleys turn?
-3. Determine the $v_1$ speed of the mass $m_1$ after it has moved a stroke $h$ from the still position.
-4. Determine the $T_1$ and $T_2$ voltages of the two strings.
-5. Is the total force $F$ exerted by the ceiling at the point $P$ to support the pulley and mass system the same when the masses $m_1$ and $m_2$ are stationary or moving? Properly motivate the response and then calculate the force $F$ (or forces, if different).
+2. With these values, in which direction do the pulleys rotate?
+3. Determine the velocity $v_1$ of the mass $m_1$ after it has moved a distance $h$ starting from rest.
+4. Determine the tensions $T_1$ and $T_2$ of the two ropes.
+5. Is the total force $F$ that the ceiling exerts at point $P$ to support the system of pulleys and masses the same when masses $m_1$ and $m_2$ are at rest as when they are in motion? Justify the answer adequately and then calculate the force $F$ (or the forces, if they differ).
 
-*Note: the torque of a cylinder of a uniform radius $R$ and mass $M$, with respect to its axis of symmetry, is $I = \tfrac12 M R^2$.*
+*Note: The moment of inertia of a homogeneous cylinder with radius $R$ and mass $M$, about its symmetry axis, is $I = \tfrac12 M R^2$.
 
 **Topic:** [[Rotational Dynamics]], [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pulley (object)|Pulley]], [[Disk (object)|Disk]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pulley (object)|Pulley]], [[Disk (object)|Disk]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1SfDPqfj8k3KqIFSZfoZT6S0wSu-Qb9Oq/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1_z1tIEy__Jm8JeXmjB5SSGINTq_kPUEo/view)
 
@@ -110,23 +110,28 @@ In un secondo tempo l'anello conduttore viene sostituito da due anelli concentri
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PROBLEM no. 2 — Rings in a field** *(100 points)*
+**PROBLEM No. 2 — Rings in the Field** *(100 Points)*
 
-In a cylindrical region of space there is a uniform magnetic field $\vec B$, directed vertically upward, whose magnitude, initially equal to $B_0$, varies linearly, vanishing in a time $\tau$.
+In a cylindrical region of space, there is a uniform magnetic field $\vec B$ directed vertically upward; its magnitude, initially equal to $B_0$, varies linearly and becomes zero in a time $\tau$.
 
-In the region there is placed a conducting ring of radius $r$, lying at rest in a plane perpendicular to $\vec B$, with its center on the axis of the region.
+In the region, there is a conducting ring of radius $r$, lying stationary in a plane perpendicular to $\vec B$, with its center on the axis of the region.
 
-1. Determine the energy absorbed by a charge $q$ that travels one complete turn in the ring while the magnetic field is being varied. Then determine the magnitude of the electric field $E$ acting on the charge.
+1. Determine the energy absorbed by a charge $q$ that completes one full turn around the loop while the magnetic field is varied. Then determine the magnitude of the electric field $E$ acting on the charge.
 
-Subsequently, the conducting ring is replaced by two concentric rings free to rotate without friction about the same axis: the rings, made of a homogeneous dielectric material, have the same mass $m$, radii $r_1$ and $r_2$, with $r_2 > r_1$, and on them a charge of magnitude $q$ is distributed uniformly, positive on the outer ring and negative on the inner one. By varying the magnetic field in the same way as before, the two rings, initially at rest, begin to rotate.
+Later, the conducting ring is replaced by two concentric rings that can rotate freely without friction about the same axis: the rings, made of a homogeneous dielectric material, have mass $m$ and radii $r_1$ and $r_2$, with $r_2 > r_1$, and a charge of magnitude $q$ is uniformly distributed over them—positive on the outer ring and negative on the inner one. By varying the magnetic field in the same way as before, the two rings, which are initially at rest, are set into rotation.
 
-2. Determine the magnitude of the angular velocities reached by the two rings after they have completed one full turn.
-3. With what angular velocities and in which direction do the rings rotate after the time $\tau$?
-4. In a subsequent test, the two rings are rigidly connected to each other by means of thin rods of dielectric material and negligible mass. Find the angular velocity acquired by the system at time $\tau$, when the field has died out.
+2. Determine the magnitude of the angular velocity attained by the two rings after they have completed one full revolution.
+3. With what angular velocities and in which direction do the rings rotate after time $\tau$?
+4. In a subsequent test, the two rings are rigidly connected to each other by means of rods made of dielectric material and having negligible mass. Find the angular velocity acquired by the system at time $\tau$, when the field is switched off.
 
-*Note: the moment of inertia of a homogeneous ring of radius $r$ and mass $m$ is $I = m r^2$.*
+*Note: The moment of inertia of a homogeneous ring with radius $r$ and mass $m$ is $I = m r^2$.*
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1_z1tIEy__Jm8JeXmjB5SSGINTq_kPUEo/view)
+**Topic:** [[Electromagnetic Induction]], [[Rotational Dynamics]]
+**Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Calculus-Integration (metodo)|Calculus-Integration]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Coil (object)|Coil]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1SfDPqfj8k3KqIFSZfoZT6S0wSu-Qb9Oq/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1_z1tIEy__Jm8JeXmjB5SSGINTq_kPUEo/view)
 
 
 
@@ -183,15 +188,15 @@ c) la densità della stella e del pianeta siano praticamente uguali.
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Extra-solar planets (transit of HD209458)**
+Exoplanets (transit of HD209458)
 
-**Problem no. 3 — Extra-solar planets** *(100 points)*
+**PROBLEM No. 3 — Exoplanets** *(100 Points)*
 
-Next May 7 a transit of Mercury will be visible from Italy, and on June 8, 2004 the rarest phenomenon of the transit of Venus; the two planets will appear as dark little disks moving across the solar surface.
+Next May 7, a transit of Mercury will be visible from Italy, and on June 8, 2004, the rarer phenomenon—a transit of Venus—will occur; the two planets will appear as dark little discs moving across the Sun's surface.
 
-For some years it has been thought that the existence of planetary systems different from ours and therefore of so-called extra-solar planets could be deduced from the observation of transits, and in 1999 the first announcement of such an event was made. Since stars appear as point sources, such transits cannot be observed directly, but only through the variation in the star's brightness.
+For some years now, it has been thought that the existence of planetary systems different from our own—and hence of so-called extrasolar planets—could be inferred from the observation of transits, and in 1999 the first announcement of such an event was made. Since stars appear as point sources, such transits cannot be observed directly; they can only be detected through variations in the star's brightness.
 
-The graph in fig. 3-1 schematically shows the light curve of a star (called **HD209458**, in the constellation Pegasus) which, by its spectral and luminosity characteristics, can be thought of as having the same mass and the same radius as the Sun. The decrease in luminosity, which repeats regularly every $3.52$ days, is due to the "transit" of one of its planets (dark and therefore not visible).
+The graph in Fig. 3-1 schematically shows the light curve of a star (named **HD209458**, in the constellation Pegasus) which, based on its spectral and luminosity characteristics, can be regarded as having the same mass and the same radius as the Sun. The decrease in brightness, which repeats regularly every $3.52$ days, is due to the "transit" of one of its planets (dark and therefore not visible).
 
 <!--fig:start-->
 ![[_attachments/naz03t/naz03t_p2_f2.png]]
@@ -200,24 +205,29 @@ The graph in fig. 3-1 schematically shows the light curve of a star (called **HD
 
 <!--fig:start-->
 ![[_attachments/naz03t/naz03t_p2_f3.png]]
-*Fig. 3-2: geometric scheme of the transit; star S, planet P on the orbit track, inclination angle $i$, Earth on the right.*
+*Fig. 3-2: geometric diagram of the transit; star S, planet P on the orbital path, inclination angle $i$, Earth on the right.*
 <!--fig:end-->
 
 <!--fig:start-->
 ![[_attachments/naz03t/naz03t_p2_f4.png]]
-*Fig. 3-3: stellar disk crossed by the planet along a chord, with the orbit (dashed) as seen from Earth.*
+*Fig. 3-3: stellar disk traversed by the planet along a chord, with the (dashed) orbit as seen from Earth.*
 <!--fig:end-->
 
-Assume the following hypotheses, as working hypotheses:
-a) the stellar disk is uniformly bright;
-b) the planet's orbit is circular;
-c) the density of the star and of the planet are practically equal.
+The following assumptions shall be adopted as working hypotheses:
+a) the stellar disk be uniformly luminous;
+b) the planet's orbit be circular;
+c) the density of the star and of the planet is practically the same.
 
-1. Using the light curve and the planet's data, in Astronomical Units, derive an estimate of the ratio between the mass of the planet and that of Jupiter ($1\,M_{\mathrm G} = 1/1047\,M_\odot$).
-2. Determine the radius of the planet's orbit, in Astronomical Units.
-3. Indicate to which phases of the transit the points A, B, C and D of the graph correspond.
-4. Under the further simplifying hypothesis that the Earth lies in the plane of fig. 3-2, very far to the right, and using the time data of the transit, estimate the inclination angle $i$ of the orbital plane with respect to the star-Earth line (in fig. 3-3 the planet's orbit as it would be seen from Earth).
+1. Using the light curve and the planet's data in astronomical units, derive an estimate of the ratio of the planet's mass to Jupiter's mass ($1\,M_{\mathrm G} = 1/1047\,M_\odot$).
+2. Determine the radius of the planet's orbit in astronomical units.
+3. Indicate which phases of the transit correspond to points A, B, C, and D on the graph.
+4. Under the further simplifying assumption that the Earth lies in the plane of Fig. 3-2, far to the right, and using the timing data for the transit, estimate the inclination angle $i$ of the orbital plane relative to the star-Earth line (in Fig. 3-3, the planet's orbit as it would appear from Earth).
 
-*Hint: it is advisable, as is traditional in astrophysics, to express masses in units of Solar Mass ($1\,M_\odot = 1.99\times 10^{30}\ \text{kg}$), distances in Astronomical Units (mean Sun–Earth distance: $1\,\text{A} = 1.50\times 10^{11}\ \text{m}$), times in Earth years of $365.24$ days (the units "days" and "years" are denoted respectively by the symbols "d" and "y"; $1\,\text{y} = 365.24\,\text{d}$, $1\,\text{d} = 86400\ \text{s}$). Finally it is useful to know the angular diameter of the Sun as seen from Earth: $\delta = 32'$.*
+*Suggestion: As is traditional in astrophysics, it is recommended to express masses in units of Solar Mass ($1\,M_\odot = 1.99\times 10^{30}\ \text{kg}$), distances in Astronomical Units (average Sun–Earth distance: $1\,\text{A} = 1.50\times 10^{11}\ \text{m}$), and times in Earth years of $365.24$ days (the units "days" and "years" are denoted by the symbols "d" and "y", respectively; $1\,\text{y} = 365.24\,\text{d}$, $1\,\text{d} = 86400\ \text{s}$). Finally, it is useful to know the angular diameter of the Sun as seen from Earth: $\delta = 32'$.*
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1_z1tIEy__Jm8JeXmjB5SSGINTq_kPUEo/view)
+**Topic:** [[Astrophysics]], [[Gravitation]]
+**Metodi:** [[Kepler's Laws (metodo)|Kepler's Laws]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Star (object)|Star]], [[Planet (object)|Planet]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1SfDPqfj8k3KqIFSZfoZT6S0wSu-Qb9Oq/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1_z1tIEy__Jm8JeXmjB5SSGINTq_kPUEo/view)

@@ -5,12 +5,10 @@ concept_id: topic_thermodynamics
 tags:
   - graph/topic
 ---
-<img class="concept-icon" src="../static/concept-icons/thermodynamics.svg" alt="" loading="lazy">
 
 
-
-*Topic* — **2794** problemi/quesiti.
+*Topic* — **2788** problemi/quesiti.
 
 ## Problemi e quesiti
 
-<div class="paged-list" data-src="cl/166.json" data-count="2775"></div>
+<div class="paged-list" data-src="cl/168.json" data-count="2769"></div>

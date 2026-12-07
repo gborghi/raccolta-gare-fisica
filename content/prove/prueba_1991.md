@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 1991 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/projectile"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 1991 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/projectile,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -50,27 +50,15 @@ g) La altura máxima alcanzada por la carga.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Si tratta di usare un cannone per inviare verticalmente, fino a una certa altezza, carichi contenenti
-strumentale scientifico.
-Il cannone è disegnato in modo tale che la forza di propulsione prodotta dai gas della
-L'esplosione è costante lungo il percorso del carico all'interno del cannone e si annulla quando la
-Il carico lo abbandona. Chiamiamo $F$ il modulo di questa forza e $l$ la lunghezza del cannone. Si disprezzano
-le forze di frattura, sia del carico con il cannone che di quello con l'aria. Si desidera sapere:
-a) Le direzioni, i sensi e le intensità delle forze che agiscono sulla carica mentre
-il suo movimento si sposta all'interno del cannone, così come quelli del risultante.
-b) La forza totale che agisce sul carico fuori dal cannone in:
-(i) il punto medio della rotta ascendente;
-(ii) il punto massimo di altezza;
-(iii) il punto medio della traccia discendente.
-c) Il lavoro effettuato per la forza $F$ dei gas sul carico.
-d) L'energia cinetica e la velocità della carica all'istante di uscita dalla bocca del cannone.
-e) Il tipo di movimento della carica all'interno del cannone, la legge che descrive quel movimento
-e il valore o espressione dei parametri o delle costanti di quella legge per questo problema.
-Fondamentalmente la sua risposta.
-f) Il tipo di movimento della carica fuori dal cannone, la legge che descrive il suo movimento e
-il valore o l'espressione dei parametri o delle costanti di tale legge per questo problema.
-Fondamentalmente la sua risposta.
-g) L'altezza massima raggiunta dal carico.
+Si intende utilizzare un cannone per lanciare verticalmente, fino a una certa altezza, cariche contenenti strumentazione scientifica. Il cannone è disposto in modo tale che la forza di spinta, prodotta dai gas dell'esplosione, sia costante lungo il percorso della carica all'interno del cannone e si annulli quando la carica ne esce. Indichiamo con $F$ il modulo di questa forza e con $l$ la lunghezza del cannone. Si trascurano le forze di attrito, sia quelle tra la carica e il cannone sia quelle tra la carica e l'aria. Si desidera sapere:
+a) Le direzioni, i versi e le intensità delle forze che agiscono sulla carica mentre
+Questa si sposta all'interno della canna, così come quelle della sua risultante.
+b) La forza totale che agisce sul proiettile all'esterno della canna in:
+i) il punto medio della traiettoria ascendente; ii) il punto di massima altezza; iii) il punto medio della traiettoria discendente.
+c) Il lavoro compiuto dalla forza $F$ dei gas sulla carica.
+d) L'energia cinetica e la velocità della carica nell'istante in cui esce dalla bocca della canna.
+e) La classe di moto del carico all'interno della canna, la legge che descrive tale moto
+e il valore o l'espressione dei parametri o delle costanti di quella legge per questo problema. Motivi la propria risposta. f) La tipologia del moto della carica all'esterno della canna, la legge che descrive il suo moto e il valore o l'espressione dei parametri o delle costanti di quella legge per questo problema. Motivi la propria risposta. g) L'altezza massima raggiunta dalla carica.
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -96,7 +84,9 @@ and the value or expression of the parameters or constants of that law for this 
 **Objects:** [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1-9LEDSHDhP0YEzx742VhzAO8091xREwY/view)
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 1991 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/pendulum,object/sphere"></span>
+
+
+<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 1991 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/pendulum,object/sphere,topic/electrostatics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -126,20 +116,14 @@ Explicite cada una de sus hipótesis.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Due pendoli elettrici sono costituiti da due piccole sfere metalliche identiche di massa $m$, legate a
-le estremità di sentieri di filo di materiale elettricamente isolante. I fili hanno una lunghezza $L$ e una massa
-- Desprezioso.
-I penduli sono appesi su un supporto in modo tale che, in equilibrio, i fili siano verticali e
-le sfere in contatto. In queste condizioni le sfere sono elettricamente caricate con uguale carica
-e i loro centri sono separati da una distanza $d$. Si chiede:
-a) Sviluppa un diagramma dei penduli e rappresenta qualitativamente le forze che agiscono
-su ogni massa.
-b) Trova un'espressione per il carico che ogni sfera ha in termini di altri
-le costanti e/o le variabili che si trovano nel problema.
-c) Determina la forza totale esercitata dai penduli caricati sul supporto.
-d) Propone, utilizzando questo dispositivo, una procedura sperimentale che permetta di verificare
-la legge delle forze tra cariche elettriche.
-Spiega ogni sua ipotesi.
+Due pendoli elettrici sono costituiti da due piccole sfere metalliche identiche di massa $m$, sospese alle estremità di due fili di materiale elettricamente isolante. I fili hanno lunghezza $L$ e massa trascurabile. I pendoli vengono appesi a un supporto in modo che, in equilibrio, i fili siano verticali e le sfere siano a contatto. In queste condizioni, le sfere si caricano elettricamente con carica identica e i loro centri risultano separati da una distanza $d$. Si chiede:
+a) Tracciate un diagramma dei pendoli e rappresentate qualitativamente le forze che agiscono.
+su ciascuna delle masse.
+b) Trovi un'espressione per la carica che ha ciascuna sfera in funzione delle altre.
+costanti e/o variabili che compaiono nel problema.
+c) Determina la forza totale che i pendoli carichi esercitano sul supporto.
+d) Proponga, utilizzando questo dispositivo, una procedura sperimentale che consenta di verificare
+La legge delle forze tra cariche elettriche. Esplicita ciascuna delle sue ipotesi.
 
 **Topic:** [[Electrostatics]], [[Newtonian Mechanics]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -164,7 +148,9 @@ The law of forces between electric charges. State each of its hypotheses explici
 **Objects:** [[Pendulum (object)|Pendulum]], [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1-9LEDSHDhP0YEzx742VhzAO8091xREwY/view)
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 1991 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/gas,object/cylinder,object/piston,object/prism"></span>
+
+
+<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 1991 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,object/gas,object/cylinder,object/piston,object/prism,topic/thermodynamics,topic/newtonian-mechanics,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -244,70 +230,44 @@ aunque no llegue a concretar una medición del índice.
 
 <div class="qlang-split" data-lang="it"></div>
 
-McGyver, il famoso eroe della televisione, è stato catturato da alcuni malfattori, che hanno
-Fissa al suo polso destro uno degli anelli di una "spose" L'altro anello è stato strettamente attaccato da una
-cortina metallica che pesa 280 chili di forza. La
-Il cortine può solo muoversi scivolando lungo
-Guidi verticali. McGyver può alzare fino a 80
-I chilogrammi di forza, in modo da ottenere
-- Un aiuto per liberarsi. In quel posto c'è un
-contenente 2 g di
-Il suo interno è di elio ed è fermato
-un'imbottiglia di ferro, di superficie $S = 20\ \text{cm}^2$. Ci sono anche
-un sacchetto di 5 kg di carbone. Il cilindro è
-collocato in un caos esistente sul pavimento sotto la
-- Il cortino. (vedi figura). Il contenitore è di 15
-kg e quella del 5 kg.
+McGyver, il noto eroe televisivo, è stato catturato da alcuni malviventi, i quali hanno fissato al suo polso destro uno degli anelli di delle "manette". L'altro anello è stato stretto da una tenda metallica che pesa 280 chilogrammi-forza. La tenda può muoversi solo scorrendo lungo guide verticali. McGyver può sollevare fino a 80 chilogrammi-forza, perciò deve procurarsi un po' di aiuto per liberarsi. Sul posto c'è un recipiente cilindrico di ferro, che contiene 2 g di elio all'interno ed è chiuso ermeticamente da un pistone di ferro, di area $S = 20\ \text{cm}^2$. C'è anche un sacco con 5 kg di carbone. Il cilindro è collocato in una cavità presente nel pavimento sotto la tenda. (Vedi figura). La massa del recipiente è di 15 kg e quella del pistone di 5 kg.
 
-a) Suggerisce un modo in cui McGyver
-Potrebbe usare gli elementi a sua disposizione per liberarsi di questa situazione. La sua proposta
-deve essere giustificata con la registrazione delle leggi fisiche su cui si basa.
+a) Suggerisca qualche modo in cui McGyver
+Potrebbe utilizzare gli elementi di cui dispone per liberarsi da questa situazione. La sua proposta deve essere giustificata indicando le leggi fisiche su cui si basa.
 
-b) Determinare, mediante calcoli espliciti, se McGyver riesce effettivamente a liberarsi
-- usando il metodo che lei ha ha suggerito. Se necessario, includere qualsiasi ipotesi
-ulteriore, debitamente giustificata.
+b) Determina, mediante calcoli espliciti, se McGyver riesce effettivamente a liberarsi.
+Utilizzando il metodo che Lei ha suggerito. Se necessario, includa qualsiasi ipotesi aggiuntiva, debitamente giustificata.
 
-Dati che potrebbero essere utili
+INFORMAZIONI CHE POTREBBERO ESSERLE UTILI
 
-Costante dei gas $R = 0{,}082$ litro·atmosfera/(mol·$^\circ$K)
-Calore specifico dell'elio a volume costante $C_V = 0{,}75$ cal/(g·$^\circ$K)
-Calore specifico del ferro $C = 0{,}10$ cal/(g·$^\circ$K)
-Il calore rilasciato dalla combustione di un grammo di carbone è di 5000 cal.
-Equatoria di stato di un gas ideale:
+Costante dei gas $R = 0{,}082$ litro·atmosfera/(mol·$^\circ$K) Calore specifico dell'elio a volume costante $C_V = 0{,}75$ cal/(g·$^\circ$K) Calore specifico del ferro $C = 0{,}10$ cal/(g·$^\circ$K) Il calore liberato nella combustione di un grammo di carbone è di 5000 cal. Equazione di stato di un gas ideale:
 
 $$\frac{\text{Presión}\cdot\text{Volumen}}{\text{Temperatura}} = \frac{\text{masa}}{\text{Masa molecular}}\,R$$
 
-Accelerazione della gravità in loco: $9{,}80\ \text{m/s}^2$
+Accelerazione di gravità nel luogo: $9{,}80\ \text{m/s}^2$
 
-Prova sperimentale.
+PROVA SPERIMENTALE.
 
-Si chiede di determinare l'indice di refraczione del materiale di un prisma retto utilizzando solo le seguenti caratteristiche:
-elementi forniti.
-Al termine del suo compito, il concorrente deve fornire un breve rapporto su ciò che è stato fatto e su quali
-risultati ottenuti.
+Si richiede di determinare l'indice di rifrazione del materiale di un prisma retto utilizzando esclusivamente gli elementi forniti. Al termine dell'incarico, il concorrente dovrà consegnare una breve relazione su quanto svolto e sui risultati ottenuti.
 
 Elementi forniti al concorrente:
 
-1. Un prisma retto di sezione rettangolare, di materiale trasparente e con due facce parallele
-- Pulire. Dimensioni approssimative: 20 mm x 30 mm x 40 mm
-2. - Gli alfileri.
-3. Una regola di millimetro.
-4. Un trasportatore.
-5. Una lavagna di poliestirene estesa di circa 25 mm x 250 mm x 350 mm
+1. Un prisma retto a sezione rettangolare, di materiale trasparente e con due facce parallele
+Pulite. Dimensioni approssimative: 20 mm x 30 mm x 40 mm. 2. Spilli. 3. Una riga millimetrata. 4. Un goniometro. 5. Una lastra di polistirene espanso di circa 25 mm x 250 mm x 350 mm.
 
 Suggerimenti:
 
-a) Esprimere o indicare le leggi dell'ottica che ritiene applicabili al problema.
+a) Enunci o indichi le leggi dell'ottica che ritiene applicabili al problema.
 
-b) Se si può proporre più di un metodo per misurare l'indice, descriverli a tutti. Usate per
-meno uno per effettuare la misura e, se ha tempo, più di uno.
+b) Si può proporre più di un metodo per misurare l'indice; descriva tutti i metodi. Usi per lo
+Un meno uno per effettuare la misurazione e, se si ha tempo, più di uno.
 
-c) Menzioni delle possibili cause di errori sperimentali.
+c) Indica possibili cause di errori sperimentali.
 
-d) Indicare l'errore sperimentale della misurazione effettuata.
+d) Fornite una stima dell'errore sperimentale della misura effettuata.
 
-e) Notare tutte le osservazioni mentre lavora e redigere con facilità un breve rapporto
-sebbene non si riesca a concretizzare una misurazione dell'indice.
+e) Annoti tutte le osservazioni mentre lavora e rediga con cura un breve rapporto.
+anche se non riesce a concretizzare una misurazione dell'indice.
 
 **Topic:** [[Thermodynamics]], [[Newtonian Mechanics]], [[Geometric Optics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Snell's Law (metodo)|Snell's Law]]
@@ -317,45 +277,47 @@ sebbene non si riesca a concretizzare una misurazione dell'indice.
 
 <div class="qlang-split" data-lang="en"></div>
 
-McGyver, the well-known television hero, has been caught by some villains, who have fastened one of the rings of a pair of "handcuffs" to his right wrist. The other ring was clamped by a metal curtain weighing 280 kilogram-force. The curtain can only move by sliding along vertical guides. McGyver can lift up to 80 kilogram-force, so he must get some help to free himself. At the place there is a cylindrical iron container, which contains 2 g of helium inside and is hermetically sealed by an iron piston, of area $S = 20\ \text{cm}^2$. There is also a bag with 5 kg of coal. The cylinder is placed in a hole existing in the floor below the curtain. (See figure). The mass of the container is 15 kg and that of the piston is 5 kg.
+McGyver, the well-known television hero, has been captured by some villains, who have attached one of the rings of some "handcuffs" to his right wrist. The other ring was clamped by a metal curtain weighing 280 kilogram-force. The curtain can only move by sliding along vertical guides. McGyver can lift up to 80 kilogram-force, so he must get some help to free himself. On the premises there is a cylindrical iron container containing 2 g of helium inside and sealed hermetically by an iron piston with area $S = 20\ \text{cm}^2$. There is also a bag containing 5 kg of coal. The cylinder is placed in a recess in the floor beneath the curtain. (See figure.) The mass of the container is 15 kg, and that of the piston is 5 kg.
 
-a) Suggest some way in which McGyver could use the elements available to him to free himself from this situation. Your proposal must be justified by stating the physical laws on which it is based.
+a) Suggest some way in which McGyver
+You could use the elements at your disposal to free yourself from this situation. Your proposal must be justified by stating the physical laws on which it is based.
 
-b) Determine, by means of explicit calculations, whether McGyver effectively manages to free himself using the method you have suggested. If necessary, include any additional hypothesis, duly justified.
+b) Determine, by explicit calculations, whether McGyver actually manages to free himself
+Using the method you have suggested. If necessary, include any additional hypotheses, duly justified.
 
-DATA THAT COULD BE USEFUL TO YOU
+DATA THAT MAY BE USEFUL TO YOU
 
-Gas constant $R = 0{,}082$ liter·atmosphere/(mol·$^\circ$K)
-Specific heat of helium at constant volume $C_V = 0{,}75$ cal/(g·$^\circ$K)
-Specific heat of iron $C = 0{,}10$ cal/(g·$^\circ$K)
-The heat released in the combustion of one gram of coal is 5000 cal.
-Equation of state of an ideal gas:
+Gas constant $R = 0{,}082$ litre·atmosphere/(mol·$^\circ$K) Specific heat of helium at constant volume $C_V = 0{,}75$ cal/(g·$^\circ$K) Specific heat of iron $C = 0{,}10$ cal/(g·$^\circ$K) The heat released in the combustion of one gram of coal is 5000 cal. Ideal gas equation of state:
 
 $$\frac{\text{Presión}\cdot\text{Volumen}}{\text{Temperatura}} = \frac{\text{masa}}{\text{Masa molecular}}\,R$$
 
-Acceleration of gravity at the location: $9{,}80\ \text{m/s}^2$
+Acceleration due to gravity at the location: $9{,}80\ \text{m/s}^2$
 
 EXPERIMENTAL TEST.
 
-It is required to determine the refractive index of the material of a right prism using only the elements provided.
-Upon concluding their task, the contestant must submit a brief report on what was done and the results obtained.
+It is required to determine the refractive index of the material of a right prism using only the provided elements. Upon completing the task, the contestant must submit a brief report on what was done and the results obtained.
 
 Elements provided to the contestant:
 
-1. A right prism with rectangular cross-section, made of transparent material and with two polished parallel faces. Approximate dimensions: 20mm x 30mm x 40mm
-2. Pins.
-3. A millimeter ruler.
-4. A protractor.
-5. A sheet of expanded polystyrene of approximately 25mm x 250mm x 350mm
+1. A right prism with a rectangular cross-section, made of transparent material and having two parallel faces
+Polished. Approximate dimensions: 20 mm x 30 mm x 40 mm. 2. Pins. 3. A metric ruler. 4. A protractor. 5. A sheet of expanded polystyrene measuring approximately 25 mm x 250 mm x 350 mm.
 
 Suggestions:
 
 a) State or indicate the laws of optics that you consider applicable to the problem.
 
-b) If you can propose more than one method to measure the index, describe them all. Use at least one to carry out the measurement and, if you have time, more than one.
+b) If you can propose more than one method for measuring the index, describe all of them. Use for example
+Minus one to take the measurement, and, if you have time, more than one.
 
 c) Mention possible causes of experimental errors.
 
-d) Give an estimate of the experimental error of the measurement performed.
+d) Provide an estimate of the experimental error of the measurement performed.
 
-e) Write down all observations while you work and neatly draft a brief report even if you do not manage to complete a measurement of the index.
+e) Note all observations while you work, and prepare a neat, brief report.
+Even though it doesn't manage to specify a measurement of the index.
+
+**Topic:** [[Thermodynamics]], [[Newtonian Mechanics]], [[Geometric Optics]]
+**Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Snell's Law (metodo)|Snell's Law]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Gas (object)|Gas]], [[Cylinder (object)|Cylinder]], [[Piston (object)|Piston]], [[Prism (object)|Prism]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1-9LEDSHDhP0YEzx742VhzAO8091xREwY/view)

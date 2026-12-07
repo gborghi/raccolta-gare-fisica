@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="CAP 2016 — Quesito 1" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/pendulum"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="CAP 2016 — Quesito 1" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/pendulum,topic/oscillations-e-waves,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -52,7 +52,7 @@ Un orologio di nonno misura il tempo contando il numero di oscillazioni di un pe
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="CAP 2016 — Quesito 2" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/satellite,object/planet"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="CAP 2016 — Quesito 2" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/satellite,object/planet,topic/gravitation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -91,7 +91,7 @@ Il telescopio spaziale Hubble, con una massa di $11\,110$ kg, è in orbita terre
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="CAP 2016 — Quesito 3" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="CAP 2016 — Quesito 3" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -130,7 +130,7 @@ Una persona di 75 kg entra in ascensore. Quanto più potenza deve avere l'alimen
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="CAP 2016 — Quesito 4" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/ball"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="CAP 2016 — Quesito 4" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/ball,topic/newtonian-mechanics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -169,7 +169,7 @@ Una palla da 2 kg è inizialmente stazionaria su una superficie piatta e senza a
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="CAP 2016 — Quesito 5" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/bubble"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="CAP 2016 — Quesito 5" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/bubble,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -206,7 +206,7 @@ Le bolle guadagneranno un certo movimento verso la parte posteriore dell'autobus
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="CAP 2016 — Quesito 6" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/battery,object/resistor,object/capacitor"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="CAP 2016 — Quesito 6" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/battery,object/resistor,object/capacitor,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -245,7 +245,7 @@ Considerare un circuito aperto costituito da una batteria a tensione $V$, da una
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="CAP 2016 — Quesito 7" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/wire,object/electron"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="CAP 2016 — Quesito 7" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/wire,object/electron,topic/electromagnetism,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -284,7 +284,7 @@ Qual è il valore più vicino alla velocità netta media degli elettroni ("veloc
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="CAP 2016 — Quesito 8" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/point-charge"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="CAP 2016 — Quesito 8" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/point-charge,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -323,7 +323,7 @@ Considerate tre cariche posizionate alle tre vertici di un triangolo equilateral
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="CAP 2016 — Quesito 9" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="CAP 2016 — Quesito 9" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -362,7 +362,7 @@ Una stazione radio FM trasmette segnali a una frequenza di circa 100 MHz. Qual �
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="CAP 2016 — Quesito 10" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="CAP 2016 — Quesito 10" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,topic/oscillations-e-waves,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -401,7 +401,7 @@ Un lampo luminoso ha un'intensità misurata di 800 W/m2 a una distanza di 1 m da
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="CAP 2016 — Quesito 11" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/particle-beam"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="CAP 2016 — Quesito 11" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/particle-beam,topic/special-relativity"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -440,7 +440,7 @@ Le particelle elementari instabili sono prodotte viaggiando a $v = 0.6c$ rispett
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="CAP 2016 — Quesito 12" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/photon"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="CAP 2016 — Quesito 12" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/photon,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -479,7 +479,7 @@ Un raggio rosso di luce è composto da un flusso di fotoni. Se raddoppiamo la fr
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="CAP 2016 — Quesito 13" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/electron,object/slit,object/screen"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="CAP 2016 — Quesito 13" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/electron,object/slit,object/screen,topic/modern-quantum-physics,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -526,7 +526,7 @@ Un raggio di elettroni viene inviato attraverso un piccolo buco in un pezzo di f
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="CAP 2016 — Quesito 14" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/ball,object/planet"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="CAP 2016 — Quesito 14" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/ball,object/planet,topic/newtonian-mechanics,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -565,7 +565,7 @@ La grandezza della forza gravitazionale con cui una palla di ping pong attira la
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="CAP 2016 — Quesito 15" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="CAP 2016 — Quesito 15" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -614,7 +614,7 @@ Un oggetto viene rilasciato dal riposo ad un'altezza $h$. Per che l'oggetto facc
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="CAP 2016 — Quesito 16" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/projectile"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="CAP 2016 — Quesito 16" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/projectile,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -653,7 +653,7 @@ Due proiettili, K e Z, vengono lanciati dalla cima di un edificio con la stessa 
 
 
 
-<span class="atom-split" id="q17" data-atom="q17" data-title="CAP 2016 — Quesito 17" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica"></span>
+<span class="atom-split" id="q17" data-atom="q17" data-title="CAP 2016 — Quesito 17" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,topic/geometric-optics,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -702,7 +702,7 @@ Un raggio di luce passa attraverso tre mezzi, come mostrato nella figura. Come s
 
 
 
-<span class="atom-split" id="q18" data-atom="q18" data-title="CAP 2016 — Quesito 18" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/resistor"></span>
+<span class="atom-split" id="q18" data-atom="q18" data-title="CAP 2016 — Quesito 18" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/resistor,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -737,7 +737,7 @@ Due riscaldatori di spazio sono realizzati per produrre rispettivamente una pote
 
 
 
-<span class="atom-split" id="q19" data-atom="q19" data-title="CAP 2016 — Quesito 19" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/magnet"></span>
+<span class="atom-split" id="q19" data-atom="q19" data-title="CAP 2016 — Quesito 19" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/magnet,topic/electromagnetic-induction,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -784,7 +784,7 @@ Magnete tra due anelli conduttori su rotaia
 
 
 
-<span class="atom-split" id="q20" data-atom="q20" data-title="CAP 2016 — Quesito 20" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/ball"></span>
+<span class="atom-split" id="q20" data-atom="q20" data-title="CAP 2016 — Quesito 20" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/ball,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -819,7 +819,7 @@ Considerate due palle omogenee identiche, A e B, con le stesse temperature inizi
 
 
 
-<span class="atom-split" id="q21" data-atom="q21" data-title="CAP 2016 — Quesito 21" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica"></span>
+<span class="atom-split" id="q21" data-atom="q21" data-title="CAP 2016 — Quesito 21" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,topic/thermodynamics,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -862,32 +862,32 @@ A square hole is cut out from a rectangular sheet of metal. What would the shape
 
 <div class="qlang-split" data-lang="it"></div>
 
-Un buco quadrato viene tagliato da un foglio di metallo rettangolare. Come sarebbe la forma del buco dopo aver riscaldato il pezzo? (Le immagini sono focalizzate sul buco e non mostrano l'intero foglio.)
+Da una lamiera metallica rettangolare viene ricavato un foro quadrato. Quale sarebbe la forma del foro dopo il riscaldamento del pezzo? (Le immagini si concentrano sul foro e non mostrano l'intera lamiera.)
 
-- **A.** [vedere figura a]
+- **A.** [vedi figura a]
 - **B.** [vedi figura b]
-- **C.** [vedere figura c]
+- **C.** [vedi figura c]
 - **D.** [vedi figura d]
 
 <!--fig:start-->
 ![[_attachments/2016 cap-2016-final-3-En/2016 cap-2016-final-3-En_p5_f5.png]]
-*Liccia di metallo con buco quadrato (originale) *
+*Lamiera metallica con foro quadrato (originale)*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2016 cap-2016-final-3-En/2016 cap-2016-final-3-En_p5_f6.png]]
-*Opzione (a) forma di buco dopo il riscaldamento*
+*Opzione (a): forma del foro dopo il riscaldamento*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2016 cap-2016-final-3-En/2016 cap-2016-final-3-En_p5_f7.png]]
-*Opzione (b) forma del buco dopo il riscaldamento*
+*Opzione (b): forma del foro dopo il riscaldamento*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2016 cap-2016-final-3-En/2016 cap-2016-final-3-En_p5_f8.png]]
-*Forma di buco dopo riscaldamento *
+*Opzione (c): forma del foro dopo il riscaldamento*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2016 cap-2016-final-3-En/2016 cap-2016-final-3-En_p5_f9.png]]
-*Forma d'opzione del foro dopo il riscaldamento*
+*Opzione (d) forma del foro dopo il riscaldamento*
 <!--fig:end-->
 
 **Topic:** [[Thermodynamics]], [[Elasticity & Materials]]
@@ -898,7 +898,7 @@ Un buco quadrato viene tagliato da un foglio di metallo rettangolare. Come sareb
 
 
 
-<span class="atom-split" id="q22" data-atom="q22" data-title="CAP 2016 — Quesito 22" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/lens,object/screen"></span>
+<span class="atom-split" id="q22" data-atom="q22" data-title="CAP 2016 — Quesito 22" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/lens,object/screen,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -929,20 +929,20 @@ The lens shown below constructs a real image (B) of the arrow (A) on the screen 
 
 <div class="qlang-split" data-lang="it"></div>
 
-L'obiettivo mostrato di seguito costruisce una vera immagine (B) della freccia (A) sullo schermo (S). Cosa accadrà all'immagine se dipingiamo la metà superiore della lente in nero?
+La lente mostrata di seguito forma sull'schermo (S) un'immagine reale (B) della freccia (A). Cosa accadrà all'immagine se dipingiamo di nero la metà superiore della lente?
 
 - **A.** L'immagine verrà invertita.
 - **B.** La metà superiore dell'immagine scomparirà.
 - **C.** La metà inferiore dell'immagine scomparirà.
-- **D.** La forma dell'immagine rimarrà la stessa e diventerà solo più sottile.
+- **D.** La forma dell'immagine rimarrà invariata e diventerà solo più spenta.
 
 <!--fig:start-->
 ![[_attachments/2016 cap-2016-final-3-En/2016 cap-2016-final-3-En_p5_f10.png]]
-*Lens che forma una vera immagine di freccia sullo schermo*
+*Lente che forma sull'schermo un'immagine reale della freccia*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2016 cap-2016-final-3-En/2016 cap-2016-final-3-En_p5_f11.png]]
-*Diagramma dell'obiettivo con oggetto, immagine e schermo*
+*Diagramma della lente con oggetto, immagine e schermo*
 <!--fig:end-->
 
 **Topic:** [[Geometric Optics]]
@@ -953,7 +953,7 @@ L'obiettivo mostrato di seguito costruisce una vera immagine (B) della freccia (
 
 
 
-<span class="atom-split" id="q23" data-atom="q23" data-title="CAP 2016 — Quesito 23" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/lens"></span>
+<span class="atom-split" id="q23" data-atom="q23" data-title="CAP 2016 — Quesito 23" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/lens,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -992,28 +992,28 @@ A ring is placed at a distance $2F$ on the left side of a lens of focal distance
 
 <div class="qlang-split" data-lang="it"></div>
 
-Un anello è posizionato a distanza $2F$ sul lato sinistro di un obiettivo di distanza focale $F$, lungo l'asse ottico. Quale di queste immagini mostra meglio la forma dell'immagine?
+Un anello viene collocato a una distanza di $2F$ sul lato sinistro di una lente con distanza focale $F$, lungo l'asse ottico. Quale di queste immagini mostra meglio la forma dell'immagine?
 
-- **A.** [vedere figura a]
+- **A.** [vedi figura a]
 - **B.** [vedi figura b]
-- **C.** [vedere figura c]
+- **C.** [vedi figura c]
 - **D.** [vedi figura d]
 
 <!--fig:start-->
 ![[_attachments/2016 cap-2016-final-3-En/2016 cap-2016-final-3-En_p6_f12.png]]
-*Opzione (a) immagine di anello attraverso l'obiettivo*
+*Immagine dell'opzione (a) dell'anello visto attraverso la lente*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2016 cap-2016-final-3-En/2016 cap-2016-final-3-En_p6_f13.png]]
-*Opzione (b) immagine di anello attraverso l'obiettivo*
+*Immagine dell'opzione (b) dell'anello visto attraverso la lente*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2016 cap-2016-final-3-En/2016 cap-2016-final-3-En_p6_f14.png]]
-*Immagine opzionale (c) di anello attraverso l'obiettivo*
+*Immagine dell'opzione (c) dell'anello visto attraverso la lente*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2016 cap-2016-final-3-En/2016 cap-2016-final-3-En_p6_f15.png]]
-*Immagine d) opzionale di anello attraverso l'obiettivo*
+*Immagine dell'opzione (d) dell'anello visto attraverso la lente*
 <!--fig:end-->
 
 **Topic:** [[Geometric Optics]]
@@ -1024,7 +1024,7 @@ Un anello è posizionato a distanza $2F$ sul lato sinistro di un obiettivo di di
 
 
 
-<span class="atom-split" id="q24" data-atom="q24" data-title="CAP 2016 — Quesito 24" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/planet"></span>
+<span class="atom-split" id="q24" data-atom="q24" data-title="CAP 2016 — Quesito 24" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/planet,topic/gravitation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1063,7 +1063,7 @@ Mentre si fa un lungo viaggio aereo sull'equatore (dove il raggio della Terra è
 
 
 
-<span class="atom-split" id="q25" data-atom="q25" data-title="CAP 2016 — Quesito 25" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/wheel"></span>
+<span class="atom-split" id="q25" data-atom="q25" data-title="CAP 2016 — Quesito 25" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/wheel,topic/elasticity-e-materials,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1104,7 +1104,7 @@ Una ruota di auto ferroviaria è realizzata ottenendo una ruota in acciaio solid
 
 
 
-<span class="atom-split" id="q26" data-atom="q26" data-title="CAP 2016 — Quesito 26" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica"></span>
+<span class="atom-split" id="q26" data-atom="q26" data-title="CAP 2016 — Quesito 26" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,topic/rotational-dynamics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1145,7 +1145,7 @@ Alcune persone non sono soddisfatte solo di guidare motosinn sulla neve e provar
 
 
 
-<span class="atom-split" id="q27" data-atom="q27" data-title="CAP 2016 — Quesito 27" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/disk,object/wheel"></span>
+<span class="atom-split" id="q27" data-atom="q27" data-title="CAP 2016 — Quesito 27" data-tags="kg/prova,paese/Canada,comp/CAP,cluster/Meccanica,object/disk,object/wheel,topic/oscillations-e-waves,topic/rotational-dynamics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1190,34 +1190,34 @@ where $M$ is its mass, $R$ the radius of the circles and $C$ is a numerical cons
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Il problema 3 (parte B)**
+**Problema 3 (Parte B)**
 
-Un triangolo di Reuleaux è una figura bidimensionale definita come l'intersezione di tre dischi identici posizionati in modo che il centro di ciascun disco si trovi sul confine degli altri due (vedi diagramma).
+Un triangolo di Reuleaux è una figura bidimensionale definita come l'intersezione di tre dischi identici disposti in modo che il centro di ciascun disco giaccia sul bordo degli altri due (vedi diagramma).
 
-Il momento di inerzia di un triangolo di Reuleaux che ruota intorno al suo centro di massa è dato da
+Il momento d'inerzia di un triangolo di Reuleaux che ruota attorno al proprio centro di massa è dato da
 
 $$I = C M R^2,$$
 
-dove $M$ è la sua massa, $R$ il raggio dei cerchi e $C$ è una costante numerica.
+dove $M$ ne è la massa, $R$ è il raggio dei cerchi e $C$ è una costante numerica.
 
-(a) Considerate una "ruota" a forma di triangolo di Reuleaux di densità uniforme, appoggiata su una superficie piatta. Qual è la frequenza delle piccole oscillazioni di questa ruota? - Non fare scivolare.
+(a) Si consideri una "ruota" a forma di triangolo di Reuleaux, con densità uniforme, appoggiata su una superficie piana. Qual è la frequenza delle piccole oscillazioni di questa ruota? Si trascuri qualsiasi slittamento.
 
-b) Considerate due tronchi con sezioni trasversali del triangolo Reuleaux posizionati su una superficie piatta orizzontale e sostenendo una lunga tavola piatta di legno, come mostrato. Non scorre e considera solo il periodo di tempo prima che uno dei tronchi raggiunga la fine della tavola. Segnare l'altezza del centro di massa della tavola in funzione del spostamento orizzontale.
+(b) Si considerino due tronchi con sezione trasversale a triangolo di Reuleaux, posti su una superficie orizzontale piana e a sostegno di una lunga assetta di legno piatta, come mostrato. Si assuma l'assenza di slittamento e si consideri solo l'intervallo di tempo precedente al raggiungimento, da parte di uno dei tronchi, dell'estremità dell'assetta. Si tracci un disegno schematico dell'altezza del centro di massa dell'assetta in funzione dello spostamento orizzontale.
 
-- **C.** C'è una configurazione in parte
-- **B.** per il quale il centro di massa di tutto il sistema (log + tavola) rimane ad un'altezza costante mentre la tavola si muove? giustifica la tua risposta.
+- **C.** Esiste una configurazione parziale?
+- **B.** per cui il centro di massa dell'intero sistema (tronchi + asse) rimane a un'altezza costante mentre l'asse si sposta? Motiva la tua risposta.
 
 <!--fig:start-->
 ![[_attachments/2016 cap-2016-final-3-En/2016 cap-2016-final-3-En_p9_f18.png]]
-*Definizione della geometria del triangolo di Reuleaux*
+*Definizione geometrica del triangolo di Reuleaux*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2016 cap-2016-final-3-En/2016 cap-2016-final-3-En_p9_f19.png]]
-*Rei di triangolo Reuleaux su superficie piana*
+*Ruota a triangolo di Reuleaux su una superficie piana*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2016 cap-2016-final-3-En/2016 cap-2016-final-3-En_p9_f20.png]]
-*Due registri Reuleaux che supportano una lavagna*
+*Due tronchi di Reuleaux che sorreggono un'asse*
 <!--fig:end-->
 
 **Topic:** [[Oscillations & Waves]], [[Rotational Dynamics]], [[Newtonian Mechanics]]

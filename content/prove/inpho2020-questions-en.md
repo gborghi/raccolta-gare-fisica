@@ -59,29 +59,28 @@ $$Q_{AB} = \qquad W_{AB} = \qquad W_{BC} =$$
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1C17aUBtOJqIRy82I0ORppiPbViwxnBrX/view)
-**Risposta:** **a) α = 1/2, β = 1 · b) P = −(∂U/∂V) a S e N costanti · c) P = C·T^(7/6)/V^(1/3), con C = 4N^(1/3)/(7^(7/6)·a^(1/6)) · d) Q_AB = (7C/4)·T₁^(7/6)·(V_B^(2/3) − V_A^(2/3)); W_AB = (3C/2)·T₁^(7/6)·(V_B^(2/3) − V_A^(2/3)); W_BC = (a/N²)·(7C/4)^7·V_B^(2/3)·T₁^(1/6)·(T₁ − T₂)**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Mn0cPZjhhDlZRtfbfHxOpxFevcYDUPj_/view)
+**Risposta:** **a) α = 1/2, β = 1 · b) P = −(∂U/∂V) a S e N costanti · c) P = C·T^(7/6)/V^(1/3), con C = 4N^(1/3)/(7^(7/6)·a^(1/6)) · d) Q_AB = (7C/4)·T₁^(7/6)·(V_B^(2/3) − V_A^(2/3)); W_AB = (3C/2)·T₁^(7/6)·(V_B^(2/3) − V_A^(2/3)); W_BC = (a/N²)·(7C/4)^7·V_B^(2/3)·T₁^(1/6)·(T₁ − T₂)**
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Un certo gas obbedisce all'equazione dello stato $U(S, V, N) = aS^7/V^4N^2$, dove $a$ è una costante dimensionata. Qui $U$ rappresenta l'energia interna del gas, $S$ l'entropia, $V$ il volume e $N$ il numero fisso di particelle del sistema.
+Un certo gas obbedisce all'equazione di stato $U(S, V, N) = aS^7/V^4N^2$, dove $a$ è una costante dotata di dimensioni. Qui $U$ rappresenta l'energia interna del gas, $S$ l'entropia, $V$ il volume e $N$ il numero fisso di particelle del sistema.
 
-a) [3] Un tale gas deve essere riempito in una scatola di volume $V$ e l'energia interna del sistema deve essere $U$. Si colloca una partizione per dividere la scatola in due parti uguali, ognuna con un volume $V/2$. Per ciascuna parte, l'energia interna è ora $\alpha U$ e la costante dimensionata è $\beta a$. Ottenere $\alpha$ e $\beta$.
+(a) [3] Si supponga che un tale gas venga introdotto in una scatola di volume $V$ e che l'energia interna del sistema sia $U$. Si colloca una parete divisoria per suddividere la scatola in due parti uguali, ciascuna di volume $V/2$. Per ciascuna parte, l'energia interna è ora $\alpha U$ e la costante adimensionale è $\beta a$. Si determinino $\alpha$ e $\beta$.
 
 $$\alpha = \qquad \beta =$$
 
-b) [2] La temperatura $T$ può essere espressa in termini di derivata di energia interna come
-$$T = \left(\frac{dU}{dS}\right)_{V,N}$$
-quando i sottoscrizioni indicano che la differenziazione è stata effettuata mantenendo le costanti $V$ e $N$. In modo simile, esprime la pressione $P$ in termini di derivata dell'energia interna.
+(b) [2] La temperatura $T$ può essere espressa in termini della derivata dell'energia interna come
+$$T = \left(\frac{dU}{dS}\right)_{V,N}$$, dove gli indici indicano che la derivazione è stata effettuata mantenendo costanti $V$ e $N$. In modo analogo, esprimi la pressione $P$ in termini di una derivata dell'energia interna.
 
 $$P =$$
 
-c) [1] Trova l'equazione dello stato del sistema dato relativa a $P$, $T$ e $V$.
+(c) [1] Determina l'equazione di stato del sistema dato che mette in relazione $P$, $T$ e $V$.
 
 $$P =$$
 
-d) [7] Un mole di questo gas esegue un ciclo di Carnot $ABCDA$ tra i serbatoi a temperature $T_1$ e $T_2$ ($T_1 > T_2$). Ottenere il cambiamento di calore nel processo $AB$ ($Q_{AB}$) e il lavoro svolto dal sistema nei processi $AB$ e $BC$ ($W_{AB}$, $W_{BC}$) del ciclo. Esprimere le risposte solo in termini di temperature $T_1$, $T_2$, volumi $V_A$, $V_B$ e altre costanti.
+(d) [7] Un mole di questo gas compie un ciclo di Carnot $ABCDA$ tra serbatoi termici a temperature $T_1$ e $T_2$ ($T_1 > T_2$). Si determini la variazione di calore nel processo $AB$ ($Q_{AB}$) e il lavoro compiuto dal sistema nei processi $AB$ e $BC$ ($W_{AB}$, $W_{BC}$) del ciclo. Si esprimano le risposte solo in termini delle temperature $T_1$, $T_2$, dei volumi $V_A$, $V_B$ e delle altre costanti.
 
 $$Q_{AB} = \qquad W_{AB} = \qquad W_{BC} =$$
 
@@ -110,6 +109,7 @@ $$Q_{AB} = \qquad W_{AB} = \qquad W_{BC} =$$
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1C17aUBtOJqIRy82I0ORppiPbViwxnBrX/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Mn0cPZjhhDlZRtfbfHxOpxFevcYDUPj_/view)
+**Risposta:** **a) α = 1/2, β = 1 · b) P = −(∂U/∂V) a S e N costanti · c) P = C·T^(7/6)/V^(1/3), con C = 4N^(1/3)/(7^(7/6)·a^(1/6)) · d) Q_AB = (7C/4)·T₁^(7/6)·(V_B^(2/3) − V_A^(2/3)); W_AB = (3C/2)·T₁^(7/6)·(V_B^(2/3) − V_A^(2/3)); W_BC = (a/N²)·(7C/4)^7·V_B^(2/3)·T₁^(1/6)·(T₁ − T₂)**
 
 
 
@@ -153,6 +153,7 @@ $$\omega =$$
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1C17aUBtOJqIRy82I0ORppiPbViwxnBrX/view)
+**Risposta:** **πσa³B_ex/(I+μ₀πσ²a⁴)** \* · *risposta dubbia: presa dal PDF delle soluzioni, da confermare*
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Mn0cPZjhhDlZRtfbfHxOpxFevcYDUPj_/view)
 
 
@@ -204,8 +205,8 @@ $$\alpha =$$
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Atom (object)|Atom]], [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1C17aUBtOJqIRy82I0ORppiPbViwxnBrX/view)
-**Risposta:** **a) I_H = K·e²/(2a₀), con K = 1/(4πε₀) · b) I_He⁺ = 4·I_H · c) r(Z) = a₀/(Z − 1/4) · d) I_Z = (Z² − Z + 1/8)·I_H · e) α = 0.12 dalla pendenza del grafico di ΔI_Z in funzione di Z (0.10 con la linearizzazione di √(I_Z,exp + 1/8) in funzione di Z); intervallo accettato 0.10-0.14**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Mn0cPZjhhDlZRtfbfHxOpxFevcYDUPj_/view)
+**Risposta:** **a) I_H = K·e²/(2a₀), con K = 1/(4πε₀) · b) I_He⁺ = 4·I_H · c) r(Z) = a₀/(Z − 1/4) · d) I_Z = (Z² − Z + 1/8)·I_H · e) α = 0.12 dalla pendenza del grafico di ΔI_Z in funzione di Z (0.10 con la linearizzazione di √(I_Z,exp + 1/8) in funzione di Z); intervallo accettato 0.10-0.14**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -253,6 +254,8 @@ $$\alpha =$$
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1C17aUBtOJqIRy82I0ORppiPbViwxnBrX/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Mn0cPZjhhDlZRtfbfHxOpxFevcYDUPj_/view)
 
+**Risposta:** **a) I_H = K·e²/(2a₀), con K = 1/(4πε₀) · b) I_He⁺ = 4·I_H · c) r(Z) = a₀/(Z − 1/4) · d) I_Z = (Z² − Z + 1/8)·I_H · e) α = 0.12 dalla pendenza del grafico di ΔI_Z in funzione di Z (0.10 con la linearizzazione di √(I_Z,exp + 1/8) in funzione di Z); intervallo accettato 0.10-0.14**
+
 
 
 <span class="atom-split" id="q04" data-atom="q04" data-title="INPhO 2020 — Problema 4" data-tags="nazione/india,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/mono,topic/oscillations-e-waves,argomento/onde-e-oscillazioni"></span>
@@ -294,8 +297,8 @@ $$D =$$
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1C17aUBtOJqIRy82I0ORppiPbViwxnBrX/view)
-**Risposta:** **valori della soluzione ufficiale (sperimentale): a) T = 24 s · b) il rivelatore 1 è fuori dalla circonferenza, il rivelatore 2 è dentro (in una posizione qualsiasi, con giustificazione corretta) · c) f₀ ≈ 991 Hz (v = 78.6 m/s, R ≈ 300 m) · d) D ≈ 773 m**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Mn0cPZjhhDlZRtfbfHxOpxFevcYDUPj_/view)
+**Risposta:** **valori della soluzione ufficiale (sperimentale): a) T = 24 s · b) il rivelatore 1 è fuori dalla circonferenza, il rivelatore 2 è dentro (in una posizione qualsiasi, con giustificazione corretta) · c) f₀ ≈ 991 Hz (v = 78.6 m/s, R ≈ 300 m) · d) D ≈ 773 m**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -335,6 +338,8 @@ $$D =$$
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1C17aUBtOJqIRy82I0ORppiPbViwxnBrX/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Mn0cPZjhhDlZRtfbfHxOpxFevcYDUPj_/view)
 
+**Risposta:** **valori della soluzione ufficiale (sperimentale): a) T = 24 s · b) il rivelatore 1 è fuori dalla circonferenza, il rivelatore 2 è dentro (in una posizione qualsiasi, con giustificazione corretta) · c) f₀ ≈ 991 Hz (v = 78.6 m/s, R ≈ 300 m) · d) D ≈ 773 m**
+
 
 
 <span class="atom-split" id="q05" data-atom="q05" data-title="INPhO 2020 — Problema 5" data-tags="nazione/india,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/bi,topic/rotational-dynamics,topic/conservation-of-momentum,argomento/meccanica,object/rope-string,object/rod,object/projectile"></span>
@@ -357,7 +362,7 @@ $$T =$$
 **Topic:** [[Rotational Dynamics]], [[Conservation of Momentum]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Rod (object)|Rod]], [[Projectile (object)|Projectile]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Rod (object)|Rod]], [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1C17aUBtOJqIRy82I0ORppiPbViwxnBrX/view)
 **Risposta:** **(5mv₀²/4)(1/(18D)+1/(L√2))** \* · *risposta dubbia: presa dal PDF delle soluzioni, da confermare*
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Mn0cPZjhhDlZRtfbfHxOpxFevcYDUPj_/view)
@@ -379,6 +384,7 @@ $$T =$$
 **Topic:** [[Rotational Dynamics]], [[Conservation of Momentum]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Rod (object)|Rod]], [[Projectile (object)|Projectile]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Rod (object)|Rod]], [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1C17aUBtOJqIRy82I0ORppiPbViwxnBrX/view)
+**Risposta:** **(5mv₀²/4)(1/(18D)+1/(L√2))** \* · *risposta dubbia: presa dal PDF delle soluzioni, da confermare*
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Mn0cPZjhhDlZRtfbfHxOpxFevcYDUPj_/view)

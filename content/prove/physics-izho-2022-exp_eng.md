@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="IZhO 2022 — Quesito 1" data-tags="kg/prova,paese/Kazakhstan,comp/IZhO,cluster/Gravitazione e Astrofisica,object/cylinder,object/inclined-plane"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="IZhO 2022 — Quesito 1" data-tags="kg/prova,paese/Kazakhstan,comp/IZhO,cluster/Gravitazione e Astrofisica,object/cylinder,object/inclined-plane,topic/newtonian-mechanics,topic/rotational-dynamics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -92,33 +92,29 @@ The results of measuring time intervals $t_1$ and $t_2$ are given in Table 1 for
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Esperimento 1: attrito scorrevole**
+**Esperimento 1: Attrito di scorrimento**
 
-Per misurare il coefficiente di attrito scorrevole, si studia il rotolamento di un cilindro solido omogeneo su un piano inclinato in vari angoli di inclinazione del piano verso l'orizzonte. Supponiamo che la forza di attrito scorrevole sia descritta dalla nota legge di Coulomb-Amonton:
+Per misurare il coefficiente di attrito dinamico, si studia il rotolamento di un cilindro solido omogeneo su un piano inclinato, a vari angoli di inclinazione del piano rispetto all'orizzontale. Si assume che la forza di attrito dinamico sia descritta dalla nota legge di Coulomb-Amontons:
 
 $$F_s = \mu_s N, \quad (1)$$
 
-dove $N$ rappresenta la forza di reazione normale e $\mu_s$ indica il coefficiente di attrito di scorrere.
+dove $N$ rappresenta la reazione normale e $\mu_s$ indica il coefficiente di attrito dinamico.
 
-Considera che l'impianto sperimentale sia una larga piastra di acciaio piatta, il cui angolo di inclinazione all'orizzonte può essere arbitrariamente variabile. L'errore nell'impostare l'angolo di inclinazione del piano verso l'orizzonte è $\Delta\alpha = 0.2°$.
+Si consideri la configurazione sperimentale come una larga lastra piana d'acciaio, il cui angolo di inclinazione rispetto all'orizzontale può essere variato arbitrariamente. L'errore nell'impostazione dell'angolo di inclinazione del piano rispetto all'orizzontale è $\Delta\alpha = 0.2°$.
 
-Il cilindro di acciaio solido omogeneo può rotolare la piastra con l'asse che rimane orizzontale in ogni momento. Per misurare l'accelerazione, sulla targa sono fissati tre sensori ottici (0, 1, 2). Ogni sensore è costituito da una fonte di luce e da un fotodettore, montati su stand identici. Il cilindro solido omogeneo viene posto sulla piastra e rilasciato. Il cilindro si muove verso il basso tra questi supporti e blocca il fascio luminoso in modo che, nel momento dell'interruzione della luce, venga generato un impulso elettrico che controlla un orologio di fermo elettronico (non mostrato nella figura). Quando il cilindro passa il sensore 0, viene avviato un orologio fermo, quando il cilindro passa i sensori 1 e 2, vengono registrati i tempi di questi passaggi.
+Il cilindro solido omogeneo di acciaio può rotolare lungo la piastra mantenendo l'asse orizzontale per tutto il tempo. Per misurare l'accelerazione, sulla piastra sono fissati tre sensori ottici (0, 1, 2). Ogni sensore è costituito da una sorgente luminosa e da un fotodetettore, montati su supporti identici. Il cilindro solido omogeneo viene collocato sulla piastra e lasciato libero. Il cilindro scende tra questi supporti e intercetta il fascio luminoso, cosicché, nel momento dell'interruzione della luce, viene generato un impulso elettrico che comanda uno stopper elettronico (non mostrato nella figura). Quando il cilindro passa davanti al sensore 0, lo stopper viene avviato; quando il cilindro passa davanti ai sensori 1 e 2, vengono registrati i tempi di questi passaggi.
 
-Pertanto, nell'esperimento vengono misurati i seguenti intervalli temporali:
-$t_1$  intervallo di tempo di movimento del cilindro dal sensore 0 al sensore 1;
-$t_2$  intervallo di tempo di movimento del cilindro dal sensore 0 al sensore 2.
+Pertanto, nell'esperimento vengono misurati i seguenti intervalli di tempo: $t_1$ — intervallo di tempo del moto del cilindro dal sensore 0 al sensore 1; $t_2$ — intervallo di tempo del moto del cilindro dal sensore 0 al sensore 2.
 
-Questi intervalli temporali sono registrati con 4 cifre significative. L'errore strumentale negli intervalli di tempo di misura $t_1$ e $t_2$ è uguale a $\Delta t = 2 \times 10^{-4}$ s.
+Questi intervalli di tempo vengono registrati con 4 cifre significative. L'errore strumentale nella misurazione degli intervalli di tempo $t_1$ e $t_2$ è pari a $\Delta t = 2 \times 10^{-4}$ s.
 
-Le distanze tra i sensori sono misurate come:
-- dal sensore 0 al sensore 1: $S_1 = (50.0 \pm 0.2)$ cm;
-- dal sensore 0 al sensore 2: $S_2 = (100.0 \pm 0.2)$ cm.
+Le distanze tra i sensori sono misurate come segue: - dal sensore 0 al sensore 1: $S_1 = (50.0 \pm 0.2)$ cm; - dal sensore 0 al sensore 2: $S_2 = (100.0 \pm 0.2)$ cm.
 
-Quando si effettuano calcoli numerici, supponiamo che l'accelerazione della caduta libera sia uguale a $g = 9.81$ m/s2.
+Nell'effettuare calcoli numerici, si assuma che l'accelerazione di caduta libera sia pari a $g = 9.81$ m/s².
 
-I risultati degli intervalli di misurazione $t_1$ e $t_2$ sono riportati nella tabella 1 per gli angoli di inclinazione della targa verso l'orizzonte.
+I risultati delle misurazioni degli intervalli di tempo $t_1$ e $t_2$ sono riportati nella Tabella 1 per diversi angoli di inclinazione della piastra rispetto all'orizzontale.
 
-**Tabella 1. Intervalli temporali del movimento del cilindro.**
+**Tabella 1. Intervalli di tempo del moto del cilindro.**
 
 | $\alpha$ (°) | $t_1$ (s) | $t_2$ (s) |
 |---|---|---|
@@ -137,23 +133,23 @@ I risultati degli intervalli di misurazione $t_1$ e $t_2$ sono riportati nella t
 
 **Parte teorica**
 
-**1.1** Formula derivata per l'accelerazione dell'asse del cilindro in due casi: A) il movimento del cilindro avviene senza scivolare  accelerazione $a_1$; B) quando si muove lungo la piastra, il cilindro scivola  accelerazione $a_2$. Esprimere le risposte in termini di $\alpha$, $g$, $\mu_s$.
+**1.1** Deriva le formule per l'accelerazione dell'asse del cilindro in due casi: A) il moto del cilindro avviene senza strisciamento — accelerazione $a_1$; B) quando si muove lungo la piastra, il cilindro striscia — accelerazione $a_2$. Esprimi le risposte in termini di $\alpha$, $g$, $\mu_s$.
 
-**1.2** Esprimere l'angolo massimo $\alpha_{cr}$ di inclinamento della piastra, al quale il movimento del cilindro si verifica ancora senza scivolare, in termini di coefficiente di attrito $\mu_s$.
+**1.2** Esprimi l'angolo massimo di inclinazione $\alpha_{cr}$ della piastra, per il quale il cilindro continua a muoversi senza scivolare, in funzione del coefficiente di attrito $\mu_s$.
 
-**Processamento dei dati di misura**
+**Elaborazione dei dati di misurazione**
 
-**1.3** Con i risultati di misurazione riportati nella tabella 1, calcolare l'accelerazione con cui l'asse del cilindro si è spostato per ogni angolo di inclinamento della piastra. Si deve calcolare la formula dell'accelerazione, secondo la quale vengono effettuati i calcoli. Disegnare un grafico dell'accelerazione contro l'angolo e trovare con il suo aiuto un valore approssimativo del critico $\alpha_{cr}$.
+**1.3** Utilizzando i risultati delle misurazioni riportati nella Tabella 1, calcolare l'accelerazione con cui si è spostato l'asse del cilindro per ciascun angolo di inclinazione della piastra. Scrivere la formula dell'accelerazione secondo cui vengono eseguiti i calcoli. Disegnare un grafico dell'accelerazione in funzione dell'angolo e, con il suo aiuto, determinare un valore approssimato del $\alpha_{cr}$ critico.
 
-**1.4** Realizzare la linearizzazione della dipendenza ottenuta, ovvero trovare tali valori $X(\alpha, a)$ e $Y(\alpha, a)$ in modo che la dipendenza $Y(X)$ diventi lineare per entrambi i casi in cui il cilindro si muove senza scivolare e con scivolamento. Disegnare una dipendenza linearizzata $Y(X)$ per tutti i punti sperimentali.
+**1.4** Eseguire la linearizzazione della dipendenza ottenuta, cioè trovare tali valori $X(\alpha, a)$ e $Y(\alpha, a)$ affinché la dipendenza $Y(X)$ diventi lineare in entrambi i casi, quando il cilindro si muove senza strisciamento e quando si muove con strisciamento. Disegnare una dipendenza linearizzata $Y(X)$ per tutti i punti sperimentali.
 
-**1.5** Con la relazione linearizzata $Y(X)$ calcolare il coefficiente di attrito $\mu_s$ tra il cilindro e la piastra. Calcolare l'errore $\Delta\mu_s$ del valore ottenuto. Scrivi le formule utilizzate nei tuoi calcoli.
+**1.5** Utilizzando la relazione linearizzata $Y(X)$, calcolare il coefficiente di attrito $\mu_s$ tra il cilindro e la piastra. Stimare l'errore $\Delta\mu_s$ del valore ottenuto. Scrivere le formule utilizzate nei calcoli.
 
-**1.6** Usando la relazione linearizzata $Y(X)$, calcolare il valore dell'angolo critico $\alpha_{cr}$, all'inizio della scivolazione del cilindro. Valutare l'errore del valore ottenuto. Scrivi le formule utilizzate nei tuoi calcoli.
+**1.6** Utilizzando la relazione linearizzata $Y(X)$, calcolare il valore dell'angolo critico $\alpha_{cr}$, a partire dal quale il cilindro inizia a scivolare. Stimare l'errore del valore ottenuto. Scrivere le formule utilizzate nei calcoli.
 
 <!--fig:start-->
 ![[_attachments/Physics-IZhO-2022-Exp_eng/Physics-IZhO-2022-Exp_eng_p1_f1.png]]
-*Platte inclinate con tre sensori ottici*
+*Piattaforma inclinata con tre sensori ottici*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]], [[Oscillations & Waves]]
@@ -164,7 +160,7 @@ I risultati degli intervalli di misurazione $t_1$ e $t_2$ sono riportati nella t
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="IZhO 2022 — Quesito 2" data-tags="kg/prova,paese/Kazakhstan,comp/IZhO,cluster/Gravitazione e Astrofisica,object/cylinder,object/rod"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="IZhO 2022 — Quesito 2" data-tags="kg/prova,paese/Kazakhstan,comp/IZhO,cluster/Gravitazione e Astrofisica,object/cylinder,object/rod,topic/oscillations-e-waves,topic/newtonian-mechanics,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -250,21 +246,21 @@ To determine the setup parameters, the period of small oscillations of the cylin
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Esperimento 2: attrito di rotolamento**
+**Esperimento 2: Attrito da rotolamento**
 
-In realtà, anche in assenza di scivolamento tra i corpi, ci sono forze di attrito chiamate forze di attrito in rotazione. In questo esperimento, la seguente configurazione viene utilizzata per studiare l'attrito di rotolamento. Una piccola asta è rigidamente attaccata alla superficie laterale di un massiccio cilindro solido, la cui prolungatura immaginaria attraversa l'asse del cilindro. Il cilindro è posizionato sulle due lastre orizzontali in modo da poterli rotolare senza scivolare. In questo caso, l'asta si trova sempre nel divario tra le piastre.
+In realtà, anche in assenza di slittamento tra i corpi, esistono forze di attrito dette forze di attrito da rotolamento. In questo esperimento, per studiare l'attrito da rotolamento si utilizza la seguente disposizione sperimentale. Una piccola sbarra è fissata rigidamente alla superficie laterale di un cilindro solido massiccio, il cui prolungamento immaginario interseca l'asse del cilindro. Il cilindro è collocato sulle due piastre orizzontali in modo da poter rotolare su di esse senza slittare. In questo caso, la sbarra giace sempre nello spazio tra le piastre.
 
-Utilizziamo la seguente notazione: il raggio del cilindro $R$, la massa del cilindro $M$, la massa dell'asta allegata $m$, che può essere considerata significativamente inferiore alla massa del cilindro, la distanza dal centro di massa dell'asta all'asse del cilindro $l$.
+Utilizziamo la seguente notazione: il raggio del cilindro $R$, la massa del cilindro $M$, la massa della sbarra attaccata $m$, che può essere considerata notevolmente inferiore alla massa del cilindro, la distanza dal centro di massa della sbarra all'asse del cilindro $l$.
 
-Di solito, la formula per la forza di attrito di rotolamento è scritta come
+Di solito, la formula per la forza di attrito da rotolamento viene scritta come
 
 $$F_R = \frac{\delta}{R} N,$$
 
-se $N$ è la forza di reazione normale, $R$ rappresenta il raggio del corpo di rotolamento e $\delta$ si riferisce al coefficiente di attrito di rotolamento. In questa parte del problema è necessario determinare il valore senza dimensioni $\mu_r = \delta/R$, che per brevità è chiamato il coefficiente di attrito di rotolamento. In genere, il coefficiente di attrito di rotolamento è molto inferiore in magnitudo rispetto al coefficiente di attrito di scorrere studiato sopra.
+dove $N$ è la reazione normale, $R$ indica il raggio del corpo rotolante e $\delta$ si riferisce al coefficiente di attrito da rotolamento. In questa parte del problema, è necessario determinare il valore adimensionale $\mu_r = \delta/R$, che, per brevità, viene chiamato coefficiente di attrito da rotolamento. Tipicamente, il coefficiente di attrito da rotolamento ha un valore assoluto molto inferiore a quello del coefficiente di attrito da scorrimento studiato sopra.
 
-Durante l'esperimento, il cilindro viene posizionato nella sua posizione iniziale in modo tale che l'asta sia diretta verticalmente verso l'alto, dopo di che il cilindro viene rilasciato senza spinta significativa. Il cilindro inizia a rotolare sulle lastre, eseguendo oscillazioni umedezzate a causa dell'azione della forza di attrito di rotolamento. In questo caso, le coordinate delle posizioni estreme successive del cilindro (punti di arresto) sono scritte: $x_0$  posizione iniziale, $x_1, x_2, x_3, \ldots$  coordinate dei punti di arresto successivi. L'origine delle coordinate $x = 0$ corrisponde al punto in cui l'asta è diretta verticalmente verso il basso. La tabella 2 mostra i valori sperimentali delle coordinate dei punti di arresto, il cui errore di misura è riscontrato come $\Delta x = 0.2$ cm.
+Durante l'esperimento, il cilindro viene collocato nella sua posizione iniziale in modo che la sbarra sia orientata verticalmente verso l'alto; successivamente, il cilindro viene rilasciato senza alcuna spinta significativa. Il cilindro inizia a rotolare sulle piastre, compiendo oscillazioni smorzate a causa dell'azione della forza di attrito da rotolamento. In questo caso, vengono registrate le coordinate delle successive posizioni estreme del cilindro (punti di arresto): $x_0$ — posizione iniziale, $x_1, x_2, x_3, \ldots$ — coordinate dei successivi punti di arresto. L'origine delle coordinate $x = 0$ corrisponde al punto in cui la sbarra è orientata verticalmente verso il basso. La Tabella 2 mostra i valori sperimentali delle coordinate dei punti di arresto, il cui errore di misurazione risulta essere di $\Delta x = 0.2$ cm.
 
-**Tabella 2. Coordinate dei punti di fermo.**
+**Tabella 2. Coordinate dei punti di arresto.**
 
 | $k$ | $x_k$ (cm) |
 |---|---|
@@ -280,7 +276,7 @@ Durante l'esperimento, il cilindro viene posizionato nella sua posizione inizial
 | 9 | −3.9 |
 | 10 | 2.8 |
 
-Per determinare i parametri di impostazione, si misura il periodo di piccole oscillazioni del cilindro vicino alla posizione di equilibrio (punto $x = 0$). Per questo, i tempi di cinque oscillazioni del cilindro con l'asta vengono misurati diverse volte. I risultati di queste misurazioni sono riportati nella tabella 3. L'errore strumentale della misurazione del tempo è $\Delta t = 0.02$ s.
+Per determinare i parametri di configurazione, si misura il periodo delle piccole oscillazioni del cilindro in prossimità della posizione di equilibrio (punto $x = 0$). A tal fine, si misurano più volte i tempi di cinque oscillazioni del cilindro con la sbarra. I risultati di queste misurazioni sono riportati nella Tabella 3. L'errore strumentale della misurazione del tempo è di $\Delta t = 0.02$ s.
 
 **Tabella 3. I tempi di cinque oscillazioni.**
 
@@ -294,31 +290,31 @@ Per determinare i parametri di impostazione, si misura il periodo di piccole osc
 
 **Parte teorica**
 
-**2.1** Derivare la formula per il periodo delle piccole fluttuazioni descritte sopra. Esprimere il periodo di oscillazione in termini di parametri di impostazione $M, m, R, l$ e l'accelerazione di caduta libera $g$.
+**2.1** Deriva la formula per il periodo delle piccole fluttuazioni descritte subito sopra. Esprimi il periodo di oscillazione in funzione dei parametri dell'impianto $M, m, R, l$ e dell'accelerazione di caduta libera $g$.
 
-**2.2** Derivare un'equazione relativa alle coordinate di due punti di arresto successivi del cilindro $x_k$, $x_{k-1}$ nell'esperimento descritto di rotolamento del cilindro. Questa equazione, oltre alle coordinate, può includere i parametri di impostazione $M, m, R, l$, l'accelerazione di caduta libera $g$ e il coefficiente di attrito di rotolamento $\mu_r$.
+**2.2** Deriva un'equazione che metta in relazione le coordinate di due punti successivi di arresto del cilindro, $x_k$ e $x_{k-1}$, nell'esperimento di rotolamento del cilindro descritto. Tale equazione, oltre alle coordinate, può includere i parametri di configurazione $M, m, R, l$, l'accelerazione di gravità in caduta libera $g$ e il coefficiente d'attrito da rotolamento $\mu_r$.
 
-**2.3** Esprimere la coordinata del punto di arresto del cilindro $k$ in termini di coordinata iniziale $x_0$ e delle coordinate di tutti i punti di arresto precedenti $x_1, x_2, \ldots, x_{k-1}$. Questa equazione, oltre alle coordinate dei punti di arresto, dovrebbe includere solo l'accelerazione di caduta libera $g$ e il periodo di piccole oscillazioni $T$.
+**2.3** Esprimi la coordinata del punto di arresto del cilindro di ordine $k$ in funzione della coordinata iniziale $x_0$ e delle coordinate di tutti i punti di arresto precedenti $x_1, x_2, \ldots, x_{k-1}$. Questa equazione, oltre alle coordinate dei punti di arresto, deve includere solo l'accelerazione di caduta libera $g$ e il periodo delle piccole oscillazioni $T$.
 
-**Processamento dei dati di misura**
+**Elaborazione dei dati di misurazione**
 
-**2.4** Con i risultati di misurazione riportati nella tabella 3, calcolare il periodo $T$ di piccole oscillazioni del cilindro. Valutare l'errore di misura $\Delta T$ di questa quantità.
+**2.4** Utilizzando i risultati delle misurazioni riportati nella Tabella 3, calcolare il periodo $T$ delle piccole oscillazioni del cilindro. Stimare l'errore di misurazione $\Delta T$ di questa grandezza.
 
-**2.5** Proporre tali valori $Y(x_k)$ e $X(x_0, x_1, \ldots, x_k)$ in modo tale che la dipendenza $Y(X)$ diventi lineare e ti permetta di calcolare il coefficiente di attrito di rotolamento $\mu_r$. Disegnare un grafico della relazione linearizzata $Y(X)$.
+**2.5** Proponi valori $Y(x_k)$ e $X(x_0, x_1, \ldots, x_k)$ tali che la dipendenza $Y(X)$ diventi lineare e ti permetta di calcolare il coefficiente di attrito da rotolamento $\mu_r$. Disegna un grafico della relazione linearizzata $Y(X)$.
 
-**2.6** Usando la relazione linearizzata $Y(X)$, calcolare il coefficiente di attrito di rotolamento $\mu_r$. Calcolare l'errore $\Delta\mu_r$ del valore ottenuto.
+**2.6** Utilizzando la relazione linearizzata $Y(X)$, calcolare il coefficiente di attrito da rotolamento $\mu_r$. Stimare l'errore $\Delta\mu_r$ del valore ottenuto.
 
 <!--fig:start-->
 ![[_attachments/Physics-IZhO-2022-Exp_eng/Physics-IZhO-2022-Exp_eng_p3_f2.png]]
-*Cilindro con bastone su piastre orizzontali*
+*Cilindro con stelo su piastre orizzontali*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/Physics-IZhO-2022-Exp_eng/Physics-IZhO-2022-Exp_eng_p3_f3.png]]
-*Punti di arresto del diagramma di coordinate di oscillazione*
+*Punti di arresto del diagramma delle coordinate di oscillazione*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/Physics-IZhO-2022-Exp_eng/Physics-IZhO-2022-Exp_eng_p4_f4.png]]
-*Configurazione della misurazione del periodo cilindro oscillante*
+*Configurazione della misurazione del periodo del cilindro oscillante*
 <!--fig:end-->
 
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]], [[Rotational Dynamics]]

@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="China 2017 — Quesito 1" data-tags="kg/prova,paese/China,comp/China,cluster/Gravitazione e Astrofisica,object/ball,object/spring"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="China 2017 — Quesito 1" data-tags="kg/prova,paese/China,comp/China,cluster/Gravitazione e Astrofisica,object/ball,object/spring,topic/oscillations-e-waves,topic/electrostatics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -42,19 +42,7 @@ of small oscillations of the system.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 1 (35 punti). Riferimento alla figura 1.1. Le palle a e b di massa ma e mb sono messe rispettivamente
-su una superficie liscia, isolata elettricamente, orizzontale e unita da una sorgente leggera di lunghezza naturale l0
-su una superficie orizzontale liscia e elettricamente isolante, e collegati da una molla leggera di lunghezza naturale l0
-b
-a
-l0
-Figura 1.1: Due palle unite da una molla.
-(1) Quando t = 0, la molla è alla sua lunghezza naturale, a ha una velocità verso destra di magnitudo v0, e b
-- E' a riposo. Supponendo che la molla subisca una deformazione elastica durante il movimento, si trova
-la velocità di velocità di a e b, va(t) e vb(t) rispettivamente, per tutte le t > 0.
-(2) Supponiamo che ogni palla acquista la stessa carica in modo tale che la lunghezza di equilibrio della molla sia L0.
-Indichiamo la costante di Coulomb con K. Trova la grandezza di tale carica q e la frequenza f
-di piccole oscillazioni del sistema.
+Problema 1 (35 punti). Si faccia riferimento alla Figura 1.1. Le sfere a e b, di masse ma e mb rispettivamente, sono poste su una superficie orizzontale liscia e elettricamente isolante e sono collegate da una molla leggera di lunghezza a riposo l0 e costante elastica k0. b a l0 Figura 1.1: Due sfere collegate da una molla. (1) Quando t = 0, la molla ha la sua lunghezza a riposo, a ha una velocità verso destra di modulo v0 e b è ferma. Supponendo che la molla subisca una deformazione elastica per tutto il moto, si determini la dipendenza dal tempo delle velocità di a e b, va(t) e vb(t) rispettivamente, per tutti i t > 0. (2) Si supponga che ciascuna sfera acquisisca la stessa carica in modo che la lunghezza di equilibrio della molla sia L0. Indichiamo con K la costante di Coulomb. Si determini il modulo di detta carica q e la frequenza f delle piccole oscillazioni del sistema.
 
 **Topic:** [[Oscillations & Waves]], [[Electrostatics]], [[Newtonian Mechanics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Coulomb's Law (metodo)|Coulomb's Law]]
@@ -64,7 +52,7 @@ di piccole oscillazioni del sistema.
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="China 2017 — Quesito 2" data-tags="kg/prova,paese/China,comp/China,cluster/Gravitazione e Astrofisica,object/star"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="China 2017 — Quesito 2" data-tags="kg/prova,paese/China,comp/China,cluster/Gravitazione e Astrofisica,object/star,topic/gravitation,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -93,19 +81,7 @@ Chinese Physics Olympiad
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 2 (35 punti). I sistemi stellari binari sono obiettivi di osservazione importanti per gli astronomi. We
-Il modello di questo problema è uno di questi. Due stelle di massa M e m, modellate come masse puntate,
-orbitano intorno al loro baricentro in orbite circolari con periodo T0. La stella M esplode improvvisamente e perde alcuni
-di massa $\Delta M$. Supponiamo che l'esplosione si verifichi istantaneamente ed è isotròpica rispetto alla stella
-M, in modo che la velocità istantanea della stella M $'$ = M $-\Delta M$ dopo l'esplosione rimanga la stessa
-come la velocità di M prima, e che l'esplosione e l'ejecta risultante non hanno alcun effetto sulla stella m.
-Ci viene data la costante gravitazionale G e si trascurano gli effetti della relatività generale.
-(1) Trova la distanza r0 tra M e m prima dell'esplosione.
-(2) Se dopo l'esplosione M $'$ e m continuano ad orbitare l'uno sull'altro, si trova il periodo T1 di questo movimento.
-(3) Se M $'$ e m vengono espulsi dall'orbita a causa dell'esplosione, si derivano tutte le condizioni in modo che
-per essere vero, in termini di M, m e $\Delta M$.
-1
-Olimpiada cinese di fisica
+Problema 2 (35 punti). I sistemi stellari binari sono obiettivi di osservazione importanti per gli astronomi. In questo problema modellizzeremo uno di tali sistemi. Due stelle di masse M e m, modellate come masse puntiformi, orbitano attorno al loro baricentro lungo orbite circolari con periodo T0. La stella M esplode improvvisamente e perde una parte della sua massa $\Delta M$. Si assume che l'esplosione avvenga istantaneamente e sia isotropa rispetto alla stella M, in modo che la velocità istantanea della stella M $'$ = M $-\Delta M$ dopo l'esplosione rimanga uguale alla velocità di M prima dell'esplosione, e che l'esplosione e i materiali espulsi che ne derivano non abbiano alcun effetto sulla stella m. Sono dati la costante gravitazionale G e si trascurano gli effetti della relatività generale. (1) Determinare la distanza r0 tra M e m prima dell'esplosione. (2) Se M $'$ e m continuano a orbitare l'una attorno all'altra dopo l'esplosione, determinare il periodo T1 di questo moto. (3) Se M $'$ e m vengono espulse dall'orbita a seguito dell'esplosione, ricavare tutte le condizioni affinché ciò sia vero, in termini di M, m e $\Delta M$. 1ª Olimpiade Cinese di Fisica
 
 **Topic:** [[Gravitation]], [[Astrophysics]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Kepler's Laws (metodo)|Kepler's Laws]], [[Conservation of Energy (metodo)|Conservation of Energy]]
@@ -115,7 +91,7 @@ Olimpiada cinese di fisica
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="China 2017 — Quesito 3" data-tags="kg/prova,paese/China,comp/China,cluster/Gravitazione e Astrofisica,object/pendulum"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="China 2017 — Quesito 3" data-tags="kg/prova,paese/China,comp/China,cluster/Gravitazione e Astrofisica,object/pendulum,topic/conservation-of-energy,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -187,61 +163,12 @@ and hn+1, the distance for the (n + 1)th time; and
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 3 (35 punti). I bambini che conoscono bene lo swing del parco giochi possono costringere il sedile
-Per svingere sempre più in alto, alzando e squattando in momenti appropriati.1
-giocare con uno swing il cui sedile e le barre di sospensione (non le catene) sono leggere e rigide. Supponiamo che
-tutta la massa del ragazzo è concentrata nel suo centro di massa. Quando il ragazzo si trova, la distanza tra il suo
-centro di massa e il pivot dello swing è l, e quando si accovaccia, questa distanza è l + d. Realistico
-Il ragazzo dovrebbe prendere qualche momento per passare tra le due posture, ma ignoreremo questo. We
-La situazione è modellata come segue (vedi figura 3.1 per un'illustrazione): il ragazzo si accovacca istantaneamente a
-punto A, dove è momentaneamente a riposo, da una posizione fermata. Poi si svinge verso il punto B, che
-è inferiore a A per h1, punto in cui si alza (anche istantaneamente), in modo che il suo ultimo radial
-La velocità è zero. Infine il ragazzo si sposta verso il punto C, dove si trova di nuovo in un momento di riposo. Il processo
-si ripete nella direzione opposta e così via, avanti e indietro, in modo che il bambino si svinga più in alto con ogni
-svinguta successiva. Supponiamo che la forza tra il bambino e il sedile sia parallela alla sospensione
-- Le barre in ogni momento. Prendiamo l'energia potenziale gravitazionale a zero a B.
-O
-A
-$A'$
-B
-$B'$
-C
-l0
-h1
-h2
-d
-Figura 3.1: Un modello di un ragazzo su uno swing. Le linee solide indicano la traiettoria del centro del bambino
-- Mass.
-(1) Supponendo che non si perda alcuna energia meccanica mentre il ragazzo mantiene la sua postura, ad esempio mentre si accovaccia
-da $A'$ a B o da $B'$ a C, trovare l'energia meccanica del ragazzo durante ognuna delle quattro
-le fasi della sua mozione, A $\to A' \to B \to B' \to C$. Trova anche il cambiamento nella sua energia meccanica
-da A a C.
-(2) Ora cerchiamo di modellare la perdita di energia meccanica anche mentre il ragazzo mantiene la sua postura. We
-presumere che la relazione tra la perdita di energia $\Delta E$ e il valore assoluto della variazione di
-Alto $\Delta h$ è indicato da
-$\Delta E$ =
-(
-k1mg(h0 + $\Delta h$)
-quando il ragazzo si accovaccia,
-$k2mg(h'$
-0 + $\Delta h$)
-quando il ragazzo si alza,
-in cui 0 < k1, k2 < 1, h0 e $h'$
-0 sono costanti e g è l'accelerazione gravitazionale. Prendendo il
-orizzontale a B come terreno, trovare
-1Nota del traduttore. Era comune per i bambini cinesi (e forse, anche ora, osare ragazzi pazzi sia in Cina e
-In altre parti) di stare, piuttosto che sedersi, sui sedili di swing di parco giochi. Per motivi sanitari e di sicurezza, non siamo
-raccomandando di provare questo nel vostro parco giochi locale.
-2
-Olimpiada cinese di fisica
-- la relazione tra hn e la distanza del bambino dal suolo quando si trova momentaneamente a riposo per la nona volta (punto di conteggio A come prima volta, come mostrato alla figura 3.1),
-e hn+1, la distanza per la (n + 1) prima volta; e
-- il rapporto tra hn e h1 e tra hn+1 $-hn$ e h1.
+Problema 3 (35 punti). I bambini che conoscono bene l'altalena del parco giochi possono far oscillare il sedile sempre più in alto alzandosi in piedi e accovacciandosi nei momenti opportuni.1 Un ragazzo di massa m sta giocando con un'altalena il cui sedile e le aste di sospensione (non le catene) sono leggeri e rigidi. Si assume che tutta la massa del ragazzo sia concentrata nel suo centro di massa. Quando il ragazzo è in piedi, la distanza tra il suo centro di massa e il perno dell'altalena è l; quando si accovaccia, questa distanza è l + d. In realtà, il ragazzo dovrebbe impiegare qualche istante per passare da una postura all'altra, ma trascureremo questo aspetto. Modellizziamo la situazione come segue (vedi Figura 3.1 per un'illustrazione): il ragazzo si accovaccia istantaneamente nel punto A, dove è momentaneamente fermo, partendo da una posizione in piedi. Poi oscilla fino al punto B, che è più in basso di A di h1; in quel punto si alza in piedi (sempre istantaneamente), in modo che la sua velocità radiale finale sia nulla. Infine, il ragazzo oscilla fino al punto C, dove è di nuovo momentaneamente fermo. Il processo si ripete in direzione opposta e così via, avanti e indietro, in modo che il bambino oscilli sempre più in alto a ogni oscillazione successiva. Si assume che la forza tra il bambino e il sedile sia in ogni istante parallela alle aste di sospensione. Si ponga pari a zero l'energia potenziale gravitazionale in B. O A $A'$ B $B'$ C l0 h1 h2 d Figura 3.1: Un modello di un ragazzo sull'altalena. Le linee continue indicano la traiettoria del centro di massa del ragazzo. (1) Supponendo che non si perda energia meccanica mentre il ragazzo mantiene la propria postura, ad esempio quando si accovaccia da $A'$ a B o si alza in piedi da $B'$ a C, determina l'energia meccanica del ragazzo durante ciascuna delle quattro fasi del suo moto, A $\to A' \to B \to B' \to C$. Determina inoltre la variazione della sua energia meccanica da A a C. (2) Ora cerchiamo di modellizzare la perdita di energia meccanica anche quando il ragazzo mantiene la propria postura. Si assume che la relazione tra la perdita di energia $\Delta E$ e il valore assoluto della variazione di altezza $\Delta h$ sia data da $\Delta E$ = ( k1mg(h0 + $\Delta h$) quando il ragazzo è accovacciato, e $k2mg(h'$ 0 + $\Delta h$) quando il ragazzo è in piedi, dove 0 < k1, k2 < 1, h0 e $h'$ 0 sono costanti e g è l'accelerazione di gravità. Prendendo come riferimento il piano orizzontale passante per B come livello del suolo, determina 1Nota del traduttore. Era comune, per i bambini cinesi (e forse, ancora oggi, per ragazzi temerari e matti sia in Cina sia altrove), stare in piedi, anziché sedersi, sui sedili delle altalene dei parchi giochi. A causa di problemi igienici e di sicurezza, non ti consigliamo di provare a farlo nel parco giochi locale. 2ª Olimpiade Cinese di Fisica: (i) la relazione tra hn, la distanza del ragazzo dal suolo quando egli rimane momentaneamente fermo per la n-esima volta (considerando il punto A come la prima volta, come mostrato nella Figura 3.1), e hn+1, la distanza per la (n + 1)-esima volta; e (ii) la relazione tra hn e h1 e tra hn+1 $-hn$ e h1.
 
 
 <!--fig:start-->
 ![[_attachments/CPhO-2017-F/CPhO-2017-F_p2_f1.png]]
-*Modello ragazzo su altalena*
+*Modello di ragazzo sull'altalena*
 <!--fig:end-->
 
 **Topic:** [[Conservation of Energy]], [[Oscillations & Waves]], [[Newtonian Mechanics]]
@@ -252,7 +179,7 @@ e hn+1, la distanza per la (n + 1) prima volta; e
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="China 2017 — Quesito 4" data-tags="kg/prova,paese/China,comp/China,cluster/Gravitazione e Astrofisica,object/wire"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="China 2017 — Quesito 4" data-tags="kg/prova,paese/China,comp/China,cluster/Gravitazione e Astrofisica,object/wire,topic/electromagnetic-induction,topic/magnetism,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -307,44 +234,12 @@ Chinese Physics Olympiad
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 4 (35 punti). Si riferisce alla figura 4.1. Un circuito di filo quadrato abcd con densità uniforme, massa m,
-lunghezza laterale l, e la resistenza R si trova in un campo magnetico uniforme di magnitudo B che punta verticalmente
-- Su. Il ciclo può ruotare liberamente intorno all'asse $OO'$, che passa attraverso i punti medi dei lati ad
-e bc. Le due estremità del ciclo sono collegate alle condotte P e Q. $OO'$ e l'asse x sono coplanari
-e ortogonale. Non si vede l'auto-induzione del circuito.
-x
-$O'$
-O
-P
-a
-b
-c
-d
-Q
-$\theta0$
-B
-Figura 4.1: un circuito di filo a rotazione.
-(1) Trova il momento di inerzia J del filo circa $OO'$.
-(2) Quando t = 0, il filo è a riposo e il suo piano fa un angolo piccolo $\theta0$ con l'asse x. In questo istante,
-costringono una corrente costante I attraverso il filo nella direzione data da P $\to a \to b \to c \to d \to Q$.
-Trova la relazione successiva tra $\theta$, $\dot\theta$ e $\ddot\theta$, dove $\theta$ è l'angolo tra il piano
-di filo e dell'asse x.
-(3) Quando t = t0 > 0, il filo raggiunge di nuovo una posizione orizzontale, dopo la quale si disconnette il filo di
-fonte di corrente tra le linee P e Q. Descrivere il successivo movimento del filo. Di conseguenza, derivati
-un'espressione per la differenza potenziale VPQ tra P e Q.
-(4) Per un certo periodo di tempo, il filo può subire il movimento sopra indicato. - Proviamo a scartare le piste P e Q.
-quando l'angolo $\theta1$ tra il piano del filo e l'asse x è da qualche parte all'interno del range
-$\pi/4 \leq\theta1 \leq3\pi/4$.
-Il filo si sosterrà dopo aver rotato in un angolo $\alpha$.
-Trova il
-Relazione tra $\alpha$ e $\theta1$. Trova anche il valore minimo di $\alpha$.
-3
-Olimpiada cinese di fisica
+Problema 4 (35 punti). Si faccia riferimento alla Figura 4.1. Una spira quadrata di filo abcd, a densità uniforme, di massa m, con lato di lunghezza l e resistenza R, giace in un campo magnetico uniforme di intensità B orientato verticalmente verso l'alto. La spira può ruotare liberamente attorno all'asse $OO'$, che passa per i punti medi dei lati ad e bc. Le due estremità della spira sono collegate ai terminali P e Q. $OO'$ e l'asse x sono coplanari e ortogonali. Si trascura l'autoinduttanza della spira di filo. x $O'$ O P a b c d Q $\theta0$ B Figura 4.1: Una spira di filo in rotazione. (1) Determinare il momento d'inerzia J del filo rispetto a $OO'$. (2) Quando t = 0, il filo è fermo e il suo piano forma un piccolo angolo $\theta0$ con l'asse x. In questo istante, si impone nel filo una corrente continua I nella direzione data da P $\to a \to b \to c \to d \to Q$. Determinare la relazione successiva tra $\theta$, $\dot\theta$ e $\ddot\theta$, dove $\theta$ è l'angolo tra il piano del filo e l'asse x. (3) Quando t = t0 > 0, il filo raggiunge di nuovo una posizione orizzontale; a quel punto si scollega la sorgente di corrente tra i terminali P e Q. Descrivere il moto successivo del filo. Di conseguenza, ricavare un'espressione per la differenza di potenziale VPQ tra P e Q. (4) Si lascia che il filo compia il moto sopra descritto per un certo intervallo di tempo. Si cortocircuitano i terminali P e Q quando l'angolo $\theta1$ tra il piano del filo e l'asse x si trova da qualche parte nell'intervallo $\pi/4 \leq\theta1 \leq3\pi/4$. Il filo si fermerà dopo aver ruotato di un angolo $\alpha$. Determinare la relazione tra $\alpha$ e $\theta1$. Determinare inoltre il valore minimo di $\alpha$. 3ª Olimpiade Cinese di Fisica
 
 
 <!--fig:start-->
 ![[_attachments/CPhO-2017-F/CPhO-2017-F_p3_f2.png]]
-*Spira quadrata rotante campo magnetico*
+*Spirale quadrata rotante, campo magnetico*
 <!--fig:end-->
 
 **Topic:** [[Electromagnetic Induction]], [[Magnetism]], [[Rotational Dynamics]]
@@ -355,7 +250,7 @@ Olimpiada cinese di fisica
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="China 2017 — Quesito 5" data-tags="kg/prova,paese/China,comp/China,cluster/Gravitazione e Astrofisica,object/disk"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="China 2017 — Quesito 5" data-tags="kg/prova,paese/China,comp/China,cluster/Gravitazione e Astrofisica,object/disk,topic/electromagnetism,topic/magnetism,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -421,55 +316,17 @@ Chinese Physics Olympiad
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 5 (35 punti). Si riferisce alla figura 5.1. Un sottile disco di raggio R è collocato nel piano xy in modo tale che
-il suo centro si trova all'origine O. La regione sopra il piano xy (cioè z > 0) è riempito di un'elettricità uniforme
-campo con magnitudo E che punta nella direzione $-z$, mentre la regione cilindrica delimitata dalla
-piano xy di sotto e il cilindro di lunghezza infinita la cui base è detto disco (cioè z > 0 e x2 +y2 < R2)
-è riempito da un campo magnetico uniforme B che punta nella direzione +z. La regione al di fuori di questo cilindro
-ha zero campo magnetico. Ora supponiamo di sparare particelle che portano carica q, massa m, e velocità v da O
-in tutte le direzioni sopra il piano xy in modo isotropo (cioè la probabilità di essere fucilata in un determinato
-La direzione è la stessa indipendentemente dalla direzione indicata). Ignoriamo gli effetti della gravità e l'interazione
-tra le accuse.
-O
-x
-y
-z
-E
-B
-Figura 5.1: Disco sospeso lungo il confine di un campo elettromagnetico.
-(1) Supponiamo che tutte le collisioni delle cariche con il disco siano elastiche e che $\eta$ = 50% delle cariche
-sono limitati dai campi elettrici e magnetici a rimanere all'interno della regione cilindrica. Trova
-il raggio R del disco.
-(2) Ora introduciamo un modello di collisioni non elastiche. Supponiamo che, quando una carica si schianta con
-Il disco, la direzione della componente perpendicolare della sua velocità è inversa, mentre quella della
-la componente parallela è inalterata. Supponiamo inoltre che le magnitudini di entrambi i componenti siano
-ridotto della stessa percentuale in modo tale che l'energia cinetica della carica sia ridotta del 10%.
-(i) Considerare la proiezione della posizione della carica sul piano xy. Trova la lunghezza del
-percorso percorso dalla proiezione nel periodo tra l'esposizione della carica e la sua
-prima collisione con il disco.
-(ii) Ora consideriamo la carica la cui proiezione attraversa la distanza più grande come descritto a (i).
-Trova la distanza percorsa dalla particella dall'ejezione fino a quando non si riposa sul disco.
-Ci viene data l'integrale
-Z $\sqrt{}$
-1 + u2 du = 1
-2u
-$\sqrt{}$
-1 + u2 + 1
-2 ln
+Problema 5 (35 punti). Si faccia riferimento alla Figura 5.1. Un disco sottile di raggio R è collocato nel piano xy in modo che il suo centro coincida con l'origine O. La regione al di sopra del piano xy (cioè z > 0) è riempita da un campo elettrico uniforme di intensità E diretto nella direzione $-z$, mentre la regione cilindrica delimitata dal piano xy inferiormente e dal cilindro di lunghezza infinita avente come base il suddetto disco (cioè z > 0 e x2 + y2 < R2) è riempita da un campo magnetico uniforme B diretto lungo la direzione +z. La regione esterna a questo cilindro presenta campo magnetico nullo. Ora supponiamo di lanciare, da O e in modo isotropo, particelle dotate di carica q, massa m e velocità v in tutte le direzioni al di sopra del piano xy (cioè la probabilità di essere lanciate in una certa direzione è la stessa indipendentemente da tale direzione). Si trascurano gli effetti della gravità e l'interazione tra le cariche. O x y z E B Figura 5.1: Un disco sospeso lungo il bordo di un campo elettromagnetico. (1) Si supponga che tutte le collisioni delle cariche con il disco siano elastiche e che $\eta$ = il 50% delle cariche sia vincolato dai campi elettrico e magnetico a rimanere all'interno della regione cilindrica. Si determini il raggio R del disco. (2) Ora introduciamo un modello di collisioni anelastiche. Si supponga che, quando una carica collide con il disco, la direzione della componente perpendicolare della sua velocità venga invertita, mentre quella della componente parallela rimanga inalterata. Si supponga inoltre che le intensità di entrambe le componenti vengano ridotte nella stessa proporzione in modo che l'energia cinetica della carica venga ridotta del 10%. (i) Si consideri la proiezione della posizione della carica sul piano xy. Si determini la lunghezza del percorso compiuto dalla proiezione nel periodo compreso tra l'emissione della carica e la sua prima collisione con il disco. (ii) Ora si consideri la carica la cui proiezione percorre la distanza maggiore come descritto in (i). Si determini la distanza percorsa dalla particella dall'emissione fino a quando non si ferma sul disco. È data l'integrale Z $\sqrt{}$ 1 + u2 du = 1 2u $\sqrt{}$ 1 + u2 + 1 2 ln
 
-u +
-$\sqrt{}$
-1 + u2
+u + $\sqrt{}$ 1 + u2
 
 + C,
-dove C è una costante di integrazione.
-4
-Olimpiada cinese di fisica
+dove C è una costante di integrazione. 4ª Olimpiade di Fisica Cinese
 
 
 <!--fig:start-->
 ![[_attachments/CPhO-2017-F/CPhO-2017-F_p4_f3.png]]
-*Disco in campo elettromagnetico cilindrico *
+*Disco in un campo elettromagnetico cilindrico*
 <!--fig:end-->
 
 **Topic:** [[Electromagnetism]], [[Magnetism]], [[Conservation of Energy]]
@@ -480,7 +337,7 @@ Olimpiada cinese di fisica
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="China 2017 — Quesito 6" data-tags="kg/prova,paese/China,comp/China,cluster/Gravitazione e Astrofisica,object/pipe-tube"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="China 2017 — Quesito 6" data-tags="kg/prova,paese/China,comp/China,cluster/Gravitazione e Astrofisica,object/pipe-tube,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -502,34 +359,23 @@ We may assume that the angle $\theta$ between the upper interface and the glass 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/14GbCflK58F-wA8Et31_eQSdhZNhCCX6X/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 6 (35 punti). Considerare un tubo capillare di lunghezza 6,00 cm, raggio interno 0,500 mm e
-radius esterno 5,00 mm.
-(1) Fermino il tubo in posizione verticale e iniettiamo acqua in esso, in modo che una piccola quantità di acqua
-si estende dall'estremità inferiore ma non cade. La colonna d'acqua sopra di essa rimane in riposo dovuto
-agli effetti della tensione superficiale. Dato che la distanza tra il centro della parte superiore del
-la colonna e il punto più basso della colonna è di 3,50 cm, trovare il raggio di curvatura a della
-interfaccia inferiore tra l'acqua e l'aria.
-(2) Eliminiamo l'acqua nel (1) e immergiamo 1/3 del tubo in acqua. Una forza esterna verso l'alto è
-applicato sul tubo in modo che rimanga a riposo. Trova l'entità di questa forza.
-Si dà che la densità del vetro è doppia di quella dell'acqua, la densità dell'acqua è di 1,00 $\times$ 103 kg $m-3$, il
-il coefficiente di tensione superficiale dell'acqua 7,27 $\times 10-2$ N $m-1$ e l'accelerazione gravitazionale 9,80 m $s-2$.
-Possiamo supporre che l'angolo $\theta$ tra l'interfaccia superiore e la parete di vetro sia zero.
+Problema 6 (35 punti). Si consideri un tubo capillare di lunghezza 6,00 cm, raggio interno 0,500 mm e raggio esterno 5,00 mm. (1) Si fissa il tubo in posizione verticale e vi si inietta dell'acqua in modo che una piccola quantità d'acqua sporgano dall'estremità inferiore senza cadere. La colonna d'acqua sopra di essa rimane in quiete per effetto della tensione superficiale. Sapendo che la distanza tra il centro dell'estremità superiore della colonna e il punto più basso della colonna è di 3,50 cm, si determini il raggio di curvatura a dell'interfaccia inferiore tra l'acqua e l'aria. (2) Si rimuove l'acqua del caso (1) e si immerge 1/3 del tubo nell'acqua. Si applica al tubo una forza esterna rivolta verso l'alto in modo che esso rimanga in quiete. Si determini il modulo di questa forza. Si sa che la densità del vetro è il doppio di quella dell'acqua, che la densità dell'acqua è 1,00 $\times$ 103 kg $m-3$, che il coefficiente di tensione superficiale dell'acqua è 7,27 $\times 10-2$ N $m-1$ e che l'accelerazione di gravità è 9,80 m $s-2$. Si può supporre che l'angolo $\theta$ tra l'interfaccia superiore e la parete di vetro sia nullo.
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/14GbCflK58F-wA8Et31_eQSdhZNhCCX6X/view)
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="China 2017 — Quesito 7" data-tags="kg/prova,paese/China,comp/China,cluster/Gravitazione e Astrofisica,object/planet,object/photon"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="China 2017 — Quesito 7" data-tags="kg/prova,paese/China,comp/China,cluster/Gravitazione e Astrofisica,object/planet,object/photon,topic/gravitation,topic/special-relativity,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -585,46 +431,9 @@ c = 3.00 $\times$ 108 m $s-1$.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 7 (35 punti).
-(1) Il principio di equivalenza, chiarito per la prima volta da Albert Einstein nel 1911,
-Le leggi della fisica in un quadro di riferimento con la gravità presente sono le stesse di quelle
-in un quadro di riferimento accelerante senza gravità, purché l'accelerazione sia uguale a un
-un certo valore. Esamineremo questo principio esaminando i seguenti due esempi.
-(i) Quando un raggio di luce viaggia da un luogo di basso potenziale gravitazionale ad un altro luogo
-di un elevato potenziale gravitazionale, la sua lunghezza d'onda aumenta. Questo fenomeno è conosciuto come
-spostamento di gravità verso il rosso. Ora consideriamo un corpo sferico (per esempio un pianeta) di densità uniforme.
-Supponiamo che un raggio di luce con lunghezza d'onda $\lambda0$ venga emesso verticalmente verso l'alto da un punto
-Fonte A vicino alla superficie del pianeta. Il fascio di luce viene rilevato da un ricevitore fisso B
-verticalmente sopra A in modo tale che AB = L. Trova la lunghezza d'onda $\lambda'$ della luce rilevata da B.
-Ci viene data la massa del pianeta M, il suo raggio R (dove R $\gg L$), la velocità della luce c, e
-la costante gravitazionale G. Possiamo presumere che si applichi l'approssimazione del campo debole, cioè we
-La teoria della gravità di Newton può essere liberamente utilizzata.
-ii) Si riferisce alla figura 7.1. Supponiamo che una scatola di lunghezza L sia sospesa nello spazio libero. A
-la fonte laser A e un ricevitore B sono fissate rispettivamente alle estremità inferiore e superiore della scatola.
-Quando il tempo t = 0, la scatola inizia ad accelerare dal riposo con magnitudo a lungo la direzione
-of $-\to$
-AB, dove aL $\ll c2$. Simultaneamente, da A viene emesso un raggio laser di lunghezza d'onda $\lambda0$.
-Usando i risultati della relatività speciale, si trova la lunghezza d'onda $\lambda''$ della luce ricevuta a B.
-A
-B
-a
-L
-Figura 7.1: Una dimostrazione indipendente dalla gravità del spostamento al rosso gravitazionale.
-- confrontare i risultati dei punti i) e ii). Quanto grande dovrebbe essere un, per avere $\lambda'$ = $\lambda''$?
-5
-Olimpiada cinese di fisica
-(2) Lo spostamento al rosso gravitazionale è stato osservato per la prima volta dalla spettroscopia di M ̈ossbauer vicino alla superficie terrestre, poiché
-Il spettrometro M ̈ossbauer permette ai fisici di determinare l'energia dei fotoni a raggi gamma
-- Un'alta precisione. La configurazione è la seguente: Come in (1) ((i), posizionamo una fonte fissa di raggi gamma la cui
-la frequenza è $\nu0$ in un punto A vicino alla superficie terrestre. Si colloca uno spettrometro Mossbauer in punto
-B. Ora facciamo la seguente ipotesi chiave: che lo spettrometro può rilevare solo i fotoni
-con frequenza $\nu0$ misurata nel quadro di riferimento in cui è a riposo. Per quanto riguarda le emissioni
-per rilevare i fotoni, lo spettrometro deve mantenere una velocità verso il basso. Questo esperimento
-E ' stato condotto più volte in una torre del Jefferson Physical Laboratory dell' Università di Harvard .
-da una squadra guidata da R. - Pound, G. Rebka e J. Snider dal 1960 al 1964, in cui L = 22,6 m.
-Trova la velocità dello spettrometro nel momento in cui i fotoni da A sono stati rilevati.
-Ci viene data l'accelerazione gravitazionale g = 9,80 m $s-2$ e la velocità della luce nel vuoto
-c = 3.00 $\times$ 108 m $s-1$.
+Problema 7 (35 punti). (1) Il principio di equivalenza, illustrato per la prima volta da Albert Einstein nel 1911, afferma che le leggi della fisica in un sistema di riferimento in cui è presente la gravità sono le stesse di quelle in un certo sistema di riferimento accelerato in cui non c'è gravità, purché l'accelerazione sia uguale a un certo valore. Studiamo questo principio considerando i seguenti due esempi. (i) Quando un fascio di luce si propaga da un luogo a basso potenziale gravitazionale a un altro luogo a alto potenziale gravitazionale, la sua lunghezza d'onda aumenta. Questo fenomeno è noto come spostamento verso il rosso gravitazionale. Ora consideriamo un corpo sferico (diciamo un pianeta) a densità uniforme. Supponiamo che un fascio di luce di lunghezza d'onda $\lambda0$ venga emesso verticalmente verso l'alto da una sorgente puntiforme A vicino alla superficie del pianeta. Il fascio di luce viene rilevato da un ricevitore fisso B, disposto verticalmente sopra A, in modo che AB = L. Determinare la lunghezza d'onda $\lambda'$ della luce rilevata da B. Sono dati la massa del pianeta M, il suo raggio R (dove R $\gg L$), la velocità della luce c e la costante gravitazionale G. Possiamo supporre che valga l'approssimazione del campo debole, cioè possiamo usare liberamente i risultati della teoria newtoniana della gravità. (ii) Si faccia riferimento alla Figura 7.1. Supponiamo che una scatola di lunghezza L sia sospesa nello spazio libero. Una sorgente laser A e un ricevitore B sono fissati rispettivamente alle estremità inferiore e superiore della scatola. Al tempo t = 0, la scatola inizia ad accelerare da ferma con modulo a lungo la direzione di $-\to$ AB, dove aL $\ll c2$. Simultaneamente, un fascio laser di lunghezza d'onda $\lambda0$ viene emesso da A. Utilizzando i risultati della relatività speciale, determinare la lunghezza d'onda $\lambda''$ della luce ricevuta in B. A B a L Figura 7.1: Una dimostrazione dello spostamento verso il rosso gravitazionale indipendente dalla gravità. (iii) Confrontare i risultati di (i) e (ii). Quanto deve essere grande a affinché si abbia $\lambda'$ = $\lambda''$? 5 Olimpiade Cinese di Fisica (2) Lo spostamento verso il rosso gravitazionale fu osservato per la prima volta mediante spettroscopia Mössbauer vicino alla superficie terrestre, poiché lo spettrometro Mössbauer consente ai fisici di determinare l'energia dei fotoni dei raggi gamma con elevata precisione. La configurazione è la seguente: come in (1)(i), collociamo una sorgente fissa di raggi gamma, la cui frequenza è $\nu0$, in un punto A vicino alla superficie terrestre. Collociamo uno spettrometro Mössbauer nel punto
+B. Ora formuliamo la seguente ipotesi fondamentale: lo spettrometro può rilevare solo fotoni.
+con frequenza $\nu0$ misurata nel sistema di riferimento in cui si trova a riposo. Affinché i fotoni emessi siano rilevabili, lo spettrometro deve mantenere una velocità verso il basso. Questo esperimento è stato condotto più volte in una torre del Jefferson Physical Laboratory dell'Università di Harvard da un team guidato da R. Pound, G. Rebka e J. Snider dal 1960 al 1964, con L = 22,6 m. Determina la velocità dello spettrometro nell'istante in cui sono stati rilevati i fotoni provenienti da A. Ci sono dati l'accelerazione di gravità g = 9,80 m $s-2$ e la velocità della luce nel vuoto c = 3,00 $\times$ 10^8 m $s-1$.
 
 **Topic:** [[Gravitation]], [[Special Relativity]], [[Modern-Quantum Physics]]
 **Metodi:** [[Lorentz Transformation (metodo)|Lorentz Transformation]], [[Photon Energy Relation (metodo)|Photon Energy Relation]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
@@ -634,7 +443,7 @@ c = 3.00 $\times$ 108 m $s-1$.
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="China 2017 — Quesito 8" data-tags="kg/prova,paese/China,comp/China,cluster/Gravitazione e Astrofisica,object/rope-string"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="China 2017 — Quesito 8" data-tags="kg/prova,paese/China,comp/China,cluster/Gravitazione e Astrofisica,object/rope-string,topic/wave-optics,topic/electromagnetism,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -701,72 +510,22 @@ the laser such that the wafer rotates through a given angle $\alpha$.
 **Topic:** [[Wave Optics]], [[Electromagnetism]], [[Rotational Dynamics]]
 **Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/14GbCflK58F-wA8Et31_eQSdhZNhCCX6X/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 8. Un campione di nitruro di gallio su silicio (GaN/Si) è stato preparato depositando uno strato sottile
-di nitruro di gallio uniformemente su una valigia di silicio, come mostrato alla figura 8.1.
-base di silicio
-nitruro di gallio
-Figura 8.1: una vaffa di GaN/Si.
-(1) Quando un raggio di luce con lunghezze d'onda nell'intervallo 400 nm1200 nm è ortogonalmente inciso su
-La luce riflessa misurata, osservando che due lunghezze d'onda particolari
-sono amplificate da interferenze a film sottile, una delle quali è di 600 nm. La relazione tra le
-Indice di rifrazione n della GaN e lunghezza d'onda $\lambda$ della luce incidente da un vuoto, ovvero il
-Relazione di dispersione, è data da
-n2 = 2.262 +
-330.12
-$\lambda2 -265.72$,
-considerando che l'indice di rifrazione del silicio è nell'intervallo di 3,495,49. Considerando la riflessione
-la superficie GaN e l'interfaccia GaN/Si determinano lo spessore dello strato GaN e il valore
-di seconda lunghezza d'onda amplificata.
-(2) L'altro lato della vaffa è rivestito uniformemente da due tipi di materiali selettivi di spettro
-su ciascuna metà del wafer, come mostrato alla figura 8.2. Per la luce la cui lunghezza d'onda è un certo valore,
-il rivestimento della metà sinistra è completamente assorbente, mentre quello della metà destra è completamente
-riflessiva.
-metà sinistra metà destra
-base di silicio
-nitruro di gallio
-materiale selettivo per lo spettro
-Figura 8.2: Wafer rivestito di GaN/Si.
-Come mostrato alla figura 8.3, sospendiamo la vaffa da un supporto fisso con due stringhe le cui lunghezze
-sono entrambi tali che le corde siano verticali. La vaffa ha lunghezza a e larghezza b e è consentita
-per ruotare intorno all'asse $OO'$, che fa sì che si muova in su e in giù contemporaneamente. Il wafer è
-6
-Olimpiada cinese di fisica
-O
-$O'$
-a
-a
-b
-a/2
-a/2
-Figura 8.3: Schema della vaffa sospesa.
-Inizialmente in riposo. Luchiamo un forte raggio laser la cui lunghezza d'onda ha la proprietà di cui sopra
-sul rivestimento sensibile allo spettro in modo tale che la luce incida ortogonalmente su di esso e uniformemente
-distribuita sulla superficie della vaffa e attesa che la vaffa abbia girato circa $OO'$ in una
-posizione in cui è ancora fermo. La direzione del raggio rimane invariata
-Il processo. Il rivestimento è illuminato in ogni momento. Non si tratta di un'azione di
-i bordi sottili della vaffa.
-Ci sono state date le spesse $d'$ e la densità $\rho'$ della vaffa di silicio, le spesse d e la densità $\rho$ di
-la strato GaN, e trascurare la massa del rivestimento. Ci viene data anche la permissività del vuoto
-$\epsilon0$ e l'accelerazione gravitazionale g. Trova il valore rms E del campo elettrico associato a
-il laser in modo tale che la valigia ruota attraverso un angolo determinato $\alpha$.
-(3) Prendendo i valori E = 5,00 $\times$ 104 V $m-1$, $d'$ = 3,00 $\times 10-4$ m, $\rho'$ = 2,33 $\times$ 103 kg $m-3$, $\rho$ =
-6.10 $\times$ 103 kg $m-3$, $\epsilon0$ = 8,85 $\times 10-12$ F $m-1$, e g = 9,80 m $s-2$, determinare il valore di $\alpha$.
-7
+Problema 8. Un campione di nitruro di gallio su silicio (GaN/Si) è stato preparato depositando uniformemente uno strato sottile di nitruro di gallio su una wafer di silicio, come mostrato nella Figura 8.1. base in silicio nitruro di gallio Figura 8.1: Una wafer di GaN/Si. (1) Quando un fascio di luce con lunghezze d'onda comprese nell'intervallo 400 nm–1200 nm incide ortogonalmente sulla wafer GaN/Si e si misura la luce riflessa, si osserva che due lunghezze d'onda particolari vengono amplificate per interferenza di film sottile, una delle quali è 600 nm. La relazione tra l'indice di rifrazione n del GaN e la lunghezza d'onda $\lambda$ della luce incidente dal vuoto, cioè la relazione di dispersione, è data da n2 = 2.262 + 330.12 $\lambda2 -265.72$, mentre l'indice di rifrazione del silicio è compreso nell'intervallo 3.49–5.49. Considerando la riflessione sulla superficie del GaN e all'interfaccia GaN/Si, determinare lo spessore dello strato di GaN e il valore della seconda lunghezza d'onda amplificata. (2) Sull'altro lato della wafer, due tipi di materiali selettivi spettralmente vengono rivestiti uniformemente su ciascuna metà della wafer, come mostrato nella Figura 8.2. Per la luce la cui lunghezza d'onda è un certo valore, il rivestimento sulla metà sinistra è completamente assorbente, mentre quello sulla metà destra è completamente riflettente. metà sinistra metà destra base in silicio nitruro di gallio materiale selettivo spettralmente Figura 8.2: Una wafer GaN/Si rivestita. Come mostrato nella Figura 8.3, sospendiamo la wafer da un supporto fisso con due corde, entrambe di lunghezza a, in modo che le corde siano verticali. La wafer ha lunghezza a e larghezza b, ed è libera di ruotare attorno all'asse $OO'$, il che fa sì che si muova contemporaneamente verso l'alto e verso il basso. La wafer è 6 Olimpiade Cinese di Fisica O $O'$ a a b a/2 a/2 Figura 8.3: Schema della wafer sospesa. inizialmente ferma. Irradiamo il rivestimento sensibile allo spettro con un intenso fascio laser la cui lunghezza d'onda possiede la suddetta proprietà, in modo che la luce incida ortogonalmente e sia distribuita uniformemente sulla superficie della wafer, e attendiamo che la wafer abbia ruotato attorno a $OO'$ fino a raggiungere una posizione in cui sia di nuovo ferma. La direzione del fascio rimane invariata durante tutto il processo. Il rivestimento è illuminato per tutto il tempo. Trascuriamo gli effetti della radiazione sui bordi sottili della wafer. Ci vengono forniti lo spessore $d'$ e la densità $\rho'$ della wafer di silicio, lo spessore d e la densità $\rho$ dello strato di GaN, e trascuriamo la massa del rivestimento. Ci vengono inoltre forniti la permittività del vuoto $\epsilon0$ e l'accelerazione di gravità g. Trovare il valore quadratico medio E del campo elettrico associato al laser in modo che il wafer ruoti di un angolo dato $\alpha$. (3) Assumendo i valori E = 5.00 $\times$ 104 V $m-1$, $d'$ = 3.00 $\times 10-4$ m, $\rho'$ = 2.33 $\times$ 103 kg $m-3$, $\rho$ = 6.10 $\times$ 103 kg $m-3$, $\epsilon0$ = 8.85 $\times 10-12$ F $m-1$ e g = 9.80 m $s-2$, determinare il valore di $\alpha$. 7
 
 
 <!--fig:start-->
 ![[_attachments/CPhO-2017-F/CPhO-2017-F_p7_f4.png]]
-*Sistema di sospeso Wafer GaN/Si*
+*Schema del wafer GaN/Si sospeso*
 <!--fig:end-->
 
 **Topic:** [[Wave Optics]], [[Electromagnetism]], [[Rotational Dynamics]]
 **Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/14GbCflK58F-wA8Et31_eQSdhZNhCCX6X/view)

@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2008 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/projectile,object/wheel,object/gas,object/piston,object/lever"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2008 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/projectile,object/wheel,object/gas,object/piston,object/lever,topic/newtonian-mechanics,topic/fluid-mechanics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -184,270 +184,205 @@ desliza livremente
 
 <div class="qlang-split" data-lang="it"></div>
 
-**quesiti**
+**domande**
 
-Olimpiade Brasiliana di Fisica 2008 1a fase 1a e 2a serie
+Olimpiade Brasiliana di Fisica 2008 1ª fase 1ª e 2ª serie
 
-1a fase prova per gli studenti delle 1a e 2a serie
-LEGGERE ATTENTAMENTE LE ISTRUZIONI SEGUENTI:
-01) Questa prova è destinata esclusivamente agli studenti delle 1a e 2a serie. Contiene trenta quesiti.
-02) Gli studenti della 1a serie devono scegliere liberamente venti quesiti da risolvere.
-03) Gli studenti della 2a serie devono anch'essi scegliere venti quesiti da risolvere, eccettuati quelli numerati 26, 27, 28, 29 e 30.
-04) Ogni quesito contiene cinque alternative, delle quali solo una è corretta.
-05 ) L'alternativa giudicata corretta deve essere contrassegnata sul Foglio delle Risposte.
-06) Il Foglio delle Risposte con l'identificazione dello studente si trova nell'ultima pagina di questo fascicolo e dovrà essere consegnato al termine della prova.
-07) La durata di questa prova è di quattro ore, e lo studente deve rimanere in aula per almeno novanta minuti.
-09) È vietato l'uso di qualsiasi tipo di calcolatrice.
-10) Quando sia il caso, usare $g=10\ \text{m/s}^2$ per l'accelerazione gravitazionale; $V=(4/3)\cdot\pi\cdot R^3$ per il volume di una sfera; $\text{sen}\,37^\circ=0{,}60$; $\text{sen}\,53^\circ=0{,}80$ e $\pi=3$.
+1ª fase: prova per gli alunni delle 1ª e 2ª classe. LEGGETE ATTENTAMENTE LE ISTRUZIONI SOTTO RIPORTATE: 01) Questa prova è destinata esclusivamente agli alunni delle 1ª e 2ª classe. Contiene trenta quesiti. 02) Gli alunni della 1ª classe devono scegliere liberamente venti quesiti da svolgere. 03) Anche gli alunni della 2ª classe devono scegliere venti quesiti da svolgere, escludendo quelli numerati 26, 27, 28, 29 e 30. 04) Ogni quesito presenta cinque opzioni, di cui solo una è corretta. 05) L'opzione ritenuta corretta deve essere segnata sul Foglio delle Risposte. 06) Il Foglio delle Risposte con l'identificazione dell'alunno si trova nell'ultima pagina di questo quaderno e dovrà essere consegnato al termine della prova. 07) La durata di questa prova è di quattro ore; l'alunno dovrà rimanere in aula per almeno novanta minuti. 09) È vietato l'uso di qualsiasi tipo di calcolatrice. 10) Quando necessario, usate $g=10\ \text{m/s}^2$ per l'accelerazione di gravità; $V=(4/3)\cdot\pi\cdot R^3$ per il volume di una sfera; $\text{sen}\,37^\circ=0{,}60$; $\text{sen}\,53^\circ=0{,}80$ e $\pi=3$.
 
-01) L'intensità della forza orizzontale applicata a un proiettile che si muove nella canna di un'arma da fuoco dipende dalla sua posizione x, ed è data da $F = A - B\cdot x^{-1}$, in cui A e B sono due costanti. Delle unità citate di seguito l'unica che corrisponde a quella della costante B è:
+01) L'intensità della forza orizzontale applicata a un proiettile che si muove nella canna di un'arma da fuoco
+Dipende dalla sua posizione x ed è data da $F = A - B\cdot x^{-1}$, dove A e B sono due costanti. Tra le unità citate di seguito, l'unica che corrisponde a quella della costante B è:
 - **A.** $\text{kg}^{-1}\cdot\text{m}^2\cdot\text{s}^{-3}$
 - **B.** $\text{kg}\cdot\text{m}\cdot\text{s}^{-2}$
 - **C.** $\text{kg}\cdot\text{m}\cdot\text{s}^{-1}$
 - **D.** $\text{kg}\cdot\text{m}^2\cdot\text{s}^{-2}$
 - **E.** $\text{kg}^{-2}\cdot\text{m}^{-1}\cdot\text{s}^{-2}$
-02) Un'automobile si muove verso destra con una velocità pari a $+70\ \text{km/h}$ rispetto al fondo stradale. Un punto del bordo superiore e un altro del bordo inferiore di un pneumatico di questo veicolo presentano, rispettivamente, velocità istantanee, in km/h, pari a
-- **A.** $+140$ e $0$ rispetto al fondo stradale.
-- **B.** $+140$ e $+70$ rispetto al fondo stradale.
-- **C.** $+70$ e $-70$ rispetto al fondo stradale.
-- **D.** $0$ e $-70$ rispetto al veicolo.
-- **E.** $+70$ e $+70$ rispetto al veicolo.
-03) Un fattorino addetto alle merci di un magazzino utilizza un tipo speciale di bicicletta in cui la ruota anteriore ha un diametro due volte minore del diametro della ruota posteriore affinché, davanti, possano essere collocate merci in un posto adeguato. Quando questo veicolo è in movimento si può affermare correttamente che:
-- **A.** il periodo di rotazione del pneumatico maggiore è la metà del periodo di rotazione del pneumatico minore.
-- **B.** le velocità istantanee, relative alla bicicletta, dei punti dei pneumatici a contatto con il suolo, sono uguali
-c) il pneumatico minore ha frequenza di rotazione quadrupla di quella del maggiore.
-d) il pneumatico minore ha la stessa frequenza di rotazione di quella del pneumatico maggiore.
-e) le velocità angolari di rotazione dei pneumatici sono uguali.
-04) Si consideri un punto sulla superficie terrestre che non si trova né all'equatore né sull'asse di rotazione della Terra. Unicamente a causa della rotazione terrestre è possibile affermare che esso è sottoposto a un'accelerazione:
+02) Un'automobile si muove verso destra con una velocità pari a $+70\ \text{km/h}$ rispetto al pavimento
+Da estrada. Un punto del bordo superiore e un altro del bordo inferiore di uno pneumatico di questo veicolo presentano, rispettivamente, velocità istantanee, in km/h, uguali a
+- **A.** $+140$ e $0$ relativamente al pavimento.
+- **B.** $+140$ e $+70$ relativamente al pavimento.
+- **C.** $+70$ e $-70$ relativamente al pavimento.
+- **D.** $0$ e $-70$ relativamente al veicolo.
+- **E.** $+70$ e $+70$ relativamente al veicolo.
+03) Un corriere di merci di un magazzino utilizza un tipo speciale di bicicletta in cui la ruota
+La parte anteriore ha un diametro pari alla metà di quello della ruota posteriore, affinché davanti si possano collocare le merci in un luogo adeguato. Quando questo veicolo è in movimento, si può affermare correttamente che:
+- **A.** Il periodo di rotazione del pneumatico maggiore è la metà del periodo di rotazione del pneumatico minore.
+- **B.** le velocità istantanee, rispetto alla bicicletta, dei punti dei pneumatici a contatto con il suolo,
+sono uguali
+c) oppure la ruota più piccola ha una frequenza di rotazione quadrupla rispetto a quella della ruota più grande.
+d) il pneumatico più piccolo ha la stessa frequenza di rotazione di quella del pneumatico più grande.
+e) Le velocità angolari di rotazione dei pneumatici sono uguali.
+04) Si consideri un punto sulla superficie terrestre che non si trova né sull'equatore né sull'asse di
+Rotazione della Terra. È solo a causa della rotazione terrestre che si può affermare che egli è sottoposto a un'accelerazione:
 - **A.** nulla, poiché la velocità angolare della Terra è costante.
-- **B.** tangente alla superficie della Terra, ma che non passa per l'asse terrestre.
+- **B.** tangente alla superficie terrestre, ma che non passa per l'asse terrestre.
 - **C.** rivolta verso il centro della Terra.
 - **D.** perpendicolare all'asse di rotazione della Terra.
-- **E.** rivolta verso l'esterno dal centro della Terra.
-05) L'asta rappresentata ha un peso trascurabile, è incernierata nel punto C, è mantenuta in orizzontale per mezzo di un cavo che va da A fino a B e sostiene, per mezzo di un cavo, un corpo di peso pari a $500{,}0\ \text{N}$. La tensione nel cavo che va da A fino a B vale:
+- **E.** rivolta verso l'esterno rispetto al centro della Terra.
+05) La barra rappresentata ha un peso trascurabile ed è articolata.
+Nel punto C, è mantenuto in posizione orizzontale mediante un cavo che va da A a B e sorregge, tramite un cavo, un corpo di peso pari a $500{,}0\ \text{N}$. La tensione nel cavo che va da A a B vale:
 - **A.** 800N
 - **B.** 1200N
 - **C.** 1300N
 - **D.** 750N
 - **E.** 500N
 
-06) Due forze parallele di uguale modulo e di versi opposti agenti in punti diversi di uno stesso corpo formano quello che è noto come coppia o coppia di forze. Riguardo a questo sistema, considera le seguenti affermazioni:
-I - La risultante della coppia di forze che agisce nella coppia è nulla.
-II – Il momento risultante di una coppia è nullo.
-III – La coppia non contribuisce ad alterare lo stato di moto di traslazione di un corpo in cui è applicata.
-IV – Il momento della coppia può essere calcolato mediante il prodotto dei moduli delle due forze moltiplicato per la distanza che separa i loro punti di applicazione.
-È/Sono corretta/e l'/le affermazione/i:
-- **A.** II soltanto.
-- **B.** I soltanto.
-- **C.** I e III soltanto.
-- **D.** II e III soltanto.
-- **E.** II e IV soltanto.
-07) Il campo gravitazionale sulla superficie di Marte è approssimativamente uguale a un terzo del campo gravitazionale terrestre. Partendo da fermo, e in caduta libera nelle vicinanze della superficie della Terra, un corpo impiega t secondi per arrivare al suolo. Nelle vicinanze della superficie marziana impiegherà, in un esperimento equivalente, un intervallo di tempo pari a:
+06) Due forze parallele di uguale modulo e di verso opposto che agiscono in punti diversi di
+Un unico corpo forma ciò che è noto come coppia oppure coppia coniugata di torsione. Riguardo a questo sistema, si considerino le seguenti affermazioni: I - La risultante della coppia di forze che agisce sulla coppia è nulla. II – Il momento risultante di una coppia è nullo. III – La coppia non contribuisce a modificare lo stato di moto traslatorio di un corpo su cui è applicata. IV – Il momento della coppia può essere calcolato moltiplicando il prodotto dei moduli delle due forze per la distanza che separa i loro punti di applicazione. È/sono corretta/e l'affermazione/le affermazioni:
+- **A.** II appena.
+- **B.** I appena.
+- **C.** Solo I e III.
+- **D.** Solo II e III.
+- **E.** Solo II e IV.
+07) Il campo gravitazionale sulla superficie di Marte è approssimativamente pari a un terzo del campo
+gravità terrestre. Partendo da fermo e in caduta libera in prossimità della superficie terrestre, un corpo impiega t secondi per raggiungere il suolo. In prossimità della superficie marziana, in un esperimento equivalente, impiegherà un intervallo di tempo pari a:
 - **A.** $3\,t$
 - **B.** $2^{1/2}\,t$
 - **C.** $6^{1/2}\,t$
 - **D.** $t/6$
 - **E.** $3^{1/2}\,t$
-08) Un'auto da corsa con massa di 800 kg, partendo da ferma e muovendosi con accelerazione costante su una pista piana e rettilinea, dopo 10,0 s, raggiunge la velocità di 216 km/h. La potenza utile media sviluppata dal motore dell'auto, in watt, è pari a:
+08) Un'auto da corsa con massa di 800 kg, partendo da ferma e muovendosi con accelerazione
+A velocità costante su una pista piana e rettilinea, dopo 10,0 s, raggiunge la velocità di 216 km/h. La potenza utile media sviluppata dal motore dell'auto, in watt, è uguale a:
 - **A.** $1{,}87\cdot10^5$
 - **B.** $1{,}87\cdot10^6$
 - **C.** $2{,}25\cdot10^5$
 - **D.** $3{,}15\cdot10^6$
 - **E.** $1{,}44\cdot10^5$
-09) Un bambino si appende per mezzo di una corda di 8 m di lunghezza a un ramo d'albero. In questa situazione egli oscilla descrivendo un arco di 30 cm di lunghezza.
-Vengono fatte tre affermazioni riguardo all'evento:
-I) se egli passasse a oscillare secondo un arco di 60 cm, il periodo delle oscillazioni raddoppierebbe.
-II) se il bambino avesse una massa due volte maggiore di quella che effettivamente ha, il periodo di oscillazione risulterebbe ridotto alla metà.
-III) se la lunghezza della corda fosse ridotta alla metà, il periodo di oscillazione diventerebbe circa due volte maggiore.
-Da queste affermazioni è possibile concludere che:
-- **A.** nessuna delle tre è corretta.
-- **B.** solo l'affermazione I è corretta.
-- **C.** solo le affermazioni I e II sono corrette.
-- **D.** solo l'affermazione III è corretta.
-- **E.** solo le affermazioni II e III sono corrette.
-10) Un'ancora di una barca che naviga in un lago è fatta di acciaio di densità pari a $8{,}00\ \text{g/cm}^3$ e ha un peso di 400 N. Con la barca ferma e l'ancora adagiata sul fondo, la reazione di appoggio che il fondo del lago esercita su questo pezzo sott'acqua (si consideri la densità pari a $1{,}00\ \text{g/cm}^3$) in N, è uguale a:
+09) Un bambino si appende, tramite una corda lunga 8 m, a un ramo d'albero. In questa
+Nella situazione descritta, esso oscilla descrivendo un arco di 30 cm di lunghezza. Vengono fatte tre affermazioni riguardo all'evento: I) se iniziasse a oscillare lungo un arco di 60 cm, il periodo delle oscillazioni raddoppierebbe. II) se il ragazzo avesse una massa due volte superiore a quella che effettivamente ha, il periodo di oscillazione si ridurrebbe della metà. III) se la lunghezza della corda venisse ridotta della metà, il periodo di oscillazione diventerebbe circa due volte maggiore. Da queste affermazioni si può concludere che:
+- **A.** Nessuna delle tre è corretta.
+- **B.** Solo l'affermazione I è corretta.
+- **C.** Solo le affermazioni I e II sono corrette.
+- **D.** Solo l'affermazione III è corretta.
+- **E.** Solo le affermazioni II e III sono corrette.
+10) Un'ancora di una barca che naviga in un lago è fatta di acciaio con densità pari a $8{,}00\ \text{g/cm}^3$ e
+Ha un peso di 400 N. Con la barca ferma e l'ancora posata sul fondo, la reazione vincolare che il fondo del lago esercita su questo elemento immerso nell'acqua (si consideri la densità pari a $1{,}00\ \text{g/cm}^3$), espressa in N, è uguale a:
 - **A.** 400
 - **B.** 350
 - **C.** 150
 - **D.** 200
 - **E.** 250
 
-11) Una sfida pratica e molto comune nelle abitazioni è ottenere una pressione maggiore dell'acqua nei punti in cui verranno installati rubinetti, docce, ecc. Per aumentare la pressione idrostatica (quando l'acqua non sta ancora uscendo dal rubinetto) vengono dati molti suggerimenti. Alcuni di essi sono elencati di seguito. Esaminateli:
-I) Sostituite il serbatoio dell'acqua con uno più grande, non importa la forma o le dimensioni del serbatoio, purché possa contenere un volume d'acqua maggiore di prima. Il peso aggiuntivo dell'acqua darà una pressione maggiore in tutta la tubazione idraulica.
-II) Aumentate la lunghezza della tubazione collocando il serbatoio dell'acqua il più lontano possibile dall'uscita dell'acqua in cui si desidera aumentare la pressione. In questo modo i tubi tratterranno una massa d'acqua maggiore e quindi, all'apertura di un rubinetto, la sua energia di movimento farà aumentare la pressione.
-III) Potete usare anche un serbatoio dell'acqua più piccolo, ma sollevatelo collocandolo il più in alto possibile rispetto al punto in cui si desidera aumentare la pressione. In questo modo la pressione idrostatica aumenterà.
-Delle suggestioni fornite, è/sono corretta/e:
-- **A.** tutte esse.
+11) Una sfida pratica e molto comune nelle abitazioni è ottenere una pressione dell'acqua più elevata.
+nei punti in cui saranno installati rubinetti, docce, ecc. Per aumentare la pressione idrostatica (quando l'acqua non esce ancora dal rubinetto) vengono date molte suggerimenti. Alcuni di essi sono elencati di seguito. Esaminateli: I) Sostituite la cisterna con una più grande, indipendentemente dalla forma o dalle dimensioni della cisterna, purché possa contenere un volume d'acqua maggiore di prima. Il peso aggiuntivo dell'acqua produrrà una pressione maggiore in tutta la tubazione idraulica. II) Aumentate la lunghezza della tubazione collocando la cisterna il più lontano possibile dall'uscita dell'acqua in cui si desidera aumentare la pressione. In questo modo i tubi tratterranno una massa d'acqua maggiore e, quindi, aprendo un rubinetto, la sua energia cinetica farà aumentare la pressione. III) Si può usare persino una cisterna più piccola, ma sollevatela collocandola il più in alto possibile rispetto al punto in cui si desidera aumentare la pressione. In questo modo la pressione idrostatica aumenterà. Tra i suggerimenti forniti, è/sono corretto/i:
+- **A.** tutte loro.
 - **B.** solo I e II
-- **C.** solo la III.
+- **C.** solo al III.
 - **D.** solo II e III.
 - **E.** solo la II.
-12) Si desidera progettare un pallone che deve essere riempito con gas elio per trasportare una persona. La massa del materiale del pallone, della struttura di alloggiamento, dell'individuo e degli apparecchi che porterà, totalizzerà 200 kg e i loro volumi saranno considerati irrilevanti rispetto al volume del gas contenuto dal pallone. Si ammetta che il pallone sarà sferico e che le masse specifiche dell'aria e quella del gas elio siano rispettivamente uguali a $1{,}20\ \text{kg/m}^3$ e $0{,}20\ \text{kg/m}^3$.
-Solo per mantenerlo in quiete nell'aria (non sale e non scende), il diametro di questo pallone, in m, dovrà valere:
+12) Si desidera progettare un pallone che debba essere riempito con gas elio per trasportare una persona. A
+La massa del materiale del pallone, della struttura di alloggio, dell'individuo e degli apparecchi che porterà totalizzerà 200 kg, e i loro volumi saranno considerati irrilevanti rispetto al volume del gas contenuto nel pallone. Si ammetta che il pallone sarà sferico e che le densità dell'aria e del gas elio siano rispettivamente uguali a $1{,}20\ \text{kg/m}^3$ e $0{,}20\ \text{kg/m}^3$. Solo per mantenerlo in quiete nell'aria (senza salire né scendere), il diametro di questo pallone, in m, dovrà valere:
 - **A.** $3{,}0\cdot(14)^{1/3}$
 - **B.** $2{,}0\cdot(28)^{1/3}$
 - **C.** $2{,}0\cdot(20)^{1/3}$
 - **D.** $2{,}0\cdot(50)^{1/3}$
 - **E.** $2{,}0\cdot(36)^{1/3}$
-13) Le figure rappresentano un dispositivo cilindrico che contiene una certa massa invariabile di un gas imprigionato da un pistone che scorre liberamente
+13) Le figure rappresentano un dispositivo cilindrico che contiene una
+Una certa massa invariabile di un gas racchiuso da un pistone che scorre liberamente
+
+**Topic:** [[Newtonian Mechanics]], [[Fluid Mechanics]], [[Oscillations & Waves]]
+**Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Projectile (object)|Projectile]], [[Wheel (object)|Wheel]], [[Gas (object)|Gas]], [[Piston (object)|Piston]], [[Lever (object)|Lever]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1wm3VdubN3p3GxeCKckYk23qinRXJ_FYa/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-**questões**
+questions
 
-2008 Brazilian Olympics in Physics 1st phase 1st and 2nd series
+Brazilian Physics Olympiad 2008, 1st Phase, 1st and 2nd Years
 
-Stage 1
-Test for 1st and 2nd graders
-Please read the instructions below carefully:
-01) This test is intended exclusively for students in grades 1 and 2. It contains thirty
-Questions.
-02) First-graders must choose 20 questions to solve freely.
-03) Second-graders must also choose 20 questions to solve,
-Except for the ones in numbers 26, 27, 28, 29 and 30.
-04) Each question contains five alternatives, of which only one is correct.
-05 ) The alternative considered appropriate should be indicated in the Answer Sheet.
-06) The Student Identification Sheet is on the last page
-This is the first of a series of tests.
-07) The duration of this test is four hours and the student must remain in the classroom for at least two weeks.
-at least 90 minutes.
-09) The use of any type of calculator is prohibited.
-10) Where appropriate, use $g=10\ \text{m/s}^2$ for gravitational acceleration; $V=(4/3)\cdot\pi\cdot R^3$ for the
-volume de uma esfera; $\text{sen}\,37^\circ=0{,}60$; $\text{sen}\,53^\circ=0{,}80$ e $\pi=3$.
+1a Phase Test for 1st- and 2nd-Grade Students READ THE INSTRUCTIONS BELOW CAREFULLY: 01) This test is intended exclusively for 1st- and 2nd-grade students. It contains thirty questions. 02) 1st-grade students must freely choose twenty questions to answer. 03) 2nd-grade students must also choose twenty questions to answer, excluding questions numbered 26, 27, 28, 29, and 30. 04) Each question has five options, of which only one is correct. 05) The option deemed correct must be marked on the Answer Sheet. 06) The Answer Sheet with the student's identification is on the last page of this booklet and must be submitted at the end of the test. 07) This test lasts four hours, and the student must remain in the classroom for at least ninety minutes. 09) The use of any type of calculator is prohibited. 10) Where applicable, use $g=10\ \text{m/s}^2$ for gravitational acceleration; $V=(4/3)\cdot\pi\cdot R^3$ for the volume of a sphere; $\text{sen}\,37^\circ=0{,}60$; $\text{sen}\,53^\circ=0{,}80$ and $\pi=3$.
 
-01) The intensity of horizontal force applied to a projectile moving in the barrel of a firearm
-depends on its position x, and is given by $F = A - B\cdot x^{-1}$, where A and B are two constants. The
-The units listed below the only one corresponding to that of constant B is:
+01) The magnitude of the horizontal force applied to a projectile moving within the barrel of a firearm
+It depends on your position x and is given by $F = A - B\cdot x^{-1}$, where A and B are two constants. Among the units mentioned below, the only one that corresponds to the unit of constant B is:
 - **A.** $\text{kg}^{-1}\cdot\text{m}^2\cdot\text{s}^{-3}$
 - **B.** $\text{kg}\cdot\text{m}\cdot\text{s}^{-2}$
 - **C.** $\text{kg}\cdot\text{m}\cdot\text{s}^{-1}$
 - **D.** $\text{kg}\cdot\text{m}^2\cdot\text{s}^{-2}$
 - **E.** $\text{kg}^{-2}\cdot\text{m}^{-1}\cdot\text{s}^{-2}$
-02) A car moves to the right at a speed equal to $+70\ \text{km/h}$ relative to the floor
-off the road. One point on the upper edge and another on the lower edge of a tyre of this vehicle
-have instantaneous speeds in km/h, respectively, equal to
-- **A** $+140$ and $0$ with respect to the floor.
-- **B.** $+140$ and $+70$ with respect to the floor.
-- **C.** $+70$ and $-70$ with respect to the floor.
-- **D.** $0$ and $-70$ for the vehicle.
-- **E.** $+70$ and $+70$ for the vehicle.
-03) A warehouse freight forwarder uses a special type of bicycle on which the wheel
-The front wheel has a diameter twice the diameter of the rear wheel so that the front wheel
-goods may be placed in an appropriate place. When this vehicle is moving
-it can be correctly stated that:
-- **A.** the maximum tyre rotation period is half the minimum tyre rotation period.
-- **B.** the instantaneous speeds, relative to the bicycle, of the tyre points in contact with the ground,
-They're the same.
-(c) the smaller tyre has a rotation frequency four times that of the larger tyre.
-(d) the smaller tyre has the same rotation frequency as the larger tyre.
-(e) the angular rotational speeds of the tyres are the same.
-04) Consider a point on the earth's surface that is not located either at the equator or on the
-rotation of the Earth. Only because of the earth's rotation can it be said that it is subjected to
-at an acceleration:
-- **A** zero, because the angular velocity of the Earth is constant.
-- **B.** tangente à superfície da Terra, mas que não passa pelo eixo terrestre.
-- **C.** voltada para o centro da Terra.
-- **D** perpendicular to the axis of rotation of the Earth.
-- **E.** voltada para fora do centro da Terra.
-05) The bar represented has an irrelevant weight, is articulated
-in point C, it is kept horizontally by a cable which goes
-From A to B and holds a weighted body through a cable
-equal to $500{,}0\ \text{N}$. The traction on the cable from A to B is:
+02) A car moves to the right with a speed equal to $+70\ \text{km/h}$ relative to the floor
+from the road. One point on the upper edge and another point on the lower edge of a tire of this vehicle have instantaneous speeds, in km/h, equal to, respectively,
+- **A.** $+140$ and $0$ relative to the floor.
+- **B.** $+140$ and $+70$ relative to the floor.
+- **C.** $+70$ and $-70$ relative to the floor.
+- **D.** $0$ and $-70$ relative to the vehicle.
+- **E.** $+70$ and $+70$ relative to the vehicle.
+03) A goods delivery person from a warehouse uses a special type of bicycle in which the wheel
+From the front, it has a diameter half that of the rear wheel's diameter, so that goods can be placed in a suitable location at the front. When this vehicle is in motion, it can be correctly stated that:
+- **A.** The rotation period of the larger tire is half that of the smaller tire.
+- **B.** the instantaneous velocities, relative to the bicycle, of the points of the tires in contact with the ground,
+are equal
+c) The smaller tire has a rotational frequency four times that of the larger one.
+d) The smaller tire has the same rotational frequency as the larger tire.
+e) The angular rotational velocities of the tires are equal.
+04) Consider a point on the Earth's surface that is located neither on the equator nor on the axis of
+Earth's rotation. It is solely because of the Earth's rotation that it is possible to assert that he is subject to an acceleration:
+- **A.** zero, since the Earth's angular velocity is constant.
+- **B.** tangent to the Earth's surface but not passing through the Earth's axis.
+- **C.** oriented toward the center of the Earth.
+- **D.** perpendicular to the Earth's axis of rotation.
+- **E.** directed away from the center of the Earth.
+05) The bar shown has a negligible weight and is articulated.
+At point C, it is kept horizontal by means of a cable running from A to B, and this cable supports, by means of another cable, a body weighing $500{,}0\ \text{N}$. The tension in the cable running from A to B is:
 - **A.** 800N
 - **B.** 1200N
 - **C.** 1300N
 - **D.** 750N
 - **E.** 500N
 
-06) Two parallel forces of the same module and opposite directions acting at different points of the
-The same body forms what is known as binary or conjugate torsion pairs. About that
-system, consider the following statements:
-I - The result of the pair of forces acting on the binary is zero.
-II  The resulting momentum of a binary is zero.
-III  The binary does not contribute to changing the translational motion state of a body in which it is
-applied.
-IV  The binary momentum can be calculated by the product of the modules of the two forces multiplied by
-the distance between their application points.
-Is it correct to say:
-- **A** II only.
-- **B** I only.
-- **C** I and III only.
-- **D.** II e III apenas.
-- **E.** II e IV apenas.
-07) The gravitational field on the surface of Mars is approximately equal to one third of the field
-gravitational pull of the Earth. Starting from rest, and falling freely near the surface of the earth,
-A body takes t seconds to reach the ground. Near the Martian surface, it will take time.
-In an equivalent experiment, a time interval equal to:
+06) Two parallel forces of equal magnitude and opposite directions acting at different points of
+A single rigid body forms what is known as a couple or a conjugate pair of torques. With regard to this system, consider the following statements: I - The resultant of the pair of forces acting on the couple is zero. II - The resultant moment of a couple is zero. III - The couple does not contribute to changing the translational state of motion of a body on which it is applied. IV - The moment of the couple can be calculated as the product of the magnitudes of the two forces multiplied by the distance separating their points of application. The correct statement(s) is/are:
+- **A.** II only.
+- **B.** I only.
+- **C.** Only I and III.
+- **D.** II and III only.
+- **E.** Only II and IV.
+07) The gravitational field at the surface of Mars is approximately one third of the field
+Earth's gravitational acceleration. Starting from rest and in free fall near the Earth's surface, a body takes t seconds to reach the ground. Near the surface of Mars, in an equivalent experiment, it will take a time interval equal to:
 - **A.** $3\,t$
 - **B.** $2^{1/2}\,t$
 - **C.** $6^{1/2}\,t$
 - **D.** $t/6$
 - **E.** $3^{1/2}\,t$
-08) A 800 kg mass race car starting from rest and moving at a rapid pace
-constant on a flat, straight track after 10,0 s, reaching a speed of 216 km/h. A
-the average useful power developed by the car engine in watts is equal to:
+08) A racing car with a mass of 800 kg, starting from rest and moving with acceleration
+Constant on a flat, straight track, after 10.0 s, it reaches a speed of 216 km/h. The average useful power developed by the car's engine, in watts, is equal to:
 - **A.** $1{,}87\cdot10^5$
 - **B.** $1{,}87\cdot10^6$
 - **C.** $2{,}25\cdot10^5$
 - **D.** $3{,}15\cdot10^6$
 - **E.** $1{,}44\cdot10^5$
-A boy hangs himself by a 20-foot-long rope from a tree branch. In that
-situation he oscillates describing a 30cm long arc.
-Three statements are made about the event:
-(i) if it oscillates along a 60 cm arc, the period of oscillations will double.
-(ii) if the child has a mass twice that of the actual mass, the period of
-The oscillation would be reduced by half.
-(iii) if the length of the rope is reduced by half, the period of oscillation shall be about two
-times as much.
-From these statements it can be concluded that:
-- **A.** nenhuma das três está correta.
-- **B.** only statement I is correct.
-- **C.** only statements I and II are correct.
-- **D.** only statement III is correct.
-- **E.** only statements II and III are correct.
-10) An anchor of a boat sailing on a lake is made of steel of $8{,}00\ \text{g/cm}^3$ density and
-It weighs 400 N. With the boat still and the anchor seated at the bottom, the supporting reaction that the
-the bottom of the lake exerts over this piece in water (consider the density equal to $1{,}00\ \text{g/cm}^3$) in N,
-is equal to:
+09) A boy hangs from a tree branch by means of an 8-m-long rope. In this
+In this situation, it oscillates, tracing an arc 30 cm in length. Three statements are made about the event: I) if it starts oscillating along an arc 60 cm in length, the period of oscillation will double. II) if the boy had a mass twice that of his actual mass, the period of oscillation would be halved. III) if the length of the string is halved, the period of oscillation will be roughly twice as long. From these statements, it can be concluded that:
+- **A.** None of the three is correct.
+- **B.** Only statement I is correct.
+- **C.** Only statements I and II are correct.
+- **D.** Only statement III is correct.
+- **E.** Only statements II and III are correct.
+10) An anchor of a boat sailing on a lake is made of steel with a density equal to $8{,}00\ \text{g/cm}^3$ and
+It has a weight of 400 N. With the boat at rest and the anchor seated on the bottom, the support reaction exerted by the lake bottom on this component underwater (assuming the density is $1{,}00\ \text{g/cm}^3$) in N is equal to:
 - **A.** 400
 - **B.** 350
 - **C.** 150
 - **D.** 200
 - **E.** 250
 
-11) A practical and very common challenge in homes is to obtain higher water pressure
-the points where faucets, showers, etc. will be installed. To increase hydrostatic pressure
-(when the water is not yet coming out of the tap) many suggestions are given. Some of them are
-listed below. Examine them:
-(i) Replace the water tank with a larger one, regardless of the shape or size of the tank, since
-It can contain a larger volume of water than before. The extra weight of the water will give pressure
-It's the largest in all of the hydraulic piping.
-(ii) Increase the length of the pipe by placing the water tank as far away from the exit as possible
-of water in which pressure is to be increased. This way the pipes will retain a greater mass of
-water and then, when you open a tap, your motion energy will increase the pressure.
-(iii) You can use even a smaller water tank, but you can remove it by placing it as high as possible relative to the water tank.
-the point at which the pressure is to be increased. This will increase the hydrostatic pressure.
-The suggestions given are correct:
-- **A.** todas elas.
-- **B.** only I, and II
-- **C** only the III.
-- **D** only II and III.
-- **E** only the II.
-12) A balloon is designed to be filled with helium gas to carry a person. A
-mass of the balloon material, accommodation structure, individual and equipment to be carried,
-The total volume of gas will be 200 kg and its volumes will be considered irrelevant to the volume of gas contained in the
-The balloon. Admit that the balloon will be spherical and that the specific masses of air and helium gas are
-respectivamente iguais a $1{,}20\ \text{kg/m}^3$ e $0{,}20\ \text{kg/m}^3$.
-Just to keep it at rest in the air (not going up or down) the diameter of this balloon, in m,
-shall be valid for:
+11) A practical and very common challenge in households is achieving higher water pressure.
+at the points where taps, showers, etc. will be installed. To increase the hydrostatic pressure (when the water has not yet started flowing from the tap), many suggestions are given. Some of them are listed below. Examine them: I) Replace the water tank with a larger one; the shape or dimensions of the tank do not matter, provided it can hold a greater volume of water than before. The additional weight of the water will exert greater pressure throughout the plumbing system. II) Increase the length of the piping by placing the water tank as far as possible from the water outlet at which you want to increase the pressure. In this way, the pipes will hold a greater mass of water, and then, when a tap is opened, its kinetic energy will cause the pressure to increase. III) You can even use a smaller water tank, but raise it by placing it as high as possible relative to the point at which you want to increase the pressure. In this way, the hydrostatic pressure will increase. Of the suggestions given, the correct one(s) is/are:
+- **A.** all of them.
+- **B.** only I and II
+- **C.** only III.
+- **D.** only II and III.
+- **E.** only II.
+12) It is desired to design a balloon that must be filled with helium gas to transport one person. A
+The mass of the balloon material, the accommodation structure, the individual, and the equipment they will carry will total 200 kg, and their volumes will be considered negligible compared with the volume of the gas contained within the balloon. Assume that the balloon will be spherical and that the densities of air and of helium gas are equal to $1{,}20\ \text{kg/m}^3$ and $0{,}20\ \text{kg/m}^3$, respectively. Merely to keep it at rest in the air (neither rising nor descending), the diameter of this balloon, in m, must be:
 - **A.** $3{,}0\cdot(14)^{1/3}$
 - **B.** $2{,}0\cdot(28)^{1/3}$
 - **C.** $2{,}0\cdot(20)^{1/3}$
 - **D.** $2{,}0\cdot(50)^{1/3}$
 - **E.** $2{,}0\cdot(36)^{1/3}$
-13) The figures represent a cylindrical device containing a
-a certain unchanging mass of a gas trapped in a gas envelope
-slides freely
+13) The figures depict a cylindrical device that contains a
+A certain invariable mass of a gas confined by a freely sliding piston
 
 **Topic:** [[Newtonian Mechanics]], [[Fluid Mechanics]], [[Oscillations & Waves]]
 **Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]

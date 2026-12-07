@@ -35,34 +35,34 @@ Un pendolo è costituito da una sfera di massa $m$ collegata a un'estremità di 
 **Topic:** [[Newtonian Mechanics]], [[Oscillations & Waves]], [[Conservation of Energy]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]]
-**Objects:** [[Pendulum (object)|Pendulum]], [[Sphere (object)|Sphere]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Sphere (object)|Sphere]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1a08T5jjPHSI2HFEwfS-v_XmbL3vPvQk2/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1__gTlHRuydOP1Lp4r5jmplYJ-sRVdSPK/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PROBLEMA n. 1  Stretch of the wire of a pendulum** *(50 Points)*
+**PROBLEM No. 1 — Tension in the String of a Pendulum** *(50 Points)*
 
-A force sensor connected to an automatic data acquisition system allows for recording force values that vary rapidly over time.
+A force sensor connected to an automatic data acquisition system makes it possible to record force values that vary rapidly over time.
 
-A pendulum consists of a sphere of mass $m$ connected to one end of a length of wire $\ell$ which is fixed, at its other end, to a support. The pendulum is deflected from the vertical of an angle $\alpha$ and then left to oscillate freely, while a force sensor measures the **vertical component** of the wire voltage; the measured values of this component are shown in the following graph.
+A pendulum consists of a sphere of mass $m$ attached to one end of a string of length $\ell$, with the other end of the string fixed to a support. The pendulum is deflected from the vertical by an angle $\alpha$ and then allowed to oscillate freely, while a force sensor measures the **vertical component** of the string tension; the measured values of this component are shown in the following graph.
 
 <!--fig:start-->
 ![[_attachments/naz02t/naz02t_p1_f1.png]]
-*Vertical component of the wire voltage $F$ (in N) in terms of time $t$ (in s): periodic and asymmetrical curve, with narrow maximum ($F \approx 1.55$ N to $t \approx 0,\ 1.05,\ 2.1,\ 3.15$ s) and lowest width ($F \approx 0.15$ N).*
+*Vertical component of the wire tension $F$ (in N) as a function of time $t$ (in s): a periodic and asymmetric curve, with narrow maxima ($F \approx 1.55$ N at $t \approx 0,\ 1.05,\ 2.1,\ 3.15$ s) and broad minima ($F \approx 0.15$ N).*
 <!--fig:end-->
 
-1. Relate the chart's progress to the subsequent positions of the pendulum, thus justifying asymmetry between the maximum and minimum curves.
+1. Relate the behavior of the graph to the subsequent positions of the pendulum, explaining the asymmetry between the maxima and minima of the curve.
 2. Estimate the period of the pendulum.
 3. Using the maximum and minimum values of the measurements shown in the graph, determine the angle $\alpha$ and the mass of the pendulum.
 
-*Note: Please note that there is no reason to consider the angle $\alpha$ small. The effects of softening should be considered negligible. Assumere $g = 9.80\ \text{m s}^{-2}$.*
+*Note: Keep in mind that there is no reason to consider the angle $\alpha$ small. Damping effects should be regarded as negligible. Assume $g = 9.80\ \text{m s}^{-2}$.*
 
 **Topic:** [[Newtonian Mechanics]], [[Oscillations & Waves]], [[Conservation of Energy]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]]
-**Objects:** [[Pendulum (object)|Pendulum]], [[Sphere (object)|Sphere]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Sphere (object)|Sphere]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1a08T5jjPHSI2HFEwfS-v_XmbL3vPvQk2/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1__gTlHRuydOP1Lp4r5jmplYJ-sRVdSPK/view)
 
@@ -96,19 +96,24 @@ Una lastra di vetro **spessa** viene posta sopra un cubo di vetro. Tra la lastra
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Interference on an air gap**
+Interference on air gap
 
-**PROBLEM no. 2 — Interference** *(50 points)*
+**PROBLEM No. 2 — Interference** *(50 Points)*
 
-A **thick** glass plate is placed on top of a glass cube. Between the plate and the cube there remains a thin air gap of uniform thickness $d$. A beam of monochromatic light with wavelength between $0.40\ \mu\text{m}$ and $0.80\ \mu\text{m}$ strikes the plate perpendicularly, producing interference. As the wavelength varies over the entire interval considered, only two maxima of reflected light are observed, one of which occurs at the value $\lambda_1 = 0.40\ \mu\text{m}$.
+A **thick** glass plate is placed on top of a glass cube. Between the plate and the cube, a thin air gap of uniform thickness $d$ remains. A beam of monochromatic light with a wavelength between $0.40\ \mu\text{m}$ and $0.80\ \mu\text{m}$ strikes the plate perpendicularly, producing interference. As the wavelength varies throughout the entire interval considered, only two maxima of reflected light are observed, one of which occurs at the value $\lambda_1 = 0.40\ \mu\text{m}$.
 
-1. Write the condition for constructive interference in terms of $\lambda$ and $d$ and determine the set of possible ratios between any two wavelengths that give rise to interference maxima.
-2. Calculate the value of the second wavelength for which there is a maximum of reflected light.
+1. Write the condition for constructive interference in terms of $\lambda$ and $d$, and determine the set of possible ratios between any two wavelengths that give rise to interference maxima.
+2. Calculate the value of the second wavelength at which a maximum of reflected light occurs.
 3. Calculate the thickness $d$ of the air gap.
 
-*Note: Since the plate is thick, the interference is due only to the presence of the air gap.*
+*Note: Since the slab is thick, the interference is due solely to the presence of the air gap.*
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1__gTlHRuydOP1Lp4r5jmplYJ-sRVdSPK/view)
+**Topic:** [[Wave Optics]]
+**Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Superposition Principle (metodo)|Superposition Principle]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1a08T5jjPHSI2HFEwfS-v_XmbL3vPvQk2/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1__gTlHRuydOP1Lp4r5jmplYJ-sRVdSPK/view)
 
 
 
@@ -140,33 +145,38 @@ In assenza di attriti, i corpi si dispongono in una situazione di equilibrio in 
 **Topic:** [[Rigid Body Statics]], [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Symmetry Argument (metodo)|Symmetry Argument]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Sphere (object)|Sphere]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Sphere (object)|Sphere]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1a08T5jjPHSI2HFEwfS-v_XmbL3vPvQk2/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1__gTlHRuydOP1Lp4r5jmplYJ-sRVdSPK/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Equilibrium of a sphere and counterweight on a thread**
+Sphere-and-counterweight equilibrium on a thread
 
-**PROBLEM no. 3 — Equilibrium** *(100 points)*
+**PROBLEM No. 3 — Equilibrium** *(100 Points)*
 
-From the ceiling of a room hangs a thread of length greater than $1\ \text{m}$ that ends in a small ring B. Through the ring passes a second long thread, of negligible mass, at whose ends two bodies are hung: one is a homogeneous sphere with center A, radius $R = 0.5\ \text{m}$ and mass $M$, and the other is a counterweight of mass $KM$, with $K > 1$.
+From the ceiling of a room, a thread longer than $1\ \text{m}$ hangs down, terminating in a small ring B. A second, long thread of negligible mass passes through the ring, and two bodies are suspended from its ends: one is a homogeneous sphere with center A, radius $R = 0.5\ \text{m}$, and mass $M$; the other is a counterweight of mass $KM$, with $K > 1$.
 
-In the absence of friction, the bodies arrange themselves in an equilibrium situation in which the sphere is higher and the counterweight lower. The portion of the thread that supports the counterweight rests for a stretch CD on the surface of the sphere.
+In the absence of friction, the bodies assume an equilibrium configuration in which the sphere is higher up and the counterweight is lower down. The portion of the string that supports the counterweight lies along a stretch CD on the surface of the sphere.
 
 <!--fig:start-->
 ![[_attachments/naz02t/naz02t_p2_f2.png]]
-*The homogeneous sphere with center A and radius $R$ hangs from the thread passing through the ring B; the counterweight's thread rests on the sphere along the arc CD (tangent at D) before descending vertically.*
+The homogeneous sphere with center A and radius $R$ hangs from the string that passes through ring B; the counterweight's string rests on the sphere along arc CD (tangent at D) before descending vertically.
 <!--fig:end-->
 
 1. Draw the forces acting on the sphere and explain their physical origin.
-2. Determine how long the stretch $\overset{\frown}{CD}$ of the thread supporting the counterweight that remains in contact with the sphere is.
-3. Describe, also with a drawing, the limiting case in which $K$ tends to 1, setting out the conditions under which this can occur.
-4. Describe, also with a drawing, the limiting case in which $K$ tends to infinity, also discussing what happens if the sphere touches the ring at B.
+2. Determine the length of the section $\overset{\frown}{CD}$ of the wire that supports the counterweight remaining in contact with the sphere.
+3. Describe, also with a drawing, the limiting case in which $K$ tends to 1, specifying the conditions under which this can occur.
+4. Describe, also with a drawing, the limiting case in which $K$ tends to infinity, and discuss what happens if the sphere touches the ring at B.
 5. Calculate a numerical answer for $K = 2$ and for $K = 4$.
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1__gTlHRuydOP1Lp4r5jmplYJ-sRVdSPK/view)
+**Topic:** [[Rigid Body Statics]], [[Newtonian Mechanics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Symmetry Argument (metodo)|Symmetry Argument]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Sphere (object)|Sphere]], [[Rope-String (object)|Rope/String]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1a08T5jjPHSI2HFEwfS-v_XmbL3vPvQk2/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1__gTlHRuydOP1Lp4r5jmplYJ-sRVdSPK/view)
 
 
 
@@ -225,42 +235,44 @@ Si vuole osservare una corda vibrante alla luce di una lampada stroboscopica la 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Stroboscopic lamp (RC discharge circuit)**
+Strobe lamp (discharge RC circuit)
 
-**PROBLEM no. 4 — Stroboscopic lamp** *(100 points)*
+**PROBLEM No. 4 — Strobe Light** *(100 Points)*
 
-Consider the circuit in figure 1. If $q_0$ denotes the charge on the capacitor $C$ at time $t = 0$, at which the switch is closed, then the charge at every subsequent instant is given by the function
-$$q(t) = Q + (q_0 - Q)\,e^{-t/\tau} \quad \text{con} \quad \tau = R_{\mathrm p} C \quad (1)$$ where $R_{\mathrm p}$ is the equivalent resistance of the parallel combination of the resistors $R_1$ and $R_2$.
+Consider the circuit in Figure 1. If $q_0$ denotes the charge on the capacitor $C$ at time $t = 0$, when the switch is closed, then the charge at every subsequent instant is given by the function $$q(t) = Q + (q_0 - Q)\,e^{-t/\tau} \quad \text{con} \quad \tau = R_{\mathrm p} C \quad (1)$$, with $R_{\mathrm p}$ being the equivalent resistance of the parallel combination of the resistances $R_1$ and $R_2$.
 
 <!--fig:start-->
 ![[_attachments/naz02t/naz02t_p2_f3.png]]
-*Figure 1 — Voltage generator $V$ with switch T in series with the resistor $R_1$; in parallel, the branch $R_2$ and the capacitor $C$.*
+*Figure 1 — Voltage generator $V$ with switch T in series with resistor $R_1$; in parallel, branch $R_2$ and capacitor $C$.*
 <!--fig:end-->
 
-1. Show that the constant $Q$ represents the steady-state value of the charge on the capacitor and determine its value as a function of the parameters $V$, $R_1$, $\tau$.
-2. Calculate the currents in the three branches of the circuit using relation (1) and verify that the result is consistent with Kirchhoff's node law. *Suggested outline: derive in order the potential difference across the capacitor $V_C(t)$; the current in the capacitor branch; the current in $R_2$; the current in $R_1$; verify Kirchhoff's law at one of the nodes.*
+1. Show that the constant $Q$ represents the steady-state value of the charge on the capacitor, and determine its value in terms of the parameters $V$, $R_1$, $\tau$.
+2. Calculate the currents in the three branches of the circuit using relation (1), and verify that the result is consistent with Kirchhoff's node law. *Suggested approach: derive, in order, the voltage across the capacitor $V_C(t)$; the current in the capacitor branch; the current in $R_2$; the current in $R_1$; verify Kirchhoff's law at one of the nodes.*
 
-The resistor $R_2$ is replaced by a gas lamp (figure 2) that can be schematized as a resistive component defined in this way:
-- when the applied voltage is zero the resistance is very high ($R_{\mathrm L} = R_+ \gg R_1$) and remains so until the voltage exceeds the value $V_2 = V/2$; at this point the resistance drops to $R_- \ll R_1$ and the lamp emits light;
-- the resistance remains very low ($R_{\mathrm L} = R_- \ll R_1$) when the voltage applied across its terminals stays above the value $V_1 = V/4$; when the voltage drops below this value the resistance returns to $R_+$ and the lamp turns off.
+The resistor $R_2$ is replaced by a gas lamp (Figure 2), which can be modeled as a resistive component defined as follows: - when the applied voltage is zero, the resistance is very high ($R_{\mathrm L} = R_+ \gg R_1$) and remains so until the voltage exceeds the value $V_2 = V/2$; at this point, the resistance drops to $R_- \ll R_1$ and the lamp emits light; - the resistance remains very low ($R_{\mathrm L} = R_- \ll R_1$) when the voltage applied across its terminals stays above the value $V_1 = V/4$; when the voltage falls below this value, the resistance returns to $R_+$ and the lamp goes out.
 
 <!--fig:start-->
 ![[_attachments/naz02t/naz02t_p2_f4.png]]
-*Figure 2 — The same circuit with $R_2$ replaced by a gas lamp of resistance $R_{\mathrm L}$.*
+*Figure 2 — The same circuit with $R_2$ replaced by a gas lamp with resistance $R_{\mathrm L}$.*
 <!--fig:end-->
 
-The graph in figure 3 shows how the resistance of the lamp, in the applied voltage range $V_1 < V_{\mathrm L} < V_2$, depends on the previous history.
+The graph in Figure 3 shows how the resistance of the lamp, in the applied voltage range $V_1 < V_{\mathrm L} < V_2$, depends on its prior history.
 
 <!--fig:start-->
 ![[_attachments/naz02t/naz02t_p2_f5.png]]
-*Figure 3 — Hysteretic characteristic $R_{\mathrm L}(V_{\mathrm L})$: $R_{\mathrm L} = R_+$ as long as $V_{\mathrm L}$ does not exceed $V_2 = V/2$, then it drops to $R_-$; it rises back to $R_+$ when $V_{\mathrm L}$ drops below $V_1 = V/4$.*
+*Figure 3 — Hysteresis characteristic $R_{\mathrm L}(V_{\mathrm L})$: $R_{\mathrm L} = R_+$ as long as $V_{\mathrm L}$ does not exceed $V_2 = V/2$, then falls to $R_-$; rises back to $R_+$ when $V_{\mathrm L}$ falls below $V_1 = V/4$.*
 <!--fig:end-->
 
-3. Starting from the condition $q_0 = 0$, plot on a graph the trend of $V_C(t)$ showing that the lamp emits a succession of flashes (*stroboscopic lamp*).
-4. Determine the frequency of the flashes in the case $R_+ = 100\,R_1$ and $R_- = R_1/100$, then give its numerical value for $C = 100\ \mu\text{F}$ and $R_1 = 4.7\ \text{k}\Omega$.
+3. Starting from the condition $q_0 = 0$, plot the variation of $V_C(t)$ on a graph, showing that the lamp emits a series of flashes (*stroboscopic lamp*).
+4. Determine the flash frequency in the case of $R_+ = 100\,R_1$ and $R_- = R_1/100$, and then give the numerical value for $C = 100\ \mu\text{F}$ and $R_1 = 4.7\ \text{k}\Omega$.
 
-One wants to observe a vibrating string in the light of a stroboscopic lamp whose frequency can be varied; only the minimum value of the frequency $\nu_0 = 2\ \text{Hz}$ is known. Starting from a value certainly greater than that of the vibration of the string, the frequency of the lamp is slowly decreased, down to the minimum value. At a certain instant, during this operation, one observes that the string appears stationary, but since the frequency of the flashes is not known, it is not possible to determine the oscillation frequency of the string. Decreasing the frequency of the lamp still progressively, the string appears stationary a second time and immediately afterwards, once the minimum frequency of the lamp $\nu_0$ is reached, the string seems to oscillate with an apparent period $T_{\text{app}} = 3\ \text{s}$.
+One wishes to observe a vibrating string in the light of a strobe lamp whose frequency can be varied; only the minimum value of the frequency $\nu_0 = 2\ \text{Hz}$ is known. Starting from a value certainly greater than the string's vibration frequency, the lamp's frequency is slowly decreased down to the minimum value. At a certain instant during this operation, it is observed that the string appears stationary; however, since the flash frequency is unknown, it is not possible to determine the string's oscillation frequency. By further gradually decreasing the lamp's frequency, the string appears stationary a second time, and immediately afterward, once the lamp's minimum frequency $\nu_0$ has been reached, the string seems to oscillate with an apparent period $T_{\text{app}} = 3\ \text{s}$.
 
 5. At what frequency does the string oscillate?
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1__gTlHRuydOP1Lp4r5jmplYJ-sRVdSPK/view)
+**Topic:** [[Circuits]], [[Oscillations & Waves]]
+**Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Differential Equations (metodo)|Differential Equations]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Capacitor (object)|Capacitor]], [[Resistor (object)|Resistor]], [[Switch (object)|Switch]], [[Battery (object)|Battery]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1a08T5jjPHSI2HFEwfS-v_XmbL3vPvQk2/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1__gTlHRuydOP1Lp4r5jmplYJ-sRVdSPK/view)

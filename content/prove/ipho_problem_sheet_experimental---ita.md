@@ -181,111 +181,52 @@ L’apparecchi
 
 1) where is the relative magnetic permeability.
 
-On the Answer Sheet, write the letter corresponding to the observed shape, and also the correct inequality:
-< 1 o > 1.
-In this section, justification of the answer is not required.
-
-PROBLEM
+On the Answer Sheet, write the letter corresponding to the observed form, as well as the correct inequality: < 1 or > 1. In this part, no justification for the answer is required. PROBLEM
 
 Problem E1
 
 — page 3 of 6 —
 
-Part B. Exact shape of the water surface. (7 points)
-The curvature of the water surface can be observed with high precision by measuring the deflection of the laser beam reflected from the surface. This effect is used to determine how the thickness of the water layer above the magnet varies as a function of horizontal position.
+Part B. Exact Shape of the Water Surface. (7 points) The curvature of the water surface can be observed with great precision by measuring the deviation of the laser beam reflected from the surface. This effect is used to determine how the thickness of the water layer above the magnet varies with horizontal position. i. (1.6 points) Measure how the height y of the laser spot on the screen varies with the position x of the gauge (see figure). Use the greatest possible displacement x of the gauge. Fill in the first two columns of the results table on the Answer Sheet. ii. (0.7 points) Plot the corresponding graph. iii. (0.7 points) Using the graph, determine the angle between the beam and the horizontal water surface. Bear in mind that, given the height y of the laser spot on the screen and the corresponding position x of the gauge, the inclination tan $\beta$ of the water surface at the point of reflection relative to the horizontal can be determined by means of the formula
 
-i. (1.6 points) Measure how the height y of the laser spot on the screen varies as a function of the horizontal position x of the caliper (see figure). Use the largest possible displacement x of the caliper. Fill in the first two columns of the results table on the Answer Sheet.
+where y0 and x0 are, respectively, the height of the laser spot on the screen and the position of the caliper when the reflection occurs on the magnet's axis. iv. (1.4 points) Calculate the values of this slope and enter them in the table on the Answer Sheet. Note that the calculations can be simplified by substituting certain expressions from the previous calculations with the values read from the graph already drawn. v. (1.6 points) Calculate the height of the water surface (relative to the surface far from the magnet) as a function of x, and enter the results in the table on the Answer Sheet. vi. (1 point) Draw the corresponding graph. On the graph, indicate the region where the laser beam strikes the surface above the magnet.
 
-ii. (0.7 points) Plot the corresponding graph.
-
-iii. (0.7 points) Using the graph, determine the angle between the beam and the horizontal surface of the water.
-Keep in mind that, knowing the height y of the laser spot on the screen and the corresponding position x of the caliper, one can determine the slope tan $\beta$ of the water surface at the point of reflection, relative to the horizontal, using the formula
-
-where y₀ and x₀ are, respectively, the height of the laser spot on the screen and the position of the caliper when reflection occurs along the magnet's axis.
-
-iv. (1.4 points) Calculate the value of this slope and record it in the table on the Answer Sheet. Note that calculations can be simplified by substituting certain expressions from previous steps with values read directly from the already plotted graph.
-
-v. (1.6 points) Calculate the height of the water surface (with respect to the surface far from the magnet) as a function of x, and record the results in the table on the Answer Sheet.
-
-vi. (1 point) Draw the corresponding graph. Indicate in the graph the region where the laser beam strikes the surface above the magnet.
-
-Part C. Magnetic Permeability (2 points)
-Using the results from Part B, calculate the value of -1 (called magnetic susceptibility), where is the relative magnetic permeability of water. Record in the Answer Sheet the final formula and the numerical value.
-
-PROBLEM
+Part C. Magnetic Permeability (2 points) Using the results from Part B, calculate the value of -1 (called magnetic susceptibility), where is the relative magnetic permeability of water. On the Answer Sheet, record the final formula and the numerical value. PROBLEM
 
 Problem E2
 
 — page 4 of 6 —
 
-Problem E2. Nonlinear Black Box (10 points)
+Problem E2. Nonlinear Black Box (10 points) In simple problems, electrical circuits are considered to be composed of linear elements, in which there is a direct proportional relationship among the quantities involved (voltage, current, and charge). For example, for a resistor, V = RI; for a capacitor, Q = CV; and for an inductor, V = LĖ, where R, C, and L are constants. In this problem, however, a circuit containing nonlinear elements enclosed in a black box is considered, so the proportionality assumption no longer holds. The equipment consists of a multimeter (labeled "IPhO-measure"), a current generator, a black box containing nonlinear elements, and four connecting cables. Be careful not to damage the label on the black box, which serves as a seal. The multimeter can measure both voltage and current at the same time. It allows you to record up to 2000 measurements, and each measurement includes: voltage V, current I, power P = VI, the local resistance value R = V/I, the time derivative of the voltage V̇, the time derivative of the current İ, and time t. See the manual for further explanations. If you exceed 2000 points, the oldest data will be overwritten.
 
-In simple problems, electrical circuits are considered to consist of linear elements, in which there is a direct proportional relationship between the quantities involved (voltage, current, and charge). For example, for a resistor V = RI, for a capacitor Q = CV, and for an inductor V = Lİ, where R, C, and L are constants. In this problem, however, a circuit containing nonlinear elements enclosed in a black box is considered, for which the assumption of proportionality no longer holds.
+The current generator delivers a constant current as long as the voltage across its terminals is between -0.6125 V and 0.6125 V. When it is off, the generator behaves like a very large (nearly infinite) resistor.
 
-The setup consists of a multimeter (labeled "IPhO-measure"), a current source, a black box containing nonlinear elements, and four connecting cables. Be careful not to break the label on the black box, which serves as a seal.
-
-The multimeter can measure both voltage and current simultaneously. It allows you to record up to 2000 measurements, each including: the voltage V, the current I, the power P = VI, the local resistance R = V/I, the time derivative of voltage V̇, the time derivative of current İ, and the time t. Refer to the manual for further details. If you exceed 2000 data points, the oldest data will be overwritten.
-
-The current source provides a constant current as long as the voltage across its terminals lies between -0.6125 V and 0.6125 V. When turned off, the current source behaves like a very large resistance (almost infinite).
-
-The black box contains a large-capacity, slightly nonlinear double-layer capacitor, an unknown nonlinear element, and an inductance L = 10 mH with negligible resistance. This inductance can be short-circuited as indicated in the diagram. The nonlinear element may be modeled as a resistor where the relationship between voltage and current is nonlinear [I is a continuous function of V, with I(0) = 0]. Similarly, the differential capacitance of the capacitor C(V) = dQ/dV is not perfectly constant. The voltage across the black box terminals is considered positive when the potential at the red connector is higher than that at the black connector. When the generator and the black box are connected respecting the colors, a positive voltage is obtained (you may use negative voltages if desired).
-
-It is safe to discharge the capacitor inside the black box either by directly connecting its terminals together, or via the IN and OUT connections of the multimeter: the internal resistance of the capacitor is sufficiently high that no damage occurs due to current.
-
-No uncertainty calculations are required in this problem.
-
-PROBLEM
+The black box contains a large-capacity, slightly nonlinear double-layer capacitor, an unknown nonlinear element, and an inductance L = 10 mH with negligible resistance. This inductance can be short-circuited as indicated in the schematic. The nonlinear element can be modeled as a resistor in which the relationship between voltage and current is nonlinear [I is a continuous function of V, with I(0)=0]. Likewise, the differential capacitance of the capacitor, C(V)=dQ/dV, is not entirely constant. The voltage across the black box is taken as positive when the potential at the red connector is greater than that at the black connector. When the generator and the black box are connected according to the colors, a positive voltage is obtained (if you wish, you can use negative voltages). The capacitor in the black box can be discharged without any danger either by connecting its terminals directly to each other or through the IN and OUT connections of the multimeter: the internal resistance of the capacitor is high enough that the current will not damage anything. No uncertainty calculations are required in this problem. PROBLEM
 
 Problem E2
 
 — page 5 of 6 —
 
-Part A. Circuit without inductance (7 points)
-
-In this part, the switch inside the black box is left in position “I” so that the inductance is short-circuited.
-
-Some measurements may require considerable time; therefore, read the entire Part A immediately to avoid unnecessary work.
-i. (1 point) Verify that the output current of the current generator is approximately 6 mA and determine within what limits the current varies over the voltage range from 0 to +480 mV. Draw the circuit connection diagram and indicate the voltage interval studied.
-
-ii. (1.2 points) Show that the value of the differential capacitance
-C(V) used in the black box is approximately 2 F, by measuring its value C(V₀) = C₀ at a voltage V₀ of your choice. Draw the circuit diagram.
-
-iii. (2.2 points) Neglecting the non-linearity of the capacitor [C(V) $\approx$ C₀], calculate the current-voltage characteristic of the non-linear element present in the black box. On the Answer Sheet, plot the I(V) curve obtained for positive voltages. Draw the circuit diagram.
-
-iv. (2.6 points) Using measurements taken across the entire accessible range of positive voltages, calculate C(V) and plot its curve on the Answer Sheet. Record the minimum and maximum values of the differential capacitance, Cmin and Cmax. Draw the circuit diagram.
-
-Part B. Circuit with Inductance (3 points)
-Insert the inductance by opening the switch on the black box (switching to position “0”). Using the same method as in point A-iii, measure and plot the current-voltage characteristic of the non-linear element. Highlight all significant differences between the curves from parts A and B.
-Give a reason using qualitative arguments. Here, you must know that the nonlinear element also has a capacitance (approximately 1 nF) in parallel with the nonlinear resistance.
-
-PROBLEM
+Part A. Circuit without Inductance (7 points) In this part, the switch on the black box is left in the "I" position so that the inductance is short-circuited. Some measurements may take a considerable amount of time: therefore, read part A in its entirety right away to avoid unnecessary work. i. (1 point) Verify that the output current of the current generator is approximately 6 mA, and determine the limits within which the current varies over the voltage range from 0 to +480 mV. Draw the connection diagram and indicate the voltage range studied. ii. (1.2 points) Show that the value of the differential capacitance C(V) used in the black box is about 2 F, by measuring its value C(V0) = C0 for a voltage V0 of your choice. Draw the circuit diagram. iii. (2.2 points) Without considering the nonlinearity of the capacitor [C(V) $\approx$ C0], calculate the current-voltage characteristic of the nonlinear element present in the black box. On the Answer Sheet, plot the I(V) curve obtained for positive voltages. Draw the circuit diagram. iv. (2.6 points) Using the measurements taken over the entire range of accessible positive voltage values, calculate C(V) and plot its curve on the Answer Sheet. Note the minimum and maximum values of the differential capacitance, Cmin and Cmax. Draw the circuit diagram. Part B. Circuit with Inductance (3 points) Insert the inductance by opening the switch on the black box (switching to the "0" position). Using the same method as in point A-iii, measure and plot the graph of the current-voltage characteristic of the nonlinear element. Illustrate all significant differences between the curves for parts A and B. Give one reason using qualitative arguments. Here, you should know that the nonlinear element also has a capacitance (about 1 nF) in parallel with the nonlinear resistor. PROBLEM
 
 Problem E2
 
 — page 6 of 6 —
 
-IPhO-measure: small user manual
-IPhO-measure is a multimeter capable of simultaneously measuring voltage V and current I. It also records their time derivatives ẋ and ġ, the product P = VI, the ratio R = V/I, and the time instant t at which the measurement is taken. The measurements are stored in separate series: each measurement is cataloged by its serial number s and its position n within the series. All measurements are stored in an internal flash memory and can be retrieved later.
+IPhO-measure: small user manual. IPhO-measure is a multimeter capable of simultaneously measuring voltage V and current I. It also records their time derivatives V̇ and İ, their product P=VI, their ratio R=V/I, and the time instant t of the measurement. The measurements are stored in separate series: each measurement is indexed by its serial number s and its position n within the series. All measurements are recorded in an internal flash memory and can be retrieved later.
 
-Electrical behavior
-The device behaves like an ammeter and a voltmeter connected in the following way.
+Electrical behavior: The device behaves like an ammeter and a voltmeter connected as follows.
 
-Measurement range  Internal resistance
-Voltmeter
-0...2 V
-1 $M\Omega$
-Voltmeter
-2...10 V
-57 $k\Omega$
-Ammeter
-0...1 A
-1 $\Omega$
+Measurement range Internal resistance Voltmeter 0...2 V 1 $M\Omega$ Voltmeter 2...10 V 57 $k\Omega$ Ammeter 0...1 A 1 $\Omega$
 
-Quick guide
-Press the “POWER” button to turn on the device.
-The instrument
+Quick Guide: Press the “POWER” button to turn on the device. The apparecchi
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1uuJ-o1JU4dxynu7SyLCavauRCGUdboaD/view)
+**Topic:** [[Magnetism]], [[Geometric Optics]], [[Circuits]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Calculus-Integration (metodo)|Calculus-Integration]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Magnet (object)|Magnet]], [[Capacitor (object)|Capacitor]], [[Inductor (object)|Inductor]], [[Resistor (object)|Resistor]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/18eqXi8liI14iwJw9ls9RThSBXt2oo0Yr/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1uuJ-o1JU4dxynu7SyLCavauRCGUdboaD/view)
 
 
 

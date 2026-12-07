@@ -45,6 +45,7 @@ In uno scenario ipotetico la forza vissuta da una particella è data da $F = A\,
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -85,6 +86,7 @@ La gravità sulla superficie di Ganimede, un satellite di Giove, è $\dfrac{1}{7
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Pendulum (object)|Pendulum]], [[Satellite (object)|Satellite]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -125,6 +127,7 @@ Considerate due telescopi con aperture uguali di 400 mm. Uno ha un rapporto foca
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -169,6 +172,7 @@ Dichiarazione II: la forza gravitazionale tra il Sole e il pianeta è lungo la l
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -221,6 +225,7 @@ I quattro grafici (resistenza $\rho$ sull'asse verticale, temperatura $T$ sull'a
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -271,6 +276,7 @@ Tre lampadine identiche, B, C e D, sono collegate in un circuito come mostrato d
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -321,6 +327,7 @@ Due cannoni sono posizionati su torri alte 1000 m a una distanza orizzontale di 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Ball (object)|Ball]], [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -371,6 +378,7 @@ Sixty moles of Helium gas are initially at 28°C (at A). It undergoes an isother
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -411,6 +419,7 @@ In un atomo, il nucleo è composto da 2 protoni e 2 neutroni e un elettrone ruot
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Atom (object)|Atom]], [[Nucleus (object)|Nucleus]], [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -461,6 +470,7 @@ Selezionare la dichiarazione che descrive correttamente il funzionamento del cir
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Capacitor (object)|Capacitor]], [[Switch (object)|Switch]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -501,6 +511,7 @@ Una molla meccanica si allontana dalla legge di Hooke come $F = k(e^x - 1)$, dov
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -541,6 +552,7 @@ Tre obiettivi con lunghezze focali $f$, $f'$ e $f$ sono tenuti con asse principa
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -581,6 +593,7 @@ Una piccola palla carica negativamente con carica $-20$ pC e massa di 1,00 mg è
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -621,6 +634,7 @@ Due cacciatori si avvicinano a una preda da direzioni opposte. Un cacciatore ha 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -649,7 +663,7 @@ A particle moving with constant velocity along $X$-axis has angular momentum $p 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Una particella che si muove con velocità costante lungo l'asse $X$ ha un'unità di momento angolare $p = 120$ rispetto a un punto di riferimento nel piano $XY$. Quale delle seguenti affermazioni è corretta?
+Una particella che si muove con velocità costante lungo l'asse $X$ ha unità di momentum angolare $p = 120$ circa un punto di riferimento in piano $XY$. Quale delle seguenti affermazioni è corretta?
 
 - a) Se il punto di riferimento è spostato parallelo all'asse $Y$, il momento angolare non deve necessariamente cambiare.
 - b) Se si prende il punto di riferimento per raddoppiare la distanza attuale dall'origine, la velocità angolare istantanea diventa la metà del valore attuale.
@@ -661,6 +675,7 @@ Una particella che si muove con velocità costante lungo l'asse $X$ ha un'unità
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -689,13 +704,19 @@ An electron moving with speed of 0.1% speed of light enters a uniform magnetic f
 
 <div class="qlang-split" data-lang="it"></div>
 
-Un elettrone che si muove con velocità pari allo 0,1% della velocità della luce entra in un campo magnetico uniforme di intensità 2,5 gauss con un angolo di 60°. Calcola il numero di giri elicoidali che compie percorrendo una distanza di 1 km.
+Un elettrone che si muove a una velocità pari allo 0,1% della velocità della luce entra in un campo magnetico uniforme di intensità 2,5 gauss con un angolo di 60°. Calcola il numero di spire elicoidali compiute percorrendo una distanza di 1 km.
 
 - (a) da 20000 a 22000
-- (b) da 22000 a 25000
+- (b) 22000 a 25000
 - (c) da 30000 a 32000
 - (d) da 45000 a 47000
 
+**Topic:** [[Magnetism]]
+**Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]]
+**Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Electron (object)|Electron]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -736,6 +757,7 @@ Se $a + \dfrac{1}{a} = \sqrt{3}$, allora $a^6 + \dfrac{1}{a^6}$ è
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -776,6 +798,7 @@ Se $\sin x + \cos x = \sqrt{2}$, allora $\sin^4 x + \cos^4 x$ è
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -816,11 +839,16 @@ Se $a$, $b$, $c$ sono in progressione aritmetica e $a^2$, $b^2$, $c^2$ sono in p
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
 
 <span class="atom-split" id="q20" data-atom="q20" data-title="NSEA 2025 — Problema 20" data-tags="nazione/india,tipo-gara/individuale,livello/qualifica,difficolta/3,multidisciplina/mono,topic/mathematics,argomento/matematica"></span>
+
+<div class="qlang-switch" data-default="it"></div>
+
+
 
 $$\sum_{n=1}^{\infty} \frac{1}{n(n+3)} =$$
 
@@ -835,6 +863,24 @@ $$\sum_{n=1}^{\infty} \frac{1}{n(n+3)} =$$
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
 **Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
+
+
+<div class="qlang-split" data-lang="en"></div>
+
+$$\sum_{n=1}^{\infty} \frac{1}{n(n+3)} =$$
+
+- (a) $\dfrac{1}{3}$
+- (b) $\dfrac{11}{18}$
+- (c) $\dfrac{1}{2}$
+- (d) $\dfrac{4}{17}$
+
+**Topic:** [[Mathematics]]
+**Metodi:** [[Calculus-Integration (metodo)|Calculus-Integration]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Answer:** **b** · [Solutions (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -875,6 +921,7 @@ $f: \mathbb{R} \to \mathbb{R}$ deve essere definito come $f(x) = \max\{x^2, 1\}$
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -915,6 +962,7 @@ $T_1$ indichi un triangolo equilaterale di lunghezza laterale $a$, $T_2$ sia il 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -955,6 +1003,7 @@ $\sqrt{i} + \sqrt[3]{i^2} = x + iy$, dove $i = \sqrt{-1}$. $(x, y) = ?$
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **b o d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -995,11 +1044,16 @@ Una parabola standard $x^2 = 36y$ è approssimata come un arco di un cerchio per
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
 
 <span class="atom-split" id="q25" data-atom="q25" data-title="NSEA 2025 — Problema 25" data-tags="nazione/india,tipo-gara/individuale,livello/qualifica,difficolta/3,multidisciplina/mono,topic/mathematics,argomento/matematica"></span>
+
+<div class="qlang-switch" data-default="it"></div>
+
+
 
 $$\int_0^{\pi/2} \frac{\sin x}{\sin x + \cos x}\, dx =$$
 
@@ -1014,6 +1068,24 @@ $$\int_0^{\pi/2} \frac{\sin x}{\sin x + \cos x}\, dx =$$
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
 **Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
+
+
+<div class="qlang-split" data-lang="en"></div>
+
+$$\int_0^{\pi/2} \frac{\sin x}{\sin x + \cos x}\, dx =$$
+
+- (a) $\dfrac{\pi}{2}$
+- (b) $\dfrac{\pi}{4}$
+- (c) $0$
+- (d) $\pi$
+
+**Topic:** [[Mathematics]]
+**Metodi:** [[Calculus-Integration (metodo)|Calculus-Integration]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Answer:** **b** · [Solutions (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -1054,6 +1126,7 @@ Lasciate che $f(x)$ sia continuo su $[0, \pi]$ e $f(x) + f(\pi - x) = \pi$. Poi 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -1094,6 +1167,7 @@ $$\lim_{x \to 3} \frac{\sqrt{1 - \cos 2(x-3)}}{x-3}$$
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -1114,7 +1188,7 @@ A water tank has the shape of an inverted right circular cone, whose semi-vertic
 **Topic:** [[Mathematics]]
 **Metodi:** [[Calculus-Integration (metodo)|Calculus-Integration]], [[Differential Equations (metodo)|Differential Equations]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
 **Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
@@ -1132,8 +1206,9 @@ Un serbatoio d'acqua ha la forma di un cono circolare a destra invertito, il cui
 **Topic:** [[Mathematics]]
 **Metodi:** [[Calculus-Integration (metodo)|Calculus-Integration]], [[Differential Equations (metodo)|Differential Equations]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -1174,6 +1249,7 @@ Quante persone dovrebbero essere presenti in un gruppo tale che ci sia più dell
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -1214,6 +1290,7 @@ $A$ e $B$ lanciare alternativamente una moneta. Chi prima prende la testa vince.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -1254,6 +1331,7 @@ Considera l'espressione $Z = 1 + 2^2 + (3^3)^3 + ((4^4)^4)^4 + \cdots$. A partir
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -1294,6 +1372,7 @@ Lasciate $A = \begin{pmatrix} a & b & c \\ b & c & a \\ c & a & b \end{pmatrix}$
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -1334,6 +1413,7 @@ Sono passate quattro ore da quando Regulus ($10^\mathrm{h}\, 08^\mathrm{m}$, $+1
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -1374,6 +1454,7 @@ Una stella ha una magnitudo apparente di 10, e una magnitudo assoluta di 10. Qua
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -1414,6 +1495,7 @@ Quale delle seguenti affermazioni o affermazioni sulle stelle è vera?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -1454,6 +1536,7 @@ Come visto dalla Terra, la separazione angolare tra Proxima Centauri e Alpha Cen
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -1494,6 +1577,7 @@ Due stelle in un sistema binario sono separate da 3,0 UA e hanno un rapporto di 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -1534,6 +1618,7 @@ Il più vicino a un cometa al Sole è a 1 UA. Qual è la componente radial della
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -1574,6 +1659,7 @@ Una nuova stazione spaziale orbita intorno al Sole ogni quattro anni e mezzo. In
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Satellite (object)|Satellite]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -1614,6 +1700,7 @@ Qual è il vantaggio di un telescopio equatoriale rispetto a un alt-azimuth?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -1654,6 +1741,7 @@ Quale delle seguenti affermazioni è corretta riguardo alle costellazioni?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -1694,6 +1782,7 @@ Qual sarebbe la velocità di una cometa, in orbita parabolica attorno al Sole, i
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -1734,6 +1823,7 @@ Gli ammassi globulari sono tipicamente presenti nell'alo della Via Lattea. In qu
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -1774,6 +1864,7 @@ Il piano dell'eclittica fa circa 60° con il piano della Via Lattea. Un punto di
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -1814,6 +1905,7 @@ Quale dei seguenti luoghi avrà la durata minima tra i due giorni di ombra zero 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -1854,6 +1946,7 @@ Un osservatore di Delhi vedrà il Sole nel meridiano locale 365 volte nell'anno 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -1894,6 +1987,7 @@ Considerando le reazioni nucleari che alimentano l'energia prodotta dalle stelle
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Star (object)|Star]], [[Nucleus (object)|Nucleus]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -1934,6 +2028,7 @@ Quale delle seguenti costellazioni è rotta in due parti disunite nel cielo?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -1978,6 +2073,7 @@ All'interno di un pozzo cilindrico, in fondo e toccando la parete, una palla ros
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -2030,6 +2126,7 @@ Selezionare la dichiarazione corretta (s) tra le seguenti:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Capacitor (object)|Capacitor]], [[Inductor (object)|Inductor]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **a, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -2084,6 +2181,7 @@ Quali delle seguenti affermazioni sono/sono vere per la situazione data?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **a, c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -2124,6 +2222,7 @@ Due corpi neri A e B emettono in rapporto approssimativo di 2:5. Quali delle seg
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **a, c, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -2164,6 +2263,7 @@ Lasciate $\delta = \begin{vmatrix} x & x^2 & 1 \\ 1 & x & x^2 \\ x^2 & 1 & x \en
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **a, b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -2204,6 +2304,7 @@ Quali delle seguenti funzioni sono periodiche?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **a, b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -2244,6 +2345,7 @@ Se $x + \dfrac{1}{x} = 2$, quale delle seguenti è vero?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **a, b, c, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -2284,6 +2386,7 @@ Quali delle seguenti serie non sono convergenti?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **a, b, c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -2324,6 +2427,7 @@ La stella polare
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **b, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -2364,6 +2468,7 @@ Un osservatore misura la posizione del Sole, della Luna, dei pianeti e delle ste
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Star (object)|Star]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **c, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -2404,6 +2509,7 @@ Quale delle seguenti stelle è/sono circonpolare a Varsavia ($52°14'\,\mathrm{N
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **b, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 
 
@@ -2444,4 +2550,5 @@ La stella A sorge mezz'ora prima della stella B e tramonta mezz'ora dopo la stel
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/10Wf_W59ZtbUGInFDB_4tIaLvo1zXUx29/view)
+**Risposta:** **b, c, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Cg8dQKQOMZeyp9k0XNUpxGZds5Flnf55/view)

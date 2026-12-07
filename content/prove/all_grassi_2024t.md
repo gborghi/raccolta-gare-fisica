@@ -43,7 +43,6 @@ The unit of measurement: km/h. Precision required: 0.5%.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1YFo3zjTcG_1JPmPho0fhzZwb0ygHOUPe/view)
-**Answer:** **8.3397 km/h**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1wW5LP6EjZzJ-dXfud4IbaXet5GR-fGyR/view)
 
 
@@ -82,7 +81,6 @@ The unit of measurement: $\text{A}\cdot\text{m}^2$. Precision required: 0.5%.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Magnetic Dipole (object)|Magnetic Dipole]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1YFo3zjTcG_1JPmPho0fhzZwb0ygHOUPe/view)
-**Answer:** **1.7212×10⁻⁹ A·m²**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1wW5LP6EjZzJ-dXfud4IbaXet5GR-fGyR/view)
 
 
@@ -133,7 +131,6 @@ Unit of measurement: dimension. Precision required: 0.5%.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Inclined Plane (object)|Inclined Plane]], [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1YFo3zjTcG_1JPmPho0fhzZwb0ygHOUPe/view)
-**Answer:** **9.0868×10⁻¹**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1wW5LP6EjZzJ-dXfud4IbaXet5GR-fGyR/view)
 
 
@@ -172,7 +169,6 @@ The unit of measurement: $\text{m}^3$. Precision required: 0.5%.
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1YFo3zjTcG_1JPmPho0fhzZwb0ygHOUPe/view)
-**Answer:** **3.2082 m³**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1wW5LP6EjZzJ-dXfud4IbaXet5GR-fGyR/view)
 
 
@@ -211,7 +207,6 @@ Measuring unit: s. Precision required: 0.5%.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1YFo3zjTcG_1JPmPho0fhzZwb0ygHOUPe/view)
-**Answer:** **6.6667 s**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1wW5LP6EjZzJ-dXfud4IbaXet5GR-fGyR/view)
 
 
@@ -231,7 +226,7 @@ Unità di misura: m/s. Precisione richiesta: 0.5%.
 **Topic:** [[Oscillations & Waves]], [[Fluid Mechanics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1YFo3zjTcG_1JPmPho0fhzZwb0ygHOUPe/view)
 **Risposta:** **4.0564×10⁻¹ m/s**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1wW5LP6EjZzJ-dXfud4IbaXet5GR-fGyR/view)
@@ -248,9 +243,8 @@ The following shall be added: Precision required: 0.5%.
 **Topic:** [[Oscillations & Waves]], [[Fluid Mechanics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1YFo3zjTcG_1JPmPho0fhzZwb0ygHOUPe/view)
-**Answer:** **4.0564×10⁻¹ m/s**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1wW5LP6EjZzJ-dXfud4IbaXet5GR-fGyR/view)
 
 
@@ -326,7 +320,6 @@ Unit of measurement: dimension. Precision required: 0.5%.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Photon (object)|Photon]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1YFo3zjTcG_1JPmPho0fhzZwb0ygHOUPe/view)
-**Answer:** **1.3333**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1wW5LP6EjZzJ-dXfud4IbaXet5GR-fGyR/view)
 
 
@@ -377,7 +370,6 @@ Unit of measurement: dimension. Precision required: 0.5%.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Conducting Sphere (object)|Conducting Sphere]], [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1YFo3zjTcG_1JPmPho0fhzZwb0ygHOUPe/view)
-**Answer:** **2.7273×10⁻¹**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1wW5LP6EjZzJ-dXfud4IbaXet5GR-fGyR/view)
 
 
@@ -428,6 +420,7 @@ The following shall be added: Precision required: 0.5%.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1YFo3zjTcG_1JPmPho0fhzZwb0ygHOUPe/view)
+**Answer:** **8.89·10⁻³ m/s** \* · *doubtful answer: deduced and checked against the official solution*
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1wW5LP6EjZzJ-dXfud4IbaXet5GR-fGyR/view)
 
 
@@ -466,6 +459,7 @@ Unit of measurement: dimension. Precision required: 0.5%.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Capacitor (object)|Capacitor]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1YFo3zjTcG_1JPmPho0fhzZwb0ygHOUPe/view)
+**Answer:** **5.31·10⁻³** \* · *doubtful answer: deduced and checked against the official solution*
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1wW5LP6EjZzJ-dXfud4IbaXet5GR-fGyR/view)
 
 
@@ -504,6 +498,7 @@ The unit of measurement: $\text{C/m}^3$. Precision required: 0.5%.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1YFo3zjTcG_1JPmPho0fhzZwb0ygHOUPe/view)
+**Answer:** **1.77·10⁻¹² C/m³** \* · *doubtful answer: deduced and checked against the official solution*
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1wW5LP6EjZzJ-dXfud4IbaXet5GR-fGyR/view)
 
 
@@ -542,6 +537,7 @@ Unit of measurement: arc prime (′). Precision required: 0.5%.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1YFo3zjTcG_1JPmPho0fhzZwb0ygHOUPe/view)
+**Answer:** **3806′ (63.43°)** \* · *doubtful answer: deduced and checked against the official solution*
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1wW5LP6EjZzJ-dXfud4IbaXet5GR-fGyR/view)
 
 
@@ -580,6 +576,7 @@ Unit of measurement: dimension. Precision required: 0.5%.
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Satellite (object)|Satellite]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1YFo3zjTcG_1JPmPho0fhzZwb0ygHOUPe/view)
+**Answer:** **159.5** \* · *doubtful answer: deduced and checked against the official solution*
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1wW5LP6EjZzJ-dXfud4IbaXet5GR-fGyR/view)
 
 
@@ -618,7 +615,10 @@ Unit of measurement: dimensionless. Required precision: 0.5%.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1YFo3zjTcG_1JPmPho0fhzZwb0ygHOUPe/view)
+**Answer:** **0.8165** \* · *doubtful answer: deduced and checked against the official solution*
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1wW5LP6EjZzJ-dXfud4IbaXet5GR-fGyR/view)
+
+
 
 <span class="atom-split" id="q16" data-atom="q16" data-title="GaS 2024 Allenamento Online — Problema 16" data-tags="nazione/italia,tipo-gara/squadre,livello/allenamento,difficolta/2,multidisciplina/mono,topic/newtonian-mechanics,argomento/meccanica,object/projectile"></span>
 
@@ -678,5 +678,5 @@ Unit of measurement: $\text{m/s}^2$. Required precision: 1.0%.
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Curve Fitting (competenza)|Curve Fitting]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1YFo3zjTcG_1JPmPho0fhzZwb0ygHOUPe/view)
+**Answer:** **15.5 m/s²** \* · *doubtful answer: deduced and checked against the official solution*
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1wW5LP6EjZzJ-dXfud4IbaXet5GR-fGyR/view)
-

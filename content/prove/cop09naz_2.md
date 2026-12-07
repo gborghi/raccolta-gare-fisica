@@ -151,36 +151,36 @@ Un osservatore — accertatosi di non correre rischi (*) — vuol esaminare la p
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following table shows the results of the tests:
+**Colored Bands** — 50 Points
 
-A perfectly collimated beam of light with a diameter of $1{,}00\ \text{mm}$ impacts at an angle of incidence $\theta_i = 50°00'$ from the air on a flat sheet of glass of thickness $t = 100\ \text{mm}$, and undergoes refraction whereby it propagates in the glass at an angle of refraction $\theta_r$. The refractive index $n$ of the glass depends on the wavelength $\lambda$ of the radiation in the vacuum according to the report:
+A perfectly collimated light beam with a diameter of $1{,}00\ \text{mm}$ strikes a flat glass plate of thickness $t = 100\ \text{mm}$ from air at an angle of incidence $\theta_i = 50°00'$ and undergoes refraction, so that within the glass it propagates at a refraction angle of $\theta_r$. The refractive index $n$ of the glass depends on the wavelength $\lambda$ of the radiation in vacuum according to the relation:
 
 $$n = a + \frac{b}{\lambda^2}$$
 
-where $a$ and $b$ are constants. The refractive index of air can be set to 1.
+where $a$ and $b$ are constants. The refractive index of air can be taken as 1.
 
-If the beam of light comes from a wavelength argon laser in the vacuum $\lambda = 546{,}1\ \text{nm}$, the refractive index of the glass is $1{,}480$, whereas using a wavelength semiconductor laser in the vacuum $\lambda = 689{,}4\ \text{nm}$, the refractive index of the glass is $1{,}452$.
+If the light beam comes from an argon laser with a vacuum wavelength of $\lambda = 546{,}1\ \text{nm}$, it is observed that the refractive index of the glass is $1{,}480$, whereas when a semiconductor laser with a vacuum wavelength of $\lambda = 689{,}4\ \text{nm}$ is used, the refractive index of the glass is $1{,}452$.
 
-1. In the case of the argon laser, calculate the wavelength, the rate of propagation and the frequency of radiation in the glass.
+1. For the argon laser, calculate the wavelength, the propagation speed, and the frequency of the radiation in glass.
 
-Instead of lasers, a beam of white light with the same geometric characteristics but wavelength in the vacuum between 400 and 750 nm is used. The radiation then scatters, and after crossing the thickness of the plate emerges into an elongated area.
+Then, instead of lasers, a beam of white light is used; it has the same geometric characteristics but a wavelength in vacuum ranging from 400 to 750 nm. The radiation then undergoes dispersion, and after passing through the thickness of the plate, it emerges in an elongated area.
 
-2. Find the refractive index of the glass at both ends, red and violet, of the white radiation.
+2. Find the refractive index of the glass at the two extremes—red and violet—of white radiation.
 
-3. Calculate the distance between the centre points where  after the plate  red and violet light emerge; what is the maximum size of the elongated area that receives light on the back surface of the glass plate?
+3. Calculate the distance between the central points at which, after the plate, the red and violet light emerge; what is the maximum size of the elongated area on the rear surface of the glass plate that receives light?
 
-An observer  making sure he is not at risk (*)  wants to examine the propagation of light by placing the pupil of one eye exactly on the axis:
-- (a) the beam reflected from the first surface;
-- (b) the beam transmitted by the plate;
-- (c) the beam that emerges from the plate on the same side of the source after reflecting on the second surface of the plate.
+An observer—having made sure that they are not taking any risks (*)—wants to examine the propagation of light by placing the pupil of one eye exactly on the axis:
+- (a) of the beam reflected by the first surface;
+- (b) of the beam transmitted by the plate;
+- (c) of the beam that emerges from the plate on the same side as the source after reflecting off the second surface of the plate.
 
-4. To say what the observer sees in each of the three cases.
+4. State what the observer sees in each of the three cases.
 
-5. In the same three cases, say whether, while always keeping the pupil of the eye at the exact centre of the beams, some variation in colour is observed depending on whether the pupil is adapted to low light (diameter about $6\ \text{mm}$) or to much light (diameter about $2\ \text{mm}$). The answers are justified in individual cases.
+5. In the same three cases, state whether, while always keeping the pupil of the eye exactly at the center of the beams, any colour variation is observed depending on whether the pupil is adapted to low light (diameter approximately $6\ \text{mm}$) or to bright light (diameter approximately $2\ \text{mm}$). Justify the answers in each individual case.
 
-**Number data:** for the speed of light in vacuum use the most accurate value: $c = 2{,}997 \times 10^8\ \text{m\,s}^{-1}$.
+**Numerical value:** For the speed of light in a vacuum, use the most accurate value: $c = 2{,}997 \times 10^8\ \text{m\,s}^{-1}$.
 
-(*) WARNING: Never look at a laser beam (even a small pointer) or a beam of intense light in this way!
+(*) WARNING: NEVER look at a laser beam (even that of a small pointer) or at the beam of a bright light in this way!
 
 ---
 

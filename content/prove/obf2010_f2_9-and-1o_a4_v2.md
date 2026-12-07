@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2010 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/tank-container"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2010 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/tank-container,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -33,51 +33,51 @@ Determine a taxa de resfriamento do café na garrafa térmica. (valor e unidade)
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1kjmvESvnv2vZPDGXhNyVy0782kCpLlJZ/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Questione 1** *(esclusiva per gli studenti del corso 9°)*
+**Domanda 1** *(esclusiva per gli studenti dell'anno 9°)*
 
-Le risposte alle domande 1, 2 e 3 sono basate sulle informazioni del grafico di raffreddamento (temperatura in funzione del tempo) di 1,0 kg di caffè caldo conservato in una bottiglia termico.
+Le risposte alle domande 1, 2 e 3 si basano sulle informazioni del grafico di raffreddamento (temperatura in funzione del tempo) di 1,0 kg di caffè caldo conservato in una borraccia termica.
 
-Determina il tasso di raffreddamento del caffè in bottiglia termico. (valore e unità)
+Determinare il tasso di raffreddamento del caffè nella borraccia termica. (valore e unità)
 
 <!--fig:start-->
 ![[_attachments/OBF2010_F2_9&1o_A4_v2/OBF2010_F2_9&1o_A4_v2_p2_f1.png]]
-*Cooling curve temperature vs time*
+*Temperatura in funzione del tempo nella curva di raffreddamento*
 <!--fig:end-->
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1kjmvESvnv2vZPDGXhNyVy0782kCpLlJZ/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 1 (MSK2/> *(exclusive for students of year 9°)
+**Question 1** *(exclusive to students in the 9° year)*
 
-The answers to questions 1, 2 and 3 are based on the information from the cooling chart (temperature as a function of time) of 1,0 kg of hot coffee stored in a thermal bottle.
+The answers to questions 1, 2, and 3 are based on the information from the cooling graph (temperature as a function of time) for 1.0 kg of hot coffee stored in a thermos flask.
 
-Determine the cooling rate of the coffee in the thermal bottle. (value and unit)
+Determine the cooling rate of the coffee in the thermos flask. (value and unit)
 
 <!--fig:start-->
 ![[_attachments/OBF2010_F2_9&1o_A4_v2/OBF2010_F2_9&1o_A4_v2_p2_f1.png]]
-The following table shows the temperature and time of the cooling curve:
+*Cooling curve: temperature vs. time*
 <!--fig:end-->
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1kjmvESvnv2vZPDGXhNyVy0782kCpLlJZ/view)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2010 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/tank-container"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2010 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/tank-container,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -97,7 +97,7 @@ Usando $\theta$ para indicar a temperatura do café e $t$ para o tempo transcorr
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1kjmvESvnv2vZPDGXhNyVy0782kCpLlJZ/view)
 
 
@@ -117,31 +117,31 @@ Usando $\theta$ per indicare la temperatura del caffè e $t$ per il tempo trasco
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1kjmvESvnv2vZPDGXhNyVy0782kCpLlJZ/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Question 2** *(exclusive for students of year 9°)*
+**Question 2** *(exclusively for students in the 9° year)*
 
-The answers to questions 1, 2 and 3 are based on the information from the cooling chart (temperature as a function of time) of 1,0 kg of hot coffee stored in a thermal bottle.
+The answers to questions 1, 2, and 3 are based on the information from the cooling graph (temperature as a function of time) for 1.0 kg of hot coffee stored in a thermos flask.
 
-Using $\theta$ to indicate the temperature of the coffee and $t$ for the time elapsed, write the equation representing the cooling curve of the coffee in the thermal bottle.
+Using $\theta$ to indicate the coffee's temperature and $t$ for the elapsed time, write the equation that represents the cooling curve of the coffee in the thermos flask.
 
 <!--fig:start-->
 ![[_attachments/OBF2010_F2_9&1o_A4_v2/OBF2010_F2_9&1o_A4_v2_p2_f2.png]]
-The following table shows the temperature and time of the cooling curve:
+*Cooling curve: temperature vs. time*
 <!--fig:end-->
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1kjmvESvnv2vZPDGXhNyVy0782kCpLlJZ/view)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2010 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/calorimeter"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2010 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/calorimeter,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -202,10 +202,14 @@ Assuming that the specific heat of the coffee is approximately equal to that of 
 ![[_attachments/OBF2010_F2_9&1o_A4_v2/OBF2010_F2_9&1o_A4_v2_p2_f3.png]]
 *Cooling curve temperature vs time*
 <!--fig:end-->
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Calorimeter (object)|Calorimeter]]
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2010 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/pendulum"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2010 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/pendulum,topic/oscillations-e-waves,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -243,7 +247,7 @@ b) A che punto è massima l'energia potenziale gravitazionale del pendolo?
 
 <!--fig:start-->
 ![[_attachments/OBF2010_F2_9&1o_A4_v2/OBF2010_F2_9&1o_A4_v2_p2_f4.png]]
-*Pendolo semplice che oscilla tra A e C *
+*Simple pendulum oscillating between A and C *
 <!--fig:end-->
 
 **Topic:** [[Oscillations & Waves]], [[Conservation of Energy]]
@@ -266,10 +270,14 @@ b) At which point(s) is the gravitational potential energy of the pendulum maxim
 ![[_attachments/OBF2010_F2_9&1o_A4_v2/OBF2010_F2_9&1o_A4_v2_p2_f4.png]]
 *Simple pendulum oscillating between A and C*
 <!--fig:end-->
+**Topic:** [[Oscillations & Waves]], [[Conservation of Energy]]
+**Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Pendulum (object)|Pendulum]]
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2010 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/mirror"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2010 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/mirror,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -310,18 +318,24 @@ Due specchi piatti sono incollati formando un angolo retto (vedi figura sotto). 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Problem 5**
+**Question 5**
 
-Two flat mirrors are glued together forming a right angle (see figure below). A light ray strikes one of the mirrors at an angle $\theta_i = 60°$. Determine the angle $\theta_R$ as indicated in the figure below.
+Two plane mirrors are joined to form a right angle (see the figure below). A ray of light strikes one of the mirrors at an angle $\theta_i = 60°$. Determine the angle $\theta_R$ as indicated in the figure below.
 
 <!--fig:start-->
 ![[_attachments/OBF2010_F2_9&1o_A4_v2/OBF2010_F2_9&1o_A4_v2_p3_f5.png]]
 *Two perpendicular flat mirrors with light ray*
 <!--fig:end-->
 
+**Topic:** [[Geometric Optics]]
+**Metodi:** [[Ray Tracing (metodo)|Ray Tracing]], [[Superposition Principle (metodo)|Superposition Principle]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Mirror (object)|Mirror]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1kjmvESvnv2vZPDGXhNyVy0782kCpLlJZ/view)
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2010 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/planet"></span>
+
+<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2010 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/planet,topic/gravitation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -350,16 +364,24 @@ Un corpo pesa 100 N sulla superficie della Terra. Qual è il peso equivalente di
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1kjmvESvnv2vZPDGXhNyVy0782kCpLlJZ/view)
+**Risposta:** **25 N** · *risposta dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Problem 6**
+**Question 6**
 
-A body has a weight of 100 N on the surface of the Earth. What is the equivalent weight of this body when positioned at a distance of one Earth radius above the Earth's surface?
+A body has a weight of 100 N at the Earth's surface. What is the equivalent weight of this body when it is positioned at a distance equal to one Earth radius above the Earth's surface?
+
+**Topic:** [[Gravitation]], [[Newtonian Mechanics]]
+**Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Planet (object)|Planet]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1kjmvESvnv2vZPDGXhNyVy0782kCpLlJZ/view)
+**Answer:** **25 N** · *deduced answer, not official*
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2010 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/projectile"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2010 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/projectile,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -422,20 +444,20 @@ Qual è l'accelerazione ascendente del razzo tra 0 e 2 secondi?
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Questão 7** *(exclusiva para alunos do 9° ano)*
+**Question 7** *(exclusive to students in the 9° year)*
 
-The following diagram shows the four stages of a rocket launch:
+The four stages of a rocket launch are shown in the diagram below:
 
-- i) At $t = 0$ the rocket engine is actuated producing a constant force at the vertical of 100 N. The mass of the rocket is 2.0 kg and it is practically unchanged throughout the flight;
-- (ii) At $t = 2\,\text{s}$ the engine is turned off;
-- (iii) At the maximum height the parachute (of negligible mass) is opened;
-- (iv) The speed of the rocket is constant during descent with the aid of the parachute.
+- i) At $t = 0$, the rocket engine is ignited, producing a constant vertical force of 100 N. The mass of the rocket is 2.0 kg and remains practically unchanged throughout the flight;
+- ii) In $t = 2\,\text{s}$, the motor is switched off;
+- iii) When the maximum altitude is reached, the parachute (of negligible mass) is deployed;
+- iv) During descent, with the aid of the parachute, the rocket's speed is constant.
 
-The entire trajectory of the rocket (up and down) is vertical.
+The entire trajectory of the rocket (ascent and descent) is vertical.
 
-What's the upward acceleration of the rocket between 0 and 2 seconds?
+What is the upward acceleration of the rocket between 0 and 2 seconds?
 
-*Dados:* $g = 10\,\text{m/s}^2$.
+*Data:* $g = 10\,\text{m/s}^2$.
 
 <!--fig:start-->
 ![[_attachments/OBF2010_F2_9&1o_A4_v2/OBF2010_F2_9&1o_A4_v2_p4_f6.png]]
@@ -450,7 +472,7 @@ What's the upward acceleration of the rocket between 0 and 2 seconds?
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2010 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/projectile"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2010 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/projectile,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -541,7 +563,7 @@ Determine the maximum height the rocket will reach when the parachute is opened.
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2010 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/projectile"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2010 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/projectile,topic/newtonian-mechanics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -632,7 +654,7 @@ When the rocket starts its descent with the parachute open, an aerodynamic resis
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2010 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2010 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/conservation-of-energy,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -670,7 +692,7 @@ b) Qual è la velocità minima che il corpo deve avere al punto A per raggiunger
 
 <!--fig:start-->
 ![[_attachments/OBF2010_F2_9&1o_A4_v2/OBF2010_F2_9&1o_A4_v2_p4_f9.png]]
-*Percorso senza attrito con i punti da A a H*
+*Frictionless track with points A through H*
 <!--fig:end-->
 
 **Topic:** [[Conservation of Energy]], [[Newtonian Mechanics]]
@@ -693,10 +715,13 @@ b) What must be the minimum velocity the body needs to have at point A so that i
 ![[_attachments/OBF2010_F2_9&1o_A4_v2/OBF2010_F2_9&1o_A4_v2_p4_f9.png]]
 *Frictionless track with points A through H*
 <!--fig:end-->
+**Topic:** [[Conservation of Energy]], [[Newtonian Mechanics]]
+**Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2010 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2010 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -763,10 +788,13 @@ b) Calculate the speed of the ripple (wave speed).
 ![[_attachments/OBF2010_F2_9&1o_A4_v2/OBF2010_F2_9&1o_A4_v2_p5_f10.png]]
 *Student on platform observing sea waves*
 <!--fig:end-->
+**Topic:** [[Oscillations & Waves]]
+**Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2010 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2010 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -801,11 +829,11 @@ I dati: * $\rho_{\text{água}} = 10^3\,\text{kg/m}^3$; $g = 10\,\text{m/s}^2$; $
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Questão 12** *(exclusiva para alunos do 9° ano)*
+**Question 12** *(exclusive to students in the 9° year)*
 
-A submarine is designed to withstand pressures of up to 10 atm. What is the maximum depth this submarine can sink?
+A submarine is designed to withstand pressures of up to 10 atm. What is the maximum depth to which this submarine can dive?
 
-*Dados:* $\rho_{\text{água}} = 10^3\,\text{kg/m}^3$; $g = 10\,\text{m/s}^2$; $1\,\text{atm} = 10^5\,\text{N/m}^2$.
+*Data:* $\rho_{\text{água}} = 10^3\,\text{kg/m}^3$; $g = 10\,\text{m/s}^2$; $1\,\text{atm} = 10^5\,\text{N/m}^2$.
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -815,7 +843,7 @@ A submarine is designed to withstand pressures of up to 10 atm. What is the maxi
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="OBF 2010 — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/ball"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="OBF 2010 — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/ball,topic/conservation-of-momentum,topic/conservation-of-energy,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -882,10 +910,14 @@ b) Draw a vector diagram of the velocities of balls A and B immediately after th
 ![[_attachments/OBF2010_F2_9&1o_A4_v2/OBF2010_F2_9&1o_A4_v2_p5_f11.png]]
 *Ball A colliding with ball B at table edge*
 <!--fig:end-->
+**Topic:** [[Conservation of Momentum]], [[Conservation of Energy]], [[Newtonian Mechanics]]
+**Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Ball (object)|Ball]]
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="OBF 2010 — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/ball"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="OBF 2010 — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/ball,topic/newtonian-mechanics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -946,10 +978,14 @@ Determine the distance $d$ traveled by ball B as indicated in the previous figur
 ![[_attachments/OBF2010_F2_9&1o_A4_v2/OBF2010_F2_9&1o_A4_v2_p5_f12.png]]
 *Ball A colliding with ball B at table edge*
 <!--fig:end-->
+**Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Ball (object)|Ball]]
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="OBF 2010 — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/block,object/spring"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="OBF 2010 — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/block,object/spring,topic/conservation-of-momentum,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -978,16 +1014,24 @@ Due blocchi sono posizionati su una superficie orizzontale e senza attrito e col
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Block (object)|Block]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1kjmvESvnv2vZPDGXhNyVy0782kCpLlJZ/view)
+**Risposta:** **3,0 m/s** · *risposta dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Problem 15**
+**Question 15**
 
-Two blocks are placed on a horizontal, frictionless surface and connected by a spring that is compressed. Immediately after the blocks are released, the block of mass 1.8 kg acquires a velocity of 2.0 m/s. Determine the velocity of the 1.2 kg block immediately after the spring is released.
+Two blocks are placed on a horizontal, frictionless surface and connected by a compressed spring. Immediately after the blocks are released, the block with a mass of 1.8 kg acquires a speed of 2.0 m/s. Determine the speed of the 1.2 kg block immediately after the spring is released.
+
+**Topic:** [[Conservation of Momentum]], [[Newtonian Mechanics]]
+**Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Block (object)|Block]], [[Spring (object)|Spring]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1kjmvESvnv2vZPDGXhNyVy0782kCpLlJZ/view)
+**Answer:** **3,0 m/s** · *deduced answer, not official*
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="OBF 2010 — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="OBF 2010 — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1042,3 +1086,6 @@ A ray of monochromatic light coming from material 1 passes through materials 2 a
 ![[_attachments/OBF2010_F2_9&1o_A4_v2/OBF2010_F2_9&1o_A4_v2_p6_f13.png]]
 *Light ray through three refractive materials*
 <!--fig:end-->
+**Topic:** [[Geometric Optics]]
+**Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]

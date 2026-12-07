@@ -78,66 +78,72 @@ L'attrito dinamico fra il filo e la superficie della bacchetta cilindrica è tra
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]], [[Oscillations & Waves]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Conservation Laws (metodo)|Conservation Laws]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rod (object)|Rod]], [[Pendulum (object)|Pendulum]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rod (object)|Rod]], [[Pendulum (object)|Pendulum]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1k0L_LJ19tLC57TSjyEaPWOEAJx-ClPso/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**A falling-weight pendulum**
+**A pendulum with a falling weight**
 
-A cylindrical rod of radius $R$ is held horizontally, high above the ground. A small body of mass $m$ is suspended from the highest point of the cylinder, $A$, by a massless string of length $L$ ($L > 2\pi R$), as shown in Figure 1a. The body is raised up to the level of $A$ and then released from rest, falling like a pendulum while the string remains taut. Neglect any stretching of the string. Assume that the body may be treated as a point mass and that it oscillates only in a plane perpendicular to the axis of the cylinder. For these reasons, we shall refer to the body as a *particle*. Let the acceleration due to gravity be $g$.
+A cylindrical rod of radius $R$ is held horizontally, above the ground. A small body of mass $m$ is suspended from the highest point of the cylinder, $A$, by a thread of negligible mass and length $L$ ($L > 2\pi R$), as shown in Figure 1a. The body is raised to the level of $A$ and then released from rest to fall like a pendulum while the thread is taut. Neglect any elongation of the thread. Assume that the body can be treated as a point mass and that it oscillates only in a plane orthogonal to the axis of the cylinder. For these reasons, we will call the body a *particle*. Let the gravitational acceleration be $g$.
 
-Let us place the origin at $O$. When the particle is located at point $P$, the string is tangent to the cylinder's surface at point $Q$. Let $s$ denote the length of segment $QP$. Let $\hat{t}$ and $\hat{r}$ be the tangent and radial unit vectors, respectively, at point $Q$. The angular deviation $\theta$ of radius $OQ$ is considered positive when measured counterclockwise from the vertical axis $x$ along $OA$.
+Let the origin of a coordinate system be placed at $O$. When the particle is at point $P$, the string is tangent to the cylinder surface at $Q$. Let $s$ be the length of segment $QP$. Let the tangent unit vector and the radial unit vector at $Q$ be $\hat{t}$ and $\hat{r}$, respectively. The angular deviation $\theta$ of ray $OQ$ is considered positive if measured counterclockwise starting from the vertical axis $x$ along $OA$.
 
-When $\theta = 0$ the length $s$ equals $L$ and the gravitational potential energy $U$ of the particle is set to zero. As the particle moves, denote by $\dot{\theta}$ and $\dot{s}$ respectively the time derivatives of $\theta$ and $s$.
+When $\theta = 0$, the length $s$ is equal to $L$, and the gravitational potential energy $U$ of the particle is set equal to zero. When the particle moves, we denote by $\dot{\theta}$ and $\dot{s}$, respectively, the time derivatives of $\theta$ and $s$.
 
-Unless otherwise explicitly stated, all velocities and their magnitudes are referred to the fixed point $O$.
+Unless expressly stated otherwise, all velocities and their magnitudes are referenced to the fixed point $O$.
 
 ### Part A
 
-In part A, the string remains taut throughout the motion of the particle. Find, in terms of the quantities defined previously (i.e., $s$, $\theta$, $\dot{\theta}$, $\dot{s}$, $R$, $L$, $g$, $\hat{t}$ and $\hat{r}$):
+In Part A, the string is always taut during the particle's motion. Find, in terms of the quantities defined earlier (namely $s$, $\theta$, $\dot{\theta}$, $\dot{s}$, $R$, $L$, $g$, $\hat{t}$, and $\hat{r}$):
 
-**(a)** The relation between $\dot{s}$ and $\dot{\theta}$. [0.5 points]
+**(a)** The relationship between $\dot{s}$ and $\dot{\theta}$. [0.5 points]
 
 **(b)** The velocity $v_Q$ of the moving point $Q$ relative to $O$. [0.5 points]
 
-**(c)** The velocity $v'$ of the particle when it is located at $P$, relative to the moving point $Q$. [0.7 points]
+**(c)** The velocity $v'$ of the particle when it is in $P$, relative to the moving point $Q$. [0.7 points]
 
-**(d)** The velocity $v$ of the particle when it is located at $P$, relative to the point $O$. [0.7 points]
+**(d)** The speed $v$ of the particle when it is in $P$, relative to point $O$. [0.7 points]
 
-**(e)** The component along $\hat{t}$ of the *acceleration* of the particle when it is located at $P$, relative to the point $O$. [0.7 points]
+**(e)** The component along $\hat{t}$ of the *acceleration* of the particle when it is at $P$, relative to point $O$. [0.7 points]
 
-**(f)** The gravitational potential energy $U$ of the particle when it is located at $P$. [0.5 points]
+**(f)** The gravitational potential energy $U$ of the particle when it is in $P$. [0.5 points]
 
-**(g)** The magnitude $v_m$ of the velocity of the particle at the lowest point of its trajectory. [0.7 points]
+**(g)** The magnitude $v_m$ of the particle's velocity at the lowest point of its trajectory. [0.7 points]
 
 ### Part B
 
-In part B, the ratio between $L$ and $R$ is:
+In Part B, the ratio of $L$ to $R$ is:
 
 $$\frac{L}{R} = \frac{9\pi}{8} + \frac{2}{3}\cot\frac{\pi}{16} = 3{,}534 + 3{,}352 = 6{,}886$$
 
-**(h)** What is the magnitude $v_s$ of the velocity of the particle at the position for which the segment of string between $Q$ and $P$ is still straight but $s$ has its minimum value? (Express it in terms of $g$ and $R$) [2.4 points]
+**(h)** What is the magnitude $v_s$ of the particle's velocity at the position where the segment of string between $Q$ and $P$ is still straight but $s$ has its minimum value? (Express it in terms of $g$ and $R$) [2.4 points]
 
-**(i)** What is the magnitude $v_H$ of the velocity of the particle at the highest point $H$ it reaches after oscillating to the other side of the rod relative to the starting point? (Express it in terms of $g$ and $R$) [1.9 points]
+**(i)** What is the magnitude $v_H$ of the particle's velocity at the highest point $H$ it reaches after oscillating to the other side of the rod relative to the starting point? (Express it in terms of $g$ and $R$) [1.9 points]
 
 ### Part C
 
-In part C, the pendulum of mass $m$, instead of being suspended from $A$, is connected via a string passing over the rod to another body of mass $M > m$, as shown in Figure 1b. This second body may also be treated as a point mass.
+In Part C, the pendulum of mass $m$, instead of being suspended in $A$, is connected, by a thread passing over the rod, to another body of mass $M > m$, as shown in Figure 1b. This second body can also be treated as a particle.
 
-Initially, the pendulum is held at the same height as $A$ such that when the mass $M$ hangs below the level of $O$, the string is taut with a horizontal segment of length $L$. Then, the pendulum is released from rest and the mass begins to fall. Assume that the pendulum remains in a vertical plane and may freely swing past the falling mass without obstruction.
+Initially, the pendulum is held at the same level as $A$ so that, when the weight of mass $M$ hangs below the level of $O$, the string is taut with a horizontal section of length $L$. Then the pendulum is released from rest, and the weight begins to fall. Suppose that the pendulum remains in a vertical plane and can oscillate freely beyond the descending weight without obstruction.
 
-The dynamic friction between the string and the surface of the cylindrical rod is negligible. However, it is assumed that static friction is sufficiently large so that the mass remains at rest if, after falling, its velocity becomes zero.
+The dynamic friction between the thread and the surface of the cylindrical rod is negligible. However, it is assumed that the static friction is large enough for the weight to remain at rest if, after the fall, its velocity becomes zero.
 
-**(j)** Assume that the mass actually comes to rest after descending a distance $D$ and that $(L - D) \gg R$. If under these conditions the pendulum can rotate by an angle $\theta = 2\pi$ around the rod while both segments of the string not in contact with the rod remain straight, it is found that the ratio $\alpha = D/L$ cannot be less than a critical value $\alpha_c$. Neglecting terms of order $R/L$ or higher, provide an estimate of $\alpha_c$ in terms of $M/m$. [3,4 points]
+**(j)** Assume that the weight actually comes to rest after descending a distance $D$ and that $(L - D) \gg R$. If, in that case, the pendulum can rotate through $\theta = 2\pi$ about the rod while both sections of the string that do not touch the rod remain straight, it is found that the ratio $\alpha = D/L$ cannot be less than a critical value $\alpha_c$. Neglecting terms of order $R/L$ or higher, give an estimate of $\alpha_c$ in terms of $M/m$. [3.4 points]
 
 <!--fig:start-->
-**p.1** — Figure 1a: pendulum with mass around the cylinder
+**p.1** — Figure 1a: pendulum with a weight around the cylinder
 ![[_attachments/IPhO03 ITA TH1/IPhO03 ITA TH1_p1_f1.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.2** — Figure 1b: wire wrapped around the rod
+**p.2** — Figure 1b: wire wound around the rod
 ![[_attachments/IPhO03 ITA TH1/IPhO03 ITA TH1_p2_f2.png]]
 <!--fig:end-->
+
+**Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]], [[Oscillations & Waves]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Conservation Laws (metodo)|Conservation Laws]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Rod (object)|Rod]], [[Pendulum (object)|Pendulum]], [[Rope-String (object)|Rope/String]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1k0L_LJ19tLC57TSjyEaPWOEAJx-ClPso/view)

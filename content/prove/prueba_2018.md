@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 2018 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 2018 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -63,40 +63,23 @@ Nota: Asuma g= 10 m $s-2$ y 1 atm= 101325 Pa
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 1
-Venti forti!!!
+Problema 1 Venti Forti!!!
 
-Un rifugio contro i tornadi consiste
-una stanza sotterranea con una
-Porta di ferro orizzontale, come
-mostrato schematicamente nella figura.
-La stanza dispone inoltre di un
-sistema di presurizzazione che mantiene
-la pressione interna Pi = 1 atm è costante.
-L'area della porta è di 1 m2 e la sua
-spessore di 10 cm.
+Un rifugio contro i tornado consiste in una stanza sotterranea con una porta di ferro orizzontale, come mostrato schematicamente nella figura. La stanza dispone inoltre di un sistema di pressurizzazione che mantiene costante la pressione interna Pi = 1 atm. L'area della porta è di 1 m² e lo spessore è di 10 cm.
 
-Durante il passaggio di un tornado, i venti orizzontali a livello terrestre fanno un
-movimento circolare antiorario, la cui magnitudine dipende dalla distanza al centro del
-tornado secondo la seguente equazione
-v(r) = v0 $-γr$
+Durante il passaggio di un tornado, i venti orizzontali a livello del suolo compiono un movimento circolare antiorario, la cui intensità dipende dalla distanza dal centro del tornado secondo la seguente equazione v(r) = v0 $-γr$
 
-Un cacciatore di tornado, situato a 260 m dal centro del tornado in
-La velocità del vento a livello terrestre è di 100 km/h.
-quando questo scienziato intrepidissimo si muove a 310 m dal centro,
-trova che l'aria è quieta.
+Un cacciatore di tornado, situato a una distanza di 260 m dal centro del tornado in questione, misura che la velocità orizzontale del vento a livello del suolo è di 100 km/h; quando questo intrepido scienziato si sposta a una distanza di 310 m dal centro, constata che l'aria è immobile.
 
-a) Determina i valori di v0 e deγ.
+a) Determina i valori di v0 e di γ.
 
-b) Determina la velocità del vento orizzontale a livello di terra alla porta del
-Il rifugio, sapendo che si trova a 185 m da
-centro del tornado.
+b) Determina la velocità orizzontale del vento a livello del suolo presso la porta del
+rifugio, sapendo che esso si trova a una distanza di 185 m dal centro del tornado.
 
-(c) Quanto deve pesare la porta, come minimo, per non essere aperta dal
-Tornado? Suppone che all'interno e all'esterno del rifugio la densità
-dell'aria è di 1.225 kg m-3.
+c) Quanto deve pesare, al minimo, la porta affinché non venga aperta dal
+Tornado? Si assuma che, all'interno del rifugio e all'esterno di esso, la densità dell'aria sia 1,225 kg m-3.
 
-Nota: Assunzione g= 10 m $s-2$ e 1 atm= 101325 Pa
+Nota: Si assuma g= 10 m $s-2$ e 1 atm= 101325 Pa
 
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -106,40 +89,23 @@ Nota: Assunzione g= 10 m $s-2$ e 1 atm= 101325 Pa
 
 <div class="qlang-split" data-lang="en"></div>
 
-The problem is 1
-Strong winds!!!
+Problem 1 Strong Winds!!!
 
-A storm shelter consists of
-An underground room with a
-horizontal iron door, as
-It's shown schematically in the figure.
-The room also has a
-pressure system that maintains
-The internal pressure Pi = 1 atm is constant.
-The area of the gate is 1 m2 and its
-thickness of 10 cm.
+A tornado shelter consists of an underground room with a horizontal iron door, as schematically shown in the figure. The room also has a pressurization system that keeps the internal pressure constant at Pi = 1 atm. The door has an area of 1 m² and a thickness of 10 cm.
 
-During the passage of a tornado, the horizontal winds at ground level make a
-The time-lapse of the circular movement depends on the distance to the centre of the
-tornado according to the following equation
-v(r) = v0 $-γr$
+During the passage of a tornado, horizontal winds at ground level move in a counterclockwise circular motion, the magnitude of which depends on the distance from the tornado's center according to the following equation: v(r) = v0 $-γr$
 
-A tornado hunter, located at a distance of 260 m from the center of the tornado in
-Question, it measures that the horizontal wind speed at ground level is 100 km/h;
-When this intrepid scientist moves 310 m from the centre,
-He finds the air is still.
+A tornado hunter, located 260 m from the center of the tornado in question, measures the horizontal wind speed at ground level to be 100 km/h; when this intrepid scientist moves to a distance of 310 m from the center, they find that the air is still.
 
-(a) Determine the values of v0 and deγ.
+a) Determine the values of v0 and γ.
 
-(b) Determine the horizontal wind speed at ground level at the gate of the
-The refuge is located at a distance of 185 m from the
-center of the tornado.
+b) Determine the horizontal wind speed at ground level at the door of the
+Shelter, knowing that it is 185 m from the center of the tornado.
 
-(c) How much must the door weigh at least so that it is not opened by the door
-What, a tornado? Assumes that within the shelter and outside it density
-The air is 1.225 kg m-3.
+c) What must be the minimum weight of the door for it not to be opened by the
+Tornado? Assume that inside the shelter and outside it, the air density is 1.225 kg m-3.
 
-Note: Assuming g = 10 m $s-2$ and 1 atm = 101325 Pa
+Note: Assume g = 10 m $s-2$ and 1 atm = 101325 Pa
 
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -149,7 +115,7 @@ Note: Assuming g = 10 m $s-2$ and 1 atm = 101325 Pa
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 2018 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,object/cart,object/spring,object/capacitor"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 2018 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,object/cart,object/spring,object/capacitor,topic/oscillations-e-waves,topic/electrostatics,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -261,102 +227,51 @@ atmosférico.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 2
-Campo elettrico atmosferico.
+Problema 2: Campo elettrico atmosferico.
 
-Durante un giorno di buon tempo, nell'atmosfera si crea un campo elettrico che è
-diretto verso la Terra. Questo campo elettrico, insieme ad altri fenomeni elettrici
-presente nell'atmosfera, come raggi, fulmini, ecc., fa parte del circuito
-elettrico che circonda il pianeta Terra.
+Durante una giornata di bel tempo, nell'atmosfera si instaura un campo elettrico diretto verso la Terra. Questo campo elettrico, insieme ad altri fenomeni elettrici presenti nell'atmosfera, come fulmini, saette, ecc., fa parte del circuito elettrico che circonda il pianeta Terra.
 
-Mentre per determinare la magnitudine del campo elettrico atmosferico, si
-La tecnologia di questo tipo è stata inventata con un dispositivo chiamato "field mill".
-un altro dispositivo per misurarlo.
-6 - OAF 2018
-Nozioni di campo elettrico e cariche indotte.
-In un materiale conduttore, situato in una regione in cui esiste un campo elettrico, si
-ripartizione delle loro cariche elettriche in modo tale che sulla loro superficie
-elettrici indotte.
-Il segno e la magnitudo di tali cariche elettriche indotte dipenderanno dal campo
-elettrico con cui il conducente sta interagendo. Le linee di campo nascono in
-Le cariche positive e le cariche negative finiscono in modo simile.
-Da cariche positive a cariche negative. La portata indotta su
-un conducente e il flusso di campo elettrico che arriva al conducente, sono direttamente
-proporzionali (la permitività o costante dielettrica del vuoto y0 è la costante di
-Proporzionalità). Il flusso di un campo elettrico uniforme di magnitudo E attraverso un
-area A (perpendicolare al vettore campo E), è data da: dove è il modulo
-di campo E. Se il flusso arriva al conducente induce carichi negativi; cioè, se il
-campo di riferimento verso il conducente le cariche indotte sono negative.
+Sebbene, per determinare l'intensità del campo elettrico atmosferico, di solito si utilizzi un dispositivo chiamato "mulino del campo", in questa occasione studieremo un altro dispositivo per misurarlo. 6 - OAF 2018 Nozioni di campo elettrico e cariche indotte. In un materiale conduttore, collocato in una regione in cui esiste un campo elettrico, le sue cariche elettriche si ridistribuiscono in modo tale che sulla sua superficie "appaiono cariche elettriche indotte". Il segno e l'intensità di tali cariche elettriche indotte dipenderanno dal campo elettrico con cui il conduttore interagisce. Le linee di campo nascono da cariche positive e terminano su cariche negative; analogamente, il verso del campo va dalle cariche positive verso quelle negative. L'intensità della carica indotta su un conduttore e il flusso del campo elettrico che "raggiunge" il conduttore sono direttamente proporzionali (la permittività o costante dielettrica del vuoto y0 è la costante di proporzionalità). Il flusso di un campo elettrico uniforme di intensità E attraverso un'area A (perpendicolare al vettore campo E) è dato da: dove è il modulo del campo E. Se il flusso "raggiunge" il conduttore, questo indurrà cariche negative; vale a dire che, se il campo è diretto verso il conduttore, le cariche indotte sono negative.
 
-Misuratore di campo.
-Considerate un carrello di massa M, che consiste in una piastra metallica rettangolare di
-i lati a e b con ruote isolanti. La piastra metallica è sollata con l'estremità di un
-Sotto il filo, di costante k, perfettamente conduttore. L'altra estremità della primavera
-si attacca a un gancio, anche conduttore, che è sostenuto su un bastone di materiale
-isolato.
+Misuratore di campo. Si consideri un carrello di massa M, costituito da una piastra metallica rettangolare di lati a e b, dotata di ruote isolanti. Alla piastra metallica viene saldato l'estremo di una molla di filo, avente costante elastica k, perfettamente conduttiva. L'altro estremo della molla è collegato a un gancio, anch'esso conduttivo, che è sostenuto da una sbarra di materiale isolante.
 
-Il sistema è all'interno di una scatola metallica perfettamente conduttrice da cui può
-Entrare e uscire da un lato. Attraverso la presa di guida e il gancio, il carrello
-è collegato a un condensatore C, come mostrato in Figura 1. La
-la cassa e uno dei terminali del condensatore sono collegati a terra.
+Il sistema si trova all'interno di una scatola metallica perfettamente conduttiva, dalla quale può “entrare e uscire” attraverso una faccia laterale. Mediante la molla conduttiva e il gancio, il carrello è collegato a un condensatore di capacità C, come mostrato nella Figura 1. La scatola e uno dei morsetti del condensatore sono collegati a terra.
 
 Figura 1
 
-Dati e dimensioni.
-a = 0,20 m
-b = 0,30 m
-M = 0,20 kg
+Dati e dimensioni. a = 0,20 m b = 0,30 m M = 0,20 kg
 
-k = 7,9 kg s-2
-C= 40
+k = 7,9 kg s-2 C= 40
 
-pF= 40 10-12F
- 0 = 8,85 10-12 C2 $N-1\cdot m-2$.
-OAF 2018 - 7
-Nella posizione di equilibrio il carrello ha la sua estremità sinistra appena sotto il bordo
-aperto dalla scatola.
+pF= 40 10-12F 0 = 8,85 10-12 C2 $N-1\cdot m-2$. OAF 2018 - 7 Nella posizione di equilibrio, l'estremità sinistra del carrello si trova appena sotto il bordo aperto della scatola.
 
-a) Sviluppa un diagramma di corpo isolato per il carrello e scrivi l'equazione di
-movimento di esso.
+a) Tracciate un diagramma del corpo libero per il carrello e scrivete l'equazione di
+movimento dello stesso.
 
-Supponiamo che si allontani dal carrello dalla sua posizione di equilibrio fino all'estremità
-La sinistra della stessa è nella posizione x0 e nel tempo t=0 viene rilasciata, quindi
-comincia a oscillare. Sapendo che la funzione di movimento di un punto di estremità
-Sinistra del carrello è dato da: xt = A cos t + B senza t e che la velocità è data
-per vt= - A senza t+ B cos t.
+Si supponga di allontanare il carrello dalla sua posizione di equilibrio finché l'estremità sinistra di esso si trova nella posizione x0 e, al tempo t=0, di lasciarlo andare, cosicché esso inizia a oscillare. Sapendo che la funzione del moto di un punto dell'estremità sinistra del carrello è data da: xt = A cos t + B sen t e che la velocità è data da vt= - A sen t+ B cos t.
 
 b) Determina i valori di A e di B.
 
-Ricordando che l'accelerazione è data da at= - xt.
+Ricordando che l'accelerazione è data da at = - xt.
 
-c) di un'espressione di in funzione della massa del carrello e della costante k
-della primavera.
+c) Da un'espressione in funzione della massa del carrello e della costante k
+della competenza.
 
-d) Determina il segno della carica elettrica indotta sulla superficie del
-- Cagnolino.
+d) Determinare il segno della carica elettrica indotta sulla superficie del
+carrello.
 
-e) Calcolare la grandezza del carico elettrico indotto sulla superficie del
-Carro in funzione della lunghezza esposta al campo atmosferico E. Per
-Questo, supponiamo che l'estremità sinistra del carrello sia a una distanza xt
-dal bordo della scatola. Fa i calcoli numerici considerando xt=15cm
-e un campo elettrico atmosferico di buon tempo, cioè Vm-1 e
-diretto verso la terra.
+e) Calcoli la magnitudo della carica elettrica indotta sulla superficie del
+carrello in funzione della lunghezza esposta al campo atmosferico E. A tal fine, si consideri che l'estremità sinistra del carrello si trova a una distanza xt dal bordo della scatola. Esegua i calcoli numerici considerando xt=15 cm e un campo elettrico atmosferico "in condizioni di tempo buono"; vale a dire: V m⁻¹ e diretto verso terra.
 
-f) Determina il segno e la grandezza della carica presente sulla targa superiore
-di condensatore C, quando il carrello è posizionato nella posizione dell'itomo
-precedente.
+f) Determinare il segno e il modulo della carica presente sulla piastra superiore del condensatore C, quando il carrello si trova nella posizione dell'elemento precedente.
 
-g) Calcolare la differenza di potenziale elettrico Vc tra le schede di
-condensatore C, quando il carrello è nella posizione dell'oggetto c).
+g) Calcoli la differenza di potenziale elettrico Vc tra le placche del condensatore C, quando il carrello si trova nella posizione dell'elemento c).
 
-h) Ottieni un'espressione per la tensione sul condensatore in funzione del
-tempo.
+h) Ottenga un'espressione per la tensione ai capi del condensatore in funzione del tempo.
 
-Se in una determinata situazione si rileva che la tensione nel condensatore è cambiata di segno (se
-invertì) e che l'ampiezza del valore massimo è aumentata fino a 100 V.
+Se in una data situazione si rileva che la tensione sul condensatore ha cambiato segno (è stata invertita) e che l'entità del valore massimo è aumentata fino a 100 V.
 
-i) Determina il modulo, la direzione e il senso del campo elettrico
-atmosferica.
+i) Determina il modulo, la direzione e il verso del campo elettrico atmosferico.
 
 **Topic:** [[Oscillations & Waves]], [[Electrostatics]], [[Circuits]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Gauss's Law (metodo)|Gauss's Law]], [[Electric Potential Method (metodo)|Electric Potential Method]]
@@ -366,102 +281,51 @@ atmosferica.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 2
-Atmospheric electric field.
+Problem 2: Atmospheric Electric Field.
 
-On a good day, an electric field is set in the atmosphere that is
-directed toward the Earth. This electric field, along with other electrical phenomena
-present in the atmosphere, such as lightning, lightning, etc., forms part of the circuit
-The electrical system that surrounds planet Earth.
+On a day with good weather, an electric field directed toward the Earth is established in the atmosphere. This electric field, together with other electrical phenomena present in the atmosphere, such as lightning bolts, flashes of lightning, etc., is part of the electrical circuit that surrounds the planet Earth.
 
-While the magnitude of the atmospheric electric field is usually determined by
-It uses a device called a field mill, and we'll study this here.
-another device to measure it.
-6 - OAF 2018
-Electric field notions and induced charges.
-In a conductive material, located in a region where an electric field exists, the
-redistribute their electrical charges so that charges appear on their surface
-induced electrical energy.
-The sign and magnitude of these induced electrical charges will depend on the field
-electrical device with which the driver is interacting. Field lines are born in
-positive charges and end up in negative charges, equally the direction of the field is
-From the positive to the negative. The magnitude of the induced load on the
-a conductor and the flow of electric field that reaches the conductor are directly
-Proportional (the permittivity or dielectric constant of the vacuum y0 is the constant of
-proportionality). The flux of a uniform electric field of magnitude E through a
-area A (perpendicular to vector field E), is given by: where is the module
-of field E. If the flow to the driver will induce negative loads; that is, if the
-The induced charges are negative.
+Although a device called a "field mill" is usually used to determine the magnitude of the atmospheric electric field, on this occasion we will study another device for measuring it. 6 - OAF 2018 Basic Concepts of the Electric Field and Induced Charges. In a conductive material located in a region where an electric field exists, its electric charges redistribute in such a way that "induced electric charges appear" on its surface. The sign and magnitude of these induced electric charges will depend on the electric field with which the conductor is interacting. Field lines originate at positive charges and end at negative charges; likewise, the direction of the field is from positive charges toward negative charges. The magnitude of the charge induced on a conductor and the electric field flux that "reaches" the conductor are directly proportional (the permittivity or dielectric constant of vacuum, y0, is the constant of proportionality). The flux of a uniform electric field of magnitude E through an area A (perpendicular to the field vector E) is given by: where is the magnitude of the field E. If the flux "reaches" the conductor, it will induce negative charges; that is, if the field points toward the conductor, the induced charges are negative.
 
-Field gauge.
-Consider an M-mass cart, which consists of a rectangular metal plate of
-sides a and b with insulating wheels. The metal sheet is soldered to the end of a
-Wire spring, constant k, perfectly conductive. The other end of the spring
-It is attached to a hook, also conductor, which is supported on a material rod
-I'm isolating myself.
+Field meter. Consider a cart of mass M, which consists of a rectangular metal plate with sides a and b and insulating wheels. The end of a wire spring with constant k, which is a perfect conductor, is welded to the metal plate. The other end of the spring is attached to a hook, also conductive, which is supported on a rod made of insulating material.
 
-The system is inside a perfectly conductive metal box from which you can
-"Enter and exit" by a side face. By means of the driver spring and hook, the cart
-is connected to a C-capacity capacitor as shown in Figure 1. La
-The box and one of the capacitor terminals are grounded.
+The system is inside a perfectly conductive metal box, from which it can "enter and exit" through a side face. By means of the conductive spring and the hook, the cart is connected to a capacitor of capacitance C, as shown in Figure 1. The box and one of the terminals of the capacitor are grounded.
 
 Figure 1
 
-Data and dimensions.
-a = 0,20 m
-b = 0,30 m
-M = 0,20 kg
+Data and dimensions. a = 0.20 m b = 0.30 m M = 0.20 kg
 
-k = 7,9 kg s-2
-C= 40
+k = 7.9 kg s-2 C= 40
 
-pF= 40 10-12F
- 0 = 8,85 10-12 C2 $N-1\cdot m-2$.
-OAF 2018 - 7
-In the equilibrium position the cart has its left end just below the edge
-open from the box.
+pF = 40 10-12 F 0 = 8.85 10-12 C2 $N-1\cdot m-2$. OAF 2018 - 7 In the equilibrium position, the cart's left end is just below the open edge of the box.
 
-(a) Draw an isolated body diagram for the cart and write the equation of
+a) Draw a free-body diagram for the cart and write the equation of
 movement of the same.
 
-Suppose you move away from the cart from its equilibrium position until the end of the
-So the left side of it is in the x0 position and in time t=0 you let it go, so
-It starts to oscillate. Knowing that the motion function of an extreme point
-left of the cart is given by: xt = A cos t + B without t and that the speed is given
-by vt = - A without t + B cos t.
+Suppose the cart is displaced from its equilibrium position until the left end of the cart is at position x0, and at time t=0 it is released, so it begins to oscillate. Given that the motion function for a point at the left end of the cart is given by: xt = A cos t + B sin t, and that the velocity is given by vt = -A sin t + B cos t.
 
-(b) Determine the values of A and B.
+b) Determine the values of A and B.
 
-Remembering that the acceleration is given by at= - xt.
+Recalling that the acceleration is given by at = -xt.
 
-(c) Of an expression of the mass of the cart and of the constant k
+c) An expression in terms of the mass of the cart and the constant k
 of the spring.
 
-(d) Determine the sign of the induced electrical charge on the surface of the
-- The cart.
+d) Determine the sign of the induced electric charge on the surface of the
+Cart.
 
-(e) Calculate the magnitude of the electrical charge induced on the surface of the
-cart based on the length of exposure to atmospheric field E. Stop
-This, consider that the left end of the cart is at a distance xt
-from the edge of the box. Do the numerical calculations considering xt=15cm
-and an atmospheric electric field  of good weather; that is: Vm-1 and
-directed toward the earth.
+e) Calculate the magnitude of the induced electric charge on the surface of the
+Cart as a function of the length exposed to the atmospheric field E. For this, assume that the left end of the cart is at a distance xt from the edge of the box. Perform the numerical calculations assuming xt = 15 cm and an "fair-weather" atmospheric electric field; that is: V m⁻¹ and directed toward the earth.
 
-(f) Determine the sign and magnitude of the load present on the upper plate
-of capacitor C, when the cart is in the item position
-previously.
+f) Determine the sign and magnitude of the charge present on the upper plate of capacitor C when the cart is located in the position of the previous item.
 
-(g) Calculate the difference in electric potential Vc between the plates of the
-Condenser C, when the cart is in the position of item c).
+g) Calculate the electric potential difference Vc between the plates of capacitor C when the cart is in the position described in item c).
 
-(h) Get an expression for the voltage on the capacitor based on the
-time.
+h) Obtain an expression for the voltage across the capacitor as a function of time.
 
-If in a given situation the voltage in the capacitor is detected to have changed sign (s)
-The maximum value was increased to 100 V.
+If, in a given situation, it is detected that the voltage across the capacitor has changed sign (has been inverted) and that the magnitude of the maximum value has increased to 100 V.
 
-(i) Determine the module, direction and direction of the electric field
-atmospheric.
+i) Determine the magnitude, direction, and sense of the atmospheric electric field.
 
 **Topic:** [[Oscillations & Waves]], [[Electrostatics]], [[Circuits]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Gauss's Law (metodo)|Gauss's Law]], [[Electric Potential Method (metodo)|Electric Potential Method]]
@@ -471,7 +335,7 @@ atmospheric.
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 2018 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,object/black-hole,object/star,object/atom,object/electron"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 2018 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,object/black-hole,object/star,object/atom,object/electron,topic/gravitation,topic/special-relativity,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -665,184 +529,81 @@ introducirse en el tubo de aluminio para que flote
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 3
-Aggiorni neri e nani bianchi
+Problema 3: Buchi neri e nane bianche
 
-Parte A.
-Forni neri
-I buchi neri, una delle previsioni più affascinanti della storia
-La teoria della relatività generale di Einstein, sono oggetti
-estremamente densi, tanto che se qualcosa cade nel buco: non più
-Non può scappare, nemmeno la luce!!!
-Sono caratterizzati da un orizzonte di eventi (il "borda" del
-8 - OAF 2018
-Il sistema di sicurezza è stato creato per la sicurezza dei veicoli. Al di fuori dell'orizzonte
-In questo caso, il campo gravitazionale è simile a quello prodotto da un oggetto materiale ordinario.
+PARTE A. Buchi neri I buchi neri, una delle previsioni più affascinanti della teoria della relatività generale di Einstein, sono oggetti estremamente densi, tanto che, se qualcosa cade nel buco nero, non può più uscire, nemmeno la luce!!! Sono caratterizzati da un orizzonte degli eventi (il "bordo" del buco nero - OAF 2018) che delimita la regione da cui non si può uscire. All'esterno dell'orizzonte degli eventi, il campo gravitazionale è simile a quello prodotto da un oggetto materiale ordinario.
 
-L'obiettivo, in questa parte del problema, è quello di trovare il rapporto tra massa e massa.
-radio di un buco nero. Per farlo, combineremo idee di fisica newtonica e
-La relazione è stata rivista nel corso di un'intervista di
-Questa forma è identica a quella prevista dalla teoria della relatività generale.
+L'obiettivo di questa parte del problema è trovare la relazione tra la massa e il raggio di un buco nero. Per raggiungerlo, combineremo idee della fisica newtoniana e della relatività e, sebbene i risultati saranno stimati, la relazione che otterremo in questo modo è identica a quella prevista dalla teoria della relatività generale.
 
 I concetti rilevanti da tenere in considerazione sono:
 
-• velocità di fuga: è la velocità minima con cui si deve lanciare
-una particella dalla superficie di un oggetto, per allontanarsi infinitamente dalla superficie di un oggetto.
-corpo (cioè la distanza r dal centro dell'oggetto diventa infinita: $r\to\infty$).
+• Velocità di fuga: è la velocità minima con cui si deve lanciare una particella dalla superficie di un oggetto affinché si allontani all'infinito dal corpo (ossia la distanza r dal centro dell'oggetto diventa infinita: $r\to\infty$).
 
-• Dipendente della teoria della relatività: niente può muoversi più velocemente di
-la luce.
+• Postulato della teoria della relatività: nulla può muoversi più velocemente della luce.
 
-A1. Calcola la velocità di scarico vesc da un oggetto sferico di massa M e
-radio R.
+A1. Calcoli la velocità di fuga vesc da un oggetto sferico di massa M e raggio R.
 
-Ora, cerchiamo il rapporto che M e R devono avere per questo oggetto per rappresentare
-un buco nero, cioè, in modo che nessuna particella, nemmeno la luce, possa sfuggire
-dal suo orizzonte di eventi. Per questo è opportuno pensare alla luce come
-composto da particelle che si muovono a velocità c.
+Ora cercheremo la relazione che M e R devono avere affinché questo oggetto rappresenti un buco nero, cioè affinché nessuna particella, nemmeno la luce, possa sfuggire dal suo orizzonte degli eventi. A tal fine, può essere utile pensare alla luce come composta da particelle che si muovono alla velocità c.
 
-A2. Supponiamo che possiamo usare l'espressione di vesc (trovata nell'articolo
-Per i sistemi relativistici, si trova il minor quota superiore
-per il raggio R dell'orizzonte di eventi di un buco nero di massa M.
+A2. Supponendo di poter utilizzare l'espressione di vesc (trovata nell'item precedente) per i sistemi relativistici, determini la più piccola soglia superiore per il raggio R dell'orizzonte degli eventi di un buco nero di massa M.
 
-Nota:
-- I sistemi relativistici sono quelli che coinvolgono velocità vicine alla velocità di un'onda di velocità.
-di luce e/o campi gravitazionali molto intensi.
-- Un quota superiore per un quantitativo f è un valore fsup superiore o uguale a f.
+Nota: - I sistemi relativistici sono quelli che coinvolgono velocità prossime a quella della luce e/o campi gravitazionali molto intensi. - Un limite superiore per una grandezza f è un valore fsup che è maggiore o uguale a f.
 
-Parte B.
-Nanni bianchi
-Le stelle sono mantenute in equilibrio idrostatico a causa dell'equilibrio tra l'attrazione
-gravità (in) e la pressione termica derivante dai processi nucleari
-(avanti).
+PARTE B. Nane bianche Le stelle rimangono in equilibrio idrostatico grazie al bilancio tra l'attrazione gravitazionale (verso l'interno) e la pressione termica che deriva dai processi nucleari (verso l'esterno).
 
-Quando il combustibile nucleare si esaurisce, la gravità domina e la stella
-comincia a crollare. Tuttavia, se la massa della stella è inferiore a un certo valore
-Il critico, chiamato Masa di Chandrasekhar, esiste un altro processo puramente quantistico, che
-è in grado di fermare il collasso gravitazionale. Questo processo si basa sul principio di
-Pauli, che dice che non possono esserci due elettroni nello stesso stato
-Quantistico in una determinata regione.
-Quando la stella si contrae, gli elettroni sono costretti ad occupare stati maggiori
-La pressione di degenerazione che oscilla in questo
-contrazione se la massa della stella è inferiore alla massa di Chandrasekhar; questo
-Il sistema in equilibrio è conosciuto come la nanna bianca.
-Se la massa della stella è maggiore della massa di Chandrasekhar, la pressione di
-la degenerazione è insufficiente per fermare il collasso e lo stato finale, molto più denso,
-Potrebbe essere una stella di neutroni o un buco nero.
-OAF 2018 - 9
-L'obiettivo di questa parte del problema è stimare l'energia cinetica degli atomi
-che compongono il nano bianco.
+Quando il combustibile nucleare si esaurisce, la forza di gravità prevale e la stella inizia a collassare. Tuttavia, se la massa della stella è inferiore a un certo valore critico, chiamato massa di Chandrasekhar, esiste un altro processo, puramente quantistico, in grado di fermare il collasso gravitazionale. Tale processo si basa sul principio di esclusione di Pauli, secondo cui non possono esserci due elettroni nello stesso stato quantico in una data regione. Quando la stella si contrae, gli elettroni sono costretti a occupare stati di energia maggiore, generando una pressione (pressione di degenerazione) che bilancia questa contrazione se la massa della stella è inferiore alla massa di Chandrasekhar; questo sistema in equilibrio è noto come nana bianca. Se la massa della stella è superiore alla massa di Chandrasekhar, la pressione di degenerazione non basta a fermare il collasso e lo stato finale, molto più denso, può essere una stella di neutroni o un buco nero. OAF 2018 - 9 L'obiettivo di questa parte del problema è stimare l'energia cinetica degli atomi che compongono la nana bianca.
 
-Per semplificare le espressioni, si possono disprezzare i numeri come 2,3,5, $\pi$, ecc. che
-sono riportate nella risoluzione dei seguenti punti. Non disprezzare i valori delle
-le costanti fisiche presentate nella scheda delle risposte.
+Per semplificare le espressioni, è possibile trascurare i numeri come 2,3,5, $\pi$, ecc., che compaiono nella risoluzione dei seguenti item. NON trascurare i valori delle costanti fisiche indicate nel foglio delle risposte.
 
-Considera che una stella è una sfera di atomi di idrogeno (consistenti in un
-di massa M e di radiazione R.
+Si consideri una stella come una sfera di atomi di idrogeno (composti da un elettrone e un protone), a densità uniforme, di massa M e raggio R.
 
-B1. Scrivi il numero di atomi per unità di volume, n, in termini di
-la massa totale della stella M, il raggio della stella R e la massa del protone mp.
+B1. Scriva il numero di atomi per unità di volume, n, in termini della massa totale della stella M, del raggio della stella R e della massa del protone mp.
 
-Nota:
-- Si noti che la massa dei me elettroni è molto inferiore alla massa
-di protoni $(me\ll mp$).
+Nota: - Si tenga presente che la massa me degli elettroni è molto inferiore alla massa mp dei protoni $(me\ll mp$).
 
-B2. Trova il rapporto tra il numero di atomi per unità di volume, n, e
-il numero di elettroni per unità di volume, ne.
+B2. Trovi la relazione tra il numero di atomi per unità di volume, n, e il numero di elettroni per unità di volume, ne.
 
-Supponendo che l'energia cinetica media degli atomi in una stella sia Eat,
+Supponendo che l'energia cinetica media degli atomi nella stella sia Eat,
 
-B3. Scrivi l'energia cinetica EK del insieme di tutti gli atomi della
-stella, in termini di n, Eat e R.
+B3. Scriva l'energia cinetica EK dell'insieme di tutti gli atomi della stella, in termini di n, Eat e R.
 
-Per gli elettroni ultra relativisti (a velocità vicine a c) l'energia media di
-Gli atomi possono essere avvicinati come segue
+Per gli elettroni ultrarilativistici (con velocità prossime a c), l'energia media degli atomi può essere approssimata nel modo seguente
 
 $Eat\approx pec$ (1)
 
-dove pe è la media dell'impulso lineare degli elettroni.
+dove pe è l'impulso lineare medio degli elettroni.
 
-Supponiamo che ci sia un elettrone in ogni volume cubo di lato λ dove
+Si supponga che ci sia un elettrone in ogni volume cubico di lato λ, dove
 
-λ=
-ħ
-pe (2)
+λ= ħ pe (2)
 
-B4. Scrivi l'impulso lineare pe in termini di numero di elettroni per unità
-di volume, ne e ħ.
+B4. Scrivere l'impulso lineare pe in termini del numero di elettroni per unità di volume, ne, e di ħ.
 
-B5. A partire da quello che si trova nei precedenti articoli, e utilizzando l'equazione (1)
-Scrivi l'energia cinetica EK in termini di ħ, mp, R e M. Esprimete la vostra opinione
-Forma EK=
-β
-R e identifica il valore di β indipendente da R.
+B5. Partendo da quanto trovato negli item precedenti e utilizzando l'equazione (1), scriva l'energia cinetica EK in termini di ħ, mp, R e M. Esprimala nella forma EK= β R e individui il valore di β, indipendente da R.
 
-Prova sperimentale - Livello 1
+Prova Sperimentale - 1st Level
 
-Flatabilità di un corpo vuoto
+Galleggiabilità di un corpo cavo
 
-Introduzione
-Quando un corpo viene immerso nel seno di un liquido, se la densità media è
-inferiore a quella del liquido, fluttuerà. Ogni corpo che galleggia è soggetto a due forze
-Verticali e opposti: uno è il peso del corpo P̅ che è diretto verso il basso e l'altro è
-la spinta E̅ (peso del liquido sfogliato) rivolta verso l'alto.
-10 - OAF 2018
-Se si tratta di un corpo rigido, il peso agisce nel centro di massa (CM) e il
-centro di massa del volume del liquido sfrattato, noto come centro di spinta
-(CE). P̅ e E̅ sono sempre uguali in modulo e, se sono colineali, il corpo rimarrà
-in posizione verticale come mostrato in figura 1.
+Introduzione Quando un corpo viene immerso in un liquido, se la sua densità media è inferiore a quella del liquido, il corpo galleggerà. Qualsiasi corpo che galleggia è sottoposto a due forze verticali e opposte: una è il peso del corpo P̅, diretto verso il basso, e l'altra è la spinta E̅ (peso del liquido spostato), diretta verso l'alto. 10 - OAF 2018 Se si tratta di un corpo rigido, il peso agisce sul centro di massa (CM) e la spinta agisce sul centro di massa del volume di liquido spostato, noto come centro di spinta (CE). P̅ ed E̅ hanno sempre lo stesso modulo e, se sono collineari, il corpo rimarrà in posizione verticale come mostrato nella figura 1.
 
 Figura 1
 
-Tuttavia, il corpo può inclinarsi per molte cause esogeniche (come il vento, la
-L'azione delle onde, ecc.) che provoca che il centro di spinta si sposthi verso un nuovo
-Posizione CE' come illustrato in figure 2a e 2b. Ciò provoca che le forze che
-agiscono sul corpo generano una torsione sul corpo.
+Tuttavia, il corpo può essere inclinato da molte cause esogene (come il vento, l'azione delle onde, ecc.), il che fa sì che il centro di spinta si sposti in una nuova posizione CE', come mostrato nelle figure 2a e 2b. Ciò fa sì che le forze che agiscono sul corpo generino una coppia sul corpo stesso.
 
 Figura 2a Figura 2b
 
-Se il punto Q, definito dall'intersezione dell'asse del corpo e della linea di azione del
-P̅ e E̅ produrranno un momento in senso
-Il corpo deve tornare alla posizione neutra o di equilibrio, di questo
-Il corpo è stabile. Se Q è inferiore a CM (Figura 2b), il
-Il corpo diventa instabile a causa del tempo di senso orario generato da P̅ e E̅ e il
-l'equilibrio corporeo è instabile.
-Supponiamo che si immerga un cilindro vuoto di alluminio di massa M e sezione uniforme A,
-in un liquido. Ciò che si osserva è che il sistema tende a girare, indicando che il sistema di
-Il CM è situato sotto il punto Q (equilibrio instabile). Per abbassare la posizione del
-centro di massa, bisogna aumentare la massa del cilindro. Questo è possibile, per esempio,
-aggiungendo masse di peso uniforme m fino a ottenere il cilindro a galla dritta come si
-mostra la figura 3. In questa condizione, il volume immerso Vs verifica l'equazione:
+Se il punto Q, definito dall'intersezione dell'asse del corpo e della linea d'azione della spinta, si trova al di sopra del CM (figura 2a), P̅ ed E̅ produrranno un momento antiorario che farà sì che il corpo ritorni alla posizione neutra o di equilibrio; in questo modo l'equilibrio del corpo è stabile. Se Q si trova al di sotto del CM (figura 2b), il corpo diventa instabile a causa del momento orario generato da P̅ ed E̅, e l'equilibrio del corpo risulta instabile. Si supponga di immergere in un liquido un cilindro cavo di alluminio di massa M e di sezione uniforme A. Ciò che si osserva è che il cilindro tende a capovolgersi, il che indica che il CM si trova al di sotto del punto Q (equilibrio instabile). Per abbassare la posizione del centro di massa, bisogna aumentare la massa del cilindro. Ciò si ottiene, ad esempio, aggiungendo masse di peso uniforme m finché il cilindro non galleggia dritto, come mostrato nella figura 3. In queste condizioni, il volume immerso Vs soddisfa l'equazione:
 
-Mtg= δliqVsg= δliq A hsg
- (1)
-OAF 2018 - 11
-dove Mt è la massa totale del corpo, δliq è la massa totale del corpo.
-densità del liquido e A è l'area trasversale. Si n
-è il numero di masse aggregate, si compie
-che:
+Mtg= δliqVsg= δliq A hsg (1) OAF 2018 - 11 dove Mt è la massa totale del corpo, δliq è la densità del liquido e A è l'area trasversale. Se n è il numero di masse aggiunte, vale che:
 
-(M+ n m) g = δliq Ahsg
- (2)
-In modo tale che:
-hs=
-1
-δliq A(M+ n m) (3)
+(M+ n m)g = δliq Ahsg (2) In modo tale che: hs= 1 δliq A(M+ n m) (3)
 
-Obiettivi
-- Determinare sperimentalmente il valore di massa M del cilindro di alluminio e la
-massa m di un'orticaria.
+Obiettivi - Determinare sperimentalmente il valore della massa M del cilindro di alluminio e la massa m di un dado.
 
-Elementi disponibili
-- 55 noci di massa m
-- 1 contenitore di liquido su base di legno.
-- 1 cilindro vuoto di alluminio con scala graduata all'esterno.
-- Un cronometro
-- Una regola.
+Elementi disponibili: 55 dadi di massa m; 1 recipiente con liquido su una base di legno; 1 cilindro cavo di alluminio con una scala graduata all'esterno; 1 cronometro; 1 riga.
 
-Procedura
-1. Monta il dispositivo e determina il numero minimo di noccioline che devono essere
-di essere inserito nel tubo di alluminio per farli fluttuare
+Procedimento 1. Montare il dispositivo e determinare il numero minimo, non, di dadi da introdurre nel tubo di alluminio affinché galleggi.
 
 **Topic:** [[Gravitation]], [[Special Relativity]], [[Modern-Quantum Physics]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[de Broglie Relation (metodo)|de Broglie Relation]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
@@ -852,184 +613,81 @@ di essere inserito nel tubo di alluminio per farli fluttuare
 
 <div class="qlang-split" data-lang="en"></div>
 
-The problem is 3
-Black Holes and White Dwarfs
+Problem 3: Black Holes and White Dwarfs
 
-PART A.
-Black holes
-The Black Holes, one of the most fascinating predictions of the
-Einstein's theory of general relativity, they are objects.
-extremely dense, so much so, that if something falls into the hole: no more
-It can escape, not even the light!!!
-They are characterised by an event horizon (the "edge" of the
-8 - OAF 2018
-The black hole) which delimits the area from which you cannot leave. Outside the horizon
-In the event of an event, the gravitational field is similar to that produced by an ordinary material object.
+PART A. Black Holes. Black holes, one of the most fascinating predictions of Einstein's General Theory of Relativity, are extremely dense objects—so dense that if anything falls into the hole, it can never escape, not even light!!! They are characterized by an event horizon (the "edge" of the black hole—OAF 2018) that delimits the region from which one cannot escape. Outside the event horizon, the gravitational field is similar to that produced by an ordinary material object.
 
-The objective of this part of the problem is to find the relationship between mass and
-radio of a black hole. To achieve this, we'll combine ideas from Newtonian physics and
-Relativity and, while the results will be estimates, the ratio we will get from
-This form is identical to the one predicted by the theory of general relativity.
+The objective of this part of the problem is to find the relationship between the mass and the radius of a black hole. To achieve this, we will combine ideas from Newtonian physics and relativity, and although the results will be approximate, the relationship we obtain in this way is identical to that predicted by General Relativity.
 
-The relevant concepts to be taken into account are:
+The relevant concepts to take into account are:
 
-• Eject speed: the minimum speed at which a launch is to be made
-a particle from the surface of an object, so that it moves infinitely far from the
-body (i.e. the distance r to the center of the object becomes infinite: $r\to\infty$).
+• Escape velocity: this is the minimum speed at which a particle must be launched from the surface of an object in order to move infinitely far away from the body (that is, the distance r from the center of the object becomes infinite: $r\to\infty$).
 
-• Postgraduate in the theory of relativity: nothing can move faster than
-The light.
+• Postulate of the Theory of Relativity: nothing can move faster than light.
 
-A1. Calculate the velocity of vesc escape from a spherical object of mass M and
-radio R.
+A1. Calculate the escape velocity vesc from a spherical object of mass M and radius R.
 
-Now, we're going to look for the relationship that M and R must have for this object to represent a
-A black hole, that is, so that no particles, not even light, can escape.
-from their event horizon. For this it may be convenient to think of light as
-composed of particles moving at speed c.
+Now, we will look for the relationship that M and R must have so that this object represents a black hole—that is, so that no particle, not even light, can escape from its event horizon. For this purpose, it may be useful to think of light as being made up of particles that move at speed c.
 
-A2. Supposing we can use the expression vesc (found in item
-For relativistic systems, find the smallest upper limit
-for the radius R of the event horizon of a black hole of mass M.
+A2. Assuming we can use the vesc expression found in the previous item for relativistic systems, find the smallest upper bound for the radius R of the event horizon of a black hole of mass M.
 
-Note:
-- Relativistic systems are those involving speeds close to the
-of light and/or very intense gravitational fields.
-- A higher quota for a quantity f is an fsup value greater than or equal to f.
+Note: - Relativistic systems are those involving velocities close to the speed of light and/or very intense gravitational fields. - An upper bound for a quantity f is a value fsup that is greater than or equal to f.
 
-The following information shall be provided:
-White dwarfs
-Stars are kept in hydrostatic equilibrium due to the balance between the attraction
-gravitational (inward) and thermal pressure resulting from nuclear processes
-(outwardly).
+PART B. White Dwarfs Stars remain in hydrostatic equilibrium due to the balance between gravitational attraction (inward) and thermal pressure resulting from nuclear processes (outward).
 
-When the nuclear fuel runs out, gravitational pull dominates and the star
-It's starting to collapse. However, if the mass of the star is less than a certain value
-There is another process, purely quantum, that
-It's capable of stopping gravitational collapse. This process is based on the principle of
-Pauli exclusion, which says there can't be two electrons in the same state
-quantum in a certain region.
-When the star shrinks, the electrons are forced to occupy higher states.
-energy, generating a pressure (degeneration pressure) which balances this
-contraction if the mass of the star is less than the mass of Chandrasekhar; this
-The equilibrium system is known as the White Dwarf.
-If the mass of the star is greater than the mass of Chandrasekhar, the pressure of
-degeneration is insufficient to stop the collapse and the final state, much denser,
-It could be a neutron star or a black hole.
-OAF 2018 - 9
-The goal of this part of the problem is to estimate the kinetic energy of atoms.
-which make up the white dwarf.
+When the nuclear fuel is exhausted, gravitational attraction dominates and the star begins to collapse. However, if the star's mass is less than a certain critical value called the Chandrasekhar Mass, there is another, purely quantum, process capable of halting gravitational collapse. That process is based on the Pauli exclusion principle, which states that no two electrons can occupy the same quantum state in a given region. As the star contracts, the electrons are forced into higher-energy states, generating a pressure (degeneracy pressure) that balances this contraction if the star's mass is less than the Chandrasekhar Mass; this equilibrium system is known as a white dwarf. If the star's mass is greater than the Chandrasekhar Mass, degeneracy pressure is insufficient to stop the collapse, and the final, much denser state may be a neutron star or a black hole. OAF 2018 - 9 The aim of this part of the problem is to estimate the kinetic energy of the atoms that make up the white dwarf.
 
-To simplify the expressions, you can disregard numbers like 2,3,5, $\pi$, etc. which
-appear in the resolution of the following items. Do not underestimate the values of the
-physical constants presented on the answer sheet.
+To simplify the expressions, you may neglect numbers such as 2, 3, 5, $\pi$, etc. that appear in solving the following items. Do NOT neglect the values of the physical constants given on the answer sheet.
 
-Consider that a star is a ball of hydrogen atoms (consisting of a
-electron and a proton), uniform density, mass M and radius R.
+Consider a star to be a sphere of hydrogen atoms (each atom consisting of one electron and one proton), with uniform density, mass M, and radius R.
 
-B1. Write the number of atoms per unit volume, n, in terms of the
-The total mass of the star M, the radius of the star R and the mass of the proton mp.
+B1. Write the number of atoms per unit volume, n, in terms of the total mass of the star M, the radius of the star R, and the mass of the proton mp.
 
-Note:
-- Please note that the mass of the electrons is much smaller than the mass
-mp de los protones $(me\ll mp$).
+Note: - Please note that the mass me of electrons is much smaller than the mass mp of protons $(me\ll mp$).
 
-B2. Find the ratio of the number of atoms per unit volume, n, and
-The number of electrons per unit volume, ne.
+B2. Find the relationship between the number of atoms per unit volume, n, and the number of electrons per unit volume, ne.
 
-Assuming the average kinetic energy of atoms in a star is Eat,
+Assuming that the average kinetic energy of the atoms in the star is Eat,
 
-B3. Write the kinetic energy EK of the set of all atoms in the
-star, in terms of n, Eat and R.
+B3. Write the kinetic energy EK of the entire set of atoms in the star in terms of n, Eat, and R.
 
-For ultra-relativistic electrons (at speeds close to c) the average energy of
-The atoms can be approximated as follows
+For ultrarelativistic electrons (with speeds close to c), the average energy of the atoms can be approximated as follows
 
 $Eat\approx pec$ (1)
 
-where p is the average linear pulse of the electrons.
+where pe is the average linear momentum of the electrons.
 
-Suppose there's an electron in every cubic volume on the λ-side where
+Suppose there is one electron in each cubic volume with side length λ, where
 
-λ=
-ħ
-pe (2)
+λ= ħ pe (2)
 
-B4. Write the linear momentum pe in terms of the number of electrons per unit
-of volume, ne and ħ.
+B4. Write the linear momentum pe in terms of the electron number density ne and ħ.
 
-B5. From the above, and using equation (1)
-Write the kinetic energy EK in terms of ħ, mp, R and M. Express it in the
-EK form=
-β
-R and identify the value of β independent of R.
+B5. Based on what was found in the previous items and using equation (1), write the kinetic energy EK in terms of ħ, mp, R, and M. Express it in the form EK = β R and identify the value of β, which is independent of R.
 
-The following shall be added to the list of the categories of vehicles:
+Experimental Test - 1st Level
 
-Flotability of hollow body
+Buoyancy of a hollow body
 
-Introduction
-When a body is immersed in the breast of a liquid, if its average density is
-smaller than the liquid, it will float. Any body that floats is subject to two forces
-vertical and opposite: one is the body weight P̅ which is directed downwards and the other is
-the E̅ (weight of displaced liquid) thrust directed upwards.
-10 - OAF 2018
-If the body is rigid, the weight acts at the centre of mass (CM) and the thrust at the centre of mass (CM).
-mass center of volume of displaced liquid, known as the centre of thrust
-(CE). P̅ and E̅ are always the same in modulus and, if they are colinear, the body will remain
-in vertical position as shown in Figure 1.
+Introduction When a body is immersed in a liquid, if its average density is less than that of the liquid, it will float. Any floating body is subject to two vertical, opposite forces: one is the body's weight P̅, directed downward, and the other is the buoyant force E̅ (the weight of the displaced liquid), directed upward. 10 - OAF 2018 If the body is rigid, the weight acts at the center of mass (CM), and the buoyant force acts at the center of mass of the displaced liquid volume, known as the center of buoyancy (CE). P̅ and E̅ are always equal in magnitude, and if they are collinear, the body will remain in a vertical position as shown in Figure 1.
 
 Figure 1
 
-However, the body can tilt for many exogenous causes (such as wind, wind,
-The wave action, etc.) causing the centre of thrust to shift to a new
-EC position' as shown in Figures 2a and 2b. This causes the forces that
-They act on the body, they generate torque on the body.
+However, the body can be tilted by many exogenous causes (such as wind, the action of waves, etc.), causing the center of pressure to shift to a new position CE', as shown in Figures 2a and 2b. This causes the forces acting on the body to generate a torque on the body.
 
 Figure 2a Figure 2b
 
-If the point Q, defined by the intersection of the body axis and the line of action of the
-P̅ and E̅ will produce a moment in the direction of the
-This is the first time that the body has been in a position to return to its neutral or equilibrium position.
-So the body balance is stable. If Q is below CM (Figure 2b), the
-body becomes unstable due to the timing generated by P̅ and E̅ and the
-The balance of the body is unstable.
-Suppose you submerge a hollow aluminium cylinder of mass M and uniform section A,
-in a liquid. What is observed is that it tends to turn around, indicating that the
-CM is below the point Q (unstable equilibrium). To lower the position of the
-The mass center is the mass of the cylinder. This is achieved, for example, by
-Adding uniform mass m until the cylinder floats straight as it is
-the sample in Figure 3. In this condition, the volume immersed Vs verifies the equation:
+If point Q, defined by the intersection of the body's axis and the line of action of the thrust, is above the CM (Figure 2a), P̅ and E̅ will produce a counterclockwise moment that will cause the body to return to the neutral or equilibrium position; thus, the body's equilibrium is stable. If Q is below the CM (Figure 2b), the body becomes unstable due to the clockwise moment generated by P̅ and E̅, and the body's equilibrium is unstable. Suppose you submerge a hollow aluminum cylinder of mass M and uniform cross-section A in a liquid. What is observed is that the cylinder tends to tip over, indicating that the CM lies below point Q (unstable equilibrium). To lower the position of the center of mass, the mass of the cylinder must be increased. This is achieved, for example, by adding masses of uniform weight m until the cylinder floats upright as shown in Figure 3. Under this condition, the submerged volume Vs satisfies the equation:
 
-Mtg= δliqVsg= δliq A hsg
- (1)
-OAF 2018 - 11
-where Mt is the total mass of the body, δliq is the
-density of the liquid and A is the cross-sectional area. Si n
-is the number of masses added, it is satisfied
-which:
+Mtg= δliqVsg= δliq A hsg (1) OAF 2018 - 11 where Mt is the total mass of the body, δliq is the density of the liquid, and A is the cross-sectional area. If n is the number of added masses, then:
 
-(M+ n m) g = δliq Ahsg
- (2)
-In such a way that:
-hs=
-1
-δliq A(M+ n m) (3)
+(M + n m)g = δliq Ahsg (2), such that: hs = 1 δliq A(M + n m) (3)
 
-Objectives
-- To determine experimentally the value of the mass M of the aluminium cylinder and the
-mass m of a nut.
+Objectives - To experimentally determine the value of the mass M of the aluminum cylinder and the mass m of a nut.
 
-Available items
-- 55 nuts of mass m
-- 1 container with liquid on a wooden base.
-- 1 hollow aluminium cylinder with a graduated scale on its outside.
-- One timepiece
-- One rule.
+Available elements - 55 nuts of mass m - 1 container with liquid on a wooden base. - 1 hollow aluminum cylinder with a graduated scale on its outside. - 1 stopwatch - 1 ruler.
 
-The procedure
-1. Mount the device and determine the minimum number of no nuts that must be
-Inserted into the aluminium tube to float
+Procedure 1. Assemble the device and determine the minimum number of nuts that must be inserted into the aluminum tube for it to float.
 
 **Topic:** [[Gravitation]], [[Special Relativity]], [[Modern-Quantum Physics]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[de Broglie Relation (metodo)|de Broglie Relation]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
@@ -1039,7 +697,7 @@ Inserted into the aluminium tube to float
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Argentina 2018 — Quesito 4" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Argentina 2018 — Quesito 4" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -1105,56 +763,29 @@ Nota: Asuma g= 10 m $s-2$ y 1 atm= 101325 Pa
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 1
-Venti forti!!!
+Problema 1 Venti Forti!!!
 
-Un rifugio contro i tornadi è costituito da un
-camera sotterranea con una porta di
-ferro
-orizzontale,
-Come
-se
-mostra
-schematicamente nella figura.
-La stanza dispone inoltre di un
-sistema di presurizzazione che mantiene
-la pressione interna Pi = 1 atm è costante. El
-area della porta è di 1 m2 e il suo spessore di
-10 cm.
-12 - OAF 2018
-Durante il passaggio di un tornado, i venti orizzontali a livello terrestre fanno un
-movimento circolare antiorario, la cui magnitudine dipende dalla distanza al centro del
-tornado secondo la seguente equazione
-v(r) = v0 $-γr$
+Un rifugio contro i tornado consiste in una stanza sotterranea con una porta di ferro orizzontale, come mostrato schematicamente nella figura. La stanza dispone inoltre di un sistema di pressurizzazione che mantiene costante la pressione interna Pi = 1 atm. L'area della porta è di 1 m² e lo spessore è di 10 cm. 12 - OAF 2018 Durante il passaggio di un tornado, i venti orizzontali a livello del suolo compiono un movimento circolare antiorario, la cui intensità dipende dalla distanza dal centro del tornado secondo la seguente equazione v(r) = v0 $-γr$
 
-Un cacciatore di tornado, situato a 260 m dal centro del tornado in
-La velocità del vento a livello terrestre è di 100 km/h.
-quando questo scienziato intrepidissimo si muove a 310 m dal centro,
-trova che l'aria è quieta.
+Un cacciatore di tornado, posizionato a una distanza di 260 m dal centro del tornado in questione, misura che la velocità orizzontale del vento a livello del suolo è di 100 km/h; quando questo intrepido scienziato si sposta a una distanza di 310 m dal centro, constata che l'aria è immobile.
 
-a) Determina i valori di v0 e deγ.
+a) Determina i valori di v0 e di γ.
 
-b) Determina la velocità del vento orizzontale a livello di terra alla porta del
-Il rifugio, sapendo che si trova a 185 m da
-centro del tornado.
+b) Determina la velocità orizzontale del vento a livello del suolo presso la porta del
+rifugio, sapendo che esso si trova a una distanza di 185 m dal centro del tornado.
 
-(c) Quanto deve pesare la porta, come minimo, per non essere aperta dal
-Tornado? Suppone che all'interno e all'esterno del rifugio la densità
-dell'aria è di 1.225 kg m-3.
+c) Quanto deve pesare, come minimo, la porta affinché non venga aperta dal
+Tornado? Si assuma che, all'interno del rifugio e all'esterno di esso, la densità dell'aria sia 1,225 kg m-3.
 
-d) Se la densità del ferro è di 7874 kg m-3: qual è la distanza minima da
-che si può trovare il centro del tornado, il rifugio, per far sì che la
-La porta non è aperta?
+d) Se la densità del ferro è 7874 kg m-3: qual è la distanza minima dalla
+Dove si può trovare il centro del tornado, del rifugio, affinché la porta non venga aperta?
 
-Consideramo ora un secondo rifugio, identico al precedente, ma situato a distanza
-200 m al centro del tornado e 100 m al di sopra del primo rifugio, separato dal
-prima per un terreno a molle pendizioni.
+Consideriamo ora un secondo rifugio, identico al precedente, ma situato a una distanza di 200 m dal centro del tornado e 100 m più in alto del primo rifugio, separato da quest'ultimo da un terreno in lieve pendenza.
 
-(e) Quanto deve pesare almeno la porta del secondo rifugio per
-non è aperta dal tornado? Suppone che all'interno del rifugio e all'esterno del rifugio
-La densità dell'aria è di 1.225 kg m-3.
+e) Quanto deve pesare, come minimo, la porta del secondo rifugio affinché
+Non si è aperta a causa del tornado? Si assuma che, all'interno del rifugio e all'esterno di esso, la densità dell'aria sia 1,225 kg m-3.
 
-Nota: Assunzione g= 10 m $s-2$ e 1 atm= 101325 Pa
+Nota: Si assuma g= 10 m $s-2$ e 1 atm= 101325 Pa
 
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -1164,56 +795,29 @@ Nota: Assunzione g= 10 m $s-2$ e 1 atm= 101325 Pa
 
 <div class="qlang-split" data-lang="en"></div>
 
-The problem is 1
-Strong winds!!!
+Problem 1 Strong Winds!!!
 
-A storm shelter consists of a
-Underground room with a door
-iron
-the horizontal,
-as
-se
-sample
-schematically in the figure.
-The room also has a
-pressure system that maintains
-The internal pressure Pi = 1 atm is constant. El
-The area of the door is 1 m2 and its thickness of
-10 cm.
-12 - OAF 2018
-During the passage of a tornado, the horizontal winds at ground level make a
-The time-lapse of the circular movement depends on the distance to the centre of the
-tornado according to the following equation
-v(r) = v0 $-γr$
+A tornado shelter consists of an underground room with a horizontal iron door, as shown schematically in the figure. The room also has a pressurization system that keeps the internal pressure constant at Pi = 1 atm. The door has an area of 1 m² and a thickness of 10 cm. 12 - OAF 2018 During a tornado's passage, the horizontal winds at ground level move in a counterclockwise circular motion, the magnitude of which depends on the distance from the tornado's center according to the following equation: v(r) = v0 $-γr$
 
-A tornado hunter, located at a distance of 260 m from the center of the tornado in
-Question, it measures that the horizontal wind speed at ground level is 100 km/h;
-When this intrepid scientist moves 310 m from the centre,
-He finds the air is still.
+A tornado hunter, located 260 m from the center of the tornado in question, measures the horizontal wind speed at ground level to be 100 km/h; when this intrepid scientist moves to a distance of 310 m from the center, they find that the air is still.
 
-(a) Determine the values of v0 and deγ.
+a) Determine the values of v0 and γ.
 
-(b) Determine the horizontal wind speed at ground level at the gate of the
-The refuge is located at a distance of 185 m from the
-center of the tornado.
+b) Determine the horizontal wind speed at ground level at the door of the
+Shelter, knowing that it is 185 m from the center of the tornado.
 
-(c) How much must the door weigh at least so that it is not opened by the door
-What, a tornado? Assumes that within the shelter and outside it density
-The air is 1.225 kg m-3.
+c) What must the door weigh, at a minimum, for it not to be opened by the
+Tornado? Assume that inside the shelter and outside it, the air density is 1.225 kg m-3.
 
-(d) If the iron density is 7874 kg m-3: what is the minimum distance to the
-The main problem is that the centre of the tornado, the refuge, can be found so that the
-The door is not open?
+d) If the density of iron is 7874 kg m-3: what is the minimum distance to the
+Where can the center of the tornado and of the shelter be found, so that the door is not opened?
 
-Let us now consider a second refuge, identical to the previous one, but situated at a distance
-200 m above the center of the tornado and 100 m above the first shelter, separated from the
-First, by a gently sloping terrain.
+Let us now consider a second shelter, identical to the previous one but located 200 m from the center of the tornado and 100 m higher than the first shelter, with the two shelters separated by gently sloping terrain.
 
-(e) How much should the second shelter door weigh at least to ensure that the
-Not open by the tornado? Assume that inside the shelter and outside the shelter
-The density of the air itself is 1.225 kg m-3.
+e) What must be the minimum weight of the door of the second shelter in order for
+Wasn't it opened by the tornado? Assume that inside the shelter and outside it, the air density is 1.225 kg m-3.
 
-Note: Assuming g = 10 m $s-2$ and 1 atm = 101325 Pa
+Note: Assume g = 10 m $s-2$ and 1 atm = 101325 Pa
 
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -1223,7 +827,7 @@ Note: Assuming g = 10 m $s-2$ and 1 atm = 101325 Pa
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Argentina 2018 — Quesito 5" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,object/cart,object/spring,object/capacitor,object/resistor"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Argentina 2018 — Quesito 5" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,object/cart,object/spring,object/capacitor,object/resistor,topic/oscillations-e-waves,topic/electrostatics,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -1358,121 +962,59 @@ u) Escriba Vc en términos del módulo del campo eléctrico atmosférico E.
 
 Problema 2: Campo elettrico atmosferico.
 
-Durante un giorno di buon tempo, nell'atmosfera si crea un campo elettrico che è
-diretto verso la Terra. Questo campo elettrico, insieme ad altri fenomeni elettrici
-presente nell'atmosfera, come raggi, fulmini, ecc., fa parte del circuito
-elettrico che circonda il pianeta Terra.
+Durante una giornata di bel tempo, nell'atmosfera si stabilisce un campo elettrico diretto verso la Terra. Questo campo elettrico, insieme ad altri fenomeni elettrici presenti nell'atmosfera, quali fulmini, lampi, ecc., fa parte del circuito elettrico che circonda il pianeta Terra.
 
-Mentre per determinare la magnitudine del campo elettrico atmosferico, si
-La tecnologia di questo tipo è stata inventata con un dispositivo chiamato "field mill".
-un altro dispositivo per misurarlo.
+Sebbene, per determinare l'entità del campo elettrico atmosferico, di solito si utilizzi un dispositivo chiamato "mulino del campo", in questa occasione studieremo un altro dispositivo per misurarlo.
 
-Nozioni di campo elettrico e cariche indotte.
-In un materiale conduttore, situato in una regione in cui esiste un campo elettrico, si
-ripartizione delle loro cariche elettriche in modo tale che sulla loro superficie
-elettrici indotte.
-Il segno e la magnitudo di tali cariche elettriche indotte dipenderanno dal campo
-elettrico con cui il conducente sta interagendo. Le linee di campo nascono in
-Le cariche positive e le cariche negative finiscono in modo simile.
-Da cariche positive a cariche negative. La portata indotta su
-un conducente e il flusso di campo elettrico che arriva al conducente, sono direttamente
-La capacità di un'unità di controllo di un'unità di controllo è di tipo di tipo di sistema di controllo.
-OAF 2018 - 13
-Proporzionalità). Il flusso di un campo elettrico uniforme di magnitudo E attraverso un
-area A (perpendicolare al vettore campo E), è data da: dove è il modulo
-di campo E. Se il flusso arriva al conducente induce carichi negativi; cioè, se il
-campo di riferimento verso il conducente le cariche indotte sono negative.
+Nozioni di campo elettrico e cariche indotte. In un materiale conduttore, collocato in una regione in cui esiste un campo elettrico, le sue cariche elettriche si ridistribuiscono in modo tale che sulla sua superficie "appaiono cariche elettriche indotte". Il segno e l'entità di tali cariche elettriche indotte dipenderanno dal campo elettrico con cui il conduttore interagisce. Le linee di campo nascono da cariche positive e terminano su cariche negative; analogamente, il verso del campo va dalle cariche positive verso quelle negative. L'entità della carica indotta su un conduttore e il flusso del campo elettrico che "raggiunge" il conduttore sono direttamente proporzionali (la permittività o costante dielettrica del vuoto 0 è la costante di proporzionalità OAF 2018 - 13). Il flusso di un campo elettrico uniforme di entità E attraverso un'area A (perpendicolare al vettore campo E) è dato da: dove è il modulo del campo E. Se il flusso "raggiunge" il conduttore, questo indurrà cariche negative; vale a dire che, se il campo è diretto verso il conduttore, le cariche indotte sono negative.
 
-Misuratore di campo.
-Considerate un carrello di massa M, che consiste in una piastra metallica rettangolare di
-i lati a e b con ruote isolanti. La piastra metallica è sollata con l'estremità di un
-Sotto il filo, di costante k, perfettamente conduttore. L'altra estremità della primavera
-si attacca a un gancio, anche conduttore, che è sostenuto su un bastone di materiale
-isolato.
+Misuratore di campo. Si consideri un carrello di massa M, costituito da una piastra metallica rettangolare dai lati a e b, dotata di ruote isolanti. Alla piastra metallica viene saldato l'estremo di una molla di filo, avente costante elastica k, perfettamente conduttiva. L'altro estremo della molla è collegato a un gancio, anch'esso conduttivo, che è sostenuto da una sbarra di materiale isolante.
 
-Il sistema è all'interno di una scatola metallica perfettamente conduttrice da cui può
-Entrare e uscire da un lato. Attraverso la presa di guida e il gancio, il carrello
-è collegato a un condensatore C, come mostrato in Figura 1. La
-la cassa e uno dei terminali del condensatore sono collegati a terra.
+Il sistema si trova all'interno di una scatola metallica perfettamente conduttiva, dalla quale può “entrare e uscire” attraverso una faccia laterale. Mediante la molla conduttiva e il gancio, il carrello è collegato a un condensatore di capacità C, come mostrato nella Figura 1. La scatola e una delle armature del condensatore sono collegate a terra.
 
 Figura 1
 
-Dati e dimensioni.
-a = 0,20 m
-b = 0,30 m
-M = 0,20 kg
+Dati e dimensioni. a = 0,20 m b = 0,30 m M = 0,20 kg
 
-k = 7,9 kg s-2
-C= 40
+k = 7,9 kg s-2 C= 40
 
-pF= 40 10-12F
- 0 = 8,85 10-12 C2 $N-1\cdot m-2$.
+pF= 40 10-12F 0 = 8,85 10-12 C2 $N-1\cdot m-2$.
 
-Nella posizione di equilibrio il carrello ha la sua estremità sinistra appena sotto il bordo
-aperto dalla scatola.
+Nella posizione di equilibrio, l'estremità sinistra del carrello si trova esattamente sotto il bordo aperto della scatola.
 
-j) Sviluppa un diagramma di corpo isolato per il carrello e scrivi l'equazione di
-movimento di esso.
+j) Tracciare un diagramma del corpo libero per il carrello e scrivere l'equazione del moto dello stesso.
 
-Supponiamo che si allontani dal carrello dalla sua posizione di equilibrio fino all'estremità
-La sinistra della stessa è nella posizione x0 e nel tempo t=0 viene rilasciata, quindi
-comincia a oscillare. Sapendo che la funzione di movimento di un punto di estremità
-Sinistra del carrello è dato da: xt = A cos t + B senza t e che la velocità è data
-per vt= - A senza t+ B cos t.
-14 - OAF 2018
-k) Determina i valori di A e di B.
+Si supponga di allontanare il carrello dalla sua posizione di equilibrio finché l'estremità sinistra di esso si trova nella posizione x0 e, al tempo t=0, di lasciarlo andare, cosicché esso inizia a oscillare. Sapendo che la funzione di moto di un punto dell'estremità sinistra del carrello è data da: xt = A cos t + B sen t e che la velocità è data da vt= - A sen t+ B cos t. 14 - OAF 2018 k) Determinare i valori di A e di B.
 
-Ricordando che l'accelerazione è data da at= - xt.
+Ricordando che l'accelerazione è data da at = - xt.
 
-l) di un'espressione di in funzione della massa del carrello e della costante k
-della primavera.
+l) Dare un'espressione in funzione della massa del carrello e della costante k della molla.
 
-(m) Determina il segno della carica elettrica indotta sulla superficie del
-- Cagnolino.
+m) Determina il segno della carica elettrica indotta sulla superficie del carrello.
 
-n) Calcolare la grandezza del carico elettrico indotto sulla superficie del
-Carro in funzione della lunghezza esposta al campo atmosferico E. Per
-Questo, supponiamo che l'estremità sinistra del carrello sia a una distanza xt
-dal bordo della scatola. Fa i calcoli numerici considerando xt=15cm
-e un campo elettrico atmosferico di buon tempo, cioè Vm-1 e
-è diretto verso la terra.
+n) Calcoli la magnitudine della carica elettrica indotta sulla superficie del carrello in funzione della lunghezza esposta al campo atmosferico E. A tal fine, si consideri che l'estremità sinistra del carrello dista xt dal bordo della scatola. Esegua i calcoli numerici considerando xt = 15 cm e un campo elettrico atmosferico "in condizioni di bel tempo"; vale a dire: V m⁻¹ e diretto verso terra.
 
-o) Determina il segno e la grandezza della carica presente sulla targa superiore
-di condensatore C, quando il carrello è posizionato nella posizione dell'itomo
-precedente.
+o) Determina il segno e il modulo della carica presente sulla piastra superiore del condensatore C, quando il carrello si trova nella posizione dell'elemento precedente.
 
-(p) Calcolare la differenza di potenziale elettrico Vc tra le schede del
-condensatore C, quando il carrello è nella posizione dell'oggetto c).
+p) Calcoli la differenza di potenziale elettrico Vc tra le placche del condensatore C, quando il carrello si trova nella posizione dell'item c).
 
-q) Ottieni un'espressione per la tensione sul condensatore in funzione del
-tempo.
+q) Ottenga un'espressione per la tensione ai capi del condensatore in funzione del tempo.
 
-Se in una determinata situazione si rileva che la tensione nel condensatore è cambiata di segno (se
-invertì) e che l'ampiezza del valore massimo è aumentata fino a 100 V.
+Se, in una data situazione, si rileva che la tensione sul condensatore ha cambiato segno (è stata invertita) e che l'entità del valore massimo è aumentata fino a 100 V.
 
-r) Determina il modulo, la direzione e il senso del campo elettrico
-atmosferica.
+r) Determina il modulo, la direzione e il verso del campo elettrico atmosferico.
 
-Ora, supponiamo che si stia collegando una resistenza R in parallelo al condensatore (vedi Figura
-2),
+Ora, supponga che una resistenza R venga collegata in parallelo al condensatore (vedere la Figura 2),
 
 Figura 2
 
-Considerando che il carrello si è spostato un piccolo numero di x in un tempo t,
-e che dalla placca è fluita una piccola quantità di carico q:
+Considerando che il carrello si è spostato di una piccola quantità x in un tempo t, e che dalla piastra è fluita una piccola quantità di carica q:
 
-s) Scrivere un'equazione di bilanciamento per la carica elettrica, considerando:
-anche le cariche che entrano nel condensatore qc e che fluiscono attraverso il
-resistenza che porta ad un corrente elettrica andare.
-OAF 2018 - 15
-Sapendo che l'ingresso di una quantità di carico qc nel condensatore produce una
-La variazione Vc della differenza di potenziale tra le loro plache e ricordando che la
-resistenza e condensatore sono collegati in parallelo:
+s) Scriva un'equazione di bilancio per la carica elettrica, considerando anche le cariche che entrano nel condensatore qc e quelle che fluiscono attraverso la resistenza dando luogo a una corrente elettrica ir. OAF 2018 - 15 Sapendo che l'ingresso di una quantità di carica qc nel condensatore produce una variazione Vc della differenza di potenziale tra le sue armature e ricordando che la resistenza e il condensatore sono collegati in parallelo:
 
-t) Riscrivere l'equazione presentata in j) in modo che in essa appaiano t,
- Vc y Vc.
+t) Riscriva l'equazione presentata in j) in modo che vi compaiano t, Vc e Vc.
 
-u) Scrivere Vc in termini di modulo del campo elettrico atmosferico E.
+u) Esprima Vc in termini del modulo del campo elettrico atmosferico E.
 
 **Topic:** [[Oscillations & Waves]], [[Electrostatics]], [[Circuits]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Gauss's Law (metodo)|Gauss's Law]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
@@ -1482,123 +1024,61 @@ u) Scrivere Vc in termini di modulo del campo elettrico atmosferico E.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem two: atmospheric electric field.
+Problem 2: Atmospheric electric field.
 
-On a good day, an electric field is set in the atmosphere that is
-directed toward the Earth. This electric field, along with other electrical phenomena
-present in the atmosphere, such as lightning, lightning, etc., forms part of the circuit
-The electrical system that surrounds planet Earth.
+On a day with good weather, an electric field directed toward the Earth becomes established in the atmosphere. This electric field, together with other electrical phenomena present in the atmosphere, such as lightning, flashes of lightning, etc., is part of the electrical circuit that surrounds the planet Earth.
 
-While the magnitude of the atmospheric electric field is usually determined by
-It uses a device called a field mill, and we'll study this here.
-another device to measure it.
+Although a device called a "field mill" is usually used to determine the magnitude of the atmospheric electric field, on this occasion we will study another device for measuring it.
 
-Electric field notions and induced charges.
-In a conductive material, located in a region where an electric field exists, the
-redistribute their electrical charges so that charges appear on their surface
-induced electrical energy.
-The sign and magnitude of these induced electrical charges will depend on the field
-electrical device with which the driver is interacting. Field lines are born in
-positive charges and end up in negative charges, equally the direction of the field is
-From the positive to the negative. The magnitude of the induced load on the
-a conductor and the flow of electric field that reaches the conductor are directly
-Proportional (the permittivity or dielectric constant of the vacuum 0 is the constant of
-OAF 2018 - 13
-proportionality). The flux of a uniform electric field of magnitude E through a
-area A (perpendicular to vector field E), is given by: where is the module
-of field E. If the flow to the driver will induce negative loads; that is, if the
-The induced charges are negative.
+Concepts of the electric field and induced charges. In a conducting material located in a region where an electric field exists, its electric charges redistribute in such a way that "induced electric charges appear" on its surface. The sign and magnitude of these induced electric charges will depend on the electric field with which the conductor is interacting. Field lines originate at positive charges and terminate at negative charges; likewise, the direction of the field is from positive charges toward negative charges. The magnitude of the charge induced on a conductor and the electric field flux that "reaches" the conductor are directly proportional (the permittivity or dielectric constant of vacuum 0 is the proportionality constant OAF 2018 - 13). The flux of a uniform electric field of magnitude E through an area A (perpendicular to the field vector E) is given by: where is the magnitude of the field E. If the flux "reaches" the conductor, it will induce negative charges; that is, if the field points toward the conductor, the induced charges are negative.
 
-Field gauge.
-Consider an M-mass cart, which consists of a rectangular metal plate of
-sides a and b with insulating wheels. The metal sheet is soldered to the end of a
-Wire spring, constant k, perfectly conductive. The other end of the spring
-It is attached to a hook, also conductor, which is supported on a material rod
-I'm isolating myself.
+Field meter. Consider a cart of mass M, consisting of a rectangular metal plate with sides a and b and insulating wheels. The end of a wire spring with spring constant k, which is a perfect conductor, is welded to the metal plate. The other end of the spring is attached to a hook, also conductive, which is supported on a rod made of insulating material.
 
-The system is inside a perfectly conductive metal box from which you can
-"In and out" by a side face. By means of the driver spring and hook, the cart
-is connected to a C-capacity capacitor as shown in Figure 1. La
-The box and one of the capacitor terminals are grounded.
+The system is inside a perfectly conductive metal box, through one of the side faces of which it can "enter and exit". By means of the conductive spring and the hook, the cart is connected to a capacitor of capacitance C, as shown in Figure 1. The box and one of the terminals of the capacitor are grounded.
 
 Figure 1
 
-Data and dimensions.
-a = 0,20 m
-b = 0,30 m
-M = 0,20 kg
+Data and dimensions. a = 0.20 m, b = 0.30 m, M = 0.20 kg
 
-k = 7,9 kg s-2
-C= 40
+k = 7.9 kg s-2 C= 40
 
-pF= 40 10-12F
- 0 = 8,85 10-12 C2 $N-1\cdot m-2$.
+pF = 40 × 10⁻¹² F 0 = 8.85 × 10⁻¹² C² $N-1\cdot m-2$.
 
-In the equilibrium position the cart has its left end just below the edge
-open from the box.
+In the equilibrium position, the cart's left end is just below the open edge of the box.
 
-j) Draw an isolated body diagram for the cart and write the equation of
-movement of the same.
+j) Draw a free-body diagram for the cart and write its equation of motion.
 
-Suppose you move away from the cart from its equilibrium position until the end of the
-So the left side of it is in the x0 position and in time t=0 you let it go, so
-It starts to oscillate. Knowing that the motion function of an extreme point
-left of the cart is given by: xt = A cos t + B without t and that the speed is given
-by vt = - A without t + B cos t.
-The following points shall be added:
-(k) Determine the values of A and B.
+Suppose the cart is displaced from its equilibrium position until the left end of the cart is at position x0, and at time t=0 it is released, so it begins to oscillate. Given that the motion function of a point at the left end of the cart is given by: xt = A cos t + B sin t, and that the velocity is given by vt = -A sin t + B cos t. 14 - OAF 2018 k) Determine the values of A and B.
 
-Remembering that the acceleration is given by at= - xt.
+Recalling that the acceleration is given by at = -xt.
 
-(l) Of an expression of in relation to the mass of the cart and the constant k
-of the spring.
+l) An expression of in terms of the mass of the cart and the spring constant k.
 
-(m) Determine the sign of the induced electrical charge on the surface of the
-- The cart.
+m) Determine the sign of the induced electric charge on the surface of the cart.
 
-(n) Calculate the magnitude of the induced electrical charge on the surface of the
-cart based on the length of exposure to atmospheric field E. Stop
-This, consider that the left end of the cart is at a distance xt
-from the edge of the box. Do the numerical calculations considering xt=15cm
-and an atmospheric electric field  of good weather; that is: Vm-1 and
-It's headed toward the ground.
+n) Calculate the magnitude of the electric charge induced on the surface of the cart as a function of the length exposed to the atmospheric electric field E. To do this, assume that the left end of the cart is at a distance xt from the edge of the box. Perform the numerical calculations assuming xt = 15 cm and an "fair-weather" atmospheric electric field; that is: V m⁻¹, and it is directed toward the Earth.
 
-(o) Determine the sign and magnitude of the load present on the upper plate
-of capacitor C, when the cart is in the item position
-previously.
+o) Determine the sign and magnitude of the charge present on the upper plate of capacitor C when the cart is located in the position of the previous item.
 
-(p) Calculate the difference in electric potential Vc between the plates of the
-Condenser C, when the cart is in the position of item c).
+p) Calculate the electric potential difference Vc between the plates of capacitor C when the cart is in the position described in item c).
 
-q) Get an expression for the voltage over the capacitor based on the
-time.
+q) Obtain an expression for the voltage across the capacitor as a function of time.
 
-If in a given situation the voltage in the capacitor is detected to have changed sign (s)
-The maximum value was increased to 100 V.
+If, in a given situation, it is detected that the voltage across the capacitor has changed sign (has been inverted) and that the magnitude of the maximum value has increased to 100 V.
 
-(r) Determine the module, direction and direction of the electric field
-atmospheric.
+r) Determine the magnitude, direction, and sense of the atmospheric electric field.
 
-Now, suppose you connect a resistor R parallel to the capacitor (see Figure).
-2),
+Now, suppose a resistor R is connected in parallel with the capacitor (see Figure 2),
 
 Figure 2
 
-Considering that the cart has moved a small amount of x in a time t,
-and that a small amount of charge has flowed from the plate q:
+Considering that the cart has moved a small distance x in a time t, and that a small amount of charge q has flowed from the plate:
 
-(s) Write a balance equation for the electrical charge, considering
-The loads entering the qc condenser and flowing through the
-resistance giving rise to an electric current going.
-OAF 2018 - 15
-Knowing that the input of a quantity of qc charge into the capacitor produces a
-Vc variation of the potential difference between their plates and recalling that the
-The resistance and the capacitor are connected in parallel:
+s) Write a charge balance equation, also taking into account the charges that enter the capacitor, qc, and those that flow through the resistor, giving rise to an electric current, ir. OAF 2018 - 15 Knowing that the entry of a quantity of charge qc into the capacitor produces a variation Vc in the potential difference between its plates, and recalling that the resistor and the capacitor are connected in parallel:
 
-(t) Rewrite the equation presented in (j) so that it appears in (t),
- Vc y Vc.
+t) Rewrite the equation given in j) so that t, Vc, and Vc appear in it.
 
-(u) Write Vc in terms of the atmospheric electric field module E.
+u) Express Vc in terms of the magnitude of the atmospheric electric field E.
 
 **Topic:** [[Oscillations & Waves]], [[Electrostatics]], [[Circuits]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Gauss's Law (metodo)|Gauss's Law]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
@@ -1608,7 +1088,7 @@ The resistance and the capacitor are connected in parallel:
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Argentina 2018 — Quesito 6" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,object/black-hole,object/star,object/atom,object/electron"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Argentina 2018 — Quesito 6" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,object/black-hole,object/star,object/atom,object/electron,topic/astrophysics,topic/gravitation,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -1827,143 +1307,69 @@ Si el punto Q, defi
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 3: buchi neri e nani bianchi
+Problema 3: Buchi neri e nane bianche
 
-Parte A.
-Forni neri
-I buchi neri, una delle previsioni più affascinanti della storia
-La teoria della relatività generale di Einstein, sono oggetti
-estremamente densi, tanto che se qualcosa cade nel buco: non più
-Non può scappare, nemmeno la luce!!!
-Sono caratterizzati da un orizzonte di eventi (il "borda" del
-Il sistema di sicurezza è stato creato per la sicurezza dei veicoli.
-Fuori dall'orizzonte degli eventi, il campo gravitazionale è simile al
-prodotto da un oggetto di materia ordinaria.
+PARTE A. Buchi neri I buchi neri, una delle previsioni più affascinanti della teoria della relatività generale di Einstein, sono oggetti estremamente densi, tanto che, se qualcosa cade nel buco nero, non può più uscire, nemmeno la luce!!! Sono caratterizzati da un orizzonte degli eventi (il "bordo" del buco nero) che delimita la regione da cui non si può uscire. All'esterno dell'orizzonte degli eventi, il campo gravitazionale è simile a quello prodotto da un oggetto materiale ordinario.
 
-L'obiettivo, in questa parte del problema, è quello di trovare il rapporto tra massa e massa.
-radio di un buco nero. Per farlo, combineremo idee di fisica newtonica e
-La relazione è stata rivista nel corso di un'intervista di
-Questa forma è identica a quella prevista dalla teoria della relatività generale.
+L'obiettivo di questa parte del problema è trovare la relazione tra la massa e il raggio di un buco nero. Per raggiungerlo, combineremo idee della fisica newtoniana e della relatività e, sebbene i risultati saranno stimati, la relazione che otterremo in questo modo è identica a quella prevista dalla teoria della relatività generale.
 
 I concetti rilevanti da tenere in considerazione sono:
 
-• velocità di fuga: è la velocità minima con cui si deve lanciare
-una particella dalla superficie di un oggetto, per allontanarsi infinitamente dalla superficie di un oggetto.
-corpo (cioè la distanza r dal centro dell'oggetto diventa infinita: $r\to\infty$).
+• Velocità di fuga: è la velocità minima con cui si deve lanciare una particella dalla superficie di un oggetto affinché si allontani all'infinito dal corpo (ossia la distanza r dal centro dell'oggetto diventa infinita: $r\to\infty$).
 
-• Dipendente della teoria della relatività: niente può muoversi più velocemente di
-la luce.
+• Postulato della Teoria della Relatività: nulla può muoversi più velocemente della luce.
 
-A1. Calcola la velocità di scarico vesc da un oggetto sferico di massa M e
-radio R.
+A1. Calcoli la velocità di fuga vesc da un oggetto sferico di massa M e raggio R.
 
-Ora, cerchiamo il rapporto che M e R devono avere per questo oggetto per rappresentare
-un buco nero, cioè, in modo che nessuna particella, nemmeno la luce, possa sfuggire
-dal suo orizzonte di eventi. Per questo è opportuno pensare alla luce come
-composto da particelle che si muovono a velocità c.
+Ora cercheremo la relazione che M e R devono avere affinché questo oggetto rappresenti un buco nero, cioè affinché nessuna particella, nemmeno la luce, possa sfuggire dal suo orizzonte degli eventi. A tal fine, può essere utile considerare la luce come composta da particelle che si muovono alla velocità c.
 
-A2. Supponiamo che possiamo usare l'espressione di vesc (trovata nell'articolo
-Per i sistemi relativistici, si trova il minor quota superiore
-per il raggio R dell'orizzonte di eventi di un buco nero di massa M.
+A2. Supponendo di poter utilizzare l'espressione di vesc (trovata nell'item precedente) per i sistemi relativistici, determini la più piccola soglia superiore per il raggio R dell'orizzonte degli eventi di un buco nero di massa M.
 
-Nota:
-- I sistemi relativistici sono quelli che coinvolgono velocità vicine alla velocità di un'onda di velocità.
-di luce e/o campi gravitazionali molto intensi.
-- Un quota superiore per un quantitativo f è un valore fsup superiore o uguale a f.
-16 - OAF 2018
-Parte B.
-Nanni bianchi
-Le stelle sono mantenute in equilibrio idrostatico a causa dell'equilibrio tra l'attrazione
-gravità (in) e la pressione termica derivante dai processi nucleari
-(avanti).
+Nota: - I sistemi relativistici sono quelli che coinvolgono velocità prossime a quella della luce e/o campi gravitazionali molto intensi. - Un limite superiore per una grandezza f è un valore fsup che è maggiore o uguale a f. 16 - OAF 2018 PARTE B. Nane bianche Le stelle rimangono in equilibrio idrostatico grazie al bilancio tra l'attrazione gravitazionale (verso l'interno) e la pressione termica che deriva dai processi nucleari (verso l'esterno).
 
-Quando il combustibile nucleare si esaurisce, la gravità domina e la stella
-comincia a crollare. Tuttavia, se la massa della stella è inferiore a un certo valore
-Il critico, chiamato Masa di Chandrasekhar, esiste un altro processo puramente quantistico, che
-è in grado di fermare il collasso gravitazionale. Questo processo si basa sul principio di
-Pauli, che dice che non possono esserci due elettroni nello stesso stato
-Quantistico in una determinata regione.
-Quando la stella si contrae, gli elettroni sono costretti ad occupare stati maggiori
-La pressione di degenerazione che oscilla in questo
-contrazione se la massa della stella è inferiore alla massa di Chandrasekhar; questo
-Il sistema in equilibrio è conosciuto come la nanna bianca.
-Se la massa della stella è maggiore della massa di Chandrasekhar, la pressione di
-la degenerazione è insufficiente per fermare il collasso e lo stato finale, molto più denso,
-Potrebbe essere una stella di neutroni o un buco nero.
+Quando il combustibile nucleare si esaurisce, la forza di gravità prevale e la stella inizia a collassare. Tuttavia, se la massa della stella è inferiore a un certo valore critico, chiamato massa di Chandrasekhar, esiste un altro processo, puramente quantistico, in grado di fermare il collasso gravitazionale. Tale processo si basa sul principio di esclusione di Pauli, secondo cui non possono esserci due elettroni nello stesso stato quantico in una data regione. Quando la stella si contrae, gli elettroni sono costretti a occupare stati di energia maggiore, generando una pressione (pressione di degenerazione) che bilancia questa contrazione se la massa della stella è inferiore alla massa di Chandrasekhar; questo sistema in equilibrio è noto come nana bianca. Se la massa della stella è superiore alla massa di Chandrasekhar, la pressione di degenerazione non è sufficiente a fermare il collasso e lo stato finale, molto più denso, può essere una stella di neutroni o un buco nero.
 
 L'obiettivo di questa parte del problema è stimare la massa di Chandrasekhar.
 
-Per semplificare le espressioni, si possono disprezzare i numeri come 2,3,5, $\pi$, ecc. che
-sono riportate nella risoluzione dei seguenti punti. Non disprezzare i valori delle
-le costanti fisiche presentate alla fine della frase.
+Per semplificare le espressioni, si possono trascurare i numeri come 2,3,5, $\pi$, ecc. che compaiono nella risoluzione dei seguenti item. NON trascurare i valori delle costanti fisiche presentate alla fine dell'enunciato.
 
-Considera che una stella è una sfera di atomi di idrogeno (consistenti in un
-di massa M e di radiazione R.
+Si consideri una stella come una sfera di atomi di idrogeno (costituiti da un elettrone e un protone), a densità uniforme, di massa M e raggio R.
 
-B1. Scrivi il numero di atomi per unità di volume, n, in termini di
-la massa totale della stella M, il raggio della stella R e la massa del protone mp.
+B1. Scriva il numero di atomi per unità di volume, n, in termini della massa totale della stella M, del raggio della stella R e della massa del protone mp.
 
-Nota:
-- Si noti che la massa dei me elettroni è molto inferiore alla massa
-di protoni $(me\ll mp$).
+Nota: - Si tenga presente che la massa me degli elettroni è molto inferiore alla massa mp dei protoni $(me\ll mp$).
 
-B2. Trova il rapporto tra il numero di atomi per unità di volume, n, e
-il numero di elettroni per unità di volume, ne.
+B2. Determini la relazione tra il numero di atomi per unità di volume, n, e il numero di elettroni per unità di volume, ne.
 
-Supponendo che l'energia cinetica media degli atomi in una stella sia Eat,
+Supponendo che l'energia cinetica media degli atomi nella stella sia Eat,
 
-B3. Scrivi l'energia cinetica EK del insieme di tutti gli atomi della
-stella, in termini di n, Eat e R.
+B3. Scriva l'energia cinetica EK dell'insieme di tutti gli atomi della stella, in termini di n, Eat e R.
 
-Per gli elettroni ultra relativisti (a velocità vicine a c) l'energia media di
-Gli atomi possono essere avvicinati come segue
+Per gli elettroni ultrarilativistici (con velocità prossime a c), l'energia media degli atomi può essere approssimata nel modo seguente
 
 $Eat\approx pec$ (1)
 
-dove pe è la media dell'impulso lineare degli elettroni.
+dove pe è l'impulso lineare medio degli elettroni.
 
-Supponiamo che ci sia un elettrone in ogni volume cubo di lato λ dove
+Si supponga che ci sia un elettrone in ogni volume cubico di lato λ, dove
 
-λ=
-ħ
-pe 2)
-OAF 2018 - 17
-B4. Scrivi l'impulso lineare pe in termini di numero di elettroni per unità
-di volume, ne e ħ.
+λ= ħ pe 2) OAF 2018 - 17 B4. Scrivere la quantità di moto lineare pe in termini del numero di elettroni per unità di volume, ne, e di ħ.
 
-B5. A partire da quello che si trova nei precedenti articoli, e utilizzando l'equazione (1)
-Scrivi l'energia cinetica EK in termini di ħ, mp, R e M. Esprimete la vostra opinione
-Forma EK=
-β
-R e identifica il valore di β indipendente da R.
+B5. Partendo da quanto trovato negli item precedenti e utilizzando l'equazione (1), scriva l'energia cinetica EK in termini di ħ, mp, R e M. Esprimala nella forma EK= β R e identifichi il valore di β, indipendente da R.
 
-Considera che l'energia totale della stella può essere approssimata dalla somma della
-l'energia di formazione gravitazionale EG e l'energia cinetica EK, cioè
+Si consideri che l'energia totale della stella può essere approssimata dalla somma dell'energia di formazione gravitazionale EG e dell'energia cinetica EK, cioè
 
-Total = EG+ EK (3)
+Etotal= EG+ EK (3)
 
 Per una stella sferica e uniforme, l'energia di formazione è
 
-EG= $-$
-α
-R (4)
-con
-α=
-3
-5 GM2 (5)
+EG= $-$ α R (4) con α= 3 5 GM2 (5)
 
-Usando le equazioni (3), (4), (5) e presentata nell'articolo B5, l'energia totale della
-La stella prende forma
+Utilizzando le equazioni (3), (4), (5) e quanto presentato nel punto B5, l'energia totale della stella assume la forma
 
-Total=
-$-α+β$
-R
- (6)
+Etotal= $-α+β$ R (6)
 
-B6. Considerando che i sistemi si evolvono riducendo al minimo la loro energia totale,
-Indica quale sarebbe il comportamento del raggio R della stella
-evoluzione. Cioè, la radio tende a diminuire, si mantiene costante?
-tende ad aumentare? Considerate questo caso nei seguenti casi:
+B6. Considerando che i sistemi evolvono minimizzando la loro energia totale, indichi quale sarebbe il comportamento del raggio R della stella nell'evoluzione. Vale a dire: il raggio tende a diminuire?, rimane costante?, tende ad aumentare? Analizzi questa situazione nei seguenti casi:
 
 1. α> β
 
@@ -1971,65 +1377,29 @@ tende ad aumentare? Considerate questo caso nei seguenti casi:
 
 3. α< β
 
-dove α e β sono le quantità che appaiono nella formula dell'energia
-totale (6).
+dove α e β sono le quantità che compaiono nella formula dell'energia totale (6).
 
-B7. A partire dalla configurazione di equilibrio identificata nell'articolo precedente,
-determina la massa del Chandrasekhar MC. Esprimete in termini di ħ, G, c e
-mp.
+B7. A partire dalla configurazione di equilibrio identificata nel punto precedente, determini la massa di Chandrasekhar MC. Esprimala in termini di ħ, G, c e mp.
 
-Usando i valori delle quantità fisiche presentati alla fine della frase:
+Utilizzando i valori delle grandezze fisiche presentati alla fine dell'enunciato:
 
-B8. Calcolare il valore numerico del coefficiente
-MC
-- Oh, mio Dio. Esprimelo con un numero
-significativi.
+B8. Calcoli il valore numerico del quoziente MC Msol. Lo esprima con una cifra significativa.
 
-Si sa che il raggio di Renano di un nano bianco è proporzionale al prodotto di ħj,
-(Gc) k e (memp)
-l, dove j, k, l sono costanti da determinare.
+Si sa che il raggio renano di una nana bianca è proporzionale al prodotto di ħj, (Gc)k e (memp) l, dove j, k, l sono costanti da determinare.
 
-B9. Usando l'analisi dimensionale, trova j, k, l e scrivi la forma funzionale
-di Renana in termini di ħ, c, G, mp e me.
-18 - OAF 2018
-Costanti fisiche
-•
-Massaggio solare Msol= 2 $\times$ 1030 kg.
-•
-Costante gravitazionale di Newton G = 6,67 $\times 10-11$ N $m-2kg-2$.
-•
-Massa del protone mp = 1,67 $\times 10-27$ kg.
-•
-Massa dell'elettrone me = 9,1 $\times 10-31$ kg.
-•
-Costante di Planck ridotta ħ = 1,05 $\times 10-34$ J s.
-•
-La velocità della luce c= 3 $\times$ 108 m $s-1$.
+B9. Utilizzando l'analisi dimensionale, determini j, k, l e scriva la forma funzionale di Renana in termini di ħ, c, G, mp e me. 18 - OAF 2018 Costanti fisiche • Massa solare Msol= 2 $\times$ 1030 kg. • Costante di gravitazione universale di Newton G= 6.67 $\times 10-11$ N $m-2kg-2$. • Massa del protone mp= 1.67 $\times 10-27$ kg. • Massa dell'elettrone me= 9.1 $\times 10-31$ kg. • Costante di Planck ridotta ħ = 1.05 $\times 10-34$ J s. • Velocità della luce c= 3 $\times$ 108 m $s-1$.
 
-Prova sperimentale - Livello 2
+Prova sperimentale - 2nd Level
 
-Flatabilità di un corpo vuoto
+Galleggiabilità di un corpo cavo
 
-Introduzione
-Quando un corpo viene immerso nel seno di un liquido, se la densità media è
-inferiore a quella del liquido, fluttuerà. Ogni corpo che galleggia è soggetto a due forze
-Verticali e opposti: uno è il peso del corpo P̅ che è diretto verso il basso e l'altro è
-la spinta E̅ (peso del liquido sfogliato) rivolta verso l'alto.
-Se si tratta di un corpo rigido, il peso agisce nel centro di massa (CM) e il
-centro di massa del volume del liquido sfrattato, noto come centro di spinta
-(CE). P̅ e E̅ sono sempre uguali in modulo e, se sono colineali, il corpo rimarrà
-in posizione verticale come mostrato in figura 1.
+Introduzione Quando un corpo viene immerso in un liquido, se la sua densità media è inferiore a quella del liquido, il corpo galleggerà. Qualsiasi corpo che galleggia è sottoposto a due forze verticali e opposte: una è il peso del corpo P̅, diretto verso il basso, e l'altra è la spinta idrostatica E̅ (peso del liquido spostato), diretta verso l'alto. Se si tratta di un corpo rigido, il peso agisce nel centro di massa (CM) e la spinta idrostatica agisce nel centro di massa del volume di liquido spostato, noto come centro di spinta (CE). P̅ ed E̅ hanno sempre lo stesso modulo e, se sono collineari, il corpo rimarrà in posizione verticale come mostrato nella figura 1.
 
 Figura 1
 
-Tuttavia, il corpo può inclinarsi per molte cause esogeniche (come il vento, la
-L'azione delle onde, ecc.) che provoca che il centro di spinta si sposthi verso un nuovo
-Posizione CE' come illustrato in figure 2a e 2b. Ciò provoca che le forze che
-agiscono sul corpo generano una torsione sul corpo.
+Tuttavia, il corpo può essere inclinato da molte cause esogene (come il vento, l'azione delle onde, ecc.), facendo sì che il centro di spinta si sposti in una nuova posizione CE', come mostrato nelle figure 2a e 2b. Ciò fa sì che le forze che agiscono sul corpo generino una coppia sul corpo stesso.
 
-Figura 2a Figura 2b
-OAF 2018 - 19
-Se il punto Q, sfide
+Figura 2a Figura 2b OAF 2018 - 19 Se il punto Q, defi
 
 **Topic:** [[Astrophysics]], [[Gravitation]], [[Modern-Quantum Physics]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[de Broglie Relation (metodo)|de Broglie Relation]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
@@ -2041,141 +1411,67 @@ Se il punto Q, sfide
 
 Problem 3: Black Holes and White Dwarfs
 
-PART A.
-Black holes
-The Black Holes, one of the most fascinating predictions of the
-Einstein's theory of general relativity, they are objects.
-extremely dense, so much so, that if something falls into the hole: no more
-It can escape, not even the light!!!
-They are characterised by an event horizon (the "edge" of the
-The black hole) which delimits the area from which you cannot leave.
-Outside the event horizon, the gravitational field is similar to the
-produced by an ordinary material object.
+PART A. Black Holes Black holes, one of the most fascinating predictions of Einstein's General Theory of Relativity, are extremely dense objects—so dense that if anything falls into the hole, it can never escape, not even light!!! They are characterized by an event horizon (the "edge" of the black hole) that marks the boundary of the region from which escape is impossible. Outside the event horizon, the gravitational field is similar to that produced by an ordinary material object.
 
-The objective of this part of the problem is to find the relationship between mass and
-radio of a black hole. To achieve this, we'll combine ideas from Newtonian physics and
-Relativity and, while the results will be estimates, the ratio we will get from
-This form is identical to the one predicted by the theory of general relativity.
+The objective of this part of the problem is to find the relationship between the mass and the radius of a black hole. To achieve this, we will combine ideas from Newtonian physics and relativity, and although the results will be approximate, the relationship we obtain in this way is identical to that predicted by General Relativity.
 
-The relevant concepts to be taken into account are:
+The relevant concepts to take into account are:
 
-• Eject speed: the minimum speed at which a launch is to be made
-a particle from the surface of an object, so that it moves infinitely far from the
-body (i.e. the distance r to the center of the object becomes infinite: $r\to\infty$).
+• Escape velocity: this is the minimum speed at which a particle must be launched from the surface of an object in order to move infinitely far away from the body (that is, the distance r from the center of the object becomes infinite: $r\to\infty$).
 
-• Postgraduate in the theory of relativity: nothing can move faster than
-The light.
+• Postulate of the Theory of Relativity: nothing can move faster than light.
 
-A1. Calculate the velocity of vesc escape from a spherical object of mass M and
-radio R.
+A1. Calculate the escape velocity vesc from a spherical object of mass M and radius R.
 
-Now, we're going to look for the relationship that M and R must have for this object to represent a
-A black hole, that is, so that no particles, not even light, can escape.
-from their event horizon. For this it may be convenient to think of light as
-composed of particles moving at speed c.
+Now, we will look for the relationship that M and R must have so that this object represents a black hole—that is, so that no particle, not even light, can escape from its event horizon. For this purpose, it may be useful to think of light as being made up of particles moving at speed c.
 
-A2. Supposing we can use the expression vesc (found in item
-For relativistic systems, find the smallest upper limit
-for the radius R of the event horizon of a black hole of mass M.
+A2. Assuming we can use the vesc expression found in the previous item for relativistic systems, find the smallest upper bound for the radius R of the event horizon of a black hole of mass M.
 
-Note:
-- Relativistic systems are those involving speeds close to the
-of light and/or very intense gravitational fields.
-- A higher quota for a quantity f is an fsup value greater than or equal to f.
-16 - OAF 2018
-The following information shall be provided:
-White dwarfs
-Stars are kept in hydrostatic equilibrium due to the balance between the attraction
-gravitational (inward) and thermal pressure resulting from nuclear processes
-(outwardly).
+Note: - Relativistic systems are those involving velocities close to the speed of light and/or very intense gravitational fields. - An upper bound for a quantity f is a value fsup that is greater than or equal to f. 16 - OAF 2018 PART B. White dwarfs Stars remain in hydrostatic equilibrium due to the balance between gravitational attraction (inward) and the thermal pressure resulting from nuclear processes (outward).
 
-When the nuclear fuel runs out, gravitational pull dominates and the star
-It's starting to collapse. However, if the mass of the star is less than a certain value
-There is another process, purely quantum, that
-It's capable of stopping gravitational collapse. This process is based on the principle of
-Pauli exclusion, which says there can't be two electrons in the same state
-quantum in a certain region.
-When the star shrinks, the electrons are forced to occupy higher states.
-energy, generating a pressure (degeneration pressure) which balances this
-contraction if the mass of the star is less than the mass of Chandrasekhar; this
-The equilibrium system is known as the White Dwarf.
-If the mass of the star is greater than the mass of Chandrasekhar, the pressure of
-degeneration is insufficient to stop the collapse and the final state, much denser,
-It could be a neutron star or a black hole.
+When the nuclear fuel is exhausted, gravitational attraction dominates and the star begins to collapse. However, if the star's mass is less than a certain critical value called the Chandrasekhar Mass, there is another, purely quantum, process capable of halting gravitational collapse. That process is based on the Pauli exclusion principle, which states that no two electrons can occupy the same quantum state within a given region. As the star contracts, the electrons are forced into higher-energy states, generating a pressure (degeneracy pressure) that balances this contraction if the star's mass is less than the Chandrasekhar Mass; this equilibrium system is known as a white dwarf. If the star's mass is greater than the Chandrasekhar Mass, degeneracy pressure is insufficient to stop the collapse, and the final, much denser state may be a neutron star or a black hole.
 
-The goal of this part of the problem is to estimate Chandrasekhar's mass.
+The aim of this part of the problem is to estimate the Chandrasekhar mass.
 
-To simplify the expressions, you can disregard numbers like 2,3,5, $\pi$, etc. which
-appear in the resolution of the following items. Do not underestimate the values of the
-physical constants presented at the end of the sentence.
+To simplify the expressions, you may neglect numbers such as 2, 3, 5, $\pi$, etc. that appear in solving the following items. Do NOT neglect the values of the physical constants given at the end of the statement.
 
-Consider that a star is a ball of hydrogen atoms (consisting of a
-electron and a proton), uniform density, mass M and radius R.
+Consider a star to be a sphere of hydrogen atoms (each atom consisting of one electron and one proton), with uniform density, mass M, and radius R.
 
-B1. Write the number of atoms per unit volume, n, in terms of the
-The total mass of the star M, the radius of the star R and the mass of the proton mp.
+B1. Write the number of atoms per unit volume, n, in terms of the total mass of the star M, the radius of the star R, and the mass of the proton mp.
 
-Note:
-- Please note that the mass of the electrons is much smaller than the mass
-mp de los protones $(me\ll mp$).
+Note: - Please note that the mass me of electrons is much smaller than the mass mp of protons $(me\ll mp$).
 
-B2. Find the ratio of the number of atoms per unit volume, n, and
-The number of electrons per unit volume, ne.
+B2. Find the relationship between the number of atoms per unit volume, n, and the number of electrons per unit volume, ne.
 
-Assuming the average kinetic energy of atoms in a star is Eat,
+Assuming that the average kinetic energy of the atoms in the star is Eat,
 
-B3. Write the kinetic energy EK of the set of all atoms in the
-star, in terms of n, Eat and R.
+B3. Write the kinetic energy EK of the entire set of atoms in the star in terms of n, Eat, and R.
 
-For ultra-relativistic electrons (at speeds close to c) the average energy of
-The atoms can be approximated as follows
+For ultra-relativistic electrons (with speeds close to c), the average energy of the atoms can be approximated as follows
 
 $Eat\approx pec$ (1)
 
-where p is the average linear pulse of the electrons.
+where pe is the average linear momentum of the electrons.
 
-Suppose there's an electron in every cubic volume on the λ-side where
+Suppose there is one electron in each cubic volume with side length λ, where
 
-λ=
-ħ
-pe 2)
-OAF 2018 - 17
-B4. Write the linear momentum pe in terms of the number of electrons per unit
-of volume, ne and ħ.
+λ= ħ pe 2) OAF 2018 - 17 B4. Write the linear momentum pe in terms of the number of electrons per unit volume, ne, and ħ.
 
-B5. From the above, and using equation (1)
-Write the kinetic energy EK in terms of ħ, mp, R and M. Express it in the
-EK form=
-β
-R and identify the value of β independent of R.
+B5. Based on what was found in the previous items and using equation (1), write the kinetic energy EK in terms of ħ, mp, R, and M. Express it in the form EK = β R and identify the value of β, which is independent of R.
 
-Consider that the total energy of the star can be approximated by the sum of the
-The gravitational formation energy EG and the kinetic energy EK, that is
+Consider that the total energy of the star can be approximated by the sum of the gravitational formation energy EG and the kinetic energy EK, that is
 
-Total = EG+ EK (3)
+Etotal = EG + EK (3)
 
 For a spherical, uniform star, the formation energy is
 
-EG= $-$
-α
-R (4)
-with
-α=
-3
-5 GM2 (5)
+EG= $-$ α R (4) with α= 3 5 GM2 (5)
 
-Using the equations (3), (4), (5) and presented in item B5, the total energy of the
-Star takes the form
+Using equations (3), (4), (5) and what is presented in item B5, the total energy of the star takes the form
 
-Total of the total
-$-α+β$
-R
- (6)
+Etotal= $-α+β$ R (6)
 
-B6. Considering that systems evolve by minimizing their total energy,
-Indicates what the behavior of the star's radius R would be in the
-The evolution of the world. I mean, does the radio tend to decrease, does it stay constant?
-Does it tend to increase? Consider the following:
+B6. Considering that systems evolve by minimizing their total energy, indicate what the behavior of the star's radius R would be during evolution. That is: does the radius tend to decrease? Does it remain constant? Does it tend to increase? Analyze this situation in the following cases:
 
 1. α> β
 
@@ -2183,65 +1479,29 @@ Does it tend to increase? Consider the following:
 
 3. α< β
 
-where α and β are the quantities that appear in the energy formula
-total (6).
+where α and β are the quantities that appear in the formula for the total energy (6).
 
-B7. From the equilibrium configuration identified in the previous item,
-determines the mass of Chandrasekhar MC. Express it in terms of ħ, G, c and
-mp.
+B7. Starting from the equilibrium configuration identified in the previous item, determine the Chandrasekhar mass MC. Express it in terms of ħ, G, c, and mp.
 
-Using the values of the physical quantities presented at the end of the sentence:
+Using the values of the physical quantities given at the end of the statement:
 
-B8. Calculate the numerical value of the quotient
-MC
-I'm not sure. Express it with a number
-It's meaningful.
+B8. Calculate the numerical value of the quotient MC Msol. Express it with one significant figure.
 
-It is known that the Rhineland radius of a white dwarf is proportional to the product of ħj,
-(Gc) k and (memp)
-l, where j, k, l are constants to determine.
+It is known that the Rhineland radius of a white dwarf is proportional to the product of ħj, (Gc)k, and (memp)l, where j, k, l are constants to be determined.
 
-B9. Using dimensional analysis, find j, k, l and write the functional form
-of Renana in terms of ħ, c, G, mp and me.
-18 - OAF 2018
-The following is a list of the physical constants:
-•
-The mass of the solar mass Msol = 2 $\times$ 1030 kg.
-•
-The Newton gravity constant G = 6.67 $\times 10-11$ N $m-2kg-2$.
-•
-The mass of the proton mp = 1.67 $\times 10-27$ kg.
-•
-The mass of the electron me = 9.1 $\times 10-31$ kg.
-•
-Constante de Planck reducida ħ = 1.05 $\times 10-34$ J s.
-•
-The speed of light c= 3 $\times$ 108 m $s-1$.
+B9. Using dimensional analysis, find j, k, and l and write the functional form of Renana in terms of ħ, c, G, mp, and me. 18 - OAF 2018 Physical Constants • Solar mass Msol= 2 $\times$ 1030 kg. • Newton's gravitational constant G= 6.67 $\times 10-11$ N $m-2kg-2$. • Proton mass mp= 1.67 $\times 10-27$ kg. • Electron mass me= 9.1 $\times 10-31$ kg. • Reduced Planck constant ħ = 1.05 $\times 10-34$ J s. • Speed of light c= 3 $\times$ 108 m $s-1$.
 
-The following shall be added to the list of the following:
+Experimental Test - 2nd Level
 
-Flotability of hollow body
+Buoyancy of a hollow body
 
-Introduction
-When a body is immersed in the breast of a liquid, if its average density is
-smaller than the liquid, it will float. Any body that floats is subject to two forces
-vertical and opposite: one is the body weight P̅ which is directed downwards and the other is
-the E̅ (weight of displaced liquid) thrust directed upwards.
-If the body is rigid, the weight acts at the centre of mass (CM) and the thrust at the centre of mass (CM).
-mass center of volume of displaced liquid, known as the centre of thrust
-(CE). P̅ and E̅ are always the same in modulus and, if they are colinear, the body will remain
-in vertical position as shown in Figure 1.
+Introduction When a body is immersed in a liquid, if its average density is less than that of the liquid, it will float. Any floating body is subject to two vertical, opposite forces: one is the weight of the body, P̅, directed downward, and the other is the buoyant force, E̅ (the weight of the displaced liquid), directed upward. If the body is rigid, the weight acts at the center of mass (CM), and the buoyant force acts at the center of mass of the displaced liquid volume, known as the center of buoyancy (CE). P̅ and E̅ are always equal in magnitude, and if they are collinear, the body will remain in a vertical position as shown in Figure 1.
 
 Figure 1
 
-However, the body can tilt for many exogenous causes (such as wind, wind,
-The wave action, etc.) causing the centre of thrust to shift to a new
-EC position' as shown in Figures 2a and 2b. This causes the forces that
-They act on the body, they generate torque on the body.
+However, the body can be tilted by many exogenous causes (such as wind, the action of waves, etc.), causing the center of pressure to shift to a new position CE', as shown in Figures 2a and 2b. This causes the forces acting on the body to generate a torque on the body.
 
-Figure 2a Figure 2b
-OAF 2018 - 19
-If the Q point, challenge
+Figure 2a Figure 2b OAF 2018 - 19 If point Q, defi
 
 **Topic:** [[Astrophysics]], [[Gravitation]], [[Modern-Quantum Physics]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[de Broglie Relation (metodo)|de Broglie Relation]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]

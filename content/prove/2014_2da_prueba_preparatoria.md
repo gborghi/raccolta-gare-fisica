@@ -9,7 +9,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 2014 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,object/tank-container,object/pipe-tube"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 2014 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,object/tank-container,object/pipe-tube,topic/thermodynamics,topic/fluid-mechanics,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -29,7 +29,7 @@ Suponga que el agua se calienta de una manera tal que la temperatura del agua en
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]], [[Elasticity & Materials]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VSL7g7uzQYF1F6qxaHi4WKjURxgPT-C2/view)
 
 
@@ -49,7 +49,7 @@ Supponiamo che l'acqua si riscaldasse in modo tale che la temperatura dell'acqua
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]], [[Elasticity & Materials]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VSL7g7uzQYF1F6qxaHi4WKjURxgPT-C2/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -68,12 +68,12 @@ Suppose that the water is heated in such a way that the temperature of the water
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]], [[Elasticity & Materials]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VSL7g7uzQYF1F6qxaHi4WKjURxgPT-C2/view)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 2014 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,object/gas,object/piston,object/tank-container"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 2014 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,object/gas,object/piston,object/tank-container,topic/thermodynamics,topic/kinetic-theory"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -100,7 +100,7 @@ c) ¿Cuál es el trabajo realizado por la fuerza externa aplicada sobre el pist�
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Gas (object)|Gas]], [[Piston (object)|Piston]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Piston (object)|Piston]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1VSL7g7uzQYF1F6qxaHi4WKjURxgPT-C2/view)
 
 
@@ -127,7 +127,7 @@ c) Qual è il lavoro effettuato dalla forza esterna applicata sul pistone quando
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Gas (object)|Gas]], [[Piston (object)|Piston]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Piston (object)|Piston]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1VSL7g7uzQYF1F6qxaHi4WKjURxgPT-C2/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -153,12 +153,12 @@ Imagine an experiment in which the following occurs: The piston is slowly pushed
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Gas (object)|Gas]], [[Piston (object)|Piston]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Piston (object)|Piston]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1VSL7g7uzQYF1F6qxaHi4WKjURxgPT-C2/view)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 2014 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,object/sphere"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 2014 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,object/sphere,topic/thermodynamics,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -225,7 +225,7 @@ If the coefficient of linear dilation of copper is $\alpha_\text{cu} = 1{,}65 \t
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Argentina 2014 — Quesito 4" data-tags="kg/prova,paese/Argentina,comp/Argent,object/bubble"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Argentina 2014 — Quesito 4" data-tags="kg/prova,paese/Argentina,comp/Argent,object/bubble,topic/fluid-mechanics,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -306,38 +306,41 @@ d) Valutare le buone qualità del metodo.
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Experiment 1 — Objective: Determine the atmospheric pressure**
+Experiment 1 — Objective: To determine atmospheric pressure
 
 **Brief description**
 
-The molecules on the surface of a fluid form a film, which produces an additional pressure on the interior of the fluid: this is the so-called surface tension force. It depends on the surface tension coefficient $\sigma$, which is a property of the fluid. For a fluid in the form of a spherical drop of radius $R$, the additional pressure due to the surface tension force is:
+The molecules at the surface of a fluid form a film, which exerts an additional pressure on the interior of the fluid: this is the so-called surface tension force. This force depends on the surface tension coefficient $\sigma$, which is a property of the fluid. For a fluid in the form of a spherical droplet of radius $R$, the additional pressure due to the surface tension force is:
 
 $$\Delta P = \frac{2\sigma}{R}$$
 
-**Necessary elements**
-- Two straws
-- A ruler
-- Container with soapy solution
+**Required items** - Two pipettes - A ruler - A container with soapy solution
 
-With the help of the straws and the soapy solution, produce two soap bubbles with different diameters.
+Using the sorbets and the soapy solution, produce two soap bubbles with different diameters.
 
 a) Measure the diameters corresponding to the two soap bubbles.
 
-After this, carefully bring the two soap bubbles together and make sure that a single bubble forms.
+After this, carefully bring the two soap bubbles together and try to ensure that they form a single bubble.
 
-b) Determine the diameter of this last bubble.
+b) Determine the diameter of this last pump.
 
-You must perform this experiment quite quickly and this will require some practice. The results are appropriate if the bubbles are stable and do not change significantly in size during the measurements.
+You must carry out this experiment fairly quickly, and this will require some practice. The results are acceptable if the bubbles are stable and do not change significantly in size during the measurements.
 
-c) Using the measured values of diameter or radius of the three bubbles, and the average value of the surface tension coefficient of the soapy water solution ($\sigma = 45{,}0 \times 10^{-3}\ \text{N/m}$), find a suitable formula to calculate the atmospheric pressure.
+c) Using the measured values of the diameter or radius of the three bubbles, and the average value of the surface tension coefficient of the soapy water solution ($\sigma = 45{,}0 \times 10^{-3}\ \text{N/m}$), find a suitable formula for calculating atmospheric pressure.
 
 Repeat the experiment several times.
 
-d) Evaluate the goodness of the method.
+d) Evaluate the merits of the method.
+
+**Topic:** [[Fluid Mechanics]], [[Thermodynamics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Error Propagation (competenza)|Error Propagation]]
+**Objects:** [[Bubble (object)|Bubble]]
+**Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1VSL7g7uzQYF1F6qxaHi4WKjURxgPT-C2/view)
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Argentina 2014 — Quesito 5" data-tags="kg/prova,paese/Argentina,comp/Argent,object/tank-container,object/gas"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Argentina 2014 — Quesito 5" data-tags="kg/prova,paese/Argentina,comp/Argent,object/tank-container,object/gas,topic/thermodynamics,topic/kinetic-theory"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -373,7 +376,7 @@ k) Explicar las observaciones y los resultados.
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Gas (object)|Gas]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1VSL7g7uzQYF1F6qxaHi4WKjURxgPT-C2/view)
 
 
@@ -409,34 +412,28 @@ k) Esprimi le osservazioni e i risultati.
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Gas (object)|Gas]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1VSL7g7uzQYF1F6qxaHi4WKjURxgPT-C2/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
 **Experiment 2 — Objective: To study the effect of atmospheric pressure**
 
-**Materials needed**
-- A candle or alcohol (bottle caps to hold the latter)
-- A ruler
-- Thermometer to estimate the temperature in the classroom
-- A deep source or a deep dish, transparent if possible
-- A transparent glass jar or a glass, straight if possible
-- Water
-- Matches
+**Required Items** - A candle or alcohol (soda bottle caps to contain the latter) - A ruler - A thermometer to estimate the temperature in the classroom - A deep container or a deep plate, preferably transparent - A clear glass jar or a glass, preferably straight-sided - Water - Matches
 
-**Safety:** the experiment involves combustibles (alcohol, wax) in combustion, be careful. Do not use large quantities of alcohol (no more than half a bottle cap). Keep the alcohol container away from the place where you will perform the experiment. Use safety matches, DO NOT USE A LIGHTER.
+**Safety:** The experiment involves burning fuels (alcohol, wax); be careful. Do not use large quantities of alcohol (no more than half a small soda capful). Keep the alcohol container away from the place where you will conduct the experiment. Use safety matches; DO NOT USE A LIGHTER.
 
 **Procedure:**
 
-- **A.** Put water in the container (source or dish).
-- **B.** Put alcohol in a small cap and float it on the water. Light the alcohol. (If using a candle, place it upright in the container and light it.)
-- **C.** Cover it with the jar, trying to minimize air losses (bubbles).
-- **D.** Determine the moment when the water begins to rise inside the jar.
-- **E.** When the fire has gone out, wait a few minutes and measure the height reached by the water level inside the jar (measure relative to the water surface in the container).
-f) Determine the change in volume occupied by the gas.
-g) Considering the atmospheric pressure (consult the teacher for its regional value), determine the final pressure inside the jar.
-h) Determine the number of moles of gas present in the jar.
-i) With the data obtained, estimate the value of the air temperature inside the jar at the beginning of the experiment.
-j) Repeat this procedure several times.
-k) Explain the observations and the results.
+- **A.** Put water in the container (bowl or plate).
+- **B.** Put alcohol in a small lid and float the lid on the water. Light the alcohol. (If using a candle, place it upright in the container and light it.)
+- **C.** Cover it with the flask, trying to minimize air losses (bubbles).
+- **D.** Determine the moment when the water inside the flask begins to rise.
+- **E.** Once the fire has gone out, wait a few minutes and measure the height reached by the water level inside the flask (measure relative to the water surface in the container).
+f) Determine the change in volume occupied by the gas. g) Considering atmospheric pressure (consult the instructor for its regional value), determine the final pressure inside the jar. h) Determine the number of moles of gas present in the jar. i) Using the data obtained, estimate the air temperature inside the jar at the beginning of the experiment. j) Repeat this procedure several times. k) Explain the observations and the results.
+
+**Topic:** [[Thermodynamics]], [[Kinetic Theory]]
+**Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Gas (object)|Gas]]
+**Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1VSL7g7uzQYF1F6qxaHi4WKjURxgPT-C2/view)

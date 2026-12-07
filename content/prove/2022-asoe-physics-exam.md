@@ -51,6 +51,7 @@ Per le seguenti domande a scelta multipla, supponiamo l'accelerazione dovuta all
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** -
 **Fonte:** [Testo (PDF) - p.4](https://drive.google.com/file/d/1VepPZxRwi_UPzPzH3SjRu7MKHd9Cphrj/view)
+**Risposta:** **b**
 
 
 
@@ -90,6 +91,7 @@ Per le seguenti domande a scelta multipla, supponiamo l'accelerazione dovuta all
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** -
 **Fonte:** [Testo (PDF) - p.4](https://drive.google.com/file/d/1VepPZxRwi_UPzPzH3SjRu7MKHd9Cphrj/view)
+**Risposta:** **b**
 
 
 
@@ -129,6 +131,7 @@ Per le seguenti domande a scelta multipla, supponiamo l'accelerazione dovuta all
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** -
 **Fonte:** [Testo (PDF) - p.4](https://drive.google.com/file/d/1VepPZxRwi_UPzPzH3SjRu7MKHd9Cphrj/view)
+**Risposta:** **d**
 
 
 
@@ -206,6 +209,7 @@ Supponiamo che la tartaruga si muova solo in direzione orizzontale e che il suo 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** -
 **Fonte:** [Testo (PDF) - p.6](https://drive.google.com/file/d/1VepPZxRwi_UPzPzH3SjRu7MKHd9Cphrj/view)
+**Risposta:** **a**
 
 
 
@@ -245,6 +249,7 @@ Supponiamo che la tartaruga si muova solo in direzione orizzontale e che il suo 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** -
 **Fonte:** [Testo (PDF) - p.6](https://drive.google.com/file/d/1VepPZxRwi_UPzPzH3SjRu7MKHd9Cphrj/view)
+**Risposta:** **b**
 
 
 
@@ -281,7 +286,7 @@ Supponiamo che la tartaruga si muova solo in direzione orizzontale e che il suo 
 
 <div class="qlang-split" data-lang="it"></div>
 
-7. Quale dei grafici seguenti descrive meglio l'energia meccanica totale di entrambi gli uccelli come funzione del tempo per gli uccelli prima e dopo la collisione.
+7. Quale dei seguenti grafici descrive meglio l'energia meccanica totale di entrambi gli uccelli in funzione del tempo, per gli uccelli prima e dopo la collisione?
 
 ![[_attachments/2022-asoe-physics-exam/2022-asoe-physics-exam_q07_f1.png]]
 
@@ -304,6 +309,7 @@ Supponiamo che la tartaruga si muova solo in direzione orizzontale e che il suo 
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** -
 **Fonte:** [Testo (PDF) - p.6](https://drive.google.com/file/d/1VepPZxRwi_UPzPzH3SjRu7MKHd9Cphrj/view)
+**Risposta:** **B**
 
 
 
@@ -343,6 +349,7 @@ Supponiamo che la tartaruga si muova solo in direzione orizzontale e che il suo 
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** -
 **Fonte:** [Testo (PDF) - p.7](https://drive.google.com/file/d/1VepPZxRwi_UPzPzH3SjRu7MKHd9Cphrj/view)
+**Risposta:** **c**
 
 
 
@@ -394,6 +401,7 @@ Supponendo che $G$, $M$ e $m$ siano costanti, quale combinazione di variabili da
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** -
 **Fonte:** [Testo (PDF) - p.7](https://drive.google.com/file/d/1VepPZxRwi_UPzPzH3SjRu7MKHd9Cphrj/view)
+**Risposta:** **d**
 
 
 
@@ -427,7 +435,7 @@ Supponendo che $G$, $M$ e $m$ siano costanti, quale combinazione di variabili da
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="ASOE 2022 - Quesito 11" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,topic/conservation-of-energy,argomento/meccanica,difficolta/5,multidisciplina/mono,object/inclined-plane"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="ASOE 2022 - Quesito 11" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,topic/conservation-of-energy,argomento/meccanica,difficolta/5,multidisciplina/mono,object/inclined-plane,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -494,54 +502,54 @@ b) How far do they travel in the $x$-direction before they stop? (4 marks)
 
 **Sezione B: Skateboarding** (Tempo suggerito: 35 minuti)
 
-Un skateboarder sta testando una nuova funzionalità nel loro parco di skate locale. Esso è costituito da due rampe lisce e da una superficie piatta liscia tra di esse, come mostrato nel diagramma di seguito. Il pattinatore inizia in cima ad una rampa e lascia che lo skateboard ruoli liberamente attraverso il percorso. Cioè, non spingono il terreno o forniscono alcun "impulso" allo skateboard in nessun momento.
+Uno skater sta provando una nuova struttura nel proprio skate park locale. Essa è composta da due rampe lisce e da una superficie piana liscia posta tra le due, come mostrato nel diagramma sottostante. Lo skater parte dalla parte alta di una delle rampe e lascia che lo skateboard rotoli liberamente lungo il percorso. In altre parole, in nessun momento spinge con i piedi da terra né fornisce alcun "boost" allo skateboard.
 
-Supponiamo che il pattinatore possa passare senza problemi dalla rampa alla superficie piatta (senza perdita di energia). Prendete l'accelerazione dovuta alla gravità come 9,81 m/s$^2$.
+Si assuma per tutto il tempo che il pattinatore possa passare senza problemi dalla rampa alla superficie piana (senza perdita di energia). Si prenda l'accelerazione di gravità pari a 9,81 m/s$^2$.
 
-Per tutte le domande di grafica non sono necessari calcoli, si prevede solo la forma generale del grafico.
+Per tutte le domande riguardanti la rappresentazione grafica, non sono necessari calcoli: ci si aspetta solo la forma generale del grafico.
 
 ![[_attachments/2022-asoe-physics-exam/2022-asoe-physics-exam_q11_f1.png]]
 
-a) disegnare un diagramma del corpo libero del pattinatore sulla rampa,
-- i) mentre si sale la rampa; (1 punto)
-- ii) e scendere la rampa. 1 punto
+a) Disegna il diagramma del corpo libero del pattinatore sulla rampa,
+- i) mentre si sale sulla rampa; (1 punto)
+- ii) e scendendo per la rampa. (1 punto)
 
-b) Segnare un diagramma della velocità in funzione del tempo dello sciatto per tre giri. Un giro implica che il pattinatore scenda una rampa, attraversa il piano e sale la rampa opposta. 1 punto
+b) Disegna un grafico della velocità in funzione del tempo per il pattinatore, per tre giri. Un giro consiste nel fatto che il pattinatore scenda lungo una rampa, percorra la parte piana e salga lungo la rampa opposta. (1 punto)
 
-c) Ora, su un singolo insieme di assi, disegnare tre tratti diversi:
-- i. energia cinetica del pattinatore
+c) Ora, su un unico sistema di assi, traccia tre grafici diversi:
+- i. l'energia cinetica del pattinatore
 - ii. energia potenziale gravitazionale
-- III. energia meccanica totale
+- iii. energia meccanica totale
 
-ciascuno come funzione del tempo per tre giri. 2 punti)
+ciascuno in funzione del tempo per tre giri. (2 punti)
 
 **Parte 2**
 
-Dopo il feedback del pattinatore, il consiglio aggiunge un materiale grosso con alcune, ma basso attrito alla superficie piatta. Le rampe restano lisce e non si modificano le dimensioni.
+In seguito al feedback dello skater, il consiglio aggiunge alla superficie piana un materiale ruvido con una certa frizione, ma bassa. Le rampe restano lisce e nessuna dimensione viene modificata.
 
 ![[_attachments/2022-asoe-physics-exam/2022-asoe-physics-exam_q11_f2.png]]
 
-a) Disegnare un diagramma della carrozzeria libera del pattinatore sulla nuova superficie piatta. 1 punto
+a) Disegna il diagramma del corpo libero del pattinatore sulla nuova superficie piana. (1 punto)
 
-b) Segnare un diagramma della velocità in funzione del tempo dello skate per tre giri, utilizzando la stessa definizione di giro della parte 1. Supponiamo che per questa parte il pattinatore non si ferma durante questi giri. 2 punti)
+b) Disegna un grafico della velocità in funzione del tempo per il pattinatore, relativo a tre giri, utilizzando la stessa definizione di giro della parte uno. Per questa parte, supponi che il pattinatore non si fermi durante questi giri. (2 punti)
 
-c) Segnare un diagramma di energia meccanica totale soltanto in funzione del tempo in tre giri. 2 punti)
+c) Disegna uno schizzo di un grafico che rappresenti solo l'energia meccanica totale in funzione del tempo nell'arco di tre giri. (2 punti)
 
-Il coefficiente di attrito, $\mu$, del materiale grezzo è di 0,0150. Supponiamo che il pattinatore e lo skateboard pesino 70,0 kg.
+Il coefficiente di attrito, $\mu$, del materiale ruvido è 0,0150. Si assuma che lo skater e lo skateboard pesino 70,0 kg.
 
-d) Quanti giri completi il pattinatore completa prima di arrivare a un'ostazione? (3 punti)
+d) Quante girate complete compie il pattinatore prima di fermarsi? (3 punti)
 
-e) Qual è la distanza orizzontale (in direzione $y$) del pattinatore dalla parte superiore della rampa sinistra (originario indicato sul diagramma) quando si ferma? 2 punti)
+e) Qual è la distanza orizzontale (nella direzione $y$) del pattinatore dal punto più alto della rampa di sinistra (origine indicata nel diagramma) quando si ferma? (2 punti)
 
 **Parte 3**
 
 ![[_attachments/2022-asoe-physics-exam/2022-asoe-physics-exam_q11_f3.png]]
 
-Il pattinatore inizia ora a scendere in una rampa in un angolo, come mostrato nel diagramma sopra da un punto di vista da occhi d'uccello. Supponiamo che alla fine di ogni giro, il pattinatore si gira e lascia la rampa all'angolo in cui arriva, riflettuto sull'asse $y$. La rampa ha le stesse dimensioni delle prime due parti. Il materiale grezzo rimane sulla superficie piatta e le rampe rimangono lisce.
+Ora il pattinatore percorre inizialmente la rampa in discesa con un certo angolo, come mostrato nel diagramma sopra in vista dall'alto. Si assuma che, alla fine di ogni giro, il pattinatore faccia inversione e lasci la rampa con lo stesso angolo con cui vi arriva, riflesso rispetto all'asse $y$. La rampa ha le stesse dimensioni di quelle delle prime due parti. Il materiale ruvido rimane sulla superficie piana e le rampe restano lisce.
 
-a) Quanti giri completano il pattinatore prima di fermarsi? (4 punti)
+a) Quante girate complete compie il pattinatore prima di fermarsi? (4 punti)
 
-b) Quanto lontano si viaggia nella direzione $x$ prima di fermarsi? (4 punti)
+b) Quanto viaggiano in direzione $x$ prima di fermarsi? (4 punti)
 
 **Topic:** [[Conservation of Energy]], [[Newtonian Mechanics]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -625,61 +633,61 @@ A component of Alice and Bob's design is a hot spot and they need to cool it dow
 
 **Sezione C: Satellite** (Tempo suggerito: 32 minuti)
 
-Il calore scorre principalmente attraverso la convezione, la conduzione e la radiazione. La convezione è il fattore più dominante per il flusso di calore sulla terra. Nel spazio tuttavia non c'è infame mancanza di aria, questo causa una sfida per la progettazione della sonda spaziale, poiché senza una attenta considerazione della conduzione e della radiazione, la sonda può facilmente sovraccalzare o diventare troppo fredda. Qui esamineremo i flussi di calore conduttivi come quando è necessario un dissipatore di calore per essere termicamente accoppiato a una fonte di calore in una nave spaziale.
+Il calore si trasferisce principalmente per convezione, conduzione e radiazione. La convezione è il motore predominante dei flussi di calore sulla Terra. Nello spazio, tuttavia, come è noto, non c'è aria; ciò rappresenta una sfida per la progettazione delle navicelle spaziali, poiché, senza una attenta considerazione della conduzione e della radiazione, le navicelle spaziali potrebbero surriscaldarsi facilmente o diventare troppo fredde. Qui esamineremo i flussi di calore per conduzione, come nel caso in cui, all'interno di una navicella spaziale, sia necessario accoppiare termicamente un dissipatore di calore a una sorgente di calore.
 
-Si consideri una piastra rettangolare di metallo di lunghezza $l$, larghezza $w$ e spessore $t$. Il calore che scorre attraverso la lunghezza della piastra tramite conduttività è proporzionale alla sua larghezza, spessore e differenza di temperatura lungo la lunghezza della piastra $\Delta T = T_2 - T_1$ e inverso proporzionale alla lunghezza della piastra.
+Si consideri una piastra metallica rettangolare di lunghezza $l$, larghezza $w$ e spessore $t$. Il calore che fluisce lungo la lunghezza della piastra per conduzione è proporzionale alla sua larghezza, al suo spessore e alla differenza di temperatura lungo la lunghezza della piastra $\Delta T = T_2 - T_1$, ed è inversamente proporzionale alla lunghezza della piastra.
 
 ![[_attachments/2022-asoe-physics-exam/2022-asoe-physics-exam_q12_f1.png]]
 
-L'espressione per la quantità di flusso di calore $Q$ attraverso la piastra è:
+L'espressione per la quantità di flusso termico $Q$ che attraversa la piastra è:
 
 $$Q = \frac{k\,w\,t\,\Delta T}{l}$$
 
-Questa costante di proporzionalità, $k$, nota come conducibilità termica, è materiale dipendente. Il calore può essere trasferito più facilmente attraverso la conduzione attraverso materiali ad alta conducibilità termica.
+Questa costante di proporzionalità, $k$, nota come conducibilità termica, dipende dal materiale. Il calore può trasferirsi più facilmente per conduzione attraverso materiali caratterizzati da una elevata conducibilità termica.
 
-Si consideri una piastra di larghezza $w$, spessore $t$, lunghezza $l$, conducibilità termica $k$, con una differenza di temperatura $T_1$ sul lato sinistro e $T_2$ sul lato destro.
+Si consideri una piastra di larghezza $w$, spessore $t$, lunghezza $l$, conducibilità termica $k$, con una differenza di temperatura di $T_1$ sul lato sinistro e di $T_2$ sul lato destro.
 
-1. Con i valori $k = 160$ W/(m.K), $w = 5$ cm, $t = 3$ mm, $l = 20$ cm, $T_1 = 270$ K, $T_2 = 300$ K, calcolare il calore che scorre attraverso la piastra. 1 punto
+1. Utilizzando i valori $k = 160$ W/(m.K), $w = 5$ cm, $t = 3$ mm, $l = 20$ cm, $T_1 = 270$ K, $T_2 = 300$ K, calcolare il calore che fluisce attraverso la piastra. (1 punto)
 
-Ora esploreremo la temperatura della piastra in diversi punti lungo la sua lunghezza. A entrambe le estremità della piastra sono collegate a due serbatoi di calore a $T_1$ e $T_2$; si presume che questi siano così grandi da avere una temperatura costante.
+Ora esploreremo la temperatura della piastra in diversi punti lungo la sua lunghezza. Alle due estremità, la piastra è collegata a due serbatoi termici a $T_1$ e $T_2$; si assume che tali serbatoi siano così grandi che la loro temperatura rimanga costante.
 
-Considerare la divisione di questa piastra in due piastre di lunghezza $a$ e $b$, con $a + b = l$.
+Si consideri la possibilità di dividere questa piastra lungo la sua larghezza in due piastre di lunghezza $a$ e $b$, con $a + b = l$.
 
-Considereremo lo stato di stabilità in cui la temperatura della piastra non cambia e quindi il calore che scorre attraverso entrambe le piastre è lo stesso. Possiamo usare questa costruzione per trovare la temperatura in qualsiasi punto lungo la piastra scegliendo diversi valori di $a$.
+Considereremo lo stato stazionario in cui la temperatura della piastra non varia e, pertanto, il calore che fluisce attraverso entrambe le piastre è lo stesso. Possiamo utilizzare questa costruzione per determinare la temperatura in qualsiasi punto lungo la piastra, scegliendo valori diversi di $a$.
 
 ![[_attachments/2022-asoe-physics-exam/2022-asoe-physics-exam_q12_f2.png]]
 
-2. Qual è la temperatura a due terzi della lunghezza della piastra da sinistra? 1 punto
+2. Qual è la temperatura a due terzi della lunghezza della piastra, a partire dal lato sinistro? (1 punto)
 
-3. Disegnare un grafico della temperatura dell'asta in funzione della distanza dal lato sinistro. (3 punti)
+3. Disegna un grafico della temperatura della sbarra in funzione della distanza dal lato sinistro. (3 punti)
 
-Immaginate ora una piastra di rame unita lungo la sua larghezza a una piastra di alluminio come mostrato nel diagramma. La conducibilità termica del rame è circa 2,5 volte quella dell'alluminio, sia la piastra di rame che quella di alluminio hanno la stessa lunghezza $l$.
+Ora immagina una lamina di rame accoppiata, lungo la sua larghezza, a una lamina di alluminio come mostrato nel diagramma. La conduttività termica del rame è circa 2,5 volte quella dell'alluminio; sia la lamina di rame sia quella di alluminio hanno la stessa lunghezza $l$.
 
 ![[_attachments/2022-asoe-physics-exam/2022-asoe-physics-exam_q12_f3.png]]
 
-4. La caduta di temperatura è maggiore nell'alluminio o nella piastra di rame? giustifica la tua risposta. 2 punti)
+4. La diminuzione di temperatura è maggiore attraverso la piastra di alluminio o quella di rame? Motiva la tua risposta. (2 punti)
 
-Immaginate che le piastre non fossero unite da un lato all'altro, ma piuttosto piantate una sopra l'altra, come mostrato nel diagramma di seguito.
+Immagina che le piastre non fossero unite estremità a estremità, ma fossero piuttosto impilate l'una sull'altra come mostrato nel diagramma sottostante.
 
 ![[_attachments/2022-asoe-physics-exam/2022-asoe-physics-exam_q12_f4.png]]
 
-5. Calcolare il calore massimo al secondo che il sistema può condurre se la differenza di temperatura deve rimanere inferiore a 3 K. 2 punti)
+5. Calcolare il calore massimo per secondo che il sistema è in grado di trasmettere se si vuole che la differenza di temperatura rimanga inferiore a 3 K. (2 punti)
 
-Quando si tenta di spostare il calore da una parte di una nave spaziale ad un'altra, è utile progettare un sistema conduttivo che possa trasportare una grande quantità di calore con un piccolo calo di temperatura, pur essendo il più leggero possibile.
+Quando si cerca di spostare il calore da una parte di un veicolo spaziale a un'altra, è vantaggioso progettare un sistema conduttivo in grado di trasportare una grande quantità di calore con una piccola caduta di temperatura, pur essendo il più leggero possibile.
 
-Alice e Bob sono due ingegneri che hanno progettato una parte composta che ritengono abbia migliori prestazioni. Entrambi hanno una piastra di alluminio di base, tuttavia Alice ha coperto la metà superiore della piastra con rame mentre Bob ha coperto la metà destra.
+Alice e Bob sono due ingegneri che hanno progettato ciascuno una parte composita che ritengono avere prestazioni migliori. Entrambi hanno una piastra di alluminio di base; tuttavia, Alice ha rivestito la metà superiore della piastra con rame, mentre Bob ha rivestito la metà destra.
 
-Alice sostiene che è meglio avere la metà posteriore coperta di rame in quanto fornisce un percorso di alta conducibilità fino al freddo. Bob sostiene che il suo design è migliore in quanto dà a tutta la hot end un percorso di alta conductività per il più lungo possibile.
+Alice sostiene che sia meglio rivestire di rame la metà posteriore, poiché questa offre un percorso ad alta conduttività che si estende per tutta la lunghezza, dall'estremità calda a quella fredda. Bob sostiene che il suo progetto è migliore, dato che fornisce all'intera estremità calda un percorso ad alta conduttività per il maggior tempo possibile.
 
 ![[_attachments/2022-asoe-physics-exam/2022-asoe-physics-exam_q12_f5.png]]
 
-6. Di chi è la ragione? Usa le equazioni per giustificare la tua risposta. 2 punti)
+6. Il ragionamento di chi è corretto? Usa equazioni per giustificare la tua risposta. (2 punti)
 
-Una componente del design di Alice e Bob è un punto caldo e devono calmarlo. Dopo aver letto un po', scoprono che una struttura simile a un albero sarà la più efficace per distribuire il calore dal punto caldo. Tuttavia, ritengono che devono ancora ottenere un po' di più performance. Come modifica per migliorare la distribuzione del calore Alice pensa che dovrebbero aggiungere un'ulteriore alluminio collegando i rami insieme, tuttavia Bob pensa che sarebbe meglio aggiungere nuovi rami.
+Una componente del progetto di Alice e Bob è un punto caldo, e devono raffreddarlo. Dopo aver letto un po', scoprono che una struttura simile a un albero sarà la soluzione migliore per distribuire il calore proveniente dal punto caldo. Scoprono però di dover comunque estrarre ancora un po' di prestazioni in più. Come modifica per migliorare la distribuzione del calore, Alice ritiene che dovrebbero aggiungere alluminio supplementare per collegare tra loro i rami; Bob, invece, pensa che sarebbe meglio aggiungere nuovi rami.
 
 ![[_attachments/2022-asoe-physics-exam/2022-asoe-physics-exam_q12_f6.png]]
 
-7. Chi ha modificato il suo sistema? Assicurati di giustificare la tua risposta. (4 punti)
+7. Quale modifica avrà prestazioni migliori? Assicurati di giustificare la tua risposta. (4 punti)
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Graph Linearization (metodo)|Graph Linearization]]
@@ -689,7 +697,7 @@ Una componente del design di Alice e Bob è un punto caldo e devono calmarlo. Do
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="ASOE 2022 - Quesito 13" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Fisica Moderna,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/4,multidisciplina/multi,object/photon,object/electron,object/atom,object/satellite"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="ASOE 2022 - Quesito 13" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Fisica Moderna,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/4,multidisciplina/multi,object/photon,object/electron,object/atom,object/satellite,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -740,42 +748,42 @@ b) If we have a 780.00000 nm laser that is red-detuned such that $\Delta\lambda 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Sezione D: Laser e Atomi** (Tempo suggerito: 15 minuti)
+**Sezione D: Laser e atomi** (Tempo suggerito: 15 minuti)
 
-1. Se una fonte sonora si muove rispetto all'osservatore, si osserverà un fenomeno noto come effetto Doppler. Questo effetto descrive il cambiamento di frequenza di un'onda quando c'è un movimento relativo tra la fonte d'onda e l'osservatore. Per un'origine sonora in movimento, questo effetto può essere spiegato considerando i fronti d'onda emessi dalla fonte. In direzione in cui si muove la fonte, i fronti d'onda saranno "bunched" insieme come mostrato di seguito, contribuendo a una lunghezza d'onda più piccola osservata. Nella direzione opposta, i fronti d'onda sono spaziati più a distanza, e si vede una lunghezza d'onda più lunga.
+1. Se una sorgente sonora si muove rispetto a un osservatore, si osserverà un fenomeno noto come effetto Doppler. Questo effetto descrive la variazione della frequenza di un'onda quando vi è un moto relativo tra la sorgente dell'onda e l'osservatore. Nel caso di una sorgente sonora in movimento, tale effetto può essere spiegato considerando i fronti d'onda emessi dalla sorgente. Nella direzione in cui la sorgente si muove, i fronti d'onda risulteranno "raggruppati" insieme, come mostrato di seguito, contribuendo a una lunghezza d'onda osservata più piccola. Nella direzione opposta, i fronti d'onda sono più distanziati tra loro e si osserva una lunghezza d'onda maggiore.
 
 ![[_attachments/2022-asoe-physics-exam/2022-asoe-physics-exam_q13_f1.png]]
 
-Questo effetto è evidente quando una macchina si avvicina - mentre si muove verso di voi, il tono che senti aumenta. Mentre l'auto si allontana, viene abbassata in conformità all'effetto Doppler. Possiamo descrivere questo spostamento di frequenza:
+Questo effetto è evidente quando un'auto si avvicina: man mano che si muove verso di te, l'altezza tonale che senti aumenta. Quando l'auto si allontana, l'altezza tonale diminuisce in accordo con l'effetto Doppler. Possiamo descrivere questo spostamento di frequenza mediante:
 
 $$f = \frac{c}{c \pm v_s}\, f_0$$
 
-Se $c$ è la velocità del suono nel mezzo (343 m/s in aria), $v_s$ è la velocità della fonte, $f_0$ è la frequenza della fonte e $f$ è la frequenza udita da un osservatore.
+Dove $c$ è la velocità del suono nel mezzo (343 m/s nell'aria), $v_s$ è la velocità della sorgente, $f_0$ è la frequenza della sorgente e $f$ è la frequenza percepita da un osservatore.
 
-a) Considerate un corno di auto, che ha una frequenza di 420 Hz. Se un'auto che viaggia a 80 km/h si sta muovendo davanti a voi, qual è la frequenza che sentite quando:
+a) Si consideri il clacson di un'automobile, che ha una frequenza di 420 Hz. Se un'automobile che viaggia a 80 km/h ti sta passando accanto, qual è la frequenza che senti quando:
 - i) Si sta muovendo verso di te (1 punto)
 - ii) Si sta allontanando da te (1 punto)
-- iii) Direttamente davanti a voi (1 punto)
+- iii) Direttamente davanti a te (1 punto)
 
-La luce si comporta come un'onda, quindi ci si potrebbe aspettare che l'effetto Doppler sia rilevante anche qui. In effetti è così! Per gli osservatori che si muovono a velocità non relativistiche (cioè velocità molto più piccole della velocità della luce) l'equazione di spostamento di Doppler viene invece data da:
+La luce si comporta come un'onda, quindi potremmo aspettarci che anche qui l'effetto Doppler sia rilevante. E infatti lo è! Per gli osservatori che si muovono a velocità non relativistiche (ossia a velocità molto inferiori alla velocità della luce), l'equazione dello spostamento Doppler è invece data da:
 
 $$f = \left(1 + \frac{v}{c}\right) f_0$$
 
-b) Se la Terra invia un segnale radio di 2 GHz a un satellite in movimento, che poi riflette il segnale di nuovo sulla Terra a una frequenza superiore a 3,8 kHz, a che velocità si muove il satellite nella direzione della propagazione delle onde radio? (3 punti)
+b) Se la Terra invia un segnale radio a 2 GHz a un satellite in movimento, il quale poi riflette il segnale verso la Terra a una frequenza superiore di 3,8 kHz, a che velocità si muove il satellite nella direzione di propagazione dell'onda radio? (3 punti)
 
-2. Un modello semplice di un atomo consiste di elettroni che orbitano intorno a un nucleo carico positivo. La meccanica quantistica prevede che questo arredo si traduca in una struttura di guscio per gli elettroni in orbita, dove questi elettroni possono occupare solo livelli di energia discreti. Gli spazi e le posizioni di questi livelli sono specifici per ogni elemento.
+2. Un modello semplice dell'atomo consiste in elettroni che orbitano attorno a un nucleo carico positivamente. La meccanica quantistica prevede che questa configurazione determini una struttura a gusci per gli elettroni in orbita, nella quale tali elettroni possono occupare solo livelli energetici discreti. Gli intervalli e le posizioni di questi livelli sono specifici per ciascun elemento.
 
 ![[_attachments/2022-asoe-physics-exam/2022-asoe-physics-exam_q13_f2.png]]
 
-I fotoni in arrivo possono eccitare gli elettroni in questi gusci verso i gusci più alti, solo se il fotone ha un'energia che corrisponde esattamente allo spazio energetico tra i livelli ($\Delta E = hf$). Questo è indicato in precedenza, dove $n$ indica il livello di energia. Poiché solo specifiche energie fotoniche eccitano determinate transizioni, la conoscenza degli spettri di transizione ci consente di identificare in modo unico gli elementi. Può verificarsi anche il processo inverso: dopo che un elettrone è stato eccitato, decadrà al livello originale ed emetterà un fotone con questa differenza di energia. Tuttavia, l'atomo rimane in stato eccitato per un certo periodo di tempo prima di decadere.
+I fotoni in arrivo possono eccitare gli elettroni in queste gusci portandoli in gusci di energia superiore, solo se il fotone possiede un'energia che corrisponde esattamente alla differenza di energia tra i livelli ($\Delta E = hf$). Ciò è mostrato sopra, dove $n$ indica il livello energetico. Poiché solo energie fotoniche specifiche eccitano certe transizioni, la conoscenza degli spettri di transizione ci consente di identificare in modo univoco gli elementi. Può verificarsi anche il processo inverso: dopo che un elettrone è stato eccitato, decadrà verso il livello originale ed emetterà un fotone con questa differenza di energia. Tuttavia, l'atomo rimane nello stato eccitato per un certo periodo di tempo prima di decadere.
 
-a) C'è anche un'altra struttura di livello energetico all'interno di ciascun guscio. Di conseguenza, possono verificarsi transizioni associate a questa struttura. Per il rubidio-85, le transizioni entro il livello di energia $n = 5$ possono essere eccitate con fotoni di lunghezza d'onda 780,0 e 794,8 nm. Usando queste informazioni, calcolare le energie di questi fotoni in eV. (3 punti)
+a) All'interno di ciascuna guscio esiste inoltre una ulteriore struttura dei livelli energetici. Di conseguenza, possono verificarsi transizioni associate a questa struttura. Nel caso del rubidio-85, le transizioni all'interno del livello energetico $n = 5$ possono essere eccitate mediante fotoni di lunghezza d'onda pari a 780,0 e 794,8 nm. Utilizzando queste informazioni, calcola le energie di questi fotoni in eV. (3 punti)
 
-I fisici possono "adattare" (aumentare o diminuire leggermente) la lunghezza d'onda di un laser, in modo che gli atomi con determinate velocità siano più probabili di essere assorbiti. La detunzione rossa si riferisce a rendere la lunghezza d'onda laser leggermente più lunga (più rossa), mentre la detunzione blu rende la lunghezza d'onda più breve (più blu).
+I fisici possono "sintonizzare" (aumentare o diminuire leggermente) la lunghezza d'onda di un laser, in modo che gli atomi con determinate velocità abbiano maggiori probabilità di essere assorbiti. Lo spostamento verso il rosso consiste nel rendere la lunghezza d'onda del laser leggermente più lunga (più rossa), mentre lo spostamento verso il blu la rende più corta (più blu).
 
 ![[_attachments/2022-asoe-physics-exam/2022-asoe-physics-exam_q13_f3.png]]
 
-b) Se abbiamo un laser di 780.00000 nm che è rossa-tonnato in modo che $\Delta\lambda = 0.0003$ nm, quale atomo avrà la più alta probabilità di assorbire questa luce? Spiegate come avete deciso di scegliere. (4 punti)
+b) Se abbiamo un laser da 780.00000 nm spostato verso il rosso in modo tale che $\Delta\lambda = 0.0003$ nm, quale atomo avrà la probabilità più alta di assorbire questa luce? Spiega come hai determinato la tua scelta. (4 punti)
 
 **Topic:** [[Modern-Quantum Physics]], [[Oscillations & Waves]]
 **Metodi:** [[Photon Energy Relation (metodo)|Photon Energy Relation]], [[Bohr Model & Quantization (metodo)|Bohr Model & Quantization]], [[Wave Equation (metodo)|Wave Equation]]
@@ -854,56 +862,52 @@ Determine the values of $a$, $b$, $c$ and $d$ in this equation. Please show your
 
 **Sezione E: Fisica insolita** (Tempo suggerito: 18 minuti)
 
-La domanda 1
+**Domanda 1**
 
-L'analisi dimensionale è un processo utilizzato che consente ai fisici di determinare la forma di un'equazione considerando le unità di ogni termine. In ogni equazione in fisica le dimensioni (unità) sul lato sinistro dell'equazione devono essere uguali alle dimensioni sul lato destro dell'equazione. Le parole sommate devono avere le stesse dimensioni.
+L'analisi dimensionale è un processo utilizzato che consente ai fisici di determinare la forma di un'equazione considerando le unità di misura di ciascun termine. In ogni equazione della fisica, le dimensioni (le unità di misura) presenti nel membro di sinistra devono essere uguali alle dimensioni presenti nel membro di destra. Anche i termini che vengono sommati devono avere le stesse dimensioni.
 
-Ciò significa che è possibile utilizzare un'equazione per determinare l'equivalenza di diverse unità SI. Ad esempio, conoscendo l'equazione $F = ma$, si può determinare che le unità di forza (Newtons) devono essere uguali alle unità di massa (kilogrammi) moltiplicate per le unità di accelerazione (metri al secondo quadrato). 1 Newton deve pertanto essere uguale a 1 kg m/s/s.
+Ciò significa che è possibile utilizzare un'equazione per determinare l'equivalenza tra diverse unità SI. Ad esempio, conoscendo l'equazione $F = ma$, si può stabilire che le unità di forza (newton) devono essere uguali alle unità di massa (chilogrammi) moltiplicate per le unità di accelerazione (metri al secondo quadrato). Pertanto, 1 newton deve essere uguale a 1 kg m/s/s.
 
-Le seguenti sottotitoli possono essere tentati in qualsiasi ordine.
+Le seguenti sottoparti di questa domanda possono essere affrontate in qualsiasi ordine.
 
-Un oggetto di superficie $A$ (m$^2$) di forma molto insolita, che si muove attraverso un fluido con velocità $v$ (m/s), è stato previsto che subisca una forza di trazione $F$ (kg m/s/s) secondo la seguente formula:
+È stato previsto che un oggetto dalla forma molto insolita, con area superficiale $A$ (m$^2$), che si muove attraverso un fluido con velocità $v$ (m/s), subisca una forza di resistenza $F$ (kg m/s/s) secondo la seguente formula:
 
 $$F = av + bAv^2 + \frac{cv}{A + d}$$
 
-Se $a$, $b$, $c$ e $d$ sono costanti sconosciute.
+Dove $a$, $b$, $c$ e $d$ sono costanti sconosciute.
 
-Trova le unità delle costanti sconosciute $a$, $b$, $c$ e $d$ in questa equazione. Esprimere queste in termini di unità di base SI: kg (kilogrammi), m ( metri), s (secondi). (4 punti)
+Determina le unità di misura delle costanti sconosciute $a$, $b$, $c$ e $d$ in questa equazione. Esprimi tali unità in termini delle unità di base del SI: kg (chilogrammi), m (metri), s (secondi). (4 punti)
 
-La domanda 2
+**Domanda 2**
 
-Un edificio alto non è stato progettato per resistere ai tremori di un terremoto. Quando viene scosso con una forza ripetuta regolarmente di magnitudo $F_0$ (Newtons) e di frequenza $f$ (Hertz), la parte superiore dell'edificio scossa con un'ampiezza $A$ (metri) data dalla seguente equazione:
+Un edificio alto non è stato progettato per resistere alle scosse causate da un terremoto. Quando viene sottoposto a una forza a ripetizione regolare di intensità $F_0$ (newton) e di frequenza $f$ (hertz), la sommità dell'edificio oscilla con un'ampiezza $A$ (metri) data dalla seguente equazione:
 
 $$A = \frac{F_0}{\sqrt{m^2 (f - f_0)^2 + b^2 f^2}}$$
 
-La frequenza di risonanza di questo edificio è denominata $f_0$.
+$f_0$ è chiamata la frequenza di risonanza di questo edificio.
 
-Descrivi cosa accadrà all'ampiezza di tremore nell'edificio quando:
-- a) La frequenza si avvicina molto alla frequenza di risonanza (1 punto)
+Descrivi cosa accadrà all'ampiezza delle vibrazioni nell'edificio quando:
+- a) La frequenza si avvicina moltissimo alla frequenza di risonanza (1 punto)
 - b) Quando la frequenza è molto elevata (1 punto)
-- c) Quando la frequenza è molto bassa (1 punto)
+- c) Quando la frequenza è molto piccola (1 punto)
 
-Alice suggerisce di attaccare un grande pendolo alla parte superiore dell'edificio che appenderebbe all'interno dell'edificio e sarebbe libero di scuotere. Questo cambierebbe l'ampiezza della parte superiore dell'edificio in:
+Alice suggerisce di fissare un grande pendolo alla sommità dell'edificio; il pendolo penderebbe all'interno dell'edificio e potrebbe oscillare liberamente. Ciò modificherebbe l'ampiezza della sommità dell'edificio in:
 
 $$A = \frac{F_0}{\sqrt{m^2 (f + f_0)^2 + b^2 f^2}}$$
 
-- d) L'aggiunta di questo pendolo ridurrebbe il tremamento del grande pendolo per qualsiasi frequenza? In tal caso, per quali frequenze sarebbe più efficace. giustifica la tua risposta. 1 punto
+- d) Aggiungere questo pendolo ridurrebbe le oscillazioni del pendolo grande per qualche frequenza? In tal caso, per quali frequenze sarebbe più efficace? Motiva la tua risposta. (1 punto)
 
-La domanda 3
+**Domanda 3**
 
-Un sincrotron è una grande macchina che immagazzina un fascio di elettroni in movimento veloce in un anello circolare. Mentre gli elettroni si muovono intorno all'anello rilasciano radiazioni, che possono essere utilizzate in una serie di esperimenti scientifici. Tra questi, si tratta di determinare la struttura chimica del burro di cacao utilizzato per la produzione di cioccolato.
+Un sincrotrone è una macchina di grandi dimensioni che immagazzina un fascio di elettroni in rapido movimento all'interno di un anello circolare. Mentre gli elettroni percorrono l'anello, emettono radiazione, che può essere utilizzata in numerosi esperimenti scientifici. Tra questi vi è la determinazione della struttura chimica del burro di cacao impiegato per produrre il cioccolato.
 
-Un segmento di un sincrotrone chiamato ondulatore viene utilizzato per far muovere gli elettroni nel loro percorso causando loro di rilasciare radiazioni. Bob ha una teoria secondo cui la potenza $P$ della radiazione rilasciata dagli elettroni in un ondulatore dipende da cinque quantità:
-- $q$ - carica degli elettroni misurata in Coulombs (C)
-- $m$ - massa degli elettroni misurata in kg
-- $v$ - velocità degli elettroni misurata in metri al secondo (m/s)
-- $\varepsilon_0$ - costante data da $8.85 \times 10^{-12}$ s$^2$ C$^2$/kg/m$^3$
+Un segmento di un sincrotrone, chiamato ondulatore, viene utilizzato per far oscillare gli elettroni lungo la loro traiettoria, facendoli emettere radiazione. Bob ha una teoria secondo cui la potenza $P$ della radiazione emessa dagli elettroni in un ondulatore dipende da cinque grandezze: - $q$ - la carica degli elettroni misurata in coulomb (C) - $m$ - la massa degli elettroni misurata in chilogrammi (kg) - $v$ - la velocità degli elettroni misurata in metri al secondo (m/s) - $\varepsilon_0$ - una costante data da $8.85 \times 10^{-12}$ s$^2$ C$^2$/kg/m$^3$
 
-Nota $P$ è la potenza misurata in Watts (W). Si noti che un Watt può essere espresso in kg m$^2$/s$^3$. La teoria di Bob afferma che
+Nota: $P$ è la potenza misurata in watt (W). Si noti che un watt può essere espresso come kg m$^2$/s$^3$. La teoria di Bob afferma che
 
 $$P = q^a\, m^b\, \varepsilon_0^{\,c}\, v^d$$
 
-Determinare i valori di $a$, $b$, $c$ e $d$ in questa equazione. Per favore, mostrate il vostro lavoro, potete caricare questa come foto. (4 punti)
+Determina i valori di $a$, $b$, $c$ e $d$ in questa equazione. Mostra i tuoi calcoli; puoi caricare tutto come foto. (4 punti)
 
 **Topic:** [[Mathematics]]
 **Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]]

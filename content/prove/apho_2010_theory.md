@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2010 — Teorica — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/conservation-of-momentum,argomento/meccanica,difficolta/5,multidisciplina/multi,object/spring,object/rope-string,object/photon"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2010 — Teorica — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/conservation-of-momentum,argomento/meccanica,difficolta/5,multidisciplina/multi,object/spring,object/rope-string,object/photon,topic/oscillations-e-waves,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -130,52 +130,52 @@ $$\int_a^b e^{\beta x} \, dx = \frac{1}{\beta}\left(e^{\beta b} - e^{\beta a}\ri
 **Topic:** [[Conservation of Momentum]], [[Oscillations & Waves]], [[Astrophysics]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Wave Equation (metodo)|Wave Equation]], [[Calculus-Integration (metodo)|Calculus-Integration]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Spring (object)|Spring]], [[Rope/String (object)|Rope/String]], [[Photon (object)|Photon]]
+**Objects:** [[Spring (object)|Spring]], [[Rope-String (object)|Rope/String]], [[Photon (object)|Photon]]
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Domanda teorica 1  Particelle e onde**
+**Domanda teorica 1 — Particelle e onde**
 
-Questa domanda comprende le seguenti tre parti che riguardano i movimenti delle particelle e delle onde:
+Questa domanda comprende le seguenti tre parti riguardanti i moti delle particelle e le onde:
 
-- Parte A. Distraggio inelastico delle particelle
-- Parte B. onde su una corda
-- Parte C. Le onde in un universo in espansione
+- Parte A. Diffusione anelastica delle particelle
+- Parte B. Onde su una corda
+- Parte C. Onde in un universo in espansione
 
-### Parte A. Distribuzione e composizione delle particelle inelastica
+### Parte A. Scattering anelastico e composità delle particelle
 
-Una particella è considerata **elementare** se non ha gradi interni eccitabili di libertà come, ad esempio, rotazioni e vibrazioni intorno al suo centro di massa. In caso contrario, è **composto**.
+Una particella è considerata **elementare** se non possiede gradi di libertà interni eccitabili, come ad esempio le rotazioni e le vibrazioni attorno al proprio centro di massa. Altrimenti, è **composta**.
 
-Per determinare se una particella è composta, si può impostare un esperimento di dispersione con la particella come obiettivo e permettere a una particella *elementare* di disperdersi da essa. Nel caso in cui la particella di destinazione sia composta, l'esperimento di dispersione può rivelare caratteristiche importanti come *scaling*, cioè a misura che la velocità di avanzamento della particella dispersa aumenta, la sezione trasversale di dispersione diventa indipendente dalla velocità.
+Per determinare se una particella è composita, si può allestire un esperimento di scattering in cui la particella in questione funge da bersaglio e si lascia che una particella *elementare* si diffonda su di essa. Se la particella bersaglio è composita, l'esperimento di scattering può rivelare caratteristiche importanti, come la *scalatura*, ossia il fatto che, all'aumentare dell'impulso longitudinale della particella diffusa, la sezione d'urto di scattering diventa indipendente dall'impulso.
 
-Per un sistema di dispersione costituito da un incidente di particelle elementari su una particella di destinazione, si indica con $Q$ la perdita totale di energia cinetica traslazionale del sistema. Qui l'energia cinetica *traslazionale* di una particella, elementare o composta, è definita come l'energia cinetica associata al movimento traslazionale del suo centro di massa. Così possiamo scrivere
+Per un sistema di scattering costituito da una particella elementare che incide su una particella bersaglio, indicheremo con $Q$ la perdita totale di energia cinetica traslazionale del sistema. Qui l'*energia cinetica traslazionale* di una particella, sia essa elementare o composta, è definita come l'energia cinetica associata al moto traslazionale del suo centro di massa. Pertanto possiamo scrivere
 
 $$Q = K_i - K_f,$$
 
-dove $K_i$ e $K_f$ sono rispettivamente le energie cinetiche traslazionali totali della coppia di dispersione prima e dopo la dispersione.
+dove $K_i$ e $K_f$ sono le energie cinetiche traslazionali totali della coppia di scattering prima e dopo la scattering, rispettivamente.
 
-Nella parte A, utilizzare la meccanica classica non relativistica per risolvere tutti i problemi. Tutti gli effetti dovuti alla gravità devono essere trascurati.
+Nella Parte A, utilizzare la meccanica classica non relativistica per risolvere tutti i problemi. Tutti gli effetti dovuti alla gravità devono essere trascurati.
 
-**(a)** Come mostrato alla figura. 1, una particella elementare di massa $m$ si muove lungo l'asse $x$ con $x$-componente di quantità di moto $p_1 > 0$. Dopo essere stato disperso da un obiettivo stazionario di massa $M$, il suo quantità di moto diventa $\vec{p}_2$.
+**(a)** Come mostrato in Fig. 1, una particella elementare di massa $m$ si muove lungo l'asse $x$ con componente $x$ della quantità di moto pari a $p_1 > 0$. Dopo essere stata diffusa da un bersaglio fermo di massa $M$, la sua quantità di moto diventa $\vec{p}_2$.
 
 ![[APhO_2010_theory_Q1_p1_f1.png]]
 
 *Fig. 1*
 
-Dalle informazioni su $\vec{p}_2$ si può determinare se la particella di destinazione è elementare o composta. Presumere che $\vec{p}_2$ si trovi nel piano $x$-$y$ e che i componenti $x$- e $y$ di $\vec{p}_2$ siano dati rispettivamente da $p_{2x}$ e $p_{2y}$.
+A partire dai dati su $\vec{p}_2$, si può determinare se la particella bersaglio è elementare o composta. Supporremo che $\vec{p}_2$ giaccia nel piano $x$-$y$ e che le componenti $x$ e $y$ di $\vec{p}_2$ siano date, rispettivamente, da $p_{2x}$ e $p_{2y}$.
 
-**(i)** Trova un'espressione per $Q$ in termini di $m$, $M$, $p_1$, $p_{2x}$ e $p_{2y}$. *[0,2 punto]*
+**(i)** Trova un'espressione per $Q$ in funzione di $m$, $M$, $p_1$, $p_{2x}$ e $p_{2y}$. *[0,2 punti]*
 
 **(ii)** Se la particella bersaglio è elementare, i momenti $p_1$, $p_{2x}$ e $p_{2y}$ sono correlati in modo particolare da una condizione.
 
-Per un dato $p_1$, tracciare la condizione come curva nel piano $p_{2x}$-$p_{2y}$. Indicare il valore di $p_{2x}$ per ogni intersezione della curva con l'asse $p_{2x}$. Nella stessa superficie, individuare le regioni di punti $\vec{p}_2$ corrispondenti a $Q < 0$, $Q = 0$, $Q > 0$ e etichettarne ciascuno come tale. *[0,7 punto]*
+Per un $p_1$ dato, rappresenta la condizione come curva nel piano $p_{2x}$-$p_{2y}$. Specifica il valore di $p_{2x}$ per ciascun punto di intersezione della curva con l'asse $p_{2x}$. Nello stesso grafico, individua le regioni di punti di $\vec{p}_2$ corrispondenti a $Q < 0$, $Q = 0$, $Q > 0$, e etichetta ciascuna di esse di conseguenza. *[0,7 punti]*
 
-Per un bersaglio composto stazionario nel suo stato di base prima della dispersione, quale regione di $Q$ contiene i punti di $\vec{p}_2$ consentiti? *[0,2 punto]*
+Per un bersaglio composito fermo nel suo stato fondamentale prima della diffusione, quale/i regione/i di $Q$ contiene/no i punti di $\vec{p}_2$ ammessi? *[0,2 punti]*
 
-**(b)** Ora, consideriamo un obiettivo composto costituito da due particelle elementari ognuna con massa $\tfrac{1}{2}M$. Sono collegate da una sorgente di massa trascurabile. Vedi Fig. 2. La molla ha una costante di forza $k$ e non si piega lateralmente. Inizialmente, l'obiettivo è stazionario con il suo centro di massa all'origine $O$, e la molla, inclinata ad un angolo $\theta$ all'asse $x$, è alla sua lunghezza naturale $d_0$. Per semplicità, supponiamo che solo i movimenti vibrazionali e di rotazione possano essere eccitati nell'obiettivo a seguito della dispersione.
+**(b)** Ora, si consideri un bersaglio composito costituito da due particelle elementari, ciascuna con massa $\tfrac{1}{2}M$. Le particelle sono collegate da una molla di massa trascurabile. Si veda la Fig. 2. La molla ha una costante elastica $k$ e non si piega lateralmente. Inizialmente, il bersaglio è fermo, con il proprio centro di massa nell'origine $O$, e la molla, inclinata di un angolo $\theta$ rispetto all'asse $x$, si trova alla propria lunghezza naturale $d_0$. Per semplicità, si assume che, a seguito della scattering, nel bersaglio possano essere eccitate soltanto moti vibratori e rotazionali.
 
-La particella elementare incidente di massa $m$ si muove nella direzione $x$ sia prima che dopo la dispersione con il suo momento dato rispettivamente da $p_1$ e $p_2$. Nota che $p_2$ è negativo se la particella si ritira e si muove indietro. Una dispersione si verifica solo se la particella incidentale colpisce una delle particelle bersaglio e $p_2 \neq p_1$. Supponiamo che tutte e tre le particelle si muovano nello stesso piano prima e dopo la dispersione.
+La particella elementare incidente di massa $m$ si muove nella direzione $x$ sia prima sia dopo l'urto, con quantità di moto date rispettivamente da $p_1$ e $p_2$. Si noti che $p_2$ è negativo se la particella rimbalza e si muove all'indietro. Un urto si verifica solo se la particella incidente colpisce una delle particelle bersaglio e $p_2 \neq p_1$. Si assume che tutte e tre le particelle si muovano nello stesso piano prima e dopo l'urto.
 
 ![[APhO_2010_theory_Q1_p2_f2.png]]
 
@@ -183,63 +183,63 @@ La particella elementare incidente di massa $m$ si muove nella direzione $x$ sia
 
 **(i)** Se la lunghezza massima della molla dopo la dispersione è $d_m$, trova un'equazione che metta in relazione il rapporto $x = (d_m - d_0)/d_0$ con le grandezze $Q$, $\theta$, $d_0$, $m$, $k$, $M$, $p_1$ e $p_2$. *[0,7 punti]*
 
-**(ii)** Lasciate $\alpha \equiv \sin^2 \theta$. Quando l'angolo di orientamento $\theta$ dell'obiettivo è consentito di variare, la sezione trasversale di dispersione $\sigma$ dà l'area di destinazione effettiva, in un piano normale alla direzione di incidenza, che consente di ottenere determinati risultati a seguito della dispersione. È noto che per tutti i risultati che portano allo stesso valore di $p_2$, il valore di $\alpha$ deve coprire un intervallo $(\alpha_{\min}, \alpha_{\max})$ e possiamo scegliere l'unità di sezione incrociata in modo che $\sigma$ sia semplicemente data dall'intervallo numerico $(\alpha_{\max} - \alpha_{\min})$ dell'intervallo. Si noti che $\alpha_{\min}$, $\alpha_{\max}$ e, di conseguenza, $\sigma$ dipendono da $p_2$. Il valore $p_c$ deve essere il valore soglia di $p_2$ al quale $\sigma$ inizia a diventare indipendente da $p_2$.
+**(ii)** Sia $\alpha \equiv \sin^2 \theta$. Quando l'angolo di orientamento $\theta$ del bersaglio può variare, la sezione d'urto di scattering $\sigma$ fornisce l'area efficace del bersaglio, in un piano normale alla direzione di incidenza, il che consente a certi esiti di verificarsi in seguito alla scattering. È noto che, per tutti gli esiti che portano allo stesso valore di $p_2$, il valore di $\alpha$ deve coprire un intervallo $(\alpha_{\min}, \alpha_{\max})$, e possiamo scegliere l'unità di misura della sezione d'urto in modo che $\sigma$ sia semplicemente dato dall'intervallo numerico $(\alpha_{\max} - \alpha_{\min})$ dell'intervallo. Si noti che $\alpha_{\min}$, $\alpha_{\max}$ e, di conseguenza, $\sigma$ dipendono da $p_2$. Sia $p_c$ il valore soglia di $p_2$ al quale $\sigma$ inizia a diventare indipendente da $p_2$.
 
-Nel limite di grande $k$, indicare una stima di $p_c$. Esprimere la risposta in termini di $m$, $M$ e $p_1$. *[1.1 punti]*
+Nel limite di grandi $k$, fornisci una stima di $p_c$. Esprimi la risposta in termini di $m$, $M$ e $p_1$. *[1.1 punti]*
 
-Supponiamo $M = 3m$ e nel limite di grande $k$, il plot $\sigma$ come funzione di $p_2$ per un dato $p_1$. Nella figura, specificare l'intervallo di $\sigma$ e $p_2$. *[1.1 punti]*
+Supponendo $M = 3m$ e, al limite per grandi valori di $k$, tracciare il grafico di $\sigma$ in funzione di $p_2$ per un dato $p_1$. Nel grafico, specificare l'intervallo di $\sigma$ e di $p_2$. *[1.1 punti]*
 
-### Parte B. Le onde su una corda
+### Parte B. Onde su una corda
 
-Considerate una corda elastica estesa tra due estremità fisse A e B, come mostrato nella figura. 3. La densità di massa lineare della stringa è $\mu$. La velocità di propagazione per le onde trasversali nella corda è $c$. La lunghezza $\overline{AB}$ deve essere $L$. La corda è strappata lateralmente e tenuta in forma triangolare con un'altezza massima $h \ll L$ al suo punto medio. Al tempo $t = 0$, la corda strappata viene rilasciata dal riposo. Tutti gli effetti dovuti alla gravità possono essere trascurati.
+Si consideri una corda elastica tesa tra due estremità fisse A e B, come mostrato nella Fig. 3. La densità lineare di massa della corda è $\mu$. La velocità di propagazione delle onde trasversali nella corda è $c$. Si ponga che la lunghezza $\overline{AB}$ sia $L$. La corda viene pizzicata lateralmente e mantenuta in forma triangolare, con un'altezza massima $h \ll L$ nel suo punto medio. Al tempo $t = 0$, la corda pizzicata viene rilasciata da ferma. Si possono trascurare tutti gli effetti dovuti alla gravità.
 
 ![[APhO_2010_theory_Q1_p3_f3.png]]
 
 *Fig. 3*
 
-**(c)** Trova il periodo di vibrazione $T$ per la corda. *[0,5 punto]*
+**(c)** Determina il periodo di vibrazione $T$ della corda. *[0,5 punti]*
 
-Tracciare la forma della stringa a $t = T/8$. Nella trama, specificare lunghezze e angoli che servono a definire la forma della corda. *[1,7 punti]*
+Traccia la forma della corda in $t = T/8$. Nel grafico, specifica le lunghezze e gli angoli che servono a definire la forma della corda. *[1,7 punti]*
 
-**(d)** Trova l'energia meccanica totale della corda vibrante in termini di $\mu$, $c$, $h$ e $L$. *[0,8 punto]*
+**(d)** Determina l'energia meccanica totale della corda vibrante in funzione di $\mu$, $c$, $h$ e $L$. *[0,8 punti]*
 
-### Parte C. Un universo in espansione
+### Parte C. Un Universo in espansione
 
-I fotoni nell'universo svolgono un ruolo importante nel trasmettere informazioni attraverso il cosmo. Tuttavia, il fatto che l'universo si stia espandendo deve essere preso in considerazione quando si tenta di estrarre informazioni da questi fotoni. A tal fine, normalmente si esprimono lunghezza e distanza utilizzando un fattore di scala universale $a(t)$ che dipende dal tempo $t$. La distanza $L(t)$ tra due stelle stazionarie nei rispettivi quadri locali è quindi proporzionale a $a(t)$:
+I fotoni nell'universo svolgono un ruolo importante nel trasmettere informazioni attraverso il cosmo. Tuttavia, quando si cerca di estrarre informazioni da questi fotoni, bisogna tenere conto del fatto che l'universo si sta espandendo. A tal fine, di norma esprimiamo la lunghezza e la distanza utilizzando un fattore di scala universale $a(t)$ che dipende dal tempo $t$. Pertanto, la distanza $L(t)$ tra due stelle ferme nei rispettivi sistemi di riferimento locali è proporzionale a $a(t)$:
 
 $$
 L(t) = ka(t), \tag{1}
 $$
 
-dove $k$ è una costante e $a(t)$ rappresenta l'espansione dell'universo. Usiamo un punto sopra un simbolo di una variabile per indicare la sua derivata temporale, cioè $\dot{a}(t) = da(t)/dt$, e lasciate $v(t) \equiv \dot{L}(t)$. Prendendo derivati temporali di entrambe le parti di Eq. (1), si ottiene la legge di Hubble:
+dove $k$ è una costante e $a(t)$ tiene conto dell'espansione dell'universo. Utilizziamo un punto sopra il simbolo di una variabile per indicarne la derivata rispetto al tempo, cioè $\dot{a}(t) = da(t)/dt$, e poniamo $v(t) \equiv \dot{L}(t)$. Derivando rispetto al tempo entrambi i membri dell'Eq. (1), si ottiene la legge di Hubble:
 
 $$
 v(t) = H(t)L(t), \tag{2}
 $$
 
-dove $H(t) = \dot{a}(t)/a(t)$ è il parametro Hubble al tempo $t$. Al momento attuale $t_0$, abbiamo
+dove $H(t) = \dot{a}(t)/a(t)$ è il parametro di Hubble al tempo $t$. Al tempo attuale $t_0$, abbiamo
 
 $$H(t_0) = 72 \ \mathrm{km \ s^{-1} \ Mpc^{-1}},$$
 
 dove $1 \ \mathrm{Mpc} = 3.0857 \times 10^{19} \ \mathrm{km} = 3.2616 \times 10^{6}$ anno luce.
 
-Supponiamo che l'universo sia infinitamente grande ed espande in modo tale che
+Si assuma che l'universo sia infinitamente grande e in espansione in modo tale che
 
 $$a(t) \propto \exp(bt),$$
 
-in cui $b$ è una costante. In un tale universo, il parametro di Hubble è una costante uguale a $H(t_0)$. Inoltre, si può dimostrare che la lunghezza d'onda $\lambda$ dei fotoni che viaggiano nell'universo sarà estesa in proporzione all'espansione dell'universo, cioè
+dove $b$ è una costante. In un universo del genere, il parametro di Hubble è una costante pari a $H(t_0)$. Inoltre, si può dimostrare che la lunghezza d'onda $\lambda$ dei fotoni che si propagano nell'universo sarà allungata in proporzione all'espansione dell'universo, cioè
 
 $$\lambda(t) \propto a(t).$$
 
-Supponiamo che i fotoni che compongono una linea di emissioni Lyman-alpha siano stati emessi a $t_e$ da una stella che era stazionaria nel suo quadro locale e che noi come osservatori siamo stazionari nel nostro quadro locale. Quando questi fotoni sono stati emessi, la loro lunghezza d'onda è stata $\lambda(t_e) = 121.5 \ \mathrm{nm}$. Ma quando ci raggiungono ora a $t_0$, la loro lunghezza d'onda è spostata in rosso a $145.8 \ \mathrm{nm}$.
+Ora supponiamo che i fotoni che costituiscono una riga di emissione Lyman-alfa siano stati emessi a $t_e$ da una stella ferma nel proprio sistema di riferimento locale, e che noi, in qualità di osservatori, siamo fermi nel nostro sistema di riferimento locale. Quando questi fotoni furono emessi, la loro lunghezza d'onda era $\lambda(t_e) = 121.5 \ \mathrm{nm}$. Ma quando ora ci raggiungono a $t_0$, la loro lunghezza d'onda è spostata verso il rosso fino a $145.8 \ \mathrm{nm}$.
 
-**(e)** Mentre questi fotoni viaggiavano, l'universo continuava a espandersi, cosicché la stella continuava ad allontanarsi da noi. Dato che la velocità della luce nel vuoto $c$ non è mai cambiata, qual era la distanza $L(t_e)$ della stella da noi quando questi fotoni furono emessi in $t_e$? Esprimere la risposta in unità di Mpc. *[2,2 punti]*
+**(e)** Mentre questi fotoni viaggiavano, l'universo continuava a espandersi, cosicché la stella continuava ad allontanarsi da noi. Dato che la velocità della luce nel vuoto $c$ non è mai cambiata, qual era la distanza $L(t_e)$ della stella da noi quando questi fotoni furono emessi a $t_e$? Esprimi la risposta in unità di Mpc. *[2,2 punti]*
 
-**(f)** Qual è la velocità di allontanamento $v(t_0)$ della stella rispetto a noi ora, a $t_0$? Esprimere la risposta in unità della velocità della luce nel vuoto $c$. *[0,8 punti]*
+**(f)** Qual è la velocità di allontanamento $v(t_0)$ della stella rispetto a noi ora a $t_0$? Esprimi la risposta in unità di velocità della luce nel vuoto $c$. *[0,8 punti]*
 
 #### Appendice
 
-Se necessario, può essere utilizzata la seguente formula:
+La seguente formula può essere utilizzata quando necessario:
 
 $$\int_a^b e^{\beta x} \, dx = \frac{1}{\beta}\left(e^{\beta b} - e^{\beta a}\right).$$
 
@@ -248,11 +248,11 @@ $$\int_a^b e^{\beta x} \, dx = \frac{1}{\beta}\left(e^{\beta b} - e^{\beta a}\ri
 **Topic:** [[Conservation of Momentum]], [[Oscillations & Waves]], [[Astrophysics]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Wave Equation (metodo)|Wave Equation]], [[Calculus-Integration (metodo)|Calculus-Integration]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Spring (object)|Spring]], [[Rope/String (object)|Rope/String]], [[Photon (object)|Photon]]
+**Objects:** [[Spring (object)|Spring]], [[Rope-String (object)|Rope/String]], [[Photon (object)|Photon]]
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="APhO 2010 — Teorica — Quesito 2" data-tags="kg/prova,paese/Asia,comp/APhO,topic/electromagnetism,argomento/elettromagnetismo,difficolta/5,multidisciplina/multi,object/solenoid,object/wire,object/capacitor,object/switch"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="APhO 2010 — Teorica — Quesito 2" data-tags="kg/prova,paese/Asia,comp/APhO,topic/electromagnetism,argomento/elettromagnetismo,difficolta/5,multidisciplina/multi,object/solenoid,object/wire,object/capacitor,object/switch,topic/circuits,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -379,78 +379,78 @@ Find an expression for $\Delta T$ and then calculate its value. Note that the va
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Domanda teorica 2  Forti elettromagneti resistenti**
+**Domanda teorica 2 — Elettromagneti resistivi potenti**
 
-*L'elettromagneto resistente* è un magneto con bobine di un metallo normale come il rame o l'alluminio. I moderni elettromagneti resistenti forti possono fornire campi magnetici stabili superiori a 30 tesla. Le loro bobine sono tipicamente costruite impiandando centinaia di sottili lastre circolari di lamiera di rame con molti buchi di raffreddamento stampati in esse; ci sono anche isolanti con lo stesso schema. Quando si applica una tensione attraverso la bobina, la corrente scorre attraverso le piastre lungo un percorso elicico per generare alti campi magnetici nel centro del magnete.
+*Elettromagneti resistivi* sono magneti con bobine realizzate in un metallo comune come rame o alluminio. I moderni elettromagneti resistivi potenti possono produrre campi magnetici stabili superiori a 30 tesla. Le loro bobine sono di solito costruite impilando centinaia di sottili dischi circolari di lamiera di rame, dotati di numerosi fori di raffreddamento stampati; vi sono anche isolanti con lo stesso schema. Quando si applica una tensione ai capi della bobina, la corrente scorre attraverso i dischi lungo un percorso elicoidale, generando campi magnetici intensi al centro del magnete.
 
-In questa domanda si intende valutare se una bobina cilindrica (o solenoide) di molte giri può servire da magnete per generare campi magnetici elevati. Come mostrato nella figura. 1, il centro del magnete è a $O$. La sua bobina cilindrica è costituita da giri $N$ di filo di rame con corrente $I$ uniformemente distribuita sulla sezione trasversale del filo. Il diametro medio della bobina è $D$ e la sua lunghezza lungo la direzione asiale $x$ è $\ell$. La sezione trasversale del filo è rettangolare, con larghezza $a$ e altezza $b$. Le curve della bobina sono così strettamente rotte che il piano di ciascuna curva può essere considerato perpendicolare all'asse $x$ e $\ell = Nb$. Nella tabella 1 sono elencati i dati specifici delle dimensioni fisiche della bobina.
+In questa domanda miriamo a valutare se una bobina cilindrica (o solenoide) con molte spire possa fungere da magnete per generare campi magnetici intensi. Come mostrato nella Fig. 1, il centro del magnete si trova in $O$. La sua bobina cilindrica è costituita da $N$ spire di filo di rame percorse da una corrente $I$ uniformemente distribuita sulla sezione trasversale del filo. Il diametro medio della bobina è $D$ e la sua lunghezza lungo la direzione assiale, $x$, è $\ell$. La sezione trasversale del filo è rettangolare, con larghezza $a$ e altezza $b$. Le spire della bobina sono avvolte così strettamente che il piano di ciascuna spira può essere considerato perpendicolare all'asse $x$ e a $\ell = Nb$. Nella Tabella 1 sono elencati i dati che specificano le dimensioni fisiche della bobina.
 
 ![[APhO_2010_theory_Q2_p1_f1.png]]
 
 *Figura 1*
 
-∙ ∙ Tavola 1 ∙
+| Tabella 1 |
 |---|
 | $\ell = 12.0$ cm |
 | $D = 6.0$ cm |
 | $a = 2.0$ mm |
 | $b = 5.0$ mm |
 
-Nel valutare se un tale magnete possa servire a fornire campi magnetici elevati, non si devono trascurare due fattori limitanti. Uno è la rigidità meccanica della bobina per resistere a una grande forza di Lorentz sulla corrente prodotta nel campo. L'altro è che l'enorme quantità di calore Joule generato nel filo non deve causare un aumento eccessivo della temperatura. Esamineremo questi due fattori utilizzando modelli semplificati.
+Nella valutazione della possibilità che un tale magnete possa servire a generare campi magnetici intensi, non si devono trascurare due fattori limitanti. Uno è la rigidità meccanica della bobina, necessaria per resistere alla notevole forza di Lorentz agente sulla corrente che genera il campo. L'altro è che la quantità enorme di calore Joule prodotto nel filo non deve causare un aumento eccessivo della temperatura. Esamineremo questi due fattori utilizzando modelli semplificati.
 
-L'appendice alla fine della domanda elenca alcune formule matematiche e dati fisici che possono essere utilizzati se necessario.
+L'appendice alla fine della domanda elenca alcune formule matematiche e alcuni dati fisici che possono essere utilizzati, se necessario.
 
-### Parte A. Campo magnetico sull'asse della bobina
+### Parte A. Campi magnetici sull'asse della bobina
 
-Supponiamo $b \ll D$ in modo da considerare il filo come una sottile striscia di larghezza $a$. La fonte delle coordinate $x$ è $O$. La direzione del flusso corrente è mostrata nella figura. 1.
+Si assuma $b \ll D$ in modo che si possa considerare il filo come una striscia sottile di larghezza $a$. Sia $O$ l'origine delle coordinate $x$. La direzione del flusso di corrente è quella mostrata nella Fig. 1.
 
-**(a)** Trova la componente $x$ $B(x)$ del campo magnetico sull'asse della bobina come funzione di $x$ quando la corrente costante che attraversa la bobina è $I$. *[1,0 punto]*
+**(a)** Determina la componente $x$ $B(x)$ del campo magnetico sull'asse della bobina in funzione di $x$ quando la corrente continua che attraversa la bobina è $I$. *[1,0 punto]*
 
-**(b)** Trova la corrente fissa $I_0$ che passa attraverso la bobina se $B(0)$ è $10.0$ T. Utilizzare i dati di cui alla tabella 1 per calcolare i valori numerici. *[0,4 punto]*
+**(b)** Determina la corrente continua stazionaria $I_0$ che scorre attraverso la bobina se $B(0)$ è $10.0$ T. Quando calcoli i valori numerici, utilizza i dati forniti nella Tabella 1. *[0,4 punti]*
 
 ### Parte B. Il limite superiore della corrente
 
-Nella parte B, supponiamo che la lunghezza $\ell$ della bobina sia infinita e $b \ll D$. Considerare la rotazione della bobina situata a $x = 0$. Il campo magnetico esercita la forza di Lorentz sulla corrente che passa attraverso la curva. Così, come Fig. 2 indica che un segmento di filo di lunghezza $\Delta s$ è soggetto a una forza normale $\Delta F_n$ che tende a far espandere la curva.
+Nella Parte B, si assume che la lunghezza $\ell$ della bobina sia infinita e $b \ll D$. Si consideri la spira della bobina situata in $x = 0$. Il campo magnetico esercita una forza di Lorentz sulla corrente che attraversa la spira. Pertanto, come mostra la Fig. 2, un tratto di filo di lunghezza $\Delta s$ è soggetto a una forza normale $\Delta F_n$ che tende a far espandere la spira.
 
 ![[APhO_2010_theory_Q2_p2_f2.png]]
 
 *Figura 2*
 
-**(c)** Supponiamo che, quando la corrente è $I$, il diametro medio della bobina ampliata rimanga a un valore costante $D'$ maggiore di $D$, come mostrato nella figura. 2.
+**(c)** Si supponga che, quando la corrente è $I$, il diametro medio della bobina espansa rimanga a un valore costante $D'$, maggiore di $D$, come mostrato nella Fig. 2.
 
-Trova la forza normale esterna per lunghezza unitaria $\Delta F_n/\Delta s$. *[1,2 punto]*
+Trova la forza normale uscente per unità di lunghezza $\Delta F_n/\Delta s$. *[1,2 punti]*
 
-Trova la tensione $F_t$ che agisce lungo il filo. *[0,6 punto]*
+Trova la tensione $F_t$ che agisce lungo il filo. *[0,6 punti]*
 
-**(d)** Trascurare l'accelerazione della bobina durante l'espansione. Supponiamo che la curva si rompa quando l'allungamento unitario del filo (cioè tensione di trazione o variazione frazionaria della lunghezza) è del 60% e tensione di trazione (cioè tensione per unità di superficie trasversale del filo non tenso) è $\sigma_b = 455 \ \mathrm{MPa}$. Sia $I_b$ la corrente alla quale la spira si romperà e $B_b$ il campo magnetico corrispondente al centro $O$.
+**(d)** Si trascuri l'accelerazione della bobina durante l'espansione. Si assuma che il giro si romperà quando l'allungamento unitario del filo (ossia la deformazione a trazione o la variazione frazionaria della lunghezza) sarà del 60 % e la tensione meccanica (ossia la tensione per unità di area della sezione trasversale del filo non deformato) sarà $\sigma_b = 455 \ \mathrm{MPa}$. Si ponga $I_b$ come la corrente alla quale il giro si romperà e $B_b$ come il campo magnetico corrispondente al centro $O$.
 
-Trova un'espressione per $I_b$ e quindi calcola il suo valore. *[0,8 punto]*
+Trova un'espressione per $I_b$ e poi calcolane il valore. *[0,8 punti]*
 
-Trova un'espressione per $B_b$ e quindi calcola il suo valore. *[0,4 punto]*
+Trova un'espressione per $B_b$ e poi calcolane il valore. *[0,4 punti]*
 
 ### Parte C. Il tasso di aumento della temperatura
 
-Quando la corrente $I$ è $10.0$ kA e la temperatura $T$ della bobina è $293$ K, supponiamo che la resistività, la capacità termica specifica a pressione costante e la densità di massa del filo della bobina siano, rispettivamente, dati da $\rho_e = 1.72 \times 10^{-8} \ \Omega \cdot \mathrm{m}$, $c_p = 3.85 \times 10^{2} \ \mathrm{J/(kg \cdot K)}$ e $\rho_m = 8.98 \times 10^{3} \ \mathrm{kg \cdot m^{-3}}$.
+Quando l'$I$ attuale è $10.0$ kA e la temperatura $T$ della bobina è $293$ K, si assuma che la resistività, il calore specifico a pressione costante e la densità di massa del filo della bobina siano rispettivamente dati da $\rho_e = 1.72 \times 10^{-8} \ \Omega \cdot \mathrm{m}$, $c_p = 3.85 \times 10^{2} \ \mathrm{J/(kg \cdot K)}$ e $\rho_m = 8.98 \times 10^{3} \ \mathrm{kg \cdot m^{-3}}$.
 
-**(e)** Trova un'espressione per la densità di potenza  (cioè potenza per unità di volume) della produzione di calore nella bobina e quindi calcolare il suo valore. Utilizzare i dati riportati nella tabella 1. *[0,5 punto]*
+**(e)** Trova un'espressione per la *densità di potenza* (ossia la potenza per unità di volume) della generazione di calore nella bobina e poi calcolane il valore. Utilizza i dati della Tabella 1. *[0,5 punti]*
 
-**(f)** $\dot{T}$ deve essere il tasso temporale di variazione della temperatura della bobina. Trova un'espressione per $\dot{T}$ e quindi calcola il suo valore. *[0,5 punto]*
+**(f)** Sia $\dot{T}$ il tasso di variazione temporale della temperatura nella bobina. Trova un'espressione per $\dot{T}$ e poi calcola il suo valore. *[0,5 punti]*
 
 ### Parte D. Un magnete a campo pulsato
 
-Se la corrente elevata necessaria per un magnete forte dura solo per un breve periodo, l'aumento della temperatura causato da un eccessivo riscaldamento Joule può essere notevolmente ridotto. Questa idea è impiegata in un magnete a campo pulsato **.**
+Se la corrente elevata necessaria per un magnete potente dura solo per un breve periodo, l'innalzamento della temperatura causato da un eccessivo riscaldamento Joule può essere notevolmente ridotto. Questa idea viene impiegata in un *magnete a campo pulsato*.
 
-Così, come si vede in Figura 1. 3, per guidare la corrente $I$ attraverso la bobina viene utilizzata una banca di condensatori di capacità $C$ caricata inizialmente a un potenziale $V_0$. Il circuito è dotato di un interruttore $K$. Si presume che l'induttanza $L$ e la resistenza $R$ del circuito siano interamente dovute alla bobina. La struttura e le dimensioni della bobina sono le stesse di quelle riportate nella figura. 1 e tabella 1. Supponiamo che $R$, $L$ e $C$ siano indipendenti dalla temperatura e che il campo magnetico sia lo stesso di un solenoide infinito con $\ell \to \infty$.
+Pertanto, come mostrato nella Fig. 3, un banco di condensatori di capacità $C$, inizialmente caricato a un potenziale $V_0$, viene utilizzato per far scorrere la corrente $I$ attraverso la bobina. Il circuito è dotato di un interruttore $K$. Si assume che l'induttanza $L$ e la resistenza $R$ del circuito siano interamente dovute alla bobina. La costruzione e le dimensioni della bobina sono le stesse indicate nella Fig. 1 e nella Tabella 1. Si assuma che $R$, $L$ e $C$ siano indipendenti dalla temperatura, e che il campo magnetico sia lo stesso di quello di un solenoide infinito con $\ell \to \infty$.
 
 ![[APhO_2010_theory_Q2_p3_f3.png]]
 
 *Figura 3*
 
-**(g)** Trova espressioni per l'induzione $L$ e la resistenza $R$. *[0,6 punto]*
+**(g)** Trovare le espressioni per l'induttanza $L$ e la resistenza $R$. *[0,6 punti]*
 
-Calcolare i valori di $L$ e $R$. Utilizzare i dati riportati nella tabella 1. *[0,4 punto]*
+Calcola i valori di $L$ e $R$. Utilizza i dati forniti nella Tabella 1. *[0,4 punti]*
 
-**(h)** Al momento $t = 0$, il interruttore $K$ viene gettato alla posizione 1 e la corrente inizia a fluire. Per $t \geq 0$, la carica $Q(t)$ sulla piastra positiva del condensatore e la corrente $I(t)$ che entra nella piastra positiva sono indicate da:
+**(h)** Al tempo $t = 0$, l'interruttore $K$ viene portato in posizione 1 e la corrente inizia a fluire. Per $t \geq 0$, la carica $Q(t)$ sulla piastra positiva del condensatore e la corrente $I(t)$ che entra nella piastra positiva sono date da
 
 $$
 Q(t) = \frac{CV_0}{\sin \theta_0} e^{-\alpha t} \sin(\omega t + \theta_0), \tag{1}
@@ -466,21 +466,21 @@ $$
 \tan \theta_0 = \frac{\omega}{\alpha}, \qquad 0 < \theta_0 < \frac{\pi}{2}. \tag{3}
 $$
 
-Si noti che, se $Q(t)$ è espressa come funzione di una nuova variabile $t' \equiv (t + \theta_0/\omega)$, allora $Q(t')$ e la sua derivata temporale $I(t)$ sono identici nella forma, tranne per un fattore costante complessivo. La derivata temporale di $I(t)$ può quindi essere ottenuta in modo simile senza ulteriori differenziazioni.
+Si noti che, se $Q(t)$ è espresso come funzione di una nuova variabile $t' \equiv (t + \theta_0/\omega)$, allora $Q(t')$ e la sua derivata temporale $I(t)$ hanno la stessa forma, salvo un fattore costante globale. Pertanto, la derivata temporale di $I(t)$ può essere ottenuta in modo analogo, senza ulteriori derivazioni.
 
-Trova $\alpha$ e $\omega$ in termini di $R$, $L$ e $C$. *[0,8 punto]*
+Trova $\alpha$ e $\omega$ in funzione di $R$, $L$ e $C$. *[0,8 punti]*
 
-Calcolare i valori di $\alpha$ e $\omega$ quando $C$ è $10.0$ mF. *[0,4 punto]*
+Calcola i valori di $\alpha$ e $\omega$ quando $C$ è $10.0$ mF. *[0,4 punti]*
 
-**(i)** $I_m$ deve essere il valore massimo di $|I(t)|$ per $t > 0$. Trova un'espressione per $I_m$. *[0,6 punto]*
+**(i)** Sia $I_m$ il valore massimo di $|I(t)|$ per $t > 0$. Trova un'espressione per $I_m$. *[0,6 punti]*
 
-Se $C = 10.0$ mF, qual è il valore massimo $V_{0b}$ della tensione iniziale $V_0$ della banca condensatore per la quale $I_m$ non supererà $I_b$ riscontrato nel problema (d)? *[0,4 punto]*
+Se $C = 10.0$ mF, qual è il valore massimo $V_{0b}$ della tensione iniziale $V_0$ del banco di condensatori per cui $I_m$ non supererà $I_b$, trovato nel problema (d)? *[0,4 punti]*
 
-**(j)** Supponiamo che il switch $K$ sia spostato istantaneamente dalla posizione 1 alla posizione 2 quando il valore assoluto della corrente $|I(t)|$ raggiunge $I_m$. Il $\Delta E$ è la quantità totale di calore dissipato nella bobina da $t = 0$ a $\infty$ e $\Delta T$ l'aumento di temperatura corrispondente della bobina. Supponiamo che la tensione iniziale $V_0$ assume il valore massimo $V_{0b}$ ottenuto nel problema (i) e che la perdita di energia elettromagnetica sia solo sotto forma di calore dissipato nella bobina.
+**(j)** Si supponga che l'interruttore $K$ venga spostato istantaneamente dalla posizione 1 alla posizione 2 quando il valore assoluto della corrente $|I(t)|$ raggiunge $I_m$. Sia $\Delta E$ la quantità totale di calore dissipato nella bobina da $t = 0$ a $\infty$ e sia $\Delta T$ l'aumento di temperatura corrispondente della bobina. Si assuma che la tensione iniziale $V_0$ assuma il valore massimo $V_{0b}$ ottenuto nel problema (i) e che la perdita di energia elettromagnetica avvenga unicamente sotto forma di calore dissipato nella bobina.
 
-Trova un'espressione per $\Delta E$ e quindi calcola il suo valore. *[1,0 punto]*
+Trova un'espressione per $\Delta E$ e poi calcolane il valore. *[1,0 punto]*
 
-Trova un'espressione per $\Delta T$ e quindi calcola il suo valore. Si noti che il valore di $\Delta T$ deve essere compatibile con l'ipotesi di costanti $R$ e $L$. *[0,4 punto]*
+Trova un'espressione per $\Delta T$ e poi calcolane il valore. Si noti che il valore di $\Delta T$ deve essere compatibile con l'ipotesi che $R$ e $L$ siano costanti. *[0,4 punti]*
 
 #### Appendice
 
@@ -488,7 +488,7 @@ Trova un'espressione per $\Delta T$ e quindi calcola il suo valore. Si noti che 
 
 2. $\sin(\alpha \pm \beta) = \sin \alpha \cos \beta \pm \cos \alpha \sin \beta$
 
-3. permeabilità dello spazio libero $\mu_0 = 4\pi \times 10^{-7} \ \mathrm{T \cdot m/A}$
+3. permeabilità del vuoto $\mu_0 = 4\pi \times 10^{-7} \ \mathrm{T \cdot m/A}$
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1StqLgEdS-e1ji9I5ihl4Rhic4H6wDdsP/view)
 
@@ -499,7 +499,7 @@ Trova un'espressione per $\Delta T$ e quindi calcola il suo valore. Si noti che 
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="APhO 2010 — Teorica — Quesito 3" data-tags="kg/prova,paese/Asia,comp/APhO,topic/fluid-mechanics,argomento/fluidi,difficolta/5,multidisciplina/multi,object/bubble,object/electron,object/gas"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="APhO 2010 — Teorica — Quesito 3" data-tags="kg/prova,paese/Asia,comp/APhO,topic/fluid-mechanics,argomento/fluidi,difficolta/5,multidisciplina/multi,object/bubble,object/electron,object/gas,topic/modern-quantum-physics,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -644,54 +644,54 @@ Give an expression and then estimate the value for an upper bound of $a$. *[0.8 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Domanda Teorica 3 — Bolle di elettrone e di gas nei liquidi**
+**Domanda teorica 3 — Bolle di elettroni e di gas nei liquidi**
 
-Questa domanda tratta la fisica di due sistemi bolla-in-liquido. È composta da due parti:
+Questa domanda riguarda la fisica di due sistemi costituiti da bolle in un liquido. Ha due parti:
 
-- Parte A. Una bolla di elettrone nell'elio liquido
+- Parte A. Una bolla elettronica nell'elio liquido
 - Parte B. Singola bolla di gas in un liquido
 
-### Parte A. Una bolla di elettrone nell'elio liquido
+### Parte A. Una bolla di elettroni nell'elio liquido
 
-Quando un elettrone viene collocato all'interno dell'elio liquido, può respingere gli atomi di elio liquido e formare ciò che si chiama **bolla di elettrone**. La bolla non contiene nient'altro che l'elettrone stesso. Ci interesseremo principalmente della sua dimensione e della sua stabilità.
+Quando un elettrone viene inserito all'interno dell'elio liquido, può respingere gli atomi di elio liquido e formare quella che viene chiamata **bolla elettronica**. La bolla contiene nient'altro che l'elettrone stesso. Ci interesseremo soprattutto delle sue dimensioni e della sua stabilità.
 
-Usiamo $\Delta f$ per indicare l'incertezza di una grandezza $f$. Le componenti del vettore posizione $\vec{q} = (x, y, z)$ e del vettore quantità di moto $\vec{p} = (p_x, p_y, p_z)$ di un elettrone devono obbedire alle relazioni di indeterminazione di Heisenberg $\Delta q_\alpha \Delta p_\alpha \geq \hbar/2$, dove $\hbar$ è la costante di Planck divisa per $2\pi$ e $\alpha = x, y, z$.
+Utilizziamo $\Delta f$ per indicare l'incertezza di una grandezza $f$. Le componenti del vettore posizione $\vec{q} = (x, y, z)$ e del vettore quantità di moto $\vec{p} = (p_x, p_y, p_z)$ di un elettrone devono soddisfare le relazioni di indeterminazione di Heisenberg $\Delta q_\alpha \Delta p_\alpha \geq \hbar/2$, dove $\hbar$ è la costante di Planck divisa per $2\pi$ e $\alpha = x, y, z$.
 
-Assumeremo che la bolla di elettrone sia isotropa e che la sua interfaccia con l'elio liquido sia una superficie sferica netta. Il liquido è mantenuto a una temperatura costante molto vicina a $0$ K con tensione superficiale $\sigma$ data da $3.75 \times 10^{-4} \ \mathrm{N \cdot m^{-1}}$ e le sue risposte elettrostatiche alla bolla di elettrone possono essere trascurate.
+Supporremo che la bolla elettronica sia isotropa e che la sua interfaccia con l'elio liquido sia una superficie sferica netta. Il liquido è mantenuto a una temperatura costante molto prossima a $0$ K, con una tensione superficiale $\sigma$ data da $3.75 \times 10^{-4} \ \mathrm{N \cdot m^{-1}}$, e le sue risposte elettrostatiche alla bolla elettronica possono essere trascurate.
 
-Considera una bolla di elettrone nell'elio liquido con raggio di equilibrio $R$. L'elettrone, di massa $m$, si muove liberamente all'interno della bolla con energia cinetica $E_k$ ed esercita una pressione $P_e$ sul lato interno dell'interfaccia bolla-liquido. La pressione esercitata dall'elio liquido sul lato esterno dell'interfaccia è $P_{He}$.
+Si consideri una bolla elettronica in elio liquido con raggio di equilibrio $R$. L'elettrone, di massa $m$, si muove liberamente all'interno della bolla con energia cinetica $E_k$ ed esercita una pressione $P_e$ sul lato interno dell'interfaccia tra la bolla e il liquido. La pressione esercitata dall'elio liquido sul lato esterno dell'interfaccia è $P_{He}$.
 
-**(a)** Trova una relazione tra $P_{He}$, $P_e$ e $\sigma$. *[0.4 punti]*
+**(a)** Trova una relazione tra $P_{He}$, $P_e$ e $\sigma$. *[0,4 punti]*
 
-Trova una relazione tra $E_k$ e $P_e$. *[1.0 punti]*
+Trova una relazione tra $E_k$ e $P_e$. *[1,0 punto]*
 
-**(b)** Indica con $E_0$ il più piccolo valore possibile di $E_k$ compatibile con le relazioni di indeterminazione di Heisenberg quando l'elettrone si trova all'interno della bolla di raggio $R$. Stima $E_0$ in funzione di $R$. *[0.8 punti]*
+**(b)** Indichiamo con $E_0$ il valore minimo possibile di $E_k$ compatibile con le relazioni di indeterminazione di Heisenberg quando l'elettrone si trova all'interno della bolla di raggio $R$. Si stimi $E_0$ in funzione di $R$. *[0,8 punti]*
 
 **(c)** Sia $R_e$ il raggio di equilibrio della bolla quando $E_k = E_0$ e $P_{He} = 0$.
 
-Ricava un'espressione per $R_e$ e calcolane il valore. *[0.6 punti]*
+Ottieni un'espressione per $R_e$ e calcola il suo valore. *[0,6 punti]*
 
-**(d)** Trova una condizione che $R$ e $P_{He}$ devono soddisfare affinché l'equilibrio al raggio $R$ sia localmente stabile a $P_{He}$ costante. Nota che $P_{He}$ può essere negativa. *[0.6 punti]*
+**(d)** Trova una condizione che $R$ e $P_{He}$ devono soddisfare affinché l'equilibrio al raggio $R$ sia localmente stabile sotto un $P_{He}$ costante. Si noti che $P_{He}$ può essere negativo. *[0,6 punti]*
 
-**(e)** Esiste una pressione di soglia $P_{th}$ tale che l'equilibrio non è possibile per la bolla di elettrone quando $P_{He}$ è minore di $P_{th}$. Trova un'espressione per $P_{th}$. *[0.6 punti]*
+**(e)** Esiste una pressione soglia $P_{th}$ tale che l'equilibrio non è possibile per la bolla elettronica quando $P_{He}$ è minore di $P_{th}$. Trova un'espressione per $P_{th}$. *[0,6 punti]*
 
 ### Parte B. Singola bolla di gas in un liquido — Collasso e radiazione
 
 In questa parte del problema, consideriamo un liquido normale, come l'acqua.
 
-Quando una bolla di gas in un liquido è pilotata da una pressione oscillante, può mostrare risposte spettacolari. Per esempio, in seguito a una grande espansione, può collassare rapidamente fino a un raggio piccolo e, verso la fine del collasso, emettere luce quasi istantaneamente. In questo fenomeno, chiamato *sonoluminescenza a bolla singola*, la bolla di gas subisce moti ciclici che tipicamente consistono di tre stadi: espansione, collasso e molteplici rimbalzi successivi. Nel seguito ci concentreremo principalmente sullo stadio di collasso.
+Quando una bolla di gas all'interno di un liquido è sottoposta a una pressione oscillante, può manifestare risposte spettacolari. Ad esempio, dopo una forte espansione, può collassare rapidamente fino a raggiungere un raggio piccolo e, verso la fine del collasso, può emettere luce quasi istantaneamente. In questo fenomeno, chiamato *sonoluminescenza a singola bolla*, la bolla di gas compie movimenti ciclici che di solito consistono in tre fasi: espansione, collasso e multiple rimbalzate successive. Di seguito ci concentreremo principalmente sulla fase di collasso.
 
-Assumiamo che, in ogni istante, la bolla considerata sia sferica e che il suo centro rimanga fermo nel liquido. Vedi Fig 1. La pressione, la temperatura e la densità sono sempre uniformi all'interno della bolla man mano che la sua dimensione diminuisce. Il liquido che contiene la bolla è assunto isotropo, non viscoso, incomprimibile e di estensione molto maggiore della bolla. Tutti gli effetti dovuti alla gravità e alla tensione superficiale sono trascurati, così che le pressioni sui due lati dell'interfaccia bolla-liquido sono **sempre uguali**.
+Si assume che, in ogni istante, la bolla considerata sia sferica e che il suo centro rimanga fermo nel liquido. Vedi Fig. 1. All'interno della bolla, mentre le sue dimensioni diminuiscono, pressione, temperatura e densità sono sempre uniformi. Si assume che il liquido che contiene la bolla sia isotropo, non viscoso, incomprimibile e di estensione molto maggiore di quella della bolla. Si trascurano tutti gli effetti dovuti alla gravità e alla tensione superficiale, cosicché le pressioni su entrambi i lati dell'interfaccia bolla-liquido sono **sempre uguali**.
 
-#### Moto radiale dell'interfaccia bolla-liquido
+#### Movimento radiale dell'interfaccia bolla-liquido
 
-Poiché il raggio della bolla $R = R(t)$ varia nel tempo $t$, l'interfaccia bolla-liquido si muoverà con velocità radiale $\dot{R} \equiv dR/dt$. Dall'equazione di continuità dei fluidi incomprimibili segue che la velocità radiale del liquido $\dot{r} \equiv dr/dt$ a distanza $r$ dal centro della bolla è legata al tasso di variazione del volume della bolla $V$ da
+Poiché il raggio $R = R(t)$ della bolla varia nel tempo $t$, l'interfaccia bolla-liquido si sposterà con velocità radiale $\dot{R} \equiv dR/dt$. Dall'equazione di continuità dei fluidi incomprimibili segue che la velocità radiale $\dot{r} \equiv dr/dt$ del liquido a distanza $r$ dal centro della bolla è legata alla velocità di variazione del volume $V$ della bolla da
 
 $$
 \frac{dV}{dt} = 4\pi R^2 \dot{R} = 4\pi r^2 \dot{r}. \tag{1}
 $$
 
-Ciò implica che l'energia cinetica totale $E_k$ del liquido di densità di massa $\rho_0$ è
+Ciò implica che l'energia cinetica totale $E_k$ del liquido con densità di massa $\rho_0$ è
 
 $$
 E_k = \frac{1}{2} \int_R^{r_0} \rho_0 (4\pi r^2 dr)\dot{r}^2 = 2\pi \rho_0 R^4 \dot{R}^2 \int_R^{r_0} \frac{1}{r^2} dr = 2\pi \rho_0 R^4 \dot{R}^2 \left(\frac{1}{R} - \frac{1}{r_0}\right) \tag{2}
@@ -703,65 +703,65 @@ dove $r_0$ è il raggio della superficie esterna del liquido.
 
 *Fig. 1*
 
-**(f)** Assumi che la pressione ambiente $P_0$ che agisce sulla superficie esterna $r = r_0$ del liquido sia costante. Sia $P = P(R)$ la pressione del gas quando il raggio della bolla è $R$.
+**(f)** Si assuma che la pressione ambiente $P_0$, agente sulla superficie esterna $r = r_0$ del liquido, sia costante. Sia $P = P(R)$ la pressione del gas quando il raggio della bolla è $R$.
 
-Trova la quantità di lavoro $dW$ compiuto sul liquido quando il raggio della bolla varia da $R$ a $R + dR$. Usa $P_0$ e $P$ per esprimere $dW$. *[0.4 punti]*
+Trova la quantità di lavoro $dW$ compiuto sul liquido quando il raggio della bolla varia da $R$ a $R + dR$. Usa $P_0$ e $P$ per esprimere $dW$. *[0,4 punti]*
 
-Il lavoro $dW$ deve essere uguale alla corrispondente variazione dell'energia cinetica totale del liquido. Nel limite $r_0 \to \infty$, segue che si ha l'equazione di Bernoulli nella forma
+Il lavoro $dW$ deve essere uguale alla variazione corrispondente dell'energia cinetica totale del liquido. Nel limite $r_0 \to \infty$, ne consegue che si ha l'equazione di Bernoulli nella forma
 
 $$
 \frac{1}{2} \rho_0 \, d\!\left(R^m \dot{R}^2\right) = (P - P_0)R^n dR. \tag{3}
 $$
 
-Trova gli esponenti $m$ e $n$ nell'Eq. (3). Usa argomenti dimensionali se necessario. *[0.4 punti]*
+Trova gli esponenti $m$ e $n$ nell'Eq. (3). Se necessario, ricorri a argomentazioni dimensionali. *[0,4 punti]*
 
 #### Collasso della bolla di gas
 
-Da qui in poi, consideriamo solo lo stadio di collasso della bolla. La densità di massa del liquido è $\rho_0 = 1.0 \times 10^{3} \ \mathrm{kg \cdot m^{-3}}$, la temperatura $T_0$ del liquido è $300$ K e la pressione ambiente $P_0$ è $1.01 \times 10^{5} \ \mathrm{Pa}$. Assumiamo che $\rho_0$, $T_0$ e $P_0$ rimangano costanti in ogni istante e che la bolla collassi adiabaticamente senza alcuno scambio di massa attraverso l'interfaccia bolla-liquido.
+Da questo momento in poi, consideriamo solo la fase di collasso della bolla. La densità di massa del liquido è $\rho_0 = 1.0 \times 10^{3} \ \mathrm{kg \cdot m^{-3}}$, la temperatura $T_0$ del liquido è $300$ K e la pressione ambiente $P_0$ è $1.01 \times 10^{5} \ \mathrm{Pa}$. Supponiamo che $\rho_0$, $T_0$ e $P_0$ rimangano costanti in ogni istante e che la bolla collassi adiabaticamente senza alcuno scambio di massa attraverso l'interfaccia tra la bolla e il liquido.
 
-La bolla considerata è riempita con un gas ideale. Il rapporto tra il calore specifico a pressione costante e quello a volume costante per il gas è $\gamma = 5/3$. Alla temperatura $T_0$ e pressione $P_0$, il raggio di equilibrio della bolla è $R_0 = 5.00 \ \mu\mathrm{m}$.
+La bolla presa in considerazione è riempita di un gas ideale. Il rapporto tra il calore specifico a pressione costante e quello a volume costante per il gas è $\gamma = 5/3$. A una temperatura di $T_0$ e a una pressione di $P_0$, il raggio di equilibrio della bolla è $R_0 = 5.00 \ \mu\mathrm{m}$.
 
-Ora, questa bolla inizia il suo stadio di collasso al tempo $t = 0$ con $R(0) = R_i = 7R_0$, $\dot{R}(0) = 0$, e temperatura del gas $T_i = T_0$. Nota che, a causa dell'espansione della bolla nello stadio precedente, $R_i$ è considerevolmente maggiore di $R_0$ e ciò è necessario affinché avvenga la sonoluminescenza.
+Ora, questa bolla inizia la sua fase di collasso al tempo $t = 0$ con $R(0) = R_i = 7R_0$, $\dot{R}(0) = 0$ e la temperatura del gas $T_i = T_0$. Si noti che, a causa dell'espansione della bolla nella fase precedente, $R_i$ è considerevolmente maggiore di $R_0$, e ciò è necessario affinché si verifichi la sonoluminescenza.
 
-**(g)** Esprimi la pressione $P \equiv P(R)$ e la temperatura $T \equiv T(R)$ del gas ideale nella bolla in funzione di $R$ durante lo stadio di collasso, assumendo che valgano condizioni di quasi-equilibrio. *[0.6 punti]*
+**(g)** Esprimi la pressione $P \equiv P(R)$ e la temperatura $T \equiv T(R)$ del gas ideale all'interno della bolla in funzione di $R$ durante la fase di collasso, supponendo che valgano condizioni di quasi-equilibrio. *[0,6 punti]*
 
-**(h)** Sia $\beta \equiv R/R_i$ e $\dot{\beta} = d\beta/dt$. L'Eq. (3) implica una legge di conservazione che assume la forma seguente
+**(h)** Siano $\beta \equiv R/R_i$ e $\dot{\beta} = d\beta/dt$. L'Eq. (3) implica una legge di conservazione che assume la seguente forma
 
 $$
 \frac{1}{2} \rho_0 \dot{\beta}^2 + U(\beta) = 0. \tag{4}
 $$
 
-Sia $P_i \equiv P(R_i)$ la pressione del gas della bolla quando $R = R_i$. Se introduciamo il rapporto $Q \equiv P_i/[(\gamma - 1)P_0]$, la funzione $U(\beta)$ può essere espressa come
+Sia $P_i \equiv P(R_i)$ la pressione del gas all'interno della bolla quando $R = R_i$. Se introduciamo il rapporto $Q \equiv P_i/[(\gamma - 1)P_0]$, la funzione $U(\beta)$ può essere espressa come
 
 $$
 U(\beta) = \mu \beta^{-5}\left[Q(1 - \beta^2) - \beta^2(1 - \beta^3)\right]. \tag{5}
 $$
 
-Trova il coefficiente $\mu$ in termini di $R_i$ e $P_0$. *[0.6 punti]*
+Trova il coefficiente $\mu$ in funzione di $R_i$ e $P_0$. *[0,6 punti]*
 
-**(i)** Sia $R_m$ il raggio minimo della bolla durante lo stadio di collasso e definisci $\beta_m \equiv R_m/R_i$. Per $Q \ll 1$, si ha $\beta_m \approx C_m \sqrt{Q}$.
+**(i)** Sia $R_m$ il raggio minimo della bolla durante la fase di collasso e si definisca $\beta_m \equiv R_m/R_i$. Per $Q \ll 1$, si ha $\beta_m \approx C_m \sqrt{Q}$.
 
-Trova la costante $C_m$. *[0.4 punti]*
+Trova la costante $C_m$. *[0,4 punti]*
 
-Valuta $R_m$ per $R_i = 7R_0$. *[0.3 punti]*
+Valuta $R_m$ per $R_i = 7R_0$. *[0,3 punti]*
 
-Valuta la temperatura $T_m$ del gas a $\beta = \beta_m$. *[0.3 punti]*
+Valuta la temperatura $T_m$ del gas a $\beta = \beta_m$. *[0,3 punti]*
 
-**(j)** Assumi $R_i = 7R_0$. Sia $\beta_u$ il valore di $\beta$ al quale la velocità radiale adimensionale $u \equiv |\dot{\beta}|$ raggiunge il suo valore massimo. La temperatura del gas sale rapidamente per valori di $\beta$ vicini a $\beta_u$.
+**(j)** Si assuma $R_i = 7R_0$. Sia $\beta_u$ il valore di $\beta$ al quale la velocità radiale adimensionale $u \equiv |\dot{\beta}|$ raggiunge il suo valore massimo. La temperatura del gas aumenta rapidamente per valori di $\beta$ prossimi a $\beta_u$.
 
-Fornisci un'espressione e poi stima il valore di $\beta_u$. *[0.6 punti]*
+Dai un'espressione e poi stima il valore di $\beta_u$. *[0,6 punti]*
 
-Sia $\bar{u}$ il valore di $u$ a $\beta = \bar{\beta} \equiv (\beta_m + \beta_u)/2$. Valuta $\bar{u}$. *[0.4 punti]*
+Sia $\bar{u}$ il valore di $u$ in $\beta = \bar{\beta} \equiv (\beta_m + \beta_u)/2$. Valuta $\bar{u}$. *[0,4 punti]*
 
-Fornisci un'espressione e poi stima la durata $\Delta t_m$ del tempo necessario affinché $\beta$ diminuisca da $\beta_u$ al valore minimo $\beta_m$. *[0.6 punti]*
+Fornisci un'espressione e poi stima la durata $\Delta t_m$ del tempo necessario affinché $\beta$ diminuisca da $\beta_u$ al valore minimo $\beta_m$. *[0,6 punti]*
 
-#### Sonoluminescenza della bolla che collassa
+#### Sonoluminescenza della bolla in collasso
 
-Considera la bolla come un radiatore superficiale di corpo nero di emissività costante $a$, così che la costante efficace di Stefan-Boltzmann sia $\sigma_{\mathrm{eff}} = a\sigma_{SB}$. Se lo stadio di collasso deve essere approssimato come adiabatico, l'emissività deve essere abbastanza piccola così che la potenza irradiata dalla bolla a $\beta = \bar{\beta}$ non sia superiore a una frazione, diciamo il 20 %, della potenza $\dot{E}$ fornitale dalla pressione del liquido pilotante.
+Si consideri la bolla come un radiatore di corpo nero superficiale a emissività costante $a$, tale che la costante effettiva di Stefan-Boltzmann sia $\sigma_{\mathrm{eff}} = a\sigma_{SB}$. Se la fase di collasso deve essere approssimata come adiabatica, l'emissività deve essere sufficientemente piccola affinché la potenza irradiata dalla bolla a $\beta = \bar{\beta}$ non superi una frazione, diciamo il 20 %, della potenza $\dot{E}$ fornita ad essa dalla pressione del liquido motore.
 
-**(k)** Trova la potenza $\dot{E}$ fornita alla bolla in funzione di $\beta$. *[0.6 punti]*
+**(k)** Determina la potenza $\dot{E}$ fornita alla bolla in funzione di $\beta$. *[0,6 punti]*
 
-Fornisci un'espressione e poi stima il valore di un limite superiore per $a$. *[0.8 punti]*
+Fornisci un'espressione e poi stima il valore di una maggiorante di $a$. *[0,8 punti]*
 
 #### Appendice
 

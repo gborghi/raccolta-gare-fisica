@@ -132,7 +132,7 @@ tubi.
 **Topic:** [[Newtonian Mechanics]], [[Fluid Mechanics]], [[Magnetism]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Gauss's Law (metodo)|Gauss's Law]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
-**Objects:** [[Ball (object)|Ball]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Ball (object)|Ball]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1TOYcviSWlo0yFV12gysg863P3VyGL4uC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1pTfAFk5kF4jt_NMCJkwU9JYyecFUsdyu/view)
 
@@ -203,6 +203,10 @@ $y = l$, $x = z = 0$ (so that the tubes form opposite sides of a huge square). D
 ![[_attachments/ipho12t_problems_ITA/ipho12t_problems_ITA_p3_f4.png]]
 <!--fig:end-->
 
+**Topic:** [[Newtonian Mechanics]], [[Fluid Mechanics]], [[Magnetism]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Gauss's Law (metodo)|Gauss's Law]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Ball (object)|Ball]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1pTfAFk5kF4jt_NMCJkwU9JYyecFUsdyu/view)
 
 
@@ -287,7 +291,7 @@ limite superiore $U_\text{max}$; trova $U_\text{max}$.
 **Topic:** [[Electrostatics]], [[Fluid Mechanics]], [[Thermodynamics]]
 **Metodi:** [[Electric Potential Method (metodo)|Electric Potential Method]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Differential Equations (metodo)|Differential Equations]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Droplet (object)|Droplet]], [[Capacitor (object)|Capacitor]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Droplet (object)|Droplet]], [[Capacitor (object)|Capacitor]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1TOYcviSWlo0yFV12gysg863P3VyGL4uC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1pTfAFk5kF4jt_NMCJkwU9JYyecFUsdyu/view)
 
@@ -327,6 +331,10 @@ iii. (1.3 points) The operation of the dropper may be hindered by the effect sho
 ![[_attachments/ipho12t_problems_ITA/ipho12t_problems_ITA_p4_f5.png]]
 <!--fig:end-->
 
+**Topic:** [[Electrostatics]], [[Fluid Mechanics]], [[Thermodynamics]]
+**Metodi:** [[Electric Potential Method (metodo)|Electric Potential Method]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Differential Equations (metodo)|Differential Equations]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Droplet (object)|Droplet]], [[Capacitor (object)|Capacitor]]
 **Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1pTfAFk5kF4jt_NMCJkwU9JYyecFUsdyu/view)
 
 
@@ -383,20 +391,11 @@ raggio finale $r_4$ e la rispettiva temperatura $T_4$.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem T3. Formation of a Protostar (9 points)
-We model the formation of a star as follows. A spherical cloud of rarefied interstellar gas, initially at rest, begins to collapse under its own gravity. The initial radius of the sphere is $r_0$ and its mass is $m$. The temperature outside the cloud (where the gas is much more rarefied than in the cloud) and the initial temperature of the cloud's gas are uniformly $T_0$. The gas may be treated as an ideal gas. The average molar mass of the gas is $\mu$ and the ratio of heat capacities is $\gamma > \frac{4}{3}$. Assume that $GM\mu / r_0 \gg RT_0$, where $R$ is the gas constant and $G$ is the gravitational constant.
+Problem T3. Formation of a Protostar (9 points) Let us model the formation of a star as follows. A spherical cloud of rarefied interstellar gas, initially at rest, begins to collapse under its own gravity. The initial radius of the sphere is $r_0$, and its mass is $m$. The temperature outside the cloud (where the gas is much rarer than the gas in the cloud) and the initial temperature of the cloud gas are uniformly $T_0$. The gas can be treated as an ideal gas. The mean molar mass of the gas is $\mu$, and the ratio of molar heat capacities is $\gamma > \frac{4}{3}$. Assume that $GM\mu / r_0 \gg RT_0$, where $R$ is the gas constant and $G$ is the universal gravitational constant. i. (0.8 points) During most of the collapse process, the gas is so transparent that any heat generated is immediately radiated outward; that is, the sphere is in thermodynamic equilibrium with its surroundings. By what factor ($n$) does the pressure increase if the radius is halved ($r_1 = 0.5 r_0$)? Assume that the density of the gas remains uniform. ii. (1 point) Estimate the time $t_2$ required for the radius of the cloud to decrease from $r_0$ to $r_2 = 0.95 r_0$. Neglect the variation of the gravitational field over the distance traveled by a gas particle during this phase of the fall. iii. (2.5 points) Assuming that the pressure remains negligible, find the time $t_{r\to0}$ required for the sphere to collapse from a radius $r_0$ to a much smaller radius, using Kepler's laws for elliptical orbits. iv. (1.7 points) For a certain value of the radius $r_3 \ll r_0$, the gas becomes dense enough to become opaque to thermal radiation. Calculate the amount of heat $Q$ radiated outward during the collapse from radius $r_0$ to radius $r_3$. v. (1 point) For radii smaller than $r_3$, radiation can be neglected. Determine how the temperature $T$ of the sphere depends on its radius $r < r_3$. vi. (2 points) At the end of the process, we can no longer neglect the effect of pressure on the dynamics of the gas; in fact, the collapse stops at a radius $r = r_4$ (where $r_4 \ll r_3$). However, radiation can still be neglected, and the temperature is not yet high enough to trigger nuclear fusion. The pressure of this protostar is no longer uniform, but a rough estimate, up to multiplicative numerical factors, can still be made. Estimate the final radius $r_4$ and the corresponding temperature $T_4$.
 
-i. (0.8 points) During most of the collapse process, the gas is so transparent that any heat generated is immediately radiated outward, meaning the sphere is in thermodynamic equilibrium with the outside. By what factor ($n$) does the pressure increase if the radius is halved ($r_1 = 0.5 r_0$)?
-Assume that the gas density remains uniform.
-
-ii. (1 point) Estimate the time $t_2$ required for the cloud's radius to decrease from $r_0$ to $r_2 = 0.95 r_0$. Neglect the variation of the gravitational field over the distance traveled by a gas particle during this phase of fall.
-iii. (2.5 points) Assuming that pressure remains negligible, find the time $t_{r\to0}$ required for the sphere to collapse from radius $r_0$ to a much smaller radius, using Kepler's laws for elliptical orbits.
-
-iv. (1.7 points) For a certain value of the radius $r_3 \ll r_0$, the gas becomes dense enough to become opaque to thermal radiation. Calculate the amount of heat $Q$ radiated outward during the collapse from radius $r_0$ to radius $r_3$.
-
-v. (1 point) For radii smaller than $r_3$, radiation can be neglected. Determine how the temperature $T$ of the sphere depends on its radius $r < r_3$.
-
-vi. (2 points) At the end of the process, we can no longer neglect the effect of pressure on the gas dynamics; indeed, the collapse halts at a radius $r = r_4$ (where $r_4 \ll r_3$).
-However, radiation can still be neglected and the temperature is not yet high enough to trigger nuclear fusion. The pressure in this protostar is no longer uniform, but a crude estimate—up to multiplicative numerical factors—can still be made. Estimate the final radius $r_4$ and the corresponding temperature $T_4$.
-
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1pTfAFk5kF4jt_NMCJkwU9JYyecFUsdyu/view)
+**Topic:** [[Astrophysics]], [[Gravitation]], [[Thermodynamics]]
+**Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Kepler's Laws (metodo)|Kepler's Laws]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Gas (object)|Gas]], [[Star (object)|Star]]
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1TOYcviSWlo0yFV12gysg863P3VyGL4uC/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1pTfAFk5kF4jt_NMCJkwU9JYyecFUsdyu/view)

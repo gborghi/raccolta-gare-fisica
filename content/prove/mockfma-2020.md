@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="F=ma 2020 — Quesito 1" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="F=ma 2020 — Quesito 1" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,topic/gravitation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -40,12 +40,8 @@ speed is near orbital speeds.
 
 <div class="qlang-split" data-lang="it"></div>
 
-1. Il team di fisica degli Stati Uniti del 2020 voleva evitare il problema dei bagagli aeroportuali, quindi costruì un razzo per
-portano i loro beni in Lituania. Il razzo è in grado di raggiungere lo spazio, anche se si sono resi conto che si erano dimenticati
-per attaccare i paracaduti proprio quando è lanciato da Washington DC. $t = 0$ sia l'ora in cui il razzo
-Comincia a scendere.
-Quale dei grafici seguenti rappresenta meglio la velocità del razzo? Potete assumere che l' iniziale
-La velocità è vicino alle velocità orbitali.
+1. La Squadra statunitense di fisica del 2020 voleva evitare le seccature dei bagagli in aeroporto, così ha costruito un razzo per
+Portino i loro effetti personali in Lituania. Il razzo è in grado di raggiungere lo spazio, ma si sono resi conto di aver dimenticato di attaccare i paracadute proprio nel momento in cui è decollato da Washington D.C. Sia $t = 0$ il tempo in cui il razzo inizia a scendere. Quale dei seguenti grafici rappresenta meglio la velocità del razzo? Si può supporre che la velocità iniziale sia prossima alle velocità orbitali.
 - **A.** [grafico: $v$ vs $t$, con $v_\text{terminal}$]
 - **B.** [grafico: $v$ vs $t$, con $v_\text{terminal}$]
 - **C.** [grafico: $v$ vs $t$, con $v_\text{terminal}$]
@@ -60,7 +56,7 @@ La velocità è vicino alle velocità orbitali.
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="F=ma 2020 — Quesito 2" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/wheel"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="F=ma 2020 — Quesito 2" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/wheel,topic/newtonian-mechanics,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -85,15 +81,14 @@ down on the scale wherever he goes.
 
 <div class="qlang-split" data-lang="it"></div>
 
-2. Felix si fa un giro in una ruota di Ferris. Il carro registra il suo peso in kg una volta che si siede dentro. Dato
-che la ruota di Ferris abbia un raggio costante $r$, con quale velocità angolare si muova la ruota di Ferris
-tale che il peso di Felix in cima alla ruota di Ferris sia registrato come $0$ kg sulla scala?
+2. Felix fa un giro sulla ruota panoramica. La cabina registra il suo "peso" in kg non appena lui vi si siede. Dato
+Che la ruota panoramica abbia un raggio costante $r$, con quale velocità angolare dovrebbe muoversi la ruota panoramica affinché il peso di Felix, al punto più alto della ruota panoramica, venga registrato sulla bilancia come $0$ kg?
 - **A.** $gr$
 - **B.** $\sqrt{\dfrac{g}{r}}$
 - **C.** $\dfrac{2g}{r}$
 - **D.** $\dfrac{1}{2}gr^2$
-- **E.** È impossibile per Felix avere un peso di $0$ kg, poiché esercita una forza costante di $mg$
-- E' un'altra cosa.
+- **E.** È impossibile che Felix abbia un peso di $0$ kg, poiché esercita una forza costante di $mg$
+In basso nella scala, ovunque vada.
 
 **Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -103,7 +98,7 @@ tale che il peso di Felix in cima alla ruota di Ferris sia registrato come $0$ k
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="F=ma 2020 — Quesito 3" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/rod"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="F=ma 2020 — Quesito 3" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/rod,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -130,12 +125,8 @@ in this measurement if the robot finds the classroom to be about 14.54 m wide?
 
 <div class="qlang-split" data-lang="it"></div>
 
-3. Siamo nel 2050, e un robot sta cercando di misurare la lunghezza totale di una classe. Per farlo, si riprende
-un metro e inizia a misurare dalla prima estremità. A causa della lunghezza del metro, deve
-fare un segno dopo aver misurato circa un metro, e poi spostare l'estremità del metro attaccare a che
-il segno per effettuare la prossima misura. Supponiamo che la misura del robot sia esattamente perfetta e
-che il bastone del mittente sia poco calibrato a un ordine che sospetta del 5%. Qual è l'incertezza
-in questa misura se il robot trova che la classe è larga circa 14,54 metri?
+3. Siamo nel 2050, e un robot sta cercando di misurare la lunghezza totale di un'aula. Per farlo, solleva
+Un righello da un metro e inizia a misurare dal primo estremo. A causa della lunghezza del righello da un metro, deve segnare un punto dopo aver misurato circa un metro, e poi spostare l'estremità del righello in corrispondenza di quel segno per effettuare la misurazione successiva. Si assuma che la misurazione del robot sia assolutamente perfetta e che il righello da un metro sia scarsamente calibrato, con un errore di cui il robot sospetta sia del 5%. Qual è l'incertezza di questa misurazione se il robot rileva che l'aula è larga circa 14,54 m?
 - **A.** 0.27 m
 - **B.** 0.72 m
 - **C.** 0.83 m
@@ -150,7 +141,7 @@ in questa misura se il robot trova che la classe è larga circa 14,54 metri?
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="F=ma 2020 — Quesito 4" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/ball"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="F=ma 2020 — Quesito 4" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/ball,topic/newtonian-mechanics,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -174,14 +165,13 @@ direction and type of friction acting on the ball at its point of contact with t
 
 <div class="qlang-split" data-lang="it"></div>
 
-4. Jan lancia una palla da bowling con un raggio di 0,6 m in modo che in un certo momento si muova 2 m/s verso sinistra
-mentre ruota 4 rad/s in senso contrario all'orologio intorno al centro di massa. In questo momento, cosa è il
-direzione e tipo di attrito che agisce sulla palla al punto di contatto con il pavimento?
-- **A.** Frottura statica verso sinistra
-- **B.** Frottura cinetica sinistra
-- **C.** Frottura statica verso destra
-- **D.** Frottura cinetica verso destra
-- **E.** Non agisce la frizione
+4. Jan lancia una palla da bowling con raggio di 0,6 m in modo che, in un certo istante, si muova verso sinistra a 2 m/s.
+mentre ruota in senso antiorario a 4 rad/s attorno al proprio centro di massa. In questo istante, quali sono la direzione e il tipo dell'attrito che agisce sulla palla nel punto di contatto con il pavimento?
+- **A.** Attrito statico verso sinistra
+- **B.** Attrito cinetico verso sinistra
+- **C.** Attrito statico verso destra
+- **D.** Attrito cinetico verso destra
+- **E.** L'attrito non agisce
 
 **Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -191,7 +181,7 @@ direzione e tipo di attrito che agisce sulla palla al punto di contatto con il p
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="F=ma 2020 — Quesito 5" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/spinning-top,object/disk,object/rod"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="F=ma 2020 — Quesito 5" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/spinning-top,object/disk,object/rod,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -217,11 +207,8 @@ about the rod is
 
 <div class="qlang-split" data-lang="it"></div>
 
-5. Un top elettrico per giocattoli è composto da due parti: un disco di plastica di massa $m_1$ e di raggio $r$ e un metallo sottile
-un'asta di massa $m_2$ e lunghezza $\ell$ fissata al lato inferiore del disco perpendicolare al suo centro. A
-un piccolo generatore incollato all'interno della parte superiore consente di ruotare con una potenza media $P$ circa l'asta da
-tempo $t = 0$ a $t = t_0$. La parte superiore non si precece. Al tempo $t = t_0$, la velocità angolare della parte superiore
-circa l'asta è
+5. Un pirottino elettrico giocattolo è composto da due parti: un disco di plastica di massa $m_1$ e raggio $r$, e un sottile metallo
+Asta di massa $m_2$ e lunghezza $\ell$, fissata al lato inferiore del disco in modo perpendicolare al suo centro. Un piccolo generatore racchiuso all'interno della trottola le consente di ruotare con una potenza media $P$ attorno all'asta dal tempo $t = 0$ al tempo $t = t_0$. La trottola non precessa. Al tempo $t = t_0$, il momento angolare della trottola rispetto all'asta è
 - **A.** $\sqrt{Pt_0(m_1r^2 + m_2\ell^2)}$.
 - **B.** $\sqrt{Pt_0\left(m_1r^2 + \dfrac{2}{3}m_2\ell^2\right)}$.
 - **C.** $\sqrt{Pt_0\left(m_1r^2 + \dfrac{1}{6}m_2\ell^2\right)}$.
@@ -236,7 +223,7 @@ circa l'asta è
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="F=ma 2020 — Quesito 6" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/tank-container"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="F=ma 2020 — Quesito 6" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/tank-container,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -256,17 +243,14 @@ acceleration $5\ \text{m/s}^2$.
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1pqa2jgVPMpHNqMqb_mU5ClbifRVEhXwi/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-6. Un acquario a forma di cubo con bordi lunghi 2 m è mezzo pieno di acqua di densità
-$1000\ \text{kg/m}^3$ e si trova su una superficie senza attrito.
-Qual è la pressione nell'angolo inferiore sinistro di
-l'acquario (indicato dal punto $A$) se l'acquario si muove nella direzione orizzontale positiva con
-accelerazione $5\ \text{m/s}^2$.
+6. Un acquario a forma di cubo con spigoli lunghi 2 m è riempito per metà d'acqua di densità
+$1000\ \text{kg/m}^3$ e poggia su una superficie priva di attrito. Qual è la pressione nell'angolo in basso a sinistra dell'acquario (indicato dal punto $A$) se l'acquario si muove nella direzione orizzontale positiva con un'accelerazione $5\ \text{m/s}^2$?
 - **A.** 1400 Pa
 - **B.** 6100 Pa
 - **C.** 9900 Pa
@@ -276,12 +260,12 @@ accelerazione $5\ \text{m/s}^2$.
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1pqa2jgVPMpHNqMqb_mU5ClbifRVEhXwi/view)
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="F=ma 2020 — Quesito 7" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/cylinder"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="F=ma 2020 — Quesito 7" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/cylinder,topic/conservation-of-energy,topic/conservation-of-momentum,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -307,7 +291,7 @@ For the cylinder-step system, which of the following quantities are not conserve
 7. Un cilindro ha un raggio $R$ e un peso $G$. Rolle senza scivolare verso il gradino come mostrato di seguito.
 Per il sistema di scalinata a cilindro, quali delle seguenti quantità non vengono conservate durante la collisione?
 - **A.** Momento lineare
-- **B.** Momento angolare
+- **B.** Momentum angolare
 - **C.** Energia
 - **D.** Tutti i precedenti sono conservati.
 - **E.** Non sono conservate almeno due di queste caratteristiche.
@@ -320,7 +304,7 @@ Per il sistema di scalinata a cilindro, quali delle seguenti quantità non vengo
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="F=ma 2020 — Quesito 8" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/spring"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="F=ma 2020 — Quesito 8" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/spring,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -345,13 +329,12 @@ rightward with a force of magnitude $F_B$, where $F_A > F_B$. What happens to th
 <div class="qlang-split" data-lang="it"></div>
 
 8. Alice e Bob tengono ciascuno un'estremità di una molla con costante elastica $k$ e massa molto piccola $\delta m$. Alice
-tira l'estremità sinistra della molla verso sinistra con una forza di magnitudo $F_A$, mentre Bob tira l'estremità destra
-verso destra con una forza di intensità $F_B$, dove $F_A > F_B$. Cosa succede alla molla?
-- **A.** È esteso di $\dfrac{F_A}{k}$; il suo centro di massa si muove verso sinistra con l'accelerazione $\dfrac{F_A - F_B}{\delta m}$.
-- **B.** È esteso di $\dfrac{F_B}{k}$; il suo centro di massa si muove verso sinistra con l'accelerazione $\dfrac{F_A - F_B}{\delta m}$.
-- **C.** È esteso di $\dfrac{F_A + F_B}{2k}$; il suo centro di massa non si muove.
-- **D.** È esteso di $\dfrac{F_A + F_B}{k}$; il suo centro di massa si muove verso sinistra con l'accelerazione $\dfrac{F_A - F_B}{\delta m}$.
-- **E.** È esteso di $\dfrac{F_A - F_B}{k}$; il suo centro di massa si muove verso sinistra con l'accelerazione $\dfrac{F_A + F_B}{2\delta m}$.
+Tira l'estremità sinistra della molla verso sinistra con una forza di intensità $F_A$, mentre Bob tira l'estremità destra verso destra con una forza di intensità $F_B$, dove $F_A > F_B$. Cosa succede alla molla?
+- **A.** Viene allungato di una lunghezza pari a $\dfrac{F_A}{k}$; il suo centro di massa si sposta verso sinistra con un'accelerazione di $\dfrac{F_A - F_B}{\delta m}$.
+- **B.** Viene allungato di una lunghezza pari a $\dfrac{F_B}{k}$; il suo centro di massa si sposta verso sinistra con un'accelerazione di $\dfrac{F_A - F_B}{\delta m}$.
+- **C.** Viene allungato di una lunghezza pari a $\dfrac{F_A + F_B}{2k}$; il suo centro di massa non si sposta.
+- **D.** Viene allungato di una lunghezza pari a $\dfrac{F_A + F_B}{k}$; il suo centro di massa si sposta verso sinistra con un'accelerazione di $\dfrac{F_A - F_B}{\delta m}$.
+- **E.** Viene allungato di una lunghezza pari a $\dfrac{F_A - F_B}{k}$; il suo centro di massa si sposta verso sinistra con un'accelerazione di $\dfrac{F_A + F_B}{2\delta m}$.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -361,7 +344,7 @@ verso destra con una forza di intensità $F_B$, dove $F_A > F_B$. Cosa succede a
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="F=ma 2020 — Quesito 9" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="F=ma 2020 — Quesito 9" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -387,16 +370,13 @@ water increase/decrease?
 
 <div class="qlang-split" data-lang="it"></div>
 
-9. Una parete verticale liscia è stata completamente bagnata con acqua, come mostrato nella figura seguente. L'acqua
-si attacca alla parete a causa della tensione superficiale e, pertanto, il livello dell'acqua aumenta di un'altezza $H$. Ora,
-la temperatura degli ambienti circostanti aumenta, rendendo a sua volta la densità dell'acqua diminuire di
-Il 3% e la tensione superficiale aumentano dello 0,8%. In approssimativo, con quale percento l'altezza del
-aumento/disminuzione dell'acqua?
-- **A.** 2% inferiore
-- **B.** 3% inferiore
-- **C.** 1% superiore
-- **D.** 2% superiore
-- **E.** 3% superiore
+9. Una parete verticale liscia è stata inumidita accuratamente dall'acqua, come mostrato nella figura sottostante. L'acqua
+Aderisce alla parete a causa della tensione superficiale e, di conseguenza, il livello dell'acqua aumenta di un'altezza $H$. Ora, la temperatura dell'ambiente circostante aumenta, facendo a sua volta diminuire la densità dell'acqua del 3% e aumentare la tensione superficiale dello 0,8%. Approssimativamente, di quale percentuale aumenta/diminuisce l'altezza dell'acqua?
+- **A.** Inferiore del 2%
+- **B.** Inferiore del 3%
+- **C.** superiore del 1%
+- **D.** Superiore del 2%
+- **E.** Superiore del 3%
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -406,7 +386,7 @@ aumento/disminuzione dell'acqua?
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="F=ma 2020 — Quesito 10" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/pendulum,object/sphere,object/cylinder"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="F=ma 2020 — Quesito 10" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/pendulum,object/sphere,object/cylinder,topic/rotational-dynamics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -432,16 +412,13 @@ must be true?
 
 <div class="qlang-split" data-lang="it"></div>
 
-10. Una corda non allungata di lunghezza $\ell$ è collegata a una sfera di piombo e appesa alla parte superiore di una cilindrica
-contenitore a distanza $r$ dal centro. Il contenitore ruota intorno al suo asse con una velocità angolare
-$\omega$ che fa sì che il pendolo crei un angolo $\theta$ orizzontale. Ora lasciate che il contenitore si riempia di
-l'acqua e ancora una volta ruotare intorno al suo asse con una velocità angolare $\omega$. Qual è di seguito indicato:
-Dev'essere vero?
-- **A.** La corda ruota in un angolo inferiore a $\theta$ e ha la stessa tensione precedente.
-- **B.** La corda ruota allo stesso angolo $\theta$ ma ha una tensione di tensione inferiore rispetto al precedente.
-- **C.** La corda ruota nello stesso angolo $\theta$ e ha una tensione equivalente a quella precedente.
-- **D.** La corda ruota ad un angolo maggiore di $\theta$ e ha una tensione inferiore a quella precedente.
-- **E.** La corda ruota ad un angolo maggiore di $\theta$ e ha una tensione superiore a quella precedente.
+10. Un filo inestensibile di lunghezza $\ell$ è collegato a una sfera di piombo e appeso alla sommità di un cilindrico
+contenitore a una distanza $r$ dal centro. Il contenitore ruota attorno al proprio asse con una velocità angolare $\omega$, il che fa sì che il pendolo formi un angolo $\theta$ rispetto all'orizzontale. Ora si faccia riempire il contenitore d'acqua e si faccia poi ancora una volta ruotare attorno al proprio asse con una velocità angolare $\omega$. Quale delle seguenti affermazioni deve essere vera?
+- **A.** Il filo ruota fino a raggiungere un angolo inferiore a $\theta$ e aveva la stessa tensione in precedenza.
+- **B.** La corda ruota di un angolo pari a $\theta$, ma la sua tensione è inferiore a prima.
+- **C.** Il filo ruota di un angolo pari a $\theta$ e presenta una tensione equivalente a quella precedente.
+- **D.** Il filo ruota fino a raggiungere un angolo superiore a $\theta$ e presenta una tensione inferiore rispetto a prima.
+- **E.** Il filo ruota fino a raggiungere un angolo superiore a $\theta$ e presenta una tensione maggiore rispetto a prima.
 
 **Topic:** [[Rotational Dynamics]], [[Fluid Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
@@ -451,7 +428,7 @@ Dev'essere vero?
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="F=ma 2020 — Quesito 11" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/rod"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="F=ma 2020 — Quesito 11" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/rod,topic/conservation-of-energy,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -476,15 +453,13 @@ energy
 
 <div class="qlang-split" data-lang="it"></div>
 
-11. Si tiene una mazza da baseball di massa $m$ e lunghezza $\ell$ al suo maniglia in fondo, che è una distanza
-$d$ sopra il terreno, in posizione verticale, in condizioni ideali. Si sventola la mazza attraverso un
-angolo $\theta$ ad un'accelerazione angolare $\alpha$ nel senso orario e poi rilasciarlo. Il pipistrello colpisce il terreno con totale
-energia
+11. Stai impugnando una mazza da baseball di massa $m$ e lunghezza $\ell$ per il manico, nella parte inferiore, che si trova a una distanza
+$d$ sopra il suolo, in posizione verticale, ipotizzando condizioni ideali. Fai oscillare la mazza descrivendo un angolo $\theta$ con un'accelerazione angolare $\alpha$ in senso orario, poi lasciala andare. La mazza colpisce il suolo con energia totale
 - **A.** $\dfrac{1}{3}m\ell^2\alpha\theta + mgd$.
 - **B.** $\dfrac{1}{12}m\ell^2\alpha\theta + mg(d + \ell\cos\theta)$.
 - **C.** $\dfrac{1}{3}m\ell^2\alpha\theta + mg\left(d + \dfrac{\ell}{2}\cos\theta\right)$.
 - **D.** $m\ell^2\alpha\theta + mg\left(d + \dfrac{\ell}{2}\right)$.
-- **E.** sconosciuta, poiché non ci sono informazioni sufficienti.
+- **E.** sconosciuto, poiché le informazioni disponibili non sono sufficienti.
 
 **Topic:** [[Conservation of Energy]], [[Rotational Dynamics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Calculus-Integration (metodo)|Calculus-Integration]]
@@ -494,7 +469,7 @@ energia
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="F=ma 2020 — Quesito 12" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/planet,object/star"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="F=ma 2020 — Quesito 12" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/planet,object/star,topic/gravitation,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -520,16 +495,13 @@ be one year on this new planet?
 
 <div class="qlang-split" data-lang="it"></div>
 
-12. Il Piccolo Principe è su un nuovo pianeta con un orologio di nonno calibrato sulla Terra. Questa nuova solare
-Il sistema è una copia esatta del nostro sistema solare, tranne che tutte le distanze sono state raddoppiate. Per esempio, il
-La distanza dal pianeta alla stella sarà raddoppiata, e il raggio sarà raddoppiato anche, tra
-altre lunghezze. La densità rimane la stessa. Quanti anni terrestri il Piccolo Principe misurerà
-- Per un anno su questo nuovo pianeta?
+12. Il Piccolo Principe si trova su un nuovo pianeta con un orologio a pendolo calibrato sulla Terra. Questo nuovo solare
+Il sistema è una copia esatta del nostro sistema solare, tranne per il fatto che tutte le distanze sono state raddoppiate. Ad esempio, la distanza dal pianeta alla stella sarà raddoppiata, e anche il raggio sarà raddoppiato, insieme ad altre lunghezze. La densità rimane la stessa. Quante anni terrestri corrisponderanno a un anno su questo nuovo pianeta, secondo le misurazioni del Piccolo Principe?
 - **A.** $1/2$ anni terrestri
 - **B.** $1/\sqrt{2}$ anni terrestri
 - **C.** $\sqrt{2}$ anni terrestri
 - **D.** 2 anni terrestri
-- **E.** $2\sqrt{2}$ Anni terrestri
+- **E.** $2\sqrt{2}$ anni terrestri
 
 **Topic:** [[Gravitation]], [[Astrophysics]]
 **Metodi:** [[Kepler's Laws (metodo)|Kepler's Laws]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
@@ -539,7 +511,7 @@ altre lunghezze. La densità rimane la stessa. Quanti anni terrestri il Piccolo 
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="F=ma 2020 — Quesito 13" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="F=ma 2020 — Quesito 13" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -564,10 +536,8 @@ resulting bronze?
 
 <div class="qlang-split" data-lang="it"></div>
 
-13. Il bronzo è un legame di rame e stagno. In un certo lotto di bronzo, il rame utilizzato ha una densità
-of $9.32 \pm 0.14\ \text{g/cm}^3$. La scatola ha una densità di $6.56 \pm 0.81\ \text{g/cm}^3$. Leghe di rame $78.00 \pm 0.02\%$
-per volume. Se tutte le incertezze sono indipendenti, qual è l'incertezza nella densità della
-che ne deriva il bronzo?
+13. Il bronzo è una lega di rame e stagno. In un certo lotto di bronzo, il rame utilizzato ha una densità
+di $9.32 \pm 0.14\ \text{g/cm}^3$. Lo stagno ha una densità di $6.56 \pm 0.81\ \text{g/cm}^3$. L'lega è composta per volume per $78.00 \pm 0.02\%$ da rame. Se tutte le incertezze sono indipendenti, qual è l'incertezza nella densità del bronzo risultante?
 - **A.** $0.09\ \text{g/cm}^3$
 - **B.** $0.12\ \text{g/cm}^3$
 - **C.** $0.17\ \text{g/cm}^3$
@@ -582,7 +552,7 @@ che ne deriva il bronzo?
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="F=ma 2020 — Quesito 14" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/rope-string,object/inclined-plane"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="F=ma 2020 — Quesito 14" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/rope-string,object/inclined-plane,topic/newtonian-mechanics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -601,16 +571,14 @@ incline until it stops momentarily? Assume the rope remains taut throughout the 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Differential Equations (metodo)|Differential Equations]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Inclined Plane (object)|Inclined Plane]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1pqa2jgVPMpHNqMqb_mU5ClbifRVEhXwi/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-14. Una corda di densità uniforme $\lambda$ si muove sotto il proprio quantità di moto a una velocità costante $v$. Si avvicina .
-un'inclinazione ad angolo $\theta$ e si muove fino a quando la metà della sua lunghezza è inclinata. Se il totale
-La lunghezza della corda è $L$, quindi quanto tempo scade dal momento in cui la corda inizia a salire la
-inclinarsi fino a che non si ferma per un momento? Supponiamo che la corda rimanga stretta durante tutto il processo.
+14. Una fune di densità uniforme $\lambda$ si muove per inerzia a velocità costante $v$. Si avvicina
+Una fune sale su un piano inclinato con angolo $\theta$ e si sposta fino in cima, finché metà della sua lunghezza si trova sul piano inclinato. Se la lunghezza totale della fune è $L$, quanto tempo trascorre dal momento in cui la fune inizia a salire sul piano inclinato fino a quando non si ferma momentaneamente? Si assuma che la fune rimanga tesa per tutto il processo.
 - **A.** $\dfrac{\pi}{4}\left(\dfrac{v}{g\sin\theta}\right)^{1/3}$
 - **B.** $\dfrac{v}{g\sin\theta}$
 - **C.** $\dfrac{vg\sin\theta}{2L^2}$
@@ -620,12 +588,12 @@ inclinarsi fino a che non si ferma per un momento? Supponiamo che la corda riman
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Differential Equations (metodo)|Differential Equations]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Inclined Plane (object)|Inclined Plane]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1pqa2jgVPMpHNqMqb_mU5ClbifRVEhXwi/view)
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="F=ma 2020 — Quesito 15" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/cylinder"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="F=ma 2020 — Quesito 15" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/cylinder,topic/rotational-dynamics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -650,10 +618,8 @@ of the following shows the power $P$ of the drone as a function of distance?
 
 <div class="qlang-split" data-lang="it"></div>
 
-15. Nel profondo spazio, una grande nave spaziale cilindrica con raggio $R$ ruota con una velocità angolare $\omega$.
-Un drone decolla dal terreno e nel quadro della sonda, vola direttamente in alto con un
-velocità costante verso l'altro lato a una distanza $2R$. Nel quadro della nave spaziale in rotazione, che
-di cui al punto 1 del presente regolamento è indicato il valore $P$ del drone in funzione della distanza?
+15. Nello spazio profondo, una grande nave spaziale cilindrica con raggio $R$ ruota con una velocità angolare $\omega$.
+Un drone decolla da terra e, nel sistema di riferimento dell'astronave, vola direttamente verso l'alto con velocità costante fino all'altro lato, a una distanza di $2R$. Nel sistema di riferimento dell'astronave in rotazione, quale delle seguenti opzioni rappresenta la potenza $P$ del drone in funzione della distanza?
 - **A.** [grafico: $P$ vs distanza, fino a $2R$]
 - **B.** [grafico: $P$ vs distanza, fino a $2R$]
 - **C.** [grafico: $P$ vs distanza, fino a $2R$]
@@ -668,7 +634,7 @@ di cui al punto 1 del presente regolamento è indicato il valore $P$ del drone i
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="F=ma 2020 — Quesito 16" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="F=ma 2020 — Quesito 16" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -694,11 +660,8 @@ to the $z$-axis?
 
 <div class="qlang-split" data-lang="it"></div>
 
-16. Nel spazio $xyz$, tutte le coordinate sono indicate in metri. Un rettangolo con densità uniforme è costruito con
-Vertici alle coordinate $(0, 0, 0)$, $(5, 0, 0)$, $(5, 4, 0)$ e $(0, 4, 0)$. Successivamente, il quadrato circolare dilimitato dalla
-l'arco tra $(2, 0, 0)$ e $(0, 2, 0)$ centrato su $(0, 0, 0)$ è tagliato dal rettangolo. Se il resto
-figura ha massa di 3 kg, qual è il suo momento di inerzia sulla linea che attraversa $(5, 4, 0)$ e parallela
-all'asse $z$?
+16. Nello spazio $xyz$, tutte le coordinate sono espresse in metri. Viene costruito un rettangolo a densità uniforme con
+vertici alle coordinate $(0, 0, 0)$, $(5, 0, 0)$, $(5, 4, 0)$ e $(0, 4, 0)$. Successivamente, dal rettangolo viene ritagliato il quarto di cerchio delimitato dall'arco compreso tra $(2, 0, 0)$ e $(0, 2, 0)$, con centro in $(0, 0, 0)$. Se la figura rimanente ha massa 3 kg, qual è il suo momento d'inerzia rispetto alla retta che passa per $(5, 4, 0)$ e è parallela all'asse $z$?
 - **A.** $10\ \text{kg}\cdot\text{m}^2$
 - **B.** $20\ \text{kg}\cdot\text{m}^2$
 - **C.** $30\ \text{kg}\cdot\text{m}^2$
@@ -713,7 +676,7 @@ all'asse $z$?
 
 
 
-<span class="atom-split" id="q17" data-atom="q17" data-title="F=ma 2020 — Quesito 17" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/ball,object/lever"></span>
+<span class="atom-split" id="q17" data-atom="q17" data-title="F=ma 2020 — Quesito 17" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/ball,object/lever,topic/rigid-body-statics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -740,17 +703,14 @@ infinite normal force.
 
 <div class="qlang-split" data-lang="it"></div>
 
-17. Per raccogliere una gomma di massa $m$ e di raggio $R$ si utilizza una pinza. Il punto di contatto è una distanza $L$
-dal pivot. Poi la pinza viene tenuta parallela alla pagina. Il diagramma seguente è un top-down
-- La vista.
-Poiché il coefficiente di attrito è $\mu$, qual è la forza normale minima che ogni braccio deve esercitare
-sulla palla di gomma?
+17. Una pinza viene utilizzata per sollevare una caramella gommosa di massa $m$ e raggio $R$. Il punto di contatto si trova a una distanza di $L$.
+Dal perno. Poi la morsa viene tenuta parallela alla pagina. Il diagramma seguente è una vista dall'alto. Dato che il coefficiente di attrito è $\mu$, qual è la forza normale minima che ciascun braccio deve esercitare sulla caramella gommosa?
 - **A.** $\dfrac{mg}{\sqrt{\mu^2 - 1}}$
 - **B.** $\dfrac{mg}{\sqrt{\mu^2 + (L/R)^2}}$
 - **C.** $\dfrac{mg}{2\sqrt{\mu^2 - (L/R)^2}}$
 - **D.** $\dfrac{mg}{2\sqrt{\mu^2 - (R/L)^2}}$
-- **E.** La forza di attrito aumenterà con l'aumento della forza normale, in modo da poter resistere a un
-forza normale infinita.
+- **E.** La forza di attrito aumenterà all'aumentare della forza normale, quindi può sopportare un
+Forza normale infinita.
 
 **Topic:** [[Rigid Body Statics]], [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -760,7 +720,7 @@ forza normale infinita.
 
 
 
-<span class="atom-split" id="q18" data-atom="q18" data-title="F=ma 2020 — Quesito 18" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/block,object/rope-string,object/disk"></span>
+<span class="atom-split" id="q18" data-atom="q18" data-title="F=ma 2020 — Quesito 18" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/block,object/rope-string,object/disk,topic/elasticity-e-materials,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -782,34 +742,30 @@ stands still on ground.
 **Topic:** [[Elasticity & Materials]], [[Newtonian Mechanics]]
 **Metodi:** [[Hooke's Law (metodo)|Hooke's Law]], [[Stress-Strain Analysis (metodo)|Stress-Strain Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Block (object)|Block]], [[Rope/String (object)|Rope/String]], [[Disk (object)|Disk]]
+**Objects:** [[Block (object)|Block]], [[Rope-String (object)|Rope/String]], [[Disk (object)|Disk]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1pqa2jgVPMpHNqMqb_mU5ClbifRVEhXwi/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-18. Un blocco di massa $m$ è attaccato a una corda di lunghezza iniziale $L$, superficie iniziale di sezione trasversale $A$ e Youngs
-modulo $E$. La corda si allunga in modo che il volume rimanga costante. Qual è il tratto $\Delta L$ necessario
-per mantenere l'equilibrio statico quando viene appeso verticalmente?
-Nota: il modulo di Youngs $E$ è definito in modo tale che, per qualsiasi forza $F$, $F = AE\dfrac{\Delta L}{L}$.
+18. Un blocco di massa $m$ è collegato a una corda di lunghezza iniziale $L$, area della sezione trasversale iniziale $A$ e modulo di Young
+modulo $E$. La corda si allunga in modo che il volume rimanga costante. Qual è l'allungamento $\Delta L$ necessario per mantenere l'equilibrio statico quando viene sospesa verticalmente? Nota: il modulo di Young $E$ è definito in modo tale che, per qualsiasi forza $F$, $F = AE\dfrac{\Delta L}{L}$.
 - **A.** $\dfrac{mgL}{AE}$
 - **B.** $\dfrac{mgL}{AE - mg}$
 - **C.** $\dfrac{mgL}{AE - 2mg}$
 - **D.** $\dfrac{2mgL}{AE - mg}$
 - **E.** $\dfrac{2mgL}{AE - 2mg}$
-Utilizzare le seguenti informazioni per i problemi 19 e 20.
-Un buco di raggio $R/2$ è tagliato da un disco solido uniforme di raggio $R$ e massa $M$, che originariamente
-- Sta ferma sul terreno.
+Utilizzare le seguenti informazioni per i problemi 19 e 20. Da un disco omogeneo e solido di raggio $R$ e massa $M$, inizialmente fermo a terra, viene ricavato un foro di raggio $R/2$.
 
 **Topic:** [[Elasticity & Materials]], [[Newtonian Mechanics]]
 **Metodi:** [[Hooke's Law (metodo)|Hooke's Law]], [[Stress-Strain Analysis (metodo)|Stress-Strain Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Block (object)|Block]], [[Rope/String (object)|Rope/String]], [[Disk (object)|Disk]]
+**Objects:** [[Block (object)|Block]], [[Rope-String (object)|Rope/String]], [[Disk (object)|Disk]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1pqa2jgVPMpHNqMqb_mU5ClbifRVEhXwi/view)
 
 
 
-<span class="atom-split" id="q19" data-atom="q19" data-title="F=ma 2020 — Quesito 19" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/disk"></span>
+<span class="atom-split" id="q19" data-atom="q19" data-title="F=ma 2020 — Quesito 19" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/disk,topic/oscillations-e-waves,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -848,7 +804,7 @@ dato che vi è un attrito sufficiente a impedire che il disco scivoli.
 
 
 
-<span class="atom-split" id="q20" data-atom="q20" data-title="F=ma 2020 — Quesito 20" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/disk"></span>
+<span class="atom-split" id="q20" data-atom="q20" data-title="F=ma 2020 — Quesito 20" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/disk,topic/conservation-of-energy,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -889,7 +845,7 @@ l'impulso minimo che deve essere consegnato per far girare il disco una volta a 
 
 
 
-<span class="atom-split" id="q21" data-atom="q21" data-title="F=ma 2020 — Quesito 21" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/satellite,object/planet"></span>
+<span class="atom-split" id="q21" data-atom="q21" data-title="F=ma 2020 — Quesito 21" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/satellite,object/planet,topic/gravitation,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -916,12 +872,8 @@ What is the total impulse the engines must impart on the rocket?
 
 <div class="qlang-split" data-lang="it"></div>
 
-21. La NASA vuole portare sulla Luna un piccolo razzo di massa $m$. Prima, inizia in orbita circolare.
-a un asse semimejor $r_e$ intorno alla Terra. I motori si attivano in un tempo trascurabile e portano il
-missile verso la luna, a una distanza $d$. Si può supporre che $d \gg r_e$. Una volta che il razzo raggiunge il
-Luna, i motori si riprendono e portano il razzo in orbita circolare ad un asse semimejor $r_m$.
-La massa della Terra e della Luna sono rispettivamente $M_e$ e $M_m$.
-Qual è l'impulso totale che i motori devono dare al razzo?
+21. La NASA desidera portare sulla Luna un piccolo razzo di massa $m$. Inizialmente, il razzo parte da un'orbita circolare.
+a un semiasse maggiore di $r_e$ attorno alla Terra. I motori si accendono in un intervallo di tempo trascurabile e portano il razzo sulla Luna, distante $d$. Si può assumere che $d \gg r_e$. Una volta che il razzo raggiunge la Luna, i motori si accendono di nuovo e portano il razzo in un'orbita circolare a un semiasse maggiore di $r_m$. La massa della Terra e quella della Luna sono rispettivamente $M_e$ e $M_m$. Qual è l'impulso totale che i motori devono impartire al razzo?
 - **A.** $m\left(\sqrt{2} - 1\right)\left(\sqrt{\dfrac{GM_e}{r_e}} + \sqrt{\dfrac{GM_m}{r_m}}\right)$
 - **B.** $m\left(\sqrt{2} - 1\right)\sqrt{\dfrac{GM_e}{r_e}} + m\sqrt{\dfrac{GM_m}{r_m}}$
 - **C.** $m\left(\sqrt{\dfrac{GM_e}{r_e}} + \sqrt{\dfrac{GM_m}{r_m}}\right)$
@@ -936,7 +888,7 @@ Qual è l'impulso totale che i motori devono dare al razzo?
 
 
 
-<span class="atom-split" id="q22" data-atom="q22" data-title="F=ma 2020 — Quesito 22" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/ball"></span>
+<span class="atom-split" id="q22" data-atom="q22" data-title="F=ma 2020 — Quesito 22" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/ball,topic/conservation-of-momentum,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -961,15 +913,13 @@ is the sum of the distances ball 1 travels between subsequent collisions?
 
 <div class="qlang-split" data-lang="it"></div>
 
-22. Due palle di vetro di massa uguale sono in riposo su una pista infinita. C'è una distanza $d$ tra i due
-- Le palle. Al momento $t = 0$, alla palla 1 viene data una forza costante $F$ a destra. Dopo ogni collisione, la forza $F$
-sulla prima palla è moltiplicata per 2. Se tutte le collisioni sono elastiche, dopo un gran numero di collisioni, cosa
-la somma delle distanze tra le collisioni successive percorse dalla palla 1?
+22. Due sfere di vetro di massa uguale sono in quiete su una pista infinita. Tra le due c'è una distanza $d$.
+Palle. Al tempo $t = 0$, alla Palla 1 viene applicata una forza costante $F$ verso destra. Dopo ogni collisione, la forza $F$ sulla prima palla viene moltiplicata per 2. Se tutte le collisioni sono elastiche, dopo un gran numero di collisioni, qual è la somma delle distanze percorse dalla Palla 1 tra collisioni successive?
 - **A.** $10d$
 - **B.** $\dfrac{11}{2}d$
 - **C.** $8d$
 - **D.** $\dfrac{29}{3}d$
-- **E.** Molto più grande di qualsiasi di questi
+- **E.** Molto maggiore di qualsiasi di quelli sopra indicati
 
 **Topic:** [[Conservation of Momentum]], [[Newtonian Mechanics]]
 **Metodi:** [[Conservation Laws (metodo)|Conservation Laws]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
@@ -979,7 +929,7 @@ la somma delle distanze tra le collisioni successive percorse dalla palla 1?
 
 
 
-<span class="atom-split" id="q23" data-atom="q23" data-title="F=ma 2020 — Quesito 23" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/cylinder"></span>
+<span class="atom-split" id="q23" data-atom="q23" data-title="F=ma 2020 — Quesito 23" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/cylinder,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1005,11 +955,8 @@ surface tension. The density of water is $1\ \text{g/cm}^3$).
 
 <div class="qlang-split" data-lang="it"></div>
 
-23. Un magro galleggiante cilindrico omogeneo è costituito da una sostanza leggera con una densità $0.5\ \text{g/cm}^3$. A
-il conduttore di piombo di densità $204.53\ \text{g/cm}^3$ è legato con una linea di pesca alla parte inferiore del galleggiante. Lascia che la massa
-di galleggiamento $m$ e di massa del cisterna $M$. Quali condizioni deve il rapporto delle masse
-La capacità di un sinker e di un flotante di riposare verticalmente nell'acqua? (Non si possono considerare le forze di
-tensione superficiale. La densità dell'acqua è $1\ \text{g/cm}^3$).
+23. Un galleggiante cilindrico sottile e omogeneo è realizzato con una sostanza leggera avente densità $0.5\ \text{g/cm}^3$. A
+Un piombo da piombaggio di densità $204.53\ \text{g/cm}^3$ è legato con il filo da pesca al fondo del galleggiante. Sia $m$ la massa del galleggiante e $M$ la massa del piombo da piombaggio. Quali condizioni deve soddisfare il rapporto tra le masse del piombo da piombaggio e del galleggiante affinché il galleggiante rimanga in posizione verticale nell'acqua? (Si trascurino le forze di tensione superficiale. La densità dell'acqua è $1\ \text{g/cm}^3$).
 - **A.** $0.34 \leq \dfrac{M}{m} \leq 1.34$
 - **B.** $0.41 \leq \dfrac{M}{m} \leq 1$
 - **C.** $0.49 \leq \dfrac{M}{m} \leq 0.76$
@@ -1024,7 +971,7 @@ tensione superficiale. La densità dell'acqua è $1\ \text{g/cm}^3$).
 
 
 
-<span class="atom-split" id="q24" data-atom="q24" data-title="F=ma 2020 — Quesito 24" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/block"></span>
+<span class="atom-split" id="q24" data-atom="q24" data-title="F=ma 2020 — Quesito 24" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/block,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1065,7 +1012,7 @@ Dopo tutte le collisioni, quale sarà la velocità del blocco più a destra, fin
 
 
 
-<span class="atom-split" id="q25" data-atom="q25" data-title="F=ma 2020 — Quesito 25" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/rod"></span>
+<span class="atom-split" id="q25" data-atom="q25" data-title="F=ma 2020 — Quesito 25" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/rod,topic/fluid-mechanics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1090,10 +1037,8 @@ reach its lowest point? Ignore effects from splashing and drag.
 
 <div class="qlang-split" data-lang="it"></div>
 
-25. Si tiene una barra cilindrica di lunghezza $\ell = 0.5$ m in modo che il fondo sia a una distanza $h$ dalla superficie
-dell'acqua. La densità dell'asta è un quinto di quella dell'acqua. Al $t = 0$, l'asta viene abbassata dal riposo
-e e' quasi in grado di essere completamente sommerso prima di sorgere. Quanto tempo ci vuole per il bastone
-raggiungendo il suo punto più basso? Ignorare gli effetti delle spargimenti e del trascinamento.
+25. Un'asta cilindrica di lunghezza $\ell = 0.5$ m è tenuta in modo che la sua estremità inferiore si trovi a una distanza di $h$ dalla superficie.
+dell'acqua. La densità della sbarra è un quinto di quella dell'acqua. A $t = 0$, la sbarra viene lasciata cadere da ferma e riesce appena a immergersi completamente prima di risalire. Quanto tempo occorre affinché la sbarra raggiunga il suo punto più basso? Si trascurino gli effetti degli spruzzi e della resistenza dell'aria.
 - **A.** $\sqrt{\dfrac{2\ell}{g}} + \pi\sqrt{\dfrac{\ell}{5g}}$
 - **B.** $\sqrt{\dfrac{3\ell}{g}} + \pi\sqrt{\dfrac{\ell}{5g}}$
 - **C.** $\sqrt{\dfrac{2\ell}{g}} + \pi\sqrt{\dfrac{3\ell}{g}}$

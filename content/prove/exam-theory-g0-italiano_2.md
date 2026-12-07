@@ -119,4 +119,3 @@ Theory G0-2 Italian (Italy) Physical Constants Below is the list of physical con
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/15trOE_BSuzsIt2HAUldt1rGBhNrvY0Dm/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1PII6hp4bBFS5nRvGjtNRQRL6KbdZJGBY/view)
-

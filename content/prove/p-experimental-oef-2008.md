@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2008 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,object/resistor,object/rope-string"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2008 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,object/resistor,object/rope-string,topic/electromagnetic-induction,topic/newtonian-mechanics,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -32,49 +32,33 @@ $\overline{\Delta V}$, para cálculos posteriores.
 **Topic:** [[Electromagnetic Induction]], [[Newtonian Mechanics]], [[Circuits]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Error Propagation (competenza)|Error Propagation]]
-**Objects:** [[Resistor (object)|Resistor]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Resistor (object)|Resistor]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1vJ3ILlWMLIf_szJeR6FVLUeh_fmYbl34/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-1)
-Sulla fila si appendono successivamente le arande necessarie per rendere i valori di massa $m$
-Le informazioni relative alle domande di risposta sono riportate nella prima colonna della tabella 1. Per ogni valore $m$, misura e annotate
-nella colonna appropriata del tabella I di figura 5, alla fine della frase:
-• El tiempo que tarda $m$ en descender una altura $h = 1{,}00\ \text{m}$. È opportuno ripetere la misura tre volte
-($t_1$, $t_2$ e $t_3$) e calcolare il valore medio, $\bar{t}$.
-• Il calo di potenziale $\Delta V$ nella resistenza $R$. Come il loro valore può variare leggermente durante il
-a $m$, è opportuno annotare i valori massimi e minimi osservati e prendere la media,
-$\overline{\Delta V}$, per ulteriori calcoli.
+1) Appenda successivamente al filo le rondelle necessarie affinché i valori della massa $m$ siano quelli indicati nella prima colonna della tabella 1 del foglio delle risposte. Per ogni valore di $m$, misuri e annoti nella colonna appropriata della tabella I della figura 5, alla fine dell'enunciato: • Il tempo che $m$ impiega a percorrere in discesa un'altezza $h = 1{,}00\ \text{m}$. È opportuno ripetere tre volte la misurazione ($t_1$, $t_2$ e $t_3$) e calcolare il valore medio, $\bar{t}$. • La caduta di potenziale $\Delta V$ sulla resistenza $R$. Poiché il suo valore può variare leggermente durante la discesa di $m$, è opportuno annotare i valori massimo e minimo osservati e prendere la media, $\overline{\Delta V}$, per i calcoli successivi.
 
 **Topic:** [[Electromagnetic Induction]], [[Newtonian Mechanics]], [[Circuits]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Error Propagation (competenza)|Error Propagation]]
-**Objects:** [[Resistor (object)|Resistor]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Resistor (object)|Resistor]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1vJ3ILlWMLIf_szJeR6FVLUeh_fmYbl34/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-1)
-Hang the needle shafts from the thread in succession so that the mass values $m$ are the
-The following information is provided in the first column of Table 1 of the reply sheet: For each $m$ value, measure and annotate
-in the appropriate column of Table I of Figure 5, at the end of the sentence:
-• The time it takes $m$ to descend to a height $h = 1{,}00\ \text{m}$. It is advisable to repeat the measure three times
-($t_1$, $t_2$ and $t_3$) and calculate the mean value, $\bar{t}$.
-• The potential drop $\Delta V$ in the resistance $R$. As its value may vary slightly during the
-decrease of $m$, it is appropriate to note the maximum and minimum values observed and take the average,
-$\overline{\Delta V}$, for further calculations.
+1) Successively hang the necessary washers from the thread so that the values of the mass $m$ are those indicated in the first column of Table 1 on the answer sheet. For each value of $m$, measure and record in the appropriate column of Table I in Figure 5, at the end of the statement: • The time it takes $m$ to descend a height $h = 1{,}00\ \text{m}$. It is advisable to repeat the measurement three times ($t_1$, $t_2$, and $t_3$) and calculate the mean value, $\bar{t}$. • The potential drop $\Delta V$ across the resistor $R$. Since its value may vary slightly during the descent of $m$, it is advisable to record the maximum and minimum values observed and to take the average, $\overline{\Delta V}$, for subsequent calculations.
 
 **Topic:** [[Electromagnetic Induction]], [[Newtonian Mechanics]], [[Circuits]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Error Propagation (competenza)|Error Propagation]]
-**Objects:** [[Resistor (object)|Resistor]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Resistor (object)|Resistor]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1vJ3ILlWMLIf_szJeR6FVLUeh_fmYbl34/view)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2008 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2008 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,topic/circuits,topic/electromagnetic-induction"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -107,10 +91,7 @@ tabella II di figura 6, velocità $v$ della massa, intensità $I$ che circola ne
 
 <div class="qlang-split" data-lang="en"></div>
 
-2)
-From the above measurements, calculate for each $m$ and note in the corresponding columns of the
-Table II of Figure 6, mass speed $v$, power $I$ circulating through the circuit and fem $\epsilon$ of the
-The generator.
+2) Based on the previous measurements, calculate for each $m$ and enter in the corresponding columns of Table II in Figure 6 the velocity $v$ of the mass, the current intensity $I$ flowing through the circuit, and the electromotive force $\epsilon$ of the generator.
 
 **Topic:** [[Circuits]], [[Electromagnetic Induction]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Physical Modeling (metodo)|Physical Modeling]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -120,7 +101,7 @@ The generator.
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2008 — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2008 — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,topic/electromagnetic-induction,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -140,10 +121,7 @@ error), $\Delta k$.
 
 <div class="qlang-split" data-lang="it"></div>
 
-3)
-Applicando (1), calcola in ogni caso il valore della costante $k$ del generatore e annotate l'ultima
-colonna della tabella 2. Calcolare il valore medio di $k$ e calcolare l'incertezza (margine di
-errore), $\Delta k$.
+3) Applicando (1), in ciascun caso calcoli il valore della costante $k$ del generatore e lo annoti nell'ultima colonna della tabella 2. Calcoli il valore medio di $k$ e faccia una stima della sua incertezza (margine di errore), $\Delta k$.
 
 **Topic:** [[Electromagnetic Induction]], [[Circuits]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]], [[Statistical Averaging (metodo)|Statistical Averaging]]
@@ -153,10 +131,7 @@ errore), $\Delta k$.
 
 <div class="qlang-split" data-lang="en"></div>
 
-3)
-Applying (1), calculate the value of the generator constant $k$ in each case and enter it in the last
-column of table 2. Calculate the mean value of $k$ and estimate its uncertainty (margin of
-error), $\Delta k$.
+3) Applying (1), calculate in each case the value of the generator constant $k$ and enter it in the last column of Table 2. Calculate the mean value of $k$ and estimate its uncertainty (margin of error), $\Delta k$.
 
 **Topic:** [[Electromagnetic Induction]], [[Circuits]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]], [[Statistical Averaging (metodo)|Statistical Averaging]]
@@ -166,7 +141,7 @@ error), $\Delta k$.
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Spagna 2008 — Quesito 4" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Spagna 2008 — Quesito 4" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,topic/electromagnetic-induction,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -206,7 +181,7 @@ Graphically represent the experimental points $(x, y) = (m, v)$ on the millimete
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Spagna 2008 — Quesito 5" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Spagna 2008 — Quesito 5" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,topic/electromagnetic-induction,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -246,7 +221,7 @@ Adjust these points to a straight line.
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Spagna 2008 — Quesito 6" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Spagna 2008 — Quesito 6" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,topic/electromagnetic-induction,topic/circuits,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -273,25 +248,31 @@ XIX OLIMPIADA ESPAÑOLA DE FÍSICA.
 
 <div class="qlang-split" data-lang="it"></div>
 
-6) Dedurre i valori delle due costanti caratteristiche del generatore³, $k$ e $m_0$.
+6) Deduca da questa regolazione i valori delle due costanti caratteristiche del generatore³, $k$ e $m_0$.
 
-1 Nel nostro montaggio la velocità limite viene raggiunta poco dopo aver rilasciato $m$, come è facile verificare sperimentalmente.
-2 La forza di attrito dinamico (quando c'è scorrimento relativo) è minore della forza di attrito statico massimo (limite di equilibrio, senza scorrimento). Pertanto, nel nostro sistema la massa da appendere perché il generatore inizi a ruotare partendo dal riposo può essere significativamente maggiore di $m_0$.
-3 Potrebbero esserci discrepanze dell'ordine del 5% tra i valori di $k$ ottenuti nei punti 3 e 6, dovute principalmente alla dispersione dei valori reali di $R+r$ nei vari montaggi sperimentali. Per i calcoli successivi, è preferibile utilizzare il valore di $k$ ottenuto nel punto 6.
-XIX OLIMPIADA SPAGNOLA DI FISICA.
+1 Nel nostro montaggio, la velocità limite viene raggiunta poco dopo il rilascio di $m$, come è facile verificare sperimentalmente. 2 La forza di attrito dinamico (quando c'è scorrimento relativo) è inferiore alla forza di attrito statico massima (limite di equilibrio, senza scorrimento). Pertanto, nel nostro sistema, la massa che occorre appendere affinché il generatore inizi a ruotare partendo da fermo può essere sensibilmente superiore a $m_0$. 3 Possono esserci discrepanze dell'ordine del 5% tra i valori di $k$ ottenuti nelle sezioni 3 e 6, dovute principalmente alla dispersione dei valori reali di $R+r$ nei vari montaggi sperimentali. Per i calcoli successivi, è preferibile prendere il valore di $k$ ottenuto nella sezione 6. XIX OLIMPIADE SPAGNOLA DI FISICA.
+
+**Topic:** [[Electromagnetic Induction]], [[Circuits]], [[Newtonian Mechanics]]
+**Metodi:** [[Graph Linearization (metodo)|Graph Linearization]], [[Physical Modeling (metodo)|Physical Modeling]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1vJ3ILlWMLIf_szJeR6FVLUeh_fmYbl34/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-6) Deduce from this adjustment the values of the two characteristic constants of the generator³, $k$ and $m_0$.
+6) Derive from this adjustment the values of the generator's two characteristic constants³, $k$ and $m_0$.
 
-1 In our setup, the terminal velocity is reached shortly after releasing $m$, as can easily be verified experimentally.
-2 The dynamic friction force (when there is relative sliding) is less than the maximum static friction force (limit of equilibrium, no slipping). Therefore, in our system, the mass that must be hung to make the generator start rotating from rest may be significantly higher than $m_0$.
-3 There may be discrepancies of about 5% between the values of $k$ obtained in sections 3 and 6, mainly due to the spread in actual values of $R+r$ across different experimental setups. For subsequent calculations, it is preferable to use the value of $k$ obtained in section 6.
-XIX SPANISH OLYMPIAD IN PHYSICS.
+1 In our setup, the limiting speed is reached shortly after releasing $m$, as can be easily verified experimentally. 2 The kinetic friction force (when there is relative sliding) is less than the maximum static friction force (the equilibrium limit, with no sliding). Therefore, in our system, the mass that must be hung for the generator to start rotating from rest can be considerably greater than $m_0$. 3 There may be discrepancies on the order of 5% between the values of $k$ obtained in Sections 3 and 6, mainly due to the scatter of the actual values of $R+r$ across the various experimental setups. For subsequent calculations, it is preferable to use the value of $k$ obtained in Section 6. XIX SPANISH PHYSICS OLYMPIAD.
+
+**Topic:** [[Electromagnetic Induction]], [[Circuits]], [[Newtonian Mechanics]]
+**Metodi:** [[Graph Linearization (metodo)|Graph Linearization]], [[Physical Modeling (metodo)|Physical Modeling]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1vJ3ILlWMLIf_szJeR6FVLUeh_fmYbl34/view)
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Spagna 2008 — Quesito 7" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="Spagna 2008 — Quesito 7" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,topic/electromagnetic-induction,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -331,7 +312,7 @@ Make an estimate of the uncertainties of these two constants.
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="Spagna 2008 — Quesito 8" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,object/resistor"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="Spagna 2008 — Quesito 8" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,object/resistor,topic/circuits,topic/electromagnetic-induction,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -377,7 +358,7 @@ $R$?
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="Spagna 2008 — Quesito 9" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,object/resistor"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="Spagna 2008 — Quesito 9" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,object/resistor,topic/circuits,topic/electromagnetic-induction"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -546,7 +527,7 @@ Solution
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="Spagna 2008 — Quesito 10" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="Spagna 2008 — Quesito 10" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,topic/electromagnetic-induction,topic/newtonian-mechanics,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -592,7 +573,7 @@ The following table is inserted:
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="Spagna 2008 — Quesito 11" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,object/resistor"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="Spagna 2008 — Quesito 11" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,object/resistor,topic/circuits,topic/electromagnetic-induction"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -638,7 +619,7 @@ The following table shows the following:
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="Spagna 2008 — Quesito 12" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="Spagna 2008 — Quesito 12" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,topic/electromagnetic-induction,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -696,24 +677,19 @@ XIX OLIMPIADA ESPAÑOLA DE FÍSICA.
 
 <div class="qlang-split" data-lang="it"></div>
 
-3)
-L'ultima colonna della tabella precedente presenta i valori della costante $k = \epsilon / v$ ottenuti in
-ogni caso. Il valore medio è
+3) Nell'ultima colonna della tabella precedente sono riportati i valori della costante $k = \epsilon / v$ ottenuti in ciascun caso. Il valore medio è
 
 $$\bar{k} = 4{,}71\ \text{Vs/m}$$
 
-Una ragionevole stima dell'incertezza di questa costante, ottenuta come media di $n = 8$
-La determinazione è il suo errore tipico4
+Una stima ragionevole per l'incertezza di questa costante, ottenuta come media di $n = 8$ determinazioni, è il suo errore tipico⁴
 
 $$\Delta k = \left[ \frac{\sum (\bar{k} - k_i)^2}{n(n-1)} \right]^{1/2}$$
 
-Si ottiene
+Se si ottiene
 
 $$\Delta k = 0{,}04\ \text{Vs/m}$$
 
-4 Se si prende come incertezza l'errore tipico, il livello di fiducia è inferiore al 65% perché meno di 10
-misure. Per aumentare questo livello al 95%, si dovrebbe raddoppiare di gran lunga questo margine di errore. Senza bisogno di cercare in
-se si tratta di tabelle di errore, un risultato ragionevole con circa il 95% di fiducia sarebbe $k = (4{,}7 \pm 0{,}1)\ \text{Vs/m}$.
+4 Se si assume come incertezza l'errore tipico, il livello di confidenza è inferiore al 65% poiché sono state effettuate meno di 10 misure. Per aumentare questo livello al 95%, si dovrebbe più che raddoppiare questo margine di errore. Senza bisogno di consultare delle tabelle di errore, un risultato ragionevole con circa il 95% di confidenza sarebbe $k = (4{,}7 \pm 0{,}1)\ \text{Vs/m}$.
 
 | $m$ (g) | $t_1$ (s) | $t_2$ (s) | $t_3$ (s) | $\bar{t}$ (s) | $\Delta V_\text{max}$ (V) | $\Delta V_\text{min}$ (V) | $\overline{\Delta V}$ (V) |
 |---|---|---|---|---|---|---|---|
@@ -737,7 +713,7 @@ se si tratta di tabelle di errore, un risultato ragionevole con circa il 95% di 
 | 52,3 | 0,307 | 0,089 | 1,46 | 4,76 |
 | 58,0 | 0,354 | 0,099 | 1,61 | 4,55 |
 
-XIX Olimpiada di Fisica spagnola.
+XIX OLIMPIADE SPAGNOLA DI FISICA.
 
 **Topic:** [[Electromagnetic Induction]], [[Circuits]]
 **Metodi:** [[Statistical Averaging (metodo)|Statistical Averaging]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -747,19 +723,19 @@ XIX Olimpiada di Fisica spagnola.
 
 <div class="qlang-split" data-lang="en"></div>
 
-3) In the last column of the previous table, the values of constant $k = \epsilon / v$ obtained in each case are presented. The mean value is
+3) In the last column of the preceding table, the values of the constant $k = \epsilon / v$ obtained in each case are presented. The mean value is
 
 $$\bar{k} = 4{,}71\ \text{Vs/m}$$
 
-A reasonable estimate for the uncertainty of this constant, obtained as the average of $n = 8$ measurements, is its standard error⁴
+A reasonable estimate for the uncertainty of this constant, obtained as the average of $n = 8$ determinations, is its standard error⁴.
 
 $$\Delta k = \left[ \frac{\sum (\bar{k} - k_i)^2}{n(n-1)} \right]^{1/2}$$
 
-It yields
+Obtained
 
 $$\Delta k = 0{,}04\ \text{Vs/m}$$
 
-4 If the standard error is taken as uncertainty, the confidence level is less than 65% because fewer than 10 measurements were made. To increase this level to 95%, the error margin would have to be more than doubled. Without needing to consult a table of errors, a reasonable result with approximately 95% confidence would be $k = (4{,}7 \pm 0{,}1)\ \text{Vs/m}$.
+4 If the typical error is taken as the uncertainty, the confidence level is below 65% because fewer than 10 measurements have been taken. To raise this level to 95%, this error margin would have to be more than doubled. Without needing to consult error tables, a reasonable result with approximately 95% confidence would be $k = (4{,}7 \pm 0{,}1)\ \text{Vs/m}$.
 
 | $m$ (g) | $t_1$ (s) | $t_2$ (s) | $t_3$ (s) | $\bar{t}$ (s) | $\Delta V_\text{max}$ (V) | $\Delta V_\text{min}$ (V) | $\overline{\Delta V}$ (V) |
 |---|---|---|---|---|---|---|---|
@@ -783,11 +759,17 @@ $$\Delta k = 0{,}04\ \text{Vs/m}$$
 | 52.3 | 0.307 | 0.089 | 1.46 | 4.76 |
 | 58.0 | 0.354 | 0.099 | 1.61 | 4.55 |
 
-XIX OLIMPIADA ESPAÑOLA DE FÍSICA.
+19th Spanish Physics Olympiad.
+
+**Topic:** [[Electromagnetic Induction]], [[Circuits]]
+**Metodi:** [[Statistical Averaging (metodo)|Statistical Averaging]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Error Propagation (competenza)|Error Propagation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1vJ3ILlWMLIf_szJeR6FVLUeh_fmYbl34/view)
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="Spagna 2008 — Quesito 13" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="Spagna 2008 — Quesito 13" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,topic/electromagnetic-induction,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -827,7 +809,7 @@ The graphic ordered is presented, with a similar appearance to what it would hav
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="Spagna 2008 — Quesito 14" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="Spagna 2008 — Quesito 14" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,topic/electromagnetic-induction,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -856,15 +838,11 @@ $$c = y_1 \quad \Rightarrow \quad c = -0{,}050\ \text{m/s}$$
 
 <div class="qlang-split" data-lang="it"></div>
 
-5)
-Il grafico precedente ha anche tracciato la retta che più approssimativamente passa attraverso i punti
-- Esperienti. La pendice e la pendice di origine possono essere calcolate con buona precisione a partire da
-due punti distanti da questa retta. Si possono prendere, ad esempio, gli estremi di tale retta,
-coordinate
+5) Nel grafico precedente è stata tracciata anche la retta che passa più approssimativamente per i punti sperimentali. La pendenza e l'ordinata all'origine possono essere calcolate con buona precisione a partire da due punti distanti su questa retta. Si possono prendere, ad esempio, i punti estremi di detta retta, di coordinate
 
 $$(x_1;\ y_1) = (0{,}0;\ -0{,}050), \quad (x_2;\ y_2) = (60{,}0;\ 0{,}362)$$
 
-La pendice $p$ e la pendice ordinata all'origine $c$ della retta sono quindi5
+Pertanto, la pendenza, $p$, e l'ordinata all'origine, $c$, della retta sono⁵
 
 $$p = \frac{y_2 - y_1}{x_2 - x_1} = \frac{0{,}412\ \text{m/s}}{60{,}0\ \text{g}} \quad \Rightarrow \quad p = 6{,}87\ \text{m s}^{-1}\text{kg}^{-1}$$
 
@@ -878,15 +856,11 @@ $$c = y_1 \quad \Rightarrow \quad c = -0{,}050\ \text{m/s}$$
 
 <div class="qlang-split" data-lang="en"></div>
 
-5)
-In the previous graph, the line that passes through the points is also drawn.
-The experimental ones. The slope and the order at the origin can be calculated with good precision from
-two points away from this straight line. The end points of this line can be taken, for example, from the
-Coordinates
+5) In the previous graph, the line that comes closest to passing through the experimental points has also been plotted. The slope and the y-intercept can be calculated with good accuracy from two points on this line that are far apart. For example, the extreme points of this line can be taken, with coordinates
 
 $$(x_1;\ y_1) = (0{,}0;\ -0{,}050), \quad (x_2;\ y_2) = (60{,}0;\ 0{,}362)$$
 
-Therefore, the slope $p$ and the slope at the origin, $c$, of the straight line are5
+Therefore, the slope, $p$, and the y-intercept, $c$, of the line are⁵
 
 $$p = \frac{y_2 - y_1}{x_2 - x_1} = \frac{0{,}412\ \text{m/s}}{60{,}0\ \text{g}} \quad \Rightarrow \quad p = 6{,}87\ \text{m s}^{-1}\text{kg}^{-1}$$
 
@@ -900,7 +874,7 @@ $$c = y_1 \quad \Rightarrow \quad c = -0{,}050\ \text{m/s}$$
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="Spagna 2008 — Quesito 15" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="Spagna 2008 — Quesito 15" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,topic/electromagnetic-induction,topic/circuits,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -933,21 +907,19 @@ $$k = 4{,}82\ \text{Vs/m}, \quad m_0 = 7{,}3\ \text{g}$$
 
 <div class="qlang-split" data-lang="it"></div>
 
-6)
-Secondo l'equazione (2) della frase, la pendice e la pendice ordinate all'origine del grafico precedente sono:
-rispettivamente,
+6) Secondo l'equazione (2) dell'enunciato, la pendenza e l'ordinata all'origine del grafico precedente sono, rispettivamente,
 
 $$p = \frac{g(R + r)}{k^2}, \quad c = -p\, m_0$$
 
-Le costanti $k$ e $m_0$ del generatore possono quindi essere dedotte in
+Pertanto, le costanti $k$ e $m_0$ del generatore possono essere dedotte nella forma
 
 $$k = \left( \frac{g(R + r)}{p} \right)^{1/2}, \quad m_0 = -\frac{c}{p} \qquad (3)$$
 
-Si ottiene
+Se si ottiene
 
-5 Applicando il metodo dei minimi quadrati si ottiene $p = 6{,}866\ \text{m·s}^{-1}\text{kg}^{-1}$ e $c = -0{,}0496\ \text{m/s}$.
+5 Applicando il metodo dei minimi quadrati si ottengono $p = 6{,}866\ \text{m·s}^{-1}\text{kg}^{-1}$ e $c = -0{,}0496\ \text{m/s}$.
 
-XIX Olimpiada di Fisica spagnola.
+XIX OLIMPIADE SPAGNOLA DI FISICA.
 
 $$k = 4{,}82\ \text{Vs/m}, \quad m_0 = 7{,}3\ \text{g}$$
 
@@ -959,21 +931,19 @@ $$k = 4{,}82\ \text{Vs/m}, \quad m_0 = 7{,}3\ \text{g}$$
 
 <div class="qlang-split" data-lang="en"></div>
 
-6)
-According to the statement equation (2), the slope and the order at the origin of the above graph are:
-respectively,
+6) According to equation (2) in the statement, the slope and the y-intercept of the preceding graph are, respectively,
 
 $$p = \frac{g(R + r)}{k^2}, \quad c = -p\, m_0$$
 
-Therefore, the $k$ and $m_0$ generating constants can be deduced as
+Therefore, the constants $k$ and $m_0$ of the generator can be derived in the form
 
 $$k = \left( \frac{g(R + r)}{p} \right)^{1/2}, \quad m_0 = -\frac{c}{p} \qquad (3)$$
 
-You get it
+Obtained
 
-5 Using the least squares method, $p = 6{,}866\ \text{m·s}^{-1}\text{kg}^{-1}$ and $c = -0{,}0496\ \text{m/s}$ are obtained.
+5 By applying the method of least squares, $p = 6{,}866\ \text{m·s}^{-1}\text{kg}^{-1}$ and $c = -0{,}0496\ \text{m/s}$ are obtained.
 
-19th Spanish Olympics in Physics.
+19th Spanish Physics Olympiad.
 
 $$k = 4{,}82\ \text{Vs/m}, \quad m_0 = 7{,}3\ \text{g}$$
 
@@ -985,7 +955,7 @@ $$k = 4{,}82\ \text{Vs/m}, \quad m_0 = 7{,}3\ \text{g}$$
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="Spagna 2008 — Quesito 16" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="Spagna 2008 — Quesito 16" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,topic/electromagnetic-induction,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -1043,11 +1013,9 @@ lo que la principal fuente de error para cálculos posteriores es la incertidumb
 
 <div class="qlang-split" data-lang="it"></div>
 
-7)
-Le incertezze della pendenza e dell'intercetta all'origine del grafico $v(m)$ possono essere stimati tracciando le rette con pendenza massima e minima che si adattano ragionevolmente ai punti sperimentali, entro il loro margine di incertezza. Nel nostro caso, la dispersione dei punti sperimentali rispetto alla retta ottimale è piccola, dell'ordine del raggio dei punti disegnati.
-Tenendo inoltre conto che entrambe le rette devono passare per il punto medio dei dati sperimentali, $(\bar{m}, \bar{v})$, nella seguente figura è mostrata una stima ragionevole di queste rette.
+7) Le incertezze della pendenza e dell'ordinata all'origine del grafico $v(m)$ possono essere stimate tracciando le rette che, con pendenza massima e minima, si adattano in modo ragionevole ai punti sperimentali, entro il loro margine di incertezza. Nel nostro caso, la dispersione dei punti sperimentali rispetto alla retta ottimale è piccola, dell'ordine del raggio dei punti disegnati. Tenendo inoltre conto che entrambe le rette devono passare per il punto medio dei punti sperimentali, $(\bar{m}, \bar{v})$, nel grafico seguente viene presentata una stima ragionevole di queste rette.
 
-Osservando sul grafico le coordinate dei due punti estremi di ciascuna delle due rette, come nell'articolo 5, si ottengono le rispettive pendenze e intercette all'origine:
+Osservando sul grafico le coordinate dei due punti estremi di ciascuna di queste due rette, come nel paragrafo 5, si ottengono i loro coefficienti angolari e le loro ordinate all'origine.
 
 $$p_\text{max} = \frac{(0{,}365 + 0{,}055)\ \text{m/s}}{60{,}0\ \text{g}} = 7{,}00\ \text{m·s}^{-1}\text{kg}^{-1}, \quad c_\text{min} = -0{,}055\ \text{m/s}$$
 
@@ -1057,54 +1025,57 @@ Pertanto, una stima delle incertezze di $p$ e $c$ potrebbe essere⁶
 
 $$\Delta p = 0{,}13\ \text{m·s}^{-1}\text{kg}^{-1}, \quad \Delta c = 0{,}005\ \text{m/s}$$
 
-I valori massimo e minimo delle costanti $k$ e $m_0$ si ottengono applicando (3) con i valori di $p$ e $c$ corrispondenti a ciascuna di queste due rette.
+I corrispondenti valori massimo e minimo delle costanti $k$ e $m_0$ si ottengono applicando (3) con i valori di $p$ e $c$ adeguati per ciascuna di queste due rette.
 
-6 Un calcolo statistico conduce al fatto che gli errori quadratici medi di $p$ e $c$ sono rispettivamente $0{,}11\ \text{m·s}^{-1}\text{kg}^{-1}$ e $0{,}004\ \text{m/s}$.
+6 Un calcolo statistico porta al risultato che gli errori tipici di $p$ e $c$ sono, rispettivamente, $0{,}11\ \text{m·s}^{-1}\text{kg}^{-1}$ e $0{,}004\ \text{m/s}$.
 
-XIX OLIMPIADA SPAGNOLA DI FISICA.
+XIX OLIMPIADE SPAGNOLA DI FISICA.
 
 $$k_\text{max} = \left( \frac{g(R + r)}{p_\text{min}} \right)^{1/2} = 4{,}87\ \text{Vs/m}, \quad m_{0,\text{max}} = -\frac{c_\text{min}}{p_\text{max}} = 7{,}9\ \text{g}$$
 
 $$k_\text{min} = \left( \frac{g(R + r)}{p_\text{max}} \right)^{1/2} = 4{,}78\ \text{Vs/m}, \quad m_{0,\text{min}} = -\frac{c_\text{max}}{p_\text{min}} = 6{,}7\ \text{g}$$
 
-I valori massimo e minimo stimati per $m_0$ possono anche essere letti direttamente dal grafico precedente, poiché, tenendo conto dell'equazione (2) del testo, corrispondono alle intersezioni delle due rette con l'ordinata $v = 0$.
+I valori massimo e minimo stimati per $m_0$ possono essere letti direttamente anche nel grafico precedente, poiché, tenendo conto dell'equazione (2) dell'enunciato, corrispondono agli incroci delle due rette con l'ordinata $v = 0$.
 
-In totale, i risultati per $k$ e $m_0$, compresa una stima delle rispettive incertezze, sarebbero
+In totale, i risultati per $k$ e $m_0$, inclusa una stima delle loro incertezze, sarebbero
 
 $$k = (4{,}82 \pm 0{,}05)\ \text{Vs/m}$$
 
 $$m_0 = (7{,}3 \pm 0{,}6)\ \text{g}$$
 
-Si osservi che le incertezze relative di $k$ e $m_0$ sono dell'ordine del 1% e dell'8%, rispettivamente, per cui la principale fonte di errore per i calcoli successivi è l'incertezza di $m_0$.
+Si noti che le incertezze relative di $k$ e $m_0$ sono dell'ordine dell'1% e dell'8%, rispettivamente; pertanto, la principale fonte di errore per i calcoli successivi è l'incertezza di $m_0$.
+
+**Topic:** [[Electromagnetic Induction]], [[Circuits]]
+**Metodi:** [[Error Propagation (metodo)|Error Propagation]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Error Propagation (competenza)|Error Propagation]], [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Graph Linearization (competenza)|Graph Linearization]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1vJ3ILlWMLIf_szJeR6FVLUeh_fmYbl34/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-7)
-The uncertainties in the slope and y-intercept of the graph $v(m)$ may be estimated by drawing two lines with maximum and minimum reasonable slopes that fit the experimental points within their uncertainty range. In our case, the dispersion of the experimental points around the optimal line is small, on the order of the radius of the plotted points.
+7) The uncertainties in the slope and the y-intercept of the graph $v(m)$ can be estimated by drawing the straight lines with the maximum and minimum slopes that fit the experimental points reasonably well within their uncertainty range. In our case, the scatter of the experimental points about the optimal line is small—on the order of the radius of the plotted points. Moreover, since both lines must pass through the mean point of the experimental points, $(\bar{m}, \bar{v})$, the following graph presents a reasonable estimate of these lines.
 
-Additionally, since both lines must pass through the average experimental point $(\bar{m}, \bar{v})$, a reasonable estimation of these two lines is presented in the following graph.
-
-By observing on the graph the coordinates of the two extreme points of each of these two lines, as in part 5, their slopes and y-intercepts are obtained:
+By observing the coordinates of the two endpoints of each of these two lines on the graph, as in section 5, their slopes and y-intercepts are obtained.
 
 $$p_\text{max} = \frac{(0{,}365 + 0{,}055)\ \text{m/s}}{60{,}0\ \text{g}} = 7{,}00\ \text{m·s}^{-1}\text{kg}^{-1}, \quad c_\text{min} = -0{,}055\ \text{m/s}$$
 
 $$p_\text{min} = \frac{(0{,}359 + 0{,}045)\ \text{m/s}}{60{,}0\ \text{g}} = 6{,}73\ \text{m·s}^{-1}\text{kg}^{-1}, \quad c_\text{max} = -0{,}045\ \text{m/s}$$
 
-Therefore, a reasonable estimate of the uncertainties in $p$ and $c$ could be
+Therefore, an estimate of the uncertainties of $p$ and $c$ could be⁶
 
 $$\Delta p = 0{,}13\ \text{m·s}^{-1}\text{kg}^{-1}, \quad \Delta c = 0{,}005\ \text{m/s}$$
 
-The corresponding maximum and minimum values of the constants $k$ and $m_0$ are obtained by applying (3) with the values of $p$ and $c$ adjusted for each of these two lines.
+The corresponding maximum and minimum values of the constants $k$ and $m_0$ are obtained by applying (3) with the values of $p$ and $c$ adjusted for each of these two straight lines.
 
-6 A statistical calculation yields that the standard errors of $p$ and $c$ are, respectively, $0{,}11\ \text{m·s}^{-1}\text{kg}^{-1}$ and $0{,}004\ \text{m/s}$.
+6 A statistical calculation shows that the standard errors of $p$ and $c$ are $0{,}11\ \text{m·s}^{-1}\text{kg}^{-1}$ and $0{,}004\ \text{m/s}$, respectively.
 
-XIX ESPANISH PHYSICS OLYMPIAD
+19th Spanish Physics Olympiad.
 
 $$k_\text{max} = \left( \frac{g(R + r)}{p_\text{min}} \right)^{1/2} = 4{,}87\ \text{Vs/m}, \quad m_{0,\text{max}} = -\frac{c_\text{min}}{p_\text{max}} = 7{,}9\ \text{g}$$
 
 $$k_\text{min} = \left( \frac{g(R + r)}{p_\text{max}} \right)^{1/2} = 4{,}78\ \text{Vs/m}, \quad m_{0,\text{min}} = -\frac{c_\text{max}}{p_\text{min}} = 6{,}7\ \text{g}$$
 
-The estimated maximum and minimum values for $m_0$ may also be read directly from the previous graph, since, taking into account equation (2) in the statement, they correspond to the intersections of the two lines with the y-axis $v = 0$.
+The estimated maximum and minimum values for $m_0$ can also be read directly from the preceding graph, since, taking equation (2) from the statement into account, they correspond to the intersections of the two straight lines with the ordinate $v = 0$.
 
 In total, the results for $k$ and $m_0$, including an estimate of their uncertainties, would be
 
@@ -1112,11 +1083,17 @@ $$k = (4{,}82 \pm 0{,}05)\ \text{Vs/m}$$
 
 $$m_0 = (7{,}3 \pm 0{,}6)\ \text{g}$$
 
-Note that the relative uncertainties of $k$ and $m_0$ are on the order of 1% and 8%, respectively, so the main source of error for subsequent calculations is the uncertainty in $m_0$.
+Note that the relative uncertainties of $k$ and $m_0$ are on the order of 1% and 8%, respectively; therefore, the main source of error for subsequent calculations is the uncertainty of $m_0$.
+
+**Topic:** [[Electromagnetic Induction]], [[Circuits]]
+**Metodi:** [[Error Propagation (metodo)|Error Propagation]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Error Propagation (competenza)|Error Propagation]], [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Graph Linearization (competenza)|Graph Linearization]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1vJ3ILlWMLIf_szJeR6FVLUeh_fmYbl34/view)
 
 
 
-<span class="atom-split" id="q17" data-atom="q17" data-title="Spagna 2008 — Quesito 17" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,object/resistor"></span>
+<span class="atom-split" id="q17" data-atom="q17" data-title="Spagna 2008 — Quesito 17" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,object/resistor,topic/circuits,topic/electromagnetic-induction,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -1146,20 +1123,15 @@ el SI las unidades de $k$ podrían expresarse como N/A.
 
 <div class="qlang-split" data-lang="it"></div>
 
-8)
-L'intensità che circola in modo stazionario sul circuito è, tenendo conto della legge di Ohm e
-Le due parti sono state presentate in un'unica versione:
+8) L'intensità che circola in regime stazionario nel circuito è, tenendo conto della legge di Ohm e delle equazioni (1) e (2) dell'enunciato
 
 $$I = \frac{\epsilon}{R + r} = \frac{k\,v}{R + r} = \frac{k}{R + r}\,\frac{g(R + r)}{k^2}(m - m_0)$$
 
-In semplicità, resta
+Semplificando, resta
 
 $$I = \frac{(m - m_0)g}{k} \qquad (4)$$
 
-Questo corrente non dipende dalla resistenza del circuito. Pertanto, come indica il titolo di questa prova
-sperimentare, il sistema funziona come un generatore di corrente. Nota che la costante $k$ del generatore
-descrive il rapporto tra il peso motore effettivo e l'intensità fornita dal generatore,
-il SI le unità di $k$ potrebbero essere espresse come N/A.
+Questa corrente non dipende dalla resistenza del circuito. Pertanto, come indica il titolo di questa prova sperimentale, il sistema funziona come un generatore di corrente. Si noti che la costante $k$ del generatore descrive la relazione tra il peso motore effettivo e l'intensità fornita dal generatore; di conseguenza, nel SI le unità di $k$ potrebbero essere espresse come N/A.
 
 **Topic:** [[Circuits]], [[Electromagnetic Induction]], [[Newtonian Mechanics]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Physical Modeling (metodo)|Physical Modeling]], [[Conservation Laws (metodo)|Conservation Laws]]
@@ -1169,9 +1141,7 @@ il SI le unità di $k$ potrebbero essere espresse come N/A.
 
 <div class="qlang-split" data-lang="en"></div>
 
-8)
-The intensity circulating in stationary mode over the circuit is, taking into account Ohm's law and
-the equations (1) and (2) of the statement
+8) The current flowing through the circuit in steady state is, taking into account Ohm's law and equations (1) and (2) of the statement
 
 $$I = \frac{\epsilon}{R + r} = \frac{k\,v}{R + r} = \frac{k}{R + r}\,\frac{g(R + r)}{k^2}(m - m_0)$$
 
@@ -1179,10 +1149,7 @@ Simply put, it remains
 
 $$I = \frac{(m - m_0)g}{k} \qquad (4)$$
 
-This current does not depend on the resistance of the circuit. Therefore, as the title of this test indicates,
-Experimental, the system operates like a power generator. Note that the generator constant $k$
-It describes the relationship between the actual engine weight and the power supplied by the generator, so that in
-the SI units of $k$ could be expressed as N/A.
+This current does not depend on the resistance of the circuit. Therefore, as indicated by the title of this experimental test, the system operates as a current generator. Note that the constant $k$ of the generator describes the relationship between the effective driving weight and the current supplied by the generator; hence, in the SI system, the units of $k$ could be expressed as N/A.
 
 **Topic:** [[Circuits]], [[Electromagnetic Induction]], [[Newtonian Mechanics]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Physical Modeling (metodo)|Physical Modeling]], [[Conservation Laws (metodo)|Conservation Laws]]
@@ -1192,7 +1159,7 @@ the SI units of $k$ could be expressed as N/A.
 
 
 
-<span class="atom-split" id="q18" data-atom="q18" data-title="Spagna 2008 — Quesito 18" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,object/resistor"></span>
+<span class="atom-split" id="q18" data-atom="q18" data-title="Spagna 2008 — Quesito 18" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,object/resistor,topic/circuits,topic/electromagnetic-induction"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -1239,18 +1206,17 @@ Tabla III
 
 <div class="qlang-split" data-lang="it"></div>
 
-9)
-In particolare, per $m = 23{,}2\ \text{g}$ l'equazione (4) prevede un valore di corrente
+9) In particolare, per $m = 23{,}2\ \text{g}$, l'equazione (4) prevede una corrente
 
 $$I = 32{,}4\ \text{mA}$$
 
-Propagando le incertezze di $k$ e $m_0$ ottenute al punto 7, si ottiene un'incertezza per questa corrente
+Propagando le incertezze di $k$ e $m_0$ ottenute nella sezione 7, si ottiene un'incertezza per questa corrente
 
 $$\Delta I = 1{,}2\ \text{mA}.$$
 
-Poiché si dispone di due resistenze da 15 $\Omega$, è possibile lavorare sperimentalmente con tre valori della resistenza di carico del generatore: $R_1 = 7{,}5\ \Omega$ se collegate in parallelo, $R_2 = 15\ \Omega$ se ne è collegata una sola e $R_3 = 30\ \Omega$ se collegate in serie. Nella tabella III sono riportate le misure della caduta di potenziale $\Delta V$ in ciascun caso e dell'intensità dedotta come $I = \Delta V / R$. Si potrebbe anche misurare direttamente l'intensità usando il multimetro come amperometro, collegato in serie con la resistenza e il generatore.
+Poiché si dispone di due resistenze da 15 $\Omega$, si può operare sperimentalmente con tre valori della resistenza di carico del generatore: $R_1 = 7{,}5\ \Omega$ se vengono collegate in parallelo, $R_2 = 15\ \Omega$ se si collega una sola resistenza e $R_3 = 30\ \Omega$ se vengono collegate in serie. Nella tabella III vengono presentate le misure della caduta di potenziale $\Delta V$ in ciascun caso e dell'intensità ricavata come $I = \Delta V / R$. Si potrebbe anche misurare direttamente l'intensità utilizzando il multimetro come amperometro, collegato in serie con la resistenza e il generatore.
 
-Il concordanza tra le previsioni del modello e i risultati sperimentali è soddisfacente, entro il margine di incertezza stimato.
+La concordanza tra le previsioni del modello e i risultati sperimentali è corretta, entro il margine di incertezza stimato.
 
 | $R$ ($\Omega$) | $\Delta V_\text{max}$ (V) | $\Delta V_\text{min}$ (V) | $\overline{\Delta V}$ (V) | $I$ (mA) |
 |---|---|---|---|---|
@@ -1260,39 +1226,33 @@ Il concordanza tra le previsioni del modello e i risultati sperimentali è soddi
 
 Tabella III
 
+**Topic:** [[Circuits]], [[Electromagnetic Induction]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Error Propagation (metodo)|Error Propagation]]
+**Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Error Propagation (competenza)|Error Propagation]]
+**Objects:** [[Resistor (object)|Resistor]]
+**Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1vJ3ILlWMLIf_szJeR6FVLUeh_fmYbl34/view)
+
 <div class="qlang-split" data-lang="en"></div>
 
-9)
-In particular, for $m = 23{,}2\ \text{g}$ the equation (4) provides a current
+9) In particular, for $m = 23{,}2\ \text{g}$, equation (4) provides a current
 
 $$I = 32{,}4\ \text{mA}$$
 
-The uncertainty of $k$ and $m_0$ obtained in paragraph 7 is spread to
-This current
+By propagating the uncertainties of $k$ and $m_0$ obtained in Section 7, an uncertainty for this current is obtained.
 
 $$\Delta I = 1{,}2\ \text{mA}.$$
 
-Since two resistors of 15 $\Omega$ are available, three values of the
-Generator load resistance: $R_1 = 7{,}5\ \Omega$ if connected in parallel, $R_2 = 15\ \Omega$ if connected in single
-resistance and $R_3 = 30\ \Omega$ if connected in series. Table III shows the measures of the fall in the
-potencial $\Delta V$ en cada caso y de la intensidad deducida como $I = \Delta V / R$. It could also be measured
-directly the intensity using the
-multi-meter as ampere,
-connected in series with resistance and
-the generator.
+Since two 15 $\Omega$ resistors are available, it is possible to experimentally work with three values of the generator's load resistance: $R_1 = 7{,}5\ \Omega$ if they are connected in parallel, $R_2 = 15\ \Omega$ if only one resistor is connected, and $R_3 = 30\ \Omega$ if they are connected in series. Table III presents measurements of the potential drop $\Delta V$ in each case and of the current derived as $I = \Delta V / R$. The current could also be measured directly using the multimeter as an ammeter, connected in series with the resistor and the generator.
 
-The agreement between the forecasts of the
-model and results
-The experimental is correct, within the
-the estimated margin of uncertainty.
+The agreement between the model predictions and the experimental results is correct within the estimated uncertainty range.
 
 | $R$ ($\Omega$) | $\Delta V_\text{max}$ (V) | $\Delta V_\text{min}$ (V) | $\overline{\Delta V}$ (V) | $I$ (mA) |
 |---|---|---|---|---|
-| 7,5 | 0,25 | 0,23 | 0,24 | 32 |
-| 15 | 0,52 | 0,48 | 0,50 | 33 |
-| 30 | 1,01 | 0,97 | 0,99 | 33 |
+| 7.5 | 0.25 | 0.23 | 0.24 | 32 |
+| 15 | 0.52 | 0.48 | 0.50 | 33 |
+| 30 | 1.01 | 0.97 | 0.99 | 33 |
 
-The following table shows the following:
+Table III
 
 **Topic:** [[Circuits]], [[Electromagnetic Induction]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Error Propagation (metodo)|Error Propagation]]

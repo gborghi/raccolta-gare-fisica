@@ -104,39 +104,34 @@ dove $d$ è la distanza tra l'asse di rotazione e un asse, parallelo a questo, p
 
 <div class="qlang-split" data-lang="en"></div>
 
-### Mechanical "Black Box": A Cylinder with a Sphere Inside
+Mechanical "black box": a cylinder with a sphere inside
 
-A small, heavy sphere of mass $m$ is fixed at a distance $z$ from the top end of a long hollow cylinder of mass $M$. The cylinder has two sets of holes; corresponding pairs of holes lie along a line perpendicular to the cylinder's axis. Through each such pair, a pin can be inserted so that when suspended, the cylinder’s axis lies in a vertical plane. On the following page, the equation of motion is provided from which to determine the period of this physical pendulum.
+A small, heavy sphere with mass $m$ is fixed at a distance $z$ from the top of a long hollow cylinder with mass $M$. The cylinder has two sets of holes; the corresponding pairs of holes lie on a line perpendicular to the cylinder's axis. A pin can be inserted through each of these pairs so that the axis of the suspended cylinder lies in a vertical plane. On the next page, the equation of motion is given; from this equation, the period of this pendulum can be determined.
 
-Non-destructive measurements (similar to those performed with a simple pendulum) must be carried out in order to determine the values of the following quantities, along with estimates of their uncertainties:
+Non-destructive measurements must be carried out (similarly to what is done with a simple pendulum) that are necessary to determine the values of the following quantities, along with an estimate of their errors:
 
-i. **Position of the center of mass** of the "cylinder with the small sphere".
-   Draw a schematic diagram of the experimental setup used to measure the center of mass.
-   *[1.0 point]*
+i. **Position of the centre of mass** of the "cylinder with the small sphere". Draw a schematic diagram of the experimental setup used to measure the centre of mass. *[1.0 point]*
 
-ii. **Distance** $z$ (the distance from the top of the cylinder to the center of mass of the system).
-   *[3.5 points]*
+ii. **Distance** $z$ (the distance from the top of the cylinder to the center of mass of the system). *[3.5 points]*
 
-iii. **Ratio** $M/m$.
-   *[3.5 points]*
+iii. **Report** $M/m$. *[3.5 points]*
 
-iv. **Acceleration due to gravity** $g$.
-   *[2.0 points]*
+iv. **Acceleration due to gravity** $g$. *[2.0 points]*
 
-**Materials:** A cylinder with holes and a small sphere inside, a flat plate with a thin pin, a protective cap to cover the pin, a ruler, a stopwatch, a string, a pencil, and adhesive tape.
+**Materials:** A cylinder with holes and a small ball inside, a tablet with a thin pin, a protective cap to cover the pin, a ruler, a stopwatch, a string, a pencil, and adhesive tape.
 
 ---
 
 **Notation** (see the diagram of the physical pendulum):
 
-- $O$ — pivot point (fulcrum);
-- $R$ — distance from the fulcrum to the center of mass of the system (chosen suspension side);
-- $L$ — length of the cylinder;
+- $O$ — suspension point on the pivot pin (fulcrum);
+- $R$ — distance from the fulcrum to the center of mass of the system (the side selected for suspension);
+- $L$ — cylinder length;
 - $x_{CM}$ — distance from the top of the cylinder to the center of mass of the system.
 
 ---
 
-**Warning:** The pivot is sharp. When not in use, it must be protected with the cap for safety.
+**Attention:** The pin is pointed. When not in use, it must be protected with the cap for safety.
 
 ---
 
@@ -146,39 +141,44 @@ iv. **Acceleration due to gravity** $g$.
 
 $$\ddot{\theta} = -\frac{(M + m)\,g\,R}{I_{CM} + (M + m)\,R^{2}}\,\theta$$
 
-from which the period is:
+from which the period:
 
 $$T = 2\pi\sqrt{\frac{I_{CM} + (M + m)\,R^{2}}{(M + m)\,g\,R}}$$
 
-where $I_{CM}$ is the moment of inertia of the system "cylinder with the sphere" about the center of mass of the system and $\theta$ is the angular position.
+where $I_{CM}$ is the moment of inertia of the "cylinder with the small sphere" system about the system's center of mass, and $\theta$ is the angular position.
 
-2. For a long hollow cylinder of length $L$ and mass $M$, the moment of inertia about an axis passing through its center of mass and perpendicular to its geometric axis can be approximated as:
+2. For a long hollow cylinder of length $L$ and mass $M$, the moment of inertia about an axis passing through its center of mass and perpendicular to the cylinder's geometric axis can be approximated as:
 
 $$I_{CM}^{\text{cil}} \approx \frac{1}{12}\,M L^{2}$$
 
-3. **Parallel axes theorem:**
+3. **Theorem of Parallel Axes:**
 
 $$I = I_{CM} + d^{2}\,M_{\text{tot}}$$
 
-where $d$ is the distance between the rotation axis and a parallel axis passing through the center of mass, and $M_{\text{tot}}$ is the total mass of the object.
+where $d$ is the distance between the axis of rotation and an axis parallel to it and passing through the center of mass, and $M_{\text{tot}}$ is the total mass of the object.
 
-4. The sphere may be considered as a point mass located at a point on the geometric axis of the cylinder.
+4. The sphere can be regarded as a point mass located at a point on the geometric axis of the cylinder.
 
-5. Assume that the cylinder is uniform and that the mass of the end caps placed at its ends is negligible.
+5. Assume that the cylinder is uniform and that the mass of the caps at its ends is negligible.
 
 <!--fig:start-->
-**p.1** — Diagram of the cylinder with internal sphere
+**p.1** — Diagram of the cylinder with an internal sphere
 ![[_attachments/Q2_Experiment_Question_translated/Q2_Experiment_Question_translated_p1_f1.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.1** — Cylinder on a block and pivot
+**p.1** — Cylinder on a block and fulcrum
 ![[_attachments/Q2_Experiment_Question_translated/Q2_Experiment_Question_translated_p1_f2.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.2** — Photo of the provided experimental apparatus
+**p.2** — Photo of the supplied experimental setup
 ![[_attachments/Q2_Experiment_Question_translated/Q2_Experiment_Question_translated_p2_f3.png]]
 <!--fig:end-->
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1coQqkPMGmjM2jnDSzYHPqzr4JDd_Ejcc/view)
+**Topic:** [[Rotational Dynamics]]
+**Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Sphere (object)|Sphere]], [[Pendulum (object)|Pendulum]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1DskfulD_MbmHn3DRhKgwF7Yg0yIC-iJn/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1coQqkPMGmjM2jnDSzYHPqzr4JDd_Ejcc/view)

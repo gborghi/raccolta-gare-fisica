@@ -210,160 +210,39 @@ Il circuito con τ= 1.00 $\times 10-6$ s rappresenta un neuristor?
 
 <div class="qlang-split" data-lang="en"></div>
 
-Theory
-Italiano (Italy)
+Theory Italiano (Italy) Q2-1 Nonlinear Dynamics in Electrical Circuits (10 points) Please read the general instructions in the separate envelope before starting to work on this problem. Introduction Bistable nonlinear semiconductor elements (e.g., thyristors) are widely used in electronics as switches and generators of electromagnetic oscillations. The main application area of thyristors is the control of alternating currents in power electronic circuits, for example for converting alternating current (AC) to direct current (DC) at powers on the order of megawatts. Bistable elements can also be used to model self-organization phenomena in physics (part B of the problem refers to this topic), in biology (see part C), and in other areas of modern nonlinear science. Objectives Study the instabilities and the non-trivial dynamics of circuits containing elements with a linear $I-Vnon$ characteristic curve. Discover possible applications of such circuits in engineering and in the modeling of biological systems. Part A. Steady States and Instabilities (3 points) Figure 1 shows the S-shaped $I-V$ characteristic curve of a nonlinear element X. In the voltage range between Uh = 4.00 V (holding voltage) and Uth = 10.0 V (threshold voltage), this characteristic curve $I-Vè$ is a multivalued function. For simplicity, the graph in Figure 1 has been chosen as a "piecewise" nonlinear curve (each branch consists of a straight line segment). In particular, the topmost branch lies on a straight line passing through the origin. This approximation provides a good description of a real thyristor.
 
-Q2-1
-Nonlinear Dynamics in Electrical Circuits (10 points)
-
-Please read the general instructions provided in the separate envelope before beginning work on this problem.
-
-Introduction
-Bistable nonlinear semiconductor elements (e.g., thyristors) are widely used in electronics as switches and sources of electromagnetic oscillations. The primary application field for thyristors is the control of alternating currents in power electronic circuits, for example, for converting alternating current (AC) into direct current (DC) at power levels on the order of megawatts.
-
-Bistable elements can also be used to model self-organization phenomena in physics (part B of the problem refers to this topic), biology (see part C), and other areas of modern nonlinear science.
-
-Objectives
-Investigate instabilities and nontrivial dynamics in circuits containing elements with a characteristic curve $I-Vnon$ that is linear.
-Discover possible applications of such circuits in engineering and in modeling biological systems.
-
-Part A. Stationary States and Instabilities (3 points)
-Figure 1 shows the characteristic curve $I-V$, known as an S-shaped curve, of a nonlinear element X. In the voltage range between Uh = 4.00 V (holding voltage) and Uth = 10.0 V (threshold voltage),
-- threshold voltage) this characteristic curve $I-Vè$ is a multi-valued function. For simplicity, the graph in Figure 1 has been chosen as a piecewise nonlinear "curve" (each branch consists of a straight-line segment). In particular, the uppermost branch belongs to a line passing through the origin.
-
-This approximation provides a good description of a real thyristor.
-
-Theory
-Italian (Italy)
-Q2-2
-0
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-U [V]
-0
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-Uh
-Uth
-I [A]
-Figure 1: Nonlinear characteristic curve $I-Vdell’elemento$ X.
-
+Theory Italiano (Italy) Q2-2 0 1 2 3 4 5 6 7 8 9 10 U [V] 0 1 2 3 4 5 6 7 8 9 10 Uh Uth I [A] Figure 1: Non-linear characteristic curve $I-Vdell’elemento$ X.
 A.1
-Using the graph, determine the resistance Ron of element X in the upper branch of the characteristic curve $I-V$, and Roff in the lower branch, respectively.
-The intermediate branch is described by the equation
-I = I0 $-U$
-Rint
-.
-(1)
-Find the values of the parameters I0 and Rint.
-0.4 pt
-
-Element X is connected in series (see Figure 2) with resistor R, inductor L, and an ideal voltage source E. The circuit is said to be in a steady state if the current is constant over time, I(t) = const.
-
-E
-R
-L
-Figure 2: Circuit with element X, resistor R, inductor L, and voltage source E.
-
+Using the graph, determine the resistance Ron of element X on the upper branch of the characteristic curve $I-V$, and Roff on the lower branch, respectively. The intermediate branch is described by the equation I = I0 $-U$ Rint . (1) Find the values of the parameters I0 and Rint. 0.4pt Element X is connected in series (see figure 2) with resistor R, inductor L, and an ideal generator of
+d.d.p. E. The circuit is said to be in a steady state if the current is constant over time, I(t) = const.
+E R L Figure 2: Circuit with element X, a resistor R, an inductor L, and a d.c. voltage source E.
 A.2
-What are the possible numbers of steady states that the circuit in Figure 2 can have for a given value E of the voltage source and R = 3.00 $\Omega$?
-How does the answer change for R = 1.00 $\Omega$?
-1 pt
+What are the possible numbers of steady states that the circuit in Figure 2 can have for a given value E of the generator's voltage and for R = 3.00 $\Omega$? How does the answer change for R = 1.00 $\Omega$? 1 pt
 
-Theory
-Italian (Italy)
-Q2-3
+Theory Italian (Italy) Q2-3
 A.3
-Let R = 3.00 $\Omega$, L = 1.00 μH, and E = 15.0 V in the circuit shown in Figure 2. Determine the value of the stationary current Istationary and the stationary voltage Vstationary across the nonlinear element X, in the steady state.
-
-0.6pt
-The circuit of Figure 2 is in a steady state with I(t) = Istationary.
-This steady state is said to be stable if, following a small perturbation (the current increases or decreases), the current returns to the value of the steady state. If instead the system tends to move further away from the steady state, it is said to be unstable.
-
+Let R = 3.00 $\Omega$, L = 1.00 μH, and E = 15.0 V in the circuit shown in Figure 2. Determine the value of the current Istationary and the voltage Vstationary across the nonlinear element X in the steady state. 0.6pt The circuit in Figure 2 is in a steady state with I(t) = Istationary. This steady state is called stable if, following a small perturbation (the current increases or decreases), the current returns to the steady-state value. If, on the other hand, the system tends to move further away from the steady state, then the steady state is said to be unstable.
 A.4
-Use the numerical values from question A.3 and analyze the stability of the steady state with I(t) = Istationary. Is it stable or unstable?
-
-1pt
-Part B. Nonlinear bistable elements in physics: radio transmitter (5 points)
-Now consider a different circuit configuration (see Figure 3). This time, the nonlinear element X is connected in parallel with a capacitor of capacitance C = 1.00 μF. This block is connected in series with a resistor of resistance R = 3.00 $\Omega$ and an ideal constant-voltage source E = 15.0 V.
-
-It turns out that the circuit begins to oscillate, with the nonlinear element X switching back and forth between different branches of the characteristic curve $I-Vad$ during each cycle.
-
-C
-E
-R
-Figure 3: Circuit with the element X, capacitor C, resistor R, and voltage source E.
-
+Use the numerical values from question A.3 and examine the stability of the steady state with I(t) = Istationary. Is it stable or unstable? 1 pt Part B. Nonlinear bistable elements in physics: radio transmitter (5 points) Let us now consider a different circuit configuration (see Figure 3). This time, the nonlinear element X is connected in parallel with a capacitor of capacitance C = 1.00 μF. This block is connected in series with a resistor of resistance R = 3.00 $\Omega$ and an ideal constant-potential-difference source E = 15.0 V. It turns out that the circuit begins to oscillate, with the nonlinear element X jumping from one branch of the characteristic curve $I-Vad$ to another during one cycle. C E R Figure 3: Circuit with element X, capacitor C, resistor R, and potential-difference source E.
 B.1
-Draw the oscillation cycle on the characteristic curve diagram $I-V$, specifying its direction (clockwise or counterclockwise). Justify your answer using equations and sketches.
-1.8pt
-
+Plot the oscillation cycle on the graph of the characteristic curve $I-V$, specifying its direction (clockwise or counterclockwise). Justify your answer with equations and sketches. 1.8pt
 B.2
-Find the expressions for the times t₁ and t₂ during which the system resides on each of the two branches of the characteristic curve $I-Vdurante$, and determine the period of one oscillation.
-Determine their numerical values. Find the numerical value of the oscillation period T, assuming that the times required to jump from one branch to another on the curve $I-Vsiano$ are negligible.
-1.9pt
-
+Find the expressions for the times t1 and t2 during which the system is in each of the two branches of the characteristic curve $I-Vdurante$, and for the period of one oscillation. Determine their numerical values. Find the numerical value of the oscillation period T, assuming that the times required to jump from one branch to the other of the curve $I-Vsiano$ are negligible. 1.9pt
 B.3
-Estimate the average power Pdissipated in the nonlinear element over one oscillation cycle. It is sufficient to provide only the order of magnitude.
-0.7pt
+Estimate the average power P dissipated in the nonlinear element over one oscillation. Giving the order of magnitude is sufficient. 0.7pt
 
-Theory
-Italiano (Italy)
-Q2-4
-The circuit shown in Figure 3 is used to build a radio transmitter.
-For this purpose, element X is connected to one end of a linear antenna (a long straight wire) of length s. The other end of the wire is free. An electromagnetic wave forms along the antenna. The speed of the electromagnetic wave along the antenna equals that in vacuum. The transmitter uses the fundamental harmonic of the system, whose period is T from question B.2.
-
+Theory Italiano (Italy) Q2-4 The circuit in Figure 3 is used to build a radio transmitter. For this purpose, element X is connected to one end of a linear antenna (a long straight wire) of length s. The other end of the wire is free. An electromagnetic wave forms in the antenna. The speed of the electromagnetic wave along the antenna is the same as in vacuum. The transmitter uses the fundamental harmonic of the system, which has the period T of question B.2.
 B.4
-What is the optimal value of s, assuming it cannot exceed 1 km?
-0.6pt
-
-Part C. Bistable nonlinear elements in biology: the neuristor (2 points)
-In this part of the problem we consider an application of nonlinear bistable elements to model biological processes. A neuron in the human brain exhibits this property: when excited by an external signal, it performs a single oscillation and returns to its initial state. This characteristic is called excitability. Due to this property, nerve impulses can propagate through networks of coupled neurons forming nervous systems. A semiconductor chip designed to simulate excitability and impulse propagation is called a neuristor (from neuron and transistor).
-
-We aim to model a simple neuristor using a circuit that includes the nonlinear element X we studied previously. For this, the electromotive force E in the circuit of Figure 3 is reduced to the value $E'$ = 12.0 V. Oscillations cease and the system reaches a steady state. Subsequently, the electromotive force is suddenly restored to E = 15.0 V, and after a time interval τ (with τ < T) it is again set to the value $E'$ (see Figure 4).
-
-It can be observed that there exists a certain critical value τcrit, and the system exhibits different behavior depending on whether τ < τcrit oppure τ> τcrit.
-
-t
-11
-12
-13
-14
-15
-16
-E t0 t0 + $\tau$
-Figure 4: Voltage across the generator as a function of time.
-
+What is the optimal value of s assuming that it cannot exceed a length of 1 km? 0.6 pt Part C. Nonlinear bistable elements in biology: the neuristor (2 points) In this part of the problem, we consider an application of nonlinear bistable elements to model biological processes. A neuron in the human brain has the following property: when excited by an external signal, it performs a single oscillation and returns to its initial state. This characteristic is called excitability. Because of this property, impulses can propagate through the network of coupled neurons that make up the nervous systems. A semiconductor chip designed to simulate excitability and impulse propagation is called a neuristor (from neuron and transistor). Let us try to model a simple neuristor using a circuit that includes the nonlinear element X that we studied earlier. For this reason, the potential difference in the circuit of Figure 3 is reduced to the value $E'$ = 12.0 V. The oscillations cease, and the system reaches a steady state. Subsequently, the potential difference is suddenly restored to the value E = 15.0 V, and after a time interval τ (with τ < T), it is set again to the value $E'$ (see Figure 4). It can be seen that there is a certain critical value τcrit, and that the system exhibits different behavior depending on whether τ < τcrit or τ > τcrit. t 11 12 13 14 15 16 E t0 t0 + $\tau$ Figure 4: potential difference across the generator as a function of time.
 C.1
-Sketch the graph of the current IX(t) passing through the nonlinear element X in the case τ < τcrit e nel caso τ> τcrit.
-1.2pt
+Sketch the graph of the current IX(t) flowing through the nonlinear element X in the case τ < τcrit and in the case τ > τcrit. 1.2pt
 
-Theory
-Italian (Italy)
-Q2-5
+Theory Italian (Italy) Q2-5
 C.2
-Find the expression and numerical value of the critical time τcrit at which the behavior changes.
-0.6pt
-
+Find the expression and the numerical value of the critical time τcrit at which the behavior changes. 0.6pt
 C.3
-Does the circuit with τ = 1.00 $\times 10-6$ s represent a neuristor?
-0.2pt
+Does the circuit with τ= 1.00 $\times 10-6$ s represent a neuristor? 0.2pt
 
 <!--fig:start-->
 **p.2** — I-V characteristic curve of nonlinear element X
@@ -371,18 +250,23 @@ Does the circuit with τ = 1.00 $\times 10-6$ s represent a neuristor?
 <!--fig:end-->
 
 <!--fig:start-->
-**p.2** — Circuit with element X, R, L, and voltage source
+**p.2** — Circuit with element X, R, L, generator
 ![[_attachments/vvisoV-IPhO16 - Theory Q2 - Italiano/vvisoV-IPhO16 - Theory Q2 - Italiano_p2_f2.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.3** — Circuit with element X, capacitor C, and resistor R
+**p.3** — Circuit with element X, capacitor C, resistor R
 ![[_attachments/vvisoV-IPhO16 - Theory Q2 - Italiano/vvisoV-IPhO16 - Theory Q2 - Italiano_p3_f3.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.4** — Time evolution of the voltage source
+**p.4** — Time course of the generator voltage
 ![[_attachments/vvisoV-IPhO16 - Theory Q2 - Italiano/vvisoV-IPhO16 - Theory Q2 - Italiano_p4_f4.png]]
 <!--fig:end-->
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Ceup2ygIG6iTWFdE8OlJsb-p8yHg3xj5/view)
+**Topic:** [[Circuits]], [[Oscillations & Waves]], [[Electromagnetic Induction]]
+**Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Differential Equations (metodo)|Differential Equations]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Wave Equation (metodo)|Wave Equation]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Resistor (object)|Resistor]], [[Inductor (object)|Inductor]], [[Capacitor (object)|Capacitor]], [[Battery (object)|Battery]], [[Wire (object)|Wire]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1XCxjzAVI_81_d63t8ky1e5lYhsGOsJqD/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Ceup2ygIG6iTWFdE8OlJsb-p8yHg3xj5/view)

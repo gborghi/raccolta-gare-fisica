@@ -5,12 +5,10 @@ concept_id: topic_electromagnetic_induction
 tags:
   - graph/topic
 ---
-<img class="concept-icon" src="../static/concept-icons/electromagnetic-induction.svg" alt="" loading="lazy">
 
 
-
-*Topic* — **334** problemi/quesiti.
+*Topic* — **331** problemi/quesiti.
 
 ## Problemi e quesiti
 
-<div class="paged-list" data-src="cl/148.json" data-count="333"></div>
+<div class="paged-list" data-src="cl/150.json" data-count="330"></div>

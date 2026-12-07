@@ -12,6 +12,13 @@ pdf: >-
 cluster: Gravitazione e Astrofisica
 n_problemi: '16'
 tags:
+  - topic/gravitation
+  - topic/order-of-magnitude-estimation
+  - topic/newtonian-mechanics
+  - topic/conservation-of-energy
+  - topic/oscillations-e-waves
+  - topic/thermodynamics
+  - topic/geometric-optics
   - kg/prova
   - anno/2014
   - paese/Brasile

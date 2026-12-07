@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2020 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/cylinder,object/block"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2020 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/cylinder,object/block,topic/newtonian-mechanics,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -75,51 +75,51 @@ Supón que, cuando la masa de prueba está girando a la distancia $L$ del suelo,
 
 <div class="qlang-split" data-lang="it"></div>
 
-P1.- Diversione sul gravitrone
+**P1.- Divertimento nel gravitrone**
 
-Il "gravitrone" (figura 1) è un'attrazione di fiera molto popolare nei parchi di attrazione dell'Australia e degli Stati Uniti.
+Il "gravitron" (figura 1) è un'attrazione da luna park molto popolare nei parchi di divertimento dell'Australia e degli Stati Uniti.
 
-Il modello Carnival (il cui schema è mostrato nella figura 2) consiste in un grande cilindro verticale di radio $R = 3\,\text{m}$ che ruota a velocità angolare costante $\omega$ attorno al suo asse verticale. Mentre gira, i passeggeri si tengono con la schiena appoggiata al muro interno, in modo che la friczione tra la schiena e il muro li tenga sospesi. Se la velocità angolare è sufficientemente alta, il pavimento può essere rimosso senza che il passeggero cadi.
+Il modello Carnival (il cui schema è mostrato nella figura 2) consiste in un grande cilindro verticale di raggio $R = 3\,\text{m}$ che ruota a velocità angolare costante $\omega$ attorno al proprio asse verticale. Mentre ruota, i passeggeri restano con la schiena appoggiata alla parete interna, cosicché l'attrito tra la loro schiena e la parete li mantiene sospesi. Se la velocità angolare è sufficientemente elevata, il pavimento può essere rimosso senza che il passeggero cada.
 
 **a)** Rappresenta in uno schema le forze che agiscono su una persona nel gravitrone Carnival.
 
-Un individuo di massa $M = 90\,\text{kg}$ viene inserito nel gravitrone. Il coefficiente di rottura statica tra la schiena e il muro è $\mu_e = 0{,}3$.
+Se si colloca nel gravitron un individuo di massa $M = 90\,\text{kg}$. Il coefficiente di attrito statico tra la sua schiena e la parete è $\mu_e = 0{,}3$.
 
-**b)** Calcola la velocità angolare minima $\omega_0$ necessaria per evitare che l'individuo scivoli verso il basso.
+**b)** Calcola la velocità angolare minima $\omega_0$ necessaria affinché l'individuo non scivoli verso il basso.
 
-**c)** Applica al gravitrone Carnival una velocità angolare $2\omega_0$. Descrive il movimento dell'individuo e calcola la forza di ruggine che agisce su di lui.
+**c)** Se si applica al gravitron Carnival una velocità angolare $2\omega_0$. Descrivi il moto dell'individuo e calcola la forza di attrito che agisce su di lui.
 
-Nel modello Starship 3000 (il cui schema è mostrato nella figura 3) viene utilizzato invece di un cilindro un tronco di cono invertito, in modo che le persone si appoggiino sul muro inclinato. Quando l'attrazione è fermata, l'utente si appoggia con i piedi sul suolo, ma quando si gira a velocità angolare $\omega$, si alza e resta galleggiante.
+Nel modello Starship 3000 (il cui schema è mostrato nella figura 3), al posto di un cilindro si utilizza un tronco di cono rovesciato, cosicché le persone si appoggiano sulla parete inclinata. Quando l'attrazione è ferma, l'utente si appoggia con i piedi al suolo, ma quando ruota con velocità angolare $\omega$, si solleva e rimane sospeso a mezz'aria.
 
-In un test di regolazione dell'attrazione, quando si gira a velocità angolare $\omega = 3\,\text{rad/s}$, si osserva che quando si colloca una massa di prova $m = 5\,\text{kg}$, come mostrato nella figura 4, tale massa si mantiene stabile in un percorso circolare orizzontale a una distanza $L = 1{,}5\,\text{m}$ dal suolo misurata sul muro. Il raggio di terra è $R = 3\,\text{m}$ e la parete forma un angolo $\theta = 20°$ con la verticale. Il coefficiente di rottura statica tra il blocco e il muro è $\mu_e = 0{,}3$.
+In un test di regolazione dell'attrazione, quando questa ruota con una velocità angolare $\omega = 3\,\text{rad/s}$, si osserva che, collocando una massa di prova $m = 5\,\text{kg}$ come mostrato nella figura 4, detta massa rimane stabile su una traiettoria circolare orizzontale a una distanza $L = 1{,}5\,\text{m}$ dal suolo misurata sulla parete. Il raggio del suolo è $R = 3\,\text{m}$ e la parete forma un angolo $\theta = 20°$ con la verticale. Il coefficiente di attrito statico tra il blocco e la parete è $\mu_e = 0{,}3$.
 
-**d)** Determina, in base a $\omega$, $L$, $R$ e $\theta$, l'accelerazione centripeta della massa di prova quando si muove in tragitto orizzontale. Calcola il suo valore numerico.
+**d)** Determina, in funzione di $\omega$, $L$, $R$ e $\theta$, l'accelerazione centripeta della massa di prova quando si muove lungo la traiettoria orizzontale. Calcola il suo valore numerico.
 
-Riduciamo lentamente la velocità angolare e osserviamo che la massa di prova rimane nella stessa traiettoria fino a una velocità angolare $\omega_{\min}$ da cui inizia a scendere attraverso il muro.
+Riduciamo lentamente la velocità angolare e osserviamo che la massa di prova rimane sulla stessa traiettoria fino a una velocità angolare $\omega_{\min}$, a partire dalla quale inizia a scendere lungo la parete.
 
-**e)** Rappresenta in uno schema le forze che agiscono sulla massa di prova in Starship 3000 quando ruota a velocità angolare $\omega_{\min}$.
+**e)** Rappresenta in uno schema le forze che agiscono sulla massa di prova nello Starship 3000 quando ruota con la velocità angolare $\omega_{\min}$.
 
 **f)** Determina e calcola il valore di $\omega_{\min}$.
 
-Supponiamo che, quando la massa di prova è in rotazione alla distanza $L$ dal suolo, invece di diminuire la velocità angolare, si incrementi.
+Supponi che, quando la massa di prova sta ruotando alla distanza $L$ dal suolo, invece di diminuire la velocità angolare, la si aumenti.
 
-**g)** Qual è la velocità angolare massima $\omega_{\max}$ per la quale la massa di prova rimane in equilibrio verticale senza salire?
+**g)** Qual è la velocità angolare massima $\omega_{\max}$ per cui la massa di prova rimane in equilibrio verticale senza salire?
 
 <!--fig:start-->
 ![[_attachments/2020 prueba_teorica_oaf_2020/2020 prueba_teorica_oaf_2020_p2_f1.png]]
-*Fig. 1  gravitrone fairground ride photo*
+*Fig. 1 — foto di un'attrazione da luna park gravitrón*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2020 prueba_teorica_oaf_2020/2020 prueba_teorica_oaf_2020_p2_f2.png]]
-*Fig. 2  Carnival cylindrical drum schema*
+*Fig. 2 — Schema del tamburo cilindrico del Carnevale*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2020 prueba_teorica_oaf_2020/2020 prueba_teorica_oaf_2020_p2_f3.png]]
-*Fig. 3  Starship 3000 conione invertito schema*
+*Fig. 3 — Schema del cono invertito della Starship 3000*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2020 prueba_teorica_oaf_2020/2020 prueba_teorica_oaf_2020_p2_f4.png]]
-*Fig. 4  test mass on inclined cone wall*
+*Fig. 4 — massa di prova sulla parete conica inclinata*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]]
@@ -130,56 +130,62 @@ Supponiamo che, quando la massa di prova è in rotazione alla distanza $L$ dal s
 
 <div class="qlang-split" data-lang="en"></div>
 
-**P1. – Fun in the Gravitron**
+**P1.- Fun in the Gravitron**
 
-The "Gravitron" (Figure 1) is a very popular amusement park ride in Australia and the United States.
+The "gravitron" (Figure 1) is a very popular fairground ride at amusement parks in Australia and the United States.
 
-The Carnival model (whose schematic is shown in Figure 2) consists of a large vertical cylinder of radius $R = 3\,\text{m}$ rotating with constant angular velocity $\omega$ about its vertical axis. As it rotates, passengers remain pressed against the inner wall with their backs touching it, so that friction between their back and the wall keeps them suspended. If the angular velocity is high enough, the floor can be removed without the passenger falling.
+The Carnival model (whose schematic is shown in Figure 2) consists of a large vertical cylinder with radius $R = 3\,\text{m}$ that rotates at a constant angular velocity $\omega$ about its vertical axis. While it rotates, the passengers remain with their backs against its inner wall, so the friction between their backs and the wall keeps them suspended. If the angular velocity is high enough, the floor can be removed without the passenger falling.
 
-**a)** Draw a sketch showing the forces acting on a person inside the Carnival Gravitron.
+**a)** Represent the forces acting on a person in the Carnival gravitron in a diagram.
 
-A person of mass $M = 90\,\text{kg}$ is placed in the Gravitron. The coefficient of static friction between their back and the wall is $\mu_e = 0{,}3$.
+An individual with mass $M = 90\,\text{kg}$ is placed in the gravitron. The coefficient of static friction between their back and the wall is $\mu_e = 0{,}3$.
 
-**b)** Calculate the minimum angular velocity $\omega_0$ required so that the person does not slide downward.
+**b)** Calculate the minimum angular velocity $\omega_0$ required for the individual not to slide downward.
 
-**c)** An angular velocity $2\omega_0$ is applied to the Carnival Gravitron. Describe the motion of the person and calculate the frictional force acting on them.
+**c)** An angular velocity of $2\omega_0$ is applied to the gravitron Carnival. Describe the motion of the individual and calculate the frictional force acting on them.
 
-In the Starship 3000 model (whose schematic is shown in Figure 3), instead of a cylinder, an inverted conical frustum is used, so that people lean against the inclined wall. When the ride is at rest, the user stands with their feet on the ground; however, when rotating with angular velocity $\omega$, they rise and float.
+In the Starship 3000 model (whose schematic is shown in Figure 3), an inverted truncated cone is used instead of a cylinder, so that people lean against the inclined wall. When the attraction is stationary, the user rests their feet on the floor, but when it rotates with angular velocity $\omega$, the user rises and floats.
 
-In a test of the attraction's adjustment, when it rotates with an angular velocity $\omega = 3\,\text{rad/s}$, it is observed that placing a test mass $m = 5\,\text{kg}$ as shown in Figure 4 causes the mass to remain stable in a horizontal circular trajectory at a distance $L = 1{,}5\,\text{m}$ from the ground, measured along the wall. The radius of the floor is $R = 3\,\text{m}$ and the wall forms an angle $\theta = 20°$ with the vertical. The coefficient of static friction between the block and the wall is $\mu_e = 0{,}3$.
+In an attraction adjustment test, when the attraction rotates with an angular velocity of $\omega = 3\,\text{rad/s}$, it is observed that, upon placing a test mass of $m = 5\,\text{kg}$ as shown in Figure 4, this mass remains stable on a horizontal circular path at a distance of $L = 1{,}5\,\text{m}$ from the floor, measured along the wall. The radius of the floor is $R = 3\,\text{m}$, and the wall forms an angle of $\theta = 20°$ with the vertical. The coefficient of static friction between the block and the wall is $\mu_e = 0{,}3$.
 
-**d)** Determine, in terms of $\omega$, $L$, $R$ and $\theta$, the centripetal acceleration of the test mass when moving along the horizontal trajectory. Calculate its numerical value.
+**d)** Determine, in terms of $\omega$, $L$, $R$, and $\theta$, the centripetal acceleration of the test mass when it moves along the horizontal path. Calculate its numerical value.
 
-We gradually decrease the angular velocity and observe that the test mass remains in the same trajectory until an angular velocity $\omega_{\min}$, from which point it begins to descend along the wall.
+We are gradually reducing the angular velocity, and we observe that the test mass stays on the same trajectory up to an angular velocity of $\omega_{\min}$, at which point it begins to slide down the wall.
 
-**e)** Draw a sketch showing the forces acting on the test mass in the Starship 3000 when rotating at angular velocity $\omega_{\min}$.
+**e)** Represent, in a diagram, the forces acting on the test mass in the Starship 3000 when it rotates with angular velocity $\omega_{\min}$.
 
 **f)** Determine and calculate the value of $\omega_{\min}$.
 
-Assume that, when the test mass is rotating at a distance $L$ from the ground, instead of decreasing the angular velocity, we increase it.
+Suppose that, when the test mass is rotating at a distance $L$ from the ground, the angular velocity is increased instead of being decreased.
 
-**g)** What is the maximum angular velocity $\omega_{\max}$ for which the test mass remains in vertical equilibrium without rising?
+**g)** What is the maximum angular velocity $\omega_{\max}$ at which the test mass remains in vertical equilibrium without rising?
 
 <!--fig:start-->
 ![[_attachments/2020 prueba_teorica_oaf_2020/2020 prueba_teorica_oaf_2020_p2_f1.png]]
-*Fig. 1 — photo of a gravitron amusement ride*
+*Fig. 1 — photo of the gravitrón amusement ride*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2020 prueba_teorica_oaf_2020/2020 prueba_teorica_oaf_2020_p2_f2.png]]
-*Fig. 2 — schematic of a carnival cylindrical drum*
+*Fig. 2 — Carnival cylindrical drum schema*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2020 prueba_teorica_oaf_2020/2020 prueba_teorica_oaf_2020_p2_f3.png]]
-*Fig. 3 — schematic of the inverted cone shape of Starship 3000*
+*Fig. 3 — Starship 3000 inverted cone schema*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2020 prueba_teorica_oaf_2020/2020 prueba_teorica_oaf_2020_p2_f4.png]]
-*Fig. 4 — test mass on the inclined wall of a conical surface*
+*Fig. 4 — test mass on inclined cone wall*
 <!--fig:end-->
 
+**Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Block (object)|Block]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/15ate8EXzwnDAYxkN709bf5PLWi3AUii0/view)
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2020 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/block"></span>
+
+<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2020 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/block,topic/thermodynamics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -231,41 +237,41 @@ La semana pasada me prometió una docena de sus famosas nanocroquetas de cocido 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**P2.- La sopa de mi abuela**
+**P2.- La zuppa di mia nonna**
 
-Una delle cose che mi piace di più è la zuppa di cucina che prepara mia nonna. Utilizza un mix di carne, verdure e spezie che mantiene segreto e che temo che verrà portato in tomba. E poi le viene fuori un caldo per succhiarsi le dita. Mi piace tanto che ogni volta che vado a vederla ha preparati diversi recipienti pieni di zuppa, perfettamente congelati per essere conservati.
+Una delle cose che mi piacciono di più è la zuppa di cocido che prepara mia nonna. Usa una miscela di carne, verdure e spezie che tiene segreta e che, temo, porterà con sé nella tomba. E riesce a preparare un brodo da leccarsi i baffi. Mi piace così tanto che ogni volta che vado a trovarla, lei ha già preparato diversi contenitori pieni di zuppa, perfettamente congelati per conservarli.
 
-Mia nonna non ha potuto studiare, ma sa più fisica di me, deve impararla dai video che guarda su Internet. E se in qualcosa si fa meglio di cucinare, è nella precisione. Tutti e ciascuno dei contenitori contiene esattamente $500\,\text{ml}$ di zuppa. Y una asombrosa propiedad de su sopa es que congela exactamente a $0\,°\text{C}$; hasta en eso es precisa mi abuela. Non pensate che mi dia gratis, mi pone sempre qualche domanda che devo rispondere se voglio portarle. E a volte sono piuttosto difficili.
+Mia nonna non ha potuto studiare, ma sa più fisica di me; dev'essersela imparata da video che guarda su internet. E se c'è una cosa in cui se la cava meglio che nel preparare il cocido, è la precisione. Ogni singolo recipiente contiene esattamente $500\,\text{ml}$ di zuppa. E una proprietà sorprendente della sua zuppa è che congela esattamente a $0\,°\text{C}$; persino in questo mia nonna è precisa. Non crediate che me le dia gratis: mi pone sempre qualche domanda a cui devo rispondere se voglio portarmele via. E a volte sono piuttosto difficili.
 
-Un giorno mi viene fuori: la zuppa congelata contenuta in ogni contenitore pesa $480\,\text{g}$. Se mettiamo il blocco di sopa in un vaso di acqua,
+Un giorno viene e mi dice: la zuppa surgelata contenuta in ogni contenitore pesa $480\,\text{g}$. Se mettiamo il blocco di zuppa in una pentola con dell'acqua,
 
-**a)** che volume di blocco di sopa congelata rimarrà sopra la superficie dell'acqua?
+**a)** Quale volume del blocco di zuppa surgelata rimarrà al di sopra della superficie dell'acqua?
 
-Quel giorno sono andata senza la zuppa, perché non sapevo come rispondere, ma il giorno dopo ero pronta. Mia nonna, che stava crescendo, mi ha detto: per fondere completamente il contenuto di uno dei contenitori di una zuppa congelata a $0\,°\text{C}$ senza riscaldarlo, devo mescolare almeno a $1\,\text{litro}$ di acqua a $35\,°\text{C}$.
+Quel giorno me ne andai a mani vuote, perché non seppi rispondergli, ma il giorno dopo mi ero preparato. Mia nonna, che continuava a crescere, mi disse: per far sciogliere completamente il contenuto di uno dei contenitori di zuppa surgelata a $0\,°\text{C}$ senza riscaldarlo, devo mescolarlo con almeno $1\,\text{litro}$ di acqua a $35\,°\text{C}$.
 
 **b)** Qual è il calore latente di fusione della zuppa?
 
-Quel giorno ho saputo la risposta. Mia nonna, molto contenta, oltre a darmi la zuppa mi ha raccontato il segreto della sua preparazione: preparava il caldo con biochorizo e morcilla gravitazionale. Ho detto che era così bella!
+Quel giorno scoprii la risposta. Mia nonna, molto contenta, oltre a darmi la zuppa, mi raccontò il segreto della sua preparazione: preparava il brodo con biochorizo e sanguinaccio gravitazionale. Ecco perché dicevo che era così buona!
 
-Un altro giorno mi ha sorpreso con la seguente domanda: La mia cucina ha una potenza di $1{,}5\,\text{kW}$. Calda con esso un blocco di sopa congelata a $0\,°\text{C}$, in modo che assorba il $75\%$ dell'energia prodotta.
+Un altro giorno mi ha sorpreso con la seguente questione: la mia cucina ha una potenza di $1{,}5\,\text{kW}$. Con essa riscaldo un blocco di zuppa surgelata a $0\,°\text{C}$, in modo che assorba $75\%$ dell'energia prodotta.
 
-**c)** Quanto tempo ci vorrà per far fondere completamente il blocco di sopa?
+**c)** Quanto tempo ci vorrà perché il blocco di zuppa si sciolga completamente?
 
-Come ho ancora fatto, mi ha dato la mia porzione settimanale di zuppa e mi ha detto che aveva problemi a farle crescere a causa delle fluttuazioni quantistiche. Ahí ya no supe qué responderle…
+Dato che avevo di nuovo azzeccato, mi diede la mia razione settimanale di zuppa e mi raccontò di avere problemi a infilare il filo nell'ago a causa delle fluttuazioni quantistiche. A quel punto non seppi più cosa rispondergli…
 
-Poiché sono dipendente dalla zuppa di mia nonna, la prossima volta che sono andata a trovarla mi ha chiesto: con la mia cucina riscaldamo un blocco di zuppa congelata a $0\,°\text{C}$ per $4\,\text{minutos}$ in modo che raggiunga una temperatura di $70\,°\text{C}$ (Ricorda che assorbe il $75\%$ dell'energia fornita dalla cucina).
+Poiché sono dipendente dalla zuppa della nonna, la volta successiva che sono andato a trovarla, mi ha fatto la seguente domanda: Con la mia cucina, riscaldiamo un blocco di zuppa surgelata a $0\,°\text{C}$ per $4\,\text{minutos}$, in modo che raggiunga una temperatura di $70\,°\text{C}$ (ricorda che assorbe l'$75\%$ dell'energia fornita dalla cucina).
 
-**d)** Qual è la calore specifica della zuppa?
+**d)** Qual è il calore specifico della zuppa?
 
-La scorsa settimana mi prometteva una dozzina dei suoi famosi nanokrocchetti cucinati (il fatto di nano deve essere ironico, perché ognuno pesa più di $100\,\text{g}$) se rispondeva a una nuova domanda: riempiamo un ciotola di $150\,\text{g}$ che è $20\,°\text{C}$ con $250\,\text{ml}$ di sopa a $70\,°\text{C}$. La temperatura finale del piatto con la zuppa è $60\,°\text{C}$. Supponiamo che l'ambiente non perda calore.
+La settimana scorsa mi ha promesso una dozzina delle sue famose nanocrocchette di cocido (il "nano" dev'essere ironico, visto che ognuna pesa più di $100\,\text{g}$) se avessi risposto a una nuova domanda: riempiamo una ciotola di $150\,\text{g}$, che si trova a $20\,°\text{C}$, con $250\,\text{ml}$ di zuppa a $70\,°\text{C}$. La temperatura finale della ciotola con la zuppa è di $60\,°\text{C}$. Supponi che non si perda calore verso l'ambiente.
 
-**e)** Qual è la temperatura specifica del materiale di cui è fatta la tazza?
+**e)** Qual è il calore specifico del materiale di cui è fatto la ciotola?
 
-*Dati: Il calore latente di fusione $L_f$ è il calore necessario per fondere $1\,\text{kg}$ di sostanza. Il calore specifico $c$ di una sostanza è la quantità di calore necessaria per elevare la temperatura di $1\,\text{kg}$ della sostanza a $1\,°\text{C}$. Il calore specifico dell'acqua è $c_a = 4{,}18 \times 10^3\,\text{J}\cdot\text{kg}^{-1}\cdot\text{K}^{-1}$.*
+*Dati: Il calore latente di fusione $L_f$ è il calore necessario per fondere $1\,\text{kg}$ di sostanza. Il calore specifico $c$ di una sostanza è la quantità di calore necessaria per innalzare di $1\,°\text{C}$ la temperatura di $1\,\text{kg}$ della sostanza. Il calore specifico dell'acqua è $c_a = 4{,}18 \times 10^3\,\text{J}\cdot\text{kg}^{-1}\cdot\text{K}^{-1}$.*
 
 <!--fig:start-->
 ![[_attachments/2020 prueba_teorica_oaf_2020/2020 prueba_teorica_oaf_2020_p6_f5.png]]
-*Illustrative photo of grandmother cooking*
+*Foto illustrativa di una nonna che cucina*
 <!--fig:end-->
 
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
@@ -276,37 +282,37 @@ La scorsa settimana mi prometteva una dozzina dei suoi famosi nanokrocchetti cuc
 
 <div class="qlang-split" data-lang="en"></div>
 
-**P2.- La sopa de mi abuela**
+**P2.- My Grandmother's Soup**
 
-One of the things I like the most is the cooked soup my grandmother makes. He uses a mixture of meat, vegetables and spices that he keeps secret and I'm afraid he'll be taken to the grave. And a broth comes out to suck his fingers. I like it so much that every time I go to see her she has several containers full of soup, perfectly frozen for preservation.
+One of my favorite things is the cocido soup my grandmother makes. She uses a mixture of meat, vegetables, and spices that she keeps secret—and I'm afraid she'll take it to her grave. And she ends up with a broth that's simply to die for. I like it so much that whenever I go to see her, she has several containers full of soup ready, perfectly frozen so it will keep.
 
-My grandmother couldn't study, but she knows more physics than I do, she must learn it from videos she sees on the Internet. And if you're better at something than cooking, it's in precision. Each container contains exactly $500\,\text{ml}$ of soup. Y una asombrosa propiedad de su sopa es que congela exactamente a $0\,°\text{C}$; hasta en eso es precisa mi abuela. Don't think he gives them to me for free, he always asks me some questions I have to answer if I want to take them. And sometimes they're pretty difficult.
+My grandmother couldn't study, but she knows more physics than I do; she must have learned it from videos she watches online. And if there's one thing she's better at than making cocido, it's precision. Every single container holds exactly $500\,\text{ml}$ of soup. And one amazing property of her soup is that it freezes at exactly $0\,°\text{C}$; even in that, my grandmother is precise. Don't think she gives them to me for free—she always asks me some question I have to answer if I want to take them. And sometimes the questions are quite difficult.
 
-One day I go and I'm released: The frozen soup that each container contains weighs $480\,\text{g}$. If we put the soup block in a pot of water,
+One day, he comes along and blurts out to me: The frozen soup contained in each container weighs $480\,\text{g}$. If we put the block of soup into a pot with water,
 
-**a)** what volume of frozen soup block will remain above the water surface?
+**a)** What volume of the frozen soup block will remain above the water surface?
 
-I left without soup that day, because I couldn't answer him, but the next day I had prepared. My grandmother, who was growing up, told me: in order for the contents of one of the frozen soup containers to completely melt to $0\,°\text{C}$ without heating it, I have to mix it with at least $1\,\text{litro}$ of water to $35\,°\text{C}$.
+That day I left empty-handed because I didn't know how to answer him, but the next day I had prepared it. My grandmother, who was growing taller, said to me: In order for the contents of one of the frozen soup containers at $0\,°\text{C}$ to thaw completely without being heated, I have to mix it with at least $1\,\text{litro}$ of water at $35\,°\text{C}$.
 
-**b)** ¿Cuál es el calor latente de fusión de la sopa?
+**b)** What is the latent heat of fusion of the soup?
 
-That day I knew the answer. My grandmother, very happy, besides giving me the soup, told me the secret of its preparation: she made the broth with biochorizo and gravitational nutmeg. I told you she was so good!
+That day I learned the answer. My grandmother, very pleased, besides giving me the soup, told me the secret of how it was made: she prepared the broth with biochorizo and gravitational morcilla. I thought so too—that's why it tasted so good!
 
-Another day, I was surprised by the question: My kitchen has a power of $1{,}5\,\text{kW}$. Heat a block of frozen soup to $0\,°\text{C}$ so that it absorbs the $75\%$ of the energy produced.
+Another day, they surprised me with the following question: My kitchen has a power of $1{,}5\,\text{kW}$. I use it to heat a block of frozen soup to $0\,°\text{C}$, so that it absorbs $75\%$ of the energy produced.
 
-**c)** How long will it take for the soup block to fully melt?
+**c)** How long will it take for the soup block to melt completely?
 
-As I again did, he gave me my weekly ration of soup and told me that he had trouble making the needle because of quantum fluctuations. Ahí ya no supe qué responderle…
+Since I'd guessed correctly again, they gave me my weekly ration of soup and told me they were having trouble threading the needle because of quantum fluctuations. At that point, I didn't know what to say back to them…
 
-As I'm addicted to my grandmother's soup, the next time I went to see her, she asked me the following question: With my kitchen we heat a block of frozen soup to $0\,°\text{C}$ during $4\,\text{minutos}$ so that it reaches a temperature of $70\,°\text{C}$ (remember it absorbs the $75\%$ of the energy supplied by the kitchen).
+Since I'm addicted to grandma's soup, the next time I went to see her, she asked me the following question: Using my stove, we heat a block of frozen soup to $0\,°\text{C}$ for $4\,\text{minutos}$, so that it reaches a temperature of $70\,°\text{C}$ (remember that it absorbs $75\%$ of the energy supplied by the stove).
 
 **d)** What is the specific heat of the soup?
 
-Last week he promised me a dozen of his famous cooked nanocroquettes (the nanocrocets must be ironic, because each weighs more than $100\,\text{g}$) if he answered a new question: We fill a bowl of $150\,\text{g}$ that is $20\,°\text{C}$ with $250\,\text{ml}$ of $70\,°\text{C}$ soup. The final temperature of the bowl with the soup is $60\,°\text{C}$. Suppose the heat is not lost in the environment.
+Last week, they promised me a dozen of their famous nanocroquettes made from cocido (the "nano" part must be ironic, since each one weighs more than $100\,\text{g}$) if I answered a new question: We fill a bowl of $150\,\text{g}$, which is at $20\,°\text{C}$, with $250\,\text{ml}$ of soup at $70\,°\text{C}$. The final temperature of the bowl with the soup is $60\,°\text{C}$. Assume that no heat is lost to the surroundings.
 
 **e)** What is the specific heat of the material from which the bowl is made?
 
-*Data: The latent heat of melting $L_f$ is the heat required to melt $1\,\text{kg}$ of substance. The specific heat $c$ of a substance is the amount of heat required to raise the temperature of the substance from $1\,\text{kg}$ to $1\,°\text{C}$. The specific heat of the water is $c_a = 4{,}18 \times 10^3\,\text{J}\cdot\text{kg}^{-1}\cdot\text{K}^{-1}$.*
+*Data: The latent heat of fusion $L_f$ is the heat required to melt $1\,\text{kg}$ of substance. The specific heat $c$ of a substance is the amount of heat required to raise the temperature of $1\,\text{kg}$ of the substance by $1\,°\text{C}$. The specific heat of water is $c_a = 4{,}18 \times 10^3\,\text{J}\cdot\text{kg}^{-1}\cdot\text{K}^{-1}$.*
 
 <!--fig:start-->
 ![[_attachments/2020 prueba_teorica_oaf_2020/2020 prueba_teorica_oaf_2020_p6_f5.png]]
@@ -321,7 +327,7 @@ Last week he promised me a dozen of his famous cooked nanocroquettes (the nanocr
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2020 — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/pendulum,object/capacitor,object/point-charge"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2020 — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/pendulum,object/capacitor,object/point-charge,topic/electrostatics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -373,37 +379,37 @@ La altura de las placas es $h = 20\,\text{cm}$.
 
 **P3.- Un pendolo elettrico**
 
-Considerate due piastre metalliche verticali parallele che non possono essere muovebili (Figura 1). Le lastre sono separate da una distanza $d$, hanno una altezza $h$ e una superficie $A \gg d^2$. Il ruggine dell'aria può essere disprezzato.
+Consideriamo due piastre metalliche verticali parallele che non possono muoversi (figura 1). Le piastre sono distanziate di $d$, hanno un'altezza di $h$ e una superficie di $A \gg d^2$. L'attrito dell'aria può essere trascurato.
 
-Una palla metallica di massa $m$ e carico $q$ è sospesa da un filo attaccato a un supporto fisso. Quando non vi è differenza di potenziale tra le plache, la palla si trova al centro delle plache, a una distanza $d/2$ da ciascuna placca e a una altezza $h/2$ sopra il fondo delle plache. La gravità è $g$.
+Una sfera metallica di massa $m$ e carica $q$ è sospesa a un filo collegato a un supporto fisso. Quando tra le piastre non c'è differenza di potenziale, la sfera si trova al centro delle piastre, a una distanza $d/2$ da ciascuna piastra e a un'altezza $h/2$ sopra il fondo delle piastre. La gravità è $g$.
 
-Applica una differenza di potenziale $V_0$ tra le plache, in modo che il filo, quando la palla raggiunge l'equilibrio, formerà un angolo $\theta_0$ con la verticale.
+Se si applica una differenza di potenziale $V_0$ tra le piastre, in modo che il filo, quando la sfera raggiungerà l'equilibrio, formi un angolo $\theta_0$ con la verticale.
 
 **a)** Determina l'angolo $\theta_0$ in funzione di $V_0$, $g$, $m$, $q$ e $d$.
 
 Si $V_0 = 100\,\text{V}$; $g = 9{,}8\,\text{m/s}^2$; $M = 1{,}4 \times 10^{-6}\,\text{kg}$; $q = 1{,}2 \times 10^{-9}\,\text{C}$; $d = 0{,}050\,\text{m}$; $L = 0{,}040\,\text{m}$;
 
-**b)** calcola il valore numerico di $\theta_0$.
+**b)** Calcola il valore numerico di $\theta_0$.
 
-Si può considerare che la forza netta esercitata dal campo elettrico e dalla gravità sulla palla agisca come un peso apparente espresso come il prodotto della massa della palla da un vettore $\vec{g}_{ap}$, che chiameremo gravità apparente.
+Si può considerare che la forza risultante esercitata dal campo elettrico e da quello gravitazionale sulla sfera agisca come un peso apparente, espresso come il prodotto della massa della sfera per un vettore $\vec{g}_{ap}$, che chiameremo gravità apparente.
 
 **c)** Determina analiticamente $g_{ap}$ in funzione di $V_0$, $g$, $m$, $q$ e $d$. Calcola il suo valore numerico.
 
-La sfera metallica si sposta leggermente, così che il filo forma un angolo $\theta$ con la verticale un po' maggiore di $\theta_0$. La palla viene rilasciata a partire dal riposo in modo che oscilla attorno alla posizione di equilibrio con un periodo $T'$.
+Se si sposta leggermente la sfera metallica, in modo che il filo formi con la verticale un angolo $\theta$ poco maggiore di $\theta_0$. Si lascia libera la sfera partendo da ferma, così che oscilli attorno alla posizione di equilibrio con un periodo $T'$.
 
-**d)** Determina e calcola il rapporto $T'/T$, dove $T$ è il periodo che il pendolo avrebbe se non ci fosse differenza di potenziale tra le tavole.
+**d)** Determina e calcola il rapporto $T'/T$, dove $T$ è il periodo che avrebbe il pendolo se non ci fosse differenza di potenziale tra le piastre.
 
-Se la differenza di potenziale $V_0$ tra le schede collegate e la palla è nella posizione di equilibrio, il filo viene tagliato.
+Poiché la differenza di potenziale $V_0$ tra le piastre collegate e la sfera, nella sua posizione di equilibrio, è presente, il filo viene tagliato.
 
-**e)** Determina e calcola l'accelerazione della palla fino al livello inferiore delle targhe.
+**e)** Determina e calcola l'accelerazione della palla fino a quando non raggiunge il livello inferiore delle piastre.
 
-L'altezza delle lastre è $h = 20\,\text{cm}$.
+L'altezza delle piastre è $h = 20\,\text{cm}$.
 
-**f)** Determina e calcola il valore massimo della differenza di potenziale, $V_{\max}$, che potrebbe essere applicato tra le lastre prima che il filo sia tagliato in modo che, una volta tagliato, la palla si esca attraverso la parte inferiore delle lastre senza toccare nessuna di esse.
+**f)** Determina e calcola il valore massimo della differenza di potenziale, $V_{\max}$, che si potrebbe applicare tra le piastre prima di tagliare il filo affinché, una volta tagliato il filo, la sfera esca dalla parte inferiore delle piastre senza arrivare a toccarne nessuna.
 
 <!--fig:start-->
 ![[_attachments/2020 prueba_teorica_oaf_2020/2020 prueba_teorica_oaf_2020_p9_f6.png]]
-*Fig. 1 sfera carica tra piastre parallele*
+*Fig. 1 — sfera carica tra piastre parallele*
 <!--fig:end-->
 
 **Topic:** [[Electrostatics]], [[Oscillations & Waves]]
@@ -414,39 +420,39 @@ L'altezza delle lastre è $h = 20\,\text{cm}$.
 
 <div class="qlang-split" data-lang="en"></div>
 
-**P3.- Un péndulo eléctrico**
+**P3.- An electric pendulum**
 
-Consider two parallel vertical metal plates that cannot be moved (Figure 1). The plates are separated by a distance $d$, have a height $h$ and a surface $A \gg d^2$. The air gnawing can be despised.
+Let us consider two vertical parallel metal plates that cannot move (Figure 1). The plates are separated by a distance $d$, have a height $h$, and have a surface area $A \gg d^2$. Air friction can be neglected.
 
-A metal ball of $m$ mass and $q$ load is suspended from a thread attached to a fixed support. When there is no difference in potential between the plates, the ball is located in the centre of the plates, at a distance $d/2$ from each plate and at a height $h/2$ above the bottom of the plates. Gravity is $g$.
+A metallic ball with mass $m$ and charge $q$ is suspended from a thread attached to a fixed support. When there is no potential difference between the plates, the ball is at the center of the plates, at a distance $d/2$ from each plate and at a height $h/2$ above the bottom of the plates. Gravity is $g$.
 
-A potential difference $V_0$ is applied between the plates, so that the thread, when the ball reaches equilibrium, will form an angle $\theta_0$ with the vertical.
+A potential difference of $V_0$ is applied between the plates, such that, when the ball reaches equilibrium, the thread will make an angle of $\theta_0$ with the vertical.
 
-**a)** Determina el ángulo $\theta_0$ en función de $V_0$, $g$, $m$, $q$ y $d$.
+**a)** Determine the angle $\theta_0$ in terms of $V_0$, $g$, $m$, $q$, and $d$.
 
-Si $V_0 = 100\,\text{V}$; $g = 9{,}8\,\text{m/s}^2$; $M = 1{,}4 \times 10^{-6}\,\text{kg}$; $q = 1{,}2 \times 10^{-9}\,\text{C}$; $d = 0{,}050\,\text{m}$; $L = 0{,}040\,\text{m}$;
+If $V_0 = 100\,\text{V}$; $g = 9{,}8\,\text{m/s}^2$; $M = 1{,}4 \times 10^{-6}\,\text{kg}$; $q = 1{,}2 \times 10^{-9}\,\text{C}$; $d = 0{,}050\,\text{m}$; $L = 0{,}040\,\text{m}$;
 
-**b)** calculates the numerical value of $\theta_0$.
+**b)** Calculate the numerical value of $\theta_0$.
 
-The net force exerted by the electric field and gravity on the ball can be considered to act as an apparent weight expressed as the product of the ball's mass by a vector $\vec{g}_{ap}$, which we will call apparent gravity.
+The net force exerted by the electric and gravitational fields on the ball can be regarded as an apparent weight expressed as the product of the mass of the ball and a vector $\vec{g}_{ap}$, which we will call the apparent gravity.
 
-**c)** Determina analíticamente $g_{ap}$ en función de $V_0$, $g$, $m$, $q$ y $d$. Calculate its numerical value.
+**c)** Determine $g_{ap}$ analytically in terms of $V_0$, $g$, $m$, $q$, and $d$. Calculate its numerical value.
 
-The metal ball is slightly moved, so that the thread forms an angle $\theta$ with the vertical slightly larger than $\theta_0$. The ball is released from rest so that it oscillates around the equilibrium position with a period $T'$.
+The metal ball is displaced slightly, so that the thread makes an angle $\theta$ with the vertical that is slightly greater than $\theta_0$. The ball is released from rest so that it oscillates about the equilibrium position with a period $T'$.
 
-**d)** Determine and calculate the ratio $T'/T$, where $T$ is the period the pendulum would have had if there were no potential difference between the plates.
+**d)** Determine and calculate the ratio $T'/T$, where $T$ is the period that the pendulum would have if there were no potential difference between the plates.
 
-The difference in potential $V_0$ between the connected plates and the ball in its equilibrium position, the thread is cut.
+With the potential difference $V_0$ between the connected plates and the ball in its equilibrium position, the thread is cut.
 
-**e)** Determine and calculate the acceleration of the ball until it reaches the bottom of the plates.
+**e)** Determine and calculate the acceleration of the ball until it reaches the lower level of the plates.
 
 The height of the plates is $h = 20\,\text{cm}$.
 
-**f)** Determine and calculate the maximum value of the potential difference, $V_{\max}$, which could be applied between the plates before the yarn is cut so that, once cut, the ball passes through the bottom of the plates without touching any of them.
+**f)** Determine and calculate the maximum value of the potential difference, $V_{\max}$, that could be applied between the plates before the thread is cut, so that, once the thread is cut, the ball exits through the bottom part of the plates without touching either of them.
 
 <!--fig:start-->
 ![[_attachments/2020 prueba_teorica_oaf_2020/2020 prueba_teorica_oaf_2020_p9_f6.png]]
-*Fig. 1  charged ball between parallel plates*
+*Fig. 1 — charged ball between parallel plates*
 <!--fig:end-->
 
 **Topic:** [[Electrostatics]], [[Oscillations & Waves]]

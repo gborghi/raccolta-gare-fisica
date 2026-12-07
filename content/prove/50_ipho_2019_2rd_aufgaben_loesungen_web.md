@@ -10,6 +10,18 @@ pdf: gare di altri paesi/Germania/Rund2/50_IPhO_2019_2Rd_Aufgaben_Loesungen_web.
 generator: llm-extracted
 tags:
   - kg/prova
+  - topic/newtonian-mechanics
+  - topic/fluid-mechanics
+  - topic/rotational-dynamics
+  - topic/gravitation
+  - topic/special-relativity
+  - topic/geometric-optics
+  - topic/circuits
+  - topic/electromagnetism
+  - topic/magnetism
+  - topic/oscillations-e-waves
+  - topic/thermodynamics
+  - topic/astrophysics
 title: '[IPhO-DE-2Rd 2019 Round 2]'
 ---
 

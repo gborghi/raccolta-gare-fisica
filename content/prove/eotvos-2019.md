@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Hungary 2019 — Quesito 1" data-tags="kg/prova,paese/Hungary,comp/Hungary,cluster/Termodinamica,object/piston,object/cylinder,object/gas"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Hungary 2019 — Quesito 1" data-tags="kg/prova,paese/Hungary,comp/Hungary,cluster/Termodinamica,object/piston,object/cylinder,object/gas,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -36,13 +36,10 @@ flowing through the cylinder per unit time.
 
 <div class="qlang-split" data-lang="it"></div>
 
-1. Un pistone facilmente mobile divide inizialmente un cilindro orizzontale a asse termicamente isolato in due parti di volume uguale,
-V0. In entrambe le parti del cilindro esiste un gas ideale a pressione p0. La temperatura iniziale del cilindro è di 2T0
-nella sezione sinistra del pistone e T0 nella sezione destra del pistone. Il pistone è moderatamente conduttivo
-e il suo parametro di calore è caratterizzato da $\alpha$, cioè nel caso di una differenza di temperatura $\Delta T$, un flusso di calore $\alpha\Delta T$ è
-fluire attraverso il cilindro per unità di tempo.
-- **A.** Qual sarà il volume, la temperatura e la pressione in ciascuna sezione dopo un lungo periodo di tempo?
-- **B.** Indicare come funzione del tempo il volume dei gas V1(t) e V2(t) in ciascuna sezione!
+1. Un pistone facilmente mobile divide inizialmente un cilindro a asse orizzontale termicamente isolato in due parti di uguale volume,
+V0. In entrambe le parti del cilindro è presente un gas ideale a pressione p0. La temperatura iniziale del cilindro è 2T0 nella sezione sinistra del pistone e T0 nella sezione destra del pistone. Il pistone è moderatamente conduttivo e il suo parametro termico è caratterizzato da $\alpha$; vale a dire che, in presenza di una differenza di temperatura $\Delta T$, attraverso il cilindro fluisce, per unità di tempo, un flusso termico $\alpha\Delta T$.
+- **A.** Quali saranno il volume, la temperatura e la pressione in ciascuna sezione dopo un lungo periodo di tempo?
+- **B.** Esprimi, in funzione del tempo, i volumi dei gas V1(t) e V2(t) in ciascuna sezione!
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Differential Equations (metodo)|Differential Equations]]
@@ -52,7 +49,7 @@ fluire attraverso il cilindro per unità di tempo.
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Hungary 2019 — Quesito 2" data-tags="kg/prova,paese/Hungary,comp/Hungary,cluster/Termodinamica,object/wire,object/resistor"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Hungary 2019 — Quesito 2" data-tags="kg/prova,paese/Hungary,comp/Hungary,cluster/Termodinamica,object/wire,object/resistor,topic/electromagnetic-induction,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -72,10 +69,8 @@ at the vertix? (cos2 $\alpha$ + cos2 $\beta$ + cos2 $\gamma$ = 1.)
 
 <div class="qlang-split" data-lang="it"></div>
 
-2. Ogni bordo di un cubo è fatto dello stesso filo che ha resistenza R. Il cubo è immerso in un'omogenea
-campo magnetico indotto B0 che viene ridotto a zero in un tempo $\tau$. Qual è il calore Joule generato durante il processo
-se il vettore di induzione magnetica forma un angolo acuto $\alpha$, $\beta$ e $\gamma$ rispettivamente con i bordi del cubo di incontro
-- Al vertix? (cos2 $\alpha$ + cos2 $\beta$ + cos2 $\gamma$ = 1.)
+2. Ogni spigolo di un cubo è formato dallo stesso filo che ha resistenza R. Il cubo è immerso in un omogeneo
+Campo magnetico indotto B0, che viene ridotto a zero in un tempo $\tau$. Qual è il calore Joule generato durante il processo se il vettore di induzione magnetica forma rispettivamente un angolo acuto $\alpha$, $\beta$ e $\gamma$ con i spigoli del cubo che concorrono nel vertice? (cos2 $\alpha$ + cos2 $\beta$ + cos2 $\gamma$ = 1.)
 
 **Topic:** [[Electromagnetic Induction]], [[Circuits]]
 **Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Superposition Principle (metodo)|Superposition Principle]]
@@ -85,7 +80,7 @@ se il vettore di induzione magnetica forma un angolo acuto $\alpha$, $\beta$ e $
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Hungary 2019 — Quesito 3" data-tags="kg/prova,paese/Hungary,comp/Hungary,cluster/Termodinamica,object/rope-string"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Hungary 2019 — Quesito 3" data-tags="kg/prova,paese/Hungary,comp/Hungary,cluster/Termodinamica,object/rope-string,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -111,31 +106,22 @@ the rope at all?
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Superposition Principle (metodo)|Superposition Principle]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/16bj2RyRxjBRyzkkNL-6nGx4NyyjRvhtS/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-3. Una corda orizzontale è stretta con una forza F0 molto maggiore del suo peso. La corda è situata nel lato positivo
-L'asse x e una estremità è all'origine.
-(a) Se la fine della corda all'origine è spostata verso la direzione positiva y perpendicolare all'asse x con
-un'oscillazione armonica di ampiezza A e frequenza f, onde trasversali sono generate nella corda che
-Propogare a velocità c (a seconda della massa per unità di lunghezza e tensione della corda). L'ampiezza di
-le onde sono piccole, cioè A $\ll c/f$. Indicare la deviazione y(x, t) del punto della corda con la coordinata x a
-È ora di andare!
-- **B.** Qual è la potenza media necessaria per spostare l'estremità della corda?
-- **C.** Ora la fine della corda all'origine può muoversi liberamente nella direzione y. Il suo movimento è inibito dalla forza
-$-\gamma v(t$) proporzionale alla velocità v(t) della fine della corda. Sulla corda, un'onda sinusa di ampiezza
-A raggiunge l'origine. Scopriamo che l'onda è parzialmente o forse completamente riflessa, il che ha causato un
-Si forma anche un'onda sinusa di ampiezza B che si allontana dall'origine.
-Qual è l'ampiezza dell'onda riflessa? Inserisci il rapporto B/A! Considerate i casi $\gamma \to\infty and \gamma \to0$ (molto
-- una forte e molto debole attenuazione). Esiste un fattore di ammortizzazione $\gamma$ al quale non si riflette un'onda dall'inizio del ciclo di
-- La corda?
-1
+3. Una corda orizzontale viene tesa con una forza F0 di molto superiore al suo peso. La corda si trova nel positivo
+asse x e un'estremità si trova all'origine.
+(a) Se l'estremità della corda all'origine viene spostata verso la direzione y positiva, perpendicolarmente all'asse x, con
+Un'oscillazione armonica di ampiezza A e frequenza f genera onde trasversali nella corda, le quali si propagano con velocità c (che dipende dalla massa per unità di lunghezza e dalla tensione della corda). L'ampiezza delle onde è piccola, cioè A $\ll c/f$. Determina lo spostamento y(x, t) del punto della corda avente coordinata x al tempo t!
+- **B.** Qual è la potenza media necessaria per muovere l'estremità della corda?
+- **C.** Ora l'estremità della fune all'origine può muoversi liberamente nella direzione y. Il suo movimento è inibito dalla forza.
+$-\gamma v(t$) che è proporzionale alla velocità v(t) dell'estremità della corda. Sulla corda, un'onda sinusoidale di ampiezza A raggiunge l'origine. Si osserva che l'onda viene riflessa parzialmente o forse completamente; di conseguenza, si forma anche un'onda sinusoidale di ampiezza B che si allontana dall'origine. Qual è l'ampiezza dell'onda riflessa? Inserisci il rapporto B/A! Considera i casi $\gamma \to\infty and \gamma \to0$ (attenuazione molto forte e molto debole). Esiste un fattore di smorzamento $\gamma$ per cui non si ha alcuna riflessione dell'onda dall'estremità della corda? 1
 
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Superposition Principle (metodo)|Superposition Principle]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/16bj2RyRxjBRyzkkNL-6nGx4NyyjRvhtS/view)

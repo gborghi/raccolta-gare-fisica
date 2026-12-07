@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2019 — Teorica — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/circuits,argomento/elettromagnetismo,difficolta/5,multidisciplina/multi,object/wire,object/capacitor,object/inductor,object/resistor"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2019 — Teorica — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/circuits,argomento/elettromagnetismo,difficolta/5,multidisciplina/multi,object/wire,object/capacitor,object/inductor,object/resistor,topic/electromagnetism,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -174,152 +174,146 @@ Optimal values of $L_0$ are relatively large and not always technically feasible
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Refletometria RF per la lettura di spin per il calcolo quantistico del silicio**
+**Riflettometria RF per la lettura dello spin nella computazione quantistica al silicio**
 
 ### Introduzione
 
-Sviluppare l'idea di calcolo quantistico in una tecnologia pratica è una delle più grandi sfide in sospeso nella scienza e nella tecnologia. Un percorso promettente è quello di manipolare singoli elettroni nei transistor di silicio con campi elettromagnetici dipendenti dal tempo.
+Sviluppare l'idea del calcolo quantistico fino a trasformarla in una tecnologia pratica rappresenta una delle maggiori sfide ancora aperte in ambito scientifico e tecnologico. Un percorso promettente consiste nel manipolare singoli elettroni all'interno di transistor al silicio mediante campi elettromagnetici dipendenti dal tempo.
 
-In questa domanda, si indaga sull'uso della rifletometria a radio frequenza (RF) e dei transistor a singolo elettrone per leggere lo stato dei bit quantistici nei prototipi di computer quantistici a base di silicio.
+In questa domanda, esaminiamo l'uso della riflettometria a radiofrequenza (RF) e dei transistor a singolo elettrone per leggere lo stato dei qubit nei prototipi di computer quantistici a base di silicio.
 
-La parte A e la parte B discutono la trasmissione delle onde radio attraverso cavi e linee di trasmissione, la parte C è dedicata alle condizioni per la riflessione delle onde, la parte D introduce il transistor a singolo elettrone e le parti E e F introducono e chiedono di ottimizzare il metodo di riflettimometria.
+La Parte A e la Parte B trattano la trasmissione delle onde radio attraverso cavi e linee di trasmissione; la Parte C è dedicata alle condizioni per la riflessione delle onde; la Parte D introduce il transistor a singolo elettrone; le Parti E e F introducono il metodo di riflettometria e ti chiedono di ottimizzarlo.
 
-### Parte A: Modello di elemento agglomerato di una linea di trasmissione coassiale (2.0 punti)
+### Parte A: Modello a elementi concentrati di una linea di trasmissione coassiale (2,0 punti)
 
-Quando si modella i segnali a corrente continua o a bassa frequenza, si assume spesso che un impulso di tensione viaggia istantaneamente attraverso il circuito. Questa ipotesi è valida quando la lunghezza d'onda di tali segnali è molto più lunga della dimensione del circuito, tuttavia quando si lavora con segnali di radio frequenza, la dinamica è più complessa e dobbiamo tenere conto della capacità intrinseca e dell'induttanza dei nostri cavi nel nostro modello. Modelliamo una linea di trasmissione coassiale che agisce come una guida d'onda come descritto di seguito, ignorando la piccola resistenza del rame e la piccola conduttività attraverso il dielettrico. Nel corso del problema, consideriamo il limite di lunghezza d'onda delle onde elettromagnetiche nel cavo coassiale in modo tale che i campi elettrici e magnetici siano perpendicolari all'asse del cavo ovunque (la cosiddetta modalità elettromagnetica trasversale).
+Quando si modellano segnali in corrente continua o a bassa frequenza, spesso si assume che un impulso di tensione si propaghi istantaneamente in tutto il circuito. Questa ipotesi è valida quando la lunghezza d'onda di tali segnali è molto maggiore delle dimensioni del circuito; tuttavia, quando si lavora con segnali a radiofrequenza, la dinamica è più complessa e nel nostro modello dobbiamo tenere conto della capacità e dell'induttanza intrinseche dei nostri cavi. Modelliamo una linea di trasmissione coassiale che funge da guida d'onda come descritto di seguito, trascurando la piccola resistenza del rame e la piccola conduttanza attraverso il dielettrico. Nel corso dell'intero problema, consideriamo il limite a lunghezza d'onda grande per le onde elettromagnetiche nel cavo coassiale, in modo che i campi elettrico e magnetico siano ovunque perpendicolari all'asse del cavo (il cosiddetto modo elettromagnetico trasverso).
 
 <!--fig:start-->
 ![[APhO_2019_theory_Q1_p1_f1.png]]
-*Diagramma di un cavo coassiale che mostra C  il nucleo centrale, I  l'isolatore dielettrico, S  lo scudo metallico e J  la giacca di plastica.*
+*Diagramma di un cavo coassiale che mostra C — il conduttore centrale, I — l'isolante dielettrico, S — la schermatura metallica e J — la guaina in plastica.*
 <!--fig:end-->
 
-Si consideri un cavo coassiale costituito da un nucleo interno di rame di resistenza trascurabile, permeabilità magnetica trascurabile e raggio $a$, coperto da uno scudo copro coassiale esterno con raggio interno $b$. Un dielettrico di relativa permitabilità dimensionaria $\varepsilon_r$ e di relativa permeabilità dimensionaria $\mu_r$ separa gli strati. Quando i segnali elettromagnetici si propagano attraverso il cavo coassiale, essi sono confinati tra il nucleo interno e lo scudo esterno.
+Si consideri un cavo coassiale costituito da un nucleo interno di rame con resistenza trascurabile, permeabilità magnetica trascurabile e raggio $a$, ricoperto da una schermatura esterna coassiale di rame con raggio interno $b$. Un dielettrico avente permittività relativa adimensionale $\varepsilon_r$ e permeabilità relativa adimensionale $\mu_r$ separa gli strati. Quando i segnali elettromagnetici si propagano attraverso il cavo coassiale, essi rimangono confinati tra il nucleo interno e la schermatura esterna.
 
-A. A che velocità si propagano le onde elettromagnetiche nel cavo coassiale? *(0.2pt)*
+**A.1** A quale velocità si propagano le onde elettromagnetiche nel cavo coassiale? *(0.2 pt)*
 
-Se c'è una carica $\Delta q$ su una lunghezza $\Delta x$ del nucleo interno del cavo coassiale e lo scudo esterno è a terra, trovare il campo elettrico nella regione tra il nucleo interno e lo scudo. *(0.2pt)*
+**A.2** Se su una lunghezza $\Delta x$ del nucleo interno del cavo coassiale è presente una carica $\Delta q$ e la schermatura esterna è messa a terra, determinare il campo elettrico nella regione compresa tra il nucleo interno e la schermatura. *(0.2pt)*
 
-**A.3** Trova la capacità per unità di lunghezza, $C_x$, del cavo coassiale. Potrebbe essere opportuno considerare una lunghezza $\Delta x$ del cavo. *(0.3pt)*
+**A.3** Determina la capacità per unità di lunghezza, $C_x$, del cavo coassiale. Potresti voler considerare una lunghezza $\Delta x$ del cavo. *(0.3pt)*
 
-**A.4** Trova l'induttanza per unità di lunghezza, $L_x$, del cavo. *(0.3pt)*
+**A.4** Determinare l'induttanza per unità di lunghezza, $L_x$, del cavo. *(0.3pt)*
 
-Un modello di elemento montato del cavo viene costruito tenendo conto dell'induttanza e della capacità di sezioni brevi del cavo. Si presume che l'induttanza sia una proprietà del nucleo interno e che la capacitanza collega il nucleo al schermo. Un diagramma del modello di elementi agglomerati è mostrato di seguito.
+Si costruisce un modello a elementi concentrati del cavo considerando l'induttanza e la capacità di brevi tratti del cavo. Si assume che l'induttanza sia una proprietà del nucleo interno, mentre la capacità collega il nucleo allo schermo. Qui sotto è riportato uno schema del modello a elementi concentrati.
 
 <!--fig:start-->
 ![[APhO_2019_theory_Q1_p2_f1.png]]
-*Diagramma di circuito del modello di elemento a forma di un'insieme di cavo coassiale.*
+*Schema elettrico del modello a elementi concentrati del cavo coassiale.*
 <!--fig:end-->
 
 **A.5**
-i. Indicare che l'impedenza $Z_0$ di una lunghezza semipermanente del cavo è $Z_0 = \sqrt{L_x/C_x}$.
-ii. Trova $b/a$ se il cavo ha impedanza $Z_0 = 50\ \Omega$ e è realizzato utilizzando un materiale dielettrico con $\varepsilon_r = 4.0$ e $\mu_r = 1.0$.
-*(1.0pt)*
+i. Dimostrare che l'impedenza $Z_0$ di un tratto di cavo di lunghezza seminfinita è $Z_0 = \sqrt{L_x/C_x}$. ii. Determinare $b/a$ se il cavo ha impedenza $Z_0 = 50\ \Omega$ ed è realizzato utilizzando un materiale dielettrico con $\varepsilon_r = 4.0$ e $\mu_r = 1.0$. *(1.0pt)*
 
-### Parte B: linea di trasmissione ipotetica con ritorno lungo un piano a terra (1,0 punti)
+### Parte B: Linea di trasmissione ipotetica con ritorno lungo un piano di riferimento messo a terra (1,0 punti)
 
-Una linea di trasmissione ipotetica alternativa è mostrata nel diagramma di seguito. Il segnale di ingresso viene inviato attraverso un conduttore molto sottile di raggio $a$, che è una distanza $d \gg a$ da un piano terraficato altamente conduttivo. Il materiale che circonda il conduttore ha una permissività relativa senza dimensioni $\varepsilon_r$ e una permeabilità relativa senza dimensioni $\mu_r$. La corrente di ritorno scorre lungo il piano a terra.
+Nel diagramma sottostante è mostrata un'alternativa ipotetica di linea di trasmissione. Il segnale di ingresso viene inviato attraverso un conduttore molto sottile di raggio $a$, il quale si trova a una distanza $d \gg a$ da un piano di massa altamente conduttivo. Il materiale che circonda il conduttore ha una permittività relativa adimensionale pari a $\varepsilon_r$ e una permeabilità relativa adimensionale pari a $\mu_r$. La corrente di ritorno fluisce lungo il piano di massa.
 
 <!--fig:start-->
 ![[APhO_2019_theory_Q1_p2_f2.png]]
-*Diagramma di una linea di trasmissione ipotetica che mostra C  il conduttore del raggio $a$, a distanza $d \gg a$ da P  il piano conduttore a terra. Il conduttore è incorporato in un materiale con permitabilità relativa senza dimensioni $\varepsilon_r$ e permeabilità relativa senza dimensioni $\mu_r$.*
+*Diagramma di una linea di trasmissione ipotetica che mostra C — il conduttore di raggio $a$, a una distanza $d \gg a$ da P — il piano conduttore a terra. Il conduttore è immerso in un materiale con permittività relativa adimensionale $\varepsilon_r$ e permeabilità relativa adimensionale $\mu_r$.*
 <!--fig:end-->
 
-**B.1** Trova un'espressione per l'impedenza caratteristica di questa linea di trasmissione ipotetica. *(1.0pt)*
+**B.1** Trova un'espressione per l'impedenza caratteristica di questa ipotetica linea di trasmissione. *(1,0 pt)*
 
-### Parte C: Basi della rifletometria RF (1,2 punti)
+### Parte C: Fondamenti di riflettometria RF (1,2 punti)
 
-Un'onda elettromagnetica può propagarsi in una linea di trasmissione in due direzioni opposte. Per ogni direzione di propagazione, l'impedenza caratteristica $Z_0$ può essere utilizzata per correlare le ampiezze di tensione $V_0$ e corrente $I_0$ come nella legge di Ohm, $Z_0 = V_0/I_0$.
+Un'onda elettromagnetica può propagarsi in una linea di trasmissione in due direzioni opposte. Per ciascuna direzione di propagazione, l'impedenza caratteristica $Z_0$ può essere utilizzata per mettere in relazione le ampiezze della tensione $V_0$ e della corrente $I_0$ come nella legge di Ohm, $Z_0 = V_0/I_0$.
 
-Si consideri un'interfaccia tra due linee di trasmissione, con impedanze caratteristiche $Z_0$ e $Z_1$. Un diagramma schematico del circuito è mostrato di seguito.
+Si consideri un'interfaccia tra due linee di trasmissione, con impedenze caratteristiche $Z_0$ e $Z_1$. Di seguito è riportato uno schema del circuito.
 
 <!--fig:start-->
 ![[APhO_2019_theory_Q1_p3_f1.png]]
-*Diagramma di circuito di una linea di trasmissione di impedanza $Z_0$ collegata a una linea di trasmissione di impedanza $Z_1$. La dimensione fisica dell'interfaccia è molto più piccola della lunghezza d'onda.*
+*Schema del circuito di una linea di trasmissione con impedenza $Z_0$ collegata a una linea di trasmissione con impedenza $Z_1$. Le dimensioni fisiche dell'interfaccia sono molto inferiori alla lunghezza d'onda.*
 <!--fig:end-->
 
-Quando un segnale $V_i$ inviato nella linea di trasmissione con impedanza $Z_0$ raggiunge l'interfaccia, esso viene trasmesso in parte nella seconda linea di trasmissione, dando luogo a un segnale $V_t$ in quella linea che si propaga in avanti. Alcune parti del segnale possono anche essere riflettute, dando luogo a un segnale di propagazione all'indietro nella linea di trasmissione iniziale $V_r$.
+Quando un segnale $V_i$ inviato nella linea di trasmissione avente impedenza $Z_0$ raggiunge l'interfaccia, viene parzialmente trasmesso nella seconda linea di trasmissione, generando in tale linea un segnale $V_t$ che si propaga in avanti. Una parte del segnale può anche essere riflessa, producendo un segnale che si propaga all'indietro nella linea di trasmissione iniziale $V_r$.
 
-**C.1** Trova la riflessione dell'interfaccia $\Gamma = V_r/V_i$. *(1.0pt)*
+**C.1** Determina la riflettanza dell'interfaccia $\Gamma = V_r/V_i$. *(1.0pt)*
 
-**C.2** Indicare la condizione (s) per il segnale $V_i$ di aver ottenuto un cambiamento di fase $\pi$ sulla riflessione. *(0.2pt)*
+**C.2** Indicare la/e condizione/i affinché il segnale $V_i$ abbia subito una variazione di fase di $\pi$ alla riflessione. *(0.2pt)*
 
 ### Parte D: Il transistor a singolo elettrone (3,3 punti)
 
-Un singolo transistor elettronico (SET) è costituito da un punto quantistico, che è un piccolo conduttore isolato dove gli elettroni possono essere localizzati, e da diversi elettrodi nelle sue vicinanze. L'elettrodo di cancello si accoppia capacitativamente al punto quantistico, mentre gli altri due elettrodi  la fonte e il drenaggio  sono collegati attraverso le giunzioni di tunnel, attraverso i quali gli elettroni possono tunnelare a causa della meccanica quantistica. Il diagramma di circuito semplificato per un SET è mostrato nella figura.
+Un transistore a singolo elettrone (SET) è costituito da un punto quantico, che è un piccolo conduttore isolato in cui gli elettroni possono localizzarsi, e da diversi elettrodi situati nelle sue vicinanze. L'elettrodo di gate è accoppiato in modo capacitivo al punto quantico, mentre gli altri due elettrodi — il source e il drain — sono collegati tramite giunzioni tunnelling, attraverso le quali gli elettroni possono effettuare il tunnelling per effetto della meccanica quantistica. Nella figura è mostrato uno schema circuitale semplificato di un SET.
 
 <!--fig:start-->
 ![[APhO_2019_theory_Q1_p3_f2.png]]
-*Rippresentazione del diagramma di circuito di un SET. QD è il punto quantistico, S è la fonte, D è la scarico e G è la porta.*
+*Rappresentazione in schema a circuiti di un SET. QD è il punto quantico, S è la sorgente, D è il drenaggio e G è la porta.*
 <!--fig:end-->
 
-La capacità della porta è $C_g$ e la capacità delle unioni del tunnel è $C_t \ll C_g$. Considera $C_g$ la capacità totale del punto quantistico. In questa parte del problema, la fonte e il drenaggio sono tenuti a potenziale zero e la tensione sull'elettrodo di cancello è fissata a $V_g$.
+La capacità della porta è $C_g$ e la capacità delle giunzioni tunnel è $C_t \ll C_g$. Si consideri $C_g$ come la capacità totale del punto quantico. In questa parte del problema, la sorgente e il drenaggio sono mantenuti a potenziale zero, e la tensione sull'elettrodo di porta è fissata a $V_g$.
 
-**D.1** Considera uno stato del SET in cui il punto quantistico contiene $n$ elettroni.
-i. Trova il potenziale elettrico $\varphi_n$ sul QD.
-ii. Trova la quantità di energia $\Delta E_n$ necessaria per portare un elettrone aggiuntivo dalla fonte o dal drenaggio sul QD.
-*(1.5pt)*
+**D.1** Si consideri uno stato del SET in cui il punto quantico contiene $n$ elettroni.
+i. Determina il potenziale elettrico $\varphi_n$ sul QD. ii. Determina la quantità di energia $\Delta E_n$ necessaria per portare un elettrone aggiuntivo dalla sorgente o dal drenaggio sul QD. *(1.5pt)*
 
-Se $\Delta E_n < 0$ allora gli elettroni si trascineranno spontaneamente nel punto quantistico fino a raggiungere un tale numero $\mathcal{N} > n$ che $\Delta E_{\mathcal{N}} \geq 0$. Il numero di equilibrio di elettroni $\mathcal{N}$ e la corrispondente energia di aggiunta $\Delta E_{\mathcal{N}}$ possono essere controllati scegliendo la voltazione appropriata $V_g$.
+Se $\Delta E_n < 0$, allora gli elettroni tunnelleranno spontaneamente all'interno del punto quantico finché non sarà raggiunto un numero $\mathcal{N} > n$ tale che $\Delta E_{\mathcal{N}} \geq 0$. Il numero di equilibrio degli elettroni $\mathcal{N}$ e l'energia di aggiunta corrispondente $\Delta E_{\mathcal{N}}$ possono essere controllati scegliendo la tensione appropriata $V_g$.
 
-**D.2** Trova un'espressione per il valore massimo possibile $E_c = \max \Delta E_{\mathcal{N}}(V_g)$ dell'energia di aggiunta di equilibrio che può essere ottenuta regolaendo la tensione di portale del SET. *(0.5pt)*
+**D.2** Trova un'espressione per il valore massimo possibile $E_c = \max \Delta E_{\mathcal{N}}(V_g)$ dell'energia di aggiunta all'equilibrio che si può ottenere regolando la tensione di gate del SET. *(0.5 pt)*
 
-Se $\Delta E_{\mathcal{N}} = 0$, il tunnelamento degli elettroni non richiede energia aggiuntiva e SET è in uno stato di ON altamente conduttivo. Se $\Delta E_{\mathcal{N}} > 0$, la conduttività del SET è ridotta (OFF ad alta resistenza).
+Se $\Delta E_{\mathcal{N}} = 0$, allora il tunnelling degli elettroni non richiede energia aggiuntiva e il SET si trova in uno stato ON ad alta conduttività. Se $\Delta E_{\mathcal{N}} > 0$, allora la conduttanza del SET è ridotta (OFF ad alta resistenza).
 
-Per mantenere un numero di elettroni nel punto quantistico ben definito, occorrono soddisfare determinate condizioni. In primo luogo, se gli elettroni nella fonte o nel drenaggio hanno energie termiche sufficienti a spostarsi spontaneamente sul punto quantistico, il contrasto tra gli stati ON e OFF scomparirà.
+Affinché il numero di elettroni sul punto quantico rimanga ben definito, è necessario che siano soddisfatte alcune condizioni. Innanzitutto, se gli elettroni nella sorgente o nel drenaggio possiedono energie termiche sufficienti per spostarsi spontaneamente sul punto quantico, il contrasto tra gli stati ON e OFF scomparirà.
 
-**D.3** Trova una condizione sulla temperatura degli elettroni in modo che gli elettroni non possano spostarsi sul punto quantistico mediante eccitazione termica. *(0.5pt)*
+**D.3** Trovare una condizione sulla temperatura degli elettroni tale che gli elettroni non possano passare sul punto quantico per eccitazione termica. *(0.5 pt)*
 
-In secondo luogo, il tunnelamento degli elettroni su o fuori il punto limita la durata degli stati energetici. Tale tunnelizzazione può essere modellata utilizzando una resistenza efficace della giunzione del tunnel con il tempo di tunnelamento caratteristico pari al tempo caratteristico per la carica o il scarico del punto quantistico attraverso la giunzione.
+In secondo luogo, il tunneling degli elettroni verso il punto quantico o fuori da esso limita la vita media dei loro stati energetici. Questo tunneling può essere modellato utilizzando una resistenza efficace della giunzione tunnel, con un tempo di tunneling caratteristico pari al tempo caratteristico di carica o scarica del punto quantico attraverso la giunzione.
 
 **D.4**
-i. Calcolare il tempo di tunnelamento di un punto quantistico in termini di capacità $C_t$ e resistenza effettiva $R_t$ della giunzione del tunnel.
-ii. Trova una condizione sulla resistenza effettiva $R_t$ in modo che gli elettroni nel punto quantistico conservino energia sufficientemente ben definita per mantenere gli stati di ON e OFF distinti.
-*(0.8pt)*
+i. Stimare il tempo di tunnelling per un punto quantico in funzione della capacità $C_t$ e della resistenza efficace $R_t$ della giunzione a tunnelling. ii. Trovare una condizione sulla resistenza efficace $R_t$ affinché gli elettroni nel punto quantico mantengano un'energia sufficientemente ben definita, così che gli stati ON e OFF rimangano distinti. *(0.8pt)*
 
-### Parte E: rifletometria RF per leggere lo stato SET (1,0 punti)
+### Parte E: riflettometria RF per leggere lo stato SET (1,0 punti)
 
-Lo stato del SET è sensibile ai potenziali elettrici creati da elementi vicini del circuito quantistico (come i bit quantistici), e distinguere tra stati ON e OFF fornisce un modo per leggere le informazioni prodotte dal computer quantistico. Il SET nello stato ON può essere modellato con una resistenza $R_{\text{ON}} = 100\ \text{k}\Omega$ mentre nello stato OFF possiamo presumere che il SET sia un isolante completo (negliendone qualsiasi connessione capacitativa tra la fonte e il drenaggio tramite il SET). Mentre è possibile determinare lo stato del SET misurando la risposta a un segnale di input attraverso la sorgente, è più veloce farlo utilizzando la riflettometria a RF per misurare sia l'ampiezza che la fase del segnale riflettuto, ovvero. determinato il rifletto $\Gamma$.
+Lo stato del SET è sensibile ai potenziali elettrici generati dagli elementi vicini del circuito quantistico (come i qubit), e la distinzione tra gli stati ON e OFF offre un modo per leggere le informazioni prodotte dal computer quantistico. Il SET nello stato ON può essere modellato come una resistenza $R_{\text{ON}} = 100\ \text{k}\Omega$, mentre nello stato OFF possiamo supporre che il SET sia un isolante perfetto (trascurando qualsiasi collegamento capacitivo tra sorgente e drenaggio tramite il SET). Sebbene sia possibile determinare lo stato del SET misurando la risposta a un segnale di ingresso attraverso la sorgente, è più rapido farlo utilizzando la riflettometria RF per misurare sia l'ampiezza sia la fase del segnale riflesso, cioè determinando il coefficiente di riflessione $\Gamma$.
 
-La variazione della riflettività dovuta al passaggio di un SET tra stati ON e OFF è
+La variazione della riflettanza dovuta al passaggio di un SET dallo stato ON allo stato OFF è
 
 $$
 \Delta\Gamma = |\Gamma_{\text{ON}} - \Gamma_{\text{OFF}}|, \tag{1}
 $$
 
-dove $\Gamma_{\text{ON}}$ e $\Gamma_{\text{OFF}}$ sono le riflessioni in due stati diversi.
+dove $\Gamma_{\text{ON}}$ e $\Gamma_{\text{OFF}}$ sono le riflettanze in due stati diversi.
 
 <!--fig:start-->
 ![[APhO_2019_theory_Q1_p5_f1.png]]
-*Diagramma di circuito di cavo di trasmissione di impedanza $Z_0$ collegato a un SET.*
+*Schema del circuito del cavo di trasmissione avente impedenza $Z_0$, collegato a un SET.*
 <!--fig:end-->
 
-**E.1** Trova il cambiamento di riflettività $\Delta\Gamma$ tra gli stati conduttori e isolanti per un SET tipico collegato a un cavo coassiale con impedenza $50\ \Omega$. *(0.2pt)*
+**E.1** Determinare la variazione di riflettanza $\Delta\Gamma$ tra lo stato conduttivo e quello isolante per un tipico SET collegato a un cavo coassiale con impedenza di $50\ \Omega$. *(0.2pt)*
 
-Per aumentare il cambiamento di riflettività e quindi la sensibilità della rifletometria RF, il circuito viene modificato con l'inclusione di un induttore. Si tiene conto anche della capacità intrinseca derivante dalla geometria del dispositivo $C_0 \approx 0.4\ \text{pF}$. La rifletometria RF è effettuata utilizzando un segnale di frequenza angolare $\omega_{\text{rf}}$.
+Al fine di aumentare la variazione di riflettanza e, di conseguenza, la sensibilità della riflettometria RF, il circuito viene modificato mediante l'inserimento di un induttore. Si tiene conto anche della capacità intrinseca dovuta alla geometria del dispositivo $C_0 \approx 0.4\ \text{pF}$. La riflettometria RF viene eseguita utilizzando un segnale a frequenza angolare $\omega_{\text{rf}}$.
 
 <!--fig:start-->
 ![[APhO_2019_theory_Q1_p5_f2.png]]
 *Circuito SET modificato.*
 <!--fig:end-->
 
-**E.2** Estimare il valore dell'induttanza $L_0$ che può comportare il cambiamento della riflessione nell'ordine di uno. Calcolare numericamente la stima per $L_0$ per $\omega_{\text{rf}}/(2\pi) = 100\ \text{MHz}$ e calcolare la corrispondente $\Delta\Gamma$. *(0.8pt)*
+**E.2** Stimare il valore dell'induttanza $L_0$ che può determinare una variazione della riflessione dell'ordine di uno. Calcolare numericamente la propria stima per $L_0$ relativa a $\omega_{\text{rf}}/(2\pi) = 100\ \text{MHz}$ e calcolare il corrispondente $\Delta\Gamma$. *(0.8pt)*
 
-### Parte F: Senzore di carica con un singolo punto quantistico di piombo (1,5 punti)
+### Parte F: Rilevamento della carica con un punto quantico a un solo terminale (1,5 punti)
 
-Per un'architettura di calcolo quantistico scalabile, il numero di fili che raggiungono ogni singolo bit quantistico deve essere ridotto al minimo. Un'alternativa promettente a un SET per la rilevazione della carica nel calcolo quantistico del silicio è un singolo punto quantistico di piombo (SLQD). In molti modi è simile a un SET, ma non ha la fonte e le condotte di scarico. Il gate è l'unico elettrodo attraverso il quale vengono controllati gli stati di energia elettronica del punto quantistico e anche attraverso il quale viene condotta la rifletometria RF.
+Per un'architettura di calcolo quantistico scalabile, il numero di conduttori che raggiungono ciascun singolo bit quantistico deve essere minimizzato. Un'alternativa promettente all'SET per la rilevazione della carica nel calcolo quantistico al silicio è il punto quantico a singolo terminale (SLQD). Per molti aspetti è simile a un SET, ma non presenta i terminali di sorgente e di drenaggio. Il gate è l'unico elettrodo, tramite il quale vengono controllati gli stati energetici degli elettroni del punto quantico e tramite il quale si effettua anche la riflettometria a radiofrequenza.
 
-Come un SET, un SLQD ha un OFF in cui il SLQD si comporta come isolante totale. In contrasto con un SET, lo stato ON del SLQD è capacitivo, con capacità $C_q$. Per massimizzare la differenza di riflettività $\Delta\Gamma$ del SLQD, viene costruito il seguente circuito. La capacità parassitaria $C_0 \approx 0.4\ \text{pF}$ è fissata dalla geometria del circuito, ma il valore di $L_0$ e la frequenza di funzionamento possono essere modificati per ottimizzare le prestazioni. L'impedenza caratteristica della linea di trasmissione è $Z_0 = 50\ \Omega$.
+Come un SET, un SLQD presenta uno stato OFF in cui l'SLQD si comporta come un isolante totale. A differenza di un SET, lo stato ON dell'SLQD è capacitivo, con una capacità di $C_q$. Al fine di massimizzare la differenza di riflettanza $\Delta\Gamma$ dell'SLQD, si realizza il seguente circuito. La capacità parassita $C_0 \approx 0.4\ \text{pF}$ è fissata dalla geometria del circuito, ma il valore di $L_0$ e la frequenza di funzionamento possono essere modificati per ottimizzare le prestazioni. L'impedenza caratteristica della linea di trasmissione è $Z_0 = 50\ \Omega$.
 
 <!--fig:start-->
 ![[APhO_2019_theory_Q1_p6_f1.png]]
-*Diagramma di circuito del circuito di lettura SLQD collegato alla linea di trasmissione.*
+*Schema del circuito di lettura SLQD collegato alla linea di trasmissione.*
 <!--fig:end-->
 
 **F.1** Suggerire $\omega_{\text{rf}}$ e $Z_C = \sqrt{L_0/C_0}$ che consentano $\Delta\Gamma \sim 1$ per i dati $C_0$ e $C_q$. *(1.0pt)*
 
-I valori ottimali di $L_0$ sono relativamente grandi e non sempre tecnicamente fattibili. Pertanto, possono essere necessari altri tipi di elementi di circuito per migliorare la sensibilità del circuito di lettura della riflettimmetria.
+I valori ottimali di $L_0$ sono relativamente elevati e non sono sempre tecnicamente realizzabili. Pertanto, potrebbero essere necessari altri tipi di elementi di circuito per migliorare la sensibilità del circuito di lettura della riflettometria.
 
-**F.2** Supponiamo che $L_0$ (e quindi $Z_C$) sia fisso. Disegnare un diagramma di circuito che indichi dove inserire un elemento aggiuntivo nel circuito di lettura SLQD e specificare i parametri di questo elemento in modo che $\Delta\Gamma \sim 1$ possa essere ancora ottenuto senza richiedere una grande inductanza. *(0.5pt)*
+**F.2** Si assuma che $L_0$ (e di conseguenza $Z_C$) sia fisso. Disegnare uno schema di circuito che mostri dove collocare un elemento aggiuntivo nel circuito di lettura SLQD e specificare il/i parametro/i di tale elemento in modo che $\Delta\Gamma \sim 1$ possa comunque essere raggiunto senza richiedere un'induttanza elevata. *(0.5 pt)*
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1_A2haqCjQ-hbp6TN03DYXVpCgyoT2ZKA/view)
 
@@ -330,7 +324,7 @@ I valori ottimali di $L_0$ sono relativamente grandi e non sempre tecnicamente f
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="APhO 2019 — Teorica — Quesito 2" data-tags="kg/prova,paese/Asia,comp/APhO,topic/astrophysics,argomento/gravitazione-e-astrofisica,difficolta/5,multidisciplina/multi,object/black-hole,object/electron,object/photon"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="APhO 2019 — Teorica — Quesito 2" data-tags="kg/prova,paese/Asia,comp/APhO,topic/astrophysics,argomento/gravitazione-e-astrofisica,difficolta/5,multidisciplina/multi,object/black-hole,object/electron,object/photon,topic/special-relativity,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -477,50 +471,45 @@ The table below summarises some observations of knots (brighter regions) in jets
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Gettati a raggi X provenienti da nuclei galattivi attivi**
+Getti a raggi X provenienti da nuclei galattici attivi
 
 ### Introduzione
 
-I nuclei galattivi attivi (AGN) sono buchi neri supermasivi che formano i centri delle galassie e emettono grandi quantità di energia nei flussi di radiazioni e particelle. Una caratteristica di molti AGN sono gli usciti di getto, che possono essere osservati attraverso l'emissione radio, e a volte anche in altre parti dello spettro elettromagnetico, compresi i raggi X. Questi getti sono grandi flussi di plasma a velocità relativistiche, su lunghezze di ordine $10^{20}\ \text{m}$, che è di decine di migliaia di anni luce. L'emissione di raggi X dei getti è generalmente dominata dall'emissione di sincrotroni da elettroni relativistici che girano nel campo magnetico del jet.
+I nuclei galattici attivi (AGN) sono buchi neri supermassicci che costituiscono i centri delle galassie ed emettono grandi quantità di energia sotto forma di radiazione e flussi di particelle. Una caratteristica di molti AGN è rappresentata da flussi espulsivi a getto, osservabili tramite l'emissione radio e talvolta anche in altre parti dello spettro elettromagnetico, compresi i raggi X. Questi getti sono grandi flussi di plasma a velocità relativistiche, estesi per lunghezze dell'ordine di $10^{20}\ \text{m}$, pari a decine di migliaia di anni luce. L'emissione a raggi X proveniente dai getti è solitamente dominata dall'emissione di sincrotrone prodotta da elettroni relativistici che spiraleggiano nel campo magnetico del getto.
 
 <!--fig:start-->
 ![[APhO_2019_theory_Q2_p1_f1.png]]
-*Figura 1: immagine a raggi X del getto dal Centaurus A AGN. Le regioni più scure rappresentano regioni di raggi X di maggiore intensità. Le regioni più luminose all'interno del jet più debole sono chiamate nodi. (Snios et al., 2019)*
+*Figura 1: Immagine a raggi X del getto proveniente dall'AGN di Centaurus A. Le regioni più scure corrispondono a zone con raggi X di intensità maggiore. Le regioni più luminose all'interno del getto più debole sono chiamate nodi. (Snios et al., 2019)*
 <!--fig:end-->
 
-### Parte A: modello fluido 1D di un getto
+### Parte A: modello fluidodinamico 1D di un getto
 
-Un modello semplice del flusso di getti presuppone che il flusso sia costante e diretto radialmente lontano dal centro AGN, quindi approssimativamente a una dimensione, e che il plasma nel jet sia in equilibrio di pressione con il suo ambiente. Si presume che ci sia un tasso costante per volume di massa iniettato nel getto da stelle che perdono i loro strati esterni mentre si muovono attraverso il loro ciclo di vita.
+Un modello semplice del flusso dei getti presume che il flusso sia stazionario e diretto radialmente all'esterno a partire dall'AGN centrale, quindi approssimativamente unidimensionale, e che il plasma nel getto sia in equilibrio di pressione con l'ambiente circostante. Si assume che vi sia un tasso costante, per unità di volume, di massa iniettata nel getto a partire dalle stelle che perdono i loro strati esterni nel corso del loro ciclo vitale.
 
-Il getto è descritto in termini di coordinate che rappresentano la distanza dall'AGN, $s$, e il raggio di apertura $r$ del getto conico. Queste distanze sono misurate in parsecs, dove $1\ \text{pc} = 3.086 \times 10^{16}\ \text{m}$. La velocità del flusso di getto è presumibilmente orientata radialmente lontano dal centro AGN e è una funzione di $s$ solo. Il plasma nel getto è composto da elettroni, protoni e alcuni nuclei ionizzati più pesanti. L'energia media trasportata da ciascuna particella nel getto, nel quadro di riferimento del flusso di massa del getto (che chiameremo il jet frame), è $\epsilon_{\text{av}} = \mu_{pp} c^2 + h$, dove il termine $h$ comprende tutte le energie cinetiche termali e le energie potenziali in termini di pressione $P$ e $n$ è la densità numerica del plasma.
+Il getto è descritto in termini della coordinata che rappresenta la distanza dall'AGN, $s$, e del raggio di apertura $r$ del getto conico. Queste distanze sono misurate in parsec, dove $1\ \text{pc} = 3.086 \times 10^{16}\ \text{m}$. Si assume che la velocità del flusso del getto sia diretta radialmente allontanandosi dall'AGN centrale e dipenda solo da $s$. Il plasma nel getto è composto da elettroni, protoni e alcuni nuclei ionizzati più pesanti. L'energia media trasportata da ciascuna particella nel getto, nel sistema di riferimento del flusso bulk del getto (che chiameremo sistema di riferimento del getto), è $\epsilon_{\text{av}} = \mu_{pp} c^2 + h$, dove il termine $h$ comprende tutta l'energia cinetica termica e le energie potenziali in termini della pressione $P$, e $n$ è la densità numerica del plasma.
 
-Mentre le stelle, che il jet passa, si muovono attraverso i loro cicli di vita possono perdere parte della loro atmosfera. Ciò si traduce in un tasso uniforme di iniezione di massa per unità di volume $\alpha$ nel getto, e si presume che le particelle iniettate siano in riposo rispetto all' AGN.
+Man mano che le stelle, accanto alle quali scorre il getto, attraversano i loro cicli vitali, possono perdere parte della propria atmosfera. Ciò determina un tasso uniforme di iniezione di massa per unità di volume $\alpha$ nel getto, e si assume che le particelle iniettate siano a riposo rispetto all'AGN.
 
-Questo modello può essere applicato al jet Centaurus A. Centaurus A è uno dei più vicini AGN, quindi è possibile osservare il suo getto a una risoluzione spaziale relativamente elevata. La potenza totale trasportata dal getto è stimata a $P_j = 1 \times 10^{36}\ \text{J}\cdot\text{s}^{-1}$. Si veda di seguito un diagramma di una semplice descrizione geometrica del jet Centaurus A, comprese le misurazioni di alcuni parametri del jet. $s_1$ è la coordinata della partenza del getto e $s_2$ la coordinata della fine del getto. Nel Centauro A la massa media per particella è $\mu_{pp} = 0.59\,m_p$ e $h = \tfrac{13}{4}\,P/n$. La pressione plasmatica che circonda il getto è $P(s) = 5.7 \times 10^{-12} \left(\dfrac{s}{s_0}\right)^{-1.5}\ \text{Pa}$, dove $s_0 = 1\ \text{kpc}$.
+Questo modello può essere applicato al getto di Centaurus A. Centaurus A è uno degli AGN più vicini, quindi è possibile osservare il suo getto con una risoluzione spaziale relativamente elevata. Si stima che la potenza totale trasportata dal getto sia $P_j = 1 \times 10^{36}\ \text{J}\cdot\text{s}^{-1}$. Di seguito si trova un diagramma di una semplice descrizione geometrica del getto di Centaurus A, comprese le misurazioni di alcuni parametri del getto. $s_1$ è la coordinata dell'inizio del getto, e $s_2$ è la coordinata della fine del getto. In Centaurus A, la massa media per particella è $\mu_{pp} = 0.59\,m_p$ e $h = \tfrac{13}{4}\,P/n$. La pressione nel plasma che circonda il getto è $P(s) = 5.7 \times 10^{-12} \left(\dfrac{s}{s_0}\right)^{-1.5}\ \text{Pa}$, dove $s_0 = 1\ \text{kpc}$.
 
 <!--fig:start-->
 ![[APhO_2019_theory_Q2_p2_f1.png]]
-*Figura 2: Il getto Centaurus A, che mostra la geometria rispetto al nucleo galattico attivo (AGN). Valori etichettati: $s_1 = 252\ \text{pc}$, $r_1 = 30\ \text{pc}$, $v_1 = 0.667c$, $s_2 = 5.94\ \text{kpc}$, $r_2 = 500\ \text{pc}$, $v_2 = 0.52c$.*
+*Figura 2: Il getto di Centaurus A, che mostra la geometria in confronto al nucleo galattico attivo (AGN). Valori etichettati: $s_1 = 252\ \text{pc}$, $r_1 = 30\ \text{pc}$, $v_1 = 0.667c$, $s_2 = 5.94\ \text{kpc}$, $r_2 = 500\ \text{pc}$, $v_2 = 0.52c$.*
 <!--fig:end-->
 
-Il getto è descritto dai seguenti parametri, tutti dipendenti dalla distanza $s$ dall'AGN:
-- il raggio di apertura del getto $r(s)$ nel quadro AGN
-- la superficie trasversale del getto $A(s)$ nel telaio AGN
-- la velocità del getto $v(s)$ nel quadro AGN
-- il fattore gamma lorentz del getto $\gamma(s)$ nel quadro AGN
-- la densità di numero $n(s)$ nel telaio del getto
+Il getto è descritto dai seguenti parametri, tutti i quali dipendono dalla distanza $s$ dall'AGN: - il raggio di apertura del getto $r(s)$ nel sistema di riferimento dell'AGN - l'area della sezione trasversale del getto $A(s)$ nel sistema di riferimento dell'AGN - la velocità del getto $v(s)$ nel sistema di riferimento dell'AGN - il fattore gamma di Lorentz del getto $\gamma(s)$ nel sistema di riferimento dell'AGN - la densità numerica $n(s)$ nel sistema di riferimento del getto
 
-Qualsiasi di questi parametri può essere utilizzato nelle risposte a A14.
+Qualsiasi di questi parametri può essere utilizzato nelle tue risposte alle domande A1–4.
 
-**A.1** Trova la densità di numero delle particelle, $n'(s)$, nel quadro dell'AGN, in termini di densità di numero appropriata, $n(s)$ e altri parametri di getto. La densità del numero corretta è la densità del numero nel telaio che si muove localmente con il flusso di plasma a getto, che chiameremo il telaio a jet. *(0.3pt)*
+**A.1** Determina la densità numerica di particelle, $n'(s)$, nel sistema di riferimento dell'AGN, in funzione della densità numerica propria, $n(s)$, e di altri parametri del getto. La densità numerica propria è la densità numerica nel sistema di riferimento che è localmente a riposo rispetto all'outflow del plasma del getto; tale sistema lo chiameremo sistema di riferimento del getto. *(0.3pt)*
 
-**A.2** Trovare il flusso di particelle, $F_p(s)$, attraverso una sezione trasversale del getto con superficie $A$, a una distanza $s$ dal GNA. *(0.2pt)*
+**A.2** Determinare il flusso di particelle, $F_p(s)$, attraverso una sezione trasversale del getto di area $A$, a una distanza $s$ dall'AGN. *(0.2pt)*
 
-**A.3** Scrivere una relazione di continuità tra il flusso di particelle nel jet e fuori dal jet in termini di parametri di jet a $s_1$ e $s_2$, e $V$, il volume totale del jet Centaurus A e altri parametri richiesti. *(0.5pt)*
+**A.3** Scrivere una relazione di continuità tra il flusso di particelle che entra nel getto e quello che esce dal getto, in termini dei parametri del getto in $s_1$ e $s_2$, e $V$, del volume totale del getto di Centaurus A e di altri parametri richiesti. *(0.5pt)*
 
-**A.4** Scrivere una relazione tra il flusso di energia nel getto e il flusso di energia fuori dal jet in termini di velocità del jet, aree di sezione incrociate e densità di numero appropriato a $s_1$ e $s_2$, volume, $V$ del jet e altri parametri richiesti del jet Centaurus A. *(0.6pt)*
+**A.4** Scrivere una relazione tra il flusso di energia che entra nel getto e il flusso di energia che esce dal getto, in termini delle velocità del getto, delle aree della sezione trasversale e delle densità numeriche proprie in $s_1$ e $s_2$, del volume $V$ del getto e di qualsiasi altro parametro richiesto del getto di Centaurus A. *(0.6pt)*
 
-La potenza trasportata da un getto è definita come la somma del flusso totale di energia cinetica a granellamento e del flusso totale di energia termica, quindi
+La potenza trasportata da un getto è definita come la somma del flusso totale di energia cinetica di massa e del flusso totale di energia termica, quindi
 
 $$
 P_j(s) = F_E(s) - \dot{M} c^2 \tag{1}
@@ -528,85 +517,85 @@ $$
 
 dove $F_E(s)$ è il flusso di energia attraverso la sezione trasversale del getto a $s$, e $\dot{M}$ è il flusso di massa attraverso la sezione trasversale del getto alla stessa distanza $s$ dall'AGN.
 
-**A.5** Usando le risposte alle parti precedenti trovi $\dfrac{dP_j}{ds}$. *(0.6pt)*
+**A.5** Utilizzando le tue risposte alle parti precedenti, determina $\dfrac{dP_j}{ds}$. *(0.6 pt)*
 
-**A.6** Trovare valori numerici per i flussi di massa $\dot{M}_1$, nel getto di Centaurus A a $s_1$, e anche $\dot{M}_2$, fuori dal getto di Centaurus A a $s_2$. *(0.4pt)*
+**A.6** Determina i valori numerici dei flussi di massa $\dot{M}_1$, che entrano nel getto di Centaurus A in $s_1$, e anche $\dot{M}_2$, che escono dal getto di Centaurus A in $s_2$. *(0.4pt)*
 
-**A.7** Trova un'espressione per il flusso di quantità di moto totale, $\Pi$, nel getto Centaurus A. Valutare numericamente anche questa espressione. *(0.5pt)*
+**A.7** Trova un'espressione per il flusso totale di quantità di moto, $\Pi$, che entra nel getto di Centaurus A. Valuta inoltre numericamente questa espressione. *(0.5pt)*
 
-**A.8** Trova un valore numerico per la forza totale dovuta alla pressione esterna, $F_{\text{Pr}}$, sul getto Centaurus A. *(0.5pt)*
+**A.8** Determina un valore numerico per la forza totale dovuta alla pressione esterna, $F_{\text{Pr}}$, sul getto di Centaurus A. *(0.5pt)*
 
-**A.9** Scrivere la relazione attesa tra $\Pi$ e $F_{\text{Pr}}$. Calcolare inoltre la differenza percentuale tra il valore del modello di $\Pi$, che si trova in A7, e il valore atteso. *(0.2pt)*
+**A.9** Scrivi la relazione attesa tra $\Pi$ e $F_{\text{Pr}}$. Calcola inoltre la differenza percentuale tra il valore del modello di $\Pi$, che hai trovato in A7, e il valore atteso. *(0.2pt)*
 
-### Parte B: Gas di elettroni ultra relativistici
+### Parte B: Gas di elettroni ultrarelativistici
 
-Considera un gas di elettroni ultra relativistici ($\gamma \gg 1$), con una distribuzione isotròpica delle velocità (non dipende dalla direzione). La densità di numero appropriata delle particelle con energie tra $\epsilon$ e $\epsilon + d\epsilon$ è data da $f(\epsilon)\,d\epsilon$, dove $\epsilon$ è l'energia per particella. Si consideri anche un muro di superficie $\Delta A$, che è in contatto con il gas.
+Si consideri un gas di elettroni ultrarelativistici ($\gamma \gg 1$), con una distribuzione isotropa delle velocità (che non dipende dalla direzione). La densità numerica propria delle particelle con energie comprese tra $\epsilon$ e $\epsilon + d\epsilon$ è data da $f(\epsilon)\,d\epsilon$, dove $\epsilon$ è l'energia per particella. Si consideri inoltre una parete di area $\Delta A$, che è a contatto con il gas.
 
-**B.1** Scrivere un'espressione integrale per l'energia totale per volume del gas elettronico. *(0.2pt)*
+**B.1** Scrivi un'espressione integrale per l'energia totale per unità di volume del gas di elettroni. *(0.2pt)*
 
-**B.2** Trovare un'espressione per il tasso totale di variazione della quantità di moto $\Delta p_z/\Delta t$ del gas, nella direzione z normale per la parete, a causa di collisioni con la parete. *(0.8pt)*
+**B.2** Trovare un'espressione per il tasso totale di variazione della quantità di moto $\Delta p_z/\Delta t$ del gas, nella direzione z normale al muro, dovuto alle collisioni con il muro. *(0.8 pt)*
 
-**B.3** Derivare un'equazione di stato per un gas elettronica ultra relativista, che relaziona la pressione, il volume e l'energia interna totale. *(0.6pt)*
+**B.3** Deriva un'equazione di stato per un gas di elettroni ultrarelativistici, che metta in relazione pressione, volume ed energia interna totale. *(0.6pt)*
 
-**B.4** Derivare una relazione tra la pressione e il volume di un gas elettronico ultra relativistico che subisce un'espansione adiabatica. *(0.6pt)*
+**B.4** Deriva una relazione tra la pressione e il volume di un gas di elettroni ultrarelativistici sottoposto a un'espansione adiabatica. *(0.6 pt)*
 
-### Parte C: Emissioni di sincrotroni
+### Parte C: Emissione sinchrotronica
 
-Nei getti di AGN, abbiamo popolazioni di elettroni altamente energetici in regioni con forti campi magnetici. Ciò crea le condizioni per l'emissione di flussi elevati di radiazioni sincrotroniche. Gli elettroni sono spesso così altamente energetici, che possono essere descritti come ultra relativistici con $\gamma \gg 1$.
+Nei getti degli AGN, si riscontrano popolazioni di elettroni altamente energetici in regioni caratterizzate da forti campi magnetici. Ciò crea le condizioni per l'emissione di flussi elevati di radiazione di sincrotrone. Gli elettroni sono spesso così altamente energetici da poter essere descritti come ultra-relativistici con $\gamma \gg 1$.
 
-**C.1** Trova un'espressione per $\Omega$, la frequenza angolare di rotazione di un elettrone con fattore lorentz $\gamma$ e che viaggia ad un angolo $\phi$ verso il campo magnetico $B$. *(0.7pt)*
+**C.1** Trova un'espressione per $\Omega$, la frequenza angolare di girazione di un elettrone con fattore di Lorentz $\gamma$ e che si muove formando un angolo $\phi$ rispetto al campo magnetico $B$. *(0.7pt)*
 
-Quando l'elettrone viene accelerato a causa del campo magnetico emette radiazioni elettromagnetiche. In un quadro in cui l'elettrone è momentaneamente a riposo, non esiste una direzione preferita per l'emissione della radiazione. La metà viene emessa in direzione anteriore e la metà in direzione anteriore. Tuttavia, nel quadro dell'osservatore, per un elettrone che si muove a velocità ultra relativistica, con $\gamma \gg 1$, la radiazione è concentrata in un cono anteriore con $\theta \lesssim 1/\gamma$ (così l'angolo totale del cono è $2/\gamma$). Mentre l'elettrone gira intorno al campo magnetico, qualsiasi osservatore vedrà solo impulsi di radiazioni mentre il cono anteriore spazza attraverso la linea di visione.
+Poiché l'elettrone viene accelerato a causa del campo magnetico, emette radiazione elettromagnetica. In un sistema di riferimento in cui l'elettrone è momentaneamente a riposo, non c'è alcuna direzione preferenziale per l'emissione della radiazione. Metà della radiazione viene emessa in avanti e metà all'indietro. Tuttavia, nel sistema di riferimento dell'osservatore, per un elettrone che si muove a una velocità ultrarelativistica, con $\gamma \gg 1$, la radiazione è concentrata in un cono diretto in avanti con $\theta \lesssim 1/\gamma$ (cosicché l'angolo totale del cono è $2/\gamma$). Poiché l'elettrone descrive un moto circolare attorno al campo magnetico, qualsiasi osservatore vedrà soltanto impulsi di radiazione mentre il cono diretto in avanti spazza la linea di vista.
 
 <!--fig:start-->
 ![[APhO_2019_theory_Q2_p4_f1.png]]
-*Figura 3: Il diagramma a sinistra mostra la distribuzione della potenza nella radiazione emessa da un elettrone che accelera verso l'alto nel foglio, nel sistema di riferimento in cui l'elettrone è momentaneamente a riposo. Il diagramma a destra mostra la distribuzione della potenza di radiazione per lo stesso elettrone nel sistema di riferimento dell'osservatore, dove la maggior parte della radiazione viene emessa nel cono anteriore. Nel sistema di riferimento degli osservatori, la direzione dell'accelerazione dell'elettrone è indicata da un vettore etichettato a, e la direzione della sua velocità è indicata da un vettore etichettato v.*
+*Figura 3: Il diagramma a sinistra mostra la distribuzione della potenza nella radiazione emessa da un elettrone che accelera verso l'alto nel foglio, nel sistema di riferimento in cui l'elettrone è momentaneamente a riposo. Il diagramma a destra mostra la distribuzione della potenza nella radiazione per lo stesso elettrone nel sistema di riferimento dell'osservatore, in cui la maggior parte della radiazione viene emessa nel cono anteriore. Nel sistema di riferimento dell'osservatore, la direzione dell'accelerazione dell'elettrone è indicata da un vettore etichettato a, e la direzione della sua velocità è indicata da un vettore etichettato v.*
 <!--fig:end-->
 
-**C.2** Trova la durata di un impulso, $\Delta t$, di radiazione sincrotronico osservato da un elettrone con fattore lorentz $\gamma$, viaggiando ad un angolo $\phi$ verso il campo magnetico. *(0.5pt)*
+**C.2** Determina la durata di un impulso, $\Delta t$, di radiazione di sincrotrone osservata da un elettrone con fattore di Lorentz $\gamma$, che si muove formando un angolo $\phi$ rispetto al campo magnetico. *(0.5pt)*
 
-**C.3** Quindi, stima la frequenza caratteristica, $\nu_{\text{chr}}$, della radiazione sincrotronico. *(0.3pt)*
+**C.3** Pertanto, stimare la frequenza caratteristica, $\nu_{\text{chr}}$, della radiazione di sincrotrone. *(0.3pt)*
 
-La potenza totale emessa dal sincrotron è
+La potenza sincrotronica totale emessa è
 
 $$
 P_s = \frac{1}{6\pi\varepsilon_0} \left( \frac{q^4 B^2 \sin^2\phi}{m^4 c^5} \right) E^2 \tag{2}
 $$
 
-**C.4** Estimare il tempo, $\tau$, per un elettrone di energia $E$ per perdere la sua energia attraverso il raffreddamento a sincrotrone. *(0.2pt)*
+**C.4** Stimare il tempo, $\tau$, necessario a un elettrone di energia $E$ per perdere la propria energia tramite raffreddamento sincrotronico. *(0.2pt)*
 
-### Parte D: Emissioni di sincrotroni da un getto AGN
+### Parte D: Emissione di sincrotrone da un getto di un AGN
 
-La distribuzione delle energie elettroniche in uno scarico da un AGN è tipicamente una legge di potenza, della forma $f(\epsilon) = \kappa\epsilon^{-p}$, dove $f(\epsilon)\,d\epsilon$ è la densità di numero di particelle con energie tra $\epsilon$ e $\epsilon + d\epsilon$. Lo spettro corrispondente di emissioni di sincrotroni dipende dalla distribuzione dell'energia degli elettroni, piuttosto che dallo spettro di un singolo elettrone. Questo spettro è
+La distribuzione delle energie degli elettroni in un getto proveniente da un AGN è tipicamente descritta da una legge di potenza, della forma $f(\epsilon) = \kappa\epsilon^{-p}$, dove $f(\epsilon)\,d\epsilon$ è la densità numerica delle particelle con energie comprese tra $\epsilon$ e $\epsilon + d\epsilon$. Lo spettro corrispondente dell'emissione di sincrotrone dipende dalla distribuzione delle energie degli elettroni, anziché dallo spettro di un singolo elettrone. Questo spettro è
 
 $$
 j(\nu)\,d\nu \propto B^{(1+p)/2}\,\nu^{(1-p)/2}\,d\nu. \tag{3}
 $$
 
-Qui $j(\nu)\,d\nu$ è l'energia per unità di volume emessa come fotoni con frequenze tra $\nu$ e $\nu + d\nu$.
+Qui $j(\nu)\,d\nu$ è l'energia per unità di volume emessa sotto forma di fotoni con frequenze comprese tra $\nu$ e $\nu + d\nu$.
 
-Le osservazioni del jet Centaurus A e di altri jet mostrano una struttura nodosa, con regioni compatte di emissioni più luminose chiamate nodi. Le osservazioni di questi nodi in tempi diversi hanno mostrato sia il movimento che i cambiamenti di luminosità per alcuni nodi. Due possibili meccanismi per la riduzione della luminosità sono l'espansione adiabatica del gas nel nodo e il raffreddamento sincrotronico degli elettroni nel gas nel nodo.
+Le osservazioni del getto di Centaurus A e di altri getti mostrano una struttura nodosa, con regioni compatte di emissione più intensa chiamate nodi. Le osservazioni di questi nodi in momenti diversi hanno evidenziato, per alcuni nodi, sia movimenti sia variazioni di luminosità. Due possibili meccanismi per le riduzioni di luminosità sono l'espansione adiabatica del gas all'interno del nodo e il raffreddamento sincrotronico degli elettroni nel gas all'interno del nodo.
 
-Si presume che il campo magnetico del plasma dei getti sia congelato. Considerando un volume arbitrario di plasma, il flusso magnetico attraverso la superficie che lo limita deve rimanere costante, anche se il volume contenente il plasma cambia forma e dimensione.
+Si presume che il campo magnetico nel plasma dei getti sia congelato. Considerando un volume arbitrario di plasma, il flusso magnetico attraverso la superficie che lo delimita deve rimanere costante, anche quando il volume che contiene il plasma cambia forma e dimensioni.
 
-**D.1** Per un nodo sferico che si espandono uniformemente in tutte le direzioni da un volume di $V_0$ a un volume di $V$, con un campo magnetico iniziale uniforme $B_0$, si trova il campo magnetico $B$ nel nodo espandito. *(0.4pt)*
+**D.1** Per un nodo sferico che si espande uniformemente in tutte le direzioni da un volume di $V_0$ a un volume di $V$, con un campo magnetico iniziale uniforme di $B_0$, determinare il campo magnetico $B$ nel nodo espanso. *(0.4pt)*
 
-**D.2** Trova $f(\epsilon)$, la distribuzione delle energie elettroniche dopo l'espansione adiabatica di un nodo sferico a un volume $V$ sulla distribuzione delle densità di energia elettronica, dato che il nodo di volume $V_0$ ha una distribuzione iniziale di elettroni $f_0(\epsilon) = \kappa_0 \epsilon^{-p}$, dove $f_0(\epsilon)\,d\epsilon$ è la densità numerica di particelle con energie tra $\epsilon$ e $\epsilon + d\epsilon$. *(1.0pt)*
+**D.2** Determinare $f(\epsilon)$, la distribuzione delle energie degli elettroni dopo l'espansione adiabatica di un nodo sferico fino a un volume $V$, a partire dalla distribuzione delle densità di energia degli elettroni, sapendo che il nodo di volume $V_0$ ha una distribuzione iniziale di elettroni $f_0(\epsilon) = \kappa_0 \epsilon^{-p}$, dove $f_0(\epsilon)\,d\epsilon$ è la densità numerica delle particelle con energie comprese tra $\epsilon$ e $\epsilon + d\epsilon$. *(1.0pt)*
 
-**D.3** In che modo il raffreddamento a sincrotrone influenzerà la distribuzione degli elettroni? Dopo un intervallo di tempo in cui gli elettroni sono stati sottoposti a raffreddamento a sincrotrone, la distribuzione delle energie elettroniche in funzione di $\epsilon$ sarà più ripida, più bassa o non cambierà. Giustificare la risposta con le equazioni, considerando due energie elettroniche $\epsilon_1 < \epsilon_2$. *(0.3pt)*
+**D.3** In che modo il raffreddamento sincrotronico influenzerà la distribuzione degli elettroni? Dopo un intervallo di tempo in cui gli elettroni hanno subito il raffreddamento sincrotronico, la distribuzione delle energie degli elettroni in funzione di $\epsilon$ sarà più ripida, meno ripida o rimarrà invariata? Giustifica la tua risposta con equazioni, considerando due energie degli elettroni $\epsilon_1 < \epsilon_2$. *(0.3pt)*
 
-La tabella seguente riassume alcune osservazioni di nodi (regioni più luminose) nei getti di due AGN, Centaurus A (Cen A) e M87.
+La tabella seguente riassume alcune osservazioni dei nodi (regioni più luminose) nei getti provenienti da due AGN, Centaurus A (Cen A) e M87.
 
-# AgN # Tempo tra le osservazioni # Nodo # Cambiamento di luminosità nei raggi X # Cambiamenti spettrali nei raggi X # Cambiamenti di luminosità in altre bande (ad esempio UV, ottica)
+| AGN | Intervallo tra le osservazioni | Nodo | Variazione di luminosità nei raggi X | Variazioni spettrali nei raggi X | Variazioni di luminosità nelle altre bande (es. UV, ottica) |
 |---|---|---|---|---|---|
-♬ CEN A ♬ 15 anni ♬ AX1C ♬ -23% Nessun cambiamento ♬ Nessun dato ♬
- CEN A  15 anni BX2  -15%  Nessun cambiamento  Nessun dato 
-♬ M87 ♬ 5 anni HST-1 ♬ -73% ♬ Nessun dato ♬ Nessun cambiamento ♬
-♬ M87 ♬ 5 anni ♬ Nodo A ♬ -12% ♬ Nessun dato ♬ Nessun cambiamento ♬
+| Cen A | 15 anni | AX1C | −23% | Nessuna variazione | Nessun dato |
+| Cen A | 15 anni | BX2 | −15% | Nessuna variazione | Nessun dato |
+| M87 | 5 anni | HST-1 | −73% | Nessun dato | Nessuna variazione |
+| M87 | 5 anni | Nodo A | −12% | Nessun dato | Nessuna variazione |
 
-*(Dati di Snios et al., 2019a; 2019b.) *
+*(Dati tratti da Snios et al., 2019a; 2019b.)*
 
-**D.4** Nella tabella della scheda delle risposte, identificare la causa più probabile di riduzione della luminosità per ogni nodo e identificare quale parte o parti precedenti supportano la tua conclusione. *(0.6pt)*
+**D.4** Nella tabella presente nel foglio delle risposte, individua la causa più probabile della ridotta luminosità per ciascun nodo e indica quale parte o quali parti precedenti supportano la tua conclusione. *(0,6 pt)*
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/130cgnyx-vU6Dp2isQNhrySyF_jS-O1Kk/view)
 
@@ -617,7 +606,7 @@ La tabella seguente riassume alcune osservazioni di nodi (regioni più luminose)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="APhO 2019 — Teorica — Quesito 3" data-tags="kg/prova,paese/Asia,comp/APhO,topic/rotational-dynamics,argomento/meccanica,difficolta/5,multidisciplina/mono,object/spinning-top,object/sphere"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="APhO 2019 — Teorica — Quesito 3" data-tags="kg/prova,paese/Asia,comp/APhO,topic/rotational-dynamics,argomento/meccanica,difficolta/5,multidisciplina/mono,object/spinning-top,object/sphere,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -720,92 +709,85 @@ Use your understanding of the Tippe top and results found so far, to give an exp
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Tip top**
+**Tippe top**
 
 ### Parte A (10,0 punti)
 
-Una tippe top è un tipo speciale di top che può invertirsi spontaneamente una volta che è stato impostato a girare. Si può modellare un tippe top come una sfera di raggio $R$ che è troncata, con un stem aggiunto. Ha una simmetria di rotazione intorno ad un asse attraverso il tronco, che è all'angolo $\theta$ dalla verticale. Come mostrato alla figura 1 ((a), il suo centro di massa $C$ è compensato dal suo centro geometrico $O$ da $\alpha R$ lungo l'asse di simmetria. La punta superiore fa contatto con la superficie su cui si poggia al punto $A$; supponiamo che questa superficie sia piana e la chiamiamo pavimento. Data una certa restrizione geometrica e se girata abbastanza velocemente all'inizio, la punta superiore tipperà in modo che il tronco punta sempre più verso il basso, fino a quando non inizia a girare nel suo tronco, e alla fine si ferma.
+Un trottola Tippe è un tipo speciale di trottola che può invertirsi spontaneamente una volta messa in rotazione. Si può modellare una trottola Tippe come una sfera di raggio $R$ troncata, a cui è stato aggiunto un stelo. Essa presenta simmetria rotazionale attorno a un asse che passa per lo stelo, il quale forma un angolo $\theta$ con la verticale. Come mostrato nella Figura 1(a), il suo centro di massa $C$ è disallineato dal suo centro geometrico $O$ di una quantità $\alpha R$ lungo il proprio asse di simmetria. La trottola Tippe entra in contatto con la superficie su cui poggia nel punto $A$; si assume che questa superficie sia piana e la si indica come pavimento. Data una certa serie di vincoli geometrici e purché venga fatta roteare abbastanza velocemente all'inizio, la trottola Tippe si inclinerà in modo che lo stelo punti sempre più verso il basso, finché non inizierà a ruotare sullo stelo stesso e alla fine si fermerà.
 
 <!--fig:start-->
 ![[APhO_2019_theory_Q3_p1_f1.png]]
-*Figura 1. Vede il top di Tippe (a) dal lato e (b) dall'alto.*
+*Figura 1. Viste del Tippe top (a) di lato e (b) dall'alto.*
 <!--fig:end-->
 
-Il $xyz$ deve essere il quadro di riferimento rotante definito in modo tale che $\hat{z}$ sia stazionario e verso l'alto, e l'asse di simmetria della parte superiore sia all'interno del piano $xz$. La figura 1 mostra due viste della punta superiore: da un lato e dall'altro. Come mostrato alla figura 1 ((b), l'asse di simmetria della parte superiore è allineato all'asse $x$ quando viene visto dall'alto.
+Sia $xyz$ il sistema di riferimento rotante definito in modo tale che $\hat{z}$ sia fermo e rivolto verso l'alto, e che l'asse di simmetria del trottola sia contenuto nel piano $xz$. Nella Figura 1 sono mostrate due viste della trottola Tippe: di lato e dall'alto. Come mostrato nella Figura 1(b), quando si guarda dall'alto, l'asse di simmetria della trottola è allineato con l'asse $x$.
 
-La figura 2 mostra il movimento della parte superiore in diverse fasi dopo aver iniziato a girare:
-- **A.** fase I: immediatamente dopo la fissazione iniziale di rotazione, con $\theta \sim 0$
-- **B.** fase II: poco dopo, dopo aver inclinato l'angolo $0 < \theta < \tfrac{\pi}{2}$
-- **C.** fase III: quando il tronco tocca per la prima volta il pavimento, con $\theta > \tfrac{\pi}{2}$
-- **D.** fase IV: dopo l'inversione, quando la parte superiore gira sul suo tronco, con $\theta \sim \pi$
-- **E.** fase V: in stato finale, a riposo sul suo tronco $\theta = \pi$.
+La Figura 2 mostra il moto della trottola in diverse fasi dopo che ha iniziato a girare:
+- **A.** fase I: immediatamente dopo che viene avviato inizialmente in rotazione, con $\theta \sim 0$
+- **B.** fase II: poco dopo, essendo inclinato di un angolo di $0 < \theta < \tfrac{\pi}{2}$
+- **C.** fase III: quando il fusto tocca per la prima volta il pavimento, con $\theta > \tfrac{\pi}{2}$
+- **D.** fase IV: dopo l'inversione, quando la parte superiore ruota sul proprio stelo, con $\theta \sim \pi$
+- **E.** fase V: nel suo stato finale, a riposo sul suo stelo $\theta = \pi$.
 
 <!--fig:start-->
 ![[APhO_2019_theory_Q3_p2_f1.png]]
-*Figura 2. Fase I-V del movimento della punta superiore, mostrate nel piano $xz$.*
+*Figura 2. Fasi da I a V del moto del trottolino Tippe, mostrate nel piano $xz$.*
 <!--fig:end-->
 
-Il $XYZ$ è il quadro inerziale, dove la superficie sulla quale si trova la parte superiore è interamente nel piano $XY$. Il telaio $xyz$ è definito come sopra e raggiunto da $XYZ$ attraverso la rotazione intorno all'asse $Z$ da $\phi$. La trasformazione da $XYZ$ a $xyz$ è mostrata nella figura 3(a). In particolare, $\hat{z} = \hat{Z}$.
+Sia $XYZ$ il sistema di riferimento inerziale, in cui la superficie su cui poggia la cima si trova interamente nel piano $XY$. Il sistema di riferimento $xyz$ è definito come sopra ed è raggiunto a partire da $XYZ$ mediante una rotazione attorno all'asse $Z$ di $\phi$. La trasformazione dal sistema di riferimento $XYZ$ al sistema di riferimento $xyz$ è mostrata nella Figura 3(a). In particolare, $\hat{z} = \hat{Z}$.
 
 <!--fig:start-->
 ![[APhO_2019_theory_Q3_p2_f2.png]]
-*Figura 3. Trasformazioni tra quadri di riferimento: a) a $xyz$ da $XYZ$ e b) a 123 da $xyz$.*
+*Figura 3. Trasformazioni tra sistemi di riferimento: (a) da $XYZ$ a $xyz$, e (b) da $xyz$ a 123.*
 <!--fig:end-->
 
-Qualsiasi movimento di rotazione nello spazio tridimensionale può essere descritto con i tre angoli di Euler $(\theta, \phi, \psi)$. Le trasformazioni tra il telaio inerziale $XYZ$, il telaio intermedio $xyz$ e il telaio superiore $123$ possono essere comprese in termini di questi angoli di Euler.
+Qualsiasi moto rotatorio nello spazio tridimensionale può essere descritto dai tre angoli di Eulero $(\theta, \phi, \psi)$. Le trasformazioni tra il sistema di riferimento inerziale $XYZ$, il sistema di riferimento intermedio $xyz$ e il sistema di riferimento del trottolino $123$ possono essere intese in termini di questi angoli di Eulero.
 
-Nella nostra descrizione del movimento della punta, gli angoli $\theta$ e $\phi$ sono rispettivamente gli angoli zenit e azimuthal standard, in coordinate polari sferiche. Nel quadro $XYZ$ sono definiti come segue: $\theta$ è l'angolo dell'asse di simmetria della parte superiore rispetto all'asse verticale $Z$, che rappresenta la distanza dalla verticale del suo tronco, mentre $\phi$ rappresenta la posizione angolare della parte superiore intorno all'asse $Z$, e è definito come l'angolo tra il piano $XZ$ e il piano attraverso i punti $O, A, C$ (cioè: la proiezione verticale dell'asse di simmetria della parte superiore).
+Nella nostra descrizione del moto della trottola tippante, gli angoli $\theta$ e $\phi$ sono rispettivamente l'angolo zenitale e l'angolo azimutale standard, nelle coordinate polari sferiche. Nel sistema di riferimento $XYZ$, essi sono definiti come segue: $\theta$ è l'angolo formato dall'asse di simmetria della trottola rispetto all'asse verticale $Z$, e rappresenta quanto il suo stelo si discosti dalla verticale, mentre $\phi$ rappresenta la posizione angolare della trottola attorno all'asse $Z$, ed è definito come l'angolo tra il piano $XZ$ e il piano passante per i punti $O, A, C$ (ossia la proiezione verticale dell'asse di simmetria della trottola).
 
-Il terzo angolo di Euler $\psi$ descrive la rotazione della parte superiore intorno al suo asse di simmetria, ovvero il suo "spin", che ha una velocità angolare $\dot{\psi}$.
+Il terzo angolo di Eulero $\psi$ descrive la rotazione del trottolino attorno al proprio asse di simmetria, cioè la sua "rotazione di spin", che ha velocità angolare $\dot{\psi}$.
 
-Il telaio di riferimento della parte superiore di rotazione è definito come un nuovo telaio rotante $123$, che si ottiene ruotando $xyz$ da $\theta$ attorno a $\hat{y}$: "inclinando" l'asse $\hat{z}$ verso il basso di $\theta$ per raggiungere l'asse di simmetria della parte superiore $\hat{3}$. La trasformazione dal telaio $xyz$ al telaio $123$ è mostrata alla figura 3(b). In particolare, $\hat{2} = \hat{y}$.
+Il sistema di riferimento del trottolino è definito come un nuovo sistema di riferimento rotante $123$, ottenuto ruotando $xyz$ di $\theta$ attorno a $\hat{y}$: 'inclinando' verso il basso l'asse $\hat{z}$ di $\theta$ per farlo coincidere con l'asse di simmetria $\hat{3}$ del trottolino. La trasformazione dal sistema di riferimento $xyz$ al sistema di riferimento $123$ è mostrata nella Figura 3(b). In particolare, $\hat{2} = \hat{y}$.
 
-> **Nota:** Per un quadro di riferimento $\tilde{K}$ che ruota in quadro inerziale $K$ con velocità angolare $\omega$, le derivate temporali di un vettore $\mathbf{A}$ all'interno di entrambi i quadri $K$ e $\tilde{K}$ sono correlate tramite:
-> $$
-> \left(\frac{\partial \mathbf{A}}{\partial t}\right)_K = \left(\frac{\partial \mathbf{A}}{\partial t}\right)_{\tilde{K}} + \omega \times \mathbf{A} \tag{1}
-> $$
+> **NOTA:** Per un sistema di riferimento $\tilde{K}$ che ruota nel sistema di riferimento inerziale $K$ con velocità angolare $\omega$, le derivate temporali di un vettore $\mathbf{A}$ nei due sistemi di riferimento $K$ e $\tilde{K}$ sono collegate mediante: > $$ > \left(\frac{\partial \mathbf{A}}{\partial t}\right)_K = \left(\frac{\partial \mathbf{A}}{\partial t}\right)_{\tilde{K}} + \omega \times \mathbf{A} \tag{1} > $$
 
-Il movimento che un top di Tippe subisce è complesso, coinvolgendo l'evoluzione temporale dei tre angoli di Euler, nonché le velocità di traslazione (o posizioni) e il movimento dell'asse di simmetria della cima. Tutti questi parametri sono accoppiati. Per risolvere il movimento di una tippe top, si utilizzerebbe strumenti standard tra cui le leggi di Newton per preparare il sistema di equazioni, quindi programmare un computer per risolverli numericamente tramite simulazione.
+Il moto che subisce un trottola Tippe è complesso: comporta l'evoluzione nel tempo dei tre angoli di Eulero, nonché le velocità traslazionali (o le posizioni) e il moto dell'asse di simmetria della trottola. Tutti questi parametri sono accoppiati. Per determinare il moto di una trottola Tippe, si utilizzerebbero strumenti standard, tra cui le leggi di Newton, per preparare il sistema di equazioni; poi si programmerebbe un computer per risolverle numericamente mediante simulazione.
 
-In questa domanda, si eseguirà la prima parte di questo processo, indagando la fisica della tippe top per impostare il sistema di equazioni.
+In questa domanda, eseguirai la prima parte di questo processo, indagando la fisica del trottolino Tippe per impostare il sistema di equazioni.
 
-L'attrito tra la punta di punta e la superficie su cui si muove guida il movimento della punta di punta. Supponiamo che la parte superiore rimanga in contatto con il pavimento al punto $A$, fino a quando il tronco non entra in contatto con il pavimento. Si muove al punto $A$ con velocità $\mathbf{v}_A$ rispetto al pavimento. Il coefficiente di attrito $\mu_k$ tra la parte superiore e il pavimento è cinetico, con $|\mathbf{F}_f| = \mu_k N$, dove $\mathbf{F}_f = F_{f,x}\hat{x} + F_{f,y}\hat{y}$ è la forza di attrito e $N$ è la magnitudine della forza normale. Supponiamo che la parte superiore sia inizialmente impostata solo a rotazione, cioè Non c'è nessun impulso traslazionale dato alla cima.
+L'attrito tra il pirottone Tippe e la superficie su cui si muove determina il moto del pirottone Tippe. Si assuma che il pirottone rimanga a contatto con il pavimento nel punto $A$ finché lo stelo non entra in contatto con il pavimento. Nel punto $A$ è in moto con velocità $\mathbf{v}_A$ rispetto al pavimento. Il coefficiente di attrito $\mu_k$ tra il pirottone e il pavimento è cinetico, con $|\mathbf{F}_f| = \mu_k N$, dove $\mathbf{F}_f = F_{f,x}\hat{x} + F_{f,y}\hat{y}$ è la forza di attrito e $N$ è il modulo della forza normale. Si assuma che inizialmente il pirottone venga messo in rotazione soltanto, cioè che non gli venga impresso alcun impulso traslatorio.
 
-La massa della punta superiore deve essere $m$. I suoi momenti di inerzia sono: $I_3$ circa l'asse di simmetria, e $I_1 = I_2$ circa gli assi principali reciprocamente perpendicolari. Il $\mathbf{s}$ deve essere il vettore di posizione del centro di massa e $\mathbf{a} = \overrightarrow{CA}$ deve essere il vettore dal centro di massa al punto di contatto.
+Sia $m$ la massa del trottolino Tippe. I suoi momenti d'inerzia sono: $I_3$ rispetto all'asse di simmetria, e $I_1 = I_2$ rispetto agli assi principali mutuamente perpendicolari. Sia $\mathbf{s}$ il vettore posizione del centro di massa, e sia $\mathbf{a} = \overrightarrow{CA}$ il vettore che va dal centro di massa al punto di contatto.
 
-Salvo indicazione contraria, fornire le risposte nel quadro di riferimento $xyz$ per i marchi completi. Tutti i coppi e il momento angolare sono considerati circa il centro di massa $C$, salvo diversa specifica. Le risposte possono essere fornite in termini di $N$. Con l'eccezione della parte A.8, occorre considerare solo la parte superiore dove $\theta < \tfrac{\pi}{2}$ e il tronco non è in contatto con il pavimento.
+Salvo diversa indicazione, fornisci le risposte nel sistema di riferimento $xyz$ per ottenere il punteggio pieno. Tutti i momenti torcenti e la quantità di moto angolare sono considerati rispetto al centro di massa $C$, salvo diversa indicazione. Puoi esprimere le risposte in termini di $N$. Fatta eccezione per la parte A.8, devi considerare solo il cappello quando $\theta < \tfrac{\pi}{2}$, e il fusto non è a contatto con il pavimento.
 
-**A.1** Trova la forza esterna totale $\mathbf{F}_{\text{ext}}$ sulla parte superiore del Tippe. Disegnare un diagramma di corpo libero della parte superiore, proiettato su ciascuno dei piani $xz$- e $xy$. Indicare la direzione di $\mathbf{v}_A$ nello spazio fornito, sul diagramma nel piano $xy$. *(1pt)*
+**A.1** Determina la forza esterna totale $\mathbf{F}_{\text{ext}}$ che agisce sul trottola Tippe. Disegna il diagramma del corpo libero della trottola, proiettato su ciascuno dei piani $xz$ e $xy$. Indica la direzione di $\mathbf{v}_A$ nello spazio previsto, sul tuo diagramma nel piano $xy$. *(1 pt)*
 
-**A.2** Trova la coppia esterna totale $\tau_{\text{ext}}$ sulla punta superiore circa il centro di massa. *(0.8pt)*
+**A.2** Determina il momento torcente esterno totale $\tau_{\text{ext}}$ sul trottola Tippe rispetto al centro di massa. *(0.8 pt)*
 
-**A.3** Data la condizione di contatto, cioè $(\mathbf{s} + \mathbf{a}) \cdot \hat{z} = 0$, mostrano che la velocità a $A$ non ha componente nella direzione $z$, cioè Possiamo scrivere $\mathbf{v}_A = v_x\hat{x} + v_y\hat{y}$. *(0.4pt)*
+**A.3** Data la condizione di contatto, cioè $(\mathbf{s} + \mathbf{a}) \cdot \hat{z} = 0$, dimostrare che la velocità in $A$ non ha componente nella direzione $z$, cioè possiamo scrivere $\mathbf{v}_A = v_x\hat{x} + v_y\hat{y}$. *(0.4pt)*
 
-**A.4** Trova la velocità angolare totale $\omega$ della parte superiore rotante intorno al suo centro di massa $C$ in termini di derivati temporali degli angoli di Euler:
-$$\dot{\theta} = \frac{d\theta}{dt}, \quad \dot{\phi} = \frac{d\phi}{dt}, \quad \text{and} \quad \dot{\psi} = \frac{d\psi}{dt}.$$
-Se è utile, utilizzare la figura 3. Rispondi nel quadro $xyz$ e nel quadro $123$. *(0.8pt)*
+**A.4** Determinare la velocità angolare totale $\omega$ del trottolone rotante attorno al suo centro di massa $C$ in termini delle derivate temporali degli angoli di Eulero:
+$$\dot{\theta} = \frac{d\theta}{dt}, \quad \dot{\phi} = \frac{d\phi}{dt}, \quad \text{and} \quad \dot{\psi} = \frac{d\psi}{dt}.$$ Utilizza la Figura 3 se è utile. Fornisci la tua risposta nel telaio $xyz$ e nel telaio $123$. *(0.8 pt)*
 
-**A.5** Trova l'energia totale di una tippe top in rotazione, in termini di derivati temporali degli angoli di Euler, $v_x$ e $v_y$. Per i segni parziali, la risposta può essere indicata in $\dot{\mathbf{s}} = \dfrac{d\mathbf{s}}{dt}$. *(1pt)*
+**A.5** Determina l'energia totale di un trottola Tippe in rotazione, in termini di derivate temporali degli angoli di Eulero, $v_x$ e $v_y$. Per ottenere punteggio parziale, puoi lasciare la risposta in termini di $\dot{\mathbf{s}} = \dfrac{d\mathbf{s}}{dt}$. *(1pt)*
 
-**A.6** Trova il tasso di variazione del momento angolare intorno all'asse $z$. *(0.4pt)*
+**A.6** Determina la velocità di variazione del momento angolare rispetto all'asse $z$. *(0.4pt)*
 
-Quale forza opera contro la gravità? Trova un'espressione per il tasso di cambiamento istantaneo dell'energia della parte superiore  puoi lasciare la tua risposta in termini di $\mathbf{v}_A$. Identificare e identificare i componenti della forza e della coppia che causano il cambiamento delle energie in termini di energia in A.5. *(1.4pt)*
+**A.7** Quale/i forza/e compie/compiono lavoro contro la gravità? Trova un'espressione per la velocità di variazione istantanea dell'energia del trottola: puoi lasciare la risposta in termini di $\mathbf{v}_A$. Identifica e identifica le componenti della forza e della coppia che causano/no le variazioni in termini di energia in A.5. *(1.4pt)*
 
-**A.8** Sfogliare qualitativamente i seguenti termini energetici nella scheda di risposta in funzione del tempo, sul movimento della parte superiore attraverso le cinque fasi I-V mostrate alla figura 2: l'energia totale $E_T$, l'energia potenziale gravitazionale $U_G$, l'energia cinetica traslazionale $K_T$ e l'energia cinetica rotazionale $K_R$. Gli assi energetici dei tuoi disegni non sono necessari per essere a scala. *(2pt)*
+**A.8** Abbozza qualitativamente, sul foglio delle risposte, i seguenti termini energetici in funzione del tempo, durante il moto del cappello attraverso le cinque fasi da I a V mostrate nella Figura 2: l'energia totale $E_T$, l'energia potenziale gravitazionale $U_G$, l'energia cinetica traslazionale $K_T$ e l'energia cinetica rotazionale $K_R$. Non è richiesto che gli assi energetici dei tuoi abbozzi siano in scala. *(2pt)*
 
-**A.9** Mostra che le componenti del momento angolare $\mathbf{L}$ e della velocità angolare $\omega$ perpendicolari alla direzione $\hat{3}$ sono proporzionali, cioè
-$$
-\mathbf{L} \times \hat{3} = k(\omega \times \hat{3}), \tag{2}
-$$
-e trovare la costante di proporzionalità $k$. *(0.5pt)*
+**A.9** Dimostrare che le componenti della quantità di moto angolare $\mathbf{L}$ e della velocità angolare $\omega$ perpendicolari alla direzione $\hat{3}$ sono proporzionali, cioè
+$$ \mathbf{L} \times \hat{3} = k(\omega \times \hat{3}), \tag{2} $$ e determina la costante di proporzionalità $k$. *(0.5pt)*
 
-Combinando le risposte a A.1 e A.2 con i risultati successivi si ottiene la magnitudine $N$ della forza normale, nonché un sistema di equazioni, che si riferiscono agli angoli di Euler, alle componenti $v_x$ e $v_y$ della velocità a $A$, al vettore unitario per l'asse di simmetria $\hat{3}$ e alle loro derivate temporali. Questo sistema non è integrabile, ma potrebbe essere risolto numericamente.
+Combinando le tue risposte ad A.1 e A.2 con i risultati successivi, otterrai la grandezza $N$ della forza normale, nonché un sistema di equazioni che mette in relazione gli angoli di Eulero, le componenti $v_x$ e $v_y$ della velocità in $A$, il vettore unitario per l'asse di simmetria $\hat{3}$ e le loro derivate temporali. Questo sistema non è integrabile, ma potrebbe invece essere risolto numericamente.
 
-Gli integrali di movimento sono quantitativi che rimangono costanti e possono ridurre la dimensionalità del sistema (cioè numero di equazioni simultanee da risolvere, sia analiticamente che numericamente). Tipicamente, quantità come energia, impulso e impulso angolare sono conservate in sistemi chiusi e semplificano significativamente il problema.
+Gli integrali del moto sono grandezze che rimangono costanti e possono ridurre la dimensionalità del sistema (ossia il numero di equazioni simultanee da risolvere, sia in modo analitico sia numerico). Tipicamente, grandezze come l'energia, la quantità di moto e il momento angolare sono conservate nei sistemi chiusi e semplificano notevolmente il problema.
 
-Come si è visto, né l'energia né il momento angolare sono conservati per un tippe top, a causa di una forza di dissipazione e di una coppia esterna. Tuttavia, esiste una quantità correlata nota come integrale di Jellett $\lambda$, che rappresenta una componente del momento angolare che viene conservato, ovvero un qualche vettore $\mathbf{v}$ tale che $\lambda = \mathbf{L} \cdot \mathbf{v}$ sia costante nel tempo.
+**A.10** Come si è visto, né l'energia né il momento angolare sono conservati per un trottola Tippe, a causa di una forza dissipativa e di una coppia esterna. Tuttavia, esiste una grandezza correlata nota come integrale di Jellett $\lambda$, che rappresenta una componente del momento angolare conservata, cioè un certo vettore $\mathbf{v}$ tale che $\lambda = \mathbf{L} \cdot \mathbf{v}$ è costante nel tempo.
 
-Utilizzare la vostra comprensione della tip top e dei risultati trovati finora, per dare un'espressione per tale vettore $\mathbf{v}$. Indicare che la derivata temporale di $\lambda$ è zero. *(1.7pt)*
+Utilizzando la tua comprensione del trottola tippente e i risultati ottenuti finora, fornisci un'espressione per un tale vettore $\mathbf{v}$. Dimostra che la derivata temporale di $\lambda$ è nulla. *(1.7pt)*
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1sU7aPmVeVI9xsx59jQ2KpythYDiPAhaa/view)
 

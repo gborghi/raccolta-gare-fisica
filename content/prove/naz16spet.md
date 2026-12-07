@@ -171,7 +171,7 @@ Per rispondere a questa domanda può essere di aiuto
 **Topic:** [[Rigid Body Statics]], [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Inclined Plane (object)|Inclined Plane]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1Hb7n8uhsaT30SuU2iObd-9WSNs24GLtJ/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1qpJKXqBWmB7KxoVRDPCIT74ATiViHY2o/view)
 
@@ -180,155 +180,111 @@ Per rispondere a questa domanda può essere di aiuto
 
 INSTRUCTIONS:
 
-1. As soon as you are given the go-ahead, write clearly your NAME and SURNAME on the card you received together with the sheets and the envelopes, large and small; then insert the card into the small envelope and close it. Immediately put the closed envelope into the large one, which you will use at the end to hand in all the sheets. Afterwards, you must NOT write your name on any sheet or on the envelopes, but only your Student Code!
+1. As soon as you are given the go-ahead, write your FIRST AND LAST NAME clearly on the card you received along with the sheets and the small and large envelopes; then put the card into the small envelope and close it. Immediately place the closed envelope inside the large one, which you will use at the end to submit all the sheets. Subsequently, you must NOT write your name on any sheet or on the envelopes—only your Student Code!
 2. Read the text of the test carefully.
-3. On each page write clearly at the top right:
-   - your Student Code
-   - the page number
-   - the total number of pages used.
-   For example: page 3 of 7
+3. On each face, clearly write in the top right corner:
+- your Student Code
+- the page number
+- the total number of pages used.
+For example: p. 3 of 7
 
-National Competition — Experimental Test — Thursday 14 April 2016 — Liceo Statale "Medi", Senigallia (AN) — Time: 4 hours
+National Competition — Experimental Test — Thursday, 14 April 2016 — "Medi" State High School, Senigallia (AN) — Time: 4 hours
 
 General instructions
 
-We advise you to read carefully all the following text before starting to work with the materials.
-You are not asked for a laboratory report, but only for a series of answers.
-Each answer must have its own concise and clear justification, even if it is not explicitly requested in the question.
-If, in order to improve a measurement, you adopt significant precautions, record them on the corresponding answer sheet.
-At the end of the test, insert the answer sheets and the draft into the appropriate envelope to be handed in.
+We recommend that you read the entire following text carefully before you begin working with the materials. You are not required to submit a lab report; only a series of answers is required. Each answer must have its own concise and clear justification, even if this is not explicitly requested in the question. If, in order to improve a measurement, you adopt significant measures, record them on the corresponding answer sheet. At the end of the test, place the answer sheets and the draft in the appropriate envelope to be handed in.
 
-CAN IN EQUILIBRIUM — 200 points
+CAN IN EQUILIBRIUM — 200 Points
 
 Preamble
 
-In this test you are asked to study the equilibrium of a can in different situations.
-Write your answers on the designated sheets, reporting the measurements with their respective uncertainties, unless the text explicitly says not to evaluate the latter.
-Note the number marked with a marker on the can.
-You will be dealing with containers holding water, which you must obviously not spill. Occupy a table exclusively with the hardware materials listed below. Set up the sheets of paper, the calculator, and the writing materials on the other table. Keep the two tables separate to prevent water, inadvertently spilled, from passing from one table to the other.
+In this test, you are asked to study the equilibrium of a can in various situations. Write your answers on the designated sheets, giving the measurements along with their respective uncertainties, unless the text explicitly states not to assess these uncertainties. Note the number marked with a marker on the can. You will be dealing with containers holding water—which, of course, must not be spilled. Occupy a table using only the hardware materials listed below. Place the sheets of paper, the calculator, and the writing supplies on the other table. Keep the two tables separate to prevent water that is accidentally spilled from passing from one table to the other.
 
-Materials
-- Steel can with walls of thickness $s = (0{.}20\pm0{.}05)\ \text{mm}$
-- For the balance:
-  - Wooden strip
-  - Millimeter paper tape
-  - Saw blade
-  - 2 clothespins
-  - 4 steel nuts with the indication of their respective mass
-  - Transparent adhesive tape
-- For the inclined plane
-  - Wooden board
-  - 1 1 kg box of salt to support the board
-  - 1 angle bracket to block the board
-  - 1 clamp to fix the angle bracket to the table
-  - Sandpaper. Be careful not to wet it!
-  - Paper adhesive tape
-  - 5 rubber bands
-- Syringe
-- Millimeter square
-- Bucket with water
-- Blotting paper
-- Drawing pin
-- About 50 cm of sewing thread
-- Metal die
-- Vernier caliper. The index of the instrument is the zero of the scale engraved on the cursor
-- Graph paper
-- Scissors
+Materials - Steel can with walls of thickness $s = (0{.}20\pm0{.}05)\ \text{mm}$ - For the balance: - Wooden strip - Millimetre paper tape - Saw blade for a hacksaw - 2 clothespins - 4 steel nuts with their respective mass indicated - Transparent adhesive tape - For the inclined plane - Small wooden board - 1 1-kg box of salt to support the board - 1 angle bracket to secure the board - 1 clamp to fasten the angle bracket to the table - Sandpaper. Be careful not to wet it! - Paper adhesive tape - 5 rubber bands - Syringe - Millimetre set square - Small bucket of water - Absorbent paper - Drawing pin - About 50 cm of sewing thread - Small metal block - Twentyths vernier caliper. The instrument's index is the zero of the scale engraved on the slider - Millimetre paper - Scissors
 
 ———————————
 
-1 – Mass and dimensions of the can (40 points)
+1 – Mass and dimensions of the can (points 40)
 
-Figure 1 – Balance
+Figure 1 – Scale
 
-See figure 1. Fix a section of the millimeter paper tape to the strip with adhesive tape, so that the zero coincides with one of the two ends. The tape provides a system of abscissas along the strip, which will constitute the beam of the balance. Rest the strip on the saw blade kept straight with two clothespins.
-To carry out the mass measurements you have metal nuts available.
-On each of the nuts the value of its respective mass is reported, with an uncertainty equal to $\pm 0{.}1\ \text{g}$ .
+See Figure 1. Attach a section of the paper millimetre tape to the strip with adhesive tape so that the zero mark coincides with one of the two ends. The tape provides an abscissa system along the strip, which will constitute the beam of the balance. Place the strip on the hacksaw blade, which is kept straight with two clothespins. To take mass measurements, you have metal nuts available. Each nut bears the value of its corresponding mass, with an uncertainty equal to $\pm 0{.}1\ \text{g}$.
 
-1.a – Is the equilibrium of the strip resting on the blade alone stable, unstable, or neutral? Determine the mass of the can. Explain the procedure followed, clearly indicating the sequence of operations.
+1.a – Is the equilibrium of the strip supported on the blade alone stable, unstable, or indifferent? Determine the mass of the can. Describe the procedure followed, clearly indicating the sequence of operations.
 
-1.b – Use the caliper to measure the dimensions of the can that you deem necessary to know each time. Transcribe the measurements, even if obtained later, in the designated space on the answer sheet. Clearly indicate which quantities they refer to.
+1.b – Use calipers to measure the dimensions of the can that you deem necessary to know from time to time. Enter the measurements, even if obtained later, in the designated space on the answer sheet. Clearly indicate which quantities they refer to.
 
-2 – Center of mass of the empty can (40 points)
+2 – Center of mass of the empty can (points 40)
 
-To locate the center of mass (CM) of the can, a set of three orthogonal Cartesian axes fixed to the can itself is chosen. The origin is at the center of the base circle of the can, which is a few millimeters below its flat bottom. The $x$ axis and the $y$ axis lie in the plane of the base circle, the $z$ axis coincides with the longitudinal axis of symmetry of the can (see figure 2).
-Cut a rectangle of sandpaper about fifteen centimeters long and as wide as the wooden board or slightly less; fix it with paper adhesive tape and rubber bands to the board that will serve as an inclined plane, so that it adheres perfectly.
-Rest the board on the salt box, and push the lower end against the angle bracket fixed to the bench with the table clamp (see figure 3), so that it does not move during the measurements.
+To locate the center of mass (CM) of the can, a set of three mutually perpendicular Cartesian axes fixed to the can itself is chosen. The origin is at the center of the can's base circle, which lies a few millimetres below its flat bottom. Axes $x$ and $y$ lie in the plane of the base circle, and axis $z$ coincides with the can's longitudinal symmetry axis (see Figure 2). Cut out a rectangular piece of sandpaper about fifteen centimetres long and as wide as the wooden board or slightly less; secure it to the board that will serve as an inclined plane using paper tape and elastic bands so that it adheres perfectly to the board. Place the board on the salt box and press its lower end against the angle bracket fixed to the bench with the bench vise (see Figure 3), so that the board does not move during the measurements.
 
 Figure 2 – Reference system
 
-Make a plumb line by tying the sewing thread to the steel nut, and fasten it to the board with a drawing pin.
-If, when you tilt the board, you see that the bottom of the can lifts slightly with respect to the sandpaper on the upstream side, you must estimate how much it lifts and take it into account when you determine the actual inclination of the can with respect to the horizontal plane.
+Make a plumb line by knotting the sewing thread to the steel weight, and fasten it to the small board with a drawing pin. If, when you tilt the board, you see that the bottom of the tin rises slightly relative to the sandpaper on the upstream side, you must estimate how much it rises and take that into account when determining the tin's actual inclination relative to the horizontal plane.
 
 Figure 3 – Inclined plane
 
-2.a – Determine the coordinates $x = X_0$ and $z = Z_0$ of the center of mass of the empty can by studying its equilibrium on the inclined plane. Explain the procedure followed, clearly indicating the sequence of operations. The coordinates must be referred to the system of axes defined previously, with the $x$ axis oriented as in figure 4.
+2.a – Determine the coordinates $x = X_0$ and $z = Z_0$ of the centre of mass of the empty can by examining its equilibrium on the inclined plane. Illustrate the procedure followed, clearly indicating the sequence of operations. The coordinates must be referred to the coordinate system defined earlier, with the $x$ axis oriented as in Figure 4.
 
-2.b – Consider the possibility of putting water into the can, kept resting on a horizontal plane. Describe only qualitatively whether, and how, you think the coordinates of the center of mass of the can+water system should change as the amount of water in the can increases until it is completely full.
+2.b – Consider the possibility of putting water into the can, with the can resting on a horizontal surface. Describe only qualitatively whether, and how, you think the coordinates of the center of mass of the can-plus-water system should change as the amount of water in the can increases up to full filling.
 
-3 – Can with water in equilibrium on an inclined plane (points 80)
+3 – Can with water in equilibrium on an inclined plane (80 points)
 
-If the can with water is placed on an inclined plane, the position of the center of mass of the can + water system, and consequently its equilibrium, will depend not only on the amount of water but also on the inclination of the can itself.
-When the base of the can is inclined by an angle $\theta$, the geometric shape assumed by the mass of water deviates from that of a right cylinder.
-The new shape, schematized in figure 4, can be thought of as given by the combination of the right cylinder (of height $z_0$) with two particular solids called cylindrical wedges: one (A) added in the downstream part and the other (M) missing in the upstream part, which in the figure appear in cross-section as triangles opposite at the vertex.
-The two wedges have the same volume.
-In order for the water to assume the described shape, for a given inclination of the plane, it is necessary to pour in a sufficient quantity to completely cover the bottom.
+If the can containing water is placed on an inclined plane, the position of the center of mass of the can-plus-water system—and consequently its equilibrium—will depend not only on the amount of water but also on the inclination of the can itself. When the base of the can is inclined by an angle $\theta$, the geometric shape assumed by the mass of water deviates from that of a right cylinder. The new shape, schematically illustrated in Figure 4, can be thought of as resulting from combining the right cylinder (of height $z_0$) with two particular solids called cylindrical "nails": one (A) added on the downstream side and the other (M) missing on the upstream side; in the figure, these appear in cross-section as triangles with opposite vertices. The two nails have the same volume. For the water to assume the described shape at a given inclination of the plane, an amount sufficient to completely cover the bottom must be poured in.
 
 Figure 4
 
-Useful formulas:
-Volume of the cylindrical wedge
+Useful formulas: Volume of a cylindrical nail
 
 $$V_u = \frac{2}{3}R^3 \tan\theta .$$
 
-Modulus of the $X_u$ coordinate of the center of mass of the cylindrical wedge
+Magnitude of the $X_u$ coordinate of the center of mass of the cylindrical nail
 
 $$|X_u| = \frac{3}{16}\pi R$$
 
 Figure 4 — $z_0$ is the height of the right cylinder, which is the shape assumed by the water for $\theta = 0$. $R$ is the radius of the circular cross-section of the cylinder.
 
-Place the can on the inclined plane, vary the amount of water inside it by measuring it with the syringe. For each amount of water, carefully increase the inclination of the supporting plane until the can+water system is at the limit between equilibrium and tipping over.
-Be very careful when you look for this critical inclination. Use one hand to move the box of salt and thus vary the inclination of the supporting plane, put the other hand a few millimeters from the can, ready to grab it when it starts to tip over.
-Check whether in the critical position of near tipping over the bottom of the can is covered with water.
-After setting the board at the correct inclination, remove the can from the inclined plane and leave it resting on the table to avoid spilling the water inadvertently while you carry out the measurements.
+Place the can on the inclined plane and vary the amount of water inside it by measuring it with the syringe. For each amount of water, carefully increase the inclination of the support plane until the can-plus-water system is at the threshold between equilibrium and tipping over. Be very careful when you are looking for this critical inclination. Use one hand to move the salt box and thereby vary the inclination of the support plane; place the other hand a few millimetres from the can, ready to grab it when the can starts to tip over. Check whether, in the critical position of near-tipping, the bottom of the can is covered with water. After setting the board at the correct inclination, remove the can from the inclined plane and leave it resting on the table to avoid accidentally spilling the water while you take measurements.
 
-3.a – For each mass $m$ of water in the can, determine the corresponding critical inclination $\theta_\text{max}$ at the limit between equilibrium and tipping over. Report the measurements in a table.
+3.a – For each mass $m$ of water in the can, determine the corresponding critical inclination $\theta_\text{max}$ at the boundary between equilibrium and tipping. Record the measurements in a table.
 
 3.b – Describe how $\theta_\text{max}$ varies as the mass $m$ of water in the can varies.
 
-3.c – From the measurements carried out, derive the coordinates $X$ and $Z$ of the center of mass of the can + water system corresponding to the maximum inclinations $\theta_\text{max}$ determined in point 3a. Explain the reasoning to derive the values of the coordinates $X$ and $Z$. Their uncertainties are not required.
+3.c – From the measurements taken, obtain the coordinates $X$ and $Z$ of the centre of mass of the can + water system at the maximum inclinations $\theta_\text{max}$ determined in point 3a. Explain the reasoning used to obtain the values of the coordinates $X$ and $Z$. Their uncertainties are not required.
 
-3.d – Graphically represent on the $XZ$ plane the positions of the center of mass, reporting their coordinates on a 10:1 scale.
+3.d – Graphically represent the positions of the centre of mass in the $XZ$ plane, indicating their coordinates at a scale of 10:1.
 
-4 – Floating of the can with water (40 points)
+4 – Floating of the Can with Water (Points 40)
 
-Pour water into the can in an amount such that it floats in the water in the bucket with its axis of symmetry vertical in stable equilibrium. Using the syringe, gradually remove water from the can until reaching the condition in which the system assumes an equilibrium that you can judge as "neutral": the can can be in equilibrium both with its axis vertical and with its axis oblique at any inclination, naturally without taking in water inside.
+Pour water into the can in such an amount that the can floats in the water in the bucket with its symmetry axis vertical and in stable equilibrium. Using the syringe, gradually remove water from the can until the system reaches a state in which it attains an equilibrium that you can judge to be "indifferent": the can can be in equilibrium both with its axis vertical and with its axis oblique at any angle, naturally without taking in any water internally.
 
-4.a – What is the mass of water for which this situation of "neutral" equilibrium occurs? How did you measure it?
+4.a – What is the mass of water for which this "indifferent" equilibrium situation occurs? How did you measure it?
 
-4.b – How do you explain the fact that precisely with this amount of water the can is in equilibrium both with its axis vertical and inclined?
-To answer this question it may be helpful to
-– consider that the can is immersed in the same liquid that it contains inside,
-– neglect the thickness of the wall and the bottom of the can compared to the other dimensions.
+4.b – How would you explain the fact that, with exactly this amount of water, the can is in equilibrium both when the axis is vertical and when it is inclined? To answer this question, it may help to consider that the can is immersed in the same liquid that is inside it, and to neglect the thickness of the can's walls and base relative to its other dimensions.
 
 <!--fig:start-->
-**p.3** — Balance with strip, millimeter tape and clothespin
+**p.3** — Scale with strip, millimetre tape, and clip
 ![[_attachments/Naz16speT/Naz16speT_p3_f1.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.4** — Reference system with cylindrical can
+**p.4** — Reference system with a cylindrical can
 ![[_attachments/Naz16speT/Naz16speT_p4_f2.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.4** — Can on inclined plane with syringe
+**p.4** — Can on an inclined plane with a syringe
 ![[_attachments/Naz16speT/Naz16speT_p4_f3.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.5** — Geometry of the inclined can, cylindrical nails
+**p.5** — Inclined lathe geometry, cylindrical nails
 ![[_attachments/Naz16speT/Naz16speT_p5_f4.png]]
 <!--fig:end-->
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1qpJKXqBWmB7KxoVRDPCIT74ATiViHY2o/view)
+**Topic:** [[Rigid Body Statics]], [[Fluid Mechanics]], [[Newtonian Mechanics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Inclined Plane (object)|Inclined Plane]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1Hb7n8uhsaT30SuU2iObd-9WSNs24GLtJ/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1qpJKXqBWmB7KxoVRDPCIT74ATiViHY2o/view)

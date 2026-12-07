@@ -117,4 +117,3 @@ Photos taken very early and very late. The camera took a picture very early, whe
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1nxTE2boT4chAdN4IBJVkQbiws484Oq6d/view)
-

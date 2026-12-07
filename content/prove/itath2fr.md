@@ -81,13 +81,16 @@ Esprimere $\alpha$ in funzione di $\mu_{air}$, $g$, $R$, $H$ e trovarne il valor
 
 <div class="qlang-split" data-lang="en"></div>
 
-**(b)** [2 points] In an experiment conducted in Korea on a certain summer day, it was found that the air temperature at height $h$ above sea level varied according to the law
-$$T(h) = T_0\left(1 - \frac{h}{H}\right)$$ over a height interval such that $h \ll H$, with $H = 49\ \text{km}$ and $T_0 = 303\ \text{K}$. The pressure and air density at sea level were, respectively, $P_0 = 1\ \text{atm} = 1.013 \times 10^5\ \text{Pa}$ and $\rho_0 = 1.16\ \text{kg/m}^3$.
+**(b)** [2 points] In an experiment conducted in Korea on a certain summer day, it was found that the air temperature at an altitude of $h$ above sea level varied according to the law
+$$T(h) = T_0\left(1 - \frac{h}{H}\right)$$ within a height range such that $h \ll H$, with $H = 49\ \text{km}$ and $T_0 = 303\ \text{K}$. The pressure and density of air at sea level were, respectively, $P_0 = 1\ \text{atm} = 1.013 \times 10^5\ \text{Pa}$ and $\rho_0 = 1.16\ \text{kg/m}^3$.
 
-Over the same height interval, the variation of pressure followed the form
-$$P = P_0 \left(\frac{T}{T_0}\right)^\alpha \quad (2.1)$$.
+In the same altitude interval, the pressure variation was of the $$P = P_0 \left(\frac{T}{T_0}\right)^\alpha \quad (2.1)$$ type. Express $\alpha$ in terms of $\mu_{air}$, $g$, $R$, and $H$, and find its numerical value to two significant figures. Assume the acceleration due to gravity to be constant, regardless of the variation in altitude.
 
-Express $\alpha$ as a function of $\mu_{air}$, $g$, $R$, and $H$, and determine its numerical value to two significant figures. Assume the acceleration due to gravity is constant, regardless of height variation.
+**Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
+**Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Differential Equations (metodo)|Differential Equations]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1z2do2kH--E8T1CuLgMUfApGhV6w_lo-3/view)
 
 
 

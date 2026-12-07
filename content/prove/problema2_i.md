@@ -38,15 +38,11 @@ non è in grado di seguire la rapida rotazione della bobina.
 
 <div class="qlang-split" data-lang="en"></div>
 
-1. (0.5+1.0) Calculate the induced electromotive force in the coil and the mean power1
-necessary to keep the coil running. The self-induction of the
-The coil.
-A small magnetic needle is placed in the center of the coil, as shown in
-F-1 figure. It is free to rotate slowly in a horizontal plane around the Z-axis, but
-It is unable to follow the rapid rotation of the coil.
+1. (0.5+1.0) Calculate the induced electromotive force in the coil and the average power1
+Necessary to keep the coil in motion. Ignore the coil's self-inductance. A small magnetic needle is placed at the center of the coil, as shown in Figure F-1. It is free to rotate slowly in a horizontal plane about the Z-axis, but it cannot follow the rapid rotation of the coil.
 
 <!--fig:start-->
-**p.1**  Rotating coil with magnetic needle, Z and X axes
+**p.1** — Rotating coil with magnetic needle, Z and X axes
 ![[_attachments/problema2_I/problema2_I_p1_f1.png]]
 <!--fig:end-->
 
@@ -119,42 +115,16 @@ B
 
 <div class="qlang-split" data-lang="en"></div>
 
-2. (2.0) Once the steady state is reached, the needle aligns along a direction forming a small angle
-$\theta$ with
-. Calculate the resistance R of the coil as a function of this angle and the other parameters of the system.
-Lord Kelvin used this method in the 1860s to establish the absolute standard of the ohm. To avoid a rotating coil, Lorenz devised an alternative method subsequently employed by Lord Rayleigh and Miss Sidgwick, which we analyze in the following sections.
+2. (2.0) Once the steady state is reached, the needle aligns along a direction that forms a small angle.
+$\theta$ with . Calculate the resistance R of the coil as a function of this angle and the other parameters of the system. Lord Kelvin used this method in the 1860s to establish the absolute standard of the ohm. To avoid the rotating coil, Lorenz designed the alternative method, later used by Lord Rayleigh and Ms. Sidgwick, which we analyze in the following paragraphs. Determination of the "ohm" (Rayleigh, Sidgwick). The experimental apparatus is shown in Figure F-2. It consists of two identical metal discs D and D' of radius b fixed on a conducting rod SS'. A motor rotates the device at an angular velocity , which can be adjusted to measure R. Two identical coils C and C' (of radius a and each having N turns) are placed around the discs. They are connected so that the current I flows through them in opposite directions. The entire apparatus is used to measure the resistance R. 1 The mean value of a quantity , periodic with period T, is given by One or more of the following integrals may be useful: , , and also Th 2 - Page 1 of 3 R.S.E.F. G D’ 4 C’ C' ’ S' S F-2 D' 1 2
 
-Determination of the "ohm" (Rayleigh, Sidgwick).
-The experimental setup is shown in Figure F-2. It consists of two identical metal disks D and D' of radius b, fixed on a conducting rod SS'. A motor rotates the device at an angular velocity , which can be adjusted to measure R. Two identical coils C and C' (of radius a, each with N turns) are placed around the disks. They are connected so that current I flows through them in opposite directions. The entire apparatus is used to measure the resistance R.
+R I 3 X Z F-1 0 B 36th International Physics Olympiad. Salamanca (Spain) 2005
 
-1 The average value of a periodic quantity with period T is given by
-Useful may be one or more of the following integrals:
-,
-, and also
-Th 2 - Page 1 of 3
-R.S.E.F.
-G
-D’
-4
-C’
-C'
-’
-S'
-S
-F-2
-D'
-1
-2
-
-R
-I
-3
-X
-Z
-F-1
-0
-B
-36th International Physics Olympiad. Salamanca (Spain) 2005
+**Topic:** [[Electromagnetic Induction]], [[Magnetism]], [[Circuits]]
+**Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Coil (object)|Coil]], [[Disk (object)|Disk]], [[Galvanometer (object)|Galvanometer]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1p2a9aaf5kHyDjLUG_lthJeA2JTv_e7EO/view)
 
 
 
@@ -178,10 +148,8 @@ scorre nel circuito 1-2-3-4.
 
 <div class="qlang-split" data-lang="en"></div>
 
-3. (2.0) Assume that current I flowing in coils C and C produces in regions containing D and D respectively a uniform magnetic field B equal to that existing in the centre of the coil. Calculate the induced electromotive force between contact points 1 and 4 in the case where the distance between the coils is much greater than their contact points
-radius and also a >> b.
-The discs are connected to the circuit by means of crawling contacts in points 1 and 4. The G galvanometer measures the current which
-It flows in the 1-2-3-4 circuit.
+3. (2.0) Assume that the current I flowing through coils C and C' produces, in the regions containing D and D' respectively, a uniform magnetic field B equal to that present at the center of the coil. Calculate2 the induced electromotive force between contacts 1 and 4, in the case where the distance between the coils is much greater than their
+Radius and also to >> b. The discs are connected to the circuit via sliding contacts at points 1 and 4. The galvanometer G measures the current flowing in circuit 1-2-3-4.
 
 **Topic:** [[Electromagnetic Induction]], [[Magnetism]], [[Circuits]]
 **Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Ampère's Law (metodo)|Ampère's Law]], [[Calculus-Integration (metodo)|Calculus-Integration]]
@@ -217,16 +185,8 @@ fulcro O, per ristabilire la posizione d’equilibrio della bilancia descritta p
 
 <div class="qlang-split" data-lang="en"></div>
 
-4. (0.5) The resistance R is measured when G is zero. Express R in terms of the physical parameters of the system.
-Determination of the   ampere
-By running a current in two conductors and measuring the force between them, an absolute determination of the
-current itself. The balance for currents designed by Lord Kelvin in 1882 uses this method. The balance sheet is provided by:
-six identical $C1\dots$ C6 spires of radius a, connected in series. As shown in Figure F-3, the C1, C3, C4 and C6 spires are fixed
-on two horizontal planes separated by a short distance of 2 h. The C2 and C5 windings are hinged on the arms of the balance of the
-length d; at equilibrium they are equidistant from both planes.
-The current I flows in the various spirals in such a way that the magnetic force on C2 is directed upwards, while that on C5
-It's downward. When the current flows through the circuit, you have to have a mass m at a distance x from the
-The balance sheet balance sheet is set at the same time as the balance sheet balance sheet balance sheet.
+4. (0.5) The resistance R is measured when G reads zero. Express R in terms of the physical parameters of the system.
+Determination of the "ampere": By passing a current through two conductors and measuring the force between them, an absolute determination of the current itself is obtained. The "current balance" designed by Lord Kelvin in 1882 utilizes this method. The balance is provided with six identical coils $C1\dots$ C6 of radius a, connected in series. As shown in Figure F-3, coils C1, C3, C4, and C6 are fixed on two horizontal planes separated by a small distance 2h. Coils C2 and C5, on the other hand, are suspended from the arms of the balance, which have length d; at equilibrium, they are equidistant from both planes. The current I flows through the various coils in such a direction that the magnetic force on C2 is directed upward, while that on C5 is directed downward. When current flows through the circuit, it is necessary to place a mass m at a distance x from the fulcrum O in order to restore the equilibrium position of the balance described above.
 
 **Topic:** [[Electromagnetic Induction]], [[Circuits]], [[Magnetism]]
 **Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -266,6 +226,10 @@ parallele.
 **p.2** — Current balance with coils C1–C6
 ![[_attachments/problema2_I/problema2_I_p2_f2.png]]
 <!--fig:end-->
+**Topic:** [[Magnetism]], [[Newtonian Mechanics]]
+**Metodi:** [[Ampère's Law (metodo)|Ampère's Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Coil (object)|Coil]], [[Wire (object)|Wire]]
 
 
 
@@ -290,11 +254,8 @@ centro di massa e l la distanza
 
 <div class="qlang-split" data-lang="en"></div>
 
-6. (1.0) Current I is measured when the balance is in balance. Express the expression of I in
-the function of the system's physical parameters. The size of the apparatus is such that it is possible to overlook the
-The effects of the right-handed spires on the left-handed spires and vice versa.
-Whether M the mass of the balance (without considering the mass m and negligible parts hanging from the arms), G its mass
-The mass center and the distance
+6. (1.0) The current I is measured when the balance is in equilibrium. Express the expression for I in
+function of the physical parameters of the system. The dimensions of the apparatus are such that the effects of the right coils on the left coils, and vice versa, can be neglected. Let M be the mass of the balance (without considering the mass m and the negligible masses of the parts suspended from the arms), G its center of mass, and l the distance
 
 **Topic:** [[Magnetism]], [[Rigid Body Statics]], [[Circuits]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Ampère's Law (metodo)|Ampère's Law]]
@@ -387,75 +348,15 @@ R.S.E.F.
 
 <div class="qlang-split" data-lang="en"></div>
 
-7. (2.0) The balance's equilibrium is stable with respect to displacements that cause small changes in the height of C2 and for C5. Calculate the maximum value for which the balance returns to its equilibrium position when released freely.
+7. (2.0) The balance is in stable equilibrium with respect to displacements that produce small changes.
+of the height of C2 and for C5. Calculate2 the maximum value for which the balance returns toward the equilibrium position when released. COUNTRY CODE STUDENT CODE PAGE NUMBER TOTAL NUMBER OF PAGES 2 Assume that the centers of the turns remain approximately aligned. Use the approximations or for , and for small . Th 2 - Page 2 of 3 R.S.E.F. x m d C1 C2 C3 h h F F F F d O G C6 C5 C4 l F-3 I 36th International Physics Olympiad. Salamanca (Spain) 2005 Theoretical Problem No. 2 – ANSWER SHEET Question Formulas and fundamental ideas used Results in analytical form Points 1
 
-COUNTRY CODE
-STUDENT CODE
-PAGE NUMBER
-TOTAL PAGES NUMBER
+1.5 2 R = 2.0 3 = 2.0 4 R = 0,5 5 F = 1.0 6 I = 1.0 7
 
-2 It is assumed that the centers of the coils remain approximately aligned.
-Use approximations for small values, and for very small values.
+2.0 Th 2 - Page 3 of 3 R.S.E.F.
 
-Th 2 - Page 2 of 3
-R.S.E.F.
-
-x m d
-C1
-C2
-C3 h h
-F
-F
-F
-F d
-O
-G
-C6
-C5
-C4 l
-F-3
-I
-
-36th International Physics Olympiad. Salamanca (Spain) 2005
-Theoretical Problem No. 2 – ANSWER SHEET
-
-Question
-Fundamental formulas and ideas used
-Analytical results
-Points
-
-1
-
-1.5
-
-2
-R =
-
-2.0
-
-3
-=
-
-2.0
-
-4
-R =
-
-0.5
-
-5
-F =
-
-1.0
-
-6
-I =
-
-1.0
-
-7
-
-2.0
-
-Th 2 - Page 3 of 3
-R.S.E.F.
+**Topic:** [[Rotational Dynamics]], [[Magnetism]], [[Newtonian Mechanics]]
+**Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Coil (object)|Coil]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1p2a9aaf5kHyDjLUG_lthJeA2JTv_e7EO/view)

@@ -74,32 +74,16 @@ orbitano descrivendo i “riccioli”.
 
 <div class="qlang-split" data-lang="en"></div>
 
-PROBLEM no. 1 – Lunar triptych
-100 points
+Problem No. 1 – Lunar Triptych
+100 Points
 
-A — By moonlight. . .
+A — In the Moonlight. . .
 
-The luminous power of the sunlight collected by the Moon (or by the Earth, which is located at approximately the same distance) is given by
-$$W_L = \Phi_S \pi r^2$$ where $\Phi_S$ is the flux of solar radiation at the distance between the Sun and the Earth-Moon system and $r$ is the radius of the Moon.
-The power radiated by the Moon will then be $K W_L$ and the flux of scattered light that reaches the Earth, under the assumption of isotropic scattering, is
-$$\Phi_L = \frac{K W_L}{2\pi d^2} = \frac{K \Phi_S}{2\pi d^2} \pi r^2$$ where $d$ is the Earth-Moon distance.
-The difference in the magnitudes of the Sun and the full Moon is
-$$\Delta m = m_S - m_L = 2.5 \log \frac{\Phi_L}{\Phi_S} = 2.5 \log \frac{K r^2}{2 d^2} = 2.5 \log \frac{K(\delta/2)^2}{2} \quad\Rightarrow\quad K = \frac{8}{\delta^2} 10^{(0.4\,\Delta m)} = 0.23$$ having expressed the angular diameter of the Moon in radians: $\delta = 9.3 \times 10^{-3}$ rad .
-NOTE: The assumption of isotropy of the light scattered by the Moon, introduced for the purpose of simplifying the problem, is in fact decidedly incorrect; as a consequence of this, the coefficient $K$ thus obtained turns out to be overestimated by a factor of about 4.
+The luminous power of the sunlight collected by the Moon (or by the Earth, which is located at roughly the same distance) is given by $$W_L = \Phi_S \pi r^2$$, where $\Phi_S$ is the solar radiation flux at the distance between the Sun and the Earth-Moon system, and $r$ is the Moon's radius. The power radiated by the Moon will then be $K W_L$, and the flux of diffuse light reaching the Earth, assuming isotropic scattering, is $$\Phi_L = \frac{K W_L}{2\pi d^2} = \frac{K \Phi_S}{2\pi d^2} \pi r^2$$, where $d$ is the Earth-Moon distance. The difference in magnitudes between the Sun and the full Moon is $$\Delta m = m_S - m_L = 2.5 \log \frac{\Phi_L}{\Phi_S} = 2.5 \log \frac{K r^2}{2 d^2} = 2.5 \log \frac{K(\delta/2)^2}{2} \quad\Rightarrow\quad K = \frac{8}{\delta^2} 10^{(0.4\,\Delta m)} = 0.23$$, with the angular diameter of the Moon expressed in radians: $\delta = 9.3 \times 10^{-3}$ rad. NOTE: The assumption of isotropy of the light diffused by the Moon, introduced to simplify the problem, is in fact decidedly incorrect; as a consequence, the coefficient $K$ thus obtained is overestimated by a factor of about 4.
 
-B — The lunar orbit
+B — The Lunar Orbit
 
-Problem 1.
-In each case, consider an instant in which the satellite is on the Sun–planet line and between them. In both cases represented in the figure in the text, the trajectory has a curvature directed toward the planet.
-Since the direction of the curvature of the trajectory coincides with the direction of the applied force, it is necessary (and sufficient) that the resultant force be directed toward the planet.
-Letting $F$ and $f$ be the magnitudes of the gravitational forces between the Sun and the satellite and between the planet and the satellite, it must be
-$$\frac{f}{F} > 1 \quad\Rightarrow\quad \frac{G m\, m_\text{sat}}{r^2} \frac{R^2}{G M\, m_\text{sat}} = \mu \rho^2 > 1$$
-The orbit exhibits “curls” if, at the point considered, the velocity of the satellite relative to the Sun has the opposite direction to that of the planet; since this velocity is obtained as the vector sum of the velocity $\vec{v}$ of the satellite relative to the planet and that, $\vec{V}$, of the planet relative to the Sun, the condition is expressed by setting $v > V$ or $v/V > 1$.
-Identifying the gravitational force with the centripetal force in circular motion, we have
-$$\frac{m v^2}{r} = \frac{G M m}{r^2} \quad\Rightarrow\quad v = \sqrt{\frac{G M}{r}}$$ and the condition given above is expressed as
-$$\frac{v}{V} = \sqrt{\frac{G m}{r}} \sqrt{\frac{R}{G M}} = \sqrt{\mu \rho} > 1 \quad\Rightarrow\quad \mu \rho > 1$$
-In the table the preceding expressions are calculated and the corresponding type of trajectory is indicated: Phobos,
-Callisto and Titan oscillate around their respective planets with sinusoidal motion; Io and Mimas orbit describing the “curls”.
+Question No. 1. In any case, consider an instant at which the satellite lies on the Sun–planet line and is situated between the Sun and the planet. In both cases shown in the figure in the text, the trajectory has a curvature directed toward the planet. Since the direction of the trajectory's curvature coincides with the direction of the applied force, it is necessary (and sufficient) that the resultant force be directed toward the planet. Let $F$ and $f$ be the magnitudes of the gravitational forces between the Sun and the satellite and between the planet and the satellite; then $$\frac{f}{F} > 1 \quad\Rightarrow\quad \frac{G m\, m_\text{sat}}{r^2} \frac{R^2}{G M\, m_\text{sat}} = \mu \rho^2 > 1$$ must hold. The orbit has "curls" if, at the point under consideration, the velocity of the satellite relative to the Sun has the opposite direction to that of the planet; since this velocity is obtained as the vector sum of the satellite's velocity $\vec{v}$ relative to the planet and the planet's velocity $\vec{V}$ relative to the Sun, the condition is expressed by setting $v > V$, that is, $v/V > 1$. Identifying the gravitational force with the centripetal force in circular motion gives $$\frac{m v^2}{r} = \frac{G M m}{r^2} \quad\Rightarrow\quad v = \sqrt{\frac{G M}{r}}$$, and the condition given above is expressed as $$\frac{v}{V} = \sqrt{\frac{G m}{r}} \sqrt{\frac{R}{G M}} = \sqrt{\mu \rho} > 1 \quad\Rightarrow\quad \mu \rho > 1$$. The table shows the preceding expressions calculated and indicates the corresponding type of trajectory: Phobos, Callisto, and Titan oscillate around their respective planets with sinusoidal motion; Io and Mimas orbit, tracing "curls".
 
 | Planet | $\mu$ | Satellite | $\rho\ [10^3]$ | $\mu \rho^2$ | $\mu \rho$ | Trajectory |
 |---|---|---|---|---|---|---|
@@ -110,7 +94,12 @@ Callisto and Titan oscillate around their respective planets with sinusoidal mot
 | Saturn | $2.86 \times 10^{-4}$ | Mimas | 7.69 | $16.9 \times 10^3$ | 2.20 | (b) |
 |  |  | Titan | 1.17 | 389 | 0.334 | (a) |
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1fK3L6uika0gScRj0cqfcTLsPwyxm_Una/view)
+**Topic:** [[Astrophysics]], [[Gravitation]], [[Newtonian Mechanics]]
+**Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Planet (object)|Planet]], [[Satellite (object)|Satellite]], [[Star (object)|Star]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1fK3L6uika0gScRj0cqfcTLsPwyxm_Una/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1fK3L6uika0gScRj0cqfcTLsPwyxm_Una/view)
 
 
 
@@ -167,40 +156,16 @@ tropici successivi varia in modo molto più accentuato e irregolare.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question No. 2.
-The table shows that neither of these conditions is observed for the Moon; the Moon's orbit therefore presents the
-concavity always directed towards the Sun, with a minimum radius of curvature in the Full Moon phase and maximum in the phase
-of the New Moon, as in the figure next to it.
-Note that, for clarity, the ratio of orbital rays is very high relative to reality.
+Question No. 2. From the table, it appears that, for the Moon, neither of the two conditions is met; thus, the Moon's orbit always has its concave side facing the Sun, with the radius of curvature being minimum at full moon and maximum at new moon, as in the figure alongside. Note that, for clarity, the ratio of the orbital radii is greatly exaggerated compared with reality.
 
-C  Lunar flu
+C — Lunar influenza
 
-Question No. 1.
-The essential point to consider is the distinction between the center of the Earth and the center of mass of the system
-EarthMoon which, as stated, moves in a uniform circular motion; neglecting the effects due to other causes,
-The average duration of the tropical year would therefore coincide with the period of the central revolution of the
-This is about 4600 km from the Earth's center, on the EarthMoon connecting, as
-It's easy to get rich. In fact, in a reference originating in the center of the Earth, the masses of the Earth are called $M$ and $m$
-and Moon respectively, the mass center TL is calculated by
-$$x_G = \frac{M x_T + m x_L}{M + m} = \frac{m}{M + m} r = \frac{3.8 \times 10^5\ \text{km}}{82} = 4600\ \text{km}$$
-with $x_T = 0$ and $x_L = r$.
-In the first quarter, Earth and Moon are aligned with the tangent to Earth's orbit and the Earth's center is
-The mass centre is approximately 2.6 minutes in advance, as
-$$\Delta t = \frac{x_G}{v} = \frac{4600}{30} = 153\ \text{s}$$
-So the equinox (geocentric!) takes place 2.6 minutes before the mass center passes.
-Since there are about 12.5 lunar cycles in a year, the next equinox takes place (approximately) in the year of the moon.
-The first is the Earth's orbit around the Sun.
-Gamma point after the centre of mass: the year is longer than the average of about $2\Delta t = 5.2$ minutes.
+Question No. 1. The essential point to consider is the distinction between the center of the Earth and the center of mass of the Earth–Moon system, which, as stated, moves in uniform circular motion; neglecting the effects due to other causes, the mean value of the length of the tropical year would therefore coincide with the revolution period of the center of mass; this center of mass lies at a distance of about 4600 km from the center of the Earth, on the Earth–Moon line, as can be readily deduced. Indeed, in a reference frame whose origin is at the center of the Earth, if $M$ and $m$ denote the masses of the Earth and the Moon respectively, the Earth–Moon center of mass T–L is found by calculating $$x_G = \frac{M x_T + m x_L}{M + m} = \frac{m}{M + m} r = \frac{3.8 \times 10^5\ \text{km}}{82} = 4600\ \text{km}$$ using $x_T = 0$ and $x_L = r$. At first quarter, the Earth and the Moon are aligned with the tangent to the Earth's orbit, and the center of the Earth is about 2.6 minutes ahead of the center of mass, since $$\Delta t = \frac{x_G}{v} = \frac{4600}{30} = 153\ \text{s}$$. Therefore, the equinox (geocentric!) occurs 2.6 minutes before the passage of the center of mass. Since there are about 12.5 lunar cycles in a year, the next equinox occurs (approximately) at last quarter, thus gaining an equal amount of time because now the center of the Earth passes along the gamma-point line after the center of mass: the year turns out to be about $2\Delta t = 5.2$ minutes longer than the average.
 
-Question No. 2.
-The effects are opposite in the following year; the year is shorter than about $2\Delta t$ and, so called $T_0$, the average duration is less than the average year.
-The difference between the two years due to the Moon is
-$$\Delta T = T_0 + 2\Delta t - (T_0 - 2\Delta t) = 4\Delta t \approx 10.4\ \text{minuti} .$$
-NOTE: As I said, there are many other disruptive effects on the motion of the Earth, so the duration of years
-The following tropical seasons vary much more accentually and irregularly.
+Question No. 2. In the following year, the effects are opposite; the year is shorter by about $2\Delta t$, and, letting $T_0$ denote the mean duration of the tropical year, the difference between the two years—due to the Moon—is $$\Delta T = T_0 + 2\Delta t - (T_0 - 2\Delta t) = 4\Delta t \approx 10.4\ \text{minuti} .$$. NOTE: As stated, there are many other perturbative effects on the Earth's motion, so the duration of successive tropical years varies in a much more pronounced and irregular manner.
 
 <!--fig:start-->
-The following table shows the total number of days in which the monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly average monthly monthly average monthly monthly monthly average monthly monthly monthly average monthly monthly average monthly monthly monthly average monthly monthly monthly average monthly monthly monthly monthly monthly monthly average monthly monthly monthly monthly monthly monthly monthly average monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly monthly
+**p.2** — Lunar orbit, curvature toward the Sun (LN, LP)
 ![[_attachments/Teo05sol/Teo05sol_p2_f1.png]]
 <!--fig:end-->
 
@@ -262,30 +227,21 @@ $$\frac{\pi}{4} S d^2 = \frac{3\pi}{8} \frac{D_S^2 R^2 \sigma T^4}{u^2} + \frac{
 
 <div class="qlang-split" data-lang="en"></div>
 
-PROBLEM no. 2 – Solar engine
-100 points
+Problem No. 2 – Solar Engine
+100 Points
 
-Question no. 1.
-Since aberrations are neglected, the solar image is simply a disk whose diameter $a$ is related to that of the source by the magnification ratio of the mirror. The solar distance is such that one may assume that the image forms at the focal distance $f$ of the mirror:
-$$a = D_S \frac{f}{u} = \frac{D_S R}{2u} .$$
-If the mirror is kept correctly oriented, the cylinder must therefore have a base diameter of at least $a$. With the data provided, $a = 9.27$ cm.
+Question No. 1. Since aberrations are neglected, the solar image is simply a disk whose diameter $a$ is related to that of the source by the mirror's magnification ratio. The solar distance is such that one can assume the image forms at the focal distance $f$ of the mirror: $$a = D_S \frac{f}{u} = \frac{D_S R}{2u} .$$ If the mirror is kept correctly oriented, the cylinder must therefore have a base diameter of at least $a$. With the data provided, $a = 9.27$ cm.
 
-Question no. 2.
-The solar radiation strikes the mirror, in a direction orthogonal to it, over a circle of diameter $d$. The power arriving on this area is
-$$W_S = S \pi \frac{d^2}{4}$$ and since there are no losses due to reflection on the mirror, this is also the optical power on the base of the cylinder. With the data provided, $W_S = 45.2$ kW.
+Question No. 2. Solar radiation strikes the mirror orthogonally, following a circle with diameter $d$. The power incident on this area is $$W_S = S \pi \frac{d^2}{4}$$, and since there are no losses due to reflection on the mirror, this is also the optical power at the base of the cylinder. Using the data provided, $W_S = 45.2$ kW.
 
-Question no. 3.
-At steady state the cylinder constitutes a thermostat at temperature $T$ in equilibrium between the incoming power $W_S$ and the outgoing power, due in part to radiative losses and in the remaining part to the thermal power $W_1$ absorbed by the machine. Since the cylinder is metallic and its temperature is uniform, the radiating surface is the total one. The total surface of the equilateral cylinder is
-$$2\pi \frac{a^2}{4} + \pi a^2 = \frac{3}{2} \pi a^2 ,$$ therefore the radiative losses are
-$$\frac{3}{2} \pi \left( \frac{D_S R}{2u} \right)^2 \sigma T^4 .$$
-The power $W_1$ can be obtained by first calculating the efficiency, which is
-$$\eta = 0.3 \frac{T - T_0}{T} .$$
-If the mechanical power is $W$, then
-$$W_1 = \frac{W}{\eta} = \frac{W T}{0.3 (T - T_0)} .$$
-We therefore ultimately have that
-$$\frac{\pi}{4} S d^2 = \frac{3\pi}{8} \frac{D_S^2 R^2 \sigma T^4}{u^2} + \frac{W T}{0.3 (T - T_0)} .$$
+Question No. 3. In steady state, the cylinder constitutes a thermostat at temperature $T$, in equilibrium between the input power $W_S$ and the output power, which is partly due to radiative losses and partly to the thermal power $W_1$ absorbed by the machine. Since the cylinder is metallic and its temperature is uniform, the radiating surface is the total surface. The total surface area of the equilateral cylinder is $$2\pi \frac{a^2}{4} + \pi a^2 = \frac{3}{2} \pi a^2 ,$$; therefore, the radiative losses are $$\frac{3}{2} \pi \left( \frac{D_S R}{2u} \right)^2 \sigma T^4 .$$. The power $W_1$ can be obtained by first calculating the efficiency, which is $$\eta = 0.3 \frac{T - T_0}{T} .$$. If the mechanical power is $W$, then $$W_1 = \frac{W}{\eta} = \frac{W T}{0.3 (T - T_0)} .$$. Thus, in the final analysis, we have that $$\frac{\pi}{4} S d^2 = \frac{3\pi}{8} \frac{D_S^2 R^2 \sigma T^4}{u^2} + \frac{W T}{0.3 (T - T_0)} .$$.
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1fK3L6uika0gScRj0cqfcTLsPwyxm_Una/view)
+**Topic:** [[Thermodynamics]], [[Geometric Optics]]
+**Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Mirror (object)|Mirror]], [[Cylinder (object)|Cylinder]], [[Heat Engine (object)|Heat Engine]], [[Star (object)|Star]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1fK3L6uika0gScRj0cqfcTLsPwyxm_Una/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1fK3L6uika0gScRj0cqfcTLsPwyxm_Una/view)
 
 
 
@@ -387,16 +343,7 @@ La sequenza può essere limitata alle prime due iterazioni, come mostrato in tab
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question No. 5.
-It is appropriate to express the $W(T)$ function in the most compact form, thus
-$$W(T) = \left( 1 - \frac{T_0}{T} \right) \left( \alpha - \beta T^4 \right)$$
-with $\alpha = 13.572$ kW, $\beta = 6.8832 \times 10^{-13}$ kW $\text{K}^{-4}$ .
-The derivation from $T$ of the previous equation, to find the maximum, would lead to an equation of
-$5^\circ$ grado (v. (see below). Per via numerica si può calcolare $W$ iniziando dal valore già ottenuto per $1600\ ^\circ\text{C}$, con un
-passo di $200\ ^\circ\text{C}$ a scendere. In fact, when calculating at $1600\ ^\circ\text{C}$, you notice that radiative losses (quickly variable because they depend on $T^4$) are significantly higher than $W_1$; therefore the temperature of $1600\ ^\circ\text{C}$ is definitely
-higher than the value that optimizes the mechanical power.
-The maximum is found to be between $800\ ^\circ\text{C}$ and $1000\ ^\circ\text{C}$, as is evident by returning the values on a graph, given
-che $W(600\ ^\circ\text{C}) < W(1000\ ^\circ\text{C})$.
+Question No. 5. It is advisable to express the function $W(T)$ in its most compact form, as follows: $$W(T) = \left( 1 - \frac{T_0}{T} \right) \left( \alpha - \beta T^4 \right)$$ with $\alpha = 13.572$ kW, $\beta = 6.8832 \times 10^{-13}$ kW $\text{K}^{-4}$. Differentiating the preceding equation with respect to $T$ in order to find the maximum would lead to an equation of degree $5^\circ$ (see below). Numerically, $W$ can be calculated starting from the value already obtained for $1600\ ^\circ\text{C}$, with a step of $200\ ^\circ\text{C}$ downward. Indeed, when the calculation is carried out at $1600\ ^\circ\text{C}$, it is observed that the radiative losses (which vary rapidly because they depend on $T^4$) are markedly greater than $W_1$; therefore, the temperature of $1600\ ^\circ\text{C}$ is certainly higher than the value that optimizes the mechanical power. It is found that the maximum lies between $800\ ^\circ\text{C}$ and $1000\ ^\circ\text{C}$, as is evident when the values are plotted, since $W(600\ ^\circ\text{C}) < W(1000\ ^\circ\text{C})$.
 
 | $T\ [^\circ\text{C}]$ | $T\ [\text{K}]$ | $W\ [\text{kW}]$ |
 |---|---|---|
@@ -411,22 +358,7 @@ che $W(600\ ^\circ\text{C}) < W(1000\ ^\circ\text{C})$.
 | 900 | 1173 | 9.20 |
 | 850 | 1123 | 9.22 |
 
-At this point (v. The value of the value of the value of the value of the value of the value of the value of the value of the value of the value of the value of the value of the value of the value of the value of the value of the value of the value of the value of the value of the value of the value of the value of the value of the value of the value of the value of the value of the value of the value of the value of the value of the value of the value of the value of the value of the value of the value of the value of the value of the value of the value of the value of the value of the value of the value of the value of the value of the value of the value of the value of the
-$900\ ^\circ\text{C}$ is equal, within the third digit, to $800\ ^\circ\text{C}$. The value of $W$ to $850\ ^\circ\text{C}$ is just slightly higher and
-So it can be accepted. It has a mechanical output of 9.22 kW.
-With this procedure, numerical calculations are repeated only seven times.
-An alternative method is to calculate the derivative of $W(T)$ and numerically look for the value of $T$
-It shall therefore be annulled:
-$$\frac{d W(T)}{dT} = 4\beta T^5 - 3\beta T_0 T^4 - \alpha T_0 = 0$$
-The dictomy method can also be used here, in an equivalent way.
-A very effective iterative method can be followed by writing the previous equation in this form
-$$4\beta T^5 \left( 1 - \frac{3 T_0}{4T} \right) = \alpha T_0 \quad\Rightarrow\quad T = \sqrt[5]{\frac{\alpha T_0}{4\beta (1 - 3 T_0/(4T))}}$$
-Since $T_0/T \ll 1$ is obtained by first approximating $T$ by placing $T_0/T = 0$ and then iterating into
-This way:
-$$T_1 = \sqrt[5]{\frac{\alpha T_0}{4\beta}} = 1076\ \text{K}$$
-e
-$$T_n = \sqrt[5]{\frac{\alpha T_0}{4\beta \left( 1 - 3 T_0/(4 T_{n-1}) \right)}}$$
-The sequence may be limited to the first two iterations, as shown in the table:
+At this point (see the table on the right), one can proceed by the dichotomous method, but it is found that the value at $900\ ^\circ\text{C}$ is equal, to within the third digit, to the value at $800\ ^\circ\text{C}$. The value of $W$ at $850\ ^\circ\text{C}$ is only slightly higher and can therefore be accepted. It corresponds to a mechanical power of 9.22 kW. With this procedure, the numerical calculations are repeated only seven times. An alternative approach is to compute the derivative of the $W(T)$ and numerically find the value of $T$ at which it vanishes: $$\frac{d W(T)}{dT} = 4\beta T^5 - 3\beta T_0 T^4 - \alpha T_0 = 0$$ can also be used here; equivalently, the dichotomous method can be employed. A very effective iterative method can be followed by writing the preceding equation in this form: $$4\beta T^5 \left( 1 - \frac{3 T_0}{4T} \right) = \alpha T_0 \quad\Rightarrow\quad T = \sqrt[5]{\frac{\alpha T_0}{4\beta (1 - 3 T_0/(4T))}}$$ Since $T_0/T \ll 1$, a first approximation of $T$ is obtained by setting $T_0/T = 0$ and then iterating in this way: $$T_1 = \sqrt[5]{\frac{\alpha T_0}{4\beta}} = 1076\ \text{K}$$ and $$T_n = \sqrt[5]{\frac{\alpha T_0}{4\beta \left( 1 - 3 T_0/(4 T_{n-1}) \right)}}$$ The sequence can be limited to the first two iterations, as shown in the table:
 
 | $T_{n-1}\ [\text{K}]$ | $T_n\ [\text{K}]$ | $T_n\ [^\circ\text{C}]$ | $W\ [\text{kW}]$ |
 |---|---|---|---|
@@ -468,24 +400,24 @@ $$V_0 = \frac{M g R}{2 B \ell} = 0.167\ \text{V}$$
 **Topic:** [[Magnetism]], [[Rotational Dynamics]], [[Circuits]]
 **Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Wheel (object)|Wheel]], [[Battery (object)|Battery]], [[Block (object)|Block]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Wheel (object)|Wheel]], [[Battery (object)|Battery]], [[Block (object)|Block]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1fK3L6uika0gScRj0cqfcTLsPwyxm_Una/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1fK3L6uika0gScRj0cqfcTLsPwyxm_Una/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-PROBLEM no. 3 – Weight lifting
-100 points
+Problem No. 3 – Weightlifting
+100 Points
 
-Question no. 1.
-Since the rim has negligible resistance, with the proposed connection the current will flow in all the spokes from the center to the periphery or from the periphery to the center, depending on the polarity. The current intensity in each spoke is $i_0 = V_0/R$.
-The tension of the string tends to make the wheel rotate clockwise, therefore, in order to have equilibrium, the moment of the magnetic force acting on the spokes must be oriented in the opposite direction. The magnetic force applied to each spoke is $\vec{F} = i\,\vec{\ell} \times \vec{B}$ where $\vec{\ell}$ is a vector oriented in the direction of the current: this must therefore flow from the rim toward the axis of the wheel. Therefore the battery terminal connected to the axis must be the negative one.
-Since the magnetic force is uniformly distributed, it can be considered applied at the center of each spoke, and the magnitude of the total magnetic moment is therefore $4 B \ell i_0\, \tfrac{1}{2} \ell = 2 B i_0 \ell^2$.
-For equilibrium, therefore, we must have $2 B i_0 \ell^2 = M g \ell$, from which we obtain:
-$$V_0 = \frac{M g R}{2 B \ell} = 0.167\ \text{V}$$
+Question No. 1. Since the rim has negligible resistance, with the proposed connection the current will flow in all spokes from the center to the periphery or from the periphery to the center, depending on the polarity. The current intensity in each spoke is $i_0 = V_0/R$. The voltage in the wire tends to make the wheel rotate clockwise; therefore, for equilibrium, the moment of the magnetic force acting on the spokes must be oriented in the opposite direction. The magnetic force applied to each spoke is $\vec{F} = i\,\vec{\ell} \times \vec{B}$, where $\vec{\ell}$ is a vector oriented in the direction of the current: the current must therefore flow from the rim toward the wheel's axis. Hence the terminal of the battery connected to the axis must be the negative one. Since the magnetic force is uniformly distributed, it can be considered to act at the center of each spoke, and the magnitude of the total magnetic moment is therefore $4 B \ell i_0\, \tfrac{1}{2} \ell = 2 B i_0 \ell^2$. For equilibrium, it must therefore be $2 B i_0 \ell^2 = M g \ell$, from which we obtain: $$V_0 = \frac{M g R}{2 B \ell} = 0.167\ \text{V}$$
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1fK3L6uika0gScRj0cqfcTLsPwyxm_Una/view)
+**Topic:** [[Magnetism]], [[Rotational Dynamics]], [[Circuits]]
+**Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Wheel (object)|Wheel]], [[Battery (object)|Battery]], [[Block (object)|Block]], [[Rope-String (object)|Rope/String]]
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1fK3L6uika0gScRj0cqfcTLsPwyxm_Una/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1fK3L6uika0gScRj0cqfcTLsPwyxm_Una/view)
 
 
 
@@ -513,13 +445,7 @@ corrente che va dall’asse verso il bordo.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question No. 2.
-The loads present in the radii of the moving wheel shall have a force equal to the Lorentz force whose modulus
-è $F = |q| v B$. For a charge at a distance $r$ from the $v = \omega r$ axis. The electromotive force induced at the heads of each
-The radius is therefore:
-$$\mathcal{E} = \int_0^\ell \frac{F}{q}\, dr = \int_0^\ell B \omega r\, dr = \frac{1}{2} B \omega \ell^2$$
-As for the f.e.m. verse. induced, if the wheel turns against the clock, it is such that it favours a
-current running from the axis to the edge.
+Question No. 2. The charges present in the spokes of the moving wheel experience a force equal to the Lorentz force, whose magnitude is $F = |q| v B$. For a charge at a distance $r$ from the axis $v = \omega r$. The electromotive force induced across each spoke is therefore: $$\mathcal{E} = \int_0^\ell \frac{F}{q}\, dr = \int_0^\ell B \omega r\, dr = \frac{1}{2} B \omega \ell^2$$ Regarding the direction of the induced emf, if the wheel rotates counterclockwise, the emf is such as to favor a current flowing from the axis toward the rim.
 
 **Topic:** [[Electromagnetic Induction]], [[Magnetism]], [[Circuits]]
 **Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Calculus-Integration (metodo)|Calculus-Integration]]
@@ -554,32 +480,19 @@ Si nota che la corrente, in condizioni stazionarie, torna al valore $i_0$.
 **Topic:** [[Magnetism]], [[Rotational Dynamics]], [[Electromagnetic Induction]]
 **Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Wheel (object)|Wheel]], [[Battery (object)|Battery]], [[Block (object)|Block]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Wheel (object)|Wheel]], [[Battery (object)|Battery]], [[Block (object)|Block]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1fK3L6uika0gScRj0cqfcTLsPwyxm_Una/view)
 **Risposta:** **3.33 m/s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1fK3L6uika0gScRj0cqfcTLsPwyxm_Una/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question No. 3.
-Since the value of $V$ is higher than that found in point 1, the moment of magnetic forces is initially
-The wire is raised at a certain speed.
-The higher the speed, the higher the f.e.m. induced by the generator.
-Therefore, the current in each beam is no longer $i_0$, but takes the value (depending on the speed):
-$$i = \frac{V - 1/2\, \ell^2 B \omega}{R} = \frac{V - 1/2\, \ell B v}{R}$$
-The speed increases and the magnetic momentum $2 B i \ell^2$ decreases.
-A dynamic balance is then achieved when the two moments are equal:
-$$2 B i \ell^2 = M g \ell$$
-from which
-$$\frac{2 B \ell V - \ell^2 B^2 v}{R} = M g$$
-And finally:
-$$v = \frac{2 B \ell V - M g R}{\ell^2 B^2} = \frac{2}{B \ell}(V - V_0) = 3.33\ \text{m}\,\text{s}^{-1}$$
-It is noted that the current, under stationary conditions, returns to $i_0$.
+Question No. 3. Since the value of $V$ is greater than that found in point 1, the moment of the magnetic forces is initially greater than the moment provided by the wire tension, and the object is lifted with a certain acceleration. As the speed increases, the induced emf increases and is subtracted from the emf supplied by the generator. Consequently, the current in each spoke is no longer $i_0$ but takes the value (which depends on the speed): $$i = \frac{V - 1/2\, \ell^2 B \omega}{R} = \frac{V - 1/2\, \ell B v}{R}$$ As the speed increases, the magnetic moment $2 B i \ell^2$ decreases. A dynamic equilibrium is thus reached when the two moments are equal: $$2 B i \ell^2 = M g \ell$$ from which $$\frac{2 B \ell V - \ell^2 B^2 v}{R} = M g$$ and finally: $$v = \frac{2 B \ell V - M g R}{\ell^2 B^2} = \frac{2}{B \ell}(V - V_0) = 3.33\ \text{m}\,\text{s}^{-1}$$ It is noted that, in steady-state conditions, the current returns to the value $i_0$.
 
 **Topic:** [[Magnetism]], [[Rotational Dynamics]], [[Electromagnetic Induction]]
 **Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Wheel (object)|Wheel]], [[Battery (object)|Battery]], [[Block (object)|Block]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Wheel (object)|Wheel]], [[Battery (object)|Battery]], [[Block (object)|Block]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1fK3L6uika0gScRj0cqfcTLsPwyxm_Una/view)
 **Answer:** **3.33 m/s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1fK3L6uika0gScRj0cqfcTLsPwyxm_Una/view)
 
@@ -633,7 +546,7 @@ $$v' = \frac{2 V_0}{B \ell} = \frac{M g R}{B^2 \ell^2} = 6.67\ \text{m}\,\text{s
 **Topic:** [[Magnetism]], [[Rotational Dynamics]], [[Electromagnetic Induction]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Wheel (object)|Wheel]], [[Block (object)|Block]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Wheel (object)|Wheel]], [[Block (object)|Block]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1fK3L6uika0gScRj0cqfcTLsPwyxm_Una/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1fK3L6uika0gScRj0cqfcTLsPwyxm_Una/view)
 
@@ -647,7 +560,7 @@ $$v' = \frac{2 V_0}{B \ell} = \frac{M g R}{B^2 \ell^2} = 6.67\ \text{m}\,\text{s
 **Topic:** [[Magnetism]], [[Rotational Dynamics]], [[Electromagnetic Induction]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Wheel (object)|Wheel]], [[Block (object)|Block]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Wheel (object)|Wheel]], [[Block (object)|Block]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1fK3L6uika0gScRj0cqfcTLsPwyxm_Una/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1fK3L6uika0gScRj0cqfcTLsPwyxm_Una/view)
 
@@ -698,24 +611,15 @@ Liceo Scientifico “E. Medi” di Senigallia
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem no. 6.
-As already mentioned, under conditions of constant speed the torque of the magnetic forces balances the torque of the tension and therefore the current takes the value $i_0$ calculated in point 1 both going up and going down.
-The temperature variation is proportional to the heat developed by the Joule effect and therefore proportional to $i^2$ and to the rotation period. Consequently, the heating in one turn will be greater when the speed is lower.
-Since
-$$\frac{v}{v'} = \frac{V - V_0}{V_0}$$ for $V > 2 V_0$ the speed is greater going up and the heating is greater going down; vice versa for $2 V_0 < V < V_0$, as happens with the assigned numerical values.
-NOTE: The problem was developed from an idea by Andrea Stefanini of the I.T.I. of Livorno, to whom the Olympiad Group extends heartfelt thanks for the collaboration.
-Material produced by the group
-OLYMPIADS
-PROJECT
-OLYMPIAD PROJECT
-Secretariat of the Italian Physics Olympiads at Liceo Scientifico “U. Morin”
-VENEZIA MESTRE fax: 041.584.1272 e-mail: olifis@libero.it
+Question No. 6. As already mentioned, at constant speed, the moment of the magnetic forces balances the moment of the tension, and therefore the current takes the value $i_0$ calculated in point 1 both on the ascent and on the descent. The temperature change is proportional to the heat generated by Joule effect and therefore proportional to $i^2$ and to the rotation period. Consequently, the heating over one revolution will be greater when the speed is lower. Since $$\frac{v}{v'} = \frac{V - V_0}{V_0}$$ for $V > 2 V_0$, the speed is greater on the ascent and the heating is greater on the descent; conversely, for $2 V_0 < V < V_0$, as is the case with the assigned numerical values. NOTE: The problem was developed from an idea by Andrea Stefanini of the I.T.I. of Livorno, to whom the Olimpiadi Group extends its sincere thanks for the collaboration. Material produced by the OLIMPIADI GROUP PROGETTO PROGETTO OLIMPIADI Secretariat of the Italian Physics Olympiads at the “U. Morin” Scientific High School, VENEZIA MESTRE fax: 041.584.1272 e-mail: olifis@libero.it
 
- Zanichelli publisher
+Zanichelli Publisher
 
-The National Competition is carried out with the support of
-Ministry of Education, Universities and Research
-Municipality of Senigallia
-Liceo Scientifico “E. Medi” of Senigallia
+The National Competition is held with the support of the Ministry of Education, University and Research, Comune di Senigallia, and Liceo Scientifico “E. Medi” in Senigallia.
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1fK3L6uika0gScRj0cqfcTLsPwyxm_Una/view)
+**Topic:** [[Magnetism]], [[Rotational Dynamics]], [[Thermodynamics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Wheel (object)|Wheel]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1fK3L6uika0gScRj0cqfcTLsPwyxm_Una/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1fK3L6uika0gScRj0cqfcTLsPwyxm_Una/view)

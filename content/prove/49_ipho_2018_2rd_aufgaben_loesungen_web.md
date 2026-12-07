@@ -11,6 +11,12 @@ cluster: Fluidi
 n_problemi: '3'
 generator: llm-extracted
 tags:
+  - topic/newtonian-mechanics
+  - topic/fluid-mechanics
+  - topic/modern-quantum-physics
+  - topic/magnetism
+  - topic/electromagnetism
+  - topic/thermodynamics
   - kg/prova
   - anno/2018
   - paese/Deutschland

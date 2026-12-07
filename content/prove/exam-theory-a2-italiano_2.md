@@ -118,11 +118,7 @@ qeff =
 
 <div class="qlang-split" data-lang="en"></div>
 
-Theory
-A2-1
-Italian (Italy)
-The following table shows the results of the calculations:
-Part A. The electrostatic potential on the ring axis. (a) the number of days
+Theory A2-1 Italian (Italy) Electrostatic Lenses (10 points) Part A. The Electrostatic Potential on the Axis of the Ring. (1 point)
 A.1 (0.3 pt)
 
 $\Phi(z$) =
@@ -135,16 +131,13 @@ A.3 (0.2 pt)
 
 F(z) =
 
-Look for the right answer:
-q< 0
-o
-q> 0.
+Circle the correct answer: q < 0 or q > 0.
 A.4 (0.1 pt)
 
 ω=
 
 Part B. Electrostatic potential in the plane of the ring (1.7 points)
-B.1 (1.5 pt)
+B.1 (1.5 pts)
 
 β=
 
@@ -152,62 +145,41 @@ B.2 (0.2 pt)
 
 F(r) =
 
-Look for the right answer:
-q< 0
-o
-q> 0.
-Part C. The focal length of the idealized electrostatic lens: instantaneous charging process (2.3 points)
-C.1 (1.3 pt)
+Circle the correct answer: q < 0 or q > 0. Part C. The focal length of the idealized electrostatic lens: instantaneous charging process (2.3 points)
+C.1 (1.3 pts)
 
 f=
 
-Theory
-A2-2
-Italian (Italy)
+Theory A2-2 Italian (Italy)
 C.2 (0.8 pt)
 
 c=
 
-C.3 (0.2 pt)
+C.3 (0.2 pts)
 
-Look for the right answer. The thin-lens equation is:
-valid
-or
-not valid.
-The following is the list of the following: The ring as a condenser (3 points)
-D.1 (2.0 pt)
+Circle the correct answer. The thin-lens equation is: valid or not valid. Part D. The ring as a capacitor (3 points)
+D.1 (2.0 pts)
 
 C=
 
-Theory
-A2-3
-Italian (Italy)
+Theory A2-3 Italian (Italy)
 D.2 (1.0 pt)
 
-For $-d$
-2v< t< d
-2v,
-q(t) =
+For $-d$ 2v< t< d 2v, q(t) =
 
-For t> d
-2v,
-q(t) =
+For t > d 2v, q(t) =
 
 q0 =
 
-Load on the ring as a function of time:
-Part E. The focal length of a more realistic lens: non-instant loading process (2
-(point)
+Charge on the ring as a function of time: Part E. Focal length of a more realistic lens: non-instantaneous charging process (2 points)
 E.1 (1.7 pt)
 
 f=
 
-Theory
-A2-4
-Italian (Italy)
+Theory A2-4 Italian (Italy)
 E.2 (0.3 pt)
 
-What is this?
+qeff =
 
 **Topic:** [[Electrostatics]], [[Oscillations & Waves]], [[Geometric Optics]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Electric Potential Method (metodo)|Electric Potential Method]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]]

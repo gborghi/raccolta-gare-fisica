@@ -64,7 +64,7 @@ If the length of the solution container is $L = 0.15 \text{ m}$, by which angle 
 **Topic:** [[Wave Optics]]
 **Metodi:** [[Superposition Principle (metodo)|Superposition Principle]], [[Wave Equation (metodo)|Wave Equation]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -79,11 +79,11 @@ Se la lunghezza del contenitore di soluzione è $L = 0.15 \text{ m}$, a quale an
 **Topic:** [[Wave Optics]]
 **Metodi:** [[Superposition Principle (metodo)|Superposition Principle]], [[Wave Equation (metodo)|Wave Equation]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OPhO 2024 — Open — Quesito 3" data-tags="kg/prova,paese/International,comp/OPhO,topic/fluid-mechanics,argomento/fluidi,difficolta/4,multidisciplina/mono,object/ball"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OPhO 2024 — Open — Quesito 3" data-tags="kg/prova,paese/International,comp/OPhO,topic/fluid-mechanics,argomento/fluidi,difficolta/4,multidisciplina/mono,object/ball,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -110,15 +110,15 @@ where $A, B, C, D, E, F$ are all nonzero integers, $\gcd(A, B, C, D, E, F) = 1$,
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Ball Drop.** Una palla con densità uniforme $\rho_b$ viene posizionata sulla superficie di una piscina con profondità $d$ e densità liquida $\rho_p < \rho_b$. Un'altra palla identica viene sollevata a una altezza $h$ sopra la piscina, e poi entrambe le palle vengono rilasciate allo stesso tempo. Per poter raggiungere contemporaneamente il fondo della piscina, occorre soddisfare la condizione $d = nh$ per un $n$ senza dimensioni che dipende dai valori di $\rho_p$ e $\rho_b$. Se definiamo
+**Caduta di una sfera.** Una sfera a densità uniforme $\rho_b$ viene posta sulla superficie di una piscina con profondità $d$ e densità del liquido $\rho_p < \rho_b$. Un'altra sfera identica viene sollevata a un'altezza $h$ sopra la piscina, dopodiché entrambe le sfere vengono rilasciate contemporaneamente. Affinché entrambe le sfere tocchino il fondo della piscina nello stesso istante, deve essere soddisfatta la condizione $d = nh$ per un certo $n$ adimensionale che dipende dai valori di $\rho_p$ e $\rho_b$. Se definiamo
 
 $$r = \frac{\rho_b - \rho_p}{\rho_b}$$
 
-Quindi possiamo esprimere $n$ come
+allora possiamo esprimere $n$ come
 
 $$n = \frac{A r^3 + B r^2 + C r}{D r^2 + E r + F}$$
 
-in cui $A, B, C, D, E, F$ sono tutti numeri interi non zero, $\gcd(A, B, C, D, E, F) = 1$ e $A > 0$. Che cos'è $A + B + C + D + E + F$? Potreste supporre che le uniche forze presenti siano la gravità e la forza galleggiante della piscina. La palla aerea conserva tutta la sua energia quando entra nella piscina.
+dove $A, B, C, D, E, F$ sono tutti gli interi non nulli, $\gcd(A, B, C, D, E, F) = 1$ e $A > 0$. Che cos'è $A + B + C + D + E + F$? Si può supporre che le uniche forze presenti siano la gravità e la spinta di Archimede esercitata dalla piscina. La palla in volo conserva tutta la sua energia quando entra in piscina.
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1KrrudlWdKwNcn8EOK2Ad9hmpYkG9ViCH/view)
 **Risposta:** **1**
@@ -130,7 +130,7 @@ in cui $A, B, C, D, E, F$ sono tutti numeri interi non zero, $\gcd(A, B, C, D, E
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OPhO 2024 — Open — Quesito 4" data-tags="kg/prova,paese/International,comp/OPhO,topic/electromagnetism,argomento/elettromagnetismo,difficolta/4,multidisciplina/mono,object/solenoid,object/wire"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OPhO 2024 — Open — Quesito 4" data-tags="kg/prova,paese/International,comp/OPhO,topic/electromagnetism,argomento/elettromagnetismo,difficolta/4,multidisciplina/mono,object/solenoid,object/wire,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -165,7 +165,7 @@ La cosmonauta Carla ha un nucleo con le stesse dimensioni del solenoide. Il nucl
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OPhO 2024 — Open — Quesito 5" data-tags="kg/prova,paese/International,comp/OPhO,topic/gravitation,argomento/gravitazione-e-astrofisica,difficolta/4,multidisciplina/mono,object/projectile,object/planet"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OPhO 2024 — Open — Quesito 5" data-tags="kg/prova,paese/International,comp/OPhO,topic/gravitation,argomento/gravitazione-e-astrofisica,difficolta/4,multidisciplina/mono,object/projectile,object/planet,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -196,7 +196,7 @@ Un cannone è fissato sulla parte superiore di una piattaforma di altezza $R = 6
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="OPhO 2024 — Open — Quesito 6" data-tags="kg/prova,paese/International,comp/OPhO,topic/newtonian-mechanics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/inclined-plane,object/block"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="OPhO 2024 — Open — Quesito 6" data-tags="kg/prova,paese/International,comp/OPhO,topic/newtonian-mechanics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/inclined-plane,object/block,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -227,7 +227,7 @@ Un cannone è fissato sulla parte superiore di una piattaforma di altezza $R = 6
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="OPhO 2024 — Open — Quesito 7" data-tags="kg/prova,paese/International,comp/OPhO,topic/oscillations-waves,argomento/onde-e-oscillazioni,difficolta/4,multidisciplina/mono,object/block"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="OPhO 2024 — Open — Quesito 7" data-tags="kg/prova,paese/International,comp/OPhO,topic/oscillations-waves,argomento/onde-e-oscillazioni,difficolta/4,multidisciplina/mono,object/block,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -258,7 +258,7 @@ Un cannone è fissato sulla parte superiore di una piattaforma di altezza $R = 6
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="OPhO 2024 — Open — Quesito 8" data-tags="kg/prova,paese/International,comp/OPhO,topic/nuclear-particle-physics,argomento/fisica-moderna,difficolta/4,multidisciplina/mono,object/nucleus"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="OPhO 2024 — Open — Quesito 8" data-tags="kg/prova,paese/International,comp/OPhO,topic/nuclear-particle-physics,argomento/fisica-moderna,difficolta/4,multidisciplina/mono,object/nucleus,topic/nuclear-e-particle-physics,topic/special-relativity"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -307,7 +307,7 @@ $$m_p = 938.27 \text{ MeV}/c^2, \qquad m_n = 939.57 \text{ MeV}/c^2, \qquad m_\a
 **Topic:** [[Wave Optics]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -320,11 +320,11 @@ $$m_p = 938.27 \text{ MeV}/c^2, \qquad m_n = 939.57 \text{ MeV}/c^2, \qquad m_\a
 **Topic:** [[Wave Optics]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="OPhO 2024 — Open — Quesito 10" data-tags="kg/prova,paese/International,comp/OPhO,topic/rotational-dynamics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/pendulum,object/rod"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="OPhO 2024 — Open — Quesito 10" data-tags="kg/prova,paese/International,comp/OPhO,topic/rotational-dynamics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/pendulum,object/rod,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -350,11 +350,11 @@ The pendulum initially is given a small angular velocity counterclockwise and is
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Pendolo motore 1.** Un pendolo è costituito da una barra senza massa di lunghezza $l = 0.5000 \text{ m}$ e da una massa puntaria $m = 15.00 \text{ kg}$ appesa ad una estremità. L'angolo tra l'asta e la verticale è $\theta$. Un motore collegato al pivot fornisce una coppia. Il valore massimo di questa coppia è a seconda dell'angolo e viene dato da:
+**Pendolo motorizzato 1.** Un pendolo è costituito da una sbarra priva di massa di lunghezza $l = 0.5000 \text{ m}$ e da una massa puntiforme $m = 15.00 \text{ kg}$ sospesa a un'estremità. L'angolo tra la sbarra e la verticale è $\theta$. Un motore collegato al fulcro fornisce una coppia. Il valore massimo di questa coppia dipende dall'angolo ed è dato da
 
 $$\tau(\theta) = \frac{1 + \cos\theta}{2}\,\tau_0 \quad \text{for } 0 \le \theta \le 90^\circ.$$
 
-All'inizio il pendolo ha una velocità angolare di piccola velocità contro il senso orario e si trova a $\theta = 0$. La massa è estremamente sensibile e non tollerano alte velocità. Pertanto, supponiamo che il motore fornisca sempre la coppia sufficiente per la massa a muoversi a una velocità costante trascurabilmente piccola. Qual è il valore minimo di $\tau_0$ necessario affinché il pendolo raggiunga infine $\theta = 90^\circ$?
+Inizialmente, al pendolo viene impressa una piccola velocità angolare antioraria e si trova in $\theta = 0$. La massa è estremamente sensibile e non può tollerare alte velocità. Pertanto, si assuma che il motore fornisca sempre esattamente la coppia necessaria affinché la massa si muova a una velocità costante trascurabilmente piccola. Qual è il valore minimo di $\tau_0$ necessario affinché il pendolo raggiunga infine $\theta = 90^\circ$?
 
 ![[OPhO_2024_Open_p6_f1.png]]
 *Figura 1: Pendolo motorizzato*
@@ -369,7 +369,7 @@ All'inizio il pendolo ha una velocità angolare di piccola velocità contro il s
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="OPhO 2024 — Open — Quesito 11" data-tags="kg/prova,paese/International,comp/OPhO,topic/rotational-dynamics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/pendulum,object/rod"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="OPhO 2024 — Open — Quesito 11" data-tags="kg/prova,paese/International,comp/OPhO,topic/rotational-dynamics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/pendulum,object/rod,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -400,7 +400,7 @@ All'inizio il pendolo ha una velocità angolare di piccola velocità contro il s
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="OPhO 2024 — Open — Quesito 12" data-tags="kg/prova,paese/International,comp/OPhO,topic/rotational-dynamics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/pendulum,object/rod"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="OPhO 2024 — Open — Quesito 12" data-tags="kg/prova,paese/International,comp/OPhO,topic/rotational-dynamics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/pendulum,object/rod,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -431,7 +431,7 @@ All'inizio il pendolo ha una velocità angolare di piccola velocità contro il s
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="OPhO 2024 — Open — Quesito 13" data-tags="kg/prova,paese/International,comp/OPhO,topic/gravitation,argomento/gravitazione-e-astrofisica,difficolta/4,multidisciplina/multi,object/disk,object/planet"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="OPhO 2024 — Open — Quesito 13" data-tags="kg/prova,paese/International,comp/OPhO,topic/gravitation,argomento/gravitazione-e-astrofisica,difficolta/4,multidisciplina/multi,object/disk,object/planet,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -458,15 +458,15 @@ Now suppose we model a planet as a uniform density disk. The issue with this is 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Oscillazioni gravitazionali 1.** Vi viene data la distribuzione di cariche su un ellissoide conduttivo descritto dall'equazione
+**Oscillazioni gravitazionali 1.** È data la distribuzione di carica su un ellissoide conduttore descritto dall'equazione
 
 $$\frac{x^2}{a^2} + \frac{y^2}{b^2} + \frac{z^2}{c^2} = 1$$
 
-Se indichiamo la sua carica totale con $q$, la densità di carica superficiale $\sigma$ viene data da
+Se indichiamo con $q$ la sua carica totale, la densità di carica superficiale $\sigma$ è data da
 
 $$\sigma = \frac{q}{4\pi abc}\left(\frac{x^2}{a^4} + \frac{y^2}{b^4} + \frac{z^2}{c^4}\right)^{-1/2}$$
 
-Supponiamo di modellare un pianeta come un disco di densità uniforme. Il problema è che tutti i margini sarebbero stati trascinati verso il centro (non "in basso"). In quanto segue, supponiamo che il disco abbia un raggio fisso $R$ e un'altezza $h \ll R$. Questo si verifica a costo che persone diverse sentano "constanti" gravitazionali diverse verso il basso. Considerate la distribuzione di densità del disco $\rho = \rho(r)$ in modo tale che le persone che vi abitano sentano solo un'attrazione gravitazionale verso il basso. Qual è il rapporto $\rho\!\left(\frac{R}{3}\right) / \rho\!\left(\frac{2R}{3}\right)$?
+Ora supponiamo di modellizzare un pianeta come un disco di densità uniforme. Il problema di questo approccio è che tutti coloro che si trovano ai bordi verrebbero attratti verso il centro (non "verso il basso"). Nel seguito, supponiamo che il disco abbia un raggio fisso $R$ e un'altezza $h \ll R$. Ciò comporta che persone diverse avvertano diverse "costanti" gravitazionali verso il basso. Si consideri la distribuzione di densità del disco $\rho = \rho(r)$ tale che le persone che vi vivono avvertirebbero solo una forza gravitazionale diretta verso il basso. Qual è il rapporto $\rho\!\left(\frac{R}{3}\right) / \rho\!\left(\frac{2R}{3}\right)$?
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1KrrudlWdKwNcn8EOK2Ad9hmpYkG9ViCH/view)
 **Risposta:** **0.7905694**
@@ -509,7 +509,7 @@ Supponiamo di modellare un pianeta come un disco di densità uniforme. Il proble
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="OPhO 2024 — Open — Quesito 15" data-tags="kg/prova,paese/International,comp/OPhO,topic/gravitation,argomento/gravitazione-e-astrofisica,difficolta/4,multidisciplina/multi,object/disk,object/ball"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="OPhO 2024 — Open — Quesito 15" data-tags="kg/prova,paese/International,comp/OPhO,topic/gravitation,argomento/gravitazione-e-astrofisica,difficolta/4,multidisciplina/multi,object/disk,object/ball,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -528,11 +528,19 @@ Supponiamo di modellare un pianeta come un disco di densità uniforme. Il proble
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Oscillazioni gravitazionali 3.** Ora immagina che perforiamo un foro nel disco a una distanza $r_0 = \frac{R}{3}$ e facciamo cadere una pallina attraverso di esso. In secondi, qual è il periodo delle sue oscillazioni? Trascura la resistenza dell'aria.
+**Oscillazioni gravitazionali 3.** Ora immagina di praticare un foro attraverso il disco a una distanza $r_0 = \frac{R}{3}$ e di far cadere una palla attraverso di esso. In secondi, qual è il periodo della sua oscillazione? Trascura l'attrito dell'aria.
 
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1KrrudlWdKwNcn8EOK2Ad9hmpYkG9ViCH/view)
 **Risposta:** **2106.6 s**
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="OPhO 2024 — Open — Quesito 16" data-tags="kg/prova,paese/International,comp/OPhO,topic/geometric-optics,argomento/ottica,difficolta/4,multidisciplina/multi,object/tank-container,object/mirror,object/photon"></span>
+**Topic:** [[Gravitation]], [[Oscillations & Waves]]
+**Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Differential Equations (metodo)|Differential Equations]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Disk (object)|Disk]], [[Ball (object)|Ball]]
+
+
+
+<span class="atom-split" id="q16" data-atom="q16" data-title="OPhO 2024 — Open — Quesito 16" data-tags="kg/prova,paese/International,comp/OPhO,topic/geometric-optics,argomento/ottica,difficolta/4,multidisciplina/multi,object/tank-container,object/mirror,object/photon,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -546,7 +554,7 @@ Supponiamo di modellare un pianeta come un disco di densità uniforme. Il proble
 **Topic:** [[Geometric Optics]], [[Fluid Mechanics]]
 **Metodi:** [[Ray Tracing (metodo)|Ray Tracing]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Mirror (object)|Mirror]], [[Photon (object)|Photon]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Mirror (object)|Mirror]], [[Photon (object)|Photon]]
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -559,11 +567,11 @@ Un grande pozzo cilindrico, con un raggio di $1 \text{ m}$ e una profondità mol
 **Topic:** [[Geometric Optics]], [[Fluid Mechanics]]
 **Metodi:** [[Ray Tracing (metodo)|Ray Tracing]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Mirror (object)|Mirror]], [[Photon (object)|Photon]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Mirror (object)|Mirror]], [[Photon (object)|Photon]]
 
 
 
-<span class="atom-split" id="q17" data-atom="q17" data-title="OPhO 2024 — Open — Quesito 17" data-tags="kg/prova,paese/International,comp/OPhO,topic/kinetic-theory,argomento/termodinamica,difficolta/4,multidisciplina/multi,object/gas,object/tank-container"></span>
+<span class="atom-split" id="q17" data-atom="q17" data-title="OPhO 2024 — Open — Quesito 17" data-tags="kg/prova,paese/International,comp/OPhO,topic/kinetic-theory,argomento/termodinamica,difficolta/4,multidisciplina/multi,object/gas,object/tank-container,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -578,7 +586,7 @@ Un grande pozzo cilindrico, con un raggio di $1 \text{ m}$ e una profondità mol
 **Topic:** [[Kinetic Theory]], [[Electrostatics]]
 **Metodi:** [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Statistical Averaging (metodo)|Statistical Averaging]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -592,7 +600,7 @@ Un grande pozzo cilindrico, con un raggio di $1 \text{ m}$ e una profondità mol
 **Topic:** [[Kinetic Theory]], [[Electrostatics]]
 **Metodi:** [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Statistical Averaging (metodo)|Statistical Averaging]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 
 
 
@@ -627,7 +635,7 @@ Un servizio legale nel ping-pong richiede che la palla rimbalzi su un lato del t
 
 
 
-<span class="atom-split" id="q19" data-atom="q19" data-title="OPhO 2024 — Open — Quesito 19" data-tags="kg/prova,paese/International,comp/OPhO,topic/newtonian-mechanics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/ball"></span>
+<span class="atom-split" id="q19" data-atom="q19" data-title="OPhO 2024 — Open — Quesito 19" data-tags="kg/prova,paese/International,comp/OPhO,topic/newtonian-mechanics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/ball,topic/mathematics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -654,7 +662,7 @@ Un servizio legale nel ping-pong richiede che la palla rimbalzi su un lato del t
 
 
 
-<span class="atom-split" id="q20" data-atom="q20" data-title="OPhO 2024 — Open — Quesito 20" data-tags="kg/prova,paese/International,comp/OPhO,topic/geometric-optics,argomento/ottica,difficolta/4,multidisciplina/mono"></span>
+<span class="atom-split" id="q20" data-atom="q20" data-title="OPhO 2024 — Open — Quesito 20" data-tags="kg/prova,paese/International,comp/OPhO,topic/geometric-optics,argomento/ottica,difficolta/4,multidisciplina/mono,topic/mathematics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -691,7 +699,7 @@ La coordinata verticale del punto più alto della curva osservata è $-1.5 \text
 
 
 
-<span class="atom-split" id="q21" data-atom="q21" data-title="OPhO 2024 — Open — Quesito 21" data-tags="kg/prova,paese/International,comp/OPhO,topic/geometric-optics,argomento/ottica,difficolta/4,multidisciplina/mono,object/tank-container"></span>
+<span class="atom-split" id="q21" data-atom="q21" data-title="OPhO 2024 — Open — Quesito 21" data-tags="kg/prova,paese/International,comp/OPhO,topic/geometric-optics,argomento/ottica,difficolta/4,multidisciplina/mono,object/tank-container,topic/mathematics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -712,7 +720,7 @@ $$\int \frac{1}{\sqrt{x^2 - 1}}\,dx = \cosh^{-1}(x) + C$$
 **Topic:** [[Geometric Optics]], [[Mathematics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Ray Tracing (metodo)|Ray Tracing]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -732,7 +740,7 @@ $$\int \frac{1}{\sqrt{x^2 - 1}}\,dx = \cosh^{-1}(x) + C$$
 **Topic:** [[Geometric Optics]], [[Mathematics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Ray Tracing (metodo)|Ray Tracing]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 
 
 
@@ -823,7 +831,7 @@ Follin ha sviluppato un nuovo filamento rivoluzionario per lampadine. Il filamen
 
 
 
-<span class="atom-split" id="q25" data-atom="q25" data-title="OPhO 2024 — Open — Quesito 25" data-tags="kg/prova,paese/International,comp/OPhO,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/4,multidisciplina/multi,object/particle-beam,object/slit,object/screen"></span>
+<span class="atom-split" id="q25" data-atom="q25" data-title="OPhO 2024 — Open — Quesito 25" data-tags="kg/prova,paese/International,comp/OPhO,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/4,multidisciplina/multi,object/particle-beam,object/slit,object/screen,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -852,7 +860,7 @@ Un raggio uniforme di neutroni freddi (i neutroni hanno massa $m = 1.67 \times 1
 
 
 
-<span class="atom-split" id="q26" data-atom="q26" data-title="OPhO 2024 — Open — Quesito 26" data-tags="kg/prova,paese/International,comp/OPhO,topic/kinetic-theory,argomento/termodinamica,difficolta/4,multidisciplina/multi,object/gas,object/tank-container"></span>
+<span class="atom-split" id="q26" data-atom="q26" data-title="OPhO 2024 — Open — Quesito 26" data-tags="kg/prova,paese/International,comp/OPhO,topic/kinetic-theory,argomento/termodinamica,difficolta/4,multidisciplina/multi,object/gas,object/tank-container,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -869,7 +877,7 @@ where $p$ is the pressure of the gas, $m$ is the mass of the gas molecules, $k_B
 **Topic:** [[Kinetic Theory]], [[Thermodynamics]]
 **Metodi:** [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]], [[Differential Equations (metodo)|Differential Equations]], [[Ideal Gas Law (metodo)|Ideal Gas Law]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -885,11 +893,11 @@ dove $p$ è la pressione del gas, $m$ è la massa delle molecole del gas, $k_B$ 
 **Topic:** [[Kinetic Theory]], [[Thermodynamics]]
 **Metodi:** [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]], [[Differential Equations (metodo)|Differential Equations]], [[Ideal Gas Law (metodo)|Ideal Gas Law]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 
 
 
-<span class="atom-split" id="q27" data-atom="q27" data-title="OPhO 2024 — Open — Quesito 27" data-tags="kg/prova,paese/International,comp/OPhO,topic/fluid-mechanics,argomento/fluidi,difficolta/4,multidisciplina/multi,object/cylinder,object/gas,object/block"></span>
+<span class="atom-split" id="q27" data-atom="q27" data-title="OPhO 2024 — Open — Quesito 27" data-tags="kg/prova,paese/International,comp/OPhO,topic/fluid-mechanics,argomento/fluidi,difficolta/4,multidisciplina/multi,object/cylinder,object/gas,object/block,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -918,7 +926,7 @@ dove $p$ è la pressione del gas, $m$ è la massa delle molecole del gas, $k_B$ 
 
 
 
-<span class="atom-split" id="q28" data-atom="q28" data-title="OPhO 2024 — Open — Quesito 28" data-tags="kg/prova,paese/International,comp/OPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/4,multidisciplina/multi,object/rod,object/membrane,object/point-charge"></span>
+<span class="atom-split" id="q28" data-atom="q28" data-title="OPhO 2024 — Open — Quesito 28" data-tags="kg/prova,paese/International,comp/OPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/4,multidisciplina/multi,object/rod,object/membrane,object/point-charge,topic/oscillations-e-waves,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -947,7 +955,7 @@ dove $p$ è la pressione del gas, $m$ è la massa delle molecole del gas, $k_B$ 
 
 
 
-<span class="atom-split" id="q29" data-atom="q29" data-title="OPhO 2024 — Open — Quesito 29" data-tags="kg/prova,paese/International,comp/OPhO,topic/special-relativity,argomento/fisica-moderna,difficolta/4,multidisciplina/multi,object/sphere"></span>
+<span class="atom-split" id="q29" data-atom="q29" data-title="OPhO 2024 — Open — Quesito 29" data-tags="kg/prova,paese/International,comp/OPhO,topic/special-relativity,argomento/fisica-moderna,difficolta/4,multidisciplina/multi,object/sphere,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -980,7 +988,7 @@ dove $p$ è la pressione del gas, $m$ è la massa delle molecole del gas, $k_B$ 
 
 
 
-<span class="atom-split" id="q30" data-atom="q30" data-title="OPhO 2024 — Open — Quesito 30" data-tags="kg/prova,paese/International,comp/OPhO,topic/rotational-dynamics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/wheel,object/rope-string"></span>
+<span class="atom-split" id="q30" data-atom="q30" data-title="OPhO 2024 — Open — Quesito 30" data-tags="kg/prova,paese/International,comp/OPhO,topic/rotational-dynamics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/wheel,object/rope-string,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -995,7 +1003,7 @@ dove $p$ è la pressione del gas, $m$ è la massa delle molecole del gas, $k_B$ 
 **Topic:** [[Rotational Dynamics]], [[Newtonian Mechanics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Differential Equations (metodo)|Differential Equations]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Wheel (object)|Wheel]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Wheel (object)|Wheel]], [[Rope-String (object)|Rope/String]]
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1009,11 +1017,11 @@ dove $p$ è la pressione del gas, $m$ è la massa delle molecole del gas, $k_B$ 
 **Topic:** [[Rotational Dynamics]], [[Newtonian Mechanics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Differential Equations (metodo)|Differential Equations]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Wheel (object)|Wheel]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Wheel (object)|Wheel]], [[Rope-String (object)|Rope/String]]
 
 
 
-<span class="atom-split" id="q31" data-atom="q31" data-title="OPhO 2024 — Open — Quesito 31" data-tags="kg/prova,paese/International,comp/OPhO,topic/electromagnetic-induction,argomento/elettromagnetismo,difficolta/4,multidisciplina/multi,object/solenoid,object/resistor,object/spring"></span>
+<span class="atom-split" id="q31" data-atom="q31" data-title="OPhO 2024 — Open — Quesito 31" data-tags="kg/prova,paese/International,comp/OPhO,topic/electromagnetic-induction,argomento/elettromagnetismo,difficolta/4,multidisciplina/multi,object/solenoid,object/resistor,object/spring,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1042,7 +1050,7 @@ Un solenoide funziona anche come una molla di costante elastica $k = 50 \text{ N
 
 
 
-<span class="atom-split" id="q32" data-atom="q32" data-title="OPhO 2024 — Open — Quesito 32" data-tags="kg/prova,paese/International,comp/OPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/4,multidisciplina/mono,object/rope-string"></span>
+<span class="atom-split" id="q32" data-atom="q32" data-title="OPhO 2024 — Open — Quesito 32" data-tags="kg/prova,paese/International,comp/OPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/4,multidisciplina/mono,object/rope-string,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1055,7 +1063,7 @@ Un solenoide funziona anche come una molla di costante elastica $k = 50 \text{ N
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Calculus-Integration (metodo)|Calculus-Integration]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1067,11 +1075,11 @@ Un solenoide funziona anche come una molla di costante elastica $k = 50 \text{ N
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Calculus-Integration (metodo)|Calculus-Integration]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 
 
 
-<span class="atom-split" id="q33" data-atom="q33" data-title="OPhO 2024 — Open — Quesito 33" data-tags="kg/prova,paese/International,comp/OPhO,topic/kinetic-theory,argomento/termodinamica,difficolta/4,multidisciplina/multi"></span>
+<span class="atom-split" id="q33" data-atom="q33" data-title="OPhO 2024 — Open — Quesito 33" data-tags="kg/prova,paese/International,comp/OPhO,topic/kinetic-theory,argomento/termodinamica,difficolta/4,multidisciplina/multi,topic/mathematics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1127,7 +1135,7 @@ Un solenoide funziona anche come una molla di costante elastica $k = 50 \text{ N
 
 
 
-<span class="atom-split" id="q35" data-atom="q35" data-title="OPhO 2024 — Open — Quesito 35" data-tags="kg/prova,paese/International,comp/OPhO,topic/newtonian-mechanics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/projectile"></span>
+<span class="atom-split" id="q35" data-atom="q35" data-title="OPhO 2024 — Open — Quesito 35" data-tags="kg/prova,paese/International,comp/OPhO,topic/newtonian-mechanics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/projectile,topic/mathematics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1147,7 +1155,7 @@ Un solenoide funziona anche come una molla di costante elastica $k = 50 \text{ N
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Un Flappy Bird stanco.** Un Flappy Bird può saltare più volte in aria. Ogni volta che salta in aria, può cambiare improvvisamente velocità e direzione. Per ogni salto, l'uccello può decidere quando saltare e in quale direzione. Tra i salti, l'uccello cade liberamente sotto l'effetto della gravità, che lo tira giù con accelerazione $g$. Diciamo che il nostro Flappy Bird stanco parte dalla scogliera di altezza $H$ con la velocità di salto $V[1] = V_0$. I salti successivi in aria hanno velocità decrescenti, cioè il salto $n$-esimo ha velocità $V[n] = V_0/n$ ($n > 1$). Questo maestoso animale vietnamita vuole percorrere orizzontalmente la distanza più grande possibile prima di atterrare a terra. Trova la distanza orizzontale massima che l'uccello può percorrere (indicata come $L$ nella figura seguente) in metri, dato che $H = 100 \text{ m}$ e $V_0 = 10 \text{ m/s}$. Si noti che ogni velocità di salto è la velocità totale dell'uccello dopo il salto (piuttosto che, ad esempio, ottenuta sommando la sua velocità prima del salto).
+**A Tired Flappy Bird.** A flappy bird can jump multiple times in the air. Ogni volta che salta in aria, può cambiare improvvisamente velocità e direzione. Per ogni salto, l'uccello può decidere quando saltare e in quale direzione. Tra i salti, l'uccello cade liberamente sotto la gravità, che lo tira giù all'accelerazione $g$. Say, our tired flappy bird starts off the cliff of height $H$ with the jumping velocity $V[1] = V_0$. I successivi salti in aria hanno velocità diminuenti, cioè il salto $n$-th ha velocità $V[n] = V_0/n$ ($n > 1$). Questo maestoso animale vietnamita vuole viaggiare il più lontano possibile orizzontalmente prima di atterrare a terra. Trova la distanza orizzontale massima che l'uccello può percorrere (indicata come $L$ nella figura seguente) in metri, dato che $H = 100 \text{ m}$ e $V_0 = 10 \text{ m/s}$. Si noti che ogni velocità di salto è la velocità totale dell'uccello dopo il salto (piuttosto che ad esempio aggiungendo la sua velocità prima del salto).
 
 ![[OPhO_2024_Open_p11_f2.png]]
 

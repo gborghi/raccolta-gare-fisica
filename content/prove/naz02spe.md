@@ -60,40 +60,40 @@ Ora che hai preso confidenza con il pendolo fisico che ti è stato fornito, puoi
 
 <div class="qlang-split" data-lang="en"></div>
 
-*(AIF – Italian Physics Olympiad 2002 — National Competition, Senigallia, 18 April 2002 — Experimental problem)*
+*(AIF – Physics Olympiad 2002 — National Competition, Senigallia, 18 April 2002 — Experimental Problem)*
 
-**Compound pendulum used as a balance** — 130 points
+**Compound pendulum used as a scale** — 130 points
 
-In this task you are asked to use a ruler oscillating in a vertical plane, like a pendulum, to determine the unknown mass of a bolt nut. First, however, you must carry out some introductory parts [corresponding to points (1), (2) and (3)] to become familiar with the experimental apparatus.
+In this experiment, you are asked to use a rod that oscillates vertically, like a pendulum, to determine the unknown mass of a bolt nut. However, first you must carry out some introductory parts [corresponding to points (1), (2), and (3)] to become familiar with the experimental setup.
 
-**1.** Determine experimentally the period $T$ of the compound pendulum made of a drawing ruler and the bolt nut marked in white, as the distance $\ell$ of that nut from the suspension axis of the ruler is varied (take at least 7 points, including the most significant ones). Plot the experimental data on a Cartesian graph $T(\ell)$, drawing the curve that interpolates them.
+**1.** Experimentally determine the period $T$ of the compound pendulum made with a drawing ruler and the bolt nut marked in white, as the distance $\ell$ of the said nut from the suspension axis of the ruler varies (consider at least 7 points, including the most significant ones). Plot the experimental data on a Cartesian graph $T(\ell)$, drawing the curve that interpolates the said data.
 
-For the next two questions it may be useful to keep in mind the following theoretical note.
+For the two questions that follow, it may be helpful to bear in mind the following theoretical note.
 
-> *The fundamental law of rotational dynamics is: $M = I \times \alpha$, where $M$ is the resultant moment (torque) of the external forces applied to the rigid system considered, $I$ is the moment of inertia of the whole system (bear in mind that if the system consisted only of a point mass $m$ placed at a distance $r$ from the rotation axis, one would have $I = m \times r^2$); finally, $\alpha$ is the angular acceleration of the system.*
+*The fundamental equation of rotational dynamics is: $M = I \times \alpha$, where $M$ represents the resultant moment of the external forces applied to the rigid system under consideration, $I$ is the value of the moment of inertia of the entire system (note that if the latter consisted solely of a point mass $m$ located at a distance $r$ from the axis of rotation, then $I = m \times r^2$ would hold); finally, $\alpha$ is the angular acceleration of the system.*
 
-**2.** Consider the previous graph and determine the value of $T$ obtained by intersecting the vertical axis with the curve drawn there; then compare this value with the experimentally determined period $T_0$ of the unloaded ruler. Are they equal or not? Is there a theoretical reason why they should be equal?
+**2.** Consider the preceding graph and determine the value of $T$ obtained by intersecting the y-axis with the curve shown therein; then compare this value with the value of the discharge period $T_0$, determined experimentally. Are they equal or not? Is there a theoretical reason why they should be equal?
 
-**3.** Consider the previous graph again. It shows that there is a distance $\ell_1$ at which the period has the value $T_1 = T_0$. Check experimentally that, if you place the white nut at the distance $\ell_1$ from the oscillation axis, the period of the pendulum is equal to $T_0$. Find experimentally the period of the pendulum when you fix, at the same distance $\ell_1$, another nut with a mass different from that of the white nut. Justify theoretically what you have found with these two tests.
+**3.** Consider the previous graph again. It shows that there is a distance $\ell_1$ at which the period has a value $T_1 = T_0$. Experimentally verify that if you place the white weight at a distance $\ell_1$ from the axis of oscillation, the period of the pendulum is equal to $T_0$. Experimentally determine the value of the pendulum's period when you attach another weight, with a mass different from that of the white weight, at the same distance $\ell_1$. Theoretically justify what you found from these two tests.
 
-Now that you are familiar with the physical pendulum provided, you can use it to build a “*balance*” by following the instructions below.
+Now that you have become familiar with the physical pendulum that was provided to you, you can use it to create a “*balance*” following the instructions given below.
 
-**4.** Using the oscillating ruler together with the four nuts of known mass that you have been given, determine a suitable calibration curve $T(m)$ that allows you to obtain, with the best precision possible, the unknown mass of the nut marked in green.
+**4.** Using the oscillating bar together with the four nuts of known mass that have been provided to you, determine an appropriate calibration curve $T(m)$ that will allow you to obtain, with the best possible precision, the unknown mass of the nut marked in green.
 
-*NOTE: At every stage you must use all the precautions able to reduce experimental errors, describing them each time in your report. Remember also to give every experimental value together with an estimate of its uncertainty.*
+*NOTE: At each stage, you must use all measures capable of reducing experimental errors, explaining them each time in the report. Also remember to accompany each experimental value with an assessment of its uncertainty.*
 
-**Equipment available**
+Equipment available to you
 
-- Drawing ruler, with a support to hang it from the edge of the table
-- Set square and scissors
-- Flexible tape measure
-- A strip of double-sided tape
+- Drawing ruler, with a support for hanging it from the edge of the table
+- Drawing square and scissors
+- Flexible meter
+- A strip of double-sided adhesive tape
 - Two sheets of A3 graph paper
-- A bolt nut of unknown mass (marked in green)
-- Four bolt nuts, equal in pairs, of mass $10{,}22\,\text{g}$ and $29{,}75\,\text{g}$ (one of the latter is marked in white)
-- An indelible marker
+- A bolt head with unknown mass (marked in green)
+- Four bolt nuts, paired identically, with masses $10{,}22\,\text{g}$ and $29{,}75\,\text{g}$ (one of the latter is marked in white)
+- A permanent marker
 - A strip of adhesive tape
-- A manual stopwatch reading to hundredths of a second
+- A manual stopwatch accurate to hundredths of a second
 
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]

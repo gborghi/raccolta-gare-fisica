@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Russia · Il rapporto aureo — Quesito 1" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/disk"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Russia · Il rapporto aureo — Quesito 1" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/disk,topic/rigid-body-statics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -43,20 +43,7 @@ $$\cos\theta = \frac{-1 + \sqrt{5}}{2} \equiv \frac{1}{\phi}$$
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 1 (Legge di bilanciamento)
-Considerate tre forme pianale, ciascuna con densità di massa $\sigma$, e i raggi dei punti di contatto fanno un angolo $\theta$
-con l'orizzontale. Il raggio di radio del cerchio è $R$ e l'altezza del rettangolo è $L$. Determinare il minimo
-la forza orizzontale necessaria per tenere insieme i cerchi. Per quale $\theta$ è la forza massima? (Fonte: Morin)
-Risposta: $\cos\theta = 1/\phi$.
-Soluzione: $N$ sia la normalità tra il disco e il rettangolo. Al minimo non ci sarà forza normale.
-tra i due dischi. Un equilibrio di forza orizzontale sul disco dà:
-$F = N\cos\theta$
-e un equilibrio di forza verticale sui rettangoli dà:
-$\sigma(wL)g = 2N\sin\theta$
-in cui la larghezza è $w = 2R(1 - \cos\theta)$. Combinando queste due equazioni insieme si ottiene:
-$F = \sigma R L g(1 - \cos\theta)\cot\theta$
-Da qui non è troppo difficile dimostrare che il valore massimo si verifica a
-$$\cos\theta = \frac{-1 + \sqrt{5}}{2} \equiv \frac{1}{\phi}$$
+Problema 1 (Equilibrio precario) Si considerino tre figure piane, ciascuna con densità di massa $\sigma$, e i raggi dei punti di contatto formano un angolo $\theta$ con l'orizzontale. Il raggio del cerchio è $R$ e l'altezza del rettangolo è $L$. Determinare la forza orizzontale minima necessaria per mantenere i cerchi uniti. Per quale valore di $\theta$ questa forza raggiunge il massimo? (Fonte: Morin) Risposta: $\cos\theta = 1/\phi$. Soluzione: Sia $N$ la forza normale tra il disco e il rettangolo. Al minimo della forza, non ci sarà alcuna forza normale tra i due dischi. Un bilancio delle forze orizzontali sul disco dà: $F = N\cos\theta$, e un bilancio delle forze verticali sui rettangoli dà: $\sigma(wL)g = 2N\sin\theta$, dove la larghezza è $w = 2R(1 - \cos\theta)$. Combinando queste due equazioni si ottiene: $F = \sigma R L g(1 - \cos\theta)\cot\theta$. Da qui, non è troppo difficile mostrare che il valore massimo si verifica in $$\cos\theta = \frac{-1 + \sqrt{5}}{2} \equiv \frac{1}{\phi}$$.
 
 **Topic:** [[Rigid Body Statics]], [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Conservation Laws (metodo)|Conservation Laws]]
@@ -66,7 +53,7 @@ $$\cos\theta = \frac{-1 + \sqrt{5}}{2} \equiv \frac{1}{\phi}$$
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Russia · Il rapporto aureo — Quesito 2" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/ball"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Russia · Il rapporto aureo — Quesito 2" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/ball,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -102,26 +89,7 @@ which is maximized at $\sin\theta = 1/\phi$.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 2 (Forza di trasmissione)
-Una palla viene lanciata a velocità $v_0$ in un angolo $\theta$ su un terreno piatto orizzontale. Essa sperimenta una forza di trazione con
-Magnitude $F = -m\alpha v$. Supponiamo che la forza di trazione iniziale sia uguale al peso della palla. In quale angolo $\theta$ dovremmo
-lanciarla in modo tale da massimizzare la distanza percorsa una volta che la palla ha raggiunto il suo valore massimo? (Fonte:
-Morin)
-Risposta: $\sin\theta = 1/\phi$
-Soluzione: Le nostre equazioni di movimento danno:
-$\frac{dv_x}{dt} = -\alpha v_x$ e $\frac{dv_y}{dt} = -g - \alpha v_y$. Separare le variabili due volte per il
-Prima equazione, otteniamo
-$$v_x = v_0\cos\theta\, e^{-\alpha t}$$
-$$x = \frac{v_0\cos\theta}{\alpha}(1 - e^{-\alpha t})$$
-applicando le condizioni iniziali. Allo stesso modo, nella direzione y, otteniamo:
-$$v_y = \left(v_0\sin\theta + \frac{g}{\alpha}\right)e^{-\alpha t} - \frac{g}{\alpha}$$
-Applicando la condizione $m\alpha v_0 = mg \Rightarrow \alpha = \frac{g}{v_0}$, possiamo semplificare l'equazione $v_y$ a:
-$$v_y = (v_0\sin\theta + v_0)e^{-\alpha t} - v_0$$
-Al punto massimo, questo è zero o:
-$$e^{-\alpha t} = \frac{1}{1 + \sin\theta}$$
-La posizione di x in questo momento sarebbe quindi:
-$$x = \frac{v_0^2}{g}\left(\frac{\sin\theta\cos\theta}{1 + \sin\theta}\right)$$
-che è massimizzata a $\sin\theta = 1/\phi$.
+Problema 2 (Forza di trascinamento) Una palla viene lanciata con velocità a $v_0$ a un angolo $\theta$ sopra un terreno orizzontale e pianeggiante. Subisce una forza di trascinamento di intensità $F = -m\alpha v$. Si supponga che la forza di trascinamento iniziale sia uguale al peso della palla. A quale angolo $\theta$ dovremmo lanciarla affinché si massimizzi la distanza percorsa una volta che la palla abbia raggiunto il suo valore massimo? (Fonte: Morin) Risposta: $\sin\theta = 1/\phi$ Soluzione: Le nostre equazioni del moto danno: $\frac{dv_x}{dt} = -\alpha v_x$ e $\frac{dv_y}{dt} = -g - \alpha v_y$. Separando le variabili due volte per la prima equazione, si ottiene $$v_x = v_0\cos\theta\, e^{-\alpha t}$$ $$x = \frac{v_0\cos\theta}{\alpha}(1 - e^{-\alpha t})$$ applicando le condizioni iniziali. Analogamente, nella direzione y, si ottiene: $$v_y = \left(v_0\sin\theta + \frac{g}{\alpha}\right)e^{-\alpha t} - \frac{g}{\alpha}$$ Applicando la condizione $m\alpha v_0 = mg \Rightarrow \alpha = \frac{g}{v_0}$, possiamo semplificare l'equazione $v_y$ in: $$v_y = (v_0\sin\theta + v_0)e^{-\alpha t} - v_0$$ Nel punto di massimo, questo è nullo oppure: $$e^{-\alpha t} = \frac{1}{1 + \sin\theta}$$ La posizione x in questo istante sarebbe quindi: $$x = \frac{v_0^2}{g}\left(\frac{\sin\theta\cos\theta}{1 + \sin\theta}\right)$$, che viene massimizzata per $\sin\theta = 1/\phi$.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Differential Equations (metodo)|Differential Equations]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -131,7 +99,7 @@ che è massimizzata a $\sin\theta = 1/\phi$.
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Russia · Il rapporto aureo — Quesito 3" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/ball"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Russia · Il rapporto aureo — Quesito 3" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/ball,topic/newtonian-mechanics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -162,30 +130,18 @@ $\cos\theta = 1/\phi$.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 3 (Ripuntare per sempre)
-Due anelli circolari fissi in contatto tra loro, in posizione verticale in modo che la palla rimbalzi in modo elastico
-- avanti e indietro. Le condizioni iniziali sono stabilite in modo tale che la palla rimbalzi per sempre in un'ellisse. Se la parabola
-colpisce l'anello ad un angolo $\theta$ dall'orizzontale, quale angolo massimizzerà $\Delta p_x$, il massimo cambiamento nella palla
-- Quantità di moto orizzontale? (Fonte: Morin)
-Risposta: $\cos\theta = 1/\phi$.
-Soluzione: $v$ deve essere la velocità iniziale dopo un rimbalzo. È noto che la portata di un proiettile è data da:
-$$x = \frac{v^2}{g}\sin 2\theta$$
-Possiamo calcolare l'intervallo attraverso la geometria per essere $2R(1 - \cos\theta)$. Mettere questi due uguali l'uno all'altro, possiamo risolvere per
-$v_x$ to be
-$$v_x = v\cos\theta = \sqrt{\frac{gR\cos\theta(1 - \cos\theta)}{\sin\theta}}$$
-Il cambiamento di quantità di moto orizzontale è semplicemente $|\Delta p_x| = 2v_x$.
-Pertanto, la massimizzazione di $v_x$ è raggiunta attraverso
-$\cos\theta = 1/\phi$.
+Problema 3 (Rimbalzo per sempre) Due anelli circolari fissi a contatto tra loro si trovano nel piano verticale in modo tale che una palla rimbalzi elasticamente avanti e indietro. Le condizioni iniziali sono impostate in modo che la palla rimbalzi per sempre lungo un'ellisse. Se la parabola interseca l'anello con un angolo $\theta$ rispetto all'orizzontale, quale angolo massimizzerà $\Delta p_x$, la variazione massima della quantità di moto orizzontale della palla? (Fonte: Morin) Risposta: $\cos\theta = 1/\phi$. Soluzione: Sia $v$ la velocità iniziale dopo un rimbalzo. È ben noto che la gittata di un proiettile è data da: $$x = \frac{v^2}{g}\sin 2\theta$$ Possiamo calcolare la gittata tramite la geometria e ottenere $2R(1 - \cos\theta)$. Uguagliando queste due espressioni, possiamo determinare $v_x$, che risulta $$v_x = v\cos\theta = \sqrt{\frac{gR\cos\theta(1 - \cos\theta)}{\sin\theta}}$$. La variazione della quantità di moto orizzontale è semplicemente $|\Delta p_x| = 2v_x$. Pertanto, la massimizzazione di $v_x$ si ottiene mediante $\cos\theta = 1/\phi$.
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]]
 **Metodi:** [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1IF7PfLE9j_mBh0b02i3AtpLjGKEgUiH_/view)
+**Risposta:** **\cos\theta=1/\phi**
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Russia · Il rapporto aureo — Quesito 4" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/spring,object/block"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Russia · Il rapporto aureo — Quesito 4" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/spring,object/block,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -213,18 +169,7 @@ $$\omega = \omega_0\sqrt{\frac{5 \pm 1}{2}}$$
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 4 (due molle, una parete)
-Due molle identiche e due masse identiche sono attaccate a un muro come mostrato di seguito. Determina le frequenze.
-(Fonte: Morin)
-Risposta: $\omega_1 = \sqrt{\frac{k}{m}} = \phi$ e $\omega_2 = \sqrt{\frac{k}{m}} = 1/\phi$
-Soluzione: La prima massa è indicata come 1 e la seconda massa come 2. Le equazioni di movimento sono:
-$$m\ddot{x}_1 = -kx_1 - k(x_1 - x_2)$$
-$$m\ddot{x}_2 = -k(x_2 - x_1)$$
-Facendo la sostituzione $\omega_0^2 = \frac{k}{m}$ e indovinando una soluzione generale sotto forma di $x_1 = Ae^{i\omega t}$ e $x_2 = Be^{i\omega t}$, otteniamo:
-$$A(-\omega_0^2 + 2\omega^2) - B(-\omega_0^2) = 0$$
-$$A(-\omega_0^2) + B(-\omega^2 + \omega_0^2) = 0$$
-Risoluzione di questo problema (se non è sicuro, vedere sezione 2.1):
-$$\omega = \omega_0\sqrt{\frac{5 \pm 1}{2}}$$
+Problema 4 (Due molle, un muro) Due molle identiche e due masse identiche sono fissate a un muro come mostrato di seguito. Determinare le frequenze. (Fonte: Morin) Risposta: $\omega_1 = \sqrt{\frac{k}{m}} = \phi$ e $\omega_2 = \sqrt{\frac{k}{m}} = 1/\phi$ Soluzione: Indichiamo con 1 la prima massa e con 2 la seconda massa. Le equazioni del moto sono: $$m\ddot{x}_1 = -kx_1 - k(x_1 - x_2)$$ $$m\ddot{x}_2 = -k(x_2 - x_1)$$ Effettuando la sostituzione $\omega_0^2 = \frac{k}{m}$ e ipotizzando una soluzione generale della forma $x_1 = Ae^{i\omega t}$ e $x_2 = Be^{i\omega t}$, si ottiene: $$A(-\omega_0^2 + 2\omega^2) - B(-\omega_0^2) = 0$$ $$A(-\omega_0^2) + B(-\omega^2 + \omega_0^2) = 0$$ Risolvendo questa equazione (se non si è sicuri, vedere la sez. 2.1) si ottiene: $$\omega = \omega_0\sqrt{\frac{5 \pm 1}{2}}$$
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Differential Equations (metodo)|Differential Equations]], [[Superposition Principle (metodo)|Superposition Principle]]
@@ -234,7 +179,7 @@ $$\omega = \omega_0\sqrt{\frac{5 \pm 1}{2}}$$
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Russia · Il rapporto aureo — Quesito 5" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/spring,object/wheel"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Russia · Il rapporto aureo — Quesito 5" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/spring,object/wheel,topic/oscillations-e-waves,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -270,26 +215,7 @@ $$\omega = \omega_0\sqrt{\frac{5 \pm 1}{2}}$$
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 5 (Massa e molla sul bordo)
-Una massa $m$ può scivolare liberamente lungo un bordo liscio di una ruota di raggio $R$ che ruota senza scivolare sul terreno. Il
-la ruota è senza massa, ad eccezione di una massa $m$ situata al centro. La massa è fissata ad una molla di lunghezza zero con
-costante $k$ e l'altra estremità è fissata a un punto sul bordo. Si assuma che la molla sia vincolata a scorrere lungo
-la gomma, e supponiamo che la massa possa passare liberamente sul punto in cui la molla è attaccata alla gomma. Per il
-in caso speciale in cui $g/R = k/m$, determinare la frequenza delle oscillazioni. (Fonte: Morin)
-Risposta: $\omega_1 = \sqrt{\frac{k}{m\phi}}$ e $\omega_2 = \sqrt{\frac{k}{m}\frac{1}{\phi}}$
-Soluzione: $\theta$ sia l'angolo in cui la ruota è rotata, rispetto alla posizione in cui il punto di contatto della molla è sul
-- A terra. Sia $\alpha$ l'angolo in senso orario sotteso dalla molla. Poi la posizione e la velocità della massa alla fine di
-le molle sono:
-$$(x, y) = (R\theta - R\sin(\theta + \alpha),\ R - R\cos(\theta + \alpha))$$
-$$(\dot{x}, \dot{y}) = (R\dot{\theta} - R(\dot{\theta} + \dot{\alpha})\cos(\theta + \alpha),\ R(\dot{\theta} + \dot{\alpha})\sin(\theta + \alpha))$$
-Possiamo dimostrare, trascurando termini di ordine superiore che la velocità è $v = R\dot{\alpha}$. Presumendo angoli piccoli, la posizione orizzontale
-di centro della ruota è $R\theta$, quindi il Lagrangian è:
-$$L = \frac{m}{2}R^2\dot{\theta}^2 + \frac{m}{2}R^2\dot{\alpha}^2 + mgR\cos(\theta + \alpha) - \frac{k}{2}(R\alpha)^2$$
-Questo dà le equazioni di movimento ad essere:
-$$\ddot{\theta} + \frac{g}{R}(\theta + \alpha) = 0$$
-$$\ddot{\alpha} + \frac{g}{R}(\theta + \alpha) + \frac{k}{m}\alpha = 0$$
-Se si lascia $\omega_0 = \frac{g}{R} = \frac{k}{m}$, possiamo mostrare simili a quanto sopra:
-$$\omega = \omega_0\sqrt{\frac{5 \pm 1}{2}}$$
+Problema 5 (Massa a molla sul bordo) Una massa $m$ può scorrere liberamente lungo il bordo liscio di una ruota di raggio $R$ che rotola senza strisciare sul suolo. La ruota è priva di massa, tranne per una massa $m$ posta al suo centro. La massa è collegata a una molla di lunghezza nulla con costante elastica $k$, e l'altra estremità della molla è fissata a un punto sul bordo. Si assuma che la molla sia vincolata a scorrere lungo il bordo e che la massa possa passare liberamente sopra il punto in cui la molla è fissata al bordo. Per il caso particolare in cui $g/R = k/m$, determinare la frequenza delle oscillazioni. (Fonte: Morin) Risposta: $\omega_1 = \sqrt{\frac{k}{m\phi}}$ e $\omega_2 = \sqrt{\frac{k}{m}\frac{1}{\phi}}$ Soluzione: Sia $\theta$ l'angolo di rotazione della ruota rispetto alla posizione in cui il punto di contatto della molla si trova sul suolo. Sia $\alpha$ l'angolo, in senso orario, sotteso dalla molla. Allora la posizione e la velocità della massa all'estremità della molla sono: $$(x, y) = (R\theta - R\sin(\theta + \alpha),\ R - R\cos(\theta + \alpha))$$ $$(\dot{x}, \dot{y}) = (R\dot{\theta} - R(\dot{\theta} + \dot{\alpha})\cos(\theta + \alpha),\ R(\dot{\theta} + \dot{\alpha})\sin(\theta + \alpha))$$ Possiamo dimostrare, trascurando i termini di ordine superiore, che la velocità è $v = R\dot{\alpha}$. Ipotizzando angoli piccoli, la posizione orizzontale del centro della ruota è $R\theta$, quindi il Lagrangiano è: $$L = \frac{m}{2}R^2\dot{\theta}^2 + \frac{m}{2}R^2\dot{\alpha}^2 + mgR\cos(\theta + \alpha) - \frac{k}{2}(R\alpha)^2$$ Ciò porta alle equazioni del moto: $$\ddot{\theta} + \frac{g}{R}(\theta + \alpha) = 0$$ $$\ddot{\alpha} + \frac{g}{R}(\theta + \alpha) + \frac{k}{m}\alpha = 0$$ Ponendo $\omega_0 = \frac{g}{R} = \frac{k}{m}$, possiamo dimostrare, in modo analogo a quanto sopra, che: $$\omega = \omega_0\sqrt{\frac{5 \pm 1}{2}}$$
 
 **Topic:** [[Oscillations & Waves]], [[Rotational Dynamics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Differential Equations (metodo)|Differential Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -299,7 +225,7 @@ $$\omega = \omega_0\sqrt{\frac{5 \pm 1}{2}}$$
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Russia · Il rapporto aureo — Quesito 6" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Russia · Il rapporto aureo — Quesito 6" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -330,30 +256,18 @@ Solving for $h_\text{max}$ directly yields $h_\text{max} = \phi H$.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 6 (torcigliare su un cono)
-Un cono fissato vuoto senza attrito è posizionato con la punta puntata verso il basso. Una particella viene rilasciata dal riposo sulla
-all'interno della superficie.
-Dopo aver scivolato a metà della punta, rimbalza elasticamente da una piattaforma ad un'altezza $H$.
-La piattaforma è posizionata ad un angolo $45^\circ$ lungo la superficie del cono, in modo che la particella finisca per essere deviata
-orizzontale lungo la superficie (in pagina). La particella si gira intorno al cono prima di arrivare
-- Scendi. Misurato dalla punta del cono, qual è il rapporto tra l'altezza di torsione massima della particella e l'altezza
-della piattaforma? (Fonte: Morin)
-Risposta: $h_\text{max}/H = \phi$
-Soluzione: La conservazione dell'energia ci dice che rimbalza dalla piattaforma a una velocità $v_0 = \sqrt{2gH}$. Se l'angolo del
-Conone è $2\beta$, quindi la conservazione del momento angolare e dell'energia dalla piattaforma alla cima della traiettoria ci dice:
-$$mv_0(H\tan\beta) = mv(h_\text{max}\tan\beta) \Rightarrow v = (H/h_\text{max})v_0$$
-$$\tfrac{1}{2}mv_0^2 + mgH = \tfrac{1}{2}mv^2 + mgh_\text{max} \Rightarrow v^2 = v_0^2 - 2g(y - H)$$
-Risoluzione per $h_\text{max}$ produce direttamente $h_\text{max} = \phi H$.
+Problema 6 (Vortice su un cono) Un cono cavo fisso e privo di attrito è disposto con il vertice rivolto verso il basso. Una particella viene lasciata partire da ferma sulla superficie interna. Dopo essere scivolata a metà strada verso il vertice, rimbalza elasticamente contro una piattaforma posta a un'altezza $H$. La piattaforma è posizionata lungo la superficie del cono con un angolo $45^\circ$, cosicché la particella finisce per essere deviata orizzontalmente lungo la superficie (all'interno della pagina). La particella poi descrive un vortice verso l'alto e attorno al cono prima di scendere. Misurato a partire dal vertice del cono, qual è il rapporto tra l'altezza massima raggiunta dalla particella nel vortice e l'altezza della piattaforma? (Fonte: Morin) Risposta: $h_\text{max}/H = \phi$ Soluzione: La conservazione dell'energia ci dice che la particella rimbalza contro la piattaforma con una velocità $v_0 = \sqrt{2gH}$. Se l'angolo del cono è $2\beta$, allora la conservazione del momento angolare e dell'energia, dalla piattaforma fino al punto più alto della traiettoria, ci dicono: $$mv_0(H\tan\beta) = mv(h_\text{max}\tan\beta) \Rightarrow v = (H/h_\text{max})v_0$$ $$\tfrac{1}{2}mv_0^2 + mgH = \tfrac{1}{2}mv^2 + mgh_\text{max} \Rightarrow v^2 = v_0^2 - 2g(y - H)$$ Risolvendo direttamente rispetto a $h_\text{max}$ si ottiene $h_\text{max} = \phi H$.
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Conservation Laws (metodo)|Conservation Laws]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1IF7PfLE9j_mBh0b02i3AtpLjGKEgUiH_/view)
+**Risposta:** **\phi** · *risposta dedotta, non ufficiale*
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Russia · Il rapporto aureo — Quesito 7" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="Russia · Il rapporto aureo — Quesito 7" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,topic/rotational-dynamics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -391,37 +305,20 @@ Problems in Relativity
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 7 (Rotatazione quadrata)
-Una lamina quadrata ABCD con una delle sue facce piatte su un pavimento orizzontale si scivola sul pavimento. In un istante, il
-I vettori di velocità delle curve A e B sono perpendicolari l'uno all'altro e l'angolo C si muove con una velocità
-$v$ ad un angolo con vettore $\vec{CD}$ tale che la sua tangente sia di 0,5. Trova la velocità del punto medio P del
-Il lato AB in questo istante. (Fonte: Pathfinder)
-Risposta: $v_P = \phi v/2$ o $v_P = v/(2\phi)$
-Soluzione: questo problema, pur riguardando il rapporto dorato, non è affatto "più bello" e non sono riuscito a trovare un
-spiegazione dietro il motivo per cui il rapporto dorato appare, oltre a pura coincidenza. Iniziamo con la condizione che $\vec{v}_A\cdot\vec{v}_B = 0$,
-che dopo l'espansione, alla fine ci dà:
-$$v_\text{cm}^2 = v_{\text{cm},y}\,\omega a = 0$$
-dove $a$ è la lunghezza laterale e $\omega$ è la velocità angolare intorno al centro di massa. Poi, usiamo guardare il movimento del punto
-C scrivendo la lettera in termini di:
-$$\vec{v}_c = \left(v_{\text{cm},x} + \frac{\omega a}{2}\right)\hat{i} + \left(v_{\text{cm},y} + \frac{\omega a}{2}\right)\hat{j}$$
-E usando la condizione che $\dfrac{v_{\text{cm},y} - \frac{\omega a}{2}}{v_{\text{cm},x} + \frac{\omega a}{2}} = \dfrac{1}{2}$ ci dà la nostra seconda equazione:
-$$2v_{\text{cm},y} - v_{\text{cm},x} = \frac{3\omega a}{2}$$
-Vogliamo correlare $v_c$ con $v_{\text{cm},x}$ e $v_{\text{cm},y}$ tramite:
-$$v^2 = (v_{\text{cm},x} + \omega a/2)^2 + (v_{\text{cm},y} - \omega a/2)^2$$
-per ottenere tre equazioni, che dopo la risoluzione ci dà tutti i parametri pertinenti al movimento del quadrato. Possiamo allora
-utilizzare queste informazioni per determinare $v_P = \phi v/2$ o $v_P = v/(2\phi)$
+Problema 7 (Rotazione di un quadrato) Una lamina quadrata ABCD, con una delle sue facce piane a contatto con un pavimento orizzontale, scorre sul pavimento. In un istante, i vettori velocità dei vertici A e B sono perpendicolari tra loro e il vertice C si muove con una velocità $v$ formante un angolo con il vettore $\vec{CD}$ tale che la sua tangente è 0,5. Determinare la velocità del punto medio P del lato AB in quell'istante. (Fonte: Pathfinder) Risposta: $v_P = \phi v/2$ oppure $v_P = v/(2\phi)$ Soluzione: Questo problema, pur coinvolgendo il rapporto aureo, non è affatto "bello" e non sono riuscito a trovare una spiegazione del motivo per cui compare il rapporto aureo, se non una pura coincidenza. Partiamo dalla condizione che $\vec{v}_A\cdot\vec{v}_B = 0$, la quale, dopo lo sviluppo, alla fine ci dà: $$v_\text{cm}^2 = v_{\text{cm},y}\,\omega a = 0$$ dove $a$ è la lunghezza del lato e $\omega$ è la velocità angolare attorno al centro di massa. Poi esaminiamo il moto del punto C esprimendolo in termini di: $$\vec{v}_c = \left(v_{\text{cm},x} + \frac{\omega a}{2}\right)\hat{i} + \left(v_{\text{cm},y} + \frac{\omega a}{2}\right)\hat{j}$$ E utilizzando la condizione che $\dfrac{v_{\text{cm},y} - \frac{\omega a}{2}}{v_{\text{cm},x} + \frac{\omega a}{2}} = \dfrac{1}{2}$ ci fornisce la seconda equazione: $$2v_{\text{cm},y} - v_{\text{cm},x} = \frac{3\omega a}{2}$$ Vogliamo mettere in relazione $v_c$ con $v_{\text{cm},x}$ e $v_{\text{cm},y}$ mediante: $$v^2 = (v_{\text{cm},x} + \omega a/2)^2 + (v_{\text{cm},y} - \omega a/2)^2$$ per ottenere tre equazioni, le quali, una volta risolte, ci forniscono tutti i parametri rilevanti per il moto del quadrato. Possiamo poi usare queste informazioni per determinare $v_P = \phi v/2$ oppure $v_P = v/(2\phi)$
 
-Problemi di relazione
+Problemi nella relatività
 
 **Topic:** [[Rotational Dynamics]], [[Newtonian Mechanics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1IF7PfLE9j_mBh0b02i3AtpLjGKEgUiH_/view)
+**Risposta:** **φv/2 oppure v/(2φ)** \* · *risposta dubbia: presa dal PDF delle soluzioni, da confermare*
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="Russia · Il rapporto aureo — Quesito 8" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/ball"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="Russia · Il rapporto aureo — Quesito 8" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/ball,topic/special-relativity"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -452,30 +349,18 @@ This value needs to be smaller than $c$ so we can solve for $v$ to be: $v < \dfr
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 8 (Ball on Train)
-Un treno di lunghezza corretta $L$ si muove a velocità $v$ rispetto al suolo. Quando la parte anteriore del treno passa un
-albero a terra, una palla viene gettata contemporaneamente (come misurato nel telaio del terreno) dalla parte posteriore del treno
-verso l'anteriore, con velocità $u$ rispetto al treno. La palla colpisce contemporaneamente il fronte (come misurato in
-il telaio del treno) con l'albero che passa dietro il treno. Qual è il valore massimo di $v$ tale da poter
-- Che succede? (Fonte: Morin)
-Risposta: $v_\text{max} = \dfrac{c}{\phi}$
-Soluzione: Lascia che ci siano due orologi sul treno. Mentre la parte anteriore del treno passa attraverso l'albero, l'orologio di fronte legge
-$t = 0$. A causa della perdita di simultaneità, l'orologio posteriore sarà indicato come $Lv/c^2$ (nel telaio di terra). Se passiamo al
-il corpo del treno, la palla verrà lanciata a un tempo $t = Lv/c^2$.
-L'albero ha percorso una distanza $v(Lv/c^2)$ e raggiungerà la parte posteriore del treno in un tempo $L(1 - v^2/c^2)/v$. Questo deve essere
-anche il tempo necessario per raggiungere la parte anteriore del treno, quindi:
-$$\frac{L\,1 - v^2/c^2}{v} = \frac{L}{u} \Rightarrow u = \gamma^2 v$$
-Questo valore deve essere inferiore a $c$ in modo da risolvere per $v$ essere: $v < \dfrac{\sqrt{5} - 1}{2}$.
+Problema 8 (Palla sul treno) Un treno di lunghezza propria $L$ si muove a velocità $v$ rispetto al suolo. Quando la parte anteriore del treno passa accanto a un albero sul suolo, una palla viene lanciata simultaneamente (misurato nel sistema di riferimento del suolo) dalla parte posteriore del treno verso quella anteriore, con una velocità $u$ rispetto al treno. La palla colpisce la parte anteriore simultaneamente (misurato nel sistema di riferimento del treno) al passaggio dell'albero accanto alla parte posteriore del treno. Qual è il valore massimo di $v$ per cui ciò può accadere? (Fonte: Morin) Risposta: $v_\text{max} = \dfrac{c}{\phi}$ Soluzione: Siano presenti due orologi sul treno. Quando la parte anteriore del treno passa accanto all'albero, l'orologio situato nella parte anteriore segna $t = 0$. A causa della perdita di simultaneità, l'orologio situato nella parte posteriore segnerà $Lv/c^2$ (nel sistema di riferimento del suolo). Se passiamo al sistema di riferimento del treno, la palla verrà lanciata in un istante $t = Lv/c^2$. L'albero ha percorso una distanza $v(Lv/c^2)$ e raggiungerà la parte posteriore del treno in un tempo $L(1 - v^2/c^2)/v$. Questo deve essere anche il tempo impiegato dalla palla per raggiungere la parte anteriore del treno, quindi: $$\frac{L\,1 - v^2/c^2}{v} = \frac{L}{u} \Rightarrow u = \gamma^2 v$$ Questo valore deve essere minore di $c$, così possiamo risolvere per $v$ ottenendo: $v < \dfrac{\sqrt{5} - 1}{2}$.
 
 **Topic:** [[Special Relativity]]
 **Metodi:** [[Lorentz Transformation (metodo)|Lorentz Transformation]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1IF7PfLE9j_mBh0b02i3AtpLjGKEgUiH_/view)
+**Risposta:** **c/\phi** · *risposta dedotta, non ufficiale*
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="Russia · Il rapporto aureo — Quesito 9" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/rope-string,object/tank-container"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="Russia · Il rapporto aureo — Quesito 9" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/rope-string,object/tank-container,topic/special-relativity,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -498,35 +383,23 @@ Substituting in the expression for $E(x)$, we can maximize the momentum when: $\
 **Topic:** [[Special Relativity]], [[Conservation of Momentum]]
 **Metodi:** [[Relativistic Energy-Momentum (metodo)|Relativistic Energy-Momentum]], [[Differential Equations (metodo)|Differential Equations]], [[Conservation Laws (metodo)|Conservation Laws]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1IF7PfLE9j_mBh0b02i3AtpLjGKEgUiH_/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 9 (Relativistico Bucket Leaky)
-Una corda senza massa con una lunghezza iniziale $l$ con tensione costante $T$ ha una estremità attaccata a un muro e l'altra
-fine attaccata a un secchio senza massa contenente una massa iniziale $M = \dfrac{Tl}{c^2}$ di sabbia. Il secchio viene rilasciato e sulla
-per il muro, si perdono sabbie a un ritmo $\dfrac{dm}{dt} = \dfrac{M}{l}$. Quando è il massimo di quantità di moto del secchio? (Fonte:
-Morin)
-Risposta: $\ln(x/l) = -1/\phi$
-Soluzione: Il cambiamento di energia rispetto alla posizione è:
-$$\frac{dE}{dx} = -T + \frac{E}{x}$$
-Risolvendo questa equazione differenziale, otteniamo:
-$$E(x) = Cx - Tx\ln(x/l)$$
-in cui $C$ è una costante di integrazione. Al $x = l$, l'energia è $E = Mc^2$ quindi $B = Mc^2/l$. Possiamo scrivere la quantità di moto come:
-$$p = \sqrt{E^2 - m^2c^4} = \sqrt{E^2 - (Mx/l\,c^2)^2} = \sqrt{E^2 - T^2x^2}.$$
-Substituendo l'espressione $E(x)$, possiamo massimizzare la quantità di moto quando: $\ln(x/l) = -1/\phi$.
+Problema 9 (Secchio perforato relativistico) Una corda priva di massa, con lunghezza iniziale $l$ e tensione costante $T$, ha un'estremità fissata a un muro e l'altra estremità fissata a un secchio privo di massa che contiene una massa iniziale $M = \dfrac{Tl}{c^2}$ di sabbia. Il secchio viene lasciato cadere e, nel percorso verso il muro, perde sabbia a una velocità $\dfrac{dm}{dt} = \dfrac{M}{l}$. Quando la quantità di moto del secchio è massima? (Fonte: Morin) Risposta: $\ln(x/l) = -1/\phi$ Soluzione: La variazione di energia rispetto alla posizione è: $$\frac{dE}{dx} = -T + \frac{E}{x}$$ Risolvendo questa equazione differenziale, si ottiene: $$E(x) = Cx - Tx\ln(x/l)$$ dove $C$ è una costante di integrazione. Per $x = l$, l'energia è $E = Mc^2$, quindi $B = Mc^2/l$. Possiamo scrivere la quantità di moto come: $$p = \sqrt{E^2 - m^2c^4} = \sqrt{E^2 - (Mx/l\,c^2)^2} = \sqrt{E^2 - T^2x^2}.$$ Sostituendo nell'espressione per $E(x)$, possiamo massimizzare la quantità di moto quando: $\ln(x/l) = -1/\phi$.
 
 **Topic:** [[Special Relativity]], [[Conservation of Momentum]]
 **Metodi:** [[Relativistic Energy-Momentum (metodo)|Relativistic Energy-Momentum]], [[Differential Equations (metodo)|Differential Equations]], [[Conservation Laws (metodo)|Conservation Laws]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1IF7PfLE9j_mBh0b02i3AtpLjGKEgUiH_/view)
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="Russia · Il rapporto aureo — Quesito 10" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/photon"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="Russia · Il rapporto aureo — Quesito 10" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/photon,topic/special-relativity,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -555,28 +428,20 @@ Electromagnetism
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 10 (decaimento fotonico)
-Una massa $m$ in movimento a una velocità $v$ si decompone in due fotoni. Un fotone si muove perpendicolare alla direzione originale,
-e l'altro fotone si allontana ad un angolo $\theta$, come mostrato. Se l'angolo risultante è $\tan\theta = 1/2$, determinare l'angolo iniziale
-velocità $v$. (Fonte: Morin)
-Risposta: $v = \dfrac{c}{\phi}$
-Soluzione: La potenza dei fotoni di fondo e di cima sia rispettivamente $E$ e $\gamma mc^2 - E$. Conservazione della quantità di moto
-dà $p_x = \gamma mv$ e $p_y = E/c$ per il fotone superiore. Dal momento che $E^2 = p^2c^2$, otteniamo:
-$$(E/c)^2 = p_x^2 + p_y^2 \Rightarrow E = \frac{mc^2}{2\gamma}$$
-Poiché $p_y/p_x = 1/2$, possiamo espandere $\gamma$ e risolvere per $v$ per essere:
-$$v/c = \frac{\sqrt{5} - 1}{2}$$
+Problema 10 (Decadimento di un fotone) Una massa $m$ che si muove con velocità $v$ decade in due fotoni. Un fotone si muove perpendicolarmente alla direzione iniziale, mentre l'altro fotone si allontana con un angolo $\theta$, come mostrato. Se l'angolo risultante è $\tan\theta = 1/2$, determina la velocità iniziale $v$. (Fonte: Morin) Risposta: $v = \dfrac{c}{\phi}$ Soluzione: Siano $E$ e $\gamma mc^2 - E$ rispettivamente le energie del fotone inferiore e di quello superiore. La conservazione della quantità di moto fornisce $p_x = \gamma mv$ e $p_y = E/c$ per il fotone superiore. Poiché $E^2 = p^2c^2$, otteniamo: $$(E/c)^2 = p_x^2 + p_y^2 \Rightarrow E = \frac{mc^2}{2\gamma}$$ Poiché $p_y/p_x = 1/2$, possiamo sviluppare $\gamma$ e risolvere rispetto a $v$ ottenendo: $$v/c = \frac{\sqrt{5} - 1}{2}$$
 
-Magnetismo elettrico
+Elettromagnetismo
 
 **Topic:** [[Special Relativity]], [[Conservation of Momentum]]
 **Metodi:** [[Relativistic Energy-Momentum (metodo)|Relativistic Energy-Momentum]], [[Conservation Laws (metodo)|Conservation Laws]], [[Photon Energy Relation (metodo)|Photon Energy Relation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Photon (object)|Photon]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1IF7PfLE9j_mBh0b02i3AtpLjGKEgUiH_/view)
+**Risposta:** **c/\phi** · *risposta dedotta, non ufficiale*
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="Russia · Il rapporto aureo — Quesito 11" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/electron"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="Russia · Il rapporto aureo — Quesito 11" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/electron,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -604,27 +469,18 @@ The root is therefore $a = \phi$
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 11 (Energia zero)
-Trova un'arrangimento geometrico di un protone e due elettroni sono colineari e l'energia potenziale del sistema
-- E' zero. Qual è il rapporto tra le due particelle sinistra e le due particole destre? (Fonte:
-Purcell)
-Risposta: $\phi$ o $1/\phi$
-Soluzione: supponiamo che le tre cariche $q_1$, $q_2$ e $q_3$ siano situate a distanze $x = 0$, $x = 1$ e $x = a$ rispettivamente. Allora...
-l'energia del sistema sarebbe:
-$$\frac{q_1q_3}{a} + \frac{q_2q_3}{b - 1} + \frac{q_1q_2}{1} = 0$$
-Se lasciamo $q_1 = +e$ e $q_2 = q_3 = -e$, otteniamo:
-$$\frac{1}{a} + 1 = \frac{1}{a - 1}$$
-La radice è quindi $a = \phi$
+Problema 11 (Energia Zero) Trovare una disposizione geometrica in cui un protone e due elettroni siano collineari e l'energia potenziale del sistema sia nulla. Qual è il rapporto tra la distanza tra le due particelle a sinistra e la distanza tra le due particelle a destra? (Fonte: Purcell) Risposta: $\phi$ oppure $1/\phi$ Soluzione: Si supponga che le tre cariche $q_1$, $q_2$ e $q_3$ si trovino alle distanze $x = 0$, $x = 1$ e $x = a$ rispettivamente. Allora l'energia del sistema sarebbe: $$\frac{q_1q_3}{a} + \frac{q_2q_3}{b - 1} + \frac{q_1q_2}{1} = 0$$ Ponendo $q_1 = +e$ e $q_2 = q_3 = -e$, si ottiene: $$\frac{1}{a} + 1 = \frac{1}{a - 1}$$ La radice è quindi $a = \phi$
 
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Electric Potential Method (metodo)|Electric Potential Method]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1IF7PfLE9j_mBh0b02i3AtpLjGKEgUiH_/view)
+**Risposta:** **\phi \mathrm{ or } 1/\phi**
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="Russia · Il rapporto aureo — Quesito 12" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/point-charge,object/conducting-sphere"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="Russia · Il rapporto aureo — Quesito 12" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/point-charge,object/conducting-sphere,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -650,16 +506,7 @@ which equals zero when $n = \phi$.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 12 (Fuerza Zero dalla Sfera)
-Una carica puntologica $Q$ si trova a una distanza $r > R$ dal centro di un guscio sferico conduttore non collegato a terra con
-il raggio $R$ e la carica netta che è anche $Q$. A che distanza dal centro dovremmo posizionare la carica in modo tale che
-La forza è zero? (Fonte: Purcell)
-Risposta: $r = R\phi$
-Soluzione: Questo problema viene risolto applicando il metodo di carica dell'immagine. Se lasciamo $r = nR$, allora è ben noto che
-Possiamo creare le condizioni di confine necessarie inserendo una carica di immagine $q = -Q/n$ situata a una distanza $R/n$ dalla
-centro del guscio e una carica di immagine aggiuntiva $(1 + 1/n)Q$ situata al centro del guscio. Il campo netto è così:
-$$E = \frac{(1 + 1/n)Q}{(nR)^2} + \frac{-Q/n}{(n - 1/n)^2R^2}$$
-che è pari a zero quando $n = \phi$.
+Problema 12 (Forza nulla da una sfera) Una carica puntiforme $Q$ si trova a una distanza $r > R$ dal centro di una cavità sferica conduttrice non messa a terra, di raggio $R$ e con carica netta anch'essa $Q$. A quale distanza dal centro si deve collocare la carica affinché la forza sia nulla? (Fonte: Purcell) Risposta: $r = R\phi$ Soluzione: Questo problema si risolve applicando il metodo delle cariche immagine. Se poniamo $r = nR$, allora è ben noto che possiamo creare le condizioni al contorno necessarie collocando una carica immagine $q = -Q/n$ a una distanza $R/n$ dal centro della cavità e un'ulteriore carica immagine $(1 + 1/n)Q$ al centro della cavità. Il campo risultante è quindi: $$E = \frac{(1 + 1/n)Q}{(nR)^2} + \frac{-Q/n}{(n - 1/n)^2R^2}$$, che è uguale a zero quando $n = \phi$.
 
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Electric Potential Method (metodo)|Electric Potential Method]], [[Coulomb's Law (metodo)|Coulomb's Law]], [[Symmetry Argument (metodo)|Symmetry Argument]]
@@ -669,7 +516,7 @@ che è pari a zero quando $n = \phi$.
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="Russia · Il rapporto aureo — Quesito 13" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/resistor,object/wire"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="Russia · Il rapporto aureo — Quesito 13" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/resistor,object/wire,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -695,16 +542,7 @@ reader.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 13 (Ristorsi infiniti)
-Determina la resistenza tra i terminali A e B in ciascuna delle resistenze infinite mostrate di seguito, dove ciascuna
-la resistenza è di $r$. (Fonte: Purcell)
-Risposta: a) $R = \phi r$ b) $R = \phi/r$
-Soluzione: I circuiti qui sono simili, quindi non dovrebbe sorprendere che venga mostrato il rapporto dorato. La misurazione del valore di $R$ è
-resistenza da A a B. Per risolvere (a) possiamo semplicemente tagliare i fili oltre la prima resistenza verticale, quindi sostituire il resto di
-il circuito con resistenza $R$ (simile al primo esempio dell'introduzione). Questo dà:
-$$R = r + \frac{rR}{r + R}$$
-La soluzione dà $R = \phi r$. La parte b) e l'esempio seguente sono estremamente simili, quindi sono lasciati come un esercizio per la
-- Il lettore.
+Problema 13 (Resistenze Infinite) Determinare la resistenza tra i morsetti A e B in ciascuno dei circuiti infiniti di resistori mostrati di seguito, dove ogni resistore ha una resistenza di $r$. (Fonte: Purcell) Risposta: a) $R = \phi r$ b) $R = \phi/r$ Soluzione: I circuiti qui sono autosimili, quindi non dovrebbe sorprendere che compaia il rapporto aureo. Sia $R$ la resistenza da A a B. Per risolvere il caso (a), possiamo semplicemente tagliare i fili oltre il primo resistore verticale, poi sostituire il resto del circuito con un resistore $R$ (in modo simile al primo esempio dell'introduzione). Si ottiene: $$R = r + \frac{rR}{r + R}$$ Risolvendo si ottiene $R = \phi r$. La parte (b) e l'esempio seguente sono estremamente simili, perciò vengono lasciati come esercizio per il lettore.
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
@@ -714,7 +552,7 @@ La soluzione dà $R = \phi r$. La parte b) e l'esempio seguente sono estremament
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="Russia · Il rapporto aureo — Quesito 14" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/resistor"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="Russia · Il rapporto aureo — Quesito 14" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/resistor,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -745,10 +583,11 @@ Soluzione: Ancora una volta, possiamo semplicemente usare il principio di somigl
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1IF7PfLE9j_mBh0b02i3AtpLjGKEgUiH_/view)
+**Risposta:** **ϕr**
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="Russia · Il rapporto aureo — Quesito 15" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/resistor"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="Russia · Il rapporto aureo — Quesito 15" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/resistor,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -775,26 +614,18 @@ which appear to be going in order of the Fibonacci sequence. Thus the ratio will
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 15 (Triangoli infiniti)
-Nel diagramma di seguito, ciascun segmento rappresenta una resistenza $r$. Supponiamo che estendiamo questo modello in modo che ci
-sono un numero infinito di triangoli (che si spiralizzano fuori dalla pagina per evitare di scontrarsi tra loro). Che cos'è
-resistenza efficace tra A e B? (Fonte: Purcell)
-Risposta: $R = \phi r$
-Soluzione: Consideriamo di costruire un tale circuito. Inizieremo con solo due resistenti tali che la loro resistenza sia
-$2R$. Poi aggiungiamo un terzo (per fare un triangolo). Questo dà una resistenza $(2/3)R$. Continueremo ad aggiungere le resistenze uno dopo l'altro.
-uno e vediamo che segue il modello (omissione del fattore di $R$):
-$$\frac{2}{1},\ \frac{2}{3},\ \frac{5}{3},\ \frac{5}{8},\ \frac{13}{21},\ \frac{34}{55}$$
-che sembrano andare nell'ordine della sequenza di Fibonacci. In tal modo il rapporto si converge alla fine a $\phi$.
+Problema 15 (Triangoli infiniti) Nel diagramma sottostante, ogni segmento rappresenta una resistenza $r$. Supponiamo di estendere questo schema in modo da avere un numero infinito di triangoli (che si avvolgono a spirale uscendo dalla pagina per evitare di scontrarsi). Qual è la resistenza equivalente tra A e B? (Fonte: Purcell) Risposta: $R = \phi r$ Soluzione: Consideriamo la costruzione di un tale circuito. Inizieremo con solo due resistenze, ciascuna con resistenza $2R$. Aggiungeremo poi una terza resistenza (per formare un triangolo). Ciò dà una resistenza $(2/3)R$. Continuiamo ad aggiungere resistenze una alla volta e vediamo che segue lo schema (omettendo il fattore $R$): $$\frac{2}{1},\ \frac{2}{3},\ \frac{5}{3},\ \frac{5}{8},\ \frac{13}{21},\ \frac{34}{55}$$, che sembrano seguire l'ordine della successione di Fibonacci. Pertanto, il rapporto convergerà infine a $\phi$.
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1IF7PfLE9j_mBh0b02i3AtpLjGKEgUiH_/view)
+**Risposta:** **ϕr**
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="Russia · Il rapporto aureo — Quesito 16" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/capacitor,object/inductor"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="Russia · Il rapporto aureo — Quesito 16" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/capacitor,object/inductor,topic/circuits,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -816,12 +647,7 @@ analog to springs, as shown in the link. For example, the first scenario is exac
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 16 (Frequenze naturali)
-Determina le due frequenze naturali più grandi del circuito mostrato di seguito. Let $C_1 \ll C_2$ e $L_1 \ll L_2$. (Fonte:
-Coppa della fisica 2012)
-Risposta: $\omega_1 = \dfrac{\phi}{\sqrt{L_1C_1}}$ e $\omega_2 = \dfrac{1}{\phi\sqrt{L_1C_1}}$
-Vedi le soluzioni qui. Possiamo scegliere di forzare il problema attraverso impedanze complesse, ma possiamo anche disegnare un
-analogo alle molle, come illustrato nel collegamento. Per esempio, il primo scenario è esattamente identico al problema 4!
+Problema 16 (Frequenze naturali) Determinare le due frequenze naturali più elevate del circuito mostrato di seguito. Sia $C_1 \ll C_2$, e $L_1 \ll L_2$. (Fonte: Physics Cup 2012) Risposta: $\omega_1 = \dfrac{\phi}{\sqrt{L_1C_1}}$ e $\omega_2 = \dfrac{1}{\phi\sqrt{L_1C_1}}$ Vedi le soluzioni qui. Possiamo scegliere di risolvere il problema per forza bruta tramite impedenze complesse, ma possiamo anche tracciare un'analogia con le molle, come mostrato nel link. Ad esempio, il primo scenario è esattamente identico al problema 4!
 
 **Topic:** [[Circuits]], [[Oscillations & Waves]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]

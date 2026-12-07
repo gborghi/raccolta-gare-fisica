@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OPhO 2024 — Invitational Experimental — Quesito 1" data-tags="kg/prova,paese/International,comp/OPhO,topic/thermodynamics,argomento/termodinamica,difficolta/4,multidisciplina/multi,object/magnetic-dipole"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OPhO 2024 — Invitational Experimental — Quesito 1" data-tags="kg/prova,paese/International,comp/OPhO,topic/thermodynamics,argomento/termodinamica,difficolta/4,multidisciplina/multi,object/magnetic-dipole,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -107,57 +107,57 @@ Consider the net magnetization $M = \mu \sum_{i=1}^{N} s_i$ of the system.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Esame sperimentale di OPhO: Modello di ising del ferromagnetismo (MSK1/) (2024 OPhO Exam: Ising Model of Ferromagnetism)
+**Esame sperimentale OPhO 2024: Modello di Ising del ferromagnetismo** (30 agosto – 1 settembre)
 
 ### Introduzione
 
-I materiali paramagnetistici hanno atomi con dipoli magnetici permanenti, ma puntano in direzioni casuali a meno che non siano allineati da un campo magnetico esterno. D'altra parte, i dipoli magnetici nei materiali ferromagnetici si allineano con i dipoli vicini e possono avere una significativa magnetizzazione anche senza un campo esterno.
+I materiali paramagnetici hanno atomi dotati di dipoli magnetici permanenti, ma questi puntano in direzioni casuali a meno che non vengano allineati da un campo magnetico esterno. D'altra parte, nei materiali ferromagnetici i dipoli magnetici si allineano con i dipoli vicini e possono presentare una magnetizzazione significativa anche in assenza di un campo esterno.
 
-Il ferro è un esempio comune di materiale ferromagnetico a temperatura ambiente. Altri materiali subiscono una transizione di fase, in cui sono paramagneticamente ad alte temperature, ma diventano ferromagneticamente al di sotto di una certa temperatura (temperatura di Curie, $T_c$).
+Il ferro è un esempio comune di materiale ferromagnetico a temperatura ambiente. Altri materiali subiscono una transizione di fase: a temperature più elevate sono paramagnetici, ma diventano ferromagnetici al di sotto di una certa temperatura (la temperatura di Curie, $T_c$).
 
-In questo esperimento, useremo il modello Ising e una simulazione di Monte Carlo per calcolare e esaminare le proprietà di questa transizione di fase.
+In questo esperimento, utilizzeremo il modello di Ising e una simulazione Monte Carlo per calcolare ed esaminare le proprietà di questa transizione di fase.
 
-Il modello di Ising è un'approssimazione semplice per il ferromagnetismo. Prendiamo una rete 2D di atomi e supponiamo che ogni dipolo punta su ($s_i = 1$) o giù ($s_i = -1$) lungo lo stesso asse. Quindi eseguiamo la simulazione di Monte Carlo, che utilizza il seguente algoritmo:
+Il modello di Ising è una semplice approssimazione del ferromagnetismo. Consideriamo un reticolo bidimensionale di atomi e supponiamo che ciascun dipolo punti verso l'alto ($s_i = 1$) o verso il basso ($s_i = -1$) lungo lo stesso asse. Successivamente eseguiamo la simulazione Monte Carlo, che utilizza il seguente algoritmo:
 
-1. Inizia con una griglia 2D di dimensioni $L\times L$, dove ogni sito rappresenta uno spin che può essere $+1$ o $-1$. La configurazione iniziale è assegnata a caso.
+1. Si inizi con una griglia 2D di dimensione $L\times L$, in cui ogni sito rappresenta uno spin che può essere ottenere $+1$ oppure $-1$. La configurazione iniziale viene assegnata casualmente.
 
-2. **Calcolo dell'energia:** Per ogni rotazione in posizione $(i, j)$, calcolare il cambiamento di energia ($\Delta E$) se la rotazione è ribaltata. Questo viene fatto considerando l'interazione del spin con i suoi vicini più vicini. Il cambiamento di energia $\Delta E$ (in assenza di un campo esterno) è dato da:
+2. **Calcolo dell'energia:** Per ciascun spin in posizione $(i, j)$, calcolare la variazione di energia ($\Delta E$) nel caso in cui lo spin venga ribaltato. Ciò si ottiene considerando l'interazione dello spin con i suoi vicini più prossimi. La variazione di energia $\Delta E$ (in assenza di un campo esterno) è data da:
 
 $$\Delta E = 2J \times \text{spin} \times \left( \sum_{\text{neighbors}} \text{spin} \right)$$
 
-dove $J$ è la forza di interazione.
+dove $J$ è l'intensità dell'interazione.
 
 3. Per ogni passo di Monte Carlo:
-- Selezionate un giro in griglia.
-- Calcolare il cambiamento di energia $\Delta E$ se si inversa questo giro.
-- Se $\Delta E < 0$, inversa la rotazione.
-- Se $\Delta E \ge 0$, inversione della rotazione con probabilità $e^{-\Delta E / k_B T}$, dove $T$ è la temperatura e $k_B$ è la costante di Boltzmann.
+- Seleziona a caso una rotazione nella griglia.
+- Calcola la variazione di energia $\Delta E$ se questo spin venisse capovolto.
+- Se $\Delta E < 0$, capovolgi lo spin.
+- Se $\Delta E \ge 0$, capovolgi lo spin con probabilità $e^{-\Delta E / k_B T}$, dove $T$ è la temperatura e $k_B$ è la costante di Boltzmann.
 
-4. Ripetere il processo di spinning-flipping per un determinato numero di passaggi, consentendo al sistema di raggiungere l'equilibrio.
+4. Ripeti il processo di inversione dello spin per un numero prestabilito di passi, consentendo al sistema di raggiungere l'equilibrio.
 
-5. La configurazione finale della griglia dopo la simulazione, che rappresenta lo stato del sistema a temperatura $T$.
+5. La configurazione finale della griglia dopo la simulazione, che rappresenta lo stato del sistema alla temperatura $T$.
 
-### Accedere al programma
+### Accesso al programma
 
-Per accedere al notebook Python, segui questo link e fai una copia sul tuo Google Drive. Potrai eseguire tutto il codice online senza dover scaricare nulla.
+Per accedere al notebook Python, segui questo link e crea una copia nel tuo Google Drive. Potrai eseguire tutto il codice online senza dover scaricare nulla.
 
-### Overview del codice
+### Panoramica del codice
 
-Ci sono tre cellule per eseguire esperimenti:
+Ci sono tre celle in cui condurre esperimenti:
 
-1. Variazione della temperatura via `T_list` che contiene tutte le temperature simulate.
-2. Variazione del campo magnetico esterno tramite `B_list` che contiene tutti i campi esterni simulati.
-3. - Variazione delle due.
+1. Variando la temperatura tramite `T_list`, che contiene tutte le temperature simulate.
+2. Variando il campo magnetico esterno tramite `B_list`, che contiene tutti i campi esterni simulati.
+3. Variando entrambi.
 
-### Instruzioni per l'uso della simulazione
+### Istruzioni per l'utilizzo della simulazione
 
-- La simulazione utilizza una griglia 50x50 per rappresentare la rete 2D di atomi. Questa griglia è periodica, il che significa che si avvolge ai bordi, consentendo condizioni di confine continue.
-- Si può simulare il sistema a diverse temperature regolaendo la variabile `T_list` o `B_list` (in base all'esperimento desiderato) nel codice. Le temperature predefinite fornite sono 1.0, 2.5 e 5.0.
-- Il numero di passi di Monte Carlo può essere modificato modificando la variabile `n_steps`. La definizione predefinita è di 100.000 passi, ma puoi aumentare o diminuire in base alle tue esigenze.
-- La forza di interazione ($J$) e la costante di Boltzmann ($k_B$) sono impostate a 1,0 per impostazione predefinita. Si raccomanda di non modificare questi valori in quanto sono fondamentali per mantenere l'accuratezza del modello.
-- Una volta che hai regolato i parametri, eseguire le celle nel notebook per simulare il modello di Ising alle temperature scelte. I risultati saranno visualizzati, mostrando la configurazione di spin della griglia per ogni temperatura.
+- La simulazione utilizza una griglia 50x50 per rappresentare il reticolo bidimensionale degli atomi. Questa griglia è periodica, il che significa che si richiude sui bordi, consentendo condizioni al contorno continue.
+- È possibile simulare il sistema a temperature diverse modificando la variabile `T_list` o `B_list` (a seconda dell'esperimento desiderato) nel codice. Le temperature predefinite fornite sono 1,0, 2,5 e 5,0.
+- Il numero di passi di Monte Carlo può essere modificato modificando la variabile `n_steps`. Il valore predefinito è fissato a 100.000 passi, ma puoi aumentarlo o diminuirlo in base alle tue esigenze.
+- L'intensità dell'interazione ($J$) e la costante di Boltzmann ($k_B$) sono impostate di default su 1,0. Si raccomanda di non modificare questi valori, poiché sono fondamentali per mantenere l'accuratezza del modello.
+- Una volta regolati i parametri, esegui le celle del notebook per simulare il modello di Ising alle temperature scelte. I risultati verranno visualizzati, mostrando la configurazione degli spin della griglia per ciascuna temperatura.
 
-Di seguito è riportata un'immagine di come dovrebbe essere la simulazione iniziale per la prima cella:
+Di seguito è riportata un'immagine di come dovrebbe apparire la simulazione iniziale per la prima cella:
 
 ![[OPhO_2024_Invitational_Experimental_p2_f1.png]]
 
@@ -171,21 +171,21 @@ Per la terza cella:
 
 ### Transizione di fase
 
-Per le seguenti domande, inserisci la cifra con incertezza se del caso, il tuo ragionamento e eventuali grafici se del caso.
+Per le seguenti domande, includi la grandezza con l'incertezza, se applicabile, il tuo ragionamento e eventuali grafici, se utilizzati.
 
-**a)** Trova il valore di $T_c$ e spiega quali criteri hai utilizzato.
+**a)** Determina il valore di $T_c$ e spiega quali criteri hai utilizzato.
 
-**b)** Tenendo costante il campo magnetico esterno, tracciare l'energia $E$ del sistema in funzione della temperatura.
+**b)** Mantenendo costante il campo magnetico esterno, tracciare il grafico dell'energia $E$ del sistema in funzione della temperatura.
 
-**c)** Indicare la capacità termico $C$ del sistema in funzione della temperatura. Quali sono i valori massimi e minimi?
+**c)** Traccia il grafico della capacità termica $C$ del sistema in funzione della temperatura. Quali sono i suoi valori massimo e minimo?
 
-Una transizione di fase è di primo ordine di temperatura se l'energia è discontinuo, di secondo ordine se l'energia è continua ma la sua prima derivata è discontinuo, ecc. Qual è l'ordine della transizione di fase qui?
+Una transizione di fase è di primo ordine in termini di temperatura se l'energia è discontinua, di secondo ordine se l'energia è continua ma la sua prima derivata è discontinua, ecc. Qual è l'ordine della transizione di fase qui?
 
-Considerate la magnetizzazione netta $M = \mu \sum_{i=1}^{N} s_i$ del sistema.
+Si consideri la magnetizzazione netta $M = \mu \sum_{i=1}^{N} s_i$ del sistema.
 
-**d)** A temperature leggermente inferiori a $T_c$, $M$ può essere approssimato a $M = \alpha |T_c - T|^{\beta}$. Trova i valori per $\alpha$ e $\beta$.
+**d)** A temperature leggermente inferiori a $T_c$, $M$ può essere approssimato come $M = \alpha |T_c - T|^{\beta}$. Determina i valori di $\alpha$ e $\beta$.
 
-**e)** Set $T = T_c$. Tracciare come la magnetizzazione netta reagisce come $B$ è variabile. Qualitativamente, cosa osservate? Che cosa succede se $T < T_c$?
+**e)** Insieme $T = T_c$. Rappresenta graficamente come reagisce la magnetizzazione netta al variare di $B$. Qualitativamente, cosa si osserva? Cosa succede se $T < T_c$?
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1xBX7TuxvS-YlGte3lVlK2k8J-1UtiXj_/view)
 

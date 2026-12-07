@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2026 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/cylinder,object/inclined-plane"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2026 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/cylinder,object/inclined-plane,topic/rotational-dynamics,topic/conservation-of-energy,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -97,23 +97,23 @@ En nuestro experimento, al dejar caer el cilindro desde el reposo, desde distint
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Tempore di inerzia di un dispositivo cilindrico**
+**OTTENIMENTO DEL MOMENTO D'INERZIA DI UN DISPOSITIVO CILINDRICO**
 
-Il momento di inerzia di un corpo viene dato dall'espressione:
+Il momento d'inerzia di un corpo è dato dall'espressione:
 
 $$I = \sum m_i r_i^2$$
 
-Per un cilindro massiccio e omogeneo, questa espressione, per il momento di inerzia rispetto al suo asse principale, prende l'espressione semplice $I = 0{,}5 \cdot mr^2$, essendo $m$ la massa totale del cilindro e $r$ il suo raggio. Nel caso in cui il cilindro sia vuoto e abbia tutta la sua massa all'esterno, l'espressione prende la forma $I = mr^2$.
+Nel caso di un cilindro massiccio e omogeneo, questa espressione, per il momento d'inerzia rispetto al suo asse principale, assume la forma semplice $I = 0{,}5 \cdot mr^2$, essendo $m$ la massa totale del cilindro e $r$ il suo raggio. Nel caso in cui il cilindro sia cavo e abbia tutta la sua massa all'esterno, l'espressione assume la forma $I = mr^2$.
 
-Ci viene chiesto di ottenere il momento di inerzia di un cilindro, di 400 g di massa e 12 cm di diametro esterno, rispetto al suo asse principale. Il cilindro è un rotolo come quello della figura, che ha una struttura eterogenea, rendendo difficile l'uso di espressioni analitiche. Tuttavia, useremo una procedura indiretta per ottenerlo.
+Ci viene chiesto di determinare il momento d'inerzia di un cilindro, avente una massa di 400 g e un diametro esterno di 12 cm, rispetto al suo asse principale. Il cilindro è un cuscinetto come quello della figura; esso ha una struttura eterogenea, il che rende difficile l'uso di espressioni analitiche. Tuttavia, utilizzeremo una procedura indiretta per ottenerlo.
 
-Per questo abbiamo un piano inclinato di 1,2 metri di lunghezza e 30 gradi di inclinazione su cui faremo cadere ruotando, senza scivolare, il cilindro precedente.
+A tal fine, disponiamo di un piano inclinato lungo 1,2 metri e con inclinazione di 30º, sul quale faremo rotolare, senza scivolare, il cilindro precedente facendolo cadere.
 
-Il momento di inerzia del cilindro possiamo esprimere in base alla sua massa e al raggio esterno del cilindro in modo:
+Il momento d'inerzia del cilindro potremo esprimerlo in funzione della sua massa e del raggio esterno del cilindro nella forma:
 
 $$I = Amr^2 \quad \text{donde } A \text{ es un factor entre 0,5 y 1} \quad (1)$$
 
-Se mettiamo il cilindro sul piano inclinato e lo lasciamo cadere girando, senza scivolare, dovrà essere rispettato che l'energia potenziale che possiede quando è in alto si trasforma nella sua parte inferiore in energia cinetica di traslazione più energia cinetica di rotazione. Insomma:
+Se collochiamo il cilindro sul piano inclinato e lo lasciamo cadere rotolando, senza slittamento, dovrà valere che l'energia potenziale che possiede quando si trova in alto, nella parte inferiore, si trasforma in energia cinetica di traslazione più energia cinetica di rotazione. Vale a dire:
 
 $$mgh = \frac{1}{2}mv^2 + \frac{1}{2}I\omega^2 = \frac{1}{2}mv^2 + \frac{1}{2}Amr^2\omega^2$$
 
@@ -121,17 +121,17 @@ E se il cilindro non scivola, $v = r\omega$:
 
 $$mgh = \frac{1}{2}mv^2 + \frac{1}{2}Amr^2\omega^2 = \frac{1}{2}mv^2 + \frac{1}{2}Amv^2 = \frac{1}{2}mv^2(1+A)$$
 
-Per cui:
+Pertanto:
 
 $$gh = \frac{1}{2}v^2(1+A) \qquad \text{o bien} \qquad \frac{(1+A)}{2} = \frac{h}{v^2}\,g \quad (2)$$
 
-Il cilindro è stato posizionato a diverse distanze, misurate dalla sua parte inferiore, e le sue velocità sono state calcolate tenendo conto che il movimento è uniformemente accelerato e che, pertanto, deve essere rispettato, se parte del riposo, che:
+Se si è posizionato il cilindro a diverse distanze, misurate a partire dalla sua parte inferiore, e si sono calcolate le sue velocità tenendo conto che il moto è uniformemente accelerato e che, pertanto, se parte da fermo, deve valere che:
 
 $$v = v_0 + at = at \qquad \text{y} \qquad s = v_0 t + \frac{1}{2}at^2 = \frac{1}{2}at^2$$
 
-Misurando quindi il tempo necessario per cadere e conoscendo lo spazio percorso possiamo ottenere l'accelerazione e con essa la velocità finale. Questo valore possiamo sostituirlo in (2) e da lì, tenendo conto dell'equazione (1), ottenere il valore di $A$ necessario per sapere il momento di inerzia.
+Misurando quindi il tempo che impiega a cadere e conoscendo lo spazio percorso, possiamo ottenere l'accelerazione e, con essa, la velocità finale. Possiamo sostituire tale valore in (2) e, da lì, tenendo conto dell'equazione (1), ottenere il valore di $A$ necessario per determinare il momento d'inerzia.
 
-Nel nostro esperimento, lasciando cadere il cilindro dal riposo, da diverse distanze $s$, sono state ottenute le misure del tempo raccolte nella tabella:
+Nel nostro esperimento, facendo cadere il cilindro da fermo da diverse distanze $s$, si sono ottenute le misure del tempo riportate nella tabella:
 
 | $s$ (m) | $t$ (s) | $t^2$ (s²) | $h$ (m) | $a$ (m s⁻²) | $v$ (m s⁻¹) | $v^2$ (m² s⁻²) |
 |---------|---------|------------|---------|-------------|-------------|----------------|
@@ -145,25 +145,25 @@ Nel nostro esperimento, lasciando cadere il cilindro dal riposo, da diverse dist
 | 0,30 | 0,462 | | | | | |
 | 0,20 | 0,364 | | | | | |
 
-**(a)** Riempire i valori della tabella (utilizza tre cifre decimali per rendere i risultati più precisi).
+**(a)** Compili i valori della tabella (utilizzi tre cifre decimali affinché i risultati siano più precisi).
 
-**(b)** Con i valori ottenuti nella tabella rappresenta $h$ rispetto a $v^2$ nella carta millimetrica che le è stata fornita.
+**(b)** Con i valori ottenuti nella tabella, rappresenti $h$ in funzione di $v^2$ sul foglio millimetrato che le è stato fornito.
 
-**(c)** Ottieni il valore di $A$ tenendo conto dell'equazione (2). Prendi per $g$ il valore di $9{,}81\,\text{m s}^{-2}$.
+**(c)** Ottenga il valore di $A$ tenendo conto dell'equazione (2). Per $g$, si assuma il valore di $9{,}81\,\text{m s}^{-2}$.
 
-**(d)** Ottieni il valore dell'errore commesso in $A$, mediante una procedura grafica.
+**(d)** Ottenga il valore dell'errore commesso in $A$, mediante una procedura grafica.
 
-**(e)** Conoscendo il valore di $A$, si ottiene il valore del momento di inerzia del cilindro problema mediante l'equazione (1).
+**(e)** Conoscendo il valore di $A$, si determini il valore del momento d'inerzia del cilindro in esame mediante l'equazione (1).
 
-**(f)** Ottieni infine il valore dell'incertezza calcolata di $I$ e esprimi il risultato correttamente.
+**(f)** Ottenga finalmente il valore dell'incertezza calcolata di $I$ e esprima il risultato correttamente.
 
 <!--fig:start-->
 ![[_attachments/2026 Experimento Inercia rodamiento/2026 Experimento Inercia rodamiento_p1_f1.png]]
-*Cross-section bearings*
+*Sezione trasversale del cilindro del cuscinetto*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2026 Experimento Inercia rodamiento/2026 Experimento Inercia rodamiento_p1_f2.png]]
-*Cilindro on inclined plane setup*
+*Configurazione del cilindro sul piano inclinato*
 <!--fig:end-->
 
 **Topic:** [[Rotational Dynamics]], [[Conservation of Energy]], [[Newtonian Mechanics]]
@@ -174,41 +174,41 @@ Nel nostro esperimento, lasciando cadere il cilindro dal riposo, da diverse dist
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following shall be added to the list of the following:
+Determination of the Moment of Inertia of a Cylindrical Device
 
 The moment of inertia of a body is given by the expression:
 
 $$I = \sum m_i r_i^2$$
 
-In the case of a solid and homogeneous cylinder this expression, for the moment of inertia with respect to its main axis, takes the simple expression $I = 0{,}5 \cdot mr^2$, being $m$ the total mass of the cylinder and $r$ its radius. In the case where the cylinder is hollow and has all its mass on the outside, the expression takes the form $I = mr^2$.
+For a solid, homogeneous cylinder, this expression for the moment of inertia about its principal axis takes the simple form $I = 0{,}5 \cdot mr^2$, where $m$ is the total mass of the cylinder and $r$ is its radius. If the cylinder is hollow and all of its mass lies on the outside, the expression takes the form $I = mr^2$.
 
-We're asked to get the moment of inertia of a cylinder, 400 g of mass and 12 cm of outer diameter, relative to its main axis. The cylinder is a rolling like the figure, which has a heterogeneous structure, making it difficult to use analytical expressions. However, we will use an indirect procedure to obtain it.
+We are asked to determine the moment of inertia of a cylinder with a mass of 400 g and an outer diameter of 12 cm about its principal axis. The cylinder is a bearing like the one in the figure; it has a heterogeneous structure, making it difficult to use analytical expressions. However, we will use an indirect procedure to obtain it.
 
-For this we have a flat slope of 1.2 meters long and 30 degrees slope over which we will drop rolling, without sliding, the front cylinder.
+To this end, we have an inclined plane 1.2 meters long with an inclination of 30º; on this plane, we will let the aforementioned cylinder roll down without sliding.
 
-The moment of inertia of the cylinder can be expressed in terms of its mass and the outer radius of the cylinder in the form:
+The moment of inertia of the cylinder can be expressed in terms of its mass and the outer radius of the cylinder as follows:
 
 $$I = Amr^2 \quad \text{donde } A \text{ es un factor entre 0,5 y 1} \quad (1)$$
 
-If we put the cylinder on the slope and let it fall rolling, without slipping, it must be met that the potential energy it possesses when it is upwards is converted to its bottom in kinetic energy of translation plus kinetic energy of rotation. I mean ,
+If we place the cylinder on the inclined plane and let it roll down without slipping, then the potential energy it has when it is at the top must be converted, at the bottom, into translational kinetic energy plus rotational kinetic energy. That is:
 
 $$mgh = \frac{1}{2}mv^2 + \frac{1}{2}I\omega^2 = \frac{1}{2}mv^2 + \frac{1}{2}Amr^2\omega^2$$
 
-And if the cylinder doesn't slide, $v = r\omega$:
+And if the cylinder does not slide, $v = r\omega$:
 
 $$mgh = \frac{1}{2}mv^2 + \frac{1}{2}Amr^2\omega^2 = \frac{1}{2}mv^2 + \frac{1}{2}Amv^2 = \frac{1}{2}mv^2(1+A)$$
 
-So , what ?
+Therefore:
 
 $$gh = \frac{1}{2}v^2(1+A) \qquad \text{o bien} \qquad \frac{(1+A)}{2} = \frac{h}{v^2}\,g \quad (2)$$
 
-The cylinder has been placed at different distances, measured from its bottom, and its speeds have been calculated taking into account that the motion is uniformly accelerated and therefore, if part of the rest, that:
+The cylinder has been positioned at different distances measured from its lower part, and its velocities have been calculated taking into account that the motion is uniformly accelerated and that, therefore, if it starts from rest, the following must hold:
 
 $$v = v_0 + at = at \qquad \text{y} \qquad s = v_0 t + \frac{1}{2}at^2 = \frac{1}{2}at^2$$
 
-By measuring the time it takes to fall and knowing the space traveled we can get the acceleration and with it the final speed. This value can be replaced by (2) and from there, taking into account equation (1), we get the value of $A$ necessary to know the moment of inertia.
+Thus, by measuring the time it takes to fall and knowing the distance traveled, we can determine the acceleration and, from that, the final velocity. We can substitute that value into (2) and, from there, taking equation (1) into account, obtain the value of $A$ needed to determine the moment of inertia.
 
-In our experiment, by dropping the cylinder from the resting position, from different distances $s$, the time measurements collected in the table have been obtained:
+In our experiment, when the cylinder was dropped from rest from different distances $s$, the time measurements listed in the table were obtained:
 
 | $s$ (m) | $t$ (s) | $t^2$ (s²) | $h$ (m) | $a$ (m s⁻²) | $v$ (m s⁻¹) | $v^2$ (m² s⁻²) |
 |---------|---------|------------|---------|-------------|-------------|----------------|
@@ -222,25 +222,25 @@ In our experiment, by dropping the cylinder from the resting position, from diff
 | 0,30 | 0,462 | | | | | |
 | 0,20 | 0,364 | | | | | |
 
-**(a)** Fill in the table values (use three decimal places to get the results more accurate).
+**(a)** Fill in the values in the table (use three decimal places so that the results are more precise).
 
-**(b)** With the values obtained in the table represent $h$ versus $v^2$ on the millimeter paper provided.
+**(b)** Using the values obtained in the table, plot $h$ against $v^2$ on the graph paper provided to you.
 
-**(c)** Obtain the value of $A$ by taking into account equation (2). Take for $g$ the value of $9{,}81\,\text{m s}^{-2}$.
+**(c)** Obtain the value of $A$ taking equation (2) into account. Use the value of $9{,}81\,\text{m s}^{-2}$ for $g$.
 
-**(d)** Obtain the value of the error committed in $A$ by a graphical procedure.
+**(d)** Obtain the value of the error committed in $A$ by means of a graphical procedure.
 
-**(e)** Knowing the value of $A$, obtain the value of the moment of inertia of the problem cylinder by using equation (1).
+**(e)** Knowing the value of $A$, obtain the value of the moment of inertia of the cylinder in question using equation (1).
 
-**(f)** Finally obtain the calculated uncertainty value of $I$ and correctly express the result.
+**(f)** Finally, obtain the value of the calculated uncertainty of $I$ and express the result correctly.
 
 <!--fig:start-->
 ![[_attachments/2026 Experimento Inercia rodamiento/2026 Experimento Inercia rodamiento_p1_f1.png]]
-The following is the list of the components of the vehicle type:
+*Bearing cylinder cross-section*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2026 Experimento Inercia rodamiento/2026 Experimento Inercia rodamiento_p1_f2.png]]
-The following is the list of the types of aircraft and their types of aircraft:
+*Cylinder on inclined plane setup*
 <!--fig:end-->
 
 **Topic:** [[Rotational Dynamics]], [[Conservation of Energy]], [[Newtonian Mechanics]]

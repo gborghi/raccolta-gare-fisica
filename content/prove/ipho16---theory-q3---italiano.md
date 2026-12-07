@@ -234,17 +234,17 @@ Determina il tempo $T$ che i protoni impiegano a passare attraverso questo campo
 
 <div class="qlang-split" data-lang="en"></div>
 
-**A.6** (1.5 pt)
+**A.6** (1.5 pts)
 
-At CERN, protons at rest are accelerated by a linear accelerator of length $d = 30.0\,\text{m}$ through a potential difference $V = 500\,\text{MV}$. Assume the electric field is uniform. A linear accelerator consists of two frames as shown in Figure 1.
+At CERN, protons at rest are accelerated by a linear accelerator of length $d = 30.0\,\text{m}$ through a potential difference of $V = 500\,\text{MV}$. Assume that the electric field is uniform. A linear accelerator consists of two electrodes as shown in Figure 1.
 
-Determines the time $T$ protons take to pass through this field.
+Determine the time $T$ that protons take to pass through this field.
 
-![Figure 1: Representation of the linear accelerator.]
+![Figure 1: Representation of the linear accelerator.](fig1)
 
 <!--fig:start-->
 ![[_attachments/IPhO16 - Theory Q3 - Italiano/IPhO16 - Theory Q3 - Italiano_p3_f1.png]]
-Linear accelerator with armor and voltage V *
+*Linear accelerator with electrodes and voltage V*
 <!--fig:end-->
 
 **Topic:** [[Special Relativity]], [[Nuclear & Particle Physics]]
@@ -252,6 +252,7 @@ Linear accelerator with armor and voltage V *
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Particle Beam (object)|Particle Beam]], [[Capacitor (object)|Capacitor]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1qbou8RHKD6SM709xLBu2BjbIrPfyUAQA/view)
+**Answer:** **2,18·10⁻⁷ s** \* · *doubtful answer: deduced, not official*
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Ceup2ygIG6iTWFdE8OlJsb-p8yHg3xj5/view)
 
 
@@ -306,6 +307,8 @@ Express the mass $m$ in terms of the momentum $p$, the flight length $l$, and th
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1qbou8RHKD6SM709xLBu2BjbIrPfyUAQA/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Ceup2ygIG6iTWFdE8OlJsb-p8yHg3xj5/view)
+
+
 
 <span class="atom-split" id="q08" data-atom="q08" data-title="IPhO 2016 — Teorica — Q3 — Quesito 8" data-tags="kg/prova,paese/International,comp/IPhO,tipo-gara/individuale,livello/internazionale,difficolta/5,multidisciplina/bi,topic/special-relativity,topic/nuclear-e-particle-physics,argomento/fisica-moderna"></span>
 

@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2008 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/pulley,object/rope-string,object/block"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2008 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/pulley,object/rope-string,object/block,topic/newtonian-mechanics,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -33,51 +33,39 @@ Fig. 1
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Calculus-Integration (metodo)|Calculus-Integration]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Pulley (object)|Pulley]], [[Rope/String (object)|Rope/String]], [[Block (object)|Block]]
+**Objects:** [[Pulley (object)|Pulley]], [[Rope-String (object)|Rope/String]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1A07q59VLu2msft9mG4etbJ61tyT3Qn-j/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-1. Due lastre di legno sono collegate in un'estremità di
-per rimanere sempre perpendicolari. Sono le prese poliche
-In queste lastre e attraverso di esse passa un filo leggero, flessibile e inestensibile che
-a loro estremità sostengono masse uguali a $30\ \text{kg}$ che scorrono
-sulle targhe. Le placche possono ruotare intorno al punto O in base al
-- Lo disegno di sotto. Per quale angolo (s) $\theta$ l'accelerazione dei corpi è
-- Massimo? Determina la tensione del filo per ogni caso. Sprezzi l'inerzia
-la polsiccia e lo scriccio delle masse con le placche.
+1. Due assi di legno sono collegate tra loro a un'estremità di
+Modo per rimanere sempre perpendicolari. Su queste piastre sono fissate delle pulegge, e attraverso di esse passa un filo leggero, flessibile e inestensibile le cui estremità sorreggono masse uguali a $30\ \text{kg}$ che scivolano sulle piastre. Le piastre possono ruotare attorno al punto O come mostrato nel disegno sottostante. Per quale angolo/i $\theta$ l'accelerazione dei corpi è massima? Determina la tensione nel filo per ciascun caso. Si trascurino l'inerzia delle pulegge e l'attrito delle masse con le piastre.
 
 Fig. 1
 
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Calculus-Integration (metodo)|Calculus-Integration]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Pulley (object)|Pulley]], [[Rope/String (object)|Rope/String]], [[Block (object)|Block]]
+**Objects:** [[Pulley (object)|Pulley]], [[Rope-String (object)|Rope/String]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1A07q59VLu2msft9mG4etbJ61tyT3Qn-j/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-1. Two wooden plates are connected at one end of the
-The way they always remain perpendicular. They 're polished .
-These plates are covered by a light, flexible and unstretchable wire which
-They have a mass of $30\ \text{kg}$ on their ends which slides
-on the plates. The plates may rotate around the O-point as the
-I'll draw it down. For which angle (s) $\theta$ the acceleration of the bodies is
-What's the maximum? Determine the voltage on the wire for each case. Despising inertia
-the polishing and the friction of the masses with the plates.
+1. Two wooden boards are connected at one end of
+In such a way that they remain always perpendicular. Pulleys are attached to these plates, and a light, flexible, inextensible string passes through them; at its ends hang masses equal to $30\ \text{kg}$, which slide over the plates. The plates can rotate about point O as shown in the diagram below. For what angle(s) $\theta$ is the acceleration of the bodies maximum? Determine the tension in the string for each case. Neglect the inertia of the pulleys and the friction between the masses and the plates.
 
 Fig. 1
 
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Calculus-Integration (metodo)|Calculus-Integration]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Pulley (object)|Pulley]], [[Rope/String (object)|Rope/String]], [[Block (object)|Block]]
+**Objects:** [[Pulley (object)|Pulley]], [[Rope-String (object)|Rope/String]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1A07q59VLu2msft9mG4etbJ61tyT3Qn-j/view)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2008 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/spring,object/block"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2008 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/spring,object/block,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -112,23 +100,14 @@ Fig. 2
 
 <div class="qlang-split" data-lang="it"></div>
 
-2. In una delle estremità di una mola di lunghezza ideale di
-repouso $L$, é presa uma plataforma, enquanto que outra extremidade é
-il corpo è attaccato al suolo e il corpo è posto in posizione verticale. Tanto la mola
-la piattaforma ha masse dispregiate. Un oggetto di massa $m$ è
-lasciato semplicemente appoggiato sulla piattaforma e l'insieme è portato
-lentamente alla sua posizione di equilibrio $x_e$ (vedere figura 2). La mola è allora
-$x_0$ e poi rilasciare. Il sistema oscilla in MHS
-con frequenza angolare $\omega$ finché la massa rimane attaccata alla
-piattaforma. Tuttavia, a seconda di $\omega$ e $x_0$, il corpo può perdere
-Contatto con la piattaforma e essere spinto su.
+2. A una delle estremità di una molla ideale di lunghezza di
+Riposo $L$: si fissa una piattaforma, mentre l'altra estremità è fissata al suolo e l'insieme viene messo in posizione verticale. Sia la molla sia la piattaforma hanno masse trascurabili. Un oggetto di massa $m$ viene semplicemente appoggiato sulla piattaforma e l'insieme viene portato lentamente fino alla sua posizione di equilibrio $x_e$ (vedi figura 2). La molla viene poi compressa di $x_0$ e successivamente rilasciata. Il sistema inizia a oscillare in MHS con frequenza angolare $\omega$, purché la massa rimanga fissata alla piattaforma. Tuttavia, a seconda di $\omega$ e di $x_0$, il corpo può perdere il contatto con la piattaforma e venire scagliato verso l'alto.
 
-a) Determina il valore minimo di $x_0$ (funzione di $\omega$) che permette
-che l'oggetto si allontani dalla piattaforma e venga lanciato su.
+a) Determina il valore minimo di $x_0$ (in funzione di $\omega$) che consente
+Che l'oggetto si stacchi dalla piattaforma e venga lanciato verso l'alto.
 
-b) Verificare che l'oggetto sia lanciato verso l'alto se $\omega = 10\ \text{rad/s}$
-e $x_0 = 15\ \text{cm}$. Se sì, determina l'altezza rispetto al punto
-di equilibrio, che l'oggetto raggiunge.
+b) Verificare se l'oggetto viene lanciato verso l'alto se $\omega = 10\ \text{rad/s}$
+e $x_0 = 15\ \text{cm}$. In caso affermativo, determini l'altezza, rispetto al punto di equilibrio, che l'oggetto raggiunge.
 
 Fig. 2
 
@@ -157,7 +136,9 @@ Fig. 2
 **Objects:** [[Spring (object)|Spring]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1A07q59VLu2msft9mG4etbJ61tyT3Qn-j/view)
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2008 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/gas,object/cylinder,object/piston"></span>
+
+
+<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2008 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/gas,object/cylinder,object/piston,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -195,26 +176,16 @@ Fig. 3
 
 <div class="qlang-split" data-lang="it"></div>
 
-3. Un recipiente cilindrico, con superficie di sezione retta $300\ \text{cm}^2$ contiene 3
-molli di gas diatoico ideale ($C_V = 5R/2$) che sono alla stessa pressione
-- esterno. Questo contenitore contiene un pistone che può muoversi senza attrito e
-tutti i muri sono adiabatici, tranne uno che può essere rimosso per
-che il gas sia in contatto con una fonte che fornisce calore a un tasso
-- il tasso di cambio è costante (vedi figura 3). In un certo istante il gas subisce un
-Il processo termodinamico illustrato nel diagramma PV di seguito e il pistone se
-si muove a velocità costante di $16,6\ \text{mm/s}$.
+3. Un recipiente cilindrico, con area della sezione trasversale di $300\ \text{cm}^2$, contiene 3
+moli di gas ideale diatomico ($C_V = 5R/2$) che si trova alla stessa pressione esterna. Questo recipiente contiene un pistone che può muoversi senza attrito e tutte le pareti sono adiabatiche, tranne una che può essere rimossa affinché il gas venga a contatto con una sorgente che fornisce calore a un tasso costante (vedi figura 3). In un determinato istante, il gas subisce un processo termodinamico illustrato nel diagramma PV sottostante e il pistone si muove con velocità costante di $16,6\ \text{mm/s}$.
 
-a) Qual è stata la variazione di temperatura del gas dopo i
+a) Qual è stata la variazione di temperatura del gas dopo che è trascorso
 $50\ \text{s}$?
 
-b) Ottieni la quantità di calore trasferita al gas durante il periodo di
+b) Ottenga la quantità di calore trasferita al gas durante questo
 intervallo di tempo.
 
-P(atm)
-1,0
-$V_1$
-$V_2$
-V
+P(atm) 1,0 $V_1$ $V_2$ V
 
 Fig. 3
 
@@ -226,24 +197,28 @@ Fig. 3
 
 <div class="qlang-split" data-lang="en"></div>
 
-3. A cylindrical container, with cross-sectional area $300\ \text{cm}^2$, contains 3 moles of an ideal diatomic gas ($C_V = 5R/2$) that is at the same external pressure. This container contains a piston that can move without friction and all the walls are adiabatic, except one that can be removed so that the gas comes into contact with a source that supplies heat at a constant rate (see figure 3). At a certain instant the gas undergoes a thermodynamic process illustrated in the PV diagram below and the piston moves with a constant speed of $16,6\ \text{mm/s}$.
+3. A cylindrical container with a cross-sectional area of $300\ \text{cm}^2$ contains 3
+moles of diatomic ideal gas ($C_V = 5R/2$) that is at the same external pressure. This container contains a frictionless movable piston, and all the walls are adiabatic except one, which can be removed so that the gas comes into contact with a source that supplies heat at a constant rate (see Figure 3). At a given instant, the gas undergoes a thermodynamic process illustrated in the PV diagram below, and the piston moves with a constant speed of $16,6\ \text{mm/s}$.
 
-a) What was the temperature variation of the gas after
-$50\ \text{s}$ have elapsed?
+a) What was the temperature change of the gas after the passage of
+$50\ \text{s}$?
 
-b) Obtain the amount of heat transferred to the gas during this time interval.
+b) Obtain the amount of heat transferred to the gas during this
+time interval.
 
-P(atm)
-1.0
-$V_1$
-$V_2$
-V
+P(atm) 1.0 $V_1$ $V_2$ V
 
 Fig. 3
 
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Gas (object)|Gas]], [[Cylinder (object)|Cylinder]], [[Piston (object)|Piston]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1A07q59VLu2msft9mG4etbJ61tyT3Qn-j/view)
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2008 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna"></span>
+
+<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2008 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,topic/oscillations-e-waves,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -271,14 +246,7 @@ Fig. 4
 <div class="qlang-split" data-lang="it"></div>
 
 4. Due onde armoniche, della stessa frequenza $f$ e lunghezza di
-l'onda $\lambda$, se si diffonde a velocità $v$. In un certo istante ogni
-una di queste si incide, in fase, su un mezzo in cui le sue velocità sono
-$v_1 = \frac{2}{3}v$ e $v_2 = \frac{v}{2}$ rispettivamente. Dopo aver percorso una distanza $d$
-all'interno di questi media le onde emergono verso il mezzo dove la loro velocità
-è $v$ e poi si superponono in un punto P che è a un grande
-Distanza $l$ tra i mezzi. Supponendo che $f$, indipendentemente dal mezzo, rimanga
-di $d$, per $\lambda$, per cui:
-in P si verifica un'interferenza distruttiva.
+Onda $\lambda$, se propagano con velocità $v$. In un dato istante ciascuna di esse incide, in fase, su un mezzo in cui le loro velocità sono rispettivamente $v_1 = \frac{2}{3}v$ e $v_2 = \frac{v}{2}$. Dopo aver percorso una distanza $d$ all'interno di questi mezzi, le onde emergono nel mezzo in cui la loro velocità è $v$ e, successivamente, si sovrappongono in un punto P che si trova a una grande distanza $l$ dai mezzi. Supponendo che $f$, indipendentemente dal mezzo, rimanga costante, fornisci tre possibili valori di $d$, in funzione di $\lambda$, affinché in P si abbia un'interferenza distruttiva.
 
 Fig. 4
 
@@ -290,15 +258,8 @@ Fig. 4
 
 <div class="qlang-split" data-lang="en"></div>
 
-4. Two harmonic waves of the same frequency $f$ and length of
-The wavelength $\lambda$, if propagated at $v$ speed. At a certain moment each
-One of them is, in phase, affecting a medium where its velocities are
-respectivamente $v_1 = \frac{2}{3}v$ e $v_2 = \frac{v}{2}$. After travelling a distance $d$
-Within these media the waves emerge into the medium where their velocity
-is $v$ and then overlap at a point P that is a large
-distance $l$ from the media. Assuming that $f$, regardless of the medium, remains
-constant, provide three possible values of $d$, for $\lambda$, so that
-In P there is destructive interference.
+4. Two harmonic waves, with the same frequency $f$ and wavelength of
+Waves $\lambda$ propagate with speed $v$. At a given instant, each of them falls in phase upon a medium in which their speeds are respectively $v_1 = \frac{2}{3}v$ and $v_2 = \frac{v}{2}$. After traveling a distance $d$ within these media, the waves emerge into the medium in which their speed is $v$ and then superpose at a point P that is at a great distance $l$ from the media. Assuming that $f$ remains constant regardless of the medium, provide three possible values of $d$, as a function of $\lambda$, such that destructive interference occurs at P.
 
 Fig. 4
 
@@ -310,7 +271,7 @@ Fig. 4
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2008 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/sphere"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2008 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/sphere,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -343,19 +304,12 @@ Fig. 5
 <div class="qlang-split" data-lang="it"></div>
 
 5. Un oggetto è costruito da due semisfere concentriche di vetro di
-i raggi $r$ e $R = 2r$ e i valori di refrazione $n_1$ e $n_2$, come indicato in figura 5.
-Si incide su una superficie di raggio minore un raggio ristretto di luce
-puntata verso il centro O, ad un'altezza $x$ dell'asse centrale. Il fascio soffre
-rifrazione e sbocco sulla superficie della semisfera maggiore a un punto di altezza
-$y = x$, sotto l'asse centrale. Un secondo oggetto è costruito in modo
-simile, ma con indici di refrazione scambiati, questo è la semisfera
-il di raggio inferiore ha un indice di refrazione $n_2$ e il di raggio superiore $n_1$.
+raggi $r$ e $R = 2r$ e indici di rifrazione $n_1$ e $n_2$, secondo la figura 5. Si fa incidere sulla superficie di raggio minore un fascio stretto di luce diretto verso il centro O, a un'altezza $x$ dall'asse centrale. Il fascio subisce rifrazione ed esce dalla superficie della semisfera maggiore in un punto di altezza $y = x$, al di sotto dell'asse centrale. Un secondo oggetto viene costruito in modo simile, ma con gli indici di rifrazione scambiati, cioè la semisfera di raggio minore ha indice di rifrazione $n_2$ e quella di raggio maggiore ha indice $n_1$.
 
-a) Qual è il rapporto tra $x$ e $y$ per questo secondo oggetto?
+a) Qual è la relazione tra $x$ e $y$ per questo secondo oggetto?
 
-b) Per quale degli oggetti esiste un valore $x$ superiore al quale il
-Il fascio incidente è totalmente riflesso nell'interfaccia tra i due mezzi?
-Determina tale valore espresso in funzione di $r$.
+b) Per quale degli oggetti esiste un valore di $x$ al di sopra del quale il
+Il fascio incidente viene riflesso totalmente all'interfaccia tra i due mezzi? Determina tale valore, esprimendolo in funzione di $r$.
 
 Fig. 5
 
@@ -367,20 +321,13 @@ Fig. 5
 
 <div class="qlang-split" data-lang="en"></div>
 
-5. An object is constructed from two concentric glass semispheres of
-radii $r$ and $R = 2r$ and of refractive indices $n_1$ and $n_2$, as shown in Figure 5.
-A narrow beam of light is focused on the surface of the radius less
-pointed to the centre O, at a height $x$ of the centre axis. The beam is suffering
-refraction and exits the surface of the larger semisphere at a point of height
-$y = x$ below the centre axis. A second object is constructed in the form of
-Similar, but with exchanged refractive indices, this is the semisphere.
-The lower radius has a refractive index $n_2$ and the higher radius has an index $n_1$.
+5. An object is constructed from two concentric glass hemispheres of
+Rays $r$ and $R = 2r$ and refractive indices $n_1$ and $n_2$, as shown in Figure 5. A narrow beam of light directed toward the center O is incident on the surface of the smaller sphere at a height $x$ above the central axis. The beam is refracted and emerges from the surface of the larger hemisphere at a point at a height $y = x$ below the central axis. A second object is constructed similarly, but with the refractive indices swapped—that is, the hemisphere of smaller radius has refractive index $n_2$, and the one of larger radius has refractive index $n_1$.
 
-(a) What is the ratio of $x$ to $y$ for this second object?
+a) What is the relationship between $x$ and $y$ for this second object?
 
-(b) For which of the objects there is a value of $x$ above which the
-incident beam is fully reflected in the interface between the two media?
-Determine this value by expressing it in terms of $r$.
+b) For which of the objects is there a value of $x$ above which the
+Is the incident beam totally reflected at the interface between the two media? Determine this value, expressing it in terms of $r$.
 
 Fig. 5
 
@@ -392,7 +339,7 @@ Fig. 5
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2008 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/mirror,object/pendulum,object/screen"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2008 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/mirror,object/pendulum,object/screen,topic/oscillations-e-waves,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -436,32 +383,17 @@ Fig. 7
 
 <div class="qlang-split" data-lang="it"></div>
 
-6. Uno specchio, appeso al soffitto da un filo che passa attraverso il suo asse
-centrale, in forma di pendolo di torsione che oscilla secondo l'equazione
-$\alpha(t) = \alpha_o \operatorname{sen}(\omega t + \varphi_o)$ (il senso positivo di rotazione è indicato nella figura
-6). Un fascio di luce (proveniente da un laser) perpendicolare al filo incide
-sopra il centro dello specchio e la luce riflessa raggiunge una tela cilindrica,
-il filo coincide con il filo e ha un raggio di curvatura $1\ \text{m}$. In questo momento
-se la torsione del filo è zero, il fascio di luce forma un angolo $\theta = \frac{\pi}{20}$ con la
-normale allo specchio e, di fronte allo specchio, nella direzione della sua normale,
-c'è un rilevatore che emette un segnale ogni volta che il raggio di luce riflessa
-attraverso lo specchio, lo colpisce. Si sa anche che il rilevatore è fisso e
-situato nella posizione in cui il raggio riflesso sullo schermo raggiunge uno dei suoi
-estremi di oscillazione. Il grafico di segnale (S) X tempo (t) è mostrato in
-Figura 7.
+6. Uno specchio, sospeso al soffitto da un filo che passa per il suo asse
+Al centro, si forma un pendolo di torsione che oscilla secondo l'equazione $\alpha(t) = \alpha_o \operatorname{sen}(\omega t + \varphi_o)$ (il verso positivo di rotazione è indicato nella figura 6). Un fascio di luce (proveniente da un laser), perpendicolare al filo, incide sul centro dello specchio, e la luce riflessa raggiunge uno schermo cilindrico il cui asse coincide con il filo e ha raggio di curvatura $1\ \text{m}$. Nel momento in cui la torsione nel filo è nulla, il fascio di luce forma un angolo $\theta = \frac{\pi}{20}$ con la normale allo specchio e, di fronte allo specchio, nella direzione della sua normale, vi è un rilevatore che emette un segnale ogni volta che il raggio di luce riflesso dallo specchio lo raggiunge. Si sa inoltre che il rilevatore è fisso e si trova nella posizione in cui il raggio riflesso sullo schermo raggiunge uno dei suoi estremi di oscillazione. Il grafico segnale (S) vs tempo (t) è mostrato nella figura 7.
 
 Fig. 6
 
 a) Determina i valori di $\alpha_0$, $\omega$ e $\varphi_0$
 
-b) Scrivi anche l'equazione che descrive il movimento della
-immagine riflessa sullo schermo.
+b) Scriva anche l'equazione che descrive il moto della
+Immagine riflessa sullo schermo.
 
-S
-0,0
-0,5
-1,0
-t(s)
+S 0,0 0,5 1,0 t(s)
 
 Fig. 7
 
@@ -473,32 +405,17 @@ Fig. 7
 
 <div class="qlang-split" data-lang="en"></div>
 
-6. A mirror, hanging from the ceiling by a thread that passes through its axis
-central, forming a torsion pendulum which oscillates according to the equation
-$\alpha(t) = \alpha_o \operatorname{sen}(\omega t + \varphi_o)$ (the positive direction of rotation is shown in Figure
-6). A beam of light (from a laser) perpendicular to the wire shall be affixed
-above the centre of the mirror and the reflected light hits a cylindrical screen,
-axis coincides with the wire and has a radius of curvature of $1\ \text{m}$. In the moment
-where the wire torsion is zero, the beam of light forms an angle $\theta = \frac{\pi}{20}$ with the
-normal to the mirror and in front of the mirror in the direction of its normal,
-There is a detector that emits a signal every time the ray of light reflected
-through the mirror, hits him. It is also known that the detector is fixed and
-located in the position where the beam reflected on the screen hits one of its
-the extremes of oscillation. The signal graph (S) X time (t) is shown in
-The following table shows the following:
+6. A mirror, suspended from the ceiling by a thread that passes through its axis
+Centrally, it forms a torsion pendulum that oscillates according to the equation $\alpha(t) = \alpha_o \operatorname{sen}(\omega t + \varphi_o)$ (the positive direction of rotation is indicated in Figure 6). A beam of light (from a laser), perpendicular to the wire, falls on the center of the mirror, and the reflected light strikes a cylindrical screen whose axis coincides with the wire and whose radius of curvature is $1\ \text{m}$. At the instant when the torsion in the wire is zero, the light beam makes an angle $\theta = \frac{\pi}{20}$ with the normal to the mirror, and in front of the mirror, in the direction of its normal, there is a detector that emits a signal each time the ray of light reflected by the mirror strikes it. It is also known that the detector is fixed and located at the position where the ray reflected on the screen reaches one of its oscillation extremes. The signal (S) versus time (t) graph is shown in Figure 7.
 
 Fig. 6
 
-(a) Determine the values of $\alpha_0$, $\omega$ and $\varphi_0$
+a) Determine the values of $\alpha_0$, $\omega$, and $\varphi_0$
 
-(b) Write also the equation describing the motion of the
-image reflected on the screen.
+b) Also write the equation that describes the motion of the
+Image reflected on the screen.
 
-S
-0,0
-0,5
-1,0
-t(s)
+S 0,0 0,5 1,0 t(s)
 
 Fig. 7
 
@@ -510,7 +427,7 @@ Fig. 7
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2008 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/point-charge"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2008 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/point-charge,topic/electrostatics,topic/magnetism,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -543,21 +460,8 @@ Fig. 8
 
 <div class="qlang-split" data-lang="it"></div>
 
-7. Un corpo elettricamente neutro e di massa $m_o$, attraversa con
-velocità costante $\vec{v}_o$ una regione in cui esiste un campo elettrico
-Uniforme $\vec{E}$, perpendicolare alla direzione di diffusione. Al raggiungimento del
-A un punto il corpo esplode in due frammenti della stessa massa. O
-Il primo frammento mantiene la stessa direzione e senso del movimento
-originale, la sua velocità modulare triplo la velocità iniziale; e
-penetra una regione in cui c'è un campo magnetico uniforme $\vec{B}$,
-perpendicolare alla sua direzione di movimento e il cui senso è indicato nella
-- Figura. Questo frammento, dopo un breve intervallo di tempo, si scontrerà con il
-punto P, a $d$ dal punto in cui è entrato. Considerando che,
-Dopo l'esplosione, le uniche forze che agiscono sui frammenti sono
-i campi $\vec{E}$ e/o $\vec{B}$ (cioè ignorare qualsiasi forza)
-gravità o qualsiasi interazione tra i frammenti), scrive
-Equation trajectory $y = y(x)$ del secondo frammento a partire dal
-Il momento in cui entra nella regione in cui esiste un campo.
+7. Un corpo, elettricamente neutro e di massa $m_o$, attraversa con
+velocità costante $\vec{v}_o$, una regione in cui esiste un campo elettrico uniforme $\vec{E}$, perpendicolare alla sua direzione di propagazione. Raggiungendo il punto A, il corpo esplode in due frammenti di uguale massa. Il primo frammento mantiene la stessa direzione e lo stesso verso del moto originale; il modulo della sua velocità è il triplo della velocità iniziale, e il frammento penetra in una regione in cui è presente un campo magnetico uniforme $\vec{B}$, perpendicolare alla sua direzione di moto e il cui verso è mostrato nella figura. Questo frammento, dopo un breve intervallo di tempo, impatta nel punto P, a una distanza $d$ dal punto in cui è entrato. Considerando che, dopo l'esplosione, le uniche forze che agiscono sui frammenti sono quelle dovute ai campi $\vec{E}$ e/o $\vec{B}$ (vale a dire, si ignori qualsiasi forza gravitazionale o qualsiasi interazione tra i frammenti), scriva l'equazione della traiettoria $y = y(x)$ del secondo frammento a partire dal momento in cui esso entra nella regione in cui esiste un campo.
 
 Fig. 8
 
@@ -569,21 +473,8 @@ Fig. 8
 
 <div class="qlang-split" data-lang="en"></div>
 
-7. A body, electrically neutral and of $m_o$ mass, passes through the
-constant speed $\vec{v}_o$ a region where an electric field exists
-uniform $\vec{E}$ perpendicular to its direction of propagation. At the time of the
-At a point the body explodes into two fragments of the same mass. O
-The first fragment maintains the same direction and direction of movement
-the original, the speed module being three times the initial speed, and
-penetrates a region where there is a uniform magnetic field $\vec{B}$,
-perpendicular to its direction of motion and whose direction is shown in
-It's a figure. This fragment, after a brief interval, collides with the
-point P, at a distance $d$ from the point where it entered. Whereas,
-After the explosion, the only forces acting on the fragments are
-aquelas devido aos campos $\vec{E}$ e/ou $\vec{B}$ (ou seja, ignore qualquer força
-gravitational or any interaction between the fragments), write the
-Equation of the trajectory $y = y(x)$ of the second fragment from the
-The moment he enters the region where there is a field.
+7. A body, electrically neutral and with mass $m_o$, passes through with
+constant velocity $\vec{v}_o$ a region where there is a uniform electric field $\vec{E}$, perpendicular to its direction of propagation. Upon reaching point A, the body explodes into two fragments of equal mass. The first fragment retains the same direction and sense of motion as the original motion, with the magnitude of its velocity being three times the initial velocity, and it enters a region where there is a uniform magnetic field $\vec{B}$, perpendicular to its direction of motion and whose sense is shown in the figure. After a brief interval of time, this fragment collides with point P, at a distance $d$ from the point where it entered. Assuming that, after the explosion, the only forces acting on the fragments are those due to the fields $\vec{E}$ and/or $\vec{B}$ (that is, ignore any gravitational force or any interaction between the fragments), write the equation of the trajectory $y = y(x)$ of the second fragment from the moment it enters the region where a field exists.
 
 Fig. 8
 
@@ -595,7 +486,7 @@ Fig. 8
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2008 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/photon,object/electron"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2008 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/photon,object/electron,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -622,15 +513,10 @@ b) O comprimento de onda de de Broglie destes elétrons.
 
 <div class="qlang-split" data-lang="it"></div>
 
-8. Una lampada ad idrogeno illumina una cellula fotoelettrica il cui compito è
-il lavoro è $2,656\ \text{eV}$. In fronte alla cellula c'è un filtro che permette di
-passaggio di luce visibile. Quindi il filtro permetterà l'incidenza
-solo le prime tre linee a più bassa energia della serie di
-Balmer (serie che ha come livello la transizione tra livelli di energia
-inferiore $n = 2$). Sapendo che l'energia dell'idrogeno è data da
-$E_n = -\frac{13,6}{n^2}\ \text{eV}$, determinare
+8. Una lampada a idrogeno illumina una cella fotoelettrica la cui funzione
+Il lavoro è di $2,656\ \text{eV}$. Davanti alla cella c'è un filtro che consente il passaggio solo della luce visibile. Pertanto, il filtro permetterà l'incidenza solo delle prime tre righe di energia più bassa della serie di Balmer (serie la cui transizione tra livelli energetici ha come livello inferiore $n = 2$). Sapendo che l'energia dell'idrogeno è data da $E_n = -\frac{13,6}{n^2}\ \text{eV}$, determina
 
-a) L'energia cinetica massima (in eV) degli elettroni foto-ejetti
+a) L'energia cinetica massima (in eV) degli elettroni fotoemessi
 
 b) La lunghezza d'onda di de Broglie di questi elettroni.
 
@@ -642,17 +528,12 @@ b) La lunghezza d'onda di de Broglie di questi elettroni.
 
 <div class="qlang-split" data-lang="en"></div>
 
-8. A hydrogen lamp illuminates a photoelectric cell whose function is to
-The work is $2,656\ \text{eV}$. In front of the cell is a filter that allows the
-passing only by visible light. So the filter will allow the incidence
-Only the first three lowest energy lines of the series
-Balmer (series whose transition between energy levels has as level
-inferior $n = 2$). The energy of hydrogen is given by
-$E_n = -\frac{13,6}{n^2}\ \text{eV}$, determine
+8. A hydrogen lamp illuminates a photoelectric cell whose function
+The work is by $2,656\ \text{eV}$. In front of the cell, there is a filter that allows only visible light to pass through. Therefore, the filter will allow only the first three lines of lowest energy in the Balmer series to impinge (a series in which the lower energy level of the transition between energy levels is $n = 2$). Given that the energy of hydrogen is given by $E_n = -\frac{13,6}{n^2}\ \text{eV}$, determine
 
-(a) The maximum kinetic energy (in eV) of the photo-ejected electrons
+a) The maximum kinetic energy (in eV) of the photoemitted electrons
 
-(b) The de Broglie wavelength of these electrons.
+b) The de Broglie wavelength of these electrons.
 
 **Topic:** [[Modern-Quantum Physics]]
 **Metodi:** [[Photon Energy Relation (metodo)|Photon Energy Relation]], [[Bohr Model & Quantization (metodo)|Bohr Model & Quantization]], [[de Broglie Relation (metodo)|de Broglie Relation]]

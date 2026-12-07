@@ -10,6 +10,15 @@ pdf: gare di altri paesi/India/chimica/INChO-2008.pdf
 cluster: Termodinamica
 n_problemi: '9'
 tags:
+  - topic/modern-quantum-physics
+  - topic/conservation-of-energy
+  - topic/thermodynamics
+  - topic/geometric-optics
+  - topic/electromagnetic-induction
+  - topic/nuclear-e-particle-physics
+  - topic/gravitation
+  - topic/magnetism
+  - topic/oscillations-e-waves
   - kg/prova
   - anno/2008
   - paese/India

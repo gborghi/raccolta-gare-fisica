@@ -10,6 +10,12 @@ pdf: gare di altri paesi/Brasile/OBF2017_Provas/NIVEL II FASE 2  OBF 2017 I.pdf
 cluster: Meccanica
 n_problemi: '12'
 tags:
+  - topic/newtonian-mechanics
+  - topic/conservation-of-energy
+  - topic/fluid-mechanics
+  - topic/thermodynamics
+  - topic/oscillations-e-waves
+  - topic/geometric-optics
   - kg/prova
   - anno/2017
   - paese/Brasile

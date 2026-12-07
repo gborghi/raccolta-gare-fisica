@@ -45,6 +45,7 @@ Negli animali bilateralmente simmetrici, la segmentazione del corpo in una serie
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -85,6 +86,7 @@ Mentre si discute dell'evoluzione umana in genere gli stock omini, preistorici e
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -153,6 +155,7 @@ Correla le caratteristiche di cui sopra (i)(iv) con le parti etichettate (14) ne
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -193,6 +196,7 @@ Molti insetti sono gravi parassiti delle piante. Gli insetti succhiatori di sap 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -233,6 +237,7 @@ Che tipo di articolazione si trova tra il processo odontoide della seconda verte
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -287,6 +292,7 @@ Concorre le voci indicate nella colonna 1 con quelle della colonna 2:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -327,6 +333,7 @@ La cavità timpanica è collegata alla capsula uditiva attraverso aperture molto
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -367,6 +374,7 @@ Attualmente, tutti i veicoli nuovi venduti e registrati in India dovrebbero esse
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -421,6 +429,7 @@ Indicare la corretta sequenza di malattie causate dall'accumulo di prodotti cont
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -479,6 +488,7 @@ Scegliere l' opzione corretta:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -529,6 +539,7 @@ Sotto il microscopio elettronico la "cromatina" sembra avere una serie di strutt
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -577,6 +588,7 @@ Le due dichiarazioni contrassegnate come ASSERTIONE (A) e RACCIO (R) sono riport
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -627,6 +639,7 @@ Nel diagramma di seguito, quali sono i tipi massimi di livelli di ploidy delle v
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -667,6 +680,7 @@ Secondo la teoria della coesione per l'ascesa della sappa in alberi alti, tutte 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -707,6 +721,7 @@ Alcuni maschi umani mostrano ipertricosis dell'orecchio. Quale delle seguenti ca
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -747,6 +762,7 @@ Qual è l'accordo tra le seguenti per proteggere lo strato di ozono della strato
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -787,6 +803,7 @@ Un campione di latte di 1,0 litro pesa 1,032 kg. Il latte contiene 4% di grasso 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -827,6 +844,7 @@ Un ricercatore richiede 50 ml di soluzione acquosa $\text{NaNO}_3$ contenente 70
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -867,6 +885,7 @@ Un isomero strutturale di $\text{C}_2\text{H}_4\text{I}_2$ contiene entrambi gli
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -946,6 +965,7 @@ Quanti mole del cosiddetto "gas elettronico" pesano un chilogrammo?
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -990,6 +1010,7 @@ Due piccole sfere di carbonio ${}^{12}_6\text{C}$ di peso di 1 g sono tenute a 1
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Sphere (object)|Sphere]], [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -1044,6 +1065,7 @@ La scelta corretta per le proprietà delle specie atomiche riportate nella tabel
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Atom (object)|Atom]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -1088,6 +1110,7 @@ Durante il controllo di routine di alcuni pazienti, il medico misura la temperat
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -1128,6 +1151,7 @@ Il pH dell'acqua pura neutrale a 25°C è di 7. Quando l'acqua è riscaldata a 7
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -1168,6 +1192,7 @@ La concentrazione (mole/litro) di ioni di idronio $[\text{H}_3\text{O}^+]$ per u
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -1204,26 +1229,26 @@ Compound B: $\text{H}_2\text{C}=\text{CCl}_2$ (1,1-dichloroethylene)
 
 <div class="qlang-split" data-lang="it"></div>
 
-I valori attesi del punto di ebollizione normale dei due composti A e B riportati di seguito sono rispettivamente $T_A$ e $T_B$. Allora...
+I valori attesi del punto di ebollizione normale dei due composti A e B indicati di seguito sono $T_A$ e $T_B$ rispettivamente. Allora
 
 <!--fig:start-->
 **Quesito 27**
 ![[NSEJS_2024_Question_p7_f5.png]]
 <!--fig:end-->
 
-Composto A: $\text{Cl}_2\text{C}=\text{CCl}_2$ (tetrachloroetilene)
-Composto B: $\text{H}_2\text{C}=\text{CCl}_2$ (1,1 dicloroetilene)
+Composto A: $\text{Cl}_2\text{C}=\text{CCl}_2$ (tetracloroetilene) Composto B: $\text{H}_2\text{C}=\text{CCl}_2$ (1,1-dicloroetilene)
 
 - (a) $T_A < T_B$
 - (b) $T_A = T_B$
 - (c) $T_A > T_B$
-- (d) Non è prevedibile
+- (d) Non può essere previsto
 
 **Topic:** [[Organic Chemistry]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -1264,6 +1289,7 @@ Qual è il materiale più forte (in termini di resistenza alla trazione)?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -1304,6 +1330,7 @@ Quale coppia dei seguenti elementi del gruppo 13 rappresenta la coppia dello sta
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -1344,6 +1371,7 @@ Per un viaggio sicuro e sicuro, le airbags sono utilizzate nei veicoli/automobil
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -1384,6 +1412,7 @@ Il metallo più utilizzato nelle soluzioni di contrasto per la risonanza magneti
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -1432,6 +1461,7 @@ Il destino dell'atomo di ossigeno etichettato ($\text{O}^{18}$) nel prodotto è:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -1472,6 +1502,7 @@ Quale dei seguenti movimenti ha la maggiore magnitudo di accelerazione? Supponia
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -1522,6 +1553,7 @@ Un'onda sonora si propaga in un mezzo nella direzione $+x$ a una velocità di 36
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -1576,6 +1608,7 @@ Se $F_1$ e $F_2$ sono forze galleggianti che agiscono sulla sfera nelle due situ
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -1611,25 +1644,23 @@ Now choose the correct option:
 
 <div class="qlang-split" data-lang="it"></div>
 
-Una macchina si muove su una strada di cemento orizzontale con una velocità uniforme di 90 km/h. Leggi le seguenti affermazioni sul movimento della macchina.
+Un'automobile si muove su una strada orizzontale in cemento con una velocità uniforme di 90 km/h. Leggi le seguenti affermazioni riguardanti il moto dell'automobile.
 
-$S_1$: l'accelerazione dell'auto è zero
-$S_2$: nessuna forza agisce sull'auto
-$S_3$: L'energia cinetica e la quantità di moto lineare della vettura sono costanti durante questo movimento
-$S_4$: Motore della macchina non funziona
+$S_1$: L'accelerazione dell'auto è zero $S_2$: Nessuna forza agisce sull'auto $S_3$: L'energia cinetica e la quantità di moto lineare dell'auto sono costanti durante questo moto $S_4$: Il motore dell'auto non compie lavoro
 
-Scegli la scelta giusta:
+Ora scegli l'opzione corretta:
 
-- a) Solo le dichiarazioni $S_1$ e $S_2$ sono vere
-- b) Solo le affermazioni $S_1$ e $S_3$ sono vere
-- c) Solo le affermazioni $S_1$, $S_2$ e $S_3$ sono vere
-- (d) Tutte le dichiarazioni $S_1$, $S_2$, $S_3$ e $S_4$ sono vere
+- (a) Solo le affermazioni $S_1$ e $S_2$ sono vere
+- (b) Solo le affermazioni $S_1$ e $S_3$ sono vere
+- (c) Solo le affermazioni $S_1$, $S_2$ e $S_3$ sono vere
+- (d) Tutte le affermazioni $S_1$, $S_2$, $S_3$ e $S_4$ sono vere
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Conservation of Energy (metodo)|Conservation of Energy]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -1670,6 +1701,7 @@ Una particella si muove lungo un percorso circolare di diametro $D = 14$ cm con 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -1697,7 +1729,7 @@ Let $P_a$, $P_b$ and $P_c$ are the values of liquid pressure on the base of vess
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
 **Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
@@ -1722,8 +1754,9 @@ $P_a$, $P_b$ e $P_c$ sono i valori della pressione liquida sulla base dei recipi
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -1759,18 +1792,15 @@ Now, choose the correct option:
 
 <div class="qlang-split" data-lang="it"></div>
 
-Una formica si muove a velocità costante sull'asse principale dello specchio concavo di distanza focale $f$, da un punto a distanza $5f$ dal polo dello specchio al focale $F$ dello specchio. Durante il movimento della formica (considerate la formica come un punto), la sua immagine si forma dallo specchio:
+Una formica si muove a velocità costante sull'asse principale di uno specchio concavo avente distanza focale $f$, da un punto distante $5f$ dal polo dello specchio fino al fuoco $F$ dello specchio. Durante il moto della formica (si consideri la formica come un punto), la sua immagine formata dallo specchio:
 
-$S_1$: si muove a velocità costante
-$S_2$: ha la stessa velocità di quella della formica quando la formica è al centro della curvatura $C$ dello specchio
-$S_3$: si muove più lentamente all'inizio e più velocemente verso la fine
-$S_4$: si muove più velocemente all'inizio e più lentamente verso la fine
+$S_1$: si muove a velocità costante $S_2$: ha la stessa velocità di quella della formica quando la formica si trova nel centro di curvatura $C$ dello specchio $S_3$: all'inizio si muove più lentamente e verso la fine più velocemente $S_4$: all'inizio si muove più velocemente e verso la fine più lentamente
 
-Ora scegli la scelta giusta:
+Ora, scegli l'opzione corretta:
 
-- a) Solo la dichiarazione $S_1$ è corretta
-- b) Le dichiarazioni $S_2$ e $S_3$ sono corrette
-- c) Solo la dichiarazione $S_3$ è corretta
+- (a) Solo l'affermazione $S_1$ è corretta
+- (b) Le affermazioni $S_2$ e $S_3$ sono corrette
+- (c) Solo l'affermazione $S_3$ è corretta
 - (d) Le affermazioni $S_2$ e $S_4$ sono corrette
 
 **Topic:** [[Geometric Optics]]
@@ -1778,6 +1808,7 @@ Ora scegli la scelta giusta:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -1818,6 +1849,7 @@ Qual è l'unità di corrente elettrica ($i$) che non può essere utilizzata come
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -1858,6 +1890,7 @@ Dal famoso rapporto di equivalenza di massa-energia di Einstein, l'energia equiv
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -1908,6 +1941,7 @@ Ogni resistenza della rete elettrica mostrata come tetraedro nella figura adiace
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -1948,6 +1982,7 @@ Due particelle di massa di 1 kg e 4 kg si muovono con uguale energia cinetica. I
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -1998,6 +2033,7 @@ Le bobine di conduttore sono tutte situate nel piano $Y$-$Z$ nelle figure seguen
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Coil (object)|Coil]], [[Magnet (object)|Magnet]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -2018,7 +2054,7 @@ The heater filament of an electric kettle is made up of a conducting wire of len
 **Topic:** [[Circuits]], [[Thermodynamics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Wire (object)|Wire]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Wire (object)|Wire]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
 **Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
@@ -2036,8 +2072,9 @@ Il filamento di riscaldamento di una caldaia elettrica è costituito da un filo 
 **Topic:** [[Circuits]], [[Thermodynamics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Wire (object)|Wire]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Wire (object)|Wire]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -2078,6 +2115,7 @@ Su binari retti un treno si muove a velocità costante $v$. All'improvviso un ca
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -2118,6 +2156,7 @@ Una persona con miopia non può vedere chiaramente gli oggetti oltre 2,5 metri. 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -2158,6 +2197,7 @@ La massa e il raggio del pianeta-uno sono rispettivamente $M$ e $R$. La massa e 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -2198,6 +2238,7 @@ Qual è la pianta che ha/ha aril commestibile?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **a, b, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -2238,6 +2279,7 @@ Quale delle seguenti affermazioni relative ai virus è/sono errate?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **c, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -2278,6 +2320,7 @@ Quale delle seguenti divisioni principali delle alghe è/sono caratterizzata da 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **b, c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -2318,6 +2361,7 @@ Qual è/sono vera/s) di queste affermazioni?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **a, c, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -2358,6 +2402,7 @@ Quale dei seguenti colloidi è/sono farmaci?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **a, b, c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -2398,6 +2443,7 @@ In quale dei seguenti processi si riduce l'atomo N?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **c, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -2438,6 +2484,7 @@ Qual è/sono vera/veritiera di una delle seguenti affermazioni se un mole di $\t
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **a, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -2478,6 +2525,7 @@ Selezionare la corretta affermazione ((s) per un elemento che ha elettroni 2K, 8
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **a, b, c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -2528,6 +2576,7 @@ Lo schermo S è posizionato a una distanza di 75 cm di fronte ad un oggetto illu
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Lens (object)|Lens]], [[Screen (object)|Screen]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **a, b, c, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -2582,6 +2631,7 @@ Scegliere l'opzione corretta:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Resistor (object)|Resistor]], [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **a, c, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -2622,6 +2672,7 @@ Un treno, che si muove su una pista orizzontale dritta con una velocità costant
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **a, b, c, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -2676,4 +2727,5 @@ Il grafico OAB è $v$-$t$ grafico per l'atleta Ramesh, il grafico DE è $v$-$t$ 
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **b, c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)

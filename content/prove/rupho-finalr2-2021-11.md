@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Russia 2021 — Quesito 1" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/wheel,object/spring"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Russia 2021 — Quesito 1" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/wheel,object/spring,topic/oscillations-e-waves,topic/rotational-dynamics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -45,22 +45,11 @@ B2) How will the answer change if the axis rotates counterclockwise instead?
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 1. La massa di una ruota di raggio $R$ posizionata orizzontalmente montata su un asse verticale O (vedere
-figura) è uguale a $m$ ed è uniformemente distribuito sul suo confine. Fabbricazioni di gomma di rigidità $k$ e
-$3k$ sono fissati ai punti A e B dello stesso diametro. Le altre estremità dei fili sono attaccate
-- Al muro verticale. In stato di equilibrio il segmento AB è parallelo al muro, i fili sono
-non si abbatte né si deforma, la distanza tra loro è $2R$
-Figura 1: Problema 1
-A. Lasciate che il disco possa ruotare, senza attrito, attorno all'asse. Determina il periodo di
+Problema 1. La massa di una ruota disposta orizzontalmente, di raggio $R$, montata su un asse verticale O (vedi figura), è pari a $m$ ed è distribuita uniformemente sul suo bordo. Fili di gomma con rigidezza $k$ e $3k$ sono fissati nei punti A e B, che giacciono sulla stessa diametrale. Le altre estremità dei fili sono ancorate al muro verticale. Nello stato di equilibrio, il segmento AB è parallelo al muro, i fili non sono afflosciati né deformati, e la distanza tra di essi è $2R$. Figura 1: Problema 1
+A. Si ammetta che il disco possa ruotare, senza attrito, attorno all'asse. Determinare il periodo di piccole
 oscillazioni del disco.
-B. L'asse ruota in senso orario con una velocità angolare costante sufficientemente grande. La frizione tra
-l'asse e la ruota sono asciugati. Il momento massimo delle forze di attrito che agiscono sulla ruota è $M_0$
-di tipo $M_0 \ll kR^2$. All'inizio la ruota viene tenuta mentre i fili rimangono allenti, poi la ruota
-- E' rilasciato.
-B1) Quanto tempo dopo la velocità angolare della ruota diventerà massima?
-Che cosa sarà
-- Questa velocità massima?
-B2) Come cambierà la risposta se invece l'asse ruota in senso contrario all'orologio?
+B. L'asse ruota in senso orario con una velocità angolare costante sufficientemente elevata. L'attrito tra
+L'albero e la ruota sono asciutti. Il momento massimo delle forze di attrito che agiscono sulla ruota è $M_0$, in modo tale che $M_0 \ll kR^2$. Inizialmente la ruota viene trattenuta mentre i fili restano non tesi; poi la ruota viene rilasciata. B1) Quanto tempo dopo ciò la velocità angolare della ruota raggiungerà il valore massimo? Quale sarà questa velocità massima? B2) Come cambierà la risposta se invece l'albero ruota in senso antiorario?
 
 **Topic:** [[Oscillations & Waves]], [[Rotational Dynamics]], [[Newtonian Mechanics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -70,7 +59,7 @@ B2) Come cambierà la risposta se invece l'asse ruota in senso contrario all'oro
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Russia 2021 — Quesito 2" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/heat-engine"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Russia 2021 — Quesito 2" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/heat-engine,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -97,26 +86,18 @@ powers $n = N_2/N_1$
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 2. La macchina termico della stanza che funziona come sistema di scissione opera sul Carnot inverso
-La temperatura del ambiente e dell'aria esterna corrispondono alle temperature
-in isotermi del ciclo.In estate, quando la temperatura fuori dalla finestra è $+27\ ^\circ\text{C}$. Il
-sistema split, che funziona in modalità aria condizionata (come unità di refrigerazione), mantiene la temperatura ambiente a
-$+17\ ^\circ\text{C}$ e consuma dalla rete elettrica una potenza media $N_1$. All'inizio dell'inverno, quando il
-la temperatura esterna scende a $-3\ ^\circ\text{C}$, il sistema diviso passa alla modalità pompa di calore e mantiene la stessa
-La temperatura ambiente è di $+17\ ^\circ\text{C}$ come in estate, con un consumo medio di potenza $N_2$.
-il flusso di calore (attraverso le finestre e le pareti) è proporzionale alla differenza di temperatura tra
-all'interno e all'esterno, con lo stesso coefficiente di proporzionalità in estate e in inverno. Trova il rapporto di
-potenze $n = N_2/N_1$
+Problema 2. La macchina termica della stanza, che funziona come impianto a split, opera secondo il ciclo di Carnot inverso, e si può supporre che le temperature della stanza e dell'ambiente esterno corrispondano alle temperature sulle isoterme del ciclo. In estate, quando la temperatura all'esterno della finestra è $+27\ ^\circ\text{C}$, l'impianto a split, funzionando in modalità climatizzazione (come unità frigorifera), mantiene la temperatura della stanza a $+17\ ^\circ\text{C}$ e assorbe dalla rete elettrica una potenza media di $N_1$. All'inizio dell'inverno, quando la temperatura all'esterno scende a $-3\ ^\circ\text{C}$, l'impianto a split passa alla modalità pompa di calore e mantiene la stessa temperatura della stanza, pari a $+17\ ^\circ\text{C}$, come in estate, assorbendo una potenza media di $N_2$. Si può supporre che il flusso termico (attraverso le finestre e le pareti) sia proporzionale alla differenza di temperatura tra la stanza e l'esterno, con lo stesso coefficiente di proporzionalità in estate e in inverno. Determinare il rapporto delle potenze $n = N_2/N_1$.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Conservation of Energy (metodo)|Conservation of Energy]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Heat Engine (object)|Heat Engine]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1ELkiveZukTlXZDunW6F2esK9zkDqFjmE/view)
+**Risposta:** **4** · *risposta dedotta, non ufficiale*
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Russia 2021 — Quesito 3" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/lens,object/prism,object/screen"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Russia 2021 — Quesito 3" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/lens,object/prism,object/screen,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -152,26 +133,13 @@ background of a gray circle
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 3. Il metodo di Schlieren è spesso usato per fotografare le inomogeneità ottiche in
-- I media. Nella foto qui sotto si possono vedere i flussi di aria calda generati dalla fiamma di un bruciatore di gas e
-che circondano la palma umana. Il metodo Schlieren può essere applicato secondo il regime
-Figura 2: Problema 2
-Il numero di persone che hanno ricevuto il certificato di Due lenti sottili L1 e L2 sono posizionate in modo tale che i loro assi ottici coincidano
-- Un'altra volta. Al centro di una lente, F1 è una fonte di luce puntata, e nel piano focale dell'altra
-L'obiettivo, punto F2 è un coltello Foucault- un grande schermo opaco K con un bordo tagliente che si protrae sopra il livello
-di un'asse ottica a breve distanza $h$. Il piano focale della lente della fotocamera coincide con il focale
-piano dell'obiettivo L2.
-Figura 3: Problema 2
-A. Lasciate un prisma con un angolo di rifrazione piccolo $\varphi$ e un indice di rifrazione $n$. A quali valori di $h$,
-l'unico sfondo grigio è visibile nella foto?
-B. Un prisma viene sostituito da una piastra parallela a piano (vedi figura.
-di spessore $d$ e di lunghezza $H$
-di tipo tale che $d \ll H$ il cui indice di rifrazione dipenda linearmente dalla coordinata $y$: $n(y) = n_0(1 + \alpha y/H)$,
-i valori $\alpha \ll 1$ e $n_0$ sono considerati conosciuti.
-A quali valori di $h$ in questo caso sarà visibile solo lo sfondo grigio nella foto?
-C. Spiegare brevemente (in due o tre frasi) perché nella foto all'inizio del problema,
-Le palme e il burner sono scure e le correnti d'aria sono leggere, e anche perché tutte le immagini sono visibili sulla
-sfondo di un cerchio grigio
+Problema 3. Il metodo Schlieren viene spesso utilizzato per fotografare le inomogeneità ottiche nei mezzi trasparenti. Nell'immagine sottostante si possono vedere le correnti d'aria calda generate dalla fiamma di un bruciatore a gas e che fluiscono attorno al palmo della mano umana. Il metodo Schlieren può essere implementato secondo lo schema della Figura 2: Problema 2 mostrato nella figura sottostante. Due lenti sottili, L1 e L2, sono disposte in modo che i loro assi ottici coincidano. Nel fuoco di una delle lenti, F1 è una sorgente luminosa puntiforme, e nel piano focale dell'altra lente, il punto F2 è un coltello di Foucault: uno schermo opaco di grandi dimensioni K con un bordo affilato che sporge al di sopra del livello dell'asse ottico di una breve distanza $h$. Il piano focale dell'obiettivo della macchina fotografica coincide con il piano focale della lente L2. Figura 3: Problema 2
+A. Sia dato un prisma con un piccolo angolo di rifrazione $\varphi$ e indice di rifrazione $n$. Per quali valori di $h$, si avrebbe
+Solo lo sfondo grigio è visibile nell'immagine?
+B. Un prisma viene sostituito da una lastra piano-parallela (vedi fig.
+sopra) di spessore $d$ e di lunghezza $H$ tali che $d \ll H$, il cui indice di rifrazione dipende linearmente dalla coordinata $y$: $n(y) = n_0(1 + \alpha y/H)$, i valori $\alpha \ll 1$ e $n_0$ sono considerati noti. Per quali valori di $h$, in questo caso, nella foto sarà visibile solo lo sfondo grigio?
+C. Spiega brevemente (in due o tre frasi) perché, nella figura all'inizio del problema,
+Il palmo e il bruciatore sono scuri e le correnti d'aria sono leggere, e anche il motivo per cui tutte le immagini sono visibili sullo sfondo di un cerchio grigio.
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Ray Tracing (metodo)|Ray Tracing]], [[Snell's Law (metodo)|Snell's Law]], [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]]
@@ -181,7 +149,7 @@ sfondo di un cerchio grigio
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Russia 2021 — Quesito 4" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/battery,object/coil,object/resistor"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Russia 2021 — Quesito 4" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/battery,object/coil,object/resistor,topic/electromagnetic-induction,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -212,21 +180,11 @@ flowing through the battery after a long time when charging begins.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 4. Una batteria con un FEM $\varepsilon$, la cui resistenza interna può essere presunta essere zero, è carica
-nel circuito mostrato nella figura. Un ponte di diodo è costituito da diodi perfetti che si aprono a tensione zero. A
-Figura 5: Problema 3
-la bobina ad induzione $L$ è collocata nella regione di un magnetismo $B(t)$ che varia periodicamente. Possiamo presumere
-che la resistenza della bobina e dei fili di connessione sia concentrata in una resistenza $R$. Il
-la bobina è avvolta su un nucleo in forma di cilindro vuoto con sezione trasversale $S$ e contiene torsioni $N$. Il
-Il raggio esterno della bobina è leggermente diverso dal raggio interno.
-Il $B(t)$ creato da fonti esterne è orientato lungo l'asse della bobina. Possiamo presumere che il campo
-all'interno del nucleo è omogeneo. Un frammento della dipendenza dell'induzione del campo dal tempo è mostrato in
-il grafico di seguito. Le costanti $B_0$ e $\tau$ sono presunte come conosciute e i loro valori sono tali che le
-Il circuito può caricare la batteria in un tempo finito.
-A. È noto che i parametri del circuito soddisfano la relazione $L/R \ll \tau$. Determina il flusso di carica
-attraverso la batteria in tempo $t_0$.
-B.La resistenza $R$ deve essere così piccola da soddisfare la condizione: $L/R \gg \tau$. Trova la corrente media
-che fluisce attraverso la batteria dopo un lungo periodo di tempo quando inizia la ricarica.
+Problema 4. Una batteria con una forza elettromotrice $\varepsilon$, la cui resistenza interna può essere assunta nulla, viene caricata nel circuito mostrato nella figura. Un ponte a diodi è costituito da diodi ideali che si aprono a tensione nulla. Figura 5: Problema 3 Una bobina con induttanza $L$ è collocata nella regione di un campo magnetico $B(t)$ a variazione periodica. Possiamo assumere che la resistenza della bobina e dei fili di collegamento sia concentrata in un resistore di resistenza $R$. La bobina è avvolta su un nucleo a forma di cilindro cavo con sezione trasversale $S$ e contiene $N$ spire. Il raggio esterno della bobina è leggermente diverso dal raggio interno. L'induzione del campo magnetico $B(t)$ generato da sorgenti esterne è diretta lungo l'asse della bobina. Possiamo assumere che il campo all'interno del nucleo sia omogeneo. Un frammento della dipendenza dell'induzione del campo dal tempo è mostrato nel grafico sottostante. Si assume che le costanti $B_0$ e $\tau$ siano note, e i loro valori sono tali che il circuito possa caricare la batteria in un tempo finito.
+A. È noto che i parametri del circuito soddisfano la relazione $L/R \ll \tau$. Determinare la carica che fluisce
+attraverso la batteria nel tempo $t_0$.
+B. Si ponga che la resistenza $R$ sia così piccola che sia soddisfatta la condizione: $L/R \gg \tau$. Determinare la corrente media.
+che scorre attraverso la batteria dopo molto tempo, quando inizia la ricarica.
 
 **Topic:** [[Electromagnetic Induction]], [[Circuits]]
 **Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Differential Equations (metodo)|Differential Equations]]
@@ -236,7 +194,7 @@ che fluisce attraverso la batteria dopo un lungo periodo di tempo quando inizia 
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Russia 2021 — Quesito 5" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/lever"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Russia 2021 — Quesito 5" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/lever,topic/rigid-body-statics,topic/conservation-of-energy,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -272,26 +230,13 @@ Figure 6: Problem 5
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 5. Il meccanismo con cui funziona la porta di garage a inclinamento è mostrato nella figura seguente
-con la porta ABC in posizione verticale (chiusa). Applicando la maniglia al bordo inferiore del
-porta al punto A, è possibile spostare la porta nella posizione orizzontale (aperta). Quando la porta viene sollevata,
-il rulli C fissato al bordo superiore della porta si muove sul supporto orizzontale. Al punto B (AB = BC)
-= $L$) il cancello è collegato pivotalmente a un rocker che può ruotare attorno ad un asse fisso O. L'altra volta
-la parte finale del giogo è di peso $m = 25\ \text{kg}$. Il cancello può essere pensato come una sottile piastra omogenea di
-massa $M = 30\ \text{kg}$. La massa del fascio e del rulli, qualsiasi tipo di attrito e le dimensioni lineari
-di un rulli e può essere trascurato. L'accelerazione della caduta libera e i valori di sono: $g = 10\ \text{m/s}^2$, $L =
-92\ \text{cm}$, $h = 65\ \text{cm}$. Nella posizione superiore, il cancello è fissato con un lucchetto.
+Problema 5. Il meccanismo mediante il quale funziona la porta del garage basculante è mostrato nella figura sottostante con la porta ABC in posizione verticale (chiusa). Agendo sulla maniglia situata sul bordo inferiore della porta, nel punto A, è possibile portare la porta in posizione orizzontale (aperta). Man mano che la porta viene sollevata, il rullo C fissato al bordo superiore della porta si sposta sul supporto orizzontale. Nel punto B (AB = BC = $L$), la porta è collegata in modo articolato a un bilanciere che può ruotare attorno a un asse fisso O. All'altra estremità del bilanciere è presente un peso di $m = 25\ \text{kg}$. La porta può essere considerata una lamina sottile omogenea di massa $M = 30\ \text{kg}$. La massa della trave e del rullo, qualsiasi tipo di attrito e le dimensioni lineari del rullo possono essere trascurati. L'accelerazione di gravità e i valori di sono: $g = 10\ \text{m/s}^2$, $L = 92\ \text{cm}$, $h = 65\ \text{cm}$. Nella posizione superiore, la porta è fissata con un chiavistello.
 A.
-A1) Quanta forza $F_1$, perpendicolare al cancello, deve essere applicata alla maniglia per tenere il cancello
-- Stazionario con il rocker orizzontale?
-A2) Qual è la forza minima $F_2$ che deve essere applicata alla maniglia per mantenere la porta fermata
-Quando il rocker è orizzontale?
-B. Supponiamo che durante un sollevamento molto lento del cancello dalla posizione verticale iniziale alla posizione finale
-posizioni orizzontali, la forza minima necessaria per sollevare il cancello in un determinato momento è applicata alla
-- La manovra. Qual è il valore massimo di $F_\text{max}$ di questa forza minima?
-C. Se si apre la serratura nella posizione superiore, il cancello inizierà a muoversi verso il basso e il rocker
-- Si girerà. Determina la velocità del punto inferiore del cancello quando tocca il terreno.
-Figura 6: Problema 5
+A1) Quanta forza $F_1$, perpendicolare al cancello, deve essere applicata alla maniglia per mantenere il cancello fermo con l'oscillante in posizione orizzontale? A2) Qual è la forza minima $F_2$ che deve essere applicata alla maniglia per mantenere il cancello fermo quando l'oscillante è in posizione orizzontale?
+B. Si supponga che, durante una sollevazione molto lenta del cancello dalla posizione verticale iniziale alla posizione finale
+Posizione orizzontale: sulla maniglia viene applicata, in qualsiasi momento, la forza minima necessaria per sollevare il cancello. Qual è il valore massimo di $F_\text{max}$ di questa forza minima?
+C. Se apri il chiavistello nella posizione superiore, il cancello inizierà a muoversi verso il basso e l'oscillatore
+girerà. Determina la velocità del punto inferiore del cancello quando tocca il suolo. Figura 6: Problema 5
 
 **Topic:** [[Rigid Body Statics]], [[Conservation of Energy]], [[Newtonian Mechanics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]

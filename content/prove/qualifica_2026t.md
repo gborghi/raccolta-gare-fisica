@@ -68,12 +68,17 @@ Martina sta fotografando un albero posto a $10\ \mathrm{m}$ dall'obiettivo della
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Focusing**
+Focus
 
-Martina is photographing a tree located $10\ \mathrm{m}$ from the camera lens, when she decides to change subject and point at the Moon, which is clearly visible even during the day. The camera she is using can be schematized as a thin converging lens with focal length $10\ \mathrm{cm}$, placed in front of the sensor, which can be moved by means of a screw. For each complete rotation of the screw, the sensor moves along the optical axis by $2\ \mathrm{mm}$. Assuming that initially the tree is in focus, by what angle must Martina rotate the screw to bring the Moon into focus?
+Martina is photographing a tree located at a distance of $10\ \mathrm{m}$ from the camera's lens when she decides to change the subject and point the camera at the Moon, which is clearly visible even in daylight. The camera she is using can be modeled as a thin converging lens with a focal length of $10\ \mathrm{cm}$, placed in front of the sensor, which can be moved by means of a screw. With each complete turn of the screw, the sensor moves along the optical axis by $2\ \mathrm{mm}$. Assuming that, at the start, the tree is in focus, by what angle must Martina turn the screw to focus on the Moon?
 
-**Units of measurement:** $^\circ$. **Required precision:** 0.5%.
+**Unit of measurement:** $^\circ$. **Required precision:** 0.5%.
 
+**Topic:** [[Geometric Optics]]
+**Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Lens (object)|Lens]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1VnBqd3MjwH3Z_IDdeRHAJrMf-jzk1fd_/view)
 **Answer:** **1.8182×10^2 °** · [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
 
 
@@ -132,7 +137,7 @@ Un semplice termometro è composto da un'ampolla, che contiene un liquido, e da 
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1VnBqd3MjwH3Z_IDdeRHAJrMf-jzk1fd_/view)
 **Risposta:** **3.3280×10^1 mm** · [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
 
@@ -150,7 +155,7 @@ The unit of measurement:  mm. The following information is provided:
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1VnBqd3MjwH3Z_IDdeRHAJrMf-jzk1fd_/view)
 **Answer:** **3.3280×10^1 mm** · [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
 
@@ -180,11 +185,16 @@ Il satellite Gaia è in grado di misurare la posizione delle stelle che osserva 
 
 **Gaia**
 
-The Gaia satellite is able to measure the position of the stars it observes with a precision of $24$ microarcseconds. At what distance would one need to observe the thickness of a human hair for it to subtend such an angle?
+The Gaia satellite is able to measure the positions of the stars it observes with a precision of $24$ microarcseconds. At what distance would one have to observe the thickness of a human hair for it to subtend such an angle?
 
 **Unit of measurement:** m. **Required precision:** 300.0%.
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
+**Topic:** [[Astrophysics]], [[Order-of-Magnitude Estimation]]
+**Metodi:** [[Small-Angle Approximation (metodo)|Small-Angle Approximation]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]]
+**Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Unit Conversion (competenza)|Unit Conversion]]
+**Objects:** [[Satellite (object)|Satellite]], [[Star (object)|Star]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1VnBqd3MjwH3Z_IDdeRHAJrMf-jzk1fd_/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
 
 
 
@@ -247,12 +257,17 @@ Gli alieni del pianeta elektron hanno migliorato il loro bizzarro modo di imprig
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Alien Prisons 2.0**
+Alien Prisons 2.0
 
-The aliens from the planet elektron have improved their bizarre way of imprisoning detainees: now they fill a room with a uniform vertical magnetic field of magnitude $1\ \mathrm{mT}$, and remove the air. They then prepare a continuous beam of high-speed electrons that is fired into the room at an angle $\theta = 88^\circ$ with respect to the magnetic field. The electrons will travel along a helical trajectory, which can therefore be considered as belonging to a cylindrical surface. High-energy electron beams are very dangerous, so anyone inside the cylinder is unable to leave it (the bases of the cylinder are closed by ceiling and floor). At what speed must the electrons be fired to provide a walkable area of $5\ \mathrm{m}^2$?
+The aliens from the planet Electron have improved their bizarre method of imprisoning detainees: now they fill a room with a uniform vertical magnetic field of magnitude $1\ \mathrm{mT}$ and remove the air. They then prepare a continuous beam of high-speed electrons that is fired into the room at an angle $\theta = 88^\circ$ relative to the magnetic field. The electrons will follow a helical path, which can therefore be regarded as lying on a cylindrical surface. High-energy electron beams are very dangerous, so anyone inside the cylinder cannot get out (the bases of the cylinder are closed by the ceiling and the floor). At what speed must the electrons be fired in order to provide a walkable area of $5\ \mathrm{m}^2$?
 
 **Unit of measurement:** m/s. **Required precision:** 0.5%.
 
+**Topic:** [[Magnetism]]
+**Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Vector Decomposition (metodo)|Vector Decomposition]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Particle Beam (object)|Particle Beam]], [[Electron (object)|Electron]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1VnBqd3MjwH3Z_IDdeRHAJrMf-jzk1fd_/view)
 **Answer:** **1.7842×10^8 m/s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
 
 
@@ -340,6 +355,8 @@ The moment of inertia of a cube with uniform density, about an axis joining the 
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1VnBqd3MjwH3Z_IDdeRHAJrMf-jzk1fd_/view)
 **Answer:** **1.6666** · [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
+
+
 
 <span class="atom-split" id="q10" data-atom="q10" data-title="GaS 2026 Locale Squadre — Problema 10" data-tags="nazione/italia,tipo-gara/squadre,livello/locale,difficolta/3,multidisciplina/mono,topic/newtonian-mechanics,argomento/meccanica,object/wheel"></span>
 
@@ -432,40 +449,13 @@ Tre cilindri identici, chiamati $A$, $B$ e $C$, sono alti $76\ \mathrm{cm}$ e co
 
 <!--fig:start-->
 **p.5** — Three connected mercury cylinders A B C
-
-
-<figure class="tikz-fig">
-<!-- This file was generated by dvisvgm 3.2.2 -->
-<svg version='1.1' xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='154.445614pt' height='74.993472pt' viewBox='-64.34574 -65.020748 154.445614 74.993472'>
-<defs>
-<path id='g0-65' d='M1.783313-1.145704C1.384807-.478207 .996264-.33873 .557908-.308842C.438356-.298879 .348692-.298879 .348692-.109589C.348692-.049813 .398506 0 .478207 0C.747198 0 1.05604-.029888 1.334994-.029888C1.663761-.029888 2.012453 0 2.331258 0C2.391034 0 2.520548 0 2.520548-.18929C2.520548-.298879 2.430884-.308842 2.361146-.308842C2.132005-.328767 1.892902-.408468 1.892902-.657534C1.892902-.777086 1.952677-.886675 2.032379-1.026152L2.789539-2.30137H5.290162C5.310087-2.092154 5.449564-.737235 5.449564-.637609C5.449564-.33873 4.931507-.308842 4.732254-.308842C4.592777-.308842 4.493151-.308842 4.493151-.109589C4.493151 0 4.612702 0 4.632628 0C5.041096 0 5.469489-.029888 5.877958-.029888C6.127024-.029888 6.75467 0 7.003736 0C7.063512 0 7.183064 0 7.183064-.199253C7.183064-.308842 7.083437-.308842 6.953923-.308842C6.336239-.308842 6.336239-.37858 6.306351-.667497L5.69863-6.894147C5.678705-7.0934 5.678705-7.13325 5.50934-7.13325C5.349938-7.13325 5.310087-7.063512 5.250311-6.963885L1.783313-1.145704ZM2.978829-2.610212L4.941469-5.897883L5.260274-2.610212H2.978829Z'/>
-<path id='g0-66' d='M1.594022-.777086C1.494396-.388543 1.474471-.308842 .687422-.308842C.518057-.308842 .418431-.308842 .418431-.109589C.418431 0 .508095 0 .687422 0H4.244085C5.818182 0 6.993773-1.175592 6.993773-2.15193C6.993773-2.86924 6.41594-3.447073 5.449564-3.556663C6.485679-3.745953 7.531756-4.483188 7.531756-5.429639C7.531756-6.166874 6.874222-6.804483 5.678705-6.804483H2.331258C2.141968-6.804483 2.042341-6.804483 2.042341-6.60523C2.042341-6.495641 2.132005-6.495641 2.321295-6.495641C2.34122-6.495641 2.530511-6.495641 2.699875-6.475716C2.879203-6.455791 2.968867-6.445828 2.968867-6.316314C2.968867-6.276463 2.958904-6.246575 2.929016-6.127024L1.594022-.777086ZM3.098381-3.646326L3.716065-6.117061C3.805729-6.465753 3.825654-6.495641 4.254047-6.495641H5.539228C6.41594-6.495641 6.625156-5.907846 6.625156-5.469489C6.625156-4.592777 5.768369-3.646326 4.552927-3.646326H3.098381ZM2.650062-.308842C2.510585-.308842 2.49066-.308842 2.430884-.318804C2.331258-.328767 2.30137-.33873 2.30137-.418431C2.30137-.448319 2.30137-.468244 2.351183-.647572L3.038605-3.427148H4.921544C5.877958-3.427148 6.067248-2.689913 6.067248-2.261519C6.067248-1.275218 5.180573-.308842 4.004981-.308842H2.650062Z'/>
-<path id='g0-67' d='M7.571606-6.924035C7.571606-6.953923 7.551681-7.023661 7.462017-7.023661C7.43213-7.023661 7.422167-7.013699 7.312578-6.90411L6.615193-6.136986C6.525529-6.276463 6.067248-7.023661 4.961395-7.023661C2.739726-7.023661 .498132-4.821918 .498132-2.510585C.498132-.86675 1.673724 .219178 3.198007 .219178C4.064757 .219178 4.821918-.179328 5.349938-.637609C6.276463-1.454545 6.445828-2.361146 6.445828-2.391034C6.445828-2.49066 6.346202-2.49066 6.326276-2.49066C6.266501-2.49066 6.216687-2.470735 6.196762-2.391034C6.107098-2.102117 5.877958-1.39477 5.190535-.816936C4.503113-.259029 3.875467-.089664 3.35741-.089664C2.460772-.089664 1.404732-.607721 1.404732-2.161893C1.404732-2.729763 1.613948-4.343711 2.610212-5.50934C3.217933-6.216687 4.154421-6.714819 5.041096-6.714819C6.057285-6.714819 6.645081-5.947696 6.645081-4.79203C6.645081-4.393524 6.615193-4.383562 6.615193-4.283935S6.724782-4.184309 6.764633-4.184309C6.894147-4.184309 6.894147-4.204234 6.94396-4.383562L7.571606-6.924035Z'/>
-</defs>
-<g id='page1'>
-<path d='M-60.957031 9.574219V-52.78903H-26.9414V-4.59763H-4.2656V-52.78903H29.75V-4.59763H52.4296V-52.78903H86.4456V9.574219' stroke='#000' fill='none' stroke-width='.79701'/>
-<path d='M-26.9414-4.59763H-4.2656' stroke='#000' fill='none' stroke-width='.79701' stroke-miterlimit='10'/>
-<path d='M29.75-4.59763H52.4296' stroke='#000' fill='none' stroke-width='.79701' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 -3.736 -67.46307)'>
-<use x='-60.958433' y='9.575572' xlink:href='#g0-65'/>
-</g>
-<g transform='matrix(1 0 0 1 69.67352 -67.46307)'>
-<use x='-60.958433' y='9.575572' xlink:href='#g0-66'/>
-</g>
-<g transform='matrix(1 0 0 1 143.4867 -67.46307)'>
-<use x='-60.958433' y='9.575572' xlink:href='#g0-67'/>
-</g>
-</g>
-</svg>
-</figure>
-
-
+![[_attachments/qualifica_2026t/qualifica_2026t_p5_f2.png]]
 <!--fig:end-->
 
 **Topic:** [[Fluid Mechanics]], [[Thermodynamics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Cylinder (object)|Cylinder]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1VnBqd3MjwH3Z_IDdeRHAJrMf-jzk1fd_/view)
 **Risposta:** **-3.7168×10^{-2} m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
 
@@ -489,9 +479,11 @@ Three identical cylinders, called $A$, $B$, and $C$, are $76\ \mathrm{cm}$ high 
 **Topic:** [[Fluid Mechanics]], [[Thermodynamics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Cylinder (object)|Cylinder]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1VnBqd3MjwH3Z_IDdeRHAJrMf-jzk1fd_/view)
 **Answer:** **-3.7168×10^{-2} m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
+
+
 
 <span class="atom-split" id="q13" data-atom="q13" data-title="GaS 2026 Locale Squadre — Problema 13" data-tags="nazione/italia,tipo-gara/squadre,livello/locale,difficolta/3,multidisciplina/mono,topic/fluid-mechanics,argomento/meccanica,object/ball"></span>
 
@@ -552,10 +544,15 @@ Un satellite si muove su un'orbita circolare attorno a un pianeta sferico di rag
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Collision between satellites**
+Satellite collision
 
-A satellite moves on a circular orbit around a spherical planet of radius $2\times10^3\ \mathrm{km}$, with no atmosphere. Another satellite, with the same mass as the first, falls radially toward the planet, starting with zero velocity from a very large distance. The two satellites collide in a completely inelastic way, merging into a single body, which moves on a new orbit tangent to the surface of the planet. What was the radius of the circular orbit of the first satellite?
+A satellite moves in a circular orbit around a spherical, atmosphere-free planet with radius $2\times10^3\ \mathrm{km}$. Another satellite, having the same mass as the first, falls radially toward the planet, starting from rest at a very large distance. The two satellites collide in a perfectly inelastic manner and merge into a single body, which moves in a new orbit tangent to the planet's surface. What was the radius of the first satellite's circular orbit?
 
 **Unit of measurement:** km. **Required precision:** 0.5%.
 
+**Topic:** [[Gravitation]], [[Conservation of Momentum]]
+**Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Satellite (object)|Satellite]], [[Planet (object)|Planet]]
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1VnBqd3MjwH3Z_IDdeRHAJrMf-jzk1fd_/view)
 **Answer:** **1.4633×10^4 km** · [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)

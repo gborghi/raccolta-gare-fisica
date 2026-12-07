@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2015 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/star"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2015 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/star,topic/newtonian-mechanics,topic/conservation-of-energy,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -222,83 +222,50 @@ Fonte: http://veja.abril.com.br/historia/titanic/tragedia-naufragio-iceberg-mort
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Olimpiade brasiliana di fisica 2015**
+**OLIMPIADE BRASILIANA DI FISICA 2015**
 
-Leggi attentamente le istruzioni prima di applicare la prova
+LEGGI ATTENTAMENTE LE ISTRUZIONI DI QUESTO FOGLIO PRIMA DI SVOLGERE LA PROVA
 
-(non stampa questa foglia)
+(Non stampare questa pagina)
 
-Prova della prima fase:
+Prova della 1a fase:
 
-Regolamento OBF 2015 per la prova di fase 1:
+Regolamento OBF 2015 per la prova della 1a fase:
 
-3.1 - La prova della prima fase sarà effettuata il 21 maggio 2015 (giovedì).
+3.1 - La prova della 1st Fase si svolgerà il 21 maggio 2015 (giovedì).
 
-3.1.1 - L'applicazione della prova di fase 1 è responsabilità del docente accreditato
-e sarà applicata nelle stanze scolastiche in uno dei seguenti periodi: mattina (dalle 7 alle 7 del mattino)
-alle 12h), pomeriggio (13 alle 18h), notte (18h30 min alle 23h).
+3.1.1 - La somministrazione della prova della 1st Fase è di responsabilità del docente accreditato e avverrà all'interno della scuola in uno dei seguenti orari: mattina (dalle 7 alle 12), pomeriggio (dalle 13 alle 18), sera (dalle 18:30 alle 23).
 
-3.1.2 - Dopo l'applicazione della prova gli insegnanti devono raccogliere tutto il materiale
-(questione e fogli di risposte) e tenere il materiale con te fino a un giorno
-dopo la pubblicazione del biglietto ufficiale (vedi calendario).
-Gli studenti partecipanti devono essere istruiti da insegnanti che non sono
-autorizzato a trasmettere/pubblicare commenti sui contenuti della prova
-(attraverso qualsiasi mezzo, social network o altro) durante il giorno di applicazione della direttiva
-Prova. La violazione di questo punto implicerà la sclassificazione del studente.
+3.1.2 - Dopo l'effettuazione della prova, gli insegnanti dovranno raccogliere tutto il materiale (quaderno delle domande e fogli delle risposte) e conservare il materiale con sé fino a un giorno dopo la pubblicazione del modello di risposta ufficiale (vedi calendario). Gli insegnanti devono istruire gli studenti partecipanti sul fatto che non è consentito trasmettere o pubblicare commenti sul contenuto della prova (tramite qualsiasi mezzo, social network o simili) durante il giorno di svolgimento della prova. La violazione di questo punto comporterà l'esclusione dello studente dalla graduatoria.
 
-Il preliminarista sarà pubblicato solo nell'area di accesso ristretto per gli insegnanti.
-Due giorni dopo la pubblicazione del preliminarie bollettino, verrà pubblicato il finale bollettino ufficiale.
-Dalla pubblicazione del libro finale, le prove potranno essere restituite agli studenti. Le foglie
-La risposta deve essere con il professore.
-La pubblicazione dei voti finali degli studenti sarà libera nell'area di accesso ristretto dopo la fine del corso di formazione.
-diffusione del cappuccio finale.
+Il modello di risposte preliminare sarà reso pubblico solo nell'area di accesso riservato ai docenti. Due giorni dopo la pubblicazione del modello di risposte preliminare, sarà pubblicato il modello di risposte ufficiale definitivo. A partire dalla pubblicazione del modello di risposte definitivo, le prove potranno essere restituite agli studenti. I fogli delle risposte dovranno rimanere presso il docente. L'immissione dei voti finali degli studenti sarà resa disponibile nell'area di accesso riservato dopo la pubblicazione del modello di risposte definitivo.
 
-(non stampa questa foglia)
+(Non stampare questa pagina)
 
-L'Olimpiade di Fisica del Brasile 2015
-FASE 1  21 maggio 2015
+OLIMPIADE BRASILIANA DI FISICA 2015 1ª FASE – 21 maggio 2015
 
-Nivel 1
-Istruzione elementare - 8° e 9° anno
+Livello I Istruzione di base - 8° e 9° anno
 
-Tema: Anno internazionale della luce
+Tema: ANNO INTERNAZIONALE DELLA LUCE
 
-Leggi attentamente le istruzioni qui sotto:
-01) Questo test è rivolto esclusivamente agli studenti dell'ottavo e del nono anno di scuola elementare. Lei
-contiene venti domande.
-02) Ogni questione contiene cinque alternative, di cui solo una è corretta.
-03) L'alternativa ritenuta corretta deve essere indicata nella scheda delle risposte.
-04) La scheda di risposte con l'identificazione del studente si trova all'ultima pagina di questo
-la scheda e deve essere consegnata alla fine della prova.
-05) La durata di questo esame è di un massimo di quattro ore e il studente deve rimanere in sala
-per almeno 90 minuti.
-06) È vietato l'uso di qualsiasi tipo di calcolatore e di cellulare.
+LEGGETE ATTENTAMENTE LE ISTRUZIONI SOTTO RIPORTATE: 01) Questa prova è destinata esclusivamente agli alunni dell'8° e del 9° anno della scuola primaria. Contiene venti domande. 02) Ogni domanda contiene cinque opzioni, di cui solo una è corretta. 03) L'opzione ritenuta corretta deve essere segnata sul Foglio delle Risposte. 04) Il Foglio delle Risposte con l'identificazione dell'alunno si trova nell'ultima pagina di questo quaderno e dovrà essere consegnato alla fine della prova. 05) La durata di questa prova è di massimo quattro ore; l'alunno dovrà rimanere in aula per almeno novanta minuti. 06) È vietato l'uso di qualsiasi tipo di calcolatrice e di telefoni cellulari.
 
-Data: accelerazione della gravità sulla superficie della terra $10\ \text{m/s}^2$, densità dell'acqua $10^3\ \text{kg/m}^3$,
-$\pi = 3$, velocità della luce nel vuoto $3\times10^8\ \text{m/s}$, costante di Planck $6{,}6\times10^{-34}\ \text{J.s}$, log 2 = 0,3
+Dati: accelerazione di gravità sulla superficie terrestre $10\ \text{m/s}^2$, densità dell'acqua $10^3\ \text{kg/m}^3$, $\pi = 3$, velocità della luce nel vuoto $3\times10^8\ \text{m/s}$, costante di Planck $6{,}6\times10^{-34}\ \text{J.s}$, log 2 = 0,3
 
-Il testo seguente riguarda le domande 1 e 2.
+Il testo seguente si riferisce alle domande 1 e 2.
 
-Nel 1960 è apparso il primo laser, 44 anni dopo che Albert Einstein aveva previsto la sua esistenza. All'epoca
-La luce di una radioterapia può essere utilizzata per la radioterapia.
-Amplificazione della luce per emissione di radiazioni stimolate - è stato considerato solo un oggetto di
-Molto curiosa. In seguito sono state scoperte infinite applicazioni per esso, dal
-La ricerca di base fino all'uso in medicina. (Testo estratto dalla rivista Electronic Sciences, numero 07, maggio)
-de 2002).
-La luce viaggia a velocità di circa 300.000 km/s. Dalle distanze
-La luce di un'anno (spazio) è molto grande.
-il percorso luminoso in un anno corrisponde approssimativamente a $9{,}5\times10^{12}\ \text{km}$).
+Nel 1960 fece la sua comparsa il primo laser, 44 anni dopo che Albert Einstein aveva previsto la sua esistenza. Al tempo della sua scoperta, il LASER - Light Amplification by Stimulated Emission of Radiation, ovvero Amplificazione della Luce per Emissione Stimolata di Radiazione - era considerato soltanto un oggetto che suscitava molta curiosità. Successivamente furono scoperte infinite applicazioni per esso, dalla ricerca di base all'uso in medicina. (Testo tratto da Revista Eletrônica de Ciências, Numero 07, Maggio 2002). La luce viaggia a una velocità di circa 300.000 km/s. Poiché le distanze astronomiche sono molto grandi, spesso è conveniente esprimerle in anni luce (lo spazio percorso dalla luce in un anno corrisponde approssimativamente a $9{,}5\times10^{12}\ \text{km}$).
 
-1. Immaginate che un laser inviasse informazioni al sistema Alfa Centauri e le spingesse
-una distanza di $4{,}1\times10^{16}\ \text{m}$. Quanto è questa distanza, circa, in anni luce?
+1. Immagina che un'informazione venisse inviata tramite laser al sistema Alfa Centauri e percorresse
+Una distanza di $4{,}1\times10^{16}\ \text{m}$. Qual è questa distanza, approssimativamente, in anni luce?
 
 - **A.** 3,6
 - **B.** 4,1
 - **C.** 4,3 (d) 4,6
 - **E.** 5,0
 
-2. Qual è il tempo impiegato per la luce a percorrere la distanza di $4{,}1\times10^{16}\ \text{m}$ in secondi,
-- Circa?
+2. Quanto tempo impiega la luce a percorrere la distanza di $4{,}1\times10^{16}\ \text{m}$ in secondi,
+Approssimativamente?
 
 - **A.** $1{,}4\times10^8$
 - **B.** $2{,}4\times10^8$
@@ -306,54 +273,40 @@ una distanza di $4{,}1\times10^{16}\ \text{m}$. Quanto è questa distanza, circa
 - **D.** $4{,}5\times10^8$
 - **E.** $6{,}1\times10^8$
 
-3. L'astronomo tedesco Johannes Kepler (1571-1630) ha dato un contributo fondamentale alla
-sviluppo dell'astronomia con la proposta di leggi che portano il suo nome. Una di queste,
-nota come la prima legge di Kepler, stabilisce che tutti i pianeti si muovono in orbita
-Eliptica, con il sole occupando uno dei suoi foci. La figura qui sotto è rappresentata
-Schematicamente il movimento di un pianeta. Quando il pianeta si trova al suo punto di
-Orbita più vicina al Sole, si dice che abbia raggiunto:
+3. L'astronomo tedesco Johannes Kepler (1571-1630) ha apportato contributi fondamentali al
+Sviluppo dell'astronomia con la proposta di leggi che portano il suo nome. Una di esse, nota come prima legge di Keplero, stabilisce che tutti i pianeti si muovono in orbite ellittiche, con il Sole che occupa uno dei fuochi. Nella figura sottostante è rappresentato in modo schematico il moto di un pianeta. Quando il pianeta si trova nel punto della sua orbita più vicino al Sole, si dice che esso ha raggiunto:
 
-Fonte: http://www.infoescola.com/fisica/gravitazione-universale/
+Fonte: http://www.infoescola.com/fisica/gravitacao-universal/
 
-- **A** è aumentata
-- **B.** affilo
-- **C.** perielli
-- **D** apastro
+- **A.** apogeo
+- **B.** afelio
+- **C.** perielio
+- **D.** apostrofo
 - **E.** equinozio
 
-4. Il radar fisso è un'apparecchiatura elettronica, computerizzata, che mira a monitorare un
-determinato punto della strada o dell'intera via, stabilendo una routine di controllo,
-a) ridurre le statistiche sugli incidenti stradali con vittime letali;
-disciplinare il conducente nel breve e medio periodo in materia di controllo della velocità. (Testo)
-Attraverso il sito web di DER-RJ,
-acceduto il 7 aprile 2015.
+4. "Il Radar Fisso è un equipaggiamento elettronico computerizzato, finalizzato a monitorare un
+un punto determinato dell'autostrada o l'intera autostrada, stabilendo una routine di controllo, con l'obiettivo, attraverso tali azioni, di ridurre le statistiche degli incidenti con vittime mortali sulle autostrade e di disciplinare, a breve e medio termine, il comportamento del conducente per quanto riguarda il controllo della velocità". (Testo tratto dalla Segreteria di Rio de Janeiro, DER-RJ; http://www.der.rj.gov.br/lombadas_radares.asp, consultato il 07/04/2015).
 
-Foto: Dipartimento delle strade e dei trasporti di Rio de Janeiro)
+Fonte dell'immagine: Dipartimento delle Strade e delle Vie di Comunicazione di Rio de Janeiro)
 
-Nella figura precedente, consideri che il radar rileva veicoli all'interno del triangolo retangolo in
-- In primo luogo. Qual è l'area della strada, in $\text{m}^2$ coperta dal fascio?
+Nella figura sopra, si consideri che il radar rileva i veicoli all'interno del triangolo rettangolo evidenziato. Qual è l'area della strada, in $\text{m}^2$, coperta dal fascio?
 
 - **A.** 6
 - **B.** 9 (c) 10
 - **D.** 12 (e) 20
 
-5. Considerate una particella che si muove in funzione oraria
-$x = 3 + 5t + 2t^2$, dove la
-la posizione $x$ è data in metri e il tempo $t$ in secondi. Qual è la velocità media della particella tra
-i momenti $t_1 = 3$ s e $t_2 = 4$ s, in m/s?
+5. Si consideri una particella che si muove secondo la legge oraria
+$x = 3 + 5t + 2t^2$, dove la posizione $x$ è espressa in metri e il tempo $t$ in secondi. Qual è la velocità media della particella tra gli istanti $t_1 = 3$ s e $t_2 = 4$ s, in m/s?
 
 - **A.** 17
 - **B.** 19 (c) 21
 - **D.** 34
 - **E.** 38
 
-Il testo seguente riguarda le domande 6, 7 e 8.
-Considerate una situazione simile a una montagna russa in cui un blocco scivola senza attrito
-su una stagnola con il profilo rappresentato nella figura seguente, dove $h = 4R$, essendo $R$ il raggio del
-tramo circolare.
+Il testo seguente si riferisce alle domande 6, 7 e 8. Si consideri una situazione analoga a quella di una montagna russa, in cui un blocco scivola senza attrito su un binario il cui profilo è rappresentato nella figura sottostante, dove $h = 4R$, essendo $R$ il raggio della sezione circolare.
 
-6. Considerando che il blocco parte dal riposo del punto A e $h = 5{,}0$ m, quale è la velocità del blocco
-al punto B?
+6. Considerando che il blocco parte da fermo dal punto A e $h = 5{,}0$ m, qual è la velocità del blocco?
+Nel punto B?
 
 - **A.** 5,0 m/s
 - **B.** 10 m/s
@@ -361,21 +314,16 @@ al punto B?
 - **D.** 40 m/s
 - **E.** 100 m/s
 
-7. Qui sotto i valori delle energie meccaniche (E), cinetiche (K) e potenziali (U) del carrello sono:
-che la lunghezza della parte oscura sia proporzionale alla
-i valori.
+7. Di seguito sono riportati i valori dell'energia meccanica (E), cinetica (K) e potenziale (U) del carrello
+Rappresentati da colonne verticali, e la lunghezza della parte ombreggiata è proporzionale a tali valori.
 
 I)
 
- II)
-III)
-IV)
- V)
+II) III) IV) V)
 
- VI)
+VI)
 
-Identificare i diagrammi che meglio rappresentano la distribuzione dell'energia nei punti A, B e C;
-rispettivamente;
+Identifichi i diagrammi che rappresentano meglio la distribuzione energetica, nei punti A, B e C, rispettivamente;
 
 - **A.** I, IV e V
 - **B.** II, VI e IV
@@ -383,20 +331,15 @@ rispettivamente;
 - **D.** I, II e III
 - **E.** I, II e V
 
-8. Basato sulle leggi di Newton quale diagramma rappresenta meglio la forza che agisce
-carro al punto C.
+8. Sulla base delle leggi di Newton, quale diagramma rappresenta meglio la forza o le forze che agiscono sul
+carrello nel punto C.
 
 (a) (b) (c)
 
  (d) (e)
 
-9. Un recente lavoro pubblicato sulla rivista brasiliana di educazione fisica evidenzia un
-Frigorante termoelettrico di Peltier usato per stabilizzare un fascio laser in esperimenti
-La rivista brasiliana di insegnamento di fisica, v. 36, n. 1, 1308 (2014)). Il lavoro mette in evidenza un
-esperimento in cui viene montato un sistema di stabilizzazione di un laser diodo mantenuto al
-temperatura controllata e stabilizzata con materiali a basso costo. In particolare, il controllo della
-temperatura, immaginiamo che l'esperimento registra una temperatura di $68\ ^\circ\text{F}$, e avresti
-che ottengono queste informazioni su scala Celsius, quale alternativa fornisce questa temperatura.
+9. Un lavoro recente pubblicato sulla Revista Brasileira de Ensino da Física mette in evidenza un
+"Refrigeratore termoelettrico a Peltier utilizzato per stabilizzare un fascio laser in esperimenti didattici" (Revista Brasileira de Ensino de Física, v. 36, n. 1, 1308 (2014)). Il lavoro mette in evidenza un esperimento in cui viene allestito un sistema di stabilizzazione di un laser a diodo mantenuto a temperatura controllata e stabilizzata con materiali a basso costo. Sottolineando il controllo della temperatura, immaginiamo che l'esperimento registri una temperatura di $68\ ^\circ\text{F}$ e che tu debba ottenere questa informazione sulla scala Celsius: quale alternativa fornisce tale temperatura?
 
 - **A.** $10\ ^\circ\text{C}$
 - **B.** $20\ ^\circ\text{C}$
@@ -404,17 +347,11 @@ che ottengono queste informazioni su scala Celsius, quale alternativa fornisce q
 - **D.** $34\ ^\circ\text{C}$
 - **E.** $38\ ^\circ\text{C}$
 
-Il testo seguente riguarda le domande 10-13
-Totten la coraggio umana, il fiere dell'ingegneria nautica, colosso di 269 metri di altezza
-lunghezza, larghezza di 28 m, altezza di 71 m e 46 000 tonnellate, lavori di 7,5 milioni
-Il RMS Titanic, considerato e considerato impugnabile dagli esperti più sottili,
-ha soccorso nel suo viaggio inaugurale. Colpisce un iceberg nelle ultime ore del 14
-Nel mese di aprile, la nave affondò e portò con sé la vita di più di 1.500 persone nelle acque gelate del
-Il Nord Atlantico. (http://vista.abril.com.br/historia/titanic/tragedia-naufragio-iceberg-mortos-causes-investigazione.shtml)
+Il testo seguente si riferisce alle domande da 10 a 13: «Totem dell'audacia umana, orgoglio dell'ingegneria navale, colosso lungo 269 metri, largo 28 m, alto 71 m e del peso di 46 mila tonnellate, capolavoro da 7,5 milioni di dollari, l'RMS Titanic, ritenuto inespugnabile dai più insospettabili esperti, affondò nel corso del suo viaggio inaugurale. Dopo essersi scontrato con un iceberg nelle ultime ore del 14 aprile, la nave affondò e trascinò con sé la vita di oltre 1.500 persone nelle acque gelide dell'Atlantico settentrionale». (http://veja.abril.com.br/historia/titanic/tragedia-naufragio-iceberg-mortos-causas-investigacao.shtml)
 
-Fonte: http://veja.abril.com.br/historia/titanic/tragedia-naufragio-iceberg-mortos-causes-investigacion.shtml
+Fonte: http://veja.abril.com.br/historia/titanic/tragedia-naufragio-iceberg-mortos-causas-investigacao.shtml
 
-10. Immaginate un contenitore vuoto di $60{,}0\ \text{m}^3$, in cui l'acqua penetra
+10. Immagina un compartimento vuoto di $60{,}0\ \text{m}^3$, nel quale l'acqua penetra
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]], [[Fluid Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
@@ -424,62 +361,50 @@ Fonte: http://veja.abril.com.br/historia/titanic/tragedia-naufragio-iceberg-mort
 
 <div class="qlang-split" data-lang="en"></div>
 
-**BRAZILIAN PHYSICS OLYMPIAD 2015**
+2015 Brazilian Physics Olympiad
 
 READ THE INSTRUCTIONS ON THIS SHEET CAREFULLY BEFORE ADMINISTERING THE EXAM
 
-(do not print this sheet)
+(Do not print this sheet)
 
-First phase exam:
+1st Phase Test:
 
-OBF 2015 regulations for the first phase exam:
+OBF 2015 Regulations for the 1st Phase Test:
 
-3.1 - The first phase exam will be held on May 21, 2015 (Thursday).
+3.1 - The 1st Phase test will be held on May 21, 2015 (Thursday).
 
-3.1.1 - The administration of the first phase exam is the responsibility of the accredited teacher and will be administered on the school premises in one of the following periods: morning (from 7 to 12h), afternoon (13 to 18h), evening (18h30 min to 23h).
+3.1.1 - The administration of the 1st Phase exam is the responsibility of the accredited teacher, and the exam will be administered on the school premises during one of the following periods: morning (7 a.m. to 12 p.m.), afternoon (1 p.m. to 6 p.m.), evening (6:30 p.m. to 11 p.m.).
 
-3.1.2 - After administering the exam, teachers must collect all the material (question booklet and answer sheets) and keep the material with them until one day after the publication of the official answer key (see calendar).
-Participating students must be instructed by the teachers that it is not permitted to transmit/publish comments about the content of the exam (through any means, social networks or similar) during the day of the exam administration. Violation of this item will result in the student's disqualification.
+3.1.2 - After the exam has been administered, the teachers shall collect all materials (the question booklet and answer sheets) and keep the materials with them until one day after the official answer key is released (see the calendar). The participating students must be instructed by the teachers that, on the day of the exam, it is not permitted to transmit or publish comments about the exam content (through any medium, social media, or similar channels). Violation of this item will result in the student being disqualified.
 
-The preliminary answer key will be published only in the teachers' restricted access area.
-Two days after the publication of the preliminary answer key, the final official answer key will be published.
-From the publication of the final answer key onward, the exams may be returned to the students. The answer sheets must remain with the teacher.
-The entry of the students' final grades will be released in the restricted access area after the publication of the final answer key.
+The preliminary answer key will be published only in the teachers' restricted access area. Two days after the preliminary answer key is published, the final official answer key will be published. Once the final answer key is published, the exams may be returned to the students. The answer sheets must remain with the teacher. The entry of the students' final grades will be made available in the restricted access area after the final answer key is published.
 
-(do not print this sheet)
+(Do not print this sheet)
 
-BRAZILIAN PHYSICS OLYMPIAD 2015
-1st PHASE – May 21, 2015
+2015 Brazilian Physics Olympiad, 1st Round – May 21, 2015
 
-LEVEL I
-Elementary School - 8th and 9th grades
+Level I Elementary Education - 8th and 9th Grades
 
-Theme: INTERNATIONAL YEAR OF LIGHT
+Theme: International Year of Light
 
-READ THE INSTRUCTIONS BELOW CAREFULLY:
-01) This exam is intended exclusively for students in the 8th and 9th grades of elementary school. It contains twenty questions.
-02) Each question contains five alternatives, of which only one is correct.
-03) The alternative judged correct must be marked on the Answer Sheet.
-04) The Answer Sheet with the student's identification is on the last page of this booklet and must be handed in at the end of the exam.
-05) The duration of this exam is at most four hours, and the student must remain in the room for at least ninety minutes.
-06) The use of any type of calculators and cell phones is prohibited.
+READ THE INSTRUCTIONS BELOW CAREFULLY: 01) This exam is intended exclusively for students in the 8th and 9th grades of elementary school. It contains twenty questions. 02) Each question has five options, of which only one is correct. 03) The option deemed correct must be marked on the Answer Sheet. 04) The Answer Sheet with the student's identification is on the last page of this booklet and must be submitted at the end of the exam. 05) The duration of this exam is a maximum of four hours, and the student must remain in the room for at least ninety minutes. 06) The use of any type of calculator or mobile phone is prohibited.
 
-Data: acceleration due to gravity on the Earth's surface $10\ \text{m/s}^2$, density of water $10^3\ \text{kg/m}^3$,
-$\pi = 3$, speed of light in vacuum $3\times10^8\ \text{m/s}$, Planck constant $6{,}6\times10^{-34}\ \text{J.s}$, log 2 = 0.3
+Data: acceleration due to gravity at the Earth's surface $10\ \text{m/s}^2$, density of water $10^3\ \text{kg/m}^3$, $\pi = 3$, speed of light in a vacuum $3\times10^8\ \text{m/s}$, Planck constant $6{,}6\times10^{-34}\ \text{J.s}$, log 2 = 0.3
 
 The following text refers to questions 1 and 2.
 
-"In 1960 the first laser appeared, 44 years after Albert Einstein predicted its existence. At the time of its discovery, the LASER - Light Amplification by Stimulated Emission of Radiation - was considered merely an object of great curiosity. Later, a multitude of applications were discovered for it, from basic research to use in medicine." (Text extracted from Revista Eletrônica de Ciências, Number 07, May 2002).
-Light travels at a speed of approximately 300,000 km/s. Since astronomical distances are very large, it is often convenient to express them in light-years (the space traveled by light in one year corresponds approximately to $9{,}5\times10^{12}\ \text{km}$).
+In 1960, the first laser appeared, 44 years after Albert Einstein predicted its existence. At the time of its discovery, the LASER—Light Amplification by Stimulated Emission of Radiation, or Amplification of Light by Stimulated Emission of Radiation—was regarded merely as an object of great curiosity. Subsequently, a vast number of applications for it were discovered, ranging from basic research to use in medicine. (Text extracted from Revista Eletrônica de Ciências, Issue 07, May 2002.) Light travels at a speed of approximately 300,000 km/s. Since astronomical distances are very large, it is often convenient to express them in light-years (the distance light travels in one year corresponds approximately to $9{,}5\times10^{12}\ \text{km}$).
 
-1. Imagine that a piece of information were sent by laser to the Alpha Centauri system and traveled a distance of $4{,}1\times10^{16}\ \text{m}$. What is this distance, approximately, in light-years?
+1. Imagine that a piece of information were sent by laser to the Alpha Centauri system and traveled
+A distance of $4{,}1\times10^{16}\ \text{m}$. What is this distance, approximately, in light-years?
 
-- **A.** 3.6
-- **B.** 4.1
-- **C.** 4.3 (d) 4.6
-- **E.** 5.0
+- **A.** 3,6
+- **B.** 4,1
+- **C.** 4,3 (d) 4,6
+- **E.** 5,0
 
-2. What is the time taken for light to travel the distance of $4{,}1\times10^{16}\ \text{m}$ in seconds, approximately?
+2. What is the time, in seconds, taken for light to travel the distance of $4{,}1\times10^{16}\ \text{m}$?
+Approximately?
 
 - **A.** $1{,}4\times10^8$
 - **B.** $2{,}4\times10^8$
@@ -487,58 +412,57 @@ Light travels at a speed of approximately 300,000 km/s. Since astronomical dista
 - **D.** $4{,}5\times10^8$
 - **E.** $6{,}1\times10^8$
 
-3. The German astronomer Johannes Kepler (1571-1630) made fundamental contributions to the development of astronomy with the proposition of laws that bear his name. One of them, known as Kepler's first law, establishes that all planets move in elliptical orbits, with the Sun occupying one of their foci. In the figure below, the motion of a planet is schematically represented. When the planet is at the point of its orbit closest to the Sun, it is said to have reached:
+3. The German astronomer Johannes Kepler (1571–1630) made fundamental contributions to the
+The development of astronomy with the proposal of laws bearing his name. One of them, known as Kepler's first law, states that all planets move in elliptical orbits, with the Sun occupying one of the foci. In the figure below, the motion of a planet is shown schematically. When the planet is at the point on its orbit closest to the Sun, it is said to have reached:
 
 Source: http://www.infoescola.com/fisica/gravitacao-universal/
 
 - **A.** apogee
 - **B.** aphelion
 - **C.** perihelion
-- **D.** apoapsis
+- **D.** apostrophe
 - **E.** equinox
 
-4. "The Fixed Radar is a computerized electronic device that aims to monitor a given point of the highway or the entire highway, establishing an inspection routine, aiming through these actions to reduce the statistics of accidents with fatal victims on the highways and disciplining in the short and medium term the driver with regard to speed control". (Text
-Extracted from the Secretariat of Rio de Janeiro, DER-RJ; http://www.der.rj.gov.br/lombadas_radares.asp, accessed on 04/07/2015).
+4. "The Fixed Radar is a computerized electronic device intended to monitor a
+a specified point on the highway or the entire highway, establishing a routine of inspections, with the aim, through these actions, of reducing statistics on accidents with fatal casualties on highways and, in the short and medium term, disciplining drivers with regard to speed control". (Text extracted from the Secretariat of Rio de Janeiro, DER-RJ; http://www.der.rj.gov.br/lombadas_radares.asp, accessed on 07/04/2015).
 
-Image source: Department of Roads and Highways of Rio de Janeiro)
+Image source: Department of Roads and Highways of Rio de Janeiro
 
-In the figure above, consider that the radar detects vehicles within the highlighted right triangle. What is the area of the road, in $\text{m}^2$ covered by the beam?
+In the figure above, assume that the radar detects vehicles within the highlighted right-angled triangle. What is the area of the road, in $\text{m}^2$, covered by the beam?
 
 - **A.** 6
 - **B.** 9 (c) 10
 - **D.** 12 (e) 20
 
-5. Consider a particle that moves according to the time function
-$x = 3 + 5t + 2t^2$, where the position $x$ is given in meters and the time $t$ in seconds. What is the average velocity of the particle between the instants $t_1 = 3$ s and $t_2 = 4$ s, in m/s?
+5. Consider a particle that moves according to the time-dependent function
+$x = 3 + 5t + 2t^2$, where the position $x$ is given in meters and the time $t$ in seconds. What is the average speed of the particle between the instants $t_1 = 3$ s and $t_2 = 4$ s, in m/s?
 
 - **A.** 17
 - **B.** 19 (c) 21
 - **D.** 34
 - **E.** 38
 
-The following text refers to questions 6, 7 and 8.
-Consider a situation analogous to a roller coaster in which a block slides without friction on a track that has the profile represented in the figure below, where $h = 4R$, with $R$ being the radius of the circular section.
+The following text refers to questions 6, 7, and 8. Consider a situation analogous to a roller coaster in which a block slides without friction along a track having the profile shown in the figure below, where $h = 4R$, with $R$ being the radius of the circular section.
 
-6. Considering that the block starts from rest from point A and $h = 5{,}0$ m, what is the velocity of the block at point B?
+6. Considering that the block starts from rest at point A and $h = 5{,}0$ m, what is the velocity of the block?
+at point B?
 
-- **A.** 5.0 m/s
+- **A.** 5,0 m/s
 - **B.** 10 m/s
 - **C.** 20 m/s
 - **D.** 40 m/s
 - **E.** 100 m/s
 
-7. Below, the values of the mechanical (E), kinetic (K) and potential (U) energies of the cart are represented by vertical columns, and the length of the shaded part is proportional to these values.
+7. Below are the values of the mechanical energy (E), kinetic energy (K), and potential energy (U) of the cart:
+represented by vertical columns, and the length of the shaded portion is proportional to these values.
 
 I)
 
- II)
- III)
-IV)
- V)
+II) III) IV) V)
 
- VI)
+VI)
 
-Identify the diagrams that best represent the energy distribution, at points A, B and C, respectively;
+Identify the diagrams that best represent the energy distribution at points A, B, and C, respectively;
 
 - **A.** I, IV and V
 - **B.** II, VI and IV
@@ -546,14 +470,15 @@ Identify the diagrams that best represent the energy distribution, at points A, 
 - **D.** I, II and III
 - **E.** I, II and V
 
-8. Based on Newton's laws, which diagram best represents the force(s) acting on the cart at point C.
+8. Based on Newton's laws, which diagram best represents the force(s) acting on the
+cart at point C.
 
 (a) (b) (c)
 
  (d) (e)
 
-9. A recent work published in the Revista Brasileira de Ensino da Física highlights a
-“Peltier thermoelectric refrigerator used to stabilize a laser beam in didactic experiments” (Revista Brasileira de Ensino de Física, v. 36, n. 1, 1308 (2014)). The work highlights an experiment in which a stabilization system for a diode laser is assembled, kept at a controlled temperature and stabilized with low-cost materials. Highlighting the temperature control, let us imagine that the experiment records a temperature of $68\ ^\circ\text{F}$, and you had to obtain this information on the Celsius scale, which alternative provides this temperature.
+9. A recent article published in Revista Brasileira de Ensino da Física highlights a
+"Peltier thermoelectric refrigerator used to stabilize a laser beam in teaching experiments" (Revista Brasileira de Ensino de Física, v. 36, n. 1, 1308 (2014)). The paper highlights an experiment in which a stabilization system for a diode laser is set up; the laser is maintained at a controlled and stabilized temperature using low-cost materials. Emphasizing temperature control, let us imagine that the experiment records a temperature of $68\ ^\circ\text{F}$, and that you had to obtain this information on the Celsius scale—which option gives this temperature?
 
 - **A.** $10\ ^\circ\text{C}$
 - **B.** $20\ ^\circ\text{C}$
@@ -561,10 +486,14 @@ Identify the diagrams that best represent the energy distribution, at points A, 
 - **D.** $34\ ^\circ\text{C}$
 - **E.** $38\ ^\circ\text{C}$
 
-The following text refers to questions 10 to 13
-“Totem of human daring, pride of nautical engineering, colossus 269 meters long, 28 m wide, 71 m high and 46 thousand tons, a masterpiece worth 7.5 million dollars, the RMS Titanic, considered and held as impregnable by the most unsuspecting experts, sank on its maiden voyage. Upon colliding with an iceberg, in the last hours of April 14, the ship sank and took with it the lives of more than 1,500 people in the icy waters of the
-North Atlantic”. (http://veja.abril.com.br/historia/titanic/tragedia-naufragio-iceberg-mortos-causas-investigacao.shtml)
+The following text refers to questions 10 to 13: "A totem of human audacity, the pride of nautical engineering, a colossus 269 meters long, 28 m wide, 71 m high, and weighing 46,000 tons, a masterpiece costing 7.5 million dollars—the RMS Titanic, regarded as impregnable by the most unimpeachable experts—sank on its maiden voyage. After colliding with an iceberg in the final hours of April 14, the ship sank, taking with it the lives of more than 1,500 people in the icy waters of the North Atlantic." (http://veja.abril.com.br/historia/titanic/tragedia-naufragio-iceberg-mortos-causas-investigacao.shtml)
 
 Source: http://veja.abril.com.br/historia/titanic/tragedia-naufragio-iceberg-mortos-causas-investigacao.shtml
 
-10. Imagine that an empty compartment of $60{,}0\ \text{m}^3$, into which water penetrates
+10. Imagine an empty compartment of $60{,}0\ \text{m}^3$, into which water penetrates
+
+**Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]], [[Fluid Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
+**Objects:** [[Star (object)|Star]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1Pl0AW3qBTi4NXlbbcBxvPzHz-Axh1ggU/view)

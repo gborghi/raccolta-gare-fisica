@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2015 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2015 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,topic/oscillations-e-waves,topic/magnetism,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -176,225 +176,186 @@ Campus Las Lagunillas, s/n. Edificio A3 – Teléfono 953 21 24 28 – Fax 953 2
 
 **Jaén, 10 gennaio 2015**
 
-Joaquín Tovar Pescador
-Dipartimento di Fisica
-Scuola Politecnica Superiore (A3‐419)
-UNIVERSITÀ DI JAÉN
-23071 JAÉN
-Telefono: +34 953 21 24 28
-Fax: +34 953 21 28 38 jtovar@ujaen.es
-UNIVERSITÀ DI JAÉN
-Dipartimento di Fisica
+Joaquín Tovar Pescador Dipartimento di Fisica Scuola Politecnica Superiore (A3-419) UNIVERSITÀ DI JAÉN 23071 JAÉN Telefono: +34 953 21 24 28 Fax: +34 953 21 28 38 jtovar@ujaen.es UNIVERSITÀ DI JAÉN Dipartimento di Fisica
 
-A/A Sig. Responsabile del Dipartimento di Fisica e Chimica
+A/A Sig. Capo del Dipartimento di Fisica e Chimica
 
 Jaén, 10 gennaio 2015
 
-Caro amico e collega:
-Ti scrivo in queste date, come negli anni precedenti, per chiederti nuovamente il tuo impegno e collaborazione affinché i tuoi studenti partecipino alla Olimpiade di Fisica. La data della fase locale sarà il prossimo 13 marzo, venerdì, con orario dalle 17.00 alle 20.30. La prova si svolgerà nell’aula 3 dell’edificio B4, del Campus delle Lagunillas dell'Università di Jaén.
-Il programma per la prova sarà quello relativo ai blocchi di Gravitazione, Oscillazioni e Onde ed Elettromagnetismo. È inoltre importante rivedere i contenuti del primo anno del Biennio relativi a Cinematica, Dinamica e Lavoro ed Energia, sia dal punto di vista teorico che applicativo nei problemi.
-Ho l’intenzione di avere i risultati e la classifica con medaglie pronti nella settimana successiva alla prova, al fine di disporre del massimo tempo per poter ripassare con gli studenti selezionati – in date che già concorderemo – alcuni aspetti della prova sperimentale, utili per affrontare la parte pratica della Fase Nazionale.
-Non sono ancora note le date della Fase Nazionale, che vi comunicheremo non appena saranno fissate e comunicate dalla RSEF. Vi preghiamo, in questo senso, di informare i vostri studenti della loro partecipazione e di sottolineare, nella misura del possibile, il loro impegno a raggiungere la conclusione del processo, ossia la Fase Nazionale.
+Caro amico e collega: Ti scrivo in questo periodo, come negli anni precedenti, per chiederti di nuovo il tuo impegno e la tua collaborazione affinché tu partecipi, insieme ai tuoi alunni, all'Olimpiade di Fisica. La data di svolgimento della fase locale sarà venerdì 13 marzo prossimo, con orario dalle 17:00 alle 20:30. La prova si svolgerà nell'aula 3 dell'edificio B4, presso il Campus de las Lagunillas dell'Università di Jaén. Il programma d'esame comprenderà i contenuti relativi ai moduli di Gravitazione, Vibrazioni e Onde, ed Elettromagnetismo. È inoltre importante ripassare i contenuti del primo anno di Bachillerato relativi a Cinematica, Dinamica e Lavoro ed Energia, sia dal punto di vista teorico sia per quanto riguarda l'applicazione ai problemi. Intendo avere pronti, entro la settimana successiva allo svolgimento della prova, i risultati e la classifica con le medaglie, al fine di disporre del maggior tempo possibile per poter rivedere, con gli studenti selezionati - in date che concorderemo in seguito -, alcuni aspetti della prova sperimentale che possano essere utili per affrontare la parte pratica della Fase Nazionale. Le date della Fase Nazionale non sono ancora note; te le comunicheremo non appena saranno state fissate e non appena la RSEF ce le comunicherà. A questo proposito, ti chiederei di discutere con i tuoi alunni che parteciperanno del loro impegno, per quanto possibile, a portare avanti il percorso fino in fondo, cioè fino alla Fase Nazionale. Colgo l'occasione per indicarti che tutte le informazioni relative alle Olimpiadi di Fisica sono raccolte in questo link della Real Sociedad Española de Física: http://www.rsef.es/oef/; le informazioni relative alla Fase Locale di Jaén saranno aggiornate nella scheda Olimpiada 2014 del link http://www10.ujaen.es/conocenos/departamentos/fisica/ponencia. Ti ricordo che gli studenti partecipanti dovranno presentarsi muniti di D.N.I. nonché dell'originale della scheda di iscrizione. Come materiale di supporto potranno utilizzare soltanto una calcolatrice non programmabile; durante l'esame è vietato l'uso di qualsiasi dispositivo elettronico. Le iscrizioni si effettueranno compilando la scheda allegata e inviandola per posta elettronica a: jtovar@ujaen.es, indicando nell'oggetto "PARTECIPAZIONE OLIMPIADA DE FÍSICA". Nel messaggio si dovrà selezionare la casella per richiedere la conferma di lettura. Il termine per l'iscrizione sarà dal 15 febbraio al 5 marzo. Nella speranza di poter contare ancora per un anno sulla tua ampia e qualificata partecipazione, e ringraziandoti per la tua collaborazione, ti saluta distintamente
 
-Approfittiamo per informarvi che tutte le informazioni relative alle Olimpiadi di Fisica sono raccolte nel seguente link della Real Sociedad Española de Física http://www.rsef.es/oef/ e che le informazioni relative alla Fase Locale di Jaén verranno aggiornate nella scheda Olimpiada 2014 del link http://www10.ujaen.es/conocenos/departamentos/fisica/ponencia.
-
-Vi ricordiamo che gli studenti partecipanti dovranno presentarsi muniti del documento d’identità (D.N.I.) e della copia originale del modulo di iscrizione. A supporto degli strumenti, potranno utilizzare soltanto una calcolatrice non programmabile; è vietato l’uso di qualsiasi dispositivo elettronico durante la prova.
-
-Le iscrizioni dovranno essere effettuate compilando il modulo allegato e inviandolo via e-mail a: jtovar@ujaen.es, indicando nell’oggetto PARTICIPACIÓN OLIMPIADA DE FÍSICA. Nel messaggio dovrà essere selezionata la casella per richiedere conferma di lettura. Il termine ultimo per l’iscrizione è dal 15 febbraio al 5 marzo.
-
-Nel ringraziarvi per la vostra collaborazione e nell’attenderci, ancora una volta, un vostro ampio e qualificato contributo, vi saluta cordialmente
-
-Firma: Joaquín Tovar
-Dipartimento di Fisica dell’Università di Jaén
+Firmato: Joaquín Tovar, Dipartimento di Fisica dell'Università di Jaén
 
 Campus Las Lagunillas, s/n. Edificio A3 – Telefono 953 21 24 28 – Fax 953 21 28 38 -23071- JAÉN
 
-XXVI OLIMPIADA NAZIONALE DI FISICA, FASE LOCALE JAÉN
+XXVI Olimpiade Nazionale di Fisica, Fase Locale di Jaén
 
-(Invia questa copia a: jtovar@ujaen.es, conservare l'originale firmato durante la prova)
+(Inviare questa copia a: jtovar@ujaen.es, e conservare l'originale firmato durante la prova)
 
 DATI PERSONALI
 
-Cognome 1o
+Cognome 1°
 
-Cognome 2o
+Cognome 2°
 
 Nome
 
-Codice Fiscale (N.I.F.)
+N.I.F.
 
 Luogo di nascita
 
 Data
 
-INDIRIZZO Via / Piazza
-Numero
+Indirizzo Via / Piazza N.
 
-Comune
+Popolazione
 
-CAP
+Codice postale
 
 Telefoni
 
 e-mail
 
-DATI DEL RAPPRESENTANTE LEGALE (MADRE E/O PADRE O TUTORE)
+DATI DEL RESPONSABILE (MADRE E/O PADRE O TUTORE LEGALE)
 
-Cognome e nome
+Cognomi e Nome
 
 Via / Piazza
 
-Numero
+No
 
-Comune
+Popolazione
 
-CAP
+Codice postale
 
 Telefoni
 
-Firma del rappresentante autorizzandolo a partecipare
+Firma del responsabile che la autorizza a partecipare
 
-DATI ACCADEMICI: ISTITUTO IN CUI L’ALUNNO FREQUENTA IL BACCHERELATO O LA FORMAZIONE PROFESSIONALE
+DATI ACCADEMICI: CENTRO IN CUI SI SEGUE IL LICEO O LA FORMAZIONE PROFESSIONALE
 
-Nome dell'Istituto
+Nome del Centro
 
 Via / Piazza
 
-Comune
-CAP
+Località Codice postale
 
 Telefoni e-mail
 
-Direttore dell'Istituto (cognome e nome)
+Direttore/Direttrice del Centro (cognome e nome
 
-INSEGNANTE DI FISICA DELL'ALUNNO
+PROFESSORE DI FISICA DELLO STUDENTE
 
-Cognome e nome
+Cognomi e nome
 
-Carica o funzione svolta nell'Istituto
+Incarico o funzione che ricopre presso il Centro
 
 Telefono di contatto
 
 e-mail
 
-Jaén, il ___ del ___ 2015
+Jaén, [giorno] [mese] 2015
 
-Firma dell'alunno/a:.
+Firma dello studente/la studentessa:.
 
-Timbro dell'Istituto
-Campus Las Lagunillas, s/n. Edificio A3 – Telefono 953 21 24 28 – Fax 953 21 28 38 -23071- JAÉN
+Sigillo del Centro Campus Las Lagunillas, s/n. Edificio A3 – Telefono 953 21 24 28 – Fax 953 21 28 38 -23071- JAÉN
+
+**Topic:** [[Oscillations & Waves]], [[Magnetism]], [[Gravitation]]
+**Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Wave Equation (metodo)|Wave Equation]], [[Superposition Principle (metodo)|Superposition Principle]], [[Ampère's Law (metodo)|Ampère's Law]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1C0s84OgAcXDSxfQ4Ax14vryBL0ARxSVQ/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Jaén, 10 January 2015**
+Jaén, January 10, 2015
 
-Joaquín Tovar Pescador
-Department of Physics, School
-Polytechnic Superior (A3‐419)
-UNIVERSITY OF JAÉN
-23071 JAÉN
-Phone: +34 953 21 24 28
-Fax: +34 953 21 28 38 jtovar@ujaen.es
-UNIVERSITY OF JAÉN
-Department of Physics
+Joaquín Tovar Pescador Department of Physics School of Higher Polytechnic Studies (A3-419) UNIVERSITY OF JAÉN 23071 JAÉN Phone: +34 953 21 24 28 Fax: +34 953 21 28 38 jtovar@ujaen.es UNIVERSITY OF JAÉN Department of Physics
 
-To: Mr. Head of the Department of Physics and Chemistry
+To: The Senior Head of the Department of Physics and Chemistry
 
-Jaén, 10 January 2015
+Jaén, January 10, 2015
 
-Dear friend and colleague:
+Dear friend and colleague: I am writing to you at this time, as in previous years, to once again ask for your efforts and cooperation in taking part, together with your students, in the Physics Olympiad. The local round will be held next Friday, March 13, from 5:00 p.m. to 8:30 p.m. The test will take place in Classroom 3 of Building B4, at the Las Lagunillas Campus of the University of Jaén. The syllabus for the test will cover the topics in the Gravitation, Vibrations and Waves, and Electromagnetism sections. It is also important to review the content from the first year of Bachillerato relating to Kinematics, Dynamics, and Work and Energy, both in theoretical terms and in terms of problem-solving applications. My intention is to have the results and the classification medal standings prepared within the week following the test, so as to have as much time as possible to review, with the selected students—on dates that we will specify later—certain aspects of the experimental test that may help them tackle the practical part of the National Round. The dates of the National Round are not yet known; we will let you know when they are set and when the RSEF informs us of them. In this regard, I would ask you to discuss with your students who are going to take part their commitment, as far as possible, to see the process through to the end—that is, to the National Round. I would also like to point out that all information relating to the Physics Olympiads is available at this link of the Royal Spanish Physical Society: http://www.rsef.es/oef/, and that information relating to the Jaén Local Round will be updated in the "Olympiad 2014" tab of the link http://www10.ujaen.es/conocenos/departamentos/fisica/ponencia. I remind you that participating students must attend with their D.N.I. and with the original registration form. As supporting material, they may use only a non-programmable calculator; the use of any electronic device is prohibited during the exam. Registration will be done by completing the attached form and sending it by email to jtovar@ujaen.es, with "PARTICIPATION IN THE PHYSICS OLYMPIAD" in the subject line. In the message, the box must be checked and a read receipt requested. The registration period will run from February 15 to March 5. Looking forward to once again counting on your broad and qualified participation for another year, and thanking you for your collaboration, I remain, with kind regards,
 
-I am writing to you on these dates, as in previous years, to kindly request your continued effort and collaboration in involving your students in the Physics Olympiad. The local phase will be held on Friday, 13 March, from 5:00 p.m. to 8:30 p.m. The exam will take place in classroom 3 of building B4, on the Las Lagunillas Campus of the University of Jaén.
+Signed: Joaquín Tovar, Department of Physics, University of Jaén
 
-The syllabus for the exam will cover the topics on Gravitation, Oscillations and Waves, and Electromagnetism. Additionally, it is important to review the first-year Bachillerato content on Kinematics, Dynamics, and Work and Energy—both from a theoretical standpoint and in solving problems.
+Campus Las Lagunillas, s/n. Building A3 – Telephone 953 21 24 28 – Fax 953 21 28 38 -23071- JAÉN
 
-My intention is to have the results and medal ranking compiled within the following week after the exam, so as to maximize time available for reviewing with the selected students—on dates we will confirm later—certain aspects of the experimental part that may help them prepare for the practical section of the National Phase.
-The dates for the National Phase have not yet been confirmed; we will inform you as soon as they are set and communicated by the RSEF. In this regard, I kindly ask you to discuss with your students who will participate the importance of committing themselves, as much as possible, to go through the entire process and reach the National Phase.
+XXVI National Physics Olympiad, Jaén Local Stage
 
-I take this opportunity to inform you that all information regarding the Physics Olympiads is collected in this link from the Real Sociedad Española de Física http://www.rsef.es/oef/, and that information about the Local Phase in Jaén will be updated on the "Olimpiada 2014" tab of that link http://www10.ujaen.es/conocenos/departamentos/fisica/ponencia.
+(Send this copy to: jtovar@ujaen.es, and keep the signed original during the test)
 
-Please remember that participating students must attend with their D.N.I. and the original copy of the registration form. As supporting material, only a non-programmable calculator will be allowed; the use of any electronic device during the exam is strictly prohibited.
+PERSONAL DATA
 
-Registrations must be completed by filling in the attached form and sending it via email to: jtovar@ujaen.es, with the subject line PARTICIPACIÓN OLIMPIADA DE FÍSICA. In the message, please check the box to request read receipt confirmation. The registration period will run from February 15th to March 5th.
+Surname 1st
 
-Looking forward once again to your extensive and qualified participation this year, and thanking you for your collaboration,
-
-Sincerely,
-Joaquín Tovar
-Department of Physics, University of Jaén
-
-Campus Las Lagunillas, s/n. Building A3 – Phone 953 21 24 28 – Fax 953 21 28 38 -23071- JAÉN
-
-XXVI NATIONAL PHYSICS OLYMPIAD, LOCAL PHASE – JAÉN
-
-(Return this copy to: jtovar@ujaen.es, and keep the original signed during the exam)
-
-PERSONAL INFORMATION
-
-First surname
-
-Second surname
+Surname 2nd
 
 Name
 
-N.I.F. (National Identity Number)
+N.I.F.
 
 Place of birth
 
 Date
 
-ADDRESS Street / Square
-Number
+Residence Street / Square No.
 
-Town
+Population
 
 Postal Code
 
-Phone numbers
+Telephones
 
 e-mail
 
-PARENT OR LEGAL GUARDIAN INFORMATION (MOTHER AND/OR FATHER OR TUTOR)
+RESPONSIBLE PERSON DETAILS (MOTHER AND/OR FATHER OR LEGAL GUARDIAN)
 
-Last names and name
-
-Street / Square
-
-Number
-
-Town
-
-Postal Code
-
-Phone numbers
-
-Signature of guardian authorizing participation
-
-ACADEMIC INFORMATION: SCHOOL WHERE THE STUDENT IS ENROLLED IN HIGH SCHOOL OR PROFESSIONAL TRAINING
-
-Name of School
+Surnames and Given Name
 
 Street / Square
 
-Town
+No
+
+Population
+
 Postal Code
 
-Phone numbers and e-mail
+Telephones
 
-School Director (last names and name)
+Signature of the responsible person authorizing your participation
 
-STUDENT'S PHYSICS TEACHER
+Academic Information: Institution Where the Student Is Pursuing the Baccalaureate or Vocational Training
 
-Last names and name
+Name of the Center
 
-Position or role at the school
+Street / Square
+
+Location Postal Code
+
+Telephones Email
+
+Director/Directress of the Centre (surname(s) and given name
+
+The Student's Physics Teacher
+
+Surnames and given name
+
+Position or Role Held at the Centre
 
 Contact phone number
 
 e-mail
 
-Jaén, ___ of ___, 2015
+Jaén, [day] [month] 2015
 
-Student's signature:.
+Student's signature:
 
-School stamp
+Stamp of the Centro Campus Las Lagunillas, s/n. Building A3 – Telephone 953 21 24 28 – Fax 953 21 28 38 -23071- JAÉN
+
+**Topic:** [[Oscillations & Waves]], [[Magnetism]], [[Gravitation]]
+**Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Wave Equation (metodo)|Wave Equation]], [[Superposition Principle (metodo)|Superposition Principle]], [[Ampère's Law (metodo)|Ampère's Law]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1C0s84OgAcXDSxfQ4Ax14vryBL0ARxSVQ/view)

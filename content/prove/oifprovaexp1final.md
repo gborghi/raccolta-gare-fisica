@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Brasile 2006 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/sphere,object/pipe-tube"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Brasile 2006 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/sphere,object/pipe-tube,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -65,68 +65,64 @@ $$\eta = \frac{2g}{9k}\,(\rho_{\text{aço}} - \rho_{\text{óleo}})$$
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]], [[Graph Linearization (metodo)|Graph Linearization]], [[Error Propagation (metodo)|Error Propagation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]]
-**Objects:** [[Sphere (object)|Sphere]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Sphere (object)|Sphere]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1lQzj-yixNAMaf_uRHfGANcVg2ijm-t1S/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Determinazione della viscosità assoluta di un liquido (100 punti)**
+**Determinazione della Viscosità Assoluta di un Liquido (100 punti)**
 
-Il movimento di caduta di un corpo all'interno di un fluido può essere analizzato sotto l'azione di tre forze: gravitazionale, spinta e attrito. Chiamiamo questo regime **laminar** quando il numero di Reynolds $R \leq 1$. In questo regime, il fluido si comporta come se fosse composto da strati molto sottili che scivolavano l'uno sull'altro a causa dello scratto. Finché l'azione delle forze gravitazionali e di spinta non dipende dalla velocità, la forza di attrito crescerà dal riposo a una velocità limite $v_{\text{lim}}$, quando la forza totale sul corpo diventerà nulla, mantenendo così il movimento reticolare uniforme (MRU).
+Il moto di caduta di un corpo all'interno di un fluido può essere analizzato sotto l'azione di tre forze: gravitazionale, di spinta idrostatica e di attrito. Definiamo questo regime **laminare** quando il numero di Reynolds $R \leq 1$. In questo regime, il fluido si comporta come se fosse costituito da strati molto sottili che scivolano l'uno sull'altro a causa dell'attrito. Mentre l'azione delle forze gravitazionale e di spinta idrostatica non dipende dalla velocità, la forza di attrito crescerà a partire dalla quiete fino a raggiungere una velocità limite $v_{\text{lim}}$, quando la forza totale agente sul corpo diventerà nulla, mantenendo così il moto rettilineo uniforme (MRU).
 
-Considerando che la forza di attrito viscosa è $F_{\text{visc}} = -6\pi\eta r v$, dove $\eta$ è la viscosità assoluta del fluido da determinare, $r$ è il raggio della sfera di acciaio e $v$ la velocità della sfera, il numero di Reynolds è:
+Considerando che la forza di attrito viscoso è $F_{\text{visc}} = -6\pi\eta r v$, dove $\eta$ è la viscosità assoluta del fluido da determinare, $r$ è il raggio della sfera d'acciaio e $v$ è la velocità della sfera, il numero di Reynolds è:
 
 $$R = \frac{2\,V\,r}{\xi}$$
 
-in cui $\xi$ è la viscosità cinematica definita come:
+dove $\xi$ è la viscosità cinematica definita come:
 
 $$\xi = \frac{\eta}{\rho_{\text{óleo}}} = 2{,}3\ \text{cm}^2/\text{s}$$
 
-Dati:
-- Accelerazione della gravità locale: $g = 9{,}78\ \text{m/s}^2$
-- Densità della sfera in acciaio: $\rho_{\text{aço}} = 7{,}85\ \text{g/cm}^3$
-- Densità dell'olio lubrificante: $\rho_{\text{óleo}} = 0{,}95\ \text{g/cm}^3$
+Dati: - Accelerazione di gravità locale: $g = 9{,}78\ \text{m/s}^2$ - Densità della sfera d'acciaio: $\rho_{\text{aço}} = 7{,}85\ \text{g/cm}^3$ - Densità dell'olio lubrificante: $\rho_{\text{óleo}} = 0{,}95\ \text{g/cm}^3$
 
-In pratica, la vicinanza delle pareti del tubo influisce sul valore della velocità limite da un fattore $1/f$, dove $f = 1 + x + x^2$ e $x = \frac{9r}{2D}$, mentre $D$ è il diametro interno del tubo e $r$ il raggio della sfera in acciaio. La velocità misurata nel tubo è:
+In pratica, la vicinanza delle pareti del tubo influisce sul valore della velocità limite per un fattore $1/f$, dove $f = 1 + x + x^2$ e $x = \frac{9r}{2D}$, essendo $D$ il diametro interno del tubo e $r$ il raggio della sfera d'acciaio. La velocità misurabile nel tubo è:
 
 $$v_{\text{limD}} = \frac{v_{\text{lim}}}{f}$$
 
-L'esperimento proposto è quello di determinare la costante $k$ sperimentalmente utilizzando sfere di raggi diversi a diverse velocità di limite, e poi confrontare la viscosità dell'olio ottenuto con il valore di tabella, discutendo possibili cause di errori.
+L'esperimento proposto consiste nella determinazione sperimentale della costante $k$ utilizzando sfere di raggi diversi con diverse velocità limite, e successivamente nel confronto della viscosità dell'olio ottenuta con il valore tabulato, con discussione delle possibili cause di errore.
 
-Tutte le misure devono essere prese in condizioni di MRU, con due marcatori (anelli di plastica nera) ad altezza conveniente, determinando così l'inizio e la fine del tratto di MRU. Esistono sfere di acciaio di diversi diametri; utilizzare una di ciascuna diametro per effettuare un test di lancio, stimare l'intervallo di tempo per percorrerlo $\Delta h$ e misurare il diametro della sfera con micrometro prima del lancio definitivo.
+Tutte le misurazioni devono essere effettuate in condizione di MRU, regolando due marcatori (anelli di plastica nera) a altezze opportune, determinando così l'inizio e la fine del tratto di MRU. Esistono sfere d'acciaio di diversi diametri; utilizzare una sfera per ciascun diametro per effettuare un test di lancio, stimare l'intervallo di tempo necessario per percorrere $\Delta h$ e misurare il diametro della sfera con un micrometro prima del lancio definitivo.
 
-Scrivi l'equazione della seconda legge di Newton per questo corpo prima di raggiungere la velocità limite, in termini di dati sopra. 5 punti)
+**(a)** Scriva l'equazione della seconda legge di Newton per questo corpo prima di raggiungere la velocità limite, in termini dei dati sopra indicati. (5 punti)
 
-**(b)** Mostra che $v_{\text{lim}} = k\,r^2$, dove $k$ dipende solo dai dati sopra. (cfr.
+**(b)** Mostra che $v_{\text{lim}} = k\,r^2$, poiché $k$ dipende solo dai dati sopra. (10 punti)
 
-**(c)** Mostri che:
-$$\eta = \frac{2g}{9k}\,(\rho_{\text{aço}} - \rho_{\text{óleo}})$$
-5 punti)
+**(c)** Mostra che:
+$$\eta = \frac{2g}{9k}\,(\rho_{\text{aço}} - \rho_{\text{óleo}})$$ (5 punti)
 
-**(d)** Scrivi i valori di $\Delta h$, $D$ e i valori del raggio di ciascuna sfera con i loro rispettivi errori (definire l'impianto di misura). (cfr.
+**(d)** Scrivere i valori di $\Delta h$, $D$ e i valori del raggio di ciascuna sfera con i rispettivi errori (specificare lo strumento di misura). (10 punti)
 
-**(e)** Metti in una tabella i valori di tempo misurati, $v_{\text{limD}}$, $v_{\text{lim}}$ e altri valori necessari con i loro rispettivi errori. (cfr.
+**(e)** Costruisci una tabella con i valori dei tempi misurati, $v_{\text{limD}}$, $v_{\text{lim}}$, e altri valori necessari con i rispettivi errori. (20 punti)
 
-**(f)** Traccia una linea utilizzando il metodo grafico o minime quadrati con i rispettivi valori di coefficiente angolare e lineare e le loro deviazioni. Cosa significa il coefficiente lineare diverso da zero in questo esperimento? (cfr.
+**(f)** Tracciare una retta utilizzando il metodo grafico o dei minimi quadrati, con i rispettivi valori del coefficiente angolare e di quello lineare e le relative deviazioni. Cosa significa, in questo esperimento, che il coefficiente lineare è diverso da zero? (20 punti)
 
-**(g)** Determina il valore della costante $k$ con l'errore rispettivo e confronta con il valore fornito. 15 punti)
+**(g)** Determinare il valore della costante $k$ con il relativo errore, e confrontarlo con il valore fornito. (15 punti)
 
-**(h)** Come e in che luogo del cilindro è stata definita la quota di marcatura del $\Delta h$? Quali sono state le cure per determinare l'intervallo di tempo di caduta della sfera a questa distanza? 15 punti)
+**(h)** Come e in quale posizione del cilindro è stata definita l'altezza di marcatura del $\Delta h$? Quali precauzioni sono state adottate per determinare l'intervallo di tempo di caduta della sfera su tale distanza? (15 punti)
 
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]], [[Graph Linearization (metodo)|Graph Linearization]], [[Error Propagation (metodo)|Error Propagation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]]
-**Objects:** [[Sphere (object)|Sphere]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Sphere (object)|Sphere]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1lQzj-yixNAMaf_uRHfGANcVg2ijm-t1S/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-The total viscosity of a liquid shall be determined by the following formula:
+Determination of the Absolute Viscosity of a Liquid (100 points)
 
-The falling motion of a body inside a fluid can be analyzed by the action of three forces: gravitational, push, and friction. We call this **lamin** when the Reynolds number $R \leq 1$. In this regime, the fluid behaves as if it were composed of very thin layers that slide over each other due to friction. As long as the action of gravitational forces and thrust does not depend on speed, the friction force will increase from rest to a limit speed $v_{\text{lim}}$, when the total force on the body will become zero, thus maintaining uniform reticle movement (MRU).
+The falling motion of a body within a fluid can be analyzed under the action of three forces: gravitational, buoyant, and frictional. We call this regime **laminar** when the Reynolds number $R \leq 1$. In this regime, the fluid behaves as if it were composed of very thin layers that slide over one another due to friction. While the action of the gravitational and buoyant forces does not depend on velocity, the frictional force will increase from rest up to a terminal velocity $v_{\text{lim}}$, at which point the total force on the body will become zero, thus maintaining uniform rectilinear motion (MRU).
 
-Whereas the viscous friction force is $F_{\text{visc}} = -6\pi\eta r v$, where $\eta$ is the absolute viscosity of the fluid to be determined, $r$ is the radius of the steel sphere and $v$ the speed of the sphere, the Reynolds number is:
+Considering that the viscous friction force is $F_{\text{visc}} = -6\pi\eta r v$, where $\eta$ is the absolute viscosity of the fluid to be determined, $r$ is the radius of the steel sphere, and $v$ is the velocity of the sphere, the Reynolds number is:
 
 $$R = \frac{2\,V\,r}{\xi}$$
 
@@ -134,39 +130,35 @@ where $\xi$ is the kinematic viscosity defined as:
 
 $$\xi = \frac{\eta}{\rho_{\text{óleo}}} = 2{,}3\ \text{cm}^2/\text{s}$$
 
-The data:
-- Local gravity acceleration: $g = 9{,}78\ \text{m/s}^2$
-- Density of the steel sphere: $\rho_{\text{aço}} = 7{,}85\ \text{g/cm}^3$
-- Density of lubricating oil: $\rho_{\text{óleo}} = 0{,}95\ \text{g/cm}^3$
+Data: - Local acceleration due to gravity: $g = 9{,}78\ \text{m/s}^2$ - Density of the steel sphere: $\rho_{\text{aço}} = 7{,}85\ \text{g/cm}^3$ - Density of the lubricating oil: $\rho_{\text{óleo}} = 0{,}95\ \text{g/cm}^3$
 
-In practice, the proximity of the tube walls influences the limit velocity value by a factor $1/f$, where $f = 1 + x + x^2$ and $x = \frac{9r}{2D}$, with $D$ the inner diameter of the tube and $r$ the radius of the steel sphere. The measurable speed in the tube is:
+In practice, the proximity of the tube walls influences the value of the limiting velocity by a factor of $1/f$, where $f = 1 + x + x^2$ and $x = \frac{9r}{2D}$, with $D$ being the inner diameter of the tube and $r$ being the radius of the steel sphere. The measurable velocity in the tube is:
 
 $$v_{\text{limD}} = \frac{v_{\text{lim}}}{f}$$
 
-The proposed experiment is to determine the $k$ constant experimentally using different beam spheres with different limit speeds, and then compare the viscosity of the oil obtained with the value in the table, discussing possible causes of errors.
+The proposed experiment is the experimental determination of the $k$ constant using spheres of different radii with different terminal velocities, followed by a comparison of the viscosity of the oil obtained with the tabulated value, along with a discussion of possible sources of error.
 
-All measures shall be taken under MRU condition by adjusting two markers (black plastic rings) at appropriate heights, thus determining the start and end of the MRU section. There are steel spheres of several different diameters; use one of each diameter to perform a launch test, estimate the time interval to travel $\Delta h$, and measure the diameter of the sphere with a micrometer before the final launch.
+All measurements must be taken under uniform rectilinear motion conditions by adjusting two markers (black plastic rings) at appropriate heights, thereby determining the start and end of the uniform rectilinear motion section. There are steel spheres of various different diameters; use one sphere of each diameter to carry out a launch test, estimate the time interval required to travel $\Delta h$, and measure the sphere's diameter with a micrometer before the final launch.
 
-Write the equation of Newton's second law for this body before it reaches the speed limit, in terms of the data above. (five points)
+**(a)** Write the equation for Newton's second law for this body before it reaches terminal velocity, in terms of the data above. (5 points)
 
-**(b)** Show that $v_{\text{lim}} = k\,r^2$ where $k$ depends only on the above data. (Figure 1)
+**(b)** Show that $v_{\text{lim}} = k\,r^2$, where $k$ depends only on the data above. (10 points)
 
 **(c)** Show that:
-$$\eta = \frac{2g}{9k}\,(\rho_{\text{aço}} - \rho_{\text{óleo}})$$
-(five points)
+$$\eta = \frac{2g}{9k}\,(\rho_{\text{aço}} - \rho_{\text{óleo}})$$ (5 points)
 
-**(d)** Write the values of $\Delta h$, $D$ and the radius values of each sphere with their respective errors (defining the measuring instrument). (Figure 1)
+**(d)** Write the values of $\Delta h$ and $D$, and the values of the radius of each sphere together with their respective errors (specify the measuring instrument). (10 points)
 
-**(e)** Mount a table with the measured time values, $v_{\text{limD}}$, $v_{\text{lim}}$ and other values required with their respective errors. (A) the number of points
+**(e)** Set up a table with the values of measured times, $v_{\text{limD}}$, $v_{\text{lim}}$, and other necessary values along with their respective errors. (20 points)
 
-**(f)** Draw a straight line using the graph or least squares method with the respective angular and linear coefficient values and their deviations. What does the linear coefficient other than zero mean in this experiment? (A) the number of points
+**(f)** Draw a straight line using the graphical method or the least squares method, with the respective values of the slope and intercept and their deviations. What does a non-zero intercept mean in this experiment? (20 points)
 
-**(g)** Determine the value of the constant $k$ with the respective error, and compare it with the value provided. (Fifteen points)
+**(g)** Determine the value of the constant $k$ along with its corresponding error, and compare it with the given value. (15 points)
 
-How and where on the cylinder was the marking height of the $\Delta h$ defined? What care was taken to determine the time interval of the fall of the sphere at this distance? (Fifteen points)
+**(h)** How and at what location on the cylinder was the marking height of $\Delta h$ defined? What precautions were taken to determine the time interval for the sphere's fall over this distance? (15 points)
 
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]], [[Graph Linearization (metodo)|Graph Linearization]], [[Error Propagation (metodo)|Error Propagation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]]
-**Objects:** [[Sphere (object)|Sphere]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Sphere (object)|Sphere]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1lQzj-yixNAMaf_uRHfGANcVg2ijm-t1S/view)

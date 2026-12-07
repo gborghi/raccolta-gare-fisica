@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2020 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,object/spring,object/black-hole,object/satellite,object/point-charge,object/pendulum"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2020 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,object/spring,object/black-hole,object/satellite,object/point-charge,object/pendulum,topic/oscillations-e-waves,topic/electrostatics,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -179,96 +179,53 @@ Apellidos: Nombre:
 
 <div class="qlang-split" data-lang="it"></div>
 
-Prova di: DINAMICA-GRAVITÀ
-Fase locale della XXXI Olimpiada spagnola di fisica
-Cordoba, 24 febbraio 2020
+Prova di: DINAMICA-GRAVITÀ Fase locale della XXXI Olimpiade spagnola di fisica Cordova, 24 febbraio 2020
 
-Il problema è:
+PROBLEMA:
 
-1.- Un supporto di 0,5 kg è depositato su un molo di massa
-Il margine di navigazione è così disprezzabile che, nel farlo, il molo si
-compressa 2 mm. Poi da un'altezza di 75 cm
-misurazione rispetto alla posizione di equilibrio del supporto, se
-E' un'arma che fa cadere su di lui un peso di un chilo. Supponendo che la massa e
-il supporto si muove come un solo corpo dopo l'impatto,
-risponde ragionevolmente alle seguenti domande ($g = 9.8\ \text{m/s}^2$):
-a) Determina la frequenza delle oscillazioni del
-Un insieme formato da supporto e massa?
-b) Determina la massima compressione del molo
+1.- Un supporto di 0,5 kg viene posato su una molla di massa trascurabile in modo tale che, nel farlo, la molla si comprima di 2 mm. Successivamente, da un'altezza di 75 cm misurata rispetto alla posizione di equilibrio del supporto, si lascia cadere su di esso una massa di 1 kg. Supponendo che, dopo l'impatto, la massa e il supporto si muovano come un unico corpo, risponda in modo motivato alle seguenti domande ($g = 9.8\ \text{m/s}^2$):
+a) Determini la frequenza delle oscillazioni del
+insieme formato dal supporto e dalla massa?
+b) Determini la massima compressione della molla
 misura rispetto alla sua lunghezza iniziale?
 
-2.- Un buco nero è una regione dello spazio-tempo in cui il campo gravitazionale
-È così intenso che non è nemmeno possibile sfuggire alla luce. Per la sua formazione, una stella di
-La massa $M$ si contrae a una dimensione inferiore a quella del raggio gravitazionale o, anche chiamato, raggio
-di Schwarzschild. Questo raggio ci indicherebbe il dimensione di un buco nero di simmetria
-spherico e statico. La superficie dilimitata da questo raggio è chiamata orizzonte di
-eventi del buco nero. In tale superficie la velocità di scarico necessaria per
-La velocità della luce è la velocità della luce.
-In una esplosione di supernova, la massa del nucleo di una stella supergigante
-è di 10 volte la massa solare ($M_\odot$). Questa esplosione si verifica perché il nucleo della
-La stella ha già esaurito tutto il suo carburante e non c'è nulla che possa fermare la stella
-collassare su se stessa. In questo processo, il nucleo della stella si contrae a causa della
-la pressione gravitazionale che si trasforma in un buco nero. Determina ragionevolmente:
+2.- Un buco nero è una regione dello spaziotempo in cui il campo gravitazionale è così intenso che nemmeno la luce è in grado di sfuggire. Per la sua formazione, un astro di massa $M$ si contrae fino a raggiungere una dimensione inferiore al raggio gravitazionale, detto anche raggio di Schwarzschild. Questo raggio ci indicherebbe le dimensioni di un buco nero sfericamente simmetrico e statico. La superficie delimitata da questo raggio è chiamata orizzonte degli eventi del buco nero. Su tale superficie, la velocità di fuga necessaria per allontanarsi da esso coincide con la velocità della luce. In un'esplosione di supernova, la massa del nucleo di una stella supergigante è pari a dieci volte la massa solare ($M_\odot$). Questa esplosione si verifica perché il nucleo della stella ha già esaurito tutto il suo combustibile e non c'è nulla che impedisca alla stella di collassare su se stessa. In questo processo, il nucleo della stella si contrae a causa della pressione gravitazionale e diventa un buco nero. Determini in modo motivato:
 
 a) Il raggio di Schwarzschild ($R_s$) e la densità media del buco nero.
 
-Se si dispone di un satellite artificiale di 1000 kg in orbita radiocircolare ($6R_s$) e si desidera
-portare alla posizione più vicina possibile all'orizzonte degli eventi ($R_s$), calcolare:
+Se si ha un satellite artificiale di 1000 kg in orbita circolare di raggio ($6R_s$) e si vuole portarlo nella posizione più vicina possibile all'orizzonte degli eventi ($R_s$), calcolare:
 
 - **B.** L'energia potenziale del satellite in entrambe le orbite.
-- **C.** Il lavoro svolto. Interpreta il risultato.
+- **C.** Il lavoro svolto. Interpreti il risultato.
 
-Dati: $G = 6{,}67\times10^{-11}\ \text{N}\cdot\text{m}^2/\text{kg}^2$, velocità della luce nel vuoto $c = 3{,}0\times10^8\ \text{m/s}$, massa del
-Il sole $M_\odot = 2{,}0\times10^{30}\ \text{kg}$. Considera le condizioni non relativistiche.
-Nome:
+Dati: $G = 6{,}67\times10^{-11}\ \text{N}\cdot\text{m}^2/\text{kg}^2$, velocità della luce nel vuoto $c = 3{,}0\times10^8\ \text{m/s}$, massa del Sole $M_\odot = 2{,}0\times10^{30}\ \text{kg}$. Si considerino condizioni non relativistiche. Cognomi: Nome:
 
-Domande:
+QUESTIONI:
 
-1.- Un corpo di massa $m$ scivola sotto l'azione della gravità $g$, per un piano inclinato
-che forma un angolo $\alpha$ con la orizzontale. Sapendo che il corpo parte all'istante
-a velocità $v_0$ in discesa da un'altezza $h$, determinare
-ragionevolmente il valore minimo che deve avere il coefficiente di rasatura con la
-la superficie del piano inclinato, in modo che il corpo non raggiunga la base del piano. Esprimi il
-risultato in base ai dati della frase ($m$, $g$, $\alpha$, $h$ e $v_0$).
+1.- Un corpo di massa $m$ scivola, sotto l'azione della gravità $g$, su un piano inclinato che forma un angolo $\alpha$ con l'orizzontale. Sapendo che il corpo parte nell'istante iniziale con una velocità $v_0$ in direzione discendente da un'altezza $h$, determini, motivando la risposta, il valore minimo che deve avere il coefficiente di attrito con la superficie del piano inclinato affinché il corpo non raggiunga la base di quest'ultimo. Esprima il risultato in funzione dei dati enunciati ($m$, $g$, $\alpha$, $h$ e $v_0$).
 
-2.- Ottenere l'espressione della potenza gravitazionale di una massa $m$ in funzione
-di altezza $h$ rispetto alla superficie di un pianeta di radio $R$ e massa $M$, prendendo
-come fonte di energia potenziale la superficie del pianeta. Esprimi il risultato in
-funzione dei dati della frase ($m$, $h$, $G$, $R$ e $M$), essendo $G$ la costante di gravità
-Universale.
-Nota: l'espressione finale dell'energia deve essere zero quando $h=0$.
+2.- Ottenga l'espressione dell'energia potenziale gravitazionale di una massa $m$ in funzione dell'altezza $h$ rispetto alla superficie di un pianeta di raggio $R$ e massa $M$, prendendo come origine dell'energia potenziale la superficie del pianeta. Esprima il risultato in funzione dei dati del enunciato ($m$, $h$, $G$, $R$ e $M$), essendo $G$ la costante di gravitazione universale. Osservazione: l'espressione finale dell'energia deve essere nulla quando $h=0$.
 
-Prova di: onde  sperimentazione scientifica
-Fase locale della XXXI Olimpiada spagnola di fisica
-Cordoba, 24 febbraio 2020
+Prova di: ONDAS – SPERIMENTAZIONE SCIENTIFICA Fase locale della XXXI Olimpiade spagnola di fisica Cordova, 24 febbraio 2020
 
-Movimento ondulativo
+MOTO ONDULATORIO
 
-PROBLEMA: L'equazione d'onda che si diffonde transversalmente attraverso una corda
-espressa in unità dell'SI es:
-$$y(x, t) = 0{,}06 \cos(2\pi(4t-2x))$$
+PROBLEMA: L'equazione d'onda che si propaga trasversalmente lungo una corda, espressa in unità del S.I., è: $$y(x, t) = 0{,}06 \cos(2\pi(4t-2x))$$
 - **A.** Determina il periodo e la lunghezza d'onda.
-- **B.** Calcola la differenza di fase tra gli stati di vibrazione di una particella
-Qualsiasi stringa in istanti $t = 0$ s, $t = 0{,}5$ s e $t = 0{,}625$ s.
-(c) Rappresenta in un unico grafico i movimenti vibratori corrispondenti
-ai tempi di cui al paragrafo (b) lungo l'asse X.
-d) Trova la differenza di fase tra gli stati di vibrazione in un istante
-cualquiera para las partículas situadas en las posiciones $x = 0$ m, $x = 1$ m y $x = 1{,}25$ m.
+- **B.** Calcoli la differenza di fase tra gli stati di vibrazione di una particella
+Qualsiasi punto della corda negli istanti $t = 0$ s, $t = 0{,}5$ s e $t = 0{,}625$ s.
+c) Rappresenti in un unico grafico i movimenti vibratori corrispondenti
+ai tempi della sezione b) lungo l'asse X.
+d) Calcolare la differenza di fase tra gli stati di vibrazione in un istante
+Qualsiasi cosa per le particelle situate nelle posizioni $x = 0$ m, $x = 1$ m e $x = 1{,}25$ m.
 
-Domanda:
-L'equazione d'onda su una corda viene data da
-$$y(x, t) = 0{,}4 \operatorname{sen}(12\pi x) \cos(40\pi t) \quad (\text{S. I.}).$$
-- **A.** Indicare le caratteristiche dell'onda e come si produrrebbe.
-- **B.** Determina la distanza tra due punti consecutivi di larghezza zero.
+QUESTIONE: L'equazione d'onda in una corda è data da $$y(x, t) = 0{,}4 \operatorname{sen}(12\pi x) \cos(40\pi t) \quad (\text{S. I.}).$$
+- **A.** Indica le caratteristiche dell'onda e come si produrrebbe.
+- **B.** Determina la distanza tra due punti consecutivi con ampiezza zero.
 
-L'esercizio di questo tipo di attività è stato
+Sperimentazione scientifica
 
-Per misurare l'accelerazione della gravità terrestre, si è utilizzato un sistema che può
-essere approssimativo a un semplice pendolo e per il quale la legge fisica è la seguente:
-$$T^2 = 4\pi^2 \frac{L}{g}$$
-dove T è il periodo di oscillazione, L è la lunghezza del pendolo e g la gravità. El
-Il metodo utilizzato consiste nel misurare il periodo di oscillazione per vari
-lunghezze del pendolo. I dati ottenuti sono raccolti nella tabella seguente.
+Per misurare l'accelerazione di gravità terrestre, si è utilizzato un sistema che può essere approssimato a un pendolo semplice e per il quale la legge fisica è la seguente: $$T^2 = 4\pi^2 \frac{L}{g}$$, dove T è il periodo di oscillazione, L è la lunghezza del pendolo e g è la gravità. La procedura impiegata consiste nel misurare il periodo di oscillazione per diverse lunghezze del pendolo. I dati ottenuti sono riportati nella seguente tabella.
 
 | $T$ (s) | $L$ (m) |
 |---------|---------|
@@ -277,58 +234,44 @@ lunghezze del pendolo. I dati ottenuti sono raccolti nella tabella seguente.
 | 2,39 | 1,46 |
 | 2,70 | 1,78 |
 
-a) Rendere adeguatamente presenti, su carta millimetrica, i dati di
-la tabella precedente, secondo la legge fisica dell'esperimento.
-Nome:
+a) Realizzi una rappresentazione adeguata, su carta millimetrata, dei dati di
+la tabella precedente, in accordo con la legge fisica dell'esperimento. Cognomi: Nome:
 
-- **B.** Tracciare in grafico una linea retta il più possibile ai dati sperimentali.
-- **C.** Scegli due punti nella retta per effettuare una stima della pendenza.
-- **D.** Calcola ragionevolmente il valore di gravità terrestre.
-- **E.** Valutate il valore dell'ordinata. Ha senso il valore ottenuto?
+- **B.** Traccia sul grafico una retta il più possibile aderente ai dati sperimentali.
+- **C.** Scelga due punti sulla retta per effettuare una stima della pendenza.
+- **D.** Calcola in modo ragionato il valore dell'accelerazione di gravità terrestre.
+- **E.** Stima il valore dell'ordinata. Il valore ottenuto ha senso?
 
-Prova di: elettromagnetismo
-Fase locale della XXXI Olimpiada spagnola di fisica
-Cordoba, 24 febbraio 2020
+Prova di: ELETTROMAGNETISMO Fase locale della XXXI Olimpiade spagnola di fisica Cordova, 24 febbraio 2020
 
-Il problema è:
+PROBLEMA:
 
-Tre carichi di valore $q_1 = 10\ \text{nC}$, $q_2 = -5\ \text{nC}$ e $q_3 = 20\ \text{nC}$ sono situati in
-un sistema di coordinate cartesiane nei punti (8,0) m, (2,0) m e (0,0) m),
-rispettivamente. Calcola:
+Tre cariche puntiformi di valore $q_1 = 10\ \text{nC}$, $q_2 = -5\ \text{nC}$ e $q_3 = 20\ \text{nC}$ sono collocate in un sistema di coordinate cartesiane nei punti (8,0)m, (2,0)m e (0,0)m, rispettivamente. Calcoli:
 
-a) Modulo, direzione e senso della forza che agisce su ogni carico puntuale.
-Disegna un diagramma di forze che mostri tutte le forze che si trovano
-sottoposto a ogni carico puntuale.
-- **B.** Il vettore del campo elettrico al punto B delle coordinate cartesiane (0,4) m.
-- **C.** Potenzial elettrico nei punti A (4,0) m, B (0,4) m e C (-4,0) m.
-- **D.** Se al punto A si colloca un protone e si muove in una traiettoria circolare
-fino al punto C, qual sarebbe il lavoro che si sarebbe fatto? E se il movimento continuato
-per la carica sarebbe stata una linea retta? Raziona la sua risposta.
-e) Se un protone viene posto a riposo al punto B e viene rilasciato, quale sarebbe il suo protone?
-velocità passando per il punto D di coordinate cartesiane (0,6) m? Descrive la
-Il protone ha percorso il suo percorso.
+a) Il modulo, la direzione e il verso della forza che agisce su ciascuna carica puntuale.
+Disegni un diagramma delle forze che mostri tutte le forze a cui è sottoposto ciascun carico puntuale.
+- **B.** Il vettore campo elettrico nel punto B di coordinate cartesiane (0,4) m.
+- **C.** Il potenziale elettrico nei punti A (4,0)m, B (0,4)m e C (-4,0)m.
+- **D.** Se nel punto A si colloca un protone e questo si sposta seguendo una traiettoria circolare
+Fino al punto C, quale sarebbe stato il lavoro compiuto? E se lo spostamento seguito dal carico fosse stato una linea retta? Motivi la sua risposta.
+e) Se si colloca un protone in quiete nel punto B e lo si lascia libero, quale sarebbe la sua
+Velocità nel passaggio per il punto D di coordinate cartesiane (0,6)m? Descrivi la traiettoria percorsa dal protone.
 
-Dati: $1\ \text{nC} = 10^{-9}\ \text{C}$; $K = 9\cdot10^9\ \text{N m}^2/\text{C}^2$; $m_p = 1{,}67\cdot10^{-27}\ \text{kg}$ (massa del protone);
-$q_p = 1{,}6\cdot10^{-19}\ \text{C}$ (carga del protone).
+Dati: $1\ \text{nC} = 10^{-9}\ \text{C}$; $K = 9\cdot10^9\ \text{N m}^2/\text{C}^2$; $m_p = 1{,}67\cdot10^{-27}\ \text{kg}$ (massa del protone); $q_p = 1{,}6\cdot10^{-19}\ \text{C}$ (carica del protone).
 
-Domande:
+QUESTIONI:
 
-1.- Una spira circolare è collegata a un galvanometro (strumento utilizzato per il controllo delle
-La misurazione del flusso elettrico (sottosservazione e misurazione del flusso elettrico) costituisce un circuito elettrico. In
-vicinanza del circuito si trova un magnete come mostrato nella figura.
+1.- Una bobina circolare è collegata a un galvanometro (strumento utilizzato per rilevare e misurare la corrente elettrica), formando un circuito elettrico. In prossimità del circuito è collocato un magnete, come mostrato nella figura.
 
-Spiega ragionevolmente cosa accadrà se:
-- **A.** alejamos el imán de la espira.
+Spieghi in modo motivato ciò che accadrà se:
+- **A.** Allontaniamo il magnete dalla spira.
 - **B.** avviciniamo il magnete alla spira.
-- **C.** muoviamo insieme il magnete e la spira.
-- **D.** aumentare la velocità di movimento del magnete nei primi due paragrafi.
+- **C.** Spostiamo insieme l'imane e la spira.
+- **D.** Abbiamo aumentato la velocità con cui si muove il magnete nei primi due paragrafi.
 
-2.- Un elettrone si muove in un'orbita circolare di 50 cm di raggio, sottoposto all'azione
-di un campo magnetico uniforme, perpendicolare al vettore di velocità e $10^{-3}\ \text{T}$ di
-intensità. Calcola il periodo di movimento.
+2.- Un elettrone si muove su un'orbita circolare di raggio 50 cm, sottoposto all'azione di un campo magnetico uniforme, perpendicolare al vettore velocità e di intensità $10^{-3}\ \text{T}$. Calcoli il periodo del suo moto.
 
-Data: $m_e = 9{,}1\cdot10^{-31}\ \text{kg}$ (massa dell'elettrone); $e = 1{,}6\cdot10^{-19}\ \text{C}$ (carga dell'elettrone).
-Nome:
+Dati: $m_e = 9{,}1\cdot10^{-31}\ \text{kg}$ (massa dell'elettrone); $e = 1{,}6\cdot10^{-19}\ \text{C}$ (carica dell'elettrone). Cognomi: Nome:
 
 **Topic:** [[Oscillations & Waves]], [[Electrostatics]], [[Gravitation]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Wave Equation (metodo)|Wave Equation]], [[Coulomb's Law (metodo)|Coulomb's Law]]
@@ -338,108 +281,102 @@ Nome:
 
 <div class="qlang-split" data-lang="en"></div>
 
-Test: DYNAMICS-GRAVITY
-Local Phase of the XXXI Spanish Physics Olympiad
-Córdoba, February 24, 2020
+Test on: Dynamics-Gravity, Local Phase of the XXXI Spanish Physics Olympiad, Córdoba, 24 February 2020
 
 PROBLEM:
 
-1. A support of mass 0.5 kg is placed on a massless spring such that, upon placement, the spring compresses by 2 mm. Subsequently, a mass of 1 kg is dropped from a height of 75 cm measured relative to the equilibrium position of the support, onto the spring. Assuming that after impact the mass and the support move as a single body, answer the following questions reasonably ($g = 9.8\ \text{m/s}^2$):
+1.- A support weighing 0.5 kg is placed on a spring of negligible mass in such a way that, when this is done, the spring is compressed by 2 mm. Next, from a height of 75 cm measured relative to the equilibrium position of the support, a mass of 1 kg is dropped onto the support. Assuming that, after the impact, the mass and the support move as a single body, answer the following questions with a reasoned explanation ($g = 9.8\ \text{m/s}^2$):
+a) Determine the frequency of the oscillations of the
+A set formed by the support and the mass?
+b) Determine the maximum compression of the spring
+Measurement relative to its initial length?
 
-a) Determine the frequency of oscillations of the system formed by the support and the mass.
-b) Determine the maximum compression of the spring measured relative to its initial length.
-
-2.- A black hole is a region of spacetime in which the gravitational field is so intense that even light cannot escape. For its formation, a celestial body of mass $M$ collapses to a size smaller than the gravitational radius, also known as the Schwarzschild radius. This radius would indicate the size of a static, spherically symmetric black hole. The surface defined by this radius is called the event horizon of the black hole. On this surface, the escape velocity required to move away from the black hole equals the speed of light.
-
-In a supernova explosion, the mass of the core of a supergiant star is ten times the solar mass ($M_\odot$). This explosion occurs because the core of the star has already exhausted all its fuel, and nothing remains to prevent the star from collapsing in on itself. In this process, the core of the star contracts under gravitational pressure and becomes a black hole. Reasonably determine:
+2.- A black hole is a region of spacetime in which the gravitational field is so intense that not even light can escape. For its formation, a celestial body with mass $M$ contracts to a size smaller than the gravitational radius, also called the Schwarzschild radius. This radius would indicate the size of a spherically symmetric and static black hole. The surface bounded by this radius is called the event horizon of the black hole. On this surface, the escape velocity required to move away from the black hole coincides with the speed of light. In a supernova explosion, the mass of the core of a supergiant star is ten times the solar mass ($M_\odot$). This explosion occurs because the star's core has already exhausted all its fuel and nothing prevents the star from collapsing in on itself. In this process, the star's core contracts due to gravitational pressure and becomes a black hole. Determine, with reasoning:
 
 a) The Schwarzschild radius ($R_s$) and the average density of the black hole.
 
-If a satellite of 1000 kg is in a circular orbit with radius ($6R_s$), and it is desired to move it as close as possible to the event horizon ($R_s$), calculate:
+If there is an artificial satellite weighing 1000 kg in a circular orbit of radius ($6R_s$), and it is desired to move it to the closest possible position to the event horizon ($R_s$), calculate:
 
-- **B.** The gravitational potential energy of the satellite in both orbits.
-- **C.** The work done. Interpret the result.
+- **B.** The potential energy of the satellite in both orbits.
+- **C.** The work performed. Interpret the result.
 
-Data: $G = 6{,}67\times10^{-11}\ \text{N}\cdot\text{m}^2/\text{kg}^2$, speed of light in vacuum $c = 3{,}0\times10^8\ \text{m/s}$, mass of the Sun $M_\odot = 2{,}0\times10^{30}\ \text{kg}$. Consider non-relativistic conditions.
-
-Last names: First name:
+Data: $G = 6{,}67\times10^{-11}\ \text{N}\cdot\text{m}^2/\text{kg}^2$, speed of light in a vacuum $c = 3{,}0\times10^8\ \text{m/s}$, mass of the Sun $M_\odot = 2{,}0\times10^{30}\ \text{kg}$. Consider non-relativistic conditions. Surnames: First name:
 
 QUESTIONS:
 
-1.- A body of mass $m$ slides under the action of gravity $g$ down an inclined plane that forms an angle $\alpha$ with the horizontal. Knowing that the body starts at the initial instant with a velocity $v_0$ in the downward direction from a height $h$, determine rationally the minimum value that the coefficient of friction with the surface of the inclined plane must have so that the body does not reach the base of the plane. Express the result in terms of the quantities given in the statement ($m$, $g$, $\alpha$, $h$ and $v_0$).
+1.- A body of mass $m$ slides under the action of gravity $g$ down an inclined plane that makes an angle $\alpha$ with the horizontal. Given that, at the initial instant, the body starts from a height $h$ with a velocity $v_0$ directed downwards, determine, with a reasoned argument, the minimum value that the coefficient of friction with the surface of the inclined plane must have so that the body does not reach the base of the plane. Express the result in terms of the data given in the statement ($m$, $g$, $\alpha$, $h$, and $v_0$).
 
-2.- Obtain the expression for the gravitational potential energy of a mass $m$ as a function of height $h$ above the surface of a planet of radius $R$ and mass $M$, taking the surface of the planet as the origin for potential energy. Express the result in terms of the quantities given in the statement ($m$, $h$, $G$, $R$ and $M$), where $G$ is the universal gravitational constant.
-Observation: The final expression for energy must be zero when $h=0$.
+2.- Obtain the expression for the gravitational potential energy of a mass $m$ as a function of the height $h$ above the surface of a planet with radius $R$ and mass $M$, taking the planet's surface as the zero of potential energy. Express the result in terms of the data given in the statement ($m$, $h$, $G$, $R$, and $M$), where $G$ is the universal gravitational constant. Note: the final expression for the energy must be zero when $h=0$.
 
-Test of: WAVES – SCIENTIFIC EXPERIMENTATION
-Local Phase of the XXXI Spanish Physics Olympiad
-Córdoba, February 24, 2020
+Test by: WAVES – SCIENTIFIC EXPERIMENTATION, Local Phase of the XXXI Spanish Physics Olympiad, Córdoba, 24 February 2020
 
-WAVE MOTION
+Oscillatory Motion
 
-PROBLEM: The transverse wave equation propagating along a string, expressed in SI units, is:
-$$y(x, t) = 0{,}06 \cos(2\pi(4t-2x))$$
-- **A.** Determine the period and wavelength.
-- **B.** Calculate the phase difference between the vibrational states of any particle on the string at times $t = 0$ s, $t = 0{,}5$ s, and $t = 0{,}625$ s.
-c) Represent on the same graph the vibratory motions corresponding to the times in part b) along the X-axis.
-d) Find the phase difference between vibrational states at any given instant for particles located at positions $x = 0$ m, $x = 1$ m, and $x = 1{,}25$ m.
+PROBLEM: The wave equation describing a wave propagating transversely along a string, expressed in SI units, is: $$y(x, t) = 0{,}06 \cos(2\pi(4t-2x))$$
+- **A.** Determine the period and the wavelength.
+- **B.** Calculate the phase difference between the vibration states of a particle
+Any point of the string at the instants $t = 0$ s, $t = 0{,}5$ s, and $t = 0{,}625$ s.
+c) Represent the corresponding vibratory motions on a single graph.
+to the times in subsection b) along the X-axis.
+d) Find the phase difference between the vibration states at a given instant.
+Any one for the particles located at positions $x = 0$ m, $x = 1$ m, and $x = 1{,}25$ m.
 
-QUESTION:
-The wave equation on a string is given by
-$$y(x, t) = 0{,}4 \operatorname{sen}(12\pi x) \cos(40\pi t) \quad (\text{S. I.}).$$
-- **A.** Indicate the characteristics of the wave and how it would be generated.
+QUESTION: The wave equation for a string is given by $$y(x, t) = 0{,}4 \operatorname{sen}(12\pi x) \cos(40\pi t) \quad (\text{S. I.}).$$
+- **A.** Indicate the characteristics of the wave and how it would be produced.
 - **B.** Determine the distance between two consecutive points with zero amplitude.
 
 SCIENTIFIC EXPERIMENTATION
 
-To measure Earth's gravitational acceleration, a system approximated as a simple pendulum was used, for which the physical law is:
-$$T^2 = 4\pi^2 \frac{L}{g}$$ where T is the oscillation period, L is the pendulum length, and g is gravity. The procedure involved measuring the oscillation period for several pendulum lengths. The obtained data are recorded in the following table.
+To measure the acceleration due to Earth's gravity, a system that can be approximated as a simple pendulum has been used, and for this system the physical law is as follows: $$T^2 = 4\pi^2 \frac{L}{g}$$, where T is the oscillation period, L is the length of the pendulum, and g is the gravitational acceleration. The procedure employed consists of measuring the oscillation period for several pendulum lengths. The data obtained are presented in the following table.
 
 | $T$ (s) | $L$ (m) |
 |---------|---------|
-| 1.88 | 0.85 |
-| 2.14 | 1.20 |
-| 2.39 | 1.46 |
-| 2.70 | 1.78 |
+| 1,88 | 0,85 |
+| 2,14 | 1,20 |
+| 2,39 | 1,46 |
+| 2,70 | 1,78 |
 
-a) Make an appropriate representation on millimeter paper of the data from the previous table, according to the physical law underlying the experiment.
-Last names: Name:
+a) Produce an appropriate representation, on graph paper, of the data of
+the previous table, in accordance with the physical law of the experiment. Surnames: First name:
 
-- **B.** Draw on the graph a straight line as closely fitted as possible to the experimental data.
-- **C.** Select two points on the line to estimate its slope.
-- **D.** Reasonably calculate the value of gravitational acceleration.
-- **E.** Estimate the value of the y-intercept. Does the obtained value make sense?
+- **B.** On the graph, draw a straight line that fits the experimental data as closely as possible.
+- **C.** Choose two points on the line to estimate the slope.
+- **D.** Calculate the value of Earth's gravity in a reasoned manner.
+- **E.** Estimate the value of the ordinate. Does the value obtained make sense?
 
-Test: ELECTROMAGNETISM
-Local Phase of the XXXI Spanish Physics Olympiad
-Córdoba, February 24, 2020
+Test in: ELECTROMAGNETISM, Local Phase of the XXXI Spanish Physics Olympiad, Córdoba, 24 February 2020
 
 PROBLEM:
 
-Three point charges of values $q_1 = 10\ \text{nC}$, $q_2 = -5\ \text{nC}$, and $q_3 = 20\ \text{nC}$ are located in a Cartesian coordinate system at the points (8,0) m, (2,0) m, and (0,0) m, respectively. Calculate:
+Three point charges of values $q_1 = 10\ \text{nC}$, $q_2 = -5\ \text{nC}$, and $q_3 = 20\ \text{nC}$ are located in a Cartesian coordinate system at the points (8,0)m, (2,0)m, and (0,0)m, respectively. Calculate:
 
 a) The magnitude, direction, and sense of the force acting on each point charge.
-Draw a free-body diagram showing all forces acting on each point charge.
-
+Draw a force diagram showing all the forces acting on each point load.
 - **B.** The electric field vector at point B with Cartesian coordinates (0,4) m.
-- **C.** The electric potential at points A (4,0) m, B (0,4) m, and C (-4,0) m.
-- **D.** If a proton is placed at point A and moves along a circular path to point C, what would be the work done? And if the charge had moved along a straight line instead? Justify your answer.
-e) If a proton is placed at rest at point B and released, what would be its speed when passing through point D with Cartesian coordinates (0,6) m? Describe the trajectory followed by the proton.
+- **C.** The electric potential at points A (4.0) m, B (0.4) m, and C (-4.0) m.
+- **D.** If a proton is placed at point A and moves along a circular path
+Up to point C, what would the work done be? And if the displacement followed by the load had been a straight line? Reason your answer.
+e) If a proton is placed at rest at point B and released, what would its
+Speed when passing through point D with Cartesian coordinates (0,6) m? Describe the path taken by the proton.
 
-Data: $1\ \text{nC} = 10^{-9}\ \text{C}$; $K = 9\cdot10^9\ \text{N m}^2/\text{C}^2$; $m_p = 1{,}67\cdot10^{-27}\ \text{kg}$ (proton mass);
-$q_p = 1{,}6\cdot10^{-19}\ \text{C}$ (proton charge).
+Data: $1\ \text{nC} = 10^{-9}\ \text{C}$; $K = 9\cdot10^9\ \text{N m}^2/\text{C}^2$; $m_p = 1{,}67\cdot10^{-27}\ \text{kg}$ (proton mass); $q_p = 1{,}6\cdot10^{-19}\ \text{C}$ (proton charge).
 
 QUESTIONS:
 
-1.- A circular loop is connected to a galvanometer (an instrument used to detect and measure electric current), forming an electrical circuit. A magnet is placed near the circuit as shown in the figure.
+1.- A single circular loop is connected to a galvanometer (an instrument used to detect and measure electric current), forming an electrical circuit. A magnet is placed near the circuit, as shown in the figure.
 
-Explain, with reasoning, what will happen if:
+Reasonably explain what will happen if:
 - **A.** We move the magnet away from the loop.
-- **B.** We bring the magnet closer to the loop.
-- **C.** We move both the magnet and the loop together.
-- **D.** We increase the speed at which the magnet moves in parts A and B.
+- **B.** We bring the magnet closer to the coil.
+- **C.** We move the magnet and the loop together.
+- **D.** In the first two sections, we increased the speed at which the magnet moves.
 
-2.- An electron moves in a circular orbit of 50 cm radius, subject to the action of a uniform magnetic field perpendicular to the velocity vector and with magnitude $10^{-3}\ \text{T}$. Calculate the period of its motion.
+2.- An electron moves in a circular orbit with a radius of 50 cm, subject to a uniform magnetic field perpendicular to the velocity vector and having a magnitude of $10^{-3}\ \text{T}$. Calculate the period of its motion.
 
-Data: $m_e = 9{,}1\cdot10^{-31}\ \text{kg}$ (electron mass); $e = 1{,}6\cdot10^{-19}\ \text{C}$ (electron charge).
-Last names: First name:
+Data: $m_e = 9{,}1\cdot10^{-31}\ \text{kg}$ (electron mass); $e = 1{,}6\cdot10^{-19}\ \text{C}$ (electron charge). Surnames: First name:
+
+**Topic:** [[Oscillations & Waves]], [[Electrostatics]], [[Gravitation]]
+**Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Wave Equation (metodo)|Wave Equation]], [[Coulomb's Law (metodo)|Coulomb's Law]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Graph Linearization (competenza)|Graph Linearization]]
+**Objects:** [[Spring (object)|Spring]], [[Black Hole (object)|Black Hole]], [[Satellite (object)|Satellite]], [[Point Charge (object)|Point Charge]], [[Pendulum (object)|Pendulum]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/18CAteawlNyFow_KNaY5-bb8K3gHj6xZw/view)

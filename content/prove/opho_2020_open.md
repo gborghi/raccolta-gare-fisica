@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OPhO 2020 — Open — Quesito 1" data-tags="kg/prova,paese/International,comp/OPhO,topic/newtonian-mechanics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/block,object/spring,object/inclined-plane"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OPhO 2020 — Open — Quesito 1" data-tags="kg/prova,paese/International,comp/OPhO,topic/newtonian-mechanics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/block,object/spring,object/inclined-plane,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -48,7 +48,7 @@ Un studente di fisica in quarantena decide di eseguire un esperimento per atterr
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OPhO 2020 — Open — Quesito 2" data-tags="kg/prova,paese/International,comp/OPhO,topic/rotational-dynamics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/wheel,object/inclined-plane"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OPhO 2020 — Open — Quesito 2" data-tags="kg/prova,paese/International,comp/OPhO,topic/rotational-dynamics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/wheel,object/inclined-plane,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -112,7 +112,7 @@ Non farmi arrivare al mio punto di arrivo. Questa domanda è stata rimossa dall'
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OPhO 2020 — Open — Quesito 4" data-tags="kg/prova,paese/International,comp/OPhO,topic/conservation-of-momentum,argomento/meccanica,difficolta/4,multidisciplina/mono,object/wheel"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OPhO 2020 — Open — Quesito 4" data-tags="kg/prova,paese/International,comp/OPhO,topic/conservation-of-momentum,argomento/meccanica,difficolta/4,multidisciplina/mono,object/wheel,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -129,7 +129,7 @@ Non farmi arrivare al mio punto di arrivo. Questa domanda è stata rimossa dall'
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Distrito 12.** In una vecchia fabbrica di carbone, una cintura trasportatrice si muove a una velocità costante di $20.3\text{ m/s}$ e può fornire una potenza massima di $15\text{ MW}$. Ogni ruota della cintura trasportatrice ha un diametro di $2\text{ m}$. Tuttavia, una domanda in evoluzione ha spinto la fabbrica di carbone a riempire le loro caselle di carbone con un materiale diverso con una certa densità specifica costante. Questi "carbone" sono stati modificati per fornire una costante $18\text{ m}^3\,\text{s}^{-1}$ del nuovo materiale alla cintura trasportatrice. Supponiamo che l'attrito cinetica e statica siano le stesse e che non ci sia alcuna scivolatura. Qual è la densità massima del materiale?
+**Distrito 12.** In una vecchia fabbrica di carbone, una cintura trasportatrice si muove a una velocità costante di $20.3\text{ m/s}$ e può fornire una potenza massima di $15\text{ MW}$. Ogni ruota della cintura trasportatrice ha un diametro di $2\text{ m}$. Tuttavia, una domanda in evoluzione ha spinto la fabbrica di carbone a riempire le loro caselle di carbone con un materiale diverso con una certa densità specifica costante. Questi "carbone" sono stati modificati per fornire una costante $18\text{ m}^3\,\text{s}^{-1}$ del nuovo materiale alla cintura trasportatrice. Supponiamo che la frizione cinetica e statica siano le stesse e che non ci sia alcuna scivolatura. Qual è la densità massima del materiale?
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1bYwKB6VBMz6bBc1vojJYQs_Z7ZweG2Rh/view)
 **Topic:** [[Conservation of Momentum]], [[Newtonian Mechanics]]
@@ -139,7 +139,7 @@ Non farmi arrivare al mio punto di arrivo. Questa domanda è stata rimossa dall'
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OPhO 2020 — Open — Quesito 5" data-tags="kg/prova,paese/International,comp/OPhO,topic/order-of-magnitude-estimation,argomento/metodi-trasversali,difficolta/4,multidisciplina/multi,object/sphere"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OPhO 2020 — Open — Quesito 5" data-tags="kg/prova,paese/International,comp/OPhO,topic/order-of-magnitude-estimation,argomento/metodi-trasversali,difficolta/4,multidisciplina/multi,object/sphere,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -164,6 +164,7 @@ Le neutrini sono particelle estremamente leggere e raramente interagiscono con l
 Nel film *2012*, i neutrini sono mutati e ora sono completamente assorbiti dal nucleo interno della Terra, riscaldandolo. Modellare il nucleo interno come una sfera di raggio $1200\text{ km}$, densità $12.8\text{ g/cm}^3$ e calore specifico $0.400\text{ J/g}\cdot\text{K}$. La scala di tempo, in secondi, che occorre per riscaldare il nucleo interno di $1\,^\circ\text{C}$ è $t = 1 \times 10^N$ dove $N$ è un numero intero. Qual è il valore di $N$?
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1bYwKB6VBMz6bBc1vojJYQs_Z7ZweG2Rh/view)
+**Risposta:** **N = 11 (t ≈ 1.0·10¹¹ s)** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale; la chiave ufficiale OPhO stampa 1×10¹⁴ s (N = 14) con la stessa formula: refuso*
 **Topic:** [[Order-of-Magnitude Estimation]], [[Thermodynamics]]
 **Metodi:** [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]], [[Physical Modeling (metodo)|Physical Modeling]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Unit Conversion (competenza)|Unit Conversion]]
@@ -180,28 +181,7 @@ Nel film *2012*, i neutrini sono mutati e ora sono completamente assorbiti dal n
 **Quarantine Secrets.** A ball is situated at the midpoint of the bottom of a rectangular ditch with width $1\text{ m}$. It is shot at a velocity $v = 5\text{ m/s}$ at an angle of $30^\circ$ relative to the horizontal. How many times does the ball collide with the walls of the ditch until it hits the bottom of the ditch again? Assume all collisions to be elastic and that the ball never flies out of the ditch.
 
 <!--fig:start-->
-
-
-<figure class="tikz-fig">
-<!-- This file was generated by dvisvgm 3.2.2 -->
-<svg version='1.1' xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='86.035305pt' height='86.039218pt' viewBox='-68.013765 -68.01764 86.035305 86.039218'>
-<defs>
-<path id='g0-118' d='M4.662516-3.706102C4.662516-4.244085 4.403487-4.403487 4.224159-4.403487C3.975093-4.403487 3.73599-4.144458 3.73599-3.92528C3.73599-3.795766 3.785803-3.73599 3.895392-3.626401C4.104608-3.427148 4.234122-3.16812 4.234122-2.809465C4.234122-2.391034 3.626401-.109589 2.460772-.109589C1.952677-.109589 1.723537-.458281 1.723537-.976339C1.723537-1.534247 1.992528-2.261519 2.30137-3.088418C2.371108-3.257783 2.420922-3.39726 2.420922-3.58655C2.420922-4.034869 2.102117-4.403487 1.603985-4.403487C.667497-4.403487 .288917-2.958904 .288917-2.86924C.288917-2.769614 .388543-2.769614 .408468-2.769614C.508095-2.769614 .518057-2.789539 .56787-2.948941C.856787-3.955168 1.285181-4.184309 1.574097-4.184309C1.653798-4.184309 1.823163-4.184309 1.823163-3.865504C1.823163-3.616438 1.723537-3.347447 1.653798-3.16812C1.215442-2.012453 1.085928-1.554172 1.085928-1.125778C1.085928-.049813 1.96264 .109589 2.420922 .109589C4.094645 .109589 4.662516-3.188045 4.662516-3.706102Z'/>
-</defs>
-<g id='page1'>
-<path d='M-67.515625-67.5195V17.523438H17.5234V-67.5195' stroke='#000' fill='none' stroke-width='.99628'/>
-<path d='M-20.7461 9.01953C-20.7461 4.3203-24.5508 .5156-29.25 .5156C-33.9453 .5156-37.7539 4.3203-37.7539 9.01953C-37.7539 13.71484-33.9453 17.523438-29.25 17.523438C-24.5508 17.523438-20.7461 13.71484-20.7461 9.01953Z'/>
-<path d='M-22.1602 3.3477L-5.832-12.9805' stroke='#000' fill='none' stroke-width='.99628' stroke-miterlimit='10'/>
-<path d='M-2.355468-16.45706C-2.886718-16.136749-5.371089-14.863308-7.199219-14.347683L-4.464843-11.613306C-3.949217-13.441436-2.67578-15.925812-2.355468-16.45706Z'/>
-<path d='M-2.355468-16.45706C-2.886718-16.136749-5.371089-14.863308-7.199219-14.347683L-4.464843-11.613306C-3.949217-13.441436-2.67578-15.925812-2.355468-16.45706Z' stroke='#000' fill='none' stroke-width='.99627' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 58.35214 -34.7015)'>
-<use x='-67.516816' y='17.522517' xlink:href='#g0-118'/>
-</g>
-</g>
-</svg>
-</figure>
-
-
+![[OPhO_2020_Open_p5_f6.png]]
 *A ball at the midpoint of the bottom of a width-$1\text{ m}$ ditch, launched at $v = 5\text{ m/s}$ and $30^\circ$ above the horizontal.*
 <!--fig:end-->
 
@@ -217,28 +197,7 @@ Nel film *2012*, i neutrini sono mutati e ora sono completamente assorbiti dal n
 **Secrets of Quarantine.** Una palla è situata al centro della parte inferiore di un fossato rettangolare di larghezza $1\text{ m}$. Il filmato è eseguito a velocità $v = 5\text{ m/s}$ ad un angolo di $30^\circ$ rispetto all'orizzontale. Quante volte la palla colpisce le pareti della zanzara finché non colpisce di nuovo il fondo della zanzara? Supponiamo che tutte le collisioni siano elastiche e che la palla non salga mai fuori dalla zanzara.
 
 <!--fig:start-->
-
-
-<figure class="tikz-fig">
-<!-- This file was generated by dvisvgm 3.2.2 -->
-<svg version='1.1' xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='86.035305pt' height='86.039218pt' viewBox='-68.013765 -68.01764 86.035305 86.039218'>
-<defs>
-<path id='g0-118' d='M4.662516-3.706102C4.662516-4.244085 4.403487-4.403487 4.224159-4.403487C3.975093-4.403487 3.73599-4.144458 3.73599-3.92528C3.73599-3.795766 3.785803-3.73599 3.895392-3.626401C4.104608-3.427148 4.234122-3.16812 4.234122-2.809465C4.234122-2.391034 3.626401-.109589 2.460772-.109589C1.952677-.109589 1.723537-.458281 1.723537-.976339C1.723537-1.534247 1.992528-2.261519 2.30137-3.088418C2.371108-3.257783 2.420922-3.39726 2.420922-3.58655C2.420922-4.034869 2.102117-4.403487 1.603985-4.403487C.667497-4.403487 .288917-2.958904 .288917-2.86924C.288917-2.769614 .388543-2.769614 .408468-2.769614C.508095-2.769614 .518057-2.789539 .56787-2.948941C.856787-3.955168 1.285181-4.184309 1.574097-4.184309C1.653798-4.184309 1.823163-4.184309 1.823163-3.865504C1.823163-3.616438 1.723537-3.347447 1.653798-3.16812C1.215442-2.012453 1.085928-1.554172 1.085928-1.125778C1.085928-.049813 1.96264 .109589 2.420922 .109589C4.094645 .109589 4.662516-3.188045 4.662516-3.706102Z'/>
-</defs>
-<g id='page1'>
-<path d='M-67.515625-67.5195V17.523438H17.5234V-67.5195' stroke='#000' fill='none' stroke-width='.99628'/>
-<path d='M-20.7461 9.01953C-20.7461 4.3203-24.5508 .5156-29.25 .5156C-33.9453 .5156-37.7539 4.3203-37.7539 9.01953C-37.7539 13.71484-33.9453 17.523438-29.25 17.523438C-24.5508 17.523438-20.7461 13.71484-20.7461 9.01953Z'/>
-<path d='M-22.1602 3.3477L-5.832-12.9805' stroke='#000' fill='none' stroke-width='.99628' stroke-miterlimit='10'/>
-<path d='M-2.355468-16.45706C-2.886718-16.136749-5.371089-14.863308-7.199219-14.347683L-4.464843-11.613306C-3.949217-13.441436-2.67578-15.925812-2.355468-16.45706Z'/>
-<path d='M-2.355468-16.45706C-2.886718-16.136749-5.371089-14.863308-7.199219-14.347683L-4.464843-11.613306C-3.949217-13.441436-2.67578-15.925812-2.355468-16.45706Z' stroke='#000' fill='none' stroke-width='.99627' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 58.35214 -34.7015)'>
-<use x='-67.516816' y='17.522517' xlink:href='#g0-118'/>
-</g>
-</g>
-</svg>
-</figure>
-
-
+![[OPhO_2020_Open_p5_f6.png]]
 *Una palla al centro della parte inferiore di un fossato di larghezza $1\text{ m}$, lanciata a $v = 5\text{ m/s}$ e $30^\circ$ sopra l'orizzontale.*
 <!--fig:end-->
 
@@ -250,7 +209,7 @@ Nel film *2012*, i neutrini sono mutati e ora sono completamente assorbiti dal n
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="OPhO 2020 — Open — Quesito 7" data-tags="kg/prova,paese/International,comp/OPhO,topic/magnetism,argomento/elettromagnetismo,difficolta/4,multidisciplina/mono,object/point-charge,object/planet"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="OPhO 2020 — Open — Quesito 7" data-tags="kg/prova,paese/International,comp/OPhO,topic/magnetism,argomento/elettromagnetismo,difficolta/4,multidisciplina/mono,object/point-charge,object/planet,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -287,7 +246,7 @@ Il professor Proton ha scoperto un nuovo pianeta in una delle sue spedizioni pla
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="OPhO 2020 — Open — Quesito 8" data-tags="kg/prova,paese/International,comp/OPhO,topic/conservation-of-momentum,argomento/meccanica,difficolta/4,multidisciplina/mono,object/ball"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="OPhO 2020 — Open — Quesito 8" data-tags="kg/prova,paese/International,comp/OPhO,topic/conservation-of-momentum,argomento/meccanica,difficolta/4,multidisciplina/mono,object/ball,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -332,7 +291,7 @@ Ora consideriamo un altro scenario. Supponiamo che le palle possano collidere pe
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="OPhO 2020 — Open — Quesito 9" data-tags="kg/prova,paese/International,comp/OPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/4,multidisciplina/multi,object/rope-string"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="OPhO 2020 — Open — Quesito 9" data-tags="kg/prova,paese/International,comp/OPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/4,multidisciplina/multi,object/rope-string,topic/oscillations-e-waves,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -346,14 +305,20 @@ Note: The ultimate tensile strength is maximum amount of stress an object can en
 **Topic:** [[Oscillations & Waves]], [[Elasticity & Materials]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Stress-Strain Analysis (metodo)|Stress-Strain Analysis]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Wannabe Twoset.** Eddie sta sperimentando con il violino di sua sorella. Si consideri che la corda "A" del violino di sua sorella abbia una resistenza ultima a trazione $\sigma_1$. Egli regola la corda fino alla sua frequenza massima possibile $f_1$ prima che si spezzi. Successivamente costruisce una copia esatta del violino, in cui tutte le lunghezze sono aumentate di un fattore $\sqrt{2}$, e regola nuovamente la stessa corda fino alla sua frequenza massima possibile $f_2$. Qual è il valore di $f_2/f_1$? La densità della corda non cambia.
+**Wannabe Twoset.** Eddie sta sperimentando con il violino di sua sorella. Si faccia in modo che la corda "A" del violino di sua sorella abbia una resistenza ultima a trazione pari a $\sigma_1$. Accorda una corda fino alla sua frequenza massima possibile, $f_1$, prima che si rompa. Poi costruisce una copia esatta del violino, in cui tutte le lunghezze sono state aumentate di un fattore $\sqrt{2}$, e accorda di nuovo la stessa corda alla sua frequenza massima possibile, $f_2$. Quanto vale $f_2/f_1$? La densità della corda non cambia.
 
-Nota: la resistenza ultima a trazione è il massimo valore di tensione che un oggetto può sopportare senza rompersi. La tensione è definita come $\frac{F}{A}$, ovvero forza per unità di area.
+La resistenza ultima a trazione è la quantità massima di sforzo che un oggetto può sopportare senza rompersi. Lo sforzo è definito come $\frac{F}{A}$, ovvero forza per unità di area.
+
+**Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1bYwKB6VBMz6bBc1vojJYQs_Z7ZweG2Rh/view)
+**Topic:** [[Oscillations & Waves]], [[Elasticity & Materials]]
+**Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Stress-Strain Analysis (metodo)|Stress-Strain Analysis]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 
 
 
@@ -462,7 +427,7 @@ Nota: la tensione di taglio è regolata dall'equazione $\tau = \eta \times \text
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="OPhO 2020 — Open — Quesito 13" data-tags="kg/prova,paese/International,comp/OPhO,topic/magnetism,argomento/elettromagnetismo,difficolta/4,multidisciplina/mono,object/point-charge"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="OPhO 2020 — Open — Quesito 13" data-tags="kg/prova,paese/International,comp/OPhO,topic/magnetism,argomento/elettromagnetismo,difficolta/4,multidisciplina/mono,object/point-charge,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -501,7 +466,7 @@ In questa isola, il campo magnetico varia in funzione di $x$ e $y$: $B(x, y) = k
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="OPhO 2020 — Open — Quesito 14" data-tags="kg/prova,paese/International,comp/OPhO,topic/magnetism,argomento/elettromagnetismo,difficolta/4,multidisciplina/multi,object/point-charge"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="OPhO 2020 — Open — Quesito 14" data-tags="kg/prova,paese/International,comp/OPhO,topic/magnetism,argomento/elettromagnetismo,difficolta/4,multidisciplina/multi,object/point-charge,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -528,7 +493,7 @@ In questa isola, il campo magnetico varia in funzione di $x$ e $y$: $B(x, y) = k
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="OPhO 2020 — Open — Quesito 15" data-tags="kg/prova,paese/International,comp/OPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/4,multidisciplina/multi,object/tuning-fork"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="OPhO 2020 — Open — Quesito 15" data-tags="kg/prova,paese/International,comp/OPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/4,multidisciplina/multi,object/tuning-fork,topic/oscillations-e-waves,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -586,7 +551,7 @@ Nota: il coefficiente termico lineare di espansione dell'acciaio è $\alpha = 1.
 
 
 
-<span class="atom-split" id="q17" data-atom="q17" data-title="OPhO 2020 — Open — Quesito 17" data-tags="kg/prova,paese/International,comp/OPhO,topic/electrostatics,argomento/elettromagnetismo,difficolta/4,multidisciplina/multi,object/point-charge"></span>
+<span class="atom-split" id="q17" data-atom="q17" data-title="OPhO 2020 — Open — Quesito 17" data-tags="kg/prova,paese/International,comp/OPhO,topic/electrostatics,argomento/elettromagnetismo,difficolta/4,multidisciplina/multi,object/point-charge,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -613,7 +578,7 @@ Nota: il coefficiente termico lineare di espansione dell'acciaio è $\alpha = 1.
 
 
 
-<span class="atom-split" id="q18" data-atom="q18" data-title="OPhO 2020 — Open — Quesito 18" data-tags="kg/prova,paese/International,comp/OPhO,topic/geometric-optics,argomento/ottica,difficolta/4,multidisciplina/multi,object/mirror"></span>
+<span class="atom-split" id="q18" data-atom="q18" data-title="OPhO 2020 — Open — Quesito 18" data-tags="kg/prova,paese/International,comp/OPhO,topic/geometric-optics,argomento/ottica,difficolta/4,multidisciplina/multi,object/mirror,topic/mathematics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -644,7 +609,7 @@ Il punto di illuminazione si riferisce a qualsiasi punto della stanza illuminato
 
 
 
-<span class="atom-split" id="q19" data-atom="q19" data-title="OPhO 2020 — Open — Quesito 19" data-tags="kg/prova,paese/International,comp/OPhO,topic/geometric-optics,argomento/ottica,difficolta/4,multidisciplina/multi,object/mirror"></span>
+<span class="atom-split" id="q19" data-atom="q19" data-title="OPhO 2020 — Open — Quesito 19" data-tags="kg/prova,paese/International,comp/OPhO,topic/geometric-optics,argomento/ottica,difficolta/4,multidisciplina/multi,object/mirror,topic/mathematics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -702,7 +667,7 @@ Nota: Questo diagramma non è scalabile.
 
 
 
-<span class="atom-split" id="q21" data-atom="q21" data-title="OPhO 2020 — Open — Quesito 21" data-tags="kg/prova,paese/International,comp/OPhO,topic/geometric-optics,argomento/ottica,difficolta/4,multidisciplina/multi,object/mirror"></span>
+<span class="atom-split" id="q21" data-atom="q21" data-title="OPhO 2020 — Open — Quesito 21" data-tags="kg/prova,paese/International,comp/OPhO,topic/geometric-optics,argomento/ottica,difficolta/4,multidisciplina/multi,object/mirror,topic/mathematics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -733,7 +698,7 @@ Concentrati su questo, non su questo! 1. Quale percento di una grande stanza cir
 
 
 
-<span class="atom-split" id="q22" data-atom="q22" data-title="OPhO 2020 — Open — Quesito 22" data-tags="kg/prova,paese/International,comp/OPhO,topic/geometric-optics,argomento/ottica,difficolta/4,multidisciplina/multi"></span>
+<span class="atom-split" id="q22" data-atom="q22" data-title="OPhO 2020 — Open — Quesito 22" data-tags="kg/prova,paese/International,comp/OPhO,topic/geometric-optics,argomento/ottica,difficolta/4,multidisciplina/multi,topic/mathematics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -760,7 +725,7 @@ Concentrati su questo, non su questo! 2. Kushal si trova in un foco di una stanz
 
 
 
-<span class="atom-split" id="q23" data-atom="q23" data-title="OPhO 2020 — Open — Quesito 23" data-tags="kg/prova,paese/International,comp/OPhO,topic/geometric-optics,argomento/ottica,difficolta/4,multidisciplina/multi"></span>
+<span class="atom-split" id="q23" data-atom="q23" data-title="OPhO 2020 — Open — Quesito 23" data-tags="kg/prova,paese/International,comp/OPhO,topic/geometric-optics,argomento/ottica,difficolta/4,multidisciplina/multi,topic/mathematics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -787,7 +752,7 @@ Concentrati su questo, non su questo! Ora Kushal si trova in un foco della stess
 
 
 
-<span class="atom-split" id="q24" data-atom="q24" data-title="OPhO 2020 — Open — Quesito 24" data-tags="kg/prova,paese/International,comp/OPhO,topic/gravitation,argomento/gravitazione-e-astrofisica,difficolta/4,multidisciplina/multi,object/star"></span>
+<span class="atom-split" id="q24" data-atom="q24" data-title="OPhO 2020 — Open — Quesito 24" data-tags="kg/prova,paese/International,comp/OPhO,topic/gravitation,argomento/gravitazione-e-astrofisica,difficolta/4,multidisciplina/multi,object/star,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -863,7 +828,7 @@ Alcuni studenti hanno fatto una osservazione che in un certo momento, l'accelera
 
 
 
-<span class="atom-split" id="q26" data-atom="q26" data-title="OPhO 2020 — Open — Quesito 26" data-tags="kg/prova,paese/International,comp/OPhO,topic/nuclear-and-particle-physics,argomento/fisica-moderna,difficolta/4,multidisciplina/mono,object/nucleus"></span>
+<span class="atom-split" id="q26" data-atom="q26" data-title="OPhO 2020 — Open — Quesito 26" data-tags="kg/prova,paese/International,comp/OPhO,topic/nuclear-and-particle-physics,argomento/fisica-moderna,difficolta/4,multidisciplina/mono,object/nucleus,topic/nuclear-e-particle-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -920,6 +885,7 @@ $$^{235}\text{U} + n + (\text{Initial Energy}) \rightarrow {}^{144}\text{Ba} + {
 **Tu sei il mio sole 1.** Calcola l'energia cinetica (in MeV) rilasciata dai prodotti in una reazione di fusione.
 
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1bYwKB6VBMz6bBc1vojJYQs_Z7ZweG2Rh/view)
+**Risposta:** **17.5 MeV** · *risposta dedotta, non ufficiale*
 **Topic:** [[Nuclear & Particle Physics]]
 **Metodi:** [[Mass-Energy Equivalence (metodo)|Mass-Energy Equivalence]], [[Conservation Laws (metodo)|Conservation Laws]],
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -927,7 +893,7 @@ $$^{235}\text{U} + n + (\text{Initial Energy}) \rightarrow {}^{144}\text{Ba} + {
 
 
 
-<span class="atom-split" id="q27" data-atom="q27" data-title="OPhO 2020 — Open — Quesito 27" data-tags="kg/prova,paese/International,comp/OPhO,topic/nuclear-and-particle-physics,argomento/fisica-moderna,difficolta/4,multidisciplina/multi,object/star,object/nucleus"></span>
+<span class="atom-split" id="q27" data-atom="q27" data-title="OPhO 2020 — Open — Quesito 27" data-tags="kg/prova,paese/International,comp/OPhO,topic/nuclear-and-particle-physics,argomento/fisica-moderna,difficolta/4,multidisciplina/multi,object/star,object/nucleus,topic/nuclear-e-particle-physics,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -948,6 +914,7 @@ $$^{235}\text{U} + n + (\text{Initial Energy}) \rightarrow {}^{144}\text{Ba} + {
 Calcola l'energia prodotta nel nucleo del Sole al secondo dalla fusione di elio. Rispondi in Joules.
 
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1bYwKB6VBMz6bBc1vojJYQs_Z7ZweG2Rh/view)
+**Risposta:** **2.53·10²⁶ J** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 **Topic:** [[Nuclear & Particle Physics]], [[Astrophysics]]
 **Metodi:** [[Mass-Energy Equivalence (metodo)|Mass-Energy Equivalence]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]],
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
@@ -955,7 +922,7 @@ Calcola l'energia prodotta nel nucleo del Sole al secondo dalla fusione di elio.
 
 
 
-<span class="atom-split" id="q28" data-atom="q28" data-title="OPhO 2020 — Open — Quesito 28" data-tags="kg/prova,paese/International,comp/OPhO,topic/electromagnetism,argomento/elettromagnetismo,difficolta/4,multidisciplina/multi,object/planet,object/satellite"></span>
+<span class="atom-split" id="q28" data-atom="q28" data-title="OPhO 2020 — Open — Quesito 28" data-tags="kg/prova,paese/International,comp/OPhO,topic/electromagnetism,argomento/elettromagnetismo,difficolta/4,multidisciplina/multi,object/planet,object/satellite,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -972,11 +939,17 @@ Calcola l'energia prodotta nel nucleo del Sole al secondo dalla fusione di elio.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Deve Riflettersi.** Mentre esplora lo spazio esterno, Darth Vader si imbatte in un pianeta sferico completamente riflettente di raggio $R_p = 40{,}000\text{ m}$ e massa $M_p = 8.128 \times 10^{24}\text{ kg}$. Intorno al pianeta si trova una strana luna di raggio orbitale $R_s = 6{,}400{,}000\text{ m}$ ($R_s \gg R_p$) e massa $M_s = 9.346 \times 10^{19}\text{ kg}$ ($M_s \ll M_p$). La luna può essere modellata come un corpo nero e assorbe perfettamente la luce. Darth Vader si trova sullo stesso piano in cui orbita il pianeta. Spaventato, spara un laser di intensità e potenza costanti $P_0 = 2 \times 10^{32}\text{ W}$ verso il pianeta riflettente, colpendolo a una distanza $\frac{R_p}{2}$ dalla retta che lo collega al centro del pianeta. Al momento dell’impatto, la luce proveniente dal laser è polarizzata piana. L'angolo del polarizzatore del pianeta è sempre uguale all’angolo di riflessione. Dopo la riflessione, il laser colpisce direttamente il pianeta isolante. Darth Vader fissa il laser sul pianeta finché questo non si sposta proprio davanti a lui, momento in cui spegne il laser. Determinare l’energia assorbita dal satellite. Si assuma che il pianeta riflettente rimanga fisso e che esso sia un perfetto polarizzatore della luce.
+**Deve essere riflesso.** Mentre esplora lo spazio profondo, Darth Vader si imbatte in un pianeta sferico puramente riflettente con raggio $R_p = 40{,}000\text{ m}$ e massa $M_p = 8.128 \times 10^{24}\text{ kg}$. Attorno al pianeta c'è una strana luna con raggio orbitale $R_s = 6{,}400{,}000\text{ m}$ ($R_s \gg R_p$) e massa $M_s = 9.346 \times 10^{19}\text{ kg}$ ($M_s \ll M_p$). La luna può essere modellata come un corpo nero e assorbe perfettamente la luce. Darth Vader si trova nello stesso piano in cui orbita il pianeta. Sorpreso, Darth Vader spara un laser a intensità costante e potenza $P_0 = 2 \times 10^{32}\text{ W}$ contro il pianeta riflettente, colpendo il pianeta a una distanza di $\frac{R_p}{2}$ dalla linea che va da lui al centro del pianeta. All'impatto con il pianeta riflettente, la luce del laser risulta polarizzata nel piano. L'angolo del polarizzatore del pianeta è sempre uguale all'angolo di riflessione. Dopo la riflessione, il laser colpisce direttamente il pianeta isolante. Darth Vader mantiene il laser puntato sul pianeta finché questo non si sposta proprio davanti a lui, momento in cui spegne il laser. Determina l'energia assorbita dal satellite. Si assuma che il pianeta riflettente rimanga fermo e che il pianeta riflettente sia un polarizzatore perfetto della luce.
+
+**Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1bYwKB6VBMz6bBc1vojJYQs_Z7ZweG2Rh/view)
+**Topic:** [[Electromagnetism]], [[Gravitation]]
+**Metodi:** [[Calculus-Integration (metodo)|Calculus-Integration]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Planet (object)|Planet]], [[Satellite (object)|Satellite]]
 
 
 
-<span class="atom-split" id="q29" data-atom="q29" data-title="OPhO 2020 — Open — Quesito 29" data-tags="kg/prova,paese/International,comp/OPhO,topic/special-relativity,argomento/fisica-moderna,difficolta/4,multidisciplina/mono,object/photon"></span>
+<span class="atom-split" id="q29" data-atom="q29" data-title="OPhO 2020 — Open — Quesito 29" data-tags="kg/prova,paese/International,comp/OPhO,topic/special-relativity,argomento/fisica-moderna,difficolta/4,multidisciplina/mono,object/photon,topic/nuclear-e-particle-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -998,6 +971,7 @@ Calcola l'energia prodotta nel nucleo del Sole al secondo dalla fusione di elio.
 **Rottura.** Una particella di massa di riposo $m$ in movimento a velocità $v = 0.7c$ si decompone in due fotoni che volano fuori ad un angolo separato $\theta$. Qual è il valore minimo dell'angolo di separazione, se si suppone che i due fotoni abbiano la stessa lunghezza d'onda. (Raccontento in gradi)
 
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1bYwKB6VBMz6bBc1vojJYQs_Z7ZweG2Rh/view)
+**Risposta:** **91.1°** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 **Topic:** [[Special Relativity]], [[Nuclear & Particle Physics]]
 **Metodi:** [[Relativistic Energy-Momentum (metodo)|Relativistic Energy-Momentum]], [[Mass-Energy Equivalence (metodo)|Mass-Energy Equivalence]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
@@ -1006,7 +980,7 @@ Calcola l'energia prodotta nel nucleo del Sole al secondo dalla fusione di elio.
 
 
 
-<span class="atom-split" id="q30" data-atom="q30" data-title="OPhO 2020 — Open — Quesito 30" data-tags="kg/prova,paese/International,comp/OPhO,topic/conservation-of-energy,argomento/meccanica,difficolta/4,multidisciplina/mono"></span>
+<span class="atom-split" id="q30" data-atom="q30" data-title="OPhO 2020 — Open — Quesito 30" data-tags="kg/prova,paese/International,comp/OPhO,topic/conservation-of-energy,argomento/meccanica,difficolta/4,multidisciplina/mono,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1049,7 +1023,7 @@ Potrebbe essere necessario fare delle misure. Sentitevi liberi di stampare quest
 
 
 
-<span class="atom-split" id="q31" data-atom="q31" data-title="OPhO 2020 — Open — Quesito 31" data-tags="kg/prova,paese/International,comp/OPhO,topic/rotational-dynamics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/disk"></span>
+<span class="atom-split" id="q31" data-atom="q31" data-title="OPhO 2020 — Open — Quesito 31" data-tags="kg/prova,paese/International,comp/OPhO,topic/rotational-dynamics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/disk,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1079,6 +1053,7 @@ La tazza di tè su cui Ethan si trova (come sempre) è malfunzionale e può ruot
 Nota: [N $60^\circ$ E] significa $60^\circ$ in senso orario da nord, ad esempio $60^\circ$ a est del nord.
 
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1bYwKB6VBMz6bBc1vojJYQs_Z7ZweG2Rh/view)
+**Risposta:** **2 m** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 **Topic:** [[Rotational Dynamics]], [[Newtonian Mechanics]]
 **Metodi:** [[Vector Decomposition (metodo)|Vector Decomposition]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
@@ -1087,7 +1062,7 @@ Nota: [N $60^\circ$ E] significa $60^\circ$ in senso orario da nord, ad esempio 
 
 
 
-<span class="atom-split" id="q32" data-atom="q32" data-title="OPhO 2020 — Open — Quesito 32" data-tags="kg/prova,paese/International,comp/OPhO,topic/thermodynamics,argomento/termodinamica,difficolta/4,multidisciplina/multi,object/wire"></span>
+<span class="atom-split" id="q32" data-atom="q32" data-title="OPhO 2020 — Open — Quesito 32" data-tags="kg/prova,paese/International,comp/OPhO,topic/thermodynamics,argomento/termodinamica,difficolta/4,multidisciplina/multi,object/wire,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1134,7 +1109,7 @@ Nota: Due punti adiacenti si riferiscono a due punti adiacenti sul tetraedro.
 
 
 
-<span class="atom-split" id="q33" data-atom="q33" data-title="OPhO 2020 — Open — Quesito 33" data-tags="kg/prova,paese/International,comp/OPhO,topic/rotational-dynamics,argomento/meccanica,difficolta/4,multidisciplina/multi"></span>
+<span class="atom-split" id="q33" data-atom="q33" data-title="OPhO 2020 — Open — Quesito 33" data-tags="kg/prova,paese/International,comp/OPhO,topic/rotational-dynamics,argomento/meccanica,difficolta/4,multidisciplina/multi,topic/mathematics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1162,14 +1137,16 @@ Nota: Due punti adiacenti si riferiscono a due punti adiacenti sul tetraedro.
 
 <!--fig:start-->
 ![[OPhO_2020_Open_p16_f33.png]]
-*Tre cerchi unitari, ciascuno avente come centro un punto d'intersezione degli altri due, con il triangolo centrale evidenziato.*
+*Three unit circles, each centered at an intersection point of the other two, with the central triangle marked.*
 <!--fig:end-->
-
+**Topic:** [[Rotational Dynamics]], [[Mathematics]]
+**Metodi:** [[Calculus-Integration (metodo)|Calculus-Integration]], [[Symmetry Argument (metodo)|Symmetry Argument]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Risposta:** **39**
 
 
 
-<span class="atom-split" id="q34" data-atom="q34" data-title="OPhO 2020 — Open — Quesito 34" data-tags="kg/prova,paese/International,comp/OPhO,topic/earth-and-environmental-science,argomento/scienze-della-terra,difficolta/4,multidisciplina/multi,object/planet,object/star"></span>
+<span class="atom-split" id="q34" data-atom="q34" data-title="OPhO 2020 — Open — Quesito 34" data-tags="kg/prova,paese/International,comp/OPhO,topic/earth-and-environmental-science,argomento/scienze-della-terra,difficolta/4,multidisciplina/multi,object/planet,object/star,topic/earth-e-environmental-science,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1239,7 +1216,7 @@ Nota: L'emissività è il grado in cui un oggetto può emitare lunghezze d'onda 
 
 
 
-<span class="atom-split" id="q36" data-atom="q36" data-title="OPhO 2020 — Open — Quesito 36" data-tags="kg/prova,paese/International,comp/OPhO,topic/magnetism,argomento/elettromagnetismo,difficolta/4,multidisciplina/mono,object/wire"></span>
+<span class="atom-split" id="q36" data-atom="q36" data-title="OPhO 2020 — Open — Quesito 36" data-tags="kg/prova,paese/International,comp/OPhO,topic/magnetism,argomento/elettromagnetismo,difficolta/4,multidisciplina/mono,object/wire,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1284,7 +1261,7 @@ Nota: i fili portanti corrente sono rigidamente fissati. Le unità di distanza d
 
 
 
-<span class="atom-split" id="q37" data-atom="q37" data-title="OPhO 2020 — Open — Quesito 37" data-tags="kg/prova,paese/International,comp/OPhO,topic/thermodynamics,argomento/termodinamica,difficolta/4,multidisciplina/multi,object/gas"></span>
+<span class="atom-split" id="q37" data-atom="q37" data-title="OPhO 2020 — Open — Quesito 37" data-tags="kg/prova,paese/International,comp/OPhO,topic/thermodynamics,argomento/termodinamica,difficolta/4,multidisciplina/multi,object/gas,topic/earth-e-environmental-science"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1319,7 +1296,7 @@ Esaminiamo questo effetto. Considerate la massa di aria calda e umida che colpis
 
 
 
-<span class="atom-split" id="q38" data-atom="q38" data-title="OPhO 2020 — Open — Quesito 38" data-tags="kg/prova,paese/International,comp/OPhO,topic/electrostatics,argomento/elettromagnetismo,difficolta/4,multidisciplina/multi,object/electron"></span>
+<span class="atom-split" id="q38" data-atom="q38" data-title="OPhO 2020 — Open — Quesito 38" data-tags="kg/prova,paese/International,comp/OPhO,topic/electrostatics,argomento/elettromagnetismo,difficolta/4,multidisciplina/multi,object/electron,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1360,7 +1337,7 @@ Esaminiamo questo effetto. Considerate la massa di aria calda e umida che colpis
 
 
 
-<span class="atom-split" id="q39" data-atom="q39" data-title="OPhO 2020 — Open — Quesito 39" data-tags="kg/prova,paese/International,comp/OPhO,topic/electrostatics,argomento/elettromagnetismo,difficolta/4,multidisciplina/multi,object/cylinder,object/battery,object/capacitor"></span>
+<span class="atom-split" id="q39" data-atom="q39" data-title="OPhO 2020 — Open — Quesito 39" data-tags="kg/prova,paese/International,comp/OPhO,topic/electrostatics,argomento/elettromagnetismo,difficolta/4,multidisciplina/multi,object/cylinder,object/battery,object/capacitor,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1413,7 +1390,7 @@ Nota: il diagramma non è scalabile.
 
 
 
-<span class="atom-split" id="q40" data-atom="q40" data-title="OPhO 2020 — Open — Quesito 40" data-tags="kg/prova,paese/International,comp/OPhO,topic/newtonian-mechanics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/block"></span>
+<span class="atom-split" id="q40" data-atom="q40" data-title="OPhO 2020 — Open — Quesito 40" data-tags="kg/prova,paese/International,comp/OPhO,topic/newtonian-mechanics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/block,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1454,7 +1431,7 @@ Una piramide a base quadrata (che è simmetrica) si trova in cima a un cubo con 
 
 
 
-<span class="atom-split" id="q41" data-atom="q41" data-title="OPhO 2020 — Open — Quesito 41" data-tags="kg/prova,paese/International,comp/OPhO,topic/rotational-dynamics,argomento/meccanica,difficolta/4,multidisciplina/multi,object/rod"></span>
+<span class="atom-split" id="q41" data-atom="q41" data-title="OPhO 2020 — Open — Quesito 41" data-tags="kg/prova,paese/International,comp/OPhO,topic/rotational-dynamics,argomento/meccanica,difficolta/4,multidisciplina/multi,object/rod,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1497,7 +1474,7 @@ La porta della stanza si apre con una velocità angolare alta intorno alla sua c
 
 
 
-<span class="atom-split" id="q42" data-atom="q42" data-title="OPhO 2020 — Open — Quesito 42" data-tags="kg/prova,paese/International,comp/OPhO,topic/rotational-dynamics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/disk"></span>
+<span class="atom-split" id="q42" data-atom="q42" data-title="OPhO 2020 — Open — Quesito 42" data-tags="kg/prova,paese/International,comp/OPhO,topic/rotational-dynamics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/disk,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1542,7 +1519,7 @@ Nota: il diagramma sopra è una vista da cima a basso.
 
 
 
-<span class="atom-split" id="q43" data-atom="q43" data-title="OPhO 2020 — Open — Quesito 43" data-tags="kg/prova,paese/International,comp/OPhO,topic/rigid-body-statics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/sphere"></span>
+<span class="atom-split" id="q43" data-atom="q43" data-title="OPhO 2020 — Open — Quesito 43" data-tags="kg/prova,paese/International,comp/OPhO,topic/rigid-body-statics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/sphere,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1581,7 +1558,7 @@ Nota: il diagramma sopra è una vista da cima a basso.
 
 
 
-<span class="atom-split" id="q44" data-atom="q44" data-title="OPhO 2020 — Open — Quesito 44" data-tags="kg/prova,paese/International,comp/OPhO,topic/gravitation,argomento/gravitazione-e-astrofisica,difficolta/4,multidisciplina/mono,object/planet,object/sphere"></span>
+<span class="atom-split" id="q44" data-atom="q44" data-title="OPhO 2020 — Open — Quesito 44" data-tags="kg/prova,paese/International,comp/OPhO,topic/gravitation,argomento/gravitazione-e-astrofisica,difficolta/4,multidisciplina/mono,object/planet,object/sphere,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1659,6 +1636,7 @@ Nota: il diagramma sopra è una vista da cima a basso.
 **Sandwiched!** Una carica di punto $+q$ viene posta a una distanza $a$ da una piastra conduttrice infinitamente grande. La forza dell'interazione elettrostatica è $F_0$. Poi, una piastra conduttrice identica viene posta a una distanza $3a$ dalla carica, parallela alla prima tale che la carica sia "infiancata". La nuova forza elettrostatica che la particella sente è $F'$. Che cos'è $F'/F_0$? - Rondo al centesimo più vicino.
 
 **Fonte:** [Testo (PDF) — p.20](https://drive.google.com/file/d/1bYwKB6VBMz6bBc1vojJYQs_Z7ZweG2Rh/view)
+**Risposta:** **0.92** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Superposition Principle (metodo)|Superposition Principle]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
@@ -1693,6 +1671,7 @@ Nota: il diagramma sopra è una vista da cima a basso.
 **Tom e Jerry 1.** Lascia che la magnitudine della velocità (in m/s) e dell'accelerazione (in $\text{m/s}^2$) di Jerry al momento in cui l'angolo (aguto) tra i due vettori di velocità è $\theta = 60^\circ$ sia $\alpha$ e $\beta$ rispettivamente. Calcolare $\alpha^2 + \beta^2$.
 
 **Fonte:** [Testo (PDF) — p.21](https://drive.google.com/file/d/1bYwKB6VBMz6bBc1vojJYQs_Z7ZweG2Rh/view)
+**Risposta:** **10.94** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Differential Equations (metodo)|Differential Equations]]
@@ -1759,7 +1738,7 @@ Tom vede le impronte di Jerry nel fango dopo che Jerry ha già percorso una dist
 
 
 
-<span class="atom-split" id="q50" data-atom="q50" data-title="OPhO 2020 — Open — Quesito 50" data-tags="kg/prova,paese/International,comp/OPhO,topic/conservation-of-energy,argomento/meccanica,difficolta/4,multidisciplina/mono,object/ball"></span>
+<span class="atom-split" id="q50" data-atom="q50" data-title="OPhO 2020 — Open — Quesito 50" data-tags="kg/prova,paese/International,comp/OPhO,topic/conservation-of-energy,argomento/meccanica,difficolta/4,multidisciplina/mono,object/ball,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1792,7 +1771,7 @@ Il coefficiente di restituzione per questa collisione è indicato come $e = \fra
 
 
 
-<span class="atom-split" id="q51" data-atom="q51" data-title="OPhO 2020 — Open — Quesito 51" data-tags="kg/prova,paese/International,comp/OPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/4,multidisciplina/mono,object/spring,object/cylinder"></span>
+<span class="atom-split" id="q51" data-atom="q51" data-title="OPhO 2020 — Open — Quesito 51" data-tags="kg/prova,paese/International,comp/OPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/4,multidisciplina/mono,object/spring,object/cylinder,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1839,7 +1818,7 @@ Supponiamo che l'unica forza che agisce sulla massa sia la tensione della molla,
 
 
 
-<span class="atom-split" id="q52" data-atom="q52" data-title="OPhO 2020 — Open — Quesito 52" data-tags="kg/prova,paese/International,comp/OPhO,topic/circuits,argomento/elettromagnetismo,difficolta/4,multidisciplina/mono,object/capacitor,object/inductor"></span>
+<span class="atom-split" id="q52" data-atom="q52" data-title="OPhO 2020 — Open — Quesito 52" data-tags="kg/prova,paese/International,comp/OPhO,topic/circuits,argomento/elettromagnetismo,difficolta/4,multidisciplina/mono,object/capacitor,object/inductor,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1868,7 +1847,7 @@ Supponiamo che l'unica forza che agisce sulla massa sia la tensione della molla,
 
 
 
-<span class="atom-split" id="q53" data-atom="q53" data-title="OPhO 2020 — Open — Quesito 53" data-tags="kg/prova,paese/International,comp/OPhO,topic/rotational-dynamics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/wheel,object/ball"></span>
+<span class="atom-split" id="q53" data-atom="q53" data-title="OPhO 2020 — Open — Quesito 53" data-tags="kg/prova,paese/International,comp/OPhO,topic/rotational-dynamics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/wheel,object/ball,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1897,14 +1876,18 @@ Find the time it takes for the axle to return to its original orientation. Answe
 
 <!--fig:start-->
 ![[OPhO_2020_Open_p23_f53.png]]
-*Una ruota di bicicletta che gira ($\omega$) con un asse privo di massa; una sfera di velocità $v$ colpisce l'asse a una distanza $h$ dal centro della ruota.*
+*A spinning bicycle wheel ($\omega$) with a massless axle; a ball of velocity $v$ strikes the axle at distance $h$ from the wheel's center.*
 <!--fig:end-->
 
 Trovare il tempo necessario affinché l’asse ritorni alla sua orientazione originale. Rispondere in secondi e arrotondare a tre cifre significative.
+**Topic:** [[Rotational Dynamics]], [[Conservation of Momentum]]
+**Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Conservation Laws (metodo)|Conservation Laws]], [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Wheel (object)|Wheel]], [[Ball (object)|Ball]]
 
 
 
-<span class="atom-split" id="q54" data-atom="q54" data-title="OPhO 2020 — Open — Quesito 54" data-tags="kg/prova,paese/International,comp/OPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/4,multidisciplina/mono,object/rope-string,object/spring"></span>
+<span class="atom-split" id="q54" data-atom="q54" data-title="OPhO 2020 — Open — Quesito 54" data-tags="kg/prova,paese/International,comp/OPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/4,multidisciplina/mono,object/rope-string,object/spring,topic/oscillations-e-waves,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1917,7 +1900,7 @@ Trovare il tempo necessario affinché l’asse ritorni alla sua orientazione ori
 **Topic:** [[Oscillations & Waves]], [[Elasticity & Materials]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Hooke's Law (metodo)|Hooke's Law]], [[Calculus-Integration (metodo)|Calculus-Integration]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Spring (object)|Spring]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Spring (object)|Spring]]
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1929,7 +1912,7 @@ Trovare il tempo necessario affinché l’asse ritorni alla sua orientazione ori
 **Topic:** [[Oscillations & Waves]], [[Elasticity & Materials]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Hooke's Law (metodo)|Hooke's Law]], [[Calculus-Integration (metodo)|Calculus-Integration]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Spring (object)|Spring]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Spring (object)|Spring]]
 
 
 

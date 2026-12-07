@@ -10,6 +10,10 @@ pdf: gare di altri paesi/India/biologia/inbo2016-Q.pdf
 cluster: Fisica Moderna
 n_problemi: '15'
 tags:
+  - topic/nuclear-e-particle-physics
+  - topic/conservation-of-energy
+  - topic/thermodynamics
+  - topic/special-relativity
   - kg/prova
   - anno/2016
   - paese/India

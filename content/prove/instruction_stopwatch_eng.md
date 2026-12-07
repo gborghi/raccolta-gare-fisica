@@ -74,50 +74,32 @@ Button D — Mode (do not use).
 
 <div class="qlang-split" data-lang="it"></div>
 
-*Istruzioni dei cronometri elettronici con memoria dei giri (lap) usati nella prova sperimentale IZhO 2026 ([[prove/izho-2026-physexp_eng#q01|IZhO 2026 · Problema 1]]). Non è un problema: il foglio descrive solo l’attrezzatura.*
+*Istruzioni per i cronometri elettronici con memoria dei giri utilizzati nella competizione sperimentale IZhO 2026 ([[prove/izho-2026-physexp_eng#q01|IZhO 2026 · Problema 1]]). Non è un problema: il foglio descrive soltanto l'attrezzatura.*
 
-### Cronometro modello FS-810
+### Modello di cronometro FS-810
+
+**LINGUA INGLESE**
 
 ![[Instruction_Stopwatch_eng_p1_f1.png]]
 
-Pulsante A — avvio/arresto.
-Pulsante B — memoria Split/Lap (memoria delle tappe).
-Pulsante C — registrazione degli split / azzeramento.
-Pulsante D — Mode (non usare).
+Tasto A — avvio/arresto. Tasto B — memoria split/giro (memoria tappa). Tasto C — registra split/reset. Tasto D — modalità (non utilizzare).
 
-**Registrazione dei tempi di tappa (split)**
-1. Alla partenza premere il pulsante A (tempo = 0).
-2. Alla fine della tappa 1 premere il pulsante C (la memoria del cronometro registra il tempo della tappa 1). Alla fine della tappa 2 premere di nuovo il pulsante C (la memoria registra il tempo cumulativo delle tappe 1–2), e così via.
-3. Completate 10 tappe, premere il pulsante A (arresto del cronometro).
+**Registrazione dei tempi parziali (per tappa)** 1. All'inizio, premere il pulsante A (tempo = 0). 2. Al termine della Tappa 1, premere il pulsante C (la memoria del cronometro memorizza il tempo della Tappa 1). Al termine della Tappa 2, premere di nuovo il pulsante C (la memoria memorizza il tempo cumulativo delle Tappe 1–2), e così via. 3. Dopo aver completato 10 tappe, premere il pulsante A (per fermare il cronometro).
 
-**Lettura dei tempi di tappa (split)**
-1. Premere il pulsante B (passaggio alla modalità di lettura degli split).
-2. Premere il pulsante C (il display mostra il tempo cumulativo delle tappe).
-3. Premendo ripetutamente il pulsante C si leggono i tempi cumulativi dalla tappa 1 alla tappa 10. (Nella figura: tappa 8, tempo cumulativo delle 8 tappe 7,13 s.)
-4. Per tornare alla modalità di registrazione degli split, premere il pulsante B.
-5. Per cancellare la memoria degli split, premere il pulsante C.
+**Lettura dei tempi delle tappe** 1. Premere il pulsante B (passare alla modalità di lettura dei tempi parziali). 2. Premere il pulsante C (il display mostrerà il tempo cumulativo delle tappe). 3. Premendo ripetutamente il pulsante C, è possibile leggere i tempi cumulativi dalla tappa 1 alla tappa 10. (Nella figura: tappa 8 e tempo cumulativo per 8 tappe: 7,13 s.) 4. Per tornare alla modalità di registrazione dei tempi parziali, premere il pulsante B. 5. Per cancellare la memoria dei tempi parziali, premere il pulsante C.
 
-**Se necessario, si può ripetere la registrazione e la lettura degli split.**
+**Se necessario, è possibile ripetere il processo di registrazione e lettura della suddivisione.**
 
-### Cronometro modello FS-830
+### Modello di cronometro FS-830
+
+**LINGUA INGLESE**
 
 ![[Instruction_Stopwatch_eng_p1_f2.png]]
 
-Pulsante B — avvio/arresto.
-Pulsante C — memoria Split/Lap (memoria delle tappe).
-Pulsante A — registrazione degli split / azzeramento.
-Pulsante D — Mode (non usare).
+Pulsante B — avvio/arresto. Pulsante C — memoria split/lap (memoria tappa). Pulsante A — registra split / reset. Pulsante D — modalità (non utilizzare).
 
-**Registrazione dei tempi di tappa (split)**
-1. Alla partenza premere il pulsante B (tempo = 0).
-2. Alla fine della tappa 1 premere il pulsante A (la memoria del cronometro registra il tempo della tappa 1). Alla fine della tappa 2 premere di nuovo il pulsante A (la memoria registra il tempo cumulativo delle tappe 1–2), e così via.
-3. Completate 10 tappe, premere il pulsante B (arresto del cronometro).
+**Registrazione dei tempi parziali (per tappa)** 1. All'inizio, premere il pulsante B (tempo = 0). 2. Al termine della Tappa 1, premere il pulsante A (la memoria del cronometro memorizza il tempo della Tappa 1). Al termine della Tappa 2, premere di nuovo il pulsante A (la memoria memorizza il tempo cumulativo delle Tappe 1–2), e così via. 3. Dopo aver completato 10 tappe, premere il pulsante B (per fermare il cronometro).
 
-**Lettura dei tempi di tappa (split)**
-1. Premere il pulsante C (passaggio alla modalità di lettura degli split).
-2. Premere il pulsante C (il display mostra il tempo cumulativo delle tappe).
-3. Premendo ripetutamente il pulsante C si leggono i tempi cumulativi dalla tappa 1 alla tappa 10. (Nella figura: tappa 5, tempo cumulativo delle 5 tappe 2,225 s.)
-4. Per tornare alla modalità di registrazione degli split, premere il pulsante C finché compaiono le 3 righe di cifre.
-5. Per cancellare la memoria degli split, premere il pulsante A.
+**Lettura dei tempi delle tappe** 1. Premere il pulsante C (passare alla modalità di lettura dei tempi parziali). 2. Premere il pulsante C (il display mostrerà il tempo cumulativo delle tappe). 3. Premendo ripetutamente il pulsante C, è possibile leggere i tempi cumulativi dalla Tappa 1 alla Tappa 10. (Nella figura: la Tappa 5 e il tempo cumulativo per 5 tappe sono 2,225 s.) 4. Per tornare alla modalità di registrazione dei tempi parziali, premere il pulsante C finché non compaiono le 3 righe di cifre. 5. Per cancellare la memoria dei tempi parziali, premere il pulsante A.
 
-**Se necessario, si può ripetere la registrazione e la lettura degli split.**
+**Se necessario, è possibile ripetere il processo di registrazione e lettura della suddivisione.**

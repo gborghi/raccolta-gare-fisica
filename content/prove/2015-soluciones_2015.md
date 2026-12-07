@@ -10,6 +10,11 @@ pdf: gare di altri paesi/Spagna/Samanca-locali/2015 soluciones_2015.pdf
 cluster: Gravitazione e Astrofisica
 n_problemi: '3'
 tags:
+  - topic/gravitation
+  - topic/newtonian-mechanics
+  - topic/conservation-of-energy
+  - topic/fluid-mechanics
+  - topic/rigid-body-statics
   - kg/prova
   - anno/2015
   - paese/Spagna

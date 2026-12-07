@@ -10,6 +10,9 @@ pdf: gare di altri paesi/Spagna/Jaen/2019 Experimento-plano inclinado resuelto.p
 cluster: ''
 n_problemi: '2'
 tags:
+  - topic/newtonian-mechanics
+  - topic/elasticity-e-materials
+  - topic/conservation-of-energy
   - kg/prova
   - anno/2019
   - paese/Spagna

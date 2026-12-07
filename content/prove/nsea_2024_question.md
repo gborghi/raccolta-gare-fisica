@@ -45,6 +45,7 @@ L'energia irradiata al secondo da stella A è il doppio di quella irradiata al s
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -85,6 +86,7 @@ Quanto grande dovrebbe essere l'apertura di un telescopio per raggiungere un lim
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -125,6 +127,7 @@ Una stella vicina, Alpha Centauri, sottende un angolo di parallassia di $0.7420'
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -165,6 +168,7 @@ Le linee spettrali di due stelle in un sistema binario che eclisce con entrambe 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -205,6 +209,7 @@ La reciproca della costante di Hubble, o $1/H_0$, ci dice l'età dell'universo s
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -245,6 +250,7 @@ Se vivi a latitudine di 28 gradi nord, quale è l'angolo che osserva tra l'orizz
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -285,6 +291,7 @@ Un nuovo pianeta è stato scoperto orbitando intorno a una stella che ha la stes
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -325,6 +332,7 @@ Supponiamo che una futura stazione spaziale orbita la Terra in un'orbita geosinc
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Satellite (object)|Satellite]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -365,6 +373,7 @@ I pianeti che orbitano molto vicino ai buchi neri mostrano effetti relativistici
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]], [[Black Hole (object)|Black Hole]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -405,6 +414,7 @@ La risoluzione spettrale di una griglia è data da $R_P = \frac{\lambda}{\delta\
 **Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
 **Objects:** [[Star (object)|Star]], [[Planet (object)|Planet]], [[Diffraction Grating (object)|Diffraction Grating]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -433,7 +443,7 @@ Fermions (half-integer spin particles) obey the Pauli Exclusion Principle which 
 
 <div class="qlang-split" data-lang="it"></div>
 
-I fermioni (particelle con spin semi-intero) obbediscono al principio di esclusione di Pauli, secondo cui non due fermioni possono avere tutte le caratteristiche fisiche (come posizione, momento, spin, carica, numero di elettroni, numero di muoni, ecc.) uguali. Secondo il principio di indeterminazione, la posizione e l'impulso possono essere misurati simultaneamente solo con una precisione che soddisfa la relazione $\Delta x \, \Delta p_x \geq \frac{\hbar}{2}$. Quindi una "cellula" nello spazio delle fasi (spazio posizione-momento) di dimensioni $\left(\frac{\hbar}{2}\right)^3$ può contenere solo una coppia di neutrini di qualsiasi tipo (ad esempio neutrini elettronici) con spin opposto e tutti gli altri numeri quantici uguali. Consideriamo una galassia nana sferica di massa totale $M$ e raggio $R$, costituita da una grande quantità di materia oscura e da pochissima materia ordinaria. Supponiamo che la materia oscura sia costituita da diversi tipi di neutrini $n_f$, tutti con la stessa massa $m$ equivalente a 1 eV. Dato che la velocità di fuga dalla galassia è $v_{esc} = \sqrt{\frac{2GM}{R}}$, si può porre un limite su $n_f$ mediante la relazione.
+I fermioni (particole spin a mezzo numero intero) obbediscono al principio di esclusione di Pauli che dice che non due fermioni possono avere tutte le caratteristiche fisiche (come posizione, momentum, spin, carica, numero di elettroni, numero di muoni, ecc.) uguali. Secondo il principio di incertezza, la posizione e l'impulso possono essere misurati simultaneamente solo con una precisione che soddisfa la relazione $\Delta x \, \Delta p_x \geq \frac{\hbar}{2}$. Quindi una "cellula" nello spazio di fase (spazio di posizione-momento) di dimensioni $\left(\frac{\hbar}{2}\right)^3$ può contenere solo una coppia di qualsiasi tipo di neutrini (ad esempio neutrini elettronici) di spin opposto e tutti gli altri numeri quantistici allo stesso modo. Consideriamo una galassia nana sferica di massa totale $M$ e raggio $R$ costituita da una grande quantità di materia oscura e pochissima materia ordinaria. Supponiamo che la materia oscura sia costituita da diversi tipi di neutrini $n_f$ tutti con la stessa massa $m$ equivalente a 1 eV. Dato che la velocità di fuga dalla galassia $v_{esc} = \sqrt{\frac{2GM}{R}}$, un limite può essere posto su $n_f$ dalla relazione.
 
 - (a) $\dfrac{\left(\frac{4\pi}{3}\right)^2 (m v_{esc} R)^3}{\left(\frac{\hbar}{2}\right)^3} \times 2n_f \times m < M$
 - (b) $\dfrac{\left(\frac{4\pi}{3}\right)^2 (m v_{esc} R)^3}{\left(\frac{\hbar}{2}\right)^3} \times n_f \times m < M$
@@ -445,6 +455,7 @@ I fermioni (particelle con spin semi-intero) obbediscono al principio di esclusi
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -485,6 +496,7 @@ La dispersione inversa di Compton è la dispersione di fotoni a bassa energia da
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Photon (object)|Photon]], [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -533,6 +545,7 @@ dove $n_{i+1}$ è la densità numerica di $(i+1)$ volte ioni ionizzati, $n_i$ è
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Star (object)|Star]], [[Atom (object)|Atom]], [[Photon (object)|Photon]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -573,6 +586,7 @@ Il spostamento Doppler osservato delle linee spettrali delle galassie viene util
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Photon (object)|Photon]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -593,7 +607,7 @@ A liquid column of height 1.0 cm and having density 0.8 g/cc, is in a closed con
 **Topic:** [[Fluid Mechanics]], [[Gravitation]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Planet (object)|Planet]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
 **Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
@@ -611,8 +625,9 @@ Una colonna liquida di altezza di 1,0 cm e densità di 0,8 g/cc, è in un conten
 **Topic:** [[Fluid Mechanics]], [[Gravitation]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Planet (object)|Planet]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -653,6 +668,7 @@ La radiazione di Cerenkov può essere definita come "radiation elettromagnetica 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -693,6 +709,7 @@ Quale degli animali seguenti, se sviluppa il proprio sistema di numeri, è proba
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -733,6 +750,7 @@ La proiezione di Mercator mappa la superficie del globo (escluse le latitudini v
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -773,6 +791,7 @@ Cinque lettere identiche devono essere spedite a cinque indirizzi diversi e sono
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -813,6 +832,7 @@ Considera l'ellisse con l'equazione $\frac{x^2}{9} + \frac{y^2}{b} = 1$ con un f
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **a o c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -853,6 +873,7 @@ Considera un pianeta in orbita ellittica che può essere rappresentato dall'equa
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -893,6 +914,7 @@ L'errore percentuale nella determinazione di $\sin 30°$ presumendo che tra $0°
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -933,6 +955,7 @@ La relazione $R$ su $\mathbb{N}$, l'insieme dei numeri naturali, definito da $(x
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -973,6 +996,7 @@ Se $A$ è una matrice $10 \times 10$ con determinante 2, qual è il determinante
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -1025,6 +1049,7 @@ Quale di queste parole è vero?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -1065,6 +1090,7 @@ Il numero dei valori reali di $x$ nell'intervallo chiuso $[0, 2024\pi]$ che sodd
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -1105,6 +1131,7 @@ Qual è il centro e il raggio del cerchio rappresentato da $\left|\dfrac{z-1}{z+
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -1145,6 +1172,7 @@ In quanti modi si possono distribuire 10 palle identiche tra tre bambini?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -1193,6 +1221,7 @@ Quale di queste considerazioni non è corretta?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -1237,6 +1266,7 @@ $$\lim_{n\to\infty} \left(\frac{1}{n^3+1} + \frac{4}{n^3+8} + \frac{9}{n^3+27} +
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -1277,6 +1307,7 @@ L'area (unità arbitrarie) delimitata dalle curve $y = 4 - x$ e $y = x^2 - x$ è
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -1317,6 +1348,7 @@ Considera l'insieme $S$ di tutte le funzioni da $A = \{2021, 2022, 2023, 2024\}$
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -1357,6 +1389,7 @@ La radiazione chilometrica aurorale si verifica a causa delle emissioni di parti
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Electron (object)|Electron]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -1377,7 +1410,7 @@ Thermal diffusivity of a material is related to the speed with which thermal equ
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
 **Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
@@ -1385,13 +1418,19 @@ Thermal diffusivity of a material is related to the speed with which thermal equ
 
 <div class="qlang-split" data-lang="it"></div>
 
-La diffusività termica di un materiale è legata alla velocità con cui si raggiunge l'equilibrio termico. La diffusività termica $a = \dfrac{k}{\rho c}$ dove $k$ è la conduttività termica, $\rho$ è la densità e $c$ è il calore specifico del materiale. Un recipiente con pareti e fondo spessi, fatto di quale dei seguenti metalli/leghe — alluminio ($k$ = 385 W/m·K; $\rho$ = 2,7 g/cc; $c$ = 0,9 J/g·°C tutto a temperatura ambiente) o rame ($k$ = 205 W/m·K; $\rho$ = 8,96 g/cc; $c$ = 0,385 J/g·°C) o acciaio ($k$ = 50,2 W/m·K; $\rho$ = 7,75 g/cc; $c$ = 0,42 J/g·°C) — è più probabile che sviluppi crepe se vi si versa improvvisamente acqua fredda dopo che il recipiente è stato riscaldato a 400 kelvin. Le altre condizioni come dimensione, forma e spessore delle pareti e del fondo dei recipienti rimangono le stesse.
+La diffusività termica di un materiale è legata alla velocità con cui si raggiunge l'equilibrio termico. La diffusività termica è $a = \dfrac{k}{\rho c}$, dove $k$ è la conducibilità termica, $\rho$ è la densità e $c$ è il calore specifico del materiale. Un recipiente dalle pareti e dal fondo spessi, realizzato con uno dei seguenti metalli/leghe — alluminio ($k$ = 385 W/m·K; $\rho$ = 2,7 g/cc; $c$ = 0,9 J/g·°C, tutti a temperatura ambiente), rame ($k$ = 205 W/m·K; $\rho$ = 8,96 g/cc; $c$ = 0,385 J/g·°C) o acciaio ($k$ = 50,2 W/m·K; $\rho$ = 7,75 g/cc; $c$ = 0,42 J/g·°C) — ha maggiori probabilità di sviluppare crepe se, dopo che il recipiente è stato riscaldato a 400 kelvin, vi si versa improvvisamente dell'acqua fredda. Le altre condizioni, come le dimensioni, la forma e lo spessore delle pareti e del fondo dei recipienti, restano invariate.
 
 - (a) Alluminio
 - (b) Acciaio
 - (c) Rame
 - (d) Tutti e tre ugualmente probabili
 
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
+**Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -1440,6 +1479,7 @@ sono rispettivamente le riflessioni per radiazioni polarizzate parallele all'int
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -1480,6 +1520,7 @@ La luce di una lampada a vapore di sodio viene diffratta da una griglia di diffr
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Diffraction Grating (object)|Diffraction Grating]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -1520,6 +1561,7 @@ Un protone con energia cinetica di 1 keV viene sparato a un nucleo di uranio sta
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Nucleus (object)|Nucleus]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -1560,6 +1602,7 @@ Nella meccanica quantistica la funzione d'onda contiene tutte le informazioni su
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -1600,6 +1643,7 @@ Il valore di $\dfrac{h}{e^2}$ in unità SI è
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -1640,6 +1684,7 @@ Sono state posizionate tre identiche lenti convex di lunghezza focale $f$ con as
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -1680,6 +1725,7 @@ Considera che una bobina di 22,4 mH di inductanza è collegata in serie con un c
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Inductor (object)|Inductor]], [[Capacitor (object)|Capacitor]], [[Resistor (object)|Resistor]], [[Coil (object)|Coil]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -1720,6 +1766,7 @@ Un protone che si muove a velocità di 20 km/s entra in un solenoide lungo 200 c
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Solenoid (object)|Solenoid]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -1760,6 +1807,7 @@ Quattro cariche sono posizionate in punti le cui coordinate cartesiane sono $Q(a
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -1800,6 +1848,7 @@ Le stelle emettono radiazioni quasi come corpi perfettamente neri. La quantità 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -1820,7 +1869,7 @@ A box of 22.4 litre is filled with ideal gas at pressure 2.00 atm and temperatur
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
 **Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
@@ -1838,8 +1887,9 @@ Una scatola di 22,4 litri è riempita di gas ideale a pressione di 2,00 atm e te
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -1880,6 +1930,7 @@ Se la densità di un pianeta varia con un raggio di $\rho(r) = \rho_0\left(1 - \
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -1930,6 +1981,7 @@ Nel circuito seguente, il voltmeter ha una resistenza di 40 kΩ e l'ampimetro ha
 **Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
 **Objects:** [[Galvanometer (object)|Galvanometer]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -1970,6 +2022,7 @@ Se un atomo assorbe un fotone rosso di 650 nm e un fotone giallo di 580 nm ed em
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Atom (object)|Atom]], [[Photon (object)|Photon]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -2014,6 +2067,7 @@ Un spettrometro può essere utilizzato per
 **Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **a, b, c, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -2054,6 +2108,7 @@ Scegliete tutte le dichiarazioni corrette relative alla Terra
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **a, c, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -2106,6 +2161,7 @@ Qui, $\mu$ è la massa molecolare media delle particelle della nuvola, $\rho$ è
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Gas (object)|Gas]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -2146,6 +2202,7 @@ Considera un satellite sferico di massa $m$ e di raggio $r$, tenuto intatto dall
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Satellite (object)|Satellite]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **a, c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -2186,6 +2243,7 @@ Il calcolo fu inventato da Newton per risolvere le equazioni che sono venute qua
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **a, b, c, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -2226,6 +2284,7 @@ Considerate le funzioni $f$ e $g$ definite da $f(x) = |x - 1|$, $x \in \mathbb{R
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **b, c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -2266,6 +2325,7 @@ Considerate le tangenti della curva $y = (x-1)(x-2)(x-3)$ nei punti in cui incon
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **a, c, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -2316,6 +2376,7 @@ Qual è/sono vera/vero tra le seguenti?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **a, b, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -2356,6 +2417,7 @@ Ci sono due balene della stessa forma e dimensione. Uno può semplicemente galle
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **b, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -2396,6 +2458,7 @@ Una carica puntologica $q = 1.00$ μC e massa $m = 1.00$ μg si muovono in un po
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **a, b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -2436,6 +2499,7 @@ Due corpi si muovono sotto la loro forza gravitazionale reciproca in orbite circ
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **a, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 
 
@@ -2476,4 +2540,5 @@ Supponiamo che l'orbita della Luna intorno alla Terra sia un'ellisse quasi circo
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Satellite (object)|Satellite]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1ZaPRtUZ0rJCfN2NJHS1yNRRilq9P0gOb/view)
+**Risposta:** **b, c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IAjcKoWdNLOg4p9VXIbRL8V2jC0kUAJr/view)

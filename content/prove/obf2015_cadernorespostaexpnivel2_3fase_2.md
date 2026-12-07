@@ -12,6 +12,8 @@ pdf: >-
 cluster: Meccanica
 n_problemi: '1'
 tags:
+  - topic/newtonian-mechanics
+  - topic/order-of-magnitude-estimation
   - kg/prova
   - anno/2015
   - paese/Brasile

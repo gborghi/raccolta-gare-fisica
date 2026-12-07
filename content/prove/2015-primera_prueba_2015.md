@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2015 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,object/satellite,object/planet"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2015 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,object/satellite,object/planet,topic/gravitation,topic/newtonian-mechanics,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -469,445 +469,141 @@ olimpiada_de_fisica.unizar.es
 
 <div class="qlang-split" data-lang="it"></div>
 
-P1. L'escursione lunga verso una cometa.
-Il 2 marzo 2004, dalla base di Kourou in Guayana francese, la sonda è stata lanciata nello spazio
-Rosetta spaziale. Così è iniziata la straordinaria missione dell'Agenzia Spaziale Europea, uno dei cui obiettivi è
-Il primo piano era quello di depositare il modulo Philae, che la sonda portava a bordo, sulla superficie della cometa 67P, scoperta nel
-1969 dagli astronomi Klim Churyumov e Svetlana Gerasimenko.
-Nel suo lungo viaggio, la Rosetta ha sfruttato gli impulsi gravitazionali favoriti dalla Terra (2005), per
-Marte (2007), per la Terra di nuovo (2007), per l'asteroide Steins (2008), di nuovo per la Terra (2009), e
-Finalmente, per l'asteroide Lutetia. Nel giugno 2011 la Rosetta è entrata nello spazio profondo, la parte più
-annoiato dal viaggio, e si mise a fare un po' di siesta fino a quando lo svegliarono il 20 gennaio 2014, dato che nell'agosto
-doveva iniziare le complicate manovre di avvicinamento alla cometa 67P. Dal maggio all'agosto 2014,
-Essendo già molto vicino alla lontana e piccola cometa, Rosetta ha dovuto lavorare duramente per acquisire dati del
-La sua superficie è stata analizzata in dettaglio per scegliere il campo di atterraggio.
-modulo Philae. La figura 1 mostra una fotografia della cometa fatta dalla sonda, e la confronta con un
-Campo di calcio1.
-Infine, dopo vari cambiamenti di orbita intorno alla cometa, e seguendo un percorso di collisione, le
-08:35 GMT del 12 novembre Rosseta ha lasciato il Philae, come schematizzato nella figura 2, da una
-altezza
-km
-5
-,
-22
+P1. La lunga escursione verso una cometa. Il 2 marzo 2004, dalla base di Kourou in Guyana francese, fu lanciata nello spazio la sonda spaziale Rosetta. Così ebbe inizio la straordinaria missione dell'Agenzia Spaziale Europea, uno degli obiettivi della quale era depositare il modulo Philae, che la sonda trasportava a bordo, sulla superficie della cometa 67P, scoperta nel 1969 dagli astronomi Klim Churyumov e Svetlana Gerasimenko. Nel suo lungo viaggio, Rosetta sfruttò le assistenze gravitazionali fornite dalla Terra (2005), da Marte (2007), di nuovo dalla Terra (2007), dall'asteroide Steins (2008), ancora dalla Terra (2009) e infine dall'asteroide Lutetia. Nel giugno 2011 Rosetta entrò nello spazio profondo, la parte più noiosa del viaggio, e si fece un bel pisolino finché non fu svegliata il 20 gennaio 2014, poiché in agosto doveva iniziare le complesse manovre di avvicinamento alla cometa 67P. Da maggio ad agosto 2014, essendo ormai molto vicina alla lontana e piccola cometa, Rosetta dovette lavorare sodo raccogliendo dati sulla cometa e effettuando rilievi dettagliati della sua superficie per scegliere il "campo di atterraggio" del proprio modulo Philae. Nella figura 1 è mostrata una fotografia della cometa scattata dalla sonda, e viene confrontata con un campo da calcio1. Infine, dopo diversi cambi di orbita attorno alla cometa e seguendo una traiettoria di impatto, alle 08:35 GMT del 12 novembre Rosetta lasciò "cadere" Philae, come è schematizzato nella figura 2, da un'altezza di 5,22 km.
 
-H
-e con una velocità iniziale
-cm/s
-0
-,
-18
+H y con una velocità iniziale di 0,18 cm/s
 
-iv
-- per quanto riguarda il cometa. Quasi sette ore dopo
-Philae ha raggiunto la superficie di 67P. Dopo la scessione del modulo, Rosetta ha cambiato rotta e è passata a
-un'orbita elliptica attorno al Sole, accompagnando la cometa. L'obiettivo è quello di raggiungere il
-perielio dell'orbita, e a dicembre la missione sarà considerata terminata.
-Al problema delle enormi difficoltà tecniche di questo tipo di missioni si deve aggiungere un'altra, la notevole difficoltà tecnica di questo tipo di missioni.
-il tempo che passa dal momento in cui un segnale radio viene emesso sulla Terra fino a quando viene ricevuto dalla sonda; o
-Al contrario.
+iv rispetto alla cometa. Sette ore dopo, Philae raggiunse la superficie di 67P. Dopo il distacco del modulo, Rosetta modificò la propria traiettoria e passò a un'orbita ellittica attorno al Sole, accompagnando la cometa. Si prevede che nell'agosto 2015 venga raggiunto il perielio dell'orbita e che a dicembre la missione sia considerata conclusa. Alle enormi difficoltà tecniche di questo tipo di missioni bisogna aggiungerne un'altra: il tempo considerevole che trascorre dal momento in cui un segnale radio viene trasmesso dalla Terra fino a quando viene ricevuto dalla sonda, o viceversa.
 a)
-Calcola il tempo,
-t
-, che ha tardato a raggiungere un segnale dalla Terra alla Rosetta quando era in
-Proximità della cometa, a distanza
-ua
-3,41
+Calcola il tempo, t, che impiegava un segnale a giungere dalla Terra a Rosetta quando questa si trovava in prossimità della cometa, a una distanza di 3,41 UA.
 
-D
-. (
-m)
-10
-50
-,1
-ua
-1
-11
+D . (m) 10 50 ,1 ua 1 11
 
 .
 
-1 Il campo di calcio è un'unità sempre più utilizzata nei media. È usato indistintamente come unità di
-lunghezza, superficie e anche volume! A questo passo, presto sostituirà l'antico metro e i suoi derivati. Tuttavia, nihil novum
-Sub sole, lo Stadio ( ) era un'unità di lunghezza dell'antica Grecia. L'equivalente alla lunghezza dello stadio Olimpico.
+1 Il "campo de futbol" è un'unità sempre più utilizzata nei media. Viene impiegata indistintamente come unità di lunghezza, di superficie e persino di volume! A questo ritmo, presto sostituirà il vecchio "metro" e i suoi derivati. Tuttavia, nihil novum sub sole: lo Stadio ( ) era un'unità di lunghezza dell'antica Grecia. Equivaleva alla lunghezza dello stadio di Olimpia.
 
-Fig. 1
- Atterraggio del Philae
-sulla cometa 67P
-Separazione
-di Philae
-Fig. 2
-L'Olimpiade di Fisica di Spagna
-Fase di ARAGON
-olimpiada_de_fisica.unizzare.es
-Come si vede in figura 1, la cometa 67P non assomiglia molto a una sfera, ma in fisica le
-I modelli sono di grande importanza per ottenere risultati approssimativi, e per elaborare questi modelli la
-l'immaginazione gioca un ruolo importante. Nel nostro caso, consideriamo che, in primo luogo, il
-La cometa è sferica, di massa.
-kg
-10
-0
-,1
-13
+Fig. 1 “Atterraggio” di Philae sulla cometa 67P Separazione di Philae Fig. 2 OLIMPIADE SPAGNOLA DI FISICA FASE D'ARAGONA olimpiada_de_fisica.unizar.es Come si può osservare nella figura 1, la cometa 67P non assomiglia molto a una sfera, ma in Fisica i “modelli” hanno un'importanza fondamentale per ottenere risultati approssimati, e per elaborare questi modelli l'immaginazione svolge un ruolo di rilievo. Nel nostro caso, considereremo che, in prima approssimazione, la cometa sia sferica, con massa di 10,1·10^13 kg.
 
-c
-M
-e densità
-3
-kg/m
-470
+c M y densità 3 kg/m 470
 
 c
 
-(dati ottenuti dal
-Rosseta).
+(dati ottenuti dallo stesso Rosseta).
 b)
-Con questo modello sferico, qual è il raggio della cometa,
-c
-R ?
+Con questo modello sferico, qual è il raggio della cometa, c R ?
 
-Oltre a quanto precede, potete utilizzare anche i seguenti dati:
+Oltre a quelli precedenti, d'ora in poi puoi utilizzare anche i seguenti dati:
 
-Massa della Terra:
-kg
-10
-5,97
-24
+Massa della Terra: kg 10 5,97 24
 
-T
-M
+T M
 
-Radio della Terra:
-m
-10
-6,37
-6
+Raggio della Terra: m 10 6,37 6
 
-T
-R
+T R
 
-Accelerazione della gravità sulla superficie terrestre:
-2
-m/s
-9,81
+Accelerazione di gravità sulla superficie della Terra: 2 m/s² 9,81
 
-T
-g
-.
+T g .
 c)
-Determina l'espressione analitica della velocità del Philae raggiungendo la superficie della cometa,
-f
-v
-, y
-Calcola il suo valore.
+Determina l'espressione analitica della velocità di Philae al raggiungimento della superficie della cometa, f v , e calcola il suo valore.
 d)
-Determina e calcola il rapporto tra l'accelerazione della gravità sulla superficie della Terra e la
-corrispondente alla superficie della cometa,
-c
-T g
-g
-/
-.
+Determina e calcola il rapporto tra l'accelerazione di gravità sulla superficie della Terra e quella corrispondente sulla superficie della cometa, c T g g / .
 e)
-Determina e calcola la velocità di uscita,
-e
-V, di un corpo lanciato dalla superficie della cometa 67P.
+Determina e calcola la velocità di fuga, e v , di un corpo lanciato dalla superficie della cometa 67P.
 
-L'atterraggio del Philae si è rivelato più complicato del previsto. I harmoni che dovevano fare sono falliti.
-Lo impiccano, non toccano la superficie del pianeta e il Philae rimbalza due volte fino a rimanere a riposo in un
-luogo inappropriato e oscuro. Infatti, la scarsa radiazione solare che gli arrivava fece che le sue batterie non fossero più in grado di funzionare.
-Potrebbero ricaricarsi come previsto e finirebbero presto. Anche se ha avuto tempo per trasmettere informazioni
-La cometa, molto preziosa, si addormentò di nuovo e rimase in attesa di risvegliarsi quando il 67P si è ripreso.
-Approcciatevi al sole. - Buona fortuna, Philae!
+L'"atterraggio" di Philae si è rivelato più complicato del previsto. Sono falliti i rampini che avrebbero dovuto immobilizzarlo non appena avesse toccato la superficie del pianeta, e Philae è rimbalzato due volte prima di fermarsi in un luogo inadatto e ombreggiato. Infatti, la scarsa radiazione solare che gli arrivava ha fatto sì che le sue batterie non potessero ricaricarsi come previsto e si esaurissero presto. Sebbene abbia avuto il tempo di trasmettere informazioni molto preziose dalla cometa 2, si è "addormentato" di nuovo e è rimasto in attesa di risvegliarsi quando la 67P si sarà avvicinata al Sole. Buona fortuna, Philae!
 
-2 Questa missione è stata dichiarata dalla prestigiosa rivista Science come la più importante scoperta scientifica dell'anno 2014.
-L'Olimpiade di Fisica di Spagna
-Fase di ARAGON
-olimpiada_de_fisica.unizzare.es
-P1 Soluzione
+2 Questa missione è stata dichiarata dalla prestigiosa rivista Science la scoperta scientifica più importante del 2014. OLIMPIADE SPAGNOLA DI FISICA FASE D'ARAGONA olimpiada_de_fisica.unizar.es P1 Soluzione
 a)
-I segnali inviati alla sonda sono onde elettromagnetiche che si diffondono alla velocità della
-luce,
-km/s
-10
-0
-,3
-8
+I segnali inviati alla sonda sono onde elettromagnetiche che si propagano alla velocità della luce, km/s 10 0 ,3 8
 
-c
-. Quindi il tempo che ci vuole per raggiungere un segnale da Terra a un luogo
-separato una distanza
-m
-10
-5,12
-ua
-3,41
-11
+c. Pertanto, il tempo che impiega un segnale per giungere dalla Terra a un luogo distante 10^5,12 UA 3,41 11 m
 
-D
-, es
+D, es
 
-c
-D
+c D t
+
+in m 4 , 28 s 10 71 ,1 3
+
 t
 
-in
-m
-4
-,
-28
-s
-10
-71
-,1
-3
-
- t
-
 b)
-Il volume della cometa, presumibilmente sferica, è
+Il volume della cometa, supposta sferica, è
 
-3
-3
-4
-c
-c
-c
-R
-M
-V
+3 3 4 c c c R M V
 
-3
-/1
-4
-3
+3 /1 4 3
 
-c
-c
-c
-M
-R
+c c c M R
 
-km
-7
-,1
+km 7,1
 
-c
-R
+c R
 
 (1)
 c)
-Il modulo Philae si allontana dalla Rosetta da un'altezza H e con una velocità iniziale
-iv , entrambi
-E' un'atmosfera che si trova in una zona molto conosciuta, e che cade verso la cometa sotto l'azione del suo campo gravitazionale. Chiamando m alla massa del
-La conservazione della sua energia meccanica implica
+Il modulo Philae si stacca da Rosetta da un'altezza H e con una velocità iniziale iv, entrambe note, e cade verso la cometa sotto l'azione del suo campo gravitazionale. Indicando con m la massa del modulo, la conservazione della sua energia meccanica implica
 
-c
-c
-f
-c
-c
-i
-R
-mM
-G
-v
-m
-R
-H
-mM
-G
-v
-m
+c c f c c i R mM G v m R H mM G v m
 
-2
-2
-2
-1
-2
-1
+2 2 2 1 2 1
 
 Da dove
 
-H
-R
-R
-GM
-v
-v
-c
-c
-c
-i
-f
-1
-1
-2
-2
-2
+H R R GM v v c c c i f 1 1 2 2 2
 
-Esprimendo G in funzione di gT, l'accelerazione della gravità sulla Terra,
-T
-T
-T
-M
-R
-g
-G
-/
-2
+Esprimendo G in funzione di gT, l'accelerazione di gravità sulla Terra, T T T M R g G / 2
 
-, si traduce
+, risulta
 
-2
-/1
-2
-2
-1
-1
-2
+2 /1 2 2 1 1 2
 
-H
-R
-R
-M
-M
-R
-g
-v
-v
-c
-c
-T
-c
-T
-T
-i
-f
+H R R M M R g v v c c T c T T i f
 
-m/s
-87
-,
-0
+m/s 87 , 0
 
-f
-v
+f v
 
 d)
-Le espressioni dell'accelerazione della gravità sulle superfici della cometa e della Terra sono:
-rispettivamente
+Le espressioni dell'accelerazione di gravità sulle superfici della cometa e della Terra sono, rispettivamente
 
-2c
-c
-c
-R
-M
-G
-g
+2c c c R M G g
 
- y
-2
-T
-T
-T
-R
-M
-G
-g
+y 2 T T T R M G g
 
-La relazione tra loro è
+Il rapporto tra loro è
 
-2
-2
-T
-c
-c
-T
-c
-T
-R
-R
-M
-M
-g
-g
+2 2 T c c T c T R R M M g g
 
-4
-10
-3
-,
-4
+4 10 3 , 4
 
-c
-T
-g
-g
+c T g g
 
 e)
-La velocità di uscita è quella che si dovrebbe stampare su un corpo per che, lanciato dalla superficie
-La distanza infinita raggiungibile con velocità zero, cioè con energia meccanica zero.
-Poiché questa energia deve essere conservata, deve essere anche nulla all'istante iniziale, cioè
+La velocità di fuga è quella che bisognerebbe imprimere a un corpo affinché, lanciato dalla superficie della cometa, raggiungesse una distanza infinita con velocità nulla, cioè con energia meccanica nulla. Poiché questa energia deve conservarsi, deve essere nulla anche nell'istante iniziale, cioè
 
-0
-2
-1
-2
+0 2 1 2
 
-c
-c
-e
-R
-mM
-G
-v
-m
+c c e R mM G v m
 
-c
-c
-e
-R
-M
-G
-v
-2
-2
+c c e R M G v 2 2
 
-2
-/1
-2
-2
+2 /1 2 2
 
-c
-T
-T
-c
-T
-e
-R
-R
-M
-M
-g
-v
- ,
-m/s
-88
-,
-0
+c T T c T e R R M M g v , m/s 88 , 0
 
-e
-v
-L'Olimpiade di Fisica di Spagna
-Fase di ARAGON
-olimpiada_de_fisica.unizzare.es
+e v OLIMPIADE SPAGNOLA DI FISICA FASE D'ARAGONA olimpiada_de_fisica.unizar.es
 
 
 <!--fig:start-->
 ![[_attachments/2015 primera_prueba_2015/2015 primera_prueba_2015_p2_f1.png]]
-Foto della cometa 67P da lontano
+*Fotografia della cometa 67P da lontano*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2015 primera_prueba_2015/2015 primera_prueba_2015_p2_f2.png]]
-*Separazione del Philae dal cometa*
+*Separazione di Philae dalla cometa*
 <!--fig:end-->
 
 **Topic:** [[Gravitation]], [[Newtonian Mechanics]], [[Astrophysics]]
@@ -1138,10 +834,14 @@ ARAGÓN REGIONAL ROUND olimpiada_de_fisica.unizar.es
 ![[_attachments/2015 primera_prueba_2015/2015 primera_prueba_2015_p2_f2.png]]
 *Separation of Philae from the comet*
 <!--fig:end-->
+**Topic:** [[Gravitation]], [[Newtonian Mechanics]], [[Astrophysics]]
+**Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
+**Objects:** [[Satellite (object)|Satellite]], [[Planet (object)|Planet]]
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2015 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,object/gas"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2015 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,object/gas,topic/thermodynamics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -1416,264 +1116,112 @@ olimpiada_de_fisica.unizar.es
 
 <div class="qlang-split" data-lang="it"></div>
 
-P2 scambi di calore.
-In inverno, quando una persona entra in un edificio attraverso una porta, si scambia aria tra il
-interno ed esterno. In questo problema cercheremo di stimare la perdita di energia termica in questo processo
-La porta è normale (a bisaglio) o rotatoria, ragionando con modelli molto semplici. In entrambi i casi,
-Ogni volta che qualcuno utilizza la porta, un certo volume di aria V a una temperatura
-int
-T
-E' fuori e
-è sostituito dallo stesso volume di aria fredda esterna, a temperatura
-int
-Ext
-T
-T
+P2 Scambi di calore. In inverno, quando una persona entra in un edificio attraverso una porta, si scambia aria tra l'interno e l'esterno. In questo problema cercheremo di stimare la perdita di energia termica in questo processo a seconda che la porta sia normale (a cerniera) o girevole, ragionando con modelli molto semplici. In entrambi i casi, ogni volta che qualcuno utilizza la porta, un certo volume V di aria a temperatura int T esce all'esterno ed è sostituito dallo stesso volume di aria fredda esterna, a temperatura int ext T T
 
 .
 a)
-Se si desidera che la temperatura
-int
-T
-Il sistema di calore di un'area è determinato dal punto di vista della temperatura del recinto.
-deve fornire il sistema di riscaldamento ogni volta che si utilizza la porta. Suppone che il calore specifico del
-l ' aria è c e la densità è .
-Considera che il calore specifico e la densità dell'aria sono
-K)
-J/(kg
-10
-0
-,1
-3
+Se si desidera che la temperatura int T del locale rimanga costante, determina l'energia termica Q che il sistema di riscaldamento deve fornire ogni volta che si utilizza la porta. Supponi che il calore specifico dell'aria sia c e che la sua densità sia . Da ora in poi, considera che il calore specifico e la densità dell'aria siano K) J/(kg 10 0 ,1 3
 
-c
- y
-3
-kg/m
-3,1
+c y 3 kg/m 3,1
 
-, e che le temperature esterne e interne sono
-K
-273
-Ext
-T
- y
-K
-295
-int
-T
-.
-Porta normale.
-Supponiamo che il tempo che la porta è aperta, ogni volta che qualcuno la apre per entrare o uscire, è
-s
-0,3
+, e che le temperature esterne e interne siano K 273 ext T e K 295 int T. Porta normale. Supponiamo che il tempo in cui la porta è aperta, ogni volta che qualcuno la apre per entrare o uscire, sia s 0,3
 
-e che l'aria fredda entra attraverso un'area efficace
-2
-m
-8,1
+e che l'aria fredda entra attraverso un'area efficace di 2 m 8,1
 
-S
-con velocità
-s/
-m
-0
-,
-2
+S con una velocità s/m 0,2
 
-v
-.
+v .
 b)
-Determina il volume di aria fredda, V, che entra nel recinto nel tempo. Calcola il suo valore.
+Determina il volume di aria fredda, V, che entra nel locale nel corso del tempo . Calcola il suo valore.
 c)
-Calcola l'energia termica, Q, che deve essere fornita per mantenere costante la temperatura
-int
-T
-della
-- Il recinto ogni volta che si apre la porta. Esprime il risultato in J e in kW h.
-Porta rotante.
-Considerate ora una porta rotatoria come la foto di cui alla figura 1, e si
-Schematizza la figura 2. Il radio della porta è
-m
-0
-,1
+Calcola l'energia termica, Q, che occorre fornire per mantenere costante la temperatura interna T dell'ambiente ogni volta che la porta viene aperta. Esprimi il risultato in J e in kWh. Porta girevole. Consideriamo ora una porta girevole come quella mostrata nella fotografia della figura 1 e schematizzata nella figura 2. Il raggio della porta è 0,1 m.
 
-r
-e la sua altezza è
-m
-30
-,
-2
+r y su altura è m 30, 2
 
-h
-. Considera che i tre
-Se la temperatura è uguale all'esterno, i settori cilindrici rappresentati in bianco nella figura 2 sono a temperatura uguale.
+h. Si consideri che i tre settori cilindrici rappresentati in bianco nella figura 2 sono alla stessa temperatura dell'esterno.
 d)
-Supponiamo che la porta ruota solo l'angolo necessario per consentire il passaggio di una persona, come indicato
-con le frecce della figura 2. Calcola il volume V di aria fredda che entra all'interno quando la porta
-Fa' quel giro.
+Supponi che la porta ruoti solo dell'angolo necessario per consentire il passaggio di una persona, come indicato dalle frecce nella figura 2. Calcola il volume V di aria fredda che entra all'interno quando la porta compie tale rotazione.
 e)
-Determina l'energia termica, Q , che è necessaria per mantenere la temperatura interna del
-- Il recinto. Esprime il risultato in J e in kW h.
+Determina l'energia termica, Q, che è necessario fornire per mantenere la temperatura interna dell'ambiente. Esprimi il risultato in J e in kWh.
 
-Tint
-Text
-Fig. 2
-Fig. 1
-L'Olimpiade di Fisica di Spagna
-Fase di ARAGON
-olimpiada_de_fisica.unizzare.es
-P2 Soluzione
+Tinta testo Fig. 2 Fig. 1 OLIMPIADE SPAGNOLA DI FISICA FASE D'ARAGONA olimpiada_de_fisica.unizar.es P2 Soluzione
 
 a)
-Un cambiamento T
+Un cambio T
 
-di una temperatura di un sistema di massa m e di calore specifico c richiede un trasferimento
-di energia termica data da
+La variazione della temperatura di un sistema di massa m e calore specifico c richiede un trasferimento di energia termica dato da
 
-T
-c
-m
-Q
+T c m Q
 
-Se è la densità e V è il volume del sistema, si deve
+Se ρ è la densità e V è il volume del sistema, si ha che
 
-V
-m
+V m
 
-In questo caso, quindi,
+Pertanto, nel nostro caso
 
-Ext
-int
-T
-T
-c
-V
-Q
+ext int T T c V Q
 
 (1)
 b)
-La figura 3 mostra che se S è la sezione attraverso la quale entra l'intervallo di
-aria fredda a velocità v, volume di aria V che attraversa tale superficie
-per un po ' è
+Osservando la figura 3, si deduce facilmente che, se S è la sezione attraverso cui entra l'aria fredda con una velocità v, il volume d'aria V che attraversa tale superficie nel corso di un certo tempo è
 
-S
-v
-V
+S v V
 
-Con i dati della frase, e esprimendo il risultato con solo due cifre
-significativi, dato che i dati hanno questa precisione a due cifre,
+Con i dati forniti nel testo, e esprimendo il risultato con sole due cifre significative, poiché i dati hanno questa precisione di due cifre,
 
-3
-m
-11
+3 m 11
 
 V
 
 c)
-Substituendo in (1) il volume precedente e i dati della frase, si ottiene
+Sostituendo in (1) il volume precedente e i dati dell'enunciato, si ottiene
 
-J
-10
-1,3
-5
+J 10 1,3 5
 
 Q
 
-Come
-J
-10
-6
-,3
-s
-3600
-J/s
-1000
-h
-kW
-1
-6
+Come J 10 6,3 s 3600 J/s 1000 h kW 1 6
 
-, o viceversa,
-h
-kW
-10
-78
-,2
-J
-1
-7
+, o viceversa, h kW 10 78 ,2 J 1 7
 
 , allora
 
-h
-kW
-10
-6
-,8
-2
+h kW 10 6 ,8 2
 
 Q
 
 d)
-Considerando la figura 2, l'angolo che deve girare la porta per un'accesso all'interno è di
-180o. In questo caso, il volume V di aria fredda che sarà stato introdotto è quello di mezzo cilindro di
-radius r e altezza h
+Osservando la figura 2, l'angolo di cui la porta deve ruotare affinché una persona possa accedere all'interno è di 180°. Di conseguenza, il volume V di aria fredda che sarà stata introdotta è quello di mezzo cilindro di raggio r e altezza h.
 
-h
-r
-V
-2
-2
-1
+h r V 2 2 1
 
-3
-m
-6,3
+3 m 6,3
 
 V
 
 e)
-Con questo volume V e tenendo conto di nuovo (1), si ottiene
+Con questo volume V e tenendo di nuovo conto di (1), si ottiene
 
-J
-10
-0
-1
-5
+J 10 0 1 5
 
-,
-Q
- ,
-h
-kW
-10
-9
-2
-2
+, Q , h kW 10 9 2 2
 
-,
-Q
+, Q
 
-Si noti che, con il modello considerato, le perdite di calore dovute all'ingresso di una persona sono
-La struttura è molto più piccola con un sistema di rotazione che con un sistema convenzionale.
+Si noti che, con il modello considerato, le perdite di calore dovute all'ingresso di una persona sono sensibilmente inferiori con una porta girevole rispetto a una porta convenzionale.
 
-Fig. 3
-S
+Fig. 3 S
 
-v
-L'Olimpiade di Fisica di Spagna
-Fase di ARAGON
-olimpiada_de_fisica.unizzare.es
+v OLIMPIADE SPAGNOLA DI FISICA FASE D'ARAGONA olimpiada_de_fisica.unizar.es
 
 
 <!--fig:start-->
 ![[_attachments/2015 primera_prueba_2015/2015 primera_prueba_2015_p5_f3.png]]
-*Foto di porta rotante reale*
+*Fotografia di una porta girevole reale*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2015 primera_prueba_2015/2015 primera_prueba_2015_p5_f4.png]]
-*Schema porta rotante con T_int e T_ext*
+*Schema della porta girevole con T_int e T_ext*
 <!--fig:end-->
 
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
@@ -1843,10 +1391,14 @@ ARAGON REGIONAL ROUND olimpiada_de_fisica.unizar.es
 ![[_attachments/2015 primera_prueba_2015/2015 primera_prueba_2015_p5_f4.png]]
 *Sketch of revolving door with T_int and T_ext*
 <!--fig:end-->
+**Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
+**Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Physical Modeling (metodo)|Physical Modeling]], [[Continuity Equation (metodo)|Continuity Equation]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Gas (object)|Gas]]
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2015 — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,object/mirror,object/photon,object/atom"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2015 — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,object/mirror,object/photon,object/atom,topic/oscillations-e-waves,topic/wave-optics,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -2281,6 +1833,10 @@ Il risultato che appare sullo schermo della calcolatrice è 1 013 970,90595. Ma 
 ![[_attachments/2015 primera_prueba_2015/2015 primera_prueba_2015_p10_f9.png]]
 *Spettro modi emessi, Fig. 5*
 <!--fig:end-->
+**Topic:** [[Oscillations & Waves]], [[Wave Optics]], [[Modern-Quantum Physics]]
+**Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Superposition Principle (metodo)|Superposition Principle]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Mirror (object)|Mirror]], [[Photon (object)|Photon]], [[Atom (object)|Atom]]
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -2399,3 +1955,7 @@ m ≈ 1,013,971
 ![[_attachments/2015 primera_prueba_2015/2015 primera_prueba_2015_p10_f9.png]]
 *Emitted mode spectrum, Fig. 5*
 <!--fig:end-->
+**Topic:** [[Oscillations & Waves]], [[Wave Optics]], [[Modern-Quantum Physics]]
+**Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Superposition Principle (metodo)|Superposition Principle]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Mirror (object)|Mirror]], [[Photon (object)|Photon]], [[Atom (object)|Atom]]

@@ -73,41 +73,36 @@ di lunghezza 50 cm, carta per asciugarsi le mani.
 **Topic:** [[Fluid Mechanics]], [[Oscillations & Waves]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Error Propagation (competenza)|Error Propagation]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1VaANEOQY3P5Qn_aG6w_SzNCoCUAnCkVG/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1_dpHvz0NjAjh1NVN3VJ6EyO1HBh4zoxQ/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-PHYSICS OLYMPIAD 2003
-Experimental test: time available 3 1/2 h, maximum score 200 points
-FLOATING OF A TEST TUBE IMMERSED IN WATER
+2003 Physics Olympiad Experimental Test: available time 3½ h, maximum score 200 points FLOATING OF A TEST TUBE IMMERSED IN WATER
 
-Study the system consisting of a container full of water and a test tube, made of glass or metal, weighted with a certain number of steel balls, answering the questions below. Always keep in mind experimental errors, even in your answers.
+Study the system consisting of a container full of water and a test tube—made of glass or metal—weighted with a certain number of steel balls, and answer the questions given below. Always bear experimental errors in mind, even in your answers.
 
-(A1) Determine the minimum number no of balls that must be introduced into the test tube for it to float vertically. If the number of balls n is less than no (but not too much!) the test tube floats, motionless, in an oblique position: explain the reason for this behavior, also using a graphical schematic.
+(A1) Determine the minimum number no of small spheres that must be introduced into the test tube so that it floats vertically. If the number of small spheres n is less than no (but not too much!), the test tube floats, stationary, in an inclined position: explain why it behaves this way, also using a graphical schematic.
 
- (A2) Determine experimentally the relationship between the immersion depth h of the test tube and the number n of steel balls introduced into the test tube, with n > no; report the values thus obtained in an h(n) graph. Show that the above relationship can also be derived theoretically, based on the laws of hydrostatics.
+(A2) Experimentally determine the relationship between the immersion depth h of the test tube and the number n of steel balls introduced into the test tube, with n > no; plot the values thus obtained on a graph of h(n). Show that the aforementioned relationship can also be derived theoretically on the basis of the laws of hydrostatics.
 
- (A3) At this point you can determine the mass of the test tube and the mass of a single steel ball, both in grams. Describe the main causes of error that influence the two above values, evaluating at least qualitatively their influence.
+(A3) At this point, you can determine the mass of the test tube and the mass of a single steel ball, both in grams. Describe the main sources of error that affect the two values mentioned above, assessing their influence at least qualitatively.
 
 (B1) If the test tube is displaced by an amount x (upward or downward) relative to its equilibrium position O (with n > no), what is the expression for the restoring force F acting on it?
 
-(B2) Based on the above expression and neglecting the presence of any other forces, write the equation of motion of the test tube when it is released from rest with zero initial velocity at a distance xo from O.
+(B2) Based on the above expression and ignoring the presence of any other forces, write the equation of motion for the test tube when it is released from rest at a distance xo from O.
 
-(C1) Releasing the test tube as described in point (B2), observation of its motion suggests a well-defined periodicity. Experimentally check whether the oscillations are isochronous, that is, whether the "period" depends or not on the amplitude, for a certain total mass of your choice (with n > no).
+(C1) When the test tube is released as described in point (B2), observation of its motion suggests a well-defined periodicity. Experimentally verify whether the oscillations are isochronous—that is, whether the “period” depends on or does not depend on the amplitude—for a given total mass of your choice (with n > no).
 
-(C2) Assuming isochronism holds, compare the values of the "periods" obtained by varying the total mass with those that can be derived theoretically based on the theoretical model you developed in points (B1) and (B2).
+(C2) Assuming isochronism holds, compare the values of the “periods” obtained by varying the total mass with those that can be derived theoretically on the basis of the theoretical model you developed in points (B1) and (B2).
 
-MATERIALS AVAILABLE
-- tap water at room temperature in a transparent cylindrical container.
-- small metal tube; graduated scale in mm;
--
-40 / 50 steel balls, all identical to one another;
-- copper wire having a diameter of 0.2 mm and a length of about half a meter (used to measure the diameter of the test tube);
-- manual stopwatch to the hundredth of a second;
--
-3 sheets of graph paper, pencil, strip of adhesive tape; scissors, 50 cm drawing ruler, paper for drying hands.
+MATERIALS AVAILABLE: tap water at room temperature in a transparent cylindrical container. A small metal tube; a graduated scale in mm; - 40/50 steel balls, all identical to one another; copper wire with a diameter of 0.2 mm and a length of about half a metre (used to measure the diameter of the test tube); a manual stopwatch accurate to hundredths of a second; - 3 sheets of graph paper, a pencil, a strip of adhesive tape; scissors, a 50 cm drawing ruler, paper towels.
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1_dpHvz0NjAjh1NVN3VJ6EyO1HBh4zoxQ/view)
+**Topic:** [[Fluid Mechanics]], [[Oscillations & Waves]]
+**Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Graph Linearization (metodo)|Graph Linearization]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Error Propagation (competenza)|Error Propagation]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1VaANEOQY3P5Qn_aG6w_SzNCoCUAnCkVG/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1_dpHvz0NjAjh1NVN3VJ6EyO1HBh4zoxQ/view)

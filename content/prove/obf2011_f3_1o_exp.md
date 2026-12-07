@@ -176,7 +176,7 @@ specific.
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2011 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Elettromagnetismo,object/resistor,object/battery"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2011 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Elettromagnetismo,object/resistor,object/battery,topic/circuits,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -381,78 +381,38 @@ ESPAÇO PARA RASCUNHO
 
 <div class="qlang-split" data-lang="it"></div>
 
-05) La durata di questa prova è di due ore e trenta minuti, e l'alunno deve rimanere nell'aula per almeno novanta minuti.
-3a fase – Prova Sperimentale
-Prova per gli alunni del 1o anno
-2
-KIT SPERIMENTALE: 1 – Multimetro digitale DT830B; 2 – Due cavi (rosso e nero) con connettori banana e a coccodrillo; 3 – Insieme di 5 resistori saldati a un supporto per il collegamento della batteria; 4 – Batteria.
+05) La durata di questa prova è di due ore e trenta minuti; lo studente deve rimanere in aula per no
+Minimo novanta minuti. 3ª fase – Prova sperimentale. Prova per gli alunni del 1st Year. 2 KIT SPERIMENTALE: 1 – Multimetro digitale DT830B; 2 – Due cavi (rosso e nero) con connettori a banana e morsetti a coccodrillo; 3 – Set di 5 resistori saldati a un supporto per il collegamento della batteria; 4 – Batteria.
 
-1
-4
-3
-2
+1 4 3 2
 
-Manipolazione corretta dei cavi e dell'insieme di resistori: NON TIRARE I CAVI PER IL FILO. Procedere come indicato nelle figure sottostanti sempre con molta attenzione.
+Manipolazione corretta dei cavi e del gruppo di resistori: NON TIRARE I CAVI PER IL FILO. Procedere come indicato nelle figure sottostanti, sempre con molta cautela.
 
-Connettore banana
-Connettore a coccodrillo
+Connettore banana Connettore a coccodrillo
 
-Manipolare l'insieme di resistori con attenzione per non danneggiare le saldature (non piegare l'insieme di resistori). Collegare la batteria all'insieme solo quando richiesto, prestando molta attenzione nel collegarla.
+Manipola il manipolo o il gruppo di resistori con cautela per non danneggiare le saldature (non piegare il gruppo di resistori). Collega la batteria al gruppo solo quando ti viene richiesto, facendo molta attenzione durante il collegamento.
 
-Collegamento dei cavi al multimetro: Usare lo schema indicato di seguito – collegare i plug banana come indicato.
-Prestare molta
+Collegamento dei cavi al multimetro: utilizzare lo schema indicato di seguito – collegare le spine a banana come indicato. Prestare molta
 
-Connettore banana rosso
-Connettore banana nero
-3
-PARTE I – MISURA DELLA DIFFERENZA DI POTENZIALE DELLA BATTERIA
+Connettore banana rosso Connettore banana nero 3 PARTE I – MISURA DELLA DIFFERENZA DI POTENZIALE DELLA BATTERIA
 
-Mettere i cavi nel multimetro come indicato nelle istruzioni precedenti. Molta attenzione in questa procedura.
+Collega i cavi al multimetro come indicato nelle istruzioni precedenti. Fai molta attenzione in questa procedura.
 
 a) Identificazione delle scale del multimetro
 
-Con il multimetro in mano trascrivere sul quaderno di risoluzione tutte le scale indicate sul selettore per il potenziale elettrico (V) e la resistenza elettrica $(\Omega$).
-Esempio per la scala di 20V:
+Con il multimetro in mano, trascrivi sul quaderno delle soluzioni tutte le scale indicate sul selettore per la tensione elettrica (V) e la resistenza elettrica $(\Omega$). Esempio per la scala da 20 V:
 
 b) Misura della differenza di potenziale della batteria.
 
-Seleziona la scala 20 V (a sinistra della posizione "off" – come indicato nella figura precedente). Misura la differenza di potenziale della batteria collegando i fili ai terminali e seguendo la convenzione indicata in precedenza.
-Indica ed evidenzia il risultato sul quaderno delle risposte. Inverti i fili e misura nuovamente il valore indicato sul display e trascrivilo sul quaderno delle soluzioni.
+Selezionare la scala 20 V (a sinistra della posizione "off", come indicato nella figura precedente). Misurare la differenza di potenziale della batteria collegando i fili ai terminali e seguendo la convenzione indicata in precedenza. Indicare e evidenziare il risultato nel quaderno delle risposte. Invertire i fili, misurare di nuovo il valore indicato sul display e trascriverlo nel quaderno delle soluzioni.
 
 PARTE II – MISURE DI RESISTENZA ELETTRICA
 
-Seleziona la scala 20 $k\Omega$ con il selettore del multimetro.
-R1
-R2
-R3
-R4
-R5
-1
-2
-3
-4
-5
-6
-Rosso
-Nero
-Rappresentazione
-R1
-R2
-R3
-R4
-R5
-1
-2
-3
-4
-5
-6
+Selezionare la scala 20 $k\Omega$ con il selettore del multimetro. R1 R2 R3 R4 R5 1 2 3 4 5 6 Rosso Nero Rappresentazione R1 R2 R3 R4 R5 1 2 3 4 5 6
 
-Misura le resistenze elettriche tra i punti indicati nella tabella sottostante (secondo la rappresentazione della figura precedente). Trascrivi la tabella sottostante sul quaderno delle soluzioni.
+Misuri le resistenze elettriche tra i punti indicati nella tabella sottostante (in conformità con la rappresentazione della figura precedente). Trascriva la tabella sottostante nel quaderno delle soluzioni.
 
-Punti
-Resistenza $(k\Omega$)
-1-2 (R1)
+Punti Resistenza $(k\Omega$) 1-2 (R1)
 
 2-3(R2)
 
@@ -466,19 +426,15 @@ Resistenza $(k\Omega$)
 
 $(1k\Omega$ = $1000\Omega$)
 
-a) Fai la somma di tutte le resistenze (R1 +....+ R5). Confronta il valore ottenuto con la somma con il valore della resistenza RT. Concludi.
+a) Calcoli la somma di tutte le resistenze (R1 +....+ R5). Confronti il valore ottenuto con la somma con il valore della
+Resistenza RT. Concludi.
 
-b) Supponi che l'insieme di 5 resistori formi un unico materiale di resistenza totale RT e lunghezza L=10cm. Determina il valore della grandezza H = RT/L. Supponendo che tutti i resistori siano uguali in dimensione, qual è il valore della resistenza per ciascun resistore ottenuta da H. Confronta il valore con i valori della tabella e concludi.
-4
-PARTE III – MISURE DI DIFFERENZA DI POTENZIALE ELETTRICO (POTENZIALE)
+b) Si supponga che l'insieme di 5 resistori formi un materiale unico con resistenza totale RT e lunghezza
+de L=10 cm. Determina il valore della grandezza H = RT/L. Supponendo che tutti i resistori siano uguali per dimensioni, qual è il valore della resistenza per ciascun resistore ottenuto tramite H? Confronta il valore con i valori della tabella e trai una conclusione. 4 PARTE III – MISURE DELLA DIFFERENZA DI POTENZIALE ELETTRICO (POTENZIALE)
 
-Colleghi la batteria all'insieme di resistori (faccia molta attenzione). C'è solo un modo per collegare la batteria alla spina. Metta il selettore del multimetro su 20 V. Misuri le differenze di potenziale elettrico (potenziale)
-tra i punti indicati nella tabella sottostante (secondo la rappresentazione della figura del punto precedente).
-Trascriva la tabella seguente sul quaderno di risoluzione.
+Colleghi la batteria all'insieme di resistori (faccia molta attenzione). C'è un solo modo per collegare la batteria alla spina. Porti il selettore del multimetro su 20 V. Misuri le differenze di potenziale elettrico (potenziale) tra i punti indicati nella tabella sottostante (in accordo con la rappresentazione della figura dell'elemento precedente). Trascriva la tabella seguente nel quaderno delle soluzioni.
 
-Punti
-Differenza di Potenziale (V)
-1-2 (V12)
+Punti di differenza di potenziale (V) 1-2 (V12)
 
 2-3(V23)
 
@@ -490,150 +446,79 @@ Differenza di Potenziale (V)
 
 1-6(VT)
 
-a) Sommi tutti i valori per le differenze di potenziale (V12 +....+ V56). Confronti il valore ottenuto dalla somma con il valore del potenziale tra i punti 1-6 VT. Concluda.
+a) Somma tutti i valori delle differenze di potenziale (V12 +....+ V56). Confronta il valore ottenuto dalla somma.
+Calcola il valore del potenziale tra i punti 1-6 VT. Concludi.
 
-b) Secondo la legge di Ohm la corrente i che circola in un resistore è data dal rapporto ݅ൌ
-௏ೌ್
-ோ. Con i valori ottenuti nella Parte II e nella Parte III (punto a) compili la seguente tabella (la trascriva sul quaderno di risoluzione).
-Calcoli la corrente.
+b) Secondo la legge di Ohm, la corrente i che circola in un resistore è data dal rapporto ݅ൌ
+௏ೌ್ ோ. Con i valori ottenuti nella Parte II e nella Parte III (punto a), compila la seguente tabella (trascrivila nel quaderno delle soluzioni). Calcola la corrente.
 
-Resistenza $(k\Omega$)
-Potenziale (V)
-Corrente (A)
-R1
-V12
+Resistenza $(k\Omega$) Tensione (V) Corrente (A) R1 V12
 
-R2
-V23
+R2 V23
 
-R3
-V34
+R3 V34
 
-R4
-V45
+R4 V45
 
-R5
-V56
+R5 V56
 
-RT
-VT
+RT VT
 
-A partire dai risultati della tabella precedente tragga le sue conclusioni sul valore della corrente i ottenuta.
+Sulla base dei risultati della tabella precedente, trai le tue conclusioni sul valore della corrente i ottenuta.
 
 PARTE IV – RAPPRESENTAZIONE GRAFICA
 
-a) Divida il quadrettato in due parti uguali. Nella parte superiore trascriva la tabella sottostante con i risultati ottenuti nella Parte II e nella Parte III (non ripeta le misure).
+a) Divida la griglia in due parti uguali. Nella parte superiore, trascriva la tabella sottostante a dos
+Risultati ottenuti nella Parte II e nella Parte III (non effettuare di nuovo le misurazioni).
 
-Resistenza $(k\Omega$)
-Differenza di Potenziale (V)
-R12
-V12
-R13
-V13
-R14
-V14
-R15
-V15
-R16
-V16
+Resistenza $(k\Omega$) Differenza di potenziale (V) R12 V12 R13 V13 R14 V14 R15 V15 R16 V16
 
-b) Usando i risultati della tabella precedente (Parte IV a).
+b) Utilizzando i risultati della tabella precedente (Parte IV a).
 
-Nella parte inferiore dell'altra metà del reticolo traccia un grafico del potenziale in funzione della resistenza usando i valori ottenuti. Indica i valori e le scale degli assi.
+Nella parte inferiore dell'altra metà della griglia, traccia un grafico del potenziale in funzione della resistenza utilizzando i valori ottenuti. Indica i valori e le scale degli assi.
 
-TERMINE DELL'ESERCITAZIONE: Verifica tutto il materiale fornito. Rimuovi con cura i cavi banana-coccodrillo dal multimetro e metti il selettore su "off". Rimuovi con molta cura la batteria dal supporto dei resistori.
-Se hai bisogno di aiuto chiedi al commissario. Consegna tutto il materiale e il quaderno delle soluzioni debitamente compilato con il tuo nome al commissario.
-5
-________________________________________________________________________________________
-SPAZIO PER LA BRUTTA COPIA
-6
+TERMINE DELLA PRATICA: Verificare tutto il materiale fornito. Rimuovere con cautela i cavi banana-alligatore dal multimetro e portare l'interruttore selettore su "off". Rimuovere la batteria dal supporto delle resistenze con molta cautela. Se si ha bisogno di aiuto, chiedere all'esaminatore. Consegnare all'esaminatore tutto il materiale e il quaderno delle soluzioni, debitamente compilato con il proprio nome. 5 ________________________________________________________________________________________ SPAZIO PER BOZZE 6
+
+**Topic:** [[Circuits]], [[Electrostatics]]
+**Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Graph Linearization (competenza)|Graph Linearization]]
+**Objects:** [[Resistor (object)|Resistor]], [[Battery (object)|Battery]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1Eb-J8v-6fER84sSPaR3MSwV84RjluebM/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-05) The duration of this test is two hours and 30 minutes and the student must remain in the room for at least two weeks.
-at least 90 minutes.
-Phase 3  Experimental testing
-Test for first year students
-2
-EXPERIMENT KIT: 1  Digital multimeter DT830B; 2  Two cables (red and black) with connectors
-banana and jacaré; 3  Set of 5 resistors welded to a battery connection holder; 4  Battery.
+05) The duration of this exam is two hours and thirty minutes, and the student must remain in the room for no
+A minimum of ninety minutes. 3rd Phase – Experimental Test: Test for 1st-Year Students. 2 EXPERIMENTAL KIT: 1 – DT830B digital multimeter; 2 – Two cables (red and black) with banana plugs and alligator clips; 3 – Set of 5 resistors soldered to a holder for connecting the battery; 4 – Battery.
 
-1
-4
-3
-2
+1 4 3 2
 
-Correct handling of cables and resistance assembly: DO NOT pull the cables through the fiber. Continue as follows:
-The following figures are always very carefully shown.
+Correct handling of the cables and resistor assembly: DO NOT PULL THE CABLES BY THE WIRE. Proceed as indicated in the figures below, always with great care.
 
-Other, of a kind used for the manufacture of goods
-Connector jack
+Banana connector Alligator clip connector
 
-Handle the resistor assembly carefully so as not to damage the welds (do not fold the resistor assembly
-resistance). Only connect the battery to the unit when requested, taking great care to
-connect it.
+Handle the resistor assembly with care to avoid damaging the solder joints (do not bend the resistor assembly). Connect the battery to the assembly only when instructed, taking great care when connecting it.
 
-Connecting the cables to the multimeter: Use the pattern below  connect the banana plugs as indicated.
-Take too much
+Connecting the cables to the multimeter: Use the standard indicated below – connect the banana plugs as indicated. Be very
 
-Other, of a kind used for the manufacture of goods
-Red
-Other, of a kind used for the manufacture of goods
-black
-3
-Part I  Measurement of the difference in battery potential
+Red banana plug Black banana plug 3 PART I – MEASUREMENT OF THE BATTERY POTENTIAL DIFFERENCE
 
-Place the cables on the multimeter as indicated in the previous instructions. Be careful with this one.
-The procedure.
+Connect the cables to the multimeter as indicated in the previous instructions. Be very careful during this procedure.
 
-(a) Identification of the multi-meter scales
+a) Identification of the multimeter scales
 
-With the multi-meter in hand, transcribe in the resolution book all the scales indicated in the selector
-for electrical potential (V) and electrical resistance $(\Omega$).
-Example for the 20V scale:
+With the multimeter in hand, record in the solutions notebook all the ranges indicated on the selector for electrical potential (V) and electrical resistance $(\Omega$). Example for the 20V range:
 
-(b) Measurement of the difference in battery capacity.
+b) Measurement of the battery's potential difference.
 
-Select the 20 V scale (left of the position off  as shown in the figure above). Measure the Difference
-the battery capacity by connecting the wires to the terminals and following the convention indicated above.
-Please indicate and highlight the result in the answer book. Invert the wires and measure again the value indicated
-on the display and transcribe it into the resolution book.
+Select the 20 V scale (to the left of the "off" position—as indicated in the previous figure). Measure the battery's potential difference by connecting the wires to the terminals and following the convention indicated earlier. Indicate and highlight the result in the answer booklet. Reverse the wires and measure again the value shown on the display, then record it in the solution booklet.
 
-Part II  Measures for electrical resistance
+PART II – ELECTRICAL RESISTANCE MEASUREMENTS
 
-Select the scale 20 $k\Omega$ with the multimeter selector.
-R1
-R2
-R3
-R4
-R5
-1
-2
-3
-4
-5
-6
-Red
-Black
-Representation of the
-R1
-R2
-R3
-R4
-R5
-1
-2
-3
-4
-5
-6
+Select the 20 $k\Omega$ scale using the multimeter selector. R1 R2 R3 R4 R5 1 2 3 4 5 6 Red Black Representation R1 R2 R3 R4 R5 1 2 3 4 5 6
 
-Measure the electrical resistance between the points in the table below (according to the representation
-of the previous figure). Transcribe the table below to the resolution book.
+Measure the electrical resistances between the points indicated in the table below (in accordance with the representation in the previous figure). Transfer the table below into the solution booklet.
 
-Points
-Resistência $(k\Omega$)
-1-2 (R1)
+Resistance Points $(k\Omega$) 1-2 (R1)
 
 2-3(R2)
 
@@ -647,24 +532,15 @@ Resistência $(k\Omega$)
 
 $(1k\Omega$ = $1000\Omega$)
 
-(a) Sum all the resistors (R1 +....+R5). Compare the sum to the value of the
-The following is the list of the following: Finish it.
+a) Add up all the resistances (R1 +....+ R5). Compare the value obtained from the sum with the value of the
+RT resistance. Conclude.
 
-(b) Suppose that the set of 5 resistors forms a single material with total resistance RT and length
-de L=10cm. Determine the value of the magnitude H = RT/L. Assuming all resistors are equal in
-size as the resistance value for each resistor obtained by H. Compare the value to the values of
-table and close.
-4
-Part III  Measures for the difference in electrical potential (POTENCIAL)
+b) Suppose that the set of 5 resistors forms a single material with total resistance RT and length
+de L=10 cm. Determine the value of the quantity H = RT/L. Assuming all resistors are the same size, what is the resistance value for each resistor obtained from H? Compare the value with the values in the table and draw a conclusion. 4 PART III – MEASUREMENTS OF ELECTRIC POTENTIAL DIFFERENCE (POTENTIAL)
 
-Connect the battery to the resistor assembly (be very careful). There's only one way to connect the
-I'm going to plug the battery. Put the multi-meter selector on 20 V. Measure the difference in electric potential (potential)
-between the points shown in the table below (as shown in the figure above).
-Transcribe the following table in the resolution book.
+Connect the battery to the resistor assembly (be very careful). There is only one way to connect the battery to the plug. Set the multimeter selector to 20 V. Measure the electrical potential differences (potential) between the points indicated in the table below (according to the representation in the figure from the previous item). Transfer the following table into the solution notebook.
 
-Points
-The difference in potential (V)
-1-2 (V12)
+Potential Difference Points (V) 1-2 (V12)
 
 2-3(V23)
 
@@ -676,69 +552,38 @@ The difference in potential (V)
 
 1-6(VT)
 
-(a) Sum all values for potential differences (V12 +....+ V56). Compare the amount of the sum
-with the potential value between points 1 to 6 VT. Finish it.
+a) Sum all the values for the potential differences (V12 +....+ V56). Compare the value obtained from the sum.
+With the value of the potential between points 1–6 VT. Conclude.
 
-(b) According to Ohm's law the current i circulating in a resistor is given by the ratio ൌ
-௏ೌ್
-ோ. With the values
-The following table is provided for in Part II and Part III (item a) (transcribe it into the Resolution book).
-Calculate the current.
+b) According to Ohm's law, the current i flowing through a resistor is given by the ratio i =
+௏ೌ್ ோ. Using the values obtained in Part II and Part III (item a), compile the following table (copy it into the solution booklet). Calculate the current.
 
-Resistencia $(k\Omega$)
-The following is the list of the following:
-Current (A)
-R1
-V12
+Resistance $(k\Omega$) Potential (V) Current (A) R1 V12
 
-R2
-V23
+R2 V23
 
-R3
-V34
+R3 V34
 
-R4
-V45
+R4 V45
 
-R5
-V56
+R5 V56
 
-RT
-VT
+RT VT
 
-From the results of the table above, draw your conclusions on the current value i obtained.
+Based on the results from the previous table, draw your own conclusions regarding the value of the current i obtained.
 
-Part IV  Graphic representation
+PART IV – GRAPHICAL REPRESENTATION
 
-(a) Divide the balance sheet into two equal parts. At the top, transcribe the table below the
-results obtained in Part II and Part III (do not take the measures again).
+a) Divide the grid into two equal parts. In the upper part, copy the table below, the of the
+Results obtained in Part II and Part III (do not take the measurements again).
 
-Resistencia $(k\Omega$)
-The difference in potential (V)
-R12
-V12
-R13
-V13
-R14
-V14
-R15
-V15
-R16
-V16
+Resistance $(k\Omega$) Potential Difference (V) R12 V12 R13 V13 R14 V14 R15 V15 R16 V16
 
-(b) Using the results of the previous table (Part IV (a).
+b) Using the results from the previous table (Part IV a).
 
-At the bottom of the other half of the quadrangle, draw a graph of the potential as a function of the resistance.
-using the values obtained. Indicate the values and scales of the axes.
+At the bottom of the other half of the grid, plot the potential as a function of resistance using the values obtained. Indicate the values and the scales of the axes.
 
-EXPECT: Check all the supplied material. Carefully remove the banana-jacaré cables from the
-Multi-meter and put the selector key in off. Remove the battery from the resistor holder very carefully.
-If you need help, ask the prosecutor. Deliver all the material and the resolution book properly
-filled in with your name to the prosecutor.
-5
-________________________________________________________________________________________
-Space for the Rack
-6
+END OF THE PRACTICAL SESSION: Check all the materials provided. Carefully remove the alligator-banana plugs from the multimeter and set the selector switch to "off". Very carefully remove the battery from the resistor holder. If you need help, ask the invigilator. Hand over all the materials and the solutions booklet, duly filled in with your name, to the invigilator. 5 ________________________________________________________________________________________ SPACE FOR DRAFT 6
 
 **Topic:** [[Circuits]], [[Electrostatics]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]

@@ -112,89 +112,70 @@ Concludi che questi oggetti sono estremamente compatti e si muovono davvero molt
 
 <div class="qlang-split" data-lang="en"></div>
 
-**LIGO-GW150914 (10 punti)**
+**LIGO-GW150914 (10 points)**
 
-In 2015, the LIGO gravitational wave observatory revealed, for the first time, the passage of gravitational waves (GW, Gravitational Waves) through the Earth. This event, called GW150914, was triggered by waves produced by two black holes moving in near-circular orbits. In this problem, you'll have to estimate some physical parameters of the system, based on the properties of the signal recorded.
+In 2015, the LIGO gravitational-wave observatory detected, for the first time, gravitational waves (GW, Gravitational Waves) passing through the Earth. This event, named GW150914, was triggered by the waves produced by two black holes moving in nearly circular orbits. In this problem, you will have to estimate some physical parameters of the system based on the properties of the recorded signal.
 
-Part A: Newtonian (stationary) orbits (3.0 points)
+Part A: Newtonian (stationary) Orbits (3.0 points)
 
-A.1 Consider a system of two stars of mass $M_1$, $M_2$, respectively, at positions $\vec{r}_1$, $\vec{r}_2$, relative to the centre of mass of the system, i.e.:
-$$M_1\vec{r}_1 + M_2\vec{r}_2 = 0 . \quad (1)$$
-Stars are isolated from the rest of the universe and move at low speeds (so that, in the first approximation, Newtonian mechanics is applicable). Using Newton's laws, the acceleration of mass $M_1$ is
-$$\frac{d^2\vec{r}_1}{dt^2} = -\alpha\frac{\vec{r}_1}{r_1^n} , \quad (2)$$
-where $r_1 = |\vec{r}_1|$, $r_2 = |\vec{r}_2|$. Find $n\in\mathbb{N}$ and $\alpha = \alpha(G, M_1, M_2)$, where $G$ is the gravitational constant [$G\simeq6.67 \times 10^{-11}$, in SI units].
+A.1 Consider a system of two stars with masses $M_1$ and $M_2$ respectively, located at $\vec{r}_1$ and $\vec{r}_2$ relative to the center of mass of the system, that is:
+$$M_1\vec{r}_1 + M_2\vec{r}_2 = 0 . \quad (1)$$ Stars are isolated from the rest of the universe and move at low speeds (so that, to a first approximation, Newtonian mechanics is applicable). Using Newton's laws, the acceleration of mass $M_1$ is $$\frac{d^2\vec{r}_1}{dt^2} = -\alpha\frac{\vec{r}_1}{r_1^n} , \quad (2)$$, where $r_1 = |\vec{r}_1|$, $r_2 = |\vec{r}_2|$. Find $n\in\mathbb{N}$ and $\alpha = \alpha(G, M_1, M_2)$, where $G$ is the gravitational constant [$G\simeq6.67 \times 10^{-11}$, in SI units].
 
 1.0pt
 
-A.2 The total energy of the two-mass system in circular orbit can be expressed as:
-$$E = A(\mu, \Omega, L) - G\frac{M\mu}{L} , \quad (3)$$
-Where
-$$\mu \equiv \frac{M_1M_2}{M_1 + M_2} , \qquad M \equiv M_1 + M_2 , \quad (4)$$
-The total mass of the system is $\Omega$, the angular velocity is $L$, and the distance between the two stars is $L = r_1 + r_2$. It takes the explicit form of the term $A(\mu, \Omega, L)$.
+A.2 The total energy of the system of the two masses in circular orbit can be expressed as:
+$$E = A(\mu, \Omega, L) - G\frac{M\mu}{L} , \quad (3)$$, where $$\mu \equiv \frac{M_1M_2}{M_1 + M_2} , \qquad M \equiv M_1 + M_2 , \quad (4)$$ are the reduced mass and the total mass of the system, $\Omega$ is the angular velocity, and $L$ is the distance between the two stars $L = r_1 + r_2$. Derive the explicit form of the term $A(\mu, \Omega, L)$.
 
 1.0pt
 
-A.3 Equation 3 may be written as $E = \beta G\frac{M\mu}{L}$. It is $\beta$.
+A.3 Equation 3 can be written in the form $E = \beta G\frac{M\mu}{L}$. Derive the number $\beta$.
 
 1.0pt
 
-Part B. Introduction of relativistic dissipation (7.0 points)
+Part B. Introduction of Relativistic Dissipation (7.0 points)
 
-The correct theory of gravity, General Relativity, was formulated by Einstein in 1915 and predicts that gravity travels at the speed of light. Messengers carrying information about the interaction are called gravitational waves (GW). GW are emitted whenever the masses are accelerated, so the mass system loses energy.
+The correct theory of gravity, General Relativity, was formulated by Einstein in 1915 and predicts that gravity travels at the speed of light. The messengers that carry information about the interaction are called gravitational waves (GW). GWs are emitted whenever masses are accelerated, so that the mass system loses energy.
 
-Consider a system of two point-shaped particles, isolated from the rest of the universe. Einstein showed that for sufficiently low speeds the GW emitted: 1) have a frequency twice that of the orbital; 2) can be characterized by a luminosity (emitted power) $\mathcal{P}$ that is described by Einstein's quadrupole formula
-$$\mathcal{P} = \frac{G}{5c^5}\sum_{i=1}^{3}\sum_{j=1}^{3}\left(\frac{d^3Q_{ij}}{dt^3}\right)\left(\frac{d^3Q_{ij}}{dt^3}\right) . \quad (5)$$
-Here $c$ is the speed of light $c\simeq3 \times 10^8$ m/s. For a system of two point-shaped particles orbiting in the plane $x-y$, the $Q_{ij}$ are given in the following table ($i, j$ are the row/column indices)
-$$Q_{11} = \sum_{A=1}^{2}\frac{M_A}{3}(2x_A^2 - y_A^2) , \qquad Q_{22} = \sum_{A=1}^{2}\frac{M_A}{3}(2y_A^2 - x_A^2) , \qquad Q_{33} = -\sum_{A=1}^{2}\frac{M_A}{3}(x_A^2 + y_A^2) , \quad (6)$$
-$$Q_{12} = Q_{21} = \sum_{A=1}^{2}M_A x_A y_A , \quad (7)$$
-and $Q_{ij} = 0$ in all other cases. Here, $(x_A, y_A)$ is the position of mass A in the mass center reference.
+Consider a system of two point particles, isolated from the rest of the Universe. Einstein showed that, for sufficiently low velocities, the GWs emitted: 1) have a frequency twice the orbital frequency; 2) can be characterized by a luminosity (emitted power) $\mathcal{P}$ described by Einstein's quadrupole formula $$\mathcal{P} = \frac{G}{5c^5}\sum_{i=1}^{3}\sum_{j=1}^{3}\left(\frac{d^3Q_{ij}}{dt^3}\right)\left(\frac{d^3Q_{ij}}{dt^3}\right) . \quad (5)$$ Here $c$ is the speed of light $c\simeq3 \times 10^8$ m/s. For a system of two point particles orbiting in the plane $x-y$, the $Q_{ij}$ are given by the following table ($i, j$ are the row/column indices) $$Q_{11} = \sum_{A=1}^{2}\frac{M_A}{3}(2x_A^2 - y_A^2) , \qquad Q_{22} = \sum_{A=1}^{2}\frac{M_A}{3}(2y_A^2 - x_A^2) , \qquad Q_{33} = -\sum_{A=1}^{2}\frac{M_A}{3}(x_A^2 + y_A^2) , \quad (6)$$ $$Q_{12} = Q_{21} = \sum_{A=1}^{2}M_A x_A y_A , \quad (7)$$ and $Q_{ij} = 0$ in all other cases. Here, $(x_A, y_A)$ is the position of mass A in the center-of-mass frame.
 
-B.1 For the circular orbits described in A.2 the $Q_{ij}$ components may be expressed in terms of time $t$ as:
-$$Q_{ii} = \frac{\mu L^2}{2}(a_i + b_i\cos kt) , \qquad Q_{ij}^{i\neq j} = \frac{\mu L^2}{2}c_{ij}\sin kt . \quad (8)$$
-Determine $k$ in terms of $\Omega$ and the numerical values of the constants $a_i, b_i, c_{ij}$.
+B.1 For the circular orbits described in A.2, the components $Q_{ij}$ can be expressed as a function of time $t$ as:
+$$Q_{ii} = \frac{\mu L^2}{2}(a_i + b_i\cos kt) , \qquad Q_{ij}^{i\neq j} = \frac{\mu L^2}{2}c_{ij}\sin kt . \quad (8)$$ Determine $k$ as a function of $\Omega$ and the numerical values of the constants $a_i, b_i, c_{ij}$.
 
 1.0pt
 
-B.2 Calculates the light $\mathcal{P}$ emitted as gravitational waves for this system and finds:
-$$\mathcal{P} = \xi\frac{G}{c^5}\mu^2 L^4\Omega^6 . \quad (9)$$
-What is the $\xi$ number? [If you can't get $\xi$, use $\xi = 6.4$ below].
+B.2 Calculate the luminosity $\mathcal{P}$ emitted in the form of gravitational waves for this system and derive:
+$$\mathcal{P} = \xi\frac{G}{c^5}\mu^2 L^4\Omega^6 . \quad (9)$$ What is the number $\xi$? [If you cannot obtain $\xi$, use $\xi = 6.4$ in what follows].
 
 1.0pt
 
-B.3 In the absence of GW emission, the two masses continue to orbit indefinitely in fixed circular orbits. The emission of GW, however, causes a loss of energy by the system and causes it to slowly evolve towards smaller and smaller circular orbits.
+B.3 In the absence of GW emission, the two masses continue to orbit indefinitely on fixed circular orbits. However, GW emission causes the system to lose energy and causes it to evolve slowly toward ever smaller circular orbits.
 
-It shows that the change rate of orbital angular velocity, $\frac{d\Omega}{dt}$, can be written as
-$$\left(\frac{d\Omega}{dt}\right)^3 = (3\xi)^3\frac{\Omega^{11}}{c^{15}}(GM_c)^5 , \quad (10)$$
-where $M_c$ is called chirp mass. It takes $M_c$ as a function of $M$ and $\mu$. This mass causes the frequency increase during orbital decay. [The name "chirp" (cinguettio) comes from the high pitch and increasing frequency of the sound produced by small birds].
+Prove that the rate of change of the orbital angular velocity, $\frac{d\Omega}{dt}$, can be written in the form $$\left(\frac{d\Omega}{dt}\right)^3 = (3\xi)^3\frac{\Omega^{11}}{c^{15}}(GM_c)^5 , \quad (10)$$, where $M_c$ is called chirp mass. Derive $M_c$ in terms of $M$ and $\mu$. This mass determines the increase in frequency during orbital decay. [The name "chirp" comes from the high pitch and increasing frequency of the sound produced by small birds.]
 
 1.0pt
 
-B.4 Using the information provided above, express the orbital angular velocity $\Omega$ as a function of the frequency $f_\text{GW}$ of the GW. Knowing that for each smooth function $F(t)$ and for $a\neq1$,
-$$\frac{dF(t)}{dt} = \chi F(t)^a \quad\Rightarrow\quad F(t)^{1-a} = \chi(1-a)(t-t_0) , \quad (11)$$
-where $\chi$ is a constant and $t_0$ is an integration constant, it shows that (10) implies that the frequency of GW is
-$$f_\text{GW}^{-8/3} = 8\pi^{8/3}\xi\left(\frac{GM_c}{c^3}\right)^{(2/3)+p}(t_0-t)^{2-p} \quad (12)$$
-and determines the constant $p$.
+B.4 Using the information provided above, express the orbital angular velocity $\Omega$ in terms of the frequency $f_\text{GW}$ of the GWs. Knowing that, for every smooth function $F(t)$ and for $a\neq1$,
+$$\frac{dF(t)}{dt} = \chi F(t)^a \quad\Rightarrow\quad F(t)^{1-a} = \chi(1-a)(t-t_0) , \quad (11)$$ where $\chi$ is a constant and $t_0$ is an integration constant, prove that (10) implies that the frequency of the GWs is $$f_\text{GW}^{-8/3} = 8\pi^{8/3}\xi\left(\frac{GM_c}{c^3}\right)^{(2/3)+p}(t_0-t)^{2-p} \quad (12)$$ and determine the constant $p$.
 
 2.0pt
 
-On 14 September 2015, the event GW 150914 was recorded by LIGO detectors, consisting of two L-shaped arms, each 4 km long. The relative variation in the length of these arms is shown in Figure 1. 1. The detector arms respond linearly to the passage of a gravitational wave, and the variations in their length have the same wave pattern. This wave was produced by two black holes on near-circular orbits; the loss of energy from the emission of gravitational waves caused a contraction of the orbits so that the two black holes eventually collided. The moment when this occurred corresponds, in a broad sense, to the peak of the signal after the D-point in Fig. 1.
+On 14 September 2015, the GW 150914 event was recorded by the LIGO detectors, which consist of two L-shaped arms, each 4 km long. The relative change in the length of these arms is shown in Fig. 1. The detector arms respond linearly to the passage of a gravitational wave, and the variations in their length follow the same pattern as the wave. This wave was produced by two black holes in nearly circular orbits; the loss of energy through gravitational-wave emission caused the orbits to shrink, so that the two black holes eventually collided. The instant at which this occurred roughly corresponds to the peak of the signal after point D in Fig. 1.
 
-Figure 1 is shown. Deformation (relative variation in length) of each arm in the LIGO H1 detector. The time is shown on the axis, and points A, B, C and D correspond to $t = 0.00, 0.009, 0.034, 0.040$ seconds respectively.
+Figure 1. Deformation (relative change in length) of each arm in the LIGO H1 detector. The horizontal axis shows time, and points A, B, C, and D correspond respectively to $t = 0.00, 0.009, 0.034, 0.040$ seconds.
 
 B.5 From the figure, estimate the value of $f_\text{GW}(t)$ for
-$$t_\text{AB} = \frac{t_B + t_A}{2} \quad\text{and}\quad t_\text{CD} = \frac{t_D + t_C}{2} . \quad (13)$$
-Assuming that the (12) is valid throughout the collision process (which is not strictly true) and that the two objects have the same mass, provide an estimate for the chirp mass $M_c$ and the total mass of the system, in units of solar masses $M_\odot\simeq2 \times 10^{30}$ kg.
+$$t_\text{AB} = \frac{t_B + t_A}{2} \quad\text{and}\quad t_\text{CD} = \frac{t_D + t_C}{2} . \quad (13)$$ Assuming that (12) holds throughout the entire process leading to the collision (which, strictly speaking, is not entirely true) and that the two objects have equal mass, provide an estimate for the chirp mass $M_c$ and for the total mass of the system, in units of solar masses $M_\odot\simeq2 \times 10^{30}$ kg.
 
 1.0pt
 
-B.6 Provide an estimate of the minimum orbital separation between the two objects immediately prior to the collision, using the orbital data at the instant $t_\text{CD}$. Then provide an estimate of the maximum size of each object: $R_\text{max}$. Calculate $R_\odot/R_\text{max}$ to compare this dimension to the radius of our Sun, $R_\odot\simeq7 \times 10^5$ km. Also provide an estimate of the same-instant orbital linear velocity, $v_\text{col}$, and compare it to the speed of light by calculating the $v_\text{col}/c$ ratio.
+B.6 Provide an estimate of the minimum orbital separation between the two objects immediately before the collision, using the orbital data at the instant $t_\text{CD}$. Then provide an estimate of the maximum size of each object: $R_\text{max}$. Calculate $R_\odot/R_\text{max}$ to compare this size with the radius of our Sun, $R_\odot\simeq7 \times 10^5$ km. Also provide an estimate of the linear orbital velocity at the same instant, $v_\text{col}$, and compare it with the speed of light by calculating the ratio $v_\text{col}/c$.
 
 1.0pt
 
-You conclude that these objects are extremely compact and move really fast!
+Conclude that these objects are extremely compact and move really very fast!
 
 <!--fig:start-->
-**p.3**  Gravitational waveform GW150914 at the two detectors
+**p.3** — Gravitational-wave waveform GW150914 at the two detectors
 ![[_attachments/exam-theory-Q1-italian/exam-theory-Q1-italian_p3_f1.png]]
 <!--fig:end-->
 

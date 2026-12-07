@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2025 — Sperimentale — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/electromagnetic-induction,argomento/elettromagnetismo,difficolta/4,multidisciplina/multi,object/coil,object/capacitor,object/resistor"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2025 — Sperimentale — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/electromagnetic-induction,argomento/elettromagnetismo,difficolta/4,multidisciplina/multi,object/coil,object/capacitor,object/resistor,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -283,262 +283,248 @@ Components:
 
 <div class="qlang-split" data-lang="it"></div>
 
-### Fisica della cucina a induzione
+### Fisica della cottura a induzione
 
 #### A. Introduzione
 
 ![[_attachments/APhO_2025_exp/APhO_2025_exp_p1_f1.png]]
-*Figura 1. Una cucina ad induzione.*
+*Figura 1. Una cucina a induzione.*
 
-Questo problema presenta una fisica della cucina molto interessante: una cucina a induzione. Tale dispositivo consiste principalmente in una bobina, che viene guidata da una corrente alternata che riscalda una padella di metallo sopra. Si tratta di un'alternativa moderna alla cucina che offre diversi vantaggi quali un ambiente di cottura più sicuro (senza incendio o gas infiammabile), utensili più puliti (senza fuliggine), una cottura più veloce ed è più rispettoso dell'ambiente (può essere alimentato da energia elettrica rinnovabile). In questo esperimento esploreremo le fondamentali e affascinanti fisiche di una cucina ad induzione.
+Questo problema presenta una fisica della cucina molto interessante: una cucina a induzione. Un dispositivo del genere è costituito principalmente da una bobina, alimentata da una corrente alternata che riscalda una padella metallica posta sopra di essa. Si tratta di un'alternativa moderna per cucinare, che offre diversi vantaggi, come un ambiente di cottura più sicuro (senza fuoco né gas infiammabili), utensili più puliti (senza fuliggine), una cottura più rapida e una maggiore sostenibilità ambientale (può essere alimentata da elettricità proveniente da fonti rinnovabili). In questo esperimento esploreremo la fascinante fisica di base di una cucina a induzione.
 
-L'esperimento ha tre parti. In primo luogo, misureremo l'induttanza della bobina ($L$) e la sua resistenza interna ($R_L$). In secondo luogo, esamineremo i fenomeni della profondità della pelle dei metalli, che sono importanti per la cottura ad induzione. In terzo luogo, determineremo la capacità termico specifica ($c$) delle diverse pannelle di metallo e la loro resistenza efficace al carico ($R_{\text{LOAD}}$).
+L'esperimento si compone di tre parti. Innanzitutto, misureremo l'induttanza della bobina ($L$) e la sua resistenza interna ($R_L$). In secondo luogo, esamineremo i fenomeni di profondità di penetrazione nella pelle nei metalli, che sono importanti per la cottura a induzione. In terzo luogo, determineremo la capacità termica specifica ($c$) di diverse padelle metalliche e la loro resistenza di carico efficace ($R_{\text{LOAD}}$).
 
 #### B. Componenti sperimentali
 
 ![[_attachments/APhO_2025_exp/APhO_2025_exp_p2_f1.png]]
-*Figura 2. - Si', si'. I componenti sono descritti nell'elenco di seguito.*
+*Figura 2. Configurazione sperimentale. I componenti sono descritti nell'elenco sottostante.*
 
-1. Generatore di funzione (FG) (frequenza di funzionamento: $20\ \text{Hz}$ a $100\ \text{kHz}$).
-2. Osciloscopio digitale "Zoyi" + sonda a cavo BNC (1 pc).
-3. Una bobina identica montata su una base di plastica (2 pcs).
-4. Orologio fermo (1 pc).
-5. Cable da banana a banana-jack, due paia (4 pcs).
-6. Caccia banane a fili di pin, due coppie (4 pcs).
-7. Resistenza metallica gialla "$R_1$" ($1\ \Omega$, $100\ \text{W}$), montata su una scatola nera (1 pc).
-8. Scatola nera con quattro prese di banana femminile (1 pc).
-9. Capacitori $470\ \text{nF}$ (bruno), $470\ \mu\text{F}$, $1000\ \mu\text{F}$, $2200\ \mu\text{F}$ (cylindri blu scuro) (1 pc ciascuno).
-10. M3 chiave Allen (L) (1 pc).
-11. "Pane" di alluminio con termistor NTC (coefficiente di temperatura negativo) collegato, dimensione $= 2\ \text{cm} \times 2\ \text{cm}$, spessore $= 0.73\ \text{mm}$ (1 pc). Entrambe le superfici hanno un aspetto: argento / argento.
-12. "Pane" in acciaio inossidabile SS410 con termistor NTC collegato, dimensione $= 2\ \text{cm} \times 2\ \text{cm}$, spessore $= 0.76\ \text{mm}$ (1 pc). Entrambe le superfici hanno un aspetto simile a quello di uno specchio.
-13. Piastre di alluminio, dimensioni $= 2.7\ \text{cm} \times 4.6\ \text{cm}$, spessore $= 0.73\ \text{mm}$, permeabilità magnetica relativa $\mu_r = 1$ (5 pcs). Entrambe le superfici hanno un aspetto: argento / argento.
-14. Piastre di rame, dimensioni $= 2.7\ \text{cm} \times 4.6\ \text{cm}$, spessore $= 0.71\ \text{mm}$, permeabilità magnetica relativa $\mu_r = 1$ (5 pcs). Entrambe le superfici: arancione-rosso / arancione-rosso.
-15. Piastre in acciaio inossidabile "SS304" di dimensioni $= 2.7\ \text{cm} \times 4.6\ \text{cm}$, spessore $= 0.72\ \text{mm}$, permeabilità magnetica relativa $\mu_r = 1$ (4 pcs). Apparenza superficiale: uno specchio laterale, l'altro noioso.
-16. Piastre in acciaio inossidabile "SS410", di dimensioni $= 2.7\ \text{cm} \times 4.6\ \text{cm}$, spessore $= 0.76\ \text{mm}$, permeabilità magnetica relativa $\mu_r = 700$ (4 pcs). Apparizione superficiale: specchio / specchio.
-17. Carreggiatore e cavo USB-C per l'oscilloscopio digitale portatile (1 pc).
+1. Generatore di funzioni (FG) (frequenza di funzionamento: da $20\ \text{Hz}$ a $100\ \text{kHz}$).
+2. Oscilloscopio digitale "Zoyi" + sonda con cavo BNC (1 pz).
+3. Bobina identica montata su una base in plastica (2 pezzi).
+4. Cronometro (1 pz).
+5. Cavi banana-banana-jack, due coppie (4 pezzi).
+6. Cavi da banana jack a pin, due coppie (4 pezzi).
+7. Resistore in metallo giallo "$R_1$" ($1\ \Omega$, $100\ \text{W}$), montato su una scatola nera (1 pz).
+8. Scatola nera con quattro prese banana femmina (1 pz).
+9. Condensatori $470\ \text{nF}$ (marrone), $470\ \mu\text{F}$, $1000\ \mu\text{F}$, $2200\ \mu\text{F}$ (cilindri blu scuro) (1 pezzo ciascuno).
+10. Chiave a brugola M3 (L) (1 pz).
+11. "Padella" in alluminio con termistore NTC (coefficiente di temperatura negativo) attaccato, dimensioni $= 2\ \text{cm} \times 2\ \text{cm}$, spessore $= 0.73\ \text{mm}$ (1 pz). Aspetto di entrambe le superfici: argenteo / argenteo.
+12. "Padella" in acciaio inossidabile SS410 con termistore NTC fissato, dimensioni $= 2\ \text{cm} \times 2\ \text{cm}$, spessore $= 0.76\ \text{mm}$ (1 pz). Aspetto di entrambe le superfici: speculare / speculare.
+13. Piastre di alluminio, dimensioni $= 2.7\ \text{cm} \times 4.6\ \text{cm}$, spessore $= 0.73\ \text{mm}$, permeabilità magnetica relativa $\mu_r = 1$ (5 pezzi). Aspetto di entrambe le superfici: argenteo / argenteo.
+14. Piastre di rame, dimensione $= 2.7\ \text{cm} \times 4.6\ \text{cm}$, spessore $= 0.71\ \text{mm}$, permeabilità magnetica relativa $\mu_r = 1$ (5 pezzi). Aspetto di entrambe le superfici: arancione-rosso / arancione-rosso.
+15. Piastre in acciaio inossidabile "SS304", dimensioni $= 2.7\ \text{cm} \times 4.6\ \text{cm}$, spessore $= 0.72\ \text{mm}$, permeabilità magnetica relativa $\mu_r = 1$ (4 pezzi). Aspetto superficiale: un lato a specchio, l'altro opaco.
+16. Piastre in acciaio inossidabile "SS410", dimensioni $= 2.7\ \text{cm} \times 4.6\ \text{cm}$, spessore $= 0.76\ \text{mm}$, permeabilità magnetica relativa $\mu_r = 700$ (4 pezzi). Aspetto superficiale: speculare / speculare.
+17. Alimentatore e cavo USB-C per l'oscilloscopio portatile digitale (1 pezzo).
 
 ![[_attachments/APhO_2025_exp/APhO_2025_exp_p3_f1.png]]
-*Figura 3. La configurazione della cucina ad induzione, (1): terminali di pin della bobina, (2): fissature, (3): bobina n. 1, (4): bobina n. 2.*
+*Figura 3. Configurazione della cucina a induzione, (1): morsetti dei pin della bobina, (2): morsetti, (3): bobina n. 1, (4): bobina n. 2.*
 
 ##### Parametri e costanti
 
- Parametro  Costante  Simbolo  Valore 
+| Parametro / Costante | Simbolo | Valore |
 |---|---|---|
 | Stefan–Boltzmann | $\sigma_S$ | $5.670 \times 10^{-8}\ \text{W}\,\text{m}^{-2}\,\text{K}^{-4}$ |
-| Magnetic permeability in vacuum | $\mu_0$ | $4\pi \times 10^{-7}\ \text{H/m}$ |
-| Mass density of Al | $\rho_{\text{Al}}$ | $2700\ \text{kg/m}^3$ |
-| Mass density of SS410 | $\rho_{\text{SS410}}$ | $7700\ \text{kg/m}^3$ |
-| Emissivity of Al | $e_{\text{Al}}$ | $0.65$ |
-| Emissivity of SS410 | $e_{\text{SS410}}$ | $0.8$ |
+| Permeabilità magnetica nel vuoto | $\mu_0$ | $4\pi \times 10^{-7}\ \text{H/m}$ |
+| Densità di massa dell'Al | $\rho_{\text{Al}}$ | $2700\ \text{kg/m}^3$ |
+| Densità di massa dell'SS410 | $\rho_{\text{SS410}}$ | $7700\ \text{kg/m}^3$ |
+| Emissività dell'Al | $e_{\text{Al}}$ | $0.65$ |
+| Emissività dell'SS410 | $e_{\text{SS410}}$ | $0.8$ |
 
-> **Nota:**
-> 1. Si prega di leggere la sezione D: "Procedure di funzionamento delle apparecchiature".
-> 2. In tutti gli esperimenti abbiamo bisogno di un condensatore $C$ per formare una configurazione di circuito RLC serie, perché senza un condensatore (cioè La bobina potrebbe diventare molto calda.
-> 3. In tutti gli esperimenti non è necessaria l'analisi degli errori.
-> 4. Per tutti gli esperimenti, imposta la selezione "Waveform" del Function Generator alla funzione "Sine".
-> 5. Limita la corrente alla bobina a un massimo di circa $2\ \text{A-peak}$.
-> 6. Per l'oscilloscopio digitale, la modalità "oscilloscopio" è utilizzata per misurare la tensione, la frequenza e la visualizzazione delle forme d'onda. La misura della resistenza è effettuata in modalità "multimetro".
-> 7. È possibile collegare la sonda osciloscopico (articolo #2) a un cavo banana-to-banana (#5) per facilitare la connessione a vari terminali "banana".
+> **NOTA:** > 1. Si prega di leggere la sezione D: "Procedure operative per le apparecchiature". > 2. In tutti gli esperimenti è necessario un condensatore $C$ per formare una configurazione di circuito RLC in serie, poiché senza condensatore (ossia con una configurazione RL soltanto) la bobina potrebbe surriscaldarsi molto. > 3. In tutti gli esperimenti non è richiesta l'analisi degli errori. > 4. Per tutti gli esperimenti, si prega di impostare la selezione "Waveform" del generatore di funzioni sulla funzione "Sine". > 5. Limitare la corrente nella bobina a un massimo di circa $2\ \text{A-peak}$. > 6. Per l'oscilloscopio digitale, la modalità "oscilloscopio" viene utilizzata per misurare la tensione, la frequenza e visualizzare le forme d'onda. La modalità "multimetro" viene utilizzata per misurare la resistenza. > 7. È possibile collegare la sonda dell'oscilloscopio (articolo n. 2) a un cavo banana-banana (n. 5) per facilitare il collegamento a vari terminali "banana".
 
 #### C. L'esperimento
 
-###### C.1 Esperimento #1: Caratterizzazione della bobina di induzione (4.5 pts)
+##### C.1 Esperimento n. 1: Caratterizzazione della bobina di induzione (4,5 punti)
 
-Il primo componente chiave della cucina a induzione è la bobina. In questo esperimento misureremo l'auto-induzione ($L$) della bobina # 1 (la bobina superiore) come mostrato nella figura. 3b. Questa bobina può essere modellata come un induttore ideale $L$ in serie con una resistenza interna della bobina $R_L$.
+Il primo componente chiave della cucina a induzione è la bobina. In questo esperimento misureremo l'autoinduttanza ($L$) della bobina n. 1 (la bobina superiore), come mostrato nella Fig. 3b. Questa bobina può essere modellata come un induttore ideale $L$ in serie con una resistenza interna della bobina $R_L$.
 
-We will use a series RLC circuit with the yellow metal resistor $R_1$, coil#1 and a capacitor. Ci sono quattro condensatori diversi. Si prega di notare che la tensione di uscita del Function Generator (FG) può variare con la variazione della frequenza, come l'impedenza di carico.
+Utilizzeremo un circuito RLC in serie con la resistenza metallica gialla $R_1$, la bobina n. 1 e un condensatore. Ci sono quattro condensatori diversi. Si noti che la tensione di uscita del generatore di funzioni (FG) potrebbe variare quando si modifica la frequenza, poiché l'impedenza del carico potrebbe cambiare.
 
-**1.1** *(0.4 pt) *  Sceglierete il circuito e etichettatelo su tutte le parti pertinenti. La resistenza di tutti i cavi ($R_C$), che contribuisce alla resistenza totale ($R_{\text{TOT}}$) nel circuito, non è trascurabile. Determina $R_C$ con l'ohmmetro.
+**1.1** *(0.4 pt)* — Disegna uno schizzo del tuo circuito e etichetta tutte le parti rilevanti. La resistenza di tutti i cavi ($R_C$), che contribuisce alla resistenza totale ($R_{\text{TOT}}$) nel circuito, non è trascurabile. Determina $R_C$ usando l'ohmmetro.
 
-**1.2** *(1.2 pt) *  Determinare la frequenza di risonanza del circuito RLC con due condensatori diversi: $C = 470\ \text{nF}$ e $2200\ \mu\text{F}$. Registrate i dati sperimentali in una tabella. Tracciare una cornice di risonanza appropriata e determinare $L$.
+**1.2** *(1.2 pt)* — Determina la frequenza di risonanza del circuito RLC con due condensatori diversi: $C = 470\ \text{nF}$ e $2200\ \mu\text{F}$. Registra i tuoi dati sperimentali in una tabella. Traccia una curva di risonanza appropriata e determina $L$.
 
-**1.3** *(0,5 pt) *  Vogliamo anche determinare la resistenza della bobina $R_L$. Si potrebbe notare che i dati di risonanza di un condensatore non sono sufficienti per determinare con precisione $L$. Pertanto, sviluppare un modello di equazione lineare alternativa in modo da poter estrarre sia $L$ e $R_L$ dall'esperimento RLC serie.
+**1.3** *(0.5 pt)* — Vogliamo anche determinare la resistenza della bobina $R_L$. Potresti notare che i dati di risonanza di un singolo condensatore non sono sufficienti per determinare $L$ con precisione. Pertanto, sviluppa un modello alternativo basato su equazioni lineari, in modo da poter ricavare sia $L$ sia $R_L$ dall'esperimento RLC in serie.
 
-**1.4** *(1.4 pt) *  Eseguire l'esperimento per gli altri due condensatori: $C = 470\ \mu\text{F}$ e $1000\ \mu\text{F}$. Registrate i vostri dati. Analizzare tutti e quattro i set di dati RLC usando il tuo nuovo modello. Concentrati sulla gamma di frequenze appropriata e tracciate grafici appropriati.
+**1.4** *(1.4 pt)* — Esegui l'esperimento per gli altri due condensatori: $C = 470\ \mu\text{F}$ e $1000\ \mu\text{F}$. Registra i tuoi dati. Analizza tutti e quattro i set di dati RLC utilizzando il tuo nuovo modello. Concentrati sull'intervallo di frequenze appropriato e traccia grafici adeguati.
 
-**1.5** *(1.0 pt) *  Determina $R_L$ e $L$ per tutti gli esperimenti con i quattro condensatori. Calcola le loro medie.
+**1.5** *(1.0 pt)* — Determina $R_L$ e $L$ per tutti gli esperimenti con i quattro condensatori. Calcola le loro medie.
 
-##### C.2 Esperimento #2: Induzione reciproca e profondità della pelle (8,1 pt)
+##### C.2 Esperimento n. 2: Induzione mutua e profondità di penetrazione (8,1 pt)
 
-> **Nota:**
-> 1. In questo esperimento #2, si prega di utilizzare un circuito RLC di serie con $C = 1000\ \mu\text{F}$ per guidare la bobina.
-> 2. Se il segnale di tensione è troppo basso per l'oscilloscopio digitale, è possibile: (1) Amplificare il segnale di 10x scegliendo MENU > F4 per togliere "PROVATE" tra 1x e 10x. (2) Presi "RISPONERE/SAVARE" per congelare il display.
-> 3. Quando si usa l'oscilloscopio digitale per misurare la tensione, la lettura "VMAX" può essere imprecisa se vi sono rumori o "spikes". Leggi l'ampiezza del segnale direttamente dalla forma d'onda.
+> **NOTA:** > 1. In questo esperimento n. 2, si prega di utilizzare un circuito RLC in serie con $C = 1000\ \mu\text{F}$ per eccitare la bobina. > 2. Se il segnale di tensione è troppo basso per l'oscilloscopio digitale, è possibile: (1) amplificare il segnale di 10x selezionando MENU > F4 per alternare "PROBE" tra 1x e 10x. (2) Premere "HOLD/SAVE" per congelare la visualizzazione. > 3. Quando si utilizza l'oscilloscopio digitale per misurare la tensione, la lettura di "VMAX" può risultare imprecisa in presenza di rumore o "picchi". Si prega di leggere l'ampiezza del segnale direttamente dalla forma d'onda.
 
-###### A. Induttura reciproca
+###### A. Induttanza mutua
 
-In questo esperimento numero 2 useremo le due bobine come mostrato nella figura. 4 ma senza piastre di metallo. In primo luogo, misureremo l'induzione reciproca $M$ tra le due bobine. In base alla legge di Faraday, il cambiamento di corrente nella prima bobina indurrà una tensione nella seconda bobina.
+In questo esperimento n. 2 utilizzeremo le due bobine come mostrato nella Fig. 4, ma senza alcuna piastra metallica. Innanzitutto misureremo l'induttanza mutua $M$ tra le due bobine. Secondo la legge di Faraday, la variazione di corrente nella prima bobina indurrà una tensione nella seconda bobina.
 
-**2.1** *(0.4 pt)*  Sceglierete la vostra configurazione sperimentale per determinare l'inductanza reciproca tra le due bobine.
+**2.1** *(0,4 pt)* — Disegna lo schema del tuo apparato sperimentale per determinare l'induttanza mutua tra le due bobine.
 
-**2.2** *(1.0 pt) *  È necessario eseguire la misurazione per l'induzione reciproca $M$ due volte, invertendo i ruoli delle bobine. Eseguire le misurazioni, registrare i dati e tracciare i grafici appropriati per ciascuna configurazione.
+**2.2** *(1.0 pt)* — È necessario effettuare due volte la misurazione dell'induttanza mutua $M$, invertendo i ruoli delle bobine. Eseguite le misurazioni, registrate i dati e tracciate i grafici appropriati per ciascuna configurazione.
 
-**2.3** *(0,4 pt) *  Determinare l'induzione reciproca $M$ per ciascuna configurazione.
+**2.3** *(0.4 pt)* — Determinare l'induttanza mutua $M$ per ciascuna configurazione.
 
-###### B. Esperimento di profondità della pelle
+###### B. Esperimento sulla profondità di penetrazione
 
 ![[_attachments/APhO_2025_exp/APhO_2025_exp_p5_f1.png]]
-*Figura 4. Esperimento di profondità della pelle, (1): terminali di pin di bobina, (2): bobina 1, (3): piastre metalliche, (4): bobina 2.*
+*Figura 4. Esperimento sulla profondità di penetrazione, (1): morsetti dei pin della bobina, (2): bobina n. 1, (3): piastre metalliche, (4): bobina n. 2.*
 
-Il concetto di "profondità della pelle" svolge un ruolo importante nella cucina a induzione. La "profondità della pelle" caratterizza la profondità di penetrazione del campo elettromagnetico indotto dal corrente alternata (AC) nel metallo. In questo esperimento esamineremo la profondità della pelle di vari metalli che possono essere utilizzati come padelle da cucina. La sua frequenza-dipendenza sarà esaminata e la conduttività elettrica dei metalli ($\sigma$) misurata.
+Il concetto di "profondità di penetrazione della corrente parassita" svolge un ruolo importante nella cucina a induzione. La "profondità di penetrazione della corrente parassita" caratterizza la profondità di penetrazione, nel metallo, del campo elettromagnetico indotto da corrente alternata (CA). In questo esperimento esamineremo la profondità di penetrazione della corrente parassita di vari metalli che possono essere utilizzati come padelle da cucina. Esamineremo la sua dipendenza dalla frequenza e misureremo la conduttività elettrica ($\sigma$) dei metalli.
 
-Abbiamo impostato la bobina # 1 come bobina primaria e la bobina # 2 come bobina secondaria. Poiché lo spessore totale del metallo ($\sim 3\ \text{mm}$) è piccolo rispetto alla distanza della bobina ($15\ \text{mm}$), possiamo presumere che il campo magnetico in fondo, vicino alla bobina secondaria, sia approssimativamente costante (se non c'è metallo).
+Impostiamo la bobina n. 1 come bobina primaria e la bobina n. 2 come bobina secondaria. Poiché lo spessore totale del metallo ($\sim 3\ \text{mm}$) è piccolo rispetto alla distanza tra le bobine ($15\ \text{mm}$), possiamo supporre che il campo magnetico in fondo, vicino alla bobina secondaria, sia approssimativamente costante (se non c'è metallo).
 
-In base alle equazioni di Maxwell, quando un campo elettrico o magnetico oscillante penetra un conduttore, il campo all'interno del conduttore diminuisce esponenzialmente con la distanza di penetrazione $z$:
+In base alle equazioni di Maxwell, quando un campo elettrico o magnetico oscillante penetra in un conduttore, il campo all'interno del conduttore decresce esponenzialmente con la distanza di penetrazione $z$:
 
 $$
 B(z) = B_0\, e^{-z/\delta} \cos\!\left(\omega t - z/\delta + \phi\right) \tag{1}
 $$
 
-se $B_0$ è l'ampiezza del campo magnetico prima di entrare nel conduttore, $\delta$ è la "profondità della pelle" e $\phi$ è la fase. Nota: ignoriamo il fattore di fase $(-z/\delta + \phi)$ in questo esperimento.
+dove $B_0$ è l'ampiezza del campo magnetico prima che esso entri nel conduttore, $\delta$ è la "profondità di penetrazione" e $\phi$ è la fase. Nota: in questo esperimento si trascura il fattore di fase $(-z/\delta + \phi)$.
 
-La profondità della pelle in un conduttore è data come segue:
+La profondità di penetrazione nella pelle in un conduttore è data da:
 
 $$
 \delta = \sqrt{\frac{\sigma^m f^n}{\pi \mu}} \tag{2}
 $$
 
-se $\sigma$ è la conducibilità elettrica, $f$ è la frequenza, $\mu = \mu_r \times \mu_0$ è la permeabilità magnetica, e $m$ e $n$ sono fattori di potenza che sono enti e che devono essere determinati in questo esperimento.
+dove $\sigma$ è la conduttività elettrica, $f$ è la frequenza, $\mu = \mu_r \times \mu_0$ è la permeabilità magnetica, e $m$ e $n$ sono fattori di potenza, interi e da determinare in questo esperimento.
 
-Esperienti effettuati su quattro metalli: (1) alluminio, (2) rame, (3) acciaio inossidabile "SS304" e (4) acciaio inossidabile "SS410". Inserendo i metalli tra le bobine, la tensione nella bobina secondaria diminuirà a causa dell'"istrutto" del campo magnetico della corrente di correnti eddy nel metallo.
+Condurremo esperimenti su quattro metalli: (1) alluminio, (2) rame, (3) acciaio inossidabile "SS304" e (4) acciaio inossidabile "SS410". Inserendo i metalli tra le bobine, la tensione nella bobina secondaria diminuirà a causa dello "schermamento" del campo magnetico sulle correnti parassite presenti nel metallo.
 
-> **Nota:** Prima esplorare la gamma di frequenze appropriata che produce cambiamenti significativi nella tensione della bobina secondaria.
+> **Note:** In primo luogo, esplora l'intervallo di frequenze appropriato che produce variazioni significative nella tensione della bobina secondaria.
 
-**2.4** *(5,5 pt) *  Sviluppare un modello con equazioni e eseguire l'esperimento per determinare $n$ per ogni metallo (arrotondato al numero intero più vicino). Registrare i dati; è possibile utilizzare la regressione lineare per analizzare i dati come necessario per ottenere i punti dati per tracciare i grafici finali per ogni metallo, per ottenere $n$ e $\sigma$ (che verrà chiesto nella Q2.6). Identificare un metallo che non dà buoni dati a causa di un valore estremo di profondità della pelle, e quindi puoi ignorarlo per Q2.5 e Q2.6.
+**2.4** *(5.5 pt)* — Sviluppa un modello con equazioni e conduci l'esperimento per determinare $n$ per ogni metallo (arrotondato al numero intero più vicino). Registra i tuoi dati; se necessario, puoi utilizzare la regressione lineare per analizzare i dati al fine di ottenere i punti dati da utilizzare per tracciare i grafici finali di ciascun metallo, per ottenere $n$ e $\sigma$ (che saranno richiesti in Q2.6). Identifica un metallo che non fornisce dati validi a causa di un valore estremo della profondità di penetrazione, e pertanto puoi trascurarlo per Q2.5 e Q2.6.
 
-**2.5** *(0,2 pt) *  Usando l'analisi dimensionale, dedurre dal risultato precedente il fattore di potenza di conduttività $m$.
+**2.5** *(0.2 pt)* — Utilizzando l'analisi dimensionale, deduci il fattore di potenza della conduttività $m$ dal risultato precedente.
 
-**2.6** *(0,6 pt) *  Determina $\sigma$ per i tre metalli che producono buoni dati nel Q2.4.
+**2.6** *(0.6 pt)* — Determinare $\sigma$ per i tre metalli che forniscono dati validi in Q2.4.
 
-##### C.3 Esperimento n. 3, "Cucinazione": capacità termica specifica e resistenza efficace al carico (7,4 pt)
+##### C.3 Esperimento n. 3, "Cucina": Calore specifico e resistenza effettiva del carico (7,4 punti)
 
-> **Noti:**
-> 1. In questo esperimento # 3, si prega di utilizzare un circuito RLC di serie con $C = 1000\ \mu\text{F}$ per guidare la bobina.
-> 2. **AVVERTENZA:** Per evitare il surriscaldamento, si prega di limitare la corrente massima della bobina a circa $2\ \text{A-peak}$.
-> 3. Per operare la " cucina ad induzione " si prega di utilizzare una frequenza di $f = 40\ \text{kHz}$.
+> **NOTE:** > 1. In questo esperimento n. 3, si prega di utilizzare un circuito RLC in serie con $C = 1000\ \mu\text{F}$ per pilotare la bobina. > 2. **AVVERTENZA:** Si prega di limitare la corrente massima nella bobina a circa $2\ \text{A-peak}$ per evitare il surriscaldamento. > 3. Per far funzionare la "piastra a induzione", si prega di utilizzare una frequenza di circa $f = 40\ \text{kHz}$.
 
 ![[_attachments/APhO_2025_exp/APhO_2025_exp_p7_f1.png]]
-*Figura 5. L'impostazione dell'esperimento di cottura ad induzione, (1): bobina n°1, (2): piastre di metallo, (3): bobina n°2, (4): NTC.*
+*Figura 5. Configurazione sperimentale per la cottura a induzione, (1): bobina n. 1, (2): piastre metalliche, (3): bobina n. 2, (4): NTC.*
 
-In questo esperimento useremo l'alluminio e il metallo SS410 come "pani di cucina". Prima di tutto montare la "pan" in alluminio (articolo 11), appiccare la piattaforma superiore e poi girarla a testa in giù come mostrato nella figura. 5. Utilizzerete la bobina n. 2, che è ben separata dalla "pan", in modo che non vi sia alcun trasferimento di calore tra di loro mediante conduttività.
+In questo esperimento utilizzeremo l'alluminio e il metallo SS410 come "padella". Per prima cosa monterete la "padella" in alluminio (articolo n. 11), la fisserete con le morse sulla piattaforma superiore e poi la capovolgerete, come mostrato nella Fig. 5. Utilizzerete la bobina n. 2, che è ben separata dalla "padella", in modo che non vi sia trasferimento di calore per conduzione tra le due.
 
-Metti la configurazione all'interno della scatola nera (articolo #8) in modo che la perdita di convezione sia trascurabile. Poiché la "pan" metallica si trova su una piattaforma di plastica (un isolante termico), presumiamo anche che non si perda calore a causa della conduzione. Pertanto l'unica perdita di calore è dovuta alle radiazioni che si diffondono nell'ambiente circostante. La potenza di radiazione di un corpo a temperatura $T$ è data come segue:
+Collocare il setup all'interno della scatola nera (articolo n. 8) in modo che la perdita per convezione sia trascurabile. Poiché la "padella" metallica poggia su una piattaforma di plastica (un isolante termico), si assume inoltre che non vi siano perdite di calore per conduzione. Pertanto, l'unica perdita di calore è dovuta alla radiazione verso l'ambiente circostante. La potenza radiativa di un corpo a temperatura $T$ è data da:
 
 $$
 P_{RAD} = e A \sigma_S T^4 \tag{3}
 $$
 
-dove $e$ è l'emissività, $\sigma_S$ è la costante di StefanBoltzmann e $A$ è la superficie irradiante.
+dove $e$ è l'emissività, $\sigma_S$ è la costante di Stefan-Boltzmann e $A$ è l'area della superficie radiante.
 
-Possiamo misurare la temperatura del "pan" metallico misurando la resistenza del termistor NTC (attaccato), che viene data come:
+Possiamo misurare la temperatura della "padella" metallica misurando la resistenza del termistore NTC (allegato), che è data da:
 
 $$
 R_{NTC} = R_0\, \exp\!\left[B\left(\frac{1}{T} - \frac{1}{T_0}\right)\right] \tag{4}
 $$
 
-se $R_0 = 10\ \text{k}\Omega$ è la resistenza nominale alla temperatura di riferimento $T_0 = 298\ \text{K}$, $B = 3950\ \text{K}$ è una costante e $T$ è la temperatura del termistor (in K).
+dove $R_0 = 10\ \text{k}\Omega$ è la resistenza nominale alla temperatura di riferimento $T_0 = 298\ \text{K}$, $B = 3950\ \text{K}$ è una costante e $T$ è la temperatura del termistore (in K).
 
-**3.1** *(0,2 pt)*  Disegnare un diagramma per illustrare il funzionamento della cucina ad induzione. Etichettare tutte le quantità fisiche coinvolte.
+**3.1** *(0,2 pt)* — Disegna uno schema per illustrare il funzionamento della cucina a induzione. Etichetta tutte le grandezze fisiche coinvolte.
 
-**3.2** *(0,5 pt) *  Sviluppare un modello fisico con equazioni per determinare il calore specifico ($c$) delle pannelle metalliche.
+**3.2** *(0.5 pt)* — Sviluppare un modello fisico con equazioni per determinare il calore specifico ($c$) delle padelle metalliche.
 
-**3.3** *(1,5 pt) *  Eseguire un esperimento per determinare il calore specifico della padella in alluminio e tracciare grafici appropriati. Usa la bobina numero 2 per riscaldare la padella.
+**3.3** *(1,5 pt)* — Esegui un esperimento per determinare il calore specifico della padella di alluminio e traccia grafici appropriati. Usa la bobina n. 2 per riscaldare la padella.
 
-**3.4** *(1,5 pt) *  Ripetere Q3.3 per la "pan" SS410.
+**3.4** *(1.5 pt)* — Ripetere la Q3.3 per la SS410 "pan".
 
 ![[_attachments/APhO_2025_exp/APhO_2025_exp_p8_f1.png]]
 *Figura 6. Modello equivalente per una cucina a induzione.*
 
-Infine, possiamo modellare il riscaldamento del "pan" metallico come se introdusse una "resistenza al carico" $R_{\text{LOAD}}$ al circuito come mostrato nella figura. 6. In altre parole, il sistema di bobine e pannelli metallici può essere modellato come induttanza della bobina $L$, resistenza della bobina $R_L$ e "resistenza al carico" $R_{\text{LOAD}}$.
+Infine, possiamo modellare il riscaldamento della "padella" metallica come se essa introducesse una "resistenza di carico" $R_{\text{LOAD}}$ nel circuito, come mostrato nella Fig. 6. In altre parole, il sistema costituito dalla bobina e dalla padella metallica può essere modellato come induttanza della bobina $L$, resistenza della bobina $R_L$ e "resistenza di carico" $R_{\text{LOAD}}$.
 
-**3.5** *(1.6 pt) *  Sviluppare un modello e eseguire un esperimento per determinare $R_{\text{LOAD}}$ per il "pan" Al. - Disegnare i dati appropriati. Suggerimento: eseguire le misure dopo circa 30 secondi di potenza applicata per garantire che la bobina fornisca una potenza costante e che il calore sia distribuito in modo più uniforme.
+**3.5** *(1.6 pt)* — Sviluppare un modello e condurre un esperimento per determinare $R_{\text{LOAD}}$ per la "padella" in Al. Rappresentare graficamente i dati appropriati. Suggerimento: effettuare le misurazioni dopo circa 30 s dall'applicazione dell'alimentazione, per assicurarsi che la bobina fornisca una potenza costante e che il calore si distribuisca in modo più uniforme.
 
-**3.6** *(1.5 pt) *  Ripetere Q3.5 per la "pan" SS410.
+**3.6** *(1,5 pt)* — Ripeti Q3.5 per il SS410 "pan".
 
-**3.7** *(0.1 pt) *  Quale funziona meglio come cassetta da cucina? Scegli una: a) alluminio o b) SS410.
+**3.7** *(0,1 pt)* — Quale funziona meglio come padella da cucina? Scegli una opzione: (a) alluminio oppure (b) SS410.
 
-**3.8** *(0,1 pt) *  Quale parametro fisico svolge il ruolo più dominante nell'effetto di riscaldamento a induzione nella scelta di cui sopra? Scegli una: (a) conduttività elettrica, (b) permeabilità magnetica, (c) densità di massa, (d) calore specifico o (e) conduttività termica.
+**3.8** *(0,1 pt)* — Quale parametro fisico svolge il ruolo più predominante nell'effetto del riscaldamento a induzione nella tua scelta sopra? Scegline uno: (a) Conduttività elettrica, (b) Permeabilità magnetica, (c) Densità di massa, (d) Calore specifico oppure (e) Conduttività termica.
 
-**3.9** *(0,4 pt) *  L'efficienza di cottura ad induzione ($\eta$) è definita come il rapporto tra la potenza fornita alla piastra e la potenza fornita alla bobina. Calcolare l'efficienza per entrambe le piastrelle di metallo.
+**3.9** *(0,4 pt)* — L'efficienza della cottura a induzione ($\eta$) è definita come il rapporto tra la potenza fornita alla piastra e la potenza fornita alla bobina. Calcola l'efficienza per entrambe le padelle metalliche.
 
-#### D. Procedure di funzionamento delle apparecchiature
+#### D. Procedure operative per le attrezzature
 
-##### D.1. Cassa Generatore di Funzioni
+##### D.1. Scatola del generatore di funzioni
 
 ![[_attachments/APhO_2025_exp/APhO_2025_exp_p9_f1.png]]
-*Figura 7. La casella del generatore di funzioni.*
+*Figura 7. La scatola del generatore di funzioni.*
 
 Componenti:
 
-1. Indicatore di LED di potenza.
-2. Capo di amplitudine: per regolare l'ampiezza del segnale di uscita.
-3. Capo di gamma di frequenze: per scegliere la gamma di frequenze.
-4. Buttoni grossi e fini: per regolare la frequenza all'interno della gamma.
-5. Fonte di forma d'onda: per scegliere "sin", "triangolo" o "quadrato". In questi esperimenti: **sempre scegli la funzione "sin"**.
-6. La produzione di BNC prima dell'amplificazione: **non utilizzata qui**. È utilizzato per monitorare il segnale originale prima dell'amplificatore.
-7. Uscita con terminal con jack banano.
-8. - Prossima.
-9. Pulsante di alimentazione: accendere o spegnere.
-10. - Cassa dei fusibili.
+1. Indicatore LED di alimentazione.
+2. Manopola dell'ampiezza: per regolare l'ampiezza del segnale di uscita.
+3. Manopola della gamma di frequenza: per selezionare la gamma di frequenza.
+4. Manopole grossa e fine: per regolare la frequenza all'interno dell'intervallo.
+5. Manopola della forma d'onda: per scegliere la forma d'onda "seno", "triangolare" o "quadra". In questi esperimenti: **scegliere sempre la funzione "seno"**.
+6. Uscita BNC prima dell'amplificazione: **non utilizzata qui**. Viene utilizzata per monitorare il segnale originale prima dell'amplificatore.
+7. Uscita con morsetto banana.
+8. Presa di corrente.
+9. Pulsante di accensione: per accendere o spegnere.
+10. Quadro elettrico.
 
-##### D.2. Osciloscopio digitale
+##### D.2. Oscilloscopio digitale
 
 ![[_attachments/APhO_2025_exp/APhO_2025_exp_p10_f1.png]]
-*Figura 8. Osciloscopo digitale.*
+*Figura 8. Oscilloscopio digitale.*
 
-**1. FUNZIONI CLAVE DEL PANEL.** Queste chiavi consentono di navigare attraverso le impostazioni, selezionare le funzioni e regolare le misure.
+**1. FUNZIONI PRINCIPALI DEI TASTI DEL PANNELLO.** Questi tasti consentono di navigare tra le impostazioni, selezionare le funzioni e regolare le misurazioni.
 
-1. **Taste F1F4:** Queste taste corrispondono al menu funzionale visualizzato in basso sullo schermo.
-2. **TENERE/SAVARE chiave:**
-- In modalità osciloscopo: Presione breve: congelare o riprendere l' visualizzazione della forma d' onda. Presione lunga: salvare i dati di forma d'onda attualmente visualizzati.
-- In modalità multimetro: premere breve: congelare o riprendere la lettura della misura.
-3. Tastiera **MODE:** Per passare dalla modalità "Oscilloscope" alla modalità "Multimetro".
-4. **TIAVOLLA DEL POWER:** Presi per $\sim 2$ sec per accendere o spegnere l'unità.
-5. **Tastiera AUTOMATICA:** Per regolare automaticamente la gamma.
-6. **MENU key:**
-- Presi MENU per aprire il menu di funzioni del sistema esteso.
-- Usa i tassi direzione sinistra/destra per navigare nelle opzioni del menu esteso.
-- Utilizzare le chiavi F1F4 per personalizzare le funzioni del sistema corrispondenti.
-7. **Tasti di direzione (Su, In basso, Sinistra e Destra).** Per regolare le impostazioni (ad esempio: voltage, scala temporale), spostare la posizione del cursore e navigare attraverso i menu.
+1. **Tasti F1–F4:** Questi tasti corrispondono al menu delle funzioni visualizzato in fondo allo schermo.
+2. **Tasto HOLD/SAVE:**
+- In modalità oscilloscopio: pressione breve: congela o riprende la visualizzazione della forma d'onda. Pressione lunga: salva i dati della forma d'onda attualmente visualizzata.
+- In modalità multimetro: Pressione breve: congela o riprende la lettura della misurazione.
+3. **Tasto MODE:** Per passare dalla modalità "Oscilloscopio" a quella "Multimetro" o viceversa.
+4. **Tasto POWER:** Premere per $\sim 2$ s per accendere o spegnere l'unità.
+5. **Tasto AUTO-RANGE:** per regolare automaticamente l'intervallo.
+6. **Tasto MENU:**
+- Premi MENU per aprire il menu esteso delle funzioni di sistema.
+- Usa i tasti direzionali sinistro/destro per spostarti tra le opzioni del menu espanso.
+- Utilizzare i tasti F1–F4 per personalizzare le corrispondenti funzioni di sistema.
+7. **Tasti di direzione (Su, Giù, Sinistra e Destra).** Per regolare le impostazioni (ad es. tensione, scala temporale), spostare la posizione del cursore e navigare nei menu.
 
-**2. MODO DI MESURACIA OSCILLOSCOPE:** In modalità oscilloscope, il dispositivo misura solo la tensione e visualizza la forma d'onda in funzione del tempo. Questa modalità può misurare il segnale di tensione con frequenza molto elevata fino a $1\ \text{MHz}$.
+**2. MODALITÀ DI MISURA DELL'OSCILLOSCOPIO:** In modalità oscilloscopio, il dispositivo misura solo la tensione e visualizza la forma d'onda in funzione del tempo. In questa modalità è possibile misurare segnali di tensione a frequenza molto elevata fino a $1\ \text{MHz}$.
 
-1. **Input:** utilizzare la sonda del cavo BNC (articolo #2) e collegarsi al terminale BNC in alto; assicurarsi di bloccarlo girando in senso orario.
-2. **Impostazione di attenuazione della sonda:** La sonda include un interruttore di attenuazione che influisce sulla misurazione del segnale. Può essere impostato su X1 o X10.
-**IMPORTANT:** Assicurarsi sempre che la configurazione di attenuazione della sonda sia X1. Se necessario, è possibile regolare l'impostazione del software dell'oscilloscopio: premere MENU per aprire il menu esteso e premere F4 per passare "PROVARE" tra X1 e X10.
-3. **Impostazioni dell'oscilloscopio:**
-- a) **Range Auto.** Per regolare automaticamente le scale verticali e orizzontali.
-- (b) **Scala verticale/orizzontale e posizione Verticale/orizzontale** Regolazione: premere F1 per selezionare il menu VOL/TIME. Utilizzare i tassi direzione Su/Sotto per regolare la scala di tensione. Utilizzare i tassi direzione sinistra/destra per regolare la scala temporale.
-- (c) **Regolazione della posizione verticale/orizzontale:** Presi F2 per selezionare il menu MOVE. Utilizzare le chiavi direzione su/basso per spostare la forma d'onda verticalmente. Utilizzare le chiavi direzione sinistra/destra per spostare la forma d'onda orizzontalmente. Il cursore del trigger si muoverà con la forma d'onda.
-- (d) **Sistema di scatenazione Impostazione del cursore di scatenazione:** Presi F3 per selezionare il menu TRIG. Premere i tasti di direzione in su e in giù per regolare la posizione del trigger Modalità di attivazione: Premere MENU per espandere il menu pop-up, premere F2 in modalità di attivazione. Puoi scegliere tra Auto, Normal e Single. Trigger Edge: premere MENU per espandere il menu pop-up. Presi F3 per selezionare la modalità di spinta. Puoi scegliere tra il rimbalzo di rimbalzo in salita e il rimbalzo di rimbalzo in caduta.
-- e) **Impostazione del connettimento.** Presi F4 per passare dal connettimento CA al connettimento DC. Per questo esperimento, utilizzare solo accoppiamento AC.
-- (f) **Tippi aggiuntivi:** Nel leggere il segnale di tensione è possibile ottenere l'ampiezza dalla forma d'onda del segnale sulla lettura "VPP" (voltaggio picco-picco) o "Vmax" per la tensione massima o l'ampiezza. AVVERTENZA: occasionalmente, se c'è rumore o picchi di tensione, la lettura "Vmax" può essere superiore all'ampiezza di tensione effettiva. Per ottenere risultati più affidabili, verificare o utilizzare la lettura delle forme d'onda dell'oscilloscopio.
+1. **Ingresso:** utilizzare la sonda con cavo BNC (articolo n. 2) e collegarla alla terminale BNC in alto; assicurarsi di bloccarla ruotandola in senso orario.
+2. **Impostazione dell'attenuazione della sonda:** La sonda dispone di un interruttore di attenuazione che influisce sulla misurazione del segnale. Può essere impostato su X1 o X10.
+**IMPORTANTE:** Assicurarsi sempre che l'impostazione di attenuazione della sonda sia X1. Se necessario, è possibile regolare l'impostazione del software dell'oscilloscopio: premere MENU per aprire il menu esteso e premere F4 per alternare "PROBE" tra X1 e X10. 3. **Impostazioni dell'oscilloscopio:**
+- (a) **Intervallo automatico.** Per regolare automaticamente le scale verticale e orizzontale.
+- (b) **Regolazione della scala e della posizione verticale/orizzontale, scala verticale/orizzontale**: premere F1 per selezionare il menu VOL/TIME. Utilizzare i tasti direzionali Su/Giù per regolare la scala di tensione. Utilizzare i tasti direzionali Sinistra/Destra per regolare la scala temporale.
+- (c) **Regolazione della posizione verticale/orizzontale:** Premere F2 per selezionare il menu MOVE. Utilizzare i tasti direzionali su/giù per spostare la forma d'onda verticalmente. Utilizzare i tasti direzionali sinistra/destra per spostare la forma d'onda orizzontalmente. Il cursore di trigger si sposterà insieme alla forma d'onda.
+- (d) **Impostazione del cursore di trigger del sistema di trigger:** premere F3 per selezionare il menu TRIG. Premere i tasti direzionali su e giù per regolare la posizione del trigger. Modalità trigger: premere MENU per espandere il menu a comparsa, premere F2 per la modalità trigger. È possibile scegliere tra Auto, Normale e Singolo. Bordo di trigger: premere MENU per espandere il menu a comparsa. Premere F3 per selezionare la modalità del bordo di trigger. È possibile scegliere tra trigger a fronte di salita e trigger a fronte di discesa.
+- (e) **Impostazione dell'accoppiamento.** Premi F4 per passare dall'accoppiamento AC all'accoppiamento DC. Per questo esperimento, usa solo l'accoppiamento AC.
+- (f) **Suggerimenti aggiuntivi:** Leggendo il segnale di tensione, è possibile ottenere l'ampiezza dalla forma d'onda del segnale sulle indicazioni "VPP" (tensione di picco-picco) oppure "Vmax" per la tensione massima o l'ampiezza. AVVERTENZA: occasionalmente, in presenza di rumore o picchi di tensione, la lettura "Vmax" potrebbe risultare superiore all'ampiezza effettiva della tensione. Si prega di verificare oppure di utilizzare la lettura della forma d'onda tramite oscilloscopio per ottenere un risultato più affidabile.
 
-**3. Modo di misurazione del multimetro:** In modalità multimetro, il dispositivo viene utilizzato per misurare parametri elettrici come tensione e resistenza. In modalità voltometro a corrente continua può catturare le letture massime con fino a 4 cifre significative, ma la frequenza è limitata solo tra $40\ \text{Hz}$ e $1\ \text{kHz}$.
+**3. MODALITÀ DI MISURA DEL MULTIMETRO:** In modalità multimetro, il dispositivo viene utilizzato per misurare parametri elettrici come la tensione e la resistenza. In modalità voltmetro CA, può acquisire letture massime con fino a 4 cifre significative, ma la frequenza è limitata solo tra $40\ \text{Hz}$ e $1\ \text{kHz}$.
 
-1. **Input:** Collegare i cavi con jack alla banana al terminal di ingresso alla banana sul pannello anteriore.
-2. **Voltaggio di misura:**
-- a) Presi F1 per misurare la tensione.
-- (b) Presi F1 di nuovo per passare tra le fasce di tensione AC e DC (utilizzeremo solo la modalità di tensione AC in questo esperimento).
-- (c) **NOTA:** Per le misurazioni di tensione a corrente in modalità multimetro, la gamma di frequenze è limitata solo tra $40\ \text{Hz}$ e $1\ \text{kHz}$. Per misurare la tensione a corrente a frequenza superiore a $1\ \text{kHz}$, si prega di utilizzare la modalità "oscilloscopio".
-3. **Metteria della resistenza:** Presi F2 per misurare la resistenza. Se si premere F2 di nuovo, il ciclo passera' attraverso le seguenti modalità: resistenza, continuità, diodo e capacitanza. Assicurati di selezionare la modalità "resistenza".
+1. **Ingresso:** Collegare i cavi con connettore banana alla morsettiera di ingresso a banana sul pannello frontale.
+2. **Misurazione della tensione:**
+- (a) Premere F1 per misurare la tensione.
+- (b) Premere di nuovo F1 per passare dalle gamme di tensione AC a quelle DC (in questo esperimento utilizziamo solo la modalità di tensione AC).
+- (c) **NOTA:** Per le misurazioni della tensione alternata in modalità multimetro, l'intervallo di frequenza è limitato esclusivamente all'intervallo da $40\ \text{Hz}$ a $1\ \text{kHz}$. Si prega di utilizzare la modalità "Oscilloscope" se si desidera misurare una tensione alternata con frequenza superiore a $1\ \text{kHz}$.
+3. **Misurazione della resistenza:** Premi F2 per misurare la resistenza. Se premi di nuovo F2, verrai fatto scorrere tra le seguenti modalità: resistenza, continuità, diodo e capacità. Assicurati di selezionare la modalità "resistenza".
 
-**4. FUNZIONI ADDITIONALI:**
+**4. FUNZIONI AGGIUNTIVE:**
 
-1. **Stocco automatico ("Stocco automatico"):**
-- (a) Presi il tasto MENU per aprire il menu sistema esteso.
-- b) Presione F2 per selezionare l'impostazione del tempo di spegnimento automatico.
-- (c) Si consiglia di impostarlo a 15 minuti, per conservare la potenza della batteria quando il dispositivo è inattivo.
-2. **Luminanza di retroilluminazione ("Lumina BK"):**
-- (a) Presi il tasto MENU per aprire il menu sistema esteso.
-- (b) Presi F3 per regolare la luminosità di retroilluminazione.
+1. **Spegnimento automatico ("Auto Off"):**
+- (a) Premere il tasto MENU per aprire il menu di sistema esteso.
+- (b) Premere F2 per selezionare l'impostazione dell'orario di spegnimento automatico.
+- (c) Si raccomanda di impostarlo a 15 minuti per risparmiare energia della batteria quando il dispositivo è inattivo.
+2. **Luminosità della retroilluminazione ("BK Light"):**
+- (a) Premere il tasto MENU per aprire il menu di sistema esteso.
+- (b) Premere F3 per regolare la luminosità della retroilluminazione.
 
-**5. RICARGARE L'OSCILLOSCOPO DIGITALE.** Per assicurarsi che il dispositivo sia sempre pronto all' uso, tenere traccia dei livelli di batteria.
+**5. CARICAMENTO DELL'OSCILLOSCOPIO DIGITALE.** Per garantire che il dispositivo sia sempre pronto all'uso, tieni traccia dei livelli di carica della batteria.
 
-1. L'indicatore della batteria è visualizzato in alto a destra del display.
-2. Caricare l'oscilloscopio portatile utilizzando il cavo USB di tipo C e l'adattatore fornito.
-3. Non è raccomandato utilizzare l'oscilloscopio portatile mentre si sta caricando, in quanto questo può provocare rumori non intenzionali.
-4. Per mantenere il livello della batteria, consigliamo di caricare il multimetro quando non è in uso e anche utilizzare la funzione di spegnimento automatico.
+1. L'indicatore della batteria viene visualizzato nell'angolo in alto a destra dello schermo.
+2. Carica l'oscilloscopio portatile utilizzando il cavo USB di tipo C e l'adattatore forniti.
+3. Non si raccomanda di utilizzare l'oscilloscopio portatile mentre è in carica, poiché ciò potrebbe introdurre rumore non intenzionale.
+4. Per mantenere il livello della batteria, consigliamo di ricaricare il multimetro quando non è in uso e di utilizzare anche la funzione di spegnimento automatico.
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1H2lhK7RUFoYdMUcPzFGoOHVoXOFY_Jdh/view)
 **Topic:** [[Electromagnetic Induction]], [[Circuits]]

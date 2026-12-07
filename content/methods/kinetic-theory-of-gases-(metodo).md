@@ -5,8 +5,6 @@ concept_id: method_kinetic_theory_of_gases
 tags:
   - graph/method
 ---
-<img class="concept-icon" src="../static/concept-icons/kinetic-theory-of-gases-metodo.svg" alt="" loading="lazy">
-
 
 
 *Method* — **144** problemi/quesiti.

@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2021 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/star,object/planet"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2021 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/star,object/planet,topic/newtonian-mechanics,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -130,80 +130,50 @@ alcance de parejas verdaderamente enamoradas.
 
 <div class="qlang-split" data-lang="it"></div>
 
-P1. Due tramonde consecutive
-Una coppia innamorata si trova al piede di un lussuoso hotel,
-sul bordo di una idilliaca spiaggia situata nel cerchio equatoriale
-quando, al tramonto, vedono una bella stampa della Terra
-Il sole che si pone su un mare calmo (Fig. 1).
-Uno degli attrazioni di questo lussuoso hotel è la
-la possibilità di osservare un secondo tramonto. Per
-Per facilitare questo capriccio astronomico l'hotel pone la porta d'accesso
-di un ascensore proprio al piede della spiaggia. Per adempiere
-soddisfazione di questo evento, la coppia felice, immediatamente dopo
-Da osservare il primo tramonto, prendere l'ascensore e andare
-sulla terrazza dell'hotel, situata ad un'altezza $H = 20\ \text{m}$, dove si aspettano di poter vedere per la seconda volta così eccitante
-Scena. Per semplicità, consideriamo che l'ascensore salire a una velocità costante $v = 0{,}8\ \text{m/s}$.
-A causa della rotazione terrestre, con velocità angolare $\omega$, la Terra ruota un piccolo angolo $\theta$ che
-provoca, dopo il primo tramonto, l'apparenza di un'ombra di altezza $h$ sulla facciata dell'hotel, tale
-come mostra la figura 2. Per semplificare la situazione descritta, supponiamo che i raggi del sole incidano su
-parallelo al piano del cerchio equatoriale terrestre.
+P1. Due tramonti consecutivi Una coppia innamorata si trova ai piedi di un lussuoso hotel, sulla riva di una spiaggia idilliaca situata sul cerchio equatoriale terrestre, quando, al tramonto, osserva una bella scena del tramonto sul mare calmo (Fig. 1). Una delle attrazioni offerte da questo lussuoso hotel è la possibilità di osservare un secondo tramonto. Per agevolare questa capricciosa esigenza astronomica, l'hotel colloca la porta d'accesso di un ascensore proprio ai piedi della spiaggia. Per soddisfare appieno questa esigenza, la felice coppia, subito dopo aver osservato il primo tramonto, prende l'ascensore e si dirige verso la terrazza dell'hotel, situata a un'altezza $H = 20\ \text{m}$, dove spera di poter vedere per la seconda volta una scena così emozionante. Per semplicità, supporremo che l'ascensore salga con una velocità costante $v = 0{,}8\ \text{m/s}$. A causa della rotazione terrestre, con velocità angolare $\omega$, la Terra ruota di un piccolo angolo $\theta$ che, dopo il primo tramonto, provoca l'apparizione di un'ombra di altezza $h$ sulla facciata dell'hotel, come mostra la figura 2. Per semplificare la situazione descritta, supponiamo che i raggi del Sole incidano parallelamente al piano del cerchio equatoriale terrestre.
 a)
-Calcola il tempo che l'ascensore impiega per raggiungere la terrazza dell'edificio.
+Calcola il tempo che impiega l'ascensore per raggiungere la terrazza dell'edificio.
 b)
-Ottieni l'espressione $h$ di altezza dell'ombra proiettata dalla Terra sullo sfondo dell'hotel in
-La funzione $R$, $\omega$ e $t$.
+Ottieni l'espressione dell'altezza $h$ dell'ombra proiettata dalla Terra sulla facciata dell'hotel in funzione di $R$, $\omega$ e $t$.
 c)
-Determina se la coppia arrivera' in tempo al terrazzo per vedere un secondo tramonto.
-L'equipaggio tecnico dell'hotel decide di migliorare l'attrazione integrando un sistema di controllo del
-L'ascensore che permette di salire contemporaneamente alla sua ombra, in modo che le
-Gli amanti viaggiatori a bordo dell'ascensore possono godere di un lungo tramonto che dura fino a
-che l'ascensore arrivi sulla terrazza.
+Determina se la coppia arriverà in tempo sulla terrazza per vedere un secondo tramonto. Il team tecnico dell'hotel decide di migliorare l'attrazione incorporando un sistema di controllo dell'ascensore che consenta la sua salita simultaneamente all'ombra proiettata su di esso, in modo che gli innamorati viaggiatori a bordo dell'ascensore possano godersi un tramonto prolungato che duri fino a quando l'ascensore non raggiunga la terrazza.
 d)
-Sulla base dell'espressione ottenuta in b), calcola, in base a $R$, $\omega$ e $t$, la velocità a cui dovrebbe
-salire l'ascensore per seguire l'ombra del sole sulla facciata dell'hotel.
+A partire dall'espressione ottenuta in b), calcola, in funzione di $R$, $\omega$ e $t$, la velocità con cui l'ascensore dovrebbe salire per seguire l'ombra del sole sulla facciata dell'hotel.
 
 Fig. 1
 
 Fig. 2
 
-Dado que el ángulo de giro $\theta$ de la Tierra durante la subida del ascensor es pequeño, las funciones
-$\text{sen}\,\theta$ e $\cos\theta$ possono essere avvicinati come segue:
-$\text{sen}\,\theta \approx \theta$; $\cos\theta \approx 1$.
+Poiché l'angolo di rotazione $\theta$ della Terra durante la salita dell'ascensore è piccolo, le funzioni $\text{sen}\,\theta$ e $\cos\theta$ possono essere approssimate nel modo seguente: $\text{sen}\,\theta \approx \theta$; $\cos\theta \approx 1$.
 e)
-Applica l'approccio proposto per semplificare l'espressione della velocità ottenuta nel paragrafo
+Applica l'approccio proposto per semplificare l'espressione della velocità ottenuta nella sezione
 d).
-f)
-Dall'esito precedente deduce con quale velocità deve salire l'ascensore per seguire la
-- Oh, l'ombra. Che tipo di movimento dovrebbe descrivere l'ascensore?
-g)
-Secondo i risultati di cui ai paragrafi e) e f), quanto tempo la coppia innamorata avrà per vivere il matrimonio?
-Il tramonto, dal momento che l'ascensore inizia a salire fino a quando arrivano sulla terrazza dell'hotel?
+f) A partire dal risultato precedente, deduci con quale accelerazione l'ascensore deve salire per seguire l'ombra. Che tipo di moto deve descrivere l'ascensore? g) Secondo i risultati delle sezioni e) e f), quanto tempo godrà la coppia innamorata del tramonto da quando l'ascensore inizia a salire fino a quando arrivano sulla terrazza dell'hotel?
 
-Dati: - Radio Terra $R_T = 6{,}37 \times 10^6\ \text{m}$.
+Dati: - Raggio della Terra $R_T = 6{,}37 \times 10^6\ \text{m}$.
 
 P1. Soluzione
-a) L'ascensore sale a velocità costante, in modo che ci vorrà un tempo $t_1$ per raggiungere il terrazzo;
+a) L'ascensore sale a velocità costante, per cui impiegherà un tempo $t_1$ per arrivare sulla terrazza,
 
 $$v = \frac{H}{t_1} \quad\Rightarrow\quad t_1 = \frac{H}{v} = \frac{20}{0{,}8} \quad\Rightarrow\quad t_1 = 25\ \text{s}$$
 
-b) Secondo la figura 2, del triangolo rettangolo di angolo $\theta$ che ha per cateti $R$ e il raggio del Sole tangente a
-la superficie della Terra, si deduce
+b) Secondo la figura 2, del triangolo rettangolo con angolo $\theta$, che ha come cateti $R$ e il raggio del Sole tangente a
+La superficie della Terra si deduce
 
 $$\cos\theta = \frac{R}{R+h} \quad\Rightarrow\quad h = R\left(\frac{1}{\cos\theta} - 1\right)$$
 
-sostituendo $\theta = \omega t$,
+Sostituendo $\theta = \omega t$,
 
 $$h = R\left(\frac{1}{\cos\omega t} - 1\right) \quad (1)$$
 
-c) Durante el tiempo $t_1$ que el ascensor tarda en llegar a la terraza del hotel, la sombra del sol alcanzará una
+c) Durante il tempo $t_1$ che l'ascensore impiega per raggiungere la terrazza dell'hotel, l'ombra del sole raggiungerà una
 altezza
 
 $$h = 6{,}371\cdot10^6\left(\frac{1}{\cos\left(\frac{2\pi}{24\cdot3600}\,25\right)} - 1\right) \quad\Rightarrow\quad h = 10{,}52\ \text{m}$$
 
-Questa altezza è inferiore alla altezza della terrazza dell'hotel, quindi la coppia arriverà in tempo per
-osservare il secondo tramonto.
-d) Per seguire il tramonto, l'ascensore deve salire alla stessa velocità con cui l'ombra sale;
-che possiamo ottenere dall'equazione (1),
+Questa altezza è inferiore all'altezza della terrazza dell'hotel, quindi la coppia arriverà sì in tempo per osservare il secondo tramonto.
+d) Per seguire il tramonto, l'ascensore dovrà salire alla stessa velocità con cui sale l'ombra,
+che possiamo ottenere a partire dall'equazione (1),
 
 $$v(t) = \frac{dh}{dt} \quad\Rightarrow\quad v(t) = \frac{R\omega\,\text{sen}(\omega t)}{\cos^2(\omega t)}$$
 
@@ -211,25 +181,19 @@ e) Con l'approccio proposto possiamo ottenere un'espressione della velocità pi�
 
 $$v(t) = R\omega^2 t \quad (2)$$
 
-f) L'accelerazione può essere ottenuta dall'espressione (2) come
+f) A partire dall'espressione (2), possiamo ottenere l'accelerazione come
 
 $$a(t) = \frac{dv}{dt} \quad\Rightarrow\quad a(t) = R\omega^2$$
 
-L'espressione ottenuta indica che l'accelerazione è costante, quindi l'ascensore deve salire con un
-movimento uniformemente accelerato.
-g) Poiché l'ascensore sale con un movimento uniformemente accelerato, il tempo di salita $t_2$ fino alla fine del ciclo di
-terrazza del edificio, a una altezza $H$, sarà determinata da
+L'espressione ottenuta indica che l'accelerazione è costante, per cui l'ascensore deve salire con un moto uniformemente accelerato. g) Poiché l'ascensore sale con un moto uniformemente accelerato, il tempo $t_2$ che impiega per salire fino alla terrazza dell'edificio, a un'altezza $H$, sarà determinato da
 
 $$H = \frac{1}{2}at_2^2 = \frac{1}{2}R\omega^2 t_2^2 \quad\Rightarrow\quad t_2 = \sqrt{\frac{2H}{R\omega^2}} = \sqrt{\frac{2\cdot20}{6{,}371\cdot10^6\left(\frac{2\pi}{24\cdot3600}\right)^2}} \quad\Rightarrow\quad t_2 = 34{,}45\ \text{s}$$
 
-Quindi gli innamorati avranno un po' più di mezzo minuto per procedere alla loro dichiarazione d'amore,
-Il tempo che, in termini fisici, non può essere determinato se è sufficiente o meno. Per questo tempo
-La maggior parte dei progetti di ricerca e di sviluppo sono stati realizzati in modo che la produzione di energia sia più rapida.
-La portata di coppie veramente innamorate.
+Dunque, gli innamorati avranno a disposizione poco più di mezzo minuto per procedere alla propria dichiarazione d'amore; un tempo che, in termini fisici, non si può stabilire se sia o meno sufficiente. Per rendere questo tempo più lungo, sarebbe necessario aggiungere piante all'edificio oppure rallentare la rotazione del Sole: una cosa che è alla portata solo delle coppie veramente innamorate.
 
 <!--fig:start-->
 ![[_attachments/2021 32_oaf_2021_prueba_teorica/2021 32_oaf_2021_prueba_teorica_p2_f1.png]]
-*geometria ombra Terra-Sole hotel*
+*geometria dell'ombra Terra-Sole hotel*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]], [[Astrophysics]]
@@ -322,10 +286,14 @@ Thus, the couple will enjoy more than half a minute to proceed with their declar
 ![[_attachments/2021 32_oaf_2021_prueba_teorica/2021 32_oaf_2021_prueba_teorica_p2_f1.png]]
 *geometry of Earth-Sun shadow hotel*
 <!--fig:end-->
+**Topic:** [[Newtonian Mechanics]], [[Astrophysics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Star (object)|Star]], [[Planet (object)|Planet]]
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2021 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/black-hole,object/star,object/planet"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2021 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/black-hole,object/star,object/planet,topic/gravitation,topic/astrophysics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -508,168 +476,77 @@ $$M_* = \frac{4\pi^2}{G}\left(\frac{T^2}{a^3}\right)^{-1} = \frac{4\pi^2}{6{,}67
 
 <div class="qlang-split" data-lang="it"></div>
 
-P2. La cacciatrice di buchi neri
-I buchi neri sono oggetti astrofisici che concentrano una massa così grande che non c'è nemmeno la luce.
-può sfuggire al campo gravitazionale che generano. Questa proprietà rende invisibili e quindi
-molto difficili da individuare, salvo per i loro effetti gravitazionali, poiché governano la dinamica delle stelle
-che orbitano intorno a loro. I buchi neri sembrano emettere forme diverse di radiazione, in realtà.
-originata dalla materia che li circonda.
-Sagittarius A* è un oggetto compatto e luminoso in onde
-radio nel centro della Via Lattea, a 26 mila anni luce dal
-Sistema solare. Sagittarius A fu scoperto nel 1931 da Karl
-Jansky, e consiste in diverse fonti di onde radio
-che nel 1974 sono state risolte, essendo Sagittario
-A* la denominazione che ha ricevuto la più intensa e compatta di
-tutte.
-Sagittarius A* si trova nel foco delle orbite di
-varie stelle, i cui movimenti orbitali sono stati analizzati
-per più di 16 anni da Andrea Ghez e Reinhard Genzel.
-La figura 1 mostra le orbite apparenti1 di sei di queste
-Le stelle.
-Le osservazioni di Ghez e Genzel hanno rivelato che la
-l'esistenza di un oggetto invisibile ed estremamente pesante,
-compatibile con un buco nero supermassiccio, che attira
-Le stelle orbitano intorno a loro in modo incredibile.
-velocità. Andrea Ghez ha ottenuto, insieme a Reinhard Genzel, il
-Premio Nobel di Fisica nel 2020 per la sua ricerca pionieristica
-che ha permesso di scoprire questo buco nero supermassiccio, che
-Si trova al centro della Via Lattea, il quarto
-donna in ricevere questo premio sin dalla sua istituzione2.
-Supponiamo in modo semplificato che si possa
-Applicare la dinamica newtonica alle orbite delle stelle che
-circondano Sagittarius A*, quindi non è necessario inserire
-correzioni di Relatività Generale.
+P2. La cacciatrice di buchi neri. I buchi neri sono oggetti astrofisici che concentrano una massa così grande che nemmeno la luce può sfuggire al campo gravitazionale da essi generato. Questa proprietà li rende invisibili e quindi molto difficili da rilevare, salvo che per i loro effetti gravitazionali, poiché essi governano la dinamica delle stelle che orbitano nel loro ambiente. I buchi neri sembrano emettere diverse forme di radiazione, in realtà originata dalla materia che "cade" al loro interno. Sagittarius A* è un oggetto compatto e luminoso alle onde radio al centro della Via Lattea, a 26.000 anni luce dal Sistema Solare. Sagittarius A fu scoperto nel 1931 da Karl Jansky e consiste in diverse sorgenti di onde radio sovrapposte, le quali nel 1974 furono risolte; Sagittarius A* è la denominazione assegnata a quella più intensa e compatta di tutte. Sagittarius A* si trova nel fuoco delle orbite di diverse stelle, i cui moti orbitali furono analizzati per più di 16 anni da Andrea Ghez e Reinhard Genzel. Nella figura 1 sono mostrate le orbite apparenti1 di sei di queste stelle. Le osservazioni di Ghez e Genzel hanno rivelato l'esistenza di un oggetto invisibile ed estremamente massiccio, compatibile con un buco nero supermassiccio, il quale attrae tali stelle in modo che queste orbitino attorno a esso a velocità incredibili. Andrea Ghez ottenne, insieme a Reinhard Genzel, il premio Nobel per la Fisica nel 2020 per la sua ricerca pionieristica che ha permesso di scoprire questo buco nero supermassiccio, situato al centro della Via Lattea; ella è stata la quarta donna a ricevere questo premio dalla sua istituzione2. Supponiamo in modo semplificato che si possa applicare la dinamica newtoniana alle orbite delle stelle che circondano Sagittarius A*, cosicché non sia necessario introdurre correzioni della Relatività Generale.
 a)
-Esprime la terza legge di Kepler in funzione della massa $M$ dell'oggetto centrale. Per questo si può supporre
-orbite circolari.
-Concentreremo la nostra attenzione sulle stelle S1 e S2, i cui dati sono indicati alla fine. Le sue orbite sono
-Elipsi molto eccentrici, il cui semiegio maggiore equivale al raggio orbitale medio.
+Esprimi la terza legge di Keplero in funzione della massa $M$ dell'oggetto centrale. A tal fine, puoi supporre orbite circolari. Concentreremo la nostra attenzione sulle stelle S1 e S2, i cui dati sono indicati alla fine. Le loro orbite sono ellissi molto eccentriche3, il cui semiasse maggiore equivale al raggio orbitale medio.
 b)
-Sulla base dei dati delle orbite di S1 e S2, verifica che rispettano la terza legge di Kepler.
-_______________________________________________________________________________________
-(1)
-L'orbita apparente è la traiettoria della stella osservata dalla Terra, cioè la proiezione dell'orbita sulla Terra.
-piano perpendicolare alla nostra linea di vista.
-(2)
-Andrea Ghez condivide metà del premio Nobel con Reinhard Genzel. L'altra metà del premio Nobel è per
-Roger Penrose per aver scoperto che la formazione di buchi neri è una conseguenza diretta della teoria generale della
-la relatività di Albert Einstein.
-(3)
-L'escentricità di un'orbita è correlata alle distanze all'afélium, $r_A$, e al perihelium, $r_P$, in forma
+A partire dai dati delle orbite di S1 e S2, verifica che esse soddisfino la terza legge di Keplero. _______________________________________________________________________________________ (1) L'orbita apparente è la traiettoria della stella osservata dalla Terra, cioè la proiezione dell'orbita sul piano perpendicolare alla nostra linea di vista. (2) Andrea Ghez condivide metà del premio Nobel con Reinhard Genzel. L'altra metà del premio Nobel spetta a Roger Penrose per la scoperta che la formazione dei buchi neri è una conseguenza diretta della teoria della relatività generale di Albert Einstein. (3) L'eccentricità di un'orbita è legata alle distanze dall'afelio, $r_A$, e dal perielio, $r_P$, nella forma
 
 $$e = \frac{r_A - r_P}{r_A + r_P}$$
 
 Fig. 2: Andrea Ghez
 
-Il suo nome è stato firmato in un'unica occasione.
-Fig. 1
+https://en.wikipedia.org/wiki/Sagittarius_A* Fig. 1
 
 c)
-Calcola la massa $M_*$ dell'oggetto centrale, responsabile del movimento delle stelle S1 e S2.
-Le dimensioni dell'oggetto centro non sono note, ma sono state accostate ad una sfera radio
-$R_* = 2{,}2\cdot10^7\ \text{km}$.
+Calcola la massa $M_*$ dell'oggetto centrale, responsabile del moto delle stelle S1 e S2. Le dimensioni dell'oggetto "centrale" non sono note, ma sono state delimitate entro una sfera di raggio $R_* = 2{,}2\cdot10^7\ \text{km}$.
 d)
-Calcola l'accelerazione della gravità che avremmo osservato in un punto sul bordo di tale distribuzione
-di massa, presumibilmente sferica, in unità $g$, l'accelerazione della gravità sulla superficie terrestre.
+Calcola l'accelerazione di gravità che osserveremmo in un punto sul bordo di tale distribuzione di massa, supposta sferica, in unità di $g$, l'accelerazione di gravità sulla superficie terrestre.
 e)
-Qual è la velocità di scarico di tale oggetto in unità della velocità della luce?
-in vuoto, $c$?
-Quando un oggetto non puntuale è sottoposto all'azione gravitazionale di un altro appariscono su di esso ciò che si
-La forza di marea è la differenza tra le forze gravitazionali che un'altra
-massa $m$ in diverse posizioni della superficie dell'oggetto non puntuale4. Sono definite come la differenza tra
-la forza che agisce sulla massa $m$ in un punto della superficie dell'oggetto non puntuale meno la forza che
-agisce su tale massa se si trova al centro dell'oggetto.
-La situazione semplificata è illustrata in figura 3.
-Considereremo i punti A e B, sulla superficie del
-oggetto radio $R$ su cui agisce l'azione gravitazionale
-di massa $M$ (che possiamo considerare puntuale); C è il
-centro dell'oggetto, a distanza $r$ dalla massa $M$;
-di superficie più vicina alla massa $M$ e B più
-- Non lo so. Tutti i punti sono allineati.
-f)
-Calcolare5 la forza di marea per una massa $m$ collocata nei punti A e B, in funzione di $r$, $R$ e $M$,
-Indicando il modulo, la direzione e il senso.
-g)
-Determina il rapporto tra la forza di marea che agisce sul punto A della Terra a causa della
-l'azione combinata del sole e della luna quando i tre sono perfettamente allineati e la forza di
-La marea che avrebbe sperimentato tale punto A sulla Terra se si trovasse situato sul perihelio della Terra
-Orbita della stella S2 attorno a Sagittario A*.
+Quale sarebbe la velocità di fuga corrispondente a detto oggetto, in unità di velocità della luce nel vuoto, $c$? Quando un oggetto non puntiforme è sottoposto all'azione gravitazionale di un altro, su di esso compaiono quelle che vengono chiamate forze di marea, dovute alla differenza delle forze gravitazionali che una massa $m$ subirebbe in posizioni diverse sulla superficie dell'oggetto non puntiforme4. Esse sono definite come la differenza tra la forza che agisce sulla massa $m$ in un punto della superficie dell'oggetto non puntiforme e la forza che agirebbe su detta massa se fosse collocata nel punto centrale dell'oggetto. La situazione semplificata è illustrata nella figura 3. Considereremo i punti A e B, sulla superficie dell'oggetto di raggio $R$ su cui agisce l'azione gravitazionale della massa $M$ (che possiamo considerare puntiforme); C è il centro dell'oggetto, a distanza $r$ dalla massa $M$; A è il punto della superficie più vicino alla massa $M$ e B è il più lontano. Tutti i punti sono allineati. f) Calcola5 la forza di marea per una massa $m$ posta nei punti A e B, in funzione di $r$, $R$ e $M$, indicandone il modulo, la direzione e il verso. g) Determina il rapporto tra la forza di marea che agisce sul punto A della Terra a causa dell'azione combinata del Sole e della Luna quando i tre sono perfettamente allineati, e la forza di marea che detto punto A subirebbe sulla Terra se questa fosse collocata nel perielio dell'orbita della stella S2 attorno a Sagittarius A*.
 
-Dati:
-- eccentricità dell'orbita di S1, $e_1 = 0{,}5560$
-- eccentricità dell'orbita di S2, $e_2 = 0{,}8843$
-- Periodo orbitale di S1, $T_1 = 166\ \text{años}$
-- Periodo orbitale di S2, $T_2 = 16{,}1\ \text{años}$
-- Distanza per perihelione di S1, $r_{P1} = 2160{,}7\ \text{UA}$
-- Distanza da S2 perielio, $r_{P2} = 118{,}4\ \text{UA}$
-- unità astronomica, $1\ \text{UA} = 1{,}5\cdot10^{11}\ \text{m}$
-- Velocità della luce in vuoto, $c = 3\cdot10^8\ \text{m/s}$
-- Massa del Sole, $M_\odot = 1{,}99\cdot10^{30}\ \text{kg}$
-- Massa della luna, $M_L = 7{,}34\cdot10^{22}\ \text{kg}$
-- Distanza Sole-Terra, $r_S = 1\ \text{UA}$
-- Distanza Luna-Terra, $r_L = 3{,}844\cdot10^5\ \text{km}$
-- Costante gravitazionale $G = 6{,}67\cdot10^{-11}\ \text{N m}^2\text{kg}^{-2}$
-- Radio Terra $R_T = 6{,}37\times10^6\ \text{m}$
-________________________________________________________________________________________
-(4)
-Le forze delle maree provocano le maree sulla Terra, sono responsabili del fatto che vediamo sempre la stessa faccia della Luna e
-frenano continuamente la rotazione della Terra. Se le forze di marea su un oggetto solido sono molto grandi, potrebbero
-e di creare la sua rottura.
-(5)
-Poiché in genere si soddisferà $r \gg R$, si possono utilizzare le seguenti approcci:
+Dati: - Eccentricità dell'orbita di S1, $e_1 = 0{,}5560$ - Eccentricità dell'orbita di S2, $e_2 = 0{,}8843$ - Periodo orbitale di S1, $T_1 = 166\ \text{años}$ - Periodo orbitale di S2, $T_2 = 16{,}1\ \text{años}$ - Distanza dal perielio di S1, $r_{P1} = 2160{,}7\ \text{UA}$ - Distanza dal perielio di S2, $r_{P2} = 118{,}4\ \text{UA}$ - Unità astronomica, $1\ \text{UA} = 1{,}5\cdot10^{11}\ \text{m}$ - Velocità della luce nel vuoto, $c = 3\cdot10^8\ \text{m/s}$ - Massa del Sole, $M_\odot = 1{,}99\cdot10^{30}\ \text{kg}$ - Massa della Luna, $M_L = 7{,}34\cdot10^{22}\ \text{kg}$ - Distanza Sole-Terra, $r_S = 1\ \text{UA}$ - Distanza Luna-Terra, $r_L = 3{,}844\cdot10^5\ \text{km}$ - Costante gravitazionale $G = 6{,}67\cdot10^{-11}\ \text{N m}^2\text{kg}^{-2}$ - Raggio della Terra $R_T = 6{,}37\times10^6\ \text{m}$ ________________________________________________________________________________________ (4) Le forze di marea provocano le maree sulla Terra, sono responsabili del fatto che vediamo sempre la stessa faccia della Luna e frenano continuamente la rotazione della Terra. Se le forze di marea agenti su un oggetto solido sono molto grandi, potrebbero provocarne la rottura. (5) Poiché in generale vale $r \gg R$, puoi utilizzare le approssimazioni:
 
 $$\frac{1}{(1-R/r)^2} \approx 1 + 2\frac{R}{r}; \qquad \frac{1}{(1+R/r)^2} \approx 1 - 2\frac{R}{r}$$
 
 Fig. 3
 
 P2. Soluzione
-a) Supponiamo orbite circolari di radio $r$ che la forza centripetal sia uguale alla forza gravitazionale,
+a) Supponendo orbite circolari di raggio $r$, possiamo uguagliare la forza centripeta alla forza gravitazionale,
 
 $$G\frac{Mm}{r^2} = m\frac{v^2}{r}$$
 
-Il periodo di orbita $T$ può essere correlato alla velocità orbitale e alla lunghezza della circonferenza,
+Il periodo dell'orbita $T$ può essere messo in relazione con la velocità orbitale e la lunghezza della circonferenza,
 
 $$T = \frac{2\pi r}{v}$$
 
-Da dove, se si sbarazza di $v$ e si sostituisce nell'espressione della forza centripeta, si ottiene,
+Da qui, se isoliamo $v$ e sostituiamo nell'espressione della forza centripeta, otteniamo,
 
 $$G\frac{M}{r^2} = \frac{\left(\frac{2\pi r}{T}\right)^2}{r} \quad\Rightarrow\quad \frac{T^2}{r^3} = \frac{4\pi^2}{GM}$$
 
-Per le orbite elliptiche, questa relazione diventa
+Per le orbite ellittiche, questa relazione diventa
 
 $$\frac{T^2}{a^3} = \frac{4\pi^2}{GM} \quad (1)$$
 
-Essendo $a$ la semicirca maggiore dell'orbita (corrispondente al raggio orbitale medio).
-b) Per verificare la legge di Kepler utilizzando i dati delle orbite S1 e S2 calcoliamo il quadrato del
-periodo orbitale diviso dal cubo del semiegio maggiore dell'orbita. Questo coefficiente deve essere costante. A
-Sulla base dei dati dell'eccentricità orbitale, $e$, e della distanza al perihelione, $r_P$, calcoliamo la distanza al
-aereo, $r_A$,
+Sia $a$ il semiasse maggiore dell'orbita (che coincide con il raggio orbitale medio).
+b) Per verificare la legge di Keplero utilizzando i dati delle orbite S1 e S2, calcoliamo il quadrato del
+Periodo orbitale diviso per il cubo del semiasse maggiore dell'orbita. Questo quoziente deve essere costante. A partire dai dati sull'eccentricità orbitale, $e$, e sulla distanza dal perielio, $r_P$, calcoliamo la distanza dall'afelio, $r_A$,
 
 $$r_A = r_P\frac{1+e}{1-e}$$
 
-Sostituendo i dati della tabella per l'escentricità di S1 e S2 otteniamo
+Sostituendo i dati della tabella per l'eccentricità di S1 e S2, otteniamo
 
 $$r_{A1} = 3{,}5\,r_{P1}; \qquad r_{A2} = 16{,}3\,r_{P2}$$
 
-Quindi la semiaestria maggiore delle sue orbite sarà
+Pertanto, il semiasse maggiore delle loro orbite sarà
 
 $$a_1 = \frac{1}{2}(r_{A1} + r_{P1}) = 2{,}25\,r_{P1} = 4861{,}58\ \text{UA}$$
 
 $$a_2 = \frac{1}{2}(r_{A2} + r_{P2}) = 8{,}65\,r_{P2} = 1024{,}16\ \text{UA}$$
 
-Si verifica che
+Se verifica che
 
 $$\frac{T_1^2}{a_1^3} = \frac{T_2^2}{a_2^3} \cong 2{,}4\cdot10^{-7}\ \text{años}^2/\text{UA}^3 \quad (2)$$
 
-Quindi possiamo concludere che si adempie alla legge di Kepler per le orbite di S1 e S2.
-c) Per calcolare la massa $M_*$ dell'oggetto centrale, la dischiamo dall'espressione (1) della legge di Kepler che
-abbiamo ottenuto al punto (a) e sostituito con il valore ottenuto al punto (2)
+Pertanto, possiamo concludere che la legge di Keplero è soddisfatta per le orbite di S1 e S2.
+c) Per calcolare la massa $M_*$ dell'oggetto centrale, la si isola dall'espressione (1) della legge di Keplero che
+li abbiamo ottenuti nella sezione a) e li abbiamo sostituiti con il valore ottenuto in (2)
 
 $$M_* = \frac{4\pi^2}{G}\left(\frac{T^2}{a^3}\right)^{-1} = \frac{4\pi^2}{6{,}67\cdot10^{-11}}(2{,}4\cdot10^{-7})^{-1} \quad\Rightarrow\quad M_* = 8{,}35\cdot10^{36}\ \text{kg} = 4{,}18\cdot10^6\,M_\odot$$
 
 <!--fig:start-->
 ![[_attachments/2021 32_oaf_2021_prueba_teorica/2021 32_oaf_2021_prueba_teorica_p5_f2.png]]
-Orbita stellare attorno a Sagittario A
+*le stelle orbitano attorno a Sagittario A
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2021 32_oaf_2021_prueba_teorica/2021 32_oaf_2021_prueba_teorica_p6_f3.png]]
@@ -684,130 +561,41 @@ Orbita stellare attorno a Sagittario A
 
 <div class="qlang-split" data-lang="en"></div>
 
-P2. The black hole hunter
-Black holes are astrophysical objects that concentrate mass so large that not even light can be seen.
-It can escape the gravitational field they generate. This property makes them invisible and therefore
-Very difficult to detect, except for their gravitational effects, as they govern the dynamics of stars.
-orbiting in their environment. Black holes seem to emit different forms of radiation, actually.
-The origin of the matter in them.
-Sagittarius A* is a compact, bright object in waves
-The radiation at the center of the Milky Way, 26,000 light-years from Earth
-The solar system. Sagittarius A was discovered in 1931 by Karl
-Jansky, and consists of different radio wave sources
-overlapping, which in 1974 were resolved, being Sagittarius
-A* the name given to the most intense and compact of the
-All of them.
-Sagittarius A* is in the focus of the orbits of the
-Several stars, whose orbital motions were analyzed
-For over 16 years by Andrea Ghez and Reinhard Genzel.
-Figure 1 shows the apparent orbits1 of six of these
-The stars.
-The observations of Ghez and Genzel have revealed the
-the existence of an invisible and extremely heavy object,
-It is compatible with a supermassive black hole, which attracts
-These stars orbit around them in incredible ways.
-speed. Andrea Ghez obtained, together with Reinhard Genzel, the
-Nobel Prize in Physics in 2020 for his pioneering research
-which has allowed us to discover this supermassive black hole, which
-It is located in the center of the Milky Way, being the fourth
-The award is the first of its kind to be awarded since its inception.
-Let's assume in a simplified way that you can
-Apply newtonian dynamics to the orbits of stars that
-surround Sagittarius A*, so it is not necessary to enter
-The correction of general relativity.
+P2. The Black Hole Hunter. Black holes are astrophysical objects that concentrate such a large mass that not even light can escape from the gravitational field they generate. This property makes them invisible and therefore very difficult to detect, except through their gravitational effects, since they govern the dynamics of the stars that orbit in their vicinity. Black holes appear to emit different forms of radiation that are actually produced by the matter that "falls" into them. Sagittarius A* is a compact, bright radio source at the center of the Milky Way, 26,000 light-years from the Solar System. Sagittarius A was discovered in 1931 by Karl Jansky and consists of different overlapping radio sources; in 1974 these were resolved, and Sagittarius A* was the name given to the most intense and compact of them all. Sagittarius A* lies at the focus of the orbits of several stars, whose orbital motions were analyzed for more than 16 years by Andrea Ghez and Reinhard Genzel. Figure 1 shows the apparent1 orbits of six of these stars. The observations by Ghez and Genzel have revealed the existence of an invisible, extremely massive object consistent with a supermassive black hole, which pulls these stars in such a way that they orbit around it at incredible speeds. Together with Reinhard Genzel, Andrea Ghez was awarded the Nobel Prize in Physics in 2020 for their pioneering research that made it possible to discover this supermassive black hole, which lies at the center of the Milky Way; she was the fourth woman to receive this prize since its establishment2. Let us assume, in a simplified manner, that Newtonian dynamics can be applied to the orbits of the stars surrounding Sagittarius A*; thus, there is no need to introduce general-relativistic corrections.
 a)
-Expresa la tercera ley de Kepler en función de la masa $M$ del objeto central. For that you can assume
-orbiting in a circular orbit.
-We're going to focus our attention on the stars S1 and S2, whose data are indicated at the end. Its orbits are
-Very eccentric ellipses3, the major half-life of which is equal to the average orbital radius.
+Express Kepler's third law in terms of the mass $M$ of the central object. To do this, you can assume circular orbits. We will focus our attention on the stars S1 and S2, whose data are given at the end. Their orbits are highly eccentric ellipses3, whose semi-major axis is equal to the average orbital radius.
 b)
-From the data of the orbits of S1 and S2, you check that they meet Kepler's third law.
-_______________________________________________________________________________________
-(1)
-The apparent orbit is the path of the star as seen from Earth, i.e. the projection of the orbit over the
-plane perpendicular to our line of sight.
-(2)
-Andrea Ghez shares half the Nobel Prize with Reinhard Genzel. The other half of the Nobel Prize goes to
-Roger Penrose for finding that black hole formation is a direct consequence of the general theory of
-It's the theory of relativity of Albert Einstein.
-(3)
-The eccentricity of an orbit is related to the distances to the aphelion, $r_A$, and to the perihelion, $r_P$, in the form
+Using the data from the orbits of S1 and S2, verify that they satisfy Kepler's third law. _______________________________________________________________________________________ (1) The apparent orbit is the path of the star as observed from Earth—that is, the projection of the orbit onto the plane perpendicular to our line of sight. (2) Andrea Ghez shares half of the Nobel Prize with Reinhard Genzel. The other half of the Nobel Prize goes to Roger Penrose for his discovery that the formation of black holes is a direct consequence of Albert Einstein's general theory of relativity. (3) The eccentricity of an orbit is related to the distances at aphelion, $r_A$, and at perihelion, $r_P$, in the form
 
 $$e = \frac{r_A - r_P}{r_A + r_P}$$
 
 Fig. 2: Andrea Ghez
 
-https://en.wikipedia.org/wiki/Sagittarius_A*
-Fig. 1
+https://en.wikipedia.org/wiki/Sagittarius_A* Fig. 1
 
 c)
-Calculates the mass $M_*$ of the central object, responsible for the movement of the stars S1 and S2.
-The dimensions of the object are unknown, but they have been attached to a radio sphere.
-$R_* = 2{,}2\cdot10^7\ \text{km}$.
+Calculate the mass $M_*$ of the central object responsible for the motion of stars S1 and S2. The dimensions of the “central” object are not known, but they have been bounded within a sphere of radius $R_* = 2{,}2\cdot10^7\ \text{km}$.
 d)
-Calculate the gravitational acceleration we would observe at a point on the edge of that distribution
-of mass, assumed spherical, in units of $g$, the acceleration of gravity on the earth's surface.
+Calculate the acceleration due to gravity that we would observe at a point on the edge of said mass distribution, assumed to be spherical, in units of $g$, the acceleration due to gravity at the Earth's surface.
 e)
-What would be the escape velocity of that object in units of the speed of light?
-in the vacuum, $c$?
-When a non-point object is subjected to the gravitational action of another object, what appears over it is
-They call tidal forces, because of the difference in gravitational forces that would be experienced by a
-mass $m$ at different positions on the surface of the non-point object4. They are defined as the difference between
-The force acting on the mass $m$ at a point on the surface of the object not punctuated less the force that
-It would act on that mass if it were located at the centre of the object.
-The simplified situation is illustrated in Figure 3.
-We will consider points A and B on the surface of the
-radio object $R$ on which the gravitational action acts
-of mass $M$ (which we can consider pointed); C is the
-The object centre, at a distance $r$ from the mass $M$;
-of the surface closest to the mass $M$ and B the nearest
-I'm going to go away. All points are aligned.
-f)
-Calculate5 the tidal force for a mass $m$ placed at points A and B, based on $r$, $R$ and $M$,
-indicating its module, direction and direction.
-g)
-It determines the relationship between the tidal force acting on point A of the Earth due to the
-The combined action of the Sun and Moon when the three are perfectly aligned and the force of the
-The tidal wave that would be experienced by point A on Earth if it were placed at the perihelion of the
-orbit of the star S2 around Sagittarius A*.
+What would the escape velocity corresponding to said object be, in units of the speed of light in a vacuum, $c$? When a non-point object is subject to the gravitational influence of another, what are known as tidal forces appear on it; these forces arise from the difference in the gravitational forces that a mass $m$ would experience at different positions on the surface of the non-point object4. Tidal forces are defined as the difference between the force acting on the mass $m$ at a point on the surface of the non-point object and the force that would act on that mass if it were located at the central point of the object. The simplified situation is illustrated in Figure 3. We will consider points A and B on the surface of an object of radius $R$ that is subject to the gravitational influence of the mass $M$ (which we can regard as point-like); C is the center of the object, at a distance $r$ from the mass $M$; A is the point on the surface closest to the mass $M$, and B is the point farthest from it. All the points are collinear. f) Calculate5 the tidal force for a mass $m$ placed at points A and B, in terms of $r$, $R$, and $M$, stating its magnitude, direction, and sense. g) Determine the ratio between the tidal force acting on point A of the Earth due to the combined action of the Sun and the Moon when the three are perfectly aligned, and the tidal force that said point A on the Earth would experience if the Earth were placed at perihelion in the orbit of star S2 around Sagittarius A*.
 
-The data:
-- Excentricity of the orbit of S1, $e_1 = 0{,}5560$
-- Excentricity of the orbit of S2, $e_2 = 0{,}8843$
-- orbital period of S1, $T_1 = 166\ \text{años}$
-- orbital period of S2, $T_2 = 16{,}1\ \text{años}$
-- S1 perihelion distance, $r_{P1} = 2160{,}7\ \text{UA}$
-- S2 perihelion distance, $r_{P2} = 118{,}4\ \text{UA}$
-- Astronomical unit, $1\ \text{UA} = 1{,}5\cdot10^{11}\ \text{m}$
-- Speed of light in vacuum, $c = 3\cdot10^8\ \text{m/s}$
-- Mass of the Sun, $M_\odot = 1{,}99\cdot10^{30}\ \text{kg}$
-- Mass of the Moon, $M_L = 7{,}34\cdot10^{22}\ \text{kg}$
-- Sun-Earth distance, $r_S = 1\ \text{UA}$
-- Moon-Earth distance, $r_L = 3{,}844\cdot10^5\ \text{km}$
-- Gravitational constant $G = 6{,}67\cdot10^{-11}\ \text{N m}^2\text{kg}^{-2}$
-- Radio of the Earth $R_T = 6{,}37\times10^6\ \text{m}$
-________________________________________________________________________________________
-(4)
-The tidal forces cause the tides on Earth, they're responsible for making us always see the same face of the moon and
-They continuously slow down the Earth's rotation. If the tidal forces on a solid object are too great, they could
-cause its rupture.
-(5)
-Since $r \gg R$ will generally be met, you can use the following approaches:
+Data: - Eccentricity of S1's orbit, $e_1 = 0{,}5560$ - Eccentricity of S2's orbit, $e_2 = 0{,}8843$ - Orbital period of S1, $T_1 = 166\ \text{años}$ - Orbital period of S2, $T_2 = 16{,}1\ \text{años}$ - Perihelion distance of S1, $r_{P1} = 2160{,}7\ \text{UA}$ - Perihelion distance of S2, $r_{P2} = 118{,}4\ \text{UA}$ - Astronomical unit, $1\ \text{UA} = 1{,}5\cdot10^{11}\ \text{m}$ - Speed of light in a vacuum, $c = 3\cdot10^8\ \text{m/s}$ - Mass of the Sun, $M_\odot = 1{,}99\cdot10^{30}\ \text{kg}$ - Mass of the Moon, $M_L = 7{,}34\cdot10^{22}\ \text{kg}$ - Sun-Earth distance, $r_S = 1\ \text{UA}$ - Moon-Earth distance, $r_L = 3{,}844\cdot10^5\ \text{km}$ - Gravitational constant $G = 6{,}67\cdot10^{-11}\ \text{N m}^2\text{kg}^{-2}$ - Earth's radius $R_T = 6{,}37\times10^6\ \text{m}$ ________________________________________________________________________________________ (4) Tidal forces cause tides on Earth, are responsible for our always seeing the same face of the Moon, and continuously slow Earth's rotation. If tidal forces on a solid object are very large, they could cause the object to break apart. (5) Since in general $r \gg R$ will hold, you can use the approximations:
 
 $$\frac{1}{(1-R/r)^2} \approx 1 + 2\frac{R}{r}; \qquad \frac{1}{(1+R/r)^2} \approx 1 - 2\frac{R}{r}$$
 
 Fig. 3
 
 P2. Solution
-(a) Assuming circular radial orbits $r$ we can equate the centrifugal force with the gravitational force,
+a) Assuming circular orbits with radius $r$, we can equate the centripetal force with the gravitational force,
 
 $$G\frac{Mm}{r^2} = m\frac{v^2}{r}$$
 
-El periodo de la órbita $T$ lo podemos relacionar con la velocidad orbital y la longitud de la circunferencia,
+The orbital period $T$ can be related to the orbital speed and the circumference,
 
 $$T = \frac{2\pi r}{v}$$
 
-Where, if we clear $v$ and substitute in the centrifugal force expression, we get,
+Hence, if we isolate $v$ and substitute it into the expression for centripetal force, we obtain,
 
 $$G\frac{M}{r^2} = \frac{\left(\frac{2\pi r}{T}\right)^2}{r} \quad\Rightarrow\quad \frac{T^2}{r^3} = \frac{4\pi^2}{GM}$$
 
@@ -815,41 +603,39 @@ For elliptical orbits, this relationship becomes
 
 $$\frac{T^2}{a^3} = \frac{4\pi^2}{GM} \quad (1)$$
 
-Being $a$ the major halfway point of the orbit (which coincides with the mean orbital radius).
-(b) To test Kepler's law using the data from orbits S1 and S2 we calculated the square of the
-orbital period divided by the cube of the major semicircle of the orbit. This ratio must be constant. A
-From the data of the orbital eccentricity, $e$, and distance to perihelion, $r_P$, we calculate the distance to the
-afelio, $r_A$,
+Where $a$ is the semi-major axis of the orbit (which coincides with the mean orbital radius).
+b) To verify Kepler's law using the data from orbits S1 and S2, we calculate the square of the
+Orbital period divided by the cube of the semi-major axis of the orbit. This quotient must be constant. From the data on orbital eccentricity, $e$, and perihelion distance, $r_P$, we calculate the aphelion distance, $r_A$,
 
 $$r_A = r_P\frac{1+e}{1-e}$$
 
-By replacing the data from the table for the eccentricity of S1 and S2 we get
+Substituting the data from the table for the eccentricity of S1 and S2, we obtain
 
 $$r_{A1} = 3{,}5\,r_{P1}; \qquad r_{A2} = 16{,}3\,r_{P2}$$
 
-So the major semiaquity of its orbits will be
+So the semi-major axis of their orbits will be
 
 $$a_1 = \frac{1}{2}(r_{A1} + r_{P1}) = 2{,}25\,r_{P1} = 4861{,}58\ \text{UA}$$
 
 $$a_2 = \frac{1}{2}(r_{A2} + r_{P2}) = 8{,}65\,r_{P2} = 1024{,}16\ \text{UA}$$
 
-It is proved that
+It is verified that
 
 $$\frac{T_1^2}{a_1^3} = \frac{T_2^2}{a_2^3} \cong 2{,}4\cdot10^{-7}\ \text{años}^2/\text{UA}^3 \quad (2)$$
 
-So we can conclude that Kepler's Law is fulfilled for the orbits of S1 and S2.
-c) Para calcular la masa $M_*$ del objeto central, la despejamos de la expresión (1) de la ley de Kepler que
-We have obtained in subparagraph (a) and we have replaced by the value obtained in (2)
+Therefore, we can conclude that Kepler's Law holds for the orbits of S1 and S2.
+c) To calculate the mass $M_*$ of the central object, we isolate it from expression (1) of Kepler's law that
+we have obtained them in subsection a), and we substitute them with the value obtained in (2)
 
 $$M_* = \frac{4\pi^2}{G}\left(\frac{T^2}{a^3}\right)^{-1} = \frac{4\pi^2}{6{,}67\cdot10^{-11}}(2{,}4\cdot10^{-7})^{-1} \quad\Rightarrow\quad M_* = 8{,}35\cdot10^{36}\ \text{kg} = 4{,}18\cdot10^6\,M_\odot$$
 
 <!--fig:start-->
 ![[_attachments/2021 32_oaf_2021_prueba_teorica/2021 32_oaf_2021_prueba_teorica_p5_f2.png]]
-*orbite stelle intorno a Sagittario A
+*Orbits of stars around Sagittarius A
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2021 32_oaf_2021_prueba_teorica/2021 32_oaf_2021_prueba_teorica_p6_f3.png]]
-*mass M and points A B surface *
+*mass M and points A, B on the Earth's surface*
 <!--fig:end-->
 
 **Topic:** [[Gravitation]], [[Astrophysics]], [[Newtonian Mechanics]]
@@ -860,7 +646,7 @@ $$M_* = \frac{4\pi^2}{G}\left(\frac{T^2}{a^3}\right)^{-1} = \frac{4\pi^2}{6{,}67
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2021 — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/electron,object/particle-beam"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2021 — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/electron,object/particle-beam,topic/magnetism,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -1116,6 +902,10 @@ Infine, le somme delle altezze dei picchi del Ne (60) e del Kr (38,7) sono propo
 ![[_attachments/2021 32_oaf_2021_prueba_teorica/2021 32_oaf_2021_prueba_teorica_p11_f6.png]]
 *spettro di massa miscela gas nobili*
 <!--fig:end-->
+**Topic:** [[Magnetism]], [[Electrostatics]]
+**Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Electron (object)|Electron]], [[Particle Beam (object)|Particle Beam]]
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -1214,3 +1004,7 @@ Finally, the sums of the peak heights of Ne (60) and Kr (38.7) are proportional 
 ![[_attachments/2021 32_oaf_2021_prueba_teorica/2021 32_oaf_2021_prueba_teorica_p11_f6.png]]
 *mass spectrum of noble gas mixture*
 <!--fig:end-->
+**Topic:** [[Magnetism]], [[Electrostatics]]
+**Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Electron (object)|Electron]], [[Particle Beam (object)|Particle Beam]]

@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2006 · Fase 2 · 1ª e 2ª serie — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/tank-container"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2006 · Fase 2 · 1ª e 2ª serie — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/tank-container,topic/fluid-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -28,7 +28,7 @@ mecânicas devidas ao circuito hidráulico, calcule:
 **Topic:** [[Fluid Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1KFXU-4F4wYymHFfcfLKeO32PBZC8cwrl/view)
 
 
@@ -43,7 +43,7 @@ meccaniche dovute al circuito idraulico, calcolare:
 **Topic:** [[Fluid Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1KFXU-4F4wYymHFfcfLKeO32PBZC8cwrl/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -57,12 +57,12 @@ mechanics due to the hydraulic circuit, calculate:
 **Topic:** [[Fluid Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1KFXU-4F4wYymHFfcfLKeO32PBZC8cwrl/view)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2006 · Fase 2 · 1ª e 2ª serie — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/block"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2006 · Fase 2 · 1ª e 2ª serie — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/block,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -88,16 +88,13 @@ horizontal da trajetória do bloco, desde B até C.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 02 (serie 1 e 2) - Abbandonato a partire dal punto A, un
-blocco scivola liberamente e senza attrito da una guida circolare di raggi $R$
-finché non la salta al punto B. Sapendo che la guida del cazzo è uguale a
-$1,8\ \text{m}$:
-a) trova, in m/s, il valore della velocità $v_B$ con cui il blocco scappa
-il punto B;
-b) Trova in secondi il tempo $t_{BC}$ trascorso per il blocco di
-punto B fino al punto C;
-c) determina, in m, il valore della distanza $x$, misurata dalla proiezione
-orizzontale del percorso del blocco, da B a C.
+Domanda 02 (1a e 2a serie) - Abbandonato a partire dal punto A, un blocco scivola liberamente e senza attrito lungo una guida circolare di raggio $R$ finché non ne fuoriesce nel punto B. Sapendo che il raggio della guida è uguale a $1,8\ \text{m}$:
+a) Determini, in m/s, il valore della velocità $v_B$ con cui il blocco sfugge
+non nel punto B;
+b) trovi, in secondi, il tempo $t_{BC}$ trascorso affinché il blocco vada da
+dal punto B al punto C;
+c) determinare, in m, il valore della distanza $x$, misurata mediante la proiezione
+Orizzontale della traiettoria del blocco, da B a C.
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -107,16 +104,13 @@ orizzontale del percorso del blocco, da B a C.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 02 (1st and 2nd series) - Abandoned from point A, a
-The block slides freely and without friction by a circular guide of $R$ radius
-until she escapes at point B. Knowing that the fucking guide is equal to
-$1,8\ \text{m}$:
-(a) Find in m/s the value of the speed $v_B$ at which the block escapes
-in point B;
-(b) Find in seconds the time $t_{BC}$ it took for the block to go from the
-point B to point C;
-(c) determine, in m, the value of the distance $x$ measured by the projection
-horizontal of the block trajectory from B to C.
+Question 02 (1st and 2nd Years) - Abandoned at point A, a block slides freely and without friction along a circular guide of radius $R$ until it escapes from the guide at point B. Given that the radius of the guide is equal to $1,8\ \text{m}$:
+a) Find, in m/s, the value of the velocity $v_B$ with which the block escapes
+at point B;
+b) Find, in seconds, the elapsed time $t_{BC}$ for the block to go from
+from point B to point C;
+c) determine, in m, the value of the distance $x$, measured by the projection
+Horizontal component of the block's trajectory, from B to C.
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -126,7 +120,7 @@ horizontal of the block trajectory from B to C.
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2006 · Fase 2 · 1ª e 2ª serie — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/projectile"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2006 · Fase 2 · 1ª e 2ª serie — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/projectile,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -172,7 +166,7 @@ higher than its trajectory, a height equal to 20 meters. Determine, without rega
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2006 · Fase 2 · 1ª e 2ª serie — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/star,object/planet"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2006 · Fase 2 · 1ª e 2ª serie — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/star,object/planet,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -201,6 +195,7 @@ gravità sulla superficie del Sole è maggiore del campo gravitazionale sulla su
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Star (object)|Star]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1KFXU-4F4wYymHFfcfLKeO32PBZC8cwrl/view)
+**Risposta:** **32**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -213,10 +208,11 @@ gravitational field on the surface of the Sun is greater than the gravitational 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Star (object)|Star]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1KFXU-4F4wYymHFfcfLKeO32PBZC8cwrl/view)
+**Answer:** **32**
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2006 · Fase 2 · 1ª e 2ª serie — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/gas"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2006 · Fase 2 · 1ª e 2ª serie — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/gas,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -239,13 +235,10 @@ por $V = (4\pi R^3)/3$ (deixe indicada a raiz cúbica!)
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 05 (serie 1 e 2) - Un pallone pieno di idrogeno è stato utilizzato per mantenere sospeso un
-massa di 180 kg (ballo stesso, pilota, cesto, attrezzature, ecc.) sopra il suolo. Considerando che
-che, sotto una pressione di 1,0 atm, il massa specifico dell'aria è $\mu_{AR} = 1{,}300\ \text{kg/m}^3$ e quello del gas idrogeno
-$\mu_{H2} = 0{,}090\ \text{kg/m}^3$, determina:
-- **A.** in $\text{m}^3$, il volume minimo $V$ del pallone sufficiente a svolgere il compito;
-- **B.** in m, il raggio $R$ di questo pallone, assumendo che sia sferico e ricordando che il volume di una sfera è dato
-per $V = (4\pi R^3)/3$ (lascia indicato il radice cubo!)
+Domanda 05 (1a e 2a serie) - Un pallone pieno di idrogeno è stato utilizzato per tenere sospesa sopra il suolo una massa di 180 kg (il pallone stesso, il pilota, il cesto, le attrezzature, ecc.). Considerando che, a una pressione di 1,0 atm, la densità dell'aria vale $\mu_{AR} = 1{,}300\ \text{kg/m}^3$ e quella del gas idrogeno $\mu_{H2} = 0{,}090\ \text{kg/m}^3$, determina:
+- **A.** em $\text{m}^3$, oppure volume minimo $V$ del pallone, sufficiente per eseguire il compito;
+- **B.** in m, il raggio $R$ di questo pallone, supponendolo sferico e ricordando che il volume di una sfera è dato
+por $V = (4\pi R^3)/3$ (lasciare indicata la radice cubica!)
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -255,13 +248,10 @@ per $V = (4\pi R^3)/3$ (lascia indicato il radice cubo!)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 05 (first and second series) - A balloon full of hydrogen was used to keep a
-mass of 180 kg (the balloon itself, pilot, basket, equipment, etc.) above the ground. Considering that
-which, at a pressure of 1,0 atm, the specific mass of the air is $\mu_{AR} = 1{,}300\ \text{kg/m}^3$ and that of the hydrogen gas
-$\mu_{H2} = 0{,}090\ \text{kg/m}^3$, determine:
-- **A** in $\text{m}^3$, the minimum volume $V$ of the balloon sufficient to perform the task;
-- **B** in m, the radius $R$ of this balloon, admitting it to be spherical and remembering that the volume of a sphere is given
-by $V = (4\pi R^3)/3$ (leave the cubic root indicated!)
+Question 05 (1st and 2nd Grades) - A balloon filled with hydrogen was used to keep a mass of 180 kg (the balloon itself, the pilot, the basket, the equipment, etc.) suspended above the ground. Assuming that, at a pressure of 1.0 atm, the density of air is $\mu_{AR} = 1{,}300\ \text{kg/m}^3$ and that of hydrogen gas is $\mu_{H2} = 0{,}090\ \text{kg/m}^3$, determine:
+- **A.** in $\text{m}^3$, or the minimum volume $V$ of the balloon, sufficient to perform the task;
+- **B.** In m, the radius $R$ of this balloon, assuming it is spherical and recalling that the volume of a sphere is given
+for $V = (4\pi R^3)/3$ (indicate the cube root!)
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -271,7 +261,7 @@ by $V = (4\pi R^3)/3$ (leave the cubic root indicated!)
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2006 · Fase 2 · 1ª e 2ª serie — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/gas,object/tank-container"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2006 · Fase 2 · 1ª e 2ª serie — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/gas,object/tank-container,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -288,45 +278,41 @@ bujão de gás ("gás de cozinha") de capacidade igual a $30\ \text{dm}^3$.
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1KFXU-4F4wYymHFfcfLKeO32PBZC8cwrl/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 06 (serie 1 e 2) - Una classe ha una lunghezza $C$ di 6,0 m, una larghezza $L$ di 4,0 m e una altezza
-$A$ de 3,0m. Un giorno in cui la temperatura ambiente è $17\ ^\circ\text{C}$ e la pressione ambiente $p_0$ è di
-1,0 atm, determinare:
-a) la massa $m$, in kg, dell'aria contenuta in questa sala, considerando che un mol di tale aria ha una massa pari a
+Domanda 06 (1ª e 2ª serie) - Un'aula ha una lunghezza $C$ di 6,0 m, una larghezza $L$ di 4,0 m e un'altezza $A$ di 3,0 m. In un giorno in cui la temperatura ambiente è di $17\ ^\circ\text{C}$ e la pressione $p_0$ nell'ambiente è di 1,0 atm, determina:
+a) alla massa $m$, in kg, dell'aria contenuta in questa stanza, considerando che un mole di tale aria ha una massa pari a
 $29 \cdot 10^{-3}\ \text{kg}$.
-b) la massa specifica che tale massa di aria avrà se viene completamente compressa e messa in un
-un gas di gas ("gas di cucina") di capacità pari a $30\ \text{dm}^3$.
+b) la densità che tale massa d'aria avrà se sarà completamente compressa e posta in un
+Bombola di gas ("gas da cucina") con capacità pari a $30\ \text{dm}^3$.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1KFXU-4F4wYymHFfcfLKeO32PBZC8cwrl/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Questão 06 (1a e 2a séries) - Uma sala de aula tem comprimento $C$ de 6,0m, largura $L$ de 4,0m e altura
-$A$ de 3,0m. On a day when the ambient temperature is $17\ ^\circ\text{C}$ and the ambient pressure is $p_0$
-1,0 atm, determine:
-(a) the mass $m$ in kg of air contained in this room, whereas one mole of this air has a mass equal to
+Question 06 (1st and 2nd Years) - A classroom has a length $C$ of 6.0 m, a width $L$ of 4.0 m, and a height $A$ of 3.0 m. On a day when the ambient temperature is $17\ ^\circ\text{C}$ and the ambient pressure $p_0$ is 1.0 atm, determine:
+a) the mass $m$, in kg, of the air contained in this room, assuming that one mole of this air has a mass equal to
 $29 \cdot 10^{-3}\ \text{kg}$.
-(b) the specific mass that that air mass will have if it is fully compressed and placed in a
-a gas burner (kitchen gas) of a capacity equal to $30\ \text{dm}^3$.
+b) the density that this mass of air will have if it is completely compressed and placed in a
+Gas cylinder ("cooking gas") with a capacity equal to $30\ \text{dm}^3$.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1KFXU-4F4wYymHFfcfLKeO32PBZC8cwrl/view)
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2006 · Fase 2 · 1ª e 2ª serie — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2006 · Fase 2 · 1ª e 2ª serie — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -348,12 +334,10 @@ b) quanto vale, em $\text{m/s}^2$, a aceleração do móvel no instante $t = 1\,
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 07 (solo per la prima classe) - Il diagramma rappresenta le
-variazioni della velocità di un veicolo in rotta reticolare in funzione
-del tempo.
-a) quanto vale, in m, il spostamento del mobile tra gli istanti $t = 1\,\text{s}$
+Domanda 07 (solo per la 1a serie) - Il diagramma rappresenta le variazioni della velocità di un corpo in moto su una traiettoria rettilinea in funzione del tempo.
+a) Quanto vale, in m, lo spostamento del mobile tra gli istanti $t = 1\,\text{s}$?
 e $t = 3\,\text{s}$?
-b) quanto vale, in $\text{m/s}^2$, l'accelerazione del mobile in istante $t = 1\,\text{s}$.
+b) Quanto vale, in m/s² $\text{m/s}^2$, l'accelerazione del mobile nell'istante $t = 1\,\text{s}$?
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -363,12 +347,10 @@ b) quanto vale, in $\text{m/s}^2$, l'accelerazione del mobile in istante $t = 1\
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 07 (for 1st grade only) - The diagram represents the
-changes in the speed of a moving vehicle in a reticulated path in a function
-of time.
-(a) the value of the mobile shift between instants $t = 1\,\text{s}$ in m
+Question 07 (for 1st grade only) - The diagram shows the changes in the speed of a moving object along a straight path as a function of time.
+a) What is the displacement of the moving body, in m, between the instants $t = 1\,\text{s}$?
 e $t = 3\,\text{s}$?
-(b) the instantaneous acceleration of the mobile $\text{m/s}^2$ is equal to $t = 1\,\text{s}$.
+b) What is the value, in $\text{m/s}^2$, of the acceleration of the moving body at the instant $t = 1\,\text{s}$?
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -378,7 +360,7 @@ e $t = 3\,\text{s}$?
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2006 · Fase 2 · 1ª e 2ª serie — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/spring,object/ball"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2006 · Fase 2 · 1ª e 2ª serie — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/spring,object/ball,topic/newtonian-mechanics,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -400,12 +382,9 @@ igual a 49N. Nessas condições, calcule:
 
 <div class="qlang-split" data-lang="it"></div>
 
-Questone 08 (serie 1 e 2) - Nel sistema rappresentato e in equilibrio, la
-la molla ha una costante elastica pari a 1,0kN/m, la palla ha un peso
-$P_B$ pari a 200N, l'angolo $\alpha$ è $45^\circ$ e il corpo sospeso è peso $P_A$
-pari a 49N. In queste condizioni, calcola:
-- **A.** la forza di reazione $N$ che il piano di supporto esercita sulla palla;
-- **B.** la deformazione $x$ provocata nella molla per garantire l'equilibrio.
+Domanda 08 (1ª e 2ª serie) - Nel sistema rappresentato e in equilibrio, la molla ha una costante elastica pari a 1,0 kN/m, la sfera ha un peso $P_B$ pari a 200 N, l'angolo $\alpha$ vale $45^\circ$ e il corpo sospeso ha un peso $P_A$ pari a 49 N. In queste condizioni, calcolare:
+- **A.** la forza di reazione $N$ che il piano di appoggio esercita sulla palla;
+- **B.** la deformazione $x$ indotta nella molla per garantire l'equilibrio.
 
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Hooke's Law (metodo)|Hooke's Law]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -415,12 +394,9 @@ pari a 49N. In queste condizioni, calcola:
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 08 (1st and 2nd series) - In the represented and balanced system, the
-The spring has an elastic constant equal to 1.0kN/m, the ball has a weight
-$P_B$ equal to 200N, the angle $\alpha$ is $45^\circ$ and the suspended body weighs $P_A$
-equal to 49N. Under these conditions, calculate:
-- **A.** the reaction force $N$ that the support plane exerts on the ball;
-- **B.** the deformation $x$ caused in the spring to ensure balance.
+Question 08 (1st and 2nd Years) - In the system shown and in equilibrium, the spring has a spring constant of 1.0 kN/m, the ball has a weight $P_B$ of 200 N, the angle $\alpha$ is $45^\circ$, and the suspended body has a weight $P_A$ of 49 N. Under these conditions, calculate:
+- **A.** the reaction force $N$ exerted by the support plane on the ball;
+- **B.** the deformation $x$ induced in the spring to ensure equilibrium.
 
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Hooke's Law (metodo)|Hooke's Law]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -430,7 +406,7 @@ equal to 49N. Under these conditions, calculate:
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2006 · Fase 2 · 1ª e 2ª serie — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/pulley,object/rope-string"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2006 · Fase 2 · 1ª e 2ª serie — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/pulley,object/rope-string,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -448,47 +424,41 @@ operador largar o corpo A.
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pulley (object)|Pulley]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pulley (object)|Pulley]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1KFXU-4F4wYymHFfcfLKeO32PBZC8cwrl/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 09 (solo per la prima classe) - In schema, i corpi A, B e C
-hanno masse di 7,0 kg, 2,0 kg e 1,0 kg, rispettivamente, e le rouldanne
-e il cavo che unisce i corpi ha le sue inerzie e gli attriti irrilevanti.
-Sostenuto dalla mano di un operatore, il sistema è mantenuto in equilibrio.
-a) Determina il valore di tensione $T_S$ nel cavo che collega le rotelle quando:
-il corpo A è sostenuto dalla mano dell'operatore.
-b) Determina il valore di trazione $T_L$ nel cavo che collega le rotelle dopo il
-Operatore, lascia perdere il corpo A.
+Domanda 09 (solo per la 1a serie) - Nello schema, i corpi A, B e C hanno masse pari rispettivamente a 7,0 kg, 2,0 kg e 1,0 kg, e le pulegge e il cavo che unisce i corpi hanno inerzie e attriti trascurabili. Sostenuto dalla mano di un operatore, il sistema è mantenuto in equilibrio.
+a) Determina il valore della trazione $T_S$ nel cavo che collega le pulegge quando
+o il corpo A viene sostenuto dalla mano dell'operatore.
+b) Determinare il valore della trazione $T_L$ nel cavo che collega le pulegge dopo il
+Operatore: lasciare andare il corpo A.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pulley (object)|Pulley]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pulley (object)|Pulley]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1KFXU-4F4wYymHFfcfLKeO32PBZC8cwrl/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 09 (for 1st class only) - In the scheme, bodies A, B and C
-have masses of 7,0 kg, 2,0 kg and 1,0 kg respectively and rollers
-And the cable that connects the bodies has its inertia and irrelevant friction.
-Supported by the hand of an operator, the system is kept in balance.
-(a) Determine the value of the $T_S$ traction on the cable connecting the rollers when
-body A is being held by the operator's hand.
-(b) Determine the value of the $T_L$ traction on the cable connecting the rollers after the
-Operator drop body A.
+Question 09 (for 1st Grade only) - In the diagram, bodies A, B, and C have masses of 7.0 kg, 2.0 kg, and 1.0 kg, respectively, and the pulleys and the cable connecting the bodies have negligible inertia and friction. Held by an operator's hand, the system is kept in equilibrium.
+a) Determine the value of the tension $T_S$ in the cable connecting the pulleys when
+If body A is being supported by the operator's hand.
+b) Determine the value of the tension $T_L$ in the cable connecting the pulleys after the
+Operator to release body A.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pulley (object)|Pulley]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pulley (object)|Pulley]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1KFXU-4F4wYymHFfcfLKeO32PBZC8cwrl/view)
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2006 · Fase 2 · 1ª e 2ª serie — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/calorimeter"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2006 · Fase 2 · 1ª e 2ª serie — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/calorimeter,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -510,11 +480,9 @@ até a temperatura de equilíbrio térmico.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 10 (serie 1 e 2) - In un recipiente adiabatico di capacità termico scarsa in cui
-se si trova una massa $m_a$ di 200 g di acqua a $100\ ^\circ\text{C}$, si mescola una massa $m_g$ di 100 g di ghiaccio mollato a
-$0\ ^\circ\text{C}$. Considerando il calore latente di fusione del ghiaccio pari a 80 cal/g,
-- **A.** determina, in $^\circ\text{C}$, la temperatura $\theta$ del miscelato quando si raggiunge l'equilibrio termico.
-- **B.** calcola calorificamente la quantità di calore $Q$ rilasciata dall'acqua calda per raffreddarsi a partire da $100\ ^\circ\text{C}$
+Domanda 10 (1ª e 2ª serie) - In un recipiente adiabatico a capacità termica trascurabile, in cui è presente una massa $m_a$ di 200 g di acqua a $100\ ^\circ\text{C}$, viene miscelata una massa $m_g$ di 100 g di ghiaccio tritato a $0\ ^\circ\text{C}$. Considerando il calore latente di fusione del ghiaccio pari a 80 cal/g,
+- **A.** determinare, in $^\circ\text{C}$, a temperatura $\theta$ dalla miscela quando si raggiunge l'equilibrio termico.
+- **B.** Calcola, in calorie, la quantità di calore $Q$ ceduta dall'acqua calda nel raffreddarsi a partire da $100\ ^\circ\text{C}$
 fino alla temperatura di equilibrio termico.
 
 **Topic:** [[Thermodynamics]]
@@ -525,12 +493,10 @@ fino alla temperatura di equilibrio termico.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 10 (first and second series) - In an adiabatic vessel of negligible thermal capacity in which
-a mass $m_a$ of 200 g of water at $100\ ^\circ\text{C}$, a mass $m_g$ of 100 g of ice ground at
-$0\ ^\circ\text{C}$. Whereas the latent heat of ice melting is 80 cal/g,
-- **A.** determines, in $^\circ\text{C}$, the temperature $\theta$ of the mixture when the thermal equilibrium is reached.
-- **B.** calculates the calorie amount of heat $Q$ given off by hot water to cool from $100\ ^\circ\text{C}$
-the temperature of thermal equilibrium.
+Question 10 (1st and 2nd Grades) - In an adiabatic container with negligible heat capacity, in which there is a mass $m_a$ of 200 g of water at $100\ ^\circ\text{C}$, a mass $m_g$ of 100 g of crushed ice at $0\ ^\circ\text{C}$ is mixed in. Considering the latent heat of fusion of ice to be 80 cal/g,
+- **A.** determine, in $^\circ\text{C}$, the temperature $\theta$ of the mixture when thermal equilibrium is reached.
+- **B.** Calculate, in calories, the amount of heat $Q$ transferred by the hot water as it cools from $100\ ^\circ\text{C}$
+up to the thermal equilibrium temperature.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -540,7 +506,7 @@ the temperature of thermal equilibrium.
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2006 · Fase 2 · 1ª e 2ª serie — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/gear,object/wheel"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2006 · Fase 2 · 1ª e 2ª serie — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/gear,object/wheel,topic/newtonian-mechanics,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -563,13 +529,9 @@ de 30,0 cm. Dadas essas condições, determine:
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 11 (serie 1 e 2) - Un ciclista pedala la sua bicicletta facendo aumentare la gearing,
-Concentrata sull'asse del pedal e con un raggio $R_A$ pari a 10,0 cm, ruotare a una frequenza $f_A$ pari a 2,0
-Hz e trasmette questo movimento al minor ingranaggio attraverso un corrente. Il più piccolo ingranaggio,
-a sua volta, ha un raggio $R_B$ di 4,0 cm ed è solidale e concentrata sull'asse della ruota posteriore, che ha un raggio $R$
-de 30,0 cm. In base a queste condizioni, determina:
-- **A.** la frequenza di rotazione $f_B$ del minor ingranaggio;
-- **B.** la velocità di trasmissione $v$ della bicicletta.
+Domanda 11 (1ª e 2ª serie) - Un ciclista pedala la propria bicicletta facendo sì che il pignone maggiore, concentrico all'asse dei pedali e avente raggio $R_A$ pari a 10,0 cm, ruoti con frequenza $f_A$ pari a 2,0 Hz e trasmetta tale moto al pignone minore tramite una catena. Il pignone minore, a sua volta, ha raggio $R_B$ di 4,0 cm ed è solidale e concentrico all'asse della ruota posteriore, che ha raggio $R$ di 30,0 cm. Date queste condizioni, determina:
+- **A.** la frequenza di rotazione $f_B$ della ruota dentata minore;
+- **B.** la velocità di traslazione $v$ della bicicletta.
 
 **Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -579,13 +541,9 @@ de 30,0 cm. In base a queste condizioni, determina:
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 11 (first and second series) - A cyclist pedals his bike making the gear larger,
-concentric on the pedal axis and having a radius $R_A$ equal to 10,0 cm, rotating at a frequency $f_A$ equal to 2,0
-Hz and transmits this motion to the smaller gear through a current. The smaller gear,
-It has a radius of $R_B$ of 4,0 cm and is solidary and concentric to the rear wheel axle, which has a radius $R$
-de 30,0 cm. In these circumstances, determine:
-- **A.** the lower gear rotation frequency $f_B$;
-- **B.** the speed of translation $v$ of the bicycle.
+Question 11 (1st and 2nd Years) - A cyclist pedals their bicycle, causing the larger gear, which is concentric with the pedal crank axle and has a radius $R_A$ of 10.0 cm, to rotate at a frequency $f_A$ of 2.0 Hz and to transmit this motion to the smaller gear via a chain. The smaller gear, in turn, has a radius $R_B$ of 4.0 cm and is rigidly connected to and concentric with the rear-wheel axle, which has a radius $R$ of 30.0 cm. Given these conditions, determine:
+- **A.** the rotational frequency $f_B$ of the smaller gear;
+- **B.** the translational speed $v$ of the bicycle.
 
 **Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -595,7 +553,7 @@ de 30,0 cm. In these circumstances, determine:
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2006 · Fase 2 · 1ª e 2ª serie — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/cart"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2006 · Fase 2 · 1ª e 2ª serie — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/cart,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -617,26 +575,29 @@ depressão, uma sensação que seu peso triplicou.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 12 (série 1 e 2) - Un tratto di una montagna russa
-presenta una compressione di radius di curvatura $R$ pari a 80 m.
-Determina la velocità che deve avere un vagone per cui,
-Scendendo, i suoi passeggeri soffrono, al punto più basso della
-depressione, una sensazione che ha triplicato il peso.
+Domanda 12 (1a e 2a serie) - Un tratto di una montagna russa presenta una concavità con raggio di curvatura $R$ pari a 80 m. Determina la velocità che deve avere un vagone per far sì che, in discesa, i suoi passeggeri, nel punto più basso della concavità, abbiano la sensazione che il loro peso sia triplicato.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cart (object)|Cart]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1KFXU-4F4wYymHFfcfLKeO32PBZC8cwrl/view)
+**Risposta:** **40 m/s**
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 12 (1st and 2nd grades) - A section of a roller coaster has a dip with a radius of curvature $R$ equal to 80 m.
-Determine the speed a car must have so that, while descending, its passengers experience, at the lowest point of the dip, a sensation that their weight has tripled.
+Question 12 (1st and 2nd Years) - A section of a roller coaster features a valley with a radius of curvature $R$ of 80 m. Determine the speed that a car must have so that, while descending, its passengers, at the lowest point of the valley, feel as if their weight has tripled.
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Cart (object)|Cart]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1KFXU-4F4wYymHFfcfLKeO32PBZC8cwrl/view)
+**Answer:** **40 m/s**
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="OBF 2006 · Fase 2 · 1ª e 2ª serie — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/piston,object/cylinder,object/lever"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="OBF 2006 · Fase 2 · 1ª e 2ª serie — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/piston,object/cylinder,object/lever,topic/fluid-mechanics,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -663,16 +624,8 @@ acionada por um operador. Apenas para sustentar o conjunto
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 13 (seri 1 e 2) - Il dispositivo rappresentato usa
-i principi delle levante e delle presse idrauliche. - Si tratta di:
-di due recipienti cilindrici dotati di embolsi
-cilindri in cui il più grande (diametro di 200 mm) supporta un
-"peso" che, insieme all'embaldo, costituisce un insieme di
-peso 600N e inferiore (diametro di 20 mm), di peso irrilevante,
-riceve la pressione trasmessa dalla leva che sta
-azionata da un operatore. Solo per sostenere l'insieme
-"peso" più grande emblema, determinare:
-- **A.** la forza $F_1$ applicata sullo stampo minore;
+Domanda 13 (1ª e 2ª serie) - Il dispositivo rappresentato utilizza i principi delle leve e delle presse idrauliche. È costituito da due recipienti cilindrici dotati di pistoni anch'essi cilindrici: il recipiente maggiore (diametro 200 mm) sorregge un "peso" che, insieme al pistone, forma un insieme di peso 600 N; il recipiente minore (diametro 20 mm), di peso trascurabile, riceve la forza trasmessa dalla leva azionata da un operatore. Solo per sostenere l'insieme "peso" più pistone maggiore, determina:
+- **A.** la forza $F_1$ applicata sul pistone minore;
 - **B.** la forza $F$ applicata dall'operatore.
 
 **Topic:** [[Fluid Mechanics]], [[Rigid Body Statics]]
@@ -683,16 +636,8 @@ azionata da un operatore. Solo per sostenere l'insieme
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 13 (first and second series) - The device used
-the principles of the levers and hydraulic presses. It is
-of a width of not more than 15 mm,
-cylinders in which the largest (diameter 200 mm) supports a
-'weight' which together with the embolus forms a set of
-600N and less (diameter 20mm), of unimportant weight,
-receives the voltage transmitted by the lever that is being
-triggered by an operator. Just to support the whole
-'weight' plus weight, determine:
-- **A.** the force $F_1$ applied to the lower embolism;
+Question 13 (1st and 2nd Years) - The device shown employs the principles of levers and hydraulic presses. It consists of two cylindrical vessels fitted with cylindrical pistons; the larger one (diameter 200 mm) supports a "weight" that, together with the piston, forms an assembly weighing 600 N, while the smaller one (diameter 20 mm), whose weight is negligible, receives the force transmitted by the lever that is being operated by an operator. Solely to support the "weight" plus larger piston assembly, determine:
+- **A.** the force $F_1$ applied to the smaller piston;
 - **B.** the force $F$ applied by the operator.
 
 **Topic:** [[Fluid Mechanics]], [[Rigid Body Statics]]
@@ -703,7 +648,7 @@ triggered by an operator. Just to support the whole
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="OBF 2006 · Fase 2 · 1ª e 2ª serie — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="OBF 2006 · Fase 2 · 1ª e 2ª serie — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,topic/thermodynamics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -730,16 +675,10 @@ $1727\ ^\circ\text{C}$,
 
 <div class="qlang-split" data-lang="it"></div>
 
-Questão 14 (1a e 2a séries) - A energia total emitida $E$ por um corpo, por unidade de tempo $t$, é
-direttamente proporzionale alla superficie irradiante $S$ e alla quarta potenza della temperatura assoluta $T$ del
-corpo.
-Considerate una lampada incandescente che emette tutta la sua energia da radiazioni, che ha un
-Filamento di cui alla superficie emissione è pari a $2,5 \cdot 10^{-5}\ \text{m}^2$ e la cui potenza dissipata è di 81 W (joules per
-secondo) quando il filamento è sotto $2727\ ^\circ\text{C}$. di cui trattasi
-informazioni,
-a) ottenere un'espressione che relaziona $E/t$ a funzione di $S$ e $T$ e determinare il coefficiente di
-la corrispondente proporzionalità tra tali termini;
-b) determinare la potenza che questa lampada dissiperà quando la temperatura del filamento è pari a
+Domanda 14 (1ª e 2ª serie) - L'energia totale emessa $E$ da un corpo, per unità di tempo $t$, è direttamente proporzionale alla superficie irradiante $S$ e alla quarta potenza della temperatura assoluta $T$ del corpo. Si consideri una lampadina a incandescenza che emette tutta la propria energia per irradiazione, che ha un filamento la cui superficie emissiva è pari a $2,5 \cdot 10^{-5}\ \text{m}^2$ e la cui potenza dissipata è di 81 W (joule al secondo) quando il suo filamento si trova a una temperatura di $2727\ ^\circ\text{C}$. Disponendo di queste informazioni,
+a) Ottenga un'espressione che metta in relazione $E/t$ in funzione di $S$ e $T$ e determini il coefficiente di
+proporzionalità corrispondente tra questi termini;
+b) determina la potenza che questa lampada dissiperà quando la temperatura del filamento sarà uguale a
 $1727\ ^\circ\text{C}$,
 
 **Topic:** [[Thermodynamics]], [[Conservation of Energy]]
@@ -750,16 +689,10 @@ $1727\ ^\circ\text{C}$,
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 14 (1st and 2nd series) - The total energy emitted by a body $E$ per unit of time $t$ is
-directly proportional to the irradiant surface $S$ and to the fourth absolute temperature power $T$ of the
-body.
-Consider an incandescent lamp that emits all its energy by radiation, which has a
-Filament with an output surface equal to $2,5 \cdot 10^{-5}\ \text{m}^2$ and a dissipated power of 81 W (joules per
-second) when its filament is below $2727\ ^\circ\text{C}$. Of such
-information,
-(a) obtain an expression that relates $E/t$ to $S$ and $T$ and determine the coefficient of
-the corresponding proportionality between those terms;
-(b) determine the power that this lamp will dissipate when the filament temperature is equal to
+Question 14 (1st and 2nd Grades) - The total energy emitted $E$ by a body, per unit of time $t$, is directly proportional to the radiating surface $S$ and to the fourth power of the absolute temperature $T$ of the body. Consider an incandescent lamp that emits all of its energy by radiation, has a filament whose emitting surface is equal to $2,5 \cdot 10^{-5}\ \text{m}^2$, and whose power dissipated is 81 W (joules per second) when its filament is at a temperature of $2727\ ^\circ\text{C}$. With this information,
+a) Obtain an expression relating $E/t$ as a function of $S$ and $T$, and determine the coefficient of
+corresponding proportionality among these terms;
+b) determine the power that this lamp will dissipate when the filament temperature is equal to
 $1727\ ^\circ\text{C}$,
 
 **Topic:** [[Thermodynamics]], [[Conservation of Energy]]
@@ -770,7 +703,7 @@ $1727\ ^\circ\text{C}$,
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="OBF 2006 · Fase 2 · 1ª e 2ª serie — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/lens"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="OBF 2006 · Fase 2 · 1ª e 2ª serie — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/lens,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -791,11 +724,9 @@ lente.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 15 (serie 1 e 2) - Da un libro di 30 cm di altezza, una lente convergente piano-convexa di
-Il vetro ($n_V = 1{,}5$) immerso nell'aria, forma un'immagine reale con una altezza di 10 cm a una distanza di 12 cm da
-Lenti.
+Domanda 15 (1ª e 2ª serie) - Da un libro alto 30 cm, una lente convergente piano-convessa di vetro ($n_V = 1{,}5$), immersa nell'aria, forma un'immagine reale alta 10 cm a una distanza di 12 cm dalla lente.
 - **A.** Qual è il valore, in cm, della distanza focale della lente convergente?
-- **B.** Qual è il valore del raggio di curvatura della superficie convexa del lente?
+- **B.** Qual è il valore del raggio di curvatura della superficie convessa della lente?
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]]
@@ -805,11 +736,9 @@ Lenti.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 15 (first and second series) - From a 30 cm high book, a flat convex convergent lens of
-glass ($n_V = 1{,}5$), immersed in air, forms a real image with a height of 10 cm at a distance of 12 cm from the
-The lens.
-- **A.** What is the focal length of the converging lens in cm?
-- **B** What is the value of the radius of curvature of the convex surface of the lens?
+Question 15 (1st and 2nd Years) - For a 30 cm tall book, a glass plano-convex converging lens ($n_V = 1{,}5$), immersed in air, forms a real image 10 cm tall at a distance of 12 cm from the lens.
+- **A.** What is the value, in cm, of the focal length of the converging lens?
+- **B.** What is the value of the radius of curvature of the convex surface of the lens?
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]]
@@ -819,7 +748,7 @@ The lens.
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="OBF 2006 · Fase 2 · 1ª e 2ª serie — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="OBF 2006 · Fase 2 · 1ª e 2ª serie — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -839,10 +768,7 @@ mecânico realizado pelo pedreiro no lançamento de 1000 tijolos?
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 16 (solo per la prima classe) - In una delle sue attività quotidiane, un aiutante di mattista lancia
-di massa pari a 2 kg da terra fino al primo piano di una costruzione, quando
-il mattone, dopo aver raggiunto un'altezza di 3 metri, viene preso da un altro aiutante e piantato. Che lavoro
-Un meccanico realizzato dal pedro nel lanciare 1000 mattoni?
+Domanda 16 (solo per la 1ª serie) - In una delle sue attività quotidiane, un aiutante muratore lancia mattoni di massa pari a 2 kg dal piano terra al primo piano di un edificio; una volta raggiunta un'altezza di 3 metri, il mattone viene preso da un altro aiutante e impilato. Qual è il lavoro meccanico compiuto dal muratore nel lancio di 1000 mattoni?
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -852,10 +778,7 @@ Un meccanico realizzato dal pedro nel lanciare 1000 mattoni?
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 16 (for 1st grade only) - In one of his daily activities, a stoneworker's assistant throws
-bricks of a mass equal to 2 kg from the ground floor to the first floor of a building, when
-The brick, after reaching a height of 3 meters, is picked up by another helper and stacked. What a job
-The mechanics made by the stonemason in the casting of 1000 bricks?
+Question 16 (for 1st Year only) - In one of his daily tasks, a bricklayer's assistant throws bricks with a mass of 2 kg from the ground floor up to the first floor of a building; once the brick has reached a height of 3 meters, another assistant catches it and stacks it. What is the mechanical work done by the bricklayer in throwing 1000 bricks?
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -865,7 +788,7 @@ The mechanics made by the stonemason in the casting of 1000 bricks?
 
 
 
-<span class="atom-split" id="q17" data-atom="q17" data-title="OBF 2006 · Fase 2 · 1ª e 2ª serie — Quesito 17" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/rope-string,object/pipe-tube"></span>
+<span class="atom-split" id="q17" data-atom="q17" data-title="OBF 2006 · Fase 2 · 1ª e 2ª serie — Quesito 17" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/rope-string,object/pipe-tube,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -886,53 +809,41 @@ que a peça demora para chegar ao fundo do tubo?
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1KFXU-4F4wYymHFfcfLKeO32PBZC8cwrl/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 17 (serie 1 e 2) - Un pezzo di massa $m = 10\ \text{kg}$ attaccato a
-una corda, si trova all'interno di un tubo cilindrico di 3,0 m di
-lunghezza da cui deve essere estratto. Come la "svolta" tra la opera e il
-il tubo è minimo, quando la parte scivola all'interno del tubo, rimane
-sottoposto a una forza di attrito di scarico risultante $F_C$
-considerato costante e di valore pari a 60 N. Con questi dati,
-a) calcola il valore minimo del lavoro svolto da un operatore per
-alzare il pezzo per 2,0 m all'interno del tubo;
-b) suppone che l'operatore abbia smesso di sollevare la pezzo a 2,0 m dalla base
-che il tubo e che in quel momento la corda si è rotta. Che tempo fa?
-che tempo ci vuole per arrivare al fondo del tubo?
+Domanda 17 (1ª e 2ª serie) - Un pezzo di massa $m = 10\ \text{kg}$, legato a una corda, si trova all'interno di un tubo cilindrico lungo 3,0 m, dal quale deve essere estratto. Poiché la "gioco" tra il pezzo e il tubo è minimo, quando il pezzo scorre all'interno del tubo, esso è sottoposto a una forza di attrito di scorrimento risultante $F_C$, considerata costante e pari a 60 N. Disponendo di questi dati,
+a) calcoli il valore minimo del lavoro svolto da un operatore per
+Sollevare il pezzo di 2,0 m all'interno del tubo;
+b) Supponga che l'operatore abbia smesso di sollevare il pezzo a 2,0 m dalla base
+Supponi che, in quell'istante, la corda si sia rotta. Quanto tempo impiega il pezzo ad arrivare sul fondo del tubo?
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1KFXU-4F4wYymHFfcfLKeO32PBZC8cwrl/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 17 (1st and 2nd series) - A piece of mass $m = 10\ \text{kg}$ attached to a
-a rope, located inside a cylindrical tube of 3,0 m
-length from which it should be removed. Like the "flap" between the play and the
-The tube is minimal, when the piece slides inside the tube, it stays
-Subjected to a frictional force of sliding resulting in $F_C$
-considered constant and with a value equal to 60 N. In the light of this data,
-(a) calculate the minimum amount of work performed by an operator to
-lift the part by 2,0 m inside the tube;
-(b) assume that the operator has stopped lifting the piece from the base at 2.0 m
-The tube and the rope broke. What time is it?
-How long does it take the piece to get to the bottom of the tube?
+Question 17 (1st and 2nd Years) - A part with mass $m = 10\ \text{kg}$, tied to a rope, is located inside a cylindrical tube 3.0 m long, from which it must be removed. Since the "clearance" between the part and the tube is minimal, when the part slides inside the tube, it is subjected to a resultant sliding friction force $F_C$ that is considered constant and equal to 60 N. With these data,
+a) calculate the minimum value of the work done by an operator to
+Lift the part by 2.0 m inside the tube;
+b) Suppose the operator has stopped lifting the piece at a distance of 2.0 m from the base
+from the tube and that, at that instant, the string has broken. How long does it take for the piece to reach the bottom of the tube?
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1KFXU-4F4wYymHFfcfLKeO32PBZC8cwrl/view)
 
 
 
-<span class="atom-split" id="q18" data-atom="q18" data-title="OBF 2006 · Fase 2 · 1ª e 2ª serie — Quesito 18" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/block,object/inclined-plane"></span>
+<span class="atom-split" id="q18" data-atom="q18" data-title="OBF 2006 · Fase 2 · 1ª e 2ª serie — Quesito 18" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/block,object/inclined-plane,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -957,15 +868,11 @@ quando está deslizando.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 18 (seguie 1 e 2) - Un corpo in forma di
-un parallelepiedo di massa di 2,0 kg, appoggiato alla punta di
-una tavola. Una persona sospende la lavagna fino a quando, quando il
-l'angolo formato tra la tavola e il piano orizzontale è di $30^\circ$, il corpo
-entra in movimento uniforme. Per questo, determinare:
-a) la forza di attrito, in N, cui il corpo è sottoposto quando
+Domanda 18 (1ª e 2ª serie) - Un corpo a forma di parallelepipedo, di massa 2,0 kg, è appoggiato all'estremità di una tavola. Una persona solleva la tavola finché, quando l'angolo formato tra la tavola e il piano orizzontale è di $30^\circ$, il corpo entra in moto uniforme. Per questa situazione, determina:
+a) la forza di attrito, in N, a cui è sottoposto il corpo quando in
 movimento uniforme;
-b) la forza di reazione alla compressione che il corpo fa sulla tavola
-quando scivola.
+b) la forza di reazione alla compressione che il corpo esercita sulla tavola
+quando sta scivolando.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -975,15 +882,11 @@ quando scivola.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 18 (first and second series) - A body in the form of a
-a parallel-piped, of a mass of 2,0 kg, is supported at the end of the
-A board. A person suspends the board until, when the
-angle formed between the board and the horizontal plane is $30^\circ$, the body
-It goes into uniform motion. For this situation, determine:
-(a) the frictional force, in N, to which the body is subjected when in
-uniform movement;
-(b) the force of compression reaction that the body makes on the board
-when it's slipping.
+Question 18 (1st and 2nd Years) - A rectangular parallelepiped-shaped body with a mass of 2.0 kg rests at the end of a board. A person lifts the board until, when the angle between the board and the horizontal plane is $30^\circ$, the body begins to move at a constant speed. For this situation, determine:
+a) the frictional force, in N, to which the body is subjected when in
+uniform motion;
+b) the compressive reaction force that the body exerts on the board
+when it is sliding.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -993,7 +896,7 @@ when it's slipping.
 
 
 
-<span class="atom-split" id="q19" data-atom="q19" data-title="OBF 2006 · Fase 2 · 1ª e 2ª serie — Quesito 19" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/pipe-tube"></span>
+<span class="atom-split" id="q19" data-atom="q19" data-title="OBF 2006 · Fase 2 · 1ª e 2ª serie — Quesito 19" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/pipe-tube,topic/newtonian-mechanics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1014,53 +917,39 @@ b) o valor da força de reação exercida pela parede contra o jato de água.
 **Topic:** [[Newtonian Mechanics]], [[Fluid Mechanics]]
 **Metodi:** [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1KFXU-4F4wYymHFfcfLKeO32PBZC8cwrl/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 19 (serie 1 e 2) - La figura mostra la mano di un
-Giardiniere che tiene il becco di un "manguerro" di irrigazione giardini e il
-jet d'acqua della stessa, che si batte su un muro e si diffonde
-perpendicolare al becco del tubo. Supponendo il flusso
-pari a 1,0 kg di acqua al secondo, velocità dell'acqua all'interno
-di manubrio $v_E$ pari a 0,25m/s e velocità di uscita dell'acqua
-per il bico $v_S$ pari a 2,0 m/s, si chiede di determinare:
-a) il valore della forza orizzontale che il giardiniere esercita per bilanciare
-la forza associata al cambiamento di velocità dell'acqua nel buco della
-"campione di calcio";
-b) il valore della forza di reazione esercitata dal muro contro il jet d'acqua.
+Domanda 19 (1a e 2a serie) - La figura mostra la mano di un giardiniere che tiene la bocchetta di un "tubo flessibile" per l'irrigazione dei giardini, e il getto d'acqua dello stesso che colpisce un muro e viene disperso perpendicolarmente alla bocchetta del tubo flessibile. Supponendo che la portata sia pari a 1,0 kg di acqua al secondo, che la velocità dell'acqua all'interno del tubo flessibile $v_E$ sia pari a 0,25 m/s e che la velocità dell'acqua all'uscita dalla bocchetta $v_S$ sia pari a 2,0 m/s, si chiede di determinare:
+a) il valore della forza orizzontale che il giardiniere esercita per equilibrare
+la forza associata alla variazione di velocità dell'acqua all'uscita della "mangiatoia";
+b) o il valore della forza di reazione esercitata dal muro contro il getto d'acqua.
 
 **Topic:** [[Newtonian Mechanics]], [[Fluid Mechanics]]
 **Metodi:** [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1KFXU-4F4wYymHFfcfLKeO32PBZC8cwrl/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 19 (first and second series) - The figure shows the hand of a
-gardener holding the nose of a "water manure" to water gardens and the
-Water jet of the same type hitting a wall and being scattered
-perpendicular to the tip of the hose. Assuming the leakage
-equal to 1,0 kg of water per second, the water speed inside
-of the hose $v_E$ equal to 0,25m/s and the water speed at exit
-for the beak $v_S$ equal to 2,0m/s, determine:
-(a) the value of the horizontal force exerted by the gardener to balance
-the force associated with the change in water velocity at the mouth of the
-'sandwich' means the water table;
-(b) the value of the reaction force exerted by the wall against the water jet.
+Question 19 (1st and 2nd Years) - The figure shows a gardener's hand holding the nozzle of a garden hose, with the water jet from the hose striking a wall and being spread perpendicular to the hose nozzle. Assuming the flow rate is 1.0 kg of water per second, the water velocity inside the hose $v_E$ is 0.25 m/s, and the water velocity as it exits the nozzle $v_S$ is 2.0 m/s; determine:
+a) the magnitude of the horizontal force exerted by the gardener to achieve equilibrium
+The force associated with the change in water velocity at the nozzle of the "hose";
+b) the value of the reaction force exerted by the wall against the water jet.
 
 **Topic:** [[Newtonian Mechanics]], [[Fluid Mechanics]]
 **Metodi:** [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1KFXU-4F4wYymHFfcfLKeO32PBZC8cwrl/view)
 
 
 
-<span class="atom-split" id="q20" data-atom="q20" data-title="OBF 2006 · Fase 2 · 1ª e 2ª serie — Quesito 20" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/ball,object/cart"></span>
+<span class="atom-split" id="q20" data-atom="q20" data-title="OBF 2006 · Fase 2 · 1ª e 2ª serie — Quesito 20" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/ball,object/cart,topic/newtonian-mechanics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1086,16 +975,11 @@ ter recebido a bola de chumbo.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Questão 20 (1a e 2a séries) - Uma bola de chumbo de massa $m_B$
-5 kg viene lanciato a una velocità $v_B$ che fa sì che
-cadere e rimanere immobilizzati in un carrello, come mostrato
-nel disegno. Il carrello ha una massa $m_C$ pari a 10 kg e si muove
-con velocità costante $v_C = 5\ \text{m/s}$.
-Con tali dati:
-a) Calcolare il valore della velocità $v_B$ con cui la palla colpisce il
-carrozzino;
-b) Calcolare la velocità $v$ con cui il carrello si muoverà dopo
-aver ricevuto la palla di piombo.
+Domanda 20 (1ª e 2ª serie) - Una palla di piombo di massa $m_B$ pari a 5 kg viene lanciata con una velocità $v_B$ che fa sì che cada e rimanga immobile all'interno di un carrello, come mostrato nel disegno. Il carrello ha massa $m_C$ pari a 10 kg e si muove con velocità costante $v_C = 5\ \text{m/s}$. Disponendo di questi dati:
+a) calcoli il valore della velocità $v_B$ con cui la palla collide con il
+carrello;
+b) calcoli la velocità $v$ con cui il carrello si muoverà dopo
+ter aver ricevuto la palla di piombo.
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Physical Modeling (metodo)|Physical Modeling]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -1105,16 +989,11 @@ aver ricevuto la palla di piombo.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 20 (first and second series) - A lead ball of mass $m_B$
-equal to 5 kg is thrown at a speed $v_B$ which causes it to
-fall and stand still inside a cart as shown
-In the drawing. The cart has a mass $m_C$ equal to 10 kg and moves
-with a constant speed $v_C = 5\ \text{m/s}$.
-In the possession of such data:
-(a) calculate the value of the speed $v_B$ at which the ball collides with the
-the cart;
-(b) calculate the $v$ speed at which the cart will move after the
-I'm gonna have to get the lead ball.
+Question 20 (1st and 2nd Grades) - A lead ball with mass $m_B$ of 5 kg is launched with a velocity $v_B$ that causes it to fall and come to rest inside a cart, as shown in the diagram. The cart has mass $m_C$ of 10 kg and moves with constant velocity $v_C = 5\ \text{m/s}$. Given this data:
+a) calculate the value of the velocity $v_B$ with which the ball collides with the
+cart;
+b) calculate the speed $v$ at which the cart will move after
+After having received the lead ball.
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Physical Modeling (metodo)|Physical Modeling]], [[Kinematic Equations (metodo)|Kinematic Equations]]

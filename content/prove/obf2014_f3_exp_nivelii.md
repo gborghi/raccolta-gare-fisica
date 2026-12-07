@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2014 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/spring"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2014 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/spring,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -58,25 +58,25 @@ b) Monte o seu kit experimental de acordo com o esquema. Para cada mola (uma de 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**ANALISSO STATICO  PARTE I**
+ANALISI STATICA — PARTE I
 
-Un oscillatore di massa-mola in equilibrio sotto l'azione della gravità è utilizzato in questa prova. La molla ha una forza di ripristino contraria e direttamente proporzionale alla sua densità $x$. Questa proprietà della mola è conosciuta come legge di Hooke. Il modulo di forza è rappresentato da:
+In questa prova si utilizza un oscillatore massa-molla in equilibrio sotto l'azione della gravità. Sulla molla agisce una forza restauradrice opposta e direttamente proporzionale alla sua deformazione $x$. Questa proprietà della molla è nota come legge di Hooke. Il modulo della forza è rappresentato da:
 
 $$F = k \cdot x$$
 
-il $k$ è la costante di molla.
+essendo $k$ la costante elastica.
 
-In una mola reale prematuramente tensa si produce una forza $F_0$ necessaria per far superare la densità la lunghezza fisica iniziale $x_0$. In queste condizioni la legge di Hooke è:
+In una molla reale precaricata sorge una forza $F_0$ necessaria affinché l'allungamento sia maggiore della lunghezza fisica iniziale $x_0$. In queste condizioni, la legge di Hooke è:
 
 $$F = k(x - x_0)$$
 
-validità solo per $x > x_0$. In verticale equilibrio con massa $m$ all'estremità: $F = mg$, con $g = 10 \ \text{m/s}^2$.
+Valida solo per $x > x_0$. In equilibrio verticale con massa $m$ all'estremità: $F = mg$, con $g = 10 \ \text{m/s}^2$.
 
-a) Misura la lunghezza iniziale $x_0$ per ciascuna molla e indica il risultato in cm. Identificare le molle come MOLA 1 e MOLA 2 (utilizza questa nomenclatura per tutte le procedure successive).
+a) Misuri la lunghezza iniziale $x_0$ di ciascuna molla e indichi il risultato in cm. Identifichi le molle come MOLA 1 e MOLA 2 (utilizzi questa nomenclatura per tutte le procedure successive).
 
-b) montare il suo kit di prova in base al schema. Per ogni mola (una a volta) montata all'estremità della canna misurate il valore della densità $x$ (in cm) inserendo una ruola a volta fino a completare le quattro. Nota i valori in una tabella simile a quella riportata sotto nel libretto di risoluzioni:
+b) Monta il tuo kit sperimentale secondo lo schema. Per ogni molla (una alla volta) montata all'estremità dell'asta, misura il valore dell'allungamento $x$ (in cm) inserendo una rondella alla volta fino a completare le quattro. Annota i valori in una tabella simile a quella indicata di seguito nel quaderno delle soluzioni:
 
-| Massa (gramas) | $x_1$ (cm) — Mola 1 | $x_2$ (cm) — Mola 2 |
+| Massa (grammi) | $x_1$ (cm) — Molla 1 | $x_2$ (cm) — Molla 2 |
 |---|---|---|
 
 <!--fig:start-->
@@ -85,7 +85,7 @@ b) montare il suo kit di prova in base al schema. Per ogni mola (una a volta) mo
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/OBF2014_F3_Exp_NivelII/OBF2014_F3_Exp_NivelII_p2_f2.png]]
-*Forza vs. per la prima volta di un'operazione di molla precaricata*
+*Grafico forza-escursione per molla pretesa*
 <!--fig:end-->
 
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
@@ -96,26 +96,25 @@ b) montare il suo kit di prova in base al schema. Per ogni mola (una a volta) mo
 
 <div class="qlang-split" data-lang="en"></div>
 
-**ANÁLISE ESTÁTICA — PARTE I**
+STATIC ANALYSIS — PART I
 
-A mass-moll oscillator in equilibrium under the action of gravity is used in this test. The spring has a restorative force directly proportional to its density $x$. This property of the spring is known as Hooke's law. The force module is represented by:
+A mass-spring oscillator in equilibrium under the action of gravity is used in this test. A restoring force acts on the spring; this force is opposite to the displacement and directly proportional to the spring's extension $x$. This property of the spring is known as Hooke's law. The magnitude of the force is represented by:
 
 $$F = k \cdot x$$
 
 where $k$ is the spring constant.
 
-In a pre-tensioned real spring a force $F_0$ is applied to make the density greater than the initial physical length $x_0$. Under these conditions Hooke's law is:
+In a real pre-stressed spring, a force $F_0$ arises, which is required for the extension to be greater than the initial physical length $x_0$. Under these conditions, Hooke's law is:
 
 $$F = k(x - x_0)$$
 
-only valid for $x > x_0$. In vertical equilibrium with mass $m$ at the end: $F = mg$, with $g = 10 \ \text{m/s}^2$.
+Valid only for $x > x_0$. In vertical equilibrium with mass $m$ at the end: $F = mg$, with $g = 10 \ \text{m/s}^2$.
 
-(a) Measure the initial length $x_0$ for each spring and indicate the result in cm. Identify the springs as MOLA 1 and MOLA 2 (use this nomenclature for all subsequent procedures).
+a) Measure the initial length $x_0$ for each of the springs and state the result in cm. Identify the springs as SPRING 1 and SPRING 2 (use this nomenclature for all subsequent procedures).
 
-(b) Mount your experimental kit according to the scheme. For each spring (one at a time) mounted on the end of the rod measure the density $x$ (in cm) by placing a row at a time until the four are completed. Write down the values in a table similar to the one shown below in the Resolution Book:
+b) Assemble your experimental kit according to the diagram. For each spring (one at a time) mounted at the end of the rod, measure the extension value $x$ (in cm) by placing one washer at a time until all four have been placed. Record the values in a table similar to the one shown below in the solutions booklet:
 
-| Massa (gramas) | $x_1$ (cm) — Mola 1 | $x_2$ (cm) — Mola 2 |
-|---|---|---|
+| Mass (grams) | $x_1$ (cm) — Spring 1 | $x_2$ (cm) — Spring 2 |
 
 <!--fig:start-->
 ![[_attachments/OBF2014_F3_Exp_NivelII/OBF2014_F3_Exp_NivelII_p2_f1.png]]
@@ -134,7 +133,7 @@ only valid for $x > x_0$. In vertical equilibrium with mass $m$ at the end: $F =
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2014 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/spring"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2014 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/spring,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -173,17 +172,21 @@ Per ogni mola si ottengono dagli analisi grafiche i valori $k$ e $x_0$. Presente
 
 <div class="qlang-split" data-lang="en"></div>
 
-**STATIC ANALYSIS — PART II**
+STATIC ANALYSIS — PART II
 
-Using the results obtained in the table from Part I, plot two graphs, one for each spring, of the total mass $m$ at the end as a function of the extension $x$. Draw the line that best represents the points in each graph.
+Using the results obtained in the table in Part I, construct two graphs—one for each spring—showing the total mass $m$ at the end as a function of the extension $x$. Draw the straight line that best represents the points on each graph.
 
-For each spring, obtain from the graphical analysis the values of $k$ and $x_0$. Present:
-- the value of the spring constant $k$ in $\text{N/m}$;
-- the values of the free length $x_0$ in centimeters.
+For each spring, obtain the values of $k$ and $x_0$ from the graphical analysis. Present: - the value of the spring constant $k$ in $\text{N/m}$; - the values of the free length $x_0$ in centimetres.
+
+**Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
+**Metodi:** [[Hooke's Law (metodo)|Hooke's Law]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Spring (object)|Spring]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1mxRZ4LTEWovm36bbZBbzNUYnPdi45KhG/view)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2014 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/spring"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2014 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/spring,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -218,7 +221,7 @@ Se il sistema massa-mola viene tolto dall'equilibrio, inizierà a oscillare peri
 
 $$x(t) - x_{eq} = A \cdot \cos(\omega t)$$
 
-in cui $x_{eq}$ è la posizione di equilibrio, $A$ è la massima ampiezza di oscillazione, $\omega = 2\pi f$ è la frequenza angolare, con $f = 1/T$ la frequenza e $T$ il periodo di una oscillazione.
+in cui $x_{eq}$ è la posizione di equilibrio, $A$ è la massima amplitude di oscillazione, $\omega = 2\pi f$ è la frequenza angolare, con $f = 1/T$ la frequenza e $T$ il periodo di una oscillazione.
 
 Metti le quattro ruole alla fine di una delle sorgenti. Dal punto di equilibrio, spostalo di non più di 2 cm e osserva l'oscillazione del sistema.
 
@@ -234,23 +237,29 @@ b) Calcolare per ogni mola il periodo di oscillazione medio $\bar{T}$. Presenta 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**DYNAMIC ANALYSIS — PART III (a and b)**
+DYNAMIC ANALYSIS — PART III (a and b)
 
-If the mass-spring system is displaced from equilibrium, it will begin to oscillate periodically around the equilibrium point. The behavior can be represented by a time-dependent harmonic function $t$:
+If the mass-spring system is displaced from equilibrium, it will begin to oscillate periodically about the equilibrium point. The behavior can be represented by a time-dependent harmonic function $t$:
 
 $$x(t) - x_{eq} = A \cdot \cos(\omega t)$$
 
-where $x_{eq}$ is the equilibrium position, $A$ is the maximum oscillation amplitude, $\omega = 2\pi f$ is the angular frequency, with $f = 1/T$ the frequency and $T$ the period of one oscillation.
+where $x_{eq}$ is the equilibrium position, $A$ is the maximum oscillation amplitude, $\omega = 2\pi f$ is the angular frequency, with $f = 1/T$ being the frequency and $T$ being the period of one oscillation.
 
-Place the four washers at the end of one of the springs. From the equilibrium point, displace it by at most 2 cm and observe the oscillation of the system.
+Place the four washers at the end of one of the springs. Starting from the equilibrium point, displace it by no more than 2 cm and observe the oscillation of the system.
 
-a) Measure the total time the system takes to perform 50 oscillations. Repeat the procedure 5 times and record the values in a table. For each value in the table, obtain the value of one oscillation period and record it in seconds with two significant digits after the decimal point. Repeat the same procedure for the other spring.
+a) Measure the total time it takes the system to complete 50 oscillations. Repeat the procedure 5 times and record the values in a table. For each value in the table, determine the value of one oscillation period and state it in seconds with two significant figures after the decimal point. Repeat the same procedure for the other spring.
 
-b) For each spring, calculate the average oscillation period $\bar{T}$. Present the result in seconds with two significant digits after the decimal point. Using the average period value, calculate the frequency value $f$ in Hz for both springs (with one significant digit after the decimal point).
+b) For each spring, calculate the average oscillation period $\bar{T}$. Present the result in seconds with two significant figures after the decimal point. Using the value of the average period, calculate the frequency $f$ in Hz for both springs (with one significant figure after the decimal point).
+
+**Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
+**Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Statistical Averaging (metodo)|Statistical Averaging]]
+**Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Significant Figures (competenza)|Significant Figures]]
+**Objects:** [[Spring (object)|Spring]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1mxRZ4LTEWovm36bbZBbzNUYnPdi45KhG/view)
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2014 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/spring"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2014 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/spring,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -289,17 +298,23 @@ Utilizza $\pi^2 \approx 10$ e, con i risultati ottenuti in Parte III, calcola il
 
 <div class="qlang-split" data-lang="en"></div>
 
-**DYNAMIC ANALYSIS — PART III (c)**
+DYNAMIC ANALYSIS — PART III (c)
 
-In the mass-spring oscillator the value of the frequency $f$ is given by the expression:
+In a mass-spring oscillator, the value of the frequency $f$ is given by the expression:
 
 $$f = \frac{1}{2\pi}\sqrt{\frac{k}{m}}$$
 
-Use $\pi^2 \approx 10$ and, with the results obtained in Part III, calculate the value of $k$ for each spring in $\text{N/m}$. Compare the values with those obtained in Part II.
+Using $\pi^2 \approx 10$ e, with the results obtained in Part III, calculate the value of $k$ for each spring in $\text{N/m}$. Compare the values with those obtained in Part II.
+
+**Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
+**Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Hooke's Law (metodo)|Hooke's Law]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Spring (object)|Spring]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1mxRZ4LTEWovm36bbZBbzNUYnPdi45KhG/view)
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2014 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/spring"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2014 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/spring,topic/oscillations-e-waves,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -328,7 +343,13 @@ L'energia elastica totale accumulata nella molla è rappresentata come:
 
 $$E = \frac{1}{2} k A^2$$
 
-Usa la molla con il valore minore di $k$ con quattro rondelle e avvia il moto oscillatorio (usa la massima ampiezza che puoi, arrivando a toccare le rondelle sulla base all'inizio). Supponendo che la perdita di energia elastica sia costante per periodo, fai una stima della perdita di energia dell'oscillatore per periodo. Rappresenta il tuo risultato in $\text{mJ}$.
+Utilizza una molla con il valore più basso di $k$, con quattro rondelle, e avvia il moto oscillatorio (usa l'ampiezza massima che puoi, arrivando a toccare le rondelle alla base all'inizio). Supponendo che la perdita di energia elastica sia costante per periodo, stima la perdita di energia dell'oscillatore per periodo. Rappresenta il tuo risultato in $\text{mJ}$.
+
+**Topic:** [[Oscillations & Waves]], [[Conservation of Energy]]
+**Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Spring (object)|Spring]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1mxRZ4LTEWovm36bbZBbzNUYnPdi45KhG/view)
 
 <div class="qlang-split" data-lang="en"></div>
 

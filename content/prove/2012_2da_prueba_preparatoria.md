@@ -9,7 +9,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 2012 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,object/droplet"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 2012 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,object/droplet,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -64,7 +64,7 @@ One of the first estimates of Avogadro's number was made by Lord Rayleigh in 189
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 2012 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 2012 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -152,7 +152,7 @@ where ${}^\circ\text{C}$ represents the scale of degrees Celsius, ${}^\circ\text
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 2012 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,object/calorimeter,object/tank-container"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 2012 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,object/calorimeter,object/tank-container,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -169,7 +169,7 @@ b) Ahora se extraen de un congelador tres cubitos de hielo, de $20\ \text{g}$ de
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Conservation Laws (metodo)|Conservation Laws]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Calorimeter (object)|Calorimeter]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Calorimeter (object)|Calorimeter]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1A_ShvWDyvtvQeW9-0jianYJngfhRkj_d/view)
 
 
@@ -186,7 +186,7 @@ b) Ora si tratti da un congelatore tre cubetti di ghiaccio, di massa $20\ \text{
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Conservation Laws (metodo)|Conservation Laws]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Calorimeter (object)|Calorimeter]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Calorimeter (object)|Calorimeter]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1A_ShvWDyvtvQeW9-0jianYJngfhRkj_d/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -202,12 +202,12 @@ The heat of the ice melting $\lambda_\text{hielo} = 80\ \text{cal/g}$; specific 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Conservation Laws (metodo)|Conservation Laws]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Calorimeter (object)|Calorimeter]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Calorimeter (object)|Calorimeter]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1A_ShvWDyvtvQeW9-0jianYJngfhRkj_d/view)
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Argentina 2012 — Quesito 4" data-tags="kg/prova,paese/Argentina,comp/Argent,object/gas,object/tank-container,object/pipe-tube"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Argentina 2012 — Quesito 4" data-tags="kg/prova,paese/Argentina,comp/Argent,object/gas,object/tank-container,object/pipe-tube,topic/thermodynamics,topic/kinetic-theory"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -269,122 +269,106 @@ Determinar la temperatura ambiente con el termómetro construido y compararla co
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Physical Modeling (metodo)|Physical Modeling]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1A_ShvWDyvtvQeW9-0jianYJngfhRkj_d/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Problema sperimentale: costruzione di un termometro a gas**
+**Problema sperimentale: Costruzione di un termometro a gas**
 
-Obiettivo: costruire un termometro a gas utilizzando elementi facilmente accessibili.
+**Obiettivo:** costruire un termometro a gas utilizzando componenti di facile reperibilità.
 
-**Brie descrizione**
+**Breve descrizione**
 
-Un termometro a gas utilizza come sostanza termometrica un gas. Il principio di funzionamento è che se una determinata quantità di gas, in un ambiente di volume $V_1$, a una pressione $P_1$ e a una temperatura $T_1$, entra in contatto con un corpo a una temperatura $T_2$, raggiungendo il calore termico, subisce un cambiamento di pressione e di volume ($P_2$ e $V_2$).
+Un termometro a gas utilizza un gas come sostanza termometrica. Il principio di funzionamento consiste nel fatto che, se una determinata quantità di gas racchiusa in un recipiente di volume $V_1$, a una pressione $P_1$ e a una temperatura $T_1$, viene posta a contatto con un corpo a una temperatura $T_2$, con il quale raggiunge l'equilibrio termico, subisce una variazione di pressione e di volume ($P_2$ e $V_2$).
 
-Supponendo che si tratti di un gas ideale, il cambiamento di pressione, volume e temperatura soddisferà l'equazione di stato dei gas ideali:
+Supponendo che si tratti di un gas ideale, la variazione di pressione, volume e temperatura soddisfarà l'equazione di stato dei gas ideali:
 
 $$PV = nRT,$$
 
-in cui $P$ è la pressione del gas, $n$ il numero di molli di gas, $V$ il volume occupato e $T$ la temperatura a cui si trova.
+dove $P$ è la pressione del gas, $n$ il numero di moli di gas, $V$ il volume che occupa e $T$ la temperatura a cui si trova.
 
-Per un numero di molli di gas ideale, si risponde al rapporto tra le variabili termodinamiche corrispondenti allo stato (1) e allo stato (2):
+Pertanto, per un numero di moli costante di gas ideale, vale la relazione tra le variabili termodinamiche corrispondenti allo stato (1) e allo stato (2):
 
 $$\frac{P_1 V_1}{T_1} = \frac{P_2 V_2}{T_2}.$$
 
-Per il caso della figura si risponde che:
+Nel caso della figura, vale che:
 
 $$P_1 = P_\text{atm} + \rho g h_1, \qquad P_2 = P_\text{atm} + \rho g h_2,$$
 
-dove $P_\text{atm}$ è la pressione atmosferica ($1{,}013 \times 10^5\ \text{Pa}$), $\rho$ è la densità dell'acqua ($1{,}0\ \text{g\,cm}^{-3}$), $g$ è l'accelerazione della gravità ($9{,}80\ \text{m\,s}^{-2}$), $A$ è la sezione trasversale del tubo, $h_1$ e $h_2$ sono i livelli di acqua in ogni stato.
+dove $P_\text{atm}$ è la pressione atmosferica ($1{,}013 \times 10^5\ \text{Pa}$), $\rho$ è la densità dell'acqua ($1{,}0\ \text{g\,cm}^{-3}$), $g$ è l'accelerazione di gravità ($9{,}80\ \text{m\,s}^{-2}$), $A$ è la sezione trasversale del tubetto, $h_1$ e $h_2$ sono i livelli dell'acqua in ciascuno stato.
 
-Con le considerazioni precedenti si può arrivare al seguente approccio:
+Con le considerazioni precedenti, si può giungere alla seguente approssimazione:
 
 $$T_2 \approx T_1 \left(1 + \frac{\rho g\,(h_2 - h_1)}{P_\text{atm}}\right).$$
 
-**Consegna 1**
+**Istruzione 1**
 
-Realizzare la costruzione di un dispositivo simile a quello riportato nella figura. È importante che il sistema non abbia "perdi" (utilizzo di cera, plastilina, ecc.); cioè che non cambini la quantità di gas rinchiuso nel recinto.
+Realizzare la costruzione di un dispositivo simile a quello della figura. È importante far sì che il sistema non abbia "perdite" (utilizzando cera, plastilina, ecc.); vale a dire che la quantità di gas racchiusa nel compartimento non cambi.
 
-Elementi che possono risultare utili:
-- Un recipiente con copertura (frasco sterile per analisi)
-- Una sorbetta o un tubo fino
-- Plastilina (pacco piccolo)
-- Candela di cera e fósforo (solo sotto la supervisione del docente)
-- L'acqua
-- Caldaio d'acqua (solo sotto la supervisione del docente)
-- Acqua e ghiaccio
-- Termometro aulico
-- Regola
-- Fascia adesiva di carta (fina)
-- Lapicera (può essere di inchiostro indelebile)
+Elementi che possono risultare utili: - Un recipiente con coperchio (barattolo sterile per analisi) - Un sorbetto o un tubetto sottile - Plasticina (pacchetto piccolo) - Una candela di cera e dei fiammiferi (solo sotto la supervisione dell'insegnante) - Acqua - Riscaldatore d'acqua (solo sotto la supervisione dell'insegnante) - Acqua con ghiaccio - Termometro da aula - Righello - Nastro adesivo di carta (sottile) - Penna (può essere a inchiostro indelebile)
 
-**Consegna 2**
+**Istruzione 2**
 
-Calcolare il dispositivo per funzionare come termometro tra $0\ {}^\circ\text{C}$ e $40\ {}^\circ\text{C}$. Questa calibrazione può essere effettuata con un punto fisso o con due valori di temperatura noti.
+Eseguire la calibrazione del dispositivo affinché funzioni come termometro tra $0\ {}^\circ\text{C}$ e $40\ {}^\circ\text{C}$. Questa calibrazione può essere effettuata con un punto fisso o con due valori di temperatura noti.
 
-**Consegna 3**
+**Istruzione 3**
 
 Determinare la temperatura ambiente con il termometro costruito e confrontarla con il valore indicato dal termometro aulico.
 
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Physical Modeling (metodo)|Physical Modeling]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1A_ShvWDyvtvQeW9-0jianYJngfhRkj_d/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Experimental Problem: Construction of a gas thermometer**
+**Experimental Problem: Construction of a Gas Thermometer**
 
-**Objective:** to construct a gas thermometer using easily accessible elements.
+**Objective:** to build a gas thermometer using readily available components.
 
 **Brief description**
 
-A gas thermometer uses a gas as the thermometric substance. The operating principle lies in the fact that if a certain amount of gas enclosed in a chamber of volume $V_1$, at a pressure $P_1$ and at a temperature $T_1$, is brought into contact with a body at a temperature $T_2$, with which it reaches thermal equilibrium, it undergoes a change in pressure and volume ($P_2$ and $V_2$).
+A gas thermometer uses a gas as its thermometric substance. Its operating principle is that if a given quantity of gas enclosed in a chamber of volume $V_1$, at a pressure $P_1$ and a temperature $T_1$, comes into contact with a body at a temperature $T_2$ and reaches thermal equilibrium with that body, the gas undergoes a change in pressure and volume ($P_2$ and $V_2$).
 
-Assuming that it is an ideal gas, the change in pressure, volume and temperature will satisfy the ideal gas equation of state:
+Assuming that this is an ideal gas, the changes in pressure, volume, and temperature will satisfy the ideal gas equation of state:
 
 $$PV = nRT,$$
 
-where $P$ is the pressure of the gas, $n$ the number of moles of gas, $V$ the volume it occupies and $T$ the temperature at which it is found.
+where $P$ is the gas pressure, $n$ is the number of moles of gas, $V$ is the volume it occupies, and $T$ is the temperature at which it is found.
 
-Thus, for a constant number of moles of ideal gas, the relation between the thermodynamic variables corresponding to state (1) and state (2) is satisfied:
+Thus, for a constant number of moles of an ideal gas, the relationship holds between the thermodynamic variables corresponding to state (1) and state (2):
 
 $$\frac{P_1 V_1}{T_1} = \frac{P_2 V_2}{T_2}.$$
 
-For the case of the figure, the following will be satisfied:
+In the case of the figure, the following will hold:
 
 $$P_1 = P_\text{atm} + \rho g h_1, \qquad P_2 = P_\text{atm} + \rho g h_2,$$
 
-where $P_\text{atm}$ is the atmospheric pressure ($1{,}013 \times 10^5\ \text{Pa}$), $\rho$ is the density of water ($1{,}0\ \text{g\,cm}^{-3}$), $g$ is the acceleration due to gravity ($9{,}80\ \text{m\,s}^{-2}$), $A$ is the cross-sectional area of the small tube, $h_1$ and $h_2$ are the water levels in each state.
+where $P_\text{atm}$ is the atmospheric pressure ($1{,}013 \times 10^5\ \text{Pa}$), $\rho$ is the density of water ($1{,}0\ \text{g\,cm}^{-3}$), $g$ is the acceleration due to gravity ($9{,}80\ \text{m\,s}^{-2}$), $A$ is the cross-section of the small tube, and $h_1$ and $h_2$ are the water levels in each state.
 
-With the above considerations, the following approximation can be reached:
+With the foregoing considerations, one can arrive at the following approximation:
 
 $$T_2 \approx T_1 \left(1 + \frac{\rho g\,(h_2 - h_1)}{P_\text{atm}}\right).$$
 
-**Task 1**
+**Instruction 1**
 
-Carry out the construction of a device similar to the one in the figure. It is important to ensure that the system has no "leaks" (using wax, modeling clay, etc.); that is, that the amount of gas enclosed in the chamber does not change.
+Construct a device similar to that shown in the figure. It is important to ensure that the system has no "losses" (using wax, plasticine, etc.); that is, that the amount of gas enclosed within the chamber does not change.
 
-Elements that may be useful:
-- A container with a lid (sterile jar for analysis)
-- A straw or thin tube
-- Modeling clay (small package)
-- Wax candle (candle) and matches (only under the teacher's supervision)
-- Water
-- Water heater (only under the teacher's supervision)
-- Ice water
-- Classroom thermometer
-- Ruler
-- Paper tape (thin)
-- Pen (may be indelible ink)
+Potentially useful items: - A container with a lid (sterile jar for analysis) - A straw or thin tube - Plasticine (small pack) - A wax candle and matches (only under the teacher's supervision) - Water - Water heater (only under the teacher's supervision) - Water with ice - Classroom thermometer - Ruler - Thin paper adhesive tape - Pen (can be an indelible-ink pen)
 
-**Task 2**
+**Instruction 2**
 
-Calibrate the device so that it works as a thermometer between $0\ {}^\circ\text{C}$ and $40\ {}^\circ\text{C}$. This calibration can be done with one fixed point or with two known temperature values.
+Perform the calibration of the device so that it functions as a thermometer between $0\ {}^\circ\text{C}$ and $40\ {}^\circ\text{C}$. This calibration can be carried out using a fixed point or two known temperature values.
 
-**Task 3**
+**Instruction 3**
 
-Determine the ambient temperature with the constructed thermometer and compare it with the value indicated by the classroom thermometer.
+Determine the ambient temperature using the constructed thermometer and compare it with the value indicated by the classroom thermometer.
+
+**Topic:** [[Thermodynamics]], [[Kinetic Theory]]
+**Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Physical Modeling (metodo)|Physical Modeling]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]], [[Pipe-Tube (object)|Pipe/Tube]]
+**Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1A_ShvWDyvtvQeW9-0jianYJngfhRkj_d/view)

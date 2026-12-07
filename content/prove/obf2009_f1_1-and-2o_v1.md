@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2009 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/star"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2009 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/star,topic/astrophysics,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -86,6 +86,7 @@ Dati sul Sole:
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **E**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -120,8 +121,11 @@ Data about the Sun:
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Answer:** **E**
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2009 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/star"></span>
+
+
+<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2009 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/star,topic/astrophysics,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -158,6 +162,7 @@ Data about the Sun:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Significant Figures (competenza)|Significant Figures]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **A**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -174,10 +179,11 @@ Data about the Sun:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Significant Figures (competenza)|Significant Figures]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Answer:** **A**
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2009 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/planet"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2009 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/planet,topic/astrophysics,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -214,6 +220,7 @@ Data about the Sun:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **E**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -230,10 +237,11 @@ Data about the Sun:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Answer:** **E**
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2009 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/star"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2009 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/star,topic/newtonian-mechanics,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -270,6 +278,7 @@ Data about the Sun:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **D**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -286,10 +295,11 @@ Data about the Sun:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Answer:** **D**
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2009 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/star"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2009 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/star,topic/astrophysics,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -326,6 +336,7 @@ Data about the Sun:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **B**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -342,10 +353,11 @@ Data about the Sun:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Answer:** **B**
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2009 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2009 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -396,6 +408,7 @@ Un ciclista percorre un percorso piano in linea retta. La distanza percorsa in f
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -419,10 +432,11 @@ The distance to the rider's time is 030 h*
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Answer:** **C**
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2009 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2009 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -459,6 +473,7 @@ The distance to the rider's time is 030 h*
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **B**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -475,10 +490,11 @@ The distance to the rider's time is 030 h*
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Answer:** **B**
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2009 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2009 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -515,6 +531,7 @@ The distance to the rider's time is 030 h*
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **A**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -531,10 +548,11 @@ What was the total distance travelled by the rider in the 30 hours of the journe
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Answer:** **A**
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2009 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2009 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -571,6 +589,7 @@ What was the total distance travelled by the rider in the 30 hours of the journe
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **E**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -587,10 +606,11 @@ What was the total distance travelled by the rider in the 30 hours of the journe
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Answer:** **E**
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2009 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2009 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -627,6 +647,7 @@ What was the total distance travelled by the rider in the 30 hours of the journe
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **B**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -643,10 +664,11 @@ What was the total distance travelled by the rider in the 30 hours of the journe
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Answer:** **B**
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2009 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/block"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2009 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/block,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -697,6 +719,7 @@ Distanza vs tempo corpo M=10 kg
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **B**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -720,10 +743,11 @@ The distance vs body time M=10 kg
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Answer:** **B**
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2009 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/block"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2009 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/block,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -760,6 +784,7 @@ The distance vs body time M=10 kg
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -776,10 +801,11 @@ The distance vs body time M=10 kg
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Answer:** **C**
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="OBF 2009 — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/block"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="OBF 2009 — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/block,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -816,6 +842,7 @@ The distance vs body time M=10 kg
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **E**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -832,10 +859,11 @@ The distance vs body time M=10 kg
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Answer:** **E**
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="OBF 2009 — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/block"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="OBF 2009 — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/block,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -872,6 +900,7 @@ Qual è la forza che agisce in questo corpo:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **B**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -888,10 +917,11 @@ What is the force acting on this body:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Answer:** **B**
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="OBF 2009 — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/block"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="OBF 2009 — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/block,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -928,6 +958,7 @@ Considerare un secondo corpo che esce a 30 m di distanza in $t = 0$ e in direzio
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **A**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -944,10 +975,11 @@ Considerare un secondo corpo che esce a 30 m di distanza in $t = 0$ e in direzio
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Answer:** **A**
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="OBF 2009 — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="OBF 2009 — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/thermodynamics,topic/kinetic-theory"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -992,6 +1024,7 @@ Rispondi alle domande 16 a 19 considerando che la temperatura dell'acqua negli o
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **B**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -1012,10 +1045,11 @@ Answer questions 16 to 19 considering that the temperature of water in the ocean
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Answer:** **B**
 
 
 
-<span class="atom-split" id="q17" data-atom="q17" data-title="OBF 2009 — Quesito 17" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q17" data-atom="q17" data-title="OBF 2009 — Quesito 17" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/thermodynamics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1052,6 +1086,7 @@ Senza considerare il fatto che il ghiaccio si scioglie nei poli, cosa possiamo d
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -1068,10 +1103,11 @@ Without considering the melting of the ice sheet at the poles, what can we say a
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Answer:** **C**
 
 
 
-<span class="atom-split" id="q18" data-atom="q18" data-title="OBF 2009 — Quesito 18" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q18" data-atom="q18" data-title="OBF 2009 — Quesito 18" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/thermodynamics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1108,6 +1144,7 @@ Without considering the melting of the ice sheet at the poles, what can we say a
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **E**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -1124,10 +1161,11 @@ Without considering the melting of the ice sheet at the poles, what can we say a
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Answer:** **E**
 
 
 
-<span class="atom-split" id="q19" data-atom="q19" data-title="OBF 2009 — Quesito 19" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q19" data-atom="q19" data-title="OBF 2009 — Quesito 19" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/thermodynamics,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1164,6 +1202,7 @@ Without considering the melting of the ice sheet at the poles, what can we say a
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **D**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -1180,10 +1219,11 @@ The average household consumption is 100 kWh of electricity per month. Indicate 
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Answer:** **D**
 
 
 
-<span class="atom-split" id="q20" data-atom="q20" data-title="OBF 2009 — Quesito 20" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/lens"></span>
+<span class="atom-split" id="q20" data-atom="q20" data-title="OBF 2009 — Quesito 20" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/lens,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1234,6 +1274,7 @@ Qual è il fenomeno fisico che spiega il principio di funzionamento della galass
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **B**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -1257,10 +1298,11 @@ The following is the list of the main types of locks in the LNG range:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Answer:** **B**
 
 
 
-<span class="atom-split" id="q21" data-atom="q21" data-title="OBF 2009 — Quesito 21" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/lens"></span>
+<span class="atom-split" id="q21" data-atom="q21" data-title="OBF 2009 — Quesito 21" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/lens,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1297,6 +1339,7 @@ The following is the list of the main types of locks in the LNG range:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **A**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -1313,10 +1356,11 @@ It can be stated with absolute certainty that beams touching parallel to the opt
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Answer:** **A**
 
 
 
-<span class="atom-split" id="q22" data-atom="q22" data-title="OBF 2009 — Quesito 22" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/lens"></span>
+<span class="atom-split" id="q22" data-atom="q22" data-title="OBF 2009 — Quesito 22" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/lens,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1353,6 +1397,7 @@ Quando abbiamo la condizione $d = F_1 + F_2$, possiamo affermare che:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **B**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -1369,10 +1414,11 @@ The rays will converge as they pass through the eye.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Answer:** **B**
 
 
 
-<span class="atom-split" id="q23" data-atom="q23" data-title="OBF 2009 — Quesito 23" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/lens"></span>
+<span class="atom-split" id="q23" data-atom="q23" data-title="OBF 2009 — Quesito 23" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/lens,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1409,6 +1455,7 @@ Supponiamo che il set di lenti sia in grado di ottenere $F_1 = 100$ cm, $F_2 = 5
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **D**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -1425,10 +1472,11 @@ Let's say the lens set is as $F_1 = 100$ cm, $F_2 = 5$ cm and $d = 106$ cm. Wher
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Answer:** **D**
 
 
 
-<span class="atom-split" id="q24" data-atom="q24" data-title="OBF 2009 — Quesito 24" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/pendulum"></span>
+<span class="atom-split" id="q24" data-atom="q24" data-title="OBF 2009 — Quesito 24" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/pendulum,topic/oscillations-e-waves,topic/conservation-of-energy,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1479,6 +1527,7 @@ Un semplice pendolo è costituito da un filo inestensibile (di massa scarsa) di 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -1502,10 +1551,11 @@ A simple pendulum is made up of an unstretchable wire (of negligible mass) $L$ i
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Answer:** **C**
 
 
 
-<span class="atom-split" id="q25" data-atom="q25" data-title="OBF 2009 — Quesito 25" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/pendulum"></span>
+<span class="atom-split" id="q25" data-atom="q25" data-title="OBF 2009 — Quesito 25" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/pendulum,topic/oscillations-e-waves,topic/conservation-of-energy,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1542,6 +1592,7 @@ A simple pendulum is made up of an unstretchable wire (of negligible mass) $L$ i
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **B**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -1558,10 +1609,11 @@ A simple pendulum is made up of an unstretchable wire (of negligible mass) $L$ i
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Answer:** **B**
 
 
 
-<span class="atom-split" id="q26" data-atom="q26" data-title="OBF 2009 — Quesito 26" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/pendulum"></span>
+<span class="atom-split" id="q26" data-atom="q26" data-title="OBF 2009 — Quesito 26" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/pendulum,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1598,6 +1650,7 @@ A simple pendulum is made up of an unstretchable wire (of negligible mass) $L$ i
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -1614,10 +1667,11 @@ A simple pendulum is made up of an unstretchable wire (of negligible mass) $L$ i
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Answer:** **C**
 
 
 
-<span class="atom-split" id="q27" data-atom="q27" data-title="OBF 2009 — Quesito 27" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q27" data-atom="q27" data-title="OBF 2009 — Quesito 27" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1668,6 +1722,7 @@ Un pianoforte è affine con un soprano che produce una nota pura. Un microfono r
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **E**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -1691,10 +1746,11 @@ Sound signal and time 02.8 ms
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Answer:** **E**
 
 
 
-<span class="atom-split" id="q28" data-atom="q28" data-title="OBF 2009 — Quesito 28" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q28" data-atom="q28" data-title="OBF 2009 — Quesito 28" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1731,6 +1787,7 @@ Sound signal and time 02.8 ms
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **A**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -1747,10 +1804,11 @@ Sound signal and time 02.8 ms
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Answer:** **A**
 
 
 
-<span class="atom-split" id="q29" data-atom="q29" data-title="OBF 2009 — Quesito 29" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q29" data-atom="q29" data-title="OBF 2009 — Quesito 29" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1787,26 +1845,28 @@ Sound signal and time 02.8 ms
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **B**
 
 <div class="qlang-split" data-lang="en"></div>
 
-**29)** Knowing that the electronic instrument has a delay in detecting the sound signal equivalent to an increase in the 20° phase, which is the time delay between sound production and its detection:
+**29)** Given that the electronic instrument has a delay in detecting the sound signal equivalent to an addition to the phase of 20°, what is the time delay between the production of the sound and its detection:
 
-- **A.** 0,76 ms
-- **B.** 0,13 ms
-- **C.** 1,0 ms
-- **D.** 2,0 ms
-- **E.** 0,75 ms
+- **A.** 0.76 ms
+- **B.** 0.13 ms
+- **C.** 1.0 ms
+- **D.** 2.0 ms
+- **E.** 0.75 ms
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Answer:** **B**
 
 
 
-<span class="atom-split" id="q30" data-atom="q30" data-title="OBF 2009 — Quesito 30" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/planet,object/star"></span>
+<span class="atom-split" id="q30" data-atom="q30" data-title="OBF 2009 — Quesito 30" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/planet,object/star,topic/astrophysics,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1865,26 +1925,27 @@ Questo modello non riesce a spiegare cosa succede al polo nord.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **A**
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following figure represents the relative position of the Earth's axis of rotation relative to the light rays reaching the Sun on December 21. We can create a model where the absorption of energy from the sun by the Earth is proportional to:
+The following figure shows the relative position of the Earth's axis of rotation with respect to the rays of light arriving from the Sun on December 21. We can create a model in which the Earth's absorption of solar energy is proportional to:
 
 $$A = C\cos^2(\theta + \delta)$$
 
-where $A$ is the amount of energy absorbed by the Earth, $C$ is a constant, $\theta$ the latitude ($\theta > 0$ in the Northern Hemisphere and $\theta < 0$ in the Southern Hemisphere) and $\delta$ the tilt of the Earth's axis of rotation relative to its orbit around the Sun. In the Northern Hemisphere the model is only valid when $\theta \leq \frac{\pi}{2} - \delta$.
+where $A$ is the amount of energy absorbed by the Earth, $C$ is a constant, $\theta$ is the latitude ($\theta > 0$ in the Northern Hemisphere and $\theta < 0$ in the Southern Hemisphere), and $\delta$ is the inclination of the Earth's axis of rotation relative to its orbit around the Sun. In the Northern Hemisphere, the model is valid only when $\theta \leq \frac{\pi}{2} - \delta$.
 
-**30)** According to this model, check which of the alternatives is incorrect:
+**30)** According to this model, determine which of the options is incorrect:
 
-- **A.** energy absorption is maximum at the equator.
-This model explains why this time of year it's winter in the Northern Hemisphere.
-This model explains why this time of year is summer in the Southern Hemisphere.
-- MSK1/>D as we approach the poles the energy absorption decreases.
-This model cannot explain what is happening at the North Pole.
+- **A.** Energy absorption is maximum at the equator.
+- **B.** This model explains why it is winter in the Northern Hemisphere on this date of the year.
+- **C.** This model explains why it is summer in the Southern Hemisphere on this date of the year.
+- **D.** As we approach the poles, energy absorption decreases.
+- **E.** This model cannot explain what happens at the North Pole.
 
 <!--fig:start-->
 ![[_attachments/OBF2009_F1_1&2o_v1/OBF2009_F1_1&2o_v1_p9_f6.png]]
-The Earth's axis of rotation vs. the sun's rays 21 December
+*Earth's axis of rotation vs solar rays, 21 December*
 <!--fig:end-->
 
 **Topic:** [[Astrophysics]], [[Thermodynamics]]
@@ -1892,3 +1953,4 @@ The Earth's axis of rotation vs. the sun's rays 21 December
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Answer:** **A**

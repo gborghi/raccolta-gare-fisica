@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2016 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,object/block,object/rope-string,object/pulley,object/inclined-plane,object/electron"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2016 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,object/block,object/rope-string,object/pulley,object/inclined-plane,object/electron,topic/newtonian-mechanics,topic/electrostatics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -145,7 +145,7 @@ respectivamente. Determine razonadamente el período y la amplitud del movimient
 **Topic:** [[Newtonian Mechanics]], [[Electrostatics]], [[Oscillations & Waves]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Electric Potential Method (metodo)|Electric Potential Method]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Wave Equation (metodo)|Wave Equation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Block (object)|Block]], [[Rope/String (object)|Rope/String]], [[Pulley (object)|Pulley]], [[Inclined Plane (object)|Inclined Plane]], [[Electron (object)|Electron]]
+**Objects:** [[Block (object)|Block]], [[Rope-String (object)|Rope/String]], [[Pulley (object)|Pulley]], [[Inclined Plane (object)|Inclined Plane]], [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1bpRK8vRJQo4Z_OG4H7EXMqWn7Wzktkm9/view)
 
 
@@ -153,237 +153,78 @@ respectivamente. Determine razonadamente el período y la amplitud del movimient
 
 **Gravità - Dinamica**
 
-XXVII Olimpiada di Fisica - Fase locale (Cordoba 2016)
-Prova di:
-Gravità - dinamica
-Fase locale della XXVII Olimpiada Nazionale di Fisica
-Cordoba, 7 marzo 2016
-Soprannomi:
-Nome:
-Problemi
-1. Due corpi di 2,5 e 0,5 kg sono uniti da una
-una corda inespandibile e una polea ideale, entrambi di massa dispregiata. Il primo dei corpi si trova su una superficie.
-a forma di un angolo di $20^\circ$ con la linea orizzontale, mentre
-Il secondo è sospeso in aria. Determina il
-Coefficiente di rottura minimo tra la massa in contatto
-con la superficie e questa, per mantenere il sistema in
-Riposo.
-2.5 kg
-0.5 kg
-$20^{\circ}$
-2. D.J. Stephens ha fatto sì che la NBA lo fissasse grazie ai test precedenti che vengono fatti.
-I Brooklyn Nets, i cosiddetti Draft-Combine. Il giocatore dell'Università di Memphis ha saltato
-alla fama grazie alla sua capacità di saltare. Nonostante la sua altezza, 1,95 metri, questo giovane alero
-Il primo di questi due campioni, il Tigers, ha superato i 116,8 centimetri. (Il 24 maggio)
-- **A.** Qual è stata la velocità iniziale del salto di D. J. - Stephens? - Cosa?
-- **B** Supponendo che sia in grado di sviluppare esattamente la stessa potenza di salto, quale altezza sarebbe
-raggiunto D. J. Stephens sulla superficie della luna?
-I dati: $g = 9{,}8\ \text{m/s}^2$; $M_L = 7{,}349\times10^{22}\ \text{kg}$; $R_L = 1{,}737\times10^6\ \text{m}$; $G = 6{,}637\times10^{-11}\ \text{N}\cdot\text{m}^2/\text{kg}^2$
-Questioni
-1. Nell'anno 2028 l'umanità sta eliminando il pianeta, stiamo generando più spazzatura di quanto l'ecosistema
-- Non posso. Un gruppo di ingegneri della NASA propone di lanciare un razzo al sole con tutta la spazzatura
-di cui non possiamo liberarci. Per ridurre i costi, la velocità di lancio del razzo
-Deve essere il minimo per raggiungere il sole. Indicare ragionevolmente quale delle seguenti affermazioni
-È vero:
-- **A.** La velocità di lancio del razzo è superiore alla velocità di fuga da terra.
-- **B.** La velocità di lancio del razzo è inferiore alla velocità di fuga da terra.
-- **C.** La velocità di lancio del razzo è uguale alla velocità di fuga da terra.
+XXVII Olimpiade di Fisica - Fase locale (Córdoba 2016) Prova di: Gravità - Dinamica Fase locale della XXVII Olimpiade Nazionale di Fisica Córdoba, 7 marzo 2016 Cognome: Nome: Problemi 1. Due corpi di 2,5 e 0,5 kg sono uniti da una corda inestensibile e da una puleggia ideale, entrambe di massa trascurabile. Il primo dei corpi riposa su una superficie che forma un angolo di $20^\circ$ con l'orizzontale, mentre il secondo è sospeso in aria. Determini il coefficiente di attrito minimo tra la massa a contatto con la superficie e questa, affinché il sistema rimanga in quiete. 2,5 kg 0,5 kg $20^{\circ}$ 2. D.J. Stephens è riuscito a farsi notare dalla NBA grazie ai test preliminari che in questi giorni vengono effettuati dai Brooklyn Nets, i cosiddetti Draft Combine. Il giocatore dell'Università di Memphis è "saltato" alla fama grazie proprio alla sua capacità di saltare. Nonostante la sua altezza, 1,95 metri, questo giovane ala dei Tigers è riuscito a saltare verticalmente di 116,8 centimetri. (Diario Marca 24/05/13)
+- **A.** Qual è stata la velocità iniziale del salto di D. J. Stephens?
+- **B.** Supponendo che sia in grado di sviluppare esattamente la stessa potenza di salto, quale altezza si raggiungerebbe?
+È stato raggiunto D. J. Stephens sulla superficie della Luna? Dati: $g = 9{,}8\ \text{m/s}^2$ ; $M_L = 7{,}349\times10^{22}\ \text{kg}$ ; $R_L = 1{,}737\times10^6\ \text{m}$ ; $G = 6{,}637\times10^{-11}\ \text{N}\cdot\text{m}^2/\text{kg}^2$ Questioni 1. Nel 2028 l'umanità sta distruggendo il pianeta: produciamo più rifiuti di quanti l'ecosistema possa sopportare. Un gruppo di ingegneri della NASA propone di lanciare un razzo verso il Sole con tutti i rifiuti di cui non possiamo sbarazzarci. Al fine di ridurre i costi, la velocità di lancio del razzo deve essere la minima necessaria affinché esso raggiunga il Sole. Indichi, motivando la risposta, quale delle seguenti affermazioni è vera:
+- **A.** La velocità di lancio del razzo è maggiore della velocità di fuga della Terra.
+- **B.** La velocità di lancio del razzo è inferiore alla velocità di fuga della Terra.
+- **C.** La velocità di lancio del razzo è uguale alla velocità di fuga della Terra.
 - **D.** Nessuna delle affermazioni precedenti è vera.
-x
-y
-h
-h/2
-A
-B
-C
-2. Un carrello parte dal riposo della parte superiore di una montagna russa, punto A, il cui profilo
-è mostrato schematicamente nella figura a sinistra. Discuta in modo ragionevole la veridicità
-La velocità del carrello al punto B è doppia della velocità del
-carrello al punto C.
+x y h h/2 A B C 2. Un vagone parte da fermo dalla parte superiore di una montagna russa, nel punto A, il cui profilo è mostrato in modo schematico nella figura a sinistra. Discuta in modo motivato la veridicità della seguente affermazione: "La velocità del vagone nel punto B è il doppio della velocità del vagone nel punto C".
 
-XXVII Olimpiada di Fisica - Fase locale (Cordoba 2016)
-Prova di:
-L'elettromagnetismo
-Fase locale della XXVII Olimpiada Nazionale di Fisica
-Cordoba, 7 marzo 2016
-Soprannomi:
-Nome:
-Problema
-1. Un triodo consiste fondamentalmente dei seguenti tre elementi: una superficie piana (il catodo)
-che emette elettroni a velocità iniziali scarsa, parallele alla superficie precedente e a 3 mm di
-distanza una griglia metallica che lascia passare liberamente gli elettroni e una differenza di potenziale
-di +18 V rispetto al cado, parallelo alle superfici precedenti una seconda superficie piana (anodo)
-situato a 12 mm dalla griglia e ad una differenza di potenziale di +15 V rispetto al cado.
-+18V
-+15V
-Cato
-Rete
-Anodo
-12 mm
-3 mm
-Supponendo che i campi elettrici siano uniformi
-- **A.** Rappresenta graficamente il potenziale al seno del triodo in funzione della distanza al cado
-- **B.** Determina il modulo, la direzione e il senso del campo elettrico tra il catodo e la griglia e tra
+XXVII Olimpiade di Fisica - Fase locale (Córdoba 2016) Prova di: Elettromagnetismo Fase locale della XXVII Olimpiade Nazionale di Fisica Córdoba, 7 marzo 2016 Cognome: Nome: Problema 1. Un triodo consiste fondamentalmente nei seguenti tre elementi: una superficie piana (il catodo) che emette elettroni con velocità iniziali trascurabili, parallela alla superficie precedente e distante 3 mm, una griglia metallica che lascia passare liberamente gli elettroni e che presenta una differenza di potenziale di +18 V rispetto al catodo, parallela alle superfici precedenti, una seconda superficie piana (l'anodo) posta a 12 mm dalla griglia e a una differenza di potenziale di +15 V rispetto al catodo. +18V +15V Catodo Griglia Anodo 12 mm 3 mm Supponendo che i campi elettrici siano uniformi
+- **A.** Rappresenti graficamente il potenziale all'interno del triodo in funzione della distanza dal catodo
+- **B.** Determina il modulo, la direzione e il verso del campo elettrico tra il catodo e la griglia e tra
 la griglia e l'anodo
-c) Calcolare l'accelerazione degli elettroni in ogni regione del triodo.
-d) Calcolare la velocità con cui gli elettroni attraversano la griglia
-e) Calcolare la velocità con cui gli elettroni arrivano all'anodo
-Data: carico dell'elettrone: $e = -1{,}602\times10^{-19}$ C; massa dell'elettrone: $m_e = 9{,}109\times10^{-31}$ kg; costante
-di Coulomb: $K = 8{,}988\times10^9\ \text{N m}^2\,\text{C}^{-2}$ .
-Questioni
-1. Indicate quale delle seguenti risposte sia corretta. Quando una particella carica si muove nel seno
-di un campo magnetico la forza che agisce sulla particella è proporzionale. . .
-- **A.** . . . il valore del carico e non dipende dalla velocità
-- **B.** . . . alla sua velocità e alla sua carica
-- **C.** . . . il valore del carico e dell'accelerazione
-- **D.** . . . il valore del carico e della massa
-I
-2. Supponiamo che un filo di conduttore circolino un
-corrente continua. Abbiamo messo un magnete con i suoi poli.
-situati in un piano perpendicolare al filo. Determinare
-come si orientano i poli del magnete. Determinare cosa succede se si muove il magnete intorno al filo mantenendo
-il piano di movimento e la distanza dal filo fisso.
+c) Calcoli l'accelerazione degli elettroni in ciascuna regione del triodo.
+d) Calcoli la velocità con cui gli elettroni attraversano la griglia
+e) Calcoli la velocità con cui gli elettroni raggiungono l'anodo
+Dati: Carica dell'elettrone: $e = -1{,}602\times10^{-19}$ C; Massa dell'elettrone: $m_e = 9{,}109\times10^{-31}$ kg; Costante di Coulomb: $K = 8{,}988\times10^9\ \text{N m}^2\,\text{C}^{-2}$. Domande 1. Indichi quale delle seguenti risposte è corretta. "Quando una particella carica si muove all'interno di un campo magnetico, la forza che agisce sulla particella è proporzionale..."
+- **A.** . . . al valore del suo carico e non dipende dalla sua velocità
+- **B.** . . . al valore del suo carico e della sua velocità
+- **C.** . . . al valore della sua forza motrice e della sua accelerazione
+- **D.** . . . al valore della sua carica e della sua massa”
+2° Supponiamo un filo conduttore attraverso il quale circola una corrente continua. Collociamo un magnete i cui poli si trovano in un piano perpendicolare al filo. Determinare come si orientano i poli del magnete. Determinare cosa accade se spostiamo il magnete attorno al filo mantenendo fissi il piano del moto e la distanza dal filo.
 
-XXVII Olimpiada di Fisica - Fase locale (Cordoba 2016)
-Prova di:
-Movimento ondulativo
-Fase locale della XXVII Olimpiada Nazionale di Fisica
-Cordoba, 7 marzo 2016
-Soprannomi:
-Nome:
-Problema
-1. Un tubo di Kundt è un dispositivo che permette la formazione di onde sonore stazionarie nel suo
-La velocità del suono è determinata dalla velocità del suono. Consiste in un tubo di vetro in
-il cui interno si diffonde il suono. Uno degli estremi è aperto (ventro) e ha montato un
-altoparlante, che genera onde sonore sinusoidali. L'altra estremità del tubo è chiusa da
-un muro che riflette le onde sonore (nodo).
-Parete
-(nodo)
-Specchiere
-(ventro)
-1 m
-In questo caso, si ha un tubo di kundt di 1 m di lunghezza, come mostrato nella figura.
-Calcola quali sarebbero le prime 4 frequenze consentite se questo tubo fosse pieno di elio a pressione.
-La velocità del suono è di 975 m/s.
-Questioni
-1. Raziona come la energia meccanica di un corpo che effettua un semplice movimento ormonale potrebbe variare, se
-è raddoppiata:
+XXVII Olimpiade di Fisica - Fase locale (Córdoba 2016) Prova di: Moto ondulatorio Fase locale della XXVII Olimpiade Nazionale di Fisica Córdoba, 7 marzo 2016 Cognome: Nome: Problema 1. Un "tubo di Kundt" è un dispositivo che consente la formazione di onde sonore stazionarie all'interno di esso e viene impiegato per determinare la velocità del suono. È costituito da un tubo di vetro all'interno del quale il suono si propaga. Una delle estremità è aperta (ventre) e vi è montato un altoparlante, il quale genera onde sonore sinusoidali. L'altra estremità del tubo è chiusa da una parete che riflette le onde sonore (nodo). Parete (nodo) Altoparlante (ventre) 1 m In questo caso, si ha un tubo di Kundt lungo 1 m, come mostrato nella figura. Calcoli quali sarebbero le prime 4 frequenze ammesse se questo tubo fosse pieno di elio a pressione atmosferica, sapendo che in tal caso la velocità del suono è di 975 m/s. Questioni 1. Motivi come varierebbe l'energia meccanica di un corpo che compie un moto armonico semplice, se si raddoppiasse:
 - **A.** la frequenza.
-- **B.** massima accelerazione.
-2. Un corpo, situato su una superficie orizzontale liscia e unito all'estremità di una molla, effettua un
-movimento armonico semplice e i valori massimi di velocità e accelerazione sono $0{,}6$ m/s e $7{,}2\ \text{m/s}^2$
-rispettivamente. Determina ragionevolmente il periodo e l'ampiezza del movimento.
+- **B.** l'accelerazione massima.
+2. Un corpo, collocato su una superficie orizzontale liscia e collegato all'estremità di una molla, compie un
+Il moto armonico semplice e i valori massimi della sua velocità e della sua accelerazione sono $0{,}6$ m/s e $7{,}2\ \text{m/s}^2$ rispettivamente. Determina, motivando la risposta, il periodo e l'ampiezza del moto.
 
 **Topic:** [[Newtonian Mechanics]], [[Electrostatics]], [[Oscillations & Waves]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Electric Potential Method (metodo)|Electric Potential Method]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Wave Equation (metodo)|Wave Equation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Block (object)|Block]], [[Rope/String (object)|Rope/String]], [[Pulley (object)|Pulley]], [[Inclined Plane (object)|Inclined Plane]], [[Electron (object)|Electron]]
+**Objects:** [[Block (object)|Block]], [[Rope-String (object)|Rope/String]], [[Pulley (object)|Pulley]], [[Inclined Plane (object)|Inclined Plane]], [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1bpRK8vRJQo4Z_OG4H7EXMqWn7Wzktkm9/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Gravity - Dynamics**
-
-XXVII Physics Olympiad – Local Phase (Córdoba 2016)
-Test in:
 Gravity - Dynamics
-Local Phase of the XXVII National Physics Olympiad
-Córdoba, March 7, 2016
 
-Last names:
-First name:
+XXVII Physics Olympiad - Local Stage (Córdoba 2016) Test on: Gravity - Dynamics Local Stage of the XXVII National Physics Olympiad Córdoba, 7 March 2016 Surnames: First name: Problems 1. Two bodies of 2.5 kg and 0.5 kg are connected by an inextensible rope and an ideal pulley, both of negligible mass. The first body rests on a surface that makes an angle of $20^\circ$ with the horizontal, while the second is suspended in the air. Determine the minimum coefficient of friction between the mass in contact with the surface and the surface, so that the system remains at rest. 2.5 kg 0.5 kg $20^{\circ}$ 2. D.J. Stephens has managed to catch the NBA's attention thanks to the preliminary tests being held these days by the Brooklyn Nets—the so-called Draft Combine. The player from the University of Memphis has "leapt" to fame thanks precisely to his ability to jump. Despite his height of 1.95 metres, this young forward for the Tigers has managed to jump vertically 116.8 centimetres. (Diario Marca 24/05/13)
+- **A.** What was D. J. Stephens's initial jump velocity?
+- **B.** Assuming it is capable of generating exactly the same jumping power, what height would it reach?
+Has D. J. Stephens reached the lunar surface? Data: $g = 9{,}8\ \text{m/s}^2$ ; $M_L = 7{,}349\times10^{22}\ \text{kg}$ ; $R_L = 1{,}737\times10^6\ \text{m}$ ; $G = 6{,}637\times10^{-11}\ \text{N}\cdot\text{m}^2/\text{kg}^2$ Questions 1. In 2028, humanity is destroying the planet; we are generating more waste than the ecosystem can handle. A group of NASA engineers proposes launching a rocket toward the Sun carrying all the waste we cannot get rid of. To reduce costs, the rocket's launch velocity must be the minimum required for the rocket to reach the Sun. State, with reasoning, which of the following statements is true:
+- **A.** The rocket's launch velocity is greater than Earth's escape velocity.
+- **B.** The rocket's launch velocity is less than Earth's escape velocity.
+- **C.** The rocket's launch velocity is equal to Earth's escape velocity.
+- **D.** None of the preceding statements is true.
+x y h h/2 A B C 2. A cart starts from rest at point A, the top of a roller coaster, whose profile is shown schematically in the figure on the left. Discuss, with reasoned argument, the validity of the following statement: “The speed of the cart at point B is twice the speed of the cart at point C”.
 
-Problems
+XXVII Physics Olympiad - Local Round (Córdoba 2016) Test on: Electromagnetism Local Round of the XXVII National Physics Olympiad Córdoba, March 7, 2016 Surname(s): Given name: Problem 1. A triode essentially consists of the following three elements: a flat surface (the cathode) that emits electrons with negligible initial velocities; parallel to the preceding surface and 3 mm away, a metal grid that lets electrons pass freely and is at a potential difference of +18 V relative to the cathode; and parallel to the preceding surfaces, a second flat surface (the anode) located 12 mm from the grid and at a potential difference of +15 V relative to the cathode. +18V +15V Cathode Grid Anode 12 mm 3 mm Assuming that the electric fields are uniform
+- **A.** Graphically represent the potential within the triode as a function of the distance from the cathode
+- **B.** Determine the magnitude, direction, and sense of the electric field between the cathode and the grid and between
+the grid and the anode
+c) Calculate the acceleration of the electrons in each region of the triode.
+d) Calculate the speed at which the electrons pass through the grid.
+e) Calculate the speed at which the electrons reach the anode.
+Data: Electron charge: $e = -1{,}602\times10^{-19}$ C; Electron mass: $m_e = 9{,}109\times10^{-31}$ kg; Coulomb constant: $K = 8{,}988\times10^9\ \text{N m}^2\,\text{C}^{-2}$. Questions 1. Indicate which of the following answers is correct. “When a charged particle moves within a magnetic field, the force acting on the particle is proportional . . .
+- **A.** ... to the value of its load and does not depend on its speed
+- **B.** . . . to the value of its load and its speed
+- **C.** . . . to the value of its load and its acceleration
+- **D.** . . . to the value of its charge and its mass
+2. Suppose a straight conductor carries a direct current. We place a magnet with its poles in a plane perpendicular to the conductor. Determine how the poles of the magnet are oriented. Determine what happens if we move the magnet around the conductor while keeping the plane of motion and the distance from the conductor fixed.
 
-1. Two bodies of mass 2.5 kg and 0.5 kg are connected by an inextensible string passing over an ideal pulley, both of negligible mass. The first body rests on a surface inclined at angle $20^\circ$ to the horizontal, while the second hangs freely in air. Determine the minimum coefficient of friction between the mass in contact with the surface and the surface itself, so that the system remains at rest.
+XXVII Physics Olympiad - Local Stage (Córdoba 2016) Test on: Wave Motion Local Stage of the XXVII National Physics Olympiad Córdoba, 7 March 2016 Surname: Given name: Problem 1. A "Kundt tube" is a device that allows standing sound waves to form inside it and is used to determine the speed of sound. It consists of a glass tube in which sound propagates. One end is open (antinode) and has a loudspeaker mounted on it; the loudspeaker generates sinusoidal sound waves. The other end of the tube is closed by a wall that reflects the sound waves (node). Wall (node) Loudspeaker (antinode) 1 m In this case, there is a Kundt tube 1 m long, as shown in the figure. Calculate what the first 4 allowed frequencies would be if this tube were filled with helium at atmospheric pressure, given that in that case the speed of sound is 975 m/s. Questions 1. Reason how the mechanical energy of a body undergoing simple harmonic motion would vary if it were doubled:
+- **A.** the frequency.
+- **B.** the maximum acceleration.
+2. A body, positioned on a smooth horizontal surface and attached to the end of a spring, performs a
+Simple harmonic motion, and the maximum values of its velocity and acceleration are $0{,}6$ m/s and $7{,}2\ \text{m/s}^2$ respectively. Determine the period and amplitude of the motion with a reasoned explanation.
 
-2.5 kg
-0.5 kg
-$20^{\circ}$
-
-2. D.J. Stephens has gained attention from the NBA due to recent pre-draft evaluations conducted by the Brooklyn Nets, known as the Draft Combine. The player from the University of Memphis has become famous precisely because of his jumping ability. Despite his height of 1.95 meters, this young forward from the Tigers managed to jump vertically 116.8 centimeters. (Marca newspaper, May 24, 2013)
-
-- **A.** What was the initial velocity of D.J. Stephens’ jump?
-- **B.** Assuming he can generate exactly the same jumping power, what height would D.J. Stephens have reached on the surface of the Moon?
-
-Data: $g = 9{,}8\ \text{m/s}^2$ ; $M_L = 7{,}349\times10^{22}\ \text{kg}$ ; $R_L = 1{,}737\times10^6\ \text{m}$ ; $G = 6{,}637\times10^{-11}\ \text{N}\cdot\text{m}^2/\text{kg}^2$
-
-Questions
-1. In the year 2028 humanity is destroying the planet, producing more waste than the ecosystem can sustain. A group of NASA engineers proposes launching a rocket toward the Sun carrying all the waste we cannot dispose of. In order to reduce costs, the launch velocity of the rocket must be the minimum possible for it to reach the Sun. Reasonably determine which of the following statements is correct:
-- **A.** The launch velocity of the rocket is greater than Earth's escape velocity.
-- **B.** The launch velocity of the rocket is less than Earth's escape velocity.
-- **C.** The launch velocity of the rocket is equal to Earth's escape velocity.
-- **D.** None of the above statements is correct.
-
-x y h h/2
-A
-B
-C
-
-2. A cart starts from rest at the top of a roller coaster, point A, whose profile is schematically shown in the figure on the left. Reasonably discuss the truth of the following statement: “The velocity of the cart at point B is twice the velocity of the cart at point C.”
-
-XXVII Physics Olympiad – Local Phase (Córdoba 2016)
-Test in:
-Electromagnetism
-Local Phase of the XXVII National Physics Olympiad
-Córdoba, March 7, 2016
-
-Last names:
-First name:
-Problem
-
-1. A triode essentially consists of the following three elements: a flat surface (the cathode)
-which emits electrons with negligible initial velocities, parallel to the front surface and 3 mm away from a metallic grid that freely allows electrons to pass, and at a potential difference of +18 V relative to the cathode; parallel to the front surfaces, a second flat surface (anode) is located 12 mm from the grid and at a potential difference of +15 V relative to the cathode.
-
-+18V
-+15V
-Cathode
-Grid
-Anode
-12 mm
-3 mm
-
-Assuming the electric fields are uniform:
-
-- **A.** Graphically represent the potential inside the triode as a function of distance from the cathode
-- **B.** Determine the magnitude, direction, and sense of the electric field between the cathode and grid, and between the grid and anode
-- **C.** Calculate the acceleration of electrons in each region of the triode
-- **D.** Calculate the velocity with which electrons pass through the grid
-- **E.** Calculate the velocity with which electrons reach the anode
-
-Data: Electron charge: $e = -1{,}602\times10^{-19}$ C; Electron mass: $m_e = 9{,}109\times10^{-31}$ kg; Coulomb constant: $K = 8{,}988\times10^9\ \text{N m}^2\,\text{C}^{-2}$.
-
-Questions
-1. Indicate which of the following answers is correct. "When a charged particle moves inside a magnetic field, the force acting on the particle is proportional to...
-- **A.** ...the value of its charge and does not depend on its velocity"
-- **B.** ...the value of its charge and its velocity"
-- **C.** ...the value of its charge and its acceleration"
-- **D.** ...the value of its charge and its mass"
-2. Suppose a current-carrying conductor through which a steady current flows. We place a magnet with its poles located in a plane perpendicular to the wire. Determine how the poles of the magnet are oriented. Determine what happens if we move the magnet around the wire while keeping the plane of motion and the distance to the wire fixed.
-
-XXVII Physics Olympiad – Local Phase (Córdoba 2016)
-Test in:
-Wave Motion
-Local Phase of the XXVII National Physics Olympiad
-Córdoba, March 7, 2016
-
-Last names:
-First name:
-
-Problem
-1. A "Kundt’s tube" is a device used to produce stationary sound waves inside it and to determine the speed of sound. It consists of a glass tube through which sound propagates. One end is open (antinode) and has a speaker mounted, generating sinusoidal sound waves. The other end of the tube is closed by a wall that reflects sound waves (node).
-
-Wall (node)
-Speaker (antinode)
-1 m
-
-In this case, a Kundt’s tube of length 1 m is used, as shown in the figure.
-
-Calculate the four lowest allowed frequencies if this tube were filled with helium at atmospheric pressure, knowing that in such conditions the speed of sound is 975 m/s.
-
-Questions
-1. Explain how the mechanical energy of a body undergoing simple harmonic motion would change if:
-- **A.** the frequency were doubled.
-- **B.** the maximum acceleration were doubled.
-
-2. A body placed on a smooth horizontal surface and attached to one end of a spring performs simple harmonic motion, with maximum values of velocity and acceleration given by $0{,}6$ m/s and $7{,}2\ \text{m/s}^2$, respectively. Determine, with reasoning, the period and amplitude of the motion.
+**Topic:** [[Newtonian Mechanics]], [[Electrostatics]], [[Oscillations & Waves]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Electric Potential Method (metodo)|Electric Potential Method]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Wave Equation (metodo)|Wave Equation]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Block (object)|Block]], [[Rope-String (object)|Rope/String]], [[Pulley (object)|Pulley]], [[Inclined Plane (object)|Inclined Plane]], [[Electron (object)|Electron]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1bpRK8vRJQo4Z_OG4H7EXMqWn7Wzktkm9/view)

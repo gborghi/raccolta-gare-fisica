@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2023 — Teorica — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/gravitation,argomento/gravitazione-e-astrofisica,difficolta/5,multidisciplina/multi,object/satellite"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2023 — Teorica — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/gravitation,argomento/gravitazione-e-astrofisica,difficolta/5,multidisciplina/multi,object/satellite,topic/fluid-mechanics,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -161,7 +161,7 @@ When a satellite moves at high speed in a magnetic field, an inducted electric c
 
 <div class="qlang-split" data-lang="it"></div>
 
-**ISS Dinamica di decadimento orbitale [10.0 punti]**
+Dinamiche del decadimento orbitale dell'ISS [10,0 punti]
 
 ### Introduzione
 
@@ -170,19 +170,19 @@ When a satellite moves at high speed in a magnetic field, an inducted electric c
 *Figura 1: La Stazione Spaziale Internazionale in orbita sopra la Terra.*
 <!--fig:end-->
 
-La ISS è attualmente mantenuta in un'orbita quasi circolare con un'altitudine media minima di $370\,km$ e un massimo di $460\,km$, nel centro della termosfera, ad un'inclinazione di $\theta = 51.6^\circ$ (gradi) all'equatore terrestre. La traiettoria della sonda spaziale è simile a una spirale con una distanza che cambia lentamente dalla stazione alla superficie terrestre, e durante un ciclo di rivoluzione il cambiamento di altitudine è insignificante.
+Attualmente, la ISS è mantenuta in un'orbita quasi circolare con un'altitudine media minima di $370\,km$ e una massima di $460\,km$, al centro della termosfera, con un'inclinazione di $\theta = 51.6^\circ$ (gradi) rispetto all'equatore terrestre. La traiettoria del veicolo spaziale è simile a una spirale, con una distanza tra la stazione e la superficie terrestre che varia lentamente; nel corso di un ciclo di rivoluzione, la variazione di altitudine è trascurabile.
 
-La massa della ISS è $M_S = 4.5 \times 10^5\,kg$ e la lunghezza complessiva è $L_S = 109\,m$. Grandi pannelli solari di $W_S = 73\,m$ di larghezza forniscono all'ISS energia elettrica [Rapporto ufficiale della NASA (2023)].
+La massa della ISS è $M_S = 4.5 \times 10^5\,kg$ e la lunghezza complessiva è $L_S = 109\,m$. Enormi pannelli solari larghi $W_S = 73\,m$ forniscono energia elettrica alla ISS [Rapporto Ufficiale della NASA (2023)].
 
-Con inclusione di tutte le batterie e altre parti, l'area incrociata effettiva (sezione) della stazione è di circa $S \approx 2.5 \times 10^3\ \mathrm{m^2}$ [Agenzia spaziale europea, SDC6-23].
+Includendo tutte le batterie e le altre parti, l'area trasversale effettiva (sezione) della stazione è di circa $S \approx 2.5 \times 10^3\ \mathrm{m^2}$ [Agenzia Spaziale Europea, SDC6-23].
 
-Il decadimento orbitale dell'ISS è causato da uno o più meccanismi che assorbono l'energia dal movimento orbitale, i quali sono essenziali:
+Il decadimento orbitale della ISS è causato da uno o più meccanismi che assorbono energia dal moto orbitale; i meccanismi essenziali sono:
 
-- la resistenza atmosferica ad altitudine orbitale è causata da frequenti collisioni di molecole di gas con il satellite,
-- la forza di Ampere derivante dal movimento dell'apparecchio conduttore nel campo magnetico terrestre,
-- l'interazione con gli ioni di ossigeno atomici.
+- La resistenza atmosferica all'altitudine orbitale è causata dalle frequenti collisioni tra le molecole gassose e il satellite,
+- la forza amperiana derivante dal moto dell'apparato conduttore nel campo magnetico terrestre,
+- l'interazione con gli ioni di ossigeno atomico.
 
-"... Nel maggio 2008, l'altitudine era di 350 chilometri, la ISS ha perso $4.5\,km$ ed è stata rinforzata dalla nave di approvvigionamento Progess-60 da $5.5\,km$. Ancora una volta, l'ISS ha continuato a perdere altitudine da $5.5\,km$ ... "
+... Nel maggio 2008, l'altitudine era di 350 chilometri, la ISS ha perso $4.5\,km$ ed è stata rialzata dall'orbita dalla navetta di rifornimento Progress-60 di $5.5\,km$. Ancora una volta, la ISS ha continuato a perdere altitudine di $5.5\,km$ ... [https://mod.jsc.nasa.gov]
 
 <!--fig:start-->
 ![[_attachments/APhO_2023_theory/APhO_2023_theory_Q1_p2_f1.png]]
@@ -191,109 +191,107 @@ Il decadimento orbitale dell'ISS è causato da uno o più meccanismi che assorbo
 
 <!--fig:start-->
 ![[_attachments/APhO_2023_theory/APhO_2023_theory_Q1_p2_f2.png]]
-*Figura 3: Altezza media della ISS ($km$) nel 2022-2023.*
+*Figura 3: L'altezza media dell'ISS ($km$) nel 2022-2023.*
 <!--fig:end-->
 
-"... L'ISS perde fino a $330\,ft$ ($100\,m$) di altitudine ogni giorno ... " [Dati di controllo della NASA (2021)]. Nel 2023 l'ISS vola ad altitudini di 410 km, con un declino orbitale di circa $70\,m$ ogni giorno ($\sim 2\,km$ al mese), e durante le tempeste magnetiche la discesa giornaliera raggiunge $300\,m$. L'ISS realizza le manovre di sosta in orbita utilizzando le capacità di propulsione dell'ISS e dei suoi veicoli in visita [Rapporto sulla transizione della Stazione Spaziale Internazionale (2022) ].
+"... La ISS perde fino a $330\,ft$ ($100\,m$) di altitudine ogni giorno ..." [Dati di controllo della NASA (2021)]. Nel 2023 la ISS vola a un'altitudine di 410 km, con un decadimento orbitale di circa $70\,m$ al giorno ($\sim 2\,km$ al mese), e durante le tempeste magnetiche la discesa giornaliera raggiunge $300\,m$. La ISS effettua le manovre di deorbitazione utilizzando le capacità propulsive della ISS e dei suoi veicoli in visita [Rapporto sulla transizione della Stazione Spaziale Internazionale (2022)].
 
 <!--fig:start-->
 ![[_attachments/APhO_2023_theory/APhO_2023_theory_Q1_p3_f1.png]]
-*Figura 4: modello ISS con le sezioni incrociate da angoli di aspetto diversi ($dm^2$). Il CROC fornisce $2481\,m^2$ sezione trasversale.*
+*Figura 4: modello ISS con le sezioni trasversali da diversi angoli di visuale ($dm^2$). Il CROC fornisce la sezione trasversale $2481\,m^2$.*
 <!--fig:end-->
 
-### Denotamenti e costanti fisiche
+### Denotazioni e costanti fisiche
 
-# Quantità # Simbolo # Valore #
+| Quantità | Simbolo | Valore |
 |---|---|---|
-| Universal gas constant | $R$ | $8.31\ J\cdot K^{-1}\cdot mol^{-1}$ |
-| Avogadro's number | $N_A$ | $6.022\cdot 10^{23}\ mol^{-1}$ |
-| The molar mass of gas (for air) | $\mu$ | $0.029\ kg\cdot mol^{-1}$ |
-| Mass of the Earth | $M_E$ | $5.97\cdot 10^{24}\ kg$ |
-| Radius of the Earth | $R_E$ | $6.38\cdot 10^{6}\ m$ |
-| Gravitational universal constant | $G$ | $6.67\cdot 10^{-11}\ m^3\cdot s^{-2}\cdot kg^{-1}$ |
-| Density of air at Earth's surface | $\rho_0$ | $1.29\ kg/m^3$ |
-| Gravitational acceleration at Earth's surface | $g_0$ | $9.81\ m\cdot s^{-2}$ |
-♬ Magnitude media del campo magnetico terrestre ♬ $B$ ♬ $5.0\cdot 10^{-5}\ T$
-| The electron absolute charge | $e$ | $1.60\cdot 10^{-19}\ C$ |
+| Costante universale dei gas | $R$ | $8.31\ J\cdot K^{-1}\cdot mol^{-1}$ |
+| Numero di Avogadro | $N_A$ | $6.022\cdot 10^{23}\ mol^{-1}$ |
+| Massa molare del gas (per l'aria) | $\mu$ | $0.029\ kg\cdot mol^{-1}$ |
+| Massa della Terra | $M_E$ | $5.97\cdot 10^{24}\ kg$ |
+| Raggio della Terra | $R_E$ | $6.38\cdot 10^{6}\ m$ |
+| Costante gravitazionale universale | $G$ | $6.67\cdot 10^{-11}\ m^3\cdot s^{-2}\cdot kg^{-1}$ |
+| Densità dell'aria alla superficie terrestre | $\rho_0$ | $1.29\ kg/m^3$ |
+| Accelerazione di gravità alla superficie terrestre | $g_0$ | $9.81\ m\cdot s^{-2}$ |
+| Intensità media del campo magnetico terrestre | $B$ | $5.0\cdot 10^{-5}\ T$ |
+| Carica assoluta dell'elettrone | $e$ | $1.60\cdot 10^{-19}\ C$ |
 
 ### Parte A: Formula barometrica modificata [2,0 punti]
 
-La pressione dell'aria atmosferica, composta principalmente da molecole neutre $O_2$ e $N_2$, può essere determinata utilizzando la legge di Clapeyron-Mendeleev (la legge dei gas ideali):
-$$pV = \frac{M}{\mu}RT,$$
-se $p$, $V$, $T$, $M$ e $\mu$ sono la pressione, il volume, la temperatura, la massa e la massa molare di una porzione di aria, $R$ è la costante universale ideale del gas.
+La pressione dell'aria atmosferica, composta principalmente da molecole neutre di $O_2$ e $N_2$, può essere determinata utilizzando la legge di Clapeyron-Mendeleev (la legge dei gas ideali): $$pV = \frac{M}{\mu}RT,$$, dove $p$, $V$, $T$, $M$ e $\mu$ sono la pressione, il volume, la temperatura, la massa e la massa molare di una porzione d'aria, e $R$ è la costante universale dei gas ideali.
 
-Ci sono due equazioni per calcolare la pressione dell'aria come funzione dell'altezza. La prima equazione è applicabile al modello standard della troposfera ($h < 100\,km$) in cui si presume che la temperatura varia con l'altitudine a un ritmo di scadenza.
+Esistono due equazioni per calcolare la pressione dell'aria in funzione dell'altitudine. La prima equazione è applicabile al modello standard della troposfera ($h < 100\,km$), in cui si assume che la temperatura vari con l'altitudine secondo un gradiente termico.
 
-La seconda equazione appartiene al modello standard della termosfera ($h > 250\,km$) in cui si presume che la temperatura non cambi considerevolmente con l'altitudine ed è applicabile alla ISS.
+La seconda equazione appartiene al modello standard della termosfera ($h > 250\,km$), in cui si presume che la temperatura non vari in modo significativo con l'altitudine, e è applicabile alla ISS.
 
-Possiamo presumere che tutta la pressione sia idrostatica e isotròpica (cioè agisce con uguale magnitudine in tutte le direzioni).
+Possiamo supporre che tutta la pressione sia idrostatica e isotropa (ossia che agisca con uguale intensità in tutte le direzioni).
 
-**A.1** *(0,5pt) * Derivare l'espressione integrale generale della pressione dell'aria $p_h$ all'altitudine ISS $h$. Questa equazione è chiamata formula barometrica generale. Suggerimento: la temperatura e la gravità possono dipendere da $h$.
+**A.1** *(0.5 pt)* Deriva l'espressione integrale generale per la pressione dell'aria $p_h$ all'altitudine $h$ della ISS. Questa equazione è detta formula barometrica generale. Suggerimento: la temperatura e la gravitazione possono dipendere da $h$.
 
-*Rimarca 1. * La temperatura della termosfera terrestre ad altitudine $300-600\,km$ non cambia considerevolmente e raggiunge in media $800-900\,K$ sul lato solare [dati della NASA]. Pertanto, si può mettere $T_h = T = const$ indagando il volo orbitale della ISS. In particolare, poiché la sonda trascorre quasi la metà del suo tempo di volo nel lato ombra della Terra, dove la temperatura scende notevolmente, possiamo prendere il valore di $T = 425\,K$ come la temperatura media a queste altitudini. Questa temperatura è anche in accordo con il valore di densità dell'aria $\rho_h \sim 10^{-12}\,kg/\mathrm{m^3}$ [Modelio MSISE-90 dell'atmosfera superiore della Terra] a $h = 400\,km$.
+*Osservazione 1.* La temperatura della termosfera terrestre a un'altitudine di $300-600\,km$ non varia in modo considerevole e raggiunge in media circa $800-900\,K$ sul lato esposto al Sole [dati NASA]. Pertanto, si può porre $T_h = T = const$ indagando il volo orbitale della ISS. In particolare, poiché il veicolo spaziale trascorre quasi metà del tempo di volo sul lato in ombra della Terra, dove la temperatura cala bruscamente, si può assumere il valore di $T = 425\,K$ come temperatura media a queste altitudini. Questa temperatura è inoltre coerente con il valore della densità dell'aria $\rho_h \sim 10^{-12}\,kg/\mathrm{m^3}$ [Modello MSISE-90 dell'alta atmosfera terrestre] a $h = 400\,km$.
 
 <!--fig:start-->
 ![[_attachments/APhO_2023_theory/APhO_2023_theory_Q1_p4_f1.png]]
-*Figura 5: Termosfera terrestre.*
+*Figura 5: La termosfera terrestre.*
 <!--fig:end-->
 
-**A.2** *(0.3pt) * Indicare la pressione dell'aria (la formula barometrica standard) $p_h^{sta}$, quando la temperatura e la gravità $g_h$ non dipendono da $h$. Calcolare il parametro $h_0 = \dfrac{RT}{\mu g_0}$ per $T = 425\,K$.
+**A.2** *(0.3pt)* Scrivere la pressione dell'aria (la formula barometrica standard) $p_h^{sta}$, quando la temperatura e la gravitazione $g_h$ non dipendono da $h$. Calcolare il parametro $h_0 = \dfrac{RT}{\mu g_0}$ per $T = 425\,K$.
 
-**A.3** *(0,6pt) * Indicare la pressione dell'aria (la formula barometrica migliorata) $p_h^{imp}$ quando la temperatura è costante ma la gravità dipende da $h$. Suggerimento: utilizzare solo la correzione di primo ordine, con precisione $O(z_h^2)$. In tal modo, l'altitudine di volo $h$ sopra la superficie terrestre è significativamente inferiore al raggio terrestre: $z_h \doteq h/R_E \ll 1$.
+**A.3** *(0.6pt)* Scrivere la pressione dell'aria (la formula barometrica migliorata) $p_h^{imp}$ quando la temperatura è costante ma la gravitazione dipende da $h$. Suggerimento: utilizzare solo la correzione del termine principale, con precisione $O(z_h^2)$. In questo caso, l'altitudine di volo $h$ sopra la superficie terrestre è notevolmente inferiore al raggio della Terra: $z_h \doteq h/R_E \ll 1$.
 
-**A.4** *(0,4pt) * Scrivere il rapporto tra le versioni "standard" e "migliorate" della formula barometrica $p_h^{imp}/p_h^{sta}$. La stima è di $h = 4.0 \times 10^5\,m$. Usare ulteriormente la versione "migliorata".
+**A.4** *(0.4pt)* Scrivi il rapporto tra le versioni 'standard' e 'migliorata' della formula barometrica $p_h^{imp}/p_h^{sta}$. Stimalo per $h = 4.0 \times 10^5\,m$. Utilizza inoltre la versione 'migliorata'.
 
-**A.5** *(0.2pt) * Indicare la densità dell'aria $\rho_h$ e la concentrazione di molecole di aria neutrale $n_h$ ad altezza $h$, con precisione $O(z_h^2)$.
+**A.5** *(0.2pt)* Scrivere la densità dell'aria $\rho_h$ e la concentrazione delle molecole neutre d'aria $n_h$ a quota $h$, con precisione $O(z_h^2)$.
 
-### Parte B: decelerazione orbitale e tasso di discesa della stazione [3.0 punti]
+### Parte B: Decelerazione orbitale e tasso di discesa verso la stazione [3,0 punti]
 
-Consideriamo il problema di determinare il tasso di decadimento orbitale di un satellite con massa $M_S$ che sperimenta una forza di attrito costante $\vec{F}_{drag}$ che agisce su di esso. Supponiamo che la diminuzione dell'altitudine $dh$ sia molto inferiore all'altitudine di volo $h$ stessa ($dh \ll h$).
+Consideriamo il problema di determinare la velocità di decadimento orbitale di un satellite di massa $M_S$ soggetto a una forza di attrito costante $\vec{F}_{drag}$ che agisce su di esso. Si assume che la diminuzione di altitudine $dh$ sia molto inferiore all'altitudine di volo $h$ stessa ($dh \ll h$).
 
-**B.1** *(0,5pt) * Scrivere la velocità del satellite $v_h$ e il periodo di rivoluzione $\tau_h$ su un'orbita stabile di altitudine $h$.
+**B.1** *(0.5pt)* Scrivere la velocità del satellite $v_h$ e il periodo di rivoluzione $\tau_h$ su un'orbita stabile di altitudine $h$.
 
-**B.2** *(0,5pt) * Indicare l'energia totale $E_S$ di un satellite che si muove lungo un'orbita circolare con raggio $R_E + h$.
+**B.2** *(0.5pt)* Scrivi l'energia totale $E_S$ di un satellite che si muove lungo un'orbita circolare di raggio $R_E + h$.
 
-**B.3** *(1.0pt) * La forza decelerante totale esercitata su un satellite di massa costante è data da una forza di frenata esterna $\vec{F}_{drag}$. Di conseguenza, la ISS rallenta e la sua altitudine diminuisce di un'altezza $dh$ per un piccolo intervallo di tempo, $dt$. Scrivere l'equazione per il bilancio energetico totale della ISS e del sistema circostante, dato un valore di $F_{drag}$.
+**B.3** *(1,0 pt)* La forza decelerante totale esercitata su un satellite di massa costante è data da una certa forza frenante esterna $\vec{F}_{drag}$. Di conseguenza, la ISS rallenta e la sua altitudine diminuisce di un'altezza $dh$ per un breve intervallo di tempo, $dt$. Scrivi l'equazione per il bilancio energetico totale della ISS e del sistema circostante, dato un valore di $F_{drag}$.
 
-**B.4** *(0,5pt) * Definire la velocità di discesa (deorbita) $u_h$ del satellite. Suggerimento: La velocità di decorrimento in orbita dipende dalla forza di attrito, dall'altitudine del satellite e dalla massa del satellite.
+**B.4** *(0.5 pt)* Definisci la velocità di discesa (di deorbitazione) $u_h$ del satellite. Suggerimento: la velocità di deorbitazione dipende dalla forza di attrito, dall'altitudine del satellite e dalla massa del satellite.
 
-**B.5** *(0,5pt) * Scrivi la quantità di discesa $H_h$ per una rotazione attorno alla Terra e il tempo totale $T_h$ per il quale il satellite cadrà dall'altitudine $h$ alla superficie terrestre a causa dell'attrito. Suggerimento: tenere conto delle relazioni $h_0 \ll h \ll R_E$.
+**B.5** *(0.5 pt)* Scrivi l'entità della discesa $H_h$ per una rivoluzione attorno alla Terra e il tempo totale $T_h$ per cui il satellite cadrà dall'altitudine $h$ fino alla superficie terrestre a causa dell'attrito. Suggerimento: tieni conto delle relazioni $h_0 \ll h \ll R_E$.
 
 ### Parte C: Resistenza atmosferica [1,0 punti]
 
-La velocità del satellite $v$ è molte volte superiore alle velocità medie (cento m/s) del movimento termico delle molecole atmosferiche ad un'altezza $h \approx 300 - 400\,km$, quindi possiamo supporre che le molecole fossero in riposo prima della collisione con la ISS. Per stimare approssimativamente la forza di trazione, supponiamo che dopo la collisione le molecole acquisiscano la stessa velocità del satellite.
+La velocità del satellite $v$ è molte volte superiore alle velocità medie (centinaia di m/s) del moto termico delle molecole atmosferiche a un'altitudine $h \approx 300 - 400\,km$, perciò possiamo supporre che le molecole fossero in quiete prima della collisione con la ISS. Per stimare approssimativamente la forza di trascinamento, supponiamo che, dopo la collisione, le molecole acquisiscano la stessa velocità del satellite.
 
-**C.1** *(0,5pt) * Indicare la forza di resistenza aerea $F_{air}$, la velocità di discesa di decorrere in orbita $u_h^{air}$ e il tasso di discesa $H_h^{air}$.
+**C.1** *(0.5pt)* Scrivere la forza di resistenza dell'aria $F_{air}$, la velocità discendente di deorbitazione $u_h^{air}$ e la velocità di discesa $H_h^{air}$.
 
-**C.2** *(0,5pt) * Definire il tempo totale $T_h^{air}$ per il quale il satellite cadrà dall'altitudine $h$ alla superficie terrestre a causa dell'effetto di resistenza dell'aria. Suggerimento: tenere conto delle relazioni $h_0 \ll h \ll R_E$.
+**C.2** *(0.5 pt)* Definisci il tempo totale $T_h^{air}$ per cui il satellite cadrà dall'altitudine $h$ fino alla superficie terrestre a causa dell'effetto della resistenza dell'aria. Suggerimento: tieni conto delle relazioni $h_0 \ll h \ll R_E$.
 
-### Parte D: Trascinare per ioni di ossigeno atomici [1,0 punti]
+### Parte D: Trascinamento da parte dell'ione di ossigeno atomico [1,0 punti]
 
-Nella termosfera, sotto l'influenza delle radiazioni solari ultraviolette e a raggi X e della radiazione cosmica, si verifica l'ionizzazione dell'aria ("luci polari"). A differenza di $O_2$, $N_2$ non subisce una forte dissociazione sotto l'azione della radiazione solare, quindi, in generale, nella superficie dell'atmosfera terrestre c'è molto meno azoto atomico $N$ rispetto all'ossigeno atomico. A altitudini superiori a $250\,km$ predominano gli ossigenati atomici $O$. Gli strati contenenti elettroni e ioni di atomi di ossigeno appaiono sul lato diurno dell'atmosfera. In questo caso, la concentrazione di ioni di ossigeno atomico raggiunge $n_{ion} \sim 10^{12}\ m^{-3}$.
+Nella termosfera, sotto l'influenza della radiazione solare ultravioletta e a raggi X e della radiazione cosmica, si verifica l'ionizzazione dell'aria ("aurore polari"). A differenza di $O_2$, $N_2$ non subisce una forte dissociazione sotto l'azione della radiazione solare; pertanto, in generale, nella parte superiore dell'atmosfera terrestre il azoto atomico $N$ è molto meno abbondante dell'ossigeno atomico. A quote superiori a $250\,km$, predomina l'ossigeno atomico $O$. Sul lato diurno dell'atmosfera compaiono strati contenenti elettroni e ioni di atomi di ossigeno. In questo caso, la concentrazione degli ioni di ossigeno atomico raggiunge $n_{ion} \sim 10^{12}\ m^{-3}$.
 
-**D.1** *(0.3pt) * Indicare la forza di rallentamento $F_{ion}$, media durante 24 ore, associata alle collisioni meccaniche di queste particelle. Si tiene conto del forte calo delle strati ionizzate sono trascurabili durante la notte. Esprimere la densità delle molecole di ossigeno ionizzato $\rho_{ion}$.
+**D.1** *(0.3pt)* Scrivere la forza di decelerazione $F_{ion}$, media nell'arco di 24 ore, associata alle collisioni meccaniche di queste particelle. Tenere conto della forte diminuzione: gli strati ionizzati sono trascurabili durante la notte. Esprimere la densità delle molecole di ossigeno ionizzate $\rho_{ion}$.
 
-**D.2** *(0,7pt) * Definire la velocità di caduta del satellite $u_h^{ion}$ a causa della decelerazione da ioni di ossigeno atomico. Scrittore del tasso di discesa $H_h^{ion}$ per una rivoluzione causata dall'effetto di ionizzazione. Suggerimento: tenere conto delle relazioni $h_0 \ll h \ll R_E$.
+**D.2** *(0.7 pt)* Definisci la velocità di caduta del satellite $u_h^{ion}$ dovuta alla decelerazione causata dagli ioni di ossigeno atomico. Scrivi il tasso di discesa $H_h^{ion}$ per una rivoluzione causata dall'effetto di ionizzazione. Suggerimento: tieni conto delle relazioni $h_0 \ll h \ll R_E$.
 
-### Parte E: Trascinate dal campo magnetico terrestre [2,0 punti]
+### Parte E: Trascinamento da parte del campo magnetico terrestre [2,0 punti]
 
-Consideramo l'influenza sul movimento del satellite del campo magnetico terrestre, il cui valore vicino alla superficie terrestre è uguale a $(3.5 - 6.5)\cdot 10^{-5}\,T$ con un valore medio di $B = 5\cdot 10^{-5}\,T$.
+Consideriamo l'influenza del campo magnetico terrestre sul moto del satellite; il valore di tale campo vicino alla superficie terrestre è pari a $(3.5 - 6.5)\cdot 10^{-5}\,T$, con un valore medio di $B = 5\cdot 10^{-5}\,T$.
 
-Quando un satellite si muove ad alta velocità in un campo magnetico, si verifica una corrente elettrica indotta (forza elettromotrice (EMF)) negli elementi di corrente conduttori della struttura del satellite. Questa forza elettromotrice provoca una ridistribuzione delle cariche elettriche negli elementi di corrente conduttori della struttura satellitare. Un campo elettrico appare intorno al satellite, che influenza il movimento delle particelle elettricamente cariche nell'ambiente. Gli elettroni sono attirati da quelle parti del satellite che hanno un potenziale positivo (rispetto alla parte centrale del satellite), e gli ioni carichi positivamente sono attirati da quelle parti del satellite che hanno un potenziale negativo. Gli elettroni e gli ioni che colpiscono la superficie delle strutture satellitari sono combinati in atomi di ossigeno neutri, mentre gli elettroni 'viano' nelle strutture conduttive del satellite, creando una corrente elettrica. Il satellite, che si muove nello spazio, "colleziona" elettroni e ioni dallo spazio circostante e li colpisce. Per una stima approssimativa della grandezza della corrente che può fluire attraverso le strutture conduttive del satellite, presumere che la raccolta si verifichi solo da un'area pari all'area trasversale $S$ del satellite, e tutti gli ioni ed elettroni partecipano alla creazione di questa corrente.
+Quando un satellite si muove ad alta velocità in un campo magnetico, negli elementi conduttori di corrente della struttura del satellite si genera una corrente elettrica indotta (forza elettromotrice (FEM)). Questa forza elettromotrice provoca una ridistribuzione delle cariche elettriche negli elementi conduttori di corrente della struttura del satellite. Intorno al satellite compare un campo elettrico che influenza il moto delle particelle elettricamente cariche presenti nell'ambiente. Gli elettroni vengono attratti verso quelle parti del satellite che hanno un potenziale positivo (rispetto alla parte centrale del satellite), mentre gli ioni a carica positiva vengono attratti verso quelle parti del satellite che hanno un potenziale negativo. Gli elettroni e gli ioni che impattano sulla superficie delle strutture del satellite si combinano formando atomi di ossigeno neutri, mentre gli elettroni "viaggiano" nelle strutture conduttrici del satellite, generando una corrente elettrica. Il satellite, muovendosi nello spazio, "raccoglie" elettroni e ioni dallo spazio circostante e collide con essi. Per stimare in via approssimativa l'entità della corrente che può fluire attraverso le strutture conduttrici del satellite, supporremo che la raccolta avvenga solo da un'area pari all'area della sezione trasversale $S$ del satellite, e che tutti gli ioni e gli elettroni partecipino alla creazione di questa corrente.
 
-**E.1** *(0,6pt) * Valutare approssimativamente la grandezza della corrente elettrica indotta $I_{ind}$.
+**E.1** *(0.6 pt)* Valuta approssimativamente l'entità della corrente elettrica indotta $I_{ind}$.
 
-**E.2** *(0.6pt)* Determinare un'espressione approssimativa della forza di "freno" di Ampere $F_{ind}$ indotta nella direzione opposta alla direzione del movimento del satellite. $\phi$ sia l'angolo tra il campo magnetico terrestre $\vec{B}$ lungo le linee di longitudine. Per semplificare, si può approssimare la lunghezza del satellite $L$ come radice quadrata dell'area del satellite $S$. Inoltre, invece di calcolare la media di $\sin(\phi)$, è possibile approssimirla con $\sin(\pi/2 - \theta)$. Per calcolare un valore medio si può utilizzare un numero discreto di punti campione.
+**E.2** *(0.6 pt)* Determinare un'espressione approssimata per la forza di Ampère 'frenante' indotta $F_{ind}$, nella direzione opposta a quella del moto del satellite. Sia $\phi$ l'angolo tra il campo magnetico terrestre $\vec{B}$ lungo le linee di longitudine. Per semplificare, si può approssimare la lunghezza del satellite $L$ come la radice quadrata dell'area del satellite $S$. Inoltre, invece di calcolare la media di $\sin(\phi)$, la si può approssimare con $\sin(\pi/2 - \theta)$. Si può utilizzare un numero discreto di punti campione per calcolare un valore medio.
 
-**E.3** *(0.8pt) * Indicare la velocità di discesa $u_{ind}$ del satellite a causa del campo magnetico terrestre. Scrittura del tasso di discesa $H_h^{ind}$ per una rotazione causata dall'effetto di trazione magnetica. Suggerimento: tenere conto delle relazioni $h \ll R_E$.
+**E.3** *(0.8pt)* Scrivi la velocità di discesa $u_{ind}$ del satellite dovuta al campo magnetico terrestre. Scrivi il tasso di discesa $H_h^{ind}$ per una rivoluzione causata dall'effetto dell'attrito magnetico. Suggerimento: tieni conto delle relazioni $h \ll R_E$.
 
-### Parte F: risultati numerici e conclusioni [1,0 punti]
+### Parte F: Risultati numerici e conclusione [1,0 punti]
 
-**F.1** *(0,4pt) * Calcolare e compilare la tabella 1 nella scheda di risposta.
+**F.1** *(0,4 pt)* Calcola e compila la Tabella 1 nel Foglio delle Risposte.
 
-**F.2** *(0.4pt)* Calcolare e compilare la tabella 2 nella scheda delle risposte.
+**F.2** *(0,4 pt)* Calcola e compila la Tabella 2 nel Foglio delle Risposte.
 
-**F.3** *(0.2pt) * Rendichi questi tre processi di rallentamento orbitale in base alla loro forte influenza sulle altitudini orbitali della ISS superiori a $380\,km$. Per la Stazione Spaziale Internazionale, che orbita ad un'altitudine superiore a $380\,km$, annotare i fattori più significativi che contribuiscono al decadimento orbitale.
+**F.3** *(0.2 pt)* Classifica questi tre processi di rallentamento orbitale in ordine di intensità dell'impatto che hanno sulle altitudini orbitali della ISS superiori a $380\,km$. Per la Stazione Spaziale Internazionale, che orbita a un'altitudine superiore a $380\,km$, elenca i fattori più significativi che contribuiscono al decadimento orbitale.
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1MGt2u1UM9fUkBTsgnEmUuy8kJqKh08fN/view)
 
@@ -304,7 +302,7 @@ Quando un satellite si muove ad alta velocità in un campo magnetico, si verific
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="APhO 2023 — Teorica — Quesito 2" data-tags="kg/prova,paese/Asia,comp/APhO,topic/rotational-dynamics,argomento/meccanica,difficolta/5,multidisciplina/multi,object/ball"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="APhO 2023 — Teorica — Quesito 2" data-tags="kg/prova,paese/Asia,comp/APhO,topic/rotational-dynamics,argomento/meccanica,difficolta/5,multidisciplina/multi,object/ball,topic/newtonian-mechanics,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -419,11 +417,11 @@ From these conditions, find $\beta$ and $\gamma$. Using them find the correspond
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Una palla su una scheda giratoria [10,0 punti]**
+**Una palla su un piatto girevole [10,0 punti]**
 
-Preambolo
+### Premessa
 
-**Notazioni e convenzioni:** La lunghezza di un vettore $\vec{A}$ è semplicemente indicata come $A \equiv |\vec{A}|$. I suoi componenti $x, y, z$ sono indicati rispettivamente da $A_x, A_y, A_z$. La derivata temporale di una quantità è indicata dal punto sopra la quantità: $\dot{\vec{A}} \equiv d\vec{A}/dt$, $\dot{A} \equiv dA/dt$. Il vettore unitario lungo la direzione del vettore $\vec{A}$ è indicato come $\hat{A}$. I vettori unitari lungo le coordinate cartesiane sono quindi $\hat{x}$, $\hat{y}$ e $\hat{z}$. Le definizioni dei prodotti scalari e vettoriali sono:
+**Notazioni e convenzioni:** La lunghezza di un vettore $\vec{A}$ è indicata semplicemente con $A \equiv |\vec{A}|$. Le sue componenti $x, y, z$ sono indicate rispettivamente con $A_x, A_y, A_z$. La derivata temporale di una grandezza è indicata con un punto sopra la grandezza: $\dot{\vec{A}} \equiv d\vec{A}/dt$, $\dot{A} \equiv dA/dt$. Il versore lungo la direzione del vettore $\vec{A}$ è indicato con $\hat{A}$. I versori lungo le coordinate cartesiane sono pertanto $\hat{x}$, $\hat{y}$ e $\hat{z}$. Le definizioni del prodotto scalare e del prodotto vettoriale sono:
 
 $$(\vec{A}\cdot\vec{B}) = (\vec{B}\cdot\vec{A}) = A_x B_x + A_y B_y + A_z B_z = AB\cos\theta$$
 
@@ -431,92 +429,89 @@ $$(\vec{A}\times\vec{B}) = -(\vec{B}\times\vec{A}) = (A_y B_z - A_z B_y)\,\hat{x
 
 $$|\vec{A}\times\vec{B}| = AB\sin\theta,$$
 
-dove $\theta$ è l'angolo tra $\vec{A}$ e $\vec{B}$. Potresti aver bisogno delle seguenti proprietà dei vettori e delle loro moltiplicazioni. Regola tripla del prodotto per i vettori:
+dove $\theta$ è l'angolo tra $\vec{A}$ e $\vec{B}$. Potresti aver bisogno delle seguenti proprietà dei vettori e delle loro moltiplicazioni. Regole del prodotto triplo per i vettori:
 
 $$(\vec{A}\times\vec{B})\times\vec{C} = (\vec{A}\cdot\vec{C})\vec{B} - (\vec{B}\cdot\vec{C})\vec{A},$$
 
 $$(\vec{A}\times\vec{B})\cdot\vec{C} = (\vec{B}\times\vec{C})\cdot\vec{A} = (\vec{C}\times\vec{A})\cdot\vec{B}.$$
 
-I prodotti vettoriali sono molto utili per descrivere molte relazioni in fisica. Per esempio:
-$$\vec{v} = \vec{\omega}\times\vec{r},\qquad \vec{F}_{Lorentz} = Q\,\vec{v}\times\vec{B},$$
-e, spesso, risparmia tempo combinando tre equazioni per componenti vettoriali in una sola equazione.
+I prodotti vettoriali sono molto utili per descrivere molte relazioni in fisica. Ad esempio: $$\vec{v} = \vec{\omega}\times\vec{r},\qquad \vec{F}_{Lorentz} = Q\,\vec{v}\times\vec{B},$$ e, spesso, consente di risparmiare tempo combinando tre equazioni per le componenti vettoriali in un'unica equazione.
 
-### La dichiarazione
+### L'affermazione
 
 <!--fig:start-->
 ![[_attachments/APhO_2023_theory/APhO_2023_theory_Q2_p1_f1.png]]
-*Figura 1. Ball rolling sul giradischi senza scivolare*
+*Figura 1. Sfera che rotola sul piatto girevole senza slittare*
 <!--fig:end-->
 
-Una palla di massa $m$ e di raggio $r$ ruota su una scheda rotatoria orizzontale senza scivolare (vedere figura 1). La densità di massa ha una simmetria sferica, cioè Dipende solo dalla distanza dal suo centro. Il momento di inerzia della palla è $I$. Nella parte B e C, dove la scheda può ruotare liberamente, il momento di inerzia della scheda è indicato come $I_d$. Lo scopo del problema è analizzare il movimento e la traiettoria della palla rispetto al quadro di laboratorio. Durante tutto il problema, supponiamo che il giradischi sia abbastanza grande da non far cadere la palla. Le seguenti notazioni sono utilizzate:
+Una sfera di massa $m$ e raggio $r$ rotola senza strisciare su un piatto girevole orizzontale (vedi Figura 1). La sua densità di massa presenta simmetria sferica, cioè dipende solo dalla distanza dal suo centro. Il momento d'inerzia della sfera è $I$. Nelle parti B e C, in cui il piatto girevole può ruotare liberamente, il momento d'inerzia del piatto girevole è indicato con $I_d$. Lo scopo del problema è analizzare il moto e la traiettoria della sfera rispetto al sistema di riferimento del laboratorio. Nel corso dell'intero problema, si assuma che il piatto girevole sia sufficientemente grande affinché la sfera non cada giù. Si utilizzano le seguenti notazioni:
 
-- $\Omega$  la magnitudine della velocità angolare della scheda giratoria,
-- $\vec{\omega}$  velocità angolare di rotazione della palla rispetto al suo asse di rotazione,
-- $\vec{R}$  la posizione orizzontale del centro della palla rispetto all'asse di rotazione della scheda giratoria,
-- $\vec{v}$  velocità della palla a $\vec{R}$ rispetto al telaio di laboratorio.
+- $\Omega$ — il modulo della velocità angolare del piatto girevole,
+- $\vec{\omega}$ — la velocità angolare di rotazione della palla rispetto al suo asse di rotazione,
+- $\vec{R}$ — la posizione orizzontale del centro della sfera rispetto all'asse di rotazione del piatto girevole,
+- $\vec{v}$ — la velocità della palla in $\vec{R}$ rispetto al sistema di riferimento del laboratorio.
 
-Supponiamo che la posizione iniziale $\vec{R}_0 \equiv \vec{R}(0)$ e la velocità $\vec{v}_0 \equiv \vec{v}(0)$ della palla, la velocità angolare del giradischi $\Omega_0 \equiv \Omega(0)$ siano conosciute. Per le quantità di vettori iniziali $\vec{R}_0 \equiv \vec{R}(0)$ e $\vec{v}_0 \equiv \vec{v}(0)$, supponiamo che siano conosciute le loro direzioni. Inoltre, quando è necessario esprimere una quantità vettoriale, è possibile utilizzare $\hat{z}$ nella sua espressione. Inoltre, se viene chiesto di scrivere la propria espressione in termini di quantità conosciuta, è possibile utilizzare tutti o parte di $m, r, I$ e $I_d$. Salvo indicazione contraria, conservare il $I$ come generale. Si raccomandano le seguenti notazioni:
+Si assuma che la posizione iniziale $\vec{R}_0 \equiv \vec{R}(0)$ e la velocità $\vec{v}_0 \equiv \vec{v}(0)$ della palla, nonché la velocità angolare del piatto girevole $\Omega_0 \equiv \Omega(0)$, siano note. Per le grandezze vettoriali iniziali $\vec{R}_0 \equiv \vec{R}(0)$ e $\vec{v}_0 \equiv \vec{v}(0)$, si assuma che le loro direzioni siano note. Inoltre, ogni volta che sia necessario esprimere una grandezza vettoriale, si può utilizzare $\hat{z}$ nell'espressione. Inoltre, se si viene invitati a scrivere l'espressione in termini della grandezza nota, si possono utilizzare una o tutte le grandezze $m, r, I$ e $I_d$. Salvo diversa indicazione, si mantenga $I$ generale. Si raccomandano le seguenti notazioni:
 
 $$\alpha = \frac{I}{I + mr^2}, \qquad \delta = \frac{I_d}{mr^2}.$$
 
-Le risposte finali possono essere scritte come espressioni vettoriali che coinvolgono il prodotto incrociato (prodotto vettoriale), il prodotto dotto (prodotto scalare) e i vettori unitari nelle direzioni degli assi.
+È possibile scrivere le risposte finali come espressioni vettoriali che coinvolgono il prodotto vettoriale, il prodotto scalare e i versori nelle direzioni degli assi.
 
-### Parte A: palla su giradischi con velocità angolare costante [1,5 punti]
+### Parte A: Sfera sul piatto girevole con velocità angolare costante [1,5 punti]
 
-In primo luogo iniziamo con il caso più semplice in cui la velocità angolare della scheda giratoria rispetto all'asse verticale $\hat{z}$ è costante, quindi $\Omega = \Omega_0$.
+Per prima cosa, partiamo dal caso più semplice in cui la velocità angolare del piatto girevole rispetto all'asse verticale $\hat{z}$ è costante, quindi $\Omega = \Omega_0$.
 
-**A.1** *(0.1pt) * Esprimere la velocità della palla $\vec{v}$ in termini di $\Omega$, $\vec{\omega}$, $r$ e $\vec{R}$ da una restrizione cinematica.
+**A.1** *(0.1 pt)* Esprimi la velocità della palla $\vec{v}$ in funzione di $\Omega$, $\vec{\omega}$, $r$ e $\vec{R}$ a partire da una vincolo cinematico.
 
-**A.2** *(0.2pt) * Usando l'equazione di Newton e l'equazione del coppia rispetto al suo centro, trovare l'accelerazione della palla $\vec{a} \equiv \dot{\vec{v}}$ in termini di $\Omega$, $\vec{v}$, $r$, $m$ e $I$.
+**A.2** *(0.2pt)* Utilizzando l'equazione di Newton e l'equazione del momento rispetto al suo centro, determina l'accelerazione della palla $\vec{a} \equiv \dot{\vec{v}}$ in funzione di $\Omega$, $\vec{v}$, $r$, $m$ e $I$.
 
-**A.3** *(0.2pt) * Trova la velocità $\vec{v}$ in termini di $\Omega$, $\vec{R}$, $\vec{v}_0$, $\vec{R}_0$, $r$, $m$ e $I$.
+**A.3** *(0.2pt)* Determina la velocità $\vec{v}$ in funzione di $\Omega$, $\vec{R}$, $\vec{v}_0$, $\vec{R}_0$, $r$, $m$ e $I$.
 
-**A.4** *(0,5pt) * Scrivere una soluzione esplicita per la traiettoria della palla data le condizioni iniziali $\vec{v}_0$ e $\vec{R}_0$.
+**A.4** *(0.5 pt)* Scrivi una soluzione esplicita per la traiettoria della palla, dati i dati iniziali $\vec{v}_0$ e $\vec{R}_0$.
 
-**A.5** *(0,5pt) * Supponiamo che la palla abbia una densità di massa uniforme, cioè $I = 2mr^2/5$. La traiettoria che hai trovato è un cerchio e il suo raggio è $R_t$. Scegliere la sua magnitudine per essere uguale a $R_0$. Quanto tempo ci vuole per avvicinare la palla al punto iniziale del tavolo (la posizione sul rotolo a $t = 0$) con la distanza più vicina?
+**A.5** *(0.5 pt)* Questa volta, supponi che la sfera abbia una densità di massa uniforme, cioè $I = 2mr^2/5$. La traiettoria che hai trovato è un cerchio e il suo raggio è $R_t$. Scegli che il suo modulo sia uguale a $R_0$. Quanto tempo ci vuole perché la sfera si avvicini al punto iniziale sul tavolo (la posizione sul piatto girevole in $t = 0$) con la distanza più piccola?
 
-### Parte B: palla su giradischi liberi [4,0 punti]
+### Parte B: Sfera su un piatto girevole a rotazione libera [4,0 punti]
 
-In questa parte, il giradischi può ruotare liberamente senza attrito intorno all'asse $z$. Pertanto la sua libera rotazione è ostacolata solo dall'attrito della palla.
+In questa parte, il piatto girevole può ruotare liberamente, senza alcuna attrito, attorno all'asse $z$. Pertanto, la sua rotazione libera è ostacolata solo dall'attrito della sfera.
 
-**B.1** *(0.2pt) * Trova la velocità $\vec{v}$ e l'accelerazione $\dot{\vec{v}}$ della palla in termini di $\Omega$, $\vec{R}$, $\Omega_0$, $\vec{R}_0$, $\dot{\Omega}$, $r$, $m$ e $I$.
+**B.1** *(0.2pt)* Determina la velocità $\vec{v}$ e l'accelerazione $\dot{\vec{v}}$ della palla in funzione di $\Omega$, $\vec{R}$, $\Omega_0$, $\vec{R}_0$, $\dot{\Omega}$, $r$, $m$ e $I$.
 
-**B.2** *(0,6pt) * Trova la magnitudine dell'accelerazione angolare del giradischi $\dot{\Omega}$ in termini di $\Omega$, $\Omega_0$, $\vec{R}$, $\vec{R}_0$, $\vec{v}_0$, $r$, $m$, $I$ e $I_d$. È possibile utilizzare le costanti $\alpha$ e $\delta$ definite all'inizio del problema.
+**B.2** *(0.6 pt)* Determina il modulo dell'accelerazione angolare del piatto girevole $\dot{\Omega}$ in funzione di $\Omega$, $\Omega_0$, $\vec{R}$, $\vec{R}_0$, $\vec{v}_0$, $r$, $m$, $I$ e $I_d$. Puoi utilizzare le costanti $\alpha$ e $\delta$ definite all'inizio del problema.
 
-**B.3** *(0,6pt)* Trova la magnitudine della velocità angolare del giradischi $\Omega$ come funzione di $R$ solo. Utilizzare queste costanti nella tua espressione: $\Omega_0$, $R_0$, $r$, $m$, $I$, $I_d$.
+**B.3** *(0.6 pt)* Determina il modulo della velocità angolare del piatto girevole $\Omega$ in funzione di $R$ soltanto. Utilizza queste costanti nella tua espressione: $\Omega_0$, $R_0$, $r$, $m$, $I$, $I_d$.
 
-**B.4** *(0.1pt) * Dal risultato di B.3, per un dato $\Omega_0$, $R_0$, si trova il massimo possibile $\Omega$.
+**B.4** *(0.1 pt)* A partire dal risultato di B.3, per dati $\Omega_0$ e $R_0$, determinare il valore massimo possibile di $\Omega$.
 
-**B.5** *(2.5pt) * Scrivere la componente verticale il momento angolare $\hat{z}M_z$ dell'intero sistema. Sottoprendere qualsiasi termine costante e rinominare la parte rimanente come $\hat{z}L$. Nella parte B.1 si trova la velocità della palla $\vec{v}$, che può essere scritta come la somma di una parte che dipende dalla posizione della palla $\vec{R}$ e di un vettore costante. Chiamiamo questo vettore costante $\vec{c}$. Scegli la direzione dell'asse $x$ lungo questo vettore e dell'asse $y$ lungo $\hat{z}\times\vec{c}$. In questo quadro di riferimento, trovare $\Omega$ in termini di $L$, $\vec{R}$, $\vec{c}$, $\hat{z}$, $R^2$, $r$, $m$, $I$ e $I_d$. Combinando questo con il risultato di B.3, annotare un'equazione contenente solo $R^2$ e $y$ variabili e $L$, $r$, $m$, $I$, $c$ e $I_d$. Qui $c$ è la magnitudine di $\vec{c}$. In sostituzione di $R^2 = x^2 + y^2$, annotare un'espressione contenente solo $x$ e $y$ variabili e descrivere una curva. Da qui, elencare tutti i tipi di traiettorie possibili.
+**B.5** *(2.5pt)* Scrivi la componente verticale della quantità di moto angolare $\hat{z}M_z$ dell'intero sistema. Sottrai eventuali termini costanti e rinomina la parte rimanente come $\hat{z}L$. Nella parte B.1 hai trovato la velocità della palla $\vec{v}$, che può essere scritta come la somma di una parte che dipende dalla posizione della palla $\vec{R}$ e di un vettore costante. Chiamiamo questo vettore costante $\vec{c}$. Scegli la direzione dell'asse $x$ lungo questo vettore e quella dell'asse $y$ lungo $\hat{z}\times\vec{c}$. In questo sistema di riferimento, determina $\Omega$ in funzione di $L$, $\vec{R}$, $\vec{c}$, $\hat{z}$, $R^2$, $r$, $m$, $I$ e $I_d$. Combinando questo con il risultato di B.3, scrivi un'equazione che contenga solo variabili $R^2$ e $y$ e $L$, $r$, $m$, $I$, $c$ e $I_d$. Qui $c$ è il modulo di $\vec{c}$. Sostituendo $R^2 = x^2 + y^2$, scrivi un'espressione che contenga solo variabili $x$ e $y$ e descriva una curva. Da questa, elenca tutti i tipi possibili di traiettorie.
 
-### Parte C: palla su giradischi in campo magnetico [4,5 punti]
+### Parte C: Sfera sul piatto girevole in un campo magnetico [4,5 punti]
 
-In questa parte, consideriamo un profilo di densità in modo che $I = mr^2/10$. Questo può essere realizzato, ad esempio, se la palla è riempita fino alla metà del suo raggio con una densità uniforme e la parte rimanente ha una massa trascurabile. Inoltre, sulla sua superficie esterna, la palla ha una densità di carica uniforme $Q/(4\pi r^2)$, dove $Q$ è la carica totale della superficie. L'intera configurazione è in un campo magnetico uniforme $\vec{B}$ che è in direzione $\hat{z}$. Il rotor girato si ruota con costante $\Omega$ come nella parte A.
+In questa parte, consideriamo un profilo di densità tale che $I = mr^2/10$. Ciò può essere realizzato, ad esempio, se la sfera è riempita fino a metà del proprio raggio con densità uniforme e la parte rimanente ha una massa trascurabile. Inoltre, sulla sua superficie esterna, la sfera presenta una densità di carica uniforme $Q/(4\pi r^2)$, dove $Q$ è la carica superficiale totale. L'intero sistema si trova in un campo magnetico uniforme $\vec{B}$ orientato nella direzione $\hat{z}$. Il piatto girevole ruota con $\Omega$ costante, come nella Parte A.
 
 <!--fig:start-->
 ![[_attachments/APhO_2023_theory/APhO_2023_theory_Q2_p3_f1.png]]
-*Figura 2. Ball rolling sul giradischi in un campo magnetico costante $\vec{B}$ *
+*Figura 2. Sfera che rotola sul piatto girevole in un campo magnetico costante $\vec{B}$*
 <!--fig:end-->
 
-**C.1** *(0.5pt) * Scrivi l'equazione di Newton e l'equazione di coppia $\vec{\tau}_s$ per la palla. Trova espressione della coppia dovuta al girare della palla attorno al suo asse in termini di $Q$, $r$, $\vec{\omega}$ e $\vec{B}$.
+**C.1** *(0.5 pt)* Scrivi l'equazione di Newton e l'equazione del momento torcente $\vec{\tau}_s$ per la palla. Trova l'espressione del momento torcente dovuto alla rotazione della palla attorno al proprio asse in funzione di $Q$, $r$, $\vec{\omega}$ e $\vec{B}$.
 
-**C.2** *(0,5pt) * Usando i risultati di C.1, trovare espressione per l'accelerazione lineare della palla rispetto al telaio di laboratorio in termini di $Q$, $r$, $\vec{\omega}$ e $\vec{B}$.
+**C.2** *(0.5 pt)* Utilizzando i risultati di C.1, determina l'espressione dell'accelerazione lineare della palla rispetto al sistema di riferimento del laboratorio in funzione di $Q$, $r$, $\vec{\omega}$ e $\vec{B}$.
 
-**C.3** *(1.0pt) * Supponiamo che tutte le quantità di lunghezza unitaria siano misurate per metro, tutte le velocità angolari abbiano unità di 1 Hertz, e tutte le quantità di tempo abbiano l'unità di 1 secondo. L'equazione per l'accelerazione lineare che hai trovato nella parte C.2 è un'equazione differenziale di secondo ordine per $\vec{R}$ della seguente forma:
+**C.3** *(1.0pt)* Si assume che tutte le grandezze di lunghezza unitaria siano misurate in metri, che tutte le velocità angolari abbiano come unità di misura 1 hertz e che tutte le grandezze di tempo abbiano come unità di misura 1 secondo. L'equazione per l'accelerazione lineare che hai trovato nella parte C.2 è un'equazione differenziale del secondo ordine per $\vec{R}$ della seguente forma:
 
 $$\frac{d^2\vec{R}}{dt^2} - \gamma\frac{d\vec{R}}{dt}\times\hat{z} + \beta\vec{R} = 0.$$
 
-Scrivere le costanti $\gamma$ e $\beta$ in termini di $Q$, $r$, $B$, $I$, $m$, $\Omega$. Per i componenti di $\vec{R}$ si deve effettuare la seguente trasformazione alle coordinate polari:
+Scrivi le costanti $\gamma$ e $\beta$ in termini di $Q$, $r$, $B$, $I$, $m$, $\Omega$. Esegui la seguente trasformazione in coordinate polari per le componenti di $\vec{R}$:
 
 $$x(t) = \rho(t)\cos(\eta(t)), \qquad y(t) = \rho(t)\sin(\eta(t))$$
 
-in modo che le nuove equazioni non abbiano il termine derivato della prima volta. Qui l'angolo polare $\eta(t)$ è una funzione del tempo. Trova la forma di questa funzione. Esprimere il coefficiente $\beta'$ di $\rho(t)$ nella nuova equazione in termini di $\gamma$ e $\beta$. Scrivere le condizioni per i diversi tipi di comportamento di $\rho(t)$ in relazione al tempo: armonico, esponenziale ecc.
+In modo che le nuove equazioni non contengano il termine della prima derivata rispetto al tempo. Qui l'angolo polare $\eta(t)$ è una funzione del tempo. Determina la forma di questa funzione. Esprimi il coefficiente $\beta'$ di $\rho(t)$ nella nuova equazione in termini di $\gamma$ e $\beta$. Scrivi le condizioni per i diversi tipi di comportamento di $\rho(t)$ rispetto al tempo: armonico, esponenziale, ecc.
 
-**C.4** *(0,9pt)* Considerate le seguenti condizioni iniziali per la soluzione trovata nella parte C.3:
-$$x(0) = 1\ m, \quad y = 0\ m, \quad v_x(0) = \dot{x}|_{t=0} = 1\ m/s, \quad v_y(0) = \dot{y}|_{t=0} = -1\ m/s.$$
-Da queste condizioni, trovare $\beta$ e $\gamma$. Con queste informazioni si trova la corrispondente $\Omega$. Segna la traiettoria. La carica della superficie è negativa o positiva? Per la risposta negativa scrivete $-$ e per la risposta positiva scrivete $+$ sulla scheda di risposta.
+**C.4** *(0,9 pt)* Si considerino le seguenti condizioni iniziali per la soluzione trovata nella parte C.3:
+$$x(0) = 1\ m, \quad y = 0\ m, \quad v_x(0) = \dot{x}|_{t=0} = 1\ m/s, \quad v_y(0) = \dot{y}|_{t=0} = -1\ m/s.$$ A partire da queste condizioni, determina $\beta$ e $\gamma$. Utilizzandole, determina il corrispondente $\Omega$. Disegna uno schizzo della traiettoria. La carica della superficie è negativa o positiva? Nel caso di carica negativa, scrivi $-$, mentre nel caso di carica positiva scrivi $+$ sul foglio delle risposte.
 
-**C.5** *(1.6pt) * Considera la soluzione che hai trovato nella parte C.4. Se l'ha identificato correttamente, la soluzione deve avere un $\vec{R}(t)$ in rotazione. Trova le espressioni per il numero di rotazioni $N \gg 1$ per il numero di variazioni di energia totali e per rotazione. Qui si possono ignorare i termini piccoli rispetto a $N$. In questa parte, supponiamo che la massa e il raggio della palla siano $m = 1\ kg$ e $r = 1\ m$ in modo che $I = 1/11\ kg\cdot m^2$.
+**C.5** *(1.6pt)* Si consideri la soluzione trovata nella parte C.4. Se l'hai identificata correttamente, la tua soluzione dovrebbe presentare un $\vec{R}(t)$ rotante. Determina le espressioni per le variazioni di energia totale e per rotazione, relative a $N \gg 1$ rotazioni. Qui puoi trascurare i termini piccoli rispetto a $N$. In questa parte, si assuma che la massa e il raggio della sfera siano $m = 1\ kg$ e $r = 1\ m$, in modo che $I = 1/11\ kg\cdot m^2$.
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1xRaCt27TXndEGTpm-z255u1kgQH5O85a/view)
 
@@ -527,7 +522,7 @@ Da queste condizioni, trovare $\beta$ e $\gamma$. Con queste informazioni si tro
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="APhO 2023 — Teorica — Quesito 3" data-tags="kg/prova,paese/Asia,comp/APhO,topic/fluid-mechanics,argomento/fluidi,difficolta/5,multidisciplina/multi,object/bubble"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="APhO 2023 — Teorica — Quesito 3" data-tags="kg/prova,paese/Asia,comp/APhO,topic/fluid-mechanics,argomento/fluidi,difficolta/5,multidisciplina/multi,object/bubble,topic/oscillations-e-waves,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -694,147 +689,141 @@ In this final section, complementary to Part B, we focus on the effect of diffus
 
 ### Introduzione
 
-La cavitazione è il fenomeno di bolle di vapore o "cavità" che si verificano in un mezzo liquido a causa di una diminuzione della pressione. Questo contrasta con l'ebollizione, in cui si creano bolle di vapore a causa dell'aumento della temperatura. Poiché le bolle di vapore crollano e generano onde d'urto e getti supersonici quando la pressione diminuita viene ripristinata, la cavitazione è una fonte costante di danni e persino di catastrofi nelle macchine idrauliche, nelle navi e più in generale in qualsiasi dispositivo che coinvolga il flusso di liquidi. D'altra parte, ha trovato molte applicazioni positive, ad esempio nell'industria chimica, nella pulizia e nel trattamento delle pietre renali.
+La cavitazione è il fenomeno per cui, in un mezzo liquido, si formano bolle di vapore o "cavità" a causa di una caduta di pressione. Ciò contrasta con l'ebollizione, in cui le bolle di vapore si formano a causa di un aumento della temperatura. Poiché le bolle di vapore collassano e generano onde d'urto nonché getti supersonici quando la pressione calata viene ripristinata, la cavitazione è una fonte costante di danni e persino di catastrofi nelle macchine idrauliche, nelle navi e, più in generale, in qualsiasi dispositivo che comporti un flusso di liquido. D'altra parte, ha trovato molte applicazioni positive, ad esempio nell'industria chimica, nella pulizia e nel trattamento dei calcoli renali.
 
 <!--fig:start-->
 ![[_attachments/APhO_2023_theory/APhO_2023_theory_Q3_p1_f1.png]]
-*Figura 1. (a) Epilina cavitatrice (b) Danni cavitativi (Fonte: Wikimedia Commons)*
+*Figura 1. (a) Elica con cavitazione (b) Danni da cavitazione (Fonte: Wikimedia Commons)*
 <!--fig:end-->
 
-Si sa che la cavitazione generalmente nasce da bolle microscopiche, chiamate nuclei, che preesistono nel liquido. Queste micronine sono di dimensioni di pochi microni e contengono sia vapore che gas non condensabile (questo ultimo è solo aria quando si tratta di acqua ordinaria). Se la pressione nel liquido diventa sufficientemente bassa, i nuclei crescono in dimensioni macroscopiche, avviando la cavitazione. Il liquido purificato da tali nuclei può persino resistere alla pressione negativa senza cavitare. Di solito si paragona questo a un solido sotto tensione, che non si rompe facilmente se non vi sono tasche o crepe preesistenti.
+Si intende che la cavitazione nasce generalmente da bolle microscopiche, dette nuclei, che preesistevano nel liquido. Queste microbolle hanno dimensioni dell'ordine di pochi micron e contengono sia vapore sia gas non condensabile (quest'ultimo è semplicemente aria quando si considera l'acqua comune). Se la pressione nel liquido diventa sufficientemente bassa, i nuclei crescono fino a raggiungere dimensioni macroscopiche, dando origine alla cavitazione. Un liquido depurato da tali nuclei può persino sopportare una pressione negativa senza cavitare. Di solito si confronta questo caso con quello di un solido soggetto a trazione, il quale non si rompe facilmente se non presenta sacche o cricche preesistenti.
 
-In questo problema, ci occuperemo di vari scenari idealizzati relativi alla cavitazione. Come spesso accade, possiamo raccogliere alcune informazioni non triviali da una semplice analisi dimensionale. Tuttavia, avremo bisogno di equazioni differenziali che incarnino leggi fondamentali come la seconda legge di Newton del movimento e la legge di diffusione di Fick, se vogliamo condurre uno studio più preciso.
+In questo problema, ci occuperemo di vari scenari idealizzati legati alla cavitazione. Come spesso accade, possiamo ricavare alcune informazioni non banali da una semplice analisi dimensionale. Tuttavia, se vogliamo condurre uno studio più preciso, avremo bisogno di equazioni differenziali che incorporino leggi fondamentali come la seconda legge del moto di Newton e la legge di diffusione di Fick.
 
-Una delle prime cose che vogliamo sapere è la cosiddetta pressione critica (o soglia), cioè il valore minimo della pressione dell'acqua in modo che i nuclei rimangano microscopici senza crescere in bolle macroscopiche. La pressione critica è approssimativamente uguale alla pressione del vapore alla temperatura data, ma il valore esatto è leggermente inferiore a causa della tensione superficiale e del contenuto di aria del nucleo.
+Una delle prime cose che vogliamo conoscere è la cosiddetta pressione critica (o di soglia), cioè il valore minimo della pressione dell'acqua affinché i nuclei rimangano microscopici senza trasformarsi in bolle macroscopiche. La pressione critica è approssimativamente uguale alla pressione di vapore alla temperatura data, ma il valore esatto è leggermente inferiore a causa della tensione superficiale e del contenuto d'aria del nucleo.
 
 <!--fig:start-->
 ![[_attachments/APhO_2023_theory/APhO_2023_theory_Q3_p2_f1.png]]
-*Figura 2. (a) Cavitazione (filota verso il basso) e bollio (filota verso il destro) su un diagramma di fase (b) Bolla tipica (vedi tabella 1 per le notazioni)*
+*Figura 2. (a) Cavitazione (freccia verso il basso) e ebollizione (freccia verso destra) su un diagramma di fase (b) Bolla tipica (per le notazioni, vedere la Tabella 1)*
 <!--fig:end-->
 
-Se la pressione esterna scende improvvisamente al di sotto della pressione critica di un nucleo, allora il nucleo inizia a espandersi e il tasso di espansione raggiunge rapidamente un valore stabile. In pratica, dopo che la bolla diventa macroscopica, la pressione viene normalmente ripristinata al suo valore originale e la bolla inizia a crollare. Modelleremo questa situazione considerando una bolla macroscopica in equilibrio, la cui pressione esterna aumenta improvvisamente. La bolla in crollo rimbalzerà dopo aver raggiunto una dimensione minima se la bolla avesse aria dentro. D'altra parte, una bolla di vapore puro si scioglierà completamente, con il tasso di contrazione che cresce senza limiti quando il raggio della bolla raggiunge lo zero. In realtà, verso la fine del crollo, la bolla perderebbe la sua forma sferica e la compressibilità dell'acqua diventerebbe importante. Tuttavia, se una questione specifica non afferma esplicitamente il contrario, non si ignoreranno questi effetti.
+Se la pressione esterna scende improvvisamente al di sotto della pressione critica di un nucleo, allora il nucleo inizia a espandersi e la velocità di espansione raggiunge rapidamente un valore stabile. In pratica, dopo che la bolla raggiunge dimensioni macroscopiche, la pressione viene di solito riportata al suo valore originale e la bolla inizia a collassare. Modelleremo questa situazione considerando una bolla macroscopica in equilibrio, la cui pressione esterna viene poi aumentata improvvisamente. La bolla in collasso rimbalzerà dopo aver raggiunto una dimensione minima se all'interno della bolla c'era aria. D'altra parte, una bolla di vapore puro si dissolverebbe completamente, con la velocità di contrazione che cresce senza limite man mano che il raggio della bolla tende a zero. In realtà, verso la fine del collasso, la bolla perderebbe la sua forma sferica e la compressibilità dell'acqua diventerebbe importante. Tuttavia, a meno che una questione specifica non affermi esplicitamente il contrario, qui trascureremo tali effetti.
 
-Un'altra domanda interessante è cosa succede quando un'onda sonora viene trasmessa attraverso l'acqua contenente bolle. Si scopre che non solo le bolle pulsano seguendo le oscillazioni di pressione, ma anche l'onda sonora induce i movimenti traslazionali delle bolle. Questi effetti possono essere utilizzati per manipolare le bolle con l'aiuto di onde acustiche. Ad esempio, nella cavitazione acustica, viene impiegato ultrasuoni ad alta intensità per generare cavitazione o causare il collasso delle bolle.
+Un'altra domanda interessante è cosa accade quando un'onda sonora viene trasmessa attraverso l'acqua che contiene bolle. Si scopre che non solo le bolle pulsano seguendo le oscillazioni di pressione, ma che l'onda sonora induce anche movimenti traslatori delle bolle. Questi effetti possono essere sfruttati per manipolare le bolle con l'aiuto delle onde acustiche. Ad esempio, nella cavitazione acustica, si impiega un ultrasuono ad alta intensità per generare cavitazione o provocare il collasso delle bolle.
 
-Infine, c'è una sorta di paradosso riguardo all'esistenza dei nuclei. La teoria prevede che, a meno che l'acqua non sia satura di aria dissoluta, la diffusione di aria da qualsiasi nucleo nell'acqua attraverso l'interfaccia gas-acqua deve indurre una completa dissoluzione del nucleo in pochi secondi. In realtà, tuttavia, nel mare esistono nuclei di dimensioni micron e in realtà è estremamente difficile sbarazzarsi di loro. Considereremo una delle poche possibili soluzioni di questo paradosso, cioè la suggestione secondo cui le piccole crepe nelle pareti solide o nelle particelle solide trasportate dall'acqua sono responsabili dell'azione di micro tasche di aria e vapore.
+Infine, c'è una sorta di paradosso riguardo all'esistenza stessa dei nuclei. La teoria prevede che, a meno che l'acqua non sia satura di aria disciolta, la diffusione dell'aria da qualsiasi nucleo verso l'acqua attraverso l'interfaccia gas-acqua debba indurre la dissoluzione completa del nucleo nel giro di pochi secondi. Tuttavia, in realtà, nell'acqua esistono nuclei di dimensioni micrometriche e, di fatto, è estremamente difficile sbarazzarsene. Considereremo una delle poche possibili soluzioni di questo paradosso, vale a dire l'ipotesi secondo cui piccole fessure nelle pareti solide o nelle particelle solide trasportate dall'acqua fungerebbero da micro-cavità di aria e vapore.
 
 ### Informazioni potenzialmente utili
 
-##### Pressione di vapore
+#### Pressione di vapore
 
-Diciamo che abbiamo un vaso chiuso contenente acqua e aria. Se l'aria è troppo secca, allora la sua umidità aumenterà a causa dell'evaporazione dell'acqua. Se l'aria è troppo umida, la sua umidità diminuirà a causa della condensazione. Si scopre che in equilibrio la pressione parziale $p_v = p_v(T)$ del vapore nell'aria è una funzione della temperatura.
+Diciamo di avere un barattolo chiuso contenente acqua e aria. Se l'aria è troppo secca, la sua umidità aumenterà a causa dell'evaporazione dell'acqua. Se l'aria è troppo umida, la sua umidità diminuirà a causa della condensazione. Si scopre che, in condizioni di equilibrio, la pressione parziale $p_v = p_v(T)$ del vapore nell'aria è una funzione della temperatura.
 
 <!--fig:start-->
 ![[_attachments/APhO_2023_theory/APhO_2023_theory_Q3_p3_f1.png]]
-*Figura 3. (a) Un vaso chiuso contenente aria e acqua in equilibrio (b) Il flusso di diffusione attraverso la superficie S è proporzionale al gradiente di concentrazione su S*
+*Figura 3. (a) Barattolo chiuso contenente aria e acqua in equilibrio (b) Il flusso di diffusione attraverso la superficie S è proporzionale al gradiente di concentrazione attraverso S*
 <!--fig:end-->
 
-Ora, se una bolla cambia il suo volume in un istante, allora l'umidità all'interno della bolla perderà il suo equilibrio con l'acqua circostante, e un nuovo equilibrio deve essere raggiunto o con la condensazione o l'evaporazione. In realtà questo processo è così rapido che possiamo giustamente presumere che l'equilibrio sia mantenuto in ogni momento. Inoltre, il calore che l'acqua circostante perde o guadagna durante questo processo è trascurabile, così che la temperatura rimane costante. In conclusione, presumiamo che la pressione parziale del vapore contenuto in una bolla rimanga sempre uguale a $p_v$.
+Ora, se una bolla cambia il proprio volume in un istante, l'umidità all'interno della bolla perderà l'equilibrio con l'acqua circostante, e si dovrà raggiungere un nuovo equilibrio mediante condensazione o evaporazione. In realtà, questo processo è così rapido che possiamo ragionevolmente supporre che l'equilibrio sia mantenuto in ogni momento. Inoltre, il calore perso o assorbito dall'acqua circostante durante questo processo è trascurabile, cosicché la temperatura rimane costante. In conclusione, supponiamo che la pressione parziale del vapore contenuto in una bolla rimanga uguale a $p_v$ in ogni momento.
 
-##### La legge di Henry
+#### Legge di Henry
 
-Mentre il concetto di pressione del vapore ci dà una buona idea del contenuto del vapore di una bolla, la legge di Henry ci offre almeno una comprensione parziale del contenuto dell'aria. Pensando a un vaso chiuso contenente acqua e aria, si dice che in equilibrio, la concentrazione di aria dissoluta nell'acqua è proporzionale alla pressione parziale dell'aria sopra l'acqua:
+Mentre il concetto di pressione di vapore ci permette di valutare abbastanza bene il contenuto di vapore di una bolla, la legge di Henry offre almeno una valutazione parziale del contenuto d'aria. Considerando un barattolo chiuso che contiene acqua e aria, tale legge afferma che, all'equilibrio, la concentrazione dell'aria disciolta nell'acqua è proporzionale alla pressione parziale dell'aria al di sopra dell'acqua:
 
 $$u = Hq$$
 
-dove $u$ è la concentrazione di aria nell'acqua, $H$ è la cosiddetta costante di Henry e $q$ è la pressione parziale dell'aria adiacente all'acqua. Come in precedenza, presumpiamo che l'equilibrio del contenuto di aria nel senso della legge di Henry sia mantenuto almeno in ogni momento nelle immediate vicinanze della bolla, e che tale mantenimento non provochi alcun cambiamento di temperatura.
+Dove, $u$ è la concentrazione dell'aria nell'acqua, $H$ è la cosiddetta costante di Henry e $q$ è la pressione parziale dell'aria adiacente all'acqua. Come prima, supporremo che l'equilibrio del contenuto di aria nel senso della legge di Henry sia mantenuto almeno nelle immediate vicinanze della bolla in ogni momento, e che tale mantenimento non provochi alcuna variazione di temperatura.
 
-##### La legge del cazzo
+#### Legge di Fick
 
-Per completare la legge di Henry, dobbiamo sapere come l'aria dissoluta nell'acqua si sposta da luoghi con alta concentrazione a luoghi con bassa concentrazione. È qui che entra in gioco la legge di Fick, che afferma che il flusso di diffusione attraverso un elemento di superficie $S$ è proporzionale alla velocità con cui la concentrazione cambia lungo la direzione perpendicolare a $S$, vedi figura 3:
+Per completare la legge di Henry, dobbiamo sapere come l'aria disciolta nell'acqua si sposti da zone ad alta concentrazione a zone a bassa concentrazione. È qui che entra in gioco la legge di Fick, secondo cui il flusso di diffusione attraverso un elemento di area $S$ è proporzionale alla velocità con cui la concentrazione varia lungo la direzione perpendicolare a $S$; si veda la Figura 3:
 
 $$J = \kappa\frac{\partial u}{\partial x}$$
 
-Qui $J$ è il flusso di diffusione, cioè la quantità di aria che si muove attraverso la superficie per unità di area per unità di tempo, $\kappa$ è il coefficiente di diffusione, e abbiamo supposto che l'asse di coordinate $x$ sia perpendicolare a $S$. Quando $u$ è una funzione di $x$ e possibilmente di altre variabili, la notazione $\dfrac{\partial u}{\partial x}$ significa che abbiamo preso la derivata di $u$ rispetto alla variabile $x$, mantenendo tutte le altre variabili costanti.
+Qui $J$ è il flusso di diffusione, cioè la quantità d'aria che attraversa la superficie per unità di area e per unità di tempo; $\kappa$ è il coefficiente di diffusività, e abbiamo supposto che l'asse di coordinate $x$ sia perpendicolare a $S$. Quando $u$ è una funzione di $x$ e possibilmente di altre variabili, la notazione $\dfrac{\partial u}{\partial x}$ indica che abbiamo calcolato la derivata di $u$ rispetto alla variabile $x$, mantenendo costanti tutte le altre variabili.
 
 #### Equazione di diffusione
 
-Se è necessario trovare una funzione $w = w(x, t)$ nel primo quadrante $Q = \{(x, t) : x > 0, t > 0\}$ soddisfacente $\dfrac{\partial w}{\partial t} = \dfrac{\partial^2 w}{\partial x^2}$ in $Q$, e
-$$\begin{cases} w(x, 0) = f(x) & \text{for } x > 0, \\ w(0, t) = 0 & \text{for } t > 0, \end{cases}$$
-la soluzione viene data da
-$$w(x, t) = \frac{1}{\sqrt{4\pi t}}\int_0^\infty \left( e^{-(x-y)^2/(4t)} - e^{-(x+y)^2/(4t)} \right) f(y)\, dy.$$
+Se è necessario trovare una funzione $w = w(x, t)$ nel primo quadrante $Q = \{(x, t) : x > 0, t > 0\}$ che soddisfi $\dfrac{\partial w}{\partial t} = \dfrac{\partial^2 w}{\partial x^2}$ in $Q$, e $$\begin{cases} w(x, 0) = f(x) & \text{for } x > 0, \\ w(0, t) = 0 & \text{for } t > 0, \end{cases}$$, allora la soluzione è data da $$w(x, t) = \frac{1}{\sqrt{4\pi t}}\int_0^\infty \left( e^{-(x-y)^2/(4t)} - e^{-(x+y)^2/(4t)} \right) f(y)\, dy.$$
 
-##### Integrali di tipo Gaussiano
+#### Integrali di tipo gaussiano
 
-Le seguenti integrali possono essere utili.
-$$\int_0^\infty e^{-bx^2}\, dx = \frac{\sqrt{\pi}}{2\sqrt{b}}, \qquad \int_0^\infty x^2 e^{-bx^2}\, dx = \frac{\sqrt{\pi}}{4b\sqrt{b}} \qquad (b > 0).$$
+I seguenti integrali potrebbero tornare utili. $$\int_0^\infty e^{-bx^2}\, dx = \frac{\sqrt{\pi}}{2\sqrt{b}}, \qquad \int_0^\infty x^2 e^{-bx^2}\, dx = \frac{\sqrt{\pi}}{4b\sqrt{b}} \qquad (b > 0).$$
 
-##### Notazioni e valori tipici di parametri
+#### Notazioni e valori tipici dei parametri
 
-Nella tabella 1 elencamo le notazioni utilizzate nella dichiarazione del problema e i valori tipici di alcune costanti importanti.
+Nella Tabella 1 elenchiamo le notazioni utilizzate nella formulazione del problema e i valori tipici di alcune costanti importanti.
 
- Il simbolo ha un significato specifico 
+| simbolo | significato assegnato | valore tipico |
 |---|---|---|
-| $\rho$ | water density | $997\ \mathrm{kg/m^3}$ |
-| $p_\infty$ | water pressure far from a bubble | $101\ \mathrm{kPa}$ |
-| $p_v$ | vapour pressure | $2340\ \mathrm{Pa}$ |
-| $\sigma$ | surface tension | $72.8\cdot 10^{-3}\ \mathrm{N/m}$ |
-| $R$ | bubble radius | |
-| $R_0$ | initial radius of a bubble | $10^{-5}\ \mathrm{m}$ |
-| $\delta$ | density of air | $1.29\ \mathrm{kg/m^3}$ |
-♬ $q$ ♬ parziale pressione di aria in una bolla ♬
-| $q_0$ | initial value of $q$ | |
-| $\gamma$ | adiabatic exponent of air | $1.4$ |
-| $u$ | concentration of dissolved air in water | |
-| $\kappa$ | diffusivity coefficient for air in water | $2\cdot 10^{-9}\ \mathrm{m^2/s}$ |
-| $H$ | Henry's constant for air in water | $0.24\cdot 10^{-6}\ \mathrm{s^2/m^2}$ |
-| $t$ | time | |
-| $f_0$ | natural/resonant frequency | |
+| $\rho$ | densità dell'acqua | $997\ \mathrm{kg/m^3}$ |
+| $p_\infty$ | pressione dell'acqua lontano da una bolla | $101\ \mathrm{kPa}$ |
+| $p_v$ | pressione del vapore | $2340\ \mathrm{Pa}$ |
+| $\sigma$ | tensione superficiale | $72.8\cdot 10^{-3}\ \mathrm{N/m}$ |
+| $R$ | raggio della bolla | |
+| $R_0$ | raggio iniziale di una bolla | $10^{-5}\ \mathrm{m}$ |
+| $\delta$ | densità dell'aria | $1.29\ \mathrm{kg/m^3}$ |
+| $q$ | pressione parziale dell'aria in una bolla | |
+| $q_0$ | valore iniziale di $q$ | |
+| $\gamma$ | esponente adiabatico dell'aria | $1.4$ |
+| $u$ | concentrazione dell'aria disciolta nell'acqua | |
+| $\kappa$ | coefficiente di diffusività dell'aria nell'acqua | $2\cdot 10^{-9}\ \mathrm{m^2/s}$ |
+| $H$ | costante di Henry per l'aria nell'acqua | $0.24\cdot 10^{-6}\ \mathrm{s^2/m^2}$ |
+| $t$ | tempo | |
+| $f_0$ | frequenza naturale/di risonanza | |
 
 *Tabella 1.*
 
-### Presuposizioni
+### Ipotesi
 
-Salvo indicazione contraria, nel corso di questo problema si presuppone quanto segue.
+Salvo diversa indicazione, in tutto il presente problema si assume quanto segue.
 
-- L'acqua è incompressibile, invisibile e omogenea.
+- L'acqua è incomprimibile, inviscida e omogenea.
 - L'acqua riempie tutto lo spazio.
 - La variazione di pressione dovuta alla gravità è trascurabile.
 - Nessuna variazione spaziale o temporale della temperatura.
-- C'e' una sola bolla.
-- La bolla rimane sferica e senza movimento di traduzione.
+- C'è una sola bolla.
+- La bolla rimane sferica e priva di moto traslatorio.
 - Nessuna migrazione di aria tra la cavità della bolla e l'acqua circostante.
 - L'aria è un gas ideale.
 
-### Parte A: analisi preliminare [1,5 punti]
+### Parte A: Analisi preliminare [1,5 punti]
 
-Queste sono domande di riscaldamento per avere la sensazione iniziale del fenomeno.
+Queste sono domande di riscaldamento per farsi un'idea iniziale del fenomeno.
 
-**A.1** *(0,5pt) * Attraverso una semplice analisi dimensionale, si stima il tempo di crollo $T$ di una bolla di vapore pura, in termini di raggio iniziale della bolla $R_0$, densità dell'acqua $\rho$, pressione dell'acqua $p_\infty$ e pressione del vapore $p_v$. Valutare la formula con la costante numerica implicita nella formula pari a 1, quando $R_0 = 1\ \mathrm{mm}$ e le quantità $\rho$, $p_\infty$ e $p_v$ prendono i loro valori tipici dalla precedente tabella di notazione. Assumiamo che non ci sia tensione superficiale: $\sigma = 0$.
+**A.1** *(0.5 pt)* Effettuando una semplice analisi dimensionale, stimare il tempo di collasso $T$ di una bolla di vapore puro in funzione del raggio iniziale della bolla $R_0$, della densità dell'acqua $\rho$, della pressione dell'acqua $p_\infty$ e della pressione del vapore $p_v$. Valutare la formula con la costante numerica implicita nella formula pari a 1, quando $R_0 = 1\ \mathrm{mm}$ e le grandezze $\rho$, $p_\infty$ e $p_v$ assumono i loro valori tipici tratti dalla Tabella di notazione precedente. Si assuma l'assenza di tensione superficiale: $\sigma = 0$.
 
-**A.2** *(1.0pt)* Supponiamo che un nucleo costituito da aria e vapore, con raggio $R_0 = 10^{-5}\ \mathrm{m}$, sia in equilibrio quando la pressione esterna $p_\infty = 101\ \mathrm{kPa}$. Trova la pressione parziale $q_0$ dell'aria nella bolla. Supponiamo che la pressione esterna $p_\infty$ sia stata gradualmente ridotta e che l'aria all'interno della bolla segua un processo isotermo. Trova la pressione critica $p_c$, definita dalla condizione che se $p_\infty < p_c$ la dimensione della bolla cresce senza limite. I quantitativi $p_v$ e $\sigma$ derivano dai valori tipici della tabella di notazione di cui sopra.
+**A.2** *(1,0 pt)* Si supponga che un nucleo costituito da aria e vapore, con raggio $R_0 = 10^{-5}\ \mathrm{m}$, sia in equilibrio quando la pressione esterna è $p_\infty = 101\ \mathrm{kPa}$. Si determini la pressione parziale $q_0$ dell'aria all'interno della bolla. Ora si supponga che la pressione esterna $p_\infty$ sia stata gradualmente ridotta e che l'aria all'interno della bolla segua un processo isotermo. Si determini la pressione critica $p_c$, definita dalla condizione che, se $p_\infty < p_c$, le dimensioni della bolla crescono senza limite. Le grandezze $p_v$ e $\sigma$ assumono i loro valori tipici dalla Tabella delle notazioni sopra riportata.
 
-### Parte B: Principale dinamiche [6,0 punti]
+### Parte B: Dinamiche principali [6,0 punti]
 
-Ora studieremo la dinamica dettagliata di una bolla sferica composta da un misto di aria e vapore. Si prega di supporre che non vi sia alcuna migrazione aerea attraverso il muro delle bolle e quindi che l'intera dinamica sia governata solo dalla pressione. Si noti tuttavia che, come abbiamo menzionato, si verificerà evaporazione e condensazione del vapore idrico alla parete della bolla, che mantiene la pressione del vapore $p_v$ all'interno della bolla.
+Ora studieremo la dinamica dettagliata di una bolla sferica costituita da una miscela di aria e vapore. Si supponga che non vi sia migrazione di aria attraverso la parete della bolla e che, di conseguenza, l'intera dinamica sia governata unicamente dalla pressione. Si noti tuttavia che, come abbiamo menzionato, alla parete della bolla avverranno evaporazione e condensazione del vapore acqueo, il che mantiene all'interno della bolla la pressione del vapore $p_v$.
 
-**B.1** *(1.5pt) * Supponiamo che una singola bolla sferica risieda all'interno di acqua che riempie uniformemente lo spazio e che la bolla possa evolvere in dimensioni senza distorcere la sua forma sferica, a causa di variazioni, ad esempio, nella pressione esterna $p_\infty$. Derivare un'equazione che relaziona il raggio della bolla $R(t)$ e le sue derivate temporali $R'(t)$ e $R''(t)$, la tensione superficiale $\sigma$, la densità dell'acqua $\rho$, la pressione lontana dalla bolla $p_\infty$ e la pressione all'interno della bolla $p$. Dividere quindi la pressione $p$ in due termini, supponendo che la bolla abbia entrambe le vapore (con pressione parziale $p_v$) e l'aria, e che l'aria segua un processo adiabatico con esponente $\gamma$. Per fornire un punto di riferimento, la pressione parziale dell'aria deve essere $q_0$ quando la dimensione della bolla è uguale a $R_0$. Supponiamo che l'evaporazione, la condensazione o il trasferimento di aria tra la cavità della bolla e l'acqua circostante non abbiano alcun effetto sul volume dell'acqua.
+**B.1** *(1,5 pt)* Si supponga che all'interno di acqua che riempie uniformemente lo spazio si trovi una singola bolla sferica, e che la bolla possa variare di dimensioni senza distorcere la propria forma sferica, a causa di variazioni, ad esempio, della pressione esterna $p_\infty$. Si ricavi un'equazione che metta in relazione il raggio della bolla $R(t)$ e le sue derivate temporali $R'(t)$ e $R''(t)$, la tensione superficiale $\sigma$, la densità dell'acqua $\rho$, la pressione a grande distanza dalla bolla $p_\infty$ e la pressione all'interno della bolla $p$. Poi si scompona la pressione $p$ in due termini, supponendo che nella bolla siano presenti sia vapore (con pressione parziale $p_v$) sia aria, e che l'aria segua un processo adiabatico con esponente $\gamma$. A titolo di riferimento, la pressione parziale dell'aria deve essere $q_0$ quando le dimensioni della bolla sono pari a $R_0$. Si supponga che l'evaporazione, la condensazione o il trasferimento di aria tra la cavità della bolla e l'acqua circostante non abbiano alcun effetto sul volume dell'acqua.
 
-**B.2** *(1.0pt) * Un serbatoio d'acqua sotto pressione esterna $p_\infty^- = 101\ \mathrm{kPa}$, contenente un nucleo di raggio $R_0 = 10^{-5}\ \mathrm{m}$ inizialmente in equilibrio, è stato esposto al vuoto, in modo che il sistema abbia improvvisamente $p_\infty = 0$. Calcolare il valore terminale (asinttico) della velocità di crescita $R'$, nonché il tempo in cui raggiunge questo valore terminale.
+**B.2** *(1.0pt)* Un serbatoio d'acqua sottoposto alla pressione esterna $p_\infty^- = 101\ \mathrm{kPa}$, contenente un nucleo di raggio $R_0 = 10^{-5}\ \mathrm{m}$ inizialmente in equilibrio, è stato esposto al vuoto, cosicché il sistema presenta improvvisamente $p_\infty = 0$. Si stimi il valore terminale (asintotico) della velocità di crescita $R'$, nonché il tempo necessario affinché tale valore terminale venga raggiunto.
 
-**B.3** *(1,0 pt)* Un serbatoio d'acqua sottoposto alla pressione esterna $p_\infty^- = 1.600\ \mathrm{kPa}$, contenente una bolla di gas di raggio $R_0 = 10^{-5}\ \mathrm{m}$ inizialmente in equilibrio, è stato improvvisamente esposto alla pressione atmosferica $p_\infty = 101\ \mathrm{kPa}$. Calcola il raggio minimo della bolla prima che rimbalzi.
+**B.3** *(1,0 pt)* Un serbatoio d'acqua sottoposto alla pressione esterna $p_\infty^- = 1.600\ \mathrm{kPa}$, contenente una bolla di gas di raggio $R_0 = 10^{-5}\ \mathrm{m}$ inizialmente in equilibrio, è stato improvvisamente esposto alla pressione atmosferica $p_\infty = 101\ \mathrm{kPa}$. Stimare il raggio minimo della bolla prima che rimbalzi.
 
-**B.4** *(0.5pt)* If there is no gas other than water vapour present in a bubble, the bubble completely collapses in finite time. Determinare l'esponente caratteristico $\alpha$ in
-$$R(t) \sim (T - t)^\alpha,$$
-dove $T$ è il tempo di crollo.
+**B.4** *(0.5 pt)* Se in una bolla non è presente alcun gas diverso dal vapore acqueo, la bolla collassa completamente in un tempo finito. Determina l'esponente caratteristico $\alpha$ in
+$$R(t) \sim (T - t)^\alpha,$$, dove $T$ è il tempo di collasso.
 
-**B.5** *(1.0pt) * Sulla base dell'equazione derivata da B3, si trova la frequenza naturale dell'oscillazione sferica di una bolla di raggio $R_0 = 0.1\ \mathrm{mm}$.
+**B.5** *(1,0 pt)* Sulla base dell'equazione ricavata in B3, determinare la frequenza naturale dell'oscillazione sferica di una bolla di raggio $R_0 = 0.1\ \mathrm{mm}$.
 
-**B.6** *(1.0pt) * Supponiamo che la bolla descritta nella parte precedente sia sottoposta a un'onda sonora in piedi lungo l'asse $x$, il cui campo di pressione è dato da
-$$p(x, t) = p_0 + A\sin\left(\frac{2\pi f}{c}(x + a)\right)\sin(2\pi f t),$$
-dove $f$ è la frequenza e $c$ è la velocità del suono. I parametri $p_0$, $A$ e $a$ sono costanti, i cui significati possono essere facilmente dedotti dall'equazione. Trova la forza media esercitata sulla bolla. La bolla si trova all'origine del sistema di coordinate $xyz$ e la sua dimensione è molto inferiore alla lunghezza d'onda del suono.
+**B.6** *(1,0 pt)* Si supponga che la bolla descritta nella parte precedente sia sottoposta a un'onda sonora stazionaria lungo l'asse $x$, il cui campo di pressione è dato da
+$$p(x, t) = p_0 + A\sin\left(\frac{2\pi f}{c}(x + a)\right)\sin(2\pi f t),$$, dove $f$ è la frequenza e $c$ è la velocità del suono. I parametri $p_0$, $A$ e $a$ sono costanti, il cui significato può essere facilmente dedotto dall'equazione. Determinare la forza media esercitata sulla bolla. La bolla si trova all'origine del sistema di coordinate $xyz$, e le sue dimensioni sono molto inferiori alla lunghezza d'onda del suono.
 
-### Parte C: Dissoluzione dei nuclei attraverso la diffusione [2,5 punti]
+### Parte C: Dissoluzione dei nuclei tramite diffusione [2,5 punti]
 
-In questa sezione finale, complementare alla parte B, ci concentriamo sull'effetto della diffusione attraverso la parete delle bolle.
+In questa sezione finale, complementare alla Parte B, ci concentriamo sull'effetto della diffusione attraverso la parete della bolla.
 
-**C.1** *(2.0pt) * Supponiamo che un nucleo costituito da aria e vapore, con raggio $R_0 = 10^{-5}\ \mathrm{m}$, sia collocato in una soluzione acqua-aria, in cui l'aria dissoluta è in equilibrio con la pressione atmosferica sopra l'acqua. La pressione parziale dell'aria nella bolla è $q = 1.70\cdot 10^5\ \mathrm{Pa}$ e la pressione del vapore può essere trascurata. Calcolare il tempo necessario per la completa riassorbazione della bolla nell'acqua. I quantitativi $p_\infty$, $\kappa$, $\delta$ e $\sigma$ assumono i loro valori tipici dalla tabella 1. Supponiamo che la regione che circonda la bolla in cui si verifica la diffusione dell'aria diventi immediatamente molto più grande della bolla stessa.
+**C.1** *(2.0pt)* Si supponga che un nucleo costituito da aria e vapore, con raggio $R_0 = 10^{-5}\ \mathrm{m}$, venga collocato in una soluzione acqua-aria in cui l'aria disciolta è in equilibrio con la pressione atmosferica al di sopra dell'acqua. La pressione parziale dell'aria all'interno della bolla è $q = 1.70\cdot 10^5\ \mathrm{Pa}$, e la pressione del vapore può essere trascurata. Si stimi il tempo necessario affinché la bolla venga completamente riassorbita nell'acqua. Le grandezze $p_\infty$, $\kappa$, $\delta$ e $\sigma$ assumono i loro valori tipici dalla Tabella 1. Si assuma che la regione circostante la bolla, in cui avviene la diffusione dell'aria, diventi immediatamente molto più grande della bolla stessa.
 
-**C.2** *(0,5pt) * Considera una crepa conica nella parete di un contenitore d'acqua, con un angolo di apertura $\alpha$, vedi figura seguente. Una piccola quantità di aria e vapore risiede all'interno del cono. Scrivi la condizione di equilibrio meccanico e diffuso. Determinare quando la tasca di aria rimane nella spaccatura senza scomparire. L'angolo di contatto dell'acqua sulla superficie è $\theta$.
+**C.2** *(0.5 pt)* Si consideri una fessura conica nella parete di un contenitore d'acqua, con angolo di apertura $\alpha$; si veda la figura seguente. All'interno del cono si trovano una piccola quantità di aria e di vapore. Scrivere la condizione di equilibrio meccanico e diffusivo. Determinare quando la tasca d'aria rimane nella fessura senza scomparire. L'angolo di contatto dell'acqua sulla superficie è $\theta$.
 
 <!--fig:start-->
 ![[_attachments/APhO_2023_theory/APhO_2023_theory_Q3_p7_f1.png]]
-*Crivia conica*
+*Fessura Conica*
 <!--fig:end-->
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1rjk7rhzOjiVeuvUOnDEEUZ37CS9u-88s/view)

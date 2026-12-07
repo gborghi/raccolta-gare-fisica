@@ -9,7 +9,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Svizzera 2018 — Quesito 1" data-tags="kg/prova,paese/Svizzera,comp/Svizze,object/wire,object/slit"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Svizzera 2018 — Quesito 1" data-tags="kg/prova,paese/Svizzera,comp/Svizze,object/wire,object/slit,topic/wave-optics,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -30,15 +30,21 @@ Determina in modo più accurato possibile il diametro $d$ del filo di tungsteno 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Problem 1: Determination of the tungsten wire diameter (total 9 points)**
+**Exercise 1: Determination of the Diameter of the Tungsten Wire (Total 9 Points)**
 
-Determine as accurately as possible the diameter $d$ of the tungsten wire using a laser (hint: diffraction). Carefully sketch the experimental setup (including specifications). Additionally, describe how the quantities are measured and which physical laws are applied. Determine also the uncertainty of the result. Which measurement is the main source of uncertainty?
+Determine, as accurately as possible, the diameter $d$ of the tungsten wire using a laser (hint: diffraction). Sketch accurately the setup for this experiment (including the specifications). Also describe how the quantities are measured and which physical laws are applied. Furthermore, determine the uncertainty of the result. Which measurement is the main source of uncertainty?
 
-> **Hint:** The diffraction pattern produced by a thin wire is identical to that of a slit with width $d$. The tungsten wire provided does not have the same diameter as that in 6 V lamps. Use only the left side of the power supply to power the laser, absolutely include the resistor in the circuit, and do not turn the voltage regulator above 5 V!
+**Tip:** The image produced by the diffraction of a thin wire is the same as that produced by a slit of width $d$. The tungsten wire available does not have the same diameter as the one found in 6 V bulbs. Use only the left part of the power supply to power the laser; be sure to include the resistor in the circuit; and do not turn the voltage regulator beyond 5 V!
+
+**Topic:** [[Wave Optics]], [[Geometric Optics]]
+**Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Error Propagation (metodo)|Error Propagation]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Error Propagation (competenza)|Error Propagation]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Wire (object)|Wire]], [[Slit (object)|Slit]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1wbAScsKOe4ZIMxK1dwbK2iNB77XBmRUX/view)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Svizzera 2018 — Quesito 2" data-tags="kg/prova,paese/Svizzera,comp/Svizze,object/wire,object/resistor"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Svizzera 2018 — Quesito 2" data-tags="kg/prova,paese/Svizzera,comp/Svizze,object/wire,object/resistor,topic/circuits,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -59,15 +65,21 @@ Determina in modo più accurato possibile la resistenza del filamento nella lamp
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Problem 2: Determine the cold filament resistance (total 10 points)**
+**Exercise 2: Determine the cold-filament resistance (total 10 points)**
 
-Determine as accurately as possible the resistance of the filament in lamp $R$ at room temperature. Sketch the circuit diagram used to measure the resistance. Then calculate the length of the filament $l$. For this purpose, use a filament diameter of $d = 50\ \mu\text{m} \pm 1\ \mu\text{m}$ in all the following exercises. From your measurements, determine the resulting uncertainty for $R$ and finally also for $l$.
+Determine, as accurately as possible, the resistance of the filament in the light bulb $R$ at room temperature. Sketch the circuit diagram used to measure the resistance. Then calculate the length of the filament $l$. To this end, use a filament diameter of $d = 50\ \mu\text{m} \pm 1\ \mu\text{m}$ in all of the following exercises. From your measurements, determine the resulting uncertainty for $R$ and finally also for $l$.
 
-> **Hint:** Avoid measuring the filament resistance directly with the ohmmeter—this would yield no meaningful result! The resistance of the connecting wires may be neglected.
+**Tip:** Avoid measuring the filament resistance directly with an ohmmeter—this will yield no reading! The resistance of the conducting wires can be neglected.
+
+**Topic:** [[Circuits]], [[Electromagnetism]]
+**Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Error Propagation (metodo)|Error Propagation]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Error Propagation (competenza)|Error Propagation]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Wire (object)|Wire]], [[Resistor (object)|Resistor]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1wbAScsKOe4ZIMxK1dwbK2iNB77XBmRUX/view)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Svizzera 2018 — Quesito 3" data-tags="kg/prova,paese/Svizzera,comp/Svizze,object/wire,object/resistor"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Svizzera 2018 — Quesito 3" data-tags="kg/prova,paese/Svizzera,comp/Svizze,object/wire,object/resistor,topic/circuits,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -88,15 +100,21 @@ Esegui delle misure con lo scopo di disegnare la curva caratteristica per il rap
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Problem 3: Characterization of the current-voltage relationship for the filament (total 12 points)**
+**Exercise 3: Characterization of the Current-Voltage Relationship for the Filament (Total 12 Points)**
 
-Perform measurements aiming to draw the characteristic curve of the current-voltage relationship for the filament of the light bulb. Choose the voltage range from $0\ \text{V}$ up to the point when the bulb burns out. Sketch the circuit diagram for measuring current and voltage. Determine the maximum temperature reached by the filament, just before it melts.
+Take measurements in order to plot the current-voltage characteristic curve for the lamp filament. Choose the voltage range from $0\ \text{V}$ up to the moment the lamp burns out. Sketch the circuit diagram for measuring current and voltage. Determine the maximum temperature reached by the filament just before it melts.
 
-> **Hint:** You have only three bulbs available! The bulbs can be considered identical.
+**Tip:** You only have three light bulbs available! The light bulbs can be considered identical.
+
+**Topic:** [[Circuits]], [[Thermodynamics]]
+**Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
+**Objects:** [[Wire (object)|Wire]], [[Resistor (object)|Resistor]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1wbAScsKOe4ZIMxK1dwbK2iNB77XBmRUX/view)
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Svizzera 2018 — Quesito 4" data-tags="kg/prova,paese/Svizzera,comp/Svizze,object/wire"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Svizzera 2018 — Quesito 4" data-tags="kg/prova,paese/Svizzera,comp/Svizze,object/wire,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -119,10 +137,16 @@ Usa le misure precedenti per determinare l'emissività $k$ del filamento nella l
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Problem 4: Determination of the filament's emissivity (total 17 points)**
+**Exercise 4: Determination of the Filament Emissivity (Total 17 Points)**
 
-Assume that all energy emitted by the filament occurs in the form of radiation. Furthermore, the incandescent filament may be considered a "gray body," meaning its emissivity $k$ does not depend on the emitted wavelength. Under these assumptions, the Stefan-Boltzmann law (see Chapter 2) can be applied to derive the emitted power $P$:
+We assume that all the energy emitted by the filament is in the form of radiation. Furthermore, the incandescent filament can be regarded as a "gray body" in the sense that its emissivity $k$ does not depend on the wavelength of the radiation emitted. On these premises, the Stefan-Boltzmann law (see Chapter 2) can be applied to derive the emitted power $P$:
 
 $$P = A \cdot k \cdot \sigma \cdot T^4$$
 
-Use the previous measurements to determine the emissivity $k$ of the filament in the lamp as a function of temperature, and represent the result graphically. Discuss extensively the relationship visible in the graph.
+Use the previous measurements to determine the emissivity $k$ of the filament in the light bulb as a function of temperature, and plot the result on a graph. Discuss in detail the relationship evident from the graph.
+
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Wire (object)|Wire]]
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1wbAScsKOe4ZIMxK1dwbK2iNB77XBmRUX/view)

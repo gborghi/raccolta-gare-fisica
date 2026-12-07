@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="BPhO 2010 — Quesito 2" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/mirror,object/prism"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="BPhO 2010 — Quesito 2" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/mirror,object/prism,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -53,29 +53,29 @@ tags:
 
 <div class="qlang-split" data-lang="it"></div>
 
-**(a)** Un blocco di vetro misura 5,0 cm × 5,0 cm × 8,0 cm. Quando il blocco si trova su una delle sue facce più piccole, e visto direttamente dall'alto, sembra essere un cubo. Determinare l'indice di rifrazione del blocco. [2]
+**(a)** Un parallelepipedo di vetro misura 5,0 cm × 5,0 cm × 8,0 cm. Quando il parallelepipedo poggia su una delle sue facce più piccole e viene osservato direttamente dall'alto, sembra un cubo. Determina l'indice di rifrazione del parallelepipedo. [2]
 
-**(b)** Un piano, inclinato, specchio si trova al fondo di un lungo serbatoio a fondo piatto contenente acqua. Lo specchio fa un angolo di 10° con l'orizzontale (Figura 2.b). Un raggio stretto di luce monocromatica cade sulla superficie dell'acqua ad un angolo di incidenza $\theta$. Se l'indice di rifrazione dell'acqua è $4/3$, determinare il valore massimo di $\theta$ per il quale la luce, dopo il riflesso dallo specchio, emergerà dalla superficie superiore dell'acqua. L'angolo SCO è indicato da $\phi$. L'OX è normale per lo specchio. [6]
+**(b)** Uno specchio piano e inclinato si trova sul fondo di una lunga vasca dal fondo piatto contenente acqua. Lo specchio forma un angolo di 10° con l'orizzontale (Figura 2.b). Un fascio stretto di luce monocromatica incide sulla superficie dell'acqua con un angolo di incidenza $\theta$. Se l'indice di rifrazione dell'acqua è $4/3$, determinare il valore massimo di $\theta$ per cui la luce, dopo la riflessione sullo specchio, uscirebbe dalla superficie superiore dell'acqua. L'angolo SCO è indicato con $\phi$. OX è perpendicolare allo specchio. [6]
 
-**(c)** La figura 2.c mostra la sezione trasversale di un prisma di vetro, indice di rifrazione $n$, con gli angoli indicati che mostrano un raggio di luce che lo attraversa. OS è perpendicolare a EF.
+**(c)** La Figura 2.c mostra la sezione trasversale di un prisma di vetro, con indice di rifrazione $n$, e gli angoli indicati mostrano un raggio di luce che lo attraversa. OS è perpendicolare a EF.
 
-(i) Angolo espresso BOC in termini di $\theta$.
+(i) Esprimi l'angolo BOC in funzione di $\theta$.
 
-(ii) Determinare l'angolo $\phi$ in termini di $\theta$.
+(ii) Determina l'angolo $\phi$ in funzione di $\theta$.
 
-(iii) Per quale valore di $\theta$ è $\theta = \phi$? Qual è la condizione che questo impone a $n$ se la riflessione interna totale si verifica a O?
+(iii) Per quale valore di $\theta$ si ha $\theta = \phi$? Quale condizione ciò impone a $n$ se in O si verifica la riflessione interna totale?
 
-(iv) Qual è l'angolo tra il raggi incidentale e quelli emergenti quando $\theta = \phi$? [10]
+(iv) Qual è l'angolo tra il raggio incidente e il raggio emergente quando $\theta = \phi$? [10]
 
-Perché, di notte, le immagini di luci riflesse da un fiume sono allungate? [2]
+**(d)** Perché, di notte, le immagini delle luci riflesse da un fiume appaiono allungate? [2]
 
 <!--fig:start-->
 ![[_attachments/BPhO_Paper2_2010_S2/BPhO_Paper2_2010_S2_p2_f1.png]]
-*L'ospetto inclinato nel serbatoio d'acqua*
+*Specchio inclinato nel serbatoio d'acqua*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/BPhO_Paper2_2010_S2/BPhO_Paper2_2010_S2_p2_f2.png]]
-*Cosco di raggi di sezione trasversale del prisma di vetro*
+*Percorso dei raggi nella sezione trasversale di un prisma di vetro*
 <!--fig:end-->
 
 **Topic:** [[Geometric Optics]]
@@ -86,7 +86,7 @@ Perché, di notte, le immagini di luci riflesse da un fiume sono allungate? [2]
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="BPhO 2010 — Quesito 3" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/wire,object/rod"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="BPhO 2010 — Quesito 3" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/wire,object/rod,topic/elasticity-e-materials,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -129,7 +129,7 @@ Un uomo di massa 90 kg inizia a salire una scala di 4,0 m di massa 10 kg. La sca
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="BPhO 2010 — Quesito 4" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/spring,object/block"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="BPhO 2010 — Quesito 4" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/spring,object/block,topic/oscillations-e-waves,topic/conservation-of-momentum,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -156,17 +156,17 @@ A weight of mass $M$ hangs from the end of a light vertical spring that is attac
 
 <div class="qlang-split" data-lang="it"></div>
 
-Un peso di massa $M$ è appeso all'estremità di una leggera molla verticale che è collegata, nella sua parte superiore, a un supporto rigido. Quando è in equilibrio, la molla ha un'estensione $x_1$. La frequenza angolare naturale del sistema è $\omega$.
+Un peso di massa $M$ pende dall'estremità di una molla verticale leggera, la quale è fissata, all'estremità superiore, a un supporto rigido. In condizioni di equilibrio, la molla presenta un allungamento di $x_1$. La frequenza angolare naturale del sistema è $\omega$.
 
-(i) Determina $x_1$ in termini di $\omega$. [2]
+(i) Determina $x_1$ in funzione di $\omega$. [2]
 
-(ii) La massa vibra circa la sua posizione di equilibrio, la molla con un'estensione $(x_1 + x)$ al tempo $t$. Ottenere un'espressione per l'energia potenziale totale, $V$, del sistema. La forza di gravità della massa deve essere calcolata al punto zero dell'estensione di equilibrio, $x_1$. [3]
+(ii) La massa oscilla attorno alla propria posizione di equilibrio, con la molla che presenta una dilatazione di $(x_1 + x)$ al tempo $t$. Si determini un'espressione per l'energia potenziale totale, $V$, del sistema. Lo zero dell'energia potenziale gravitazionale della massa va assunto alla dilatazione di equilibrio, $x_1$. [3]
 
-(iii) Se l'ampiezza del movimento è $A_1$, determinare l'energia cinetica massima, $T_1$, della massa e l'energia totale, $E_1$, del sistema. [2]
+(iii) Se l'ampiezza del moto è $A_1$, determina l'energia cinetica massima, $T_1$, della massa e l'energia totale, $E_1$, del sistema. [2]
 
-(iv) La massa colpisce elasticamente con un corpo stazionario di massa $M/2$ a $x = 0$. Determinare la nuova velocità, $v_2$, dopo la collisione e l'ampiezza, $A_2$, del movimento della massa $M$. [5]
+(iv) La massa collide elasticamente con un corpo fermo di massa $M/2$ in $x = 0$. Determinare la nuova velocità, $v_2$, dopo la collisione e l'ampiezza, $A_2$, del moto della massa $M$. [5]
 
-(v) Se nelle lettere (iv) le masse si fondono, determinare la nuova posizione di equilibrio, $x_2$, e la nuova ampiezza, $A_2$, in termini di $A_1$. [8]
+(v) Se in (iv) le masse si uniscono, determinare la nuova posizione di equilibrio, $x_2$, e la nuova ampiezza, $A_2$, in funzione di $A_1$. [8]
 
 **Topic:** [[Oscillations & Waves]], [[Conservation of Momentum]], [[Conservation of Energy]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -176,7 +176,7 @@ Un peso di massa $M$ è appeso all'estremità di una leggera molla verticale che
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="BPhO 2010 — Quesito 5" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/capacitor,object/resistor"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="BPhO 2010 — Quesito 5" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/capacitor,object/resistor,topic/circuits,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -222,35 +222,35 @@ If the a.c. supply is replaced by a square wave supply of the same frequency and
 
 <div class="qlang-split" data-lang="it"></div>
 
-**(a)** Due condensatori, di capacità $2.0\ \mu$F e $4.0\ \mu$F, hanno ciascuna una carica di $120\ \mu$C. Le placche positive sono ora collegate tra loro, così come le placche negative. Calcola:
+**(a)** Due condensatori, con capacità rispettivamente pari a $2.0\ \mu$F e $4.0\ \mu$F, vengono ciascuno caricati con una carica di $120\ \mu$C. Le placche positive vengono ora collegate tra loro, così come le placche negative. Calcolare:
 
-- la nuova differenza di potenziale tra le piastre dei condensatori
+(i) la nuova differenza di potenziale tra le placche dei condensatori
 
-- la variazione dell'energia. Spiega questo cambiamento di energia. [6]
+(ii) la variazione di energia. Spiega questa variazione di energia. [6]
 
-**(b)** Tutte le resistenze del circuito di cui alla figura 5.b hanno resistenza $R$. La differenza potenziale tra AB è $V$ e le correnti nei bracci sono $i_1, i_2, \dots, i_6$, come indicato.
+**(b)** Tutti i resistori del circuito in Figura 5.b hanno una resistenza di $R$. La differenza di potenziale ai capi di AB è $V$ e le correnti nei rami sono $i_1, i_2, \dots, i_6$, come indicato.
 
-(i) Come si alterano le correnti se $V$ viene invertito? Date le relazioni tra le correnti confrontando i circuiti nelle due situazioni; $V$ e $-V$.
+(i) In che modo vengono modificate le correnti se $V$ viene invertita? Indica le relazioni tra le correnti confrontando i circuiti nelle due situazioni; $V$ e $-V$.
 
-- Riduzione delle correnti in termini di $V$ e $R$.
+(ii) Deduci le correnti in termini di $V$ e $R$.
 
-(iii) Determinare la resistenza in AB. [7]
+(iii) Determina la resistenza tra A e B. [7]
 
-**(c)** Il circuito di cui alla figura 5.c ha un condensatore C, con capacità $50\ \mu$F, un diodo e una resistenza $R$. È usato per rettificare un a.c. una corrente di frequenza 50 Hz e una tensione di picco a picco di 20 V. $R$ può avere i valori di $10\ \text{k}\Omega$ o $100\ \Omega$. In ogni caso:
+**(c)** Il circuito della Figura 5.c presenta un condensatore C, con capacità $50\ \mu$ F, un diodo e una resistenza $R$. Viene utilizzato per raddrizzare una alimentazione a corrente alternata con frequenza di 50 Hz e tensione picco-picco di 20 V. $R$ può assumere i valori $10\ \text{k}\Omega$ o $100\ \Omega$. In ciascun caso:
 
-- determinare la costante temporale del circuito
+(i) determinare la costante di tempo del circuito
 
-- disegnare le forme d'onda di tensione su $R$
+(ii) tracciare gli andamenti della tensione ai capi di $R$
 
-Se l' aria condizionata la fornitura è sostituita da una fornitura a onde quadrate della stessa frequenza e ampiezza, determinare la maggiore variazione frazionaria della tensione attraverso $R$ per il circuito con resistore $10\ \text{k}\Omega$. [7]
+Se l'alimentazione in corrente alternata viene sostituita da un'alimentazione a onda quadra della stessa frequenza e ampiezza, determinare la massima variazione frazionaria della tensione ai capi di $R$ per il circuito con la resistenza $10\ \text{k}\Omega$. [7]
 
 <!--fig:start-->
 ![[_attachments/BPhO_Paper2_2010_S2/BPhO_Paper2_2010_S2_p5_f3.png]]
-*Circuito di ponte a sei resistori AB*
+*Circuito a ponte con sei resistori AB*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/BPhO_Paper2_2010_S2/BPhO_Paper2_2010_S2_p5_f4.png]]
-*circuito RC del retticatore a mezza onda *
+*Circuito RC del raddrizzatore a semionda*
 <!--fig:end-->
 
 **Topic:** [[Circuits]], [[Electrostatics]]
@@ -261,7 +261,7 @@ Se l' aria condizionata la fornitura è sostituita da una fornitura a onde quadr
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="BPhO 2010 — Quesito 6" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="BPhO 2010 — Quesito 6" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -297,25 +297,25 @@ Two loud speakers, A and B, are mounted at ground level, a distance $2d = 50.0$ 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Due altoparlanti a forte voce, A e B, sono montati a livello del suolo, a distanza di $2d = 50.0$ cm, e sono collegati in parallelo alla uscita di un amplificatore, alimentato da un oscillatore a frequenza variabile. Un osservatore, anche a livello del suolo, si trova al punto R a 1,20 km dalla linea che collega gli altoparlanti e a 1,20 km dal bisettore perpendicolare di AB a O. $OR = D$, figura 6.1. L'oscillato è regolato in modo che la sua frequenza, $f$, salire linealmente con il tempo, a 10 Hz al secondo rispetto a $f = 0$ al tempo $t = 0$. Il suono udito dall'osservatore scende al minimo per la prima volta quando $t = 52.2$ s.
+Due altoparlanti, A e B, sono montati a livello del suolo, a una distanza di $2d = 50.0$ cm l'uno dall'altro, e sono collegati in parallelo all'uscita di un amplificatore alimentato da un oscillatore a frequenza variabile. Un osservatore, anch'egli a livello del suolo, si trova nel punto R, che dista 1,20 km dalla retta che congiunge gli altoparlanti e 1,20 km dalla mediatrice di AB nel punto O. $OR = D$, Figura 6.1. L'oscillatore viene regolato in modo che la sua frequenza, $f$, aumenti linearmente nel tempo, a 10 Hz al secondo, a partire da $f = 0$ al tempo $t = 0$. Il suono percepito dall'osservatore raggiunge il suo primo minimo quando $t = 52.2$ s.
 
-**(a)** Ottieni un'espressione per il tempo impiegato dal suono, velocità $c_s$, per raggiungere R da:
-
-(i) A (ii) B [4]
-
-**(b)** Trova un'espressione per la frequenza del suono che raggiunge R al tempo $t$ da:
+**(a)** Ottenere un'espressione per il tempo impiegato dal suono, con velocità $c_s$, per raggiungere R da:
 
 (i) A (ii) B [4]
 
-**(c)** Poiché $D$ è molto maggiore di $d$, le frequenze di (b) sono approssimativamente uguali. Indicare il valore e l'accuratezza della frequenza "comune". [4]
+**(b)** Trova un'espressione per la frequenza del suono che raggiunge R al tempo $t$ a partire da:
 
-**(d)** Riduce un'espressione per la lunghezza d'onda del suono che raggiunge R. [1]
+(i) A (ii) B [4]
 
-**(e)** Calcolare la velocità del suono, $c_s$. [7]
+**(c)** Poiché $D$ è molto maggiore di $d$, le frequenze indicate in (b) sono approssimativamente uguali. Fornire un'espressione per il valore e la precisione della frequenza 'comune'. [4]
+
+**(d)** Deduci un'espressione per la lunghezza d'onda del suono che raggiunge R. [1]
+
+**(e)** Calcola la velocità del suono, $c_s$. [7]
 
 <!--fig:start-->
 ![[_attachments/BPhO_Paper2_2010_S2/BPhO_Paper2_2010_S2_p6_f5.png]]
-*Geometria del altoparlante R a 45 gradi*
+*Geometria dell'altoparlante R a 45 gradi*
 <!--fig:end-->
 
 **Topic:** [[Oscillations & Waves]]
@@ -326,7 +326,7 @@ Due altoparlanti a forte voce, A e B, sono montati a livello del suolo, a distan
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="BPhO 2010 — Quesito 7" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/nucleus,object/piston"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="BPhO 2010 — Quesito 7" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/nucleus,object/piston,topic/nuclear-e-particle-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 

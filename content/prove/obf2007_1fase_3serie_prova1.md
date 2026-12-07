@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2007 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/pendulum"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2007 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/pendulum,topic/newtonian-mechanics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -144,23 +144,19 @@ preservação da natureza.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quesito 1
+Domanda 1
 
-Dopo aver letto il testo sopra due studenti hanno discusso su ciò che avevano capito e hanno avuto il seguente dialogo:
+Dopo aver letto il testo sopra, due alunni hanno iniziato a discutere di ciò che avevano capito e hanno avuto il seguente dialogo:
 
-I) – Ho capito che il motore ibrido è una composizione di tre motori. Il movimento iniziale è prodotto dal motore elettromagnetico e il MCI ha anche il ruolo di ricaricare le batterie.
+I) – Ho capito che il motore ibrido è una combinazione di tre motori. Il movimento iniziale è prodotto dal motore elettromagnetico, e il MCI ha anche il compito di ricaricare le batterie.
 
-II) – Mi è piaciuto quello che ho letto, soprattutto quello che dicono gli ingegneri della Toyota, che questa auto consuma solo un litro di benzina ogni 42,5 km.
+II) – Mi è piaciuto ciò che ho letto, soprattutto quanto dicono gli ingegneri di Toyota, cioè che questa auto consuma solo un litro di benzina ogni 42,5 km.
 
-III) – Non è vero. Il valore corretto, secondo gli ingegneri della
-Toyota, è che la
-Prius fa, in media,
-25 km con un litro di benzina.
+III) – Non è vero. Secondo gli ingegneri di Toyota, il valore corretto è che la Prius percorre in media 25 km con un litro di benzina.
 
-IV) – Perché il
-MCI entra in azione solo a 7,5 m/s
+IV) – Perché l'MCI entra in azione solo a 7,5 m/s
 
-Possiamo dire delle tre affermazioni sopra che:
+Riguardo alle tre affermazioni sopra, possiamo dire che:
 
 - **A.** Solo le affermazioni I e IV sono corrette.
 - **B.** Le affermazioni I, II e IV sono corrette.
@@ -168,75 +164,61 @@ Possiamo dire delle tre affermazioni sopra che:
 - **D.** Solo le affermazioni I e II sono corrette.
 - **E.** Le affermazioni I e III sono corrette.
 
-Osservando la discussione e l'interesse degli studenti per l'argomento automobili, di Fisica e, soprattutto, di economia di carburante, il professore ha consegnato, per integrare, un secondo testo:
-Testo 2
+Osservando la discussione e l'interesse degli studenti per l'argomento delle automobili, della Fisica e, soprattutto, dell'economia del carburante, l'insegnante ha consegnato, a titolo complementare, un secondo testo: Testo 2
 
-Dopo il lancio di questo veicolo, che in parte coincide con l'aumento improvviso del prezzo dei carburanti, la prospettiva di declino della produzione di petrolio e, infine, la questione dell'effetto serra, si è verificato un cambiamento di atteggiamento da parte di alcuni automobilisti.
-Hanno iniziato a guidare in modo da sfruttare maggiormente il carburante.
-Hanno messo, quindi, nella
-Internet (http://www.metrompg.com/posts/pulse-and-glide.htm)
-un grafico della velocità in funzione del tempo di un'automobile
-PRIUS.
-Si osserva, nel grafico sopra, una velocità di
-15 m/s, al fine di risparmiare carburante, accelera l'automobile dolcemente all'inizio e poi con più forza fino a raggiungere la velocità massima di 20 m/s. Subito dopo, toglie il piede dall'acceleratore, sempre in modo gentile, ma l'automobile non resta nello stato che molti guidatori esperti chiamano "in folle", a causa dell'esistenza di un sistema di trasmissione, chiamato planetario (visto nella figura del motore multiplo ibrido).
-L'attrito dell'automobile con l'aria, cioè la sensazione di vento sulle mani quando l'auto è in movimento, e l'attrito dissipativo del pneumatico con il suolo, e non la forza di richiamo, fanno sì che la velocità diminuisca. In questa fase il MCI resta inattivo e il guidatore, nell'osservare di aver raggiunto la velocità di 15 m/s, torna ad accelerare, all'inizio più dolcemente, per un nuovo ciclo che gli utenti del modello Prius chiamano "pulse and glide" e che possiamo tradurre con "accelerare e navigare".
-Si noti inoltre che il grafico è simile a quello di una particella che compie un Moto Armonico Semplice (MHS) e, come già sappiamo, il MHS è la descrizione del moto di un pendolo attorno alla sua posizione di equilibrio (si veda la figura complementare alla prima).
-Tuttavia, questo confronto si riduce soltanto al grafico, poiché nel moto pendolare esiste una forza di richiamo, la quale fa sì che avvenga un movimento avanti e indietro attorno al punto di equilibrio, quando solleviamo un po' l'altezza del pendolo.
-Questo processo sembra essere un'applicazione in un contesto più ampio di quanto dovrebbe essere insegnato nelle autoscuole, nelle quali l'istruttore dovrebbe dire che, per guidare in modo economico, l'automobile deve essere ben equilibrata. Per esempio, quando l'auto è parcheggiata il peso deve essere ben distribuito sul
+Dopo il lancio di questo veicolo, che in parte coincide con un improvviso aumento del prezzo dei carburanti, con la prospettiva di un calo della produzione di petrolio e, infine, con la questione dell'effetto serra, alcuni automobilisti hanno cambiato atteggiamento. Hanno iniziato a guidare in modo da sfruttare meglio il carburante. Hanno quindi pubblicato su Internet (http://www.metrompg.com/posts/pulse-and-glide.htm) un grafico velocità vs tempo di un'automobile PRIUS. Nel grafico sopra si osserva una velocità di 15 m/s; al fine di risparmiare carburante, all'inizio si accelera dolcemente e poi con maggiore vigore fino a raggiungere la velocità massima di 20 m/s. Successivamente si toglie il piede dall'acceleratore, sempre con delicatezza, ma l'automobile non rimane nello stato che molti automobilisti esperti chiamano "folle", a causa dell'esistenza di un sistema di trasmissione detto planetario (visibile nella figura del motore ibrido multiplo). L'attrito dell'automobile con l'aria, cioè la sensazione di vento sulle mani quando l'auto è in movimento, e l'attrito dissipativo del pneumatico con il suolo, e non la forza restauradrice, fanno sì che la velocità diminuisca. In questa fase l'MCI rimane inattivo e l'automobilista, osservando di aver raggiunto la velocità di 15 m/s, ricomincia ad accelerare, all'inizio più dolcemente, per un nuovo ciclo che gli utenti del modello Prius denominano "pulse and glide" e che possiamo tradurre con "accelerare e planare". Si noti inoltre che il grafico è simile a quello di una particella che compie un Movimento Armonico Semplice (MHS) e, come già sappiamo, l'MHS descrive il moto di un pendolo attorno alla sua posizione di equilibrio (vedi la figura complementare alla prima). Tuttavia, questo confronto si limita al grafico, poiché nel moto pendolare esiste una forza restauradrice che fa sì che, sollevando un po' l'altezza del pendolo, si verifichi un moto alternato attorno al punto di equilibrio. Questo processo sembra essere un'applicazione in un contesto più ampio di quanto dovrebbe essere insegnato nelle autoscuole, dove l'istruttore dovrebbe dire che, per guidare in modo economico, l'automobile deve essere ben bilanciata. Per esempio, quando l'auto è parcheggiata, il peso deve essere ben distribuito per
 
-telaio sui quattro pneumatici. L'automobile BMW 325i Touring, secondo le specifiche dei costruttori, ha circa "15.000 N di peso, distribuito vicino all'ideale del 50% all'anteriore e 50% al posteriore (con serbatoio vuoto si aggira intorno a 53/47, affinché, una volta rifornita, non vi sia squilibrio)". Nel caso della Prius, con 12.000 N, questo rapporto è di 60/40, che è un'ovvia svantaggio per il risparmio di carburante.
-Questo peso deve rimanere ben distribuito in una situazione dinamica. L'automobile, quando viene frenata, subisce un trasferimento di peso, dalla parte posteriore a quella anteriore, cioè uno squilibrio momentaneo, come possiamo osservare nella figura sottostante. Il trasferimento di peso avviene anche quando acceleriamo o quando affrontiamo una curva. Uno studente più inquisitivo chiederà come possa esserci un trasferimento di peso, se tutte le parti che formano l'automobile sono fisse. Possiamo rispondere, in sintesi, che esso avviene a causa dell'azione dell'inerzia e dell'attrito dei pneumatici sul Centro di Gravità (CG) dell'automobile, indicata anch'essa nella figura sottostante. Così, vi è stato un trasferimento virtuale di peso e in questo contesto è interessante menzionare che la buona comprensione delle Leggi di Newton fornisce una buona guidabilità e un risparmio di carburante.
+Appoggio sui quattro pneumatici. L'automobile BMW 325i Touring, secondo le specifiche dei costruttori, ha un peso di circa "15.000 N, distribuito in modo prossimo all'ideale del 50% sull'avantreno e del 50% sul retrotreno (con il serbatoio vuoto si attesta intorno al 53/47, così che, quando viene rifornita, non vi sia squilibrio)". Nel caso della Prius, con 12.000 N, questo rapporto è di 60/40, il che rappresenta un evidente svantaggio per l'economia di carburante. Questo peso deve rimanere ben distribuito in condizioni dinamiche. Quando l'automobile viene frenata, subisce un trasferimento di peso dalla parte posteriore a quella anteriore, ossia uno squilibrio momentaneo, come possiamo osservare nella figura sottostante. Il trasferimento di peso si verifica anche quando si accelera o si percorre una curva. Uno studente più curioso chiederà come possa esserci un trasferimento di peso, se tutte le parti che compongono l'automobile sono fisse. Possiamo rispondere, in sintesi, che esso avviene a causa dell'azione dell'inerzia e dell'attrito dei pneumatici sul centro di gravità (CG) dell'automobile, indicato anch'esso nella figura sottostante. Pertanto, vi è stato un trasferimento virtuale di peso e, in questo contesto, è interessante menzionare che una buona comprensione delle leggi di Newton garantisce una buona manovrabilità e un'economia di carburante.
 
-L'applicazione di queste e altre leggi della natura in situazioni diverse fornirà al futuro guidatore una guida più piacevole e un contributo alla preservazione della natura.
+L'applicazione di queste e di altre leggi della natura in diverse situazioni renderà la guida più piacevole per il futuro conducente e contribuirà alla conservazione della natura.
+
+**Topic:** [[Newtonian Mechanics]], [[Oscillations & Waves]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Pendulum (object)|Pendulum]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1sS1CEQSTzrVV4j0vpLhcE2jmnd9KEOJP/view)
+**Risposta:** **A**
 
 <div class="qlang-split" data-lang="en"></div>
 
 Question 1
 
-After reading the text above, two students began discussing what they had understood and had the following dialogue:
+After reading the text above, two students started discussing what they had understood and engaged in the following dialogue:
 
-I) – I understood that the hybrid engine is a combination of three engines. The initial movement is produced by the electromagnetic engine and the ICE also has the role of recharging the batteries.
+I) – I understood that the hybrid motor is a combination of three motors. The initial movement is produced by the electromagnetic motor, and the MCI also serves to recharge the batteries.
 
-II) – I liked what I read, especially what the Toyota engineers say, that this car consumes only one liter of gasoline every 42.5 km.
+II) – I liked what I read, especially what Toyota engineers say—that this car uses only one liter of petrol per 42.5 km.
 
-III) – That is not true. The correct value, according to the Toyota engineers, is that the
-Prius does, on average,
-25 km with one liter of gasoline.
+III) – That's not true. According to Toyota engineers, the correct figure is that the Prius averages 25 km per litre of petrol.
 
-IV) – Because the
-ICE only comes into action at 7.5 m/s
+IV) – Because the MCI only comes into effect at 7.5 m/s
 
-We can say about the three statements above that:
+We can say of the three statements above that:
 
 - **A.** Only statements I and IV are correct.
-- **B.** Statements I, II and IV are correct.
+- **B.** Statements I, II, and IV are correct.
 - **C.** Only statement III is correct.
 - **D.** Only statements I and II are correct.
 - **E.** Statements I and III are correct.
 
-Observing the discussion and the students' interest in the subject of automobiles, Physics and, mainly, fuel economy, the teacher handed out, to complement it, a second text:
-Text 2
+Noting the students' discussion and interest in the topic of automobiles, physics, and especially fuel economy, the teacher handed out a second text to supplement the material: Text 2
 
-After the launch of this vehicle, which in part coincides with the sudden increase in fuel prices, the prospect of declining oil production and, finally, the issue of the greenhouse effect, there was a change in attitude on the part of some drivers.
-They began to drive in such a way as to make better use of fuel.
-They then placed, in the
-Internet (http://www.metrompg.com/posts/pulse-and-glide.htm)
-a graph of speed vs. time of a PRIUS car.
-It can be observed, in the graph above, a speed of
-15 m/s, aiming to save fuel, accelerates the car gently at first and then more strongly until reaching the maximum speed of 20 m/s. Then, the driver takes their foot off the accelerator, always gently, but the car does not enter the state that many experienced drivers call "coasting", due to the existence of a transmission system, called planetary (seen in the figure of the multiple hybrid engine).
-The friction of the car with the air, that is, the sensation of wind on the hands when the car is in motion, and the dissipative friction of the tire with the ground, and not the restoring force, cause the speed to decrease. In this phase the MCI becomes inactive and the driver, upon observing that the speed of 15 m/s has been reached, accelerates again, more gently at first, for a new cycle that users of the Prius model call "pulse and glide" and which we can translate as "accelerate and glide".
-Note also that the graph is similar to that of a particle performing Simple Harmonic Motion (SHM) and, as we already know, SHM is the description of the motion of a pendulum around its equilibrium position (see the figure complementary to the first).
-However, this comparison boils down only to the graph, since in pendulum motion there is a restoring force, which causes a back-and-forth motion around the equilibrium point when we raise the height of the pendulum slightly.
-This process seems to be an application in a broader context than should be taught in driving schools, in which the instructor should say that, in order to drive economically, the car must be well balanced. For example, when the car is parked, the weight must be well distributed by the
+After the launch of this vehicle—which partly coincided with a sudden rise in fuel prices—the prospect of declining oil production and, finally, the issue of the greenhouse effect led to a shift in attitude among some drivers. They began driving in such a way as to make better use of fuel. They then posted on the Internet (http://www.metrompg.com/posts/pulse-and-glide.htm) a speed-versus-time graph for a PRIUS car. In the graph above, at a speed of 15 m/s, with the aim of saving fuel, the car is accelerated gently at first and then more forcefully until it reaches the maximum speed of 20 m/s. Next, the driver lifts their foot off the accelerator, always gently, but the car does not enter the state that many experienced drivers call "coasting," owing to the existence of a transmission system known as a planetary gear system (seen in the figure of the multiple hybrid engine). The car's friction with the air—that is, the sensation of wind on the hands when the car is in motion—and the dissipative friction of the tire with the ground, rather than the restoring force, cause the speed to decrease. At this stage, the MCI is inactive, and when the driver sees that the speed of 15 m/s has been reached, they accelerate again, at first more gently, for a new cycle that Prius users call "pulse and glide" and that we can translate as "accelerate and coast." Note also that the graph is similar to that of a particle undergoing Simple Harmonic Motion (SHM); as we already know, SHM describes the motion of a pendulum about its equilibrium position (see the figure supplementary to the first). However, this comparison is limited to the graph alone, since in pendulum motion there is a restoring force that causes back-and-forth motion about the equilibrium point when the pendulum is raised a little in height. This process seems to be an application in a broader context than what should be taught in driving schools, where the instructor should say that, in order to drive economically, the car must be well balanced. For example, when the car is parked, the weight must be well distributed across the
 
-chassis on the four tires. The BMW 325i Touring automobile, according to manufacturer specifications, has about “15,000 N of weight, distributed close to the ideal of 50% at the front and 50% at the rear (with an empty tank it is around 53/47, so that, when fueled, there is no imbalance)”. In the case of the Prius, with 12,000 N, this ratio is 60/40, which is an obvious disadvantage for fuel economy.
-This weight should remain well distributed in a dynamic situation. The automobile, when braked, undergoes a transfer of weight, from the rear to the front, that is, a momentary imbalance, as we can observe in the figure below. Weight transfer also occurs when we accelerate or when we take a curve. A more inquisitive student will ask how there can be a transfer of weight, if all the parts that make up the automobile are fixed. We can answer, briefly, that it occurs due to the action of inertia and the friction of the tires on the Center of Gravity (CG) of the automobile, also indicated in the figure below. Thus, there was a virtual transfer of weight and in this context it is interesting to mention that a good understanding of Newton's Laws provides good drivability and fuel economy.
+Chassis on all four tires. According to the manufacturers' specifications, the BMW 325i Touring has a weight of about "15,000 N, distributed close to the ideal 50% at the front and 50% at the rear (with an empty tank, it comes to around 53/47, so that when the tank is filled, there is no imbalance)". In the case of the Prius, with 12,000 N, this ratio is 60/40, which is an obvious disadvantage for fuel economy. This weight must remain well distributed in a dynamic situation. When the car is braked, it undergoes a weight transfer from the rear to the front—that is, a momentary imbalance—as we can see in the figure below. Weight transfer also occurs when we accelerate or when we take a curve. A more inquisitive student will ask how weight transfer can occur if all the parts that make up the car are fixed. We can briefly answer that it occurs due to the action of inertia and of tire friction on the car's Center of Gravity (CG), also indicated in the figure below. Thus, there was a virtual weight transfer, and in this context it is interesting to mention that a good understanding of Newton's Laws leads to good handling and fuel economy.
 
-The application of these and other laws of nature in different situations will provide the future driver with more pleasant driving and a contribution to the preservation of nature.
+The application of these and other laws of nature in different situations will provide the future driver with a more enjoyable drive and a contribution to the preservation of nature.
+
+**Topic:** [[Newtonian Mechanics]], [[Oscillations & Waves]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Pendulum (object)|Pendulum]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1sS1CEQSTzrVV4j0vpLhcE2jmnd9KEOJP/view)
+**Answer:** **A**
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2007 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2007 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics,topic/conservation-of-energy,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -301,34 +283,37 @@ Adaptado de (http://www.fueleconomy.gov/feg/atv.shtml
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quesito 2
+Domanda 2
 
-Dopo aver letto questo secondo testo, i due studenti hanno continuato il dialogo:
+Dopo aver letto questo secondo testo, i due studenti hanno proseguito il dialogo:
 
-I) – Eh sì, il MHS è un fenomeno naturale in cui esiste una forza richiamante e il Prius è più economico quando realizza un MHS.
+I) – Appunto, l'MHS è un fenomeno naturale in cui è presente una forza restauradrice, e il Prius è più economico quando effettua l'MHS.
 
 II) – Uno degli svantaggi è che pesa 7200 N davanti e 4800 N dietro.
 
-III) – E uno dei vantaggi dell'“accelerare e navigare” è che quando il MCI resta inattivo, la seconda Legge di
-Newton permette di mantenere l'equilibrio dinamico.
+III) – E uno dei vantaggi dell'“accelerare e navigare” è che, quando l'MCI diventa inattivo, la seconda legge di Newton consente di mantenere l'equilibrio dinamico.
 
-Possiamo dire delle quattro affermazioni che:
+Riguardo alle quattro affermazioni, possiamo dire che:
 
-- **A.** Tutte sono sbagliate.
-- **B.** La II e la III sono corrette.
+- **A.** Sono tutte sbagliate.
+- **B.** Le II e III sono corrette.
 - **C.** Solo la II è corretta.
-- **D.** La I e la II sono corrette.
-- **E.** Tutte sono corrette.
-Ora, una discussione su "efficienza energetica negli automobili".
+- **D.** A e II sono corrette.
+- **E.** Sono tutte corrette.
+Ora, una discussione sull'"efficienza energetica nelle automobili".
 
 Testo 3
 
-Si stima che di ogni 100 litri (l) (o 100%) di benzina immessi in un'automobile (vedi lo schema),
-il 62% sia usato nel MCI nel trasformare l'energia chimica della benzina in energia meccanica; il 17% sia perso nelle fermate ai semafori, negli ingorghi ecc. Così, sono rimasti il 21%. Di questo valore, il 2% è speso per l'aria condizionata, il motorino del tergicristallo, la radio ecc.;
-il 6% per l'attrito nei diversi tipi di trasmissione necessari per il movimento dell'automobile. Guardate che perdita! Di ogni 100 litri che acquistiamo solo 13 sono usati per far girare i pneumatici dell'automobile. Purtroppo, nemmeno tutta questa energia è usata, poiché il 4% è perso nell'attrito cinetico dei pneumatici con il suolo e il 2% per la resistenza dell'aria quando l'automobile si muove, restando solamente il 7% per il movimento dell'automobile. In questo modo, l'automobile macina in modo poco efficiente.
-Il valore del 17% può essere notevolmente ridotto dal modo di guidare e dal luogo, come strade, vie con poco traffico ecc.
+Si stima che, su ogni 100 litri (l) (o 100%) di benzina immessi in un'automobile (vedere lo schema), il 62% venga utilizzato nel motore a combustione interna per trasformare l'energia chimica della benzina in energia meccanica; il 17% va perduto durante le fermate agli semafori, negli ingorghi, ecc. Così, ne resta il 21%. Di tale valore, il 2% viene impiegato per l'aria condizionata, il motore dei tergicristalli, la radio, ecc.; il 6% per l'attrito nei diversi tipi di trasmissione necessari per far muovere l'automobile. Guardate che spreco! Su ogni 100 litri che acquistiamo, solo 13 vengono usati per far girare gli pneumatici dell'automobile. Purtroppo, non tutta questa energia viene utilizzata, poiché il 4% va perduto per l'attrito cinetico degli pneumatici con il suolo e il 2% per la resistenza dell'aria quando l'automobile si muove, cosicché per far muovere l'automobile resta solo il 7%. In questo modo, l'automobile funziona in modo poco efficiente. Il valore del 17% può essere ridotto considerevolmente in base al modo di guidare e al luogo, come strade, vie con poco traffico, ecc.
 
 Adattato da (http://www.fueleconomy.gov/feg/atv.shtml
+
+**Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]], [[Thermodynamics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1sS1CEQSTzrVV4j0vpLhcE2jmnd9KEOJP/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -336,33 +321,37 @@ Question 2
 
 After reading this second text, the two students continued the dialogue:
 
-I) – Well, SHM is a natural phenomenon where there is a restoring force and the Prius is more economical when it performs SHM.
+I) – Indeed, MHS is a natural phenomenon involving a restoring force, and the Prius is more economical when it performs MHS.
 
-II) – One of the disadvantages is that it weighs 7200 N at the front and 4800 N at the back.
+II) – One of the disadvantages is that it weighs 7200 N at the front and 4800 N at the rear.
 
-III) – And one of the advantages of "accelerate and glide" is that when the ICE is inactive, Newton's second law allows maintaining dynamic equilibrium.
+III) – And one of the advantages of "accelerate and cruise" is that when the MCI becomes inactive, Newton's second law makes it possible to maintain dynamic equilibrium.
 
-We can say of the four statements that:
+Regarding the four statements, we can say that:
 
-- **A.** All are wrong.
-- **B.** II and III are correct.
+- **A.** All of them are incorrect.
+- **B.** B and C are correct.
 - **C.** Only II is correct.
-- **D.** I and II are correct.
+- **D.** A and II are correct.
 - **E.** All are correct.
-Now, a discussion about "energy efficiency in automobiles".
+Now, a discussion on "energy efficiency in automobiles".
 
 Text 3
 
-It is estimated that out of every 100 liters (l) (or 100%) of gasoline put into an automobile (see the diagram),
-62% are used in the ICE when transforming the chemical energy of gasoline into mechanical energy; 17% are lost at traffic light stops, traffic jams, etc. Thus, 21% remained. Of this value, 2% are spent on air conditioning, windshield wiper motor, radio, etc.;
-6% on friction in the different types of transmission necessary for moving the automobile. See what a loss! Out of every 100 liters that we buy, only 13 are used to turn the automobile's tires. Unfortunately, not all of this energy is used, since 4% are lost in the kinetic friction of the tires with the ground and 2% to air resistance when the automobile moves, leaving only 7% for moving the automobile. In this way, the automobile performs inefficiently.
-The value of 17% can be greatly reduced by the way of driving and by the location, such as highways, streets with little traffic, etc.
+It is estimated that, of every 100 liters (l) (or 100%) of gasoline put into a car (see the diagram), 62% are used in the internal combustion engine when converting the chemical energy of gasoline into mechanical energy; 17% are lost during stops at traffic lights, in traffic jams, etc. Thus, 21% remain. Of this amount, 2% are spent on air conditioning, the windshield wiper motor, the radio, etc.; 6% are spent on friction in the different types of transmissions required to move the car. Just look at that loss! Of every 100 liters we buy, only 13 are used to make the car's tires turn. Unfortunately, not all of this energy is used, since 4% is lost to the kinetic friction between the tires and the ground and 2% is lost to air resistance when the car is moving, leaving only 7% for moving the car. In this way, the car operates in a rather inefficient manner. The 17% figure can be reduced considerably by the way one drives and by the location—such as on roads, on streets with light traffic, etc.
 
 Adapted from (http://www.fueleconomy.gov/feg/atv.shtml
 
+**Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]], [[Thermodynamics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1sS1CEQSTzrVV4j0vpLhcE2jmnd9KEOJP/view)
+**Answer:** **C**
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2007 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+
+<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2007 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -387,9 +376,7 @@ a) 13% b) 35 % c) 46% d) 7% e) 40 %
 
 Domanda 3
 
-Domanda: Qual è la percentuale di energia approssimativa
-che arriva alle ruote del veicolo ed è usato per il suo
-il movimento sull'asfalto?
+Domanda: Qual è la percentuale approssimativa di energia che arriva alle ruote del veicolo e viene utilizzata per il suo movimento sull'asfalto?
 
 a) 13% b) 35 % c) 46% d) 7% e) 40 %
 
@@ -401,11 +388,9 @@ a) 13% b) 35 % c) 46% d) 7% e) 40 %
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question No 3
+Question 3
 
-Question: What is the approximate percentage of energy
-which reaches the wheels of the vehicle and is used for its
-movement on the asphalt?
+I ask: What is the approximate percentage of energy that reaches the vehicle's wheels and is used to move the vehicle on asphalt?
 
 a) 13% b) 35 % c) 46% d) 7% e) 40 %
 
@@ -417,7 +402,7 @@ a) 13% b) 35 % c) 46% d) 7% e) 40 %
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2007 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2007 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -482,39 +467,47 @@ resistência do ar.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quesito 4
+Domanda 4
 
- Approssimando l'energia chimica contenuta in un litro di benzina a $30\times10^6$ J e considerando che un'automobile tipica di 1000 $\text{cm}^3$ (Uno Mille, per esempio)
-fa circa 15 km/l in strada, sapendo inoltre che solo il 13% dell'energia generata nel MCI va alle gomme, si chiede: qual è il valore della forza media esercitata dalle gomme sull'asfalto per mantenere l'automobile a velocità costante durante i 15 km?
+Avvicinandosi all'energia chimica contenuta in un litro di benzina, pari a $30\times10^6$ J, e considerando che un'automobile tipica da 1000 $\text{cm}^3$ (l'Uno Mille, per esempio) percorre circa 15 km/l su strada, sapendo inoltre che solo il 13% dell'energia generata nel MCI va alle gomme, si chiede: qual è il valore della forza media esercitata dalle gomme sull'asfalto per mantenere l'automobile a velocità costante durante i 15 km?
 
 a) 240 N b) 450 N c) 585 N d) 260 N e) 390 N
 
 Testo 4
 
- La seconda legge di Newton, applicata alle principali forze che agiscono sull'automobile, è espressa, per il caso unidimensionale, come
+La seconda legge di Newton, applicata alle principali forze che agiscono sull'automobile, è espressa, nel caso unidimensionale, come
 
-Il primo termine del lato destro dell'uguaglianza è la parte della forza, che viene dal motore ibrido attraverso il sistema di ingranaggi, la quale termina con l'applicazione della forza da parte della gomma al suolo. Poi, vediamo le forze chiamate genericamente forze dissipative, poiché impediscono il massimo sfruttamento dei meccanismi di trazione dell'automobile. La prima è la forza di attrito cinetico della gomma con il suolo e la seconda è la forza della resistenza dell'aria. Dal lato sinistro dell'equazione abbiamo la massa m dell'automobile e, infine, l'accelerazione a del veicolo in funzione.
- Per una migliore comprensione, le formule delle ultime due forze accompagnano la figura seguente. L'unità di Far è Newton e alcune costanti sono state semplificate per far apparire il valore 1⁄4 nella forza di resistenza dell'aria.
+Il primo termine del membro destro dell'uguaglianza è la componente della forza che proviene dal motore ibrido attraverso il sistema di ingranaggi e che termina con l'applicazione della forza da parte del pneumatico sul suolo. Successivamente, vediamo le forze definite in modo generico forze dissipative, poiché impediscono il massimo sfruttamento dei meccanismi di trazione dell'automobile. La prima è la forza di attrito cinetico tra il pneumatico e il suolo, mentre la seconda è la forza di resistenza dell'aria. Nel membro sinistro dell'equazione abbiamo la massa m dell'automobile e, infine, l'accelerazione a del veicolo in funzione. Per una migliore comprensione, le formule delle ultime due forze accompagnano la figura seguente. L'unità di Far è il Newton e alcune costanti sono state semplificate affinché nella forza di resistenza dell'aria compaia il valore 1⁄4.
+
+**Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
+**Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1sS1CEQSTzrVV4j0vpLhcE2jmnd9KEOJP/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
 Question 4
 
- Approximating the chemical energy contained in one liter of gasoline to $30\times10^6$ J and considering that a typical 1000 $\text{cm}^3$ car (Uno Mille, for example)
-gets about 15 km/l on the highway, knowing, furthermore, that only 13% of the energy generated in the ICE goes to the tires, the question is: what is the value of the average force exerted by the tires on the asphalt to keep the car at constant speed during the 15 km?
+Approximating the chemical energy contained in one liter of gasoline as $30\times10^6$ J and assuming that a typical 1000 $\text{cm}^3$ car (the Uno Mille, for example) achieves about 15 km/L on the road, and knowing further that only 13% of the energy generated in the MCI goes to the tires, the question is: what is the value of the average force exerted by the tires on the asphalt to keep the car at a constant speed over the 15 km?
 
 a) 240 N b) 450 N c) 585 N d) 260 N e) 390 N
 
 Text 4
 
- Newton's second law, applied to the main forces acting on the car, is expressed, for the one-dimensional case, as
+Newton's second law, applied to the main forces acting on the automobile, is expressed, in the one-dimensional case, as
 
-The first term on the right side of the equality is the part of the force that comes from the hybrid engine through the gear system, which ends with the application of force by the tire to the ground. Then we see the forces generically called dissipative forces, since they prevent the maximum use of the car's traction mechanisms. The first is the kinetic friction force of the tire with the ground and the second is the air resistance force. On the left side of the equation we have the mass m of the car and, finally, the acceleration a of the vehicle in operation.
- For better understanding, the formulas of the last two forces accompany the following figure. The unit of Far is Newton and some constants were simplified so that the value 1⁄4 appears in the air resistance force.
+The first term on the right-hand side of the equality is the force component that comes from the hybrid engine via the gear system and ends with the tire applying force to the ground. Next, we see the forces generally referred to as dissipative forces, since they prevent the maximum utilization of the car's traction mechanisms. The first of these is the kinetic friction force between the tire and the ground, and the second is the air resistance force. On the left-hand side of the equation, we have the mass m of the car and, finally, the acceleration a of the vehicle in operation. For better understanding, the formulas for the last two forces accompany the following figure. The unit of Far is the Newton, and some constants have been simplified so that the value 1⁄4 appears in the air resistance force.
+
+**Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
+**Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1sS1CEQSTzrVV4j0vpLhcE2jmnd9KEOJP/view)
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2007 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2007 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -557,10 +550,9 @@ motor é simples e foi desenvolvido por Nicolaus Otto em 1862. Comece ler o cicl
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quesito 5
+Domanda 5
 
- Per semplicità, si consideri che l'automobile abbia un'area A virtuale di 3 $\text{m}^2$, un coefficiente di attrito dinamico $\mu = 0{,}02$ e una massa di 1200 kg. Come nella fase di navigazione discussa nel testo 2, consideriamo che le batterie siano cariche e il Motore
-Multiplo Ibrido sia a riposo. Si chiede: nel punto di velocità massima del grafico del testo 2, qual è il modulo della decelerazione totale
+Per semplicità, si consideri che l'automobile abbia un'area virtuale A di 3 $\text{m}^2$, un coefficiente di attrito cinetico $\mu = 0{,}02$ e una massa di 1200 kg. Come nella fase di navigazione discussa nel testo 2, supporremo che le batterie siano cariche e che il Motore Multiplo Ibrido sia in quiete. Si chiede: nel punto di velocità massima del grafico del testo 2, qual è il modulo della decelerazione totale?
 
 - **A.** $|a| = 0{,}35\ \text{m/s}^2$
 - **B.** $|a| = 0{,}45\ \text{m/s}^2$
@@ -574,13 +566,20 @@ $$e = 1 - \dfrac{T_\text{fria}}{T_\text{quente}}$$
 
 Testo 5
 
-Osservate, ora, la sezione di un MCI a 4 cilindri. La concatenazione dei 4 cilindri e l'ottenimento di una buona efficienza del carburante hanno richiesto molto lavoro agli ingegneri automobilistici, ma il principio di funzionamento del motore è semplice e fu sviluppato da Nicolaus Otto nel 1862. Iniziate a leggere il ciclo Otto dal 1, in basso alla sua sinistra.
+Ora apprezziamo il taglio di un MCI a 4 cilindri. La concatenazione dei 4 cilindri e il raggiungimento di una buona efficienza del carburante hanno richiesto molto lavoro agli ingegneri automobilistici, ma il principio di funzionamento del motore è semplice ed è stato sviluppato da Nicolaus Otto nel 1862. Inizia a leggere il ciclo Otto dal 1, in basso a sinistra.
+
+**Topic:** [[Newtonian Mechanics]], [[Fluid Mechanics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1sS1CEQSTzrVV4j0vpLhcE2jmnd9KEOJP/view)
+**Risposta:** **B**
 
 <div class="qlang-split" data-lang="en"></div>
 
 Question 5
 
- For simplicity, consider that the automobile has a virtual area A of 3 $\text{m}^2$, a kinetic friction coefficient $\mu = 0{,}02$ and a mass of 1200 kg. As in the navigation phase discussed in text 2, let us consider that the batteries are charged and the Hybrid Multiple Motor is at rest. The question is: at the point of maximum speed in the graph of text 2, what is the magnitude of the total deceleration
+For simplicity, assume that the car has a virtual area A of 3 $\text{m}^2$, a kinetic friction coefficient of $\mu = 0{,}02$, and a mass of 1200 kg. As in the navigation phase discussed in Text 2, let us assume that the batteries are charged and the Multiple Hybrid Motor is at rest. The question is: at the point of maximum speed on the graph in Text 2, what is the magnitude of the total deceleration?
 
 - **A.** $|a| = 0{,}35\ \text{m/s}^2$
 - **B.** $|a| = 0{,}45\ \text{m/s}^2$
@@ -594,11 +593,18 @@ $$e = 1 - \dfrac{T_\text{fria}}{T_\text{quente}}$$
 
 Text 5
 
-Now appreciate the cutaway of a 4-cylinder ICE. The concatenation of the 4 cylinders and obtaining good fuel efficiency required a lot of work from automotive engineers, but the operating principle of the engine is simple and was developed by Nicolaus Otto in 1862. Begin reading the Otto cycle from 1, below to its left.
+Let us now examine the cross-section of a 4-cylinder MCI. The interconnection of the 4 cylinders and the achievement of good fuel efficiency required a great deal of work by automotive engineers, but the operating principle of the engine is simple and was developed by Nikolaus Otto in 1862. Start reading the Otto cycle at 1, below and to your left.
+
+**Topic:** [[Newtonian Mechanics]], [[Fluid Mechanics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1sS1CEQSTzrVV4j0vpLhcE2jmnd9KEOJP/view)
+**Answer:** **B**
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2007 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/heat-engine"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2007 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/heat-engine,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -633,21 +639,15 @@ Em relação a este diálogo você pode afirmar que: a) I, II e III estão corre
 
 Domanda 6
 
-Per favore, sintetizzate il funzionamento dell'ICM.
+Si prega di sintetizzare il funzionamento del MCI.
 
-I) - In primo luogo, è importante dire che il calore da combustione è una forma di energia.
-II) - Possiamo affermare che parte dell'energia della fonte calda viene trasformata in lavoro e il resto del calore viene perso
-nel radiatore dell'auto.
-III) - È vero. Questo è il motivo per cui mettiamo l'acqua nel radiatore, perché il suo calore specifico è uno dei più alti del
-natura.
-IV) - L'espressione di efficienza (e) dell'ICM è sempre $e = 1 - \dfrac{T_\text{fria}}{T_\text{quente}}$ dove $T_\text{fria}(T_\text{quente})$ è la Temperatura della fonte
-Frigoroso (caldo)
+I) - Innanzitutto, è importante dire che il calore derivante dalla combustione è una forma di energia. II) - Possiamo affermare che una parte dell'energia della sorgente calda viene trasformata in lavoro e il resto del calore va perso nel radiatore dell'automobile. III) - È vero. Questo è il motivo per cui mettiamo acqua nel radiatore, poiché il suo calore specifico è uno dei più alti in natura. IV) - L'espressione dell'efficienza (e) del MCI è sempre $e = 1 - \dfrac{T_\text{fria}}{T_\text{quente}}$, dove $T_\text{fria}(T_\text{quente})$ è la temperatura della sorgente fredda (calda).
 
-In relazione a questo dialogo si può affermare che: a) I, II e III sono corretti
-- **B.** II e III sono corretti.
-- **C.** I e IV sono corretti.
-- Tutti sono giusti.
-- E solo I è corretto.
+Riguardo a questo dialogo, puoi affermare che: a) I, II e III sono corrette
+- **B.** II e III sono corrette.
+- **C.** I e IV sono corrette.
+- **D.** Sono tutte corrette.
+- **E.** Solo I è corretta.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -657,23 +657,17 @@ In relazione a questo dialogo si può affermare che: a) I, II e III sono corrett
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question No 6
+Question 6
 
-Please summarize the functioning of the MCI.
+Please summarize how MCI works.
 
-I) - First of all, it is important to say that the heat from combustion is a form of energy.
-(ii) - We can say that part of the energy from the hot source is converted into work and the rest of the heat is lost
-in the car radiator.
-III) - It is true. This is why we put water in the radiator, because its specific heat is one of the highest in the world.
-The nature.
-IV) - The expression of efficiency (s) of the MCI is always $e = 1 - \dfrac{T_\text{fria}}{T_\text{quente}}$ where $T_\text{fria}(T_\text{quente})$ is the Source Temperature
-Cold (hot)
+I) - First of all, it is important to say that the heat resulting from combustion is a form of energy. II) - We can state that part of the energy from the hot source is converted into work, and the rest of the heat is lost in the automobile radiator. III) - That is true. This is why we put water in the radiator, since its specific heat is one of the highest in nature. IV) - The expression for the efficiency (e) of the MCI is always $e = 1 - \dfrac{T_\text{fria}}{T_\text{quente}}$, where $T_\text{fria}(T_\text{quente})$ is the temperature of the cold (hot) source.
 
-In relation to this dialogue you can state that: a) I, II and III are correct
-- **B** II and III are correct.
+Regarding this dialogue, you can state that: a) I, II, and III are correct.
+- **B.** II and III are correct.
 - **C.** I and IV are correct.
-- They're all right.
-- MSK1 only I is correct.
+- **D.** All of them are correct.
+- **E.** Only I is correct.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -683,7 +677,7 @@ In relation to this dialogue you can state that: a) I, II and III are correct
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2007 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/cylinder,object/piston"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2007 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/cylinder,object/piston,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -719,15 +713,7 @@ dentro do cilindro é expressa pela fórmula:
 
 Domanda 7
 
-Abbiamo visto che nel gruppo cilindro-piston del MCI si verifica
-un movimento ciclico. Un ingegnoso meccanismo di
-controllare le valvole fa sì che il pistone abbia dentro
-di cilindro, in prima avvicinamento, un movimento
-oscillatore di tipo Movimento armonico semplice
-(MHS)
-Considerando A come ampiezza, $\omega$ la frequenza
-a livello angolare e $\theta$ la fase iniziale, la velocità di questo pistone
-all'interno del cilindro si esprime con la formula:
+Abbiamo visto che nell'assieme cilindro-pistone del MCI si verifica un movimento ciclico. Un ingegnoso meccanismo di comando delle valvole fa sì che, all'interno del cilindro, il pistone abbia, in prima approssimazione, un moto oscillatorio del tipo Moto Armonico Semplice (MHS). Considerando A come ampiezza, $\omega$ come frequenza angolare e $\theta$ come fase iniziale, la velocità di questo pistone all'interno del cilindro è espressa dalla formula:
 
 - **A.** $v = A\,\text{sen}(\omega t + \theta)$
 - **B.** $v = A\cos(\omega t + \theta)$
@@ -740,20 +726,13 @@ all'interno del cilindro si esprime con la formula:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cylinder (object)|Cylinder]], [[Piston (object)|Piston]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1sS1CEQSTzrVV4j0vpLhcE2jmnd9KEOJP/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
 Question 7
 
-We saw that in the cylinder-piston assembly of the MCI
-a cyclical movement. A clever mechanism for
-Control of the valves makes the piston have inside
-the cylinder, at first approach, a movement
-The following shall be added to the list of the following:
-(MHS)
-Considering A as the amplitude, $\omega$ frequency
-angular and $\theta$ initial phase, the speed of this piston
-inside the cylinder is expressed by the formula:
+We have seen that cyclic motion occurs in the cylinder-piston assembly of the MCI. An ingenious valve control mechanism causes the piston, within the cylinder and to a first approximation, to undergo oscillatory motion of the simple harmonic motion (SHM) type. Taking A as the amplitude, $\omega$ as the angular frequency, and $\theta$ as the initial phase, the velocity of this piston within the cylinder is expressed by the formula:
 
 - **A.** $v = A\,\text{sen}(\omega t + \theta)$
 - **B.** $v = A\cos(\omega t + \theta)$
@@ -766,10 +745,11 @@ inside the cylinder is expressed by the formula:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cylinder (object)|Cylinder]], [[Piston (object)|Piston]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1sS1CEQSTzrVV4j0vpLhcE2jmnd9KEOJP/view)
+**Answer:** **C**
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2007 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/gas,object/piston,object/cylinder"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2007 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/gas,object/piston,object/cylinder,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -828,41 +808,18 @@ Nenhuma das anteriores.
 
 Domanda 8
 
-Nel testo 5 abbiamo imparato come funzionano i quattro
-tempo del ciclo Otto reale, è comune semplificare questo ciclo
-in modo tale che il processo di combustione si svolga a
-volume costante $(3\to4$), seguito da un'espansione
-$(4\to5$) e le fasi di esaurimento anche il volume $(5\to6$)
-con un'altra compressione $(6\to1$) con la
-la stessa pressione del tempo
-Ammissione
-$(1\to2$).
-Inoltre, si presume che
-che le fasi di compressione $(2\to3$) e di espansione
-$(4\to5$)
-siano
-Adiabatici, cioè
-Il processo è così veloce,
-che non si può scambiare
-calore con l'ambiente. Questi procedimenti
-sono anche chiamati
-de:
+Nel testo 5 impariamo come funzionano i quattro tempi del ciclo Otto reale; è comune semplificare questo ciclo in modo tale che il processo di combustione avvenga a volume costante $(3\to4$), seguito da una espansione $(4\to5$) e che le fasi di scarico avvengano anch'esse a volume $(5\to6$) costante, seguite da un'altra compressione $(6\to1$) con la stessa pressione del tempo di aspirazione $(1\to2$). Inoltre, si suppone che le fasi di compressione $(2\to3$) ed espansione $(4\to5$) siano adiabatiche, vale a dire che il processo è così rapido che non c'è scambio di calore con l'ambiente circostante. Questi processi sono anche chiamati:
 
-I)
-(1 $\to$ 2) e (6 $\to$ 1) sono isobari.
-II)
-(4 $\to$ 5) e (2 $\to$ 3) sono isotermici
-III)
-(3 $\to$ 4) e (4 $\to$ 5) sono isocorici.
+I) (1 $\to$ 2) e (6 $\to$ 1) sono isobare. II) (4 $\to$ 5) e (2 $\to$ 3) sono isoterme. III) (3 $\to$ 4) e (4 $\to$ 5) sono isocore.
 
-In relazione a queste affermazioni, diciamo che:
+Riguardo a queste affermazioni, diciamo che:
 
 a)
 Le affermazioni I e III sono corrette.
 b)
 Sono tutte corrette.
 c)
-Tutti sbagliati.
+Sono tutte sbagliate.
 d)
 Le affermazioni I e II sono corrette.
 e)
@@ -878,37 +835,32 @@ Nessuna delle precedenti.
 
 Question 8
 
-In text 5 we learned how the four strokes of the real Otto cycle work; it is common to simplify this cycle in such a way that the combustion process occurs at constant volume $(3\to4$), followed by an expansion
-$(4\to5$) and the exhaust phases also at constant volume $(5\to6$)
-followed by another compression $(6\to1$) with the same pressure as the intake stroke
-$(1\to2$).
-Moreover, it is assumed that the compression $(2\to3$) and expansion
-$(4\to5$)
-phases are adiabatic, that is, the process is so fast that there is no heat exchange with the environment. These processes are also called:
+In text 5, we learn how the four strokes of the actual Otto cycle work; it is common to simplify this cycle in such a way that the combustion process occurs at constant volume $(3\to4$), followed by an expansion $(4\to5$), and the exhaust phases also occur at constant volume $(5\to6$), followed by another compression $(6\to1$) at the same pressure as the intake stroke $(1\to2$). Furthermore, it is assumed that the compression $(2\to3$) and expansion $(4\to5$) phases are adiabatic—that is, the process is so rapid that there is no heat exchange with the surroundings. These processes are also called:
 
-I)
-(1 $\to$ 2) and (6 $\to$ 1) are isobaric.
-II)
-(4 $\to$ 5) and (2 $\to$ 3) are isothermal
-III)
-(3 $\to$ 4) and (4 $\to$ 5) are isochoric.
+I) (1 $\to$ 2) and (6 $\to$ 1) are isobaric. II) (4 $\to$ 5) and (2 $\to$ 3) are isothermal. III) (3 $\to$ 4) and (4 $\to$ 5) are isochoric.
 
 Regarding these statements, we say that:
 
 a)
 Statements I and III are correct.
 b)
-All are correct.
+All of them are correct.
 c)
-All are wrong.
+They are all incorrect.
 d)
 Statements I and II are correct.
 e)
 None of the above.
 
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[Physical Modeling (metodo)|Physical Modeling]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Gas (object)|Gas]], [[Piston (object)|Piston]], [[Cylinder (object)|Cylinder]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1sS1CEQSTzrVV4j0vpLhcE2jmnd9KEOJP/view)
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2007 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/cylinder,object/tank-container"></span>
+
+<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2007 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/cylinder,object/tank-container,topic/thermodynamics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -931,7 +883,7 @@ para gastar um tanque de 40 litros?
 **Topic:** [[Thermodynamics]], [[Conservation of Energy]]
 **Metodi:** [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Cylinder (object)|Cylinder]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1sS1CEQSTzrVV4j0vpLhcE2jmnd9KEOJP/view)
 **Risposta:** **A**
 
@@ -940,49 +892,43 @@ para gastar um tanque de 40 litros?
 
 Domanda 9
 
-Supponiamo che il motore a 4 cilindri (testo 5)
-ha un'efficienza di 0,21, come in testo 3, e fornisce 140
-J per ciclo per cilindro. Se il motore esplode a un ritmo
-25 cicli al secondo e la quantità di energia è $30\times10^6$ J per litro, quanto tempo ci vorrà per un'auto
-Per spendere un serbatoio da 40 litri?
+Supponiamo che il motore a 4 cilindri (testo 5) abbia un'efficienza di 0,21, come nel testo 3, e fornisca 140 J per ciclo per cilindro. Se il motore compie esplosioni a una frequenza di 25 cicli al secondo e la quantità di energia è di $30\times10^6$ J per litro, quanto tempo ci vorrà a un'automobile per esaurire un serbatoio da 40 litri?
 
-- MSK1/> 300 minuti.
-- B, 360 minuti.
-- **C** 280 minuti.
-- 320 minuti.
-- 240 minuti.
+- **A.** 300 minuti.
+- **B.** 360 minuti.
+- **C.** 280 minuti.
+- **D.** 320 minuti.
+- **E.** 240 minuti.
 
 **Topic:** [[Thermodynamics]], [[Conservation of Energy]]
 **Metodi:** [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Cylinder (object)|Cylinder]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1sS1CEQSTzrVV4j0vpLhcE2jmnd9KEOJP/view)
+**Risposta:** **A**
 
 <div class="qlang-split" data-lang="en"></div>
 
 Question 9
 
-Let's say the four-cylinder engine (text 5)
-has an efficiency of 0.21 as in text 3 and provides 140
-J of cycles per cylinder. If the engine explodes at a rate
-25 cycles per second and the energy content is $30\times10^6$ J per litre, how long will it take for a car to run
-to spend a 40-liter tank?
+Suppose the 4-cylinder engine (Text 5) has an efficiency of 0.21, as in Text 3, and delivers 140 J per cycle per cylinder. If the engine fires at a rate of 25 cycles per second and the amount of energy is $30\times10^6$ J per liter, how long will it take a car to use up a 40-liter tank?
 
-- MSK1/> 300 minutes.
-- MSK0/>B  360 minutes.
-- MSK1/> 280 minutes.
-- MSK1/> 320 minutes.
-- MSK1/> 240 minutes.
+- **A.** 300 minutes.
+- **B.** 360 minutes.
+- **C.** 280 minutes.
+- **D.** 320 minutes.
+- **E.** 240 minutes.
 
 **Topic:** [[Thermodynamics]], [[Conservation of Energy]]
 **Metodi:** [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Cylinder (object)|Cylinder]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1sS1CEQSTzrVV4j0vpLhcE2jmnd9KEOJP/view)
+**Answer:** **A**
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2007 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/gas,object/piston,object/cylinder"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2007 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/gas,object/piston,object/cylinder,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1048,72 +994,42 @@ Em relação a estas afirmações dizemos que:
 
 Domanda 10
 
-Forse il vantaggio più grande del Motore Multiplo Ibrido
-la maggior parte dei motori a
-la sua disposizione. In auto convenzionali l'MCI è
-La tecnologia è stata progettata per affrontare situazioni eccezionali, come:
-come passaggi sicuri o scalpe
-si scende facilmente. Questa preferenza fa sì che
-l'MCI ha una scarsa efficienza a bassa velocità.
-In generale, la migliore efficienza si verifica quando è richiesto
-circa la metà della potenza massima del MCI. Così,
-aggiungendo MEG si può inserire MCI con
-di potenza inferiore e progettare in modo tale che lo stesso
-funziona più efficacemente. In realtà il motore del
-Otto ciclo è stato sostituito dal ciclo di Atkinson (vedi
-figura seguente), che per le stesse caratteristiche
-La capacità di trasmissione è superiore a quella di potenza, poiché se
-decoppia il virabreccino per parte del tempo di
-La compressione è tale che al momento della
-combustione il pistone è esattamente nella parte
-superiore al cilindro. In relazione a questo nuovo ciclo
-Possiamo dire che:
+Forse il maggior vantaggio del Motore Multiplo Ibrido è quello di utilizzare nel miglior modo possibile i tre motori a disposizione. Nelle automobili convenzionali, l'MCI è progettato per affrontare situazioni eccezionali, come sorpassare in sicurezza o salire con facilità pendii ripidi. Questa preferenza fa sì che l'MCI abbia una scarsa efficienza a basse velocità. In generale, la migliore efficienza si ottiene quando si richiede circa la metà della potenza massima dell'MCI. Così, aggiungendo MEG, si può dotare l'MCI di una potenza inferiore e progettarlo in modo che funzioni con maggiore efficienza. In realtà, il motore a ciclo Otto è stato sostituito dal ciclo Atkinson (vedi la figura seguente), il quale, per le stesse caratteristiche, fornisce più efficienza che potenza, poiché durante una parte della fase di compressione l'albero a gomiti viene disaccoppiato in modo che, al momento della combustione, il pistone si trovi esattamente nella parte superiore del cilindro. Riguardo a questo nuovo ciclo, possiamo dire che:
 
-I) Confrontato
-il ciclo Otto,
-fonte calda è stato
-separato
-em
-Due
-componenti isotermico e isotermico
-isocorico.
+I) Rispetto al ciclo Otto, la sorgente calda è stata suddivisa in due componenti: una isoterma e l'altra isocora.
 
-II) Per le stesse caratteristiche del motore, il rendimento nel ciclo Atkinson è superiore a quello del ciclo
-Otto.
+II) Per le medesime caratteristiche del motore, il rendimento nel ciclo Atkinson è superiore a quello nel ciclo Otto.
 
-III) Nel ciclo Otto la combustione avviene nella fase di ascesa.
-Sono di fase di compressione, mentre di
-Atkinson questa combustione è effettuata al punto su-
-Periore del cilindro
+III) Nel ciclo Otto, la combustione avviene nella fase di ascesa della fase di compressione, mentre nel ciclo Atkinson tale combustione si verifica nel punto morto superiore del cilindro.
 
-In relazione a queste affermazioni, diciamo che:
+Riguardo a queste affermazioni, diciamo che:
 
-- **A** I) e II) sono corrette.
+- **A.** I) e II) sono corrette.
 - **B.** Solo II) è corretta.
-- **C.** I) e III) è corretto.
+- **C.** I) e III) sono corrette.
 - **D.** Solo la III) è corretta.
-- **E** II) e III) sono corrette.
+- **E.** Le II) e III) sono corrette.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]], [[Piston (object)|Piston]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1sS1CEQSTzrVV4j0vpLhcE2jmnd9KEOJP/view)
+**Risposta:** **E**
 
 <div class="qlang-split" data-lang="en"></div>
 
 Question 10
 
-Perhaps the greatest advantage of the Hybrid Multiple Engine is to make the best possible use of the three engines at its disposal. In conventional automobiles the ICE is designed to handle exceptional situations, such as overtaking safely or climbing steep hills with ease. This preference causes the ICE to have poor efficiency at low speeds.
-In general, the best efficiency occurs when about half the maximum power of the ICE is demanded. Thus, by adding MEGs one can install an ICE with lower power and design it in such a way that it operates with greater efficiency. In reality the Otto cycle engine was replaced by the Atkinson cycle (see figure below), which for the same characteristics provides more efficiency than power, since the crankshaft is decoupled during part of the compression time in such a way that at the moment of combustion the piston is exactly at the top of the cylinder. Regarding this new cycle we can say that:
+Perhaps the greatest advantage of the Hybrid Multi-Motor system is making the best possible use of the three motors available to it. In conventional automobiles, the MCI is designed to handle exceptional situations, such as overtaking safely or climbing steep hills with ease. This preference means that the MCI has poor efficiency at low speeds. In general, the best efficiency occurs when around half of the MCI's maximum power is required. Thus, by adding MEGs, it is possible to use an MCI with lower power and to design it in such a way that it operates more efficiently. In reality, the Otto-cycle engine has been replaced by the Atkinson cycle (see the figure below); for the same characteristics, the Atkinson cycle provides more efficiency than power, since the crankshaft is decoupled for part of the compression stroke in such a way that, at the moment of combustion, the piston is exactly at the top of the cylinder. With regard to this new cycle, we can say that:
 
-I) Compared to the Otto cycle, the hot source was separated into two components, one isothermal and the other isochoric.
+I) Compared to the Otto cycle, the hot source was split into two components: one isothermal and one isochoric.
 
-II) For the same engine characteristics, the efficiency in the Atkinson cycle is greater than in the Otto cycle.
+II) For the same engine characteristics, the efficiency in the Atkinson cycle is higher than in the Otto cycle.
 
-III) In the Otto cycle the combustion occurs in the ascent phase of the compression phase, whereas in the Atkinson cycle this combustion is carried out at the top point of the cylinder
+III) In the Otto cycle, combustion occurs during the upward stroke of the compression stroke, whereas in the Atkinson cycle, this combustion takes place at the top dead centre of the cylinder.
 
-Regarding these statements we say that:
+Regarding these statements, we say that:
 
 - **A.** I) and II) are correct.
 - **B.** Only II) is correct.
@@ -1121,9 +1037,16 @@ Regarding these statements we say that:
 - **D.** Only III) is correct.
 - **E.** II) and III) are correct.
 
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Gas (object)|Gas]], [[Piston (object)|Piston]], [[Cylinder (object)|Cylinder]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1sS1CEQSTzrVV4j0vpLhcE2jmnd9KEOJP/view)
+**Answer:** **E**
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2007 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/coil"></span>
+
+<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2007 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/coil,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1170,9 +1093,9 @@ discutido agora.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quesito 11
+Domanda 11
 
-Abbiamo visto che nel 3° tempo del ciclo Otto avviene un'esplosione dovuta all'esistenza della miscela di vapore di benzina e aria. Questa esplosione è provocata da una scintilla a causa dell'esistenza di un campo elettrico estremamente grande, dell'ordine di $3{,}0\times10^6$ N/C tra gli elettrodi della candela. Guarda le foto delle candele qui di seguito. Se la distanza tra gli elettrodi è dell'ordine di 0,25 mm, quale sarà la differenza di potenziale tra questi elettrodi?
+Abbiamo visto che nel 3° tempo del ciclo Otto si verifica un'esplosione a causa della presenza della miscela di vapore di benzina e aria. Questa esplosione è provocata da una scintilla, a causa dell'esistenza di un campo elettrico estremamente intenso, dell'ordine di $3{,}0\times10^6$ N/C, tra gli elettrodi della candela. Si vedano di seguito le foto delle candele. Se la distanza tra gli elettrodi è dell'ordine di 0,25 mm, quale sarà la differenza di potenziale tra questi elettrodi?
 
 - **A.** $7{,}50\times10^5$ V
 - **B.** $1{,}20\times10^7$ V
@@ -1180,13 +1103,20 @@ Abbiamo visto che nel 3° tempo del ciclo Otto avviene un'esplosione dovuta all'
 - **D.** $7{,}50\times10^2$ V
 - **E.** $7{,}50\times10^4$ V
 
-Oss.: Nel quesito precedente abbiamo visto che la differenza di potenziale agli elettrodi della candela è molto maggiore di quella della batteria, che sarà discussa nel quesito 14. Questo accade perché esiste una bobina che ha il ruolo di aumentare il campo elettrico, ma questo argomento non può essere discusso ora.
+Nota: Nella questione precedente abbiamo visto che la differenza di potenziale agli elettrodi della candela è molto maggiore di quella alla batteria; ciò sarà discusso nella questione 14. Ciò accade perché c'è una bobina che ha il compito di aumentare il campo elettrico, ma questo argomento non può essere trattato ora.
+
+**Topic:** [[Electrostatics]]
+**Metodi:** [[Electric Potential Method (metodo)|Electric Potential Method]], [[Coulomb's Law (metodo)|Coulomb's Law]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Coil (object)|Coil]]
+**Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1sS1CEQSTzrVV4j0vpLhcE2jmnd9KEOJP/view)
+**Risposta:** **D**
 
 <div class="qlang-split" data-lang="en"></div>
 
 Question 11
 
-We saw that in the 3rd stage of the Otto cycle, an explosion occurs due to the existence of a mixture of gasoline vapor and air. This explosion is triggered by a spark because of the existence of an extremely large electric field, on the order of $3{,}0\times10^6$ N/C between the electrodes of the spark plug. See the photos of the spark plugs below. If the distance between the electrodes is on the order of 0.25 mm, what will be the potential difference between these electrodes?
+We have seen that during the 3rd stroke of the Otto cycle, an explosion occurs due to the presence of a mixture of gasoline vapor and air. This explosion is triggered by a spark because of the presence of an extremely large electric field, on the order of $3{,}0\times10^6$ N/C, between the spark plug electrodes. See the following photos of spark plugs. If the distance between the electrodes is on the order of 0.25 mm, what will the potential difference between these electrodes be?
 
 - **A.** $7{,}50\times10^5$ V
 - **B.** $1{,}20\times10^7$ V
@@ -1194,11 +1124,18 @@ We saw that in the 3rd stage of the Otto cycle, an explosion occurs due to the e
 - **D.** $7{,}50\times10^2$ V
 - **E.** $7{,}50\times10^4$ V
 
-Note: In the previous question we saw that the potential difference at the spark plug electrodes is much greater than at the battery, which will be discussed in question 14. This happens because there is a coil whose role is to increase the electric field, but this subject cannot be discussed now.
+Note: In the previous question, we saw that the potential difference at the spark plug electrodes is much greater than that at the battery; this will be discussed in question 14. This happens because there is a coil that serves to increase the electric field, but this topic cannot be discussed now.
+
+**Topic:** [[Electrostatics]]
+**Metodi:** [[Electric Potential Method (metodo)|Electric Potential Method]], [[Coulomb's Law (metodo)|Coulomb's Law]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Coil (object)|Coil]]
+**Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1sS1CEQSTzrVV4j0vpLhcE2jmnd9KEOJP/view)
+**Answer:** **D**
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2007 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2007 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1262,77 +1199,42 @@ o raio.
 
 Domanda 12
 
-Nel giugno 1752, Benjamin Franklin (1706 
-1790), ha fatto il pericolosa esperimento di incrociare una
-pipa (o pappagallo) fatta di seta, in una tempesta.
-Ha notato piccoli scintille tra una chiave attaccata
-sul becco della pipa e sul suo pugno. Questa esperienza e
-altri hanno concluso:
+Nel giugno del 1752, Benjamin Franklin (1706–1790) condusse il pericoloso esperimento di far volare una aquilone (o cero) di seta durante una tempesta. Osservò piccole scintille tra una chiave legata al filo dell'aquilone e il suo pugno. Questo esperimento e altri portarono alle seguenti conclusioni:
 
-I)
-Che la merda ha la stessa natura della scarica
-elettrica che si verifica in esperimenti dove si fa
-tritare un bastone di vetro su un pezzo di lana e
-avvicina il bastone di vetro di pezzi di carta
-- Picchiato.
+I) Che il fulmine abbia la stessa natura della scarica elettrica che si verifica negli esperimenti in cui si strofina un bastoncello di vetro su un pezzo di lana e si avvicina il bastoncello di vetro a dei pezzetti di carta strappata.
 
-II)
-Che
-Benjamin
-Franklin
-No
-è morto
-no
-un esperimento come quello che è successo ad un altro fisico,
-George Wilhelm Richmann, che ha cercato di riprodurre il
-l'esperimento di Franklin, perché probabilmente
-Stava indossando una scarpa isolante, di identica
-il modo in cui i pneumatici di gomma isolano l'auto
-• il trasporto di merci,
-- Maledizione.
+II) Che Benjamin Franklin non morì nell'esperimento, a differenza di quanto accadde a un altro fisico, George Wilhelm Richmann, il quale tentò di riprodurre l'esperimento di Franklin, poiché probabilmente indossava una scarpa isolante, così come i pneumatici di gomma isolano l'automobile, impedendo agli occupanti di subire l'impatto dei fulmini.
 
-III)
-Diversi meccanismi operano all'interno delle
-Nuvole che provocano la formazione di gruppi di
-carichi positivi e negativi e quando uno di essi è
-Attirato da carichi di segnali opposti sulla Terra si verifica
-- Maledizione.
+III) Diversi meccanismi agiscono all'interno delle nuvole, provocando la formazione di raggruppamenti di cariche positive e negative; quando una di queste cariche viene attratta da cariche di segno opposto presenti sulla Terra, si verifica il fulmine.
 
-Quale delle alternative qui sotto è la giusta?
+Quale delle seguenti opzioni è quella corretta?
 
-- **A** I e III sono corretti.
-- **B.** Solo I è corretto.
-- **C.** Solo III è corretto.
-- D. Tutti corretti.
-- **E.** I e III sono corretti
+- **A.** I e III sono corrette.
+- **B.** Solo I è corretta.
+- **C.** Solo la III è corretta.
+- **D.** Sono tutte corrette.
+- **E.** I e III sono corrette
 
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Symmetry Argument (metodo)|Symmetry Argument]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1sS1CEQSTzrVV4j0vpLhcE2jmnd9KEOJP/view)
+**Risposta:** **A, E**
 
 <div class="qlang-split" data-lang="en"></div>
 
 Question 12
 
-In June 1752, Benjamin Franklin (1706 –
-1790), carried out the dangerous experiment of flying a kite (or papagaio) made of silk, in a storm.
-He observed small sparks between a key tied to the kite string and his fist. This experiment and others led to the following conclusions:
+In June 1752, Benjamin Franklin (1706–1790) carried out the dangerous experiment of flying a silk kite during a storm. He observed small sparks between a key tied to the kite string and his fist. This experiment and others led to the following conclusions:
 
-I)
-That lightning has the same nature as the electrical discharge that occurs in experiments in which a glass rod is rubbed on a piece of wool and the glass rod is brought near pieces of torn paper.
+I) That lightning has the same nature as the electric discharge that occurs in experiments in which a glass rod is rubbed against a piece of wool and the glass rod is brought close to pieces of shredded paper.
 
-II)
-That
-Benjamin
-Franklin did not die in the experiment as happened with another Physicist,
-George Wilhelm Richmann, who tried to reproduce Franklin's experiment, because he was probably wearing an insulating shoe, in the same way that rubber tires insulate the automobile preventing the occupants from suffering the impact of lightning.
+II) That Benjamin Franklin did not die in the experiment, unlike another physicist, George Wilhelm Richmann, who tried to replicate Franklin's experiment—probably because he was wearing insulating shoes, just as rubber tires insulate the car and prevent its occupants from being struck by lightning.
 
-III)
-Different mechanisms act inside the clouds causing the formation of clusters of positive and negative charges and when one of them is attracted by charges of opposite signs on the Earth, lightning occurs.
+III) Different mechanisms operate within clouds, causing the formation of clusters of positive and negative charges; when one of these clusters is attracted by charges of opposite sign on Earth, a lightning strike occurs.
 
- Which of the alternatives below is correct?
+Which of the options below is correct?
 
 - **A.** I and III are correct.
 - **B.** Only I is correct.
@@ -1340,9 +1242,16 @@ Different mechanisms act inside the clouds causing the formation of clusters of 
 - **D.** All are correct.
 - **E.** I and III are correct
 
+**Topic:** [[Electrostatics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Symmetry Argument (metodo)|Symmetry Argument]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1sS1CEQSTzrVV4j0vpLhcE2jmnd9KEOJP/view)
+**Answer:** **A, E**
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="OBF 2007 — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/battery"></span>
+
+<span class="atom-split" id="q13" data-atom="q13" data-title="OBF 2007 — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/battery,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1388,77 +1297,59 @@ Em relação as afirmações acima dizemos que
 
 Domanda 13
 
-Le batterie a piombo/acido utilizzate per fornire l'energia elettrica per le molteplici esigenze dell'automobile sono le spark per la combustione o la combustione della benzina di cui alla domanda 11.
-Diciamo che la differenza di potenziale tra i loro
-I terminali sono di 12 volt. In relazione a questa differenza di
-Potenziale possiamo dire che:
+Nelle batterie al piombo-acido utilizzate per fornire l'energia elettrica alle molteplici esigenze dell'automobile, una di queste è la scintilla per la combustione o la combustione della benzina, osservata nella domanda 11. Diciamo che la differenza di potenziale tra i loro terminali è di 12 volt. Rispetto a questa differenza di potenziale, possiamo dire che:
 
-I)
-È analogo alla differenza di potenziale
-gravità.
+I) È analogo alla differenza di potenziale gravitazionale.
 
-II)
-Non c'entra niente con l'idea di potenziale
-gravità, poiché una si riferisce all'area di
-l'elettricità e l'altra la meccanica.
+II) Non ha nulla a che fare con l'idea di potenziale gravitazionale, poiché una si riferisce all'ambito dell'elettricità e l'altra alla meccanica.
 
-III)
-Il potenziale elettrico è il rapporto di energia
-elettrica divisa dalla carica elettrica.
+III) Il potenziale elettrico è il rapporto tra l'energia elettrica e la carica elettrica.
 
-In relazione alle affermazioni precedenti, si dice che
+Riguardo alle affermazioni sopra riportate, diciamo che
 
-- **A.** Solo l'affirmativo II è corretto.
+- **A.** Solo l'affermazione II è corretta.
 - **B.** Le affermazioni II e III sono false.
-- **C.** Solo II è corretto.
+- **C.** Solo II è corretta.
 - **D.** Le affermazioni I e III sono corrette.
-- **E.** Solo III è corretto.
+- **E.** Solo la III è corretta.
 
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Electric Potential Method (metodo)|Electric Potential Method]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1sS1CEQSTzrVV4j0vpLhcE2jmnd9KEOJP/view)
+**Risposta:** **D**
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question No 13
+Question 13
 
-In the lead/acid batteries used to supply electricity for the multiple needs of the car, one of them is the spark for combustion or combustion of gasoline seen in question 11.
-We say that the potential difference between your
-The terminals are 12 volts. In relation to this difference of
-The potential can be said to be:
+In lead-acid batteries used to supply electrical energy for the car's multiple needs, one of these needs is the spark for the combustion or burning of gasoline seen in question 11. We say that the potential difference between their terminals is 12 volts. With regard to this potential difference, we can say that:
 
-I)
-It's analogous to the potential difference.
-It's gravitational.
+I) It is analogous to the gravitational potential difference.
 
-II)
-It has nothing to do with the idea of potential.
-The area of the gravitational field is the area of the
-Electricity and mechanics.
+II) It has nothing to do with the concept of gravitational potential, since one relates to the field of electricity and the other to mechanics.
 
-(iii) the
-Electric potential is the ratio of energy
-electricity divided by electric charge.
+III) Electric potential is the ratio of electrical energy to electric charge.
 
-In relation to the above statements we say that
+Regarding the above statements, we say that
 
-- **A.** Only affirmative II is correct.
-- **B.** Alerts II and III are false.
+- **A.** Only statement II is correct.
+- **B.** Statements II and III are false.
 - **C.** Only II is correct.
-- **D.** Alerts I and III are correct.
-- **E** Only III is correct.
+- **D.** Statements I and III are correct.
+- **E.** Only III is correct.
 
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Electric Potential Method (metodo)|Electric Potential Method]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1sS1CEQSTzrVV4j0vpLhcE2jmnd9KEOJP/view)
+**Answer:** **D**
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="OBF 2007 — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/battery"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="OBF 2007 — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/battery,topic/circuits,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1496,24 +1387,9 @@ a) 6 hs b) 4 hs c) 3 hs d) 2 hs e) 5 hs
 
 Domanda 14
 
-La quantità massima di carico elettrico da essere
-il numero di unità di trasporto di un'auto è indicato in
-la batteria stessa. Ad esempio, una batteria che ha
-indicato 60 Ah accumula
-60x3600 Coulombs di
-carica elettrica. Per consumare questa carica elettrica
-È necessario che esista
-una differenza di potenziale nei loro terminali,
-in un'auto comune è
-de 12 V. Se le lampade
-di un'automobile sono composti in tutto a
-potenza
-de
-180
-W,
-Quanto tempo dura la batteria senza ricarica?
+La quantità massima di carica elettrica da accumulare in una batteria per autoveicoli è indicata sulla batteria stessa. Ad esempio, una batteria con indicazione 60 Ah accumula 60x3600 coulomb di carica elettrica. Per consumare questa carica elettrica, è necessario che vi sia una differenza di potenziale ai suoi morsetti; in un'autovettura comune, tale differenza è di 12 V. Se le lampade di un'autovettura assorbono complessivamente una potenza di 180 W, per quanto tempo durerebbe la batteria senza ricarica?
 
-a) 6 hs b) 4 hs c) 3 hs d) 2 hs e) 5 hs
+a) 6 ore b) 4 ore c) 3 ore d) 2 ore e) 5 ore
 
 **Topic:** [[Circuits]], [[Electrostatics]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Electric Potential Method (metodo)|Electric Potential Method]]
@@ -1535,7 +1411,9 @@ a) 6 hours b) 4 hours c) 3 hours d) 2 hours e) 5 hours
 **Objects:** [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1sS1CEQSTzrVV4j0vpLhcE2jmnd9KEOJP/view)
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="OBF 2007 — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/battery"></span>
+
+
+<span class="atom-split" id="q15" data-atom="q15" data-title="OBF 2007 — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/battery,topic/conservation-of-energy,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1585,36 +1463,11 @@ a) 10 min b) 16 min c) 30 min d) 2 hs e) 300 s
 
 Domanda 15
 
-Siete andati da una rivenditore Toyota autorizzata.
-e hanno ricevuto le caratteristiche del Prius presentate
-nella tabella di sotto. Scommettiamo tutte le forze dissipative, circa quanto tempo l'auto potrebbe andare a consumare l'energia totale della batteria
-usando un quinto della potenza di MEG-2?
+Siete andati presso un concessionario autorizzato Toyota e avete ricevuto le caratteristiche della Prius riportate nella tabella sottostante. Trascurando tutte le forze dissipative, per quanto tempo circa potrebbe viaggiare l'automobile per consumare l'energia totale della batteria utilizzando 1/5 della Potenza del MEG-2?
 
-Specificità del
-Prezzi
-MCI
-1497 $\text{cm}^3$, 4-cilindros
-Potenza
-53 kW a 4500 min-1
-Torque
-115 Nm a 4200 min-1
-MEG-2
-Corrente alternata
-Potenza
-33 kW a 1040 min-1
-Torque
-350 Nm a 0-400 min-1
-Velocità
-Maggiore
-160 km/h
-Accelerazione 0-100
-km/h
-13,4 s
-Capacità
-di batteria
-1778 Wh
+Specifiche del Prius MCI 1497 $\text{cm}^3$, 4 cilindri, potenza 53 kW a 4500 min-1, coppia 115 Nm a 4200 min-1, MEG-2, corrente alternata, potenza 33 kW a 1040 min-1, coppia 350 Nm a 0-400 min-1, velocità massima 160 km/h, accelerazione 0-100 km/h 13,4 s, capacità della batteria 1778 Wh
 
-a) 10 minuti b) 16 minuti c) 30 minuti d) 2 ore e) 300 minuti
+a) 10 min b) 16 min c) 30 min d) 2 ore e) 300 s
 
 **Topic:** [[Conservation of Energy]], [[Circuits]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Conservation Laws (metodo)|Conservation Laws]]
@@ -1624,38 +1477,13 @@ a) 10 minuti b) 16 minuti c) 30 minuti d) 2 ore e) 300 minuti
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question No 15
+Question 15
 
-You went to a licensed Toyota dealership .
-and received the Prius characteristics presented
-in the table below. Despite all the dissipative forces, around how long the car could run to consume the full battery power
-using one fifth of the MEG-2's power?
+You went to an authorized Toyota dealership and received the specifications of the Prius as presented in the table below. Ignoring all dissipative forces, approximately how long could the car run to use up the battery's total energy while using 1/5 of the MEG-2's power?
 
-Specifications of the
-Prius
-The following is the list of the MCI:
-1497 $\text{cm}^3$, 4-cilindros
-Power
-The following conditions shall apply:
-Torque
-The following conditions shall apply:
-The following information shall be provided:
-Alternating current
-Power
-The following conditions shall apply:
-Torque
-350 Nm to 0-400 min-1
-Speed
-maximum
-160 km/h
-Acceleration 0 to 100
-km/h
-13,4 s
-Capacity
-of the battery
-1778 Wh
+Specifications of the Prius MCI 1497 $\text{cm}^3$, 4-cylinder: power 53 kW at 4500 min-1, torque 115 Nm at 4200 min-1; MEG-2 alternator: power 33 kW at 1040 min-1, torque 350 Nm at 0-400 min-1; maximum speed 160 km/h; acceleration 0-100 km/h in 13.4 s; battery capacity 1778 Wh
 
-(a) 10 min b) 16 min c) 30 min d) 2 h e) 300 s
+a) 10 min b) 16 min c) 30 min d) 2 hrs e) 300 s
 
 **Topic:** [[Conservation of Energy]], [[Circuits]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Conservation Laws (metodo)|Conservation Laws]]
@@ -1665,7 +1493,7 @@ of the battery
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="OBF 2007 — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/battery"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="OBF 2007 — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/battery,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1729,53 +1557,59 @@ soma das correntes junção A é sempre zero.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quesito 16
+Domanda 16
 
-Considerando che sempre più componenti elettronici e elementi di comfort, come il servosterzo e l'aria condizionata, vengono aggiunti alle automobili, diventa interessante comprendere il funzionamento di uno dei primi circuiti elettrici introdotti nell'automobile: quello che fa funzionare i fari dell'automobile.
-Erroneamente, si può pensare che le lampade dei fari siano collegate alla batteria, la quale fornirebbe la corrente elettrica necessaria per l'illuminazione.
-Tuttavia, osserviamo che la durata della carica elettrica della batteria è finita, così è stato necessario introdurre un generatore di corrente elettrica, chiamato alternatore, che ricarica la batteria e allo stesso tempo fornisce corrente elettrica alle lampade dell'automobile (schema sopra).
-In relazione a quanto detto, quale delle affermazioni seguenti è falsa?
+Poiché sempre più componenti elettronici e dotazioni di comfort, come lo sterzo idraulico e l'aria condizionata, vengono aggiunti alle automobili, è interessante comprendere il funzionamento di uno dei primi circuiti elettrici introdotti nell'automobile: quello che fa funzionare i fari dell'automobile. Erroneamente, si può pensare che le lampadine dei fari siano collegate alla batteria, la quale fornirebbe la corrente elettrica necessaria per l'illuminazione. Tuttavia, osserviamo che la durata della carica elettrica della batteria è finita; pertanto, è stato necessario introdurre un generatore di corrente elettrica, chiamato alternatore, che ricarica la batteria e, allo stesso tempo, fornisce corrente elettrica alle lampadine dell'automobile (schema sopra). In relazione a quanto detto, quale delle seguenti affermazioni è falsa?
 
 a)
-L'alternatore, generatore di energia elettrica, genera sempre corrente elettrica alla batteria e questa ha il ruolo di fornire corrente elettrica alla lampada.
+L'alternatore, generatore di energia elettrica, genera sempre corrente elettrica verso la batteria, e questa ha il compito di fornire corrente elettrica alla lampadina.
 
 b)
-Se la differenza di potenziale ai terminali della batteria è di 12,0 V ci sarà sempre corrente elettrica che fluisce verso il terminale positivo della stessa, ricaricando la batteria.
+Se la differenza di potenziale ai morsetti della batteria sarà di 12,0 V, ci sarà sempre una corrente elettrica che fluirà verso il morsetto positivo della stessa, ricaricando la batteria.
 c)
-In questa configurazione l'origine del flusso di corrente elettrica verso la lampada verrà sempre dall'alternatore e quando l'alternatore non starà funzionando, cioè quando il MCI è fermo, la corrente elettrica verrà dalla batteria.
+In questa configurazione, l'origine del flusso di corrente elettrica destinato alla lampada proverrà sempre dall'alternatore; quando l'alternatore non sarà in funzione, cioè quando l'MCI sarà fermo, la corrente elettrica proverrà dalla batteria.
 
 d)
-Una rappresentazione dello schema elettrico menzionato può essere data dal diagramma elettrico.
+Una rappresentazione dello schema elettrico menzionato può essere fornita dal diagramma elettrico.
 
 e)
-A causa della legge di conservazione della carica elettrica, la somma delle correnti nel nodo A è sempre zero.
+In virtù della legge di conservazione della carica elettrica, la somma delle correnti nel nodo A è sempre zero.
+
+**Topic:** [[Circuits]]
+**Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Battery (object)|Battery]]
+**Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1sS1CEQSTzrVV4j0vpLhcE2jmnd9KEOJP/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
 Question 16
 
-Bearing in mind that more and more electronic components and comfort items, such as power steering and air conditioning, are being added to automobiles, it becomes interesting to understand the operation of one of the first electrical circuits introduced in the automobile: the one that makes the automobile's headlights work.
-Erroneously, one might think that the headlight lamps are connected to the battery, which would supply the electric current necessary for illumination.
-However, we observe that the duration of the battery's electrical charge is finite, so it was necessary to introduce an electric current generator, called an alternator, which recharges the battery and at the same time supplies electric current to the automobile's lamps (scheme above).
-With regard to what has been said, which of the following statements is false?
+Given that more and more electronic components and comfort features, such as power steering and air conditioning, are being added to automobiles, it is interesting to understand how one of the first electrical circuits introduced in automobiles works: the one that operates the car's headlights. It might be mistakenly thought that the headlight bulbs are connected to the battery, which would supply the electrical current needed for illumination. However, we observe that the battery's electrical charge lasts for only a finite time; therefore, it was necessary to introduce an electrical current generator called an alternator, which recharges the battery and at the same time supplies electrical current to the car's bulbs (diagram above). In relation to what has been said, which of the following statements is false?
 
 a)
-The alternator, a generator of electrical energy, always generates electric current for the battery, and this has the role of supplying electric current to the lamp.
+The alternator, an electrical power generator, always generates electric current for the battery, and the battery's role is to supply electric current to the lamp.
 
 b)
-If the potential difference at the battery terminals is 12.0 V, there will always be electric current flowing toward its positive terminal, recharging the battery.
+If the potential difference across the battery terminals is 12.0 V, an electric current will always flow toward the battery's positive terminal, recharging the battery.
 c)
-In this configuration the origin of the flow of electric current to the lamp will always come from the alternator, and when the alternator is not working, that is, when the ICE is stopped, the electric current will come from the battery.
+In this configuration, the source of the electric current flow to the lamp will always be the alternator; and when the alternator is not operating—that is, when the MCI is stopped—the electric current will come from the battery.
 
 d)
-A representation of the mentioned electrical scheme can be given by the electrical diagram.
+A representation of the mentioned electrical schematic can be provided by the electrical diagram.
 
 e)
 Due to the law of conservation of electric charge, the sum of the currents at junction A is always zero.
 
+**Topic:** [[Circuits]]
+**Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Battery (object)|Battery]]
+**Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1sS1CEQSTzrVV4j0vpLhcE2jmnd9KEOJP/view)
 
 
-<span class="atom-split" id="q17" data-atom="q17" data-title="OBF 2007 — Quesito 17" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/battery"></span>
+
+<span class="atom-split" id="q17" data-atom="q17" data-title="OBF 2007 — Quesito 17" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/battery,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1827,7 +1661,7 @@ a) 10 A b) 6 A c) 9 A d) 5 A e) 4 A
 
 
 
-<span class="atom-split" id="q18" data-atom="q18" data-title="OBF 2007 — Quesito 18" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/spring"></span>
+<span class="atom-split" id="q18" data-atom="q18" data-title="OBF 2007 — Quesito 18" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/spring,topic/newtonian-mechanics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1867,14 +1701,7 @@ fluído é proporcional a velocidade.
 
 Domanda 18
 
-In un'auto, le quattro ruote sono collegate, abbiamo il
-un insieme genericamente chiamato sospensione (vedi
-figura seguente). Questo gruppo ha il ruolo di mantenere il
-il dinamismo dell'auto. E composto dalla mola
-e l'ammortizzatore. Quando la mola è allungata e
-l'oggetto nel fluido è al punto più basso, il secondo
-La legge di Newton che meglio descrive questa situazione
-la situazione è:
+Sull'automobile, con le quattro ruote collegate, abbiamo l'insieme comunemente chiamato sospensione (vedi figura sotto). Questo insieme ha il compito di mantenere l'equilibrio dinamico dell'automobile. È composto dalla molla e dall'ammortizzatore. Quando la molla è tesa e l'oggetto nel fluido si trova nel punto più basso, la seconda legge di Newton che descrive meglio questa situazione è:
 
 - **A.** -ma = -kx - bv
 - **B.** -ma = kx + bv
@@ -1882,29 +1709,20 @@ la situazione è:
 - **D.** ma = kx + bv
 - **E.** ma = kx – bv
 
-È opportuno chiarire che il termine bv ha il
-la stessa rola esercitata dalla forza di resistenza del
-Car discussed in Question 5 , solo che la resistenza del
-il flusso è proporzionale alla velocità.
+È opportuno chiarire che il termine bv svolge lo stesso ruolo svolto dalla forza di resistenza dell'auto discussa nella questione 5, solo che la resistenza del fluido è proporzionale alla velocità.
 
 **Topic:** [[Newtonian Mechanics]], [[Oscillations & Waves]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Differential Equations (metodo)|Differential Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1sS1CEQSTzrVV4j0vpLhcE2jmnd9KEOJP/view)
+**Risposta:** **B**
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question No 18
+Question 18
 
-In the car, coupled with the four wheels, we have the
-the total, generically called suspension (see
-(see figure below). This set has the role of maintaining the
-the dynamic balance of the car. And made of spring
-and the shock absorber. When the spring is stretched and
-The object in the fluid is at the lowest point, the second
-Newton's law that best describes this situation is
-The situation is:
+In a motor vehicle, with all four wheels attached, we have the assembly commonly referred to as the suspension (see the figure below). This assembly serves to maintain the dynamic balance of the motor vehicle. It consists of the spring and the shock absorber. When the spring is stretched and the object in the fluid is at its lowest point, the second law of Newton that best describes this situation is:
 
 - **A.** -ma = -kx - bv
 - **B.** -ma = kx + bv
@@ -1912,20 +1730,18 @@ The situation is:
 - **D.** ma = kx + bv
 - **E.** ma = kx – bv
 
-It is appropriate to clarify that the term bv has the following meanings:
-the same role exercised by the resistance force of the
-The car discussed in Question 5 only the resistance of the
-fluid is proportional to velocity.
+It is advisable to clarify that the term bv plays the same role as the resistive force of the car discussed in Question 5, except that the fluid resistance is proportional to velocity.
 
 **Topic:** [[Newtonian Mechanics]], [[Oscillations & Waves]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Differential Equations (metodo)|Differential Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1sS1CEQSTzrVV4j0vpLhcE2jmnd9KEOJP/view)
+**Answer:** **B**
 
 
 
-<span class="atom-split" id="q19" data-atom="q19" data-title="OBF 2007 — Quesito 19" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/spring"></span>
+<span class="atom-split" id="q19" data-atom="q19" data-title="OBF 2007 — Quesito 19" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/spring,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1957,16 +1773,7 @@ a) 1,00 s b) 1,50 s c) 2,00 s d) 1,20 s e) 2,40 s
 
 Domanda 19
 
-Supponiamo che i quattro ammortizzatori della macchina
-Se ti sono rotte, ti sei tolto solo le sorgenti.
-Un certo momento, sei andato a prendere un libro
-all'interno dell'auto, quando entrò, tutto il sistema è rimasto in MHS.
-Scommettere le eventuali forze di attrito del sistema
-e supponendo che l'elasticità della gomma non influisca
-all'oscillazione. Qual è il periodo di oscillazione se il suo
-massa è di 80 kg e la costante elastica di ciascuna
-la molla di sospensione è di k = 500 N/m. Considerare
-la semplicità che $\pi$ = 3?
+Supponiamo che i quattro ammortizzatori dell'auto si siano rotti e che tu li abbia rimossi, rimanendo solo le molle. In un certo momento, sei andato a prendere un libro nell'auto e, al momento di salire, l'intero sistema è entrato in moto armonico semplice. Trascurando le eventuali forze di attrito del sistema e supponendo che l'elasticità del pneumatico non influisca sull'oscillazione, quale sarà il periodo di oscillazione se la tua massa sarà di 80 kg e la costante elastica di ciascuna molla di sospensione sarà k = 500 N/m? Per semplicità, considera che $\pi$ = 3?
 
 a) 1,00 s b) 1,50 s c) 2,00 s d) 1,20 s e) 2,40 s
 
@@ -1978,18 +1785,9 @@ a) 1,00 s b) 1,50 s c) 2,00 s d) 1,20 s e) 2,40 s
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question No 19
+Question 19
 
-Let's assume that the four shock absorbers in the car
-broke you took them out leaving only the springs.
-At one point, you went to get a book.
-In the car, when you entered the system, it was all MHS.
-Disregarding the potential frictional forces of the system
-and assuming that the elasticity of the tyre does not influence
-in the oscillation. What will be the swing period if your
-mass is 80 kg and the elastic constant of each
-The suspension spring shall be k = 500 N/m. Consider the following:
-Simplicity that $\pi$ = 3?
+Suppose the car's four shock absorbers have broken; you have removed them, leaving only the springs. At a certain moment, you went to fetch a book from the car, and when you got in, the whole system was in MHS. Ignoring any frictional forces in the system and assuming that the elasticity of the tire does not affect the oscillation: what will the period of oscillation be if your mass is 80 kg and the spring constant of each suspension spring is k = 500 N/m? For simplicity, assume that $\pi$ = 3?
 
 a) 1,00 s b) 1,50 s c) 2,00 s d) 1,20 s e) 2,40 s
 
@@ -2001,7 +1799,7 @@ a) 1,00 s b) 1,50 s c) 2,00 s d) 1,20 s e) 2,40 s
 
 
 
-<span class="atom-split" id="q20" data-atom="q20" data-title="OBF 2007 — Quesito 20" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q20" data-atom="q20" data-title="OBF 2007 — Quesito 20" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -2096,21 +1894,20 @@ e
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quesito 20
+Domanda 20
 
-Nella figura seguente vedi un oggetto che si muove dalla tua sinistra verso la tua destra, mentre produce onde superficiali circolari nell'acqua.
-Questa immagine può rappresentare un'ambulanza con la sirena in funzione.
+Nella figura seguente si vede un oggetto muoversi da sinistra verso destra rispetto all'osservatore, producendo al contempo onde superficiali circolari nell'acqua. Questa immagine può rappresentare un'ambulanza con la sirena in funzione.
 
-Rispetto a questo fenomeno, quale delle risposte seguenti è errata?
+Riguardo a questo fenomeno, quale delle risposte seguenti è errata?
 
 - **A.** Si chiama effetto Doppler.
-- **B.** Il suono della sirena diventa più grave sul lato sinistro e più acuto sul lato destro
-c) Le due onde si propagano, necessariamente, in mezzi materiali.
-d) La velocità del suono nell'acqua e nell'aria sono uguali.
-e) La sirena, funzionando da ferma, genera onde sonore sferiche.
-FOGLIO DELLE RISPOSTE DEL
-3o Serie
-Compilare usando lettere maiuscole
+- **B.** Il suono delle sirene diventa più grave sul lato
+Sinistro e più acuto sul lato destro
+c) Le due onde si propagano necessariamente in mezzi materiali.
+d) La velocità del suono nell'acqua e nell'aria
+Sono uguali.
+e) La sirena, quando funziona a motore fermo, genera
+Onde sonore sferiche. FOGLIO DELLE RISPOSTE DELLA 3ª SERIE Compilare usando caratteri stampatelli
 
 Nome: ________________________________________
 
@@ -2122,8 +1919,7 @@ Comune_________________________Stato________
 
 Firma______________________________________
 
-a b c d e
-01
+a b c d e 01
 
 02
 
@@ -2165,27 +1961,32 @@ a b c d e
 
 1a Fase
 
+**Topic:** [[Oscillations & Waves]]
+**Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1sS1CEQSTzrVV4j0vpLhcE2jmnd9KEOJP/view)
+
 <div class="qlang-split" data-lang="en"></div>
 
 Question 20
 
-In the following figure you see an object moving from your left to your right, while at the same time producing circular surface waves in the water.
-This image can represent an ambulance with its siren on.
+In the figure below, you can see an object moving from your left to your right while generating circular surface waves in the water. This image could represent an ambulance with its siren on.
 
-Regarding this phenomenon, which of the answers below is incorrect?
+With regard to this phenomenon, which of the following answers is incorrect?
 
 - **A.** It is called the Doppler effect.
-- **B.** The sound of the siren is lower on the left side and higher on the right side
+- **B.** The sound of the siren becomes deeper on the side
+Left and sharper on the right side
 c) The two waves necessarily propagate in material media.
-d) The speed of sound in water and in air are equal.
-e) The siren, when operating while stationary, generates spherical sound waves.
-ANSWER SHEET OF
-3rd Grade
-Fill in using block letters
+d) The speed of sound in water and in air
+They are equal.
+e) When a siren operates while stationary, it generates
+Spherical sound waves. 3rd Series ANSWER SHEET: Fill in using block letters
 
 Name: ________________________________________
 
-Grade: ___ E-mail________________________________
+Series: ___ Email________________________________
 
 School:________________________________________
 
@@ -2193,8 +1994,7 @@ Municipality_________________________State________
 
 Signature______________________________________
 
-a b c d e
-01
+a b c d e 01
 
 02
 
@@ -2234,4 +2034,10 @@ a b c d e
 
 20
 
-1st Phase
+1a Phase
+
+**Topic:** [[Oscillations & Waves]]
+**Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1sS1CEQSTzrVV4j0vpLhcE2jmnd9KEOJP/view)

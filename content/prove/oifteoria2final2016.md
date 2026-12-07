@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Brasile 2016 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Elettromagnetismo,object/cylinder"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Brasile 2016 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Elettromagnetismo,object/cylinder,topic/rigid-body-statics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -35,12 +35,7 @@ Dados: sen30 = 1⁄2 ; sen60 = $\sqrt{}3$ /2 ; cos30 = $\sqrt{}3$ /2 ; cos60 = 1
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 1 (25 punti).
-Tre cilindri identici con i loro assi paralleli sono su una superficie aspra,
-con due cilindri che si trovano in basso e il terzo appoggiato su entrambi
-cilindri, vide la figura sotto. Determina l'angolo minimo che la direzione della forza agendo
-tra la superficie e il cilindro fa l'asse verticale.
-Data: sen30 = 1⁄2; sen60 = $\sqrt{}3$ /2; cos30 = $\sqrt{}3$ /2; cos60 = 1⁄2
+Domanda 1 (25 punti). Tre cilindri identici, con i loro assi paralleli, si trovano su una superficie ruvida: due cilindri sono in basso e il terzo poggia sui due cilindri, vedi la figura sottostante. Determina l'angolo minimo che la direzione della forza agente tra la superficie e il cilindro forma con l'asse verticale. Dati: sen30 = 1⁄2 ; sen60 = $\sqrt{}3$ /2 ; cos30 = $\sqrt{}3$ /2 ; cos60 = 1⁄2
 
 **Topic:** [[Rigid Body Statics]], [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -50,12 +45,7 @@ Data: sen30 = 1⁄2; sen60 = $\sqrt{}3$ /2; cos30 = $\sqrt{}3$ /2; cos60 = 1⁄2
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 1 (25 points).
-Three identical cylinders with their parallel axes are on a rough surface,
-The second cylinder is placed on the bottom and the third cylinder is placed on the bottom.
-cylinders, see figure below. Determine the minimum angle that the direction of the force acting
-between the surface and the cylinder makes the vertical axis.
-Dados: sen30 = 1⁄2 ; sen60 = $\sqrt{}3$ /2 ; cos30 = $\sqrt{}3$ /2 ; cos60 = 1⁄2
+Question 1 (25 points). Three identical cylinders with parallel axes lie on a rough surface; two of the cylinders are at the bottom, and the third rests on the other two, as shown in the figure below. Determine the minimum angle that the direction of the force acting between the surface and the cylinder makes with the vertical axis. Given: sin30 = 1⁄2; sin60 = $\sqrt{}3$ /2; cos30 = $\sqrt{}3$ /2; cos60 = 1⁄2
 
 **Topic:** [[Rigid Body Statics]], [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -65,7 +55,7 @@ Dados: sen30 = 1⁄2 ; sen60 = $\sqrt{}3$ /2 ; cos30 = $\sqrt{}3$ /2 ; cos60 = 1
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Brasile 2016 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Elettromagnetismo,object/capacitor,object/resistor"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Brasile 2016 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Elettromagnetismo,object/capacitor,object/resistor,topic/electrostatics,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -117,7 +107,7 @@ where C is the capacitance of the capacitor in the middle.
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Brasile 2016 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Elettromagnetismo,object/cylinder,object/electron"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Brasile 2016 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Elettromagnetismo,object/cylinder,object/electron,topic/electrostatics,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -140,13 +130,7 @@ campo H?
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 3 (25 punti).
-Il magnetrone è composto da un filamento cilindrico di raggio a, all'interno di una piastra
-a. cilindro conduttore a raggio b. Il filamento viene atterrato e viene applicata una
-voltage V positivo, e un campo magnetico uniforme H è diretto lungo l'asse
-del cilindro. Gli elettroni partono dal filamento a velocità zero verso la placca.
-Sotto quel valore di voltage applicato alla scheda la corrente sarà cancellata da
-campo H?
+Domanda 3 (25 punti). Il magnetron è costituito da un filamento cilindrico di raggio a, all'interno di una piastra cilindrica conduttrice di raggio b. Il filamento è collegato a terra e alla piastra viene applicata una tensione positiva V; inoltre, un campo magnetico uniforme H è diretto lungo l'asse del cilindro. Gli elettroni partono dal filamento con velocità nulla in direzione della piastra. Al di sotto di quale valore della tensione applicata alla piastra il campo H sopprimerà la corrente?
 
 **Topic:** [[Electrostatics]], [[Magnetism]]
 **Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Electric Potential Method (metodo)|Electric Potential Method]]
@@ -156,13 +140,7 @@ campo H?
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 3 (25 points).
-The magnetron is composed of a cylindrical filament of radius a, inside a plate
-a cylindrical conductor of radius b. The filament is ground and a
-positive voltage V, and a uniform magnetic field H is directed along the axis
-the cylinder. The electrons leave the filament at zero velocity towards the plate.
-Below which voltage value applied to the plate the current shall be removed by
-field H?
+Question 3 (25 points). The magnetron consists of a cylindrical filament of radius a, inside a conductive cylindrical plate of radius b. The filament is grounded, a positive voltage V is applied to the plate, and a uniform magnetic field H is directed along the cylinder's axis. The electrons start from the filament with zero velocity and move toward the plate. Below what value of the voltage applied to the plate will the current be suppressed by the field H?
 
 **Topic:** [[Electrostatics]], [[Magnetism]]
 **Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Electric Potential Method (metodo)|Electric Potential Method]]
@@ -172,7 +150,7 @@ field H?
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Brasile 2016 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Elettromagnetismo,object/star"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Brasile 2016 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Elettromagnetismo,object/star,topic/wave-optics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -219,37 +197,17 @@ Olimpíadas Internacionais de Física
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 4 (25 punti).
-Un rilevatore di microonde è situato sul bordo di un lago a 0,5 m di altezza
-livello dell'acqua. Quando una stella emette un'onda monocromatica di 20 cm di
-L'onda di lunghezza si apre lentamente all'orizzonte, il rilevatore indica successivi
-massimi e minimi nel segnale di intensità. Determina quale angolo sopra l'orizzonte
-La stella sarà presente quando si scoprirà il primo massimo?
-3
+Domanda 4 (25 punti). Un rilevatore di microonde è situato sul bordo di un lago, a 0,5 m di altezza rispetto al livello dell'acqua. Quando una stella che emette microonde monocromatiche con lunghezza d'onda di 20 cm emerge lentamente all'orizzonte, il rilevatore indica massimi e minimi successivi nel segnale di intensità. Determina a quale angolo sopra l'orizzonte si troverà la stella quando viene rilevato il primo massimo? 3
 
-Valutamento teorico II Selezione finale 2016
-Olimpiadi Internazionali di Fisica
-12 aprile 2016
-4
+Valutazione Teorica II Selezione Finale 2016 Olimpiadi Internazionali di Fisica 12 aprile 2016 4
 
-Valutamento teorico II Selezione finale 2016
-Olimpiadi Internazionali di Fisica
-12 aprile 2016
-5
+Valutazione Teorica II Selezione Finale 2016 Olimpiadi Internazionali di Fisica 12 aprile 2016 5
 
-Valutamento teorico II Selezione finale 2016
-Olimpiadi Internazionali di Fisica
-12 aprile 2016
-6
+Valutazione Teorica II Selezione Finale 2016 Olimpiadi Internazionali di Fisica 12 aprile 2016 6
 
-Valutamento teorico II Selezione finale 2016
-Olimpiadi Internazionali di Fisica
-12 aprile 2016
-7
+Valutazione Teorica II Selezione Finale 2016 Olimpiadi Internazionali di Fisica 12 aprile 2016 7
 
-Valutamento teorico II Selezione finale 2016
-Olimpiadi Internazionali di Fisica
-12 aprile 2016
+Valutazione Teorica II Selezione Finale 2016 Olimpiadi Internazionali di Fisica 12 aprile 2016
 
 **Topic:** [[Wave Optics]], [[Oscillations & Waves]]
 **Metodi:** [[Superposition Principle (metodo)|Superposition Principle]], [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]]
@@ -259,30 +217,20 @@ Olimpiadi Internazionali di Fisica
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 4 (25 points).
-A microwave detector is located at the edge of a lake, 0.5 m above the water level. When a star emitting monochromatic microwaves of wavelength 20 cm slowly rises above the horizon, the detector registers successive maxima and minima in the signal intensity. Determine the angle above the horizon at which the star will be located when the first maximum is detected?
+Question 4 (25 points). A microwave detector is located at the edge of a lake, 0.5 m above the water level. When a star emitting monochromatic microwaves with a wavelength of 20 cm slowly appears on the horizon, the detector indicates successive maxima and minima in the intensity signal. Determine the angle above the horizon at which the star will be when the first maximum is detected? 3
 
-3
-Theoretical Examination II Final Selection 2016
-International Physics Olympiad
-April 12, 2016
+Theoretical Assessment II Final Selection 2016 International Physics Olympiad April 12, 2016 4
 
-4
-Theoretical Examination II Final Selection 2016
-International Physics Olympiad
-April 12, 2016
+Theoretical Assessment II Final Selection 2016 International Physics Olympiad April 12, 2016 5
 
-5
-Theoretical Examination II Final Selection 2016
-International Physics Olympiad
-April 12, 2016
+Theoretical Assessment II Final Selection 2016 International Physics Olympiad April 12, 2016 6
 
-6
-Theoretical Examination II Final Selection 2016
-International Physics Olympiad
-April 12, 2016
+Theoretical Assessment II Final Selection 2016 International Physics Olympiad April 12, 2016 7
 
-7
-Theoretical Examination II Final Selection 2016
-International Physics Olympiad
-April 12, 2016
+Theoretical Assessment II, Final Selection 2016, International Physics Olympiad, 12 April 2016
+
+**Topic:** [[Wave Optics]], [[Oscillations & Waves]]
+**Metodi:** [[Superposition Principle (metodo)|Superposition Principle]], [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Star (object)|Star]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/10YL7yroN2ayZOVMDOVQepaktpAGyPLoU/view)

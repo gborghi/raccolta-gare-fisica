@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2008 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/cylinder"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2008 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/cylinder,topic/rotational-dynamics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -41,14 +41,8 @@ Fig. 1
 
 <div class="qlang-split" data-lang="it"></div>
 
-1. Due assi uguali sono costruiti in forma di tre cilindri
-Concentri i cui raggi valono rispettivamente $R$, $2R$ e $3R$ e la distanza
-tra i centri vale $L = 3\pi R$. Entrambi gli assi girano con la stessa
-per la durata di rotazione $T_0$ e tre nastri sono attaccati agli assi come mostra la
-- Figura. Su ogni cintura c'è un marchio che, in questo istante, $t = 0$
-allineato al punto O. Supponiamo che le spine girino senza
-scivolare sugli assi, che è il tempo più breve per i tre marchi
-sono riallineati con il riferimento O?
+1. Due assi identici sono realizzati sotto forma di tre cilindri
+Cerchi concentrici i cui raggi valgono rispettivamente $R$, $2R$ e $3R$, e la distanza tra i centri vale $L = 3\pi R$. Entrambi gli alberi ruotano con lo stesso periodo di rotazione $T_0$, e tre cinghie sono fissate sugli alberi come mostra la figura. Su ciascuna cinghia c'è un segno, che nell'istante $t = 0$ è allineato con il riferimento O. Supponendo che le cinghie girino senza slittare sugli alberi, qual è il tempo minimo perché i tre segni siano di nuovo allineati con il riferimento O?
 
 $O$, $R$, $2R$, $3R$, $L=3R$
 
@@ -62,14 +56,8 @@ Fig. 1
 
 <div class="qlang-split" data-lang="en"></div>
 
-1. Two equal axes are constructed in the shape of three cylinders
-concentric beams with radii $R$, $2R$ and $3R$ respectively and distance
-between centres is $L = 3\pi R$. Both axes rotate with the same
-rotation period $T_0$ and three straps are attached to the axles as shown in
-It's a figure. Each belt has a mark, which is instantly $t = 0$
-aligned with reference O. Assuming the wires rotate without
-slip on the axles, which is the shortest time for the three marks
-Are they aligned again with the O reference?
+1. Two identical shafts are constructed in the form of three cylinders
+Concentric circles with radii equal to $R$, $2R$, and $3R$, respectively, and a distance between the centers equal to $L = 3\pi R$. Both shafts rotate with the same rotation period $T_0$, and three belts are attached to the shafts as shown in the figure. On each belt there is a mark that, at the instant $t = 0$, is aligned with reference point O. Assuming the belts rotate without slipping on the shafts, what is the shortest time for all three marks to be aligned again with reference point O?
 
 $O$, $R$, $2R$, $3R$, $L=3R$
 
@@ -83,7 +71,7 @@ Fig. 1
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2008 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/lens"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2008 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/lens,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -106,13 +94,8 @@ Determine $n$ e os raios de curvatura da lente.
 
 <div class="qlang-split" data-lang="it"></div>
 
-2. Un biconvex è costruito con un'indice di plastica di
-la rifrazione $n$. Facendo un esperimento in aria, si osserva che quando un
-l'oggetto è posto a una distanza $p = 45\ \text{cm}$ dalla lente, un'immagine reale è
-formata a 360 cm dalla lente. Ripetendo l'esperimento in un liquido
-di indice di refrazione $n_\ell = 1{,}5$, per un oggetto a stessa distanza
-La lente $p = 45\ \text{cm}$, si ottiene un'immagine virtuale a 30 cm dalla lente.
-Determina $n$ e i raggi di curvatura della lente.
+2. Una lente biconvessa è realizzata con una plastica a indice di
+Rifrazione $n$. Eseguendo un esperimento nell'aria, si osserva che, quando un oggetto viene collocato a una distanza $p = 45\ \text{cm}$ dalla lente, si forma un'immagine reale a 360 cm dalla lente. Ripetendo l'esperimento all'interno di un liquido con indice di rifrazione $n_\ell = 1{,}5$, per un oggetto alla stessa distanza $p = 45\ \text{cm}$ dalla lente, si ottiene un'immagine virtuale a 30 cm dalla lente. Determinare $n$ e i raggi di curvatura della lente.
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Snell's Law (metodo)|Snell's Law]]
@@ -122,13 +105,8 @@ Determina $n$ e i raggi di curvatura della lente.
 
 <div class="qlang-split" data-lang="en"></div>
 
-2. A biconvex lens is constructed from a plastic index of
-refração $n$. When you do an experiment in the air, you notice that when a
-The object is placed at a distance $p = 45\ \text{cm}$ from the lens, a real image is
-formed at 360 cm from the lens. Repeating the experiment in a liquid
-of a refractive index $n_\ell = 1{,}5$, for an object at the same distance
-$p = 45\ \text{cm}$ da lente, obtém-se uma imagem virtual a 30 cm da lente.
-Determine $n$ and the lens's beams of curvature.
+2. A biconvex lens is made from a plastic with a refractive index of
+Refraction $n$. In an experiment conducted in air, it is observed that when an object is placed at a distance $p = 45\ \text{cm}$ from the lens, a real image is formed 360 cm from the lens. Repeating the experiment inside a liquid with a refractive index of $n_\ell = 1{,}5$, for an object at the same distance $p = 45\ \text{cm}$ from the lens, a virtual image is obtained 30 cm from the lens. Determine $n$ and the radii of curvature of the lens.
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Snell's Law (metodo)|Snell's Law]]
@@ -138,7 +116,7 @@ Determine $n$ and the lens's beams of curvature.
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2008 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/tank-container"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2008 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/tank-container,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -160,29 +138,14 @@ Fig. 2
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1rMszrxJOhlS3L_ptbphtf5gYv1jot69K/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-3. (Quesito esclusivo del 1° anno) In un recipiente di capacità termica trascurabile c'è una miscela di acqua e ghiaccio. La massa di questa miscela è di 10 kg. Il recipiente viene posto all'interno di una casa e immediatamente si inizia la misurazione della temperatura della miscela in funzione del tempo. Il grafico ottenuto è indicato nella figura 2. Qual era la massa di ghiaccio che esisteva nel recipiente quando questo fu posto in questa residenza?
-Si consideri che il calore latente di fusione del ghiaccio vale $3{,}0\times10^5$ J/kg e che il calore specifico dell'acqua è 4200 J/(kg K).
-
-$T\,(^\circ\text{C})$: 1, 2, 3, 4 — $t$(min): 0, 20, 40, 60
-
-Fig. 2
-
-<div class="qlang-split" data-lang="en"></div>
-
-3. (First year exclusive question) In a heat capacity container
-There's a mix of water and ice. The mass of this mixture is
-de 10 kg. The container is placed inside a house and
-immediately start measuring the temperature of the mixture in function
-of time. The resulting graph is shown in Figure 2. What was the mass of
-ice that existed in the container when it was placed in this residence?
-Consider that the latent heat of ice melting is $3{,}0\times10^5$ J/kg and that the
-The specific heat of the water is 4200 J/(kg K).
+3. (Domanda esclusiva del 1st anno) In un recipiente di capacità termica
+Disprezzabile, esiste una miscela di acqua e ghiaccio. La massa di questa miscela è di 10 kg. Il recipiente viene collocato all'interno di una casa e immediatamente si inizia a misurare la temperatura della miscela in funzione del tempo. Il grafico ottenuto è mostrato nella figura 2. Qual era la massa di ghiaccio presente nel recipiente quando questo fu collocato in questa abitazione? Si consideri che il calore latente di fusione del ghiaccio vale $3{,}0\times10^5$ J/kg e che il calore specifico dell'acqua è 4200 J/(kg K).
 
 $T\,(^\circ\text{C})$: 1, 2, 3, 4 — $t$(min): 0, 20, 40, 60
 
@@ -191,12 +154,27 @@ Fig. 2
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1rMszrxJOhlS3L_ptbphtf5gYv1jot69K/view)
+
+<div class="qlang-split" data-lang="en"></div>
+
+3. (Question exclusive to 1st Year) In a container with thermal capacity
+Despicable: there is a mixture of water and ice. The mass of this mixture is 10 kg. The container is placed inside a house, and measurement of the temperature of the mixture as a function of time begins immediately. The graph obtained is shown in Figure 2. What was the mass of ice present in the container when it was placed in this residence? Assume that the latent heat of fusion of ice is $3{,}0\times10^5$ J/kg and that the specific heat capacity of water is 4200 J/(kg K).
+
+$T\,(^\circ\text{C})$: 1, 2, 3, 4 — $t$(min): 0, 20, 40, 60
+
+Fig. 2
+
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
+**Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1rMszrxJOhlS3L_ptbphtf5gYv1jot69K/view)
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2008 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/gas"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2008 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/gas,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -232,26 +210,8 @@ balões, das cordas e do próprio gás.
 
 <div class="qlang-split" data-lang="it"></div>
 
-4. Un piano di piattaforma A, è stato progettato per essere utilizzato in
-acqua di mare, la cui densità è del 3% superiore a quella dell'acqua dolce. Quando lui
-è pieno di carico, il livello dell'acqua raggiunge la linea di sicurezza, che
-è al di sopra $h_m$ della base inferiore. Tuttavia, i promotori di un evento
-Volevano usare lo stesso palco in un lago d'acqua dolce. Centinaia di
-che con il carico totale il livello di sicurezza sarebbe superato, essi
-Proposta di
-a
-sponsor
-che,
-em
-Scambio
-de
-pubblicità,
-La maggior parte delle persone che si trovano in questo paese hanno un'aria di lavoro di lavoro che non è stata sufficiente.
-una decima della densità dell'aria) che sarebbero attaccate a punti
-convenienti per riportare il palco alla linea di sicurezza originale.
-Sapendo che il carico totale, compreso il peso del palco stesso, è di
-6400 kg, calcola il volume di ogni pallone. Desprezzi le masse dei
-ballo, corde e gas stesso.
+4. Un palco galleggiante con base piana A è stato progettato per essere utilizzato in
+Acqua di mare, la cui densità è superiore del 3% a quella dell'acqua dolce. Quando è a pieno carico, il livello dell'acqua raggiunge la linea di sicurezza, che si trova all'altezza di $h_m$ dalla base inferiore. Tuttavia, i promotori di un evento vollero utilizzare lo stesso palco in un lago d'acqua dolce. Consapevoli che, a pieno carico, il livello di sicurezza sarebbe stato superato, proposero agli sponsor che, in cambio di pubblicità, provvedessero a fornire quattro palloni identici pieni di un gas (la cui densità è un decimo di quella dell'aria), i quali sarebbero stati legati in punti opportuni affinché il palco tornasse alla linea di sicurezza originale. Sapendo che il carico totale, compresa la massa del palco stesso, è di 6400 kg, calcola il volume di ciascun pallone. Trascura le masse dei palloni, delle corde e del gas stesso.
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -261,13 +221,18 @@ ballo, corde e gas stesso.
 
 <div class="qlang-split" data-lang="en"></div>
 
-4. A floating platform, with a flat base A, was designed to be used in seawater, whose density is 3% greater than that of fresh water. When it is fully loaded, the water level reaches the safety line, which is at a height $h_m$ from the lower base. However, the organizers of an event wanted to use this same platform in a freshwater lake. Aware that with a full load the safety line would be exceeded, they proposed to the sponsors that, in exchange for advertising, they provide four identical balloons filled with a gas (whose density is one tenth of the density of air), which would be tied at convenient points so that the platform would return to the original safety line.
-Knowing that the total load, including the mass of the platform itself, is
-6400 kg, calculate the volume of each balloon. Neglect the masses of the balloons, the ropes, and the gas itself.
+4. A floating stage with a flat base A was designed to be used in
+sea water, whose density is 3% greater than that of fresh water. When it is fully loaded, the water level reaches the safety line, which is at a height of $h_m$ from the lower base. However, the promoters of an event wanted to use this same stage on a freshwater lake. Aware that, when fully loaded, the safety level would be exceeded, they proposed to the sponsors that, in exchange for advertising, the sponsors provide four identical balloons filled with a gas (whose density is one tenth of the density of air); the balloons would be tied at suitable points so that the stage would return to the original safety line. Given that the total load, including the mass of the stage itself, is 6400 kg, calculate the volume of each balloon. Neglect the masses of the balloons, the ropes, and the gas itself.
+
+**Topic:** [[Fluid Mechanics]]
+**Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Gas (object)|Gas]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1rMszrxJOhlS3L_ptbphtf5gYv1jot69K/view)
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2008 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/ball,object/rod"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2008 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/ball,object/rod,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -303,24 +268,12 @@ Fig. 3
 
 <div class="qlang-split" data-lang="it"></div>
 
-5. L'energia cinetica di rotazione di un corpo rigido che gira con
-velocità angolare $\omega$ intorno a un certo asse, è data da
-$E_\text{rot} = \frac{1}{2}I\omega^2$. A
-La grandezza $I$ è chiamata momento di inerzia, che dipende non solo dalla
-la massa del corpo, ma anche di come la massa è distribuita intorno
-dell'asse di rotazione. Se un corpo rigido costituito da sedici palle
-di massa uguale $m$ che sono distribuiti simmetricamente lungo il
-due circonferenze di raggi $r$ e $2r$. Sono collegate tra
-se per sottili e rigidi bastone di massa scarsa, come mostra la figura 3.
-Esprimendo il risultato in termini di massa totale $M = 16m$ e di raggio
-externo $R = 2r$, calcule o momento de inércia do corpo na situação onde
-si gira, a velocità angolare costante $\omega$, intorno ad un asse:
+5. L'energia cinetica di rotazione di un corpo rigido che ruota con
+La velocità angolare $\omega$ attorno a un certo asse è data da $E_\text{rot} = \frac{1}{2}I\omega^2$. La grandezza $I$ è chiamata momento d'inerzia; esso dipende non solo dalla massa del corpo, ma anche da come la massa è distribuita attorno all'asse di rotazione. Si consideri un corpo rigido costituito da sedici sfere di ugual massa $m$, distribuite simmetricamente lungo due circonferenze concentriche di raggi $r$ e $2r$. Le sfere sono collegate tra loro da aste sottili e rigide di massa trascurabile, come mostra la figura 3. Esprimendo il risultato in termini della massa totale $M = 16m$ e del raggio esterno $R = 2r$, calcolare il momento d'inerzia del corpo nella situazione in cui esso ruota, con velocità angolare costante $\omega$, attorno a un asse:
 a) perpendicolare al piano che contiene le circonferenze e che passa
-per i loro centri
+per i suoi centri
 b) che appartiene al piano che contiene le circonferenze e che passa per
-Quattro palline.
-Articolo a
-Articolo b
+quattro palle. oggetto a oggetto b
 
 Fig. 3
 
@@ -332,24 +285,12 @@ Fig. 3
 
 <div class="qlang-split" data-lang="en"></div>
 
-5. The kinetic energy of a rotating rigid body rotating with
-angular speed $\omega$ around a given axis, is given by
-$E_\text{rot} = \frac{1}{2}I\omega^2$. A
-The magnitude $I$ is called the moment of inertia, which depends not only on the
-body mass, but also how the mass is distributed around
-the rotating axis. Whether a rigid body made up of sixteen balls
-of the same mass $m$ which are symmetrically distributed along the
-two radial concentric circles $r$ and $2r$. They are connected between
-The product is made from a thin, rigid rod of a despicable mass, as shown in Figure 3.
-Expressing the result in terms of total mass $M = 16m$ and radius
-External $R = 2r$, calculate the moment of inertia of the body in the situation where the body is in a state of inertia
-It rotates, at constant angular speed $\omega$, around an axis:
-(a) perpendicular to the plane containing the circles and passing through the
-by their centres
-(b) which belongs to the plane containing the circles and passes through the
-Four balls.
-the following items are added:
-the following points are added:
+5. The rotational kinetic energy of a rigid body that rotates with
+The angular velocity $\omega$ about a given axis is given by $E_\text{rot} = \frac{1}{2}I\omega^2$. The quantity $I$ is called the moment of inertia; it depends not only on the mass of the body but also on how the mass is distributed about the axis of rotation. Consider a rigid body consisting of sixteen balls of equal mass $m$, distributed symmetrically along two concentric circles of radii $r$ and $2r$. They are connected to one another by thin, rigid rods of negligible mass, as shown in Figure 3. Expressing the result in terms of the total mass $M = 16m$ and the outer radius $R = 2r$, calculate the moment of inertia of the body in the situation where it rotates, with constant angular velocity $\omega$, about an axis:
+a) perpendicular to the plane containing the circles and passing through
+through their centers
+b) that belongs to the plane containing the circles and passing through
+Four balls. Item A Item B
 
 Fig. 3
 
@@ -361,7 +302,7 @@ Fig. 3
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2008 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2008 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -386,41 +327,31 @@ carros é de 10 km, em que instante eles irão se encontrar?
 
 <div class="qlang-split" data-lang="it"></div>
 
-6. (Questione esclusiva del primo anno) Su una strada reticolare, due auto,
-e B, si muovono in direzioni opposte a velocità costanti.
-Un elicottero segue il movimento delle auto, si muove
-parallelo alla strada e nello stesso senso di A. Per un passeggero
-di vettura A (cioè, nel punto di riferimento della vettura A), la velocità dell'elicottero è
-Per un passeggero di B, questa velocità è di
-modulo, è di 150 km/h. Sapendo che in $t = 0$ la distanza tra i
-Le auto sono a 10 km, in che istante si incontreranno?
+6. (Domanda esclusiva del 1° anno) Su una strada rettilinea, due automobili, A
+e B si stanno muovendo in direzioni opposte con velocità costanti. Un elicottero segue il movimento delle automobili, muovendosi parallelamente alla strada e nello stesso verso di A. Per un passeggero dell'automobile A (ossia nel sistema di riferimento dell'automobile A), la velocità dell'elicottero è di 100 km/h, mentre per un passeggero di B tale velocità, in modulo, è di 150 km/h. Sapendo che in $t = 0$ la distanza tra le automobili è di 10 km, in quale istante si incontreranno?
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1rMszrxJOhlS3L_ptbphtf5gYv1jot69K/view)
+**Risposta:** **0,2 h** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
-6. (First-year exclusive question) On a straight road, two cars,
-And B, they're moving in opposite directions at constant speeds.
-A helicopter follows the movements of the cars, moving
-parallel to the road and in the same direction as A. For a passenger
-of car A (i.e. in car A reference), the speed of the helicopter is
-100 km/h, while for a passenger in B this speed is
-Module, it's 150 miles an hour. Since it is known that in $t = 0$ the distance between the
-Cars are 10 kilometers away, how soon will they meet?
+6. (Question exclusive to the 1st Year) On a straight road, two cars, A
+Cars A and B are moving in opposite directions at constant speeds. A helicopter is following the motion of the cars, moving parallel to the road and in the same direction as A. For a passenger in car A (that is, in the reference frame of car A), the helicopter's speed is 100 km/h, whereas for a passenger in car B, the magnitude of this speed is 150 km/h. Given that at $t = 0$ the distance between the cars is 10 km, at what instant will they meet?
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1rMszrxJOhlS3L_ptbphtf5gYv1jot69K/view)
+**Answer:** **0,2 h** \* · *doubtful answer: deduced and checked against the official solution*
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2008 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/pendulum,object/rod,object/disk"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2008 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/pendulum,object/rod,object/disk,topic/newtonian-mechanics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -445,41 +376,31 @@ sua trajetória? Despreze o atrito e a resistência do ar.
 
 <div class="qlang-split" data-lang="it"></div>
 
-7. Su un quadro di legno fissato al muro è attaccato un pendolo
-costituito da una barra metallica di massa scarsa di 40 cm e un
-piccolo disco che può oscillare liberamente. Il pendolo è posto a
-oscillare e, nel momento in cui passa attraverso la parte più bassa del suo
-La velocità di un'orbita di 2,0 m/s è di 2,0 m/s.
-caduta libera (senza rotazione, inclinamento, vibrazione o appoggiamento al muro). Dopo
-quanto tempo il disco passerà di nuovo dalla stessa posizione più bassa di
-- Il suo percorso? Scommette il frattura e la resistenza dell'aria.
+7. A una cornice di legno fissata al muro è appeso un pendolo.
+È costituito da una barra metallica di massa trascurabile lunga 40 cm e da un piccolo disco che può oscillare liberamente. Si mette il pendolo a oscillare e, nel momento in cui esso passa per il punto più basso della sua traiettoria con una velocità pari a 2,0 m/s, si lascia cadere il telaio in caduta libera (senza ruotare, inclinarsi, vibrare o toccare la parete). Dopo quanto tempo il disco passerà di nuovo per la stessa posizione più bassa della sua traiettoria? Si trascurino l'attrito e la resistenza dell'aria.
 
 **Topic:** [[Newtonian Mechanics]], [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Pendulum (object)|Pendulum]], [[Rod (object)|Rod]], [[Disk (object)|Disk]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1rMszrxJOhlS3L_ptbphtf5gYv1jot69K/view)
+**Risposta:** **(2π/5) s** · *risposta dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
-7. On a fixed wooden board on the wall is attached a pendulum
-consisting of a metal bar of a despicable mass of 40 cm and a
-A small disk that can swing freely. The pendulum is placed at
-oscillating and, at the moment he passes through the lower part of his
-The trajectory, at a speed of 2.0 m/s, allows the frame to fall into
-free fall (without rotation, tilting, vibration or leaning against the wall). After
-How long will the disc go back to the same lower position of
-your trajectory? You despise friction and air resistance.
+7. A pendulum is attached to a wooden frame fixed to the wall.
+It consists of a metal rod of negligible mass, 40 cm long, and a small disc that can oscillate freely. The pendulum is set oscillating, and at the instant when it passes through the lowest point of its path with a speed of 2.0 m/s, the frame is allowed to fall freely (without rotating, tilting, vibrating, or touching the wall). After how much time will the disc pass through the same lowest point of its path again? Neglect friction and air resistance.
 
 **Topic:** [[Newtonian Mechanics]], [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Pendulum (object)|Pendulum]], [[Rod (object)|Rod]], [[Disk (object)|Disk]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1rMszrxJOhlS3L_ptbphtf5gYv1jot69K/view)
+**Answer:** **(2π/5) s** · *deduced answer, not official*
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2008 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/mirror"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2008 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/mirror,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -503,39 +424,31 @@ determine $p$.
 
 <div class="qlang-split" data-lang="it"></div>
 
-8. Una calotta sferica, di 60 cm di raggio e spessore sconsiderato, è
-mirata su entrambi i lati, in modo da costituire due specchi.
-Se si colloca un oggetto a una distanza $p$ da questa fallita, si osserva che la
-L'altezza della sua immagine, quando la faccia convexa agisce come uno specchio, è
-la metà della altezza dell'immagine ottenuta quando mettiamo l'altro lato della
-- Non c'è. Sapendo che in entrambi i casi l'immagine è destra,
-Determina $p$.
+8. Una calotta sferica, di raggio 60 cm e spessore trascurabile, è
+Rivestita specularmente su entrambi i lati in modo da costituire due specchi. Collocando un oggetto a una distanza $p$ da questa calotta, si osserva che l'altezza della sua immagine, quando la faccia convessa funge da specchio, è pari alla metà dell'altezza dell'immagine ottenuta quando si utilizza l'altro lato della calotta. Sapendo che in entrambi i casi l'immagine è diritta, determina $p$.
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Ray Tracing (metodo)|Ray Tracing]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1rMszrxJOhlS3L_ptbphtf5gYv1jot69K/view)
+**Risposta:** **10 cm** · *risposta dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
-8. A spherical cavity, 60 cm in radius and negligible thickness, is
-mirrored on both sides so that they form two mirrors.
-If an object is placed at a distance $p$ from this stop, it is noted that the
-The height of your image, when the convex face acts as a mirror, is
-Half the height of the image you get when you put the other side of the
-- It's off. Knowing that in either case the image is right,
-determine $p$.
+8. A spherical cap with a radius of 60 cm and negligible thickness is
+Mirrored on both sides so as to form two mirrors. If an object is placed at a distance $p$ from this spherical cap, it is observed that the height of its image, when the convex face acts as a mirror, is half the height of the image obtained when the other side of the cap is used. Given that in either case the image is upright, determine $p$.
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Ray Tracing (metodo)|Ray Tracing]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1rMszrxJOhlS3L_ptbphtf5gYv1jot69K/view)
+**Answer:** **10 cm** · *deduced answer, not official*
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2008 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2008 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,topic/conservation-of-momentum,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -562,45 +475,31 @@ tronco.
 
 <div class="qlang-split" data-lang="it"></div>
 
-9. Sulla superficie di un lago di acque ferme si trova in movimento
-un tronco di massa di 400 kg e lunghezza di 18 m, con velocità
-costante di 4,0 m/s rispetto ai margini del lago. Em um
-In un certo istante, un uomo di 80 kg inizia a correre
-lui, che si muove da un'estremità all'altra, a velocità pari a 3,0
-m/s rispetto al tronco e nello stesso senso del suo movimento. Qual è la
-Distanza percorsa dal tronco sull'acqua, dal momento che l'uomo
-E' che si lascia una delle sue estremità e si raggiunge l'altra?
-Considerare dispregiata la resistenza prodotta dall'acqua al movimento del
-treno.
+9. Sulla superficie di un lago dalle acque stagnanti, qualcosa è in movimento.
+Un tronco, di massa 400 kg e lunghezza 18 m, si muove con velocità costante pari a 4,0 m/s rispetto alle rive del lago. In un certo istante, un uomo di massa 80 kg inizia a correre sul tronco, andando da un'estremità all'altra, con una velocità pari a 3,0 m/s rispetto al tronco e nello stesso verso del suo moto. Qual è la distanza percorsa dal tronco sull'acqua dall'istante in cui l'uomo lascia una delle sue estremità fino a quando raggiunge l'altra estremità? Si consideri trascurabile la resistenza esercitata dall'acqua sul moto del tronco.
 
 **Topic:** [[Conservation of Momentum]], [[Newtonian Mechanics]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1rMszrxJOhlS3L_ptbphtf5gYv1jot69K/view)
+**Risposta:** **21 m** · *risposta dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
-9. On the surface of a lake of still water, it is moving.
-a trunk, of a mass of 400 kg and a length of 18 m, with a speed
-constant equal to 4.0 m/s with respect to the lake shores. Em um
-At a certain moment, a man weighing 80 kg starts running over
-It's going from one end to the other, at a speed of 3.0.
-m/s with respect to the trunk and in the same direction of movement. What a
-distance travelled by the log over water, from the moment the man
-leaves one end and reaches the other?
-Consider the resistance produced by water to the movement of water to be negligible.
-The log.
+9. On the surface of a still lake, something is in motion.
+A log with a mass of 400 kg and a length of 18 m moves at a constant speed of 4.0 m/s relative to the shores of the lake. At a given instant, a man with a mass of 80 kg begins running along the log from one end to the other at a speed of 3.0 m/s relative to the log and in the same direction as the log's motion. What distance does the log travel over the water from the instant the man leaves one of its ends until he reaches the other end? Assume that the resistance exerted by the water on the log's motion is negligible.
 
 **Topic:** [[Conservation of Momentum]], [[Newtonian Mechanics]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1rMszrxJOhlS3L_ptbphtf5gYv1jot69K/view)
+**Answer:** **21 m** · *deduced answer, not official*
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2008 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/cylinder,object/calorimeter"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2008 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/cylinder,object/calorimeter,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -626,43 +525,31 @@ capacidade térmica da garrafa.
 
 <div class="qlang-split" data-lang="it"></div>
 
-10. Desiderando determinare la temperatura di un forno, uno studente
-ha messo dentro un cilindro di massa di 50 g e calore specifico
-pari a $0{,}22$ cal/g$^\circ$C. Dopo un certo intervallo di tempo il cilindro è stato ritirato dal
-forno immediatamente inserito all'interno di una bottiglia termico con
-330 g di acqua. La temperatura dell'acqua è variata da $19\ ^\circ\text{C}$ a $20\ ^\circ\text{C}$.
-Considerando la calore specifica dell'acqua $1{,}0$ cal/g$^\circ$C, calcola la
-la temperatura del forno nel momento in cui il cilindro è stato
-- E' stato tolto dall'interno. Desprezziamo le perdite di calore per l'ambiente e la
-capacità termica della bottiglia.
+10. Volendo determinare la temperatura di un forno, uno studente
+All'interno di esso è stato collocato un cilindro di massa pari a 50 g e con calore specifico uguale a $0{,}22$ cal/g$^\circ$C. Dopo un certo intervallo di tempo, il cilindro è stato estratto dal forno e immediatamente inserito all'interno di una borraccia termica contenente 330 g d'acqua. La temperatura dell'acqua è variata da $19\ ^\circ\text{C}$ a $20\ ^\circ\text{C}$. Considerando il calore specifico dell'acqua pari a $1{,}0$ cal/g$^\circ$C, calcola la temperatura che il forno aveva nel momento in cui il cilindro è stato estratto dal suo interno. Trascura le perdite di calore verso l'ambiente e la capacità termica della borraccia.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cylinder (object)|Cylinder]], [[Calorimeter (object)|Calorimeter]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1rMszrxJOhlS3L_ptbphtf5gYv1jot69K/view)
+**Risposta:** **50 °C** · *risposta dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
-10. Wanting to determine the temperature of a furnace, a student
-put inside a cylinder of 50 g mass and specific heat
-igual a $0{,}22$ cal/g$^\circ$C. After a certain interval the cylinder was removed from the
-oven and immediately placed inside a thermal bottle with
-330 g of water. The water temperature varied from $19\ ^\circ\text{C}$ to $20\ ^\circ\text{C}$.
-Considering the specific heat of water $1{,}0$ cal/g$^\circ$C, calculate the
-The temperature at which the furnace was located at the time the cylinder was
-It's taken from within. It is a matter of great importance that we take this opportunity to
-the thermal capacity of the bottle.
+10. Wishing to determine the temperature of an oven, a student
+A cylinder with a mass of 50 g and a specific heat capacity equal to $0{,}22$ cal/g$^\circ$C was placed inside it. After a certain interval of time, the cylinder was removed from the oven and immediately placed inside a thermos flask containing 330 g of water. The temperature of the water varied from $19\ ^\circ\text{C}$ to $20\ ^\circ\text{C}$. Assuming the specific heat capacity of water is $1{,}0$ cal/g$^\circ$C, calculate the temperature of the oven at the moment the cylinder was removed from inside it. Neglect heat losses to the surroundings and the thermal capacity of the flask.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cylinder (object)|Cylinder]], [[Calorimeter (object)|Calorimeter]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1rMszrxJOhlS3L_ptbphtf5gYv1jot69K/view)
+**Answer:** **50 °C** · *deduced answer, not official*
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2008 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/ball"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2008 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/ball,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -687,15 +574,8 @@ do ar ou a resistência da água.
 
 <div class="qlang-split" data-lang="it"></div>
 
-11. (Questione esclusiva del primo anno) Fernando è fermo sulle rive di
-un lago che osserva il movimento di una barca, di 2,0 m di lunghezza,
-che si muove a sinistra. In un certo momento, a partire da
-parte centrale della barca, un marines lancia verticalmente su un
-una palla che raggiunge un'altezza di 5 metri. Fernando rileva che la palla a
-scendere, colpire l'estremità destra della barca (a fondo della barca). Il momento in cui
-La palla è stata lanciata, la barca era a velocità pari a 2 metri al secondo.
-Qual è l'accelerazione media sviluppata dalla barca? Sprezzi la resistenza
-la resistenza all'aria o all'acqua.
+11. (Domanda esclusiva del 1st anno) Fernando è fermo sulle rive di
+Da un lago, si osserva il movimento di una barca, lunga 2,0 m, che si sposta verso sinistra. In un certo istante, dalla parte centrale della barca, un marinaio lancia verticalmente verso l'alto una palla che raggiunge un'altezza di 5,0 m. Fernando constata che, durante la discesa, la palla colpisce l'estremità destra della barca (dietro la barca). Nel momento in cui la palla è stata lanciata, la barca aveva una velocità pari a 2,0 m/s. Qual è l'accelerazione media sviluppata dalla barca? Si trascurino la resistenza dell'aria e la resistenza dell'acqua.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -705,15 +585,8 @@ la resistenza all'aria o all'acqua.
 
 <div class="qlang-split" data-lang="en"></div>
 
-11. Fernando is standing on the edge of the
-a lake observing the movement of a boat, of a length of 2,0 m,
-It's moving to your left. At a certain moment, from
-central part of the boat, a sailor throws up vertically a
-ball reaching a height of 5.0 m. Fernando finds that the ball is
-lower, hit the right end of the boat (behind the boat). The moment that
-The ball was thrown, the boat was at a speed equal to two metres per second.
-What is the average acceleration developed by the boat? Despising the resistance
-the resistance of air or water.
+11. (Question exclusive to 1st Year) Fernando is standing still on the banks of
+From a lake, observing the motion of a boat 2.0 m long that is moving to its left. At a given instant, from the central part of the boat, a sailor throws a ball vertically upward; the ball reaches a height of 5.0 m. Fernando notes that, as it comes down, the ball hits the right end of the boat (behind the boat). At the moment the ball was thrown, the boat had a speed of 2.0 m/s. What is the average acceleration developed by the boat? Neglect air resistance or water resistance.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -723,7 +596,7 @@ the resistance of air or water.
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2008 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/gas,object/cylinder,object/piston"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2008 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/gas,object/cylinder,object/piston,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -754,19 +627,13 @@ Fig. 4
 
 <div class="qlang-split" data-lang="it"></div>
 
-12. Un recipiente cilindrico, con superficie di sezione retta $300\ \text{cm}^2$ contiene 3
-molli di gas diatoico ideale ($C_V = 5R/2$) che sono alla stessa pressione
-- esterno. Questo contenitore contiene un pistone che può muoversi senza attrito e
-tutti i muri sono adiabatici, tranne uno che può essere rimosso per
-che il gas sia in contatto con una fonte che fornisce calore a un tasso
-- il tasso di cambio è costante (vedi figura 4). In un certo istante il gas subisce un
-Il processo termodinamico illustrato nel diagramma PV di seguito e il pistone se
-si muove a velocità costante di 16,6 mm/s.
-Qual è stata la variazione di temperatura del gas dopo 50 secondi?
-- **B.** Ottieni la quantità di calore trasferita al gas durante questo periodo
+12. Un recipiente cilindrico, con area della sezione trasversale di $300\ \text{cm}^2$, contiene 3
+moli di gas ideale diatomico ($C_V = 5R/2$) che si trova alla stessa pressione esterna. Questo recipiente contiene un pistone che può muoversi senza attrito, e tutte le pareti sono adiabatiche, tranne una che può essere rimossa affinché il gas venga a contatto con una sorgente che fornisce calore a un tasso costante (vedi figura 4). In un determinato istante, il gas subisce un processo termodinamico illustrato nel diagramma PV sottostante, e il pistone si muove con velocità costante di 16,6 mm/s.
+- **A.** Qual è stata la variazione di temperatura del gas trascorsi 50 s?
+- **B.** Ottenga la quantità di calore trasferita al gas durante questo
 intervallo di tempo.
 
-Fonte, gas, pistone  $P$(atm): $1{,}0$  $V_1$, $V_2$, $V$
+fonte, gas, pistone — $P$(atm): $1{,}0$ — $V_1$, $V_2$, $V$
 
 Fig. 4
 
@@ -778,19 +645,13 @@ Fig. 4
 
 <div class="qlang-split" data-lang="en"></div>
 
-12. A cylindrical container with a straight section area of $300\ \text{cm}^2$ contains 3
-Moles of diatomic ideal gas ($C_V = 5R/2$) at the same pressure
-external. This container contains a piston that can move without friction and
-All walls are adiabatic except one which can be removed to
-The gas is in contact with a source that provides heat at a rate
-The following is the list of the most common types of waste: At a certain moment the gas suffers a
-The thermodynamic process illustrated in the PV diagram below and the piston if
-moves at a constant speed of 16,6 mm/s.
-- **A.** Qual foi a variação de temperatura do gás depois de decorridos 50 s?
-- **B.** Obtain the amount of heat transferred to the gas during this time
-time intervals.
+12. A cylindrical container with a cross-sectional area of $300\ \text{cm}^2$ contains 3
+moles of diatomic ideal gas ($C_V = 5R/2$) that is at the same external pressure. This container contains a frictionless, movable piston, and all the walls are adiabatic except for one that can be removed so that the gas comes into contact with a source that supplies heat at a constant rate (see Figure 4). At a given instant, the gas undergoes a thermodynamic process illustrated in the PV diagram below, and the piston moves at a constant speed of 16.6 mm/s.
+- **A.** What was the temperature change of the gas after 50 s had elapsed?
+- **B.** Obtain the amount of heat transferred to the gas during this
+Time interval.
 
-fonte, gás, pistão — $P$(atm): $1{,}0$ — $V_1$, $V_2$, $V$
+source, gas, piston — $P$(atm): $1{,}0$ — $V_1$, $V_2$, $V$
 
 Fig. 4
 
@@ -802,7 +663,7 @@ Fig. 4
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="OBF 2008 — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/block,object/cart,object/rope-string,object/pulley"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="OBF 2008 — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/block,object/cart,object/rope-string,object/pulley,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -826,59 +687,49 @@ Fig. 5
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Block (object)|Block]], [[Cart (object)|Cart]], [[Rope/String (object)|Rope/String]], [[Pulley (object)|Pulley]]
+**Objects:** [[Block (object)|Block]], [[Cart (object)|Cart]], [[Rope-String (object)|Rope/String]], [[Pulley (object)|Pulley]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1rMszrxJOhlS3L_ptbphtf5gYv1jot69K/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-13. Un parallelepietra B è su un piano orizzontale. Il coefficiente di
-il frattamento cinetico tra loro è $\mu$. Un filo inestensibile e senza peso è attaccato alla
-E, passando attraverso un polio, è collegato ad un altro corpo A che è
-- E' appeso. Sopra il blocco B c'è una macchina, come mostra la figura
-5. Questa macchina è accelerata in modo che il corpo A si alzi con velocità.
-costante. Considerando che le masse dei corpi A, B e della macchina sono
-pari, determinare:
-- **A** il senso di accelerazione della macchina. - Giustifica.
+13. Un parallelepipedo B si trova su un piano orizzontale. Il coefficiente di
+L'attrito cinetico tra di essi vale $\mu$. Un filo inestensibile e privo di peso è fissato ad esso e, passando per una puleggia, è collegato a un altro corpo A che è sospeso. Sul blocco B si trova un carrello, come mostra la figura 5. Questo carrello viene accelerato in modo che il corpo A salga con velocità costante. Supponendo che le masse dei corpi A, B e del carrello siano uguali, determina:
+- **A.** Il verso dell'accelerazione dell'auto. Motiva.
 - **B.** il valore di questa accelerazione in funzione di $\mu$ e dell'accelerazione di gravità
 $g$.
 
-Carro, A, B
+carro, A, B
 
 Fig. 5
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Block (object)|Block]], [[Cart (object)|Cart]], [[Rope/String (object)|Rope/String]], [[Pulley (object)|Pulley]]
+**Objects:** [[Block (object)|Block]], [[Cart (object)|Cart]], [[Rope-String (object)|Rope/String]], [[Pulley (object)|Pulley]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1rMszrxJOhlS3L_ptbphtf5gYv1jot69K/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-13. A B-parallel is on a horizontal plane. The coefficient of
-kinetic friction between them is $\mu$. An elongated, weightless wire is attached to the
-It's a polymer that's a polymer that's a polymer that's a polymer that's a polymer that's a polymer that's a polymer that's a polymer that's a polymer that's a polymer that's a polymer that's a polymer that's a polymer that's a polymer that's a polymer that's a polymer that's a polymer that's a polymer that's a polymer that's a polymer that's a polymer that's a polymer that's a polymer that's a polymer that's a polymer that's a polymer that's a polymer that's a polymer that's a polymer that's a polymer that's a polymer that's a polymer that's a polymer that's a polymer that's a polymer that's a polymer that's a polymer that's a polymer is a polymer that's a polymer is a polymer that's a polymer that's a polymer is a polymer.
-Hanging out. Above block B is a car, as shown in the figure
-5. This car is accelerated so that body A goes up with speed.
-constantly. Whereas the masses of bodies A, B and the car are
-equal, determine:
-- The direction of acceleration of the car. You justify it.
-- **B.** the value of this acceleration in terms of $\mu$ and the acceleration of gravity
+13. A parallelepiped B is on a horizontal plane. The coefficient of
+The kinetic friction between them is $\mu$. An inextensible, mass-less string is attached to it and, passing over a pulley, is connected to another body A that is hanging. On block B there is a cart, as shown in Figure 5. This cart is accelerated in such a way that body A rises at a constant speed. Assuming that the masses of bodies A and B and of the cart are equal, determine:
+- **A.** The direction of the car's acceleration. Justify.
+- **B.** the value of this acceleration as a function of $\mu$ and the acceleration due to gravity
 $g$.
 
-Car, A, B
+carriage, A, B
 
 Fig. 5
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Block (object)|Block]], [[Cart (object)|Cart]], [[Rope/String (object)|Rope/String]], [[Pulley (object)|Pulley]]
+**Objects:** [[Block (object)|Block]], [[Cart (object)|Cart]], [[Rope-String (object)|Rope/String]], [[Pulley (object)|Pulley]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1rMszrxJOhlS3L_ptbphtf5gYv1jot69K/view)
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="OBF 2008 — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/bubble"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="OBF 2008 — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,object/bubble,topic/thermodynamics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -899,11 +750,8 @@ do lago? Considere que o ar é um gás ideal.
 
 <div class="qlang-split" data-lang="it"></div>
 
-14. In una regione la cui temperatura ambiente è $27\ ^\circ\text{C}$ e la pressione è di
-1 atm, c'è un lago. Se un bollo d'aria $14\ \text{cm}^3$ viene prodotto a una
-40 metri di profondità in questo lago, la cui temperatura a questa profondità è
-di $7\ ^\circ\text{C}$, quale sarà il volume (in $\text{cm}^3$) di questa bolla quando raggiunge la superficie
-dal lago? Considera l'aria un gas ideale.
+14. In una regione in cui la temperatura ambiente è di $27\ ^\circ\text{C}$ e la pressione è di
+A 1 atm, esiste un lago. Se in questo lago, a una profondità di 40 m, dove la temperatura a tale profondità è di $7\ ^\circ\text{C}$, si genera una bolla d'aria di $14\ \text{cm}^3$, quale sarà il volume (in $\text{cm}^3$) di questa bolla quando raggiungerà la superficie del lago? Si consideri che l'aria è un gas ideale.
 
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
@@ -913,11 +761,8 @@ dal lago? Considera l'aria un gas ideale.
 
 <div class="qlang-split" data-lang="en"></div>
 
-14. In a region with an ambient temperature of $27\ ^\circ\text{C}$ and a pressure of
-1 atm, there's a lake. If an air bubble of $14\ \text{cm}^3$ is produced at a
-depth of 40 m in this lake, whose temperature at this depth is
-of $7\ ^\circ\text{C}$, what will be the volume (in $\text{cm}^3$) of this bubble when it reaches the surface
-from the lake? Consider air an ideal gas.
+14. In a region where the ambient temperature is $27\ ^\circ\text{C}$ and the pressure is
+At 1 atm, there is a lake. If an air bubble of $14\ \text{cm}^3$ is formed at a depth of 40 m in this lake, where the temperature at this depth is $7\ ^\circ\text{C}$, what will be the volume (in $\text{cm}^3$) of this bubble when it reaches the lake surface? Assume that air is an ideal gas.
 
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
@@ -927,7 +772,7 @@ from the lake? Consider air an ideal gas.
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="OBF 2008 — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="OBF 2008 — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -957,20 +802,10 @@ velocidade $v_m$ no momento em que este está abrindo.
 
 <div class="qlang-split" data-lang="it"></div>
 
-15. Una lunga via ha undici
-semafori sincronizzati. La distanza tra di loro è di 200 m, eccetto la
-distanza tra il primo e il secondo semaforo, che è minore. Ogni
-il semaforo rimane verde per 30 secondi e è sincronizzato in modo che ogni
-uno di essi apre (cioè permette di passare) 10 secondi dopo l'altro
-- Rimane verde. Supponiamo che un autista voglia fare un traffico, a partire dal secondo
-semaforo con velocità costante $v_m$, che è la media tra la
-velocità massima e minima che consentono al veicolo di attraversare l'avvenuta
-senza fermarsi in nessun semaforo. Inizialmente il veicolo è immobile nel
-prima semaforo, ma nel momento in cui questo segnale diventa verde si
-si muove con una costante accelerazione fino a raggiungere il secondo semaforo con
-velocità $v_m$ al momento in cui si apre.
+15. (Domanda esclusiva del 1st anno) Una lunga via ha undici
+Semafori sincronizzati. La distanza tra di essi è di 200 m, tranne la distanza tra il primo e il secondo semaforo, che è minore. Ogni semaforo resta verde per 30 s ed è sincronizzato in modo che ciascuno di essi si apra (ossia permetta il passaggio) 10 secondi dopo che il precedente è diventato verde. Si supponga che un conducente voglia percorrere la strada, a partire dal secondo semaforo, con una velocità costante $v_m$, che è la media tra la velocità massima e quella minima che consentono al veicolo di attraversare l'avenue senza fermarsi a nessun semaforo. Inizialmente il veicolo è fermo al primo semaforo, ma nel momento in cui questo segnale diventa verde, il veicolo si muove con accelerazione costante fino a raggiungere il secondo semaforo con velocità $v_m$ nel momento in cui questo si sta aprendo.
 - **A.** Qual è il valore di questa accelerazione?
-- **B.** Qual è la distanza tra il primo e il secondo semaforo?
+- **B.** Qual è la distanza tra il 1st semaforo e il 2nd semaforo?
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -980,20 +815,10 @@ velocità $v_m$ al momento in cui si apre.
 
 <div class="qlang-split" data-lang="en"></div>
 
-15. A long avenue has eleven
-synchronized traffic lights. The distance between them is 200 m, except for
-distance between the first and second traffic lights, which is smaller. Each
-The traffic light is green for 30 seconds and is synchronized so that each
-One of them opens (i.e. allows passage) 10 seconds after the previous one.
-It's going to be green. Suppose a driver wants to drive from the second
-a traffic light with a constant speed $v_m$, which is the average between the
-maximum and minimum speed for the vehicle to cross the avenue
-without stopping at any traffic lights. Initially the vehicle is parked at the
-First traffic light, but the moment this sign turns green he gets
-moves at constant acceleration until it reaches the second traffic light with
-speed $v_m$ at the time it is opened.
-- **A** What is the value of this acceleration?
-- **B.** What is the distance between the first and second traffic lights?
+15. (Question exclusive to the 1st year) A long avenue has eleven
+Synchronized traffic lights. The distance between them is 200 m, except for the distance between the first and second traffic lights, which is shorter. Each traffic light stays green for 30 s and is synchronized so that each one goes green (that is, allows passage) 10 seconds after the previous one goes green. Suppose a driver wants to travel, starting from the second traffic light, at a constant speed $v_m$, which is the average of the maximum and minimum speeds that allow the vehicle to cross the avenue without stopping at any traffic light. Initially, the vehicle is stopped at the first traffic light, but at the instant this signal turns green, it moves with constant acceleration until it reaches the second traffic light with speed $v_m$ at the moment the second light is turning green.
+- **A.** What is the value of this acceleration?
+- **B.** What is the distance between the first and the second traffic light?
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -1003,7 +828,7 @@ speed $v_m$ at the time it is opened.
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="OBF 2008 — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="OBF 2008 — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Termodinamica,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1027,12 +852,10 @@ Fig. 6
 
 <div class="qlang-split" data-lang="it"></div>
 
-16. Un treno a onde soffre di refraczione passando da mezzo 1 a mezzo 2.
-La figura 6 mostra alcuni frunti d'onda in un istante determinato. A
-Frequenza e velocità delle onde nel mezzo 1 sono rispettivamente 400
-Hz e $200\sqrt{2}$ m/s. Qual è la lunghezza d'onda delle onde in mezzo a 2?
+16. Un treno d'onde subisce rifrazione quando passa dal mezzo 1 al mezzo 2.
+La figura 6 mostra alcune fronti d'onda in un determinato istante. La frequenza e la velocità delle onde nel mezzo 1 sono rispettivamente 400 Hz e $200\sqrt{2}$ m/s. Qual è la lunghezza d'onda delle onde nel mezzo 2?
 
-mezzo 1, mezzo 2  $45^\circ$, $30^\circ$
+metà 1, metà 2 — $45^\circ$, $30^\circ$
 
 Fig. 6
 
@@ -1044,12 +867,10 @@ Fig. 6
 
 <div class="qlang-split" data-lang="en"></div>
 
-16. A wave train suffers a refraction when it passes from mid 1 to mid 2.
-Figure 6 shows some wavefronts at a given moment. A
-frequency and wave speed in medium 1 are 400 respectively
-Hz e $200\sqrt{2}$ m/s. What is the wavelength of the waves in the middle?
+16. A wave train undergoes refraction when it passes from medium 1 to medium 2.
+Figure 6 shows some wave fronts at a given instant. The frequency and speed of the waves in medium 1 are 400 Hz and $200\sqrt{2}$ m/s, respectively. What is the wavelength of the waves in medium 2?
 
-meio 1, meio 2 — $45^\circ$, $30^\circ$
+Half 1, Half 2 — $45^\circ$, $30^\circ$
 
 Fig. 6
 

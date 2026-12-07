@@ -74,51 +74,51 @@ Ora si vuole determinare il momento di inerzia $I_S$ del sistema rispetto all'as
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Two problems of Mechanics (10 points)**
+**Two Problems in Mechanics (10 Points)**
 
-**Parte A. The hidden disk (3.5 points)**
+**Part A. The Hidden Disc (3.5 points)**
 
-A solid disc of wood of $r_1$ radius and $h_1$ thickness shall be considered. Somewhere inside the wood was replaced by a metal disc of $r_2$ radius and $h_2$ thickness. The metal disc is positioned in such a way that its axis of symmetry $B$ is parallel to the axis of symmetry $S$ of the wood disc, and is at the same distance from the two faces of the wood disc. Sia $d$ la distanza tra $S$ e $B$. The wood density is $\rho_1$, the metal density is $\rho_2 > \rho_1$. The total mass of the wood disc and the metal disc within it is $M$.
+Consider a solid wooden disk with radius $r_1$ and thickness $h_1$. Somewhere inside it, the wood has been replaced by a metal disk with radius $r_2$ and thickness $h_2$. The metal disk is positioned such that its symmetry axis $B$ is parallel to the symmetry axis $S$ of the wooden disk, and it is at the same distance from both faces of the wooden disk. Let $d$ be the distance between $S$ and $B$. The density of the wood is $\rho_1$, and the density of the metal is $\rho_2 > \rho_1$. The total mass of the wooden disk and the metal disk inside it is $M$.
 
-In this problem, the disk is on a plane so that it can freely rotate to the right and left. In Fig. 1 side view and a view from the top of the device are shown.
+In this problem, the disk is placed on a plane so that it can rotate freely to the right and to the left. In Fig. 1, a side view and a top view of the device are shown.
 
-The objective of this problem is to determine the size and position of the metal disk.
+The aim of this problem is to determine the size and position of the metal disc.
 
-In the following, when you are asked to express the result in terms of known quantities, you must always assume that the following quantities are known:
+In what follows, when you are asked to express the result in terms of known quantities, you must always assume that the following quantities are known:
 
 $$r_1,\ h_1,\ \rho_1,\ \rho_2,\ M. \quad (1)$$
 
-The objective is to determine $r_2$, $h_2$ and $d$, by indirect measurements.
+The aim is to determine $r_2$, $h_2$, and $d$ by means of indirect measurements.
 
-The distance between the centre of mass of the entire system $C$ and the axis of symmetry of the wood disc $S$ shall be $b$. To determine this distance, we design the following experiment: place the wood disk on a horizontal base so that it is in stable equilibrium. Now lean the base of an angle $\Theta$ slightly (see Fig. 2). Due to the presence of static friction the wooden cylinder can roll freely without slipping. It will roll slightly downward along the slope and then stop in a stable equilibrium position after being rotated at an angle $\phi$ that can be measured.
+Let $b$ be the distance between the center of mass $C$ of the entire system and the symmetry axis $S$ of the wooden disk. To determine this distance, we design the following experiment: place the wooden disk on a horizontal base such that it is in stable equilibrium. Now tilt the base slightly by an angle $\Theta$ (see Fig. 2). Due to the presence of static friction, the wooden cylinder can roll freely without slipping. It will roll a little downward along the inclined plane and then come to rest in a state of stable equilibrium after having rotated through an angle $\phi$ that can be measured.
 
-**A.1** (0.8 pt) Write an expression of $b$ according to the dimensions indicated in (1), the angle $\phi$ and the angle of inclination $\Theta$ of the slope plane.
+**A.1** (0.8 pts) Write an expression for $b$ in terms of the quantities indicated in (1), the angle $\phi$, and the inclination angle $\Theta$ of the inclined plane.
 
-*From now on it can be assumed that the value of $b$ is known.*
+*From now on, it can be assumed that the value of $b$ is known.*
 
-Now you want to determine the moment of inertia $I_S$ of the system with respect to the axis of symmetry $S$. For this purpose, the wood disc is suspended to its axis of symmetry by means of a rigid axis. So the disk is rotated from its equilibrium position of a small angle $\phi$, and let go (Fig. 3). It is found that $\phi$ describes a periodic motion of $T$ period.
+Now we wish to determine the moment of inertia $I_S$ of the system about the symmetry axis $S$. To this end, the wooden disk is suspended from its symmetry axis by means of a rigid rod. The disk is then rotated through a small angle $\phi$ from its equilibrium position and released (Fig. 3). It is found that $\phi$ describes periodic motion with period $T$.
 
-**A.2** (0.5 pt) Find the equation of the angle motion $\phi$. Express the system moment of inertia $I_S$ with respect to the axis of symmetry $S$ in terms of $T$, $b$ and the known quantities indicated in (1). It can be assumed that we move from the equilibrium position only by small amounts so $\phi$ is always very small.
+**A.2** (0.5 pt) Find the equation of motion for the angle $\phi$. Express the moment of inertia $I_S$ of the system about the symmetry axis $S$ in terms of $T$, $b$, and the known quantities indicated in (1). It may be assumed that the system is displaced from the equilibrium position by only small amounts, so that $\phi$ is always very small.
 
-*Dai risultati ricavati nelle domande A.1 e A.2, si vuole determinare la geometria e la posizione del disco di metallo interno al disco di legno.*
+From the results obtained in questions A.1 and A.2, the geometry and position of the metal disc inside the wooden disc are to be determined.
 
-**A.3** (0.4 pt) Find an expression of the distance $d$ in relation to $b$ and the quantities indicated in (1). In your expression you can also include the values $r_2$ and $h_2$ as variables, as they will be determined later in question A.5.
+**A.3** (0.4 pt) Derive an expression for the distance $d$ in terms of $b$ and the quantities indicated in (1). In your expression, you may also include the quantities $r_2$ and $h_2$ as variables, since they will subsequently be determined in question A.5.
 
-**A.4** (0.7 pt) Find an expression for the moment of inertia $I_S$ in relation to $b$ and the known quantities indicated in (1). In your expression you can also include the values $r_2$ and $h_2$ as variables, as they will be determined later in question A.5.
+**A.4** (0.7 pts) Derive an expression for the moment of inertia $I_S$ in terms of $b$ and the known quantities specified in (1). In your expression, you may also include the quantities $r_2$ and $h_2$ as variables, since they will subsequently be determined in question A.5.
 
-**A.5** (1.1 pt) Using all the previous results, write an expression for $h_2$ and $r_2$ in relation to $b$, $T$ and the known quantities indicated in (1). You can express $h_2$ as a function of $r_2$.
+**A.5** (1.1 pt) Using all the previous results, write an expression for $h_2$ and $r_2$ in terms of $b$, $T$, and the known quantities indicated in (1). You may express $h_2$ as a function of $r_2$.
 
 <!--fig:start-->
 ![[_attachments/IPhO16 - Theory Q1 - Italiano/IPhO16 - Theory Q1 - Italiano_p1_f1.png]]
-*Side view and from the wood-metal upper disc*
+Side and top view of the wood-metal disc
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/IPhO16 - Theory Q1 - Italiano/IPhO16 - Theory Q1 - Italiano_p2_f2.png]]
-*Disco su piano inclinato angolo Theta*
+*Disk on an inclined plane at angle Theta*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/IPhO16 - Theory Q1 - Italiano/IPhO16 - Theory Q1 - Italiano_p2_f3.png]]
-*Disco sospeso oscillazione angolo phi*
+*Pendulum disc, oscillation angle phi*
 <!--fig:end-->
 
 **Topic:** [[Rotational Dynamics]], [[Newtonian Mechanics]]
@@ -193,52 +193,52 @@ Alice è desiderosa di fare un ultimo tentativo per convincere Bob. Vuole usare 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Parte B. Rotating Space Station (6.5 points)**
+**Part B. Rotating Space Station (6.5 points)**
 
-Alice is an astronaut who lives on a space station. La stazione spaziale è una gigantesca ruota di raggio $R$ che gira intorno al proprio asse, generando in questo modo una gravità artificiale per gli astronauti. Astronauts live in the inner circle of the wheel. The gravitational pull of the space station and the curvature of the floor can be overlooked locally.
+Alice is an astronaut who lives on a space station. The space station is a gigantic wheel with a radius of $R$ that rotates about its own axis, thereby generating artificial gravity for the astronauts. The astronauts live on the inner part of the wheel's rim. The gravitational attraction of the space station and, locally, the curvature of the flooring can be neglected.
 
-**B.1** (0.5 pt) Con quale velocità angolare $\omega_{ss}$ la stazione spaziale deve ruotare in modo tale che gli astronauti percepiscano la stessa gravità $g_E$ che percepirebbero sulla superficie terrestre?
+**B.1** (0.5 pt) At what angular velocity $\omega_{ss}$ must the space station rotate so that the astronauts experience the same gravity $g_E$ that they would experience at the Earth's surface?
 
-Alice and her astronaut friend Bob have a fight. Bob doesn't believe they're actually inside a space station and believes they're on Earth. Alice, using physics arguments, wants to prove to Bob that they're inside a rotating space station. To this end, it applies a mass $m$ to a spring of an elastic constant $k$ and sets it in oscillation. The mass can only oscillate vertically and cannot move horizontally.
+Alice and her astronaut friend Bob have a dispute. Bob does not believe that they are actually inside a space station and thinks he is on Earth. Using arguments from physics, Alice wants to prove to Bob that they are inside a rotating space station. To this end, she suspends a mass $m$ from a spring with spring constant $k$ and sets it oscillating. The mass can oscillate only in the vertical direction and cannot move in the horizontal direction.
 
-**B.2** (0.2 pt) Assumendo che sulla Terra la gravità sia costante e valga $g_E$, quale sarebbe la frequenza di oscillazione $\omega_E$ del sistema misurata da una persona che si trova sulla Terra?
+**B.2** (0.2 pt) Assuming that on Earth gravity is constant and equals $g_E$, what would be the oscillation frequency $\omega_E$ of the system as measured by a person on Earth?
 
-**B.3** (0.6 pt) Qual è la frequenza di oscillazione $\omega$ misurata da Alice sulla stazione spaziale?
+**B.3** (0.6 pt) What is the oscillation frequency $\omega$ measured by Alice on the space station?
 
-Alice is convinced that her experiment shows that they are inside a rotating space station. Bob remains skeptical. He countered that if the gravity change on the earth's surface were taken into account, similar results would be obtained. In the next step, we'll see if Bob's right.
+Alice is convinced that her experiment demonstrates that they are inside a rotating space station. Bob remains skeptical. He counters that if one were to take into account the variation in gravity on the Earth's surface, similar results would be obtained. In the next section, we will examine whether Bob is right.
 
-**B.4** (0.8 pt) Takes an expression for the gravity $g_E(h)$ for small heights $h$ above the earth's surface and calculates the oscillating frequency $\tilde{\omega}_E$ of the oscillating mass (a linear approximation is more than sufficient). Indicates the radius of the Earth with $R_E$. It traces the rotation of the Earth.
+**B.4** (0.8 pt) Derive an expression for the gravitational acceleration $g_E(h)$ for small heights $h$ above the Earth's surface, and calculate the oscillation frequency $\tilde{\omega}_E$ of the oscillating mass (a linear approximation is more than sufficient). Let $R_E$ denote the radius of the Earth. Neglect the Earth's rotation.
 
-Indeed, for this space station Alice finds that the spring pendulum oscillates at the frequency predicted by Bob.
+Indeed, for this space station, Alice finds that the spring pendulum oscillates at the frequency predicted by Bob.
 
-**B.5** (0.3 pt) Per quale raggio $R$ della stazione spaziale la frequenza di oscillazione $\omega$ è uguale alla frequenza di oscillazione $\tilde{\omega}_E$ sulla Terra? Express your answer in terms of $R_E$.
+**B.5** (0.3 pt) For which radius $R$ of the space station is the oscillation frequency $\omega$ equal to the oscillation frequency $\tilde{\omega}_E$ on Earth? Express your answer in terms of $R_E$.
 
-Angered by Bob's stubbornness, Alice suggests another experiment to prove her point. To do so, he climbs to the top of a tower $H$ above the space station floor and drops a mass. This experiment can be explained in both a rotating reference system and an inertial reference system.
+Exasperated by Bob's stubbornness, Alice suggests a further experiment to test her point of view. To this end, she climbs to the top of a tower $H$ in height above the floor of the space station and drops a mass. This experiment can be explained both in the rotating reference frame and in an inertial reference frame.
 
-In un sistema di riferimento rotante in modo uniforme, gli astronauti percepiscono una forza fittizia $\vec{F}_C$ detta forza di Coriolis. The force $\vec{F}_C$ acting on an object of mass $m$ moving at a speed $\vec{v}$ in a rotating reference with a constant angular speed $\vec{\omega}_{ss}$ is given by
+In a reference frame rotating uniformly, astronauts perceive a fictitious force $\vec{F}_C$ called the Coriolis force. The force $\vec{F}_C$ acting on an object of mass $m$ moving with velocity $\vec{v}$ in a rotating reference frame with constant angular velocity $\vec{\omega}_{ss}$ is given by
 
 $$\vec{F}_C = 2m\vec{v} \times \vec{\omega}_{ss}. \quad (2)$$
 
-In terms of scalar magnitudes,
+In terms of scalar quantities, we have
 
 $$F_C = 2mv\omega_{ss}\sin\phi, \quad (3)$$
 
-where $\phi$ is the angle between the speed and the axis of rotation. The force is perpendicular to both the speed $v$ and the axis of rotation. The direction of force can be determined by the right-hand rule, but in the following you can choose it as you please.
+where $\phi$ is the angle between the velocity and the axis of rotation. The force is perpendicular to both the velocity $v$ and the axis of rotation. The direction of the force can be determined using the right-hand rule, but in what follows, you can choose it as you wish.
 
-**B.6** (1.1 pt) Calculates the horizontal speed $v_x$ and the horizontal displacement $d_x$ (relative to the base of the tower, perpendicular to the tower itself) of the mass at the moment the floor is touched. Puoi assumere che l'altezza $H$ della torre sia piccola, così che l'accelerazione misurata dagli astronauti sia costante durante la caduta. You can also assume that it's $d_x \ll H$.
+**B.6** (1.1 pt) Calculate the horizontal velocity $v_x$ and the horizontal displacement $d_x$ (relative to the base of the tower, in a direction perpendicular to the tower itself) of the mass at the instant it touches the floor. You may assume that the height $H$ of the tower is small, so that the acceleration measured by the astronauts is constant during the fall. Furthermore, you may assume that $d_x \ll H$.
 
-To get a good result, Alice decides to conduct this experiment from a much higher tower than the previous one. To his surprise, the mass touches the floor at the base of the tower, so that $d_x = 0$.
+To achieve a good result, Alice decides to conduct this experiment from a tower much taller than the previous one. To her surprise, the mass touches the ground at the base of the tower, so that $d_x = 0$.
 
-**B.7** (1.3 pt) Find the minimum height of the tower for which $d_x = 0$ occurs.
+**B.7** (1.3 pts) Find the minimum height of the tower for which $d_x = 0$ occurs.
 
-Alice is eager to make one last attempt to convince Bob. He wants to use his previous spring oscillator to show the effects of Coriolis' force. To this end, modify the previous assembly: attach the spring to a ring that can slide freely along a horizontal axis in the direction $x$ without friction. The spring shall oscillate in the direction $y$. The axis is parallel to the floor and perpendicular to the rotation axis of the space station. The $xy$ plane is thus perpendicular to the axis of rotation, with the direction $y$ pointing straight towards the centre of rotation of the station.
+Alice is eager to make one last attempt to convince Bob. She wants to use her previous spring oscillator to demonstrate the effects of the Coriolis force. To this end, she modifies the previous setup: she attaches the spring to a ring that can slide freely along a horizontal rod in the $x$ direction without friction. The spring oscillates in the $y$ direction. The rod is parallel to the floor and perpendicular to the rotation axis of the space station. The $xy$ plane is thus perpendicular to the rotation axis, with the $y$ direction pointing straight toward the center of rotation of the station.
 
-**B.8** (1.7 pt) Alice pushes the mass at a distance $d$ downwards from the equilibrium point $x = 0$, $y = 0$, and then lets it go (see Fig. 5).
+**B.8** (1.7 pts) Alice pushes the mass at a distance of $d$ downward relative to the equilibrium point $x = 0$, $y = 0$, and then lets it go (see Fig. 5).
 
-- Provide an algebraic expression for $x(t)$ and $y(t)$. You can assume that the amount $\omega_{ss}d$ is small, and ignore the Coriolis force for the motion along the $y$ axis.
-- Draw the trajectory $(x(t), y(t))$, highlighting all the important features such as width.
+- Provide an algebraic expression for $x(t)$ and $y(t)$. You may assume that the quantity $\omega_{ss}d$ is small and neglect the Coriolis force for motion along the $y$ axis.
+- Draw the trajectory $(x(t), y(t))$, highlighting all important features such as the amplitude.
 
-*Alice e Bob continuano a litigare.*
+*Alice and Bob keep arguing.*
 
 **Topic:** [[Rotational Dynamics]], [[Newtonian Mechanics]], [[Gravitation]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]

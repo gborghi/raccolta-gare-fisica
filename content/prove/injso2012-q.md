@@ -62,6 +62,7 @@ Che lavoro si fa se la maniglia è sollevata di 50 cm?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Lever (object)|Lever]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -110,6 +111,7 @@ Gli elettroni, identificati dai numeri quantistici $n$ e $l$ possono essere posi
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -148,6 +150,7 @@ Quale di queste è un esempio di successione secondaria?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -186,6 +189,7 @@ Nel processo di induzione elettrostatica...
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -224,6 +228,7 @@ Un sale bianco è facilmente solubile in acqua e produce una soluzione incolore 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -333,6 +338,7 @@ Mentre la distanza della fiamma (oggetto) è mantenuta la stessa, quale differen
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -379,6 +385,7 @@ quale di queste cose accadrà?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -435,6 +442,7 @@ Gli studenti della classe di botanica hanno espresso che la loro classe è molto
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -473,6 +481,7 @@ Un motore a corrente continua (DC) è collegato a una batteria tramite due fili.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Battery (object)|Battery]], [[Magnet (object)|Magnet]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -511,6 +520,7 @@ Sumit ha evacuato un cilindro e ha riempito 4 g di gas A a temperatura $25\ ^\ci
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -563,6 +573,7 @@ Usando queste informazioni, quale dei seguenti sarà influenzato dalla colchicin
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -625,6 +636,7 @@ Quali delle seguenti affermazioni sono corrette?
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Battery (object)|Battery]], [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -663,6 +675,7 @@ Una persona è bloccata in Antartide in un naufragio. Non ha acqua potabile a di
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -701,6 +714,7 @@ Una ragazza ha subito un intervento chirurgico per rimuovere la vescica biliare.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -720,7 +734,7 @@ A is a tank filled to its 75% with water, B is a weighing balance and C is a sto
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
 
 
@@ -736,7 +750,7 @@ A è un serbatoio pieno al 75% di acqua, B è un bilanciatore e C è una pietra 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
 
 
@@ -776,10 +790,15 @@ L'emofilia e l'occultità dei colori sono i disturbi causati dal gene recessivo 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
 <span class="atom-split" id="q18" data-atom="q18" data-title="INJSO 2012 — Problema 18" data-tags="nazione/india,tipo-gara/individuale,livello/nazionale,difficolta/3,multidisciplina/mono,topic/chemistry,argomento/chimica"></span>
+
+<div class="qlang-switch" data-default="it"></div>
+
+
 
 Liquid state of He is due to
 
@@ -794,6 +813,23 @@ Liquid state of He is due to
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
 **Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
+
+
+<div class="qlang-split" data-lang="en"></div>
+
+The liquid state of He is due to
+
+- (a) dipole-dipole interaction
+- (b) ion-dipole interaction
+- (c) dipole-induced dipole interaction
+- (d) dispersion forces
+
+**Topic:** [[Chemistry]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Answer:** **d** · [Solutions (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -832,6 +868,7 @@ Un set di ricevitori radio basato su transistor (resistenza effettiva dell'ordin
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Battery (object)|Battery]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -880,6 +917,7 @@ Cambiamenti giornalieri nella concentrazione di cui sono rappresentati gli ormon
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -918,6 +956,7 @@ Il zolfo presenta due forme allotrope che sono interconvertibili. Questi due all
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -966,6 +1005,7 @@ Un vibratore sta generando un'onda sulla superficie dell'acqua. Un oggetto x gal
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -1004,6 +1044,7 @@ Quale non è un sale acido?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -1042,6 +1083,7 @@ Quando una molecola di glucosio subisce un giro di respirazione aerobica, vengon
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -1080,6 +1122,7 @@ Un'ondata viene creata nell'acqua. L'ampiezza a una distanza di 5 cm dal punto i
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -1114,12 +1157,19 @@ La costante di equilibrio per la reazione
 
 $$\text{N}_2(g) + \text{O}_2(g) \Leftrightarrow 2\text{NO}(g)$$
 
-è $4.0 \times 10^{4}$ a 2000 K. In presenza di un catalizzatore l'equilibrio viene raggiunto 10 volte più velocemente. Pertanto la costante di equilibrio in presenza del catalizzatore a 2000 K è
+è $4.0 \times 10^{4}$ a 2000 K. In presenza di un catalizzatore, l'equilibrio viene raggiunto 10 volte più rapidamente. Pertanto, la costante di equilibrio in presenza di catalizzatore a 2000 K è
 
 - (a) $40 \times 10^{4}$
 - (b) $4 \times 10^{4}$
 - (c) $4 \times 10^{3}$
-- (d) nessuna di queste
+- (d) nessuna delle precedenti
+
+**Topic:** [[Chemistry]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -1158,6 +1208,7 @@ Un lumaco che si arrasta su una lavagna si ritira nel suo guscio quando si lanci
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -1210,6 +1261,7 @@ Quando una resistenza $R$ è collegata tra D & F, nessun flusso di corrente attr
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Resistor (object)|Resistor]], [[Battery (object)|Battery]], [[Galvanometer (object)|Galvanometer]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -1256,6 +1308,7 @@ Il fattore di compressibilità di un gas è definito da $Z = pV/RT$. Quale delle
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -1304,6 +1357,7 @@ Si è scoperto che Nisha era affetta da una malattia genetica. Il consulente gen
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -1354,6 +1408,7 @@ Quali delle affermazioni sopra indicate sono/sono corrette?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]], [[Cylinder (object)|Cylinder]], [[Piston (object)|Piston]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -1392,6 +1447,7 @@ Sumit è andato a una fiera divertente con i suoi amici Amit e Rohit. Amit aveva
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -1440,6 +1496,7 @@ Qual è/sono le seguenti affermazioni/sade per il mais (*Zea mays*)?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -1492,6 +1549,7 @@ Quali delle affermazioni sopra esposte sono corrette?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Prism (object)|Prism]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -1540,6 +1598,7 @@ Tutte le reazioni chimiche con dissociazione possono essere di tipo o di tipo se
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -1578,6 +1637,7 @@ Il poliomavirus (un virus del DNA) provoca tumori nei "musci nudi" (i topi nudi 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -1630,6 +1690,7 @@ In base a quale valore delle resistenze variabili indicate di seguito, la potenz
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Resistor (object)|Resistor]], [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -1668,6 +1729,7 @@ Tutte le mutazioni nel materiale genetico non possono portare a cambiamenti nell
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -1706,6 +1768,7 @@ Un subacqueo rilascia bolle di gas dal fondo di un lago. Le bolle aumentano a 10
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Bubble (object)|Bubble]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -1744,6 +1807,7 @@ L'ATP è conosciuta come valuta energetica di una cellula. L'ATP viene sintetizz
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -1796,6 +1860,7 @@ Qual è la corretta forza di galleggiamento nei 4 punti?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -1834,6 +1899,7 @@ Il glucosio, un carboidrato, è usato dalle cellule come fonte primaria di energ
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -1872,6 +1938,7 @@ Il glucosio, un carboidrato, è usato dalle cellule come fonte primaria di energ
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -1910,6 +1977,7 @@ Quale di queste non è vero per la scissione dello zygote umano?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -1962,6 +2030,7 @@ A che velocità il motore fornisce energia al sistema quando l'ascensore sale a 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Pulley (object)|Pulley]]
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -2008,6 +2077,7 @@ L'aggiunta di argone al cilindro
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -2046,6 +2116,7 @@ Si dice che un cuore manca quando ha un pacemaker...
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -2084,6 +2155,7 @@ Un pallone contiene inizialmente 7 g di azoto, e poi 14 g di azoto vengono aggiu
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -2132,6 +2204,7 @@ Quando tutte le resistenze del circuito sono 1$\Omega$ ciascuno, allora la resis
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.15](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -2170,6 +2243,7 @@ Quale delle seguenti affermazioni sulle catene alimentari è FALSA?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.15](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -2193,7 +2267,7 @@ Value of $k$ is found to be 64. The amount of I$_2$ present at equilibrium is
 **Topic:** [[Chemistry]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.15](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
 **Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
@@ -2214,8 +2288,9 @@ Il valore di $k$ è stato rilevato come 64. La quantità di I$_2$ presente in eq
 **Topic:** [[Chemistry]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.15](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -2254,6 +2329,7 @@ Nella scienza forense, l'impronta digitale del DNA è una tecnica utile per trac
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.15](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -2306,6 +2382,7 @@ Qual è la frequenza dell'onda sonora?
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Screen (object)|Screen]]
 **Fonte:** [Testo (PDF) — p.16](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -2344,6 +2421,7 @@ Se in cima a una montagna la temperatura è $0\ ^\circ\text{C}$ e la pressione �
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.16](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -2382,6 +2460,7 @@ La larva di salamandra *Axolotl * viene conservata in acqua dove l'iodio è asse
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.16](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -2430,6 +2509,7 @@ Una palla viene rilasciata dal riposo sopra una superficie orizzontale. Il grafi
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.17](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -2468,6 +2548,7 @@ Quando una certa quantità di etileno (C$_2$H$_4$) è stata bruciata, si è svil
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.17](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -2506,6 +2587,7 @@ Una certa rete è costituita da due fonti di tensione ideali e identiche in seri
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Battery (object)|Battery]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.17](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -2544,6 +2626,7 @@ Poche cellule sessuali e la maggior parte dei gametofiti femminili nucleati di u
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.17](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -2582,6 +2665,7 @@ Poche cellule sessuali e la maggior parte dei gametofiti femminili nucleati di u
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.17](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf)
 
 
 
@@ -2610,7 +2694,7 @@ Poche cellule sessuali e la maggior parte dei gametofiti femminili nucleati di u
 **Topic:** [[Chemistry]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.18](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
 
 
@@ -2635,7 +2719,7 @@ b) Esha prende tre bottiglie ($A$, $B$, $C$) con contenuti incolori. Quando Esha
 **Topic:** [[Chemistry]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.18](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
 
 
@@ -2661,23 +2745,29 @@ Neglecting the thermal capacity of vessels, change in density of water due to ch
 **Topic:** [[Thermodynamics]], [[Newtonian Mechanics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Ball (object)|Ball]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.18](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-(a) Esha esiste a $-20\ ^\circ\text{C}$ fino all'altezza di $h = 10$ cm in un recipiente cilindrico uniforme (senza vuoti d'aria). Acqua alla temperatura $+3\ ^\circ\text{C}$ viene versata in un altro recipiente identico fino alla stessa altezza $h = 10$ cm. Ora, l'acqua dal secondo recipiente viene versata nel primo recipiente e si trova che il livello della superficie superiore scende di $h = 0.5$ cm quando viene raggiunto l'equilibrio termico.
+(a) Esha è presente a $-20\ ^\circ\text{C}$ fino all'altezza di $h = 10$ cm in un recipiente cilindrico uniforme (senza interstizi d'aria). In un altro recipiente identico si versa acqua alla temperatura di $+3\ ^\circ\text{C}$ fino alla stessa altezza di $h = 10$ cm. Ora, l'acqua del secondo recipiente viene versata nel primo e si osserva che il livello della superficie superiore diminuisce di $h = 0.5$ cm quando si raggiunge l'equilibrio termico.
 
-Trascurando la capacità termica dei recipienti, la variazione di densità dell'acqua dovuta alla variazione di temperatura e la perdita di calore per irraggiamento, calcola la temperatura iniziale $x$ $^\circ\text{C}$ dell'acqua. Usa la densità del ghiaccio pari a 0,9 g/cc.
+Trascurando la capacità termica dei recipienti, la variazione di densità dell'acqua dovuta alla variazione di temperatura e la perdita di calore per irraggiamento, calcolare la temperatura iniziale $x$ $^\circ\text{C}$ dell'acqua. Utilizzare una densità del ghiaccio pari a 0,9 g/cm³.
 
 **Totale: 2 punti**
 
-(b) Una palla di massa 10 kg che si muove a 50 ms$^{-1}$ in direzione N-E è costretta a muoversi a 30 ms$^{-1}$ in direzione S-E in 10 s mediante l'applicazione di una forza costante. Trova il vettore forza (modulo e angolo rispetto all'est).
+(b) Una sfera di massa 10 kg che si muove a 50 ms$^{-1}$ in direzione nord-est è costretta, tramite l'applicazione di una forza costante, a muoversi a 30 ms$^{-1}$ in direzione sud-est in 10 s. Determinare il vettore forza (modulo e angolo rispetto all'est).
 
 **Totale: 3 punti**
 
 **Totale: 5 punti**
+
+**Topic:** [[Thermodynamics]], [[Newtonian Mechanics]]
+**Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Ball (object)|Ball]]
+**Fonte:** [Testo (PDF) — p.18](https://drive.google.com/file/d/1Wz_KFB37Wwq0GwNoSZVZ3mtrtvAVVhl6/view)
 
 
 

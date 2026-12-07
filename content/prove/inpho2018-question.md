@@ -26,8 +26,8 @@ Here $\lambda = 1.431$ fm (fm $= 10^{-15}$ m), $r$ is the distance between nucle
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Nucleus (object)|Nucleus]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1Zr2YfghdlKiKPVEo__merE5ZtQnsJ_VE/view)
-**Risposta:** **A = α/(ħc) = 0.44 · B = e²/(4πε₀ħc) = 7.31×10⁻³ (oppure q_p·q_n/(4πε₀ħc) = 0) · C = Gm_p²/(ħc) (oppure Gm_n·m_p/(ħc)) = da 5.60×10⁻³⁹ a 6.00×10⁻³⁹**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1MY2iIkavBB9I_dgaNAGzqWtO0cDbm_6o/view)
+**Risposta:** **A = α/(ħc) = 0.44 · B = e²/(4πε₀ħc) = 7.31×10⁻³ (oppure q_p·q_n/(4πε₀ħc) = 0) · C = Gm_p²/(ħc) (oppure Gm_n·m_p/(ħc)) = da 5.60×10⁻³⁹ a 6.00×10⁻³⁹**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -44,6 +44,8 @@ Qui $\lambda = 1.431$ fm (fm $= 10^{-15}$ m), $r$ è la distanza tra i nucleoni 
 **Objects:** [[Nucleus (object)|Nucleus]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1Zr2YfghdlKiKPVEo__merE5ZtQnsJ_VE/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1MY2iIkavBB9I_dgaNAGzqWtO0cDbm_6o/view)
+
+**Risposta:** **A = α/(ħc) = 0.44 · B = e²/(4πε₀ħc) = 7.31×10⁻³ (oppure q_p·q_n/(4πε₀ħc) = 0) · C = Gm_p²/(ħc) (oppure Gm_n·m_p/(ħc)) = da 5.60×10⁻³⁹ a 6.00×10⁻³⁹**
 
 
 
@@ -64,8 +66,8 @@ An opaque sphere of radius $R$ lies on a horizontal plane. On the perpendicular 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1Zr2YfghdlKiKPVEo__merE5ZtQnsJ_VE/view)
-**Risposta:** **a) area = 3πR² · b) area = 2πR²**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1MY2iIkavBB9I_dgaNAGzqWtO0cDbm_6o/view)
+**Risposta:** **a) area = 3πR² · b) area = 2πR²**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -82,6 +84,8 @@ b) Si riempie sopra il piano un liquido trasparente di indice di rifrazione $\sq
 **Objects:** [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1Zr2YfghdlKiKPVEo__merE5ZtQnsJ_VE/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1MY2iIkavBB9I_dgaNAGzqWtO0cDbm_6o/view)
+
+**Risposta:** **a) area = 3πR² · b) area = 2πR²**
 
 
 
@@ -111,26 +115,26 @@ Consider an infinite ladder of resistors. The input current $I_0$ is indicated i
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1Zr2YfghdlKiKPVEo__merE5ZtQnsJ_VE/view)
-**Risposta:** **a) R_eq = (r + √(r² + 4rR))/2 · b) I_(n+1) − (2 + r/R)·I_n + I_(n−1) = 0 · c) I_n = I₀·((3 − √5)/2)^n = I₀·((√5 − 1)/2)^(2n); I'_n = I₀·((√5 − 1)/2)·((3 − √5)/2)^(n−1) = I₀·((√5 − 1)/2)^(2n−1) · d) per R = r: I_n/I_N = F_(2(N−n)+2) (numeri di Fibonacci), cioè I_n/I_N = (1/√5)·[((3 + √5)/2)^(N+1−n) − ((3 − √5)/2)^(N+1−n)]; in generale I_n/I_N = (ρ₂^(N+1−n) − ρ₁^(N+1−n))/(ρ₂ − ρ₁), con ρ₂,₁ = (b ± √(b² − 4))/2 e b = 2 + r/R**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1MY2iIkavBB9I_dgaNAGzqWtO0cDbm_6o/view)
+**Risposta:** **a) R_eq = (r + √(r² + 4rR))/2 · b) I_(n+1) − (2 + r/R)·I_n + I_(n−1) = 0 · c) I_n = I₀·((3 − √5)/2)^n = I₀·((√5 − 1)/2)^(2n); I'_n = I₀·((√5 − 1)/2)·((3 − √5)/2)^(n−1) = I₀·((√5 − 1)/2)^(2n−1) · d) per R = r: I_n/I_N = F_(2(N−n)+2) (numeri di Fibonacci), cioè I_n/I_N = (1/√5)·[((3 + √5)/2)^(N+1−n) − ((3 − √5)/2)^(N+1−n)]; in generale I_n/I_N = (ρ₂^(N+1−n) − ρ₁^(N+1−n))/(ρ₂ − ρ₁), con ρ₂,₁ = (b ± √(b² − 4))/2 e b = 2 + r/R**
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Considerate un'infinita scala di resistenti. La corrente di ingresso $I_0$ è indicata nella figura. **[Marchi: 12]**
+Si consideri una scala infinita di resistori. La corrente di ingresso $I_0$ è indicata nella figura. **[Punti: 12]**
 
 <!--fig:start-->
-**Quesito 3**
+**Domanda 3**
 ![[INPhO2018-Question_p2_f1.png]]
 <!--fig:end-->
 
-a) Trova la resistenza equivalente della scala. **[2]**
+(a) Determina la resistenza equivalente della scala. **[2]**
 
-b) Trova la relazione di ricorsione obbediente alle correnti attraverso le resistenze orizzontali $r$. Otterrete una relazione in cui $I_n$ sarà correlato a (potrebbero essere diversi) $I_i$s, $i < n$, $n > 0$. **[2]**
+(b) Trova la relazione di ricorrenza soddisfatta dalle correnti che attraversano le resistenze orizzontali $r$. Ottieni una relazione in cui $I_n$ sarà legata a (eventualmente più di una) $I_i$, a $i < n$ e a $n > 0$. **[2]**
 
-c) Risolvere questo per il caso speciale $R = r$ per ottenere $I_n$ e $I'_n$ come funzioni esplicite di $n$. Potrebbe essere necessario fare un'ipotesi ragionevole sul comportamento di $I_n$ quando $n$ diventa grande. **[4]**
+(c) Risolvi questo per il caso speciale $R = r$ per ottenere $I_n$ e $I'_n$ come funzioni esplicite di $n$. Potrebbe essere necessario formulare un'ipotesi ragionevole sul comportamento di $I_n$ quando $n$ diventa grande. **[4]**
 
-d) Se la scala viene tagliata dopo il nodo $N$-th (in modo che $I_{N+1} = 0$) quale sarà la forma di $\dfrac{I_n}{I_N}$ per $n \leq N$? **[4]**
+(d) Se la scala viene tagliata dopo il nodo $N$-esimo (cosicché $I_{N+1} = 0$), quale sarà la forma di $\dfrac{I_n}{I_N}$ per $n \leq N$? **[4]**
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Differential Equations (metodo)|Differential Equations]]
@@ -138,6 +142,7 @@ d) Se la scala viene tagliata dopo il nodo $N$-th (in modo che $I_{N+1} = 0$) qu
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1Zr2YfghdlKiKPVEo__merE5ZtQnsJ_VE/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1MY2iIkavBB9I_dgaNAGzqWtO0cDbm_6o/view)
+**Risposta:** **a) R_eq = (r + √(r² + 4rR))/2 · b) I_(n+1) − (2 + r/R)·I_n + I_(n−1) = 0 · c) I_n = I₀·((3 − √5)/2)^n = I₀·((√5 − 1)/2)^(2n); I'_n = I₀·((√5 − 1)/2)·((3 − √5)/2)^(n−1) = I₀·((√5 − 1)/2)^(2n−1) · d) per R = r: I_n/I_N = F_(2(N−n)+2) (numeri di Fibonacci), cioè I_n/I_N = (1/√5)·[((3 + √5)/2)^(N+1−n) − ((3 − √5)/2)^(N+1−n)]; in generale I_n/I_N = (ρ₂^(N+1−n) − ρ₁^(N+1−n))/(ρ₂ − ρ₁), con ρ₂,₁ = (b ± √(b² − 4))/2 e b = 2 + r/R**
 
 
 
@@ -159,8 +164,8 @@ An hour glass is placed on a weighing scale. Initially all the sand of mass $m_0
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Zr2YfghdlKiKPVEo__merE5ZtQnsJ_VE/view)
-**Risposta:** **con t₁ = √(2h/g), t₂ = m₀/λ, t₃ = m₀/λ + √(2h/g), lettura della bilancia in kg: per 0 < t < t₁, (M + m₀) − λt (la soluzione ufficiale scrive t₁ per t nell'espressione di W₁, per refuso); per t₁ < t < t₂, M + m₀; per t₂ < t < t₃, (M + m₀) + λ(t − t₂); per t > t₃, M + m₀ (la soluzione ufficiale indica con m la massa totale m₀)**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1MY2iIkavBB9I_dgaNAGzqWtO0cDbm_6o/view)
+**Risposta:** **con t₁ = √(2h/g), t₂ = m₀/λ, t₃ = m₀/λ + √(2h/g), lettura della bilancia in kg: per 0 < t < t₁, (M + m₀) − λt (la soluzione ufficiale scrive t₁ per t nell'espressione di W₁, per refuso); per t₁ < t < t₂, M + m₀; per t₂ < t < t₃, (M + m₀) + λ(t − t₂); per t > t₃, M + m₀ (la soluzione ufficiale indica con m la massa totale m₀)**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -178,6 +183,8 @@ Un bicchiere di un'ora viene posto su una bilancia. Inizialmente tutta la sabbia
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Zr2YfghdlKiKPVEo__merE5ZtQnsJ_VE/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1MY2iIkavBB9I_dgaNAGzqWtO0cDbm_6o/view)
+
+**Risposta:** **con t₁ = √(2h/g), t₂ = m₀/λ, t₃ = m₀/λ + √(2h/g), lettura della bilancia in kg: per 0 < t < t₁, (M + m₀) − λt (la soluzione ufficiale scrive t₁ per t nell'espressione di W₁, per refuso); per t₁ < t < t₂, M + m₀; per t₂ < t < t₃, (M + m₀) + λ(t − t₂); per t > t₃, M + m₀ (la soluzione ufficiale indica con m la massa totale m₀)**
 
 
 
@@ -208,27 +215,27 @@ iv. In an experiment $\mu_B$ is aligned along a magnetic field of $1$ T. It is f
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Magnet (object)|Magnet]], [[Magnetic Dipole (object)|Magnetic Dipole]], [[Electron (object)|Electron]], [[Photon (object)|Photon]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1Zr2YfghdlKiKPVEo__merE5ZtQnsJ_VE/view)
-**Risposta:** **a) μ = √(4π·Mg/(6μ₀))·z² · b) i) μ_r = (q/(2M_r))·S_r · ii) μ_B = eħ/(2m_e) = da 9.20×10⁻²⁴ a 9.30×10⁻²⁴ A·m² · iii) z = da 6.60 a 6.80 cm · iv) λ = hc/(2μ_B·B) = da 1.00 a 1.10 cm**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1MY2iIkavBB9I_dgaNAGzqWtO0cDbm_6o/view)
+**Risposta:** **a) μ = √(4π·Mg/(6μ₀))·z² · b) i) μ_r = (q/(2M_r))·S_r · ii) μ_B = eħ/(2m_e) = da 9.20×10⁻²⁴ a 9.30×10⁻²⁴ A·m² · iii) z = da 6.60 a 6.80 cm · iv) λ = hc/(2μ_B·B) = da 1.00 a 1.10 cm**
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**[Marchi: 10]**
+**[Punti: 10]**
 
-(a) Considerate due magneti identici brevi, ognuno di massa $M$ e ognuno dei quali può essere considerato come dipolo di punto di momento magnetico $\vec{\mu}$. Uno di essi è fissato al pavimento con il suo momento magnetico che punta verso l'alto e l'altro è libero e si trova a galleggiare in equilibrio ad un'altezza $z$ sopra il dipolo fisso. Il campo magnetico dovuto a un dipolo di punto a una distanza $r$ da esso è
+(a) Si considerino due brevi magneti identici, ciascuno di massa $M$ e ciascuno dei quali può essere considerato un dipolo puntiforme con momento magnetico $\vec{\mu}$. Uno di essi è fissato al pavimento con il momento magnetico rivolto verso l'alto, mentre l'altro è libero e si osserva che galleggia in equilibrio a una altezza $z$ sopra il dipolo fisso. Il campo magnetico dovuto a un dipolo puntiforme a una distanza $r$ da esso è
 
 $$\vec{B}(\vec{r}) = \frac{\mu_0}{4\pi r^3}\left(3(\vec{\mu}\cdot\hat{r})\hat{r} - \vec{\mu}\right)$$
 
-Ottenere un'espressione della grandezza del momento di dipolo del magnete in termini di $z$ e di quantità correlate. **[3]**
+Ottieni un'espressione per il modulo del momento di dipolo del magnete in termini di $z$ e di grandezze correlate. **[3]**
 
-(b) i. Considerate un anello di massa $M_r$ che ruota con velocità angolari uniformi intorno al suo asse. Una carica $q$ viene mescolata uniformemente sopra. Relazionare il suo momento angolare $\vec{S}_r$ al suo momento magnetico ($\vec{\mu}_r$). **[1½]**
+(b) i. Si consideri un anello di massa $M_r$ che ruota a velocità angolare uniforme attorno al proprio asse. Una carica $q$ è distribuita uniformemente sull'anello. Relazionare il suo momento angolare $\vec{S}_r$ con il suo momento magnetico ($\vec{\mu}_r$). **[1½]**
 
-ii. Supponiamo che l'elettrone sia una sfera di densità di carica uniforme che ruota attorno al suo diametro con velocità angolare costante. Supponiamo inoltre che la stessa relazione che si verifica nella parte precedente sia tra il suo momento angolare $\vec{S}$ e il suo momento di dipolo magnetico ($\vec{\mu}_B$). Supponiamo inoltre che $S = h/(2\pi)$ dove $h$ è la costante di Planck. Calcolare $\mu_B$. **[1]**
+ii. Si assuma che l'elettrone sia una sfera a densità di carica uniforme che ruota attorno al proprio diametro con velocità angolare costante. Si assuma inoltre che tra il suo momento angolare $\vec{S}$ e il suo momento di dipolo magnetico ($\vec{\mu}_B$) valga la stessa relazione della parte precedente. Si assuma inoltre che $S = h/(2\pi)$, dove $h$ è la costante di Planck. Calcolare $\mu_B$. **[1]**
 
-iii. Supponiamo che l'unico contributo al momento di dipole di una molecola $\text{ZnFe}_2\text{O}_4$ proviene da un elettrone non accoppiato. Supponiamo inoltre che i magneti della parte (5a) siano $0.482$ kg ciascuno di $\text{ZnFe}_2\text{O}_4$ e che gli elettroni non abbinati delle molecole siano tutti allineati. Calcolare l'altezza $z$. (Nota: il peso molecolare di $\text{ZnFe}_2\text{O}_4 = 211$) **[3]**
+iii. Si assuma che l'unico contributo al momento di dipolo di una molecola $\text{ZnFe}_2\text{O}_4$ provenga da un elettrone spaiato. Si assuma inoltre che i magneti nella parte (5a) pesino ciascuno $0.482$ kg e siano di $\text{ZnFe}_2\text{O}_4$, e che gli elettroni spaiati delle molecole siano tutti allineati. Calcolare l'altezza $z$. (Nota: la massa molecolare di $\text{ZnFe}_2\text{O}_4 = 211$) **[3]**
 
-iv. In un esperimento $\mu_B$ è allineato lungo un campo magnetico di $1$ T. È girato in una direzione antiparallelle al campo magnetico da un fotone incidente. Qual dovrebbe essere la lunghezza d'onda di questo fotone? **[1½]**
+iv. In un esperimento, $\mu_B$ è allineato lungo un campo magnetico di $1$ T. Viene capovolto in una direzione antiparallela al campo magnetico da un fotone incidente. Quale dovrebbe essere la lunghezza d'onda di questo fotone? **[1½]**
 
 **Topic:** [[Magnetism]], [[Modern-Quantum Physics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
@@ -236,6 +243,7 @@ iv. In un esperimento $\mu_B$ è allineato lungo un campo magnetico di $1$ T. È
 **Objects:** [[Magnet (object)|Magnet]], [[Magnetic Dipole (object)|Magnetic Dipole]], [[Electron (object)|Electron]], [[Photon (object)|Photon]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1Zr2YfghdlKiKPVEo__merE5ZtQnsJ_VE/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1MY2iIkavBB9I_dgaNAGzqWtO0cDbm_6o/view)
+**Risposta:** **a) μ = √(4π·Mg/(6μ₀))·z² · b) i) μ_r = (q/(2M_r))·S_r · ii) μ_B = eħ/(2m_e) = da 9.20×10⁻²⁴ a 9.30×10⁻²⁴ A·m² · iii) z = da 6.60 a 6.80 cm · iv) λ = hc/(2μ_B·B) = da 1.00 a 1.10 cm**
 
 
 
@@ -299,60 +307,60 @@ iii. The heat of vaporization is the energy required to overcome the attractive 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1Zr2YfghdlKiKPVEo__merE5ZtQnsJ_VE/view)
-**Risposta:** **a) i) β = (V − b)/(VT) · ii) κ = (V − b)²/(VRT) · b) i) V_c = 3b, T_c = 8a/(27Rb), P_c = a/(27b²) · ii) a = 0.37 m⁶·Pa/mol², b = 4.33×10⁻⁵ m³/mol · iii) b = N_A·d³ (oppure N_A·4πr³/3), d = da 1.0×10⁻¹⁰ a 6.0×10⁻¹⁰ m · c) i) V_G = (RT/(2P₀))·(1 + √(1 − 4aP₀/(R²T²))) ≈ RT/P₀ − a/(RT) · ii) V_I = RT/P₀ · iii) (V_G − V_I)/V_I = −aP₀/(RT)² ≈ da −5.50×10⁻³ a −7.00×10⁻³ (negativo: forze intermolecolari attrattive) · d) i) V_L = (a/(2RT))·(1 − √(1 − 4bRT/a)) ≈ b·(1 + bRT/a) · ii) ρ_w ≈ 1.80×10⁻²/b = da 3.60×10² a 6.00×10² kg/m³ · iii) L·(massa molare) = ∫ a/V² dV ≈ a/V_L, da cui L ≈ da 6.0×10⁵ a 1.1×10⁶ J/kg**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1MY2iIkavBB9I_dgaNAGzqWtO0cDbm_6o/view)
+**Risposta:** **a) i) β = (V − b)/(VT) · ii) κ = (V − b)²/(VRT) · b) i) V_c = 3b, T_c = 8a/(27Rb), P_c = a/(27b²) · ii) a = 0.37 m⁶·Pa/mol², b = 4.33×10⁻⁵ m³/mol · iii) b = N_A·d³ (oppure N_A·4πr³/3), d = da 1.0×10⁻¹⁰ a 6.0×10⁻¹⁰ m · c) i) V_G = (RT/(2P₀))·(1 + √(1 − 4aP₀/(R²T²))) ≈ RT/P₀ − a/(RT) · ii) V_I = RT/P₀ · iii) (V_G − V_I)/V_I = −aP₀/(RT)² ≈ da −5.50×10⁻³ a −7.00×10⁻³ (negativo: forze intermolecolari attrattive) · d) i) V_L = (a/(2RT))·(1 − √(1 − 4bRT/a)) ≈ b·(1 + bRT/a) · ii) ρ_w ≈ 1.80×10⁻²/b = da 3.60×10² a 6.00×10² kg/m³ · iii) L·(massa molare) = ∫ a/V² dV ≈ a/V_L, da cui L ≈ da 6.0×10⁵ a 1.1×10⁶ J/kg**
 
 
 <div class="qlang-split" data-lang="it"></div>
 
 Il gas di Van der Waals:
 
-Considerate la molina $n$ di un gas non ideale (realista). La sua equazione di stato forse descritta dall'equazione di Van der Waals
+Si considerino $n$ moli di un gas non ideale (realistico). La sua equazione di stato può essere descritta dall'equazione di Van der Waals.
 
 $$\left(P + \frac{an^2}{V^2}\right)\left(\frac{V}{n} - b\right) = RT$$
 
-dove $a$ e $b$ sono costanti positive. Prendiamo un mole del gas ($n = 1$). Si deve tenere presente che spesso si richiede di fare approssimative ragionevoli per comprendere sistemi realistici. **[Marchi: 17]**
+dove $a$ e $b$ sono costanti positive. Prendiamo un mole del gas ($n = 1$). Bisogna tenere presente che spesso è necessario fare approssimazioni oculate per comprendere i sistemi realistici. **[Punti: 17]**
 
-(a) Per questa parte si prenda solo $a = 0$. Ottenere espressioni in termini di $V$, $T$ e costanti per
+(a) Per questa parte, prendi solo $a = 0$. Ottieni espressioni in termini di $V$, $T$ e costanti per
 
-i. il coefficiente di espansione del volume ($\beta$); **[1]**
+i. il coefficiente di dilatazione volumica ($\beta$); **[1]**
 
-ii. la compressibilità isotermica ($\kappa$). **[1]**
+ii. la compressibilità isoterma ($\kappa$). **[1]**
 
-b) Criticità:
+(b) Criticità:
 
-Il gas Van der Waals presenta una transizione di fase. La figura mostra un isotermo tipico a bassa temperatura. Qui L (G) rappresenta la fase liquida (gas) e a $P_{LG}$ ci sono tre possibili soluzioni per il volume ($V_L$, $V_{LG}$, $V_G$). Quando la temperatura è sollevata, a una certa temperatura $T_c$, i tre valori del volume si fondono in un unico valore, $V_c$ (la pressione corrispondente è $P_c$). Questo è chiamato punto di criticalità. Quando la temperatura aumenta ulteriormente, esiste solo una soluzione reale per il volume e l'isoterma assomiglia a quella di un gas ideale.
+Il gas di Van der Waals presenta una transizione di fase. Nella figura è mostrata una isoterma tipica a bassa temperatura. Qui L (G) rappresenta la fase liquida (gassosa) e a $P_{LG}$ ci sono tre soluzioni possibili per il volume ($V_L$, $V_{LG}$, $V_G$). All'aumentare della temperatura, a una certa temperatura $T_c$, i tre valori del volume si uniscono in un unico valore, $V_c$ (con pressione corrispondente $P_c$). Questo è chiamato punto critico. Proseguendo nell'aumento della temperatura, esiste un solo valore reale per il volume e l'isoterma assomiglia a quella di un gas ideale.
 
 <!--fig:start-->
-**Quesito 6**
+**Domanda 6**
 ![[INPhO2018-Question_p5_f3.png]]
 <!--fig:end-->
 
-i. Ottenere le costanti critiche $P_c$, $V_c$ e $T_c$ in termini di $a$, $b$ e $R$. **[4]**
+i. Ottenere le costanti critiche $P_c$, $V_c$ e $T_c$ in funzione di $a$, $b$ e $R$. **[4]**
 
-ii. Ottenere i valori di $a$ e $b$ per $\text{CO}_2$ dati $T_c = 3.04\times10^2$ K e $P_c = 7.30\times10^6\ \text{N}\cdot\text{m}^{-2}$. **[1]**
+ii. Ottenere i valori di $a$ e $b$ per $\text{CO}_2$, dati $T_c = 3.04\times10^2$ K e $P_c = 7.30\times10^6\ \text{N}\cdot\text{m}^{-2}$. **[1]**
 
-iii. La costante $b$ rappresenta il volume delle molecole di gas del sistema. Calcolare la dimensione $d$ di una molecola $\text{CO}_2$. **[1]**
+iii. La costante $b$ rappresenta il volume delle molecole gassose del sistema. Stimare le dimensioni $d$ di una molecola $\text{CO}_2$. **[1]**
 
-c) La fase a gas:
+(c) La fase gassosa:
 
-Per la fase gassosa il volume $V_G \gg b$. Lascia che la pressione $P_{LG} = P_0$, la pressione del vapore saturo.
+Per la fase gassosa, il volume è $V_G \gg b$. Sia la pressione $P_{LG} = P_0$, la pressione di vapore saturo.
 
-i. Ottenere l'espressione per $V_G$ in termini di $R$, $T$, $P_0$ e $a$. **[1½]**
+i. Ottenere l'espressione per $V_G$ in funzione di $R$, $T$, $P_0$ e $a$. **[1½]**
 
 ii. Indicare l'espressione corrispondente per $V_I$ per un gas ideale. **[½]**
 
-iii. Ottenere $(V_G - V_I)/V_I$ per l'acqua con $T = 1.00\times10^2\ ^\circ\text{C}$, $P_0 = 1.00\times10^5$ Pa, $b = 3.10\times10^{-5}\ \text{m}^3\cdot\text{mol}^{-1}$ e $a = 0.56\ \text{m}^6\cdot\text{Pa}\cdot\text{mol}^{-2}$. Commenta il tuo risultato. **[2]**
+iii. Ottenere $(V_G - V_I)/V_I$ per l'acqua dati $T = 1.00\times10^2\ ^\circ\text{C}$, $P_0 = 1.00\times10^5$ Pa, $b = 3.10\times10^{-5}\ \text{m}^3\cdot\text{mol}^{-1}$ e $a = 0.56\ \text{m}^6\cdot\text{Pa}\cdot\text{mol}^{-2}$. Commentare il risultato ottenuto. **[2]**
 
-d) Fase liquida:
+(d) La fase liquida:
 
 Per la fase liquida $P \ll a/V_L^2$.
 
 i. Ottenere l'espressione per $V_L$. **[1½]**
 
-ii. Ottenere la densità dell'acqua ($\rho_w$). Si può prendere la massa molare a $1.80\times10^{-2}\ \text{kg}\cdot\text{mol}^{-1}$. **[1½]**
+ii. Ottenere la densità dell'acqua ($\rho_w$). Si può assumere che la massa molare sia $1.80\times10^{-2}\ \text{kg}\cdot\text{mol}^{-1}$. **[1½]**
 
-iii. Il calore di vaporizzazione è l'energia necessaria per superare la forza intermolecolare attraente in quanto il sistema viene portato dalla fase liquida ($V_L$) alla fase gassosa ($V_G$). Il termine $a/V^2$ lo rappresenta. Ottenere l'espressione per il calore specifico di vaporizzazione per unità di massa ($L$) e ottenere il suo valore per acqua. **[2]**
+iii. Il calore di vaporizzazione è l'energia necessaria per vincere la forza di attrazione intermolecolare quando il sistema viene portato dalla fase liquida ($V_L$) alla fase gassosa ($V_G$). Il termine $a/V^2$ rappresenta tale grandezza. Si ricavi l'espressione del calore specifico di vaporizzazione per unità di massa ($L$) e se ne determini il valore per l'acqua. **[2]**
 
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
 **Metodi:** [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[Differential Equations (metodo)|Differential Equations]]
@@ -360,6 +368,7 @@ iii. Il calore di vaporizzazione è l'energia necessaria per superare la forza i
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1Zr2YfghdlKiKPVEo__merE5ZtQnsJ_VE/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1MY2iIkavBB9I_dgaNAGzqWtO0cDbm_6o/view)
+**Risposta:** **a) i) β = (V − b)/(VT) · ii) κ = (V − b)²/(VRT) · b) i) V_c = 3b, T_c = 8a/(27Rb), P_c = a/(27b²) · ii) a = 0.37 m⁶·Pa/mol², b = 4.33×10⁻⁵ m³/mol · iii) b = N_A·d³ (oppure N_A·4πr³/3), d = da 1.0×10⁻¹⁰ a 6.0×10⁻¹⁰ m · c) i) V_G = (RT/(2P₀))·(1 + √(1 − 4aP₀/(R²T²))) ≈ RT/P₀ − a/(RT) · ii) V_I = RT/P₀ · iii) (V_G − V_I)/V_I = −aP₀/(RT)² ≈ da −5.50×10⁻³ a −7.00×10⁻³ (negativo: forze intermolecolari attrattive) · d) i) V_L = (a/(2RT))·(1 − √(1 − 4bRT/a)) ≈ b·(1 + bRT/a) · ii) ρ_w ≈ 1.80×10⁻²/b = da 3.60×10² a 6.00×10² kg/m³ · iii) L·(massa molare) = ∫ a/V² dV ≈ a/V_L, da cui L ≈ da 6.0×10⁵ a 1.1×10⁶ J/kg**
 
 
 
@@ -406,13 +415,13 @@ iii. The initial speed ($v_w$) of the water level.
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1Zr2YfghdlKiKPVEo__merE5ZtQnsJ_VE/view)
-**Risposta:** **valori della soluzione ufficiale (sperimentale): a) v_w = (d²/D²)·√(2ρ_w·g·h/ρ_a) · b) √h = √h₀ − (d²/D²)·√(ρ_w·g/(2ρ_a))·t · d) i) h₀ da 22.0 a 24.0 cm · ii) pendenza della retta √h in funzione di t da −0.27 a −0.25 √cm/s, d da 0.13 a 0.14 cm · iii) v_w(t = 0) da 2.35 a 2.65 cm/s**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1MY2iIkavBB9I_dgaNAGzqWtO0cDbm_6o/view)
+**Risposta:** **valori della soluzione ufficiale (sperimentale): a) v_w = (d²/D²)·√(2ρ_w·g·h/ρ_a) · b) √h = √h₀ − (d²/D²)·√(ρ_w·g/(2ρ_a))·t · d) i) h₀ da 22.0 a 24.0 cm · ii) pendenza della retta √h in funzione di t da −0.27 a −0.25 √cm/s, d da 0.13 a 0.14 cm · iii) v_w(t = 0) da 2.35 a 2.65 cm/s**
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Un piccolo buco circolare di diametro $d$ viene perforato sul lato e sulla parte inferiore di un cilindro trasparente di diametro $D$. Il buco è inizialmente sigillato e il cilindro è riempito di acqua di densità $\rho_w$. Poi viene invertito su un secchio pieno fino al bordo di acqua. Il sigillo viene rimosso, l'aria entra e l'altezza $h(t)$ del livello dell'acqua (misurata dal livello superficiale dell'acqua nel secchio) viene registrata in tempi diversi ($t$). La figura seguente e la tabella della parte c) illustrano questo processo. Supponiamo che l'aria sia un fluido incompressibile con densità $\rho_a$ e che il suo movimento nel cilindro sia un flusso di linea. La sua velocità $v$ è quindi correlata alla differenza di pressione $\Delta P$ dalla relazione di Bernoulli. Prendete la pressione esterna $P_0$ per essere la pressione atmosferica $= 1.00\times10^5$ Pa. **[Marchi: 15]**
+Su un lato e vicino al fondo di un cilindro trasparente di diametro $D$, viene praticato un piccolo foro circolare di diametro $d$. Inizialmente il foro è sigillato e il cilindro viene riempito d'acqua di densità $\rho_w$. Successivamente il cilindro viene capovolto su un secchio pieno d'acqua fino all'orlo. Si rimuove il sigillo, l'aria irrompe all'interno e, in istanti diversi ($t$), si registra l'altezza $h(t)$ del livello dell'acqua (misurata a partire dal livello della superficie dell'acqua nel secchio). La figura sottostante e la tabella nella parte (c) illustrano questo processo. Si assuma che l'aria sia un fluido incomprimibile di densità $\rho_a$ e che il suo movimento all'interno del cilindro sia un flusso a linee di corrente. Pertanto, la sua velocità $v$ è legata alla differenza di pressione $\Delta P$ dalla relazione di Bernoulli. Si consideri la pressione esterna $P_0$ pari alla pressione atmosferica $= 1.00\times10^5$ Pa. **[Punti: 15]**
 
 <!--fig:start-->
 **Quesito 7**
@@ -421,11 +430,11 @@ Un piccolo buco circolare di diametro $d$ viene perforato sul lato e sulla parte
 
 (a) Ottenere la dipendenza della velocità istantanea $v_w$ del livello dell'acqua nel cilindro da $h$. **[3]**
 
-b) Ottenere la dipendenza di $h$ dal tempo. **[3]**
+(b) Ottenere la dipendenza di $h$ dal tempo. **[3]**
 
-c) La tabella indica l'altezza $h$ in funzione del tempo $t$. Disegnare un grafico lineare appropriato ($t$ sull'asse $x$) a partire da questi dati sulla carta grafica fornita. In caso di errore, questo opuscolo contiene due carte grafiche. **[4]**
+(c) La tabella riporta l'altezza $h$ in funzione del tempo $t$. Traccia, su il foglio millimetrato fornito, un grafico lineare appropriato ($t$ sull'asse $x$) a partire da questi dati. Con questo opuscolo sono forniti due fogli millimetrati, nel caso commettessi un errore. **[4]**
 
-| $t$ (sec) | $h$ (cm) |
+| $t$ (s) | $h$ (cm) |
 |---|---|
 | 0.57 | 21.54 |
 | 1.20 | 20.10 |
@@ -436,9 +445,9 @@ c) La tabella indica l'altezza $h$ in funzione del tempo $t$. Disegnare un grafi
 | 4.55 | 12.92 |
 | 5.34 | 11.49 |
 
-d) Dal grafico e dai seguenti dati: $D = 6.66$ cm, $\rho_a = 1.142\ \text{kg/m}^3$, $\rho_w = 1.000\times10^3\ \text{kg/m}^3$ ottenere **[5]**
+(d) Dal grafico e dai seguenti dati: $D = 6.66$ cm, $\rho_a = 1.142\ \text{kg/m}^3$, $\rho_w = 1.000\times10^3\ \text{kg/m}^3$, si ottiene **[5]**
 
-i. L'altezza $h_0$ a $t = 0$.
+i. L'altezza $h_0$ in $t = 0$.
 
 ii. Il valore di $d$.
 
@@ -450,3 +459,4 @@ iii. La velocità iniziale ($v_w$) del livello dell'acqua.
 **Objects:** [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1Zr2YfghdlKiKPVEo__merE5ZtQnsJ_VE/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1MY2iIkavBB9I_dgaNAGzqWtO0cDbm_6o/view)
+**Risposta:** **valori della soluzione ufficiale (sperimentale): a) v_w = (d²/D²)·√(2ρ_w·g·h/ρ_a) · b) √h = √h₀ − (d²/D²)·√(ρ_w·g/(2ρ_a))·t · d) i) h₀ da 22.0 a 24.0 cm · ii) pendenza della retta √h in funzione di t da −0.27 a −0.25 √cm/s, d da 0.13 a 0.14 cm · iii) v_w(t = 0) da 2.35 a 2.65 cm/s**

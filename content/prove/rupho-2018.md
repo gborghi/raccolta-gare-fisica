@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Russia 2018 — Quesito 1" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/cylinder,object/pipe-tube,object/inclined-plane"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Russia 2018 — Quesito 1" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/cylinder,object/pipe-tube,object/inclined-plane,topic/rotational-dynamics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -36,35 +36,23 @@ the shortest possible time?
 **Topic:** [[Rotational Dynamics]], [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Cylinder (object)|Cylinder]], [[Pipe/Tube (object)|Pipe/Tube]], [[Inclined Plane (object)|Inclined Plane]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Pipe-Tube (object)|Pipe/Tube]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1Pk3yd4gzIvhPuFjirtOkxRmWbH7GAAlx/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 1. La parte superiore del piano inclinato è liscia e la parte inferiore è rugosa. A
-tubo cilindrico a pareti sottili, che ruota attorno al suo asse con una velocità angolare iniziale $\omega_0$, è posizionato sulla
-parte superiore e rilasciato. Inizialmente, l'asse del cilindro è stazionario e la linea di contatto del cilindro è
-cilindro con inclinazione ad un'altezza $h = 10\ \text{cm}$ sopra l'interfaccia tra il liscio e il rugoso
-Regioni. Il coefficiente di attrito tra la superficie rugosa e il tubo è $\mu = 0.1$. Il raggio di
-il cilindro è $R = 5\ \text{cm}$. L'accelerazione dovuta alla gravità è $g = 10\ \text{m/s}^2$.
-1.
-Supponiamo che $\omega_0$ sia grande.
-In quale angolo $\phi = \phi_m$ il tubo ritorna alla posizione di partenza in
-Figura 1: Problema 1
-il più breve tempo possibile?
-2. Trova il tempo più breve possibile $t_\text{min}$.
-3. Lasciate $\phi = \phi_m$. Per quale valore di $\omega_0$ il tubo ritornerà alla sua posizione iniziale?
+Problema 1. La parte superiore del piano inclinato mostrato è liscia e la parte inferiore è ruvida. Un tubo cilindrico a pareti sottili, che ruota attorno al proprio asse con una velocità angolare iniziale $\omega_0$, viene collocato sulla parte superiore e lasciato andare. Inizialmente, l'asse del cilindro è fermo e la retta di contatto tra il cilindro e il piano inclinato si trova a un'altezza $h = 10\ \text{cm}$ sopra l'interfaccia tra le regioni liscia e ruvida. Il coefficiente di attrito tra la superficie ruvida e il tubo è $\mu = 0.1$. Il raggio del cilindro è $R = 5\ \text{cm}$. L'accelerazione di gravità è $g = 10\ \text{m/s}^2$. 1. Si supponga che $\omega_0$ sia grande. A quale angolo $\phi = \phi_m$ il tubo ritorna nella posizione iniziale nella Figura 1: Problema 1 nel tempo più breve possibile? 2. Determinare questo tempo più breve possibile $t_\text{min}$. 3. Si ponga $\phi = \phi_m$. Per quale valore di $\omega_0$ il tubo tornerà nella sua posizione iniziale?
 
 **Topic:** [[Rotational Dynamics]], [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Cylinder (object)|Cylinder]], [[Pipe/Tube (object)|Pipe/Tube]], [[Inclined Plane (object)|Inclined Plane]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Pipe-Tube (object)|Pipe/Tube]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1Pk3yd4gzIvhPuFjirtOkxRmWbH7GAAlx/view)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Russia 2018 — Quesito 2" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/cylinder,object/gas"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Russia 2018 — Quesito 2" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/cylinder,object/gas,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -85,11 +73,7 @@ equal heat capacities at equal temperatures. Restore the $p-V$ plot for the seco
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 2. Negli archivi di Lord Kelvin, si è trovato un cilindro con una mole di un monoatomo ideale.
-- Il gas. Kelvin ha condotto due processi con esso, raffigurati su un diagramma $p-V$. Come sempre, l'inchiostro svanì e solo
-una parte del grafico è sopravvissuta che comprendeva il primo processo - un segmento di linea retta e un punto A
-sulla curva del secondo processo. Dalle informazioni esplicative è emerso che tali processi hanno
-capacità termiche uguali a temperature uguali. Ristabilire il grafico $p-V$ per il secondo processo.
+Problema 2. Negli archivi di Lord Kelvin è stato trovato un cilindro contenente un mole di un gas monoatomico ideale. Kelvin vi ha condotto due processi, rappresentati su un diagramma $p-V$. Come sempre, l'inchiostro è sbiadito e è sopravvissuta solo una parte del grafico, che comprendeva il primo processo — un tratto di retta e un punto A sulla curva relativa al secondo processo. Dai documenti esplicativi risultava che questi processi avevano capacità termiche uguali a temperature uguali. Ricostruisci il grafico $p-V$ per il secondo processo.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]]
@@ -99,7 +83,7 @@ capacità termiche uguali a temperature uguali. Ristabilire il grafico $p-V$ per
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Russia 2018 — Quesito 3" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/planet,object/satellite"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Russia 2018 — Quesito 3" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/planet,object/satellite,topic/geometric-optics,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -122,13 +106,7 @@ about its axis and there are no water waves on its surface.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 3. Nel cosmo, c'è un pianeta composto completamente di acqua. È noto che le profondità del mare
-Gli abitanti possono osservare da dentro l'intero spazio circostante, se e solo se sono a una distanza di zero
-più di $x = 3000\ \text{km}$ dal centro del pianeta. I locali hanno deciso di lanciare un satellite. Quanto veloce sarà
-il satellite si muove intorno al pianeta nell'orbita più bassa possibile?
-Dato, densità dell'acqua, $\rho_w = 1000\ \text{kg/m}^3$, costante gravitazionale universale, $G = 6.67\times10^{-11}\ \text{Nm}^2/\text{kg}^2$
-e l'indice di rifrazione dell'acqua è $\mu_w = 4/3$. Considera il pianeta incomprensibile. Non ruota
-intorno al suo asse e non ci sono onde d'acqua sulla sua superficie.
+Problema 3. Nello spazio profondo, c'è un pianeta composto interamente d'acqua. Si sa che gli abitanti delle profondità marine, dall'interno, possono osservare tutto lo spazio circostante se e solo se si trovano a una distanza non superiore a $x = 3000\ \text{km}$ dal centro del pianeta. Gli abitanti del luogo hanno deciso di lanciare un satellite. A che velocità si muoverà il satellite attorno al pianeta nella traiettoria più bassa possibile? Si danno: la densità dell'acqua, $\rho_w = 1000\ \text{kg/m}^3$; la costante gravitazionale universale, $G = 6.67\times10^{-11}\ \text{Nm}^2/\text{kg}^2$; e l'indice di rifrazione dell'acqua è $\mu_w = 4/3$. Si consideri il pianeta incomprimibile. Il pianeta non ruota attorno al proprio asse e sulla sua superficie non ci sono onde d'acqua.
 
 **Topic:** [[Geometric Optics]], [[Gravitation]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Kepler's Laws (metodo)|Kepler's Laws]]
@@ -138,7 +116,7 @@ intorno al suo asse e non ci sono onde d'acqua sulla sua superficie.
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Russia 2018 — Quesito 4" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/rod,object/capacitor,object/resistor,object/switch"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Russia 2018 — Quesito 4" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/rod,object/capacitor,object/resistor,object/switch,topic/electromagnetic-induction,topic/circuits,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -164,16 +142,7 @@ Assume that all collisions of the rod with the walls are elastic.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 4. Una barra di metallo di massa m può scivolare lungo due binari di conduttori orizzontali paralleli senza
-- Friccio. La distanza tra queste binarie è di l. Il movimento della canna è limitato a causa della presenza
-di due pareti rigide non conduttive $W_1$ e $W_2$ situate a distanza D tra loro. Un condensatore
-Un elemento caricato a tensione $U_0$ e un resistore R sono collegati in serie ai binari tramite l'interruttore K. Un uniforme.
-campo magnetico verticale B, in modo che $m > B^2 l^2 C$ e $DBl \gg RCU_0$ siano attivati. - In questo momento .
-Quando la chiave era chiusa, la canna era in riposo nel punto medio dei binari tra le pareti.
-1. Determina con quale muro colpisce per primo la canna.
-2. Determinare la velocità $v_1$ prima della prima collisione.
-3. Determinare la velocità $v_n$ prima della collisione $n$.
-Supponiamo che tutte le collisioni della canna con le pareti siano elastiche.
+Problema 4. Una sbarra metallica di massa m può scorrere senza attrito lungo due binari conduttori orizzontali paralleli. La distanza tra questi binari è l. Il moto della sbarra è limitato dalla presenza di due pareti rigide non conduttrici $W_1$ e $W_2$, poste a una distanza D l'una dall'altra. Un condensatore caricato alla tensione $U_0$ e un resistore R sono collegati in serie ai binari tramite l'interruttore K. Viene attivato un campo magnetico verticale uniforme B, tale che $m > B^2 l^2 C$ e $DBl \gg RCU_0$. Nel momento in cui l'interruttore è stato chiuso, la sbarra era ferma nel punto medio dei binari, tra le pareti. 1. Determina con quale parete la sbarra collide per prima. 2. Determina la velocità $v_1$ prima della prima collisione. 3. Determina la velocità $v_n$ prima della $n$-esima collisione. Si assuma che tutte le collisioni della sbarra con le pareti siano elastiche.
 
 **Topic:** [[Electromagnetic Induction]], [[Circuits]], [[Newtonian Mechanics]]
 **Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Conservation Laws (metodo)|Conservation Laws]]
@@ -183,7 +152,7 @@ Supponiamo che tutte le collisioni della canna con le pareti siano elastiche.
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Russia 2018 — Quesito 5" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/ball"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Russia 2018 — Quesito 5" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/ball,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -210,19 +179,11 @@ horizontal and buoyant force is negligible.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 5. Dal punto O sulla superficie dell'acqua, vengono gettate nelle
-- Il fiume. Una palla rilasciata senza una velocità iniziale dalla superficie dell'acqua è caduta al fondo al punto B
-(vedi figura). Una palla rilasciata con velocità v verso il basso è caduta al punto C. La distanza tra questi
-punti è $BC = L$. Trova la componente orizzontale della velocità della seconda palla $u_x$ in basso.
-Olimpiada russa in fisica 2017-18 - 11° grado
-Figura 3: Problema 4
-Considera che la forza viscosa di una palla mentre si muove in acqua è proporzionale alla sua velocità,
-Figura 4: Problema 5
-diretto opposto alla sua velocità. Supponiamo anche che la velocità di flusso sia indipendente dalla profondità, il fondo è
-la forza orizzontale e fluttuante è trascurabile.
+Problema 5. Dal punto O sulla superficie dell'acqua, vengono lanciate nel fiume piccole sfere metalliche identiche. Una sfera lasciata cadere senza velocità iniziale dalla superficie dell'acqua è giunta sul fondo nel punto B (vedi figura). Una sfera lasciata cadere con velocità v verso il basso è giunta nel punto C. La distanza tra questi punti è $BC = L$. Determinare la componente orizzontale della velocità della seconda sfera $u_x$ sul fondo. Tutte le Olimpiadi Russe di Fisica 2017-18, classe 11ª. Figura 3: Problema 4. Si consideri che la forza viscosa che agisce su una sfera durante il suo movimento nell'acqua è proporzionale alla sua velocità, Figura 4: Problema 5, ed è diretta in verso opposto alla sua velocità. Si assuma inoltre che la velocità della corrente sia indipendente dalla profondità, che il fondo sia orizzontale e che la forza di galleggiamento sia trascurabile.
 
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Differential Equations (metodo)|Differential Equations]], [[Physical Modeling (metodo)|Physical Modeling]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1Pk3yd4gzIvhPuFjirtOkxRmWbH7GAAlx/view)
+**Risposta:** **gL/v** \* · *risposta dubbia: dedotta, non ufficiale*

@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2022 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/rope-string"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2022 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/rope-string,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -34,7 +34,7 @@ d) ¿Qué altura ha alcanzado el ascensor respecto de su punto de partida origin
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1Lf8sU6kQXrvlSFrcscZTtlp9xQEzNlVa/view)
 
 
@@ -55,7 +55,7 @@ d) A che altezza è arrivato l'ascensore rispetto al suo punto di partenza origi
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1Lf8sU6kQXrvlSFrcscZTtlp9xQEzNlVa/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -75,12 +75,12 @@ An elevator full of passengers weighs 1,700 kg.
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1Lf8sU6kQXrvlSFrcscZTtlp9xQEzNlVa/view)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2022 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/coil"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2022 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/coil,topic/electromagnetic-induction"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -109,19 +109,19 @@ e) se gira la bobina $90^{\circ}$ en torno al eje perpendicular al campo magnét
 
 <div class="qlang-split" data-lang="it"></div>
 
-Una bobina circolare, costituita da 200 spirale di 10 cm di raggio, si trova posizionata perpendicularmente a un campo magnetico di 0,2 T.
+Una bobina circolare, formata da 200 spire di 10 cm di raggio, è disposta perpendicolarmente a un campo magnetico di 0,2 T.
 
-Determina l'ef.e.m. inducito nel coil nei seguenti casi, per un intervallo di tempo pari a 0,1 s:
+Determinare la f.e.m. indotta nella bobina nei seguenti casi, riferiti a un intervallo di tempo pari a 0,1 s:
 
-a) il campo magnetico è raddoppiato;
+a) se il campo magnetico raddoppia;
 
-b) il campo magnetico viene annullato;
+b) se si annulla il campo magnetico;
 
-c) si inverte il senso del campo magnetico;
+c) se si inverte il verso del campo magnetico;
 
-d) girare la bobina $90^{\circ}$ attorno all'asse parallelo al campo magnetico;
+d) se la bobina $90^{\circ}$ ruota attorno all'asse parallelo al campo magnetico;
 
-(e) ruotare la bobina $90^{\circ}$ attorno all'asse perpendicolare al campo magnetico.
+e) se si fa ruotare la bobina $90^{\circ}$ attorno all'asse perpendicolare al campo magnetico.
 
 **Topic:** [[Electromagnetic Induction]]
 **Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]]
@@ -131,19 +131,19 @@ d) girare la bobina $90^{\circ}$ attorno all'asse parallelo al campo magnetico;
 
 <div class="qlang-split" data-lang="en"></div>
 
-A circular coil, consisting of 200 spires of 10 cm radius, is located perpendicular to a magnetic field of 0,2 T.
+A circular coil, consisting of 200 turns with a radius of 10 cm, is positioned perpendicular to a magnetic field of 0.2 T.
 
-Determine the f.e.m. induced in the coil in the following cases with a time interval of 0,1 s:
+Determine the induced emf in the coil in the following cases, referring to a time interval equal to 0.1 s:
 
-(a) the magnetic field is doubled;
+a) if the magnetic field is doubled;
 
-(b) the magnetic field is cancelled;
+b) if the magnetic field is cancelled;
 
-(c) the direction of the magnetic field is reversed;
+c) if the direction of the magnetic field is reversed;
 
-(d) the $90^{\circ}$ coil is rotated around the axis parallel to the magnetic field;
+d) if the coil $90^{\circ}$ is rotated about an axis parallel to the magnetic field;
 
-(e) the $90^{\circ}$ coil is rotated around the axis perpendicular to the magnetic field.
+e) if the coil $90^{\circ}$ is rotated about the axis perpendicular to the magnetic field.
 
 **Topic:** [[Electromagnetic Induction]]
 **Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]]
@@ -153,7 +153,7 @@ Determine the f.e.m. induced in the coil in the following cases with a time inte
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2022 — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/satellite,object/planet"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2022 — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/satellite,object/planet,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -232,7 +232,7 @@ The data set shall be reported in the following table:
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Spagna 2022 — Quesito 4" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/pendulum,object/spring"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Spagna 2022 — Quesito 4" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/pendulum,object/spring,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 

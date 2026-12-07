@@ -10,6 +10,8 @@ pdf: gare di altri paesi/Spagna/Jaen/Anexo Experimento muelle resuelto.pdf
 cluster: ''
 n_problemi: '1'
 tags:
+  - topic/oscillations-e-waves
+  - topic/elasticity-e-materials
   - kg/prova
   - anno/na
   - paese/Spagna

@@ -10,6 +10,10 @@ pdf: gare di altri paesi/India/biologia/INBO2017-Question.pdf
 cluster: Fluidi
 n_problemi: '11'
 tags:
+  - topic/fluid-mechanics
+  - topic/conservation-of-energy
+  - topic/oscillations-e-waves
+  - topic/thermodynamics
   - kg/prova
   - anno/2017
   - paese/India

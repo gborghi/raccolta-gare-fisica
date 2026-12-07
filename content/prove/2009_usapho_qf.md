@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="USAPhO 2009 Quarterfinal - Quesito 1" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Gravitazione e Astrofisica,topic/gravitation,argomento/gravitazione-e-astrofisica,difficolta/4,multidisciplina/mono,object/planet,object/star"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="USAPhO 2009 Quarterfinal - Quesito 1" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Gravitazione e Astrofisica,topic/gravitation,argomento/gravitazione-e-astrofisica,difficolta/4,multidisciplina/mono,object/planet,object/star,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -59,6 +59,8 @@ La scala del diagramma più grande è mostrata in basso a sinistra; il $13''$ si
 **Objects:** [[Planet (object)|Planet]] [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) - p.3](https://drive.google.com/file/d/1u140cdxAyuZtUQVeYYXwB3JFTsfB6zm6/view)
 
+**Risposta:** **a) M = 4π²R³/(GT²) · b) M ≈ 1.4 masse solari (R_b/R_e ≈ 110, T_b ≈ 980 anni)**
+
 
 
 <span class="atom-split" id="q02" data-atom="q02" data-title="USAPhO 2009 Quarterfinal - Quesito 2" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,topic/newtonian-mechanics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/ball,object/projectile"></span>
@@ -99,6 +101,8 @@ Determinare quanto segue:
 **Objects:** [[Ball (object)|Ball]] [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) - p.3](https://drive.google.com/file/d/1u140cdxAyuZtUQVeYYXwB3JFTsfB6zm6/view)
 
+**Risposta:** **a) v(t) = (mg/k + v₀)e^(−kt/m) − mg/k, con verso positivo verso l'alto · c) t_r = (m/k)·ln(1 + kv₀/(mg))**
+
 
 
 <span class="atom-split" id="q03" data-atom="q03" data-title="USAPhO 2009 Quarterfinal - Quesito 3" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Elettromagnetismo,topic/electrostatics,argomento/elettromagnetismo,difficolta/5,multidisciplina/mono,object/capacitor"></span>
@@ -126,6 +130,8 @@ Un condensatore di piastre parallele è costituito da due piastre parallele quad
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]] [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Capacitor (object)|Capacitor]]
 **Fonte:** [Testo (PDF) - p.4](https://drive.google.com/file/d/1u140cdxAyuZtUQVeYYXwB3JFTsfB6zm6/view)
+
+**Risposta:** **W = −ε₀AV₀²/(4d) (la lastra viene risucchiata nel condensatore)**
 
 
 
@@ -172,3 +178,5 @@ La batteria è collegata in parallelo alle lampadine identiche $N$. Le lampadine
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]] [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Battery (object)|Battery]] [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) - p.4](https://drive.google.com/file/d/1u140cdxAyuZtUQVeYYXwB3JFTsfB6zm6/view)
+
+**Risposta:** **a) P = N·R·V₀²/(N·r + R)² · b) R/√30 ≤ r ≤ R/√20**

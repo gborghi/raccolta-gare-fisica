@@ -10,6 +10,9 @@ pdf: gare di altri paesi/Brasile/OBF2025_Provas/fase1_gab_v3.pdf
 cluster: Ottica
 n_problemi: '1'
 tags:
+  - topic/geometric-optics
+  - topic/wave-optics
+  - topic/newtonian-mechanics
   - kg/prova
   - anno/2025
   - paese/Brasile

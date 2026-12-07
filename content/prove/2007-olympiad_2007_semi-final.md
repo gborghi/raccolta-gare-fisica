@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="USA 2007 — Quesito 1" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/resistor,object/capacitor,object/battery"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="USA 2007 — Quesito 1" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/resistor,object/capacitor,object/battery,topic/circuits,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -49,7 +49,7 @@ What is the equivalent resistance between points $a$ and $h$?
 
 <div class="qlang-split" data-lang="it"></div>
 
-**A1.** Un gruppo di 12 resistori è disposto lungo i bordi di un cubo. I vertici del cubo sono etichettati ah.
+**A1.** Un gruppo di 12 resistori è disposto lungo i spigoli di un cubo. I vertici del cubo sono etichettati da a a h.
 
 **(a)** (13 punti) La resistenza tra ciascuna coppia di vertici è la seguente:
 
@@ -63,11 +63,11 @@ $$R_{dh} = R_{fh} = R_{gh} = 1.0\ \Omega$$
 
 Qual è la resistenza equivalente tra i punti $a$ e $h$?
 
-**(b)** (12 punti) Le tre resistenze $12.0\ \Omega$ sono sostituite da condensatori identici: $C_{cd} = C_{bf} = C_{eg} = 15.0\ \mu\text{F}$. Una batteria $12.0\ \text{V}$ è collegata tra i punti $a$ e $h$ e il circuito può funzionare per un lungo periodo di tempo. Qual è la carica ($Q_{cd}$, $Q_{bf}$, $Q_{eg}$) su ciascun condensatore dopo questo lungo periodo di tempo?
+**(b)** (12 punti) I tre resistori $12.0\ \Omega$ vengono sostituiti da condensatori identici: $C_{cd} = C_{bf} = C_{eg} = 15.0\ \mu\text{F}$. Una batteria $12.0\ \text{V}$ viene collegata tra i punti $a$ e $h$, e il circuito viene lasciato funzionare per un lungo periodo di tempo. Qual è la carica ($Q_{cd}$, $Q_{bf}$, $Q_{eg}$) su ciascun condensatore dopo questo lungo periodo di tempo?
 
 <!--fig:start-->
 ![[_attachments/2007 olympiad_2007_semi-final/2007 olympiad_2007_semi-final_p2_f1.png]]
-*cubo di 12 resistori, vertici ah*
+*Cubo di 12 resistori, vertici a–h*
 <!--fig:end-->
 
 **Topic:** [[Circuits]], [[Electrostatics]]
@@ -78,7 +78,7 @@ Qual è la resistenza equivalente tra i punti $a$ e $h$?
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="USA 2007 — Quesito 2" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/gas,object/cylinder,object/piston"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="USA 2007 — Quesito 2" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/gas,object/cylinder,object/piston,topic/thermodynamics,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -133,7 +133,7 @@ Se il coefficiente di attrito statico tra il galleggiante e il cilindro è $\mu$
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="USA 2007 — Quesito 3" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/droplet"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="USA 2007 — Quesito 3" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/droplet,topic/electrostatics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -180,7 +180,7 @@ La risposta alla lettera b) deve indicare che l'energia totale aumenta con $R$. 
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="USA 2007 — Quesito 4" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/capacitor,object/ball,object/battery"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="USA 2007 — Quesito 4" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/capacitor,object/ball,object/battery,topic/circuits,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -227,7 +227,7 @@ La risposta alla lettera b) deve indicare che l'energia totale aumenta con $R$. 
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="USA 2007 — Quesito 5" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/spring,object/inclined-plane,object/block"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="USA 2007 — Quesito 5" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/spring,object/inclined-plane,object/block,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -280,7 +280,7 @@ Un certo oscillatore meccanico può essere modellato come una molla ideale senza
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="USA 2007 — Quesito 6" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/electron,object/nucleus,object/magnet,object/magnetic-dipole"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="USA 2007 — Quesito 6" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/electron,object/nucleus,object/magnet,object/magnetic-dipole,topic/magnetism,topic/electromagnetic-induction"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 

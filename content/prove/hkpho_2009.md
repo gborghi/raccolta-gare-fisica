@@ -76,7 +76,7 @@ A light glass tube with a sealed lower end and cross section area $S = 2.5\ \mat
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Gas (object)|Gas]], [[Inclined Plane (object)|Inclined Plane]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Gas (object)|Gas]], [[Inclined Plane (object)|Inclined Plane]]
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -99,7 +99,7 @@ Un tubo di vetro leggero con un'estensione inferiore sigillata e una superficie 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Gas (object)|Gas]], [[Inclined Plane (object)|Inclined Plane]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Gas (object)|Gas]], [[Inclined Plane (object)|Inclined Plane]]
 
 
 
@@ -250,7 +250,7 @@ A uniform chain of mass $m$ and length $L$ is originally placed mid-way on the t
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Calculus-Integration (metodo)|Calculus-Integration]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Wedge (object)|Wedge]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Wedge (object)|Wedge]], [[Rope-String (object)|Rope/String]]
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -273,7 +273,7 @@ Una catena uniforme di massa $m$ e lunghezza $L$ è originariamente collocata a 
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Calculus-Integration (metodo)|Calculus-Integration]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Wedge (object)|Wedge]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Wedge (object)|Wedge]], [[Rope-String (object)|Rope/String]]
 
 
 
@@ -420,7 +420,7 @@ Una particella di massa $M$ e carica di carico $Q$ viene lanciata con velocità 
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="HKPhO 2009 — Quesito 10" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/3,multidisciplina/mono,object/pendulum,object/ball,object/rope-string"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="HKPhO 2009 — Quesito 10" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/3,multidisciplina/mono,object/pendulum,object/ball,object/rope-string,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -444,7 +444,7 @@ As shown, one end of a light thread is fixed on the ceiling and the other end ti
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pendulum (object)|Pendulum]], [[Ball (object)|Ball]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Ball (object)|Ball]], [[Rope-String (object)|Rope/String]]
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -467,11 +467,11 @@ Come illustrato, una estremità di un filo leggero è fissata al soffitto e l'al
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pendulum (object)|Pendulum]], [[Ball (object)|Ball]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Ball (object)|Ball]], [[Rope-String (object)|Rope/String]]
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="HKPhO 2009 — Quesito 11" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/fluid-mechanics,argomento/fluidi,difficolta/3,multidisciplina/mono"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="HKPhO 2009 — Quesito 11" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/fluid-mechanics,argomento/fluidi,difficolta/3,multidisciplina/mono,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -798,7 +798,7 @@ Un oggetto carico viene lanciato all'interno di un campo elettrico variabile nel
 
 
 
-<span class="atom-split" id="q18" data-atom="q18" data-title="HKPhO 2009 — Quesito 18" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/3,multidisciplina/mono,object/spring"></span>
+<span class="atom-split" id="q18" data-atom="q18" data-title="HKPhO 2009 — Quesito 18" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/3,multidisciplina/mono,object/spring,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -963,6 +963,7 @@ Un satellite di massa $m$ è a distanza $a$ da una stella di massa $M$. La veloc
 <!--fig:end-->
 
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1GGv0_4PvgFVdyI_f4JsdRqVFwLhJJ7OL/view)
+**Risposta:** **(1+√5)/2 Ω** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Symmetry Argument (metodo)|Symmetry Argument]]
@@ -971,7 +972,7 @@ Un satellite di massa $m$ è a distanza $a$ da una stella di massa $M$. La veloc
 
 
 
-<span class="atom-split" id="q22" data-atom="q22" data-title="HKPhO 2009 — Quesito 22" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/conservation-of-momentum,argomento/meccanica,difficolta/3,multidisciplina/mono,object/projectile"></span>
+<span class="atom-split" id="q22" data-atom="q22" data-title="HKPhO 2009 — Quesito 22" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/conservation-of-momentum,argomento/meccanica,difficolta/3,multidisciplina/mono,object/projectile,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -995,13 +996,13 @@ Un satellite di massa $m$ è a distanza $a$ da una stella di massa $M$. La veloc
 
 <div class="qlang-split" data-lang="it"></div>
 
-**(12 punti)** Un fuochi d'artificio esplose in frammenti $N$ e convertì l'energia chimica $E$ in energie cinetiche dei frammenti. Le masse dei frammenti sono $\{m_i\}$, $i = 1, \ldots, N$. I movimenti di rotazione dei frammenti vengono ignorati.
+**(12 punti)** Un fuoco d'artificio è esploso in $N$ frammenti e ha convertito l'energia chimica $E$ nelle energie cinetiche dei frammenti. Le masse dei frammenti sono $\{m_i\}$, $i = 1, \ldots, N$. I moti di rotazione dei frammenti vengono trascurati.
 
-(a) Considerare i 2° ai frammenti Nth come un intero sistema, trovare la velocità del centro di massa del sistema $\vec{v}_c$ in termini di massa dei frammenti e la velocità del primo frammento $\vec{v}_1$. (4 punti)
+(a) Si considerino i frammenti dal 2° all'N-esimo come un sistema unico; si determini la velocità del centro di massa del sistema $\vec{v}_c$ in funzione delle masse dei frammenti e della velocità del 1° frammento $\vec{v}_1$. (4 punti)
 
-b) Le velocità dei frammenti 2° a Nth rispetto al centro di massa del sistema siano $\{\vec{v}_i\}$, $i = 2, \ldots, N$. Trova la loro energia cinetica totale in termini di massa, $\vec{v}_c$, e $\{\vec{v}_i\}$, $i = 2, \ldots, N$. (4 punti)
+(b) Siano $\{\vec{v}_i\}$, $i = 2, \ldots, N$ le velocità dei frammenti dal 2° all'N-esimo rispetto al centro di massa del sistema. Determina la loro energia cinetica totale in funzione delle loro masse, $\vec{v}_c$, e $\{\vec{v}_i\}$, $i = 2, \ldots, N$. (4 punti)
 
-c) Trova l'energia cinetica massima che il primo frammento può avere in termini di $E$ e di massa dei frammenti. (4 punti)
+(c) Determina l'energia cinetica massima che il 1st frammento può avere in funzione di $E$ e delle masse dei frammenti. (4 punti)
 
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1GGv0_4PvgFVdyI_f4JsdRqVFwLhJJ7OL/view)
 
@@ -1012,7 +1013,7 @@ c) Trova l'energia cinetica massima che il primo frammento può avere in termini
 
 
 
-<span class="atom-split" id="q23" data-atom="q23" data-title="HKPhO 2009 — Quesito 23" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/thermodynamics,argomento/termodinamica,difficolta/3,multidisciplina/mono,object/piston,object/rod,object/gas,object/cylinder"></span>
+<span class="atom-split" id="q23" data-atom="q23" data-title="HKPhO 2009 — Quesito 23" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/thermodynamics,argomento/termodinamica,difficolta/3,multidisciplina/mono,object/piston,object/rod,object/gas,object/cylinder,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1097,11 +1098,11 @@ $$x = \left(\frac{\sqrt{1 + 8\left(1 + 1/A\right)} - 1}{2B}\right)^{1/3}.$$
 
 **(15 punti)**
 
-(a) Utilizzare i parametri appropriati sulla pagina 3, calcolare la massa della Terra. (3 punti)
+(a) Utilizzare parametri appropriati a Pagina-3 e calcolare la massa della Terra. (3 punti)
 
-b) I satelliti geostazionari sembrano sempre fermi nel cielo. Uno di questi satelliti è proprio sopra Singapore sull'equatore. Trova il raggio orbitale del satellite. (5 punti)
+(b) I satelliti geostazionari sembrano rimanere fermi nel cielo per tutto il tempo. Uno di questi satelliti si trova esattamente sopra Singapore, sull'Equatore. Determina il raggio dell'orbita del satellite. (5 punti)
 
-c) Hong Kong è $22^\circ$ N in latitudine. Per mantenere un satellite geostazionario di massa $m$ proprio sopra Hong Kong, l'orbita del satellite non è più attorno al centro della Terra e deve essere fornita una forza costante $f$ dei piccoli motori di razzo sul satellite. Trova l'altezza del satellite quando la forza $f$ è minima. (Per $A$, $B$, $x > 0$, la funzione
+(c) Hong Kong si trova a $22^\circ$ N di latitudine. Per mantenere un satellite geostazionario di massa $m$ esattamente sopra Hong Kong, l'orbita del satellite non è più centrata sul centro della Terra e devono essere fornite una forza costante $f$ proveniente dai piccoli motori a razzo del satellite. Determinare l'altezza del satellite quando la forza $f$ è minima. (Per $A$, $B$, $x > 0$, la funzione
 
 $$y = \frac{\sqrt{1 + A\left(1 - Bx^3\right)^2}}{x^2}$$
 
@@ -1120,7 +1121,7 @@ $$x = \left(\frac{\sqrt{1 + 8\left(1 + 1/A\right)} - 1}{2B}\right)^{1/3}.$$
 
 
 
-<span class="atom-split" id="q25" data-atom="q25" data-title="HKPhO 2009 — Quesito 25" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/3,multidisciplina/mono,object/particle-beam"></span>
+<span class="atom-split" id="q25" data-atom="q25" data-title="HKPhO 2009 — Quesito 25" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/3,multidisciplina/mono,object/particle-beam,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1152,6 +1153,7 @@ Secondo la meccanica quantistica, una particella di quantità di moto $p$ può e
 <!--fig:end-->
 
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1GGv0_4PvgFVdyI_f4JsdRqVFwLhJJ7OL/view)
+**Risposta:** **1+⌊(L/h)√(2m)(√E₀−√(E₀−mgL))⌋** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale; la soluzione ufficiale dà N ≈ (L/h)√(2m)(√E₀ − √(E₀ − mgL)), senza parte intera né +1*
 
 **Topic:** [[Modern-Quantum Physics]], [[Wave Optics]]
 **Metodi:** [[de Broglie Relation (metodo)|de Broglie Relation]], [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]]

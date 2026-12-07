@@ -436,3 +436,7 @@ R.S.E.F.
 **p.2** — Hint: elliptical orbit with focus
 ![[_attachments/problema1_I/problema1_I_p2_f4.png]]
 <!--fig:end-->
+**Topic:** [[Gravitation]], [[Newtonian Mechanics]], [[Conservation of Energy]]
+**Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Conservation Laws (metodo)|Conservation Laws]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Kepler's Laws (metodo)|Kepler's Laws]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Satellite (object)|Satellite]], [[Planet (object)|Planet]]

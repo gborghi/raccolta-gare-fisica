@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2023 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Fisica Moderna,object/photon,object/electron,object/pipe-tube"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2023 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Fisica Moderna,object/photon,object/electron,object/pipe-tube,topic/modern-quantum-physics,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -75,7 +75,7 @@ f) Determina el valor de la frecuencia umbral, $f_o$, y de la función trabajo, 
 **Topic:** [[Modern-Quantum Physics]], [[Electrostatics]]
 **Metodi:** [[Photon Energy Relation (metodo)|Photon Energy Relation]], [[Graph Linearization (metodo)|Graph Linearization]], [[Error Propagation (metodo)|Error Propagation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Photon (object)|Photon]], [[Electron (object)|Electron]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Photon (object)|Photon]], [[Electron (object)|Electron]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/19TI2bj4vGfqUByefo5FODGICK_ZEOy7m/view)
 
 
@@ -83,61 +83,58 @@ f) Determina el valor de la frecuencia umbral, $f_o$, y de la función trabajo, 
 
 **Problema sperimentale. Effetto fotoelettrico**
 
-Sebbene Albert Einstein sia principalmente conosciuto per la sua teoria della relatività, ha ricevuto il premio Nobel nel 1921 per l'esposizione dell'effetto fotoelettrico, per il quale la luce è in grado di strappare elettroni dalla superficie di un metallo.
+Sebbene Albert Einstein sia noto soprattutto per la sua Teoria della relatività, ricevette il premio Nobel nel 1921 per la spiegazione dell'effetto fotoelettrico, per il quale la luce è in grado di strappare elettroni dalla superficie di un metallo.
 
-**Modello teorico.**
-L'originalità della teoria formulata da Einstein nel 1905 consisteva nel supporre che, quando interagisce con la materia, la luce possa essere considerata come un insieme di particelle, chiamate fotoni, ognuna delle quali ha un'energia $E = h \cdot f$, dove $f$ è la frequenza della luce e $h$ la costante di Planck, una costante universale. Quando illumina la superficie di un metallo, un fotone interagisce con un elettrone del metallo, gli dà tutta la sua energia, e se questa è sufficiente, lo strappa dall'atomo. Se non ha abbastanza energia, non può avviare l'elettrone, per quanto l'intensità della luce (cioè il numero di fotoni) aumenta.
+**Modello teorico.** L'originalità della teoria formulata da Einstein nel 1905 consistette nell'ipotizzare che, quando interagisce con la materia, la luce possa essere considerata come un insieme di particelle, chiamate fotoni, ciascuna delle quali ha un'energia $E = h \cdot f$, dove $f$ è la frequenza della luce e $h$ è la costante di Planck, una costante universale. Quando si illumina la superficie di un metallo, un fotone interagisce con un elettrone del metallo, gli cede tutta la propria energia e, se questa è sufficiente, lo strappa dall'atomo. Se non ha energia sufficiente, non può strappare l'elettrone, per quanto si aumenti l'intensità della luce (ossia il numero di fotoni).
 
-Se l'energia del fotone incidente è superiore a quella necessaria per avviare l'elettrone, il resto dell'energia fornisce energia cinetica, così che l'energia massima con cui l'elettrone esce dal metallo viene data da
+Se l'energia del fotone incidente è maggiore di quella necessaria per strappare l'elettrone, il resto dell'energia fornisce all'elettrone energia cinetica, cosicché l'energia massima con cui l'elettrone esce dal metallo è data da
 
 $$(E_c)_{\max} = \tfrac{1}{2}m_e v_{\max}^2 = hf - W_o \quad (1)$$
 
-dove $W_o$ è l'energia necessaria per far partire l'elettrone dalla superficie del metallo. Per questo è chiamata funzione di lavoro (o lavoro di estrazione) e dipende dalle caratteristiche del metallo.
+dove $W_o$ è l'energia necessaria per strappare l'elettrone dalla superficie del metallo. Per questo motivo viene chiamata funzione lavoro (o lavoro di estrazione) e dipende dalle caratteristiche del metallo.
 
-L'effetto fotoelettrico si verifica solo se la frequenza del fotone supera quella corrispondente alla frequenza soglia, $f_o$, in modo che $W_o = h f_o$, quindi possiamo riscrivere (1) in forma
+L'effetto fotoelettrico si verifica solo se la frequenza del fotone supera quella corrispondente alla frequenza soglia, $f_o$, cosicché $W_o = h f_o$, per cui possiamo riscrivere (1) nella forma
 
 $$(E_c)_{\max} = h(f - f_o) \quad (2)$$
 
-**Montaggio sperimentale.**
-La figura mostra un schema del dispositivo utilizzato per studiare l'effetto fotoelettrico. La placca metallica su cui incide la luce si trova all'interno di un tubo dove è stata fatta la vacuità, in una delle sue estremità. L'altro è un'altra targa metallica. Entrambi sono collegati elettricamente attraverso un amperimetro, che permette di misurare l'intensità di corrente nel circuito, e una fonte di tensione (o differenza di potenziale) variabile, di valore $\Delta V$. Gli elettroni prodotti dall'effetto fotoelettrico usciranno dalla scheda metallica con un'energia cinetica massima data da (2) e possono raggiungere la scheda dell'altra estremità chiudendo il circuito. Variando la differenza di potenziale $\Delta V$ si possono frenare gli elettroni, impedendo loro di raggiungere la placca, e quindi rendendo zero l'intensità. Il valore più piccolo di $\Delta V$ per il quale l'intensità dell'ampiecatore è zero è denominato potenziale di frenata, $V_f$, e corrisponde a
+**Montaggio sperimentale.** Nella figura è mostrato lo schema del dispositivo utilizzato per studiare l'effetto fotoelettrico. La lamina metallica su cui incide la luce si trova all'interno di un tubo, in uno dei suoi estremi, nel quale è stato fatto il vuoto. Nell'altro estremo viene collocata un'altra lamina metallica. Entrambe sono collegate elettricamente tramite un amperometro, che consente di misurare l'intensità di corrente nel circuito, e una sorgente di tensione (o differenza di potenziale) variabile, di valore $\Delta V$. Gli elettroni prodotti per effetto fotoelettrico escono dalla lamina metallica con un'energia cinetica massima data da (2) e possono raggiungere la lamina dell'altro estremo, chiudendo il circuito. Variando la differenza di potenziale $\Delta V$ si possono frenare gli elettroni, impedendo loro di raggiungere la lamina e rendendo quindi nulla l'intensità. Il valore più piccolo di $\Delta V$ per cui l'intensità indicata dall'amperometro è nulla è chiamato potenziale di frenamento, $V_f$, e corrisponde a
 
 $$V_f = \frac{h}{e}(f - f_o) \quad (3)$$
 
-**Domande.**
-La tabella seguente rileva i valori del potenziale di frenata $V_f$ quando il metallo è illuminato con luci di diverse frequenze:
+**Domande.** Nella tabella seguente sono riportati i valori del potenziale di frenamento $V_f$ quando il metallo viene illuminato con luce di diverse frequenze:
 
-| Color de la luz | $f$ ($\times 10^{14}$ Hz) | $V_f$ (V) |
+| Colore della luce | $f$ ($\times 10^{14}$ Hz) | $V_f$ (V) |
 |---|---|---|
-# Giallo # 5,20 # 0,49
-# Verde 5,49 # 0,68
- Blu  6,88  1,24 
-♬ Viola ♬ 7,41 ♬ 1,41 ♬
-# Ultravioletto # 8,22 # 1,76
-# Ultravioletto # 8,98 # 2,12
+| Giallo | 5,20 | 0,49 |
+| Verde | 5,49 | 0,68 |
+| Blu | 6,88 | 1,24 |
+| Viola | 7,41 | 1,41 |
+| Ultravioletto | 8,22 | 1,76 |
+| Ultravioletto | 8,98 | 2,12 |
 
-a) Rappresenta graficamente i punti $(x, y) = (f, V_f)$ su carta millimetrica.
+a) Rappresenta graficamente sul foglio millimetrato i punti $(x, y) = (f, V_f)$.
 
 b) Determina il valore della pendenza $p$ della retta che meglio si adatta a questi punti.
 
-c) Dal pendente $p$ e dall'espressione (3) deduce il valore della costante di Planck, $h$.
+c) A partire dalla pendenza $p$ e dall'espressione (3), ricava il valore della costante di Planck, $h$.
 
-d) Fare una ragionevole stima dell'incertezza $\Delta p$ della pendenza ottenuta in (b).
+d) Fornisci una stima motivata dell'incertezza $\Delta p$ della pendenza ottenuta nella sezione b).
 
-e) Considerando quanto precede, si deve calcolare l'incertezza $\Delta h$ sul valore della costante di Planck ottenuta in c).
+e) Tenendo conto di quanto sopra, stima l'incertezza $\Delta h$ sul valore della costante di Planck che hai ottenuto in c).
 
-f) Determina il valore della frequenza soglia, $f_o$, e della funzione di lavoro, $W_o$.
+f) Determina il valore della frequenza soglia, $f_o$, e della funzione lavoro, $W_o$.
 
-**Data:** Carga dell'elettrone, $e = 1{,}602 \times 10^{-19}$ C.
+**Dato:** Carica dell'elettrone, $e = 1{,}602 \times 10^{-19}$ C.
 
 <!--fig:start-->
 ![[_attachments/2023 34 OAF 2023 PRUEBA EXPERIMENTAL/2023 34 OAF 2023 PRUEBA EXPERIMENTAL_p1_f1.png]]
-*Apparatori di effetto fotoelettrico schematico*
+*Schema dell'apparecchiatura per l'effetto fotoelettrico*
 <!--fig:end-->
 
 **Topic:** [[Modern-Quantum Physics]], [[Electrostatics]]
 **Metodi:** [[Photon Energy Relation (metodo)|Photon Energy Relation]], [[Graph Linearization (metodo)|Graph Linearization]], [[Error Propagation (metodo)|Error Propagation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Photon (object)|Photon]], [[Electron (object)|Electron]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Photon (object)|Photon]], [[Electron (object)|Electron]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/19TI2bj4vGfqUByefo5FODGICK_ZEOy7m/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -195,6 +192,5 @@ f) Determine the value of the threshold frequency, $f_o$, and of the work functi
 **Topic:** [[Modern-Quantum Physics]], [[Electrostatics]]
 **Metodi:** [[Photon Energy Relation (metodo)|Photon Energy Relation]], [[Graph Linearization (metodo)|Graph Linearization]], [[Error Propagation (metodo)|Error Propagation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Photon (object)|Photon]], [[Electron (object)|Electron]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Photon (object)|Photon]], [[Electron (object)|Electron]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/19TI2bj4vGfqUByefo5FODGICK_ZEOy7m/view)
-

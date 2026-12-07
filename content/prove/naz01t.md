@@ -62,38 +62,38 @@ L'angolo tra la sbarretta e il campo di induzione magnetica è $\alpha = 30^\cir
 
 Two in one!
 
-*(National Competition, Senigallia 20 April 2001 — Problem 1, 100 points. Composed of two independent parts.)*
+(National Competition, Senigallia, 20 April 2001 — Problem 1, 100 points. Composed of two independent parts.)
 
-### A. Cylinder with piston (35 points)
-A cylinder of $A = 100\,\mathrm{cm^2}$ section and length $\ell = 100\,\mathrm{cm}$ shall be placed horizontally. Its walls are thermal insulating and of negligible thermal capacity. Inside, as shown in the figure, a piston of $m = 0.13\,\mathrm{kg}$ mass and negligible thickness can flow. The specific heat of the substance from which the piston is made is $c = 390\,\mathrm{J\,kg^{-1}K^{-1}}$.
+### A. Cylinder with Piston (35 points)
+A cylinder with cross-section $A = 100\,\mathrm{cm^2}$ and length $\ell = 100\,\mathrm{cm}$ is placed horizontally. Its walls are thermally insulating and have negligible heat capacity. Inside it, as shown in the figure, a piston of mass $m = 0.13\,\mathrm{kg}$ and negligible thickness can slide. The specific heat of the substance of which the piston is made is $c = 390\,\mathrm{J\,kg^{-1}K^{-1}}$.
 
 <!--fig:start-->
 ![[_attachments/naz01t/naz01t_p1_f1.png]]
-*Horizontal cylinder with movable piston $m$: on the left $n_1$ gas grids, on the right $n_2$ grids.*
+*Horizontal cylinder with a movable piston $m$: on the left, $n_1$ moles of gas; on the right, $n_2$ moles.*
 <!--fig:end-->
 
-On the left side of the cylinder there is $n_1 = 2.3\,\mathrm{mol}$ of a perfect monoatomic gas at $T_1 = -90\,^\circ\mathrm{C}$; on the other $n_2$ there are moles of a perfect monoatomic gas at $T_2 = 46\,^\circ\mathrm{C}$. The piston is located $53\,\mathrm{cm}$ from the left wall of the cylinder, in mechanical equilibrium.
+In the left part of the cylinder, there are $n_1 = 2.3\,\mathrm{mol}$ moles of a monatomic ideal gas at temperature $T_1 = -90\,^\circ\mathrm{C}$; in the other part, there are $n_2$ moles of a monatomic ideal gas at temperature $T_2 = 46\,^\circ\mathrm{C}$. The piston is located $53\,\mathrm{cm}$ from the left wall of the cylinder and is in mechanical equilibrium.
 
-1. Determine, in mills, the amount of gas that has been inserted into the right side of the cylinder.
+1. Determine, in moles, the amount of gas that was introduced into the right side of the cylinder.
 
-The piston is initially at $T_0 = 100\,^\circ\mathrm{C}$. The system then moves to thermal equilibrium.
+Initially, the piston is at temperature $T_0 = 100\,^\circ\mathrm{C}$. Subsequently, the system reaches thermal equilibrium.
 
-2. Determine the system equilibrium temperature.
-3. Determine how much the piston has moved.
+2. Determine the equilibrium temperature of the system.
+3. Determine how far the piston has moved.
 
-### B. A bar in a magnetic field (65 points)
-A straight line conducting rod of length $\ell = 0.5\,\mathrm{m}$, arranged on the plane $\pi$ as shown in the left figure, shall move on the same plane at the speed $v = 2\,\mathrm{m\,s^{-1}}$, immersed in a uniform magnetic induction field $B = 0.5\,\mathrm{mT}$.
+### B. A Small Bar in a Magnetic Field (65 Points)
+A straight conducting rod of length $\ell = 0.5\,\mathrm{m}$, arranged in plane $\pi$ as shown in the figure on the left, translates in the same plane at velocity $v = 2\,\mathrm{m\,s^{-1}}$ while immersed in a uniform magnetic flux density field $B = 0.5\,\mathrm{mT}$.
 
 <!--fig:start-->
 ![[_attachments/naz01t/naz01t_p1_f2.png]]
-*Left of the bar in the plane $\pi$ with the vectors $\vec B$ and $\vec v$ and the angles $\alpha$ (bar$\vec B$), $\beta$ ($\vec B$–$\vec v$), $\gamma$ ($\vec v$bar); right of the same situation in a Cartesian tube $x,y,z$.*
+*On the left, the bar in the plane $\pi$ with the vectors $\vec B$ and $\vec v$ and the angles $\alpha$ (bar–$\vec B$), $\beta$ ($\vec B$–$\vec v$), $\gamma$ ($\vec v$–bar); on the right, the same situation in a Cartesian triad $x,y,z$.*
 <!--fig:end-->
 
-The angle between the bar and the magnetic induction field is $\alpha = 30^\circ$, that between the magnetic induction field and the speed is $\beta = 40^\circ$ and that between the speed and the bar is $\gamma = 50^\circ$.
+The angle between the rod and the magnetic induction field is $\alpha = 30^\circ$, the angle between the magnetic induction field and the velocity is $\beta = 40^\circ$, and the angle between the velocity and the rod is $\gamma = 50^\circ$.
 
-- Calculate the induced electromotive force between the ends of the conductor bar.
+- Calculate the induced electromotive force between the ends of the conducting bar.
 
-*(Detailed solution not available in this archive: the PDF of the individual/national/theoretical/naz2001tpd/naz01g.pdf rating grid only shows the scores, not the performance.)*
+*(Detailed solution not available in this archive: the PDF of the evaluation grid for the Individual/National/Theoretical/naz2001tpd/naz01g.pdf competition contains only the score breakdown, not the worked solution.)*
 
 **Topic:** [[Thermodynamics]], [[Electromagnetic Induction]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -153,38 +153,38 @@ B) Si sfuoca lo strumento spostando il rivelatore in modo che l'area illuminata 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Measurement of the radius of a star**
+**Measurement of a Star's Radius**
 
-The following is the list of the main problems:
+*(Problem 2, 100 points.)*
 
-The figures below represent schematically the same star field taken in a direction perpendicular to the plane of Earth's orbit six months apart.
+The figures below schematically depict the same star field, photographed in a direction perpendicular to the plane of the Earth's orbit, six months apart.
 
 <!--fig:start-->
 ![[_attachments/naz01t/naz01t_p2_f3.png]]
-*Two images of the same stellar field 6 months apart; the scale shown corresponds to $1''$ arc. All the stars remain fixed except one, which appears to be displaced.
+*Two observations of the same stellar field, six months apart; the indicated scale corresponds to $1''$ arcdegrees. All the stars remain fixed except one, which appears displaced.*
 <!--fig:end-->
 
-As you can see, all but one of the stars are in the same position; using other images, it is inferred that the star in question appears to be moving because it is much closer than the others.
+As can be seen, all the stars except one are in the same position; by using other images as well, it can be inferred that the star in question appears to be shifting because it is much closer than the others.
 
-1. Estimate the distance of the star under consideration in Astronomical Units ($1\,\mathrm{U.A.}$ is the radius of Earth's orbit, assumed to be circular).
+1. Estimate the distance of the star under consideration in astronomical units ($1\,\mathrm{U.A.}$ is the radius of the Earth's orbit, assumed to be circular).
 
-Now we would like to estimate the radius of the star which, because of the great distance, is not directly measurable. A device whose objective is schematizable is used such as a thin lens of $100\,\mathrm{cm}$ focal length and $12\,\mathrm{cm}$ diameter and a detector consisting of a two-dimensional matrix of photosensitive elements (pixels), each of which provides a numerical value proportional to the energy (light) absorbed in exposure time. For simplicity's sake, suppose that the detector's response does not depend on the wavelength of the incident light. This is how it is done:
+We would now like to estimate the radius of the star, which, due to the great distance, cannot be measured directly. An instrument is used whose objective can be idealized as a thin lens of $100\,\mathrm{cm}$ focal length and $12\,\mathrm{cm}$ diameter, together with a detector consisting of a two-dimensional array of photosensitive elements (pixels), each of which provides a numerical value proportional to the (light) energy absorbed during the exposure time. For simplicity, assume that the detector's response does not depend on the wavelength of the incident light. The procedure is as follows:
 
-A) The Sun (whose angular diameter is $\alpha = 32'$) is retrieved for a very short time ($t_0 = 1.3\,\mathrm{ms}$) by interposing three filters that allow only $1.5\,\%$ incident radiation to pass through each; in this condition the average value of the incident energy on the illuminated pixels is obtained: in arbitrary units it is $E_0 = 28540\,\mathrm{u}$.
+A) The Sun (whose angular diameter is $\alpha = 32'$) is observed again for a very short time ($t_0 = 1.3\,\mathrm{ms}$), with three filters inserted such that each filter lets through only the $1.5\,\%$ of the incident radiation; under these conditions, the average value of the energy incident on the illuminated pixels is obtained: in arbitrary units, let it be $E_0 = 28540\,\mathrm{u}$.
 
-B) The instrument is fused by moving the detector so that the area illuminated by the star is the same size as that of the Sun, and several images are taken, with increasing lay times, measuring again each time the average value $E$ of the incident energy on the illuminated pixels. The results are shown in the graph next to you.
+B) The instrument is defocused by moving the detector so that the area illuminated by the star is the same size as that illuminated by the Sun, and several exposures are taken with increasing exposure times, with the mean value $E$ of the energy incident on the illuminated pixels being measured each time as well. The results are shown in the graph alongside.
 
 <!--fig:start-->
 ![[_attachments/naz01t/naz01t_p2_f4.png]]
-*Graph of $E$ (arbitrary units) according to the load time $t$ (s), with error bars.*
+*Graph of $E$ (arbitrary units) as a function of laying time $t$ (s), with error bars.*
 <!--fig:end-->
 
-2. How much of a shift does the detector have to do to the focal plane to capture the star?
-3. Using the previous graph, determine the ratio of light flows (incident energy per unit time and surface) from the Sun to the star.
-4. Using the distance at point 1, estimate the radius of the star in units of solar radiation, assuming that the surface temperature of the star is equal to that of the Sun.
-5. If, on the contrary, the light emitted by the star was more red than that of the sun, what should be inferred about the estimate of the radius?
+2. By how much must the detector be displaced relative to the focal plane in order to re-image the star?
+3. Using the preceding graph, determine the ratio between the luminous fluxes (incident energy per unit time and per unit area) from the Sun and from the star.
+4. Using the distance obtained in step 1, estimate the star's radius in solar radii, assuming that the star's surface temperature is equal to that of the Sun.
+5. If, on the contrary, the light emitted by the star were redder than solar light, what should one conclude regarding the estimate of the radius?
 
-*(Detailed solution not available in this archive: the individual/national/theoretical/naz2001tpd/naz01g.pdf grid only records scores.)*
+*(Detailed solution not available in this archive: the grid for the individual/national/theoretical/naz2001tpd/naz01g.pdf competition lists only the scores.)*
 
 **Topic:** [[Astrophysics]], [[Geometric Optics]], [[Thermodynamics]]
 **Metodi:** [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]], [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -227,40 +227,40 @@ Si considerino trascurabili i diametri dei due pioli e della pallina, la massa d
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pendulum (object)|Pendulum]], [[Ball (object)|Ball]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Ball (object)|Ball]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Mj8v2HU_Ium-PFkoCMoslh_-8okO1yUi/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1hgMQEnebo93hKnwdy7EygwnFxzPNhdDn/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Hang it with a stop**
+Pendulum with a stop
 
-The following is the list of the main problems:
+*(Problem 3, 100 points.)*
 
-A ball of mass $M$ is attached to a rigid C-pillar with a flexible, unstretchable wire of length $2R$. Below C and on its vertical, at a distance $R$, there is a second pole P, parallel to the first.
+A small ball of mass $M$ is attached to a rigid peg C by a flexible, inextensible string of length $2R$. Below C and on the vertical line through it, at a distance $R$, there is a second peg P, parallel to the first.
 
 <!--fig:start-->
 ![[_attachments/naz01t/naz01t_p3_f5.png]]
-*The top of the C-pillar; at the bottom of the $R$, on the vertical, the bottom of the P-pillar. The ball starts at the same height as C with horizontal wire ($2R$); beyond P the wire rolls over a arc of radius $R$, with $\theta$ angle between the wire over P and the vertical.*
+*Rung C at the top; at a distance of $R$ below it, on the vertical line, is rung P. The ball starts at the same height as C with the string taut and horizontal ($2R$); beyond P, the string swings along an arc of radius $R$, with $\theta$ being the angle between the string beyond P and the vertical.*
 <!--fig:end-->
 
-Initially the ball is at the same height as C and the wire is stretched (a stretched horizontal line); it is dropped and then moves on an arc of radius $2R$. When the wire is vertical, i.e. the ball is just below C, the wire itself strikes the wire P and the ball continues to move on an arc of radius $R$. From this point onwards, $\theta$ indicates the angle between the wire over P and the vertical.
+Initially, the ball is at the same height as C and the string is taut (dashed horizontal line); it is released and then moves along a circular arc of radius $2R$. When the string is vertical—that is, when the ball is exactly below C—the string itself strikes peg P, and the ball's motion continues along a circular arc of radius $R$. From this point onward, let $\theta$ denote the angle between the string beyond P and the vertical.
 
-The diameters of the two poles and the ball, the mass of the wire, any internal friction of the wire and the air resistance shall be considered negligible.
+The diameters of the two rungs and of the ball, the mass of the string, any internal friction within the string, and air resistance shall be regarded as negligible.
 
-1. For what value of $\theta$ is the voltage $T$ of the wire equal to $\tfrac{7}{2} M g$?
-2. The ball, going up, doesn't hit the C-pillow. Explain why.
-3. The value of $\theta$ is calculated so that the ball leaves the radius $R$ circular path and the wire stops being stretched.
-4. When the ball crosses the CP vertical plane, how far away from C is it? (expressed as $R$).
-5. In the instant referred to in point 4, what is the speed of the ball (in form)?
+1. For which value of $\theta$ is the tension $T$ in the wire equal to $\tfrac{7}{2} M g$?
+2. As it rises back up, the ball does not manage to strike peg C. Explain why.
+3. Calculate the value of $\theta$ for which the ball leaves the circular path of radius $R$ and the string ceases to be taut.
+4. When the ball crosses the vertical plane CP, how far from C is it? (Express this distance in terms of $R$.)
+5. At the instant referred to in point 4, what is the speed of the ball (in magnitude)?
 
-*(Detailed solution not available in this archive: the individual/national/theoretical/naz2001tpd/naz01g.pdf grid only records scores.)*
+*(Detailed solution not available in this archive: the grid for the individual/national/theoretical/naz2001tpd/naz01g.pdf competition lists only the scores.)*
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pendulum (object)|Pendulum]], [[Ball (object)|Ball]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Ball (object)|Ball]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Mj8v2HU_Ium-PFkoCMoslh_-8okO1yUi/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1hgMQEnebo93hKnwdy7EygwnFxzPNhdDn/view)
 
@@ -314,37 +314,37 @@ Si sezioni ora il circuito in tre parti interponendo un *trasformatore ideale* t
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Ancora due in uno!**
+**Still two in one!**
 
-*(Problema 4, 100 punti. Composed of two independent parts.)*
+*(Problem 4, 100 points. Consists of two independent parts.)*
 
-### A. Opening of a freezer (50 points)
-- To prove that the fridge door can't be airtight.
+### A. Opening a Freezer (50 Points)
+- Prove that the freezer door of a refrigerator cannot be perfectly airtight.
 
-*Track to follow:* It is considered that the equilibrium temperature of a refrigerator (4 stars) is $-18\,^\circ\mathrm{C}$ and the pressure, equal to the external pressure, is the standard atmospheric pressure. By schematizing the geometry, the freezer is treated as a parallel piped of $50\,\mathrm{cm}$ width, $40\,\mathrm{cm}$ height and $40\,\mathrm{cm}$ depth, the front face of which represents the gate; the cardinals and handle of this are therefore in correspondence with the two front vertical tips. Assume that during a door opening half of the air mass inside is replaced by outside air (worst case, when the freezer is empty) at $20\,^\circ\mathrm{C}$. Treating air as a perfect gas, the internal pressure at the thermal equilibrium is then assessed, assuming no exchange of air with the outside, and the force to be applied to the handle to open the gate is then calculated, drawing the appropriate consequences.
+*Guideline to follow:* Consider that in the freezer of a (four-star) refrigerator, the equilibrium temperature is $-18\,^\circ\mathrm{C}$ and the pressure, equal to the external pressure, is the standard atmospheric pressure. By greatly simplifying the geometry, treat the freezer as a parallelepiped with a width of $50\,\mathrm{cm}$, a height of $40\,\mathrm{cm}$, and a depth of $40\,\mathrm{cm}$, whose front face represents the door; the hinges and the handle of this door shall therefore be located at the two front vertical edges. Assume that, during an opening of the door, half of the mass of air present inside is replaced with outside air (in the worst case, when the freezer is empty) at a temperature of $20\,^\circ\mathrm{C}$. Treating air as an ideal gas, evaluate the internal pressure at thermal equilibrium, assuming that there is no air exchange with the outside, and subsequently calculate the force that would have to be applied to the handle to open the door, drawing the appropriate conclusions from this.
 
-### B. High voltage line (50 points)
-Consider an electricity transmission line so long that its resistance is comparable to the total resistance of the payload. By simplifying the real situation a lot, the circuit is mapped as an ideal f.e.m. generator. $\mathcal{E}$ connected to a resistance $R$ (load) through two strands of total resistance $r$ (v. figura, in alto); detta $i$ la corrente che scorre nella resistenza $R$ è facile calcolare il *rendimento* $\eta$ del sistema, inteso come rapporto tra la potenza assorbita dal carico e quella erogata dal generatore.
+### B. High-voltage line (50 points)
+Consider an electric power transmission line that is so long that its resistance is comparable to the total resistance of the useful load. By greatly simplifying the real situation, model the circuit as an ideal emf source $\mathcal{E}$ connected to a resistor $R$ (the load) via two wires with a total resistance $r$ (see the figure above); let $i$ be the current flowing through the resistor $R$; then it is easy to calculate the *efficiency* $\eta$ of the system, understood as the ratio of the power absorbed by the load to the power delivered by the generator.
 
 <!--fig:start-->
 ![[_attachments/naz01t/naz01t_p4_f6.png]]
-*Overhead: $G$ generator ($\mathcal{E}$) connected to the $R$ load via a total resistance line $r$.*
+*At the top: generator $G$ ($\mathcal{E}$) connected to load $R$ via a line with total resistance $r$.*
 <!--fig:end-->
 
 <!--fig:start-->
 ![[_attachments/naz01t/naz01t_p4_f7.png]]
-*Lower: the same circuit with two identical $T_1$ and $T_2$ ideal transformers, one at the output of the generator and one before the load.*
+*Below: the same circuit with two identical ideal transformers $T_1$ and $T_2$, one at the generator output and one before the load.*
 <!--fig:end-->
 
-1. Express the $r/R$ ratio of resistance to yield $\eta$.
+1. Express the ratio $r/R$ of the resistances as a function of the efficiency $\eta$.
 
-The circuit is now divided into three parts by placing an ideal *transformer* between the generator and the transmission line and a second transformer equal to the first between the line and the load (see. Figure below). The purpose is to raise the generator voltage of a factor $k$ at the output of the first transformer and to decrease it of the same factor at the output of the second transformer, without loss of power. *(Suggest: this last requirement, which is an ideal generator, implies a relationship between the values of the incoming and outgoing currents of each transformer.)*
+Now divide the circuit into three parts, inserting an *ideal transformer* between the generator and the transmission line and a second transformer identical to the first between the line and the load (see the figure below). The aim is to raise the generator's voltage by a factor of $k$ at the output of the first transformer and to reduce it by the same factor at the output of the second transformer, with no power loss. *(Hint: this latter requirement, which precisely characterizes an ideal generator, implies a relationship between the values of the currents at the input and output of each transformer.)*
 
-2. In the case where the yield in the direct connection at low voltage is $60\,\%$, how much shall $k$ be worth for the yield to reach $99.9\,\%$ on a high voltage transmission line?
+2. In a case where the efficiency of the direct low-voltage connection is equal to $60\,\%$, what must $k$ be for the efficiency to reach $99.9\,\%$ with a high-voltage transmission line?
 
-*Note: For the purpose of solving the problem, voltages and currents can be understood as continuous (constant) quantities or as usual as effective values of alternating quantities.*
+*Note: For the purpose of solving the problem, voltages and currents may be regarded indifferently as continuous (constant) quantities or—as is usual—as RMS values of alternating quantities.
 
-*(Detailed solution not available in this archive: the individual/national/theoretical/naz2001tpd/naz01g.pdf grid only records scores.)*
+*(Detailed solution not available in this archive: the grid for the individual/national/theoretical/naz2001tpd/naz01g.pdf competition lists only the scores.)*
 
 **Topic:** [[Thermodynamics]], [[Circuits]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Physical Modeling (metodo)|Physical Modeling]]

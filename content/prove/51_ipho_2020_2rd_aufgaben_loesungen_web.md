@@ -11,6 +11,17 @@ cluster: Ottica
 n_problemi: '10'
 generator: llm-extracted
 tags:
+  - topic/fluid-mechanics
+  - topic/geometric-optics
+  - topic/oscillations-e-waves
+  - topic/wave-optics
+  - topic/nuclear-e-particle-physics
+  - topic/circuits
+  - topic/thermodynamics
+  - topic/newtonian-mechanics
+  - topic/conservation-of-energy
+  - topic/modern-quantum-physics
+  - topic/electromagnetism
   - kg/prova
   - anno/2020
   - paese/Germany

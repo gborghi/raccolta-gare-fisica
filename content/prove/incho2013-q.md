@@ -10,6 +10,13 @@ pdf: gare di altri paesi/India/chimica/incho2013-Q.pdf
 cluster: Termodinamica
 n_problemi: '6'
 tags:
+  - topic/thermodynamics
+  - topic/special-relativity
+  - topic/nuclear-e-particle-physics
+  - topic/oscillations-e-waves
+  - topic/gravitation
+  - topic/modern-quantum-physics
+  - topic/astrophysics
   - kg/prova
   - anno/2013
   - paese/India

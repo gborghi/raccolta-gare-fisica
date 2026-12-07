@@ -57,7 +57,7 @@ a risalire sulla semisfera; disegnare queste due situazioni.
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Conservation of Energy (metodo)|Conservation of Energy]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Sphere (object)|Sphere]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Sphere (object)|Sphere]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1wwDDkJxD89mfdsRBURMYjAkddC7XWNk6/view)
 **Risposta:** **1) forze su m: peso P e reazione normale N · 2) cos θ₀ = (3/2) cos θ₁ = 3/4, θ₀ = 41.4° · 3) T = mg(3 cos θ − 2) sen θ · 4) T/mg = (3 cos θ − 2) sen θ: nulla per θ = 0 e θ_dist ≈ 48.2°, massimo (T/mg)_max = 0.305 per θ ≈ 26.7° · 5) diagramma delle forze (P, N, T) e discussione qualitativa · 6) F = (M + m)g/tg θ · 7) F = (M + m)g tg θ**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1mRasVjTYxObNd-qYFug_voSp5UxkJLbg/view)
@@ -91,7 +91,12 @@ At a certain instant the cable that held the hemisphere is removed and a horizon
 ![[_attachments/Naz23T/Naz23T_p4_f2.png]]
 <!--fig:end-->
 
+**Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Conservation of Energy (metodo)|Conservation of Energy]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Sphere (object)|Sphere]], [[Rope-String (object)|Rope/String]]
 **Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1mRasVjTYxObNd-qYFug_voSp5UxkJLbg/view)
+**Answer:** **1) forces on m: weight P and normal reaction N · 2) cos θ₀ = (3/2) cos θ₁ = 3/4, θ₀ = 41.4° · 3) T = mg(3 cos θ − 2) sin θ · 4) T/mg = (3 cos θ − 2) sin θ: zero at θ = 0 and θ_det ≈ 48.2°, maximum (T/mg)_max = 0.305 at θ ≈ 26.7° · 5) force diagram (P, N, T) and qualitative discussion · 6) F = (M + m)g/tan θ · 7) F = (M + m)g tan θ**
 
 
 
@@ -166,57 +171,10 @@ massimo di tale rapporto per $\nu = \nu_1$ determinata al punto 8.
 
 <div class="qlang-split" data-lang="en"></div>
 
-P2
-Effects of gravity and acceleration on a conductor
-The following points shall be added:
-The points of an isolated conductor may not all be in the same electrical potential in the
-the presence of gravitational fields or a rotating motion of the conductor. This effect, which is
-It's very small and usually neglected, and it's being analyzed in this problem.
-A conductive cylinder, isolated, globally neutral, with a radius $R = 5\ \text{cm}$ and height $h = 1\ \text{m}$, arranged vertically and stationary, shall be considered.
-In the case of the problem, a cylindrical coordinate system may be useful: place the $z$ axis which coincides with the cylinder axis and indicate with $r$ the
-distance from that axis, as shown in Figure 1.
-The study of conduction takes the Drude model: it is assumed that the conductor
-It is composed of a net of stationary positive ions and a conductive electron gas.
-The distance interactions between ions and electrons are neglected and the gas of
-electrons behave similarly to that of a classic perfect gas. In the absence
-The average speed of the conducting electrons is zero;
-The electric field has a drag effect on the electrons that gives them a velocity
-The value of the input data is the value of the input data.
-In the first part of the problem we want to consider the effect of the gravitational field $\vec{g}$ on conduction electrons. This field would tend to drag
-the downward conduction electrons, so that in order to maintain an electrostatic equilibrium condition (zero drift velocity) it is necessary to admit
-the existence of an electric field inside the conductor.
-1. Express the internal electric field $\vec{E}$ in terms of the acceleration of gravity $\vec{g}$, the elementary charge $e$ and the mass $m$ of the electron.
-2. Determine an expression for the maximum potential difference $\Delta V_\text{max}$ between two points of the conductor and
-calculate the value of $\Delta V_\text{max}$.
-3. Determine the electrical charge density within the conductor.
-4. Are there regions on the surface of the conductor where the surface load density is zero? How much
-is the total surface load?
-Consider the same cylinder, rotating around its axis at constant angular velocity $\omega$. Si
-You ignore the presence of the gravitational field.
-It is assumed for simplicity that the conduction electrons rotate solidly with the cylinder with the same
-angular velocity and the magnetic effects due to the presence of rotating electrical charges are ignored.
-In the following problem, all the quantities being worked on are measured in the reference system of the
-The lab.
-5. Determine the electric field $\vec{E}(r)$ inside the cylinder according to the elementary charge $e$, the mass
-The electron $m$ and the angular velocity $\omega$.
-6. Find an expression for the mean load density in a cylindrical, inner and coaxial volume to the conductor, radius $r < R$ and height $z$. Find an expression for the point charge density at each point
-the conductive cylinder.
-7. Explain why there must be regions of the surface of the conductor where the surface load density is
-It's not a big deal. What is the total charge on the surface?
-8. Determine the maximum potential difference between two conductor points based on the data of the
-The problem is to calculate the rotation frequency $\nu_1$ that would be required to produce a difference of
-The maximum power output of 1 V.
-If the conductor has a charge density inside it, and the charge is rotating, it generates
-a magnetic field $\vec{B}$. Si vuole verificare se, nelle condizioni in cui abbiamo lavorato, gli effetti del campo $\vec{B}$
-They're actually negligible.
-Consider, in order to overlook on-board effects, a central part of a rotating cylinder with a height $\delta \ll h$
-with $R \ll h$ as shown in Figure 1. This portion can be considered as globally neutral.
-9. Find an expression for the field $\vec{B}$ in terms of the distance from the cylinder axis and the ratio between
-The Lorentz force due to this field and the Coulomb force due to the $\vec{E}(r)$ field. Calculate the value
-maximum of this ratio for $\nu = \nu_1$ as determined in point 8.
+P2 Effects of Gravity and Accelerations on a Conductor Points 100 In the presence of gravitational fields or of a rotational motion of the conductor, the points of an isolated conductor may not all be at the same electric potential. This effect, which is very small and normally neglected, is analyzed in this problem. Consider an isolated, globally neutral conducting cylinder of radius $R = 5\ \text{cm}$ and height $h = 1\ \text{m}$, arranged vertically and at rest. In the course of the problem, a cylindrical coordinate system may be useful: let the $z$ axis coincide with the cylinder's axis, and let $r$ denote the distance from that axis, as in the figure. In the study of conduction, the Drude model is assumed: the conductor is supposed to consist of a lattice of stationary positive ions and a gas of conduction electrons. Interactions at a distance between ions and electrons are neglected, and the electron gas is assumed to behave similarly to a classical ideal gas. In the absence of an electric field, the average velocity of the conduction electrons is zero; in the presence of an electric field, there is a drag effect on the electrons that gives them a nonzero drift velocity, which in turn is associated with the flow of a current. In the first part of the problem, we wish to consider the effect of the gravitational field $\vec{g}$ on the conduction electrons. This field would tend to drag the conduction electrons downward; therefore, to maintain a condition of electrostatic equilibrium (zero drift velocity), it is necessary to admit the existence of an internal electric field within the conductor. 1. Express the internal electric field $\vec{E}$ in terms of the gravitational acceleration $\vec{g}$, the elementary charge $e$, and the mass $m$ of the electron. 2. Determine an expression for the maximum potential difference $\Delta V_\text{max}$ between two points of the conductor, and calculate the value of $\Delta V_\text{max}$. 3. Determine the electric charge density inside the conductor. 4. Are there regions on the surface of the conductor where the surface charge density is nonzero? What is the total charge present on the surface? Now consider the same cylinder in rotational motion about its axis with constant angular velocity $\omega$. Ignore the presence of the gravitational field. For simplicity, assume that the conduction electrons rotate rigidly with the cylinder at the same angular velocity, and ignore the magnetic effects due to the presence of rotating electric charges. In the remainder of the problem, all quantities being considered are measured in the laboratory reference frame. 5. Determine the electric field $\vec{E}(r)$ inside the cylinder as a function of the elementary charge $e$, the mass $m$ of the electron, and the angular velocity $\omega$. 6. Find an expression for the average charge density in a cylindrical volume that is internal to and coaxial with the conductor, having radius $r < R$ and height $z$. Find an expression for the point charge density at each point of the conducting cylinder. 7. Explain why there must be regions on the surface of the conductor where the surface charge density is nonzero. What is the total charge present on the surface? 8. Determine the maximum potential difference between two points of the conductor as a function of the data given in the problem, and calculate the rotation frequency $\nu_1$ that would be required to produce a maximum potential difference of 1 V. Since there is a charge density inside the conductor and these charges are rotating, a magnetic field $\vec{B}$ is generated. We wish to verify whether, under the conditions in which we have worked, the effects of the field $\vec{B}$ are indeed negligible. To be able to neglect edge effects, consider a central portion of height $\delta \ll h$ of a rotating cylinder with $R \ll h$, as shown in the figure. This portion can be regarded as globally neutral. 9. Find an expression for the field $\vec{B}$ as a function of the distance from the cylinder's axis, and find the ratio of the Lorentz force due to this field to the Coulomb force due to the field $\vec{E}(r)$. Calculate the maximum value of this ratio for $\nu = \nu_1$ determined in point 8.
 
 <!--fig:start-->
-**p.5**  Conducting cylinder with radius and height
+**p.5** — Conducting cylinder with radius and height
 ![[_attachments/Naz23T/Naz23T_p5_f3.png]]
 <!--fig:end-->
 
@@ -225,6 +183,7 @@ maximum of this ratio for $\nu = \nu_1$ as determined in point 8.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Cylinder (object)|Cylinder]], [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1wwDDkJxD89mfdsRBURMYjAkddC7XWNk6/view)
+**Answer:** **1) E = (m/e) g · 2) ΔV_max = mgh/e = 5.58 × 10⁻¹¹ V · 3) ρ = 0 · 4) yes: σ > 0 on the upper half and σ < 0 on the lower half, with zero total surface charge · 5) E(r) = (m/e) ω² r · 6) ⟨ρ⟩ = 2ε₀ω²m/e, uniform · 7) by neutrality: Q_surf = −Q_int = −2πR²hε₀ω²m/e · 8) ΔV_max = mω²R²/(2e); ν₁ = (1/2π)√(2eΔV_max/(mR²)) = 1.888 × 10⁶ Hz · 9) B(r) = −µ₀ε₀(m/e) ω³ r² (opposite to ω); F_L/F_E = v²/c², maximum at the edge = 3.91 × 10⁻⁶**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1mRasVjTYxObNd-qYFug_voSp5UxkJLbg/view)
 
 
@@ -436,150 +395,12 @@ Salvo diversa indicazione esplicita, questi dati si potranno utilizzare anche ad
 
 <div class="qlang-split" data-lang="en"></div>
 
-P3
-Interferometric measurements
-100 points
-A source emits a monochromatic and isotropic electromagnetic wave. Along the axis $x$, at a great distance, the wave can be treated as a plane wave and described by its electric field
-$$E(x, t) = A \operatorname{sen}(kx - \omega t + \phi_0)$$ with $k = 2\pi/\lambda$ and $\omega = 2\pi/T$, where $\lambda$ and $T$ are the wavelength and the period of the radiation and $t$ is the time variable;
-$\phi_0$ represents a phase constant which, for the choice of the origins of $x$ and $t$, can be assumed to be zero.
-Interference can be produced with a single source if it is placed in front of a plane mirror at a distance $s$ from it, while at a distance $d \gg s$ a detector is placed as shown in the figure. For the given condition, the amplitude $A$ of the wave incident directly and that of the wave that has undergone reflection on the mirror are practically equal on the detector.
-The detector measures the power of the radiation received per unit area averaged over time; this quantity, proportional to the square of the electric field of the wave, is called irradiance $I$ and, in this case, is uniform over the surface of the detector.
-1. Show that the irradiance $I$ as a function of $s$ is written as $I(s) = C \operatorname{sen}^2(2\pi s/\lambda)$ where $C$ is a suitable constant.
-In the figure alongside, an interferometer mounted on a table is shown, viewed from above.
-$L$ is a He-Ne laser that emits a light beam of wavelength $\lambda = 632.8\ \text{nm}$ toward a semi-reflecting mirror $T$, of negligible thickness, placed at an angle of $45^\circ$ with the light beam. When a semi-reflecting mirror is struck by radiation, half of it is reflected and half is transmitted. The two beams produced by $T$ therefore reach the two mirrors $S_1$ and $S_2$, are reflected, meet the mirror $T$ again and arrive, further halved, on the detector $R$. The two beams incident on the detector can be treated as plane waves (collimated beams).
-$S_1$ and $S_2$ initially have the same distance $d$ from $T$. $S_2$ can be translated by a stretch $s$, so that the distance from $T$ is $d + s$.
-2. Draw the graph of the irradiance $I$ on the detector $R$ as a function of time while the mirror $S_2$ is slowly moved at constant speed $v$ so that $s$ varies from 0 to $2\lambda$ in 8.437 s.
-3. With what relative error should the frequency of the received radiation be measurable in order to appreciate the Doppler effect due to the fact that the mirror $S_2$ is in motion?
-The laser $L$ is replaced with a hydrogen vapor lamp which emits radiation at different wavelengths; suitable filters let through only two monochromatic radiations.
-As before, the distance $s$ is increased slowly starting from 0, at the same speed as in point 2., so that on the detector $R$ the irradiance varies over time; the following graph shows the function of $I(t)$ in arbitrary units.
-4. By taking the necessary measurements from the graph, calculate the two filtered wavelengths among those emitted by the lamp.
-Assume that the radiations considered are produced, the first by a transition of electrons from an energy level $n_1 > 5$ to level $n = 5$ and the second from this to a level $n_2 < 5$.
-5. Determine the energy levels $n_1$ and $n_2$ knowing that the composition of the radiation is that given in point 4.
-Hint: it may be useful to consult the table with useful mathematical formulas.
+P3 Interferometric Measurements, Points 100: A source emits a monochromatic and isotropic electromagnetic wave. Along the $x$ axis, at a large distance, the wave can be treated as a plane wave and described by its electric field $$E(x, t) = A \operatorname{sen}(kx - \omega t + \phi_0)$$ with $k = 2\pi/\lambda$ and $\omega = 2\pi/T$, where $\lambda$ and $T$ are the wavelength and the period of the radiation, and $t$ is the time variable; $\phi_0$ represents a phase constant which, by the choice of the origins of $x$ and $t$, can be taken to be zero. Interference can be produced with a single source if the source is placed in front of a plane mirror at a distance $s$ from the mirror, while a detector is placed at a distance $d \gg s$, as shown in the figure. For the given condition, the amplitude $A$ of the wave incident directly and that of the wave reflected by the mirror are practically equal at the detector. The detector measures the time-averaged power of the received radiation per unit area; this quantity, which is proportional to the square of the wave's electric field, is called irradiance $I$ and, in this case, is uniform over the surface of the detector. 1. Show that the irradiance $I$ as a function of $s$ is given by $I(s) = C \operatorname{sen}^2(2\pi s/\lambda)$, where $C$ is a suitable constant. The figure beside shows an interferometer mounted on a table, viewed from above. $L$ is a He-Ne laser that emits a light beam of wavelength $\lambda = 632.8\ \text{nm}$ toward a semi-reflecting mirror $T$ of negligible thickness, placed at an angle of $45^\circ$ to the light beam. When a semi-reflecting mirror is struck by radiation, half of the radiation is reflected and half is transmitted. The two beams produced by $T$ therefore reach the two mirrors $S_1$ and $S_2$, are reflected, encounter the mirror $T$ again, and arrive at the detector $R$, further halved. The two beams incident on the detector can be treated as plane waves (collimated beams). $S_1$ and $S_2$ initially have the same distance $d$ from $T$. $S_2$ can be translated by a distance $s$, so that the distance from $T$ becomes $d + s$. 2. Draw the graph of the irradiance $I$ at the detector $R$ as a function of time while the mirror $S_2$ is slowly moved at a constant speed $v$ so that $s$ varies from 0 to $2\lambda$ in 8.437 s. 3. What relative error should one be able to achieve in measuring the frequency of the received radiation in order to discern the Doppler effect due to the motion of the mirror $S_2$? The laser $L$ is replaced by a hydrogen vapor lamp that emits radiation at various wavelengths; suitable filters allow only two monochromatic radiations to pass. As before, the distance $s$ is increased slowly starting from 0, at the same rate as in point 2, so that on the detector $R$ the irradiance varies with time; the following graph shows the function of $I(t)$ in arbitrary units. 4. By taking the necessary measurements from the graph, calculate the two filtered wavelengths among those emitted by the lamp. Assume that the first of the radiations considered is produced by an electron transition from an energy level $n_1 > 5$ to level $n = 5$, and that the second is produced by a transition from this level to level $n_2 < 5$. 5. Determine the energy levels $n_1$ and $n_2$, knowing that the composition of the radiation is that given in point 4. Hint: it may be useful to consult the table of useful mathematical formulas.
 
-Table of Physical Constants
-Primary Physical Constants
-[ Exact values by definition – (26.CGPM/16.11.2018) ]
-CONSTANT
-SYMB.
-VALUE
-UNIT
-Speed of light in vacuum
-$c$
-$2.997\,924\,58 \times 10^8$
-$\text{m s}^{-1}$
-Elementary charge
-$e$
-$1.602\,176\,634 \times 10^{-19}$
-C
-Planck constant
-$h$
-$6.626\,070\,15 \times 10^{-34}$
-J s
-Boltzmann constant
-$k$
-$1.380\,649 \times 10^{-23}$
-$\text{J K}^{-1}$
-Avogadro constant
-$N_A$
-$6.022\,140\,76 \times 10^{23}$
-$\text{mol}^{-1}$
-Other Physical Constants †
-Electron mass
-$m_e$
-$9.1094 \times 10^{-31}$ kg
-$= 5.1100 \times 10^2$
-$\text{keV } c^{-2}$
-Proton mass
-$m_p$
-$1.67262 \times 10^{-27}$ kg
-$= 9.3827 \times 10^2$
-$\text{MeV } c^{-2}$
-Neutron mass
-$m_n$
-$1.67493 \times 10^{-27}$ kg
-$= 9.3955 \times 10^2$
-$\text{MeV } c^{-2}$
-Magnetic permeability of vacuum
-$\mu_0$
-$4\pi \times 10^{-7} = 1.25664 \times 10^{-6}$
-$\text{H m}^{-1}$
-Dielectric constant of vacuum: $1/(\mu_0 c^2)$
-$\varepsilon_0$
-$8.8542 \times 10^{-12}$
-$\text{F m}^{-1}$
-Electrostatic constant: $1/(4\pi\varepsilon_0)$
-$k_\text{es}$
-$c^2 \times 10^{-7} = 8.9876 \times 10^9$
-$\text{m F}^{-1}$
-Universal gas constant: $N_A k$
-$R$
-$8.3145$
-$\text{J mol}^{-1}\,\text{K}^{-1}$
-Faraday constant: $N_A e$
-$F$
-$9.6485 \times 10^4$
-$\text{C mol}^{-1}$
-Stefan–Boltzmann constant
-$\sigma$
-$5.6704 \times 10^{-8}$
-$\text{W m}^{-2}\,\text{K}^{-4}$
-Universal gravitational constant
-$G$
-$6.674 \times 10^{-11}$
-$\text{m}^3\,\text{kg}^{-1}\,\text{s}^{-2}$
-Standard atmospheric pressure
-$p_0$
-$1.01325 \times 10^5$
-Pa
-Standard temperature ($0\ ^\circ\text{C}$)
-$T_0$
-$273.15$
-K
-Molar volume of an ideal gas under standard conditions ($p_0$, $T_0$)
-$V_m$
-$2.2414 \times 10^{-2}$
-$\text{m}^3\,\text{mol}^{-1}$
-Atomic mass unit
-$u$
-$1.66054 \times 10^{-27}$ kg
-Table of data that may be needed †
-Acceleration of gravity (conventional value)
-$g$
-$9.80665$
-$\text{m s}^{-2}$
-Density of water (at $4\ ^\circ\text{C}$)⋆
-$\rho_a$
-$1.00000 \times 10^3$
-$\text{kg m}^{-3}$
-Specific heat of water (at $20\ ^\circ\text{C}$)⋆
-$c_a$
-$4.182 \times 10^3$
-$\text{J kg}^{-1}\,\text{K}^{-1}$
-Density of ice (at $0\ ^\circ\text{C}$)⋆
-$\rho_{g,0}$
-$0.917 \times 10^3$
-$\text{kg m}^{-3}$
-Heat of fusion of ice
-$\lambda_f$
-$3.344 \times 10^5$
-$\text{J kg}^{-1}$
-Heat of vaporization of water (at $100\ ^\circ\text{C}$)⋆
-$\lambda_v$
-$2.257 \times 10^6$
-$\text{J kg}^{-1}$
-Ground state of the hydrogen atom (H)
-$E_0$
-$-13.6$ eV (or ionization energy)
-$= -2.19 \times 10^{-18}$
-J
-†
-Rounded values, to be considered exact in the solution of the Physics Olympiad tests.
-⋆
-Unless explicitly stated otherwise, these data may also be used at other temperatures without significant errors.
+Table of Physical Constants Primary Physical Constants [Exact values by definition – (26.CGPM/16.11.2018)] CONSTANT SYM. VALUE UNIT Speed of light in vacuum $c$ $2.997\,924\,58 \times 10^8$ $\text{m s}^{-1}$ Elementary charge $e$ $1.602\,176\,634 \times 10^{-19}$ C Planck constant $h$ $6.626\,070\,15 \times 10^{-34}$ J s Boltzmann constant $k$ $1.380\,649 \times 10^{-23}$ $\text{J K}^{-1}$ Avogadro constant $N_A$ $6.022\,140\,76 \times 10^{23}$ $\text{mol}^{-1}$ Other Physical Constants † Electron mass $m_e$ $9.1094 \times 10^{-31}$ kg $= 5.1100 \times 10^2$ $\text{keV } c^{-2}$ Proton mass $m_p$ $1.67262 \times 10^{-27}$ kg $= 9.3827 \times 10^2$ $\text{MeV } c^{-2}$ Neutron mass $m_n$ $1.67493 \times 10^{-27}$ kg $= 9.3955 \times 10^2$ $\text{MeV } c^{-2}$ Magnetic permeability of vacuum $\mu_0$ $4\pi \times 10^{-7} = 1.25664 \times 10^{-6}$ $\text{H m}^{-1}$ Dielectric constant of vacuum: $1/(\mu_0 c^2)$ $\varepsilon_0$ $8.8542 \times 10^{-12}$ $\text{F m}^{-1}$ Electrostatic constant: $1/(4\pi\varepsilon_0)$ $k_\text{es}$ $c^2 \times 10^{-7} = 8.9876 \times 10^9$ $\text{m F}^{-1}$ Universal gas constant: $N_A k$ $R$ $8.3145$ $\text{J mol}^{-1}\,\text{K}^{-1}$ Faraday constant: $N_A e$ $F$ $9.6485 \times 10^4$ $\text{C mol}^{-1}$ Stefan–Boltzmann constant $\sigma$ $5.6704 \times 10^{-8}$ $\text{W m}^{-2}\,\text{K}^{-4}$ Universal gravitational constant $G$ $6.674 \times 10^{-11}$ $\text{m}^3\,\text{kg}^{-1}\,\text{s}^{-2}$ Standard atmospheric pressure $p_0$ $1.01325 \times 10^5$ Pa Standard temperature ($0\ ^\circ\text{C}$) $T_0$ $273.15$ K Molar volume of a perfect gas under standard conditions ($p_0$, $T_0$) $V_m$ $2.2414 \times 10^{-2}$ $\text{m}^3\,\text{mol}^{-1}$ Atomic mass unit $u$ $1.66054 \times 10^{-27}$ kg Table of Data That May Be Needed † Acceleration due to gravity (conventional value) $g$ $9.80665$ $\text{m s}^{-2}$ Density of water (at $4\ ^\circ\text{C}$)⋆ $\rho_a$ $1.00000 \times 10^3$ $\text{kg m}^{-3}$ Specific heat of water (at $20\ ^\circ\text{C}$)⋆ $c_a$ $4.182 \times 10^3$ $\text{J kg}^{-1}\,\text{K}^{-1}$ Density of ice (at $0\ ^\circ\text{C}$)⋆ $\rho_{g,0}$ $0.917 \times 10^3$ $\text{kg m}^{-3}$ Heat of fusion of ice $\lambda_f$ $3.344 \times 10^5$ $\text{J kg}^{-1}$ Heat of vaporization of water (at $100\ ^\circ\text{C}$)⋆ $\lambda_v$ $2.257 \times 10^6$ $\text{J kg}^{-1}$ Ground level of the hydrogen atom (H) $E_0$ $-13.6$ eV (or ionization energy) $= -2.19 \times 10^{-18}$ J † Rounded values; to be regarded as exact when solving the problems in the Physics Championships. ⋆ Unless explicitly stated otherwise, these data may also be used at other temperatures without significant error.
 
 <!--fig:start-->
-**p.6** — Diagram source mirror detector along x
+**p.6** — Mirror source scheme, detector along x
 ![[_attachments/Naz23T/Naz23T_p6_f4.png]]
 <!--fig:end-->
 
@@ -593,4 +414,10 @@ Unless explicitly stated otherwise, these data may also be used at other tempera
 ![[_attachments/Naz23T/Naz23T_p7_f6.png]]
 <!--fig:end-->
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1mRasVjTYxObNd-qYFug_voSp5UxkJLbg/view)
+**Topic:** [[Wave Optics]], [[Oscillations & Waves]], [[Modern-Quantum Physics]]
+**Metodi:** [[Superposition Principle (metodo)|Superposition Principle]], [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Bohr Model & Quantization (metodo)|Bohr Model & Quantization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Mirror (object)|Mirror]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1wwDDkJxD89mfdsRBURMYjAkddC7XWNk6/view)
+**Answer:** **1) proof · 2) I(t)/C = cos²(4πt/Δt), with v = 2λ/Δt = 150 nm/s · 3) δf/f ≈ 2v/c = 10⁻¹⁵: the Doppler effect is not detectable · 4) λ₁ ≈ 3750 nm, λ₂ ≈ 432 nm · 5) n₁ = 8, n₂ = 2 (transitions involving level 5)**
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1mRasVjTYxObNd-qYFug_voSp5UxkJLbg/view)

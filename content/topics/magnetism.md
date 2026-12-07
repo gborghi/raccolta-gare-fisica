@@ -5,12 +5,10 @@ concept_id: topic_magnetism
 tags:
   - graph/topic
 ---
-<img class="concept-icon" src="../static/concept-icons/magnetism.svg" alt="" loading="lazy">
 
 
-
-*Topic* — **682** problemi/quesiti.
+*Topic* — **677** problemi/quesiti.
 
 ## Problemi e quesiti
 
-<div class="paged-list" data-src="cl/155.json" data-count="681"></div>
+<div class="paged-list" data-src="cl/157.json" data-count="676"></div>

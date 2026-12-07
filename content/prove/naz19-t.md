@@ -52,7 +52,7 @@ Si supponga che tutte le parti in legno della macchina siano fatte con lo stesso
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]], [[Rotational Dynamics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]]
 **Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
-**Objects:** [[Gear (object)|Gear]], [[Rope/String (object)|Rope/String]], [[Cylinder (object)|Cylinder]]
+**Objects:** [[Gear (object)|Gear]], [[Rope-String (object)|Rope/String]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1MYYzVhVf7ErTL6mmKJhvr2QrvPBKmV3y/view)
 **Risposta:** **1) N = 39; r = 9.31 mm; b = 22.15 mm = 2.38 r; ruota dentata R₁ = 3.56 r, h₁ = 0.593 r; vite senza fine R₂ = 0.690 r, h₂ = 3.09 r; manovella R₃ = 0.256 r, h₃ = 2.62 r · 2) F_min = Mgr/(Nb) = 0.0108 Mg < Mg: macchina utile · 3) F = 4Mgr/(Nb) = 0.0431 Mg < Mg: ancora utile · 4) in unità πρv²r³/4: K₁ ≈ 95 (ruota), K₂ ≈ 1060 (vite), K₃ ≈ 2950 (manovella): la manovella**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/16NR7JezlH-_z8SJ3G_KFzoWKm2cjRzbl/view)
@@ -60,29 +60,29 @@ Si supponga che tutte le parti in legno della macchina siano fatte con lo stesso
 
 <div class="qlang-split" data-lang="en"></div>
 
-**P1 — Milestones 1: ...dedicated to Leonardo** *(40 points)*
+**P1 — Milestone 1: ...dedicated to Leonardo** *(40 points)*
 
-The "helical mechanism", of which the photo on the left shows a small model built on the basis of the studies and original drawings of Leonardo da Vinci (Madrid Codex I, sheet 17, verso — shown below), is used to lift an object of mass $M$ by employing a force (applied to the wooden crank at the top right) smaller than the weight of the object; in this sense one can speak of a "useful" machine.
+The "helical mechanism," of which the photo on the left shows a model built on the basis of Leonardo da Vinci's original studies and drawings (Codex Madrid I, folio 17, verso—shown below), serves to lift an object of mass $M$ using a force (applied to the wooden crank at the top right) that is less than the weight of the object; in this sense, it can be described as a "useful" machine.
 
-An enlarged schematic drawing of the same machine is shown on page 9 (separate sheet) for the measurements required in the following.
+A schematic, enlarged drawing of the same machine is provided on page 9 (on a separate sheet) for the measurements required later.
 
-*[Photo: wooden model of the mechanism, with a vertical frame, a large gear wheel coupled to a horizontal worm screw driven by a crank; from the wheel hangs, by means of a rope wound on a coaxial cylinder, a weight. Beside it, Leonardo's original sketch from the Madrid Codex I.]*
+*[Photo: a wooden model of the mechanism, featuring a vertical frame, a large gear wheel coupled to a horizontal worm screw driven by a crank; from the wheel, a weight hangs via a rope wound around a coaxial cylinder. To the side is Leonardo's original sketch from Codex Madrid I.]*
 
-1. After reading the entire text of the problem, and having identified a solution strategy, use the diagram of the apparatus shown on the following page to determine all the measurements of the components necessary to provide the numerical answers required in the following. Assume as unit of measurement the radius $r$ of the cylinder on which the rope supporting the object is wound.
+1. After reading the entire problem text and identifying a solution strategy, use the diagram of the apparatus provided on the following page to determine all the component dimensions required to provide the numerical answers requested later. Assume the radius $r$ of the cylinder around which the rope supporting the object is wound as the unit of measurement.
 
-Assuming for the moment that all friction can be neglected, the work done to move the crank by an infinitesimal amount $d\ell$ causes the object to be raised by an amount $dz$. Assume that the lifting is sufficiently slow that the kinetic energies of the various components can be neglected.
+Assuming for the moment that all friction can be neglected, the work done in moving the crank through an infinitesimal displacement $d\ell$ results in the object being raised by a displacement $dz$. Suppose that the lifting is slow enough that the kinetic energies of the various components can be neglected.
 
-2. Determine the minimum force to be applied to the crank to lift the object, using the necessary quantities obtained from the image, and state why it is a "useful" machine.
+2. Determine the minimum force to be applied to the crank in order to lift the object, using the necessary quantities obtained from the image, and state why this is a "useful" machine.
 
-3. Assuming now that 75% of the power used is dissipated in friction and deformation of the parts, state whether the machine is still "useful."
+3. Now assuming that 75% of the power used is dissipated through friction and deformation of the parts, state whether the machine is still "useful".
 
-Consider now the case of an operation that does not occur very slowly, while the suspended mass is lifted at constant speed $v$, so that the various parts of the machine have acquired a certain kinetic energy.
+Consider now the case of an operation that does not take place very slowly, while the suspended mass is raised at a constant speed $v$, so that the various parts of the machine have acquired a certain amount of kinetic energy.
 
-Assume that all the wooden parts of the machine are made of the same wood with density $\rho$, thought of for simplicity as a homogeneous material, that the thickness of the gear wheel is equal to $1/12$ of its diameter, excluding the teeth. For simplicity, neglect the presence of the teeth of the larger wheel and consider the shape of the worm screw and that of the crank to be cylindrical.
+Suppose that all the wooden parts of the machine are made from the same wood with density $\rho$, taken for simplicity to be a homogeneous material, and that the thickness of the gear wheel is equal to $1/12$ of its diameter, excluding the teeth. For simplicity, ignore the presence of the teeth on the larger wheel, and assume that the worm and the crank have cylindrical shapes.
 
-4. Estimate which part among the gear wheel (without the contribution of the teeth), the worm screw, and the crank has acquired the greatest kinetic energy, showing the necessary calculation.
+4. Estimate which of the following components—the gear wheel (excluding the contribution of the teeth), the worm, and the crank—has acquired the greatest kinetic energy, showing the necessary calculation.
 
-*[Attachment on p. 9: scaled schematic drawing of the helical mechanism, from which the measurements of the components in units of $r$ can be derived.]*
+*[Attachment on p. 9: a scaled schematic drawing of the helical mechanism, from which the dimensions of the components are to be derived in units of $r$.]*
 
 <!--fig:start-->
 **p.4** — Model of Leonardo's helical mechanism
@@ -90,11 +90,17 @@ Assume that all the wooden parts of the machine are made of the same wood with d
 <!--fig:end-->
 
 <!--fig:start-->
-**p.4** — Original drawing by Leonardo, Madrid Codex
+**p.4** — Original drawing by Leonardo, Codex of Madrid
 ![[_attachments/Naz19-T/Naz19-T_p4_f2.png]]
 <!--fig:end-->
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/16NR7JezlH-_z8SJ3G_KFzoWKm2cjRzbl/view)
+**Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]], [[Rotational Dynamics]]
+**Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]]
+**Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Gear (object)|Gear]], [[Rope-String (object)|Rope/String]], [[Cylinder (object)|Cylinder]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1MYYzVhVf7ErTL6mmKJhvr2QrvPBKmV3y/view)
+**Answer:** **1) N = 39; r = 9.31 mm; b = 22.15 mm = 2.38 r; gear wheel R₁ = 3.56 r, h₁ = 0.593 r; worm screw R₂ = 0.690 r, h₂ = 3.09 r; crank R₃ = 0.256 r, h₃ = 2.62 r · 2) F_min = Mgr/(Nb) = 0.0108 Mg < Mg: useful machine · 3) F = 4Mgr/(Nb) = 0.0431 Mg < Mg: still useful · 4) in units of πρv²r³/4: K₁ ≈ 95 (wheel), K₂ ≈ 1060 (screw), K₃ ≈ 2950 (crank): the crank**
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/16NR7JezlH-_z8SJ3G_KFzoWKm2cjRzbl/view)
 
 
 
@@ -149,45 +155,45 @@ Si consideri adesso il fenomeno delle onde stazionarie tra estremi fissi, applic
 
 <div class="qlang-split" data-lang="en"></div>
 
-The weight of the planck is ** **
+**P2 — Milestones 2: The Planck Kilogram** *(60 Points)*
 
-For another month or so, the mass unit of the SI  the kilogram  is defined by an "international prototype", i.e. an object made in 1875 with a platinum-iride alloy and kept in a high vacuum, under a triple glass bell, at the International Bureau of Weights and Measures (BIPM) in Sèvres, France.
+For about another month, the SI unit of mass—the kilogram—will be defined by means of an "international prototype," that is, an object made in 1875 from a platinum-iridium alloy and kept in a high vacuum under a triple glass bell at the International Bureau of Weights and Measures (BIPM) in Sèvres, France.
 
-From 20 May, when this physical sample is abandoned, the kilogram will be defined in terms of three fundamental constants: the speed of light $c$, the frequency $\Delta\nu$ (the value of which is given in the introduction on page 3: $\Delta\nu = 9\,192\,631\,770\ \text{Hz}$) and the Planck constant $h$. The Planck constant is among those natural constants whose value was "defined" in the resolution approved on 16 November 2018 by the 26th General Conference of Weights and Measures in Paris; they are now fixed with all their significant figures.
+From the upcoming 20 May, once this physical prototype is abandoned, the kilogram will be defined in terms of three fundamental constants: the speed of light $c$, the frequency $\Delta\nu$ (whose value is given in the introduction on page 3: $\Delta\nu = 9\,192\,631\,770\ \text{Hz}$), and Planck's constant $h$. Planck's constant is among those natural constants whose values were "defined" in the resolution approved on 16 November 2018 by the 26th General Conference on Weights and Measures in Paris; these constants are now fixed with all their significant figures.
 
-1. It is shown that the unit "kilogram" can be expressed as
-$$1\ \text{kg} = \eta\, f(h, c, \Delta\nu)$$
-and the value of the prime number $\eta$ is determined.
+1. Show that the unit "kilogram" can be expressed as
+$$1\ \text{kg} = \eta\, f(h, c, \Delta\nu)$$ and determine the value of the pure number $\eta$.
 
-The Planck constant is, in some way, the natural unit of measurement of a physical quantity called "action", just as the elementary charge $e$ is the natural unit of electric charge. As you can see from the value given in the table, the action is the size of an energy for a time.
+Planck's constant is, in some sense, the natural unit of measurement for a physical quantity called "action", just as the elementary charge $e$ is the natural unit of electric charge. As can be seen from the value given in the table, action has the dimensions of energy multiplied by time.
 
-2. It shows that the action has the same dimensions of a length for a quantity of motion as well as an angular moment, and the product of an electric charge for a magnetic flux.
+2. Show that the action has the same dimensions as a length times a momentum, as well as those of an angular momentum and of the product of an electric charge and a magnetic flux.
 
-The action is a scalar magnitude associated with every possible time law of a body (particle). A ball of mass $m$ shall be considered to move at a constant speed perpendicular to two parallel walls of distance $2\ell$, bouncing elastically on either side, in the absence of gravity and friction. The motor is periodic $T$ and can be represented as a cycle in the plane $(x, p)$, position $x$  motor quantity $p$, called *phase space*. In the particular case of a periodic motion, the cycle area measures the action () $A$ of the ball during a period of motion.
+Action is a scalar quantity associated with every possible law of motion of a body (particle). Consider a ball of mass $m$ which, in the absence of gravity and friction, moves at constant speed perpendicularly to two parallel walls spaced $2\ell$ apart, bouncing elastically off each of them. The motion is periodic with period $T$ and can be represented as a cycle in the $(x, p)$ plane, position $x$ – momentum $p$, called *phase space*. In the particular case of periodic motion, the area of the cycle measures the action (∗) $A$ of the ball over one period of the motion.
 
-3. If an axis $x$ is orthogonal to the two walls, with the origin in the middle, so that the two walls are coordinated $x = \pm\ell$, the closed cycle in the phase space is graphically represented and the action $A$ is determined.
+3. Given an axis $x$ orthogonal to the two walls, with the origin at the midpoint, such that the two walls have coordinate $x = \pm\ell$, graphically represent the closed cycle in phase space and determine the action $A$.
 
-In classical mechanics the action can take on any real value and can vary continuously. Max Planck found that the behavior of physical systems that perform periodic movements is correctly described only by assuming that the action associated with a period of motion can take only multiple values of $h$: $A = nh$, where $n$ is a positive integer. This discretion of the values of $A$ is expressed by saying that the action is a quantized quantity. When quantization of action can be detected, the system is said to exhibit "quantum effects".
+In classical mechanics, action can take any real value and can vary continuously. Max Planck discovered that the behavior of physical systems undergoing periodic motion is correctly described only if one assumes that the action associated with one period of the motion can take only values that are multiples of $h$: $A = nh$, where $n$ is a positive integer. This discretization of the values of $A$ is expressed by saying that action is a quantized quantity. When the quantization of action can be detected, the system is said to exhibit "quantum effects".
 
-4. For $m = 50\ \text{g}$, $\ell = 1\ \text{m}$ and $T = 4\ \text{s}$, find the order of magnitude of the entire $n$ and explain why the effects of quantization of action for this system cannot be detected.
+4. For $m = 50\ \text{g}$, $\ell = 1\ \text{m}$, and $T = 4\ \text{s}$, find the order of magnitude of the whole $n$ and explain why it is impossible to detect the effects of the quantization of action for this system.
 
-5. Repeat the calculation for a proton moving at $v \approx 270\ \text{m s}^{-1}$ speed and confined to moving between two distant walls $2\ell$ with $\ell = 1.1\ \text{nm}$. It explains why quantum effects are detectable in this case.
+5. Repeat the calculation for a proton moving with velocity $v \approx 270\ \text{m s}^{-1}$ and confined to move between two walls spaced $2\ell$ apart, with $\ell = 1.1\ \text{nm}$. Explain why, in this case, quantum effects are observable.
 
-6. It is shown that quantization of the action implies quantization of energy, i.e. that, fixed $\ell$, the energy of the proton can only assume discrete values $E_n$ with $n$ positive integer. These values are determined by $n$ for a proton confined to moving between two walls at the same distance as the previous question.
+6. Prove that the quantization of action implies the quantization of energy, that is, the fact that, given $\ell$, the energy of the proton can take only discrete values $E_n$, where $n$ is a positive integer. Determine such values as a function of $n$ for a proton confined to moving between two walls at the same distance as in the previous question.
 
-7. A proton in the energy level $n = 2$ decays to the level $n = 1$; can the photon emitted be detected in the region of the visible spectrum?
+7. A proton in the energy level $n = 2$ decays to level $n = 1$; can the emitted photon be detected in the visible region of the spectrum?
 
-Consider now the phenomenon of stationary waves between fixed ends, applied to the space between the two distant walls $2\ell$.
+Consider now the phenomenon of standing waves between fixed ends, applied to the space between the two walls spaced $2\ell$ apart.
 
-8. It is obtained that there is a relationship between the possible values $\lambda$ of the wavelength of a stationary wave between the two walls and the possible values $p$ of the amount of proton motion between the same walls.
+8. Derive what relationship exists between the possible values $\lambda$ of the wavelength of a standing wave between the two walls and the possible values $p$ of the momentum of the proton between the same walls.
 
-() More precisely, 'reduced action'.
+(∗) More properly, "reduced action".
 
 **Topic:** [[Modern-Quantum Physics]], [[Oscillations & Waves]]
 **Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Bohr Model & Quantization (metodo)|Bohr Model & Quantization]], [[de Broglie Relation (metodo)|de Broglie Relation]]
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Ball (object)|Ball]], [[Photon (object)|Photon]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1MYYzVhVf7ErTL6mmKJhvr2QrvPBKmV3y/view)
+**Answer:** **1) η = c²/(hΔν) = 1.4755… · 2) [h] = M L² T⁻¹ · 3) A = 4ℓmv · 4) n = 16mℓ²/(hT) ≈ 3.02 × 10³² · 5) n = 4mℓv/h = 3 · 6) E_n = h²n²/(32ℓ²m) · 7) ΔE = 3h²/(32ℓ²m) = 2.03 × 10⁻²³ J = 1.27 × 10⁻⁴ eV · 8) λ = h/p**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/16NR7JezlH-_z8SJ3G_KFzoWKm2cjRzbl/view)
 
 
@@ -286,6 +292,7 @@ Two lines of field passing through the ends of a diameter of the last spiral, i.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Coil (object)|Coil]], [[Solenoid (object)|Solenoid]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1MYYzVhVf7ErTL6mmKJhvr2QrvPBKmV3y/view)
+**Answer:** **1) B′⊥ = −B⊥, B′∥ = B∥ · 2) B is directed along the solenoid axis · 3) B′(P′) = B(P) · 4) B(P) = B₀/2 · 5) Φ = πR²B₀/2 · 6) Φ_lat = πR²B₀/2 · 7) S₁S₂ = 2R/√2 = √2 R · 8) sketch of the field lines**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/16NR7JezlH-_z8SJ3G_KFzoWKm2cjRzbl/view)
 
 
@@ -367,49 +374,48 @@ Il raggio dell'alone è legato al valore di $\delta_0$ trovato alla domanda 5. P
 
 <div class="qlang-split" data-lang="en"></div>
 
-**P4 — Light from ice: a halo for the Sun** *(100 points)*
+**P4 — Light from Ice: A Halo for the Sun** *(100 Points)*
 
-The solar halo, like the one shown in the photo, is a phenomenon that occurs under particular meteorological conditions. It is a thin luminous ring surrounding the Sun, visible in a clear sky: in the inner region near the ring the sky appears darker, while in the outer region a faint luminosity is observed that gradually decreases until it blends with the usual blue color of the clear sky.
+The solar halo, such as the one shown in the photo, is a phenomenon that occurs under particular weather conditions. It is a thin luminous ring surrounding the Sun, visible on a clear sky: in the inner region near the ring, the sky appears darker, while in the outer region a faint glow is observed that gradually diminishes until it blends into the usual blue color of a clear sky.
 
-The phenomenon is due to the presence in the sky of a cloud of tiny ice crystals, having the shape of hexagonal prisms, which cause the Sun's rays that strike one of the lateral faces to be able to emerge partly deviated.
+The phenomenon is due to the presence in the sky of a cloud of tiny ice crystals shaped like hexagonal prisms; these crystals cause the sun's rays that strike one of the side walls to emerge partly deflected.
 
-The purpose of this problem is to understand how the formation of the luminous ring occurs, at a particular value of the deviation angle, and to calculate that value.
+The purpose of this problem is to understand how the bright ring is formed at a particular value of the deviation angle, and to calculate that value.
 
-For simplicity, only the crystals whose axis is perpendicular to the plane defined by an incident ray and the deviated one that reaches the observer will be taken into consideration, as shown in the figure on the left. The deviation angle $\delta$ is the one shown in the figure on the right, in which the angle of incidence $i$, the internal refraction angle $r$, the internal incidence angle $i'$ and the external refraction angle $r'$ are also defined.
+For simplicity, only crystals whose axis is perpendicular to the plane defined by an incident ray and the deviated ray reaching the observer will be considered, as shown in the figure on the left. The deviation angle $\delta$ is the one shown in the figure on the right, in which the angle of incidence $i$, the internal refraction angle $r$, the internal angle of incidence $i'$, and the external refraction angle $r'$ are also defined.
 
-It is obvious that for normal incidence on a lateral face "e" all rays emerge from the opposite lateral face "p", without being deviated. For non-zero angles of incidence ($0° < i < 90°$) the rays could emerge from the opposite parallel face ("p") or from one of those immediately adjacent ("c"), or from one of the faces "s" adjacent to the entry face "e".
+It is obvious that, for normal incidence on the side face "e", all rays emerge from the opposite side face "p" without being deflected. For non-zero incidence angles ($0° < i < 90°$), the rays could emerge from the opposite parallel face ("p") or from one of the immediately adjacent faces ("c"), or from one of the faces "s" adjacent to the entry face "e".
 
-1. Determine the minimum value $n_{\min}$ of the refractive index for which any ray incident on face "e" and refracted toward face "s" does not exit from "s".
 
-The rays incident on face "e" are refracted either toward face "s", or toward face "c", or toward face "p". With values of the refractive index greater than $n_{\min}$, the rays refracted toward "s" are then reflected toward "c" and from there exit. The rays refracted toward "c" may exit or be reflected again inside the prism. The rays refracted toward "p" exit the prism.
+1. Determine the minimum value $n_{\min}$ of the refractive index for which any ray incident on face "e" and refracted toward face "s" does not emerge from "s".
 
-2. Considering a uniform beam of light that is incident on face "e" with angle of incidence $i$, calculate the fraction $\eta$ of this that is refracted directly toward face "p" (that is, without undergoing internal reflections on other faces), as a function of the angle of incidence $i$ and of the refractive index $n$.
+The rays incident on face "e" are refracted either toward face "s", or toward face "c", or toward face "p". For refractive index values greater than $n_{\min}$, the rays refracted toward "s" are then reflected toward "c" and exit from there. The rays refracted toward "c" may exit or may be reflected again inside the prism. The rays refracted toward "p" exit the prism.
 
-To study the phenomenon of the halo we will concern ourselves, from now on, only with the rays refracted toward face "c".
+2. Considering a uniform beam of light incident on face "e" at an angle of incidence $i$, calculate the fraction $\eta$ of this beam that is refracted directly toward face "p" (that is, without undergoing internal reflections on other faces), as a function of the angle of incidence $i$ and the refractive index $n$.
 
-**ATTENTION:** From here on, determine the value of the angles with an accuracy of $1/100$ of a degree.
+To study the halo phenomenon, from now on we will consider only the rays refracted toward face "c".
 
-3. Knowing that the refractive index $n$ of ice for visible light of different colors is on average $1.310$, calculate the minimum value of the angle of incidence $i$ for which some ray refracted toward face "c" can emerge from it. Also calculate the corresponding angle of deviation $\delta$.
+**ATTENTION:** From here on, determine the values of the angles with an accuracy of $1/100$ degrees.
 
-The principle of reversibility of the optical path can be expressed by saying that "if to go from a point $A$ to a point $B$ light follows a certain path, then starting from $B$ it can reach $A$ by traveling the same path in the reverse direction."
+3. Knowing that the refractive index $n$ of ice for visible light of different colors has an average value of $1.310$, calculate the minimum value of the angle of incidence $i$ for which some ray refracted toward face "c" can emerge from that face. Also calculate the corresponding angle of deviation $\delta$.
 
-4. Without the need for further calculations, but by exploiting the principle cited above, determine the angles ($i$, $r'$ and $\delta$) corresponding to the maximum value of the angle of incidence for which some ray can emerge from face "c".
+The principle of reversibility of the optical path can be expressed by saying that "if, in order to go from point $A$ to point $B$, light follows a certain path, then, starting from $B$, it can reach $A$ by following the same path in the reverse direction".
 
-Given the symmetry related to the reversibility principle stated above, it is easy to understand for which angle of incidence $i_0$ the angle of deviation $\delta$ will have a minimum or maximum value $\delta_0$ which is precisely the angular radius of the halo.
+4. Without the need for further calculations, but by applying the principle cited above, determine the angles ($i$, $r'$, and $\delta$) corresponding to the maximum value of the angle of incidence at which some ray can emerge from face "c".
 
-5. Determine the values of $i_0$ and $\delta_0$ and say whether it is a maximum or a minimum value.
+Given the symmetry associated with the principle of reversibility stated above, it is easy to see for which angle of incidence $i_0$ the deviation angle $\delta$ will have a minimum or maximum value $\delta_0$ that is precisely the angular radius of the halo.
 
-The function $\delta(i)$ is rather complicated; in fact it turns out
-$$\delta(i) = i + \arcsin\!\left[\frac{\sqrt 3}{2}\sqrt{n^2 - \sin^2 i} - \frac{1}{2}\sin i\right] - 60°.$$
-For this reason, for the subsequent study, in a sufficiently wide neighborhood of $\delta_0$ it is convenient to approximate it with the second-degree polynomial $y(x) = ax^2 + bx + c$ where $y$ is the angle of deviation and $x$ the angle of incidence, $b = -0.6889$ and $c = 35.93°$.
+5. Determine the values of $i_0$ and $\delta_0$, and state whether it is a maximum or a minimum value.
 
-6. Determine the coefficient $a$ of the given polynomial and verify, for at least two different values of $i$, that the relative error of the approximation is less than $1\%$ in the interval $30° \le i \le 55°$.
+The function $\delta(i)$ is rather complicated; in fact, it turns out to be $$\delta(i) = i + \arcsin\!\left[\frac{\sqrt 3}{2}\sqrt{n^2 - \sin^2 i} - \frac{1}{2}\sin i\right] - 60°.$$. Therefore, for the next study, in a sufficiently large neighborhood of $\delta_0$, it is convenient to approximate it with the quadratic polynomial $y(x) = ax^2 + bx + c$, where $y$ is the deviation angle and $x$ is the angle of incidence, $b = -0.6889$ and $c = 35.93°$.
 
-The radius of the halo is related to the value of $\delta_0$ found in question 5. To understand this fact, suppose that the crystals considered are very large in number $N$ and that they are randomly oriented so that the statistical distribution of the angle of incidence $i$ is uniform.
+6. Determine the coefficient $a$ of the given polynomial and, for at least two different values of $i$, verify that the relative error of the approximation is less than the $1\%$ over the interval $30° \le i \le 55°$.
 
-7. Using the polynomial approximation, determine the ratio between the width of the interval of angles of incidence for which the deviation differs from $\delta_0$ by less than $0.01°$ and the width of the interval for which the deviation differs from $\delta_0$ between $1.0°$ and $1.01°$.
+The radius of the halo is related to the value of $\delta_0$ found in question 5. To understand this fact, suppose that the crystals under consideration are very numerous, $N$, and are randomly oriented so that the statistical distribution of the angle of incidence $i$ is uniform.
 
-8. Explain how the radius of the halo is connected to the minimum value of the angular deviation $\delta_0$.
+7. Using the polynomial approximation, determine the ratio between the width of the interval of incidence angles for which the deviation differs from $\delta_0$ by less than $0.01°$ and the width of the interval for which the deviation differs from $\delta_0$ between $1.0°$ and $1.01°$.
+
+8. Explain how the radius of the halo is related to the minimum value of the angular deviation $\delta_0$.
 
 <!--fig:start-->
 **p.7** — Photo of the solar halo in the sky
@@ -422,8 +428,14 @@ The radius of the halo is related to the value of $\delta_0$ found in question 5
 <!--fig:end-->
 
 <!--fig:start-->
-**p.7** — Geometry of the ray deviation in the crystal
+**p.7** — Geometry of ray deviation in the crystal
 ![[_attachments/Naz19-T/Naz19-T_p7_f6.png]]
 <!--fig:end-->
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/16NR7JezlH-_z8SJ3G_KFzoWKm2cjRzbl/view)
+**Topic:** [[Geometric Optics]]
+**Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Prism (object)|Prism]]
+**Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1MYYzVhVf7ErTL6mmKJhvr2QrvPBKmV3y/view)
+**Answer:** **1) n_min = 1/sin 60° = 1.155 · 2) η(i) = 1 − √3 sin i/√(n² − sin² i) · 3) i_min = arcsin[n sin(60° − arcsin(1/n))] = 13.5°, δ = 43.5° · 4) i_max = 90°, r′ = 13.5°, δ = 43.5° · 5) i₀ = arccos(n sin 30°) = 40.9°, δ₀ = 2i₀ − 60° = 21.8°: it is a minimum · 6) a = −b/(2x₀) = 8.42 × 10⁻³ deg⁻¹ (errors 0.7 % and 0.4 %) · 7) ρ ≈ 22 · 8) δ₀ is the minimum deviation: inside the halo the sky is darker and the light piles up around δ₀ ≈ 22°**
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/16NR7JezlH-_z8SJ3G_KFzoWKm2cjRzbl/view)

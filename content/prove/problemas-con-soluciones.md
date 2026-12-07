@@ -10,6 +10,11 @@ pdf: gare di altri paesi/Spagna/Jaen/Problemas con soluciones.pdf
 generator: llm-extracted
 tags:
   - kg/prova
+  - topic/newtonian-mechanics
+  - topic/conservation-of-energy
+  - topic/electromagnetism
+  - topic/magnetism
+  - topic/oscillations-e-waves
 title: '[OlimpFis-Jaen 2014 Fase Local]'
 ---
 

@@ -40,19 +40,19 @@ Poni la rondella sullo scivolo inclinato e descrivine qualitativamente il movime
 
 <div class="qlang-split" data-lang="en"></div>
 
-Place the pendulum on the sloping slide and describe the movement qualitatively. Perform an appropriate number of measurements to determine the dynamic friction coefficient $\mu_r$ between the flat surface of the swirl and the surface of the slide. Describe and justify the experimental procedure followed and the reports used to determine $\mu_r$.
+Place the washer on the inclined ramp and qualitatively describe its motion. Carry out an appropriate number of measurements that will allow you to determine the coefficient of kinetic friction $\mu_r$ between the flat face of the washer and the surface of the ramp. Describe and justify the experimental procedure followed and the relationships used to determine $\mu_r$.
 
-(Figure 1)
+(25 points)
 
-**Content:** The aluminium U-shaped channel (~1 m long, 2 mm thick, 40 mm base) is tilted at an angle $\theta$; the forces on the brass slide (diameter 18 mm) are the weight and the friction binding reaction. The result along the slide is $m_r g \sin\theta - \mu_r m_r g \cos\theta$.
+**Context:** The aluminum U-channel (length ~1 m, thickness 2 mm, base 40 mm) is inclined at an angle $\theta$; the forces on the brass washer (diameter 18 mm) are its weight and the constraint reaction force with friction. The resultant along the slide is $m_r g \sin\theta - \mu_r m_r g \cos\theta$.
 
 <!--fig:start-->
 ![[_attachments/Naz17spe/Naz17spe_p3_f1.png]]
-*Turn-off channel with salt support (Figure 1a) *
+*Inclined channel with saddle support (Figure 1a)*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/Naz17spe/Naz17spe_p3_f2.png]]
-The following table shows the results of the calculation of the total value of the investment:
+*Inclined canal on a chair (Figure 1b)*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]], [[Elasticity & Materials]]
@@ -152,19 +152,23 @@ dove $I$ è il momento di inerzia della coppia rispetto all'asse di sospensione,
 
 <div class="qlang-split" data-lang="en"></div>
 
-In this situation (disk magnet held as far away as possible, so that the pair of red magnets is immersed only in the Earth's magnetic field) what is the measurement of the oscillation period $T_0$ of the pair of magnets? What length should a simple pendulum have to have the same period?
+In this situation (the disc magnet is held as far away as possible, so that the pair of red magnets is immersed solely in the Earth's magnetic field), what is the value of the oscillation period $T_0$ of the pair of magnets? What length should a simple pendulum have to have the same period?
 
 (15 points)
 
-**Context:** The pair of red magnets, suspended from a thread and rotated by at most $10°$ with respect to the equilibrium direction (aligned with the Earth's field), performs harmonic oscillations with period:
-$$T = 2\pi\sqrt{\frac{I}{M B}}\quad (1)$$ where $I$ is the moment of inertia of the pair with respect to the suspension axis, $M$ its magnetic moment, $B$ the horizontal component of the magnetic field. The equivalent simple pendulum has length $\ell = g T_0^2/(4\pi^2)$.
+**Context:** The pair of red magnets, suspended by a thread and rotated by at most $10°$ relative to the equilibrium direction (which is aligned with the Earth's magnetic field), undergoes harmonic oscillations with period: $$T = 2\pi\sqrt{\frac{I}{M B}}\quad (1)$$, where $I$ is the moment of inertia of the pair about the suspension axis, $M$ is its magnetic moment, and $B$ is the horizontal component of the magnetic field. The equivalent simple pendulum has a length of $\ell = g T_0^2/(4\pi^2)$.
 
 <!--fig:start-->
 ![[_attachments/Naz17spe/Naz17spe_p4_f3.png]]
-*Diagram of oscillating magnetic pendulum (Figure 2)*
+*Schematic of an oscillating magnetic pendulum (Figure 2)*
 <!--fig:end-->
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1CYzpA8HySW2m1sDve6d_7V8AmMk7a3fV/view)
+**Topic:** [[Magnetism]], [[Oscillations & Waves]]
+**Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Magnet (object)|Magnet]], [[Pendulum (object)|Pendulum]]
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1nDfSE2n8cd6-ByepJLH8hkHY61aMZnys/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1CYzpA8HySW2m1sDve6d_7V8AmMk7a3fV/view)
 
 
 
@@ -196,19 +200,18 @@ $$\frac{B_m}{B_T} = 1 + \frac{T_0^2}{T^2}$$
 
 <div class="qlang-split" data-lang="en"></div>
 
-Express with a formula the relationship between $B_m/B_T$ and the periods $T_0$ and $T$, in the case in which the two vectors $\vec{B}_m$ and $\vec{B}_T$ are in the same direction and in the case in which they are in opposite directions.
+Express the relationship between $B_m/B_T$ and the periods $T_0$ and $T$ by means of a formula, in the case where the two vectors $\vec{B}_m$ and $\vec{B}_T$ are in the same direction and in the case where they are in opposite directions.
 
 (15 points)
 
-**Context:** With the disk magnet positioned so that its axis is horizontal and parallel to $\vec{B}_T$, the field $\vec{B}_m$ (directed along the axis of the disk) adds vectorially to $\vec{B}_T$, giving a resultant horizontal field $B = B_m + B_T$ (same direction) or $B = |B_m - B_T|$ (opposite direction). From formula (1), substituting $B$:
-- **Same direction** ($B_m$ and $B_T$ in the same direction):
-$$\frac{B_m}{B_T} = \frac{T_0^2}{T^2} - 1$$
-- **Opposite direction** with $B_T > B_m$:
-$$\frac{B_m}{B_T} = 1 - \frac{T_0^2}{T^2}$$
-- **Opposite direction** with $B_m > B_T$:
-$$\frac{B_m}{B_T} = 1 + \frac{T_0^2}{T^2}$$
+**Context:** With the disk magnet positioned so that its axis is horizontal and parallel to $\vec{B}_T$, the field $\vec{B}_m$ (directed along the disk's axis) adds vectorially to $\vec{B}_T$, yielding a resultant horizontal field $B = B_m + B_T$ (concurrent) or $B = |B_m - B_T|$ (opposite). From formula (1), substituting $B$: - **Concurrent** ($B_m$ and $B_T$ in the same direction): $$\frac{B_m}{B_T} = \frac{T_0^2}{T^2} - 1$$ - **Opposite** to $B_T > B_m$: $$\frac{B_m}{B_T} = 1 - \frac{T_0^2}{T^2}$$ - **Opposite** to $B_m > B_T$: $$\frac{B_m}{B_T} = 1 + \frac{T_0^2}{T^2}$$
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1CYzpA8HySW2m1sDve6d_7V8AmMk7a3fV/view)
+**Topic:** [[Magnetism]], [[Oscillations & Waves]]
+**Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Superposition Principle (metodo)|Superposition Principle]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Magnet (object)|Magnet]]
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1nDfSE2n8cd6-ByepJLH8hkHY61aMZnys/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1CYzpA8HySW2m1sDve6d_7V8AmMk7a3fV/view)
 
 
 

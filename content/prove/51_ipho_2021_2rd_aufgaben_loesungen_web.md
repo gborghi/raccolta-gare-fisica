@@ -11,6 +11,20 @@ cluster: Meccanica
 n_problemi: '10'
 generator: llm-extracted
 tags:
+  - topic/thermodynamics
+  - topic/gravitation
+  - topic/astrophysics
+  - topic/modern-quantum-physics
+  - topic/electrostatics
+  - topic/wave-optics
+  - topic/oscillations-e-waves
+  - topic/conservation-of-energy
+  - topic/special-relativity
+  - topic/electromagnetic-induction
+  - topic/newtonian-mechanics
+  - topic/rotational-dynamics
+  - topic/magnetism
+  - topic/fluid-mechanics
   - kg/prova
   - anno/2021
   - paese/Germany

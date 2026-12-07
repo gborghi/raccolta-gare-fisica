@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="IZhO 2018 — Quesito 1" data-tags="kg/prova,paese/Kazakhstan,comp/IZhO,cluster/Oscillations &amp; Waves,topic/oscillations-waves,topic/circuits,topic/geometric-optics"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="IZhO 2018 — Quesito 1" data-tags="kg/prova,paese/Kazakhstan,comp/IZhO,cluster/Oscillations &amp; Waves,topic/oscillations-waves,topic/circuits,topic/geometric-optics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -73,32 +73,36 @@ Questo problema è composto da tre parti indipendenti.
 
 ![[IZhO-2018-Theory_eng_p2_f1.png]]
 
-**A1** Una provetta cilindrica stretta, con il centro di massa spostato, galleggia verticalmente in acqua all’interno di un contenitore molto ampio. Nello stato di equilibrio, il tubo è immerso nell’acqua fino a una profondità di $h_0$. L’area della sezione trasversale del tubo è $S_0$. Determinare il periodo delle piccole oscillazioni verticali del tubo.
+**A1** Una provetta cilindrica stretta, con il centro di massa spostato, galleggia verticalmente nell'acqua all'interno di un recipiente molto ampio. In condizioni di equilibrio, la provetta è immersa nell'acqua fino a una profondità di $h_0$. L'area della sezione trasversale della provetta è $S_0$. Determinare il periodo delle piccole oscillazioni verticali della provetta.
 
 ![[IZhO-2018-Theory_eng_p2_f2.png]]
 
-**A2** Lo stesso tubo di prova viene posto all’interno di un contenitore cilindrico stretto, la cui sezione trasversale è pari a $S$ e che è riempito d’acqua. Il tubo di prova esegue piccole oscillazioni lungo l’asse del contenitore.
+**A2** Lo stesso tubo da prova viene collocato in un recipiente cilindrico stretto, avente un'area della sezione trasversale di $S$, riempito d'acqua. Il tubo da prova compie piccole oscillazioni lungo l'asse del recipiente.
 
-**A2.1** Il tubo di prova affonda di una piccola distanza $x$. Esprimere la variazione dell’energia potenziale del sistema in funzione di $x$, della profondità iniziale di immersione $h_0$, delle sezioni trasversali $S_0$ e $S$, della densità dell’acqua $\rho$ e dell’accelerazione di gravità $g$.
+**A2.1** Il tubo da prova affonda di una piccola quantità $x$. Esprimi la variazione dell'energia potenziale del sistema tramite $x$, la profondità iniziale di immersione $h_0$, le aree della sezione trasversale $S_0$, $S$, la densità dell'acqua $\rho$ e l'accelerazione di gravità $g$.
 
-**A2.2** Si supponga che la velocità del tubo di prova vicino alla sua posizione di equilibrio sia $v_0$. Esprimere l’energia cinetica del sistema in funzione della velocità $v_0$, della profondità di immersione $h_0$, delle sezioni trasversali $S_0$ e $S$ e della densità dell’acqua $\rho$. Si consideri che, nello spazio tra il tubo di prova e le pareti del contenitore, tutto il liquido si muova alla stessa velocità $v$.
+**A2.2** Sia $v_0$ la velocità della provetta in prossimità della sua posizione di equilibrio. Esprimi l'energia cinetica del sistema in funzione della velocità della provetta $v_0$, della profondità di immersione $h_0$, delle aree della sezione trasversale $S_0$, $S$, e della densità dell'acqua $\rho$. Si consideri che, nello spazio compreso tra la provetta e le pareti del recipiente, tutto il liquido si muove con la stessa velocità $v$.
 
-**A2.3** Determinare il periodo delle piccole oscillazioni del tubo di prova all’interno del contenitore stretto.
+**A2.3** Determina il periodo delle piccole oscillazioni della provetta nel recipiente stretto.
 
 ### Problema 1B (4,0 punti)
 
 ![[IZhO-2018-Theory_eng_p2_f3.png]]
 
-Il circuito, mostrato nella figura, è composto da un condensatore con capacità $C = 100\ \mu\mathrm{F}$, un diodo ideale, una sorgente di tensione costante $U = 10{,}0\ \mathrm{V}$, tre resistori identici con resistenza $R = 10{,}0\ \mathrm{k\Omega}$ e un interruttore. Nel momento iniziale, il condensatore non è carico e l’interruttore è aperto. Quando l’interruttore viene chiuso, la corrente che attraversa il diodo dura per l’intervallo di tempo $\tau = 462\ \mathrm{ms}$, dopodiché si interrompe.
+Il circuito, mostrato nella figura, è costituito da un condensatore con capacità $C = 100\ \mu\mathrm{F}$, da un diodo ideale, da una sorgente di tensione costante $U = 10.0\ \mathrm{V}$, da tre resistori identici con resistenza $R = 10.0\ \mathrm{k\Omega}$ e da un interruttore. All'istante iniziale, il condensatore non è carico e l'interruttore è aperto. Quando l'interruttore viene chiuso, la corrente che attraversa il diodo scorre per l'intervallo di tempo $\tau = 462\ \mathrm{ms}$, dopodiché cessa.
 
-1. Calcolare la corrente che attraversa il diodo immediatamente dopo la chiusura dell’interruttore.
-2. Calcolare la carica totale che è passata attraverso il diodo.
+1. Determina la corrente che attraversa il diodo immediatamente dopo aver cortocircuitato l'interruttore.
+2. Determina la carica totale che è fluita attraverso il diodo.
 
 ### Problema 1C (3,0 punti)
 
 ![[IZhO-2018-Theory_eng_p2_f4.png]]
 
-Ai vertici del 17-gono regolare sono posizionate 17 lenti identiche. I centri ottici delle lenti si trovano esattamente nei vertici del poligono, e i piani di tutte le lenti sono perpendicolari a uno dei lati adiacenti alla rispettiva lente. Le lunghezze focali di tutte le lenti sono uguali a $F = 10$ sm e coincidono con la lunghezza del lato del 17-gono. Una delle lenti viene illuminata da un flusso luminoso parallelo diretto lungo il suo asse ottico; si verifica che uno dei raggi segue una traiettoria chiusa. Determinare il raggio del cerchio inscritto in questa traiettoria. Considerare due casi: tutte le lenti sono convergenti; tutte le lenti sono divergenti. Assumere che tutti gli angoli siano piccoli, così da rendere valida l’approssimazione $\sin\alpha \approx \tan\alpha \approx \alpha$.
+Ai vertici del 17-gono regolare si trovano 17 lenti identiche. I centri ottici delle lenti sono situati esattamente ai vertici del poligono; i piani di tutte le lenti sono perpendicolari a uno dei lati adiacenti alla lente. Le distanze focali delle lenti sono tutte uguali a $F = 10$ sm e coincidono con la lunghezza del lato del 17-gono. Una delle lenti è illuminata da un fascio luminoso parallelo diretto lungo il proprio asse ottico. Risulta che uno dei raggi ha una traiettoria chiusa. Determinare il raggio del cerchio inscritto in questa traiettoria. Si considerino due casi: tutte le lenti sono convergenti; tutte le lenti sono divergenti. Si considerino tutti gli angoli piccoli in modo che $\sin\alpha \approx \tan\alpha \approx \alpha$.
+
+**Topic:** [[Oscillations & Waves]], [[Circuits]], [[Geometric Optics]]
+**Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 
 
 
@@ -171,61 +175,65 @@ where $p_{vap}$ denotes the saturated vapor pressure at temperature $T$, $p_{vap
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Problema 2 (10,0 punti) – Fisica in montagna**
+**Problema 2 (10,0 punti) — Fisica in montagna**
 
 ![[IZhO-2018-Theory_eng_p3_f5.png]]
 
-L’atmosfera di un pianeta reale, come la Terra, presenta una struttura piuttosto complessa, data la grande varietà di processi e fenomeni coinvolti nella sua formazione. In questo problema considereremo due modelli semplificati dello strato inferiore dell’atmosfera, chiamato troposfera, che si estende fino a un’altitudine di 10-15 km sopra la superficie terrestre. Per comprendere la fisica di alcuni fenomeni, è sufficiente considerare l’atmosfera terrestre come costituita da un gas biatomico monocomponente la cui massa molare è $\mu_{air} = 28{,}9\cdot10^{-3}\ \mathrm{kg/mole}$.
+L'atmosfera di un vero pianeta, come la Terra, presenta una struttura piuttosto complessa, data la grande varietà di processi e fenomeni coinvolti nella sua formazione. In questo problema considereremo due modelli semplici dello strato inferiore dell'atmosfera, chiamato troposfera, che si estende fino a un'altitudine di 10-15 km sopra la superficie terrestre. Per comprendere la fisica di alcuni fenomeni, è sufficiente considerare l'atmosfera terrestre costituita da un gas biatomico monocomponente con massa molare $\mu_{air} = 28.9\cdot10^{-3}\ \mathrm{kg/mole}$.
 
 ### Parte 1. Atmosfera isoterma
 
-Lo strato più basso dell’atmosfera, vicino alla superficie terrestre, presenta una temperatura quasi costante, poiché viene riscaldato dal suolo. Pertanto, in questa parte assumiamo che la temperatura dell’atmosfera rimanga invariata lungo tutta la sua altitudine e sia uguale a $T_0 = 293\ \mathrm{K}$, mentre la pressione atmosferica alla superficie terrestre è $p_0 = 1{,}013\cdot10^{5}\ \mathrm{Pa}$. Si assume inoltre che l’accelerazione di gravità $g = 9{,}81\ \mathrm{m/s^2}$ sia indipendente dall’altitudine, poiché l’altezza totale dell’atmosfera è molto inferiore al raggio terrestre $R_E = 6400\ \mathrm{km}$. La costante universale dei gas è $R = 8{,}31\ \mathrm{J/(mole\cdot K)}$.
+Nell'atmosfera, lo strato più basso in prossimità della superficie ha una temperatura quasi costante, poiché viene riscaldato dalla superficie terrestre. Pertanto, in questa parte supponiamo che la temperatura dell'atmosfera rimanga costante su tutta la sua altezza e sia pari a $T_0 = 293\ \mathrm{K}$, e che la pressione dell'aria alla superficie terrestre sia $p_0 = 1.013\cdot10^{5}\ \mathrm{Pa}$. Si assuma che l'accelerazione di gravità $g = 9.81\ \mathrm{m/s^2}$ sia indipendente dall'altitudine sopra la superficie terrestre, poiché l'altezza totale dell'atmosfera è molto inferiore al raggio terrestre $R_E = 6400\ \mathrm{km}$. La costante dei gas universale è $R = 8.31\ \mathrm{J/(mole\cdot K)}$.
 
-**1.1** Trovare e calcolare la massa $M$ dell’atmosfera terrestre.
+**1.1** Trova e calcola la massa $M$ dell'atmosfera terrestre.
 
-**1.2** Trovare e calcolare la pressione atmosferica $p_H$ all’altitudine di $H = 1500\ \mathrm{m}$ sopra la superficie terrestre.
+**1.2** Trova e calcola la pressione dell'aria $p_H$ all'altitudine di $H = 1500\ \mathrm{m}$ sopra la superficie terrestre.
 
-Dal punto di vista fisico, la domanda interessante è quanto rapidamente l’atmosfera si riscalda con l’alternarsi del giorno e della notte. Dalle osservazioni spaziali è nota la cosiddetta costante solare $\alpha = 1367\ \mathrm{W/m^2}$, che rappresenta la potenza totale della radiazione solare nella regione dell’orbita terrestre, quando questa attraversa una superficie orientata perpendicolarmente al suo flusso.
+Dal punto di vista fisico, la questione interessante è quanto rapidamente l'atmosfera si riscaldi con il cambiamento tra giorno e notte. Dalle osservazioni dallo spazio si conosce la cosiddetta costante solare $\alpha = 1367\ \mathrm{W/m^2}$, che è la potenza totale della radiazione solare nella regione dell'orbita terrestre, passante attraverso un'unità di superficie orientata perpendicolarmente al suo flusso.
 
-**1.3** Stimare la quantità di calore $\delta Q$ necessaria per riscaldare l’atmosfera di un valore pari a $\Delta T = 1\ \mathrm{K}$.
+**1.3** Stimare la quantità di calore $\delta Q$ necessaria per riscaldare l'atmosfera di $\Delta T = 1\ \mathrm{K}$.
 
-**1.4** Trovare e calcolare l’intervallo di tempo $\tau$ durante il quale il Sole deve splendere per fornire alla Terra la quantità di calore $\delta Q$.
+**1.4** Trovare e calcolare l'intervallo di tempo $\tau$ necessario affinché il Sole splenda per fornire alla Terra la quantità di calore $\delta Q$.
 
 ### Parte 2. Atmosfera adiabatica
 
-La vera troposfera non è affatto isotermica e la temperatura dell’aria diminuisce con l’altitudine. A causa dei processi convettivi in corso, la troposfera può essere considerata praticamente adiabatica. Supponiamo che la temperatura e la pressione dell’aria alla superficie terrestre siano rispettivamente $T_0 = 293\ \mathrm{K}$ e $p_0 = 1{,}013\cdot10^{5}\ \mathrm{Pa}$. Consideriamo inoltre che l’accelerazione di gravità $g = 9{,}81\ \mathrm{m/s^2}$ sia indipendente dall’altitudine.
+La troposfera reale non è affatto isoterma e la temperatura dell'aria diminuisce con l'altitudine. A causa dei processi convettivi in costante flusso, la troposfera può essere considerata praticamente adiabatica. Siano $T_0 = 293\ \mathrm{K}$ e $p_0 = 1.013\cdot10^{5}\ \mathrm{Pa}$, rispettivamente, la temperatura e la pressione dell'aria alla superficie terrestre. Si consideri che l'accelerazione di gravità $g = 9.81\ \mathrm{m/s^2}$ sia ancora indipendente dall'altitudine sopra la superficie terrestre.
 
-**2.1** Trovare e calcolare la temperatura dell’aria $T_H$ all’altitudine di $H = 1500\ \mathrm{m}$ sopra la superficie terrestre.
+**2.1** Trova e calcola la temperatura dell'aria $T_H$ all'altitudine di $H = 1500\ \mathrm{m}$ sopra la superficie terrestre.
 
-**2.2** Trovare e calcolare la pressione dell’aria $p_H$ all’altitudine di $H = 1500\ \mathrm{m}$ sopra la superficie terrestre.
+**2.2** Trovare e calcolare la pressione dell'aria $p_H$ all'altitudine di $H = 1500\ \mathrm{m}$ sopra la superficie terrestre.
 
-Nel modello considerato, l’altezza della troposfera terrestre è determinata dal raggiungimento di una certa temperatura critica, raggiunta la quale altri processi fisici iniziano a svolgere un ruolo importante.
+Nel modello costruito, l'altezza della troposfera terrestre è determinata dal raggiungimento di una certa temperatura critica, alla quale altri processi fisici iniziano a svolgere un ruolo importante.
 
-**2.3** Stimare la differenza di altitudine $\Delta H_{atm}$ della troposfera terrestre durante il giorno e la notte, assumendo che la temperatura superficiale cambi nel corso di questo periodo di tempo di $\Delta T_{dn} = 20\ \mathrm{K}$.
+**2.3** Stimare la differenza di altezza $\Delta H_{atm}$ della troposfera terrestre di giorno e di notte, qualora la temperatura superficiale vari, nell'arco di questo intervallo di tempo, di $\Delta T_{dn} = 20\ \mathrm{K}$.
 
-Un alpinista inizia l’ascesa su una montagna piuttosto alta; ai piedi della montagna, la temperatura e la pressione atmosferica sono rispettivamente $T_0 = 293\ \mathrm{K}$ e $p_0 = 1{,}013\cdot10^{5}\ \mathrm{Pa}$. A un’altitudine di $H = 1500\ \mathrm{m}$, decide di fare una sosta per far bollire dell’acqua e si accorge che questa bolle più rapidamente del solito. Consulta il suo manuale di fisica e scopre che, alla temperatura $T_1 = 373\ \mathrm{K}$, la pressione del vapore acqueo saturo è pari a $p_1 = p_0 = 1{,}013\cdot10^{5}\ \mathrm{Pa}$, mentre alla temperatura $T_2 = 365\ \mathrm{K}$ questa pressione scende a $p_2 = 0{,}757\cdot10^{5}\ \mathrm{Pa}$.
+Un alpinista inizia a scalare una montagna piuttosto alta; ai suoi piedi, la temperatura e la pressione atmosferica sono uguali a $T_0 = 293\ \mathrm{K}$ e $p_0 = 1.013\cdot10^{5}\ \mathrm{Pa}$. All'altitudine di $H = 1500\ \mathrm{m}$, decide di fare una sosta per far bollire un po' d'acqua e scopre che l'acqua bolle più rapidamente del solito. Apre il manuale di fisica disponibile in quel momento e scopre che, a una temperatura di $T_1 = 373\ \mathrm{K}$, la pressione del vapore saturo dell'acqua è $p_1 = p_0 = 1.013\cdot10^{5}\ \mathrm{Pa}$, mentre a una temperatura di $T_2 = 365\ \mathrm{K}$ è uguale a $p_2 = 0.757\cdot10^{5}\ \mathrm{Pa}$.
 
-**2.4** Trovare e calcolare la temperatura di ebollizione dell’acqua all’altitudine di $H = 1500\ \mathrm{m}$.
+**2.4** Trova e calcola la temperatura di ebollizione dell'acqua all'altitudine di $H = 1500\ \mathrm{m}$.
 
-Dopo aver ripreso l’ascesa, l’alpinista nota che a una certa altitudine compare la neve e che per proseguire è necessario utilizzare attrezzature speciali.
+Dopo aver ripreso l'arrampicata, l'alpinista scopre che a una certa altitudine compare la neve e che per proseguire occorre un'attrezzatura speciale.
 
-**2.5** Trovare e calcolare l’altitudine $h_0$ alla quale l’alpinista ha osservato la comparsa della neve sulla montagna.
+**2.5** Trovare e calcolare l'altitudine $h_0$ a cui l'alpinista ha notato la comparsa di una copertura nevosa sulla montagna.
 
-L’alpinista ricorda di aver parlato con i locali prima dell’inizio dell’ascesa; questi gli avevano detto che la neve scompare completamente dalla montagna quando la temperatura supera i $310\ \mathrm{K}$ ai piedi della stessa.
+L'alpinista ricordò la conversazione con gli abitanti del luogo poco prima di arrampicarsi; durante tale conversazione gli fu detto che, a temperature pari a $T > 310\ \mathrm{K}$ ai piedi della montagna, il manto nevoso scompare del tutto dalla montagna.
 
-**2.6** Trovare e calcolare l’altezza $H_0$ della montagna su cui l’alpinista sta salendo.
+**2.6** Trova e calcola l'altezza $H_0$ della montagna sulla quale il alpinista sale.
 
-Essendo salito ancora più in alto lungo il pendio della montagna, fino ad una certa altitudine $H'$, l’alpinista nota l’apparizione di nebbia. Guardandosi intorno, si rende conto che non ci sono nuvole e che non soffia vento. Sa che la massa molare dell’acqua è $\mu_{H_2O} = 18{,}0\cdot10^{-3}\ \mathrm{kg/mole}$, e secondo le previsioni meteorologiche, l’umidità relativa ai piedi della montagna era pari a $\varphi = 0{,}15$. Nel manuale di fisica trova una formula per la pressione del vapore acqueo saturo nell’intervallo di temperature $T \in (250, 300)\ \mathrm{K}$, che ha la seguente forma
+Essendosi inerpicato ancora più in alto lungo il versante della montagna fino a raggiungere una certa altitudine $H'$, l'alpinista nota la comparsa della nebbia. Guardandosi intorno, si rende conto che non ci sono nuvole e che non c'è vento. L'alpinista sa che la massa molare dell'acqua è $\mu_{H_2O} = 18.0\cdot10^{-3}\ \mathrm{kg/mole}$ e, secondo le previsioni meteorologiche, l'umidità relativa ai piedi della montagna era pari a $\varphi = 0{,}15$. Nel manuale di fisica, trova una formula per la pressione del vapore acqueo saturo nell'intervallo di temperature $T \in (250, 300)\ \mathrm{K}$, la quale ha la seguente forma
 
 $$\ln\frac{p_{vap}}{p_{vap0}} = a + b\ln\frac{T}{T_0},$$
 
-dove $p_{vap}$ indica la pressione di vapore saturo alla temperatura $T$, $p_{vap0}$ rappresenta la pressione di vapore saturo alla temperatura $T_0$, $a = 3{,}63\cdot10^{-2}$, $b = 18{,}2$ sono costanti. Nei calcoli si consideri che il vapore acqueo sia sempre in equilibrio termodinamico con l’aria circostante.
+dove $p_{vap}$ denota la pressione di vapore saturo alla temperatura $T$, $p_{vap0}$ indica la pressione di vapore saturo alla temperatura $T_0$, $a = 3.63\cdot10^{-2}$ e $b = 18.2$ sono costanti. Nei calcoli, si consideri che il vapore acqueo è sempre in equilibrio termodinamico con l'aria circostante.
 
-**2.7** Trovare e calcolare l’altitudine $H'$.
+**2.7** Trova e calcola l'altitudine $H'$.
 
-**2.8** Trovare e calcolare l’umidità relativa minima $\varphi_{min}$ ai piedi della montagna, tale da garantire che la nebbia venga ancora osservata in qualche punto del pendio.
+**2.8** Trovare e calcolare l'umidità dell'aria minima $\varphi_{min}$ ai piedi della montagna tale che da qualche parte sul versante montuoso si osservi ancora la nebbia.
 
-> **Suggerimento matematico.** Potrebbe essere necessario conoscere il seguente integrale: $\displaystyle\int\frac{dx}{ax+b} = \frac{1}{a}\ln|ax+b|$.
+> **Suggerimento matematico.** Potrebbe esserti necessaria la conoscenza del seguente integrale $\displaystyle\int\frac{dx}{ax+b} = \frac{1}{a}\ln|ax+b|$.
+
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 
 
 
@@ -315,75 +323,79 @@ In his own experiment A. Fizeau obtained $\Delta N = 0.230$ at $L = 1.49\ \mathr
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Problema 3 (10,0 punti) – Ottica dei mezzi in movimento**
+**Problema 3 (10,0 punti) — Ottica dei mezzi in movimento**
 
 ### Parte 1. Vettori quadridimensionali
 
 ![[IZhO-2018-Theory_eng_p5_f6.png]]
 
-Si considerino due sistemi di riferimento inerziali $S$ e $S'$, di cui il secondo si muove con una velocità $V$ rispetto al primo, come mostrato nella figura. Si assume che i punti di origine $O$ e $O'$ coincidano nel momento iniziale $t = t' = 0$, secondo gli orologi di entrambi i sistemi di riferimento. È noto che la trasformazione di Lorentz delle coordinate spazio-temporali $(x', y', z', ct')$ di qualsiasi evento nel sistema di riferimento $S'$ nelle coordinate spazio-temporali $(x, y, z, ct)$ dello stesso evento nel sistema di riferimento $S$ ha la seguente forma
+Si considerino due sistemi di riferimento inerziali $S$ e $S'$, di cui il secondo si muove rispetto al primo con velocità $V$, come mostrato nella figura. Si assume che gli origini $O$ e $O'$ coincidano all'istante iniziale $t = t' = 0$ secondo gli orologi di entrambi i sistemi di riferimento. È noto che la trasformazione di Lorentz delle coordinate spaziotemporali $(x', y', z', ct')$ di qualsiasi evento nel sistema di riferimento $S'$ nelle coordinate spaziotemporali $(x, y, z, ct)$ dello stesso evento nel sistema di riferimento $S$ ha la seguente forma
 
 $$x = \frac{x' + (V/c)\,ct'}{\sqrt{1 - V^2/c^2}}, \qquad y = y', \qquad z = z', \qquad ct = \frac{ct' + (V/c)\,x'}{\sqrt{1 - V^2/c^2}},$$
 
-dove $c = 2{,}9979$ m/s è la velocità della luce.
-<!-- Kepler: il valore di $c$ è riportato esattamente come stampato nel PDF (manca la potenza di 10). -->
+dove $c = 2.9979$ m/s è la velocità della luce.
+<!-- Kepler: valore di c riportato esattamente come stampato nel PDF (manca la potenza di 10). -->
 
-Nelle formule della trasformazione di Lorentz, le coordinate spaziali e il tempo vengono intenzionalmente resi della stessa dimensione, in modo che insieme costituiscano i componenti del cosiddetto 4-vettore. È noto che tutti i componenti dei 4-vettori vengono trasformati nello stesso modo al passaggio da un sistema di riferimento all’altro. In particolare, la quantità di moto e l’energia costituiscono i componenti di questo 4-vettore.
+Nelle formule della trasformazione di Lorentz, le coordinate spaziali e il tempo vengono deliberatamente portati alla stessa dimensione, poiché insieme costituiscono le componenti del cosiddetto quadrivettore. È noto che tutte le componenti dei quadrivettori si trasformano nello stesso modo nel passaggio da un sistema di riferimento inerziale all'altro. In particolare, la quantità di moto e l'energia costituiscono le componenti del quadrivettore.
 
-Supponiamo che un oggetto si muova nel sistema di riferimento $S$ in modo tale da avere un’energia totale $E$ e componenti della quantità di moto $p_x, p_y, p_z$ rispettivamente sugli assi coordinati $OX$, $OY$ e $OZ$.
+Si supponga che un oggetto si muova nel sistema di riferimento $S$ in modo tale da avere l'energia totale $E$ e le proiezioni della quantità di moto $p_x, p_y, p_z$ sugli assi coordinati $OX$, $OY$ e $OZ$, rispettivamente.
 
-**1.1** Scrivere la trasformazione dell’energia e della quantità di moto dell’oggetto dal sistema di riferimento $S$ al sistema di riferimento $S’$.
+**1.1** Scrivi la trasformazione dell'energia e della quantità di moto dell'oggetto dal sistema di riferimento $S$ al sistema di riferimento $S'$.
 
-Supponiamo che un oggetto di massa a riposo $m$ si muova nel sistema di riferimento $S$ in modo tale da avere un’energia totale $E$ e una quantità di moto $p$. Quando l’energia e la quantità di moto vengono convertiti da un sistema di riferimento all’altro, il valore $E^2 - p^2c^2 = inv$ rimane invariante.
+Supponiamo che un oggetto di massa a riposo $m$ si muova nel sistema di riferimento $S$ in modo tale da avere l'energia totale $E$ e la quantità di moto $p$. Quando si convertono la sua energia e la sua quantità di moto da un sistema di riferimento all'altro, il valore $E^2 - p^2c^2 = inv$ rimane invariante.
 
-**1.2** Esprimere $inv$ in termini di $m$ e $c$.
+**1.2** Esprimi $inv$ in funzione di $m$ e $c$.
 
-### Parte 2. Effetto Doppler e aberrazione ottica
+### Parte 2. Effetto Doppler e aberrazione della luce
 
-Si supponga che un’onda elettromagnetica (OEM) piana si propaghi nel piano $XY$ del sistema di riferimento $S$, con una frequenza $\omega$ e formando un angolo $\varphi$ con l’asse $OX$.
+Si lasci che un'onda elettromagnetica planare (EMW) si propaghi nel piano $XY$ del sistema di riferimento $S$ in modo che abbia la frequenza $\omega$ e formi l'angolo $\varphi$ con l'asse $OX$.
 
-**2.1** Trovare la frequenza $\omega'$ dell’onda elettromagnetica osservata da un osservatore nel sistema di riferimento $S’$.
+**2.1** Determina la frequenza $\omega'$ delle onde elettromagnetiche registrata da un osservatore nel sistema di riferimento $S'$.
 
-**2.2** Determinare l’angolo $\varphi'$ che l’onda elettromagnetica forma con l’asse $O'X'$ nel sistema di riferimento $S'$.
+**2.2** Determina l'angolo $\varphi'$ che l'EMW forma con l'asse $O'X'$ nel sistema di riferimento $S'$.
 
-Le osservazioni astronomiche hanno dimostrato che la posizione di una stella massiccia appena scoperta, chiamata $X$, sulla sfera celeste (cioè rispetto ad oggetti molto lontani) non rimane costante nel corso dell’anno. Si muove lungo un’ellisse il cui rapporto degli assi è 0,900. La latitudine eclittica di una stella è l’angolo tra la direzione verso di essa e il piano dell’eclittica, che si può assumere coincida con il piano dell’orbita terrestre attorno al Sole.
+Le osservazioni astronomiche hanno dimostrato che la posizione di una stella massiccia di nuova scoperta, $X$, sulla sfera celeste (ossia rispetto a oggetti molto distanti) non rimane costante nel corso dell'anno. La stella si muove lungo un'ellisse con rapporto assiale 0,900. La latitudine eclittica di una stella è l'angolo tra la direzione che conduce alla stella e il piano dell'eclittica, il quale può essere considerato coincidente con il piano dell'orbita terrestre attorno al Sole.
 
-**2.3** Determinare la latitudine eclittica $\delta$ della stella $X$ e calcolarla in gradi d’arco.
+**2.3** Determina la latitudine eclittica $\delta$ della stella $X$ e valutala in gradi d'arco.
 
-L’osservazione dello spettro di emissione della stella $X$ ha rivelato che tutte le frequenze presenti nello spettro sono spostate verso il rosso. La deviazione relativa di frequenza è pari a $(\Delta\omega/\omega)_0 = 9{,}9945\cdot10^{-3}$. È stato inoltre stabilito che la velocità di recessione della stella $X$ rispetto al Sole è uguale a $v_x = \frac{1}{100}c$.
+L'osservazione dello spettro di emissione della stella $X$ ha mostrato che tutte le frequenze presenti nel suo spettro sono spostate verso il rosso. La deviazione relativa di frequenza è $(\Delta\omega/\omega)_0 = 9.9945\cdot10^{-3}$. È stato stabilito in modo indipendente che la velocità di recessione della stella $X$ rispetto al Sole è pari a $v_x = \frac{1}{100}c$.
 
-**2.4** Trovare e calcolare la velocità di fuga $v_{II}$ alla superficie della stella $X$.
+**2.4** Trovare e valutare la velocità di fuga $v_{II}$ alla superficie della stella $X$.
 
 ### Parte 3. Luce in un mezzo in movimento
 
-Consideriamo gli stessi due sistemi di riferimento utilizzati nella Parte 1. Supponiamo che un oggetto si muova nel piano $X'Y'$ del sistema di riferimento $S'$ in modo tale che le proiezioni della sua velocità sugli assi $O'X'$ e $O'Y'$ siano rispettivamente uguali a $u_x'$ e $u_y'$.
+Si considerino gli stessi due sistemi di riferimento della Parte 1. Si supponga che un oggetto si muova nel piano $X'Y'$ del sistema di riferimento $S'$ in modo che le proiezioni della sua velocità sull'asse $O'X'$ e sull'asse $O'Y'$ siano rispettivamente uguali a $u_x'$ e $u_y'$.
 
-**3.1** Determinare le proiezioni della velocità dell’oggetto, $u_x$, sull’asse $OX$ e $u_y$ sull’asse $OY$, nel sistema di riferimento $S$.
+**3.1** Determinare le proiezioni della velocità dell'oggetto $u_x$ sull'asse $OX$ e di $u_y$ sull'asse $OY$ nel sistema di riferimento $S$.
 
 ![[IZhO-2018-Theory_eng_p6_f8.png]]
 
-Si consideri un flusso d’acqua che si muove alla velocità $V$ rispetto al fondo del recipiente. Un’onda elettromagnetica piana incide sulla superficie dell’acqua formando un angolo $\alpha$ rispetto alla normale nel sistema di riferimento del laboratorio. Un rilevatore è fissato sul fondo del recipiente; si sa che l’indice di rifrazione dell’acqua è $n$.
+Si consideri un flusso d'acqua che si muove alla velocità di $V$ rispetto al fondo del recipiente. Un'onda elettromagnetica piana incide sulla superficie dell'acqua formando, nel sistema di riferimento del laboratorio, un angolo di $\alpha$ rispetto alla normale. Un rivelatore è fissato sul fondo del recipiente. È noto che l'indice di rifrazione dell'acqua è $n$.
 
-Se la velocità dell’acqua $V \ll c$, l’espressione per il seno dell’angolo $\beta$, sotto cui il rilevatore registra la direzione di propagazione dell’onda, assume la seguente forma:
+Se la velocità dell'acqua è $V \ll c$, l'espressione per il seno dell'angolo $\beta$ al quale il rilevatore registra la direzione di propagazione delle onde elettromagnetiche assume la forma:
 
 $$\sin\beta = A_1 + B_1V.$$
 
-**3.2** Determinare $A_1$ e $B_1$ ed esprimerli in termini di $\alpha$ e $n$.
+**3.2** Trova $A_1$ e $B_1$ ed esprimili in funzione di $\alpha$ e $n$.
 
-Se la velocità dell’acqua $V \ll c$, l’espressione per la velocità $v_m$ della luce nel sistema di riferimento del laboratorio si scrive
+Se la velocità dell'acqua è $V \ll c$, l'espressione per la velocità $v_m$ della propagazione della luce nel sistema di riferimento di laboratorio si ottiene come
 
 $$v_m = A_2 + B_2V.$$
 
-**3.3** Determinare i valori di $A_2$ e $B_2$ ed esprimerli in termini di $\beta$, $n$ e $c$.
+**3.3** Determina $A_2$ e $B_2$ ed esprimili in funzione di $\beta$, $n$, $c$.
 
 ![[IZhO-2018-Theory_eng_p6_f7.png]]
 
-Nel 1860, A. Fizeau condusse il seguente esperimento. Un fascio monocromatico la cui lunghezza d’onda è $\lambda$ proviene dalla sorgente $A$ e colpisce una lastra semitrasparente $B$, dove viene diviso in due fasci coerenti. Il primo fascio, dopo essere stato riflesso dalla lastra $B$, segue il percorso $BKDEB$ (dove $K$, $D$ ed $E$ sono gli specchi), mentre il secondo fascio, passando attraverso la lastra $B$, segue il percorso $BEDKB$. Il primo fascio, tornando alla lastra $B$, ne viene parzialmente riflesso e raggiunge l’interferometro $F$. Il secondo fascio, tornando alla lastra $B$, la attraversa in parte e raggiunge l’interferometro $F$. I due fasci che interferiscono percorrono la stessa distanza nel sistema di riferimento del laboratorio, compresi i tratti $BE$ e $KD$ nei quali l’acqua scorre con velocità $v$. La distanza totale percorsa da ciascun fascio in acqua, nel sistema di riferimento del laboratorio, è uguale a $2L$.
+Nel 1860 A. Fizeau allestì il seguente esperimento. Un fascio monocromatico con lunghezza d'onda $\lambda$ esce dalla sorgente $A$ e incide sulla lastra semitrasparente $B$, dove viene diviso in due fasci coerenti. Il primo fascio, essendo riflesso dalla lastra $B$, percorre il tragitto $BKDEB$ ($K$, $D$ e $E$ sono gli specchi), mentre il secondo fascio, passando attraverso la lastra $B$, percorre il tragitto $BEDKB$. Il primo fascio, quando ritorna sulla lastra $B$, viene in parte riflesso da essa e raggiunge l'interferometro $F$. Il secondo fascio, quando ritorna sulla lastra $B$, la attraversa in parte e raggiunge l'interferometro $F$. Entrambi i fasci interferenti percorrono la stessa distanza nel sistema di riferimento del laboratorio, comprese le sezioni $BE$ e $KD$ in cui l'acqua scorre con la velocità $v$. La distanza totale percorsa da ciascun fascio nell'acqua, nel sistema di riferimento del laboratorio, è pari a $2L$.
 
-**3.4** Determinare il numero di bande $\Delta N$ per cui si sposta la figura d’interferenza quando la velocità del liquido cambia da 0 a $v$, ed esprimerlo in termini di $L$, $n$, $v$, $c$ e $\lambda$.
+**3.4** Determina il numero di bande $\Delta N$ di cui si sposta il pattern di interferenza quando la velocità del liquido varia da 0 a $v$, ed esprimi tale numero in funzione di $L$, $n$, $v$, $c$ e $\lambda$.
 
-Nel proprio esperimento, A. Fizeau ottenne $\Delta N = 0{,}230$ con $L = 1{,}49\ \mathrm{m}$, $v = 7{,}06\ \mathrm{m/s}$ e $\lambda = 536\ \mathrm{nm}$.
+Nel suo stesso esperimento, A. Fizeau ottenne $\Delta N = 0.230$ a $L = 1.49\ \mathrm{m}$, $v = 7.06\ \mathrm{m/s}$ e $\lambda = 536\ \mathrm{nm}$.
 
-**3.5** Calcolare l’indice di rifrazione dell’acqua $n$ nell’esperimento di Fizeau.
+**3.5** Valuta l'indice di rifrazione dell'acqua $n$ nell'esperimento di Fizeau.
 
-> **Suggerimento matematico.** Potrebbe essere necessario conoscere la seguente approssimazione: $(1 + x)^{\alpha} \approx 1 + \alpha x$, quando $x \ll 1$.
+> **Suggerimento matematico.** Potrebbe essere necessario conoscere la seguente uguaglianza approssimata: $(1 + x)^{\alpha} \approx 1 + \alpha x$, a $x \ll 1$.
+
+**Topic:** [[Special Relativity]], [[Wave Optics]]
+**Metodi:** [[Lorentz Transformation (metodo)|Lorentz Transformation]], [[Snell's Law (metodo)|Snell's Law]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]

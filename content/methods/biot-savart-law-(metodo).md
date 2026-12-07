@@ -5,8 +5,6 @@ concept_id: method_biot-savart_law
 tags:
   - graph/method
 ---
-<img class="concept-icon" src="../static/concept-icons/biot-savart-law-metodo.svg" alt="" loading="lazy">
-
 
 
 *Method* — **142** problemi/quesiti.

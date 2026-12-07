@@ -5,8 +5,6 @@ concept_id: method_calculus-integration
 tags:
   - graph/method
 ---
-<img class="concept-icon" src="../static/concept-icons/calculus-integration-metodo.svg" alt="" loading="lazy">
-
 
 
 *Method* — **673** problemi/quesiti.

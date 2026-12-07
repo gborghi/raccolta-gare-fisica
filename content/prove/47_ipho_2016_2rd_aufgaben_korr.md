@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2016 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Onde e Oscillazioni,object/magnet,object/electron"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2016 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Onde e Oscillazioni,object/magnet,object/electron,topic/magnetism,topic/electromagnetism,topic/special-relativity"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -119,58 +119,17 @@ separately from one another. (11 pts.)
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Problema 1 Particelle accelerate (14+16 punti)**
-Gli acceleratori di particelle vengono utilizzati in fisica, ma anche in altri campi, per una vasta gamma di scopi. Oltre a indagare la struttura della materia, trovano applicazione, ad esempio, in medicina. In questo problema verranno studiati due tipi di acceleratori di particelle.
+Problema 1 Particelle accelerate (14+16 punti) Gli acceleratori di particelle sono utilizzati in fisica, ma anche in altri campi, per una vasta gamma di scopi. Oltre a indagare la struttura della materia, trovano applicazione, ad esempio, in medicina. In questo problema si devono studiare due tipi di acceleratori di particelle. 1.1 Ciclotrone L'idea del ciclotrone ebbe origine dal fisico americano Ernest O. Lawrence, a cui fu conferito il Premio Nobel per la Fisica nel 1939 per tale invenzione. Fino agli anni '50, questo tipo di acceleratore di particelle era "il frantumatore di atomi più potente al mondo". Un ciclotrone è costituito da due elettrodi cavi semicircolari inseriti in un campo magnetico omogeneo di densità di flusso $B$, orientato perpendicolarmente agli elettrodi. Tra gli elettrodi vi è un intervallo molto stretto, attraverso il quale viene applicata una tensione ad alta frequenza della forma $U(t) = U_0 \sin(\omega t)$. Qui $U_0$ denota l'ampiezza e $\omega$ la frequenza angolare della tensione. Il tempo è indicato con $t$. Le particelle cariche vengono introdotte al centro dell'insieme. La frequenza della tensione è impostata in modo che le particelle vengano accelerate ogni volta che attraversano l'intervallo. Di conseguenza, si muovono approssimativamente lungo una traiettoria a spirale verso l'esterno, finché, dopo molte rivoluzioni, raggiungono il bordo dell'insieme, dove lasciano il ciclotrone (cfr. Fig. 1). Magnete Magnete $\vec{B}$ U Figura 1: Schizzo non in scala di un ciclotrone. Non è mostrata la camera a vuoto che racchiude gli elettrodi. Nel seguito, si consideri un ciclotrone come quello sviluppato da E.O. Lawrence a Berkeley alla fine degli anni '30. Gli elettrodi del ciclotrone avevano un raggio di $R = 0{,}76\ \text{m}$ e la densità di flusso magnetico, che si può supporre costante sull'intera sezione trasversale del ciclotrone, era $B = 0{,}71\ \text{T}$. Nel ciclotrone venivano accelerate protoni con carica $e = 1{,}602\cdot10^{-19}\ \text{As}$ e massa $m = 1{,}673\cdot10^{-27}\ \text{kg}$. L'ampiezza della tensione ad alta frequenza era $U_0 = 87\ \text{kV}$. Nella trattazione, si trascurino gli effetti relativistici. 1.a) Ricavare un'espressione per la frequenza angolare $\omega$ necessaria per accelerare i protoni e fornire il valore della frequenza angolare. (3 punti) 1.b) Determinare l'energia cinetica nonché la velocità dei protoni al momento in cui lasciano il ciclotrone e valutare in che misura sia lecito trascurare gli effetti relativistici. (3 punti) 1.c) Calcolare il numero minimo di rivoluzioni compiute da un protone nel ciclotrone prima di uscire, nonché il tempo che il protone trascorre all'interno del ciclotrone. (3 punti) Se, invece dei protoni, vengono accelerati elettroni con massa $m_e = 9{,}109\cdot10^{-31}\ \text{kg}$, si raggiungono molto più rapidamente regimi in cui gli effetti relativistici svolgono un ruolo. 1.d) Si considerino elettroni che siano stati accelerati fino all'energia cinetica determinata nel problema 1.b) e si dimostri che la loro velocità è molto prossima alla velocità della luce. (3 punti) A queste velocità molto elevate bisogna tenere conto dell'aumento relativistico della massa degli elettroni; ciò fa sì che, nel ciclotrone, la velocità degli elettroni non aumenti più, ad ogni rivoluzione, dell'entità richiesta per essere nuovamente accelerati alla rivoluzione successiva. Un modo per aggirare questo problema è far crescere il campo magnetico verso l'esterno a una frequenza di alta tensione fissa. 1.e) Si ricavi un'espressione per la dipendenza, da distanza $r$ dal centro del ciclotrone, della densità di flusso magnetico necessaria a tale scopo. (2 punti) 1.2 Betatrone Il betatrone è, in un certo senso, una ulteriore evoluzione del ciclotrone, in cui l'accelerazione delle particelle avviene non tramite un'alta tensione applicata ma mediante la variazione temporale del campo magnetico. Nel seguito si studierà il moto in un campo di questo tipo. Si consideri un elettrone che si muove in un campo magnetico a simmetria cilindrica. Pertanto, il modulo $B = |\vec{B}|$ della densità di flusso magnetico dipende solo dal tempo $t$, dalla coordinata $z$ e dalla distanza $r$ dall'asse $z$, ma non dall'angolo $\theta$ (cfr. Fig. 2). Nel piano con $z = 0$, si supponga che il campo magnetico sia orientato nella direzione $z$. In questo piano, quindi, gli elettroni si muovono su un'orbita circolare. Nel disegno, il raggio dell'orbita circolare relativo all'elettrone in esame è indicato con $R$. Per accelerare l'elettrone su questa orbita circolare, si fa variare la densità di flusso magnetico. Si indichi con $\Delta\vec{B}$ la variazione della densità di flusso magnetico in un piccolo intervallo di tempo $\Delta t$. Grazie alla variazione temporale del campo magnetico, l'elettrone può essere accelerato su questa orbita circolare fino a energie molto elevate. Per semplificare i calcoli, qui si può anche lavorare in modo non relativistico. z R $\theta$ $\vec{B}$ Figura 2: Disegno dello sviluppo delle linee di campo magnetico nel betatrone, con l'orbita circolare dell'elettrone a $z = 0$. 1.f) Si ricavi una relazione tra la variazione $\Delta B$ del modulo della densità di flusso magnetico $B$ sull'orbita circolare, cioè in $z = 0$ e $r = R$, e la variazione $\Delta\Phi$ del flusso magnetico attraverso l'area delimitata dall'orbita circolare, che è necessaria affinché l'elettrone rimanga sull'orbita circolare mentre viene accelerato. (5 punti) Si supponga che la componente $z$ del campo magnetico vicino all'orbita circolare possa essere espressa nella forma $$B_z(\vec{r}) = B_0 \left(\frac{R}{r}\right)^n$$ con una costante $n \in \mathbb{R}$. Qui $B_0$ denota la densità di flusso magnetico sull'orbita circolare. La componente $z$ della densità di flusso, in questo caso, dipende quindi solo dalla distanza dall'asse $z$. 1.g) Determinare per quali valori di $n$ l'orbita circolare è stabile sia sotto piccole perturbazioni radiali sia sotto piccole perturbazioni verticali. Si supponga che la velocità dell'elettrone non cambi sotto la perturbazione dell'orbita e che le perturbazioni possano essere studiate separatamente l'una dall'altra. (11 punti)
 
-1.1 Ciclotrone
-L'idea del ciclotrone risale al fisico americano Ernest O. Lawrence, che ne ricevette il premio Nobel per la Fisica nel 1939. Fino agli anni Cinquanta, questo tipo di acceleratore di particelle era "il più potente macchina per schiacciare atomi al mondo".
-
-Un ciclotrone è costituito da due elettrodi cavi semicircolari in un campo magnetico omogeneo di densità del flusso $B$, orientato perpendicolarmente agli elettrodi. Tra gli elettrodi è presente un sottile spazio attraverso il quale viene applicata una tensione ad alta frequenza della forma
-$U(t) = U_0 \sin(\omega t)$. Qui $U_0$ indica l'ampiezza e $\omega$ la frequenza angolare della tensione. Il tempo è indicato con $t$.
-
-Le particelle cariche vengono introdotte nel centro dell'impalcatura. La frequenza della tensione viene regolata in modo che le particelle siano accelerate ogni volta che attraversano lo spazio.
-Di conseguenza, esse si muovono approssimativamente lungo un percorso a spirale verso l'esterno, fino a quando dopo numerose rivoluzioni raggiungono il bordo dell'impalcatura, dove escono dal ciclotrone (cfr. Figura 1).
-
-Magnet
-Magnet
-$\vec{B}$
-U
-Figura 1: Schizzo non in scala di un ciclotrone. La camera a vuoto che racchiude gli elettrodi non è rappresentata.
-Nel seguito, si consideri un ciclotrone come quello sviluppato da E.O. Lawrence a Berkeley alla fine degli anni trenta. Gli elettrodi del ciclotrone avevano un raggio di $R = 0{,}76\ \text{m}$ e la densità del flusso magnetico, che può essere assunta costante su tutta la sezione trasversale del ciclotrone, era di $B = 0{,}71\ \text{T}$. Nel ciclotrone venivano accelerati protoni con una carica di $e = 1{,}602\cdot10^{-19}\ \text{As}$ e una massa di $m = 1{,}673\cdot10^{-27}\ \text{kg}$. L'ampiezza della tensione ad alta frequenza era di $U_0 = 87\ \text{kV}$. Trascurare gli effetti relativistici nel trattamento.
-
-1.a) Derivare un'espressione per la frequenza angolare $\omega$ necessaria per accelerare i protoni e fornire il valore della frequenza angolare. (3 punti)
-1.b) Determinare l'energia cinetica e la velocità dei protoni quando lasciano il ciclotrone, e valutare in che misura è lecito trascurare gli effetti relativistici. (3 punti)
-1.c) Calcolare il numero minimo di rivoluzioni compiute da un protone nel ciclotrone prima dell'uscita, e anche il tempo trascorso all'interno del ciclotrone. (3 punti)
-Se invece dei protoni si accelerano elettroni con una massa di $m_e = 9{,}109\cdot10^{-31}\ \text{kg}$, si raggiungono regimi in cui gli effetti relativistici giocano un ruolo molto più rapidamente.
-
-1.d) Considerare elettroni che sono stati accelerati fino all'energia cinetica determinata nel problema 1.b) e dimostrare che la loro velocità è molto vicina a quella della luce. (3 punti)
-A queste velocità estremamente elevate, deve essere considerato l'aumento della massa relativistica degli elettroni, il che porta al fatto che la velocità degli elettroni nel ciclotrone non aumenta di nuovo dell'entità richiesta in ogni rivoluzione per essere nuovamente accelerati nella successiva. Una possibile soluzione a questo problema consiste nel far crescere il campo magnetico in modo più intenso verso l'esterno, mantenendo una frequenza fissa della tensione ad alta intensità.
-1.e) Derivare un'espressione per la dipendenza della densità di flusso magnetico necessaria da questa distanza $r$ dal centro del ciclotrone. (2 punti)
-
-1.2 Betatrone
-Il betatrone è in un certo senso una evoluzione del ciclotrone, nel quale l'accelerazione delle particelle avviene non tramite una tensione elevata applicata, ma attraverso la variazione temporale del campo magnetico. Nella seguente parte si studia il moto in un tale campo.
-
-Si consideri un elettrone in movimento in un campo magnetico con simmetria cilindrica. L'intensità $B = |\vec{B}|$ della densità di flusso magnetico dipende quindi soltanto dal tempo $t$, dalla coordinata $z$ e dalla distanza $r$ dall'asse $z$, ma non dall'angolo $\theta$ (cfr. Figura 2). Nel piano con $z = 0$, il campo magnetico è orientato nella direzione $z$. In questo piano gli elettroni si muovono quindi su un'orbita circolare. Il raggio dell'orbita circolare per l'elettrone in esame è indicato con $R$ nel disegno.
-
-Per accelerare l'elettrone su tale orbita circolare, si varia la densità di flusso magnetico. Sia $\Delta\vec{B}$ la variazione della densità di flusso magnetico in un breve intervallo temporale $\Delta t$. Grazie alla variazione temporale del campo, l'elettrone può essere accelerato sull'orbita circolare fino a energie molto elevate.
-
-Per semplificare i calcoli si può anche procedere in modo non relativistico qui.
-
-z
-R
-$\theta$
-$\vec{B}$
-Figura 2: Schizzo del tracciato delle linee di campo nel betatrone con l'orbita circolare dell'elettrone in $z = 0$.
-1.f) Derivare una relazione tra la variazione $\Delta B$ dell'intensità del campo magnetico $B$ sull'orbita circolare, ovvero nei punti $z = 0$ e $r = R$, e la variazione $\Delta\Phi$ del flusso magnetico attraverso l'area racchiusa dall'orbita circolare, necessaria affinché l'elettrone rimanga sull'orbita circolare durante l'accelerazione. (5 punti)
-
-Si assuma che la componente $z$ del campo magnetico nelle vicinanze dell'orbita circolare possa essere espressa nella forma
-$$B_z(\vec{r}) = B_0 \left(\frac{R}{r}\right)^n$$ con una costante $n \in \mathbb{R}$. Qui $B_0$ indica l'intensità del campo magnetico sull'orbita circolare. La componente $z$ dell'intensità del campo magnetico in questo caso dipende quindi soltanto dalla distanza dall'asse $z$.
-
-1.g) Determinare per quali valori di $n$ l'orbita circolare è stabile sia a piccole perturbazioni radiali che a piccole perturbazioni verticali. Si assuma che la velocità dell'elettrone non cambi sotto le perturbazioni orbitali e che le perturbazioni possano essere studiate separatamente l'una dall'altra. (11 punti)
+**Topic:** [[Magnetism]], [[Electromagnetism]], [[Special Relativity]]
+**Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Differential Equations (metodo)|Differential Equations]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Magnet (object)|Magnet]], [[Electron (object)|Electron]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1Gn8ncSEVyFGCg5XLird4SOMgfC6UWhsg/view)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2016 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Onde e Oscillazioni,object/disk,object/cylinder"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2016 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Onde e Oscillazioni,object/disk,object/cylinder,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -232,37 +191,17 @@ water inlet point, and that neglecting these contributions was therefore permiss
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 2 Disco galleggiante (30 punti)
-(Idea: Fabian Bühler)
+Problema 2 Disco galleggiante (30 punti) (Idea: Fabian Bühler) La maggior parte delle persone avrà probabilmente visto, a un certo punto, una fontana ornamentale in cui una sfera di pietra poggia su un sottile strato d'acqua. Grazie al cuscino d'acqua, la sfera, che di solito pesa diverse tonnellate, in una tale fontana può persino essere fatta ruotare a mano. In questo problema si deve utilizzare un assetto un po' più semplice per indagare come mai un corpo di pietra scivoli su uno strato d'acqua. A tal fine, si consideri, come schematizzato nella Figura 4, un disco cilindrico di granito con raggio $R$ e spessore $D$, posto sopra una base di pietra. Dal basso, l'acqua fluisce con portata $Q$ nello spazio compreso tra il disco e la base, cosicché il disco poggia su uno strato d'acqua. Ci si limiti a considerare un disco non rotante. Figura 3: Fontana delle sfere a Breisach. La base ricopre la superficie laterale nell'intervallo angolare $-\vartheta_\text{max} \leq \vartheta \leq \vartheta_\text{max}$ ed è sagomata in modo che lo spazio compreso abbia ovunque la stessa larghezza. Nello spazio compreso, l'acqua scorre con velocità di flusso variabile $u$. Lungo una sezione trasversale orientata radialmente, la velocità di flusso dipende dalla distanza $x$ dalla superficie laterale del disco (cfr. la parte destra della Fig. 4). Direttamente a contatto con il disco ($x = 0$) e con la base ($x = h$), la velocità di flusso è in entrambi i casi pari a zero. Lo spazio compreso è molto stretto, per cui la larghezza dello spazio compreso $h$ è molto minore di $R$. R $\vartheta_\text{max}$ D Q h x u(x) Figura 4: Schizzo del disco sostenuto dall'acqua sulla base (a sinistra) e dettaglio ingrandito dello spazio compreso pieno d'acqua (a destra). La larghezza dello spazio compreso è esagerata per chiarezza. Per le considerazioni seguenti, si assuma che l'acqua nello spazio compreso si muova solo tangenzialmente alla superficie laterale, cioè, come indicato nella Figura 4, né in direzione radiale né lungo l'asse del cilindro. La pressione dell'acqua $p$ nello spazio compreso dipende dall'angolo $\vartheta$. Si può tuttavia assumere che la pressione dell'acqua nello spazio compreso sia costante in direzione radiale, cioè a un angolo fisso $\vartheta$, e che la pressione idrostatica dell'acqua possa essere trascurata. 2.a) Determinare un'espressione per il profilo di velocità $u(x)$ nello spazio compreso in funzione della larghezza dello spazio compreso $h$, della portata $Q$ con cui l'acqua fluisce nello spazio compreso e dello spessore $D$ del disco. Disegnare lo schema del profilo di velocità. (14 punti) 2.b) Ricavare un'espressione per la pressione dell'acqua $p(\vartheta)$ nello spazio compreso in funzione delle grandezze date, della viscosità dinamica $\eta$ dell'acqua e della pressione ambiente $p_0$. (4 punti) Ora, nel seguito, si consideri un disco di granito con raggio $R = 50\ \text{cm}$ e spessore $D = 30\ \text{cm}$, il quale è ricoperto dallo spazio d'acqua fino a un angolo $\vartheta_\text{max} = 35^\circ$. La densità del granito è $\rho_\text{Granit} = 2{,}75\cdot10^3\ \text{kg}\ \text{m}^{-3}$ e, per la viscosità dell'acqua, si può assumere il valore $\eta = 1{,}0\cdot10^{-3}\ \text{Pa s}$. La velocità con cui l'acqua fluisce nello spazio è $Q = 3{,}0\cdot10^{-4}\ \text{m}^3\ \text{s}^{-1}$. 2.c) Utilizzando i valori forniti, calcolare la larghezza dello spazio $h$ nonché la sovrapressione $p(0) - p_0$ nel punto di ingresso dell'acqua. (7 punti) 2.d) Utilizzando i propri risultati, giustificare che, in questo caso, la differenza di pressione nella direzione radiale e la pressione gravitazionale dell'acqua sono effettivamente molto piccole rispetto alla sovrapressione nel punto di ingresso dell'acqua, e che pertanto trascurare tali contributi era lecito. (5 punti)
 
-Molte persone avranno probabilmente visto in qualche momento una fontana ornamentale in cui una sfera di pietra poggia su un sottile strato d'acqua. Grazie al cuscino d'acqua, la sfera solitamente molto pesante in una tale fontana può persino essere fatta ruotare a mano.
-
-In questo problema si deve utilizzare un'impostazione leggermente più semplice per indagare il motivo per cui un corpo di pietra scivola su uno strato d'acqua. A tale scopo, si consideri, come illustrato nella Figura 4, un disco cilindrico in granito con raggio $R$ e spessore $D$ posto sopra una base di pietra. Dall'alto, l'acqua fluisce con portata $Q$ nel vano tra il disco e la base, in modo che il disco poggia su uno strato d'acqua. Limitarsi all'esame di un disco non rotante.
-
-Figura 3: Fontana con sfera a Breisach.
-
-La base copre la superficie laterale nell'intervallo angolare $-\vartheta_\text{max} \leq \vartheta \leq \vartheta_\text{max}$ ed è modellata in modo che il vano abbia sempre la stessa larghezza. Nel vano, l'acqua fluisce con velocità di flusso variabile $u$. Lungo una sezione trasversale che si estende nella direzione radiale, la velocità di flusso dipende dalla distanza $x$ dalla superficie laterale del disco (cfr. la parte destra della Figura 4). Direttamente sul disco ($x = 0$) e sulla base ($x = h$), la velocità di flusso è nulla in entrambi i casi. Il vano è molto stretto, quindi la larghezza del vano $h$ è molto minore di $R$.
-
-R
-$\vartheta_\text{max}$
-D
-Q h x u(x)
-
-Figura 4: Schizzo del disco sostenuto dall'acqua sulla base (a sinistra) e dettaglio ingrandito del vano riempito d'acqua (a destra). La larghezza del vano è esagerata per chiarezza.
-Per i seguenti ragionamenti, si assuma che l'acqua nel gap si muova soltanto tangenzialmente alla superficie laterale, ossia come indicato nella Figura 4, né in direzione radiale né lungo l'asse del cilindro. La pressione dell’acqua $p$ nel gap dipende dall'angolo $\vartheta$. Si può tuttavia assumere che la pressione dell’acqua nel gap sia costante nella direzione radiale, ossia a un angolo fisso $\vartheta$, e che la pressione idrostatica dell’acqua possa essere trascurata.
-
-2.a) Determinare un’espressione per il profilo di velocità $u(x)$ nel gap in funzione della larghezza del gap $h$, del tasso $Q$ con cui l’acqua entra nel gap e dello spessore $D$ del disco. Rappresentare graficamente la forma del profilo di velocità. (14 punti)
-
-2.b) Derivare un’espressione per la pressione dell’acqua $p(\vartheta)$ nel gap in funzione delle grandezze date, della viscosità dinamica $\eta$ dell’acqua e della pressione ambiente $p_0$. (4 punti)
-
-Ora si consideri un disco di granito con raggio $R = 50\ \text{cm}$ e spessore $D = 30\ \text{cm}$, coperto dal gap d’acqua fino a un angolo $\vartheta_\text{max} = 35^\circ$. La densità del granito è $\rho_\text{Granit} = 2{,}75\cdot10^3\ \text{kg}\ \text{m}^{-3}$ e per la viscosità dell’acqua si può assumere il valore $\eta = 1{,}0\cdot10^{-3}\ \text{Pa s}$. Il tasso con cui l’acqua entra nel gap è $Q = 3{,}0\cdot10^{-4}\ \text{m}^3\ \text{s}^{-1}$.
-
-2.c) Utilizzando i valori dati, calcolare la larghezza del gap $h$ e il sovrappressione $p(0) - p_0$ nel punto di ingresso dell’acqua. (7 punti)
-2.d) Utilizzando i tuoi risultati, giustifica che in questo caso la differenza di pressione nella direzione radiale e la pressione gravitazionale dell'acqua sono effettivamente molto piccole rispetto alla sovrappressione nel punto di ingresso dell'acqua, e che pertanto trascurare questi contributi era permesso. (5 punti)
+**Topic:** [[Fluid Mechanics]]
+**Metodi:** [[Differential Equations (metodo)|Differential Equations]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Disk (object)|Disk]], [[Cylinder (object)|Cylinder]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1Gn8ncSEVyFGCg5XLird4SOMgfC6UWhsg/view)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2016 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Onde e Oscillazioni,object/slit,object/screen"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2016 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Onde e Oscillazioni,object/slit,object/screen,topic/wave-optics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -312,40 +251,7 @@ General notes on the experimental problem
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 3 Problema sperimentale - Sperimenti di interferenza
-(cfr.
-In questo problema tutto gira attorno all'interferenza delle onde luminose. Tu sei il primo a determinare la lunghezza d'onda
-della luce emessa da un laser pointer e successivamente lo spessore dei capelli.
-Oltre al righello IPhO inviato con questi problemi, è possibile utilizzare i seguenti materiali per
-sperimentazione: un puntatore laser, riga/e, un metro a nastro e altri oggetti tipici di casa
-- Istituzioni. Se non possiedi un laser pointer, puoi sicuramente prenderne uno a scuola.
-Attenzione! In nessun caso, guardate il fascio laser.
-E non puntarlo nemmeno su altre persone!
-3.1 Determinare la lunghezza d'onda del laser pointer
-Lascia che la luce del laser pointer cadano a un angolo poco profondo sulla scala di millimetri dell'IPhO
-- Non è vero. Se impostate l'arrangimento abile, potete osservare su un muro su cui la luce
-si verifica un pattern di interferenza con regioni alternate luminose e scure.
-3. (a) Spiegare come questo pattern di interferenza viene prodotto e derivare un'espressione che
-Riporta in relazione la lunghezza d'onda $\lambda$ della luce emessa dal laser con gli ordini di diffrazione osservabili nel pattern di interferenza.
-come pure ad altre quantità misurabili o note. (7 punti)
-3.b) Usando il righello e la relazione derivata, determinare sperimentalmente il
-lunghezza d'onda della luce laser utilizzata. Compare the determined wavelength either
-con la lunghezza d'onda specificata dal produttore o con il valore da essere
-L'aspettato dal colore della luce. (14 pag.)
-Si può supporre che lo spaziamento dei segni mm sul ruotatore sia $1{,}00\ \text{mm}$.
-3.2 Determinare lo spessore dei capelli
-Persuadere amici e conoscenti a fornire alcuni dei loro capelli per il seguente esperimento1. Lascia che la luce del laser di punta cadano su un capello leggermente stronzo. On
-Un schermo o un muro che si trova a qualche distanza, puoi ora osservare di nuovo un modello di interferenza. Questa volta, però, sembra un po' diverso. Dal momento che ora conosci la lunghezza d'onda
-di luce laser, si può dedurre lo spessore dei capelli utilizzati dal modello di interferenza.
-3.c) Spiegare come il pattern di interferenza viene prodotto in questo caso e ora derivare da
-espressione che relati la lunghezza d'onda $\lambda$ della luce emessa dal laser agli ordini di diffrazione
-Le dimensioni di questo tipo di interferenza sono notevoli, come la spessura dei capelli, e anche altre quantità misurabili. (cfr.
-3.d) Usando la relazione derivata, determinare sperimentalmente lo spessore di almeno tre diversi capelli umani. (14 pag.)
-Nota generale sul problema sperimentale
-• Descrivere e documentare la procedura in sufficiente dettaglio per rendere ogni passo facile da seguire. In particolare, schizziare le tue configurazioni sperimentali.
-• eseguire tutti i tuoi esperimenti in modo che i risultati siano il più accurati possibile.
-• Inoltre, stimare sensibilmente gli errori di tutti i risultati.
-1Questo può aiutare se si fa notare che è per un scopo scientifico.
+Problema 3 Problema sperimentale - Esperimenti di interferenza (21+19 punti) In questo problema tutto ruota attorno all'interferenza delle onde luminose. Innanzitutto devi determinare la lunghezza d'onda della luce emessa da un puntatore laser e successivamente lo spessore dei capelli. Oltre al righello IPhO inviato insieme a questi problemi, per gli esperimenti puoi utilizzare i seguenti materiali: un puntatore laser, righelli, un metro a nastro e altri oggetti tipici di uso domestico. Se non possiedi un puntatore laser, puoi certamente prenderne in prestito uno a scuola. Attenzione! In nessun caso guardare direttamente il fascio laser e non puntarlo nemmeno verso altre persone! 3.1 Determinazione della lunghezza d'onda del puntatore laser Fai incidere la luce del puntatore laser sulle tacche millimetriche del righello IPhO con un angolo piccolo. Se allestisci l'impianto con abilità, potrai osservare su una parete su cui cade la luce un motivo di interferenza con regioni chiare e scure alternate. 3.a) Spiega come si forma questo motivo di interferenza e ricava un'espressione che metta in relazione la lunghezza d'onda $\lambda$ della luce emessa dal laser con gli ordini di diffrazione osservabili nel motivo di interferenza, nonché con altre grandezze misurabili o note. (7 punti) 3.b) Utilizzando il righello e la relazione ricavata, determina sperimentalmente la lunghezza d'onda della luce laser impiegata. Confronta la lunghezza d'onda determinata sia con quella specificata dal produttore sia con il valore atteso in base al colore della luce. (14 punti) Puoi assumere che la distanza tra le tacche millimetriche sul righello sia $1{,}00\ \text{mm}$. 3.2 Determinazione dello spessore dei capelli Convinci amici e conoscenti a fornirti alcuni dei loro capelli della testa per il seguente esperimento1. Fai incidere la luce del puntatore laser su un capello leggermente teso. Su uno schermo o su una parete posti a una certa distanza potrai ora osservare di nuovo un motivo di interferenza. Questa volta, però, il motivo appare un po' diverso. Poiché ora conosci la lunghezza d'onda della luce laser, puoi dedurre lo spessore del capello utilizzato a partire dal motivo di interferenza. 3.c) Spiega come si forma il motivo di interferenza in questo caso e ora ricava un'espressione che metta in relazione la lunghezza d'onda $\lambda$ della luce emessa dal laser con gli ordini di diffrazione osservabili nel motivo di interferenza, lo spessore del capello, nonché con altre grandezze misurabili. (5 punti) 3.d) Utilizzando la relazione ricavata, determina sperimentalmente lo spessore di almeno tre capelli umani diversi. (14 punti) Note generali sul problema sperimentale • Descrivi e documenta la tua procedura con sufficiente dettaglio affinché ogni passaggio sia facile da seguire. In particolare, schizza le tue configurazioni sperimentali. • Esegui tutti i tuoi esperimenti in modo che i risultati siano il più possibile accurati. • Inoltre, stima in modo ragionevole gli errori di tutti i risultati. 1Potrebbe essere utile sottolineare che si tratta di uno scopo scientifico.
 
 **Topic:** [[Wave Optics]], [[Oscillations & Waves]]
 **Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]]

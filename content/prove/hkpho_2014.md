@@ -45,6 +45,7 @@ Un accelerometro è un dispositivo per misurare l'accelerazione. Al livello del 
 - **(E)** $x = 1\,g,\ y = 1\,g,\ z = 1\,g$.
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1fGPi5j_LaEL_waft6JtShz1PLKnbumtC/view)
+**Risposta:** **A o D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/5a3a882639028826eec09df0701ac408.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -87,6 +88,7 @@ Un razzo giocattolo viene lanciato verso l'alto dal riposo con un'accelerazione 
 - **(E)** $(159\,g)\ \mathrm{m}$
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1fGPi5j_LaEL_waft6JtShz1PLKnbumtC/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/5a3a882639028826eec09df0701ac408.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -133,6 +135,7 @@ Un'auto (massa $200\ \mathrm{kg}$) si sposta con saggezza intorno a un rotonde p
 - **(E)** $10\ \mathrm{m/s^2}$ Occidente
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1fGPi5j_LaEL_waft6JtShz1PLKnbumtC/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/5a3a882639028826eec09df0701ac408.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Vector Decomposition (metodo)|Vector Decomposition]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -175,6 +178,7 @@ Una mitragliatrice dispera di proiettili ($10\ \mathrm{g}$ ciascuno) a una veloc
 - **(E)** $100\ \mathrm{N}$.
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1fGPi5j_LaEL_waft6JtShz1PLKnbumtC/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/5a3a882639028826eec09df0701ac408.pdf)
 
 **Topic:** [[Conservation of Momentum]]
 **Metodi:** [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]]
@@ -217,6 +221,7 @@ Le maree sono principalmente il risultato della differenza nel campo gravitazion
 - **(E)** $9\%$.
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1fGPi5j_LaEL_waft6JtShz1PLKnbumtC/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/5a3a882639028826eec09df0701ac408.pdf)
 
 **Topic:** [[Gravitation]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
@@ -247,7 +252,7 @@ As shown in the following figure, a mass ($0.5\ \mathrm{kg}$) is tied to two wir
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Ball (object)|Ball]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Ball (object)|Ball]]
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -263,11 +268,12 @@ Come mostrato nella figura seguente, una massa ($0.5\ \mathrm{kg}$) è legata a 
 - **(E)** $115\ \mathrm{N}$
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1fGPi5j_LaEL_waft6JtShz1PLKnbumtC/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/5a3a882639028826eec09df0701ac408.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Ball (object)|Ball]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Ball (object)|Ball]]
 
 
 
@@ -305,6 +311,7 @@ Una persona sta tirando una scatola pesante con una forza $50\ \mathrm{N}$ su un
 - **(E)** $375\ \mathrm{J}$.
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1fGPi5j_LaEL_waft6JtShz1PLKnbumtC/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/5a3a882639028826eec09df0701ac408.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Calculus-Integration (metodo)|Calculus-Integration]]
@@ -313,7 +320,7 @@ Una persona sta tirando una scatola pesante con una forza $50\ \mathrm{N}$ su un
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="HKPhO 2014 — Quesito 8" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/3,multidisciplina/mono,object/spring,object/block"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="HKPhO 2014 — Quesito 8" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/3,multidisciplina/mono,object/spring,object/block,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -347,6 +354,7 @@ Una massa $m_1$ ad una estremità di una molla stabilisce un semplice movimento 
 - **(E)** $T_1\sqrt{m_2/m_1}$
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1fGPi5j_LaEL_waft6JtShz1PLKnbumtC/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/5a3a882639028826eec09df0701ac408.pdf)
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
@@ -355,7 +363,7 @@ Una massa $m_1$ ad una estremità di una molla stabilisce un semplice movimento 
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="HKPhO 2014 — Quesito 9" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/3,multidisciplina/mono,object/pendulum,object/spring,object/ball"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="HKPhO 2014 — Quesito 9" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/3,multidisciplina/mono,object/pendulum,object/spring,object/ball,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -393,6 +401,7 @@ Come mostrato nella figura seguente, due penduli sono costruiti con sorgenti sen
 - **(E)** $\sqrt{\dfrac{2g}{l}+\dfrac{K}{2m}}$
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1fGPi5j_LaEL_waft6JtShz1PLKnbumtC/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/5a3a882639028826eec09df0701ac408.pdf)
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Hooke's Law (metodo)|Hooke's Law]]
@@ -435,6 +444,7 @@ Qual è il periodo di rotazione minimo di una stella di neutroni sferica con una
 - **(E)** $\left(\dfrac{3}{8\pi G}\right)^{1/2}$
 
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1fGPi5j_LaEL_waft6JtShz1PLKnbumtC/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/5a3a882639028826eec09df0701ac408.pdf)
 
 **Topic:** [[Gravitation]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -477,6 +487,7 @@ Una palla solida pesa $10\ \mathrm{N}$ nell'aria, ma $6\ \mathrm{N}$ quando è i
 - **(E)** $3.0$.
 
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1fGPi5j_LaEL_waft6JtShz1PLKnbumtC/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/5a3a882639028826eec09df0701ac408.pdf)
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
@@ -519,6 +530,7 @@ Un proiettile (massa $10\ \mathrm{g}$) viene sparato verticalmente e verso l'alt
 - **(E)** $25\ \mathrm{J}$.
 
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1fGPi5j_LaEL_waft6JtShz1PLKnbumtC/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/5a3a882639028826eec09df0701ac408.pdf)
 
 **Topic:** [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -561,6 +573,7 @@ Una palla viene colpita da un piano inclinato, facendo un angolo $\theta$ con la
 - **(E)** $\dfrac{4v_o^{\,2}\cot\theta}{g}$
 
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1fGPi5j_LaEL_waft6JtShz1PLKnbumtC/view)
+**Risposta:** **B o C** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/5a3a882639028826eec09df0701ac408.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -603,6 +616,7 @@ Tre blocchi identici di massa $m$ sono impilati verticalmente. Il blocco 1 è in
 - **(E)** $3\ \mathrm{N}$.
 
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1fGPi5j_LaEL_waft6JtShz1PLKnbumtC/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/5a3a882639028826eec09df0701ac408.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -649,6 +663,7 @@ La figura seguente è una schiuma di stiro sferica di raggio $R$. Nella sfera vi
 - **(E)** $R/6$ verso l'alto dal centro della sfera di stifola.
 
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1fGPi5j_LaEL_waft6JtShz1PLKnbumtC/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/5a3a882639028826eec09df0701ac408.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Superposition Principle (metodo)|Superposition Principle]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -691,6 +706,7 @@ Qual è l'energia potenziale per un ciclo di marea per metro quadrato di superfi
 - **(E)** $1.8\,h^2$ Watt-ora.
 
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1fGPi5j_LaEL_waft6JtShz1PLKnbumtC/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/5a3a882639028826eec09df0701ac408.pdf)
 
 **Topic:** [[Gravitation]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -699,7 +715,7 @@ Qual è l'energia potenziale per un ciclo di marea per metro quadrato di superfi
 
 
 
-<span class="atom-split" id="q17" data-atom="q17" data-title="HKPhO 2014 — Quesito 17" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/3,multidisciplina/mono,object/pendulum,object/planet"></span>
+<span class="atom-split" id="q17" data-atom="q17" data-title="HKPhO 2014 — Quesito 17" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/3,multidisciplina/mono,object/pendulum,object/planet,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -733,6 +749,7 @@ Il peso di un oggetto sulla superficie lunare è $1/6$ di quello della superfici
 - **(E)** $6\ \mathrm{s}$.
 
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1fGPi5j_LaEL_waft6JtShz1PLKnbumtC/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/5a3a882639028826eec09df0701ac408.pdf)
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
@@ -775,6 +792,7 @@ Il satellite geostazionario ha il suo periodo orbitale uguale al periodo di rota
 - **(E)** $\dfrac{1231\times\left(G\cdot M_\mathrm{Earth}\right)^{2/3}}{\pi^{1/3}}+R_\mathrm{Earth}$
 
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1fGPi5j_LaEL_waft6JtShz1PLKnbumtC/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/5a3a882639028826eec09df0701ac408.pdf)
 
 **Topic:** [[Gravitation]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Kepler's Laws (metodo)|Kepler's Laws]]
@@ -783,7 +801,7 @@ Il satellite geostazionario ha il suo periodo orbitale uguale al periodo di rota
 
 
 
-<span class="atom-split" id="q19" data-atom="q19" data-title="HKPhO 2014 — Quesito 19" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/3,multidisciplina/mono,object/pendulum"></span>
+<span class="atom-split" id="q19" data-atom="q19" data-title="HKPhO 2014 — Quesito 19" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/3,multidisciplina/mono,object/pendulum,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -817,6 +835,7 @@ Nel confronto di un pendolo con oscillazioni ad angolo ampio (periodo $T_L$ e ma
 - **(E)** $T_L = T_S$ e $F_L = F_S$.
 
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1fGPi5j_LaEL_waft6JtShz1PLKnbumtC/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/5a3a882639028826eec09df0701ac408.pdf)
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -867,6 +886,7 @@ La figura seguente è probabilmente un'intesa di
 - **(E)** distanza di un pianeta dal Centro Galattico nell'Unità Astronomica rispetto alla massa di un pianeta.
 
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1fGPi5j_LaEL_waft6JtShz1PLKnbumtC/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/5a3a882639028826eec09df0701ac408.pdf)
 
 **Topic:** [[Gravitation]]
 **Metodi:** [[Kepler's Laws (metodo)|Kepler's Laws]], [[Graph Linearization (metodo)|Graph Linearization]]
@@ -879,7 +899,7 @@ La figura seguente è probabilmente un'intesa di
 
 
 
-<span class="atom-split" id="q21" data-atom="q21" data-title="HKPhO 2014 — Quesito 21" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/astrophysics,argomento/gravitazione-e-astrofisica,difficolta/3,multidisciplina/mono,object/planet,object/star"></span>
+<span class="atom-split" id="q21" data-atom="q21" data-title="HKPhO 2014 — Quesito 21" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/astrophysics,argomento/gravitazione-e-astrofisica,difficolta/3,multidisciplina/mono,object/planet,object/star,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -911,21 +931,21 @@ Venus transit is an astronomical phenomenon when the planet Venus passes directl
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Transito di Venere (15 marchi)**
+**Transito di Venere (15 punti)**
 
-Il transito di Venere è un fenomeno astronomico quando il pianeta Venere passa direttamente tra il Sole e la Terra. Come illustrato in Figura 1. 1, per due diversi punti di osservazione $A$ e $B$ sulla Terra, Venere appare come due punti neri separati ($A'$ e $B'$) sulla superficie del Sole.
+Il transito di Venere è un fenomeno astronomico che si verifica quando il pianeta Venere passa direttamente tra il Sole e la Terra. Come illustrato nella Fig. 1, per due diversi punti di osservazione $A$ e $B$ sulla Terra, Venere appare come due punti neri separati ($A'$ e $B'$) sulla superficie del Sole.
 
-(a) Supponiamo che Venere richieda 225 giorni per orbitare intorno al Sole, calcoli il rapporto di $\dfrac{a_\mathrm{Earth}}{a_\mathrm{Venus}}$, dove $a_\mathrm{Earth}$ e $a_\mathrm{Venus}$ sono le distanze medie dei pianeti dal Sole, rispettivamente.
+(a) Supponiamo che Venere impieghi 225 giorni per orbitare intorno al Sole; calcola il rapporto di $\dfrac{a_\mathrm{Earth}}{a_\mathrm{Venus}}$, dove $a_\mathrm{Earth}$ e $a_\mathrm{Venus}$ sono rispettivamente le distanze medie dei pianeti dal Sole.
 
-b) In una giornata di transito di Venere, sono state effettuate due osservazioni a Hong Kong e Bangkok. Sono separati geograficamente da $1800\ \mathrm{km}$. Bangkok è $37^\circ$ a sud di Hong Kong. Calcolare la distanza $A'B'$.
+(b) Nel giorno di un transito di Venere, a Hong Kong e a Bangkok sono state effettuate due osservazioni. Geograficamente, i due luoghi sono separati da $1800\ \mathrm{km}$. Bangkok si trova $37^\circ$ a sud e a ovest di Hong Kong. Calcola la distanza $A'B'$.
 
-(c) Un'altra osservazione rileva che il diametro del Sole è 290 volte la distanza dei due punti neri separati. Calcola il diametro del Sole.
+(c) Un'altra osservazione rileva che il diametro del Sole è 290 volte la distanza tra i due puntini neri separati. Calcola il diametro del Sole.
 
-d) Calcolare la differenza di tempo tra l'uscita del transito di Venere osservata a Hong Kong e Bangkok. Rispondi tra pochi minuti. (Signore: calcolare la velocità della Terra rispetto al Sole, poi la velocità del Sole e Venere rispetto alla Terra, poi la velocità dell'ombra di Venere proiettata sulla superficie del Sole, poi la velocità dell'ombra di Venere che spazza sulla superficie del Sole.)
+(d) Calcola la differenza di tempo tra l'uscita del transito di Venere osservata a Hong Kong e quella osservata a Bangkok. Esprimi il risultato in minuti. (Suggerimento: calcola la velocità della Terra rispetto al Sole, poi la velocità del Sole e di Venere rispetto alla Terra, poi la velocità dell'ombra di Venere proiettata sulla superficie del Sole, infine la velocità con cui l'ombra di Venere si spazza sulla superficie del Sole.)
 
 ![[HKPhO_2014_p11_f1.png]]
 
-*Fig. 1  Transito di Venere. Questa illustrazione non è a scala.*
+*Fig. 1 – Transito di Venere. Questa illustrazione non è in scala.*
 
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1fGPi5j_LaEL_waft6JtShz1PLKnbumtC/view)
 
@@ -981,7 +1001,7 @@ c) Calcolare il tempo necessario per raggiungere una velocità paragonabile alla
 
 
 
-<span class="atom-split" id="q23" data-atom="q23" data-title="HKPhO 2014 — Quesito 23" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/3,multidisciplina/mono"></span>
+<span class="atom-split" id="q23" data-atom="q23" data-title="HKPhO 2014 — Quesito 23" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/3,multidisciplina/mono,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1038,7 +1058,7 @@ c) Considerato che la velocità d'onda $v_g = \dfrac{\lambda}{2T}$ e la relazion
 
 
 
-<span class="atom-split" id="q24" data-atom="q24" data-title="HKPhO 2014 — Quesito 24" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/conservation-of-energy,argomento/meccanica,difficolta/3,multidisciplina/mono,object/block,object/wedge"></span>
+<span class="atom-split" id="q24" data-atom="q24" data-title="HKPhO 2014 — Quesito 24" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/conservation-of-energy,argomento/meccanica,difficolta/3,multidisciplina/mono,object/block,object/wedge,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1087,7 +1107,7 @@ b) Il cubo poi scivola giù sulla piattaforma di pendenza. Qual è l'energia cin
 
 
 
-<span class="atom-split" id="q25" data-atom="q25" data-title="HKPhO 2014 — Quesito 25" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/rotational-dynamics,argomento/meccanica,difficolta/3,multidisciplina/mono,object/rod,object/pendulum"></span>
+<span class="atom-split" id="q25" data-atom="q25" data-title="HKPhO 2014 — Quesito 25" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/rotational-dynamics,argomento/meccanica,difficolta/3,multidisciplina/mono,object/rod,object/pendulum,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1117,19 +1137,19 @@ Two identical uniform thin rods (mass $m$, and length $L$) are connected at righ
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Un movimento del pendolo fisico (10 punti)**
+**A Moto di un pendolo fisico (10 punti)**
 
-Due barre sottili identiche (massa $m$ e lunghezza $L$) sono collegate in angolo retto per formare una forma rigida "T" a testa in giù. Il centro di un'asta è collegato ad una estremità di un'altra. La forma "T" a testa in giù è sospesa e permette di formare un movimento di pendolo, come mostrato nella figura. 4.
+Due aste sottili uniformi identiche (massa $m$ e lunghezza $L$) sono collegate ad angolo retto per formare una figura rigida a "T" capovolta. Il centro di una delle aste è collegato a un'estremità dell'altra. La figura a "T" capovolta è sospesa e viene lasciata compiere un moto pendolare, come mostrato nella Fig. 4.
 
-a) L'energia cinetica del sistema è $\dfrac{17}{24}mv^2$, dove $v$ è la velocità del punto di incontro delle due barre. Derivare l'equazione del movimento del pendolo in termini di $m$, $L$ e $g$.
+(a) L'energia cinetica del sistema è $\dfrac{17}{24}mv^2$, dove $v$ è la velocità del punto di incontro delle due aste. Deriva l'equazione del moto del pendolo in funzione di $m$, $L$ e $g$.
 
-b) Calcolare il periodo del sistema se $\theta$ è piccolo. (Signore: $\sqrt{1-\dfrac{x^2}{L^2}}\approx 1-\dfrac{x^2}{2L^2}$ quando $x \ll L$.)
+(b) Calcola il periodo del sistema se $\theta$ è piccolo. (Suggerimento: $\sqrt{1-\dfrac{x^2}{L^2}}\approx 1-\dfrac{x^2}{2L^2}$ quando $x \ll L$.)
 
-c) Al $t = 0$, il punto di incontro delle due barre è sostituito da $x_0$. Qual è l'ora in cui il spostamento diventa $x_0/2$ per la prima volta?
+(c) In $t = 0$, il punto di incontro delle due aste è spostato di $x_0$. Qual è l'istante in cui lo spostamento diventa per la prima volta $x_0/2$?
 
 ![[HKPhO_2014_p15_f1.png]]
 
-*Fig. 4  Movimento fisico del pendolo. Asso di oscillazione: perpendicolare alla carta.*
+*Fig. 4 – Moto del pendolo fisico. Asse di oscillazione: perpendicolare al foglio.*
 
 **Fonte:** [Testo (PDF) — p.15](https://drive.google.com/file/d/1fGPi5j_LaEL_waft6JtShz1PLKnbumtC/view)
 

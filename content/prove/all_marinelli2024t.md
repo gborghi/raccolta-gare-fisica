@@ -85,6 +85,10 @@ Unit of measurement: rad/s. Required precision: 0.5%.
 *disk with two diametrically opposite lead masses*
 <!--fig:end-->
 
+**Topic:** [[Rotational Dynamics]], [[Conservation of Momentum]]
+**Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Disk (object)|Disk]]
 **Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1-o-xoIN6r-7UStD3zsEfFEL11-QslvVK/view)
 
 
@@ -233,7 +237,7 @@ Unità di misura: $\text{m/s}^2$. Precisione richiesta: 0.5%.
 **Topic:** [[Rotational Dynamics]], [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pulley (object)|Pulley]], [[Rope/String (object)|Rope/String]], [[Cylinder (object)|Cylinder]], [[Block (object)|Block]]
+**Objects:** [[Pulley (object)|Pulley]], [[Rope-String (object)|Rope/String]], [[Cylinder (object)|Cylinder]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1EJFT8hzYV_nJIPsGRLXj5mgZ_Ay1lKTv/view)
 **Risposta:** **2.8563×10^{-1} m/s^2** · [Soluzioni (PDF)](https://drive.google.com/file/d/1-o-xoIN6r-7UStD3zsEfFEL11-QslvVK/view)
 
@@ -255,7 +259,7 @@ The unit of measurement: $\text{m/s}^2$. Precision required: 0.5%.
 **Topic:** [[Rotational Dynamics]], [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pulley (object)|Pulley]], [[Rope/String (object)|Rope/String]], [[Cylinder (object)|Cylinder]], [[Block (object)|Block]]
+**Objects:** [[Pulley (object)|Pulley]], [[Rope-String (object)|Rope/String]], [[Cylinder (object)|Cylinder]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1EJFT8hzYV_nJIPsGRLXj5mgZ_Ay1lKTv/view)
 **Answer:** **2.8563×10^{-1} m/s^2** · [Soluzioni (PDF)](https://drive.google.com/file/d/1-o-xoIN6r-7UStD3zsEfFEL11-QslvVK/view)
 
@@ -289,16 +293,16 @@ Unità di misura: adimensionale. Precisione richiesta: 0.5%.
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following is the list of the types of products that are subject to the approval procedure:
+Improbable Transformation
 
-Two perfect biatomic gas moles are used in a thermal machine to complete the thermodynamic cycle as shown in the $T-S$ diagram in figure. The yield of this cycle is calculated by knowing that $T_1=\tfrac{1}{2}T_2=400\,\text{K}$, $S_1=\tfrac{1}{2}S_2=300\,\text{J/K}$.
+Two moles of diatomic ideal gas are used in a heat engine to undergo the thermodynamic cycle shown in diagram $T-S$ in the figure. Calculate the efficiency of this cycle, given that $T_1=\tfrac{1}{2}T_2=400\,\text{K}$, $S_1=\tfrac{1}{2}S_2=300\,\text{J/K}$.
 
 
-Unit of measurement: dimension. Precision required: 0.5%.
+Unit of measurement: dimensionless. Required precision: 0.5%.
 
 <!--fig:start-->
 ![[_attachments/all_marinelli2024t/all_marinelli2024t_p4_f4.png]]
-The following shall be added to the list of the following:
+*thermodynamic cycle in the T-S plane*
 <!--fig:end-->
 
 **Topic:** [[Thermodynamics]]
@@ -394,6 +398,8 @@ Unit of measurement: °. Required precision: 0.5%.
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1EJFT8hzYV_nJIPsGRLXj5mgZ_Ay1lKTv/view)
 **Answer:** **1.6455×10^{2} °** · [Soluzioni (PDF)](https://drive.google.com/file/d/1-o-xoIN6r-7UStD3zsEfFEL11-QslvVK/view)
 
+
+
 <span class="atom-split" id="q10" data-atom="q10" data-title="GaS 2024 Allenamento Online — Problema 10" data-tags="nazione/italia,tipo-gara/squadre,livello/allenamento,difficolta/2,multidisciplina/mono,topic/geometric-optics,argomento/meccanica"></span>
 
 <div class="qlang-switch" data-default="it"></div>
@@ -426,20 +432,20 @@ Unità di misura: %. Precisione richiesta: 0.5%.
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following table shows the number of windows:
+Multiple windows
 
-Each of the three layers of the system in the figure transmits the $70\%$ of the incident light, reflects the $20\%$ and absorbs the $10\%$. This behaviour does not depend on the direction of origin of the incident beam. How much of the light can pass through all three layers? The percentage is the actual number between $0$ and $100$.
+Each of the three layers of the system shown in the figure transmits the $70\%$ of the incident light, reflects the $20\%$ thereof, and absorbs the $10\%$ thereof. This behavior does not depend on the direction from which the incident ray comes. What percentage of the light manages to pass through all three layers? Answer with the percentage, that is, a real number between $0$ and $100$.
 
 
-Unit of measurement: %. Precision required: 0.5%.
+Unit of measurement: %. Required precision: 0.5%.
 
 <!--fig:start-->
 ![[_attachments/all_marinelli2024t/all_marinelli2024t_p5_f6.png]]
-*three layers with incident light beam*
+*three layers with an incident beam of light*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/all_marinelli2024t/all_marinelli2024t_p5_f7.png]]
-*circuit with V, R1, R2, C and switch*
+*circuit with V, R1, R2, C, and a switch*
 <!--fig:end-->
 
 **Topic:** [[Geometric Optics]]

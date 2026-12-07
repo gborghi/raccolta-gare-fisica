@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2006 · Fase 3 · 3ª serie — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/cylinder,object/piston,object/gas,object/resistor"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2006 · Fase 3 · 3ª serie — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/cylinder,object/piston,object/gas,object/resistor,topic/thermodynamics,topic/conservation-of-energy,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -62,10 +62,18 @@ elétrica.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quesito 01) Il dispositivo rappresentato mostra un recipiente cilindrico che contiene al suo interno uno stantuffo "E". Entrambi sono isolati termicamente e presentano capacità termica trascurabile. Lo stantuffo ha massa $m_E=300\ \text{kg}$, scorre senza attrito e ha una base circolare di area $S=100\ \text{cm}^2$. Nell'ambiente rappresentato dalla lettera "A" esiste 1 mol ($4{,}00\cdot10^{-3}\ \text{kg}$) di gas elio alla temperatura $T_o=300\ \text{K}$ in grado di equilibrare la pressione esercitata dal peso $P_E$ dello stantuffo sovrapposta alla pressione atmosferica $p_\text{atm}=1{,}00\ \text{atm}$, mantenendo, così, la misura "a" uguale a $0{,}600\ \text{m}$. In un dato istante la presa viene collegata a una sorgente di tensione costante e uguale a $110\ \text{V}$ per, tramite il resistore R, riscaldare il gas citato. Il resistore viene mantenuto collegato fino all'istante in cui lo stantuffo, grazie all'espansione gassosa, subisca uno spostamento totale uguale a $2b$. Il pezzo "F", di massa $m_F=100\ \text{kg}$, è semplicemente appoggiato sulla parte superiore del recipiente e sarà spostato con la salita dello stantuffo. Questo pezzo è dotato di un foro per mantenere l'aria, nell'ambiente "B", sotto pressione uguale alla pressione atmosferica. Ammettendo che $c_P$ sia il calore specifico del gas elio per le evoluzioni isobare, che $c_V=3125\ \text{J/(kg}\cdot{}^\circ\text{C)}$ sia il calore specifico per le evoluzioni isometriche, che la relazione $\gamma= c_P/c_V$ sia uguale a $1{,}664$, che la misura di "b" sia uguale a $0{,}200\ \text{m}$ e che la resistenza elettrica del resistore R sia uguale a $1210\ \Omega$, calcola:
-a) la quantità di calore $Q_1$ assorbita dalla massa gassosa affinché lo stantuffo E tocchi appena il pezzo F.
-- **B.** l'intervallo di tempo $\Delta t$ che deve rimanere collegato il resistore.
-- **C.** il rendimento $\eta$ del dispositivo considerando il lavoro svolto e il consumo di energia elettrica.
+Domanda 01) Il dispositivo rappresentato mostra un recipiente cilindrico che contiene al suo interno un pistone “E”. Entrambi sono termicamente isolati e hanno una capacità termica trascurabile. Il pistone ha massa $m_E=300\ \text{kg}$, scorre senza attrito e ha una base circolare di area $S=100\ \text{cm}^2$. Nell'ambiente indicato con la lettera “A” c'è 1 mol ($4{,}00\cdot10^{-3}\ \text{kg}$) di gas elio alla temperatura $T_o=300\ \text{K}$, in grado di equilibrare la pressione esercitata dal peso $P_E$ del pistone sovrapposto alla pressione atmosferica $p_\text{atm}=1{,}00\ \text{atm}$, mantenendo così la misura “a” uguale a $0{,}600\ \text{m}$. In un dato istante, la presa viene collegata a una sorgente di tensione costante pari a $110\ \text{V}$ per, tramite il resistore R, riscaldare il gas citato. Il resistore viene mantenuto collegato fino all'istante in cui il pistone, grazie all'espansione del gas, subisce uno spostamento totale pari a $2b$. Il pezzo “F”, di massa $m_F=100\ \text{kg}$, è semplicemente appoggiato sulla parte superiore del recipiente e sarà spostato con la salita del pistone. Questo pezzo è dotato di un foro per mantenere l'aria, nell'ambiente “B”, a una pressione uguale a quella atmosferica. Ammettendo che $c_P$ sia il calore specifico del gas elio per le trasformazioni isobariche, che $c_V=3125\ \text{J/(kg}\cdot{}^\circ\text{C)}$ sia il calore specifico per le trasformazioni isocore, che il rapporto $\gamma= c_P/c_V$ sia uguale a $1{,}664$, che la misura di “b” sia uguale a $0{,}200\ \text{m}$ e che la resistenza elettrica del resistore R sia uguale a $1210\ \Omega$, calcola:
+a) la quantità di calore $Q_1$ assorbita dalla massa gassosa affinché il pistone E solo
+Appoggia sulla parte F.
+- **B.** o intervallo di tempo $\Delta t$ durante il quale la resistenza deve rimanere collegata.
+- **C.** o rendimento $\eta$ del dispositivo, considerando il lavoro svolto e il consumo di energia
+elettrica.
+
+**Topic:** [[Thermodynamics]], [[Conservation of Energy]], [[Circuits]]
+**Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Piston (object)|Piston]], [[Gas (object)|Gas]], [[Resistor (object)|Resistor]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1hnQq-trLkJDIQftCBv9dZg7hra9JWm--/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -82,7 +90,9 @@ Electrical.
 **Objects:** [[Cylinder (object)|Cylinder]], [[Piston (object)|Piston]], [[Gas (object)|Gas]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1hnQq-trLkJDIQftCBv9dZg7hra9JWm--/view)
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2006 · Fase 3 · 3ª serie — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/battery,object/resistor"></span>
+
+
+<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2006 · Fase 3 · 3ª serie — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/battery,object/resistor,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -114,22 +124,10 @@ b) a diferença de potencial entre C e D ao final da carga.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 02) Uno studente ha improvvisato un cargador di
-batterie per caricare la batteria del telefono. - Per mezzo
-Dopo aver provato a farlo, ha scoperto che il suo "caricatore"
-presentava una forza elettromotrice (f.e.m.) costante $E_1=4\ \text{V}$
-associata ad una resistenza interna $r_1=5\ \Omega$. La batteria del tuo
-il telefono ha un F.E.M. $E_2$ che varia da $3{,}2\ \text{V}$
-(scaricato) fino a $3{,}6\ \text{V}$ (caricato) e resistenza interna
-costante $r_2=1\ \Omega$. Come, secondo quanto riportato nel
-manuale del produttore della batteria, corrente elettrica massima
-di carico non può superare $80\ \text{mA}$ (carico sicuro) il studente mette una resistenza R nel
-Circuito per soddisfare tale esigenza. Il schema rappresenta l'assemblaggio eseguito e
-indica i terminali del caricabatterie (punti A e B) e i terminali della batteria (punti C e D).
-Determina:
-a) il valore della resistenza della resistenza R che permette, nel minor tempo possibile, di
-circuito, la batteria è in sicurezza.
-b) la differenza di potenziale tra C e D alla fine del carico.
+Domanda 02) Uno studente ha improvvisato un “caricabatterie” per “caricare” la batteria del proprio telefono. Attraverso alcuni esperimenti, ha osservato che il suo “caricabatterie” presentava una forza elettromotrice (f.e.m.) costante $E_1=4\ \text{V}$ associata a una resistenza interna $r_1=5\ \Omega$. La batteria del telefono ha una f.e.m. $E_2$ che varia da $3{,}2\ \text{V}$ (scarica) a $3{,}6\ \text{V}$ (carica) e una resistenza interna costante $r_2=1\ \Omega$. Poiché, secondo quanto riportato nel manuale del produttore della batteria, la corrente elettrica di carica massima non può superare $80\ \text{mA}$ (“carica” sicura), lo studente inserisce una resistenza R nel circuito per soddisfare tale requisito. Lo schema rappresenta il montaggio effettuato e mostra i morsetti del caricabatterie (punti A e B) e i morsetti della batteria (punti C e D). Determina:
+a) il valore della resistenza del resistore R che consenta, nel minor tempo possibile, per questo
+circuito, a "carica" sicura dalla batteria.
+b) la differenza di potenziale tra C e D alla fine della carica.
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
@@ -139,22 +137,10 @@ b) la differenza di potenziale tra C e D alla fine del carico.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 02) A student improvised a charger of
-batteries to charge your phone's battery. By the way
-After some trials, he realized that his "charger"
-had a constant electromotive force (f.e.m.) $E_1=4\ \text{V}$
-associated with an internal resistance $r_1=5\ \Omega$. The battery of your
-Phone has an F.E.M. $E_2$ ranging from $3{,}2\ \text{V}$
-(unloaded) up to $3{,}6\ \text{V}$ (loaded) and internal resistance
-constante $r_2=1\ \Omega$. As stated in the
-Manual of the battery manufacturer, maximum electric current
-de carga não pode ultrapassar $80\ \text{mA}$ (“carga” segura) o aluno coloca um resistor R no
-circuit to meet that requirement. The scheme represents the assembly performed and
-shows the charger terminals (points A and B) and the battery terminals (points C and D).
-Determine:
-(a) the resistance value of resistor R which enables, in the shortest possible time, for this resistor to be
-circuit, the battery is charged safely.
-(b) the potential difference between C and D at the end of the load.
+Question 02) A student improvised a battery "charger" to "charge" their phone's battery. Through some trials, they found that their "charger" had a constant electromotive force (emf) $E_1=4\ \text{V}$ associated with an internal resistance $r_1=5\ \Omega$. The phone's battery has an emf $E_2$ that varies from $3{,}2\ \text{V}$ (discharged) to $3{,}6\ \text{V}$ (charged), with a constant internal resistance $r_2=1\ \Omega$. Since, according to the battery manufacturer's manual, the maximum charging current must not exceed $80\ \text{mA}$ ("safe charge"), the student places a resistor R in the circuit to meet this requirement. The diagram represents the setup that was carried out and shows the charger terminals (points A and B) and the battery terminals (points C and D). Determine:
+a) the value of the resistance of resistor R that makes it possible, in the shortest possible time, for this
+circuit, the safe "load" of the battery.
+b) The potential difference between C and D at the end of the charging process.
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
@@ -164,7 +150,7 @@ circuit, the battery is charged safely.
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2006 · Fase 3 · 3ª serie — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/conducting-sphere"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2006 · Fase 3 · 3ª serie — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/conducting-sphere,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -194,20 +180,10 @@ b) calcule a velocidade do corpúsculo ao passar pela posição $x=100{,}0\ \tex
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 03) Un corpo sfoglioso, conduttore, vuoto, di spessore
-non rilevante e a carico totale zero ha un raggio $R_B=50{,}0\ \text{cm}$ e
-Il corpo è un corpo sferico, a cui si concentra, che conduce e che si
-un equilibrio elettrostatico con un raggio $R_A=10{,}0\ \text{cm}$ e
-contenente un carico elettrico $Q_A=1{,}00\ \mu\text{C}$ di elettricità
-positivo. In un istante un corpo di massa
-$m=2{,}00\cdot10^{-7}\ \text{g}$ contenente un carico $q=1{,}00\ \text{nC}$ di elettricità
-positivo, abbandona la superficie del corpo interno, accelera e,
-Come il corpo più grande presenta un buco, tale corpo passa attraverso di esso e viene rilevato
-si muove nella posizione $x=100{,}0\ \text{cm}$ come mostrato. L'intero sistema è nel vuoto.
-In queste condizioni:
-a) Calcola l'intensità della forza elettrica sul corpo nel momento in cui passa
-per un punto tra i conducenti situato $20{,}0\cdot10^{-2}\ \text{m}$ dal loro centro.
-b) calcolare la velocità del corpo passando dalla posizione $x=100{,}0\ \text{cm}$.
+Domanda 03) Un corpo sferico, conduttore, cavo, di spessore trascurabile e con carica totale nulla ha raggio $R_B=50{,}0\ \text{cm}$ e racchiude un corpo sferico, concentrico ad esso, conduttore e in equilibrio elettrostatico, che ha raggio $R_A=10{,}0\ \text{cm}$ e contiene una carica elettrica $Q_A=1{,}00\ \mu\text{C}$ di elettricità positiva. In un dato istante, una particella di massa $m=2{,}00\cdot10^{-7}\ \text{g}$ contenente una carica $q=1{,}00\ \text{nC}$ di elettricità positiva abbandona la superficie del corpo interno, accelera e, poiché il corpo maggiore presenta un foro, tale particella vi passa attraverso ed è rilevata mentre si muove nella posizione $x=100{,}0\ \text{cm}$ come mostrato. L'intero sistema si trova nel vuoto. In queste condizioni:
+a) calcoli l'intensità della forza elettrica sul corpuscolo nel momento in cui esso passa
+per un punto tra i conduttori, situato a $20{,}0\cdot10^{-2}\ \text{m}$ dal loro centro.
+b) Calcoli la velocità del corpuscolo nel passaggio per la posizione $x=100{,}0\ \text{cm}$.
 
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Electric Potential Method (metodo)|Electric Potential Method]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -217,20 +193,10 @@ b) calcolare la velocità del corpo passando dalla posizione $x=100{,}0\ \text{c
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 03) A spherical body, conductive, hollow, of thickness
-irrelevant and with zero total charge has a radius $R_B=50{,}0\ \text{cm}$ and
-The first is the spherical body, the concentric one, the conductor and the
-Electrostatic equilibrium with a radius $R_A=10{,}0\ \text{cm}$ and
-Contains an electric charge of $Q_A=1{,}00\ \mu\text{C}$ electricity
-- It's a positive. In a given moment a body of mass
-$m=2{,}00\cdot10^{-7}\ \text{g}$ containing an electricity charge $q=1{,}00\ \text{nC}$
-positive, leaves the surface of the inner body, accelerates and,
-As the larger body presents a hole, such a body passes through it and is detected
-moving in the $x=100{,}0\ \text{cm}$ position as shown. The whole system is in the vacuum.
-Under these conditions:
-(a) calculate the intensity of the electrical force on the body at the moment it passes
-by a point between the drivers located $20{,}0\cdot10^{-2}\ \text{m}$ from their centre.
-(b) calculate the body speed by passing the position $x=100{,}0\ \text{cm}$.
+Question 03) A hollow, conducting spherical body of negligible thickness and with zero total charge has a radius $R_B=50{,}0\ \text{cm}$ and encloses a spherical, concentric, conducting body that is in electrostatic equilibrium; this inner body has a radius $R_A=10{,}0\ \text{cm}$ and contains an electric charge $Q_A=1{,}00\ \mu\text{C}$ of positive electricity. At a given instant, a particle of mass $m=2{,}00\cdot10^{-7}\ \text{g}$ carrying a charge $q=1{,}00\ \text{nC}$ of positive electricity leaves the surface of the inner body, accelerates, and, since the larger body has a hole, the particle passes through it and is detected moving at position $x=100{,}0\ \text{cm}$ as shown. The entire system is in a vacuum. Under these conditions:
+a) Calculate the magnitude of the electric force acting on the corpuscle at the instant when it passes.
+through a point between the conductors, located at $20{,}0\cdot10^{-2}\ \text{m}$ from their center.
+b) Calculate the velocity of the corpuscle as it passes through position $x=100{,}0\ \text{cm}$.
 
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Electric Potential Method (metodo)|Electric Potential Method]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -240,7 +206,7 @@ by a point between the drivers located $20{,}0\cdot10^{-2}\ \text{m}$ from their
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2006 · Fase 3 · 3ª serie — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/projectile"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2006 · Fase 3 · 3ª serie — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/projectile,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -270,20 +236,10 @@ calcule:
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 04) Due aerei da combattimento A e
-B volano in rotta reticolare e orizzontale
-e sono in linea. Distanziati
-$600\ \text{m}$ um do outro, o que vem atrás inicia
-una sequenza di colpi l'uno contro l'altro,
-A un proiettile ogni quarto di secondo. La velocità dei proiettili $v_{P/A}$,
-per l'aereo A, è costante ed è pari a $500\ \text{m/s}$ e, come tempo di percorrenza
-Il suo effetto di gravità è irrilevante nell'analisi di questa
-La situazione. Considerando che l'aereo che viene dietro vola a una velocità $v_A=100\ \text{m/s}$,
-che la velocità di fronte è $v_B=120\ \text{m/s}$, e che queste velocità sono costanti,
-Calcola:
-- **A.** o tempo que o primeiro projétil disparado leva para atingir o avião que vai à frente.
+Domanda 04) Due aerei da combattimento A e B volano lungo una traiettoria rettilinea e orizzontale e sono allineati. Essendo distanti tra loro di $600\ \text{m}$, quello che segue inizia una serie di spari contro l'altro, a ragione di 1 proiettile ogni quarto di secondo. La velocità dei proiettili $v_{P/A}$, rispetto all'aereo A, è costante e uguale a $500\ \text{m/s}$ e, poiché il tempo del loro percorso è molto breve, l'effetto della caduta del proiettile dovuta alla gravità è irrilevante nell'analisi di questa situazione. Considerando che l'aereo che segue vola con una velocità $v_A=100\ \text{m/s}$, che la velocità di quello che precede è $v_B=120\ \text{m/s}$ e che tali velocità sono costanti, calcola:
+- **A.** Il tempo che impiega il primo proiettile sparato per raggiungere l'aereo che procede in testa.
 - **B.** la distanza tra due proiettili lanciati consecutivamente.
-- **C.** il numero di proiettili per secondo che colpisce l'aeromobile di fronte.
+- **C.** o numero di proiettili al secondo che colpiscono l'aeromobile di fronte.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -293,20 +249,10 @@ Calcola:
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 04) Two A and A fighter jets
-B fly in a straight and horizontal path
-And they're aligned. Being distant
-$600\ \text{m}$ each other, what comes next starts
-A series of shots fired at each other,
-At the rate of one projectile every quarter of a second. The speed of the projectiles $v_{P/A}$,
-for aeroplane A, is constant and equal to $500\ \text{m/s}$ and, as its journey time
-The effect of the projectile falling by gravity is irrelevant in the analysis of this
-The situation. Considering that the aircraft coming from behind is flying at $v_A=100\ \text{m/s}$,
-that the front speed is $v_B=120\ \text{m/s}$, and that these speeds are constant,
-calculate:
-- The time it takes the first projectile to hit the aircraft ahead.
-- **B.** the distance between two consecutive launches.
-- **C.** the number of projectiles per second that hit the front aircraft.
+Question 04) Two fighter aircraft, A and B, are flying along a straight, horizontal path and are aligned. Being $600\ \text{m}$ apart from each other, the one behind starts a series of shots at the other at a rate of 1 projectile every quarter of a second. The velocity of the projectiles $v_{P/A}$ relative to aircraft A is constant and equal to $500\ \text{m/s}$, and since their flight time is very short, the effect of the projectile's fall due to gravity is irrelevant in analyzing this situation. Assuming that the aircraft behind is flying at a velocity $v_A=100\ \text{m/s}$, that the velocity of the one in front is $v_B=120\ \text{m/s}$, and that these velocities are constant, calculate:
+- **A.** The time it takes for the first projectile fired to hit the leading aircraft.
+- **B.** the distance between two projectiles launched consecutively.
+- **C.** The number of projectiles per second that strike the aircraft from the front.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -316,7 +262,7 @@ calculate:
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2006 · Fase 3 · 3ª serie — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/projectile"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2006 · Fase 3 · 3ª serie — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/projectile,topic/newtonian-mechanics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -348,22 +294,12 @@ fragmento A. (deixar indicada a raiz quadrada)
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 05) Il cannone mostrato spara una
-Granate di massa $m=6{,}00\ \text{kg}$ della voce
-$O(x_O;y_O)$ $(0\ \text{m};0\ \text{m})$ che raggiunge il suo punto più alto
-alto nella posizione $P(x_P;y_P)$ di coordinate
-$(3000\ \text{m};1125\ \text{m})$. Sono state effettuate $20{,}0\ \text{s}$ dopo il
-sparo, la granata esplode e i suoi frammenti
-a e b di massa $m_a=2{,}00\ \text{kg}$ e
-$m_b=4{,}00\ \text{kg}$, rispettivamente, cadono secondo
-tragitori coplanari alla tragitoria precedente l'esplosione. Sfrutta la resistenza dell'aria e
-Calcola:
-- **A.** il valore delle coordinate del punto di esplosione;
-- **B.** le coordinate di posizione $A(x_A;y_A)$ del frammento a nel momento in cui il frammento
-b, $1{,}0$ secondo dopo l'esplosione, tocca il suolo in un punto $B(x_B;y_B)$, la cui posizione è
-data dalle coordinate $(3000\ \text{m};300\ \text{m})$;
-c) il valore, in N, della forza F dell'esplosione, costante, di durata $1\ \text{ms}$, che ha agito nel
-Fragmento A. (lasciare indicato la radice quadrata)
+Domanda 05) Il cannone mostrato spara una granata di massa $m=6{,}00\ \text{kg}$ dalla posizione $O(x_O;y_O)$ $(0\ \text{m};0\ \text{m})$; la granata raggiunge il suo punto più alto nella posizione $P(x_P;y_P)$ di coordinate $(3000\ \text{m};1125\ \text{m})$. Trascorso $20{,}0\ \text{s}$ dopo lo sparo, la granata esplode e i suoi frammenti “a” e “b”, di massa pari rispettivamente a $m_a=2{,}00\ \text{kg}$ e $m_b=4{,}00\ \text{kg}$, cadono lungo traiettorie coplanari con la traiettoria precedente all'esplosione. Si trascuri la resistenza dell'aria e si calcoli:
+- **A.** o valore delle coordinate del punto di esplosione;
+- **B.** come coordinate di posizione $A(x_A;y_A)$ del frammento “a” nell'istante in cui il frammento
+“b”, $1{,}0$ secondi dopo l'esplosione, tocca il suolo in un punto $B(x_B;y_B)$, la cui posizione è data dalle coordinate $(3000\ \text{m};300\ \text{m})$;
+c) il valore, in N, della forza F dell'esplosione, costante, di durata $1\ \text{ms}$, che ha agito sul
+frammento A. (lasciare indicata la radice quadrata)
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]]
@@ -373,22 +309,12 @@ Fragmento A. (lasciare indicato la radice quadrata)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 05) The cannon shown fires a
-a mass of $m=6{,}00\ \text{kg}$ of heading
-$O(x_O;y_O)$ $(0\ \text{m};0\ \text{m})$ reaching its highest point
-High in the $P(x_P;y_P)$ coordinate position
-$(3000\ \text{m};1125\ \text{m})$. Decorridos $20{,}0\ \text{s}$ após o
-I shoot, the grenade explodes and its fragments
-a and b of a mass equal to $m_a=2{,}00\ \text{kg}$ and
-$m_b=4{,}00\ \text{kg}$ respectively fall to second
-Coplanar trajectories to the trajectory prior to the explosion. It disregards air resistance and
-calculate:
-- **A** the value of the explosion point coordinates;
-- **B.** the position coordinates $A(x_A;y_A)$ of the fragment a at the moment when the fragment
-b, $1{,}0$ second after the explosion, touches the ground at a point $B(x_B;y_B)$, the position of which is
-given by the coordinates $(3000\ \text{m};300\ \text{m})$;
-(c) the value in N of the force F of the explosion, constant, of duration $1\ \text{ms}$ and which acted on the
-the following information is provided: (left square root indicated)
+Question 05) The cannon shown fires a grenade of mass $m=6{,}00\ \text{kg}$ from position $O(x_O;y_O)$ $(0\ \text{m};0\ \text{m})$; the grenade reaches its highest point at position $P(x_P;y_P)$ with coordinates $(3000\ \text{m};1125\ \text{m})$. After $20{,}0\ \text{s}$ have elapsed since the firing, the grenade explodes, and its fragments “a” and “b”, with masses equal to $m_a=2{,}00\ \text{kg}$ and $m_b=4{,}00\ \text{kg}$ respectively, fall along trajectories coplanar with the trajectory prior to the explosion. Neglect air resistance and calculate:
+- **A.** the value of the coordinates of the explosion point;
+- **B.** as the position coordinates $A(x_A;y_A)$ of fragment “a” at the instant when the fragment
+“b”, $1{,}0$ seconds after the explosion, touches the ground at a point $B(x_B;y_B)$, whose position is given by the coordinates $(3000\ \text{m};300\ \text{m})$;
+c) the value, in N, of the constant explosion force F, with duration $1\ \text{ms}$, which acted on the
+Fragment A. (leave the square root symbol indicated)
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]]
@@ -398,7 +324,7 @@ the following information is provided: (left square root indicated)
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2006 · Fase 3 · 3ª serie — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/cart,object/coil"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2006 · Fase 3 · 3ª serie — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/cart,object/coil,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -432,24 +358,11 @@ exatos $10\ \text{s}$.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 06) Il camion rappresentato in
-figura trasporta una bobina di acciaio. Os
-Coefficienti di attrito statico $\mu_E$ e cinematico
-$\mu_C$, tra la bobina e la carrozzeria sono
-di $0{,}18$ e $0{,}15$ rispettivamente. Considerate
-che il camion si muova con una
-velocità di scalazione pari a $20\ \text{m/s}$ in una
-La strada in due situazioni diverse: la prima,
-su un tratto orizzontale della strada che presenta
-una curva circolare con pista inclinata
-La seconda (fig. 2) è in un
-Stretta e orizzontale della strada.
-a) Calcolare, nel primo caso, il valore minimo del raggio di curvatura della pista occupata dal
-un camion che permetta di completare la curva senza che la sua carica scenda in
-carrozzeria.
-b) Calcolare, nel secondo caso, la velocità con cui la bobina di acciaio si schianta contro la cabina
-di un veicolo quando viene costretto a frenare con un rallentamento costante e fermarsi in
-Prezzi $10\ \text{s}$.
+Domanda 06) Il camion rappresentato nella figura trasporta una bobina d'acciaio. I coefficienti di attrito statico $\mu_E$ e cinetico $\mu_C$ tra la bobina e la carrozzeria sono rispettivamente uguali a $0{,}18$ e $0{,}15$. Si consideri che il camion si stia muovendo con una velocità scalare pari a $20\ \text{m/s}$ su una strada in due situazioni distinte: la prima, in un tratto orizzontale della strada che presenta una curva circolare con la carreggiata inclinata lateralmente (fig.1), e la seconda (fig.2), in un tratto rettilineo e orizzontale della strada.
+a) Calcoli, nel primo caso, il valore minimo del raggio di curvatura della pista occupata dal
+Un camion che gli permetta di completare la curva senza che il suo carico scivoli sul cassone.
+b) Nel secondo caso, calcoli la velocità con cui il rotolo d'acciaio collide con la cabina
+dal veicolo quando è obbligato a frenare con una decelerazione costante e a fermarsi esattamente in $10\ \text{s}$.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -459,13 +372,21 @@ Prezzi $10\ \text{s}$.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 06 ) The truck shown in the figure transports a steel coil. The coefficients of static friction $\mu_E$ and kinetic friction $\mu_C$ between the coil and the truck bed are respectively equal to $0{,}18$ and $0{,}15$. Consider that the truck is moving with a scalar speed equal to $20\ \text{m/s}$ on a road in two distinct situations: the first, on a horizontal stretch of the road that has a circular curve with the track banked laterally (fig.1), and the second (fig.2), on a straight and horizontal stretch of the road.
-a) Calculate, in the first case, the smallest value of the radius of curvature of the track occupied by the truck that allows it to complete the curve without its load sliding on the truck bed.
-b) Calculate, in the second case, the speed with which the steel coil collides against the cabin of the vehicle when it is forced to brake with a constant deceleration and stop in exactly $10\ \text{s}$.
+Question 06) The truck shown in the figure is transporting a steel coil. The coefficients of static friction $\mu_E$ and kinetic friction $\mu_C$ between the coil and the truck bed are equal to $0{,}18$ and $0{,}15$, respectively. Consider that the truck is moving with a scalar speed equal to $20\ \text{m/s}$ on a road in two different situations: the first, on a horizontal section of the road that has a circular curve with the roadway banked laterally (Fig. 1), and the second (Fig. 2), on a straight, horizontal section of the road.
+a) In the first case, calculate the smallest value of the radius of curvature of the track occupied by
+A truck that enables it to complete the turn without its load sliding on the cargo bed.
+b) In the second case, calculate the speed at which the steel coil collides with the cabin.
+of the vehicle when it is forced to brake with a constant deceleration and come to a stop in exactly $10\ \text{s}$.
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Cart (object)|Cart]], [[Coil (object)|Coil]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1hnQq-trLkJDIQftCBv9dZg7hra9JWm--/view)
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2006 · Fase 3 · 3ª serie — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/pulley,object/rod"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2006 · Fase 3 · 3ª serie — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/pulley,object/rod,topic/rotational-dynamics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -494,19 +415,11 @@ intermediário da trajetória, descendo, entre o ponto mais alto e o ponto mais 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 07) Il dispositivo rappresentato contiene:
-poli incrociati come mostrato. Le polizze
-le dimensioni superiori presentano una velocità angolare $\omega$ e
-sono collegate da una barra, su cui un
-corpo di massa m si trova semplicemente
-appoggiato. Distanza dell'asse di rotazione delle
-le poli di pino che le collegano alla barra vale R e il
-il coefficiente di attrito statico tra il corpo e la barra è $\mu$. Con questi dati, sviluppa
-un'equazione che mostri il valore massimo di $\omega$:
-a) che il corpo sia ancora appoggiato sulla barra quando è al punto più alto del suo
-tragitto.
-b) che il corpo sia ancora appoggiato sulla barra, senza scivolare, quando è in punto
-intermedio della traiettoria, discendente, tra il punto più alto e il punto più basso.
+Domanda 07) Il dispositivo rappresentato contiene pulegge accoppiate come mostrato. Le pulegge maggiori hanno una velocità angolare $\omega$ ed sono collegate tra loro da una barra, sulla quale un corpo di massa m poggia semplicemente. La distanza tra l'asse di rotazione delle pulegge e il perno che le collega alla barra vale R, e il coefficiente di attrito statico tra il corpo e la barra vale $\mu$. Con questi dati, sviluppa un'equazione che mostri il valore massimo di $\omega$:
+a) affinché il corpo rimanga appoggiato alla sbarra quando si trova nel punto più alto della sua
+traiettoria.
+b) affinché il corpo rimanga appoggiato sulla barra, senza scivolare, quando si trova nel punto
+Punto intermedio della traiettoria, in discesa, tra il punto più alto e il punto più basso.
 
 **Topic:** [[Rotational Dynamics]], [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -516,19 +429,11 @@ intermedio della traiettoria, discendente, tra il punto più alto e il punto pi�
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 07) The device represented contains
-the coupling of the polishes as shown. The police
-larger have an angular velocity $\omega$ and
-are connected by a bar, on which a
-The mass body m is simply
-supported. The distance of the rotation axis of the
-The following table shows the number of points in the table:
-The body-bar friction coefficient is $\mu$. With this data, develop
-an equation showing the maximum value of $\omega$:
-(a) so that the body remains supported on the bar when it is at its highest point
+Question 07) The device shown contains coupled pulleys as illustrated. The larger pulleys have an angular velocity of $\omega$ and are connected by a rod, on which a body of mass m simply rests. The distance from the pulleys' axis of rotation to the pin that connects them to the rod is R, and the coefficient of static friction between the body and the rod is $\mu$. Using this data, derive an equation that gives the maximum value of $\omega$:
+a) so that the body remains supported on the bar when it is at the highest point of its
 trajectory.
-(b) so that the body remains supported on the bar, without sliding, when it is at the point
-The trajectory intermediate, descending, between the highest and lowest point.
+b) so that the body remains supported on the bar without sliding when it is at the point
+Intermediate point of the trajectory, descending, between the highest point and the lowest point.
 
 **Topic:** [[Rotational Dynamics]], [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -538,7 +443,7 @@ The trajectory intermediate, descending, between the highest and lowest point.
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2006 · Fase 3 · 3ª serie — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/point-charge"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2006 · Fase 3 · 3ª serie — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/point-charge,topic/magnetism,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -564,16 +469,10 @@ b) calcule as coordenadas $(x;y)$ do ponto de impacto.
 
 <div class="qlang-split" data-lang="it"></div>
 
-In questo caso, la quantità di particelle di massa è pari a quella di un nucleo.
-$1{,}00\cdot10^{-8}\ \text{kg}$ e carica elettrica positiva $q=10{,}0\ \mu\text{C}$ si muove a
-$1{,}30\cdot10^3\ \text{m/s}$ in presenza di un anteprima. Durante il viaggio
-viene sottoposta a un campo magnetico uniforme e verticale
-a bassa, di induzione $B=0{,}50\ \text{T}$. Come il tempo di percorso
-E ' troppo breve per considerare gli effetti del campo
-gravità,
-a) calcola il tempo di percorrenza della particella dal punto
-dove è rappresentata fino al punto di impatto.
-b) calcolare le coordinate $(x;y)$ del punto di impatto.
+Domanda 08) Nel vuoto, una particella di massa pari a $1{,}00\cdot10^{-8}\ \text{kg}$ e con carica elettrica positiva $q=10{,}0\ \mu\text{C}$ si muove a $1{,}30\cdot10^3\ \text{m/s}$ in direzione di uno schermo. Durante il percorso, essa è sottoposta a un campo magnetico uniforme e orientato verticalmente verso il basso, di induzione $B=0{,}50\ \text{T}$. Poiché il tempo di percorrenza è molto breve per poter considerare gli effetti del campo gravitazionale,
+a) calcoli il tempo di percorrenza della particella a partire dal punto
+dove è rappresentata fino al punto d'impatto.
+b) Calcoli le coordinate $(x;y)$ del punto d'impatto.
 
 **Topic:** [[Magnetism]], [[Electromagnetism]]
 **Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -583,16 +482,10 @@ b) calcolare le coordinate $(x;y)$ del punto di impatto.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 08) In the vacuum, a particle of equal mass
-$1{,}00\cdot10^{-8}\ \text{kg}$ and positive electrical charge $q=10{,}0\ \mu\text{C}$ moves to
-$1{,}30\cdot10^3\ \text{m/s}$ in the face of an outpost. During the journey
-It is subjected to a magnetic field, uniform and vertical.
-para baixo, de indução $B=0{,}50\ \text{T}$. As the time of travel
-It's too short to consider the effects of the field.
-gravitational force,
-(a) calculate the particle's travel time from the point
-where it is represented to the point of impact.
-(b) calculate the $(x;y)$ coordinates of the point of impact.
+Question 08) In a vacuum, a particle with mass $1{,}00\cdot10^{-8}\ \text{kg}$ and positive electric charge $q=10{,}0\ \mu\text{C}$ moves at $1{,}30\cdot10^3\ \text{m/s}$ toward a barrier. During its path, it is subjected to a uniform magnetic field directed vertically downward, with magnetic flux density $B=0{,}50\ \text{T}$. Since the travel time is too short for the effects of the gravitational field to be taken into account,
+a) Calculate the particle's travel time from the point
+from where it is represented to the point of impact.
+b) Calculate the coordinates $(x;y)$ of the impact point.
 
 **Topic:** [[Magnetism]], [[Electromagnetism]]
 **Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Kinematic Equations (metodo)|Kinematic Equations]]

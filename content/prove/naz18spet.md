@@ -60,39 +60,39 @@ Mentre è semplice misurare la quota di partenza, è estremamente difficile legg
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Loss of speed in the rebound** (55 points)
+Speed loss upon rebound (55 points)
 
-The ball left to fall freely on the board bounces back to a height less than the starting ball. With a drop height of no more than half a meter, the effect of air resistance can be assumed to be negligible. We also consider negligible the effect of the inevitable small spin induced by the fingers on the ball as it is abandoned.
+The ball dropped freely onto the board bounces back to a height less than its starting height. With a drop height not exceeding half a metre, one can assume that the effect of air resistance is negligible. We also consider negligible the effect of the inevitable small rotation induced on the ball by the fingers while it is released.
 
-We'll call the return coefficient ** ** $e_v$ the ratio of the ball's center of mass $v_0$ immediately after the impact to the speed $v$ immediately before the impact:
+We will call **coefficient of restitution** $e_v$ the ratio of the velocity $v_0$ of the ball's center of mass immediately after the collision to the velocity $v$ immediately before the collision:
 
 $$e_v = v_0 / v.$$
 
-This coefficient is characteristic of the ball-table torque, unless there are permanent deformities on the ball.
+This coefficient is characteristic of the ball-puck pair, unless there are permanent deformations on the ball.
 
-He attaches a strip of paper tape to the tablet so that it covers it for its entire length. The area of the tablet covered by the tape will be the base for the fall of the ball. With transparent adhesive tape, attach a meter of paper to the entire length of the wooden board. The same adhesive tape shall attach the shortest part of the metal angle to the handle. The longer part will be the base of the list. For greater stability, attach this base to the table plane with the paper tape, as shown in Figure 1, left.
+Attach a strip of paper adhesive tape to the board so that it covers the board along its entire length. The area of the board covered by the tape will be the base for the ball to fall onto. Using transparent adhesive tape, attach a piece of the paper measuring tape along the entire length of the wooden strip. With the same adhesive tape, fasten the shorter part of the metal angle bracket to the strip. The longer part will be the support base for the strip. For greater stability, fasten this base to the tabletop with the paper adhesive tape, as shown in Figure 1 on the left.
 
-The list will act as a cathetometer, i.e. a quota meter, and must therefore be vertical (Figure 1, right). A washing strap and the elastic shall be the indicators on the cathetometer for the ball's starting and (maximum) bounce ratio respectively. The lead wire is made by attaching the two hinges to the two ends of the sewing thread: one is made of weight, the other is supported or hung from the spring. Use the lead wire to make sure the list is vertical.
+The strip will serve as a cathetometer—that is, an elevation gauge—and must therefore be vertical (Figure 1, on the right). A clothespin and the elastic band will act as indicators on the cathetometer, for the ball's starting elevation and its (maximum) bounce elevation, respectively. Make the plumb line by attaching the two clips to the two ends of the sewing thread: one clip serves as the weight, and the other is to be placed against or hung from the clothespin. Use the plumb line to check that the strip is vertical.
 
-To determine the return coefficient, measure the bounce height by dropping the ball from different heights. Not more than 50 cm as starting height. You have to try to grab the ball after it bounces, so it doesn't fall on the table and then on the floor. For this purpose, you have some kitchen paper cropped around the table.
+To determine the coefficient of restitution, measure the rebound height by dropping the ball from different heights. Do not use a starting height greater than 50 cm. You must try to catch the ball after it has bounced, making sure it does not fall onto the table and then onto the floor. To this end, arrange some crumpled paper towels around the board.
 
-While it is easy to measure the starting altitude, it is extremely difficult to read "on the fly" on the cathetometer the maximum bounce altitude. It is easier to compare the position of an index on a cathetometer, such as an elastic, with the position of a reference point on the ball when it has reached its maximum height.
+While it is simple to measure the starting elevation, it is extremely difficult to read off the cathetometer, on the spot, the maximum elevation during the bounce. It is easier, however, to compare the position of an index on the cathetometer—such as the elastic—with the position of a reference point on the ball when the ball has reached its maximum height.
 
-**1.1**  Determine the return coefficient by measuring the starting, bounce and other measures. It records the data in a table.
+**1.1** — Determine the coefficient of restitution from measurements of the initial height, of the rebound height, and from any other measurements. Record the data in a table.
 
-**1.2**  Describe the experimental procedure followed. Indicate the reference point you chose on the ball.
+**1.2** — Describe the experimental procedure followed. Indicate which reference point you chose on the ball.
 
 <!--fig:start-->
 ![[_attachments/Naz18SpeT/Naz18SpeT_p4_f1.png]]
-*Figure 1: Cathetometer and quotation symbols*
+*Figure 1: cathetometer and elevation symbols*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/Naz18SpeT/Naz18SpeT_p4_f2.png]]
-*Figure 2: circular print on the table*
+*Figure 2: circular impression on the tablet*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/Naz18SpeT/Naz18SpeT_p4_f3.png]]
-*Figure 3: grey mark on the ball*
+*Figure 3: grey trace on the ball*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
@@ -181,6 +181,8 @@ From the dimensions of the circular traces, the duration of contact can be infer
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1U3n7kjiAzQCicG8zEQDDyACAMSGHyTlh/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1jPrh7aUYfyYnDRUmNf6LKTu5Ilmm-OCv/view)
 
+
+
 <span class="atom-split" id="q03" data-atom="q03" data-title="OII 2018 Nazionale Sperimentale — Problema 3" data-tags="nazione/italia,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/bi,topic/circuits,topic/newtonian-mechanics,argomento/meccanica,object/ball,object/capacitor,object/resistor,object/battery,object/switch"></span>
 
 <div class="qlang-switch" data-default="it"></div>
@@ -254,41 +256,41 @@ Fai almeno 20 rilevazioni di d.d.p. corrispondenti a lanci andati a buon fine. O
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Duration of the collision — Charging of a capacitor** (75 points)
+**Duration of Impact — Charging a Capacitor** (75 points)
 
-In the circuit of figure 5, a battery is connected in series with an uncharged capacitor, a resistor, and a switch $T_1$ initially open (see figure 5 on the left). If $T_1$ is closed for a time $t$, with $T_2$ open, the potential difference (p.d.) across the capacitor rises to the value $V$, from the initial null value, according to the relation:
+In the circuit of Figure 5, a battery is connected in series with a discharged capacitor, a resistor, and a switch $T_1$ that is initially open (see Figure 5 on the left). If $T_1$ is closed for a time $t$, with $T_2$ open, the potential difference across the capacitor rises to the value $V$ from its initial zero value, according to the relation:
 
 $$V = V_p\left(1 - e^{-t/(RC)}\right) \quad (1)$$
 
-where $V_p$ is the electromotive force (e.m.f.) supplied by the battery, $R = R_0 + R_p$ (with $R_0$ resistance of the resistor and $R_p$ internal resistance of the battery) and $C$ is the capacitance of the capacitor.
+where $V_p$ is the electromotive force (e.m.f.) supplied by the cell, $R = R_0 + R_p$ (with $R_0$ being the resistance of the resistor and $R_p$ being the internal resistance of the cell) and $C$ is the capacitance of the capacitor.
 
-The internal resistance of the battery $R_p$ is $(1.5 \pm 0.1)\,\Omega$, while the resistance of the resistor $R_0$ is indicated on the label attached to the resistor itself.
+The internal resistance of cell $R_p$ is $(1.5 \pm 0.1)\,\Omega$, whereas the resistance of resistor $R_0$ is indicated on the label attached to the resistor itself.
 
-If in a circuit like this one arranges for $T_1$ to close (with $T_2$ open) when the ball is in contact with the board, from the measurement of the p.d. across the capacitor one can determine the duration $t$ of the contact. If $T_2$ is closed the capacitor is short-circuited and the p.d. across its terminals becomes zero (see figure 5 on the right).
+If, in a circuit like this, $T_1$ is made to close (with $T_2$ open) when the ball is in contact with the plate, then from the measurement of the voltage across the capacitor one can deduce the duration $t$ of the contact. If $T_2$ is closed, the capacitor is short-circuited and the voltage across it becomes zero (see Figure 5 on the right).
 
-Attach 3 or 4 small strips or a small rectangle of aluminum adhesive tape on the ball without leaving wrinkles, to create conductive areas (figure 6).
+Attach 3 or 4 small strips or a small rectangle of aluminum adhesive tape to the ball without leaving any wrinkles, to create conductive areas (Figure 6).
 
-To make $T_1$, cut 2 rectangular pieces $5\text{ cm} \times 7\text{ cm}$ (approximately) of aluminum adhesive tape. Attach them at a distance of 1 mm from each other on the board, leaving a part protruding that you will fold over onto itself, with the adhesive on the inside, as shown in figure 7. This separation acts as a switch that is closed by contact with the aluminum parts applied to the ball when it falls onto it. The rubberized face of the aluminum tape is not conductive.
+To make $T_1$, cut 2 rectangular pieces $5\text{ cm} \times 7\text{ cm}$ (approximately) of aluminum adhesive tape. Attach them to the small board 1 mm apart, leaving part of each piece protruding; fold that part back on itself with the adhesive facing inward, as shown in Figure 7. This separation acts as a switch that is closed when the ball comes into contact with the aluminum parts attached to it, once the ball falls onto the switch. The rubberized side of the aluminum tape is non-conductive.
 
-To make $T_2$, cover the ends of the two arms of the clothespin with aluminum tape, taking care that they do not touch each other, as shown in figure 8. This switch too will be closed through contact with the conductive areas of the ball, before each fall.
+To create $T_2$, cover the ends of the two arms of the clothespin with aluminum tape, making sure that the ends do not touch each other, as shown in Figure 8. This switch, too, will be closed through contact with the conductive areas of the ball before each fall.
 
-Assemble the circuit as shown in figure 9 corresponding to the electrical diagram in figure 5.
+Assemble the circuit as shown in Figure 9, which corresponds to the electrical diagram in Figure 5.
 
-> **WARNING!** The capacitor, which is of the electrolytic type, has a dielectric sensitive to the direction of the internal electric field. The two polarities are indicated on the casing: the free lead, that is, the metal wire on the side of the casing colored blue, corresponds to the negative polarity and must therefore be connected to the negative pole of the battery. **IF THE CAPACITOR IS REVERSE POLARIZED, IT CAN EXPLODE. IN ANY CASE, USE SAFETY GOGGLES AND STAY AWAY.**
+**WARNING!** The capacitor, which is of the electrolytic type, has a dielectric that is sensitive to the directionality of the internal electric field. The two polarities are indicated on the casing: the free lead, i.e., the metal wire on the side of the casing colored blue, corresponds to the negative polarity and must therefore be connected to the negative terminal of the battery. **IF THE CAPACITOR IS REVERSE-POLARIZED, IT MAY EXPLODE. IN ANY CASE, WEAR SAFETY GLASSES AND KEEP CLEAR OF IT.**
 
-Turn on the multimeter with the "POWER" button. The instrument has already been set up to function as a direct-current voltmeter, with a 20 V range. Measure the e.m.f. $V_p$ across the battery with the voltmeter and record it on the answer sheet.
+Turn on the multimeter using the "POWER" button. The instrument has already been set up to operate as a DC voltmeter with a range of 20 V. Using the voltmeter, measure the electromotive force $V_p$ across the battery terminals and record it on the answer sheet.
 
-Build the circuit by connecting in series the battery, the capacitor + resistor, and $T_1$. Connect the voltmeter in parallel with the capacitor. Also connect $T_2$ in parallel with the capacitor. With the ball in contact with $T_2$, short-circuit the capacitor to discharge it from any charge, and select the 2 V range on the voltmeter.
+Build the circuit by connecting the battery, the capacitor + resistor, and $T_1$ in series. Connect the voltmeter in parallel with the capacitor. Also connect $T_2$ in parallel with the capacitor. With the ball in contact with $T_2$, short-circuit the capacitor to discharge any charge it may have, and select the 2 V range on the voltmeter.
 
-Fix the spring (switch $T_2$) so that the ball falls from a height of 25 cm above the switch $T_1$. Keep the capacitor discharged before each launch, short-circuiting it with the ball on $T_2$.
+Set the clip (switch $T_2$) so that the ball falls from a height of 25 cm above switch $T_1$. Before each launch, keep the capacitor discharged by short-circuiting it with the ball on $T_2$.
 
-Take at least 20 measurements of p.d. corresponding to successful launches. You will obtain p.d. values within a certain range. Keep in mind that the capacitor charges **only during the closing phase of the circuit**, whose duration may not coincide with that of the impact. Taking this into account, you will have to choose and consider the p.d. values that most probably were obtained in a situation of coincidence between circuit closing and impact.
+Make at least 20 voltage drop measurements corresponding to successful launches. You will obtain voltage drop values within a certain range. Keep in mind that the capacitor charges **only during the circuit-closure phase**, whose duration may not coincide with that of the impact. Taking this into account, you will need to select and consider the voltage drop values that are most likely to have been obtained when the circuit closure and the impact coincided.
 
-**3.1** — Record the voltmeter reading each time the launch was successful and the capacitor charged.
+**3.1** — Record the voltmeter reading each time the launch is successful and the capacitor has charged.
 
-**3.2** — Which value(s) do you choose to calculate the duration of the collision? What criterion did you follow for the choice?
+**3.2** — Which value(s) do you choose to calculate the duration of the impact? What criterion did you follow in making the choice?
 
-**3.3** — Derive from (1) the expression for the time $t$ for charging the capacitor $t = f(V; V_p; R; C)$, and calculate the duration of the collision for the value(s) you have chosen. The uncertainty of $t$ is not required. Limit yourself to writing its value in scientific notation, and with only the digits you consider significant.
+**3.3** — Derive from (1) the expression for the charging time $t$ of the capacitor $t = f(V; V_p; R; C)$, and calculate the duration of the impact for the value(s) you have chosen. The uncertainty of $t$ is not required. Simply write its value in scientific notation, using only the digits you consider significant.
 
 <!--fig:start-->
 ![[_attachments/Naz18SpeT/Naz18SpeT_p5_f5.png]]
@@ -300,18 +302,23 @@ Take at least 20 measurements of p.d. corresponding to successful launches. You 
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/Naz18SpeT/Naz18SpeT_p6_f7.png]]
-*Figure 7: switch T1 aluminum tape*
+*Figure 7: T1 switch, aluminum tape*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/Naz18SpeT/Naz18SpeT_p6_f8.png]]
-*Figure 8: switch T2 aluminum spring clip*
+*Figure 8: T2 spring clamp switch, aluminum*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/Naz18SpeT/Naz18SpeT_p6_f9.png]]
 *Figure 9: physical assembly of the circuit*
 <!--fig:end-->
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1jPrh7aUYfyYnDRUmNf6LKTu5Ilmm-OCv/view)
+**Topic:** [[Circuits]], [[Newtonian Mechanics]]
+**Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Ball (object)|Ball]], [[Capacitor (object)|Capacitor]], [[Resistor (object)|Resistor]], [[Battery (object)|Battery]], [[Switch (object)|Switch]]
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1U3n7kjiAzQCicG8zEQDDyACAMSGHyTlh/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1jPrh7aUYfyYnDRUmNf6LKTu5Ilmm-OCv/view)
 
 
 

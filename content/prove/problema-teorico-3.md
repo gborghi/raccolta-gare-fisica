@@ -62,38 +62,36 @@ Quale deve essere la temperatura del gas, $T_c$, in modo che la distanza di mass
 
 <div class="qlang-split" data-lang="en"></div>
 
-1. A classic estimate of the temperature at the center of the stars.
+1. A classic estimate of the temperature at the center of stars.
 
-Figure 1 is shown. Our Sun, like most stars, shines because of the thermonuclear fusion of hydrogen into helium in its core.
+Figure 1. Our Sun, like most stars, shines due to the thermonuclear fusion of hydrogen into helium in its core.
 
-Useful costs
+USEFUL CONSTANTS
 
-Costante gravitazionale = $G = 6{.}7\times10^{-11}\ \text{m}^3\,\text{kg}^{-1}\,\text{s}^2$
+Gravitational constant = $G = 6{.}7\times10^{-11}\ \text{m}^3\,\text{kg}^{-1}\,\text{s}^2$
 
-The Boltzmann constant is $k = 1{.}4\times10^{-23}\ \text{J K}^{-1}$
+Boltzmann constant = $k = 1{.}4\times10^{-23}\ \text{J K}^{-1}$
 
-Costante di Planck = $h = 6{.}6\times10^{-34}\ \text{m}^2\,\text{kg s}$
+Planck constant = $h = 6{.}6\times10^{-34}\ \text{m}^2\,\text{kg s}$
 
-The mass of the proton = $m_p = 1{.}7\times10^{-27}\ \text{kg}$
+Proton mass = $m_p = 1{.}7\times10^{-27}\ \text{kg}$
 
-The mass of the electron = $m_e = 9{.}1\times10^{-31}\ \text{kg}$
+Electron mass = $m_e = 9{.}1\times10^{-31}\ \text{kg}$
 
-The unit of electrical charge = $q = 1{.}6\times10^{-19}\ \text{C}$
+Unit of electric charge = $q = 1{.}6\times10^{-19}\ \text{C}$
 
-Costante dielettrica del vuoto = $\varepsilon_0 = 8{.}9\times10^{-12}\ \text{C}^2\,\text{N}^{-1}\,\text{m}^{-2}$
+Vacuum permittivity = $\varepsilon_0 = 8{.}9\times10^{-12}\ \text{C}^2\,\text{N}^{-1}\,\text{m}^{-2}$
 
-The total amount of the solar radius is equal to $R_S = 7{.}0\times10^8\ \text{m}$
+Solar radius = $R_S = 7{.}0\times10^8\ \text{m}$
 
-The mass of the Sun = $M_S = 2{.}0\times10^{30}\ \text{kg}$
+Mass of the Sun = $M_S = 2{.}0\times10^{30}\ \text{kg}$
 
-Assume that the gas that forms the star is pure ionized hydrogen (electrons and protons in equal quantities), and that it behaves like a perfect gas. From a classical point of view, to merge two protons, they must be brought close to a distance of the order of $10^{-15}\ \text{m}$ so that the strong nuclear force acting over short distances, and being an attractive force, can become dominant. However, to bring the two protons very close together, they must first overcome the repulsive action of Coulomb's force. It assumes classically that the two protons (considered to be pointed objects) are moving in the same direction and opposite each with speed $v_\text{rms}$, which is the average square velocity (rms) of the protons, in a one-dimensional frontal collision.
+Assume that the gas forming the star is pure ionized hydrogen (electrons and protons in equal numbers) and that it behaves as an ideal gas. From a classical standpoint, to fuse two protons, they must be brought close together to a distance on the order of $10^{-15}\ \text{m}$ so that the strong nuclear force, which acts over short distances and is an attractive force, can become dominant. However, to bring the two protons very close together, they must first overcome the repulsive action of the Coulomb force. Classically, assume that the two protons (considered as point objects) are moving in the same direction but in opposite senses, each with speed $v_\text{rms}$, which is the root-mean-square (rms) speed of the protons, in a one-dimensional head-on collision.
 
-1a
-What is the temperature of the gas, $T_c$, so that the maximum distance of approach of protons, $d_c$, is $10^{-15}\ \text{m}$? Give this and all the numerical values in this problem with at least two significant digits.
-1.5
+1a What must the temperature of the gas, $T_c$, be so that the distance of closest approach of the protons, $d_c$, is $10^{-15}\ \text{m}$? Provide this and all numerical values in this problem with at least two significant figures. 1.5
 
 <!--fig:start-->
-**p.1** — Il Sole, stella che fonde idrogeno
+**p.1** — The Sun, a star that fuses hydrogen
 ![[_attachments/problema teorico 3/problema teorico 3_p1_f1.png]]
 <!--fig:end-->
 
@@ -175,21 +173,21 @@ Ora, calcola il rapporto $M(\text{Sole})/R(\text{Sole})$ e verifica che questo v
 
 <div class="qlang-split" data-lang="en"></div>
 
-2. Conclusion that the previous estimate of temperature is wrong.
+2. Conclude that the previous estimate of the temperature is incorrect.
 
-To check whether the previous temperature estimate is reasonable, an independent method for estimating the temperature at the center of a star is needed. The structure of stars is very complicated, but we can get a meaningful understanding by making some assumptions. Stars are in equilibrium, that is, they do not expand or contract because the force directed inward due to gravity is balanced by the force directed outward due to pressure (see Figure 2). For a gas layer the equation of hydrostatic equilibrium at a given distance $r$ from the center of the star is given by
+To check whether the previous temperature estimate is reasonable, an independent method is needed to estimate the temperature at the center of a star. The structure of stars is very complicated, but we can gain significant insight by making some assumptions. Stars are in equilibrium—that is, they do not expand or contract because the inward force due to gravity is balanced by the outward force due to pressure (see figure 2). For a layer of gas at a given distance $r$ from the center of the star, the hydrostatic equilibrium equation is given by
 
 $$\frac{\Delta P}{\Delta r} = -\frac{G\,M_r\,\rho_r}{r^2},$$
 
-where $P$ is the gas pressure, $G$ the gravitational constant, $M_r$ the mass of the star within a sphere of radius $r$, and $\rho_r$ is the density of the gas in the layer considered. An estimate of the order of magnitude of the temperature in the star's core can be obtained from the values of the parameters at the star's centre and surface by making the following approximations:
+where $P$ is the gas pressure, $G$ is the gravitational constant, $M_r$ is the mass of the star contained within a sphere of radius $r$, and $\rho_r$ is the density of the gas in the layer under consideration. An order-of-magnitude estimate of the temperature in the stellar core can be obtained from the values of the parameters at the center and the surface of the star, using the following approximations:
 
 $$\Delta P \approx P_0 - P_c,$$
 
-where $P_c$ and $P_0$ are the pressure at the centre and surface of the star, respectively. Since $P_c \gg P_0$, we can assume that
+where $P_c$ and $P_0$ are respectively the pressure at the center and at the surface of the star. Since $P_c \gg P_0$, we can assume that
 
 $$\Delta P \approx -P_c.$$
 
-To the same approximation, we can write
+Within the same approximation, we can write
 
 $$\Delta r \approx R,$$
 
@@ -197,34 +195,26 @@ where $R$ is the total radius of the star, and
 
 $$M_r \approx M_R = M,$$
 
-with $M$ total mass of the star. The density can be approximated by its value at the center,
+with $M$ the total mass of the star. The density can be approximated by its value at the center,
 
 $$\rho_r \approx \rho_c.$$
 
-You can assume the pressure is the same as a perfect gas.
+You may assume that the pressure is that of an ideal gas.
 
-2a
-Find an equation for the temperature at the center of the star, $T_c$, based only on the radius and mass of the star and the physical constants.
-0.5
+2a Find an equation for the temperature at the center of the star, $T_c$, depending solely on the star's radius and mass and on physical constants. 0.5
 
-We can now use the following prediction of this model as a criterion to verify its validity:
+We can now use the following prediction from this model as a criterion for verifying its validity:
 
-2b
-Using the equation in (2a) write the expected ratio $M/R$ for a star functioning only of physical constants and $T_c$.
-0.5
+2b Using the equation found in (2a), write the expected $M/R$ ratio for a star as a function of only the physical constants and $T_c$. 0.5
 
-Figure two. The stars are in hydrostatic equilibrium, with the pressure difference balancing gravity. $\Delta P = P_\text{out} - P_\text{in}$.
+Figure 2. The stars are in hydrostatic equilibrium, with the pressure difference balancing gravity. $\Delta P = P_\text{out} - P_\text{in}$.
 
-2c
-Use the value of $T_c$ from part (1a) and find the numerical value of the expected ratio $M/R$ for a star.
-0.5
+2c Use the value of $T_c$ obtained in part (1a) and find the numerical value of the expected ratio $M/R$ for a star. 0.5
 
-2d
-Now, calculate the $M(\text{Sole})/R(\text{Sole})$ ratio and check that this value is much smaller than the one found in (2c).
-0.5
+2d Now, calculate the ratio $M(\text{Sole})/R(\text{Sole})$ and verify that this value is much smaller than the one found in (2c). 0.5
 
 <!--fig:start-->
-The following table shows the results of the calculation of the total number of stars in the sample:
+**p.3** — Star in hydrostatic equilibrium
 ![[_attachments/problema teorico 3/problema teorico 3_p3_f2.png]]
 <!--fig:end-->
 

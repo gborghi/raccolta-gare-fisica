@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Brasile 2006 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/rod,object/sphere,object/spring"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Brasile 2006 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/rod,object/sphere,object/spring,topic/rigid-body-statics,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -36,13 +36,7 @@ posição angular $\theta$ for levemente deslocada de $\theta_0$.
 
 <div class="qlang-split" data-lang="it"></div>
 
-- Quesito 1. La figura seguente mostra un sistema in equilibrio statico. La canna omogenea
-AB di $\ell = 80{,}0$ cm di lunghezza e massa scarsa è attaccata al muro verticale da un pino
-intorno alla quale poteva girare liberamente. All'estremità B della canna è un piccolo
-sfera di massa $m = 200$ g. Fissa a questa sfera e al punto C del tetto c'è un materiale elastico
-di costante elastica $k = 2{,}50$ N/m e che, quando rilassata, ha una lunghezza scarsa.
-Determina (a) l'angolo $\theta = \theta_0$ di equilibrio e (b) il periodo di oscillazione di questo sistema se la
-la posizione angolare $\theta$ è leggermente spostata da $\theta_0$.
+Domanda 1. La figura sottostante mostra un sistema in equilibrio statico. La sbarra omogenea AB, di lunghezza $\ell = 80{,}0$ cm e di massa trascurabile, è fissata al muro verticale mediante un perno attorno al quale potrebbe ruotare liberamente. All'estremità B della sbarra è fissata una piccola sfera di massa $m = 200$ g. Alla sfera e al punto C del soffitto è fissato un materiale elastico di costante elastica $k = 2{,}50$ N/m, il quale, quando è a riposo, ha una lunghezza trascurabile. Determinare (a) l'angolo $\theta = \theta_0$ di equilibrio e (b) il periodo di oscillazione di questo sistema qualora la posizione angolare $\theta$ venga leggermente spostata di $\theta_0$.
 
 **Topic:** [[Rigid Body Statics]], [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
@@ -52,13 +46,7 @@ la posizione angolare $\theta$ è leggermente spostata da $\theta_0$.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question number one. The figure below shows a system in static equilibrium. The homogeneous stem
-AB $\ell = 80{,}0$ cm long and scant mass is attached to the vertical wall by a pine
-around which it could spin freely. At the B end of the stem is a small
-The mass sphere $m = 200$ g. Attached to this sphere and to the C-point of the ceiling is an elastic material
-of a constant elasticity $k = 2{,}50$ N/m and of a despicable length when relaxed.
-Determine (a) the angle of equilibrium $\theta = \theta_0$ and (b) the period of oscillation of this system if the
-The angular position $\theta$ is slightly shifted from $\theta_0$.
+Question 1. The figure below shows a system in static equilibrium. The homogeneous rod AB, with length $\ell = 80{,}0$ cm and negligible mass, is attached to the vertical wall by a pin about which it could rotate freely. At end B of the rod, a small sphere of mass $m = 200$ g is attached. Attached to this sphere and to point C on the ceiling is an elastic material with spring constant $k = 2{,}50$ N/m, which, when relaxed, has negligible length. Determine (a) the equilibrium angle $\theta = \theta_0$ and (b) the period of oscillation of this system if the angular position $\theta$ is slightly displaced by $\theta_0$.
 
 **Topic:** [[Rigid Body Statics]], [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
@@ -68,7 +56,7 @@ The angular position $\theta$ is slightly shifted from $\theta_0$.
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Brasile 2006 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/cylinder,object/rod"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Brasile 2006 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/cylinder,object/rod,topic/rigid-body-statics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -93,15 +81,7 @@ na situação em que $\theta = 30^\circ$.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quesito 2. Un studente di fisica sta studiando le condizioni di equilibrio statico degli oggetti
-trovate sul suo tavolo di studio. Inizialmente fissa una canna cilindrica di raggi $r = 5{,}00$
-cm su una tavola orizzontale e su di essa supporta una regola plastica omogenea di lunghezza
-$L = 30{,}0$ cm e massa $m = 40{,}0$ g nella situazione di equilibrio statico illustrata in figura A. Poi,
-Applica una forza verticale $\vec{F}$ su una delle estremità della riga e osserva che il punto di
-il supporto della stessa sulla cilindrata si muove come illustrato in figura B. La sua osservazione è che
-la regola può assumere configurazioni di equilibrio statico dal momento che $\theta \leq 30^\circ$. Determina:
-Valore del coefficiente di attrito statico tra la canna e la canna e (b) intensità della forza esterna
-in cui $\theta = 30^\circ$.
+Domanda 2. Una studentessa di fisica sta studiando le condizioni di equilibrio statico di oggetti trovati sul proprio tavolo da studio. Inizialmente fissa una lattina cilindrica di raggio $r = 5{,}00$ cm su un tavolo orizzontale e, sulla sua sommità, appoggia una riga di plastica omogenea di lunghezza $L = 30{,}0$ cm e massa $m = 40{,}0$ g nella situazione di equilibrio statico illustrata nella figura A. Successivamente, applica una forza verticale $\vec{F}$ a una delle estremità della riga e osserva che il punto di appoggio della riga sul cilindro si sposta come illustrato nella figura B. Osserva che la riga può assumere configurazioni di equilibrio statico purché $\theta \leq 30^\circ$. Determinare (a) il valore del coefficiente di attrito statico tra la riga e la lattina e (b) l'intensità della forza esterna nella situazione in cui $\theta = 30^\circ$.
 
 **Topic:** [[Rigid Body Statics]], [[Newtonian Mechanics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -111,15 +91,7 @@ in cui $\theta = 30^\circ$.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question two. A physics student is investigating static equilibrium conditions of objects
-found on your study table. It initially fixes a cylindrical can of radius $r = 5{,}00$
-cm on a horizontal table and on top of it supports a homogeneous plastic length rule
-$L = 30{,}0$ cm and mass $m = 40{,}0$ g in the static equilibrium situation illustrated in Figure A. Then,
-It applies a vertical force $\vec{F}$ to one of the ends of the line and observes that the point of
-The cylinder support shall be moved as shown in Figure B. She notes that the
-The rule can assume static equilibrium settings as long as $\theta \leq 30^\circ$. Determine whether the
-value of the static friction coefficient between the rod and the can and (b) the external force intensity
-in the case where $\theta = 30^\circ$.
+Question 2. A female physics student is investigating the conditions for static equilibrium of objects found on her study desk. Initially, she fixes a cylindrical can with radius $r = 5{,}00$ cm on a horizontal table and places a homogeneous plastic ruler with length $L = 30{,}0$ cm and mass $m = 40{,}0$ g on top of the can, in the static-equilibrium situation illustrated in Figure A. Then, she applies a vertical force $\vec{F}$ to one end of the ruler and observes that the point at which the ruler rests on the cylinder shifts as illustrated in Figure B. She observes that the ruler can assume static-equilibrium configurations provided that $\theta \leq 30^\circ$. Determine (a) the value of the coefficient of static friction between the ruler and the can, and (b) the magnitude of the external force in the situation where $\theta = 30^\circ$.
 
 **Topic:** [[Rigid Body Statics]], [[Newtonian Mechanics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -129,7 +101,7 @@ in the case where $\theta = 30^\circ$.
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Brasile 2006 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/mirror,object/screen"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Brasile 2006 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/mirror,object/screen,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -151,12 +123,7 @@ de $y_\text{max}$ sabendo que esse se encontra próximo a $R/2$.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 3. Una fonte di luce laser è posizionata in modo che il suo fascio di luce sia parallelo a quello di
-L'asse x e punta su uno specchio cilindrico di raggio R la cui superficie tangente un anteparato
-piano opaco come illustrato nella figura seguente. Sopra e davanti allo specchio, segnati da
-A e B hanno un'apertura di larghezza R. Determina (a) un'equazione per $y_\text{max}$, il più grande
-Valore che y può assumere in modo che il fascio riflettuto attraversare l'apertura e (b) stima il valore
-di $y_\text{max}$ sapendo che esso si trova vicino a $R/2$.
+Domanda 3. Una sorgente luminosa laser è posizionata in modo che il suo fascio di luce sia parallelo all'asse x e sia diretto verso uno specchio cilindrico di raggio R, la cui superficie è tangente a uno schermo piano opaco, come illustrato nella figura sottostante. Sopra e davanti allo specchio, delimitati dai punti A e B, vi è un'apertura di larghezza R. Determina (a) un'equazione per $y_\text{max}$, il valore massimo che y può assumere affinché il fascio riflesso attraversi l'apertura, e (b) stima il valore di $y_\text{max}$ sapendo che esso è vicino a $R/2$.
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Ray Tracing (metodo)|Ray Tracing]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -166,12 +133,7 @@ di $y_\text{max}$ sapendo che esso si trova vicino a $R/2$.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question three. A laser light source is positioned so that its beam of light is parallel to the
-x-axis and points to a cylindrical mirror of radius R whose surface tangents a forecastle
-opaque plane as shown in the figure below. Above and in front of the mirror, marked by
-A and B points have a wide opening R. Determine (a) an equation for $y_\text{max}$, the largest
-the value that y can assume so that the reflected beam passes through the aperture and (b) estimate the value
-of $y_\text{max}$ knowing that it is close to $R/2$.
+Question 3. A laser light source is positioned so that its light beam is parallel to the x-axis and is directed toward a cylindrical mirror of radius R, whose surface is tangent to an opaque flat baffle as illustrated in the figure below. Above and in front of the mirror, marked by points A and B, there is an opening of width R. Determine (a) an equation for $y_\text{max}$, the greatest value that y can take such that the reflected beam passes through the opening, and (b) estimate the value of $y_\text{max}$, knowing that it is close to $R/2$.
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Ray Tracing (metodo)|Ray Tracing]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -181,7 +143,7 @@ of $y_\text{max}$ knowing that it is close to $R/2$.
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Brasile 2006 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/gas,object/resistor,object/battery"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Brasile 2006 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/gas,object/resistor,object/battery,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -207,16 +169,7 @@ r que devem ser utilizados para que $P = P_0$.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quattro. In un laboratorio è necessario riscaldare un campione di gas a un tasso costante
-de $P_0 = 20{,}0$ W. Per questo motivo è stato costruito il circuito illustrato qui sotto dove $V_0 = 6{,}0$
-V e le resistenze R e r devono essere opportunamente scelte. La resistenza r è inserita
-all'interno del compartimento del gas per il riscaldamento, sarà subito sottoposta a grandi
-variazioni di temperatura. Nella figura, la linea puntata rappresenta il sottosistema in cui r
-è inserito. L'obiettivo del circuito elettrico è quello di far scendere la potenza P nel resistore
-r, $P(r, R)$, varia il meno possibile nonostante l'inevitabile variazione di r con la temperatura del
-gas. Questo può essere raggiunto se per un dato R, r è scelto come massimo $P(r, R)$.
-Determina (a) $P(r, R)$, (b) il rapporto tra r e R che massimizza $P(r, R)$ e (c) i valori di R e
-r che devono essere utilizzati per $P = P_0$.
+Domanda 4. In un laboratorio è necessario riscaldare un campione di gas a una velocità costante di $P_0 = 20{,}0$ W. A tale scopo è stato realizzato il circuito illustrato di seguito, in cui $V_0 = 6{,}0$ V e le resistenze R e r devono essere scelte opportunamente. La resistenza r è inserita all'interno del compartimento del gas al fine di riscaldarlo; pertanto sarà soggetta a forti variazioni di temperatura. Nella figura, la linea tratteggiata rappresenta il sottosistema in cui r è inserita. Lo scopo del circuito elettrico è far sì che la potenza P dissipata nella resistenza r, $P(r, R)$, vari il meno possibile nonostante l'inevitabile variazione di r con la temperatura del gas. Ciò può essere ottenuto se, per un dato R, r viene scelta come un massimo di $P(r, R)$. Determinate (a) $P(r, R)$, (b) la relazione tra r e R che massimizza $P(r, R)$ e (c) i valori di R e r da utilizzare affinché $P = P_0$.
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Physical Modeling (metodo)|Physical Modeling]], [[Calculus-Integration (metodo)|Calculus-Integration]]
@@ -226,16 +179,7 @@ r che devono essere utilizzati per $P = P_0$.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question four. In a laboratory, a sample of gas must be heated at a constant rate.
-de $P_0 = 20{,}0$ W. To this end the circuit illustrated below was constructed where $V_0 = 6{,}0$
-V and resistors R and r shall be chosen appropriately. Resistance r is inserted
-The gas is then placed inside the gas chamber for heating purposes and will soon be subject to large
-temperature changes. In the figure, the dotted line represents the subsystem in which r
-It's inserted. The purpose of the electrical circuit is to cause the power P to dissipate in the resistor
-r, $P(r, R)$, varie o menos possível apesar da inevitável variação de r com a temperatura do
-Gas. This can be achieved if, for a given R, r is chosen as a maximum of $P(r, R)$.
-Determine (a) $P(r, R)$, (b) the ratio of r to R that maximizes $P(r, R)$ and (c) the values of R and
-r which must be used to $P = P_0$.
+Question 4. In a laboratory, it is necessary to heat a gas sample at a constant rate of $P_0 = 20{,}0$ W. To this end, the circuit illustrated below was constructed, where $V_0 = 6{,}0$ V and the resistances R and r must be chosen appropriately. The resistance r is placed inside the gas compartment in order to heat the gas; therefore, it will be subject to large temperature variations. In the figure, the dashed line represents the subsystem in which r is located. The purpose of the electrical circuit is to ensure that the power P dissipated in the resistor r, $P(r, R)$, varies as little as possible despite the inevitable variation of r with the gas temperature. This can be achieved if, for a given R, r is chosen to be at most $P(r, R)$. Determine (a) $P(r, R)$, (b) the relationship between r and R that maximizes $P(r, R)$, and (c) the values of R and r that should be used so that $P = P_0$.
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Physical Modeling (metodo)|Physical Modeling]], [[Calculus-Integration (metodo)|Calculus-Integration]]
@@ -245,7 +189,7 @@ r which must be used to $P = P_0$.
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Brasile 2006 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/disk"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Brasile 2006 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/disk,topic/rotational-dynamics,topic/conservation-of-momentum,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -269,14 +213,7 @@ $I_a = mr^2$ e do disco $I_d = mr^2/2$.)
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quinta domanda. Un anello di r e massa m ruota senza scivolare in un piano orizzontale,
-coefficienti di attrito statico e cinetico pari a $\mu$ quando in istante $t = 0$ si scontrano con
-un muro liscio. Prima dello shock la velocità del centro di massa dell'anello è $V_0$ e lo shock è
-istantaneo e perfettamente elastico, che si traduce solo nell'impulso
-orizzontale nell'anello. Determina l'istante a partire dal quale la velocità del centro del anello
-è costante e (b) il valore di questa velocità. (c) Ripeta il problema ma con l'anello
-sostituito da un disco uniforme della stessa dimensione. (Dati: momento di inerzia dell'anello)
-$I_a = mr^2$ e del disco $I_d = mr^2/2$.)
+Domanda 5. Un anello di raggio r e massa m rotola senza slittare su un piano orizzontale, con coefficienti di attrito statico e cinetico uguali a $\mu$, quando all'istante $t = 0$ urta contro una parete liscia. Prima dell'urto, la velocità del centro di massa dell'anello è $V_0$, e l'urto è istantaneo e perfettamente elastico, cosicché si traduce unicamente nell'applicazione di un impulso orizzontale sull'anello. Determinare (a) l'istante a partire dal quale la velocità del centro dell'anello è costante e (b) il valore di tale velocità. (c) Risolvere di nuovo il problema, ma sostituendo l'anello con un disco uniforme della stessa dimensione. (Dati: momento d'inerzia dell'anello $I_a = mr^2$ e del disco $I_d = mr^2/2$.)
 
 **Topic:** [[Rotational Dynamics]], [[Conservation of Momentum]], [[Newtonian Mechanics]]
 **Metodi:** [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -286,14 +223,7 @@ $I_a = mr^2$ e del disco $I_d = mr^2/2$.)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question five. A ring of radius r and mass m rolls without slipping in a horizontal plane,
-coeficientes de atrito estático e cinético iguais a $\mu$, quando no instante $t = 0$ se choca contra
-A smooth wall. Before the shock the centre of mass of the ring is $V_0$ and the shock is
-instantaneous and perfectly elastic so that it results only in the application of a single impulse
-horizontal in the ring. Determine the instant from which the centre of the ring speed
-is constant and (b) the value of this speed. (c) Repeat the problem but with the ring being
-replaced by a uniform disk of the same size. (Data: moment of inertia of the ring
-$I_a = mr^2$ and the disc $I_d = mr^2/2$.)
+Question 5. A ring of radius r and mass m rolls without slipping on a horizontal plane whose coefficients of static and kinetic friction are equal to $\mu$, when at time $t = 0$ it strikes a smooth wall. Before the impact, the velocity of the ring's center of mass is $V_0$, and the impact is instantaneous and perfectly elastic, so that it results only in the application of a horizontal impulse to the ring. Determine (a) the instant from which the velocity of the ring's center is constant, and (b) the value of this velocity. (c) Repeat the problem but with the ring replaced by a uniform disk of the same dimensions. (Data: the moment of inertia of the ring is $I_a = mr^2$ and that of the disk is $I_d = mr^2/2$.)
 
 **Topic:** [[Rotational Dynamics]], [[Conservation of Momentum]], [[Newtonian Mechanics]]
 **Metodi:** [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -303,7 +233,7 @@ $I_a = mr^2$ and the disc $I_d = mr^2/2$.)
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Brasile 2006 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/electron"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Brasile 2006 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/electron,topic/electromagnetic-induction,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -327,14 +257,7 @@ mudança na velocidade do elétron?
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quesito 6. Un elettrone (carica $-e$) si muove a velocità costante $v_0$ in un'orbita circolare
-La luce di un'orbita circolare, per ogni motivo, può essere
-essere considerata una spira). Durante l'intervallo di tempo $\tau$ un campo magnetico emerge
-perpendicolare al piano di orbita che va da 0 a B. (a) Mostra che la variazione della velocità
-l'elettrone è indipendente da $\tau$. (b) Se il momento angolare dell'elettrone fosse quantificato da
-la stessa regola adottata da Bohr per un elettrone in atomo di idrogeno, $L = n\dfrac{h}{2\pi}$, dove h è
-La costante di Planck e n è un intero, che sarebbe il minimo valore di B in grado di indurre un
-cambiamento della velocità dell'elettrone?
+Domanda 6. Un elettrone (carica $-e$) si muove con velocità costante $v_0$ su un'orbita circolare di raggio R grazie all'azione di una forza centrale (l'orbita circolare, a tutti gli effetti, può essere considerata una spira). Durante l'intervallo di tempo $\tau$ sorge un campo magnetico perpendicolare al piano dell'orbita, che varia da 0 a B. (a) Dimostrare che la variazione della velocità dell'elettrone è indipendente da $\tau$. (b) Se il momento angolare dell'elettrone fosse quantizzato secondo la stessa regola adottata da Bohr per un elettrone nell'atomo di idrogeno, $L = n\dfrac{h}{2\pi}$, dove h è la costante di Planck e n è un numero intero, quale sarebbe il valore minimo di B in grado di indurre una variazione nella velocità dell'elettrone?
 
 **Topic:** [[Electromagnetic Induction]], [[Modern-Quantum Physics]]
 **Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Bohr Model & Quantization (metodo)|Bohr Model & Quantization]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
@@ -344,14 +267,7 @@ cambiamento della velocità dell'elettrone?
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question number six. An electron (charge $-e$) moves at a constant speed $v_0$ in a circular orbit
-The radius R is due to the action of a central force (circular orbit, for all intents and purposes, can be
-be considered a spire). During the time interval $\tau$ a magnetic field arises
-perpendicular to the plane of the orbit ranging from 0 to B. (a) Show that the change in speed
-The electron is independent of $\tau$. (b) If the angular momentum of the electron were quantified by
-The same rule adopted by Bohr for an electron in a hydrogen atom, $L = n\dfrac{h}{2\pi}$, where h is
-Planck's constant e n is an integer, which would be the smallest value of B capable of inducing a
-change in the speed of the electron?
+Question 6. An electron (charge $-e$) moves with constant speed $v_0$ in a circular orbit of radius R due to a central force (for all practical purposes, the circular orbit can be regarded as a loop). During the time interval $\tau$, a magnetic field perpendicular to the plane of the orbit arises and varies from 0 to B. (a) Show that the change in the electron's speed is independent of $\tau$. (b) If the electron's angular momentum were quantized by the same rule adopted by Bohr for an electron in a hydrogen atom, $L = n\dfrac{h}{2\pi}$, where h is Planck's constant and n is an integer, what would be the smallest value of B capable of inducing a change in the electron's speed?
 
 **Topic:** [[Electromagnetic Induction]], [[Modern-Quantum Physics]]
 **Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Bohr Model & Quantization (metodo)|Bohr Model & Quantization]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
@@ -361,7 +277,7 @@ change in the speed of the electron?
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Brasile 2006 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/gas,object/tank-container"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="Brasile 2006 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/gas,object/tank-container,topic/kinetic-theory,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -378,45 +294,33 @@ a pressão da câmara 1 é $P_1$, qual o valor da pressão na câmara 2 na situa
 **Topic:** [[Kinetic Theory]], [[Thermodynamics]]
 **Metodi:** [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Statistical Averaging (metodo)|Statistical Averaging]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1VpgQVJPLWVcoaybh1yPvOweMPqe_aHRC/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quesito 7. Se un contenitore contenente un gas rarifato presenta una piccola apertura
-si verifica un fenomeno chiamato effusione in cui il numero di molecole che usci dal recipiente è
-proporzionale $n\bar{v}$ dove n è la densità del gas e $\bar{v}$ è la velocità scalare media delle molecole.
-Considerate un recipiente diviso in due camere con una piccola apertura tra di loro e che
-contiene un gas rarifato. Le condizioni sono tali che si verifica il fenomeno di effusione tra una
-camera e un'altra. Se le camere 1 e 2 sono tenute rispettivamente a temperature $T_1$ e $T_2$, e
-la pressione della camera 1 è $P_1$, qual è il valore della pressione nella camera 2 in equilibrio?
+Domanda 7. Se un recipiente che contiene un gas rarefatto presenta una piccola apertura, si verifica un fenomeno chiamato effusione, in cui il numero di molecole che escono dal recipiente è proporzionale a $n\bar{v}$, dove n è la densità del gas e $\bar{v}$ è la velocità scalare media delle molecole. Si consideri un recipiente diviso in due camere, con una piccola apertura tra di esse, e che contiene un gas rarefatto. Le condizioni sono tali che tra una camera e l'altra si verifica il fenomeno dell'effusione. Se le camere 1 e 2 sono mantenute, rispettivamente, a temperature $T_1$ e $T_2$, e la pressione della camera 1 è $P_1$, qual è il valore della pressione nella camera 2 nella situazione di equilibrio?
 
 **Topic:** [[Kinetic Theory]], [[Thermodynamics]]
 **Metodi:** [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Statistical Averaging (metodo)|Statistical Averaging]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1VpgQVJPLWVcoaybh1yPvOweMPqe_aHRC/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question seven. If a container containing a rarefied gas has a small opening
-There's a phenomenon called effusion where the number of molecules that come out of the container is
-proportional $n\bar{v}$ where n is the gas density and $\bar{v}$ is the average molecular velocity.
-Consider a container divided into two chambers with a small opening between them and which
-It contains a rarefied gas. The conditions are such that the phenomenon of effusion occurs between a
-camera and another. If chambers 1 and 2 are maintained at $T_1$ and $T_2$ temperatures respectively, and
-the pressure of chamber 1 is $P_1$, what is the pressure value in chamber 2 in the equilibrium situation?
+Question 7. If a container holding a rarefied gas has a small opening, a phenomenon called effusion occurs, in which the number of molecules leaving the container is proportional to $n\bar{v}$, where n is the gas density and $\bar{v}$ is the mean scalar speed of the molecules. Consider a container divided into two chambers with a small opening between them, and containing a rarefied gas. The conditions are such that effusion occurs between the two chambers. If chambers 1 and 2 are maintained at temperatures $T_1$ and $T_2$, respectively, and the pressure in chamber 1 is $P_1$, what is the pressure in chamber 2 in the equilibrium situation?
 
 **Topic:** [[Kinetic Theory]], [[Thermodynamics]]
 **Metodi:** [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Statistical Averaging (metodo)|Statistical Averaging]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1VpgQVJPLWVcoaybh1yPvOweMPqe_aHRC/view)
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="Brasile 2006 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/pipe-tube"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="Brasile 2006 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/pipe-tube,topic/fluid-mechanics,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -434,40 +338,26 @@ líquido.
 **Topic:** [[Fluid Mechanics]], [[Rotational Dynamics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1VpgQVJPLWVcoaybh1yPvOweMPqe_aHRC/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 8. La figura seguente illustra un tubo sottile con le estremità aperte in U,
-in riposato, contenente acqua fino a $H = 10$ cm. Lavorando un motore è possibile fare
-con il tutto girato a velocità angolare costante $\omega$ attorno all'asse verticale e centrato
-nel ramo sinistro del tubo. Per quale valore $\omega$ l'acqua è sul limite di uscita dal tubo?
-Si deve considerare il fatto che, la pressione di equilibrio dei liquidi che sono all'interno
-di contenitori in rotazione uniforme varia con la distanza r all'asse di rotazione in base a:
-espressione $p = p_c + \dfrac{1}{2}\rho\omega^2 r^2$ dove $p_c$ è la pressione del liquido sull'asse e $\rho$ è la densità del
-liquido.
+Domanda 8. La figura sottostante illustra un tubo sottile a U con le estremità aperte, in quiete, che contiene acqua fino al livello di $H = 10$ cm. Azionando un motore, è possibile far ruotare il tubo con velocità angolare costante $\omega$ attorno all'asse verticale y centrato sul ramo sinistro del tubo. Per quale valore di $\omega$ l'acqua è sul punto di fuoriuscire dal tubo? Nelle proprie considerazioni, si utilizzi il fatto che la pressione di equilibrio dei liquidi contenuti in recipienti in rotazione uniforme varia con la distanza r dall'asse di rotazione secondo l'espressione $p = p_c + \dfrac{1}{2}\rho\omega^2 r^2$, dove $p_c$ è la pressione del liquido sull'asse e $\rho$ è la densità del liquido.
 
 **Topic:** [[Fluid Mechanics]], [[Rotational Dynamics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1VpgQVJPLWVcoaybh1yPvOweMPqe_aHRC/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question eight. The figure below illustrates a thin tube with open U-shaped ends.
-at rest, and containing water up to $H = 10$ cm. By operating an engine, you can do
-where the whole rotates at a constant angular speed $\omega$ around the vertical y-axis
-in the left branch of the tube. What value of $\omega$ is the water on the escape limit from the pipe?
-Use in your considerations the fact that the equilibrium pressure of liquids that are inside
-of uniformly rotating containers varies with the distance r to the rotating axis according to
-expression $p = p_c + \dfrac{1}{2}\rho\omega^2 r^2$ where $p_c$ is the pressure of the liquid on the axis and $\rho$ is the density of the
-liquid.
+Question 8. The figure below illustrates a thin U-shaped tube with open ends, at rest, containing water up to a level of $H = 10$ cm. By activating a motor, it is possible to make the tube rotate with a constant angular velocity $\omega$ about the vertical y-axis centered on the left limb of the tube. For what value of $\omega$ is the water at the point of escaping from the tube? In your considerations, use the fact that the equilibrium pressure of liquids inside containers undergoing uniform rotation varies with the distance r from the axis of rotation according to the expression $p = p_c + \dfrac{1}{2}\rho\omega^2 r^2$, where $p_c$ is the pressure of the liquid on the axis and $\rho$ is the density of the liquid.
 
 **Topic:** [[Fluid Mechanics]], [[Rotational Dynamics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1VpgQVJPLWVcoaybh1yPvOweMPqe_aHRC/view)

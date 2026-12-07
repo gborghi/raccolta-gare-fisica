@@ -5,8 +5,6 @@ concept_id: method_thin_lens_&_mirror_equation
 tags:
   - graph/method
 ---
-<img class="concept-icon" src="../static/concept-icons/thin-lens-mirror-equation-metodo.svg" alt="" loading="lazy">
-
 
 
 *Method* — **485** problemi/quesiti.

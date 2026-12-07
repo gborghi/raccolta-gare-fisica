@@ -12,7 +12,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2018 · Prova sperimentale · Il raggio dell'arcobaleno — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/prism"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2018 · Prova sperimentale · Il raggio dell'arcobaleno — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/prism,topic/geometric-optics,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -55,7 +55,7 @@ You can get it by finding the mean of the OA and OB distances. Present the data 
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2018 · Prova sperimentale · Il raggio dell'arcobaleno — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/prism"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2018 · Prova sperimentale · Il raggio dell'arcobaleno — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/prism,topic/geometric-optics,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -92,7 +92,7 @@ You can get it by finding the mean of the OA and OB distances. Present the data 
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2018 · Prova sperimentale · Il raggio dell'arcobaleno — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/prism"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2018 · Prova sperimentale · Il raggio dell'arcobaleno — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/prism,topic/geometric-optics,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -138,7 +138,7 @@ $\delta max$ for the red colour. (3 p.)
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Spagna 2018 · Prova sperimentale · Il raggio dell'arcobaleno — Quesito 4" data-tags="kg/prova,paese/Spagna,comp/Spagna"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Spagna 2018 · Prova sperimentale · Il raggio dell'arcobaleno — Quesito 4" data-tags="kg/prova,paese/Spagna,comp/Spagna,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -175,7 +175,7 @@ $\delta max$ for the red colour. (3 p.)
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Spagna 2018 · Prova sperimentale · Il raggio dell'arcobaleno — Quesito 5" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/prism"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Spagna 2018 · Prova sperimentale · Il raggio dell'arcobaleno — Quesito 5" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/prism,topic/geometric-optics,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -195,10 +195,8 @@ suavemente por estos puntos. (2 p.)
 
 <div class="qlang-split" data-lang="it"></div>
 
-5. L'espressione (1) consente di correlare n con $\delta max$, ma non è possibile chiarire n. Costruisci una tabella in cui
-i gradi $\delta max$ per n compresi tra 1,45 e 1,55 sono raccolti a intervalli di 0,01. Trasferimento
-a un grafico, con $\delta max$ in ordinati e n in abscissi, i valori precedenti e tracciare la linea che passa
-- Le cose sono molto delicate. (2 p.)
+5. L'espressione (1) consente di mettere in relazione n con $\delta max$, ma non è possibile isolare n. Costruisca una tabella in cui
+Si raccolgano, in gradi, gli angoli $\delta max$ per n compresi tra 1,45 e 1,55, a intervalli di 0,01. Si riportino su un grafico, con $\delta max$ sull'asse delle ordinate e n sull'asse delle ascisse, i valori precedenti, e si tracci la linea che passa dolcemente per questi punti. (2 p.)
 
 **Topic:** [[Geometric Optics]], [[Wave Optics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Snell's Law (metodo)|Snell's Law]], [[Graph Linearization (metodo)|Graph Linearization]]
@@ -208,10 +206,8 @@ a un grafico, con $\delta max$ in ordinati e n in abscissi, i valori precedenti 
 
 <div class="qlang-split" data-lang="en"></div>
 
-5. The expression (1) allows to relate n to $\delta max$, but it is not possible to clear n. Build a table where
-The angles $\delta max$ for n between 1,45 and 1,55 shall be collected in degrees at intervals of 0,01. Move it
-to a graph, with $\delta max$ in order and n in abscises, the values above and draw the line that passes
-gently through these points. (2 p.)
+5. Expression (1) makes it possible to relate n to $\delta max$, but n cannot be isolated. Construct a table in which
+Collect, in degrees, the angles $\delta max$ for n values ranging from 1.45 to 1.55 at 0.01 intervals. Plot the above values on a graph with $\delta max$ on the y-axis and n on the x-axis, and draw the line that passes smoothly through these points. (2 pts.)
 
 **Topic:** [[Geometric Optics]], [[Wave Optics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Snell's Law (metodo)|Snell's Law]], [[Graph Linearization (metodo)|Graph Linearization]]
@@ -221,7 +217,7 @@ gently through these points. (2 p.)
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Spagna 2018 · Prova sperimentale · Il raggio dell'arcobaleno — Quesito 6" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/prism"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Spagna 2018 · Prova sperimentale · Il raggio dell'arcobaleno — Quesito 6" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/prism,topic/geometric-optics,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -248,6 +244,7 @@ per il colore rosso. Se possibile, prova a ottenere n con tre decimali. (2 p.)
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Prism (object)|Prism]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1WeevHGmlfM3FohhJTuVL0NEgmXFqSqB_/view)
+**Risposta:** **1,516**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -259,10 +256,11 @@ for the red. If possible, try to get n with three decimals. (2 p.)
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Prism (object)|Prism]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1WeevHGmlfM3FohhJTuVL0NEgmXFqSqB_/view)
+**Answer:** **1,516**
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Spagna 2018 · Prova sperimentale · Il raggio dell'arcobaleno — Quesito 7" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/prism"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="Spagna 2018 · Prova sperimentale · Il raggio dell'arcobaleno — Quesito 7" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/prism,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -553,566 +551,116 @@ n
 
 <div class="qlang-split" data-lang="it"></div>
 
-7. Riutilizzando il grafico di cui al paragrafo 5, si fa un'estimazione dell'incertezza di n. Scrivi il
-Il risultato finale dell'esperimento (n per il colore rosso con la sua incertezza) con il numero adeguato di
-cifre significative. (3 p.)
+7. Utilizzando di nuovo il grafico della sezione 5, stimi l'incertezza di n. Scriva il
+Risultato finale dell'esperimento (n per il colore rosso con la sua incertezza), con il numero adeguato di cifre significative. (3 p.)
 
-Fig. 8
-b
-Parte
-specchiato
-Led
-Scalza
-su
-supporto
-Base di
-lavoro
-x
-y
-A
-B
-$\delta max$
-y
-O
-a
-Il raggio dell'arcobaleno
-Soluzione
+Fig. 8 b Parte specchiata Led Asta sul supporto Base di lavoro x y A B $\delta max$ y O a Il raggio dell'arcobaleno Soluzione
 
-1.- Tabella di dati, per il colore rosso
-x (cm) 13,0 14,0 15,0 16,0 17,0 18,0 19,0 20,0 21,0 22,0 23,0 24,0 25,0 26,0 27,0 28,0
-y (cm)
-5,8
-6,1
-6,5
-6,9
-7,3
-7,8
-8,1
-8,5
-8,9
-9,3
-9,7 10,1 10,5 10,9 11,2 11,6
+1.- Tabella dei dati, per il colore rosso x (cm) 13,0 14,0 15,0 16,0 17,0 18,0 19,0 20,0 21,0 22,0 23,0 24,0 25,0 26,0 27,0 28,0 y (cm) 5,8 6,1 6,5 6,9 7,3 7,8 8,1 8,5 8,9 9,3 9,7 10,1 10,5 10,9 11,2 11,6
 
 2.- Grafica
 
-3. - Aggiustamento.
+3.- Regolazione.
 
-I punti si adattano bene a una retta, come previsto in (2).
-La pendenza può essere determinata dalle coordinate di due punti ausiliari lontani sulla retta
-e situati in incroci della rete, per facilitare la lettura precisa: A(12,6; 5,6) e B(28,4; 11,8).
-Si ottiene un pendente
+I punti si adattano bene a una retta, in accordo con quanto previsto in (2). La pendenza può essere determinata a partire dalle coordinate di due punti ausiliari distanti sulla retta e situati agli incroci della griglia, per facilitarne la lettura precisa: A(12,6; 5,6) e B(28,4; 11,8). Si ottiene una pendenza
 
-B
-A
-B
-A
-0,3924
-y
-y
-p
-x
-x
-$-$
-=
-=
-$-$
+B A B A 0,3924 y y p x x $-$ = = $-$
 
-La pendenza ottenuta con il metodo dei minimi quadrati è mostrata nel grafico e ha un valore
-simile.
-Secondo (2), questa pendenza è la tangente dell'angolo dell'arcobaleno per il colore rosso. Quindi
+La pendenza ottenuta applicando il metodo dei minimi quadrati è riportata nel grafico e ha un valore simile. Secondo (2), questa pendenza è la tangente dell'angolo dell'arcobaleno per il colore rosso. Pertanto
 
-1
-Max
-così
-21,43o
-p
-$\delta$
-$-$
-=
-=
+1 max tan 21,43° p $\delta$ $-$ = =
 
-y = 0,3929x + 0,6447
-5
-6
-7
-8
-9
-10
-11
-12
-12
-14
-16
-18
-20
-22
-24
-26
-28
-30
-y (cm)
-x (cm)
-A
-B
-4.- Incertezza di
-Max
-$\delta$
-.
-Si osserva che la dispersione dei punti sperimentali rispetto alla retta migliore è molto bassa. La
-L'incertezza dei punti sperimentali può essere stimata in
-1 mm
-y
-$\Delta=$
-dato che la linea verticale è rossa
-che si osserva non è molto nitida e ha una larghezza non sconsiderata. La barra di errore
-La dimensione di un punto di riferimento corrisponde praticamente alla dimensione dei punti disegnati. In considerazione di questo, in
-La seguente grafica presenta le linee rette che, con le pendenti massime e minime, si adattano
-ragionevolmente ai punti sperimentali, con le pendenti fissate.
+y = 0,3929x + 0,6447 5 6 7 8 9 10 11 12 12 14 16 18 20 22 24 26 28 30 y (cm) x (cm) A B 4.- Incertezza di max $\delta$ . Si osserva che la dispersione dei punti sperimentali rispetto alla migliore retta è molto bassa. L'incertezza dei punti sperimentali può essere stimata in 1 mm e $\Delta=$ poiché la linea verticale rossa visibile non è molto netta e inoltre ha una larghezza non trascurabile. La barra d'errore corrispondente coincide praticamente con le dimensioni dei punti disegnati. Tenendo conto di ciò, nel grafico seguente vengono presentate le rette che, con pendenza massima e minima, si adattano ragionevolmente ai punti sperimentali, insieme alle pendenze calibrate.
 
-Da queste due pendenti si ottengono i valori massimi e minimi di
-Max
-$\delta$
-. La sua incertezza è la
-la semidifferenza di questi valori. Si ottiene
+A partire da queste due pendenze si ottengono il valore massimo e il valore minimo di max $\delta$. La sua incertezza è la semidifferenza di questi valori. Si ottiene
 
-Max
-0,25o
-$\delta$
-$\Delta$
-=
+max 0,25° $\delta$ $\Delta$ =
 
-Un trattamento statistico rileva che l'errore tipico di
-Max
-$\delta$
-La differenza tra i valori di riferimento e i valori di riferimento è di 0,11°.
-l'incertezza, con una affidabilità del 95%, è di 0,23o.
+Con un trattamento statistico si ottiene che l'errore tipico di max $\delta$ è di 0,11°, e che il margine di incertezza, con una affidabilità del 95%, è di 0,23°.
 
-5.- Tabella e grafica
-(max)
-n
-$\delta$
-.
+5.- Tabella e grafico max( ) n $\delta$ .
 
-n
-1,45
-1,46
-1,47
-1,48
-1,49
-1,50
-1,51
-1,52
-1,53
-1,54
-1,55
-Max
-$\delta$
+n 1,45 1,46 1,47 1,48 1,49 1,50 1,51 1,52 1,53 1,54 1,55 max $\delta$
 
-27,69
-26,66
-25,67
-24,70
-23,76
-22,84
-21,95
-21,08
-20,24
-19,42 18,62
+27,69 26,66 25,67 24,70 23,76 22,84 21,95 21,08 20,24 19,42 18,62
 
-y = 0,3975x + 0,5519
-y = 0,3873x + 0,7595
-5
-6
-7
-8
-9
-10
-11
-12
-12
-14
-16
-18
-20
-22
-24
-26
-28
-30
-y (cm)
-x (cm)
-6.- Considerando il valore
-Max
-21,43o
-$\delta$
-=
-Il grafico di cui al paragrafo 3 indica che, per il colore rosso,
-n =1,516
-L'incertezza della lettura in grafica è di ordine di alcune unità in quarto decimale, quindi
-la terza decima di n può essere considerata significativa.
-L'accuratezza di questo risultato potrebbe essere migliorata utilizzando un grafico con un intervallo inferiore a n, per
-per esempio tra 1,51 e 1,52, o per altri metodi numerici. Ma, come vedremo nel prossimo paragrafo, non
-occorre una maggiore precisione.
-7.- Seguendo lo stesso metodo grafico di cui al paragrafo precedente, si possono ottenere i valori massimi e minimi
-di n, leggendo nel grafico l'indice corrispondente a
-Max
-Max
-21,68o
-$\delta$
-$\delta$
-+ $\Delta$
-=
- y
-Max
-Max
-21,18o
-$\delta$
-$\delta$
-$-\Delta$
-=
+y = 0,3975x + 0,5519 y = 0,3873x + 0,7595 5 6 7 8 9 10 11 12 12 14 16 18 20 22 24 26 28 30 y (cm) x (cm) 6.- Considerando il valore max 21,43o $\delta$ = ottenuto nella sezione 3, il grafico ci indica che, per il colore rosso, n =1,516 L'incertezza della lettura sul grafico è dell'ordine di alcune unità nella quarta cifra decimale, per cui la terza cifra decimale di n può essere considerata significativa. La precisione di questo risultato potrebbe essere migliorata utilizzando un grafico con un intervallo di n più ristretto, ad esempio tra 1,51 e 1,52, oppure con altri metodi numerici. Ma, come vedremo nella sezione successiva, non è necessaria una precisione maggiore. 7.- Seguendo lo stesso metodo grafico della sezione precedente, si possono ottenere i valori massimo e minimo di n, leggendo sul grafico l'indice corrispondente a max max 21,68o $\delta$ $\delta$ + $\Delta$ = y max max 21,18o $\delta$ $\delta$ $-\Delta$ =
 
-Min
-1,513
-n
-=
+min 1,513 n =
 
-Max
-1,519
-n
-=
+max 1,519 n =
 
-Quindi l'incertezza di n è
+Pertanto, l'incertezza di n è
 
-Max
-Min
-0,003
-2
-n
-n
-n
-$-$
-$\Delta=$
-=
+max min 0,003 2 n n n $-$ $\Delta=$ =
 
-Si noti che l'incertezza riguarda il terzo decimale, quindi non ha senso cercare di ottenere n con
-Quattro.
-Il risultato finale dell'esperimento, n per il colore rosso con la sua incertezza, è
+Si noti che l'incertezza riguarda la terza cifra decimale, per cui non ha senso cercare di ottenere n con quattro cifre decimali. Il risultato finale dell'esperimento, n per il colore rosso con la sua incertezza, è
 
-1,516
-0,003
-n =
-$\pm$
+1,516 0,003 n = $\pm$
 
-18
-19
-20
-21
-22
-23
-24
-25
-26
-27
-28
-1,45
-1,46
-1,47
-1,48
-1,49
-1,5
-1,51
-1,52
-1,53
-1,54
-1,55
-$\delta max$ (o)
-n
+18 19 20 21 22 23 24 25 26 27 28 1,45 1,46 1,47 1,48 1,49 1,5 1,51 1,52 1,53 1,54 1,55 $\delta max$ (o) n
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Error Propagation (metodo)|Error Propagation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Error Propagation (competenza)|Error Propagation]], [[Significant Figures (competenza)|Significant Figures]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** [[Prism (object)|Prism]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1WeevHGmlfM3FohhJTuVL0NEgmXFqSqB_/view)
+**Risposta:** **1,516 ± 0,003**
 
 <div class="qlang-split" data-lang="en"></div>
 
-7. Using the graph in paragraph 5 again, estimate the uncertainty of n. Write the
-The final result of the experiment (n for red with its uncertainty) with the appropriate number of
-significant numbers. (3 p.)
+7. Using the graph from Section 5 again, estimate the uncertainty of n. Write the
+Final result of the experiment (n for the red color, together with its uncertainty), with the appropriate number of significant figures. (3 pts.)
 
-Fig. 8
-b
-Part of the
-Mirrored
-Led
-Other
-on
-support
-Base of
-work
-x
-y
-A
-B
-$\delta max$
-y
-O
-a
-The rainbow beam
-Solution
+Fig. 8 b Mirrored part LED rod on support Work base x y A B $\delta max$ y O a The rainbow ray Solution
 
-1.- Data table, for the red
-x (cm) 13,0 14,0 15,0 16,0 17,0 18,0 19,0 20,0 21,0 22,0 23,0 24,0 25,0 26,0 27,0 28,0
-y (cm)
-5,8
-6,1
-6,5
-6,9
-7,3
-7,8
-8,1
-8,5
-8,9
-9,3
-9,7 10,1 10,5 10,9 11,2 11,6
+1.- Data table, for red color: x (cm) 13.0 14.0 15.0 16.0 17.0 18.0 19.0 20.0 21.0 22.0 23.0 24.0 25.0 26.0 27.0 28.0; y (cm) 5.8 6.1 6.5 6.9 7.3 7.8 8.1 8.5 8.9 9.3 9.7 10.1 10.5 10.9 11.2 11.6
 
-- Graphic
+2.- Graphics
 
-- Adjustment
+3.- Adjustment.
 
-The points fit well to a straight line, as provided for in (2).
-The slope can be determined from the coordinates of two remote auxiliary points on the straight line.
-and located at grid crossings, to facilitate their precise reading: A(12,6; 5,6) and B(28,4; 11,8).
-You get a slope
+The points fit well to a straight line, in accordance with what is provided in (2). The slope can be determined from the coordinates of two distant auxiliary points on the line, located at grid intersections to facilitate precise reading: A(12.6; 5.6) and B(28.4; 11.8). A slope is obtained
 
-B
-A
-B
-A
-0,3924
-y
-y
-p
-x
-x
-$-$
-=
-=
-$-$
+B A B A 0,3924 y y p x x $-$ = = $-$
 
-The slope obtained by the minimum square method is shown in the graph and has a value
-similar.
-According to (2), this slope is the tangent of the angle of the rainbow to the red. So, what?
+The slope obtained by applying the least squares method is shown in the graph and has a similar value. According to (2), this slope is the tangent of the rainbow angle for the color red. Therefore
 
-1
-Max
-So much
-21,43o
-p
-$\delta$
-$-$
-=
-=
+1 max tan 21.43° p $\delta$ $-$ = =
 
-y = 0,3929x + 0,6447
-5
-6
-7
-8
-9
-10
-11
-12
-12
-14
-16
-18
-20
-22
-24
-26
-28
-30
-y (cm)
-x (cm)
-A
-B
-4.- Uncertainty of
-Max
-$\delta$
-.
-It is noted that the dispersion of experimental points with respect to the best straight is very low. La
-The uncertainty of the experimental points can be estimated at
-1 mm
-y
-$\Delta=$
-Since the vertical red line
-It is not very sharp and it is also not too wide. The error bar
-The corresponding size is almost the same as the size of the dots drawn. In view of this, in
-The following graph shows the straight lines which, with maximum and minimum slopes, fit
-reasonably to the test points, together with the slopes adjusted.
+y = 0.3929x + 0.6447 5 6 7 8 9 10 11 12 12 14 16 18 20 22 24 26 28 30 y (cm) x (cm) A B 4.- Uncertainty of max $\delta$. It is observed that the scatter of the experimental points about the best straight line is very low. The uncertainty of the experimental points can be estimated at 1 mm and $\Delta=$, since the red vertical line seen is not very sharp and moreover has a non-negligible width. The corresponding error bar practically coincides with the size of the plotted points. Taking this into account, the following graph shows the straight lines with maximum and minimum slopes that fit the experimental points reasonably well, together with the fitted slopes.
 
-From these two slopes the maximum and minimum values of
-Max
-$\delta$
-. Their uncertainty is the
-The value of the data is the half-difference of these values. You get it
+From these two slopes, the maximum and minimum values of max $\delta$ are obtained. Its uncertainty is half the difference between these values. It is obtained
 
-Max
-0,25o
-$\delta$
-$\Delta$
-=
+max 0.25° $\delta$ $\Delta$ =
 
-Statistical treatment shows that the typical error of
-Max
-$\delta$
-The margin of the
-Uncertainty, with a reliability of 95%, is 0.23o.
+Through statistical treatment, it is found that the standard error of max $\delta$ is 0.11°, and that the uncertainty margin, at a 95% confidence level, is 0.23°.
 
-5.- Table and graph
-(max)
-n
-$\delta$
-.
+5.- Table and graph of max( ) n $\delta$.
 
-n
-1,45
-1,46
-1,47
-1,48
-1,49
-1,50
-1,51
-1,52
-1,53
-1,54
-1,55
-Max
-$\delta$
+n 1.45 1.46 1.47 1.48 1.49 1.50 1.51 1.52 1.53 1.54 1.55 max $\delta$
 
-27,69
-26,66
-25,67
-24,70
-23,76
-22,84
-21,95
-21,08
-20,24
-19,42 18,62
+27,69 26,66 25,67 24,70 23,76 22,84 21,95 21,08 20,24 19,42 18,62
 
-y = 0,3975x + 0,5519
-y = 0,3873x + 0,7595
-5
-6
-7
-8
-9
-10
-11
-12
-12
-14
-16
-18
-20
-22
-24
-26
-28
-30
-y (cm)
-x (cm)
-6.- Considering the value
-Max
-21,43o
-$\delta$
-=
-The graph obtained in paragraph 3 shows that for the red colour,
-n =1,516
-The uncertainty of reading in the graph is of the order of a few units in the fourth decimal, so
-the third decimal point of n can be considered significant.
-The accuracy of this result could be improved using a graph with a lower range of n, by
-For example, between 1.51 and 1.52, or by other numerical methods. But, as we shall see in the next section, no
-It needs more precision.
-7.- The maximum and minimum values can be obtained using the same graphic method as in the previous section.
-of n, reading the index corresponding to
-Max
-Max
-21,68o
-$\delta$
-$\delta$
-+ $\Delta$
-=
- y
-Max
-Max
-21,18o
-$\delta$
-$\delta$
-$-\Delta$
-=
+y = 0.3975x + 0.5519 y = 0.3873x + 0.7595 5 6 7 8 9 10 11 12 12 14 16 18 20 22 24 26 28 30 y (cm) x (cm) 6.- Considering the maximum value 21.43° $\delta$ = obtained in section 3, the graph indicates that, for red, n = 1.516. The uncertainty in the reading from the graph is on the order of a few units in the fourth decimal place, so the third decimal place of n can be considered significant. The precision of this result could be improved by using a graph with a smaller range of n, for example between 1.51 and 1.52, or by other numerical methods. But, as we will see in the next section, greater precision is not required. 7.- Following the same graphical method as in the previous section, the maximum and minimum values of n can be obtained by reading from the graph the index corresponding to max max 21.68° $\delta$ $\delta$ + $\Delta$ = y max max 21.18° $\delta$ $\delta$ $-\Delta$ =
 
-Min
-1,513
-n
-=
+min 1,513 n =
 
-Max
-1,519
-n
-=
+max 1,519 n =
 
 Therefore, the uncertainty of n is
 
-Max
-Min
-0,003
-2
-n
-n
-n
-$-$
-$\Delta=$
-=
+max min 0.003 2 n n n $-$ $\Delta=$ =
 
-Note that uncertainty affects the third decimal, so it makes no sense to try to get n with
-Four of them.
-The end result of the experiment, n for the red with its uncertainty, is
+Note that the uncertainty affects the third decimal place, so there is no point in trying to obtain n with four decimal places. The final result of the experiment—n for the red color, along with its uncertainty—is
 
-1,516
-0,003
-n =
-$\pm$
+1,516 0,003 n = $\pm$
 
-18
-19
-20
-21
-22
-23
-24
-25
-26
-27
-28
-1,45
-1,46
-1,47
-1,48
-1,49
-1,5
-1,51
-1,52
-1,53
-1,54
-1,55
-$\delta max$ (o)
-n
+18 19 20 21 22 23 24 25 26 27 28 1,45 1,46 1,47 1,48 1,49 1,5 1,51 1,52 1,53 1,54 1,55 $\delta max$ (o) n
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Error Propagation (metodo)|Error Propagation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Error Propagation (competenza)|Error Propagation]], [[Significant Figures (competenza)|Significant Figures]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** [[Prism (object)|Prism]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1WeevHGmlfM3FohhJTuVL0NEgmXFqSqB_/view)
+**Answer:** **1,516 ± 0,003**

@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2026 — Teorica — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/rigid-body-statics,argomento/meccanica,difficolta/5,multidisciplina/multi,object/beam,object/lever"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2026 — Teorica — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/rigid-body-statics,argomento/meccanica,difficolta/5,multidisciplina/multi,object/beam,object/lever,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -143,118 +143,118 @@ It is assumed that the weights remain stationary relative to the pans and move i
 
 **Fisica delle bilance**
 
-Nella vita quotidiana si usano varie bilance per misurare la massa degli oggetti. Questo problema riguarda i principi fisici della bilancia a bracci uguali (bilancia a giogo) e della bilancia di Roberval. Pur avendo un aspetto simile, queste bilance hanno strutture leggermente diverse e si comportano in modo diverso.
+Nella vita quotidiana si utilizzano varie scale per misurare la massa degli oggetti. Questa domanda riguarda i principi fisici legati alla bilancia a bracci, la bilancia di Roberval. Sebbene queste bilance abbiano un aspetto simile, presentano strutture leggermente diverse e si comportano in modo diverso.
 
-Supponiamo che un piccolo attrito nei perni permetta alla bilancia di fermarsi, prima o poi. Questo attrito è però abbastanza piccolo da non influire sull'angolo di equilibrio determinato dall'equilibrio dei momenti. Perciò nei calcoli si possono trascurare l'attrito e la resistenza dell'aria.
+Si assume che una piccola attrito nei perni consenta al bilanciere di giungere infine a riposo. Tuttavia, tale attrito è sufficientemente piccolo da non influire sull'angolo di equilibrio determinato dal bilancio dei momenti. Pertanto, nei calcoli si possono trascurare l'attrito e la resistenza dell'aria.
 
-### A. Sensibilità della bilancia a bracci uguali (2,5 pt)
+### A. Sensibilità della bilancia a bracci uguali (2,5 punti)
 
 ![[APhO_2026_theory_Q1_p1_f1.png]]
 *Fig.1*
 
-Una bilancia a bracci uguali è formata da un giogo (braccio di leva) che ruota attorno a un asse fisso (perno o fulcro) e da due piatti di uguale massa appesi ai due lati del giogo. Se le masse poste sui piatti sono diverse, il giogo si inclina verso il lato più pesante fino a raggiungere l'equilibrio.
+Una bilancia a bracci è costituita da una trave (braccio di leva) che ruota attorno a un asse fisso (perno o fulcro) e da due piatti di massa uguale sospesi alle due estremità della trave. Se le masse poste sui piatti sono diverse, la trave si inclina verso il lato più pesante per raggiungere l'equilibrio.
 
-Durante il moto del giogo i piatti appesi possono oscillare. Anche se la forza esercitata sul giogo dal sistema piatto + oggetto può variare nel tempo a causa di queste oscillazioni, la approssimiamo con il peso totale del piatto e dell'oggetto, trascurando l'effetto delle oscillazioni.
+Durante il movimento della trave, i piatti sospesi possono oscillare. Sebbene la forza esercitata dal sistema costituito dal piatto e dall'oggetto sulla trave possa variare nel tempo a causa di questa oscillazione, approssimiamo la forza come il peso totale del piatto e dell'oggetto, trascurando l'effetto dell'oscillazione.
 
-Se il giogo si inclina di un angolo grande anche per una piccola differenza di massa, la bilancia si dice sensibile. La parte A del problema studia la sensibilità.
+Se la trave si inclina di un angolo ampio anche per una differenza di massa anche piccola, la bilancia è considerata sensibile. La Parte A della domanda esamina la questione della sensibilità.
 
-Il giogo è considerato una lamina piana di spessore trascurabile. Sia $O$ il punto fisso e siano $L$ e $R$ i punti in cui sono appesi rispettivamente il piatto sinistro e il piatto destro. Il centro di massa del giogo coincide con il punto $O$, come in Fig.2. L'asse di rotazione passa per $O$ ed è perpendicolare al giogo. I parametri e le variabili fisiche che possono riguardare la bilancia e la sua sensibilità sono:
+Si assume che la trave sia una lamina piana con spessore trascurabile. Sia $O$ il punto fisso, e siano $L$ e $R$ i punti in cui sono sospesi rispettivamente il piatto sinistro e il piatto destro. Il centro di massa della trave coincide con il punto $O$, come in Fig.2. L'asse di rotazione passa per $O$ ed è perpendicolare alla trave. I parametri fisici e le variabili che possono essere correlati alla bilancia a trave e alla sua sensibilità sono i seguenti.
 
 - $b$: la distanza verticale tra $O$ e la retta che congiunge $L$ e $R$
-- $l$: la distanza orizzontale dei punti $L$ e $R$ dall'asse (perpendicolare al giogo) passante per $O$
+- $l$: la distanza orizzontale dalla mediatrice che passa per $O$ fino ai punti $L$ e $R$
 - $g$: accelerazione di gravità
-- $M$: massa del giogo
+- $M$: massa della trave
 - $m_1$: massa totale del piatto sinistro e del suo carico
 - $m_2$: massa totale del piatto destro e del suo carico
 
-Quando $m_1 > m_2$, il giogo ruota in senso antiorario di un angolo $\theta_0$ fino a raggiungere l'equilibrio.
+Quando $m_1 > m_2$, la trave si inclina in senso antiorario di un angolo $\theta_0$ per raggiungere l'equilibrio.
 
 ![[APhO_2026_theory_Q1_p2_f1.png]]
 *Fig. 2.*
 
-**A.1** *(0,3 pt)* Quando il giogo è inclinato di un angolo $\theta$ in senso antiorario rispetto all'orizzontale, trova il modulo del momento rispetto a $O$ esercitato dal piatto sinistro con il suo carico, prendendo come positivo il verso antiorario.
+**A.1** *(0,3 pt)* Quando la trave è inclinata di un angolo $\theta$ in senso antiorario rispetto all'orizzontale, determinare il modulo della coppia rispetto a $O$ esercitata dal piatto di sinistra e dal suo carico, assumendo come positivo il verso antiorario.
 
-**A.2** *(0,3 pt)* Quando il giogo è inclinato di un angolo $\theta$ in senso antiorario rispetto all'orizzontale, trova il momento esercitato dal piatto destro con il suo carico (massa totale $m_2$), che tende a far ruotare il giogo in senso orario.
+**A.2** *(0,3 pt)* Quando la trave è inclinata di un angolo $\theta$ in senso antiorario rispetto all'orizzontale, determinare la coppia esercitata dal piatto destro e dal suo carico (massa totale $m_2$), che tende a far ruotare la trave in senso orario.
 
 **A.3** *(0,4 pt)* Esprimi l'angolo di inclinazione $\theta_0$ all'equilibrio in funzione delle variabili e dei parametri dati.
 
-**A.4** *(0,3 pt)* Per rendere la bilancia più sensibile (un $\theta_0$ maggiore per una piccola differenza di massa), quale delle seguenti condizioni su $b$ e $l$ è corretta? (Scegliere un'opzione sbagliata comporta una penalità di 0,1 punti.)
+**A.4** *(0,3 pt)* Per rendere la scala più sensibile (un $\theta_0$ più grande per una piccola differenza di massa), quale delle seguenti condizioni per $b$ e $l$ è corretta? (La selezione di un'opzione errata comporterà una detrazione di 0,1 punti.)
 
-1. Un $l$ più grande o un $b$ più grande danno un $|\theta_0|$ più grande.
-2. Un $l$ più piccolo o un $b$ più piccolo danno un $|\theta_0|$ più grande.
-3. Un $l$ più grande o un $b$ più piccolo danno un $|\theta_0|$ più grande.
-4. Un $l$ più piccolo o un $b$ più grande danno un $|\theta_0|$ più grande.
+1. Un $l$ più grande o un $b$ più grande comportano un $|\theta_0|$ più grande.
+2. Un $l$ più piccolo o un $b$ più piccolo comportano un $|\theta_0|$ più grande.
+3. Un $l$ più grande o un $b$ più piccolo comportano un $|\theta_0|$ più grande.
+4. Un $l$ più piccolo o un $b$ più grande portano a un $|\theta_0|$ più grande.
 
-Nelle bilance in commercio il giogo è spesso costruito in modo che l'asse di rotazione (perno $O$) stia più in alto del centro di massa (CM) del giogo. Questa scelta però riduce la sensibilità della bilancia. Per risolvere il problema e progettare una bilancia più sensibile, vogliamo cambiare la struttura del giogo. Come possibile soluzione, il giogo viene modificato in modo che il perno ($O$) stia sotto il centro di massa (CM) del giogo, come in Fig.3. Il perno si trova a una distanza $d$ sotto il centro di massa. Il giogo è considerato una lamina piana di spessore trascurabile. I simboli $M$, $L$, $R$, $b$, $l$, $m_1$, $m_2$, $g$ hanno lo stesso significato di prima.
+Il braccio di una bilancia a bracci a leva disponibile in commercio è spesso realizzato in modo che l'asse di rotazione (punto di fulcro $O$) sia più alto del centro di massa (CM) del braccio. Tuttavia, realizzando il braccio in questo modo si riduce la sensibilità della bilancia a bracci a leva. Per risolvere questo problema e progettare una bilancia più sensibile, intendiamo modificare la struttura del braccio. Come opzione, il braccio viene progettato modificandolo in modo che il punto di fulcro ($O$) del braccio si trovi al di sotto del centro di massa (CM) del braccio, come mostrato nella Fig. 3. Si supponga che il punto di fulcro del braccio sia posizionato a una distanza $d$ al di sotto del centro di massa. Si assume che il braccio sia una lamina piana con spessore trascurabile. I significati di $M$, $L$, $R$, $b$, $l$, $m_1$, $m_2$, $g$ per la bilancia sono gli stessi del problema precedente.
 
 ![[APhO_2026_theory_Q1_p3_f1.png]]
 *Fig.3*
 
-**A.5** *(0,8 pt)* Quando il giogo raggiunge l'equilibrio inclinato di un angolo $\theta_1 (< \pi/2)$ rispetto all'orizzontale, esprimi l'angolo $\theta_1$ in funzione delle variabili e dei parametri dati.
+**A.5** *(0,8 pt)* Quando la trave si inclina di un angolo $\theta_1 (< \pi/2)$ rispetto all'orizzontale per raggiungere l'equilibrio, esprimi l'angolo di inclinazione $\theta_1$ in funzione delle variabili e dei parametri dati.
 
-**A.6** *(0,4 pt)* Trova la condizione perché il giogo raggiunga un angolo di equilibrio stabile $\theta_1 (< \pi/2)$. Esprimi la condizione come una disuguaglianza che non contenga $\theta_1$.
+**A.6** *(0,4 pt)* Determina la condizione sotto la quale la trave raggiunge un angolo di equilibrio stabile $\theta_1 (< \pi/2)$. Esprimi la condizione come disuguaglianza indipendente da $\theta_1$.
 
-### B. Modello elementare della bilancia di Roberval (3,6 pt)
+### B. Modello di base della bilancia di Roberval (3,6 punti)
 
 ![[APhO_2026_theory_Q1_p3_f2.png]]
 *Fig.4*
 
-La bilancia di Roberval usa un quadrilatero articolato (parallelogramma): i piatti sono collegati a due gioghi orizzontali (superiore e inferiore). I due gioghi sono collegati ai piatti tramite perni, che funzionano come cerniere. Questo collegamento fa sì che ciascun piatto, con i suoi due perni, resti perfettamente verticale anche quando i gioghi si inclinano (Fig.4). Mentre i gioghi ruotano, i piatti si muovono insieme in modo sincronizzato. Una caratteristica tipica di questo dispositivo è che l'equilibrio dipende solo dalla massa totale su ciascun lato: non importa in quale punto dei piatti si mettano i pesi. I parametri, le variabili e le notazioni utili sono i seguenti (Fig.5).
+La bilancia di Roberval utilizza una struttura a biella parallela, in cui i piatti sono collegati a due travi orizzontali (superiore e inferiore). Queste due travi sono unite ai piatti mediante perni che fungono da cerniere. Questo particolare collegamento consente a ciascun piatto, sostenuto da due perni, di rimanere perfettamente verticale anche quando le travi si inclinano (Fig.4). Man mano che le travi ruotano, i piatti si muovono insieme in modo sincronizzato. Una caratteristica peculiare di questa concezione è che la bilancia dipende unicamente dalla massa totale su ciascun lato; non ha importanza dove si collocano i pesi sui piatti. I parametri fisici, le variabili e le notazioni che possono essere correlati alla bilancia a travi sono i seguenti (Fig.5).
 
-- $O, O'$: perni fissi dei due gioghi orizzontali
-- $I_1$: momento d'inerzia del giogo superiore rispetto al suo asse di rotazione
-- $I_2$: momento d'inerzia del giogo inferiore rispetto al suo asse di rotazione
-- $l$: distanza dal perno centrale al punto di sospensione del piatto
-- $x_L, x_R$: distanze orizzontali dei pesi dal centro del piatto sinistro e del piatto destro, rispettivamente
-- $m$: massa di ciascun piatto
-- $m_L, m_R$: massa del carico posto sul piatto sinistro e sul piatto destro, rispettivamente ($m_L \ge m_R$)
+- $O, O'$: perni fissi per le due travi orizzontali
+- $I_1$: il momento d'inerzia della trave superiore rispetto al suo asse di rotazione
+- $I_2$: il momento d'inerzia della trave inferiore rispetto al proprio asse di rotazione
+- $l$: la distanza tra il perno centrale e il punto di sospensione del piatto
+- $x_L, x_R$: scostamenti orizzontali dei pesi rispetto al centro del piatto sinistro e di quello destro, rispettivamente.
+- $m$: massa di ogni teglia
+- $m_L, m_R$: massa del carico collocato sui piatti sinistro e destro, rispettivamente. ($m_L \ge m_R$)
 - $g$: accelerazione di gravità.
 
-Supponiamo che il centro di massa (CM) di ogni giogo coincida con il suo perno e che i perni dei piatti e il perno del giogo stiano su una stessa retta.
+Si assuma che il centro di massa (CM) di ogni trave coincida con il suo perno e che i perni dei piatti e il perno della trave giacciano su una stessa linea.
 
 ![[APhO_2026_theory_Q1_p4_f1.png]]
 *Fig.5*
 
-**B.1** *(0,3 pt)* Calcola l'energia potenziale totale del sistema $U(\theta)$ quando il giogo è inclinato in senso antiorario di un angolo $\theta$ rispetto all'orizzontale ($m_L \ge m_R$). Poni $U = 0$ nella posizione orizzontale iniziale.
+**B.1** *(0,3 pt)* Calcola l'energia potenziale totale del sistema $U(\theta)$ quando la trave è inclinata in senso antiorario di un angolo $\theta$ rispetto all'orizzontale ($m_L \ge m_R$). Definisci l'energia potenziale $U$ come nulla nella posizione orizzontale iniziale.
 
-**B.2** *(0,5 pt)* Esprimi l'energia cinetica totale del sistema in funzione delle variabili e dei parametri dati e della velocità angolare $\dot{\theta}$.
+**B.2** *(0.5 pt)* Esprimi l'energia cinetica totale del sistema in funzione delle variabili e dei parametri dati e della velocità angolare $\dot{\theta}$.
 
-**B.3** *(0,6 pt)* Ricava l'equazione differenziale del secondo ordine per l'angolo di rotazione $\theta$.
+**B.3** *(0,6 pt)* Ottenere l'equazione differenziale del secondo ordine che descrive l'angolo di rotazione $\theta$.
 
-L'accelerazione angolare $\ddot{\theta}$ nell'istante in cui il giogo viene lasciato libero dalla posizione orizzontale è:
+L'accelerazione angolare $\ddot{\theta}$ nell'istante in cui la trave viene rilasciata dalla posizione orizzontale è la seguente:
 
 $$\ddot{\theta} = \frac{(m_L - m_R)\,g\,l}{I_1 + I_2 + (2m + m_L + m_R)\,l^2}$$
 
-**B.4** *(1 pt)* In quell'istante, con velocità iniziale nulla, siano $T_{L1}, T_{L2}$ i moduli delle componenti verticali delle forze tra il piatto sinistro e, rispettivamente, il giogo superiore e quello inferiore; analogamente siano $T_{R1}, T_{R2}$ i moduli delle componenti verticali delle forze per il piatto destro. Calcola $(T_{L2} + T_{R1})$ in funzione delle variabili e dei parametri dati.
+**B.4** *(1 pt)* Nel istante in cui la velocità iniziale è nulla, si indichino con $T_{L1}, T_{L2}$ le intensità delle componenti verticali delle forze che agiscono tra il piatto sinistro e le travi superiore e inferiore, rispettivamente; analogamente, si indichi con $T_{R1}, T_{R2}$ l'intensità delle componenti verticali delle forze relative al piatto destro. Calcolare i valori di $(T_{L2} + T_{R1})$ in funzione delle variabili e dei parametri dati.
 
-**B.5** *(0,6 pt)* Supponendo che tutte le parti della bilancia, gioghi e piatti compresi, siano corpi rigidi, stabilisci se ciascuna delle forze seguenti può essere calcolata nell'istante del rilascio. (Rispondi Sì, No o lascia in bianco per ciascuna. Ogni risposta sbagliata comporta una penalità di 0,1 punti.)
+**B.5** *(0,6 pt)* Ipotizzando che tutti i componenti della bilancia, comprese le braccia e i piatti, siano corpi rigidi, determina se ciascuna delle seguenti forze possa essere calcolata nel momento del rilascio. (Rispondi con Sì, No o lasciando vuoto per ciascuna. Sarà applicata una penalità di 0,1 punti per ogni risposta errata.)
 
 1. $T_{R1}$
-2. Componente verticale della forza esercitata dal perno centrale sul giogo superiore
+2. Componente verticale della forza esercitata dal perno centrale sulla trave superiore
 
-Scrivi tutte le equazioni necessarie per risolvere il problema. Basta indicare la forma delle equazioni; non servono i calcoli espliciti fino al risultato.
+Stabilisci tutte le equazioni relazionali necessarie per risolvere questo problema. Si noti che è richiesto fornire solo le forme delle equazioni; non sono necessari calcoli finali espliciti.
 
-**B.6** *(0,6 pt)* Sia $M_T$ la massa della bilancia senza pesi. Sui piatti sinistro e destro si pongono rispettivamente pesi di massa $m_L$ e $m_R$ ($m_L > m_R$). Il giogo viene tenuto orizzontale con la mano e poi lasciato libero. Trova la forza normale $N$ esercitata dal pavimento sulla bilancia subito dopo il rilascio.
+**B.6** *(0,6 pt)* Sia $M_T$ la massa della bilancia senza alcun peso. I pesi di massa $m_L$ e $m_R$ ($m_L > m_R$) vengono posti rispettivamente sul piatto sinistro e su quello destro. La trave viene inizialmente tenuta orizzontale a mano e poi rilasciata. Determina la forza normale $N$ esercitata dal pavimento sulla bilancia immediatamente dopo il rilascio.
 
-### C. Modello realistico della bilancia di Roberval (3,9 pt)
+### C. Modello pratico della bilancia di Roberval (3,9 punti)
 
-Nel modello elementare della parte B, una differenza di massa produce un'accelerazione angolare continua e non esiste un angolo di equilibrio statico. Una bilancia di Roberval reale invece raggiunge un equilibrio stabile a un angolo di inclinazione che dipende dalla differenza di massa. Nella parte C studiamo la struttura fisica di queste bilance di Roberval reali.
+Nel modello di base della bilancia di Roberval discusso nella Parte B, uno squilibrio di massa provoca un'accelerazione angolare continua, rendendo impossibile determinare un angolo di equilibrio statico. Al contrario, una bilancia di Roberval pratica raggiunge un equilibrio stabile a un angolo di inclinazione specifico che dipende dalla differenza di massa. Nella Parte C, analizziamo la struttura fisica di tali bilance di Roberval pratiche.
 
-Per calcolare l'angolo di equilibrio in funzione della differenza di massa, considera le seguenti variabili e parametri:
+Per calcolare l'angolo di equilibrio in funzione della differenza di massa, si considerino le seguenti variabili e i seguenti parametri:
 
-- **Giogo superiore:** il perno (asse fisso del giogo) si trova a una distanza verticale $d$ esattamente sopra il centro di massa del giogo. Il giogo ha massa $M$ e momento d'inerzia $I_1$ rispetto al perno (asse fisso).
-- **Giogo inferiore:** il perno (asse fisso del giogo) coincide con il centro di massa del giogo. Il giogo ha momento d'inerzia $I_2$ rispetto al perno (asse fisso).
-- $m_1, m_2$ ($m_1 \ge m_2$): massa complessiva del piatto e degli oggetti posti su di esso, per il lato sinistro e il lato destro rispettivamente. (Attenzione: la notazione è diversa da quella della parte B.)
-- $l$: distanza orizzontale del punto di sospensione del piatto dall'asse (perpendicolare al giogo) passante per il perno centrale
+- **Trave superiore:** Il punto di perno (asse fisso della trave) si trova a una distanza verticale $d$ direttamente sopra il centro di massa della trave. La trave ha una massa $M$ e un momento d'inerzia $I_1$ rispetto al proprio perno (asse fisso).
+- **Trave inferiore:** Il punto di perno (asse fisso della trave) coincide con il centro di massa della trave. La trave ha un momento d'inerzia $I_2$ rispetto al proprio perno (asse fisso).
+- $m_1, m_2$ ($m_1 \ge m_2$): la massa complessiva del piatto e di eventuali oggetti posti su di esso, rispettivamente per il lato sinistro e il lato destro. (Si prega di notare la differenza di notazione rispetto alla parte B.)
+- $l$: la distanza orizzontale dalla mediatrice che passa per il perno centrale al punto di sospensione del piatto
 - $g$: accelerazione di gravità.
 
-Si suppone che i pesi restino fermi rispetto ai piatti e si muovano insieme a essi, e che i perni dei piatti e il perno del giogo stiano su una stessa retta.
+Si assume che i pesi rimangano fermi rispetto ai piatti e si muovano all'unisono con essi, e che i perni dei piatti e il perno della leva giacciano su una stessa linea.
 
-**C.1** *(1,4 pt)* Con due pesi di massa diversa sui piatti ($m_1 > m_2$), il giogo viene tenuto orizzontale e poi lasciato libero da fermo. In questa situazione l'equazione del moto del secondo ordine per l'angolo di inclinazione $\theta$ ha la forma $A\ddot{\theta} = B\cos\theta + C\sin\theta$. Determina i coefficienti $A$, $B$ e $C$ in funzione delle variabili e dei parametri dati. Poni $\theta = 0$ nella posizione orizzontale.
+**C.1** *(1.4 pt)* Con due pesi di masse diverse posti sui piatti ($m_1 > m_2$), la bilancia a bracci è inizialmente mantenuta in posizione orizzontale e poi lasciata partire da fermo. In questa situazione, l'equazione differenziale del moto di secondo ordine per l'angolo di inclinazione $\theta$ assume la forma: $A\ddot{\theta} = B\cos\theta + C\sin\theta$. Determinate i coefficienti $A$, $B$ e $C$ in funzione delle variabili e dei parametri dati. Porre $\theta = 0$ nella posizione orizzontale.
 
-**C.2** *(1,9 pt)* Quando la bilancia è in equilibrio ($\theta = \theta_0$), una piccola perturbazione fa oscillare gioghi e piatti attorno all'angolo di equilibrio. Per studiare queste piccole oscillazioni definiamo la nuova variabile $\eta = \theta - \theta_0$. Approssimando l'equazione del moto trovata in C.1, ricava l'equazione per $\eta$ in funzione delle variabili e dei parametri dati. La risposta non deve contenere $\theta_0$.
+**C.2** *(1.9 pt)* Quando la bilancia si trova nel suo stato di equilibrio ($\theta = \theta_0$), una lieve perturbazione fa oscillare le braccia e i piatti attorno all'angolo di equilibrio. Per analizzare questa piccola oscillazione, definiamo una nuova variabile $\eta = \theta - \theta_0$. Approssimando l'equazione del moto ottenuta nella Parte C.1, ricavare l'equazione che governa $\eta$ in funzione delle variabili e dei parametri dati. La risposta non deve contenere $\theta_0$.
 
-**C.3** *(0,6 pt)* Se la massa totale $m_1 + m_2$ è fissata, stabilisci come va distribuita la massa tra i piatti per rendere massimo il periodo delle piccole oscillazioni. Calcola il periodo delle piccole oscillazioni nel limite $m_1 = m_2 = 0$.
+**C.3** *(0,6 pt)* Se la massa totale $m_1 + m_2$ è costante, determina come si deve distribuire la massa tra i due piatti per massimizzare il periodo delle piccole oscillazioni. Calcola il periodo delle piccole oscillazioni nel limite in cui $m_1 = m_2 = 0$.
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/17qJE_93WXoxQHMmFc_F6Rxsq81v82Gas/view)
 **Topic:** [[Rigid Body Statics]], [[Rotational Dynamics]]
@@ -264,7 +264,7 @@ Si suppone che i pesi restino fermi rispetto ai piatti e si muovano insieme a es
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="APhO 2026 — Teorica — Quesito 2" data-tags="kg/prova,paese/Asia,comp/APhO,topic/wave-optics,argomento/ottica,difficolta/5,multidisciplina/multi,object/electron,object/photon"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="APhO 2026 — Teorica — Quesito 2" data-tags="kg/prova,paese/Asia,comp/APhO,topic/wave-optics,argomento/ottica,difficolta/5,multidisciplina/multi,object/electron,object/photon,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -394,120 +394,120 @@ measured at $\mathbf{q} = \frac{\pi}{d}\hat{z}$. Assume that during each monolay
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Diffrazione di raggi X da bersagli strutturati e in evoluzione (10 punti)**
+**Diffrazione dei raggi X da bersagli strutturati ed evolutivi (10 punti)**
 
-**Nota**
+**Note**
 
-1. I vettori sono indicati con simboli in grassetto (ad esempio, $\mathbf{r}$, $\mathbf{q}$).
-2. Si trascuri l'assorbimento e si supponga il campo elettrico polarizzato perpendicolarmente al piano di incidenza.
+1. I vettori sono indicati con simboli in grassetto (ad es., $\mathbf{r}$, $\mathbf{q}$).
+2. Si assuma che l'assorbimento venga trascurato e che il campo elettrico sia polarizzato perpendicolarmente al piano d'incidenza.
 
-Le figure di diffrazione dei raggi X nascono dall'interferenza di molte piccole "sorgenti d'onda" all'interno di un cristallo, e si possono prevedere sommando le loro ampiezze complesse con le fasi corrette. Si consideri un'onda monocromatica caratterizzata da un'ampiezza (reale) $A \ge 0$ e una fase $\phi$. Definiamo l'ampiezza complessa $\tilde{A}$ come
+I diagrammi di diffrazione a raggi X si originano perché molte minuscole "sorgenti d'onda" all'interno di un cristallo interferiscono, e possiamo prevedere questo fenomeno sommando le loro ampiezze complesse con le fasi corrette. Si consideri un'onda monocromatica caratterizzata da un'ampiezza (reale) $A \ge 0$ e da una fase $\phi$. Definiamo l'ampiezza complessa $\tilde{A}$ come
 
 $$\tilde{A} = A e^{i\phi},$$
 
-in modo che l'ampiezza (reale) dell'onda sia il modulo (valore assoluto) di $\tilde{A}$ e $\phi$ sia la sua fase. Così $\tilde{A}$ codifica convenientemente sia il modulo sia la fase in un singolo numero complesso. In questo insieme di problemi, definiamo un'intensità adimensionale come il quadrato del modulo dell'ampiezza complessa totale:
+cosicché l'ampiezza (reale) dell'onda sia il modulo (valore assoluto) di $\tilde{A}$, e $\phi$ ne sia la fase. Pertanto, $\tilde{A}$ codifica in modo comodo sia il modulo sia la fase in un unico numero complesso. In questo insieme di problemi, definiamo un'intensità adimensionale tramite il modulo al quadrato dell'ampiezza complessa totale:
 
 $$I = |\tilde{A}|^2 = A^2.$$
 
-Fattori comuni di proporzionalità sperimentale e geometrica, come la risposta del rilevatore, la normalizzazione del fascio incidente e i fattori comuni di propagazione, sono assorbiti in questa definizione. Al contrario, l'ampiezza di diffusione di un singolo elettrone $f_0$ viene mantenuta esplicitamente come scala di ampiezza per la diffusione da un elettrone puntiforme.
+I fattori di proporzionalità sperimentali e geometrici comuni, come la risposta del rivelatore, la normalizzazione del fascio incidente e i fattori di propagazione comuni, sono assorbiti in questa definizione. Per contro, l'ampiezza di scattering di un singolo elettrone $f_0$ è mantenuta esplicitamente come scala di ampiezza per lo scattering da un elettrone puntiforme.
 
-Quando un materiale cristallino è esposto ad un'onda incidente, l'onda viene diffratta dal reticolo cristallino e le parti diffratte interferiscono tra loro. L'intensità dell'onda diffratta risultante può essere calcolata sommando le ampiezze complesse delle singole onde diffratte, tenendo conto delle differenze di fase tra di esse, e quindi calcolando il quadrato del modulo dell'ampiezza complessa totale risultante. La diffrazione deriva principalmente dalle interazioni con gli elettroni e i contributi di particelle più pesanti come i nuclei sono tipicamente trascurabili. L'ampiezza dell'onda diffratta da un singolo elettrone puntiforme dipende solo da $R = |\mathbf{R}|$, la distanza dall'elettrone al rilevatore. Poiché $R$ è molto più grande delle dimensioni del campione, la sua variazione nel campione può essere trascurata. Pertanto, l'onda diffratta totale può essere determinata con precisione tenendo conto delle differenze di fase tra le singole onde diffratte, mentre le loro ampiezze si assumono costanti.
+Quando un materiale cristallino è esposto a un'onda incidente, l'onda viene diffratta dalla struttura reticolare cristallina e le parti diffratte interferiscono tra loro. L'intensità dell'onda diffratta risultante può essere calcolata sommando le ampiezze complesse delle singole onde diffratte, tenendo conto delle differenze di fase tra esse, e successivamente calcolando il modulo al quadrato dell'ampiezza complessa totale risultante. La diffrazione deriva principalmente dalle interazioni con gli elettroni, e i contributi provenienti da particelle più pesanti, come i nuclei, sono tipicamente trascurabili. L'ampiezza dell'onda diffratta da un singolo elettrone puntiforme dipende solo da $R = |\mathbf{R}|$, cioè dalla distanza tra l'elettrone e il rivelatore. Poiché $R$ è molto maggiore delle dimensioni del campione, la sua variazione all'interno del campione può essere trascurata. Pertanto, l'onda diffratta totale può essere determinata con precisione tenendo debitamente conto delle differenze di fase tra le singole onde diffratte, mentre si assume che le loro ampiezze siano costanti.
 
-Siano $\mathbf{k}_i$ e $\mathbf{k}_f$ i vettori d'onda, rispettivamente, dell'onda incidente e di quella diffratta. Un'onda piana incidente con il vettore d'onda $\mathbf{k}_i$ viene diffratta in un'onda con il vettore d'onda $\mathbf{k}_f$. Il trasferimento di impulso è definito come
+Siano $\mathbf{k}_i$ e $\mathbf{k}_f$ i vettori d'onda dell'onda incidente e dell'onda diffratta, rispettivamente. Un'onda piana incidente con vettore d'onda $\mathbf{k}_i$ viene diffratta in un'onda con vettore d'onda $\mathbf{k}_f$. Il trasferimento di quantità di moto è definito come
 
 $$\mathbf{q} = \mathbf{k}_f - \mathbf{k}_i$$
 
-e i loro moduli si assumono uguali, perché la lunghezza d'onda è invariata:
+e si presume che le loro grandezze siano uguali, poiché la lunghezza d'onda non cambia:
 
 $$k \equiv |\mathbf{k}_i| = |\mathbf{k}_f| = \frac{2\pi}{\lambda}.$$
 
-### Parte A: Diffrazione da due elettroni trattati come particelle puntiformi (2.0 pts)
+### Parte A: Diffrazione da due elettroni trattati come particelle puntiformi (2,0 punti)
 
-Considerate due elettroni puntiformi situati nelle posizioni $\mathbf{r}_1$ e $\mathbf{r}_2$, e definite $\mathbf{r} \equiv \mathbf{r}_2 - \mathbf{r}_1$. Un rilevatore è situato a $P$, e definiamo $\mathbf{R} \equiv P - \mathbf{r}_1$. Una onda piana $E_i(\mathbf{r}) \propto e^{i\mathbf{k}_i \cdot \mathbf{r}}$ incide sui due elettroni, e l'onda diffratta è osservata nel campo lontano lungo la direzione $\mathbf{k}_f$. Nella parte A, il fattore comune di dipendenza temporale $e^{-i\omega t}$ è soppresso, poiché sono rilevanti solo le fasi spaziali relative.
+Si considerino due elettroni puntiformi collocati nelle posizioni $\mathbf{r}_1$ e $\mathbf{r}_2$, e si definisca $\mathbf{r} \equiv \mathbf{r}_2 - \mathbf{r}_1$. Un rivelatore è situato in $P$, e si definisce $\mathbf{R} \equiv P - \mathbf{r}_1$. Un'onda piana $E_i(\mathbf{r}) \propto e^{i\mathbf{k}_i \cdot \mathbf{r}}$ incide sui due elettroni, e l'onda diffratta viene osservata nel campo lontano lungo la direzione $\mathbf{k}_f$. Nella parte A, il fattore comune dipendente dal tempo $e^{-i\omega t}$ viene soppresso, poiché sono rilevanti solo le fasi spaziali relative.
 
-**A.1** *(0,6 pt) * Nell'approssimazione a campo lontano, $R \equiv |\mathbf{R}| \gg |\mathbf{r}|$, conservare solo il termine di ordine più basso in $|\mathbf{r}|/R$ e scrivere la differenza di percorso geometrico uscente, $\Delta L_{\text{out}} \equiv |P - \mathbf{r}_1| - |P - \mathbf{r}_2|$, in termini di $\mathbf{r}$ e $\mathbf{k}_f$, o equivalentemente $\mathbf{k}_f / k_f$.
+**A.1** *(0,6 pt)* Nell'ambito dell'approssimazione a campo lontano, $R \equiv |\mathbf{R}| \gg |\mathbf{r}|$, mantenere solo il termine del primo ordine in $|\mathbf{r}|/R$ e esprimere la differenza di cammino geometrico in uscita, $\Delta L_{\text{out}} \equiv |P - \mathbf{r}_1| - |P - \mathbf{r}_2|$, in funzione di $\mathbf{r}$ e $\mathbf{k}_f$, oppure, equivalentemente, di $\mathbf{k}_f / k_f$.
 
-**A.2** *(0,4 pt) * Usando il risultato di A.1 e tenendo conto della fase dell'onda incidente, che dipende dalla posizione, a $\mathbf{r}_1$ e $\mathbf{r}_2$, si trova la differenza di fase tra i due contributi diffratti al rilevatore, espressa in termini di $\mathbf{q}$ e $\mathbf{r}$. La differenza di fase è definita come $\Delta\phi \equiv \phi_1 - \phi_2$, dove $\phi_1$ e $\phi_2$ sono le fasi dei contributi degli elettroni a $r_1$ e $r_2$.
+**A.2** *(0,4 pt)* Utilizzando il risultato ottenuto in A.1 e tenendo conto della fase dellaonda incidente, dipendente dalla posizione, in $\mathbf{r}_1$ e $\mathbf{r}_2$, determina la differenza di fase tra i due contributi diffratti al rivelatore, espressa in termini di $\mathbf{q}$ e $\mathbf{r}$. La differenza di fase è definita come $\Delta\phi \equiv \phi_1 - \phi_2$, dove $\phi_1$ e $\phi_2$ sono le fasi dei contributi provenienti dagli elettroni in $r_1$ e $r_2$.
 
-**A.3** *(0,6 pt) * Esprimere l'ampiezza complessa totale dell'onda diffratta da questi due elettroni in termini di $\mathbf{q}$ e $\mathbf{r}$. Potreste ignorare qualsiasi fattore di fase comune, poiché non influisce sull'intensità. Supponiamo che l'ampiezza reale di un'onda diffratta da un singolo elettrone puntiforme sia una costante $f_0$, indipendente dalla posizione.
+**A.3** *(0,6 pt)* Esprimi l'ampiezza complessa totale dell'onda diffratta proveniente da questi due elettroni in termini di $\mathbf{q}$ e $\mathbf{r}$. Puoi trascurare qualsiasi fattore di fase comune globale, poiché non influisce sull'intensità. Supponi che l'ampiezza reale di un'onda diffratta proveniente da un singolo elettrone puntiforme sia una costante $f_0$, indipendente dalla posizione.
 
-**A.4** *(0,4 pt) * Esprimere l'intensità delle onde diffratte da questi due elettroni in termini di $\mathbf{q}$ e $\mathbf{r}$.
+**A.4** *(0,4 pt)* Esprimi l'intensità delle onde diffratte provenienti da quei due elettroni in termini di $\mathbf{q}$ e $\mathbf{r}$.
 
-### Parte B: Coerenza longitudinale finita (modello di salto di fase) (2,3 punti)
+### Parte B: Coerenza longitudinale finita (modello del salto di fase) (2,3 punti)
 
-Considerate due elettroni puntiformi situati nelle posizioni $\mathbf{r}_1$ e $\mathbf{r}_2$, con $\mathbf{r} \equiv \mathbf{r}_2 - \mathbf{r}_1$. Un fascio di lunghezza d'onda $\lambda_0$ (così $k = 2\pi/\lambda_0$ e $\omega = 2\pi c/\lambda_0$) illumina gli elettroni e l'onda diffratta è osservata nel campo lontano lungo $\mathbf{k}_f$. Modelliamo il campo incidente come un'onda piana con una fase casuale dipendente dal tempo,
+Si considerino due elettroni puntiformi situati nelle posizioni $\mathbf{r}_1$ e $\mathbf{r}_2$, con $\mathbf{r} \equiv \mathbf{r}_2 - \mathbf{r}_1$. Un fascio di lunghezza d'onda $\lambda_0$ (quindi $k = 2\pi/\lambda_0$ e $\omega = 2\pi c/\lambda_0$) illumina gli elettroni, e l'onda diffratta viene osservata nel campo lontano lungo $\mathbf{k}_f$. Modelliamo il campo incidente come un'onda piana con una fase casuale dipendente dal tempo,
 
 $$E_i(\mathbf{r}, t) = A \exp\!\big[i(\mathbf{k}_i \cdot \mathbf{r} - \omega t + \phi(t))\big],$$
 
-in cui $\phi(t)$ è costante a pezzi e subisce salti di fase casuali a intervalli di tempo regolari di durata
+dove $\phi(t)$ è costante a tratti e subisce salti di fase casuali a intervalli di tempo regolari di durata
 
 $$t_0 \equiv \frac{L_0}{c},$$
 
-con $L_0$ la lunghezza di coerenza longitudinale (assegnata). All'inizio di ogni intervallo di lunghezza $t_0$, $\phi(t)$ viene reimpostato su un nuovo valore indipendente uniformemente distribuito su $[0, 2\pi)$. $I_0$ indica l'intensità (in media temporale) al rilevatore che si ottiene da un singolo elettrone nella stessa geometria. In questo problema, il rilevatore si presume di misurare un'intensità media temporale. Cioè, non risolve i singoli salti di fase casuali. Invece, registra la media dell'intensità istantanea per un periodo molto più lungo dell'intervallo di salto di fase $t_0$: $\langle I \rangle_t \equiv \langle |E(t)|^2 \rangle_t$. Qui $\langle \cdots \rangle_t$ indica una media su molti intervalli di salto di fase.
+con $L_0$ la lunghezza di coerenza longitudinale (data). All'inizio di ciascun intervallo di lunghezza $t_0$, $\phi(t)$ viene riportato a un nuovo valore indipendente distribuito uniformemente su $[0, 2\pi)$. Sia $I_0$ l'intensità (media nel tempo) al rivelatore che si otterrebbe da un singolo elettrone nella stessa geometria. In questo problema, si assume che il rivelatore misuri un'intensità media nel tempo. Cioè, non risolve i singoli salti di fase casuali. Invece, registra la media dell'intensità istantanea su un intervallo di tempo molto più lungo dell'intervallo dei salti di fase $t_0$: $\langle I \rangle_t \equiv \langle |E(t)|^2 \rangle_t$. Qui $\langle \cdots \rangle_t$ denota una media su molti intervalli dei salti di fase.
 
-**B.1** *(2,3 pt)* Usando il modello di salto di fase di cui sopra, derivare l'intensità totale media temporale $\langle I \rangle_t$ al rilevatore dai due elettroni. Il risultato finale deve essere scritto in termini di $I_0$, $\mathbf{q} \equiv \mathbf{k}_f - \mathbf{k}_i$, il vettore di separazione $\mathbf{r}$, la lunghezza d'onda $\lambda_0$ e la lunghezza di coerenza $L_0$. Si supponga che il rilevatore medii su tempi molto più lunghi di $t_0$.
+**B.1** *(2.3 pt)* Utilizzando il modello del salto di fase sopra riportato, ricava l'intensità totale media nel tempo $\langle I \rangle_t$ al rilevatore, dovuta ai due elettroni. Il risultato finale deve essere espresso in termini di $I_0$, $\mathbf{q} \equiv \mathbf{k}_f - \mathbf{k}_i$, del vettore di separazione $\mathbf{r}$, della lunghezza d'onda $\lambda_0$ e della lunghezza di coerenza $L_0$. Si assuma che il rilevatore effettui una media su intervalli di tempo molto più lunghi di $t_0$.
 
-### Parte C: Effetto di particella non puntiforme (1,0 pt)
+### Parte C: Effetto della particella non puntiforme (1,0 punti)
 
-Un elettrone è spesso trattato come una particella puntiforme classica, ma in un modello più realistico la sua carica può essere considerata come distribuita su una regione spaziale finita. Considera due distribuzioni di carica idealizzate: (i) una carica puntiforme ideale situata a $\mathbf{r} = 0$, la cui ampiezza di diffusione è $A_1(\mathbf{q}) = Q_0$, (ii) una distribuzione di carica gaussiana estesa
+Un elettrone è spesso trattato come una particella puntiforme classica, ma in un modello più realistico la sua carica può essere considerata distribuita su una regione spaziale finita. Si considerino due distribuzioni di carica idealizzate: (i) una carica puntiforme ideale posta in $\mathbf{r} = 0$, la cui ampiezza di scattering è $A_1(\mathbf{q}) = Q_0$; (ii) una distribuzione di carica gaussiana estesa
 
 $$\rho_2(\mathbf{r}) = \rho_0 \exp\!\left(-\frac{r^2}{R_0^2}\right), \qquad r = |\mathbf{r}|.$$
 
-Le costanti $Q_0$ e $\rho_0$ sono scelte in modo che la carica totale sia la stessa in entrambi i casi:
+Le costanti $Q_0$ e $\rho_0$ vengono scelte in modo che la carica totale sia la stessa in entrambi i casi:
 
 $$Q_0 = \int \rho_2(\mathbf{r})\, d^3r.$$
 
-Qui $d^3r$ indica l'elemento volume nello spazio tridimensionale. In coordinate cartesiane, $d^3r = dx\,dy\,dz$ e $\int_{\mathbb{R}^3}$ indica l'integrazione su tutto lo spazio. Identità utili (si possono usare senza dimostrazione):
+Qui $d^3r$ denota l'elemento di volume nello spazio tridimensionale. In coordinate cartesiane, $d^3r = dx\,dy\,dz$ e $\int_{\mathbb{R}^3}$ indicano l'integrazione su tutto lo spazio. Identità utili (possono essere usate senza dimostrazione):
 
 $$\int_0^\infty e^{-r^2/R_0^2}\, 4\pi r^2\, dr = \pi^{3/2} R_0^3, \qquad \int_{\mathbb{R}^3} e^{-\alpha r^2} e^{i\mathbf{k}\cdot\mathbf{r}}\, d^3r = \left(\frac{\pi}{\alpha}\right)^{3/2} \exp\!\left(-\frac{k^2}{4\alpha}\right), \quad \alpha > 0.$$
 
-**C.1** *(0,4 pt) * Ottieni la relazione tra $Q_0$, $\rho_0$ e $R_0$.
+**C.1** *(0.4 pt)* Ottieni la relazione tra $Q_0$, $\rho_0$ e $R_0$.
 
-**C.2** *(0,4 pt)* Valutare l'ampiezza
+**C.2** *(0,4 pt)* Valuta l'ampiezza
 
 $$A_2(\mathbf{q}) \equiv \int_{\mathbb{R}^3} \rho_2(\mathbf{r})\, e^{i\mathbf{q}\cdot\mathbf{r}}\, d^3r$$
 
-e confrontarlo con l'ampiezza della carica puntiforme $A_1(\mathbf{q}) = Q_0$.
+e confrontalo con l'ampiezza della carica puntiforme $A_1(\mathbf{q}) = Q_0$.
 
-**C.3** *(0,2 pt) * Stimare il rapporto delle intensità diffratte, $\dfrac{I_2}{I_1}$, per questi due casi idealizzati quando $q = \dfrac{2}{R_0}$.
+**C.3** *(0,2 pt)* Stimare il rapporto delle intensità diffratte, $\dfrac{I_2}{I_1}$, per questi due casi idealizzati quando $q = \dfrac{2}{R_0}$.
 
-### Parte D: Diffrazione da un film con morfologia non piatta di superficie (2.4 pts)
+### Parte D: Diffrazione da un film con morfologia superficiale non piana (2,4 punti)
 
-Immaginate che la superficie di un film (cioè gli strati atomici più esterni) non sia perfettamente piatta, ma mostri rugosità superficiale. Un modello comune è quello di supporre che lo spessore del film locale (misurato in monostrati) segua una distribuzione gaussiana. Il numero locale di monostrati completi entro un'area di coerenza laterale del fascio deve essere indicato da $N$. Supponiamo che $N$ varia su tutta la superficie ed è normalmente distribuita con media $\bar{N}$ e deviazione standard $\sigma$ (entrambi in unità di monostrati):
+Immagina che la superficie di un film (ossia gli strati atomici superiori) non sia perfettamente piana, ma presenti ruvidità superficiale. Un modello comune consiste nell'assumere che lo spessore locale del film (misurato in monoconi) segua una distribuzione gaussiana. Sia $N$ il numero locale di monoconi completati all'interno di un'area di coerenza laterale del fascio. Si assume che $N$ vari sulla superficie e segua una distribuzione normale con media $\bar{N}$ e deviazione standard $\sigma$ (entrambe in unità di monoconi):
 
 $$P(N) = \frac{1}{\sqrt{2\pi}\,\sigma} \exp\!\left[-\frac{(N - \bar{N})^2}{2\sigma^2}\right].$$
 
-(Per valutare le medie, si può trattare $N$ come una variabile continua.) $d$ deve essere l'intervallo tra strati atomici adiacenti (monostrati) e $q_z$ deve indicare la componente del vettore di diffusione $\mathbf{q} = \mathbf{k}_f - \mathbf{k}_i$ normale alla superficie piana del film, cioè $q_z = \mathbf{q} \cdot \hat{z}$. Per un numero intero di monostrati $N$, l'ampiezza di diffusione è
+(Ai fini della valutazione delle medie, puoi trattare $N$ come una variabile continua.) Sia $d$ la distanza tra strati atomici (monostrati) adiacenti, e sia $q_z$ la componente del vettore di scattering $\mathbf{q} = \mathbf{k}_f - \mathbf{k}_i$ normale alla superficie piana del film, cioè $q_z = \mathbf{q} \cdot \hat{z}$. Per un numero intero di monostrati $N$, l'ampiezza di scattering è
 
 $$A_N(q_z) = \sum_{n=0}^{N-1} e^{i q_z n d} = \frac{1 - e^{i q_z N d}}{1 - e^{i q_z d}}.$$
 
-Quando si fa una media sulla distribuzione gaussiana dello spessore, si tratta di $N$ come una variabile continua e si usa l'espressione di forma chiusa
+Quando si calcola la media sulla distribuzione gaussiana dello spessore, si tratta $N$ come variabile continua e si utilizza l'espressione in forma chiusa
 
 $$A_N(q_z) \equiv \frac{1 - e^{i q_z N d}}{1 - e^{i q_z d}}$$
 
-come estensione continua corrispondente. Supponiamo che l'intensità di diffrazione misurata sia ottenuta dall'ampiezza media coerente,
+come l'estensione continua corrispondente. Si assuma che l'intensità di diffrazione misurata sia ottenuta dall'ampiezza media coerente,
 
 $$I(q_z) \equiv \big|\langle A(q_z) \rangle\big|^2, \qquad \langle A(q_z) \rangle = \int_{-\infty}^{\infty} P(N)\, A_N(q_z)\, dN.$$
 
-**D.1** *(2,4 pt) * Calcolare i rapporti di intensità
+**D.1** *(2,4 pt)* Calcola i rapporti di intensità
 
 $$\frac{I(q_z,\ \sigma = 0.4,\ \bar{N} = 5)}{I(q_z,\ \sigma = 0,\ \bar{N} = 5)}$$
 
-per
+a
 
 $$q_z = \frac{\pi}{2d} \qquad \text{and} \qquad q_z = \frac{2\pi}{d},$$
 
-rispettivamente. Se necessario, valutare il secondo caso prendendo il limite appropriato.
+Rispettivamente. Se necessario, valuta il secondo caso calcolando il limite appropriato.
 
-### Parte E: Diffrazione da un film con morfologia evoluta della superficie (2.3 pts)
+### Parte E: Diffrazione da un film con morfologia superficiale in evoluzione (2,3 punti)
 
-Immaginate un film sottile con struttura cubica semplice cresciuto su un substrato in modalità strato per strato, cioè, ogni monostrato viene completato prima che il successivo cominci a crescere. Il $d$ deve essere l'intervallo tra strati atomici adiacenti (monostrati), e $q_z$ deve indicare la componente di $\mathbf{q} = \mathbf{k}_f - \mathbf{k}_i$ normale alla superficie piana del film, cioè $q_z = \mathbf{q} \cdot \hat{z}$. Durante la crescita del film, lo spessore del film cambia, così come l'intensità di diffrazione a $\mathbf{q} = \frac{\pi}{d}\hat{z}$. Il calcolo viene effettuato al trasferimento di impulso specificato fuori piano e tutti i contributi dei monostrati sono sommati in modo coerente.
+Immagina un film sottile a struttura cubica semplice, cresciuto su un substrato in modalità a strati successivi, ossia ciascun monostrato viene completato prima che inizi a crescere il monostrato successivo. Sia $d$ la distanza tra strati atomici (monostrati) adiacenti, e sia $q_z$ la componente di $\mathbf{q} = \mathbf{k}_f - \mathbf{k}_i$ normale alla superficie piana del film, cioè $q_z = \mathbf{q} \cdot \hat{z}$. Durante la crescita del film, lo spessore del film varia, e varia anche l'intensità di diffrazione in $\mathbf{q} = \frac{\pi}{d}\hat{z}$. Il calcolo viene eseguito al trasferimento di quantità di moto fuori dal piano specificato, e tutti i contributi dei monostrati vengono sommati in modo coerente.
 
-**E.1** *(2,3 pt)* Se il film inizia a crescere a $t = 0$ e il tempo necessario per completare un monostrato è $t_0$, ottenere il rapporto di intensità di diffrazione
+**E.1** *(2.3 pt)* Se il film inizia a crescere a $t = 0$ e il tempo necessario per completare uno strato monomolecolare è $t_0$, si ottenga il rapporto di intensità di diffrazione
 
 $$\frac{I(t = 0.8\,t_0)}{I(t = 3.6\,t_0)}$$
 
-misurata a $\mathbf{q} = \frac{\pi}{d}\hat{z}$. Supponiamo che durante ogni intervallo di crescita di uno strato, la copertura frazionaria dello strato superiore aumenta linearmente da 0 a 1, in modo che al tempo $t = (N + \theta)t_0$, ci sono $N$ monostrati completi e una copertura frazionaria $\theta$ del monostrato successivo.
+Misurato a $\mathbf{q} = \frac{\pi}{d}\hat{z}$. Si assuma che, durante ciascun intervallo di crescita di monocamata, la copertura frazionaria dello strato superiore aumenti linearmente da 0 a 1, cosicché al tempo $t = (N + \theta)t_0$ vi siano $N$ monocamate complete e una copertura frazionaria $\theta$ della monocamata successiva.
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1XV2UMXsCnxfhiMpntZTu_5D_Ue9_e2yS/view)
 **Topic:** [[Wave Optics]], [[Modern-Quantum Physics]]
@@ -517,7 +517,7 @@ misurata a $\mathbf{q} = \frac{\pi}{d}\hat{z}$. Supponiamo che durante ogni inte
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="APhO 2026 — Teorica — Quesito 3" data-tags="kg/prova,paese/Asia,comp/APhO,topic/magnetism,argomento/elettromagnetismo,difficolta/5,multidisciplina/multi,object/magnetic-dipole,object/nucleus,object/electron"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="APhO 2026 — Teorica — Quesito 3" data-tags="kg/prova,paese/Asia,comp/APhO,topic/magnetism,argomento/elettromagnetismo,difficolta/5,multidisciplina/multi,object/magnetic-dipole,object/nucleus,object/electron,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -624,11 +624,11 @@ Let us now consider a large number of spins with a statistical distribution of i
 
 **Risonanza magnetica e fluttuazione esterna**
 
-L'origine della proprietà magnetica di un materiale è il momento magnetico associato al momento angolare dei suoi costituenti microscopici, come gli elettroni e i nuclei. Per alcuni materiali i minuscoli momenti magnetici sono allineati lungo una particolare direzione per produrre un campo magnetico netto. In altre parole, il materiale ha una magnetizzazione non zero. In altri tipi di materiale i minuscoli momenti magnetici sono orientati in modo casuale, ma quando il materiale viene messo in un campo magnetico esterno, i minuscoli momenti magnetici ruotano intorno alla direzione del campo magnetico esterno e in media il materiale sviluppa una magnetizzazione non zero. Se spegniamo il campo magnetico esterno la magnetizzazione del materiale può diminuire gradualmente fino a quando non ritorna al suo valore originale. È dovuto all'interazione tra i momenti magnetici, o alla loro interazione con altri gradi microscopici di libertà come le vibrazioni del reticolo. Questo processo è chiamato rilassamento, che verrà esaminato di seguito utilizzando modelli di meccanica classica.
+L'origine della proprietà magnetica di un materiale è il momento magnetico derivante dal momento angolare dei suoi costituenti microscopici, come gli elettroni e i nuclei. In alcuni materiali, i minuscoli momenti magnetici sono allineati lungo una direzione particolare, producendo un campo magnetico netto. In altre parole, il materiale presenta una magnetizzazione diversa da zero. In diversi tipi di materiale, i minuscoli momenti magnetici sono orientati casualmente, ma quando il materiale viene collocato in un campo magnetico esterno, i minuscoli momenti magnetici ruotano attorno alla direzione del campo magnetico esterno e, in media, il materiale sviluppa una magnetizzazione diversa da zero. Se si disattiva il campo magnetico esterno, la magnetizzazione del materiale può diminuire gradualmente fino a tornare al suo valore originale. Ciò è dovuto all'interazione tra i momenti magnetici, oppure alla loro interazione con altri gradi di libertà microscopici, come le vibrazioni del reticolo. Questo processo è chiamato rilassamento e sarà esaminato di seguito utilizzando modelli della meccanica classica.
 
-### Parte A. Oscillatore armonico forzato (3,6 pts)
+### Parte A. Oscillatore armonico forzato (3,6 punti)
 
-Consideriamo il problema del rilassamento dello spin nucleare dovuto a fluttuazioni casuali di altri gradi fisici di libertà come le vibrazioni del reticolo o i momenti di dipolo magnetico dell'elettrone. Per familiarizzare con la casualità nelle soluzioni di un sistema di meccanica classica, iniziamo con un oscillatore armonico forzato di massa $m$ e frequenza angolare $\omega_0$. L'energia dell'oscillatore cambia a causa dell'effetto di una forza esterna dipendente dal tempo.
+Consideriamo il problema del rilassamento dello spin nucleare dovuto alla fluttuazione casuale di altri gradi di libertà fisici, come le vibrazioni del reticolo o i momenti di dipolo magnetico degli elettroni. Per familiarizzare con la casualità nelle soluzioni di un sistema della meccanica classica, partiamo da un oscillatore armonico forzato di massa $m$ e frequenza angolare $\omega_0$. L'energia dell'oscillatore varia a causa dell'effetto di una forza esterna dipendente dal tempo.
 
 $$
 m\frac{d^2 q(t)}{dt^2} + m\omega_0^2 q(t) = F(t) \tag{1}
@@ -638,47 +638,43 @@ dove la forza esterna è data dalla seguente funzione a gradini.
 
 $$F(t) = \begin{cases} 0, & t < 0 \\ +m f_0, & 0 \le t < T_0/2 \\ -m f_0, & T_0/2 \le t < T_0 \\ 0, & t \ge T_0 \end{cases}$$
 
-Qui $\omega_0 = 2\pi/T_0$ è la frequenza angolare dell'oscillatore $q(t)$. Supponiamo che la condizione iniziale sia data come $q(0) = A\sin\delta$, $\dot{q}(0) = A\omega_0 \cos\delta$. Prima che agisca la forza esterna, l'energia si conserva e il suo valore è $E_0 = \frac{m}{2}\omega_0^2 A^2$. Senza perdere la generalità, supponiamo $-\pi \le \delta < \pi$.
+Qui $\omega_0 = 2\pi/T_0$ è la frequenza angolare dell'oscillatore $q(t)$. Si supponga che la condizione iniziale sia data da $q(0) = A\sin\delta$, $\dot{q}(0) = A\omega_0 \cos\delta$. Prima di attivare la forza esterna, l'energia si conserva e il suo valore è $E_0 = \frac{m}{2}\omega_0^2 A^2$. Senza perdita di generalità, si assume $-\pi \le \delta < \pi$.
 
-**A.1** *(1.2 pt) * Trova la posizione $q$ e la velocità $\dot{q} = \frac{dq}{dt}$ a $t = T_0$. Esprimili in funzione di $A$, $\delta$, $f_0$, $\omega_0$.
+**A.1** *(1.2 pt)* Determina la posizione $q$ e la velocità $\dot{q} = \frac{dq}{dt}$ in $t = T_0$. Esprimi entrambe in funzione di $A$, $\delta$, $f_0$, $\omega_0$.
 
-**A.2** *(1.2 pt) * Considera l'energia meccanica totale $E(t) = \dfrac{m(\dot{q}^2 + \omega_0^2 q^2)}{2}$. Calcolare la differenza di $E(t)$ tra $t = T_0$ e $t = 0$, a causa dell'effetto della forza esterna $F(t)$. In altre parole, calcolare $\Delta E \equiv E(t \ge T_0) - E(t \le 0)$ e esprimere in termini di $A$, $\delta$, $f_0$, $\omega_0$.
+**A.2** *(1.2 pt)* Si consideri l'energia meccanica totale $E(t) = \dfrac{m(\dot{q}^2 + \omega_0^2 q^2)}{2}$. Calcolare la differenza di $E(t)$ tra $t = T_0$ e $t = 0$, dovuta all'effetto della forza esterna $F(t)$. In altre parole, calcolare $\Delta E \equiv E(t \ge T_0) - E(t \le 0)$ ed esprimerla in funzione di $A$, $\delta$, $f_0$, $\omega_0$.
 
-**A.3** *(1.2 pt) * Supponiamo che $\delta$ sia una variabile casuale con una distribuzione uniforme nell'intervallo di $-\pi \le \delta < \pi$. In altre parole, abbiamo un gran numero di oscillatori armonici forzati identici che seguono tutti la stessa equazione (1). Le loro condizioni iniziali sono indicate in modo che $A$ sia la stessa, ma $\delta$ è scelto a caso da $-\pi \le \delta < \pi$. Calcolare la media statistica dell'energia assorbita $\langle \Delta E \rangle$, nonché il secondo momento $\langle (\Delta E)^2 \rangle$.
+**A.3** *(1.2 pt)* Si supponga che $\delta$ sia una variabile casuale con distribuzione uniforme nell'intervallo di $-\pi \le \delta < \pi$. In altre parole, si ha un gran numero di oscillatori armonici forzati identici, tutti soggetti alla stessa equazione (1). Le loro condizioni iniziali sono tali che $A$ è lo stesso, ma $\delta$ viene scelto casualmente da $-\pi \le \delta < \pi$. Calcolare la media statistica dell'energia assorbita $\langle \Delta E \rangle$, nonché il 2° momento $\langle (\Delta E)^2 \rangle$.
 
-### Parte B: Precessione del momento di dipolo magnetico e uso di variabili nel sistema rotante (6,4 pt)
+### Parte B: Precessione del momento di dipolo magnetico e utilizzo delle variabili del sistema di riferimento rotante (6,4 punti)
 
-L'energia di un momento di dipolo magnetico sotto campo magnetico $\vec{B}$ è data come
+L'energia di un momento di dipolo magnetico in un campo magnetico $\vec{B}$ è data da
 
 $$E = -\vec{\mu} \cdot \vec{B} = -\gamma \vec{S} \cdot \vec{B}$$
 
-Quando consideriamo una rotazione infinitesimale del momento angolare $\vec{S}$ e eguagliamo la differenza di energia con il prodotto del momento torcente ($\vec{\tau}$) e dello spostamento angolare, otteniamo l'equazione per $\vec{S}$.
+Quando consideriamo una rotazione infinitesima della quantità di moto angolare $\vec{S}$ e uguagliamo la differenza di energia al prodotto tra la coppia ($\vec{\tau}$) e lo spostamento angolare, otteniamo l'equazione per $\vec{S}$.
 
 $$\vec{\tau} = \frac{d\vec{S}}{dt} = \gamma \vec{S} \times \vec{B}$$
 
-Secondo questa equazione, quando $\vec{B}$ è costante, il momento angolare $\vec{S}$ compie un moto di precessione attorno alla direzione del campo magnetico $\vec{B}$. Questo fenomeno è conosciuto come la precessione di Larmor, e la frequenza della precessione è data da $\gamma|\vec{B}|$ e in particolare è indipendente dall'angolo tra $\vec{S}$ e $\vec{B}$.
+Secondo questa equazione, quando $\vec{B}$ è costante, il momento angolare $\vec{S}$ precessa attorno alla direzione del campo magnetico $\vec{B}$. Questo fenomeno è noto come precessione di Larmor, e la frequenza della precessione è data da $\gamma|\vec{B}|$; in particolare, essa è indipendente dall'angolo tra $\vec{S}$ e $\vec{B}$.
 
 ![[APhO_2026_theory_Q3_p2_f1.png]]
 
-**Irraggiamento con luce polarizzata circolarmente**
+**Irraggiamento di luce polarizzata circolarmente**
 
-Consideriamo ora di attivare un campo magnetico oscillante in piano xy, oltre a una parte costante lungo la direzione z. L'energia magnetica è quindi
+Consideriamo ora l'attivazione di un campo magnetico oscillante nel piano xy, oltre a una componente costante lungo la direzione z. L'energia magnetica è allora
 
 $$
 E = -\omega_0 S_z - \omega_1 \cos(\omega_2 t) S_x - \omega_1 \sin(\omega_2 t) S_y \tag{2}
 $$
 
-in cui $\omega_0, \omega_1$ sono dati dalle componenti rilevanti del campo magnetico e $\gamma$, mentre $\omega_2$ è la frequenza del campo magnetico oscillante. Supponiamo che $\omega_0, \omega_1, \omega_2$ siano tutti positivi. Le equazioni per $\vec{S}$ sono:
+dove $\omega_0, \omega_1$ sono dati dai componenti rilevanti del campo magnetico e $\gamma$, mentre $\omega_2$ è la frequenza del campo magnetico oscillante. Si assume che $\omega_0, \omega_1, \omega_2$ siano tutti positivi. Le equazioni per $\vec{S}$ sono
 
-$$\dot{S}_x = +\omega_0 S_y - \omega_1 \sin(\omega_2 t) S_z$$
-$$\dot{S}_y = -\omega_0 S_x + \omega_1 \cos(\omega_2 t) S_z$$
-$$\dot{S}_z = -\omega_1 \cos(\omega_2 t) S_y + \omega_1 \sin(\omega_2 t) S_x$$
+$$\dot{S}_x = +\omega_0 S_y - \omega_1 \sin(\omega_2 t) S_z$$ $$\dot{S}_y = -\omega_0 S_x + \omega_1 \cos(\omega_2 t) S_z$$ $$\dot{S}_z = -\omega_1 \cos(\omega_2 t) S_y + \omega_1 \sin(\omega_2 t) S_x$$
 
-È conveniente scrivere queste equazioni in termini di $S_\pm \equiv S_x \pm i S_y$. Abbiamo
+È comodo scrivere queste equazioni in termini di $S_\pm \equiv S_x \pm i S_y$. Abbiamo
 
-$$\dot{S}_+ = -i\omega_0 S_+ + i\omega_1 e^{+i\omega_2 t} S_z$$
-$$\dot{S}_- = +i\omega_0 S_- - i\omega_1 e^{-i\omega_2 t} S_z$$
-$$\dot{S}_z = \frac{i\omega_1}{2}\big(e^{-i\omega_2 t} S_+ - e^{+i\omega_2 t} S_-\big)$$
+$$\dot{S}_+ = -i\omega_0 S_+ + i\omega_1 e^{+i\omega_2 t} S_z$$ $$\dot{S}_- = +i\omega_0 S_- - i\omega_1 e^{-i\omega_2 t} S_z$$ $$\dot{S}_z = \frac{i\omega_1}{2}\big(e^{-i\omega_2 t} S_+ - e^{+i\omega_2 t} S_-\big)$$
 
 Per il passo successivo, introduciamo lo spin nel sistema di riferimento rotante utilizzando $S_\pm \equiv e^{\pm i\omega_2 t}\Sigma_\pm$, $S_z \equiv \Sigma_z$. Si può dimostrare che le equazioni per $\Sigma_x \equiv \frac{1}{2}(\Sigma_+ + \Sigma_-)$, $\Sigma_y \equiv \frac{i}{2}(\Sigma_- - \Sigma_+)$ e $\Sigma_z$ possono essere scritte come
 
@@ -686,31 +682,27 @@ $$\frac{d}{dt}\vec{\Sigma} = \vec{M} \times \vec{\Sigma}$$
 
 dove $\vec{\Sigma} = (\Sigma_x, \Sigma_y, \Sigma_z)$ e $\vec{M} = (M_x, M_y, M_z)$.
 
-**B.1** *(1,5 pt)* Trova le espressioni per $M_x, M_y, M_z$ in termini di $\omega_0, \omega_1, \omega_2$.
+**B.1** *(1,5 pt)* Trova le espressioni per $M_x, M_y, M_z$ in funzione di $\omega_0, \omega_1, \omega_2$.
 
-Le equazioni sono semplificate ancora di più, se consideriamo una rotazione statica in piano xz e definiamo le nuove variabili $\Sigma_X, \Sigma_Y, \Sigma_Z$ come segue.
+Le equazioni vengono semplificate ulteriormente se si considera una rotazione statica nel piano xz e si definiscono nuove variabili $\Sigma_X, \Sigma_Y, \Sigma_Z$ nel modo seguente.
 
-$$\Sigma_X = \cos\Theta\,\Sigma_x - \sin\Theta\,\Sigma_z$$
-$$\Sigma_Y = \Sigma_y$$
-$$\Sigma_Z = \sin\Theta\,\Sigma_x + \cos\Theta\,\Sigma_z$$
+$$\Sigma_X = \cos\Theta\,\Sigma_x - \sin\Theta\,\Sigma_z$$ $$\Sigma_Y = \Sigma_y$$ $$\Sigma_Z = \sin\Theta\,\Sigma_x + \cos\Theta\,\Sigma_z$$
 
-**B.2** *(0,9 pt)* Derivare le equazioni di movimento per $\Sigma_X, \Sigma_Y, \Sigma_Z$ e esprimerle usando $M_x, M_y, M_z$ e $\Theta$.
+**B.2** *(0,9 pt)* Deriva le equazioni del moto per $\Sigma_X, \Sigma_Y, \Sigma_Z$ ed esprimile utilizzando $M_x, M_y, M_z$ e $\Theta$.
 
-Allora, in termini delle nuove variabili nel sistema doppiamente rotante, le equazioni possono essere ridotte alla seguente forma,
+Poi, in termini delle nuove variabili nel sistema di riferimento a doppia rotazione, le equazioni possono essere ridotte alla forma seguente,
 
-$$\dot{\Sigma}_X = +\Omega\,\Sigma_Y$$
-$$\dot{\Sigma}_Y = -\Omega\,\Sigma_X$$
-$$\dot{\Sigma}_Z = 0$$
+$$\dot{\Sigma}_X = +\Omega\,\Sigma_Y$$ $$\dot{\Sigma}_Y = -\Omega\,\Sigma_X$$ $$\dot{\Sigma}_Z = 0$$
 
-se sono scelte appropriatamente $\Omega$ e $\tan\Theta$.
+se $\Omega$ e $\tan\Theta$ vengono scelti in modo appropriato.
 
-**B.3** *(1.0 pt)* Combinando le risposte di B.1 e B.2, si trovano le espressioni per $\Omega$ e $\tan\Theta$ in termini di $\omega_0, \omega_1, \omega_2$.
+**B.3** *(1,0 pt)* Combinando le risposte di B.1 e B.2, determina le espressioni per $\Omega$ e $\tan\Theta$ in funzione di $\omega_0, \omega_1, \omega_2$.
 
-Consideriamo ora un gran numero di spin con una distribuzione statistica delle configurazioni iniziali: a $t = 0$, i valori medi soddisfano $\langle S_x(0) \rangle = \langle S_y(0) \rangle = 0$ e $\langle S_z(0) \rangle > 0$. Tutti gli spin soddisfano la stessa equazione derivata da Eq.(2).
+Consideriamo ora un gran numero di spin con una distribuzione statistica delle configurazioni iniziali: a $t = 0$, i valori medi soddisfano $\langle S_x(0) \rangle = \langle S_y(0) \rangle = 0$ e $\langle S_z(0) \rangle > 0$. Tutti gli spin soddisfano la stessa equazione derivata dall'Eq.(2).
 
-**B.4** *(1,5 pt) * Calcolare $\langle S_z(t) \rangle$.
+**B.4** *(1,5 pt)* Calcola $\langle S_z(t) \rangle$.
 
-**B.5** *(1,5 pt) * Se $\langle S_z(t) \rangle = 0$ a multipli dispari di $T_1$ (cioè $t = T_1, 3T_1, 5T_1, \cdots$) e $\langle S_z(t) \rangle > 0$ altrimenti, quanto vale $\omega_1 T_1$?
+**B.5** *(1,5 pt)* Se $\langle S_z(t) \rangle = 0$ a multipli dispari di $T_1$ (cioè $t = T_1, 3T_1, 5T_1, \cdots$) e $\langle S_z(t) \rangle > 0$ altrimenti, quanto vale $\omega_1 T_1$?
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/11uexakrtqQn-Mavu3OmrqUxD5Sndn4PP/view)
 **Topic:** [[Magnetism]], [[Oscillations & Waves]]

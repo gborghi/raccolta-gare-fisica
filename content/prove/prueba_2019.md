@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 2019 Nazionale — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,topic/thermodynamics,argomento/termodinamica,difficolta/3,multidisciplina/mono,object/gas,object/cylinder,object/piston,object/manometer"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 2019 Nazionale — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,topic/thermodynamics,argomento/termodinamica,difficolta/3,multidisciplina/mono,object/gas,object/cylinder,object/piston,object/manometer,topic/kinetic-theory"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -96,73 +96,52 @@ Figura 3. Densidad del aire en función de la temperatura para una presión de 1
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Prova sperimentale di livello 1 - Parte 1: Determinazione di R**
+**Prova Sperimentale Livello 1 - Prima Parte: Determinazione di R**
 
-Parte I. 
+Prima Parte.
  
-Per determinare il valore di R, si effettueranno misure della pressione P e della temperatura 
-T di molli d'aria contenuti nella siringa, quando varia il volume V che occupano. 
-Per questo caso, il volume dell'aria è dato da:
+Per determinare il valore di 𝑅, si effettueranno misurazioni della pressione 𝑃 e della temperatura 𝑇 di 𝑛 moli di aria contenute nella siringa, quando si varia il volume 𝑉 che esse occupano. In questo caso, il volume occupato dall'aria è dato da,
  
-𝑉= 𝑉0 + 𝑣 
+𝑉= 𝑉0 + 𝑣
  
  
  
  
  
  
-(3) 
+(3)
  
-Dove v è il volume indicato sulla scala della siringa e V0 è il volume di aria in
-all'interno della valvola. 
+Dove 𝑣 è il volume indicato sulla scala della siringa e 𝑉0 è il volume d'aria all'interno della valvola.
  
-Considerando che l'equazione (3) e l'equazione (1) si ottengono, 
+Tenendo conto dell'equazione (3) e dell'equazione (1), si ottiene,
  
-𝑇
-𝑃=
-𝑉0
-𝑛𝑅+
-𝑣
-𝑛𝑅 
+𝑇 𝑃= 𝑉0 𝑛𝑅+ 𝑣 𝑛𝑅
  
  
  
  
  
-(4) 
+(4)
  
-Procedura: 
+Procedura:
  
-1.1. Determinare la variazione di volume ∆v della siringa per un giro dello scheggia 
-collegato all'embolo di essa. 
-Per questo, con la valvola aperta, misurare il numero di giri dello schino necessari per 
-ottenere una variazione di volume di 30 ml. Ripeti questa misurazione almeno 5 volte.
+1.1. Determinare la variazione di volume ∆𝑣 della siringa per una rotazione della vite collegata al suo stantuffo. A tal fine, con la valvola aperta, misuri il numero di rotazioni della vite necessarie per ottenere una variazione di volume di 30 𝑚𝑙. Ripeta questa misura almeno 5 volte.
  
-Con la valvola aperta, collocare l'embolo della siringa per un valore di v= 20 ml. Una volta
-se il tampone è posto in tale posizione, chiudere la valvola. 
+Con la valvola aperta, posizioni il pistone della siringa per un valore di 𝑣= 20 𝑚𝑙. Una volta posizionato il pistone in tale posizione, chiuda la valvola.
  
-1.2. Misura la pressione P e la temperatura T dell'aria rinchiusa nella siringa per diversi tipi di
-Valori di v. Eseguire misurazioni per v< vi (compressione) e per v> vi (espansione). 
-Raccontare i valori misurati in una tabella. 
+1.2. Misuri la pressione 𝑃 e la temperatura 𝑇 dell'aria racchiusa nella siringa per diversi valori di 𝑣. Esegua misurazioni per 𝑣< 𝑣𝑖 (compressione) e per 𝑣> 𝑣𝑖 (espansione). Riporti i valori misurati in una tabella.
  
 
-1.3. Grafica
-𝑇
-P in funzione di v e eseguire un regolazione lineare di queste variabili. Relata il valore 
-di cui al punto di partenza e della pendenza ottenuta con l'aggiustamento. 
+1.3. Tracciare il grafico di 𝑇 𝑃 in funzione di 𝑣 e effettuare un adattamento lineare di queste variabili. Riportare il valore dell'ordinata all'origine e quello della pendenza ottenuti tramite l'adattamento.
  
-1.4. A partire dai valori dell'ordinata all'origine e della pendenza ottenuta con il
-regolazione, determina il valore di V0. 
+1.4. A partire dai valori dell'ordinata all'origine e della pendenza ottenuti mediante l'adattamento, determini il valore di 𝑉0.
  
-1.5. Determina il numero di molli d'aria utilizzati nelle misurazioni, sapendo che il
-La densità dell'aria (ρaire) per una pressione di 1013,3 hPa dipende dalla temperatura come 
-La massa molare dell'aria è Maire= (28,97 ± 0,03)g mol−1. 
-Rapporti il valore della densità dell'aria utilizzata per determinare il valore di n. 
+1.5. Determinare il numero di moli 𝑛 di aria utilizzata nelle misurazioni, sapendo che la densità dell'aria (𝜌𝑎𝑖𝑟𝑒) a una pressione di 1013,3 ℎ𝑃𝑎 dipende dalla temperatura come mostrato nella figura 3 e che la massa molare dell'aria è 𝑀𝑎𝑖𝑟𝑒= (28,97 ± 0,03)𝑔 𝑚𝑜𝑙−1. Riportare il valore della densità dell'aria utilizzata per determinare il valore di 𝑛.
  
  
-Figura 3 Densità dell'aria a temperatura di pressione di 1013,3 hPa. 
+Figura 3. Densità dell'aria in funzione della temperatura per una pressione di 1013,3 hPa.
  
-1.6. Determina il valore di R con la sua corrispondente incertezza.
+1.6. Determinare il valore di 𝑅 con la corrispondente incertezza.
 
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -172,71 +151,50 @@ Figura 3 Densità dell'aria a temperatura di pressione di 1013,3 hPa.
 
 <div class="qlang-split" data-lang="en"></div>
 
-The test shall be carried out in accordance with the following conditions:
+Experimental Test, 1st Level - First Part: Determination of R
 
-Part one. 
+First Part.
  
-To determine the R value measurements of P pressure and temperature shall be made 
-T of n moles of air contained in the syringe when the volume V is varied. 
-For this case, the volume of air occupied is given by,
+To determine the value of 𝑅, measurements of the pressure 𝑃 and the temperature 𝑇 of 𝑛 moles of air contained in the syringe will be taken as the volume 𝑉 occupied by the air is varied. In this case, the volume occupied by the air is given by,
  
-𝑉= 𝑉0 + 𝑣 
+𝑉= 𝑉0 + 𝑣
  
  
  
  
  
  
-(3) 
+(3)
  
-Where v is the volume indicated on the syringe scale and V0 is the volume of air in the
-inside the valve. 
+Where 𝑣 is the volume indicated on the syringe scale and 𝑉0 is the volume of air inside the valve.
  
-Taking into account equation (3) and equation (1) it is obtained, 
+Taking equation (3) and equation (1) into account, one obtains,
  
-𝑇
-𝑃=
-𝑉0
-𝑛𝑅+
-𝑣
-𝑛𝑅 
+𝑇 𝑃= 𝑉0 𝑛𝑅+ 𝑣 𝑛𝑅
  
  
  
  
  
-(4) 
+(4)
  
-The procedure: 
+Procedure:
  
-1.1. Determine the variation in the volume of the syringe for a turn of the screw ∆v
-connected to the embolus of it. 
-For this purpose, with the valve open, measure the number of turns of the screw needed to
-obtain a volume variation of 30 ml. Repeat this measurement at least 5 times 
+1.1. Determine the volume change ∆𝑣 of the syringe for one turn of the screw connected to the syringe plunger. To do this, with the valve open, measure the number of turns of the screw required to achieve a volume change of 30 𝑚𝑙. Repeat this measurement at least 5 times.
  
-With the valve open, place the syringe embolus for a value of v= 20 ml. Once upon a time .
-If the plunger is placed in this position, close the valve. 
+With the valve open, position the syringe plunger so that 𝑣 = 20 ml. Once the plunger has been positioned at that point, close the valve.
  
-1.2. Measure P pressure and T temperature of the air contained in the syringe for different
-values of v. Make measurements for v< vi (compression) and for v> vi (expansion). 
-Report the values measured in a table. 
+1.2. Measure the pressure 𝑃 and the temperature 𝑇 of the air confined in the syringe for different values of 𝑣. Take measurements for 𝑣 < 𝑣𝑖 (compression) and for 𝑣 > 𝑣𝑖 (expansion). Report the measured values in a table.
  
 
-1.3. Graphically 
-𝑇
-P as a function of v and make a linear adjustment of these variables. Report the value 
-the order of origin and the slope obtained by adjustment. 
+1.3. Plot 𝑇 𝑃 as a function of 𝑣 and perform a linear fit of these variables. Report the y-intercept value and the slope obtained from the fit.
  
-1.4. From the values of the origin order and the slope obtained by the
-adjustment, determine the value of V0. 
+1.4. Using the values of the y-intercept and the slope obtained through fitting, determine the value of 𝑉0.
  
-1.5. Determine the number of moles of air used in the measurements, knowing that the
-air density (ρair) for a pressure of 1013,3 hPa depends on the temperature as 
-is shown in Figure 3 and the molar mass of air is Maire= (28,97 ± 0,03)g mol−1. 
-Report the air density value used to determine the value of n. 
+1.5. Determine the number of moles 𝑛 of air used in the measurements, given that the density of air (𝜌𝑎𝑖𝑟𝑒) at a pressure of 1013.3 hPa depends on temperature as shown in Figure 3, and that the molar mass of air is 𝑀𝑎𝑖𝑟𝑒= (28.97 ± 0.03) g mol−1. Report the value of the air density used to determine the value of 𝑛.
  
  
-Figure 3 is shown. Air density as a function of temperature for a pressure of 1013,3 hPa. 
+Figure 3. Air density as a function of temperature at a pressure of 1013.3 hPa.
  
 1.6. Determine the value of R with its corresponding uncertainty.
 
@@ -439,181 +397,116 @@ hacerlas.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Prova sperimentale di livello 1 - Parte II: determinazione di gamma**
+**Prova Sperimentale Livello 1 - Seconda Parte: Determinazione di gamma**
 
-Parte due. 
+Seconda Parte.
  
-Per determinare il valore di γ per aria si sommette un numero n di molli di aria al 
-processo indicato dalla linea continua in figura 4. Le frecce indicano il senso in cui
-I processi sono eseguiti. La linea che unisce gli stati (VA; PA) e (VB; Patm) corrisponde 
-Un processo adiabatico mentre la linea a tracce che uniscono gli stati (VA; PA) e 
-(VB; PB) corrisponde ad un isoterma a temperatura Tamb. 
+Per determinare il valore di 𝛾 per l'aria, si sottoporranno 𝑛 moli di aria al processo indicato dalla linea continua nella figura 4. Le frecce indicano il verso in cui i processi vengono effettuati. La linea che unisce gli stati (𝑉𝐴; 𝑃𝐴) e (𝑉𝐵; 𝑃𝑎𝑡𝑚) corrisponde a un processo adiabatico, mentre la linea tratteggiata che unisce gli stati (𝑉𝐴; 𝑃𝐴) e (𝑉𝐵; 𝑃𝐵) corrisponde a un'isoterma a temperatura 𝑇𝑎𝑚𝑏.
  
  
-Figura 4 
+Figura 4.
  
-Si può dimostrare che le molle d'aria non eseguono i processi termodinamici 
-come indicato in figura 4, il valore di γ può essere ottenuto dal seguente rapporto, 
+Si può dimostrare che, se 𝑛 moli di aria compiono i processi termodinamici indicati nella figura 4, il valore di 𝛾 si può ricavare dalla seguente relazione,
  
-𝛾=
-In­* Patm) -in* PA)
-𝑙𝑛(𝑃𝐵)−𝑙𝑛(𝑃𝐴)  
+𝛾= 𝑙𝑛(𝑃𝑎𝑡𝑚)−𝑙𝑛(𝑃𝐴) 𝑙𝑛(𝑃𝐵)−𝑙𝑛(𝑃𝐴)
  
  
  
  
  
-(5) 
+(5)
  
-Dove ln(x) indica il logaritmo naturale di x. 
+Dove 𝑙𝑛(𝑥) indica il logaritmo naturale di 𝑥.
  
-Procedura 
+Procedimento
  
-a. Con la valvola aperta, posizionare l'imbolo nella posizione della scala corrispondente 
-a 40 𝑚𝑙. 
+a. Con la valvola aperta, posizionare il pistone sulla posizione della scala corrispondente
+a 40 𝑚𝑙.
  
-b. Segna il valore di Patm. 
+b. Riportare il valore di 𝑃𝑎𝑡𝑚.
 
-c. Chiudi la valvola. 
+c. Chiudere la valvola.
  
-d. Espande l'aria contenuta nella siringa a un volume inferiore a 5 ml. 
-Segnala il valore della pressione dell'aria PA dopo l'espansione. 
+d. Espandi l'aria contenuta all'interno della siringa fino a un volume inferiore a 5 ml.
+Riportare il valore della pressione dell'aria 𝑃𝐴 dopo l'espansione.
  
-e. Aprire e chiudere la valvola per comprimere l'aria all'interno della siringa
-adiabatamente raggiungendo la pressione atmosferica. Questo passo deve essere compiuto.
-più velocemente possibile, ma permettendo al sistema di raggiungere la pressione.
-- Atmosferica. 
+e. Apri e chiudi la valvola affinché l'aria all'interno della siringa venga compressa
+In modo adiabatico, raggiungendo la pressione atmosferica. Questo passaggio deve essere eseguito il più rapidamente possibile, ma consentendo al sistema di raggiungere la pressione atmosferica.
  
-f. Aspettate che il valore della pressione dell ' aria raggiunga un valore di equilibrio e rapporto 
-tale valore PB. 
+f. Attendi che il valore della pressione dell'aria raggiunga un valore di equilibrio e segnala tale valore 𝑃𝐵.
  
-g. Ripetere i passaggi precedenti per ottenere almeno cinque (5) misure. 
+g. Ripeta i passaggi precedenti per ottenere almeno cinque (5) misurazioni.
  
-2.1 Segnalare le misure di Patm, PA e PB in una Tabella. 
+2.1 Riportare le misurazioni di 𝑃𝑎𝑡𝑚, 𝑃𝐴 e 𝑃𝐵 in una tabella.
  
-Nota: Per il calcolo dell'incertezza del logaritmo naturale si tenga conto che se x=
-(x̅ ± Δx) e g= ln (x), l'incertezza Δg può essere determinata mediante, 
+Nota: per il calcolo dell'incertezza del logaritmo naturale, si tenga presente che se 𝑥= (𝑥̅ ± Δ𝑥) e 𝑔= ln (𝑥), l'incertezza Δ𝑔 può essere determinata mediante,
  
-Δ𝑔= 1
-2 [ln(𝑥̅ + Δ𝑥) −ln(𝑥̅ −Δ𝑥)] 
+Δ𝑔= 1 2 [ln(𝑥̅ + Δ𝑥) −ln(𝑥̅ −Δ𝑥)]
  
  
-2.2. Segnala il valore di γ ottenuto in ogni misurazione e segnala il suo valore medio e il 
-l'incertezza stimata. 
+2.2. Riportare il valore di 𝛾 ottenuto in ciascuna misurazione, nonché il suo valore medio e l'incertezza stimata.
  
  
  
 
-Olimpiada Argentina di Fisica 2019 
-Instanza nazionale 
-Prova sperimentale  NIVEL 2 
+Olimpiade Argentina di Fisica 2019 Fase Nazionale Prova Sperimentale – 2nd Level
  
  
-Nome e cognome:
+Nome e cognome: ________________________________
  
 DNI: ___________________
  
  
-Regole da tenere in considerazione 
+Regole da tenere in considerazione
  
  
-Prima di iniziare la prova:
- Scrivi il tuo nome e il tuo numero di IDN nel sito indicato. Non li
-Non c'è nessun altro posto nella prova, se lo fa, sarà causale 
-di disqualificazione. 
-• Leggi attentamente TUTTO il testo. 
+Prima di iniziare la prova:  Scriva il suo nome e il suo numero di DNI nello spazio indicato. Non li riporti in nessun altro punto della prova; in caso contrario, ciò costituirà motivo di squalifica.  Legga attentamente l'INTERO enunciato della prova.
  
-Durante la prova:
- Può utilizzare solo i suoi strumenti di scrittura e geometria, le foglie 
-e una calcolatrice scientifica non programmabile. Scrivi con 
-la lapisetta blu o nera, sottolineata o di altri colori saranno 
-le possibili disqualificazioni. 
-• Se avete bisogno di più fogli, chiedete al Bedel. 
- Qualsiasi dubbio o consultazione che si voglia fare deve essere effettuata 
-- In forma scritta e consegnata al Bedel. 
- Scrivi la soluzione sui fogli e sulle schede di numero. Non c'è un elenco.
-Le foglie della frase e non scrivere le risposte su di loro perché non
-saranno considerate. 
- Scrivi da un solo lato delle foglie. 
+Durante la prova:  Può utilizzare solo i suoi strumenti per scrivere e per la geometria, i fogli forniti e una calcolatrice scientifica non programmabile. Scriva con penna blu o nera; le evidenziazioni o l'uso di altri colori potranno comportare la squalifica.  Se ha bisogno di altri fogli, li richieda al bidello.  Qualsiasi dubbio o richiesta di chiarimenti che intenda formulare deve essere presentato esclusivamente per iscritto e consegnato al bidello.  Scriva la soluzione sui fogli forniti e numerili. Non numeri i fogli del testo della prova e non scriva risposte su di essi, poiché non saranno prese in considerazione.  Scriva su un solo lato dei fogli.
  
-Al termine della prova:
- Approcciate le foglie nell'ordine in cui le desiderate consegnare, dovete sempre 
-prima di tutto, la scheda delle risposte fornite. 
- Metti la prova nella busta fornita. Non scrivere nulla sul 
-- Non è vero. 
- Prima di ritirarsi, si allontani e lasciate l'attrezzatura come l'ha trovata. 
+Al termine della prova:  Unisca le schede nell'ordine in cui desidera consegnarle; la scheda delle risposte fornita deve essere sempre la prima.  Consegni la prova nella busta fornita. Non scriva nulla sulla busta.  Prima di andarsene, riordini e lasci l'attrezzatura com'era.
 
-Non accendere il computer finché non hai letto l'intero versetto e sei pronto a compiere
-le misure richieste. 
+Non accendere l'attrezzatura finché non hai letto l'intero enunciato e non sei pronto a effettuare le misurazioni richieste.
  
-Introduzione 
-L'aria è un mix omogeneo di gas che costituisce l'atmosfera terrestre, che
-rimane attorno al pianeta Terra per l'azione della forza di gravità. Questo mix
-è composto da azoto (N2), ossigeno (O2), argone (Ar), di anidride carbonica (CO2) e
-piccole quantità di altri gas. Inoltre, l'aria contiene una quantità variabile di 
-vapore d'acqua. 
+Introduzione L'aria è una miscela omogenea di gas che costituisce l'atmosfera terrestre, la quale rimane attorno al pianeta Terra per effetto della forza di gravità. Questa miscela è composta da azoto (N2), ossigeno (O2), argon (Ar), anidride carbonica (CO2) e piccole quantità di altri gas. Inoltre, l'aria contiene una quantità variabile di vapore acqueo.
  
-L'aria può essere considerata un gas ideale e quindi deve soddisfare l'equazione di stato 
-di gas ideali. In altre parole, se n molli d'aria occupano un volume V e hanno un
-T, questi esercitano una pressione P data da, 
+L'aria può essere considerata un gas ideale e, pertanto, deve soddisfare l'equazione di stato dei gas ideali. Vale a dire che, se 𝑛 moli di aria occupano un volume 𝑉 e hanno una temperatura 𝑇, queste esercitano una pressione 𝑃 data da,
  
-PV= nRT 
+𝑃𝑉= 𝑛𝑅𝑇
  
  
  
  
  
  
-(1) 
+(1)
  
-Dove R è la costante universale dei gas. 
-Se, invece, questo sistema si sente compresso o espansione adiabatica, la
-la pressione e il volume devono soddisfare: 
+Dove 𝑅 è la costante universale dei gas. D'altra parte, se questo sistema subisce una compressione o un'espansione adiabatica, la pressione e il volume devono soddisfare la condizione che,
  
-PVγ = cte 
+𝑃𝑉𝛾= 𝑐𝑡𝑒
  
  
  
  
  
  
-(2) 
+(2)
  
-Dove =
-𝑐𝑃
-𝑐𝑉  
-cP è la capacità calorica di mollare a pressione costante. 
-cV è la capacità calorica di mollare a volume costante dell'aria. 
+Dove = 𝑐𝑃 𝑐𝑉, 𝑐𝑃 è il calore specifico molare a pressione costante. 𝑐𝑉 è il calore specifico molare a volume costante dell'aria.
  
-Obiettivo: Determinare sperimentalmente il valore di R e il valore di  per l'aria. 
+Obiettivo: determinare sperimentalmente il valore di 𝑅 e il valore di  per l'aria.
  
-Dispositivo sperimentale 
-Il dispositivo sperimentale, che è schematizzato in figura 1, è costituito da una siringa in
-che ha interno un sensore di temperatura e pressione. Nella boccetta della siringa si
-ha messo una valvola, mentre il covo è stato collegato a uno screw attraverso il quale si può 
-variare il volume di aria contenuto nella siringa in modo più controllato. L'estremità
-di uno scrocio si trova un goniometro. 
+Dispositivo sperimentale Il dispositivo sperimentale, schematicamente rappresentato nella figura 1, è costituito da una siringa all'interno della quale è stato installato un sensore di temperatura e pressione. Sulla bocchetta della siringa è stata collocata una valvola, mentre il pistone è stato collegato a una vite mediante la quale è possibile variare in modo più controllato il volume dell'aria contenuta nella siringa. All'estremità della vite si trova un goniometro.
  
-Figura 1. Schema del dispositivo sperimentale 
+Figura 1. Schema del dispositivo sperimentale
  
-La valvola consente di aprire o chiudere la siringa. Così, con la valvola aperta si può eguagliare la
-la pressione dell'aria all'interno della siringa con quella dell'aria esterna, cioè con la pressione 
-- Atmosferica. Con la valvola chiusa è possibile mantenere costante il numero di molli di
+La valvola consente di aprire o chiudere la siringa. Così, con la valvola aperta, si può uguagliare la pressione dell'aria all'interno della siringa con quella dell'aria esterna, cioè con la pressione atmosferica. Con la valvola chiusa, è possibile mantenere costante il numero di moli di
 
-aria all'interno della siringa. La figura 2 schematica, in una vista dall'alto, la
-posizione della valvola aperta (sinistra) e chiusa (destra). 
+Aria all'interno della siringa. La figura 2 schematizza, in una vista dall'alto, la posizione della valvola aperta (a sinistra) e chiusa (a destra).
  
-Figura 2 Vista dall'alto della valvola: posizione aperta (sinistra) e posizione chiusa 
-(destra) 
+Figura 2. Vista dall'alto della valvola: posizione aperta (a sinistra) e posizione chiusa (a destra).
  
-La siringa ha un volume massimo di lavoro di 60 ml. Data la posizione del sensore, il 
-Il volume minimo di lavoro della siringa è di circa 10 ml. 
-Il sensore di temperatura ha un'apprezzamento di 0,1°C e il sensore di pressione di 0,1 hPa. 
-La gamma di funzionamento del sensore di pressione è [300; 1100] hPa. 
-Il sensore è collegato a una scheda arduino con il suo corrispondente schermo, la
-che ha un pulsante di accensione e di spegnimento (On/Off). Accendi solo la scheda arduino
-quando dovete eseguire le misure e spegnete le misure quando avete finito di 
-- Le faccio.
+La siringa ha un volume massimo di lavoro di 60 𝑚𝑙. Data la posizione del sensore, il volume minimo di lavoro della siringa è di circa 10 𝑚𝑙. Il sensore di temperatura ha una risoluzione di 0,1°𝐶 e il sensore di pressione di 0,1 ℎ𝑃𝑎. L'intervallo di lavoro del sensore di pressione è [300; 1100] ℎ𝑃𝑎. Il sensore è collegato a una scheda Arduino con il relativo display, il quale dispone di un tasto di accensione e spegnimento (On/Off). Accenda la scheda Arduino solo quando deve effettuare le misurazioni e la spenga quando ha finito di effettuarle.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -623,143 +516,126 @@ quando dovete eseguire le misure e spegnete le misure quando avete finito di
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Experimental Test Level 1 - Second Part: Determination of gamma**
+Experimental Test, Level 1 - Second Part: Determination of Gamma
 
-Second Part.
-
-To determine the value of 𝛾 for air, a number 𝑛 of moles of air will be subjected to the process indicated by the solid line in figure 4. The arrows indicate the direction in which the processes are carried out. The line joining the states (𝑉𝐴;  𝑃𝐴) and (𝑉𝐵;  𝑃𝑎𝑡𝑚) corresponds to an adiabatic process while the dashed line joining the states (𝑉𝐴;  𝑃𝐴) and (𝑉𝐵;  𝑃𝐵) corresponds to an isotherm at temperature 𝑇𝑎𝑚𝑏.
-
-
+Part Two.
+ 
+To determine the value of 𝛾 for air, n moles of air will be subjected to the process indicated by the solid line in Figure 4. The arrows indicate the direction in which the processes are carried out. The line connecting the states (𝑉𝐴; 𝑃𝐴) and (𝑉𝐵; 𝑃𝑎𝑡𝑚) corresponds to an adiabatic process, whereas the dashed line connecting the states (𝑉𝐴; 𝑃𝐴) and (𝑉𝐵; 𝑃𝐵) corresponds to an isotherm at temperature 𝑇𝑎𝑚𝑏.
+ 
+ 
 Figure 4.
-
-It can be shown that if 𝑛 moles of air carry out the thermodynamic processes indicated in figure 4, the value of 𝛾 can be obtained from the following relation,
-
-𝛾=
-𝑙𝑛(𝑃𝑎𝑡𝑚)−𝑙𝑛(𝑃𝐴)
-𝑙𝑛(𝑃𝐵)−𝑙𝑛(𝑃𝐴)
-
-
-
-
-
+ 
+It can be shown that if 𝑛 moles of air undergo the thermodynamic processes indicated in Figure 4, the value of 𝛾 can be obtained from the following relation,
+ 
+𝛾= 𝑙𝑛(𝑃𝑎𝑡𝑚)−𝑙𝑛(𝑃𝐴) 𝑙𝑛(𝑃𝐵)−𝑙𝑛(𝑃𝐴)
+ 
+ 
+ 
+ 
+ 
 (5)
-
-Where 𝑙𝑛(𝑥) indicates the natural logarithm of 𝑥.
-
+ 
+Where ln(x) denotes the natural logarithm of x.
+ 
 Procedure
-
-a. With the valve open, place the piston at the scale position corresponding to 40 𝑚𝑙.
-
+ 
+a. With the valve open, position the plunger at the corresponding scale position.
+a 40 𝑚𝑙.
+ 
 b. Report the value of 𝑃𝑎𝑡𝑚.
 
 c. Close the valve.
-
-d. Expand the air contained inside the syringe to a volume less than 5 𝑚𝑙.
-Report the value of the air pressure 𝑃𝐴 after the expansion.
-
-e. Open and close the valve so that the air inside the syringe compresses adiabatically reaching atmospheric pressure. This step must be carried out as quickly as possible but allowing the system to reach atmospheric pressure.
-
-f. Wait for the air pressure value to reach an equilibrium value and report said value 𝑃𝐵.
+ 
+d. Expand the air contained within the syringe to a volume of less than 5 ml.
+Report the value of the air pressure 𝑃𝐴 after expansion.
+ 
+e. Open and close the valve so that the air inside the syringe is compressed.
+Adiabatically, reaching atmospheric pressure. This step must be carried out as quickly as possible while allowing the system to reach atmospheric pressure.
+ 
+f. Wait for the air pressure value to reach an equilibrium value, and report that value 𝑃𝐵.
  
 g. Repeat the previous steps to obtain at least five (5) measurements.
+ 
+2.1 Report the measurements of 𝑃𝑎𝑡𝑚, 𝑃𝐴, and 𝑃𝐵 in a table.
+ 
+Note: For calculating the uncertainty of the natural logarithm, note that if 𝑥 = (𝑥̅ ± Δ𝑥) and 𝑔 = ln(𝑥), the uncertainty Δ𝑔 can be determined using,
+ 
+Δ𝑔= 1 2 [ln(𝑥̅ + Δ𝑥) −ln(𝑥̅ −Δ𝑥)]
+ 
+ 
+2.2. Report the value of 𝛾 obtained in each measurement, and report its mean value and the estimated uncertainty.
+ 
+ 
+ 
 
-2.1 Report the measurements of 𝑃𝑎𝑡𝑚, 𝑃𝐴 and 𝑃𝐵 in a Table.
-
-Note: For the calculation of the uncertainty of the natural logarithm, take into account that if 𝑥= (𝑥̅ ± Δ𝑥) and 𝑔= ln (𝑥), the uncertainty Δ𝑔 can be determined by,
-
-Δ𝑔= 1
-2 [ln(𝑥̅ + Δ𝑥) −ln(𝑥̅ −Δ𝑥)]
-
-
-2.2. Report the value of 𝛾 obtained in each measurement and report its mean value and the estimated uncertainty.
-
-
-
-
-Argentine Physics Olympiad 2019
-National Instance
-Experimental Test – LEVEL 2
-
-
-Name and surname: ________________________________
-
+2019 Argentine Physics Olympiad National Stage Experimental Test – LEVEL 2
+ 
+ 
+Full name: ________________________________
+ 
 DNI: ___________________
-
-
-Rules to take into account
-
-
-Before starting the test:
- Write your name and your DNI number in the indicated place. Do not put them in any other place of the test; doing so will be grounds for disqualification.
- Read carefully ALL the statement of the test. 
  
-During the exam:
- You may only use your writing and geometry tools, the provided sheets, and a non-programmable scientific calculator. Write with a blue or black pen; highlighting or use of other colors may be grounds for disqualification.
- If you need more sheets, ask the Bedel.
- Any doubt or query you wish to make must be made only in writing and handed to the Bedel.
- Write the solution on the provided sheets and number them. Do not number the sheets of the statement and do not write answers on them, as they will not be considered.
- Write on only one side of the sheets.
-
-At the end of the exam:
- Fasten the sheets in the order in which you wish to hand them in; the provided answer sheet must always be first.
- Hand in the exam in the provided envelope. Do not write anything on the envelope.
- Before leaving, tidy up and leave the equipment as you found it.
-
-Do not turn on the equipment until you have read the entire statement and are ready to perform the required measurements.
-
-Introduction
-Air is a homogeneous mixture of gases that makes up the Earth's atmosphere, which remains around the planet Earth due to the force of gravity. This mixture is composed of nitrogen (N2), oxygen (O2), argon (Ar), carbon dioxide (CO2), and small amounts of other gases. In addition, air contains a variable amount of water vapor.
  
-Air can be considered an ideal gas and, therefore, must satisfy the ideal gas equation of state. That is, if 𝑛 moles of air occupy a volume 𝑉 and have a temperature 𝑇, they exert a pressure 𝑃 given by,
+Rules to Keep in Mind
+ 
+ 
+Before starting the test:  Write your name and your ID number in the designated space. Do not write them anywhere else on the test; if you do, it will result in disqualification.  Carefully read the entire test instructions.
+ 
+During the test:  You may use only your writing and geometry supplies, the sheets provided, and a non-programmable scientific calculator. Write with a blue or black pen; highlighting or the use of other colors may result in disqualification.  If you need more sheets, ask the invigilator for them.  Any questions or inquiries you wish to make must be submitted in writing only and handed to the invigilator.  Write the solution on the sheets provided and number them. Do not number the question sheets, and do not write answers on them, as they will not be considered.  Write on only one side of the sheets.
+ 
+At the end of the test:  Staple the sheets in the order in which you wish to submit them; the provided answer sheet must always come first.  Submit the test in the provided envelope. Do not write anything on the envelope.  Before leaving, arrange the equipment and leave it as you found it.
 
+Do not turn on the equipment until you have read the entire statement and are ready to carry out the required measurements.
+ 
+Introduction Air is a homogeneous mixture of gases that constitutes the Earth's atmosphere, which remains around the planet Earth due to the action of gravity. This mixture consists of nitrogen (N2), oxygen (O2), argon (Ar), carbon dioxide (CO2), and small amounts of other gases. In addition, air contains a variable amount of water vapor.
+ 
+Air can be regarded as an ideal gas and must therefore satisfy the equation of state for ideal gases. That is, if 𝑛 moles of air occupy a volume 𝑉 and have a temperature 𝑇, they exert a pressure 𝑃 given by,
+ 
 𝑃𝑉= 𝑛𝑅𝑇
-
-
-
-
-
-
+ 
+ 
+ 
+ 
+ 
+ 
 (1)
-
-Where 𝑅 is the universal gas constant.
-On the other hand, if this system undergoes an adiabatic compression or expansion, the pressure and volume must satisfy that,
-
+ 
+Where R is the universal gas constant. On the other hand, if this system undergoes an adiabatic compression or expansion, the pressure and volume must satisfy that,
+ 
 𝑃𝑉𝛾= 𝑐𝑡𝑒
-
-
-
-
-
-
+ 
+ 
+ 
+ 
+ 
+ 
 (2)
-
-Where  =
-𝑐𝑃
-𝑐𝑉
-𝑐𝑃 is the molar heat capacity at constant pressure.
-𝑐𝑉 is the molar heat capacity at constant volume of air.
-
-Objective: To determine experimentally the value of 𝑅 and the value of  for air.
-
-Experimental setup
-The experimental setup, which is schematized in figure 1, consists of a syringe inside which a temperature and pressure sensor was installed. At the nozzle of the syringe a valve was placed, while the plunger was connected to a screw by means of which the volume of the air contained in the syringe can be varied in a more controlled manner. At the end of the screw a goniometer is located.
-
+ 
+Where γ = cP/cV; cP is the molar heat capacity at constant pressure. cV is the molar heat capacity at constant volume of air.
+ 
+Objective: To experimentally determine the value of 𝑅 and the value of  for air.
+ 
+Experimental device The experimental device, schematically shown in Figure 1, consists of a syringe in which a temperature and pressure sensor has been installed. A valve was placed on the syringe nozzle, while the plunger was connected to a screw by means of which the volume of air contained in the syringe can be varied in a more controlled manner. A goniometer is located at the end of the screw.
+ 
 Figure 1. Schematic of the experimental setup
+ 
+The valve makes it possible to open or close the syringe. Thus, with the valve open, the air pressure inside the syringe can be equalized with the air pressure outside—that is, with atmospheric pressure. With the valve closed, it is possible to keep the number of moles of constant
 
-The valve allows the syringe to be opened or closed. Thus, with the valve open, the pressure of the air inside the syringe can be equalized with that of the outside air, that is, with atmospheric pressure. With the valve closed it is possible to keep constant the number of moles of
-
-air inside the syringe. Figure 2 schematizes, in a top view, the position of the open valve (left) and closed valve (right).
-
+Air inside the syringe. Figure 2 schematically shows, in a top view, the position of the valve in the open state (left) and in the closed state (right).
+ 
 Figure 2. Top view of the valve: open position (left) and closed position (right).
+ 
+The syringe has a maximum working volume of 60 ml. Given the sensor's location, the syringe's minimum working volume is approximately 10 ml. The temperature sensor has a resolution of 0,1°°C, and the pressure sensor has a resolution of 0.1 hPa. The pressure sensor's operating range is [300; 1100] hPa. The sensor is connected to an Arduino board with its corresponding display, which has an On/Off button. Turn on the Arduino board only when you need to take measurements, and turn it off when you have finished taking them.
 
-The syringe has a maximum working volume of 60 ml. Given the location of the sensor, the minimum working volume of the syringe is approximately 10 ml.
-The temperature sensor has a resolution of 0.1°C and the pressure sensor of 0.1 hPa.
-The working range of the pressure sensor is [300; 1100] hPa.
-The sensor is connected to an Arduino board with its corresponding screen, which has an on/off key (On/Off). Only turn on the Arduino board when you have to perform the measurements and turn it off when you finish doing them.
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Gas (object)|Gas]], [[Cylinder (object)|Cylinder]], [[Piston (object)|Piston]], [[Manometer (object)|Manometer]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1bFbUQ76Q1VMniTczExvYP8N0viWrDi5d/view)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 2019 Nazionale — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,topic/thermodynamics,argomento/termodinamica,difficolta/3,multidisciplina/mono,object/gas,object/cylinder,object/piston,object/manometer"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 2019 Nazionale — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,topic/thermodynamics,argomento/termodinamica,difficolta/3,multidisciplina/mono,object/gas,object/cylinder,object/piston,object/manometer,topic/kinetic-theory"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -861,92 +737,50 @@ Figura 3. Densidad del aire en función de la temperatura para una presión de 1
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Prova sperimentale di livello 2 - Parte 1: Determinazione di R**
+Prova Sperimentale Livello 2 - Prima Parte: Determinazione di R
 
-Parte I. 
+Prima Parte.
  
-Per determinare il valore di R, si effettueranno misure della pressione P e della temperatura 
-T di molli d'aria contenuti nella siringa, quando varia il volume V che occupano. 
-Per questo caso, il volume dell'aria è dato da:
+Per determinare il valore di 𝑅, si effettueranno misurazioni della pressione 𝑃 e della temperatura 𝑇 di 𝑛 moli di aria contenute nella siringa, quando si varia il volume 𝑉 che esse occupano. In questo caso, il volume occupato dall'aria è dato da,
  
-𝑉= 𝑉0 + 𝑣 
+𝑉= 𝑉0 + 𝑣
  
  
  
  
  
  
-(3) 
+(3)
  
-Dove v è il volume indicato sulla scala della siringa e V0 è il volume di aria in
-all'interno della valvola. 
+Dove 𝑣 è il volume indicato sulla scala della siringa e 𝑉0 è il volume d'aria all'interno della valvola.
  
-Procedura: 
+Procedura:
  
-1.1. Determinare la variazione di volume ∆v della siringa per un giro dello scheggia 
-collegato all'embolo di essa. 
-Per questo, con la valvola aperta, misurare il numero di giri dello schino necessari per 
-ottenere una variazione di volume di 30 ml. Ripeti questa misurazione almeno 5 volte. 
+1.1. Determinare la variazione di volume ∆𝑣 della siringa per una rotazione della vite collegata al suo stantuffo. A tal fine, con la valvola aperta, misuri il numero di rotazioni della vite necessarie per ottenere una variazione di volume di 30 𝑚𝑙. Ripeta questa misurazione almeno 5 volte.
  
-1.2. Sulla base dei ranghi di lavoro della siringa e del sensore di pressione, stima il valore di 
-V iniziale (vi) in modo tale che le misure coprono il più ampio possibile di 
-valori di pressione e di volume. Per questo, supponga un processo isotermico. 
-Metti il covo al valore stimato di vi e chiudi la valvola. Relazione del valore di vista
-usato. 
+1.2. Sulla base degli intervalli di funzionamento della siringa e del sensore di pressione, stimi il valore iniziale di 𝑣 (𝑣𝑖) in modo tale che, nelle misurazioni, venga coperto il più ampio intervallo possibile di valori di pressione e di volume. A tal fine, si supponga un processo isotermo. Posizioni il pistone sul valore stimato di 𝑣𝑖 e chiuda la valvola. Comunichi il valore di 𝑣𝑖 utilizzato.
  
-1.3. Misura la pressione P e la temperatura T dell'aria rinchiusa nella siringa per diversi tipi di
-Valori di v. Eseguire misurazioni per v< vi (compressione) e per v> vi (espansione). 
-Raccontare i valori misurati in una tabella. 
+1.3. Misuri la pressione 𝑃 e la temperatura 𝑇 dell'aria racchiusa nella siringa per diversi valori di 𝑣. Effettui misurazioni per 𝑣< 𝑣𝑖 (compressione) e per 𝑣> 𝑣𝑖 (espansione). Riporti i valori misurati in una tabella.
  
 
-1.4. A partire da equazioni (1) e (3), definisci una variabile dipendente (y) e una 
-(x) indipendente in funzione delle quantità misurate, in modo da ottenere un 
-Relazione lineare tra x e y. 
+1.4. A partire dalle equazioni (1) e (3), definisca una variabile dipendente (𝑦) e una indipendente (𝑥) in funzione delle quantità misurate, in modo da ottenere una relazione lineare tra 𝑥 ed 𝑦.
  
-1.5. Grafica e in funzione di x e fa un regolazione lineare di questi. Relazione del valore di 
-ordinato all'origine e alla pendenza ottenuta mediante il regolamento. 
+1.5. Rappresenta graficamente y in funzione di x e esegui un adattamento lineare di queste. Riporta il valore dell'ordinata all'origine e quello della pendenza ottenuta tramite l'adattamento.
  
-1.6. A partire dai valori dell'ordinata all'origine e della pendenza ottenuta con il
-regolazione, determina il valore di V0. 
+1.6. A partire dai valori dell'ordinata all'origine e della pendenza ottenuti tramite l'adattamento, determini il valore di 𝑉0.
  
-1.7. Dato il composto chimico dell'aria (Tabella 1) e la massa atomica degli elementi che
-La composizione (Tabella 2) determina la massa molare media dell'aria Maire. 
+1.7. Data la composizione chimica dell'aria (Tabella 1) e la massa atomica degli elementi che la compongono (Tabella 2), determini la massa molare media dell'aria 𝑀𝑎𝑖𝑟𝑒.
  
-Tabella 1. Principali componenti dell'aria 
-Gasi
-Concentrazione [%] 
-N2 
-78,08 
-O2 
-20,94 
-Ar 
-0,93 
-CO2 
-0,03 
-L'incertezza associata ai valori è dello 0,01%. 
+Tabella 1. Componenti principali dell'aria Gas Concentrazione [%] N2 78,08 O2 20,94 Ar 0,93 CO2 0,03 L'incertezza associata ai valori è dello 0,01%.
  
-Tabella 2. Massa atomica. 
-Elemento 
-Massa atomica [g mol−1] 
-N 
-14,01 
-O 
-16,00 
-Ar 
-39,95 
-C 
-12,01 
-L'incertezza associata ai valori è di 0,01 g mol−1. 
+Tabella 2. Massa atomica. Elemento Massa atomica [g mol−1] N 14,01 O 16,00 Ar 39,95 C 12,01 L'incertezza associata ai valori è 0,01 g mol−1.
  
-1.8. Determina il numero di molli d'aria utilizzati nelle misurazioni, sapendo che il
-La densità dell'aria (ρaire) per una pressione di 1013,3 hPa dipende dalla temperatura come 
-è mostrato nella figura 3. Relazione del valore di densità dell'aria utilizzata per determinare 
-il valore di n. 
+1.8. Determina il numero di moli 𝑛 di aria utilizzato nelle misurazioni, sapendo che la densità dell'aria (𝜌𝑎𝑖𝑟𝑒) a una pressione di 1013,3 ℎ𝑃𝑎 dipende dalla temperatura come mostrato nella figura 3. Riporta il valore della densità dell'aria utilizzato per determinare il valore di 𝑛.
 
  
-Figura 3 Densità dell'aria a temperatura di pressione di 1013,3 hPa. 
+Figura 3. Densità dell'aria in funzione della temperatura per una pressione di 1013,3 hPa.
  
-1.9. Determina il valore di R con la sua corrispondente incertezza.
+1.9. Determinare il valore di 𝑅 con la corrispondente incertezza.
 
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -956,90 +790,48 @@ Figura 3 Densità dell'aria a temperatura di pressione di 1013,3 hPa.
 
 <div class="qlang-split" data-lang="en"></div>
 
-The test shall be carried out in accordance with the following conditions:
+Experimental Test Level 2 - First Part: Determination of R
 
-Part one. 
+First Part.
  
-To determine the R value measurements of P pressure and temperature shall be made 
-T of n moles of air contained in the syringe when the volume V is varied. 
-For this case, the volume of air occupied is given by,
+To determine the value of 𝑅, measurements of the pressure 𝑃 and the temperature 𝑇 of 𝑛 moles of air contained in the syringe will be taken as the volume 𝑉 occupied by the air is varied. In this case, the volume occupied by the air is given by,
  
-𝑉= 𝑉0 + 𝑣 
+𝑉= 𝑉0 + 𝑣
  
  
  
  
  
  
-(3) 
+(3)
  
-Where v is the volume indicated on the syringe scale and V0 is the volume of air in the
-inside the valve. 
+Where 𝑣 is the volume indicated on the syringe scale and 𝑉0 is the volume of air inside the valve.
  
-The procedure: 
+Procedure:
  
-1.1. Determine the variation in the volume of the syringe for a turn of the screw ∆v
-connected to the embolus of it. 
-For this purpose, with the valve open, measure the number of turns of the screw needed to
-obtain a volume variation of 30 ml. Repeat this measurement at least 5 times. 
+1.1. Determine the volume change ∆𝑣 of the syringe for one turn of the screw connected to the syringe plunger. To do this, with the valve open, measure the number of turns of the screw required to achieve a volume change of 30 𝑚𝑙. Repeat this measurement at least 5 times.
  
-1.2. Based on the working ranges of the syringe and pressure sensor, estimate the value of 
-Initial v (vi) in such a way that the measurements cover the widest possible range of 
-pressure and volume values. For this purpose, it is assumed that the process is isothermal. 
-Place the plunger at the estimated value of vi and close the valve. Report the value of the vi 
-used. 
+1.2. Based on the operating ranges of the syringe and the pressure sensor, estimate the initial value of 𝑣 (𝑣𝑖) in such a way that the measurements cover the widest possible range of pressure and volume values. To do this, assume an isothermal process. Position the plunger at the estimated value of 𝑣𝑖 and close the valve. Report the value of 𝑣𝑖 used.
  
-1.3. Measure the P pressure and the T temperature of the air contained in the syringe for different
-values of v. Make measurements for v< vi (compression) and for v> vi (expansion). 
-Report the values measured in a table. 
+1.3. Measure the pressure 𝑃 and the temperature 𝑇 of the air confined in the syringe for different values of 𝑣. Take measurements for 𝑣 < 𝑣𝑖 (compression) and for 𝑣 > 𝑣𝑖 (expansion). Report the measured values in a table.
  
 
-1.4. From equations (1) and (3), define a dependent variable (y) and a 
-(x) on the basis of the quantities measured, so as to obtain a 
-linear relationship between x and y. 
+1.4. Using equations (1) and (3), define a dependent variable (𝑦) and an independent variable (𝑥) in terms of the measured quantities, in such a way as to obtain a linear relationship between 𝑥 and 𝑦.
  
-1.5. Graph y as a function of x and make a linear adjustment of these. Report the value of the 
-ordered to the origin and slope obtained by adjustment. 
+1.5. Plot y as a function of x and perform a linear fit of these data. Report the y-intercept value and the slope obtained from the fit.
  
-1.6. From the values of the origin order and the slope obtained by the
-adjustment, determine the value of V0. 
+1.6. Using the values of the y-intercept and the slope obtained through fitting, determine the value of 𝑉0.
  
-1.7. Given the chemical composition of the air (Table 1) and the atomic mass of the elements that
-The average molar mass of the Maire air is determined by the composition of the air (Table 2). 
+1.7. Given the chemical composition of air (Table 1) and the atomic mass of the elements that make it up (Table 2), determine the average molar mass of air, 𝑀𝑎𝑖𝑟𝑒.
  
-Table 1 is replaced by the following: Main air components 
-Gas
-Concentration [%] 
-N2 
-78,08 
-O2 
-20,94 
-Ar 
-0,93 
-CO2 
-0,03 
-The uncertainty associated with the values is 0.01%. 
+Table 1. Main Components of Air Gases Concentration [%] N2 78.08 O2 20.94 Ar 0.93 CO2 0.03 The uncertainty associated with the values is 0.01%.
  
-Table two. It's an atomic mass. 
-The following elements:
-Atomic mass [g mol−1] 
-N 
-14,01 
-O 
-16,00 
-Ar 
-39,95 
-C 
-12,01 
-The uncertainty associated with the values is 0.01 g mol−1. 
+Table 2. Atomic mass. Element Atomic mass [g mol⁻¹] N 14.01 O 16.00 Ar 39.95 C 12.01 The uncertainty associated with the values is 0.01 g mol⁻¹.
  
-1.8. Determine the number of moles of air used in the measurements, knowing that the
-air density (ρair) for a pressure of 1013,3 hPa depends on the temperature as 
-The following table shows the number of samples taken: Report the value of air density used to determine 
-the value of n. 
+1.8. Determine the number of moles 𝑛 of air used in the measurements, given that the density of air (𝜌𝑎𝑖𝑟𝑒) at a pressure of 1013.3 hPa depends on temperature as shown in Figure 3. Report the value of the air density used to determine the value of 𝑛.
 
  
-Figure 3 is shown. Air density as a function of temperature for a pressure of 1013,3 hPa. 
+Figure 3. Air density as a function of temperature at a pressure of 1013.3 hPa.
  
 1.9. Determine the value of R with its corresponding uncertainty.
 
@@ -2080,1983 +1872,789 @@ a una temperatura de 26,7 º𝐶. Se toma
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Prova Sperimentale Livello 2 - Seconda Parte: Determinazione di gamma**
+Prova Sperimentale Livello 2 - Seconda Parte: Determinazione di gamma
 
 Seconda Parte.
-
-Per determinare il valore di 𝛾 per l'aria si sottoporrà un numero 𝑛 di moli di aria al processo indicato dalla linea continua nella figura 4. Le frecce indicano il verso in cui vengono realizzati i processi. La linea che unisce gli stati (𝑉𝐴;  𝑃𝐴) e (𝑉𝐵;  𝑃𝑎𝑡𝑚) corrisponde a un processo adiabatico mentre la linea tratteggiata che unisce gli stati (𝑉𝐴;  𝑃𝐴) e (𝑉𝐵;  𝑃𝐵) corrisponde a una isoterma di temperatura 𝑇𝑎𝑚𝑏.
-
-
+ 
+Per determinare il valore di 𝛾 per l'aria, si sottoporranno 𝑛 moli di aria al processo indicato dalla linea continua nella figura 4. Le frecce indicano il verso in cui i processi vengono effettuati. La linea che unisce gli stati (𝑉𝐴; 𝑃𝐴) e (𝑉𝐵; 𝑃𝑎𝑡𝑚) corrisponde a un processo adiabatico, mentre la linea tratteggiata che unisce gli stati (𝑉𝐴; 𝑃𝐴) e (𝑉𝐵; 𝑃𝐵) corrisponde a un'isoterma a temperatura 𝑇𝑎𝑚𝑏.
+ 
+ 
 Figura 4.
-
-2.1. Scrivere un'espressione per 𝛾 in funzione delle pressioni 𝑃𝑎𝑡𝑚, 𝑃𝐴 e 𝑃𝐵.
-
-2.2. Effettuare le misurazioni necessarie per determinare il valore di  𝛾 e riportare i valori misurati in una tabella.
-Per questo:
-a. Con la valvola aperta, posizionare lo stantuffo nella posizione della scala corrispondente a 40 𝑚𝑙.
+ 
+2.1. Scriva un'espressione per 𝛾 in funzione delle pressioni 𝑃𝑎𝑡𝑚, 𝑃𝐴 e 𝑃𝐵.
+ 
+2.2. Effettuare le misurazioni necessarie per determinare il valore di 𝛾 e riportare i valori misurati in una tabella. A tal fine:
+a. Con la valvola aperta, posizionare il pistone sulla posizione della scala
+corrispondente a 40 ml.
 b. Riportare il valore di 𝑃𝑎𝑡𝑚.
 c. Chiudere la valvola.
-d. Espandere l'aria contenuta all'interno della siringa in un volume inferiore a 5 𝑚𝑙.
-Riportare il valore della pressione dell'aria 𝑃𝐴 dopo l'espansione.
-e. Aprire e chiudere la valvola affinché l'aria all'interno della siringa si comprima adiabaticamente raggiungendo la pressione atmosferica. Questo passo deve
+d. Espandi l'aria contenuta all'interno della siringa fino a un volume inferiore a 5 ml.
+Segnalare il valore della pressione dell'aria 𝑃𝐴 dopo l'espansione.
+e. Apri e chiudi la valvola affinché l'aria all'interno della siringa venga compressa
+Adiabaticamente, raggiungendo la pressione atmosferica. Questo passaggio deve
 
-essere realizzato il più rapidamente possibile ma permettendo che il sistema raggiunga la pressione atmosferica.
-f. Attendere che il valore della pressione dell'aria raggiunga un valore di equilibrio e riportare tale valore 𝑃𝐵.
-g. Ripetere i passi precedenti per ottenere almeno dieci (10) misurazioni.  
+Realizzarsi il più rapidamente possibile, ma consentendo al sistema di raggiungere la pressione atmosferica. f. Attendi che il valore della pressione dell'aria raggiunga un valore di equilibrio e segnala tale valore 𝑃𝐵. g. Ripeti i passaggi precedenti per ottenere almeno dieci (10) misurazioni.
  
-2.3. Riportare il valore di 𝛾 ottenuto in ogni misurazione e riportare il suo valore medio e l'incertezza stimata.
+2.3. Riportare il valore di 𝛾 ottenuto in ciascuna misurazione, nonché il suo valore medio e l'incertezza stimata.
+ 
+Nota: per il calcolo dell'incertezza del logaritmo naturale, si tenga presente che, se 𝑥= (𝑥̅ ± Δ𝑥) e 𝑔= ln (𝑥), l'incertezza Δ𝑔 può essere determinata mediante,
+ 
+Δ𝑔= 1 2 [ln(𝑥̅ + Δ𝑥) −ln(𝑥̅ −Δ𝑥)]
+ 
+ 
+ 
 
-Nota: Per il calcolo dell'incertezza del logaritmo naturale tenere presente che se
-𝑥= (𝑥̅ ± Δ𝑥) e 𝑔= ln (𝑥), l'incertezza Δ𝑔 può essere determinata mediante,
-
-Δ𝑔= 1
-2 [ln(𝑥̅ + Δ𝑥) −ln(𝑥̅ −Δ𝑥)]
-
-
-
-
-Prova Sperimentale – Olimpiade Argentina di Fisica – 2019 - LIVELLO 1
-
+Prova sperimentale – Olimpiade argentina di fisica – 2019 - 1st Level
+ 
 Foglio delle Risposte
-
+ 
 Prima Parte
-
-
-
-Punteggio
-1.1
-∆𝑣=
-∆𝑣= (0,85 ± 0,01) 𝑚𝑙
-1 pto
-1.2
-Tabella
-Vedi Tabella allegata
-5 pti
-1.3.
-Grafico
-
-
+ 
+ 
+ 
+Punteggio 1.1 ∆𝑣= ∆𝑣= (0,85 ± 0,01) 𝑚𝑙 1 pto 1.2 Tabella Vedere tabella allegata 5 pti 1.3. Grafico
+ 
+ 
 Pendenza
-
-
-Intercetta all'origine
-Vedi Grafico Allegato
-
-𝑎= (5 ± 3) × 10−5 𝐾
-𝑃𝑎
-
-𝑏= (150 ± 1) 𝐾
-𝑃𝑎𝑚−3
-3 pti
-
-
-1 pto
-
-
-1 pto
-
-1.4
-𝑉0 =
-𝑉0 = (3 ± 2) × 10−7𝑚−3 = (0,3 ± 0,2) 𝑚𝑙
-0,5 pti
-1.5
-𝜌𝑎𝑖𝑟𝑒=
-
-
-𝑛=
-𝜌𝑎𝑖𝑟𝑒= (1,19 ± 0,01) 𝑘𝑔 𝑚−3
-
-
-𝑛= (77 ± 4) × 10−5 𝑚𝑜𝑙
-0,5 pti
-
-
-1 pto
-1.6
-𝑅=
-𝑅= (8,7 + 0,5)
-𝐽
-𝑚𝑜𝑙 𝐾
-2 pti
-
-Seconda Parte
-
-
-
-Punteggio
-2.1
-Tabella
-Vedi Tabella allegata
-2 pti
-2.2
-Tabella
-
-
-𝛾̅ =
-
-Vedi Tabella allegata
-
-
-𝛾̅ = (1,1 ± 0,4)
-2 pti
-
-1 pto
-
-
-
-
-
-Prova Sperimentale – Olimpiade Argentina di Fisica – 2019 - LIVELLO 2
-
-Foglio delle Risposte
-
-Prima Parte
-
-
-
-Punteggio
-1.1
-∆𝑣=
-∆𝑣= (0,85 ± 0,01) 𝑚𝑙
-0,5 pti
-1.2
-𝑣𝑖=
-𝑣𝑖= (20,0 ±  0,1) 𝑚𝑙
-0,5 pti
-1.3
-Tabella
-Vedi Tabella allegata
-5 pti
-1.4
-𝑥=
-
-
-𝑦=
-𝑥= 𝑣
-
-𝑦= 𝑇
-𝑃
-0,5 pti
-
-
-0,5 pti
-1.5.
-Grafico
-
-
-Pendenza (𝑎)
-
-
-Intercetta all'origine (𝑏)
-Vedi Grafico Allegato
-
-𝑎= (5 ± 3) × 10−5 𝐾
-𝑃𝑎 
  
-𝑏= (150 ± 1) 𝐾
-𝑃𝑎𝑚−3
-3 ptos
-
-
-0,5 ptos
-
-
-0,5 ptos
-1.6
-𝑉0 =
-𝑉0 = (3 ± 2) × 10−7𝑚−3 = (0,3 ± 0,2) 𝑚𝑙
-0,5 ptos
-1.7
-𝑀𝑎𝑖𝑟𝑒=
-𝑀𝑎𝑖𝑟𝑒= (28,97 ± 0,03) 𝑔 𝑚𝑜𝑙−1
+ 
+Ordinata all'origine. Vedere il grafico allegato.
+ 
+𝑎= (5 ± 3) × 10−5 𝐾 𝑃𝑎
+ 
+𝑏= (150 ± 1) 𝐾 𝑃𝑎𝑚−3 3 punti
+ 
+ 
 1 pto
-1.8
-𝜌𝑎𝑖𝑟𝑒=
+ 
+ 
+1 pto
+ 
+1.4 𝑉0 = 𝑉0 = (3 ± 2) × 10−7𝑚−3 = (0,3 ± 0,2) 𝑚𝑙 0,5 punti 1.5 𝜌𝑎𝑖𝑟𝑒=
+ 
+ 
+𝑛= 𝜌𝑎𝑖𝑟𝑒= (1,19 ± 0,01) 𝑘𝑔 𝑚−3
+ 
+ 
+𝑛= (77 ± 4) × 10−5 𝑚𝑜𝑙 0,5 punti
+ 
+ 
+1 pto 1.6 𝑅= 𝑅= (8,7 + 0,5) 𝐽 𝑚𝑜𝑙 𝐾 2 ptos
+ 
+Seconda Parte
+ 
+ 
+ 
+Punteggio 2.1 Tabella Vedere la tabella allegata 2 punti 2.2 Tabella
+ 
+ 
+𝛾̅ =
+ 
+Vedere la tabella allegata
+ 
+ 
+𝛾̅ = (1,1 ± 0,4) 2 punti
+ 
+1 pto
+ 
+ 
+ 
+ 
 
-
-𝑛=
-𝜌𝑎𝑖𝑟𝑒= (1,19 ± 0,01) 𝑘𝑔 𝑚−3
-
-
-𝑛= (77 ± 4) × 10−5 𝑚𝑜𝑙
-0,5 ptos
-
-
-0,5 ptos
-1.9
-𝑅=
-𝑅= (8,7 + 0,5)
-𝐽
-𝑚𝑜𝑙 𝐾
-1,5 ptos
-
-
-
-
+Prova sperimentale – Olimpiade argentina di fisica – 2019 - 2nd Level
+ 
+Ciao da Risposte
+ 
+Prima Parte
+ 
+ 
+ 
+Punteggio 1.1 ∆𝑣= ∆𝑣= (0,85 ± 0,01) 𝑚𝑙 0,5 punti 1.2 𝑣𝑖= 𝑣𝑖= (20,0 ± 0,1) 𝑚𝑙 0,5 punti 1.3 Tabella Vedere la tabella allegata 5 punti 1.4 𝑥=
+ 
+ 
+𝑦= 𝑥= 𝑣
+ 
+𝑦= 𝑇 𝑃 0,5 punti
+ 
+ 
+0,5 punti 1.5. Grafico
+ 
+ 
+Pendenza (𝑎)
+ 
+ 
+Ordinata all'origine (𝑏) Vedi grafico allegato
+ 
+𝑎= (5 ± 3) × 10−5 𝐾 𝑃𝑎
+ 
+𝑏= (150 ± 1) 𝐾 𝑃𝑎𝑚−3 3 punti
+ 
+ 
+0,5 punti
+ 
+ 
+0,5 punti 1.6 𝑉0 = 𝑉0 = (3 ± 2) × 10−7𝑚−3 = (0,3 ± 0,2) 𝑚𝑙 0,5 punti 1.7 𝑀𝑎𝑖𝑟𝑒= 𝑀𝑎𝑖𝑟𝑒= (28,97 ± 0,03) 𝑔 𝑚𝑜𝑙−1 1 punto 1.8 𝜌𝑎𝑖𝑟𝑒=
+ 
+ 
+𝑛= 𝜌𝑎𝑖𝑟𝑒= (1,19 ± 0,01) 𝑘𝑔 𝑚−3
+ 
+ 
+𝑛= (77 ± 4) × 10−5 𝑚𝑜𝑙 0,5 punti
+ 
+ 
+0,5 punti 1.9 𝑅= 𝑅= (8,7 + 0,5) 𝐽 𝑚𝑜𝑙 𝐾 1,5 punti
+ 
+ 
+ 
+ 
 
 Seconda Parte
-
-
-
-Punteggio
-2.1
-𝛾=
-𝛾= 𝑙𝑛(𝑃𝑎𝑡𝑚) −𝑙𝑛(𝑃𝐴)
-𝑙𝑛(𝑃𝐵) −𝑙𝑛(𝑃𝐴)
-1 pto
-2.2
-Tabella
-Vedi Tabella allegata
-1,5 ptos
-2.3
-Tabella
-
-
+ 
+ 
+ 
+Punteggio 2.1 𝛾= 𝛾= 𝑙𝑛(𝑃𝑎𝑡𝑚) −𝑙𝑛(𝑃𝐴) 𝑙𝑛(𝑃𝐵) −𝑙𝑛(𝑃𝐴) 1 pto 2.2 Tabella Vedere Tabella allegata 1,5 ptos 2.3 Tabella
+ 
+ 
 𝛾̅ =
+ 
+Vedere la tabella allegata
+ 
+ 
+𝛾̅ = (1,1 ± 0,4) 1 punto
+ 
+ 
+1,5 punti
+ 
+ 
+ 
 
-Vedi Tabella allegata
-
-
-𝛾̅ = (1,1 ± 0,4)
-1 pto
-
-
-1,5 ptos
-
-
-
-
-Soluzione
-Prima Parte
-
+Soluzione Prima Parte
+ 
 1.1
-
-Si è misurato il numero di giri (#𝑣𝑢𝑒𝑙𝑡𝑎𝑠) della vite per variare il volume della siringa di
-30 𝑚𝑙.
-
+ 
+Si è misurato il numero di giri (#𝑣𝑢𝑒𝑙𝑡𝑎𝑠) della vite per variare il volume della siringa di 30 𝑚𝑙.
+ 
 #vueltas
-± 1 2
-⁄
-35,0
-35,3
-35,5
-35,3
-35,3
-
-La misurazione del volume è stata presa come una misurazione esatta (senza incertezza) e l'incertezza nel #𝑣𝑢𝑒𝑙𝑡𝑎𝑠 è il numero minimo di giri per determinare un volume in accordo con la scala della siringa.
-
+± 1 2 ⁄ 35,0 35,3 35,5 35,3 35,3
+ 
+La misurazione del volume è stata considerata una misurazione esatta (senza incertezza), e l'incertezza nel #𝑣𝑢𝑒𝑙𝑡𝑎𝑠 è il numero minimo di giri necessario per determinare un volume in base alla scala della siringa.
+ 
 #𝑣𝑢𝑒𝑙𝑡𝑎𝑠
 ̅̅̅̅̅̅̅̅̅̅̅̅ = (35,3 ± 0,5)
-
-∆𝑣= (0,85 ± 0,01) 𝑚𝑙
-
-1.2
-
-Supponendo un processo isotermo e un sistema chiuso (𝑛= 𝑐𝑡𝑒), si può scrivere che
-𝑃𝑉= 𝑐𝑡𝑒. Quindi,
-
-𝑃𝑚𝑎𝑥𝑉𝑚𝑖𝑛= 𝑃𝑎𝑡𝑚𝑉𝑖= 𝑃𝑚𝑖𝑛𝑉𝑚𝑎𝑥
-
-Dove 𝑃𝑚𝑎𝑥 e 𝑃𝑚𝑖𝑛 sono la pressione massima e minima che può misurare il sensore di pressione
-[300;  1100] ℎ𝑃𝑎, e 𝑉𝑚𝑖𝑛 e 𝑉𝑚𝑎𝑥 sono i volumi minimo (10 𝑚𝑙) e massimo della siringa (60 𝑚𝑙) e 𝑉𝑖 il volume iniziale (si trascura in questo caso 𝑉0).
-La pressione atmosferica misurata è 𝑃𝑎𝑡𝑚= (964 ± 1) ℎ𝑃𝑎
-Quindi,
-
-𝑉𝑖= 𝑃𝑚𝑖𝑛𝑉𝑚𝑎𝑥
-𝑃𝑎𝑡𝑚
-~19 𝑚𝑙 
  
-𝑉𝑖= 𝑃𝑚𝑎𝑥𝑉𝑚𝑖𝑛
-𝑃𝑎𝑡𝑚
-~11 𝑚𝑙
-
-
-Si sceglie come volume iniziale della siringa 𝑣𝑖= (20,0 ±  0,4) 𝑚𝑙. L'incertezza viene presa come 1/2 giro.
-
-
+∆𝑣= (0,85 ± 0,01) 𝑚𝑙
+ 
+1.2
+ 
+Supponendo un processo isotermo e un sistema chiuso (𝑛= 𝑐𝑡𝑒), si può scrivere che 𝑃𝑉= 𝑐𝑡𝑒. Poi,
+ 
+𝑃𝑚𝑎𝑥𝑉𝑚𝑖𝑛= 𝑃𝑎𝑡𝑚𝑉𝑖= 𝑃𝑚𝑖𝑛𝑉𝑚𝑎𝑥
+ 
+Dove 𝑃𝑚𝑎𝑥 e 𝑃𝑚𝑖𝑛 sono la pressione massima e minima che il sensore di pressione può misurare, [300; 1100] ℎ𝑃𝑎, e 𝑉𝑚𝑖𝑛 e 𝑉𝑚𝑎𝑥 sono i volumi minimo (10 𝑚𝑙) e massimo della siringa (60 𝑚𝑙), e 𝑉𝑖 è il volume iniziale (in questo caso 𝑉0 viene trascurato). La pressione atmosferica misurata è 𝑃𝑎𝑡𝑚= (964 ± 1) ℎ𝑃𝑎. Quindi,
+ 
+𝑉𝑖= 𝑃𝑚𝑖𝑛𝑉𝑚𝑎𝑥 𝑃𝑎𝑡𝑚 ~19 𝑚𝑙
+ 
+𝑉𝑖= 𝑃𝑚𝑎𝑥𝑉𝑚𝑖𝑛 𝑃𝑎𝑡𝑚 ~11 𝑚𝑙
+ 
+ 
+Se si sceglie come volume iniziale della siringa 𝑣𝑖= (20,0 ± 0,4) 𝑚𝑙. L'incertezza viene assunta pari a 1/2 di giro.
+ 
+ 
 
 1.3
-
-#giri
-± 1 8
-⁄
-𝑣 [𝑚−3]
-× 10−6
-
-𝜎𝑣 [𝑚−3]
-× 10−6
-
-𝑃 [𝑃𝑎] × 100
-± 100 𝑃𝑎
-𝑇 [°𝐶]
-± 0,1 °𝐶
-𝑇
-𝑃 [ 𝐾
-𝑃𝑎]
-× 10−6
-Δ 𝑇
-𝑃 [ 𝐾
-𝑃𝑎]
-× 10−6
-0
-20,0
-0,4
-969
-22,1
-3046
-7
--3
-17,4
-0,3
-1109
-22,1
-2662
-5
--2
-18,3
-0,3
-1015
-22,2
-2909
-6
-0
-20,0
-0,4
-975
-22,2
-3029
-7
-3
-22,5
-0,5
-864
-22,3
-3419
-9
-6
-25,1
-0,6
-776
-22,3
-3807
-11
-9
-27,6
-0,6
-704
-22,4
-4198
-13
-12
-30,2
-0,6
-644
-22,4
-4589
-15
-15
-32,7
-0,7
-593
-22,5
-4985
-18
-18
-35,3
-0,7
-550
-22,5
-5375
-21
-21
-37,8
-0,7
-513
-22,6
-5765
-24
-24
-40,4
-0,7
-480
-22,6
-6161
-27
-27
-42,9
-0,8
-451
-22,6
-6557
-31
-30
-45,5
-0,8
-425
-22,7
-6961
-35
-33
-48,0
-0,8
-403
-22,7
-7341
-38
-36
-50,6
-0,9
-382
-22,8
-7747
-43
-39
-53,1
-0,9
-364
-22,8
-8130
-47
-36
-50,6
-0,9
-383
-22,8
-7727
-42
-33
-48,0
-0,8
-404
-22,8
-7325
-38
-30
-45,5
-0,8
-427
-22,8
-6930
-34
-27
-42,9
-0,8
-453
-22,8
-6533
-31
-24
-40,4
-0,8
-482
-22,8
-6140
-27
-21
-37,8
-0,7
-515
-22,8
-5746
-24
-18
-35,3
-0,7
-553
-22,7
-5349
-21
-15
-32,7
-0,7
-596
-22,7
-4963
-18
-12
-30,2
-0,6
-648
-22,7
-4565
-15
-9
-27,6
-0,6
-708
-22,7
-4178
-13
-6
-25,1
-0,6
-780
-22,6
-3791
-11
-3
-22,5
-0,5
-869
-22,6
-3403
-8
-0
-20,0
-0,4
-975
-22,6
-3033
-7
-0
-20,0
-0,4
-969
-22,1
-3046
-7 
  
-Il segno meno nel numero di giri rappresenta una compressione (il volume diminuisce),
-Per determinare il valore di 𝑣 si è utilizzato che 𝑣= 𝑣𝑖+ ∆𝑣 #𝑣𝑢𝑒𝑙𝑡𝑎𝑠 e la sua incertezza è stata determinata mediante,
-
+#vueltas
+± 1 8 ⁄ 𝑣 [𝑚−3] × 10−6
+ 
+𝜎𝑣 [𝑚−3] × 10−6
+ 
+𝑃 [𝑃𝑎] × 100 ± 100 𝑃𝑎 𝑇 [°𝐶] ± 0,1 °𝐶 𝑇 𝑃 [ 𝐾 𝑃𝑎] × 10−6 Δ 𝑇 𝑃 [ 𝐾 𝑃𝑎] × 10−6 0 20,0 0,4 969 22,1 3046 7 -3 17,4 0,3 1109 22,1 2662 5 -2 18,3 0,3 1015 22,2 2909 6 0 20,0 0,4 975 22,2 3029 7 3 22,5 0,5 864 22,3 3419 9 6 25,1 0,6 776 22,3 3807 11 9 27,6 0,6 704 22,4 4198 13 12 30,2 0,6 644 22,4 4589 15 15 32,7 0,7 593 22,5 4985 18 18 35,3 0,7 550 22,5 5375 21 21 37,8 0,7 513 22,6 5765 24 24 40,4 0,7 480 22,6 6161 27 27 42,9 0,8 451 22,6 6557 31 30 45,5 0,8 425 22,7 6961 35 33 48,0 0,8 403 22,7 7341 38 36 50,6 0,9 382 22,8 7747 43 39 53,1 0,9 364 22,8 8130 47 36 50,6 0,9 383 22,8 7727 42 33 48,0 0,8 404 22,8 7325 38 30 45,5 0,8 427 22,8 6930 34 27 42,9 0,8 453 22,8 6533 31 24 40,4 0,8 482 22,8 6140 27 21 37,8 0,7 515 22,8 5746 24 18 35,3 0,7 553 22,7 5349 21 15 32,7 0,7 596 22,7 4963 18 12 30,2 0,6 648 22,7 4565 15 9 27,6 0,6 708 22,7 4178 13 6 25,1 0,6 780 22,6 3791 11 3 22,5 0,5 869 22,6 3403 8 0 20,0 0,4 975 22,6 3033 7 0 20,0 0,4 969 22,1 3046 7
+ 
+Il segno meno nel numero di giri rappresenta una compressione (il volume diminuisce); per determinare il valore di 𝑣 si è utilizzato 𝑣= 𝑣𝑖+ ∆𝑣 #𝑣𝑢𝑒𝑙𝑡𝑎𝑠, e la sua incertezza è stata determinata mediante,
+ 
 𝜎𝑣= 𝜎𝑣𝑖+ 𝜎(∆𝑣 #𝑣𝑢𝑒𝑙𝑡𝑎𝑠)
-
-𝜎(∆𝑣 #𝑣𝑢𝑒𝑙𝑡𝑎𝑠)
-∆𝑣 #𝑣𝑢𝑒𝑙𝑡𝑎𝑠
-=
-1 8
-⁄
+ 
+𝜎(∆𝑣 #𝑣𝑢𝑒𝑙𝑡𝑎𝑠) ∆𝑣 #𝑣𝑢𝑒𝑙𝑡𝑎𝑠 = 1 8 ⁄
 #𝑣𝑢𝑒𝑙𝑡𝑎𝑠+ 𝜎(∆𝑣)
 ∆𝑣
-
+ 
 L'incertezza della pressione rappresenta le variazioni del valore di pressione osservato durante le misurazioni,
 
-L'incertezza nella temperatura è stata presa uguale all'apprezzamento del sensore di temperatura,
-L'incertezza Δ
-𝑇
-𝑃 è stata determinata mediante,
-
-σ 𝑇
-𝑃= 𝑇
-𝑃(σ𝑇
-𝑇+ σ𝑃
-𝑃)
-
-Per il calcolo di
-𝑇
-𝑃, la temperatura è stata espressa in gradi Kelvin.
-
+L'incertezza sulla temperatura è stata assunta pari alla risoluzione del sensore di temperatura; l'incertezza Δ 𝑇 𝑃 è stata determinata mediante,
+ 
+σ 𝑇 𝑃= 𝑇 𝑃(σ𝑇 𝑇+ σ𝑃 𝑃)
+ 
+Per il calcolo di 𝑇 𝑃, la temperatura è stata espressa in gradi Kelvin.
+ 
 1.4
-
-Tenendo conto dell'equazione (3) e linearizzando l'equazione (1) si può ottenere,
-
-𝑇
-𝑃= 𝑉0
-𝑛𝑅+ 𝑣
-𝑛𝑅
-
+ 
+Tenendo conto dell'equazione (3) e linearizzando l'equazione (1), si può ottenere,
+ 
+𝑇 𝑃= 𝑉0 𝑛𝑅+ 𝑣 𝑛𝑅
+ 
 Scegliendo
-
+ 
 𝑥= 𝑣
-
-𝑦= 𝑇
-𝑃
-
+ 
+𝑦= 𝑇 𝑃
+ 
 Si ottiene una relazione lineare della forma
-
+ 
 𝑦= 𝑎+ 𝑏 𝑥
-
+ 
 con
-
-𝑎= 𝑉0
-𝑛 𝑅
-
-𝑏= 1
-𝑛 𝑅
-
-
-
+ 
+𝑎= 𝑉0 𝑛 𝑅
+ 
+𝑏= 1 𝑛 𝑅
+ 
+ 
+ 
 
 1.5
-
-
-Dall'aggiustamento si ottengono i seguenti valori per l'intercetta all'origine (𝑎) e per la pendenza (𝑏)
-
-𝑎= (5 ± 3) × 10−5 𝐾
-𝑃𝑎
-
-𝑏= (150 ± 1) 𝐾
-𝑃𝑎𝑚−3
-
-
+ 
+ 
+Dall'adattamento si ottengono i seguenti valori per l'ordinata all'origine (𝑎) e per la pendenza (𝑏).
+ 
+𝑎= (5 ± 3) × 10−5 𝐾 𝑃𝑎
+ 
+𝑏= (150 ± 1) 𝐾 𝑃𝑎𝑚−3
+ 
+ 
 1.6
-
-Poiché 𝑎=
-𝑉0
-𝑛 𝑅 e 𝑏=
-1
-𝑛 𝑅, si ottiene che
-
-𝑉0 = 𝑎
-𝑏
-
-σ𝑉0 = 𝑉0 (σ𝑎
-𝑎+ σ𝑏
-𝑏)
-Poi,
-
+ 
+Poiché 𝑎= 𝑉0 𝑛 𝑅 e 𝑏= 1 𝑛 𝑅, si ottiene che
+ 
+𝑉0 = 𝑎 𝑏
+ 
+σ𝑉0 = 𝑉0 (σ𝑎 𝑎+ σ𝑏 𝑏) Poi,
+ 
 𝑉0 = (3 ± 2) × 10−7𝑚−3 = (0,3 ± 0,2) 𝑚𝑙
-
-
+ 
+ 
 1.7
-
+ 
 La massa molare media dell'aria si determina mediante,
+ 
 
-
-𝑀𝑎𝑖𝑟𝑒= ∑𝑓𝑖𝑀𝑖
-𝑖
-
-
-Dove il pedice 𝑖 fa riferimento a ciascun gas costituente e 𝑀𝑖 e 𝑓𝑖= 𝐶𝑖100−1 sono la massa atomica e la frazione del costituente 𝑖−𝑒𝑠𝑖𝑚𝑜, rispettivamente. 𝐶𝑖 è la concentrazione riportata nella Tabella 1.
-Poi, 
+𝑀𝑎𝑖𝑟𝑒= ∑𝑓𝑖𝑀𝑖 𝑖
+ 
+ 
+Dove l'indice 𝑖 si riferisce a ciascun gas costituente e 𝑀𝑖 e 𝑓𝑖= 𝐶𝑖100−1 sono rispettivamente la massa atomica e la frazione del costituente 𝑖-esimo. 𝐶𝑖 è la concentrazione riportata nella Tabella 1. Quindi,
  
 𝑀𝑎𝑖𝑟𝑒= (28,97 ± 0,03) 𝑔 𝑚𝑜𝑙−1
-
+ 
 L'incertezza di 𝑀𝑎𝑖𝑟𝑒 è stata determinata
-
-σ𝑀𝑎𝑖𝑟𝑒= ∑σ(𝑓𝑖𝑀𝑖)
-𝑖
-
-
-σ(𝑓𝑖𝑀𝑖) = 𝑓𝑖𝑀𝑖(σ𝑓𝑖
-𝑓𝑖
-+ σ𝑀𝑖
-𝑀𝑖
-)
-
+ 
+σ𝑀𝑎𝑖𝑟𝑒= ∑σ(𝑓𝑖𝑀𝑖) 𝑖
+ 
+ 
+σ(𝑓𝑖𝑀𝑖) = 𝑓𝑖𝑀𝑖(σ𝑓𝑖 𝑓𝑖 + σ𝑀𝑖 𝑀𝑖 )
+ 
 1.8
-
-Per determinare la densità dell'aria, si sceglie il punto misurato più vicino al valore di
-1013,3 ℎ𝑃𝑎. In questo caso, il punto misurato corrispondente a −2 𝑣𝑢𝑒𝑙𝑡𝑎𝑠 ha una pressione misurata di 1015,7 ℎ𝑃𝑎, la più vicina alla pressione di interesse. Poi si sceglie come temperatura dell'aria 𝑇=  22,2°𝐶. Per determinare la densità dell'aria per questa temperatura si effettua un'interpolazione lineare con i punti (20º𝐶; 1,20 𝑘𝑔 𝑚−3) e (25º𝐶; 1,18 𝑘𝑔 𝑚−3).
-Date le incertezze nella temperatura e nella densità si prende come densità dell'aria a
-
+ 
+Per determinare la densità dell'aria, si sceglie il punto misurato più vicino al valore di 1013,3 ℎ𝑃𝑎. In questo caso, il punto misurato corrispondente a −2 𝑣𝑢𝑒𝑙𝑡𝑎𝑠 presenta una pressione misurata di 1015,7 ℎ𝑃𝑎, la più vicina alla pressione di interesse. Successivamente, si sceglie come temperatura dell'aria 𝑇= 22,2°𝐶. Per determinare la densità dell'aria a questa temperatura, si esegue un'interpolazione lineare con i punti (20º𝐶; 1,20 𝑘𝑔 𝑚−3) e (25º𝐶; 1,18 𝑘𝑔 𝑚−3). Data l'incertezza sulla temperatura e sulla densità, si assume come densità dell'aria a
+ 
 𝜌𝑎𝑖𝑟𝑒= (1,19 ± 0,01) 𝑘𝑔 𝑚−3
-
-Poi, il numero di moli 𝑛 utilizzato nelle misurazioni è,
-
-𝑛= 𝜌𝑎𝑖𝑟𝑒
-𝑀𝑎𝑖𝑟𝑒
-𝑉𝑎𝑖𝑟𝑒
-
-Dove 𝑉𝑎𝑖𝑟𝑒 è il volume occupato da 𝑛 moli a 𝑇=  22,2°𝐶 e a una pressione di
-1013,3 ℎ𝑃𝑎.
-In questo caso si prende 𝑉𝑎𝑖𝑟𝑒= 𝑣 + 𝑉0 = (18,6 ± 0,7) 𝑚𝑙. Poi,
-
+ 
+Successivamente, il numero di moli 𝑛 utilizzato nelle misurazioni è,
+ 
+𝑛= 𝜌𝑎𝑖𝑟𝑒 𝑀𝑎𝑖𝑟𝑒 𝑉𝑎𝑖𝑟𝑒
+ 
+Dove 𝑉𝑎𝑖𝑟𝑒 è il volume occupato da 𝑛 moli a 𝑇= 22,2°°C e a una pressione di 1013,3 ℎ𝑃𝑎. In questo caso si assume 𝑉𝑎𝑖𝑟𝑒= 𝑣 + 𝑉0 = (18,6 ± 0,7) 𝑚𝑙. Poi,
+ 
 𝑛= (77 ± 4) × 10−5 𝑚𝑜𝑙
-
-Dove l'incertezza è stata calcolata come
-
-σ𝑛
-𝑛= σ𝜌𝑎𝑖𝑟𝑒
-𝜌𝑎𝑖𝑟𝑒
-+ σ𝑉𝑎𝑖𝑟𝑒
-𝑉𝑎𝑖𝑟𝑒
-+ σ𝑀𝑎𝑖𝑟𝑒
-𝑀𝑎𝑖𝑟𝑒
-
-
+ 
+Da cui l'incertezza è stata calcolata come
+ 
+σ𝑛 𝑛= σ𝜌𝑎𝑖𝑟𝑒 𝜌𝑎𝑖𝑟𝑒 + σ𝑉𝑎𝑖𝑟𝑒 𝑉𝑎𝑖𝑟𝑒 + σ𝑀𝑎𝑖𝑟𝑒 𝑀𝑎𝑖𝑟𝑒
+ 
+ 
 1.9
+ 
+Dalla pendenza della regolazione otteniamo,
 
-Dalla pendenza dell'interpolazione otteniamo,
-
-
-𝑅= 1
-𝑛 𝑏
-
-𝑅= (8,7 + 0,5)
-𝐽
-𝑚𝑜𝑙 𝐾
-
-Dove l'incertezza è stata calcolata come
-
-σ𝑅
-𝑅= σ𝑛
-𝑛+ σ𝑏
-𝑏
-
-
+ 
+𝑅= 1 𝑛 𝑏
+ 
+𝑅= (8,7 + 0,5) 𝐽 𝑚𝑜𝑙 𝐾
+ 
+Da cui l'incertezza è stata calcolata come
+ 
+σ𝑅 𝑅= σ𝑛 𝑛+ σ𝑏 𝑏
+ 
+ 
 Seconda Parte
-
+ 
 2.1
-
-Gli stati (𝑉𝐴;  𝑃𝐴) e (𝑉𝐵;  𝑃𝑎𝑡𝑚) sono legati mediante un'adiabatica, quindi
-
-𝑃𝐴𝑉𝐴
-𝛾= 𝑃𝑎𝑡𝑚𝑉𝐵
-𝛾
-
-D'altra parte, gli stati (𝑉𝐴;  𝑃𝐴) e (𝑉𝐵;  𝑃𝐵) sono legati mediante l'isoterma corrispondente a 𝑇𝑎𝑚𝑏, quindi
-
-𝑃𝐴𝑉𝐴= 𝑃𝐵𝑉𝐵 
+ 
+Gli stati (𝑉𝐴; 𝑃𝐴) e (𝑉𝐵; 𝑃𝑎𝑡𝑚) sono collegati da una adiabatica, quindi
+ 
+𝑃𝐴𝑉𝐴 𝛾= 𝑃𝑎𝑡𝑚𝑉𝐵 𝛾
+ 
+D'altra parte, gli stati (𝑉𝐴; 𝑃𝐴) e (𝑉𝐵; 𝑃𝐵) sono collegati dall'isoterma corrispondente a 𝑇𝑎𝑚𝑏, quindi
+ 
+𝑃𝐴𝑉𝐴= 𝑃𝐵𝑉𝐵
  
  
-𝑉𝐴= 𝑃𝐵
-𝑃𝐴
-𝑉𝐵
-
-Sostituendo nella prima equazione e riordinando i termini,
-
-(𝑃𝐵
-𝑃𝐴
-)
-𝛾
-= 𝑃𝑎𝑡𝑚
-𝑃𝐴
-
-
+𝑉𝐴= 𝑃𝐵 𝑃𝐴 𝑉𝐵
+ 
+Sostituendo nella prima equazione e riorganizzando i termini,
+ 
+(𝑃𝐵 𝑃𝐴 ) 𝛾 = 𝑃𝑎𝑡𝑚 𝑃𝐴
+ 
+ 
 Prendendo il logaritmo naturale,
-
-𝛾 𝑙𝑛(𝑃𝐵
-𝑃𝐴
-) = 𝑙𝑛(𝑃𝑎𝑡𝑚
-𝑃𝐴
-)
-
-Risolvendo per 𝛾 e utilizzando la proprietà del logaritmo 𝑙𝑛(
-𝑦
-𝑥) = ln(𝑦) −ln (𝑥), si ottiene
-
-𝛾= 𝑙𝑛(𝑃𝑎𝑡𝑚) −𝑙𝑛(𝑃𝐴)
-𝑙𝑛(𝑃𝐵) −𝑙𝑛(𝑃𝐴)
-
-
-
-
-
-
+ 
+𝛾 𝑙𝑛(𝑃𝐵 𝑃𝐴 ) = 𝑙𝑛(𝑃𝑎𝑡𝑚 𝑃𝐴 )
+ 
+Semplificando 𝛾 e utilizzando la proprietà del logaritmo 𝑙𝑛( 𝑦 𝑥) = ln(𝑦) −ln (𝑥), si ottiene
+ 
+𝛾= 𝑙𝑛(𝑃𝑎𝑡𝑚) −𝑙𝑛(𝑃𝐴) 𝑙𝑛(𝑃𝐵) −𝑙𝑛(𝑃𝐴)
+ 
+ 
+ 
+ 
+ 
+ 
 
 2.2
-
-Numero di
-Misurazione
-𝑃𝑎𝑡𝑚 [ℎ𝑃𝑎]
-±1ℎ𝑃𝑎
-𝑃𝑎𝑡𝑚 [ℎ𝑃𝑎]
-±1ℎ𝑃𝑎
-𝑃𝐵 [ℎ𝑃𝑎]
-±1ℎ𝑃𝑎
-𝛾
-Δ𝛾
-1
-969
-956
-968
-1,1
-0,4
-2
-969
-956
-968
-1,1
-0,4
-3
-969
-953
-968
-1,1
-0,3
-4
-969
-953
-968
-1,1
-0,3
-5
-969
-954
-967
-1,2
-0,3
-6
-969
-940
-966
-1,1
-0,2
-7
-969
-938
-966
-1,1
-0,2
-8
-969
-939
-966
-1,1
-0,2
-9
-969
-940
-966
-1,1
-0,2
-10
-969
-941
-966
-1,1
-0,2
-
-Il valore di Δ𝛾 è stato ottenuto mediante
-
-Δ𝛾
-𝛾= Δ[𝑙𝑛(𝑃𝑎𝑡𝑚) −𝑙𝑛(𝑃𝐴)]
-𝑙𝑛(𝑃𝑎𝑡𝑚) −𝑙𝑛(𝑃𝐴)
-+ Δ[𝑙𝑛(𝑃𝐵) −𝑙𝑛 (𝑃𝐴)]
-𝑙𝑛(𝑃𝐵) −𝑙𝑛 (𝑃𝐴)
-
-Δ[𝑙𝑛(𝑃𝑎𝑡𝑚) − 𝑙𝑛(𝑃𝐴)] = Δ[𝑙𝑛(𝑃𝑎𝑡𝑚)] + Δ[𝑙𝑛 (𝑃𝐴)]
-
-Δ[𝑙𝑛(𝑃𝐵) − 𝑙𝑛(𝑃𝐴)] = Δ[𝑙𝑛(𝑃𝐵)] + Δ[𝑙𝑛 (𝑃𝐴)]
-
-Δ[𝑙𝑛(𝑃𝑘)] = 1
-2 [𝑙𝑛(𝑃𝑘+ Δ𝑃𝑘) −𝑙𝑛(𝑃𝑘−Δ𝑃𝑘)]
-
-2.3
-
-𝛾̅ = (1,1 ± 0,4)
-
-
-#giri
-± 1 8
-⁄
-𝑣 [𝑚−3]
-× 10−6
-
-𝜎𝑣 [𝑚−3]
-× 10−6 
  
-𝑃 [𝑃𝑎] × 100
-± 100 𝑃𝑎
-𝑇 [°𝐶]
-± 0,1 °𝐶
-𝑇
-𝑃 [ 𝐾
-𝑃𝑎]
-× 10−6
-Δ 𝑇
-𝑃 [ 𝐾
-𝑃𝑎]
-× 10−6
-0
-15,0
-0,4
-956
-26,7
-3137
-4
-3
-17,6
-0,9
-823
-26,7
-3643
-6
-6
-20,1
-0,9
-722
-26,7
-4153
-7
-9
-22,7
-0,9
-642
-26,8
-4672
-9
-12
-25,2
-0,9
-579
-26,9
-5180
-10
-15
-28
-1
-526
-26,9
-5700
-10
-18
-30
-1
-483
-26,9
-6210
-20
-21
-33
-1
-446
-26,9
-6730
-20
-24
-35
-1
-414
-26,9
-7250
-20
-27
-38
-1
-386
-26,9
-7770
-20
-30
-41
-1
-362
-27,0
-8290
-30
-33
-43
-1
-341
-27,0
-8800
-30
-36
-46
-1
-322
-27,1
-9330
-30
-39
-48
-1
-305
-27,1
-9840
-40
+Numero di misurazione 𝑃𝑎𝑡𝑚 [ℎ𝑃𝑎] ±1ℎ𝑃𝑎 𝑃𝑎𝑡𝑚 [ℎ𝑃𝑎] ±1ℎ𝑃𝑎 𝑃𝐵 [ℎ𝑃𝑎] ±1ℎ𝑃𝑎 𝛾 Δ𝛾 1 969 956 968 1,1 0,4 2 969 956 968 1,1 0,4 3 969 953 968 1,1 0,3 4 969 953 968 1,1 0,3 5 969 954 967 1,2 0,3 6 969 940 966 1,1 0,2 7 969 938 966 1,1 0,2 8 969 939 966 1,1 0,2 9 969 940 966 1,1 0,2 10 969 941 966 1,1 0,2
+ 
+Il valore di Δ𝛾 è stato ottenuto mediante
+ 
+Δ𝛾 𝛾= Δ[𝑙𝑛(𝑃𝑎𝑡𝑚) −𝑙𝑛(𝑃𝐴)] 𝑙𝑛(𝑃𝑎𝑡𝑚) −𝑙𝑛(𝑃𝐴) + Δ[𝑙𝑛(𝑃𝐵) −𝑙𝑛 (𝑃𝐴)] 𝑙𝑛(𝑃𝐵) −𝑙𝑛 (𝑃𝐴)
+ 
+Δ[𝑙𝑛(𝑃𝑎𝑡𝑚) − 𝑙𝑛(𝑃𝐴)] = Δ[𝑙𝑛(𝑃𝑎𝑡𝑚)] + Δ[𝑙𝑛 (𝑃𝐴)]
+ 
+Δ[𝑙𝑛(𝑃𝐵) − 𝑙𝑛(𝑃𝐴)] = Δ[𝑙𝑛(𝑃𝐵)] + Δ[𝑙𝑛 (𝑃𝐴)]
+ 
+Δ[𝑙𝑛(𝑃𝑘)] = 1 2 [𝑙𝑛(𝑃𝑘+ Δ𝑃𝑘) −𝑙𝑛(𝑃𝑘−Δ𝑃𝑘)]
+ 
+2.3
+ 
+𝛾̅ = (1,1 ± 0,4)
+ 
 
-
-𝑎= (6 ± 4) × 10−5 𝐾
-𝑃𝑎
-
-𝑏= (204 ± 1) 𝐾
-𝑃𝑎𝑚−3
-
-𝑉0 = (3 ± 2) × 10−7𝑚−3 = (0,3 ± 0,2) 𝑚𝑙
-La pressione più vicina a 1013,3 ℎ𝑃𝑎 è la misura corrispondente a 15 𝑚𝑙 (956 ℎ𝑃𝑎)
-a una temperatura di 26,7 º𝐶. Si prende
-𝜌𝑎𝑖𝑟𝑒= (1,17 ± 0,01) 𝑘𝑔 𝑚−3
-
+#vueltas
+± 1 8 ⁄ 𝑣 [𝑚−3] × 10−6
+ 
+𝜎𝑣 [𝑚−3] × 10−6
+ 
+𝑃 [𝑃𝑎] × 100 ± 100 𝑃𝑎 𝑇 [°𝐶] ± 0,1 °𝐶 𝑇 𝑃 [ 𝐾 𝑃𝑎] × 10−6 Δ 𝑇 𝑃 [ 𝐾 𝑃𝑎] × 10−6 0 15,0 0,4 956 26,7 3137 4 3 17,6 0,9 823 26,7 3643 6 6 20,1 0,9 722 26,7 4153 7 9 22,7 0,9 642 26,8 4672 9 12 25,2 0,9 579 26,9 5180 10 15 28 1 526 26,9 5700 10 18 30 1 483 26,9 6210 20 21 33 1 446 26,9 6730 20 24 35 1 414 26,9 7250 20 27 38 1 386 26,9 7770 20 30 41 1 362 27,0 8290 30 33 43 1 341 27,0 8800 30 36 46 1 322 27,1 9330 30 39 48 1 305 27,1 9840 40
+ 
+ 
+𝑎= (6 ± 4) × 10−5 𝐾 𝑃𝑎
+ 
+𝑏= (204 ± 1) 𝐾 𝑃𝑎𝑚−3
+ 
+𝑉0 = (3 ± 2) × 10−7𝑚−3 = (0,3 ± 0,2) 𝑚𝑙 La pressione più vicina a 1013,3 ℎ𝑃𝑎 è la misura corrispondente a 15 𝑚𝑙 (956 ℎ𝑃𝑎) a una temperatura di 26,7 º𝐶. Se si prende 𝜌𝑎𝑖𝑟𝑒= (1,17 ± 0,01) 𝑘𝑔 𝑚−3
+ 
 𝑛= (61 ± 6) × 10−5 𝑚𝑜𝑙
+ 
+𝑅= (8,2 + 0,9) 𝐽 𝑚𝑜𝑙 𝐾
 
-𝑅= (8,2 + 0,9)
-𝐽
-𝑚𝑜𝑙 𝐾
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Gas (object)|Gas]], [[Cylinder (object)|Cylinder]], [[Piston (object)|Piston]], [[Manometer (object)|Manometer]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1bFbUQ76Q1VMniTczExvYP8N0viWrDi5d/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Experimental Test Level 2 - Second Part: Determination of gamma**
+Experimental Test Level 2 - Second Part: Determination of Gamma
 
 Second Part.
-
-To determine the value of 𝛾 for air, a number 𝑛 of moles of air will be subjected to the process indicated by the solid line in figure 4. The arrows indicate the direction in which the processes are carried out. The line joining the states (𝑉𝐴;  𝑃𝐴) and (𝑉𝐵;  𝑃𝑎𝑡𝑚) corresponds to an adiabatic process while the dashed line joining the states (𝑉𝐴;  𝑃𝐴) and (𝑉𝐵;  𝑃𝐵) corresponds to an isotherm at temperature 𝑇𝑎𝑚𝑏.
-
-
+ 
+To determine the value of 𝛾 for air, n moles of air will be subjected to the process indicated by the solid line in Figure 4. The arrows indicate the direction in which the processes are carried out. The line connecting the states (𝑉𝐴; 𝑃𝐴) and (𝑉𝐵; 𝑃𝑎𝑡𝑚) corresponds to an adiabatic process, whereas the dashed line connecting the states (𝑉𝐴; 𝑃𝐴) and (𝑉𝐵; 𝑃𝐵) corresponds to an isotherm at temperature 𝑇𝑎𝑚𝑏.
+ 
+ 
 Figure 4.
-
-2.1. Write an expression for 𝛾 as a function of the pressures 𝑃𝑎𝑡𝑚, 𝑃𝐴 and 𝑃𝐵.
-
-2.2. Carry out the necessary measurements to determine the value of  𝛾 and report the measured values in a table.
-For this:
-a. With the valve open, place the plunger at the scale position corresponding to 40 𝑚𝑙.
+ 
+2.1. Write an expression for 𝛾 in terms of the pressures 𝑃𝑎𝑡𝑚, 𝑃𝐴, and 𝑃𝐵.
+ 
+2.2. Perform the necessary measurements to determine the value of 𝛾 and report the measured values in a table. To this end:
+a. With the valve open, position the piston at the scale position
+Corresponding to 40 ml.
 b. Report the value of 𝑃𝑎𝑡𝑚.
 c. Close the valve.
-d. Expand the air contained inside the syringe to a volume less than 5 𝑚𝑙.
-Report the value of the air pressure 𝑃𝐴 after the expansion.
-e. Open and close the valve so that the air inside the syringe compresses adiabatically reaching atmospheric pressure. This step must
+d. Expand the air contained within the syringe to a volume of less than 5 ml.
+Report the value of the air pressure 𝑃𝐴 after expansion.
+e. Open and close the valve so that the air inside the syringe is compressed.
+adiabatically, reaching atmospheric pressure. This step must
 
-be carried out as quickly as possible but allowing the system to reach atmospheric pressure.
-f. Wait for the air pressure value to reach an equilibrium value and report said value 𝑃𝐵.
-g. Repeat the previous steps to obtain at least ten (10) measurements.  
+Carry it out as quickly as possible while allowing the system to reach atmospheric pressure. f. Wait for the air pressure value to reach an equilibrium value and record that value, 𝑃𝐵. g. Repeat the preceding steps to obtain at least ten (10) measurements.
  
-2.3. Report the value of 𝛾 obtained in each measurement and report its mean value and the estimated uncertainty.
+2.3. Report the value of 𝛾 obtained in each measurement, and report its mean value and the estimated uncertainty.
+ 
+Note: For calculating the uncertainty of the natural logarithm, bear in mind that if 𝑥 = (𝑥̅ ± Δ𝑥) and 𝑔 = ln(𝑥), the uncertainty Δ𝑔 can be determined by means of,
+ 
+Δ𝑔= 1 2 [ln(𝑥̅ + Δ𝑥) −ln(𝑥̅ −Δ𝑥)]
+ 
+ 
+ 
 
-Note: For the calculation of the uncertainty of the natural logarithm, take into account that if
-𝑥= (𝑥̅ ± Δ𝑥) and 𝑔= ln (𝑥), the uncertainty Δ𝑔 can be determined by,
-
-Δ𝑔= 1
-2 [ln(𝑥̅ + Δ𝑥) −ln(𝑥̅ −Δ𝑥)]
-
-
-
-
-Experimental Test – Argentine Physics Olympiad – 2019 - LEVEL 1
-
+Experimental Test – Argentine Physics Olympiad – 2019 - Level 1
+ 
 Answer Sheet
-
+ 
 First Part
-
-
-
-Score
-1.1
-∆𝑣=
-∆𝑣= (0.85 ± 0.01) 𝑚𝑙
-1 point
-1.2
-Table
-See attached Table
-5 points
-1.3.
-Graph
-
-
+ 
+ 
+ 
+Score 1.1 ∆𝑣= ∆𝑣= (0.85 ± 0.01) ml 1 point 1.2 Table See attached Table 5 points 1.3. Graph
+ 
+ 
 Slope
-
-
-Intercept
-See attached Graph
-
-𝑎= (5 ± 3) × 10−5 𝐾
-𝑃𝑎
-
-𝑏= (150 ± 1) 𝐾
-𝑃𝑎𝑚−3
-3 points
-
-
-1 point
-
-
-1 point
-
-1.4
-𝑉0 =
-𝑉0 = (3 ± 2) × 10−7𝑚−3 = (0.3 ± 0.2) 𝑚𝑙
-0.5 points
-1.5
-𝜌𝑎𝑖𝑟𝑒=
-
-
-𝑛=
-𝜌𝑎𝑖𝑟𝑒= (1.19 ± 0.01) 𝑘𝑔 𝑚−3
-
-
-𝑛= (77 ± 4) × 10−5 𝑚𝑜𝑙
-0.5 points
-
-
-1 point
-1.6
-𝑅=
-𝑅= (8.7 + 0.5)
-𝐽
-𝑚𝑜𝑙 𝐾
-2 points
-
+ 
+ 
+Y-intercept See Attached Graph
+ 
+𝑎= (5 ± 3) × 10−5 𝐾 𝑃𝑎
+ 
+b = (150 ± 1) kPa·m⁻³, 3 points
+ 
+ 
+1 pt
+ 
+ 
+1 pt
+ 
+1.4 𝑉0 = 𝑉0 = (3 ± 2) × 10−7𝑚−3 = (0.3 ± 0.2) 𝑚𝑙 0.5 points 1.5 𝜌𝑎𝑖𝑟𝑒=
+ 
+ 
+𝑛= 𝜌𝑎𝑖𝑟𝑒= (1,19 ± 0,01) 𝑘𝑔 𝑚−3
+ 
+ 
+𝑛= (77 ± 4) × 10−5 mol 0.5 points
+ 
+ 
+1 pt 1.6 R= R= (8.7 + 0.5) J mol K 2 pts
+ 
 Second Part
-
-
-
-Score
-2.1
-Table
-See attached Table
-2 points
-2.2
-Table
-
-
+ 
+ 
+ 
+Score 2.1 Table See attached table 2 pts 2.2 Table
+ 
+ 
 𝛾̅ =
-
-See attached Table
-
-
-𝛾̅ = (1.1 ± 0.4)
-2 points
-
-1 point
-
-
-
-
+ 
+See attached table
+ 
+ 
+𝛾̅ = (1.1 ± 0.4) 2 points
+ 
+1 pt
+ 
+ 
+ 
+ 
 
 Experimental Test – Argentine Physics Olympiad – 2019 - LEVEL 2
-
-Answer Sheet
-
-First Part
-
-
-
-Score
-1.1
-∆𝑣=
-∆𝑣= (0.85 ± 0.01) 𝑚𝑙
-0.5 points
-1.2
-𝑣𝑖=
-𝑣𝑖= (20.0 ±  0.1) 𝑚𝑙
-0.5 points
-1.3
-Table
-See attached Table
-5 points
-1.4
-𝑥=
-
-
-𝑦=
-𝑥= 𝑣
-
-𝑦= 𝑇
-𝑃
-0.5 points
-
-
-0.5 points
-1.5.
-Graph
-
-
-Slope (𝑎)
-
-
-Intercept (𝑏)
-See attached Graph
-
-𝑎= (5 ± 3) × 10−5 𝐾
-𝑃𝑎 
  
-𝑏= (150 ± 1) 𝐾
-𝑃𝑎𝑚−3
-3 pts
-
-
-0.5 pts
-
-
-0.5 pts
-1.6
-𝑉0 =
-𝑉0 = (3 ± 2) × 10−7𝑚−3 = (0.3 ± 0.2) 𝑚𝑙
-0.5 pts
-1.7
-𝑀𝑎𝑖𝑟𝑒=
-𝑀𝑎𝑖𝑟𝑒= (28.97 ± 0.03) 𝑔 𝑚𝑜𝑙−1
-1 pt
-1.8
-𝜌𝑎𝑖𝑟𝑒=
-
-
-𝑛=
-𝜌𝑎𝑖𝑟𝑒= (1.19 ± 0.01) 𝑘𝑔 𝑚−3
-
-
-𝑛= (77 ± 4) × 10−5 𝑚𝑜𝑙
-0.5 pts
-
-
-0.5 pts
-1.9
-𝑅=
-𝑅= (8.7 + 0.5)
-𝐽
-𝑚𝑜𝑙 𝐾
-1.5 pts
-
-
-
-
+Hello from Respuestas
+ 
+First Part
+ 
+ 
+ 
+Score 1.1 ∆𝑣= ∆𝑣= (0.85 ± 0.01) ml 0.5 points 1.2 𝑣𝑖= 𝑣𝑖= (20.0 ± 0.1) ml 0.5 points 1.3 Table See attached table 5 points 1.4 𝑥=
+ 
+ 
+𝑦= 𝑥= 𝑣
+ 
+𝑦= 𝑇 𝑃 0.5 points
+ 
+ 
+0.5 points 1.5. Graph
+ 
+ 
+Slope (a)
+ 
+ 
+Y-intercept (𝑏) See Attached Graph
+ 
+𝑎= (5 ± 3) × 10−5 𝐾 𝑃𝑎
+ 
+b = (150 ± 1) kPa·m⁻³, 3 points
+ 
+ 
+0.5 points
+ 
+ 
+0.5 pts 1.6 V0 = V0 = (3 ± 2) × 10−7 m−3 = (0.3 ± 0.2) ml 0.5 pts 1.7 Mair = Mair = (28.97 ± 0.03) g mol−1 1 pt 1.8 ρair =
+ 
+ 
+𝑛= 𝜌𝑎𝑖𝑟𝑒= (1,19 ± 0,01) 𝑘𝑔 𝑚−3
+ 
+ 
+𝑛= (77 ± 4) × 10−5 mol 0.5 points
+ 
+ 
+0.5 points 1.9 R= R= (8.7 + 0.5) J mol K 1.5 points
+ 
+ 
+ 
+ 
 
 Second Part
-
-
-
-Score
-2.1
-𝛾=
-𝛾= 𝑙𝑛(𝑃𝑎𝑡𝑚) −𝑙𝑛(𝑃𝐴)
-𝑙𝑛(𝑃𝐵) −𝑙𝑛(𝑃𝐴)
-1 pt
-2.2
-Table
-See attached Table
-1.5 pts
-2.3
-Table
-
-
-𝛾̅ =
-
-See attached Table
-
-
-𝛾̅ = (1.1 ± 0.4)
-1 pt
-
-
-1.5 pts
-
-
-
-
-Solution
-First Part
-
-1.1
-
-The number of turns (#𝑡𝑢𝑟𝑛𝑠) of the screw was measured to vary the volume of the syringe by
-30 𝑚𝑙.
-
-#turns
-± 1 2
-⁄
-35.0
-35.3
-35.5
-35.3
-35.3
-
-The volume measurement was taken as an exact measurement (without uncertainty) and the uncertainty in the #𝑡𝑢𝑟𝑛𝑠 is the minimum number of turns to determine a volume according to the syringe scale.
-
-#𝑡𝑢𝑟𝑛𝑠
-̅̅̅̅̅̅̅̅̅̅̅̅ = (35.3 ± 0.5)
-
-∆𝑣= (0.85 ± 0.01) 𝑚𝑙
-
-1.2
-
-Assuming an isothermal process and a closed system (𝑛= 𝑐𝑜𝑛𝑠𝑡), one can write that
-𝑃𝑉= 𝑐𝑜𝑛𝑠𝑡. Then,
-
-𝑃𝑚𝑎𝑥𝑉𝑚𝑖𝑛= 𝑃𝑎𝑡𝑚𝑉𝑖= 𝑃𝑚𝑖𝑛𝑉𝑚𝑎𝑥
-
-Where 𝑃𝑚𝑎𝑥 and 𝑃𝑚𝑖𝑛 are the maximum and minimum pressure that the pressure sensor can measure
-[300;  1100] ℎ𝑃𝑎, and 𝑉𝑚𝑖𝑛 and 𝑉𝑚𝑎𝑥 are the minimum (10 𝑚𝑙) and maximum volume of the syringe (60 𝑚𝑙) and 𝑉𝑖 the initial volume (in this case 𝑉0 is neglected).
-The measured atmospheric pressure is 𝑃𝑎𝑡𝑚= (964 ± 1) ℎ𝑃𝑎
-Then,
-
-𝑉𝑖= 𝑃𝑚𝑖𝑛𝑉𝑚𝑎𝑥
-𝑃𝑎𝑡𝑚
-~19 𝑚𝑙 
  
-𝑉𝑖= 𝑃𝑚𝑎𝑥𝑉𝑚𝑖𝑛
-𝑃𝑎𝑡𝑚
-~11 𝑚𝑙
+ 
+ 
+Score 2.1 𝛾= 𝛾= 𝑙𝑛(𝑃𝑎𝑡𝑚) −𝑙𝑛(𝑃𝐴) 𝑙𝑛(𝑃𝐵) −𝑙𝑛(𝑃𝐴) 1 pt 2.2 Table See attached Table 1.5 pts 2.3 Table
+ 
+ 
+𝛾̅ =
+ 
+See attached table
+ 
+ 
+𝛾̅ = (1.1 ± 0.4) 1 pto
+ 
+ 
+1.5 points
+ 
+ 
+ 
 
-
-The initial volume of the syringe is chosen as 𝑣𝑖= (20.0 ±  0.4) 𝑚𝑙. The uncertainty is taken as 1/2 turn.
-
-
+Solution, First Part
+ 
+1.1
+ 
+The number of turns (#𝑣𝑢𝑒𝑙𝑡𝑎𝑠) of the screw used to vary the syringe volume by 30 mL was measured.
+ 
+#vueltas
+± 1 2 ⁄ 35,0 35,3 35,5 35,3 35,3
+ 
+The volume measurement was taken as an exact measurement (with no uncertainty), and the uncertainty in #𝑣𝑢𝑒𝑙𝑡𝑎𝑠 is the minimum number of turns needed to determine a volume according to the syringe scale.
+ 
+#𝑣𝑢𝑒𝑙𝑡𝑎𝑠
+̅̅̅̅̅̅̅̅̅̅̅̅ = (35,3 ± 0,5)
+ 
+∆𝑣= (0,85 ± 0,01) 𝑚𝑙
+ 
+1.2
+ 
+Assuming an isothermal process and a closed system (𝑛 = constant), it can be written that 𝑃𝑉 = constant. Then,
+ 
+𝑃𝑚𝑎𝑥𝑉𝑚𝑖𝑛= 𝑃𝑎𝑡𝑚𝑉𝑖= 𝑃𝑚𝑖𝑛𝑉𝑚𝑎𝑥
+ 
+Where 𝑃𝑚𝑎𝑥 and 𝑃𝑚𝑖𝑛 are the maximum and minimum pressures that the pressure sensor can measure, [300; 1100] ℎ𝑃𝑎, and 𝑉𝑚𝑖𝑛 and 𝑉𝑚𝑎𝑥 are the minimum (10 𝑚𝑙) and maximum volumes of the syringe (60 𝑚𝑙), and 𝑉𝑖 is the initial volume (in this case, 𝑉0 is neglected). The measured atmospheric pressure is 𝑃𝑎𝑡𝑚= (964 ± 1) ℎ𝑃𝑎. Then,
+ 
+𝑉𝑖= 𝑃𝑚𝑖𝑛𝑉𝑚𝑎𝑥 𝑃𝑎𝑡𝑚 ~19 𝑚𝑙
+ 
+𝑉𝑖= 𝑃𝑚𝑎𝑥𝑉𝑚𝑖𝑛 𝑃𝑎𝑡𝑚 ~11 𝑚𝑙
+ 
+ 
+The initial volume of the syringe is chosen as 𝑣𝑖= (20.0 ± 0.4) ml. The uncertainty is taken as 1/2 of a turn.
+ 
+ 
 
 1.3
-
-#turns
-± 1 8
-⁄
-𝑣 [𝑚−3]
-× 10−6
-
-𝜎𝑣 [𝑚−3]
-× 10−6
-
-𝑃 [𝑃𝑎] × 100
-± 100 𝑃𝑎
-𝑇 [°𝐶]
-± 0.1 °𝐶
-𝑇
-𝑃 [ 𝐾
-𝑃𝑎]
-× 10−6
-Δ 𝑇
-𝑃 [ 𝐾
-𝑃𝑎]
-× 10−6
-0
-20.0
-0.4
-969
-22.1
-3046
-7
--3
-17.4
-0.3
-1109
-22.1
-2662
-5
--2
-18.3
-0.3
-1015
-22.2
-2909
-6
-0
-20.0
-0.4
-975
-22.2
-3029
-7
-3
-22.5
-0.5
-864
-22.3
-3419
-9
-6
-25.1
-0.6
-776
-22.3
-3807
-11
-9
-27.6
-0.6
-704
-22.4
-4198
-13
-12
-30.2
-0.6
-644
-22.4
-4589
-15
-15
-32.7
-0.7
-593
-22.5
-4985
-18
-18
-35.3
-0.7
-550
-22.5
-5375
-21
-21
-37.8
-0.7
-513
-22.6
-5765
-24
-24
-40.4
-0.7
-480
-22.6
-6161
-27
-27
-42.9
-0.8
-451
-22.6
-6557
-31
-30
-45.5
-0.8
-425
-22.7
-6961
-35
-33
-48.0
-0.8
-403
-22.7
-7341
-38
-36
-50.6
-0.9
-382
-22.8
-7747
-43
-39
-53.1
-0.9
-364
-22.8
-8130
-47
-36
-50.6
-0.9
-383
-22.8
-7727
-42
-33
-48.0
-0.8
-404
-22.8
-7325
-38
-30
-45.5
-0.8
-427
-22.8
-6930
-34
-27
-42.9
-0.8
-453
-22.8
-6533
-31
-24
-40.4
-0.8
-482
-22.8
-6140
-27
-21
-37.8
-0.7
-515
-22.8
-5746
-24
-18
-35.3
-0.7
-553
-22.7
-5349
-21
-15
-32.7
-0.7
-596
-22.7
-4963
-18
-12
-30.2
-0.6
-648
-22.7
-4565
-15
-9
-27.6
-0.6
-708
-22.7
-4178
-13
-6
-25.1
-0.6
-780
-22.6
-3791
-11
-3
-22.5
-0.5
-869
-22.6
-3403
-8
-0
-20.0
-0.4
-975
-22.6
-3033
-7
-0
-20.0
-0.4
-969
-22.1
-3046
-7 
  
-The minus sign in the number of turns represents a compression (the volume decreases),
-To determine the value of 𝑣, it was used that 𝑣= 𝑣𝑖+ ∆𝑣 #𝑡𝑢𝑟𝑛𝑠 and its uncertainty was determined by,
-
-𝜎𝑣= 𝜎𝑣𝑖+ 𝜎(∆𝑣 #𝑡𝑢𝑟𝑛𝑠)
-
-𝜎(∆𝑣 #𝑡𝑢𝑟𝑛𝑠)
-∆𝑣 #𝑡𝑢𝑟𝑛𝑠
-=
-1 8
-⁄
-#𝑡𝑢𝑟𝑛𝑠+ 𝜎(∆𝑣)
+#vueltas
+± 1 8 ⁄ 𝑣 [𝑚−3] × 10−6
+ 
+𝜎𝑣 [𝑚−3] × 10−6
+ 
+𝑃 [𝑃𝑎] × 100 ± 100 𝑃𝑎 𝑇 [°𝐶] ± 0,1 °𝐶 𝑇 𝑃 [ 𝐾 𝑃𝑎] × 10−6 Δ 𝑇 𝑃 [ 𝐾 𝑃𝑎] × 10−6 0 20,0 0,4 969 22,1 3046 7 -3 17,4 0,3 1109 22,1 2662 5 -2 18,3 0,3 1015 22,2 2909 6 0 20,0 0,4 975 22,2 3029 7 3 22,5 0,5 864 22,3 3419 9 6 25,1 0,6 776 22,3 3807 11 9 27,6 0,6 704 22,4 4198 13 12 30,2 0,6 644 22,4 4589 15 15 32,7 0,7 593 22,5 4985 18 18 35,3 0,7 550 22,5 5375 21 21 37,8 0,7 513 22,6 5765 24 24 40,4 0,7 480 22,6 6161 27 27 42,9 0,8 451 22,6 6557 31 30 45,5 0,8 425 22,7 6961 35 33 48,0 0,8 403 22,7 7341 38 36 50,6 0,9 382 22,8 7747 43 39 53,1 0,9 364 22,8 8130 47 36 50,6 0,9 383 22,8 7727 42 33 48,0 0,8 404 22,8 7325 38 30 45,5 0,8 427 22,8 6930 34 27 42,9 0,8 453 22,8 6533 31 24 40,4 0,8 482 22,8 6140 27 21 37,8 0,7 515 22,8 5746 24 18 35,3 0,7 553 22,7 5349 21 15 32,7 0,7 596 22,7 4963 18 12 30,2 0,6 648 22,7 4565 15 9 27,6 0,6 708 22,7 4178 13 6 25,1 0,6 780 22,6 3791 11 3 22,5 0,5 869 22,6 3403 8 0 20,0 0,4 975 22,6 3033 7 0 20,0 0,4 969 22,1 3046 7
+ 
+The minus sign in the number of turns represents compression (the volume decreases); to determine the value of 𝑣, it was used that 𝑣= 𝑣𝑖+ ∆𝑣 #𝑣𝑢𝑒𝑙𝑡𝑎𝑠, and its uncertainty was determined by means of,
+ 
+𝜎𝑣= 𝜎𝑣𝑖+ 𝜎(∆𝑣 #𝑣𝑢𝑒𝑙𝑡𝑎𝑠)
+ 
+𝜎(∆𝑣 #𝑣𝑢𝑒𝑙𝑡𝑎𝑠) ∆𝑣 #𝑣𝑢𝑒𝑙𝑡𝑎𝑠 = 1 8 ⁄
+#𝑣𝑢𝑒𝑙𝑡𝑎𝑠+ 𝜎(∆𝑣)
 ∆𝑣
+ 
+The uncertainty of pressure represents the variations in the observed pressure value during measurements,
 
-The uncertainty of the pressure represents the variations of the pressure value observed during the measurements,
-
-The uncertainty in the temperature was taken equal to the resolution of the temperature sensor,
-The uncertainty Δ
-𝑇
-𝑃 was determined by,
-
-σ 𝑇
-𝑃= 𝑇
-𝑃(σ𝑇
-𝑇+ σ𝑃
-𝑃)
-
-For the calculation of
-𝑇
-𝑃, the temperature was expressed in degrees Kelvin.
-
+The uncertainty in temperature was taken to be equal to the resolution of the temperature sensor; the uncertainty Δ 𝑇 𝑃 was determined by means of,
+ 
+σ 𝑇 𝑃= 𝑇 𝑃(σ𝑇 𝑇+ σ𝑃 𝑃)
+ 
+For the calculation of 𝑇 𝑃, the temperature was expressed in kelvins.
+ 
 1.4
-
-Taking into account equation (3) and linearizing equation (1), one can obtain,
-
-𝑇
-𝑃= 𝑉0
-𝑛𝑅+ 𝑣
-𝑛𝑅
-
+ 
+Taking equation (3) into account and linearizing equation (1), one can obtain,
+ 
+𝑇 𝑃= 𝑉0 𝑛𝑅+ 𝑣 𝑛𝑅
+ 
 Choosing
-
+ 
 𝑥= 𝑣
-
-𝑦= 𝑇
-𝑃
-
+ 
+𝑦= 𝑇 𝑃
+ 
 A linear relationship of the form is obtained
-
+ 
 𝑦= 𝑎+ 𝑏 𝑥
-
+ 
 with
-
-𝑎= 𝑉0
-𝑛 𝑅
-
-𝑏= 1
-𝑛 𝑅
-
-
-
+ 
+𝑎= 𝑉0 𝑛 𝑅
+ 
+𝑏= 1 𝑛 𝑅
+ 
+ 
+ 
 
 1.5
-
-
-From the fit, the following values are obtained for the intercept (𝑎) and for the slope (𝑏)
-
-𝑎= (5 ± 3) × 10−5 𝐾
-𝑃𝑎
-
-𝑏= (150 ± 1) 𝐾
-𝑃𝑎𝑚−3
-
-
+ 
+ 
+From the adjustment, the following values are obtained for the y-intercept (𝑎) and the slope (𝑏).
+ 
+𝑎= (5 ± 3) × 10−5 𝐾 𝑃𝑎
+ 
+𝑏= (150 ± 1) 𝐾 𝑃𝑎𝑚−3
+ 
+ 
 1.6
-
-Since 𝑎=
-𝑉0
-𝑛 𝑅 and 𝑏=
-1
-𝑛 𝑅, it is obtained that
-
-𝑉0 = 𝑎
-𝑏
-
-σ𝑉0 = 𝑉0 (σ𝑎
-𝑎+ σ𝑏
-𝑏)
-Then,
-
+ 
+Since 𝑎= 𝑉0 𝑛 𝑅 and 𝑏= 1 𝑛 𝑅, it follows that
+ 
+𝑉0 = 𝑎 𝑏
+ 
+σ𝑉0 = 𝑉0 (σ𝑎 𝑎+ σ𝑏 𝑏) Then,
+ 
 𝑉0 = (3 ± 2) × 10−7𝑚−3 = (0,3 ± 0,2) 𝑚𝑙
-
-
+ 
+ 
 1.7
-
-The average molar mass of air is determined by,
-
-
-𝑀𝑎𝑖𝑟𝑒= ∑𝑓𝑖𝑀𝑖
-𝑖
-
-
-Where the subscript 𝑖 refers to each constituent gas and 𝑀𝑖 and 𝑓𝑖= 𝐶𝑖100−1 are the atomic mass and the fraction of the 𝑖−th constituent, respectively. 𝐶𝑖 is the concentration reported in Table 1.
-Then, 
  
-𝑀𝑎𝑖𝑟𝑒= (28.97 ± 0.03) 𝑔 𝑚𝑜𝑙−1
+The average molar mass of air is determined by means of,
+ 
 
-The uncertainty of 𝑀𝑎𝑖𝑟𝑒 was determined as
-
-σ𝑀𝑎𝑖𝑟𝑒= ∑σ(𝑓𝑖𝑀𝑖)
-𝑖
-
-
-σ(𝑓𝑖𝑀𝑖) = 𝑓𝑖𝑀𝑖(σ𝑓𝑖
-𝑓𝑖
-+ σ𝑀𝑖
-𝑀𝑖
-)
-
+𝑀𝑎𝑖𝑟𝑒= ∑𝑓𝑖𝑀𝑖 𝑖
+ 
+ 
+Where the subscript 𝑖 refers to each constituent gas, and 𝑀𝑖 and 𝑓𝑖= 𝐶𝑖100−1 are the atomic mass and the fraction of the 𝑖-th constituent, respectively. 𝐶𝑖 is the concentration reported in Table 1. Then,
+ 
+𝑀𝑎𝑖𝑟𝑒= (28,97 ± 0,03) 𝑔 𝑚𝑜𝑙−1
+ 
+The uncertainty of Maire was determined.
+ 
+σ𝑀𝑎𝑖𝑟𝑒= ∑σ(𝑓𝑖𝑀𝑖) 𝑖
+ 
+ 
+σ(𝑓𝑖𝑀𝑖) = 𝑓𝑖𝑀𝑖(σ𝑓𝑖 𝑓𝑖 + σ𝑀𝑖 𝑀𝑖 )
+ 
 1.8
-
-To determine the density of the air, the measured point closest to the value of
-1013.3 ℎ𝑃𝑎 is chosen. In this case, the measured point corresponding to −2 𝑡𝑢𝑟𝑛𝑠 has a measured pressure of 1015.7 ℎ𝑃𝑎, the closest to the pressure of interest. Then the air temperature is chosen as 𝑇=  22.2°𝐶. To determine the air density for this temperature, a linear interpolation is performed with the points (20º𝐶; 1.20 𝑘𝑔 𝑚−3) and (25º𝐶; 1.18 𝑘𝑔 𝑚−3).
-Given the uncertainties in the temperature and in the density, the air density is taken as
-
-𝜌𝑎𝑖𝑟𝑒= (1.19 ± 0.01) 𝑘𝑔 𝑚−3
-
+ 
+To determine the air density, the measured point closest to the value of 1013.3 hPa is selected. In this case, the measured point corresponding to −2 vueltas has a measured pressure of 1015.7 hPa, which is the closest to the pressure of interest. Then T = 22,2°°C is chosen as the air temperature. To determine the air density at this temperature, linear interpolation is performed using the points (20º°C; 1.20 kg m⁻³) and (25º°C; 1.18 kg m⁻³). Given the uncertainties in temperature and density, the air density at
+ 
+𝜌𝑎𝑖𝑟𝑒= (1,19 ± 0,01) 𝑘𝑔 𝑚−3
+ 
 Then, the number of moles 𝑛 used in the measurements is,
-
-𝑛= 𝜌𝑎𝑖𝑟𝑒
-𝑀𝑎𝑖𝑟𝑒
-𝑉𝑎𝑖𝑟𝑒
-
-Where 𝑉𝑎𝑖𝑟𝑒 is the volume occupied by 𝑛 moles at 𝑇=  22.2°𝐶 and at a pressure of
-1013.3 ℎ𝑃𝑎.
-In this case 𝑉𝑎𝑖𝑟𝑒= 𝑣 + 𝑉0 = (18.6 ± 0.7) 𝑚𝑙 is taken. Then,
-
+ 
+𝑛= 𝜌𝑎𝑖𝑟𝑒 𝑀𝑎𝑖𝑟𝑒 𝑉𝑎𝑖𝑟𝑒
+ 
+Where 𝑉𝑎𝑖𝑟𝑒 is the volume occupied by 𝑛 moles at 𝑇= 22,2°°C and at a pressure of 1013.3 hPa. In this case, 𝑉𝑎𝑖𝑟𝑒= 𝑣 + 𝑉0 = (18.6 ± 0.7) mL is taken. Then,
+ 
 𝑛= (77 ± 4) × 10−5 𝑚𝑜𝑙
-
+ 
 Where the uncertainty was calculated as
-
-σ𝑛
-𝑛= σ𝜌𝑎𝑖𝑟𝑒
-𝜌𝑎𝑖𝑟𝑒
-+ σ𝑉𝑎𝑖𝑟𝑒
-𝑉𝑎𝑖𝑟𝑒
-+ σ𝑀𝑎𝑖𝑟𝑒
-𝑀𝑎𝑖𝑟𝑒
-
-
+ 
+σ𝑛 𝑛= σ𝜌𝑎𝑖𝑟𝑒 𝜌𝑎𝑖𝑟𝑒 + σ𝑉𝑎𝑖𝑟𝑒 𝑉𝑎𝑖𝑟𝑒 + σ𝑀𝑎𝑖𝑟𝑒 𝑀𝑎𝑖𝑟𝑒
+ 
+ 
 1.9
+ 
+From the slope of the fit, we obtain,
 
-From the slope of the fit we obtain,
-
-
-𝑅= 1
-𝑛 𝑏
-
-𝑅= (8.7 + 0.5)
-𝐽
-𝑚𝑜𝑙 𝐾
-
+ 
+𝑅= 1 𝑛 𝑏
+ 
+𝑅= (8,7 + 0,5) 𝐽 𝑚𝑜𝑙 𝐾
+ 
 Where the uncertainty was calculated as
-
-σ𝑅
-𝑅= σ𝑛
-𝑛+ σ𝑏
-𝑏
-
-
+ 
+σ𝑅 𝑅= σ𝑛 𝑛+ σ𝑏 𝑏
+ 
+ 
 Second Part
-
+ 
 2.1
-
-The states (𝑉𝐴;  𝑃𝐴) and (𝑉𝐵;  𝑃𝑎𝑡𝑚) are related by an adiabatic process, then
-
-𝑃𝐴𝑉𝐴
-𝛾= 𝑃𝑎𝑡𝑚𝑉𝐵
-𝛾
-
-On the other hand, the states (𝑉𝐴;  𝑃𝐴) and (𝑉𝐵;  𝑃𝐵) are related by the isotherm corresponding to 𝑇𝑎𝑚𝑏, then
-
-𝑃𝐴𝑉𝐴= 𝑃𝐵𝑉𝐵 
+ 
+The states (𝑉𝐴; 𝑃𝐴) and (𝑉𝐵; 𝑃𝑎𝑡𝑚) are related by an adiabatic process; therefore
+ 
+𝑃𝐴𝑉𝐴 𝛾= 𝑃𝑎𝑡𝑚𝑉𝐵 𝛾
+ 
+On the other hand, the states (𝑉𝐴; 𝑃𝐴) and (𝑉𝐵; 𝑃𝐵) are related by the isotherm corresponding to 𝑇𝑎𝑚𝑏, hence
+ 
+𝑃𝐴𝑉𝐴= 𝑃𝐵𝑉𝐵
  
  
-𝑉𝐴= 𝑃𝐵
-𝑃𝐴
-𝑉𝐵
-
+𝑉𝐴= 𝑃𝐵 𝑃𝐴 𝑉𝐵
+ 
 Substituting into the first equation and rearranging the terms,
-
-(𝑃𝐵
-𝑃𝐴
-)
-𝛾
-= 𝑃𝑎𝑡𝑚
-𝑃𝐴
-
-
+ 
+(𝑃𝐵 𝑃𝐴 ) 𝛾 = 𝑃𝑎𝑡𝑚 𝑃𝐴
+ 
+ 
 Taking the natural logarithm,
-
-𝛾 𝑙𝑛(𝑃𝐵
-𝑃𝐴
-) = 𝑙𝑛(𝑃𝑎𝑡𝑚
-𝑃𝐴
-)
-
-Solving for 𝛾 and using the logarithm property 𝑙𝑛(
-𝑦
-𝑥) = ln(𝑦) −ln (𝑥), we obtain
-
-𝛾= 𝑙𝑛(𝑃𝑎𝑡𝑚) −𝑙𝑛(𝑃𝐴)
-𝑙𝑛(𝑃𝐵) −𝑙𝑛(𝑃𝐴)
-
-
-
-
-
-
+ 
+𝛾 𝑙𝑛(𝑃𝐵 𝑃𝐴 ) = 𝑙𝑛(𝑃𝑎𝑡𝑚 𝑃𝐴 )
+ 
+Solving for 𝛾 and using the logarithm property 𝑙𝑛( 𝑦 𝑥) = ln(𝑦) −ln (𝑥), we obtain
+ 
+𝛾= 𝑙𝑛(𝑃𝑎𝑡𝑚) −𝑙𝑛(𝑃𝐴) 𝑙𝑛(𝑃𝐵) −𝑙𝑛(𝑃𝐴)
+ 
+ 
+ 
+ 
+ 
+ 
 
 2.2
-
-Measurement
-Number
-𝑃𝑎𝑡𝑚 [ℎ𝑃𝑎]
-±1ℎ𝑃𝑎
-𝑃𝑎𝑡𝑚 [ℎ𝑃𝑎]
-±1ℎ𝑃𝑎
-𝑃𝐵 [ℎ𝑃𝑎]
-±1ℎ𝑃𝑎
-𝛾
-Δ𝛾
-1
-969
-956
-968
-1,1
-0,4
-2
-969
-956
-968
-1,1
-0,4
-3
-969
-953
-968
-1,1
-0,3
-4
-969
-953
-968
-1,1
-0,3
-5
-969
-954
-967
-1,2
-0,3
-6
-969
-940
-966
-1,1
-0,2
-7
-969
-938
-966
-1,1
-0,2
-8
-969
-939
-966
-1,1
-0,2
-9
-969
-940
-966
-1,1
-0,2
-10
-969
-941
-966
-1,1
-0,2
-
-The value of Δ𝛾 was obtained by means of
-
-Δ𝛾
-𝛾= Δ[𝑙𝑛(𝑃𝑎𝑡𝑚) −𝑙𝑛(𝑃𝐴)]
-𝑙𝑛(𝑃𝑎𝑡𝑚) −𝑙𝑛(𝑃𝐴)
-+ Δ[𝑙𝑛(𝑃𝐵) −𝑙𝑛 (𝑃𝐴)]
-𝑙𝑛(𝑃𝐵) −𝑙𝑛 (𝑃𝐴)
-
-Δ[𝑙𝑛(𝑃𝑎𝑡𝑚) − 𝑙𝑛(𝑃𝐴)] = Δ[𝑙𝑛(𝑃𝑎𝑡𝑚)] + Δ[𝑙𝑛 (𝑃𝐴)]
-
-Δ[𝑙𝑛(𝑃𝐵) − 𝑙𝑛(𝑃𝐴)] = Δ[𝑙𝑛(𝑃𝐵)] + Δ[𝑙𝑛 (𝑃𝐴)]
-
-Δ[𝑙𝑛(𝑃𝑘)] = 1
-2 [𝑙𝑛(𝑃𝑘+ Δ𝑃𝑘) −𝑙𝑛(𝑃𝑘−Δ𝑃𝑘)]
-
-2.3
-
-𝛾̅ = (1,1 ± 0,4)
-
-
-#turns
-± 1 8
-⁄
-𝑣 [𝑚−3]
-× 10−6
-
-𝜎𝑣 [𝑚−3]
-× 10−6 
  
-𝑃 [𝑃𝑎] × 100
-± 100 𝑃𝑎
-𝑇 [°𝐶]
-± 0.1 °𝐶
-𝑇
-𝑃 [ 𝐾
-𝑃𝑎]
-× 10−6
-Δ 𝑇
-𝑃 [ 𝐾
-𝑃𝑎]
-× 10−6
-0
-15.0
-0.4
-956
-26.7
-3137
-4
-3
-17.6
-0.9
-823
-26.7
-3643
-6
-6
-20.1
-0.9
-722
-26.7
-4153
-7
-9
-22.7
-0.9
-642
-26.8
-4672
-9
-12
-25.2
-0.9
-579
-26.9
-5180
-10
-15
-28
-1
-526
-26.9
-5700
-10
-18
-30
-1
-483
-26.9
-6210
-20
-21
-33
-1
-446
-26.9
-6730
-20
-24
-35
-1
-414
-26.9
-7250
-20
-27
-38
-1
-386
-26.9
-7770
-20
-30
-41
-1
-362
-27.0
-8290
-30
-33
-43
-1
-341
-27.0
-8800
-30
-36
-46
-1
-322
-27.1
-9330
-30
-39
-48
-1
-305
-27.1
-9840
-40
+Measurement Number 𝑃𝑎𝑡𝑚 [ℎ𝑃𝑎] ±1ℎ𝑃𝑎 𝑃𝑎𝑡𝑚 [ℎ𝑃𝑎] ±1ℎ𝑃𝑎 𝑃𝐵 [ℎ𝑃𝑎] ±1ℎ𝑃𝑎 𝛾 Δ𝛾 1 969 956 968 1.1 0.4 2 969 956 968 1.1 0.4 3 969 953 968 1.1 0.3 4 969 953 968 1.1 0.3 5 969 954 967 1.2 0.3 6 969 940 966 1.1 0.2 7 969 938 966 1.1 0.2 8 969 939 966 1.1 0.2 9 969 940 966 1.1 0.2 10 969 941 966 1.1 0.2
+ 
+The value of Δ𝛾 was obtained by means of
+ 
+Δ𝛾 𝛾= Δ[𝑙𝑛(𝑃𝑎𝑡𝑚) −𝑙𝑛(𝑃𝐴)] 𝑙𝑛(𝑃𝑎𝑡𝑚) −𝑙𝑛(𝑃𝐴) + Δ[𝑙𝑛(𝑃𝐵) −𝑙𝑛 (𝑃𝐴)] 𝑙𝑛(𝑃𝐵) −𝑙𝑛 (𝑃𝐴)
+ 
+Δ[𝑙𝑛(𝑃𝑎𝑡𝑚) − 𝑙𝑛(𝑃𝐴)] = Δ[𝑙𝑛(𝑃𝑎𝑡𝑚)] + Δ[𝑙𝑛 (𝑃𝐴)]
+ 
+Δ[𝑙𝑛(𝑃𝐵) − 𝑙𝑛(𝑃𝐴)] = Δ[𝑙𝑛(𝑃𝐵)] + Δ[𝑙𝑛 (𝑃𝐴)]
+ 
+Δ[𝑙𝑛(𝑃𝑘)] = 1 2 [𝑙𝑛(𝑃𝑘+ Δ𝑃𝑘) −𝑙𝑛(𝑃𝑘−Δ𝑃𝑘)]
+ 
+2.3
+ 
+𝛾̅ = (1,1 ± 0,4)
+ 
 
-
-𝑎= (6 ± 4) × 10−5 𝐾
-𝑃𝑎
-
-𝑏= (204 ± 1) 𝐾
-𝑃𝑎𝑚−3
-
-𝑉0 = (3 ± 2) × 10−7𝑚−3 = (0.3 ± 0.2) 𝑚𝑙
-The pressure closest to 1013.3 ℎ𝑃𝑎 is the measurement corresponding to 15 𝑚𝑙 (956 ℎ𝑃𝑎)
-at a temperature of 26.7 º𝐶. One takes
-𝜌𝑎𝑖𝑟𝑒= (1.17 ± 0.01) 𝑘𝑔 𝑚−3
-
+#vueltas
+± 1 8 ⁄ 𝑣 [𝑚−3] × 10−6
+ 
+𝜎𝑣 [𝑚−3] × 10−6
+ 
+𝑃 [𝑃𝑎] × 100 ± 100 𝑃𝑎 𝑇 [°𝐶] ± 0,1 °𝐶 𝑇 𝑃 [ 𝐾 𝑃𝑎] × 10−6 Δ 𝑇 𝑃 [ 𝐾 𝑃𝑎] × 10−6 0 15,0 0,4 956 26,7 3137 4 3 17,6 0,9 823 26,7 3643 6 6 20,1 0,9 722 26,7 4153 7 9 22,7 0,9 642 26,8 4672 9 12 25,2 0,9 579 26,9 5180 10 15 28 1 526 26,9 5700 10 18 30 1 483 26,9 6210 20 21 33 1 446 26,9 6730 20 24 35 1 414 26,9 7250 20 27 38 1 386 26,9 7770 20 30 41 1 362 27,0 8290 30 33 43 1 341 27,0 8800 30 36 46 1 322 27,1 9330 30 39 48 1 305 27,1 9840 40
+ 
+ 
+𝑎= (6 ± 4) × 10−5 𝐾 𝑃𝑎
+ 
+𝑏= (204 ± 1) 𝐾 𝑃𝑎𝑚−3
+ 
+𝑉0 = (3 ± 2) × 10−7𝑚−3 = (0,3 ± 0,2) 𝑚𝑙 The pressure closest to 1013,3 ℎ𝑃𝑎 is the measurement corresponding to 15 𝑚𝑙 (956 ℎ𝑃𝑎) at a temperature of 26,7 º𝐶. 𝜌𝑎𝑖𝑟𝑒= (1,17 ± 0,01) 𝑘𝑔 𝑚−3 is taken.
+ 
 𝑛= (61 ± 6) × 10−5 𝑚𝑜𝑙
+ 
+𝑅= (8,2 + 0,9) 𝐽 𝑚𝑜𝑙 𝐾
 
-𝑅= (8.2 + 0.9)
-𝐽
-𝑚𝑜𝑙 𝐾
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Gas (object)|Gas]], [[Cylinder (object)|Cylinder]], [[Piston (object)|Piston]], [[Manometer (object)|Manometer]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1bFbUQ76Q1VMniTczExvYP8N0viWrDi5d/view)
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Argentina 2019 Nazionale — Quesito 5" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/newtonian-mechanics,argomento/meccanica,difficolta/3,multidisciplina/mono,object/pulley,object/rope-string"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Argentina 2019 Nazionale — Quesito 5" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/newtonian-mechanics,argomento/meccanica,difficolta/3,multidisciplina/mono,object/pulley,object/rope-string,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -4269,67 +2867,45 @@ i) El tiempo es:
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pulley (object)|Pulley]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pulley (object)|Pulley]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1bFbUQ76Q1VMniTczExvYP8N0viWrDi5d/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Part 1: Salvo nel ghiacciaio**
+**Parte 1: Soccorso sul ghiacciaio**
 
-Parte 1 
-Un gruppo di andinisti cammina su un ghiacciaio. In un certo momento, il che
-E' il primo a guidare, cade in una fessura nascosta dalla neve. Come stanno tutti.
-Uniti da una corda, i suoi compagni riusciranno a fermare la caduta della guida dopo
-che era sceso a 4 metri dalla crepa. L'andista accidentato pesa 73 kg e in
-Il suo spino ha 15 kg di equipaggiamento. 
+Parte 1 Un gruppo di alpinisti sta camminando su un ghiacciaio. A un certo punto, colui che va in testa, facendo da guida, cade in una crepaccio nascosto dalla neve. Poiché tutti sono uniti da corde, i suoi compagni riescono a fermare la caduta della guida dopo che questa è scesa di 4 m nella crepaccio. L'alpinista coinvolto nell'incidente pesa 73 kg e nel suo zaino ha 15 kg di attrezzatura.
  
-a) Quanta energia è stata dissipata da un'acciaio mediante la manovra di 
-- l'arresto dei compagni? 
+a) Quanta energia è stata dissipata per attrito mediante la manovra di
+Detenzione effettuata dai compagni?
  
-Nota: Considera che il valore dell'accelerazione della gravità è di 10 m/s2. 
+Nota: Si consideri che il valore dell'accelerazione di gravità è 10 m/s².
  
-I compagni si avvicinano con grande attenzione al bordo della crepa e si danno
-Dice che per farla uscire, devono farla salire. Per questo, organizzare un sistema formato.
-per un'impostazione fissa, una impostazione mobile e un sistema di blocco della corda,
-come quello che mostra la figura. Questo dispositivo permette di recuperare la corda,
-Ma non lascia che scenda la corda. 
+I compagni si avvicinano con la massima cautela al bordo della fessura e si rendono conto che, per tirarlo fuori, devono sollevarlo con un argano. A tal fine, montano un sistema composto da "una puleggia fissa", "una puleggia mobile" e un "sistema di blocco della corda", come quello mostrato nella figura. Questo dispositivo consente di recuperare la corda, ma non permette che la corda scenda.
  
-b) Copia il schema di pollice nella scheda di soluzioni e identifica la 
-polla fissa e polla mobile. 
+b) Copi il disegno dello schema delle pulegge sulla tua scheda delle soluzioni e identifica la
+puleggia fissa e puleggia mobile.
  
-c) Utilizzare lo schema precedente e determinare la forza che devono fare.
-e gli andinisti per sostenere, usando questo sistema, il proprio compagno. 
-Supponiamo che tutti i tratti della corda che sono coinvolti in
-Il salvataggio sono paralleli; la corda è inestensibile e il suo peso, come il 
-di polemiche, è disprezzabile. 
+c) Utilizza lo schema precedente e determina la forza che devono esercitare.
+Alpinisti per sostenere, utilizzando questo sistema, il proprio compagno. Si supponga che tutti i tratti della corda coinvolti nel salvataggio siano paralleli; la corda è inestensibile e il suo peso, come quello delle pulegge, è trascurabile.
  
-d) Se l'angolo che forma le corde attaccate ai turbinetti è di 
-90° e l'angolo tra la corda attaccata al tornello a destra e la
-Verticale nel disegno è di 60°, determina la forza che ogni
-uno dei tornelli. - Scalza. 
+d) Se l'angolo formato dalle corde agganciate ai bulloni è di
+90º e l'angolo tra la corda collegata alla vite di destra e la verticale nel disegno è di 60º; determini la forza sostenuta da ciascuna vite. Tracci uno schema.
  
-e) Calcolare la forza che gli andinisti devono fare per far crescere il loro
-con una velocità costante di 0,05 m/s2. 
+e) Calcoli la forza che devono esercitare gli alpinisti per issare il loro
+compagno con un'accelerazione costante di 0,05 m/s².
  
-Quando gli andinisti iniziano a farle saltare il compagno, vedono che la corda si sta spalancando.
-seppellire nella neve mentre si sale, quindi appare una forza di
-La frustazione si sta crescendo. Notate che ogni 10 cm che corre la corda
-forza di ruggine è aumentata di 1N. 
+Quando gli alpinisti iniziano a tirare su il loro compagno, vedono che la corda si conficca nella neve man mano che lo sollevano, per cui compare una forza di attrito 𝐹𝑟 sempre maggiore. Osservano che ogni 10 cm di scorrimento della corda, la forza di attrito aumenta di 1 N.
  
-f) Qual è la forza che gli andinisti devono compiere?
-per continuare a salire a 0,05m/s2 al colpito quando arriva al primo 
-metro? 
+f) Qual è l'intensità della forza che gli alpinisti devono esercitare per continuare a sollevare il ferito con un'accelerazione di 0,05 m/s² quando questi raggiunge il primo metro?
  
-g) Indicare la velocità con cui l'impiccato è alzato in funzione 
-del tempo. 
+g) Determini la velocità con cui il ferito viene sollevato in funzione del tempo.
  
-h) Determina la posizione dell'andista accidentato quando viene sollevato in funzione 
-del tempo. 
+h) Determina la posizione dell'alpinista infortunato al momento della sollevazione in funzione del tempo.
  
 
-i) Calcolare il tempo che richiede ai compagni di passare al
-Accidenti fino al bordo della crepa. 
+i) Stimi il tempo che i compagni impiegano a sollevare l'infortunato fino al bordo della crepa.
  
  
  
@@ -4347,19 +2923,14 @@ Accidenti fino al bordo della crepa.
  
  
 
-Parte 1 
-Pagina delle risposte 
+Parte 1 Foglio delle risposte
  
-a) L'energia che viene dissipata è: 
+a) L'energia che si dissipa è:
  
-L'energia dissipata è pari al cambiamento di energia potenziale (Up) del 
-- Un'andina. 
-Senza considerare l'altezza dell'andista.
-𝑈𝑝  = 𝑚 𝑔 ℎ= ((73 + 15) 10 4 )𝐽=  3520𝐽 
+L'energia dissipata è uguale alla variazione di energia potenziale (𝑈𝑝) dell'alpinista. Senza considerare l'altezza dell'alpinista, 𝑈𝑝 = 𝑚 𝑔 ℎ= ((73 + 15) 10 4 )𝐽= 3520𝐽
  
-1pt  
-(2pts) 
-b) Schema 
+1 pt (2 pt)
+b) Schema
  
  
  
@@ -4375,173 +2946,95 @@ b) Schema
  
  
  
-0,5 pts 
-(1pt) 
-c) La forza F che gli andinisti devono fare per sostenere il
-partner è: 
-𝐹3 = 𝐹= 𝐹1         𝐹2´ = 𝐹2 
-𝑃=  𝐹1 +  𝐹2                   𝐹3 + 𝐹= 𝐹2´           
+0,5 punti (1 punto)
+c) La forza 𝐹 che gli andinisti devono esercitare per sostenere il
+Compagno è: 𝐹3 = 𝐹= 𝐹1 𝐹2´ = 𝐹2 𝑃= 𝐹1 + 𝐹2 𝐹3 + 𝐹= 𝐹2´
  
-𝐹= 𝑃
-3 = 880
-3 N  
+𝐹= 𝑃 3 = 880 3 N
  
-1.5pts 
-(3pts) 
-d) Le forze supportate da ciascun tornello sono: 
+1.5 punti (3 punti)
+d) Le forze che agiscono su ciascuno dei bulloni sono:
  
-Fi cos 30o + Fd cos 60o = 2F 
-Fi senza 30o = Fd senza 60o 
+𝐹𝑖 𝑐𝑜𝑠 30º + 𝐹𝑑 𝑐𝑜𝑠 60º = 2𝐹 𝐹𝑖 𝑠𝑒𝑛30º = 𝐹𝑑 𝑠𝑒𝑛 60º
  
-Fd 60o senza 30o + Fd 30o senza 60o
-= 2F senza 30o 
+𝐹𝑑 𝑐𝑜𝑠 60º 𝑠𝑒𝑛 30º + 𝐹𝑑 𝑐𝑜𝑠 30º 𝑠𝑒𝑛 60º = 2𝐹 𝑠𝑒𝑛 30º
  
-𝐹𝑑 =
-2F senza 30o
-60o senza 30o + 30o senza 60o 
+𝐹𝑑 = 2𝐹 𝑠𝑒𝑛 30º 𝑐𝑜𝑠 60º 𝑠𝑒𝑛 30º + 𝑐𝑜𝑠 30º 𝑠𝑒𝑛 60º
  
  
  
-𝐹𝑑 = 
-880
-3 N             𝐹𝑖 =  𝐹𝑑 
-senza 60o 
-Sen30o = 
-880
- 3 N 
+𝐹𝑑 = 880 3 N 𝐹𝑖 = 𝐹𝑑 𝑠𝑒𝑛 60º 𝑠𝑒𝑛30º = 880 3 N
  
-1 pt 
-(2pts) 
-Polea mobile 
-Polea fissa 
-𝑃 
-𝐹2 
-𝐹1 
-𝐹3 
-𝐹4 
-𝐹5 
-𝐹 
-𝐹2´ 
-Ftor 
-60
-90
-𝐹𝑑
-𝐹𝑖 
-Ftor= 2F 
+1 pt (2pts) Puleggia mobile Puleggia fissa 𝑃 𝐹2 𝐹1 𝐹3 𝐹4 𝐹5 𝐹 𝐹2´ 𝐹𝑡𝑜𝑟 60 90 𝐹𝑑 𝐹𝑖 𝐹𝑡𝑜𝑟= 2𝐹
 
-e) La forza che devono fare per sollevare il compagno è: 
+e) La forza che devono esercitare per issare il compagno è:
  
-𝐹= 𝑚𝑎+ 𝑃
-3
-= 884.4
-3
- N 
+𝐹= 𝑚𝑎+ 𝑃 3 = 884.4 3 N
  
-1pt 
-(2pts) 
-f) La forza immediatamente dopo averlo alzato il primo metro è stata: 
+1pt (2pts) f) La forza subito dopo averlo sollevato per il primo metro è stata:
  
-∆𝐹𝑟
-∆ℎ= 1
-𝑁
-𝑐𝑚                          ∆𝐹𝑟= 10𝑁 
+∆𝐹𝑟 ∆ℎ= 1 𝑁 𝑐𝑚 ∆𝐹𝑟= 10𝑁
  
-𝐹= 𝑚𝑎+ 𝑃+ ∆𝐹𝑟
-3
-= 894.4
-3
- N  
+𝐹= 𝑚𝑎+ 𝑃+ ∆𝐹𝑟 3 = 894.4 3 N
  
-2pts 
-g) velocità in funzione del tempo in cui è svolta: 
+2 punti
+g) La velocità in funzione del tempo con cui viene sollevato:
  
-𝑣=  𝑎 𝑡=  0.05 𝑡 𝑚
-𝑠 
+𝑣= 𝑎 𝑡= 0.05 𝑡 𝑚 𝑠
  
-1pt 
-h) La posizione in funzione del tempo 
+1pt h) La posizione in funzione del tempo
  
-ℎ= 𝑎
-2 𝑡2 + ℎ0  =  0.05
-2  𝑡2 − 4 𝑚 
+ℎ= 𝑎 2 𝑡2 + ℎ0 = 0.05 2 𝑡2 − 4 𝑚
  
-1pt 
-i) Il tempo è: 
+1pt i) Il tempo è:
  
- 𝑡∗=  2 ∗ℎ0 
-𝑎
+𝑡∗= 2 ∗ℎ0 𝑎
  
-1/2
-=  4 ∗2 
-0.05  
-1/2
-𝑠= 12.65 𝑠 
+1/2 = 4 ∗2 0.05 1/2 𝑠= 12.65 𝑠
  
-1pt
+1 pt
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pulley (object)|Pulley]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pulley (object)|Pulley]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1bFbUQ76Q1VMniTczExvYP8N0viWrDi5d/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Part 1: Rescue in the glacier
+**Part 1: Rescue on the Glacier**
 
-Part 1 
-A group of Andeans are walking down a glacier. At some point, the one who
-He goes first, guiding, falls into a crack hidden by the snow. As everyone is
-bound by ropes, their companions manage to stop the guide falling after
-He was down four meters in the crack. The injured Andean weighs 73 kg and is in
-His backpack is 15kg in gear. 
+Part 1 A group of mountaineers is walking across a glacier. At a certain point, the person leading the way falls into a crevasse hidden by snow. Since everyone is connected by ropes, their companions manage to stop the guide's fall after he has descended 4 m into the crevasse. The mountaineer involved in the accident weighs 73 kg, and his backpack contains 15 kg of equipment.
  
-(a) How much energy was dissipated by friction by the manoeuvre of 
-The arrest made by the comrades? 
+a) How much energy was dissipated by friction through the maneuver of
+Detention carried out by the peers?
  
-Note: Consider that the value of the acceleration of gravity is 10m/s2. 
+Note: Assume that the value of the acceleration due to gravity is 10 m/s².
  
-The comrades, approach the edge of the crack with great care and give themselves.
-He says to get him out, they have to lift him up. For this, they are building a system formed.
-by a fixed pole, a moving pole and a rope-locking system,
-As shown in the figure. This device allows you to retrieve string,
-But he won't let the rope down. 
+The teammates approach the edge of the crevasse with the utmost care and realize that, to get him out, they must hoist him up. To do this, they set up a system consisting of "a fixed pulley," "a movable pulley," and a "rope-locking system," like the one shown in the figure. This device makes it possible to retrieve rope, but does not allow rope to be lowered.
  
-(b) Copy the pulley scheme in your solution sheet and identify the pulley.
-the fixed pole and the mobile pole. 
+b) Copy the pulley diagram onto your answer sheet and identify the
+Fixed pulley and the movable pulley.
  
-(c) Use the above scheme and determine the force they must make 
-And then you have to use this system to support your partner. 
-Suppose all the strings of the rope that are involved in
-The rescue are parallel; the rope is unextractable and its weight, like the 
-of the pulleys, it's despicable. 
+c) Use the above scheme and determine the force they must exert.
+Andinistas to support their partner using this system. Suppose that all sections of the rope involved in the rescue are parallel; the rope is inextensible, and its weight, like that of the pulleys, is negligible.
  
-(d) If the angle formed by the ropes attached to the screws is 
-90° and the angle between the rope attached to the right screw and the
-Vertical in the drawing is 60 degrees, determine the force each holds.
-One of the screws. It's a squeeze. 
+d) If the angle formed by the cords attached to the screws is
+90º and the angle between the chord connected to the right screw and the vertical in the drawing is 60º; determine the force borne by each screw. Sketch it.
  
-(e) Calculate the force that the Andeans must make to lift their
-partner with a constant acceleration of 0,05m/s2. 
+e) Calculate the force that the mountaineers must exert to hoist their
+companion with a constant acceleration of 0.05 m/s².
  
-When the Andeans start to lift their partner they see that the rope is being pulled.
-It burrows in the snow as it rises, so a force of 
-It's getting bigger and bigger. You see , every 10 cm that the rope runs ,
-The force of friction is increased by 1N. 
+When the mountaineers begin to hoist their companion, they see that the rope sinks into the snow as the companion is pulled up, so a frictional force 𝐹𝑟 that keeps growing appears. They observe that for every 10 cm the rope moves, the frictional force increases by 1 N.
  
-(f) What is the magnitude of the force that the Andeanists must perform?
-to continue to rise at 0.05m/s2 to the impaired when it reaches the first one 
-The subway? 
+f) What is the magnitude of the force that the mountaineers must exert to continue hauling the injured person upward at 0.05 m/s² when the person reaches the first metre?
  
-(g) Find the speed at which the impaired person is lifted in function 
-of time. 
+g) Find the speed at which the injured person is hoisted as a function of time.
  
-(h) Determine the position of the injured Andean as it is raised in relation to the
-of time. 
+h) Determine the position of the injured mountaineer as a function of time when being hoisted.
  
 
-(i) Estimate the time it takes for your peers to get up to the
-crashed to the edge of the crack. 
+i) Estimate the time it takes the teammates to hoist the injured person up to the edge of the crevasse.
  
  
  
@@ -4559,19 +3052,14 @@ crashed to the edge of the crack.
  
  
 
-Part 1 
-Answering sheet 
+Part 1 Answer Sheet
  
-(a) The energy dissipated is: 
+a) The energy dissipated is:
  
-The energy dissipated is equal to the change in potential energy (Up) of the 
-And the other one is an Andinist. 
-Not to mention the height of the Andean .
-𝑈𝑝  = 𝑚 𝑔 ℎ= ((73 + 15) 10 4 )𝐽=  3520𝐽 
+The dissipated energy is equal to the change in potential energy (ΔUp) of the mountaineer. Without considering the mountaineer's height, ΔUp = m g h = ((73 + 15) × 10⁴) J = 3520 J.
  
-1pt  
-(Two pts) 
-(b) Scheme 
+1 pt (2 pts)
+b) Diagram
  
  
  
@@ -4587,119 +3075,63 @@ Not to mention the height of the Andean .
  
  
  
-0.5pts 
-(1pt) 
-(c) The force F that the Andeanists must do to sustain the
-partner is: 
-𝐹3 = 𝐹= 𝐹1         𝐹2´ = 𝐹2 
-𝑃=  𝐹1 +  𝐹2                   𝐹3 + 𝐹= 𝐹2´           
+0.5 pts (1 pt)
+c) The force 𝐹 that mountaineers must exert to hold the
+The partner is: 𝐹3 = 𝐹= 𝐹1 𝐹2´ = 𝐹2 𝑃= 𝐹1 + 𝐹2 𝐹3 + 𝐹= 𝐹2´
  
-𝐹= 𝑃
-3 = 880
-3 N  
+𝐹= 𝑃 3 = 880 3 N
  
-1.5pts 
-(Third part)
-(d) The forces supported by each screw are: 
+1.5 pts (3 pts)
+d) The forces borne by each of the screws are:
  
-Fi cos 30 + Fd cos 60 = 2F 
-Fd less than 60o
+𝐹𝑖 𝑐𝑜𝑠 30º + 𝐹𝑑 𝑐𝑜𝑠 60º = 2𝐹 𝐹𝑖 𝑠𝑒𝑛30º = 𝐹𝑑 𝑠𝑒𝑛 60º
  
-Fd 60° without 30° + Fd 30° without 60°
-= 2F without 30o 
+𝐹𝑑 𝑐𝑜𝑠 60º 𝑠𝑒𝑛 30º + 𝐹𝑑 𝑐𝑜𝑠 30º 𝑠𝑒𝑛 60º = 2𝐹 𝑠𝑒𝑛 30º
  
-𝐹𝑑 =
-2F without 30o
-60 degrees without 30 degrees + 30 degrees without 60 degrees 
+𝐹𝑑 = 2𝐹 𝑠𝑒𝑛 30º 𝑐𝑜𝑠 60º 𝑠𝑒𝑛 30º + 𝑐𝑜𝑠 30º 𝑠𝑒𝑛 60º
  
  
  
-𝐹𝑑 = 
-880
-3 N             𝐹𝑖 =  𝐹𝑑 
-without 60o 
-The following is the list of the following:
-880
- 3 N 
+𝐹𝑑 = 880 3 N 𝐹𝑖 = 𝐹𝑑 𝑠𝑒𝑛 60º 𝑠𝑒𝑛30º = 880 3 N
  
-1 pt 
-(Two pts) 
-Mobile police .
-Fixed pole
-𝑃 
-𝐹2 
-𝐹1 
-𝐹3 
-𝐹4 
-𝐹5 
-𝐹 
-𝐹2´ 
-Ftor 
-60
-90
-𝐹𝑑
-𝐹𝑖 
-Ftor = 2F
+1 pt (2 pts) Movable pulley Fixed pulley 𝑃 𝐹2 𝐹1 𝐹3 𝐹4 𝐹5 𝐹 𝐹2´ 𝐹𝑡𝑜𝑟 60 90 𝐹𝑑 𝐹𝑖 𝐹𝑡𝑜𝑟= 2𝐹
 
-(e) The force they must make to lift the partner is: 
+e) The force they must exert to hoist their partner is:
  
-𝐹= 𝑚𝑎+ 𝑃
-3
-= 884.4
-3
- N 
+𝐹= 𝑚𝑎+ 𝑃 3 = 884.4 3 N
  
-1pt 
-(Two pts) 
-(f) The force immediately after the first metre was raised was: 
+1pt (2pts) f) The force immediately after it had been lifted the first metre was:
  
-∆𝐹𝑟
-∆ℎ= 1
-𝑁
-𝑐𝑚                          ∆𝐹𝑟= 10𝑁 
+∆𝐹𝑟 ∆ℎ= 1 𝑁 𝑐𝑚 ∆𝐹𝑟= 10𝑁
  
-𝐹= 𝑚𝑎+ 𝑃+ ∆𝐹𝑟
-3
-= 894.4
-3
- N  
+𝐹= 𝑚𝑎+ 𝑃+ ∆𝐹𝑟 3 = 894.4 3 N
  
-2pts 
-(g) Speed in relation to the time it is lifted: 
+2 pts
+g) The speed as a function of time with which it is hoisted:
  
-𝑣=  𝑎 𝑡=  0.05 𝑡 𝑚
-𝑠 
+𝑣= 𝑎 𝑡= 0.05 𝑡 𝑚 𝑠
  
-1pt 
-(h) Position based on time 
+1pt h) Position as a function of time
  
-ℎ= 𝑎
-2 𝑡2 + ℎ0  =  0.05
-2  𝑡2 − 4 𝑚 
+ℎ= 𝑎 2 𝑡2 + ℎ0 = 0.05 2 𝑡2 − 4 𝑚
  
-1pt 
-(i) The time is: 
+1pt i) Time is:
  
- 𝑡∗=  2 ∗ℎ0 
-𝑎
+𝑡∗= 2 ∗ℎ0 𝑎
  
-1/2
-=  4 ∗2 
-0.05  
-1/2
-𝑠= 12.65 𝑠 
+1/2 = 4 ∗2 0.05 1/2 𝑠= 12.65 𝑠
  
 1pt
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pulley (object)|Pulley]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pulley (object)|Pulley]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1bFbUQ76Q1VMniTczExvYP8N0viWrDi5d/view)
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Argentina 2019 Nazionale — Quesito 6" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,topic/thermodynamics,argomento/termodinamica,difficolta/4,multidisciplina/multi,object/calorimeter,object/cylinder"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Argentina 2019 Nazionale — Quesito 6" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,topic/thermodynamics,argomento/termodinamica,difficolta/4,multidisciplina/multi,object/calorimeter,object/cylinder,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -4921,208 +3353,129 @@ i) La velocidad del viento (𝑉) es:
 
 **Parte 2: Termodinamica del tè nel ghiacciaio**
 
-Parte 2 
-Finito il salvataggio, e visto che la temperatura è bassa, gli andinisti preparano
-Un tè per gli incidenti. Usano un riscaldatore a gas per sciogliere un chilo.
-di neve e di riscaldamento dell'acqua, che poi viene messa in un termoso perfetto. 
+Parte 2: Una volta conclusa la operazione di salvataggio, e poiché la temperatura è bassa, gli alpinisti preparano un tè per il ferito. Usano un riscaldatore a gas per sciogliere un chilogrammo di neve e riscaldare l'acqua, che poi mettono in una borraccia termica perfetta.
  
-Sapendo che:
-- Calore specifico della neve: 0,5 cal / (g oC). 
-- Calore di fusione della neve: 80 cal/g. 
-- Calore specifico dell'acqua: 1 cal / (g oC) 
-- Densità dell'acqua: 1 g/cm3. 
-- Temperatura del ghiacciaio: -8°C. 
+Sapendo che: - Calore specifico della neve: 0,5 cal/(g °C). - Calore di fusione della neve: 80 cal/g. - Calore specifico dell'acqua: 1 cal/(g °C). - Densità dell'acqua: 1 g/cm³. - Temperatura sul ghiacciaio: -8º °C.
  
-a) Quante calorie sono necessarie per far arrivare l'acqua a
-70ºC? 
+a) Quante calorie sono necessarie per far sì che l'acqua raggiunga
+70ºC?
  
-b) Se il riscaldatore fornisce 2,6 kW di potenza per la combustione, quanto 
-Quanto tempo ci vuole per riscaldare l'acqua per fare il tè? 
+b) Se lo scaldabagno eroga 2,6 kW di potenza per combustione, quanto
+Quanto tempo ci vuole per scaldare l'acqua per preparare il tè?
  
-Nota: Ricorda che l'equivalente meccanico del calore è 4.186 J/cal. 
+Nota: Ricordare che l'equivalente meccanico del calore è 4,186 J/cal.
  
-Dopo aver bevuto il tè, si fanno mangiare e per farlo si bolle 0,5 litro di acqua che li dà.
-- E' rimasto per fare l'infusione. Il ghiacciaio si trova a 5100 m sul livello del 
-il mare. 
-Sapendo che ogni 1000 metri il punto di ebollizione varia in circa
-3ºC: 
+Dopo aver preso il tè, preparano da mangiare e, a tal fine, fanno bollire 0,5 l d'acqua che è avanzata loro dalla preparazione dell'infusione. Il ghiacciaio si trova a 5100 m sul livello del mare. Sapendo che ogni 1000 m il punto di ebollizione varia di circa 3º °C:
  
-c) A che temperatura si bolle l'acqua? 
+c) A quale temperatura bolle l'acqua?
  
-d) Quanto tempo ci vuole per raggiungere il punto di ebollizione? 
-Ricorda che il termo che conteneva l'acqua è perfetto. 
+d) Quanto tempo impiega l'acqua a raggiungere il punto di ebollizione?
+Ricordi che il termos che conteneva l'acqua è perfetto.
  
-Uno degli andinisti lascia per un po ' il suo cibo preparato dentro un
-contenitore, coperto, cilindrico (5 cm di radio e 7 cm di altezza). 
-Tornando, ha trovato il cibo a temperatura giusta per mangiare … a un po'
-65ºC. Supponendo che la temperatura del set food-container sempre 
-è uniforme; che la sua capacità calorica è:
-di scambi di calore per convezione è: h [W/ (m2oC)]; e che si scambiano 
-calore solo per la copertura e per la superficie laterale (non scambiare calore per 
-la base sostenuta): 
+Uno degli alpinisti lascia per un po' il proprio cibo preparato all'interno di un contenitore cilindrico (raggio 5 cm e altezza 7 cm), chiuso con un coperchio. Al suo ritorno, ha trovato il cibo alla temperatura giusta per essere mangiato… a circa 65º °C. Ipotesi: la temperatura dell'insieme "cibo-contenitore" è sempre uniforme; la sua capacità termica è: 𝐶= 500 Cal/°C; il coefficiente di scambio termico per convezione è: ℎ [W/(m2º°C)]; e lo scambio termico avviene solo attraverso il coperchio e la superficie laterale (non avviene scambio termico attraverso la base appoggiata):
  
-e) Scrivi un'equazione di equilibrio tra il calore che il corpo consegna al
-ambiente quando la temperatura cambia in ∆T (dopo il passaggio 
-un intervallo di tempo ∆t) e il calore perso per convezione in quel ∆t. 
+e) Scriva un'equazione di bilancio tra il calore che il corpo cede al
+ambiente quando la sua temperatura cambia di ∆𝑇 (dopo che è trascorso un intervallo di tempo ∆𝑡) e il calore perso per convezione in tale ∆𝑡.
  
-Supponiamo che il valore di h= 10 W/ (m2 oC) sia quello della temperatura iniziale del gruppo 
-Consumo di cibo  è di 80°C; e l'ambiente è mantenuto a -8°C. 
+Si supponga: un valore di ℎ= 10 W / (m2 ºC); che la temperatura iniziale dell'insieme "cibo-recipiente" sia 80ºC; e che l'ambiente venga mantenuto a -8ºC.
  
-f) Calcolare il ∆T che il cibo prova dopo aver passato i giorni di vita.
-primi anni '60, usando l'equazione dell'oggetto precedente. 
+f) Calcoli il ∆𝑇 che subisce il cibo trascorsi i primi 60 s, utilizzando l'equazione del punto precedente.
  
 
-L'equazione di e) determina una variazione della temperatura T con 
-tempo t in modo esponenziale:T=A + B e−Dt, dove A, B e D sono costanti 
-(le ultime due positive). 
+L'equazione dell'item e) determina una variazione della temperatura 𝑇 in funzione del tempo 𝑡 in modo esponenziale: 𝑇= 𝐴 + 𝐵 𝑒−𝐷𝑡, dove 𝐴, 𝐵 e 𝐷 sono costanti (le ultime due positive).
  
-g) Determina i valori di A, B e D e scrivi l'espressione di 
-temperatura dell'insieme food-container in funzione del tempo. 
-Considerate che: inizialmente il cibo era a 80 °C; l'ambiente si è
-ha mantenuto -8°C, e l'Andino ha impiegato 20 minuti per tornare. 
+g) Determinate i valori di 𝐴, 𝐵 e 𝐷 e scrivete l'espressione della temperatura dell'insieme "cibo-recipiente" in funzione del tempo. Si consideri che: inizialmente il cibo era a 80º °C; l'ambiente è stato mantenuto a -8º °C; e l'alpinista ha impiegato 20 minuti per tornare.
  
-h) Trova il valore di h corrispondente ai risultati ottenuti nel
-- E' stato prima. 
+h) Determini il valore di ℎ corrispondente ai risultati ottenuti nel punto precedente.
  
-Il coefficiente h è correlato al numero di Nusselt (Nu) in modo: 
+Il coefficiente ℎ è legato al numero di Nusselt (Nu) secondo la relazione:
  
-ℎ=  𝑘 𝑁𝑢 /𝐷𝑐  
+ℎ= 𝑘 𝑁𝑢 /𝐷𝑐
  
-dove Dc è il diametro del cilindro e k la conducibilità dell'aria. 
-Supponiamo: k=24 10-3 W / (m oC). 
+dove 𝐷𝑐 è il diametro del cilindro e 𝑘 è la conduttività dell'aria. Si supponga: k=24 10-3 W / (m ºC).
  
-Il numero di Nusselt è correlato al numero di Reynolds (Re) in
-forma: 
-𝑁𝑢 =  0.024 𝑅𝑒0.8 
+Il numero di Nusselt è legato al numero di Reynolds (𝑅𝑒) secondo la relazione: 𝑁𝑢 = 0.024 𝑅𝑒0.8
  
-Sapendo che la viscosità cinematica dell'aria è =12.5 10-6 m2/ s: 
+Sapendo che la viscosità cinematica dell'aria è  = 12,5 × 10⁻⁶ m²/s:
  
-i) Determina la velocità del vento (V) che è nel ghiacciaio. 
+i) Determina la velocità del vento (𝑉) presente sul ghiacciaio.
  
-Nota: il numero di Reynolds è un numero dimensionale direttamente
-proporzionale alla velocità di flusso d'aria e alla lunghezza caratteristica (in 
-In questo caso il diametro del cilindro) e inversamente proporzionale alla
-viscosità cinematica. 
+Nota: Il numero di Reynolds è un numero adimensionale direttamente proporzionale alla velocità del flusso d'aria e a una lunghezza caratteristica (in questo caso il diametro del cilindro) e inversamente proporzionale alla viscosità cinematica.
  
  
 
-Parte 2 
-Pagina delle risposte 
+Parte 2 Foglio delle risposte
  
-a) Le calorie richieste sono: 
+a) Le calorie richieste sono:
  
-1 kg di neve a -8°C passa a 1 kg di neve a 0°C 
-Q1 = 1000 0.5 8 cal = 4000 cal 
+1 kg di neve a -8º °C passa a 1 kg di neve a 0º °C; 𝑄1 = 1000 ∗0.5 ∗8 𝑐𝑎𝑙= 4000 𝑐𝑎𝑙
  
-1 kg di neve a 0 ° C passa a 1 kg di acqua a 0 ° C 
-Q2 = 80 1000 cal = 80000 cal 
+1 kg di neve a 0º °C diventa 1 kg di acqua a 0º °C; 𝑄2 = 80 ∗1000 𝑐𝑎𝑙= 80000 𝑐𝑎𝑙
  
-1 kg di acqua a 0°C passa a 1 kg di acqua a 70°C 
-Q2 = 1000 1 70 cal = 70000 cal 
+1 kg di acqua a 0º °C passa a 1 kg di acqua a 70º °C 𝑄2 = 1000 ∗1 ∗70 𝑐𝑎𝑙= 70000 𝑐𝑎𝑙
  
-Calore totale necessario: 
-QT= 154000 cal 
+Il calore totale necessario: 𝑄𝑇= 154000 𝑐𝑎𝑙
  
-2pts 
-(3pts) 
-b) Il tempo è: 
+2 punti
+(3 punti)
+b) Il tempo è:
  
-Si  𝑃𝑐= 2.6𝑘𝑊 
-QT= 154000 cal= (154000 4.186) J 
+Si 𝑃𝑐= 2.6𝑘𝑊 𝑄𝑇= 154000 𝑐𝑎𝑙= (154000 ∗4.186) 𝐽
  
-∆𝑡= 𝑄𝑇
-Pc=274.9 s=4.13 minuti 
+∆𝑡= 𝑄𝑇 𝑃𝑐= 274.9 𝑠= 4.13 𝑚𝑖𝑛𝑢𝑡𝑜𝑠
  
-1pt 
-(2pts) 
-c) La temperatura è: 
-𝑇𝑒=  84.7º𝐶 
+1 pt (2 pt)
+c) La temperatura es:
+𝑇𝑒= 84.7º𝐶
  
-0,5 pts 
-(2pts) 
-d) Il tempo necessario è: 
+0,5 punti (2 punti)
+d) Il tempo che richiede è:
  
-∆𝑡= 4.186 ∗500 ∗14.7
-2.5 ∗1000
-𝑠= 12.31  𝑠 
+∆𝑡= 4.186 ∗500 ∗14.7 2.5 ∗1000 𝑠= 12.31 𝑠
  
-0,5 pts 
-(1pt) 
-e) Equità di bilancio: 
+0,5 punti (1 punto)
+e) Equazione di bilancio:
  
-C∆T= −hArea T−Tamb ∆t 
+𝐶∗∆𝑇= −ℎ∗𝐴𝑟𝑒𝑎∗ 𝑇−𝑇𝑎𝑚𝑏 ∗∆𝑡
  
-Con 
-𝐶= 500 4.186  J
-º𝐶 
+Con 𝐶= 500 4.186 J º𝐶
  
-Area= π 52 + 5 7 10−4 m2 = π95 10−4m2 
+𝐴𝑟𝑒𝑎= 𝜋∗ 52 + 5 ∗7 10−4 𝑚2 = 𝜋∗95 ∗10−4𝑚2
  
-Tamb= -8oC 
+𝑇𝑎𝑚𝑏= −8º𝐶
  
-1pt 
-(1pt) 
-f) Il ∆T che sperimenta il cibo nei primi anni '60 è: 
+1pt (1pt) f) Il ∆𝑇 che il cibo subisce nei primi 60 s è:
  
-∆𝑇= − 10 𝜋∗95 ∗10−4
-500 4.186 ∗ 80 −(−8) ∗60   º𝐶= −0.75 º𝐶 
+∆𝑇= − 10 𝜋∗95 ∗10−4 500 4.186 ∗ 80 −(−8) ∗60 º𝐶= −0.75 º𝐶
  
-1pt 
-(1pt) 
+1pt (1pt)
 
-g) I valori di A, B e Dson: 
+g) I valori di 𝐴, 𝐵 e 𝐷 sono:
  
-𝐴= −8º𝐶 
-𝐵= 88 º𝐶 
- y  
-𝐷= − 
-1
-1200 ∗ 𝑙𝑛 65 + 8
-88
- 1
-𝑠= 1.56 ∗10−4 1
-𝑠  
+𝐴= −8º𝐶 𝐵= 88 º𝐶 y 𝐷= − 1 1200 ∗ 𝑙𝑛 65 + 8 88 1 𝑠= 1.56 ∗10−4 1 𝑠
  
-Con il tempo di ritorno tr = 1200 s . 
+Con tempo di ritorno 𝑡𝑟= 1200 𝑠.
  
-temperatura in funzione del tempo: 
+la temperatura in funzione del tempo:
  
-𝑇= −8º𝐶 +  88º𝐶 𝑒−1.56∗10−4 1
-𝑠 𝑡 
+𝑇= −8º𝐶 + 88º𝐶 𝑒−1.56∗10−4 1 𝑠 𝑡
  
-1pt 
-h) Il valore di h è: 
+1pt h) Il valore di ℎ è:
  
  
-ℎ=
-𝐷∗𝐶
-Areatr = − 1.56 10−4  4.186 500
-𝜋∗95 ∗10−4
-= 10.94
-𝑊
-𝑚2 º𝐶 
+ℎ= 𝐷∗𝐶 𝐴𝑟𝑒𝑎∗𝑡𝑟 = − 1.56 ∗10−4 ∗ 4.186 ∗500 𝜋∗95 ∗10−4 = 10.94 𝑊 𝑚2 º𝐶
  
  
-2,5pts 
-i) La velocità del vento (V) è: 
+2.5pts i) La velocità del vento (𝑉) è:
  
-ℎ= 10.94
-𝑊
-𝑚2 º𝐶= 𝑘 𝑁𝑢
-𝐷𝑐
+ℎ= 10.94 𝑊 𝑚2 º𝐶= 𝑘 𝑁𝑢 𝐷𝑐
  
  
-𝑁𝑢 = 45.58 
+𝑁𝑢 = 45.58
  
-𝑅𝑒 =  45.58
-0.024 
-1/0.8
-= 12537,3 = DcV
- 
+𝑅𝑒 = 45.58 0.024 1/0.8 = 12537.3 = 𝐷𝑐𝑉 
  
-𝑉= 1.6 𝑚
-𝑠  
-0,5 pts
+𝑉= 1.6 𝑚 𝑠 0.5 punti
 
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Differential Equations (metodo)|Differential Equations]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
@@ -5132,180 +3485,137 @@ i) La velocità del vento (V) è:
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Part 2: Thermodynamics of tea on the glacier**
+**Part 2: Thermodynamics of Tea on the Glacier**
 
-Part 2
-Once the rescue is over, and since the temperature is low, the mountaineers prepare a tea for the accident victim. They use a gas heater to melt one kilogram of snow and heat the water, which they then put in a perfect thermos.
-
-Knowing that:
-- Specific heat of snow: 0.5cal / (g ºC).
-- Heat of fusion of snow: 80cal/g.
-- Specific heat of water: 1cal / (g ºC)
-- Density of water: 1g/cm3.
-- Temperature on the glacier: -8ºC.
-
+Part 2: Once the rescue is complete, and since the temperature is low, the mountaineers prepare tea for the person who was injured in the accident. They use a gas heater to melt a kilogram of snow and heat the water, which they then put into a perfect thermos.
+ 
+Given that: - Specific heat of snow: 0.5 cal/(g·°C). - Heat of fusion of snow: 80 cal/g. - Specific heat of water: 1 cal/(g·°C). - Density of water: 1 g/cm³. - Temperature on the glacier: -8º°C.
+ 
 a) How many calories are required to get the water to
 70ºC?
-
-b) If the heater delivers 2.6kW of power from combustion, how long does it take to heat the water to make the tea?
-
-Note: Remember that the mechanical equivalent of heat is 4.186J/cal.
-
-After drinking the tea, they make food and for that they boil 0.5 l of water left over from making the infusion. The glacier is at 5100 m above sea level.
-Knowing that every 1000 m the boiling point varies by approximately
-3ºC:
-
-c) At what temperature does the water boil?
-
-d) How long does the water take to reach the boiling point?
-Remember that the thermos containing the water is perfect. 
  
-One of the mountaineers leaves his prepared food for a while inside a container, covered, cylindrical in shape (5 cm radius and 7 cm height).
-Upon returning, he found the food at just the right temperature to eat… at about
-65ºC. Assuming: that the temperature of the "food-container" system is always uniform; that its heat capacity is: 𝐶= 500 Cal / ºC; that the heat exchange coefficient by convection is: ℎ [W/ (m2ºC)]; and that it exchanges heat only through the lid and the lateral surface (it does not exchange heat through the supported base):
+b) If the heater delivers 2.6 kW of power from combustion, how much
+How long does it take to heat the water to make tea?
+ 
+Note: Remember that the mechanical equivalent of heat is 4.186 J/cal.
+ 
+After having tea, they cook a meal, and to do so they boil 0.5 L of water that was left over from making the infusion. The glacier is at an altitude of 5100 m above sea level. Knowing that for every 1000 m the boiling point varies by approximately 3º°C:
+ 
+c) At what temperature does water boil?
+ 
+d) How long does it take for water to reach the boiling point?
+Remember that the thermos containing the water is perfect.
+ 
+One of the mountaineers leaves their prepared food for a while inside a covered cylindrical container (5 cm in radius and 7 cm in height). When they returned, they found the food at just the right temperature to eat… at about 65º°C. Assuming: that the temperature of the "food-container" system is always uniform; that its heat capacity is 𝐶 = 500 cal/°C; that the convection heat transfer coefficient is ℎ [W/(m2º°C)]; and that heat is exchanged only through the lid and the lateral surface (no heat is exchanged through the base in contact with the support):
+ 
+e) Write a balance equation for the heat given by the body to the
+the environment when its temperature changes by ∆𝑇 (after a time interval ∆𝑡 has elapsed) and the heat lost by convection during that ∆𝑡.
+ 
+Assume: a value of ℎ = 10 W/(m2 ºC); that the initial temperature of the "food-container" assembly is 80ºC; and that the ambient temperature is maintained at -8ºC.
+ 
+f) Calculate the ∆𝑇 experienced by the food after the first 60 s, using the equation from the previous item.
+ 
 
-e) Write a balance equation between the heat that the body delivers to the environment when its temperature changes by ∆𝑇 (after a time interval ∆𝑡 has elapsed) and the heat lost by convection in that ∆𝑡.
-
-Assume: a value of ℎ= 10 W / (m2 ºC); that the initial temperature of the "food-container" system is 80ºC; and that the environment is maintained at -8ºC.
-
-f) Calculate the ∆𝑇 experienced by the food after the first 60s have passed, using the equation from the previous item.
-
-
-The equation from item e) determines a variation of temperature 𝑇 with time 𝑡 in an exponential form:𝑇=  𝐴 +  𝐵 𝑒−𝐷𝑡, where 𝐴, 𝐵 and 𝐷 are constants (the last two positive).
-
-g) Determine the values of 𝐴, 𝐵 and 𝐷 and write the expression for the temperature of the "food-container" system as a function of time.
-Consider that: initially the food was at 80ºC; the environment remained at -8ºC; and the mountaineer took 20 minutes to return.
+The equation for item e) defines an exponential variation of temperature 𝑇 with time 𝑡: 𝑇 = 𝐴 + 𝐵 𝑒−𝐷𝑡, where 𝐴, 𝐵, and 𝐷 are constants (the last two being positive).
+ 
+g) Determine the values of 𝐴, 𝐵, and 𝐷 and write the expression for the temperature of the "food-container" system as a function of time. Assume that initially the food was at 80º°C; the ambient temperature was maintained at -8º°C; and the mountaineer took 20 minutes to return.
  
 h) Find the value of ℎ corresponding to the results obtained in the previous item.
-
-The coefficient ℎ is related to the Nusselt number (Nu) as follows:
-
-ℎ=  𝑘 𝑁𝑢 /𝐷𝑐
-
-where 𝐷𝑐 is the cylinder diameter and 𝑘 the thermal conductivity of air.
-Assume: k=24 10-3 W / (m ºC).
-
-The Nusselt number is related to the Reynolds number (𝑅𝑒) as follows:
-𝑁𝑢 =  0.024 𝑅𝑒0.8
-
-Knowing that the kinematic viscosity of air is =12.5 10-6 m2/ s:
-
-i) Determine the wind speed (𝑉) on the glacier.
-
-Note: The Reynolds number is a dimensionless number directly proportional to the air flow speed and to a characteristic length (in this case the cylinder diameter) and inversely proportional to the kinematic viscosity.
-
-
-
-Part 2
-Answer sheet
-
-a) The calories required are:
-
-1kg of snow at -8ºC  becomes 1kg of snow at 0ºC
-𝑄1 =  1000 ∗0.5 ∗8   𝑐𝑎𝑙=  4000 𝑐𝑎𝑙
-
-1kg of snow at 0ºC  becomes 1kg of water at 0ºC
-𝑄2 =  80 ∗1000   𝑐𝑎𝑙=  80000 𝑐𝑎𝑙
-
-1kg of water at 0ºC  becomes 1kg of water at 70ºC
-𝑄2 =  1000 ∗1 ∗70   𝑐𝑎𝑙=  70000 𝑐𝑎𝑙
-
-The total heat required:
-𝑄𝑇= 154000 𝑐𝑎𝑙
-
-2pts (3pts)
-b) The time is:
-
-If  𝑃𝑐= 2.6𝑘𝑊
-𝑄𝑇= 154000 𝑐𝑎𝑙= (154000 ∗4.186)  𝐽
-
-∆𝑡= 𝑄𝑇
-𝑃𝑐= 274.9 𝑠= 4.13 𝑚𝑖𝑛𝑢𝑡𝑒𝑠
-
-1pt (2pts)
-c) The temperature is:
-𝑇𝑒=  84.7º𝐶
-
-0.5pts (2pts)
-d) The time required is:
-
-∆𝑡= 4.186 ∗500 ∗14.7
-2.5 ∗1000
-𝑠= 12.31  𝑠
-
-0.5pts (1pt)
-e) Balance equation:
-
-𝐶∗∆𝑇= −ℎ∗𝐴𝑟𝑒𝑎∗ 𝑇−𝑇𝑎𝑚𝑏 ∗∆𝑡 
  
-With
-𝐶= 500 4.186  J
-º𝐶
+The coefficient ℎ is related to the Nusselt number (Nu) as follows:
+ 
+ℎ= 𝑘 𝑁𝑢 /𝐷𝑐
+ 
+where 𝐷𝑐 is the diameter of the cylinder and 𝑘 is the conductivity of air. Assume: k=24 10-3 W / (m ºC).
+ 
+The Nusselt number is related to the Reynolds number (𝑅𝑒) as follows: 𝑁𝑢 = 0.024 𝑅𝑒0.8
+ 
+Knowing that the kinematic viscosity of air is  = 12.5 × 10⁻⁶ m²/s:
+ 
+i) Determine the wind speed (𝑉) on the glacier.
+ 
+Note: The Reynolds number is a dimensionless number directly proportional to the air flow velocity and a characteristic length (in this case, the cylinder diameter), and inversely proportional to the kinematic viscosity.
+ 
+ 
 
-𝐴𝑟𝑒𝑎= 𝜋∗ 52 + 5 ∗7  10−4 𝑚2 = 𝜋∗95 ∗10−4𝑚2
-
+Part 2 Answer Sheet
+ 
+a) The calories required are:
+ 
+1 kg of snow at -8º°C becomes 1 kg of snow at 0º°C; 𝑄1 = 1000 × 0.5 × 8 cal = 4000 cal
+ 
+1 kg of snow at 0º°C becomes 1 kg of water at 0º°C; 𝑄2 = 80 ∗1000 𝑐𝑎𝑙= 80000 𝑐𝑎𝑙
+ 
+1 kg of water at 0º°C becomes 1 kg of water at 70º°C; Q2 = 1000 × 1 × 70 cal = 70000 cal
+ 
+The total heat required: 𝑄𝑇= 154000 𝑐𝑎𝑙
+ 
+2 pts
+(3 pts)
+b) Time is:
+ 
+If 𝑃𝑐= 2.6 kW, 𝑄𝑇= 154000 cal = (154000 ∗4.186) J
+ 
+∆𝑡= 𝑄𝑇 𝑃𝑐= 274.9 𝑠= 4.13 𝑚𝑖𝑛𝑢𝑡𝑜𝑠
+ 
+1 pt (2 pts)
+c) The temperature is:
+𝑇𝑒= 84.7º𝐶
+ 
+0.5 pts (2 pts)
+d) The time it takes them is:
+ 
+∆𝑡= 4.186 ∗500 ∗14.7 2.5 ∗1000 𝑠= 12.31 𝑠
+ 
+0.5 pts (1 pt)
+e) Balance equation:
+ 
+𝐶∗∆𝑇= −ℎ∗𝐴𝑟𝑒𝑎∗ 𝑇−𝑇𝑎𝑚𝑏 ∗∆𝑡
+ 
+With 𝐶= 500 4.186 J/°C
+ 
+𝐴𝑟𝑒𝑎= 𝜋∗ 52 + 5 ∗7 10−4 𝑚2 = 𝜋∗95 ∗10−4𝑚2
+ 
 𝑇𝑎𝑚𝑏= −8º𝐶
-
-1pt (1pt)
-f) The ∆𝑇 that the food undergoes in the first 60s is:
-
-∆𝑇= − 10 𝜋∗95 ∗10−4
-500 4.186 ∗ 80 −(−8) ∗60   º𝐶= −0.75 º𝐶
-
+ 
+1pt (1pt) f) The ∆𝑇 experienced by the food during the first 60 s is:
+ 
+∆𝑇= − 10 𝜋∗95 ∗10−4 500 4.186 ∗ 80 −(−8) ∗60 º𝐶= −0.75 º𝐶
+ 
 1pt (1pt)
 
-g) The values of 𝐴, 𝐵 and 𝐷 are:
-
-𝐴= −8º𝐶
-𝐵= 88 º𝐶 and
-𝐷= −
-1
-1200 ∗ 𝑙𝑛 65 + 8
-88
- 1
-𝑠= 1.56 ∗10−4 1
-𝑠
-
-With the return time  𝑡𝑟= 1200 𝑠  .
-
-the temperature as a function of time:
-
-𝑇= −8º𝐶 +  88º𝐶 𝑒−1.56∗10−4 1
-𝑠 𝑡
-
-1pt
-h) The value of ℎ is:
-
-
-ℎ=
-𝐷∗𝐶
-𝐴𝑟𝑒𝑎∗𝑡𝑟 = − 1.56 ∗10−4 ∗ 4.186 ∗500
-𝜋∗95 ∗10−4
-= 10.94
-𝑊
-𝑚2 º𝐶
-
-
-2.5pts
-i) The wind speed (𝑉) is:
-
-ℎ= 10.94
-𝑊
-𝑚2 º𝐶= 𝑘 𝑁𝑢
-𝐷𝑐
-
-
+g) The values of 𝐴, 𝐵, and 𝐷 are:
+ 
+𝐴= −8º𝐶 𝐵= 88 º𝐶 y 𝐷= − 1 1200 ∗ 𝑙𝑛 65 + 8 88 1 𝑠= 1.56 ∗10−4 1 𝑠
+ 
+With return time 𝑡𝑟= 1200 s.
+ 
+Temperature as a function of time:
+ 
+𝑇= −8º𝐶 + 88º𝐶 𝑒−1.56∗10−4 1 𝑠 𝑡
+ 
+1pt h) The value of ℎ is:
+ 
+ 
+ℎ= 𝐷∗𝐶 𝐴𝑟𝑒𝑎∗𝑡𝑟 = − 1.56 ∗10−4 ∗ 4.186 ∗500 𝜋∗95 ∗10−4 = 10.94 𝑊 𝑚2 º𝐶
+ 
+ 
+2.5pts i) The wind speed (𝑉) is:
+ 
+ℎ= 10.94 𝑊 𝑚2 º𝐶= 𝑘 𝑁𝑢 𝐷𝑐
+ 
+ 
 𝑁𝑢 = 45.58
+ 
+𝑅𝑒 = 45.58 0.024 1/0.8 = 12537.3 = 𝐷𝑐𝑉 
+ 
+V = 1.6 m s 0.5 pts
 
-𝑅𝑒 =  45.58
-0.024
-1/0.8
-= 12537.3 = 𝐷𝑐𝑉
-
-
-𝑉= 1.6 𝑚
-𝑠
-0.5pts
+**Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
+**Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Differential Equations (metodo)|Differential Equations]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Calorimeter (object)|Calorimeter]], [[Cylinder (object)|Cylinder]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1bFbUQ76Q1VMniTczExvYP8N0viWrDi5d/view)
 
 
 
@@ -5470,149 +3780,92 @@ La energía total es:
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Parte 3: Piane e LED a bassa temperatura**
+**Parte 3: Pile e LED a bassa temperatura**
 
-Parte 3 
-Il sole comincia a cadere e provando le lampade si accorge che la
-la luminosità che producono è diminuita… questo è dovuto alla perdita delle batterie 
-efficienza a basse temperature. 
+Parte 3: Il sole inizia a tramontare e, provando le loro torce, si rendono conto che la luminosità da esse prodotta è diminuita… ciò è dovuto al fatto che le pile perdono efficienza a basse temperature.
  
-Alcune lanterne usano batterie AA di litio; una nuova batteria di questo tipo, che ha
-tra i loro terminali (elettrodi) una differenza di potenziale di 1,6 V, può 
-fornire un carico elettrico di circa 1200 mAha a una temperatura di 25°C. 
+Alcune lanterne utilizzano pile AA al litio; una pila nuova di questo tipo, che presenta una differenza di potenziale di 1,6 V tra i propri terminali (elettrodi), può fornire una carica elettrica di circa 1200 mAh a una temperatura di 25º °C.
  
-Nota: mAh significa mili-ampero ora. 
+Nota: mAh significa milliamperora.
  
-Considera che gli andinisti hanno una lanterna che usa batterie AA di litio e
-la cui fonte di luce è un LED ad alta luminosità. Per accendere quel LED c'è
-che lo colleghi a una fonte di tensione superiore o uguale a 3V, ma mai superiore 
-a 4 V. Per il LED acceso circola un corrente di 40 mA. 
-Se il torchetto è a 25°C. 
+Si consideri che gli andinisti hanno una torcia che utilizza pile AA al litio e la cui fonte luminosa è un LED ad alta luminosità. Per accendere tale LED, bisogna collegarlo a una sorgente di tensione maggiore o uguale a 3 V, ma mai superiore a 4 V. Attraverso il LED acceso circola una corrente di 40 mA. Se la torcia è a una temperatura di 25º °C.
  
-a) Determina il numero minimo di batterie necessarie per accendere l' LED 
-della lampada e il modo in cui devono essere collegate tra loro. 
+a) Determina il numero minimo di pile necessarie per accendere il LED
+della lanterna e del modo in cui devono essere collegate tra loro.
  
-b) Determina la quantità massima di carico elettrico che possono fornire 
-le batterie collegate nella forma descritta nell'articolo precedente. 
+b) Determina la quantità massima di carica elettrica che possono fornire
+le pile collegate nel modo che ha descritto nel punto precedente.
  
-c) Calcolare il tempo che la lampada può essere accesa. Supponiamo che
-La volta tra i terminali delle batterie è sempre di 1,6V e che la 
-Il corrente attraverso il LED è costante. 
+c) Calcoli il tempo per cui la lanterna potrà restare accesa. Si supponga che
+La tensione tra i terminali delle pile è sempre di 1,6 V e la corrente che attraversa il LED è costante.
  
-d) Determina la quantità di lumen (lm) fornita dal torchetto, sapendo 
-che per ogni watt di potenza si ottengono 90 lm. 
+d) Determina la quantità di lumen (lm) fornita dalla torcia, sapendo che
+E per ogni watt di potenza si ottengono 90 lm.
  
-La capacità C di una pila è definita come la quantità di carico elettrico che 
-La stessa può essere consegnata, mantenendo tra i suoi terminali una differenza di 
-potenziale superiore o pari a un determinato valore. 
+La capacità C di una pila è definita come la quantità di carica elettrica che la stessa può fornire, mantenendo tra i suoi terminali una differenza di potenziale maggiore o uguale a un valore determinato.
  
-Considera un lantern che utilizza una pila di LiFePO4.
-la temperatura ambiente in cui si trova la lanterna è di -10°C. 
-Il grafico mostra curve caratteristiche della pila di 
-LiFePO4.Queste curve rappresentano la tensione di lavoro richiesta rispetto alla
-La capacità della pila e corrispondono a un flusso di lavoro di 40 mA. 
+Si consideri una torcia che utilizza una batteria LiFePO4. Si supponga che la temperatura ambiente in cui si trova la torcia sia di -10º°C. Nel grafico si possono osservare le curve caratteristiche della batteria LiFePO4. Queste curve rappresentano la tensione di funzionamento richiesta in funzione della capacità della batteria e corrispondono a una corrente di funzionamento di 40 mA.
  
-e) Se la volta di lavoro della lampada LED è di 3,25 V, calcola la
-Capacità disponibile della pila per la temperatura in cui si
-trova il torchetto. 
+e) Se la tensione di funzionamento del LED della torcia è di 3,25 V, stimi la
+Capacità disponibile della pila alla temperatura a cui si trova la torcia.
  
-f) Calcolare il tempo in cui il torchetto può rimanere acceso se il
-La temperatura ambientale non cambia. 
+f) Calcoli il tempo per cui la lanterna potrà restare accesa se la temperatura ambiente non cambia.
  
-g) Calcolare l'energia totale che la pila può fornire per far funzionare il torchetto 
-- È acceso. 
+g) Stimi l'energia totale che la pila potrà fornire affinché la torcia rimanga accesa.
 
-h) Ripete gli elementi e), f) e g), considerando che la temperatura ambiente 
-es -15ºC. 
+h) Ripeta i punti e), f) e g), considerando che la temperatura ambiente è di -15º °C.
  
  
-0
-200 400 600 800 1000 1200 1400 1600 1800 2000 2200 2400 2600 2800 3000
-1.0
-1.5
-2.0
-2.5
-3.0
-3.5
-4.0
-Corvi di scarico a diverse temperature
-con un tasso di scarico di 40 mA.
+0 200 400 600 800 1000 1200 1400 1600 1800 2000 2200 2400 2600 2800 3000 1.0 1.5 2.0 2.5 3.0 3.5 4.0 Curve di scarica a diverse temperature con una corrente di scarica di 40 mA.
  
  
- T= 0ºC
- T= -5ºC
- T= -10ºC
- T= -15ºC
-Voltaggio (V)
-Capacità di carica (mAh)
+T= 0ºC T= -5ºC T= -10ºC T= -15ºC tensione (V) capacità di carica (mAh)
 
-Parte 3 
-Pagina delle risposte 
+Parte 3 Foglio delle risposte
  
-a) Il numero minimo di batterie è: 
+a) Il numero minimo di pile è:
  
-2 batterie in serie 
- 
- 
-1.5pts 
-(3pts) 
-b) La massima quantità di carico elettrico che le
-le batterie sono: 
- 
-Qmax = 1200 mAh 
- 
-1pt 
-(2pts) 
-c) Il tempo è: 
- 
-∆t= Qmax
-𝐼
-= 1200 mAh
-40 𝑚𝐴
-= 30 ore 
+2 pile in serie
  
  
-1.5pts 
-(3pts) 
-d) La quantità di lumen (lm) è: 
+1.5 punti (3 punti)
+b) La quantità massima di carica elettrica che possono fornire le
+pilas es:
  
-Potenza = VI= 2 1.6 40 W= 128 mW= 128 90 lm= 11,52 lm 
+𝑄𝑚𝑎𝑥= 1200 𝑚𝐴ℎ
+ 
+1 pt (2 pt)
+c) Il tempo è:
+ 
+∆𝑡= 𝑄𝑚𝑎𝑥 𝐼 = 1200 𝑚𝐴ℎ 40 𝑚𝐴 = 30 ℎ𝑜𝑟𝑎𝑠
  
  
-1pt 
-(2pts) 
-e) La capacità disponibile della pila è: 
+1.5 punti (3 punti)
+d) La quantità di lumen (lm) è:
  
-Il grafico mostra che a 3,25 V e -10 °C
+𝑝𝑜𝑡𝑒𝑛𝑐𝑖𝑎= 𝑉∗𝐼= 2 ∗1.6 ∗40 𝑊= 128 𝑚𝑊= 128 ∗90 𝑙𝑚= 11.52 𝑙𝑚
  
-C = 1050 mAh 
  
-1pt 
-f) Il tempo è: 
+1 pt (2 pt)
+e) La capacità disponibile della pila è:
  
-∆𝑡= 𝑪
-I= 1050 mAh
-40 𝑚𝐴
-- = 26,25 ore 
+Dalla grafica si osserva che con 3.25V e -10ºC
+ 
+𝑪 = 1050 𝑚𝐴ℎ
+ 
+1pt f) Il tempo è:
+ 
+∆𝑡= 𝑪 𝐼= 1050 𝑚𝐴ℎ 40 𝑚𝐴 = 26.25 ℎ𝑜𝑟𝑎𝑠
  
  
  
-1pt 
-g) L'energia totale è: 
+1pt g) L'energia totale è:
  
-∆𝑈= 𝑉∗𝐼∗∆𝑡=  3.25 ∗40 ∗26.25 ∗3600 = 12285 𝐽 
+∆𝑈= 𝑉∗𝐼∗∆𝑡= 3.25 ∗40 ∗26.25 ∗3600 = 12285 𝐽
  
-1pt 
-h) La capacità disponibile della pila è: 
+1pt h) La capacità disponibile della pila è:
  
-C = 400 mAh 
-Il tempo è:
-∆𝑡= 𝑪
-I = 400 mAh
-40 𝑚𝐴
-- 10 ore
-L'energia totale è: 
-∆𝑈= 𝑉∗𝐼∗∆𝑡=  3.25 ∗40 ∗10 ∗3600 = 4680 𝐽 
+C = 400 mAh Il tempo è: ∆t = C / I = 400 mAh / 40 mA = 10 ore L'energia totale è: ∆U = V * I * ∆t = 3,25 * 40 * 10 * 3600 = 4680 J
  
 2pt
 
@@ -5624,149 +3877,92 @@ L'energia totale è:
 
 <div class="qlang-split" data-lang="en"></div>
 
-Part 3: Low temperature batteries and LEDs
+**Part 3: Batteries and LEDs at Low Temperature**
 
-Part 3 
-The sun starts to set and as you try your flashlights you realize that the
-The light they produce has decreased… this is because the batteries are losing 
-efficiency at low temperatures. 
+Part 3: The sun begins to set, and when they test their flashlights, they realize that the brightness they produce has diminished… this is because batteries lose efficiency at low temperatures.
  
-Some flashlights use lithium AA batteries; a new battery of this type, which has 
-between their terminals (electrodes) a potential difference of 1.6 V, can 
-The electricity supply is approximately 1200 mAha at 25oC. 
+Some flashlights use lithium AA batteries; a new battery of this type, whose terminals (electrodes) have a potential difference of 1.6 V, can supply an electric charge of about 1200 mAh at a temperature of 25º C.
  
-Note: mAh means milliampire hour. 
+Note: mAh means milliampere-hour.
  
-Consider that the Andeans have a flashlight that uses lithium AA batteries and
-whose light source is a high-luminosity LED. To light that LED there is 
-than connecting it to a voltage source greater than or equal to 3V, but never higher 
-a 4 V. A current of 40 mA is transmitted through the LED on. 
-If the flashlight is at 25°C. 
+Suppose that mountaineers have a flashlight that uses lithium AA batteries and whose light source is a high-brightness LED. To turn that LED on, it must be connected to a voltage source of 3 V or more, but never greater than 4 V. A current of 40 mA flows through the lit LED. If the flashlight is at a temperature of 25º°C.
  
-(a) Determine the minimum number of batteries needed to turn on the LED 
-The light bulb and how they should be connected to each other. 
+a) Determine the minimum number of cells required to turn on the LED
+Of the lantern and the manner in which they must be connected to one another.
  
-(b) Determine the maximum amount of electrical charge they can provide 
-the batteries connected in the way you described in the previous item. 
+b) Determine the maximum amount of electric charge that can be supplied by
+The batteries connected in the manner he described in the previous item.
  
-(c) Calculate the time the flashlight may be on. Suppose that 
-The voltage between the terminals of the batteries is always 1.6V and that 
-The current through the LED is constant. 
+c) Calculate how long the lantern can remain on. Assume that
+The voltage between the terminals of the batteries is always 1.6 V, and the current through the LED is constant.
  
-(d) Determine the amount of lumens (lm) provided by the flashlight, knowing 
-That's 90 liters per watt of power. 
+d) Determine the number of lumens (lm) provided by the flashlight, knowing
+That for each watt of power, 90 lm are obtained.
  
-The C capacity of a battery is defined as the amount of electrical charge that 
-The same can deliver, keeping between their terminals a difference of 
-potential greater than or equal to a given value. 
+The capacity C of a cell is defined as the amount of electric charge that the cell can deliver while maintaining, between its terminals, a potential difference greater than or equal to a specified value.
  
-Consider a flashlight that uses a LiFePO4 battery.
-The ambient temperature at which the flashlight is located is -10°C. 
-In the graph, characteristic curves of the stack of  can be observed.
-LiFePO4.These curves represent the required working voltage versus the
-The battery capacity and correspond to a working current of 40mA. 
+Consider a flashlight that uses a LiFePO4 battery. Suppose the ambient temperature at which the flashlight is located is -10º°C. In the graph, the characteristic curves of the LiFePO4 battery can be observed. These curves represent the required operating voltage versus the battery capacity and correspond to an operating current of 40 mA.
  
-(e) If the working voltage of the LED of the flashlight is 3,25 V, estimate the
-The available battery capacity for the temperature at which it is
-Find the flashlight. 
+e) If the operating voltage of the flashlight LED is 3.25 V, estimate the
+Available battery capacity at the temperature at which the flashlight is at.
  
-(f) Calculate the time the flashlight can remain on if the lamp is
-The ambient temperature does not change. 
+f) Calculate the time for which the lantern can remain on if the ambient temperature does not change.
  
-(g) Estimate the total energy that the battery can provide for the flashlight 
-It's on. 
+g) Estimate the total energy that the battery can supply so that the flashlight stays on.
 
-(h) Repeat items (e), (f) and (g) considering that the ambient temperature 
-es -15ºC. 
+h) Repeat items e), f), and g), assuming that the ambient temperature is -15º°C.
  
  
-0
-200 400 600 800 1000 1200 1400 1600 1800 2000 2200 2400 2600 2800 3000
-1.0
-1.5
-2.0
-2.5
-3.0
-3.5
-4.0
-Discharge curves at different temperatures
-with a discharge rate of 40mA.
+0 200 400 600 800 1000 1200 1400 1600 1800 2000 2200 2400 2600 2800 3000 1.0 1.5 2.0 2.5 3.0 3.5 4.0 Discharge curves at different temperatures with a discharge rate of 40 mA.
  
  
- T= 0ºC
- T= -5ºC
- T= -10ºC
- T= -15ºC
-The following shall be added:
-The following information is provided for the purpose of this Regulation:
+T= 0ºC T= -5ºC T= -10ºC T= -15ºC Voltage (V) Charge capacity (mAh)
 
-Part 3 
-Answer Sheet 
+Part 3 Answer Sheet
  
-(a) The minimum number of batteries is: 
+a) The minimum number of batteries is:
  
-2 series batteries 
- 
- 
-1.5pts 
-(Third part) 
-(b) The maximum amount of electrical charge that can be supplied by the
-Batteries are: 
- 
-The maximum power output of the engine is 1200 mAh.
- 
-1pt 
-(Two pts) 
-(c) Time is: 
- 
-∆t= Qmax
-𝐼
-The power output of the engine is:
-40 𝑚𝐴
-- 30 hours .
+2 batteries in series
  
  
-1.5pts 
-(Third part) 
-(d) The number of lumens (lm) is: 
+1.5pts (3pts)
+b) The maximum amount of electric charge that the  can supply
+batteries is:
  
-The power output is equal to 2 1.6 40 W= 128 mW= 128 90 lm= 11.52 lm 
+𝑄𝑚𝑎𝑥= 1200 𝑚𝐴ℎ
+ 
+1 pt (2 pts)
+c) The time is:
+ 
+∆𝑡= 𝑄𝑚𝑎𝑥 𝐼 = 1200 𝑚𝐴ℎ 40 𝑚𝐴 = 30 ℎ𝑜𝑟𝑎𝑠
  
  
-1pt 
-(Two pts) 
-(e) The available capacity of the battery is: 
+1.5 pts (3 pts)
+d) The number of lumens (lm) is:
  
-The graph shows that at 3.25V and -10oC 
+𝑝𝑜𝑡𝑒𝑛𝑐𝑖𝑎= 𝑉∗𝐼= 2 ∗1.6 ∗40 𝑊= 128 𝑚𝑊= 128 ∗90 𝑙𝑚= 11.52 𝑙𝑚
  
-C = 1050 mAh 
  
-1pt 
-(f) The time is: 
+1 pt (2 pts)
+e) The available capacity of the battery is:
  
-∆𝑡= 𝑪
-I = 1050 mAh
-40 𝑚𝐴
-= 26.25 hours 
+From the graph, it can be observed that with 3.25V and -10ºC
+ 
+𝑪 = 1050 𝑚𝐴ℎ
+ 
+1pt f) Time is:
+ 
+∆𝑡= 𝑪 𝐼= 1050 𝑚𝐴ℎ 40 𝑚𝐴 = 26.25 ℎ𝑜𝑟𝑎𝑠
  
  
  
-1pt 
-(g) The total energy is: 
+1pt g) The total energy is:
  
-∆𝑈= 𝑉∗𝐼∗∆𝑡=  3.25 ∗40 ∗26.25 ∗3600 = 12285 𝐽 
+∆𝑈= 𝑉∗𝐼∗∆𝑡= 3.25 ∗40 ∗26.25 ∗3600 = 12285 𝐽
  
-1pt 
-(h) The available capacity of the battery is: 
+1pt h) The available capacity of the battery is:
  
-C = 400 mAh 
-The time is:
-∆𝑡= 𝑪
-I = 400 mAh
-40 𝑚𝐴
-- That 's 10 hours .
-The total energy is: 
-∆𝑈= 𝑉∗𝐼∗∆𝑡=  3.25 ∗40 ∗10 ∗3600 = 4680 𝐽 
+C = 400 mAh. The time is: ∆t = C / I = 400 mAh / 40 mA = 10 hours. The total energy is: ∆U = V * I * ∆t = 3.25 * 40 * 10 * 3600 = 4680 J.
  
 2pt
 

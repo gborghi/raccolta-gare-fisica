@@ -79,24 +79,8 @@ $$E_1/E_2 = 5/2$$
 
 <div class="qlang-split" data-lang="en"></div>
 
-2. Determine the radius of curvature of the mirror by a maximum of four different procedures, based on the following:
-geometrical and/or optical properties of the spherical mirror itself. It will be positively evaluated
-The number of methods used (not more than four) is significantly different from each other.
-For each method, it also highlights the materials and formulas used, the main sources of error and any
-improvements that could be made to reduce measurement errors.
-Before addressing the following questions, it is useful to read the following theoretical premise.
-It's a premise. If you place the steel ball on the edge of the mirror horizontally and let it go,
-This rolls back and forth several times, almost like it's a pendulum. Theoretically, energy is
-The kinetic energy $E$ of the sphere can be calculated as the sum of the kinetic energy $E_1$ in the oscillating motion of the sphere.
-The mass and kinetic energy $E_2$ in the rotational motion of the sphere around its centre. (In addition to
-The speed $E_1$ depends on the mass of the sphere while $E_2$ depends on the moment of inertia).
-So the total kinetic energy will be
-(1)
-$$E = E_1 + E_2$$
-If the sphere rolls without slipping, and the oscillations are isocrone, it can theoretically be shown that
-The following report shall be provided at each point on the trajectory:
-(2)
-$$E_1/E_2 = 5/2$$
+2. Determine the radius of curvature of the mirror using different methods, at most four, on the basis of the
+Geometric and/or optical-behaviour properties of the spherical mirror itself. The number (not exceeding four) of methods used will be positively assessed, provided that the methods are significantly different from one another. For each method, also highlight the materials and formulas used, the main sources of error, and any possible improvements that could be made to reduce measurement errors. Before addressing the following questions, it is useful to read the following theoretical preamble. Preamble. If you place the steel ball on the edge of the horizontally positioned mirror and let it go, the ball will roll back and forth several times, almost as if it were a pendulum. From a theoretical standpoint, the kinetic energy $E$ of the ball can be calculated as the sum of the kinetic energy $E_1$ associated with the oscillatory motion of the centre of mass and the kinetic energy $E_2$ associated with the rotational motion of the ball about its centre. (Besides depending on velocity, $E_1$ depends on the mass of the ball, whereas $E_2$ depends on the moment of inertia.) Therefore, the total kinetic energy will be (1) $$E = E_1 + E_2$$ If the ball rolls without slipping, and as long as the oscillations are isochronous, it can be demonstrated theoretically that at every point along the trajectory the following relation holds: (2) $$E_1/E_2 = 5/2$$
 
 **Topic:** [[Geometric Optics]], [[Rotational Dynamics]], [[Conservation of Energy]]
 **Metodi:** [[Ray Tracing (metodo)|Ray Tracing]], [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
@@ -159,10 +143,8 @@ diversi? Come spieghi la loro uguaglianza o la loro diversit`a?
 
 <div class="qlang-split" data-lang="en"></div>
 
-4. Compare the period you measured in point 3 above to that of a simple pendulum (determined
-Theoretically, it moves along the same path as the centre of the sphere.
-The two periods are equal or
-Different? How do you explain their equality or their diversity?
+4. Compare the period you measured in the previous point 3 with that of a simple pendulum (determined
+(theoretically) that moves along the same trajectory as the center of the small sphere. Are the two periods equal or different? How do you explain their equality or their difference?
 
 **Topic:** [[Oscillations & Waves]], [[Rotational Dynamics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -287,48 +269,8 @@ Liceo Scientifico “E. Medi” di Senigallia
 
 <div class="qlang-split" data-lang="en"></div>
 
-5. Assuming that the small sphere rolls without slipping, taking into account the Introduction and in particular relations (1) and (2) given therein, find the formula that relates the oscillation period of the small sphere to the radius of curvature of the mirror. Explain your reasoning clearly and concisely. Then determine the radius of curvature of the mirror through the value of the oscillation period of the small sphere already found in point 3.
-Formulas that may be used:
-$$a^2 = R^2 - (R - h)^2 \qquad V = \frac{1}{3}\pi h^2(3R - h) \qquad V = \frac{1}{6}\pi h(3a^2 + h^2)$$ with
-$R$ = radius of curvature of the mirror;
-$a$ = radius of the circle of the base of the mirror;
-$h$ = depth of the mirror (sagitta of the spherical cap);
-$V$ = volume contained in the mirror (spherical segment)
-AIF – Physics Olympiads 2005
-National Competition: EXPERIMENTAL TEST – Senigallia – 7 April 2005
-Materials:
-Read the following list carefully, where you can find useful information.
-• Concave mirror. Mirrors are fragile, but also expensive and therefore limited in number; if the mirror breaks during the test, it will not be `a essere sostituito. Fai attenzione a non lasciarvi cadere sopra la sferetta d’acciaio o altri oggetti. Maneggialo con cautela, lasciandolo il pìu possibile nella base della sua custodia o nel piatto di plastica. Poich ́e in molte occasioni dovrai usare lo specchio in posizione orizzontale, ti conviene dotarlo di tre piccoli sostegni di altezza circa uguale, realizzati con la plastilina che ` available to you; in these cases always place a sheet of paper between the mirror with the modeling clay and the table.
-Do not stick anything on top of the mirror. Do not focus the Sun's rays on the mirror. Do not remove the protective paper of the adhesive on the back of the mirror.
-• perforated straw with screw and nut (to measure the sagitta $h$ of the mirror)
-• graduated cylinder
-• Indelible marker, for any marks on the mirror, on the head of the screw, on the straw; at the end of the test remove with cotton and alcohol all the marker marks you have made.
-• 2 plastic glasses, 1 dispenser for carrying liquids from the service table to your table
-• flashlight with a small rectangle of insulating tape, whose outline can serve as a luminous object
-• paper meter
-• ceiling of the room, which can serve as a screen for collecting images; its distance from the floor will be communicated at the beginning of the test.
-• 50 cm ruler
-• modeling clay to make the supports for the horizontal mirror
-• sheet of paper to place between the modeling clay and the table, to avoid the risk of breaking the mirror when detaching it from the table
-• stopwatch
-• steel ball
-• plastic plate, to rest the mirror on if you pour liquid on it
-• adhesive tape
-On the service table:
-• Retractable metal tape measure
-• scissors
-• 1 1.5-liter bottle of water (refractive index of water $n = 1.33$)
-• 1 1.5-liter bottle of water and colored liquid detergent, to decrease the surface tension of the water, and therefore to avoid the formation of a convex meniscus on the free surface of the water
-• alcohol, absorbent cotton, blotting paper, bucket.
-Material produced by the group
-OLYMPIADS
-PROJECT
-OLYMPIADS PROJECT
-Secretariat of the Italian Physics Olympiads at Liceo Scientifico “U. Morin”
-VENEZIA MESTRE fax: 041.584.1272 e-mail: olifis@libero.it
-AIF – Physics Olympiads 2005
-National Competition: EXPERIMENTAL TEST – Senigallia – April 7, 2005
-Some Physical Constants (Rounded values, with relative error less than $10^{-3}$)
+5. Assuming that the small sphere rolls without slipping, taking into account the Premise and in particular the relationships
+(1) and (2) As stated therein, find the formula relating the period of oscillation of the small sphere to the radius of curvature of the mirror. Explain your reasoning clearly and concisely. Then determine the radius of curvature of the mirror using the value of the period of oscillation of the small sphere already found in point 3. Formulas that may be used: $$a^2 = R^2 - (R - h)^2 \qquad V = \frac{1}{3}\pi h^2(3R - h) \qquad V = \frac{1}{6}\pi h(3a^2 + h^2)$$ with $R$ = radius of curvature of the mirror; $a$ = radius of the base circle of the mirror; $h$ = depth of the mirror (sagitta of the spherical cap); $V$ = volume contained within the mirror (spherical segment). AIF – Physics Olympiad 2005 National Competition: EXPERIMENTAL TEST – Senigallia – 7 April 2005 Materials: Read the following list carefully; you can find useful information there. • Concave mirror. Mirrors are fragile but also expensive and therefore available in limited numbers; if the mirror breaks during the test, it cannot be replaced. Be careful not to let the steel ball or other objects fall onto it. Handle it with care, leaving it as much as possible in the base of its case or on the plastic plate. Since on many occasions you will have to use the mirror in a horizontal position, you had better equip it with three small supports of roughly equal height, made from the plasticine available to you; in such cases, always place a sheet of paper between the mirror with the plasticine and the table. Do not stick anything onto the mirror. Do not focus the Sun's rays on the mirror. Do not remove the protective paper from the adhesive on the back of the mirror. • Perforated straw with a screw and nut (to measure the sagitta $h$ of the mirror) • Graduated cylinder • Indelible marker pen, for any marks on the mirror, on the screw head, or on the straw; at the end of the test, remove all the marker-pen marks you have made using cotton wool and alcohol. • 2 plastic cups, 1 measuring container for transferring liquids from the service table to your table • Flashlight with a small rectangular piece of insulating tape, whose outline can serve as a luminous object • Paper measuring tape • The ceiling of the room, which can serve as a screen for receiving images; its distance from the floor will be communicated at the beginning of the test. • 50 cm ruler • plasticine for making the supports for the horizontal mirror • a sheet of paper to place between the plasticine and the table, so as not to risk breaking the mirror when detaching it from the table • stopwatch • steel ball • plastic plate, to rest the mirror on if you pour liquid onto it • adhesive tape On the service table: • retractable metal tape measure • scissors • 1 bottle of 1.5 litres of water (refractive index of water $n = 1.33$) • 1 bottle of 1.5 litres of water with coloured liquid detergent, to reduce the surface tension of the water and thus prevent the formation of a convex meniscus on the free surface of the water • alcohol, absorbent cotton, absorbent paper, bucket. Material produced by the OLIMPIADI PROGETTO PROGETTO OLIMPIADI group Italian Physics Olympiads Secretariat at the “U. Morin” Scientific Lyceum, VENEZIA MESTRE fax: 041.584.1272 e-mail: olifis@libero.it AIF – Physics Olympiads 2005 National Competition: EXPERIMENTAL TEST – Senigallia – 7 April 2005 Some Physical Constants (Rounded values, with relative error less than $10^{-3}$)
 
 | CONSTANT | SYMBOL | VALUE | UNIT |
 | --- | --- | --- | --- |
@@ -342,12 +284,12 @@ Some Physical Constants (Rounded values, with relative error less than $10^{-3}$
 |  |  | $9.38 \times 10^2$ | $\text{MeV } c^{-2}$ |
 | Planck constant | $h$ | $6.63 \times 10^{-34}$ | J s |
 | Universal gas constant | $R$ | $8.31$ | $\text{J mol}^{-1}\,\text{K}^{-1}$ |
-| Avogadro constant | $N$ | $6.02 \times 10^{23}$ | $\text{mol}^{-1}$ |
+| Avogadro's number | $N$ | $6.02 \times 10^{23}$ | $\text{mol}^{-1}$ |
 | Boltzmann constant | $k$ | $1.381 \times 10^{-23}$ | $\text{J K}^{-1}$ |
 | Faraday constant | $F$ | $9.65 \times 10^4$ | $\text{C mol}^{-1}$ |
 | Stefan–Boltzmann constant | $\sigma$ | $5.67 \times 10^{-8}$ | $\text{W m}^{-2}\,\text{K}^{-4}$ |
 | Gravitational constant | $G$ | $6.67 \times 10^{-11}$ | $\text{m}^3\,\text{kg}^{-1}\,\text{s}^{-2}$ |
-| Average acceleration of gravity | $g$ | $9.81$ | $\text{m s}^{-2}$ |
+| Average acceleration due to gravity | $g$ | $9.81$ | $\text{m s}^{-2}$ |
 | Standard atmospheric pressure | $p_0$ | $1.013 \times 10^5$ | Pa |
 | Standard temperature ($0\ ^\circ\text{C}$) | $T_0$ | $273$ | K |
 | Molar volume of an ideal gas under standard conditions ($p_0, T_0$) | $V_m$ | $2.24 \times 10^{-2}$ | $\text{m}^3\,\text{mol}^{-1}$ |
@@ -360,11 +302,13 @@ Data relating to water
 | Heat of fusion | $\lambda_f$ | $3.34 \times 10^5$ | $\text{J kg}^{-1}$ |
 | Heat of vaporization (at $100\ ^\circ\text{C}$) | $\lambda_v$ | $2.26 \times 10^6$ | $\text{J kg}^{-1}$ |
 
- Zanichelli publisher
+Zanichelli Publishers
 
-The National Competition is made possible with the support of
-Ministry of Education, University and Research
-Municipality of Senigallia
-Scientific High School "E. Medi" of Senigallia
+The National Competition is held with the support of the Ministry of Education, University and Research, Comune di Senigallia, and Liceo Scientifico “E. Medi” in Senigallia.
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1u1PAEObyyAq67f99a4zV1wnEEho15-9y/view)
+**Topic:** [[Oscillations & Waves]], [[Rotational Dynamics]], [[Conservation of Energy]]
+**Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Mirror (object)|Mirror]], [[Sphere (object)|Sphere]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1XWrJE5xCbFbqSAR2l5CECTlTpe2RgeaN/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1u1PAEObyyAq67f99a4zV1wnEEho15-9y/view)

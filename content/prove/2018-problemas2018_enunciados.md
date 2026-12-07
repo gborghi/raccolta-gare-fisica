@@ -9,7 +9,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OEF-Salamanca 2018 Round 1 (Fase Local) — Quesito 1" data-tags="kg/prova,paese/Spain,comp/OEF-Salamanca,object/planet,object/satellite,object/star"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OEF-Salamanca 2018 Round 1 (Fase Local) — Quesito 1" data-tags="kg/prova,paese/Spain,comp/OEF-Salamanca,object/planet,object/satellite,object/star,topic/gravitation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -84,19 +84,19 @@ $$D_{TL} = 3.84 \times 10^8 \text{ m}, \quad D_{TS} = 1.50 \times 10^{11} \text{
 
 <div class="qlang-split" data-lang="en"></div>
 
-The source of the tidal force  (4 points)
+**The Origin of Tidal Force** (4 points)
 
-The origin of tides is that the Earth is an extensive body and the gravitational field produced by the Moon or the Sun is not uniform at all points, as some are closer and others are further away from such celestial bodies.
+The origin of tides is due to the fact that the Earth is an extended body and that the gravitational field produced by the Moon or the Sun is not uniform at all points, since some points are closer to these celestial bodies and others are farther away.
 
-The tidal force on an object of mass $m$ at a given position on the Earth's surface is defined as the difference between the force of attraction that another celestial body exerts on it at that position, and the force of attraction that would exert on such an object if it were at the center of the Earth.
+The tidal force on an object of mass $m$ at a given location on the Earth's surface is defined as the difference between the attractive force that another celestial body exerts on the object at that location and the attractive force that the same celestial body would exert on the object if it were at the center of the Earth.
 
-For the EarthMoon system, consider the Earth (radio $R_T$ and mass $M_T$) and the Moon (radio $R_L$ and mass $M_L$) motionless and not rotating in space, their centers being separated by a distance $D_{TL}$.
+For the Earth–Moon system, let us consider the Earth (radius $R_T$ and mass $M_T$) and the Moon (radius $R_L$ and mass $M_L$) as stationary and non-rotating in space, with their centers separated by a distance $D_{TL}$.
 
-**a)** Draw the tidal force caused by the Moon at the points $P$, $Q$ and $S$ indicating its direction and direction.
+**a)** Draw the tidal force exerted by the Moon at points $P$, $Q$, and $S$, indicating its direction and sense.
 
-**b)** Given that $D_{TL} \gg R_T$, obtain an approximate expression for the value of the tidal force in the three points of subparagraph (a).
+**b)** Taking $D_{TL} \gg R_T$ into account, obtain an approximate expression for the value of the tidal force at the three points in section a).
 
-**c)** Write the expression similar to that of the previous paragraph for the tidal force caused by the Sun at the point $P$ of the Earth, taking into account that the distance from the Earth to the Sun is $D_{TS} \gg R_T$.
+**c)** Write the expression analogous to that in the previous subsection for the tidal force exerted by the Sun at point $P$ on Earth, taking into account that the distance from Earth to the Sun is $D_{TS} \gg R_T$.
 
 From now on, use the following numerical values:
 
@@ -104,11 +104,11 @@ $$R_T = 6.37 \times 10^6 \text{ m}, \quad M_T = 5.98 \times 10^{24} \text{ kg}, 
 
 $$D_{TL} = 3.84 \times 10^8 \text{ m}, \quad D_{TS} = 1.50 \times 10^{11} \text{ m}$$
 
-**d)** For $P$, calculate the ratio of the tidal forces obtained in paragraphs (b) and (c). What conclusion do you draw?
+**d)** For point $P$, calculate the quotient of the tidal forces obtained in sections b) and c). What conclusion do you reach?
 
-**e)** For $P$, calculate the ratio between the tidal force obtained in paragraph (b) and the gravitational force exerted by the Earth on a mass $m$ situated on its surface. What conclusion do you draw?
+**e)** For point $P$, calculate the quotient of the tidal force obtained in part b) and the attractive force exerted by the Earth on a mass $m$ located on its surface. What conclusion do you draw?
 
-**f)** Draw the net tidal force in points 1 and 2 for the EarthSolLunar system with the information obtained in the preceding paragraphs, indicating its direction and direction. Which of the two points will have the greatest magnitude?
+**f)** Using the information obtained in the previous sections, draw the net tidal force at points 1 and 2 for the Earth–Sun–Moon system, indicating its direction and sense. At which of the two points will it have the greater magnitude?
 
 **Topic:** [[Gravitation]], [[Newtonian Mechanics]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -118,7 +118,7 @@ $$D_{TL} = 3.84 \times 10^8 \text{ m}, \quad D_{TS} = 1.50 \times 10^{11} \text{
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OEF-Salamanca 2018 Round 1 (Fase Local) — Quesito 2" data-tags="kg/prova,paese/Spain,comp/OEF-Salamanca,object/point-charge"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OEF-Salamanca 2018 Round 1 (Fase Local) — Quesito 2" data-tags="kg/prova,paese/Spain,comp/OEF-Salamanca,object/point-charge,topic/electrostatics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -209,7 +209,7 @@ Another particle with the same mass but with an unknown charge enters the electr
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OEF-Salamanca 2018 Round 1 (Fase Local) — Quesito 3" data-tags="kg/prova,paese/Spain,comp/OEF-Salamanca,object/pipe-tube"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OEF-Salamanca 2018 Round 1 (Fase Local) — Quesito 3" data-tags="kg/prova,paese/Spain,comp/OEF-Salamanca,object/pipe-tube,topic/fluid-mechanics,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -242,7 +242,7 @@ En un experimento se pretende determinar la tensión superficial de un líquido 
 **Topic:** [[Fluid Mechanics]], [[Elasticity & Materials]]
 **Metodi:** [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]], [[Curve Fitting (metodo)|Curve Fitting]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Error Propagation (competenza)|Error Propagation]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/12LDhUrzCejuv_-kaFwXjvmmleoCiHoJi/view)
 
 
@@ -275,31 +275,37 @@ In un esperimento si intende determinare la tensione superficiale di un liquido 
 **Topic:** [[Fluid Mechanics]], [[Elasticity & Materials]]
 **Metodi:** [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]], [[Curve Fitting (metodo)|Curve Fitting]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Error Propagation (competenza)|Error Propagation]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/12LDhUrzCejuv_-kaFwXjvmmleoCiHoJi/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Determination of the surface tension of a liquid** (2 points)
+**Determination of the Surface Tension of a Liquid** (2 points)
 
-Capillarity is a physical phenomenon in which liquids rise through very narrow tubes. It occurs because the attractive force between molecules of the liquid is less than the adhesive force between the liquid and the inner surface of the tube. When a glass capillary tube of radius $r$ is inserted into a liquid of density $\rho$ that "wets" it, the liquid rises inside the tube to a height $h$, thereby verifying the so-called **Jurin's Law**:
+Capillarity is a physical phenomenon in which liquids rise through very narrow tubes. This is because the attractive force between the molecules of the liquid is weaker than the adhesive force between the liquid and the inner surface of the tube. When a glass capillary tube of radius $r$ is inserted into a liquid of density $\rho$ that "wets" it, the liquid is observed to rise up the tube to a height $h$, confirming the so-called **Jurin's Law**:
 
 $$h = \frac{2\gamma}{\rho r g}$$
 
 where $\gamma$ is the surface tension of the liquid and $g$ is the acceleration due to gravity.
 
-In an experiment, it is intended to determine the surface tension of a liquid with density $\rho = 0.79 \ \text{g/cm}^3$. Pairs of values $(h, r)$ are taken:
+In an experiment, the aim is to determine the surface tension of a liquid with density $\rho = 0.79 \ \text{g/cm}^3$. Pairs of values $(h, r)$ are taken:
 
 | $r$ (mm) | 0.60 | 0.65 | 0.75 | 1.00 | 1.25 | 1.50 | 2.10 |
 |----------|------|------|------|------|------|------|------|
 | $h$ (mm) | 10.4 | 9.22 | 8.03 | 6.00 | 4.62 | 3.81 | 3.01 |
 
-**Questions:**
+**Issues:**
 
-**a)** Based on $r$, redefine a variable $z$ such that $h$ depends linearly on it. Construct the corresponding table $(h, z)$.
+**a)** Starting from $r$, redefine a variable $z$ so that $h$ depends linearly on it. Construct the corresponding table $(h, z)$.
 
-**b)** Perform a graphical analysis of the obtained data and determine the regression line of $h$ versus $z$.
+**b)** Perform a graphical analysis of the data obtained and obtain the regression line of $h$ versus $z$.
 
-**c)** Compare the equation of the regression line with Jurin's Law expression. Determine the value of surface tension $\gamma$, including its error margins. Express the results in SI units.
+**c)** Compare the equation of the regression line with the expression of Jurin's Law. Determine the value of the surface tension $\gamma$, along with its error margins. Express the results in SI units.
 
-**d)** Using the values obtained from the fit, predict the height value for a capillary of radius $r = 1.11 \ \text{mm}$.
+**d)** Using the values obtained from the fit, predict the height value for a capillary with radius $r = 1.11 \ \text{mm}$.
+
+**Topic:** [[Fluid Mechanics]], [[Elasticity & Materials]]
+**Metodi:** [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]], [[Curve Fitting (metodo)|Curve Fitting]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Error Propagation (competenza)|Error Propagation]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/12LDhUrzCejuv_-kaFwXjvmmleoCiHoJi/view)

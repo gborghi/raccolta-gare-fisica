@@ -9,7 +9,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2015 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/battery,object/resistor"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2015 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/battery,object/resistor,topic/thermodynamics,topic/circuits,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -134,57 +134,57 @@ calcule el valor de la emisividad del filamento de wolframio, $\varepsilon$. (1 
 
 <div class="qlang-split" data-lang="it"></div>
 
-La prova sperimentale. Radiamento di una lampada di incandescenza
+**Prova sperimentale. Radiazione di una lampada a incandescenza**
 
-### Obiettivo
+### OBIETTIVO
 
-Si studierà sperimentalmente la radiazione emessa dal filamento di una lampada incandescente e la sua dipendenza dalla temperatura.
+Se si va a studiare sperimentalmente la radiazione emessa dal filamento di una lampada a incandescenza e la sua dipendenza dalla temperatura.
 
-# # # MATERIALI
+### MATERIALI
 
-- Una piccola lampada incandescente.
-- Pietra a 9 V.
-- Portable.
-- Potenziometro multi-rotto $1\ \mathrm{k\Omega}$.
-- resistenza di protezione $22\ \Omega$.
-- Una targa di prova.
-- Due pollimetri, DVM890L e DT9201A, con sonde e quattro pinze (coccodrilli).
-- Cable di connessione.
-- Scratch.
-- Manuali dei pollimetri.
+- Piccola lampada a incandescenza.
+- Pila da 9 V.
+- Portapile.
+- Potenziometro a più giri di $1\ \mathrm{k\Omega}$.
+- Resistenza di protezione di $22\ \Omega$.
+- Piastra di prova.
+- Due multimetri, DVM890L e DT9201A, con sonde e quattro pinze (a coccodrillo).
+- Cavi per il collegamento.
+- Cacciavite.
+- Manuali dei polimetri.
 
-### Modello teorico
+### MODELLO TEORICO
 
-**Potenza e temperatura di irradiazione.**
+**Potenza irraggiata e temperatura.**
 
-I corpi possono trasferire energia ad altri corpi che si trovano a diverse temperature attraverso tre vie: conduzione, convezione e radiazione. La radiazione è costituita da onde elettromagnetiche, con una distribuzione spettrale che dipende dalla temperatura.
+I corpi possono trasferire energia ad altri corpi che si trovano a una temperatura diversa tramite tre vie: conduzione, convezione e radiazione. La radiazione è costituita da onde elettromagnetiche, con una distribuzione spettrale che dipende dalla temperatura.
 
-Considerate una lampada convenzionale attraverso la quale circola un crescente corrente elettrica, in modo che la temperatura del suo filamento di wolframio aumenta gradualmente dalla temperatura ambiente fino alla fiammazione. A basse temperature la perdita di energia della lampada si verifica principalmente per conduzione e convezione. Tuttavia, a temperature elevate la dissipazione di energia da radiazioni è dominante e le perdite da condotta e convezione possono essere trascurate. In questo problema sperimentale, supponiamo di trovarci in questo ultimo caso.
+Consideriamo una lampadina convenzionale attraversata da una corrente elettrica crescente, cosicché la temperatura del suo filamento di tungsteno aumenti gradualmente a partire dalla temperatura ambiente, fino a raggiungere l'incandescenza. A basse temperature, la perdita di energia della lampadina avviene principalmente per conduzione e convezione. Tuttavia, a temperature elevate, la dissipazione di energia per irraggiamento è quella dominante e si possono trascurare le perdite per conduzione e convezione. In questo problema sperimentale supporremo di trovarci in quest'ultimo caso.
 
-Supponiamo che la potenza della radiazione emessa dal filamento caldo, $P$, sia proporzionale alla potenza $n$-esima della temperatura assoluta $T$:
+Supporremo che la potenza della radiazione emessa dal filamento caldo, $P$, sia proporzionale alla potenza $n$-esima della temperatura assoluta $T$:
 
 $$P = a\, T^n \quad (1)$$
 
-dove $n$ è un numero intero. La costante $a$ può essere fatturata in
+dove si suppone che $n$ sia un numero intero. La costante $a$ può essere scomposta in fattori nella forma
 
 $$a = \varepsilon\,\sigma\, S \quad (2)$$
 
-dove $S$ è l'area della superficie emissione, $\sigma$ è una costante chiamata di Stefan-Boltzmann, e $\varepsilon$ è un coefficiente dimensionale caratteristico di ogni corpo, noto come emisività.
+dove $S$ è l'area della superficie emettente, $\sigma$ è una costante detta di Stefan-Boltzmann, e $\varepsilon$ è un coefficiente adimensionale caratteristico di ogni corpo, noto come «emissività».
 
 Gli obiettivi concreti del nostro problema sperimentale sono:
 
 - **A.** Determinare il valore di $n$.
-- **B.** Ottenere il valore di emissività del filamento di una lampada, $\varepsilon$.
+- **B.** Ottenere il valore dell'emissività del filamento di una lampadina, $\varepsilon$.
 
 ---
 
 **Resistenza elettrica e temperatura.**
 
-La resistenza elettrica, $R$, di un filamento di wolframio aumenta con la temperatura, $T$. Uno studio sperimentale consente di regolare la dipendenza tra queste variabili al seguente rapporto empirico:
+La resistenza elettrica, $R$, di un filamento di tungsteno aumenta con la temperatura, $T$. Uno studio sperimentale consente di adattare la dipendenza tra queste variabili alla seguente relazione empirica:
 
 $$\frac{R}{R_0} = \left(\frac{T}{T_0}\right)^{0{,}83} \quad (3)$$
 
-dove $R_0$ e $T_0$ sono valori a temperatura ambiente.
+dove $R_0$ e $T_0$ sono i valori a temperatura ambiente.
 
 ---
 
@@ -194,27 +194,27 @@ La potenza elettrica fornita al filamento è
 
 $$P = V\,I \quad (4)$$
 
-dove $V$ è la differenza di potenziale tra i terminali del filamento e $I$ l'intensità che circola attraverso di esso. Come già detto, nelle nostre condizioni di lavoro (filamento incandescente), supponiamo che l'energia elettrica fornita si trasformi interamente in energia di radiazione.
+dove $V$ è la differenza di potenziale tra i terminali del filamento e $I$ è l'intensità che vi circola. Come già indicato, nelle nostre condizioni di funzionamento (filamento incandescente), supporremo che l'energia elettrica fornita si trasformi interamente in energia di radiazione.
 
-### PROCEDURA E METTE
+### PROCEDIMENTO SPERIMENTALE E MISURE
 
-1. Misura la resistenza del filamento della lampada, $R_0$, a temperatura ambiente. Utilizzare il polimetro DT9201A e le sonde con pinze di coccodrillo. Vi verrà indicato il valore della temperatura $T_0$ in classe. Se il valore di $R_0$ non è compreso tra $10$ e $15\ \Omega$, comunicarlo a un responsabile della prova.
+1. Misuri la resistenza del filamento della lampadina, $R_0$, a temperatura ambiente. A tale scopo, utilizzi il multimetro DT9201A e le sonde con pinze a coccodrillo. Il valore della temperatura $T_0$ le sarà indicato in aula. Se il valore di $R_0$ non è compreso tra $10$ e $15\ \Omega$, ne informi un responsabile della prova.
 
-2. Nel piccolo potenziometro che userai (figura 1) la lamina centrale corrisponde al cursore che si muove girando lo scheggiale della faccia superiore, e le lamine laterali alle estremità della resistenza $1\ \mathrm{k\Omega}$. Utilizzare il screwdriver per inizialmente mettere il cursore in, circa, il centro del suo percorso, cioè la resistenza tra le lamelle 1 e 2 (o 2 e 3) è di alcuni $500\ \Omega$.
+2. Nel piccolo potenziometro che utilizzerà (figura 1), il terminale centrale corrisponde al cursore che si sposta girando la vite sulla faccia superiore, mentre i terminali laterali corrispondono alle estremità della resistenza di $1\ \mathrm{k\Omega}$. Utilizzi il cacciavite per posizionare inizialmente il cursore all'incirca al centro della sua corsa, cioè affinché la resistenza tra i terminali 1 e 2 (o 2 e 3) sia di circa $500\ \Omega$.
 
-3. Leggi attentamente l'ANEXO, con le istruzioni per l'uso della scheda di prova. Poi montare sulla scheda il circuito di figura 2, ma non ancora collegare la pila al portapiede. Attenzione che le lampadine del potenziometro o della lampada non si pieghino quando vengono inserite nella targa.
+3. Leggi attentamente l'ALLEGATO, che contiene le istruzioni per l'uso della scheda di prova. Successivamente, monta sulla scheda il circuito della figura 2, ma non collegare ancora la pila al portapila. Fai attenzione a non piegare i terminali del potenziometro o della lampadina quando li inserisci nella scheda.
 
-4. Aggiusta il miliamperietro sulla scala di 200 mA e il voltimetro su quella di 20 V.
+4. Impostare il milliamperometro sulla scala da 200 mA e il voltmetro su quella da 20 V.
 
-5. Controlla il montaggio e assicurati che le connessioni sulla scheda siano corrette. Quindi collegate la pila e verificate che i polimeri indicino tensione e corrente non nulli, e che girando lo schino del potenziometro cambiano tensione, corrente e intensità luminosa della lampadina.
+5. Rivedere il montaggio e assicurarsi che le connessioni sulla scheda siano corrette. Collegare quindi la batteria e verificare che i multimetri indichino tensione e corrente non nulle, e che, ruotando la vite del potenziometro, cambino la tensione, la corrente e l'intensità luminosa della lampadina.
 
-6. Aggiusta il potenziometro fino a quando la tensione della lampada è circa $V = 1{,}5\ \mathrm{V}$. Dopo aver atteso qualche secondo fino a quando le letture dei polimeri si stabilizzeranno, annotare i valori $V$ e $I$. Per valori crescenti di $V$, fino a circa $V_{\max} = 5{,}0\ \mathrm{V}$, misurare una serie di coppie di valori di $V$ e $I$.[^1] Evita che venga accidentalmente superata una differenza di potenziale di $6\ \mathrm{V}$, che è la massima che il filamento può supportare senza fondere.
+6. Regoli il potenziometro finché la tensione sulla lampadina non sia, approssimativamente, $V = 1{,}5\ \mathrm{V}$. Dopo aver atteso qualche secondo affinché le letture dei multimetri si stabilizzino, annoti i valori di $V$ e $I$. Per valori crescenti di $V$, fino ad approssimativamente $V_{\max} = 5{,}0\ \mathrm{V}$, misuri una serie di coppie di valori di $V$ e $I$.[^1] Eviti che, accidentalmente, venga superata una differenza di potenziale di $6\ \mathrm{V}$, che è la massima che il filamento può sopportare senza fondere.
 
-7. Presente in una tabella come la seguente:
-- a) I valori di $V$ e $I$ ottenuti sperimentalmente. (4 p.)
-- b) I successivi valori della resistenza $R$ del filamento, ottenuti utilizzando la legge di Ohm. (1 p.)
-- c) Valori delle temperature $T$ del filamento, calcolati con l'espressione (3). (1 p.)
-- d) Potenza fornita al filamento in ogni caso, tenendo conto (4). (1 p.)
+7. Presente in una tabella come quella mostrata qui sotto:
+- a) I valori di $V$ e $I$ che ha ottenuto sperimentalmente. (4 p.)
+- b) I valori successivi della resistenza $R$ del filamento, ottenuti utilizzando la legge di Ohm. (1 p.)
+- c) I valori delle corrispondenti temperature $T$ del filamento, calcolati con l'espressione (3). (1 p.)
+- d) La potenza fornita al filamento in ciascun caso, tenendo conto di (4). (1 p.)
 
 | $V\ (\mathrm{V})$ | $I\ (\mathrm{A})$ | $R\ (\Omega)$ | $T\ (\mathrm{K})$ | $P\ (\mathrm{W})$ |
 |:-----------------:|:-----------------:|:-------------:|:-----------------:|:-----------------:|
@@ -222,27 +222,27 @@ dove $V$ è la differenza di potenziale tra i terminali del filamento e $I$ l'in
 |                   |                   |               |                   |                   |
 |                   |                   |               |                   |                   |
 
-8. Trasforma l'espressione (1) per ottenere una dipendenza lineare tra una funzione di $P$ e una funzione di $T$. Nota in due colonne della tabella precedente i valori di queste funzioni di $P$ e $T$. (1 p.)
+8. Trasformi l'espressione (1) per ottenere una dipendenza lineare tra una funzione di $P$ e una funzione di $T$. Indichi, in due colonne della tabella precedente, i valori di queste funzioni di $P$ e $T$. (1 p.)
 
-9. Rappresenta graficamente sul cartace mm i punti corrispondenti a questa dipendenza lineare. (2 p.)
+9. Rappresenti graficamente sul foglio millimetrato i punti corrispondenti a questa dipendenza lineare. (2 punti)
 
-10. Determina la pendice, $p$, della retta che si adatta meglio a tali punti e deduci il valore dell'intero esponente $n$ dell'equazione (1). (2 p.)
+10. Determina la pendenza, $p$, della retta che meglio si adatta a quei punti e ricava il valore dell'esponente intero $n$ dell'equazione (1). (2 p.)
 
-11. Con il conosciuto esponente $n$, determina il valore della costante $a$ dell'equazione (1). (4 p.)
+11. Noto l'esponente $n$, determini il valore della costante $a$ dell'equazione (1). (4 p.)
 
 12. Sapendo che, in unità del SI,
 
 $$\sigma = 5{,}67 \times 10^{-8}\ \mathrm{W\,m^{-2}\,K^{-4}}$$
 
-e che l'area della superficie emissione è
+e che l'area della superficie emittente è
 
 $$S = (9{,}1 \pm 0{,}7)\times 10^{-7}\ \mathrm{m^2}$$
 
-Calcolare il valore di emissività del filamento di wolframio, $\varepsilon$. (1 p.)
+Calcoli il valore dell'emissività del filamento di tungsteno, $\varepsilon$. (1 p.)
 
-13. Calcolare l'incertezza di $\varepsilon$. Supponiamo che la principale fonte di errore in questo esperimento sia l'incertezza della superficie emittente, data nel paragrafo precedente. (3 p.)
+13. Effettui una stima dell'incertezza di $\varepsilon$. Si supponga che la principale fonte di errore in questo esperimento sia l'incertezza della superficie emettente, indicata nella sezione precedente. (3 p.)
 
-[^1]: Per non prolungare troppo il tempo di misurazione, basta misurare circa dieci coppie di valori.
+[^1]: Per non prolungare eccessivamente il tempo di misurazione, è sufficiente misurare una decina di coppie di valori.
 
 **Topic:** [[Thermodynamics]], [[Circuits]], [[Modern-Quantum Physics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Physical Modeling (metodo)|Physical Modeling]], [[Error Propagation (metodo)|Error Propagation]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
@@ -252,87 +252,87 @@ Calcolare il valore di emissività del filamento di wolframio, $\varepsilon$. (1
 
 <div class="qlang-split" data-lang="en"></div>
 
-The test is carried out in a laboratory. Radiation from a flashing lamp
+Experimental test. Radiation from an incandescent lamp
 
-### Objective
+### OBJECTIVE
 
-The radiation emitted by the filament of an incandescent lamp and its dependence on temperature will be experimentally studied.
+The radiation emitted by the filament of an incandescent lamp and its dependence on temperature will be studied experimentally.
 
-### Materials
+### MATERIALS
 
-- It's a small incandescent lamp.
-- Nine-volt battery .
-- It's a handheld.
-- Multi-rotation power meter of $1\ \mathrm{k\Omega}$.
+- Small incandescent lamp.
+- 9 V battery.
+- Battery holder.
+- Multi-turn potentiometer of $1\ \mathrm{k\Omega}$.
 - Protective resistance of $22\ \Omega$.
-- It's a test plate.
-- Two polymers, DVM890L and DT9201A, with probes and four clamps (crocodiles).
-- Cable for connection.
-- It's a screwdriver.
-- The polymers manuals.
+- Test board.
+- Two multimeters, DVM890L and DT9201A, with probes and four clips (alligator clips).
+- Connection cables.
+- Screwdriver.
+- Multiparameter meter manuals.
 
-### Theoretical model
+### THEORETICAL MODEL
 
-**Radiated power and temperature.**
+Radiated power and temperature.
 
-Bodies can transfer energy to other bodies at different temperatures through three pathways: conduction, convection, and radiation. Radiation is composed of electromagnetic waves, with a spectral distribution that depends on temperature.
+Bodies can transfer energy to other bodies at different temperatures through three pathways: conduction, convection, and radiation. Radiation consists of electromagnetic waves with a spectral distribution that depends on temperature.
 
-Consider a conventional bulb through which an increasing electric current circulates, so that the temperature of its tungsten filament gradually increases from room temperature to incandescent. At low temperatures the loss of energy from the bulb is mainly due to conduction and convection. However, at high temperatures radiation dissipation is dominant and conduction and convection losses can be neglected. In this experimental problem we're going to assume that we're in this last case.
+Let us consider a conventional light bulb through which an increasing electric current flows, so that the temperature of its tungsten filament gradually rises from ambient temperature until it reaches incandescence. At low temperatures, the bulb's energy loss occurs mainly through conduction and convection. However, at high temperatures, energy dissipation by radiation is dominant, and the losses due to conduction and convection can be neglected. In this experimental problem, we will assume that we are in this latter case.
 
-Assume that the radiation output of the hot filament, $P$, is proportional to the $n$-th power of the absolute temperature $T$:
+We will assume that the power of the radiation emitted by the hot filament, $P$, is proportional to the $n$-th power of the absolute temperature $T$:
 
 $$P = a\, T^n \quad (1)$$
 
-where $n$ is assumed to be an integer. The $a$ constant can be factored into the form
+where $n$ is assumed to be an integer. The constant $a$ can be factored in the form
 
 $$a = \varepsilon\,\sigma\, S \quad (2)$$
 
-where $S$ is the area of the emitting surface, $\sigma$ is a Stefan-Boltzmann constant, and $\varepsilon$ is a characteristic dimensional coefficient of each body, known as emissivity.
+where $S$ is the area of the emitting surface, $\sigma$ is a constant called the Stefan-Boltzmann constant, and $\varepsilon$ is a dimensionless coefficient characteristic of each body, known as "emissivity".
 
 The specific objectives of our experimental problem are:
 
 - **A.** Determine the value of $n$.
-- **B.** Obtain the emissivity value of a filament of a bulb, $\varepsilon$.
+- **B.** Obtain the emissivity value of a light bulb filament, $\varepsilon$.
 
 ---
 
-The following conditions shall apply:
+Electrical resistance and temperature.
 
-The electrical resistance, $R$, of a tungsten filament increases with temperature, $T$. An experimental study allows the dependence between these variables to be adjusted to the following empirical relationship:
+The electrical resistance, $R$, of a tungsten filament increases with temperature, $T$. An experimental study makes it possible to fit the relationship between these variables to the following empirical relation:
 
 $$\frac{R}{R_0} = \left(\frac{T}{T_0}\right)^{0{,}83} \quad (3)$$
 
-where $R_0$ and $T_0$ are the ambient temperature values.
+where $R_0$ and $T_0$ are the values at room temperature.
 
 ---
 
-The following is the list of the following:
+**Electric power.**
 
 The electrical power supplied to the filament is
 
 $$P = V\,I \quad (4)$$
 
-where $V$ is the potential difference between the filament terminals and $I$ the intensity circulating through it. As already mentioned, in our working conditions (incandescent filament), we will assume that the electrical energy supplied is completely converted into radiation energy.
+where $V$ is the potential difference between the terminals of the filament and $I$ is the current flowing through it. As already indicated, under our operating conditions (incandescent filament), we will assume that the electrical energy supplied is entirely converted into radiant energy.
 
-### Experimental and measurement procedure
+### Experimental Procedure and Measurements
 
-1. Measure the resistance of the filament of the bulb, $R_0$, at room temperature. Use the DT9201A polymer and the crocodile-clamp probes. The temperature $T_0$ in the classroom will be given. If the value of $R_0$ is not between $10$ and $15\ \Omega$, please notify a test authority.
+1. Measure the resistance of the light bulb filament, $R_0$, at room temperature. To do this, use the DT9201A multimeter and the probes with alligator clips. The value of the temperature $T_0$ will be indicated to you in the classroom. If the value of $R_0$ is not between $10$ and $15\ \Omega$, report it to a person responsible for the test.
 
-2. In the small potentiometer you are going to use (Figure 1) the center pad corresponds to the cursor that moves when the upper face screw is turned, and the side pads to the ends of the resistance $1\ \mathrm{k\Omega}$. Use the screwdriver to initially place the cursor at approximately the centre of its path, i.e. the resistance between the 1 and 2 (or 2 and 3) pads is $500\ \Omega$.
+2. In the small potentiometer you will use (Figure 1), the center pin corresponds to the wiper that moves when the screw on the top face is turned, and the side pins correspond to the ends of the $1\ \mathrm{k\Omega}$ resistor. Use the screwdriver to initially set the wiper at approximately the center of its travel—that is, the resistance between pins 1 and 2 (or 2 and 3) should be around $500\ \Omega$.
 
-3. Read the ANNEX carefully, with the instructions for use of the test plate. Then mount the circuit in Figure 2 on the board, but do not yet connect the battery to the portable battery. Be careful that the patches of the potentiometer or bulb do not bend when inserted into the plate.
+3. Read the ANNEX carefully; it contains the instructions for using the test board. Next, assemble the circuit shown in Figure 2 on the board, but do not yet connect the battery to the battery holder. Be careful that the leads of the potentiometer or the light bulb do not bend when you insert them into the board.
 
-4. Adjust the millimeter on the 200 mA scale and the voltmeter on the 20 V scale.
+4. Set the milliammeter to the 200 mA range and the voltmeter to the 20 V range.
 
-5. Check the assembly and make sure the connections on the board are correct. Then connect the battery and check that the polymers indicate non-zero voltage and current, and that when the screw of the potentiometer is rotated, the voltage, current and light intensity of the bulb are changed.
+5. Review the assembly and make sure the connections on the board are correct. Then connect the battery and check that the multimeters indicate non-zero voltage and current, and that when the potentiometer screw is turned, the voltage, the current, and the light intensity of the bulb change.
 
-6. Adjust the potentiometer until the voltage in the bulb is approximately $V = 1{,}5\ \mathrm{V}$. After waiting a few seconds for the readings of the polymers to stabilize, write down the values of $V$ and $I$. For increasing values of $V$, up to approximately $V_{\max} = 5{,}0\ \mathrm{V}$, measure a series of value pairs of $V$ and $I$.[^1] Avoid accidentally exceeding a potential difference of $6\ \mathrm{V}$, which is the maximum that the filament can withstand without melting.
+6. Adjust the potentiometer until the voltage across the bulb is approximately $V = 1{,}5\ \mathrm{V}$. After waiting a few seconds for the multimeter readings to stabilize, record the values of $V$ and $I$. For increasing values of $V$, up to approximately $V_{\max} = 5{,}0\ \mathrm{V}$, measure a series of pairs of values of $V$ and $I$.[^1] Prevent the potential difference from accidentally exceeding $6\ \mathrm{V}$, which is the maximum potential difference the filament can withstand without melting.
 
 7. Present in a table like the one shown below:
-- (a) The values of $V$ and $I$ obtained experimentally. (4 p.)
-- (b) The successive values of the filament resistance $R$ obtained using Ohm's law. (1 p.)
-- (c) The values of the corresponding filament temperatures $T$, calculated by the expression (3). (1 p.)
-- (d) The power supplied to the filament in each case, taking into account (4). (1 p.)
+- a) The values of $V$ and $I$ that you obtained experimentally. (4 pts.)
+- b) The successive values of the resistance $R$ of the filament, obtained using Ohm's law. (1 pt.)
+- c) The values of the corresponding filament temperatures $T$, calculated using expression (3). (1 pt.)
+- d) The power supplied to the filament in each case, taking (4) into account. (1 pt.)
 
 | $V\ (\mathrm{V})$ | $I\ (\mathrm{A})$ | $R\ (\Omega)$ | $T\ (\mathrm{K})$ | $P\ (\mathrm{W})$ |
 |:-----------------:|:-----------------:|:-------------:|:-----------------:|:-----------------:|
@@ -340,27 +340,27 @@ where $V$ is the potential difference between the filament terminals and $I$ the
 |                   |                   |               |                   |                   |
 |                   |                   |               |                   |                   |
 
-8. Transform expression (1) to obtain a linear dependence between a function of $P$ and a function of $T$. Note in two columns of the table above the values of these functions $P$ and $T$. (1 p.)
+8. Transform expression (1) to obtain a linear dependence between a function of $P$ and a function of $T$. Record the values of these functions of $P$ and $T$ in two columns of the table above. (1 pt.)
 
-9. Graphically represent the points corresponding to this linear dependence on the millimeter paper. (2 p.)
+9. Graphically represent on the graph paper the points corresponding to this linear relationship. (2 pts.)
 
-10. Determine the slope, $p$, of the straight line that best fits those points and deduce the value of the whole exponent $n$ of equation (1). (2 p.)
+10. Determine the slope, $p$, of the straight line that best fits those points, and deduce the value of the integer exponent $n$ in equation (1). (2 pts.)
 
-11. If the exponent $n$ is known, determine the value of the constant $a$ of equation (1). (4 p.)
+11. Given the exponent $n$, determine the value of the constant $a$ in equation (1). (4 pts.)
 
 12. Knowing that, in SI units,
 
 $$\sigma = 5{,}67 \times 10^{-8}\ \mathrm{W\,m^{-2}\,K^{-4}}$$
 
-and that the area of the emission surface is
+and that the area of the emitting surface is
 
 $$S = (9{,}1 \pm 0{,}7)\times 10^{-7}\ \mathrm{m^2}$$
 
-calculate the emissivity value of the tungsten filament, $\varepsilon$. (1 p.)
+Calculate the value of the emissivity of the tungsten filament, $\varepsilon$. (1 pt.)
 
-13. Estimate the uncertainty of $\varepsilon$. Suppose the main source of error in this experiment is the uncertainty of the emission surface given in the previous section. (3 p.)
+13. Estimate the uncertainty of $\varepsilon$. Assume that the main source of error in this experiment is the uncertainty of the emitting surface given in the previous section. (3 pts.)
 
-[^1]: To avoid prolonging the measurement time excessively, it is sufficient to measure about ten value pairs.
+[^1]: To avoid prolonging the measurement time excessively, it is sufficient to measure about ten pairs of values.
 
 **Topic:** [[Thermodynamics]], [[Circuits]], [[Modern-Quantum Physics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Physical Modeling (metodo)|Physical Modeling]], [[Error Propagation (metodo)|Error Propagation]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]

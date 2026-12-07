@@ -5,12 +5,10 @@ concept_id: topic_electromagnetism
 tags:
   - graph/topic
 ---
-<img class="concept-icon" src="../static/concept-icons/electromagnetism.svg" alt="" loading="lazy">
 
 
-
-*Topic* — **525** problemi/quesiti.
+*Topic* — **523** problemi/quesiti.
 
 ## Problemi e quesiti
 
-<div class="paged-list" data-src="cl/149.json" data-count="522"></div>
+<div class="paged-list" data-src="cl/151.json" data-count="520"></div>

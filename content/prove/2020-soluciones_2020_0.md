@@ -10,6 +10,10 @@ pdf: gare di altri paesi/Spagna/Samanca-locali/2020 soluciones_2020_0.pdf
 cluster: Meccanica
 n_problemi: '3'
 tags:
+  - topic/gravitation
+  - topic/newtonian-mechanics
+  - topic/conservation-of-energy
+  - topic/geometric-optics
   - kg/prova
   - anno/2020
   - paese/Spagna

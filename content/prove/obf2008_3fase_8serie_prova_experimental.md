@@ -9,7 +9,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2008 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,object/spring"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2008 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,object/spring,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -89,48 +89,38 @@ Tire todas as arruelas e deslize a presilha de tal forma que o valor de $5{,}0\ 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Determinazione della costante elastica della molla e un'applicazione: Legge di Hooke**
+**Determinazione della costante elastica della molla e un'applicazione: legge di Hooke**
 
-Questa prova è destinata agli studenti dell'8ª (9ª) classe della scuola secondaria di primo grado. La durata della prova è di 2 h e 30 min.
+Questa prova è destinata agli alunni dell'8ª (9ª) classe della scuola primaria. La durata della prova è di 2 ore e 30 minuti.
 
-**Materiale sperimentale fornito:**
-- Una molla elicoidale di estensione
-- Una base
-- Un'asta di alluminio filettata
-- Un dado a farfalla con la relativa rondella
-- Una pinza
-- Un portarondelle
-- Un insieme di quattro rondelle uniformi
-- Una matita
-- Un righello di cartone
-- Una rondella più grande
+**Materiale sperimentale fornito:** - Una molla elicoidale di estensione - Una base - Una barra di alluminio filettata - Una vite a farfalla con la rondella corrispondente - Una clip - Un portarondella - Un set di quattro rondelle uniformi - Una matita - Una riga di cartone - Una rondella più grande
 
 La massa delle rondelle più piccole varia a seconda della regione, secondo la **Tabella 1**:
 
 | Regione | Massa (g) |
 |---|---|
 | Nord | 7,3 |
-| Nordest | 8,4 |
-| Centro-Ovest | 8,4 |
-| Sudest, tranne SP | 7,7 |
+| Nord-est | 8,4 |
+| Centro-ovest | 8,4 |
+| Sud-est, esclusa SP | 7,7 |
 | San Paolo (SP) | 8,1 |
 | Sud | 7,7 |
 
 **Procedure sperimentali di montaggio:**
 
-1. Fissare l'asta alla base con la rondella e il dado a farfalla.
-2. Fissare il righello da 20 cm, con nastro adesivo, all'asta dalla parte posteriore.
-3. Fissare la pinza all'asta nella stessa direzione del righello da 20 cm.
+1. Fissa l'asta alla base con la rondella e la dado a farfalla.
+2. Fissa la riga da 20 cm alla asta, sul lato posteriore, con nastro adesivo di carta.
+3. Fissa la clip sull'asta nella stessa direzione della riga da 20 cm.
 
-> **Osservazione:** Se ritieni che il sistema sia diventato troppo instabile, usa il nastro adesivo per fissare la base al tavolo del laboratorio.
+> **Nota:** Se ritieni che il sistema sia diventato troppo instabile, usa il nastro adesivo di carta per fissare la base al tavolo del laboratorio.
 
 ---
 
 **ESPERIMENTO I**
 
-Per evitare un errore sistematico dovuto alla costruzione della molla, collocate inizialmente la rondella più grande e fate scorrere la clip sull'asta in modo tale che la parte più bassa del portarondelle coincida con il valore $7{,}0\ \text{cm}$ del righello. Successivamente, mettete un'altra rondella nel portarondelle e annotate il valore dello spostamento ottenuto nel Registro dei Dati Sperimentali I. Per aiutarvi, abbiamo aggiunto una matita al set fornito, in modo che possiate tracciare segni, senza danneggiarlo, sul righello di cartone. Ripetete la procedura, successivamente, fino a mettere le quattro rondelle più piccole.
+Per evitare un errore sistematico dovuto alla costruzione della molla, inizialmente posizionare la rondella più grande e far scorrere la clip sull'asta in modo che la parte più bassa del portarondelle coincida con il valore di $7{,}0\ \text{cm}$ della riga. Successivamente, inserire un'altra rondella nel portarondelle e annotare il valore dello spostamento ottenuto nel Registro dei Dati Sperimentali I. A titolo di aiuto, abbiamo aggiunto una matita al set consegnato, così da poter graffiare, senza danni, la riga di cartone. Ripetere la procedura in successione finché non si saranno inserite le quattro rondelle più piccole.
 
-> *In una tipica lezione di laboratorio pesereste ogni rondella. In questa prova dell'OBF 2008 il valore è già determinato e si trova nella Tabella 1 sulla copertina di questa prova.*
+> *In un'aula di laboratorio tipica, peseresti ogni rondella. In questa prova dell'OBF 2008, il valore è già determinato e figura nella Tabella 1 in copertina di questa prova.*
 
 **Registro dei Dati Sperimentali I**
 
@@ -146,62 +136,58 @@ Per evitare un errore sistematico dovuto alla costruzione della molla, collocate
 
 **ESPERIMENTO II**
 
-Togliete tutte le rondelle e fate scorrere la clip in modo tale che il valore $5{,}0\ \text{cm}$ del righello sia allineato con il portarondelle. Prendete ora la rondella più grande e annotate il valore dello spostamento ottenuto nel Registro dei Dati Sperimentali II.
+Rimuovi tutte le rondelle e fai scorrere la clip in modo che il valore di $5{,}0\ \text{cm}$ della riga sia allineato con il portarondella. Ora prendi la rondella più grande e annota il valore dello spostamento ottenuto nel Registro dei Dati Sperimentali II.
 
 **Registro dei Dati Sperimentali II**
 
-| Rondella più grande | Valore dello spostamento ottenuto (cm) |
+| Rondella maggiore | Valore dello spostamento ottenuto (cm) |
 |---|---|
 | 1 | |
 
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
+**Objects:** [[Spring (object)|Spring]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1AAkdk_wK-7wUNthC540QUCc0_cKSKr2z/view)
+
 <div class="qlang-split" data-lang="en"></div>
 
-**Determination of the spring constant and one application: Hooke's Law**
+Determination of the Spring Elastic Constant and an Application: Hooke's Law
 
-This exam is intended for students in the 8th (9th) grade of elementary school. The duration of the exam is 2 h and 30 min.
+This test is intended for students in the 8th (9th) grade of primary education. The test duration is 2 hours and 30 minutes.
 
-**Experimental material provided:**
-- A helical extension spring
-- A base
-- An aluminum rod with thread
-- A wing nut with the equivalent washer
-- A clip
-- A washer holder
-- A set of four uniform washers
-- A pencil
-- A cardboard ruler
-- A larger washer
+**Experimental material provided:** - A helical extension spring - A base - A threaded aluminum rod - A wing nut with the corresponding washer - A clip - A washer holder - A set of four identical washers - A pencil - A cardboard ruler - A larger washer
 
-The mass of the smaller washers varies by region, according to **Table 1**:
+The mass of the smaller washers varies by region, as shown in **Table 1**:
 
 | Region | Mass (g) |
 |---|---|
 | North | 7.3 |
 | Northeast | 8.4 |
 | Central-West | 8.4 |
-| Southeast, except SP | 7.7 |
+| Southeast, excluding SP | 7.7 |
 | São Paulo (SP) | 8.1 |
 | South | 7.7 |
 
 **Experimental assembly procedures:**
 
-1. Fix the rod to the base with the washer and the wing nut.
-2. Fix the 20 cm ruler, with masking tape, to the rod on the back side.
-3. Fix the clip to the rod in the same direction as the 20 cm ruler.
+1. Secure the bolt to the base with the washer and the wing nut.
+2. Secure the 20 cm ruler to the rod at the rear using masking tape.
+3. Attach the clip to the rod in the same direction as the 20 cm ruler.
 
-> **Note:** If you find that the system has become too unstable, use masking tape to fix the base to the laboratory table.
+**Note:** If you find that the system has become too unstable, use masking tape to secure the base to the laboratory table.
 
 ---
 
 **EXPERIMENT I**
 
-To avoid a systematic error due to the construction of the spring, first place the larger washer and slide the clip on the rod so that the lowest part of the washer holder coincides with the value of $7{,}0\ \text{cm}$ on the ruler. Next, place one more washer on the washer holder and record the displacement value obtained in Experimental Data Record I. To help, we have added a pencil to the set provided so that you can mark the cardboard ruler without damaging it. Repeat the procedure, successively, until you have placed the four smaller washers.
+To avoid a systematic error due to the spring's construction, initially place the larger washer and slide the clip along the rod so that the lowest part of the washer holder coincides with the value of $7{,}0\ \text{cm}$ on the ruler. Next, place one more washer in the washer holder and record the displacement value obtained in Experimental Data Record I. To assist you, we have added a pencil to the kit provided so that you can mark the cardboard ruler without damaging it. Repeat the procedure successively until all four smaller washers have been placed.
 
-> *In a typical laboratory class you would weigh each washer. In this OBF 2008 exam the value is already determined and appears in Table 1 on the cover of this exam.*
+In a typical lab class, you would weigh each washer. In this 2008 OBF exam, the value is already determined and is given in Table 1 on the cover of this exam.
 
-**Experimental Data Record I**
+**Record of Experimental Data I**
 
-| Number of washers | Position of the lower part of the washer holder (in cm) |
+| Number of washers | Position of the bottom of the washer holder (in cm) |
 |---|---|
 | Larger washer | 7.0 |
 | 1 | |
@@ -213,10 +199,16 @@ To avoid a systematic error due to the construction of the spring, first place t
 
 **EXPERIMENT II**
 
-Remove all the washers and slide the clip so that the value of $5{,}0\ \text{cm}$ on the ruler is aligned with the washer holder. Now take the larger washer and record the displacement value obtained in Experimental Data Record II.
+Remove all washers and slide the clip so that the value of $5{,}0\ \text{cm}$ on the ruler is aligned with the washer holder. Now take the larger washer and record the displacement value obtained in Experimental Data Record II.
 
-**Experimental Data Record II**
+**Record of Experimental Data II**
 
-| Larger washer | Displacement value obtained (cm) |
+| Larger washer | Obtained displacement value (cm) |
 |---|---|
 | 1 | |
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
+**Objects:** [[Spring (object)|Spring]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1AAkdk_wK-7wUNthC540QUCc0_cKSKr2z/view)

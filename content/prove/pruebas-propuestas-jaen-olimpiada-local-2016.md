@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2016 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Termodinamica,object/block"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2016 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Termodinamica,object/block,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -48,6 +48,7 @@ tags:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1LREM0aLn6zwoEyTeFWPp4FI51qQp7Pol/view)
+**Risposta:** **F ≥ μ(m₁+m₂)g** \* · *risposta dubbia: presa dal PDF delle soluzioni, da confermare*
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -63,10 +64,11 @@ As shown in Figure, on a body $A$, of mass $m_1$, a body $B$, of mass $m_2$ is f
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1LREM0aLn6zwoEyTeFWPp4FI51qQp7Pol/view)
+**Answer:** **F ≥ μ(m₁+m₂)g** \* · *doubtful answer: taken from the solutions PDF, to be confirmed*
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2016 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Termodinamica,object/disk"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2016 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Termodinamica,object/disk,topic/newtonian-mechanics,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -101,6 +103,7 @@ As shown in Figure, on a body $A$, of mass $m_1$, a body $B$, of mass $m_2$ is f
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Disk (object)|Disk]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1LREM0aLn6zwoEyTeFWPp4FI51qQp7Pol/view)
+**Risposta:** **−R/6** \* · *risposta dubbia: presa dal PDF delle soluzioni, da confermare*
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -116,10 +119,11 @@ As shown in Figure, on a body $A$, of mass $m_1$, a body $B$, of mass $m_2$ is f
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Disk (object)|Disk]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1LREM0aLn6zwoEyTeFWPp4FI51qQp7Pol/view)
+**Answer:** **−R/6** \* · *doubtful answer: taken from the solutions PDF, to be confirmed*
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2016 — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Termodinamica,object/spring"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2016 — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Termodinamica,object/spring,topic/oscillations-e-waves,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -168,7 +172,7 @@ Two identical docks have at their extremes the respective values of $M$ and $2M$
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Spagna 2016 — Quesito 4" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Termodinamica,object/point-charge"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Spagna 2016 — Quesito 4" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Termodinamica,object/point-charge,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -226,7 +230,7 @@ Datos: $k = 9 \times 10^9\,\text{N m}^2\text{C}^{-2}$
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Spagna 2016 — Quesito 5" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Termodinamica,object/ball,object/pipe-tube"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Spagna 2016 — Quesito 5" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Termodinamica,object/ball,object/pipe-tube,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -246,7 +250,7 @@ b) Expresión que proporciona la distancia que ha caído en el rebote $n$ y tiem
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Ball (object)|Ball]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Ball (object)|Ball]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1LREM0aLn6zwoEyTeFWPp4FI51qQp7Pol/view)
 
 
@@ -266,7 +270,7 @@ b) Espressione che fornisce la distanza che è caduta nel rimbalzo $n$ e il temp
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Ball (object)|Ball]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Ball (object)|Ball]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1LREM0aLn6zwoEyTeFWPp4FI51qQp7Pol/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -285,12 +289,12 @@ The ball bouncing inside a vertical tube
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Ball (object)|Ball]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Ball (object)|Ball]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1LREM0aLn6zwoEyTeFWPp4FI51qQp7Pol/view)
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Spagna 2016 — Quesito 6" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Termodinamica,object/planet,object/satellite"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Spagna 2016 — Quesito 6" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Termodinamica,object/planet,object/satellite,topic/gravitation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -360,7 +364,7 @@ The following table shows the results of the calculations:
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Spagna 2016 — Quesito 7" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Termodinamica,object/electron"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="Spagna 2016 — Quesito 7" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Termodinamica,object/electron,topic/electromagnetism,topic/electrostatics,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 

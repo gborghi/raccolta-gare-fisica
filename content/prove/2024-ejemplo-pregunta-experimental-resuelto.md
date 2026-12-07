@@ -12,6 +12,8 @@ pdf: >-
 cluster: Elettromagnetismo
 n_problemi: '1'
 tags:
+  - topic/circuits
+  - topic/electrostatics
   - kg/prova
   - anno/2024
   - paese/Spagna

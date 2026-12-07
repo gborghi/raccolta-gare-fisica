@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Brasile 2006 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Brasile 2006 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -59,7 +59,7 @@ a) $0{,}573\times10^6$ b) $5{,}73\times10^3$ c) $5{,}73\times10^2$ d) $5{,}73\ti
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Brasile 2006 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Brasile 2006 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -81,11 +81,7 @@ a) $3{,}0\times10^5$ b) $2{,}4\times10^5$ c) $4{,}8\times10^5$ d) $2{,}4\times10
 
 <div class="qlang-split" data-lang="it"></div>
 
-2.
-Un fatto abbastanza comune nel quotidiano delle persone che possiedono auto quando vanno a un posto di lavoro
-la misurazione dei pneumatici della propria auto senza rendere conto dell'unità utilizzata nei pressometri.
-Per la maggior parte delle volte, si utilizza 30psi (libbre-forza/pollina quadrata), per un'unità tecnica
-Inglese. Sapendo che 1 pollice vale 2,5 centimetri e 1 libbra di forza vale $5{,}0\ \text{N}$, quanto vale questa pressione in $\text{N/m}^2$?
+2. Un fatto piuttosto comune nella vita quotidiana delle persone che possiedono un'auto quando si recano a una stazione di servizio è quello di calibrare gli pneumatici della propria auto senza rendersi conto dell'unità utilizzata nei manometri. Nella maggior parte dei casi si usa 30 psi (libbre-forza per pollice quadrato), un'unità tecnica inglese. Sapendo che 1 pollice equivale a 2,5 cm e che 1 libbra-forza equivale a $5{,}0\ \text{N}$, quanto vale questa pressione in $\text{N/m}^2$?
 a) $3{,}0\times10^5$ b) $2{,}4\times10^5$ c) $4{,}8\times10^5$ d) $2{,}4\times10^4$ e) $3{,}4\times10^5$
 
 **Topic:** [[Newtonian Mechanics]]
@@ -96,11 +92,7 @@ a) $3{,}0\times10^5$ b) $2{,}4\times10^5$ c) $4{,}8\times10^5$ d) $2{,}4\times10
 
 <div class="qlang-split" data-lang="en"></div>
 
-2.
-A fairly common everyday occurrence for people who own cars when they go to a police station
-fuel, is to calibrate the tires of your car without realizing the unit used in the pressure gauges.
-Most often 30psi (pound force/square pound) is used for a technical unit
-English. Now, since 1 inch is 2.5 centimeters and 1 pound-force is $5{,}0\ \text{N}$, what is that pressure in $\text{N/m}^2$?
+2. A fairly common occurrence in the daily lives of people who own cars when they go to a gas station is inflating their car tires without realizing what unit is used on pressure gauges. Most of the time, 30 psi (pounds-force per square inch) is used, which corresponds to an English technical unit. Given that 1 inch equals 2.5 cm and 1 pound-force equals $5{,}0\ \text{N}$, what is the value of this pressure in $\text{N/m}^2$?
 a) $3{,}0\times10^5$ b) $2{,}4\times10^5$ c) $4{,}8\times10^5$ d) $2{,}4\times10^4$ e) $3{,}4\times10^5$
 
 **Topic:** [[Newtonian Mechanics]]
@@ -111,7 +103,7 @@ a) $3{,}0\times10^5$ b) $2{,}4\times10^5$ c) $4{,}8\times10^5$ d) $2{,}4\times10
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Brasile 2006 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/planet,object/star"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Brasile 2006 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/planet,object/star,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -132,10 +124,7 @@ a) 8 e 30 b) 8 e 40 c) 5 e 20 d) 5 e 40 e) 8 e 20
 
 <div class="qlang-split" data-lang="it"></div>
 
-3.
-La distanza tra la terra e il sole è di circa 150.000.000 chilometri. Sapendo che la velocità di
-La luce nello spazio è dell'ordine di 300.000 km/s, possiamo prevedere che la luce del sole ci vuole ............... minuti e
-..........secondo circa per arrivare a terra.
+3. La distanza tra la Terra e il Sole è di circa 150.000.000 km. Sapendo che la velocità della luce nello spazio è dell'ordine di 300.000 km/s, possiamo prevedere che la luce del Sole impiega ...................... minuti e .................. secondi, approssimativamente, per arrivare sulla Terra.
 a) 8 e 30 b) 8 e 40 c) 5 e 20 d) 5 e 40 e) 8 e 20
 
 **Topic:** [[Newtonian Mechanics]]
@@ -146,10 +135,7 @@ a) 8 e 30 b) 8 e 40 c) 5 e 20 d) 5 e 40 e) 8 e 20
 
 <div class="qlang-split" data-lang="en"></div>
 
-3.
-The distance between the earth and the sun is about 150 million kilometers. The speed of the
-Light in space is on the order of 300,000 kilometers per second, we can predict that sunlight takes ............... minutes and
-..........seconds, approximately, to land.
+3. The distance between the Earth and the Sun is approximately 150,000,000 km. Knowing that the speed of light in space is on the order of 300,000 km/s, we can predict that sunlight takes ...................... minutes and .................. seconds, approximately, to reach the Earth.
 a) 8 e 30 b) 8 e 40 c) 5 e 20 d) 5 e 40 e) 8 e 20
 
 **Topic:** [[Newtonian Mechanics]]
@@ -160,7 +146,7 @@ a) 8 e 30 b) 8 e 40 c) 5 e 20 d) 5 e 40 e) 8 e 20
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Brasile 2006 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Brasile 2006 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -183,12 +169,7 @@ velocidade média, em km/h, durante todo o trajeto foi de:
 
 <div class="qlang-split" data-lang="it"></div>
 
-4.
-Ogni giorno centinaia di persone viaggiano da Giovanni a Recife, percorrendo quel tratto nel
-intervallo di tempo medio di 2 ore. Sapendo che la distanza tra le due città è di circa
-A 120 km, un autobus partì da João Pessoa alle 18 per Recife, arrivando alle 20 del giorno stesso. No
-Tuttavia, questo autobus ha fatto tre fermate di 10 minuti ciascuna durante il viaggio. Si può dire che il modulo di
-velocità media, in km/h, durante il percorso è stata di:
+4. Ogni giorno, centinaia di persone viaggiano da João Pessoa a Recife, percorrendo quel tratto in un intervallo di tempo medio di 2 ore. Sapendo che la distanza tra le due città è di circa 120 km, un autobus è partito da João Pessoa alle 18:00 con destinazione Recife, arrivando alle 20:00 dello stesso giorno. Tuttavia, durante il viaggio, quell'autobus ha effettuato tre fermate di 10 minuti ciascuna. Si può dire che il modulo della sua velocità media, in km/h, durante tutto il percorso sia stato di:
  a) 60,0 b) 80,0 c) 48,0 d) 40,0 e) 50,0
 
 **Topic:** [[Newtonian Mechanics]]
@@ -199,12 +180,7 @@ velocità media, in km/h, durante il percorso è stata di:
 
 <div class="qlang-split" data-lang="en"></div>
 
-4.
-Every day hundreds of people travel from João Pessoa to Recife, passing that stretch of land in the
-average time interval of 2 hours. Since the distance between the two cities is approximately
-120km, a bus left João Pessoa at 6pm for Recife, arriving at 8pm the same day. No
-However, this bus made three 10-minute stops each during the journey. It can be said that the module of your
-average speed in km/h throughout the journey was:
+4. Daily, hundreds of people travel from João Pessoa to Recife, covering that stretch in an average time of 2 hours. Given that the distance between the two cities is approximately 120 km, a bus departed from João Pessoa at 6 p.m. bound for Recife and arrived at 8 p.m. on the same day. However, during the journey, this bus made three stops, each lasting 10 minutes. It can be said that the magnitude of its average speed, in km/h, over the entire trip was:
  a) 60,0 b) 80,0 c) 48,0 d) 40,0 e) 50,0
 
 **Topic:** [[Newtonian Mechanics]]
@@ -215,7 +191,7 @@ average speed in km/h throughout the journey was:
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Brasile 2006 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Brasile 2006 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -243,43 +219,35 @@ LEIA ATENTAMENTE AS INSTRUÇÕES ABAIXO:
 
 <div class="qlang-split" data-lang="it"></div>
 
-5.
-Due carrelli A e B, considerati punti materiali, partono simultaneamente dal riposo separati da una
-Distanza $300\ \text{m}$, in collisione. La macchina A, che si muove a destra, ha un'accelerazione di
-modulo costante pari a $2{,}0\ \text{m/s}^2$ e la macchina B, che si sposta a sinistra, ha anche un'accelerazione
-di modulo costante e uguale a $4{,}0\ \text{m/s}^2$. Da questi valori si determina il più breve tempo, in secondi, che i
-le auto si spostano in linea retta.
+5. Due carrelli A e B, considerati punti materiali, partono simultaneamente da fermo a una distanza di $300\ \text{m}$ l'uno dall'altro, muovendosi l'uno incontro all'altro. Il carrello A, che si muove verso destra, ha un'accelerazione di modulo costante e pari a $2{,}0\ \text{m/s}^2$; il carrello B, che si muove verso sinistra, ha anch'esso un'accelerazione di modulo costante e pari a $4{,}0\ \text{m/s}^2$. A partire da questi valori, determina il tempo minimo, in secondi, che i carrelli impiegano per incrociarsi, supponendo che si muovano in linea retta.
 - **A.** 5,0
 - **B.** 10,0
 - **C.** 20,0 d) 1,0 e) 3,0
 
-Leggi attentamente le istruzioni qui sotto:
+LEGGETE ATTENTAMENTE LE ISTRUZIONI SOTTOINDICATE:
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1pUR0FqUMdvHsjonJhg31PKSGWEM2jzpZ/view)
+**Risposta:** **B**
 
 <div class="qlang-split" data-lang="en"></div>
 
-5.
-Two cars A and B, considered material points, shall leave the resting place simultaneously separated by a
-distance of $300\ \text{m}$, going against each other. Car A, moving to the right, has a speed of
-The vehicle is equipped with a constant module equal to $2{,}0\ \text{m/s}^2$ and the car B, which moves to the left, also has an acceleration
-of a constant module equal to $4{,}0\ \text{m/s}^2$. From these figures, you can determine the shortest time in seconds that the
-cars drive to cross each other, assuming that they move in a straight line.
+5. Two cars, A and B, regarded as material points, start from rest simultaneously, being separated by a distance of $300\ \text{m}$, and move toward each other. Car A, which moves to the right, has a constant-magnitude acceleration equal to $2{,}0\ \text{m/s}^2$, and car B, which moves to the left, also has a constant-magnitude acceleration equal to $4{,}0\ \text{m/s}^2$. Using these values, determine the shortest time, in seconds, it takes for the cars to pass each other, assuming that they move in a straight line.
 - **A.** 5,0
 - **B.** 10,0
 - **C.** 20,0 d) 1,0 e) 3,0
 
-Please read the instructions below carefully:
+READ THE INSTRUCTIONS BELOW CAREFULLY:
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1pUR0FqUMdvHsjonJhg31PKSGWEM2jzpZ/view)
+**Answer:** **B**
 
 
 
@@ -316,9 +284,16 @@ vinte questões.
 
 <div class="qlang-split" data-lang="en"></div>
 
-**twenty questions**
+twenty questions
 
-01) This exam is intended exclusively for students in the 8th and 9th years of elementary school. It contains twenty questions.
+01) This test is intended exclusively for students in the 8th and 9th grades of elementary school. It contains
+Twenty questions.
+
+**Topic:** [[Mathematics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** -
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1pUR0FqUMdvHsjonJhg31PKSGWEM2jzpZ/view)
 
 
 
@@ -482,7 +457,7 @@ At least 90 minutes.
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="Brasile 2006 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/ball"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="Brasile 2006 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/ball,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -512,51 +487,43 @@ acertadamente que:
 
 <div class="qlang-split" data-lang="it"></div>
 
-06) È vietato l'uso di qualsiasi tipo di calcolatore e di cellulare.
+06) È vietato l'uso di qualsiasi tipo di calcolatrice e di telefono cellulare.
 
-Data: velocità della luce nel vuoto = $3{,}0\times10^8\ \text{m/s}$; accelerazione della gravità sulla superficie terrestre $g = 10\ \text{m/s}^2$; $\text{sen}\,30^\circ = 0{,}5$; $\cos 30^\circ = 0{,}86$; $\sqrt{2} = 1{,}4$; $\pi = 3$.
-6.
-Per analizzare i vettori di velocità e di accelerazione, che agiscono su un corpo in movimento, un
-Il professore di fisica durante le lezioni chiede ai suoi studenti il movimento verticale di una palla per
-sopra, lanciato dalla sua mano. Secondo lui, raggiungendo il punto più alto della sua trajectoria, possiamo affermare che
-corretto che:
-- **A.** La velocità della palla è zero e l'accelerazione della palla è zero;
-- **B.** La velocità della palla è massima e l'accelerazione della palla è verticale e verso il basso;
-- **C.** La velocità della palla è massima e l'accelerazione della palla è verticale e verso l'alto;
-- **D.** La velocità della palla è zero e l'accelerazione della palla è verticale e verso il basso;
-La velocità della palla è massima e l'accelerazione della palla è zero.
+Dati: velocità della luce nel vuoto = $3{,}0\times10^8\ \text{m/s}$; accelerazione di gravità sulla superficie della Terra $g = 10\ \text{m/s}^2$; $\text{sen}\,30^\circ = 0{,}5$; $\cos 30^\circ = 0{,}86$; $\sqrt{2} = 1{,}4$; $\pi = 3$. 6. Con l'intento di analizzare i vettori velocità e accelerazione che agiscono su un corpo in movimento, un professore di Fisica, durante le sue lezioni, chiede ai suoi studenti del moto verticale verso l'alto di una palla lanciata dalla propria mano. Secondo lui, quando la palla raggiunge il punto più alto della sua traiettoria, possiamo affermare correttamente che:
+- **A.** La velocità della palla è nulla e l'accelerazione della palla è nulla;
+- **B.** La velocità della palla è massima, e l'accelerazione della palla è verticale e rivolta verso il basso;
+- **C.** La velocità della palla è massima, e l'accelerazione della palla è verticale e rivolta verso l'alto;
+- **D.** La velocità della palla è nulla, e l'accelerazione della palla è verticale e rivolta verso il basso;
+- **E.** La velocità della palla è massima e l'accelerazione della palla è nulla.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1pUR0FqUMdvHsjonJhg31PKSGWEM2jzpZ/view)
+**Risposta:** **E**
 
 <div class="qlang-split" data-lang="en"></div>
 
-06) The use of any kind of calculator and mobile phone is prohibited.
+06) The use of any type of calculator or mobile phone is prohibited.
 
-Data: speed of light in vacuum = $3{,}0\times10^8\ \text{m/s}$; acceleration of gravity on the Earth's surface $g = 10\ \text{m/s}^2$; $\text{sen}\,30^\circ = 0{,}5$; $\cos 30^\circ = 0{,}86$; $\sqrt{2} = 1{,}4$; $\pi = 3$.
-6.
-In order to analyze the velocity and acceleration vectors acting on a moving body, a
-A physics teacher during his classes asks his students about the vertical movement of a ball to
-up, thrown from his hand. He said that at the height of its trajectory, we can say that the
-correctly that:
-- **A.** The speed of the ball is zero and the acceleration of the ball is zero;
-- **B.** The speed of the ball is maximum, and the acceleration of the ball is vertical and downward;
-- **C.** The speed of the ball is maximum, and the acceleration of the ball is vertical and upwards;
-- **D.** The speed of the ball is zero, and the acceleration of the ball is vertical and downward;
-- The speed of the ball is maximum, and the acceleration of the ball is zero.
+Data: speed of light in a vacuum = $3{,}0\times10^8\ \text{m/s}$; acceleration due to gravity at the Earth's surface $g = 10\ \text{m/s}^2$; $\text{sen}\,30^\circ = 0{,}5$; $\cos 30^\circ = 0{,}86$; $\sqrt{2} = 1{,}4$; $\pi = 3$. 6. With the intention of analyzing the velocity and acceleration vectors acting on a moving body, a physics teacher, during his lessons, asks his students about the vertical upward motion of a ball thrown from his hand. According to him, when the ball reaches the highest point of its trajectory, we can correctly assert that:
+- **A.** The ball's velocity is zero and the ball's acceleration is zero;
+- **B.** The ball's speed is maximum, and the ball's acceleration is vertical and downward;
+- **C.** The ball's speed is maximum, and the ball's acceleration is vertical and upward;
+- **D.** The ball's speed is zero, and the ball's acceleration is vertical and downward;
+- **E.** The ball's speed is maximum, and the ball's acceleration is zero.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1pUR0FqUMdvHsjonJhg31PKSGWEM2jzpZ/view)
+**Answer:** **E**
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="Brasile 2006 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/ball,object/pipe-tube"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="Brasile 2006 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/ball,object/pipe-tube,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -582,63 +549,51 @@ e) Independente de suas massas e livre da resistência do ar, na segunda experi�
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Ball (object)|Ball]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Ball (object)|Ball]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1pUR0FqUMdvHsjonJhg31PKSGWEM2jzpZ/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-7.
-Durante le lezioni di caduta dei corpi, la professoressa di scienze, usando un tubo di Newton, ha suggerito
-che uno degli studenti faccia l'esperimento con e senza aria dentro il tubo. Inizialmente, ha invertito il tubo e
-Ha verificato che i corpi (bolla di piombo e piuma di uccello) sono caduti in tempi diversi. Quindi, togliendo
-l'aria all'interno del tubo, si è invertita di nuovo e ha verificato che i corpi sono caduti allo stesso tempo. Ma prima
-Il progetto di ricerca, che ha portato a un'ampia crescita, ha messo in evidenza cinque possibili risposte, in modo che gli studenti possano scegliere quella che dovrebbe essere
-meglio descrivere la situazione. Identifica:
-a) Il piombo arriva prima, nel primo esperimento, perché i corpi più pesanti cadono più
-- In fretta.
-b) La pena di uccello arriverà dopo la polpa, nella prima esperienza, poiché i corpi più leggeri cadono più spesso.
-- Lento.
-c) I corpi cadranno insieme nel secondo esperimento, poiché il ritiro dell'aria dall'interno del tubo annulla l'azione della
-gravità su di loro.
-d) Il piombo e la piuma di uccello arriveranno insieme negli esperimenti effettuati, indipendentemente dalle loro
-- Le masse.
-e) Indipendentemente dalle masse e senza resistenza dell'aria, nel secondo esperimento, i corpi cadranno insieme.
+7. Durante le lezioni sulla caduta dei corpi, l'insegnante di Scienze, utilizzando un tubo di Newton, suggerì a uno degli alunni di eseguire l'esperimento con aria all'interno del tubo e senza aria all'interno del tubo. Inizialmente, capovolse il tubo e verificò che i corpi (una pallina di piombo e una piuma d'uccello) cadevano in tempi diversi. Successivamente, rimuovendo l'aria dall'interno del tubo, lo capovolse di nuovo e verificò che i corpi cadevano in tempi uguali. Tuttavia, prima dell'esperimento, scrisse alla lavagna cinque possibili risposte, affinché gli alunni scegliessero quella che avrebbe descritto meglio la situazione. Identificala:
+a) La pallina di piombo arriverà per prima, nella prima esperienza, poiché i corpi più pesanti cadono più velocemente.
+rapido.
+b) La pena di ave arriverà dopo la pallina, nella prima esperienza, poiché i corpi più leggeri cadono più lentamente.
+Lentamente.
+c) I corpi cadranno insieme, nella seconda esperienza, poiché la rimozione dell'aria all'interno del tubo annullerà l'azione della
+Gravità su di loro.
+d) La pallina di piombo e la piuma d'uccello arriveranno insieme nelle esperienze condotte, indipendentemente dalle loro
+masse.
+e) Indipendentemente dalle loro masse e liberi dalla resistenza dell'aria, nella seconda esperienza i corpi cadranno insieme.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Ball (object)|Ball]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Ball (object)|Ball]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1pUR0FqUMdvHsjonJhg31PKSGWEM2jzpZ/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-7.
-During the falling class, the science teacher using a Newton tube, suggested
-One of the students should perform the experiment with and without air inside the tube. Initially, she flipped the tube and
-You found that the bodies (lead ball and bird feathers) fell at different times. Then withdrawing
-The air from inside the tube, reversed again and checked that the bodies fell at the same time. But before
-The first is the study of the experience, which noted in the table five possible answers so that students could choose the one they should be able to take.
-I'd better describe the situation. Identify her .
-(a) The lead ball will arrive first on the first test, as the heavier bodies fall more
-- I'm going to get it.
-(b) The feathers of the bird will arrive after the ball on the first test, as the lighter bodies fall more
+7. During lessons on the fall of bodies, the science teacher, using a Newton's tube, suggested that one of the students carry out the experiment with air inside the tube and without air inside the tube. Initially, she inverted the tube and observed that the bodies (a lead ball and a bird feather) fell at different times. Next, after removing the air from inside the tube, she inverted it again and observed that the bodies fell in equal times. However, before the experiment, she wrote five possible answers on the board so that the students could choose the one that would best describe the situation. Identify it:
+a) The lead ball will arrive first in the first experiment, since heavier bodies fall faster.
+Fast.
+b) The bird's penalty will come after the little ball in the first experiment, since lighter bodies fall more.
 Slowly.
-(c) The bodies will fall together in the second experiment, because the removal of air from the inside of the tube will cancel out the action of the
-gravity on them.
-(d) The lead ball and the bird feather will come together in the experiments carried out, regardless of their
-The mass.
-e) Regardless of their masses and free of air resistance, in the second experiment, the bodies will fall together.
+c) The bodies will fall together in the second experiment, since removing the air from inside the tube will nullify the action of the
+Gravity upon them.
+d) The lead ball and the bird feather will arrive together in the experiments conducted, regardless of their
+masses.
+e) Regardless of their masses and free from air resistance, in the second experiment, the bodies will fall together.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Ball (object)|Ball]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Ball (object)|Ball]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1pUR0FqUMdvHsjonJhg31PKSGWEM2jzpZ/view)
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="Brasile 2006 — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/ball"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="Brasile 2006 — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/ball,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -661,19 +616,31 @@ a) 5 b) 10 c) 2,5 d) 20 e) 50
 
 <div class="qlang-split" data-lang="it"></div>
 
-8. Un professore di Fisica, appassionato di calcio, propose ai suoi studenti il seguente problema:
-Durante un calcio d'angolo in una partita di calcio locale, il pallone è stato calciato da una distanza di $30\ \text{m}$ dalla porta, con una velocità di $108\ \text{km/h}$, costante in direzione e modulo. Considerando che il tempo impiegato dal portiere per lanciarsi e cadere sul lato destro del palo, evitando il gol, è uguale al tempo impiegato da un oggetto per raggiungere il suolo quando lasciato cadere dal riposo da un'altezza h. Trascurando ogni forma di attrito nella situazione, determinare tale altezza in metri:
+8. Un professore di fisica, appassionato di calcio, ha proposto ai suoi studenti il seguente problema:
+Durante l'esecuzione di un calcio di punizione in una partita di calcio locale, il pallone è stato calciato a una distanza di $30\ \text{m}$ dalla porta, con una velocità di $108\ \text{km/h}$, vettorialmente costante. Considerando che il tempo impiegato dal portiere per tuffarsi e cadere sul lato destro del palo, evitando il gol, è uguale al tempo che un oggetto impiega a raggiungere il suolo quando viene lasciato cadere da fermo da un'altezza h, trascurando tutte le forme di attrito presenti nella situazione, determina tale altezza in metri:
 a) 5 b) 10 c) 2,5 d) 20 e) 50
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Ball (object)|Ball]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1pUR0FqUMdvHsjonJhg31PKSGWEM2jzpZ/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-8. A Physics teacher, a football enthusiast, proposed the following problem to his students:
-During a local football match, on a free kick, the ball was kicked from a distance of $30\ \text{m}$ from the goal with a constant velocity vector of $108\ \text{km/h}$. It is given that the time it takes for the goalkeeper to dive and fall to the right post, thus avoiding a goal, is equal to the time it takes for an object dropped from rest at a height h to reach the ground. Neglecting all forms of friction in this situation, determine this height in meters:
-a) 5 b) 10 c) 2.5 d) 20 e) 50
+8. A physics teacher who is a football fanatic proposed the following problem to his students:
+During a local football match, on a free kick, the ball was kicked from a distance of $30\ \text{m}$ from the goal at a speed of $108\ \text{km/h}$, with a constant vector velocity. Assuming that the time it takes the goalkeeper to dive and fall on the right side of the goalpost, thereby preventing a goal, is the same as the time it takes for an object released from rest at a height h to reach the ground, and neglecting all forms of friction present in the situation, determine this height in meters:
+a) 5 b) 10 c) 2,5 d) 20 e) 50
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Ball (object)|Ball]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1pUR0FqUMdvHsjonJhg31PKSGWEM2jzpZ/view)
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="Brasile 2006 — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="Brasile 2006 — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -703,20 +670,17 @@ massa é menor.
 
 <div class="qlang-split" data-lang="it"></div>
 
-9. Un dei maggiori rischi per la sicurezza dell'aeromobile e dei suoi membri e passeggeri è quello di colpire
-aerei e uccelli. La maggior parte degli incidenti si verifica durante il decollo, uno dei momenti più sensibili del volo, in
-che l'aeromobile ha bisogno di molta potenza e velocità. Considerate un collasso tra un urbo e un parabrezza
-di un Boeing 747, entrambi in movimento in senso opposto. Basandosi sulle leggi di Newton, è giusto
-affermare che:
-a) il modulo di forza applicato dall'aereo sul rubo è superiore al modulo di forza applicato dal rubo
-sull'aeroplano;
-- **B.** le forze di azione e di reazione sono uguali solo nella direzione, ma diverse nei moduli;
-- **C.** le forze di azione e di reazione presentano uguali intensità; tuttavia, il rallentamento subito dal rubo è
-maggiore dopo l'impatto a causa del suo piccolo peso rispetto all'aereo;
-d) questo esempio è tipico della prima legge di Newton, che mostra che le forze di azione e reazione non si annullano,
-ma si bilanciano;
-(e) dopo l'incidente l'oruba subirà un'accelerazione minore rispetto all'accelerazione dell'aereo, poiché il suo
-massa è minore.
+9. Uno dei maggiori rischi per la sicurezza dell'aeromobile e dei suoi membri dell'equipaggio e passeggeri riguarda la collisione tra
+aerei e uccelli. La maggior parte delle collisioni avviene al decollo, uno dei momenti più critici del volo, in cui l'aeromobile ha bisogno di molta potenza e velocità. Si consideri una collisione tra un avvoltoio e il parabrezza di un Boeing 747, con entrambi in movimento in direzioni opposte. Sulla base delle leggi di Newton, è corretto affermare che:
+a) oppure il modulo della forza applicata dall'aeroplano sul avvoltoio è maggiore del modulo della forza applicata dal avvoltoio
+sull'aereo;
+- **B.** Le forze di azione e reazione sono uguali solo in direzione, ma diverse in modulo;
+- **C.** Le forze di azione e reazione hanno la stessa intensità; tuttavia, la decelerazione subita dall'avvoltoio è
+maggiore dopo l'urto, a causa della sua massa ridotta rispetto a quella dell'aereo;
+d) Questo esempio è tipico della prima legge di Newton, e mostra che le forze azione-reazione non si annullano,
+ma se si equilibrano;
+e) dopo la collisione, l'avvoltoio subirà un'accelerazione minore rispetto all'accelerazione dell'aereo, poiché la sua
+La massa è minore.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -726,20 +690,17 @@ massa è minore.
 
 <div class="qlang-split" data-lang="en"></div>
 
-9. One of the biggest risks to the safety of the aircraft and its crew and passengers is the collision between
-planes and birds. Most collisions occur at take-off, one of the most sensitive moments of flight, in the
-The aircraft needs a lot of power and speed. Consider a collision between a rooster and windshield
-of a Boeing 747, with both moving in opposite directions. Based on Newton's laws, it's correct
-to state that:
-(a) the force modulus applied by the aeroplane over the rudder is greater than the force modulus applied by the rudder
-on the aircraft;
-- **B.** the action and reaction forces are equal only in direction but different in modules;
-- **C.** the action and reaction forces are of equal intensity; however, the deceleration experienced by the worm is
-greater after impact due to its small mass relative to the aeroplane;
-(d) this example is typical of Newton's first law, showing that the forces of action and reaction do not cancel out,
-But they balance;
-(e) after the collision the aeroplane will experience a lower acceleration than the acceleration of the aeroplane, as its
-mass is smaller.
+9. One of the greatest risks to the safety of the aircraft and of its crew and passengers relates to a collision between
+Airplanes and birds. Most collisions occur during takeoff, one of the most sensitive phases of flight, when the aircraft needs a lot of power and speed. Consider a collision between a vulture and the windshield of a Boeing 747, with both moving in opposite directions. Based on Newton's laws, it is correct to state that:
+a) The magnitude of the force exerted by the airplane on the vulture is greater than the magnitude of the force exerted by the vulture
+about the airplane;
+- **B.** The action and reaction forces are equal only in direction but differ in magnitude;
+- **C.** The action and reaction forces have equal magnitudes; however, the deceleration experienced by the vulture is
+greater after the impact due to its small mass relative to the aircraft;
+d) This example is typical of Newton's first law, showing that action and reaction forces do not cancel each other out,
+but they balance;
+e) After the collision, the vulture will experience a smaller acceleration compared to the airplane's acceleration, since its
+The mass is smaller.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -749,7 +710,7 @@ mass is smaller.
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="Brasile 2006 — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/block,object/inclined-plane"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="Brasile 2006 — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/block,object/inclined-plane,topic/rigid-body-statics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -776,10 +737,8 @@ representada pela seta na figura, capaz de manter o bloco em equilíbrio sobre o
 
 <div class="qlang-split" data-lang="it"></div>
 
-10. Il professore di fisica porta in classe un piano inclinato, come mostrato nella figura seguente. Dopo averlo messo
-il blocco sul piano inclinato, gradendolo in $30^\circ$, informa i seguenti dati:
-qualsiasi forma di attrito, se il blocco in questione ha un peso di 10N, quale sarà la forza (F) minore applicata;
-rappresentato dalla freccia nella figura, in grado di mantenere il blocco in equilibrio sul piano:
+10. Il professore di Fisica porta in aula un piano inclinato, come mostrato nella figura sottostante. Dopo aver posto
+Oppure il blocco sul piano inclinato, graduandolo in $30^\circ$, fornisce i seguenti dati: trascurando ogni forma di attrito, se il blocco in questione ha un peso di 10 N, quale sarà la forza minima (F) applicata, rappresentata dalla freccia nella figura, in grado di mantenere il blocco in equilibrio sul piano:
 
 - **A.** 8,5 N
 - **B.** 5,0 N
@@ -792,13 +751,12 @@ rappresentato dalla freccia nella figura, in grado di mantenere il blocco in equ
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Block (object)|Block]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1pUR0FqUMdvHsjonJhg31PKSGWEM2jzpZ/view)
+**Risposta:** **B**
 
 <div class="qlang-split" data-lang="en"></div>
 
-10. The physics teacher takes an inclined plane into the classroom, as shown in the figure below. After you put
-the block on the sloping plane, grading it at $30^\circ$, it reports the following data:
-any form of friction, if the block in question has a weight of 10N, which shall be the least force (F) applied,
-represented by the arrow in the figure, capable of keeping the block in balance on the plane:
+10. The physics teacher brings an inclined plane into the classroom, as shown in the figure below. After placing
+With the block on the inclined plane, grading it at $30^\circ$, he provides the following data: Ignoring all and any forms of friction, if the block in question has a weight of 10 N, what will be the smallest applied force (F), represented by the arrow in the figure, capable of keeping the block in equilibrium on the plane:
 
 - **A.** 8,5 N
 - **B.** 5,0 N
@@ -811,10 +769,11 @@ represented by the arrow in the figure, capable of keeping the block in balance 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Block (object)|Block]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1pUR0FqUMdvHsjonJhg31PKSGWEM2jzpZ/view)
+**Answer:** **B**
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="Brasile 2006 — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/pulley,object/rope-string"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="Brasile 2006 — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/pulley,object/rope-string,topic/newtonian-mechanics,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -834,18 +793,15 @@ intensidade. Se na situação mostrada na figura abaixo a talha possui três pol
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Conservation Laws (metodo)|Conservation Laws]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pulley (object)|Pulley]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pulley (object)|Pulley]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1pUR0FqUMdvHsjonJhg31PKSGWEM2jzpZ/view)
 **Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-11. È molto comune vedere in officine automobilistiche, ospedali e porti, persone che si trovano in una zona di lavoro.
-utilizzando taglie esponenziali o poli mobili per sollevare oggetti pesanti come motori. Questo
-Il fatto attira l'attenzione dei curiosi nel senso che la forza (F) applicata alla corda ha una bassa
-intensità. Se nella situazione mostrata nella figura seguente la taglia ha tre poli mobili, di quanti Newtons
-(N) la forza applicata alla corda se il peso del corpo A è di 1600 N?
+11. È molto comune osservare, nelle officine automobilistiche, negli ospedali e sui moli dei porti, delle persone
+Utilizzando paranchi esponenziali o pulegge mobili per sollevare oggetti pesanti, come i motori. Questo fatto attira l'attenzione dei curiosi, dal momento che la forza (F) applicata alla corda ha un'intensità bassa. Se, nella situazione mostrata nella figura sottostante, il paranco ha tre pulegge mobili, di quanti newton (N) sarà la forza applicata alla corda, se il peso del corpo A è di 1600 N?
 - **A.** 2000
 - **B.** 400
 - **C.** 800
@@ -855,16 +811,14 @@ intensità. Se nella situazione mostrata nella figura seguente la taglia ha tre 
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Conservation Laws (metodo)|Conservation Laws]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pulley (object)|Pulley]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pulley (object)|Pulley]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1pUR0FqUMdvHsjonJhg31PKSGWEM2jzpZ/view)
+**Risposta:** **D**
 
 <div class="qlang-split" data-lang="en"></div>
 
-11. It is very common to see in car shops, hospitals and port docks, people
-using exponential cutting or movable polishes to lift heavy objects such as motors. That one.
-The fact is that the force (F) applied to the rope has a low
-The intensity. If in the situation shown in the figure below the cut has three moving poles, of which
-(N) will the force applied to the rope be if body weight A is 1600 N?
+11. It is very common to observe people in automobile workshops, hospitals, and port quays
+Using block and tackle systems or movable pulleys to lift heavy objects, such as engines. This fact draws the attention of curious onlookers in that the force (F) applied to the rope is of low magnitude. If, in the situation shown in the figure below, the block and tackle system has three movable pulleys, what will be the force applied to the rope in newtons (N) if the weight of body A is 1600 N?
 - **A.** 2000
 - **B.** 400
 - **C.** 800
@@ -874,12 +828,13 @@ The intensity. If in the situation shown in the figure below the cut has three m
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Conservation Laws (metodo)|Conservation Laws]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pulley (object)|Pulley]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pulley (object)|Pulley]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1pUR0FqUMdvHsjonJhg31PKSGWEM2jzpZ/view)
+**Answer:** **D**
 
 
 
-<span class="atom-split" id="q17" data-atom="q17" data-title="Brasile 2006 — Quesito 17" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/rope-string"></span>
+<span class="atom-split" id="q17" data-atom="q17" data-title="Brasile 2006 — Quesito 17" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/rope-string,topic/newtonian-mechanics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -900,32 +855,50 @@ e) Ao se iniciar o movimento, a energia cinética de A é sempre igual à energi
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1pUR0FqUMdvHsjonJhg31PKSGWEM2jzpZ/view)
 **Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-12. Dopo aver spiegato le leggi di Newton, il professore ha proposto la seguente domanda: Per la situazione illustrata nella figura riportata di seguito, trascurare gli effetti dell'attrito tra i barchi e l'acqua. Inizialmente tutte le parti sono ferme. Un ragazzo tira con la mano una corda legata all'altro barcone. Si consideri che il barcone vuoto (B) abbia metà della massa del complesso formato dal barcone con la persona (A). Scegliere l'affermazione CORRETTA.
-- **A.** Dopo che il ragazzo ha tirato la corda, l'intensità della velocità di B sarà il doppio dell'intensità della velocità di A.
-- **B.** Dopo che il ragazzo ha tirato la corda, entrambi i barconi si muoveranno con la stessa velocità.
-- **C.** È impossibile formulare qualsiasi affermazione sulle velocità delle parti del sistema all'inizio del movimento.
-- **d)** Dopo aver tirato la corda, le forze applicate sui due barconi sono uguali in modulo, direzione e verso.
-- **e)** All'inizio del movimento, l'energia cinetica di A è sempre uguale all'energia cinetica di B.
+12. Dopo aver spiegato le leggi di Newton, il professore ha suggerito la seguente questione: Per la situazione presentata
+Nella figura seguente, si trascurino gli effetti dell'attrito tra le barche e l'acqua. Poiché all'inizio tutte le parti sono in quiete, un ragazzo tira con la mano una corda legata all'altra barca. Si consideri che la barca vuota (B) abbia la metà della massa della barca più la persona che costituiscono l'insieme (A). Indicare la proposizione CORRETTA.
+- **A.** Dopo che il ragazzo avrà tirato la corda, il modulo della velocità di B sarà il doppio del modulo della velocità di A.
+- **B.** Dopo che il ragazzo avrà tirato la corda, entrambe le barche si muoveranno alla stessa velocità.
+- **C.** È impossibile fare qualsiasi affermazione sulle velocità delle parti del sistema all'avvio del
+movimento.
+d) Dopo aver tirato la corda, le forze applicate su entrambe le barche sono uguali in modulo, direzione e verso.
+e) All'avvio del moto, l'energia cinetica di A è sempre uguale all'energia cinetica di B.
+
+**Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]]
+**Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Rope-String (object)|Rope/String]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1pUR0FqUMdvHsjonJhg31PKSGWEM2jzpZ/view)
+**Risposta:** **A**
 
 <div class="qlang-split" data-lang="en"></div>
 
-12. After explaining Newton's laws, the teacher suggested the following question: For the situation shown in the figure below, neglect the effects of friction between the boats and the water. Initially, all parts are at rest. A boy pulls on a rope attached to the other boat with his hand. Consider that the empty boat (B) has half the mass of the combined system formed by the other boat and the person (A). Select the CORRECT statement.
-- **A.** After the boy pulls on the rope, the magnitude of B's velocity will be twice that of A's velocity.
-- **B.** After the boy pulls on the rope, both boats will move with the same velocity.
-- **C.** It is impossible to make any statement about the velocities of the system components when motion begins.
-- **d.** After pulling on the rope, the forces applied to both boats are equal in magnitude, direction, and sense.
-- **e.** When motion begins, the kinetic energy of A is always equal to that of B.
+12. After explaining Newton's laws, the teacher suggested the following question: For the situation presented
+In the following figure, ignore the effects of friction between the boats and the water. With all parts initially at rest, a boy pulls with his hand on a rope that is tied to the other boat. Assume that the empty boat (B) has half the mass of the boat plus the person that make up the system (A). Select the correct statement.
+- **A.** After the boy pulls the rope, the magnitude of B's velocity will be twice the magnitude of A's velocity.
+- **B.** After the boy pulls the rope, both boats will move at the same speed.
+- **C.** It is impossible to make any statement about the velocities of the parts of the system when starting the
+Movement.
+d) After the rope is pulled, the forces applied to both boats are equal in magnitude, direction, and sense.
+e) When the motion begins, the kinetic energy of A is always equal to the kinetic energy of B.
+
+**Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]]
+**Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Rope-String (object)|Rope/String]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1pUR0FqUMdvHsjonJhg31PKSGWEM2jzpZ/view)
+**Answer:** **A**
 
 
 
-<span class="atom-split" id="q18" data-atom="q18" data-title="Brasile 2006 — Quesito 18" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/block,object/inclined-plane"></span>
+<span class="atom-split" id="q18" data-atom="q18" data-title="Brasile 2006 — Quesito 18" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/block,object/inclined-plane,topic/conservation-of-energy,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -950,9 +923,8 @@ conservativo, determine a altura máxima atingida.
 
 <div class="qlang-split" data-lang="it"></div>
 
-13. Un blocco di massa $0{,}1\ \text{kg}$ è lanciato su un piano con $30^\circ$ di inclinamento e senza attrito, con una
-velocità iniziale di $2{,}0\ \text{m/s}$, fermarsi al punto più alto della stessa. Considerando che l'intero sistema è
-conservatore, determina l'altezza massima raggiunta.
+13. Un blocco di massa $0{,}1\ \text{kg}$ viene lanciato su un piano con inclinazione $30^\circ$ e privo di attrito, con una
+Velocità iniziale di $2{,}0\ \text{m/s}$, fermandosi nel punto più alto dello stesso. Supponendo che l'intero sistema sia conservativo, determina l'altezza massima raggiunta.
 - **A.** 40 cm
 - **B.** 20 cm
 - **C.** 5 cm
@@ -964,12 +936,12 @@ conservatore, determina l'altezza massima raggiunta.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Block (object)|Block]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1pUR0FqUMdvHsjonJhg31PKSGWEM2jzpZ/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
-13. A block with a mass of $0{,}1\ \text{kg}$ is cast on a plane with $30^\circ$ of inclination and friction, with a
-the initial speed of $2{,}0\ \text{m/s}$, stopping at the highest point of the same. Whereas the whole system is
-conservative, determine the maximum height reached.
+13. A block with a mass of $0{,}1\ \text{kg}$ is launched onto a frictionless plane with an inclination of $30^\circ$, with a
+Initial velocity of $2{,}0\ \text{m/s}$, coming to rest at its highest point. Assuming the entire system is conservative, determine the maximum height reached.
 - **A.** 40 cm
 - **B.** 20 cm
 - **C.** 5 cm
@@ -981,10 +953,11 @@ conservative, determine the maximum height reached.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Block (object)|Block]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1pUR0FqUMdvHsjonJhg31PKSGWEM2jzpZ/view)
+**Answer:** **C**
 
 
 
-<span class="atom-split" id="q19" data-atom="q19" data-title="Brasile 2006 — Quesito 19" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/block,object/spring"></span>
+<span class="atom-split" id="q19" data-atom="q19" data-title="Brasile 2006 — Quesito 19" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/block,object/spring,topic/conservation-of-energy,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1013,11 +986,8 @@ e) 20,0 cm/s
 
 <div class="qlang-split" data-lang="it"></div>
 
-14. Nel fare un esperimento nel laboratorio della scuola, il professore suggerisce agli studenti di lanciare un blocco di
-$1{,}0\ \text{kg}$ su un tavolo parzialmente liscio in modo tale che colpisca con un anteparco attaccato a una molla
-di costante elastica $2{,}0\ \text{N/m}$, come mostrato nella figura seguente. Considerando il sistema conservatore, si verifica che
-che la compressione massima della molla dopo l'impatto è stata di $20\ \text{cm}$. In questo contesto, gli studenti hanno concluso che
-che la velocità del blocco all'istante di colpissione fosse pari a:
+14. Durante un esperimento nel laboratorio della scuola, l'insegnante suggerisce agli alunni di lanciare un blocco di
+$1{,}0\ \text{kg}$ su un tavolo parzialmente liscio, in modo tale che esso urti contro uno schermo fissato a una molla di costante elastica $2{,}0\ \text{N/m}$, come mostrato nella figura sottostante. Considerando il sistema conservativo, si verifica che la compressione massima della molla dopo l'urto è stata di $20\ \text{cm}$. In questa prospettiva, gli studenti hanno concluso che la velocità del blocco nell'istante dell'urto era uguale a:
 a) 2,8 cm/s
 
 b) 1,8 cm/s
@@ -1035,19 +1005,16 @@ e) 20,0 cm/s
 
 <div class="qlang-split" data-lang="en"></div>
 
-14. When conducting an experiment in the school laboratory, the teacher suggests that students launch a block of
-$1{,}0\ \text{kg}$ on a partially smooth table so that it collides with a spring-mounted front
-of an elastic constant $2{,}0\ \text{N/m}$ as shown in the figure below. The conservative system is considered to be
-The maximum compression of the spring after impact was $20\ \text{cm}$. In this perspective, the students concluded that the
-the speed of the block at the instant of collision was equal to:
-a) 2,8 cm/s
+14. When conducting an experiment in the school laboratory, the teacher suggests that the students throw a block of
+$1{,}0\ \text{kg}$ on a partially smooth table, in such a way that it collides with a baffle attached to a spring with spring constant $2{,}0\ \text{N/m}$, as shown in the figure below. Considering the system to be conservative, it is found that the maximum compression of the spring after the collision was $20\ \text{cm}$. From this perspective, the students concluded that the velocity of the block at the instant of the collision was equal to:
+a) 2.8 cm/s
 
-b) 1,8 cm/s
+b) 1.8 cm/s
 
-c) 0,5 cm/s
-d) 28,0 cm/s
+c) 0.5 cm/s
+d) 28.0 cm/s
 
-e) 20,0 cm/s
+e) 20.0 cm/s
 
 **Topic:** [[Conservation of Energy]], [[Oscillations & Waves]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Hooke's Law (metodo)|Hooke's Law]]
@@ -1057,7 +1024,7 @@ e) 20,0 cm/s
 
 
 
-<span class="atom-split" id="q20" data-atom="q20" data-title="Brasile 2006 — Quesito 20" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica"></span>
+<span class="atom-split" id="q20" data-atom="q20" data-title="Brasile 2006 — Quesito 20" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,topic/newtonian-mechanics,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1083,16 +1050,9 @@ a) I b) II c) III d) I e II e) II e III
 
 <div class="qlang-split" data-lang="it"></div>
 
-15. Durante le lezioni di gravità universale, la maggior parte degli insegnanti di scuola elementare riferiscono attraverso un
-pseudo-storia che Isaac Newton avrebbe pensato di questa legge nel momento in cui una mela è caduta su di lui
-- La testa. Naturalmente, per la genialità di Newton, non era necessario che questo accadesse. Considerando che
-se è possibile, indicare la proposizione corretta:
-I. Poiché il peso della mela è piccolo, questa situazione non comporta alcun rischio, indipendentemente dalla altezza da cui si trova
-caduta;
-II. La forza che l'apola eserciterà sulla testa di Newton, tiene conto della velocità con cui colpisce e
-l'intervallo di tempo del colpisso, oltre al suo peso;
-III. In questo caso, la forza esercitata sulla testa dalla mela dipende solo dalla velocità con cui arriva.
-a) I b) II c) III d) I e II e II e III
+15. Durante le lezioni sulla gravitazione universale, la maggior parte degli insegnanti della scuola di base riferisce tramite una
+Pseudo-storia secondo cui Isaac Newton avrebbe riflettuto su questa legge nel momento in cui una mela gli cadde sulla testa. Ovviamente, grazie alla genialità di Newton, non fu necessario che ciò accadesse. Considerando la possibilità di una tale situazione, identifica la/delle proposizione/i corretta/e: I. Poiché il peso della mela è piccolo, questa situazione non comporterebbe alcun rischio, indipendentemente dall'altezza da cui cade; II. La forza che la mela eserciterà sulla testa di Newton tiene conto della velocità con cui collide e dell'intervallo di tempo della collisione, oltre al suo stesso peso; III. In questo caso, la forza esercitata sulla testa dalla mela dipende solo dalla velocità con cui la mela arriva.
+a) I b) II c) III d) I e II e) II e III
 
 **Topic:** [[Newtonian Mechanics]], [[Gravitation]]
 **Metodi:** [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -1102,21 +1062,19 @@ a) I b) II c) III d) I e II e II e III
 
 <div class="qlang-split" data-lang="en"></div>
 
-15. During lessons on universal gravitation, most basic education teachers recount through a pseudo-story that Isaac Newton would have thought about this law at the moment an apple fell on his head. Clearly, due to Newton's genius, it was not necessary for this actually to happen. Considering the possibility of such a situation, identify the correct statement(s):
+15. During lessons on universal gravitation, most primary and secondary school teachers report through a
+A pseudo-history suggesting that Isaac Newton might have thought about this law at the moment an apple fell on his head. Of course, given Newton's genius, it was not necessary for this to happen. Considering the possibility of such a situation, identify the correct proposition(s): I. Since the apple's weight is small, this situation would pose no risk whatsoever, regardless of the height from which it falls; II. The force that the apple will exert on Newton's head takes into account the speed at which it collides and the duration of the collision, in addition to the apple's own weight; III. In this case, the force exerted on the head by the apple depends only on the speed at which it arrives.
+a) I b) II c) III d) I and II e) II and III
 
-I. Since the apple's weight is small, this situation would pose no risk whatsoever, regardless of the height from which it falls;
-II. The force that the apple exerts on Newton's head takes into account the speed at which it collides, the duration of the collision, and its own weight;
-III. For this case, the force exerted on the head by the apple depends only on the speed with which it arrives.
-
-a) I
-b) II
-c) III
-d) I and II
-e) II and III
+**Topic:** [[Newtonian Mechanics]], [[Gravitation]]
+**Metodi:** [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1pUR0FqUMdvHsjonJhg31PKSGWEM2jzpZ/view)
 
 
 
-<span class="atom-split" id="q21" data-atom="q21" data-title="Brasile 2006 — Quesito 21" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica"></span>
+<span class="atom-split" id="q21" data-atom="q21" data-title="Brasile 2006 — Quesito 21" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,topic/newtonian-mechanics,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1142,36 +1100,31 @@ a) I, II e III b) I e III c) III d) I, II e IV e) III e IV
 
 <div class="qlang-split" data-lang="it"></div>
 
-16. Nella nostra vita quotidiana usiamo alcune frasi che spiegano o risolvono determinate situazioni, senza prestare attenzione al fatto che potrebbero contenere informazioni fisicamente inadeguate. Di solito, queste concezioni intuitive non sono conformi a quelle scientifiche e quindi le nostre spiegazioni vengono considerate errate o fuori dal contesto scientifico. Tra le frasi seguenti, identificate quella/e che potrebbe/possono contenere inadeguatezze o false concezioni.
+16. Nella nostra vita quotidiana usiamo alcune frasi che spiegano o risolvono determinate situazioni, senza farci caso.
+a causa del fatto che possono contenere informazioni fisicamente inadeguate. Generalmente, queste concezioni intuitive non concordano con quelle scientifiche e, pertanto, le nostre spiegazioni sono considerate errate o estranee al contesto scientifico. Tra le frasi seguenti, identificate quella o quelle che possono contenere inadeguatezze o concezioni errate. I. Ho molto caldo; II. Joaozinho ha molta forza; III. Joaozinho ha molta energia; IV. Dopo il calcio, la palla è arrivata con molta forza;
+a) I, II e III b) I e III c) III d) I, II e IV e) III e IV
 
-I. Sono molto caldo;
-II. Joãozinho ha molta forza;
-III. Joãozinho ha molta energia;
-IV. Dopo il calcio, la palla è arrivata con molta forza;
-a) I, II e III
-b) I e III
-c) III
-d) I, II e IV
-e) III e IV
+**Topic:** [[Newtonian Mechanics]], [[Thermodynamics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1pUR0FqUMdvHsjonJhg31PKSGWEM2jzpZ/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-16. In our daily lives, we use certain phrases to explain or resolve specific situations without noticing that they might contain physically inaccurate information. Usually, these intuitive ideas do not align with scientific concepts, and thus our explanations are considered incorrect or outside the scientific context. Among the following phrases, identify the one(s) that may contain inaccuracies or false concepts.
+16. In our daily lives, we use certain phrases that explain or resolve particular situations without paying attention.
+due to the fact that they may contain physically inappropriate information. Generally, these intuitive conceptions do not align with scientific ones, and thus our explanations are regarded as erroneous or outside the scientific context. Among the sentences below, identify the one(s) that may contain inappropriateness(es) or false conception(s). I. I am feeling very hot; II. Joaozinho has a lot of strength; III. Joaozinho has a lot of energy; IV. After the kick, the ball came with a lot of force;
+a) I, II and III b) I and III c) III d) I, II and IV e) III and IV
 
-I. I am feeling very hot;
-II. Joãozinho has a lot of strength;
-III. Joãozinho has a lot of energy;
-IV. After the kick, the ball came with great force;
-
-a) I, II and III
-b) I and III
-c) III
-d) I, II and IV
-e) III and IV
+**Topic:** [[Newtonian Mechanics]], [[Thermodynamics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1pUR0FqUMdvHsjonJhg31PKSGWEM2jzpZ/view)
 
 
 
-<span class="atom-split" id="q22" data-atom="q22" data-title="Brasile 2006 — Quesito 22" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica"></span>
+<span class="atom-split" id="q22" data-atom="q22" data-title="Brasile 2006 — Quesito 22" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1193,12 +1146,9 @@ a) FVF b) FFV c) VVF d) VFV e) FFF
 
 <div class="qlang-split" data-lang="it"></div>
 
-17. Giudicate i seguenti elementi come vero (V) o Falso (F):
-I. La spinta che un liquido esercita su un corpo immerso in esso dipende solo dalla densità di tale liquido;
-II. Se un corpo viene rilasciato in un liquido di bassa densità, sicuramente affonda;
-III. Un sottomarino completamente immerso, senza toccare il fondo dell'oceano, subisce diverse pressioni idrostatiche sul
-le loro superfici. Sicuramente la massima pressione si verifica sulla sua superficie superiore.
-(a) FVF (b) FFV (c) VVF (d) VFV (e) FFF
+17. Valutate i seguenti item come veri (V) o falsi (F):
+I. La spinta che un liquido esercita su un corpo immerso in esso dipende unicamente dalla densità di tale liquido; II. Se un corpo viene lasciato andare all'interno di un liquido di densità minore, certamente affonda; III. Un sottomarino completamente immerso, senza toccare il fondo dell'oceano, subisce pressioni idrostatiche diverse sulle proprie superfici. Certamente, la pressione massima si verifica sulla sua superficie superiore.
+a) FVF b) FFV c) VVF d) VFV e) FFF
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
@@ -1208,19 +1158,19 @@ le loro superfici. Sicuramente la massima pressione si verifica sulla sua superf
 
 <div class="qlang-split" data-lang="en"></div>
 
-17. Judge the following statements as true (V) or false (F):
-I. The buoyant force a liquid exerts on a body immersed in it depends only on the density of this liquid;
-II. If a body is released inside a liquid with lower density, it will surely sink;
-III. A submarine fully submerged, not touching the ocean floor, experiences different hydrostatic pressures on its surfaces. Certainly, the maximum pressure occurs on its upper surface.
-a) FVF
-b) FFV
-c) VVF
-d) VFV
-e) FFF
+17. Judge the following items as true (V) or false (F):
+I. The thrust exerted by a liquid on a body immersed in it depends only on the density of that liquid; II. If a body is released inside a liquid of lower density, it will certainly sink; III. A fully submerged submarine, not touching the ocean floor, experiences different hydrostatic pressures on its surfaces. Certainly, the maximum pressure occurs on its upper surface.
+a) FVF b) FFV c) VVF d) VFV e) FFF
+
+**Topic:** [[Fluid Mechanics]]
+**Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1pUR0FqUMdvHsjonJhg31PKSGWEM2jzpZ/view)
 
 
 
-<span class="atom-split" id="q23" data-atom="q23" data-title="Brasile 2006 — Quesito 23" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica"></span>
+<span class="atom-split" id="q23" data-atom="q23" data-title="Brasile 2006 — Quesito 23" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1241,11 +1191,9 @@ a) Irradiação b) Convecção c) Condução d) Evaporação e) Sublimação
 
 <div class="qlang-split" data-lang="it"></div>
 
-18. Quando usiamo un ferro elettrico per far passare i nostri vestiti, diversi fenomeni fisici si verificano in quel
-Un momento. Il principale effetto è quello di Joule, che consente di
-si trasforma in energia termica, riscaldando il ferro e quindi i vestiti. Il processo di trasferimento
-di calore che si verifica tra ferro elettrico e vestiti è chiamato:
-(a) irradiazione (b) convezione (c) condotta (d) evaporazione (e) sublimation
+18. Quando utilizziamo un ferro da stiro elettrico per stirare i nostri vestiti, si verificano diversi fenomeni fisici in quel
+Momento. Il fenomeno principale si verifica per effetto di un fenomeno chiamato "effetto Joule", in cui si osserva che l'energia elettrica si trasforma in energia termica, riscaldando il ferro e di conseguenza i vestiti. Il processo di trasferimento di calore che avviene tra il ferro elettrico e i vestiti è chiamato:
+a) Irraggiamento b) Convezione c) Conduzione d) Evaporazione e) Sublimazione
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -1255,11 +1203,9 @@ di calore che si verifica tra ferro elettrico e vestiti è chiamato:
 
 <div class="qlang-split" data-lang="en"></div>
 
-18. When we use an electrical iron to pass our clothes, various physical phenomena occur in that
-Just a second. The main effect is called the Joule effect, in which electrical energy is
-It turns into heat energy, heating the iron and consequently the clothes. The transfer process
-heat between the electric iron and the clothing is called:
-(a) Irradiation (b) Convection (c) Conductivity (d) Evaporation (e) Sublimation
+18. When we use an electric iron to iron our clothes, several physical phenomena occur in that
+Moment. The main phenomenon occurs due to an effect called the "Joule effect," in which electrical energy is converted into thermal energy, heating the iron and consequently the clothes. The heat transfer process that takes place between the electric iron and the clothes is called:
+a) Radiation b) Convection c) Conduction d) Evaporation e) Sublimation
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -1269,7 +1215,7 @@ heat between the electric iron and the clothing is called:
 
 
 
-<span class="atom-split" id="q24" data-atom="q24" data-title="Brasile 2006 — Quesito 24" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica"></span>
+<span class="atom-split" id="q24" data-atom="q24" data-title="Brasile 2006 — Quesito 24" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1293,14 +1239,13 @@ procurar no comércio uma panela feita de um material que tenha:
 
 <div class="qlang-split" data-lang="it"></div>
 
-19. Mia voce, stanca delle vasi di fango, vuole comprare una vasietta che scalderà velocemente e uniformemente
-cibo. Per questo, ha cercato il suo nipote, un fisico che conosce la termodinamica, che gli ha consigliato di
-cercare in commercio una pentola di materiale che abbia:
-- **A.** elevato calore specifico e elevata conducibilità termica.
-- **B.** elevato calore specifico e bassa conducibilità termica.
-- **C.** basso calore specifico e elevata conducibilità termica.
-- **D** basso calore specifico e bassa conducibilità termica.
-- **E.** la caratteristica desiderata del pot è indipendente da tali parametri.
+19. Mia nonna, stanca delle pentole di terracotta, vuole comprare una pentola che riscaldi rapidamente e in modo uniforme la
+cibo. A tal fine, ha cercato suo nipote, un fisico che se ne intende di termodinamica, il quale le ha consigliato di cercare in commercio una pentola fatta di un materiale che abbia:
+- **A.** alto calore specifico e alta conduttività termica.
+- **B.** alto calore specifico e bassa conducibilità termica.
+- **C.** basso calore specifico e alta conducibilità termica.
+- **D.** basso calore specifico e bassa conduttività termica.
+- **E.** La caratteristica desiderata per la pentola non dipende da questi parametri.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -1310,14 +1255,13 @@ cercare in commercio una pentola di materiale che abbia:
 
 <div class="qlang-split" data-lang="en"></div>
 
-19. My wife, tired of clay pots, wants to buy a pot that heats fast and evenly
-food. To do this, she sought out her grandson, a physicist who understands thermodynamics, who advised her to
-seeking in trade a vessel made of a material which has:
-- **A** high specific heat and high thermal conductivity.
+19. My grandmother, tired of clay pots, wants to buy a pot that heats up quickly and evenly the
+meal. To this end, she sought out her grandson, a physicist who understands thermodynamics; he advised her to look in shops for a pot made of a material that has:
+- **A.** high specific heat and high thermal conductivity.
 - **B.** high specific heat and low thermal conductivity.
-- **C** low specific heat and high thermal conductivity.
-- **D** low specific heat and low thermal conductivity.
-- **E** the desired pot characteristic does not depend on these parameters.
+- **C.** low specific heat and high thermal conductivity.
+- **D.** low specific heat and low thermal conductivity.
+- **E.** The desired characteristic of the pan does not depend on these parameters.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -1327,7 +1271,7 @@ seeking in trade a vessel made of a material which has:
 
 
 
-<span class="atom-split" id="q25" data-atom="q25" data-title="Brasile 2006 — Quesito 25" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica"></span>
+<span class="atom-split" id="q25" data-atom="q25" data-title="Brasile 2006 — Quesito 25" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1410,26 +1354,15 @@ e
 
 <div class="qlang-split" data-lang="it"></div>
 
-20. Di recente, tutti gli appassionati del visionario regista J.J. Abrams hanno vibrato e unito le forze per tornare alla galassia molto, molto lontana, con il ritorno della serie di fantascienza "Star Wars – L'ascesa della Forza". Il contesto delle varie scene, ricche di montaggi computazionali, è favorevole all'esplorazione di concetti scientifici. A titolo di esempio, possiamo evidenziare la scena dell'esplosione di una nave spaziale, udita da altre navi nel vuoto dello spazio siderale. Riguardo a questo fatto, è corretto affermare che:
-- **A.** ciò non corrisponde alla realtà, poiché non è possibile la propagazione del suono nel vuoto.
-- **B.** ciò avviene nella realtà, poiché il suono può propagarsi nel vuoto.
-- **C.** ciò avviene nella realtà, poiché il suono si propagherà insieme all'immagine dell'esplosione.
-- **D.** è vero, poiché le onde sonore sono onde del tipo elettromagnetico e non necessitano di un mezzo per la loro propagazione.
-e) è vero, poiché quanto meno denso sarà il mezzo, maggiore sarà la velocità di propagazione delle onde sonore.
-
-OLIMPÍADA BRASILEIRA DE FÍSICA – 2016
-1a FASE – 19 MAGGIO 2016
-NÍVEL I - Scuola Secondaria di Primo Grado - 8o e 9o anni
-COMPILARE USANDO LETTERA MAIUSCOLA.
-NOME: ______________________________________________________________
-CLASSE: _________________
-TELEFONO DI CONTATTO:(___)_____________E-MAIL: ____________________________
-SCUOLA:______________________________________________________
-COMUNE:__________________________________STATO:__________
-FIRMA: ____________________________________________
-TABELLA DELLE RISPOSTE (mettere una X)
-Domanda a b c d e
-01
+20. Di recente, tutti i fan del visionario regista J. J. Abrams hanno esultato e hanno unito le forze per tornare nella galassia
+Molto, molto lontano, nel ritorno alla serie di fantascienza “Star Wars – Il risveglio della Forza”. Il contesto delle varie scene, ricche di montaggi computerizzati, è favorevole all'esplorazione di concetti scientifici. A titolo di esempio di questa premessa, possiamo evidenziare la scena dell'esplosione di un'astronave, la cui esplosione viene udita da altre astronavi nel vuoto dello spazio stellare. Riguardo a questo fatto, è corretto affermare che:
+- **A.** Questo non corrisponde alla realtà, poiché la propagazione del suono nel vuoto non è possibile.
+- **B.** Ciò accade in realtà, poiché il suono può propagarsi nel vuoto.
+- **C.** Ciò accade nella realtà, poiché il suono si propagherà insieme all'immagine dell'esplosione.
+- **D.** È vero, poiché le onde sonore sono onde di tipo elettromagnetico e non hanno bisogno di un mezzo per la loro
+propagazione.
+e) È vero, poiché minore è la densità del mezzo, maggiore sarà la velocità di propagazione delle onde sonore.
+OLIMPIADE BRASILIANA DI FISICA – 2016 1ª FASE – 19 MAGGIO 2016 LIVELLO I - Istruzione di base - 8ª e 9ª classe COMPILARE UTILIZZANDO LETTERE STAMPATELLE. NOME: ______________________________________________________________ CLASSE: _________________ TEL. PER CONTATTO:(___)_____________E-MAIL: ____________________________ SCUOLA:______________________________________________________ COMUNE:__________________________________REGIONE:__________ FIRMA: ____________________________________________ TABELLA DELLE RISPOSTE (mettere una X) Domanda a b c d e 01
 
 02
 
@@ -1468,29 +1401,24 @@ Domanda a b c d e
 19
 
 20
+
+**Topic:** [[Oscillations & Waves]]
+**Metodi:** [[Wave Equation (metodo)|Wave Equation]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1pUR0FqUMdvHsjonJhg31PKSGWEM2jzpZ/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-20. Recently, all fans of visionary director J.J. Abrams thrilled and united their efforts to return to the faraway galaxy in the revival of the science fiction series "Star Wars – The Force Awakens." The various scenes, rich in computer-generated imagery, provide a favorable context for exploring scientific concepts. Following this premise, we can highlight the scene in which the explosion of a spaceship is heard by other ships in the vacuum of outer space. Regarding this event, it is correct to state that:
-- **A.** this does not correspond to reality, because sound cannot propagate in a vacuum.
-- **B.** this occurs in reality, because sound can travel through a vacuum.
-- **C.** this happens in reality, since sound will propagate together with the image of the explosion.
-- **D.** this is true, because sound waves are electromagnetic waves and do not require a medium for propagation.
-e) this is true, because the less dense the medium, the greater the speed of sound wave propagation.
-
-OLYMPIAD BRASILEIRA DE FÍSICA – 2016
-FIRST ROUND – MAY 19, 2016
-LEVEL I - Elementary Education - 8th and 9th grades
-FILL IN USING CAPITAL LETTERS.
-NAME: ______________________________________________________________
-GRADE: _________________
-CONTACT PHONE: (___)_____________E-MAIL: ____________________________
-SCHOOL:______________________________________________________
-TOWN:__________________________________STATE:__________
-SIGNATURE: ____________________________________________
-ANSWER SHEET (mark an X)
-Question a b c d e
-01
+20. Recently, all fans of visionary director J. J. Abrams were thrilled and joined forces to return to the galaxy.
+Very, very far off, in the return to the science fiction series “Star Wars – The Force Awakens”. The context of the various scenes, which are rich in computer-generated imagery, is conducive to exploring scientific concepts. Following this premise, we can highlight the scene in which the explosion of a spacecraft is heard by other spacecraft in the vacuum of outer space. Regarding this fact, it is correct to state that:
+- **A.** This does not correspond to reality, since sound cannot propagate in a vacuum.
+- **B.** This actually happens, since sound can propagate in a vacuum.
+- **C.** This actually happens, since the sound will propagate together with the image of the explosion.
+- **D.** It is true, since sound waves are electromagnetic-type waves and do not need a medium for their
+propagation.
+e) It is true, since the less dense the medium is, the greater the speed of sound wave propagation will be.
+Brazilian Physics Olympiad – 2016 1st Round – May 19, 2016 Level I - Elementary Education - 8th and 9th Grades Fill in using block letters. Name: ______________________________________________________________ Grade: _________________ Contact Phone: (___)_____________ Email: ____________________________ School:______________________________________________________ Municipality:__________________________________ State:__________ Signature: ____________________________________________ Answer Table (put an X) Question a b c d e 01
 
 02
 
@@ -1529,3 +1457,9 @@ Question a b c d e
 19
 
 20
+
+**Topic:** [[Oscillations & Waves]]
+**Metodi:** [[Wave Equation (metodo)|Wave Equation]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1pUR0FqUMdvHsjonJhg31PKSGWEM2jzpZ/view)

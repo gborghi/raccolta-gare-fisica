@@ -10,6 +10,12 @@ pdf: gare di altri paesi/India/chimica/INChO-2011.pdf
 cluster: Termodinamica
 n_problemi: '6'
 tags:
+  - topic/thermodynamics
+  - topic/conservation-of-energy
+  - topic/electrostatics
+  - topic/gravitation
+  - topic/magnetism
+  - topic/astrophysics
   - kg/prova
   - anno/2011
   - paese/India

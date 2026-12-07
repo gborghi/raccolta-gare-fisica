@@ -118,17 +118,25 @@ Le quantità $d_L$ e $d_V$ rappresentano le distanze medie fra le molecole di ac
 
 <div class="qlang-split" data-lang="en"></div>
 
-**INTERMOLECULAR DISTANCE**
-
-The quantities $d_L$ and $d_V$ represent the average distances between water molecules, respectively in the liquid phase and in the vapor phase. Both phases are at a temperature of $100\ °\text{C}$ and atmospheric pressure; the vapor may be treated as an ideal gas. Using the following data, calculate the ratio $d_V / d_L$.
+**INTERMOLECULAR DISTANCE** The quantities $d_L$ and $d_V$ represent the average distances between water molecules in the liquid phase and the vapor phase, respectively. Both of these phases are at a temperature of $100\ °\text{C}$ and at atmospheric pressure; the vapor can be treated as an ideal gas. Using the following data, calculate the ratio $d_V / d_L$.
 
 **Data:**
 
-- Density of water in the liquid phase: $\rho_L = 1{,}0 \times 10^3\ \text{kg/m}^3$
+- Density of liquid water: $\rho_L = 1{,}0 \times 10^3\ \text{kg/m}^3$
 - Molar mass of water: $M = 1{,}8 \times 10^{-2}\ \text{kg/mol}$
 - Atmospheric pressure: $P_a = 1{,}0 \times 10^5\ \text{N/m}^2$
 - Gas constant: $R = 8{,}3\ \text{J/(mol·K)}$
 - Avogadro's number: $N_A = 6{,}0 \times 10^{23}\ \text{mol}^{-1}$
+
+
+---
+
+**Topic:** [[Kinetic Theory]], [[Thermodynamics]]
+**Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
+**Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Gas (object)|Gas]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1rqWeeCgKGYUTpoRvetJ6HraSuu5HwfEF/view)
+**Answer:** **12** · *deduced answer, not official*
 
 
 
@@ -175,31 +183,30 @@ Si può ottenere una tensione a dente di sega $V_0$ ai capi del condensatore $C$
 
 <div class="qlang-split" data-lang="en"></div>
 
-**SEMPLICE GENERATORE DI SEGNALI A DENTE DI SEGA**
-A welding tooth voltage $V_0$ can be obtained at the capacitor heads $C$ in the circuit shown below. $R$ is a variable resistance, $V_i$ is an ideal battery, SG (*spark gap*) is a pair of adjustable distance electrodes between which a spark can be triggered. When the potential difference between the electrodes reaches the discharge voltage $V_f$, a discharge in the air is produced that shortens the electrodes. The discharge remains until the potential difference between the same electrodes becomes very small.
+**SIMPLE SAWTOOTH SIGNAL GENERATOR** A sawtooth voltage $V_0$ can be obtained across the capacitor $C$ in the circuit shown in the figure. $R$ is a variable resistor, $V_i$ is an ideal battery, and SG (*spark gap*) is a pair of electrodes with an adjustable separation, between which a spark can jump. When the potential difference between the electrodes reaches the discharge voltage $V_f$, a discharge occurs in the air, short-circuiting the electrodes. The discharge persists until the potential difference between the same electrodes becomes very small.
 
-**a)** Draw the waveform of $V_0$ as a function of the time $t$ after the switch is closed.
+**a)** Draw the waveform of $V_0$ as a function of time $t$ after the switch is closed.
 
-**b)** What condition must be met to obtain a wave $V_0$ with sawdust that grows in a practically linear manner?
+**b)** What condition must be met to obtain a sawtooth $V_0$ wave that grows in a practically linear manner?
 
-**c)** Derives a simplified expression for the period $T$ of the waveform, valid when this condition is met.
+**c)** Derive a simplified expression for the period $T$ of the waveform, valid when this condition is satisfied.
 
-**d)** Cosa dovresti variare ($R$ e/o SG) per cambiare soltanto il periodo?
+**d)** What should you vary ($R$ and/or SG) to change only the period?
 
-**e)** Cosa dovresti variare ($R$ e/o SG) per cambiare soltanto l'ampiezza?
+**e)** What should you vary ($R$ and/or SG) to change only the amplitude?
 
-**f)** You are provided with an additional variable continuous voltage source. Design and draw a new circuit indicating the terminals where to obtain a voltage that is shaped like a wave of sawdust transferred vertically (as shown in Figure 2).
+**f)** An additional variable DC voltage source is provided to you. Design and draw a new circuit, indicating the terminals at which a voltage with a vertically shifted sawtooth waveform can be obtained (as shown in Figure 2).
 
 
 ---
 
 <!--fig:start-->
-**p.3** — Circuito generatore a dente di sega
+**p.3** — Sawtooth generator circuit
 ![[_attachments/IT-Theo1/IT-Theo1_p3_f2.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.3** — Figura 2: tensione a dente di sega
+**p.3** — Figure 2: sawtooth voltage
 ![[_attachments/IT-Theo1/IT-Theo1_p3_f3.png]]
 <!--fig:end-->
 

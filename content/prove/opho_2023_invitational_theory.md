@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OPhO 2023 — Invitational Theory — Quesito 1" data-tags="kg/prova,paese/International,comp/OPhO,topic/fluid-mechanics,argomento/fluidi,difficolta/5,multidisciplina/multi,object/pipe-tube,object/gas"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OPhO 2023 — Invitational Theory — Quesito 1" data-tags="kg/prova,paese/International,comp/OPhO,topic/fluid-mechanics,argomento/fluidi,difficolta/5,multidisciplina/multi,object/pipe-tube,object/gas,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -52,51 +52,40 @@ Answer the following for design i.
 **Topic:** [[Fluid Mechanics]], [[Thermodynamics]]
 **Metodi:** [[Continuity Equation (metodo)|Continuity Equation]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Gas (object)|Gas]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Gas (object)|Gas]]
 
 
 <div class="qlang-split" data-lang="it"></div>
 
 **T1: Booster**
 
-In questo problema, esploriamo un modello semplificato dei Solid Rocket Booster (SRB). Gli SRB sono integratori dei razzi liquidi e forniscono un enorme impulso al decollo a scapito di un impulso specifico inferiore. Hanno un design piuttosto semplice: un tubo contenente propellente solido con una cavità centrale che funge da camera di combustione. Mentre il combustibile solido brucia (deflagrata), i gas vengono forzati fuori dalla camera di combustione attraverso un fumo, producendo spinta. È opportuno scegliere una progettazione di camera di combustione che produca una spinta costante (per ridurre il carico strutturale della sonda) e che abbia anche una pressione e una temperatura interne costanti (per ridurre la tensione sul SRB). Sotto un diagramma, insieme a una forma tipica della camera di combustione.
+In questo problema, esploriamo un modello semplificato dei motori a razzo a propellente solido (SRB). Gli SRB sono integrativi dei razzi a propellente liquido e forniscono una spinta enorme al decollo, a scapito di un impulso specifico inferiore. Hanno una struttura piuttosto semplice: un tubo che contiene il propellente solido, con una cavità centrale che funge da camera di combustione. Mentre il combustibile solido brucia (deflagra), i gas vengono espulsi dalla camera di combustione attraverso una ugello, generando spinta. È auspicabile scegliere una configurazione della camera di combustione che produca una spinta costante (per ridurre il carico strutturale sull'astronave) e che comporti anche una pressione e una temperatura interne costanti (per ridurre le sollecitazioni sugli SRB). Di seguito è riportato uno schema, insieme a una forma tipica della camera di combustione.
 
-> [figura] Figura 1
-> ![[OPhO_2023_Invitational_Theory_p4_f1.png]]
-> La struttura di un SRB (a sinistra) e la forma di una camera tipica (a destra)
+> [!figure] Figura 1 > ![[OPhO_2023_Invitational_Theory_p4_f1.png]] > La struttura di un SRB (a sinistra) e la forma di una camera tipica (a destra)
 
-**Dati:**
-- Tasso di vaporizzazione della superficie del carburante: $v = 9\cdot10^{-3}\,\frac{\text{m}}{\text{s}}$
-- Lunghezza della camera di combustione: $l = 45\,\text{m}$
-- Radius della camera di combustione: $r_0 = 0.6\,\text{m}$
-- Densità del propellente: $\rho = 1500\,\frac{\text{kg}}{\text{m}^3}$
-- Massa molare del gas di scarico: $M = 0.040\,\frac{\text{kg}}{\text{mol}}$
-- Temperatura all'interno della camera: $T = 4000\,\text{K}$
-- Costante di gas ideale: $R = 8.31\,\frac{\text{J}}{\text{mol}\cdot\text{K}}$
+**Data:** - Tasso di vaporizzazione della superficie del combustibile: $v = 9\cdot10^{-3}\,\frac{\text{m}}{\text{s}}$ - Lunghezza della camera di combustione: $l = 45\,\text{m}$ - Raggio della camera di combustione: $r_0 = 0.6\,\text{m}$ - Densità del propellente: $\rho = 1500\,\frac{\text{kg}}{\text{m}^3}$ - Massa molare del gas di scarico: $M = 0.040\,\frac{\text{kg}}{\text{mol}}$ - Temperatura all'interno della camera: $T = 4000\,\text{K}$ - Costante dei gas ideali: $R = 8.31\,\frac{\text{J}}{\text{mol}\cdot\text{K}}$
 
-a) Indicare il tasso di combustione del carburante (in termini di $\frac{\text{kg}}{\text{s}}$) in funzione del tempo per le seguenti progettazioni della camera di combustione. Supponiamo che la camera di combustione non raggiunga mai le pareti del SRB.
+(a) Determina il tasso di consumo del combustibile (in termini di $\frac{\text{kg}}{\text{s}}$) in funzione del tempo per i seguenti progetti della camera di combustione. Si assuma che la camera di combustione non raggiunga mai le pareti dell'SRB.
 
-> [figura] Disegni (i) e (ii)
-> ![[OPhO_2023_Invitational_Theory_p4_f2.png]]
-> (i) Canale anulare (colline cilindrica vuota) di raggio interno $r_0$. - un canale di forma incrociata (più forma) di mezzo estensione $r_0$.
+> [!figure] Progetti (i) e (ii) > ![[OPhO_2023_Invitational_Theory_p4_f2.png]] > (i) Un canale anulare (cilindrico cavo) con raggio interno $r_0$. (ii) Un canale a forma di croce (a forma di più) con semiampiezza $r_0$.
 
-Rispondi al seguente per il progetto i.
+Rispondi alle seguenti domande per il design i.
 
-b) Calcolare la spinta come funzione del tempo. Se la temperatura e la pressione della camera restano costanti, la densità del gas è $\rho_g$.
+(b) Calcola la spinta in funzione del tempo. Si assuma che la temperatura e la pressione della camera rimangano costanti e che la densità del gas sia $\rho_g$.
 
-c) È valida l'ipotesi di condizioni interne costanti per questo progetto?
+(c) L'ipotesi di condizioni interne costanti per questa progettazione è valida?
 
-(d) Supponiamo che la temperatura sia costante, ma che la pressione cambie. Estimare entro un fattore 2 la pressione all'interno della camera in funzione del tempo.
+(d) Ora si supponga che la temperatura sia costante, ma che la pressione vari. Si stimi, con un errore massimo di un fattore 2, la pressione all'interno della camera in funzione del tempo.
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/11IOnB8aFagPw8I_xKkzU9FyudbIkd5ep/view)
 **Topic:** [[Fluid Mechanics]], [[Thermodynamics]]
 **Metodi:** [[Continuity Equation (metodo)|Continuity Equation]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Gas (object)|Gas]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Gas (object)|Gas]]
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OPhO 2023 — Invitational Theory — Quesito 2" data-tags="kg/prova,paese/International,comp/OPhO,topic/electrostatics,argomento/elettromagnetismo,difficolta/5,multidisciplina/multi,object/capacitor,object/wedge,object/cylinder"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OPhO 2023 — Invitational Theory — Quesito 2" data-tags="kg/prova,paese/International,comp/OPhO,topic/electrostatics,argomento/elettromagnetismo,difficolta/5,multidisciplina/multi,object/capacitor,object/wedge,object/cylinder,topic/mathematics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -181,75 +170,71 @@ We can apply the knowledge we have gained here to solve a familiar physical puzz
 
 <div class="qlang-split" data-lang="it"></div>
 
-**T2: Il potenziale complesso**
+**T2: Il Potenziale Complesso**
 
-### Una trasformazione conformale
+### Una trasformazione conforme
 
-Un numero complesso può essere pensato come un oggetto matematico che "stimola" due numeri reali. Un elemento $z$ dell'insieme di numeri complessi $\mathbb{C}$ può essere scritto come:
+Un numero complesso può essere considerato un oggetto matematico che "memorizza" due numeri reali. Un elemento $z$ dell'insieme dei numeri complessi $\mathbb{C}$ può essere scritto come:
 
 $$z = x + iy$$
 
-dove $i \equiv \sqrt{-1}$ è chiamata unità immaginaria e $x, y \in \mathbb{R}$. Con questo, si può pensare di costruire funzioni a valore complesso , vale a dire, una funzione $f : \mathbb{C} \to \mathbb{C}$:
+dove $i \equiv \sqrt{-1}$ è chiamata unità immaginaria, e $x, y \in \mathbb{R}$. Con questo, si può pensare di costruire funzioni a valori complessi — precisamente, una funzione $f : \mathbb{C} \to \mathbb{C}$:
 
 $$
 f(z) = f(x + iy) = w(x, y) + iu(x, y) \tag{1}
 $$
 
-Poiché i numeri complessi codificano due numeri reali $x$ e $y$, possiamo considerare funzioni a valore complesso che producono due funzioni a valore reale $w(x, y)$ e $u(x, y)$ che dipendono da $x, y$. Le funzioni multivariabili $w$ e $u$, essendo a valore reale, ci permettono di estendere il calcolo su $\mathbb{R}^2$ a $\mathbb{C}$. Vi viene dato che la composizione di due funzioni differenziabili complesse differenziabili produce un'altra funzione differenziabile complessa sul dominio appropriato.
+Poiché i numeri complessi codificano due numeri reali $x$ e $y$, possiamo considerare funzioni a valori complessi che producono due funzioni a valori reali $w(x, y)$ e $u(x, y)$ dipendenti da $x, y$. $w$ e $u$, essendo funzioni multivariabili a valori reali, ci permettono di estendere il calcolo su $\mathbb{R}^2$ a $\mathbb{C}$. È dato che la composizione di due funzioni complesse differenziabili produce un'altra funzione complessa differenziabile sul dominio appropriato.
 
-a) Partendo dalla definizione di una derivata nel calcolo a variabile singola, dimostrare che se $f$ indicato nel (1) è differenziabile complesso, $w$ e $u$ soddisfano:
+(a) Partendo dalla definizione di derivata nel calcolo a una variabile, dimostra che, se $f$ dato in (1) è complessivamente derivabile, $w$ e $u$ soddisfano:
 
 $$\frac{\partial w}{\partial x} = \frac{\partial u}{\partial y} \quad \text{and} \quad \frac{\partial w}{\partial y} = -\frac{\partial u}{\partial x}$$
 
-b) Indicare che $w(x, y)$ e $u(x, y)$ sono soluzioni dell'equazione 2D di Laplace:
+(b) Mostra che $w(x, y)$ e $u(x, y)$ sono soluzioni dell'equazione di Laplace in 2D:
 
 $$
 \nabla^2 \phi = \frac{\partial^2 \phi}{\partial x^2} + \frac{\partial^2 \phi}{\partial y^2} = 0 \tag{2}
 $$
 
-c) Una curva parametrizata $\gamma$ sul piano complesso può essere considerata come una funzione che prende un numero reale $t$ e produce un punto $\gamma(t)$ sul piano complesso. Due curve parametrizate $\gamma_1$ e $\gamma_2$ si intersecano in un certo punto $p = \gamma_1(t_1) = \gamma_2(t_2)$; le linee tangenti di queste due curve a $p$ formano un angolo $\alpha$. Indicare che le linee tangenti delle curve $f \circ \gamma_1$ e $f \circ \gamma_2$ a $f(p)$ formano lo stesso angolo $\alpha$, dove $\circ$ è la funzione di composizione.
+(c) Una curva parametrizzata $\gamma$ nel piano complesso può essere considerata come una funzione che prende un numero reale $t$ e restituisce un punto $\gamma(t)$ nel piano complesso. Due curve parametrizzate $\gamma_1$ e $\gamma_2$ si intersecano in un certo punto $p = \gamma_1(t_1) = \gamma_2(t_2)$; le rette tangenti a queste due curve in $p$ formano un angolo $\alpha$. Dimostrare che le rette tangenti alle curve $f \circ \gamma_1$ e $f \circ \gamma_2$ in $f(p)$ formano lo stesso angolo $\alpha$, dove $\circ$ è la funzione di composizione.
 
-Un sistema elettrostatico trasformato conformi
+### Un sistema elettrostatico trasformato conformemente
 
-Sappiamo dall'elettrostatica che in una regione libera da carica, il potenziale elettrostatico $\phi$ soddisfa l'equazione di Laplace $\nabla^2 \phi = 0$. Come abbiamo visto sopra, questo motiva l'idea di definire una funzione differenziabile complessa la cui parte reale è il potenziale elettrostatico  la differenziabilità complessa codifica il fatto che il potenziale elettrostatico soddisfa (2). Data una problematica di elettrostatica 2D in una regione senza carica, definiamo il potenziale complesso  $f(z)$ come:
+Dall'elettrostatica sappiamo che, in una regione priva di cariche, il potenziale elettrostatico $\phi$ soddisfa l'equazione di Laplace $\nabla^2 \phi = 0$. Come hai mostrato sopra, ciò suggerisce l'idea di definire una funzione complessa derivabile il cui parte reale sia il potenziale elettrostatico: la derivabilità complessa codifica il fatto che il potenziale elettrostatico soddisfa (2). Dato un problema di elettrostatica bidimensionale in una regione priva di cariche, definiamo il *potenziale complesso* $f(z)$ come:
 
 $$f(z) = \phi(x, y) + i\psi(x, y)$$
 
-se $\psi$ è una funzione ad un valore reale appropriato che soddisfa le condizioni di cui alla domanda 1, rendendo $f$ una funzione differenziabile complessa. Vi viene dato il teorema dell'unicità: l'equazione di Laplace 2D ha una soluzione unica che soddisfa le condizioni di confine specificate.
+dove $\psi$ è una funzione a valori reali appropriata che soddisfa le condizioni ricavate nella domanda 1, rendendo $f$ una funzione complessa derivabile. Ti viene fornito il teorema di unicità: l'equazione di Laplace in 2D ammette una soluzione unica che soddisfa condizioni al contorno specificate.
 
-d) Considerato un problema di elettrostatica 2D e un potenziale complesso appropriato $f$, scrivere la derivata $\frac{\mathrm{d}f}{\mathrm{d}z}$ in termini dei componenti $x$ e $y$ del campo elettrico: $\mathbf{E}(x, y) = E_x(x, y)\hat{x} + E_y(x, y)\hat{y}$.
+(d) Dato un problema di elettrostatica bidimensionale e un potenziale complesso appropriato $f$, si scriva la derivata $\frac{\mathrm{d}f}{\mathrm{d}z}$ in termini delle componenti $x$ e $y$ del campo elettrico: $\mathbf{E}(x, y) = E_x(x, y)\hat{x} + E_y(x, y)\hat{y}$.
 
-(e) Indicare che la funzione $\phi(x, y) = \frac{\phi_0}{\pi}\arctan\frac{y}{x}$ soddisfa l'equazione 2D Laplace con la condizione di confine $\phi(x > 0, 0) = 0$ mentre $\phi(x < 0, 0) = \phi_0$.
+(e) Dimostrare che la funzione $\phi(x, y) = \frac{\phi_0}{\pi}\arctan\frac{y}{x}$ soddisfa l'equazione di Laplace in 2D con la condizione al contorno $\phi(x > 0, 0) = 0$ mentre $\phi(x < 0, 0) = \phi_0$.
 
-f) La funzione logaritmica complessa è definita a $z = re^{i\theta}$ come $\log(z) = \log|r| + i\theta$ per $r \neq 0$, $0 < \theta < 2\pi$. Mostra che il piano della metà superiore $\mathcal{H}$ (punti sul piano complesso con una parte immaginaria positiva), sotto la mappa del logaritmo, si trasforma in una striscia delimitata da $\text{Im}(z) = 0$ e $\text{Im}(z) = \pi$. Si può supporre che la funzione logaritmica sia complessa differenziabile su $\mathcal{H}$ e che il suo inverso sia $e^z$ per questo problema.
+(f) La funzione logaritmo complesso è definita in $z = re^{i\theta}$ come $\log(z) = \log|r| + i\theta$ per $r \neq 0$, $0 < \theta < 2\pi$. Dimostrare che il semipiano superiore $\mathcal{H}$ (i punti del piano complesso aventi parte immaginaria positiva), sotto l'applicazione logaritmo, si trasforma in una striscia delimitata da $\text{Im}(z) = 0$ e $\text{Im}(z) = \pi$. Si può supporre che la funzione logaritmo sia complessivamente derivabile in $\mathcal{H}$ e che, per questo problema, il suo inverso sia $e^z$.
 
-g) A partire dal potenziale elettrostatico di e, trovare il potenziale elettrostatico nella regione tra due piastre di condensatore infinitamente grandi separate da distanza $d$. Argumentare attentamente perché questo metodo dà la soluzione corretta.
+(g) Partendo dal potenziale elettrostatico in (e), determina il potenziale elettrostatico nella regione compresa tra due piastre di condensatore infinite, separate da una distanza $d$. Argomenta con attenzione perché questo metodo fornisce la soluzione corretta.
 
-h) Indicare che la funzione $f(z) = \frac{i(1 - z)}{(1 + z)}$ mappa il cerchio unitario $\mathcal{C}$, centrato all'origine, alla linea reale e all'interno del cerchio a $\mathcal{H}$. Determina l'inverso $g$ della funzione $f$ e spiega perché esiste una corrispondenza uno a uno tra i punti delimitati da $\mathcal{C}$ e $\mathcal{H}$.
+(h) Dimostra che la funzione $f(z) = \frac{i(1 - z)}{(1 + z)}$ mappa il cerchio unitario $\mathcal{C}$, centrato nell'origine, sulla retta reale e l'interno del cerchio su $\mathcal{H}$. Determina l'inversa $g$ della funzione $f$ e spiega perché esiste una corrispondenza biunivoca tra i punti delimitati da $\mathcal{C}$ e $\mathcal{H}$.
 
-(i) Trovare il potenziale elettrostatico nella regione tra una barra infinita di densità di carica $\lambda$ e un guscio cilindrico conduttore concentrico, collegato a terra, di raggio $R$.
+(i) Determinare il potenziale elettrostatico nella regione compresa tra un'asta infinita di densità di carica $\lambda$ e una guscio cilindrico conduttore concentrico messo a terra, di raggio $R$.
 
-(j) Ora consideriamo la stessa asta infinita sospesa sopra una piastra conduttrice a terra ad un'altezza $h$. Utilizzare i risultati per le domande h) e i) per derivare il potenziale elettrostatico $\phi$ nella regione sopra la targa.
+(j) Ora si consideri la stessa sbarra infinita sospesa sopra una piastra conduttrice a potenziale di riferimento zero, a un'altezza di $h$. Utilizzando i risultati ottenuti per le domande (h) e (i), si ricavi il potenziale elettrostatico $\phi$ nella regione sopra la piastra.
 
-k) Considerare la curva $C$ mostrata nella figura seguente. Vi viene data che l'immagine di $\mathrm{d}l$ è $\mathrm{d}l'$. Se prendiamo qualche elemento di linea $\mathrm{d}l$ sulla curva $C$, trovi il fattore di scalazione per la sua immagine $\mathrm{d}l'$ di $f(C)$. Questo è noto come una trasformazione conforme **in cui la mappatura è una funzione olomorfa**.
+(k) Si consideri la curva $C$ mostrata nella figura sottostante. È dato che l'immagine di $\mathrm{d}l$ è $\mathrm{d}l'$. Se si prende un certo elemento di linea $\mathrm{d}l$ sulla curva $C$, si determini il fattore di scala per la sua immagine $\mathrm{d}l'$ di $f(C)$. Questo è noto come *trasformazione conforme* in cui la mappa è una *funzione olomorfa*.
 
-L) Prendere $C$ per rappresentare una superficie conduttiva. Se $\phi$ è una soluzione appropriata dell'equazione 2D Laplace che soddisfa $\phi|_C = 0$, trovare espressioni per la superficie a $\mathrm{d}l$, il potenziale elettrostatico $\phi'$ soddisfa $\phi'|_{f(C)} = 0$ e la carica superficiale a $\mathrm{d}l'$ da $\phi'$.
+(l) Si faccia in modo che $C$ rappresenti una superficie conduttrice. Se $\phi$ è una soluzione appropriata dell'equazione di Laplace in 2D che soddisfa $\phi|_C = 0$, si trovino le espressioni per la superficie in $\mathrm{d}l$, per il potenziale elettrostatico $\phi'$ che soddisfa $\phi'|_{f(C)} = 0$, e per la carica di superficie in $\mathrm{d}l'$ a partire da $\phi'$.
 
-m) Verificare che i risultati delle domande k) e l) siano coerenti.
+(m) Verifica che i tuoi risultati per le domande (k) e (l) siano coerenti.
 
-> [fig.] Curva $C$ e la sua immagine $f(C)$
-> ![[OPhO_2023_Invitational_Theory_p6_f1.png]]
-> Una curva $C$ con elemento di linea $\mathrm{d}l$ (componenti $\mathrm{d}x$, $\mathrm{d}y$) e normale $\boldsymbol{n}$, mappata da $f(z) = u(x, y) + iv(x, y)$ alla curva $f(C)$ con elemento di linea $\mathrm{d}l'$ e normale $\boldsymbol{n}'$.
+> [!figure] Curva $C$ e la sua immagine $f(C)$ > ![[OPhO_2023_Invitational_Theory_p6_f1.png]] > Una curva $C$ con elemento di linea $\mathrm{d}l$ (componenti $\mathrm{d}x$, $\mathrm{d}y$) e normale uscente $\boldsymbol{n}$, mappata da $f(z) = u(x, y) + iv(x, y)$ sulla curva $f(C)$ con elemento di linea $\mathrm{d}l'$ e normale $\boldsymbol{n}'$.
 
-### sull'interazione elettrostatica tra una carica di linea e una cucina di condotta
+### Sull'interazione elettrostatica tra una carica lineare e una cuneo conduttore
 
-Possiamo applicare le conoscenze che abbiamo acquisito qui per risolvere un puzzle fisico familiare. Questo puzzle è stato ampiamente conosciuto e popolare in casi specifici (ad esempio: La struttura di un'immagine è molto più semplice da risolvere usando il metodo di immagine), ma manca di generalità. Considerate una cucina conduttiva a terra, infinitamente grande, con un angolo di apertura $\theta$. All'interno della cucina, c'è una linea retta sottile, infinitamente lunga, con una densità di carica uniforme di $Q$ per unità di lunghezza, posizionata parallela al bordo della cucina. La distanza tra la linea e il bordo è $L$, il piano che attraversa sia la linea che il bordo fa un angolo $\alpha$ con una faccia della cuccia.
+Possiamo applicare le conoscenze acquisite qui per risolvere un noto rompicapo fisico. Questo rompicapo è stato ampiamente noto e popolare in casi specifici (ad esempio, facilmente risolvibile mediante il metodo dell'immagine), ma manca di generalità. Si consideri una cunea conduttrice, a massa a terra, infinitamente estesa, con angolo di apertura $\theta$. All'interno della cunea vi è una linea retta sottile, infinitamente lunga, con densità di carica uniforme pari a $Q$ per unità di lunghezza, disposta parallelamente al bordo della cunea. La distanza tra la linea e il bordo è $L$; il piano che passa sia per la linea sia per il bordo forma un angolo $\alpha$ con una faccia della cunea.
 
-> [!figura] carica di linea all'interno di una ciglia conduttrice
-> ![[OPhO_2023_Invitational_Theory_p7_f1.png]]
-> Un'angolazione di apertura $\theta$ con un'angolazione di conduttore a terra; una carica di linea $Q$ a distanza $L$ dal bordo, con il piano attraverso la linea e l'angolo di apertura $\alpha$ con una faccia.
+> [!figure] Carica lineare all'interno di una cuneo conduttore > ![[OPhO_2023_Invitational_Theory_p7_f1.png]] > Un cuneo conduttore a terra con angolo di apertura $\theta$; una carica lineare $Q$ a distanza $L$ dal bordo, con il piano passante per la carica lineare e il bordo che forma un angolo $\alpha$ con una faccia.
 
-n) Indicare la direzione e la magnitudine della forza elettrica che agisce sulla linea per unità di lunghezza. Risolvi il caso generale di $2\pi > \theta > \alpha$, poi valuta la tua risposta nell'unità di $kQ^2/L$, per $\theta = 120^\circ$ e $\alpha = 30^\circ$.
+(n) Determina la direzione e l'intensità della forza elettrica che agisce sul filo per unità di lunghezza. Risolvi il caso generale di $2\pi > \theta > \alpha$, poi esprimi il risultato nella unità di $kQ^2/L$, per $\theta = 120^\circ$ e $\alpha = 30^\circ$.
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/11IOnB8aFagPw8I_xKkzU9FyudbIkd5ep/view)
 **Topic:** [[Electrostatics]], [[Mathematics]]
@@ -259,7 +244,7 @@ n) Indicare la direzione e la magnitudine della forza elettrica che agisce sulla
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OPhO 2023 — Invitational Theory — Quesito 3" data-tags="kg/prova,paese/International,comp/OPhO,topic/gravitation,argomento/gravitazione-e-astrofisica,difficolta/5,multidisciplina/multi,object/black-hole,object/photon,object/star"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OPhO 2023 — Invitational Theory — Quesito 3" data-tags="kg/prova,paese/International,comp/OPhO,topic/gravitation,argomento/gravitazione-e-astrofisica,difficolta/5,multidisciplina/multi,object/black-hole,object/photon,object/star,topic/special-relativity"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -343,46 +328,45 @@ In this problem, we will be analyzing the optical effects for an observer next t
 
 <div class="qlang-split" data-lang="it"></div>
 
-T3: Relatività generale
+**T3: Relatività generale**
 
-### L'alfabeto delle metriche dello spazio-tempo
+### L'alfabeto delle metriche dello spaziotempo
 
-Nel calcolo multivariabile, studiamo la generalizzazione degli elementi di linea a vari sistemi di coordinate. Un sistema di coordinate in $\mathbb{R}^3$ può essere descritto con una funzione $\psi$ che prende un punto $(x, y, z) \in \mathbb{R}^3$ e produce le tre coordinate che descrivono lo stesso punto nel sistema di coordinate. Ad esempio, le coordinate sferiche $\psi$ descritte sarebbero definite come $\psi(x, y, z) = (r, \theta, \phi)$. Poiché deve esserci una rappresentazione unica di ogni punto in $\mathbb{R}^3$ nelle coordinate $\psi$ (es. $r = 3, \theta = \frac{\pi}{2}, \phi = \pi$ non può corrispondere a due punti nello spazio 3D) deve esserci una corrispondenza uno a uno tra i punti di $\mathbb{R}^3$ e i punti descritti nelle coordinate $\psi$. Quindi, c'è una funzione inversa ben definita $\psi^{-1}$. In coordinate sferiche, ad esempio, $\psi^{-1}(r, \theta, \phi) = (x, y, z)$.
+Nel calcolo multivariabile, studiamo la generalizzazione degli elementi di linea a vari sistemi di coordinate. Un sistema di coordinate in $\mathbb{R}^3$ può essere descritto da una funzione $\psi$ che prende un punto $(x, y, z) \in \mathbb{R}^3$ e restituisce le tre coordinate che descrivono lo stesso punto nel sistema di coordinate. Ad esempio, la $\psi$ che descrive le coordinate sferiche sarebbe definita come $\psi(x, y, z) = (r, \theta, \phi)$. Poiché deve esistere una rappresentazione unica di ciascun punto in $\mathbb{R}^3$ nelle coordinate $\psi$ (ad es., $r = 3, \theta = \frac{\pi}{2}, \phi = \pi$ non può corrispondere a due punti nello spazio tridimensionale), deve esserci una corrispondenza biunivoca tra i punti in $\mathbb{R}^3$ e i punti descritti nelle coordinate $\psi$. Pertanto, esiste una funzione inversa ben definita $\psi^{-1}$. Nelle coordinate sferiche, per esempio, $\psi^{-1}(r, \theta, \phi) = (x, y, z)$.
 
-Supponiamo di avere un sistema di coordinate $\psi(x, y, z) = (q_1, q_2, q_3)$. Chiediamo una domanda molto importante: se facciamo un incremento di $dq_i$ in ogni $q_i$ nelle coordinate $\psi$, qual è la distanza fisica tra i punti di partenza e di fine in $\mathbb{R}^3$? In altre parole, qual è la distanza tra i punti $\psi^{-1}(q_1 + dq_1, q_2 + dq_2, q_3 + dq_3)$ e $\psi^{-1}(q_1, q_2, q_3)$? Questa distanza è nota come l'elemento *linea* generato da un sistema di coordinate $\psi$. Se il sistema di coordinate è *ortogonale*, il che significa che i vettori base $\hat{q}_1$, $\hat{q}_2$, $\hat{q}_3$ sono tutti reciprocamente perpendicolari, sappiamo che i spostamenti fisici nel prendere $q_i \to q_i + dq_i$ sono in direzioni perpendicolari in $\mathbb{R}^3$, quindi possiamo trovare l'elemento di linea con teorema di Pitagora.
+Supponiamo di avere un sistema di coordinate $\psi(x, y, z) = (q_1, q_2, q_3)$. Poniamo una domanda molto importante: se in ciascun $q_i$ delle coordinate $\psi$ applichiamo un incremento di $dq_i$, qual è la distanza fisica tra il punto di partenza e quello di arrivo in $\mathbb{R}^3$? In altre parole, qual è la distanza tra i punti $\psi^{-1}(q_1 + dq_1, q_2 + dq_2, q_3 + dq_3)$ e $\psi^{-1}(q_1, q_2, q_3)$? Questa distanza è nota come *elemento di linea* generato da un sistema di coordinate $\psi$. Se il sistema di coordinate è *ortogonale*, il che significa che i vettori di base $\hat{q}_1$, $\hat{q}_2$, $\hat{q}_3$ sono tutti mutuamente perpendicolari, sappiamo che gli spostamenti fisici compiuti percorrendo $q_i \to q_i + dq_i$ avvengono in direzioni perpendicolari in $\mathbb{R}^3$, quindi possiamo determinare l'elemento di linea mediante il teorema di Pitagora.
 
-a) Indicare che per un sistema di coordinate ortogonali $\psi$ in un $\mathbb{R}^n$ arbitrario, il quadrato dell'elemento di linea $ds^2$ ha la forma $\sum_{i=1}^{n} g_i(q_1, \ldots, q_n) dq_i^2$ dove ogni $g_i$ è una funzione di $q_1, \ldots, q_n$. Trova un'espressione per $g_i$ in termini di derivati di $\psi$ o $\psi^{-1}$.
+(a) Dimostrare che, per un sistema di coordinate ortogonali $\psi$ in un $\mathbb{R}^n$ arbitrario, il quadrato dell'elemento di linea $ds^2$ ha la forma $\sum_{i=1}^{n} g_i(q_1, \ldots, q_n) dq_i^2$, dove ciascun $g_i$ è una funzione di $q_1, \ldots, q_n$. Trovare un'espressione per $g_i$ in termini delle derivate di $\psi$ o $\psi^{-1}$.
 
-Possiamo pensare agli osservatori fisici come a sistemi di coordinate. Se un osservatore arbitrario in movimento nello spazio-tempo misura un evento $(t, x, y, z)$, le coordinate viste dall'osservatore possono essere espresse come $\psi(t, x, y, z)$ da una funzione $\psi$. Risulta che la relatività speciale può essere descritta con la matematica che abbiamo sviluppato finora. In particolare, possiamo considerare la misurazione delle lunghezze spazio-tempo integrando l'elemento di linea lungo i percorsi nello spazio-tempo. Vi viene dato che per qualsiasi osservatore  con il sistema di coordinate $\psi \equiv (t, x, y, z)$, l'elemento di linea è dato da $ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2$.
+Possiamo considerare gli osservatori fisici come sistemi di coordinate. Se un osservatore arbitrario in movimento nello spaziotempo misura un evento $(t, x, y, z)$, le coordinate osservate dall'osservatore possono essere espresse come $\psi(t, x, y, z)$ mediante una certa funzione $\psi$. Si scopre che la relatività speciale può essere descritta con la matematica che abbiamo sviluppato finora. In particolare, possiamo considerare la misura delle lunghezze nello spaziotempo tramite l'integrazione dell'elemento di linea lungo dei percorsi nello spaziotempo. È dato che, per *qualsiasi* osservatore dotato del sistema di coordinate $\psi \equiv (t, x, y, z)$, l'elemento di linea è dato da $ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2$.
 
-b) È un risultato ben noto della relatività speciale che le lunghezze spazio-tempo sono misurate per essere le stesse indipendentemente dal quadro. Risolvi il paradosso dei gemelli integrando l'elemento di linea lungo la linea mondiale della nave spaziale gemella.
+(b) È un risultato ben noto della relatività speciale che le lunghezze spaziotemporali risultano uguali indipendentemente dal sistema di riferimento. Risolvi il paradosso dei gemelli integrando l'elemento di linea lungo la linea d'universo del gemello a bordo della nave spaziale.
 
-Risulta che la fisica in campi gravitazionali deboli può essere descritta anche con la matematica che abbiamo sviluppato finora. Considera un sistema a 1 dimensione con un potenziale gravitazionale indipendente dal tempo $\Phi(x)$.
+Si scopre che la fisica nei campi gravitazionali deboli può essere descritta anche con la matematica che abbiamo sviluppato finora. Si consideri un sistema monodimensionale con un potenziale gravitazionale indipendente dal tempo $\Phi(x)$.
 
-c) Un importante postulato della relatività generale afferma che gli osservatori che si muovono esclusivamente sotto l'influenza della gravità seguono il percorso con la lunghezza spaziale-tempo più lunga. Supponiamo che un osservatore di questo sistema prenda un percorso parametrizzato da una variabile $\sigma \in [0, \sigma_f]$: $(t(\sigma), x(\sigma), y(\sigma), z(\sigma))$. Mostrare che l'elemento di linea $ds^2 = -(1 + 2\Phi(x)) dt^2 + (1 - 2\Phi(x)) dx^2$ genera equazioni di movimento coerenti con le leggi di Newton (negliendone la relatività speciale).
+(c) Un importante postulato della relatività generale afferma che gli osservatori che si muovono esclusivamente sotto l'influenza della gravità percorrono la traiettoria con la lunghezza spazio-temporale più grande. Si supponga che un osservatore di questo sistema percorra una traiettoria parametrizzata da una variabile $\sigma \in [0, \sigma_f]$: $(t(\sigma), x(\sigma), y(\sigma), z(\sigma))$. Si dimostri che l'elemento di linea $ds^2 = -(1 + 2\Phi(x)) dt^2 + (1 - 2\Phi(x)) dx^2$ genera equazioni del moto compatibili con le leggi di Newton (trascurando la relatività speciale).
 
-> [!indizio] Indizio
-> Si riferisce all'equazione di Euler-Lagrange, ma non è necessario eseguire la derivazione per risolvere questo problema.
+> [!hint] Suggerimento > Fai riferimento all'equazione di Euler-Lagrange, ma NON devi eseguire la derivazione per risolvere questo problema.
 
-d) Derivare una dichiarazione di dilatazione temporale a un punto $(x, y, z)$.
+(d) Deriva un'enunciazione della dilatazione del tempo in un punto $(x, y, z)$.
 
-### La Metrica dello Spazio-Tempo di un buco nero
+### La metrica spaziotemporale di un buco nero
 
-Come abbiamo visto nella parte 1, la metrica Minkowski descrive la geometria dello spazio-tempo nella relatività speciale ed è data come
+Come abbiamo visto nella parte 1, la metrica di Minkowski descrive la geometria dello spaziotempo nella relatività speciale ed è data da
 
 $$ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2.$$
 
-Nella relatività generale, il risultato è più complesso, e descriviamo lo spazio-tempo attraverso la metrica di Schwarzschild, una soluzione delle equazioni di Einstein sotto la simmetria sferica. L'intervallo spaziale-tempo in coordinate sferiche può essere espresso in termini di tempo corretto $\tau$ e velocità di luce $c$ come
+Nella relatività generale, il risultato è più complesso, e descriviamo lo spaziotempo mediante la metrica di Schwarzschild, una soluzione delle equazioni di Einstein in condizioni di simmetria sferica. L'intervallo spaziotemporale in coordinate sferiche può essere espresso in termini del tempo proprio $\tau$ e della velocità della luce $c$ come
 
 $$ds^2 = -c^2 d\tau^2 = -\left(1 - \frac{r_s}{r}\right) c^2 dt^2 + \frac{dr^2}{1 - \frac{r_s}{r}} + r^2 (d\theta^2 + \sin^2\theta \, d\phi^2)$$
 
-dove $t$ è il tempo delle coordinate, $r$ è la coordinata radial, $\theta$ è l'angolo polare, $\phi$ è la coordinata azimutare e $r_s$ è il raggio Schwarzschild di un corpo di massa. Il raggio di Schwarzschild è correlato alla massa del corpo $M$ da $r_s = \frac{2GM}{c^2}$, dove $G$ è la costante gravitazionale universale.
+dove $t$ è il tempo di coordinate, $r$ è la coordinata radiale, $\theta$ è l'angolo polare, $\phi$ è la coordinata azimutale e $r_s$ è il raggio di Schwarzschild di un corpo massiccio. Il raggio di Schwarzschild è legato alla massa $M$ del corpo mediante $r_s = \frac{2GM}{c^2}$, dove $G$ è la costante gravitazionale universale.
 
-La relatività generale descrive la gravità come conseguenza della curva dello spazio-tempo. La geodetica generalizza le linee rette allo spazio-tempo curvo e è molto utile come risultato. Nel seguente problema, l'equazione geodetica radial può essere utile:
+La relatività generale descrive la gravità come conseguenza della curvatura dello spaziotempo. Le geodetiche generalizzano le rette nello spaziotempo curvo e, di conseguenza, sono molto utili. Nel problema seguente, l'equazione geodetica radiale potrebbe essere d'aiuto:
 
 $$\frac{\mathrm{d}^2 r}{\mathrm{d}\tau^2} + \Gamma^r_{\mu\nu} \frac{\mathrm{d}\mu}{\mathrm{d}\tau} \frac{\mathrm{d}\nu}{\mathrm{d}\tau} = 0$$
 
-dove $\Gamma$ rappresenta un simbolo di Christoffel. I termini pertinenti di $\Gamma$ sono $\Gamma^t_{tt}$, $\Gamma^r_{rr}$, $\Gamma^r_{\theta\theta}$ e $\Gamma^r_{\phi\phi}$. Definire $B = 1 - \frac{r_s}{r}$, quindi possiamo ottenere:
+dove $\Gamma$ rappresenta un simbolo di Christoffel. I termini rilevanti di $\Gamma$ sono $\Gamma^t_{tt}$, $\Gamma^r_{rr}$, $\Gamma^r_{\theta\theta}$ e $\Gamma^r_{\phi\phi}$. Definisci $B = 1 - \frac{r_s}{r}$, poi possiamo ottenere:
 
 $$\Gamma^t_{tt} = \frac{c^2 B \frac{\mathrm{d}B}{\mathrm{d}r}}{2}$$
 
@@ -392,25 +376,23 @@ $$\Gamma^r_{\theta\theta} = -rB$$
 
 $$\Gamma^r_{\phi\phi} = -Br\sin^2\theta$$
 
-La sfera fotonica
+### La Sfera di Fotoni
 
-Nel 2019, la prima immagine di un buco nero è stata scattata nel 2019 dal Event Horizon Telescope (EHT) al centro della galassia M87. L'immagine storica del buco nero mostrava un anello luminoso di luce che circondava l'abisso oscuro noto come "anello dei fotoni". In questa regione, i raggi di luce seguono percorsi circolari chiusi a causa della forte forza gravitazionale del buco nero. Quando un fotone segue un percorso circolare chiuso sull'anello fotonico, può effettivamente orbitare il buco nero più volte prima di sfuggire all'infinito o di essere catturato dall'orizzonte degli eventi. Questo fenomeno è conosciuto come "sfera fotonica".
+Nel 2019, la prima immagine di un buco nero fu ottenuta nel 2019 dal Telescopio dell'Orizzonte degli Eventi (EHT) al centro della galassia M87. L'immagine storica del buco nero mostrava un anello luminoso di luce che circondava l'abisso oscuro, noto come "anello dei fotoni". In questa regione, i raggi di luce seguono percorsi circolari chiusi a causa della forte attrazione gravitazionale del buco nero. Quando un fotone percorre un cammino circolare chiuso sull'anello dei fotoni, può effettivamente orbitare attorno al buco nero più volte prima di fuggire all'infinito o di essere catturato dall'orizzonte degli eventi. Questo fenomeno è noto come "sfera dei fotoni".
 
-> [figura] Figura 2
-> ![[OPhO_2023_Invitational_Theory_p9_f1.png]]
-> Collaborazione con il Telescopio Event Horizon
+> [!figure] Figura 2 > ![[OPhO_2023_Invitational_Theory_p9_f1.png]] > Collaborazione del Telescopio dell'Orizzonte degli Eventi
 
-In questo problema analizzeremo gli effetti ottici per un osservatore vicino a un buco nero. Supponiamo per un caso idealizzato che il buco nero abbia una massa $M = 15 M_\odot$ e non sia carico e non ruota.
+In questo problema, analizzeremo gli effetti ottici per un osservatore situato accanto a un buco nero. Si supponga, per un caso idealizzato, che il buco nero abbia una massa $M = 15 M_\odot$ e sia privo di carica e non rotante.
 
-e) dimostrare che il raggio minimo dell'anello fotonico del buco nero segue la relazione $r_p = \frac{3}{2} r_s$.
+(e) Dimostra che il raggio minimo dell'anello fotone del buco nero segue la relazione $r_p = \frac{3}{2} r_s$.
 
-(f) Bill si trova vicino al buco nero a una distanza $r_p$. Supponiamo che la larghezza di Bill sia $w = 2\delta$ dove $\delta = 0.25$ m. Sketta trajectorie dei raggi luminosi che mostra come Bill vede la sua schiena. Determinare l'intervallo per l'angolo di visione $\alpha$ che lo consente.
+(f) Bill si trova vicino al buco nero, a una distanza di $r_p$. Si assuma che la larghezza di Bill sia $w = 2\delta$, con $\delta = 0.25$ m. Disegna le traiettorie dei raggi di luce per mostrare come Bill potrebbe vedere la propria schiena. Determina l'intervallo dell'angolo di visuale $\alpha$ che rende possibile ciò.
 
-g) Circa quale è il periodo orbitale (in millisecondi) di un fotone singolare nel tempo di coordinata $t$ intorno al buco nero. A quale massa di buco nero sarebbe questo tempo maggiore del tempo di reazione visiva di un umano $t_r = 150$ ms (il che significa che se chiudi gli occhi, ci vorrebbe un po' di tempo per visualizzare di nuovo la schiena)? Questa massa è possibile?
+(g) Approssimativamente, qual è il periodo orbitale (in millisecondi) di un singolo fotone nel tempo di coordinate $t$ attorno al buco nero? A quale massa di un buco nero questo tempo sarebbe superiore al tempo di reazione visiva di un essere umano, pari a $t_r = 150$ ms (il che significa che, se chiudessi gli occhi, ci vorrebbe un po' di tempo prima che riesca di nuovo a visualizzare la propria schiena)? Questa massa è possibile?
 
-h) Propone un metodo (reale o no) per Bill di avvicinarsi al buco nero in modo sicuro senza essere strappato dalla gravità. Se non credi che ci sia un metodo possibile, allora spiega il motivo. Potresti voler consultare varie fonti per informazioni. Per semplificare il processo e evitare che i team cerchino dati come "stress di taglio di un essere umano", supponiamo che Bill sia un oggetto cilindrico fatto di un materiale di vostra scelta che ha una densità uniforme, un raggio $\delta$ e una lunghezza di $L = 1.75$ m. Bill possiede eccezionali capacità ingegneristiche, che gli consentono di costruire praticamente qualsiasi cosa, purché soddisfi i principi conservatori della fisica.
+(h) Proponi un metodo (realistico o meno) per consentire a Bill di avvicinarsi in sicurezza al buco nero senza essere strappato a pezzi dalla gravità. Se ritieni che non esista alcun metodo possibile, spiega le ragioni di tale convinzione. Potresti voler consultare varie fonti per ottenere informazioni. Per semplificare il processo ed evitare che i gruppi cerchino dati come "sforzo di taglio di un essere umano", supponi che Bill sia un oggetto cilindrico realizzato con un materiale a tua scelta, dotato di densità uniforme, raggio $\delta$ e lunghezza pari a $L = 1.75$ m. Bill possiede capacità ingegneristiche eccezionali, che gli consentono di costruire praticamente qualsiasi cosa, purché questa rispetti i principi conservativi della fisica.
 
-(i) Supponiamo che la galassia abbia $N_{\text{star}}$ stelle, ciascuna emettendo luce isotropicamente con la stessa potenza totale $L$. Supponiamo che le stelle siano distribuite uniformemente in un volume sferico di raggio $R$. Per un caso ideale in cui il percorso della luce dalle stelle non sia ostacolato da altri oggetti celesti, si stima il numero atteso di fotoni dalla luce stellare che contribuirebbero all'anello dei fotoni o cadrebbero nell'orizzonte degli eventi per unità di tempo.
+(i) Supponiamo che la galassia abbia $N_{\text{star}}$ stelle, ciascuna delle quali emetta luce in modo isotropo con la stessa potenza totale $L$. Si assuma che le stelle siano distribuite uniformemente in tutto un volume sferico di raggio $R$. Nel caso ideale in cui il percorso della luce proveniente dalle stelle non sia ostruito da alcun altro oggetto celeste, si stimi il numero atteso di fotoni provenienti dalla luce stellare che contribuirebbero all'anello fotopico o che cadrebbero nell'orizzonte degli eventi per unità di tempo.
 
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/11IOnB8aFagPw8I_xKkzU9FyudbIkd5ep/view)
 **Topic:** [[Gravitation]], [[Special Relativity]]

@@ -416,4 +416,8 @@ Alice and Bob continue to argue.
 ![[_attachments/TCQsmc-IPhO16 - Theory Q1 - Italiano/TCQsmc-IPhO16 - Theory Q1 - Italiano_p5_f5.png]]
 <!--fig:end-->
 
+**Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]], [[Oscillations & Waves]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Disk (object)|Disk]], [[Inclined Plane (object)|Inclined Plane]], [[Spring (object)|Spring]]
 **Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Ceup2ygIG6iTWFdE8OlJsb-p8yHg3xj5/view)

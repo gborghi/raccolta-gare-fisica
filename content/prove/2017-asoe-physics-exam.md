@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="ASOE 2017 — Quesito 1" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/block,object/planet"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="ASOE 2017 — Quesito 1" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/block,object/planet,topic/newtonian-mechanics,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -52,10 +52,11 @@ La forza di reazione alla forza gravitazionale della Terra sul libro è:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Block (object)|Block]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1ekBVA50Imeu4pU7QJLvljG_uM9-zz5Bz/view)
+**Risposta:** **E**
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="ASOE 2017 — Quesito 2" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="ASOE 2017 — Quesito 2" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -89,24 +90,17 @@ c⃝Australian Science Innovations 2017 ABN 81731558309
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 2
-Un grande camion si rompe sulla strada e riceve l'aiuto di una piccola auto compatta come mostrato in
-la figura qui sotto.
-Il conducente cerca di spingere il camion con l'auto. Purtroppo, il camionista ha lasciato i freni.
-sul camion, e nessuno dei veicoli si muove. Perché il camion non si muove?
-a. Perché la forza di spinta dell'auto sul camion è uguale alla forza di spinta del camion sul camion
-- Ma nella direzione opposta.
-b. Perché la forza di spinta del veicolo sul camion è inferiore alla forza di spinta del camion sul camion
-- La macchina.
-c. Perché la forza di attrito del terreno sul camion è uguale alla forza di attrito del camion
-sul terreno, ma nella direzione opposta.
-d. Perché la forza di attrito del terreno sul camion è maggiore della forza di attrito del
-Il camion a terra.
-e. Perché la forza di spinta dell'auto sul camion è uguale alla forza di attrito del terreno sul
-Il camion, ma nella direzione opposta.
-Pagina 2 di 12
-2017 esame delle Olimpiadi di Scienze australiane  Fisica
-cAustralia Science Innovations 2017 ABN 81731558309
+Domanda 2 Un grosso camion si guasta sulla strada e riceve assistenza da una piccola auto compatta, come mostrato nella figura sottostante. L'autista dell'auto tenta di spingere il camion con l'auto. Purtroppo, l'autista del camion ha lasciato i freni inseriti sul camion, e nessuno dei due veicoli si muove. Perché il camion non si muove?
+a. Poiché la forza con cui l'auto spinge il camion è uguale alla forza con cui il camion spinge il
+car, ma nella direzione opposta.
+b. Perché la forza con cui l'auto spinge il camion è minore della forza con cui il camion spinge il
+car.
+c. Poiché la forza di attrito del suolo sul camion è uguale alla forza di attrito del camion
+a terra, ma nella direzione opposta.
+d. Poiché la forza di attrito del suolo sul camion è maggiore della forza di attrito del
+Camion a terra.
+e. Poiché la forza di spinta dell'auto sul camion è uguale alla forza di attrito del suolo su
+il camion, ma nella direzione opposta. Pagina 2 di 12 Esame delle Olimpiadi Australiane di Scienze 2017 – Fisica c⃝Australian Science Innovations 2017 ABN 81731558309
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -116,7 +110,7 @@ cAustralia Science Innovations 2017 ABN 81731558309
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="ASOE 2017 — Quesito 3" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/cart,object/tank-container"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="ASOE 2017 — Quesito 3" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/cart,object/tank-container,topic/newtonian-mechanics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -136,7 +130,7 @@ your answer.
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Cart (object)|Cart]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Cart (object)|Cart]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ekBVA50Imeu4pU7QJLvljG_uM9-zz5Bz/view)
 **Risposta:** **E**
 
@@ -157,12 +151,13 @@ La tua risposta.
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Cart (object)|Cart]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Cart (object)|Cart]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ekBVA50Imeu4pU7QJLvljG_uM9-zz5Bz/view)
+**Risposta:** **E**
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="ASOE 2017 — Quesito 4" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="ASOE 2017 — Quesito 4" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -201,10 +196,11 @@ misurata a $(20\pm3$) mm. Qual è il perimetro di questo pezzo di carta, insieme
 **Competenze:** [[Error Propagation (competenza)|Error Propagation]], [[Significant Figures (competenza)|Significant Figures]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ekBVA50Imeu4pU7QJLvljG_uM9-zz5Bz/view)
+**Risposta:** **D**
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="ASOE 2017 — Quesito 5" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="ASOE 2017 — Quesito 5" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -233,28 +229,24 @@ c⃝Australian Science Innovations 2017 ABN 81731558309
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 5
-Come parte di un recente evento di raccolta fondi per beneficenza, le persone sono state invitate a donare monete da cinque centesimi
-le mettono sulla superficie di un grande cerchio (radio di 3 m). Alla fine della giornata, il cerchio era completamente
-coperti da un unico strato di monete. Quanti soldi sono stati raccolti?
-- 500 dollari.
-- B. Cinque mila dollari.
-- 50 mila dollari.
-- 500 mila dollari.
-- 5 milioni di dollari.
-Pagina 3 di 12
-2017 esame delle Olimpiadi di Scienze australiane  Fisica
-cAustralia Science Innovations 2017 ABN 81731558309
+Domanda 5 Nell'ambito di un recente evento di raccolta fondi benefica, è stato chiesto alle persone di donare monete da cinque centesimi posandole sulla superficie di un grande cerchio (raggio 3 m). Alla fine della giornata, il cerchio era completamente coperto da un unico strato di monete. Quanto denaro è stato raccolto, all'incirca?
+- **A.** Cinquecento dollari.
+- **B.** Cinquemila dollari.
+- **C.** Cinquantamila dollari.
+- **D.** Cinquecentomila dollari.
+- **E.** Cinque milioni di dollari.
+Pagina 3 di 12 Esame delle Olimpiadi Australiane di Scienze 2017 – Fisica c⃝Australian Science Innovations 2017 ABN 81731558309
 
 **Topic:** [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ekBVA50Imeu4pU7QJLvljG_uM9-zz5Bz/view)
+**Risposta:** **B**
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="ASOE 2017 — Quesito 6" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/rope-string"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="ASOE 2017 — Quesito 6" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/rope-string,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -276,35 +268,30 @@ see if the fundamental oscillation frequency is kept constant?
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Graph Linearization (metodo)|Graph Linearization]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ekBVA50Imeu4pU7QJLvljG_uM9-zz5Bz/view)
 **Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 6
-Se una stringa di massa lineare $\mu$ (misurata in $\text{kg}\,\text{m}^{-1}$) è posta sotto una tensione T (una forza, misurata
-in Newtons, N), quindi la frequenza di oscillazione fondamentale f (misurata in hertz, Hz, equivalente ai cicli
-per secondo) è correlato alla lunghezza L del modo di oscillazione fondamentale della corda (misurata in
-metri, m) per $f = \dfrac{1}{2L}\sqrt{\dfrac{T}{\mu}}$. Se si disegna un grafico con una serie di tensioni applicate (T) sull'asse x, e il
-quadrato della lunghezza della modalità di oscillazione fondamentale ($L^2$) sull'asse y, cosa si dovrebbe aspettarsi di
-vedere se la frequenza di oscillazione fondamentale è mantenuta costante?
-- **A.** Una linea retta attraverso l'origine, con una pendice positiva.
-- **B.** Una linea retta attraverso l'origine, con pendice negativa.
+Domanda 6 Se una corda avente densità lineare di massa $\mu$ (misurata in $\text{kg}\,\text{m}^{-1}$) viene sottoposta a una tensione T (una forza, misurata in newton, N), allora la frequenza di oscillazione fondamentale f (misurata in hertz, Hz, equivalenti a cicli al secondo) è legata alla lunghezza L del modo di oscillazione fondamentale della corda (misurata in metri, m) da $f = \dfrac{1}{2L}\sqrt{\dfrac{T}{\mu}}$. Se si traccia un grafico con una serie di tensioni applicate (T) sull'asse x e il quadrato della lunghezza del modo di oscillazione fondamentale ($L^2$) sull'asse y, cosa ci si aspetterebbe di vedere se la frequenza di oscillazione fondamentale viene mantenuta costante?
+- **A.** Una retta passante per l'origine, con pendenza positiva.
+- **B.** Una retta passante per l'origine, con pendenza negativa.
 - **C.** Una linea retta, parallela all'asse x.
-- **D.** Una curva parabolica, con un minimo di x = 0.
-- **E.** Una curva parabolica, con una massima a x = 0.
+- **D.** Una curva parabolica, con un minimo in x = 0.
+- **E.** Una curva parabolica, con un massimo in x = 0.
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Graph Linearization (metodo)|Graph Linearization]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ekBVA50Imeu4pU7QJLvljG_uM9-zz5Bz/view)
+**Risposta:** **A**
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="ASOE 2017 — Quesito 7" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/point-charge"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="ASOE 2017 — Quesito 7" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/point-charge,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -338,33 +325,24 @@ y
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 7
-Quattro particelle, ciascuna di carica +q, sono disposte simmetricamente sull'asse x circa l'origine come mostrato. A
-la quinta particella di carica $-Q$ è collocata sull'asse y positivo come mostrato. Qual è la direzione della rete
-forza elettrostatica sulla quinta particella?
+Domanda 7: Quattro particelle, ciascuna con carica +q, sono disposte simmetricamente sull'asse x rispetto all'origine, come mostrato. Una quinta particella con carica $-Q$ è collocata sull'asse y positivo, come mostrato. Qual è la direzione della forza elettrostatica risultante che agisce sulla quinta particella?
 - **A.** $\uparrow$
 - **B.** $\to$
 - **C.** $\downarrow$
 - **D.** ←
-- **E.** La forza elettrostatica netta sulla
-la particella di carica $-Q$ è zero.
-$-Q$
-+q
-+q
-+q
-+q
-x
-y
+- **E.** La forza elettrostatica netta agente sul
+La particella di carica $-Q$ ha carica nulla. $-Q$ +q +q +q +q x y
 
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Symmetry Argument (metodo)|Symmetry Argument]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ekBVA50Imeu4pU7QJLvljG_uM9-zz5Bz/view)
+**Risposta:** **C**
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="ASOE 2017 — Quesito 8" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/block"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="ASOE 2017 — Quesito 8" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/block,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -407,10 +385,11 @@ blocco, come mostrato. Supponendo $g = 10\ \text{m}\,\text{s}^{-2}$, qual è il 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ekBVA50Imeu4pU7QJLvljG_uM9-zz5Bz/view)
+**Risposta:** **D**
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="ASOE 2017 — Quesito 9" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/block"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="ASOE 2017 — Quesito 9" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/block,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -437,17 +416,13 @@ c⃝Australian Science Innovations 2017 ABN 81731558309
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 9
-Supponendo $g = 10\ \text{m}\,\text{s}^{-2}$, qual è la magnitudine della forza normale esercitata dalla superficie sul blocco in
-Domanda 8?
+Domanda 9: Ipotizzando $g = 10\ \text{m}\,\text{s}^{-2}$, qual è l'intensità della forza normale esercitata dalla superficie sul blocco nella Domanda 8?
 - **A.** 20 N
 - **B.** 30 N
 - **C.** 50 N
 - **D.** 70 N
 - **E.** $5\ \text{kg} - 20\ \text{N}$
-Pagina 4 di 12
-2017 esame delle Olimpiadi di Scienze australiane  Fisica
-cAustralia Science Innovations 2017 ABN 81731558309
+Pagina 4 di 12 Esame delle Olimpiadi Australiane di Scienze 2017 – Fisica c⃝Australian Science Innovations 2017 ABN 81731558309
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -457,7 +432,7 @@ cAustralia Science Innovations 2017 ABN 81731558309
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="ASOE 2017 — Quesito 10" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/rope-string"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="ASOE 2017 — Quesito 10" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/rope-string,topic/conservation-of-energy,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -489,45 +464,31 @@ any question – everyone is different.
 **Topic:** [[Conservation of Energy]], [[Newtonian Mechanics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Conservation Laws (metodo)|Conservation Laws]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1ekBVA50Imeu4pU7QJLvljG_uM9-zz5Bz/view)
 **Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 10
-Un ascensore sale a velocità costante. Considerate le seguenti cinque affermazioni (I a V) relative alla
-situazione:
-I. La tensione del cavo dell'ascensore è costante.
-II. L'energia cinetica dell'ascensore è costante.
-III. Il L'energia potenziale gravitazionale del sistema di ascensore terrestre è costante.
-IV. L'accelerazione dell'ascensore è zero.
-V. L'energia meccanica del sistema di ascensore terrestre è costante.
-Selezionare l'analisi corretta di questa situazione tra le opzioni a. to e.
-- **A.** Solo le dichiarazioni II e V sono valide.
-- **B.** Solo le dichiarazioni IV e V sono vere.
-- **C.** Solo le dichiarazioni I, II e III sono valide.
-- **D.** Solo le dichiarazioni I, II e IV sono vere.
-- **E.** Tutte le cinque affermazioni sono vere.
-Pagina 5 di 12
-2017 esame delle Olimpiadi di Scienze australiane  Fisica
-cAustralia Science Innovations 2017 ABN 81731558309
-PARTE B: Risposte scritte
-Utilizzate il volantino di risposta fornito
-Per tutto il tempo, si deve considerare l'accelerazione dovuta alla gravità come $9.8\ \text{m}\,\text{s}^{-2}$.
-Nota: I tempi suggeriti sono forniti per la sezione B solo come guida generale. Potrebbe richiedere più o meno tempo per
-Qualsiasi domanda... tutti sono diversi.
+Domanda 10 Un ascensore sta salendo a velocità costante. Si considerino le seguenti cinque affermazioni (I-V) riguardo alla situazione: I. "La tensione nel cavo dell'ascensore è costante." II. "L'energia cinetica dell'ascensore è costante." III. "L'energia potenziale gravitazionale del sistema Terra-ascensore è costante." IV. "L'accelerazione dell'ascensore è nulla." V. "L'energia meccanica del sistema Terra-ascensore è costante." Selezionare l'analisi corretta di questa situazione tra le opzioni da a a e.
+- **A.** Solo le affermazioni II e V sono vere.
+- **B.** Solo le affermazioni IV e V sono vere.
+- **C.** Solo le affermazioni I, II e III sono vere.
+- **D.** Solo le affermazioni I, II e IV sono vere.
+- **E.** Tutte e cinque le affermazioni sono vere.
+Pagina 5 di 12 Esame delle Olimpiadi Australiane di Scienze 2017 – Fisica © Australian Science Innovations 2017 ABN 81731558309 SEZIONE B: DOMANDE CON RISPOSTA SCRITTA UTILIZZARE IL LIBRETTO DELLE RISPOSTE FORNITO In tutto il compito, si assuma che l'accelerazione di gravità sia $9.8\ \text{m}\,\text{s}^{-2}$. Nota: i tempi suggeriti per la Sezione B sono forniti solo a titolo indicativo generale. Per ogni domanda, puoi impiegare più o meno tempo: ognuno è diverso.
 
 **Topic:** [[Conservation of Energy]], [[Newtonian Mechanics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Conservation Laws (metodo)|Conservation Laws]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1ekBVA50Imeu4pU7QJLvljG_uM9-zz5Bz/view)
+**Risposta:** **D**
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="ASOE 2017 — Quesito 11" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/tank-container"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="ASOE 2017 — Quesito 11" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/tank-container,topic/fluid-mechanics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -589,74 +550,38 @@ c⃝Australian Science Innovations 2017 ABN 81731558309
 **Topic:** [[Fluid Mechanics]], [[Conservation of Momentum]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1ekBVA50Imeu4pU7QJLvljG_uM9-zz5Bz/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 11
-Tempo di programmazione: 20 minuti
-Niamh, l'entusiasta di Milo, è interessata alla fisica dietro la sua bevanda di cibo energetico preferita. To
-Niamh si prepara a fare un enorme serbatoio di latte al cioccolato. Niamh riempie il serbatoio di lunghezza $L$ e
-Alto $H$ con latte, poi inserisce una partizione a distanza $L_V$ lungo il serbatoio. Infine, aggiunge una grande quantità di
-polvere di cioccolato nel latte a sinistra della partizione come mostrato alla figura 1 e mescolare a fondo.
-Il volume del latte a sinistra della partizione è $V_C$ e la densità di questo latte al cioccolato è $\rho_C$. Il
-il volume rimanente $V_M$ di latte puro, con densità $\rho_M$, è a destra della partizione. Il cioccolato
-Il latte è più denso del latte comune.
-$H$
-$L$
-$L_V$
-$\rho_M$, $V_M$
-$\rho_C$, $V_C$
-Figura 1: Tangi contenenti latte al cioccolato e latte puro. Vista da un lato.
-La partizione viene rimossa molto rapidamente. Innanzitutto, si presume che il latte al cioccolato non
-mescolare con il latte puro.
-a) Disegnare un diagramma del contenuto del serbatoio molto tempo dopo la rimozione della partizione. Utilizzare
-lo spazio previsto a p. 2 del libretto delle risposte.
-Pagina 6 di 12
-2017 esame delle Olimpiadi di Scienze australiane  Fisica
-cAustralia Science Innovations 2017 ABN 81731558309
-Quando si rimuove la partizione Niamh osserva che il latte di cioccolato si diffonde attraverso il serbatoio come un
-- La sua onda. Costruisce un modello di base dell'onda di latte al cioccolato per scoprire quanto velocemente
-viaggi. Divide il latte al cioccolato dietro la partizione in due sezioni uguali. Quando la partizione è
-Se viene rimosso, la sezione inferiore viene spostata dalla sezione superiore e inizia a muoversi con velocità U. Questo
-Il processo è raffigurato nella figura 2.
-(
-(
-Figura 2: Modello di Niamh della onda del latte al cioccolato. (i) Prima della rimozione della partizione. - dopo la partizione
-- E' rimosso.
+Domanda 11 Tempo suggerito: 20 min Niamh, appassionata di Milo, è interessata alla fisica alla base della sua bevanda alimentare energetica preferita. Per indagare, Niamh si prepara a preparare una quantità enorme di latte al cioccolato in un serbatoio. Niamh riempie il serbatoio, lungo $L$ e alto $H$, di latte, poi colloca una parete divisoria a una distanza $L_V$ lungo il serbatoio. Aggiunge una grande quantità di cacao in polvere al latte a sinistra della parete divisoria, come mostrato nella Figura 1, e mescola accuratamente. Il volume di latte a sinistra della parete divisoria è $V_C$ e la densità di questo latte al cioccolato è $\rho_C$. Il volume rimanente $V_M$ di latte semplice, che ha densità $\rho_M$, si trova a destra della parete divisoria. Il latte al cioccolato è più denso del latte semplice. $H$ $L$ $L_V$ $\rho_M$, $V_M$ $\rho_C$, $V_C$ Figura 1: Serbatoio contenente latte al cioccolato e latte semplice. Vista laterale. La parete divisoria viene rimossa estremamente rapidamente. Inizialmente, si assume che il latte al cioccolato non si misceli con il latte semplice.
+a) Disegna uno schema del contenuto del serbatoio molto tempo dopo che la parete divisoria è stata rimossa. Usa
+lo spazio previsto a p. 2 del Quaderno delle risposte. Pagina 6 di 12 Esame delle Olimpiadi australiane di scienze 2017 – Fisica c⃝Australian Science Innovations 2017 ABN 81731558309 Dopo aver rimosso la parete divisoria, Niamh osserva che il latte al cioccolato si propaga all'interno del serbatoio come un'onda. Costruisce un modello semplice dell'onda del latte al cioccolato per scoprire con quale velocità si propaga. Divide il latte al cioccolato situato dietro la parete divisoria in due sezioni uguali. Quando la parete divisoria viene rimossa, la sezione inferiore viene spostata dalla sezione superiore e inizia a muoversi con velocità U. Questo processo è rappresentato nella Figura 2. ( ( Figura 2: il modello di Niamh dell'onda del latte al cioccolato. (i) Prima che la parete divisoria venga rimossa. (ii) Dopo che la parete divisoria è stata rimossa.
 - **B.** Trova U.
 - **C.** Due limitazioni di questo modello sono che
-• il latte al cioccolato e il latte puro possono mescolare;
-• la polvere di cioccolato potrebbe non essere completamente dissoluta nel latte di cioccolato.
-Completa la tabella a p. 3 del libro delle risposte
-- identificazione di eventuali limitazioni significative supplementari del modello d'onda;
-- una breve e qualitativa discussione su come ciascuno degli effetti individuati possa influenzare il cioccolato;
-L'onda di latte.
-Pagina 7 di 12
-2017 esame delle Olimpiadi di Scienze australiane  Fisica
-cAustralia Science Innovations 2017 ABN 81731558309
+• il latte al cioccolato e il latte semplice potrebbero mescolarsi, e • la polvere di cacao potrebbe non essere completamente disciolta nel latte al cioccolato. Completa la tabella a p. 3 del Quaderno delle risposte (i) individuando eventuali ulteriori limitazioni significative del modello ondulatorio e (ii) discutendo brevemente e qualitativamente in che modo ciascuno degli effetti individuati potrebbe influenzare l'onda del latte al cioccolato. Pagina 7 di 12 Esame delle Olimpiadi australiane di scienze 2017 – Fisica c⃝Australian Science Innovations 2017 ABN 81731558309
 
 
 <!--fig:start-->
 ![[_attachments/2017-asoe-physics-exam/2017-asoe-physics-exam_p6_f1.png]]
-Serbatoio con latte al cioccolato e latte normale
+*Serbatoio con latte al cioccolato e latte normale*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2017-asoe-physics-exam/2017-asoe-physics-exam_p7_f2.png]]
-*Modello onda latte cioccolato, pannelli (i) e (ii) *
+*Modello onda latte cioccolato, pannelli (i) e (ii)*
 <!--fig:end-->
 
 **Topic:** [[Fluid Mechanics]], [[Conservation of Momentum]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1ekBVA50Imeu4pU7QJLvljG_uM9-zz5Bz/view)
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="ASOE 2017 — Quesito 12" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/droplet"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="ASOE 2017 — Quesito 12" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/droplet,topic/order-of-magnitude-estimation,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -705,39 +630,14 @@ c⃝Australian Science Innovations 2017 ABN 81731558309
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 12
-Tempo di programmazione: 25 minuti
-Miriam la Magica ama eseguire trucchi magici e studia anche fisica. Ha capito che molti
-I suoi trucchi magici funzionano facendo sembrare di infrangere le leggi fisiche. Per esempio, può far sembrare un
-Una grande sciarpa apparve da nessuna parte.
-- **A.** Spiegare perché affermare che la sciarpa sia apparsa da nessuna parte non è fisicamente ragionevole.
-Un posto dove Miriam può nascondere una sciarpa è nella sua mano. Estimare il volume più grande di un oggetto
-che Miriam poteva inserire in una sola mano chiusa.
-Spiegate i calcoli che avete utilizzato per fare la vostra stima.
-c) Miriam ha una sciarpa di seta sottile di 0,90 m di lunghezza e 0,42 m di larghezza. Se riesce a nascondere questa sciarpa dentro di lei
-mano chiusa, quanto è spessa la materia della sciarpa?
-Per alcuni trucchi Miriam usa la nebbia, che è fatta di molte piccole goccioline d'acqua, per nascondere più grandi
-oggetti. A Miriam piace usare il meno acqua possibile per creare nebbia, così non bagna le sue attrezzature.
-Dalla sua fisica sa che la nebbia nasconde gli oggetti disperdendo la luce, in modo che invece di passare
-la luce si riflette in direzioni casuali. La quantità di luce che viene dispersa da una nuvola
-La quantità di foglia dipende dal numero di goccioline d'acqua con cui la luce deve interagire per attraversare la nuvola.
-Questo può essere stimato calcolando il numero medio di gocce che un raggio di luce passerebbe se
-che hanno percorso un sentiero diretto attraverso una nuvola di nebbia. Nel diagramma sotto il percorso retto vicino alla parte superiore di
-l'immagine passa attraverso 3 gocce e il percorso retto verso il basso passa attraverso solo una goccia.
-Miriam ha una macchina per la produzione di nebbia che può essere impostata per produrre goccioline d'acqua di raggio r selezionato. Miriam
-mette un volume di acqua Vw nella macchina e riempie un cubo con lunghezza laterale a di nebbia.
+Domanda 12 Tempo suggerito: 25 min Miriam la Maga ama eseguire trucchi di magia e studia anche fisica. Ha capito che molti dei suoi trucchi di magia funzionano dando l'impressione di infrangere le leggi della fisica. Per esempio, può far sembrare che un grande scialle sia apparso dal nulla.
+- **A.** Spiega perché affermare che la sciarpa sia apparsa dal nulla non sia fisicamente ragionevole.
+- **B.** Un luogo in cui Miriam può nascondere una sciarpa è nella sua mano. Stimare il volume massimo di un oggetto.
+Che Miriam poteva contenere in un'unica mano chiusa. Spiega i calcoli che hai usato per formulare la tua stima.
+c) Miriam ha una sottile sciarpa di seta lunga 0,90 m e larga 0,42 m. Se riesce a nascondere questa sciarpa nella sua
+Mano chiusa, quanto è spesso il materiale della sciarpa? Per alcuni trucchi, Miriam usa la nebbia, composta da moltissime piccole goccioline d'acqua, per nascondere oggetti più grandi. A Miriam piace usare il minor quantitativo possibile d'acqua per creare la nebbia, così da non bagnare la propria attrezzatura. Dalla sua fisica sa che la nebbia nasconde gli oggetti diffondendo la luce, cosicché la luce, invece di passare dritta attraverso, viene riflessa in direzioni casuali. L'entità con cui la luce viene diffusa da una nube di nebbia dipende dal numero di goccioline d'acqua con cui la luce deve interagire per attraversare la nube. Si può stimare questo valore calcolando il numero medio di goccioline che un raggio di luce attraverserebbe se viaggiasse lungo un percorso rettilineo attraverso una nube di nebbia. Nel diagramma sottostante, il percorso rettilineo vicino alla parte superiore dell'immagine attraversa 3 goccioline, mentre il percorso rettilineo più in basso ne attraversa solo una. Miriam ha una macchina per produrre nebbia che può essere impostata per creare goccioline d'acqua di raggio r selezionato. Miriam introduce un volume d'acqua Vw nella macchina e riempie di nebbia un cubo di lato a.
 d)
-(i) Identificare due modi in cui modificare la dimensione della goccia influirebbe sulla quantità di luce che viene generata dalla luce.
-- I dispersi. In breve giustifica la tua risposta.
-(ii) Trova il numero di gocce di nebbia nella nuvola.
-(iii) Se nel cubo c'era solo una goccia di questa dimensione, calcolare la probabilità di un raggio di luce
-Passando attraverso il cubo, lo colpisce.
-(iv) Per che una nuvola di nebbia oscurino tutti gli oggetti dietro di essa, un percorso diretto attraverso la nebbia deve essere
-passano in media almeno 7,5 gocce. Se $r = 4.0\times10^{-6}$ m e $a = 1$ m, come
-Miriam ha bisogno di molta acqua per rendere la nuvola di nebbia oscura tutti gli oggetti dietro di essa.
-Pagina 8 di 12
-2017 esame delle Olimpiadi di Scienze australiane  Fisica
-cAustralia Science Innovations 2017 ABN 81731558309
+(i) Indica due modi in cui la variazione delle dimensioni delle goccioline influenzerebbe la quantità di luce diffusa. Giustifica brevemente la tua risposta. (ii) Determina il numero di goccioline di nebbia presenti nella nube. (iii) Se nel cubo ci fosse una sola gocciolina di queste dimensioni, calcola la probabilità che un raggio di luce che attraversa il cubo la colpisca. (iv) Affinché una nube di nebbia oscuri tutti gli oggetti che si trovano dietro di essa, un percorso rettilineo attraverso la nebbia deve attraversare in media almeno 7,5 goccioline. Se $r = 4.0\times10^{-6}$ m e $a = 1$ m, quanta acqua serve a Miriam per far sì che la nube di nebbia oscuri tutti gli oggetti che si trovano dietro di essa? Pagina 8 di 12 Esame delle Olimpiadi Australiane di Scienze 2017 – Fisica c⃝Australian Science Innovations 2017 ABN 81731558309
 
 **Topic:** [[Order-of-Magnitude Estimation]], [[Wave Optics]]
 **Metodi:** [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]], [[Physical Modeling (metodo)|Physical Modeling]], [[Statistical Averaging (metodo)|Statistical Averaging]]
@@ -747,7 +647,7 @@ cAustralia Science Innovations 2017 ABN 81731558309
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="ASOE 2017 — Quesito 13" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/spring"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="ASOE 2017 — Quesito 13" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,object/spring,topic/conservation-of-energy,topic/newtonian-mechanics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -764,13 +664,13 @@ P
 S
 S
 When a spring is stretched it will exert a restoring force. This force is proportional to the extension $\Delta x$ of
-the spring, which is the extra length of the stretched spring, so $F_\text{molla} = -k\Delta x$.
+the spring, which is the extra length of the stretched spring, so $F_\text{spring} = -k\Delta x$.
 The work done by a constant force F which moves an object a
 distance $\Delta s$ is $W = F\Delta s$. As shown in the diagram to the right,
 the work done to stretch a spring by a short distance $\Delta s$ is the area
 of the grey rectangle. Hence, the work done to stretch a spring to
 an extension of $\Delta x$ is the area of the triangle filled with diagonal
-lines, $W_\text{molla} = \tfrac{1}{2}k(\Delta x)^2$.
+lines, $W_\text{spring} = \tfrac{1}{2}k(\Delta x)^2$.
 Force
 Extension
 $\Delta x$
@@ -838,72 +738,20 @@ c⃝Australian Science Innovations 2017 ABN 81731558309
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 13
-Tempo di programmazione: 25 minuti
-Un modello semplice, ideale e bidimensionale di trampolino è mostrato qui sotto. Due poli di altezza P sono fissati in
-il terreno a distanza di D. Una molla di lunghezza S è unita a ciascun polo e alle altre estremità di
-Le molle sono unite a una lunghezza di materiale non allungato che è sufficiente a farsi adattare tra le
-- Le molle. Si presume che le molle e il materiale non abbiano massa.
-D
-P
-S
-S
-Quando una molla è allungata eserciterà una forza di ripristino. Questa forza è proporzionale all'estensione $\Delta x$ di
-la molla, che è la lunghezza extra della molla estesa, quindi $F_\text{molla} = -k\Delta x$.
-Il lavoro svolto da una forza costante F che muove un oggetto a
-Distanza $\Delta s$ è $W = F\Delta s$. Come mostrato nel diagramma a destra,
-il lavoro svolto per estendere una molla a breve distanza $\Delta s$ è la superficie
-del rettangolo grigio. Il lavoro svolto per estendere una molla a
-un'estensione di $\Delta x$ è l'area del triangolo riempita di diagonali
-linee, $W_\text{molla} = \tfrac{1}{2}k(\Delta x)^2$.
-Forza
-Estensione
-$\Delta x$
-F
-$\Delta s$
-$k\Delta x$
-a) On p. 6 del libro di risposte, disegna la forma delle molle e del materiale, e le forze che agiscono
-il sistema combinato di persona e materiale, se una persona siede ferma sul centro del trampolino.
-La persona inizia a saltare sul trampolino e poi arriva a uno stato in cui il trampolino ideale è
-Le rimbalzano in aria ad un'altezza H ogni rimbalzo.
-b) On p. 6 del libro di risposte, disegna la forma delle molle e del materiale, e le forze che agiscono
-sulla combinazione di persona e sistema materiale, quando la persona si trova al punto più basso del rimbalzo
-sul trampolino. giustificare le differenze e le somiglianze tra le bozze per le parti a) e b).
-c) sugli assi di p. 7 del libro delle risposte, disegnare la grandezza di ogni forza come funzione di
-Altizza sopra la superficie del trampolino non allungato per un salto su e giù. Chiara etichetta
-ogni curva, compresa la direzione del movimento.
-Un vero trampolino è tridimensionale e le sue molle e il materiale
-Non sono ideali. Il grafico a destra mostra la forza netta verso l'alto
-per la parte di un salto in cui la
-la persona sta toccando il trampolino.
+Domanda 13 Tempo suggerito: 25 min Nella figura sottostante è mostrato un modello semplice e ideale, bidimensionale, di un trampolino. Due pali alti P sono fissati al suolo a una distanza D l'uno dall'altro. A ciascun palo è collegata una molla di lunghezza S, e le estremità opposte delle molle sono collegate a un tratto di materiale inestensibile la cui lunghezza è appena sufficiente a stare tra le molle. Si assume che le molle e il materiale siano privi di massa. D P S S Quando una molla viene allungata, esercita una forza di richiamo. Questa forza è proporzionale all'allungamento $\Delta x$ della molla, che è la lunghezza in più della molla allungata, quindi $F_\text{spring} = -k\Delta x$. Il lavoro compiuto da una forza costante F che sposta un oggetto di una distanza $\Delta s$ è $W = F\Delta s$. Come mostrato nel diagramma a destra, il lavoro compiuto per allungare una molla di una breve distanza $\Delta s$ è l'area del rettangolo grigio. Pertanto, il lavoro compiuto per allungare una molla fino a un allungamento di $\Delta x$ è l'area del triangolo riempito con linee diagonali, $W_\text{spring} = \tfrac{1}{2}k(\Delta x)^2$. Forza Allungamento $\Delta x$ F $\Delta s$ $k\Delta x$
+a) A p. 6 del libretto delle risposte, abbozza la forma delle molle e del materiale, nonché le forze agenti.
+Sul sistema combinato di persona e materiale, se una persona resta seduta immobile al centro del trampolino. La persona inizia a saltare sul trampolino e poi raggiunge uno stato in cui il trampolino ideale la fa rimbalzare in aria fino a un'altezza H ad ogni rimbalzo.
+b) A p. 6 del Quaderno delle risposte, abbozza la forma delle molle e del materiale, nonché le forze in gioco.
+sul sistema combinato persona-materiale, quando la persona si trova nel punto più basso del rimbalzo sul trampolino. Giustifica le differenze e le somiglianze tra gli schizzi per le parti (a) e (b).
+c) Sugli assi a p. 7 del Quaderno delle risposte, traccia lo schizzo del modulo di ciascuna forza in funzione di
+Altezza sopra la superficie del tappeto elastico non teso per un singolo rimbalzo su e giù. Etichettare chiaramente ciascuna curva, inclusa la direzione del moto. Un tappeto elastico reale è tridimensionale e le sue molle e il suo materiale non sono ideali. Il grafico a destra mostra la forza netta verso l'alto agente su una persona in funzione dell'altezza, per la parte di un singolo rimbalzo in cui la persona è a contatto con il tappeto elastico.
 d)
-(i) Trova la massa della persona sul trampolino.
-- sul grafico di p. 7 del libro di risposte, etichettare il
-Due curve che si muovono verso il basso e verso l'alto. Giustificare
-La tua risposta.
-- Estimare l'area tra le due curve.
-(iv) Spiegare il significato fisico di questa zona.
-Altezze
-sopra
-trampolino
- (cm)
-Forza (N)
--30
--20
--10
-0
-500
-1000
-1500
--500
-Pagina 9 di 12
-2017 esame delle Olimpiadi di Scienze australiane  Fisica
-cAustralia Science Innovations 2017 ABN 81731558309
+(i) Determina la massa della persona sul trampolino. (ii) Sul grafico a p. 7 del Quaderno delle risposte, etichetta le due curve con "in discesa" e "in salita". Giustifica la tua risposta. (iii) Stima l'area compresa tra le due curve. (iv) Spiega il significato fisico di questa area. Altezza sopra il trampolino (cm) Forza (N) -30 -20 -10 0 500 1000 1500 -500 Pagina 9 di 12 Esame delle Olimpiadi Australiane di Scienze 2017 – Fisica c⃝Australian Science Innovations 2017 ABN 81731558309
 
 
 <!--fig:start-->
 ![[_attachments/2017-asoe-physics-exam/2017-asoe-physics-exam_p9_f3.png]]
-*Trampolino con palli e molle, schema 2D*
+*Trampolino con pali e molle, schema 2D*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2017-asoe-physics-exam/2017-asoe-physics-exam_p9_f4.png]]
@@ -911,7 +759,7 @@ cAustralia Science Innovations 2017 ABN 81731558309
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2017-asoe-physics-exam/2017-asoe-physics-exam_p9_f5.png]]
-*Grafico forza netta vs altezza trampolino*
+*Grafico della forza netta in funzione dell'altezza della trampolina*
 <!--fig:end-->
 
 **Topic:** [[Conservation of Energy]], [[Newtonian Mechanics]], [[Oscillations & Waves]]
@@ -922,7 +770,7 @@ cAustralia Science Innovations 2017 ABN 81731558309
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="ASOE 2017 — Quesito 14" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="ASOE 2017 — Quesito 14" data-tags="kg/prova,paese/Australia,comp/ASOE,cluster/Meccanica,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1010,78 +858,15 @@ c⃝Australian Science Innovations 2017 ABN 81731558309
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 14
-Tempo di programmazione: 30 minuti
-Il congelamento e la fusione dei fiumi è un processo stagionale in gran parte del mondo e svolge un ruolo importante nel
-ruolo centrale nella vita delle persone vicine. La città di Thermos è situata sul fiume Kelvin. Il
-il fiume è pulito e si può presumere che sia acqua.
-Per congelare o sciogliere, ogni chilogrammo di acqua deve perdere o guadagnare una quantità di energia nota come latente
-calore della fusione. Questo processo avviene al punto di fusione dell'acqua. La capacità calda specifica di un
-la quantità di energia necessaria per aumentare di 1 kelvin la temperatura di 1 kg della sostanza.
-Al termine di questa domanda sono riportati alcuni valori importanti.
-a) La città di Thermos è lunga 10 km e gli abitanti sono interessati al tratto del fiume
-Kelvin vicino alla loro citta'. È noto che si congela a una profondità di 2,3 m ogni inverno, ed è 201 m
-e che si estende oltre il Thermos. All'inizio della stagione di scioglimento, la parte congelata del fiume si trova ad un punto di
--15 gradi Celsius.
-Calcola quanta energia ci vuole per sciogliere il ghiaccio nel tratto di 10 km del fiume Kelvin vicino
-la città di Thermos.
-b) Descrivere e spiegare la forma del ghiaccio e dell'acqua nel fiume utilizzando le informazioni riportate nella tabella
-durante il processo di fusione del ghiaccio. Disegnare un diagramma nella scatola di p. 8 del libro di risposte e uso
-- E' nella tua spiegazione.
-c) Usare i dati forniti per stimare il tempo necessario per sciogliere il ghiaccio se viene riscaldato solo da
-- La luce del sole.
-Questa parte è indipendente dalle parti precedenti - provate anche se non avete provato le altre!
-d) Progettare un esperimento che possa essere ragionevolmente condotto in una scuola per testare quanto tempo
-- Si tratta di sciogliere un fiume congelato. Nei spazi di p. 8 e pag. 9 del libro di risposte, Stato
-- il metodo, i materiali utilizzati e il modo di effettuare le misure,
-- quattro potenziali fonti di incertezza che si vedono nel vostro metodo e come si sarebbe proceduto
-ridurli al minimo e
-- come i risultati dell'esperimento potrebbero essere utilizzati per fare una previsione della dimensione completa
-Il fiume Kelvin.
-Sii conciso - spiegare il tuo pensiero ma non esitare a usare i punti. Per favore, non scrivere un saggio.
-Pagina 10 di 12
-2017 esame delle Olimpiadi di Scienze australiane  Fisica
-cAustralia Science Innovations 2017 ABN 81731558309
-Tabella di dati:
-Quantità
-Simbolica
-Valore
-Densità dell'acqua
-$\rho_w$
-$1000\ \text{kg}\,\text{m}^{-3}$
-Densità del ghiaccio
-$\rho_i$
-$917\ \text{kg}\,\text{m}^{-3}$
-Calore latente di fusione acqua/ghiaccio
-$L$
-$333\ \text{kJ}\,\text{kg}^{-1}$
-Capacità termica specifica del ghiaccio
-$c_i$
-$2.11\ \text{kJ}\,\text{kg}^{-1}\,\text{K}^{-1}$
-Capacità termica specifica dell'acqua
-$c_w$
-$4.18\ \text{kJ}\,\text{kg}^{-1}\,\text{K}^{-1}$
-Capacità termica specifica della terra di Thermos
-$c_d$
-$1.1\ \text{kJ}\,\text{kg}^{-1}\,\text{K}^{-1}$
-Punto di fusione dell'acqua
-$T_m$
-$273\ \text{K} = 0\ ^\circ\text{C}$
-Temperatura media giornaliera in Thermos
-$T_T$
-$278\ \text{K} = 5\ ^\circ\text{C}$
-Intensità solare a Thermos
-$I_S$
-$800\ \text{W}\,\text{m}^{-2}$
-Pagina 11 di 12
-2017 esame delle Olimpiadi di Scienze australiane  Fisica
-cAustralia Science Innovations 2017 ABN 81731558309
-Integrità della concorrenza
-Se ci sono prove di collusione o di altre disonestà accademiche, gli studenti saranno
-Disqualificato. Le decisioni sui marcatori sono definitive.
-Pagina 12 di 12
-2017 esame delle Olimpiadi di Scienze australiane  Fisica
-cAustralia Science Innovations 2017 ABN 81731558309
+Domanda 14 Tempo suggerito: 30 min Il congelamento e lo scioglimento dei fiumi sono processi stagionali in gran parte del mondo e svolgono un ruolo centrale nella vita delle persone che vivono nelle vicinanze. La cittadina di Thermos sorge sul fiume Kelvin. Il fiume è pulito e si può presumere che sia composto da acqua. Per congelare o sciogliersi, ogni chilogrammo d'acqua deve perdere o guadagnare una quantità di energia nota come calore latente di fusione. Questo processo avviene al punto di fusione dell'acqua. La capacità termica specifica di una sostanza è la quantità di energia necessaria per aumentare di 1 kelvin la temperatura di 1 kg della sostanza. Alcuni valori importanti sono riportati nella tabella in fondo a questa domanda.
+a) La cittadina di Thermos è lunga 10 km, e gli abitanti della cittadina sono interessati al tratto del fiume
+Kelvin accanto alla loro cittadina. Si sa che ogni inverno il fiume gela fino a una profondità di 2,3 m e che, nel tratto che scorre oltre Thermos, è largo 201 m. All'inizio della stagione dello scioglimento, la parte ghiacciata del fiume si trova in media a -15 gradi Celsius. Calcola quanta energia occorre per far sciogliere il ghiaccio nel tratto di 10 km del fiume Kelvin vicino alla cittadina di Thermos.
+b) Utilizzando le informazioni presenti nella tabella, descrivi ed spiega la forma del ghiaccio e dell'acqua nel fiume.
+Durante il processo di fusione del ghiaccio. Disegna uno schema nello spazio previsto a p. 8 del Quaderno delle risposte e utilizzalo nella tua spiegazione.
+c) Utilizzare i dati forniti per stimare il tempo necessario affinché il ghiaccio si sciolga, qualora venga riscaldato solo da
+luce solare. Questa parte è indipendente dalle parti precedenti: provala anche se non hai provato le altre!
+d) Progetta un esperimento che potrebbe essere ragionevolmente condotto a scuola per verificare quanto tempo ci vorrebbe
+Prendete in considerazione la fusione di un fiume ghiacciato. Negli spazi a p. 8 e p. 9 del Quaderno delle risposte, indicate (i) il vostro metodo, i materiali che utilizzereste e come effettuereste le misurazioni, (ii) quattro possibili fonti di incertezza che riscontrate nel vostro metodo e come procedereste per minimizzarle, e (iii) come i risultati del vostro esperimento potrebbero essere utilizzati per fare una previsione riguardo al River Kelvin in scala reale. Siate concisi: spiegate il vostro ragionamento, ma sentitevi liberi di usare punti elenco. Per favore, non scrivete un saggio. Pagina 10 di 12 Esame delle Olimpiadi Australiane di Scienze 2017 – Fisica c⃝Australian Science Innovations 2017 ABN 81731558309 Tabella dei dati: Grandezza Simbolo Valore Densità dell'acqua $\rho_w$ $1000\ \text{kg}\,\text{m}^{-3}$ Densità del ghiaccio $\rho_i$ $917\ \text{kg}\,\text{m}^{-3}$ Calore latente di fusione dell'acqua/del ghiaccio $L$ $333\ \text{kJ}\,\text{kg}^{-1}$ Capacità termica specifica del ghiaccio $c_i$ $2.11\ \text{kJ}\,\text{kg}^{-1}\,\text{K}^{-1}$ Capacità termica specifica dell'acqua $c_w$ $4.18\ \text{kJ}\,\text{kg}^{-1}\,\text{K}^{-1}$ Capacità termica specifica del terreno della riva del fiume all'interno del Thermos $c_d$ $1.1\ \text{kJ}\,\text{kg}^{-1}\,\text{K}^{-1}$ Punto di fusione dell'acqua $T_m$ $273\ \text{K} = 0\ ^\circ\text{C}$ Temperatura media giornaliera all'interno del Thermos $T_T$ $278\ \text{K} = 5\ ^\circ\text{C}$ Intensità solare all'interno del Thermos $I_S$ $800\ \text{W}\,\text{m}^{-2}$ Pagina 11 di 12 Esame delle Olimpiadi Australiane di Scienze 2017 – Fisica c⃝Australian Science Innovations 2017 ABN 81731558309 Integrità della competizione Se vi sono prove di collusione o di altra disonestà accademica, gli studenti saranno squalificati. Le decisioni dei correttori sono definitive. Pagina 12 di 12 Esame delle Olimpiadi Australiane di Scienze 2017 – Fisica c⃝Australian Science Innovations 2017 ABN 81731558309
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Physical Modeling (metodo)|Physical Modeling]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]]

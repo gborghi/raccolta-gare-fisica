@@ -5,8 +5,6 @@ concept_id: method_thermodynamic_cycle_analysis
 tags:
   - graph/method
 ---
-<img class="concept-icon" src="../static/concept-icons/thermodynamic-cycle-analysis-metodo.svg" alt="" loading="lazy">
-
 
 
 *Method* — **377** problemi/quesiti.

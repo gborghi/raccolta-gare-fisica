@@ -285,4 +285,3 @@ Experiment Q1-7 Italian (Italy) • The multimeter must always operate in DC mod
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** [[Battery (object)|Battery]], [[Wire (object)|Wire]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1cojFcVayhOC9tEgmWMsMMBGYT0Nun7US/view)
-

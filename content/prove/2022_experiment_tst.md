@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="USA 2022 — Quesito 1" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/disk"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="USA 2022 — Quesito 1" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/disk,topic/newtonian-mechanics,topic/rotational-dynamics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -94,7 +94,7 @@ Per simulare le imperfezioni del meccanismo di scarica del disco, i valori inizi
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="USA 2022 — Quesito 2" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/disk"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="USA 2022 — Quesito 2" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/disk,topic/newtonian-mechanics,topic/conservation-of-momentum,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 

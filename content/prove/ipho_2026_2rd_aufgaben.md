@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2026 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2026 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -62,39 +62,7 @@ Code: Code
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 1 Mapping costiero (problema MC)
-(5,0 p. d.)
-Con l'aiuto di laser montati su aerei, le acque costiere possono essere
-- Mappa. Per fare questo, vengono emessi brevi impulsi laser
-Le direzioni di questo tipo sono diffuse, in parte sulla superficie dell'acqua e in parte sul fondo del mare. Di conseguenza, parte della luce emessa ritorna all'aeromobile, dove viene rilevata e analizzata.
-Considerate un aereo che vola ad altitudine costante lungo
-un tratto di costa. Il grafico seguente mostra la forza del segnale del segnale riflesso di un impulso laser come funzione
-- Non è tempo. Il tempo di origine è scelto in modo che il
-è visualizzato un segnale intero riflesso. Supponiamo che il laser pulse colpisca la superficie dell'acqua ad un angolo di incidenza di $40^\circ$
-e che l'indice di rifrazione dell'acqua è di 1,33.
-Fig. 1. Illocalizzazione del
-mapping with a laser
-(Image source GEUS)
-Tempo in ns
-Signal strength in unità arbitrarie
-Fig. 2. Signal strength as a function of time (il punto $t = 0$ è arbitrario).
-Quanto profondo è l'acqua al luogo in esame?
-A
-2.7 m
-B
-3.1 m
-C
-4.1 m
-D
-6.1 m
-Answer section
-Calcoli e spiegazioni
-56. IPhO 2026 - 2° round
-Codice: Codice
-Calcoli e spiegazioni (continuato)
-Corretta risposta:
-56. IPhO 2026 - 2° round
-Codice: Codice
+Problema 1 Mappatura costiera (problema MC) (5,0 punti) Con l'ausilio di laser montati su aeromobili, è possibile mappare le acque costiere. A tale scopo, vengono emessi impulsi laser brevi in varie direzioni; tali impulsi vengono riflessi diffusamente in parte sulla superficie dell'acqua e in parte sul fondale marino. Di conseguenza, una parte della luce emessa ritorna all'aeromobile, dove viene rilevata e analizzata. Si consideri un aeromobile che vola a quota costante lungo un tratto di costa. Il grafico seguente mostra l'intensità del segnale riflesso di un impulso laser in funzione del tempo. L'origine dei tempi è scelta in modo che l'intero segnale riflesso venga visualizzato. Si assuma che l'impulso laser colpisca la superficie dell'acqua con un angolo di incidenza pari a $40^\circ$ e che l'indice di rifrazione dell'acqua sia 1,33. Fig. 1. Illustrazione della mappatura con un laser (fonte dell'immagine: GEUS). Tempo in ns Intensità del segnale in unità arbitrarie Fig. 2. Intensità del segnale in funzione del tempo (il punto $t = 0$ è arbitrario). Quanto è profonda l'acqua nel luogo oggetto di indagine? A 2,7 m B 3,1 m C 4,1 m D 6,1 m Sezione delle risposte Calcoli e spiegazioni 56. IPhO 2026 - Esame del 2° turno Codice: Codice Calcoli e spiegazioni (continuazione) Risposta corretta: 56. IPhO 2026 - Esame del 2° turno Codice: Codice
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Physical Modeling (metodo)|Physical Modeling]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -104,7 +72,7 @@ Codice: Codice
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2026 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/rope-string,object/pulley"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2026 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/rope-string,object/pulley,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -147,44 +115,23 @@ Code: Code
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Conservation Laws (metodo)|Conservation Laws]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Pulley (object)|Pulley]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Pulley (object)|Pulley]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1SImVXkVhhxfo_3vHw7ZPGRrNXXF0iC2s/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 2 Macchina di Atwood (problema a scelta multipla)
-(5,0 punti)
+Problema 2 Macchina di Atwood (problema a scelta multipla) (5,0 punti). Il professor Atwood è appena tornato da una conferenza e sta già armeggiando con il suo prossimo esperimento: fa passare una fune sopra una puleggia e attacca a ciascuna estremità della fune un corpo di massa $m$. Si assuma che la fune e la puleggia siano privi di massa e che la puleggia possa ruotare liberamente attorno al proprio asse centrale. Ora tiene fisso l'asse della puleggia e misura la forza $F$ con cui deve tirarla verso l'alto per mantenere ferma la puleggia insieme ai corpi. Ora, come mostrato nella figura, appende un corpo aggiuntivo di massa $4m$ al corpo situato sul lato destro. Ancora una volta, tiene fisso l'asse. Qual è il modulo della forza $F'$ con cui, nella situazione mostrata, deve tirare l'asse per mantenerlo fermo? A $\frac{5}{3} F$ B $2F$ C $\frac{5}{2} F$ D $3F$ Funę Puleggia $F'$ $m$ $m$ $4m$ Sezione delle risposte Calcoli e spiegazioni Risposta corretta: 56. IPhO 2026 - Esame del 2° turno Codice: Codice
 
-Il professor Atwood è appena tornato da una conferenza e già si sta dedicando al suo prossimo esperimento: pone una corda sopra una carrucola e attacca a ciascun capo della corda un corpo di massa $m$.
-
-Si assuma che la corda e la carrucola siano prive di massa e che la carrucola possa ruotare liberamente attorno al suo asse centrale. Egli fissa ora l’asse della carrucola e misura la forza $F$ con cui deve tirare verso l’alto per mantenere fissa la carrucola insieme ai corpi.
-
-Ora appende, come mostrato in figura, un ulteriore corpo di massa $4m$ al pezzo di massa sulla destra. Di nuovo fissa l’asse della carrucola.
-
-Qual è il modulo della forza $F'$ con cui, nella situazione mostrata, deve tirare sull’asse per mantenerlo fermo?
-
-A $\frac{5}{3} F$
-B $2F$
-C $\frac{5}{2} F$
-D $3F$
-
-Stringa
-Carrucola
-$F'$
-$m$
-$m$
-$4m$
-
-Sezione risposta
-Calcoli e spiegazioni
-Risposta corretta:
-56. IPhO 2026 - Prova del secondo turno
-Codice: Codice
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Conservation Laws (metodo)|Conservation Laws]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Pulley (object)|Pulley]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1SImVXkVhhxfo_3vHw7ZPGRrNXXF0iC2s/view)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2026 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/tank-container,object/gas"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2026 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/tank-container,object/gas,topic/fluid-mechanics,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -217,45 +164,23 @@ Code: Code
 **Topic:** [[Fluid Mechanics]], [[Thermodynamics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Ideal Gas Law (metodo)|Ideal Gas Law]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Gas (object)|Gas]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1SImVXkVhhxfo_3vHw7ZPGRrNXXF0iC2s/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 3 Coppa di immersione (problema MC)
-(5,0 p. d.)
-Una coppa di massa $m = 200\ \text{g}$ con un volume di riempimento $V_0 = 250\ \text{mL}$ e una altezza $H$ è
-si è trasformata di testa in giù e submersa in un grande serbatoio di acqua a temperatura di acqua costante. Come risultato,
-Un livello di aria è intrappolato e spinge la tazza verso l'alto. La densità dell'acqua è
-$\rho = 1{,}0 \cdot 10^3\ \text{kg m}^{-3}$. Supponiamo che la coppa abbia una sezione incrociata cilindrica e che lo spessore sia di
-di coppa, il muro e la base possono essere trascurati. Supponiamo inoltre che
-La coppa rimane sempre al contrario e non punta al lato.
-A quali profondità può fluttuare la coppa in equilibrio?
-Qui, profondità significa la differenza tra le altezze dei livelli di acqua nella tazza e nel serbatoio.
-A
-$\frac{1}{5} H$ e 2,6 m
-B
-$\frac{1}{5} H$ e 12,9 m
-C
-$\frac{4}{5} H$ e 2,6 m
-D
-$\frac{4}{5} H$ e 12,9 m
-Answer section
-Calcoli e spiegazioni
-Corretta risposta:
-56. IPhO 2026 - 2° round
-Codice: Codice
+Problema 3: Tazza immersa (problema MC) (5,0 punti) Una tazza di massa $m = 200\ \text{g}$, con volume di riempimento $V_0 = 250\ \text{mL}$ e altezza $H$, viene capovolta e immersa in un grande serbatoio d'acqua a temperatura dell'acqua costante. Di conseguenza, uno strato d'aria rimane intrappolato e spinge la tazza verso l'alto. La densità dell'acqua è $\rho = 1{,}0 \cdot 10^3\ \text{kg m}^{-3}$. Si assuma che la tazza abbia una sezione trasversale cilindrica e che lo spessore della parete e del fondo della tazza possa essere trascurato. Si assuma inoltre che la tazza rimanga sempre capovolta e non si inclini di lato. A quali profondità la tazza può galleggiare in equilibrio? Qui, per profondità si intende la differenza tra le altezze dei livelli dell'acqua all'interno della tazza e nel serbatoio. A $\frac{1}{5} H$ e 2,6 m B $\frac{1}{5} H$ e 12,9 m C $\frac{4}{5} H$ e 2,6 m D $\frac{4}{5} H$ e 12,9 m Sezione delle risposte Calcoli e spiegazioni Risposta corretta: 56. IPhO 2026 - Esame del 2° turno Codice: Codice
 
 **Topic:** [[Fluid Mechanics]], [[Thermodynamics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Ideal Gas Law (metodo)|Ideal Gas Law]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Gas (object)|Gas]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1SImVXkVhhxfo_3vHw7ZPGRrNXXF0iC2s/view)
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="IPhO 2026 — Quesito 4" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/capacitor,object/battery"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="IPhO 2026 — Quesito 4" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/capacitor,object/battery,topic/electrostatics,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -300,35 +225,7 @@ Code: Code
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 4 Capacitatore rotato (problema MC)
-(5,0 p. d.)
-Due condensatori con capacità $C_1 = 2{,}0\ \text{nF}$ e $C_2 = 8{,}0\ \text{nF}$ sono collegati in serie, come mostrato nel seguente:
-figure, to a voltage source with voltage $U_0 = 10{,}0\ \text{V}$:
-$U_0$
-$C_2$
-$C_1$
-I condensatori sono quindi disconnessi dalla fonte di voltage, e uno dei condensatori è rotato da $180^\circ$. I condensatori sono ora short-circuited:
-$C_2$
-$C_1$
-$C_2$
-$C_1$
-Che voltage appare attraverso il condensatore rotato?
-A
-0 V
-B
-1.6 V
-C
-3.2 V
-D
-5.0 V
-Answer section
-Calcoli e spiegazioni
-56. IPhO 2026 - 2° round
-Codice: Codice
-Calcoli e spiegazioni (continuato)
-Corretta risposta:
-56. IPhO 2026 - 2° round
-Codice: Codice
+Problema 4 Condensatore ruotato (problema MC) (5,0 punti) Due condensatori con capacità $C_1 = 2{,}0\ \text{nF}$ e $C_2 = 8{,}0\ \text{nF}$ sono collegati in serie, come mostrato nella figura seguente, a una sorgente di tensione con tensione $U_0 = 10{,}0\ \text{V}$: $U_0$ $C_2$ $C_1$ I condensatori vengono poi disconnessi dalla sorgente di tensione e uno dei condensatori viene ruotato di $180^\circ$. Ora i condensatori sono in cortocircuito: $C_2$ $C_1$ $C_2$ $C_1$ Quale tensione appare ai capi del condensatore ruotato? A 0 V B 1,6 V C 3,2 V D 5,0 V Sezione delle risposte Calcoli e spiegazioni 56. IPhO 2026 - 2° turno esame Codice: Codice Calcoli e spiegazioni (continuazione) Risposta corretta: 56. IPhO 2026 - 2° turno esame Codice: Codice
 
 **Topic:** [[Electrostatics]], [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Electric Potential Method (metodo)|Electric Potential Method]]
@@ -338,7 +235,7 @@ Codice: Codice
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="IPhO 2026 — Quesito 5" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/pendulum,object/rope-string"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="IPhO 2026 — Quesito 5" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/pendulum,object/rope-string,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -374,48 +271,23 @@ Code: Code
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Pendulum (object)|Pendulum]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1SImVXkVhhxfo_3vHw7ZPGRrNXXF0iC2s/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 5 del pendolo di Lissajous (problema MC)
-(5,0 p. d.)
-Un semplice pendolo è sospeso, come disegnato insieme, da due
-stringhe che convergono in forma di V. La altezza
-di V è pari alla lunghezza $\ell$ del semplice pendolo sotto di esso. Bob e le masse delle corde
-Le condizioni di lavoro sono trascurabili.
-Il pendolo Bob è ora leggermente spostato dalla sua posizione di riposo e rilasciato. Se si registra il movimento del
-pendolo bob in piano orizzontale, belle immagini
-- il risultato.
-Quale delle seguenti immagini potrebbe essere stato prodotto con il pendolo sopra?
-$\ell$
-$\ell$
-Fig. 3. Sketch del pendolo di impostazione.
-A
-B
-C
-D
-Fig. 4. Candidati per tracce del pendolo bob in piano orizzontale.
-Answer section
-Calcoli e spiegazioni
-56. IPhO 2026 - 2° round
-Codice: Codice
-Calcoli e spiegazioni (continuato)
-Corretta risposta:
-56. IPhO 2026 - 2° round
-Codice: Codice
+Problema 5 Pendolo di Lissajous (problema MC) (5,0 punti). Un pendolo semplice è sospeso, come illustrato nello schizzo accanto, da due fili che convergono a forma di V. L'altezza della V è uguale alla lunghezza $\ell$ del pendolo semplice sottostante. Le dimensioni della sfera del pendolo e le masse dei fili sono trascurabili. La sfera del pendolo viene ora spostata leggermente dalla sua posizione di equilibrio e lasciata andare. Se si registra il moto della sfera del pendolo nel piano orizzontale, si ottengono immagini bellissime. Quale delle seguenti immagini potrebbe essere stata prodotta con il pendolo sopra descritto? $\ell$ $\ell$ Fig. 3. Schizzo della disposizione del pendolo. A B C D Fig. 4. Candidati per le tracce della sfera del pendolo nel piano orizzontale. Sezione delle risposte Calcoli e spiegazioni 56. IPhO 2026 - Esame del 2° turno Codice: Codice Calcoli e spiegazioni (continuazione) Risposta corretta: 56. IPhO 2026 - Esame del 2° turno Codice: Codice
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Pendulum (object)|Pendulum]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1SImVXkVhhxfo_3vHw7ZPGRrNXXF0iC2s/view)
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="IPhO 2026 — Quesito 6" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/heat-engine,object/tank-container"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="IPhO 2026 — Quesito 6" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/heat-engine,object/tank-container,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -444,41 +316,23 @@ Code: Code
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Heat Engine (object)|Heat Engine]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Heat Engine (object)|Heat Engine]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1SImVXkVhhxfo_3vHw7ZPGRrNXXF0iC2s/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 6 Acqua di congelatore (problema MC)
-(5,0 p. d.)
-Usare una pompa di calore con una potenza elettrica di 50 W, 2,0 kg di acqua a temperatura
-di $0\ ^\circ\text{C}$ è da congelare in un recipiente termicamente perfettamente isolato. La temperatura esterna è
-$25\ ^\circ\text{C}$. L'enthalpy of fusion of water è $334\ \text{kJ kg}^{-1}$.
-Qual è il minimo di tempo necessario per il congelamento?
-A
-circa 6 minuti
-B
-circa 11 minuti
-C
-circa 15 minuti
-D
-circa 20 minuti
-Answer section
-Calcoli e spiegazioni
-Corretta risposta:
-56. IPhO 2026 - 2° round
-Codice: Codice
+Problema 6 Congelamento dell'acqua (problema MC) (5,0 punti). Utilizzando una pompa di calore con una potenza elettrica di 50 W, si devono congelare 2,0 kg di acqua a una temperatura di $0\ ^\circ\text{C}$ all'interno di un recipiente termicamente perfettamente isolato. La temperatura esterna è $25\ ^\circ\text{C}$. L'entalpia di fusione dell'acqua è $334\ \text{kJ kg}^{-1}$. Qual è in ogni caso il tempo minimo necessario per il congelamento? A circa 6 min B circa 11 min C circa 15 min D circa 20 min Sezione risposte Calcoli e spiegazioni Risposta corretta: 56. IPhO 2026 - Esame del 2° turno Codice: Codice
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Heat Engine (object)|Heat Engine]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Heat Engine (object)|Heat Engine]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1SImVXkVhhxfo_3vHw7ZPGRrNXXF0iC2s/view)
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="IPhO 2026 — Quesito 7" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="IPhO 2026 — Quesito 7" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,topic/special-relativity,topic/nuclear-e-particle-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -513,29 +367,17 @@ that it is easy to follow but not unnecessarily long. So if, for example, you us
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 7 Decadimento del kaone (problema a scelta multipla)
-(5 punti)
+Problema 7 Decadimento del kaone (problema di MC) (5 punti) Un kaone che si muove con una velocità di 0,80 c, cioè dell'80 % della velocità della luce, nel sistema di riferimento del laboratorio, decade in due pioni, i quali successivamente si muovono rispettivamente lungo la direzione originaria di moto del kaone e in direzione opposta a essa. La decadimento non produce altre particelle. Per le energie a riposo $E_{0,K}$ e $E_{0,\pi}$ del kaone e del pione, rispettivamente, vale la relazione $$\kappa = \frac{E_{0,K}}{E_{0,\pi}} = 3{,}68 .$$ Con quali velocità si muovono i due pioni dopo la decadimento nel sistema di riferimento del laboratorio? A $-0{,}039$ c e 0,99 c B $-0{,}12$ c e 0,98 c C $-0{,}19$ c e 0,92 c D $-0{,}21$ c e 0,89 c Sezione delle risposte Calcoli e spiegazioni Risposta corretta: 56. IPhO 2026 - Esame del 2° turno Codice: Codice Problemi a risposta lunga Lavora anche sui due problemi seguenti negli appositi spazi forniti. A differenza dei problemi a scelta multipla, non vengono fornite opzioni di risposta. Descrivi il tuo percorso di soluzione in modo che sia facile da seguire ma non eccessivamente lungo. Quindi, se per esempio usi la legge di conservazione dell'energia, scrivila brevemente.
 
-Un kaone in movimento con una velocità di 0,80 c, ossia l'80 % della velocità della luce, nel sistema di laboratorio decade in due pioni, che successivamente si muovono rispettivamente lungo e in senso opposto alla direzione originale del moto del kaone. Nessun altro particella viene prodotta nel decadimento. Per le energie a riposo $E_{0,K}$ e $E_{0,\pi}$ del kaone e del pione, rispettivamente, vale la relazione
-$$\kappa = \frac{E_{0,K}}{E_{0,\pi}} = 3{,}68 .$$
-
-Con quale velocità si muovono i due pioni dopo il decadimento nel sistema di laboratorio?
-A $-0{,}039$ c e 0,99 c
-B $-0{,}12$ c e 0,98 c
-C $-0{,}19$ c e 0,92 c
-D $-0{,}21$ c e 0,89 c
-
-Sezione delle risposte
-Calcoli ed spiegazioni
-Risposta corretta:
-56. IPhO 2026 - Secondo turno della prova scritta
-Codice: Codice
-Problemi a risposta lunga
-Lavora sui due problemi seguenti anche negli spazi appositi. A differenza dei problemi a scelta multipla, non sono fornite opzioni di risposta. Descrivi il tuo percorso risolutivo in modo chiaro ma non eccessivamente lungo. Quindi, se ad esempio utilizzi la conservazione dell'energia, scrivilo brevemente.
+**Topic:** [[Special Relativity]], [[Nuclear & Particle Physics]]
+**Metodi:** [[Relativistic Energy-Momentum (metodo)|Relativistic Energy-Momentum]], [[Conservation Laws (metodo)|Conservation Laws]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1SImVXkVhhxfo_3vHw7ZPGRrNXXF0iC2s/view)
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="IPhO 2026 — Quesito 8" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/rod,object/wire,object/battery,object/switch"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="IPhO 2026 — Quesito 8" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/rod,object/wire,object/battery,object/switch,topic/electromagnetic-induction,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -585,38 +427,17 @@ Code: Code
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 8 Penna di grafite (17,0 punti)
-Una punta di grafite scivola, in un campo magnetico omogeneo verticale di densità del flusso magnetico $B$, senza attrito lungo due binari metallici paralleli, ideali conduttori, inclinati di un angolo $\alpha = 30^\circ$ rispetto all’orizzontale. La distanza tra i binari è $L = 10\ \text{cm}$ e il tratto di punta che sporge oltre i binari può essere trascurato. Un generatore ideale di tensione con tensione $U_0 = 10\ \text{mV}$, dotato di interruttore, è collegato ai binari. La punta, i binari, l’interruttore e il generatore formano un circuito. L’impianto è rappresentato nella Figura 5.
+Problema 8 Mina di matita (17,0 punti) Una mina di matita scivola, senza attrito, lungo due rotaie metalliche parallele, idealmente conduttrici, inclinate di un angolo $\alpha = 30^\circ$ rispetto all'orizzontale, in un campo magnetico verticale omogeneo di densità di flusso magnetico $B$. La distanza tra le rotaie è $L = 10\ \text{cm}$ e si può trascurare la parte della mina che sporge oltre le rotaie metalliche. Alle rotaie è collegata una sorgente di tensione ideale di tensione $U_0 = 10\ \text{mV}$, dotata di interruttore. La mina, le rotaie, l'interruttore e la sorgente di tensione formano insieme un circuito. La disposizione è schematicamente rappresentata nella Figura 5. Fig. 5. Schizzo della mina di matita che scivola. Quando l'interruttore è chiuso, la mina di matita rimane ferma. Quando l'interruttore è aperto, la mina continua a scivolare. Per la resistività della mina si utilizzi il valore $\rho_{el} = 5{,}0 \cdot 10^{-6}\ \Omega\,\text{m}$ e per la densità il valore $\rho = 2{,}3 \cdot 10^3\ \text{kg m}^{-3}$. 8.a) Indicare se, nella figura, è la rotaia anteriore o quella posteriore a essere collegata al polo positivo della sorgente di tensione continua e motivare fisicamente tale scelta. (2,0 punti) 8.b) Determinare il modulo $B$ della densità di flusso magnetico e verificare la correttezza delle unità del risultato mediante un controllo delle unità. (8,0 punti) 8.c) Determinare la velocità a regime $v_H$ con cui la mina di matita scivola lungo il piano inclinato quando la densità di flusso del campo magnetico viene dimezzata. Eseguire un controllo delle unità sul risultato. (7,0 punti) 56. IPhO 2026 - Esame del 2° turno Codice: Codice Sezione delle risposte 8.a) Calcoli e spiegazioni 56. IPhO 2026 - Esame del 2° turno Codice: Codice 8.b) Calcoli e spiegazioni Espressione e valore della densità di flusso magnetico con controllo delle unità: 56. IPhO 2026 - Esame del 2° turno Codice: Codice 8.c) Calcoli e spiegazioni Espressione e valore della velocità a regime con controllo delle unità: 56. IPhO 2026 - Esame del 2° turno Codice: Codice
 
-Fig. 5. Rappresentazione schematica della punta di grafite che scivola
-
-Quando l’interruttore è chiuso, la punta di grafite rimane ferma. Quando l’interruttore è aperto, la punta continua a scivolare. Utilizzare per la resistività della punta il valore $\rho_{el} = 5{,}0 \cdot 10^{-6}\ \Omega\,\text{m}$ e per la densità $\rho = 2{,}3 \cdot 10^3\ \text{kg m}^{-3}$.
-
-8.a) Indicare se il binario anteriore o posteriore nella figura è collegato al polo positivo della sorgente di tensione continua e giustificare fisicamente questa scelta. (2,0 punti)
-8.b) Determinare il modulo $B$ della densità del flusso magnetico e verificare la correttezza delle unità di misura del risultato mediante un controllo dimensionale. (8,0 punti)
-8.c) Determinare la velocità di regime $v_H$ con cui la punta di grafite scivola lungo il piano inclinato quando la densità del flusso magnetico viene dimezzata. Effettuare un controllo dimensionale del risultato. (7,0 punti)
-
-56. IPhO 2026 - Esame secondo turno
-Codice: Codice
-Sezione delle risposte
-8.a)
-Calcoli e spiegazioni
-56. IPhO 2026 - Esame secondo turno
-Codice: Codice
-8.b)
-Calcoli e spiegazioni
-Espressione e valore per la densità del flusso magnetico con controllo delle unità di misura:
-56. IPhO 2026 - Prova del secondo turno
-Codice: Codice
-8.c)
-Calcoli e spiegazioni
-Espressione e valore per la velocità a regime con controllo delle unità di misura:
-56. IPhO 2026 - Prova del secondo turno
-Codice: Codice
+**Topic:** [[Electromagnetic Induction]], [[Newtonian Mechanics]]
+**Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Rod (object)|Rod]], [[Wire (object)|Wire]], [[Battery (object)|Battery]], [[Switch (object)|Switch]]
+**Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1SImVXkVhhxfo_3vHw7ZPGRrNXXF0iC2s/view)
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="IPhO 2026 — Quesito 9" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/satellite,object/planet,object/star"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="IPhO 2026 — Quesito 9" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/satellite,object/planet,object/star,topic/gravitation,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -705,60 +526,10 @@ Graph paper
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 9 Manovra di swing-by e anomalia Pioneer (18,0 punti)
-La sonda spaziale Pioneer 10 è stata lanciata nel 1972 per esplorare la fascia esterna del sistema solare ed era destinata a diventare uno dei primi veicoli spaziali a lasciare definitivamente il sistema solare. Al giorno d'oggi si trova a circa 140 unità astronomiche dal Sole.
-Dopo il lancio, Pioneer 10 ha abbandonato il campo gravitazionale della Terra con una velocità $v_0 = 9{,}4\ \text{km s}^{-1}$ rispetto alla Terra e tangenziale all'orbita terrestre. Da lì la sonda ha volato verso Giove al fine di effettuare una manovra di swing-by che avrebbe dovuto consentirle di lasciare il sistema solare.
-Nel seguito si considerino tutti i processi nel piano dell'eclittica e si assuma che i pianeti orbitino intorno al Sole su orbite circolari nello stesso senso di rotazione. Inoltre, per i calcoli si possono utilizzare i seguenti valori:
-Raggio dell'orbita terrestre (unità astronomica)
-$1\ \text{AE} = 149{,}6 \cdot 10^6\ \text{km}$
-Raggio dell'orbita di Giove
-$r_J = 5{,}2\ \text{AE}$
-Massa del Sole
-$M_S = 1{,}99 \cdot 10^{30}\ \text{kg}$
-Costante solare (potenza della radiazione solare all'orbita terrestre)
-$E_0 = 1367\ \text{W m}^{-2}$
+Problema 9 Manovra di flyby e anomalia di Pioneer (18,0 punti) La sonda spaziale Pioneer 10 fu lanciata nel 1972 per esplorare l'esterno del sistema solare e doveva essere una delle prime sonde spaziali a lasciare definitivamente il sistema solare. Ormai si trova a circa 140 unità astronomiche dal Sole. Dopo il lancio, Pioneer 10 uscì dal campo gravitazionale della Terra con una velocità di $v_0 = 9{,}4\ \text{km s}^{-1}$ rispetto alla Terra e tangenziale alla sua orbita. Da lì la sonda volò verso Giove per eseguire una manovra di flyby che le avrebbe permesso di lasciare il sistema solare. Di seguito, si considerino tutti i processi all'interno dell'eclittica e si supponga che i pianeti orbitino attorno al Sole su orbite circolari nello stesso verso di rotazione. Inoltre, per i calcoli si possono utilizzare i seguenti valori: raggio dell'orbita terrestre (unità astronomica) $1\ \text{AE} = 149{,}6 \cdot 10^6\ \text{km}$, raggio dell'orbita di Giove $r_J = 5{,}2\ \text{AE}$, massa del Sole $M_S = 1{,}99 \cdot 10^{30}\ \text{kg}$, costante solare (potenza della radiazione solare all'orbita terrestre) $E_0 = 1367\ \text{W m}^{-2}$. 9.a) Determinare la velocità orbitale $v_2$ con cui la sonda giunse all'orbita del pianeta Giove. Si supponga che sulla sonda agisca solo la forza gravitazionale del Sole. Determinare le componenti della velocità $v_{2,\phi}$ tangenziale e $v_{2,r}$ perpendicolare all'orbita di Giove. (6,0 punti) Con l'ausilio di una manovra di volo attraverso il campo gravitazionale di Giove, la sonda spaziale riuscì ad aumentare considerevolmente la propria velocità rispetto al Sole. Si supponga che questa manovra di flyby sia stata eseguita in modo tale che la sonda possa lasciare il sistema solare con la velocità più alta possibile. Si può inoltre supporre che il tempo durante il quale Pioneer 10 interagisce gravitazionalmente con Giove sia piccolo rispetto al periodo orbitale e che, durante la manovra, la forza gravitazionale tra la sonda e Giove sia dominante. 9.b) Determinare la velocità radiale $v_r(r)$ e in particolare la velocità limite $v_r(\infty)$ della sonda dopo la manovra di flyby in funzione della distanza $r$ dal Sole. (6,0 punti) Dopo che, nel 1980, a 20 UA, la sonda si fu allontanata abbastanza dal Sole da consentire di prevedere con sufficiente precisione l'influenza delle varie forze, fu scoperta nella sua accelerazione una componente minuscola e inspiegabile. Questa cosiddetta anomalia di Pioneer ha dato origine a numerose speculazioni su possibili modifiche delle leggi della natura. La forza più intensa che agisce sulla sonda, la cui massa si può supporre pari a 241 kg, dopo la gravità è dovuta alla pressione di radiazione della radiazione solare. L'antenna parabolica, che ha un diametro di $d = 2{,}77\ \text{m}$ e, a distanze maggiori, punta approssimativamente verso il Sole, assorbe il 20 % della luce solare e riflette il resto verso il Sole. 9.c) Determina approssimativamente quale accelerazione deriva dalla pressione di radiazione del Sole sulla sonda a una distanza $r \gg 1\ \text{AE}$ dal Sole. Indica quale fosse l'entità del contributo nel 1990 per $r = 50\ \text{AE}$ e confrontala con l'accelerazione dovuta alla gravitazione nel campo gravitazionale del Sole. (6,0 punti) 56. IPhO 2026 - Esame del 2° turno Codice: Codice L'accelerazione osservata e inspiegata era effettivamente dello stesso ordine di grandezza, ma era diretta verso il Sole. Pertanto sono stati esaminati anche altri effetti, come il vento solare, l'influenza di altri corpi celesti, il rinculo del modulo radio e, soprattutto, l'emissione termica non isotropa, i quali, in definitiva, fatta eccezione per le deviazioni entro le incertezze, sono riusciti a fornire una spiegazione dell'anomalia di Pioneer. Risposta alla sezione 9.a) Calcoli e spiegazioni Risultato per la velocità orbitale e le sue componenti: 56. IPhO 2026 - Esame del 2° turno Codice: Codice 9.b) Calcoli e spiegazioni Espressione per la velocità radiale e risultato per la velocità limite: 56. IPhO 2026 - Esame del 2° turno Codice: Codice 9.c) Calcoli e spiegazioni Risultato per l'accelerazione dovuta alla pressione di radiazione e confronto con l'accelerazione gravitazionale: 56. IPhO 2026 - Esame del 2° turno Codice: Codice Foglio di lavoro aggiuntivo 56. IPhO 2026 - Esame del 2° turno Codice: Codice Foglio di lavoro aggiuntivo 56. IPhO 2026 - Esame del 2° turno Codice: Codice Carta millimetrata
 
-9.a) Determinare la velocità orbitale $v_2$ con cui la sonda è giunta all'orbita del pianeta Giove. Si assuma che sulla sonda agisca soltanto la forza gravitazionale del Sole. Determinare i componenti della velocità $v_{2,\phi}$ tangenziale e $v_{2,r}$ perpendicolare all'orbita di Giove. (6,0 punti)
-Con l'aiuto di un manovra di volo attraverso il campo gravitazionale di Giove, la sonda spaziale è riuscita ad aumentare notevolmente la sua velocità rispetto al Sole. Si assuma che questa manovra di slingshot sia stata eseguita in modo tale da consentire alla sonda di uscire dal sistema solare con la massima velocità possibile. Si può inoltre assumere che il tempo durante il quale Pioneer 10 interagisce gravitazionalmente con Giove sia trascurabile rispetto al periodo orbitale e che durante la manovra la forza gravitazionale tra sonda e Giove sia dominante.
-
-9.b) Determinare la velocità radiale $v_r(r)$ e in particolare la velocità limite $v_r(\infty)$ della sonda dopo la manovra di slingshot in funzione della distanza $r$ dal Sole. (6,0 punti)
-
-Dopo che la sonda, nel 1980, si trovava a 20 UA, si era allontanata abbastanza dal Sole da poter prevedere con sufficiente precisione l'influenza di varie forze, fu scoperta un'inspiegabile componente molto piccola nella sua accelerazione. Questo fenomeno, noto come anomalia Pioneer, ha generato numerose speculazioni su possibili modifiche delle leggi della natura.
-
-La forza più intensa sulla sonda, la cui massa può essere assunta pari a 241 kg, dopo quella gravitazionale è dovuta alla pressione della radiazione solare. L'antenna parabolica, che ha un diametro di $d = 2{,}77\ \text{m}$ e a grandi distanze punta approssimativamente verso il Sole, assorbe il 20 % della luce solare e riflette il resto verso il Sole.
-9.c) Determinare approssimativamente quale accelerazione si ottiene dalla pressione della radiazione solare sulla sonda a una distanza $r \gg 1\ \text{AE}$ dal Sole. Indicare quanto era grande tale contributo nel 1990 per $r = 50\ \text{AE}$ e confrontarlo con l'accelerazione dovuta alla gravità nel campo gravitazionale solare. (6,0 punti)
-
-56. IPhO 2026 - Prova del secondo turno
-Codice: Codice
-
-L'accelerazione osservata, non spiegata, era effettivamente dell'ordine di grandezza corrispondente, ma puntava verso il Sole. Sono state quindi esaminate ulteriori cause come il vento solare, l'influenza di altri corpi celesti, il rinculo dovuto al modulo radio e soprattutto l'emissione termica non isotropa, che alla fine, esclusi gli scostamenti entro le incertezze, sono riuscite a spiegare l'anomalia Pioneer.
-
-Sezione delle risposte
-9.a)
-Calcoli e spiegazioni
-Risultato per la velocità orbitale e le sue componenti:
-56. IPhO 2026 - Prova del secondo turno
-Codice: Codice
-
-9.b)
-Calcoli e spiegazioni
-Espressione per la velocità radiale e risultato per la velocità limite:
-56. IPhO 2026 - Prova del secondo turno
-Codice: Codice
-
-9.c)
-Calcoli e spiegazioni
-Risultato per l'accelerazione dovuta alla pressione della radiazione e confronto con l'accelerazione gravitazionale:
-56. IPhO 2026 - Prova del secondo turno
-Codice: Codice
-
-Foglio aggiuntivo
-56. IPhO 2026 - Prova del secondo turno
-Codice: Codice
-
-Foglio aggiuntivo
-56. IPhO 2026 - Prova del secondo turno
-Codice: Codice
-
-Foglio aggiuntivo
-Carta millimetrata
+**Topic:** [[Gravitation]], [[Astrophysics]]
+**Metodi:** [[Conservation Laws (metodo)|Conservation Laws]], [[Kepler's Laws (metodo)|Kepler's Laws]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Satellite (object)|Satellite]], [[Planet (object)|Planet]], [[Star (object)|Star]]
+**Fonte:** [Testo (PDF) — p.16](https://drive.google.com/file/d/1SImVXkVhhxfo_3vHw7ZPGRrNXXF0iC2s/view)

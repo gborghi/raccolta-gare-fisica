@@ -5,8 +5,6 @@ concept_id: method_lorentz_force_analysis
 tags:
   - graph/method
 ---
-<img class="concept-icon" src="../static/concept-icons/lorentz-force-analysis-metodo.svg" alt="" loading="lazy">
-
 
 
 *Method* — **492** problemi/quesiti.

@@ -57,37 +57,37 @@ Gara Regionale del 26 febbraio 1996 — Parte Prima. Per ogni risposta corretta 
 
 <div class="qlang-split" data-lang="en"></div>
 
-Regional competition of 26 February 1996  Part One. For each correct and clearly reasoned answer, 4 points are awarded.
+Regional Competition of 26 February 1996 — Part One. For each correct answer with a clear justification, 4 points are awarded.
 
-**Quesito 1 (Ottica ondulatoria).** Due fenditure parallele distanti $0{,}20\text{ mm}$ costituiscono due sorgenti coerenti di luce monocromatica. A $200\text{ cm}$ from the cracks is a screen on which interference fringes are produced. If the separation between the dark edges on the screen is $6{,}3\text{ mm}$, what is the wavelength of the light?
+**Question 1 (Wave Optics).** Two parallel slits spaced $0{,}20\text{ mm}$ apart constitute two coherent sources of monochromatic light. At a distance $200\text{ cm}$ from the slits, there is a screen on which interference fringes are produced. If the separation between the dark fringes on the screen is $6{,}3\text{ mm}$, what is the wavelength of the light?
 
-**Quesito 2 (Decadimento radioattivo).** Un campione di minerale radioattivo mostra un'attività di $180\text{ Bq}$ (180 decadimenti al secondo). After $10$ hours activity has decreased to $120\text{ Bq}$. How long after the second observation does the activity fall further to $80\text{ Bq}$?
+**Question 2 (Radioactive Decay).** A sample of radioactive mineral exhibits an activity of $180\text{ Bq}$ (180 decays per second). After $10$ hours, the activity has fallen to $120\text{ Bq}$. How much time after the second observation will the activity fall further to $80\text{ Bq}$?
 
-**Question 3 (Waves - Stroboscope).** A string vibrates by emitting a sound with a frequency between the note $\text{do}_2$ ($130{,}8\text{ Hz}$) and the note $\text{do}_3$ ($261{,}6\text{ Hz}$). If the rope is lit with an intermittent lamp, it appears motionless, forming a sinusoid, both when the lamp emits $44$ flashes per second and when it emits $55$. Determine the frequency of sound emitted by the string.
+**Question 3 (Waves - Stroboscope).** A string vibrates, producing a sound whose frequency lies between the note $\text{do}_2$ ($130{,}8\text{ Hz}$) and the note $\text{do}_3$ ($261{,}6\text{ Hz}$). If the string is illuminated by an intermittent lamp, it appears stationary and forms a sine wave both when the lamp emits $44$ flashes per second and when it emits $55$ flashes per second. Determine the frequency of the sound produced by the string.
 
-**Question 4 (Motion Quantity).** A bullet of mass $m$ is launched at $v_0$ speed in a direction that forms an angle $\alpha$ with the horizontal. The bullet falls to the ground at the same height from which it started. Calculate the variation in the carrier's engine speed between the start and end of the flight in terms of $m$, $\alpha$ and $v_0$.
+**Question 4 (Momentum).** A projectile of mass $m$ is launched with velocity $v_0$ in a direction that makes an angle $\alpha$ with the horizontal. The projectile lands on the ground at the same height from which it was launched. Calculate the change in the momentum vector between the beginning and the end of the flight in terms of $m$, $\alpha$, and $v_0$.
 
-**Quesito 5 (Elettrostatica).** Una sferetta di massa $m = 5{,}0\text{ g}$ viene sospesa con un filo (di massa trascurabile) lungo $50\text{ cm}$, di fronte ad un piano verticale isolante su cui è distribuita uniformemente una carica con densità superficiale $\sigma = 7{,}5\times10^{-8}\text{ C m}^{-2}$. If, at equilibrium, the sphere is shifted $4{,}2\text{ cm}$ towards the plane, determine the load on the sphere in the form and sign.
+**Question 5 (Electrostatics).** A small sphere of mass $m = 5{,}0\text{ g}$ is suspended by a (negligibly massive) thread of length $50\text{ cm}$, facing an insulating vertical plane on which a charge is uniformly distributed with surface charge density $\sigma = 7{,}5\times10^{-8}\text{ C m}^{-2}$. If, at equilibrium, the sphere is displaced by $4{,}2\text{ cm}$ toward the plane, determine the magnitude and sign of the charge on the sphere.
 
-**Quesito 6 (Circuiti).** Il circuito contiene quattro resistenze, $R_1 = R_3 = 10\ \Omega$ e $R_2 = R_4 = 40\ \Omega$. La d.d.p. The battery, with negligible internal resistance, is $V = 12\text{ V}$. If the measuring instruments (voltmeter $V$, amperometer $A$) are ideal, determine their indications in the two cases where the $T$ switch is: a) open; b) closed.
+**Question 6 (Circuits).** The circuit contains four resistors, $R_1 = R_3 = 10\ \Omega$ and $R_2 = R_4 = 40\ \Omega$. The potential difference across the battery, whose internal resistance is negligible, is $V = 12\text{ V}$. If the measuring instruments (voltmeter $V$, ammeter $A$) are ideal, determine their readings in the two cases where the switch $T$ is: a) open; b) closed.
 
 <!--fig:start-->
 ![[_attachments/reg96 (2 files merged)/reg96 (2 files merged)_p3_f1.png]]
-*Wheatstone bridge: $R_1,R_2$ at the top and $R_3,R_4$ at the bottom, switch $T$ at the centre of the bridge, voltmeter $V$ and battery $V$ at the left, ampereometer $A$ at the lower branch.*
+*Wheatstone bridge: $R_1,R_2$ at the top and $R_3,R_4$ at the bottom, switch $T$ in the center of the bridge, voltmeter $V$ and battery $V$ on the left, ammeter $A$ in the lower branch.*
 <!--fig:end-->
 
-**Quesito 7 (Storia - elettrolisi/Joule).** J. P. Joule, in an article from 1841, tarrated the galvanometer in units $Q$, where $1\,Q$ is the current needed to dissociate $0{,}58\text{ g}$ of water in one hour. What is the current intensity of $1\,Q$ expressed in Amps?
+**Question 7 (History - electrolysis/Joule).** In an article from 1841, J. P. Joule calibrated the galvanometer in units of $Q$, where $1\,Q$ is the current required to dissociate $0{,}58\text{ g}$ of water in one hour. What is the value of the current intensity of $1\,Q$ expressed in amperes?
 
-**Question 8 (thermodynamics).** To double both the pressure and volume of a certain amount of perfect gas contained in a cylinder, the first time follows the $A\!\to\!B\!\to\!C$ transformation and the second time follows the $A\!\to\!C$ transformation. Determine the ratio of the work done by the gas in both cases.
+**Question 8 (Thermodynamics).** To double both the pressure and the volume of a given quantity of ideal gas contained in a cylinder, the transformation $A\!\to\!B\!\to\!C$ is followed first, and the transformation $A\!\to\!C$ is followed second. Determine the ratio of the works done by the gas in the two cases.
 
 <!--fig:start-->
 ![[_attachments/reg96 (2 files merged)/reg96 (2 files merged)_p3_f2.png]]
-*Piano $p$-$V$: $A=(V_0,p_0)$, $B=(V_0,2p_0)$, $C=(2V_0,2p_0)$; trasformazione $A\to B\to C$ (isocora poi isobara) e diagonale $A\to C$.*
+*Plan $p$-$V$: $A=(V_0,p_0)$, $B=(V_0,2p_0)$, $C=(2V_0,2p_0)$; $A\to B\to C$ transformation (isochoric then isobaric) and $A\to C$ diagonal.*
 <!--fig:end-->
 
-**Quesito 9 (Fluidi - tubo a U).** Un tubo ad U verticale viene riempito parzialmente di mercurio. A fluid of unknown density is poured into one arm. The free surface of mercury is $7{,}7\text{ cm}$ from the bottom, that of liquid $23{,}6\text{ cm}$, the separation surface between the two liquids is $6{,}2\text{ cm}$ from the bottom. The density of mercury is $13{,}5\times10^{3}\text{ kg m}^{-3}$. What's the density of the liquid?
+**Question 9 (Fluids - U-tube).** A vertical U-tube is partially filled with mercury. A liquid of unknown density is poured into one arm. The free surface of the mercury is $7{,}7\text{ cm}$ from the bottom, that of the liquid is $23{,}6\text{ cm}$, and the interface between the two liquids is $6{,}2\text{ cm}$ from the bottom. The density of mercury is $13{,}5\times10^{3}\text{ kg m}^{-3}$. What is the density of the liquid?
 
-**Quesito 10 (Gravitazione).** Osservando una cometa si stima che al perielio la distanza dal Sole sia $7{,}2\times10^{7}\text{ km}$ e la velocità $65\text{ km s}^{-1}$. By neglecting interactions with other celestial bodies, will the comet ever get closer to the Sun again? (Mass of the Sun $M = 2{,}0\times10^{30}\text{ kg}$.)
+**Question 10 (Gravity).** By observing a comet, one estimates that at perihelion its distance from the Sun is $7{,}2\times10^{7}\text{ km}$ and its speed is $65\text{ km s}^{-1}$. Ignoring interactions with other celestial bodies, will the comet come closer to the Sun again? (Mass of the Sun: $M = 2{,}0\times10^{30}\text{ kg}$.)
 
 **Topic:** [[Wave Optics]], [[Oscillations & Waves]], [[Nuclear & Particle Physics]], [[Newtonian Mechanics]], [[Electrostatics]], [[Circuits]], [[Thermodynamics]], [[Fluid Mechanics]], [[Gravitation]]
 **Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Radioactive Decay Law (metodo)|Radioactive Decay Law]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Gauss's Law (metodo)|Gauss's Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Kepler's Laws (metodo)|Kepler's Laws]]
@@ -165,17 +165,22 @@ L'aria si dice satura di vapor acqueo quando è in equilibrio termodinamico con 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Relative humidity and dew point**
+Relative humidity and dew point
 
-Air is said to be saturated with water vapor when it is in thermodynamic equilibrium with liquid water. **Relative humidity** is defined as the ratio between the mass of water vapor present in a given volume of air and that needed to saturate it (expressed as a percentage). The **dew point** is the temperature below which the vapor present becomes saturated and condenses.
+Air is said to be saturated with water vapor when it is in thermodynamic equilibrium with liquid water. **Relative humidity** is defined as the ratio of the mass of water vapor present in a given volume of air to the mass required to saturate that volume (expressed as a percentage). The **dew point** is the temperature below which the existing vapor becomes saturated and condenses.
 
 *[Table: density of saturated vapor (g m−3) as a function of temperature (°C): 0→4.85; 2→5.53; 4→6.33; ... 10→9.40; 12→10.6; 22→19.3; 24→21.5; intermediate values provided.]*
 
-1. An apartment is aired with outside air at $2\,°\text{C}$ and relative humidity $25\%$. After equilibrium is reached, the windows are closed and the temperature is brought to $22\,°\text{C}$. Calculate the internal relative humidity.
+1. An apartment is ventilated with outdoor air at $2\,°\text{C}$ and a relative humidity of $25\%$. After equilibrium is reached, the windows are closed and the temperature is brought to $22\,°\text{C}$. Calculate the indoor relative humidity.
 2. How much water must be evaporated ($V = 270\text{ m}^3$, constant pressure) to bring the relative humidity to $52\%$?
 3. A cold glass placed in the apartment at $52\%$ shows condensation: determine the maximum temperature $T$ of the drink.
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ENFFYDGOcdiPK-0lIhpgcKaEc83OM_Z8/view)
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Physical Modeling (metodo)|Physical Modeling]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1ENFFYDGOcdiPK-0lIhpgcKaEc83OM_Z8/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ENFFYDGOcdiPK-0lIhpgcKaEc83OM_Z8/view)
 
 
 

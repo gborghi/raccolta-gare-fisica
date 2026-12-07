@@ -45,6 +45,7 @@ Negli animali il cuore è la principale stazione di pompaggio, che fornisce e ra
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -85,6 +86,7 @@ Quali delle seguenti sono le unità coinvolte nella maggior parte degli Archi Re
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -125,6 +127,7 @@ Attraverso il processo di allevamento incrociato/imitazione o di ibridazione cit
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -165,6 +168,7 @@ In una specie di tessuto animale tutte le cellule si riposano su una membrana de
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -205,6 +209,7 @@ Il feniltiocarbamide (PTC) ha un sapore amaro. La capacità di non assaggiare è
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -255,6 +260,7 @@ Il diagramma qui presentato è una visione sezionaria di una ghiandola endocrina
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -295,6 +301,7 @@ Quale dei seguenti difetti oculari si verifica a causa del graduale indeboliment
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -335,6 +342,7 @@ Quale di queste è una polipeposa di grano Angiosperm, che provoca gravi danni a
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -375,6 +383,7 @@ Per effettuare la fecondazione negli angiospermi, i granelli di polline germogli
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -415,6 +424,7 @@ Nel Regno Plantae, quale dei seguenti esempi è considerato particolare per i ca
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -455,6 +465,7 @@ La constrizione secondaria sui cromosomi ha sempre una posizione costante. Perta
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -495,6 +506,7 @@ In alcune piante la parete cellulare secondaria ha depressioni o fosse. I pozzi 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -545,6 +557,7 @@ L'arredamento dei fiori e il modo di distribuzione del loro sistema di coltivazi
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -585,6 +598,7 @@ I geni che sono normalmente importanti per l'embriogenezione dei mammiferi compr
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -625,6 +639,7 @@ Durante un tipo di fissazione di anidride carbonica che si verifica di notte men
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -665,6 +680,7 @@ Alcune piante sono specificamente chiamate epifiti emiparasitici. Tra questi ci 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -705,6 +721,7 @@ Durante la formazione di quale delle seguenti specie ioniche il processo sarà r
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -745,6 +762,7 @@ $\text{H}_2$ reagisce più velocemente con $\text{Cl}_2$ a un ritmo 13 volte pi�
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -782,20 +800,15 @@ The option containing all correct statements is
 
 <div class="qlang-split" data-lang="it"></div>
 
-Selezionare l'ordine corretto della costante dielettrica, dell'indice di rifrazione e delle forze intermolecolari per l'acqua ($\text{H}_2\text{O}$) e l'acqua pesante ($\text{D}_2\text{O}$) rispettivamente a 293 K tra quelle indicate di seguito
+Selezionare, rispettivamente tra quelle indicate di seguito, l'ordine corretto della costante dielettrica, dell'indice di rifrazione e delle forze intermolecolari per l'acqua ($\text{H}_2\text{O}$) e per l'acqua pesante ($\text{D}_2\text{O}$) a 293 K
 
-(i) Costante dielettrica  $\text{H}_2\text{O} > \text{D}_2\text{O}$
-(ii) Costante dielettrica  $\text{D}_2\text{O} > \text{H}_2\text{O}$
-(iii) Indice di rifrazione  $\text{H}_2\text{O} > \text{D}_2\text{O}$
-(iv) Indice di rifrazione  $\text{D}_2\text{O} > \text{H}_2\text{O}$
-(v) Forze intermolecolari  $\text{H}_2\text{O} > \text{D}_2\text{O}$
-(vi) Forze intermolecolari  $\text{D}_2\text{O} > \text{H}_2\text{O}$
+(i) Costante dielettrica – $\text{H}_2\text{O} > \text{D}_2\text{O}$ (ii) Costante dielettrica – $\text{D}_2\text{O} > \text{H}_2\text{O}$ (iii) Indice di rifrazione – $\text{H}_2\text{O} > \text{D}_2\text{O}$ (iv) Indice di rifrazione – $\text{D}_2\text{O} > \text{H}_2\text{O}$ (v) Forze intermolecolari – $\text{H}_2\text{O} > \text{D}_2\text{O}$ (vi) Forze intermolecolari – $\text{D}_2\text{O} > \text{H}_2\text{O}$
 
-L'opzione contenente tutte le dichiarazioni corrette è
+L'opzione che contiene tutte le affermazioni corrette è
 
-- a) i), iii), vi)
+- (a) (i), (iii), (vi)
 - (b) (i), (iv), (v)
-- c) ii), iii), v)
+- (c) (ii), (iii), (v)
 - (d) (i), (iv), (vi)
 
 **Topic:** [[Chemistry]]
@@ -803,6 +816,7 @@ L'opzione contenente tutte le dichiarazioni corrette è
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -843,6 +857,7 @@ Il composto che viene utilizzato per purificare l'aria nelle navette spaziali, n
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -883,6 +898,7 @@ Il numero totale di coppie di elettroni singoli in $\text{I}_3^-$ è
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -923,6 +939,7 @@ Tra gli elementi di numero atomico ($Z$) da 1 a 92 (cioè da H a U), gli element
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -963,6 +980,7 @@ Che tipo di materia esiste a temperature molto elevate e a temperature molto bas
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -1013,6 +1031,7 @@ Il legame che si rompe nel primo passo quando il composto reagisce con $\text{H}
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -1067,6 +1086,7 @@ L'opzione contenente un ordine di incremento corretto è
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -1107,6 +1127,7 @@ Il numero massimo di gruppi CH$_3$ che possono essere presenti nell'alcano $\tex
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -1147,6 +1168,7 @@ Una lampadina di vetro di 1 litro di capacità contiene 4 g di metano. La lampad
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -1187,6 +1209,7 @@ Il pH di $10^{-8}\,M$ HCl è
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -1227,6 +1250,7 @@ Un elemento X ha due isotopi naturali: $^{10}_{5}\text{X}$ (massa atomica 10,013
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -1267,6 +1291,7 @@ Una massa di 0,75 g della miscela di $\text{Na}_2\text{CO}_3$ e $\text{K}_2\text
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -1309,6 +1334,7 @@ Date  (1 carat = 200 mg)
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Atom (object)|Atom]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -1349,6 +1375,7 @@ Qual è il gruppo di ioni $\text{Ca}^{2+}$ e $\text{Mg}^{2+}$ che si formano in 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -1366,49 +1393,7 @@ Statement S$_2$: Ratio of magnitude of linear momentum of A to that of B is 1 : 
 
 <!--fig:start-->
 **Quesito 33**
-
-
-<figure class="tikz-fig">
-<!-- This file was generated by dvisvgm 3.2.2 -->
-<svg version='1.1' xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='86.605671pt' height='132.542948pt' viewBox='-68.015736 -68.015965 86.605671 132.542948'>
-<defs>
-<path id='g0-65' d='M4.722291-6.694894C4.612702-6.953923 4.493151-6.953923 4.323786-6.953923C4.044832-6.953923 4.004981-6.874222 3.935243-6.694894L1.464508-.697385C1.404732-.547945 1.374844-.468244 .617684-.468244H.408468V0C.787049-.009963 1.265255-.029888 1.574097-.029888C1.96264-.029888 2.520548-.029888 2.889166 0V-.468244C2.86924-.468244 2.002491-.468244 2.002491-.597758C2.002491-.607721 2.032379-.707347 2.042341-.71731L2.540473-1.92279H5.210461L5.808219-.468244H4.861768V0C5.240349-.029888 6.1868-.029888 6.615193-.029888C7.013699-.029888 7.890411-.029888 8.239103 0V-.468244H7.272727L4.722291-6.694894ZM3.875467-5.160648L5.011208-2.391034H2.739726L3.875467-5.160648Z'/>
-<path id='g0-66' d='M2.769614-3.73599V-6.366127H4.582814C5.589041-6.366127 5.768369-5.579078 5.768369-5.120797C5.768369-4.353674 5.290162-3.73599 4.323786-3.73599H2.769614ZM5.459527-3.566625C6.535492-3.755915 7.183064-4.353674 7.183064-5.120797C7.183064-6.03736 6.316314-6.834371 4.712329-6.834371H.388543V-6.366127H1.464508V-.468244H.388543V0H5.011208C6.665006 0 7.501868-.876712 7.501868-1.853051C7.501868-2.809465 6.645081-3.476961 5.459527-3.566625ZM4.60274-.468244H2.769614V-3.377335H4.702366C4.901619-3.377335 5.369863-3.377335 5.708593-2.948941C6.03736-2.530511 6.03736-1.972603 6.03736-1.863014C6.03736-1.743462 6.03736-.468244 4.60274-.468244Z'/>
-<path id='g1-49' d='M2.929016-6.37609C2.929016-6.615193 2.929016-6.635118 2.699875-6.635118C2.082192-5.997509 1.205479-5.997509 .886675-5.997509V-5.688667C1.085928-5.688667 1.673724-5.688667 2.191781-5.947696V-.787049C2.191781-.428394 2.161893-.308842 1.265255-.308842H.946451V0C1.295143-.029888 2.161893-.029888 2.560399-.029888S3.825654-.029888 4.174346 0V-.308842H3.855542C2.958904-.308842 2.929016-.418431 2.929016-.787049V-6.37609Z'/>
-<path id='g1-52' d='M2.929016-1.643836V-.777086C2.929016-.418431 2.909091-.308842 2.171856-.308842H1.96264V0C2.371108-.029888 2.889166-.029888 3.307597-.029888S4.254047-.029888 4.662516 0V-.308842H4.4533C3.716065-.308842 3.696139-.418431 3.696139-.777086V-1.643836H4.692403V-1.952677H3.696139V-6.485679C3.696139-6.684932 3.696139-6.744707 3.536737-6.744707C3.447073-6.744707 3.417186-6.744707 3.337484-6.625156L.278954-1.952677V-1.643836H2.929016ZM2.988792-1.952677H.557908L2.988792-5.668742V-1.952677Z'/>
-<path id='g1-103' d='M2.211706-1.713574C1.344956-1.713574 1.344956-2.709838 1.344956-2.938979C1.344956-3.20797 1.354919-3.526775 1.504359-3.775841C1.58406-3.895392 1.8132-4.174346 2.211706-4.174346C3.078456-4.174346 3.078456-3.178082 3.078456-2.948941C3.078456-2.67995 3.068493-2.361146 2.919054-2.11208C2.839352-1.992528 2.610212-1.713574 2.211706-1.713574ZM1.05604-1.325031C1.05604-1.364882 1.05604-1.594022 1.225405-1.793275C1.613948-1.514321 2.022416-1.484433 2.211706-1.484433C3.138232-1.484433 3.825654-2.171856 3.825654-2.938979C3.825654-3.307597 3.666252-3.676214 3.417186-3.905355C3.775841-4.244085 4.134496-4.293898 4.313823-4.293898C4.333748-4.293898 4.383562-4.293898 4.41345-4.283935C4.303861-4.244085 4.254047-4.134496 4.254047-4.014944C4.254047-3.845579 4.383562-3.726027 4.542964-3.726027C4.64259-3.726027 4.83188-3.795766 4.83188-4.024907C4.83188-4.194271 4.712329-4.513076 4.323786-4.513076C4.124533-4.513076 3.686177-4.4533 3.267746-4.044832C2.849315-4.373599 2.430884-4.403487 2.211706-4.403487C1.285181-4.403487 .597758-3.716065 .597758-2.948941C.597758-2.510585 .816936-2.132005 1.066002-1.92279C.936488-1.77335 .757161-1.444583 .757161-1.09589C.757161-.787049 .886675-.408468 1.195517-.209215C.597758-.039851 .278954 .388543 .278954 .787049C.278954 1.504359 1.265255 2.052304 2.480697 2.052304C3.656289 2.052304 4.692403 1.544209 4.692403 .767123C4.692403 .418431 4.552927-.089664 4.044832-.368618C3.516812-.647572 2.938979-.647572 2.331258-.647572C2.082192-.647572 1.653798-.647572 1.58406-.657534C1.265255-.697385 1.05604-1.006227 1.05604-1.325031ZM2.49066 1.823163C1.484433 1.823163 .797011 1.315068 .797011 .787049C.797011 .328767 1.175592-.039851 1.613948-.069738H2.201743C3.058531-.069738 4.174346-.069738 4.174346 .787049C4.174346 1.325031 3.466999 1.823163 2.49066 1.823163Z'/>
-<path id='g1-107' d='M1.05604-.757161C1.05604-.308842 .946451-.308842 .278954-.308842V0C.607721-.009963 1.075965-.029888 1.364882-.029888C1.663761-.029888 2.062267-.019925 2.460772 0V-.308842C1.793275-.308842 1.683686-.308842 1.683686-.757161V-1.783313L2.321295-2.331258C3.088418-1.275218 3.506849-.71731 3.506849-.537983C3.506849-.348692 3.337484-.308842 3.148194-.308842V0C3.427148-.009963 4.014944-.029888 4.224159-.029888C4.513076-.029888 4.801993-.019925 5.090909 0V-.308842C4.722291-.308842 4.503113-.308842 4.124533-.836862L2.859278-2.620174C2.849315-2.6401 2.799502-2.699875 2.799502-2.729763C2.799502-2.769614 3.506849-3.367372 3.606476-3.447073C4.234122-3.955168 4.652553-3.975093 4.861768-3.985056V-4.293898C4.572852-4.26401 4.443337-4.26401 4.164384-4.26401C3.805729-4.26401 3.188045-4.283935 3.048568-4.293898V-3.985056C3.237858-3.975093 3.337484-3.865504 3.337484-3.73599C3.337484-3.536737 3.198007-3.417186 3.118306-3.347447L1.713574-2.132005V-6.914072L.278954-6.804483V-6.495641C.976339-6.495641 1.05604-6.425903 1.05604-5.937733V-.757161Z'/>
-</defs>
-<g id='page1'>
-<path d='M-67.417971-33.4023V-67.4182H-27.7305V-33.4023Z' stroke='#000' fill='none' stroke-width='1.19553'/>
-<g transform='matrix(1 0 0 1 15.5117 -98.6309)'>
-<use x='-67.417199' y='51.637779' xlink:href='#g0-65'/>
-</g>
-<g transform='matrix(1 0 0 1 10.5717 -74.2035)'>
-<use x='-67.417199' y='51.637779' xlink:href='#g1-49'/>
-<use x='-59.114985' y='51.637779' xlink:href='#g1-107'/>
-<use x='-53.856897' y='51.637779' xlink:href='#g1-103'/>
-</g>
-<path d='M-27.7305-50.4102H4.1836' stroke='#000' fill='none' stroke-width='1.19553' stroke-miterlimit='10' stroke-dasharray='2.98883 2.98883'/>
-<path d='M9.48828-50.410171C8.83594-50.574234 5.97266-51.50002 4.183593-52.50783V-48.31252C5.97266-49.32033 8.83594-50.246109 9.48828-50.410171Z'/>
-<path d='M9.48828-50.410171C8.83594-50.574234 5.97266-51.50002 4.183593-52.50783V-48.31252C5.97266-49.32033 8.83594-50.246109 9.48828-50.410171Z' stroke='#000' fill='none' stroke-width='1.19553' stroke-miterlimit='10'/>
-<path d='M-67.417971 51.63672V9.1172H-19.2266V51.63672Z' stroke='#000' fill='none' stroke-width='1.19553' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 20.0199 -17.8423)'>
-<use x='-67.417199' y='51.637779' xlink:href='#g0-66'/>
-</g>
-<g transform='matrix(1 0 0 1 14.824 10.8369)'>
-<use x='-67.417199' y='51.637779' xlink:href='#g1-52'/>
-<use x='-59.114985' y='51.637779' xlink:href='#g1-107'/>
-<use x='-53.856897' y='51.637779' xlink:href='#g1-103'/>
-</g>
-<path d='M-19.2266 36.0469H12.6875' stroke='#000' fill='none' stroke-width='1.19553' stroke-miterlimit='10' stroke-dasharray='2.98883 2.98883'/>
-<path d='M17.99217 36.046897C17.33983 35.882835 14.47654 34.95705 12.687481 33.94924V38.14455C14.47654 37.13674 17.33983 36.21096 17.99217 36.046897Z'/>
-<path d='M17.99217 36.046897C17.33983 35.882835 14.47654 34.95705 12.687481 33.94924V38.14455C14.47654 37.13674 17.33983 36.21096 17.99217 36.046897Z' stroke='#000' fill='none' stroke-width='1.19553' stroke-miterlimit='10'/>
-</g>
-</svg>
-</figure>
-
-
+![[NSEJS_2023_Question_p6_f5.png]]
 <!--fig:end-->
 
 - (a) Both S$_1$ and S$_2$ are true
@@ -1434,49 +1419,7 @@ Dichiarazione S$_2$: rapporto di magnitudine della quantità di moto lineare di 
 
 <!--fig:start-->
 **Quesito 33**
-
-
-<figure class="tikz-fig">
-<!-- This file was generated by dvisvgm 3.2.2 -->
-<svg version='1.1' xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='86.605671pt' height='132.542948pt' viewBox='-68.015736 -68.015965 86.605671 132.542948'>
-<defs>
-<path id='g0-65' d='M4.722291-6.694894C4.612702-6.953923 4.493151-6.953923 4.323786-6.953923C4.044832-6.953923 4.004981-6.874222 3.935243-6.694894L1.464508-.697385C1.404732-.547945 1.374844-.468244 .617684-.468244H.408468V0C.787049-.009963 1.265255-.029888 1.574097-.029888C1.96264-.029888 2.520548-.029888 2.889166 0V-.468244C2.86924-.468244 2.002491-.468244 2.002491-.597758C2.002491-.607721 2.032379-.707347 2.042341-.71731L2.540473-1.92279H5.210461L5.808219-.468244H4.861768V0C5.240349-.029888 6.1868-.029888 6.615193-.029888C7.013699-.029888 7.890411-.029888 8.239103 0V-.468244H7.272727L4.722291-6.694894ZM3.875467-5.160648L5.011208-2.391034H2.739726L3.875467-5.160648Z'/>
-<path id='g0-66' d='M2.769614-3.73599V-6.366127H4.582814C5.589041-6.366127 5.768369-5.579078 5.768369-5.120797C5.768369-4.353674 5.290162-3.73599 4.323786-3.73599H2.769614ZM5.459527-3.566625C6.535492-3.755915 7.183064-4.353674 7.183064-5.120797C7.183064-6.03736 6.316314-6.834371 4.712329-6.834371H.388543V-6.366127H1.464508V-.468244H.388543V0H5.011208C6.665006 0 7.501868-.876712 7.501868-1.853051C7.501868-2.809465 6.645081-3.476961 5.459527-3.566625ZM4.60274-.468244H2.769614V-3.377335H4.702366C4.901619-3.377335 5.369863-3.377335 5.708593-2.948941C6.03736-2.530511 6.03736-1.972603 6.03736-1.863014C6.03736-1.743462 6.03736-.468244 4.60274-.468244Z'/>
-<path id='g1-49' d='M2.929016-6.37609C2.929016-6.615193 2.929016-6.635118 2.699875-6.635118C2.082192-5.997509 1.205479-5.997509 .886675-5.997509V-5.688667C1.085928-5.688667 1.673724-5.688667 2.191781-5.947696V-.787049C2.191781-.428394 2.161893-.308842 1.265255-.308842H.946451V0C1.295143-.029888 2.161893-.029888 2.560399-.029888S3.825654-.029888 4.174346 0V-.308842H3.855542C2.958904-.308842 2.929016-.418431 2.929016-.787049V-6.37609Z'/>
-<path id='g1-52' d='M2.929016-1.643836V-.777086C2.929016-.418431 2.909091-.308842 2.171856-.308842H1.96264V0C2.371108-.029888 2.889166-.029888 3.307597-.029888S4.254047-.029888 4.662516 0V-.308842H4.4533C3.716065-.308842 3.696139-.418431 3.696139-.777086V-1.643836H4.692403V-1.952677H3.696139V-6.485679C3.696139-6.684932 3.696139-6.744707 3.536737-6.744707C3.447073-6.744707 3.417186-6.744707 3.337484-6.625156L.278954-1.952677V-1.643836H2.929016ZM2.988792-1.952677H.557908L2.988792-5.668742V-1.952677Z'/>
-<path id='g1-103' d='M2.211706-1.713574C1.344956-1.713574 1.344956-2.709838 1.344956-2.938979C1.344956-3.20797 1.354919-3.526775 1.504359-3.775841C1.58406-3.895392 1.8132-4.174346 2.211706-4.174346C3.078456-4.174346 3.078456-3.178082 3.078456-2.948941C3.078456-2.67995 3.068493-2.361146 2.919054-2.11208C2.839352-1.992528 2.610212-1.713574 2.211706-1.713574ZM1.05604-1.325031C1.05604-1.364882 1.05604-1.594022 1.225405-1.793275C1.613948-1.514321 2.022416-1.484433 2.211706-1.484433C3.138232-1.484433 3.825654-2.171856 3.825654-2.938979C3.825654-3.307597 3.666252-3.676214 3.417186-3.905355C3.775841-4.244085 4.134496-4.293898 4.313823-4.293898C4.333748-4.293898 4.383562-4.293898 4.41345-4.283935C4.303861-4.244085 4.254047-4.134496 4.254047-4.014944C4.254047-3.845579 4.383562-3.726027 4.542964-3.726027C4.64259-3.726027 4.83188-3.795766 4.83188-4.024907C4.83188-4.194271 4.712329-4.513076 4.323786-4.513076C4.124533-4.513076 3.686177-4.4533 3.267746-4.044832C2.849315-4.373599 2.430884-4.403487 2.211706-4.403487C1.285181-4.403487 .597758-3.716065 .597758-2.948941C.597758-2.510585 .816936-2.132005 1.066002-1.92279C.936488-1.77335 .757161-1.444583 .757161-1.09589C.757161-.787049 .886675-.408468 1.195517-.209215C.597758-.039851 .278954 .388543 .278954 .787049C.278954 1.504359 1.265255 2.052304 2.480697 2.052304C3.656289 2.052304 4.692403 1.544209 4.692403 .767123C4.692403 .418431 4.552927-.089664 4.044832-.368618C3.516812-.647572 2.938979-.647572 2.331258-.647572C2.082192-.647572 1.653798-.647572 1.58406-.657534C1.265255-.697385 1.05604-1.006227 1.05604-1.325031ZM2.49066 1.823163C1.484433 1.823163 .797011 1.315068 .797011 .787049C.797011 .328767 1.175592-.039851 1.613948-.069738H2.201743C3.058531-.069738 4.174346-.069738 4.174346 .787049C4.174346 1.325031 3.466999 1.823163 2.49066 1.823163Z'/>
-<path id='g1-107' d='M1.05604-.757161C1.05604-.308842 .946451-.308842 .278954-.308842V0C.607721-.009963 1.075965-.029888 1.364882-.029888C1.663761-.029888 2.062267-.019925 2.460772 0V-.308842C1.793275-.308842 1.683686-.308842 1.683686-.757161V-1.783313L2.321295-2.331258C3.088418-1.275218 3.506849-.71731 3.506849-.537983C3.506849-.348692 3.337484-.308842 3.148194-.308842V0C3.427148-.009963 4.014944-.029888 4.224159-.029888C4.513076-.029888 4.801993-.019925 5.090909 0V-.308842C4.722291-.308842 4.503113-.308842 4.124533-.836862L2.859278-2.620174C2.849315-2.6401 2.799502-2.699875 2.799502-2.729763C2.799502-2.769614 3.506849-3.367372 3.606476-3.447073C4.234122-3.955168 4.652553-3.975093 4.861768-3.985056V-4.293898C4.572852-4.26401 4.443337-4.26401 4.164384-4.26401C3.805729-4.26401 3.188045-4.283935 3.048568-4.293898V-3.985056C3.237858-3.975093 3.337484-3.865504 3.337484-3.73599C3.337484-3.536737 3.198007-3.417186 3.118306-3.347447L1.713574-2.132005V-6.914072L.278954-6.804483V-6.495641C.976339-6.495641 1.05604-6.425903 1.05604-5.937733V-.757161Z'/>
-</defs>
-<g id='page1'>
-<path d='M-67.417971-33.4023V-67.4182H-27.7305V-33.4023Z' stroke='#000' fill='none' stroke-width='1.19553'/>
-<g transform='matrix(1 0 0 1 15.5117 -98.6309)'>
-<use x='-67.417199' y='51.637779' xlink:href='#g0-65'/>
-</g>
-<g transform='matrix(1 0 0 1 10.5717 -74.2035)'>
-<use x='-67.417199' y='51.637779' xlink:href='#g1-49'/>
-<use x='-59.114985' y='51.637779' xlink:href='#g1-107'/>
-<use x='-53.856897' y='51.637779' xlink:href='#g1-103'/>
-</g>
-<path d='M-27.7305-50.4102H4.1836' stroke='#000' fill='none' stroke-width='1.19553' stroke-miterlimit='10' stroke-dasharray='2.98883 2.98883'/>
-<path d='M9.48828-50.410171C8.83594-50.574234 5.97266-51.50002 4.183593-52.50783V-48.31252C5.97266-49.32033 8.83594-50.246109 9.48828-50.410171Z'/>
-<path d='M9.48828-50.410171C8.83594-50.574234 5.97266-51.50002 4.183593-52.50783V-48.31252C5.97266-49.32033 8.83594-50.246109 9.48828-50.410171Z' stroke='#000' fill='none' stroke-width='1.19553' stroke-miterlimit='10'/>
-<path d='M-67.417971 51.63672V9.1172H-19.2266V51.63672Z' stroke='#000' fill='none' stroke-width='1.19553' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 20.0199 -17.8423)'>
-<use x='-67.417199' y='51.637779' xlink:href='#g0-66'/>
-</g>
-<g transform='matrix(1 0 0 1 14.824 10.8369)'>
-<use x='-67.417199' y='51.637779' xlink:href='#g1-52'/>
-<use x='-59.114985' y='51.637779' xlink:href='#g1-107'/>
-<use x='-53.856897' y='51.637779' xlink:href='#g1-103'/>
-</g>
-<path d='M-19.2266 36.0469H12.6875' stroke='#000' fill='none' stroke-width='1.19553' stroke-miterlimit='10' stroke-dasharray='2.98883 2.98883'/>
-<path d='M17.99217 36.046897C17.33983 35.882835 14.47654 34.95705 12.687481 33.94924V38.14455C14.47654 37.13674 17.33983 36.21096 17.99217 36.046897Z'/>
-<path d='M17.99217 36.046897C17.33983 35.882835 14.47654 34.95705 12.687481 33.94924V38.14455C14.47654 37.13674 17.33983 36.21096 17.99217 36.046897Z' stroke='#000' fill='none' stroke-width='1.19553' stroke-miterlimit='10'/>
-</g>
-</svg>
-</figure>
-
-
+![[NSEJS_2023_Question_p6_f5.png]]
 <!--fig:end-->
 
 - a) Sia S$_1$ che S$_2$ sono veri
@@ -1489,6 +1432,7 @@ Dichiarazione S$_2$: rapporto di magnitudine della quantità di moto lineare di 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -1529,6 +1473,7 @@ La massa di un filo di rame diretto è di 20,95 g e la sua resistenza elettrica 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -1569,6 +1514,7 @@ It is known that the speed of sound in a gas is directly proportional to the squ
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -1609,6 +1555,7 @@ Un piccolo magnete a barre può cadere verticalmente attraverso un anello di met
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Magnet (object)|Magnet]], [[Coil (object)|Coil]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -1634,7 +1581,7 @@ A U-tube of uniform cross section contains two different liquids in its limbs na
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Manometer (object)|Manometer]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Manometer (object)|Manometer]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
 **Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
@@ -1657,8 +1604,9 @@ Un tubo U di sezione trasversale uniforme contiene due liquidi diversi nelle sue
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Manometer (object)|Manometer]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Manometer (object)|Manometer]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -1699,6 +1647,7 @@ Un punto di riferimento è posizionato a 10 cm dal primo foco di una lente conve
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -1724,7 +1673,7 @@ A bullet of mass 0.25 kg moving horizontally with velocity $v$ (m/s) strikes a s
 **Topic:** [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Block (object)|Block]], [[Rope/String (object)|Rope/String]], [[Projectile (object)|Projectile]]
+**Objects:** [[Block (object)|Block]], [[Rope-String (object)|Rope/String]], [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
 **Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
@@ -1747,8 +1696,9 @@ Un proiettile di massa di 0,25 kg che si muove orizzontalmente con velocità $v$
 **Topic:** [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Block (object)|Block]], [[Rope/String (object)|Rope/String]], [[Projectile (object)|Projectile]]
+**Objects:** [[Block (object)|Block]], [[Rope-String (object)|Rope/String]], [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -1799,6 +1749,7 @@ La resistenza equivalente tra i punti A e B della rete elettrica seguente è
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -1839,6 +1790,7 @@ L'ordine di grandezza della pressione (in pascale) esercitata da un umano adulto
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -1889,6 +1841,7 @@ Sul bordo di un esperimento, tre lampadine B1 (100 W, 200 V), B2 (60 W, 200 V) e
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -1929,6 +1882,7 @@ Una formica si trova sull'asse principale di uno specchio convexo di lunghezza f
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -1969,6 +1923,7 @@ Vi vengono date tre resistenze di valori 2 Ω, 4 Ω e 6 Ω. Quale dei seguenti v
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -2019,6 +1974,7 @@ ABC è una pista di fili curvi di 0,8 m di lunghezza in piano verticale. Una man
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Wire (object)|Wire]], [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -2033,46 +1989,7 @@ Two long straight conductors 1 and 2, carrying parallel currents $I_1$ and $I_2$
 
 <!--fig:start-->
 **Quesito 46**
-
-
-<figure class="tikz-fig">
-<!-- This file was generated by dvisvgm 3.2.2 -->
-<svg version='1.1' xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='86.933188pt' height='123.7428pt' viewBox='-64.355904 -64.910737 86.933188 123.7428'>
-<defs>
-<path id='g1-49' d='M2.929016-6.37609C2.929016-6.615193 2.929016-6.635118 2.699875-6.635118C2.082192-5.997509 1.205479-5.997509 .886675-5.997509V-5.688667C1.085928-5.688667 1.673724-5.688667 2.191781-5.947696V-.787049C2.191781-.428394 2.161893-.308842 1.265255-.308842H.946451V0C1.295143-.029888 2.161893-.029888 2.560399-.029888S3.825654-.029888 4.174346 0V-.308842H3.855542C2.958904-.308842 2.929016-.418431 2.929016-.787049V-6.37609Z'/>
-<path id='g1-50' d='M1.265255-.767123L2.321295-1.793275C3.875467-3.16812 4.473225-3.706102 4.473225-4.702366C4.473225-5.838107 3.576588-6.635118 2.361146-6.635118C1.235367-6.635118 .498132-5.718555 .498132-4.83188C.498132-4.273973 .996264-4.273973 1.026152-4.273973C1.195517-4.273973 1.544209-4.393524 1.544209-4.801993C1.544209-5.061021 1.364882-5.32005 1.016189-5.32005C.936488-5.32005 .916563-5.32005 .886675-5.310087C1.115816-5.957659 1.653798-6.326276 2.231631-6.326276C3.138232-6.326276 3.566625-5.519303 3.566625-4.702366C3.566625-3.905355 3.068493-3.118306 2.520548-2.500623L.607721-.368618C.498132-.259029 .498132-.239103 .498132 0H4.194271L4.473225-1.733499H4.224159C4.174346-1.43462 4.104608-.996264 4.004981-.846824C3.935243-.767123 3.277709-.767123 3.058531-.767123H1.265255Z'/>
-<path id='g2-49' d='M2.336239-4.435367C2.336239-4.623661 2.322291-4.630635 2.127024-4.630635C1.680697-4.191283 1.046077-4.184309 .760149-4.184309V-3.93325C.927522-3.93325 1.387796-3.93325 1.771357-4.128518V-.571856C1.771357-.341719 1.771357-.251059 1.073973-.251059H.808966V0C.934496-.006974 1.792279-.027895 2.050311-.027895C2.266501-.027895 3.145205-.006974 3.29863 0V-.251059H3.033624C2.336239-.251059 2.336239-.341719 2.336239-.571856V-4.435367Z'/>
-<path id='g2-50' d='M3.521793-1.26924H3.284682C3.263761-1.115816 3.194022-.704359 3.103362-.63462C3.047572-.592777 2.510585-.592777 2.412951-.592777H1.129763C1.862017-1.241345 2.106102-1.436613 2.524533-1.764384C3.040598-2.175841 3.521793-2.608219 3.521793-3.270735C3.521793-4.11457 2.782565-4.630635 1.889913-4.630635C1.025156-4.630635 .439352-4.02391 .439352-3.382316C.439352-3.02665 .739228-2.991781 .808966-2.991781C.976339-2.991781 1.17858-3.110336 1.17858-3.361395C1.17858-3.486924 1.129763-3.731009 .767123-3.731009C.983313-4.226152 1.457534-4.379577 1.785305-4.379577C2.48269-4.379577 2.84533-3.835616 2.84533-3.270735C2.84533-2.66401 2.412951-2.182814 2.189788-1.931756L.509091-.27198C.439352-.209215 .439352-.195268 .439352 0H3.312578L3.521793-1.26924Z'/>
-<path id='g0-73' d='M3.726027-6.03736C3.815691-6.396015 3.845579-6.495641 4.632628-6.495641C4.871731-6.495641 4.951432-6.495641 4.951432-6.684932C4.951432-6.804483 4.841843-6.804483 4.801993-6.804483C4.513076-6.804483 3.775841-6.774595 3.486924-6.774595C3.188045-6.774595 2.460772-6.804483 2.161893-6.804483C2.092154-6.804483 1.96264-6.804483 1.96264-6.60523C1.96264-6.495641 2.052304-6.495641 2.241594-6.495641C2.660025-6.495641 2.929016-6.495641 2.929016-6.306351C2.929016-6.256538 2.929016-6.236613 2.909091-6.146949L1.564134-.777086C1.474471-.408468 1.444583-.308842 .657534-.308842C.428394-.308842 .33873-.308842 .33873-.109589C.33873 0 .458281 0 .488169 0C.777086 0 1.504359-.029888 1.793275-.029888C2.092154-.029888 2.82939 0 3.128269 0C3.20797 0 3.327522 0 3.327522-.18929C3.327522-.308842 3.247821-.308842 3.028643-.308842C2.849315-.308842 2.799502-.308842 2.600249-.328767C2.391034-.348692 2.351183-.388543 2.351183-.498132C2.351183-.577833 2.371108-.657534 2.391034-.727273L3.726027-6.03736Z'/>
-</defs>
-<g id='page1'>
-<path d='M-48.929689 58.632812V-54.7535' stroke='#000' fill='none' stroke-width='.3985'/>
-<g transform='matrix(1 0 0 1 -2.4907 -116.9071)'>
-<use x='-48.931634' y='58.631481' xlink:href='#g1-49'/>
-</g>
-<path d='M-48.929689 27.4492V7.8359' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-48.929689 5.33984L-50.27735 8.910157L-48.929689 7.73828L-47.58594 8.910157Z'/>
-<path d='M-48.929689 5.33984L-50.27735 8.910157L-48.929689 7.73828L-47.58594 8.910157Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 -15.763 -39.8634)'>
-<use x='-48.931634' y='58.631481' xlink:href='#g0-73'/>
-<use x='-44.552209' y='60.125862' xlink:href='#g2-49'/>
-</g>
-<path d='M7.7617 58.632812V-54.7535' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 54.20293 -116.9071)'>
-<use x='-48.931634' y='58.631481' xlink:href='#g1-50'/>
-</g>
-<path d='M7.7617 27.4492V7.8359' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M7.761719 5.33984L6.41797 8.910157L7.761719 7.73828L9.10937 8.910157Z'/>
-<path d='M7.761719 5.33984L6.41797 8.910157L7.761719 7.73828L9.10937 8.910157Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 63.6077 -39.8634)'>
-<use x='-48.931634' y='58.631481' xlink:href='#g0-73'/>
-<use x='-44.552209' y='60.125862' xlink:href='#g2-50'/>
-</g>
-</g>
-</svg>
-</figure>
-
-
+![[NSEJS_2023_Question_p8_f11.png]]
 <!--fig:end-->
 
 - (a) $F_e$ is repulsive while $F_m$ is attractive
@@ -2095,46 +2012,7 @@ Due lunghi conduttori diretti 1 e 2, che trasportano correnti parallele $I_1$ e 
 
 <!--fig:start-->
 **Quesito 46**
-
-
-<figure class="tikz-fig">
-<!-- This file was generated by dvisvgm 3.2.2 -->
-<svg version='1.1' xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='86.933188pt' height='123.7428pt' viewBox='-64.355904 -64.910737 86.933188 123.7428'>
-<defs>
-<path id='g1-49' d='M2.929016-6.37609C2.929016-6.615193 2.929016-6.635118 2.699875-6.635118C2.082192-5.997509 1.205479-5.997509 .886675-5.997509V-5.688667C1.085928-5.688667 1.673724-5.688667 2.191781-5.947696V-.787049C2.191781-.428394 2.161893-.308842 1.265255-.308842H.946451V0C1.295143-.029888 2.161893-.029888 2.560399-.029888S3.825654-.029888 4.174346 0V-.308842H3.855542C2.958904-.308842 2.929016-.418431 2.929016-.787049V-6.37609Z'/>
-<path id='g1-50' d='M1.265255-.767123L2.321295-1.793275C3.875467-3.16812 4.473225-3.706102 4.473225-4.702366C4.473225-5.838107 3.576588-6.635118 2.361146-6.635118C1.235367-6.635118 .498132-5.718555 .498132-4.83188C.498132-4.273973 .996264-4.273973 1.026152-4.273973C1.195517-4.273973 1.544209-4.393524 1.544209-4.801993C1.544209-5.061021 1.364882-5.32005 1.016189-5.32005C.936488-5.32005 .916563-5.32005 .886675-5.310087C1.115816-5.957659 1.653798-6.326276 2.231631-6.326276C3.138232-6.326276 3.566625-5.519303 3.566625-4.702366C3.566625-3.905355 3.068493-3.118306 2.520548-2.500623L.607721-.368618C.498132-.259029 .498132-.239103 .498132 0H4.194271L4.473225-1.733499H4.224159C4.174346-1.43462 4.104608-.996264 4.004981-.846824C3.935243-.767123 3.277709-.767123 3.058531-.767123H1.265255Z'/>
-<path id='g2-49' d='M2.336239-4.435367C2.336239-4.623661 2.322291-4.630635 2.127024-4.630635C1.680697-4.191283 1.046077-4.184309 .760149-4.184309V-3.93325C.927522-3.93325 1.387796-3.93325 1.771357-4.128518V-.571856C1.771357-.341719 1.771357-.251059 1.073973-.251059H.808966V0C.934496-.006974 1.792279-.027895 2.050311-.027895C2.266501-.027895 3.145205-.006974 3.29863 0V-.251059H3.033624C2.336239-.251059 2.336239-.341719 2.336239-.571856V-4.435367Z'/>
-<path id='g2-50' d='M3.521793-1.26924H3.284682C3.263761-1.115816 3.194022-.704359 3.103362-.63462C3.047572-.592777 2.510585-.592777 2.412951-.592777H1.129763C1.862017-1.241345 2.106102-1.436613 2.524533-1.764384C3.040598-2.175841 3.521793-2.608219 3.521793-3.270735C3.521793-4.11457 2.782565-4.630635 1.889913-4.630635C1.025156-4.630635 .439352-4.02391 .439352-3.382316C.439352-3.02665 .739228-2.991781 .808966-2.991781C.976339-2.991781 1.17858-3.110336 1.17858-3.361395C1.17858-3.486924 1.129763-3.731009 .767123-3.731009C.983313-4.226152 1.457534-4.379577 1.785305-4.379577C2.48269-4.379577 2.84533-3.835616 2.84533-3.270735C2.84533-2.66401 2.412951-2.182814 2.189788-1.931756L.509091-.27198C.439352-.209215 .439352-.195268 .439352 0H3.312578L3.521793-1.26924Z'/>
-<path id='g0-73' d='M3.726027-6.03736C3.815691-6.396015 3.845579-6.495641 4.632628-6.495641C4.871731-6.495641 4.951432-6.495641 4.951432-6.684932C4.951432-6.804483 4.841843-6.804483 4.801993-6.804483C4.513076-6.804483 3.775841-6.774595 3.486924-6.774595C3.188045-6.774595 2.460772-6.804483 2.161893-6.804483C2.092154-6.804483 1.96264-6.804483 1.96264-6.60523C1.96264-6.495641 2.052304-6.495641 2.241594-6.495641C2.660025-6.495641 2.929016-6.495641 2.929016-6.306351C2.929016-6.256538 2.929016-6.236613 2.909091-6.146949L1.564134-.777086C1.474471-.408468 1.444583-.308842 .657534-.308842C.428394-.308842 .33873-.308842 .33873-.109589C.33873 0 .458281 0 .488169 0C.777086 0 1.504359-.029888 1.793275-.029888C2.092154-.029888 2.82939 0 3.128269 0C3.20797 0 3.327522 0 3.327522-.18929C3.327522-.308842 3.247821-.308842 3.028643-.308842C2.849315-.308842 2.799502-.308842 2.600249-.328767C2.391034-.348692 2.351183-.388543 2.351183-.498132C2.351183-.577833 2.371108-.657534 2.391034-.727273L3.726027-6.03736Z'/>
-</defs>
-<g id='page1'>
-<path d='M-48.929689 58.632812V-54.7535' stroke='#000' fill='none' stroke-width='.3985'/>
-<g transform='matrix(1 0 0 1 -2.4907 -116.9071)'>
-<use x='-48.931634' y='58.631481' xlink:href='#g1-49'/>
-</g>
-<path d='M-48.929689 27.4492V7.8359' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-48.929689 5.33984L-50.27735 8.910157L-48.929689 7.73828L-47.58594 8.910157Z'/>
-<path d='M-48.929689 5.33984L-50.27735 8.910157L-48.929689 7.73828L-47.58594 8.910157Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 -15.763 -39.8634)'>
-<use x='-48.931634' y='58.631481' xlink:href='#g0-73'/>
-<use x='-44.552209' y='60.125862' xlink:href='#g2-49'/>
-</g>
-<path d='M7.7617 58.632812V-54.7535' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 54.20293 -116.9071)'>
-<use x='-48.931634' y='58.631481' xlink:href='#g1-50'/>
-</g>
-<path d='M7.7617 27.4492V7.8359' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M7.761719 5.33984L6.41797 8.910157L7.761719 7.73828L9.10937 8.910157Z'/>
-<path d='M7.761719 5.33984L6.41797 8.910157L7.761719 7.73828L9.10937 8.910157Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 63.6077 -39.8634)'>
-<use x='-48.931634' y='58.631481' xlink:href='#g0-73'/>
-<use x='-44.552209' y='60.125862' xlink:href='#g2-50'/>
-</g>
-</g>
-</svg>
-</figure>
-
-
+![[NSEJS_2023_Question_p8_f11.png]]
 <!--fig:end-->
 
 - a) $F_e$ è repulsiva mentre $F_m$ è attraente
@@ -2147,6 +2025,7 @@ Due lunghi conduttori diretti 1 e 2, che trasportano correnti parallele $I_1$ e 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -2187,6 +2066,7 @@ Il medico misura la temperatura del paziente con un termometro digitale come 37.
 **Competenze:** [[Significant Figures (competenza)|Significant Figures]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -2227,6 +2107,7 @@ Due pianeti P1 e P2 si muovono attorno al Sole, in orbite circolari di radii $10
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -2285,6 +2166,7 @@ Scegliere l'opzione (s) che ha la corretta corrispondenza nella tabella di cui s
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **a, b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -2325,6 +2207,7 @@ L'intera eredità di alcune caratteristiche in certe famiglie umane aveva attira
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **b, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -2365,6 +2248,7 @@ Una caratteristica importante delle piante è la capacità di adattare la loro c
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **a, b, c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -2405,6 +2289,7 @@ La fotosintesi è il processo in cui si verifica la fosforilazione di ADP per ge
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **a, b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -2445,6 +2330,7 @@ Selezionare la corretta affermazione (s) relativa al modello di Bohr di un atomo
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Atom (object)|Atom]], [[Electron (object)|Electron]], [[Nucleus (object)|Nucleus]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **a, c, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -2485,6 +2371,7 @@ L'ordine corretto delle prime energie di ionizzazione per le coppie seguenti è/
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **a, b, c, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -2533,6 +2420,7 @@ $$2\text{H}_2\text{SO}_4 \rightleftharpoons \text{H}_2\text{SO}_4^+ + \text{HSO}
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **a, b, c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -2573,6 +2461,7 @@ La reazione $\text{KI} + \text{I}_2 \rightarrow \text{KI}_3$ comporta:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **a, b, c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -2613,6 +2502,7 @@ La gru A e la gru B richiedono rispettivamente 1 minuto e 2 minuti per sollevare
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **b, c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -2663,6 +2553,7 @@ Due lampadine a filamento di tungsteno con calibrazione 100 W, 200 V e 60 W, 200
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Resistor (object)|Resistor]], [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **a, b, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -2703,6 +2594,7 @@ Una sfera solida di raggio $R = 10\,\text{cm}$ galleggia in acqua con il 60% del
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **a, b, c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -2753,4 +2645,5 @@ Una particella inizia a muoversi dall'origine O lungo l'asse $x$. Il grafico di 
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **b, c, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)

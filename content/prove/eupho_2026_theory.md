@@ -37,15 +37,19 @@ Jumper jumps after the hinge is released. Determine the maximum height $h$ reach
 
 <div class="qlang-split" data-lang="it"></div>
 
-**T1: Saltatore (10 punti)**
+**T1: Jumper (10 punti)**
 
-Due aste omogenee, ciascuna di massa $m$ e lunghezza $\ell$, sono collegate a un'estremità da una cerniera dotata di una molla torsionale. La molla esercita sulle aste, rispetto alla cerniera, momenti richiamanti uguali e opposti $\tau$,
-$$\tau = 2k\theta,$$ dove $2\theta$ è l'angolo tra le aste (in radianti), e $k$ ($k \gg mg\ell$) è la costante elastica torsionale della molla.
+Due aste uniformi, ciascuna di massa $m$ e lunghezza $\ell$, sono collegate a un'estremità da una cerniera dotata di una molla torsionale. La molla esercita sulle aste, attorno alla cerniera, coppie di richiamo uguali e opposte di valore $\tau$, $$\tau = 2k\theta,$$, dove $2\theta$ è l'angolo tra le aste (in radianti), e $k$ ($k \gg mg\ell$) è la costante della molla torsionale.
 
-Il sistema è posto su una superficie piana orizzontale con le estremità libere delle aste appoggiate al pavimento e la cerniera sopra di esse. La cerniera viene quindi spinta verso il basso finché le aste giacciono piatte sul pavimento in direzioni opposte, corrispondenti a $\theta = \pi/2$. L'attrito tra le aste e il pavimento è trascurabile.
+Il sistema è collocato su una superficie orizzontale piana, con le estremità libere delle aste appoggiate sul pavimento e la cerniera al di sopra di esse. La cerniera viene poi spinta verso il basso finché le aste non giacciono piatte sul pavimento in direzioni opposte, corrispondentemente a $\theta = \pi/2$. L'attrito tra le aste e il pavimento è trascurabile.
 
 Il saltatore salta dopo che la cerniera è stata rilasciata. Determina l'altezza massima $h$ raggiunta dal centro di massa del sistema con una precisione migliore di $1\%$.
 
+**Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]]
+**Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Rod (object)]]
+**Fonte:** [Testo (PDF)](https://eupho.ee/wp-content/uploads/2026/06/EuPhO_2026_Theory_ENG.pdf)
 **Risposta:** **0.780 k/(mg)** · [Soluzioni (PDF)](https://eupho.ee/wp-content/uploads/2026/06/EuPhO_2026_Theory_AC__Copy_v1.0.pdf)
 
 
@@ -94,6 +98,10 @@ b) (2.3 punti) Trovare la corrente massima che può essere raggiunta dopo molte 
 
 c) (4.7 punti) La corrente $I(t)$ presenta due fasi di comportamento qualitativamente distinte, A e B. Il sistema può rimanere nella fase A indefinitamente, mentre qualsiasi singolo intervallo trascorso nella fase B ha durata limitata. Trovare la massima durata possibile di un intervallo in fase B, se $I_i$ è scelto in modo ottimale.
 
+**Topic:** [[Magnetism]], [[Electromagnetic Induction]]
+**Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Differential Equations (metodo)|Differential Equations]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Solenoid (object)]]
 **Soluzione:** [Soluzioni (PDF)](https://eupho.ee/wp-content/uploads/2026/06/EuPhO_2026_Theory_AC__Copy_v1.0.pdf)
 
 
@@ -132,17 +140,21 @@ Treat the $\mathrm{CO}_2$ gas as ideal. Assume no tilting of the puck at any mom
 
 **T3: Hockey su ghiaccio secco (10 punti)**
 
-Alla pressione $p_0 = 100\,\mathrm{kPa}$, il $\mathrm{CO}_2$ solido (ghiaccio secco) sublima (passa dallo stato solido a quello gassoso) a $T_s = -78.5\,^\circ\mathrm{C}$. La sua pressione di vapore saturo segue la relazione di Clausius--Clapeyron:
-$$\frac{\mathrm{d}p_{\mathrm{sat}}}{\mathrm{d}T} = \frac{\mu\lambda p_{\mathrm{sat}}}{R T^2},$$ dove il calore latente di sublimazione è $\lambda = 600\,\mathrm{kJ/kg}$, la massa molare è $\mu = 0.044\,\mathrm{kg/mol}$, e la costante dei gas è $R = 8.3\,\mathrm{J/(mol\cdot K)}$. La conducibilità termica del gas $\mathrm{CO}_2$ è $\kappa = 10\,\mathrm{mW/(m\cdot K)}$ e la sua viscosità dinamica è $\eta = 10\,\mu\mathrm{Pa\cdot s}$. La densità del ghiaccio secco è $\rho = 1500\,\mathrm{kg/m}^3$ e l'accelerazione di gravità è $g = 10\,\mathrm{m/s}^2$.
+A pressione $p_0 = 100\,\mathrm{kPa}$, il solido $\mathrm{CO}_2$ (anidride carbonica solida) sublima (passa dallo stato solido a quello gassoso) a $T_s = -78.5\,^\circ\mathrm{C}$. La sua pressione di vapore saturo segue la relazione di Clausius-Clapeyron: $$\frac{\mathrm{d}p_{\mathrm{sat}}}{\mathrm{d}T} = \frac{\mu\lambda p_{\mathrm{sat}}}{R T^2},$$, dove il calore latente di sublimazione è $\lambda = 600\,\mathrm{kJ/kg}$, la massa molare è $\mu = 0.044\,\mathrm{kg/mol}$ e la costante dei gas è $R = 8.3\,\mathrm{J/(mol\cdot K)}$. La conducibilità termica del gas $\mathrm{CO}_2$ è $\kappa = 10\,\mathrm{mW/(m\cdot K)}$ e la sua viscosità dinamica è $\eta = 10\,\mu\mathrm{Pa\cdot s}$. La densità dell'anidride carbonica solida è $\rho = 1500\,\mathrm{kg/m}^3$ e l'accelerazione di gravità è $g = 10\,\mathrm{m/s}^2$.
 
-Un disco di raggio $r = 10\,\mathrm{mm}$ è costituito da un disco di ghiaccio secco di spessore $h = 1\,\mathrm{mm}$, e da un disco metallico di massa $M = 0.01\,\mathrm{kg}$ sopra di esso. La temperatura iniziale del disco è $T_s$ e la pressione ambiente è $p_0$.
+Un disco da hockey con raggio $r = 10\,\mathrm{mm}$ è costituito da un disco di anidride carbonica solida dello spessore $h = 1\,\mathrm{mm}$ e da un disco metallico di massa $M = 0.01\,\mathrm{kg}$ posto sopra di esso. La temperatura iniziale del disco è $T_s$ e la pressione ambiente è $p_0$.
 
-Il disco è posto su una piastra metallica orizzontale mantenuta a temperatura costante $T = T_s + \Delta T$, e gli viene data una velocità orizzontale iniziale $v = 10\,\mathrm{mm/s}$. Dopo un tempo molto lungo, si misura lo spostamento orizzontale $L$ del disco metallico.
+Il dischetto da hockey viene posizionato su una piastra metallica orizzontale mantenuta a una temperatura costante $T = T_s + \Delta T$ e gli viene impressa una velocità orizzontale iniziale $v = 10\,\mathrm{mm/s}$. Dopo un tempo molto lungo, si misura lo spostamento orizzontale $L$ del disco metallico.
 
 a) (2 punti) Quando $\Delta T$ è sufficientemente piccolo, $L$ è trascurabile e indipendente da $\Delta T$. Tuttavia, quando $\Delta T$ raggiunge un valore critico $\Delta T_c$, la funzione $L(\Delta T)$ inizia a crescere. Stimare $\Delta T_c$.
 
 b) (8 punti) Stimare il valore massimo $L_{\max}$ della funzione $L(\Delta T)$.
 
-Trattare il gas $\mathrm{CO}_2$ come ideale. Assumere che il disco non si inclini in alcun momento, che tutte le superfici siano perfettamente lisce, e che le conducibilità termiche del metallo, del ghiaccio secco e del gas soddisfino $\kappa_{\mathrm{metal}} \gg \kappa_{\mathrm{ice}} \gg \kappa$.
+Tratta il gas $\mathrm{CO}_2$ come ideale. Supponi che il dischetto non si inclini in nessun momento, che tutte le superfici siano perfettamente lisce e che le conducibilità termiche del metallo, della neve carbonica e del gas soddisfino $\kappa_{\mathrm{metal}} \gg \kappa_{\mathrm{ice}} \gg \kappa$.
 
+**Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
+**Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Puck (object)]]
+**Fonte:** [Testo (PDF)](https://eupho.ee/wp-content/uploads/2026/06/EuPhO_2026_Theory_ENG.pdf)
 **Soluzione:** [Soluzioni (PDF)](https://eupho.ee/wp-content/uploads/2026/06/EuPhO_2026_Theory_AC__Copy_v1.0.pdf)

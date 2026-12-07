@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2017 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/star,object/gas,object/electron"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2017 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/star,object/gas,object/electron,topic/astrophysics,topic/modern-quantum-physics,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -165,12 +165,16 @@ Quando i processi di fusione si arrestano, la stella si raffredda e contrai. Una
 
 <!--fig:start-->
 ![[_attachments/48_IPhO_2017_2Rd_Aufgaben_print/48_IPhO_2017_2Rd_Aufgaben_print_p3_f1.png]]
-*Sirio A e B dal telescopio Hubble*
+*Sirius A and B from the Hubble telescope*
 <!--fig:end-->
+**Topic:** [[Astrophysics]], [[Modern-Quantum Physics]], [[Gravitation]]
+**Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Star (object)|Star]], [[Gas (object)|Gas]], [[Electron (object)|Electron]]
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2017 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/resistor,object/capacitor,object/switch,object/battery"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2017 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/resistor,object/capacitor,object/switch,object/battery,topic/circuits,topic/geometric-optics,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -298,117 +302,22 @@ by the LED to the electrical power it takes in. (11 pts.)
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 2 Diode fisica
-14+5+11 punti)
-I diodi sono componenti elettrici che trovano una vasta gamma di usi nella vita quotidiana. - Sono
-sono caratterizzati dal fatto che conducono correnti molto bene in una direzione, la cosiddetta direzione in avanti, sopra un
-Certo voltage applicato, e agire come molto bene
-Isolatori nell'altra direzione, l'inverso. Per questo possono essere utilizzati, per esempio, per la rettifica di corrente.
-I diodi di emissione di luce  LED for short  possono convertire il corrente elettrica direttamente in luce. A causa del loro alto
-efficienza e robustezza, sono diventate sempre più popolari come fonti di luce negli ultimi anni. Il
-band gap of the semiconductor material used determinerà la lunghezza d'onda e quindi il colore del
-luce emessa da un LED.
-I seguenti problemi riguardano alcuni aspetti dei diodi di emissione di luce.
-2.1 LED in un circuito
-La figura 2 adiacente mostra l'attuale
-voltage caratteristico di un LED in direzione anteriore.
-2.a) Dal carattere caratteristico, approssimativamente stimato,
-L'intensità di luce di cui sopra è superiore a quella di un'onda di luminosità di LED.
-e stato
-che colore ha la luce. (3 punti)
-Il LED è installato nel circuito mostrato in figura 3. Oltre al LED, il circuito contiene un switch, una fonte di voltage che fornisce una voltage $U = 4{,}0\ \text{V}$, una resistore con resistenza
-$R = 100\ \Omega$ and a capacitor of capacitance
-$C = 3{,}0\ \mu\text{F}$. Il switch è inizialmente aperto e
-Il condensatore non è carico.
-2.b) Usando il caratteristico, determinare il
-magnitudine della corrente che scorre attraverso il LED immediatamente dopo la chiusura del
-Scendiamo, e la tensione scende attraverso il LED. (cfr.
-La forma non lineare del diodo caratteristica rende un'analisi più dettagliata del comportamento del circuito difficile. Approximately, however, one can
-Si cattura il comportamento elettrico del LED mediante un circuito equivalente in cui una sorgente di tensione e un resistore ohmmico sono collegati in serie con un diodo ideale che è
-completamente isolante nella direzione inversa e perfettamente conduttore nella direzione anteriore.
-0,5
-1,0
-1,5
-2,0
-2,5
-3,0
-10
-20
-30
-40
-$U_D$ / V
-$I_D$ / mA
-Figura 2: comportamento della corrente diodo $I_D$ come funzione della tensione diodo $U_D$ nella direzione anteriore.
-Scendi
-LED
-$R$
-$C$
-+
-$-$
-$U$
-Figura 3: Circuito con LED.
-2.c) Determine i parametri di un circuito equivalente per il LED utilizzato. Usando questo, calcolare
-l'energia totale convertita nel LED durante la ricarica del condensatore.
-(6 punti)
+Problema 2 Fisica dei diodi (14+5+11 punti) (Semiconduttore) I diodi sono componenti elettrici che trovano moltissimi impieghi nella vita quotidiana. Si caratterizzano per il fatto che, al di sopra di una certa tensione applicata, conducono molto bene la corrente in una direzione, detta direzione diretta, e agiscono come isolanti molto buoni nell'altra direzione, detta direzione inversa. Per questo motivo, possono essere utilizzati, ad esempio, per raddrizzare la corrente. I diodi emettitori di luce, in breve LED, possono convertire direttamente la corrente elettrica in luce. Grazie alla loro elevata efficienza e robustezza, negli ultimi anni sono diventati sempre più popolari come sorgenti luminose. Il bandgap del materiale semiconduttore utilizzato determina la lunghezza d'onda e quindi il colore della luce emessa da un LED. I seguenti problemi trattano alcuni aspetti dei diodi emettitori di luce. 2.1 LED in un circuito La Figura 2 qui accanto mostra la caratteristica corrente-tensione di un LED in direzione diretta. 2.a) A partire dalla caratteristica, stimare approssimativamente la lunghezza d'onda dominante della luce emessa dal LED e indicare di che colore è la luce. (3 punti) Il LED è inserito nel circuito mostrato nella Figura 3. Oltre al LED, il circuito contiene un interruttore, una sorgente di tensione che fornisce una tensione $U = 4{,}0\ \text{V}$, un resistore con resistenza $R = 100\ \Omega$ e un condensatore con capacità $C = 3{,}0\ \mu\text{F}$. Inizialmente l'interruttore è aperto e il condensatore è scarico. 2.b) Utilizzando la caratteristica, determinare il valore della corrente che scorre attraverso il LED subito dopo la chiusura dell'interruttore, nonché la caduta di tensione ai capi del LED. (5 punti) La forma non lineare della caratteristica del diodo rende difficile un'analisi più dettagliata del comportamento del circuito. Tuttavia, in modo approssimato, si può descrivere il comportamento elettrico del LED mediante un circuito equivalente in cui una sorgente di tensione e un resistore ohmmico sono collegati in serie con un diodo ideale che è completamente isolante in direzione inversa e conduce perfettamente in direzione diretta. 0,5 1,0 1,5 2,0 2,5 3,0 10 20 30 40 $U_D$ / V $I_D$ / mA Figura 2: Comportamento della corrente $I_D$ del diodo in funzione della tensione $U_D$ ai capi del diodo in direzione diretta. Interruttore LED $R$ $C$ + $-$ $U$ Figura 3: Circuito con LED. 2.c) Determinare i parametri di un tale circuito equivalente per il LED utilizzato. Utilizzandolo, calcolare l'energia totale convertita nel LED durante la carica del condensatore. (6 punti)
 
-2.2 Design di un LED
-Un LED di design tipico consiste, come disegnato accanto,
-di una piccola superficie di emissioni di luce, il cristallo semiconduttore, che è
-incapsulato in una casa in plastica trasparente. Questo
-protegge il diodo e fa sì che l'emissione spaziale sia caratteristica del
-LED.
-In molti casi si vuole usare il LED come un emittente direzionale che irradia il più possibile di luce in una direzione. Per questo,
-a characteristic plastic housing is used, consistente di un'edilizia di
-parte cilindrica di lunghezza $l$ e una cappa emisferica
-di radius $r$. Il raggio $r$ è significativamente più grande di
-la dimensione del cristallo semiconduttore. Buoni risultati di focus
-quando tutti i raggi usciranno vicino all'asse di simmetria del cilindro
-Lasciare le case in parallelo.
-2.d) Determine come lungo la lunghezza del cilindro $l$ deve essere scelto, a funzione del raggio $r$, se il rifractive index del materiale di alloggiamento è $n = 1{,}6$. (cfr.
-$r$
-$l$
-Figura 4: Sketch di raggi luminosi nella struttura LED.
-2.3 Efficienza di un LED
-L'elevata efficienza dei LED è una delle ragioni principali per il loro crescente uso come fonti di luce.
-Comparati con le lampade incandescenti, che emettono una grande parte del potere che assumono come radiazione termica,
-I LED possono essere costruiti in modo che emettano quasi esclusivamente radiazioni nel mondo visibile.
-- Spettrale. In determinate condizioni, i LED possono essere anche utilizzati con un
-efficienza elettrica superiore al 100%. E ' quindi più radiante di energia
-che la potenza elettrica che consumano. Questo è possibile se il LED prende calore dal ambiente circostante
-e lo converte in radiazioni. Anche se il meccanismo preciso di questo processo
-Le considerazioni termodinamiche possono essere fatte senza una conoscenza precisa del processo.
-Il LED può essere considerato come una pompa di calore che prende in calore dal ambiente
-E emette calore sotto forma di radiazioni.
-Il spettro di radiazioni di una lampada incandescente a una temperatura $T$, per temperature molto al di sopra della temperatura ambiente $T_0$, può essere descritto dalla legge di radiazione di Planck, che è tipica di un radiatore termico. In base a questo, la potenza $I(\nu)\,\Delta\nu$ radiata per unità di area dal radiatore in un intervallo di frequenza ristretto $[\nu, \nu + \Delta\nu]$ with $\Delta\nu \ll \nu$
-è dato da
-$$I(\nu)\,\Delta\nu = \frac{2\pi h}{c^2}\,\frac{\nu^3}{e^{h\nu/k_B T}-1}\,\Delta\nu \,.$$
-Qui $h$ indica la costante di Planck, $c$ la velocità di luce in vuoto e $k_B$ la velocità di luce in vuoto.
-Boltzmann costante. La potenza radiante totale emessa per unità di area è ottenuta integrando l'espressione sopra su tutte le frequenze possibili.
-In alcuni casi, il spettro di un LED può essere descritto in modo simile.
-- Come? Tuttavia, per tenere conto della distribuzione spettrale del LED, solo i contributi sopra una certa frequenza $\nu_0$ sono presi in considerazione nell'integrazione, in modo che il
-la potenza radiante $P$ di una superficie omogeneo di dimensioni $A$ viene fuori come
-$$P = A \int_{\nu_0}^{\infty} I(\nu)\,d\nu$$
-Qui, tuttavia, $T$ non indica la temperatura del LED ma la temperatura efficace
-della luce emessa.
-Considerare un LED con una superficie di $A = 1{,}0\ \text{mm}^2$ e una potenza radiante di
-$P = 1{,}0\ \mu\text{W}$. Lasciate che la luce emessa dal LED abbia lunghezze d'onda non superiori a 700 nm
-e lasciare che la temperatura ambientale sia $20\ ^\circ\text{C}$.
-2.e) Estimare la massima efficienza elettrica raggiungibile teoricamente del LED. Il
-L'efficienza elettrica è definita qui come il rapporto di energia radiante emessa
-per la potenza elettrica che prende. (11 pag.)
+2.2 Progettazione di un LED Un LED di progettazione tipica è costituito, come mostrato nello schizzo accanto, da una piccola superficie emettitrice di luce, il cristallo semiconduttore, incapsulato in un involucro di plastica trasparente. Questo protegge il diodo e dà forma alla caratteristica di emissione spaziale del LED. In molti casi si vuole utilizzare il LED come emettitore direzionale che irradia il maggior quantitativo possibile di luce in una sola direzione. A tal fine si impiega un particolare involucro di plastica, costituito da una parte cilindrica di lunghezza $l$ e da un cappuccio emisferico di raggio $r$. Il raggio $r$ è notevolmente maggiore delle dimensioni del cristallo semiconduttore. Si ottengono buoni risultati di focalizzazione quando tutti i raggi che escono vicino all'asse di simmetria del cilindro lasciano l'involucro in modo parallelo. 2.d) Determinare quanto deve essere scelta la lunghezza del cilindro, $l$, in funzione del raggio $r$, affinché ciò avvenga, se l'indice di rifrazione del materiale dell'involucro è $n = 1{,}6$. (5 punti) $r$ $l$ Figura 4: Schizzo dei raggi luminosi all'interno dell'involucro del LED. 2.3 Efficienza di un LED L'elevata efficienza dei LED è una delle principali ragioni del loro uso crescente come sorgenti luminose. Rispetto alle lampade a incandescenza, che emettono come radiazione termica una gran parte della potenza che assorbono, i LED possono essere realizzati in modo che emettano quasi esclusivamente radiazione nell'intervallo spettrale visibile. In certe condizioni, i LED possono persino essere utilizzati con un'efficienza elettrica superiore al 100%. In tal caso emettono una potenza radiante maggiore della potenza elettrica che assorbono. Ciò è possibile se il LED assorbe calore dall'ambiente circostante e lo converte in radiazione. Sebbene il meccanismo preciso di questo processo sia complicato, è possibile fare alcune considerazioni termodinamiche senza conoscere esattamente il processo. Il LED può essere considerato una pompa di calore che assorbe calore dall'ambiente circostante e cede calore sotto forma di radiazione. Lo spettro di radiazione di una lampada a incandescenza a una temperatura $T$, per temperature di gran lunga superiori alla temperatura ambiente $T_0$, può essere descritto dalla legge di radiazione di Planck, tipica di un radiatore termico. Di conseguenza, la potenza $I(\nu)\,\Delta\nu$ irradiata per unità di area dal radiatore in un intervallo di frequenza ristretto $[\nu, \nu + \Delta\nu]$ con $\Delta\nu \ll \nu$ è data da $$I(\nu)\,\Delta\nu = \frac{2\pi h}{c^2}\,\frac{\nu^3}{e^{h\nu/k_B T}-1}\,\Delta\nu \,.$$ Qui $h$ denota la costante di Planck, $c$ la velocità della luce nel vuoto e $k_B$ la costante di Boltzmann. La potenza radiante totale emessa per unità di area si ottiene integrando l'espressione precedente su tutte le frequenze possibili. In determinate condizioni, anche lo spettro di un LED può essere descritto approssimativamente in modo simile. Tuttavia, per tenere conto della distribuzione spettrale del LED, nell'integrazione si considerano solo i contributi superiori a una certa frequenza $\nu_0$, cosicché la potenza radiante $P$ di una superficie omogeneamente luminosa di dimensione $A$ risulti pari a $$P = A \int_{\nu_0}^{\infty} I(\nu)\,d\nu$$. Qui, però, $T$ non indica la temperatura del LED, bensì la temperatura efficace della luce emessa. Si consideri un LED con una superficie di $A = 1{,}0\ \text{mm}^2$ e una potenza radiante di $P = 1{,}0\ \mu\text{W}$. Si supponga che la luce emessa dal LED abbia lunghezze d'onda non superiori a 700 nm e che la temperatura ambiente sia $20\ ^\circ\text{C}$. 2.e) Si stimi l'efficienza elettrica teoricamente massima raggiungibile del LED. Qui l'efficienza elettrica è definita come il rapporto tra la potenza radiante emessa dal LED e la potenza elettrica assorbita da esso. (11 punti)
 
 
 <!--fig:start-->
 ![[_attachments/48_IPhO_2017_2Rd_Aufgaben_print/48_IPhO_2017_2Rd_Aufgaben_print_p6_f2.png]]
-*LED current-voltage characteristic*
+*Caratteristica corrente-tensione del LED*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/48_IPhO_2017_2Rd_Aufgaben_print/48_IPhO_2017_2Rd_Aufgaben_print_p6_f3.png]]
-*Circuito con LED, resistore e capacitore*
+*Circuito con LED, resistore e condensatore*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/48_IPhO_2017_2Rd_Aufgaben_print/48_IPhO_2017_2Rd_Aufgaben_print_p7_f4.png]]
-*Gioometria cilindrica del corpo LED*
+*Geometria cilindrica del corpo dell'LED*
 <!--fig:end-->
 
 **Topic:** [[Circuits]], [[Geometric Optics]], [[Thermodynamics]]
@@ -419,7 +328,7 @@ per la potenza elettrica che prende. (11 pag.)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2017 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/pendulum,object/rod,object/magnet"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2017 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/pendulum,object/rod,object/magnet,topic/oscillations-e-waves,topic/rotational-dynamics,topic/electromagnetic-induction"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -509,80 +418,9 @@ such as the VLC media player or the QuickTime Player.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 3 Problema sperimentale - Chopsticks oscillatori
-(cfr. punto 20+6+14)
-I bastoncini ampiamente usati in Asia generalmente hanno una sezione quadrata o circolare che si taperano dall'alto alla parte inferiore. Con questi bastoncini, uno può
-Fa' di più che solo prendere cibo, comunque. In questo problema, dovete fare qualche esperimento di fisica con
-- I bastoncini.
-Oltre ai chopsticks3 potete usare i seguenti materiali per sperimentare: stopwatch,
-Regolo, filo, nastro adesivo e, in aggiunta, qualsiasi altro tipo di articoli domestici.
-Nota generale sul problema sperimentale
-• Descrivere e documentare la procedura in sufficiente dettaglio in modo che ogni passo sia facile da seguire. In particolare, schizziare le tue configurazioni sperimentali.
-• eseguire tutti i tuoi esperimenti in modo che i risultati siano il più accurati possibile.
-• Inoltre, stimare sensibilmente gli errori di tutti i risultati.
-3.1 Un bastone come pendolo
-Hang un bastone, come disegnato insieme in Fig. 5,
-da due fili leggermente stretti in modo che sia appeso il più verticalmente possibile.
-È consigliabile fissare il bastone con un loop stretto
-O un nodo in modo che non scivoli. Se tu
-deflect il bastone un po' dalla posizione di riposo verticale,
-esegue oscillazioni circa il punto di sospensione.
-3.a) Determina il periodo di oscillazione del bastone
-come funzione della distanza d tra la fine più spessa del
-il bastone e il punto di sospensione. Produce a graph
-mostrando questa relazione. (8 p.)
-3.b) Usando i risultati delle sue misurazioni, determinare l'accelerazione gravitazionale g sulla Terra. - 4 punti
-Cucina
-Thread
-d
-Figura 5: Sketch della sospensione del bastone.
-3.c) Determina la distanza del centro di gravità del bastone da esso
-- Più spessa. Per questo ci sono vari approcci. Descrivere almeno
-Due metodi di valutazione diversi e confrontare i risultati ottenuti con loro per quanto riguarda la loro accuratezza. (7 punti)
-Il centro di gravità può, naturalmente, essere determinato molto più semplicemente in un altro modo.
-3.d) Determina la posizione del centro di gravità quindi balanzando il chopstick su un
-narrow edge e compare il risultato con quelli precedenti. (1 pt.)
-3Il necessario acquisto di bastoncini è forse anche una buona opportunità per cucinare cibo asiatico o visitare
-Asian restaurant and thereby train one's skills in eating with chopsticks.
+Problema 3 Problema sperimentale - Bacchette oscillanti (20+6+14 punti) Le bacchette ampiamente utilizzate in Asia hanno generalmente una sezione trasversale quadrata o circolare che si assottiglia dall'estremità superiore a quella inferiore. Con queste bacchette, però, si può fare più che semplicemente prendere il cibo. In questo problema dovrai eseguire alcuni esperimenti di fisica con le bacchette. Oltre alle bacchette3, per gli esperimenti potrai utilizzare i seguenti materiali: cronometro, righello, filo, nastro adesivo e, inoltre, qualsiasi altro oggetto tipico di uso domestico. Note generali sul problema sperimentale • Descrivi e documenta la tua procedura con sufficiente dettaglio affinché ogni passaggio sia facile da seguire. In particolare, disegna gli schemi dei tuoi montaggi sperimentali. • Esegui tutti i tuoi esperimenti in modo che i risultati siano il più precisi possibile. • Inoltre, stima in modo ragionevole gli errori di tutti i risultati. 3.1 Una bacchetta come pendolo Appendi una bacchetta, come illustrato nello schizzo accanto in Fig. 5, a due fili leggermente tesi in modo che penda il più verticalmente possibile. È consigliabile fissare la bacchetta con un cappio stretto o un nodo affinché non scivoli. Se devii leggermente la bacchetta dalla posizione di riposo verticale, questa compie oscillazioni attorno al punto di sospensione. 3.a) Determina il periodo di oscillazione della bacchetta in funzione della distanza d tra l'estremità più spessa della bacchetta e il punto di sospensione. Produci un grafico che mostri questa relazione. (8 punti) 3.b) Utilizzando i tuoi risultati sperimentali, determina l'accelerazione di gravità g sulla Terra. (4 punti) Bacchetta Filo d Figura 5: Schizzo della sospensione della bacchetta. 3.c) Utilizzando il grafico, determina la distanza del centro di gravità della bacchetta dall'estremità più spessa. A questo proposito si possono immaginare vari approcci. Descrivi almeno due metodi di elaborazione diversi e confronta i risultati ottenuti con essi in termini di precisione. (7 punti) Naturalmente, il centro di gravità può essere determinato in modo molto più semplice con un altro metodo. 3.d) Determina la posizione del centro di gravità anche bilanciando la bacchetta su un bordo stretto e confronta il risultato con i precedenti. (1 punto) 3 L'acquisto necessario delle bacchette potrebbe forse essere anche una buona occasione per cucinare cibo asiatico o per andare in un ristorante asiatico e, così facendo, per allenare le proprie abilità nel mangiare con le bacchette.
 
-3.2 Striking the chopstick
-Place a chopstick on a smooth (table) surface. Strike it,
-per esempio con un altro bastone, come illustrato in Fig. 6, lightly from
-Il lato. Il strike dovrebbe essere perpendicolare all'asse principale del bastone.
-3.e) Osservare il movimento del bastone immediatamente dopo lo sciopero. Per determinare sperimentalmente la distanza d tra il punto di attacco e l'estremità più spessa del bastone, a cui il più sottile dell'estremità del bastone
-non si muove immediatamente dopo lo sciopero. Date il rapporto del valore trovato di d alla lunghezza totale del bastone. (3 punti)
-3.f) Calcolare quanto grande sia questo rapporto teoricamente per un'asta molto sottile. (3 punti)
-Cucina
-d
-Figura 6: Striking
-- Il bastone.
-3.3 Oscillazione a vapore
-Quando un magnete è spostato su una superficie conduttrice, induce correnti eddy in esso che portano a
-una forza decelerante. La forza dipende in particolare dalle proprietà elettriche
-della superficie. Questo effetto consente di studiare la resistività dei metalli4.
-Considerare un magnete attaccato alla fine di un bastone sospeso come nella prima parte del problema.
-Se il bastone con il magnete è permesso di svingere su un pezzo di metallo adatto,
-L'oscillazione è decelerata a causa delle correnti eddy. A vapore
-l'oscillazione si svolge. Per un'oscillazione a bassa pressione, il periodo non è significativamente cambiato rispetto all'oscillazione non a bassa pressione. Tuttavia, l'ampiezza $A$ dell'oscillazione
-decreases with time $t$. Segue una legge esponenziale della forma
-$$A(t) = A_0\, e^{-\frac{\kappa t}{\rho}} \,.$$
-Qui $A_0$ denota l'ampiezza iniziale a tempo $t = 0$, $\kappa$ un fattore che riflette la geometria del
-disposizione, e $\rho$ la resistività del metallo.
-3. g) giustificare teoricamente perché l'ampiezza nell'oscillazione debolmente dampata segue il
-- per esempio, il rapporto di riferimento. Si possono assumere piccole deflezioni
-E supponiamo che l'ampiezza cambia solo leggermente con ogni oscillazione. (3 punti)
-Al sito www.ipho.info troverai, sotto il titolo "Testi", un link a tre video in cui è mostrato un esperimento di pendolo corrispondente. In uno dei video, il palo con il magnete oscilla in gran parte liberamente. In altri due video c'è una targa di metallo di alluminio o rame
-sotto il magnete. Le due piastre hanno le stesse dimensioni e sono al
-- La stessa posizione. La resistività del rame è circa $\rho_{Cu} = 1{,}7\cdot10^{-8}\ \Omega\text{m}$.
-3.h) Usare i video5 per giustificare che il pendolo si muove sopra il
-Le piastre metalliche sono oscillazioni debolmente vaporizzate. (3 punti)
-3. (i) Usando i video, determinare un valore per la resistività di alluminio
-e confrontarlo con il valore letterario. (8 p.)
-4This funziona solo per materiali dia- o paramagnetic, tuttavia. Se il metallo possiede un momento magnetico permanente, come ad esempio: in ferromagnetico
-Le materie, il magnete è permanentemente attratto o respinto.
-Questo superpone l'effetto da indagare.
-5L'analisi dei video è probabilmente più facile se li scarichi e li guardi con un media player
-come il lettore multimediale VLC o il lettore QuickTime.
+3.2 Colpire le bacchette cinesi Posizionare una bacchetta cinese su una superficie (da tavolo) liscia. Colpirla, ad esempio con un'altra bacchetta cinese, leggermente dal lato, come illustrato nella Fig. 6. L'impatto deve essere perpendicolare all'asse principale della bacchetta cinese. 3.e) Osservare il moto della bacchetta cinese immediatamente dopo l'impatto. Determinare sperimentalmente la distanza d tra il punto d'impatto e l'estremità più spessa della bacchetta cinese, per la quale l'estremità più sottile della bacchetta cinese non si muove immediatamente dopo l'impatto. Indicare il rapporto tra il valore trovato di d e la lunghezza totale della bacchetta cinese. (3 punti) 3.f) Calcolare teoricamente quanto vale questo rapporto per un'asta molto sottile. (3 punti) Bacchetta cinese d Figura 6: Colpire le bacchette cinesi. 3.3 Oscillazione smorzata Quando un magnete viene spostato sopra una superficie conduttrice, in essa induce correnti parassite che danno origine a una forza di decelerazione. La forza dipende in particolare dalle proprietà elettriche della superficie. Questo effetto consente di indagare la resistività dei metalli4. Si consideri un magnete fissato all'estremità di una bacchetta cinese sospesa come nella prima parte del problema. Se si lascia oscillare la bacchetta cinese con il magnete sopra un pezzo di metallo adatto, l'oscillazione viene decelerata a causa delle correnti parassite. Si ha così un'oscillazione smorzata. Per un'oscillazione debolmente smorzata, il periodo non cambia in modo significativo rispetto all'oscillazione non smorzata. Tuttavia, l'ampiezza $A$ dell'oscillazione diminuisce con il tempo $t$. Essa segue una legge esponenziale della forma $$A(t) = A_0\, e^{-\frac{\kappa t}{\rho}} \,.$$. Qui $A_0$ denota l'ampiezza iniziale al tempo $t = 0$, $\kappa$ è un fattore che riflette la geometria dell'assetto, e $\rho$ è la resistività del metallo. 3.g) Giustificare teoricamente perché nell'oscillazione debolmente smorzata l'ampiezza segue la suddetta relazione esponenziale. Si può supporre che le deviazioni siano piccole e che l'ampiezza cambi solo leggermente ad ogni oscillazione. (3 punti) Su www.ipho.info, sotto il titolo "aufgaben", si trova un link a tre video in cui viene mostrato un esperimento corrispondente con un pendolo. In uno dei video, la bacchetta cinese con il magnete oscilla in larga misura liberamente. Negli altri due video, sotto il magnete si trova una piastra metallica di alluminio o di rame. Le due piastre hanno le stesse dimensioni e sono nella stessa posizione. La resistività del rame è circa $\rho_{Cu} = 1{,}7\cdot10^{-8}\ \Omega\text{m}$. 3.h) Utilizzare i video5 per giustificare che i moti del pendolo sopra le piastre metalliche sono oscillazioni debolmente smorzate. (3 punti) 3.i) Utilizzando i video, determina un valore della resistività dell'alluminio e confrontalo con il valore riportato in letteratura. (8 punti) 4Tuttavia, questo funziona solo per i materiali diamagnetici o paramagnetici. Se il metallo possiede un momento magnetico permanente, come ad esempio nei materiali ferromagnetici, il magnete viene attratto o respinto in modo permanente. Ciò sovrapporrebbe l'effetto da indagare. 5L'analisi dei video è probabilmente più semplice se li scarichi e li guardi con un lettore multimediale come VLC media player o QuickTime Player.
 
 **Topic:** [[Oscillations & Waves]], [[Rotational Dynamics]], [[Electromagnetic Induction]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]]

@@ -50,24 +50,20 @@ l’istante $t = T_c$ .
 
 <div class="qlang-split" data-lang="en"></div>
 
-P1
-Sliding, sliding. . .
-20 points
-A block of mass $m = 1.2\ \text{kg}$ and negligible dimensions rests on the right edge of another block of mass $M = 3.5\ \text{kg}$, which can slide on a horizontal plane with negligible friction. The coefficient of static friction between the two blocks is $\mu_s$ = 0.30, while the coefficient of kinetic friction is $\mu_d$ = 0.21.
-Initially both blocks are at rest. Starting from the instant $t = 0$, a force directed parallel to the plane, as in the figure, with magnitude equal to 15 N is applied to the lower block.
-1. Show that under these conditions the upper block slides on the lower one.
-The lower block has length $\ell = 67\ \text{cm}$.
-2. Determine the accelerations of the two blocks (in the laboratory reference frame) and the time $T_c$ that the upper block takes to reach the left edge of the lower block.
-3. Determine the direction and magnitude of the velocities of the two blocks at the instant $t = T_c$.
-4. Determine the displacement of the center of mass of the system formed by the two blocks between the instant $t = 0$ and the instant $t = T_c$ .
-———————————
+P1 Slide, slide... 20 points A block of mass $m = 1.2\ \text{kg}$ and negligible dimensions rests on the right edge of another block of mass $M = 3.5\ \text{kg}$, which can slide on a horizontal plane with negligible friction. The coefficient of static friction between the two blocks is $\mu_s$ = 0.30, while the coefficient of kinetic friction is $\mu_d$ = 0.21. Initially, both blocks are at rest. Starting at time $t = 0$, a force of magnitude 15 N, directed parallel to the plane as shown in the figure, is applied to the lower block. 1. Show that, under these conditions, the upper block slides on the lower block. The lower block has a length of $\ell = 67\ \text{cm}$. 2. Determine the accelerations of the two blocks (in the laboratory reference frame) and the time $T_c$ it takes for the upper block to reach the left edge of the lower block. 3. Determine the direction and magnitude of the velocities of the two blocks at time $t = T_c$. 4. Determine the displacement of the center of mass of the system formed by the two blocks between time $t = 0$ and time $t = T_c$. ———————————
 
 <!--fig:start-->
 ![[_attachments/2liv22T-problemi/2liv22T-problemi_p2_f1.png]]
 *two blocks M and m with force F*
 <!--fig:end-->
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/18S5KIElwRSHBZbN-FFH1Rr6mXB6J1rRY/view)
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Block (object)|Block]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1KvJAZ0vhURB06N2s9ufrOxxd_Q7vBO8n/view)
+**Answer:** **1) it would need F_a = mF/(M + m) = 3.83 N > F_a,max = µ_s mg = 3.53 N: it slides · 2) a = µ_d g = 2.06 m s⁻², A = (F − µ_d mg)/M = 3.58 m s⁻², T_c = 0.939 s · 3) v = 1.93 m/s, V = 3.36 m/s, both to the right · 4) Δx_cm = 1.41 m**
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/18S5KIElwRSHBZbN-FFH1Rr6mXB6J1rRY/view)
 
 
 
@@ -121,34 +117,20 @@ modello può essere ritenuto valido.
 
 <div class="qlang-split" data-lang="en"></div>
 
-P2
-Two in one
-20 points
-Part A
-[12 points]
-A monatomic ideal gas ($c_V = 3R/2$) performs the reversible cycle shown in the figure, where transformation (1) is an isochoric process that takes the gas from the initial state $(V_A, p_A)$ to state B in which the pressure is double; transformation (2) is an adiabatic expansion and transformation (3) is an isothermal compression that brings the system back to the initial state.
-Calculate the following quantities:
-1. The pressure $p_C$ as a function of $p_A$ and the volume $V_C$ as a function of $V_A$.
-2. The efficiency of the cycle.
-3. The power developed by a hypothetical engine, which performs this cycle starting from a state A characterized by $p_A = 100\ \text{kPa}$, $V_A = 24\ \text{L}$ and which operates at a frequency of $f = 75$ cycles $\text{min}^{-1}$.
-———————————
-Part B
-[8 points]
-The average value of the intensity of the Sun's radiation incident on the Earth (outside the atmosphere) is $C = 1.38\ \text{kW m}^{-2}$, that of the Earth-Sun distance is $R = 1.496 \times 10^{11}\ \text{m}$.
-1. What is the average power emitted by the Sun?
-In the nineteenth century several models were proposed to explain the emission of energy by the Sun.
-One of these hypothesized that the Sun was a block of glowing coal, which emits energy by radiation.
-The calorific value of coal is $\lambda = 30\ \text{MJ kg}^{-1}$, the mass of the Sun is $M = 1.989 \times 10^{30}\ \text{kg}$.
-Since in addition to coal the presence of at least one comburent (for example oxygen) is also necessary, the model predicts that only 40 % of the Sun's mass is composed of coal that can be completely burned.
-2. Calculate in how much time the coal available inside the Sun would be exhausted and discuss whether this model can be considered valid.
-———————————
+P2 Due in uno Points 20 Part A [Points 12] A monatomic ideal gas ($c_V = 3R/2$) undergoes the reversible cycle shown in the figure, where process (1) is an isochoric process that takes the gas from the initial state $(V_A, p_A)$ to state B, in which the pressure is twice as great; process (2) is an adiabatic expansion, and process (3) is an isothermal compression that returns the system to the initial state. Calculate the following quantities: 1. The pressure $p_C$ as a function of $p_A$ and the volume $V_C$ as a function of $V_A$. 2. The efficiency of the cycle. 3. The power developed by a hypothetical engine that performs this cycle starting from a state A characterized by $p_A = 100\ \text{kPa}$, $V_A = 24\ \text{L}$ and operating at a frequency of $f = 75$ cycles $\text{min}^{-1}$. ——————————— Part B [Points 8] The mean value of the intensity of solar radiation incident on Earth (outside the atmosphere) is $C = 1.38\ \text{kW m}^{-2}$, and the mean Earth-Sun distance is $R = 1.496 \times 10^{11}\ \text{m}$. 1. What is the mean power emitted by the Sun? In the nineteenth century, several models were proposed to explain the Sun's emission of energy. One of these assumed that the Sun was a block of glowing coal that emitted energy by radiation. The calorific value of coal is $\lambda = 30\ \text{MJ kg}^{-1}$, and the mass of the Sun is $M = 1.989 \times 10^{30}\ \text{kg}$. Since, in addition to coal, at least one oxidizer (for example, oxygen) must also be present, the model predicts that only 40% of the Sun's mass consists of coal that can be completely burned. 2. Calculate how long it would take for the coal available inside the Sun to be exhausted, and discuss whether this model can be considered valid. ———————————
 
 <!--fig:start-->
 ![[_attachments/2liv22T-problemi/2liv22T-problemi_p2_f2.png]]
-*thermodynamic cycle p-V plane points A B C*
+*thermodynamic cycle, p-V diagram, points A B C*
 <!--fig:end-->
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/18S5KIElwRSHBZbN-FFH1Rr6mXB6J1rRY/view)
+**Topic:** [[Thermodynamics]], [[Astrophysics]], [[Kinetic Theory]]
+**Metodi:** [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Gas (object)|Gas]], [[Star (object)|Star]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1KvJAZ0vhURB06N2s9ufrOxxd_Q7vBO8n/view)
+**Answer:** **A1) p_C = 2^(−3/2) p_A = 0.354 p_A, V_C = 2√2 V_A = 2.83 V_A · A2) η = 1 − ln 2 = 30.7 % · A3) P = 1.38 kW · B1) P = 3.88 × 10²⁶ W · B2) Δt = 6.15 × 10¹⁰ s ≈ 1950 years: not a realistic model**
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/18S5KIElwRSHBZbN-FFH1Rr6mXB6J1rRY/view)
 
 
 
@@ -205,30 +187,23 @@ utili per realizzare il partitore di tensione.
 
 <div class="qlang-split" data-lang="en"></div>
 
-P3
-RC circuits
-20 points
-We want to charge a 10 mF capacitor to the potential difference
-$V = 9\ \text{V}$, but only a stabilized electromotive-force generator $V_0 = 12\ \text{V}$ is available; in addition, 3 resistors of 1 k$\Omega$, another 3 of 2 k$\Omega$ and a switch are available. All the material is shown in the figure.
-One can proceed in two different ways.
-In the first way, one plans to assemble a simple RC circuit with the 12 V power supply, the initially uncharged capacitor, a suitable resistor and the switch. The desired potential difference across the capacitor will be obtained by opening the switch after a certain time.
-1. What must the resistance of the circuit be if the charging duration is fixed at one minute?
-2. Calculate the fraction of the energy supplied by the generator that is stored in the capacitor.
-3. Show how the required resistance determined in point 1 can be obtained by suitably connecting some of the available resistors.
-Hints:
-a) recall that an antiderivative of $e^{-kx}$ is $-e^{-kx}/k$;
+P3 RC Circuits Points 20 We want to charge a 10 mF capacitor to the potential difference $V = 9\ \text{V}$, but we have only a stabilized emf generator $V_0 = 12\ \text{V}$ available; in addition, we have 3 resistors of 1 k$\Omega$, another 3 of 2 k$\Omega$, and a switch. All the components are shown in the figure. Two different approaches can be taken. In the first approach, we consider setting up a simple RC circuit with the 12 V power supply, the initially discharged capacitor, an appropriate resistor, and the switch. The desired potential difference across the capacitor will be obtained by opening the switch after a certain time. 1. What must the resistance of the circuit be if the charging duration is set to one minute? 2. Calculate the fraction of the energy supplied by the generator that is stored in the capacitor. 3. Show how the resistance required as determined in point 1 can be obtained by connecting some of the available resistors appropriately. Hints:
+a) It is recalled that a primitive of $e^{-kx}$ is $-e^{-kx}/k$;
 b) approximate the decimal part of the resistance value, expressed in k$\Omega$, with a simple fraction;
-In the second way, instead, the circuit in the figure is assembled (called a “voltage divider”) by suitably choosing the resistors $R_1$ and $R_2$ so that, once a steady state is reached, the potential difference across the capacitor is the desired one.
-4. What must the ratio $R_2/R_1$ be to achieve the goal?
-5. Show a way of choosing, among the available resistors, those useful for making the voltage divider.
-———————————
+In the second method, however, the circuit shown in the figure (called a "voltage divider") is assembled by appropriately selecting the resistors $R_1$ and $R_2$ so that, once a steady state is reached, the potential difference across the capacitor is the desired one. 4. What must the ratio $R_2/R_1$ be in order to achieve the goal? 5. Show a way of selecting, from among the available resistors, those that are useful for implementing the voltage divider. ———————————
 <!--fig:start-->
 ![[_attachments/2liv22T-problemi/2liv22T-problemi_p3_f3.png]]
-*circuit components resistors capacitor switch*
+circuit components: resistors, capacitor, switch
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2liv22T-problemi/2liv22T-problemi_p3_f4.png]]
 *voltage divider R1 R2 capacitor C*
 <!--fig:end-->
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/18S5KIElwRSHBZbN-FFH1Rr6mXB6J1rRY/view)
+**Topic:** [[Circuits]], [[Electrostatics]]
+**Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Capacitor (object)|Capacitor]], [[Resistor (object)|Resistor]], [[Switch (object)|Switch]], [[Battery (object)|Battery]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1KvJAZ0vhURB06N2s9ufrOxxd_Q7vBO8n/view)
+**Answer:** **1) R = t/(C ln 4) = 4.33 kΩ · 2) U_C/U_G = 3/8 = 0.375 · 3) two 2 kΩ resistors in series with the parallel of the three 1 kΩ ones · 4) R₂/R₁ = 3 · 5) e.g. two 1 kΩ and one 2 kΩ (ratio 3:1)**
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/18S5KIElwRSHBZbN-FFH1Rr6mXB6J1rRY/view)

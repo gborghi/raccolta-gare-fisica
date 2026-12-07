@@ -5,8 +5,6 @@ concept_id: method_electric_potential_method
 tags:
   - graph/method
 ---
-<img class="concept-icon" src="../static/concept-icons/electric-potential-method-metodo.svg" alt="" loading="lazy">
-
 
 
 *Method* — **459** problemi/quesiti.

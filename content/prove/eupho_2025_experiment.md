@@ -119,6 +119,10 @@ Il potenziometro B è collegato ai terminali B1, B2, B3 esattamente nello stesso
 ![[_attachments/EuPhO_2025_experiment/EuPhO_2025_experiment_p2_f3.png]]
 <!--fig:end-->
 
+**Topic:** [[Circuits]]
+**Metodi:** [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Resistor (object)|Resistor]]
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1WRE7F2jIP-Xtoms0RfOmDpVlwdViJ6PQ/view)
 
 
@@ -144,9 +148,13 @@ widest possible range.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Attività 2 - (0,5 punti)
-Disegna come devono essere collegati i terminali affinché le tensioni di ingresso del neurone possano essere variate con la gamma più ampia possibile.
+Compito 2 - (0,5 punti) Disegna uno schizzo di come devono essere collegati i terminali affinché le tensioni di ingresso del neurone possano essere variate con l'intervallo più ampio possibile.
 
+**Topic:** [[Circuits]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1DvpXIKjZRI_KOWGw1JwZSV3LQ4dZO_xv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1WRE7F2jIP-Xtoms0RfOmDpVlwdViJ6PQ/view)
 
 
@@ -174,9 +182,13 @@ and document your measurements.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Attività 3 - (1,5 punti)
-Ideare (e documentare) una strategia che permetta di trovare la combinazione di tensioni di ingresso x1 e x2 che massimizza la tensione di uscita y con il minor numero possibile di misurazioni, indipendentemente dal insieme di tensioni di ingresso da cui si inizia la ricerca. Determinare questa tensione massima ymax che sarà d'ora in poi utilizzata come approssimazione per l'ampiezza A, e documentare le misurazioni.
+Compito 3 - (1,5 punti) Ideare (e documentare) una strategia che consenta di trovare la combinazione di tensioni di ingresso x1 e x2 che massimizza la tensione di uscita y con il minor numero possibile di misurazioni, indipendentemente dal set di tensioni di ingresso con cui si avvia la ricerca. Determinare questa tensione massima ymax, che d'ora in poi sarà utilizzata come approssimazione dell'ampiezza A, e documentare le misurazioni effettuate.
 
+**Topic:** [[Circuits]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1DvpXIKjZRI_KOWGw1JwZSV3LQ4dZO_xv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1WRE7F2jIP-Xtoms0RfOmDpVlwdViJ6PQ/view)
 
 
@@ -209,11 +221,13 @@ you define are clearly marked in your circuits.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Attività 4 - (3.5 punti)
-Determinare i pesi w1, w2 e il bias b. Descrivere le misurazioni e documentare i dati in una tabella. Stimare w1, w2 e b utilizzando un approccio grafico.
-L'addestramento comporta l'ottimizzazione dei pesi della rete per ottenere la funzionalità desiderata. Ciò consente alle ANN di approssimare funzioni arbitrarie.
-Per ciascuno dei seguenti compiti è necessario approssimare una diversa funzione di una singola tensione di ingresso utilizzando l'attrezzatura fornita. Assicurarsi che l'ingresso e l'uscita definiti siano chiaramente contrassegnati nei circuiti.
+Compito 4 - (3,5 punti) Determina i pesi w1, w2 e il bias b. Descrivi le tue misurazioni e documenta i tuoi dati in una tabella. Stimare w1, w2 e b utilizzando un approccio grafico. L'addestramento consiste nell'ottimizzare i pesi della rete per ottenere la funzionalità desiderata. Ciò consente alle ANN di approssimare funzioni arbitrarie. Per ciascuno dei seguenti compiti, devi approssimare una funzione diversa di una singola tensione di ingresso utilizzando l'attrezzatura fornita. Assicurati che l'ingresso e l'uscita che definisci siano chiaramente contrassegnati nei tuoi circuiti.
 
+**Topic:** [[Circuits]]
+**Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1DvpXIKjZRI_KOWGw1JwZSV3LQ4dZO_xv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1WRE7F2jIP-Xtoms0RfOmDpVlwdViJ6PQ/view)
 
 
@@ -247,10 +261,13 @@ the value of b5 from your data.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Attività 5 - (1.5 punti)
-Collegare il terminale X1 direttamente a +V. Progettare un circuito per approssimare la funzione
-$y_5(x) = A\,\sigma(w_2 x/2 + b_5)$, dove x è la tensione applicata al terminale di ingresso da te appena definito. Determinare b5 teoricamente. Implementare il circuito, effettuare misurazioni e verificare che il tuo setup funzioni come previsto. Convalidare il valore di b5 dai tuoi dati.
+Compito 5 - (1,5 punti) Collega il terminale X1 direttamente a +V. Progetta un circuito per approssimare la funzione $y_5(x) = A\,\sigma(w_2 x/2 + b_5)$, dove x è la tensione applicata al terminale di ingresso appena definito. Determina b5 teoricamente. Realizza il circuito, effettua delle misurazioni e verifica che la tua configurazione funzioni come previsto. Convalida il valore di b5 a partire dai tuoi dati.
 
+**Topic:** [[Circuits]]
+**Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1DvpXIKjZRI_KOWGw1JwZSV3LQ4dZO_xv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1WRE7F2jIP-Xtoms0RfOmDpVlwdViJ6PQ/view)
 
 
@@ -368,65 +385,11 @@ tabular form;
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quesito 6 - (2.5 punti)
-a Determinare la resistenza di uscita interna in serie
-Rout del terminale Y. (0.5 punti)
-b Progettare e realizzare un circuito per approssimare la funzione $y_6(x) = A_6\,\sigma(w_2 x + b) + B_6$, dove
-B6 = 1.48 V.
-Determinare teoricamente A6.
-Realizzare il circuito e verificare sperimentalmente che il vostro allestimento funzioni come previsto. Confermare i valori di A6 e B6 dai vostri dati. (2.0 punti)
-Problemi Sperimentali Lingua: Inglese
-E2 – Pattern nascosto (10 punti)
-Vi viene fornita una pellicola piatta semitrasparente con un micropattern stampato sulla sua superficie che è invisibile a occhio nudo.
-Il pattern è costituito da un gran numero di sinusoidi identiche di ampiezza A, che corrono orizzontalmente con periodo spaziale $\Lambda$, e traslate verticalmente di una distanza d l'una rispetto all'altra, come schematicamente mostrato in Fig. 1. Al microscopio, si può vedere che il pattern stampato è composto da segmenti di linea rigorosamente orizzontali, ciascuno spostato verticalmente rispetto ai suoi vicini di un passo costante s, come mostrato in Fig. 2.
-2A d
-$\Lambda$
-Figura 1: Pattern (non in scala)
-d s
-Figura 2: Pattern come visto al microscopio
-Attrezzatura (vedi anche Fig. 3)
-Una pellicola semitrasparente con un micropattern stampato sulla sua superficie.
-Un diodo laser con lunghezza d'onda $\lambda$ = (654 $\pm$ 5) nm. Il diodo laser può essere focalizzato alla distanza desiderata ruotando il tappo terminale con una lente all'interno.
-Avvertenza:
-Non svitare completamente il tappo terminale! All'interno, ci sono una lente orientata e una molla.
-Nessun laser di ricambio sarà fornito se danneggiato o smontato.
-C Due assi di acciaio a forma di L con angolo di 90 gradi che servono da supporti per la pellicola e il diodo laser. La pellicola può essere fissata a una delle assi usando le piccole clip fornite.
-Il diodo laser può essere montato sull'altra asse con una clip colorata più grande o con l'elastico fornito.
-D Un foglio di carta con un goniometro stampato – un sistema di coordinate polari con passi radiali di 1 mm e
-A
-C
-C
-J
-B
-H
-H
-A
-C
-C
-J
-B
-H
-H
-Figura 3: Componenti A, B, C, H e J disposti per l'esperimento.
-divisioni angolari in gradi.
-E Uno schermo: la superficie grande della scatola contenente i materiali sperimentali. Svuotare la scatola e collocarla sulla scrivania con la sua superficie grande verticale.
-F Righello.
-G Metro a nastro.
-H Nastro adesivo attaccato al righello. Usare pezzi di nastro per fissare il goniometro stampato allo schermo o per assicurare i componenti al tavolo. È possibile chiedere altro nastro se necessario.
-I Carta millimetrata.
-J Una scala di misura in carta da 80 mm con linee di riferimento diagonali che consentono di misurare frazioni delle divisioni principali della scala, con precisione di
-$\pm0.1$ mm.
-Suggerimento: in tutte le vostre misurazioni siete liberi di disegnare o apporre segni sullo schermo.
-Importante: Assumere che la superficie del tavolo sperimentale sia piana, e che lo schermo sia strettamente perpendicolare al tavolo.
-Compiti (10.0 punti)
-Determinare il più precisamente possibile:
-a Il periodo della sinusoide $\Lambda$. (2 punti)
-b Lo scostamento verticale d delle sinusoidi adiacenti (2 punti)
-c L'ampiezza della sinusoide A (3 punti)
-d L'altezza del gradino s (3 punti)
-In tutti i compiti ci si aspetta che:
-1. disegnare un setup e/o motivare un metodo per misurare le grandezze corrispondenti;
-2. riportare le misure e i calcoli in forma tabellare;
-3. stimare le grandezze desiderate e le loro incertezze graficamente, ove ragionevole.
+Compito 6 - (2,5 punti) a Determinare la resistenza di uscita in serie interna Rout del terminale Y. (0,5 punti) b Progettare e realizzare un circuito per approssimare la funzione $y_6(x) = A_6\,\sigma(w_2 x + b) + B_6$, dove B6 = 1,48 V. Determinare A6 teoricamente. Realizzare il circuito e verificare sperimentalmente che la propria configurazione funzioni come previsto. Confermare i valori di A6 e B6 a partire dai propri dati. (2,0 punti) Problemi sperimentali Lingua: inglese E2 – Pattern nascosto (10 punti) Si dispone di una lamina piana semitrasparente con un micro-pattern stampato sulla superficie, invisibile a occhio nudo. Il pattern è costituito da un gran numero di sinusoidi identiche, con ampiezza A, orientate orizzontalmente con periodo spaziale $\Lambda$, e sfalsate verticalmente l'una rispetto all'altra di una distanza d, come mostrato schematicamente in Fig. 1. Al microscopio si può osservare che il pattern stampato è composto da segmenti di linea strettamente orizzontali, ciascuno dislocato verticalmente rispetto ai vicini di un passo costante s, come mostrato in Fig. 2. 2A d $\Lambda$ Figura 1: Pattern (non in scala) d s Figura 2: Pattern visto al microscopio Attrezzatura (vedere anche Fig. 3) A Lamina semitrasparente con un micro-pattern stampato sulla superficie. B Diodo laser con lunghezza d'onda $\lambda$ = (654 $\pm$ 5) nm. Il diodo laser può essere messo a fuoco alla distanza desiderata ruotando il tappo terminale che contiene una lente. Attenzione: non svitare completamente il tappo terminale! All'interno ci sono una lente orientata e una molla. Non verrà fornito alcun laser di ricambio in caso di danneggiamento o smontaggio. C Due assi d'acciaio a forma di L, con angolo di 90 gradi, che fungono da supporti per la lamina e per il diodo laser. La lamina può essere fissata a uno degli assi usando le piccole clip fornite. Il diodo laser può essere montato sull'altro asse con una clip colorata più grande oppure con l'elastico fornito. D Un foglio di carta con un goniometro stampato: un sistema di coordinate polari con passi radiali di 1 mm e suddivisioni angolari in gradi. E Uno schermo: la grande superficie della scatola che contiene i materiali sperimentali. Svuotare la scatola e collocarla sul tavolo con la grande superficie in posizione verticale. F Righello. G Metro a nastro. H Nastro adesivo attaccato al righello. Usare dei pezzi di nastro per fissare il goniometro stampato allo schermo oppure per assicurare i componenti al tavolo. Se necessario, puoi chiedere altro nastro. I Carta millimetrata. J Una scala di misura su carta da 80 mm con linee di riferimento diagonali che consentono di misurare frazioni delle divisioni della scala principale, con precisione di $\pm0.1$ mm. Suggerimento: in tutte le tue misurazioni puoi liberamente disegnare o apporre segni sullo schermo. Importante: si assuma che la superficie del tavolo sperimentale sia piana e che lo schermo sia rigorosamente perpendicolare al tavolo. Compiti (10,0 punti) Determina con la massima precisione possibile: a Il periodo $\Lambda$ della sinusoide. (2 punti) b Lo scostamento verticale d delle sinusoidi vicine (2 punti) c L'ampiezza A della sinusoide (3 punti) d L'altezza del gradino s (3 punti) In tutti i compiti ci si aspetta che tu: 1. abbozzi una configurazione e/o razionalizzi un metodo per misurare le grandezze corrispondenti; 2. riporti le tue misurazioni e i tuoi calcoli in forma tabellare; 3. stimi graficamente le grandezze richieste e le loro incertezze, ogni volta che sia ragionevole.
 
+**Topic:** [[Circuits]], [[Wave Optics]], [[Oscillations & Waves]]
+**Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Error Propagation (competenza)|Error Propagation]]
+**Objects:** [[Lens (object)|Lens]], [[Screen (object)|Screen]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1DvpXIKjZRI_KOWGw1JwZSV3LQ4dZO_xv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1WRE7F2jIP-Xtoms0RfOmDpVlwdViJ6PQ/view)

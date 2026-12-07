@@ -5,8 +5,6 @@ concept_id: cluster_scienze_della_terra
 tags:
   - graph/cluster
 ---
-<img class="concept-icon" src="../static/concept-icons/scienze-della-terra.svg" alt="" loading="lazy">
-
 
 
 *Area* — quesiti collegati via backlink.

@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2014 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2014 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Onde e Oscillazioni,topic/newtonian-mechanics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -71,7 +71,7 @@ Qual o ângulo $\theta$ (em radianos) em que os tempos das duas trajetórias ser
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2014 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Onde e Oscillazioni,object/cart"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2014 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Onde e Oscillazioni,object/cart,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -108,7 +108,7 @@ A car travels at 100 km/h for 40 minutes when the driver decides to make a 20-mi
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2014 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Onde e Oscillazioni,object/pendulum"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2014 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Onde e Oscillazioni,object/pendulum,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -134,7 +134,7 @@ La figura mostra un semplice pendolo ideale in diverse posizioni diverse oscilla
 
 <!--fig:start-->
 ![[_attachments/OBF2014_F3_TEO_NivelI/OBF2014_F3_TEO_NivelI_p1_f2.png]]
-*Pendolo che oscilla tra le posizioni A e B *
+*Pendulum oscillating between positions A and B *
 <!--fig:end-->
 
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
@@ -160,7 +160,7 @@ The figure shows an ideal simple pendulum in several different positions swingin
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2014 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2014 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Onde e Oscillazioni,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -215,7 +215,7 @@ For more than 20 years, parabolic flights have been used for training astronauts
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2014 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Onde e Oscillazioni,object/planet"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2014 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Onde e Oscillazioni,object/planet,topic/gravitation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -240,6 +240,7 @@ Um certo planeta tem massa $M$ que é o dobro da massa da Terra. Su questo piane
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1m7UtzZBLkaKco5Fe2i_py6P75asE5giQ/view)
+**Risposta:** **2 R_T** · *risposta dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -250,10 +251,11 @@ Um certo planeta tem massa $M$ que é o dobro da massa da Terra. On this planet,
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1m7UtzZBLkaKco5Fe2i_py6P75asE5giQ/view)
+**Answer:** **2 R_T** · *deduced answer, not official*
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2014 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Onde e Oscillazioni,object/ball"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2014 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Onde e Oscillazioni,object/ball,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -278,6 +280,7 @@ Una palla da calcio da 450 g si muove a 2,0 m/s quando un giocatore lancia con u
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1m7UtzZBLkaKco5Fe2i_py6P75asE5giQ/view)
+**Risposta:** **0,020 s** · *risposta dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -288,10 +291,11 @@ A 450 g football is moving at 2.0 m/s when a player kicks with a constant force 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1m7UtzZBLkaKco5Fe2i_py6P75asE5giQ/view)
+**Answer:** **0,020 s** · *deduced answer, not official*
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2014 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2014 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Onde e Oscillazioni,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -336,15 +340,15 @@ Ingegneri britannici stanno lavorando alla costruzione della macchina più veloc
 
 <div class="qlang-split" data-lang="en"></div>
 
-British engineers are working on building the world's fastest car. Bloodhound SSC is expected to exceed 1,600 km/h, breaking the world land speed record of 1,228 km/h. The car will have two acceleration stages, where a jet engine will operate in the first phase and a rocket in the second phase in addition to an auxiliary combustion engine. The car is expected to be ready for first tests in July 2015 and the engineers predict that the final test will take place in 2016. The next graph shows the vehicle's speed based on distance (data extracted from http://www.bloodhoundssc.com) and the highlight marks the start of the rocket's start. Using the data provided by the chart, determine:
+British engineers are working on building the fastest car in the world. It is expected that the Bloodhound SSC will exceed 1600 km/h, breaking the current world land speed record of 1228 km/h. The car will have two acceleration stages: a jet engine will be used in the first stage and a rocket in the second stage, in addition to an auxiliary internal combustion engine. The car should be ready for the first tests in July 2015, and the engineers expect the final test to take place in 2016. The graph alongside shows the vehicle's speed as a function of distance (data taken from http://www.bloodhoundssc.com), and the highlighted point marks the start of the rocket's activation. Using the data provided by the graph, determine:
 
-(a) the time of the rocket's launch
+(a) the instant in time when the rocket will be launched
 
-(b) the time it will take the car to reach maximum speed.
+(b) the time it will take for the car to reach its maximum speed.
 
 <!--fig:start-->
 ![[_attachments/OBF2014_F3_TEO_NivelI/OBF2014_F3_TEO_NivelI_p2_f3.png]]
-The following is the list of the most commonly used methods of measuring the speed of a vehicle:
+*Velocity vs distance graph for Bloodhound SSC*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]]
@@ -355,7 +359,7 @@ The following is the list of the most commonly used methods of measuring the spe
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2014 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Onde e Oscillazioni,object/ball,object/projectile"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2014 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Onde e Oscillazioni,object/ball,object/projectile,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 

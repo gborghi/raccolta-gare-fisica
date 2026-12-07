@@ -10,6 +10,13 @@ pdf: gare di altri paesi/India/chimica/incho2015-Q.pdf
 cluster: Fisica Moderna
 n_problemi: '6'
 tags:
+  - topic/thermodynamics
+  - topic/conservation-of-energy
+  - topic/oscillations-e-waves
+  - topic/electrostatics
+  - topic/geometric-optics
+  - topic/nuclear-e-particle-physics
+  - topic/wave-optics
   - kg/prova
   - anno/2015
   - paese/India

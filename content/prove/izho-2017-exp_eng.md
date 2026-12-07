@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="IZhO 2017 — Quesito 1" data-tags="kg/prova,paese/Kazakhstan,comp/IZhO,cluster/Oscillations &amp; Waves,topic/oscillations-waves,topic/newtonian-mechanics"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="IZhO 2017 — Quesito 1" data-tags="kg/prova,paese/Kazakhstan,comp/IZhO,cluster/Oscillations &amp; Waves,topic/oscillations-waves,topic/newtonian-mechanics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -86,62 +86,66 @@ Adjusting the threads tension during torsional oscillations of the pendulum can 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Pendolo di torsione (15,0 punti)**
+**Pendolo a torsione (15,0 punti)**
 
-*Competizione sperimentale – 15 gennaio 2017 (XIII IZhO). La competizione sperimentale consiste in un unico problema e dura 3 ore.*
+*Gara sperimentale — 15 gennaio 2017 (XIII IZhO). La gara sperimentale è composta da un unico problema e dura 3 ore.*
 
-**Strumenti ed attrezzature:** due bulloni e un dado di accoppiamento, treppiede con due morsetti o supporti ad anello, filo, 2 righe di legno lunghe ciascuna 40 cm, cronometro, un peso da 100 g, argilla.
+**Strumenti e attrezzature:** due bulloni e dado di accoppiamento, treppiede con due supporti o supporti ad anello, filettatura, 2 righe di legno lunghe 40 cm ciascuna, cronometro, peso di 100 g, argilla.
 
-Il pendolo di torsione è costituito da due bulloni collegati rigidamente dal dado e sospesi a due fili. Assicurarsi che il pendolo esegua soltanto oscillazioni di torsione in un piano orizzontale. L’accelerazione di caduta libera dovuta alla gravità è $g = 9{,}81\ \mathrm{m/s^2}$.
+Il pendolo a torsione è costituito da due bulloni uniti rigidamente dalla dado e sospesi su due fili. Assicurarsi che il pendolo compia solo oscillazioni torsionali in un piano orizzontale. L'accelerazione di gravità in caduta libera è $g = 9.81\ \mathrm{m/s^2}$.
 
 ### Parte 1. Piccole oscillazioni libere (5,0 punti)
 
 ![[IZhO-2017-Exp_eng_p2_f1.png]]
 
-**1.1** Misurare la dipendenza del periodo delle piccole oscillazioni torsionali del pendolo dalla lunghezza dei fili, nell’intervallo da 10 a 50 cm.
+**1.1** Misura la dipendenza del periodo delle piccole oscillazioni torsionali del pendolo dalla lunghezza dei fili, nell'intervallo da 10 a 50 cm.
 
-**1.2** Ricavare la formula teorica per il periodo delle piccole oscillazioni torsionali.
+**1.2** Deriva la formula teorica per il periodo delle piccole oscillazioni torsionali.
 
-**1.3** Dimostrare graficamente che la formula ricavata descrive correttamente i dati sperimentali.
+**1.3** Dimostra graficamente che la formula derivata descrive correttamente i dati sperimentali.
 
-**1.4** Calcolare il raggio d’inerzia del pendolo e valutare l’errore sperimentale.
+**1.4** Calcolare il raggio di girazione del pendolo e valutare l'errore sperimentale.
 
-> **Suggerimento:** Il momento d’inerzia di un corpo rigido rispetto a un certo asse può essere espresso nella forma $I = mR^2$, dove $m$ è la massa del corpo e $R$ rappresenta il raggio d’inerzia.
+> **Suggerimento:** Il momento d'inerzia di un corpo rigido rispetto a un certo asse può essere espresso nella forma $I = mR^2$, dove $m$ è la massa del corpo e $R$ indica il raggio di girazione.
 
-**In tutte le parti successive non è richiesta l’analisi dell’errore!**
+**In tutte le parti successive, l'analisi degli errori non è richiesta!**
 
 ### Parte 2. Piccole oscillazioni con tensione aggiuntiva (5,0 punti)
 
 ![[IZhO-2017-Exp_eng_p2_f2.png]]
 
-Legare altri due fili sotto i bulloni; anch’essi devono essere paralleli e posti alla stessa distanza dei due fili superiori. In basso, legare questi fili a una riga di legno lunga 40 cm, fissandola saldamente nel supporto del treppiede. È anche possibile posizionare la riga sotto la piattaforma del treppiede; i fili devono essere legati alla riga a una distanza di circa 4-5 cm dal supporto. La lunghezza dei fili sia in alto che in basso sui bulloni deve essere uguale, circa 20 cm. Alzando o abbassando il supporto superiore del treppiede, è possibile modificare la tensione dei fili. La tensione dei fili si misura in base all’entità della flessione della riga, indicata con la variabile $z$, come mostrato nella figura sottostante.
+Lega altri due fili sotto i bulloni. Anche questi devono essere paralleli e posizionati alla stessa distanza dei due fili superiori. In basso, legali a un righello di legno lungo 40 cm. Per farlo, fissa saldamente il righello nel supporto del treppiede. Puoi anche collocare il righello sotto la piattaforma del treppiede. I fili devono essere legati al righello a una distanza di 4-5 cm dal supporto. Le lunghezze dei fili in corrispondenza della parte superiore e di quella inferiore dei bulloni devono essere uguali e pari a circa 20 cm. Sollevando o abbassando il supporto superiore del treppiede, puoi modificare la tensione dei fili. La tensione dei fili si misura tramite la grandezza $z$ della flessione del righello, come mostrato nella figura sottostante.
 
-**2.1** Misurare la dipendenza del periodo delle piccole oscillazioni torsionali dalla tensione dei fili, cioè dalla flessione $z$ della riga.
+**2.1** Misurare la dipendenza del periodo delle piccole oscillazioni torsionali dalla tensione dei fili, cioè dalla flessione della riga $z$.
 
-**2.2** Ricavare la relazione teorica tra il periodo delle oscillazioni e la tensione dei fili.
+**2.2** Deriva la dipendenza teorica del periodo di oscillazione dalla tensione dei fili.
 
-**2.3** Presentare i dati sperimentali su un grafico in modo che confermino la relazione teorica ricavata.
+**2.3** Presentare i dati sperimentali sul grafico in modo tale che essi confermino la dipendenza teorica ricavata.
 
 ![[IZhO-2017-Exp_eng_p2_f3.png]]
 
-### Parte 3. Torsione ad angoli grandi (5,0 punti)
+### Parte 3. Torcimento a angoli ampi (5,0 punti)
 
-In questa parte, il pendolo deve essere torto ad angoli grandi, misurati in numero di mezzi giri $N < 20$. Le misurazioni devono essere effettuate utilizzando una tensione del filo moderata, da specificare con precisione.
+In questa parte, il pendolo va torso con angoli ampi, misurati dal numero di mezzi giri $N < 20$. Le misurazioni vanno effettuate con una tensione del filo moderata, scelta da te, che devi indicare con esattezza.
 
-**3.1** Studiare la dipendenza del tempo necessario al pendolo per svolgersi dall’angolo di torsione iniziale $N_0$. Tracciare il grafico che rappresenti questa relazione.
+**3.1** Studia la dipendenza del tempo di distorsione del pendolo dal angolo di torsione iniziale $N_0$. Traccia il grafico della dipendenza risultante.
 
-**3.2** Si può assumere approssimativamente che l’energia potenziale derivante dalla deformazione elastica dipenda dall’angolo di torsione come
+**3.2** Si può presumere approssimativamente che l'energia potenziale di deformazione elastica dipenda dall'angolo di torsione come
 
 $$U = CN^{\gamma},$$
 
-dove $C$ è una costante. Sulla base dei dati sperimentali, stabilire in quale intervallo rientra l’esponente $\gamma$: a) $\gamma < 2$; b) $\gamma = 2$; c) $\gamma > 2$.
+dove $C$ è una costante. Sulla base dei dati sperimentali, determina in quale intervallo ricade l'esponente $\gamma$: a) $\gamma < 2$; b) $\gamma = 2$; c) $\gamma > 2$.
 
-Se il pendolo viene inizialmente torto di un certo angolo $N_0$, si svolge finché i fili tornano paralleli e poi, per inerzia, si ritorce di un angolo più piccolo $N_1$.
+Se il pendolo viene inizialmente torso fino a un certo angolo $N_0$, il pendolo si distorce in modo che i fili tornino a ruotare in parallelo, e poi, per inerzia, il pendolo viene nuovamente torsato fino a un angolo $N_1$ di entità inferiore.
 
-**3.3** Studiare la dipendenza dell’angolo di ritorsione $N_1$ dall’angolo di torsione iniziale $N_0$. Le misurazioni devono essere effettuate con due diverse tensioni dei fili (che vanno indicate esplicitamente). Tracciare i grafici delle relazioni ottenute e proporre una formula semplice per descriverle. Calcolare i valori numerici dei parametri in queste relazioni.
+**3.3** Studiare la dipendenza dell'angolo di ritorsione $N_1$ dall'angolo di torsione iniziale $N_0$. Le misurazioni devono essere effettuate a due diversi valori dell'tensione dei fili (ma occorre indicarli). Tracciare i grafici delle dipendenze ottenute. Proporre una formula semplice per descrivere la dipendenza risultante. Valutare i valori numerici dei parametri presenti nella propria dipendenza.
 
-Regolando la tensione dei fili durante le oscillazioni torsionali del pendolo si può fornire energia al sistema. Posizionare il treppiede con il pendolo sul bordo di un tavolo; alla base, il filo deve passare sopra la riga fissata in un supporto o sotto la piattaforma del treppiede. Sospendere un peso di 100 g al filo, sotto la riga.
+Regolando la tensione del filo durante le oscillazioni torsionali del pendolo, si può ottenere un certo assorbimento di energia. Collocare il treppiede con il pendolo sul bordo del tavolo. In basso, il filo dovrebbe coprire la riga, fissata nel supporto o sotto la piattaforma del treppiede. Sospendere il peso di 100 g al filo, sotto la riga.
 
-**3.4** Studiare in questo caso la dipendenza dell’angolo di ritorsione $N_1$ dall’angolo di torsione iniziale $N_0$. Tracciare il grafico della relazione ottenuta e proporre una formula semplice per descriverla. Calcolare i valori numerici dei parametri in queste relazioni.
+**3.4** Studia, in questo caso, la dipendenza dell'angolo di ritwistatura $N_1$ dall'angolo di torsione iniziale $N_0$. Traccia il grafico della dipendenza ottenuta. Proponi una formula semplice per descrivere la dipendenza risultante. Valuta i valori numerici dei parametri presenti nella tua dipendenza.
 
-**3.5** Ripetere l’esperimento descritto nella sezione 3.4, ma sollevare il peso sospeso durante la fase di ritorsione e non toccarlo durante la fase di svolgimento. Studiare in questo caso la dipendenza dell’angolo di ritorsione $N_1$ dall’angolo di torsione iniziale $N_0$. Tracciare il grafico della relazione ottenuta nello stesso grafico utilizzato nella sezione 3.4. Proporre una formula semplice per descrivere questa dipendenza. Calcolare i valori numerici dei parametri che caratterizzano tale relazione.
+**3.5** Ripeti l'esperimento descritto nella sezione 3.4, ma solleva il peso sospeso nella fase di ritorsione e non toccare il peso nella fase di distorsione. In questo caso, studia la dipendenza dell'angolo di ritorsione $N_1$ dall'angolo di torsione iniziale $N_0$. Rappresenta graficamente la dipendenza ottenuta nello stesso grafico della sezione 3.4. Proponi una formula semplice per descrivere la dipendenza risultante. Valuta i valori numerici dei parametri della tua dipendenza.
+
+**Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
+**Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]

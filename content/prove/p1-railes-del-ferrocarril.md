@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2026 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2026 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -62,7 +62,7 @@ A passenger is making a train ride down an old line and hears the wheels squeaki
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2026 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2026 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -99,6 +99,7 @@ b) Calcola la larghezza minima che devono avere le juntate sapendo che in quella
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1jJcOW1Dq8AXNi6EYvigJ6gBunOtoThJR/view)
+**Risposta:** **5,76·10^{-3} m**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -115,10 +116,11 @@ where $L$ is body length, $\Delta L$ is the change in length due to a temperatur
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1jJcOW1Dq8AXNi6EYvigJ6gBunOtoThJR/view)
+**Answer:** **5,76·10^{-3} m**
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2026 — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,object/wheel"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2026 — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,object/wheel,topic/newtonian-mechanics,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -148,19 +150,19 @@ c) Obtén la expresión de los radios de las ruedas derecha e izquierda, $r_d$ y
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Rolle coniche**
+**Ruote coniche**
 
-Considera una ruota troncoconia di radio minore $r_1$, radio maggiore $r_2$ e radio medio $r_0$. La larghezza della ruota è $b$ e la sua conicità è
+Si consideri una ruota conica troncata di raggio minore $r_1$, raggio maggiore $r_2$ e raggio medio $r_0$. La larghezza della ruota è $b$ e la sua conicità è
 
 $$\tan\beta = \frac{r_2 - r_1}{b}$$
 
-La larghezza del percorso è $a$. Supponiamo che le ruote non pattinino sulle binarie. In condizioni normali, ogni ruota si appoggia sul rilo al punto centrale della sua banda di rotazione, dove il raggio è $r_0$. Esamineremo cosa succede se le ruote si spostano lateralmente a una distanza $\Delta y$ rispetto al binario. Le ruote saranno appoggiate a un punto dove il radio non è più $r_0$.
+L'ampiezza della via è $a$. Si suppone che le ruote non slittino sui binari. In condizioni normali, ciascuna ruota poggia sul binario nel punto centrale della sua banda di rotolamento, dove il raggio è $r_0$. Studieremo cosa accade se le ruote si spostano lateralmente di una distanza $\Delta y$ rispetto al binario. Le ruote poggeranno in un punto in cui il raggio non sarà più $r_0$.
 
-c) Ottenere l'espressione dei radii delle ruote destra e sinistra, $r_d$ e $r_i$, in funzione di $r_0$, $\beta$ e $\Delta y$. Calcola la differenza tra le distanze percorse sul binario dalla ruota sinistra e dalla ruota destra in ogni giro completo.
+c) Ottieni l'espressione dei raggi della ruota destra e di quella sinistra, $r_d$ e $r_i$, in funzione di $r_0$, $\beta$ e $\Delta y$. Calcola la differenza tra le distanze percorse sul binario dalla ruota sinistra e dalla ruota destra in ogni giro completo.
 
 <!--fig:start-->
 ![[_attachments/P1-Railes-del-ferrocarril/P1-Railes-del-ferrocarril_p1_f1.png]]
-*Rota troncoconia con parametri r1 r2 b Δy a*
+*Ruota troncoconica con parametri r1 r2 b Δy a*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]]
@@ -171,19 +173,19 @@ c) Ottenere l'espressione dei radii delle ruote destra e sinistra, $r_d$ e $r_i$
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following table shows the number of wheels in the vehicle:
+Bevel gears
 
-Consider a truncone wheel of minor radius $r_1$, major radius $r_2$ and middle radius $r_0$. The wheel width is $b$ and its conicity is
+Consider a bevel gear with minor radius $r_1$, major radius $r_2$, and mean radius $r_0$. The width of the gear is $b$, and its taper is
 
 $$\tan\beta = \frac{r_2 - r_1}{b}$$
 
-The width of the path is $a$. Let's just say the wheels don't skate on the rails. Under normal conditions, each wheel rests on the rail at the centre of its rolling stock, where the radius is $r_0$. We'll study what happens if the wheels move laterally a distance $\Delta y$ from the rail. The wheels shall be supported at a point where the radius is no longer $r_0$.
+The track gauge is $a$. We assume that the wheels do not slip on the rails. Under normal conditions, each wheel rests on the rail at the central point of its tread, where the radius is $r_0$. We will examine what happens if the wheels shift laterally by a distance $\Delta y$ relative to the rail. The wheels will rest on a point where the radius is no longer $r_0$.
 
-(c) Obtain the expression of the radii of the right and left wheels, $r_d$ and $r_i$, according to $r_0$, $\beta$ and $\Delta y$. Calculate the difference between the distances travelled over the rail by the left wheel and the right wheel at each complete turn.
+c) Obtain the expressions for the radii of the right and left wheels, $r_d$ and $r_i$, in terms of $r_0$, $\beta$, and $\Delta y$. Calculate the difference between the distances traveled along the rail by the left wheel and by the right wheel in each complete revolution.
 
 <!--fig:start-->
 ![[_attachments/P1-Railes-del-ferrocarril/P1-Railes-del-ferrocarril_p1_f1.png]]
-*Troncona wheel with parameters r1 r2 b Δy a*
+*Frustoconical wheel with parameters r1 r2 b Δy a*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]]
@@ -194,7 +196,7 @@ The width of the path is $a$. Let's just say the wheels don't skate on the rails
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Spagna 2026 — Quesito 4" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,object/wheel"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Spagna 2026 — Quesito 4" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,object/wheel,topic/newtonian-mechanics,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -223,6 +225,7 @@ d) Ottenere quanto vale il spostamento laterale $\Delta y_R$ per la posizione de
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Wheel (object)|Wheel]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1jJcOW1Dq8AXNi6EYvigJ6gBunOtoThJR/view)
+**Risposta:** **Δy_R=−a r₀/(2R tanβ)** \* · *risposta dubbia: presa dal PDF delle soluzioni, da confermare*
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -235,10 +238,11 @@ Suppose the paths describe a radius circumference $R$.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Wheel (object)|Wheel]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1jJcOW1Dq8AXNi6EYvigJ6gBunOtoThJR/view)
+**Answer:** **Δy_R=−a r₀/(2R tanβ)** \* · *doubtful answer: taken from the solutions PDF, to be confirmed*
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Spagna 2026 — Quesito 5" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,object/wheel"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Spagna 2026 — Quesito 5" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,object/wheel,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -287,17 +291,17 @@ e) Sulla base delle magnitudini rilevanti, si presenta l'equazione dinamica e si
 
 <div class="qlang-split" data-lang="en"></div>
 
-The value of the underlying assets shall be reported in the following column:
+Oscillations
 
-When the train is moving along a straight line it experiences a lateral oscillation called the loop movement, which is due to the conicity of the wheels on which the directional self-stability of the train depends. We define by the $y(x)$ function the trajectory following the centre of the rolling band of the wheels relative to the centre of the rails, where $x$ represents the distance travelled along the track. The curvature of the path can be shown to be related approximately to the second derivative of $y$ with respect to $x$:
+When the train travels along a straight track, it undergoes a lateral oscillation called "loop motion," which is due to the conicity of the wheels and on which the train's directional self-stability depends. We define, by means of the function $y(x)$, the path followed by the center of the wheel tread relative to the center of the rails, where $x$ represents the distance traveled along the track. It can be shown that the curvature of the path is approximately related to the second derivative of $y$ with respect to $x$:
 
 $$\frac{d^2 y(x)}{dx^2} \approx \frac{1}{R}$$
 
-(e) It presents the dynamic equation and obtains the period of lateral oscillation based on the relevant magnitudes. (Help: use the result of the previous paragraph and correctly present the $y$ sign).
+e) Set up the dynamic equation and obtain the period of the lateral oscillation in terms of the relevant quantities. (Hint: use the result from the previous subsection and appropriately determine the sign of $y$.)
 
 <!--fig:start-->
 ![[_attachments/P1-Railes-del-ferrocarril/P1-Railes-del-ferrocarril_p2_f2.png]]
-The vehicle shall be equipped with a single control unit.
+Oscillatory trajectory y(x) of the rolling center
 <!--fig:end-->
 
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
@@ -308,7 +312,7 @@ The vehicle shall be equipped with a single control unit.
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Spagna 2026 — Quesito 6" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,object/wheel"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Spagna 2026 — Quesito 6" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,object/wheel,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -345,7 +349,7 @@ f) Calcola il valore del periodo per un treno che si muove a 100 km/h su una pis
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Spagna 2026 — Quesito 7" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="Spagna 2026 — Quesito 7" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -409,7 +413,7 @@ Periodic inspection of railways allows for the detection of defects such as crac
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="Spagna 2026 — Quesito 8" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="Spagna 2026 — Quesito 8" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 

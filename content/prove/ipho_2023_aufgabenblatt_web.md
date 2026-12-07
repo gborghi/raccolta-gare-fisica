@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2023 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/lens,object/screen"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2023 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/lens,object/screen,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -41,18 +41,7 @@ You may simplify by assuming that only paraxial rays are involved in the imaging
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 1 (10 punti)
-In qualche modo spostato
-Un thin converging lens forma un'immagine acuta di un oggetto $140{,}0\ \text{cm}$ lontano su uno schermo posizionato a una distanza di $16{,}8\ \text{cm}$ dietro il
-- Il mio corpo è un'arma.
-1. (a) Determina la lunghezza focale del lente.
-Tra l'obiettivo e lo schermo, come illustrato nella figura, un $3{,}0\ \text{cm}$
-spessa, pianta parallela di vetro con indice refraettivo $n = 1{,}50$ è ora collocata. Per produrre
-una schermata acuta di nuovo, la schermata è spostata da una distanza $\Delta b$.
-1.b) Spiegare che effetto ha la piastra vetrata su un raggio di luce che non lo colpisce perpendicularmente. Use this to justify whether, to produce a sharp
-Immagine, lo schermo deve essere spostato più vicino alla lente o più lontano da essa.
-1.c) Determina la magnitudo $\Delta b$ del necessario dislocazione dello schermo.
-Potete semplificare assumendo che solo i raggi parazziali sono coinvolti nel processo di immaginazione.
+Problema 1 (10 punti) Leggermente spostato Un sottile obiettivo convergente forma un'immagine nitida di un oggetto posto a una distanza di $140{,}0\ \text{cm}$ su uno schermo collocato a una distanza di $16{,}8\ \text{cm}$ dietro l'obiettivo. 1.a) Determina la lunghezza focale dell'obiettivo. Tra l'obiettivo e lo schermo, come illustrato nella figura, viene ora inserita una lastra di vetro piano-parallela di spessore $3{,}0\ \text{cm}$ e con indice di rifrazione $n = 1{,}50$. Per ottenere di nuovo un'immagine nitida sullo schermo, lo schermo viene spostato di una distanza $\Delta b$. 1.b) Spiega quale effetto produce la lastra di vetro su un raggio di luce che non la colpisce perpendicolarmente. Usa questa spiegazione per giustificare se, per ottenere un'immagine nitida, lo schermo debba essere spostato più vicino all'obiettivo oppure più lontano da esso. 1.c) Determina il valore $\Delta b$ dello spostamento necessario dello schermo. Puoi semplificare assumendo che nel processo di formazione dell'immagine siano coinvolti solo i raggi parassiali.
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Snell's Law (metodo)|Snell's Law]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -62,7 +51,7 @@ Potete semplificare assumendo che solo i raggi parazziali sono coinvolti nel pro
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2023 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2023 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,topic/oscillations-e-waves,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -175,103 +164,7 @@ Problems and further materials for download
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 2 (10 punti)
-Il terremoto di Tohoku
-Il Giappone si trova in una regione geologicamente molto attiva della Terra, quindi i terremoti si verificano spesso lì. On 11 marzo 2011 at around 14:46 local time
-Il più forte di una serie di terremoti gravi al largo della costa giapponese si è verificato. Il
-hypocentre of this quake lay about $24\ \text{km}$ below sea level.
-Sul mappa, quattro stazioni sismiche in Giappone sono segnate. La tabella seguente
-contiene le posizioni delle stazioni di misurazione e i tempi in cui hanno registrato i primi segnali dal
-- Si', il terremoto.
-Due diversi tempi sono dati, che appartengono a due diversi tipi di onde
-che sono causate da un terremoto e si propagano attraverso l'interno della Terra. Il cosiddetto
-Le onde P o primarie sono onde longitudinali. Le onde S o secondarie, d'altra parte, sono onde transversali.
-Le onde P e S si propagano a velocità diverse attraverso l'interno della Terra. Come semplificazione si può supporre che queste velocità sono costanti e quantità, per il
-P-waves, to $v_P = 5{,}5\ \text{km s}^{-1}$ and, for the S-waves, to $v_S = 3{,}3\ \text{km s}^{-1}$.
-Stazione
-Posizione
-Tempo di registrazione del segnale
-Abbreviamento
-Nome
-Longitudine (N)
-Latitudine (E)
-P-wave
-S-wave
-Ieri
-Miyakonagasawa
-$39^\circ$ 34,60′
-$141^\circ$ 49,18′
-14:46:46,71
-14:47:9,56
-ROKUGO
-Aquacoltura
-$39^\circ$ 23,95′
-$140^\circ$ 37,82′
-14:46:54,18
-14:47:23,53
-N.KKWH
-Carracova
-$38^\circ$ 55,24′
-$141^\circ$ 38,26′
-14:46:40,13
-14:46:57,33
-N.KAKH
-Kahoku
-$38^\circ$ 30,95′
-$141^\circ$ 20,53′
-14:46:40,57
-14:46:57,87
-2.a) Using the map, che può essere scaricato come file al sito www.ipho.info,
-e i dati forniti, determinano approssimativamente la posizione dell'epicentro del terremoto. Quindi, segna quando è avvenuto l'impatto.
-La forza del terremoto fu poi data come 9.0 sulla cosiddetta scala di magnitudo del momento. Un terremoto così forte è molto forte
-Rare e si verifica solo ogni pochi anni. Statisticamente, ogni anno si verifica un terremoto di magnitudo 8 o superiore in tutto il mondo, mentre in media si verifica una forte presenza di una fortezza di 3,4 metri.
-Ogni anno si registrano circa dieci terremoti di magnitudo 7 o superiore e 100 di magnitudo almeno 6.
-La scala di magnitudo del momento dimensionless permette, a condizione che i terremoti si verificino nelle stesse condizioni, un confronto delle energie $E_1$ e $E_2$ rilasciate da due
-terremoti di magnitudini o di potenze $M_1$ e $M_2$. Il seguente vale:
-$$\frac{E_1}{E_2} \approx 10^{\frac{3}{2}(M_1-M_2)}$$
-Il terremoto di Tohoku ha rilasciato più energia di tutti gli altri terremoti con magnitudini da 6 a 8 insieme che si verificano in media in tutto il mondo in un solo giorno
-- Il mio anno.
-2.b) Determina approssimativamente il rapporto di queste due energie. Per fare questo, semplificare assumendo che solo terremoti di magnitudo interi
-- il numero di persone che hanno ricevuto il trattamento
-Mappa del Giappone nella regione intorno a Sendai
-con stazioni di misurazione.
-Best to hang
-i problemi
-direttamente vicino a
-Il poster!
-●
-●
-●
-●
-Ieri
-ROKUGO
-N.KKWH
-N.KAKH
-●
-●
-SONDAI
-FUKUSHIMA
-0
-50
-100km
-38
-39
-40
-41
-140
-141
-142
-143
-longitudine orientale
-latitudine settentrionale
-?
-$3{,}0\ \text{cm}$
-$140{,}0\ \text{cm}$
-Scatto
-Dischi di vetro
-Lenti
-Object
-Problemi e altri materiali per download
+Problema 2 (10 punti) Il terremoto di Tohoku Il Giappone si trova in una regione della Terra geologicamente molto attiva, per cui lì i terremoti si verificano frequentemente. L'11 marzo 2011, verso le 14:46 ora locale, si verificò il più forte di tutta una serie di gravi terremoti al largo della costa giapponese. L'ipocentro di questo sisma si trovava a circa $24\ \text{km}$ sotto il livello del mare. Nella mappa accanto sono indicate quattro stazioni sismiche in Giappone. La tabella sottostante contiene le posizioni delle stazioni di misurazione e gli orari in cui queste registrarono i primi segnali del terremoto. Sono indicati due orari diversi, che si riferiscono a due tipi diversi di onde generate da un terremoto e che si propagano all'interno della Terra. Le cosiddette onde P, o onde primarie, sono onde longitudinali. Le onde S, o onde secondarie, invece, sono onde trasversali. Le onde P e S si propagano all'interno della Terra a velocità diverse. A titolo di semplificazione, si può supporre che queste velocità siano costanti e che, per le onde P, ammontino a $v_P = 5{,}5\ \text{km s}^{-1}$ e, per le onde S, a $v_S = 3{,}3\ \text{km s}^{-1}$. Stazione Posizione Orario di registrazione del segnale Abbreviazione Nome Longitudine (N) Latitudine (E) Onda P Onda S MIYKNA Miyakonagasawa $39^\circ$ 34,60′ $141^\circ$ 49,18′ 14:46:46,71 14:47:9,56 ROKUGO Akitarokugo $39^\circ$ 23,95′ $140^\circ$ 37,82′ 14:46:54,18 14:47:23,53 N.KKWH Karakuwa $38^\circ$ 55,24′ $141^\circ$ 38,26′ 14:46:40,13 14:46:57,33 N.KAKH Kahoku $38^\circ$ 30,95′ $141^\circ$ 20,53′ 14:46:40,57 14:46:57,87 2.a) Utilizzando la mappa, che può essere scaricata anche come file da www.ipho.info, e i dati forniti, determina approssimativamente la posizione dell'epicentro del terremoto. Indica inoltre quando si è verificato il terremoto. In seguito, l'intensità del terremoto è stata indicata come 9,0 sulla cosiddetta scala di magnitudo momento. Un terremoto così forte è molto raro e si verifica solo ogni qualche anno. Statisticamente, a livello mondiale si registra ogni anno un terremoto di magnitudo 8 o superiore, mentre in media vengono registrati circa dieci terremoti di magnitudo 7 o superiore e 100 terremoti con magnitudo di almeno 6 all'anno. La scala di magnitudo momento, adimensionale, consente, purché i terremoti si verifichino nelle stesse condizioni, di confrontare le energie $E_1$ e $E_2$ rilasciate da due terremoti di magnitudo o intensità $M_1$ e $M_2$. Vale quanto segue: $$\frac{E_1}{E_2} \approx 10^{\frac{3}{2}(M_1-M_2)}$$ Il terremoto di Tohoku ha rilasciato più energia di tutti i terremoti con magnitudo da 6 a 8, presi insieme, che si verificano in media a livello mondiale in un anno. 2.b) Determina approssimativamente il rapporto tra queste due energie. Per farlo, semplifica supponendo che si verifichino solo terremoti con magnitudo intera. Mappa del Giappone nella regione intorno a Sendai, con le stazioni di misurazione. È meglio appendere i problemi direttamente accanto al poster! ● ● ● ● MIYKNA ROKUGO N.KKWH N.KAKH ● ● SENDAI FUKUSHIMA 0 50 100 km 38 39 40 41 140 141 142 143 longitudine est, latitudine nord ? $3{,}0\ \text{cm}$ $140{,}0\ \text{cm}$ Schermo, lastra di vetro, lente, oggetto. Problemi e ulteriori materiali da scaricare
 
 **Topic:** [[Oscillations & Waves]], [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
@@ -281,7 +174,7 @@ Problemi e altri materiali per download
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2023 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/projectile"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2023 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/projectile,topic/newtonian-mechanics,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -312,21 +205,17 @@ and additionally neglect frictional effects.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 3 (10 punti)
-Racchetta in volo
+Problema 3 (10 punti) Racchetta volante Dopo aver perso una partita, un giocatore lancia via la propria racchetta da badminton descrivendo un'arco elevato. Il grafico mostra il moto osservabile risultante dei punti P e Q indicati nella figura accanto. I punti dati segnati nel grafico rappresentano istantanee a intervalli di tempo di $50\ \text{ms}$ ciascuno, a partire dal lancio avvenuto in corrispondenza di $x = 0$. Si può supporre che il moto della racchetta avvenga interamente nel piano $x$-$y$ del grafico. 3.a) Ricostruisci la traiettoria del centro di massa S della racchetta e tracciala anch'essa sul grafico. Determina le distanze dei punti P e Q dal centro di massa. 3.b) Determina la velocità di lancio della racchetta sia in direzione orizzontale sia in direzione verticale, nonché la frequenza con cui la racchetta ruota in volo. Per l'analisi, puoi anche scaricare i punti dati come tabella da www.ipho.info e lavorare con essi. Per l'accelerazione di gravità, puoi usare il valore $g = 9{,}81\ \text{m s}^{-2}$ e, inoltre, trascurare gli effetti dell'attrito.
 
-Dopo aver perso un incontro, un giocatore getta via la sua racchetta da badminton in un arco alto.
-Il grafico mostra il moto osservabile dei punti P e Q contrassegnati nella figura a fianco. I dati puntuali nel grafico sono fotografie istantanee ad intervalli di tempo di $50\ \text{ms}$ ciascuno, iniziando dal lancio a $x = 0$. Si può assumere che il moto della racchetta avvenga interamente nel piano $x$-$y$ del grafico.
-
-3.a) Ricostruisci il percorso del centro di massa S della racchetta e disegnalo anche nel grafico. Determina le distanze dei punti P e Q dal centro di massa.
-
-3.b) Determina la velocità iniziale della racchetta sia nella direzione orizzontale che verticale, nonché la frequenza con cui la racchetta ruota durante il volo.
-
-Per l'analisi puoi scaricare i punti dati come tabella dal sito www.ipho.info e lavorarci. Per l'accelerazione di gravità puoi usare il valore $g = 9{,}81\ \text{m s}^{-2}$ e inoltre trascurare gli effetti dell'attrito.
+**Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Projectile (object)|Projectile]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1RaDn_iXNjAnWQlaqgEuc6X35XMQHD34Y/view)
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="IPhO 2023 — Quesito 4" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/tank-container"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="IPhO 2023 — Quesito 4" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Termodinamica,object/tank-container,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -495,101 +384,18 @@ work well togethe
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Differential Equations (metodo)|Differential Equations]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1RaDn_iXNjAnWQlaqgEuc6X35XMQHD34Y/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 4 (10 punti)
-Una questione di temperatura
+Problema 4 (10 punti) Una questione di temperatura Il tè è una parte integrante della cultura giapponese. Nella preparazione del tè, la temperatura dell'acqua utilizzata svolge un ruolo importante. In questo problema devi studiare sperimentalmente il raffreddamento dell'acqua, al fine di stimare quanto tempo si debba lasciar raffreddare l'acqua bollente prima di preparare un tè verde. Per l'esperimento hai bisogno di una teiera o, in alternativa, di una tazza grande, di acqua calda, di un termometro e di un orologio per misurare il tempo. Il termometro dovrebbe misurare temperature fino a circa $50\ ^\circ\text{C}$ e poter essere immerso nell'acqua. 4.a) Versa circa $50\ ^\circ\text{C}$ di acqua calda nella teiera o nella tazza. Registra la temperatura dell'acqua nel recipiente in funzione del tempo. Puoi limitarti a un intervallo di temperature compreso tra $45\ ^\circ\text{C}$ e circa $5\ ^\circ\text{C}$ al di sopra della temperatura ambiente. Non dimenticare di mescolare regolarmente l'acqua durante l'esperimento. Se la temperatura di un corpo non si discosta troppo dalla temperatura ambiente, la legge di raffreddamento di Newton vale con buona approssimazione. Secondo tale legge, la potenza con cui il calore viene ceduto all'ambiente è approssimativamente proporzionale alla differenza di temperatura tra il corpo e l'ambiente. Ciò che esattamente si intende con "non si discosta troppo" dipende, nel caso concreto, tra l'altro, da quanto precisa debba essere l'approssimazione. Dalla legge del raffreddamento, in condizioni ambientali costanti, si può ricavare* la relazione $$\vartheta(t) = \vartheta_U + (\vartheta_0 - \vartheta_U) \cdot e^{-t/\tau}$$ per l'evoluzione della temperatura $\vartheta$ del corpo. Qui $t$ indica il tempo, $\tau$ la costante di tempo del raffreddamento, $\vartheta_U$ la temperatura ambiente supposta costante, e $\vartheta_0$ la temperatura del corpo al tempo $t = 0$. 4.b) Mostra che i tuoi valori misurati soddisfano approssimativamente la relazione sopra indicata e determina la costante di tempo $\tau$ del raffreddamento nel tuo esperimento. 4.c) Utilizzando la costante di tempo, stima approssimativamente quanto tempo occorre perché l'acqua bollente si raffreddi fino a una temperatura di $70\ ^\circ\text{C}$ per la preparazione del tè verde nella tua teiera o nella tua tazza. Giustifica perché ci si deve aspettare che il tuo risultato non sia molto preciso e perché l'acqua si raffredda in realtà più rapidamente. *Qui la derivazione non è richiesta — ma sentiti libero di provarci. Problema junior (10 punti) Tutto in equilibrio Per un mobile, vengono appesi cinque sonagli a vento come mostrato nella figura. La massa totale di tutti i sonagli insieme è $1{,}00\ \text{kg}$. Le masse delle aste e dei fili del mobile possono essere trascurate. Determina quali masse $m_1$, $m_5$ devono avere i singoli sonagli affinché il mobile sia in equilibrio. P S Q $m_1$ $m_2$ $m_3$ $m_4$ $m_5$ 10cm 1 2 3 4 5 6 7 1 2 3 x / m y / m g Racchetta da badminton con segni di punti. La posizione del centro di massa S su PQ è sconosciuta. Teiera giapponese. Schizzo in scala del mobile. Grafico delle traiettorie dei punti P (●) e Q (x) durante il volo. Iscriviti ora su www.ipho.info www.ipho.info per la competizione! scienceolympiaden.de Mostra il tuo talento! Studenti Se sei uno studente, l'IPhO e la PhysicsOlympiad in Germania ti offrono molte opportunità per confrontarti intensamente con le questioni di fisica, per vivere la fisica come una disciplina scientifica entusiasmante, per mettere alla prova i tuoi limiti e, non da ultimo, per conoscere persone interessanti. Per i turni della competizione sono disponibili materiali di studio e problemi di allenamento che ti aiutano ad approfondire le tue conoscenze e le tue capacità di risoluzione dei problemi. Ai seminari incontri molti altri studenti appassionati di fisica. Partecipare è quindi in ogni caso utile, indipendentemente dal fatto che tu riesca a qualificarti per i turni successivi. Ciò che conta è partecipare. Completare con successo il primo turno è già un risultato speciale e un vero riconoscimento. Quindi, abbi solo il coraggio! Insegnanti In qualità di insegnante, con i problemi della PhysicsOlympiad puoi proporre una sfida agli studenti particolarmente capaci o interessati alla fisica e incoraggiarli ad approfondire gli argomenti di fisica. In questo modo, la PhysicsOlympiad può fungere da strumento di supporto individuale. In particolare, i problemi del 1st Round sono adatti non solo agli studenti migliori della classe.
 
-Il tè è parte integrante della cultura giapponese. Un ruolo fondamentale nella preparazione del tè è svolto dalla temperatura dell'acqua utilizzata. In questo problema si deve investigare sperimentalmente il raffreddamento dell'acqua, al fine di stimare per quanto tempo si dovrebbe lasciare raffreddare l'acqua bollente prima di preparare un tè verde.
+Con la sua offerta variegata, la PhysicsOlympiad mira a rivolgersi ampiamente ai giovani interessati e a ispirarli duraturiamente per le scienze naturali. A questo scopo contribuiscono iniziative di supporto come i seminari Orpheus e i materiali di accompagnamento per il 1° round, con cui vogliamo aiutarvi a introdurre gli argomenti della PhysicsOlympiad. Sentitevi quindi liberi di incoraggiare i vostri studenti a partecipare: solo chi non partecipa può perdere. Le scuole possono affinare il proprio profilo incoraggiando la partecipazione alle competizioni e utilizzandole come arricchimento a complemento dell'offerta scolastica. Le competizioni offrono agli studenti partecipanti ambienti di apprendimento vari e differenziati. Nel campo delle materie STEM, le Olimpiadi, almeno nei turni successivi, rappresentano una competizione rivolta a giovani particolarmente motivati e di alto rendimento. Ciononostante, partecipare anche ai turni di ingresso non è solo utile, ma può anche contribuire a un entusiasmo duraturo per gli argomenti STEM. Iniziative come i seminari Orpheus consentono di supportare un gran numero di partecipanti. Tra l'altro, in molti Länder la partecipazione può essere riconosciuta come particolare risultato di apprendimento oppure come elaborato specialistico/di seminario dei vostri studenti per l'Abitur. Siete interessati a qualcosa di più della fisica? L'IPhO è una delle sei competizioni scientifiche studentesche a livello nazionale organizzate dall'IPN: le ScienceOlympiads. Oltre alle competizioni di selezione per le Olimpiadi internazionali di biologia (IBO), chimica (IChO) e fisica (IPhO), queste comprendono l'International JuniorScienceOlympiad (IJSO), l'European ScienceOlympiad (EOES) e il Federal Environment Competition (BUW). Insieme, si rivolgono agli studenti dall'inizio della scuola secondaria fino a dopo la conclusione dei loro anni scolastici e, grazie a una stretta rete di collaborazione, offrono la possibilità di sostenere in modo duraturo le capacità e gli interessi scientifici. Ulteriori informazioni su: www.scienceolympiaden.de Molti buoni motivi per partecipare alla PhysicsOlympiad Cari studenti, cari genitori, cari insegnanti, come nasce un vaccino efficace? Come produciamo idrogeno verde? Come vengono ottenute le immagini dei pesci ghiaccio pensierosi e quali conseguenze derivano dalla scoperta? Le domande a cui oggi si dedicano scienziati e ricercatori, uomini e donne, plasmano la nostra vita di domani. Ecco perché è importante capire come lavorano le tante persone intelligenti nel campo della scienza e della ricerca, come giungono alle domande e alle idee giuste e come mettono in pratica le proprie scoperte. Con le competizioni organizzate dal Leibniz Institute for Science and Mathematics Education, vi invitiamo a un viaggio di scoperta nel regno della scienza. Ogni anno, più di 10.000 studenti provenienti da tutto il paese intraprendono questa avventura e si iscrivono alle ScienceOlympiads e al Concorso federale sull'ambiente. Cari studenti, questa è la vostra occasione. Partecipate. Risolvete problemi avvincenti di biologia, chimica e fisica, oppure lavorate sulle vostre domande riguardanti l'ambiente e lo sviluppo sostenibile. Usate la vostra mente vigile, date spazio alla vostra creatività e ispirate voi stessi e gli altri. Perché è altrettanto importante avere una mente brillante quanto saper lavorare bene insieme.
 
-Per l'esperimento ti servono: una teiera o, alternativamente, una grande tazza da caffè, acqua calda, un termometro e un orologio per misurare il tempo. Il termometro deve essere in grado di misurare temperature fino a circa $50\ ^\circ\text{C}$ e poter essere immerso nell'acqua.
-
-4.a) Versa circa $50\ ^\circ\text{C}$ di acqua calda nella teiera o nella tazza. Registra la temperatura dell'acqua nel recipiente in funzione del tempo. Puoi limitarti a un intervallo di temperatura compreso tra $45\ ^\circ\text{C}$ e circa $5\ ^\circ\text{C}$ sopra la temperatura ambiente. Non dimenticare di mescolare regolarmente l'acqua durante l'esperimento.
-
-Se la temperatura di un corpo non si discosta eccessivamente da quella ambiente, vale con buona approssimazione la legge del raffreddamento di Newton. Secondo questa, la potenza con cui il calore viene ceduto all'ambiente è approssimativamente proporzionale alla differenza di temperatura tra il corpo e l'ambiente. Che cosa esattamente "non si discosti eccessivamente" significhi dipende, nel caso concreto, tra l'altro da quanto accurata deve essere l'approssimazione. Dalla legge del raffreddamento, in condizioni ambientali costanti, si ricava la relazione
-$$\vartheta(t) = \vartheta_U + (\vartheta_0 - \vartheta_U) \cdot e^{-t/\tau}$$ può essere derivata* per l'evoluzione della temperatura $\vartheta$ del corpo. Qui $t$ indica il tempo, $\tau$ la costante temporale del raffreddamento, $\vartheta_U$ la temperatura ambiente supposta costante e $\vartheta_0$ la temperatura del corpo al tempo $t = 0$.
-
-4.b) Dimostra che i tuoi valori misurati soddisfano approssimativamente la relazione precedente e determina la costante temporale $\tau$ del raffreddamento nel tuo esperimento.
-
-4.c) Utilizzando la costante temporale, stima in modo approssimativo quanto tempo impiega l'acqua bollente a raffreddarsi fino alla temperatura di $70\ ^\circ\text{C}$ per la preparazione del tè verde nella tua pentola o nel tuo boccale. Giustifica perché il risultato ottenuto non è da aspettarsi molto accurato e l'acqua si raffredda effettivamente più velocemente.
-
-*La derivazione non è richiesta qui — ma sentiti libero di provare.
-
-Problema per giovani (10 punti)
-Tutto in equilibrio
-
-Per un mobile, cinque campanelli sono appesi come mostrato nella figura. La massa totale di tutti i campanelli insieme è $1{,}00\ \text{kg}$. Le masse delle aste e dei fili del mobile possono essere trascurate.
-
-Determina quali masse $m_1$ e $m_5$ devono avere i singoli campanelli affinché il mobile sia in equilibrio.
-
-P
-S
-Q
-$m_1$
-$m_2$
-$m_3$
-$m_4$
-$m_5$
-10 cm
-1
-2
-3
-4
-5
-6
-7
-1
-2
-3 x / m y / m g
-
-Racchetta da badminton con segni puntati.
-La posizione del centro di massa S su PQ è sconosciuta.
-Tèiera giapponese.
-Disegno in scala del mobile.
-Grafico delle traiettorie dei punti P (●) e Q (x) durante il volo.
-
-Iscrizione immediata su www.ipho.info www.ipho.info per la competizione!
-scienceolympiaden.de
-Mostra il tuo talento!
-Studenti
-Se sei uno studente, l'IPhO e la FisicaOlimpiade in Germania ti offrono numerose opportunità per impegnarti intensamente con problemi di fisica, sperimentare la fisica come una disciplina scientifica affascinante, metterti alla prova e non da ultimo conoscere persone interessanti.
-
-Per le varie fasi della gara sono disponibili materiale didattico e problemi di allenamento che ti aiutano a approfondire le tue conoscenze e le tue capacità risolutive. Ai seminari incontrerai molti altri studenti appassionati di fisica.
-
-Partecipare quindi vale sempre la pena, indipendentemente dal fatto che tu riesca a superare le fasi successive. Ciò che conta è partecipare. Superare con successo la prima fase rappresenta già un risultato speciale e una vera distinzione.
-
-Allora, sii coraggioso!
-
-Insegnanti
-Come insegnante, con i problemi della FisicaOlimpiade puoi offrire una sfida agli studenti particolarmente dotati o interessati alla fisica e incoraggiarli a approfondire maggiormente gli argomenti di fisica. In questo modo la FisicaOlimpiade può fungere da strumento di sostegno personalizzato.
-
-In particolare, i problemi della prima fase sono adatti non solo ai migliori di una classe.
-
-Con la sua offerta variegata, la FisicaOlimpiade mira a coinvolgere ampiamente giovani appassionati e ispirarli in modo duraturo alle scienze naturali. A questo scopo contribuiscono le offerte di supporto come i seminari Orpheus e i materiali accompagnatori per la prima fase, con cui vogliamo aiutarti a presentare gli argomenti della FisicaOlimpiade.
-Sentitevi liberi di incoraggiare i vostri studenti a partecipare; solo chi non partecipa può perdere.
-
-Scuole
-Le scuole possono rafforzare il proprio profilo incoraggiando la partecipazione alle competizioni e utilizzarle nel senso di un arricchimento, come complemento alle offerte scolastiche. Le competizioni offrono ambienti di apprendimento variati e differenziati per gli studenti che partecipano.
-
-Nel campo delle materie STEM, le Olimpiadi rappresentano, almeno nelle fasi successive, una competizione rivolta a giovani particolarmente motivati e di alto livello. Tuttavia, partecipare anche alle fasi iniziali non è soltanto utile, ma può contribuire a un interesse duraturo per gli argomenti STEM.
-
-Iniziative come i seminari Orpheus consentono di sostenere un gran numero di partecipanti.
-
-A proposito, in molti stati federali la partecipazione può essere riconosciuta come un'attività formativa speciale o una tesina specialistica/semestrale per gli studenti che conseguono il diploma di maturità.
-
-Interessati anche a qualcosa oltre la fisica?
-L'IPhO è una delle sei competizioni scientifiche nazionali organizzate dall'IPN — le Olimpiadi della Scienza. Oltre alle selezioni per le olimpiadi internazionali di Biologia (IBO), Chimica (IChO) e Fisica (IPhO), queste includono anche l'Olimpiade Internazionale di Scienze per Giovani (IJSO), l'Olimpiade Europea della Scienza (EOES) e altre.
-Concorso federale per l’ambiente (BUW). Insieme, essi si rivolgono agli studenti dal primo anno della scuola secondaria fino dopo la fine del loro percorso scolastico e, grazie a una stretta collaborazione, offrono la possibilità di un sostegno duraturo delle capacità e degli interessi scientifici.
-
-Ulteriori informazioni su:
-www.scienceolympiaden.de
-
-Molte buone ragioni per partecipare alla Olimpiade della Fisica
-Cari studenti, cari genitori, cari insegnanti, come si sviluppa un vaccino efficace? Come produciamo idrogeno verde? Come si ottengono le immagini di pesci ghiaccioli pensierosi e quali conseguenze ne derivano? Le domande con cui si confrontano oggi scienziate e scienziati, uomini e donne, plasmano la nostra vita di domani. È per questo che è importante capire come lavorano le tante persone intelligenti nel campo della scienza e della ricerca, quali domande e idee si pongono e come mettono in pratica i loro risultati.
-
-Con le gare organizzate dall'Istituto Leibniz per l'educazione alla scienza e alla matematica, vi invitiamo a un viaggio di scoperta nel mondo della scienza. Ogni anno più di 10.000 studenti provenienti da tutta la Germania intraprendono questa avventura e si iscrivono alle Olimpiadi della Scienza e al Concorso federale per l’ambiente.
-Cari studenti, ecco la vostra occasione. Partecipate. Risolvete problemi affascinanti di biologia, chimica e fisica, oppure lavorate su domande personali riguardanti l'ambiente e lo sviluppo sostenibile. Usate la vostra mente attenta, lasciate libero spazio alla creatività e ispiratevi a vicenda. Perché, così come è importante avere un cervello brillante, altrettanto lo è la capacità di lavorare bene insieme.
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Differential Equations (metodo)|Differential Equations]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1RaDn_iXNjAnWQlaqgEuc6X35XMQHD34Y/view)

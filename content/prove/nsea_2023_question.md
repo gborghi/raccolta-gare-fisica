@@ -45,6 +45,7 @@ Venere ha un raggio equatoriale di 6052 km. L'asse semimejor della sua orbita at
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]], [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -85,6 +86,7 @@ L'atmosfera terrestre è trasparente nella maggior parte della regione ottica e 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -125,6 +127,7 @@ Si ritiene che la pupilla dell'occhio umano abbia circa 5 mm di diametro. Quante
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -165,6 +168,7 @@ Un astronomo osserva una linea di emissione spettrale da una galassia a una lung
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -205,6 +209,7 @@ Un astronomo osserva che Polaris è a 40 gradi sopra il suo orizzonte settentrio
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -245,6 +250,7 @@ Lo spettro di una nuvola di gas fresco visto contro un fondo luminoso corpo nero
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -285,6 +291,7 @@ Se una stella ha una parallaccia di un ottavo di secondo di arco, la sua distanz
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -325,6 +332,7 @@ La composizione elementare del Sole, per massa, è di circa
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -365,6 +373,7 @@ Quale dei seguenti pianeti non ha sostanzialmente atmosfera?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -405,6 +414,7 @@ Le macchie solari sono
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -445,6 +455,7 @@ Un pianeta si muove più velocemente in orbita
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -495,6 +506,7 @@ Un ciclo quadrato di lato di 10 cm e resistenza $0.5\,\Omega$ è posizionato ver
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Coil (object)|Coil]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -543,6 +555,7 @@ con pendenza $-3.26$ e punto zero 18,73. Per le cefeidi della Via Lattea $M_K = 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -583,6 +596,7 @@ Una stella del Gigante Rosso di massa $M_1$ e una stella nana bianca di massa $M
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -611,7 +625,7 @@ In spectroscopy doublet lines are closely spaced spectral lines that arise from 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Nella spettroscopia, le linee doppie sono linee spettrali distanziate a breve distanza che derivano da transizioni da uno stato fondamentale comune a stati che differiscono solo nel loro valore di momento angolare totale. Se una sorgente di luce si allontana da noi, la luce proveniente dalla sorgente apparirà spostata verso il lato più lungo (rosso) dello spettro. Lo spostamento è quantificato con lo spostamento verso il rosso $z$, dove $\lambda_0$ è la lunghezza d'onda osservata della linea spettrale quando la sorgente emittente è in quiete rispetto all'osservatore e $\Delta\lambda$ è lo spostamento osservato nella lunghezza d'onda, quindi $z = \Delta\lambda/\lambda_0$. Hubble osservò che le linee spettrali delle galassie non molto vicine a noi sono spostate verso il rosso. Una galassia mostra uno spostamento verso il rosso di $z = 0.005$. La separazione osservata di lunghezza d'onda, in nanometri, del doppietto del sodio a 589 e 589,6 nm e del doppietto del potassio a 766,5 e 769,9 nm nello spettro della galassia sono rispettivamente
+Nella spettroscopia, le linee doppie sono linee spettrali spaziate a stretto distanza che derivano da transizioni da uno stato fondamentale comune a stati che differiscono solo nel loro valore di momentum angolare totale. Se una fonte di luce si allontana da noi la luce dalla fonte apparirà spostata verso il lato più lungo (rosso) dello spettro. Il spostamento è quantificato con il spostamento rosso $z$, dove $\lambda_0$ è la lunghezza d'onda osservata della linea spettrale quando la fonte emittente è in riposo rispetto all'osservatore e $\Delta\lambda$ è il spostamento osservato nella lunghezza d'onda, quindi $z = \Delta\lambda/\lambda_0$. Hubble osservò che le linee spettrali delle galassie non molto vicine a noi sono spostate in rosso. Una galassia mostra un spostamento rosso di $z = 0.005$. La separazione osservata di lunghezza d'onda, in nanometro, del doppio di sodio a 589 e 589,6 nm e del doppio di potassio a 766,5 e 769,9 nm nello spettro della galassia sono rispettivamente
 
 - (a) 0.603, 3.417
 - (b) 0.003, 0.017
@@ -623,6 +637,7 @@ Nella spettroscopia, le linee doppie sono linee spettrali distanziate a breve di
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -677,6 +692,7 @@ Come misurato da una stella che orbita a una distanza $r = 8$ chiloparsec dal ce
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -717,6 +733,7 @@ La relazione $R$ su $\mathbb{Z}$ l'insieme di enti, definita da $x,y \in R$ se e
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -757,6 +774,7 @@ $A$ è una matrice non singolare $3 \times 3$ tale che $A^4 = 4A$. Qual è il de
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -797,6 +815,7 @@ Il numero dei valori reali di $\theta$ che soddisfano l'equazione $\sin 2\theta 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -837,6 +856,7 @@ Se $z$ è un numero complesso tale che $\dfrac{z-2}{z+2} = i$, il valore di $|z|
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -877,6 +897,7 @@ Il numero dei divisori positivi di $2023^{00}$ è
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -921,6 +942,7 @@ $$f(x) = \begin{cases} ax^2 + bx + 1 & \text{if } x < 2 \\ 3 & \text{if } x = 2 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -965,6 +987,7 @@ Il valore dell'integrale $\displaystyle\int_0^\pi |\cos 2x|\, dx$ è
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -1005,6 +1028,7 @@ L'area dilimitata da $y = 3x^2$ e $y = 2x$ è
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -1045,6 +1069,7 @@ Due dadi imparziali vengono lanciati contemporaneamente. Qual è la probabilità
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -1085,6 +1110,7 @@ L'equazione differenziale $\dfrac{dy}{dx} = \dfrac{y}{x}$ rappresenta
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -1125,6 +1151,7 @@ Il volume di un cilindro circolare magico a destra di altezza fissa cambia a un 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -1169,6 +1196,7 @@ La quantità $\dfrac{\rho_{\text{central}}}{\rho_{\text{average}}} = \dfrac{\xi_
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Star (object)|Star]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -1209,6 +1237,7 @@ La mappa logistica mappa iterativamente $x_n$ a $x_{n+1}$ attraverso l'equazione
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -1249,6 +1278,7 @@ In una classe di 40 studenti, 25 hanno scelto l'hindi come seconda lingua (event
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -1299,6 +1329,7 @@ Quando un segmento/quadrato/cubo di longitudine laterale $L$ è misurato utilizz
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -1339,6 +1370,7 @@ Considerate le due serie $G = \{1, i, -1, -i\}$ e $G' = \{R_0, R_{90}, R_{180}, 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -1379,6 +1411,7 @@ L'obiettivo di un telescopio riflettente è uno specchio concavo di lunghezza fo
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]], [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -1419,6 +1452,7 @@ Sulla base della teoria di Bohr della struttura atomica, l'energia totale necess
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Atom (object)|Atom]], [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -1459,6 +1493,7 @@ Cinque cariche positive, ciascuna di magnitudo $q$, sono disposte simmetricament
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -1499,6 +1534,7 @@ Una particella è costretta a muoversi lungo un cerchio di raggio $R = 1.0$ m. I
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -1539,6 +1575,7 @@ Una certa quantità di gas elio viene ampliata adiabaticamente fino a un volume 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -1579,6 +1616,7 @@ Assorbendo un neutrone, $^{235}_{92}$U subisce una fissione producendo due framm
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Nucleus (object)|Nucleus]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -1619,6 +1657,7 @@ Un piccolo blocco di legno di massa di 2 kg viene abbassato da un'altezza $h = 4
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -1659,6 +1698,7 @@ Se il livello di intensità di una determinata fonte sonora è aumentato di 10 d
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -1709,6 +1749,7 @@ Due pietre di massa uguale vengono gettate in verticale contemporaneamente dal b
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -1749,6 +1790,7 @@ Un corvo sta seduto su una linea elettrica standard. Il corvo non è influenzato
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -1769,7 +1811,7 @@ Standing waves have been produced in a 51 cm long, open end organ pipe with just
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
 **Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
@@ -1787,8 +1829,9 @@ Le onde in piedi sono state prodotte in un tubo di organo di 51 cm di lunghezza,
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -1829,6 +1872,7 @@ Per l'interfaccia aria-viaio se l'angolo di polarizzazione di Brewster è $\thet
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -1869,6 +1913,7 @@ Un gas in equilibrio raggiunge uno stato di equipartizione, in cui ogni grado at
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -1909,6 +1954,7 @@ La formazione degli elementi di picco di ferro $^{56}_{26}$Fe, $^{56}_{28}$Ni e 
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Star (object)|Star]], [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -1921,10 +1967,10 @@ La formazione degli elementi di picco di ferro $^{56}_{26}$Fe, $^{56}_{28}$Ni e 
 
 The Seebeck coefficient of a material characterizes the voltage built up when a small temperature gradient is set up across it. It is defined by the relation $S = dV/dT$. Only the relative Seebeck coefficients of materials may be determined since, connecting a voltmeter introduces other voltages. The relative Seebeck coefficients of some elemental materials in $\mu\text{V/K}$ are:
 
-- **A.** Aluminium: 3.5
-- **B.** Carbon: 3
-- **C.** Sodium: $-5$
-- **D.** Platinum: 0
+(A) Aluminium: 3.5
+(B) Carbon: 3
+(C) Sodium: $-5$
+(D) Platinum: 0
 
 The absolute Seebeck coefficient of Platinum is $-5\,\mu\text{V/K}$ at room temperature. The combination of two metals which will give maximum voltage difference when used to make a thermocouple is
 
@@ -1946,10 +1992,10 @@ The absolute Seebeck coefficient of Platinum is $-5\,\mu\text{V/K}$ at room temp
 
 Il coefficiente Seebeck di un materiale caratterizza la tensione generata quando un piccolo gradiente di temperatura viene impostato su di esso. È definito con la relazione $S = dV/dT$. Solo i coefficienti relativi di Seebeck dei materiali possono essere determinati poiché, collegando un voltmeter, si introducono altre tensioni. I coefficienti relativi di Seebeck di alcuni materiali elementari in $\mu\text{V/K}$ sono:
 
-- **A.** Aluminio: 3,5
-- **B.** Carbonio: 3
-- **C.** Sodio: $-5$
-- **D.** Platino: 0
+(A) Aluminio: 3,5
+(B) Carbonio: 3
+(C) Sodio: $-5$
+(D) Platino: 0
 
 Il coefficiente di Seebeck assoluto del platino è $-5\,\mu\text{V/K}$ a temperatura ambiente. La combinazione di due metalli che, quando utilizzati per la realizzazione di un termopare, danno la differenza massima di tensione è
 
@@ -1963,6 +2009,7 @@ Il coefficiente di Seebeck assoluto del platino è $-5\,\mu\text{V/K}$ a tempera
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -2003,6 +2050,7 @@ La potenza media ricevuta per unità di area appena fuori dall'atmosfera terrest
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Star (object)|Star]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -2043,6 +2091,7 @@ Considerate la radiazione elettromagnetica emessa da due stelle. La stella più 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **a, b, c, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -2083,6 +2132,7 @@ A causa della precessione dell'asse di rotazione della Terra
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **a, c, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -2123,6 +2173,7 @@ Un pianeta orbita intorno al Sole a una distanza di 4.0 AU dal Sole. La velocit�
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **b, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -2163,6 +2214,7 @@ Il periodo di rotazione di una luna sferica intorno al suo asse è uguale al suo
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Satellite (object)|Satellite]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **a, b** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -2211,6 +2263,7 @@ sono/sono
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **a, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -2251,6 +2304,7 @@ Considerate l'equazione differenziale $x\dfrac{dy}{dx} - 3y = x^3$. Qual è/sono
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **a, b, c** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -2291,6 +2345,7 @@ Considerare il LPP (Problema di programmazione lineare) $\text{Max } Z = x + y$ 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **a, b, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -2331,6 +2386,7 @@ Per i vettori $\mathbf{A}$, $\mathbf{B}$ e $\mathbf{C}$ nello spazio tridimensio
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -2371,6 +2427,7 @@ Un satellite artificiale si muove in un'orbita attorno alla Terra con un periodo
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Satellite (object)|Satellite]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **b, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -2411,6 +2468,7 @@ Una particella di massa $m$ si muove sotto l'influenza di una forza centrale; la
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **a, c, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -2451,6 +2509,7 @@ Quando un poori crude (pasto di grano a rulli fino a rulli sottili) viene inseri
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **a, b, c, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 
 
@@ -2491,4 +2550,5 @@ Due sfere di conduttore $A$ e $B$ con carica $+Q$ su ciascuna, sono posizionate 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Conducting Sphere (object)|Conducting Sphere]], [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1bqkl5C-O8l9S9EP5M0LN2S3VZXETLmyo/view)
+**Risposta:** **a, b** · [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/144ipbW9ybFugC2Rzy7KQntJCuECgF7pC/view)

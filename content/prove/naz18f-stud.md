@@ -64,44 +64,7 @@ Codice Studente: TEO
 
 <div class="qlang-split" data-lang="en"></div>
 
-P1
-Cuneo
-1
-The force of the cune on a piston
-Fc =
-Fc =
-[Expression]
-[Number value]
-2
-Compression of the springs, lowering of the conifer
-$\Delta x$ =
-$\Delta x$ =
-yc =
-yc =
-[Expression]
-[Number value]
-3
-Forces on release on the piston. Wedge: Fc; Spring: Fm; Guide: Fg
-Fc =
-Fc =
-Fm =
-Fm =
-Fg =
-Fg =
-[Expression]
-[Number value]
-4
-The following conditions shall apply:
-A =
-A =
-T =
-T =
-Vmax =
-Vmax =
-[Expression]
-[Number value]
-Theoretical national competition: 13.04.2018
-Student Code: TEO
+P1 Wedge 1 Wedge force on a piston Fc = Fc = [Expression] [Numerical value] 2 Spring compression, wedge depression $\Delta x$ = $\Delta x$ = yc = yc = [Expression] [Numerical value] 3 Forces on the piston at release. Wedge: Fc; Spring: Fm; Guide: Fg Fc = Fc = Fm = Fm = Fg = Fg = [Expression] [Numerical value] 4 Wedge oscillations A = A = T = T = vmax = vmax = [Expression] [Numerical value] PHYSICS OLYMPIAD – National Theoretical Competition: 13.04.2018 Student Code: TEO
 
 **Topic:** [[Newtonian Mechanics]], [[Oscillations & Waves]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Hooke's Law (metodo)|Hooke's Law]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
@@ -148,25 +111,7 @@ Codice Studente: TEO
 
 <div class="qlang-split" data-lang="en"></div>
 
-P2 Thermodynamic transformation
-1
-Pressure of the pC
-pC =
-2
-Cycle yield by k
-$\eta$ =
-3
-The specific value of k
-k =
-4
-The entropy
-Smin
-in
-Smax
-in
-$\Delta S$ =
-Theoretical national competition: 13.04.2018
-Student Code: TEO
+P2 Thermodynamic transformation 1 Pressure pC pC = 2 Cycle efficiency as a function of k $\eta$ = 3 Particular value of k k = 4 Entropy Smin to Smax in $\Delta S$ = PHYSICS OLYMPIAD – National Theoretical Competition: 13.04.2018 Student Code: TEO
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[Ideal Gas Law (metodo)|Ideal Gas Law]]
@@ -227,39 +172,7 @@ Codice Studente: TEO
 
 <div class="qlang-split" data-lang="en"></div>
 
-P3 Doppler expansion
-1
-The value of the product shall be the value of the product. of vx
-vx,qm =
-vx,qm =
-[Expression]
-[Number value]
-2
-The distribution of vx uniformly (mod. (simplified)
-hu =
-3
-The width of the range in vx (mod. (simplified)
-$\Delta vx$ =
-$\Delta vx$ =
-[Expression]
-[Number value]
-4
-The length of the interval in lambda (mod. (simplified)
-$\Delta\lambda$ =
-$\Delta\lambda$ =
-[Expression]
-[Number value]
-5
-Function of radiation distribution
-$I(\lambda$) =
-6
-Length of the interval in lambda
-$\Delta\lambda'$ =
-$\Delta\lambda'$ =
-[Expression]
-[Number value]
-Theoretical national competition: 13.04.2018
-Student Code: TEO
+P3 Doppler broadening 1 RMS value of vx vx,qm = vx,qm = [Expression] [Numerical value] 2 Uniform distribution of vx (simplified model) hu = 3 Width of the interval in vx (simplified model) $\Delta vx$ = $\Delta vx$ = [Expression] [Numerical value] 4 Width of the interval in lambda (simplified model) $\Delta\lambda$ = $\Delta\lambda$ = [Expression] [Numerical value] 5 Radiation distribution function $I(\lambda$) = 6 Width of the interval in lambda $\Delta\lambda'$ = $\Delta\lambda'$ = [Expression] [Numerical value] PHYSICS OLYMPIAD – National Theoretical Competition: 13.04.2018 Student Code: TEO
 
 **Topic:** [[Kinetic Theory]], [[Oscillations & Waves]], [[Special Relativity]]
 **Metodi:** [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]], [[Statistical Averaging (metodo)|Statistical Averaging]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
@@ -305,24 +218,7 @@ UJ =
 
 <div class="qlang-split" data-lang="en"></div>
 
-P4 Triangular spindle
-1
-Induced current with guided spiral
-i(t) =
-2
-Work of the applied force
-L =
-3
-Joule effect
-UJ =
-4
-The speed of the non-negative spindle
-5
-Verification of the equation of motion (according to the principle of dynamics)
-6
-Critical initial speed and Joule effect
-v0
-UJ =
+P4 Triangular loop 1 Induced current with guided loop i(t) = 2 Work of the applied force L = 3 Joule effect UJ = 4 Non-negative speed of the loop 5 Verification of the equation of motion (second law of dynamics) 6 Critical initial speed and Joule effect v0 UJ =
 
 **Topic:** [[Electromagnetic Induction]], [[Conservation of Energy]], [[Newtonian Mechanics]]
 **Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Lenz's Law (metodo)|Lenz's Law]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]

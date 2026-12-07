@@ -5,8 +5,6 @@ concept_id: method_energy_conservation_method
 tags:
   - graph/method
 ---
-<img class="concept-icon" src="../static/concept-icons/energy-conservation-method-metodo.svg" alt="" loading="lazy">
-
 
 
 *Method* — **1894** problemi/quesiti.

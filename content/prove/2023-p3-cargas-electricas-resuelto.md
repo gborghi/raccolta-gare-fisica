@@ -10,6 +10,7 @@ pdf: gare di altri paesi/Spagna/Jaen/2023 P3-Cargas electricas resuelto.pdf
 cluster: Termodinamica
 n_problemi: '1'
 tags:
+  - topic/electrostatics
   - kg/prova
   - anno/2023
   - paese/Spagna

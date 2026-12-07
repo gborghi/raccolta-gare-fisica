@@ -52,28 +52,28 @@ Con una buona approssimazione, la radiazione che si riceve da una stella è una 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Sistemi stellari binari — Fotometria**
+Binary Star Systems — Photometry
 
-Two stars orbiting their center of mass form a binary star system. Almost half of the stars in our galaxy are binary star systems. From Earth, it's not easy to recognize the binary nature of these systems because the distance between the two stars is much smaller than their distance from us and so you can't solve the two stars with telescopes. So we have to use photometric or spectrometric techniques to observe changes in the intensity or spectrum of a certain star to determine whether or not it's a binary system.
+Two stars orbiting their center of mass form a binary star system. Nearly half of the stars in our galaxy are binary star systems. From Earth, it is not easy to recognize the binary nature of these systems because the distance between the two stars is much smaller than their distance from us, and therefore the two stars cannot be resolved with telescopes. Therefore, we must use photometric or spectrometric techniques to observe variations in the intensity or spectrum of a given star in order to determine whether it is a binary system or not.
 
-**Fotometria di stelle binarie**
+Photometry of Binary Stars
 
-If we are exactly in the plane of motion of the two stars then at certain moments one star will obscure the other by passing them ahead and the intensity of the entire system, as detected from our point of view, will change over time. These binary systems are called *eclithic binaries*.
+If we are exactly in the plane of motion of the two stars, then at certain times one star will occult the other as it passes in front of it, and the intensity of the entire system, as measured from our observation point, will change over time. These binary systems are called *ecliptic binaries*.
 
-Suppose that the two stars are moving in circular orbits around the center of mass of the system with constant angular velocity $\omega$, and that we are exactly in the plane of motion of the binary system. Also assume that the surface temperatures of the stars are $T_1$ and $T_2$, and the corresponding rays are $R_1$ and $R_2$ respectively.
+Assume that the two stars move in circular orbits around the center of mass of the system with a constant angular velocity $\omega$, and that we are exactly in the orbital plane of the binary system. Also assume that the surface temperatures of the stars are $T_1$ and $T_2$, and that the corresponding radii are $R_1$ and $R_2$, respectively.
 
-The total intensity of light measured by the Earth is shown as a function of time in Figure 1. Accurate measurements show that the light intensities from the stars corresponding to the minimum are 90% and 63% of the maximum intensity $I_0$, which comes from both stars, respectively. The vertical axis of the diagram in Figure 1 shows the $I/I_0$ ratio and the horizontal axis shows the time in days.
+The total intensity of the light measured from Earth is shown as a function of time in Figure 1. Accurate measurements show that the light intensities from the stars that correspond to the minima are, respectively, 90% and 63% of the maximum intensity $I_0$, which comes from both stars. On the vertical axis of the diagram in Figure 1, the ratio $I/I_0$ is plotted, and on the horizontal axis, time is indicated in days.
 
-> **Figure 1.** Lintensity received by the binary star system depending on the time. The vertical axis shall indicate the ratio $I/I_0$. Time is given in days.
+**Figure 1.** The intensity received by the binary star system as a function of time. The vertical axis indicates the ratio $I/I_0$. Time is given in days.
 
-**1.1** Trova il periodo $T$ del moto orbitale. Give the answer in seconds with two significant digits. What is the angular frequency $\omega$ of the system, measured in rad/s? *(0.8 punti)*
+**1.1** Find the period $T$ of the orbital motion. Give the answer in seconds with two significant figures. What is the angular frequency $\omega$ of the system, measured in rad/s? *(0.8 points)*
 
-With a good approximation, the radiation you receive from a star is a uniform black-body radiation that could come from a flat disk with a radius equal to that of the star. Therefore, the received intensity is proportional to $\sigma T^4 \cdot A$, where $A = \pi R^2$ is the disk area and $T$ the surface temperature of the star.
+To a good approximation, the radiation received from a star is uniform blackbody radiation that could come from a flat disk with a radius equal to that of the star. Therefore, the received intensity is proportional to $\sigma T^4 \cdot A$, where $A = \pi R^2$ is the area of the disk and $T$ is the surface temperature of the star.
 
-**1.2** Using Figure 1 find the ratios $R_1/R_2$ and $T_1/T_2$. *(1.6 punti)*
+**1.2** Using Figure 1, find the ratios $R_1/R_2$ and $T_1/T_2$. *(1.6 points)*
 
 <!--fig:start-->
-**p.1**  Curve of light: relative intensity over time
+**p.1** — Light curve: relative intensity over time
 ![[_attachments/Pink_it/Pink_it_p1_f1.png]]
 <!--fig:end-->
 
@@ -136,39 +136,39 @@ Nella Tabella 1 ci sono le lunghezze d’onda misurate per questa riga nella luc
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Spettrometria di sistemi binari**
+Spectrometry of Binary Systems
 
-In this section, we're going to calculate the astronomical properties of a binary star using experimental spectrometric data from the binary system. Atoms absorb, or emit, radiation at certain characteristic wavelengths. As a result, the observed spectrum of a star contains absorption lines due to the atoms found in the star's atmosphere.
+In this section, we will calculate the astronomical properties of a binary star using experimental spectromic data for the binary system. Atoms absorb or emit radiation at certain characteristic wavelengths. Consequently, the observed spectrum of a star contains absorption lines due to the atoms present in the stellar atmosphere.
 
-Sodium has a characteristic yellow spectral line (line D1) with a wavelength of $\lambda_0 = 5895.9\ \text{Å}$ ($10\ \text{Å} = 1\ \text{nm}$).
+Sodium has a characteristic yellow spectral line (D1 line) with a wavelength of $\lambda_0 = 5895.9\ \text{Å}$ ($10\ \text{Å} = 1\ \text{nm}$).
 
-Let us examine the absorption spectrum of sodium at this wavelength for the binary system described in the previous section. The light spectrum we get from the binary star is shifted by the Doppler effect because the stars are moving relative to us. Each star has a different velocity, so the absorbed wavelength will appear to be shifted by a different amount for each star.
+Let us examine the atomic sodium absorption spectrum at this wavelength for the binary system described in the previous section. The light spectrum we receive from the binary star is Doppler-shifted because the stars are moving relative to us. Each star has a different velocity; consequently, the absorbed wavelength will appear shifted by a different amount for each star.
 
-Very accurate wavelength measurements are needed to observe Doppler displacement because the speed of stars is much less than that of light. The center of mass velocity of the binary system we're considering in this problem is much less than the orbital velocities of the stars. For this reason all Doppler shifts can be attributed to the orbital velocity of the stars.
+Very precise wavelength measurements are required to observe the Doppler shift because the speeds of the stars are much lower than the speed of light. The velocity of the center of mass of the binary system we are considering in this problem is much lower than the orbital velocities of the stars. For this reason, all Doppler shifts can be attributed to the orbital velocity of the stars.
 
-In Table 1 we have the wavelengths measured for this line in the light from the two stars in the binary system that we observed.
+Table 1 contains the wavelengths measured for this line in the light from the two stars in the binary system we observed.
 
-**Table 1:** Absorption spectrum for Sodium line D1 of the two stars of the observed binary system.
+**Table 1:** Absorption spectrum for the sodium D1 line of the two stars in the observed binary system.
 
-| $t$ (giorni) | 0.3 | 0.6 | 0.9 | 1.2 | 1.5 | 1.8 | 2.1 | 2.4 |
+| $t$ (days) | 0.3 | 0.6 | 0.9 | 1.2 | 1.5 | 1.8 | 2.1 | 2.4 |
 |---|---|---|---|---|---|---|---|---|
 | $\lambda_1$ (Å) | 5897.5 | 5897.7 | 5897.2 | 5896.2 | 5895.1 | 5894.3 | 5894.1 | 5894.6 |
 | $\lambda_2$ (Å) | 5893.1 | 5892.8 | 5893.7 | 5896.2 | 5897.3 | 5898.7 | 5899.0 | 5898.1 |
 
-| $t$ (giorni) | 2.7 | 3.0 | 3.3 | 3.6 | 3.9 | 4.2 | 4.5 | 4.8 |
+| $t$ (days) | 2.7 | 3.0 | 3.3 | 3.6 | 3.9 | 4.2 | 4.5 | 4.8 |
 |---|---|---|---|---|---|---|---|---|
 | $\lambda_1$ (Å) | 5895.6 | 5896.7 | 5897.3 | 5897.7 | 5897.2 | 5896.2 | 5895.0 | 5894.3 |
 | $\lambda_2$ (Å) | 5896.4 | 5894.5 | 5893.1 | 5892.8 | 5893.7 | 5896.2 | 5897.4 | 5898.7 |
 
-*(Note: the table values do not need to be graphed.)*
+*(Note: there is no need to plot the values from the table on a graph.)*
 
-**2.1** The orbital velocities of each star are $v_1$ and $v_2$. Find $v_1$ and $v_2$. The speed of light is $c = 3 \times 10^8\ \text{m/s}$. He ignores all the relativistic effects. *(1.8 punti)*
+**2.1** Let $v_1$ and $v_2$ be the orbital velocities of each star. Find $v_1$ and $v_2$. The speed of light is $c = 3 \times 10^8\ \text{m/s}$. Ignore all relativistic effects. *(1.8 points)*
 
-**2.2** Trova il rapporto fra le masse delle due stelle $m_1/m_2$. *(0.7 punti)*
+**2.2** Find the ratio of the masses of the two stars $m_1/m_2$. *(0.7 points)*
 
-**2.3** Siano $r_1$ e $r_2$ le distanze di ciascuna stella dal centro di massa del sistema: trova $r_1$ e $r_2$. *(0.8 punti)*
+**2.3** Let $r_1$ and $r_2$ be the distances of each star from the center of mass of the system: find $r_1$ and $r_2$. *(0.8 points)*
 
-**2.4** Whether $d$ is the distance between the two stars: find $d$. *(0.2 punti)*
+**2.4** Let $d$ be the distance between the two stars: find $d$. *(0.2 points)*
 
 **Topic:** [[Astrophysics]], [[Oscillations & Waves]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
@@ -201,13 +201,18 @@ La sola forza che agisce fra le due stelle è quella gravitazionale.
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Stellar Masses**
+Masses of Stars
 
 The only force acting between the two stars is the gravitational force.
 
-**3.1** Find the masses $m_1$ and $m_2$ of each star, to one significant digit. The universal gravitational constant is: $G = 6.67 \times 10^{-11}\ \text{N m}^2\ \text{kg}^{-2}$. *(1.2 points)*
+**3.1** Find the masses $m_1$ and $m_2$ of each star to one significant figure. The universal gravitational constant is: $G = 6.67 \times 10^{-11}\ \text{N m}^2\ \text{kg}^{-2}$. *(1.2 points)*
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/11uMKEZU6K1Yeqm8YKpgpHu3VIK2rozij/view)
+**Topic:** [[Astrophysics]], [[Gravitation]]
+**Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Star (object)|Star]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/16NDtMELuaWrOYzMH86XZWRIfheeb7Cul/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/11uMKEZU6K1Yeqm8YKpgpHu3VIK2rozij/view)
 
 
 
@@ -252,29 +257,34 @@ dove $M_\odot$ è la massa solare e $L_\odot$ è la luminosità solare. Questa r
 
 <div class="qlang-split" data-lang="en"></div>
 
-**General characteristics of stars**
+**General Characteristics of Stars**
 
-Stars mostly generate energy through the same mechanism; for this reason, there exists an empirical relationship between their mass $M$ and their luminosity $L$, which is the total radiant power of the star. This relationship can be written in the form
+Stars mostly generate energy through the same mechanism; for this reason, there is an empirical relationship between their mass $M$ and their luminosity $L$, which is the star's total radiant power. This relationship can be written in the form
 
 $$\frac{L}{L_\odot} = \left(\frac{M}{M_\odot}\right)^\alpha$$
 
-where $M_\odot$ is solar mass and $L_\odot$ is solar luminosity. This relationship is shown in the graph of Figure 2, plotted on a bi-logarithmic scale.
+where $M_\odot$ is the solar mass and $L_\odot$ is the solar luminosity. This relationship is shown in the graph in Figure 2 on a log-log scale.
 
-> **Figure 2.** The luminosity of a star varies as a power of its mass. The graph is plotted on a bi-logarithmic scale. The star-shaped symbol represents the Sun, which has a mass of $M_\odot = 2 \times 10^{30}\ \text{kg}$ and a luminosity of $L_\odot = 3.83 \times 10^{26}\ \text{W}$.
+**Figure 2.** The luminosity of a star varies according to a power of its mass. The graph is on a double-logarithmic scale. The star-shaped symbol represents the Sun, which has a mass of $M_\odot = 2 \times 10^{30}\ \text{kg}$ and a luminosity of $L_\odot = 3.83 \times 10^{26}\ \text{W}$.
 
 **4.1** Find $\alpha$ with one significant figure. *(0.6 points)*
 
-**4.2** Let $L_1$ and $L_2$ be the luminosities of the two stars in the binary system studied in previous sections: find $L_1$ and $L_2$. *(0.6 points)*
+**4.2** Let $L_1$ and $L_2$ be the luminosities of the stars in the binary system studied in the preceding sections: find $L_1$ and $L_2$. *(0.6 points)*
 
-**4.3** At what distance $D$ from us is this stellar system located? Express the result in light-years. To determine the distance, you may use data from Figure 1. A light-year is the distance that light travels in one year. *(0.9 points)*
+**4.3** How far $D$ from us is this star system located? Express the result in light-years. To find the distance, you can use the data in Figure 1. A light-year is the distance that light travels in one year. *(0.9 points)*
 
-**4.4** From our observational point, what is the maximum angular separation $\theta$ between the two stars? *(0.4 points)*
+**4.4** From our point of observation, what is the maximum angular distance $\theta$ between the two stars? *(0.4 points)*
 
-**4.5** What is the minimum aperture size $D_{\min}$ of an optical telescope required to resolve the images of these two stars? *(0.4 points)*
+**4.5** What is the minimum aperture $D_{\min}$ of an optical telescope needed to resolve the images of these two stars? *(0.4 points)*
 
 <!--fig:start-->
 **p.3** — Mass-luminosity relation on a bi-logarithmic scale
 ![[_attachments/Pink_it/Pink_it_p3_f2.png]]
 <!--fig:end-->
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/11uMKEZU6K1Yeqm8YKpgpHu3VIK2rozij/view)
+**Topic:** [[Astrophysics]], [[Geometric Optics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Graph Linearization (metodo)|Graph Linearization]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Star (object)|Star]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/16NDtMELuaWrOYzMH86XZWRIfheeb7Cul/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/11uMKEZU6K1Yeqm8YKpgpHu3VIK2rozij/view)

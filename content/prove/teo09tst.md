@@ -66,48 +66,49 @@ In astronomia si chiama **albedo** di un corpo opaco (pianeta, satellite, astero
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Galileo's Moon** — 75 points
+**Galileo's Moon** — 75 Points
 
-On the first day of the *Dialogue Concerning the Two Chief World Systems*, Galileo argues against the idea that the surface of the Moon is reflective (smooth) like a mirror, stating that in that case the Moon would have to appear dark and not bright. Salviati says:
+On the first day of the *Dialogue Concerning the Two Chief World Systems*, Galileo opposes the idea that the surface of the Moon is reflective (polished) like a mirror, asserting that in that case the Moon should appear dark rather than bright. Salviati says:
 
-> The Moon is surely similar to the Earth in shape, which is undoubtedly spherical, as necessarily follows from its disk being seen as perfectly circular. [...] Secondly, it is, like the Earth, in itself dark and opaque, by which opacity it is suited to receive and reflect back the light of the Sun, which, if it were not so, it could not do.
->
-> [...]
->
-> We are asking, Signor Simplicio, whether in order to produce a reflection of light similar to that which comes to us from the Moon, it is necessary that the surface from which the reflection comes be as smooth and polished as that of a mirror, or whether a surface that is not smooth and polished, but rough and poorly cleaned, is more suitable. Now, when two reflections come to us, one brighter and the other less so, from two opposite surfaces, I ask you, which of the two surfaces do you believe would appear to our eyes brighter and which darker...
+> Just as the Moon is certainly conformed to the Earth in the figure—a figure that is undoubtedly spherical, as must necessarily be concluded from the fact that its disc appears perfectly circular—[...] Secondly, like the Earth, it is in itself dark and opaque; by virtue of this opacity it is capable of receiving and reflecting the light of the Sun—something it could not do if it were not such. > > [...] > > We are asking, Mr. Simplicio, whether, in order to produce a reflection of light similar to that which comes to us from the Moon, it is necessary for the surface from which the reflection comes to be as polished and smooth as a mirror, or whether a surface that is neither polished nor smooth but rough and poorly cleaned is more suitable. Now, if two reflections—one brighter and the other less so—were to come to us from two opposite surfaces, I ask you: which of the two surfaces do you think would appear to our eyes brighter and which darker...
 
-Suppose therefore that the surface of the Moon is perfectly spherical in shape and reflecting like a mirror; suppose that at full moon — that is, when the Sun, Earth and Moon are approximately aligned in this order — looking at the Moon one would see the virtual image of the Sun, produced by a spherical mirror.
+Let it therefore be assumed that the surface of the Moon is perfectly spherical and reflective like a mirror; let it also be assumed that this is at full moon—that is, when the Sun, the Earth, and the Moon are approximately aligned in this order—and that, when looking at the Moon, one would see the virtual image of the Sun produced by a spherical mirror.
 
-**1.** What would be, in this situation, the angular diameter of the (virtual) image of the Sun produced by the Moon, for a terrestrial observer?
+**1.** In this situation, what would be the angular diameter of the Moon-produced (virtual) image of the Sun, as seen by an observer on Earth?
 
-**2.** Estimating what portion of the lunar surface would appear luminous, seen from Earth at the moment of full moon, how would a terrestrial observer see the Moon?
+**2.** Assuming that a portion of the lunar surface would appear bright when viewed from Earth at the time of the full moon, what would the Moon look like to an observer on Earth?
 
-The scale of stellar magnitudes — historically linked to the first classification made by Ptolemy — is a logarithmic function of the luminous flux collected by the detector; more precisely:
+The stellar magnitude scale—historically linked to the first classification made by Ptolemy—is a logarithmic function of the luminous flux collected by the detector; more precisely:
 
 $$m(\Phi) = m_0 - 2{,}5 \log_{10}(\Phi / \Phi_0)$$
 
-where $m_0$ is the reference magnitude of a star whose luminous flux is $\Phi_0$; note that the more luminous an object is, the smaller the magnitude it can assume, therefore also negative values; note also that the difference between the magnitudes of two objects is linked to the inverse ratio of their respective luminous fluxes. Thus while Vega ($\alpha$ Lyrae) has magnitude about 0, the brightest star after the Sun (Sirius, $\alpha$ Canis minoris) has magnitude $-1{,}45$, Venus can reach magnitude $-4{,}9$ and the Sun has magnitude (integrated*) $-26{,}74$.
+where $m_0$ is the reference magnitude of a star whose luminous flux is $\Phi_0$; note that the brighter an object is, the lower the magnitude it can have—hence negative values as well; also note that the difference between the magnitudes of two objects is related to the inverse ratio of their respective luminous fluxes. Thus, while Vega ($\alpha$ Lyrae) has a magnitude of about 0, the brightest star after the Sun (Sirius, $\alpha$ Canis minoris) has a magnitude of $-1{,}45$, Venus can reach a magnitude of $-4{,}9$, and the Sun has an integrated* magnitude of $-26{,}74$.
 
-**3.** Calculate the integrated magnitude of the Moon, again under the assumption that its surface were perfectly spherical and reflecting, treating the virtual image of the Sun as a source that emits the same amount of light in every direction (that is, isotropic).
+**3.** Calculate the integrated magnitude of the Moon, still assuming that its surface were perfectly spherical and reflective, treating the virtual image of the Sun as a source that emits the same amount of light in every direction (i.e., isotropically).
 
-In reality the integrated magnitude of the Moon is greater than that found above because the light is partly absorbed. In the case of the Moon, one must also keep in mind that the surface does not diffuse sunlight uniformly (isotropically), so that at full moon the surface appears about 6 times brighter than average.
+In reality, the integrated magnitude of the Moon is greater than the one found above because some of the light is absorbed. In the case of the Moon, it must also be borne in mind that the surface does not diffuse sunlight uniformly (isotropically), so at full moon the surface appears about 6 times brighter than average.
 
-In astronomy, the **albedo** of an opaque body (planet, satellite, asteroid...) is the fraction of incident light that is not absorbed by the surface. If moreover the absorption in the visible is independent of wavelength, as roughly happens for the Moon, a surface illuminated by the Sun appears white when its albedo is equal to one, of light, medium, dark gray color as the albedo decreases, down to black when the albedo is equal to zero.
+In astronomy, the **albedo** of an opaque body (planet, satellite, asteroid, etc.) is defined as the fraction of incident light that is not absorbed by the surface. If, moreover, absorption in the visible range is independent of wavelength—as is roughly the case for the Moon—then a surface illuminated by the Sun appears white when its albedo equals one, light gray, medium gray, or dark gray as the albedo decreases, and black when the albedo is zero.
 
-**4.** Under the said assumptions, knowing that the integrated magnitude of the Moon at full moon is equal to $-12{,}7$, estimate its albedo and say what color the lunar surface is.
+**4.** Under the aforementioned assumptions, given that the integrated magnitude of the Moon at full moon is equal to $-12{,}7$, estimate its albedo and state what color the lunar surface is.
 
-**Data:** Earth-Moon distance $D = 384\,000\ \text{km}$, equal to about $1/400$ of the Earth-Sun distance; apparent angular diameter of the Sun and of the Moon seen from Earth (they are approximately equal): $\Delta\theta_0 \approx 0{,}52°$.
+**Data:** Earth-Moon distance $D = 384\,000\ \text{km}$, equal to about $1/400$ of the Earth-Sun distance; apparent angular diameter of the Sun and the Moon as seen from Earth (they are roughly equal): $\Delta\theta_0 \approx 0{,}52°$.
 
 ---
 
-*For extended sources the integrated magnitude is the one that a point source emitting the same amount of light would have.*
+For extended sources, the integrated magnitude is the magnitude that a point source emitting the same amount of light would have.
 
 <!--fig:start-->
-**p.1** — Historical engraving of the lunar surface by Galileo
+**p.1** — Galileo's historic incision on the lunar surface
 ![[_attachments/Teo09tst/Teo09tst_p1_f1.png]]
 <!--fig:end-->
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1KYrLQCYFAmoEljGQ_b1iwf5PJpPGiwO1/view)
+**Topic:** [[Geometric Optics]], [[Astrophysics]], [[Order-of-Magnitude Estimation]]
+**Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Ray Tracing (metodo)|Ray Tracing]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]]
+**Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Mirror (object)|Mirror]], [[Star (object)|Star]], [[Planet (object)|Planet]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1dxa_ZjrO6dt4s1JxAjGDq91Z_dKADE_K/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1KYrLQCYFAmoEljGQ_b1iwf5PJpPGiwO1/view)
 
 
 
@@ -155,33 +156,33 @@ Un osservatore — accertatosi di non correre rischi (*) — vuole esaminare la 
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following table shows the results of the tests:
+**Colored Bands** — 50 Points
 
-A perfectly collimated beam of light with a diameter of $1{,}00\ \text{mm}$ hits a flat plate of glass of $t = 100\ \text{mm}$ thickness at an angle of incidence of $i = 50{,}00°$ from the air, and undergoes refraction whereby it propagates into the glass at an angle of refraction $r$. The refractive index $n$ of the glass depends on the wavelength $\lambda$ of the radiation in the vacuum according to the report:
+A perfectly collimated light beam with a diameter of $1{,}00\ \text{mm}$ strikes a flat glass plate of thickness $t = 100\ \text{mm}$ from air at an angle of incidence $i = 50{,}00°$, and undergoes refraction such that it propagates within the glass at a refraction angle of $r$. The refractive index $n$ of the glass depends on the wavelength $\lambda$ of the radiation in vacuum according to the relation:
 
 $$n = a + \frac{b}{\lambda^2}$$
 
-where $a$ and $b$ are constants. The refractive index of air can be set to 1.
+where $a$ and $b$ are constants. The refractive index of air can be taken as 1.
 
-If the beam of light comes from a wavelength argon laser in the vacuum $546{,}1\ \text{nm}$, the refractive index of the glass is $1{,}480$, whereas using a wavelength semiconductor laser in the vacuum $689{,}4\ \text{nm}$, the refractive index of the glass is $1{,}452$.
+If the light beam comes from an argon laser with a vacuum wavelength of $546{,}1\ \text{nm}$, it is observed that the refractive index of the glass is $1{,}480$, whereas when a semiconductor laser with a vacuum wavelength of $689{,}4\ \text{nm}$ is used, the refractive index of the glass is $1{,}452$.
 
-In the case of argon lasers, calculate the wavelength, propagation rate and frequency of the radiation in the glass.
+**1.** In the case of the argon laser, calculate the wavelength, the propagation speed, and the frequency of the radiation in glass.
 
-A white beam of light with the same geometric characteristics but wavelength in the vacuum between $400$ and $750\ \text{nm}$ is then used instead of the lasers. The radiation then scatters, and after passing through the thickness of the plate emerges into an elongated shape area.
+Then, instead of lasers, a beam of white light is used; it has the same geometric characteristics but a vacuum wavelength between $400$ and $750\ \text{nm}$. The radiation then undergoes dispersion, and after passing through the thickness of the plate, it emerges in an elongated area.
 
-Find the refractive index of the glass at both ends, red and violet, of the white radiation.
+**2.** Find the refractive index of the glass at the two extremes—red and violet—of white radiation.
 
-**3.** Calculate the distance between the centre points where  after the sheet  red and violet light emerge; what is the maximum size of the elongated area that receives light on the back surface of the sheet?
+**3.** Calculate the distance between the central points at which, after the plate, the red and violet light emerge; what is the maximum size of the elongated area that receives light on the rear surface of the glass plate?
 
-An observer  making sure that there is no risk (*)  wants to examine the propagation of light by placing the pupil of an eye exactly on the axis (a) of the beam reflected from the first surface; (b) of the beam transmitted by the plate; (c) of the beam that emerges from the plate from the same side of the source, after reflecting on the second surface of the plate.
+An observer—having made sure that no risks are involved (*)—wants to examine the propagation of light by placing the pupil of one eye exactly on (a) the axis of the beam reflected by the first surface; (b) the axis of the beam transmitted through the plate; (c) the axis of the beam that emerges from the plate on the same side as the source after having been reflected on the second surface of the plate.
 
-To say what the observer sees in each of the three cases.
+**4.** State what the observer sees in each of the three cases.
 
-In the same three cases, say whether, while always keeping the pupil of the eye at the exact centre of the beams, some variation in colour is observed depending on whether the pupil is adapted to low light (diameter about $6\ \text{mm}$) or to high light (diameter about $2\ \text{mm}$). The answers are justified in individual cases.
+**5.** In the same three cases, state whether, while always keeping the pupil of the eye exactly at the center of the beams, any colour variation is observed depending on whether the pupil is adapted to low light (diameter approximately $6\ \text{mm}$) or to bright light (diameter approximately $2\ \text{mm}$). Justify the answers in each individual case.
 
-**Number data:** for the speed of light in vacuum use the most accurate value: $c = 2{,}997 \times 10^8\ \text{m\,s}^{-1}$.
+**Numerical value:** For the speed of light in a vacuum, use the most accurate value: $c = 2{,}997 \times 10^8\ \text{m\,s}^{-1}$.
 
-Attention: Never look at the laser beam in this way, or the flash of a light.
+(*) WARNING: NEVER look at a laser beam (even that of a small pointer) or at the beam of an intense light in this way!
 
 **Topic:** [[Geometric Optics]], [[Wave Optics]], [[Oscillations & Waves]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]], [[Superposition Principle (metodo)|Superposition Principle]]
@@ -245,40 +246,36 @@ L'esperimento viene ripetuto (figura 3) eliminando la forza esterna e inclinando
 
 <div class="qlang-split" data-lang="en"></div>
 
-The ball flight of the ball
+**The Flight of the Ball** — 75 Points
 
-On a horizontal plane, a cart (shown in Figure 1) moves with negligible friction to the right, under the action of a constant horizontal force $\vec{F}$ of unknown shape. A vertical rack mounted on the cart is an electrocalamite that holds a steel ball. The mass of the wheels is negligible. The electrocamite can be remotely operated by a remote control. At a certain moment of the motorcycle, the remote control is operated and the ball is seen falling $x_0$ from the foot of the axle (see figure 2).
+On a horizontal plane, a cart (shown in Figure 1) moves to the right with negligible friction under the action of a constant horizontal force $\vec{F}$ of unknown magnitude. A vertical rod is mounted on the cart, and an electromagnet is mounted on the rod; the electromagnet supports a steel ball. The mass of the wheels is negligible. The electromagnet can be activated remotely using a snap-action remote control. At a certain instant during the motion, the remote control is activated, and the ball is observed to fall at a distance $x_0$ from the base of the rod (see Figure 2).
 
-The following information is provided:
-- distance between the ball and the cart (see Fig. 1): $h_0 = 25{,}0\ \text{m}$
-- weight of cart: $M = 200{,}0\ \text{g}$
-- ball mass: $m = 40{,}0\ \text{g}$
-- $x_0 = 10{,}0\ \text{m}$
+**Known data:** - distance between the ball and the cart (see Fig. 1): $h_0 = 25{,}0\ \text{m}$ - mass of the cart: $M = 200{,}0\ \text{g}$ - mass of the ball: $m = 40{,}0\ \text{g}$ - $x_0 = 10{,}0\ \text{m}$
 
-From these data determine the numerical value of the cart acceleration before (a) and after (a') the ball is released.
+**1.** From these data, determine the numerical value of the cart's acceleration before (a) and after (a') the ball is released.
 
-The cart speed at the time of release of the ball shall be $v_0 = 1{,}50\ \text{m\,s}^{-1}$.
+The speed of the cart at the moment the ball is released shall be $v_0 = 1{,}50\ \text{m\,s}^{-1}$.
 
-**2.** Knowing that the ball's impact on the cart is completely anelastic, and lasts $5\ \text{ms}$, determine the cart's speed at the end of the impact.
+**2.** Given that the collision of the ball with the cart is completely inelastic and lasts $5\ \text{ms}$, determine the velocity of the cart at the end of the collision.
 
-The experiment is repeated (Figure 3) by eliminating the external force and tilting the table at an angle $\alpha$ from the horizontal, such that the cart + ball system, due to gravity, feels a force $\vec{F}'$ parallel to the plane, of a modulus equal to the force $\vec{F}$. The release device drops the ball the moment the cart starts moving.
+The experiment is repeated (Figure 3) by eliminating the external force and tilting the table by an angle $\alpha$ relative to the horizontal, such that, due to gravity, the cart + ball system experiences a force $\vec{F}'$ parallel to the plane, with a magnitude equal to the force $\vec{F}$. The release mechanism lets the ball fall at the instant the cart begins to move.
 
-**3.** Say if  and possibly how  changes the point where the ball falls on the cart plane.
+**3.** State whether—and if so, how—the point at which the ball lands on the trolley's surface changes.
 
-**4.** Determine the cart speed immediately after impact with the ball, assuming that the impact is also $5\ \text{ms}$ strong.
+**4.** Determine the speed of the cart immediately after the impact with the ball, assuming that in this case too the collision lasts $5\ \text{ms}$.
 
 <!--fig:start-->
-**p.3**  F-strength horizontal plane rail
+**p.3** — Cart on a horizontal plane with force F
 ![[_attachments/Teo09tst/Teo09tst_p3_f2.png]]
 <!--fig:end-->
 
 <!--fig:start-->
- Carrello with a ball and dice, figure 2
+**p.3** — Cart with rod and ball, Figure 2
 ![[_attachments/Teo09tst/Teo09tst_p3_f3.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-The following table shows the following:
+**p.3** — Cart on an inclined plane, Figure 3
 ![[_attachments/Teo09tst/Teo09tst_p3_f4.png]]
 <!--fig:end-->
 

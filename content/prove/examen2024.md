@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2024 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/projectile,object/planet"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2024 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/projectile,object/planet,topic/gravitation,topic/conservation-of-energy,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -57,34 +57,17 @@ $G = 6{.}67 \cdot 10^{-11}\ \text{N}\,\text{m}^2\,\text{kg}^{-2}$.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 1: Campo gravitazionale (obbligo). Nel romanzo di Earth to the Moon di
-Giulio Verne del 1872, gli entusiasti membri del Gun Club intendono mandare un proiettile
-E' stato spedito sulla Luna usando un cannone gigante, chiamato Columbiad. Supponendo che entrambi
-Le stelle sono fisse nello spazio, che la nave viaggia in linea retta e disprezza il rasare
-con l'atmosfera, rispondi alle seguenti domande:
-a. Senza fare calcoli, disegna un diagramma di forze che rappresenta quelle che agiscono su
-la nave quando i) è più vicina alla Terra, e ii) la nave è molto vicina
-alla luna. Confronta le due situazioni.
-b. Sulla base di quanto precede, si può ragionare che ci sia un punto P tra la Terra e la Luna nel
-che la forza è zero e determina la distanza da quel punto al centro della Terra.
-c. Giustifica che, se Columbiad comunica abbastanza impulso al razzo da superare
-Se non si raggiunge il punto, allora raggiungerà la Luna.
-Terra.
-d. Se la nave ha una massa $10^3$ kg, qual è la minima energia meccanica che deve avere
-Per poter arrivare sulla Luna?
-e. Sapendo che il cannone più potente che esiste può sparare proiettili a velocità
-A circa 2000 m/s, discute la verosimilità dell'aspetto del romanzo.
-- Extra. Calcola quanto tempo ci vorrebbe per raggiungere la luna. Smettila di pensare che tu abbia
-una velocità costante pari alla media delle velocità sulla superficie di entrambi
-le stelle.
-Dati:
-$M_T = 5{.}97 \cdot 10^{24}$ kg: Massa della Terra.
-$M_L = 7{.}35 \cdot 10^{22}$ kg: Massa della Luna.
-$R_T = 6{.}37 \cdot 10^{6}$ m: Radio de la Tierra.
-$R_L = 1{.}74 \cdot 10^{6}$ m: Radio de la Luna.
-$d_{TL} = 384 \cdot 10^{6}$ m: Distanza dal centro
-dalla Terra al centro della Luna
-$G = 6{.}67 \cdot 10^{-11}\ \text{N}\,\text{m}^2\,\text{kg}^{-2}$.
+Problema 1: Campo gravitazionale (obbligatorio). Nel romanzo Dalla Terra alla Luna di Jules Verne del 1872, gli entusiasti membri del Gun Club intendono inviare un proiettile con equipaggio sulla Luna usando un cannone gigantesco, chiamato Columbiad. Supponendo che entrambi gli astri siano fissi nello spazio, che la nave viaggi in linea retta e trascurando l'attrito con l'atmosfera, risponda alle seguenti domande:
+a. Senza effettuare calcoli, tracciate un diagramma delle forze che rappresenti quelle che agiscono su
+la nave quando i) essa si trova più vicina alla Terra, e ii) la nave è molto prossima alla Luna. Confronti entrambe le situazioni.
+b. Basandosi su quanto precede, argomenti che esiste un punto P tra la Terra e la Luna nel
+Che la forza sia zero e determini la distanza di quel punto dal centro della Terra.
+c. Giustifichi che, se Columbiad comunica al razzo un impulso sufficiente a superare
+Da quel punto, allora arriverà sulla Luna, mentre, se non lo supera, tornerà sulla Terra.
+d. Se la nave ha una massa di $10^3$ kg, qual è l'energia meccanica minima che deve avere
+per poter raggiungere la Luna?
+e. Sapendo che il cannone più potente esistente può sparare proiettili con una velocità
+Pari a circa 2000 m/s, discuta la verosimiglianza dell'impostazione del romanzo. Extra. Stimi il tempo che impiegherebbe il razzo ad arrivare sulla Luna. Si supponga, a tal fine, che abbia una velocità costante pari alla media delle velocità sulla superficie di entrambi gli astri. Dati: $M_T = 5{.}97 \cdot 10^{24}$ kg: massa della Terra. $M_L = 7{.}35 \cdot 10^{22}$ kg: massa della Luna. $R_T = 6{.}37 \cdot 10^{6}$ m: raggio della Terra. $R_L = 1{.}74 \cdot 10^{6}$ m: raggio della Luna. $d_{TL} = 384 \cdot 10^{6}$ m: distanza dal centro della Terra al centro della Luna $G = 6{.}67 \cdot 10^{-11}\ \text{N}\,\text{m}^2\,\text{kg}^{-2}$.
 
 **Topic:** [[Gravitation]], [[Conservation of Energy]], [[Newtonian Mechanics]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -94,34 +77,17 @@ $G = 6{.}67 \cdot 10^{-11}\ \text{N}\,\text{m}^2\,\text{kg}^{-2}$.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 1: Gravitational field (mandatory). In the novel From Earth to the Moon by
-July Verne of 1872, the enthusiastic members of the Gun Club intend to send a projectile
-crew to the moon using a giant cannon, called the Columbiad. Assuming that both
-Stars are fixed in space, that the ship travels in a straight line and despising the glitter
-with the atmosphere, answer the following questions:
-a. Without doing any calculations, draw a force diagram representing those acting on the
-the ship when i) it is closer to the Earth, and ii) the ship is very close
-to the moon. Compare both situations.
-b. Based on the above, you can reason that there is a point P between the Earth and the Moon in the
-The force is zero and determines the distance from that point to the center of the Earth.
-c. Justify that if Columbiad communicates enough momentum to the rocket to overcome the
-If it does not pass, it will return to the moon.
-Earth.
-d. If the craft has a mass of $10^3$ kg, what is the minimum mechanical energy it must have
-So we can get to the moon?
-e. Knowing that the most powerful cannon in existence can fire shells at a fast rate
-The novel's approach is likely to be more likely to be true.
-It's extra. Estimate how long it would take the rocket to reach the moon. Stop it. Suppose you have
-a constant velocity equal to the mean of the velocities on the surface of both
-The stars.
-The data:
-$M_T = 5{.}97 \cdot 10^{24}$ kg: Masa de la Tierra.
-$M_L = 7{.}35 \cdot 10^{22}$ kg: Masa de la Luna.
-$R_T = 6{.}37 \cdot 10^{6}$ m: Radio de la Tierra.
-$R_L = 1{.}74 \cdot 10^{6}$ m: Radio de la Luna.
-$d_{TL} = 384 \cdot 10^{6}$ m: Distance from the centre
-From Earth to the center of the Moon
-$G = 6{.}67 \cdot 10^{-11}\ \text{N}\,\text{m}^2\,\text{kg}^{-2}$.
+Problem 1: Gravitational Field (mandatory). In Jules Verne's 1872 novel From the Earth to the Moon, the enthusiastic members of the Gun Club intend to send a crewed projectile to the Moon using a gigantic cannon called the Columbiad. Assuming that both celestial bodies are fixed in space, that the spacecraft travels in a straight line, and neglecting atmospheric friction, answer the following questions:
+a. Without performing any calculations, draw a force diagram showing the forces acting on
+the spacecraft when i) it is closest to Earth, and ii) the spacecraft is very near the Moon. Compare the two situations.
+b. Building on the foregoing, reason that there is a point P between the Earth and the Moon at the
+that the force is zero, and determine the distance from that point to the center of the Earth.
+c. Justify that, if Columbiad imparts sufficient thrust to the rocket to exceed
+At that point, it will then reach the Moon; whereas if it does not pass it, it will return to Earth.
+d. If the ship has a mass of $10^3$ kg, what is the minimum mechanical energy it must have
+to be able to reach the Moon?
+e. Knowing that the most powerful cannon in existence can fire projectiles at a velocity
+Near 2000 m/s; discuss the plausibility of the novel's premise. Extra. Estimate how long it would take the rocket to reach the Moon. For this, assume it has a constant velocity equal to the average of the velocities at the surfaces of both celestial bodies. Data: $M_T = 5{.}97 \cdot 10^{24}$ kg: mass of the Earth. $M_L = 7{.}35 \cdot 10^{22}$ kg: mass of the Moon. $R_T = 6{.}37 \cdot 10^{6}$ m: radius of the Earth. $R_L = 1{.}74 \cdot 10^{6}$ m: radius of the Moon. $d_{TL} = 384 \cdot 10^{6}$ m: distance from the center of the Earth to the center of the Moon $G = 6{.}67 \cdot 10^{-11}\ \text{N}\,\text{m}^2\,\text{kg}^{-2}$.
 
 **Topic:** [[Gravitation]], [[Conservation of Energy]], [[Newtonian Mechanics]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -131,7 +97,7 @@ $G = 6{.}67 \cdot 10^{-11}\ \text{N}\,\text{m}^2\,\text{kg}^{-2}$.
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2024 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/rope-string"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2024 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/rope-string,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -157,63 +123,51 @@ enunciado.
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1UEHsXjFenSUV_qt_AcwniXrlLdS10Min/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 2: Oscillazioni (opzionale). Un ragazzo sta giocando con la corda di un venditore, scatta un filo, lo stende e sposta quel filo in su e in giù
-sinusoidamente con una frequenza di 2,0 Hz e una larghezza di 7,5 cm. La velocità della
-L'onda che si diffonde attraverso la corda è di 12,0 m/s. In t = 0 s l'estremità della corda ha
-un spostamento positivo massimo e si trova in riposo istantaneo. Considerate la situazione in
-che l'onda non è ancora arrivata all'altra estremità della corda. Sapendo che in una corda,
-La velocità di diffusione di un'onda è $v = \sqrt{T/\rho}$, T è la tensione applicata e $\rho$ la
-densità lineare della corda, calcolare:
-a. L'ampiezza, la frequenza angolare, il periodo, la lunghezza d'onda e il numero di onde
-dell'onda che si diffonde sulla corda.
+Problema 2: Oscillazioni (opzionale). Un ragazzo sta giocando con la corda di un filo stendibiancheria: ne scioglie un'estremità, tende la corda e muove tale estremità su e giù in modo sinusoidale, con una frequenza di 2.0 Hz e un'ampiezza di 7.5 cm. La velocità dell'onda che si propaga lungo la corda è di 12.0 m/s. In t = 0 s, l'estremità della corda ha uno spostamento massimo positivo ed è in quiete istantanea. Si consideri la situazione in cui l'onda non è ancora arrivata all'altra estremità della corda. Sapendo che, in una corda, la velocità di propagazione di un'onda è $v = \sqrt{T/\rho}$, con T che rappresenta la tensione applicata e $\rho$ la densità lineare della corda, calcolare:
+a. L'ampiezza, la frequenza angolare, il periodo, la lunghezza d'onda e il numero d'onda
+dell'onda che si propaga sulla corda.
 - **B.** L'equazione d'onda che descrive tale onda.
-- **C.** Le equazioni per il spostamento, in funzione del tempo, dell'estremità soggetta dal
-ragazzo e da un punto situato a 3,0 m da quella estremità.
-d. Supponiamo che la densità lineare di massa della corda sia $\rho$ = 250 g/m, calcoliamo la forza
-che il ragazzo deve applicare per produrre l'onda con le caratteristiche indicate.
-e. L'energia cinetica massima che può avere 1 mm di corda per il caso che pone il
-- La frase.
+- **C.** Le equazioni per lo spostamento, in funzione del tempo, dell'estremità vincolata dal
+ragazzo e di un punto situato a 3,0 m da quell'estremità.
+d. Supponendo che la densità lineare di massa della corda sia $\rho$ = 250 g/m, stimi la forza
+Ciò che il ragazzo deve applicare per produrre l'onda con le caratteristiche indicate.
+e. L'energia cinetica massima che 1 mm di corda può avere nel caso prospettato dal
+enunciato.
 
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1UEHsXjFenSUV_qt_AcwniXrlLdS10Min/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 2: Oscillations (optional) A boy is playing with a tenter's rope, unleashes one end, stretches the rope and moves that end up and down
-synchronously with a frequency of 2.0 Hz and a width of 7.5 cm. The speed of the
-The wave propagating through the rope is 12.0 m/s. At t = 0 s the end of the string has
-maximum positive displacement and is at instant rest. Consider the situation in
-The wave hasn't yet reached the other end of the rope. Knowing that on a rope,
-The propagation rate of a wave is $v = \sqrt{T/\rho}$, T being the applied voltage and $\rho$ the
-linear density of the string, calculate:
-a. The amplitude, angular frequency, period, wavelength and number of waves
-of the wave that is propagating on the rope.
-- **B.** The wave equation describing that wave.
-- **C.** Equations for the time-dependent displacement of the end subject by the
-And from a point located three metres from that end.
-d. Assuming the linear density of mass of the string is $\rho$ = 250 g/m, estimate the force
-The kid must apply it to produce the wave with the characteristics indicated.
-e. The maximum kinetic energy that can be 1 mm of string for the case that the
-The statement.
+Problem 2: Oscillations (optional). A boy is playing with the rope of a clothesline: he unties one end, tensions the rope, and moves that end up and down sinusoidally with a frequency of 2.0 Hz and an amplitude of 7.5 cm. The wave speed propagating along the rope is 12.0 m/s. At t = 0 s, the end of the rope has a maximum positive displacement and is instantaneously at rest. Consider the situation in which the wave has not yet reached the other end of the rope. Given that, in a rope, the wave propagation speed is $v = \sqrt{T/\rho}$, where T is the applied tension and $\rho$ is the linear density of the rope, calculate:
+a. Amplitude, angular frequency, period, wavelength, and wave number
+of the wave that propagates along the string.
+- **B.** The wave equation that describes said wave.
+- **C.** The equations for the displacement, as a function of time, of the end secured by the
+boy and of a point located 3.0 m from that end.
+d. Assuming that the linear mass density of the string is $\rho$ = 250 g/m, estimate the force
+What the boy must apply to produce the wave with the specified characteristics.
+e. The maximum kinetic energy that 1 mm of cord can have in the case proposed by the
+statement.
 
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1UEHsXjFenSUV_qt_AcwniXrlLdS10Min/view)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2024 — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2024 — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,topic/electrostatics,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -279,56 +233,12 @@ N (Nicrosil-Nisil)
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 3: sperimentale (opzionale). L'effetto Seebeck descrive la conversione di una
-La differenza di temperatura direttamente in elettricità e usata in termopari per misurare
-di temperatura o di generazione di elettricità. La differenza di potenziale generata, $\Delta V$, in un termoparo
-a causa dell'effetto Seebeck si può esprimere come:
-$\Delta V = \alpha\Delta T$
-dove $\alpha$ è il coefficiente Seebeck del materiale e $\Delta T$ è la differenza di temperatura tra le due parti
-le unioni del termopar. Un schema di questo tipo di dispositivi è mostrato nella figura allegata.
-Si desidera studiare il coefficiente Seebeck di una coppia Seebeeck sconosciuta. Nel laboratorio,
-si misura la differenza di potenziale $(\Delta V$ generata dal termopar a diverse differenze di
-temperatura $(\Delta T$). I risultati sono i seguenti:
-Misura
-$\Delta T$ ($^\circ$C)
-$\Delta V$ (mV)
-1
-10
-0.52
-2
-20
-1.02
-3
-30
-1.48
-4
-40
-2.04
-5
-50
-2.36
-6
-60
-3.06
-Dalle informazioni riportate nella tabella:
-- **A.** Realizzare un grafico che rappresenta i valori di $\Delta V$ rispetto a quelli di $\Delta T$.
-- **B.** Valutare il valore del coefficiente Seebeck $(\alpha$) a partire dalla pendenza e valutare la sua incertezza.
-- **C.** Valutare il valore dell'ordinato all'origine e la sua incertezza. Discutere il valore ottenuto.
-- **D.** La tabella seguente mostra informazioni sul coefficiente Seebeck di alcune coppie
-termoelettrici. Che tipo di termopar crede di essere quello studiato in laboratorio?
-giustifica la tua risposta.
-Tipo di termopar
-$\alpha$ ($\mu\text{V}/\text{K}$)
-K (Cromel-Alumel)
-40
-J (Iron-Constantan)
-51
-T (Copro-Constantano)
-40
-E (Cromel-Constantan)
-62
-N (Nicrosil-Nisil)
-27
+Problema 3: Sperimentale (opzionale). L'effetto Seebeck descrive la conversione diretta di una differenza di temperatura in elettricità ed è utilizzato nei termocoppie per misurare le temperature o generare elettricità. La differenza di potenziale generata, $\Delta V$, in un termocoppia a causa dell'effetto Seebeck può essere espressa come: $\Delta V = \alpha\Delta T$, dove $\alpha$ è il coefficiente Seebeck del materiale e $\Delta T$ è la differenza di temperatura tra le giunzioni del termocoppia. Uno schema di questo tipo di dispositivi è mostrato nella figura allegata. Si intende investigare il coefficiente Seebeck di una coppia Seebeck sconosciuta. In laboratorio, si misura la differenza di potenziale $(\Delta V$) generata dal termocoppia a diverse differenze di temperatura $(\Delta T$). I risultati sono i seguenti: Misurazione $\Delta T$ ($^\circ$°C) $\Delta V$ (mV) 1 10 0.52 2 20 1.02 3 30 1.48 4 40 2.04 5 50 2.36 6 60 3.06 A partire dai dati mostrati nella tabella:
+- **A.** Realizzi un grafico che rappresenti i valori di $\Delta V$ in funzione di quelli di $\Delta T$.
+- **B.** Stimi il valore del coefficiente Seebeck $(\alpha$) a partire dalla pendenza e stimi la sua incertezza.
+- **C.** Stimi il valore dell'ordinata all'origine e la sua incertezza. Discuta il valore ottenuto.
+- **D.** La tabella seguente mostra informazioni sul coefficiente di Seebeck di alcune coppie
+Termoelettrici. Quale tipo di termocoppia ritiene che sia quella studiata in laboratorio? Giustifichi la sua risposta. Tipo di termocoppia $\alpha$ ($\mu\text{V}/\text{K}$) K (Cromel-Alumel) 40 J (Ferro-Constantan) 51 T (Rame-Constantan) 40 E (Cromel-Constantan) 62 N (Nicrosil-Nisil) 27
 
 **Topic:** [[Electrostatics]], [[Thermodynamics]]
 **Metodi:** [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]]
@@ -338,42 +248,22 @@ N (Nicrosil-Nisil)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 3: Experimental (optional). The Seebeck effect describes the direct conversion of a temperature difference into electricity and is used in thermocouples to measure temperatures or generate electric power. The potential difference generated, $\Delta V$, in a thermocouple due to the Seebeck effect can be expressed as:
-$\Delta V = \alpha\Delta T$, where $\alpha$ is the Seebeck coefficient of the material and $\Delta T$ is the temperature difference between the thermocouple junctions. A schematic of such a device is shown in the accompanying figure.
+Problem 3: Experimental (optional). The Seebeck effect describes the direct conversion of a temperature difference into electricity and is used in thermocouples to measure temperatures or generate electricity. The generated potential difference, $\Delta V$, in a thermocouple due to the Seebeck effect can be expressed as: $\Delta V = \alpha\Delta T$, where $\alpha$ is the Seebeck coefficient of the material and $\Delta T$ is the temperature difference between the junctions of the thermocouple. A schematic of this type of device is shown in the attached figure. The aim is to investigate the Seebeck coefficient of an unknown Seebeck pair. In the laboratory, the potential difference $(\Delta V$) generated by the thermocouple is measured at different temperature differences $(\Delta T$). The results are as follows: Measurement $\Delta T$ ($^\circ$C) $\Delta V$ (mV) 1 10 0.52 2 20 1.02 3 30 1.48 4 40 2.04 5 50 2.36 6 60 3.06 Based on the data shown in the table:
+- **A.** Create a graph showing the values of $\Delta V$ against those of $\Delta T$.
+- **B.** Estimate the value of the Seebeck coefficient $(\alpha$) from the slope and estimate its uncertainty.
+- **C.** Estimate the value of the y-intercept and its uncertainty. Discuss the value obtained.
+- **D.** The following table shows information about the Seebeck coefficient of some pairs
+Thermoelectric. Which type of thermocouple do you think is the one studied in the laboratory? Justify your answer. Thermocouple Type $\alpha$ ($\mu\text{V}/\text{K}$) K (Chromel-Alumel) 40 J (Iron-Constantan) 51 T (Copper-Constantan) 40 E (Chromel-Constantan) 62 N (Nicrosil-Nisil) 27
 
-The objective is to investigate the Seebeck coefficient of an unknown thermocouple pair. In the laboratory, the potential difference $(\Delta V$ generated by the thermocouple is measured at different temperature differences $(\Delta T$. The results are as follows:
-
-| Measurement | $\Delta T$ ($^\circ$°C) | $\Delta V$ (mV) |
-|-------------|----------------|------------|
-| 1           | 10             | 0.52       |
-| 2           | 20             | 1.02       |
-| 3           | 30             | 1.48       |
-| 4           | 40             | 2.04       |
-| 5           | 50             | 2.36       |
-| 6           | 60             | 3.06       |
-
-Based on the data shown in the table:
-
-- **A.** Plot a graph representing the values of $\Delta V$ versus those of $\Delta T$.
-- **B.** Estimate the value of the Seebeck coefficient $(\alpha$ from the slope and estimate its uncertainty.
-- **C.** Estimate the value of the y-intercept and its uncertainty. Discuss the obtained value.
-- **D.** The following table shows information about the Seebeck coefficient of some thermoelectric couples. What type of thermocouple do you believe was studied in the laboratory?
-Justify your answer.
-
-| Thermocouple Type | $\alpha$ ($\mu\text{V}/\text{K}$ μV/°C) |
-|-------------------|------------------------|
-| K (Chromel-Alumel) | 40                     |
-| J (Iron-Constantan) | 51                    |
-| T (Copper-Constantan) | 40                  |
-40
-E (Chromel-Constantan)
-62
-N (Nicrosil-Nisil)
-27
+**Topic:** [[Electrostatics]], [[Thermodynamics]]
+**Metodi:** [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]]
+**Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Error Propagation (competenza)|Error Propagation]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1UEHsXjFenSUV_qt_AcwniXrlLdS10Min/view)
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Spagna 2024 — Quesito 4" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/coil"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Spagna 2024 — Quesito 4" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/coil,topic/electromagnetic-induction,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -404,21 +294,14 @@ d. Estime el valor numérico de la fuerza electromotriz máxima inducida en el b
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 4: elettromagnetismo (opzionale). Nella figura a sinistra, un rilevatore di
-metali si muovono orizzontalmente sulla superficie per cercare oggetti metallici sepolti,
-Come il braccialetto della figura. In questo rilevatore, una corrente continua che circola attraverso la
-spira genera un campo magnetico $\vec{B}$ costante. Considerare la situazione in cui il campo $\vec{B}$
-è perpendicolare al piano del braccialetto. Si può considerare che il campo è praticamente
-disprezzabile fuori dalla zona ombrosa.
-La figura a destra rappresenta il flusso magnetico $\Phi$ attraverso il braccialetto quando il rilevatore
-si muove a velocità costante e parallela alla superficie.
-a. Rappresenta, in modo schematico, un grafico per la forza elettromotrice indotta in
-il braccialetto, secondo il tempo, $\epsilon(t$). giustifica il diagramma che disegni.
-b. Considerando che il rilevatore si muove a velocità costante v = 0,28 m/s, calcolare
+Problema 4: Elettromagnetismo (opzionale). Nella figura a sinistra, un rilevatore di metalli si muove orizzontalmente sulla superficie alla ricerca di oggetti metallici sepolti, come il braccialetto raffigurato. In questo rilevatore, una corrente continua che circola nell'avvolgimento genera un campo magnetico $\vec{B}$ costante. Si consideri la situazione in cui il campo $\vec{B}$ è perpendicolare al piano del braccialetto. Si può considerare che il campo sia praticamente trascurabile al di fuori della zona ombreggiata. La figura a destra rappresenta il flusso magnetico $\Phi$ attraverso il braccialetto quando il rilevatore si muove a velocità costante e parallelamente alla superficie.
+a. Rappresenti, in modo schematico, un grafico per la forza elettromotrice indotta in
+il braccialetto, in funzione del tempo, $\epsilon(t$). Giustifichi il diagramma che disegnerà.
+b. Tenendo conto che il rilevatore si muove a velocità costante v = 0,28 m/s, calcoli
 il diametro del braccialetto.
-c. Determina il campo magnetico $\vec{B}$ prodotto dal rilevatore nel braccialetto (in caso di non
-Se si dispone del diametro del braccialetto, si può lasciare il risultato in funzione di esso).
-d. Calcola il valore numerica della forza elettromotrice massima indotta nel braccialetto.
+c. Determinare il campo magnetico $\vec{B}$ che il rilevatore produce sul bracciale (in caso di non
+Disponendo del diametro del braccialetto, si può lasciare il risultato in funzione di esso).
+d. Si stimi il valore numerico della forza elettromotrice massima indotta nel braccialetto.
 
 **Topic:** [[Electromagnetic Induction]], [[Electromagnetism]]
 **Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Lenz's Law (metodo)|Lenz's Law]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -428,21 +311,14 @@ d. Calcola il valore numerica della forza elettromotrice massima indotta nel bra
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 4: Electromagnetism (optional) In the figure on the left, a detector of
-Metals move horizontally over the surface in search of buried metal objects,
-Like the figure's bracelet. In this detector, a continuous current circulating through the
-The magnetic field of the spira generates a constant $\vec{B}$. Consider the situation where the $\vec{B}$ field
-is perpendicular to the plane of the bracelet. It can be considered that the field is practically
-contemptible outside the shadowy area.
-The figure on the right represents the magnetic flow $\Phi$ through the bracelet when the detector
-It moves at constant speed and parallel to the surface.
-a. It is a diagram of the induced electromotive force in
-the bracelet, depending on the time, $\epsilon(t$). Justify the diagram you draw.
-b. Taking into account that the detector is moving at a constant speed v = 0.28 m/s, calculate
+Problem 4: Electromagnetism (optional). In the figure on the left, a metal detector moves horizontally over the surface in search of buried metal objects, such as the bracelet shown in the figure. In this detector, a direct current flowing through the loop generates a constant magnetic field $\vec{B}$. Consider the situation in which the field $\vec{B}$ is perpendicular to the plane of the bracelet. The field can be considered to be practically negligible outside the shaded area. The figure on the right shows the magnetic flux $\Phi$ through the bracelet when the detector moves at a constant speed parallel to the surface.
+a. Schematically represent a graph of the induced electromotive force in
+the bracelet, depending on time, $\epsilon(t$). Justify the diagram you draw.
+b. Considering that the detector moves at a constant speed v = 0.28 m/s, calculate
 the diameter of the bracelet.
-c. Determine the magnetic field $\vec{B}$ produced by the detector in the bracelet (if not
-If you have the diameter of the bracelet, you can leave the result according to it).
-d. Estimate the numerical value of the maximum induced electromotive force in the bracelet.
+c. Determine the magnetic field $\vec{B}$ produced by the detector in the bracelet (in case of not
+If you have the diameter of the bracelet, you can leave the result as a function of this).
+d. Estimate the numerical value of the maximum electromotive force induced in the bracelet.
 
 **Topic:** [[Electromagnetic Induction]], [[Electromagnetism]]
 **Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Lenz's Law (metodo)|Lenz's Law]], [[Physical Modeling (metodo)|Physical Modeling]]

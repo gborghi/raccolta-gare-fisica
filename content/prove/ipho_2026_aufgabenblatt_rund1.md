@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2026 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Gravitazione e Astrofisica,object/cylinder,object/tank-container"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2026 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Gravitazione e Astrofisica,object/cylinder,object/tank-container,topic/fluid-mechanics,topic/thermodynamics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -95,7 +95,7 @@ $\delta^{18}$O in ‰
 **Topic:** [[Fluid Mechanics]], [[Thermodynamics]], [[Conservation of Energy]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Cylinder (object)|Cylinder]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1KQ2FJj8BUAgU5zRVudm9X6N3uj9fBjr9/view)
 
 
@@ -107,7 +107,7 @@ I campioni delle profondità dei ghiacci dell'Artico e dell'Antartide possono fo
 Considerate un campione del nucleo glaciale che ha circa la forma di un cilindro con diametro $d = 9{,}8\ \text{cm}$ e altezza $h = 2{,}0\ \text{cm}$. La massa del campione è $m_\text{Eis} = 119{,}5\ \text{g}$.
 1.a) Calcolare la densità approssimativa del campione e determinare da quale profondità del ghiaccio esso proviene.
 In realtà il campione non è perfettamente cilindrico, il che dà luogo ad errori nella determinazione della densità. Un metodo alternativo per determinare la densità evita questo problema.
-Per questo, un bicchiere è riempito di acqua e posto su una scala. Il campione viene poi aggiunto al becher in modo che galleggi in acqua. Infine, il campione è spinto sotto l'acqua con un oggetto appuntito. Le masse mostrate dalla scala in queste tre situazioni sono $m_1 = 726{,}3\ \text{g}$ (becher con acqua), $m_2 = 845{,}8\ \text{g}$ (con il campione aggiunto) e $m_3 = 873{,}0\ \text{g}$ (con il campione spinto verso il basso).
+Per questo, un bicchiere è riempito di acqua e posto su una scala. Il campione viene poi aggiunto al beaker in modo che galleggi in acqua. Finalmente, il campione è spinto sotto l'acqua con un oggetto puntato. Le masse mostrate dalla scala in queste tre situazioni sono $m_1 = 726{,}3\ \text{g}$ (beaker with water), $m_2 = 845{,}8\ \text{g}$ (with the sample added) e $m_3 = 873{,}0\ \text{g}$ (with the sample pushed down).
 1.b) Usare questo per determinare un valore più accurato per la densità del campione e la profondità a cui è stato preso.
 Non fare presupposto sulla forma del campione e utilizzare per la densità di acqua il valore
 $\rho_\text{Wasser} = 1000\ \text{kg m}^{-3}$.
@@ -140,7 +140,7 @@ sono meglio affamato
 direttamente vicino a
 Il poster!
 Problemi e altri materiali per download
-Mappa della Groenlandia con la posizione del campo NEEM (mappa di Uwe Dedering, CC BY-SA 3.0).
+Map of Greenland with the position of the NEEM camp (map by Uwe Dedering, CC BY-SA 3.0).
 No
 Relazione tra la densità del ghiaccio nel sito di perforazione NEEM e la profondità.
 400
@@ -177,12 +177,12 @@ $\delta^{18}$O in ‰
 **Topic:** [[Fluid Mechanics]], [[Thermodynamics]], [[Conservation of Energy]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Cylinder (object)|Cylinder]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1KQ2FJj8BUAgU5zRVudm9X6N3uj9fBjr9/view)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2026 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Gravitazione e Astrofisica,object/ball,object/electron,object/capacitor,object/star"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2026 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Gravitazione e Astrofisica,object/ball,object/electron,object/capacitor,object/star,topic/newtonian-mechanics,topic/electrostatics,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -211,7 +211,7 @@ Determina le magnitudini delle accelerazioni $a_1$ a $a_4$ e esprimile come un m
 $a_1$ L'accelerazione di una palla da tennis con una massa di 57,0 g che, durante un servizio, è uniformemente accelerata su una distanza di 40 cm a una velocità di 150 km h$^{-1}$.
 $a_2$ L'accelerazione di una calzatura bagnata in un batteria di lavanderia con un diametro di 50 cm durante il ciclo di spin a 1400 rivoluzioni al minuto.
 $a_3$ L'accelerazione vissuta da un elettrone tra le piastre di un condensatore che sono 10 cm separati, attraverso le cui piastre è applicata una voltage di 1,0 V.
-$a_4$ L'accelerazione di gravità causata dal Sole a $1{,}0 \cdot 10^5$ km sopra la fotosfera.
+$a_4$ The gravitational acceleration caused by the Sun at $1{,}0 \cdot 10^5$ km above the photosphere.
 
 **Topic:** [[Newtonian Mechanics]], [[Electrostatics]], [[Gravitation]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]]
@@ -221,7 +221,7 @@ $a_4$ L'accelerazione di gravità causata dal Sole a $1{,}0 \cdot 10^5$ km sopra
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2026 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Gravitazione e Astrofisica,object/battery,object/capacitor,object/wire"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2026 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Gravitazione e Astrofisica,object/battery,object/capacitor,object/wire,topic/circuits,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -242,18 +242,17 @@ Hint: It is possible to reach voltage values greater than $3U$.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 3 (10 punti)
-Batteria ben carica
+Problema 3 (10 punti) Ben carico Nella cassetta della collezione di fisica si trovano una batteria con tensione $U$, dei cavi e due condensatori identici di capacità $C$. Trova un modo per ottenere, con questi componenti, una tensione il più alta possibile. Descrivi come devi procedere per farlo e determina il valore della tensione raggiungibile in questo modo. Suggerimento: è possibile raggiungere valori di tensione superiori a $3U$.
 
-In una scatola della raccolta di fisica trovi una batteria con tensione $U$, cavi e due condensatori identici di capacità $C$.
-
-Trova un modo per raggiungere la massima tensione possibile con questi componenti. Descrivi come devi procedere per farlo e determina il valore della tensione raggiungibile in questo modo.
-
-Suggerimento: è possibile raggiungere valori di tensione maggiori di $3U$.
-
+**Topic:** [[Circuits]], [[Electrostatics]]
+**Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Battery (object)|Battery]], [[Capacitor (object)|Capacitor]], [[Wire (object)|Wire]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1KQ2FJj8BUAgU5zRVudm9X6N3uj9fBjr9/view)
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="IPhO 2026 — Quesito 4" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Gravitazione e Astrofisica,object/spring,object/projectile"></span>
+
+<span class="atom-split" id="q04" data-atom="q04" data-title="IPhO 2026 — Quesito 4" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Gravitazione e Astrofisica,object/spring,object/projectile,topic/newtonian-mechanics,topic/conservation-of-energy,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -318,55 +317,9 @@ That is why we need you, dear STEM fans, so urgently. Of course not only the top
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 4 (10 punti)
-Flotta alta
-Non tutta la strada per la Luna, ma almeno un buon stretch fino al soffitto, può un ballpoint-pen riempire volano. Per fare questo, scrolla una penna ballpoint con un riempimento a grande capacità e premere il riempimento per quanto possibile contro la primavera nella penna. Quando poi rilasci il riempimento, spara fuori dalla penna scrollata. A seconda del design della penna, può essere utile mettere la molla nella parte superiore della penna e, se necessario, fissarla con un po' di nastro in modo che non vola fuori pure.
-4.a) Utilizzare un ruoter per misurare la distanza da cui la spruzzata è compressa prima del lancio.
-4.b) Determina l'altezza massima di rallentamento del riempimento durante il suo volo, utilizzando un metodo di misurazione appropriato.
-4.c) Usando i valori misurati, determinare la velocità del riempimento al lancio.
-4.d) Misurare la massa del ruoter con una scala. Usando solo il ruler e la penna, determinare la massa del riempimento.
-4.e) Calcolare la costante di molla della molla e la massima "tresta" sul riempimento.
-Problema minore (10 punti)
-Guidare in modo sicuro
-Una regola fondamentale per la distanza sicura in traffico stradale è "distanza in metri equivale a metà del valore del velocometro". Qui si presume che il valore del velocometro sia visualizzato in chilometri per ora. Considerate una strada di campagna a singolo tratto pesantemente percorsa da auto, in cui tutti i conducenti seguono questa regola.
-5. (a) Estimare quanti auto possono passare al massimo un determinato punto della strada in un'ora. Tieni presente che una macchina ha una lunghezza.
-Se una delle auto si frena improvvisamente, le seguenti devono ridurre la velocità. In tal modo, i conducenti spesso frenano la loro auto più duramente del veicolo direttamente davanti. Supponiamo che una macchina riduca improvvisamente la sua velocità da $v = 100$ km h$^{-1}$ da $\Delta v = 30$ km h$^{-1}$ e che ogni successiva macchina freni in modo tale che il suo cambiamento di velocità sia del 20% maggiore del cambiamento di velocità della macchina direttamente avanti.
-5.b) Mostrare che in questo modo il traffico può venire a un completo stallo, e affermare quale auto dietro quella che ha frenato prima è il primo a venire a un stop.
-- Ballpoint-pen rocket before launch.
-È possibile trovare anche le cifre per i problemi sul sito IPhO.
-Registrare ora a
-www.ipho.info
-www.ipho.info
-per il
-La concorrenza!
-sciencesolymppiaden.de
-Mostra il tuo talento!
-Studenti
-Se sei uno studente, l'IPhO e la PhysicsOlympic in Germania ti offrono molte opportunità per impegnarti intensamente con le domande di fisica, per sperimentare la fisica come una disciplina scientifica eccitante, per testare i tuoi limiti, e non ultimo per incontrare persone interessanti.
-Per i round di competizione ci sono materiali di apprendimento e problemi di formazione che ti aiutano a approfondire le tue conoscenze e le tue capacità di risoluzione dei problemi. Ai seminari incontrerai molti altri giovani entusiasti di fisica.
-Quindi, è utile partecipare in ogni caso, indipendentemente dal fatto che tu sia in grado di raggiungere i round superiori. Quello che conta è essere lì. Completare con successo il primo round è già un'impresa speciale e una vera distinzione. Allora, be brave!
-Docenti
-Come insegnante, puoi usare i problemi della fisicaOlimpade per offrire a studenti particolarmente capaci o interessati una sfida in fisica e per incoraggiarli verso un impegno più profondo con i temi della fisica. La PhysicsOlympiade può quindi servire come strumento di sostegno individuale. In particolare, i problemi del primo round sono adatti non solo ai migliori di una classe.
+Problema 4 (10 punti) Volato in alto Non fino alla Luna, ma almeno per un bel tratto fino al soffitto, una ricarica di penna a sfera può volare. Per farlo, svita una penna a sfera con una ricarica ad alta capacità e spingi la ricarica il più possibile contro la molla all'interno della penna. Quando poi lasci andare la ricarica, questa schizza fuori dalla penna svitata. A seconda della struttura della penna, può essere utile collocare la molla nella parte superiore della penna e, se necessario, fissarla con un po' di nastro adesivo affinché non voli via anche lei. 4.a) Usa un righello per misurare la distanza di compressione della molla prima del lancio. 4.b) Con un metodo di misurazione adeguato, determina l'altezza massima raggiunta dalla ricarica durante il volo. 4.c) Usando i valori misurati, determina la velocità della ricarica al momento del lancio. 4.d) Misura la massa del righello con una bilancia. Usando solo il righello e la penna, determina la massa della ricarica. 4.e) Calcola la costante elastica della molla presente nella penna e la "spinta" massima esercitata sulla ricarica. Problema per junior (10 punti) Guida sicura Una regola pratica per la distanza di sicurezza tra veicoli nel traffico stradale è: "la distanza in metri è uguale alla metà del valore indicato dal tachimetro". Si assume qui che il valore indicato dal tachimetro sia espresso in chilometri all'ora. Si consideri una strada di campagna a una sola corsia, molto trafficata da automobili, sulla quale tutti gli automobilisti seguono questa regola. 5.a) Stimare il numero massimo di automobili che possono passare per un dato punto della strada in un'ora. Tenere conto del fatto che un'automobile ha una certa lunghezza. Se ora una delle automobili frena improvvisamente, anche le automobili che la seguono devono ridurre la propria velocità. In tal caso, spesso gli automobilisti frenano più bruscamente rispetto al veicolo che hanno davanti. Si assuma che un'automobile riduca improvvisamente la propria velocità da $v = 100$ km h$^{-1}$ di $\Delta v = 30$ km h$^{-1}$ e che ciascuna automobile che segue freni in modo tale che la variazione di velocità di ciascuna sia superiore del 20 % rispetto alla variazione di velocità dell'automobile che la precede direttamente. 5.b) Dimostrare che in questo modo il traffico può bloccarsi completamente e indicare quale automobile, contando a partire da quella che ha frenato per prima, è la prima a fermarsi. Raggetto a penna a sfera prima del lancio. I disegni relativi ai problemi si possono trovare anche sul sito web dell'IPhO. Iscriviti ora su www.ipho.info www.ipho.info per la competizione! scienceolympiaden.de Mostra il tuo talento! Studenti Se sei uno studente, l'IPhO e la PhysikOlympiade in Germania ti offrono molte opportunità per confrontarti intensamente con le questioni di fisica, per vivere la fisica come una disciplina scientifica entusiasmante, per mettere alla prova i tuoi limiti e, non da ultimo, per incontrare persone interessanti. Per le fasi della competizione sono disponibili materiali didattici e problemi di allenamento che ti aiutano ad approfondire le tue conoscenze e le tue capacità di risoluzione dei problemi. Ai seminari incontri molti altri giovani appassionati di fisica. Partecipare è quindi in ogni caso utile, indipendentemente dal fatto che tu riesca a superare le fasi successive. L'importante è esserci. Superare con successo la prima fase è già un risultato speciale e un vero riconoscimento. Quindi, abbi solo il coraggio di provarci! Insegnanti Come insegnante, puoi utilizzare i problemi della PhysikOlympiade per offrire agli studenti particolarmente capaci o interessati una sfida in ambito fisico e per incoraggiarli a impegnarsi più a fondo con gli argomenti di fisica. La PhysikOlympiade può quindi fungere da strumento di supporto individuale. In particolare, i problemi della 1st Round non sono adatti solo ai migliori della classe.
 
-Con una vasta gamma di offerte, la PhysicsOlympiade mira a raggiungere i giovani interessati in modo ampio e a ispirarli duratamente per le scienze naturali. Per questo scopo, offerte di supporto come i seminari Orpheus e i materiali che accompagnano il primo round servono, con cui vogliamo supportarti nell'introduzione degli studenti a argomenti della fisicaOlimpiade.
-Quindi, per favore, incoraggi i tuoi studenti a partecipare, perché solo coloro che non partecipano possono perdere.
-Scuole
-Incoraggiando la partecipazione a competizioni, le scuole possono accentuare il loro profilo e utilizzare questi, nel senso di arricchimento, come un complemento alle offerte scolastiche. Le competizioni offrono così ambienti di apprendimento diversificati e differenziati per gli studenti partecipanti. Nel settore delle materie STEM, le Olimpiadi, almeno nei prossimi round, rappresentano una competizione rivolta a giovani particolarmente motivati e di alto livello. Tuttavia, partecipare ai round di entrata non solo vale la pena, ma può anche contribuire a un'entusiasmo duraturo per i temi STEM. Offerte come i seminari Orpheus consentono il supporto di un gran numero di partecipanti.
-A proposito, in molti stati federali la partecipazione può essere riconosciuta come un'academic achievement speciale o come un tema/seminar paper of your students for the Abitur.
-Interessato in più della fisica?
-L'IPhO è uno dei sei concorsi nazionali per studenti di scienza organizzati dall'IPN  the ScienceOlympics. In aggiunta alle competizioni di selezione per le Olimpiadi internazionali in Biologia (IBO), Chimica (IChO), e Fisica (IPhO), queste includono l'International Junior Science Olympiad (IJSO), l'European Olympiad of Experimental Science (EOES), e il BundesUmweltWettbewerb (BUW). Insieme si rivolge agli studenti dall'inizio della scuola secondaria fino alla fine dei loro anni scolastici e, con una rete stretta, offre la possibilità di supporto duraturo per abilità e interessi scientifici.
-Informazioni aggiuntive:
-www.scienceolympiaden.de
-Molti buoni motivi per partecipare alla fisicaOlimpico
-Salve, grazie.
-Il ministro federale dell'istruzione e della ricerca e il presidente della Conferenza dei ministri dell'istruzione invitano la partecipazione alle ScienceOlympiade, a cui appartiene la PhysicsOlympiade.
-© Janine Schmitz, Fotothek
-© Foto: Anne Karsten
-Cari studenti,
-Cari genitori e insegnanti,
-il fondatore degli Olimpiadi, Pierre de Coubertin, una volta disse: "La cosa più importante ai Giochi Olimpici non è vincere, ma prendere parte". Questo trasferisce meravigliosamente alle ScienceOlympics. Io andrei anche oltre: chi partecipa vince in ogni caso. Forse non un posto sul podio dei vincitori, ma un'esperienza fantastica. Discipline come le matematiche, le informatiche o le scienze naturali prosperano non solo sulla migliaia di volte praticate, ma anche sulla conoscenza e capacità. Si sviluppa anche con il coraggio e la gioia di competere con gli altri per le migliori idee e soluzioni. Che sia la piccola innovazione dal proprio giardino o un approccio degno di brevetto per salvare vite.
-C'è molto di più in biologia, chimica e fisica che nel corso di scuola. Soprattutto, dipende da noi come esploriamo ulteriormente le leggi della natura, come le usiamo, e quanta energia investiamo ora in attività per l'umanità come salvare il clima o affrontare l'intelligenza artificiale. Numerose domande possono essere risposte solo con la conoscenza STEM.
-Ecco perché abbiamo bisogno di voi, cari fan di STEM, con tanta urgenza. Naturalmente non solo i migliori, ma tutti coloro che sono interessati e possono essere ispirati dai soggetti di matematica, informatica, scienze naturali e tecnologia. Circa 10.000 studenti partecipano ogni anno al concorso ScienceOlympiaden und der Bundesumwelt. Esperiiscono il momento molto speciale alle grandi riunioni, il divertimento di sperimentare, pensare e ripensare. Si formano
+Con un'ampia gamma di proposte, la PhysikOlympiade mira a raggiungere in modo esteso i giovani interessati e a ispirarli duraturally alle scienze naturali. A tal fine, servono proposte di supporto come i seminari Orpheus e i materiali di accompagnamento per il 1° turno, con i quali vogliamo aiutarvi a introdurre gli studenti agli argomenti della PhysikOlympiade. Vi invitiamo quindi a incoraggiare i vostri studenti a partecipare: solo chi non partecipa può perdere. Scuole: incoraggiando la partecipazione alle competizioni, le scuole possono affinare il proprio profilo e utilizzare tali competizioni, in senso di arricchimento, come complemento all'offerta scolastica. Le competizioni offrono così agli studenti partecipanti ambienti di apprendimento diversificati e differenziati. Nel campo delle materie STEM, le Olimpiadi, almeno nei turni successivi, rappresentano una competizione rivolta a giovani particolarmente motivati e di elevato rendimento. Tuttavia, anche la partecipazione ai turni preliminari non è solo meritevole, ma può anche contribuire a un entusiasmo duraturo per gli argomenti STEM. Proposte come i seminari Orpheus consentono di supportare un gran numero di partecipanti. A proposito, in molti Länder la partecipazione può essere riconosciuta come particolare risultato accademico oppure come elaborato disciplinare/seminariale dei vostri studenti per l'Abitur. Siete interessati a qualcosa di più della fisica? L'IPhO è una delle sei competizioni nazionali per studenti di scienze organizzate dall'IPN: le ScienceOlympiaden. Oltre alle competizioni di selezione per le Olimpiadi internazionali di biologia (IBO), di chimica (IChO) e di fisica (IPhO), queste comprendono l'International Junior Science Olympiad (IJSO), l'European Olympiad of Experimental Science (EOES) e il BundesUmweltWettbewerb (BUW). Insieme, si rivolgono agli studenti dall'inizio della scuola secondaria fino alla fine del percorso scolastico e, grazie a una rete capillare, offrono la possibilità di un supporto duraturo per le capacità e gli interessi scientifici. Ulteriori informazioni su: www.scienceolympiaden.de Molte buone ragioni per partecipare alla PhysikOlympiade Saluti Il Ministro federale dell'Istruzione e della Ricerca e il Presidente della Conferenza dei Ministri dell'Istruzione invitano a partecipare alle ScienceOlympiaden, di cui la PhysikOlympiade fa parte. © Janine Schmitz, Photothek © Foto: Anne Karsten Cari studenti, cari genitori e insegnanti, il rifondatore dei Giochi Olimpici, Pierre de Coubertin, disse una volta: "Alla Olimpiade, la cosa più importante non è vincere, ma partecipare". Questo si applica meravigliosamente anche alle ScienceOlympiaden. Oserei dire di più: chi partecipa vince comunque. Forse non un posto sul podio dei vincitori, ma una grande esperienza. Anche discipline come la matematica, l'informatica o le scienze naturali prosperano non solo grazie alla pratica ripetuta migliaia di volte, alla conoscenza e all'abilità. Prosperano anche grazie al coraggio e alla gioia di entrare in competizione con gli altri per le migliori idee e soluzioni. Che si tratti della piccola innovazione del proprio "giardino" o di un approccio meritevole di brevetto per salvare vite umane. In biologia, chimica e fisica c'è molto di più del prossimo voto scolastico. Soprattutto: spetta a noi decidere come esploreremo ulteriormente le leggi della natura, come le utilizzeremo e quanta energia investiremo ora in compiti per l'umanità, come salvare il clima o confrontarsi con l'intelligenza artificiale. Innumerevoli domande possono trovare risposta solo grazie alle conoscenze STEM. Ecco perché abbiamo così urgentemente bisogno di voi, cari appassionati di STEM. Naturalmente, non solo i migliori classificati, ma tutti coloro che sono interessati alle materie matematica, informatica, scienze naturali e tecnologia e che possono trarne ispirazione. Ogni anno, circa 10.000 studenti partecipano alle ScienceOlympiaden e al BundesUmweltWettbewerb. Vivono il momento davvero speciale dei grandi incontri, la gioia di sperimentare, di pensare e di ripensare. Formano
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]], [[Oscillations & Waves]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Hooke's Law (metodo)|Hooke's Law]], [[Kinematic Equations (metodo)|Kinematic Equations]]

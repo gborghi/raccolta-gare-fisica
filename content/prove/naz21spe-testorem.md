@@ -73,51 +73,46 @@ ti puoi avvalere di un pezzo di carta millimetrata opportunamente piegato.
 
 <div class="qlang-split" data-lang="en"></div>
 
-1.  The measurement of the radius $R$ is determined by studying the oscillations of the sphere on the wheel.
-To assess how the $R$ radius approximates the profile of the steering wheel, the following procedure is followed. It refers to the
-It is a pair of cartesian axes $(x; y)$. The axis of the axes is parallel to the wooden axis. The number of
-The direction of the steering wheel is perpendicular to it, passes through the centre of the steering wheel and is considered positive upwards.
-The ratio of the $(x; y)$ coordinates of a point in a circle arc is then $y = R-\sqrt{R^2 - x^2}$. We shall agree to consider that the circle and the wheel are indistinguishable
-if the calculated $y$ coordinate and the coordinate directly measured differ by no more than 2 mm. For direct measurement
-You can use a piece of millimeter paper that is folded properly.
+1. – From the study of the oscillations that the sphere performs on the guide, determine the measure of the radius $R$.
+To assess how the arc of radius $R$ approximates the profile of the guide, proceed as follows. Reference the guide to a pair of Cartesian axes $(x; y)$. The x-axis is parallel to the wooden strip. The y-axis is perpendicular to it, passes through the midpoint of the arched guide, and is considered positive upward. The relationship linking the coordinates $(x; y)$ of a point belonging to a circular arc is then $y = R-\sqrt{R^2 - x^2}$. We will agree to consider the circular arc and the one belonging to the guide to be indistinguishable if the calculated coordinate $y$ and the directly measured coordinate differ by no more than 2 mm. For the direct measurement, you may use a piece of graph paper folded appropriately.
 
 <!--fig:start-->
-The following table shows the list of the products used in the preparation of the list:
+**p.2** — Material for preparing the strip
 ![[_attachments/Naz21Spe-TestoREM/Naz21Spe-TestoREM_p2_f1.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-The following table shows the results of the tests:
+**p.3** — Fixing of the measuring tape to the strip
 ![[_attachments/Naz21Spe-TestoREM/Naz21Spe-TestoREM_p3_f2.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.3**  Centre-center distance between points
+**p.3** — Center-to-center distance between the pins
 ![[_attachments/Naz21Spe-TestoREM/Naz21Spe-TestoREM_p3_f3.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.3**  Collar of sporadic points above
+**p.3** — The pin collar protrudes above
 ![[_attachments/Naz21Spe-TestoREM/Naz21Spe-TestoREM_p3_f4.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.3**  List with mounted points
+**p.3** — Strip with Mounted Pins
 ![[_attachments/Naz21Spe-TestoREM/Naz21Spe-TestoREM_p3_f5.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-The manufacturer shall ensure that the manufacturer is able to provide the manufacturer with the necessary information.
+**p.4** — Work equipment with final assembly completed
 ![[_attachments/Naz21Spe-TestoREM/Naz21Spe-TestoREM_p4_f6.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.4**  Particular assembly of the corner
+**p.4** — Detail of the angle bracket assembly
 ![[_attachments/Naz21Spe-TestoREM/Naz21Spe-TestoREM_p4_f7.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-The vehicle shall be equipped with a single control unit.
+**p.5** — Geometry of the guide: radius, angle, height
 ![[_attachments/Naz21Spe-TestoREM/Naz21Spe-TestoREM_p5_f8.png]]
 <!--fig:end-->
 
@@ -158,17 +153,8 @@ adimensionale.
 
 <div class="qlang-split" data-lang="en"></div>
 
-2.  Indicate which part of the vehicle meets this criterion. Table showing the measures taken; and
-describe, where appropriate, using a supporting schematic, all the measures
-You've adopted the necessary.
-The width of the sphere's motion is significantly reduced during oscillations. The effects produced may be:
-be schematized to allow the presence of a dissipative force $\vec{F}$ due to the rolling friction, which can be
-The energy of the sphere is directly proportional to the intensity of the sphere.
-$N$ della forza normale alla guida che nasce dall’interazione della sfera con la guida stessa. To simplify
-The problem is to look for the experimental conditions under which the normal force can be considered.
-The time is constant. In fact, the normal force changes because the sphere describes a circle arc lying on a vertical plane. However, it is possible to look for working conditions that make them negligible (in practice not measurable)
-So you can put $F = k\,mg$, where $m$ is the mass of the sphere and $k$ is a constant.
-The size of the sample.
+2. – Indicate which portion of the guide meets this criterion. Record the measurements taken in a table and
+Describe, if necessary with the aid of a supporting schematic diagram, all the necessary precautions you have adopted. The amplitude of the sphere's motion decreases markedly during the oscillations. The effects produced can be schematized by assuming the presence of a dissipative force $\vec{F}$ due to rolling friction, which can be regarded as applied at the center of mass of the sphere; its magnitude is directly proportional to the magnitude $N$ of the normal force on the guide that arises from the interaction between the sphere and the guide itself. If one wishes to simplify the problem, it is necessary to seek the experimental conditions under which the normal force can be regarded as constant. Indeed, the normal force changes because the sphere describes an arc of a circle lying in a vertical plane. Nevertheless, one can seek operating conditions that make these effects negligible (in practice, unmeasurable), so that it is possible to set $F = k\,mg$, where $m$ is the mass of the sphere and $k$ is a dimensionless constant.
 
 **Topic:** [[Newtonian Mechanics]], [[Oscillations & Waves]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]]
@@ -226,6 +212,8 @@ guide, $\vec{N}$, is practically equal to the magnitude of the weight force. Not
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1Syk-vVW2CMiq3pPta8kmp8J3uKXuWUTe/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1-J7UGzbyZQY2Z6oGWzPlPUsTUdxLIJZb/view)
 
+
+
 <span class="atom-split" id="q04" data-atom="q04" data-title="OII 2021 Nazionale Sperimentale — Problema 4" data-tags="nazione/italia,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/multi,topic/newtonian-mechanics,topic/oscillations-e-waves,topic/conservation-of-energy,argomento/meccanica,object/sphere"></span>
 
 <div class="qlang-switch" data-default="it"></div>
@@ -272,35 +260,8 @@ dalla guida.
 
 <div class="qlang-split" data-lang="en"></div>
 
-4.  It shall take and report on the measures necessary to verify the reliability of the report (1),
-And I'm going to give it a graphic representation. The graph shows the coefficient $k$.
-Part II  Ramp of the lance
-I'll give you an introduction.
-Remove from the apparatus a corner, and with it the corresponding drawing points and washing machine, in
-This is a way of making one half of the wheel flat and horizontal, leaving the other half arched.
-Drawing points can help you to achieve the requirement of the horizontal end of the wheel if
-the uses as shown in Figure 8 on the following page.
-It is accepted that the new arrangement does not significantly alter the curvature radius of the curved part of the
-millimeter line.
-You get a launch pad to launch the ball horizontally and let it land on the
-I'm going to work on the desk. The sphere can be made from different points of the ramp's arcade and the point
-The landing rate can be detected using the carbon paper technique.
-The $(G)$ ranges are predictable and you can study the agreement between the predictions and the measurements provided by the experiment.
-To predict the range, consider that the potential energy of the ball at the start is
-$E_p = mgh$, where $h$ is the height defined in Figure 7.
-In addition, the work done by the dissipative force $\vec{F}$, assumed constant throughout the launch phase, can be calculated by the ratio $|W| = k\,mg\,\ell$, with $\ell$
-the total length of the path taken by the sphere in contact with the wheel. At the end of the guide the
-The sphere shall have a kinetic energy $E_c$ given by the sum of two terms: the energy of the transmission
-The mass centre, $\tfrac{1}{2}mv^2$, and the rotational energy
-of the sphere around the horizontal axis passing through the
-mass center $\tfrac{1}{2}I\omega^2$, where $I = \tfrac{2}{5}mr^2$ is the moment of inertia of a homogeneous sphere calculated relative to
-It's a diameter. Whereas, for the condition of absence of slitting $\omega = v/r$, the following is the case:
-$\tfrac{1}{2}mv^2 = \tfrac{5}{7}E_c$.
-The energy budget written for this phase of launch therefore provides:
-$$\frac{1}{2}mv^2 = \frac{5}{7}(E_p - |W|).$$
-At a speed below a certain speed, the sphere leaves the wheel only after rotating around the edge. This one.
-Board effect Alters the values of the speed and position of the centre of mass at detachment
-from the driver.
+4. – Carry out and record in a table the measurements necessary to verify the reliability of relation (1),
+Also provide a graphical representation. Derive the coefficient $k$ from the graph. PART TWO – LAUNCH RAMP Introduction. Remove one angle bracket from the setup, along with the corresponding drawing pins and clothespin, so as to make one half of the guide flat and horizontal while leaving the other half curved. The drawing pins can help you meet the requirement that the final part of the guide be horizontal if you use them as shown in Figure 8 on the following page. It is assumed that the new arrangement does not significantly alter the radius of curvature of the curved part of the millimeter-ruled strip. In this way, you obtain a launch ramp with which to launch the sphere horizontally and let it land on the worktable. The sphere can be released from different points on the curved region of the ramp, and the landing point can be determined using the carbon-paper technique. The ranges $(G)$ are predictable, and you can study the agreement between the predictions and the measurements obtained from the experiment. To predict the range, it suffices to consider that the potential energy of the sphere at launch is $E_p = mgh$, where $h$ is the height defined in Figure 7. Furthermore, the work done by the dissipative force $\vec{F}$, assumed to be constant throughout the entire launch phase, can be calculated using the relation $|W| = k\,mg\,\ell$, where $\ell$ is the length of the total path traveled by the sphere while in contact with the guide. At the end of the guide, the sphere will have a kinetic energy $E_c$ given by the sum of two terms: the energy of the translational motion of the center of mass, $\tfrac{1}{2}mv^2$, and the rotational energy of the sphere about the horizontal axis passing through the center of mass, $\tfrac{1}{2}I\omega^2$, where $I = \tfrac{2}{5}mr^2$ is the moment of inertia of a homogeneous sphere calculated about a diameter. Considering that, under the no-slip condition, $\omega = v/r$, it follows that: $\tfrac{1}{2}mv^2 = \tfrac{5}{7}E_c$. From the energy balance written for this phase of the launch, therefore: $$\frac{1}{2}mv^2 = \frac{5}{7}(E_p - |W|).$$ Below a certain speed, the sphere leaves the guide only after rotating around the edge. This "edge effect" alters the values of the velocity and the position of the center of mass at the moment of separation from the guide.
 
 **Topic:** [[Newtonian Mechanics]], [[Oscillations & Waves]], [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -340,16 +301,11 @@ verticali delle velocità in uscita $(v'_y)$ e in ingresso $(v_y)$ nell’urto, 
 
 <div class="qlang-split" data-lang="en"></div>
 
-5.  Implement and report in the table the measures to determine the range of values of the $\overset{\frown}{AB}$ arc (see
-Figure 3 shows that the sphere is not affected by the edge.
-The carbon paper technique allows you to detect some bounce of the sphere after a launch. It is assumed that
-two conditions are met in the collision with the table:
- the horizontal component of the transfer speed $(v_x)$ is retained
- the return coefficient $(e)$, defined as the ratio $(e = v'_y/v_y)$ between the components' intensities
-verticali delle velocità in uscita $(v'_y)$ e in ingresso $(v_y)$ nell’urto, sia costante nei vari rimbalzi.
+5. – Carry out and record in a table the measurements intended to determine the range of values of the arc $\overset{\frown}{AB}$ (see
+Figure 3) so that the sphere is not affected by the edge effect. The tracing-paper technique makes it possible to record some of the sphere's bounces after a throw. It is assumed that during collisions with the table, two conditions hold: – the horizontal component of the translational velocity $(v_x)$ is conserved – the coefficient of restitution $(e)$, defined as the ratio $(e = v'_y/v_y)$ of the magnitudes of the vertical components of the velocities upon exit $(v'_y)$ and upon entry $(v_y)$ in the collision, is constant across the various bounces.
 
 <!--fig:start-->
-**p.6** — Particolare della rampa di lancio
+**p.6** — Detail of the launch ramp
 ![[_attachments/Naz21Spe-TestoREM/Naz21Spe-TestoREM_p6_f9.png]]
 <!--fig:end-->
 
@@ -416,12 +372,8 @@ condizioni: citare la fonte; non usare il materiale, nemmeno parzialmente, per f
 
 <div class="qlang-split" data-lang="en"></div>
 
-7.  Quantifies the ratio $\rho = E_f/E_i$ between the kinetic energies of the sphere immediately after $(E_f)$ and
-immediately before $(E_i)$ of the first bounce. Describe the procedure and the results obtained.
-Material prepared by the Group
-Good note .
-You can use, reproduce, distribute, communicate this material to the public to the following two
-Conditions: citing the source; not using the material, even partially, for commercial purposes.
+7. – Quantify the ratio $\rho = E_f/E_i$ between the kinetic energies possessed by the sphere immediately after $(E_f)$ and
+Immediately before $(E_i)$ the first bounce. Describe the procedure adopted and the results obtained. Material prepared by the Group. NOTE WELL: This material may be used, reproduced, distributed, and communicated to the public under the following two conditions: cite the source; do not use the material, even partially, for commercial purposes.
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]]
 **Metodi:** [[Conservation Laws (metodo)|Conservation Laws]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]

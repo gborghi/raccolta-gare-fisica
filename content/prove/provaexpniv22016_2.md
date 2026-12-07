@@ -12,6 +12,7 @@ pdf: >-
 cluster: Elettromagnetismo
 n_problemi: '11'
 tags:
+  - topic/circuits
   - kg/prova
   - anno/2016
   - paese/Brasile

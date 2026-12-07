@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2025 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/conducting-sphere"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO 2025 — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/conducting-sphere,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -52,29 +52,7 @@ Code: Code
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 1 Sfere cariche (problema MC)
-(5,0 p. d.)
-Di tre identiche sfere metalliche mostrate, sfera A è carica con una carica $Q$.
-Le sfere B e C sono inizialmente non cariche. Prima di tutto,
-Le due sfere A e B sono state portate in conduzione
-Contact and then separated again.
-A
-$Q$
-B
-C
-Lo stesso viene poi fatto a sua volta con sfere A e C e finalmente con sfere B e C.
-Si può supporre che solo le due sfere siano state messe in contatto in un dato momento.
-influenzano l'uno l'altro, mentre il terzo è situato lontano.
-Che carica sphere C porta alla fine?
-A $\dfrac{1}{4}Q$
-B $\dfrac{1}{3}Q$
-C $\dfrac{3}{8}Q$
-D $\dfrac{1}{2}Q$
-Answer section
-Calcoli e spiegazioni
-Corretta risposta:
-55° IPhO 2025 - 2° Round Exam
-Codice: Codice
+Problema 1 Sfere cariche (problema MC) (5,0 punti) Delle tre sfere metalliche identiche mostrate, la sfera A è caricata con una carica $Q$. Le sfere B e C sono inizialmente scariche. Innanzitutto, le due sfere A e B vengono messe a contatto conduttivo e poi separate di nuovo. A $Q$ B C Successivamente si procede allo stesso modo, in successione, con le sfere A e C e infine con le sfere B e C. Si può supporre che, in un dato momento, solo le due sfere messe a contatto influenzino l'una l'altra, mentre la terza si trova a grande distanza. Che carica ha alla fine la sfera C? A $\dfrac{1}{4}Q$ B $\dfrac{1}{3}Q$ C $\dfrac{3}{8}Q$ D $\dfrac{1}{2}Q$ Sezione delle risposte Calcoli e spiegazioni Risposta corretta: 55ª IPhO 2025 - 2º Turno Codice dell'esame: Codice
 
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Conservation Laws (metodo)|Conservation Laws]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -84,7 +62,7 @@ Codice: Codice
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2025 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/projectile"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO 2025 — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/projectile,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -114,20 +92,7 @@ Code: Code
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 2 Pietra cadente (problema MC)
-(5,0 p. d.)
-Una pietra cade verticalmente verso il basso. Nei primi tre secondi del caso copre la stessa distanza
-Come nell'ultimo secondo prima dell'impatto. La friczione deve essere trascurata durante il caso.
-A che velocità la pietra colpisce il terreno?
-A about $50\ \text{km h}^{-1}$
-B about $120\ \text{km h}^{-1}$
-C about $140\ \text{km h}^{-1}$
-D about $180\ \text{km h}^{-1}$
-Answer section
-Calcoli e spiegazioni
-Corretta risposta:
-55° IPhO 2025 - 2° Round Exam
-Codice: Codice
+Problema 2 Pietra in caduta (problema MC) (5,0 punti) Una pietra cade verticalmente verso il basso. Nei primi tre secondi di caduta percorre la stessa distanza che percorre nell'ultimo secondo prima dell'impatto. Durante la caduta si deve trascurare l'attrito. Con quale velocità la pietra colpisce il suolo? A circa $50\ \text{km h}^{-1}$ B circa $120\ \text{km h}^{-1}$ C circa $140\ \text{km h}^{-1}$ D circa $180\ \text{km h}^{-1}$ Sezione delle risposte Calcoli e spiegazioni Risposta corretta: 55ª IPhO 2025 - 2º Turno Codice dell'esame: Codice
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -137,7 +102,7 @@ Codice: Codice
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2025 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/magnet"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2025 — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/magnet,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -213,65 +178,16 @@ Code: Code
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 3 Forza magnetica (problema MC)
-(5,0 p. d.)
-In un esperimento, l'interazione di forze tra
-Un magnetino anello e un magnetino a barre è investigato. I poli dei due magneti sono, come mostrato in
-la figura, orientata nella stessa direzione. Il magnete a barre può essere spostato lungo il
-- Il punto di riferimento è il punto di riferimento. Il grafico mostra la forza sul
-bar magnet as a function of its position $x$ on
-l'asse.
-Magnete di ferro
-$40\ \text{mm}$
-Magnete ad anello
-0
-$x$
-$-60$
-$-40$
-$-20$
-20
-40
-60
-$-15$
-$-10$
-$-5$
-5
-10
-15
-$x$ / mm
-$F$ / N
-Fig. 1. Grafico della forza sul magnete di barra come funzione di posizione $x$.
-Dal grafico, le posizioni di equilibrio del magnete lungo l'asse possono essere
-Leggi. Una posizione di equilibrio è chiamata stabile se il magnete, dopo un piccolo
-Dislocazione, ritorna a questa posizione. Ora il magnete è girato, così che i poli
-di magneti sono orientati in direzioni opposte.
-Come sono molte posizioni di equilibrio stabile lungo l'asse sono lì per il magnete di barra in
-- Questo orientamento?
-A
-1
-B
-2
-C
-3
-D
-5
-Answer section
-Calcoli e spiegazioni
-55° IPhO 2025 - 2° Round Exam
-Codice: Codice
-Calcoli e spiegazioni (continuato)
-Corretta risposta:
-55° IPhO 2025 - 2° Round Exam
-Codice: Codice
+Problema 3 Forza magnetica (problema a scelta multipla) (5,0 punti). In un esperimento si studia l'interazione di forza tra un magnete ad anello e un magnete a barra. I poli dei due magneti sono orientati, come mostrato nella figura, nella stessa direzione. Il magnete a barra può essere spostato lungo l'asse mostrato. Il grafico mostra la forza agente sul magnete a barra in funzione della sua posizione $x$ sull'asse. Magnete a barra $40\ \text{mm}$ Magnete ad anello 0 $x$ $-60$ $-40$ $-20$ 20 40 60 $-15$ $-10$ $-5$ 5 10 15 $x$ / mm $F$ / N Fig. 1. Grafico della forza agente sul magnete a barra in funzione della posizione $x$. Dal grafico si possono leggere le posizioni di equilibrio del magnete a barra lungo l'asse. Una posizione di equilibrio è detta stabile se, dopo uno spostamento piccolo, il magnete ritorna in questa posizione. Ora il magnete a barra viene capovolto, cosicché i poli dei magneti sono orientati in direzioni opposte. Quante posizioni di equilibrio stabile lungo l'asse ci sono per il magnete a barra in questa orientazione? A 1 B 2 C 3 D 5 Sezione delle risposte Calcoli e spiegazioni 55ª IPhO 2025 - 2ª Prova Codice dell'esame: Codice Calcoli e spiegazioni (continuazione) Risposta corretta: 55ª IPhO 2025 - 2ª Prova Codice dell'esame: Codice
 
 
 <!--fig:start-->
 ![[_attachments/55_IPhO_2025_2Rd_Aufgaben/55_IPhO_2025_2Rd_Aufgaben_p4_f1.png]]
-* schema Magnetino anello e magnetino di bastone*
+*schema magnete ad anello e magnete a barra*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/55_IPhO_2025_2Rd_Aufgaben/55_IPhO_2025_2Rd_Aufgaben_p4_f2.png]]
-*grafico forza su magnete di staffa vs posizione x *
+*grafico della forza sul magnete fisso in funzione della posizione x*
 <!--fig:end-->
 
 **Topic:** [[Magnetism]]
@@ -282,7 +198,7 @@ Codice: Codice
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="IPhO 2025 — Quesito 4" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/gas"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="IPhO 2025 — Quesito 4" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/gas,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -312,20 +228,7 @@ Code: Code
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 4 Gas expansion (problema MC)
-(5,0 p. d.)
-Una quantità di gas ideale si espandono da uno stato iniziale a uno stato con doppio volume.
-Il gas funziona meglio se l'espansione è isobarica, cioè a pressione costante, o isotermica, cioè a temperatura costante?
-A. Il gas non funziona più nell'espansione isobarica.
-B Il gas non funziona più nell'espansione isotermica.
-C Il gas funziona allo stesso modo in entrambi i casi.
-D Con le informazioni fornite non si può decidere in quale caso più lavoro
-- E' finita.
-Answer section
-Calcoli e spiegazioni
-Corretta risposta:
-55° IPhO 2025 - 2° Round Exam
-Codice: Codice
+Problema 4 Espansione di un gas (problema MC) (5,0 punti) Una certa quantità di gas ideale si espande da uno stato iniziale a uno stato in cui il volume è il doppio. Il gas compie più lavoro se l'espansione è isobara, cioè a pressione costante, oppure isoterma, cioè a temperatura costante? A Il gas compie più lavoro nell'espansione isobara. B Il gas compie più lavoro nell'espansione isoterma. C Il gas compie lo stesso lavoro in entrambi i casi. D Con le informazioni fornite, non si può stabilire in quale caso il lavoro compiuto sia maggiore. Sezione delle risposte Calcoli e spiegazioni Risposta corretta: 55ª IPhO 2025 - 2º Turno Codice dell'esame: Codice
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]]
@@ -335,7 +238,7 @@ Codice: Codice
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="IPhO 2025 — Quesito 5" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/lens"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="IPhO 2025 — Quesito 5" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/lens,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -432,10 +335,14 @@ Codice: Codice
 ![[_attachments/55_IPhO_2025_2Rd_Aufgaben/55_IPhO_2025_2Rd_Aufgaben_p7_f3.png]]
 *diagramma ottico anello luminoso e lente*
 <!--fig:end-->
+**Topic:** [[Geometric Optics]]
+**Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Ray Tracing (metodo)|Ray Tracing]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Lens (object)|Lens]]
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="IPhO 2025 — Quesito 6" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="IPhO 2025 — Quesito 6" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,topic/special-relativity"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -469,24 +376,7 @@ Code: Code
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 6 Twigli su un viaggio (problema MC)
-(5,0 p. d.)
-Max e Sepp sono gemelli. Il loro 20° compleanno condiviso, Max parte dalla Terra
-in un viaggio nello spazio a velocità costante $\beta c$, dove $c$ è la velocità della luce
-e $0 < \beta < 1$. Exactly five years later suo fratello gemello Sepp anche parte e segue Max a
-$v = 0{,}8\,c$.
-Il giorno in cui Sepp si ritrova con suo fratello Max, si rendono conto che i due possono ancora festeggiare
-il loro compleanno insieme, ma sono confusi. Max sta festeggiando il suo 36° compleanno.
-Che compleanno celebra Sepp?
-Un Sepp sta festeggiando il suo 30° compleanno.
-B Sepp sta festeggiando il suo 32° compleanno.
-C Sepp sta celebrando il suo 34° compleanno.
-D Sepp sta festeggiando il suo 40° compleanno.
-Answer section
-Calcoli e spiegazioni
-Corretta risposta:
-55° IPhO 2025 - 2° Round Exam
-Codice: Codice
+Problema 6: I gemelli in viaggio (problema MC) (5,0 punti). Max e Sepp sono gemelli. Nel giorno del loro ventesimo compleanno comune, Max parte dalla Terra per un viaggio nello spazio a velocità costante $\beta c$, dove $c$ è la velocità della luce e $0 < \beta < 1$. Esattamente cinque anni dopo, anche suo fratello gemello Sepp parte e segue Max a $v = 0{,}8\,c$. Nel giorno in cui Sepp raggiunge il fratello Max, si rendono conto che i due possono di nuovo festeggiare insieme il proprio compleanno, ma sono perplessi. Max sta festeggiando il proprio 36° compleanno. Quale compleanno sta festeggiando Sepp? A Sepp sta festeggiando il proprio 30° compleanno. B Sepp sta festeggiando il proprio 32° compleanno. C Sepp sta festeggiando il proprio 34° compleanno. D Sepp sta festeggiando il proprio 40° compleanno. Sezione delle risposte: Calcoli e spiegazioni Risposta corretta: 55ª IPhO 2025 - 2º turno Codice dell'esame: Codice
 
 **Topic:** [[Special Relativity]]
 **Metodi:** [[Lorentz Transformation (metodo)|Lorentz Transformation]]
@@ -496,7 +386,7 @@ Codice: Codice
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="IPhO 2025 — Quesito 7" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/wire"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="IPhO 2025 — Quesito 7" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/wire,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -569,62 +459,16 @@ the law of conservation of energy, write this down briefly.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 7 Campo magnetico di un filo battuto (problema MC)
-(5,0 p. d.)
-Un conduttore quadrato è stato creato da un pezzo di filo che,
-come mostrato insieme, può essere considerato come
-i bordi di una faccia di un cubo con lunghezza di bordo $a$. A voltage source with a voltage $U$
-è collegato alle estremità del conduttore. Di conseguenza, una corrente di magnitudo $I$ fluisce attraverso il conduttore.
-$I$
-$U$
-$B$
-$a$
-La corrente genera un campo magnetico nell'ambiente circostante il conduttore. Al centro del cubo
-questo ha una densità di flusso magnetico con una magnitudo $B$. La densità del flusso magnetico è un
-misura della forza del campo magnetico.
-Un altro pezzo del filo è ora bent così
-che corre lungo i bordi del cubo mostrato
-- Accanto. A voltage source with a voltage $U$
-è anche collegato alle estremità del filo.
-Come risultato, un corrente $I'$ fluisce attraverso il
-- Conductor.
-La resistenza dei lead può essere trascurata in entrambe le configurazioni.
-$I'$
-$U$
-$B'=$?
-$a$
-Qual è ora la magnitudo $B'$ della densità di flusso magnetico del campo magnetico generato da
-- attuale al centro del cubo?
-A
-$0$
-B
-$\dfrac{2}{\sqrt{3}}B$
-C
-$\dfrac{3}{2}B$
-D
-$\sqrt{3}\,B$
-Answer section
-Calcoli e spiegazioni
-55° IPhO 2025 - 2° Round Exam
-Codice: Codice
-Calcoli e spiegazioni (continuato)
-Corretta risposta:
-55° IPhO 2025 - 2° Round Exam
-Codice: Codice
-Long problemi
-Affronta i seguenti tre problemi in modo analogo negli spazi forniti. A differenza dei
-problemi di scelta multipla, non sono state indicate le opzioni di risposta. Descrivere la soluzione
-Quindi è facile da seguire, ma non è troppo lungo. Quindi se, per esempio, si utilizza
-La legge della conservazione dell'energia, scrivete brevemente.
+Problema 7: Campo magnetico di un filo piegato (problema a scelta multipla) (5,0 punti). Un conduttore quadrato viene ottenuto piegando un pezzo di filo che, come mostrato accanto, può essere considerato come i spigoli di una faccia di un cubo di lato $a$. Una sorgente di tensione con tensione $U$ è collegata agli estremi del conduttore. Di conseguenza, attraverso il conduttore scorre una corrente di intensità $I$. $I$ $U$ $B$ $a$ La corrente genera un campo magnetico nell'intorno del conduttore. Al centro del cubo, tale campo ha una densità di flusso magnetico di intensità $B$. La densità di flusso magnetico è una misura dell'intensità del campo magnetico. Ora un altro pezzo del filo viene piegato in modo che segua i spigoli del cubo mostrato accanto. Analogamente, una sorgente di tensione con tensione $U$ è collegata agli estremi del filo. Di conseguenza, attraverso il conduttore scorre una corrente $I'$. Nelle due configurazioni, la resistenza dei conduttori di collegamento può essere trascurata. $I'$ $U$ $B'=$? $a$ Qual è ora l'intensità $B'$ della densità di flusso magnetico del campo magnetico generato dalla corrente al centro del cubo? A $0$ B $\dfrac{2}{\sqrt{3}}B$ C $\dfrac{3}{2}B$ D $\sqrt{3}\,B$ Sezione delle risposte Calcoli e spiegazioni 55ª IPhO 2025 - 2º Turno Codice dell'esame: Codice Calcoli e spiegazioni (continuazione) Risposta corretta: 55ª IPhO 2025 - 2º Turno Codice dell'esame: Codice Problemi lunghi Lavora sugli altri tre problemi seguenti analogamente nelle caselle fornite. A differenza dei problemi a scelta multipla, non vengono fornite opzioni di risposta. Descrivi la tua soluzione in modo che sia facile da seguire ma non inutilmente lunga. Quindi, se per esempio usi la legge di conservazione dell'energia, scrivila brevemente.
 
 
 <!--fig:start-->
 ![[_attachments/55_IPhO_2025_2Rd_Aufgaben/55_IPhO_2025_2Rd_Aufgaben_p10_f4.png]]
-*filo piegato su cubo (primo schema) *
+*filo piegato su cubo (primo schema)*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/55_IPhO_2025_2Rd_Aufgaben/55_IPhO_2025_2Rd_Aufgaben_p10_f5.png]]
-*filo piegato su cubo (secondo schema) *
+*filo piegato su cubo (secondo schema)*
 <!--fig:end-->
 
 **Topic:** [[Magnetism]]
@@ -635,7 +479,7 @@ La legge della conservazione dell'energia, scrivete brevemente.
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="IPhO 2025 — Quesito 8" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/spring"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="IPhO 2025 — Quesito 8" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/spring,topic/oscillations-e-waves,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -760,114 +604,16 @@ Code: Code
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 8 Oscillazioni di ascensore
-(% di 20%)
-Sophia e Alexander usano l'ascensore di un edificio alto per esperimenti di fisica. Quando l'ascensore arriva a una fermata a
-Scalda, saltano in aria insieme all'interno della cabina. Notano che la cabina dell'ascensore oscilla verticalmente a destra
-dopo l'atterraggio. Vogliono indagare più da vicino e utilizzare un sensore di accelerazione per determinare il periodo di tempo.
-di questa oscillazione. In tal modo, trovano che il
-Il periodo di oscillazione $T$ dipende dal livello di oscillazione
-L'ascensore è attualmente in funzione.
-Si deve indagare su questo comportamento mediante un modello semplice. Si assuma che la cabina dell'ascensore sia sospesa unicamente a un cavo d'acciaio che si comporta come una molla elastica. La costante elastica $k$ del cavo può essere espressa come
+Problema 8 Oscillazioni dell'ascensore (20,0 punti) Sophia e Alexander utilizzano l'ascensore di un edificio alto per esperimenti di fisica. Quando l'ascensore si ferma a un piano, saltano insieme in aria all'interno della cabina. Notano che la cabina dell'ascensore oscilla verticalmente subito dopo l'arresto. Vogliono indagare più a fondo il fenomeno e utilizzano un sensore di accelerazione per determinare il periodo di questa oscillazione. Così facendo, scoprono che il periodo dell'oscillazione $T$ dipende dal piano in cui si trova attualmente l'ascensore. Devi indagare questo comportamento con un modello semplice. Si assuma che la cabina dell'ascensore sia sospesa unicamente a un cavo d'acciaio che si comporta come una molla elastica. La costante elastica $k$ del cavo può essere espressa come
 
 $$k = \frac{E A}{\ell}.$$
 
-(8.1)
-Qui $E$ denota il modulo elastico del cavo d'acciaio, $A$ il suo
-area di sezione trasversale e $\ell$ la lunghezza del cavo. La massa del cavo
-è da trascurare rispetto al massa della cabina.
-Supponiamo inoltre che la ruota di guida e il cavo siano
-completamente bloccato dal freno e che l'attrito può altrimenti
-- Non lo so.
-8. (a) Determinazione di un'espressione per la forza di ripristino
-la cabina dell'ascensore quando viene spostata nella direzione verticale di una piccola distanza $x$
-con $|x| \ll \ell$ dalla sua rispettiva posizione restante. (punto 2.0)
-Counterweight
-Cappella
-Rottura di guida
-Cable
-Brake
-Fig. 2. Sketch dell'ascensore
-con la sua sospensione.
-La forza di restauro porta ad un'oscillazione verticale della cabina dell'ascensore
-8.b) Date il periodo $T$ di questa oscillazione e esprime il periodo in termini di quantità $E$, $A$, $\ell$
-nonché la massa totale $m$ della cabina dell'ascensore con le persone al suo interno. (Punto di riferimento)
-55° IPhO 2025 - 2° Round Exam
-Codice: Codice
-La tabella seguente mostra i periodi di oscillazione $T$ determinati da Sophia e Alexander per
-Una tappa a vari piani. The ground floor (GF) is located approximately at ground level and each floor is about $3{,}0\ \text{m}$ high.
-Piano
-18
-16
-14
-12
-10
-8
-6
-4
-2
-GF
-$T$ / s
-$0{,}21$
-$0{,}23$
-$0{,}28$
-$0{,}29$
-$0{,}30$
-$0{,}33$
-$0{,}36$
-$0{,}38$
-$0{,}40$
-$0{,}42$
-$T'$ / s
-$0{,}24$
-$0{,}30$
-$0{,}32$
-$0{,}34$
-$0{,}38$
-$0{,}42$
-$0{,}43$
-$0{,}48$
-$0{,}50$
-$0{,}53$
-La riga inferiore della tabella con valori per $T'$ è necessaria solo nell'ultima parte del problema.
-8.c) Fare un grafico di $T^2$ come funzione del pavimento. Dall'altro lato, determinare
-- l'altezza approssimativa dell'edificio. (6,0 p.p.)
-Anche i rapporti di Alexander e Sophie motivano il loro circolo di amici. Ripetono il
-esperimento in un altro giorno con un'ulteriore massa di $500\ \text{kg}$ nella cabina dell'ascensore
-- I due hanno molti amici. I periodi di oscillazione determinati in questo caso sono elencati come $T'$ nella tabella sopra.
-8.d) Utilizzando i dati, determina approssimativamente la massa $m$ della cabina dell'ascensore con Sophia
-E Alexander in esso. (7,0 p.s.)
-Il modello considerato è solo un approccio più o meno buono alla realtà.
-8.e) Indicare almeno due aspetti fisici che in realtà probabilmente portano a deviazioni dal modello. (punto 2.0)
-Answer section
-8.a)
-Calcoli e spiegazioni
-Expression for the restoring force:
-55° IPhO 2025 - 2° Round Exam
-Codice: Codice
-8.b)
-Calcoli e spiegazioni
-Espressione per il periodo:
-8.c)
-Calcoli e spiegazioni
-55° IPhO 2025 - 2° Round Exam
-Codice: Codice
-Grafico
-Risultato per l'altezza del edificio:
-55° IPhO 2025 - 2° Round Exam
-Codice: Codice
-8.d)
-Calcoli e spiegazioni
-Risultato per la massa:
-8.e)
-Calcoli e spiegazioni
-55° IPhO 2025 - 2° Round Exam
-Codice: Codice
+(8.1) Qui $E$ denota il modulo elastico del cavo d'acciaio, $A$ la sua area della sezione trasversale e $\ell$ la lunghezza del cavo. La massa del cavo va trascurata rispetto alla massa della cabina. Si supponga inoltre che la puleggia motrice e il cavo siano completamente bloccati dal freno e che, altrimenti, l'attrito possa essere trascurato. 8.a) Determinare un'espressione per la forza di richiamo agente sulla cabina dell'ascensore quando questa viene spostata nella direzione verticale di una piccola distanza $x$, con $|x| \ll \ell$, rispetto alla rispettiva posizione di equilibrio. (2,0 punti) Contrappeso Cabina Puleggia motrice Cavo Freno Fig. 2. Schizzo dell'ascensore con il suo sistema di sospensione. La forza di richiamo determina un'oscillazione verticale della cabina dell'ascensore. 8.b) Dare il periodo $T$ di questa oscillazione ed esprimerlo in funzione delle grandezze $E$, $A$, $\ell$ nonché della massa totale $m$ della cabina dell'ascensore con le persone al suo interno. (3,0 punti) 55ª IPhO 2025 - Esame del 2° turno Codice: Codice La tabella seguente mostra i periodi di oscillazione $T$ determinati da Sophia e Alexander per una fermata ai vari piani. Il piano terra (GF) si trova approssimativamente al livello del suolo e ogni piano è alto circa $3{,}0\ \text{m}$. Piano 18 16 14 12 10 8 6 4 2 GF $T$ / s $0{,}21$ $0{,}23$ $0{,}28$ $0{,}29$ $0{,}30$ $0{,}33$ $0{,}36$ $0{,}38$ $0{,}40$ $0{,}42$ $T'$ / s $0{,}24$ $0{,}30$ $0{,}32$ $0{,}34$ $0{,}38$ $0{,}42$ $0{,}43$ $0{,}48$ $0{,}50$ $0{,}53$ La riga inferiore della tabella, con i valori per $T'$, è necessaria solo nell'ultima parte del problema. 8.c) Tracciare un grafico di $T^2$ in funzione del piano. Da esso, determinare l'altezza approssimativa dell'edificio. (6,0 punti) I resoconti di Alexander e Sophie motivano anche il loro gruppo di amici. Ripetono l'esperimento in un altro giorno con una massa aggiuntiva di $500\ \text{kg}$ nella cabina dell'ascensore: evidentemente i due hanno molti amici. I periodi di oscillazione determinati in questo caso sono elencati come $T'$ nella tabella sopra. 8.d) Utilizzando i dati, determinare approssimativamente la massa $m$ della cabina dell'ascensore con Sophia e Alexander al suo interno. (7,0 punti) Il modello considerato è solo un'approssimazione più o meno buona della realtà. 8.e) Indicare almeno due aspetti fisici che, nella realtà, probabilmente portano a deviazioni dal modello. (2,0 punti) Risposta alla sezione 8.a) Calcoli e spiegazioni Espressione per la forza di richiamo: 55ª IPhO 2025 - 2° Round Esame Codice: Codice 8.b) Calcoli e spiegazioni Espressione per il periodo: 8.c) Calcoli e spiegazioni 55ª IPhO 2025 - 2° Round Esame Codice: Codice Risultato del grafico per l'altezza dell'edificio: 55ª IPhO 2025 - 2° Round Esame Codice: Codice 8.d) Calcoli e spiegazioni Risultato per la massa: 8.e) Calcoli e spiegazioni 55ª IPhO 2025 - 2° Round Esame Codice: Codice
 
 
 <!--fig:start-->
 ![[_attachments/55_IPhO_2025_2Rd_Aufgaben/55_IPhO_2025_2Rd_Aufgaben_p12_f6.png]]
-*illustrazione ascensore con bilancia e persona*
+*illustrazione di un ascensore con una bilancia e una persona*
 <!--fig:end-->
 
 **Topic:** [[Oscillations & Waves]], [[Elasticity & Materials]]
@@ -878,7 +624,7 @@ Codice: Codice
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="IPhO 2025 — Quesito 9" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/photon"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="IPhO 2025 — Quesito 9" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/photon,topic/modern-quantum-physics,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -962,73 +708,24 @@ Code: Code
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 9 Stretcher ottico
-(5,0 pts.)
-I raggi laser possono essere utilizzati per manipolare oggetti microscopici, come cellule, in modo mirato.
-Uno strumento per questo è il cosiddetto stretcher ottico, che viene utilizzato per indagare l'elastic
-proprietà delle cellule. In questo problema, devi indagare su come funziona.
-Per questo, considerate una cella, presa in modo semplificato per essere a forma di cubo, con una lunghezza di $\ell =
-10\ \mu\text{m}$ and a refractive index of $n_2 = 1{,}45$. La cellula è situata in acqua, che ha un
-Indice di refrazione di $n_1 = 1{,}33$.
-Un fascio laser con una potenza $P = 500\ \text{mW}$ colpisce la cellula perpendicolare, come disegnato accanto. At the interfaces
-Un trasferimento di impulso avviene attraverso la riflessione. La frazione $R$ del
-fotoni incidenti riflessi all'interfaccia tra due
-media with refractive indices $n$ and $n'$ is
+Problema 9 Optical Stretcher (15,0 punti) I fasci laser possono essere utilizzati per manipolare in modo mirato oggetti microscopici, come le cellule. Uno strumento per questo è il cosiddetto Optical Stretcher, impiegato per indagare le proprietà elastiche delle cellule. In questo problema si deve studiare il suo funzionamento. A tal fine, si consideri una cellula, modellata in modo semplificato come un cubo, con lato di lunghezza $\ell = 10\ \mu\text{m}$ e indice di rifrazione $n_2 = 1{,}45$. La cellula si trova nell'acqua, che ha indice di rifrazione $n_1 = 1{,}33$. Un fascio laser di potenza $P = 500\ \text{mW}$ colpisce la cellula perpendicolarmente, come illustrato nello schizzo accanto. Alle interfacce avviene un trasferimento di quantità di moto tramite riflessione. La frazione $R$ dei fotoni incidenti riflessi all'interfaccia tra due mezzi con indici di rifrazione $n$ e $n'$ è
 
 $$R = \left(\frac{n - n'}{n + n'}\right)^2.$$
 
-Supponiamo che non si verifichi alcun tipo di assorbimento e che molteplici riflessioni nella cellula possano essere trascurate.
-$\ell$
-$n_1$
-$n_2$
-$n_1$
-Fig. 3. Un laser beam colpisce
-- La cella.
-Si indichi con $E$ l'energia di un fotone nel fascio laser e con $p$ la sua quantità di moto. Con
-Costante di Planck $h$: valgono le seguenti affermazioni indipendentemente dal mezzo in cui si trova il fotone.
+Si assuma che non vi sia assorbimento e che le riflessioni multiple all'interno della cella possano essere trascurate. $\ell$ $n_1$ $n_2$ $n_1$ Fig. 3. Un fascio laser colpisce la cella. Si indichi con $E$ l'energia di un fotone nel fascio laser e con $p$ la sua quantità di moto. Con la costante di Planck $h$, valgono le seguenti relazioni indipendentemente dal mezzo in cui si trova il fotone.
 
 $$E = h f \qquad \text{sowie} \qquad p = \frac{h}{\lambda}.$$
 
-Qui $f$ e $\lambda$ indicano la frequenza e la lunghezza d'onda del fotone, rispettivamente.
-9. (a) Usando le relazioni sopra, mostrare che il momento del fotone in un mezzo
-con index refractive $n$ può essere scritto come
+Qui $f$ e $\lambda$ denotano rispettivamente la frequenza e la lunghezza d'onda del fotone. 9.a) Utilizzando le relazioni sopra indicate, dimostrare che la quantità di moto del fotone in un mezzo avente indice di rifrazione $n$ può essere espressa come
 
 $$p = \frac{n E}{c},$$
 
-dove $c$ indica la velocità della luce in vuoto. (punto 2.0)
-9.b) Considerare l'impatto dei fotoni del fascio laser sul muro della cella frontale e determinare un'espressione per il trasferimento di momento $\Delta p_1$ al muro della cella. (4,0 p.)
-9.c) Derivare un'espressione per ciascuna delle forze $F_1$ e $F_2$ che agiscono sul fronte e sul retro
-cell wall, rispettivamente. (4,0 p.)
-Le due forze conducono entrambi ad un'accelerazione della cellula come un tutto e ad un
-deformazione della cellula lungo il raggio laser.
-9.d) Descrivere in che modo la cellula è deformata dalle forze. Calcolare entrambi
-la forza totale $F_1 + F_2$ sulla cellula e la forza di deformazione $F_D$. Quindi dare il
-rapporto della forza totale alla forza di deformazione. (5,0 p. d.)
-In pratica, vengono utilizzati due laser a contropropagazione di uguale frequenza e potenza.
-Questo cancella la forza totale sulla cellula, lasciando solo una forza deformante.
-Answer section
-55° IPhO 2025 - 2° Round Exam
-Codice: Codice
-9.a)
-Calcoli e spiegazioni
-9.b)
-Calcoli e spiegazioni
-Espressione per il trasferimento di impulso:
-55° IPhO 2025 - 2° Round Exam
-Codice: Codice
-9.c)
-Calcoli e spiegazioni
-Espressioni per le forze:
-9.d)
-Calcoli e spiegazioni
-Valori per le forze e il loro rapporto:
-55° IPhO 2025 - 2° Round Exam
-Codice: Codice
+dove $c$ indica la velocità della luce nel vuoto. (2,0 punti) 9.b) Si consideri l'impatto dei fotoni del fascio laser sulla parete frontale della cella e si determini un'espressione per il trasferimento di quantità di moto $\Delta p_1$ alla parete della cella. (4,0 punti) 9.c) Si ricavi un'espressione per ciascuna delle forze $F_1$ e $F_2$ che agiscono rispettivamente sulla parete frontale e su quella posteriore della cella. (4,0 punti) Le due forze determinano sia un'accelerazione della cella nel suo insieme sia una deformazione della cella lungo il fascio laser. 9.d) Si descriva in che modo le forze deformano la cella. Si calcolino sia la forza totale $F_1 + F_2$ agente sulla cella sia la forza di deformazione $F_D$. Si fornisca inoltre il rapporto tra la forza totale e la forza di deformazione. (5,0 punti) In pratica, si utilizzano due fasci laser che si propagano in direzioni opposte, con uguale frequenza e potenza. Ciò annulla la forza totale agente sulla cella, lasciando solo una forza deformante. Risposta alla sezione 55ª IPhO 2025 - 2º Turno Codice d'esame: Codice 9.a) Calcoli e spiegazioni 9.b) Calcoli e spiegazioni Espressione per il trasferimento di quantità di moto: 55ª IPhO 2025 - 2º Turno Codice d'esame: Codice 9.c) Calcoli e spiegazioni Espressioni per le forze: 9.d) Calcoli e spiegazioni Valori delle forze e loro rapporto: 55ª IPhO 2025 - 2º Turno Codice d'esame: Codice
 
 
 <!--fig:start-->
 ![[_attachments/55_IPhO_2025_2Rd_Aufgaben/55_IPhO_2025_2Rd_Aufgaben_p17_f7.png]]
-La tecnologia di controllo delle cellule colpiche (Fig. 3)*
+*laser che colpisce cellula (Fig. 3)*
 <!--fig:end-->
 
 **Topic:** [[Modern-Quantum Physics]], [[Geometric Optics]]
@@ -1039,7 +736,7 @@ La tecnologia di controllo delle cellule colpiche (Fig. 3)*
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="IPhO 2025 — Quesito 10" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/resistor,object/inductor,object/capacitor"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="IPhO 2025 — Quesito 10" data-tags="kg/prova,paese/Germania,comp/IPhO,cluster/Elettromagnetismo,object/resistor,object/inductor,object/capacitor,topic/circuits,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1156,106 +853,16 @@ Graph paper
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 10 Tangle del circuito
-(% di 20%)
-In una collezione di fisica ben ordinata ci sono tre piccoli
-scatole, ciascuna con due terminali elettrici. Le scatole contengono circuiti fatti di componenti identici: resistori
-con resistenza $R$, inductors with inductance $L$ e capacitors with capacitance $C$. In caselle A e B exactly one
-di ogni componente è installato, mentre in box C a
-further resistor with resistance value $R$ è connected, in modo che quattro
-Gli elementi in totale sono collegati.
-A
-B
-C
-Per scoprire come i componenti delle scatole sono collegati, le scatole sono collegate a
-una fonte di tensione AC con frequenza variabile e la resistenza apparente,
-i.e. la magnitudine dell'impedenza complessa, è determinata. Le seguenti grafiche mostrano le curve del
-le apparenti resistenze $|Z|$ delle boxes come funzione della frequenza angolare $\omega$ del voltaggio AC.
-A
-20
-40
-60
-80 100 120 140
-100
-200
-300
-400
-500
-$\omega / (10^3\ \text{s}^{-1})$
-$|Z| / \Omega$
-B
-20
-40
-60
-80 100 120 140
-100
-200
-300
-400
-500
-$\omega / (10^3\ \text{s}^{-1})$
-$|Z| / \Omega$
-C
-20
-40
-60
-80 100 120 140
-100
-200
-300
-400
-500
-$\omega / (10^3\ \text{s}^{-1})$
-$|Z| / \Omega$
-Fig. 4. Grafici delle apparenti resistenze $|Z|$ dei tre box a funzione della frequenza angolare
-$\omega$ della volta applicata AC.
-Potete assumere che tutti i componenti siano ideali e che gli elementi presenti nel
-Le scatole non sono né short-circuited né hanno terminali aperti. Circuiti che differiscono solo da
-Inverti l'ordine degli elementi in una connessione in serie o la disposizione dei
-Gli individui di una connessione parallela possono essere considerati equivalenti e
-Non è necessario considerarlo separatamente.
-10. (a) Fornisci tutti i possibili diagrammi di circuiti distinti per la costruzione dei tre box A, B e
-C che sono compatibili con le rispettive curve delle resistenze apparenti. Justify
-I circuiti e il perché di altri non sono possibili. (cfr.
-55° IPhO 2025 - 2° Round Exam
-Codice: Codice
-10.b) Usando i grafici, determinare i valori $R$, $L$ e $C$. (5,0 p. d.)
-Se le scatole A e B sono collegate in serie, la resistenza apparente del circuito
-a certe frequenze angolari della tensione applicata è esattamente $2R$.
-10.c) Determina i valori di queste frequenze angolari. (4,0 p.)
-Answer section
-10.a)
-Calcoli e spiegazioni
-55° IPhO 2025 - 2° Round Exam
-Codice: Codice
-10.b)
-Calcoli e spiegazioni
-Valori per $R$, $L$ e $C$:
-10.c)
-Calcoli e spiegazioni
-Valori per le frequenze angolari:
-55° IPhO 2025 - 2° Round Exam
-Codice: Codice
-Ulteriori fogli di lavoro
-55° IPhO 2025 - 2° Round Exam
-Codice: Codice
-Ulteriori fogli di lavoro
-55° IPhO 2025 - 2° Round Exam
-Codice: Codice
-Ulteriori fogli di lavoro
-55° IPhO 2025 - 2° Round Exam
-Codice: Codice
-Ulteriori fogli di lavoro
-Carta grafica
+Problema 10 Intreccio di circuiti (20,0 punti). In una collezione di fisica ben ordinata ci sono tre piccole scatole, ciascuna con due morsetti elettrici. Le scatole contengono circuiti realizzati con componenti identici: resistori con valore di resistenza $R$, induttori con induttanza $L$ e condensatori con capacità $C$. Nelle scatole A e B è installato esattamente un esemplare di ciascun componente, mentre nella scatola C è collegato un ulteriore resistore con valore di resistenza $R$, cosicché in totale quattro elementi sono collegati tra loro. A B C Per scoprire come sono collegati i componenti nelle scatole, le scatole vengono collegate a una sorgente di tensione alternata a frequenza variabile e si determina la resistenza apparente, cioè il modulo dell'impedenza complessa. I seguenti grafici mostrano le curve delle resistenze apparenti $|Z|$ delle scatole in funzione della frequenza angolare $\omega$ della tensione alternata. A 20 40 60 80 100 120 140 100 200 300 400 500 $\omega / (10^3\ \text{s}^{-1})$ $|Z| / \Omega$ B 20 40 60 80 100 120 140 100 200 300 400 500 $\omega / (10^3\ \text{s}^{-1})$ $|Z| / \Omega$ C 20 40 60 80 100 120 140 100 200 300 400 500 $\omega / (10^3\ \text{s}^{-1})$ $|Z| / \Omega$ Fig. 4. Grafici delle resistenze apparenti $|Z|$ delle tre scatole in funzione della frequenza angolare $\omega$ della tensione alternata applicata. Si può assumere che tutti i componenti siano ideali e che gli elementi nelle scatole non siano in cortocircuito né abbiano morsetti aperti. I circuiti che differiscono solo per lo scambio dell'ordine degli elementi in un collegamento in serie o per la disposizione dei singoli rami in un collegamento in parallelo possono essere considerati equivalenti e non devono essere presi in considerazione separatamente. 10.a) Fornite tutti i possibili e distinti schemi di circuito per la costruzione delle tre scatole A, B e C che siano compatibili con le rispettive curve delle resistenze apparenti. Giustificate i vostri circuiti e spiegate perché non ne esistono altri possibili. (11,0 punti.) 55ª IPhO 2025 - 2ª Prova Codice: Codice 10.b) Utilizzando i grafici, determinate i valori $R$, $L$ e $C$. (5,0 punti.) Se le scatole A e B sono collegate in serie, la resistenza apparente del circuito, a certe frequenze angolari della tensione applicata, è esattamente $2R$. 10.c) Determina i valori di queste frequenze angolari. (4,0 punti) Risposta alla sezione 10.a) Calcoli e spiegazioni 55ª IPhO 2025 - 2ª Prova Codice: Codice 10.b) Calcoli e spiegazioni Valori per $R$, $L$ e $C$: 10.c) Calcoli e spiegazioni Valori delle frequenze angolari: 55ª IPhO 2025 - 2ª Prova Codice: Codice Foglio di lavoro aggiuntivo 55ª IPhO 2025 - 2ª Prova Codice: Codice Foglio di lavoro aggiuntivo 55ª IPhO 2025 - 2ª Prova Codice: Codice Foglio di lavoro aggiuntivo 55ª IPhO 2025 - 2ª Prova Codice: Codice Foglio di lavoro aggiuntivo Carta millimetrata
 
 
 <!--fig:start-->
 ![[_attachments/55_IPhO_2025_2Rd_Aufgaben/55_IPhO_2025_2Rd_Aufgaben_p20_f8.png]]
-*schemi circuiti in scatole A, B, C*
+*schemi dei circuiti nelle scatole A, B, C*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/55_IPhO_2025_2Rd_Aufgaben/55_IPhO_2025_2Rd_Aufgaben_p20_f9.png]]
-*grafica impedenza
+*grafici dell'impedenza |Z| in funzione della frequenza A B C*
 <!--fig:end-->
 
 **Topic:** [[Circuits]], [[Oscillations & Waves]]

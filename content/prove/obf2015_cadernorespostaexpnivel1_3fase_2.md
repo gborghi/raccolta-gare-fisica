@@ -12,6 +12,7 @@ pdf: >-
 cluster: Meccanica
 n_problemi: '6'
 tags:
+  - topic/elasticity-e-materials
   - kg/prova
   - anno/2015
   - paese/Brasile

@@ -45,6 +45,7 @@ Il periodo orbitale della Luna intorno alla Terra è di 27,3 giorni. Il periodo 
 - **(E)** 29,5 giorni
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1lJRlivt02ec5BcHOt8SQAsZcMb0mJ71j/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/869aa411bb7e960388a02ceddfb9c927.pdf)
 
 **Topic:** [[Astrophysics]]
 **Metodi:** [[Kepler's Laws (metodo)|Kepler's Laws]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
@@ -91,6 +92,7 @@ Un buco circolare di raggio $R/2$ è scolpito da un disco circolare uniforme di 
 - **(E)** $2R/13$
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1lJRlivt02ec5BcHOt8SQAsZcMb0mJ71j/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/869aa411bb7e960388a02ceddfb9c927.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Symmetry Argument (metodo)|Symmetry Argument]]
@@ -99,7 +101,7 @@ Un buco circolare di raggio $R/2$ è scolpito da un disco circolare uniforme di 
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="HKPhO 2017 — Quesito 3" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/3,multidisciplina/mono,object/pendulum"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="HKPhO 2017 — Quesito 3" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/3,multidisciplina/mono,object/pendulum,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -133,6 +135,7 @@ Un orologio a pendolo di secondi perde 20 secondi al giorno al posto A ma guadag
 - **(E)** $8647 : 8639$
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1lJRlivt02ec5BcHOt8SQAsZcMb0mJ71j/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/869aa411bb7e960388a02ceddfb9c927.pdf)
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
@@ -163,7 +166,7 @@ A loop of chain of mass $M$ and length (circumference) $L$ rests on the slanted 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -179,11 +182,12 @@ Un ciclo di catena di massa $M$ e lunghezza (circumferenza) $L$ si posa sulla su
 - **(E)** Nessuna delle seguenti.
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1lJRlivt02ec5BcHOt8SQAsZcMb0mJ71j/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/869aa411bb7e960388a02ceddfb9c927.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 
 
 
@@ -225,6 +229,7 @@ La particella 1 di massa $m_1$ richiede tempo $t_1$ per scivolare dal riposo su 
 - **(E)** Dipende dai valori relativi delle masse.
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1lJRlivt02ec5BcHOt8SQAsZcMb0mJ71j/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/869aa411bb7e960388a02ceddfb9c927.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -267,6 +272,7 @@ Un satellite sta orbitando intorno alla Terra in orbita circolare a velocità $v
 - **(E)** un'orbita oscillante su una traiettoria circolare
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1lJRlivt02ec5BcHOt8SQAsZcMb0mJ71j/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/869aa411bb7e960388a02ceddfb9c927.pdf)
 
 **Topic:** [[Gravitation]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]]
@@ -313,6 +319,7 @@ Una nave spaziale in movimento con velocità iniziale $u$ si avvicina a Giove (c
 - **(E)** $\sqrt{u^2 + 4U^2 + 4uU\cos\phi}$
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1lJRlivt02ec5BcHOt8SQAsZcMb0mJ71j/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/869aa411bb7e960388a02ceddfb9c927.pdf)
 
 **Topic:** [[Gravitation]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -355,6 +362,7 @@ Un grande pezzo di granito viene messo a bordo di una barca, che galleggia in un
 - **(E)** Non può essere determinato senza i valori esatti delle densità di granito e acqua.
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1lJRlivt02ec5BcHOt8SQAsZcMb0mJ71j/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/869aa411bb7e960388a02ceddfb9c927.pdf)
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -401,6 +409,7 @@ Considerate una nave di massa $M$ e volume $V$ galleggiante in acqua con densit�
 - **(E)** $\sqrt{\rho V M} - M$
 
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1lJRlivt02ec5BcHOt8SQAsZcMb0mJ71j/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/869aa411bb7e960388a02ceddfb9c927.pdf)
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
@@ -431,7 +440,7 @@ A chain, of mass per unit length $\mu$, is hung vertically by an upward pull $P$
 **Topic:** [[Conservation of Momentum]]
 **Metodi:** [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -447,11 +456,12 @@ Una catena, di massa per lunghezza unitaria $\mu$, è appesa in verticale da un 
 - **(E)** $\ddot{l} = \dfrac{P}{2\mu l} - \dfrac{2v^2}{l} - g$
 
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1lJRlivt02ec5BcHOt8SQAsZcMb0mJ71j/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/869aa411bb7e960388a02ceddfb9c927.pdf)
 
 **Topic:** [[Conservation of Momentum]]
 **Metodi:** [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 
 
 
@@ -493,6 +503,7 @@ Un uomo con una palla di massa $m$ sulla mano sta seduto sul cesto appeso da un 
 - **(E)** $\dfrac{M+m}{8}g^2 t^2$
 
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1lJRlivt02ec5BcHOt8SQAsZcMb0mJ71j/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/869aa411bb7e960388a02ceddfb9c927.pdf)
 
 **Topic:** [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -539,6 +550,7 @@ Tre blocchi di massa rispettivamente di 10 kg, 5 kg e 1 kg sono posti sulla tavo
 - **(E)** $55.5\ \text{m s}^{-1}$
 
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1lJRlivt02ec5BcHOt8SQAsZcMb0mJ71j/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/869aa411bb7e960388a02ceddfb9c927.pdf)
 
 **Topic:** [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]]
@@ -555,47 +567,7 @@ Tre blocchi di massa rispettivamente di 10 kg, 5 kg e 1 kg sono posti sulla tavo
 
 Two blocks with masses 10 kg and 1 kg respectively are sitting on the frictionless tabletop as shown. The coefficients of static and kinetic friction on the interface between two blocks are 0.5 and 0.3 respectively. What is the acceleration of the 1 kg block relative to the 10 kg block if the horizontal force $F$ applied on the 10 kg block is 100 N?
 
-
-
-<figure class="tikz-fig">
-<!-- This file was generated by dvisvgm 3.2.2 -->
-<svg version='1.1' xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='161.97621pt' height='92.5235pt' viewBox='-68.01566 -68.01565 161.97621 92.5235'>
-<defs>
-<path id='g1-48' d='M4.582814-3.188045C4.582814-3.985056 4.533001-4.782067 4.184309-5.519303C3.726027-6.475716 2.909091-6.635118 2.49066-6.635118C1.892902-6.635118 1.165629-6.37609 .757161-5.449564C.438356-4.762142 .388543-3.985056 .388543-3.188045C.388543-2.440847 .428394-1.544209 .836862-.787049C1.265255 .019925 1.992528 .219178 2.480697 .219178C3.01868 .219178 3.775841 .009963 4.214197-.936488C4.533001-1.62391 4.582814-2.400996 4.582814-3.188045ZM2.480697 0C2.092154 0 1.504359-.249066 1.325031-1.205479C1.215442-1.803238 1.215442-2.719801 1.215442-3.307597C1.215442-3.945205 1.215442-4.60274 1.295143-5.140722C1.484433-6.326276 2.231631-6.41594 2.480697-6.41594C2.809465-6.41594 3.466999-6.236613 3.656289-5.250311C3.755915-4.692403 3.755915-3.935243 3.755915-3.307597C3.755915-2.560399 3.755915-1.882939 3.646326-1.24533C3.496887-.298879 2.929016 0 2.480697 0Z'/>
-<path id='g1-49' d='M2.929016-6.37609C2.929016-6.615193 2.929016-6.635118 2.699875-6.635118C2.082192-5.997509 1.205479-5.997509 .886675-5.997509V-5.688667C1.085928-5.688667 1.673724-5.688667 2.191781-5.947696V-.787049C2.191781-.428394 2.161893-.308842 1.265255-.308842H.946451V0C1.295143-.029888 2.161893-.029888 2.560399-.029888S3.825654-.029888 4.174346 0V-.308842H3.855542C2.958904-.308842 2.929016-.418431 2.929016-.787049V-6.37609Z'/>
-<path id='g1-103' d='M2.211706-1.713574C1.344956-1.713574 1.344956-2.709838 1.344956-2.938979C1.344956-3.20797 1.354919-3.526775 1.504359-3.775841C1.58406-3.895392 1.8132-4.174346 2.211706-4.174346C3.078456-4.174346 3.078456-3.178082 3.078456-2.948941C3.078456-2.67995 3.068493-2.361146 2.919054-2.11208C2.839352-1.992528 2.610212-1.713574 2.211706-1.713574ZM1.05604-1.325031C1.05604-1.364882 1.05604-1.594022 1.225405-1.793275C1.613948-1.514321 2.022416-1.484433 2.211706-1.484433C3.138232-1.484433 3.825654-2.171856 3.825654-2.938979C3.825654-3.307597 3.666252-3.676214 3.417186-3.905355C3.775841-4.244085 4.134496-4.293898 4.313823-4.293898C4.333748-4.293898 4.383562-4.293898 4.41345-4.283935C4.303861-4.244085 4.254047-4.134496 4.254047-4.014944C4.254047-3.845579 4.383562-3.726027 4.542964-3.726027C4.64259-3.726027 4.83188-3.795766 4.83188-4.024907C4.83188-4.194271 4.712329-4.513076 4.323786-4.513076C4.124533-4.513076 3.686177-4.4533 3.267746-4.044832C2.849315-4.373599 2.430884-4.403487 2.211706-4.403487C1.285181-4.403487 .597758-3.716065 .597758-2.948941C.597758-2.510585 .816936-2.132005 1.066002-1.92279C.936488-1.77335 .757161-1.444583 .757161-1.09589C.757161-.787049 .886675-.408468 1.195517-.209215C.597758-.039851 .278954 .388543 .278954 .787049C.278954 1.504359 1.265255 2.052304 2.480697 2.052304C3.656289 2.052304 4.692403 1.544209 4.692403 .767123C4.692403 .418431 4.552927-.089664 4.044832-.368618C3.516812-.647572 2.938979-.647572 2.331258-.647572C2.082192-.647572 1.653798-.647572 1.58406-.657534C1.265255-.697385 1.05604-1.006227 1.05604-1.325031ZM2.49066 1.823163C1.484433 1.823163 .797011 1.315068 .797011 .787049C.797011 .328767 1.175592-.039851 1.613948-.069738H2.201743C3.058531-.069738 4.174346-.069738 4.174346 .787049C4.174346 1.325031 3.466999 1.823163 2.49066 1.823163Z'/>
-<path id='g1-107' d='M1.05604-.757161C1.05604-.308842 .946451-.308842 .278954-.308842V0C.607721-.009963 1.075965-.029888 1.364882-.029888C1.663761-.029888 2.062267-.019925 2.460772 0V-.308842C1.793275-.308842 1.683686-.308842 1.683686-.757161V-1.783313L2.321295-2.331258C3.088418-1.275218 3.506849-.71731 3.506849-.537983C3.506849-.348692 3.337484-.308842 3.148194-.308842V0C3.427148-.009963 4.014944-.029888 4.224159-.029888C4.513076-.029888 4.801993-.019925 5.090909 0V-.308842C4.722291-.308842 4.503113-.308842 4.124533-.836862L2.859278-2.620174C2.849315-2.6401 2.799502-2.699875 2.799502-2.729763C2.799502-2.769614 3.506849-3.367372 3.606476-3.447073C4.234122-3.955168 4.652553-3.975093 4.861768-3.985056V-4.293898C4.572852-4.26401 4.443337-4.26401 4.164384-4.26401C3.805729-4.26401 3.188045-4.283935 3.048568-4.293898V-3.985056C3.237858-3.975093 3.337484-3.865504 3.337484-3.73599C3.337484-3.536737 3.198007-3.417186 3.118306-3.347447L1.713574-2.132005V-6.914072L.278954-6.804483V-6.495641C.976339-6.495641 1.05604-6.425903 1.05604-5.937733V-.757161Z'/>
-<path id='g0-70' d='M3.01868-3.237858H3.985056C4.732254-3.237858 4.811955-3.078456 4.811955-2.789539C4.811955-2.719801 4.811955-2.600249 4.742217-2.30137C4.722291-2.251557 4.712329-2.211706 4.712329-2.191781C4.712329-2.11208 4.772105-2.072229 4.83188-2.072229C4.931507-2.072229 4.931507-2.102117 4.98132-2.281445L5.529265-4.443337C5.559153-4.552927 5.559153-4.572852 5.559153-4.60274C5.559153-4.622665 5.539228-4.712329 5.439601-4.712329S5.330012-4.662516 5.290162-4.503113C5.080946-3.726027 4.851806-3.5467 4.004981-3.5467H3.098381L3.73599-6.07721C3.825654-6.425903 3.835616-6.465753 4.273973-6.465753H5.589041C6.814446-6.465753 7.043587-6.136986 7.043587-5.369863C7.043587-5.140722 7.043587-5.100872 7.013699-4.83188C6.993773-4.702366 6.993773-4.682441 6.993773-4.652553C6.993773-4.60274 7.023661-4.533001 7.113325-4.533001C7.222914-4.533001 7.232877-4.592777 7.252802-4.782067L7.452055-6.505604C7.481943-6.774595 7.43213-6.774595 7.183064-6.774595H2.30137C2.102117-6.774595 2.002491-6.774595 2.002491-6.575342C2.002491-6.465753 2.092154-6.465753 2.281445-6.465753C2.650062-6.465753 2.929016-6.465753 2.929016-6.286426C2.929016-6.246575 2.929016-6.22665 2.879203-6.047323L1.564134-.777086C1.464508-.388543 1.444583-.308842 .657534-.308842C.488169-.308842 .37858-.308842 .37858-.119552C.37858 0 .498132 0 .52802 0C.816936 0 1.554172-.029888 1.843088-.029888C2.171856-.029888 2.998755 0 3.327522 0C3.417186 0 3.536737 0 3.536737-.18929C3.536737-.268991 3.476961-.288917 3.476961-.298879C3.447073-.308842 3.427148-.308842 3.198007-.308842C2.978829-.308842 2.929016-.308842 2.67995-.328767C2.391034-.358655 2.361146-.398506 2.361146-.52802C2.361146-.547945 2.361146-.607721 2.400996-.757161L3.01868-3.237858Z'/>
-</defs>
-<g id='page1'>
-<path d='M-67.81641 24.3086V11.554687H93.7613V24.3086Z' fill='#ebebff'/>
-<path d='M-67.81641 24.3086V11.554687H93.7613V24.3086Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-13.957 11.554687V-45.1406H42.7383V11.554687Z' fill='#ffecd9'/>
-<path d='M-13.957 11.554687V-45.1406H42.7383V11.554687Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 61.94023 -25.8561)'>
-<use x='-59.311685' y='11.554419' xlink:href='#g1-49'/>
-<use x='-54.330346' y='11.554419' xlink:href='#g1-48'/>
-<use x='-46.028132' y='11.554419' xlink:href='#g1-107'/>
-<use x='-40.770044' y='11.554419' xlink:href='#g1-103'/>
-</g>
-<path d='M1.6328-45.1406V-67.8164H27.1445V-45.1406Z' fill='#ffecd9'/>
-<path d='M1.6328-45.1406V-67.8164H27.1445V-45.1406Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 64.43094 -65.5415)'>
-<use x='-59.311685' y='11.554419' xlink:href='#g1-49'/>
-<use x='-51.009471' y='11.554419' xlink:href='#g1-107'/>
-<use x='-45.751383' y='11.554419' xlink:href='#g1-103'/>
-</g>
-<path d='M-53.64063-16.793H-28.3242' stroke='#66f' fill='none' stroke-width='2.49069' stroke-miterlimit='10'/>
-<path d='M-20.50785-16.792968C-21.46879-17.039062-25.68754-18.43359-28.32426-19.94922V-13.63672C-25.68754-15.15234-21.46879-16.546875-20.50785-16.792968Z' fill='#66f'/>
-<path d='M-20.50785-16.792968C-21.46879-17.039062-25.68754-18.43359-28.32426-19.94922V-13.63672C-25.68754-15.15234-21.46879-16.546875-20.50785-16.792968Z' stroke='#66f' fill='none' stroke-width='2.49069' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 20.1998 -36.2814)'>
-<use x='-59.311685' y='11.554419' xlink:href='#g0-70'/>
-</g>
-</g>
-</svg>
-</figure>
-
-
+![[HKPhO_2017_p13_f1.png]]
 
 - **(A)** $6.77\ \text{m s}^{-2}$ to the left
 - **(B)** $6.77\ \text{m s}^{-2}$ to the right
@@ -615,47 +587,7 @@ Two blocks with masses 10 kg and 1 kg respectively are sitting on the frictionle
 
 Due blocchi di massa rispettivamente di 10 kg e 1 kg si trovano sul tavolo senza attrito come mostrato. I coefficienti di attrito statico e cinetico sull'interfaccia tra due blocchi sono rispettivamente 0,5 e 0,3. Qual è l'accelerazione del blocco da 1 kg rispetto al blocco da 10 kg se la forza orizzontale $F$ applicata al blocco da 10 kg è di 100 N?
 
-
-
-<figure class="tikz-fig">
-<!-- This file was generated by dvisvgm 3.2.2 -->
-<svg version='1.1' xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='161.97621pt' height='92.5235pt' viewBox='-68.01566 -68.01565 161.97621 92.5235'>
-<defs>
-<path id='g1-48' d='M4.582814-3.188045C4.582814-3.985056 4.533001-4.782067 4.184309-5.519303C3.726027-6.475716 2.909091-6.635118 2.49066-6.635118C1.892902-6.635118 1.165629-6.37609 .757161-5.449564C.438356-4.762142 .388543-3.985056 .388543-3.188045C.388543-2.440847 .428394-1.544209 .836862-.787049C1.265255 .019925 1.992528 .219178 2.480697 .219178C3.01868 .219178 3.775841 .009963 4.214197-.936488C4.533001-1.62391 4.582814-2.400996 4.582814-3.188045ZM2.480697 0C2.092154 0 1.504359-.249066 1.325031-1.205479C1.215442-1.803238 1.215442-2.719801 1.215442-3.307597C1.215442-3.945205 1.215442-4.60274 1.295143-5.140722C1.484433-6.326276 2.231631-6.41594 2.480697-6.41594C2.809465-6.41594 3.466999-6.236613 3.656289-5.250311C3.755915-4.692403 3.755915-3.935243 3.755915-3.307597C3.755915-2.560399 3.755915-1.882939 3.646326-1.24533C3.496887-.298879 2.929016 0 2.480697 0Z'/>
-<path id='g1-49' d='M2.929016-6.37609C2.929016-6.615193 2.929016-6.635118 2.699875-6.635118C2.082192-5.997509 1.205479-5.997509 .886675-5.997509V-5.688667C1.085928-5.688667 1.673724-5.688667 2.191781-5.947696V-.787049C2.191781-.428394 2.161893-.308842 1.265255-.308842H.946451V0C1.295143-.029888 2.161893-.029888 2.560399-.029888S3.825654-.029888 4.174346 0V-.308842H3.855542C2.958904-.308842 2.929016-.418431 2.929016-.787049V-6.37609Z'/>
-<path id='g1-103' d='M2.211706-1.713574C1.344956-1.713574 1.344956-2.709838 1.344956-2.938979C1.344956-3.20797 1.354919-3.526775 1.504359-3.775841C1.58406-3.895392 1.8132-4.174346 2.211706-4.174346C3.078456-4.174346 3.078456-3.178082 3.078456-2.948941C3.078456-2.67995 3.068493-2.361146 2.919054-2.11208C2.839352-1.992528 2.610212-1.713574 2.211706-1.713574ZM1.05604-1.325031C1.05604-1.364882 1.05604-1.594022 1.225405-1.793275C1.613948-1.514321 2.022416-1.484433 2.211706-1.484433C3.138232-1.484433 3.825654-2.171856 3.825654-2.938979C3.825654-3.307597 3.666252-3.676214 3.417186-3.905355C3.775841-4.244085 4.134496-4.293898 4.313823-4.293898C4.333748-4.293898 4.383562-4.293898 4.41345-4.283935C4.303861-4.244085 4.254047-4.134496 4.254047-4.014944C4.254047-3.845579 4.383562-3.726027 4.542964-3.726027C4.64259-3.726027 4.83188-3.795766 4.83188-4.024907C4.83188-4.194271 4.712329-4.513076 4.323786-4.513076C4.124533-4.513076 3.686177-4.4533 3.267746-4.044832C2.849315-4.373599 2.430884-4.403487 2.211706-4.403487C1.285181-4.403487 .597758-3.716065 .597758-2.948941C.597758-2.510585 .816936-2.132005 1.066002-1.92279C.936488-1.77335 .757161-1.444583 .757161-1.09589C.757161-.787049 .886675-.408468 1.195517-.209215C.597758-.039851 .278954 .388543 .278954 .787049C.278954 1.504359 1.265255 2.052304 2.480697 2.052304C3.656289 2.052304 4.692403 1.544209 4.692403 .767123C4.692403 .418431 4.552927-.089664 4.044832-.368618C3.516812-.647572 2.938979-.647572 2.331258-.647572C2.082192-.647572 1.653798-.647572 1.58406-.657534C1.265255-.697385 1.05604-1.006227 1.05604-1.325031ZM2.49066 1.823163C1.484433 1.823163 .797011 1.315068 .797011 .787049C.797011 .328767 1.175592-.039851 1.613948-.069738H2.201743C3.058531-.069738 4.174346-.069738 4.174346 .787049C4.174346 1.325031 3.466999 1.823163 2.49066 1.823163Z'/>
-<path id='g1-107' d='M1.05604-.757161C1.05604-.308842 .946451-.308842 .278954-.308842V0C.607721-.009963 1.075965-.029888 1.364882-.029888C1.663761-.029888 2.062267-.019925 2.460772 0V-.308842C1.793275-.308842 1.683686-.308842 1.683686-.757161V-1.783313L2.321295-2.331258C3.088418-1.275218 3.506849-.71731 3.506849-.537983C3.506849-.348692 3.337484-.308842 3.148194-.308842V0C3.427148-.009963 4.014944-.029888 4.224159-.029888C4.513076-.029888 4.801993-.019925 5.090909 0V-.308842C4.722291-.308842 4.503113-.308842 4.124533-.836862L2.859278-2.620174C2.849315-2.6401 2.799502-2.699875 2.799502-2.729763C2.799502-2.769614 3.506849-3.367372 3.606476-3.447073C4.234122-3.955168 4.652553-3.975093 4.861768-3.985056V-4.293898C4.572852-4.26401 4.443337-4.26401 4.164384-4.26401C3.805729-4.26401 3.188045-4.283935 3.048568-4.293898V-3.985056C3.237858-3.975093 3.337484-3.865504 3.337484-3.73599C3.337484-3.536737 3.198007-3.417186 3.118306-3.347447L1.713574-2.132005V-6.914072L.278954-6.804483V-6.495641C.976339-6.495641 1.05604-6.425903 1.05604-5.937733V-.757161Z'/>
-<path id='g0-70' d='M3.01868-3.237858H3.985056C4.732254-3.237858 4.811955-3.078456 4.811955-2.789539C4.811955-2.719801 4.811955-2.600249 4.742217-2.30137C4.722291-2.251557 4.712329-2.211706 4.712329-2.191781C4.712329-2.11208 4.772105-2.072229 4.83188-2.072229C4.931507-2.072229 4.931507-2.102117 4.98132-2.281445L5.529265-4.443337C5.559153-4.552927 5.559153-4.572852 5.559153-4.60274C5.559153-4.622665 5.539228-4.712329 5.439601-4.712329S5.330012-4.662516 5.290162-4.503113C5.080946-3.726027 4.851806-3.5467 4.004981-3.5467H3.098381L3.73599-6.07721C3.825654-6.425903 3.835616-6.465753 4.273973-6.465753H5.589041C6.814446-6.465753 7.043587-6.136986 7.043587-5.369863C7.043587-5.140722 7.043587-5.100872 7.013699-4.83188C6.993773-4.702366 6.993773-4.682441 6.993773-4.652553C6.993773-4.60274 7.023661-4.533001 7.113325-4.533001C7.222914-4.533001 7.232877-4.592777 7.252802-4.782067L7.452055-6.505604C7.481943-6.774595 7.43213-6.774595 7.183064-6.774595H2.30137C2.102117-6.774595 2.002491-6.774595 2.002491-6.575342C2.002491-6.465753 2.092154-6.465753 2.281445-6.465753C2.650062-6.465753 2.929016-6.465753 2.929016-6.286426C2.929016-6.246575 2.929016-6.22665 2.879203-6.047323L1.564134-.777086C1.464508-.388543 1.444583-.308842 .657534-.308842C.488169-.308842 .37858-.308842 .37858-.119552C.37858 0 .498132 0 .52802 0C.816936 0 1.554172-.029888 1.843088-.029888C2.171856-.029888 2.998755 0 3.327522 0C3.417186 0 3.536737 0 3.536737-.18929C3.536737-.268991 3.476961-.288917 3.476961-.298879C3.447073-.308842 3.427148-.308842 3.198007-.308842C2.978829-.308842 2.929016-.308842 2.67995-.328767C2.391034-.358655 2.361146-.398506 2.361146-.52802C2.361146-.547945 2.361146-.607721 2.400996-.757161L3.01868-3.237858Z'/>
-</defs>
-<g id='page1'>
-<path d='M-67.81641 24.3086V11.554687H93.7613V24.3086Z' fill='#ebebff'/>
-<path d='M-67.81641 24.3086V11.554687H93.7613V24.3086Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-13.957 11.554687V-45.1406H42.7383V11.554687Z' fill='#ffecd9'/>
-<path d='M-13.957 11.554687V-45.1406H42.7383V11.554687Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 61.94023 -25.8561)'>
-<use x='-59.311685' y='11.554419' xlink:href='#g1-49'/>
-<use x='-54.330346' y='11.554419' xlink:href='#g1-48'/>
-<use x='-46.028132' y='11.554419' xlink:href='#g1-107'/>
-<use x='-40.770044' y='11.554419' xlink:href='#g1-103'/>
-</g>
-<path d='M1.6328-45.1406V-67.8164H27.1445V-45.1406Z' fill='#ffecd9'/>
-<path d='M1.6328-45.1406V-67.8164H27.1445V-45.1406Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 64.43094 -65.5415)'>
-<use x='-59.311685' y='11.554419' xlink:href='#g1-49'/>
-<use x='-51.009471' y='11.554419' xlink:href='#g1-107'/>
-<use x='-45.751383' y='11.554419' xlink:href='#g1-103'/>
-</g>
-<path d='M-53.64063-16.793H-28.3242' stroke='#66f' fill='none' stroke-width='2.49069' stroke-miterlimit='10'/>
-<path d='M-20.50785-16.792968C-21.46879-17.039062-25.68754-18.43359-28.32426-19.94922V-13.63672C-25.68754-15.15234-21.46879-16.546875-20.50785-16.792968Z' fill='#66f'/>
-<path d='M-20.50785-16.792968C-21.46879-17.039062-25.68754-18.43359-28.32426-19.94922V-13.63672C-25.68754-15.15234-21.46879-16.546875-20.50785-16.792968Z' stroke='#66f' fill='none' stroke-width='2.49069' stroke-miterlimit='10'/>
-<g transform='matrix(1 0 0 1 20.1998 -36.2814)'>
-<use x='-59.311685' y='11.554419' xlink:href='#g0-70'/>
-</g>
-</g>
-</svg>
-</figure>
-
-
+![[HKPhO_2017_p13_f1.png]]
 
 - **(A)** $6.77\ \text{m s}^{-2}$ a sinistra
 - **(B)** $6.77\ \text{m s}^{-2}$ a destra
@@ -699,7 +631,7 @@ A uniform thin rod with mass $M$ and length $L$ is initially held at an angle $\
 
 <div class="qlang-split" data-lang="it"></div>
 
-Un'asta sottile e uniforme, di massa $M$ e lunghezza $L$, è tenuta inizialmente a un angolo $\theta_0$ rispetto al suolo. Una piccola tazza è fissata all'estremità superiore dell'asta, con l'apertura verso l'esterno, e nella tazza c'è una pallina, come in figura. La massa della tazza e della pallina è trascurabile. L'asta viene poi lasciata andare da ferma e cade a terra. Si assume che l'attrito col suolo basti a tenere fermo il punto di contatto tra l'asta e il suolo mentre l'asta cade. L'energia cinetica di rotazione dell'asta che ruota attorno a un'estremità con velocità angolare $\omega$ è $\frac{1}{6}ML^2\omega^2$. A quale angolo la palla inizierà a uscire dalla tazza, se l'attrito tra la tazza e la palla è trascurabile?
+Un'asta sottile e uniforme, di massa $M$ e lunghezza $L$, è tenuta inizialmente a un angolo $\theta_0$ rispetto al suolo. Una piccola tazza è fissata all'estremità superiore del bastone con la bocca rivolta verso l'esterno e una piccola palla viene messa all'interno della tazza, come mostrato nella figura. La massa della tazza e della palla sono entrambi trascurabili. La canna viene poi rilasciata dal riposo per colpire il terreno. Si presume che l'attrito del terreno sia sufficientemente grande da mantenere lo stesso punto di contatto tra l'asta e il terreno quando l'asta cade. L'energia cinetica di rotazione dell'asta che ruota attorno a un'estremità con velocità angolare $\omega$ è $\frac{1}{6}ML^2\omega^2$. A quale angolo la palla inizierà a uscire dalla tazza, se l'attrito tra la tazza e la palla è trascurabile?
 
 ![[HKPhO_2017_p14_f1.png]]
 
@@ -710,6 +642,7 @@ Un'asta sottile e uniforme, di massa $M$ e lunghezza $L$, è tenuta inizialmente
 - **(E)** $\cos^{-1}\left(\dfrac{3}{2}\sin\theta_0\right)$
 
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1lJRlivt02ec5BcHOt8SQAsZcMb0mJ71j/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/869aa411bb7e960388a02ceddfb9c927.pdf)
 
 **Topic:** [[Rotational Dynamics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
@@ -752,6 +685,7 @@ La diga di Grand Coulee è lunga 1270 m e alta 170 m. La potenza elettrica uscit
 - **(E)** $1.3 \times 10^6\ \text{m}^3$
 
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1lJRlivt02ec5BcHOt8SQAsZcMb0mJ71j/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/869aa411bb7e960388a02ceddfb9c927.pdf)
 
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Conservation of Energy (metodo)|Conservation of Energy]]
@@ -760,7 +694,7 @@ La diga di Grand Coulee è lunga 1270 m e alta 170 m. La potenza elettrica uscit
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="HKPhO 2017 — Quesito 16" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/3,multidisciplina/mono,object/spring"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="HKPhO 2017 — Quesito 16" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/3,multidisciplina/mono,object/spring,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -793,7 +727,7 @@ Una massa viene appesa al soffitto di un ascensore da una molla e inizialmente �
 
 
 
-<span class="atom-split" id="q17" data-atom="q17" data-title="HKPhO 2017 — Quesito 17" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/3,multidisciplina/mono,object/spring"></span>
+<span class="atom-split" id="q17" data-atom="q17" data-title="HKPhO 2017 — Quesito 17" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/3,multidisciplina/mono,object/spring,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -831,6 +765,7 @@ Una massa $m$ è attaccata a una molla e può oscillarsi. La velocità della mas
 - **(E)** $25\ \text{cm s}^{-2}$
 
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1lJRlivt02ec5BcHOt8SQAsZcMb0mJ71j/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/869aa411bb7e960388a02ceddfb9c927.pdf)
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -873,6 +808,7 @@ Un oggetto viene rilasciato dal riposo al tempo $t = 0$ ad un'altezza di $h$. Su
 - **(E)** $\infty$
 
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1lJRlivt02ec5BcHOt8SQAsZcMb0mJ71j/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/869aa411bb7e960388a02ceddfb9c927.pdf)
 
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
@@ -931,6 +867,7 @@ Trova il valore minimo di $v_B$ in modo che la particella B possa colpire la par
 - **(E)** $-v_A\dfrac{mg}{qE_0}\cos\left(\theta_A + \tan^{-1}\dfrac{d_A}{d_B}\right)$
 
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1lJRlivt02ec5BcHOt8SQAsZcMb0mJ71j/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/869aa411bb7e960388a02ceddfb9c927.pdf)
 
 **Topic:** [[Electromagnetism]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -973,6 +910,7 @@ Con la velocità minima e l'angolo sopra indicati, a che ora la particella B col
 - **(E)** $-\dfrac{\sqrt{d_A^2 + d_B^2}}{\omega d_A}\cos\left(\theta_A + \tan^{-1}\dfrac{d_A}{d_B}\right)$
 
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1lJRlivt02ec5BcHOt8SQAsZcMb0mJ71j/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/869aa411bb7e960388a02ceddfb9c927.pdf)
 
 **Topic:** [[Electromagnetism]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -1015,13 +953,13 @@ Give your answers correct to 3 significant figures, in SI units.
 
 "Spider-Man Salva un Treno"
 
-Nel film *Spider-Man 2*, Spider-Man usa le sue ragnatele per salvare un treno in fuga fermandolo (vedi le figure). Il treno viaggia a 80 miglia all'ora su un tratto di binario rettilineo. Ha sei carrozze e la massa di ciascuna carrozza è di 58.000 libbre. Spider-Man spara due fasci identici di ragnatele, uno da ciascuna mano; i fasci si ancorano saldamente agli edifici su entrambi i lati del treno. Con l'aiuto delle ragnatele, alla fine il treno viene fermato in 50 s. Gli edifici sono così vicini al treno che le ragnatele possono essere considerate parallele ai binari. Si assuma che ciascun fascio di ragnatele si comporti come una molla di costante elastica $k$ e che l'attrito sia trascurabile.
+Nel film *Spider-Man 2*, Spider-Man usa le sue reti di ragno per salvare un treno in fuga portandolo in fermo (vedi le figure). Il treno corre a 80 mph su una linea di ferro dritta. Ha sei carri e la massa di ogni carro è di 58.000 libbre. Spider-Man spara due identici fasci di ragni, un fascio da ogni mano, che si attacca saldamente agli edifici su entrambi i lati del treno. Con l'aiuto delle reti, il treno finisce per essere fermato in 50 secondi. Gli edifici sono così vicini al treno che le reti possono essere considerate parallele al treno. Si assuma che ciascun fascio di ragnatele si comporti come una molla di costante elastica $k$ e che l'attrito sia trascurabile.
 
 ![[HKPhO_2017_p21_f1.png]]
 
 **(a)** Trova l'estensione di ogni fascia web. L'estensione può essere considerata come la distanza percorsa dal treno durante la sua decelerazione dalle reti.
 
-**(b)** Trova la costante elastica $k$ di ogni fascia web.
+**(b)** Trova la costante di primavera $k$ di ogni fascia web.
 
 **(c)** Trova la tensione in ogni fascia web poco prima che il treno si ferma.
 
@@ -1211,6 +1149,7 @@ A space station orbits around the Earth at the height $h$ above the Earth's surf
 Una stazione spaziale orbita intorno alla Terra ad un'altezza $h$ sopra la superficie terrestre. Un piccolo satellite di massa $m$ viene lanciato dalla stazione spaziale per arrivare ad un'orbita geostazionaria, in modo tale che il satellite sia costantemente sopra una posizione fissa sulla superficie terrestre. Trova l'energia necessaria per lanciare il satellite. La Terra ha massa $M$, raggio $R$ e velocità angolare $\Omega$. La costante gravitazionale è $G$.
 
 **Fonte:** [Testo (PDF) — p.15](https://drive.google.com/file/d/1lJRlivt02ec5BcHOt8SQAsZcMb0mJ71j/view)
+**Risposta:** **\frac{GMm}{2(R+h)}-\frac{m}{2}(GM\Omega)^{2/3}** · *risposta dedotta, non ufficiale*
 
 **Topic:** [[Gravitation]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kepler's Laws (metodo)|Kepler's Laws]]

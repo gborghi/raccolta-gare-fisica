@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 1999 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,object/pendulum,object/rod"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 1999 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,object/pendulum,object/rod,topic/oscillations-e-waves,topic/rotational-dynamics,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -121,133 +121,127 @@ $\alpha_1$ y $\alpha_2$ para que el período $T$ no dependa de $\Delta t$ en la 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Un corpo che può oscillare liberamente attorno a un asse di sospensione, sotto l'azione del proprio peso, costituisce un pendolo fisico. Se il corpo ha massa $M$ e l'accelerazione di gravità nel luogo in cui si trova è $g$, si dimostra che il periodo di oscillazione, per piccoli spostamenti dalla posizione di equilibrio, è dato da
+Un corpo che può oscillare liberamente attorno a un asse di sospensione, sotto l'azione del proprio peso, costituisce un pendolo fisico. Se il corpo ha massa $M$ e l'accelerazione di gravità nel luogo in cui si trova è $g$, si dimostra che il periodo di oscillazione, per piccole deviazioni dalla posizione di equilibrio, è dato da
 
 $$T = 2\pi\sqrt{\frac{I}{Mgd}} \quad (1)$$
 
-dove $I$ è il momento d'inerzia del corpo rispetto all'asse di sospensione, e $d$ è la distanza dell'asse dal centro di massa del corpo.
-Un esempio semplice è dato da una bacchetta omogenea di lunghezza $l$, sospesa per una delle sue estremità, come mostra la figura 1.
+dove $I$ è il momento d'inerzia del corpo rispetto all'asse di sospensione, e $d$ è la distanza tra l'asse e il centro di massa del corpo. Un esempio semplice è costituito da una sbarra omogenea di lunghezza $l$, sospesa da uno dei suoi estremi, come mostrato nella figura 1.
 
- ASSE DI OSCILLAZIONE
+Asse di oscillazione
 
- $l$
+$l$
 
- Figura 1
+Figura 1
 
-Se le dimensioni trasversali della bacchetta sono piccole rispetto a $l$, il momento d'inerzia rispetto a un asse perpendicolare alla bacchetta e passante per una delle sue estremità è:
+Se le dimensioni trasversali della sbarra sono piccole rispetto a $l$, il momento d'inerzia rispetto a un asse perpendicolare alla sbarra e passante per uno dei suoi estremi è:
 
 $$I = \frac{Ml^2}{3}$$
 
-Domanda 1:
-Per una bacchetta di rame di $55\ \text{cm}$ di lunghezza, la cui massa è $M=500\ \text{g}$, qual è il periodo di oscillazione se la gravità nel luogo è $g=9.79\ \text{m/s}^2$?
+Domanda 1: Per un'asta di rame di lunghezza $55\ \text{cm}$ e massa $M=500\ \text{g}$, qual è il periodo di oscillazione se la gravità nel luogo è $g=9.79\ \text{m/s}^2$?
 
-Oggi sappiamo che i primi orologi di precisione furono costruiti basandosi sulla regolarità del periodo di un pendolo che in pratica è costituito da un corpo metallico, e per il quale il periodo è dato dall'equazione (1). Quando si richiede grande stabilità nel periodo di oscillazione, di fronte a cambiamenti delle condizioni esterne, è necessario tenere conto che le dimensioni di un corpo si alterano al variare della temperatura ambiente, secondo la legge di dilatazione lineare per un corpo omogeneo:
+Oggi sappiamo che i primi orologi di precisione furono costruiti sulla base della regolarità del periodo di un pendolo che, in pratica, è costituito da un corpo metallico e per il quale il periodo è dato dall'equazione (1). Quando è richiesta una grande stabilità del periodo di oscillazione, in presenza di variazioni delle condizioni esterne, è necessario tenere conto del fatto che le dimensioni di un corpo si modificano al variare della temperatura ambiente, in accordo con la legge della dilatazione lineare per un corpo omogeneo:
 
 $$\Delta l = \alpha\, l\, \Delta t$$
 
-dove $l$ è la lunghezza iniziale, $\Delta l$ la sua variazione di fronte a un cambiamento $\Delta t$ della temperatura e $\alpha$ è il coefficiente di dilatazione lineare.
+dove $l$ è la lunghezza iniziale, $\Delta l$ è la sua variazione in risposta a una variazione $\Delta t$ della temperatura e $\alpha$ è il coefficiente di dilatazione lineare.
 
-Domanda 2
-Se il valore del periodo calcolato precedentemente corrisponde a una temperatura ambiente di $20\ ^\circ\text{C}$, qual è il nuovo periodo del pendolo se la temperatura ambiente è salita fino a $30\ ^\circ\text{C}$ e il coefficiente di dilatazione lineare del rame è $\alpha=0.0000165\ ^\circ\text{C}^{-1}$?
+Domanda 2: Se il valore del periodo calcolato in precedenza corrisponde a una temperatura ambiente di $20\ ^\circ\text{C}$, qual è il nuovo periodo del pendolo se la temperatura ambiente è salita fino a $30\ ^\circ\text{C}$ e il coefficiente di dilatazione lineare del rame è $\alpha=0.0000165\ ^\circ\text{C}^{-1}$?
 
-Domanda 3
-Qual è la variazione del numero di periodi in un intervallo di $24$ ore, di fronte a questo cambiamento di temperatura?
+Domanda 3: Qual è la variazione nel numero di periodi in un intervallo di $24$ ore, in presenza di questa variazione di temperatura?
 
-Il problema che implica la dilatazione termica per la stabilità del periodo del pendolo può essere migliorato, mediante un progetto che fa uso di questo stesso effetto per compensarlo. Consideriamo come esempio il pendolo fisico della figura 2, il quale è costituito da due aste di materiale diverso unite per i loro estremi, con l'asse di sospensione passante per l'unione delle due aste, in modo perpendicolare a questa. Per semplicità supponiamo che le due aste abbiano uguale massa $M$, le loro lunghezze a $20\ ^\circ\text{C}$ siano $l_1$ e $l_2$ e $\alpha_1$ e $\alpha_2$ siano i loro coefficienti di dilatazione lineare. Le dimensioni trasversali di entrambe le aste sono piccole rispetto alle loro lunghezze.
+Il problema che la dilatazione termica comporta per la stabilità del periodo del pendolo può essere migliorato mediante una progettazione che sfrutta proprio questo effetto per compensarla. Consideriamo come esempio il pendolo fisico della figura 2, costituito da due aste di materiale diverso unite alle estremità, con l'asse di sospensione che passa per il punto di unione delle due aste, in modo perpendicolare a tale unione. Per semplicità, supponiamo che le due aste abbiano la stessa massa $M$, che le loro lunghezze a $20\ ^\circ\text{C}$ siano $l_1$ e $l_2$ e che $\alpha_1$ e $\alpha_2$ siano i loro coefficienti di dilatazione lineare. Le dimensioni trasversali di entrambe le aste sono piccole rispetto alle loro lunghezze.
 
- $l_2$
+$l_2$
 
- ASSE DI OSCILLAZIONE
+Asse di oscillazione
 
- $l_1$
+$l_1$
 
- Figura 2
+Figura 2
 
-Domanda 4
-Mostrare che l'espressione del periodo di oscillazione di questo pendolo per $l_1>l_2$ è data da
+Domanda 4: Dimostrare che l'espressione del periodo di oscillazione di questo pendolo per $l_1>l_2$ è data da
 
 $$T = 2\pi\sqrt{k\,\frac{(l_1^2 + l_2^2)}{g(l_1 - l_2)}}$$
 
-e trovare il valore numerico della costante $k$
-Aiuto: il momento d'inerzia di un corpo rispetto a un certo asse è la somma dei momenti d'inerzia di ciascuna delle parti del corpo, rispetto a quello stesso asse.
+y trovi il valore numerico della costante $k$ Aiuto: il momento d'inerzia di un corpo rispetto a un certo asse è la somma dei momenti d'inerzia di ciascuna delle parti del corpo, rispetto allo stesso asse.
 
-Domanda 5
-Qual è la dipendenza dalla temperatura del periodo calcolato nel punto precedente, nell'approssimazione lineare in $\Delta t=(t-20\ ^\circ\text{C})$?. Per questo si tenga conto che $\alpha_1\Delta t\ll1$ e $\alpha_2\Delta t\ll1$ ($\ll$ significa molto minore).
+Domanda 5: Qual è la dipendenza dalla temperatura del periodo calcolato nel punto precedente, nell'approssimazione lineare in $\Delta t=(t-20\ ^\circ\text{C})$? A tal fine, si tenga presente che $\alpha_1\Delta t\ll1$ e $\alpha_2\Delta t\ll1$ ($\ll$ significa molto minore).
 
-Aiuto: Se $x\ll1$ allora si verifica approssimativamente che per qualsiasi $r$ intero
+Aiuto: Se $x\ll1$, allora si verifica approssimativamente che per ogni $r$ intero
 
 $$(1 + x)^r \approx 1 + rx$$
 
-Quesito 6
-Per il caso in cui $l_1=2l_2$, qual è la condizione che deve essere soddisfatta tra
-$\alpha_1$ e $\alpha_2$ affinché il periodo $T$ non dipenda da $\Delta t$ nell'approssimazione lineare?
+Domanda 6 Nel caso di $l_1=2l_2$, qual è la condizione che deve essere soddisfatta tra $\alpha_1$ e $\alpha_2$ affinché il periodo $T$ non dipenda da $\Delta t$ nell'approssimazione lineare?
+
+**Topic:** [[Oscillations & Waves]], [[Rotational Dynamics]], [[Thermodynamics]]
+**Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Rod (object)|Rod]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1spQALWdjMBJ0-8d2eRMGBnQTgqU-AdRg/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-A body that can oscillate freely around a suspension axis, under the action of its own weight, constitutes a physical pendulum. If the body has mass $M$ and the acceleration due to gravity at the place where it is located is $g$, it is shown that the period of oscillation, for small displacements from the equilibrium position, is given by
+A body that can oscillate freely about a suspension axis under the action of its own weight constitutes a physical pendulum. If the body has mass $M$ and the acceleration due to gravity at the location where it is situated is $g$, it can be shown that the period of oscillation, for small displacements from the equilibrium position, is given by
 
 $$T = 2\pi\sqrt{\frac{I}{Mgd}} \quad (1)$$
 
-where $I$ is the moment of inertia of the body with respect to the suspension axis, and $d$ is the distance from the axis to the center of mass of the body.
-A simple example is given by a homogeneous rod of length $l$, suspended by one of its ends, as shown in figure 1.
+where $I$ is the moment of inertia of the body about the suspension axis, and $d$ is the distance from the axis to the center of mass of the body. A simple example is given by a homogeneous rod of length $l$, suspended from one of its ends, as shown in Figure 1.
 
- OSCILLATION AXIS
+Oscillation Axis
 
- $l$
+$l$
 
- Figure 1
+Figure 1
 
-If the transverse dimensions of the rod are small compared to $l$, the moment of inertia with respect to an axis perpendicular to the rod and passing through one of its ends is:
+If the transverse dimensions of the rod are small relative to $l$, the moment of inertia about an axis perpendicular to the rod and passing through one of its ends is:
 
 $$I = \frac{Ml^2}{3}$$
 
-Question 1:
-For a copper rod of length $55\ \text{cm}$, whose mass is $M=500\ \text{g}$, what is the period of oscillation if gravity at the location is $g=9.79\ \text{m/s}^2$?
+Question 1: For a copper rod of length $55\ \text{cm}$ and mass $M=500\ \text{g}$, what is the period of oscillation if the gravitational acceleration at the location is $g=9.79\ \text{m/s}^2$?
 
-Today we know that the first precision clocks were built based on the regularity of the period of a pendulum that is in practice constituted by a metallic body, and for which the period is given by equation (1). When great stability in the oscillation period is required, in the face of changes in external conditions, it is necessary to take into account that the dimensions of a body change when the ambient temperature varies, in accordance with the law of linear expansion for a homogeneous body:
+Today we know that the first precision clocks were built on the basis of the regularity of the period of a pendulum that is in practice constituted by a metallic body and for which the period is given by equation (1). When great stability of the oscillation period is required in the face of changes in external conditions, it is necessary to take into account that the dimensions of a body change when the ambient temperature varies, in accordance with the law of linear expansion for a homogeneous body:
 
 $$\Delta l = \alpha\, l\, \Delta t$$
 
-where $l$ is the initial length, $\Delta l$ its variation upon a change $\Delta t$ in temperature, and $\alpha$ is the coefficient of linear expansion.
+where $l$ is the initial length, $\Delta l$ is its variation in response to a change $\Delta t$ in temperature, and $\alpha$ is the linear expansion coefficient.
 
-Question 2
-If the value of the period calculated previously corresponds to an ambient temperature of $20\ ^\circ\text{C}$, what is the new period of the pendulum if the ambient temperature rose to $30\ ^\circ\text{C}$ and the coefficient of linear expansion of copper is $\alpha=0.0000165\ ^\circ\text{C}^{-1}$?
+Question 2 If the value of the period calculated earlier corresponds to an ambient temperature of $20\ ^\circ\text{C}$, what is the new period of the pendulum if the ambient temperature has risen to $30\ ^\circ\text{C}$ and the linear expansion coefficient of copper is $\alpha=0.0000165\ ^\circ\text{C}^{-1}$?
 
-Question 3
-What is the change in the number of periods over a span of $24$ hours, given this temperature change?
+Question 3: What is the change in the number of periods over a period of $24$ hours, given this temperature change?
 
-The problem involving thermal expansion for the stability of the pendulum period can be improved by means of a design that makes use of this same effect to compensate for it. Let us consider as an example the physical pendulum in figure 2, which consists of two rods of different material joined at their ends, with the suspension axis passing through the junction of the two rods, perpendicular to it. For simplicity we assume that the two rods have equal mass $M$, their lengths a $20\ ^\circ\text{C}$ are $l_1$ and $l_2$ and $\alpha_1$ and $\alpha_2$ are their coefficients of linear expansion. The transverse dimensions of both rods are small compared with their lengths.
+The problem that thermal expansion poses for the stability of the pendulum period can be mitigated by a design that uses this same effect to compensate for it. As an example, consider the physical pendulum shown in Figure 2; it consists of two rods made of different materials and joined at their ends, with the suspension axis passing through the junction of the two rods perpendicular to it. For simplicity, we assume that the two rods have equal mass $M$, that their lengths a $20\ ^\circ\text{C}$ are $l_1$ and $l_2$, and that $\alpha_1$ and $\alpha_2$ are their coefficients of linear thermal expansion. The transverse dimensions of both rods are small relative to their lengths.
 
- $l_2$
+$l_2$
 
- AXIS OF OSCILLATION
+Oscillation Axis
 
- $l_1$
+$l_1$
 
- Figure 2
+Figure 2
 
-Question 4
-Show that the expression for the oscillation period of this pendulum for $l_1>l_2$ is given by
+Question 4: Show that the expression for the period of oscillation of this pendulum for $l_1>l_2$ is given by
 
 $$T = 2\pi\sqrt{k\,\frac{(l_1^2 + l_2^2)}{g(l_1 - l_2)}}$$
 
-and find the numerical value of the constant $k$
-Hint: the moment of inertia of a body about a certain axis is the sum of the moments of inertia of each of the parts of the body about that same axis.
+and find the numerical value of the constant $k$. Help: the moment of inertia of a body about a given axis is the sum of the moments of inertia of each part of the body about that same axis.
 
-Question 5
-What is the dependence on temperature of the period calculated in the previous point, in the linear approximation in $\Delta t=(t-20\ ^\circ\text{C})$? For this, take into account that $\alpha_1\Delta t\ll1$ and $\alpha_2\Delta t\ll1$ ($\ll$ means much less).
+Question 5: What is the dependence on temperature of the period calculated in the previous point, in the linear approximation in $\Delta t=(t-20\ ^\circ\text{C})$? For this, note that $\alpha_1\Delta t\ll1$ and $\alpha_2\Delta t\ll1$ ($\ll$ means much smaller).
 
-Hint: If $x\ll1$ then it is approximately true that for any integer $r$
+Help: If $x\ll1$, then it is approximately true that for any integer $r$
 
 $$(1 + x)^r \approx 1 + rx$$
 
-Question 6
-For the case where $l_1=2l_2$, what is the condition that must be satisfied between
-$\alpha_1$ and $\alpha_2$ so that the period $T$ does not depend on $\Delta t$ in the linear approximation?
+Question 6 For the case where $l_1=2l_2$, what condition must be satisfied between $\alpha_1$ and $\alpha_2$ so that the period $T$ does not depend on $\Delta t$ in the linear approximation?
+
+**Topic:** [[Oscillations & Waves]], [[Rotational Dynamics]], [[Thermodynamics]]
+**Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Rod (object)|Rod]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1spQALWdjMBJ0-8d2eRMGBnQTgqU-AdRg/view)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 1999 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,object/beam,object/rope-string,object/pulley"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 1999 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,object/beam,object/rope-string,object/pulley,topic/rotational-dynamics,topic/conservation-of-energy,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -313,112 +307,91 @@ tiempo [s]
 **Topic:** [[Rotational Dynamics]], [[Conservation of Energy]], [[Circuits]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Beam (object)|Beam]], [[Rope/String (object)|Rope/String]], [[Pulley (object)|Pulley]]
+**Objects:** [[Beam (object)|Beam]], [[Rope-String (object)|Rope/String]], [[Pulley (object)|Pulley]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1spQALWdjMBJ0-8d2eRMGBnQTgqU-AdRg/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Una famiglia inglese tradizionale ha deciso di riciclare il suo castello del XII secolo controllando
-Un'impresa di architetti di fama. Il principale inconveniente che i cittadini devono affrontare è quello di
-La funzione di gestione del ponte è di automatizzare l'accesso al ponte di levamento.
-Castello su una fossa di coccodrilli. A causa del deterioramento che presenta è necessario
-sostituire le catene che lo fanno salire e incorporare un motore elettrico per
-alzare o abbassare il ponte levato. Gli architetti hanno scelto delle bellissime catene
-Le macchine sono state dotate di un'aria di calcolo di cui all'interno sono state riportate le macchine.
-Ma il primo tentativo ha bruciato il motore e poi le catene si sono rotte.
+Una tradizionale famiglia inglese ha deciso di riciclare il proprio castello del XII secolo, assumendo a tal fine un rinomato studio di architetti. Il principale inconveniente che devono affrontare i responsabili dei lavori è l'automazione del ponte levatoio che consente l'accesso al castello attraverso un fossato popolato da coccodrilli. A causa del deterioramento di cui è affetto, è necessario sostituire le catene che servono a sollevarlo e installare un motore elettrico per alzare o abbassare il ponte levatoio. Gli architetti hanno scelto delle belle catene dorate e hanno aggiunto un motore il cui colore della carcassa era in armonia con le catene; tuttavia, al primo tentativo hanno bruciato il motore e poi le catene si sono rotte.
 
-Per risolvere questo problema lo studio di architetti decide di affrontare il problema di una
-In modo più scientifico e decide di sottuococare a voi per il fine di realizzarli
-tutti i calcoli necessari per scegliere la catena e il dispositivo di
-un motore più conveniente. Per questo motivo, gli intervistatori ti fanno una serie di domande che devi fare.
-rispondere:
+Per risolvere questo problema, lo studio di architettura decide di affrontare la questione in modo più scientifico e decide di affidarle l'incarico in subappalto, con lo scopo che lei effettui tutti i calcoli necessari per scegliere la catena e il dispositivo motore più convenienti. A tal fine, lo studio le pone una serie di domande a cui lei deve rispondere:
 
-a) Il ponte levigante è costruito in legno massiccio, le sue dimensioni $5\ \text{m}$
-lunghezza, $2\ \text{m}$ di larghezza e $20\ \text{cm}$ di spessore (densità del legno è $1.2\ \text{gr/cm}^3$).
-Il ponte può ruotare attorno ad un asse che si appoggia alla base dell'ingresso al
-Il castello, e a ogni lato dell'altra estremità sono tenuti sentieri catena che permettono
-alzare e posizionarlo in posizione verticale o orizzontale. Supponendo che il ponte debba
-alzare molto lentamente:
+a) Il ponte levatoio è costruito in legno massello, con dimensioni $5\ \text{m}$
+di lunghezza, $2\ \text{m}$ di larghezza e $20\ \text{cm}$ di spessore (la densità del legno è $1.2\ \text{gr/cm}^3$). Il ponte può ruotare attorno a un asse che poggia sulla base dell'ingresso al castello, e su ciascun lato dell'altra estremità sono fissate delle catene che consentono di sollevarlo e di metterlo in posizione verticale o orizzontale. Supponendo che il ponte debba essere sollevato molto lentamente:
 
-a1) quale forza devono essere capaci di supportare le catene in funzione
-dell'angolo di inclinamento del ponte?
+a1) Qual è la forza che le catene devono essere in grado di sopportare in funzione dell'angolo di inclinazione del ponte?
 
-a2) Qual è la tensione massima che le catene supporteranno?
+a2) Qual è la tensione massima che le catene sopporteranno?
 
-a3) Graficare approssimativamente l'espressione ottenuta al punto a1).
+a3) Rappresenta graficamente in modo approssimativo l'espressione ottenuta nel punto a1).
 
 b) Il sistema di sollevamento del ponte è costituito da un cilindro (A) di $5\ \text{cm}$ di
-radio, in cui si avvolgono le catene, e ha adatta un pole (B) di $40\ \text{cm}$ di
-radio. La trasmissione è effettuata tramite questa polea e un'altra nel motore (C) unito
-attraverso una corda inestensibile e non scivolante sulle pole (B) o (C)
+Raggio, attorno al quale si avvolgono le catene, e ha attaccata una puleggia (B) di raggio $40\ \text{cm}$. La trasmissione avviene per mezzo di questa puleggia e di un'altra presente sul motore (C), collegate tramite una cinghia inestensibile che non slitta sulle pulegge (B) o (C).
 
-Se la coppia massima (o torque) che il motore può fornire senza bruciare è $60\ \text{N m}$
+Se la coppia massima (o momento torcente) che il motore può fornire senza bruciarsi è di $60\ \text{N m}$
 
-Qual è il radio massimo che può avere il pole (C) collegato al motore di
-In modo tale che non si superino le coppie massime?
+Qual è il raggio massimo che può avere la puleggia (C) fissata al motore in modo tale che non venga superato il coppia massima?
 
 c) L'intero sistema è montato utilizzando un motore alimentato da una fonte di
-corrente continua, con una differenza di potenziale di $220\ \text{V}$; si osserva che al rialzo
-Il ponte, il corrente fornita al motore, a seconda del tempo, ha la forma
-La situazione è stata osservata nella figura.
+Corrente continua, con una differenza di potenziale di $220\ \text{V}$; si osserva che, sollevando il ponte, la corrente fornita al motore, in funzione del tempo, ha la forma osservata nella figura.
 
 c1) Qual è la potenza massima fornita al motore?
 
-c2) Qual è il consumo totale di energia elettrica per alzare il ponte dal suo
-posizioni orizzontali fino a quando non sono verticali?
+c2) Qual è il consumo totale di energia elettrica necessario per sollevare il ponte dalla sua posizione orizzontale fino a quando non sarà verticale?
 
-c3) quanto è l'energia persa, dell'energia fornita in conformità del
-punto precedente, ogni volta che il ponte si alza?
-NOTA: CONSIDERARE SEGUATIVO L'energia cinetica del
-Può essere in ogni momento
+c3) Quanta è l'energia persa, rispetto all'energia fornita secondo il punto precedente, ogni volta che il ponte viene sollevato? NOTA: SI CONSIDERI TRASCURABILE L'ENERGIA CINETICA DEL PONTE IN OGNI ISTANTE
 
-Corrent [A]
-tempo [s]
+Corrente [A] tempo [s]
 
 **Topic:** [[Rotational Dynamics]], [[Conservation of Energy]], [[Circuits]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Beam (object)|Beam]], [[Rope/String (object)|Rope/String]], [[Pulley (object)|Pulley]]
+**Objects:** [[Beam (object)|Beam]], [[Rope-String (object)|Rope/String]], [[Pulley (object)|Pulley]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1spQALWdjMBJ0-8d2eRMGBnQTgqU-AdRg/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-A traditional English family has decided to recycle its 12th-century castle by hiring a famous architecture firm for that purpose. The main drawback faced by those in charge of the work is the automation of the drawbridge that allows access to the castle over a moat with crocodiles. Due to the deterioration it presents, it is necessary to replace the chains used to raise it and to install an electric motor to raise or lower the drawbridge. The architects chose some beautiful golden chains and added a motor whose casing color matched the chains; however, on their first attempt they burned out the motor and then the chains broke.
+A traditional English family has decided to renovate their 12th-century castle by hiring a renowned architectural firm for the purpose. The main challenge facing those in charge of the project is automating the drawbridge that provides access to the castle across a moat containing crocodiles. Due to its deterioration, it is necessary to replace the chains used to raise the bridge and to install an electric motor to raise or lower the drawbridge. The architects chose some beautiful golden chains and added a motor whose housing color matched the chains; however, on their first attempt, they burned out the motor, and afterward the chains broke.
 
-To solve this problem, the architecture firm decides to approach the problem in a more scientific way and decides to subcontract you for the purpose of carrying out all the necessary calculations to choose the most suitable chain and motor device. To that end, they ask you a series of questions that you must answer:
+To solve this problem, the architectural firm decides to approach the issue in a more scientific manner and decides to subcontract the task to you, with the aim of having you perform all the calculations needed to select the most suitable chain and motor unit. To this end, they will ask you a series of questions that you must answer:
 
-a) The drawbridge is built of solid wood, with dimensions $5\ \text{m}$ long, $2\ \text{m}$ wide, and $20\ \text{cm}$ thick (the density of the wood is $1.2\ \text{gr/cm}^3$).
-The bridge can rotate around an axis that rests on the base of the castle entrance, and on each side of the other end, respective chains are attached that allow it to be raised and placed in a vertical or horizontal position. Assuming that the bridge must be raised very slowly:
+a) The drawbridge is made of solid wood, and its dimensions are $5\ \text{m}$
+long, $2\ \text{m}$ wide and $20\ \text{cm}$ thick (the density of the wood is $1.2\ \text{gr/cm}^3$). The bridge can rotate about an axis supported at the base of the castle entrance, and on each side of the other end a chain is attached, allowing the bridge to be hoisted and placed in a vertical or horizontal position. Assuming that the bridge must be hoisted very slowly:
 
-a1) What is the force that the chains must be able to withstand as a function of the angle of inclination of the bridge?
+a1) What force must the chains be able to withstand as a function of the bridge's angle of inclination?
 
 a2) What is the maximum tension that the chains will withstand?
 
-a3) Approximately graph the expression obtained in point a1).
+a3) Sketch the expression obtained in part a1) approximately.
 
-b) The bridge lifting system consists of a cylinder (A) of radius $5\ \text{cm}$, on which the chains are wound, and attached to it is a pulley (B) of radius $40\ \text{cm}$. The transmission is carried out by means of this pulley and another one on the motor (C) joined by a belt that is inextensible and does not slip on pulleys (B) or (C)
+b) The bridge lifting system consists of a cylinder (A) of $5\ \text{cm}$ of
+A pulley with radius $40\ \text{cm}$, around which the chains are wound, has a pulley (B) attached to it. Power is transmitted by means of this pulley and another pulley on the motor (C), which are connected by an inextensible belt that does not slip on pulleys (B) or (C).
 
-If the maximum torque that the motor can provide without burning out is $60\ \text{N m}$
+If the maximum couple (or torque) that the motor can deliver without burning out is $60\ \text{N m}$
 
-what is the maximum radius that pulley (C) attached to the motor can have so that the maximum torque is not exceeded?
+What is the maximum radius that pulley (C), attached to the motor, can have such that the maximum torque is not exceeded?
 
-c) The entire system is assembled using a motor powered by a direct current source, with a potential difference of $220\ \text{V}$; it is observed that when lifting the bridge, the current supplied to the motor, as a function of time, has the form observed in the figure.
+c) The entire system is assembled using a motor powered by a source of
+Direct current, with a potential difference of $220\ \text{V}$; it is observed that when the bridge is raised, the current supplied to the motor, as a function of time, has the form shown in the figure.
 
 c1) What is the maximum power supplied to the motor?
 
-c2) What is the total electrical energy consumption to lift the bridge from its horizontal position until it is vertical?
+c2) What is the total electrical energy consumption required to raise the bridge from its horizontal position to the vertical position?
 
-c3) How much is the energy lost, of the energy supplied according to the previous point, each time the bridge is lifted?
-NOTE: CONSIDER THE KINETIC ENERGY OF THE
-BRIDGE NEGLIGIBLE AT ALL TIMES
+c3) What is the amount of energy lost, relative to the energy supplied as per the previous point, each time the bridge is raised? NOTE: CONSIDER THE BRIDGE'S KINETIC ENERGY TO BE NEGLIGIBLE AT ALL TIMES
 
-Current [A]
-time [s]
+Current [A] Time [s]
+
+**Topic:** [[Rotational Dynamics]], [[Conservation of Energy]], [[Circuits]]
+**Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Beam (object)|Beam]], [[Rope-String (object)|Rope/String]], [[Pulley (object)|Pulley]]
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1spQALWdjMBJ0-8d2eRMGBnQTgqU-AdRg/view)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 1999 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,object/star,object/planet"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 1999 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,object/star,object/planet,topic/astrophysics,topic/gravitation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -623,107 +596,57 @@ i) El valor absoluto de la pendiente de esa recta es $c$. Determine el valor
 
 <div class="qlang-split" data-lang="it"></div>
 
-Uno degli stati finali possibili dell'evoluzione di una stella è una stella di
-- I neutroni. In questo corpo, la materia si trova in uno stato molto alto
-La densità di questa superficie è così piccola rispetto a quella di una
-Una normale stella, come il Sole. Secondo i modelli attualmente accettati, i valori
-típicos para el radio $R$ y la masa $M$ de una estrella de neutrones son $R = 10\ \text{km}$ y
-$M = 3\times10^{30}\ \text{kg}$, rispettivamente.
+Uno degli stati finali possibili dell'evoluzione di una stella è la stella di neutroni. In tale corpo, la materia si trova in uno stato di densità molto elevata, per cui la sua estensione spaziale è molto piccola rispetto a quella di una stella normale, come il Sole. Secondo i modelli attualmente accettati, i valori tipici per il raggio $R$ e la massa $M$ di una stella di neutroni sono $R = 10\ \text{km}$ e $M = 3\times10^{30}\ \text{kg}$, rispettivamente.
 
-Domanda: Qual è la densità media di una stella di neutroni?
+Domanda a: Qual è la densità media di tale stella di neutroni?
 
-Domanda b: Che volume di acqua occuperebbe $1\ \text{m}^3$ se viene compressa fino a raggiungere la
-la densità della materia di una stella di neutroni?
+Domanda b: Che volume occuperebbe $1\ \text{m}^3$ di acqua, se venisse compressa fino a raggiungere la densità della materia di una stella di neutroni?
 
-Secondo la legge di gravitazione universale di Newton, due corpi
-sfere di massa $M_1$ e $M_2$, separate da una distanza $r$ tra i loro centri, si attraggono
-con una forza $F$, la cui magnitudine è data da:
+Secondo la legge di gravitazione universale di Newton, due corpi sferici di masse $M_1$ e $M_2$, separati da una distanza $r$ tra i loro centri, si attraggono reciprocamente con una forza $F$, il cui modulo è dato da:
 
 $$F = \frac{GM_1 M_2}{r^2}$$
 
-dove $G = 6.67\times10^{-11}\ \text{N m}^2/\text{kg}^2$ è la costante di gravità. Questa stessa legge è
-vale se uno dei corpi è sferico e l'altro è piccolo rispetto al primo.
+dove $G = 6.67\times10^{-11}\ \text{N m}^2/\text{kg}^2$ è la costante di gravitazione. La stessa legge vale se uno dei corpi è sferico e l'altro è piccolo rispetto al primo.
 
-Sappiamo anche che il peso di un corpo è la forza netta che si esercita su di esso,
-quando si trova a riposo sulla superficie di un pianeta o di una stella.
+Sappiamo inoltre che il peso di un corpo è la forza netta che agisce su di esso quando il corpo è in quiete sulla superficie di un pianeta o di una stella.
 
-Domanda c: Qual sarebbe il peso di uno studente il cui peso è $60\ \text{kg}$ sulla superficie
-della stella di neutroni?
+Domanda c: Quale sarebbe il peso di uno studente la cui massa è di $60\ \text{kg}$ sulla superficie della stella di neutroni?
 
-Se una stella o un pianeta è in rotazione, il peso di un corpo è diverso da quello di un altro.
-non ci sarà rotazione, visto che la forza centrifugante appare. (Ricorda che questa forza solo
-esiste per l'osservatore che si spezza con la terra).
+Se la stella o il pianeta è in rotazione, il peso di un corpo è diverso da quello che avrebbe in assenza di rotazione, poiché compare la forza centrifuga. (Ricordi che questa forza esiste solo per l'osservatore che ruota insieme alla Terra).
 
-Domanda d: Qual sarebbe il peso dello studente del punto c), situato sulla Terra,
-supposto sferica, nelle seguenti situazioni:
+Domanda d: Quale sarebbe il peso dello studente del punto c), collocato sulla Terra, supposta sferica, nelle seguenti situazioni:?
 
-i)
-Studente all'equatore. Terra che non si rompe.
-ii)
-Studente all'equatore. Terra che ruota normalmente attorno al suo asse.
-(iii)
-Studente al polo. Terra che non si rompe.
-iv)
-Studente al polo. Terra che ruota normalmente attorno al suo asse.
+i) Studente sull'equatore. Terra che non ruota. ii) Studente sull'equatore. Terra che ruota normalmente attorno al proprio asse. iii) Studente al polo. Terra che non ruota. iv) Studente al polo. Terra che ruota normalmente attorno al proprio asse.
 
-Nota: Massa della Terra $M_T = 5.98\times10^{24}\ \text{kg}$. Radio della Terra $R_T = 6.37\times10^3\ \text{km}$.
+Nota: Massa della Terra $M_T = 5.98\times10^{24}\ \text{kg}$. Raggio della Terra $R_T = 6.37\times10^3\ \text{km}$.
 
-La teoria della formazione delle stelle di neutroni indica che queste, in generale, devono essere
-essere dotati di una velocità di rotazione elevata sull'asse. Tuttavia, questa velocità
-Non può superare determinati limiti, perché se lo facesse, la stella si disarmerebbe.
+La teoria della formazione delle stelle di neutroni indica che queste, in generale, devono essere dotate di un'elevata velocità di rotazione attorno al proprio asse. Tuttavia, questa velocità non può superare certi limiti, poiché, se lo facesse, la stella si disintegrerebbe.
 
-E' la domanda: qual sarebbe la velocità angolare massima per la stella di neutroni di
-Il nostro esempio, supponendo che la stessa sia ancora spherico e densità.
-costante?
+Domanda e: quale sarebbe la velocità angolare massima per la stella di neutroni del nostro esempio, supponendo che essa mantenga la propria forma sferica e la propria densità costante?
 
-Le stelle di neutroni sono osservate rilevando le onde radio che emettono. Dichiarazione
-l'emissione ha un'intensità che varia periodicamente tra un valore massimo e zero.
-L'esposizione più semplice di questo fenomeno è che l'emissione si verifica in una regione
-limitato dalla superficie della stella, in una forma essenzialmente costante. In questo modo,
-se la stella gira, si osserva solo quando la zona emittente punta nella nostra direzione e
-E' scomparsa quando si nasconde. Quindi il periodo di variazione dell'intensità, $\tau$, è uguale a
-periodo di rotazione della stella.
+Le stelle di neutroni vengono osservate rilevando le onde radio che emettono. Tale emissione ha un'intensità che varia periodicamente tra un valore massimo e zero. La spiegazione più semplice di questo fenomeno è che l'emissione avviene in una regione limitata della superficie della stella, in modo essenzialmente costante. Così, se la stella ruota, l'emissione è osservabile solo quando la zona emissiva è rivolta verso di noi e scompare quando questa si nasconde. Pertanto, il periodo di variazione dell'intensità, $\tau$, è uguale al periodo di rotazione della stella.
 
-Questa pulsazione nell'intensità dell'emissione è la ragione per cui questi oggetti sono
-conosciuti come pulsari.
+Questa pulsazione nell'intensità dell'emissione è il motivo per cui questi oggetti sono noti come pulsar.
 
-Per il pulsare PSR1913+16, è stato osservato che il periodo di pulsazioni,
-$\tau$, inoltre varia periodicamente, aumentando e diminuendo, con un periodo di
-$T = 8\ \text{hrs}$. L'esplicazione più semplice di questo fenomeno è che il pulsare (la stella) si avvicina
-a noi negli intervalli in cui il periodo, $\tau$, diminuisce e si allontana quando aumenta
-(Fenomeno noto come effetto Doppler). Questo porta alla conclusione che il pulsare,
-oltre a girare su se stesso, descrive un'orbita a causa della presenza di un'altra stella
-di neutroni, simili al pulsare. Queste due stelle formano ciò che è noto come il nome
-di sistema binario. Ogni corpo che lo compone gira in orbita intorno
-del centro di massa del sistema.
+Per il pulsar PSR1913+16, si è osservato che il periodo delle pulsazioni, $\tau$, varia inoltre periodicamente, aumentando e diminuendo, con un periodo $T = 8\ \text{hrs}$. La spiegazione più semplice di questo fenomeno è che il pulsar (stella) si avvicina a noi negli intervalli in cui il periodo, $\tau$, diminuisce, e si allontana quando aumenta (fenomeno noto come effetto Doppler). Ciò porta alla conclusione che il pulsar, oltre a ruotare su se stesso, descrive un'orbita a causa della presenza di un'altra stella di neutroni, simile al pulsar. Queste due stelle formano ciò che è noto con il nome di sistema binario. Ciascuno dei corpi che lo compongono orbita attorno al centro di massa del sistema.
 
-Se supponiamo che le orbite siano circolari e che le stelle (una a una)
-pulsar e l'altra non) hanno la stessa massa,
+Se facciamo l'ipotesi che le orbite siano circolari e che le stelle (una è una pulsar e l'altra no) abbiano la stessa massa,
 
-Domanda f: Qual sarebbe il raggio di orbita del pulsare?
+Domanda f: quale sarebbe il raggio dell'orbita del pulsar?
 
-L'OLIMPIADA ARGENTINA
-FISICA 1999
+Olimpiade Argentina di Fisica 1999
 
 OAF'99
 
-PROBRAZIONE ESPERIMENTE - 11 ottobre 1999
+PROVA SPERIMENTALE - 11 ottobre 1999
 
-• Scrivi il tuo nome su tutti i fogli e elencati.
-• Ricorda che non puoi usare calcolatori programmabili né calcolatori di tipo
-altri materiali non inclusi nella prova, diversi dagli utensili di
-Scrittura.
-• Prima di iniziare a lavorare sul test sperimentale, leggere:
-attentamente ogni sua frase.
+• Scriva il suo nome su tutti i fogli e numeri questi ultimi. • Ricordi che non è possibile utilizzare calcolatrici programmabili né alcun altro materiale non incluso nella prova, ad eccezione degli strumenti di scrittura. • Prima di iniziare a lavorare sulla prova sperimentale, legga attentamente L'INTERO enunciato della prova.
 
 Nome:
 
-Numero di fogli consegnati:
-Olimpiada Argentina di Fisica
-1999
-Prova sperimentale
+Numero di fogli consegnati: Olimpiade Argentina di Fisica 1999 Prova Sperimentale
 
-Pendale fisico - Costante di ammortizzazione  Viscosità dell'aria
+Pendolo fisico - Costante di smorzamento – Viscosità dell'aria
 
 1.- Obiettivo:
 
@@ -731,87 +654,50 @@ Determinare sperimentalmente il valore del coefficiente di viscosità dell'aria.
 
 2.- Introduzione
 
-Un corpo che può oscillare liberamente attorno ad un asse di sospensione, sotto l'azione
-di peso, costituisce un pendolo fisico. Il movimento di un pendolo fisico ideale
-(in vuoto e senza rottura sul suo asse), è caratterizzata da una larghezza di
-oscillazione costante rispetto al tempo e al periodo $T$ dato da:
+Un corpo che può oscillare liberamente attorno a un asse di sospensione, sotto l'azione del proprio peso, costituisce un pendolo fisico. Il moto di un pendolo fisico ideale (nel vuoto e senza attrito sull'asse) è caratterizzato da un'ampiezza di oscillazione costante nel tempo e da un periodo $T$ dato da:
 
 $$T = 2\pi\sqrt{\frac{I}{Mgh}} \quad (1)$$
 
-dove: $I$ è il momento di inerzia del pendolo rispetto all'asse di sospensione,
-$M$, massa totale del pendolo
-$g$, il valore dell'accelerazione della gravità in loco
-$h$, la distanza dal centro di massa all'asse di sospensione.
+Dove: $I$ è il momento d'inerzia del pendolo rispetto all'asse di sospensione, $M$ è la massa totale del pendolo, $g$ è il valore dell'accelerazione di gravità nel luogo, $h$ è la distanza del centro di massa dall'asse di sospensione.
 
-Nota: questa espressione è valida per amplitudini inferiori a 8 sulla scala dell'apparecchio che
-Ud. - Sì, è disponibile.
+Nota: questa espressione è valida per ampiezze inferiori a 8 sulla scala dello strumento di cui dispone.
 
-Tuttavia, l'ampiezza e il periodo di un pendolo fisico reale sono solitamente visti
-Le persone che si trovano in questo paese sono colpite dalla resistenza dell'aria. Ciò rende l'ampiezza delle successive
-le oscillazioni diminuiscono, nel tempo, in modo che:
+Tuttavia, l'ampiezza e il periodo di un pendolo fisico reale sono di solito influenzati dalla resistenza offerta dall'aria. Ciò fa sì che l'ampiezza delle oscillazioni successive diminuisca, con il passare del tempo, nel modo seguente:
 
 $$A(t) = A_o\, e^{-ct}$$
 
-dove:
-$c$ è la costante di ammortizzazione e
-$A_o$, è l'ampiezza iniziale di oscillazione.
+Dove: $c$ è la costante di smorzamento e $A_o$ è l'ampiezza iniziale dell'oscillazione.
 
 In questo caso, il periodo è dato da:
 
 $$T = \frac{2\pi}{\sqrt{\dfrac{Mgh}{I} - c^2}}$$
 
-Il presente esperimento sarà condotto con un pendolo fisico, come quello rappresentato nella
-Figura 1. In esso sono stati installati schermi di cartone per aumentare l'effetto di
-l'ampiezza di oscillazione ammorbidita, a causa dell'azione dell'aria.
+Il presente esperimento sarà condotto con un pendolo fisico, come quello rappresentato nella Figura 1. Su di esso sono state collocate delle schermature di cartone per aumentare l'effetto di smorzamento dell'ampiezza dell'oscillazione, dovuto all'azione dell'aria.
 
-La costante ammortizzazione, $c$, sotto le presenti condizioni sperimentali è
-data da:
+La costante di smorzamento, $c$, nelle presenti condizioni sperimentali è data da:
 
 $$c = \frac{1000\, x_o\, \eta\, S}{2I} \quad (2)$$
 
-dove: $S$ è la superficie totale del pendolo perpendicolare alla direzione
-di movimento,
-$\eta$, il coefficiente di viscosità dell'aria e
-$x_o$, la distanza dal centro di massa dei cartoni all'asse di oscillazione.
+Dove: $S$ è la superficie totale che il pendolo presenta perpendicolarmente alla direzione del moto, $\eta$ è il coefficiente di viscosità dell'aria e $x_o$ è la distanza dal centro di massa dei cartoni all'asse di oscillazione.
 
-3.- Lista dei materiali
+3.- Elenco dei materiali
 
-•
-Un pendolo fisico.
-•
-Un supporto per il pendolo a scala graduata.
-•
-Un cronometro.
-•
-1 con 4 paia di cartoni quadrati di diverse dimensioni.
-• Regola.
-•
-- Stacco con un coltello. (OJO!!) Non toccare le cucchiaie)
-•
-2 pesci a forma di noci
-•
-Papero millimetrico.
-•
-Un torchista.
+• Un pendolo fisico. • Un supporto per il pendolo con scala graduata. • Un cronometro. • 1 busta contenente 4 coppie di cartoncini quadrati di dimensioni diverse. • Righello. • Tacco con lama. (ATTENZIONE!! Non toccare le lame) • 2 pesi a forma di dadi • Carta millimetrata. • Un cacciavite.
 
 4.- Procedura sperimentale
 
 4.1.- Decadimento dell'ampiezza in funzione del tempo
 
-a) Mantenere il pendolo sul supporto, assicurando che il bordo della lama sia viscibile
-seduta sulle candele segnate sul supporto.
-b) Usa lo scrocio per sbalzare il pendolo (vedi Figura 1) in modo che la
-Aglio indica la posizione dello zero.
-c) Prendi due cartoni di pari area e stringili, uno su ciascun lato del pendolo,
-come indicato in figura 1, utilizzando gli schegge forniti per tale scopo.
-d) Mantenere il pendolo sul supporto, assicurando che il bordo della cuchetta si vischi
-seduta sulle candele segnate sul supporto.
-e) Oscilla il pendolo e misura l'ampiezza $A(t)$ in funzione del tempo $t$.
-f) Confezionare una tabella con i valori misurati di ampiezza $A(t)$ e i valori di
-i corrispondenti valori di tempo $t$.
-g) Graficare il logaritmo naturale di $A$ in funzione del tempo.
-h) Tracciare la linea che meglio si adatta ai punti segnati.
-(i) Il valore assoluto della pendenza di tale retta è $c$. Determina il valore
+a) Monta il pendolo sul supporto, facendo attenzione che il bordo affilato della lama
+Si allinea alle tacche segnate sul supporto.
+b) Utilizzare la vite per bilanciare il pendolo (vedi Figura 1) in modo che la
+L'ago indica la posizione dello zero.
+c) Prendi due cartoni di uguale area e fissali, uno su ciascun lato del pendolo,
+Come indicato nella Figura 1, utilizzando le viti fornite a tale scopo.
+d) Montare il pendolo sul supporto, facendo attenzione che il bordo affilato della lama
+Si allinea alle tacche segnate sul supporto.
+e) Faccia oscillare il pendolo e misuri l'ampiezza $A(t)$ in funzione del tempo $t$.
+f) Compili una tabella con i valori misurati dell'ampiezza $A(t)$ e i corrispondenti valori di tempo $t$. g) Tracci il grafico del logaritmo naturale di $A$ in funzione del tempo. h) Tracci la retta che meglio si adatta ai punti segnati. i) Il valore assoluto della pendenza di tale retta è $c$. Determini il valore
 
 **Topic:** [[Astrophysics]], [[Gravitation]], [[Newtonian Mechanics]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Kepler's Laws (metodo)|Kepler's Laws]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -821,144 +707,111 @@ h) Tracciare la linea che meglio si adatta ai punti segnati.
 
 <div class="qlang-split" data-lang="en"></div>
 
-One of the possible final states of the evolution of a star is a neutron star. In such a body, matter is in a state of very high density, so its spatial extent is very small compared to that of a normal star, such as the Sun. According to currently accepted models, the typical values for the radius $R$ and the mass $M$ of a neutron star are $R = 10\ \text{km}$ and
-$M = 3\times10^{30}\ \text{kg}$, respectively.
+One of the possible end states of stellar evolution is a neutron star. In such an object, matter exists in a state of very high density, so its spatial extent is much smaller compared to that of a normal star such as the Sun. According to currently accepted models, the typical values for the radius $R$ and the mass $M$ of a neutron star are $R = 10\ \text{km}$ and $M = 3\times10^{30}\ \text{kg}$, respectively.
 
-Question a: What is the average density of such a neutron star?
+Question to: What is the average density of such a neutron star?
 
-Question b: What volume would $1\ \text{m}^3$ of water occupy, if it were compressed until reaching the density of the matter of a neutron star?
+Question b: What volume would $1\ \text{m}^3$ of water occupy if it were compressed to the density of neutron star matter?
 
-According to Newton's law of universal gravitation, two spherical bodies of masses $M_1$ and $M_2$, separated by a distance $r$ between their centers, attract each other with a force $F$, whose magnitude is given by:
+According to Newton's law of universal gravitation, two spherical bodies with masses $M_1$ and $M_2$, separated by a distance $r$ between their centers, attract each other with a force $F$, the magnitude of which is given by:
 
 $$F = \frac{GM_1 M_2}{r^2}$$
 
-where $G = 6.67\times10^{-11}\ \text{N m}^2/\text{kg}^2$ is the gravitational constant. This same law is valid if one of the bodies is spherical and the other is small compared to the first.
+where $G = 6.67\times10^{-11}\ \text{N m}^2/\text{kg}^2$ is the gravitational constant. This same law holds if one of the bodies is spherical and the other is small compared to the first.
 
-We also know that the weight of a body is the net force exerted on it, when it is at rest on the surface of a planet or star.
+We also know that the weight of a body is the net force exerted on it when it is at rest on the surface of a planet or star.
 
 Question c: What would be the weight of a student whose mass is $60\ \text{kg}$ on the surface of the neutron star?
 
-If the star or planet is rotating, the weight of a body is different from what it would have if there were no rotation, since the centrifugal force appears. (Remember that this force only exists for the observer rotating with the Earth).
+If the star or planet is rotating, the weight of a body is different from what it would be if there were no rotation, since centrifugal force appears. (Remember that this force exists only for an observer who rotates with the Earth.)
 
-Question d: What would be the weight of the student from point c), located on the Earth, assumed spherical, in the following situations:?
+Question d: What would be the weight of the student from point c), located on Earth assuming it is spherical, in the following situations?
 
-i)
-Student at the equator. Earth not rotating.
-ii)
-Student at the equator. Earth rotating normally around its axis.
-iii)
-Student at the pole. Earth not rotating.
-iv)
-Student at the pole. Earth rotating normally around its axis.
+i) Student at the equator. Earth not rotating. ii) Student at the equator. Earth rotating normally about its axis. iii) Student at the pole. Earth not rotating. iv) Student at the pole. Earth rotating normally about its axis.
 
 Note: Mass of the Earth $M_T = 5.98\times10^{24}\ \text{kg}$. Radius of the Earth $R_T = 6.37\times10^3\ \text{km}$.
 
-The theory of neutron star formation indicates that these, in general, must be endowed with a high rotation speed around their axis. However, this speed cannot exceed certain limits, since if it did the star would fall apart.
+The theory of neutron star formation suggests that, in general, neutron stars must have a high rate of rotation about their axis. However, this rate cannot exceed certain limits, since if it did, the star would disintegrate.
 
-Question e: what would be the maximum angular velocity for the neutron star in our example, assuming that it maintains its spherical shape and its constant density?
+Question e: What would be the maximum angular velocity for the neutron star in our example, assuming that it retains its spherical shape and constant density?
 
-Neutron stars are observed by detecting the radio waves they emit. This emission has an intensity that varies periodically between a maximum value and zero.
-The simplest explanation of this phenomenon is that the emission is produced in a limited region of the star's surface, in an essentially constant form. Thus, if the star rotates, it is only observed when the emitting zone points in our direction and disappears when it is hidden. Therefore, the period of variation of the intensity, $\tau$, is equal to the rotation period of the star.
+Neutron stars are observed by detecting the radio waves they emit. This emission has an intensity that varies periodically between a maximum value and zero. The simplest explanation for this phenomenon is that the emission occurs in a limited region on the star's surface and is essentially constant. Thus, if the star rotates, the emission is observed only when the emitting region points in our direction, and it disappears when the region is hidden from view. Therefore, the period of intensity variation, $\tau$, is equal to the star's rotation period.
 
-This pulsation in the emission intensity is the reason why these objects are known as pulsars.
+This pulsation in the emission intensity is why these objects are known as pulsars.
 
-For the pulsar PSR1913+16, it has been observed that the period of the pulsations,
-$\tau$, also varies periodically, increasing and decreasing, with a period
-$T = 8\ \text{hrs}$. The simplest explanation of this phenomenon is that the pulsar (star) approaches us during the intervals in which the period, $\tau$, decreases and moves away when it increases (a phenomenon known as the Doppler effect). This leads to the conclusion that the pulsar, in addition to rotating about itself, describes an orbit due to the presence of another neutron star, similar to the pulsar. These two stars form what is known as a binary system. Each of the bodies that compose it rotates in orbits around the center of mass of the system.
+For the pulsar PSR1913+16, it has been observed that the pulsation period, $\tau$, also varies periodically, increasing and decreasing, with a period of $T = 8\ \text{hrs}$. The simplest explanation for this phenomenon is that the pulsar (star) moves closer to us during the intervals when the period, $\tau$, decreases, and moves farther away when it increases (a phenomenon known as the Doppler effect). This leads to the conclusion that, in addition to rotating on its own axis, the pulsar follows an orbit due to the presence of another neutron star similar to the pulsar. These two stars form what is known as a binary system. Each of the bodies that make up the system orbits around the system's center of mass.
 
-If we make the assumption that the orbits are circular and that the stars (one a pulsar and the other not) have the same mass,
+If we assume that the orbits are circular and that the stars (one of which is a pulsar and the other is not) have the same mass,
 
-Question f: what would be the radius of the pulsar's orbit?
+Question f: What would be the radius of the pulsar's orbit?
 
-ARGENTINE OLYMPIAD
-OF PHYSICS 1999
+1999 Argentine Physics Olympiad
 
 OAF'99
 
 EXPERIMENTAL TEST - October 11, 1999
 
-• Write your name on all the sheets and number them.
-• Remember that programmable calculators or any other material not included in the test, apart from writing utensils, may not be used.
-• Before starting to work on the experimental test, carefully read ALL the statement of the test.
+• Write your name on all pages and number them. • Remember that you may not use programmable calculators or any other materials not included in the test, apart from writing utensils. • Before you begin working on the experimental test, read the entire test instructions carefully.
 
 Name:
 
-Number of sheets handed in:
-Argentine Olympiad of Physics
-1999
-Experimental Test
+Number of sheets submitted: Argentine Physics Olympiad 1999 Experimental Test
 
 Physical Pendulum - Damping Constant – Air Viscosity
 
 1.- Objective:
 
-Experimentally determine the value of the coefficient of air viscosity.
+Determine experimentally the value of the air viscosity coefficient.
 
 2.- Introduction
 
-A body that can oscillate freely around a suspension axis, under the action of its own weight, constitutes a physical pendulum. The motion of an ideal physical pendulum (in a vacuum and without friction at its axis) is characterized by having a constant oscillation amplitude with respect to time and a period $T$ given by:
+A body that can oscillate freely about a suspension axis under the action of its own weight constitutes a physical pendulum. The motion of an ideal physical pendulum (in a vacuum and with no friction at its axis) is characterized by a constant oscillation amplitude with respect to time and a period $T$ given by:
 
 $$T = 2\pi\sqrt{\frac{I}{Mgh}} \quad (1)$$
 
-where: $I$ is the moment of inertia of the pendulum with respect to the suspension axis,
-$M$, the total mass of the pendulum
-$g$, the value of the acceleration due to gravity at the location
-$h$, the distance from the center of mass to the suspension axis.
+Where: $I$ is the moment of inertia of the pendulum about the suspension axis, $M$ is the total mass of the pendulum, $g$ is the value of the acceleration due to gravity at the location, $h$ is the distance from the center of mass to the suspension axis.
 
-Note: This expression is valid for amplitudes lower than 8 on the scale of the apparatus you have.
+Note: This expression is valid for amplitudes less than 8 on the scale of the instrument you have.
 
-However, the amplitude and period of a real physical pendulum are usually affected by the resistance offered by the air. This causes the amplitude of successive oscillations to decrease as time passes, in the form:
+However, the amplitude and period of a real physical pendulum are usually affected by the resistance offered by the air. This causes the amplitude of successive oscillations to decrease over time in the following manner:
 
 $$A(t) = A_o\, e^{-ct}$$
 
-where:
- $c$ is the damping constant and
- $A_o$ is the initial oscillation amplitude.
+where: $c$ is the damping constant and $A_o$ is the initial oscillation amplitude.
 
 In this case, the period is given by:
 
 $$T = \frac{2\pi}{\sqrt{\dfrac{Mgh}{I} - c^2}}$$
 
-This experiment will be carried out with a physical pendulum, such as the one shown in Figure 1. Cardboard screens have been placed on it to increase the effect of damping of the oscillation amplitude due to the action of the air.
+This experiment will be carried out using a physical pendulum such as the one shown in Figure 1. Cardboard screens have been placed on it to increase the damping effect on the oscillation amplitude due to the action of air.
 
 The damping constant, $c$, under the present experimental conditions is given by:
 
 $$c = \frac{1000\, x_o\, \eta\, S}{2I} \quad (2)$$
 
-where: $S$ is the total surface that the pendulum presents perpendicular to the direction of motion,
-$\eta$ is the coefficient of air viscosity and
-$x_o$ is the distance from the center of mass of the cardboard pieces to the oscillation axis.
+Where: $S$ is the total surface area presented by the pendulum perpendicular to the direction of motion, $\eta$ is the air viscosity coefficient, and $x_o$ is the distance from the center of mass of the cardboard pieces to the axis of oscillation.
 
-3.- List of Materials
+3.- Bill of Materials
 
-•
-A physical pendulum.
-•
-A support for the pendulum with a graduated scale.
-•
-A stopwatch.
-•
-1 envelope with 4 pairs of square cardboard pieces of different dimensions.
-• Ruler.
-•
-Block with a blade. (CAREFUL!! Do not touch the blades)
-•
-2 weights shaped like nuts
-•
-Graph paper.
-•
-A screwdriver.
+• A physical pendulum. • A pendulum support with a graduated scale. • A stopwatch. • 1 envelope containing 4 pairs of square cardboard pieces of different sizes. • A ruler. • A block with a blade. (CAUTION!! Do not touch the blades) • 2 weights shaped like nuts • Graph paper. • A screwdriver.
 
 4.- Experimental Procedure
 
 4.1.- Decay of amplitude as a function of time
 
-a) Mount the pendulum on the support, taking care that the sharp edge of the knife rests in the notches marked on the support.
-b) Use the screw to balance the pendulum (see Figure 1) so that the needle indicates the zero position.
-c) Take two pieces of cardboard of equal area and attach them, one on each side of the pendulum, as shown in Figure 1, using the screws provided for that purpose.
-d) Mount the pendulum on the support, taking care that the sharp edge of the knife rests in the notches marked on the support.
-e) Set the pendulum oscillating and measure the amplitude $A(t)$ as a function of time $t$.
-f) Prepare a table with the measured values of the amplitude $A(t)$ and the corresponding values of time $t$.
-g) Plot the natural logarithm of $A$ as a function of time.
-h) Draw the line that best fits the plotted points.
-i) The absolute value of the slope of that line is $c$. Determine the value
+a) Mount the pendulum on the support, making sure that the sharp edge of the blade
+It fits into the notches marked on the support.
+b) Use the screw to balance the pendulum (see Figure 1) so that the
+The needle indicates the position of zero.
+c) Take two cardboard pieces of equal area and attach them, one on each side of the pendulum,
+As indicated in Figure 1, using the screws provided for this purpose.
+d) Mount the pendulum on the support, making sure that the sharp edge of the blade
+It fits into the notches marked on the support.
+e) Make the pendulum oscillate and measure the amplitude $A(t)$ as a function of time $t$.
+f) Prepare a table with the measured values of amplitude $A(t)$ and the corresponding time values $t$. g) Plot the natural logarithm of $A$ against time. h) Draw the straight line that best fits the marked points. i) The absolute value of the slope of that line is $c$. Determine the value
+
+**Topic:** [[Astrophysics]], [[Gravitation]], [[Newtonian Mechanics]]
+**Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Kepler's Laws (metodo)|Kepler's Laws]], [[Vector Decomposition (metodo)|Vector Decomposition]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Star (object)|Star]], [[Planet (object)|Planet]]
+**Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1spQALWdjMBJ0-8d2eRMGBnQTgqU-AdRg/view)

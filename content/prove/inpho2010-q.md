@@ -46,27 +46,27 @@ Number of tosses by $A = $ ; Number of tosses by $B = $
 
 <div class="qlang-split" data-lang="it"></div>
 
-(Parte A, Q1) Due pattinatori ($A$ e $B$), di massa 70 kg ciascuno, si avvicinano su una superficie senza attrito, ciascuno con una velocità di 1 m.s$^{-1}$. Il pattinatore $A$ porta una palla di massa 10 kg. Entrambi gli skate possono lanciare la palla a 5 m.s$^{-1}$ rispetto a se stessi in modo tale che quando $A$ lancia la palla a $t = 0$ s a $B$ la palla lascia a 6 m.s$^{-1}$ rispetto al terreno. Inoltre, iniziano ($t = 0$ s) a lanciare la palla avanti e indietro quando sono a 10 m di distanza (vedere figura. (1)). Supponiamo che il movimento sia unidimensionale, tutte le collisioni siano completamente inelasti e che il ritardo di tempo tra ricevere la palla e lanciarla indietro sia di 1 s.
+(Part A, Q1) Due pattinatori ($A$ e $B$), ciascuno di massa 70 kg, si avvicinano l'uno all'altro su una superficie priva di attrito, ciascuno con una velocità di 1 m.s$^{-1}$. Il pattinatore $A$ porta una palla di massa 10 kg. Entrambi i pattinatori possono lanciare la palla a 5 m.s$^{-1}$ rispetto a sé stessi, in modo che, quando $A$ lancia la palla a $t = 0$ s verso $B$, la palla parta a 6 m.s$^{-1}$ rispetto al suolo. Inoltre, iniziano ($t = 0$ s) a lanciarsi la palla avanti e indietro quando sono a 10 m di distanza (vedi Fig. (1)). Si assuma che il moto sia unidimensionale, che tutte le collisioni siano completamente anelastiche e che il ritardo temporale tra la ricezione della palla e il suo rilancio sia di 1 s.
 
 [ 1 + 2 + 2 + 1.5 + 3.5 = 10 ]
 
 <!--fig:start-->
-**Quesito 1**
+**Domanda 1**
 ![[inpho2010-Q_p3_f1.png]]
 <!--fig:end-->
 
-(a) Indicare i momenti iniziali dei pattinatori (quasi prima di $t = 0$ s).
+(a) Indica i momenti iniziali dei pattinatori (subito prima di $t = 0$ s).
 $\vec{P}_A = $ ; $\vec{P}_B = $
 
-b) Al $t = 0$ il pattinatore $A$ lancia la palla al pattinatore $B$. Il momento di impatto di entrambi i pattinatori immediatamente dopo $B$ cattura la palla.
+(b) In $t = 0$ s, il pattinatore $A$ lancia la palla al pattinatore $B$. Determinate i momenti lineari di entrambi i pattinatori immediatamente dopo che $B$ afferra la palla.
 $\vec{P}_A = $ ; $\vec{P}_B = $
 
-c) Indicare il numero minimo di lanci da parte di ciascun pattinatore richiesto per evitare collisioni.
-Numero di lanci di $A = $; Numero di lanci di $B = $
+(c) Indicare il numero minimo di lanci richiesto per ciascun pattinatore al fine di evitare una collisione.
+Numero di lanci effettuati da $A = $ ; Numero di lanci effettuati da $B = $
 
-d) Indicare il movimento di ciascun pattinatore sul seguente plot $x$–$t$ da $t = 0$ s fino a poco dopo un giro di fila (da $A$ a $B$ e di ritorno a $A$). [Nota: per questa e la parte successiva è necessario selezionare adeguatamente la scala sull'asse temporale. Potete usare una matita per disegnare.]
+(d) Indica il moto di ciascun pattinatore sul seguente grafico $x$–$t$, da $t = 0$ s fino a poco dopo un andata e ritorno della palla (da $A$ a $B$ e di nuovo a $A$). [Nota: per questa e la parte successiva, devi scegliere opportunamente la scala sull'asse temporale. Puoi usare una matita per schizzare.]
 
-e) Indicare il movimento di ciascun pattinatore sul seguente plot $x$–$t$ da $t = 0$ s fino a poco dopo un giro di fila (da $A$ a $B$ e di ritorno a $A$).
+(e) Indicare il moto di ciascun pattinatore sul seguente grafico $x$–$t$, da $t = 0$ s fino a subito dopo un andata e ritorno della palla (da $A$ a $B$ e di nuovo a $A$).
 
 **Topic:** [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]]
@@ -120,9 +120,9 @@ Entropy change in $A_1 =$
 
 <div class="qlang-split" data-lang="it"></div>
 
-(Parte A, Q2) Considerate un cilindro chiuso le cui pareti sono adiabatiche. Il cilindro si trova in posizione orizzontale e è diviso in tre parti $A_1$, $A_2$ e $A_3$ mediante pistoni $S_1$ e $S_2$, che possono muoversi lungo la lunghezza del cilindro senza attrito. Il pistone $S_1$ è adiabatico mentre $S_2$ è conduttore. Inizialmente ciascuna delle parti $A_1$, $A_2$ e $A_3$ ha un mole di gas di elio a pressione $P_0$, temperatura $T_0$ e volume $V_0$ (vedi figura 1). (2)). L'elio deve essere considerato un gas monoatomo ideale. Anche $C_v = 3R/2$ e $\gamma = 5/3$.
+(Part A, Q2) Si consideri un cilindro chiuso le cui pareti sono adiabatiche. Il cilindro è disposto orizzontalmente ed è diviso in tre parti $A_1$, $A_2$ e $A_3$ mediante i pistoni $S_1$ e $S_2$, i quali possono muoversi lungo la lunghezza del cilindro senza attrito. Il pistone $S_1$ è adiabatico, mentre $S_2$ è conduttore. Inizialmente ciascuna delle parti $A_1$, $A_2$ e $A_3$ contiene un mole di gas elio a pressione $P_0$, temperatura $T_0$ e volume $V_0$ (vedi Fig. (2)). L'elio va considerato un gas monoatomico ideale. Inoltre $C_v = 3R/2$ e $\gamma = 5/3$.
 
-Ora il calore viene lentamente fornito al gas nella parte $A_1$ fino a quando la temperatura nella parte $A_3$ diventa $T_3 = 9T_0/4$.
+Ora il gas nella parte $A_1$ viene riscaldato lentamente finché la temperatura nella parte $A_3$ non raggiunge $T_3 = 9T_0/4$.
 
 [ 3.5 + 2 + 2 + 2.5 = 10 ]
 
@@ -131,23 +131,22 @@ Ora il calore viene lentamente fornito al gas nella parte $A_1$ fino a quando la
 ![[inpho2010-Q_p5_f1.png]]
 <!--fig:end-->
 
-a) Le coordinate termodinamiche finali delle partizioni $A_1$, $A_2$ e $A_3$ siano rispettivamente $\{P_1, V_1, T_1\}$, $\{P_2, V_2, T_2\}$ e $\{P_3, V_3, T_3\}$. Compila la tabella seguente esprimendo la pressione in termini di $P_0$, il volume in termini di $V_0$ e la temperatura in termini di $T_0$.
+(a) Siano $\{P_1, V_1, T_1\}$, $\{P_2, V_2, T_2\}$ e $\{P_3, V_3, T_3\}$, rispettivamente, le coordinate termodinamiche finali delle partitioni $A_1$, $A_2$ e $A_3$. Compila la tabella sottostante esprimendo la pressione in termini di $P_0$, il volume in termini di $V_0$ e la temperatura in termini di $T_0$.
 
-# Parte Presione Volume Temperatura #
+| Parte | Pressione | Volume | Temperatura |
 |------|----------|--------|-------------|
 | $A_1$ | $P_1 =$ | $V_1 =$ | $T_1 =$ |
 | $A_2$ | $P_2 =$ | $V_2 =$ | $T_2 =$ |
 | $A_3$ | $P_3 =$ | $V_3 =$ | $T_3 =$ |
 
-b) Che lavoro è svolto dal gas in $A_1$ sui gas in $A_2$ e $A_3$ in termini di $\{P_0, V_0\}$ e di quantità correlate?
+(b) Quale lavoro compie il gas in $A_1$ sui gas in $A_2$ e $A_3$ in termini di $\{P_0, V_0\}$ e di grandezze correlate?
 Lavoro svolto $=$
 
-c) Qual è la quantità di calore fornita al gas in parte $A_1$ in termini di $\{P_0, V_0\}$ e di quantità correlate?
+(c) Qual è la quantità di calore fornita al gas nella parte $A_1$ in termini di $\{P_0, V_0\}$ e di grandezze correlate?
 Calore fornito $=$
 
-(d) Ottenere la variazione di entropia nei sistemi $A_2 + A_3$ e $A_1$?
-Entropia Cambiamento in $A_2 + A_3 =$
-Cambiamento di entropia in $A_1 =$
+(d) Determinare la variazione di entropia nei sistemi $A_2 + A_3$ e $A_1$?
+Variazione di entropia in $A_2 + A_3 =$ Variazione di entropia in $A_1 =$
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
@@ -267,7 +266,7 @@ $K' - K =$
 **Topic:** [[Electromagnetic Induction]]
 **Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Cylinder (object)|Cylinder]], [[Rope/String (object)|Rope/String]], [[Block (object)|Block]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Rope-String (object)|Rope/String]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/12-cR-4egcx7FVNPcmNDaVlteDA2QAWiJ/view)
 
 
@@ -291,7 +290,7 @@ $\omega =$
 c) Indicare l'energia cinetica totale ($K$) dell'assemblaggio in termini di $m$, $g$ e $H$.
 $K =$
 
-Lasciate che una carica $Q$ sia distribuita uniformemente sullo strato. Mentre il guscio ruota produce un campo magnetico ($\vec{B}$) e un campo elettrico di magnitudo $E$ associato alla forza elettromotrice in conformità con la legge di induzione di Faraday. $\alpha'$ e $\omega'$ indichino rispettivamente le magnitudini di accelerazione angolare e velocità angolare di questo guscio carica rotante. Ignorare le perdite di radiazioni dovute all'accelerazione.
+Lasciate che una carica $Q$ sia distribuita uniformemente sullo strato. Mentre la conchiglia ruota produce un campo magnetico ($\vec{B}$) e un campo elettrico di magnitudo $E$ associato alla forza elettromotrice in conformità con la legge di induzione di Faraday. $\alpha'$ e $\omega'$ indichino rispettivamente le magnitudini di accelerazione angolare e velocità angolare di questo guscio carica rotante. Ignorare le perdite di radiazioni dovute all'accelerazione.
 
 d) Campo magnetico di stato in termini di $Q$, $\omega'$ e quantità pertinenti.
 $\vec{B} =$
@@ -316,7 +315,7 @@ $K' - K =$
 **Topic:** [[Electromagnetic Induction]]
 **Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Cylinder (object)|Cylinder]], [[Rope/String (object)|Rope/String]], [[Block (object)|Block]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Rope-String (object)|Rope/String]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/12-cR-4egcx7FVNPcmNDaVlteDA2QAWiJ/view)
 
 
@@ -496,70 +495,70 @@ $V =$
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Parte - B.** (Domande concettuali di scelta multipla. Segnalare l'opzione corretta nella griglia di risposta della parte B.)
+**Parte - B.** (Domande a scelta multipla di carattere concettuale. Segna l'opzione corretta nella griglia delle risposte della Parte B.)
 
-1. Una sfera metallica vuota isolata è elettricamente neutrale (senza carica in eccesso) e sostenuta su un supporto isolante. Una piccola quantità di carica negativa viene improvvisamente collocata in un punto P su questa sfera metallica. Se controlliamo questa carica negativa in eccesso pochi secondi dopo troveremo una delle seguenti possibilità:
-(a) L'intero carico in eccesso rimane proprio intorno a P.
-b) L'eccesso di carica si è distribuito uniformemente sulla superficie esterna della sfera.
-c) La carica in eccesso è distribuita uniformemente sulla superficie interna ed esterna.
-(d) La maggior parte della carica è ancora al punto P, ma alcune si saranno diffuse sulla sfera.
-e) Non resterà alcun eccesso di carico sulla sfera.
+1. Una sfera metallica cava e isolata è elettricamente neutra (senza carica in eccesso) e è sostenuta da un supporto isolante. Una piccola quantità di carica negativa viene improvvisamente collocata in un punto P di questa sfera metallica. Se, qualche secondo dopo, controlliamo questa carica negativa in eccesso, troveremo una delle seguenti possibilità:
+(a) Tutta la carica in eccesso rimane proprio intorno a P.
+(b) La carica in eccesso si è distribuita uniformemente sulla superficie esterna della sfera.
+(c) La carica in eccesso è distribuita uniformemente sulla superficie interna e su quella esterna.
+(d) La maggior parte della carica è ancora nel punto P, ma una parte si sarà diffusa sulla sfera.
+(e) Sulla sfera non rimarrà alcuna carica in eccesso.
 
-2. Un muro non conduttore riceve una carica netta negativa. Successivamente, un foglio di gomma molto flessibile con carica netta zero viene sospeso dal soffitto vicino al muro carico come mostrato di seguito. Il foglio di gomma:
-- non siano influenzate dalle cariche sul muro, poiché la gomma è un isolante.
-b) non siano colpite dal muro caricato perché la lamiera di gomma ha una carica netta zero.
-c) si allontana dalla parete a causa della repulsione elettrica tra gli elettroni della gomma e le cariche sulla parete.
-d) si allontanano dal muro a causa della polarizzazione delle molecole di gomma da parte del muro carico.
-- inclinarsi verso la parete a causa della polarizzazione delle molecole di gomma da parte del muro carico.
+2. A una parete non conduttrice viene attribuita una carica netta negativa. Successivamente, una lamina di gomma molto flessibile con carica netta nulla viene sospesa al soffitto, vicino alla parete carica, come mostrato di seguito. La lamina di gomma:
+(a) non essere influenzato dalle cariche presenti sulla parete, poiché la gomma è un isolante.
+(b) non essere influenzato dalla parete carica perché la lamina di gomma ha carica netta nulla.
+(c) si piega allontanandosi dal muro a causa della repulsione elettrica tra gli elettroni presenti nella gomma e le cariche sul muro.
+(d) si piega allontanandosi dalla parete a causa della polarizzazione delle molecole di gomma operata dalla parete carica.
+(e) flessione verso la parete dovuta alla polarizzazione delle molecole di gomma da parte della parete carica.
 
-3. Due piccoli oggetti, ciascuno con una carica netta di $+Q$, esercitano una forza di magnitudine $F$ l'uno sull'altro. Sostituiamo uno degli oggetti con un altro la cui carica netta è $+4Q$. Trasportiamo le cariche $+Q$ e $+4Q$ a essere 3 volte più distanti di loro. Qual è la grandezza della forza sulla carica $+4Q$?
+3. Due piccoli oggetti, ciascuno con carica netta pari a $+Q$, esercitano l'uno sull'altro una forza di intensità $F$. Sostituiamo uno degli oggetti con un altro la cui carica netta è $+4Q$. Spostiamo le cariche $+Q$ e $+4Q$ in modo che siano 3 volte più distanti di prima. Qual è l'intensità della forza che agisce sulla carica $+4Q$?
 (a) $F$ (b) $4F$ (c) $4F/3$ (d) $4F/9$ (e) $F/3$
 
-4. La figura associata mostra una carica elettrica $+q$ situata al centro di una sfera metallica conduttrice vuota non carica. Al di fuori della sfera c'è una seconda carica $+Q$. Entrambe le accuse sono positive. Scegli la descrizione di seguito che descrive le forze elettriche nette di ciascuna carica in questa situazione.
-(a) Entrambi i carichi hanno la stessa forza netta diretta l'uno dall'altra.
-b) Nessuna forza netta esercitata da una delle due cariche.
-c) Non esiste forza netta su $Q$ ma una forza netta su $q$.
-d) Non esiste forza netta su $q$ ma una forza netta su $Q$.
-e) Entrambe le cariche hanno una forza netta ma sono diverse tra loro.
+4. La figura associata mostra una carica elettrica $+q$ posta al centro di una sfera metallica cava conduttrice e non carica. All'esterno della sfera si trova una seconda carica $+Q$. Entrambe le cariche sono positive. Scegli la descrizione sottostante che descrive le forze elettriche risultanti agenti su ciascuna carica in questa situazione.
+(a) Entrambe le cariche subiscono la stessa forza risultante, diretta all'infuori l'una dall'altra.
+(b) Nessuna forza netta agisce su nessuna delle due cariche.
+(c) Su $Q$ non agisce alcuna forza risultante, mentre su $q$ agisce una forza risultante.
+(d) Su $q$ non agisce alcuna forza risultante, mentre su $Q$ agisce una forza risultante.
+(e) Entrambe le cariche subiscono una forza risultante, ma sono diverse l'una dall'altra.
 
-**PER I DOMANDAI 57:** Le linee puntate mostrano le linee equipotenziali dei campi elettrici nelle figure seguenti. (Una carica che si muove lungo una linea di uguale potenziale avrebbe una costante energia elettrica potenziale.) Un oggetto carico viene spostato direttamente dal punto A al punto B. La carica sull'oggetto è $+1\ \mu$C.
+**PER LE DOMANDE 5–7:** Nelle figure seguenti, le linee tratteggiate rappresentano le linee equipotenziali dei campi elettrici. (Una carica che si muove lungo una linea di potenziale costante avrebbe un'energia potenziale elettrica costante.) Un oggetto carico viene spostato direttamente dal punto A al punto B. La carica sull'oggetto è di $+1\ \mu$ C.
 
-5. Come si confronta la quantità di lavoro necessaria per spostare questa carica per questi tre casi?
-(a) La maggior parte dei lavori richiesti in I.
-b) La maggior parte dei lavori richiesti in II.
-(c) La maggior parte dei lavori richiesti in III.
-d) I e II richiedono la stessa quantità di lavoro, ma meno di III.
-(e) Tutte le tre richiederebbero la stessa quantità di lavoro.
+5. Come si confronta, nei tre casi considerati, la quantità di lavoro necessaria per spostare questa carica?
+(a) Il maggior lavoro è richiesto in I.
+(b) Il maggior lavoro è richiesto in II.
+(c) Il maggior lavoro è richiesto in III.
+(d) I e II richiedono la stessa quantità di lavoro, ma meno di III.
+(e) Tutti e tre richiederebbero la stessa quantità di lavoro.
 
-6. Come si confronta la grandezza del campo elettrico a B per questi tre casi?
+6. In questi tre casi, come si confronta l'entità del campo elettrico in B?
 (a) I > III > II
-b) I > II > III
+(b) I > II > III
 (c) III > I > II
-D) II > I > III
-e) I = II = III
+(d) II > I > III
+(e) I = II = III
 
-7. Per il caso III, quale è la direzione della forza elettrica esercitata dal campo sull'oggetto carico $+1\ \mu$C quando A e quando B?
-(a) a sinistra a A e a sinistra a B
-b) a destra di A e a destra di B
-c) a sinistra a A e a destra a B
-d) a destra a A e a sinistra a B
-e) nessuna forza elettrica in entrambe le posizioni.
+7. Per il caso III, qual è la direzione della forza elettrica esercitata dal campo sull'oggetto carico di $+1\ \mu$C quando si trova in A e quando si trova in B?
+(a) a sinistra in A e a sinistra in B
+(b) proprio in A e proprio in B
+(c) a sinistra in A e a destra in B
+(d) a destra proprio in A e a sinistra in B
+(e) nessuna forza elettrica in nessuna delle due posizioni.
 
-8. Due cariche identiche di magnitudo $+Q$ sono fissate come mostrato. Una terza carica $-Q$ viene posta a metà tra di loro al punto P, quindi viene dato un piccolo spostamento perpendicolare alla linea che unisce le due cariche e rilasciato. La terza accusa sarà:
-I e III
-b) II e V
-c) III e V
-d) III e I
-- stabilmente per qualsiasi piccolo spostamento.
+8. Due cariche identiche di intensità $+Q$ sono fissate come mostrato. Una terza carica $-Q$ viene collocata a metà strada tra le due, nel punto P, quindi viene spostata leggermente in direzione perpendicolare alla retta che congiunge le due cariche e lasciata libera. La terza carica:
+(a) I e III
+(b) II e V
+(c) III e V
+(d) III e I
+(e) stabile per qualsiasi piccolo spostamento.
 
-9. L'acqua salata contiene un ione di sodio (Na$^+$) per metro cubo e un ione di cloruro (Cl$^-$) per metro cubo. Una batteria è collegata a bastone di metallo che si immerge in un bicchiere pieno di acqua salata. Gli ioni sono trascinati lungo il filo dalla batteria. La grandezza della velocità di deriva degli ioni di sodio è $v_{C1}$, e la grandezza della velocità di deriva degli ioni di cloruro è $v_{Cl}$. Supponiamo che $V_{Na} \geqslant V_{Cl}$ ($v_{Cl}$ è la carica di un protone). Qual è la grandezza della lettura dell'ampimetro?
+9. L'acqua salata contiene uno ione sodio (Na$^+$) per metro cubo e uno ione cloruro (Cl$^-$) per metro cubo. Una batteria è collegata a aste metalliche che affondano in un becher pieno di acqua salata. La batteria trascina gli ioni lungo il filo. Il modulo della velocità di deriva degli ioni sodio è $v_{C1}$, e il modulo della velocità di deriva degli ioni cloruro è $v_{Cl}$. Si assuma che $V_{Na} \geqslant V_{Cl}$ ($v_{Cl}$ è la carica di un protone). Qual è il modulo della lettura dell'amperometro?
 (a) $en\,Av_{Na} - en\,AV_{Cl}$
 (b) $en\,AV_{Na} = en\,AV_{Cl}$
 (c) $en\,AV_{Cl}$
 (d) $en\,AV_{Na}$
-e) zero
+(e) zero
 
-10. In questi tre circuiti tutte le batterie sono identiche e hanno una resistenza interna trascurabile, e tutte le lampadine sono identiche. Rendi tutti e 5 lampadine $(A, B, C, D, E)$ in ordine di luminosità dal più luminoso al più sottile.
+10. In questi tre circuiti, tutte le batterie sono identiche e hanno una resistenza interna trascurabile, e tutte le lampadine sono identiche. Classifica tutte e 5 le lampadine $(A, B, C, D, E)$ in ordine di luminosità, dalla più luminosa alla meno luminosa.
 (a) $A = B = C > D = E$
 (b) $A > B = C > D = E$
 (c) $A = B > C > D = E$
@@ -567,41 +566,41 @@ e) zero
 (e) $D = E > A > B = C$
 
 11. Quale delle seguenti affermazioni è vera riguardo al campo elettrico all'interno del filamento della lampadina?
-a) Il campo deve essere zero perché il filamento è di metallo.
-b) Il campo deve essere zero perché scorre una corrente.
-c) Il campo deve essere non zero perché le cariche in eccesso sono sulla superficie del filamento.
-d) Il campo deve essere non zero perché la corrente corrente produce un campo elettrico.
-(e) Il campo deve essere non zero perché nessuna corrente fluirà senza un campo applicato.
+(a) Il campo deve essere nullo perché il filamento è fatto di metallo.
+(b) Il campo deve essere nullo perché sta scorrendo una corrente.
+(c) Il campo deve essere diverso da zero, poiché le cariche in eccesso si trovano sulla superficie del filamento.
+(d) Il campo deve essere diverso da zero poiché la corrente che fluisce genera un campo elettrico.
+(e) Il campo deve essere diverso da zero, poiché senza un campo applicato non circolerà alcuna corrente.
 
-12. Le linee di campo magnetico dovute a un magnete a barre sono corretamente illustrate nelle [figure (a) (e)].
+12. Le linee di campo magnetico dovute a un magnete a barra sono rappresentate correttamente nelle [figure (a)–(e)].
 
-13. Due forti magneti a barre A e B sono posizionati su una tabella orizzontale in modo tale che l'asse di B incroci A al punto medio, come mostrato nella figura. B è fisso mentre A è libero di muoversi. Non ci sono campi magnetici eccetto quelli dovuti a A e B. Allora un testamento
-(a) ruotare ma non spostarsi verso o lontano da B.
-b) ruotare e muoversi verso B.
-(c) si muove verso B e non ruota.
-(d) ruotare e allontanarsi da B.
+13. Due forti magneti a barra, A e B, sono collocati su un tavolo orizzontale in modo che l'asse di B intersechi A nel punto medio, come mostrato nella figura. B è fisso, mentre A è libero di muoversi. Non ci sono campi magnetici all'infuori di quelli dovuti ad A e B. Allora A sarà
+(a) ruota, ma non ti muovi verso B né allontanandoti da B.
+(b) ruota e muoviti verso B.
+(c) muoversi verso B e non ruotare.
+(d) ruota e allontanati da B.
 (e) allontanarsi da B e non ruotare.
 
-14. Una barra di metallo neutrale si muove a velocità costante $v$ a destra attraverso una regione in cui c'è un campo magnetico uniforme diretto fuori dalla pagina. Il campo magnetico è prodotto da alcune grandi bobine che non sono mostrate nel diagramma. Quale dei seguenti diagrammi descrive meglio la distribuzione delle cariche sulla barra metallica? [(a)–(e)]
+14. Una barra metallica neutra si muove verso destra con velocità costante $v$ attraverso una regione in cui è presente un campo magnetico uniforme diretto verso l'esterno della pagina. Il campo magnetico è prodotto da alcune grandi bobine non mostrate nel diagramma. Quale dei seguenti diagrammi descrive meglio la distribuzione delle cariche sulla barra metallica? [(a)–(e)]
 
-15. Un filo viene posizionato tra i poli di due magneti fissi a barre come mostrato. Una piccola corrente nel filo è nel piano della carta. La direzione della forza magnetica sul filo è
-(a) $\uparrow$ (b) $\downarrow$ (c) $\rightarrow$ (d) $\leftarrow$ (e) fuori dal piano della carta.
+15. Un filo conduttore è disposto tra i poli di due magneti a barra fissi, come mostrato. Una piccola corrente nel filo è diretta verso l'interno del piano del foglio. La direzione della forza magnetica agente sul filo è
+(a) $\uparrow$ (b) $\downarrow$ (c) $\rightarrow$ (d) $\leftarrow$ (e) fuori dal piano del foglio.
 
-16. Il campo magnetico terrestre in un punto P vicino all'equatore ha solo una componente orizzontale. Un filo di alta tensione orizzontale sopra questo punto porta una corrente tale da eliminare completamente questa componente orizzontale del campo a P. La direzione della corrente nel filo è molto probabile
-a) a sud. b) verso nord. c) a est. d) verso ovest. (e) fuori pagina.
+16. Il campo magnetico terrestre in un punto P vicino all'equatore ha solo una componente orizzontale. Un conduttore orizzontale di alta tensione, sospeso sopra questo punto, trasporta una corrente tale da annullare completamente questa componente orizzontale del campo in P. La direzione della corrente nel conduttore è molto probabilmente
+(a) verso sud. (b) verso nord. (c) verso est. (d) verso ovest. (e) fuori dalla pagina.
 
-17. La figura seguente raffigura un lungo cavo che porta una corrente che esce dal piano della carta. Una carica $q$ a distanza $r$ da essa si sta muovendo verso di essa con velocità $v$ e sperimenta una forza magnetica di magnitudo $F$. Se la distanza della carica dal filo fosse $2r$ (e tutte le altre condizioni restassero le stesse), la forza sarebbe
+17. La figura sottostante mostra un filo lungo percorso da una corrente che esce dal piano del foglio. Una carica $q$, posta a una distanza $r$ dal filo, si muove verso di esso con velocità $v$ e subisce una forza magnetica di intensità $F$. Se la distanza della carica dal filo fosse $2r$ (e tutte le altre condizioni rimanessero invariate), allora la forza sarebbe
 (a) $F$ (b) $2F$ (c) $F/2$ (d) $F/4$ (e) zero.
 
-18. Le figure separate di seguito comprendono un magnete cilindrico e una piccola lampadina collegata dalle estremità di un ciclo di filo di rame. Queste cifre sono da utilizzare nella domanda seguente. La lampadina è collegata al circuito con lunghi fili flessibili che non vengono mostrati. Gli stati di movimento del magnete e del circuito del filo sono indicati nel diagramma. La velocità sarà rappresentata da $v$ e CCW è contraria al senso orario. In quale delle figure sopra riportate si accenderà la lampadina?
-I, II, III, II, III, IV, II, III, IV, III, IV, III, IV, IV, IV, IV, IV, IV, IV, IV, IV, IV, IV, IV, IV, IV, IV, IV, IV, IV, IV, IV, IV, IV, IV, IV, IV, IV, IV, IV, IV, IV, IV, IV, IV, IV, IV, IV, IV, IV, IV, IV, IV, IV, IV, IV, IV, IV, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V
+18. Le figure separate qui sotto riguardano un magnete cilindrico e una minuscola lampadina collegati tramite le estremità di un anello di filo di rame. Queste figure devono essere utilizzate nella domanda seguente. La lampadina è collegata all'anello mediante fili flessibili molto lunghi che non sono mostrati. Gli stati di moto del magnete e dell'anello di filo sono indicati nel diagramma. La velocità sarà rappresentata da $v$ e CCW indica il verso antiorario. In quale delle figure sopra indicate la lampadina sarà accesa?
+(a) I, II, III (b) II, III, IV (c) I, III, IV (d) I, II, IV (e) I, II, III, IV
 
-19. Una moneta metallica scivola su un lungo tavolo orizzontale senza attrito. Un campo magnetico verticale uniforme $\vec{B}$ esiste tra i punti P$_1$ e P$_2$ di questa tabella come mostrato. Quale figura di seguito raffigura con precisione la velocità della moneta mentre scivola attraverso il tavolo? [(a)–(e)]
+19. Una moneta metallica scivola su un lungo tavolo orizzontale privo di attrito. Tra i punti P$_1$ e P$_2$ di questo tavolo, come mostrato, è presente un campo magnetico verticale uniforme $\vec{B}$. Quale delle figure sottostanti rappresenta correttamente la velocità della moneta mentre scivola sul tavolo? [(a)–(e)]
 
-20. In seguito è mostrato un lungo solenoide (coil di filo lungo un lungo cilindro) e una vista finale del solenoide. La corrente convenzionale corre contro il senso dell'orologio nel solenoide e aumenta con il tempo. Qual è la direzione del campo elettrico alla posizione 1 (indicato con $x$)?
-a) $\uparrow$ b) $\downarrow$ c) $\odot$ dalla pagina d) $\otimes$ alla pagina e) Zero
+20. Qui sotto è mostrato un lungo solenoide (avvolgimenti di filo lungo un cilindro lungo) e una vista d'estremità del solenoide. La corrente convenzionale nel solenoide scorre in senso antiorario e aumenta nel tempo. Qual è la direzione del campo elettrico nel punto 1 (contrassegnato con $x$)?
+(a) $\uparrow$ (b) $\downarrow$ (c) $\odot$ fuori dalla pagina (d) $\otimes$ verso l'interno della pagina (e) Zero
 
-***** FINAL DEL "PART B" DELLA BANDELLA D'INTERVISsione *****
+***** FINE DELLA "PARTE B" DELLA SIMULAZIONE D'ESAME *****
 
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]

@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="USA 2013 — Quesito 1" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="USA 2013 — Quesito 1" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -52,7 +52,7 @@ l'accelerazione, ci vogliono 5 secondi per la prima auto di passare l'osservator
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="USA 2013 — Quesito 2" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/ball"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="USA 2013 — Quesito 2" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/ball,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -77,10 +77,8 @@ from the wall.
 
 <div class="qlang-split" data-lang="it"></div>
 
-2. Jordi è a 20 metri da un muro e Diego a 10 metri dallo stesso muro. Jordi lancia una palla ad un angolo di $30^\circ$
-sopra l'orizzontale, e colpisce elasticamente il muro. Quanto veloce deve lanciare la palla Jordi per far sì che
-Diego lo prenderà? Considera che Jordi e Diego siano della stessa altezza, e che entrambi sono sulla stessa linea perpendicolare
-- Da quel muro.
+2. Jordi si trova a 20 m da un muro e Diego si trova a 10 m dallo stesso muro. Jordi lancia una palla con un angolo di $30^\circ$
+Al di sopra dell'orizzontale, e urta elasticamente contro il muro. Con che velocità deve lanciare la palla Jordi affinché Diego riesca a prenderla? Si consideri che Jordi e Diego abbiano la stessa altezza e che entrambi si trovino sulla stessa linea perpendicolare rispetto al muro.
 - **A.** 11 m/s
 - **B.** 15 m/s
 - **C.** 19 m/s
@@ -95,7 +93,7 @@ Diego lo prenderà? Considera che Jordi e Diego siano della stessa altezza, e ch
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="USA 2013 — Quesito 3" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/ball"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="USA 2013 — Quesito 3" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/ball,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -119,14 +117,13 @@ are at the same height. Which of the following statements is incorrect?
 
 <div class="qlang-split" data-lang="it"></div>
 
-3. Tom lancia una palla a Wes, che si trova a una distanza $l$. Tom può controllare il tempo di volo $t$ della palla scegliendo
-qualsiasi velocità fino a $v_\text{max}$ e qualsiasi angolo di lancio tra $0^\circ$ e $90^\circ$. Ignorare la resistenza dell'aria e assumere Tom e Wes
-sono alla stessa altezza. Quale delle seguenti affermazioni è errata?
-- **A.** Se $v_\text{max} < \sqrt{gl}$, la palla non può raggiungere Wes.
-- **B.** Supponendo che la palla possa raggiungere Wes, poiché $v_\text{max}$ aumenta con $l$ mantenuto fisso, il valore minimo di $t$ diminuisce.
-- **C.** Supponendo che la palla possa raggiungere Wes, poiché $v_\text{max}$ aumenta con $l$ mantenuto fisso, il valore massimo di $t$ aumenta.
-- **D.** Supponendo che la palla possa raggiungere Wes, poiché $l$ aumenta con $v_\text{max}$ mantenuto fisso, il valore minimo di $t$ aumenta.
-- **E.** Supponendo che la palla possa raggiungere Wes, poiché $l$ aumenta con $v_\text{max}$ mantenuto fisso, il valore massimo di $t$ aumenta.
+3. Tom lancia un pallone da football a Wes, che si trova a una distanza di $l$. Tom può controllare il tempo di volo $t$ della palla scegliendo
+Qualsiasi velocità fino a $v_\text{max}$ e qualsiasi angolo di lancio compreso tra $0^\circ$ e $90^\circ$. Si ignori la resistenza dell'aria e si supponga che Tom e Wes si trovino alla stessa altezza. Quale delle seguenti affermazioni è errata?
+- **A.** Se $v_\text{max} < \sqrt{gl}$, la palla non può raggiungere Wes in alcun modo.
+- **B.** Supponendo che la palla possa raggiungere Wes, poiché $v_\text{max}$ aumenta mantenendo $l$ fisso, il valore minimo di $t$ diminuisce.
+- **C.** Ipotizzando che la palla possa raggiungere Wes, poiché $v_\text{max}$ aumenta mantenendo $l$ fisso, il valore massimo di $t$ aumenta.
+- **D.** Ipotizzando che la palla possa raggiungere Wes, poiché $l$ aumenta mantenendo $v_\text{max}$ fisso, il valore minimo di $t$ aumenta.
+- **E.** Ipotizzando che la palla possa raggiungere Wes, poiché $l$ aumenta mantenendo $v_\text{max}$ fisso, il valore massimo di $t$ aumenta.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -136,7 +133,7 @@ sono alla stessa altezza. Quale delle seguenti affermazioni è errata?
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="USA 2013 — Quesito 4" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/rod"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="USA 2013 — Quesito 4" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/rod,topic/rigid-body-statics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -171,24 +168,19 @@ of the building to the bottom. The student records the reading on the scale as a
 
 <div class="qlang-split" data-lang="it"></div>
 
-4. Il segno mostrato di seguito è costituito da due gambe uniformi collegate da una cerniera senza attrito. Coefficiente di attrito
-tra il terreno e le gambe è $\mu$. Qual è il valore massimo di $\theta$ di cui il segnale
-non crollare?
-$\theta$
-L
+4. Il segno mostrato di seguito è costituito da due bracci uniformi uniti da una cerniera priva di attrito. Il coefficiente di attrito
+Tra il suolo e le gambe c'è $\mu$. Quale delle seguenti opzioni fornisce il valore massimo di $\theta$ tale che il cartello non crollerà? $\theta$ L
 - **A.** $\sin\theta = 2\mu$
 - **B.** $\sin\theta/2 = \mu/2$
 - **C.** $\tan\theta/2 = \mu$
 - **D.** $\tan\theta = 2\mu$
 - **E.** $\tan\theta/2 = 2\mu$
 
-Le seguenti informazioni si applicano alle domande 5 e 6
-Uno studente sale su un ascensore stazionario e si trova su una scala del bagno. L' ascensore viaggia poi dall' alto
-dall'edificio alla base. Lo studente registra la lettura sulla scala in funzione del tempo.
+Le seguenti informazioni si riferiscono alle domande 5 e 6. Uno studente sale su un ascensore fermo e si mette in piedi su una bilancia da bagno. L'ascensore si sposta poi dalla parte superiore dell'edificio a quella inferiore. Lo studente registra la lettura della bilancia in funzione del tempo.
 
 <!--fig:start-->
 ![[_attachments/2013 exam1-2013-1-6-unlocked/2013 exam1-2013-1-6-unlocked_p2_f1.png]]
-*segno a V con dovuta contaggio incerto*
+*segno a V con due gambe incernierate*
 <!--fig:end-->
 
 **Topic:** [[Rigid Body Statics]], [[Newtonian Mechanics]]
@@ -199,7 +191,7 @@ dall'edificio alla base. Lo studente registra la lettura sulla scala in funzione
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="USA 2013 — Quesito 5" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="USA 2013 — Quesito 5" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -236,7 +228,7 @@ dall'edificio alla base. Lo studente registra la lettura sulla scala in funzione
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="USA 2013 — Quesito 6" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="USA 2013 — Quesito 6" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -273,7 +265,7 @@ dall'edificio alla base. Lo studente registra la lettura sulla scala in funzione
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="USA 2013 — Quesito 7" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="USA 2013 — Quesito 7" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,topic/conservation-of-momentum,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -301,18 +293,15 @@ it takes to stop is $t$.
 
 <div class="qlang-split" data-lang="it"></div>
 
-7. Una macchina leggera e un camion pesante hanno lo stesso quantità di moto. Il camion pesa dieci volte più della macchina. Come si fa
-le loro energie cinetiche si confrontano?
-- **A.** L'energia cinetica del camion è maggiore di un fattore 100
-- **B.** L'energia cinetica del camion è maggiore di un fattore 10
+7. Un'automobile leggera e un camion pesante hanno la stessa quantità di moto. Il camion pesa dieci volte di più dell'automobile. Come
+Come si confrontano le loro energie cinetiche?
+- **A.** L'energia cinetica del camion è 100 volte maggiore.
+- **B.** L'energia cinetica del camion è 10 volte maggiore.
 - **C.** Hanno la stessa energia cinetica
-- **D.** L'energia cinetica dell'auto è maggiore di un fattore 10
-- **E.** L'energia cinetica dell'auto è maggiore di un fattore 100
+- **D.** L'energia cinetica dell'auto è 10 volte maggiore.
+- **E.** L'energia cinetica dell'auto è 100 volte maggiore.
 
-Le seguenti informazioni si applicano alle domande 8 e 9
-Un camion inizia a muoversi a velocità $v$. Il conducente premere il freno per rallentare il camion fino a fermarsi. Il
-il freno applica una forza costante $F$ al camion. Il camion si snoda una distanza $x$ prima di arrivare a un punto di sospensione, e il tempo
-il tempo necessario per fermarsi è $t$.
+Le seguenti informazioni si riferiscono alle domande 8 e 9. Inizialmente, un camion si muove con velocità $v$. L'autista preme il freno per rallentare il camion fino all'arresto. Il freno esercita sul camion una forza costante $F$. Il camion percorre una distanza $x$ prima di fermarsi, e il tempo necessario per fermarsi è $t$.
 
 **Topic:** [[Conservation of Momentum]], [[Conservation of Energy]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation Laws (metodo)|Conservation Laws]]
@@ -322,7 +311,7 @@ il tempo necessario per fermarsi è $t$.
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="USA 2013 — Quesito 8" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="USA 2013 — Quesito 8" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,topic/conservation-of-energy,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -361,7 +350,7 @@ il conducente comincia a frenare)?
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="USA 2013 — Quesito 9" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="USA 2013 — Quesito 9" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,topic/conservation-of-momentum,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -400,7 +389,7 @@ comincia a frenare)?
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="USA 2013 — Quesito 10" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/ball,object/sphere,object/inclined-plane"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="USA 2013 — Quesito 10" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/ball,object/sphere,object/inclined-plane,topic/rotational-dynamics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -437,7 +426,7 @@ comincia a frenare)?
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="USA 2013 — Quesito 11" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/wedge,object/block"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="USA 2013 — Quesito 11" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/wedge,object/block,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -468,16 +457,8 @@ M
 
 <div class="qlang-split" data-lang="it"></div>
 
-11. Un blocco di legno triangolare retto di massa $M$ è a riposo su un tavolo, come mostrato nella figura. Due cubetti di legno più piccoli,
-entrambe con massa $m$, inizialmente appoggiate sui due lati del blocco più grande. Poiché tutte le superfici di contatto sono senza attrito, il
-i cubetti più piccoli iniziano a scivolare verso il blocco più grande mentre il blocco rimane a riposo. Qual è la forza normale di
-Il sistema al tavolo?
-$\alpha$
-$\beta$
-90
-m
-m
-M
+11. Un blocco di legno a forma di triangolo rettangolo, di massa $M$, è in quiete su un tavolo, come mostrato nella figura. Due cubi di legno più piccoli,
+Entrambi con massa $m$, inizialmente riposano sui due lati del blocco più grande. Poiché tutte le superfici di contatto sono prive di attrito, i cubi più piccoli iniziano a scivolare lungo il blocco più grande mentre il blocco rimane fermo. Qual è la forza normale esercitata dal sistema sul tavolo? $\alpha$ $\beta$ 90 m m M
 - **A.** $2mg$
 - **B.** $2mg + Mg$
 - **C.** $mg + Mg$
@@ -492,7 +473,7 @@ M
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="USA 2013 — Quesito 12" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/sphere,object/inclined-plane"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="USA 2013 — Quesito 12" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/sphere,object/inclined-plane,topic/rotational-dynamics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -518,11 +499,8 @@ of inertia of a solid sphere of radius $r$ and mass $m$ about the center of mass
 
 <div class="qlang-split" data-lang="it"></div>
 
-12. Un guscio sferico di massa $M$ e di raggio $R$ è completamente riempito di un fluido senza attrito, anche di massa $M$. È rilasciato
-di riposo, e poi ruota senza scivolare verso il basso, che fa un angolo $\theta$ con l'orizzontale. Che cosa
-l'accelerazione della conchiglia verso il basso, appena rilasciata? Supponiamo che l'accelerazione della caduta libera sia $g$.
-Il momento di inerzia di una sottile conchiglia di raggio $r$ e massa $m$ circa il centro di massa è $I = \frac{2}{3}mr^2$; il momento
-di inerzia di una sfera solida di raggio $r$ e massa $m$ circa il centro di massa è $I = \frac{2}{5}mr^2$.
+12. Un guscio sferico di massa $M$ e di raggio $R$ è completamente riempito di un fluido senza attrito, anche di massa $M$. Viene rilasciata
+Partendo da fermo, poi rotola senza strisciare lungo un piano inclinato che forma un angolo $\theta$ con l'orizzontale. Quale sarà l'accelerazione della guscio lungo il piano inclinato subito dopo il rilascio? Si assuma che l'accelerazione di gravità sia $g$. Il momento d'inerzia di un guscio sottile di raggio $r$ e massa $m$ rispetto al centro di massa è $I = \frac{2}{3}mr^2$; il momento d'inerzia di una sfera solida di raggio $r$ e massa $m$ rispetto al centro di massa è $I = \frac{2}{5}mr^2$.
 - **A.** $a = g\sin\theta$
 - **B.** $a = \frac{3}{4}g\sin\theta$
 - **C.** $a = \frac{1}{2}g\sin\theta$
@@ -537,7 +515,7 @@ di inerzia di una sfera solida di raggio $r$ e massa $m$ circa il centro di mass
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="USA 2013 — Quesito 13" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/planet,object/satellite"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="USA 2013 — Quesito 13" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/planet,object/satellite,topic/gravitation,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -561,16 +539,23 @@ distance $R$ of the layer to the center of Saturn. Which of the following statem
 
 <div class="qlang-split" data-lang="it"></div>
 
-13. Esiste un anello al di fuori di Saturno. Per stabilire se l'anello fa effettivamente parte di Saturno o invece appartiene ai satelliti di Saturno, è necessario conoscere la relazione tra la velocità $v$ di ciascun strato dell'anello e la distanza $R$ dello strato dal centro di Saturno. Quale delle seguenti affermazioni è corretta?
+13. All'esterno di Saturno c'è un anello. Per stabilire se l'anello faccia effettivamente parte di Saturno oppure sia invece parte
+Dei satelliti di Saturno, dobbiamo conoscere la relazione tra la velocità $v$ di ciascuno strato dell'anello e la distanza $R$ dello strato dal centro di Saturno. Quale delle seguenti affermazioni è corretta?
 - **A.** Se $v \propto R$, allora lo strato fa parte di Saturno.
 - **B.** Se $v^2 \propto R$, allora lo strato fa parte dei satelliti di Saturno.
 - **C.** Se $v \propto 1/R$, allora lo strato fa parte di Saturno.
 - **D.** Se $v^2 \propto 1/R$, allora lo strato fa parte di Saturno.
 - **E.** Se $v \propto R^2$, allora lo strato fa parte dei satelliti di Saturno.
 
+**Topic:** [[Gravitation]], [[Astrophysics]]
+**Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Kepler's Laws (metodo)|Kepler's Laws]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Planet (object)|Planet]], [[Satellite (object)|Satellite]]
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/16_xSffKVn7HMLxswvXNx8maPLREKPwF9/view)
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="USA 2013 — Quesito 14" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/cart"></span>
+
+<span class="atom-split" id="q14" data-atom="q14" data-title="USA 2013 — Quesito 14" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/cart,topic/conservation-of-momentum,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -611,7 +596,7 @@ collisione in una dimensione soltanto, qual è la velocità del centro di massa 
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="USA 2013 — Quesito 15" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/rod"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="USA 2013 — Quesito 15" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/rod,topic/fluid-mechanics,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -635,7 +620,7 @@ of water. At equilibrium, what portion of the rod is above water?
 
 <div class="qlang-split" data-lang="it"></div>
 
-15. Un'asta uniforme è parzialmente immersa in acqua con un'estremità sospesa, come mostrato nella figura. La densità dell'asta è di 5/9 che
+15. Una canna uniforme è parzialmente immersa in acqua con un'estremità sospesa, come mostrato nella figura. La densità dell'asta è di 5/9 che
 di acqua. In equilibrio, quale parte dell'asta è sopra l'acqua?
 
 - **A.** 0.25
@@ -652,7 +637,7 @@ di acqua. In equilibrio, quale parte dell'asta è sopra l'acqua?
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="USA 2013 — Quesito 16" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="USA 2013 — Quesito 16" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,topic/gravitation,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -678,11 +663,8 @@ How much time passes until the cloud collapses fully? (The constant 0.5427 is ac
 
 <div class="qlang-split" data-lang="it"></div>
 
-16. Ispirato da un problema della Olimpiada Internazionale di Fisica del 2012, in Estonia.
-Un gran numero di piccole particelle forma una nuvola sferica. Inizialmente sono a riposo, hanno una densità di massa uniforme
-per unità di volume $\rho_0$, e occupano una regione di raggio $r_0$. La nuvola crolla a causa della gravità; le particelle non
-interagire tra loro in qualsiasi altro modo.
-Quanto tempo passa prima che la nuvola crolla completamente? (La costante 0,5427 è in realtà $\sqrt{\frac{3\pi}{32}}$.)
+16. Ispirato a un problema dell'Olimpiade Internazionale di Fisica 2012, Estonia.
+Un numero molto grande di particelle piccole forma una nube sferica. Inizialmente sono ferme, hanno una densità di massa per unità di volume uniforme pari a $\rho_0$ e occupano una regione di raggio $r_0$. La nube collassa a causa della gravitazione; le particelle non interagiscono tra loro in alcun altro modo. Quanto tempo trascorre fino al collasso completo della nube? (La costante 0.5427 è in realtà $\sqrt{\frac{3\pi}{32}}$.)
 - **A.** $\dfrac{0.5427}{r_0^2\sqrt{G\rho_0}}$
 - **B.** $\dfrac{0.5427\,r_0}{\sqrt{G\rho_0}}$
 - **C.** $\dfrac{0.5427\sqrt{r_0}}{\sqrt{G\rho_0}}$
@@ -697,7 +679,7 @@ Quanto tempo passa prima che la nuvola crolla completamente? (La costante 0,5427
 
 
 
-<span class="atom-split" id="q17" data-atom="q17" data-title="USA 2013 — Quesito 17" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/rod,object/planet"></span>
+<span class="atom-split" id="q17" data-atom="q17" data-title="USA 2013 — Quesito 17" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/rod,object/planet,topic/gravitation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -730,22 +712,17 @@ is still stationary but at an angle to the vertical.)
 
 <div class="qlang-split" data-lang="it"></div>
 
-17. Due piccole masse uguali sono attaccate da un'asta leggera. Questo oggetto orbita intorno a un pianeta; la lunghezza dell'asta è
-inferiore al raggio orbitale, ma non trascurabile. L'asta ruota intorno al suo asse in modo tale che rimanga
-Verticale rispetto al pianeta.
-• C'è una forza nell'asta? Se sì, è tensione o compressione?
-• L'equilibrio è stabile, instabile o neutrale rispetto a una piccola perturbazione nell'angolo del
-- L'asta? (Supponiamo che questa perturbazione mantenga il tasso di rotazione, in modo che nel quadro di rotazione co-
-è ancora fermo ma in angolo verso la verticale.)
-- **A.** Non c'è forza nell'asta; l'equilibrio è neutrale.
-- **B.** L'asta è in tensione; l'equilibrio è stabile.
-- **C.** L'asta è in compressione; l'equilibrio è stabile.
-- **D.** L'asta è in tensione; l'equilibrio è instabile.
-- **E.** L'asta è in compressione; l'equilibrio è instabile.
+17. Due masse piccole e uguali sono collegate da una sbarra leggera. Questo oggetto orbita attorno a un pianeta; la lunghezza della sbarra è
+Minore del raggio dell'orbita, ma non trascurabile. La sbarra ruota attorno al proprio asse in modo da rimanere verticale rispetto al pianeta. • Nella sbarra c'è una forza? In tal caso, si tratta di tensione o di compressione? • L'equilibrio è stabile, instabile o neutro rispetto a una piccola perturbazione dell'angolo della sbarra? (Si assuma che questa perturbazione mantenga la velocità angolare di rotazione, cosicché nel sistema di riferimento solidale alla rotazione la sbarra rimanga comunque ferma, ma formi un angolo con la verticale.)
+- **A.** Nella sbarra non c'è forza; l'equilibrio è neutro.
+- **B.** La barra è in trazione; l'equilibrio è stabile.
+- **C.** La barra è in compressione; l'equilibrio è stabile.
+- **D.** La barra è in tensione; l'equilibrio è instabile.
+- **E.** La barra è in compressione; l'equilibrio è instabile.
 
 <!--fig:start-->
 ![[_attachments/2013 exam1-2013-1-6-unlocked/2013 exam1-2013-1-6-unlocked_p6_f2.png]]
-*orbita dovuta a massa attorno a una pianeta*
+*orbita di due masse attorno a un pianeta*
 <!--fig:end-->
 
 **Topic:** [[Gravitation]], [[Newtonian Mechanics]]
@@ -756,7 +733,7 @@ Verticale rispetto al pianeta.
 
 
 
-<span class="atom-split" id="q18" data-atom="q18" data-title="USA 2013 — Quesito 18" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica"></span>
+<span class="atom-split" id="q18" data-atom="q18" data-title="USA 2013 — Quesito 18" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,topic/conservation-of-momentum,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -771,11 +748,11 @@ x (m)
 y (m)
 The system evolves through internal forces only. Which of the following could be the state after some time has
 passed?
-- **A.**
-- **B.**
-- **C.**
-- **D.**
-- **E.**
+(A)
+(B)
+(C)
+(D)
+(E)
 
 The following information applies to questions 19, 20, and 21.
 A simple pendulum experiment is constructed from a point mass $m$ attached to a pivot by a massless rod of length
@@ -800,33 +777,23 @@ found to be $T_0$. Ignore air resistance and friction.
 
 <div class="qlang-split" data-lang="it"></div>
 
-18. Due particelle puntate, ciascuna di massa di 1 kg, iniziano nello stato indicato di seguito.
-$-3 \quad -2 \quad -1 \quad 0 \quad 1 \quad 2 \quad 3$
-$-3 \quad -2 \quad -1 \quad 0 \quad 1 \quad 2 \quad 3$
-1.0 m/s
-1.0 m/s
-x (m)
-y (m)
-Il sistema si evolve solo attraverso le forze interne. Qual è lo stato dopo un certo tempo che ha
-- Passato?
-- **A.**
-- **B.**
-- **C.**
-- **D.**
-- **E.**
+18. Due particelle puntiformi, ciascuna di massa 1 kg, iniziano nello stato mostrato di seguito.
+$-3 \quad -2 \quad -1 \quad 0 \quad 1 \quad 2 \quad 3$ $-3 \quad -2 \quad -1 \quad 0 \quad 1 \quad 2 \quad 3$ 1.0 m/s 1.0 m/s x (m) y (m) Il sistema evolve per mezzo di forze interne soltanto. Quale delle seguenti opzioni potrebbe rappresentare lo stato dopo che è trascorso un certo tempo?
+(A)
+(B)
+(C)
+(D)
+(E)
 
-Le seguenti informazioni si applicano alle domande 19, 20 e 21.
-Un semplice esperimento di pendolo viene costruito da una massa puntaria $m$ attaccata a un pivot da una barra senza massa di lunghezza
-$L$ in un campo gravitazionale costante. L'asta viene rilasciata da un angolo $\theta_0 < \pi/2$ in riposo e il periodo di movimento è
-risultato $T_0$. Ignora la resistenza e l'attrito dell'aria.
+Le seguenti informazioni si applicano alle domande 19, 20 e 21. Un esperimento con un pendolo semplice viene realizzato utilizzando una massa puntiforme $m$ vincolata a un fulcro tramite una sbarra priva di massa di lunghezza $L$, in un campo gravitazionale costante. La sbarra viene lasciata andare da ferma partendo da un angolo $\theta_0 < \pi/2$, e si riscontra che il periodo del moto è $T_0$. Si trascurino la resistenza dell'aria e l'attrito.
 
 <!--fig:start-->
 ![[_attachments/2013 exam1-2013-1-6-unlocked/2013 exam1-2013-1-6-unlocked_p7_f3.png]]
-*statuto iniziale dovute particelle puntiformi*
+*stato iniziale di due particelle puntiformi*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2013 exam1-2013-1-6-unlocked/2013 exam1-2013-1-6-unlocked_p7_f4.png]]
-*cellula A-E stato finale particella dovuta*
+*scelte A-E stato finale due particelle*
 <!--fig:end-->
 
 **Topic:** [[Conservation of Momentum]], [[Conservation of Energy]]
@@ -837,7 +804,7 @@ risultato $T_0$. Ignora la resistenza e l'attrito dell'aria.
 
 
 
-<span class="atom-split" id="q19" data-atom="q19" data-title="USA 2013 — Quesito 19" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/pendulum"></span>
+<span class="atom-split" id="q19" data-atom="q19" data-title="USA 2013 — Quesito 19" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/pendulum,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -859,7 +826,7 @@ risultato $T_0$. Ignora la resistenza e l'attrito dell'aria.
 
 <div class="qlang-split" data-lang="it"></div>
 
-19. A quale angolo $\theta_g$ durante lo swing è la tensione dell'asta maggiore?
+19. A quale angolo $\theta_g$ durante lo swing è la tensione della canna maggiore?
 - **A.** La tensione è maggiore al punto $\theta_g = \theta_0$.
 - **B.** La tensione è maggiore al punto $\theta_g = 0$.
 - **C.** La tensione è maggiore ad un angolo $\theta_g$ con $0 < \theta_g < \theta_0$.
@@ -874,7 +841,7 @@ risultato $T_0$. Ignora la resistenza e l'attrito dell'aria.
 
 
 
-<span class="atom-split" id="q20" data-atom="q20" data-title="USA 2013 — Quesito 20" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/pendulum"></span>
+<span class="atom-split" id="q20" data-atom="q20" data-title="USA 2013 — Quesito 20" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/pendulum,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -911,7 +878,7 @@ risultato $T_0$. Ignora la resistenza e l'attrito dell'aria.
 
 
 
-<span class="atom-split" id="q21" data-atom="q21" data-title="USA 2013 — Quesito 21" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/pendulum,object/rod"></span>
+<span class="atom-split" id="q21" data-atom="q21" data-title="USA 2013 — Quesito 21" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/pendulum,object/rod,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -950,7 +917,7 @@ di movimento è risultato essere $T$. Quale delle seguenti affermazioni è corre
 
 
 
-<span class="atom-split" id="q22" data-atom="q22" data-title="USA 2013 — Quesito 22" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica"></span>
+<span class="atom-split" id="q22" data-atom="q22" data-title="USA 2013 — Quesito 22" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,topic/rigid-body-statics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1004,43 +971,19 @@ weight of the man.
 
 <div class="qlang-split" data-lang="it"></div>
 
-22. Un modello semplificato è mostrato sul piede. Quando uno studente di massa $m = 60$ kg si trova su un solo dito, la tensione $T$
-nel tendone di Achille è il più vicino a
-0
-4
-8
-12
-16
-20
-24
-28
-32
-36
-40
-Osso delle gambe
-Approcisione dell'osso del piede
-Il piede
-Conto di piede
-Articolo articolare
-Regolamento del centimetro
-Tendole
-Achille
+22. È mostrato un modello semplificato del piede. Quando uno studente di massa $m = 60$ kg si appoggia su un unico dito del piede, la tensione $T$
+nel tendine d'Achille è più vicino a 0 4 8 12 16 20 24 28 32 36 40 Approssimazione dell'osso della gamba rispetto all'osso del piede Contorno del piede Articolazione della caviglia Righello centimetrato Tendine d'Achille
 - **A.** $T = 600$ N
 - **B.** $T = 1200$ N
 - **C.** $T = 1800$ N
 - **D.** $T = 2400$ N
 - **E.** $T = 3000$ N
 
-Le seguenti informazioni si applicano alle domande 23 e 24
-Un uomo di massa $m$ salta da un ponte alto con un cordone di bungee attaccato alle caviglie. L' uomo cade
-una distanza massima $H$ al quale il cordone bungee lo porta a un momento di riposo prima di rimbalzare
-up. Il cordone bungee è perfettamente elastico, obbedendo alla legge di forza di Hooke con una costante di molla $k$, e si estende da
-una lunghezza originale di $L_0$ fino a una lunghezza finale $L = L_0 + h$. La tensione massima del cavo Bungee è quattro volte quella di
-Il peso dell'uomo.
+Le seguenti informazioni si applicano alle domande 23 e 24. Un uomo di massa $m$ salta da un ponte alto con una corda elastica attaccata alle caviglie. L'uomo cade per una distanza massima di $H$, punto in cui la corda elastica lo porta a una sosta momentanea prima che rimbalzi verso l'alto. La corda elastica è perfettamente elastica, obbedisce alla legge della forza di Hooke con una costante elastica di $k$, e si allunga da una lunghezza iniziale di $L_0$ a una lunghezza finale di $L = L_0 + h$. La tensione massima nella corda elastica è quattro volte il peso dell'uomo.
 
 <!--fig:start-->
 ![[_attachments/2013 exam1-2013-1-6-unlocked/2013 exam1-2013-1-6-unlocked_p8_f5.png]]
-*modello biomeccanico piede tendine Achille*
+*modello biomeccanico del piede e del tendine d'Achille*
 <!--fig:end-->
 
 **Topic:** [[Rigid Body Statics]], [[Newtonian Mechanics]]
@@ -1051,7 +994,7 @@ Il peso dell'uomo.
 
 
 
-<span class="atom-split" id="q23" data-atom="q23" data-title="USA 2013 — Quesito 23" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/spring,object/rope-string"></span>
+<span class="atom-split" id="q23" data-atom="q23" data-title="USA 2013 — Quesito 23" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/spring,object/rope-string,topic/conservation-of-energy,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1067,7 +1010,7 @@ Il peso dell'uomo.
 **Topic:** [[Conservation of Energy]], [[Oscillations & Waves]]
 **Metodi:** [[Hooke's Law (metodo)|Hooke's Law]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Conservation Laws (metodo)|Conservation Laws]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Spring (object)|Spring]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Spring (object)|Spring]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/16_xSffKVn7HMLxswvXNx8maPLREKPwF9/view)
 
 
@@ -1083,12 +1026,12 @@ Il peso dell'uomo.
 **Topic:** [[Conservation of Energy]], [[Oscillations & Waves]]
 **Metodi:** [[Hooke's Law (metodo)|Hooke's Law]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Conservation Laws (metodo)|Conservation Laws]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Spring (object)|Spring]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Spring (object)|Spring]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/16_xSffKVn7HMLxswvXNx8maPLREKPwF9/view)
 
 
 
-<span class="atom-split" id="q24" data-atom="q24" data-title="USA 2013 — Quesito 24" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/spring,object/rope-string"></span>
+<span class="atom-split" id="q24" data-atom="q24" data-title="USA 2013 — Quesito 24" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/spring,object/rope-string,topic/conservation-of-energy,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1104,7 +1047,7 @@ Il peso dell'uomo.
 **Topic:** [[Conservation of Energy]], [[Oscillations & Waves]]
 **Metodi:** [[Hooke's Law (metodo)|Hooke's Law]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Conservation Laws (metodo)|Conservation Laws]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Spring (object)|Spring]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Spring (object)|Spring]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/16_xSffKVn7HMLxswvXNx8maPLREKPwF9/view)
 
 
@@ -1120,12 +1063,12 @@ Il peso dell'uomo.
 **Topic:** [[Conservation of Energy]], [[Oscillations & Waves]]
 **Metodi:** [[Hooke's Law (metodo)|Hooke's Law]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Conservation Laws (metodo)|Conservation Laws]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Spring (object)|Spring]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Spring (object)|Spring]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/16_xSffKVn7HMLxswvXNx8maPLREKPwF9/view)
 
 
 
-<span class="atom-split" id="q25" data-atom="q25" data-title="USA 2013 — Quesito 25" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/block,object/inclined-plane"></span>
+<span class="atom-split" id="q25" data-atom="q25" data-title="USA 2013 — Quesito 25" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/block,object/inclined-plane,topic/newtonian-mechanics,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 

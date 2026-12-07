@@ -10,6 +10,9 @@ pdf: gare di altri paesi/Spagna/Jaen/2023 P2-Mision Artemis resuelto.pdf
 cluster: Gravitazione e Astrofisica
 n_problemi: '1'
 tags:
+  - topic/gravitation
+  - topic/newtonian-mechanics
+  - topic/astrophysics
   - kg/prova
   - anno/2023
   - paese/Spagna

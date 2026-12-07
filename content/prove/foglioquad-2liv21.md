@@ -435,6 +435,7 @@ Assume that the two layers are of conductive material and are connected by a res
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Point Charge (object)|Point Charge]], [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/12a-eJcNL9-cR5sx1Qy7q79RUXHOZtl-T/view)
+**Answer:** **1) V(x) = −3E₀(x + a) for x ≤ 0; −E₀(x + 3a) for 0 ≤ x ≤ a; 3E₀(x − 7a/3) for x ≥ a, with E₀ = |σ|/(2ε₀) · 2) x = 7a/3 · 3) at x = a, v = 2√(2qE₀a/m) · 4) i₀ = aE₀/R · 5) σ′ = 3σ/2**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kAEvQKETvH33h7bgsmGm8ylbu5pmBNDX/view)
 
 
@@ -487,6 +488,7 @@ Explain, depending on the data of the problem:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Block (object)|Block]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/12a-eJcNL9-cR5sx1Qy7q79RUXHOZtl-T/view)
+**Answer:** **1) W = ½m(v_f² − v₀²) · 2) h = (v₀² + v_f²)/(4g) · 3) α = arcsin((v₀² + v_f²)/(4gd)), µ = (v₀² − v_f²)/√((4gd)² − (v₀² + v_f²)²) · 4) (v₀² − v_f²)/√((4gd)² − (v₀² + v_f²)²) < µ_s < (v₀² + v_f²)/√((4gd)² − (v₀² + v_f²)²)**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kAEvQKETvH33h7bgsmGm8ylbu5pmBNDX/view)
 
 
@@ -529,25 +531,29 @@ Successivamente, mediante la vite micrometrica, si allontana il piano di vetro d
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Newton's Rings** (20 points)
+Newton's Rings (Points 20)
 
-A plano-convex glass lens with refractive index $n = 1.50$ is fixed with its axis vertical and its convexity facing downwards. Below it there is a horizontal glass plate that can be moved vertically by means of a micrometer screw with a pitch of 0.100 mm (see figure). The whole arrangement is illuminated from above, in the vertical direction, with a sodium spectral lamp (emission wavelength: 589 nm), and Newton's rings are formed due to interference between the light reflected from the curved surface of the lens and that reflected from the glass plate.
+A plano-convex glass lens with refractive index $n = 1.50$ is mounted with its axis vertical and its convex side facing downward. Below it is a horizontal glass plate that can be moved vertically by means of a micrometer screw with a pitch of 0.100 mm (see figure). The whole assembly is illuminated from above in a vertical direction by a sodium spectral lamp (emission wavelength: 589 nm), and Newton's rings are formed due to interference between the light reflected from the curved surface of the lens and the light reflected from the glass plate.
 
-*Notes:*
-1. For the sake of clarity, the radius of curvature of the lens shown in the figure is much smaller than the real one, so the air gap between the lens and the flat glass slide appears greatly exaggerated.
-2. The light rays to be considered are the paraxial ones, that is, close and approximately parallel to the axis of the lens.
+*Note:* 1. For the sake of clarity, the radius of curvature of the lens shown in the figure is much smaller than the actual radius, so the gap between the lens and the plane glass plate is greatly exaggerated. 2. The light rays to be considered are the paraxial rays—that is, rays close to and approximately parallel to the lens axis.
 
-*Hint:* keep in mind the approximations given in the box.
+*Suggestion:* Keep in mind the approximations given in the box.
 
-Initially the lens and the glass plate are in contact, and it is observed that the 5th bright fringe has radius $r_5 = 5.00$ mm.
+Initially, the lens and the glass plate are in contact, and it is observed that the 5th bright fringe has a radius of $r_5 = 5.00$ mm.
 
-1. After proving that among the quantities indicated in the figure the relation $r^2 = 2Rd$ holds, determine the radius of curvature $R$ of the lens.
+1. After demonstrating that the relation $r^2 = 2Rd$ holds among the quantities indicated in the figure, determine the radius of curvature $R$ of the lens.
 2. Determine the focal length of the plano-convex lens used, treating it as a thin lens.
 3. Calculate the radius of the 3rd bright fringe.
 
-Subsequently, by means of the micrometer screw, the glass plate is moved away from the lens.
+Subsequently, using the micrometer screw, the glass plate is moved away from the lens.
 
-4. State how the system of rings changes, specifying whether the radius of a given fringe increases or decreases.
-5. Choosing a point at a distance from the center equal to the radius of the third bright fringe, how many bright fringes pass through it while the screw makes one complete turn?
+4. State how the ring system changes, specifying whether the radius of a given fringe increases or decreases.
+5. Having chosen a point at a distance from the center equal to the radius of the third bright fringe, how many bright fringes pass through it as the screw makes one complete turn?
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kAEvQKETvH33h7bgsmGm8ylbu5pmBNDX/view)
+**Topic:** [[Wave Optics]], [[Geometric Optics]]
+**Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Lens (object)|Lens]]
+**Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/12a-eJcNL9-cR5sx1Qy7q79RUXHOZtl-T/view)
+**Answer:** **1) R = 2r₅²/((2k − 1)λ) = 9.43 m · 2) f = 18.9 m · 3) r₃ = 3.73 mm · 4) the fringes close in and vanish at the centre · 5) k = 343, N = 339 fringes have passed**
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kAEvQKETvH33h7bgsmGm8ylbu5pmBNDX/view)

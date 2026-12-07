@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2015 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/star"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2015 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/star,topic/astrophysics,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -50,6 +50,7 @@ Immaginate che un'informazione venga inviata con un laser al sistema Alfa Centau
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -66,10 +67,11 @@ Immaginate che un'informazione venga inviata con un laser al sistema Alfa Centau
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Answer:** **C**
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2015 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/star"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2015 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/star,topic/astrophysics,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -106,6 +108,7 @@ Immaginate che un'informazione venga inviata con un laser al sistema Alfa Centau
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Risposta:** **A**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -122,10 +125,11 @@ Immaginate che un'informazione venga inviata con un laser al sistema Alfa Centau
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Answer:** **A**
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2015 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2015 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -172,6 +176,7 @@ Immaginate che un'informazione venga inviata con un laser al sistema Alfa Centau
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Risposta:** **A**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -187,10 +192,14 @@ Immaginate che un'informazione venga inviata con un laser al sistema Alfa Centau
 ![[_attachments/Prova_OBF2015_F1_Nivel_IIa/Prova_OBF2015_F1_Nivel_IIa_p3_f1.png]]
 *Radar detecting vehicles in triangular zone*
 <!--fig:end-->
+**Topic:** [[Newtonian Mechanics]], [[Order-of-Magnitude Estimation]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Answer:** **A**
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2015 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2015 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -218,17 +227,24 @@ onde $x$ é dado em metros e $t$ em segundos.
 
 <div class="qlang-split" data-lang="it"></div>
 
-(esclusiva dalla 1ª serie) Considerando che avessimo bisogno di scoprire la velocità dell'automobile dopo un certo istante $t = 3{,}0$ s, e che fosse fornita soltanto la funzione oraria della posizione in funzione del tempo. Qual è la velocità nell'istante $t = 3{,}0$ s, in km/h? Considerando la funzione oraria:
+(esclusiva dalla 1ª serie) Supponendo che dovessimo determinare la velocità dell'automobile dopo un certo istante $t = 3{,}0$ s, e che fosse fornita soltanto la funzione oraria della posizione in funzione del tempo. Qual è la velocità all'istante $t = 3{,}0$ s, in km/h? Considerando la funzione oraria:
 
 $$x = 0{,}3t^2 + 2t + 5$$
 
-dove $x$ è dato in metri e $t$ in secondi.
+dove $x$ è espresso in metri e $t$ in secondi.
 
 - **A.** 30 km/h
 - **B.** 40,1 km/h
 - **C.** 50,1 km/h
 - **D.** 61,2 km/h
 - **E.** 72,3 km/h
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Calculus-Integration (metodo)|Calculus-Integration]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Risposta:** **D**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -249,10 +265,11 @@ where $x$ is given in meters and $t$ in seconds.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Answer:** **D**
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2015 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/block"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2015 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/block,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -299,6 +316,7 @@ where $x$ is given in meters and $t$ in seconds.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Risposta:** **B**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -314,10 +332,15 @@ where $x$ is given in meters and $t$ in seconds.
 ![[_attachments/Prova_OBF2015_F1_Nivel_IIa/Prova_OBF2015_F1_Nivel_IIa_p3_f2.png]]
 *Roller coaster track profile with points A, B, C*
 <!--fig:end-->
+**Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
+**Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Block (object)|Block]]
+**Answer:** **B**
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2015 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/cart"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2015 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/cart,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -364,6 +387,7 @@ Basandosi sulle leggi di Newton, quale diagramma rappresenta meglio la forza che
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cart (object)|Cart]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -385,10 +409,11 @@ The following table shows the results of the calculations:
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cart (object)|Cart]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Answer:** **C**
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2015 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/pendulum,object/projectile,object/rope-string"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2015 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/pendulum,object/projectile,object/rope-string,topic/newtonian-mechanics,topic/conservation-of-momentum,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -407,7 +432,7 @@ Qual a perda de energia mecânica, após a colisão?
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]], [[Conservation of Energy]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pendulum (object)|Pendulum]], [[Projectile (object)|Projectile]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Projectile (object)|Projectile]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
 **Risposta:** **C**
 
@@ -427,8 +452,9 @@ Qual è la perdita di energia meccanica dopo l'incidente?
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]], [[Conservation of Energy]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pendulum (object)|Pendulum]], [[Projectile (object)|Projectile]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Projectile (object)|Projectile]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -445,12 +471,13 @@ What's the loss of mechanical energy after the collision?
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]], [[Conservation of Energy]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pendulum (object)|Pendulum]], [[Projectile (object)|Projectile]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Projectile (object)|Projectile]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Answer:** **C**
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2015 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/pendulum,object/projectile,object/rope-string"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2015 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/pendulum,object/projectile,object/rope-string,topic/newtonian-mechanics,topic/conservation-of-momentum,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -469,7 +496,7 @@ Qual a máxima altura que o conjunto (projétil + Bloco) atinge?
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]], [[Conservation of Energy]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pendulum (object)|Pendulum]], [[Projectile (object)|Projectile]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Projectile (object)|Projectile]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
 **Risposta:** **D**
 
@@ -489,8 +516,9 @@ Qual è la massima altezza raggiunta dal blocco?
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]], [[Conservation of Energy]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pendulum (object)|Pendulum]], [[Projectile (object)|Projectile]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Projectile (object)|Projectile]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Risposta:** **D**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -507,12 +535,13 @@ What is the maximum height the set (project + block) reaches?
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]], [[Conservation of Energy]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pendulum (object)|Pendulum]], [[Projectile (object)|Projectile]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Projectile (object)|Projectile]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Answer:** **D**
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2015 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/disk,object/rope-string,object/block"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2015 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/disk,object/rope-string,object/block,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -531,7 +560,7 @@ Caso o bloco $M$ seja abandonado do repouso, qual a tração no fio?
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Disk (object)|Disk]], [[Rope/String (object)|Rope/String]], [[Block (object)|Block]]
+**Objects:** [[Disk (object)|Disk]], [[Rope-String (object)|Rope/String]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
 **Risposta:** **B**
 
@@ -551,8 +580,9 @@ Se il blocco $M$ viene abbandonato dal riposo, quale sarà la trazione del filo?
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Disk (object)|Disk]], [[Rope/String (object)|Rope/String]], [[Block (object)|Block]]
+**Objects:** [[Disk (object)|Disk]], [[Rope-String (object)|Rope/String]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Risposta:** **B**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -569,12 +599,13 @@ If the $M$ block is abandoned at rest, what is the traction on the wire?
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Disk (object)|Disk]], [[Rope/String (object)|Rope/String]], [[Block (object)|Block]]
+**Objects:** [[Disk (object)|Disk]], [[Rope-String (object)|Rope/String]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Answer:** **B**
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2015 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/disk,object/rope-string,object/block"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2015 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/disk,object/rope-string,object/block,topic/newtonian-mechanics,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -591,7 +622,7 @@ Considere um disco de massa $M = 2{,}0$ kg sobre uma mesa plana e horizontal pre
 **Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Disk (object)|Disk]], [[Rope/String (object)|Rope/String]], [[Block (object)|Block]]
+**Objects:** [[Disk (object)|Disk]], [[Rope-String (object)|Rope/String]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
 
 
@@ -608,7 +639,7 @@ Considerare un disco di massa $M = 2{,}0$ kg su una tavola piana e orizzontale a
 **Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Disk (object)|Disk]], [[Rope/String (object)|Rope/String]], [[Block (object)|Block]]
+**Objects:** [[Disk (object)|Disk]], [[Rope-String (object)|Rope/String]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -624,12 +655,12 @@ Consider a disc of $M = 2{,}0$ kg mass on a flat horizontal table attached by a 
 **Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Disk (object)|Disk]], [[Rope/String (object)|Rope/String]], [[Block (object)|Block]]
+**Objects:** [[Disk (object)|Disk]], [[Rope-String (object)|Rope/String]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2015 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/planet,object/star"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2015 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/planet,object/star,topic/gravitation,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -666,6 +697,7 @@ Due pianeti orbitano intorno a una stella (considerate il movimento uniforme). I
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Risposta:** **A**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -682,10 +714,11 @@ Two planets orbit a star (consider the motion to be uniform). Planet 1 has an or
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Answer:** **A**
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2015 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/pulley,object/rope-string"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2015 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/pulley,object/rope-string,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -702,7 +735,7 @@ Em um espetáculo no teatro Santa Rosa, um número de mágica utiliza um contrap
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pulley (object)|Pulley]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pulley (object)|Pulley]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
 **Risposta:** **E**
 
@@ -720,8 +753,9 @@ In uno spettacolo al teatro Santa Rosa, un numero di magia usa un contrappeso di
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pulley (object)|Pulley]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pulley (object)|Pulley]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Risposta:** **E**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -736,12 +770,13 @@ In a performance at the Santa Rosa Theatre, a magic number uses a 400-pound coun
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pulley (object)|Pulley]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pulley (object)|Pulley]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Answer:** **E**
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="OBF 2015 — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/manometer,object/pipe-tube"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="OBF 2015 — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/manometer,object/pipe-tube,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -762,13 +797,13 @@ Considere o tubo de um manômetro parcialmente preenchido com água de densidade
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Manometer (object)|Manometer]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Manometer (object)|Manometer]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Considera il tubo di un manometro partialmente riempito di acqua di densità $\rho_{\text{água}}$. L'olio di $\rho_{\text{óleo}}$ densità è scaricato sul braccio sinistro del tubo fino a che la linea di separazione tra acqua e olio è a metà del tubo. Il tubo è aperto all'aria. Tra le alternative qui sotto, qual è il rapporto tra le densità?
+Si consideri il tubo di un manometro parzialmente riempito d'acqua di densità $\rho_{\text{água}}$. Si versa olio, la cui densità è $\rho_{\text{óleo}}$, nel braccio sinistro del tubo finché la linea di separazione tra acqua e olio non si trova a metà del tubo. Il tubo è aperto all'aria. Tra le alternative sottostanti, qual è la relazione tra le densità?
 
 (a) $\rho_{\text{óleo}} = \dfrac{\rho_{\text{água}}(h_{\text{óleo}} - h_{\text{água}})}{h_{\text{óleo}}}$
 
@@ -783,12 +818,12 @@ Considera il tubo di un manometro partialmente riempito di acqua di densità $\r
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Manometer (object)|Manometer]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Manometer (object)|Manometer]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Consider the tube of a partly filled pressure gauge with water density $\rho_{\text{água}}$. Oil with a density of $\rho_{\text{óleo}}$ is poured into the left arm of the pipe until the water-oil separation line is halfway through the pipe. The tube is open for air. Among the alternatives below, what is the relationship between densities?
+Consider the tube of a manometer that is partially filled with water of density $\rho_{\text{água}}$. Oil with density $\rho_{\text{óleo}}$ is poured into the left arm of the tube until the interface between the water and the oil is at the midpoint of the tube. The tube is open to the air. Among the options below, what is the relationship between the densities?
 
 (a) $\rho_{\text{óleo}} = \dfrac{\rho_{\text{água}}(h_{\text{óleo}} - h_{\text{água}})}{h_{\text{óleo}}}$
 
@@ -803,12 +838,12 @@ Consider the tube of a partly filled pressure gauge with water density $\rho_{\t
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Manometer (object)|Manometer]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Manometer (object)|Manometer]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="OBF 2015 — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="OBF 2015 — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -867,6 +902,7 @@ Temperature vs. Calorimetria *
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Risposta:** **E**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -894,10 +930,11 @@ The following table shows the results of the tests: The following table shows th
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Answer:** **E**
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="OBF 2015 — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="OBF 2015 — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -938,6 +975,7 @@ Sulla base dei dati riportati nella tabella (questioni 14 e 15), quale alternati
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Risposta:** **B**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -956,10 +994,11 @@ Based on the data presented in the table (questions 14 and 15), what alternative
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Answer:** **B**
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="OBF 2015 — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/rod"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="OBF 2015 — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/rod,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1006,10 +1045,11 @@ Considerando il processo di guida, prendi una barra di liga 1 che è in contatto
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Risposta:** **D**
 
 <div class="qlang-split" data-lang="en"></div>
 
-Considering the driving process, take a ligature 1 bar that is in thermal contact with a ligature 2 bar of the same length and area. For experimental purposes the free end of the link 1 bar shall be maintained at 80°C and the free end of the link 2 bar shall be maintained at 30°C. What is the approximate temperature at the junction, given the steady state and the external environment not interfering with the process? Consider $k_1 = 320$ J/(m·s·°C) and $k_2 = 440$ J/(m·s·°C), where $k_1$ and $k_2$ are the thermal conductivity coefficients of Ligas 1 and 2 respectively.
+Considering the conduction process, take a bar of Alloy 1 that is in thermal contact with a bar of Alloy 2 having the same length and cross-sectional area. For experimental purposes, the free end of the Alloy 1 bar is maintained at a temperature of 80°C, and the free end of the Alloy 2 bar is maintained at 30°C. What is the approximate temperature at the junction, considering the steady state and the fact that the external medium does not interfere with the process? Assume $k_1 = 320$ J/(m·s·°C) and $k_2 = 440$ J/(m·s·°C), where $k_1$ and $k_2$ are the thermal conductivity coefficients of Alloys 1 and 2, respectively.
 
 - **A.** 20,4°C
 - **B.** 32,8°C
@@ -1019,7 +1059,7 @@ Considering the driving process, take a ligature 1 bar that is in thermal contac
 
 <!--fig:start-->
 ![[_attachments/Prova_OBF2015_F1_Nivel_IIa/Prova_OBF2015_F1_Nivel_IIa_p6_f5.png]]
-The following table shows the methodology used for the calculation of the total value of the assets.
+*Two metallic bars in thermal contact*
 <!--fig:end-->
 
 **Topic:** [[Thermodynamics]]
@@ -1027,10 +1067,11 @@ The following table shows the methodology used for the calculation of the total 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Answer:** **D**
 
 
 
-<span class="atom-split" id="q17" data-atom="q17" data-title="OBF 2015 — Quesito 17" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/heat-engine"></span>
+<span class="atom-split" id="q17" data-atom="q17" data-title="OBF 2015 — Quesito 17" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/heat-engine,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1067,10 +1108,11 @@ Una macchina termico opera secondo il ciclo di Carnot tra un serbatoio a bassa t
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Heat Engine (object)|Heat Engine]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Risposta:** **D**
 
 <div class="qlang-split" data-lang="en"></div>
 
-A heat engine operates according to the Carnot cycle between a low temperature reservoir of 27°C and a high temperature reservoir. Knowing that this machine has an efficiency of 20%, what should the temperature increase of the hot tank be to make the efficiency of 30%.
+A heat engine operates according to the Carnot cycle between a low-temperature reservoir at 27°C and a high-temperature reservoir. Given that this engine has an efficiency of 20%, what must the increase in the temperature of the hot reservoir be for the efficiency to be 30%?
 
 - **A.** 2,7°C
 - **B.** 4,8°C
@@ -1083,10 +1125,11 @@ A heat engine operates according to the Carnot cycle between a low temperature r
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Heat Engine (object)|Heat Engine]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Answer:** **D**
 
 
 
-<span class="atom-split" id="q18" data-atom="q18" data-title="OBF 2015 — Quesito 18" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/spring,object/block"></span>
+<span class="atom-split" id="q18" data-atom="q18" data-title="OBF 2015 — Quesito 18" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/spring,object/block,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1125,7 +1168,7 @@ In un laboratorio didattico c'è un corpo di circa 2 kg che è bloccato tra due 
 
 <!--fig:start-->
 ![[_attachments/Prova_OBF2015_F1_Nivel_IIa/Prova_OBF2015_F1_Nivel_IIa_p6_f6.png]]
-*Massa tra due molle uguali*
+*Mass between two equal springs*
 <!--fig:end-->
 
 **Topic:** [[Oscillations & Waves]]
@@ -1133,6 +1176,7 @@ In un laboratorio didattico c'è un corpo di circa 2 kg che è bloccato tra due 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Spring (object)|Spring]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Risposta:** **C**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -1154,10 +1198,11 @@ In a teaching laboratory there is a 2.0 kg body that is trapped between two spri
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Spring (object)|Spring]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Answer:** **C**
 
 
 
-<span class="atom-split" id="q19" data-atom="q19" data-title="OBF 2015 — Quesito 19" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/lens"></span>
+<span class="atom-split" id="q19" data-atom="q19" data-title="OBF 2015 — Quesito 19" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/lens,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1194,6 +1239,7 @@ Utilizzando una lucetta (considerate una lente convergente), un collezionista os
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Risposta:** **B**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -1210,10 +1256,11 @@ Using a magnifying glass (consider a convergent lens), a collector observes a co
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Answer:** **B**
 
 
 
-<span class="atom-split" id="q20" data-atom="q20" data-title="OBF 2015 — Quesito 20" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/rod"></span>
+<span class="atom-split" id="q20" data-atom="q20" data-title="OBF 2015 — Quesito 20" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/rod,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1250,6 +1297,7 @@ Una barra metallica lunga 100 cm viene riscaldata e si osserva che durante il ri
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Risposta:** **B**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -1266,10 +1314,11 @@ A metal bar 100 cm long is heated and it is observed that during heating there w
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Answer:** **B**
 
 
 
-<span class="atom-split" id="q21" data-atom="q21" data-title="OBF 2015 — Quesito 21" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/mirror"></span>
+<span class="atom-split" id="q21" data-atom="q21" data-title="OBF 2015 — Quesito 21" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/mirror,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1306,6 +1355,7 @@ Considerate la formazione di immagini in uno specchio concavo. Un oggetto si tro
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Risposta:** **E**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -1322,10 +1372,11 @@ Consider the formation of images in a concave mirror. An object is 20 cm from th
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Answer:** **E**
 
 
 
-<span class="atom-split" id="q22" data-atom="q22" data-title="OBF 2015 — Quesito 22" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/mirror"></span>
+<span class="atom-split" id="q22" data-atom="q22" data-title="OBF 2015 — Quesito 22" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/mirror,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1362,6 +1413,7 @@ Considera uno specchio concavo con un raggio di curvatura di 200 cm. Un oggetto 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Risposta:** **E**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -1378,10 +1430,11 @@ Consider a concave mirror with a radius of curvature of 200 cm. An object of $h$
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Answer:** **E**
 
 
 
-<span class="atom-split" id="q23" data-atom="q23" data-title="OBF 2015 — Quesito 23" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/mirror"></span>
+<span class="atom-split" id="q23" data-atom="q23" data-title="OBF 2015 — Quesito 23" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/mirror,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1436,7 +1489,7 @@ Consider a fixed flat mirror. An object starts to move away from the flat mirror
 
 
 
-<span class="atom-split" id="q24" data-atom="q24" data-title="OBF 2015 — Quesito 24" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/pendulum,object/planet"></span>
+<span class="atom-split" id="q24" data-atom="q24" data-title="OBF 2015 — Quesito 24" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/pendulum,object/planet,topic/newtonian-mechanics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1485,6 +1538,7 @@ Basandosi sulle sue conoscenze, quale alternativa rappresenta il valore del camp
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** [[Pendulum (object)|Pendulum]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Risposta:** **E**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -1507,10 +1561,11 @@ Based on your knowledge, what alternative represents the value of the gravitatio
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** [[Pendulum (object)|Pendulum]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Answer:** **E**
 
 
 
-<span class="atom-split" id="q25" data-atom="q25" data-title="OBF 2015 — Quesito 25" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica"></span>
+<span class="atom-split" id="q25" data-atom="q25" data-title="OBF 2015 — Quesito 25" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/geometric-optics,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1557,10 +1612,11 @@ Considerate due fasce monocromatiche di lunghezze d'onda diverse, che incidono c
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Risposta:** **E**
 
 <div class="qlang-split" data-lang="en"></div>
 
-Consider two monochrome beams of different wavelengths, which occur at $\varphi_1$ and $\varphi_2$ angles on a separation surface between two homogeneous and isotropic media, as illustrated in the figure below. The mean refractive index 2 for beams A and B is known to be $\sqrt{3}$ and $\sqrt{2}$, respectively, and $\theta = 30°$. What alternative is represented by the values of $\varphi_1$ and $\varphi_2$, respectively?
+Consider two monochromatic beams with different wavelengths, incident at angles $\varphi_1$ and $\varphi_2$ on the interface between two homogeneous and isotropic media, as illustrated in the figure below. It is known that the refractive index of medium 2 for beams A and B is $\sqrt{3}$ and $\sqrt{2}$, respectively, and $\theta = 30°$. Which option represents the values of $\varphi_1$ and $\varphi_2$, respectively?
 
 - **A.** 45° e 45°
 - **B.** 45° e 60°
@@ -1570,7 +1626,7 @@ Consider two monochrome beams of different wavelengths, which occur at $\varphi_
 
 <!--fig:start-->
 ![[_attachments/Prova_OBF2015_F1_Nivel_IIa/Prova_OBF2015_F1_Nivel_IIa_p7_f7.png]]
-*Two monochromatic beams at refraction interface*
+*Two monochromatic beams at the refraction interface*
 <!--fig:end-->
 
 **Topic:** [[Geometric Optics]], [[Wave Optics]]
@@ -1578,3 +1634,4 @@ Consider two monochrome beams of different wavelengths, which occur at $\varphi_
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Answer:** **E**

@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna · Prova 1 · Torre di perdigoni — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/droplet,object/sphere"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna · Prova 1 · Torre di perdigoni — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/droplet,object/sphere,topic/thermodynamics,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -94,37 +94,27 @@ Torri di perditori di Siviglia, 58 m
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Droplet (object)|Droplet]], [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1BxYm3gr6JfStbk9VY-1ofLws--Ubga_h/view)
+**Risposta:** **6,69 J**
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following table shows the number of units of the vehicle:
+**P1.- Shot Tower**
 
-Liquids in the absence of gravity tend to take the spherical shape due to the effects of surface tension. This is the case of droplets of a free-falling liquid since, under these circumstances, they experience apparent zero gravity.
+In the absence of gravity, liquids tend to assume a spherical shape due to surface tension effects. This is the case for drops of a liquid in free fall, since under these conditions the drops experience zero apparent gravity.
 
-This phenomenon has been the basis, until well into the 20th century, for the manufacture of lead spherical perdigons in the so-called **perdigon towers**. The method, patented by William Watts in 1782, is not currently used, but numerous perdigon towers are preserved; some, such as the 58 m high Seville (Figure 1), is an interesting tourist attraction.
+Until well into the 20th century, the manufacture of spherical lead shot in the so-called **shot towers** was based on this phenomenon. The method, patented by William Watts in 1782, is not used today, but numerous shot towers have been preserved; some, such as the 58-metre-high tower in Seville (Figure 1), constitute an interesting tourist attraction.
 
-The basis of the method is to melt lead at the top of the tower into a reservoir whose bottom, as a coiler, has numerous holes through which jets of liquid lead fall. The jets are unstable (Rayleigh's instability) and the high surface tension of the molten lead causes "rosaries" of spherical droplets to originate as soon as the fall begins. The diameter of the holes determines the diameter of the spherical droplets and, therefore, the perdigon. At the base of the tower, the perdigons are collected in a water tank that cushions the shocks to prevent deformation and finishes cooling the lead.
+The basis of the method is to melt lead at the top of the tower in a container whose base, acting like a strainer, has numerous holes through which jets of molten lead fall. The jets are unstable (Rayleigh instability), and the high surface tension of the molten lead causes "strings" of spherical droplets to form shortly after the fall begins; the droplets solidify as they cool, forming shot pellets. The diameter of the holes determines the diameter of the spherical droplets and, consequently, that of the shot pellets. At the base of the tower, the shot pellets are collected in a tank of water that cushions the impacts to prevent deformation and completes the cooling of the lead.
 
-The tower must be well ventilated to avoid excessive heating of the environment. The drop distance of the perdigons inside them must be sufficient to ensure the solidification of the lead and its cooling to a temperature lower than that of boiling water, so that water vapour production is avoided when the perdigons enter the collection vessel.
+The tower must be well ventilated to prevent excessive heating of the environment. The fall distance of the shot pellets inside it must be sufficient to ensure that the lead solidifies and also cools to a temperature below the boiling point of water, so as to prevent the formation of water vapor when the shot pellets enter the collection vessel.
 
-The data set shall be reported in the following table:
-- Radio of perdigons of heading No 6: $R = 1{,}38\text{ mm}$
-- Latent heat of Pb melt: $L = 24{,}7 \times 10^3\text{ J/kg}$
-- Heat specific to Pb: $c = 1{,}28 \times 10^2\text{ J/(kg·K)}$
-- Melting temperature of Pb: $T_i = 600\text{ K}$
-- Boiling temperature of the water: $T_f = 373\text{ K}$
-- Room temperature: $T_a = 293\text{ K}$
-- Density of the Pb: $\rho_\text{Pb} = 1{,}13 \times 10^4\text{ kg/m}^3$
-- Air density: $\rho_a = 1{,}29\text{ kg/m}^3$
-- Air thermal conductivity: $\lambda = 2{,}60 \times 10^{-2}\text{ W/(m·K)}$
-- Air dynamic viscosity: $\eta = 1{,}80 \times 10^{-5}\text{ Pa·s}$
-- Acceleration by gravity: $g = 9{,}81\text{ m/s}^2$
+**Data:** - Radius of No. 6 shot: $R = 1{,}38\text{ mm}$ - Latent heat of fusion of Pb: $L = 24{,}7 \times 10^3\text{ J/kg}$ - Specific heat of Pb: $c = 1{,}28 \times 10^2\text{ J/(kg·K)}$ - Melting point of Pb: $T_i = 600\text{ K}$ - Boiling point of water: $T_f = 373\text{ K}$ - Ambient temperature: $T_a = 293\text{ K}$ - Density of Pb: $\rho_\text{Pb} = 1{,}13 \times 10^4\text{ kg/m}^3$ - Density of air: $\rho_a = 1{,}29\text{ kg/m}^3$ - Thermal conductivity of air: $\lambda = 2{,}60 \times 10^{-2}\text{ W/(m·K)}$ - Dynamic viscosity of air: $\eta = 1{,}80 \times 10^{-5}\text{ Pa·s}$ - Acceleration due to gravity: $g = 9{,}81\text{ m/s}^2$
 
-**(a)** Determine and calculate the energy (heat) $Q$ that a lead perdigon of No 6, initially liquid at the lead melting temperature $T_i$, has to transfer to the air from the inside of the tower so that during its fall it solidifies and cools to the boiling temperature of the water $T_f$.
+**(a)** Determine and calculate the energy (heat) $Q$ that a No. 6 lead shot, initially liquid at the melting temperature of lead $T_i$, must transfer to the air inside the tower so that, during its fall, it solidifies and cools to the boiling temperature of water $T_f$.
 
 <!--fig:start-->
 ![[_attachments/P1_completo/P1_completo_p1_f1.png]]
-The tower of Perdigones of Seville, 58 m
+Seville Shot Tower, 58 m
 <!--fig:end-->
 
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]], [[Newtonian Mechanics]]
@@ -132,10 +122,11 @@ The tower of Perdigones of Seville, 58 m
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Droplet (object)|Droplet]], [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1BxYm3gr6JfStbk9VY-1ofLws--Ubga_h/view)
+**Answer:** **6,69 J**
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna · Prova 1 · Torre di perdigoni — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/sphere,object/droplet"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna · Prova 1 · Torre di perdigoni — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/sphere,object/droplet,topic/newtonian-mechanics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -196,7 +187,7 @@ where $\rho_a$ is the density of the air and $R$ the radius of the perdigon.
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna · Prova 1 · Torre di perdigoni — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/sphere,object/droplet"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna · Prova 1 · Torre di perdigoni — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/sphere,object/droplet,topic/newtonian-mechanics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -237,6 +228,7 @@ $$F_r = \frac{1}{4}\pi R^2 \rho_a v^2$$
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Sphere (object)|Sphere]], [[Droplet (object)|Droplet]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1BxYm3gr6JfStbk9VY-1ofLws--Ubga_h/view)
+**Risposta:** **25,1 m/s**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -255,10 +247,11 @@ $$F_r = \frac{1}{4}\pi R^2 \rho_a v^2$$
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Sphere (object)|Sphere]], [[Droplet (object)|Droplet]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1BxYm3gr6JfStbk9VY-1ofLws--Ubga_h/view)
+**Answer:** **25,1 m/s**
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Spagna · Prova 1 · Torre di perdigoni — Quesito 4" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/sphere,object/droplet"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Spagna · Prova 1 · Torre di perdigoni — Quesito 4" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/sphere,object/droplet,topic/thermodynamics,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -294,63 +287,65 @@ $$V = \frac{v_0 + v_L}{2} = \frac{v_L}{2}, \qquad T = \frac{T_i + T_f}{2}$$
 
 <div class="qlang-split" data-lang="it"></div>
 
-**P1.- Torre di perditori  paragrafo (d)**
+**P1.- Torre de perdigones — voce (d)**
 
-L'energia (calore) che il perditore deve perdere durante il suo cadimento, $Q$, viene trasferita all'aria della torre. Dei tre processi di trasferimento di calore (convezione, conduttore e radiazione) si tiene conto solo di quello di convezione, che in questo caso è dominante.
+L'energia (calore) che il pallino di piombo deve perdere durante la sua caduta, $Q$, viene trasferita all'aria della torre. Dei tre processi di trasferimento del calore (convezione, conduzione e radiazione), si prenderà in considerazione solo quello di convezione, che in questo caso è dominante.
 
-La potenza media trasferita per convezione del perdigone all'aria è data da:
+La potenza media trasferita per convezione dal pallino all'aria è data da:
 
 $$P_c = 4\pi R^2 h(T - T_a)$$
 
-dove $T_a$ è la temperatura ambiente all'interno della torre (constante), $T$ è la temperatura media del perditore durante il caduta e $h$ è il coefficiente di trasferimento di calore per convezione, dato dal rapporto empirico:
+dove $T_a$ è la temperatura ambiente all'interno della torre (costante), $T$ è la temperatura media del piombino durante la caduta e $h$ è il coefficiente di trasferimento di calore per convezione, dato dalla relazione empirica:
 
 $$h = 0{,}185 \frac{\lambda}{R} \left(\frac{\rho_a V R}{\eta}\right)^{0{,}6}$$
 
-In questa espressione, $\lambda$ e $\eta$ sono rispettivamente la conducibilità termica e la viscosità dinamica dell'aria, e $V$ è la velocità media dei perditori.
+In questa espressione, $\lambda$ e $\eta$ sono rispettivamente la conducibilità termica e la viscosità dinamica dell'aria, e $V$ è la velocità media dei pallini.
 
-Considera che i perdigoni partono dal riposo e raggiungono praticamente la velocità limite $v_L$ prima di raggiungere il serbatoio d'acqua. Supponiamo che i valori di $V$ e $T$ siano rispettivamente le medie dei valori iniziali e finali:
+Si consideri che i pallini partono da fermo e raggiungono praticamente la velocità limite $v_L$ prima di arrivare al serbatoio d'acqua. Si supponga che i valori di $V$ e $T$ siano le rispettive medie dei valori iniziali e finali:
 
 $$V = \frac{v_0 + v_L}{2} = \frac{v_L}{2}, \qquad T = \frac{T_i + T_f}{2}$$
 
-**(d)** Calcola la potenza media dissipata $P_c$ nel caso di caduta di un perditore del numero 6.
+**(d)** Calcoli la potenza media dissipata $P_c$ nella caduta di un piombino n. 6.
 
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Sphere (object)|Sphere]], [[Droplet (object)|Droplet]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1BxYm3gr6JfStbk9VY-1ofLws--Ubga_h/view)
+**Risposta:** **1,76 W**
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following paragraphs shall be added to the list of the following:
+**P1.- Shot Tower — subsection (d)**
 
-The energy (heat) that the perdigon must lose during its fall, $Q$, is transferred to the air of the tower. Of the three heat transfer processes (convection, conduction and radiation) only convection will be taken into account, which is dominant in this case.
+The energy (heat) that the shot pellet must lose during its fall, $Q$, is transferred to the air in the tower. Of the three heat transfer processes (convection, conduction, and radiation), only convection will be taken into account; in this case, convection is dominant.
 
-The mean power transferred by convection of the perdigon to the air is given by:
+The average power transferred by convection from the shot pellet to the air is given by:
 
 $$P_c = 4\pi R^2 h(T - T_a)$$
 
-where $T_a$ is the ambient temperature inside the tower (constant), $T$ is the average temperature of the tower during the fall and $h$ is the heat transfer coefficient per convection, given by the empirical ratio:
+where $T_a$ is the ambient temperature inside the tower (constant), $T$ is the average temperature of the shot during its fall, and $h$ is the convective heat transfer coefficient, given by the empirical relationship:
 
 $$h = 0{,}185 \frac{\lambda}{R} \left(\frac{\rho_a V R}{\eta}\right)^{0{,}6}$$
 
-In this expression, $\lambda$ and $\eta$ are respectively the thermal conductivity and dynamic viscosity of the air, and $V$ is the average speed of the perdigons.
+In this expression, $\lambda$ and $\eta$ are respectively the thermal conductivity and the dynamic viscosity of air, and $V$ is the average velocity of the shot pellets.
 
-Consider that the perdigons leave rest and reach the maximum speed $v_L$ practically before reaching the water tank. Assume that the values of $V$ and $T$ are the respective averages of the initial and final values:
+Assume that the shot pellets start from rest and practically reach the terminal velocity $v_L$ before reaching the water reservoir. Suppose that the values of $V$ and $T$ are the respective averages of the initial and final values:
 
 $$V = \frac{v_0 + v_L}{2} = \frac{v_L}{2}, \qquad T = \frac{T_i + T_f}{2}$$
 
-**(d)** Calculate the mean dissipated power $P_c$ in the fall of a no. 6 piston.
+**(d)** Calculate the average power dissipated $P_c$ during the fall of a No. 6 shot.
 
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Sphere (object)|Sphere]], [[Droplet (object)|Droplet]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1BxYm3gr6JfStbk9VY-1ofLws--Ubga_h/view)
+**Answer:** **1,76 W**
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Spagna · Prova 1 · Torre di perdigoni — Quesito 5" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/sphere,object/droplet"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Spagna · Prova 1 · Torre di perdigoni — Quesito 5" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/sphere,object/droplet,topic/thermodynamics,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -395,6 +390,7 @@ con $h$ dato dal rapporto empirico di cui al paragrafo (d).
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Sphere (object)|Sphere]], [[Droplet (object)|Droplet]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1BxYm3gr6JfStbk9VY-1ofLws--Ubga_h/view)
+**Risposta:** **48 m**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -415,3 +411,4 @@ with $h$ given by the empirical relationship in paragraph (d).
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Sphere (object)|Sphere]], [[Droplet (object)|Droplet]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1BxYm3gr6JfStbk9VY-1ofLws--Ubga_h/view)
+**Answer:** **48 m**

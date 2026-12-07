@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Anacleto 2022 Nazionale Sperimentale — Problema 1" data-tags="kg/prova,nazione/italia,comp/anacleto,cluster/Ottica"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Anacleto 2022 Nazionale Sperimentale — Problema 1" data-tags="kg/prova,nazione/italia,comp/anacleto,cluster/Ottica,topic/order-of-magnitude-estimation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -52,28 +52,25 @@ $$x = \overline{x} \pm \Delta x$$
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PART 1  Determination of the unknown distance $x$ by triangulation**
+PART ONE — Determination of the Unknown Distance $x$ by Triangulation
 
-The experiment consists of determining an unknown distance $x$ using the triangulation method. From the $O$ point, located at a distance known as $d$ from the base of the targets ($A, B, C, D, E$ points at different heights on a vertical panel), the $\alpha_i$ elevation angle of each target is measured using a smartphone with inclinometer app (sensitivity $\leq \pm 0{,}1°$). Repeat the measurement of each angle at least 5 times and calculate the mean and half-dispersion. Then move the smartphone to the $X$ point (uncognito $x$ from the panel, on the same horizontal plane) and measure the corresponding $\beta_i$ angles.
+The experiment consists of determining an unknown distance $x$ using the triangulation method. From point $O$, which is at a known distance $d$ from the base of the sights (points $A, B, C, D, E$ at different heights on a vertical panel), measure the elevation angle $\alpha_i$ of each sight using a smartphone with an inclinometer app (sensitivity $\leq \pm 0{,}1°$). Repeat the measurement of each angle at least 5 times and calculate the mean and the half-range. Then move the smartphone to point $X$ (at an unknown distance $x$ from the panel, on the same horizontal plane) and measure the corresponding angles $\beta_i$.
 
-The heights of the targets are:
-$$h_i = d \cdot \tan\alpha_i = x \cdot \tan\beta_i$$
+The sight heights are: $$h_i = d \cdot \tan\alpha_i = x \cdot \tan\beta_i$$
 
-from which it derives:
-$$x = d \cdot \frac{\tan\alpha_i}{\tan\beta_i}$$
+From which it follows: $$x = d \cdot \frac{\tan\alpha_i}{\tan\beta_i}$$
 
-Measure the distance $d$ with the paper meter provided. Calculates $x$ for each target and reports mean and semispersion as uncertainty. Use the formula to find $x$ and write it explicitly on the datasheet.
+Measure the distance $d$ using the provided paper meter. Calculate $x$ for each target and report the mean and half-spread as the uncertainty. Use the formula to find $x$ and write it explicitly on the data sheet.
 
-**Data sheet (Part One):** For each target $(A, B, C, D, E)$ reports the 5 measurements of $\alpha$ and the 5 measurements of $\beta$, the mean, tangent, value of $x$ obtained. Finally, he calculates:
-$$x = \overline{x} \pm \Delta x$$
+**Data Sheet (Part 1):** For each target $(A, B, C, D, E)$, record the 5 measurements of $\alpha$ and the 5 measurements of $\beta$, the mean, the tangent, and the obtained value of $x$. Finally, calculate: $$x = \overline{x} \pm \Delta x$$
 
 <!--fig:start-->
 ![[_attachments/ANAinLAB_2022/ANAinLAB_2022_p12_f1.png]]
-The following is the list of the following:
+*Triangulation scheme: observer O, targets A–E, point X*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/ANAinLAB_2022/ANAinLAB_2022_p13_f2.png]]
-*Smartphone on cardboard with canvas, thickness below *
+*Smartphone on cardboard with straws, thickness below*
 <!--fig:end-->
 
 **Topic:** [[Order-of-Magnitude Estimation]], [[Newtonian Mechanics]]
@@ -84,7 +81,7 @@ The following is the list of the following:
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Anacleto 2022 Nazionale Sperimentale — Problema 2" data-tags="kg/prova,nazione/italia,comp/anacleto,cluster/Ottica,object/rod"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Anacleto 2022 Nazionale Sperimentale — Problema 2" data-tags="kg/prova,nazione/italia,comp/anacleto,cluster/Ottica,object/rod,topic/order-of-magnitude-estimation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -121,26 +118,23 @@ Quindi stima l'incertezza su $y$ e spiega il ragionamento seguito.
 
 <div class="qlang-split" data-lang="en"></div>
 
-**SEQUENTH PART  Determination of the unknown distance $y$ by elevation angle**
+SECOND PART — Determination of the unknown distance $y$ using the angle of elevation
 
-Place a vertical axis of height $z$ at $O$ (measure $z$ with the square). From the point $X$, point to the top of the axle $Z$ and measure the angle of lift $\theta$ with the inclinometer app, repeating the measurement at least 5 times.
+Place a vertical rod of height $z$ at point $O$ (measure $z$ with the set square). From point $X$, aim at the top of the rod $Z$ and measure the angle of elevation $\theta$ with the inclinometer app, repeating the measurement at least 5 times.
 
-From the report:
-$$z = y \cdot \tan\theta$$
+From the report: $$z = y \cdot \tan\theta$$
 
-The distance $y = XO$ is:
-$$y = \frac{z}{\tan\theta}$$
+Derive the distance $y = XO$: $$y = \frac{z}{\tan\theta}$$
 
-Calculate mean and half-diffusion of $\theta$. Provide an estimate of the uncertainty on $\tan\theta$:
-$$\Delta(\tan\theta) = \frac{1}{2}\left[\tan(\bar{\theta}+\Delta\theta) - \tan(\bar{\theta}-\Delta\theta)\right]$$
+Calculate the mean and semi-dispersion of $\theta$. Provide an estimate of the uncertainty on $\tan\theta$: $$\Delta(\tan\theta) = \frac{1}{2}\left[\tan(\bar{\theta}+\Delta\theta) - \tan(\bar{\theta}-\Delta\theta)\right]$$
 
-The uncertainty is then estimated at $y$ and the reasoning explained below.
+Therefore, estimate the uncertainty on $y$ and explain the reasoning followed.
 
-**Data file (Part Two):** Report $z$ with unit and uncertainty; 5 measurements of $\theta$, mean, $\tan\theta$, uncertainty on $\tan\theta$; value of $y$ with uncertainty and significantly correct figures.
+**Data Sheet (Part Two):** Report $z$ with units and uncertainty; 5 measurements of $\theta$, the mean, $\tan\theta$, and the uncertainty on $\tan\theta$; the value of $y$ with uncertainty and correct significant figures.
 
 <!--fig:start-->
 ![[_attachments/ANAinLAB_2022/ANAinLAB_2022_p14_f3.png]]
-*This vertical OZ in O, measuring angle θ from X*
+*Vertical line OZ at O, measure angle θ from X*
 <!--fig:end-->
 
 **Topic:** [[Order-of-Magnitude Estimation]], [[Newtonian Mechanics]]
@@ -151,7 +145,7 @@ The uncertainty is then estimated at $y$ and the reasoning explained below.
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Anacleto 2022 Nazionale Sperimentale — Problema 3" data-tags="kg/prova,nazione/italia,comp/anacleto,cluster/Ottica"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Anacleto 2022 Nazionale Sperimentale — Problema 3" data-tags="kg/prova,nazione/italia,comp/anacleto,cluster/Ottica,topic/order-of-magnitude-estimation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 

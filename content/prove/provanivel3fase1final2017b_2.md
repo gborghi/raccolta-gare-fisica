@@ -10,6 +10,17 @@ pdf: gare di altri paesi/Brasile/OBF2017_Provas/ProvaNivel3Fase1final2017b.pdf
 cluster: Elettromagnetismo
 n_problemi: '20'
 tags:
+  - topic/newtonian-mechanics
+  - topic/rigid-body-statics
+  - topic/thermodynamics
+  - topic/conservation-of-energy
+  - topic/circuits
+  - topic/electrostatics
+  - topic/oscillations-e-waves
+  - topic/fluid-mechanics
+  - topic/modern-quantum-physics
+  - topic/electromagnetism
+  - topic/magnetism
   - kg/prova
   - anno/2017
   - paese/Brasile

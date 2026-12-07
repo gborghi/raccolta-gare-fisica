@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Brasile 2006 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/planet,object/star"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Brasile 2006 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/planet,object/star,topic/astrophysics,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -40,13 +40,7 @@ $7{,}0\times10^8$ — $6{,}4\times10^6$ — $1{,}8\times10^6$ — $1{,}5\times10
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 1 (esclusiva per i bambini della prima elementare). Os
-I fenomeni astronomici degli eclissi solari e lunari avverrebbero se le distanze tra Terra e Sole e Terra e Luna fossero
-Diversi? Qual è la distanza tra la Terra e la Luna
-che non avrebbe più eclissi lunari? Considera le orbite circolari e coplanari per il movimento della Terra
-intorno al sole e alla luna intorno alla terra. Per risolvere questo problema, utilizzare i dati pertinenti della tabella
-Sotto, dove $R_S$ è il raggio del Sole, $R_T$ il raggio della Terra, $R_L$ il raggio
-da Lua, $d_{ST}$ distância média Sol-Terra e $d_{TL}$ distância média Terra-Lua.
+Domanda 1 (esclusiva per gli alunni della 1ª classe). I fenomeni astronomici delle eclissi solari e lunari si verificherebbero se le distanze Terra-Sole e Terra-Luna fossero diverse? Quale dovrebbe essere la distanza Terra-Luna al di sopra della quale l'eclissi lunare non si verificherebbe più? Si considerino orbite circolari e coplanari per il moto della Terra attorno al Sole e della Luna attorno alla Terra. Per risolvere questo problema, utilizzare i dati rilevanti della tabella sottostante, dove $R_S$ è il raggio del Sole, $R_T$ il raggio della Terra, $R_L$ il raggio della Luna, $d_{ST}$ la distanza media Sole-Terra e $d_{TL}$ la distanza media Terra-Luna.
 
 $R_S$ (m), $R_T$ (m), $R_L$ (m), $d_{ST}$ (m), $d_{TL}$ (m)
 
@@ -60,13 +54,7 @@ $7{,}0\times10^8$ — $6{,}4\times10^6$ — $1{,}8\times10^6$ — $1{,}5\times10
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 1 (exclusive for first graders). Os
-astronomical phenomena of solar and lunar eclipses would occur if the distances from Earth to Sun and Earth to Moon were
-different? What should be the distance from Earth to the Moon above
-from which the lunar eclipse would no longer occur? Consider circular and coplanar orbits for the motion of the Earth
-around the sun and the moon around the earth. To solve this problem, use the relevant data in the table
-abaixo, onde $R_S$ é o raio do Sol, $R_T$ raio da Terra, $R_L$ raio
-da Lua, $d_{ST}$ distância média Sol-Terra e $d_{TL}$ distância média Terra-Lua.
+Question 1 (exclusive to 1st-year students). Would the astronomical phenomena of solar and lunar eclipses occur if the Earth-Sun and Earth-Moon distances were different? What should the Earth-Moon distance be, above which lunar eclipses would no longer occur? Assume circular and coplanar orbits for the Earth's motion around the Sun and the Moon's motion around the Earth. To solve this problem, use the relevant data from the table below, where $R_S$ is the Sun's radius, $R_T$ is the Earth's radius, $R_L$ is the Moon's radius, $d_{ST}$ is the average Sun-Earth distance, and $d_{TL}$ is the average Earth-Moon distance.
 
 $R_S$ (m), $R_T$ (m), $R_L$ (m), $d_{ST}$ (m), $d_{TL}$ (m)
 
@@ -80,7 +68,7 @@ $7{,}0\times10^8$ — $6{,}4\times10^6$ — $1{,}8\times10^6$ — $1{,}5\times10
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Brasile 2006 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/projectile,object/tank-container"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Brasile 2006 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/projectile,object/tank-container,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -105,61 +93,33 @@ os ajustes de v e $\theta$ para que o jogador marque um ponto?
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Projectile (object)|Projectile]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Projectile (object)|Projectile]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1JvtBp8IzL8mHzsUgRTIXuubjXEY64M2i/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 2 (esclusiva per la prima elementare). A
-La figura seguente rappresenta la vista superiore di un gioco in
-che tutti i movimenti si verificano su una superficie retangolare orizzontale di lato $a = 1{,}80$ m e $b = 0{,}90$ m. O
-L'obiettivo del gioco è quello di colpire i proiettili che vengono sparati
-per il cannone fisso al punto A e se si muovono a velocità di moduli costanti $V = 3{,}00$ m/s verso il
-lato b (la linea tracciata indica il percorso dei proiettili).
-Il contenitore da usare per catturare i proiettili
-si muove parallelo all'artiglio b a velocità di movimento
-di un'affermazione di v e che può essere regolata dal giocatore. A
-l'orientamento del recipiente, dato dall'angolo $\theta$ deve essere
-essere scelto dal giocatore, poiché il punto è stato contato
-solo se il proiettile raggiunge il fondo del recipiente senza toccarlo
-le sue pareti laterali. Quando il proiettile è
-il recipiente è al punto B, che devono essere
-le regolazioni di v e $\theta$ per il giocatore a segnare un punto?
+Domanda 2 (esclusiva per gli studenti del 1° anno). La figura sottostante rappresenta la vista in pianta di un gioco in cui tutti i movimenti avvengono su una superficie rettangolare orizzontale con lati di $a = 1{,}80$ m e $b = 0{,}90$ m. L'obiettivo del gioco è far finire nei contenitori i proiettili sparati dal cannone fisso nel punto A e che si muovono con velocità di modulo costante $V = 3{,}00$ m/s in direzione del lato b (la linea tratteggiata indica la traiettoria dei proiettili). Il contenitore che deve essere usato per catturare i proiettili si muove parallelamente al lato b con velocità di modulo costante v, che può essere regolata dal giocatore. Anche l'orientamento del contenitore, dato dall'angolo $\theta$, deve essere scelto dal giocatore, poiché il punto viene assegnato solo se il proiettile colpisce il fondo del contenitore senza toccarne le pareti laterali. Nel momento in cui il proiettile viene sparato e il contenitore si trova nel punto B, quali devono essere le regolazioni di v e $\theta$ affinché il giocatore segni un punto?
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Projectile (object)|Projectile]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Projectile (object)|Projectile]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1JvtBp8IzL8mHzsUgRTIXuubjXEY64M2i/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 2 (exclusive for first graders). A
-Figure below represents the upper view of a game in
-where all movements occur on a horizontal rectangular surface of the sides $a = 1{,}80$ m and $b = 0{,}90$ m. O
-The object of the game is to hit the projectiles that are fired.
-by the fixed gun at point A and moving at constant module speeds $V = 3{,}00$ m/s towards the
-side b (the traced line indicates the trajectory of the projectiles).
-Container to be used to capture projectiles
-If the vehicle is moving parallel to edge b at a speed of
-constant dwell v and which can be adjusted by the player. A
-the direction of the container, given the angle $\theta$ shall also be
-be chosen by the player, as the point count takes place
-only if the projectile hits the bottom of the container without touching
-their side walls. The moment the projectile is
-the vessel is at point B, which shall be
-the v and $\theta$ adjustments so that the player scores a point?
+Question 2 (exclusive to 1st-year students). The figure below shows a top view of a game in which all movements occur on a horizontal rectangular surface with sides $a = 1{,}80$ m and $b = 0{,}90$ m. The objective of the game is to sink the projectiles that are fired by the fixed cannon at point A and move with a constant speed magnitude of $V = 3{,}00$ m/s toward side b (the dashed line indicates the trajectory of the projectiles). The container to be used to catch the projectiles moves parallel to edge b with a constant speed magnitude v that can be adjusted by the player. The orientation of the container, given by the angle $\theta$, must also be chosen by the player, since a point is scored only if the projectile hits the bottom of the container without touching its side walls. At the instant the projectile is fired and the container is at point B, what should the settings for v and $\theta$ be so that the player scores a point?
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Projectile (object)|Projectile]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Projectile (object)|Projectile]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1JvtBp8IzL8mHzsUgRTIXuubjXEY64M2i/view)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Brasile 2006 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/tank-container"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Brasile 2006 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/tank-container,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -187,45 +147,35 @@ imediatamete. (c) Este processo emite ou absorve calor?
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1JvtBp8IzL8mHzsUgRTIXuubjXEY64M2i/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 3 (esclusiva per i bambini della prima elementare). Una
-l'esperienza molto interessante e che può essere fatta in
-La casa consiste nel portare l'acqua liquida a un stato di temperatura inferiore al suo punto di congelazione. Quando
-quando succede, diciamo che l'acqua è in uno stato super raffreddato. Questo è uno stato di equilibrio metastabile perché
-se disturbata l'acqua passa dallo stato liquido al solido
-quasi istantaneamente. Forse avete già visto questo sorprendente fenomeno quando avete preso un drink
-gelato che ha dimenticato nel congelatore. Per riprodurre questo
-fenomeno più facilmente è necessario lavorare con l'acqua
-La distillazione è la stessa cosa che si fa con le impurità dissolte nell'acqua.
-facilitano il processo di formazione del ghiaccio. Supponiamo un recipiente A con un litro di acqua minerale e un recipiente B
-con un litro di acqua distillata, entrambi a temperatura ambiente $T_a = 20\ ^\circ\text{C}$. Questi contenitori vengono poi messi
-in un congelatore che è $T_c = -6\ ^\circ\text{C}$ e si prevede un
-tempo sufficiente per contenere A di $-6\ ^\circ\text{C}$ di ghiaccio ma
-con l'acqua di B ancora in stato liquido. Quali sono le quantità di calore scambiate tra il congelatore e (a) l'acqua
-di A e (b) di B? Se B viene rimosso dal congelatore
-e agitazione lieve si osserva che il liquido si solidifica
-- Non posso. (c) Questo processo emette o assorbe calore?
-(d) Calcolare la quantità di calore scambiata in quest'ultimo processo.
+Domanda 3 (esclusiva per gli alunni della 1ª classe). Un esperimento piuttosto interessante, che si può fare a casa, consiste nel portare l'acqua liquida a una temperatura inferiore al suo punto di congelamento. Quando ciò accade, si dice che l'acqua si trova in uno stato di sovraraffreddamento. Si tratta di uno stato di equilibrio metastabile: se lo si perturba, l'acqua passa dallo stato liquido a quello solido quasi istantaneamente. Forse hai già assistito a questo sorprendente fenomeno quando hai preso una bevanda fredda che avevi dimenticato nel congelatore. Per riprodurre più facilmente questo fenomeno, bisogna lavorare con acqua distillata, poiché sono le impurità disciolte nell'acqua a facilitare il processo di formazione del ghiaccio. Si supponga un recipiente A contenente un litro di acqua minerale e un recipiente B contenente un litro di acqua distillata, entrambi alla temperatura ambiente $T_a = 20\ ^\circ\text{C}$. Questi recipienti vengono poi messi in un congelatore che si trova a $T_c = -6\ ^\circ\text{C}$, e si attende un tempo sufficiente affinché A contenga ghiaccio a $-6\ ^\circ\text{C}$, ma con l'acqua di B ancora nello stato liquido. Quali sono le quantità di calore scambiate tra il congelatore e (a) l'acqua di A e (b) l'acqua di B? Se B viene tolto dal congelatore e leggermente agitato, si osserva che il liquido si solidifica immediatamente. (c) Questo processo emette o assorbe calore?
+(d) Stima la quantità di calore scambiata in quest'ultimo processo.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1JvtBp8IzL8mHzsUgRTIXuubjXEY64M2i/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 3 (exclusive for first-year students). An interesting experiment that can be done at home consists of bringing liquid water to a temperature below its freezing point. When this occurs, we say the water is in a supercooled state. This is a metastable equilibrium state because, if disturbed, the water rapidly transitions from liquid to solid. Perhaps you have already witnessed this surprising phenomenon when taking a cold drink that was accidentally left in the freezer. To reproduce this effect more easily, it is necessary to use distilled water, since dissolved impurities in the water facilitate ice formation. Suppose container A contains one liter of mineral water and container B contains one liter of distilled water, both at room temperature $T_a = 20\ ^\circ\text{C}$. These containers are then placed in a freezer maintained at $T_c = -6\ ^\circ\text{C}$, and sufficient time is allowed so that container A contains ice at $-6\ ^\circ\text{C}$ while the water in container B remains in the liquid state. What are the amounts of heat exchanged between the freezer and (a) the water in container A and (b) the water in container B? If container B is removed from the freezer and gently shaken, the liquid immediately solidifies. (c) Does this process emit or absorb heat?
-(d) Estimate the amount of heat exchanged in this final process.
+Question 3 (exclusive to 1st-year students). A rather interesting experiment that can be done at home involves bringing liquid water to a temperature below its freezing point. When this happens, we say that the water is in a supercooled state. This is a metastable equilibrium state because, if disturbed, the water transitions from the liquid state to the solid state almost instantaneously. Perhaps you have already witnessed this surprising phenomenon when you picked up a cold drink that you had forgotten in the freezer. To reproduce this phenomenon more easily, it is necessary to use distilled water, since it is the impurities dissolved in the water that facilitate the ice-formation process. Suppose container A holds one liter of mineral water and container B holds one liter of distilled water, both at ambient temperature $T_a = 20\ ^\circ\text{C}$. These containers are then placed in a freezer set at $T_c = -6\ ^\circ\text{C}$, and enough time is allowed to pass for A to contain ice at $-6\ ^\circ\text{C}$ while the water in B is still in the liquid state. What are the amounts of heat exchanged between the freezer and (a) the water in A and (b) the water in B? If B is removed from the freezer and gently agitated, it is observed that the liquid solidifies immediately. (c) Does this process release or absorb heat?
+(d) Estimate the amount of heat exchanged in this last process.
+
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1JvtBp8IzL8mHzsUgRTIXuubjXEY64M2i/view)
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Brasile 2006 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/heat-engine"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Brasile 2006 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/heat-engine,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -248,13 +198,7 @@ $T_c = 1{,}00$ K em uma região em que o custo do kwh é R\$
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quattro. In laboratorio è possibile raggiungere temperature basse utilizzando sistemi di refrigerazione alimentati da
-energia elettrica. Nel frattempo, per mantenere la temperatura
-La temperatura della camera è bassa, il costo è basso, perché l'isolamento termico della camera è basso
-Il freddo non è mai perfetto e il calore entra in permanenza per
-le sue pareti. Qual è il minimo costo di estrazione di un wattora da un sistema mantenuto a temperatura costante di
-$T_c = 1{,}00$ K em uma região em que o custo do kwh é R\$
-0,50 e la temperatura ambiente è $T_a = 300$ K?
+Domanda 4. Nei laboratori è possibile raggiungere basse temperature utilizzando sistemi di refrigerazione alimentati da energia elettrica. Tuttavia, per mantenere la temperatura bassa c'è un costo, poiché l'isolamento termico della camera fredda non è mai perfetto e il calore entra permanentemente attraverso le sue pareti. Qual è il costo minimo di estrazione di un watthora da un sistema mantenuto a temperatura costante di $T_c = 1{,}00$ K in una regione in cui il costo del kWh è R\$ 0,50 e a temperatura ambiente é $T_a = 300$ K?
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -264,13 +208,7 @@ $T_c = 1{,}00$ K em uma região em que o custo do kwh é R\$
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question four. In laboratories it is possible to achieve low temperatures using cooling systems powered by
-electrical power. Meanwhile, to maintain the temperature
-The thermal insulation of the chamber is low, and there is a cost to the
-Cold is never perfect and heat is constantly coming in through
-your walls. Minimum cost of extracting one watt hour from a system kept at a constant temperature of
-$T_c = 1{,}00$ K em uma região em que o custo do kwh é R\$
-0,50 and the ambient temperature is $T_a = 300$ K?
+Question 4. In laboratories, it is possible to achieve low temperatures using refrigeration systems powered by electricity. However, maintaining a low temperature comes at a cost, since the thermal insulation of the cold chamber is never perfect and heat constantly enters through its walls. What is the minimum extraction cost of one watthour from a system maintained at a constant temperature of $T_c = 1{,}00$ K in a region where the cost of a kWh is R\$ 0,50 e a temperatura ambiente é $T_a = 300$ K?
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -280,7 +218,7 @@ $T_c = 1{,}00$ K em uma região em que o custo do kwh é R\$
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Brasile 2006 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Brasile 2006 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -319,29 +257,9 @@ item anterior?
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 5 (esclusiva per i bambini della prima elementare). Che cosa
-il percorso liscio (senza attrito) che collega due punti A e
-B che è percorso nel più breve intervallo di tempo possibile
-quando utilizzato da una particella scivolante sotto l'azione
-della gravità? Questo problema è stato formulato da Johann
-Bernoulli nel 1696 ed è attualmente conosciuto come il problema della brachistocrona (in greco classico questa parola
-significa meno tempo). Ci sono diverse soluzioni possibili per
-Questo problema che, tuttavia, coinvolge calcolo avanzato
-e quindi consideriamo una versione piuttosto semplificata. Nella figura seguente, la particella è inizialmente in
-il punto A e la tragitura della particella devono essere
-necessariamente costituito da due tratti reticolari AP e
-PB. L'intersezione di AP è verticale e la particella scivola su
-lo stesso in caduta libera. Quando raggiunge P la particella, immediatamente e senza perdita di energia, viene diretta verso il
-Stretta PB per completare la trajectoria. Nota che
-se $y_P = 3$ m il punto P coincide con A e la tragittoria è
-il più breve possibile. Se $y_P = 0$, la trajectoria PB è un
-piano orizzontale. Questa è la traiettoria in cui la particella
-raggiunge la massima velocità più velocemente possibile.
+Domanda 5 (esclusiva per gli studenti del 1° anno). Qual è il percorso liscio (senza attrito) che collega due punti A e B e che viene percorso nell'intervallo di tempo più breve possibile quando è seguito da una particella che scivola sotto l'azione della gravità? Questo problema fu formulato da Johann Bernoulli nel 1696 ed è oggi noto come il problema della brachistocrona (in greco classico questa parola significa "tempo minimo"). Esistono diverse soluzioni possibili per questo problema, le quali tuttavia richiedono il calcolo avanzato; perciò considereremo una versione notevolmente semplificata. Nella figura sottostante, la particella è inizialmente in quiete nel punto A e la traiettoria della particella deve necessariamente essere costituita da due tratti rettilinei, AP e PB. Il tratto AP è verticale e la particella vi scivola in caduta libera. Raggiunto il punto P, la particella viene immediatamente e senza perdita di energia indirizzata verso il tratto PB affinché la traiettoria sia completata. Si noti che se $y_P = 3$ m, il punto P coincide con A e la traiettoria è la più breve possibile. Se $y_P = 0$, la traiettoria PB è un piano orizzontale. Questa è la traiettoria in cui la particella raggiunge la velocità massima nel modo più rapido possibile.
 (a) Tra le traiettorie definite da $y_P = 0$ o $y_P = 3$ m
-Qual è il percorso in meno tempo? b) Esistono
-tragitto $y_P$ nell'intervallo da 0 a 3 m percorso
-in un intervallo di tempo inferiore a quello trovato nel
-Articolo precedente?
+Qual è il percorso compiuto nel minor tempo? (b) Esiste qualche traiettoria con $y_P$ nell'intervallo da 0 a 3 m che viene percorsa in un intervallo di tempo minore di quelli delle traiettorie trovate nel punto precedente?
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Calculus-Integration (metodo)|Calculus-Integration]]
@@ -351,29 +269,9 @@ Articolo precedente?
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 5 (exclusive for first graders). What
-the smooth (non-friction) path connecting two points A and
-B which is travelled in the shortest possible time
-When used by a sliding particle under the action
-The gravity? This problem was formulated by Johann
-Bernoulli in 1696 and is now known as the brachistochronic problem (in classical Greek this word
-It means less time). There are several possible solutions to
-This problem, however, involves advanced calculation
-And so we're going to consider a fairly simplified version. In the figure below, the particle is initially in
-The particle's trajectory shall be
-necessarily consisting of two straight AP sections and
-PB. The AP stretch is vertical and the particle slides over
-The same in free fall. When the particle reaches P, it is directed to the
-PB section to complete the trajectory. Please note that
-if $y_P = 3$ m the point P coincides with A and the trajectory is
-as short as possible. If $y_P = 0$, the PB trajectory is a
-horizontal plane. This is the trajectory on which the particle
-reaches maximum speed as quickly as possible.
-(a) Between trajectories defined by $y_P = 0$ or $y_P = 3$ m
-What's the shortest route? (b) Is there any
-trajectory with $y_P$ in the range of 0 to 3 m that is traveled
-In the case of the first two years of the period of application of the provisions of this Regulation, the following conditions shall apply:
-previous item?
+Question 5 (exclusive to 1st-year students). What is the smooth (frictionless) path connecting two points A and B that is traversed in the shortest possible time when followed by a sliding particle under the action of gravity? This problem was formulated by Johann Bernoulli in 1696 and is now known as the brachistochrone problem (in Classical Greek, this word means "shortest time"). There are several possible solutions to this problem, but they involve advanced calculus; therefore, we will consider a considerably simplified version. In the figure below, the particle is initially at rest at point A, and the particle's path must necessarily consist of two straight-line segments, AP and PB. The AP segment is vertical, and the particle slides along it in free fall. Upon reaching P, the particle is immediately directed, without any loss of energy, toward the PB segment so that the path is completed. Note that if $y_P = 3$ m, point P coincides with A, and the path is the shortest possible. If $y_P = 0$, the PB path is a horizontal plane. This is the path on which the particle attains its maximum speed as quickly as possible.
+(a) Among the trajectories defined by $y_P = 0$ or $y_P = 3$ m
+What path is traversed in the shortest time? (b) Is there any trajectory with $y_P$ in the interval from 0 to 3 m that is traversed in a time interval shorter than those found in the previous item?
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Calculus-Integration (metodo)|Calculus-Integration]]
@@ -383,7 +281,7 @@ previous item?
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Brasile 2006 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/cylinder,object/rod"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Brasile 2006 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/cylinder,object/rod,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -411,18 +309,7 @@ externa na situação em que $\theta = 30^\circ$.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quesito 6. Un studente di fisica sta studiando le condizioni
-di equilibrio statico degli oggetti trovati sulla sua tavola
-di studi. Inizialmente fissa una canna cilindrica di fulmine
-$r = 5{,}00$ cm su una tavola orizzontale e su una sua parte superiore supporta
-una regola plastica omogenea di $L = 30{,}0$ di lunghezza
-cm e massa $m = 40{,}0$ g in stato di equilibrio statico
-illustrato nella figura A. Poi, applique una forza verticale $\vec{F}$ su una delle estremità della riga e osserva che
-il punto di supporto della stessa sopra il cilindro si muove
-come illustrato in figura B. Lei osserva che la regola
-può assumere configurazioni di equilibrio statico a condizione che:
-$\theta \leq 30^\circ$. Determina (a) il valore del coefficiente di attrito statico tra la canna e la canna e (b) l'intensità della forza
-in cui $\theta = 30^\circ$.
+Domanda 6. Una studentessa di fisica sta studiando le condizioni di equilibrio statico di oggetti trovati sul suo tavolo da studio. Inizialmente fissa una lattina cilindrica di raggio $r = 5{,}00$ cm su un tavolo orizzontale e, sulla sua sommità, appoggia una riga di plastica omogenea di lunghezza $L = 30{,}0$ cm e massa $m = 40{,}0$ g nella situazione di equilibrio statico illustrata nella figura A. Successivamente, applica una forza verticale $\vec{F}$ a una delle estremità della riga e osserva che il punto di appoggio della riga sul cilindro si sposta come illustrato nella figura B. Osserva che la riga può assumere configurazioni di equilibrio statico a condizione che $\theta \leq 30^\circ$. Determina (a) il valore del coefficiente di attrito statico tra la riga e la lattina e (b) l'intensità della forza esterna nella situazione in cui $\theta = 30^\circ$.
 
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -432,11 +319,17 @@ in cui $\theta = 30^\circ$.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 6. A physics student is investigating conditions for static equilibrium of objects found on her study desk. Initially, she fixes a cylindrical can of radius $r = 5{,}00$ cm on a horizontal table and places a homogeneous plastic ruler of length $L = 30{,}0$ cm and mass $m = 40{,}0$ g in static equilibrium as shown in Figure A. Then, she applies a vertical force $\vec{F}$ at one end of the ruler and observes that the point where the ruler contacts the cylinder shifts, as illustrated in Figure B. She notes that the ruler can assume configurations of static equilibrium provided that $\theta \leq 30^\circ$. Determine (a) the value of the coefficient of static friction between the ruler and the can, and (b) the magnitude of the external force in the situation where $\theta = 30^\circ$.
+Question 6. A female physics student is investigating the conditions for static equilibrium of objects found on her study desk. Initially, she fixes a cylindrical can with radius $r = 5{,}00$ cm on a horizontal table and places a homogeneous plastic ruler, $L = 30{,}0$ cm long and $m = 40{,}0$ g in mass, on top of the can in the static-equilibrium configuration illustrated in Figure A. Then, she applies a vertical force $\vec{F}$ to one end of the ruler and observes that the point at which the ruler rests on the cylinder shifts as illustrated in Figure B. She observes that the ruler can assume static-equilibrium configurations provided that $\theta \leq 30^\circ$. Determine (a) the value of the coefficient of static friction between the ruler and the can, and (b) the magnitude of the external force in the situation where $\theta = 30^\circ$.
+
+**Topic:** [[Rigid Body Statics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Rod (object)|Rod]]
+**Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1JvtBp8IzL8mHzsUgRTIXuubjXEY64M2i/view)
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Brasile 2006 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="Brasile 2006 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -471,25 +364,7 @@ $\text{W/(m}\cdot\text{K)}$.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quesito 7. Nella regione artica del Canada vivono popoli indigeni che costruiscono rifugi da caccia fatti di neve compatta. Questi rifugi sono noti nel resto del mondo
-Come igli. Il suo scopo è quello di proteggere il
-Il vento, è creare un ambiente interno di temperatura relativamente amichevole rispetto alla temperatura esterna molto più bassa. Supponiamo una situazione di equilibrio
-# # In cui il tuo cuore # # si ferma # # grazie #
-Il calore corporeo emesso da tre cacciatori che sono
-Dormendo dentro di loro e che le perdite di calore si danno
-esclusivamente attraverso i muri dell'iglio. Considera che l'iglio
-può essere avvicinato da un emisfero di raggio interno R
-e spessore d. Se d è molto inferiore a R, la trasmissione
-di calore sulla superficie sferica è equivalente a quello che sarebbe
-trasmesso da una superficie piana di superficie e spesse
-- Sono uguali. Usando questo approccio e disprezzando gli scambi
-Calore con il pavimento, stima lo spessore d della parete di un
-iglu de raio $R = 1{,}60$ m para uma situação de equilíbrio de
-ha-per-ra-tu-ra interna $T_i = 2\ ^\circ\text{C}$ e temperatura esterna
-$T_e = -38\ ^\circ\text{C}$. Considera che il calore corporeo emesso da
-ogni cacciatore ha una potenza di $P = 250$ W e che
-La conducibilità termico della neve compatta è $k = 0{,}240$
-$\text{W/(m}\cdot\text{K)}$.
+Domanda 7. Nella regione artica del Canada vivono popoli indigeni che costruiscono rifugi da caccia fatti di neve compattata. Questi rifugi sono noti nel resto del mondo come igloo. Lo scopo dell'igloo, oltre a proteggere dal vento, è creare un ambiente interno con una temperatura relativamente mite rispetto alla temperatura esterna, molto più bassa. Si supponga una situazione di equilibrio in cui la temperatura interna rimane fissa grazie al calore corporeo emesso da tre cacciatori che dormono all'interno, e in cui le perdite di calore avvengono esclusivamente attraverso le pareti dell'igloo. Si consideri che l'igloo può essere approssimato da un emisfero di raggio interno R e spessore d. Se d è molto minore di R, la trasmissione del calore attraverso la superficie sferica è equivalente a quella che sarebbe trasmessa da una superficie piana di area e spessori uguali. Utilizzando questa approssimazione e trascurando gli scambi termici con il pavimento, si stimi lo spessore d della parete di un igloo di raggio $R = 1{,}60$ m per una situazione di equilibrio con temperatura interna $T_i = 2\ ^\circ\text{C}$ e temperatura esterna $T_e = -38\ ^\circ\text{C}$. Si consideri che il calore corporeo emesso da ciascun cacciatore ha una potenza di $P = 250$ W e che la conducibilità termica della neve compattata è $k = 0{,}240$ $\text{W/(m}\cdot\text{K)}$.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
@@ -507,7 +382,9 @@ Question 7. In Canada's Arctic region, Indigenous peoples live who build hunting
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1JvtBp8IzL8mHzsUgRTIXuubjXEY64M2i/view)
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="Brasile 2006 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/disk"></span>
+
+
+<span class="atom-split" id="q08" data-atom="q08" data-title="Brasile 2006 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/disk,topic/rotational-dynamics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -532,15 +409,9 @@ por um disco uniforme de mesma dimensão. (Dados: momento de inércia do anel $I
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 8. Un anello di r e massa m ruota senza scivolare in un piano orizzontale, con coefficienti di attrito
-a livello di $\mu$, quando in istante $t = 0$
-se si sbatte contro un muro liscio. Prima dello shock la velocità del centro di massa dell'anello è $V_0$ e lo shock è
-Instantaneo e perfettamente elastico, che si traduce in
-solo nell'applicazione di un impulso orizzontale nel anello.
-Determina l'istante in cui la velocità del
-il centro dell'anello è costante e (b) il valore di questa velocità.
-(c) Ripeta il problema ma con l'anello sostituito
-per un disco uniforme della stessa dimensione. (Dati: momento di inerzia del anello $I_a = mr^2$ e del disco $I_d = mr^2/2$.)
+Domanda 8. Un anello di raggio r e massa m rotola senza slittare su un piano orizzontale, con coefficienti di attrito statico e dinamico uguali a $\mu$, quando all'istante $t = 0$ urta contro un muro liscio. Prima dell'urto, la velocità del centro di massa dell'anello è $V_0$, e l'urto è istantaneo e perfettamente elastico, cosicché si traduce unicamente nell'applicazione di un impulso orizzontale sull'anello. Determinare (a) l'istante a partire dal quale la velocità del centro dell'anello è costante e (b) il valore di tale velocità.
+(c) Ripeta il problema, ma con l'anello sostituito.
+per un disco uniforme della stessa dimensione. (Dati: momento d'inerzia dell'anello $I_a = mr^2$ e del disco $I_d = mr^2/2$.)
 
 **Topic:** [[Rotational Dynamics]], [[Conservation of Momentum]]
 **Metodi:** [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Conservation Laws (metodo)|Conservation Laws]]
@@ -550,15 +421,9 @@ per un disco uniforme della stessa dimensione. (Dati: momento di inerzia del ane
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question eight. A ring of r-ray and m-mass rolls without slipping on a horizontal plane, with friction coefficients
-Static and kinetic equal to $\mu$, where in the instant $t = 0$
-If it hits a smooth wall. Before the shock the centre of mass of the ring is $V_0$ and the shock is
-instantaneous and perfectly elastic so that it results in
-only when applying a horizontal pulse to the ring.
-Determine the moment from which the speed of the
-the centre of the ring is constant and (b) the value of this speed.
-(c) Repeat the problem but with the ring being replaced
-by a uniform disk of the same size. (Data: moment of inertia of the ring $I_a = mr^2$ and disc $I_d = mr^2/2$.)
+Question 8. A ring of radius r and mass m rolls without slipping on a horizontal plane whose coefficients of static and kinetic friction are equal to $\mu$; at time $t = 0$, it strikes a smooth wall. Before the impact, the velocity of the ring's center of mass is $V_0$, and the impact is instantaneous and perfectly elastic, so that it results only in the application of a horizontal impulse to the ring. Determine (a) the instant from which the velocity of the ring's center is constant and (b) the value of this velocity.
+(c) Repeat the problem but with the ring being replaced.
+by a uniform disk of the same size. (Given: the moment of inertia of the ring $I_a = mr^2$ and of the disk $I_d = mr^2/2$.)
 
 **Topic:** [[Rotational Dynamics]], [[Conservation of Momentum]]
 **Metodi:** [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Conservation Laws (metodo)|Conservation Laws]]
@@ -568,7 +433,7 @@ by a uniform disk of the same size. (Data: moment of inertia of the ring $I_a = 
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="Brasile 2006 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/mirror,object/screen"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="Brasile 2006 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/mirror,object/screen,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -591,13 +456,7 @@ a $R/2$.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 9. Una fonte di luce laser è posizionata per
-che il suo fascio di luce sia parallelo all'asse x e punta verso
-un specchio cilindrico di raggio R la cui superficie tangenti un antepiano piano opaco come illustrato nella figura
-- Sotto. Sopra e davanti allo specchio, segnati dai punti A e B, c'è un'apertura di larghezza R. Determina (a)
-un'equazione per $y_\text{max}$, il valore più alto che y può assumere
-(b) stima il valore di $y_\text{max}$ sapendo che esso si trova vicino
-a $R/2$.
+Domanda 9. Una sorgente luminosa laser è posizionata in modo che il suo fascio di luce sia parallelo all'asse x e sia diretto verso uno specchio cilindrico di raggio R, la cui superficie è tangente a uno schermo piano opaco, come illustrato nella figura sottostante. Sopra e davanti allo specchio, delimitati dai punti A e B, vi è un'apertura di larghezza R. Determinare (a) un'equazione per $y_\text{max}$, il valore massimo che y può assumere affinché il fascio riflesso attraversi l'apertura, e (b) stimare il valore di $y_\text{max}$ sapendo che esso è prossimo a $R/2$.
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Ray Tracing (metodo)|Ray Tracing]], [[Physical Modeling (metodo)|Physical Modeling]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]]
@@ -607,13 +466,7 @@ a $R/2$.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question nine. A laser light source is positioned to
-Let your beam of light be parallel to the x-axis and point to
-a cylindrical mirror of radius R whose surface tangents an opaque flat front as shown in Figure
-Down there. Above and in front of the mirror, marked by points A and B, there is an opening of width R. Determine (a)
-an equation for $y_\text{max}$, the largest value that y can assume
-so that the reflected beam passes through the opening and (b) estimate the value of $y_\text{max}$ knowing that it is close
-a $R/2$.
+Question 9. A laser light source is positioned so that its light beam is parallel to the x-axis and is directed toward a cylindrical mirror of radius R, whose surface is tangent to an opaque flat baffle as illustrated in the figure below. Above and in front of the mirror, marked by points A and B, there is an opening of width R. Determine (a) an equation for $y_\text{max}$, the greatest value that y can take such that the reflected beam passes through the opening, and (b) estimate the value of $y_\text{max}$, knowing that it is close to $R/2$.
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Ray Tracing (metodo)|Ray Tracing]], [[Physical Modeling (metodo)|Physical Modeling]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]]
@@ -623,7 +476,7 @@ a $R/2$.
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="Brasile 2006 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/gas,object/tank-container"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="Brasile 2006 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/gas,object/tank-container,topic/kinetic-theory,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -644,39 +497,33 @@ câmara 2 na situação de equilíbrio?
 **Topic:** [[Kinetic Theory]], [[Thermodynamics]]
 **Metodi:** [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Statistical Averaging (metodo)|Statistical Averaging]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1JvtBp8IzL8mHzsUgRTIXuubjXEY64M2i/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quessione 10. Se un contenitore contenente un gas rarifatto presenta una piccola apertura, si verifica un fenomeno di
-meno chiamato effusione in cui il numero di molecole che
-uscita dal recipiente è proporzionale $n\bar{v}$ dove n è la densità
-do gás e $\bar{v}$ é a velocidade escalar média das moléculas.
-Considerate un contenitore diviso in due camere con
-una piccola apertura tra loro che contiene un gas
-- E' un pezzo di merda. Le condizioni sono tali che si verifica il fenomeno di
-Esfusione tra una camera e l'altra. Se le camere 1 e 2
-sono tenuti rispettivamente a temperature $T_1$ e $T_2$; e
-la pressione della camera 1 è $P_1$, quale è il valore della pressione in
-Camera 2 in equilibrio?
+Domanda 10. Se un recipiente che contiene un gas rarefatto presenta una piccola apertura, si verifica un fenomeno chiamato effusione, in cui il numero di molecole che escono dal recipiente è proporzionale a $n\bar{v}$, dove n è la densità del gas e $\bar{v}$ è la velocità scalare media delle molecole. Si consideri un recipiente diviso in due camere con una piccola apertura tra di esse e che contiene un gas rarefatto. Le condizioni sono tali che tra una camera e l'altra si verifica il fenomeno dell'effusione. Se le camere 1 e 2 sono mantenute, rispettivamente, a temperature $T_1$ e $T_2$, e la pressione della camera 1 è $P_1$, qual è il valore della pressione nella camera 2 nello stato di equilibrio?
 
 **Topic:** [[Kinetic Theory]], [[Thermodynamics]]
 **Metodi:** [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Statistical Averaging (metodo)|Statistical Averaging]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1JvtBp8IzL8mHzsUgRTIXuubjXEY64M2i/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 10. If a container holding a rarefied gas has a small opening, a phenomenon called effusion occurs in which the number of molecules escaping from the container is proportional to $n\bar{v}$, where n is the gas density and $\bar{v}$ is the average speed of the molecules.
+Question 10. If a container holding a rarefied gas has a small opening, a phenomenon called effusion occurs, in which the number of molecules leaving the container is proportional $n\bar{v}$, where n is the gas density and $\bar{v}$ is the mean scalar speed of the molecules. Consider a container divided into two chambers with a small opening between them, and containing a rarefied gas. The conditions are such that the effusion phenomenon occurs between the two chambers. If chambers 1 and 2 are maintained at temperatures $T_1$ and $T_2$, respectively, and the pressure in chamber 1 is $P_1$, what is the value of the pressure in chamber 2 in the equilibrium situation?
 
-Consider a container divided into two chambers by a small opening between them, containing a rarefied gas. The conditions are such that effusion occurs between one chamber and the other. If chambers 1 and 2 are maintained at temperatures $T_1$ and $T_2$, respectively, and the pressure in chamber 1 is $P_1$, what is the value of the pressure in chamber 2 at equilibrium?
+**Topic:** [[Kinetic Theory]], [[Thermodynamics]]
+**Metodi:** [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Statistical Averaging (metodo)|Statistical Averaging]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
+**Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1JvtBp8IzL8mHzsUgRTIXuubjXEY64M2i/view)
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="Brasile 2006 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/pipe-tube"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="Brasile 2006 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/pipe-tube,topic/fluid-mechanics,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -697,53 +544,33 @@ e $\rho$ é a densidade do líquido.
 **Topic:** [[Fluid Mechanics]], [[Rotational Dynamics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]], [[Conservation Laws (metodo)|Conservation Laws]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1JvtBp8IzL8mHzsUgRTIXuubjXEY64M2i/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-- Quesito 11.
-La figura seguente illustra un tubo di
-le estremità aperte in forma di U, a riposo, che
-contenente acqua fino a $H = 10$ cm. Azionando un motore
-È possibile far girare l'intero attimo con velocità angolare costante $\omega$ attorno all'asse verticale e centrato sul
-il ramo sinistro del tubo. Per quale valore $\omega$ l'acqua è
-- Al limite di uscire dal tubo? Usate le vostre considerazioni
-il fatto che la pressione di equilibrio dei liquidi che sono all'interno di recipienti in rotazione uniforme varia con
-la distanza r all'asse di rotazione secondo espressione
-$p = p_c + \tfrac{1}{2}\rho\omega^2 r^2$ dove $p_c$ è la pressione del liquido sull'asse
-e $\rho$ è la densità del liquido.
+Domanda 11. La figura sottostante illustra un tubo sottile a U con le estremità aperte, in quiete, che contiene acqua fino al livello di $H = 10$ cm. Azionando un motore, è possibile far ruotare il tubo con velocità angolare costante $\omega$ attorno all'asse verticale y centrato sul ramo sinistro del tubo. Per quale valore di $\omega$ l'acqua è sul punto di fuoriuscire dal tubo? Nelle proprie considerazioni, si utilizzi il fatto che la pressione di equilibrio dei liquidi contenuti in recipienti in rotazione uniforme varia con la distanza r dall'asse di rotazione secondo l'espressione $p = p_c + \tfrac{1}{2}\rho\omega^2 r^2$, dove $p_c$ è la pressione del liquido sull'asse e $\rho$ è la densità del liquido.
 
 **Topic:** [[Fluid Mechanics]], [[Rotational Dynamics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]], [[Conservation Laws (metodo)|Conservation Laws]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1JvtBp8IzL8mHzsUgRTIXuubjXEY64M2i/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question number 11.
-The figure below illustrates a thin tube of
-U-shaped open ends at rest, and
-contains water up to $H = 10$ cm. Powering an engine
-It is possible to make the whole thing rotate at constant angular speed $\omega$ around the vertical axis and centered on the
-left branch of the tube. What is the water value of $\omega$
-On the edge of escaping the tube? Use in your considerations
-The fact that the equilibrium pressure of liquids inside uniformly rotating containers varies with
-the distance r to the rotating axis according to expression
-$p = p_c + \tfrac{1}{2}\rho\omega^2 r^2$ where $p_c$ is the pressure of the liquid on the axle
-and $\rho$ is the density of the liquid.
+Question 11. The figure below illustrates a thin U-shaped tube with open ends, at rest, containing water up to a level of $H = 10$ cm. By activating a motor, it is possible to make the tube rotate with a constant angular velocity $\omega$ about the vertical y-axis centered on the left limb of the tube. For what value of $\omega$ is the water on the verge of escaping from the tube? In your considerations, use the fact that the equilibrium pressure of liquids inside containers undergoing uniform rotation varies with the distance r from the axis of rotation according to the expression $p = p_c + \tfrac{1}{2}\rho\omega^2 r^2$, where $p_c$ is the pressure of the liquid on the axis and $\rho$ is the density of the liquid.
 
 **Topic:** [[Fluid Mechanics]], [[Rotational Dynamics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]], [[Conservation Laws (metodo)|Conservation Laws]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1JvtBp8IzL8mHzsUgRTIXuubjXEY64M2i/view)
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="Brasile 2006 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/rod,object/sphere,object/spring"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="Brasile 2006 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/rod,object/sphere,object/spring,topic/rigid-body-statics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -767,14 +594,7 @@ angular $\theta$ for levemente deslocada de $\theta_0$.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 12. La figura seguente mostra un sistema in equilibrio statico. La stanga omogenea AB di lunghezza
-$\ell = 80{,}0$ cm e una massa scarsa è presa al muro verticale da un pino intorno al quale potrebbe girare liberamente.
-L'estremità B della canna è collegata a una piccola sfera di massa $m = 200$ g. Fissa a quella sfera e al punto
-C del tetto c'è un materiale elastico di costante elastica
-$k = 2{,}50$ N/m e che quando rilassato ha lunghezza
-- Che disprezzo. Determina l'angolo $\theta = \theta_0$ di equilibrio
-e (b) il periodo di oscillazione di tale sistema se la posizione
-il punto angolare $\theta$ è leggermente spostato da $\theta_0$.
+Domanda 12. La figura sottostante mostra un sistema in equilibrio statico. La barra omogenea AB, di lunghezza $\ell = 80{,}0$ cm e massa trascurabile, è fissata al muro verticale mediante un perno attorno al quale potrebbe ruotare liberamente. All'estremità B della barra è fissata una piccola sfera di massa $m = 200$ g. A questa sfera e al punto C del soffitto è fissato un materiale elastico di costante elastica $k = 2{,}50$ N/m, il quale, quando è a riposo, ha una lunghezza trascurabile. Determinare (a) l'angolo di equilibrio $\theta = \theta_0$ e (b) il periodo di oscillazione di questo sistema se la posizione angolare $\theta$ viene leggermente spostata di $\theta_0$.
 
 **Topic:** [[Rigid Body Statics]], [[Oscillations & Waves]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
@@ -784,14 +604,7 @@ il punto angolare $\theta$ è leggermente spostato da $\theta_0$.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 12 The figure below shows a system in static equilibrium. The homogeneous AB length stem
-$\ell = 80{,}0$ cm and a despicable mass is attached to the vertical wall by a pine around which it could spin freely.
-At the B end of the stem is attached a small sphere of mass $m = 200$ g. Fixed to that sphere and point
-C of the ceiling there is an elastic material of constant elastic
-$k = 2{,}50$ N/m and which when relaxed has length
-I'm not a big fan of this. Determine the angle of equilibrium $\theta = \theta_0$
-(b) the period of oscillation of this system if the position is
-angle $\theta$ is slightly shifted from $\theta_0$.
+Question 12. The figure below shows a system in static equilibrium. The homogeneous rod AB, of length $\ell = 80{,}0$ cm and negligible mass, is attached to the vertical wall by a pin about which it could rotate freely. At end B of the rod, a small sphere of mass $m = 200$ g is attached. Attached to this sphere and to point C on the ceiling is an elastic material with a spring constant of $k = 2{,}50$ N/m, and when relaxed it has negligible length. Determine (a) the equilibrium angle $\theta = \theta_0$ and (b) the period of oscillation of this system if the angular position $\theta$ is slightly displaced by $\theta_0$.
 
 **Topic:** [[Rigid Body Statics]], [[Oscillations & Waves]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]

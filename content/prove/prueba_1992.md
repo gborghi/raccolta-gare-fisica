@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 1992 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Elettromagnetismo"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 1992 — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Elettromagnetismo,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -45,18 +45,14 @@ una de las placas, pueda determinar su índice de refracción.
 
 Problema 1:
 
-Due raggi paralleli di luce raggiungono contemporaneamente i punti $A_1$ e $A_2$ di due schede di fronte
-le parti parallele, disposte come indicato nella figura. Quando emerge, i raggi vengono rilevati da sensori
-$S_1$ y $S_2$. Quando emerge il primo, viene messo in funzione un orologio che si ferma quando emerge il primo.
-- Secondo.
+Due raggi di luce paralleli giungono simultaneamente ai punti $A_1$ e $A_2$ di due lastre a facce parallele, disposte come indicato nella figura. All'uscita, i raggi vengono rilevati da due sensori, $S_1$ e $S_2$, rispettivamente. Quando il primo raggio esce, viene avviato un orologio che si ferma quando esce il secondo raggio.
 
-Le due lastre sono dello stesso spessore e i loro rispettivi indici di refraczione $n_1$ e $n_2$.
-- **A.** Calcola l'angolo di rifrazione di ogni raggio.
-- **B.** Quale dei due raggi emerge prima? giustifica la tua risposta.
-- **C.** Calcola il tempo trascorso dal momento in cui il orologio è stato avviato fino al momento in cui è stato fermo.
-- **D.** Propone una modifica del dispositivo della figura (variando le posizioni delle lastre,
-La misurazione di un'orologio è effettuata in modo da che, con l'intervallo di tempo misurato da un orologio e con lo spessore di un orologio, il
-una delle placche, può determinare il suo indice di refraczione.
+Entrambe le lamine hanno la stessa spessore e i rispettivi indici di rifrazione $n_1$ e $n_2$.
+- **A.** Calcoli l'angolo di rifrazione di ciascun raggio.
+- **B.** Quale dei due raggi emerge per primo? Giustifichi la sua risposta.
+- **C.** Calcoli il tempo trascorso da quando l'orologio è stato avviato fino a quando si è fermato.
+- **D.** Proponga una modifica nel dispositivo della figura (variando le posizioni delle piastre,
+eliminando parti, ecc.) in modo tale che, con l'intervallo di tempo misurato dall'orologio e lo spessore di una delle piastre, si possa determinare il suo indice di rifrazione.
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -83,7 +79,9 @@ eliminating parts, etc.) in such a way that, using the time interval measured by
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1E-LdOiVOZjSxZbMkDF3c6ze-lGMMzfTQ/view)
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 1992 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Elettromagnetismo,object/battery,object/wire,object/resistor"></span>
+
+
+<span class="atom-split" id="q02" data-atom="q02" data-title="Argentina 1992 — Quesito 2" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Elettromagnetismo,object/battery,object/wire,object/resistor,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -112,19 +110,11 @@ entre los extremos del cable y una corriente de $50\ \text{A}$.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 2:
+Problema 2:
 
-Il sistema di avvio di un'auto sta funzionando con difficoltà, e lentamente.
-Uno dei terminali del motore di partenza è collegato al borno positivo (+) della batteria da
-mezzo di un cavo. Il circuito tra l'altro terminal e il terminal negativo (-) è completato attraverso la
-carrozzeria. Il meccanico deve decidere se il guasto è nel motore di avvio, il cavo di alimentazione
-di questa o della batteria. Il manuale dell'auto dice che per garantire un funzionamento perfetto
-di sistema di avvio, la batteria $12\ \text{V}$ non può avere più di $0.02\ \Omega$ di resistenza interna, il
-Cable di resistenza non superiore a $0.04\ \Omega$ e motore di avvio (quando in funzione) non superiore a
-$0.10\ \Omega$. Il meccanico accende il motore di partenza e misura $11.4\ \text{V}$ tra i punti di batteria, $3\ \text{V}$
-tra le estremità del cavo e un corrente $50\ \text{A}$.
+Il sistema di avviamento di un'automobile funziona con difficoltà e in modo lento. Uno dei morsetti del motorino di avviamento è collegato al polo positivo (+) della batteria tramite un cavo. Il circuito tra l'altro morsetto e il polo negativo (-) si chiude attraverso la carrozzeria. Il meccanico deve decidere se il guasto risiede nel motorino di avviamento, nel cavo di alimentazione di quest'ultimo o nella batteria. Il manuale dell'automobile afferma che, per garantire il perfetto funzionamento del sistema di avviamento, la batteria di $12\ \text{V}$ non può avere una resistenza interna superiore a $0.02\ \Omega$, il cavo non può avere una resistenza superiore a $0.04\ \Omega$ e il motorino di avviamento (quando è in funzione) non può avere una resistenza superiore a $0.10\ \Omega$. Il meccanico avvia il motorino di avviamento e misura $11.4\ \text{V}$ tra i poli della batteria, $3\ \text{V}$ tra le estremità del cavo e una corrente di $50\ \text{A}$.
 
-Quali o quali sono i pezzi difettosi?
+Quale o quali sono le parti difettose?
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
@@ -134,19 +124,11 @@ Quali o quali sono i pezzi difettosi?
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem two:
+Problem 2:
 
-The start-up system of a car is working with difficulty, and slowly.
-One of the start motor terminals is connected to the positive (+) battery terminal by
-half a cable. The circuit between the other terminal and the negative terminal (-) is completed via the
-The body. The mechanic must decide whether the fault is in the starter motor, the power cable
-This one or the battery. The manual of the car says that to ensure perfect operation
-The battery of $12\ \text{V}$ shall not have more than $0.02\ \Omega$ of internal resistance, the
-a power output of not more than $0.04\ \Omega$ and a start-up engine (when running) not more than
-$0.10\ \Omega$. The mechanic turns on the start motor and measures $11.4\ \text{V}$ between the battery terminals, $3\ \text{V}$
-between the ends of the cable and a current of $50\ \text{A}$.
+The car's starting system is operating with difficulty and slowly. One of the terminals of the starter motor is connected to the positive (+) terminal of the battery by means of a cable. The circuit between the other terminal and the negative (-) terminal is completed through the vehicle body. The mechanic must determine whether the fault lies in the starter motor, its power cable, or the battery. The car's manual states that, to ensure perfect operation of the starting system, the battery of $12\ \text{V}$ must have no more than $0.02\ \Omega$ of internal resistance, the cable no more than $0.04\ \Omega$ of resistance, and the starter motor (when running) no more than $0.10\ \Omega$. The mechanic starts the starter motor and measures $11.4\ \text{V}$ between the battery terminals, $3\ \text{V}$ between the ends of the cable, and a current of $50\ \text{A}$.
 
-What or what are the defective parts?
+Which part or which parts are defective?
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
@@ -156,7 +138,7 @@ What or what are the defective parts?
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 1992 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Elettromagnetismo,object/gas,object/piston"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 1992 — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Elettromagnetismo,object/gas,object/piston,topic/thermodynamics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -229,59 +211,29 @@ experiencia, deberá entregar un informe donde conste:
 
 Problema 3:
 
-È stato improvvisato un sistema che consente di controllare il tempo di un dispositivo
-dal momento in cui viene attivato fino a quando permette il passaggio del corrente elettrica. E' stato costruito.
-con un gonfiatore manuale (vedi figura), la cui valvola è chiusa. Il pallone, che può scivolare
-senza rasatura, ha una massa di 100 gr. e il suo volume è disprezzabile.
+Ha improvvisato un sistema che consente di controllare il tempo che intercorre tra l'attivazione di un dispositivo e il momento in cui esso consente il passaggio della corrente elettrica. Il sistema è stato costruito utilizzando un gonfiatore manuale (vedi la figura), la cui valvola è chiusa. Il pistone, che può scorrere senza attrito, ha una massa di 100 g e il suo volume è trascurabile.
 
-L'imbolo si trova a 5 cm dall'estremità superiore dell'inflatore.
-la pressione ambientale è di 1 atmosfera e la temperatura ambientale $20\ ^\circ\text{C}$.
+Nell'istante iniziale, il pistone è libero a 5 cm dall'estremità superiore dell'inflatore, la pressione ambiente è di 1 atmosfera e la temperatura ambiente è di $20\ ^\circ\text{C}$.
 
-Un goccia aggiunge una goccia di mercurio ogni due secondi nello spazio tra l'imbolo e le
-i muri dell'inflatore. Mentre il mercurio si accumula, l'imbolo scende. Il sistema è stato
-preparato in modo tale che quando il menisco di mercurio raggiunge 1 cm dal bordo superiore delle
-se si è innescati in un impianto di calcolo, si chiude un contatto elettrico che consente il passaggio del corrente.
+Un gocciolatore aggiunge una goccia di mercurio ogni due secondi nello spazio tra il pistone e le pareti dell'inflatore. Man mano che il mercurio si accumula, il pistone scende. Il sistema è stato predisposto in modo tale che, quando il menisco di mercurio raggiunge 1 cm dal bordo superiore delle pareti dell'inflatore, si chiuda un contatto elettrico che consente il passaggio della corrente.
 
-Supponendo che l'aria all'interno dell'inflatore si comporti come un gas ideale e che la temperatura sia
-mantenere costante, calcolare la dimensione massima della goccia in modo che il contatto non si chiuda prima che
-sono passati $20000\ \text{seg}$ (5h 33m 20sec) da quando la prima goccia è stata depositata.
+Supponendo che l'aria all'interno dell'inflatore si comporti come un gas ideale e che la temperatura rimanga costante, calcoli la dimensione massima della goccia affinché il contatto non si chiuda prima che siano trascorsi $20000\ \text{seg}$ (5h 33m 20seg) da quando è stata deposta la prima goccia.
 
-Dati numerici:
-Accelerazione della gravità
-$g = 9.80\ \text{m/s}^2$
+Dati numerici: accelerazione di gravità $g = 9.80\ \text{m/s}^2$
 
 1 atmosfera = 760 mm di mercurio
 
-densità di mercurio: $13600\ \text{kg/m}^3$
-Prova sperimentale.
+Densità del mercurio: $13600\ \text{kg/m}^3$ Prova sperimentale.
 
 Obiettivo:
 
-Determinare il rapporto relativo in volume con cui si deve miscelare
-Alcol e acqua per ottenere un liquido la cui densità relativa all'acqua è la media tra le due parti
-La densità dell'acqua (che è quindi uguale a uno) e quella dell'alcol puro.
+Determinare la proporzione relativa in volume con cui si deve effettuare una miscela di alcol e acqua per ottenere un liquido la cui densità relativa all'acqua sia la media tra le densità dell'acqua (che allora è uguale a uno) e quella dell'alcol puro.
 
-Elementi:
-- L'acqua
-- Alcol puro.
-- Quattro bicchieri di plastica.
-- Manganera di latex.
-- Papero millimetrico.
-- Una lavagna con due pezzi di tubo di plastica dolci.
-- Una siringa graduata.
-- Un'unione "T".
-- Una stampa.
+Elementi: - Acqua - Alcol puro. - 4 bicchieri di plastica. - Tubo di lattice. - Carta millimetrata. - Una tavola con due pezzi di tubo di plastica uniti ad angolo. - Una siringa graduata. - Un raccordo a T. - Una pressa.
 
 Requisiti:
 
-Potrà utilizzare solo gli elementi offerti, carta, matita e calcolatore. Alla fine della
-l'esperienza, deve presentare un rapporto che contiene:
-- Sulla base di un'analisi del problema.
-- Metodo sperimentale usato.
-- Valori ottenuti dalle misurazioni effettuate.
-- Fonti di errore e analisi di come influenzano il risultato finale.
-- Risultato sperimentale della richiesta.
-- Commenti che vorrebbe fare.
+Potrà utilizzare solo gli elementi forniti: carta, matita e calcolatrice. Al termine dell'esperienza, dovrà consegnare una relazione in cui siano riportati: - Formulazione analitica del problema. - Metodo sperimentale utilizzato. - Valori ottenuti nelle misurazioni effettuate. - Fonti di errore e analisi di come influenzano il risultato finale. - Risultato sperimentale di quanto richiesto. - Commenti che desidera fare.
 
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -291,61 +243,31 @@ l'esperienza, deve presentare un rapporto che contiene:
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem three:
+Problem 3:
 
-An improvised system has been developed to control the time it takes for a device to be installed.
-from the time it is activated until it allows the passage of electric current. It was built.
-using a manual inflator (see figure), the valve of which is closed. The plunger, which can slide
-without a scratch, it has a mass of 100 grams. And its volume is despicable.
+An improvised system has been devised to measure the time it takes for a device from the moment it is activated until it allows electric current to flow. The system was built using a manual inflator (see the figure), whose valve is closed. The piston, which can slide without friction, has a mass of 100 g and a negligible volume.
 
-At the initial moment the bulb is free at 5 cm from the upper end of the inflator, the
-The ambient pressure is 1 atmosphere and the ambient temperature $20\ ^\circ\text{C}$.
+At the initial instant, the piston is free and located 5 cm from the upper end of the inflator; the ambient pressure is 1 atmosphere, and the ambient temperature is $20\ ^\circ\text{C}$.
 
-A drop adds a drop of mercury every two seconds in the space between the plume and the
-walls of the inflator. As the mercury builds up, the plume drops. The system has been
-Prepared in such a way that when the mercury meniscus reaches 1 cm from the upper edge of the
-the walls of the inflator, an electrical contact is closed which allows the current to pass.
+A dropper adds one drop of mercury every two seconds into the space between the piston and the walls of the inflator. As the mercury accumulates, the piston descends. The system has been set up so that when the mercury meniscus reaches 1 cm from the upper edge of the inflator walls, an electrical contact closes, allowing current to flow.
 
-Assuming that the air inside the inflator behaves as an ideal gas and the temperature is
-Keep constant, calculate the maximum droplet size so that contact does not close before
-$20000\ \text{seg}$ (5h 33m 20sec) has elapsed since the first drop was deposited.
+Assuming that the air inside the inflator behaves as an ideal gas and that the temperature remains constant, calculate the maximum size of the droplet such that contact does not close before $20000\ \text{seg}$ (5h 33m 20seg) have elapsed since the first droplet was deposited.
 
-The following data are available:
-acceleration of gravity
-$g = 9.80\ \text{m/s}^2$
+Numerical data: acceleration due to gravity $g = 9.80\ \text{m/s}^2$
 
 1 atmosphere = 760 mm of mercury
 
-densidad del mercurio: $13600\ \text{kg/m}^3$
-It's an experimental test.
+Density of mercury: $13600\ \text{kg/m}^3$ Experimental Test.
 
-The objective:
+Objective:
 
-Determine the relative volume ratio with which a mixture of
-Alcohol and water for a liquid whose water density is the average of the two
-densities of water (which is then equal to one) and pure alcohol.
+Determine the relative volume proportion in which alcohol and water must be mixed to obtain a liquid whose relative density with respect to water is the average of the densities of water (which is then equal to one) and of pure alcohol.
 
-The following elements:
-- Water
-- It's pure alcohol.
-- Four plastic glasses.
-- It's a latex dish.
-- It's a millimeter piece of paper.
-- A board with two pieces of plastic hose sweetened.
-- A graduated syringe.
-- A "T" joint.
-- A press.
+Elements: - Water - Pure alcohol. - 4 plastic cups. - Latex tubing. - Graph paper. - A board with two pieces of plastic tubing joined together. - A graduated syringe. - A T-joint. - A press.
 
 Requirements:
 
-You can only use the items offered, paper, pencil and calculator. At the end of the
-experience, you must submit a report stating:
-- Analytical approach to the problem.
-- Experimental method used.
-- Values obtained from the measurements made.
-- Error sources and analysis of how they influence the final result.
-- Experimental result of the requested.
-- Any comments you want to make.
+You may only use the provided materials: paper, a pencil, and a calculator. At the end of the activity, you must submit a report containing: - An analytical formulation of the problem. - The experimental method used. - The values obtained from the measurements taken. - Sources of error and an analysis of how they affect the final result. - The experimental result for what was requested. - Any comments you wish to make.
 
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]

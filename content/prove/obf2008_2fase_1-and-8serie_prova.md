@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2008 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2008 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -40,31 +40,30 @@ consome. Qual é essa temperatura em graus Celsius?
 <div class="qlang-split" data-lang="it"></div>
 
 01. L'immagine accanto è la copertina di uno degli acclamati
-classici della moderna fantascienza dello scrittore Ray
-Bradbury, adattato per il cinema e diretto da
-François Truffaut. È la storia di Montag, un pompiere.
-designato per bruciare libri. La storia è una favola
-La nostra politica è stata un'altra.
-si trasforma nel terrore più spaventoso.
-Fahrenheit 451 è la temperatura a cui il foglio di libri brucia e se
-Consuma. Qual è la temperatura in gradi Celsius?
+Classici della moderna fantascienza dello scrittore Ray Bradbury, adattato per il cinema e diretto da François Truffaut. È la storia di Montag, un pompiere incaricato di bruciare i libri. La storia è una favola straordinaria in cui la specie umana stessa si trasforma nel terrore più spaventoso. Fahrenheit 451 è la temperatura a cui la carta dei libri brucia e si consuma. Qual è questa temperatura in gradi Celsius?
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]]
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/132QifFWOaiSJYs8s2mdCpRdueexq4b20/view)
+**Risposta:** **232,8 °C** · *risposta dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
-01. The image on the side is the cover of one of the acclaimed classics of modern science fiction by the writer Ray
-Bradbury, adapted for cinema and directed by
-François Truffaut. It is the story of Montag, a firefighter assigned to burn books. The story is an extraordinary fable in which the human race itself transforms into the most frightening terror.
-Fahrenheit 451 is the temperature at which book paper burns and is consumed. What is this temperature in degrees Celsius?
+01. The image beside is the cover of one of the acclaimed
+Classics of modern science fiction by the writer Ray Bradbury, adapted for the cinema and directed by François Truffaut. It is the story of Montag, a firefighter assigned to burn books. The story is an extraordinary fable in which humanity itself turns into the most frightening terror. Fahrenheit 451 is the temperature at which book paper burns and is consumed. What is that temperature in degrees Celsius?
+
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]]
+**Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/132QifFWOaiSJYs8s2mdCpRdueexq4b20/view)
+**Answer:** **232,8 °C** · *deduced answer, not official*
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2008 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2008 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -89,15 +88,12 @@ quantos passos ele dará em 1 segundo e no percurso total?
 
 <div class="qlang-split" data-lang="it"></div>
 
-02. Giovanni Antonio è stato consigliato dal suo medico di camminare 2000 metri tutti
-I giorni. Come il tempo era piovoso e non desiderava smettere di realizzare
-La sua camminata quotidiana, ha deciso di andare in un'accademia che possedeva
-una pista rotante.
-a) Nel caso della pista si muove a velocità di 4,0
-m/s, quanto tempo, in minuti e secondi, sarà necessario
-per rispettare la raccomandazione medica?
-b) Considerando che la lunghezza di ogni passo è pari a 80 cm,
-Quanti passi farà in un secondo e in tutto il percorso?
+02. Il dottore di João Antônio gli ha consigliato di camminare per 2000 m ogni giorno.
+i giorni. Poiché il tempo era piovoso e non voleva rinunciare alla passeggiata quotidiana, decise di andare in una palestra che avesse un tapis roulant.
+a) Nel caso in cui il nastro trasportatore si muova a una velocità di 4,0
+m/s, quanto tempo, in minuti e secondi, sarà necessario per seguire la raccomandazione medica?
+b) Considerando la lunghezza di ogni passo pari a 80 cm,
+Quanti passi farà in 1 secondo e nel percorso totale?
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -107,15 +103,12 @@ Quanti passi farà in un secondo e in tutto il percorso?
 
 <div class="qlang-split" data-lang="en"></div>
 
-02. John Anthony was advised by his doctor to walk 2,000 meters all
-the days. As the weather was rainy and not wanting to stop performing
-He decided to go to an academy that he had
-a treadmill.
-(a) In the case of the tread, move at a speed of 4,0
-m/s, how long, in minutes and seconds, will be required
-to comply with the medical recommendation?
-(b) Whereas the length of each step is 80 cm,
-How many steps will he take in one second and on the full course?
+02. João Antônio was advised by his doctor to walk 2000 m every
+the days. Since the weather was rainy and he did not want to skip his daily walk, he decided to go to a gym that had a treadmill.
+a) In the case where the conveyor belt moves at a speed of 4.0
+m/s, how much time, in minutes and seconds, will be needed to follow the medical recommendation?
+b) Considering each step to be 80 cm in length,
+How many steps will he take in 1 second and over the entire distance?
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -125,7 +118,7 @@ How many steps will he take in one second and on the full course?
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2008 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/gear"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2008 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/gear,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -160,23 +153,14 @@ Fig.2
 
 <div class="qlang-split" data-lang="it"></div>
 
-03. Le auto hanno un insieme di ingranaggi che è
-denominato di differenziale. Questo è destinato a trasmettere non solo
-movimento di rotazione del motore per le ruote, nonché compensazione
-le diverse velocità di rotazione delle ruote di trazione. Per esempio:
-Quando la macchina fa una curva la ruota interna gira più lentamente che la
-ruota esterna. Considerate che il pinno (fig. 2) ha un diametro pari a
-10 cm e la corona un diametro di 30 cm. Mentre il pinetto gira con
-velocità lineare (tangenziale) pari a 20 m/s:
+03. Le automobili possiedono un insieme di ingranaggi che è
+denominato differenziale. Questo ha lo scopo di trasmettere non solo il moto di rotazione del motore alle ruote, ma anche di compensare le diverse velocità di rotazione delle ruote motrici. Ad esempio: quando l'auto curva, la ruota interna gira più lentamente della ruota esterna. Si consideri che il pignone (fig. 2) abbia un diametro pari a 10 cm e la corona un diametro di 30 cm. Essendo il pignone in rotazione con una velocità lineare (tangenziale) pari a 20 m/s:
 
-Qual è la velocità lineare (tangenziale) della corona?
-- **B.** Se il diametro del pneumatico dell'automobile è modificato
-la velocità di traslazione sarà modificata? Spiegami.
+- **A.** Quale sarà la velocità lineare (tangenziale) della corona?
+- **B.** Qualora venga modificato il diametro del pneumatico dell'automobile tua
+La velocità di traslazione sarà modificata? Spiega.
 
-COROA
-PINA
-Sateliti
-Planetario
+CORONA DELLA PIGNONE SATELLITI PIANETARIO
 
 Fig.2
 
@@ -188,23 +172,26 @@ Fig.2
 
 <div class="qlang-split" data-lang="en"></div>
 
-03. Automobiles have a set of gears called a differential. Its purpose is to transmit not only the rotational motion from the engine to the wheels, but also to compensate for different rotational speeds of the drive wheels. For example:
-when the car takes a curve, the inner wheel rotates more slowly than the outer wheel. Consider that the pinion (fig. 2) has a diameter equal to
-10 cm and the crown wheel a diameter of 30 cm. With the pinion rotating at a linear (tangential) speed equal to 20 m/s:
+03. Cars have a gear assembly that is
+Designated as a differential. Its purpose is not only to transmit the motor's rotational motion to the wheels but also to compensate for the different rotational speeds of the drive wheels. For example, when the car turns, the inner wheel rotates more slowly than the outer wheel. Suppose the pinion (Fig. 2) has a diameter of 10 cm and the ring gear has a diameter of 30 cm. With the pinion rotating at a linear (tangential) speed of 20 m/s:
 
-- **A.** What will be the linear (tangential) speed of the crown wheel?
-- **B.** If the diameter of the automobile's tire is changed, will its translational speed be modified? Explain.
+- **A.** What will be the linear (tangential) speed of the crown gear?
+- **B.** If the diameter of the car tire is changed, your
+Will the translational velocity be modified? Explain.
 
-CROWN WHEEL
-PINION
-Satellites
-Planetary
+Sun Gear Crown for Planetary Satellite Gears
 
-Fig.2
+Fig. 2
+
+**Topic:** [[Rotational Dynamics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Gear (object)|Gear]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/132QifFWOaiSJYs8s2mdCpRdueexq4b20/view)
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2008 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/rope-string,object/ball"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2008 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/rope-string,object/ball,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -228,59 +215,51 @@ Fig. 3
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Ball (object)|Ball]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/132QifFWOaiSJYs8s2mdCpRdueexq4b20/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-04. Un ragazzo gira, in un cerchio verticale, una pietra attaccata a una corda
-come indicato nella figura 3, mantenendolo in velocità costante. Traccia la
-Il percorso della pietra fino a raggiungere il suolo, dal momento in cui il
-se il cordone si rompe quando la pietra passa:
+04. Un ragazzo fa girare, lungo un cerchio verticale, una pietra legata a una cordicella.
+Come indica la figura 3, mantenendola a velocità costante. Traccia la traiettoria della pietra fino a quando non tocca terra, a partire dal momento in cui la corda si rompe mentre la pietra sta passando:
 
-- **A.** Per il punto A;
-- **B.** Per il punto B;
-- **C.** Per il punto C.
+- **A.** Nel punto A;
+- **B.** Al punto B;
+- **C.** Nel punto C.
 
-A
-B
-C
+A B C
 
 Fig. 3
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Ball (object)|Ball]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/132QifFWOaiSJYs8s2mdCpRdueexq4b20/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-04. A boy turns, in a vertical circle, a stone tied to a rope
-as shown in Figure 3, keeping it at a constant speed. It traces the
-The following is the list of the rocks in the
-If the cord breaks when the stone is passing:
+04. A boy swings a stone tied to a string in a vertical circle.
+As shown in Figure 3, keeping it at a constant speed. Trace the path of the stone until it reaches the ground, starting from the moment the cord breaks when the stone is passing:
 
-- **A** by point A;
-- **B.** by point B;
-- **C.** by point C.
+- **A.** At point A;
+- **B.** At point B;
+- **C.** At point C.
 
-A
-B
-C
+A B C
 
 Fig. 3
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Ball (object)|Ball]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/132QifFWOaiSJYs8s2mdCpRdueexq4b20/view)
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2008 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/projectile"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2008 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/projectile,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -307,17 +286,8 @@ visor, a imagem de um avião de 30 m de comprimento tenha 30 mm.
 
 <div class="qlang-split" data-lang="it"></div>
 
-05. Interessato a creare film per insegnare fisica, Alberto ha comprato un
-La sua esperienza è stata di seguire il movimento reticolo e di
-il livello orizzontale di un aereo attraverso il visore digitale della macchina, verificando che
-l'aereo, per un'intervallo di tempo uguale, si muoveva da una stessa
-Distanza. Quindi era facile mantenere l'aereo sempre nella stessa posizione sul visore.
-L'idea era di creare una falsa impressione che l'aereo si trovava in piedi nel cielo;
-In questa situazione l'aereo ha lasciato cadere un pacco molto pesante.
-Considerando che la resistenza all'aria è scarsa, calcola e disegna le
-Le posizioni di questo oggetto visto da Alberto attraverso il visore della telecamera nel
-tempo $t = 1$ s, $t = 2$ s e $t = 3$ s mentre filmavo l'aereo. Considerate che, in
-la visibilità di un aereo di 30 m di lunghezza è di 30 mm.
+05. Interessato a creare film per insegnare Fisica, Alberto ha comprato una
+Ha utilizzato una cinepresa e, a titolo di esperimento, ha seguito il moto rettilineo e orizzontale di un aereo attraverso il mirino digitale della macchina, verificando che, per lo stesso intervallo di tempo, l'aereo percorreva la stessa distanza. Da lì è stato facile mantenere l'aereo sempre nella stessa posizione nel mirino. L'idea era creare l'impressione falsa che l'aereo fosse fermo nel cielo; in questa situazione, l'aereo ha lasciato cadere un pacco molto pesante. Trascurando la resistenza dell'aria, calcola e disegna le posizioni di questo oggetto, viste da Alberto attraverso il mirino della cinepresa, ai tempi $t = 1$ s, $t = 2$ s e $t = 3$ s mentre filmava l'aereo. Si consideri che, nel mirino, l'immagine di un aereo lungo 30 m abbia dimensioni pari a 30 mm.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -327,17 +297,8 @@ la visibilità di un aereo di 30 m di lunghezza è di 30 mm.
 
 <div class="qlang-split" data-lang="en"></div>
 
-05. Interested in making movies to teach physics, Alberto bought a
-The filmmaker and, as an experience, she followed the retrograde movement and
-horizontal of an aircraft through the machine's digital display, verifying that
-the aircraft, for the same time interval, moved from the same
-distance. It was then easy to keep the plane in the same position on the viewfinder.
-The idea was to create a false impression that the plane was parked in the sky;
-In this situation, the plane dropped a very heavy package.
-Considering the air resistance negligible, calculate and draw the
-position of this object seen by Albert through the camera viewfinder in
-time $t = 1$ s, $t = 2$ s and $t = 3$ s while filming the aircraft. Consider that, in the
-the viewfinder, the image of an aeroplane 30 m long, shall be 30 mm.
+05. Interested in creating films to teach Physics, Alberto bought a
+Using a camcorder, and as an experiment, they followed the straight, horizontal motion of an airplane through the camera's digital viewfinder, verifying that, over the same time interval, the airplane traveled the same distance. From there, it was easy to keep the airplane in the same position in the viewfinder at all times. The idea was to create the false impression that the airplane was stationary in the sky; in that situation, the airplane dropped a very heavy package. Ignoring air resistance as negligible, calculate and draw the positions of this object as seen by Alberto through the camera's viewfinder at times $t = 1$ s, $t = 2$ s, and $t = 3$ s while he was filming the airplane. Assume that, in the viewfinder, the image of an airplane 30 m long measures 30 mm.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -347,7 +308,7 @@ the viewfinder, the image of an aeroplane 30 m long, shall be 30 mm.
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2008 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2008 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -373,16 +334,8 @@ do travamento das rodas?
 
 <div class="qlang-split" data-lang="it"></div>
 
-06. Il trafficista Almiro, molto competente nella percezione di
-a intervalli di tempo, ha notato che un'auto ha frenato bruscamente. Con
-il freno brusco, il conducente ha causato il sgancio del veicolo in linea
-- e che ha fatto lasciare una
-5 m di marchio sull'asfalto, fermo vicino alla banda di sicurezza di
-pedoni. Tra sentire il rumore del pneumatico sull'asfalto e controllare la macchina
-Fermo, Almiro ha concluso che non sono passati più di 0,5 secondi.
-Se la supposizione corretta del tempo di intervalo era, per il
-guardiano di traffico, velocità in km/h, che la macchina era in quel momento
-- Il frenamento delle ruote?
+06. O, il vigile del traffico Almiro, molto competente nella percezione di
+Intervalli di tempo: osservò che un'automobile frenò bruscamente. A causa della frenata brusca, l'autista fece slittare il veicolo in linea retta sulla carreggiata con le ruote bloccate, il che fece sì che lasciasse una traccia di 5 m sull'asfalto, fermandosi vicino alla striscia di sicurezza per pedoni. Tra il sentire il stridore del pneumatico sull'asfalto e il verificare che l'auto era ferma, Almiro concluse che non erano trascorsi più di 0,5 secondi. Ammessa la correttezza dell'ipotesi sull'intervallo di tempo, qual era, per l'agente di polizia stradale, la velocità in km/h dell'auto nel momento del bloccaggio delle ruote?
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -392,16 +345,8 @@ guardiano di traffico, velocità in km/h, che la macchina era in quel momento
 
 <div class="qlang-split" data-lang="en"></div>
 
-06. The traffic guard, Almiro, very competent in the perception of
-In the interim, he noticed that a car brake sharply. With
-the brake brake, the driver caused the vehicle to slide in line
-Straight on the track with the tires locked, which caused him to leave a
-5 m mark on the asphalt, stopping near the safety band of
-foot. Between hearing the tire scream on the tarmac and checking the car
-Almiro concluded that it was not more than 0.5 seconds.
-If the time interval for the
-traffic guard, speed in km/h, that the car was at the time
-the braking of the wheels?
+06. Traffic warden Almiro, very competent in perceiving
+At time intervals, he observed that a car braked sharply. Due to the sharp braking, the driver caused the vehicle to slide in a straight line on the road with the tires locked, which made it leave a 5 m mark on the asphalt and caused it to come to a stop near the pedestrian safety zone. Between hearing the screech of the tire on the asphalt and checking that the car had stopped, Almiro concluded that no more than 0.5 seconds had elapsed. Assuming the time interval was correct, what was the speed, in km/h, that the car was traveling at the moment the wheels locked, according to the traffic officer?
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -411,7 +356,7 @@ the braking of the wheels?
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2008 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/block,object/inclined-plane,object/spring"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2008 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/block,object/inclined-plane,object/spring,topic/conservation-of-energy,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -443,19 +388,10 @@ Fig. 4
 
 <div class="qlang-split" data-lang="it"></div>
 
-07. Un blocco di massa $m$ viene liberato dal riposo su un piano inclinato
-di altezza $H$. Il blocco scivola sul piano, con un scottamento dispregiato,
-fino alla sua base quando poi scivola su una superficie rugosa con
-Coefficiente di attrito cinetico $\mu$, colpendo una molla di costante
-con un'ampiezza $k$, compressa da $x$ e fermata momentaneamente;
-poi si distende, gettando il corpo indietro sul piano inclinato e
-che si eleva a un'altezza $h$. La distanza percorsa dal corpo sulla
-la superficie rugosa fino al momento del riposo momentaneo è pari a $d$.
-Qual a expressão que determina a altura $h$ que o corpo sobe?
+07. Un blocco di massa $m$ viene lasciato partire da fermo su un piano inclinato
+da un'altezza $H$. Il blocco scivola sul piano, con attrito trascurabile, fino alla sua base, dopodiché scivola su una superficie ruvida con coefficiente di attrito cinetico $\mu$, urtando una molla di costante elastica $k$, comprimendola di $x$ e fermandosi momentaneamente; la molla poi si distende, scagliando il corpo di nuovo sul piano inclinato, e questo sale di un'altezza $h$. La distanza percorsa dal corpo sulla superficie ruvida fino al momento della quiete momentanea è uguale a $d$. Qual è l'espressione che determina l'altezza $h$ a cui il corpo sale?
 
-H
-m
-k
+H m k
 
 Fig. 4
 
@@ -464,22 +400,14 @@ Fig. 4
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Block (object)|Block]], [[Inclined Plane (object)|Inclined Plane]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/132QifFWOaiSJYs8s2mdCpRdueexq4b20/view)
+**Risposta:** **H−2μd** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
-07. A block of mass $m$ is released from resting on an inclined plane
-a height of $H$. The block slides over the plane, with a slight friction,
-to its base when it then slides over a rough surface with
-kinetic friction coefficient $\mu$, when colliding with a constant spring
-elástica $k$, comprimindo-a de $x$ e parando momentaneamente; a mola em
-then relax, throwing the body back to the inclined plane and
-This rises to a height of $h$. The distance travelled by the body over the
-The surface rough until the moment of momentary rest is $d$.
-Qual a expressão que determina a altura $h$ que o corpo sobe?
+07. A block of mass $m$ is released from rest on an inclined plane.
+from a height of $H$. The block slides on the plane, with negligible friction, until it reaches its base, at which point it slides on a rough surface with a kinetic friction coefficient of $\mu$, collides with a spring of spring constant $k$, compresses it by $x$, and comes to a momentary stop; the spring then expands, flinging the body back onto the inclined plane, and the body rises to a height of $h$. The distance traveled by the body on the rough surface up to the moment of momentary rest is equal to $d$. What is the expression that determines the height $h$ to which the body rises?
 
-H
-m
-k
+H m k
 
 Fig. 4
 
@@ -488,10 +416,11 @@ Fig. 4
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Block (object)|Block]], [[Inclined Plane (object)|Inclined Plane]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/132QifFWOaiSJYs8s2mdCpRdueexq4b20/view)
+**Answer:** **H−2μd** \* · *doubtful answer: deduced and checked against the official solution*
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2008 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/manometer,object/gas,object/tank-container"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2008 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/manometer,object/gas,object/tank-container,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -525,79 +454,51 @@ Fig. 5
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Manometer (object)|Manometer]], [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Manometer (object)|Manometer]], [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/132QifFWOaiSJYs8s2mdCpRdueexq4b20/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-08. Il manometro è un'apparecchiatura che ci aiuta a misurare la pressione di
-un gas. Qui di seguito abbiamo il disegno di un manometro a tubo aperto, che
-utilizza il principio dei vasi comunicanti per effettuare questa misurazione.
-Quando la pressione del gas contenuto nel recipiente è pari alla pressione esterna,
-le superfici liquide sono situate sullo stesso piano orizzontale.
-Aumentando la pressione in uno dei tubi, la colonna di liquido contenuta nel
-un altro tubo ha la sua altezza elevata. Considerando che, a livello del mare, il
-Il manometro è calibrato in modo che per una variazione di 1 atm in
-la pressione del gas e il livello tra le colonne di liquido varia da 760 mm,
-Rispondi:
-(a) Con l'esperienza condotta a livello del mare (pressione di
-1 atm), quale sarà la pressione (misurata in atm) del gas contenuto nel
-contenitore, se la colonna del liquido a destra presenta un
-a livello pari a 380 mm rispetto al livello del liquido contenuto nel
-- Il tubo sinistro?
-b) Se il gas è alla stessa pressione di cui al punto precedente, quale
-si verifica con la colonna di liquido contenuta nel tubo destro, se
-L'esperienza è stata condotta a Quito, capitale dell'Ecuador, nel
-Andes, che si trova a 2850 metri sopra il livello del mare?
+08. Il manometro è un apparecchio che ci aiuta a misurare la pressione di
+un gas. Qui sotto abbiamo il disegno di un manometro a tubo aperto, che utilizza il principio dei vasi comunicanti per effettuare questa misurazione. Quando la pressione del gas contenuto nel recipiente è uguale alla pressione esterna, le superfici del liquido si trovano sullo stesso livello orizzontale. Aumentando la pressione in uno dei tubi, l'altezza della colonna di liquido contenuta nell'altro tubo aumenta. Supponendo che, al livello del mare, il manometro sia tarato in modo che, per una variazione di 1 atm della pressione del gas, la differenza di livello tra le colonne di liquido vari di 760 mm, risponda:
+a) Con l'esperienza condotta al livello del mare (pressione di
+1 atm), quale sarà la pressione (misurata in atm) del gas contenuto nel recipiente, se la colonna del liquido a destra presenterà una differenza di livello pari a 380 mm rispetto al livello del liquido contenuto nel tubo a sinistra?
+b) Se il gas è alla stessa pressione dell'elemento precedente, cosa
+Cosa accadrà alla colonna di liquido contenuta nel tubo di destra se l'esperimento viene condotto a Quito, capitale dell'Ecuador, nelle Ande, a 2850 m sul livello del mare?
 
-GAS
-380 mm
+GAS 380 mm
 
 Fig. 5
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Manometer (object)|Manometer]], [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Manometer (object)|Manometer]], [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/132QifFWOaiSJYs8s2mdCpRdueexq4b20/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-08. The pressure gauge is a device that helps us to measure the pressure of
-- A gas. Below we have the drawing of an open tube gauge, which
-use the communicating vessel principle to perform this measurement.
-When the pressure of the gas contained in the container is equal to the external pressure,
-the liquid surfaces are on the same horizontal level.
-The pressure in one of the tubes increases, the liquid column contained in the
-Another tube has its elevation. Whereas at sea level, the
-The pressure gauge is calibrated so that for a variation of 1 atm in the
-The gas pressure difference between the liquid columns is 760 mm,
-Answer:
-(a) With the experiment being carried out at sea level (pressure of
-1 atm), what will be the pressure (measured in atm) of the gas contained in the
-container if the right liquid column has a
-a level equal to 380 mm with respect to the level of the liquid contained in the
-The left tube?
-(b) If the gas is at the same pressure as the previous item, what
-will occur with the liquid column contained in the right tube if
-The experiment was carried out in Quito, the capital of Ecuador, in the
-Andes, which is 2,850 meters above sea level?
+08. The pressure gauge is a device that helps us measure the pressure of
+a gas. Below is a drawing of an open-tube manometer that uses the principle of communicating vessels to make this measurement. When the pressure of the gas contained in the vessel is equal to the external pressure, the liquid surfaces are at the same horizontal level. When the pressure in one of the tubes is increased, the height of the liquid column in the other tube increases. Assuming that, at sea level, the manometer is calibrated so that a change of 1 atm in the gas pressure results in a change of 760 mm in the difference in level between the liquid columns, answer:
+a) With the experiment being carried out at sea level (pressure of
+1 atm), what will be the pressure (measured in atm) of the gas contained in the vessel, if the liquid column on the right shows a height difference of 380 mm relative to the level of the liquid in the tube on the left?
+b) If the gas is at the same pressure as in the previous item, what
+What will happen to the column of liquid contained in the right-hand tube if the experiment is carried out in Quito, the capital of Ecuador, in the Andes, which is 2850 m above sea level?
 
-Gas
-380 mm
+GAS 380 mm
 
 Fig. 5
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Manometer (object)|Manometer]], [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Manometer (object)|Manometer]], [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/132QifFWOaiSJYs8s2mdCpRdueexq4b20/view)
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2008 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2008 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,topic/conservation-of-energy,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -652,7 +553,7 @@ Fig. 6
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2008 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/cart"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2008 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/cart,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -675,37 +576,31 @@ seu movimento logo após o salto do garoto?
 
 <div class="qlang-split" data-lang="it"></div>
 
-10. Un bambino di 50 kg era su un carrello di 5,0 kg.
-kg, in movimento a velocità costante pari a 3,0 m/s. Em
-In un istante, salta e si muove sulla pista con
-velocità pari a 1,0 m/s nella stessa direzione in cui si trovava sul
-- Camione. Qual è la velocità acquista dal carro e il senso del
-il suo movimento subito dopo il salto del ragazzo?
+10. Un ragazzo di massa 50,0 kg si trovava su un carrello di massa 5,0
+kg, muovendosi con velocità costante pari a 3,0 m/s. In un determinato istante salta e si muove sulla pista con una velocità pari a 1,0 m/s nello stesso verso in cui si trovava sul carrello. Quale sarà la velocità acquisita dal carrello e quale sarà il verso del suo moto subito dopo il salto del ragazzo?
 
 **Topic:** [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cart (object)|Cart]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/132QifFWOaiSJYs8s2mdCpRdueexq4b20/view)
+**Risposta:** **23 m/s, mesmo sentido** · *risposta dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
-10. A boy weighing 50 pounds was on a truck weighing 5.0 pounds.
-kg, moving at a constant speed of 3,0 m/s. Em
-At a certain moment he jumps and moves over the track with
-speed equal to 1,0 m/s in the same direction as on the
-- What? What will be the speed of the cart and the direction of the
-Your move right after the boy jumped?
+10. A boy with a mass of 50.0 kg was on a cart with a mass of 5.0
+kg, moving at a constant speed of 3.0 m/s. At a given instant, he jumps and moves along the track at a speed of 1.0 m/s in the same direction as he was moving on the cart. What will be the speed acquired by the cart and the direction of its motion immediately after the boy jumps?
 
 **Topic:** [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cart (object)|Cart]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/132QifFWOaiSJYs8s2mdCpRdueexq4b20/view)
+**Answer:** **23 m/s, mesmo sentido** · *deduced answer, not official*
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2008 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/tank-container"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2008 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/tank-container,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -724,49 +619,43 @@ Fig. 7
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/132QifFWOaiSJYs8s2mdCpRdueexq4b20/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-11. La figura 7 sull'altra pagina mostra due bacchetti, A e B, di massa
-- Sono uguali. Si mette nel bacino A una massa di acqua $M$. Qual è la massa di
-l'acqua che deve essere messa nel bucato B in modo che restino in
-equilibrio?
+11. La figura 7 nell'altra pagina mostra due secchi, A e B, di masse
+Uguali. Nel secchio A viene messa una massa d'acqua di $M$. Qual è la massa d'acqua che deve essere messa nel secchio B affinché siano in equilibrio?
 
-B
-A
+B A
 
 Fig. 7
 
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/132QifFWOaiSJYs8s2mdCpRdueexq4b20/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-11. Figure 7 on the other page shows two buckets, A and B, of mass
-They're the same. It is placed in bucket A with a water mass $M$. What mass of
-water that must be put in bucket B so that they stay in
-What's the balance?
+11. Figure 7 on the other page shows two buckets, A and B, with masses
+Equal. A mass of water $M$ is placed in bucket A. What mass of water must be placed in bucket B for them to be in equilibrium?
 
-B
-A
+B A
 
 Fig. 7
 
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/132QifFWOaiSJYs8s2mdCpRdueexq4b20/view)
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2008 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/planet"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2008 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/planet,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -803,25 +692,13 @@ Fig. 8
 
 <div class="qlang-split" data-lang="it"></div>
 
-12. La figura 8 mostra la mappa del fuso orario del mondo. Un aereo, il cui
-velocità è 2000 km/h, parte di Seoul (Corea del Sud) alle 16:00 del giorno
-20/09, orario locale, seguendo a est sulla linea di latitudine di $37^\circ$
-a San Jose (Stati Uniti), percorrendo una distanza di
-9900 km. Un aereo a 720 km/h, parte di Tunisi (Tunisia)
-lo stesso giorno, alle 06:00 orario locale, anche verso San Jose,
-Ma usando un senso opposto a quello del primo aereo, percorrendo un
-Distanza di 11 880 km. Qual è l'ora (in formato hh:mm) e il giorno, orario
-A partire da San Jose, gli aerei atterranno se le velocità sopra citate sono state
-misure:
-- **A.** In un riferimento fisso sulla superficie terrestre
-- **B.** In un punto di riferimento fisso al centro della Terra (e che non
-Il sistema di controllo della rotazione della Terra intorno al suo pianeta
-(a) il suo stesso asse.
-Obs: Considere que a Terra é uma esfera de raio $R_T = 6400\ \text{km}$.
+12. La figura 8 mostra la mappa dei fusi orari del mondo. Un aereo, il cui
+La velocità è di 2000 km/h; parte da Seul (Corea del Sud) alle 16:00 del giorno 20/09, ora locale, proseguendo verso est lungo la linea di latitudine $37^\circ$ in direzione di San Jose (Stati Uniti), percorrendo una distanza di 9900 km. Un aereo, la cui velocità è di 720 km/h, parte da Tunisi (Tunisia) nello stesso giorno, alle 06:00 ora locale, anch'esso in direzione di San Jose, ma seguendo una direzione opposta a quella del primo aereo, percorrendo una distanza di 11880 km. A che ora (in formato hh:mm) e in che giorno, secondo l'orario di San Jose, gli aerei atterreranno se le velocità sopra indicate sono state misurate:
+- **A.** In un sistema di riferimento fisso sulla superficie della Terra
+- **B.** In un sistema di riferimento fisso al centro della Terra (e che non
+accompagna il movimento di rotazione della Terra attorno al proprio asse). Nota: Si consideri che la Terra è una sfera di raggio $R_T = 6400\ \text{km}$.
 
-Seul
-Tunici
-San Jose
+Seul Tunisi San Jose
 
 Fig. 8
 
@@ -833,23 +710,25 @@ Fig. 8
 
 <div class="qlang-split" data-lang="en"></div>
 
-12. Figure 8 shows the world time zone map. A plane, whose speed is 2000 km/h, departs from Seoul (South Korea) at 16:00 h on
-09/20, local time, heading east along the latitude line of $37^\circ$ toward San Jose (United States), traveling a distance of
-9900 km. A plane, whose speed is 720 km/h, departs from Tunis (Tunisia)
-on the same day, at 06:00 local time, also heading toward San Jose, but using a direction opposite to that of the first plane, traveling a distance of 11880 km. At what time (in hh:mm format) and day, in San Jose local time, will the planes land if the above-mentioned speeds were measured:
+12. Figure 8 shows the world time zone map. An airplane, whose
+The speed is 2000 km/h; it departs from Seoul, South Korea, at 16:00 local time on 20/09, heading east along the latitude line of $37^\circ$ toward San Jose, USA, covering a distance of 9900 km. An airplane with a speed of 720 km/h departs from Tunis, Tunisia, on the same day at 06:00 local time, also heading toward San Jose but in the opposite direction to the first airplane, covering a distance of 11880 km. At what time (in hh:mm format) and on what day, in San Jose time, will the airplanes land if the speeds mentioned above were measured:
 - **A.** In a reference frame fixed to the Earth's surface
-- **B.** In a reference frame fixed at the center of the Earth (and which does not follow the Earth's rotation about its own axis).
-Note: Consider that the Earth is a sphere of radius $R_T = 6400\ \text{km}$.
+- **B.** In a fixed frame of reference at the center of the Earth (and that does not
+it accompanies the Earth's rotational movement around its own axis). Note: Assume that the Earth is a sphere with radius $R_T = 6400\ \text{km}$.
 
-Seoul
-Tunis
-San Jose
+Seul Tunis San Jose
 
 Fig. 8
 
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Planet (object)|Planet]]
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/132QifFWOaiSJYs8s2mdCpRdueexq4b20/view)
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="OBF 2008 — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/block,object/planet"></span>
+
+<span class="atom-split" id="q13" data-atom="q13" data-title="OBF 2008 — Quesito 13" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/block,object/planet,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -871,12 +750,8 @@ a interação entre tais blocos.
 
 <div class="qlang-split" data-lang="it"></div>
 
-13. La massa della Terra è circa 81 volte maggiore di quella della Luna e
-la distanza tra di loro vale D. Supponiamo che un blocco di massa $m_1$ sia
-a metà distanza tra la Terra e la Luna. Qual è la massa $m_2$ (in
-Funzione di $m_1$) di un blocco situato a 0,75 D di distanza dalla Terra per
-che su di esso agisca la stessa forza totale del massa $m_1$? - Disprezza
-l'interazione tra tali blocchi.
+13. La massa della Terra è approssimativamente 81 volte maggiore di quella della Luna e
+La distanza tra di esse vale D. Si supponga che un blocco di massa $m_1$ si trovi a metà distanza tra la Terra e la Luna. Quale deve essere la massa $m_2$ (in funzione di $m_1$) di un blocco che si trovi alla distanza di 0,75 D dalla Terra affinché su di esso agisca la stessa forza totale subita dalla massa $m_1$? Si trascuri l'interazione tra tali blocchi.
 
 **Topic:** [[Gravitation]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Symmetry Argument (metodo)|Symmetry Argument]]
@@ -886,12 +761,8 @@ l'interazione tra tali blocchi.
 
 <div class="qlang-split" data-lang="en"></div>
 
-13. The mass of the Earth is about 81 times that of the Moon and
-The distance between them is D. Suppose a block of mass $m_1$ is
-halfway between the Earth and the Moon. What mass $m_2$ should be (in
-a function of $m_1$) of a block that is 0,75 D from Earth to
-the total force of the mass $m_1$ acting on it? He despises
-the interaction between such blocks.
+13. The mass of the Earth is approximately 81 times greater than that of the Moon and
+The distance between them is D. Suppose a block of mass $m_1$ is halfway between the Earth and the Moon. What should the mass $m_2$ (in terms of $m_1$) of a block that is at a distance of 0.75 D from the Earth be, so that the same total force acts on it as acts on the mass $m_1$? Neglect the interaction between such blocks.
 
 **Topic:** [[Gravitation]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Symmetry Argument (metodo)|Symmetry Argument]]
@@ -901,7 +772,7 @@ the interaction between such blocks.
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="OBF 2008 — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="OBF 2008 — Quesito 14" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -933,20 +804,10 @@ Fig. 9
 
 <div class="qlang-split" data-lang="it"></div>
 
-14. Su una targa di 30 cm x 40 cm è progettata un'immagine che
-contiene $4{,}8\times10^6$ punti uniformemente distribuiti. Se è costruito
-una riga con il materiale di questa piastra subisce dilatazione lineare, in
-funzione della temperatura, secondo il grafico di cui alla figura 9. Se la targa
-è inizialmente $40\ ^\circ\text{C}$ e viene raffreddato a $10\ ^\circ\text{C}$, quanti punti saranno
-progettati fuori di lei?
+14. Su una lastra di 30 cm x 40 cm viene proiettata un'immagine che
+Contiene $4{,}8\times10^6$ punti distribuiti uniformemente. Se si costruisce un righello con il materiale di questa piastra, esso subisce una dilatazione lineare in funzione della temperatura, secondo il grafico della figura 9. Se la piastra è inizialmente a $40\ ^\circ\text{C}$ e viene raffreddata a $10\ ^\circ\text{C}$, quanti punti verranno proiettati al di fuori di essa?
 
-L(cm)
-T(°C)
-0
-20
-60
-100,0
-100,1
+L(cm) T(°C) 0 20 60 100,0 100,1
 
 Fig. 9
 
@@ -958,20 +819,10 @@ Fig. 9
 
 <div class="qlang-split" data-lang="en"></div>
 
-14. On a 30 cm x 40 cm plate, an image is projected that
-contains $4{,}8\times10^6$ evenly distributed points. If it is built
-a line with the material of this plate it undergoes linear dilation, in
-the temperature function, as shown in Figure 9. If the plate
-It is initially $40\ ^\circ\text{C}$ and cooled to $10\ ^\circ\text{C}$, how many points will be
-Designed outside of it?
+14. On a plate measuring 30 cm x 40 cm, an image is projected that
+It contains $4{,}8\times10^6$ points distributed uniformly. If a ruler is made from the material of this plate, it will undergo linear expansion with temperature according to the graph in Figure 9. If the plate is initially at $40\ ^\circ\text{C}$ and is cooled to $10\ ^\circ\text{C}$, how many points will be projected outside it?
 
-L(cm)
-T(°C)
-0
-20
-60
-100,0
-100,1
+L(cm) T(°C) 0 20 60 100.0 100.1
 
 Fig. 9
 
@@ -983,7 +834,7 @@ Fig. 9
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="OBF 2008 — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/lens"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="OBF 2008 — Quesito 15" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/lens,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1016,57 +867,39 @@ Fig.10
 
 <div class="qlang-split" data-lang="it"></div>
 
-15. Un oggetto di 10 cm di altezza viene posto a 50 cm da una lente
-biconvexa, che è costruita con un materiale plastico trasparente di
-Indice di refrazione 1,5. Il materiale è abbastanza elastico, quindi,
-Presione delle estremità verso il centro, il raggio di curvatura
-può essere modificata. Supponiamo che l'istante $t = 0$ la forza applicata al lente
-si ritira, in modo che i raggi di curvatura aumentino a seconda della
-Equation $R = 40 + vt$, dove $R$ è espresso in centimetri e $t$ in
-- Segondi. Si noti che, a partire da $t > 20$ s, il senso dell'immagine è
-il senso opposto quando $t < 20$ s. Determina $v$.
+15. Un oggetto alto 10 cm viene collocato a 50 cm da una lente
+Biconvessa, è costruita con un materiale plastico trasparente avente indice di rifrazione 1,5. Il materiale è piuttosto elastico, cosicché, premendo le estremità verso il centro, si può modificare il raggio di curvatura. Si supponga che nell'istante $t = 0$ la forza applicata sulla lente venga rimossa, in modo che i raggi di curvatura aumentino secondo l'equazione $R = 40 + vt$, dove $R$ è espresso in centimetri e $t$ in secondi. Si osserva che, a partire da $t > 20$ s, il verso dell'immagine è esattamente opposto a quello quando $t < 20$ s. Determinare $v$.
 
-0
-20
-t (secondi)
+0 20 t (secondi)
 
-Evoluzione temporale del formato del lente
-Fig.10
+Evoluzione temporale della forma della lente Fig.10
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Snell's Law (metodo)|Snell's Law]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/132QifFWOaiSJYs8s2mdCpRdueexq4b20/view)
+**Risposta:** **0,5 cm/s** · *risposta dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
-15. A 10 cm high object is placed 50 cm from a lens
-biconvex, which is constructed from a transparent plastic material of
-The vehicle shall be equipped with a braking system. The material is quite elastic so that,
-Pressing the ends towards the center, the radius of curvature
-It can be changed. Suppose that in the instant $t = 0$ the force applied to the lens
-is removed, so that the curvature rays are increasing according to the
-Equation $R = 40 + vt$, where $R$ is expressed in centimetres and $t$ in
-- Seconds. It is noted that from $t > 20$ s, the image sense is
-The exact opposite of the meaning when $t < 20$ s. Determine the $v$.
+15. An object 10 cm tall is placed 50 cm from a lens.
+Biconvex, it is made of a transparent plastic material with a refractive index of 1.5. The material is quite elastic, so that by pressing the ends toward the center, the radius of curvature can be changed. Suppose that at time $t = 0$ the force applied to the lens is removed, so that the radii of curvature increase according to the equation $R = 40 + vt$, where $R$ is expressed in centimeters and $t$ in seconds. It is observed that, starting from $t > 20$ s, the orientation of the image is exactly opposite to the orientation when $t < 20$ s. Determine $v$.
 
-0
-20
-t (seconds)
+0 20 t (seconds)
 
-Time evolution of the lens shape
-The following table shows the results of the study:
+Temporal evolution of the lens shape Fig.10
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Snell's Law (metodo)|Snell's Law]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/132QifFWOaiSJYs8s2mdCpRdueexq4b20/view)
+**Answer:** **0,5 cm/s** · *deduced answer, not official*
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="OBF 2008 — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/ball,object/lens"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="OBF 2008 — Quesito 16" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,object/ball,object/lens,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -1096,18 +929,10 @@ Fig. 11
 
 <div class="qlang-split" data-lang="it"></div>
 
-16. Una palla si avvicina a un obiettivo convergente saltando in modo
-che, ogni salto, la massima altezza raggiunta è il 90% della massima altezza.
-dal salto precedente. Considera inoltre che a ogni salto la palla attraversa una
-la stessa distanza pari a $f$, che è la distanza focale del lente. Qual è il motivo
-tra le altezze massime delle immagini tra due salti successivi? Lei
-se si mantiene costante? Fa' la tua analisi dal momento in cui la palla
-è distante $5f$ dalla lente fino a raggiungere il punto focale $F$ della lente.
+16. Una palla si avvicina a una lente convergente saltando in modo
+Inoltre, a ogni salto, l'altezza massima che essa raggiunge è il 90% dell'altezza massima del salto precedente. Si consideri inoltre che a ogni salto la palla percorre la stessa distanza pari a $f$, che è la distanza focale della lente. Qual è il rapporto tra le altezze massime delle immagini in due salti successivi? Tale rapporto rimane costante? Effettua la tua analisi a partire dall'istante in cui la palla si trova a una distanza $5f$ dalla lente, fino a quando non raggiunge il punto focale $F$ della lente.
 
-F
-5f
-f
-f
+F 5f f f
 
 Fig. 11
 
@@ -1119,18 +944,10 @@ Fig. 11
 
 <div class="qlang-split" data-lang="en"></div>
 
-16. A ball approaches a convergent lens by jumping so
-That at each jump, the maximum height she reaches is 90% of the maximum height.
-from the previous jump. Consider also that with each jump the ball goes through a
-the same distance as $f$, which is the focal length of the lens. What's the reason?
-between the maximum image heights between two successive jumps? She 's ...
-is it constant? Make your analysis from the moment the ball
-is at a distance $5f$ from the lens until it reaches the focal point $F$ of the lens.
+16. A ball approaches a converging lens while bouncing in a manner
+That, at each bounce, the maximum height it reaches is 90% of the maximum height of the previous bounce. Also assume that at each bounce the ball travels the same distance, equal to $f$, which is the focal length of the lens. What is the ratio between the maximum heights of the images for two successive bounces? Does this ratio remain constant? Carry out your analysis from the instant when the ball is at a distance $5f$ from the lens until it reaches the focal point $F$ of the lens.
 
-F
-5f
-f
-f
+F 5f f f
 
 Fig. 11
 

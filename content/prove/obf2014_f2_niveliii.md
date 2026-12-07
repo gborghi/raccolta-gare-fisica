@@ -9,7 +9,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2014 'III' — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,object/atom,object/point-charge"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2014 'III' — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,object/atom,object/point-charge,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -39,17 +39,17 @@ Use os parâmetros do enunciado ($d$, $q$) e $K$ como constante de Coulomb.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Considerando che le uniche forze che agiscono nel cristallo sono di natura elettrostatica e che tutti gli atomi del cristallo hanno una carica $+q$, determina:
+Considerando che le uniche forze che agiscono sul cristallo sono di natura elettrostatica e che tutti gli atomi del cristallo possiedono la carica $+q$, determina:
 
-a) il modulo di forza elettrica dell'atomo 6 dovuto all'atomo 2;
+a) o il modulo della forza elettrica nell'atomo 6 dovuta all'atomo 2;
 
-b) il modulo di forza elettrica dell'atomo 6 dovuto all'atomo 4;
+b) oppure il modulo della forza elettrica nell'atomo 6 dovuta all'atomo 4;
 
-c) il rapporto tra i moduli di forze elettriche dell'atomo 6 a causa dell'atomo 2 e dell'atomo 3.
+c) il rapporto tra i moduli delle forze elettriche nell'atomo 6 dovute all'atomo 2 e all'atomo 3.
 
-Utilizzare i parametri della frase ($d$, $q$) e $K$ come costante di Coulomb.
+Utilizzare i parametri dell'enunciato ($d$, $q$) e $K$ come costante di Coulomb.
 
-> *Referenza geometrica: * gli atomi 18 sono presenti nelle verte del cubo di bordo $d$. Distanze rilevanti: atomo 6 all'atomo 2 (aresta) $= d$; atomo 6 all'atomo 4 (diagonale facciale) $= d\sqrt{2}$; atomo 6 all'atomo 3 (diagonale spaziale) $= d\sqrt{3}$.
+> *Riferimento geometrico:* gli atomi da 1 a 8 si trovano ai vertici del cubo di spigolo $d$. Distanze rilevanti: atomo 6-atomo 2 (spigolo) $= d$; atomo 6-atomo 4 (diagonale della faccia) $= d\sqrt{2}$; atomo 6-atomo 3 (diagonale spaziale) $= d\sqrt{3}$.
 
 
 ---
@@ -85,7 +85,7 @@ Use the parameters of the statement ($d$, $q$) and $K$ as Coulomb constant.
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2014 'III' — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,object/atom,object/point-charge"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2014 'III' — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,object/atom,object/point-charge,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -143,7 +143,7 @@ b) Determina l'angolo (in gradi) tra l'asse $y$ e la forza che agisce sulla cari
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2014 'III' — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,object/sphere,object/disk"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2014 'III' — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,object/sphere,object/disk,topic/wave-optics,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -206,23 +206,21 @@ Nel 1912 Max von Laue mostrò che un solido cristallino può essere utilizzato c
 
 <div class="qlang-split" data-lang="en"></div>
 
-You want to pack rigid spheres of the same size. To simplify the Kepler problem, consider **identical disks** (e.g. radius coins $R$) and determine the maximum packing density for two arrangements:
+It is desired to pack rigid spheres of the same size. To simplify the Kepler problem, consider **identical disks** (for example, coins with radius $R$) and determine the maximum packing density for two arrangements:
 
-- (a) **Hexagonal packaging**  the discs are arranged in hexagonal rows;
-- (b) **Square packaging**  the discs are arranged in square rows.
+- (a) **Hexagonal packing** — the discs are arranged in hexagonal rows;
+- (b) **Square packing** — the discs are arranged in square rows.
 
-For each arrangement, calculate the **packaging density** $\eta$, defined as the fraction of the total area occupied by the disks.
+For each arrangement, calculate the **packing density** $\eta$, defined as the fraction of the total area occupied by the disks.
 
-> *Tell:* In the hexagonal case, the primary cell is a loop with side $2R$ and inner angle $60°$; it contains the equivalent of 1 disk. In the square case, the prime cell is a side square $2R$; it also contains the equivalent of 1 disk.
+*Tip:* In the hexagonal case, the primitive cell is a rhombus with side $2R$ and interior angle $60°$; it contains the equivalent of 1 disk. In the square case, the primitive cell is a square with side $2R$; it also contains the equivalent of 1 disk.
 
 $$\eta_\text{hex} = \frac{\pi}{2\sqrt{3}} \approx 0{,}91 \qquad \eta_\text{sq} = \frac{\pi}{4} \approx 0{,}79$$
 
 
 ---
 
-> **Context  Bragg difference**
->
-> In 1912, Max von Laue showed that a crystalline solid can be used as a diffraction network for electromagnetic radiation with wavelengths comparable to the separation between ions. W. H. Bragg and W. L. Bragg showed that x-rays spread from parallel Bragg planes in the crystal; the diffraction pattern allows the crystalline structure to be determined.
+**Context — Bragg Diffraction** > > In 1912, Max von Laue showed that a crystalline solid can be used as a diffraction grating for electromagnetic radiation whose wavelengths are comparable to the spacing between the ions. W. H. Bragg and W. L. Bragg showed that X-rays are scattered from parallel **Bragg planes** within the crystal; the diffraction pattern makes it possible to determine the crystal structure.
 
 ---
 
@@ -234,7 +232,7 @@ $$\eta_\text{hex} = \frac{\pi}{2\sqrt{3}} \approx 0{,}91 \qquad \eta_\text{sq} =
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2014 'III' — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,object/atom"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2014 'III' — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,object/atom,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -298,7 +296,7 @@ Note that this family of plans is not the only possible one.
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2014 'III' — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,object/photon,object/electron,object/atom"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2014 'III' — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,object/photon,object/electron,object/atom,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -386,7 +384,7 @@ The figure shows incident x-rays and reflected by the electrons in the atoms con
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2014 'III' — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,object/ball"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2014 'III' — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,object/ball,topic/newtonian-mechanics,topic/conservation-of-momentum,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -459,7 +457,7 @@ The width of the bearing shall be $7{,}32\,\text{m}$ (post at $3{,}66\,\text{m}$
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2014 'III' — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,object/ball,object/projectile"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2014 'III' — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,object/ball,object/projectile,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -526,7 +524,7 @@ From the video analysis (http://www.youtube.com/watch?v=nNc-YiUzi2g>) it is esti
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2014 'III' — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,object/ball,object/gas"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2014 'III' — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,object/ball,object/gas,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 

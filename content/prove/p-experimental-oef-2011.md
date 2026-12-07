@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2011 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Gravitazione e Astrofisica,object/coil,object/wire"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2011 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Gravitazione e Astrofisica,object/coil,object/wire,topic/magnetism,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -75,52 +75,13 @@ por tener que empezar de nuevo. Por otra parte, tenga también cuidado de no cor
 
 <div class="qlang-split" data-lang="it"></div>
 
-1) Costruzione delle bobine di Helmholtz (Figura 3).
-* Togliere la carta protettiva dalla cinta adesiva a doppio lato che
-c'è un peggio sulla superficie esterna di ogni cilindro di
-metacrilato. Questa superficie adesiva faciliterà il coil
-di spirale.
-Lasciando libero circa 30 cm di filo di rame, con la sua banana,
-Inizia a bobinarne 10 giri di filo sulla cinta adesiva
-di un cilindro. Per evitare il decollo del punto iniziale del
-Raggiunto, utilizza un pezzo di normale nastro adesivo. Cercate
-che le successive spire siano ben circolari e ben
-strette l'una all'altra. Suggerimento: dopo aver fatto ogni giro di filo,
-Spingere lateralmente con le unghie per stringerla contro le
-precedenti.
-* Assicurare il punto finale delle spirale con una cinta adesiva. Verifica che hai calcolato bene il numero di
-spirale,
-10
-2
-/
-=
-N
-.
-* Lascia libero circa 20 cm di filo tra le due bobine e ripeta il processo di bobinazione a 10 spirali su
-Il secondo cilindro di metacrilato.
-Se il processo precedente è stato eseguito correttamente, dovrebbero essere lasciati liberi a fine circa 30 cm di filo di
-copro, con la sua banana di connessione.
-* Tracciare una linea longitudinale nella cartolina e due linee perpendicolari alla precedente separate tra loro
-una distanza pari al raggio delle spire. Queste linee saranno utili come riferimento visivo per situare un
-Continuare a montare le bobine di Helmholtz.
-Appiccare un pezzo di massello su ogni cilindro, nella zona di inizio e fine del rotolamento, e appiccare i
-cilindri sulle linee trasversali della cartolina, con i loro assi di simmetria sulla linea longitudinale
+1) Costruzione delle bobine di Helmholtz (figura 3).
+* Rimuovere la pellicola protettiva dal nastro adesivo biadesivo che
+C'è un adesivo sulla superficie esterna di ciascun cilindro di metacrilato. Questa superficie adesiva faciliterà l'avvolgimento delle spire. * Lasciando liberi circa 30 cm di filo di rame, con il suo connettore a banana, inizi ad avvolgere 10 spire di filo sulla striscia adesiva di un cilindro. Per evitare che il punto di partenza dell'avvolgimento si stacchi, utilizzi un pezzo di nastro adesivo normale. Si assicuri che le spire successive siano ben circolari e ben strette l'una all'altra2. Suggerimento: dopo ogni giro di filo, spinga lateralmente con le unghie per premere la spira contro quelle precedenti. * Fissi il punto finale delle spire con nastro adesivo. Verifichi di aver contato correttamente il numero di spire: 10 2 / = N . * Lasci liberi circa 20 cm di filo tra le due bobine e ripeta il processo di avvolgimento di 10 spire sul secondo cilindro di metacrilato. * Se ha eseguito correttamente il processo precedente, alla fine dovrebbero rimanere liberi circa 30 cm di filo di rame, con il suo connettore a banana di collegamento. * Tracci una linea longitudinale sul cartoncino e due linee perpendicolari a questa, distanziate tra loro di una quantità pari al raggio delle spire. Queste linee saranno utili come riferimento visivo per posizionare in seguito le bobine nell'assetto di Helmholtz. * Incolli un piccolo pezzo di mastice su ciascun cilindro, nella zona di inizio e di fine dell'avvolgimento, e incolli i cilindri sulle linee trasversali del cartoncino, con i loro assi di simmetria sulla linea longitudinale.
 
-1 Supposizione disprezzabile il momento di torsione del filo di cui la compassa è appesa.
-2 Il filo di rame è smaltito con un materiale isolante, in modo che non ci sia contatto elettrico tra le spirale adesive.
+1 Ipotesi spregevole: il momento torcente del filo da cui pende la bussola. 2 Il filo di rame è smaltato con un materiale isolante, cosicché non vi è contatto elettrico tra le spire adiacenti.
 
-Fig. 3
-il disegno e i fili di rame sulla cartolina, come mostrato in figura 3. Le due bobine devono essere
-essere coassiali, essere in piani verticali separati a distanza pari al raggio delle spire (tra
-La corrente deve circolare nella stessa direzione per entrambi.
-* Poiché la mascia è di plastica, è facile effettuare piccoli tocchi di orientamento o di distanza tra le due parti.
-bobine che si premono nella giusta direzione.
-* Infine, raddoppiare e attaccare alla cartolina con la cinta adesiva tutti i fili di rame insieme, in modo che
-sono approssimativamente paralleli all'asse del sistema. Come è facile da capire, si annulla così il
-Il campo magnetico che produce il corrente che circola attraverso di loro e che potrebbe influire sulle misure.
-Attenzione: manipolare con attenzione il filo di rame perché è piuttosto fragile. In particolare, evitare le
-forti curvature e nodi che possono causare la rottura, con conseguente perdita di tempo
-- Per aver dovuto ricominciare. Inoltre, siate attenti a non tagliarvi il filo.
+Fig. 3 disegnata e i fili di rame sulla cartoncino, come mostrato nella figura 3. Le due bobine devono essere coassiali, trovarsi in piani verticali separati da una distanza pari al raggio delle spire (tra i piani centrali dei due avvolgimenti), e la corrente deve circolare nello stesso verso in entrambe. * Poiché la pasta sigillante è plastica, è facile apportare piccole correzioni di orientamento o di distanza tra le bobine premendo nella direzione adeguata. * Infine, pieghi e fissi al cartoncino con nastro adesivo tutti i fili di rame insieme, in modo che siano approssimativamente paralleli all'asse del sistema. Come è facile capire, in questo modo si annulla il campo magnetico prodotto dalla corrente che circola nei fili e che potrebbe influire sulle misurazioni. * Attenzione: maneggi il filo di rame con cautela perché è piuttosto fragile. In particolare, eviti le curve marcate e i nodi, che possono farlo rompere, con la conseguente perdita di tempo dovuta al dover ricominciare da capo. Inoltre, faccia attenzione anche a non tagliarsi con il filo.
 
 **Topic:** [[Magnetism]], [[Electromagnetism]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Biot-Savart Law (metodo)|Biot-Savart Law]]
@@ -131,34 +92,22 @@ forti curvature e nodi che possono causare la rottura, con conseguente perdita d
 <div class="qlang-split" data-lang="en"></div>
 
 1) Construction of the Helmholtz coils (Figure 3).
-* Remove the protective paper from the double-sided adhesive tape attached to the outer surface of each acrylic cylinder. This adhesive surface will facilitate winding the wire turns.
-* Leaving about 30 cm of copper wire, including its banana connector, begin winding 10 turns of wire onto the adhesive tape on one cylinder. To prevent the starting point of the winding from coming loose, use a piece of regular adhesive tape. Ensure that successive turns are well circular and tightly packed against each other. Tip: After completing each turn, press laterally with your fingernails to tighten it against the previous turns.
-* Secure the end point of the turns with adhesive tape. Verify that you have correctly counted the number of turns,
-10
-2
-/
-=
-N
-.
-* Leave about 20 cm of wire free between the two coils and repeat the winding process of 10 turns on the second acrylic cylinder.
-* If you have correctly performed the previous steps, about 30 cm of copper wire with its banana connector should remain free at the end.
-* Draw a longitudinal line on the cardboard and two lines perpendicular to this one, separated by a distance equal to the radius of the turns. These lines will serve as visual references for positioning the coils in the Helmholtz configuration.
-* Place a small piece of modeling clay on each cylinder, at the starting and ending sections of the winding, and attach the cylinders to the transversal lines on the cardboard, with their symmetry axes aligned along the longitudinal line.
+* Remove the protective paper from the double-sided adhesive tape that
+There is an adhesive strip on the outer surface of each acrylic cylinder. This adhesive surface will make winding the turns easier. * Leaving about 30 cm of copper wire free, along with its banana plug, start winding 10 turns of wire over the adhesive tape on one cylinder. To prevent the starting point of the winding from coming loose, use a piece of ordinary adhesive tape. Make sure the successive turns are nicely circular and tightly packed2 against one another. Tip: after each turn of wire, use your fingernails to push the turn sideways so that it is pressed against the previous turns. * Secure the end point of the turns with adhesive tape. Check that you have counted the number of turns correctly: 10 2 / = N. * Leave about 20 cm of wire free between the two coils, and repeat the process of winding 10 turns on the second acrylic cylinder. * If you have carried out the previous process correctly, at the end about 30 cm of copper wire should be left free, along with its connection banana plug. * Draw a longitudinal line on the cardboard and draw two lines perpendicular to the first line, spaced apart by a distance equal to the radius of the turns. These lines will be useful as a visual reference for subsequently positioning the coils in a Helmholtz arrangement. * Stick a small piece of putty onto each cylinder, at the start and end points of the winding, and attach the cylinders to the transverse lines on the cardboard, with their axes of symmetry lying on the longitudinal line.
 
-1 Assuming negligible the torsional moment of the thread from which the compass hangs.
-2 The copper wire is enamel-coated with an insulating material, so that there is no electrical contact between adjacent turns.
+1 The torsional moment of the thread from which the compass hangs is a negligible factor. 2 The copper wire is enamel-coated with an insulating material, so there is no electrical contact between adjacent turns.
 
-Figure 3 drawn, with the copper wires placed on the cardboard as shown in Figure 3. The two coils must be coaxial, located in vertical planes separated by a distance equal to the radius of the loops (between the central planes of the two windings), and the current must flow in the same direction through both.
+Figure 3 is drawn, and the copper wires are placed on the cardboard as shown in Figure 3. The two coils must be coaxial, lie in vertical planes separated by a distance equal to the radius of the turns (between the central planes of the two windings), and the current must flow in the same direction through both. * Since the putty is plastic, it is easy to make small adjustments to the orientation or the distance between the coils by pressing in the appropriate direction. * Finally, bend all the copper wires together and secure them to the cardboard with adhesive tape so that they are approximately parallel to the axis of the system. As is easy to understand, this cancels the magnetic field produced by the current flowing through them, a field that could affect the measurements. * Caution: handle the copper wire carefully, as it is quite fragile. In particular, avoid sharp bends and knots, which can cause it to break, resulting in a loss of time as you have to start over. Also, be careful not to cut yourself on the wire.
 
-* Since the putty is plastic, small adjustments to orientation or distance between the coils can easily be made by pressing in the appropriate direction.
-
-* Finally, fold and secure all copper wires together with adhesive tape to the cardboard so that they are approximately parallel to the axis of the system. As is easily understood, this arrangement cancels out the magnetic field produced by the current flowing through them, which could otherwise affect the measurements.
-
-* Caution: handle the copper wire carefully because it is quite fragile. In particular, avoid sharp bends and knots, which may cause the wire to break, resulting in wasted time due to having to start over. Moreover, take care not to cut yourself with the wire.
+**Topic:** [[Magnetism]], [[Electromagnetism]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Biot-Savart Law (metodo)|Biot-Savart Law]]
+**Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Coil (object)|Coil]], [[Wire (object)|Wire]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1X2x9EfLbZp0tBpAkRSzAj_vHIW09UVlD/view)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2011 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Gravitazione e Astrofisica,object/magnet"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2011 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Gravitazione e Astrofisica,object/magnet,topic/magnetism,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -183,15 +132,9 @@ horizontal, ya que el campo local también tiene componente vertical.
 
 <div class="qlang-split" data-lang="it"></div>
 
-2) Costruzione della compassa (Figura 4).
-Un longitudinalmente i due magneti e gli atelli per il loro centro con una lancia di
-filo di cotone (può anche intrappolare il filo tra i due magneti).
-Appendi la compassa del supporto costruita con il tubo e la barra di PVC. Con i
-Magnete vicino al tavolo, attaccate il filo alla barra con la cinta adesiva.
-* La altezza della compassa può essere regolata girando la barra di PVC per arrotondare o
-Svolgere il filo, e posizionare il filo in posizione orizzontale spostando la barra nel tubo.
-È inevitabile che il magnete sia in equilibrio un po' inclinato rispetto alla
-la superficie del campo locale è orizzontale, poiché il campo locale ha anche una componente verticale.
+2) Costruzione della bussola (figura 4).
+* Allinea i due magneti longitudinalmente e lega i loro centri con un nodo scorsoio di
+filo di cotone (si può anche imprigionare il filo tra i due magneti). * Appenda la bussola al supporto costruito con il tubo e la barra di PVC. Con i magneti vicino al tavolo, fissi il filo alla barra con del nastro adesivo. * Si può regolare l'altezza della bussola ruotando la barra di PVC per avvolgere o svolgere il filo, e la posizione orizzontale spostando la barra all'interno del tubo. * È inevitabile che il magnete rimanga in equilibrio leggermente inclinato rispetto all'orizzontale, poiché anche il campo locale ha una componente verticale.
 
 **Topic:** [[Magnetism]], [[Oscillations & Waves]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -201,15 +144,9 @@ la superficie del campo locale è orizzontale, poiché il campo locale ha anche 
 
 <div class="qlang-split" data-lang="en"></div>
 
-2) Compass construction (Figure 4).
-A longitudinally the two magnets and atels in their centre with a laser
-cotton thread (you can also attach the thread between the two magnets).
-Hang the compass of the support constructed with the PVC tube and bar. With the
-magnet near the table, stick the thread to the bar with tape.
-The compass height can be adjusted by rotating the PVC bar to roll or
-unroll the thread, and the horizontal position by moving the bar in the tube.
-It is inevitable that the magnet will be in a slightly sloped equilibrium with respect to the
-The local field also has a vertical component.
+2) Construction of the compass (Figure 4).
+* Longitudinally, align the two magnets and tie them together at their centers with a loop of
+Cotton thread (the thread can also be trapped between the two magnets). * Hang the compass from the support made with the PVC tube and bar. With the magnets near the table, secure the thread to the bar with adhesive tape. * The height of the compass can be adjusted by turning the PVC bar to wind or unwind the thread, and its horizontal position can be adjusted by sliding the bar inside the tube. * It is inevitable that the magnet will come to rest slightly tilted relative to the horizontal, since the local field also has a vertical component.
 
 **Topic:** [[Magnetism]], [[Oscillations & Waves]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -219,7 +156,7 @@ The local field also has a vertical component.
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2011 — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Gravitazione e Astrofisica,object/coil,object/magnet,object/battery,object/resistor,object/galvanometer"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2011 — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Gravitazione e Astrofisica,object/coil,object/magnet,object/battery,object/resistor,object/galvanometer,topic/magnetism,topic/oscillations-e-waves,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -629,700 +566,132 @@ es en promedio inferior al radio de los puntos dibujados. También es necesario 
 <div class="qlang-split" data-lang="it"></div>
 
 3) Disposizione finale e collegamenti elettrici (figura 5).
-* Cercare di collocare il montaggio lontano da elementi in ferro del tavolo (gambe, traverse ...).
-* Collocare la bussola nella zona centrale delle bobine. La bussola indica, in equilibrio, la direzione della componente orizzontale del campo magnetico locale,
-H
-B
-. Orientare le bobine in modo che il loro asse di simmetria coincida con questa direzione e il centro della bussola sia al centro delle bobine.
-* Una volta ottenuta la posizione adeguata del supporto della bussola e delle bobine, fissare il sistema al cartoncino e al tavolo con nastro adesivo per evitare successivi movimenti involontari.
-* Le bobine sono alimentate con una pila a pacco attraverso un potenziometro (resistenza variabile) che permette di regolare la tensione applicata alle bobine3.
-* Collegare la pila e le bobine al potenziometro con i cavi forniti, seguendo lo schema della figura 6, dove i punti neri indicano i punti di connessione con banane.
-* Attenzione: per ottenere un buon contatto elettrico, le linguette terminali della pila devono essere inserite tra il metallo e la plastica dei connettori (non dentro il terminale metallico, che è troppo largo).
+* Cercare di posizionare il montaggio lontano dagli elementi in ferro del tavolo (gambe,
+travesaños ...). * Posizioni la bussola nella zona centrale delle bobine. In condizioni di equilibrio, la bussola indica la direzione della componente orizzontale del campo magnetico locale, H B . Orienti le bobine in modo che il loro asse di simmetria coincida con questa direzione e che il centro della bussola si trovi al centro delle bobine. * Una volta ottenuta la posizione adeguata del supporto della bussola e delle bobine, fissi il sistema al cartoncino e al tavolo con del nastro adesivo per evitare successivi spostamenti involontari. * Le bobine vengono alimentate da una pila a torcia tramite un potenziometro (resistenza variabile) che consente di regolare la tensione applicata alle bobine3. * Colleghi la pila e le bobine al potenziometro con i cavi forniti, seguendo lo schema della figura 6, in cui i punti neri indicano i punti di connessione con i connettori banana. * Attenzione: per ottenere un buon contatto elettrico, le linguette terminali della pila devono essere inserite tra il metallo e la plastica dei connettori (non all'interno del terminale metallico, che è troppo largo).
 
-3 Come si può osservare, il potenziometro porta montata una resistenza di protezione per evitare correnti elevate che esaurirebbero rapidamente la pila.
-Fig. 4
-Fig. 5
-* La corrente I si misura con il multimetro che funge da amperometro, collegato in serie nel circuito.
-Usa la scala di 200 mA.
-* Attenzione: per evitare che la pila si esaurisca, mantieni il circuito aperto quando non stai misurando.
-* Prima di iniziare a misurare, familiarizza con l'uso del potenziometro, del multimetro e del cronometro.
-* Inizialmente si misura con
-C
-B positivo, cioè nello stesso verso di
-H
-B
-. Tenendo conto di (3) e (5), ciò implica che il periodo di oscillazione torsionale della bussola, T, deve essere decrescente con I (cioè, maggiore è I minore è T ). Se nel tuo sistema accade il contrario, inverti il verso della corrente, scambiando le connessioni della pila al potenziometro.
-* La situazione precedente, secondo la nostra convenzione dei segni, corrisponde a
-0
->
-I
-. Se l'amperometro indica una corrente negativa, scambia i punti di connessione nel multimetro.
-* Successivamente si eseguiranno misure con
-0
-<
-I
-, per cui dovrai invertire il verso della corrente.
-* Se ti trovi che T non dipende quasi da I, c'è un problema di montaggio nel tuo circuito: o la corrente non sta circolando nelle bobine (controlla le connessioni), oppure lo fa in versi opposti.
-* Dopo aver fatto le misure, lascia il tuo montaggio sperimentale sul tavolo, così come lo hai utilizzato per misurare, poiché il team di correttori lo valuterà durante la prova. Alla fine, dopo aver consegnato l'esercizio, smonta il sistema e raccogli i suoi diversi elementi nelle scatole corrispondenti.
-Misure e domande.
+3 Come si può osservare, sul potenziometro è montata una resistenza di protezione per evitare correnti elevate che esaurirebbero rapidamente la pila. Fig. 4 Fig. 5 * La corrente I si misura con il multimetro funzionante come amperometro, collegato in serie nel circuito. Si utilizza la scala da 200 mA. * Attenzione: per evitare che la pila si esaurisca, mantenga il circuito aperto quando non sta misurando. * Prima di iniziare a misurare, familiarizzi con l'uso del potenziometro, del multimetro e del cronometro. * Inizialmente si misurerà con C B positivo, cioè nello stesso verso di H B . Tenendo conto di (3) e (5), ciò implica che il periodo di oscillazione torsionale della bussola, T, deve decrescere al crescere di I (ossia, a I maggiore, T minore). Se nel suo sistema accade il contrario, inverta il verso della corrente, scambiando i collegamenti della pila al potenziometro. * La situazione precedente, secondo il nostro convenzionale accordo sui segni, corrisponde a 0 > I . Se l'amperometro indica una corrente negativa, scambi i punti di collegamento sul multimetro. * Successivamente si effettueranno misure con 0 < I, per le quali dovrà invertire il verso della corrente. * Se riscontra che T dipende quasi per nulla da I, c'è un problema di montaggio nel suo circuito: o la corrente non circola attraverso le bobine (controlli i collegamenti), oppure vi circola in versi opposti. * Dopo aver effettuato le misure, lasci la sua montatura sperimentale sul tavolo, così come l'ha utilizzata per misurare, poiché il personale dei correttori la valuterà durante la prova. Alla fine, dopo aver consegnato l'esercizio, smonti il sistema e riponga i suoi vari elementi nelle apposite scatole. Misure e domande.
 a)
-Misurare il periodo T di piccole oscillazioni torsionali della bussola attorno al suo orientamento di equilibrio per un minimo di dieci valori di I, tra
-0
-=
-I e mA
-200
-=
-I
-. Spiegare dettagliatamente il metodo di misura e presentare i risultati nella tabella del foglio di risposte. Tabulare anche i valori di
-2
-/
-1 T , che serviranno più avanti.
+Misuri il periodo T delle piccole oscillazioni torsionali della bussola attorno alla sua orientazione di equilibrio per almeno dieci valori di I, compresi tra 0 = I e mA 200 = I. Spieghi in dettaglio il suo metodo di misura e presenti i risultati nella tabella della scheda delle risposte. Tabuli inoltre i valori di 2 / 1 T, che le serviranno in seguito.
 b)
-Invertire il senso della corrente, e fare diverse misure di T tra
-0
-=
-I e mA
-80
-$-$
-=
-I
-. Presentare i risultati nella tabella del foglio di risposte.
+Inverta il verso della corrente e effettui diverse misure di T tra 0 = I e mA 80 $-$ = I. Presenti i risultati nella tabella della scheda delle risposte.
 c)
-Rappresentare graficamente su carta millimetrata tutti i punti (
-)
-)
-/
-1
-, (
-,
-2
-T
-I y x
-=
-.
+Rappresenta graficamente su carta millimetrata tutti i punti ( ) ) / 1 , ( , 2 T I e x = .
 d)
-Determinare la pendenza, p, e l'intercetta all'origine,
-0 y , della retta che meglio si adatta a questi punti.
+Determinare la pendenza, p, e l'ordinata all'origine, 0 y, della retta che meglio si adatta a questi punti.
 e)
-Dedurre i valori della costante K delle bobine di Helmholtz e del campo magnetico locale
-H
-B
-.
-f)
-Fare una stima ragionata dell'incertezza p
-$\Delta$ della pendenza ottenuta nel punto d).
-g)
-Tenendo conto di quanto sopra e dell'incertezza della costante $\alpha$ data in (4), fare una stima dell'incertezza K
-$\Delta$ della costante delle bobine che ha ottenuto in e).
-h)
-Nel punto b) ha misurato T fino a mA
-80
-$-$
-=
-I
-. Se ha provato a continuare ad aumentare la corrente in questo senso negativo, avrà osservato che all'inizio la bussola oscilla molto lentamente, che per una corrente sufficientemente alta "perde la rotta", cioè gira o oscilla attorno a una direzione
-Pila
-A
- R protez.
-Amperometro
-Potenziometro
-Fig. 6
-Bobine
-I diverso, e che, per correnti più elevate, la bussola si orienta in senso opposto a quello iniziale. Potrebbe spiegare questo comportamento? Tenendo conto dei suoi risultati del punto e), a partire da quale corrente 0
-I si prevede teoricamente l'inversione del senso della bussola? Misuri sperimentalmente
-0I e verifichi se coincidono approssimativamente.
-Soluzione a)
-Il periodo di oscillazione può essere misurato con buona precisione cronometrando il tempo di, per esempio, dieci oscillazioni complete della bussola, dopo averle impresso un piccolo impulso torsionale. L'incertezza di questa misura può essere stimata in 0,1 s, cosicché l'incertezza del periodo T è dell'ordine di 0,01 s.
-Questa incertezza può essere ridotta aumentando il numero di oscillazioni della misura o effettuando più misure e facendone la media.
+Si ricavino i valori della costante K delle bobine di Helmholtz e del campo magnetico locale H B . f) Si faccia una stima motivata dell'incertezza p $\Delta$ della pendenza ottenuta nella sezione d). g) Tenendo conto di quanto sopra e dell'incertezza della costante $\alpha$ data in (4), si faccia una stima dell'incertezza K $\Delta$ della costante delle bobine ottenuta in e). h) Nella sezione b) si è misurato T fino a mA 80 $-$ = I . Se si è provato a continuare ad aumentare la corrente in questa direzione negativa, si sarà osservato che all'inizio la bussola oscilla molto lentamente, che per una corrente sufficientemente alta "perde la rotta", cioè gira o oscilla attorno a una direzione diversa dalle bobine I, e che, per correnti più elevate, la bussola si orienta in senso opposto a quello iniziale. Pila A R protec. Amperometro Potenziometro Fig. 6 Potrebbe spiegare questo comportamento? Tenendo conto dei suoi risultati della sezione e), a partire da quale corrente 0 I ci si aspetta teoricamente l'inversione di senso della bussola? Si misuri sperimentalmente 0I e si verifichi se i valori coincidono approssimativamente. Soluzione
+a)
+Il periodo di oscillazione può essere misurato con buona precisione cronometrando il tempo di, ad esempio, dieci oscillazioni complete della bussola, dopo averle impresso una piccola spinta torsionale. L'incertezza di questa misura può essere stimata in 0,1 s, cosicché l'incertezza del periodo T è dell'ordine di 0,01 s. Questa incertezza può essere ridotta aumentando il numero di oscillazioni considerate nella misura oppure effettuando diverse misure e calcolando la media.
 
-Nella seguente tabella sono riportati i valori di T e
-2
-1 T
-/
-, che serviranno più avanti, misurati a intervalli approssimativamente regolari di 20 mA tra mA
-80
-$-$
-=
-I e mA
-200
-=
-I
-. I valori presentati sono la media di quattro misure di dieci oscillazioni.
+Nella tabella seguente sono riportati i valori di T e 2 1 T /, che saranno necessari in seguito, misurati a intervalli approssimativamente regolari di 20 mA tra mA 80 $-$ = I e mA 200 = I . I valori presentati sono la media di quattro misure di dieci oscillazioni.
 
-I (mA)
--80,5 -59,8 -40,1 -20,4
-0,0
-20,1
-40,1
-60,2
-80,2 100,1 120,2 138,8 160,3 180,3 197,4
-T (s)
-1,703 1,415 1,238 1,107 1,025 0,945 0,887 0,822 0,785 0,750 0,722 0,690 0,666 0,644 0,625
-1/T 2 (s-2) 0,345 0,499 0,653 0,816 0,952 1,120 1,271 1,480 1,623 1,778 1,918 2,100 2,255 2,411 2,560
+I (mA) -80,5 -59,8 -40,1 -20,4 0,0 20,1 40,1 60,2 80,2 100,1 120,2 138,8 160,3 180,3 197,4 T (s) 1,703 1,415 1,238 1,107 1,025 0,945 0,887 0,822 0,785 0,750 0,722 0,690 0,666 0,644 0,625 1/T 2 (s-2) 0,345 0,499 0,653 0,816 0,952 1,120 1,271 1,480 1,623 1,778 1,918 2,100 2,255 2,411 2,560
 
 b)
 Le misure con intensità negative sono già state presentate nella tabella precedente.
 c)
-Di seguito, nella figura 7 è presentato il grafico richiesto, con l'aspetto che avrebbe disegnato su carta millimetrata.
-0,0
-0,5
-2,0
-1,0
-1,5
--0,10
-0,05
-0,10
-0,15
-0,20 (
-)
-2
-2
-$-$
-$-$ s
-T
-2,5
-0,0
- I (A)
--0,05
-A
-B
-Fig .7 d)
-Nel grafico precedente è stata tracciata anche la retta che meglio si adatta ai punti sperimentali. La pendenza, p, e l'intercetta all'origine,
-0 e , di questa retta possono essere determinate a partire dalle coordinate di due punti di tale retta. Per migliorare la precisione del risultato conviene prendere due punti distanti, per esempio i punti A e B indicati nel grafico, scelti vicino agli estremi della retta e coincidenti con incroci della griglia, per facilitare la lettura precisa delle loro coordinate.
+Di seguito, nella figura 7, viene presentato il grafico richiesto, con l'aspetto che avrebbe se fosse disegnato su carta millimetrata. 0,0 0,5 2,0 1,0 1,5 -0,10 0,05 0,10 0,15 0,20 ( ) 2 2 $-$ $-$ s T 2,5 0,0 I (A) -0,05 A B Fig. 7
+d)
+Nel grafico precedente è stata tracciata anche la retta che meglio si adatta ai punti sperimentali. La pendenza, p, e l'ordinata all'origine, 0 y, di questa retta possono essere determinate a partire dalle coordinate di due punti di tale retta. Per migliorare la precisione del risultato, conviene prendere due punti distanti, ad esempio i punti A e B indicati nel grafico, scelti vicino agli estremi della retta e coincidenti con delle intersezioni della griglia, per facilitare la lettura precisa delle loro coordinate.
 
-(
-) (
-)
-2 s
-075
-,0
-;
-A
-1125
-,0
-;
-$-$
-=
-A
-A y x
+( ) ( ) 2 s 075 ,0 ; A 1125 ,0 ; $-$ = A A y x
 
-(
-) (
-)
-2 s
-675
-,2
-;
-A
-2125
-,0
-;
-=
-B
-B y x
+( ) ( ) 2 s 675 ,2 ; A 2125 ,0 ; = B B y x
 
-A
-B
-A
-B x x y y p
-$-$
-$-$
-=
- $\Rightarrow$
-1
--2A s
-00
-,8
-$-$
-= p
+A B A B x x y y p $-$ $-$ = $\Rightarrow$ 1 -2A s 00 ,8 $-$ = p
 
-L'intercetta all'origine della retta può essere dedotta dalle coordinate di uno dei punti ausiliari (o anche può essere letta direttamente nel grafico)
+L'ordinata all'origine della retta può essere dedotta dalle coordinate di uno dei punti ausiliari (oppure può essere letta direttamente dal grafico).
 
-0 y px y
-A
-A
-+
-=
- $\Rightarrow$
-A
-A px y y
-$-$
-=
-0
- $\Rightarrow$
--2
-0 s
-975
-,0
-= y
+0 y px y A A + = $\Rightarrow$ A A px y y $-$ = 0 $\Rightarrow$ -2 0 s 975 ,0 = y
 
-Nota: un aggiustamento analitico con il metodo dei minimi quadrati conduce a un risultato molto simile:
+Nota: un adattamento analitico con il metodo dei minimi quadrati porta a un risultato molto simile:
 
-1
--2A s
-001
-,8
-$-$
-= p
+1 -2A s 001 ,8 $-$ = p
 
--2
-0 s
-9736
-,0
-= y
+-2 0 s 9736 ,0 = y
 
 e)
-In accordo con le espressioni (3) e (5) del testo, ci si aspetta che la dipendenza di
-2
-1 T
-/ da I sia lineare, con pendenza e intercetta all'origine
+Secondo le espressioni (3) e (5) dell'enunciato, ci si aspetta che la dipendenza di 2 1 T / da I sia lineare, con pendenza e ordinata all'origine.
 
-R
-N
-K p
-2
-0
-$\mu$
-$\alpha$
-=
- $\Rightarrow$
-N pR
-K
-$\alpha$
-$\mu0$
-2
-=
+R N K p 2 0 $\mu$ $\alpha$ = $\Rightarrow$ N pR K $\alpha$ $\mu0$ 2 =
 
-H
-B y
-$\alpha$
-=
-0
- $\Rightarrow$
-$\alpha$
-0 y
-BH =
+H B y $\alpha$ = 0 $\Rightarrow$ $\alpha$ 0 y BH =
 
-Con i dati del testo e il valore del raggio delle spire4, cm
-5,4
-=
-R
-, si ottiene
+Con i dati dell'enunciato e il valore del raggio delle spire4, cm 5,4 = R, si ottiene
 
-716
-0,
-=
-K
+716 0, = K
 
-T
-10
-44
-,2
-5
-$-$
-$\times$
-=
-H
-B
+T 10 44 ,2 5 $-$ $\times$ = H B
 
-f)
-Per fare una stima dell'incertezza della pendenza tracceremo le rette che, con pendenza massima e minima, si adattano ragionevolmente ai punti sperimentali (figura 8). Per questo bisogna tenere conto della dispersione dei punti rispetto alla retta di miglior adattamento, che nel nostro caso è in media inferiore al raggio dei punti disegnati. È anche necessario tenere in
+f) Per stimare l'incertezza della pendenza, tracceremo le rette che, con pendenza massima e minima, si adattano in modo ragionevole ai punti sperimentali (figura 8). A tal fine, bisogna tenere conto della dispersione dei punti rispetto alla retta di miglior adattamento, la quale, nel nostro caso, è in media inferiore al raggio dei punti disegnati. È inoltre necessario avere
+
+**Topic:** [[Magnetism]], [[Oscillations & Waves]], [[Circuits]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Error Propagation (metodo)|Error Propagation]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Error Propagation (competenza)|Error Propagation]]
+**Objects:** [[Coil (object)|Coil]], [[Magnet (object)|Magnet]], [[Battery (object)|Battery]], [[Resistor (object)|Resistor]], [[Galvanometer (object)|Galvanometer]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1X2x9EfLbZp0tBpAkRSzAj_vHIW09UVlD/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-3) Final layout and electrical connections (Figure 5).
-Try to place the mounting away from the iron elements of the table (legs,
-The French are not allowed to enter the territory of the Netherlands.
-* Place the compass in the central area of the coils. The compass marks,
-In equilibrium, the direction of the horizontal component of the field
-local magnetic,
-H
-B
-. Orient the coils so that their axis of
-symmetry matches this direction and the center of the compass is at
-the center of the coils.
-* Once the compass support position has been achieved and
-from the coils, attach the system to the cardboard and to the tape table
-adhesive to prevent further involuntary movements.
-The coils are fed by a pettac stack through a
-a power meter (variable resistance) which allows the voltage to be adjusted
-applied to the coils3.
-* Connect the battery and coils to the potentiometer with the cables
-supplied, following the diagram in Figure 6, where the points
-Black indicates the connection points with bananas.
-Attention: to achieve good electrical contact, the tongues
-The stack terminals must be inserted between the metal and the plastic
-the connectors (not inside the metal terminal, which is too wide).
+3) Final arrangement and electrical connections (Figure 5).
+* Make sure to position the assembly away from the table's iron components (legs,
+crossbars ...). * Place the compass in the central area of the coils. When in equilibrium, the compass indicates the direction of the horizontal component of the local magnetic field, H B . Orient the coils so that their axis of symmetry coincides with this direction and the center of the compass is at the center of the coils. * Once the compass holder and the coils are in the correct position, secure the assembly to the cardboard and to the table with adhesive tape to prevent any subsequent unintentional movement. * The coils are powered by a flat battery through a potentiometer (variable resistor) that allows the voltage applied to the coils3 to be adjusted. * Connect the battery and the coils to the potentiometer using the supplied cables, following the diagram in Figure 6, where the black dots indicate the connection points for banana plugs. * Attention: to achieve good electrical contact, the battery's terminal tabs must be inserted between the metal and the plastic of the connectors (not inside the metal terminal, which is too wide).
 
-3 As you can see, the potentiometer has a protective resistance mounted to prevent high currents which
-They'd quickly run out of battery.
-Fig. 4
-Fig. 5
-* Current I is measured with the polymer acting as an ampere, connected in series in the circuit.
-It uses the 200 mA scale.
-* Attention: to prevent battery depletion, keep the circuit open when not measuring.
-Before you start measuring, become familiar with the use of the potentiometer, the polymer and the chronometer.
-* Initially it will be measured with
-C
-B positive, i.e. in the same way as
-H
-B
-. Given that
-(3) and (5), this implies that the torsional oscillation period of the compass, T, must be decreasing with I (is
-I.e. at most I minor T). If the opposite happens in your system, reverse the direction of the current,
-exchanging the battery connections to the potentiometer.
-The above situation, according to our sign convention, corresponds to
-0
->
-I
-. If the ampere indicates
-a negative current, exchange the connection points in the polymer.
-* Subsequently measures will be taken with
-0
-<
-I
-, for which you'll have to reverse the direction of the current.
-If you find that T is not dependent on I, there is a problem with the assembly in your circuit:
-current is not circulating through the coils (check the connections), or it is doing it in opposite directions.
-* After the measurements have been made, leave your experimental assembly on the table as used
-to measure, as the correction equipment will evaluate it during the test. Finally, after delivering the
-The system is designed to be used for the purpose of the operation, dismantling the system and collecting its various components in the relevant boxes.
-Measures and questions.
+3 As you can see, the potentiometer has a protective resistor fitted to prevent high currents that would quickly drain the battery. Fig. 4 Fig. 5 * The current I is measured with the multimeter acting as an ammeter and connected in series in the circuit. Use the 200 mA range. * Attention: to prevent the battery from draining, keep the circuit open when you are not taking measurements. * Before starting to measure, familiarize yourself with how to operate the potentiometer, the multimeter, and the stopwatch. * Initially, measurements will be taken with C B positive, that is, in the same direction as H B . Taking (3) and (5) into account, this means that the torsional oscillation period of the compass, T, must decrease with I (that is, the greater I, the smaller T). If the opposite occurs in your setup, reverse the direction of the current by swapping the connections of the battery to the potentiometer. * According to our sign convention, the above situation corresponds to 0 > I . If the ammeter indicates a negative current, swap the connection points on the multimeter. * Subsequently, measurements will be taken with 0 < I; for this, you will have to reverse the direction of the current. * If you find that T hardly depends on I, there is an assembly problem in your circuit: either the current is not flowing through the coils (check the connections), or it is flowing in opposite directions. * After taking the measurements, leave your experimental setup on the table exactly as you used it for the measurements, since the marking team will assess it during the test. Finally, after submitting the exercise, dismantle the system and put its various components in the appropriate boxes. Measurements and questions.
 a)
-Measure the period T of small torsional oscillations of the compass around its orientation of
-balance for a minimum of 10 values of I, between
-0
-=
-I
- e
-mA
-200
-=
-I
-. Explain in detail your
-The measurement method and present the results in the table on the answer sheet. Table also
-The value of
-2
-/
-1 T, which you'll need later.
+Measure the period T of small torsional oscillations of the compass about its equilibrium orientation for a minimum of ten values of I, between 0 = I and mA 200 = I. Explain your measurement method in detail and present the results in the table on the answer sheet. Also tabulate the values of 2 / 1 T, which you will need later.
 b)
-Invert the direction of the current, and make several measurements of T between
-0
-=
-I
- e
-mA
-80
-$-$
-=
-I
-. Present the
-The results are shown in the table on the answer sheet.
+Reverse the direction of the current, and take several measurements of T between 0 = I and mA 80 $-$ = I. Present the results in the table on the answer sheet.
 c)
-Graphically represent all points on a millimeter paper (
-)
-)
-/
-1
-,
-(
-,
-2
-T
-I
-y
-x
-=
-.
+Graphically represent all the points ( ) ) / 1 , ( , 2 T I and x = on graph paper.
 d)
-Determine the slope, p, and the order at the origin,
-0
-and, of course, the straight line that best fits these points.
+Determine the slope, p, and the y-intercept, 0 y, of the line that best fits these points.
 e)
-Subtract the values of the constant K from the Helmholtz coils and the local magnetic field
-H
-B
-.
-f)
-Make a reasonable estimate of the uncertainty p
-$\Delta$ of the slope obtained in paragraph (d).
-g)
-Taking into account the above and the uncertainty of the constant $\alpha$ given in (4), make an estimate of the
-Uncertainty K
-$\Delta$
-of the coil constant obtained in e).
-h)
-In paragraph (b) T has measured up to
-mA
-80
-$-$
-=
-I
-. If you have tried to continue increasing the current in
-In this negative sense, you've noticed that at first the compass oscillates very slowly, which for a
-High enough current to "lose direction", i.e. rotate or oscillate in one direction
-Stack
-A
-I'm protecting you.
-Other, not further worked than cutting
-Power meter
-Fig. 6
-Other, of a kind used for the manufacture of goods
-I
-The compass is oriented in the opposite direction to the initial. Could you please?
-explain this behavior? Having regard to its findings in paragraph (e),
-current 0
-I'm theoretically expecting the directional inversion of the compass? Measure experimentally
-0I y
-Check if they match roughly.
-Solution
+Derive the values of the constant K for the Helmholtz coils and of the local magnetic field H B . f) Make a reasoned estimate of the uncertainty p $\Delta$ of the slope obtained in part d). g) Taking the above and the uncertainty of the constant $\alpha$ given in (4) into account, estimate the uncertainty K $\Delta$ of the coil constant obtained in part e). h) In part b), you measured T up to mA 80 $-$ = I . If you have tried continuing to increase the current in this negative direction, you will have observed that at first the compass oscillates very slowly, that for a sufficiently high current it "loses its way"—that is, it spins or oscillates around a different coil I direction—and that, for higher currents, the compass orients itself in the opposite direction to the initial one. Pila A R protec. Ammeter Potentiometer Fig. 6 Could you explain this behavior? Taking your results from part e) into account, from what current 0 I is the reversal of the compass direction theoretically expected? Measure 0I experimentally and check whether they agree approximately. Solution
 a)
-The period of oscillation can be measured with good accuracy by timing the time of, for example,
-Ten complete oscillations of the compass, after giving it a small torsional impulse. The uncertainty of
-This measurement can be estimated at 0,1 s, so that the uncertainty of the period T is of the order of 0,01 s.
-This uncertainty can be reduced by increasing the number of measurement oscillations or by performing
-The average of the two measures is the average.
+The period of oscillation can be measured with good accuracy by timing, for example, ten complete oscillations of the compass after giving it a small torsional impulse. The uncertainty of this measurement can be estimated at 0.1 s, so that the uncertainty of the period T is on the order of 0.01 s. This uncertainty can be reduced by increasing the number of oscillations in the measurement or by carrying out several measurements and averaging them.
 
-The following table summarizes the values of T and
-2
-1 T
-/
-, which will be needed later, measured at
-approximately regular intervals of 20 mA between
-mA
-80
-$-$
-=
-I
- e
-mA
-200
-=
-I
-. The values
-The average of four measures of ten oscillations are presented.
+The following table lists the values of T and 2 1 T /, which will be needed later; these values were measured at approximately regular intervals of 20 mA between mA 80 $-$ = I and mA 200 = I . The values presented are the average of four measurements of ten oscillations each.
 
-I (mA)
--80,5 -59,8 -40,1 -20,4
-0,0
-20,1
-40,1
-60,2
-80,2 100,1 120,2 138,8 160,3 180,3 197,4
-T (s)
-1,703 1,415 1,238 1,107 1,025 0,945 0,887 0,822 0,785 0,750 0,722 0,690 0,666 0,644 0,625
-1/T 2 (s-2) 0,345 0,499 0,653 0,816 0,952 1,120 1,271 1,480 1,623 1,778 1,918 2,100 2,255 2,411 2,560
+I (mA) -80.5 -59.8 -40.1 -20.4 0.0 20.1 40.1 60.2 80.2 100.1 120.2 138.8 160.3 180.3 197.4 T (s) 1.703 1.415 1.238 1.107 1.025 0.945 0.887 0.822 0.785 0.750 0.722 0.690 0.666 0.644 0.625 1/T 2 (s-2) 0.345 0.499 0.653 0.816 0.952 1.120 1.271 1.480 1.623 1.778 1.918 2.100 2.255 2.411 2.560
 
 b)
-The measures with negative intensities have already been presented in the table above.
+Measures with negative intensities have already been presented in the previous table.
 c)
-The graph below is shown in Figure 7 as the graph requested, with the appearance it would have on paper.
-It's a millimeter.
-0,0
-0,5
-2,0
-1,0
-1,5
--0,10
-0,05
-0,10
-0,15
-0,20
-(
-)
-2
-2
-$-$
-$-$
-s
-T
-2,5
-0,0
- I (A)
--0,05
-A
-B
-Fig. 7
+Next, Figure 7 presents the requested graph, showing what it would look like if drawn on graph paper. 0.0 0.5 2.0 1.0 1.5 -0.10 0.05 0.10 0.15 0.20 ( ) 2 2 $-$ $-$ s T 2.5 0.0 I (A) -0.05 A B Fig. 7
 d)
-The graph above also shows the straight line that best fits the experimental points. La
-slope, p, and the ordered at origin,
-0
-and , of this straight line , can be determined from the coordinates
-of two points of that straight line. To improve the accuracy of the result it is interesting to take two points away,
-For example, points A and B shown in the graph, chosen near the ends of the straight line and
-The coordinates of the two coordinates are the same as those of the other coordinates.
+In the previous graph, the straight line that best fits the experimental points has also been plotted. The slope, p, and the y-intercept, 0 y, of this line can be determined from the coordinates of two points on the line. To improve the accuracy of the result, it is advisable to choose two widely separated points—for example, points A and B indicated in the graph—selected near the ends of the line and coinciding with grid intersections to facilitate the precise reading of their coordinates.
 
-(
-) (
-)
-2
-s
-075
-,0
-;
-A
-1125
-,0
-;
-$-$
-=
-A
-A y
-x
+( ) ( ) 2 s 075 ,0 ; A 1125 ,0 ; $-$ = A A y x
 
-(
-) (
-)
-2
-s
-675
-,2
-;
-A
-2125
-,0
-;
-=
-B
-B y
-x
+( ) ( ) 2 s 675 ,2 ; A 2125 ,0 ; = B B y x
 
-A
-B
-A
-B
-x
-x
-y
-y
-p
-$-$
-$-$
-=
- $\Rightarrow$
-1
--2A
-s
-00
-,8
-$-$
-=
-p
+A B A B x x y y p $-$ $-$ = $\Rightarrow$ 1 -2A s 00 ,8 $-$ = p
 
-The order at the origin of the line can be deduced from the coordinates of one of the auxiliary points (or
-can also be read directly on the graphic)
+The y-intercept of the line can be deduced from the coordinates of one of the auxiliary points (or can also be read directly from the graph).
 
-0
-y
-px
-y
-A
-A
-+
-=
- $\Rightarrow$
-A
-A
-px
-y
-y
-$-$
-=
-0
- $\Rightarrow$
--2
-0
-s
-975
-,0
-=
-y
+0 y px y A A + = $\Rightarrow$ A A px y y $-$ = 0 $\Rightarrow$ -2 0 s 975 ,0 = y
 
-Note: an analytical adjustment by the minimum square method leads to a very similar result:
+Note: an analytical adjustment using the least squares method yields a very similar result:
 
-1
--2A
-s
-001
-,8
-$-$
-=
-p
+1 -2A s 001 ,8 $-$ = p
 
--2
-0
-s
-9736
-,0
-=
-y
+-2 0 s 9736 ,0 = y
 
 e)
-In accordance with the words (3) and (5) of the statement, it is expected that the dependence on the
-2
-1 T
-/
-with I sea
-Linear, with slope and ordered at the origin
+According to expressions (3) and (5) in the statement, the dependence of 2 1 T / on I is expected to be linear, with slope and y-intercept.
 
-R
-N
-K
-p
-2
-0
-$\mu$
-$\alpha$
-=
- $\Rightarrow$
-N
-pR
-K
-$\alpha$
-$\mu0$
-2
-=
+R N K p 2 0 $\mu$ $\alpha$ = $\Rightarrow$ N pR K $\alpha$ $\mu0$ 2 =
 
-H
-B
-y
-$\alpha$
-=
-0
- $\Rightarrow$
-$\alpha$
-0
-y
-BH =
+H B y $\alpha$ = 0 $\Rightarrow$ $\alpha$ 0 y BH =
 
-With the statement data and the radius of the spirals4,
-cm
-5,4
-=
-R
-, you get
+Using the data given in the statement and the value of the coil radius4, cm 5.4 = R, one obtains
 
-716
-0,
-=
-K
+716 0, = K
 
-T
-10
-44
-,2
-5
-$-$
-$\times$
-=
-H
-B
+T 10 44 ,2 5 $-$ $\times$ = H B
 
-f)
-To make an estimate of the slope uncertainty we're going to plot the straight lines that, with
-The maximum and minimum slopes are reasonably adjusted to the experimental points (Figure 8). For that
-We have to take into account the dispersion of points relative to the best fit line, which is our case.
-is on average less than the radius of the points drawn. It is also necessary to have in
+f) To estimate the uncertainty of the slope, we will plot the straight lines that, with the maximum and minimum slopes, fit the experimental points reasonably well (Figure 8). To do this, we must take into account the scatter of the points relative to the best-fit line; in our case, this scatter is on average less than the radius of the plotted points. It is also necessary to have
 
 **Topic:** [[Magnetism]], [[Oscillations & Waves]], [[Circuits]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Error Propagation (metodo)|Error Propagation]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]

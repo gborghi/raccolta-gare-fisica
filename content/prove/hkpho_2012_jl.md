@@ -51,6 +51,7 @@ Come mostrato nella figura. Uno, un ragazzo è in autobus. L'autobus si muove co
 > ![[HKPhO_2012_JL_p4_f1.png]]
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1gQkQt9K58A-5_1FoF22Q1NwPP7ePVK45/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/23a92326f7143209420cdbd117922508.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Vector Decomposition (metodo)|Vector Decomposition]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -93,6 +94,7 @@ Un'apparecchiatura per pallone da tennis è installata sull'autobus a Fig. 1. Pr
 - **(E)** curve leggermente inclinate verso l'indietro del bus
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1gQkQt9K58A-5_1FoF22Q1NwPP7ePVK45/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/23a92326f7143209420cdbd117922508.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Vector Decomposition (metodo)|Vector Decomposition]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -135,6 +137,7 @@ Un uomo siede sul retro di una canoa in acqua ferma. Poi si sposta verso la part
 - **(E)** verso l'indietro della sua posizione originale e non si muove
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1gQkQt9K58A-5_1FoF22Q1NwPP7ePVK45/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/23a92326f7143209420cdbd117922508.pdf)
 
 **Topic:** [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]]
@@ -177,6 +180,7 @@ Una barca sta per attraversare un fiume per la riva opposta. L'acqua del fiume s
 - **(E)** $90^\circ$
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1gQkQt9K58A-5_1FoF22Q1NwPP7ePVK45/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/23a92326f7143209420cdbd117922508.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Vector Decomposition (metodo)|Vector Decomposition]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -219,6 +223,7 @@ In uno spettacolo di talenti, un malaio malaio 4 palle contemporaneamente, come 
 - **(E)** $17.6\ \mathrm{m/s}$
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1gQkQt9K58A-5_1FoF22Q1NwPP7ePVK45/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/23a92326f7143209420cdbd117922508.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -227,7 +232,7 @@ In uno spettacolo di talenti, un malaio malaio 4 palle contemporaneamente, come 
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="HKPhO 2012 — Junior — Quesito 6" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/2,multidisciplina/mono,object/spring,object/block"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="HKPhO 2012 — Junior — Quesito 6" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/2,multidisciplina/mono,object/spring,object/block,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -267,6 +272,7 @@ Come mostrato nella figura. 3, il sistema di molla di blocco è in equilibrio a 
 > ![[HKPhO_2012_JL_p5_f3.png]]
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1gQkQt9K58A-5_1FoF22Q1NwPP7ePVK45/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/23a92326f7143209420cdbd117922508.pdf)
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Hooke's Law (metodo)|Hooke's Law]]
@@ -315,6 +321,7 @@ Come mostrato nella figura. 3, il sistema di molla di blocco è in equilibrio a 
 > ![[HKPhO_2012_JL_p6_f4.png]]
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1gQkQt9K58A-5_1FoF22Q1NwPP7ePVK45/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/23a92326f7143209420cdbd117922508.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -351,7 +358,7 @@ Come mostrato nella figura. 3, il sistema di molla di blocco è in equilibrio a 
 
 <div class="qlang-split" data-lang="it"></div>
 
-*Come mostrato nella Fig. 5, un treno di lunghezza $L = 500\ \mathrm{m}$ si muove per inerzia attraverso la sezione orizzontale di una ferrovia. Tuttavia, il treno incontra una piccola collina che si inclina lentamente. Con quale velocità minima $v$ il treno può attraversare la collina? La base della collina ha una lunghezza $\ell = 100\ \mathrm{m}$, le lunghezze dei versanti sono $\ell_1 = 80\ \mathrm{m}$ e $\ell_2 = 60\ \mathrm{m}$. I versanti della collina possono essere considerati linee rette e la piccola sezione di arrotondamento in cima alla collina può essere trascurata. - Non rompere.
+\*As shown in Fig. 5, un treno di lunghezza $L = 500\ \mathrm{m}$ si muove per inerzia attraverso la sezione orizzontale di una ferrovia. Tuttavia, il treno incontra una piccola collina che inclina lentamente. With what minimum speed $v$ can the train cross the hill? La base della collina ha una lunghezza $\ell = 100\ \mathrm{m}$, le lunghezze delle pendici sono $\ell_1 = 80\ \mathrm{m}$ e $\ell_2 = 60\ \mathrm{m}$. Le pendici della collina possono essere considerate linee rette e la piccola sezione di arrotondamento in cima alla collina può essere ignorata. - Non fare frattura.
 
 - **(A)** $9.6\ \mathrm{m/s}$
 - **(B)** $11.5\ \mathrm{m/s}$
@@ -363,6 +370,7 @@ Come mostrato nella figura. 3, il sistema di molla di blocco è in equilibrio a 
 > ![[HKPhO_2012_JL_p6_f5.png]]
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1gQkQt9K58A-5_1FoF22Q1NwPP7ePVK45/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/23a92326f7143209420cdbd117922508.pdf)
 
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -405,6 +413,7 @@ Si dà che la massa della Terra è $a$ volte quella della Luna, e il raggio dell
 - **(E)** $\dfrac{b}{\sqrt{a}}\,T$
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1gQkQt9K58A-5_1FoF22Q1NwPP7ePVK45/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/23a92326f7143209420cdbd117922508.pdf)
 
 **Topic:** [[Gravitation]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
@@ -451,6 +460,7 @@ Esistono alcuni sistemi stellari tripli nell'universo. Sono più lontane dalle a
 *(Fina delle domande di scelta multipla.) *
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1gQkQt9K58A-5_1FoF22Q1NwPP7ePVK45/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/23a92326f7143209420cdbd117922508.pdf)
 
 **Topic:** [[Gravitation]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Symmetry Argument (metodo)|Symmetry Argument]]
@@ -459,7 +469,7 @@ Esistono alcuni sistemi stellari tripli nell'universo. Sono più lontane dalle a
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="HKPhO 2012 — Junior — Quesito 11" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/conservation-of-momentum,argomento/meccanica,difficolta/2,multidisciplina/mono"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="HKPhO 2012 — Junior — Quesito 11" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/conservation-of-momentum,argomento/meccanica,difficolta/2,multidisciplina/mono,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -539,7 +549,7 @@ b) Trova la distanza massima $OA$.
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="HKPhO 2012 — Junior — Quesito 13" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/conservation-of-momentum,argomento/meccanica,difficolta/2,multidisciplina/mono,object/block"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="HKPhO 2012 — Junior — Quesito 13" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/conservation-of-momentum,argomento/meccanica,difficolta/2,multidisciplina/mono,object/block,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -613,7 +623,7 @@ When the satellite moves to the rear part of the earth (Fig. 9b), the light sour
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Q4\* (10 punti).** I satelliti geosincroni hanno lo stesso periodo $T$ della rotazione terrestre. Si trovano a un'altezza tale sopra la superficie terrestre $h$ che rimangono sempre sopra lo stesso punto. Supponiamo un satellite solare geosincrono, come mostrato nella figura 9a; esso invia un segnale radio direttamente ai ricevitori sulla Terra.
+**Q4\* (10 punti).** I satelliti geosincroni hanno lo stesso periodo $T$ della rotazione terrestre. They are at such a height above the earth's surface $h$ that they remain always above the same spot. Supponiamo un satellite solare geosincrono, come mostrato nella figura. 9a, invia un segnale radio direttamente ai ricevitori sulla Terra.
 
 Quando il satellite si sposta verso la parte posteriore della terra (Fig. 9b), la fonte luminosa è completamente bloccata dalla Terra nella regione ombra (comunemente conosciuta come umbra). La lunghezza dell'ombra è di solito $n$ volte ($n \approx 200$) del raggio della Terra $R_E$.
 
@@ -692,7 +702,7 @@ d) Calcolare la riduzione frazionaria dell'energia cinetica della sonda spaziale
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="HKPhO 2012 — Junior — Quesito 16" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/2,multidisciplina/mono,object/pendulum,object/block"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="HKPhO 2012 — Junior — Quesito 16" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/2,multidisciplina/mono,object/pendulum,object/block,topic/oscillations-e-waves,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 

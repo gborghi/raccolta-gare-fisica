@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="USAPhO 2021 — Quesito 1" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,object/block,object/spring"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="USAPhO 2021 — Quesito 1" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,object/block,object/spring,topic/newtonian-mechanics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -49,7 +49,7 @@ e. After the box stops, how long will it stay at rest before starting to move ag
 
 **Domanda A1  Pudding per il toffee**
 
-Una scatola di massa $m$ è in riposo su un pavimento orizzontale. I coefficienti di attrito statico e cinetico tra la scatola e il pavimento sono rispettivamente $\mu_0$ e $\mu$ (meno di $\mu_0$). Una estremità di una molla con costante molla $k$ è fissata sul lato destro della scatola e la molla è inizialmente tenuta nella sua lunghezza a riposo. L'altra estremità della molla viene tirata orizzontalmente a destra con velocità costante $v_0$. Di conseguenza, la scatola si muoverà in attacchi e inizia. Supponiamo che la scatola non si inclinasse.
+Una scatola di massa $m$ è in riposo su un pavimento orizzontale. I coefficienti di attrito statico e cinetico tra la scatola e il pavimento sono rispettivamente $\mu_0$ e $\mu$ (meno di $\mu_0$). Una estremità di una molla con costante molla $k$ è fissata sul lato destro della scatola e la molla è inizialmente tenuta nella sua lunghezza rilassata. L'altra estremità della molla viene tirata orizzontalmente a destra con velocità costante $v_0$. Di conseguenza, la scatola si muoverà in attacchi e inizia. Supponiamo che la scatola non si inclinasse.
 
 a. Calcolare la distanza $s$ che la molla si estende oltre la sua lunghezza di riposo quando la scatola sta per iniziare a muoversi.
 
@@ -70,10 +70,11 @@ e. Dopo che la scatola si ferma, per quanto tempo rimarrà in riposo prima di in
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/13HfiR8dQdZqfRJRX7bF7PVbrIYeN2FIL/view)
+**Risposta:** **a) s = µ₀mg/k · b) a = (k/m)(s + v₀t − x) − µg · c) t₀ = (2π − 2α)/ω, con α = arctg((1 − r)sω/v₀) · d) r ≥ ½(1 + (v₀/(sω))²) · e) 2(1 − r)s/v₀**
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="USAPhO 2021 — Quesito 2" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,object/particle-beam"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="USAPhO 2021 — Quesito 2" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,object/particle-beam,topic/special-relativity,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -118,33 +119,33 @@ d. Suppose Alice is carrying a radio transmitter set to frequency $f$. To what f
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Domanda A2  Lampada**
+**Domanda A2 — Torcia elettrica**
 
-Alice la scienziata folle, viaggiando nella sua macchina volante ad un'altezza $h$ sopra il suolo, spara un raggio di muoni al suolo. Bob, osservando da terra a distanza $R \gg h$ dalla macchina di Alice, decide di verificare alcuni fatti sulla special relatività. Supponiamo che i muoni viaggiino molto vicino alla velocità della luce nel quadro di Alice.
+Alice la Scienziata Pazza, viaggiando nella sua auto volante a un'altezza di $h$ sopra il suolo, spara un fascio di muoni verso il suolo. Bob, osservando dal suolo a una distanza di $R \gg h$ dall'auto di Alice, decide di verificare alcuni fatti riguardanti la relatività speciale. Si assuma che, nel sistema di riferimento di Alice, i muoni si muovano a una velocità estremamente prossima a quella della luce.
 
-a. Alice's car flies at horizontal speed $v = \beta c$. Alice spara il suo raggio di muone dritto in basso, nella sua cornice di riferimento. Esprimere le risposte in termini di $\beta$, $h$, $R$ e costanti fondamentali.
+a. L'auto di Alice vola con una velocità orizzontale di $v = \beta c$. Alice spara il suo fascio di muoni verticalmente verso il basso, nel suo sistema di riferimento. Esprimi le tue risposte in termini di $\beta$, $h$, $R$ e delle costanti fondamentali.
 
-   i. Qual è la velocità orizzontale dei muoni nel quadro di riferimento di Bob?
+i. Qual è la velocità orizzontale dei muoni nel sistema di riferimento di Bob?
 
-   ii. Qual è la velocità verticale dei muoni nel quadro di riferimento di Bob?
+ii. Qual è la velocità verticale dei muoni nel sistema di riferimento di Bob?
 
-iii. Quanto tempo ci vuole per raggiungere il terreno nella cornice di riferimento di Bob?
+iii. Quanto tempo impiegano i muoni a raggiungere il suolo nel sistema di riferimento di Bob?
 
-La velocità di Alice $v$ è diretta da un angolo $\theta$ lontano da Bob. Per il resto del problema, è inoltre possibile esprimere le risposte in termini di $\theta$.
+La velocità di Alice, $v$, è diretta con un angolo di $\theta$ rispetto a Bob. Per il resto del problema, puoi inoltre esprimere le tue risposte in termini di $\theta$.
 
-b. Nel quadro di riferimento di Bob, quanto tempo c'è tra quando vede Alice sparare il fascio per la prima volta, e quando vede il fascio colpire il terreno per la prima volta? (Signore: ricordati di spiegare il tempo di viaggio della luce agli occhi di Bob.)
+b. Nel sistema di riferimento di Bob, quanto tempo intercorre tra il momento in cui Bob vede Alice sparare per la prima volta il raggio e il momento in cui Bob vede il raggio colpire per la prima volta il suolo? (Suggerimento: ricorda di tenere conto del tempo di percorrenza della luce fino agli occhi di Bob.)
 
-c. In questa parte, supponiamo che $\beta = 1/2$. Esiste un valore di $\theta$ in modo che il tempo necessario per colpire il terreno nel quadro di Alice sia uguale al tempo impiegato secondo gli occhi di Bob, nel quadro di Bob? In tal caso, trovare il valore di $\theta$ in gradi. Se no, spiegate brevemente perché no.
+c. In questa parte, si supponga che $\beta = 1/2$. Esiste un valore di $\theta$ tale che il tempo impiegato dai muoni per colpire il suolo nel sistema di riferimento di Alice sia uguale al tempo misurato secondo la prospettiva di Bob, nel sistema di riferimento di Bob? In caso affermativo, si determini il valore di $\theta$ in gradi. In caso negativo, si spieghi brevemente perché no.
 
-d. Supponiamo che Alice porti un trasmettitore radio impostato su frequenza $f$. A che frequenza Bob avrebbe dovuto impostare il suo ricevitore radio per ricevere la trasmissione di Alice?
+d. Supponiamo che Alice stia trasportando un trasmettitore radio impostato sulla frequenza $f$. A quale frequenza Bob dovrebbe impostare il proprio ricevitore radio per ricevere la trasmissione di Alice?
 
 <!--fig:start-->
 ![[_attachments/2021_USAPhO/2021_USAPhO_p3_f1.png]]
-*Vista laterale di Alice e Bob con fascio di muone*
+*Vista di profilo di Alice e Bob con il fascio di muoni*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2021_USAPhO/2021_USAPhO_p3_f2.png]]
-*Angolo di velocità di Alice theta top view*
+*Alice angolo di velocità theta vista in pianta*
 <!--fig:end-->
 
 **Topic:** [[Special Relativity]], [[Newtonian Mechanics]]
@@ -152,10 +153,11 @@ d. Supponiamo che Alice porti un trasmettitore radio impostato su frequenza $f$.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Particle Beam (object)|Particle Beam]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/13HfiR8dQdZqfRJRX7bF7PVbrIYeN2FIL/view)
+**Risposta:** **a) i) βc · ii) c√(1 − β²) · iii) Δt = h/(c√(1 − β²)) · b) (h/c)(1 + β cos θ)/√(1 − β²) · c) sì: cos θ = √(β⁻² − 1) − β⁻¹, θ ≈ 105.5° · d) f′ = f√(1 − β²)/(1 + β cos θ)**
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="USAPhO 2021 — Quesito 3" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,object/electron,object/sphere"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="USAPhO 2021 — Quesito 3" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,object/electron,object/sphere,topic/electrostatics,topic/magnetism,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -191,35 +193,36 @@ In parts (a) and (b), you can also give your answers up to a dimensionless multi
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Domanda A3  Electroneering**
+**Domanda A3 — Electroneering**
 
-Un elettrone è una particella con carica $-q$, massa $m$ e momento magnetico $\mu$. In questo problema esploreremo se un modello classico coerente con queste proprietà può anche spiegare l'energia di riposo $E_0 = mc^2$ dell'elettrone.
+Un elettrone è una particella con carica $-q$, massa $m$ e momento magnetico $\mu$. In questo problema esploreremo se un modello classico compatibile con queste proprietà possa anche spiegare l'energia a riposo $E_0 = mc^2$ dell'elettrone.
 
-Descriviamo l'elettrone come una sottile guscio sferico con carica e raggio uniformemente distribuiti $R$. Ricordiamo che il momento magnetico di un circuito chiuso di corrente piano è sempre uguale al prodotto della corrente e all'area del circuito. Per l'elettrone, un momento magnetico può essere creato facendo ruotare la sfera attorno ad un asse che attraversa il suo centro.
+Descriviamo l'elettrone come una sottile guscio sferico con carica distribuita uniformemente e raggio $R$. Ricordiamo che il momento magnetico di un circuito chiuso planare percorso da corrente è sempre uguale al prodotto della corrente per l'area del circuito. Nel caso dell'elettrone, si può generare un momento magnetico facendo ruotare la sfera attorno a un asse che passa per il suo centro.
 
-a. Se nessun punto sulla superficie della sfera può viaggiare più velocemente della velocità della luce (nel quadro del centro di massa della sfera), qual è il momento magnetico massimo che la sfera può avere? Potete usare l' integrale:
+a. Se nessun punto sulla superficie della sfera può muoversi più velocemente della velocità della luce (nel sistema di riferimento del centro di massa della sfera), qual è il momento magnetico massimo che la sfera può avere? Puoi utilizzare l'integrale:
 $$\int_0^\pi \sin^3\theta\, d\theta = \frac{4}{3}.$$
 
-b. Il momento magnetico dell'elettrone è noto per essere $\mu = q\hbar/2m$, dove $\hbar$ è la costante di Planck ridotta. In questo modello, qual è il raggio minimo possibile dell'elettrone? Esprimi la tua risposta in termini di $m$ e costanti fondamentali.
+b. Si sa che il momento magnetico dell'elettrone è $\mu = q\hbar/2m$, dove $\hbar$ è la costante di Planck ridotta. In questo modello, qual è il raggio minimo possibile dell'elettrone? Esprimi la risposta in termini di $m$ e delle costanti fondamentali.
 
-c. Supponendo che il raggio sia il valore che hai trovato nella parte (b), quanta energia è immagazzinata nel campo elettrico dell'elettrone? Esprimere la risposta in termini di $E_0 = mc^2$ e della costante struttura fine,
+c. Supponendo che il raggio sia il valore trovato nella parte (b), quanta energia è immagazzinata nel campo elettrico dell'elettrone? Esprimi la risposta in termini di $E_0 = mc^2$ e della costante di struttura fine,
 $$\alpha = \frac{q^2}{4\pi\varepsilon_0 \hbar c} \approx \frac{1}{137}.$$
 
-d. Calcolare approssimativamente l'energia totale immagazzinata nel campo magnetico dell'elettrone, in termini di $E_0$ e $\alpha$. (Signore: un modo per farlo è supporre che il campo magnetico abbia una grandezza costante all'interno della sfera e sia trascurabile al di fuori di essa, quindi stimare il campo all'interno della sfera.)
+d. Stimare approssimativamente l'energia totale immagazzinata nel campo magnetico dell'elettrone, in termini di $E_0$ e $\alpha$. (Suggerimento: un modo per farlo è supporre che il campo magnetico abbia un'intensità approssimativamente costante all'interno della sfera e sia trascurabile all'esterno di essa, per poi stimare il campo all'interno della sfera.)
 
-e. Come si confronta la stima dell'energia totale dei campi elettrici e magnetici con $E_0$?
+e. In che modo la tua stima dell'energia totale nei campi elettrico e magnetico si confronta con $E_0$?
 
-Nella parte (a) e (b) è possibile fornire anche le risposte fino a una costante moltiplicativa senza dimensioni per il credito parziale.
+Nelle parti (a) e (b), puoi anche fornire le tue risposte a meno di una costante moltiplicativa adimensionale, per ottenere un punteggio parziale.
 
 **Topic:** [[Electrostatics]], [[Magnetism]], [[Modern-Quantum Physics]]
 **Metodi:** [[Calculus-Integration (metodo)|Calculus-Integration]], [[Electric Potential Method (metodo)|Electric Potential Method]], [[Symmetry Argument (metodo)|Symmetry Argument]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Electron (object)|Electron]], [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/13HfiR8dQdZqfRJRX7bF7PVbrIYeN2FIL/view)
+**Risposta:** **a) µ = qcR/3 · b) R = (3/2)ħ/(mc) · c) U_E = q²/(8πε₀R) = αE₀/3 · d) U_B ∼ αE₀ · e) entrambe sono minori di E₀ di un fattore α ≪ 1: il modello classico non spiega l'energia a riposo**
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="USAPhO 2021 — Quesito 4" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,object/disk"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="USAPhO 2021 — Quesito 4" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,object/disk,topic/rotational-dynamics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -242,21 +245,7 @@ Through what net angle does the disk rotate?
 *Ant path on rotating disk, part a*
 <!--fig:end-->
 <!--fig:start-->
-
-
-<figure class="tikz-fig">
-<!-- This file was generated by dvisvgm 3.2.2 -->
-<svg version='1.1' xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='113.7852pt' height='119.4532pt' viewBox='-68.01565 -68.01567 113.7852 119.4532'>
-<g id='page1'>
-<path d='M45.5703-5.453125C45.5703-36.76562 20.1875-62.14842-11.121094-62.14842C-42.4336-62.14842-67.8164-36.76562-67.8164-5.453125C-67.8164 25.85938-42.4336 51.23828-11.121094 51.23828C20.1875 51.23828 45.5703 25.85938 45.5703-5.453125Z' fill='#ececec'/>
-<path d='M45.5703-5.453125C45.5703-36.76562 20.1875-62.14842-11.121094-62.14842C-42.4336-62.14842-67.8164-36.76562-67.8164-5.453125C-67.8164 25.85938-42.4336 51.23828-11.121094 51.23828C20.1875 51.23828 45.5703 25.85938 45.5703-5.453125Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-25.2969-53.64452C-25.2969-61.47262-18.94922-67.81642-11.121094-67.81642C-3.29688-67.81642 3.0508-61.47262 3.0508-53.64452' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-8.92969-5.453125C-8.92969-6.66406-9.91406-7.64453-11.121094-7.64453C-12.33203-7.64453-13.31641-6.66406-13.31641-5.453125S-12.33203-3.26172-11.121094-3.26172C-9.91406-3.26172-8.92969-4.24219-8.92969-5.453125Z'/>
-</g>
-</svg>
-</figure>
-
-
+![[_attachments/2021_USAPhO/2021_USAPhO_p5_f4.png]]
 *Ant circular path on disk, part b*
 <!--fig:end-->
 
@@ -270,39 +259,25 @@ Through what net angle does the disk rotate?
 
 <div class="qlang-split" data-lang="it"></div>
 
-La domanda B1  Disco Jockey
+**Domanda B1 — Disc Jockey**
 
-Un disco di densità di massa uniforme, massa $M$ e raggio $R$ si trova a riposo su un pavimento senza attrito. Il disco è attaccato al pavimento da un pivot senza attrito al suo centro, che mantiene il centro del disco in posizione, ma consente al disco di ruotare liberamente. Una formica di massa $m \ll M$ è inizialmente al bordo del disco; è possibile dare le risposte all'ordine di punta in $m/M$.
+Un disco a densità di massa uniforme, di massa $M$ e raggio $R$, è in quiete su un pavimento privo di attrito. Il disco è collegato al pavimento tramite un perno privo di attrito situato nel suo centro; tale perno mantiene fermo il centro del disco ma consente al disco di ruotare liberamente. Una formica di massa $m \ll M$ si trova inizialmente sul bordo del disco; potete fornire le vostre risposte al primo ordine in $m/M$.
 
-a. La formica cammina con un spostamento angolare $\theta$ lungo il bordo del disco. Poi si muove radicalmente verso l'interno per una distanza $h \ll R$, tangenzialmente attraverso un spostamento angolare $-\theta$, quindi di nuovo al suo punto di partenza sul disco. Supponiamo che la formica cammini a velocità costante $v$.
+a. La formica percorre uno spostamento angolare $\theta$ lungo il bordo del disco. Poi si sposta radialmente verso l'interno di una distanza $h \ll R$, percorre tangenzialmente uno spostamento angolare $-\theta$, quindi torna al punto di partenza sul disco. Si assuma che la formica si muova con velocità costante $v$.
 
-Attraverso quale angolo netto il disco ruota durante tutto questo processo, fino all'ordine di guida in $h/R$?
+Con quale angolo netto il disco ruota durante tutto questo processo, al termine principale in $h/R$?
 
-b. Supponiamo che la formica cammini a velocità $v$ lungo un cerchio di raggio $r$, tangente al suo punto di partenza.
+b. Ora supponiamo che la formica cammini con velocità $v$ lungo una circonferenza di raggio $r$, tangente al suo punto di partenza.
 
-Attraverso quale angolo della rete ruota il disco?
+Attraverso quale angolo netto ruota il disco?
 
 <!--fig:start-->
 ![[_attachments/2021_USAPhO/2021_USAPhO_p5_f3.png]]
-*Coscolatore di formiche su disco rotante, parte a*
+*Percorso delle formiche su disco rotante, parte a*
 <!--fig:end-->
 <!--fig:start-->
-
-
-<figure class="tikz-fig">
-<!-- This file was generated by dvisvgm 3.2.2 -->
-<svg version='1.1' xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='113.7852pt' height='119.4532pt' viewBox='-68.01565 -68.01567 113.7852 119.4532'>
-<g id='page1'>
-<path d='M45.5703-5.453125C45.5703-36.76562 20.1875-62.14842-11.121094-62.14842C-42.4336-62.14842-67.8164-36.76562-67.8164-5.453125C-67.8164 25.85938-42.4336 51.23828-11.121094 51.23828C20.1875 51.23828 45.5703 25.85938 45.5703-5.453125Z' fill='#ececec'/>
-<path d='M45.5703-5.453125C45.5703-36.76562 20.1875-62.14842-11.121094-62.14842C-42.4336-62.14842-67.8164-36.76562-67.8164-5.453125C-67.8164 25.85938-42.4336 51.23828-11.121094 51.23828C20.1875 51.23828 45.5703 25.85938 45.5703-5.453125Z' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-25.2969-53.64452C-25.2969-61.47262-18.94922-67.81642-11.121094-67.81642C-3.29688-67.81642 3.0508-61.47262 3.0508-53.64452' stroke='#000' fill='none' stroke-width='.3985' stroke-miterlimit='10'/>
-<path d='M-8.92969-5.453125C-8.92969-6.66406-9.91406-7.64453-11.121094-7.64453C-12.33203-7.64453-13.31641-6.66406-13.31641-5.453125S-12.33203-3.26172-11.121094-3.26172C-9.91406-3.26172-8.92969-4.24219-8.92969-5.453125Z'/>
-</g>
-</svg>
-</figure>
-
-
-*Corrente circolare di formica sul disco, parte b*
+![[_attachments/2021_USAPhO/2021_USAPhO_p5_f4.png]]
+*Percorso circolare antiorario sul disco, parte b*
 <!--fig:end-->
 
 **Topic:** [[Rotational Dynamics]], [[Newtonian Mechanics]]
@@ -310,10 +285,11 @@ Attraverso quale angolo della rete ruota il disco?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Disk (object)|Disk]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/13HfiR8dQdZqfRJRX7bF7PVbrIYeN2FIL/view)
+**Risposta:** **a) rotazione netta ≈ 4mhθ/(MR) (segno convenzionale) · b) φ = 4mπr²/(MR²)**
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="USAPhO 2021 — Quesito 5" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,object/heat-engine,object/gas,object/tank-container"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="USAPhO 2021 — Quesito 5" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,object/heat-engine,object/gas,object/tank-container,topic/thermodynamics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -340,7 +316,7 @@ Consider a closed, rectangular box of height $h$ filled with air initially of un
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
 **Metodi:** [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
-**Objects:** [[Heat Engine (object)|Heat Engine]], [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Heat Engine (object)|Heat Engine]], [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/13HfiR8dQdZqfRJRX7bF7PVbrIYeN2FIL/view)
 **Risposta:** **a) i) −dQ₂,min = dQ₁·(T₂/T₁)(T₁ − T₀)/(T₂ − T₀) ≈ 0.11 dQ₁ · ii) grafico: il guadagno è grande quando T₁ si avvicina a T₀ e piccolo quando T₂ si avvicina a T₀ · b) i) v₀ ∼ √(gh ΔT/T₀) · ii) P/A ∼ P₀√(gh)(ΔT/T₀)^(3/2)**
 
@@ -368,12 +344,13 @@ Si consideri una scatola chiusa rettangolare di altezza $h$ riempita di aria ini
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
 **Metodi:** [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
-**Objects:** [[Heat Engine (object)|Heat Engine]], [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Heat Engine (object)|Heat Engine]], [[Gas (object)|Gas]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/13HfiR8dQdZqfRJRX7bF7PVbrIYeN2FIL/view)
+**Risposta:** **a) i) −dQ₂,min = dQ₁·(T₂/T₁)(T₁ − T₀)/(T₂ − T₀) ≈ 0.11 dQ₁ · ii) grafico: il guadagno è grande quando T₁ si avvicina a T₀ e piccolo quando T₂ si avvicina a T₀ · b) i) v₀ ∼ √(gh ΔT/T₀) · ii) P/A ∼ P₀√(gh)(ΔT/T₀)^(3/2)**
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="USAPhO 2021 — Quesito 6" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,object/spring,object/cylinder"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="USAPhO 2021 — Quesito 6" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,object/spring,object/cylinder,topic/newtonian-mechanics,topic/oscillations-e-waves,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -423,26 +400,26 @@ c. A cylinder of radius $r \ll R\theta_0$ is placed on top of the sphere. Suppos
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Quesito B3 — Il Cappellaio Matto**
+**Domanda B3 — Il Cappellaio Matto**
 
-Un emisfero privo di attrito di raggio $R$ è fissato sulla sommità di un cilindro piatto. Un'estremità di una molla con lunghezza a riposo nulla e costante elastica $k$ (cioè la forza esercitata dalla molla quando è allungata fino a una lunghezza $\ell$ è $-k\ell$) è fissata alla sommità dell'emisfero. L'altra estremità è attaccata a un punto materiale di massa $m$.
+Un emisfero privo di attrito, di raggio $R$, è fissato sulla sommità di un cilindro piatto. Un'estremità di una molla a lunghezza a riposo nulla e con costante elastica $k$ (ossia la forza esercitata dalla molla quando viene allungata fino a raggiungere la lunghezza $\ell$ è $-k\ell$) è fissata alla sommità dell'emisfero. L'altra estremità è collegata a una massa puntiforme di massa $m$.
 
-a. Il numero e la natura dei punti di equilibrio sull'emisfero dipendono dal valore della costante elastica $k$. Considera l'arco semicircolare mostrato sopra come linea tratteggiata, parametrizzato dall'angolo $\theta$ nell'intervallo $-\pi/2 \leq \theta \leq \pi/2$. Compila una tabella indicando il numero di punti di equilibrio sull'arco, e quanti di essi sono stabili, per ciascun intervallo di valori di $k$. Qui sotto è fornita una tabella vuota di riferimento. (Potrebbero servirti più o meno righe di quelle mostrate.)
+a. Il numero e la natura dei punti di equilibrio sull'emisfero dipendono dal valore della costante elastica $k$. Si consideri l'arco semicircolare mostrato sopra come una linea tratteggiata, parametrizzata dall'angolo $\theta$ nell'intervallo $-\pi/2 \leq \theta \leq \pi/2$. Si prepari una tabella che indichi il numero di punti di equilibrio sull'arco e il numero di questi che sono stabili, per ciascun intervallo di valori di $k$. Qui sotto viene fornita una tabella vuota a titolo di riferimento. (Potrebbe essere necessario avere più o meno righe di quante ne siano mostrate.)
 
-| Intervallo di $k$ ($k_{\min} < k < k_{\max}$) | N. di equilibri | N. di equilibri stabili |
+| Intervallo di $k$ ($k_{\min} < k < k_{\max}$) | # di equilibri | # di equilibri stabili |
 |---|---|---|
 | $0 < k < ?$ | | |
 | $? < k < \infty$ | | |
 
-Per il resto del problema, supponi che il valore di $k$ sia tale che la massa parta da un equilibrio stabile sulla superficie dell'emisfero all'angolo $\theta_0$. La massa può muoversi sulla superficie bidimensionale dell'emisfero, ma una forza esterna diretta radialmente verso l'interno le impedisce di staccarsi dalla superficie.
+Per il resto del problema, si supponga che il valore di $k$ sia tale che la massa parta da un equilibrio stabile sulla superficie dell'emisfero all'angolo $\theta_0$. La massa può muoversi sulla superficie bidimensionale dell'emisfero, ma una forza esterna radialmente diretta verso l'interno le impedisce di staccarsi dalla superficie.
 
-b. A $t = 0$, alla massa viene impressa una velocità $v$ lungo una linea di latitudine costante $\theta = \theta_0$.
+b. In $t = 0$, alla massa viene impressa una velocità $v$ lungo una linea di latitudine costante $\theta = \theta_0$.
 
-   i. Indica quale delle seguenti traiettorie segue la massa per un breve intervallo dopo $t = 0$ e spiega brevemente il tuo ragionamento. (Le differenze tra i percorsi sono esagerate: il percorso A curva verso il polo, il percorso B rimane sulla linea di latitudine, il percorso C curva allontanandosi dal polo.)
+i. Indica quale delle seguenti traiettorie la massa percorre per un breve periodo dopo $t = 0$ e spiega brevemente il tuo ragionamento. (Le differenze tra i percorsi sono esagerate: il percorso A curva verso il polo, il percorso B rimane sulla linea di latitudine, il percorso C curva allontanandosi dal polo.)
 
-   ii. Qual è la forza radiale totale (cioè normale alla superficie dell'emisfero) sulla massa a $t = 0$? Esprimi la risposta in termini di $m$, $v$, $R$, $g$ e $\theta_0$.
+ii. Qual è la forza radiale totale (ossia perpendicolare alla superficie dell'emisfero) agente sulla massa in $t = 0$? Esprimi la risposta in termini di $m$, $v$, $R$, $g$ e $\theta_0$.
 
-c. Un cilindro di raggio $r \ll R\theta_0$ è posto sulla sommità della sfera. Supponi che la massa venga lanciata con un angolo $\phi$ rispetto alla direzione dello spostamento della molla, con energia cinetica $K$. Qual è il massimo angolo $\phi_{\max}$ con cui la massa può essere lanciata in modo da poter comunque colpire il cilindro? Esprimi la risposta in termini di $K$, $m$, $g$, $\theta_0$, $r$ e $R$. Puoi assumere che $K$ sia abbastanza grande da permettere alla massa di raggiungere il cilindro per $\phi = 0$.
+c. Un cilindro di raggio $r \ll R\theta_0$ viene collocato sopra la sfera. Si supponga che la massa venga lanciata con un angolo $\phi$ rispetto alla direzione dello spostamento della molla, con energia cinetica $K$. Qual è l'angolo massimo $\phi_{\max}$ con cui si può lanciare la massa affinché possa comunque colpire il cilindro? Esprimi la risposta in termini di $K$, $m$, $g$, $\theta_0$, $r$ e $R$. Si può supporre che $K$ sia abbastanza grande perché la massa raggiunga il cilindro per $\phi = 0$.
 
 <!--fig:start-->
 ![[_attachments/2021_USAPhO/2021_USAPhO_p7_f5.png]]
@@ -454,7 +431,7 @@ c. Un cilindro di raggio $r \ll R\theta_0$ è posto sulla sommità della sfera. 
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2021_USAPhO/2021_USAPhO_p8_f7.png]]
-*Vista dall'alto del cilindro bersaglio e dell'angolo di lancio phi*
+*Vista in pianta del bersaglio cilindrico e angolo di lancio phi*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]], [[Oscillations & Waves]], [[Rotational Dynamics]]
@@ -462,3 +439,4 @@ c. Un cilindro di raggio $r \ll R\theta_0$ è posto sulla sommità della sfera. 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Spring (object)|Spring]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/13HfiR8dQdZqfRJRX7bF7PVbrIYeN2FIL/view)
+**Risposta:** **a) 0 < k < 2mg/(πR): 1 equilibrio, 0 stabili; 2mg/(πR) < k < mg/R: 3 equilibri, 2 stabili; k > mg/R: 1 equilibrio, 1 stabile · b) i) percorso C · ii) F_r = mg cos θ₀ − mv²/R (accettato anche −mv²/R) · c) α = (r/(R sen θ₀))√(1 − [mgR(1 − cos θ₀) − ½mgRθ₀ sen θ₀]/K)**

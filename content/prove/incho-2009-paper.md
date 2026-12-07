@@ -10,6 +10,15 @@ pdf: gare di altri paesi/India/chimica/INCHO-2009-paper.pdf
 cluster: Termodinamica
 n_problemi: '7'
 tags:
+  - topic/modern-quantum-physics
+  - topic/conservation-of-energy
+  - topic/thermodynamics
+  - topic/geometric-optics
+  - topic/gravitation
+  - topic/astrophysics
+  - topic/nuclear-e-particle-physics
+  - topic/kinetic-theory
+  - topic/fluid-mechanics
   - kg/prova
   - anno/2009
   - paese/India
@@ -114,10 +123,13 @@ The ratio of energy of an electron in the ground state Be$^{3+}$ ion to that of 
 
 H atom is
 
-- **A.** 16
-- **B.** 4
-- **C.** 1
-- **D.** 8
+(A) 16
+
+(B) 4
+
+(C) 1
+
+(D) 8
 
 (1 mark)
 
@@ -170,10 +182,13 @@ six different photon energies.
 a)
 The principal quantum number of the excited state is
 
-- **A.** 6
-- **B.** 5
-- **C.** 4
-- **D.** 3
+(A) 6
+
+(B) 5
+
+(C) 4
+
+(D) 3
 
 (0.5 mark)
 

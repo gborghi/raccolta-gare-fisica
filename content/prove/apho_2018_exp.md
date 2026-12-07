@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2018 — Sperimentale — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/magnetism,argomento/elettromagnetismo,difficolta/4,multidisciplina/multi,object/coil,object/resistor,object/magnet,object/battery"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2018 — Sperimentale — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/magnetism,argomento/elettromagnetismo,difficolta/4,multidisciplina/multi,object/coil,object/resistor,object/magnet,object/battery,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -328,212 +328,212 @@ Before using the sensor, its cable needs to be plugged to the sensor connection 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Gigante Magnetoresistenza (GMR)**
+**Giant Magnetoresistance (GMR)**
 
 ### I. Introduzione
 
-La resistenza magnetica è la dipendenza della resistenza elettrica di un campione dalla forza di un campo magnetico esterno. Si caratterizza per la seguente formula:
+La magnetoresistenza è la dipendenza della resistenza elettrica di un campione dall'intensità di un campo magnetico esterno. È caratterizzata dalla seguente formula:
 
 $$
 \delta(B) = \frac{R(B) - R(0)}{R(0)} \tag{1}
 $$
 
-dove $R(B)$ è la resistenza del campione nel campo magnetico $B$ e $R(0)$ corrisponde a $B = 0$; $\delta(B)$ si chiama variazione relativa della resistenza.
+dove $R(B)$ è la resistenza del campione nel campo magnetico $B$, e $R(0)$ corrisponde a $B = 0$; $\delta(B)$ è chiamata variazione relativa della resistenza.
 
-Esistono diversi effetti di magnetoresistenza "normali" il cui cambiamento relativo di resistenza è piccolo a un campo magnetico relativamente debole, tipicamente nell'ordine di meno di diversi per cento. Ad esempio, uno degli effetti della magnetoresistenza può derivare dall'azione diretta del campo magnetico sulla corrente elettrica. A causa della forza di Lorentz, il flusso dei portatori di carica è deviato, portando alla riduzione effettiva della mobilità. Pertanto, la conducibilità elettrica diminuirà con l'aumento del campo magnetico e la resistenza del campione aumenterà. Si verifica in un intervallo relativamente ampio di variazioni della forza del campo magnetico.
+Esistono diversi effetti di magnetoresistenza "normali" il cui cambiamento relativo della resistenza è piccolo in presenza di un campo magnetico relativamente debole, tipicamente dell'ordine di meno di alcuni percentuali. Ad esempio, uno degli effetti di magnetoresistenza può derivare dall'azione diretta del campo magnetico sulla corrente elettrica. A causa della forza di Lorentz, il flusso dei portatori di carica viene deviato, il che comporta una riduzione effettiva della mobilità. Di conseguenza, la conduttività elettrica diminuirà all'aumentare del campo magnetico, e la resistenza del campione aumenterà. Ciò si verifica in un intervallo relativamente ampio di variazione dell'intensità del campo magnetico.
 
-La magnetoresistenza gigante nasce dall'interazione dello spin degli elettroni di conduttività con i momenti magnetici nel solido. Questo effetto consiste nella riduzione della resistenza elettrica nelle strutture a più strati composte da strati ferromagnetici e non ferromagnetici alternati con spessore di diversi nanometri quando viene applicato un campo magnetico esterno. Il cambiamento della resistenza elettrica è grande in un campo relativamente debole; quindi si chiama effetto Giant Magneto Resistance (GMR). A causa del significato pratico del GMR, i suoi scopritori, Albert Fert e Peter Grünberg, furono premiati con il Premio Nobel di Fisica, nel 2007.
+La magnetoresistenza gigante deriva dall'interazione dello spin degli elettroni di conduzione con i momenti magnetici presenti nel solido. Questo effetto consiste nella riduzione della resistenza elettrica in strutture multistrato composte da strati alternati ferromagnetici e non ferromagnetici, con uno spessore di diversi nanometri, quando viene applicato un campo magnetico esterno. La variazione della resistenza elettrica è considerevole in presenza di un campo relativamente debole; per questo motivo l'effetto è chiamato effetto di magnetoresistenza gigante (GMR). In virtù dell'importanza pratica della GMR, i suoi scopritori, Albert Fert e Peter Grünberg, sono stati insigniti del Premio Nobel per la Fisica nel 2007.
 
-In un tale strato multilayer, due strati ferromagnetici adiacenti hanno una magnetizzazione spontanea con direzioni opposte in assenza di un campo magnetico esterno. Supponiamo che la dispersione di elettroni di conduttività con i momenti magnetici del solido sia debole per gli elettroni con spin parallelo alla direzione di magnetizzazione ed è forte per gli elettroni con spin antiparallelle alla direzione di magnetizzazione. Così, sia gli elettroni a spin parallelo che quelli antiparallelo sono fortemente sparsi all'interno di uno degli strati ferromagnetici. Pertanto, in questo caso la resistività totale del multilayer è elevata (vedi figura 1). 1a).
+In un multilivello di questo tipo, due strati ferromagnetici adiacenti presentano una magnetizzazione spontanea con direzioni opposte in assenza di un campo magnetico esterno. Supponiamo che la diffusione degli elettroni di conduzione da parte dei momenti magnetici del solido sia debole per gli elettroni il cui spin è parallelo alla direzione di magnetizzazione, e forte per gli elettroni il cui spin è antiparallelo alla direzione di magnetizzazione. Pertanto, sia gli elettroni con spin parallelo sia quelli con spin antiparallelo vengono diffusi fortemente all'interno di uno dei strati ferromagnetici. Di conseguenza, in questo caso la resistività totale del multilivello è elevata (vedi Fig. 1a).
 
-Se un campo magnetico sufficientemente forte viene applicato parallelo al piano dei strati, tutti i strati ferromagnetici sono magnetizzati nella stessa direzione del campo magnetico. Di conseguenza, gli elettroni con spin paralleli alla direzione di magnetizzazione passano attraverso la struttura quasi senza dispersione nei momenti magnetici. Al contrario, gli elettroni con spin antiparallelli alla magnetizzazione sono fortemente dispersi all'interno degli strati ferromagnetici. Poiché la conduzione si verifica in parallelo per i due canali di spin, la resistenza totale del multilayer è determinata principalmente dagli elettroni di spin parallelo altamente conduttivi e sembra essere bassa (vedi Figura. 1b). Nella figura 1, $R$ indica l'elevata resistenza dello strato con forte dispersione e $r$ la bassa resistenza dello strato con scattering debole. $R_0$ è la resistenza della struttura in un campo magnetico zero e $R_B$ è quella in un campo magnetico sufficientemente forte che rende i due strati ferromagnetici adiacenti magnetizzati nella stessa direzione. Il modello elettrico equivalente (cosiddetto modello "due resistori") dell'effetto GMR è mostrato in basso nella figura 1. Il circuito del modello rappresenta un elemento GMR.
+Se si applica un campo magnetico sufficientemente intenso parallelamente al piano degli strati, allora tutti gli strati ferromagnetici vengono magnetizzati nella stessa direzione del campo magnetico. Di conseguenza, gli elettroni con spin parallelo alla direzione di magnetizzazione attraversano la struttura quasi senza subire scattering sui momenti magnetici. Al contrario, gli elettroni con spin antiparallelo alla magnetizzazione subiscono un forte scattering all'interno degli strati ferromagnetici. Poiché la conduzione avviene in parallelo per i due canali di spin, la resistenza totale del multilayer è determinata principalmente dagli elettroni a spin parallelo, altamente conduttivi, e risulta bassa (vedi Fig. 1b). Nella Figura 1, $R$ indica l'alta resistenza dello strato con forte scattering, mentre $r$ indica la bassa resistenza dello strato con debole scattering. $R_0$ è la resistenza della struttura in assenza di campo magnetico, e $R_B$ è la resistenza in presenza di un campo magnetico sufficientemente intenso che magnetizza i due strati ferromagnetici adiacenti nella stessa direzione. Il modello elettrico equivalente (cosiddetto modello a "due resistori") dell'effetto GMR è mostrato in fondo alla Figura 1. Il circuito del modello rappresenta un elemento GMR.
 
-Il programma di valutazione del rischio di rischio è stato sviluppato in base alle informazioni disponibili.
+![Figura 1](_attachments/APhO_2018_exp/APhO_2018_exp_p2_f1.png)
 
-**Figura 1:** Modello di effetto GMR. (1) magnetizzazione; (2) percorso di elettroni; (3) spin di elettroni
+**Figura 1:** Modello dell'effetto GMR. (1) magnetizzazione; (2) traiettoria dell'elettrone; (3) spin dell'elettrone
 
-Una delle applicazioni del GMR è il sensore magnetico, chiamato anche magnetometro, che può essere utilizzato per misurare la forza di un campo magnetico applicato. Un sensore magnetico GMR ampiamente utilizzato è costituito da quattro elementi GMR collegati in un ponte di Wheatstone come mostrato nella figura. 2b. Ogni elemento GMR è costituito da una struttura a più strati descritta nel modello sopra. Due di questi elementi sono protetti per impedire che il campo magnetico applicato li raggiunga, quindi non sono sensibili al campo magnetico esterno. Il sensore magnetico è confezionato in un dispositivo a 8 pin come mostrato nella figura. 2a. La tensione di alimentazione è collegata ai pin 4 e 8. La uscita del segnale viene effettuata dai punti 1 e 5. Questo è il normale modo di operare. Tuttavia, durante la risoluzione del problema, è possibile collegare l'alimentazione a qualsiasi altra coppia di pin senza distruggere il sensore. L'asse di sensibilità del sensore è indicato dalla freccia di cui alla figura. 2a. Il sensore magnetico non è sensibile a un campo magnetico applicato perpendicolare a questo asse.
+Una delle applicazioni del GMR è il sensore magnetico, detto anche magnetometro, che può essere utilizzato per misurare l'intensità di un campo magnetico applicato. Un sensore magnetico GMR ampiamente utilizzato è costituito da quattro elementi GMR collegati in ponte di Wheatstone, come mostrato nella Fig. 2b. Ciascun elemento GMR è costituito da una struttura multistrato come descritto nel modello sopra riportato. Due di questi elementi sono schermati per impedire che il campo magnetico applicato li raggiunga; pertanto, non sono sensibili al campo magnetico esterno. Il sensore magnetico è incapsulato in un dispositivo a 8 pin, come mostrato nella Fig. 2a. La tensione di alimentazione viene collegata ai pin 4 e 8. L'uscita del segnale viene prelevata dai pin 1 e 5. Questo è il modo normale di funzionamento. Tuttavia, durante la risoluzione del problema, è possibile collegare l'alimentazione a qualsiasi altra coppia di pin senza distruggere il sensore. L'asse di sensibilità del sensore è indicato dalla freccia nella Fig. 2a. Il sensore magnetico non è sensibile a un campo magnetico applicato perpendicolare a questo asse.
 
-Il programma di ricerca è stato sviluppato in base alle informazioni disponibili.
+![Figura 2](_attachments/APhO_2018_exp/APhO_2018_exp_p2_f2.png)
 
 **Figura 2**
 
-La resistenza degli elementi $a$, $b$, $c$, $d$ è indicata nella figura. 2b.
+Chiamiamo resistenza degli elementi $a$, $b$, $c$, $d$ come mostrato nella Fig. 2b.
 
-Si prega di notare che la resistenza degli elementi può essere considerata non dipendente dalla corrente.
+Si prega di notare che la resistenza degli elementi può essere considerata indipendente dalla corrente.
 
-Per la fabbricazione di sensori con diverse sensibilità, viene utilizzato un concentratore di flusso integrato. Grazie a esso, il campo magnetico che agisce sugli elementi all'interno del sensore è più forte del campo magnetico applicato. A causa della presenza di materiali ferromagnetici nel concentratore di flusso e nei strati magnetici della struttura a più strati, esiste l'isteresi delle caratteristiche elettriche del sensore.
+Per fabbricare sensori con sensibilità diverse, si utilizza un concentratore di flusso integrato. Grazie a esso, il campo magnetico che agisce sugli elementi all'interno del sensore è più intenso del campo magnetico applicato. A causa della presenza di materiali ferromagnetici nel concentratore di flusso e negli strati magnetici della struttura multistrato, nelle caratteristiche elettriche del sensore si verifica l'isteresi.
 
 Gli obiettivi dell'esperimento sono:
 
 1. Indagine sull'effetto GMR.
-2. Investigazione del sensore magnetico GMR.
-3. Studi di alcune applicazioni del sensore magnetico GMR.
+2. Indagine sul sensore magnetico GMR.
+3. Studio di alcune applicazioni del sensore magnetico GMR.
 
-### II. Apparecchi
+### II. Apparato
 
-Il programma di valutazione del rischio di rischio è stato sviluppato in base alle informazioni disponibili.
+![Figura 3](_attachments/APhO_2018_exp/APhO_2018_exp_p4_f1.png)
 
 **Figura 3**
 
-# # Cose # # Cose # # Cose #
+| # | Articolo | # | Articolo |
 |---|------|---|------|
-∙ 1 ∙ 12 ∙ Piattaforma con rotaia longitudinale ∙
-# 2 # Reostato # 13 # Sensore magnetico #
-♬ 3 ♬ 220 V cavo di alimentazione AC ♬ 14 ♬ Tenitore sensore ♬
-➡️ 4 ➡️ Batteria ➡️ 15 ➡️ Tavola rotonda graduata in gradi, fissata sul supporto con polo corto (non visto sulla foto) ➡️
-∙ 5 ∙ Flat coil ∙ 16 ∙ Sensor box di connessione
-➡️6 ➡️Fonte di corrente regolabile (con l'addattatore [6a]) ➡️17 ➡️ Cassa di connessione ➡️
-♬ 7 ♬ Supporto con alto palo ♬ 18 ♬ Maniferi ferromagnetici ♬
-∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙ ∙                                                                                                                                                                                                                                                                                                                                                                                                                                                           
-∙ 9 ∙ Circuiti stampati con circuito elettrico sepolto ∙ 20 ∙ Multimetro ∙
-♬ 10 ♬ Ferrovia trasversale 21 ♬ lampadina a doppio filamento ♬
-♬ 11 ♬ Turntable ♬
+| 1 | Conduttori | 12 | Piattaforma con guida longitudinale |
+| 2 | Reostato | 13 | Sensore magnetico |
+| 3 | Cavo di alimentazione in CA da 220 V | 14 | Supporto del sensore |
+| 4 | Batteria *) | 15 | Tavola rotonda graduata in gradi, fissata sul supporto con asta corta (non visibile in figura) |
+| 5 | Bobina piatta | 16 | Cassetta di collegamento del sensore *) |
+| 6 | Sorgente di corrente continua regolabile (con il proprio adattatore [6a]) | 17 | Cassetta di collegamento |
+| 7 | Supporto con asta alta | 18 | Lamine ferromagnetiche |
+| 8 | Bobina circolare | 19 | Piastra di magnete permanente |
+| 9 | Schede a circuito stampato con circuito elettrico nascosto | 20 | Multimetri *) (3 pezzi) |
+| 10 | Guida trasversale | 21 | Lampadina elettrica a doppio filamento |
+| 11 | Piatto girevole | | |
 
-*) Per ulteriori dettagli, consultare l'appendice
+*) Per maggiori dettagli, vedere l'Appendice
 
-**Avvertimento:** La tensione 220 V AC è utilizzata solo per la lampada da tavolo (non mostrata nella figura 3) e l'adattatore (6a) della sorgente di corrente corrente corrente a corrente continua regolabile. Il collegamento di qualsiasi altro dispositivo a questa tensione è severamente vietato.
+**Avvertenza:** La tensione di 220 V in corrente alternata viene utilizzata solo per la lampada da tavolo (non è mostrata nella Figura 3) e per l'adattatore (6a) della sorgente di corrente continua regolabile. È strettamente vietato collegare qualsiasi altro dispositivo a questa tensione.
 
 ### III. Esperimento
 
-#### A. Comprensione dei campi magnetici (1,0 punti)
+#### A. Comprensione dei campi magnetici (1,0 punto)
 
 In questo problema sperimentale, il campo magnetico può essere
 
 - il campo magnetico creato da
-- una bobina circolare con corrente elettrica;
-- una bobina piatta che trasporta una corrente elettrica;
+- una bobina circolare percorsa da corrente elettrica;
+- una bobina piatta attraversata da corrente elettrica;
 - una piastra di magnete permanente.
 - il campo magnetico della Terra.
 
-**1. Comprensione del campo magnetico creato da una bobina circolare**
+**1. Comprensione del campo magnetico generato da una bobina circolare**
 
-La bobina circolare [8] ha un diametro medio $d = 10.0$ cm e il numero di giri $N = 500$. Il campo magnetico creato da questa bobina al suo centro quando una corrente $I$ scorre in essa può essere approssimato a quello di un ciclo di corrente circolare con raggio uguale al raggio medio della bobina circolare e una corrente uguale a $500\,I$.
+La bobina circolare [8] ha un diametro medio di $d = 10.0$ cm e un numero di spire pari a $N = 500$. Il campo magnetico generato da questa bobina nel suo centro quando vi scorre una corrente di $I$ può essere approssimato a quello di un anello di corrente circolare con raggio pari al raggio medio della bobina circolare e corrente pari a $500\,I$.
 
-**A.1** *(0,5 pt) * La magnitudine del campo magnetico al centro della bobina circolare può essere scritta nella forma $B = kI$. Calcolare il valore numerico di $k$ se $B$ è misurato in mT e $I$  in mA.
+**A.1** *(0,5 pt)* Il modulo del campo magnetico al centro della bobina circolare può essere espresso nella forma $B = kI$. Calcola il valore numerico di $k$ se $B$ è misurato in mT e $I$ in mA.
 
 **2. Comprensione del campo magnetico terrestre**
 
-Il campo magnetico terrestre esiste ovunque. Può essere considerato come un campo magnetico uniforme in una grande regione dello spazio intorno a ogni dato punto. La grandezza della componente orizzontale del campo magnetico terrestre è indicata come $B_h$.
+Il campo magnetico terrestre esiste ovunque. Può essere considerato un campo magnetico uniforme in una vasta regione dello spazio attorno a ciascun punto dato. L'intensità della componente orizzontale del campo magnetico terrestre è indicata con $B_h$.
 
-**A.2** *(0,5 pt) * Scrivi l'espressione per la magnitudine $B_\beta$ del campo magnetico terrestre misurata nel piano orizzontale e nella direzione che fa un angolo $\beta$ con la componente orizzontale del campo magnetico terrestre in termini di $\beta$ e $B_h$.
+**A.2** *(0,5 pt)* Scrivere l'espressione per la grandezza $B_\beta$ del campo magnetico terrestre misurata nel piano orizzontale e nella direzione che forma un angolo $\beta$ con la componente orizzontale del campo magnetico terrestre, in termini di $\beta$ e $B_h$.
 
 *Nota: Tenere sempre conto dell'effetto del campo magnetico terrestre sulle misurazioni magnetiche.*
 
-#### B. L'esame dell'effetto GMR con un sensore magnetico GMR (7 punti)
+#### B. Indagine sull'effetto GMR mediante un sensore magnetico GMR (7 punti)
 
-*Nota: questa parte è relativamente indipendente dalle altre parti. È anche possibile risolvere le parti C e D senza dover risolvere la parte B.*
+*Nota: questa parte è relativamente indipendente dalle altre. È inoltre possibile risolvere le parti C e D senza dover risolvere la parte B.*
 
-In questa parte, indaghiamo la dipendenza dal campo magnetico esterno della resistenza di ogni elemento all'interno del sensore magnetico. La bobina circolare [8] si trova sulla rotaia longitudinale. Il supporto del sensore [14] è vischiato sulla piastra rotonda [15] in posizione orizzontale, con il sensore magnetico [13] al centro della bobina circolare e l'asse del sensore perpendicolare al piano della bobina. Cambiando la corrente elettrica nella bobina, variamo il campo magnetico che agisce sul sensore. Assicurati che l'asse di sensibilità del sensore magnetico sia orientato in direzione ovest-est (indicato sulla tavola di esperimento) in modo che il campo magnetico terrestre non influisca sulle tue misurazioni. Si noti che la direzione ovest-est è stata determinata localmente utilizzando una bussola magnetica.
+In questa parte, indaghiamo la dipendenza dalla campo magnetico esterno della resistenza di ciascun elemento all'interno del sensore magnetico. La bobina circolare [8] poggia sul binario longitudinale. Il supporto del sensore [14] è avvitato sulla piastra rotonda [15] in posizione orizzontale, con il sensore magnetico [13] al centro della bobina circolare e l'asse del sensore perpendicolare al piano della bobina. Variando la corrente elettrica nella bobina, facciamo variare il campo magnetico che agisce sul sensore. Assicurati che l'asse di sensibilità del sensore magnetico sia orientato lungo la direzione Ovest–Est (indicata sul tavolo sperimentale), in modo che il campo magnetico terrestre non influenzi le tue misurazioni. Nota che la direzione Ovest–Est è stata determinata localmente utilizzando una bussola magnetica.
 
-Il sensore magnetico è fornito dalla batteria [4]. La bobina circolare è alimentata da corrente proveniente dalla sorgente di corrente di corrente a corrente continua regolabile [6].
+Il sensore magnetico è alimentato dalla batteria [4]. La bobina circolare è alimentata da corrente proveniente dalla sorgente di corrente continua regolabile [6].
 
 **1. Determinazione della resistenza degli elementi GMR**
 
 **a. Resistenza degli elementi a $B = 0$.**
 
-Impostare la corrente nella bobina circolare a $I = 0$.
+Imposta la corrente nella bobina circolare a $I = 0$.
 
-**B.1** *(1,25 pt)* Segna i diagrammi dell'esperimento e trova le espressioni per calcolare la resistenza di ogni elemento in termini di dati di misura.
+**B.1** *(1,25 pt)* Disegna gli schemi dell'esperimento e determina le espressioni per calcolare la resistenza di ciascun elemento in funzione dei dati di misura.
 
-**B.2** *(1,25 pt)* Eseguire le misurazioni e calcoli per determinare la resistenza degli elementi $a$, $b$, $c$ e $d$ a $B = 0$.
+**B.2** *(1,25 pt)* Eseguire le misurazioni e i calcoli per determinare la resistenza degli elementi $a$, $b$, $c$ e $d$ a $B = 0$.
 
-**b. Resistenza degli elementi al massimo campo magnetico esterno.**
+**b. Resistenza degli elementi al campo magnetico esterno massimo.**
 
-Impostare la corrente $I$ nella bobina al massimo valore possibile.
+Imposta il valore attuale di $I$ nella bobina al valore più alto possibile.
 
-**B.3** *(0,5 pt)* Eseguire le misurazioni e calcoli per determinare la resistenza degli elementi $a$, $b$, $c$ e $d$ nel campo magnetico esterno massimo.
+**B.3** *(0,5 pt)* Eseguire le misurazioni e i calcoli per determinare la resistenza degli elementi $a$, $b$, $c$ e $d$ nel campo magnetico esterno massimo.
 
 **c. Proprietà degli elementi.**
 
-**B.4** *(0,25 pt) * Indicare quali elementi sono sensibili al campo magnetico.
+**B.4** *(0,25 pt)* Indica quali elementi sono sensibili al campo magnetico.
 
 **2. Caratteristiche di un elemento GMR**
 
-In questa sezione, si studiano le proprietà di uno dei due elementi GMR che non sono protetti. Scegli uno di questi elementi di GMR e determina $\delta(B)$  la dipendenza dal campo magnetico esterno del cambiamento relativo della resistenza.
+In questa sezione studierai le proprietà di uno dei due elementi GMR non schermati. Scegli uno di tali elementi GMR e determina $\delta(B)$ — la dipendenza dalla campo magnetico esterno della variazione relativa della resistenza.
 
-**B.5** *(0,75 pt)* Indicare il nome dell'elemento GMR scelto. Sketch diagrammi dell'esperimento e trovare le espressioni per calcolare $\delta(B)$ in termini di dati di misura.
+**B.5** *(0,75 pt)* Indica il nome dell'elemento GMR scelto. Disegna gli schemi dell'esperimento e determina le espressioni per calcolare $\delta(B)$ in funzione dei dati di misura.
 
-**B.6** *(1,25 pt) * Eseguire le misurazioni e calcoli per determinare $\delta(B)$ con il campo magnetico esterno $B$, nell'intervallo da zero al valore massimo possibile. Riempire la tabella con i valori delle quantità misurate e determinare $\delta(B)$ corrispondente ai valori della corrente $I$ e del campo magnetico esterno $B$.
+**B.6** *(1,25 pt)* Eseguire le misurazioni e i calcoli per determinare $\delta(B)$ con il campo magnetico esterno $B$, nell'intervallo da zero al valore massimo possibile. Compilare la tabella con i valori delle grandezze misurate e determinare $\delta(B)$ corrispondente ai valori della corrente $I$ e del campo magnetico esterno $B$.
 
-**B.7** *(0,5 pt) * Tracciato su un grafico $\delta(B)$ in funzione del campo magnetico esterno $B$ (grafico 1).
+**B.7** *(0,5 pt)* Rappresenta graficamente $\delta(B)$ in funzione del campo magnetico esterno $B$ (Grafico 1).
 
-**B.8** *(0,25 pt) * Determina la pendenza media $\alpha = \dfrac{\triangle\delta(B)}{\triangle B}$ della curva $\delta(B)$ nella regione in cui $\delta(B)$ dipende fortemente da $B$.
+**B.8** *(0,25 pt)* Determinare la pendenza media $\alpha = \dfrac{\triangle\delta(B)}{\triangle B}$ della curva $\delta(B)$ nella regione in cui $\delta(B)$ dipende fortemente da $B$.
 
-**B.9** *(0,25 pt) * Determina il coefficiente GMR $\delta = \dfrac{\triangle R_{max}}{R(0)}$ dell'elemento. Qui $\triangle R_{max}$ è il massimo cambiamento della resistenza in un campo magnetico.
+**B.9** *(0,25 pt)* Determinare il coefficiente GMR $\delta = \dfrac{\triangle R_{max}}{R(0)}$ dell'elemento. Qui $\triangle R_{max}$ è la variazione massima della resistenza in un campo magnetico.
 
-**B.10** *(0,75 pt) * Trova il valore delle resistenze $R$ e $r$ dell'elemento GMR secondo il modello riportato nella figura 1 e il rapporto $\gamma = \dfrac{r}{R}$.
+**B.10** *(0,75 pt)* Determinare il valore delle resistenze $R$ e $r$ dell'elemento GMR secondo il modello riportato nella Figura 1 e il rapporto $\gamma = \dfrac{r}{R}$.
 
-#### C. Studi sul sensore magnetico GMR (6 punti)
+#### C. Studio del sensore magnetico GMR (6 punti)
 
-In questa parte, si esaminano le caratteristiche più importanti del sensore magnetico [13]. La bobina circolare [8] si trova sulla rotaia longitudinale [12]. Il supporto del sensore [14] è vischiato sulla piastra rotonda [15] in posizione orizzontale, in modo che il sensore sia al centro della bobina circolare e l'asse del sensore sia perpendicolare al piano della bobina. Cambiando la corrente elettrica nella bobina, variamo il campo magnetico che agisce sul sensore. Assicurati che l'asse di sensibilità del sensore magnetico sia orientato lungo la direzione Est/Ovest in modo che il campo magnetico terrestre non influisca sulle tue misurazioni.
+In questa parte, esaminiamo le caratteristiche più importanti del sensore magnetico [13]. La bobina circolare [8] poggia sul binario longitudinale [12]. Il supporto del sensore [14] è avvitato sulla piastra rotonda [15] in posizione orizzontale, in modo che il sensore si trovi al centro della bobina circolare e l'asse del sensore sia perpendicolare al piano della bobina. Variando la corrente elettrica nella bobina, facciamo variare il campo magnetico che agisce sul sensore. Assicurati che l'asse di sensibilità del sensore magnetico sia orientato lungo la direzione est-ovest, così che il campo magnetico terrestre non influenzi le tue misurazioni.
 
 **1. Caratteristiche del segnale di uscita del sensore**
 
-Il sensore magnetico è fornito dalla batteria [4] a tensione massima. La tensione di alimentazione è collegata ai pin 4 e 8. La bobina circolare è alimentata dalla sorgente di corrente corrente CC regolabile [6].
+Il sensore magnetico è alimentato dalla batteria [4] alla tensione massima. La tensione di alimentazione è collegata ai pin 4 e 8. La bobina circolare è alimentata dalla sorgente di corrente continua regolabile [6].
 
-a. In primo luogo, impostare la corrente $I$ nella bobina al valore più alto possibile. La tensione tra i pin 1 e 5 è il segnale di uscita $S$ del sensore.
+a. Innanzitutto, imposta l'$I$ corrente nell'avvolgimento al valore più alto possibile. La tensione tra i pin 1 e 5 è il segnale di uscita $S$ del sensore.
 
-b. Se si vuole ridurre gradualmente la corrente della bobina a $I = 0$, si deve leggere il valore di $S$ corrispondente a ogni valore di $I$.
+b. Riducendo gradualmente la corrente nella bobina fino a $I = 0$, leggere il valore di $S$ corrispondente a ciascun valore di $I$.
 
-c. Cambiare la direzione della corrente $I$ nella bobina. Al tempo che aumenta gradualmente la corrente al suo valore massimo, si legge il valore di $S$ corrispondente a ogni valore di $I$.
+c. Cambiare il verso della corrente $I$ nella bobina. Mentre si aumenta gradualmente la corrente fino al suo valore massimo, leggere il valore di $S$ corrispondente a ciascun valore di $I$.
 
-d. Se si vuole ridurre gradualmente la corrente a $I = 0$, si deve leggere il valore di $S$ corrispondente a ogni valore di $I$.
+d. Mentre si riduce gradualmente la corrente fino a $I = 0$, leggere il valore di $S$ corrispondente a ciascun valore di $I$.
 
-e. Cambiare la direzione della corrente $I$ nella bobina. Al tempo che aumenta gradualmente la corrente al suo valore massimo, si legge il valore di $S$ corrispondente a ogni valore di $I$.
+e. Invertire il verso della corrente $I$ nel avvolgimento. Mentre si aumenta gradualmente la corrente fino al suo valore massimo, leggere il valore di $S$ corrispondente a ciascun valore di $I$.
 
-**C.1** *(1.0 pt) * Riempire la tabella con i valori di $S$ corrispondenti ai valori della corrente $I$ nella bobina e del campo magnetico esterno $B$ durante il processo di misurazione di cui sopra.
+**C.1** *(1,0 pt)* Compila la tabella con i valori di $S$ corrispondenti ai valori della corrente $I$ nella bobina e del campo magnetico esterno $B$ durante il processo di misurazione sopra descritto.
 
-**C.2** *(1.0 pt) * Tracciare il grafico $S(B)$ del segnale di uscita $S$ come funzione del campo magnetico esterno $B$ (grafico 2).
+**C.2** *(1,0 pt)* Traccia il grafico $S(B)$ del segnale di uscita $S$ in funzione del campo magnetico esterno $B$ (Grafico 2).
 
-**C.3** *(0.5 pt)*
-1. Circolare la regione di saturazione nella curva $S(B)$ e etichettarla con "S".
-2. Circolare la regione di linearità nella curva $S(B)$ e etichettarla con "L". Per questa regione, trovare il valore medio della pendenza $m = \dfrac{\triangle S}{\triangle B}$.
+**C.3** *(0,5 pt)*
+1. Cerchia la regione di saturazione sulla curva $S(B)$ e contrassegnala con "S".
+2. Cerchia la regione di linearità della curva $S(B)$ e contrassegnala con "L". Per questa regione, determina il valore medio della pendenza $m = \dfrac{\triangle S}{\triangle B}$.
 
-**C.4** *(0,5 pt) * Dal grafico $S(B)$, determinare il campo di coercizione $B_C$, che è il campo magnetico esterno necessario per rendere $S$ minimo dopo essere stato magnetizzato nella direzione opposta con un campo di saturazione.
+**C.4** *(0.5 pt)* A partire dal grafico $S(B)$, determina il campo coercitivo $B_C$, che è il campo magnetico esterno necessario per rendere minimo $S$ dopo che il materiale è stato magnetizzato nella direzione opposta con un campo di saturazione.
 
-Nota: nel caso in cui si desidera utilizzare la regione lineare della curva $S(B)$, è fornita una piccola piastra di magnete permanente [19]. Basta posizionare il magnete permanente sul supporto del sensore [14], vicino al sensore [13], e modificare la posizione relativa del magnete al sensore per scegliere il punto di lavoro sulla curva. Una volta trovato il punto di lavoro adatto, si può fissare il magnete sul supporto con nastro adesivo. Questo processo è chiamato biasing.*
+*Nota: Se si desidera utilizzare la regione lineare della curva $S(B)$, è prevista una piccola piastra di magnete permanente [19]. Basta posizionare il magnete permanente sul supporto del sensore [14], vicino al sensore [13], e modificare la posizione relativa del magnete rispetto al sensore per scegliere il punto di lavoro sulla curva. Una volta individuato il punto di lavoro adeguato, è possibile fissare il magnete sul supporto mediante nastro adesivo. Questo processo è chiamato polarizzazione.*
 
-**2. Dipendenze del segnale di uscita dalla tensione di alimentazione**
+**2. Dipendenza del segnale di uscita dalla tensione di alimentazione**
 
-Il sensore magnetico è fornito dalla batteria [4]. Connette il sensore a diverse prese della batteria, e cambiate la tensione di alimentazione $E$. La corrente $I$ nella bobina circolare è impostata a un valore corrispondente alla regione lineare della curva $S(B)$.
+Il sensore magnetico è alimentato dalla batteria [4]. Collegando il sensore a prese diverse sulla scatola della batteria, è possibile modificare la tensione di alimentazione $E$. La corrente $I$ nella bobina circolare viene impostata a un valore corrispondente alla regione lineare della curva $S(B)$.
 
-**C.5** *(0,25 pt) * Riempire la tabella con i valori di $S$ corrispondenti ai valori di $E$.
+**C.5** *(0,25 pt)* Compila la tabella con i valori di $S$ corrispondenti ai valori di $E$.
 
-**C.6** *(0,25 pt) * Tracciare un grafico di $S$ come funzione di $E$.
+**C.6** *(0,25 pt)* Traccia un grafico di $S$ in funzione di $E$.
 
-**C.7** *(0,5 pt) * Derivare un'espressione analitica relativa al segnale di uscita $S$ del sensore con la pendenza $\alpha$ dell'elemento GMR trovato in B.8, la tensione di alimentazione $E$ e il campo magnetico applicato $B$. Qui, supponiamo che $\alpha$ sia lo stesso per i due elementi e non vi sia alcuna isteresi nelle caratteristiche degli elementi. Inoltre, supponiamo che in assenza di un campo magnetico, i valori di resistenza di tutti e 4 gli elementi sono gli stessi.
+**C.7** *(0,5 pt)* Deriva un'espressione analitica che metta in relazione il segnale di uscita $S$ del sensore con la pendenza $\alpha$ dell'elemento GMR individuato in B.8, la tensione di alimentazione $E$ e il campo magnetico applicato $B$. Qui si assume che $\alpha$ sia lo stesso per i due elementi e che non vi sia isteresi nelle caratteristiche degli elementi. Inoltre, si assume qui che, in assenza di campo magnetico, i valori di resistenza di tutti e 4 gli elementi siano uguali.
 
-**3. Studi sugli effetti di un concentratore di flusso**
+**3. Studio degli effetti di un concentratore di flusso**
 
-Il concentratore di flusso integrato all'interno del sensore magnetico è costituito da due strutture ferromagnetiche a film sottile con spessore nell'ordine di micrometri, con lunghezza nell'ordine di alcune centinaia di micrometri. Lo scopo del concentratore di flusso è di ingrandire il campo magnetico nel divario tra le strutture.
+Il concentratore di flusso integrato all'interno del sensore magnetico è costituito da due strutture ferromagnetiche a film sottile, con uno spessore dell'ordine dei micrometri e una lunghezza dell'ordine di alcune centinaia di micrometri. Lo scopo del concentratore di flusso è amplificare il campo magnetico nello spazio tra le strutture.
 
-Per studiare l'effetto di un concentratore di flusso su un sensore magnetico, si utilizza un concentratore di flusso esterno fatto di due fogli ferromagnetici (come mostrato nella figura. 4) posizionato vicino alle due estremità del sensore, con lunghezza $L_2$ e distanza reciproca $L_1$.
+Al fine di studiare l'effetto di un concentratore di flusso su un sensore magnetico, utilizziamo un concentratore di flusso esterno costituito da due lamine ferromagnetiche (come mostrato in Fig. 4), collocate vicino alle due estremità del sensore, con lunghezza $L_2$ e distanza reciproca $L_1$.
 
-Il programma di valutazione del rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di rischio di
+![Figura 4](_attachments/APhO_2018_exp/APhO_2018_exp_p9_f1.png)
 
 **Figura 4.** Diagramma del concentratore di flusso
 
-Una volta che il sensore con concentratore di flusso è inserito in un campo magnetico uniforme di magnitudo $B_0$, il campo magnetico effettivo che agisce sul sensore è $B$. In un intervallo di variazione non molto ampio di $L_1$, $B$ può essere trovato approssimativamente utilizzando la formula empirica:
+Una volta che il sensore dotato di concentratore di flusso viene collocato in un campo magnetico uniforme di intensità $B_0$, il campo magnetico efficace che agisce sul sensore è $B$. In un intervallo non troppo ampio di variazione di $L_1$, $B$ può essere determinato approssimativamente utilizzando la formula empirica:
 
 $$
 \frac{B}{B_0} = n\frac{L_2}{L_1} + 1 \tag{2}
 $$
 
-Vi viene chiesto di eseguire un esperimento con il sensore magnetico e i due fogli ferromagnetici [18] per determinare il valore di $n$ nella formula (2).
+Ti si chiede di eseguire un esperimento con il sensore magnetico e le due lamiere ferromagnetiche [18] per determinare il valore di $n$ nella formula (2).
 
-**C.8** *(0,25 pt + 0,75 pt = 1,0 pt) * Quale campo magnetico di seguito userai in questo esperimento?
+**C.8** *(0,25 pt + 0,75 pt = 1,0 pt)* Quale campo magnetico tra i seguenti utilizzerai in questo esperimento?
 
-- **A.** Il campo della bobina circolare che trasporta una corrente elettrica
-- **B.** Il campo della bobina piatta che trasporta una corrente elettrica
-- **C.** Il campo della piastra di magnete permanente
+- **A.** Il campo della bobina circolare percorsa da corrente elettrica
+- **B.** Il campo della bobina piatta percorsa da corrente elettrica
+- **C.** Il campo del piatto del magnete permanente
 - **D.** Il campo magnetico della Terra
 
-Sketch diagrammi dell'esperimento e trovare espressioni per determinare il valore di $n$ in termini di dati di misura.
+Disegna degli schemi dell'esperimento e trova delle espressioni per determinare il valore di $n$ in funzione dei dati di misurazione.
 
-**C.9** *(0,5 pt)* Eseguire l'esperimento per trovare $B/B_0$ per i diversi valori di $L_1$ e riempire la tabella con i dati di misura.
+**C.9** *(0,5 pt)* Esegui l'esperimento per determinare $B/B_0$ per diversi valori di $L_1$ e compila la tabella con i dati di misurazione.
 
-**C.10** *(0,5 pt) * Tracciare un grafico di $B/B_0$ come funzione di una variabile appropriata per determinare il valore di $n$ (Grafico 4). Indicare il valore di $n$.
+**C.10** *(0,5 pt)* Traccia un grafico di $B/B_0$ in funzione di una variabile appropriata per determinare il valore di $n$ (Grafico 4). Indica il valore di $n$.
 
 #### D. Applicazioni dei sensori magnetici GMR (6 punti)
 
@@ -541,94 +541,94 @@ In questa parte, consideriamo alcune applicazioni del sensore magnetico.
 
 **1. Misurazione del campo magnetico terrestre**
 
-Vi viene chiesto di usare il sensore magnetico per determinare alcuni parametri del campo magnetico terrestre. Sono fornite alcune schede grafiche in più, nel caso ne aveste bisogno per risolvere questa domanda.
+Ti si chiede di utilizzare il sensore magnetico per determinare alcuni parametri del campo magnetico terrestre. Sono forniti alcuni fogli grafici aggiuntivi, nel caso ti servissero per risolvere questa domanda.
 
-**a. Magnitude della componente orizzontale del campo magnetico terrestre**
+**a. Entità della componente orizzontale del campo magnetico terrestre**
 
-Rettificare la piastra rotonda [15] nel piano orizzontale. Il supporto del sensore [14] è vischiato sulla piastra rotonda. Rotando il supporto del sensore sulla piastra rotonda, si può determinare il componente nel piano orizzontale del campo magnetico terrestre in diverse direzioni dell'asse del sensore.
+Fissa la piastra rotonda [15] nel piano orizzontale. Il supporto del sensore [14] è avvitato sulla piastra rotonda. Ruotando il supporto del sensore sulla piastra rotonda, è possibile determinare la componente del campo magnetico terrestre nel piano orizzontale in diverse direzioni dell'asse del sensore.
 
-**D.1** *(0,5 pt)* Sketch diagrammi dell'esperimento e trovare espressioni per calcolare la magnitudine $B_h$ della componente orizzontale del campo magnetico terrestre in termini di dati di misurazione.
+**D.1** *(0,5 pt)* Disegna gli schemi dell'esperimento e trova le espressioni per calcolare il modulo $B_h$ della componente orizzontale del campo magnetico terrestre in funzione dei dati di misura.
 
-**D.2** *(0,25 pt)* Eseguire le misurazioni e i calcoli per trovare $B_h$.
+**D.2** *(0,25 pt)* Esegui le misurazioni e i calcoli per trovare $B_h$.
 
-**b. Magnitude del campo magnetico terrestre e inclinazione magnetica**
+**b. Intensità del campo magnetico terrestre e inclinazione magnetica**
 
 L'inclinazione magnetica è definita come l'angolo $\theta$ tra il vettore del campo magnetico terrestre $\vec{B}_{Earth}$ e il piano orizzontale.
 
-Fissare la piastra rotonda [15] al polo alto [7], con la piastra rotonda nel piano verticale contenente la direzione SudNord. Il supporto del sensore [14] è vischiato sulla piastra rotonda. Rotando il supporto del sensore sulla piastra rotonda, si può determinare la componente del campo magnetico terrestre in diverse direzioni dell'asse del sensore.
+Fissa la piastra rotonda [15] all'asta alta [7], con la piastra rotonda nel piano verticale che contiene la direzione sud-nord. Il supporto del sensore [14] è avvitato sulla piastra rotonda. Ruotando il supporto del sensore sulla piastra rotonda, è possibile determinare la componente del campo magnetico terrestre in diverse direzioni dell'asse del sensore.
 
-**D.3** *(0,75 pt) * Sketch diagrammi dell'esperimento e trovare espressioni per calcolare il campo magnetico della Terra $B_{Earth}$ e l'inclinazione magnetica $\theta$ in termini di dati di misurazione.
+**D.3** *(0,75 pt)* Disegna gli schemi dell'esperimento e trova le espressioni per calcolare il campo magnetico terrestre $B_{Earth}$ e l'inclinazione magnetica $\theta$ in funzione dei dati di misura.
 
-**D.4** *(0,5 pt)* Eseguire misure e calcoli per trovare $B_{Earth}$ e $\theta$.
+**D.4** *(0,5 pt)* Esegui misurazioni e calcoli per determinare $B_{Earth}$ e $\theta$.
 
-**2. Vattometro DC**
+**2. Wattmetro DC**
 
-In questa sezione, si utilizza il sensore magnetico per formare il circuito di un wattmeter. La bobina piatta [5] avvolge il sensore. Questa bobina piatta è collegata in serie al carico, quindi la corrente elettrica $I$ nella bobina piatta è la stessa di quella del carico. La corrente $I$ nella bobina piatta crea il campo magnetico che agisce sul sensore e la tensione $U$ attraverso il carico viene utilizzata per alimentare il sensore.
+In questa sezione, si utilizza il sensore magnetico per formare il circuito di un wattmetro. La bobina piatta [5] avvolge il sensore. Questa bobina piatta è collegata in serie con il carico, per cui la corrente elettrica $I$ nella bobina piatta è la stessa che nel carico. La corrente $I$ nella bobina piatta genera il campo magnetico che agisce sul sensore, e la tensione $U$ ai capi del carico viene utilizzata per alimentare il sensore.
 
 Il segnale di uscita $S$ del sensore viene utilizzato per determinare la potenza $P$ dissipata nel carico.
 
-La lampadina elettrica a doppio filamento [21] è utilizzata come carico. Utilizzando i tre terminali della lampadina in modi diversi, si possono ottenere diversi valori della resistenza del carico $R_L$.
+La lampadina elettrica a doppio filamento [21] viene utilizzata come carico. Utilizzando in modi diversi i tre terminali della lampadina, è possibile ottenere diversi valori della resistenza del carico $R_L$.
 
-In molti casi, il ponte Wheatstone del sensore magnetico è squilibrato anche quando non vi è alcun campo magnetico esterno che agisce su di esso. Ciò è dovuto a una piccola differenza nella resistenza degli elementi e nella rimanenza dei strati ferromagnetici. In questo caso, è necessario bilanciare il ponte prima di usarlo nel circuito del wattmeter. Il supporto del sensore [14] è vischiato sulla piastra rotonda [15] in posizione orizzontale. Il sensore è fornito dalla batteria [4] con la tensione più alta. Orienta il sensore perpendicolare al campo magnetico terrestre. Osservare il segnale di uscita $S$ su un multimetro. Se $S = 0$, il ponte è equilibrato e non è necessario fare altro. Se $S \neq 0$, il ponte è squilibrato e devi bilanciarlo. Collegare il reostato [2] in parallelo con uno degli elementi $a$, $b$, $c$ e $d$, per il quale una volta collegato il reostato, $S$ diminuisce la sua magnitudine. Aggiusta il reostato per ridurre $S$ a zero. Ora il ponte è in equilibrio. Questo processo si chiama bilanciamento.
+In molti casi, il ponte di Wheatstone del sensore magnetico è sbilanciato anche quando non agisce su di esso alcun campo magnetico esterno. Ciò è dovuto a una piccola differenza nella resistenza degli elementi e alla remanenza degli strati ferromagnetici. In questo caso, è necessario bilanciare il ponte prima di utilizzarlo nel circuito del wattmetro. Il supporto del sensore [14] viene avvitato sulla piastra rotonda [15] in posizione orizzontale. Il sensore è alimentato dalla batteria [4] con la tensione più alta. Orientare il sensore perpendicolarmente al campo magnetico terrestre. Osservare il segnale di uscita $S$ con un multimetro. Se $S = 0$, il ponte è bilanciato e non è necessario fare altro. Se $S \neq 0$, il ponte è sbilanciato e occorre bilanciarlo. Collegare il reostato [2] in parallelo a uno degli elementi $a$, $b$, $c$ e $d$, per il quale, una volta collegato il reostato a esso, $S$ ne riduce l'ampiezza. Regolare il reostato per ridurre $S$ a zero. Ora il ponte è bilanciato. Questo processo è chiamato bilanciamento.
 
-In alcuni casi, l'uso del reostato non può aiutare a bilanciare il ponte. In tali casi è sufficiente ruotare il tenitore del sensore con un angolo piccolo in modo tale che il segnale di uscita $S$ sia ridotto a $S = 0$.
+In alcuni casi, l'uso del reostato non può contribuire a bilanciare il ponte. In tali casi, basta ruotare il supporto del sensore di un piccolo angolo in modo che il segnale di uscita $S$ venga ridotto a $S = 0$.
 
-**D.5** *(0,5 pt) * Scrittura del diagramma del circuito wattmeter insieme al carico e ai multimetri utilizzati nelle misurazioni.
+**D.5** *(0,5 pt)* Disegna lo schema del circuito del wattmetro insieme al carico e ai multimetri utilizzati nelle misurazioni.
 
-Utilizzare la casella di connessione [17] per costruire il circuito del wattmeter secondo il diagramma. Varia la resistenza $R_L$ del carico e regola l'uscita della sorgente di corrente continua [6] per cambiare la tensione $U$ nel carico.
+Utilizzare la scatola di connessione [17] per realizzare il circuito del wattmetro secondo il proprio schema. Variare la resistenza $R_L$ del carico e regolare l'uscita della sorgente di corrente continua [6] per modificare la tensione $U$ ai capi del carico.
 
-**D.6** *(0,75 pt) * Riempire la tabella con i valori del segnale di uscita del sensore $S$ corrispondenti ai valori di $I$ e $U$ e di $P = U \cdot I$.
+**D.6** *(0,75 pt)* Compila la tabella con i valori del segnale di uscita del sensore $S$ corrispondenti ai valori di $I$ e $U$, e di $P = U \cdot I$.
 
-**D.7** *(0,5 pt) * Tracciare un grafico di $P$ come funzione di $S$ (Grafico 5).
+**D.7** *(0,5 pt)* Traccia un grafico di $P$ in funzione di $S$ (Grafico 5).
 
-La curva $P = f(S)$ è chiamata curva di calibrazione del wattmeter.
+La curva $P = f(S)$ è chiamata curva di calibrazione del wattmetro.
 
-**D.8** *(0,25 pt) * Trova la forma della funzione $P = f(S)$ della curva di calibrazione e determina i valori dei suoi coefficienti.
+**D.8** *(0,25 pt)* Determina la forma della funzione $P = f(S)$ della curva di calibrazione e determina i valori dei suoi coefficienti.
 
-**3. Rilevazione dei circuiti elettrici sepolti**
+**3. Rilevamento di circuiti elettrici interrati**
 
-In questa sezione, si chiede di usare il sensore magnetico per formare un dispositivo per trovare le forme di due circuiti elettrici sepolti. Il circuito elettrico è realizzato sulla superficie nascosta di una scheda di circuito stampato. Un foglio di griglia attaccato sulla superficie inversa della scheda di circuito stampato funge da sistema di coordinate.
+In questa sezione, ti viene chiesto di utilizzare il sensore magnetico per realizzare un dispositivo finalizzato a individuare le forme di due circuiti elettrici interrati. Il circuito elettrico è realizzato sulla superficie nascosta di una scheda a circuito stampato. Una lamina a griglia fissata sulla superficie inversa della scheda a circuito stampato funge da sistema di coordinate.
 
-Potete eseguire questo esperimento nel modo seguente. Impostare la piastra rotonda [15] in posizione orizzontale e fissare il polo corto. Il supporto del sensore [14] è vischiato sulla piastra rotonda. La scheda di circuiti stampati con il circuito elettrico sepolto [9] si trova piatta sulla scheda [11]. La scheda rotatoria è libera di ruotare nel piano orizzontale e di muoversi in due direzioni perpendicolari lungo le rotaie [10] e [12]. Collegare i conduttori della scheda di circuito stampato alla sorgente di corrente corrente di corrente continua regolabile [6], con il conduttore rosso al terminale positivo. Aggiusta la fonte di corrente corrente corrente per scegliere un valore della corrente nel circuito. Movendo la scheda di circuito stampato rispetto al sensore magnetico [13] e osservando il cambiamento del segnale di uscita $S$ del sensore, è possibile rilevare la posizione e la forma del circuito sepolto e anche la direzione della corrente nel circuito sepolto. Sono forniti alcuni fogli di griglia su scala più grande, nel caso ne aveste bisogno per risolvere questa domanda.
+È possibile eseguire questo esperimento nel modo seguente. Portare il disco rotondo [15] in posizione orizzontale e fissarlo all'asta corta. Il supporto del sensore [14] viene avvitato sul disco rotondo. La scheda a circuito stampato con il circuito elettrico interrato [9] giace piatta sul piatto girevole [11]. Il piatto girevole può ruotare liberamente nel piano orizzontale e può anche muoversi in due direzioni perpendicolari lungo i binari [10] e [12]. Collegare i conduttori della scheda a circuito stampato alla sorgente di corrente continua regolabile [6], con il conduttore rosso al terminale positivo. Regolare la sorgente di corrente continua per scegliere un valore della corrente nel circuito. Spostando la scheda a circuito stampato rispetto al sensore magnetico [13] e osservando la variazione del segnale di uscita $S$ del sensore, è possibile rilevare la posizione e la forma del circuito interrato, nonché la direzione della corrente nel circuito interrato. Sono forniti alcuni fogli a griglia su scala maggiore, nel caso in cui siano necessari per risolvere questa questione.
 
-**D.9** *(2.0 pt)* Disegnare un diagramma dei circuiti elettrici sepolti insieme alla direzione della corrente in essi sulle schede di griglia nella scheda delle risposte.
+**D.9** *(2,0 pt)* Disegna, sui fogli a griglia della Scheda delle risposte, uno schema dei circuiti elettrici interrati insieme alla direzione della corrente al loro interno.
 
 ### Appendice
 
-**1. Instruzioni per il multimetro**
+**1. Istruzioni per il multimetro**
 
-![Figura A1](_attaccamenti/APhO_2018_exp/APhO_2018_exp_p12_f1.png)
+![Figura A1](_attachments/APhO_2018_exp/APhO_2018_exp_p12_f1.png)
 
 **Figura A1**
 
-# # Cose # # Cose # # Cose #
+| # | Elemento | # | Elemento |
 |---|------|---|------|
- 1  Display  7  Terminal di misurazione 
-∙ 2 ∙ REL Key ∙ 8 ∙ Terminal di misurazione ∙ A
-♬ 3 ♬ TENERE LA TECCHIA ♬ 9 ♬ Scelte di funzione ♬
-♬ 4 Hz/DUTY Key ♬ 10 ♬ RISET Key ♬
-♬ 5 ♬ Terminal di misura ♬ 11 ♬ SELECT Key ♬
- 6  Terminal di misurazione (V/Ω/Hz)  12  RANGE Key 
+| 1 | Display | 7 | Terminale di misura (mA) |
+| 2 | Tasto REL | 8 | Terminale di misura (A) |
+| 3 | Tasto HOLD | 9 | Interruttore selettore funzione |
+| 4 | Tasto Hz/DUTY | 10 | Tasto RESET |
+| 5 | Terminale di misura (COM) | 11 | Tasto SELECT |
+| 6 | Terminale di misura (V/Ω/Hz) | 12 | Tasto RANGE |
 
-- Per evitare complicazioni non utilizzare le seguenti chiavi: REL Key [2], HOLD Key [3], Hz, DUTY Key [4], RESET Key [10].
-- Per accendere il multimetro e iniziare la misura, ruotare il switch del selettore di funzione [9] alla funzione desiderata.
-- Per misurare tensione e resistenza utilizzare il terminale di misurazione (V/Ω/Hz) [6] e il terminale di misurazione (COM) [5].
-- Per la misurazione della corrente utilizzare il terminale di misurazione (A) [8] e il terminale di misurazione (COM) [5] e la funzione A.
-- Il multimetro si spegne automaticamente circa 30 minuti dopo l'accensione. Rotare il switch del selettore di funzione in STOP e poi tornare alla funzione per continuare la misurazione.
+- Per evitare complicazioni, non utilizzare i seguenti tasti: tasto REL [2], tasto HOLD [3], Hz, tasto DUTY [4], tasto RESET [10].
+- Per accendere il multimetro e iniziare una misurazione, ruotare l'interruttore selettore delle funzioni [9] sulla funzione desiderata.
+- Utilizzare il terminale di misura (V/Ω/Hz) [6] e il terminale di misura (COM) [5] per misurare la tensione e la resistenza.
+- Utilizzare il terminale di misura (A) [8] e il terminale di misura (COM) [5], nonché la funzione A, per misurare la corrente.
+- Il multimetro si spegne automaticamente circa 30 minuti dopo l'accensione. Ruotare l'interruttore selettore delle funzioni su OFF e poi riportarlo sulla funzione desiderata per continuare la misurazione.
 
-Per evitare l' spegnimento automatico, premere il tasto SELECT mentre ruota il switch del selettore di funzione alla funzione desiderata.
+Per evitare lo spegnimento automatico, premere il tasto SELECT mentre si ruota l'interruttore di selezione della funzione sulla funzione desiderata.
 
 **2. La batteria**
 
-Il circuito della batteria è indicato in figura 2. A2. La batteria si accende quando si premono i pulsanti e si spegne quando viene rilasciato il pulsante.
+Il circuito della batteria è mostrato nella Fig. A2. La batteria viene attivata quando si preme il pulsante e disattivata quando si rilascia il pulsante.
 
-![Figura A2](_attaccamenti/APhO_2018_exp/APhO_2018_exp_p13_f2.png)
+![Figura A2](_attachments/APhO_2018_exp/APhO_2018_exp_p13_f2.png)
 
 **Figura A2**
 
-**3. Cassa di connessione sensore**
+**3. Cassetta di collegamento dei sensori**
 
-Prima di utilizzare il sensore, il cavo deve essere collegato alla scatola di connessione del sensore. Una volta collegato al sensore, i numeri etichettati sulla scatola corrispondono ai numeri di pin della figura 2.
+Prima di utilizzare il sensore, è necessario collegare il suo cavo alla cassetta di collegamento del sensore. Una volta che il sensore è collegato a questa cassetta, i numeri indicati sulla cassetta corrispondono ai numeri dei pin riportati nella Figura 2.
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/15CCvN-EJpWVhyGGMXpY5ch0_vH0jIhKK/view)
 **Topic:** [[Magnetism]], [[Circuits]]

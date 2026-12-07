@@ -150,4 +150,3 @@ The distance between the two sensors is = 0.294 m. Experiment: Using only the pr
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Block (object)|Block]], [[Inclined Plane (object)|Inclined Plane]], [[Magnet (object)|Magnet]], [[Capacitor (object)|Capacitor]], [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1mLy-qaWe_FsP1hdv1TTVeodOY-mkiBLL/view)
-

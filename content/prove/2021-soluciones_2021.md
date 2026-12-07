@@ -10,6 +10,11 @@ pdf: gare di altri paesi/Spagna/Samanca-locali/2021 soluciones_2021.pdf
 cluster: Fisica Moderna
 n_problemi: '2'
 tags:
+  - topic/newtonian-mechanics
+  - topic/rotational-dynamics
+  - topic/fluid-mechanics
+  - topic/modern-quantum-physics
+  - topic/circuits
   - kg/prova
   - anno/2021
   - paese/Spagna

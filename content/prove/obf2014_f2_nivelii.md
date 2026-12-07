@@ -9,7 +9,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2014 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,object/atom"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2014 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,object/atom,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -64,7 +64,7 @@ Consider a simple cubic crystal with a $a$ network parameter, in which each unit
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2014 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,object/atom"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2014 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,object/atom,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -119,7 +119,7 @@ Considering that only the cell with the numbered atoms, for atom 1, atoms 2, 4 a
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2014 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,object/atom"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2014 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,object/atom,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -150,13 +150,19 @@ Quante cellule unità ha un cristallo $1\,\text{cm}^3$ per un valore $a = 2\,\te
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Problem 3**
+**Question 3**
 
 How many unit cells does a crystal of $1\,\text{cm}^3$ have for a value of $a = 2\,\text{Å}$?
 
+**Topic:** [[Elasticity & Materials]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Atom (object)|Atom]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1Wie0mDG7GT52NNr320BHiPMeAB_qQ1Ll/view)
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2014 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,object/sphere,object/disk"></span>
+
+<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2014 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,object/sphere,object/disk,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -197,18 +203,24 @@ In ogni caso indicato, determinare **densità di imballaggio**  frazione dell'ar
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Problem 4**
+**Question 4**
 
-The packing of particles that make up a crystal: one wishes to pack rigid spheres of the same size. To simplify the problem treated by Kepler, let us suppose that instead of spheres we have identical disks — such as, for example, coins — and we wish to place the disks next to one another so as to obtain the maximum possible density. The figure shows two different arrangements:
+The packing of the constituent particles of a crystal: we wish to pack rigid spheres of the same size. To simplify the problem considered by Kepler, let us assume that, instead of spheres, we have identical disks—such as coins, for example—and we wish to place the disks next to one another so as to achieve the maximum possible density. The figure shows two different arrangements:
 
 - The packing shown in **(a)** is called **hexagonal packing**.
 - The packing shown in **(b)** is called **square packing**.
 
-In each of the cases shown, determine the **packing density** — the fraction of the total area occupied by the disks.
+In each of the cases shown, determine the **packing density**—the fraction of the total area occupied by the disks.
+
+**Topic:** [[Elasticity & Materials]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Symmetry Argument (metodo)|Symmetry Argument]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Sphere (object)|Sphere]], [[Disk (object)|Disk]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1Wie0mDG7GT52NNr320BHiPMeAB_qQ1Ll/view)
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2014 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,object/photon,object/electron,object/atom"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2014 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,object/photon,object/electron,object/atom,topic/wave-optics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -253,24 +265,32 @@ Determina il valore del segmento $\overline{ABC}$ in funzione dei parametri $d$ 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Photon (object)|Photon]], [[Electron (object)|Electron]], [[Atom (object)|Atom]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1Wie0mDG7GT52NNr320BHiPMeAB_qQ1Ll/view)
+**Risposta:** **2d sin θ** · *risposta dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
 **Question 5**
 
-In 1912 X-rays were used by Max von Laue, who showed that a crystalline solid can be used as a diffraction grating when subjected to electromagnetic radiation with wavelengths comparable to the separation between the ions. From von Laue's results, the Englishmen W. H. Bragg and his son W. L. Bragg showed how X-rays could scatter from atomic planes in the crystal.
+In 1912, X-rays were used by Max von Laue, who showed that a crystalline solid can be used as a diffraction grating when subjected to electromagnetic radiation with wavelengths comparable to the spacing between the ions. Based on von Laue's results, the British scientists W. H. Bragg and his son W. L. Bragg showed how X-rays could be scattered from atomic planes in the crystal.
 
-Although the process of X-ray diffraction by the crystal is complicated, we can imagine that the radiation is reflected by a family of parallel planes that extend through the atoms within the crystal. When X-rays strike the crystal, they are scattered by the crystalline structure in all directions: in some directions destructive interference occurs and in others constructive interference occurs.
+Although the process of X-ray diffraction by a crystal is complicated, we can imagine that the radiation is reflected by a family of parallel planes that extend through the atoms within the crystal. When X-rays strike the crystal, they are scattered by the crystal structure in all directions: in some directions, destructive interference occurs, and in others, constructive interference occurs.
 
-The figure shows an arrangement of ions in a cubic NaCl crystal. The dotted lines represent the intersections of the **Bragg planes** with the plane of the sheet. The figure shows the incident and reflected X-rays by the electrons in the atoms contained in the Bragg planes, where $d$ is the separation between the planes and $\theta$ is the angle of incidence measured with respect to the planes.
+The figure shows an arrangement of ions in a cubic NaCl crystal. The dotted lines represent the intersections of the **Bragg planes** with the plane of the page. The figure shows the X-rays incident on and reflected by the electrons in the atoms contained within the Bragg planes, where $d$ is the spacing between the planes and $\theta$ is the angle of incidence measured relative to the planes.
 
 For constructive interference to occur, the path difference $\overline{ABC}$ must be equal to an integer multiple of the wavelength of the incident X-ray.
 
 Determine the value of the segment $\overline{ABC}$ as a function of the parameters $d$ and $\theta$.
 
+**Topic:** [[Wave Optics]], [[Oscillations & Waves]]
+**Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Superposition Principle (metodo)|Superposition Principle]], [[Vector Decomposition (metodo)|Vector Decomposition]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Photon (object)|Photon]], [[Electron (object)|Electron]], [[Atom (object)|Atom]]
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1Wie0mDG7GT52NNr320BHiPMeAB_qQ1Ll/view)
+**Answer:** **2d sin θ** · *deduced answer, not official*
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2014 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF"></span>
+
+<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2014 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -309,17 +329,23 @@ b) Qual è la distanza tra i due torcedori (in linea retta)?
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Problem 6**
+**Question 6**
 
-Two fans are in a football stadium when they see the referee bring the whistle to his mouth to signal the end of the match. After $0{,}250\,\text{s}$ fan A hears the referee's whistle; fan B hears it after $0{,}155\,\text{s}$. It is known that the lines of sight from the fans to the referee form an angle of $90°$ with each other.
+Two fans are in a football stadium when they see the referee put the whistle to their mouth to signal the end of the match. After $0{,}250\,\text{s}$, fan A hears the referee's whistle; fan B, however, hears it after $0{,}155\,\text{s}$. It is known that the fans' lines of sight to the referee form an angle of $90°$ with each other.
 
 a) What are the distances from the fans to the referee?
 
 b) What is the distance between the two fans (in a straight line)?
 
+**Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Wie0mDG7GT52NNr320BHiPMeAB_qQ1Ll/view)
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2014 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,object/droplet"></span>
+
+<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2014 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,object/droplet,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -380,7 +406,7 @@ A vehicle, traveling in a straight line from point A to point B, has an engine p
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2014 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,object/ball"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2014 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,object/ball,topic/conservation-of-energy,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -432,7 +458,7 @@ What fraction of the initial energy is lost in the collision?
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2014 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,object/ball,object/projectile"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="OBF 2014 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/OBF,object/ball,object/projectile,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -487,7 +513,7 @@ With this data, determine the **start speed** and the **angle** at which the bal
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2014 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,object/gas,object/ball"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="OBF 2014 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/OBF,object/gas,object/ball,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -522,15 +548,21 @@ Supponiamo che l'interno della palla contenga un gas ideale e che la temperatura
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Problem 10**
+**Question 10**
 
-For a ball to be approved by the football federation, it must have certain characteristics. Among them is **pressure loss**: starting with a pressure of $0{,}8\,\text{bar}$ at sea level, a maximum loss of $20\%$ in $72\,\text{horas}$ is acceptable.
+For a ball to be approved by the football federation, it must have certain characteristics. Among these is **pressure loss**: starting with a pressure of $0{,}8\,\text{bar}$ at sea level, a maximum loss of $20\%$ over $72\,\text{horas}$ is acceptable.
 
-Suppose the interior of the ball contains an ideal gas and that the temperature and volume are constant. What maximum fraction of gas can be released from the ball so that it is still recognized by the federation?
+Suppose the interior of the ball contains an ideal gas and that the temperature and volume are constant. What is the maximum fraction of the gas that can be released from the ball and still allow the ball to be recognized by the federation?
+
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Gas (object)|Gas]], [[Ball (object)|Ball]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Wie0mDG7GT52NNr320BHiPMeAB_qQ1Ll/view)
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2014 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,object/satellite"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="OBF 2014 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/OBF,object/satellite,topic/gravitation,topic/astrophysics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -588,7 +620,7 @@ What's the delay in each residence from the time of the event?
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2014 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="OBF 2014 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/OBF,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -623,8 +655,14 @@ Che frazione della superficie della piscina è illuminata?
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Problem 12**
+**Question 12**
 
-A monochromatic light source is installed at the center of the bottom of a swimming pool. This pool has a length of $10\,\text{m}$, a width of $5\,\text{m}$ and approximately a depth of $1{,}61\,\text{m}$, and is filled with water with refractive index $n_{\text{água}} = \tfrac{4}{3}$. The refractive index of air is $n_{\text{ar}} = 1$ and the pool walls do not reflect light.
+A monochromatic light source is installed at the center of the bottom of a swimming pool. This pool is $10\,\text{m}$ long, $5\,\text{m}$ wide, and approximately $1{,}61\,\text{m}$ deep, and it is filled with water having a refractive index of $n_{\text{água}} = \tfrac{4}{3}$. The refractive index of air is $n_{\text{ar}} = 1$, and the walls of the pool do not reflect light.
 
 What fraction of the pool surface is illuminated?
+
+**Topic:** [[Geometric Optics]]
+**Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Wie0mDG7GT52NNr320BHiPMeAB_qQ1Ll/view)

@@ -275,4 +275,3 @@ Part B: Thickness of the thick slide (S2) (1.6 points) Return to the setup for P
 **Objects:** [[Lens (object)|Lens]], [[Screen (object)|Screen]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/17-SZiVC15ZucSpgKWcmYSvlEH8wpqP35/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1rXDeByc2qcVpXGel1A4kTtANPn9saQvG/view)
-

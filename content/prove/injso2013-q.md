@@ -44,6 +44,7 @@ Quale dei seguenti ecosistemi mostrerà la massima fissazione del carbonio in me
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -82,6 +83,7 @@ L' emoglobina ha una massima affinità con il
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -120,6 +122,7 @@ Quale dei seguenti è un carattere comune mostrato sia dai bryofiti che dai pter
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -170,6 +173,7 @@ Gli uno (s) che sono sempre verticali sono
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -208,6 +212,7 @@ Il quotiente respiratorio (R.Q.) è definito come il rapporto tra il volume di $
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -311,6 +316,7 @@ La seguente immagine raffigura l'organizzazione interna (anatomia) delle struttu
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -363,6 +369,7 @@ Come si vede nell'immagine, alcune molecole di zucchero si sono spostate nella r
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -429,6 +436,7 @@ Quale delle seguenti combinazioni corrisponde correttamente ai dati rappresentat
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -467,6 +475,7 @@ I gemelli monozigoti hanno
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -531,6 +540,7 @@ In base alle informazioni fornite, quale delle seguenti opzioni ritiene rapprese
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -569,6 +579,7 @@ Una sezione di un tessuto è stata studiata per la composizione di vari organell
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -607,6 +618,7 @@ La cartilagine è un tessuto connettivo che liscia le superfici ossee delle arti
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -655,6 +667,7 @@ IV. Trasmettono messaggi dai recettori sensoriali al SNC.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -693,6 +706,7 @@ L'epitelio di transizione linee la superficie interna della vescica urinaria e d
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -731,6 +745,7 @@ Anna sta studiando l'assorbimento del sale dalle radici di una pianta. Quale del
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -769,6 +784,7 @@ Una pianta rara in un giardino botanico è stata infetta da funghi specifici che
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -807,6 +823,7 @@ In una colonna d'apici ci sono migliaia di api lavoratrici che svolgono numerose
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -845,6 +862,7 @@ In alcune specie vegetali il colore rosso dei fiori è incompletamente dominante
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -897,6 +915,7 @@ I caratteri esposti dai monocotilledoni sono:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -935,6 +954,7 @@ Quale delle seguenti secrezioni del canale alimentare umano NON contiene enzimi?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -973,6 +993,7 @@ Gli esseri umani sono chiamati animali ureotali perché escludono l'azoto princi
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -1019,6 +1040,7 @@ Dopo l'intensificazione dell'attività agricola si è notato un notevole aumento
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -1065,6 +1087,7 @@ Quale degli organismi sopra indicati ha la probabilità di mostrare una concentr
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -1103,6 +1126,7 @@ Un esperto agricoltore suggerisce all'agricoltore di ridurre al minimo l'uso di 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -1141,6 +1165,7 @@ La densità dell'acqua a temperatura ambiente è di 1 g/ml (mililitro). Consider
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Droplet (object)|Droplet]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -1179,6 +1204,7 @@ La densità dell'acqua a temperatura ambiente è di 1 g/ml (mililitro). Consider
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -1217,6 +1243,7 @@ Gli ossidi sono acidi, basici o anforetici in base al loro carattere metallico o
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -1255,6 +1282,7 @@ Gli ossidi sono acidi, basici o anforetici in base al loro carattere metallico o
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -1301,6 +1329,7 @@ III. Il - Solidamente in gas.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -1351,6 +1380,7 @@ L' effetto Tyndall è osservato in:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -1389,6 +1419,7 @@ Un composto utilizzato per la pulizia con fini idrofobico e idrofilo è
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -1427,6 +1458,7 @@ L'idrogenazione è una reazione in cui l'idrogeno viene aggiunto a un composto. 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -1502,6 +1534,7 @@ Il numero atomico determina la proprietà chimica di un elemento. Essa decide an
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -1523,7 +1556,7 @@ Riya took two containers in which chlorine and oxygen are kept under STP with bo
 **Topic:** [[Chemistry]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Gas (object)|Gas]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
 
 
@@ -1541,7 +1574,7 @@ Riya ha preso due contenitori in cui il cloro e l' ossigeno sono conservati sott
 **Topic:** [[Chemistry]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Gas (object)|Gas]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
 
 
@@ -1622,6 +1655,7 @@ Il processo di produzione dell'ammoniaca di Haber è un processo industriale imp
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -1660,6 +1694,7 @@ Le piante di canna da zucchero sono uno dei più efficienti convertitori di una 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -1698,6 +1733,7 @@ Un composto solido X è stato trattato con un Y liquido. Durante la reazione si 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -1736,6 +1772,7 @@ X è un membro della serie di alcheni con una massa molecolare 28 amu. 200 cm3 X
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -1774,6 +1811,7 @@ La reazione termite è una delle reazioni importanti nell'industria metalurgica.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -1820,6 +1858,7 @@ III. Il Calcinazione.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -1872,6 +1911,7 @@ Le dichiarazioni corrette relative al BEC sono:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -1910,6 +1950,7 @@ Quale dei seguenti elementi ha la tendenza più forte a formare anioni?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.15](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -1948,6 +1989,7 @@ Gli alidi di sodio sono solubili in acqua. Organizzare questi halidi nell'ordine
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.15](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -1986,6 +2028,7 @@ Per una reazione redox tra un mol di dicromato di potassio e $x$ mol di acido cl
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.15](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -2024,6 +2067,7 @@ Rahul ha gettato 150 g di marmo in un 1 kg di soluzione di HCl contenente 0,1 di
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.15](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -2062,6 +2106,7 @@ Alcalino $\text{KMnO}_4$ è stato aggiunto alla sostanza A e riscaldato. Il prod
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.15](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -2100,6 +2145,7 @@ Organizzare i seguenti elementi nell'ordine crescente dei loro raggi atomici.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.16](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -2142,6 +2188,7 @@ Estimare l'ordine di grandezza della pressione in $\text{N/m}^2$ esercitata sull
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.16](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -2194,6 +2241,7 @@ Le espressioni corrette sono:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.16](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -2246,6 +2294,7 @@ Qui $p_x$ e $p_y$ sono rispettivamente $x$ e $y$ componenti di quantità di moto
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.16](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -2271,7 +2320,7 @@ Under which of the above conditions does the monkey continue to see her image?
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Pulley (object)|Pulley]], [[Mirror (object)|Mirror]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Pulley (object)|Pulley]], [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.17](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
 **Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
@@ -2294,8 +2343,9 @@ In quali delle condizioni sopra indicate la scimmia continua a vedere la sua imm
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Pulley (object)|Pulley]], [[Mirror (object)|Mirror]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Pulley (object)|Pulley]], [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.17](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -2334,6 +2384,7 @@ Una lente è tenuta direttamente sopra una matita sdraiata su un pavimento e ne 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.17](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -2372,6 +2423,7 @@ Una palla di acciaio viene abbassata da un'altezza di 1 m su una superficie oriz
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.17](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -2410,6 +2462,7 @@ Una lavastoviglie circolare è riscaldata uniformemente. Selezionare la frase co
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.17](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -2448,6 +2501,7 @@ I libri A e B sono fatti di carta dello stesso rotolio. Le dimensioni del libro 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.18](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -2486,6 +2540,7 @@ Un solido caldo a temperatura $t_1$ viene inserito in un liquido fresco a temper
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.18](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -2524,6 +2579,7 @@ Un sprinter di 100 m aumenta uniformemente la sua velocità dal riposo a un ritm
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.18](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -2562,6 +2618,7 @@ La pioggia sta cadendo verticalmente a una velocità di 1,7 m/s. Una ragazza cam
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.18](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -2600,6 +2657,7 @@ La pressione atmosferica sulla superficie terrestre è $P_a$ N/m2. Una tabella d
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.18](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -2638,6 +2696,7 @@ Il rapporto tra dimensioni dell'atomo e dimensioni del nucleo è tipicamente:
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Atom (object)|Atom]], [[Nucleus (object)|Nucleus]]
 **Fonte:** [Testo (PDF) — p.18](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -2676,6 +2735,7 @@ Una miscela di 50 g di ghiaccio e 50 g di acqua, entrambe a 0°C, è conservata 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Calorimeter (object)|Calorimeter]]
 **Fonte:** [Testo (PDF) — p.19](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -2695,7 +2755,7 @@ In a heating experiment in which heat is supplied at a steady rate it was noted 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.19](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
 **Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
@@ -2712,8 +2772,9 @@ In un esperimento di riscaldamento in cui il calore viene fornito a velocità co
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.19](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -2764,6 +2825,7 @@ L'opzione corretta è:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.19](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -2802,6 +2864,7 @@ In una calda e secca giornata estiva un ragazzo si trova tra scogliere verticali
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.19](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -2840,6 +2903,7 @@ Un carico che abbia una resistenza di 10 Ω deve essere collegato ad una aliment
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.20](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -2878,6 +2942,7 @@ Le cariche puntate $q_1 = +1\ \mu\text{C}$ e $q_2$, la cui magnitudine è $64/27
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Point Charge (object)|Point Charge]], [[Droplet (object)|Droplet]]
 **Fonte:** [Testo (PDF) — p.20](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -2948,6 +3013,7 @@ Quali delle affermazioni sopra esposte sono corrette?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.20](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -3031,6 +3097,7 @@ Considerando che la Terra e il Sole sono oggetti sferici, la quantità di energi
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Star (object)|Star]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.21](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -3069,6 +3136,7 @@ Una cucina solare utilizzata per il riscaldamento dell'acqua ha un pannello sola
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.22](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -3107,6 +3175,7 @@ Gli astronomi hanno scoperto un pianeta che orbita attorno a una stella vicina. 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.22](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)
 
 
 
@@ -3145,3 +3214,4 @@ L'indice di rifrazione assoluta del medio $P$ è di 1,5. Quando la luce incide s
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.22](https://drive.google.com/file/d/1Fxh3U77_7wuo0Idc_ipxESdiF4ps0L3D/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf)

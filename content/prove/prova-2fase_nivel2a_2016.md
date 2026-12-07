@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Brasile 2016 · Fase 2 · Livello 2 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Termodinamica,object/cylinder,object/block"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Brasile 2016 · Fase 2 · Livello 2 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Termodinamica,object/cylinder,object/block,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -69,72 +69,47 @@ Ensino Médio
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quesito 1 (esclusivo per gli studenti della prima classe) - Con l'intento di studiare la galleggiabilità dei corpi, uno studente ha utilizzato due blocchi cilindrici, di volumi $V$ e $6V$, rispettivamente, per costruire un'unica pezzo come illustrato nella figura (I). Successivamente, il pezzo è stato fatto galleggiare in acqua in due modi diversi, A e B, come mostrato nelle figure (II) e (III). Dopo un'osservazione attenta, lo studente ha verificato che nel modo A, i 2/3 del volume del blocco maggiore erano immersi, mentre nel modo B una frazione f del volume del blocco maggiore era immersa. Determinare il valore di f.
+Domanda 1 (esclusiva per gli studenti del 1° anno) - Con l'intento di studiare il galleggiamento dei corpi, uno studente ha utilizzato due blocchi cilindrici, di volumi $V$ e $6V$ rispettivamente, per costruire un pezzo unico come illustrato nella figura (I). Successivamente, il pezzo è stato messo a galleggiare nell'acqua in due modi diversi, A e B, come mostrato nelle figure (II) e (III). Dopo un'attenta osservazione, lo studente ha verificato che nel modo A 2/3 del volume del blocco più grande è rimasto sommerso, mentre nel modo B una frazione f del volume del blocco più grande è rimasta sommersa. Determina il valore di f.
 
 Figura I
 
-Figura II (modo A) Figura III (modo B)
+Figura II (modalità A) Figura III (modalità B)
 
-LEGGI ATTENTAMENTE LE ISTRUZIONI DI SEGUITO
+LEGGI ATTENTAMENTE LE ISTRUZIONI SOTTOSTANTI
 
-1 - Questo esame è destinato esclusivamente agli studenti delle prime e seconde classi del Liceo.
-Contiene 12 (dodici) domande.
-2 - La prova è composta da due tipi di domande: I) Domande a risposta diretta e
-II) Domande a risposta aperta. Nelle domande a risposta diretta verrà considerata solo la risposta finale nella correzione, mentre nelle domande a risposta aperta, se il risultato finale non sarà corretto, lo svolgimento potrebbe essere preso in considerazione per il punteggio finale, secondo i criteri di correzione adottati.
-3 - Gli studenti della prima classe possono scegliere liberamente al massimo quattro domande a risposta diretta e quattro domande a risposta aperta.
-4 - Gli studenti della seconda classe devono inoltre rispondere a quattro domande a risposta diretta e quattro domande a risposta aperta che non sono indicate come "esclusive per gli studenti della prima classe".
-5 - Il quaderno delle risposte contiene istruzioni che devono essere lette con attenzione prima dell'inizio della prova.
-6 - Tutti i risultati numerici devono essere espressi in unità del Sistema Internazionale e secondo le istruzioni specifiche della domanda.
-7 - La durata di questo esame è di 4 (quattro) ore, e lo studente deve rimanere in aula per almeno 60 (sessanta) minuti.
+1 - Questa prova è destinata esclusivamente agli studenti del 1° e del 2° anno del Liceo. Contiene 12 (dodici) quesiti. 2 - La prova è composta da due tipi di quesiti: I) quesiti a risposta diretta e II) quesiti a risposta aperta. Nei quesiti a risposta diretta, nella correzione sarà presa in considerazione solo la risposta finale, mentre nei quesiti a risposta aperta, qualora il risultato finale non sia corretto, lo svolgimento potrà essere considerato nel punteggio finale, in conformità ai criteri di correzione adottati. 3 - Gli studenti del 1° anno devono scegliere liberamente al massimo quattro quesiti a risposta diretta e quattro quesiti a risposta aperta. 4 - Anche gli studenti del 2° anno devono rispondere a quattro quesiti a risposta diretta e a quattro quesiti a risposta aperta che non siano indicati come “esclusivi per gli studenti del 1° anno”. 5 - Il Foglio delle risposte contiene istruzioni che devono essere lette attentamente prima dell'inizio della prova. 6 - Tutti i risultati numerici devono essere espressi in unità del Sistema Internazionale e seguendo le istruzioni specifiche del quesito. 7 - La durata di questa prova è di 4 (quattro) ore; lo studente deve rimanere in aula per almeno 60 (sessanta) minuti. Se necessario, e salvo diversa indicazione, usare: Velocità della luce nel vuoto = $3{,}0\times10^8$ m/s; $g = 10\ \text{m/s}^2$; 1hp = 750 W; $\sqrt{2} = 1{,}4$; $\sqrt{3} = 1{,}7$; $\sqrt{5} = 2{,}2$; $\pi$ = 3; $\text{sen}\,30^\circ = 0{,}5$; $\cos 30^\circ = 0{,}85$; 1atm = $10^5$ Pa; 1L = $1.000\ \text{cm}^3$; Densità dell'acqua liquida $\rho = 1{,}00\ \text{g/cm}^3$ LIVELLO II
 
-Se necessario, e salvo diversa indicazione, usare:
-Velocità della luce nel vuoto = $3{,}0\times10^8$ m/s; $g = 10\ \text{m/s}^2$; 1hp = 750 W;
-$\sqrt{2} = 1{,}4$; $\sqrt{3} = 1{,}7$; $\sqrt{5} = 2{,}2$; $\pi$ = 3; $\text{sen}\,30^\circ = 0{,}5$; $\cos 30^\circ = 0{,}85$; 1atm = $10^5$ Pa; 1L = $1.000\ \text{cm}^3$;
-Densità dell'acqua liquida $\rho = 1{,}00\ \text{g/cm}^3$
+Scuola secondaria di secondo grado, 1a e 2a classe
 
-LIVELLO II
-
-Scuola Superiore
-prime e seconde classi
+**Topic:** [[Fluid Mechanics]]
+**Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Block (object)|Block]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1tHpc5GtBBzyO1JnmNj--SLcUkHDefZJF/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 1 (exclusive for first-year students) – In order to study the flotation of bodies, a student used two cylindrical blocks with volumes $V$ and $6V$, respectively, to construct a single piece as illustrated in Figure (I). Subsequently, the piece was made to float in water in two different ways, A and B, as shown in Figures (II) and (III). After careful observation, the student verified that in mode A, 2/3 of the volume of the larger block was submerged, while in mode B a fraction f of the volume of the larger block was submerged. Determine the value of f.
+Question 1 (exclusive to 1st-year students) - With the intention of studying the floating of bodies, a student used two cylindrical blocks, with volumes $V$ and $6V$ respectively, to construct a single piece as illustrated in figure (I). The piece was then made to float in water in two different ways, A and B, as shown in figures (II) and (III). After careful observation, the student found that in mode A, 2/3 of the volume of the larger block was submerged, whereas in mode B, a fraction f of the volume of the larger block was submerged. Determine the value of f.
 
 Figure I
 
-Figure II (mode A) Figure III (mode B)
+Figure II (Mode A) Figure III (Mode B)
 
 READ THE INSTRUCTIONS BELOW CAREFULLY
 
-1 - This exam is exclusively for students in the 1st and 2nd years of High School.
-It contains 12 (twelve) questions.
+1 - This test is intended exclusively for students in the 1st and 2nd years of upper secondary education. It contains 12 (twelve) questions. 2 - The test consists of two types of questions: I) Direct-Response Questions and II) Open-Response Questions. For direct-response questions, only the final answer will be considered in grading; for open-response questions, if the final result is incorrect, the working out may be taken into account in the final score in accordance with the grading criteria adopted. 3 - Students in the 1st year must freely choose at most four direct-response questions and four open-response questions. 4 - Students in the 2nd year must also answer four direct-response questions and four open-response questions that are not marked as "exclusive to 1st-year students". 5 - The Answer Booklet contains instructions that must be read carefully before the test begins. 6 - All numerical results must be expressed in units of the International System of Units and in accordance with the specific instructions for each question. 7 - The duration of this test is 4 (four) hours, and students must remain in the room for at least 60 (sixty) minutes. If necessary, and unless otherwise indicated, use: Speed of light in a vacuum = $3{,}0\times10^8$ m/s; $g = 10\ \text{m/s}^2$; 1 hp = 750 W; $\sqrt{2} = 1{,}4$; $\sqrt{3} = 1{,}7$; $\sqrt{5} = 2{,}2$; $\pi$ = 3; $\text{sen}\,30^\circ = 0{,}5$; $\cos 30^\circ = 0{,}85$; 1 atm = $10^5$ Pa; 1 L = $1.000\ \text{cm}^3$; Density of liquid water $\rho = 1{,}00\ \text{g/cm}^3$ LEVEL II
 
-2 - The exam consists of two types of questions: I) Direct Response Questions and II) Open-Response Questions. In direct response questions, only the final answer will be considered during grading, whereas in open-response questions, if the final result is incorrect, partial credit may be awarded based on the correctness of the solution process according to the established grading criteria.
+Upper Secondary School, 1st and 2nd Years
 
-3 - Students in the 1st year may freely choose up to four direct response questions and up to four open-response questions.
-
-4 - Students in the 2nd year must also answer four direct response questions and four open-response questions that are not marked as "exclusive for 1st-year students."
-
-5 - The Answer Booklet contains instructions that must be carefully read before starting the exam.
-
-6 - All numerical results must be expressed in SI units and according to any specific instructions provided by the question.
-
-7 - The duration of this exam is 4 (four) hours, and students must remain in the examination room for at least 60 (sixty) minutes.
-
-If necessary, and unless otherwise specified, use:
-Speed of light in vacuum = $3{,}0\times10^8$ m/s; $g = 10\ \text{m/s}^2$; 1 hp = 750 W;
-$\sqrt{2} = 1{,}4$; $\sqrt{3} = 1{,}7$; $\sqrt{5} = 2{,}2$; $\pi$ = 3; $\text{sen}\,30^\circ = 0{,}5$; $\cos 30^\circ = 0{,}85$; 1 atm = $10^5$ Pa; 1 L = $1.000\ \text{cm}^3$;
-Density of liquid water $\rho = 1{,}00\ \text{g/cm}^3$
-
-LEVEL II
-
-High School
-1st and 2nd years
+**Topic:** [[Fluid Mechanics]]
+**Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Block (object)|Block]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1tHpc5GtBBzyO1JnmNj--SLcUkHDefZJF/view)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Brasile 2016 · Fase 2 · Livello 2 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Termodinamica"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Brasile 2016 · Fase 2 · Livello 2 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Termodinamica,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -158,33 +133,29 @@ cúbicas, o volume de uma piscina com capacidade máxima de 27.000 litros.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 2 (esclusiva per la prima elementare) - Metrologia è evoluta lentamente, e con
-La diversità nel Medioevo fino all'uniformità attuale, che ha portato al Sistema Internazionale
-di unità. Il primo tentativo di unificazione delle misure è avvenuto in Portogallo nel secolo scorso.
-XIV, che stabilisce l'Alna come un'antica unità di misura per i capi, la cui lunghezza è di
-corrisponde a tre palme. Supponiamo che, invece del metro, l'unità di base di lunghezza
-- Se fosse Alna. Considerando che ogni palma è pari a 20 cm,
-i cubic, il volume di una piscina con una capacità massima di 27.000 litri.
+Domanda 2 (esclusiva per gli studenti del 1° anno) - La metrologia è evoluta lentamente, con molta diversità nel Medioevo, fino all'attuale uniformità, dando origine al Sistema Internazionale di Unità di Misura. Il primo tentativo di unificazione delle misure ebbe luogo in Portogallo nel XIV secolo, stabilendo l'Alna come antica unità di misura per i tessuti, la cui lunghezza corrisponde a tre palmi. Si supponga che, invece del metro, l'unità di base attuale di lunghezza fosse l'Alna. Considerando che ogni palmo equivale a 20 cm, determinare, in Alne cubiche, il volume di una piscina con capacità massima di 27.000 litri.
 
 **Topic:** [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]]
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1tHpc5GtBBzyO1JnmNj--SLcUkHDefZJF/view)
+**Risposta:** **125** · *risposta dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 2 (exclusive for first-year students) – Metrology evolved slowly, with great diversity during the Middle Ages until achieving current uniformity, resulting in the International System of Units. The first attempt at unifying measurements occurred in Portugal in the 14th century, establishing the Alna as an ancient unit of measure for cloth, whose length corresponds to three palms. Suppose that, instead of the meter, the current basic unit of length were the Alna. Considering that each palm equals 20 cm, determine, in cubic Alnas, the volume of a swimming pool with a maximum capacity of 27,000 liters.
+Question 2 (exclusive to first-year students) - Metrology evolved slowly and with great diversity during the Middle Ages until the present uniformity, resulting in the International System of Units. The first attempt to unify measures took place in Portugal in the 14th century, establishing the Alna as an old unit of measurement for cloth, with a length corresponding to three spans. Suppose that, instead of the metre, the current basic unit of length were the Alna. Given that each span equals 20 cm, determine, in cubic Alnas, the volume of a swimming pool with a maximum capacity of 27,000 litres.
 
-(a) 1.0
-(b) 3.0
-(A.) 27.0
-(B.) 100.0
-(C.) 300.0
+**Topic:** [[Order-of-Magnitude Estimation]]
+**Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]]
+**Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1tHpc5GtBBzyO1JnmNj--SLcUkHDefZJF/view)
+**Answer:** **125** · *deduced answer, not official*
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Brasile 2016 · Fase 2 · Livello 2 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Termodinamica"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Brasile 2016 · Fase 2 · Livello 2 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Termodinamica,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -206,12 +177,7 @@ $20\ ^\circ\text{C}$ e a temperatura externa é $10\ ^\circ\text{C}$?
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 3 - In regioni fredde si utilizzano riscaldatori per aumentare la temperatura in
-ambienti chiusi. Per evitare sprechi di energia, occorre tenere conto della
-perdita di calore attraverso le pareti e le finestre della casa. Considera, per esempio, una finestra di
-di una larghezza di 0,7 m, di una altezza di 1,2 m e di una spessura di 12 mm e di una conducibilità termico di
-0,8 W/m.K. Con quale potenza il calore viene perso da questa finestra quando la temperatura interna è
-$20\ ^\circ\text{C}$ e la temperatura esterna è $10\ ^\circ\text{C}$?
+Domanda 3 - Nelle regioni fredde si usano gli scaldabagni per aumentare la temperatura negli ambienti chiusi. Per evitare sprechi di energia, è necessario tenere conto della perdita di calore attraverso le pareti e le finestre della casa. Si consideri, ad esempio, una finestra di vetro con larghezza di 0,7 m, altezza di 1,2 m, spessore di 12 mm e conducibilità termica di 0,8 W/m·K. Con quale potenza il calore viene perso attraverso questa finestra quando la temperatura interna è $20\ ^\circ\text{C}$ e la temperatura esterna è $10\ ^\circ\text{C}$?
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
@@ -221,12 +187,7 @@ $20\ ^\circ\text{C}$ e la temperatura esterna è $10\ ^\circ\text{C}$?
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question No 3 - In cold regions heaters are used to increase the temperature in the
-closed environments. In order to avoid waste of energy, it is necessary to take into account the
-heat loss through the walls and windows of the house. Consider, for example, a window of
-Glass of a width of 0,7 m, a height of 1,2 m and a thickness of 12 mm and a thermal conductivity of
-0,8 W/m.K. How much heat is lost through this window when the internal temperature is
-$20\ ^\circ\text{C}$ and the external temperature is $10\ ^\circ\text{C}$?
+Question 3 - In cold regions, heaters are used to raise the temperature in enclosed spaces. To avoid wasting energy, it is necessary to take into account the heat loss through the walls and windows of the house. Consider, for example, a glass window that is 0.7 m wide, 1.2 m high, and 12 mm thick, with a thermal conductivity of 0.8 W/m·K. At what power is heat lost through this window when the internal temperature is $20\ ^\circ\text{C}$ and the external temperature is $10\ ^\circ\text{C}$?
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
@@ -236,7 +197,7 @@ $20\ ^\circ\text{C}$ and the external temperature is $10\ ^\circ\text{C}$?
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Brasile 2016 · Fase 2 · Livello 2 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Termodinamica,object/cylinder,object/piston,object/gas"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Brasile 2016 · Fase 2 · Livello 2 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Termodinamica,object/cylinder,object/piston,object/gas,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -263,17 +224,9 @@ Compressão
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 4 - Motori a combustione sono macchine termiche che usano il calore generato dalla
-il combustibile per produrre lavoro meccanico. Questo lavoro può essere utilizzato per
-per esempio, per muovere un veicolo. Le figure di seguito rappresentano un motore che ha
-Solo due fasi, l'espansione, che si verifica alla pressione costante $P_\text{exp} = 300\ \text{kPa}$, e la
-compressione, che si verifica a pressione costante $P_\text{com} = 100\ \text{kPa}$. Il cilindro ha un diametro di 10 cm
-e la differenza tra le posizioni più alte e le più basse raggiunte dal pistone è di 20 cm.
-Considera $\pi$ = 3 e che le transizioni tra le fasi isobariche sono isocoriche. Calcola il
-il lavoro prodotto dal motore ad ogni rotazione completa.
+Domanda 4 - I motori a combustione interna sono macchine termiche che utilizzano il calore generato dalla combustione del combustibile per produrre lavoro meccanico. Questo lavoro può essere impiegato, ad esempio, per mettere in movimento un veicolo. Le figure sottostanti rappresentano un motore che ha solo due fasi: l'espansione, che avviene a pressione costante $P_\text{exp} = 300\ \text{kPa}$, e la compressione, che avviene a pressione costante $P_\text{com} = 100\ \text{kPa}$. Il cilindro ha un diametro di 10 cm e la differenza tra la posizione più alta e quella più bassa raggiunte dal pistone è di 20 cm. Si consideri $\pi$ = 3 e si supponga che le transizioni tra le fasi isobare siano isocore. Calcolare il lavoro prodotto dal motore ad ogni rotazione completa.
 
-Sviluppo
-Compressione
+Espansione Compressione
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -283,17 +236,9 @@ Compressione
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 4 - Combustion engines are thermal machines that use heat generated by
-burning the fuel to produce mechanical work. This work can be used by
-For example, to move a vehicle. The figures below represent an engine that has
-only two steps, the expansion, which occurs at constant pressure $P_\text{exp} = 300\ \text{kPa}$, and the
-Compression, which occurs at constant pressure $P_\text{com} = 100\ \text{kPa}$. The cylinder is 10 cm in diameter
-and the difference between the highest and lowest positions reached by the piston is 20 cm.
-Consider $\pi$ = 3 and that the transitions between isobaric stages are isocoric. Calculate the
-The engine's output at each full rotation.
+Question 4 - Internal combustion engines are heat engines that use the heat generated by fuel combustion to produce mechanical work. This work can be used, for example, to move a vehicle. The figures below depict an engine with only two stages: expansion, which occurs at constant pressure $P_\text{exp} = 300\ \text{kPa}$, and compression, which occurs at constant pressure $P_\text{com} = 100\ \text{kPa}$. The cylinder has a diameter of 10 cm, and the difference between the highest and lowest positions reached by the piston is 20 cm. Consider $\pi$ = 3 and assume that the transitions between the isobaric stages are isochoric. Calculate the work produced by the engine per complete revolution.
 
-Expansion
-Compression
+Expansion Compression
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -303,7 +248,7 @@ Compression
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Brasile 2016 · Fase 2 · Livello 2 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Termodinamica,object/lens"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Brasile 2016 · Fase 2 · Livello 2 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Termodinamica,object/lens,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -329,16 +274,7 @@ lentes como delgadas (espessura desprezível) e justapostas.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 5 - La figura seguente rappresenta l'occhio di una persona miope che osserva un oggetto
-di cui i raggi di luce raggiungono l'occhio praticamente paralleli. Se o
-se l'oggetto fosse osservato da una persona con una vista normale, i raggi sarebbero
-concentrate in un punto sulla retina, in fondo all'occhio. La figura mostra che quando una
-la persona miope osserva un punto lontano dove i raggi si incrociano in un punto precedente la retina,
-formando su di essa un cerchio che il miope vede come un buco. Sapendo che il globo oculare
-Il diametro della pupilla mostrata è di 2,4 cm, il diametro della pupilla mostrata è di 2,5 mm e i
-i raggi formano una macchia circolare di 0,5 mm di diametro sulla retina,
-focale combinata dei lenti (cornea e cristallina) che convergono i raggi luminosi. Trattalo
-lente come sottili e giustaposte.
+Domanda 5 - La figura sottostante rappresenta l'occhio di una persona miope che osserva un oggetto puntiforme molto distante, dal quale i raggi di luce giungono all'occhio praticamente paralleli. Se lo stesso oggetto fosse osservato da una persona con vista normale, i raggi sarebbero concentrati in un punto sulla retina, sul fondo dell'occhio. La figura mostra che, quando una persona miope osserva un punto distante, i raggi si incrociano in un punto anteriore alla retina, formando su di essa un cerchio che il miope vede come una macchia sfocata. Sapendo che il bulbo oculare mostrato ha un diametro di 2,4 cm, che la pupilla mostrata ha un diametro di 2,5 mm e che i raggi formano una macchia circolare di 0,5 mm di diametro sulla retina, determina la distanza focale combinata delle lenti (cornea e cristallino) che convergono i raggi luminosi. Tratta le lenti come sottili (spessore trascurabile) e affiancate.
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Ray Tracing (metodo)|Ray Tracing]]
@@ -348,16 +284,7 @@ lente come sottili e giustaposte.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 5 - The figure below represents the eye of a nearsighted person looking at an object
-The point of the eye is very distant, from which the rays of light reach the eye almost parallel. Se o
-Even if an object were observed by a person with normal vision, the rays would be
-concentrated at a point on the retina, at the bottom of the eye. The figure shows that when a
-A nearsighted person observes a distant point where the rays intersect at a point anterior to the retina.
-forming a circle over it that the myopic sees as a blur. Knowing that the eyeball
-The pupil shown has a diameter of 2.4 cm, the pupil shown has a diameter of 2.5 mm and the pupils
-radiation forms a circular 0.5 mm diameter spot over the retina, find the distance
-the combined focal length of the lenses (cornea and lens) converging the light rays. Treat the
-lenses such as thin (negligible thickness) and straight.
+Question 5 - The figure below shows the eye of a myopic person observing a very distant point object, from which the light rays reach the eye practically parallel. If the same object were observed by a person with normal vision, the rays would be focused at a point on the retina at the back of the eye. The figure shows that when a myopic person observes a distant point, the rays intersect at a point in front of the retina, forming on the retina a circle that the myopic person sees as a blur. Given that the eyeball shown has a diameter of 2.4 cm, that the pupil shown has a diameter of 2.5 mm, and that the rays form a circular spot 0.5 mm in diameter on the retina, find the combined focal length of the lenses (cornea and lens) that converge the light rays. Treat the lenses as thin (negligible thickness) and juxtaposed.
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Ray Tracing (metodo)|Ray Tracing]]
@@ -367,7 +294,7 @@ lenses such as thin (negligible thickness) and straight.
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Brasile 2016 · Fase 2 · Livello 2 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Termodinamica"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Brasile 2016 · Fase 2 · Livello 2 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Termodinamica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -393,43 +320,33 @@ PARTE II – QUESTÕES DE RESPOSTA ABERTA
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 6 - Si afferma che il 60% delle azioni motrici nel gioco di volley-ball sono costituite da
-Salti. Secondo il preparatore fisico della selezione maschile brasiliana dal 1981 al 1984,
-I giocatori più esigenti fanno 30 salti per set. Si può osservare, durante il processo di sviluppo
-Le parti di volley, che alcuni atleti ottengono un impulso che permette loro di raggiungere un
-altezza di fino a 1,25 m. Admettendo che l'accelerazione della gravità locale sia
-$10\ \text{m/s}^2$, determina la velocità verticale minima iniziale dell'atleta (in m/s) da raggiungere
-- A quel punto.
+Domanda 6 - Si afferma che il 60% delle azioni motorie nel gioco della pallavolo è costituito dai salti. Secondo il preparatore atletico della nazionale maschile brasiliana dal 1981 al 1984, i giocatori più sollecitati compiono 30 salti a set. Durante lo svolgimento delle partite di pallavolo, si può osservare che alcuni atleti riescono a generare un'impulsione che consente loro di raggiungere un'altezza fino a 1,25 m sopra il suolo. Ipotizzando che l'accelerazione di gravità locale sia $10\ \text{m/s}^2$, determina la minima velocità verticale iniziale dell'atleta (in m/s) affinché questi raggiunga tale altezza.
 
-PARTE II  Domande di risposta aperte
+PARTE II – DOMANDE A RISPOSTA APERTA
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1tHpc5GtBBzyO1JnmNj--SLcUkHDefZJF/view)
+**Risposta:** **5 m/s** · *risposta dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 6 - It is stated that 60% of the motor shares in the game of volleyball are held by the
-I'm going to jump. According to the physical coach of the Brazilian men's national team from 1981 to 1984, the
-The most demanding players make 30 jumps per set. It is possible to observe, during the development of
-In volleyball matches, some athletes get a boost that allows them to hit a
-up to 1.25 m above the ground. Admitting that the acceleration of local gravity is
-$10\ \text{m/s}^2$, determines the minimum initial vertical speed for the athlete (in m/s) to reach
-That time.
+Question 6 - It is claimed that 60% of the motor actions in volleyball consist of jumps. According to the physical trainer of the Brazilian men's national team from 1981 to 1984, the players under the greatest demand perform 30 jumps per set. During the course of volleyball matches, it can be observed that some athletes achieve an upward impulse that allows them to reach a height of up to 1.25 m above the ground. Assuming that the local acceleration due to gravity is $10\ \text{m/s}^2$, determine the minimum initial vertical velocity of the athlete (in m/s) required for him to reach that height.
 
-Part II  Questions for an open answer
+PART II – OPEN-RESPONSE QUESTIONS
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1tHpc5GtBBzyO1JnmNj--SLcUkHDefZJF/view)
+**Answer:** **5 m/s** · *deduced answer, not official*
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Brasile 2016 · Fase 2 · Livello 2 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Termodinamica,object/sphere,object/inclined-plane"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="Brasile 2016 · Fase 2 · Livello 2 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Termodinamica,object/sphere,object/inclined-plane,topic/newtonian-mechanics,topic/conservation-of-energy,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -456,17 +373,7 @@ da velocidade da esfera no instante em que ela perde o contato com a rampa.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 7 (esclusiva per i bambini della prima elementare) - Con l'intenzione di studiare i movimenti
-Il progetto di ricerca, che ha come obiettivo il rafforzamento della cooperazione tra i paesi dell'Europa centrale e orientale, è stato realizzato per una fiera scientifica
-esperimento consistente in una base "b", una rampa "r" e una sfera "e", come illustrato
-nella figura qui sotto. La base è stata fissata al suolo in modo che la sua superficie superiore sia piana e
-che sarebbe assolutamente liscia e perfettamente rilevata orizzontalmente. La rampa, a forma circolare
-di radius $R = 6$ m e massa $5M$, è stata appoggiata a riposo sulla base, ma può scivolare
-su di lei praticamente senza attrito. Al punto più alto della rampa, una sfera massiccia,
-di massa $M$ e assolutamente liscia, è stata poi abbandonata, scivolando senza rotolare
-per il rampone, come riportato. Sotto il profilo di una resistenza all'aria e di qualsiasi altro attrito, e
-considerando il modulo di accelerazione della gravità $g = 10\ \text{m/s}^2$, determinare, in m/s, il modulo
-la velocità della sfera nel momento in cui perde contatto con la rampa.
+Domanda 7 (esclusiva per gli alunni della 1ª classe) - Con l'intento di studiare i moti dei corpi e le loro relazioni con la massa, per una fiera della scienza è stato realizzato un esperimento costituito da una base "b", da una rampa "r" e da una sfera "e", come illustrato nella figura sottostante. La base è stata fissata al suolo in modo che la sua superficie superiore, piana e assolutamente liscia, fosse perfettamente orizzontale e a livello. La rampa, di forma circolare con raggio $R = 6$ m e massa $5M$, è stata appoggiata in quiete sulla base, ma poteva scorrere su di essa praticamente senza attrito. Nel punto più alto della rampa, una sfera massiccia, omogenea, di massa $M$ e assolutamente liscia, è stata quindi lasciata cadere, scivolando senza rotolare lungo la rampa come mostrato nella figura. Trascurando la resistenza dell'aria e qualsiasi altro attrito, e considerando il modulo dell'accelerazione di gravità $g = 10\ \text{m/s}^2$, determina, in m/s, il modulo della velocità della sfera nell'istante in cui perde il contatto con la rampa.
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]], [[Conservation of Momentum]]
 **Metodi:** [[Conservation Laws (metodo)|Conservation Laws]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -484,7 +391,9 @@ Question 7 (exclusive to 1st-year students) - With the aim of studying the motio
 **Objects:** [[Sphere (object)|Sphere]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1tHpc5GtBBzyO1JnmNj--SLcUkHDefZJF/view)
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="Brasile 2016 · Fase 2 · Livello 2 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Termodinamica"></span>
+
+
+<span class="atom-split" id="q08" data-atom="q08" data-title="Brasile 2016 · Fase 2 · Livello 2 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Termodinamica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -506,25 +415,29 @@ tempo $t$, o comprimento do segundo veículo.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 8 (esclusiva per i bambini della prima elementare) - Due veicoli in traffico in direzione
-contrarie con movimenti uniformi. Il primo a una velocità $v$ e il secondo a una
-velocità $3v/2$. Un passeggero del primo veicolo verifica che il secondo veicolo porti $t$
-secondi per passare attraverso di lui. Determina, in termini di velocità $v$ del primo veicolo e del
-tempo $t$, la lunghezza del secondo veicolo.
+Domanda 8 (esclusiva per gli alunni del 1° anno) - Due veicoli si muovono in direzioni opposte con moto uniforme. Il primo con una velocità di $v$ e il secondo con una velocità di $3v/2$. Un passeggero nel primo veicolo osserva che il secondo veicolo impiega $t$ secondi per passargli davanti. Determinare, in termini della velocità $v$ del primo veicolo e del tempo $t$, la lunghezza del secondo veicolo.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1tHpc5GtBBzyO1JnmNj--SLcUkHDefZJF/view)
+**Risposta:** **5vt/2** · *risposta dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 8 (exclusive for first-year students) - Two vehicles travel in opposite directions with uniform motion. The first at a speed $v$ and the second at a speed $3v/2$. A passenger in the first vehicle observes that the second vehicle takes $t$ seconds to pass by him. Determine, in terms of the speed $v$ of the first vehicle and the time $t$, the length of the second vehicle.
+Question 8 (exclusive to 1st-year students) - Two vehicles are traveling in opposite directions with uniform motion. The first is moving at a speed of $v$, and the second at a speed of $3v/2$. A passenger in the first vehicle observes that the second vehicle takes $t$ seconds to pass by him. Determine, in terms of the speed $v$ of the first vehicle and the time $t$, the length of the second vehicle.
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1tHpc5GtBBzyO1JnmNj--SLcUkHDefZJF/view)
+**Answer:** **5vt/2** · *deduced answer, not official*
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="Brasile 2016 · Fase 2 · Livello 2 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Termodinamica,object/cylinder,object/beam"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="Brasile 2016 · Fase 2 · Livello 2 — Quesito 9" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Termodinamica,object/cylinder,object/beam,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -552,18 +465,9 @@ R
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 9 - In un esperimento scientifico, un cilindro viene abbattuito e fissato con due pezzi
-triangolari su un tavolo orizzontale per non rullare. Poi una tavola rigida e
-la cilindrata è appoggiata al cilindro, che si sta scivolando, come mostrato
-nella figura seguente, dove $\alpha = 45^\circ$. In condizioni descritte, determina il valore del coefficiente di
-frattura statica tra la tavola e il cilindro.
+Domanda 9 - In un esperimento di scienze, un cilindro viene inclinato e fissato con due pezzi triangolari su un tavolo orizzontale per non rotolare. Successivamente, una tavola rigida e omogenea viene appoggiata sul cilindro, rimanendo sull'orlo dello scivolamento, come mostrato nella figura seguente, dove $\alpha = 45^\circ$. Nelle condizioni descritte, determina il valore del coefficiente di attrito statico tra la tavola e il cilindro.
 
-$\alpha$
-b
-r
-e
-R
-R
+$\alpha$ b r e R R
 
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -573,18 +477,9 @@ R
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 9 - In a science experiment, a cylinder is rolled and fixed with two pieces
-triangular on a horizontal table so as not to roll. Then a rigid board and
-The same is supported on the cylinder, and is about to slip, as shown
-in the following figure, where $\alpha = 45^\circ$. Under the conditions described, determine the value of the coefficient of
-static friction between the board and the cylinder.
+Question 9 - In a science experiment, a cylinder is tilted and secured with two triangular pieces on a horizontal table so that it does not roll. Next, a rigid, homogeneous plank is supported on the cylinder and is on the verge of slipping, as shown in the following figure, where $\alpha = 45^\circ$. Under the conditions described, determine the value of the coefficient of static friction between the plank and the cylinder.
 
-$\alpha$
-b
-r
-e
-R
-R
+$\alpha$ b r e R R
 
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -594,7 +489,7 @@ R
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="Brasile 2016 · Fase 2 · Livello 2 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Termodinamica,object/satellite"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="Brasile 2016 · Fase 2 · Livello 2 — Quesito 10" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Termodinamica,object/satellite,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -625,21 +520,11 @@ os satélites e as antenas for de 39.000 km.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quesito 10 - La velocità del suono in aria (circa 300 m/s) è elevata per i standard
-La velocità della luce (300.000 km/s) è ancora più alta. Questa proprietà
-permette le trasmissioni live, in cui lo spettatore crede di essere in ascolto
-evento contemporaneo al momento in cui si verifica. La figura seguente mostra come questa trasmissione
-funziona a lunghe distanze. In prossimità dell'evento da trasmettere è installato un
-antenna parabolica che utilizza onde radio per trasmettere l'immagine a un satellite
-geostationario. Il satellite riflette questo segnale verso la Terra, dove viene catturato da un altro
-antenna parabolica, vicino allo spettatore.
-a) Quando un giudice fa appello all'inizio di una partita di calcio, quanto tempo ci vuole per
-che sia ascoltato da un tifoso nello stadio a 240 metri dal giudice,
-considerando la velocità del suono sopra menzionata?
-b) considerando che il ritardo tra la cattura dell'immagine e la ricezione da parte del personale
-Il telespettatore è dovuto esclusivamente al viaggio tra le antenne e il satellite, calcola il
-l'attenzione con cui lo spettatore vede il giudice fischiare l'inizio della partita, se la distanza tra
-i satelliti e le antenne sono a 39.000 km.
+Domanda 10 - La velocità del suono nell'aria (circa 300 m/s) è elevata per gli standard quotidiani, ma la velocità della luce (300.000 km/s) è ancora molto maggiore. Questa proprietà consente le trasmissioni "in diretta", in cui lo spettatore crede di assistere all'evento nello stesso momento in cui esso ha luogo. La figura seguente mostra come funziona questa trasmissione a lunghe distanze. Nelle vicinanze dell'evento da trasmettere viene installata un'antenna parabolica che utilizza le onde radio per inviare l'immagine a un satellite geostazionario. Il satellite riflette questo segnale verso la Terra, dove esso viene captato da un'altra antenna parabolica, vicina allo spettatore.
+a) Quando un arbitro fischia l'inizio di una partita di calcio, quanto tempo ci vuole perché
+Venga ascoltato da un tifoso nello stadio, che si trova a 240 m di distanza dall'arbitro, considerando la velocità del suono menzionata sopra?
+b) Considerando che il ritardo tra l'acquisizione dell'immagine e la ricezione da parte del
+Il ritardo con cui lo spettatore televisivo vede l'arbitro fischiare l'inizio della partita è dovuto esclusivamente al percorso tra le antenne e il satellite; calcoli tale ritardo, se la distanza tra i satelliti e le antenne è di 39.000 km.
 
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Wave Equation (metodo)|Wave Equation]]
@@ -649,21 +534,11 @@ i satelliti e le antenne sono a 39.000 km.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 10 - The speed of sound in the air (about 300 m/s) is high for the standards
-The speed of light is still much higher. That property
-allows for live broadcasts in which the viewer believes that he is watching the
-event at the same time it happens. The following figure shows how this transmission
-It works long distances. A radio station is installed near the event to be broadcast.
-a parabolic antenna that uses radio waves to send the image to a satellite
-The geostationary. The satellite reflects this signal towards Earth, where it is picked up by another
-Parabolic antenna, near the viewer.
-(a) When a referee whistles the start of a football match, how long does it take for the referee to
-He is heard by a fan in the stadium which is 240 m away from the referee,
-Considering the speed of sound mentioned above?
-(b) Whereas the delay between the image being taken and the image being received by the
-The first is that the satellite is not a satellite.
-delay in watching the referee whistle the start of the match if the distance between
-The satellites and antennas are 30,000 miles away.
+Question 10 - The speed of sound in air (about 300 m/s) is high by everyday standards, but the speed of light (300,000 km/s) is even much greater. This property makes "live" broadcasts possible, in which the viewer believes they are watching the event at the same time it is happening. The following figure shows how such a broadcast works over long distances. Near the event to be broadcast, a parabolic antenna is installed; this antenna uses radio waves to send the image to a geostationary satellite. The satellite reflects this signal toward Earth, where it is picked up by another parabolic antenna located near the viewer.
+a) When a referee whistles the start of a football match, how long does it take for
+Could he be heard by a spectator in the stadium who is 240 m away from the referee, considering the speed of sound mentioned above?
+b) Considering that the delay between the capture of the image and the reception by the
+The delay experienced by the viewer is solely due to the journey between the antennas and the satellite; calculate the delay with which the viewer sees the referee blow the whistle to signal the start of the match, if the distance between the satellites and the antennas is 39,000 km.
 
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Wave Equation (metodo)|Wave Equation]]
@@ -673,7 +548,7 @@ The satellites and antennas are 30,000 miles away.
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="Brasile 2016 · Fase 2 · Livello 2 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Termodinamica,object/tank-container"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="Brasile 2016 · Fase 2 · Livello 2 — Quesito 11" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Termodinamica,object/tank-container,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -694,53 +569,41 @@ Considere o calor específico da água igual $c = 4\ \text{kJ/kg}\ ^\circ\text{C
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1tHpc5GtBBzyO1JnmNj--SLcUkHDefZJF/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quesito 11 - Le acque di pesci tropicali devono essere tenute a $30\ ^\circ\text{C}$. Per
-Quindi, vengono utilizzati riscaldatori con termostati, che riscaldano l'acqua fino a che la temperatura
-la richiesta è stata raggiunta. La pulizia periodica è effettuata sostituendo parte dell'acqua dell'acquario con
-l'acqua è nuova, ma si deve evitare brusche variazioni di temperatura. Considerate un acquario di
-100 L di cui 40 L sono sostituiti con acqua $20\ ^\circ\text{C}$, dotata di un riscaldatore di
-100 W. Rispondi alle domande disprezzando altri corpi che non la massa d'acqua e
-considerando che non si scambia calore con l'ambiente.
-a) Qual è la temperatura di equilibrio dell'acqua dopo la sostituzione e prima della sostituzione?
+Domanda 11 - Gli acquari di pesci tropicali devono essere mantenuti alla temperatura di $30\ ^\circ\text{C}$. A tal fine si utilizzano riscaldatori con termostato, che riscaldano l'acqua finché non viene raggiunta la temperatura desiderata. La pulizia periodica si effettua sostituendo una parte dell'acqua dell'acquario con acqua nuova, ma bisogna evitare variazioni brusche di temperatura. Si consideri un acquario di 100 L, di cui 40 L vengono sostituiti con acqua a $20\ ^\circ\text{C}$, dotato di un riscaldatore da 100 W. Rispondere alle domande trascurando tutti gli altri corpi tranne la massa d'acqua e supponendo che non vi siano scambi di calore con l'ambiente.
+a) Qual sarà la temperatura di equilibrio dell'acqua dopo la sostituzione e prima del
 Il termostato è acceso?
-b) Quanto tempo ci vorrà per tornare all'acquario a $30\ ^\circ\text{C}$?
-Considerare il calore specifico dell'acqua pari a $c = 4\ \text{kJ/kg}\ ^\circ\text{C}$.
+b) Quanto tempo sarà necessario affinché l'acquario torni alla temperatura di $30\ ^\circ\text{C}$?
+Si consideri il calore specifico dell'acqua pari a $c = 4\ \text{kJ/kg}\ ^\circ\text{C}$.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1tHpc5GtBBzyO1JnmNj--SLcUkHDefZJF/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 11 - Tropical fish aquariums must be kept at $30\ ^\circ\text{C}$. Stop
-So, heaters with thermostats are used, which heat the water until the temperature is
-the desired is hit. Periodic cleaning is done by replacing part of the water from the aquarium with
-fresh water, but sudden temperature changes should be avoided. Consider an aquarium of
-100 L of which 40 L are replaced by $20\ ^\circ\text{C}$ water, equipped with a heater of
-100 W. Answer questions by despising bodies other than water mass and
-Whereas there is no heat exchange with the environment.
-(a) What will be the water balance temperature after replacement and before
-Thermostat to be turned on?
-(b) How long will it take for the aquarium to return to $30\ ^\circ\text{C}$?
-Consider the specific heat of water equal to $c = 4\ \text{kJ/kg}\ ^\circ\text{C}$.
+Question 11 - Tropical fish aquariums should be maintained at a temperature of $30\ ^\circ\text{C}$. To this end, thermostatically controlled heaters are used to heat the water until the desired temperature is reached. Periodic cleaning is carried out by replacing part of the aquarium water with fresh water, but sudden temperature changes must be avoided. Consider an aquarium with a capacity of 100 L, of which 40 L is replaced with water at $20\ ^\circ\text{C}$, equipped with a 100 W heater. Answer the questions by neglecting any bodies other than the mass of water and assuming that there is no heat exchange with the environment.
+a) What will be the equilibrium temperature of the water after the replacement and before the
+Should the thermostat be switched on?
+b) How long will it take for the aquarium to return to a temperature of $30\ ^\circ\text{C}$?
+Consider the specific heat of water to be equal to $c = 4\ \text{kJ/kg}\ ^\circ\text{C}$.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1tHpc5GtBBzyO1JnmNj--SLcUkHDefZJF/view)
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="Brasile 2016 · Fase 2 · Livello 2 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Termodinamica"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="Brasile 2016 · Fase 2 · Livello 2 — Quesito 12" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Termodinamica,topic/geometric-optics,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -766,16 +629,7 @@ para $x \ll 1$.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 12 - In giorni caldi l'asfalto secco appare spesso bagnato, a causa della
-la riflessione della luce che il nostro cervello associa istintivamente alla presenza di acqua. In realtà, la
-la riflessione è causata dal riscaldamento della strata d'aria vicino all'asfalto che raggiunge alte
-le temperature dovute alla radiazione termica solare. La luce che si diffonde verso l'asfalto soffre
-la riflessione interna totale quando raggiunge l'aria calda, dove la velocità di diffusione è maggiore. Na
-La figura seguente mostra una rappresentazione semplificata di questo fenomeno. Gli occhi del guidatore
-Sono a un metro sopra il limite in cui si verifica il riflesso della luce, e il miraggio sembra iniziare a
-10 metri di distanza. Usando $n_\text{frio} = 1{,}010$ per l'indice di refrazione dell'aria fredda, calcola l'indice di
-la refrazione dell'aria calda vicino all'asfalto. Potrebbe essere utile utilizzare il valido approccio $\dfrac{1}{\sqrt{1+x}} \cong 1 - \dfrac{x}{2}$
-per $x \ll 1$.
+Domanda 12 - Nei giorni caldi è comune che l'asfalto asciutto sembri bagnato, a causa della riflessione della luce che il nostro cervello associa istintivamente alla presenza d'acqua. In realtà, la riflessione è provocata dal riscaldamento dello strato d'aria vicino all'asfalto, che raggiunge temperature elevate a causa della radiazione termica solare. La luce che si propaga verso l'asfalto subisce una riflessione interna totale quando raggiunge l'aria calda, dove la velocità di propagazione è maggiore. Nella figura sottostante vediamo una rappresentazione semplificata di questo fenomeno. Gli occhi del conducente si trovano a 1 m sopra il confine in cui avviene la riflessione della luce, e il miraggio sembra iniziare a 10 m di distanza. Usando $n_\text{frio} = 1{,}010$ per l'indice di rifrazione dell'aria fredda, calcola l'indice di rifrazione dell'aria calda vicino all'asfalto. Può essere utile usare l'approssimazione $\dfrac{1}{\sqrt{1+x}} \cong 1 - \dfrac{x}{2}$ valida per $x \ll 1$.
 
 **Topic:** [[Geometric Optics]], [[Thermodynamics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -785,16 +639,7 @@ per $x \ll 1$.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 12 - On hot days it is common for dry asphalt to appear wet, depending on the
-reflection of light that our brains instinctively associate with the presence of water. In fact, the
-reflection is caused by heating of the air layer near the asphalt reaching high altitudes
-temperatures due to solar thermal radiation. Light spreading towards the asphalt suffers
-Total internal reflection when reaching hot air, where the rate of propagation is higher. Na
-In the figure below, we see a simplified representation of this phenomenon. The driver 's eyes
-They're a meter above the boundary where the reflection of light occurs, and the mirage seems to start to
-10 meters away. Using $n_\text{frio} = 1{,}010$ for the cold air refractive index, calculate the
-refraction of hot air near asphalt. Use of the valid $\dfrac{1}{\sqrt{1+x}} \cong 1 - \dfrac{x}{2}$ approximation may be useful
-for $x \ll 1$.
+Question 12 - On hot days, dry asphalt often appears wet due to the reflection of light, which our brains instinctively associate with the presence of water. In fact, the reflection is caused by the heating of the layer of air near the asphalt, which reaches high temperatures owing to solar thermal radiation. Light traveling toward the asphalt undergoes total internal reflection when it reaches the hot air, where the speed of propagation is greater. In the figure below, we see a simplified representation of this phenomenon. The driver's eyes are 1 m above the boundary at which the light is reflected, and the mirage appears to begin 10 m away. Using $n_\text{frio} = 1{,}010$ for the refractive index of cold air, calculate the refractive index of the hot air near the asphalt. It may be useful to use the approximation $\dfrac{1}{\sqrt{1+x}} \cong 1 - \dfrac{x}{2}$ valid for $x \ll 1$.
 
 **Topic:** [[Geometric Optics]], [[Thermodynamics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]], [[Physical Modeling (metodo)|Physical Modeling]]

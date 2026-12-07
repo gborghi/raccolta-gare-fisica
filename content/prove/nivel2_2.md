@@ -10,6 +10,17 @@ pdf: gare di altri paesi/Brasile/OBF2017_Provas/nivel2.pdf
 cluster: Meccanica
 n_problemi: '12'
 tags:
+  - topic/astrophysics
+  - topic/newtonian-mechanics
+  - topic/thermodynamics
+  - topic/conservation-of-energy
+  - topic/rigid-body-statics
+  - topic/rotational-dynamics
+  - topic/conservation-of-momentum
+  - topic/geometric-optics
+  - topic/kinetic-theory
+  - topic/fluid-mechanics
+  - topic/oscillations-e-waves
   - kg/prova
   - anno/2017
   - paese/Brasile

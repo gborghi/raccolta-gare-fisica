@@ -36,15 +36,15 @@ tags:
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following information is provided: Voltage and flow of radiant energy
+**PART 1. Voltage and Radiant Energy Flux**
 
-**1.1**  Measure the junction to source and sensor junction distances and record them together with the corresponding voltages. You briefly explain the procedure.
+**1.1** – Measure the distances from joint to joint for the source and the sensor, and record them together with the corresponding voltages. Briefly describe the procedure.
 
-*(Variate the distance between source and sensor within a maximum of 40 cm; source is the yellow LED with 470 Ω resistor connected to the 4.5 V battery; sensor is the yellow LED connected to the voltmeter on the power of 2 V. The two LEDs shall be faced with the lenses on the same longitudinal axis.)*
+*(The distance between the source and the sensor varies, up to a maximum of 40 cm; the source is the yellow LED with a 470 Ω resistor connected to the 4.5 V battery; the sensor is the yellow LED connected to the voltmeter on the 2 V range. The two LEDs must face each other with their lenses on the same longitudinal axis.)*
 
 <!--fig:start-->
 ![[_attachments/Naz15Spe-testo/Naz15Spe-testo_p2_f1.png]]
-*Figure 2: source setup and LED sensor*
+*Figure 2: LED source and sensor setup*
 <!--fig:end-->
 
 **Topic:** [[Geometric Optics]], [[Circuits]], [[Electromagnetic Induction]]
@@ -116,15 +116,15 @@ The following information is provided: Voltage and flow of radiant energy
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following information is provided for in Part II: Energy flow through glass
+**PART 2. Energy Flow Through Glass**
 
-**2.1**  Record the positions of the source and sensor joints and the front face of the first window, that is, the one facing the source, by reading them on the line or on the millimeter tape.
+**2.1** – Record the positions of the source and sensor joints and of the first face of the first slide, that is, the face facing the source, by reading them off the ruler or the millimeter tape.
 
-*(Puts the source and sensor facing a distance within the linearity range found in point 1.2. Insert a variable number of microscopic port windows between the source and sensor, with the 2 cm vertical pins, held perpendicular to the axis between the two LEDs by means of two washing sockets.)*
+*(Place the source and the sensor facing each other at a distance within the linearity range found in point 1.2. Insert a variable number of microscope slide glasses, with 2 cm vertical edges, between the source and the sensor; keep them perpendicular to the axis between the two LEDs by means of two clothespins.)*
 
 <!--fig:start-->
 ![[_attachments/Naz15Spe-testo/Naz15Spe-testo_p3_f2.png]]
-*Figure 3: Setup with interlocking windows*
+*Figure 3: setup with slides interposed*
 <!--fig:end-->
 
 **Topic:** [[Geometric Optics]], [[Wave Optics]]
@@ -262,22 +262,27 @@ $$n\lambda = p \sin\theta$$
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PART 3. Wavelength of IR radiation**
+**PART 3. Wavelength of IR Radiation**
 
-**3.1** – From the positions on the goniometer of the maxima of yellow light, derive the grating spacing $p$. Briefly describe the procedure followed.
+**3.1** – From the positions on the goniometer of the maxima of yellow light, determine the spacing $p$ of the grating. Briefly describe the procedure followed.
 
-*(Use the transparent diffraction grating (CD sector) with the yellow LED as the source. The light maxima of order $n$ ($n = 0, 1, 2, \ldots$) are found in directions forming angles $\theta$ with the normal to the grating, so that the relation holds:*
+*(Use the transparent diffraction grating (CD sector) with the yellow LED as the light source. The light maxima of order $n$ ($n = 0, 1, 2, \ldots$) occur in directions that make angles $\theta$ with the normal to the grating, for which the following relation holds:*
 
 $$n\lambda = p \sin\theta$$
 
-*The central wavelength of the band emitted by the yellow LED is $\lambda_g = (5.90 \pm 0.05) \times 10^{-7}$ m. With your line of sight grazing the sheet, sight toward the grating through the pins and mark the positions of the maxima on the goniometer.)*
+The central wavelength of the band emitted by the yellow LED is $\lambda_g = (5.90 \pm 0.05) \times 10^{-7}$ m. With a grazing view of the sheet, sight along the pins toward the grating and mark the positions of the maxima on the goniometer.
 
 <!--fig:start-->
 ![[_attachments/Naz15Spe-testo/Naz15Spe-testo_p4_f3.png]]
 *Figure 4a/4b: apparatus with diffraction grating*
 <!--fig:end-->
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/17QIEg5Rfwzs6j0I4U7B-B0GxDB-iUSMx/view)
+**Topic:** [[Wave Optics]], [[Geometric Optics]]
+**Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
+**Objects:** [[Diffraction Grating (object)|Diffraction Grating]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1wbl89jjb0eOfke_BM5Qk56tt5Lhe_XgI/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/17QIEg5Rfwzs6j0I4U7B-B0GxDB-iUSMx/view)
 
 
 

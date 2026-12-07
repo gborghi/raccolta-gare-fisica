@@ -5,8 +5,6 @@ concept_id: method_experimental_data_analysis
 tags:
   - graph/method
 ---
-<img class="concept-icon" src="../static/concept-icons/experimental-data-analysis-metodo.svg" alt="" loading="lazy">
-
 
 
 *Method* — **2100** problemi/quesiti.

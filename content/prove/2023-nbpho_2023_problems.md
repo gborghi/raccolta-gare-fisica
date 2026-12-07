@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Nordic-Baltic 2023 — Quesito 1: Curling" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Meccanica,topic/newtonian-mechanics,argomento/meccanica,difficolta/5,multidisciplina/mono,object/disk"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Nordic-Baltic 2023 — Quesito 1: Curling" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Meccanica,topic/newtonian-mechanics,argomento/meccanica,difficolta/5,multidisciplina/mono,object/disk,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -74,7 +74,7 @@ v) (2 punti) Qual è la velocità angolare della pietra poco prima di colpire la
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Nordic-Baltic 2023 — Quesito 2: Nitrogen explosion" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Termodinamica,topic/thermodynamics,argomento/termodinamica,difficolta/5,multidisciplina/multi,object/sphere,object/gas"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Nordic-Baltic 2023 — Quesito 2: Nitrogen explosion" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Termodinamica,topic/thermodynamics,argomento/termodinamica,difficolta/5,multidisciplina/multi,object/sphere,object/gas,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -123,7 +123,7 @@ La sfera è costituita da plastica PCTFE di densità $\rho_p = 2130\ \text{kg m}
 ![[_attachments/2023 NBPhO_2023_problems/2023 NBPhO_2023_problems_q02_f2.png]]
 <!--fig:end-->
 
-i) (1,5 punti) Qual è lo spessore della parete $d$ della sfera?
+i) (1.5 points) What is the wall thickness $d$ of the sphere?
 
 (ii) (1,5 punti) Qual è la pressione $p_2$ all'interno della sfera appena prima dell'esplosione? La pressione esterna è $p_a = 1.0 \times 10^5$ Pa.
 
@@ -141,7 +141,7 @@ v) (2 punti) Calcolare il tempo necessario per far esplodere la sfera. La capaci
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Nordic-Baltic 2023 — Quesito 3: Wobble" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Gravitazione e Astrofisica,topic/gravitation,argomento/gravitazione-e-astrofisica,difficolta/5,multidisciplina/mono,object/star,object/planet"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Nordic-Baltic 2023 — Quesito 3: Wobble" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Gravitazione e Astrofisica,topic/gravitation,argomento/gravitazione-e-astrofisica,difficolta/5,multidisciplina/mono,object/star,object/planet,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -235,7 +235,7 @@ Quali sono i quattro componenti (oltre ai fili; possono esserci più di uno dell
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Nordic-Baltic 2023 — Quesito 5: Force sensor" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Meccanica,topic/elasticity--and--materials,argomento/meccanica,difficolta/5,multidisciplina/multi,object/beam,object/resistor,object/wire"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Nordic-Baltic 2023 — Quesito 5: Force sensor" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Meccanica,topic/elasticity--and--materials,argomento/meccanica,difficolta/5,multidisciplina/multi,object/beam,object/resistor,object/wire,topic/elasticity-e-materials,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -302,7 +302,7 @@ iii) (2 punti) Le resistenze sono disposte in una configurazione di ponte Wheats
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Nordic-Baltic 2023 — Quesito 6: String-coupled masses" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Onde e Oscillazioni,topic/oscillations--and--waves,argomento/onde-e-oscillazioni,difficolta/4,multidisciplina/mono,object/rope-string"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Nordic-Baltic 2023 — Quesito 6: String-coupled masses" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Onde e Oscillazioni,topic/oscillations--and--waves,argomento/onde-e-oscillazioni,difficolta/4,multidisciplina/mono,object/rope-string,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -321,7 +321,7 @@ ii) (3 points) Find $\omega_2$, the angular frequency of anti-phase oscillations
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF)](https://drive.google.com/file/d/1wCtA3cOnR-omVwDz1TkLJpSFHj5o9E5g/view)
 
 
@@ -340,7 +340,7 @@ ii) (3 punti) Trova $\omega_2$, la frequenza angolare delle oscillazioni antifas
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF)](https://drive.google.com/file/d/1wCtA3cOnR-omVwDz1TkLJpSFHj5o9E5g/view)
 
 
@@ -407,7 +407,7 @@ iv) (2 points) Now, at $t = 0$, the string forms a very small angle $\varphi$ wi
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Point Charge (object)|Point Charge]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Point Charge (object)|Point Charge]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF)](https://drive.google.com/file/d/1wCtA3cOnR-omVwDz1TkLJpSFHj5o9E5g/view)
 
 
@@ -426,12 +426,12 @@ iv) (2 punti) Ora, a $t = 0$, la stringa forma un angolo molto piccolo $\varphi$
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Point Charge (object)|Point Charge]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Point Charge (object)|Point Charge]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF)](https://drive.google.com/file/d/1wCtA3cOnR-omVwDz1TkLJpSFHj5o9E5g/view)
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="Nordic-Baltic 2023 — Quesito 9: Surface tension" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Fluidi,topic/fluid-mechanics,argomento/fluidi,difficolta/5,multidisciplina/multi,object/lens,object/droplet"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="Nordic-Baltic 2023 — Quesito 9: Surface tension" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Fluidi,topic/fluid-mechanics,argomento/fluidi,difficolta/5,multidisciplina/multi,object/lens,object/droplet,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 

@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2009 — Sperimentale — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/magnetism,argomento/elettromagnetismo,difficolta/4,multidisciplina/multi,object/magnet,object/coil"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2009 — Sperimentale — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/magnetism,argomento/elettromagnetismo,difficolta/4,multidisciplina/multi,object/magnet,object/coil,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -109,88 +109,88 @@ By reversing the connection at the power supply, find the equilibrium position $
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Problema 1: Campo Magnetico Orizzontale Terrestre**
+**Problema 1: Il campo magnetico orizzontale terrestre**
 
-Questo è per determinare la componente orizzontale del campo magnetico terrestre $B_H$ utilizzando l'oscillazione a piccola ampiezza di un magnete a barre cilindriche. Il magnete oscilla nei campi statici combinati della Terra e questo a causa di una bobina quadrata.
+Ciò serve a determinare la componente orizzontale del campo magnetico terrestre $B_H$ mediante l'oscillazione a piccola ampiezza di un magnete a barra cilindrico. Il magnete deve oscillare nei campi statici combinati del campo terrestre e di quello generato da una bobina quadrata.
 
 ![[APhO_2009_exp_p1_f1.png]]
 *Figura 1*
 
-L'esperimento sarà condotto in tre sezioni. La sezione I è una derivazione delle formule da utilizzare nella sezione III.
+L'esperimento deve essere svolto in tre sezioni. La Sezione I consiste nella derivazione delle formule da utilizzare nella Sezione III.
 
-# # # Apparecchiatura #
+### Apparato
 
-Ogni studente è dotato di un apparecchio come mostrato alla figura 2:
+A ciascuno studente viene fornito l'apparato come mostrato nella Figura 2:
 
-1. con una bobina quadrata di resistenza $5.2 \pm 0.2\ \Omega$ e 130 giri
-2. Magnete cilindrico di massa $15.0 \pm 0.2\ \text{g}$ con fili di nylon
-3. un voltometro (solo per misurare la differenza di potenziale tra la bobina)
-4. un alimentatore (posso sotto il tavolo per evitare l'interferenza del suo campo magnetico)
-5. un appoggio in legno
-6. un stop watch
-7. un reggente
-8. un prolungatore
-9. etichetta bianca (potete scrivere su di essa)
-10. argile di colore
-11. carta grafica
+1. una bobina quadrata con resistenza $5.2 \pm 0.2\ \Omega$ e 130 spire
+2. Un piccolo magnete cilindrico di massa $15.0 \pm 0.2\ \text{g}$ con corde di nylon
+3. un voltmetro (solo per misurare la differenza di potenziale ai capi della bobina)
+4. un alimentatore (posizionato sotto il tavolo per evitare l'interferenza del suo campo magnetico)
+5. un supporto di legno
+6. un cronometro
+7. una riga
+8. un goniometro
+9. etichetta bianca (puoi scriverci sopra)
+10. argilla colorata
+11. fogli a quadretti
 12. un cavo elettrico
 
-**Avvertimento**
+**Avvertenza**
 
-Utilizzare il multimetro per misurare solo la differenza di tensione delle bobine. Utilizzando il multimetro in altre modalità può distruggere l'alimentazione!!!
+Utilizzare il multimetro per misurare solo la differenza di tensione delle bobine. L'uso del multimetro in altre modalità può distruggere l'alimentatore!!!
 
 ### Sezione I
 
 *[1 punto]*
 
-Qui viene dato che la densità del flusso magnetico $B_P$ a una distanza perpendicolare $\ell$ dal centro di un elemento di corrente retta $ia$ è
+Qui si assume che la densità di flusso magnetico $B_P$ a una distanza perpendicolare $\ell$ dal centro di un elemento di corrente rettilineo $ia$ sia
 
 $$B_P = \frac{\mu_0 i}{2\pi\ell}\,\frac{(a/2)}{\sqrt{\ell^2 + \left(\dfrac{a}{2}\right)^2}} \qquad\text{……(i)}$$
 
-dove $\mu_0 = 4\pi \times 10^{-7}$ per metro, la permeabilità dello spazio libero.
+dove $\mu_0 = 4\pi \times 10^{-7}$ è l'henry per metro, la permeabilità del vuoto.
 
 ![[APhO_2009_exp_p3_f1.png]]
 *Figura 3*
 
-Usare questa espressione per mostrare che l'espressione per la grandezza della densità del flusso magnetico dalla bobina quadrata al punto P nella figura 1 è data da
+Utilizzare questa espressione per indicare che l'espressione per il modulo della densità di flusso magnetico prodotta dalla bobina quadrata nel punto P della Figura 1 è data da
 
 $$B_{px} = \left(\frac{\mu_0 a^2 i N}{2\pi}\right) \left[ \frac{1}{\left(x^2 + \left(\dfrac{a}{2}\right)^2\right)\sqrt{x^2 + 2\left(\dfrac{a}{2}\right)^2}} \right] \qquad\text{……(ii)}$$
 
-Si dice anche che il periodo di una oscillazione di piccola ampiezza del magnete nel campo magnetico netto $B$ è
+Qui si dà inoltre che il periodo di un'oscillazione a piccola ampiezza del magnete nel campo magnetico netto $B$ è
 
 $$T = 2\pi \sqrt{\frac{I}{mB}} \qquad\text{……(iii)}$$
 
-dove $m$ è il momento magnetico del magnete con massa $M$, e $I$ è il suo momento di inerzia intorno all'asse attraverso il suo centro di massa
+dove $m$ è il momento magnetico dell'elettromagnete di massa $M$, e $I$ è il suo momento d'inerzia rispetto all'asse che passa per il suo centro di massa
 
 $$I = M\left(\frac{L^2}{12} + \frac{r^2}{4}\right) \qquad\text{……(iv)}$$
 
 ### Sezione II
 
-*[0,8 punto]*
+*[0,8 punti]*
 
-Per gli esperimenti della sezione III è necessario allineare il magnete nella posizione mostrata nella figura 1. Se la lunghezza della corda è troppo piccola, la torsione della corda non può essere trascurata nell'oscillazione del magnete. Eseguire misure appropriate (per esempio, oscillazione di magnete nel campo magnetico terrestre solo) per giustificare che possiamo ignorare la torsione della corda. Non è necessario disegnare un grafico.
+Per gli esperimenti della Sezione III, è necessario allineare il magnete nella posizione mostrata nella Figura 1. Se la lunghezza del filo è troppo piccola, nella oscillazione del magnete non si può trascurare la torsione del filo. Eseguite misurazioni appropriate (ad esempio, l'oscillazione del magnete solo nel campo magnetico terrestre) per giustificare il fatto che possiamo ignorare la torsione del filo. Non è richiesto di tracciare un grafico.
 
 ### Sezione III
 
-Per i seguenti esperimenti (in a, b e c), è necessario allineare il magnete nella posizione mostrata nella figura 1. Misurare e registrare il valore della distanza tra il centro del magnete e la superficie superiore della piattaforma.
+Per i seguenti esperimenti (in a, b e c), è necessario allineare il magnete nella posizione mostrata nella Figura 1. Misurare e annotare il valore della distanza tra il centro del magnete e la superficie superiore della piattaforma.
 
-*[0,2 punto]*
+*[0,2 punti]*
 
-**a) Campo magnetico della bobina e campo magnetico orizzontale della Terra nella stessa direzione** *[5 punti]*
+**a) Campo magnetico della bobina e campo magnetico orizzontale terrestre nella stessa direzione** *[5 punti]*
 
-**Avvertimento**
+**Avvertenza**
 
-Si prega di collegare la bobina all'alimentazione e lasciarla accesa per almeno 5 minuti.
+Si prega di collegare la bobina all'alimentatore e di lasciarla accesa per almeno 5 minuti.
 
-Misurare i periodi di oscillazione per i diversi valori della forza del campo combinato quando il campo magnetico della bobina e il campo magnetico terrestre sono nella stessa direzione. Disegnare un grafico di linea retta e calcolare i valori di $B_H$ e del momento magnetico $m$ da questo grafico e stimare i loro errori.
+Misura i periodi di oscillazione per diversi valori dell'intensità del campo combinato quando il campo magnetico della bobina e il campo magnetico terrestre hanno la stessa direzione. Traccia un grafico lineare e calcola, a partire da tale grafico, i valori di $B_H$ e del momento magnetico $m$, e stima i loro errori.
 
 **b) Solo il campo magnetico terrestre** *[1 punto]*
 
-Utilizzare il valore di $m$ di cui alla lettera a) e il periodo di oscillazione della barra magnetica in assenza del campo magnetico della bobina dalla sezione II per calcolare nuovamente il valore di $B_H$ e stimare il suo errore.
+Utilizzando il valore di $m$ tratto da (a) e il periodo di oscillazione della barra magnetica in assenza del campo magnetico della bobina, fornito nella Sezione II, ricalculare il valore di $B_H$ e stimarne l'errore.
 
-**c) Campo magnetico della bobina e campo magnetico orizzontale della Terra in direzioni opposte** *[2 punti]*
+**c) Il campo magnetico della bobina e il campo magnetico orizzontale terrestre hanno direzioni opposte** *[2 punti]*
 
-Invertendo la connessione all'alimentazione, trovare la posizione di equilibrio $x_0$ lungo la direzione X tra il campo magnetico terrestre e il campo magnetico opposto dalla bobina. Utilizzi il valore di $x_0$ per calcolare nuovamente il valore di $B_H$ e stimare il suo errore.
+Invertendo il collegamento all'alimentatore, individua la posizione di equilibrio $x_0$ lungo la direzione X tra il campo magnetico terrestre e il campo magnetico opposto generato dalla bobina. Utilizza il valore di $x_0$ per ricalculare il valore di $B_H$ e stimarne l'errore.
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1v8JE_BbHu_Pq-5ijYFyY-T1QEXCNPmfZ/view)
 **Topic:** [[Magnetism]], [[Oscillations & Waves]]
@@ -200,7 +200,7 @@ Invertendo la connessione all'alimentazione, trovare la posizione di equilibrio 
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="APhO 2009 — Sperimentale — Quesito 2" data-tags="kg/prova,paese/Asia,comp/APhO,topic/rotational-dynamics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/cylinder,object/tank-container,object/rope-string"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="APhO 2009 — Sperimentale — Quesito 2" data-tags="kg/prova,paese/Asia,comp/APhO,topic/rotational-dynamics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/cylinder,object/tank-container,object/rope-string,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -286,84 +286,80 @@ $$I_x^{\text{Theo}} = m_1\left[\frac{L^2}{12} + \frac{R^2 + (R-t)^2}{4}\right] +
 **Topic:** [[Rotational Dynamics]], [[Oscillations & Waves]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Error Propagation (competenza)|Error Propagation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Cylinder (object)|Cylinder]], [[Tank/Container (object)|Tank/Container]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Tank-Container (object)|Tank/Container]], [[Rope-String (object)|Rope/String]]
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Problema 2: Oscillazione del vaso riempito di acqua**
+**Problema 2: Oscillazione di un Recipiente Riempito d'Acqua**
 
-Lo studente è tenuto a eseguire misure non distruttive per determinare lo spessore $t$ di un recipiente in alluminio la cui cavità è completamente riempita di acqua. Il recipiente in alluminio è composto da un cilindro e da due lastre finali. Il cilindro è di lunghezza $L$ e di raggio esterno $R$. La lunghezza totale della nave è $h$. Lo spessore di entrambe le lastre estremiste è $0.60\ \text{cm}$ (vedere figura 1). Puoi trascurare l'errore di questo spessore. In questo problema, si prega di utilizzare il grammo e il centimetro come unità di massa e lunghezza, rispettivamente.
+Lo studente è tenuto a eseguire misurazioni non distruttive al fine di determinare lo spessore $t$ di un recipiente in alluminio la cui cavità è completamente riempita d'acqua. Il recipiente in alluminio è costituito da un cilindro e da due piastre terminali. Il cilindro ha lunghezza $L$ e raggio esterno $R$. La lunghezza totale del recipiente è $h$. Lo spessore di entrambe le piastre terminali è $0.60\ \text{cm}$ (vedi Figura 1). Si può trascurare l'errore di questo spessore. In questo problema, si prega di utilizzare il grammo e il centimetro come unità di misura rispettivamente per la massa e la lunghezza.
 
 ![[APhO_2009_exp_p5_f1.png]]
-*Figura 1 (sinistra) e 2 (destra) *
+*Figura 1 (a sinistra) e Figura 2 (a destra)*
 
-La figura 2 mostra la cosiddetta sospensione bifilare di massa $M$. Le due stringhe sono di uguale lunghezza $\ell$. Il periodo $T$ di un'oscillazione a piccola ampiezza di $M$ è
+La Figura 2 mostra la cosiddetta sospensione bifilare della massa $M$. I due fili hanno ciascuno la stessa lunghezza $\ell$. Il periodo $T$ di un'oscillazione a piccola ampiezza di $M$ è
 
 $$T = 2\pi \sqrt{\frac{\ell}{g}\cdot\frac{I}{Ma^2}} \qquad\text{……(i)}$$
 
-dove $I$ è il momento effettivo di inerzia intorno all'asse verticale attraverso il centro di massa di $M$ e $g$ è l'accelerazione dovuta alla gravità a Bangkok ($g = 978\ \text{cm s}^{-2}$).
+dove $I$ è il momento d'inerzia effettivo rispetto all'asse verticale passante per il centro di massa di $M$ e $g$ è l'accelerazione di gravità a Bangkok ($g = 978\ \text{cm s}^{-2}$).
 
-Questo esperimento consiste in due parti. La sezione I riguarda la derivazione di formule e la sezione II riguarda la sperimentazione effettiva.
+Questo esperimento si compone di due parti. La Sezione I riguarda la derivazione delle formule, mentre la Sezione II riguarda l'esperimentazione vera e propria.
 
-# # # Apparecchiatura #
+### Apparato
 
-Ogni studente ha:
+A ogni studente viene fornito:
 
-1. un recipiente riempito di acqua
-2. un stand
-3. un stop watch
-4. un reggente
-5. una corda di nylon
-6. un prolungatore
-7. nastri di maschera
-8. un coltello (non mostrato nella figura seguente)
+1. un recipiente pieno d'acqua
+2. a stand
+3. un cronometro
+4. una riga
+5. a corda di nylon
+6. a un goniometro
+7. nastro adesivo mascherante
+8. un coltello (non mostrato nella figura sottostante)
 
 ### Sezione I
 
 *[2,0 punti]*
 
-Lo studente deve derivare le espressioni **** in termini di $R, L, t$ e la densità $\rho$ di alluminio delle seguenti quantità, [vedi figura 1]
+Lo studente deve **derivare espressioni**, in funzione di $R, L, t$ e della densità $\rho$ dell'alluminio, per le seguenti grandezze [vedi Figura 1]
 
-i) massa $(m_1)$ del corpo cilindrico della nave,
-ii) massa $(m_2)$ di ciascuna lastra terminale,
-iii) massa $(m_3)$ di acqua nell'intera cavità,
-iv) la massa totale $(M)$ del recipiente riempito di acqua, e
-v) il momento effettivo di inerzia, $I_y$, circa l'asse Y di questo recipiente riempito di acqua (vedere figura 1), supponendo che l'acqua sia un fluido **ideale**.
+i) massa $(m_1)$ del corpo cilindrico del recipiente, ii) massa $(m_2)$ di ciascuna piastra terminale, iii) massa $(m_3)$ dell'acqua nell'intera cavità, iv) massa totale $(M)$ del recipiente pieno d'acqua, e v) momento d'inerzia effettivo, $I_y$, rispetto all'asse Y, di questo recipiente pieno d'acqua (vedi Figura 1), supponendo che l'acqua sia un fluido **ideale**.
 
-Poi eseguire le misurazioni di $R, h, L$. Substituendo i valori, **espressioni derivate in termini di $t$** per i quantitativi i)v) di cui sopra. La densità di alluminio $\rho = 2.70\ \text{g/cm}^3$ e la densità dell'acqua è $1.00\ \text{g/cm}^3$.
+Successivamente, effettuare misurazioni di $R, h, L$. Sostituendo i valori, **derivare espressioni in termini di $t$** per le grandezze i)–v) sopra indicate. La densità dell'alluminio è $\rho = 2.70\ \text{g/cm}^3$ e la densità dell'acqua è $1.00\ \text{g/cm}^3$.
 
-**Signore:**
+**Suggerimento:**
 
 ![[APhO_2009_exp_p7_f1.png]]
-*Figura 3  Sottile asta di lunghezza $L$: $\displaystyle I = m\frac{L^2}{12}$. cilindro sottile di raggio interno $R_1$ e raggio esterno $R_2$: $\displaystyle I_y = \frac{1}{2}m\left(R_2^2 + R_1^2\right),\quad I_x = \frac{1}{4}m\left(R_2^2 + R_1^2\right)$.*
+*Figura 3 — Asta sottile di lunghezza $L$: $\displaystyle I = m\frac{L^2}{12}$. Cilindro sottile con raggio interno $R_1$ e raggio esterno $R_2$: $\displaystyle I_y = \frac{1}{2}m\left(R_2^2 + R_1^2\right),\quad I_x = \frac{1}{4}m\left(R_2^2 + R_1^2\right)$.*
 
 ### Sezione II
 
 ![[APhO_2009_exp_p8_f1.png]]
-*Figura 4 (sinistra) e 5 (destra) *
+*Figura 4 (a sinistra) e Figura 5 (a destra)*
 
-**a) Oscillazione angolare intorno all'asse di simmetria** *[4,0 punti]*
+**a) Oscillazione angolare attorno all'asse di simmetria** *[4,0 punti]*
 
-Per un valore fisso di $\ell$, eseguire misure precise del periodo $T_y$ per un'oscillazione a piccola ampiezza come riportato nella figura 4. Calcolare quindi il valore dello spessore $(t)$ della parete cilindrica. Valutare l'errore sperimentale $\Delta t$ per lo spessore. Calcolare anche i valori di $m_1, m_2, m_3$ e $M$ utilizzando questo valore di $t$.
+Per un valore fisso di $\ell$, effettuare misurazioni precise del periodo $T_y$ per un'oscillazione a piccola ampiezza come in Figura 4. Quindi calcolare il valore dello spessore $(t)$ della parete cilindrica. Stimare l'errore sperimentale $\Delta t$ relativo allo spessore. Calcolare inoltre i valori di $m_1, m_2, m_3$ e $M$ utilizzando questo valore di $t$.
 
-**b) Oscillazione angolare intorno all'asse centrale perpendicolare alla lunghezza** *[2,8 punti]*
+**b) Oscillazione angolare attorno all'asse centrale perpendicolare alla lunghezza** *[2,8 punti]*
 
-Cambiare la sospensione bifilare della nave a quella della figura 5 e effettuare misure simili alle indicate alla lettera a).
+Sostituire la sospensione bifilare del recipiente con quella di Figura 5 e effettuare misurazioni simili a quelle di (a).
 
-Per calcolare il valore del momento effettivo di inerzia $I_x^{\text{Exp}}$ della nave intorno all'asse X, utilizzare il valore del periodo di oscillazione appena trovato insieme ai valori di $t, m_1, m_3, M$ di cui alla lettera a) (vedi figura 2 e figura 5).
+Quindi, utilizzare il valore del periodo di oscillazione appena determinato insieme ai valori di $t, m_1, m_3, M$ ottenuti in (a) per calcolare il valore del momento d'inerzia effettivo $I_x^{\text{Exp}}$ della nave rispetto all'asse X (vedere la Figura 2 e la Figura 5).
 
-Calcolare anche la stima teorica del valore di $I_x^{\text{Theo}}$ sulla base del valore di $t$ riscontrato alla lettera a) supponendo che l'intera massa calcolata di acqua riscontrata alla lettera a) sia ora costretta a partecipare al movimento oscillatorio della nave.
+Calcola inoltre la stima teorica del valore di $I_x^{\text{Theo}}$ sulla base del valore di $t$ trovato in (a), supponendo che l'intera massa d'acqua calcolata in (a) sia ora vincolata a partecipare al moto oscillatorio della nave.
 
-**c) Confronto dei valori sperimentali e teorici del momento di inerzia** *[1,2 punti]*
+**c) Confronto tra i valori sperimentali e teorici del momento d'inerzia** *[1,2 punti]*
 
 Qual è la differenza $(\Delta I_x)$ tra i valori di $I_x^{\text{Theo}}$ e $I_x^{\text{Exp}}$?
 
-Considerate questa differenza statisticamente significativa?
+Ritieni che questa differenza sia statisticamente significativa?
 
-Estimare la percentuale di massa dell'acqua che partecipa al movimento oscillatorio nella lettera b), supponendo che l'acqua sia dischi circolari che si aderiscono alle lastre finali.
+Stima la percentuale della massa dell'acqua che partecipa al moto oscillatorio in (b), supponendo che questa acqua sia costituita da dischi circolari aderenti alle piastre terminali.
 
-**Signore:**
+**Suggerimento:**
 
 $$I_x^{\text{Theo}} = m_1\left[\frac{L^2}{12} + \frac{R^2 + (R-t)^2}{4}\right] + 2m_2\left[\frac{(0.6\ \text{cm})^2}{12} + \frac{R^2}{4} + \left(\frac{L}{2} + \frac{0.6\ \text{cm}}{2}\right)^2\right] + m_3\left[\frac{L^2}{12} + \frac{(R-t)^2}{4}\right]$$
 
@@ -371,4 +367,4 @@ $$I_x^{\text{Theo}} = m_1\left[\frac{L^2}{12} + \frac{R^2 + (R-t)^2}{4}\right] +
 **Topic:** [[Rotational Dynamics]], [[Oscillations & Waves]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Error Propagation (competenza)|Error Propagation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Cylinder (object)|Cylinder]], [[Tank/Container (object)|Tank/Container]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Tank-Container (object)|Tank/Container]], [[Rope-String (object)|Rope/String]]

@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="USA 2009 — Quesito 1" data-tags="kg/prova,paese/USA,comp/USA,cluster/Gravitazione e Astrofisica,object/planet,object/star"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="USA 2009 — Quesito 1" data-tags="kg/prova,paese/USA,comp/USA,cluster/Gravitazione e Astrofisica,object/planet,object/star,topic/gravitation,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -55,31 +55,17 @@ Copyright c⃝2009 American Association of Physics Teachers
 
 <div class="qlang-split" data-lang="it"></div>
 
-1. Qui sotto c'è un'immagine di Fomalhaut b, il primo pianeta extra solare da osservare direttamente da un'area visibile.
-luce, ottenuta dal telescopio spaziale Hubble.
-Foto dell'Astronomia del Giorno 2008 14 novembre http://antwrp.gsfc.nasa.gov/apod/ap081114.html
-Foto di credito: NASA, ESA, P. Kalas, J. Graham, E. Chiang, E. Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città di Città California, Berkeley), M.
-Clampin (NASA/Goddard), M. Fitzgerald (Lawrence Livermore NL), K. Stapelfeldt, J. Krist (NASA/JPL)
-La scala del diagramma più grande è mostrata in basso a sinistra; il 13 si riferisce all'angolo, in
-arc-second, sottoscritto da 100 AU a distanza da Fomalhaut. La scala dell'insetto può
-essere determinato in base alla dimensione della scatola.
-(a) Un pianeta è in orbita circolare di raggio R e periodo T. Derivare un'espressione per il
-massa di una stella in termini di R, T e costante gravitazionale G. Potreste presumere che
-la massa del pianeta è molto, molto inferiore alla massa della stella.
-b) Sulla foto, calcoli la massa della stella Fomalhaut in masse solari. Puoi farlo.
-presumere che l'orbita di Fomalhaut b sia circolare e ignorare eventuali errori associati a
-il fatto che il piano dell'immagine non coincida con il piano dell'orbita. Ricordate
-che il raggio di orbita della Terra intorno al Sole è di 1 UA. Non devi farlo
-Un'analisi di errore, ma il numero di cifre significative nella tua risposta dovrebbe riflettere il
-l'accuratezza della tua risposta.
-Copyright c2009 American Association of Physics Teachers
-Esame di Quarter-final 2009
-4
+1. Qui sotto c'è un'immagine di Fomalhaut b, il primo pianeta extrasolare ad essere stato osservato direttamente mediante luce visibile
+Luce ottenuta dal Telescopio Spaziale Hubble. Immagine Astronomica del Giorno del 14 novembre 2008 http://antwrp.gsfc.nasa.gov/apod/ap081114.html Credito immagine: NASA, ESA, P. Kalas, J. Graham, E. Chiang, E. Kite (Univ. California, Berkeley), M. Clampin (NASA/Goddard), M. Fitzgerald (Lawrence Livermore NL), K. Stapelfeldt, J. Krist (NASA/JPL) La scala del diagramma più grande è indicata in basso a sinistra; i 13” si riferiscono all'angolo, in secondi d'arco, sotteso da 100 UA alla distanza di Fomalhaut. La scala dell'inserzione può essere determinata in base alle dimensioni del piccolo riquadro.
+(a) Un pianeta si trova in un'orbita circolare di raggio R e periodo T. Deriva un'espressione per il
+Massa di una stella in funzione di R, T e della costante gravitazionale G. Si può supporre che la massa del pianeta sia di gran lunga inferiore alla massa della stella.
+(b) A partire dall'immagine, stima la massa della stella Fomalhaut in masse solari. Puoi
+Si assuma che l'orbita di Fomalhaut b sia circolare e si trascurino gli eventuali errori legati al fatto che il piano dell'immagine non coincide con il piano dell'orbita. Si ricordi che il raggio dell'orbita terrestre attorno al Sole è di 1 UA. Non è necessario effettuare un'analisi degli errori, ma il numero di cifre significative nella risposta dovrebbe riflettere l'accuratezza della risposta stessa. Copyright c⃝2009 American Association of Physics Teachers 2009 Esame dei quarti di finale 4
 
 
 <!--fig:start-->
 ![[_attachments/2009_QtrFinal/2009_QtrFinal_p3_f1.png]]
-Immagine astronomica di Fomalhaut b
+*Immagine astronomica di Fomalhaut b*
 <!--fig:end-->
 
 **Topic:** [[Gravitation]], [[Astrophysics]]
@@ -90,7 +76,7 @@ Immagine astronomica di Fomalhaut b
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="USA 2009 — Quesito 2" data-tags="kg/prova,paese/USA,comp/USA,cluster/Gravitazione e Astrofisica,object/ball"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="USA 2009 — Quesito 2" data-tags="kg/prova,paese/USA,comp/USA,cluster/Gravitazione e Astrofisica,object/ball,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -116,16 +102,12 @@ at this point, but your graph should reflect relative positions of both.
 
 <div class="qlang-split" data-lang="it"></div>
 
-2. Una palla di massa m viene lanciata verticalmente verso l'alto con una velocità di v0. La palla è soggetta a un
-forza di resistenza aerea proporzionale alla velocità, F = $-kv$. La palla si alza fino in altezza
-di h e poi torna al punto di partenza dopo un certo tempo totale tf. L'accelerazione del libero
-caduta è G.
-Determinare quanto segue:
-- **A.** Espressione della velocità come funzione del tempo in termini di una o tutte le costanti.
-- **B.** Segna il grafico della velocità vs tempo. Il disegno indica il tempo di ascesa al
-punto più alto, tr, e tempo totale di volo, tf. Non è necessario trovare né tr né tf
-In questo punto, ma il grafico dovrebbe riflettere le posizioni relative di entrambi.
-(c) Trovare il tempo per salire, tr, al punto più alto, h, in termini di una o tutte le costanti.
+2. Una palla di massa m viene lanciata verticalmente verso l'alto con una velocità di v0. La palla è sottoposta a un
+Forza di resistenza dell'aria proporzionale alla velocità, F = $-kv$. La palla sale fino a raggiungere un'altezza h e poi ritorna al punto di partenza dopo un tempo totale tf. L'accelerazione di caduta libera è g. Determinare quanto segue:
+- **A.** Un'espressione per la velocità in funzione del tempo in termini di una o tutte le costanti.
+- **B.** Disegna lo schema del grafico della velocità in funzione del tempo. Sullo schema, indica il tempo necessario per salire al
+punto più alto, tr, e tempo totale di volo, tf. A questo punto non è necessario determinare né tr né tf, ma il tuo grafico dovrebbe riflettere le posizioni relative di entrambi.
+(c) Determina il tempo di salita, tr, fino al punto più alto, h, in funzione di una o di tutte le costanti.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Differential Equations (metodo)|Differential Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -135,7 +117,7 @@ In questo punto, ma il grafico dovrebbe riflettere le posizioni relative di entr
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="USA 2009 — Quesito 3" data-tags="kg/prova,paese/USA,comp/USA,cluster/Gravitazione e Astrofisica,object/capacitor,object/battery"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="USA 2009 — Quesito 3" data-tags="kg/prova,paese/USA,comp/USA,cluster/Gravitazione e Astrofisica,object/capacitor,object/battery,topic/electrostatics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -159,23 +141,21 @@ to the plates. How much work has been done on the metal slab while it is being i
 
 <div class="qlang-split" data-lang="it"></div>
 
-3. Un condensatore di piastre parallele è costituito da due piastre parallele quadrate di area A, separate da
-una distanza d $\ll$
-$\sqrt{}$
-A. Il condensatore è collegato a una batteria con potenziale V e consentito
-per caricare completamente. La batteria viene poi scollegata. Una lastra di conduttore di metallo quadrata anche con
-area A ma spessore d/2 viene quindi inserito completamente tra le piastre, in modo che sia sempre parallelo
-- Al piatto. Quanto lavoro è stato fatto sulla lastra metallica mentre viene inserita?
+3. Un condensatore a piastre parallele è costituito da due piastre quadrate parallele di area A, separate da
+a una distanza d $\ll$ $\sqrt{}$
+A. Il condensatore è collegato a una batteria con potenziale V e viene lasciato
+per caricarla completamente. La batteria viene poi scollegata. Una lastra metallica conduttrice quadrata, anch'essa con area A ma spessore d/2, viene poi inserita completamente tra le piastre, in modo che rimanga sempre parallela alle piastre. Quanto lavoro è stato compiuto sulla lastra metallica durante l'inserimento?
 
 **Topic:** [[Electrostatics]], [[Conservation of Energy]]
 **Metodi:** [[Electric Potential Method (metodo)|Electric Potential Method]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Gauss's Law (metodo)|Gauss's Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Capacitor (object)|Capacitor]], [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/10bslAILnuZmWRB9pHTAI4Q_TRl-MqCSJ/view)
+**Risposta:** **−ε₀AV₀²/(4d)** \* · *risposta dubbia: presa dal PDF delle soluzioni, da confermare*
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="USA 2009 — Quesito 4" data-tags="kg/prova,paese/USA,comp/USA,cluster/Gravitazione e Astrofisica,object/battery,object/resistor"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="USA 2009 — Quesito 4" data-tags="kg/prova,paese/USA,comp/USA,cluster/Gravitazione e Astrofisica,object/battery,object/resistor,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -214,28 +194,17 @@ Copyright c⃝2009 American Association of Physics Teachers
 
 <div class="qlang-split" data-lang="it"></div>
 
-4. Una certa batteria elettrica non è perfetta. Si può pensare che sia una cellula perfetta con una costante
-voltazione di uscita V0 collegata in serie ad una resistenza r, ma non c'è modo di rimuovere questo
-resistenza interna della batteria.
-V
-r
-R
-Batteria
- 0
-N lampadine parallele (4 sono mostrate)
-La batteria è collegata in parallelo a N lampadine identiche. Le lampadine hanno una fissazione
-resistenza R, indipendente dalla corrente che li attraversa.
-(a) Derivare un'espressione per la potenza totale dissipata dalle lampadine N in termini di r, R e
+4. Una certa batteria elettrica non è del tutto ideale. Si può considerare una cella perfetta con costante
+Tensione di uscita V0 collegata in serie a una resistenza r, ma non c'è modo di rimuovere questa resistenza interna dalla batteria. V r R Batteria 0 N lampadine in parallelo (ne sono mostrate 4) La batteria è collegata in parallelo a N lampadine identiche. Ognuna delle lampadine ha una resistenza fissa R, indipendente dalla corrente che vi passa attraverso.
+(a) Deriva un'espressione per la potenza totale dissipata dalle N lampadine in funzione di r, R e
 V0.
-b) Si osserva che la configurazione dissipa più potenza totale attraverso le lampadine quando
-N = 5 rispetto a qualsiasi altro valore di N. In termini di R, quale gamma di valori è
-possibili per r?
-Copyright c2009 American Association of Physics Teachers
+(b) Si osserva che la configurazione dissipa una potenza totale maggiore attraverso le lampadine quando
+N = 5 più di quanto avvenga per qualsiasi altro valore di N. In termini di R, qual è l'intervallo di valori possibili per r? Copyright c⃝2009 American Association of Physics Teachers
 
 
 <!--fig:start-->
 ![[_attachments/2009_QtrFinal/2009_QtrFinal_p4_f2.png]]
-*Circuito batterico con N lampadina parallelo *
+*Circuito della batteria con N lampadine in parallelo*
 <!--fig:end-->
 
 **Topic:** [[Circuits]]

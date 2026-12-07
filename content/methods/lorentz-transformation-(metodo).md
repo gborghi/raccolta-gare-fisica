@@ -5,8 +5,6 @@ concept_id: method_lorentz_transformation
 tags:
   - graph/method
 ---
-<img class="concept-icon" src="../static/concept-icons/lorentz-transformation-metodo.svg" alt="" loading="lazy">
-
 
 
 *Method* — **141** problemi/quesiti.

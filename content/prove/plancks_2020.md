@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="PLANCKS 2020 — London — Quesito 1" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/newtonian-mechanics,argomento/meccanica,difficolta/5,multidisciplina/multi"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="PLANCKS 2020 — London — Quesito 1" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/newtonian-mechanics,argomento/meccanica,difficolta/5,multidisciplina/multi,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -51,30 +51,30 @@ Obtain:
 
 <div class="qlang-split" data-lang="it"></div>
 
-**A Snow Plough Problem**
+**Un problema di spazzaneve**
 
-**(a)** (10 points) On a snowy winter's morning a snow plough leaves the yard at 06.00 am precisely and makes its way along a long straight road. Il conducente nota che nella seconda ora ha percorso la metà della distanza che ha percorso nella prima ora. **At what time did it start snowing?**
+**(a)** (10 punti) In una mattina invernale nevosa, un spazzaneve esce dal cortile alle 06:00 in punto e percorre una lunga strada rettilinea. L'autista nota che, nella seconda ora, ha percorso metà della distanza percorsa nella prima ora. **A che ora ha iniziato a nevicare?**
 
-Indicare una piccola serie di ipotesi ragionevoli che portano a determinare le seguenti variabili e parametri:
+Stabilire un piccolo insieme di ipotesi ragionevoli che porti al seguente insieme di variabili e parametri:
 
-*Variabili e parametri adatti*
+*Variabili e parametri idonei*
 
-- Tempo di viaggio $t$, con $t = 0$ alle 06.00
-- Distanza percorsa con arado $x(t)$
-- Altezze di neve $h(t)$
-- tasso di nevicate per unità di superficie $R_S$
-- tasso di rimozione della neve con arado $R_P$
-- Larghezza della lama di arato di neve $w$
-- Time snow is falling before plough starts $T$
+- Tempo di percorrenza $t$, con $t = 0$ alle 06.00
+- Distanza percorsa dall'aratro $x(t)$
+- Altezza della neve $h(t)$
+- Tasso di caduta della neve per unità di area $R_S$
+- Velocità di rimozione della neve mediante vomere $R_P$
+- Larghezza della lama dell'aratro spazzaneve $w$
+- Tempo in cui nevica prima che inizi l'aratura $T$
 
 *Tutti misurati in unità SI*
 
-Ottenere:
+Ottieni:
 
-- i. un rapporto tra $w$, $h$, $R_P$, $\Delta x$ e $\Delta t$, in cui l'arado si muove a breve distanza, $\Delta x$, in un intervallo temporale $\Delta t$
-- ii. un rapporto tra $h$, $R_S$, $t$ e $T$
+- i. una relazione tra $w$, $h$, $R_P$, $\Delta x$ e $\Delta t$, in cui l'aratro si sposta di una breve distanza, $\Delta x$, in un intervallo di tempo $\Delta t$
+- ii. una relazione tra $h$, $R_S$, $t$ e $T$
 
-*Professore Alan Davies  Università di Hertfordshire*
+*Professor Alan Davies — University of Hertfordshire*
 
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1UJ6vpTaRQH0l7CG2v_hz5x1a2mtffa3V/view)
 **Topic:** [[Newtonian Mechanics]], [[Order-of-Magnitude Estimation]]
@@ -84,7 +84,7 @@ Ottenere:
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="PLANCKS 2020 — London — Quesito 2" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/mathematics,argomento/metodi-trasversali,difficolta/5,multidisciplina/mono"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="PLANCKS 2020 — London — Quesito 2" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/mathematics,argomento/metodi-trasversali,difficolta/5,multidisciplina/mono,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -117,6 +117,7 @@ Calcolare il numero medio di lanci di dadi necessari per "vincere" un gioco di d
 *Dr Sam Carr  Università di Kent*
 
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1UJ6vpTaRQH0l7CG2v_hz5x1a2mtffa3V/view)
+**Risposta:** **147/10** · *risposta dedotta, non ufficiale*
 **Topic:** [[Mathematics]], [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Statistical Averaging (metodo)|Statistical Averaging]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -124,7 +125,7 @@ Calcolare il numero medio di lanci di dadi necessari per "vincere" un gioco di d
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="PLANCKS 2020 — London — Quesito 3" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/special-relativity,argomento/fisica-moderna,difficolta/5,multidisciplina/mono,object/mirror"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="PLANCKS 2020 — London — Quesito 3" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/special-relativity,argomento/fisica-moderna,difficolta/5,multidisciplina/mono,object/mirror,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -206,72 +207,72 @@ Steve and Frank are faced with a choice. If they assume $T = T'$ then they obtai
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Einstein's Story**
+**La storia di Einstein**
 
-*In this story some parts are missing! Vi viene chiesto di compilare i vuoti etichettati in rosso. Questi spazi vuoti numerati potrebbero essere un'equazione, un'espressione o uno sketch. Niente trucchi! Very straightforward!*
+*In questa storia alcune parti mancano! Ti si chiede di compilare gli spazi vuoti contrassegnati e mostrati in rosso. Questi spazi vuoti numerati potrebbero contenere un'equazione, un'espressione o uno schizzo. Niente trucchi! Molto semplice!*
 
-**(a)** (10 punti) Supponiamo che due sperimentatori, Frank e Steve, stiano effettuando misurazioni identiche utilizzando la luce a bordo di due transatlantici che attraversano l'Atlantico con tempo calmo. Frank ha il suo laboratorio sul ponte di un'altra nave e Steve ha il suo laboratorio sul ponte dell'altra. Il transatlantico con Frank a bordo si sta muovendo a 50 km/h e il transatlantico con Steve a bordo si sta muovendo a 25 km/h nella stessa direzione. Entrambi i laboratori hanno grandi finestre, così Frank può guardare nel laboratorio di Steve dal proprio laboratorio e viceversa per il periodo in cui le navi sono affiancate, con quella più veloce che supera quella più lenta:
+**(a)** (10 punti) Supponiamo che due sperimentatori, Frank e Steve, stiano effettuando misurazioni identiche utilizzando la luce a bordo di due transatlantici che attraversano l'Atlantico con tempo calmo. Frank ha il proprio laboratorio sul ponte di un transatlantico e Steve ha il proprio laboratorio sul ponte dell'altro transatlantico. Il transatlantico su cui si trova Frank viaggia a 50 km/h, mentre quello su cui si trova Steve viaggia a 25 km/h nella stessa direzione. Entrambi i laboratori hanno grandi finestre, cosicché Frank può guardare all'interno del laboratorio di Steve dal proprio laboratorio, e viceversa, per il periodo in cui i transatlantici procedono affiancati, con quello più veloce che supera quello più lento:
 
 <!--fig:start-->
 ![[PLANCKS_2020_p3_f1.png]]
-*The two liners side by side: Steve's lab travels at 25 km/hr, Frank's lab at 50 km/hr.*
+*I due liner affiancati: il laboratorio di Steve viaggia a 25 km/h, quello di Frank a 50 km/h.*
 <!--fig:end-->
 
-Entrambi gli esperimentatori hanno ciascun equipaggiamento identico:
+Entrambi gli sperimentatori hanno ciascuno un pezzo di attrezzatura identico:
 
 <!--fig:start-->
 ![[PLANCKS_2020_p3_f2.png]]
-*L'apparecchio: una fonte luminosa invia un impulso verticalmente verso lo specchio, che lo riflette verso il basso a un rilevatore; altezza $H$.*
+*L'apparato: una sorgente luminosa invia un impulso verticalmente verso l'alto fino a uno specchio, il quale lo riflette verso il basso fino a un rilevatore; altezza $H$.*
 <!--fig:end-->
 
-Una fonte di luce invia un impulso di luce verticalmente verso l'alto per essere poi riflessa verticalmente verso il basso da uno specchio. Un rilevatore altamente preciso misura il tempo del viaggio verso l'alto e verso il basso del polso.
+Una sorgente luminosa emette un impulso di luce verticalmente verso l'alto, che poi viene riflesso verticalmente verso il basso da uno specchio. Un rilevatore di elevata precisione misura il tempo impiegato dall'impulso per compiere il percorso di andata e ritorno, verso l'alto e verso il basso.
 
 Sia Frank che Steve conducono lo stesso esperimento, ciascuno nel proprio laboratorio, e calcolano la velocità della luce $C$ misurando il tempo di volo $T$ dell'impulso:
 
-> **[Blank 1]** *(equazione/espressione da compilare) *  relativa a $C$, $H$ e $T$.
+> **[Blank 1]** *(equazione/espressione da compilare)* — relativa a $C$, $H$ e $T$.
 
-Parlano al telefono e scoprono che ognuno ha scoperto che i loro due risultati per la velocità della luce $C$ sono esattamente gli stessi. Non sono sorpresi da questo perché, sebbene un laboratorio si muovesse a 25 km/h rispetto all'altro, nessuno dei due si stava accelerando. In particolare, questi esperimentatori ricordano dalle loro lezioni di fisica universitaria che:
+Parlano al telefono e scoprono che ciascuno di loro ha riscontrato che i loro due risultati per la velocità della luce $C$ sono esattamente uguali. Non ne sono sorpresi perché, sebbene un laboratorio si muovesse a 25 km/h rispetto all'altro, nessuno dei due laboratori era in accelerazione. In particolare, questi sperimentatori ricordano dalle lezioni universitarie di fisica che:
 
-*Le 'leggi' della fisica sono le stesse per tutti gli sperimentatori in moto non accelerato.*
+Le 'leggi' della fisica sono le stesse per tutti gli sperimentatori in moto non accelerato.
 
-Ora eseguono un secondo esperimento, regolare ogni rilevatore in modo che possa misurare il tempo di volo del polso nell'altro laboratorio. Il liner di Frank sta superando quello di Steve e Frank vede Steve e il suo laboratorio e le sue attrezzature spostarsi a destra:
+Ora eseguono un secondo esperimento, regolando ciascun rilevatore in modo che possa misurare il tempo di volo dell'impulso nell'altro laboratorio. Il veicolo di Frank sta superando quello di Steve, e Frank vede Steve, il suo laboratorio e le sue apparecchiature muoversi verso la sua destra (di Frank):
 
-Frank vede il polso di luce nell'attrezzatura di Steve iniziare il suo viaggio verso l'alto e vede lo specchio di Steve muoversi a destra durante il tempo necessario per raggiungere lo specchio. Dopo la riflessione, Frank vede l'impulso seguendo un percorso angolato verso il basso come mostrato in questo diagramma:
+Frank vede l'impulso di luce nell'attrezzatura di Steve iniziare il suo percorso verso l'alto e vede lo specchio di Steve spostarsi verso destra di Frank nel tempo necessario affinché l'impulso raggiunga lo specchio. Dopo la riflessione, Frank vede l'impulso seguire un percorso angolato verso il basso, come mostrato in questo diagramma:
 
 <!--fig:start-->
 ![[PLANCKS_2020_p3_f3.png]]
-*Come osservato da Frank, l'impulso nel laboratorio mobile di Steve segue un percorso angolato a zigzag. (Il diagramma è esagerato, ma il principio è corretto.)*
+*Come osservato da Frank, l'impulso nel laboratorio mobile di Steve segue una traiettoria angolata a zigzag. (Il diagramma è esagerato, ma il principio è corretto.)*
 <!--fig:end-->
 
-Steve vede Frank e il suo laboratorio muoversi a destra mentre il liner di Frank si ritrova. Quando confrontano le note, sia Steve che Frank scoprono di aver osservato lo stesso fenomeno di percorso angolato.
+Steve vede Frank e il suo laboratorio spostarsi verso destra mentre la nave di Frank li sorpassa. Quando confrontano le loro osservazioni, sia Steve che Frank scoprono di aver osservato lo stesso fenomeno del percorso angolato.
 
-Ora fanno qualche analisi e scrivono quanto segue:
+Ora fanno un po' di analisi e scrivono quanto segue:
 
-Il tempo necessario per il viaggio dell'impulso dalla fonte e di ritorno al rilevatore è il tempo $T'$ misurato dall'esperimentatore a bordo dell'altro recipiente. Durante questo periodo il movimento relativo di un rivestimento rispetto all'altro $AB$ è **[line blank]**, dove $V$ è la velocità di un rivestimento rispetto all'altro. La distanza $D$ percorsa dall'impulso secondo l'esperimentatore nell'altro rivestimento è:
+Sia $T'$ il tempo impiegato dall'impulso per propagarsi dalla sorgente e tornare al rilevatore, misurato dall'esperimentatore a bordo dell'altra nave passeggeri. Durante questo tempo, il movimento relativo di una nave passeggeri rispetto all'altra $AB$ è **[inline blank]**, dove $V$ è la velocità di una nave passeggeri rispetto all'altra. La distanza $D$ percorsa dall'impulso secondo l'esperimentatore sull'altra nave passeggeri è:
 
-Pertanto, la velocità della luce $C'$ secondo l'esperimentatore nell'altro rivestimento è **[line blank]** così:
+Pertanto, la velocità della luce $C'$ secondo l'esperimentatore nell'altro liner è **[inline blank]**, quindi:
 
-> **[Blank 2]** *(equazione/espressione da compilare) *  per $C'$ (o $D$) in termini di $C$, $V$, $T'$.
+> **[Blank 2]** *(equazione/espressione da compilare)* — per $C'$ (o $D$) in funzione di $C$, $V$, $T'$.
 
-Steve e Frank riflettono su questo risultato. Hanno recentemente sentito che un tizio di nome Einstein ha fatto qualche lavoro sulla velocità della luce ma al momento non sono a conoscenza delle conclusioni di Einstein. Quindi Steve e Frank fanno la cosa "obvia" e concordano che il tempo per il pulso di luce di viaggiare su e giù verticalmente in un laboratorio "deve essere esattamente lo stesso" come il pulso di viaggiare su e giù lungo il percorso angolato nell'altro. Cioè, assumono che $T = T'$ e combinano le equazioni 1 e 2 per ottenere:
+Steve e Frank riflettono su questo risultato. Di recente hanno sentito dire che un tizio di nome Einstein ha svolto del lavoro riguardante la velocità della luce, ma al momento non conoscono le conclusioni di Einstein. Quindi Steve e Frank fanno la cosa "ovvia" e concordano sul fatto che il tempo necessario affinché l'impulso di luce compia un percorso verticale su e giù in un laboratorio "debba essere esattamente lo stesso" di quello necessario affinché l'impulso compia un percorso inclinato su e giù nell'altro laboratorio. Vale a dire che assumono che $T = T'$ e combinano le Equazioni 1 e 2 per ottenere:
 
-> **[Blank 3]** *(equazione/espressione da riempire) *  il risultato ottenuto supponendo $T = T'$.
+> **[Blank 3]** *(equazione/espressione da compilare)* — il risultato ottenuto ipotizzando $T = T'$.
 
-Questo risultato è molto interessante, poiché suggerisce che quando un esperimentatore misura la velocità della luce $C'$ in un laboratorio che si muove rispetto a lui, la velocità misurata è maggiore di quella che avrebbe misurato nel suo laboratorio. Più grande è la differenza di velocità relativa tra i laboratori, maggiore è la differenza tra le due velocità della luce.
+Questo risultato lo ritengono il più interessante, poiché suggerisce che, quando un sperimentatore misura la velocità della luce $C'$ in un laboratorio che si muove rispetto a lui, la velocità misurata è maggiore di quella che misurerebbe nel proprio laboratorio. Maggiore è la differenza di velocità relativa tra i laboratori, maggiore è la differenza tra le due velocità della luce.
 
-Steve e Frank concordano che il loro risultato è in realtà un scossa-terra e si mettono a preparare un articolo per la pubblicazione.
+Steve e Frank concordano sul fatto che il loro risultato sia davvero sconvolgente, e si mettono a preparare un articolo per la pubblicazione.
 
-Poi riescono a ottenere una copia del documento di Einstein del 1905 e ne sono disturbati. Secondo Einstein, ogni misura della velocità della luce (in vuoto)  qualunque sia la velocità dell'esperimentatore rispetto alla fonte della luce  darà lo stesso risultato. Vengono a vedere che, se Einstein li avesse aiutati con i loro esperimenti a bordo delle due navi, allora avrebbe sostenuto che la velocità della luce misurata da Steve nel suo laboratorio e da Frank che guardava l'attrezzatura di Steve nel laboratorio di Steve sarebbe la stessa. Lo stesso risultato sarebbe stato trovato da Steve che guardava l'esperimento di Frank. Einstein avrebbe sostenuto che $C = $ **[linea vuota]**.
+Riescono poi a procurarsi una copia dell'articolo di Einstein del 1905 e ne restano turbati. Secondo Einstein, ogni misurazione della velocità della luce (nel vuoto) — indipendentemente dalla velocità dell'esperimentatore rispetto alla sorgente luminosa — darà lo stesso risultato. Possono vedere che, se Einstein li avesse aiutati nei loro esperimenti a bordo delle due navi passeggeri, allora avrebbe sostenuto che la velocità della luce misurata da Steve nel suo stesso laboratorio e da Frank osservando l'attrezzatura di Steve nel laboratorio in movimento di Steve sarebbe stata la stessa. Lo stesso risultato sarebbe stato ottenuto da Steve osservando l'esperimento di Frank. Einstein avrebbe sostenuto che $C = $ **[inline blank]**.
 
-I nostri due coraggiosi esperimentatori ora fanno l'ipotesi **[line blank]** $=$ **[line blank]** e combinano le equazioni 1 e 2 e, dopo un po' di algebra, ottengono:
+I nostri due coraggiosi sperimentatori ora formulano l'ipotesi **[inline blank]** $=$ **[inline blank]** e combinano le Equazioni 1 e 2 e, dopo un po' di algebra, ottengono:
 
-> **[Blank 4]** *(equazione/espressione da riempire) *  il risultato ottenuto con l'ipotesi di Einstein (un denominatore che è sempre inferiore a 1).
+> **[Blank 4]** *(equazione/espressione da compilare)* — il risultato ottenuto sotto l'ipotesi di Einstein (un denominatore sempre minore di 1).
 
-Ancora una volta, riflettono su cosa significhi questo. Non ci sono esce dal fatto che l'Equazione 4 sta dicendo loro che, secondo Frank che guardava nel laboratorio in movimento di Steve, il tempo di Steve $T'$ stava passando più lentamente del suo tempo (di Frank $T$) perché il denominatore di 4 sarà sempre inferiore a 1. E Steve avrebbe fatto esattamente la stessa conclusione sul tasso di tempo di Frank nel laboratorio di trasferimento. Che il tempo non passa allo stesso ritmo per tutti è un risultato più strano di quello della velocità della luce che aumenta quando si guarda un esperimento di misura della velocità della luce in movimento!
+Ancora una volta, si interrogano sul significato di tutto ciò. Non si può sfuggire al fatto che l'Equazione 4 sta dicendo loro che, secondo Frank che osserva il laboratorio in movimento di Steve, il tempo di Steve $T'$ trascorreva più lentamente del suo tempo (di Frank) $T$, poiché il denominatore di 4 sarà sempre minore di 1. E Steve giungerebbe esattamente alla stessa conclusione riguardo alla velocità con cui trascorre il tempo di Frank nel laboratorio in movimento di Frank. Il fatto che la velocità con cui il tempo trascorre non sia la stessa per tutti è un risultato più bizzarro di quello relativo all'aumento della velocità della luce quando si osserva un esperimento di misurazione della velocità della luce in movimento!
 
-Steve e Frank devono scegliere. Se assumono $T = T'$ ottengono l'Equazione 3. Se assumono **[inline blank]** $=$ **[inline blank]** ottengono l'Equazione 4. - Quale di queste ha ragione? Hanno messo in attesa la pubblicazione del loro epico documento!
+Steve e Frank si trovano di fronte a una scelta. Se assumono $T = T'$, ottengono l'Equazione 3. Se assumono **[inline blank]** $=$ **[inline blank]**, ottengono l'Equazione 4. Quale delle due è corretta? Sospendono la pubblicazione del loro epico articolo!
 
-*Dr John Davis  Università di Hertfordshire*
+*Dr John Davis — University of Hertfordshire*
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1UJ6vpTaRQH0l7CG2v_hz5x1a2mtffa3V/view)
 **Topic:** [[Special Relativity]], [[Modern-Quantum Physics]]
@@ -281,7 +282,7 @@ Steve e Frank devono scegliere. Se assumono $T = T'$ ottengono l'Equazione 3. Se
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="PLANCKS 2020 — London — Quesito 4" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/photon,object/electron"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="PLANCKS 2020 — London — Quesito 4" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/photon,object/electron,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -339,40 +340,40 @@ Where $V$ is voltage and $d$ denotes the device thickness, typically $1.33 \pm 0
 
 <!--fig:start-->
 ![[PLANCKS_2020_p4_f1.png]]
-*Figura 1: campione che mostra il tempo di volo transitorio. Con $h\nu$ che indica il fotone incidente e $E$ il pregiudizio applicato. Con gli elettrodi Indium Tin Oxide (ITO) e Aluminio.*
+*Figura 1: Un campione che mostra il tempo di volo transitorio. Con $h\nu$ che indica il fotone incidente e $E$ la polarizzazione applicata. Con elettrodi costituiti da ossido di indio e stagno (ITO) e alluminio.*
 <!--fig:end-->
 
-Il tempo di volo transitorio, ToF, è uno strumento di misurazione della mobilità ampiamente utilizzato, $\mu$. Il principio è che misurando le fotocorrenti transitorie, si può trovare il tempo necessario per un pacchetto di portatori di carica per raggiungere la maggior parte del materiale di prova quando guidato da una tensione di bias applicata. Le coppie di buchi elettronici sono generate da eccitazione, tipicamente utilizzando un singolo laser pulsato. Questi vengono generati vicino all'elettrodo incidente e viaggieranno insieme attraverso il campione misurato come pacchetto di carica nella direzione del bias di tensione appropriato. Una volta raggiunto l'elettrodo lontano, i portatori di carica possono essere estratti e il tempo di transito, $t_{tr}$, misurato. Questo processo è illustrato nella figura 1.
+Il tempo di transito, ToF, è uno strumento ampiamente utilizzato per misurare la mobilità, $\mu$. Il principio consiste nel fatto che, misurando le fotocorrenti transitorie, si può determinare il tempo necessario affinché un pacchetto di portatori di carica attraversi il volume del materiale in prova quando è azionato da una tensione di polarizzazione applicata. Le coppie elettrone-lacuna vengono generate mediante eccitazione, tipicamente con un unico laser a impulsi. Queste si generano vicino all'elettrodo d'incidenza e si sposteranno insieme attraverso il campione in esame sotto forma di pacchetto di carica, nella direzione della tensione di polarizzazione appropriata. Una volta giunti all'elettrodo lontano, i portatori di carica possono essere estratti e si può misurare il tempo di transito, $t_{tr}$. Questo processo è illustrato nella figura 1.
 
 <!--fig:start-->
 ![[PLANCKS_2020_p4_f2.png]]
-*Figura 2: Correnti fotovoltaici transitori su un grafico di tempo log-log.*
+*Figura 2: Fotocorrenti transitorie su un grafico del tempo in scala logaritmica doppia.*
 <!--fig:end-->
 
 <!--fig:start-->
 ![[PLANCKS_2020_p4_f3.png]]
-*Figura 3: tempi di transito inverso di scalazione con bias applicato.*
+*Figura 3: Scaling dei tempi di transito inversi in funzione della tensione di polarizzazione applicata.*
 <!--fig:end-->
 
-**(a)** (2 punti) La figura 2 mostra un diagramma tipico di log log di fotocurrent rispetto al tempo. Deduci da questo grafico dove sarà il tempo di transito e spiega perché hai scelto questa posizione. Non è necessario indicare un valore effettivo del tempo di transito.
+**(a)** (2 punti) La Figura 2 mostra un tipico grafico log-log della fotocorrente in funzione del tempo. A partire da questo grafico, determina dove si troverà il tempo di transito e spiega perché hai scelto questa posizione. Non è necessario fornire un valore effettivo del tempo di transito.
 
-Per trovare la mobilità si usa la relazione:
+Per trovare la mobilità, si utilizza la relazione:
 
 $$\mu = \frac{d^2}{V t_{tr}}$$
 
-Se $V$ è tensione e $d$ indica lo spessore del dispositivo, in genere $1.33 \pm 0.07\,\mu\mathrm{m}$. Si può tracciare questa relazione lineare del tempo di transito inverso contro un bias di tensione applicato, come può essere mostrato nella figura 3.
+Dove $V$ è la tensione e $d$ indica lo spessore del dispositivo, tipicamente $1.33 \pm 0.07\,\mu\mathrm{m}$. È possibile rappresentare graficamente questa relazione lineare tra il tempo di transito inverso e la tensione di polarizzazione applicata, come si può mostrare nella figura 3.
 
-**(b)** (2 punti) Calcolare dalla figura 3 la mobilità del vettore di carica di questo campione. Includi un errore appropriato nella tua risposta.
+**(b)** (2 punti) A partire dalla figura 3, calcolare la mobilità dei portatori di carica di questo campione. Includere un errore appropriato nella risposta.
 
-**(c)** (2 punti) Non abbiamo ancora discusso di quale tipo di portatori di carica stiamo misurando. Usando le informazioni già fornite, per quale particella di carica abbiamo misurato la mobilità? Che succede all'accusa opposta?
+**(c)** (2 punti) Non abbiamo ancora discusso di che tipo di portatori di carica stiamo misurando. Utilizzando le informazioni già fornite, per quale particella carica abbiamo misurato la mobilità? Che cosa accade alla carica opposta?
 
-**(d)** (1 punto) I portatori di carica possono rimanere intrappolati mentre si muovono attraverso la gran parte del campione sulla strada verso l'elettrodo. Cita un esempio di questo tipo di trappola.
+**(d)** (1 punto) I portatori di carica possono rimanere intrappolati mentre si muovono attraverso il volume del campione in viaggio verso l'elettrodo. Fornisci un esempio di uno di tali tipi di trappola.
 
-**(e)** (2 punti) Come influiranno le particelle di carica intrappolate sul pacchetto di carica e come cambierà la figura 2?
+**(e)** (2 punti) In che modo le particelle cariche intrappolate influenzeranno il pacchetto di carica e come cambierà la figura 2?
 
-**(f)** (1 punto) Come sarà la figura 2 se non applichiamo una tensione di bias? Spiegate il motivo.
+**(f)** (1 punto) Come apparirà la figura 2 se non applicassimo una tensione di polarizzazione? Spiega il perché.
 
-Dr. James Kneller  Queen Mary, Università di Londra
+*Dr James Kneller — Queen Mary, University of London*
 
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1UJ6vpTaRQH0l7CG2v_hz5x1a2mtffa3V/view)
 **Topic:** [[Modern-Quantum Physics]], [[Circuits]]
@@ -382,7 +383,7 @@ Dr. James Kneller  Queen Mary, Università di Londra
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="PLANCKS 2020 — London — Quesito 5" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/resistor"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="PLANCKS 2020 — London — Quesito 5" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/resistor,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -422,30 +423,30 @@ In the last two parts of the question you can take $R$ as given or your answer t
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Transporto di carica assistito da telefono in 2D**
+Trasporto di carica assistito dai fononi in 2D
 
-Consideriamo un cristallo monatomico bidimensionale con una rete quadrata. In questo problema scegliamo due siti vicini A e B, lontani dai confini del materiale, e calcoliamo la resistenza tra di loro.
+Si consideri un cristallo monatomico bidimensionale con reticolo quadrato. In questo problema si scelgono due siti vicini, A e B, lontani dai bordi del materiale, e si calcola la resistenza tra di essi.
 
-**(a)** (5 punti) In questo materiale, i carichi $q$ si effettuano tra i siti vicini per abbassare la loro energia, mentre vengono simultaneamente espulsi i fononi (quanti bosonici di vibrazioni della reticola). Qui ci concentriamo sul sistema costituito solo dai siti vicini A e B, accoppiati al serbatoio di fononi. La dinamica è modellata dal seguente hamiltoniano:
+**(a)** (5 punti) In questo materiale, le cariche $q$ saltano tra i siti vicini per abbassare la propria energia, espellendo contemporaneamente fononi (quanti bosonici delle vibrazioni reticolari). Qui ci concentriamo sul sistema costituito unicamente dai siti vicini A e B, accoppiati al serbatoio di fononi. La dinamica è modellata dal seguente Hamiltoniano:
 
 $$H = \frac{qU}{2}\left(|A\rangle\langle A| - |B\rangle\langle B|\right) + \hbar v \sum_{\mathbf{k}} |\vec{k}|\, n_{\mathbf{k}} + g \sum_{\mathbf{k}} \left( c^{\dagger}_{\mathbf{k}} |B\rangle\langle A| + c_{\mathbf{k}} |A\rangle\langle B| \right)$$
 
-Se $U$ è una differenza di tensione tra i siti A e B, $v$ è una velocità di gruppo fononico, $g$ è una forza di accoppiamento di salto fononico, $c^{\dagger}_{\mathbf{k}}$ è un operatore che crea un fonone con un vettore d'onda $\mathbf{k}$ e $n_{\mathbf{k}}$ è un operatore di numero fononico corrispondente.
+Dove $U$ è una differenza di tensione tra i punti A e B, $v$ è una velocità di gruppo dei fononi, $g$ è l'intensità di un accoppiamento per salto fononico, $c^{\dagger}_{\mathbf{k}}$ è un operatore che crea un fonone con vettore d'onda $\mathbf{k}$, e $n_{\mathbf{k}}$ è il corrispondente operatore del numero di fononi.
 
-Supponendo che la carica $q$ sia inizialmente sul sito A, e che il serbatoio di fononi sia vuoto, **estimi la resistenza $R$ tra i siti.** L'area del materiale è $S$.
+Supponendo che la carica $q$ si trovi inizialmente nel sito A e che il serbatoio di fononi sia vuoto, **stimare la resistenza $R$ tra i siti.** L'area del materiale è $S$.
 
-**(b)** (3 punti) Naturalmente, la carica può arrivare a ciascun sito vicino. Qui applichiamo un'approssimazione semi-classica per spiegare questo effetto. Considera che tutti i bordi tra i siti della griglia siano resistenti con una resistenza $R$. **Calcolare la resistenza effettiva tra i siti vicini A e B** supponendo che l'area del materiale sia molto maggiore dell'area di una cella unità e che la corrente scompari ai confini del materiale.
+**(b)** (3 punti) Naturalmente, la carica può saltare su ciascuno dei siti vicini. Qui applichiamo un'approssimazione semiclassica per tenere conto di questo effetto. Si considerino tutti i bordi tra i siti del reticolo come resistori con resistenza $R$. **Calcolare la resistenza efficace tra i siti vicini A e B** supponendo che l'area del materiale sia molto maggiore dell'area di una cella unitaria e che la corrente si annulli ai bordi del materiale.
 
-**(c)** (2 punti) Come cambierebbe questo risultato se i siti fossero distribuiti su un cespuglio di miele, ma le proprietà del fonone restassero invariate?
+**(c)** (2 punti) In che modo cambierebbe questo risultato se i siti fossero distribuiti su un reticolo a nido d'ape, ma le proprietà dei fononi rimanessero invariate?
 
-Nell'ultima parte della domanda si può prendere $R$ come dato o la risposta alla parte a.
+Nelle ultime due parti della domanda, puoi considerare $R$ come dato oppure come la tua risposta alla parte a.
 
 <!--fig:start-->
 ![[PLANCKS_2020_p5_f1.png]]
-*Figura 4: Cucina di miele.*
+*Figura 4: Nido d'ape.*
 <!--fig:end-->
 
-*Leon Zaporski, Materiali e sistemi ottici quantistici  U di Cambridge*
+*Leon Zaporski, Materiali e Sistemi Ottici Quantistici — Università di Cambridge*
 
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1UJ6vpTaRQH0l7CG2v_hz5x1a2mtffa3V/view)
 **Topic:** [[Modern-Quantum Physics]], [[Circuits]]
@@ -455,7 +456,7 @@ Nell'ultima parte della domanda si può prendere $R$ come dato o la risposta all
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="PLANCKS 2020 — London — Quesito 6" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/fluid-mechanics,argomento/fluidi,difficolta/5,multidisciplina/multi,object/beam,object/piston,object/cylinder"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="PLANCKS 2020 — London — Quesito 6" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/fluid-mechanics,argomento/fluidi,difficolta/5,multidisciplina/multi,object/beam,object/piston,object/cylinder,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -500,35 +501,35 @@ A cycle is simply a downward and an upward stroke of PR or, equivalently, an upw
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Motore a fascio per nuovi arrivati**
+Motore a trave di Newcomen
 
-La rivoluzione industriale in Gran Bretagna è iniziata quando i "motori a vapore" hanno cominciato a integrare e poi a sostituire l'energia eolica, l'acqua e il cavallo. Il primo di questi motori fu costruito da Thomas Newcomen nel 1712 e fu utilizzato per drenare l'acqua da una miniera di carbone che aveva una profondità di circa 50 metri. Quando Newcomen morì nel 1739, circa cento dei suoi motori erano in funzione in Gran Bretagna. Questi erano tutti motori a raggi. Il loro design fu molto migliorato da James Watt dal 1760 in poi, con il movimento oscillatorio dei motori a fascio che venne adattato intorno al 1780 per produrre il movimento rotativo più utile. Tutto ciò che si dirà ora è che nel corso dei prossimi centocinquanta anni è emersa una vasta gamma di varianti del motore a vapore. Esistono diversi esempi del motore di Newcomen, tra cui uno al Science Museum di Londra.
+La Rivoluzione industriale in Gran Bretagna iniziò quando le 'macchine a vapore' cominciarono a integrare e poi a sostituire la forza del vento, quella dell'acqua e quella dei cavalli. La prima di tali macchine fu costruita da Thomas Newcomen nel 1712 e fu utilizzata per drenare l'acqua da una miniera di carbone profonda circa 50 m. Al tempo della morte di Newcomen, nel 1739, in Gran Bretagna erano in funzione circa cento delle sue macchine. Erano tutte macchine a trave. Il loro progetto fu notevolmente migliorato da James Watt a partire dal 1760: intorno al 1780, il moto oscillatorio delle macchine a trave fu adattato per produrre il moto rotatorio, più utile. Per ora basterà dire che nei successivi centocinquant'anni emerse un'enorme varietà di versioni delle macchine a vapore. Esistono diversi esemplari della macchina di Newcomen, tra cui uno al Science Museum di Londra.
 
-Il motore originale di Newcomen era massiccio, circa la dimensione di una grande casa. Ecco un motore ipotetico basato sul design di Newcomen. Ha lo stesso principio di funzionamento del suo motore, ma con proporzioni molto diverse, adatte agli attuali scopi. Non è indicato il caldaio che fornisce vapore.
+Il motore originale di Newcomen era enorme, delle dimensioni all'incirca di una casa grande. Ecco un motore ipotetico basato approssimativamente sul progetto di Newcomen. Ha lo stesso principio di funzionamento del motore di Newcomen, ma proporzioni piuttosto diverse, adatte agli scopi attuali. La caldaia che fornisce il vapore non è mostrata.
 
 <!--fig:start-->
 ![[PLANCKS_2020_p6_f1.png]]
-Il motore ipotetico del fascio Newcomen. Diagramma 1 (a sinistra): arriva alla fine di un tratto (in discesa). Diagramma 2 (a destra): arrivo alla fine del prossimo colpo. Etichette: fascia B, bastone a pistone P, cilindro a vapore C, bastone a pompa PR (rosso), tubo fisso T, valvole a lampadine V1 e V2, valvole a vapore S, valvole a spruzzo d'acqua W, cisterna, strumento str, diametri D e d, altezza H.*
+*L'ipotetica macchina a trave di Newcomen. Diagramma 1 (a sinistra): si sta giungendo alla fine di una corsa (discendente). Diagramma 2 (a destra): si sta giungendo alla fine della corsa successiva. Etichette: trave B, stelo del pistone P, cilindro a vapore C, stelo della pompa PR (rosso), tubo fisso T, valvole a aletta V1 e V2, valvola del vapore S, valvola di nebulizzazione dell'acqua W, pozzetto, corsa Str, diametri D e d, altezza H.*
 <!--fig:end-->
 
-Il grosso raggio B si gira intorno al suo punto medio. Il suo movimento d'agganciamento alza e abbassa un'asta del pistone P e un pistone (verde) nel cilindro "a vapore" C e un'asta della pompa molto lunga e pesante PR (rosso) che scende verso il pozzo della miniera. Quest'ultima asta si muove all'interno di un tubo T fisso e cilindrico che si immerge nella cisterna in cui l'acqua della miniera si accumula. V1 è una valvola "flap" fissata all'interno di T. La valvola V2 è anche una valvola "flap" che fa parte del pistone attaccato all'estremità dell'asta di pompaggio. Il peso dell'asta di pompaggio (rosso) PR e del pistone è intenzionalmente superiore al peso dell'asta di pompaggio (verde) P e del pistone.
+La trave (di legno) grande B ruota attorno al proprio punto medio. Il suo moto di oscillazione solleva e abbassa l'asta del pistone P e il pistone (verde) all'interno del cilindro a 'vapore' C, nonché un'asta della pompa PR (rossa), molto lunga e pesante, che scende lungo il pozzo minerario. Quest'ultima asta si muove all'interno di un tubo cilindrico fisso T che affonda nel pozzetto in cui si raccoglie l'acqua della miniera. V1 è una valvola a 'clapet' fissata all'interno di T. V2 è anch'essa una valvola a 'clapet' che fa parte del pistone attaccato all'estremità dell'asta della pompa. Il peso dell'asta della pompa PR (rossa) e del pistone è intenzionalmente maggiore del peso dell'asta del pistone P (verde) e del pistone.
 
-Il motore originale non funzionava da solo e richiedeva che un operatore aprisse e chiudesse le valvole in sequenza. Il diagramma 1 mostra il motore poco prima della fine del movimento verso il basso dell'asta di pompaggio che termina col pistone "colpendo" contro un "stop". Per il processo di preparazione della pompa sono già stati effettuati diversi cicli di funzionamento del motore. La valvola a vapore S è stata aperta, permettendo al vapore a pressione atmosferica di entrare nel cilindro C. Il peso maggiore dell'asta di pompaggio ha causato la discesa con la valvola V2 aperta e, mentre il pistone alla fine dell'asta si sposta verso il basso nella cisterna, l'acqua della cisterna entra nella parte inferiore del tubo cilindrico T. La valvola V1 è rimasta chiusa mentre l'asta di pompaggio si è spostata verso il basso.
+Il motore originale non funzionava da solo e richiedeva che un operatore aprisse e chiudesse le valvole in sequenza. Il diagramma 1 mostra il motore subito prima della fine del movimento discendente della asta di pompaggio, movimento che termina con il pistone che "batte" contro una "fine corsa". Si sono già verificati diversi cicli di funzionamento del motore per avviare la pompa. La valvola del vapore S è rimasta aperta, consentendo al vapore a pressione atmosferica di entrare nel cilindro C. Il peso maggiore dell'asta di pompaggio ha fatto sì che questa scendesse con la valvola V2 aperta e, poiché il pistone, all'estremità dell'asta, si muove verso il basso entrando nel pozzetto, l'acqua del pozzetto entra nella parte inferiore del tubo cilindrico T. La valvola V1 è rimasta chiusa mentre l'asta di pompaggio si muoveva verso il basso.
 
-L'operatore spegne ora la valvola di alimentazione a vapore S e apre per un breve periodo la valvola W per introdurre un sciacquaggio fino di acqua fredda in C. Questo condensa il vapore e provoca un vuoto all'interno di C. La pressione atmosferica che agisce sul pistone (verde) inizia a spingerlo verso il basso e a aumentare il PR dell'asta di pompaggio. La valvola V1 si apre e la valvola V2 si chiude. Il diagramma 2 mostra la fine di questo colpo con il pistone (verde) che sta per "infine" e fermarsi. Durante il movimento "lavoratore" verso l'alto, l'acqua del motore all'interno di T viene sollevata in modo da uscire dalla miniera a livello di terra. L'operatore apre ora la valvola a vapore S per "uccidere" il vuoto in C e avviare il prossimo ciclo di funzionamento.
+L'operatore ora chiude la valvola di alimentazione del vapore S e, per un tempo molto breve, apre la valvola W per introdurre in C una fine nebulizzazione di acqua fredda. Ciò condensa il vapore e determina la formazione di un vuoto all'interno di C. La pressione atmosferica che agisce sul pistone (verde) inizia a spingerlo verso il basso e a iniziare a sollevare la asta di pompaggio PR. Ora la valvola V1 si apre e la valvola V2 si chiude. Il diagramma 2 mostra la fine di questa corsa, con il pistone (verde) sul punto di raggiungere il punto morto inferiore e di fermarsi. Durante la corsa ascendente, "di lavoro", del motore, l'acqua all'interno di T viene sollevata in modo da fuoriuscire dalla miniera a livello del suolo. L'operatore ora apre la valvola del vapore S per "annullare" il vuoto in C e per avviare il ciclo operativo successivo.
 
-**(a)** (10 punti) **Si chiede di calcolare il volume di acqua sollevata e rimossa dalla cisterna per ciclo di funzionamento del motore utilizzando le seguenti informazioni.**
+**(a)** (10 punti) **Vi si chiede di calcolare il volume d'acqua sollevata e rimossa dal pozzetto di raccolta per ogni ciclo di funzionamento del motore, utilizzando le seguenti informazioni.**
 
-Un ciclo è semplicemente un tratto verso il basso e un tratto verso l'alto di PR o, equivalentemente, un tratto verso l'alto e un tratto verso l'indietro di P, con entrambi i trattati della stessa lunghezza. Non sorprende che la tua risposta dipenda dalle ipotesi che fai, quindi è importante fare una lista di queste.
+Un ciclo è semplicemente una corsa discendente e una corsa ascendente di PR oppure, equivalentemente, una corsa ascendente e una corsa discendente di P, con entrambe le corse della stessa lunghezza. Non sorprende che la tua risposta dipenda dalle ipotesi che formuli, perciò è importante che tu rediga un elenco di tali ipotesi.
 
-- Massaggio eccessivo di bastone di pompaggio PR su bastone P, $\mathrm{ExMass} = 1200\ \mathrm{kg}$
-- Ictus, $\mathrm{Str} = 2\ \mathrm{m}$
-- diametro $D = 0.8\ \mathrm{m}$
-- diametro $d = 0.3\ \mathrm{m}$
+- Massa in eccesso della sbarra di pompaggio PR rispetto alla sbarra P, $\mathrm{ExMass} = 1200\ \mathrm{kg}$
+- Colpo, $\mathrm{Str} = 2\ \mathrm{m}$
+- Diametro, $D = 0.8\ \mathrm{m}$
+- Diametro, $d = 0.3\ \mathrm{m}$
 - Pressione atmosferica, $\mathrm{AtmP} = 0.1\ \mathrm{MPa}$
-- altezza, $H = 50\ \mathrm{m}$
+- Altezza, $H = 50\ \mathrm{m}$
 
-*Dr John Davis  Università di Hertfordshire*
+*Dr John Davis — University of Hertfordshire*
 
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1UJ6vpTaRQH0l7CG2v_hz5x1a2mtffa3V/view)
 **Topic:** [[Fluid Mechanics]], [[Thermodynamics]]
@@ -538,7 +539,7 @@ Un ciclo è semplicemente un tratto verso il basso e un tratto verso l'alto di P
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="PLANCKS 2020 — London — Quesito 7" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/mathematics,argomento/metodi-trasversali,difficolta/5,multidisciplina/multi,object/magnet,object/manometer,object/planet"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="PLANCKS 2020 — London — Quesito 7" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/mathematics,argomento/metodi-trasversali,difficolta/5,multidisciplina/multi,object/magnet,object/manometer,object/planet,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -586,34 +587,34 @@ $$\int_0^{\infty} e^{-a^2 x^2} \cos(2bx)\, dx = \frac{\sqrt{\pi}}{2a}\, e^{-\fra
 
 **1888**
 
-Le seguenti domande sono state prese da un esame di fisica e matematica del primo anno dell'Università di Sydney nel 1888. Accetteremo risposte sia in linea con la comprensione del tempo che con il nostro attuale modo di pensare. Per capire il punto, dovrai rispondere a tutte le parti delle domande.*
+*Il seguente insieme di domande è tratto da un esame di fisica e matematica del primo anno dell'Università di Sydney, relativo all'anno 1888. Accetteremo risposte sia coerenti con la concezione dell'epoca sia con il nostro modo di pensare attuale. Dovrai rispondere a tutte le parti delle domande per ottenere il punto.*
 
-(a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (b) (a) (a) (a) (b) (c) (a) (b) (c) (a) (a) (a) (b) (c) (a) (c) (a) (a) (a) (b) (c) (c) (b) (c) (c) (a) (a) (a) (a) (a) (a) (a) (a) (a) (b) (c) (b) (c) (a) (b) (c) (b) (c) (c) (c) (b) (c) (c) (d) (c) (d) (d) (d) (d) (e) (e) (d) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (e) (
+**(a)** (1 punto) Spiega perché la Luna non cade sulla Terra.
 
-(I punti) Qual era il famoso esperimento di Archimede relativo al volume di acqua spostata da un vascello pieno da un corpo immerso in esso? Come si applica il principio nel trovare la gravità specifica?
+**(b)** (1 punto) Qual era il famoso esperimento di Archimede relativo al volume d'acqua spostato da un corpo immerso in un recipiente pieno? In che modo il principio viene applicato per determinare il peso specifico?
 
-**(c)** (1 punto) Spiegare il più pienamente possibile gli effetti di 
+**(c)** (1 punto) Spiega nel modo più completo possibile gli effetti di —
 
-- i. Aumentare la temperatura di un volume di aria chiuso in una nave.
-- ii. Aumentare la pressione, mantenendo la temperatura costante.
+- i. Aumentare la temperatura di un volume d'aria racchiuso in un recipiente.
+- ii. Aumento della pressione, mantenendo la temperatura costante.
 
-**(d)** (1 punto) Spiegare esattamente come si dovrebbe fare un Barometro. Cosa misura un barometro?
+**(d)** (1 punto) Spiega esattamente come procederesti per costruire un barometro. Cosa misura un barometro?
 
-**(e)** (1 punto) Fornisci qualche spiegazione del fenomeno del fulmine. Qual è l'uso presunto dei conduttori di fulmine?
+**(e)** (1 punto) Fornisci una breve spiegazione del fenomeno dei fulmini. Qual è, secondo l'ipotesi corrente, l'uso dei parafulmini?
 
-**(f)** (1 punto) Disegnare un diagramma che espliciti le parti di lavoro e il modo di funzionamento della macchina a vapore ordinaria.
+**(f)** (1 punto) Disegna uno schema che illustri le parti funzionali e il modo di funzionamento della comune macchina a vapore.
 
-**(g)** (1 punto) Che cosa si intende per l'elettroliesi? Illustra la tua risposta con un semplice esempio e nota le variazioni nello stato di energia del sistema durante il processo.
+**(g)** (1 punto) Che cosa si intende con il termine elettrolisi? Illustra la tua risposta con un semplice esempio e segnala le variazioni nello stato di energia del sistema durante il processo.
 
-**(h)** (1 punto) Che cos'è un magnete? Come ne faresti una?
+**(h)** (1 punto) Che cos'è un magnete? Come ne realizzeresti uno?
 
-**(i)** (1 punto) Disegnare un diagramma e spiegare l'azione di una normale fotocamera. Perché non riusciamo, di regola, a fare una fotografia con una luce a gas?
+**(i)** (1 punto) Disegna uno schema ed explica il funzionamento di una comune macchina fotografica. Perché, di regola, non riusciamo a scattare una fotografia alla luce del gas?
 
-**(j)** (1 punto) Indicare che:
+**(j)** (1 punto) Dimostra che:
 
 $$\int_0^{\infty} e^{-a^2 x^2} \cos(2bx)\, dx = \frac{\sqrt{\pi}}{2a}\, e^{-\frac{b^2}{a^2}}.$$
 
-L'Università di Sydney, 1888. Risposte fornite da Anthony Quinlan  Università di Durham*
+*UNIVERSITÀ DI SYDNEY, 1888. Risposte fornite da Anthony Quinlan — Università di Durham*
 
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1UJ6vpTaRQH0l7CG2v_hz5x1a2mtffa3V/view)
 **Topic:** [[Mathematics]], [[Electromagnetism]]
@@ -623,7 +624,7 @@ L'Università di Sydney, 1888. Risposte fornite da Anthony Quinlan  Università 
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="PLANCKS 2020 — London — Quesito 8" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/5,multidisciplina/multi,object/pendulum"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="PLANCKS 2020 — London — Quesito 8" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/5,multidisciplina/multi,object/pendulum,topic/oscillations-e-waves,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -672,39 +673,39 @@ One implication of this is that the period of the motion, $T$, is given as $T = 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Domini e penduli**
+**Domino e Pendoli**
 
-**(a)** (6 punti) Considerare la figura 5 (a) che mostra un domino bidimensionale uniforme di altezza $2l$ e larghezza $2d$ con $d < l$. Il domino è posizionato in modo tale che l'angolo inferiore a destra sia all'origine e ne consegue che il centro di massa del domino sia nella posizione $(-d,\, -l)$. Per $d < l$ il dominone ha una energia inferiore quando si trova sul lato, in modo che il centro di massa sia nella posizione $(l,\, d)$, vedere figura 5 (b). Perché il domino non raggiunge la sua minima energia cadendo spontaneamente sul suo fianco?
+**(a)** (6 punti) Si consideri la Figura 5 (a), che mostra un domino bidimensionale uniforme di altezza $2l$ e larghezza $2d$ con $d < l$. Il domino è disposto in modo che l'angolo in basso a destra si trovi all'origine, e ne consegue che il centro di massa del domino si trovi nella posizione $(-d,\, -l)$. Per $d < l$, il domino ha energia inferiore quando giace su un fianco, cosicché il centro di massa si trova nella posizione $(l,\, d)$; si veda la Figura 5 (b). Perché il domino non raggiunge la propria energia minima cadendo spontaneamente su un fianco?
 
 <!--fig:start-->
 ![[PLANCKS_2020_p8_f1.png]]
-*Figura 5: Domino a) stato ad alta energia e b) stato a bassa energia. In a) il domino si estende a $x \in [-2d, 0]$, $y \in [0, 2l]$ con centro di massa a $(-d, l)$; in b) si estende a $x \in [0, 2l]$, $y \in [0, 2d]$ con centro di massa a $(l, d)$.*
+*Figura 5: Il domino nello stato (a) ad alta energia e in quello (b) a bassa energia. In (a), il domino si estende tra $x \in [-2d, 0]$ e $y \in [0, 2l]$, con il centro di massa in $(-d, l)$; in (b), si estende tra $x \in [0, 2l]$ e $y \in [0, 2d]$, con il centro di massa in $(l, d)$.*
 <!--fig:end-->
 
-**(b)** (4 punti) La figura 6 mostra un semplice pendolo, in cui un bobino di massa $m$ è sospeso da un'asta leggera, inestensibile e stretta. Il bob è spostato da un angolo $\theta$ e si muove sotto l'influenza della gravità con l'accelerazione dovuta alla gravità $g$.
+**(b)** (4 punti) La Figura 6 mostra un pendolo semplice, in cui un peso di massa $m$ è sospeso da una sbarra leggera, inestensibile e tesa. Il peso viene spostato di un angolo $\theta$ e si muove sotto l'azione della gravità, con l'accelerazione di gravità pari a $g$.
 
 <!--fig:start-->
 ![[PLANCKS_2020_p8_f2.png]]
-*Figura 6: Il semplice pendolo. Una bobina di massa $m$ su un'asta di lunghezza $l$ spostata da un angolo $\theta$ verso il basso, con peso $mg$ che agisce verso il basso.*
+*Figura 6: Il pendolo semplice. Un peso di massa $m$ su una sbarra di lunghezza $l$, spostato di un angolo $\theta$ rispetto alla verticale, con il peso $mg$ che agisce verso il basso.*
 <!--fig:end-->
 
-L'equazione di movimento quando il bob è spostato dall'angolo $\theta$ è facilmente derivata e si scopre che è:
+L'equazione del moto, quando il pendolo viene spostato dell'angolo $\theta$, si ricava facilmente e risulta essere:
 
 $$\frac{d^2\theta}{dt^2} + \frac{g}{l}\sin\theta = 0$$
 
-Per gli angoli piccoli l'approssimazione $\sin\theta \approx \theta$ è valida e l'equazione di movimento diventa:
+Per angoli piccoli, l'approssimazione $\sin\theta \approx \theta$ è valida e l'equazione del moto diventa:
 
 $$\frac{d^2\theta}{dt^2} + \frac{g}{l}\theta = 0$$
 
-e la soluzione per il successivo movimento quando le condizioni iniziali sono $\theta_0 = \theta(0)$, $\frac{d\theta}{dt}(0) = 0$, ovvero il bobina parte da riposo dall'angolo $\theta_0$ è:
+E la soluzione per il moto che ne consegue quando le condizioni iniziali sono $\theta_0 = \theta(0)$, $\frac{d\theta}{dt}(0) = 0$, cioè quando il pendolo parte da fermo dall'angolo $\theta_0$, è:
 
 $$\theta(t) = \theta_0 \cos\!\left(\sqrt{\frac{g}{l}}\, t\right)$$
 
-Una delle implicazioni di questo è che il periodo del movimento, $T$, è dato come $T = 2\pi\sqrt{\dfrac{l}{g}}$ ed è indipendente dall'ampiezza (fino a quando l'ampiezza è abbastanza piccola da mantenere valido l'approssimazione di $\sin\theta \approx \theta$ durante il movimento).
+Una conseguenza di ciò è che il periodo del moto, $T$, è dato da $T = 2\pi\sqrt{\dfrac{l}{g}}$ ed è indipendente dall'ampiezza (purché l'ampiezza sia sufficientemente piccola affinché l'approssimazione di $\sin\theta \approx \theta$ rimanga valida durante il moto).
 
-**Presenta un semplice argomento basato sulla continuità che suggerisce che il periodo aumenta con l'aumento dell'ampiezza iniziale in modo tale che l'approssimazione dell'angolo piccolo non sia giustificata.**
+**Presenta un semplice argomento basato sulla continuità, il quale suggerisce che il periodo aumenta all'aumentare dell'ampiezza iniziale, in modo tale che l'approssimazione dell'angolo piccolo non sia giustificata.**
 
-*James Mc Tavish  Liverpool (Retiro) *
+*James Mc Tavish — Liverpool (in pensione)*
 
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1UJ6vpTaRQH0l7CG2v_hz5x1a2mtffa3V/view)
 **Topic:** [[Oscillations & Waves]], [[Rigid Body Statics]]
@@ -714,7 +715,7 @@ Una delle implicazioni di questo è che il periodo del movimento, $T$, è dato c
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="PLANCKS 2020 — London — Quesito 9" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/gravitation,argomento/gravitazione-e-astrofisica,difficolta/5,multidisciplina/mono,object/planet"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="PLANCKS 2020 — London — Quesito 9" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/gravitation,argomento/gravitazione-e-astrofisica,difficolta/5,multidisciplina/mono,object/planet,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 

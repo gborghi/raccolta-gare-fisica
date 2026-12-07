@@ -189,145 +189,32 @@ Con N= 3, eseguire le misurazioni necessarie per calcolare l’indice di ri
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Optics measurements**
+Optical Measurements
 
-Experiments
-Q1-1
-Italian (Italy)
-Optical measurements
-In this experiment, the optical properties of physical systems will be measured with the utmost precision.
-possible using the available equipment.
-Note: under the table are two water bottles that will be used in the second experiment - you don't have to
-I'm going to eat.
-In Part A, two different methods will be used to measure the refractive index of a transparent disc. The first method is traditional, while the second is more original and allows a higher level of
-The exactness.
-In Part B, the ratio of the laser wavelength to the speed of a lattice of
-The aim is to achieve the highest possible level of accuracy.
-In Part C, the refractive index of a triangular prism is measured, with the aim of achieving the
-maximum level of accuracy.
-During the experiment, the room where the test will be conducted will be dark for 100 minutes, starting 20 minutes after the start of the test (you can use a table lamp when
-lighting is necessary). It's better to work on part A of the experiment while staying
-You can work in the dark, but you can also work in the light most of the time.
-You can use the walls of the cubicle as a screen and apply tape to the walls themselves.
-In these experiments, a diode laser will be used as a light source.
-Safety instructions with laser
-• NEVER look directly inside the source of the laser beam!
-In all experiments, the laser beam is horizontal. When measuring the position of the laser beam on
-A surface, making sure the head is ALWAYS above the beam level.
-• Do not aim the laser beam at the opening of the cube.
-• Turn off the laser when measurements are not being performed.
-Materials and tools available
-The pieces from 1 to 9 are used in each of the three parts of the experiment, the objects from 10 to
-12 are each used in a different section of the experiment. Please note that they are placed on
-The installation of different optical systems - do not touch the vertical walls of any of them to avoid dirting them
-1. 60 cm length rail
-2. A cursor that can be moved along the reel
-3. Laser source mounted on the cursor. The laser can be set to two levels: low level, 3A,
-for part A of the experiment and high level 3B for parts B and C. The laser on/off switch is
-indicated by the symbol 3C in the figure.
-4. The voltage exerted by the 4A and 4B screws controls the rotation and ultimately the stability of the apparatus.
-Use the 4C small metal bar to change the direction of the laser. Rotating 4C of $180^{\circ}$ for
-change the laser height. Do not rotate the laser around the axis of the beam, as polarization
-The beam has already been set.
-5. Projection screen: the walls of the cubicle are used; it can be assumed that the walls are perpendicular to each other.
-6. A roll of adhesive tape to be used to attach the equipment to the table
-7. Flexible subway
+Experiment Q1-1 Italiano (Italy) Optics Measurements In this experiment, the optical properties of physical systems will be measured with the greatest possible precision using the available equipment. Note: under the table there are two bottles of water that will be used in the second experiment—you do not have to drink them. In Part A, two different methods will be used to measure the refractive index of a transparent disk. The first method is traditional, while the second is more original and allows a higher level of precision. In Part B, the ratio between the laser wavelength λ and the grating spacing d will be measured, with the aim of achieving the highest possible level of accuracy. In Part C, the refractive index of a triangular prism will be measured, with the aim of reaching the highest level of accuracy. While the experiments are being carried out, the room where the test will take place will be darkened for 100 minutes, starting 20 minutes after the test begins (a table lamp may be used when light needs to be available). In Part A of the experiment, it is better to work in the dark, but it is also possible to work in the light for most of the time. The walls of the cubicle may be used as a screen, and adhesive tape may be applied to the walls themselves. In these experiments, a diode laser will be used as the light source. Laser safety instructions • NEVER look directly into the laser beam source! In all the experiments, the laser beam is horizontal. When measuring the position of the laser beam on a surface, make sure that your head is ALWAYS above the level of the beam. • Do not point the laser beam toward the opening of the cubicle. • Turn off the laser when measurements are not being taken. Materials and equipment available Items 1 to 9 are used in each of the three parts of the experiment; items 10 to 12 are each used in a different section of the experiment. Note that various optical systems are provided—do not touch the vertical walls of any of them to avoid soiling them. 1. A 60-cm-long ruler 2. A slider that can be moved along the ruler 3. A laser source mounted on the slider. The laser can be set to two levels: low level, 3A, for Part A of the experiment, and high level, 3B, for Parts B and C. The laser on/off switch is indicated by the symbol "3C" in the figure. 4. The force exerted by screws 4A and 4B controls the rotation and, ultimately, the stability of the apparatus. Use the small metal bar 4C to change the direction of the laser. Rotate 4C by $180^{\circ}$ to change the height of the laser. Do not rotate the laser around the beam axis, since the beam polarization has already been set. 5. Projection screen: the walls of the cubicle are used; it can be assumed that the walls are perpendicular to one another. 6. A roll of adhesive tape to be used to secure the equipment to the table. 7. Flexible measuring tape.
 
-Experiments
-Q1-2
-Italian (Italy)
-8. A set of drawing materials: squares, goniometer, etc.
-9. Table lamp
-10. Round transparent disc with a diameter of 20,00 cm, fixed to a goniometer, glued to a
-wood base (to be used in Part A). Remove the 4 small cubes attached to the base of the wood
-11. Poison paper or parchment, to be used as a transparent screen, temporarily held
-It is fixed with the hand on the side of the disc, so that the output point can be measured without dirt.
-the surface of the disc (to be used in part A of the experiment). The results are also more accurate.
-measuring the radius output point after drawing a line on paper as you can see too
-In the figure.
-12. A piece of wood (12A) and a cylindrical support capable of rotating around its vertical axis
-(12B), to house the diffraction lattice (12C) or the triangular prism (12D).
+Experiment Q1-2 Italiano (Italy) 8. A set of drawing materials: set squares, protractor, etc. 9. Table lamp 10. Round transparent disc with a diameter of 20.00 cm, fixed on a protractor and glued to a wooden base (to be used in Part A). Remove the 4 small cubes attached to the wooden base. 11. Tissue paper or parchment paper to be used as a transparent screen, held temporarily in place by hand on the side of the disc so that the exit point can be measured without soiling the disc surface (to be used in Part A of the experiment). Moreover, the results are more accurate when the exit point of the ray is measured after drawing a line on the paper, as also shown in the figure. 12. A piece of wood (12A) and a cylindrical support capable of rotating about its vertical axis (12B), for holding the diffraction grating (12C) or the triangular prism (12D).
 
-Experiments
-Q1-3
-Italian (Italy)
+Experiment Q1-3 Italian (Italy)
 
-Experiments
-Q1-4
-Italian (Italy)
-Part A. The refractive index of a disc (5.5 bridges)
-In this part, the refractive index of a transparent disc will be measured by looking at the path of a
-a beam of light that is reflected and reflected within the disk.
-A schematic representation of the experiment
+Experiment Q1-4 Italiano (Italy) Part A. The Refractive Index of a Disc (5.5 points) In this part, the refractive index of a transparent disc will be measured by observing the path of a light ray that is refracted and reflected inside the disc. A schematic representation of the experiment
 
-Definitions and symbols
-α
-Angle of incidence between the disc and the input beam
-$2\Deltaα$
-Angular width of the angle of incidence, i.e. the width of the range of values
-of the angle of incidence α
-β
-Refraction angle within the disc
-γ
-= $180∘-2β$
-n
-Refraction index of the material of which the disc is made
-N
-Number of times the beam hits the edge of the disc before it emerges into the air (in the
-Figure N = 3
-δ
-Angle between the direction opposite to that of the input beam and the direction of the input beam
-output, measured in clockwise (the diagram shows the δper angle N= 3)
-$2\Deltaδ$
-Angular width of δ
-The angles α, βe and δ can be shown to be related by the relation:
-δ= 2α+ $(N-1)(180∘-2β$) .
-(1)
-The given equation can be used without deriving it.
-Fix the ruler to the table to control the angle of incidence of the laser beam, using the adhesive tape,
-and adjust the laser so that the angle of the incident beam can be easily measured.
-Attach the disc to the table by gluing the adhesive tape to the corners of the wooden base and the table. The rules
-The slope with the 4C metal bar. The laser can be set to two different heights: the level
+Definitions and symbols α: angle of incidence between the disc and the incoming ray $2\Deltaα$: angular spread of the angle of incidence, i.e., the width of the interval of values of the angle of incidence α β: angle of refraction inside the disc γ = $180∘-2β$ n: refractive index of the material of which the disc is made N: number of times the ray strikes the edge of the disc before emerging into air (in the sketch, N = 3) δ: angle between the direction opposite to that of the incoming ray and the direction of the outgoing ray, measured clockwise (the sketch shows the angle δ for N = 3) $2\Deltaδ$: angular spread of δ It can be shown that the angles α, β, and δ are related by the equation: δ = 2α + $(N-1)(180∘-2β$). (1) The given equation may be used without deriving it. Fix the ruler to the table with adhesive tape to check the angle of incidence of the laser beam, and then adjust the laser so that the angle of the incident beam can be measured easily. Fix the disc to the table by sticking the adhesive tape to the corners of the wooden base and to the table. Adjust the inclination using the metal bar 4C. The laser can be positioned at two different heights: the level
 
-Experiments
-Q1-5
-Italian (Italy)
-The low level is used for part A of the experiment, the high level for parts B and C. The laser was fixed.
-In the case of a beam of radius of the same radius, the radius of the incident radius is the same as the radius of the incident radius.
-where reflection is higher). The polarization of the incident beam is never altered (i.e.
-Never turn the laser around your axis!
+Experiment Q1-5 Italiano (Italy): the low setting is to be used for part A of the experiment, and the high setting for parts B and C. The laser was set up in advance so that the incident beam is in the S polarization state (that is, a polarization state in which the reflection is higher). Never change the polarization of the incident beam (that is, never rotate the laser about its own axis)!
 A.1
-Draw the system schematically showing the reel with the cursor, the
-the disc and the path of the laser beam. Also indicate the angle of incidence α.
-Perform a series of measurements within the angle range $15∘\leqα\leq$
-75, and write in Table 1 α, $\Deltaα$, δ, $\Deltaδ$.
-Note: to measure δ, it is best to measure δ/2 directly on the disk.
-1.0pt
+Sketch the system, showing the ruler with the cursor, the disc, and the path of the laser beam. Also indicate the angle of incidence α. Carry out a series of measurements within the angle range $15∘\leqα\leq$ 75∘, and write α, $\Deltaα$, δ, and $\Deltaδ$ in Table 1. Note: to measure δ, it is better to measure δ/2 directly on the disc. 1.0pt
 A.2
-Using the measurements made in the previous point, draw an appropriate graph to obtain the refractive index in the experimental error $\Delta n$. It may be necessary to calculate intermediate quantities and to use the empty columns of Table 1
-for these quantities. Find the refractive index in the measuring error $\Delta n$.
-1.0pt
+Using the measurements taken at the previous point, plot an appropriate graph from which to obtain the refractive index and the experimental error $\Delta n$. It may be useful to calculate intermediate quantities and to use the empty columns of Table 1 for these quantities. Determine the refractive index and the measurement error $\Delta n$. 1.0pt
 A.3
-Using the data from A1, draw the graph of δin function of α. Indicate for each
-The error bars $\Deltaδe \Deltaα$ are also drawn. Perform a further measurement to accurately find the minimum value of δ, and you correspond to α.
-Call these results δmin and αmin.
-To identify the minimum point with the greatest precision, use
-the walls of the cubicle as a screen to project the output beam.
-0.5pt
-A second way to measure the refractive index
-In this section of the experiment, an alternative method will be developed to obtain very accurate results. Although the refractive index is required to be measured with the highest possible accuracy,
-the measurement errors are not required to be calculated. However, the details of the
-The formulae used to obtain the final result. Write those formulas in the reply sheet.
+Using the data recorded in A1, plot a graph of δin as a function of α. For each plotted point, also indicate the error bars $\Deltaδe \Deltaα$. Carry out an additional measurement to accurately determine the minimum value of δ and the corresponding α. Call these results δmin and αmin. To identify the minimum point with the greatest precision, the walls of the cubicle can be used as a screen to project the outgoing beam. 0.5pt A second method for measuring the refractive index. In this section of the experiment, an alternative method will be developed to obtain very accurate results. Although the refractive index is to be measured to the highest possible level of precision, calculating measurement errors is not required. Nevertheless, the formulas to be used to obtain the final result must be derived in detail. Write these formulas on the answer sheet.
 A.4
-Based on the reasoning on the trend of the graph drawn in point A3,
-Choose the optimal angle to make the measurements necessary to determine the refractive index. Write the equation to be used to obtain the index of
-The method developed is refraction.
-0.7pt
+Based on the behavior of the graph drawn at point A3, choose the optimal angle for carrying out the measurements required to determine the refractive index. Write the equation to be used to obtain the refractive index according to the method developed. 0.7pt
 A.5
-With N=3, perform the measurements necessary to calculate the RII
+With N = 3, perform the necessary measurements to calculate the ri index
 
 <!--fig:start-->
-**p.2**  Photo of the experimental apparatus with laser and disc
+**p.2** — Photo of the experimental setup with laser and disc
 ![[_attachments/exam-experiment-Q1-italiano/exam-experiment-Q1-italiano_p2_f1.png]]
 <!--fig:end-->
 
@@ -337,17 +224,17 @@ With N=3, perform the measurements necessary to calculate the RII
 <!--fig:end-->
 
 <!--fig:start-->
-**p.4** — Diagram of light refraction in a disk
+**p.4** — Diagram of the refraction of light in a disk
 ![[_attachments/exam-experiment-Q1-italiano/exam-experiment-Q1-italiano_p4_f3.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.6** — Geometry of diffraction by a grating
+**p.6** — Geometry of Grating Diffraction
 ![[_attachments/exam-experiment-Q1-italiano/exam-experiment-Q1-italiano_p6_f4.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-**p.8**  Refraction of light in a triangular prism
+**p.8** — Refraction of light in a triangular prism
 ![[_attachments/exam-experiment-Q1-italiano/exam-experiment-Q1-italiano_p8_f5.png]]
 <!--fig:end-->
 

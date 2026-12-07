@@ -10,6 +10,14 @@ pdf: gare di altri paesi/Spagna/Jaen/A-Cuestiones y problemas resueltos.pdf
 generator: llm-extracted
 tags:
   - kg/prova
+  - topic/newtonian-mechanics
+  - topic/rotational-dynamics
+  - topic/conservation-of-energy
+  - topic/conservation-of-momentum
+  - topic/oscillations-e-waves
+  - topic/electrostatics
+  - topic/magnetism
+  - topic/electromagnetism
 title: '[OFJaen]'
 ---
 

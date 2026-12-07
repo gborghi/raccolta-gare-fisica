@@ -135,98 +135,53 @@ $\sigma = 5.670\ 367\ (13)\times10^{-8}\ \text{kg}\cdot\text{s}^{-3}\cdot\text{K
 
 <div class="qlang-split" data-lang="en"></div>
 
-**English (United States)**
+**Italian (Italy)**
 
-Theory
-English (United States)
-G0-1
-General Instructions: Theoretical Examination (30 points)
-July 14, 2016
-The theoretical examination lasts 5 hours and is worth 30 points.
+Theory Italiano (Italy) G0-1 General Instructions: Theoretical Test (30 points) 14 July 2016 The theoretical test lasts 5 hours and is worth 30 points. Before the test • Do not open the envelope containing the problems before the acoustic signal indicating the start of the competition. • The start and end of the competition will be signaled by an acoustic signal. At the end of each hour, an indication of the time elapsed will also be given, and similarly 15 minutes before the end of the competition (before the acoustic signal marking the end of the test). During the test • You will be provided with answer sheets on which to write your answers. Enter your final answers in the appropriate boxes on the corresponding answer sheet (marked A). For each problem, there are additional blank working sheets for working through the detailed solution (marked W). Make sure you are using the sheets relating to the problem you are solving (check the problem number shown at the top of the sheet header). If you have written something on a sheet that you do not want to be assessed, cross it out by drawing an X over it. Use only the first side of each sheet. • In your answers, try to be as concise as possible: use equations, logical operators, and sketch diagrams to illustrate your reasoning whenever possible. Avoid writing sentences that are too long. • Write numerical results with the most appropriate number of significant figures. • It may be possible for you to solve subsequent parts of a problem without having already solved the preceding parts. • On the next page, a table of physical constants is provided. • You may not leave your seat without permission. If you need assistance (filling your bottle with water, your calculator has broken down, you need to go to the toilet, etc.), draw an invigilator's attention by attaching one of the flags to the designated holder at your seat ("Refill my water bottle, please", "I need to go to the toilet, please", or "I need help, please" in all other cases). At the end of the test • At the end of the test, you must immediately stop writing. • For each problem, arrange the corresponding sheets in this exact order: cover sheet
+C), questions (Q), answer sheets (A), work sheets (W).
+• Put all sheets relating to one problem in the same envelope. Also put the general instructions (G) separately in the remaining envelope. Make sure your student code is visible in the window of each envelope. Also return any unused sheets. You are not allowed to take any sheets out of the area designated for the test. • Leave on the table the blue calculator that was given to you by the organizers.
 
-Before the exam:
-• Do not open the envelope containing the problems before the acoustic signal indicating the start of the competition.
-• The beginning and end of the competition will be signaled by an acoustic signal. Additionally, time indications will be given every hour and 15 minutes before the end of the competition (before the final acoustic signal).
+Theory Italiano (Italy) G0-2 • Bring the materials with you (2 ballpoint pens, 1 marker, 1 pencil, 1 pair of scissors, 1 ruler, 2 pairs of earplugs), along with your calculator (if you have one). Also bring the water bottle. • Stay at your desk until your envelopes have been collected. At that point, a guide will lead you out of the test area.
 
-During the exam:
-• You are provided with answer sheets to write your answers. Enter final answers in the appropriate boxes on the corresponding answer sheet (labeled A). For each problem, additional blank working sheets are provided for detailed solution development (labeled W). Make sure you use only the sheets corresponding to the problem you are solving (check the problem number at the top of each sheet). If you have written something on a sheet that you do not want to be graded, cross it out completely with an X. Use only the front side of each sheet.
+Theory Italiano (Italy) G0-3 Table of Physical Constants
 
-• In your answers, strive to be as concise as possible: use equations, logical operators, and sketches whenever feasible to illustrate your reasoning. Avoid writing overly long sentences.
-• Write numerical results with the most appropriate number of significant figures.
-• It may be possible for you to solve later parts of a problem without having already solved the earlier ones.
-• A table of physical constants is provided on the next page.
-• You may not leave your workstation without permission. If you need assistance (refill my water bottle, my calculator has broken, I need to go to the toilet, etc.), raise the attention of an official by placing one of the flags on the designated holder at your workstation (”Refill my water bottle, please”, ”I need to go to the toilet, please”, or ”I need help, please” in all other cases).
+Speed of light in a vacuum $c = 299\ 792\ 458\ \text{m}\cdot\text{s}^{-1}$
 
-At the end of the exam:
-• At the end of the exam, you must immediately stop writing.
-• For each problem, arrange the corresponding sheets in this exact order: cover sheet (C), questions (Q), answer sheets (A), work sheets (W).
-• Place all sheets related to a single problem into the same envelope. Also place the general instructions (G) separately in the remaining envelope. Make sure your Student Code is visible through the window on each envelope. Return any unused sheets as well. It is not permitted to take any sheet out of the examination area.
+Magnetic permeability of free space $\mu_0 = 4\pi\times10^{-7}\ \text{kg}\cdot\text{m}\cdot\text{A}^{-2}\cdot\text{s}^{-2}$
 
-Leave on your desk the blue calculator provided by the organizers.
+Vacuum permittivity $\varepsilon_0 = 8.854\ 187\ 817\times10^{-12}\ \text{A}^2\cdot\text{s}^4\cdot\text{kg}^{-1}\cdot\text{m}^{-3}$
 
-Theory
-Italiano (Italy)
-G0-2
-• Bring with you the materials (2 ballpoint pens, 1 marker pen, 1 pencil, 1 pair of scissors, 1 ruler, 2 pairs of earplugs), along with your calculator (if you have one). Also bring your water bottle.
-• Remain seated at your desk until your envelopes have been collected. At that point, an attendant will guide you out of the examination area.
+Elementary charge $e = 1.602\ 176\ 620\ 8(98)\times10^{-19}\ \text{A}\cdot\text{s}$
 
-Theory
-Italiano (Italy)
-G0-3
-Table of physical constants
+Electron mass $m_e = 9.109\ 383\ 56(11)\times10^{-31}\ \text{kg}$ $= 0.510\ 998\ 946\ 1(31)\ \dfrac{\text{MeV}}{c^2}$
 
-Speed of light in vacuum
-$c = 299\ 792\ 458\ \text{m}\cdot\text{s}^{-1}$
+Proton mass $m_p = 1.672\ 621\ 898(21)\times10^{-27}\ \text{kg}$ $= 938.272\ 081\ 3(58)\ \dfrac{\text{MeV}}{c^2}$
 
-Permeability of free space
-$\mu_0 = 4\pi\times10^{-7}\ \text{kg}\cdot\text{m}\cdot\text{A}^{-2}\cdot\text{s}^{-2}$
+Neutron mass $m_n = 1.674\ 927\ 471(21)\times10^{-27}\ \text{kg}$ $= 939.565\ 413\ 3(58)\ \dfrac{\text{MeV}}{c^2}$
 
-Electric constant (permittivity of vacuum)
-$\varepsilon_0 = 8.854\ 187\ 817\times10^{-12}\ \text{A}^2\cdot\text{s}^4\cdot\text{kg}^{-1}\cdot\text{m}^{-3}$
+Unified atomic mass unit $u = 1.660\ 539\ 040(20)\times10^{-27}\ \text{kg}$
 
-Elementary charge
-$e = 1.602\ 176\ 620\ 8(98)\times10^{-19}\ \text{A}\cdot\text{s}$
+Rydberg constant $R_\infty = 10\ 973\ 731.568\ 508(65)\ \text{m}^{-1}$
 
-Electron mass
-$m_e = 9.109\ 383\ 56(11)\times10^{-31}\ \text{kg}$
-$= 0.510\ 998\ 946\ 1(31)\ \dfrac{\text{MeV}}{c^2}$
+Universal gravitational constant $G = 6.674\ 08(31)\times10^{-11}\ \text{m}^3\cdot\text{kg}^{-1}\cdot\text{s}^{-2}$
 
-Proton mass
-$m_p = 1.672\ 621\ 898(21)\times10^{-27}\ \text{kg}$
-$= 938.272\ 081\ 3(58)\ \dfrac{\text{MeV}}{c^2}$
+Acceleration due to gravity (in Zurich) $g = 9.81\ \text{m}\cdot\text{s}^{-2}$
 
-Neutron mass
-$m_n = 1.674\ 927\ 471(21)\times10^{-27}\ \text{kg}$
-$= 939.565\ 413\ 3(58)\ \dfrac{\text{MeV}}{c^2}$
+Planck constant $h = 6.626\ 070\ 040\ (81)\times10^{-34}\ \text{kg}\cdot\text{m}^2\cdot\text{s}^{-1}$
 
-Atomic mass unit (unified)
-$u = 1.660\ 539\ 040(20)\times10^{-27}\ \text{kg}$
+Avogadro's number $N_A = 6.022\ 140\ 857\ (74)\times10^{23}\ \text{mol}^{-1}$
 
-Rydberg constant
-$R_\infty = 10\ 973\ 731.568\ 508(65)\ \text{m}^{-1}$
+Molar gas constant $R = 8.314\ 4598(48)\ \text{kg}\cdot\text{m}^2\cdot\text{s}^{-2}\cdot\text{mol}^{-1}\cdot\text{K}^{-1}$
 
-Universal gravitational constant
-$G = 6.674\ 08(31)\times10^{-11}\ \text{m}^3\cdot\text{kg}^{-1}\cdot\text{s}^{-2}$
+Molar mass constant $M_u = 1\times10^{-3}\ \text{kg}\cdot\text{mol}^{-1}$
 
-Acceleration due to gravity (in Zurich)
-$g = 9.81\ \text{m}\cdot\text{s}^{-2}$
+Boltzmann constant $k_B = 1.380\ 648\ 52(79)\times10^{-23}\ \text{kg}\cdot\text{m}^2\cdot\text{s}^{-2}\cdot\text{K}^{-1}$
 
-Planck constant
-$h = 6.626\ 070\ 040\ (81)\times10^{-34}\ \text{kg}\cdot\text{m}^2\cdot\text{s}^{-1}$
+Stefan-Boltzmann constant $\sigma = 5.670\ 367\ (13)\times10^{-8}\ \text{kg}\cdot\text{s}^{-3}\cdot\text{K}^{-4}$
 
-Avogadro's number
-$N_A = 6.022\ 140\ 857\ (74)\times10^{23}\ \text{mol}^{-1}$
-
-Molar gas constant
-$R = 8.314\ 4598(48)\ \text{kg}\cdot\text{m}^2\cdot\text{s}^{-2}\cdot\text{mol}^{-1}\cdot\text{K}^{-1}$
-
-Molar mass constant
-$M_u = 1\times10^{-3}\ \text{kg}\cdot\text{mol}^{-1}$
-
-Boltzmann constant
-$k_B = 1.380\ 648\ 52(79)\times10^{-23}\ \text{kg}\cdot\text{m}^2\cdot\text{s}^{-2}\cdot\text{K}^{-1}$
-
-Stefan-Boltzmann constant
-$\sigma = 5.670\ 367\ (13)\times10^{-8}\ \text{kg}\cdot\text{s}^{-3}\cdot\text{K}^{-4}$
-
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Ceup2ygIG6iTWFdE8OlJsb-p8yHg3xj5/view)
+**Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]], [[Thermodynamics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1hyoi76wbdV-oBFBdRPpklIES4zx5-Ed2/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Ceup2ygIG6iTWFdE8OlJsb-p8yHg3xj5/view)

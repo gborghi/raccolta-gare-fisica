@@ -10,6 +10,14 @@ pdf: gare di altri paesi/India/chimica/INChO2017-Question.pdf
 cluster: Termodinamica
 n_problemi: '5'
 tags:
+  - topic/geometric-optics
+  - topic/modern-quantum-physics
+  - topic/nuclear-e-particle-physics
+  - topic/conservation-of-energy
+  - topic/thermodynamics
+  - topic/magnetism
+  - topic/oscillations-e-waves
+  - topic/kinetic-theory
   - kg/prova
   - anno/2017
   - paese/India

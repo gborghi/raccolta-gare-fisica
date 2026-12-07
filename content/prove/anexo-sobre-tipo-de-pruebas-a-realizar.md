@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna · Allegato · esempi di quesiti — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Termodinamica,object/satellite,object/planet"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna · Allegato · esempi di quesiti — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Termodinamica,object/satellite,object/planet,topic/gravitation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -65,7 +65,7 @@ A communications satellite describes a circular orbit around the Earth at a heig
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna · Allegato · esempi di quesiti — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Termodinamica,object/point-charge"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna · Allegato · esempi di quesiti — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Termodinamica,object/point-charge,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -117,7 +117,7 @@ The electrical charges of $q$ and $-q$ shall be two equal and opposite-signed ar
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna · Allegato · esempi di quesiti — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Termodinamica,object/capacitor"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna · Allegato · esempi di quesiti — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Termodinamica,object/capacitor,topic/electrostatics,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -169,7 +169,7 @@ The capacity of a capacitor depends on:
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Spagna · Allegato · esempi di quesiti — Quesito 4" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Termodinamica"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Spagna · Allegato · esempi di quesiti — Quesito 4" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Termodinamica,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -221,7 +221,7 @@ What space would a beam of light have travelled in the vacuum during the time it
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Spagna · Allegato · esempi di quesiti — Quesito 5" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Termodinamica,object/spring,object/ball,object/projectile"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Spagna · Allegato · esempi di quesiti — Quesito 5" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Termodinamica,object/spring,object/ball,object/projectile,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -276,7 +276,7 @@ A toy shotgun fires rubber balls using a spring that compresses 15 cm. Knowing t
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Spagna · Allegato · esempi di quesiti — Quesito 6" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Termodinamica,object/inclined-plane,object/block"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Spagna · Allegato · esempi di quesiti — Quesito 6" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Termodinamica,object/inclined-plane,object/block,topic/newtonian-mechanics,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -343,23 +343,23 @@ Representar gráficamente una variable frente a otra y obtener a partir de la mi
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Prova sperimentale  Piano inclinato**
+**Prova sperimentale — Piano inclinato**
 
-In laboratorio si intende studiare sperimentalmente la discesa di un corpo su un piano inclinato di pendenza variabile per determinare il coefficiente di ruggine statico tra il corpo e il piano.
+In laboratorio si intende studiare sperimentalmente la discesa di un corpo lungo un piano inclinato a pendenza variabile, al fine di determinare il coefficiente di attrito statico tra il corpo e il piano.
 
-Quando un corpo è su un piano inclinato, la forza del suo peso ($mg$) si decompone in una forza normale ($F_n$) che è contrastabile dalla reazione del piano e in un'altra forza tangenziale ($F_t$) che tende a muovere il corpo nella direzione del piano. La forza di rottura ($F_r$) si oppone a questo movimento, e è proporzionale al valore della forza normale.
+Quando un corpo si trova su un piano inclinato, la forza del suo peso ($mg$) si scompone in una forza normale ($F_n$) che viene contrastata dalla reazione del piano, e in un'altra forza tangenziale ($F_t$) che tende a spostare il corpo nella direzione del piano. La forza di attrito ($F_r$) si oppone a questo movimento ed è proporzionale al valore della forza normale.
 
-**A.1** Considerate inizialmente una massa che si trova su un piano orizzontale. Se alziamo il piano gradualmente, il corpo inizierà a muoversi quando la forza tangenziale supererà quella di ruggine. In tale situazione si realizza:
+**A.1** Consideriamo inizialmente una massa posta su un piano orizzontale. Se solleviamo gradualmente il piano, il corpo inizierà a muoversi quando la forza tangenziale superi quella di attrito. In tale situazione vale:
 
 $$mg\sin\alpha = \mu_e\, mg\cos\alpha$$
 
-e quindi:
+E quindi:
 
 $$\mu_e = \tan\alpha$$
 
-Una volta che la pezzo è stata posta sul piano orizzontale, la sua inclinazione è stata lentamente variata fino a quando non ha iniziato a muoversi. Per questo è stato posto a 15 cm dall'asse di rotazione uno schino millimetrico. Ogni volta che gira il tornello, la altezza aumenta di un millimetro. Si osserva che l'altezza $h$ è sempre superiore a 3 cm, quindi lo scheggia inizia sempre a muoversi da quella altezza. L'esperienza è stata ripetuta cinque volte:
+Una volta collocato il pezzo sul piano orizzontale, se ne è variata lentamente l'inclinazione finché non ha iniziato a muoversi. A tal fine, a 15 cm dall'asse di rotazione è stato collocato un vitone micrometrico. Ogni volta che il vitone compie una rotazione, l'altezza aumenta di un millimetro. Si osserva che l'altezza $h$ è sempre superiore a 3 cm, per cui il vitone inizia sempre a muoversi da tale altezza. L'esperimento è stato ripetuto cinque volte:
 
-| Número experiencia | Número de vueltas desde los 3 cm | Altura $h$ | $\tan\alpha$ | $\mu_e$ |
+| Numero esperienza | Numero di giri a partire dai 3 cm | Altezza $h$ | $\tan\alpha$ | $\mu_e$ |
 |---|---|---|---|---|
 | 1 | 7 | | | |
 | 2 | 7,5 | | | |
@@ -367,11 +367,11 @@ Una volta che la pezzo è stata posta sul piano orizzontale, la sua inclinazione
 | 4 | 8 | | | |
 | 5 | 6,5 | | | |
 
-Da questi dati si ottiene il valore del coefficiente di rottura e si attribuisce l'errore assoluto di tale coefficiente.
+A partire da tali dati, si determini il valore del coefficiente di attrito e si assegni il suo errore assoluto.
 
-**A.2** Il corpo è posizionato in diverse posizioni del piano e si lascia cadere misurando in ogni caso la distanza orizzontale in cui il corpo si trovava rispetto al punto di svolta ($l$) e la sua altezza ($x$).
+**A.2** Si posiziona il corpo in diverse posizioni nel piano e lo si lascia cadere, misurando in ogni caso la distanza orizzontale a cui il corpo si trovava rispetto al punto di rotazione ($l$) e la sua altezza ($x$).
 
-| Número experiencia | $l$ (cm) | $x$ (cm) |
+| Numero esperienza | $l$ (cm) | $x$ (cm) |
 |---|---|---|
 | 1 | 4 | 1,05 |
 | 2 | 5 | 1,35 |
@@ -382,17 +382,17 @@ Da questi dati si ottiene il valore del coefficiente di rottura e si attribuisce
 | 7 | 13 | 3,3 |
 | 8 | 14 | 3,5 |
 
-Rappresentare graficamente una variabile rispetto ad un'altra e ottenere da essa il coefficiente di rottura e l'errore stimato. Confronta il risultato con il procedimento precedente.
+Rappresentare graficamente una variabile in funzione di un'altra e ricavare da tale rappresentazione il coefficiente di attrito e l'errore stimato dello stesso. Confrontare il risultato con la procedura precedente.
 
-*Nota:* Per determinare l'errore commesso è sufficiente sapere stimarlo in modo elementare. In A.1, il valore di $\mu_e$ sarebbe ottenuto dal valore medio dei cinque valori e come errore assoluto si può inserire l'intervallo massimo corrispondente alle misure più lontane dalla media. In A.2, il valore di $\mu_e$ può essere ottenuto dalla retta che meglio regola i punti e dall'errore dalle pendizioni delle rette che passano attraverso la fonte e dai punti più estremi del nubo di punti.
+*Nota:* Per determinare l'errore commesso, basta saperlo stimare in modo elementare. In A.1, il valore di $\mu_e$ si otterrebbe dal valore medio dei cinque valori e, come errore assoluto, si può prendere l'intervallo massimo corrispondente alle misure che si discostano di più dalla media. In A.2, il valore di $\mu_e$ si può ottenere dalla retta che meglio approssima i punti, e l'errore si può ricavare dalle pendenze delle rette che passano per l'origine e per i punti più estremi della nuvola di punti.
 
 <!--fig:start-->
 ![[_attachments/Anexo sobre tipo de pruebas a realizar/Anexo sobre tipo de pruebas a realizar_p2_f1.png]]
-*Inclined plane force decomposition diagram*
+*Diagramma di scomposizione della forza nel piano inclinato*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/Anexo sobre tipo de pruebas a realizar/Anexo sobre tipo de pruebas a realizar_p3_f2.png]]
-*Inclined plane with distance l and height x*
+*Piano inclinato con distanza l e altezza x*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]], [[Elasticity & Materials]]
@@ -403,48 +403,48 @@ Rappresentare graficamente una variabile rispetto ad un'altra e ottenere da essa
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Experimental test — Inclined plane**
+**Experimental Test — Inclined Plane**
 
-In the laboratory, the experimental study of the descent of a body along an inclined plane of variable slope is intended to determine the static friction coefficient between the body and the plane.
+In the laboratory, the aim is to experimentally study the descent of a body down an inclined plane with variable slope, in order to determine the coefficient of static friction between the body and the plane.
 
-When a body is on an inclined plane, its weight force ($mg$) breaks down into a normal force ($F_n$) that is counteracted by the plane reaction and another tangential force ($F_t$) that tends to move the body in the direction of the plane. The friction force ($F_r$) is opposed to this motion, and is proportional to the value of the normal force.
+When a body is on an inclined plane, the force of its weight ($mg$) is resolved into a normal force ($F_n$) that is counteracted by the plane's reaction, and a tangential force ($F_t$) that tends to move the body in the direction of the plane. The frictional force ($F_r$) opposes this motion and is proportional to the magnitude of the normal force.
 
-**A.1** Let's first consider a mass located on a horizontal plane. If we raise the plane slowly, the body will start moving when the tangential force exceeds the friction force. In such a situation:
+**A.1** Let us initially consider a mass located on a horizontal plane. If we gradually raise the plane, the body will begin to move when the tangential force exceeds the frictional force. In that situation, the following holds:
 
 $$mg\sin\alpha = \mu_e\, mg\cos\alpha$$
 
-and therefore:
+And therefore:
 
 $$\mu_e = \tan\alpha$$
 
-Once the piece is placed on the horizontal plane its inclination has slowly varied until it begins to move. A millimeter screw has been placed 15 cm from the rotating axis. Every time the screw turns, the height rises by a millimeter. It is noted that the height $h$ is always greater than 3 cm, so the screw always starts to move from that height. The experience has been repeated five times:
+Once the piece has been placed on the horizontal plane, its inclination has been varied slowly until it begins to move. To this end, a micrometer screw has been placed 15 cm from the axis of rotation. Each time the screw makes one revolution, the height increases by one millimetre. It is observed that the height $h$ is always greater than 3 cm, so the screw always starts moving from that height. The experiment has been repeated five times:
 
-| Número experiencia | Número de vueltas desde los 3 cm | Altura $h$ | $\tan\alpha$ | $\mu_e$ |
+| Experience number | Number of turns from 3 cm | Height $h$ | $\tan\alpha$ | $\mu_e$ |
 |---|---|---|---|---|
 | 1 | 7 | | | |
-| 2 | 7,5 | | | |
-| 3 | 7,5 | | | |
+| 2 | 7.5 | | | |
+| 3 | 7.5 | | | |
 | 4 | 8 | | | |
-| 5 | 6,5 | | | |
+| 5 | 6.5 | | | |
 
-From these data, it obtains the value of the coefficient of friction and assigns the absolute error of the coefficient.
+Using those data, obtain the value of the coefficient of friction and assign its absolute error.
 
-**A.2** The body is placed in different positions on the plane and dropped by measuring the horizontal distance the body was at from the turning point ($l$) and the height of the body ($x$).
+**A.2** The body is placed in different positions in the plane and released, with the horizontal distance at which the body was located relative to the pivot point ($l$) and its height ($x$) measured in each case.
 
-| Número experiencia | $l$ (cm) | $x$ (cm) |
+| Experience Number | $l$ (cm) | $x$ (cm) |
 |---|---|---|
-| 1 | 4 | 1,05 |
-| 2 | 5 | 1,35 |
-| 3 | 6 | 1,65 |
-| 4 | 8 | 2,0 |
-| 5 | 10 | 2,55 |
-| 6 | 11 | 2,95 |
-| 7 | 13 | 3,3 |
-| 8 | 14 | 3,5 |
+| 1 | 4 | 1.05 |
+| 2 | 5 | 1.35 |
+| 3 | 6 | 1.65 |
+| 4 | 8 | 2.0 |
+| 5 | 10 | 2.55 |
+| 6 | 11 | 2.95 |
+| 7 | 13 | 3.3 |
+| 8 | 14 | 3.5 |
 
-Graphically represent a variable against another and obtain from it the coefficient of friction and the estimated error of the same. Compare the result with the previous procedure.
+Graphically represent one variable against another and, from that graph, obtain the coefficient of friction and its estimated error. Compare the result with the previous procedure.
 
-*Note:* To determine the error committed, it is sufficient to know how to estimate it in an elementary way. In A.1, the value of $\mu_e$ would be obtained from the mean of the five values and as an absolute error the maximum range corresponding to the measures that are farthest from the mean can be set. In A.2, the value of $\mu_e$ can be obtained from the straight line that best adjusts the points and the error from the slopes of the straight lines passing through the source and the most extreme points of the point cloud.
+*Note:* To determine the error committed, it is sufficient to be able to estimate it in a elementary way. In A.1, the value of $\mu_e$ would be obtained from the average value of the five values, and the absolute error could be taken as the maximum interval corresponding to the measurements that deviate most from the mean. In A.2, the value of $\mu_e$ can be obtained from the straight line that best fits the points, and the error can be obtained from the slopes of the straight lines that pass through the origin and the outermost points of the scatter plot.
 
 <!--fig:start-->
 ![[_attachments/Anexo sobre tipo de pruebas a realizar/Anexo sobre tipo de pruebas a realizar_p2_f1.png]]

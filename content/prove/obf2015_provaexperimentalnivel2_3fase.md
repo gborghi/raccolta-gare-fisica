@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2015 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2015 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -56,7 +56,7 @@ significantly.
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2015 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2015 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -96,7 +96,7 @@ significant of the principal value.
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2015 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2015 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -136,7 +136,7 @@ The last significant error algebra.
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2015 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OBF 2015 — Quesito 4" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -173,7 +173,7 @@ The last significant error algebra.
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2015 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OBF 2015 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -216,7 +216,7 @@ The instrument.
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2015 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2015 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -256,7 +256,7 @@ We add a unit to the last significant algebra.
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2015 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="OBF 2015 — Quesito 7" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -296,7 +296,7 @@ significant, but placed on the right is a significant number algebra.
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2015 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="OBF 2015 — Quesito 8" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Gravitazione e Astrofisica,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -328,22 +328,16 @@ operações mais comuns:
 
 <div class="qlang-split" data-lang="it"></div>
 
-8. Per il calcolo, lavoriamo su tutti i numeri disponibili nell'apparecchio,
-ma la rappresentazione finale deve sempre rispettare le regole di cui sopra.
+8. Ai fini del calcolo, lavoriamo con tutti i numeri disponibili nello strumento,
+Ma la rappresentazione finale deve sempre rispettare le regole sopra indicate.
 
-Propagazione degli errori in calcolo matematico
+Propagazione degli errori in un calcolo matematico
 
-Quando si ottiene una misura sperimentale, si avrà sempre l'impegno di errore.
-della misura. Quando si calcola con queste misure si avrà una diffusione di questi errori e la
-Il risultato deve essere rappresentato con un errore.
+Quando otteniamo qualsiasi misura sperimentale, sarà sempre presente l'errore di misura. Quando effettuiamo calcoli con queste misure, si avrà una propagazione di tali errori e anche il risultato dovrà essere rappresentato con un errore.
 
-Se abbiamo due misure del tipo, x $\pm \Delta x$, e y $\pm \Delta y$, e facciamo un'operazione
-Qualsiasi matematica, il risultante f(x,y) avrà anche un errore $\Delta f(x,y$). Il valore di errore $\Delta f(x,y$)
-può essere ottenuto dall'equazione:
+Se avremo due misure di tipo x $\pm \Delta x$ e y $\pm \Delta y$, e eseguiremo un'operazione matematica qualsiasi, il risultato f(x,y) avrà anch'esso un errore $\Delta f(x,y$). Il valore dell'errore $\Delta f(x,y$) può essere ottenuto mediante l'equazione:
 
-$\Delta f(x,y$) = [ $(\delta f$ / $\delta x)2 (\Delta x)2$ + $(\delta f$ / $\delta y)2 (\Delta y)2$ ]1/2
-Per un calcolo rapido e semplice, vi presentiamo una lista di formule per
-operazioni più comuni:
+$\Delta f(x,y$) = [ $(\delta f$ / $\delta x)2 (\Delta x)2$ + $(\delta f$ / $\delta y)2 (\Delta y)2$ ]1/2 Per un calcolo rapido e semplificato, di seguito presentiamo un elenco di formule per le operazioni più comuni:
 
 **Topic:** [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]]
@@ -353,22 +347,16 @@ operazioni più comuni:
 
 <div class="qlang-split" data-lang="en"></div>
 
-8. For the purpose of calculation, we work with all the numbers available in the instrument,
-But the final representation must always follow the above rules.
+8. For calculation purposes, we work with all the numbers available in the instrument,
+But the final representation must always comply with the rules above.
 
 Propagation of errors in a mathematical calculation
 
-When we get any experimental measurement, we'll always have the error involved.
-of the measurement. When we perform calculations with these measurements, there will be a propagation of these errors and the
-The result must also be represented by an error.
+When we obtain any experimental measurement, measurement error will always be involved. When we perform calculations with these measurements, these errors will propagate, and the result must also be expressed with an error.
 
-If we have two measurements of the type, x $\pm \Delta x$, and y $\pm \Delta y$, and we do an operation
-In any mathematics, the resulting f(x,y) will also have an error $\Delta f(x,y$). The error value $\Delta f(x,y$)
-can be obtained by equation:
+If we have two measurements of the type x $\pm \Delta x$ and y $\pm \Delta y$, and we perform any mathematical operation, the resulting f(x,y) will also have an error $\Delta f(x,y$). The value of the error $\Delta f(x,y$) can be obtained from the equation:
 
-$\Delta f(x,y$) = [ $(\delta f$ / $\delta x)2 (\Delta x)2$ + $(\delta f$ / $\delta y)2 (\Delta y)2$ ]1/2
-For a quick and simple calculation, we present below a list of formulae for
-most common operations:
+$\Delta f(x,y$) = [ $(\delta f$ / $\delta x)2 (\Delta x)2$ + $(\delta f$ / $\delta y)2 (\Delta y)2$ ]1/2 For a quick and simplified calculation, we present below a list of formulas for the most common operations:
 
 **Topic:** [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]]

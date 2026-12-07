@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="USA 2008 — Quesito 1" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="USA 2008 — Quesito 1" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -50,10 +50,11 @@ che coprono una distanza di 40 m. Qual è l'ampiezza dell'accelerazione dell'ucc
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1YWJCGUBZlhqvijgsvgq7bQAeV55Khm-3/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2008_S.pdf)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="USA 2008 — Quesito 2" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="USA 2008 — Quesito 2" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -92,10 +93,11 @@ Corno destro, qual è la grandezza del spostamento dello scarafaggio?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1YWJCGUBZlhqvijgsvgq7bQAeV55Khm-3/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2008_S.pdf)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="USA 2008 — Quesito 3" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/cart"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="USA 2008 — Quesito 3" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/cart,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -174,10 +176,11 @@ Tempo (s)
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cart (object)|Cart]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1YWJCGUBZlhqvijgsvgq7bQAeV55Khm-3/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2008_S.pdf)
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="USA 2008 — Quesito 4" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/cart"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="USA 2008 — Quesito 4" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/cart,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -212,10 +215,11 @@ Tempo (s)
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cart (object)|Cart]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1YWJCGUBZlhqvijgsvgq7bQAeV55Khm-3/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2008_S.pdf)
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="USA 2008 — Quesito 5" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/cart"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="USA 2008 — Quesito 5" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/cart,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -314,7 +318,7 @@ Tempo (s)
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="USA 2008 — Quesito 6" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/projectile"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="USA 2008 — Quesito 6" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/projectile,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -353,10 +357,11 @@ il raggio di utilizzo del cannone è $L$. Qual è l'intervallo del cannone quand
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1YWJCGUBZlhqvijgsvgq7bQAeV55Khm-3/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2008_S.pdf)
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="USA 2008 — Quesito 7" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/cart"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="USA 2008 — Quesito 7" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/cart,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -382,10 +387,8 @@ new speed of the sled? Neglect any effects of friction.
 
 <div class="qlang-split" data-lang="it"></div>
 
-7. Una slitta scivolante sta viaggiando a 2,0 m/s attraverso la neve. Il trenino e i suoi cavalieri hanno un combinato
-massa di 120 kg. Un altro bambino ($m_\text{child} = 40$ kg) diretto nella direzione opposta salta sul baglione
-Davanti. Ha una velocità di 5,0 m/s immediatamente prima di atterrare sul trenino. Che cos'è
-nuova velocità della slitta? Non si deve considerare gli effetti dell'attrito.
+7. Una slitta a scivolo si sta muovendo sulla neve a 2,0 m/s. La slitta e i suoi passeggeri hanno un complessivo
+Massa di 120 kg. Un altro bambino ($m_\text{child} = 40$ kg), che si muove nella direzione opposta, salta sullo slittino da davanti. Subito prima di atterrare sullo slittino, ha una velocità di 5,0 m/s. Qual è la nuova velocità dello slittino? Si trascurino gli effetti dell'attrito.
 - **A.** 0.25 m/s
 - **B.** 0.33 m/s
 - **C.** 2.75 m/s
@@ -397,10 +400,11 @@ nuova velocità della slitta? Non si deve considerare gli effetti dell'attrito.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cart (object)|Cart]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1YWJCGUBZlhqvijgsvgq7bQAeV55Khm-3/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2008_S.pdf)
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="USA 2008 — Quesito 8" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="USA 2008 — Quesito 8" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -427,11 +431,8 @@ down the wall?
 
 <div class="qlang-split" data-lang="it"></div>
 
-8. I cavalieri in un giro di carnevale si schierano contro la parete di una stanza circolare di diametro
-8.0 m. La stanza gira orizzontalmente intorno ad un asse attraverso il suo centro a una velocità di 45 giri al minuto
-quando il pavimento cade in modo tale da non fornire più alcun supporto ai piloti. Qual è il minimo
-il coefficiente di attrito statico tra la parete e il pilota richiesto affinché il pilota non scivoli
-- Sotto il muro?
+8. I passeggeri di un'attrazione da luna park stanno in piedi con la schiena appoggiata alla parete di una stanza circolare di diametro
+8,0 m. La stanza ruota orizzontalmente attorno a un asse che passa per il suo centro con una velocità angolare di 45 giri/min quando il pavimento cede, cosicché non fornisce più alcun sostegno ai passeggeri. Qual è il coefficiente minimo di attrito statico tra la parete e il passeggero necessario affinché il passeggero non scivoli lungo la parete?
 - **A.** 0.0012
 - **B.** 0.056
 - **C.** 0.11
@@ -443,10 +444,11 @@ il coefficiente di attrito statico tra la parete e il pilota richiesto affinché
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1YWJCGUBZlhqvijgsvgq7bQAeV55Khm-3/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2008_S.pdf)
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="USA 2008 — Quesito 9" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/ball,object/block,object/spring"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="USA 2008 — Quesito 9" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/ball,object/block,object/spring,topic/conservation-of-momentum,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -500,53 +502,26 @@ acceleration $a$ in meters/second$^2$
 
 <div class="qlang-split" data-lang="it"></div>
 
-9. Una palla di massa $m_1$ percorre l'asse x in direzione positiva con una velocità iniziale di $v_0$. It
-colpisce una palla di massa $m_2$ che è originariamente in riposo. Dopo la collisione, la palla di massa $m_1$
-ha velocità $v_{1x}\hat{x} + v_{1y}\hat{y}$ e la palla di massa $m_2$ ha velocità $v_{2x}\hat{x} + v_{2y}\hat{y}$.
-Considerate le seguenti cinque affermazioni:
-I)
-$0 = m_1 v_{1x} + m_1 v_{2x}$
-II)
-$m_1 v_0 = m_1 v_{1y} + m_2 v_{2y}$
-III)
-$0 = m_1 v_{1y} + m_2 v_{2y}$
-IV)
-$m_1 v_0 = m_1 v_{1x} + m_1 v_{1y}$
-V)
-$m_1 v_0 = m_1 v_{1x} + m_2 v_{2x}$
-Di queste cinque affermazioni, il sistema deve soddisfare le esigenze
+9. Una palla di massa $m_1$ si muove lungo l'asse x in direzione positiva con una velocità iniziale di $v_0$. Essa
+Urta contro una sfera di massa $m_2$ che inizialmente è ferma. Dopo l'urto, la sfera di massa $m_1$ ha velocità $v_{1x}\hat{x} + v_{1y}\hat{y}$ e la sfera di massa $m_2$ ha velocità $v_{2x}\hat{x} + v_{2y}\hat{y}$. Si considerino le seguenti cinque affermazioni: I) $0 = m_1 v_{1x} + m_1 v_{2x}$ II) $m_1 v_0 = m_1 v_{1y} + m_2 v_{2y}$ III) $0 = m_1 v_{1y} + m_2 v_{2y}$ IV) $m_1 v_0 = m_1 v_{1x} + m_1 v_{1y}$ V) $m_1 v_0 = m_1 v_{1x} + m_2 v_{2x}$ Di queste cinque affermazioni, il sistema deve soddisfare
 - **A.** I e II
 - **B.** III e V
 - **C.** II e V
 - **D.** III e IV
 - **E.** I e III
 
-Le seguenti informazioni si applicano ai due seguenti problemi:
-Un esperimento consiste nel tirare un pesante blocco di legno su una superficie piatta con una forza di molla
-- Metro. La forza costante per ogni tentativo viene registrata, così come l'accelerazione del blocco. I dati
-Le informazioni sono riportate di seguito.
-Forza $F$ in Newton
-3.05
-3.45
-4.05
-4.45
-5.05
-Accelerazione $a$ in metri/secondo$^2$
-0.095
-0.205
-0.295
-0.405
-0.495
+Le seguenti informazioni si applicano ai prossimi due problemi. Un esperimento consiste nel trascinare un pesante blocco di legno su una superficie orizzontale utilizzando un dinamometro a molla. Per ogni prova vengono registrate la forza costante applicata e l'accelerazione del blocco. I dati sono riportati di seguito. Forza $F$ in newton: 3,05 3,45 4,05 4,45 5,05; accelerazione $a$ in metri/secondo$^2$: 0,095 0,205 0,295 0,405 0,495.
 
 **Topic:** [[Conservation of Momentum]], [[Newtonian Mechanics]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Ball (object)|Ball]], [[Block (object)|Block]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1YWJCGUBZlhqvijgsvgq7bQAeV55Khm-3/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2008_S.pdf)
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="USA 2008 — Quesito 10" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/block"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="USA 2008 — Quesito 10" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/block,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -581,10 +556,11 @@ Accelerazione $a$ in metri/secondo$^2$
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1YWJCGUBZlhqvijgsvgq7bQAeV55Khm-3/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2008_S.pdf)
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="USA 2008 — Quesito 11" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/block"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="USA 2008 — Quesito 11" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/block,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -619,10 +595,11 @@ Accelerazione $a$ in metri/secondo$^2$
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1YWJCGUBZlhqvijgsvgq7bQAeV55Khm-3/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2008_S.pdf)
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="USA 2008 — Quesito 12" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/disk"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="USA 2008 — Quesito 12" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/disk,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -647,9 +624,8 @@ an axis on the edge of the disk (still normal to the plane of the disk), what is
 
 <div class="qlang-split" data-lang="it"></div>
 
-12. Un disco uniforme ruota a una velocità angolare fissa su un asse attraverso il suo centro normale al piano
-di disco, e ha energia cinetica $E$. Se lo stesso disco ruota alla stessa velocità angolare circa
-un asse sul bordo del disco (anche normale per il piano del disco), qual è la sua energia cinetica?
+12. Un disco uniforme ruota a velocità angolare costante attorno a un asse passante per il suo centro e perpendicolare al piano.
+del disco, e possiede un'energia cinetica di $E$. Se lo stesso disco ruota alla stessa velocità angolare attorno a un asse situato sul bordo del disco (sempre perpendicolare al piano del disco), qual è la sua energia cinetica?
 - **A.** $\frac{1}{2}E$
 - **B.** $\frac{3}{2}E$
 - **C.** $2E$
@@ -661,10 +637,11 @@ un asse sul bordo del disco (anche normale per il piano del disco), qual è la s
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Disk (object)|Disk]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1YWJCGUBZlhqvijgsvgq7bQAeV55Khm-3/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2008_S.pdf)
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="USA 2008 — Quesito 13" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/spring,object/block"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="USA 2008 — Quesito 13" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/spring,object/block,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -690,10 +667,8 @@ amplitude of the resulting oscillation?
 
 <div class="qlang-split" data-lang="it"></div>
 
-13. Una massa è collegata al muro tramite una molla di costante $k$. Quando la molla è alla sua lunghezza naturale,
-alla massa viene impartita una certa velocità iniziale, il che dà origine a oscillazioni di ampiezza $A$. Se la molla
-La massa viene sostituita da una molla di costante $2k$, e la velocità iniziale è la stessa, qual è la velocità iniziale
-l'ampiezza dell'oscillazione risultante?
+13. Una massa è fissata al muro tramite una molla di costante $k$. Quando la molla è alla sua lunghezza naturale,
+Alla massa viene impressa una certa velocità iniziale, il che determina oscillazioni di ampiezza $A$. Se la molla viene sostituita con una molla di costante $2k$ e alla massa viene impressa la stessa velocità iniziale, qual è l'ampiezza dell'oscillazione risultante?
 - **A.** $\frac{1}{2}A$
 - **B.** $\frac{1}{\sqrt{2}}A$
 - **C.** $\sqrt{2}A$
@@ -705,10 +680,11 @@ l'ampiezza dell'oscillazione risultante?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Spring (object)|Spring]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1YWJCGUBZlhqvijgsvgq7bQAeV55Khm-3/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2008_S.pdf)
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="USA 2008 — Quesito 14" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/rope-string"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="USA 2008 — Quesito 14" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/rope-string,topic/rotational-dynamics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -727,17 +703,15 @@ added until the device rotates at angular velocity $2\omega$. What is the new ki
 **Topic:** [[Rotational Dynamics]], [[Conservation of Energy]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Conservation Laws (metodo)|Conservation Laws]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1YWJCGUBZlhqvijgsvgq7bQAeV55Khm-3/view)
 **Risposta:** **B** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2008_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-14. Un dispositivo di stoccaggio di energia trasportato nello spazio è costituito da due masse uguali collegate da un legame e rotanti
-circa il loro centro di massa. L'energia aggiuntiva viene immagazzinata mediante il rulliamento della corda; nessuna forza esterna
-sono applicate. Inizialmente il dispositivo ha energia cinetica $E$ e ruota a velocità angolare $\omega$. L'energia è
-aggiunto fino a quando il dispositivo ruota a velocità angolare $2\omega$. Qual è la nuova energia cinetica del dispositivo?
+14. Un dispositivo di accumulo di energia nello spazio è costituito da due masse uguali collegate da un cavo di trattenuta e in rotazione.
+Riguardo al loro centro di massa. Un'energia aggiuntiva viene immagazzinata riavvolgendo il cavo di collegamento; non vengono applicate forze esterne. Inizialmente il dispositivo possiede un'energia cinetica pari a $E$ e ruota con una velocità angolare di $\omega$. Si aggiunge energia finché il dispositivo non ruota con una velocità angolare di $2\omega$. Qual è la nuova energia cinetica del dispositivo?
 - **A.** $\sqrt{2}E$
 - **B.** $2E$
 - **C.** $2\sqrt{2}E$
@@ -747,12 +721,13 @@ aggiunto fino a quando il dispositivo ruota a velocità angolare $2\omega$. Qual
 **Topic:** [[Rotational Dynamics]], [[Conservation of Energy]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Conservation Laws (metodo)|Conservation Laws]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1YWJCGUBZlhqvijgsvgq7bQAeV55Khm-3/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2008_S.pdf)
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="USA 2008 — Quesito 15" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="USA 2008 — Quesito 15" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -781,13 +756,8 @@ carpenter on the table is vertical and at the edge of the table.
 
 <div class="qlang-split" data-lang="it"></div>
 
-15. Un tavolo rotondo uniforme di diametro di 4,0 m e massa di 50,0 kg si fonda su gambe senza massa, uniformemente spaziate
-di lunghezza di 1,0 m e spaziamento di 3,0 m. Un falegname siede sul bordo del tavolo. Qual è il massimo
-la massa del falegname in modo che il tavolo rimanga in verticale? Supponiamo che la forza esercitata dal
-il carpentiere sul tavolo è verticale e sul bordo del tavolo.
-3.0 m
-4.0 m
-1.0 m
+15. Un piano di tavolo rotondo e uniforme, con diametro di 4,0 m e massa di 50,0 kg, poggia su gambe prive di massa e equidistanti.
+di lunghezza 1,0 m e con interasse di 3,0 m. Un falegname è seduto sul bordo del tavolo. Qual è la massa massima del falegname affinché il tavolo rimanga in posizione verticale? Si assuma che la forza esercitata dal falegname sul tavolo sia verticale e applicata sul bordo del tavolo. 3,0 m 4,0 m 1,0 m
 - **A.** 67 kg
 - **B.** 75 kg
 - **C.** 81 kg
@@ -799,10 +769,11 @@ il carpentiere sul tavolo è verticale e sul bordo del tavolo.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1YWJCGUBZlhqvijgsvgq7bQAeV55Khm-3/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2008_S.pdf)
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="USA 2008 — Quesito 16" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/spring,object/ball"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="USA 2008 — Quesito 16" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/spring,object/ball,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -830,16 +801,24 @@ acceleration of free fall.
 
 <div class="qlang-split" data-lang="it"></div>
 
-16. Una molla priva di massa con costante elastica $k$ è montata verticalmente in modo che il suo estremo inferiore sia saldamente fissato al suolo e l'estremo superiore libero. Una pallina di massa $m$ cade verticalmente sullo estremo superiore della molla, si attacca ad essa e così la pallina oscilla verticalmente sulla molla. Quale equazione descrive l'accelerazione $a$ della pallina quando si trova ad un'altezza $y$ sopra la posizione iniziale dell'estremo superiore della molla? Si consideri verso il basso negativo e si trascuri la resistenza dell'aria; $g$ è il modulo dell'accelerazione di gravità libera.
+16. Una molla priva di massa, con costante elastica $k$, è montata verticalmente in modo che l'estremità inferiore sia fissata saldamente.
+Al suolo, con l'estremità superiore libera. Una sfera di massa $m$ cade verticalmente sull'estremità superiore della molla e vi si attacca, cosicché la sfera oscilla verticalmente sulla molla. Quale equazione descrive l'accelerazione $a$ della sfera quando si trova a un'altezza $y$ sopra la posizione iniziale dell'estremità superiore della molla? Si consideri negativa la direzione verso il basso e si trascuri la resistenza dell'aria; $g$ è il modulo dell'accelerazione di gravità.
 - **A.** $a = mv^2/y + g$
 - **B.** $a = mv^2/k - g$
 - **C.** $a = (k/m)y - g$
 - **D.** $a = -(k/m)y + g$
 - **E.** $a = -(k/m)y - g$
 
+**Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
+**Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Hooke's Law (metodo)|Hooke's Law]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Spring (object)|Spring]], [[Ball (object)|Ball]]
+**Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1YWJCGUBZlhqvijgsvgq7bQAeV55Khm-3/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2008_S.pdf)
 
 
-<span class="atom-split" id="q17" data-atom="q17" data-title="USA 2008 — Quesito 17" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/spring,object/block"></span>
+
+<span class="atom-split" id="q17" data-atom="q17" data-title="USA 2008 — Quesito 17" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/spring,object/block,topic/newtonian-mechanics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -865,10 +844,8 @@ position of the mass move to the bottom of the box?
 
 <div class="qlang-split" data-lang="it"></div>
 
-17. Una massa $m$ è in equilibrio sospesa da una molla verticale di lunghezza naturale $L$ e una molla
-costante $k$ all'interno di una casella come mostrato:
-La scatola inizia ad accelerare verso l'alto con l'accelerazione $a$. Quanto più vicino si avvicina l'equilibrio
-la posizione della massa si sposta verso il fondo della scatola?
+17. Una massa $m$ è in equilibrio, sospesa a una molla verticale di lunghezza naturale $L$ e molla
+Costante $k$ all'interno di una scatola come mostrato: la scatola inizia ad accelerare verso l'alto con accelerazione $a$. Di quanto si avvicina di più al fondo della scatola la posizione di equilibrio della massa?
 - **A.** $(a/g)L$
 - **B.** $(g/a)L$
 - **C.** $m(g + a)/k$
@@ -880,10 +857,11 @@ la posizione della massa si sposta verso il fondo della scatola?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Spring (object)|Spring]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1YWJCGUBZlhqvijgsvgq7bQAeV55Khm-3/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2008_S.pdf)
 
 
 
-<span class="atom-split" id="q18" data-atom="q18" data-title="USA 2008 — Quesito 18" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica"></span>
+<span class="atom-split" id="q18" data-atom="q18" data-title="USA 2008 — Quesito 18" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,topic/gravitation,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -910,11 +888,8 @@ speed of the particle?
 
 <div class="qlang-split" data-lang="it"></div>
 
-18. Si fissa un anello circolare uniforme di raggio $R$. Una particella viene collocata sull'asse dell'anello
-a distanza molto superiore a $R$ e che si lascia cadere verso l'anello sotto l'influenza della
-- La gravità degli anelli. La particella raggiunge una velocità massima $v$. L' anello viene sostituito con uno dello stesso
-densità di massa (lineare) ma raggio $2R$, e l'esperimento viene ripetuto. Qual è il nuovo massimo
-la velocità della particella?
+18. Un anello circolare uniforme di raggio $R$ è fissato in posizione. Una particella viene posta sull'asse dell'anello.
+A una distanza molto maggiore di $R$, la particella è lasciata cadere verso l'anello sotto l'influenza della gravità dell'anello. La particella raggiunge una velocità massima di $v$. L'anello viene sostituito con uno avente la stessa densità di massa (lineare) ma raggio $2R$, e l'esperimento viene ripetuto. Qual è la nuova velocità massima della particella?
 - **A.** $\frac{1}{2}v$
 - **B.** $\frac{1}{\sqrt{2}}v$
 - **C.** $v$
@@ -926,10 +901,11 @@ la velocità della particella?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1YWJCGUBZlhqvijgsvgq7bQAeV55Khm-3/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2008_S.pdf)
 
 
 
-<span class="atom-split" id="q19" data-atom="q19" data-title="USA 2008 — Quesito 19" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/cart"></span>
+<span class="atom-split" id="q19" data-atom="q19" data-title="USA 2008 — Quesito 19" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/cart,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -966,10 +942,11 @@ $t = t_0$ la sua accelerazione è $a_0$. Qual è la sua accelerazione a $t = 2t_
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cart (object)|Cart]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1YWJCGUBZlhqvijgsvgq7bQAeV55Khm-3/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2008_S.pdf)
 
 
 
-<span class="atom-split" id="q20" data-atom="q20" data-title="USA 2008 — Quesito 20" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/beam"></span>
+<span class="atom-split" id="q20" data-atom="q20" data-title="USA 2008 — Quesito 20" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/beam,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -997,12 +974,8 @@ problem by eliminating implausible answers. All of the choices are dimensionally
 
 <div class="qlang-split" data-lang="it"></div>
 
-20. Il modulo Young, $E$, di un materiale misura quanto rigido sia; maggiore è il valore di $E$, il valore di
-- più rigido. Considerate un fascio di acciaio solido e rettangolare che è ancorato orizzontalmente a
-la parete ad una estremità e le permette di deviare sotto il proprio peso. Il fascio ha una lunghezza $L$, verticale
-spessore $h$, larghezza $w$, densità di massa $\rho$ e modulo Youngs $E$; l'accelerazione dovuta alla gravità è
-$g$. Qual è la distanza attraverso cui si muove l'altra estremità? (Signore: si prevede che risolverete questo problema
-Il problema viene eliminato eliminando risposte improbabili. Tutte le scelte sono dimensionalmente corrette.)
+20. Il modulo di Young, $E$, di un materiale misura quanto esso è rigido; maggiore è il valore di $E$, tanto
+Più rigido è il materiale. Si consideri una trave solida, rettangolare, in acciaio, ancorata orizzontalmente alla parete a un'estremità e lasciata flettere sotto il proprio peso. La trave ha lunghezza $L$, spessore verticale $h$, larghezza $w$, densità di massa $\rho$ e modulo di Young $E$; l'accelerazione di gravità è $g$. Qual è la distanza di cui si sposta l'altra estremità? (Suggerimento: ci si aspetta che tu risolva questo problema eliminando le risposte implausibili. Tutte le opzioni sono dimensionalmente corrette.)
 - **A.** $h \exp\left(\frac{\rho g L}{E}\right)$
 - **B.** $\frac{2\rho g h^2}{E}$
 - **C.** $\sqrt{2Lh}$
@@ -1014,10 +987,11 @@ Il problema viene eliminato eliminando risposte improbabili. Tutte le scelte son
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Beam (object)|Beam]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1YWJCGUBZlhqvijgsvgq7bQAeV55Khm-3/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2008_S.pdf)
 
 
 
-<span class="atom-split" id="q21" data-atom="q21" data-title="USA 2008 — Quesito 21" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica"></span>
+<span class="atom-split" id="q21" data-atom="q21" data-title="USA 2008 — Quesito 21" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,topic/conservation-of-momentum,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1043,16 +1017,15 @@ of the remaining particle.
 
 <div class="qlang-split" data-lang="it"></div>
 
-21. Considerate una particella in riposo che può decomporsi in due (figlie) particelle o in tre (figlie)
-- Particelle. Quale delle seguenti cose è vera nel caso dei due corpi ma falsa nel caso dei tre corpi?
-(Non ci sono forze esterne.)
-- **A.** I vettori di velocità delle particelle figlie devono essere situati in un unico piano.
-- **B.** Data l'energia cinetica totale del sistema e la massa di ciascuna particella figlia,
-è possibile determinare la velocità di ciascuna particella figlia.
-(c) Data la velocità di tutte le particelle, tranne una figlia, è possibile determinare la velocità
+21. Si consideri una particella a riposo che può decadere in due particelle (figlie) o in tre particelle (figlie).
+particelle. Quale delle seguenti affermazioni è vera nel caso a due corpi ma falsa nel caso a tre corpi? (Non ci sono forze esterne.)
+- **A.** I vettori velocità delle particelle figlie devono giacere in un unico piano.
+- **B.** Dato l'energia cinetica totale del sistema e la massa di ciascuna particella figlia, essa
+È possibile determinare la velocità di ciascuna particella figlia.
+(c) Date le velocità di tutte le particelle figlie tranne una, è possibile determinare la velocità
 della particella rimanente.
-d) La dinamica totale delle particelle figlie è zero.
-(e) Nessuna delle disposizioni di cui sopra.
+(d) La quantità di moto totale delle particelle figlie è nulla.
+(e) Nessuna delle precedenti.
 
 **Topic:** [[Conservation of Momentum]], [[Conservation of Energy]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation Laws (metodo)|Conservation Laws]]
@@ -1062,7 +1035,7 @@ d) La dinamica totale delle particelle figlie è zero.
 
 
 
-<span class="atom-split" id="q22" data-atom="q22" data-title="USA 2008 — Quesito 22" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/pendulum,object/rope-string,object/projectile"></span>
+<span class="atom-split" id="q22" data-atom="q22" data-title="USA 2008 — Quesito 22" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/pendulum,object/rope-string,object/projectile,topic/conservation-of-momentum,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1081,7 +1054,7 @@ vertical loop.
 **Topic:** [[Conservation of Momentum]], [[Conservation of Energy]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pendulum (object)|Pendulum]], [[Rope/String (object)|Rope/String]], [[Projectile (object)|Projectile]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Rope-String (object)|Rope/String]], [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1YWJCGUBZlhqvijgsvgq7bQAeV55Khm-3/view)
 **Risposta:** **E** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2008_S.pdf)
 
@@ -1101,12 +1074,13 @@ circuito verticale.
 **Topic:** [[Conservation of Momentum]], [[Conservation of Energy]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pendulum (object)|Pendulum]], [[Rope/String (object)|Rope/String]], [[Projectile (object)|Projectile]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Rope-String (object)|Rope/String]], [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1YWJCGUBZlhqvijgsvgq7bQAeV55Khm-3/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2008_S.pdf)
 
 
 
-<span class="atom-split" id="q23" data-atom="q23" data-title="USA 2008 — Quesito 23" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/planet,object/satellite"></span>
+<span class="atom-split" id="q23" data-atom="q23" data-title="USA 2008 — Quesito 23" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/planet,object/satellite,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1145,10 +1119,11 @@ centro.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]], [[Satellite (object)|Satellite]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1YWJCGUBZlhqvijgsvgq7bQAeV55Khm-3/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2008_S.pdf)
 
 
 
-<span class="atom-split" id="q24" data-atom="q24" data-title="USA 2008 — Quesito 24" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/ball"></span>
+<span class="atom-split" id="q24" data-atom="q24" data-title="USA 2008 — Quesito 24" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/ball,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1176,12 +1151,8 @@ of the ball with the ground is negligible.
 
 <div class="qlang-split" data-lang="it"></div>
 
-24. Una palla viene lanciata verso l'alto dal terreno a una velocità verticale iniziale di $v_0$ e inizia a saltare
-Verticalmente. Ogni volta che rimbalza, perde una percentuale della sua velocità a causa della
-la natura inelastica della collisione, in modo tale che se la velocità appena prima di colpire il terreno su un rimbalzo è
-$v$, quindi la velocità appena dopo il rimbalzo è $rv$, dove $r < 1$ è una costante. Calcolare la lunghezza totale
-di tempo che la palla rimane in rimbalzo, supponendo che qualsiasi tempo associato al contatto effettivo
-di palla con il terreno è trascurabile.
+24. Una palla viene lanciata verso l'alto dal suolo con una velocità verticale iniziale di $v_0$ e inizia a rimbalzare
+Verticalmente. Ogni volta che rimbalza, perde una frazione dell'entità della propria velocità a causa della natura anelastica dell'urto, in modo tale che, se la velocità immediatamente prima di colpire il suolo in un rimbalzo è $v$, allora la velocità immediatamente dopo il rimbalzo è $rv$, dove $r < 1$ è una costante. Calcola la durata totale del tempo durante il quale la palla continua a rimbalzare, supponendo che qualsiasi intervallo di tempo associato al contatto effettivo della palla con il suolo sia trascurabile.
 - **A.** $\frac{2v_0}{g}\frac{1}{1-r}$
 - **B.** $\frac{v_0}{g}\frac{r}{1-r}$
 - **C.** $\frac{2v_0}{g}\frac{1-r}{r}$
@@ -1193,10 +1164,11 @@ di palla con il terreno è trascurabile.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1YWJCGUBZlhqvijgsvgq7bQAeV55Khm-3/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2008_S.pdf)
 
 
 
-<span class="atom-split" id="q25" data-atom="q25" data-title="USA 2008 — Quesito 25" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/satellite,object/planet"></span>
+<span class="atom-split" id="q25" data-atom="q25" data-title="USA 2008 — Quesito 25" data-tags="kg/prova,paese/USA,comp/USA,cluster/Meccanica,object/satellite,object/planet,topic/gravitation,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1222,10 +1194,8 @@ distance between the second satellite and the planet over the course of its orbi
 
 <div class="qlang-split" data-lang="it"></div>
 
-25. Due satelliti vengono lanciati a una distanza $R$ da un pianeta di raggio trascurabile. Entrambi i satelliti sono
-Il progetto di bilancio è stato avviato in direzione tangenziale. Il primo satellite si lancia correttamente a una velocità $v_0$ e entra
-un'orbita circolare. Il secondo satellite, tuttavia, viene lanciato a una velocità $\frac{1}{2}v_0$. Qual è il minimo
-La distanza tra il secondo satellite e il pianeta nel corso della sua orbita?
+25. Due satelliti vengono lanciati a una distanza $R$ da un pianeta dal raggio trascurabile. Entrambi i satelliti sono
+È stato lanciato nella direzione tangenziale. Il primo satellite viene lanciato correttamente a una velocità di $v_0$ e entra in un'orbita circolare. Il secondo satellite, tuttavia, viene lanciato a una velocità di $\frac{1}{2}v_0$. Qual è la distanza minima tra il secondo satellite e il pianeta nel corso della sua orbita?
 - **A.** $\frac{1}{\sqrt{2}}R$
 - **B.** $\frac{1}{2}R$
 - **C.** $\frac{1}{3}R$
@@ -1237,3 +1207,4 @@ La distanza tra il secondo satellite e il pianeta nel corso della sua orbita?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Satellite (object)|Satellite]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1YWJCGUBZlhqvijgsvgq7bQAeV55Khm-3/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2008_S.pdf)

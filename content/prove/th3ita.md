@@ -49,22 +49,20 @@ M(16O)
 
 **M(16O) 15.99491 a.m.u**
 
-1.
-M(16O)
-15.99491 a.m.u.
+1. M(16O) 15.99491 a.m.u.
 
 <!--fig:start-->
-**p.1**  Nucleus as a nucleon ball and cubic lattice
+**p.1** — Nucleus as a ball of nucleons and a cubic lattice
 ![[_attachments/th3ITA/th3ITA_p1_f1.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-The following information is provided by the manufacturer:
+**p.2** — Schematic description of nuclear fission
 ![[_attachments/th3ITA/th3ITA_p2_f2.png]]
 <!--fig:end-->
 
 <!--fig:start-->
-The following is the list of the samples taken:
+**p.3** — Scheme of the transfer reaction
 ![[_attachments/th3ITA/th3ITA_p3_f3.png]]
 <!--fig:end-->
 
@@ -177,11 +175,12 @@ Fig. 3. Lo schema della reazione di trasferimento.
 
 <div class="qlang-split" data-lang="en"></div>
 
-4.
-M(58Ni)
-57.93535 a.m.u.
-Table 1. Rest mass of the reactants in their ground states. 1 a.m.u. = 1.6605 × 10$\cdot$⁻²⁷ kg.
+4. M(58Ni) 57.93535 a.m.u. Table 1. Rest mass of the reactants in their ground states. 1 a.m.u. = 1.6605 10 $\cdot$ -27 kg.
+b)
+The 58Ni nucleus produced in the excited state as discussed in the preceding section de-excites to its ground state, emitting a gamma photon in the direction of its motion. Consider this decay in the reference frame in which 58Ni is at rest, and find its recoil energy (that is, the kinetic energy that the 58Ni nucleus acquires after the photon is emitted). What is the photon energy in this reference frame? What is the photon energy in the laboratory reference frame (that is, what would be the photon energy measured by a detector positioned in the direction of motion of the 58Ni nucleus)? (1.6 points) Fig. 3. Schematic of the transfer reaction.
 
-b) The 58Ni nucleus, produced in an excited state as discussed in the previous point, de-excites to its ground state by emitting a gamma photon in the direction of its motion. Consider this decay in the reference frame where 58Ni is at rest, and determine its recoil energy (i.e., the kinetic energy acquired by the 58Ni nucleus after photon emission). What is the energy of the photon in this reference frame? What is the energy of the photon in the laboratory reference frame (i.e., what would be the photon energy measured by a detector positioned along the direction of motion of the 58Ni nucleus)? (1.6 points)
-
-Figure 3. Schematic diagram of the transfer reaction.
+**Topic:** [[Nuclear & Particle Physics]], [[Special Relativity]], [[Modern-Quantum Physics]]
+**Metodi:** [[Mass-Energy Equivalence (metodo)|Mass-Energy Equivalence]], [[Relativistic Energy-Momentum (metodo)|Relativistic Energy-Momentum]], [[Photon Energy Relation (metodo)|Photon Energy Relation]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Nucleus (object)|Nucleus]], [[Photon (object)|Photon]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1jIyTSjqsoLD9QV__eEGPMx_ZipFUErdJ/view)

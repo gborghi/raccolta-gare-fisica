@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="PLANCKS 2017 — Graz — Quesito 1" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/atom,object/electron"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="PLANCKS 2017 — Graz — Quesito 1" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/atom,object/electron,topic/special-relativity"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -80,7 +80,7 @@ b) Figura 2
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="PLANCKS 2017 — Graz — Quesito 2" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/kinetic-theory,argomento/termodinamica,difficolta/5,multidisciplina/multi"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="PLANCKS 2017 — Graz — Quesito 2" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/kinetic-theory,argomento/termodinamica,difficolta/5,multidisciplina/multi,topic/mathematics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -153,59 +153,40 @@ This problem is about generalised one-dimensional Brownian motion, which is math
 
 **Moto browniano 1D generalizzato** *(Christopher Albert, TU Graz)*
 
-Questo problema riguarda il moto browniano unidimensionale generalizzato, che è matematicamente simile alla trattazione dei processi collisionali nei plasmi. Consideriamo una particella browniana pesante (polvere) in un fondo di molte particelle leggere (molecole), dove il fondo ha temperatura $T$. Le particelle del fondo colpiscono casualmente la particella browniana e ne influenzano la dinamica attraverso le collisioni.
+Questo problema riguarda il moto browniano unidimensionale generalizzato, che è matematicamente simile alla trattazione dei processi collisionali nei plasmi. Consideriamo una particella browniana pesante (polvere) in un ambiente costituito da molte particelle leggere (molecole), in cui l'ambiente ha temperatura $T$. Le particelle dell'ambiente colpiscono casualmente la particella browniana e ne influenzano la dinamica tramite le collisioni.
 
-1. Si consideri dapprima il caso senza collisioni per la meccanica newtoniana di una singola particella browniana di massa $M$ in posizione $X(t)$ e con velocità $V(t)$. *(Suggerimento: non pensare in modo complicato)*
+1. Innanzitutto, si consideri il caso senza collisioni nella meccanica newtoniana per una singola particella browniana di massa $M$, in posizione $X(t)$ e con velocità $V(t)$. *(Suggerimento: non pensare in modo complicato)*
 
-   (a) Quali sono le equazioni del moto per $X(t)$ e $V(t)$ se una forza $F(X(t))$ agisce sulla particella? Scriverle nella forma
-   $$
-   \frac{d}{dt} X(t) = \dots, \tag{1}
-   $$
-   $$
-   \frac{d}{dt} V(t) = \dots. \tag{2}
-   $$
+(a) Quali sono le equazioni del moto per $X(t)$ e $V(t)$ se una forza $F(X(t))$ agisce sulla particella? Scrivile nella forma
+$$ \frac{d}{dt} X(t) = \dots, \tag{1} $$ $$ \frac{d}{dt} V(t) = \dots. \tag{2} $$
 
-   (b) Se approssimiamo il passo temporale differenziale $dt$ con un passo piccolo ma finito $\Delta t$ a partire dall'istante $t$, quali sono le variazioni approssimate della posizione $\Delta X_{\text{orb}} = X(t + \Delta t) - X(t)$ e della velocità $\Delta V_{\text{orb}} = V(t + \Delta t) - V(t)$ dopo che è trascorso il tempo $\Delta t$?
-   $$
-   \Delta X_{\text{orb}} = \dots, \tag{3}
-   $$
-   $$
-   \Delta V_{\text{orb}} = \dots. \tag{4}
-   $$
+(b) Se approssimiamo il passo temporale differenziale $dt$ con un passo piccolo ma finito $\Delta t$ che inizia al tempo $t$, quali sono le variazioni approssimate della posizione $\Delta X_{\text{orb}} = X(t + \Delta t) - X(t)$ e della velocità $\Delta V_{\text{orb}} = V(t + \Delta t) - V(t)$ dopo che è trascorso il tempo $\Delta t$?
+$$ \Delta X_{\text{orb}} = \dots, \tag{3} $$ $$ \Delta V_{\text{orb}} = \dots. \tag{4} $$
 
-2. Consideriamo ora un insieme di particelle browniane identiche non interagenti, trascurando ancora le collisioni con il fondo. Nel caso privo di forze $F = 0$, l'evoluzione della loro densità di probabilità $f(x, v, t)$ nello spazio delle fasi con coordinate $(x, v)$ è data da
-   $$
-   \frac{\partial f(x, v, t)}{\partial t} + v\,\frac{\partial f(x, v, t)}{\partial x} = 0. \tag{5}
-   $$
-   Per distinguere le $(x, v)$ usate qui come variabili indipendenti, esse sono indicate con lettere minuscole. Ciò è in contrasto con le grandezze di orbita $X(t), V(t)$ nella descrizione particellare, che sono funzioni del tempo.
+2. Ora consideriamo un insieme di particelle di Brownian identiche e non interagenti, trascurando ancora le collisioni con il background. Nel caso privo di forze $F = 0$, l'evoluzione della loro densità di probabilità $f(x, v, t)$ nello spazio delle fasi avente coordinate $(x, v)$ è data da
+$$ \frac{\partial f(x, v, t)}{\partial t} + v\,\frac{\partial f(x, v, t)}{\partial x} = 0. \tag{5} $$ Per distinguere gli $(x, v)$ utilizzati come variabili indipendenti in questo contesto, essi vengono indicati con lettere minuscole. Ciò contrasta con le grandezze orbitali $X(t), V(t)$ nella rappresentazione corpuscolare, che sono funzioni del tempo.
 
-   (a) Qual è la connessione matematica e fisica con la descrizione particellare del punto 1.? *(Suggerimento: usare una derivata totale rispetto al tempo di $f$ con $x = X(t)$, $v = V(t)$ dal punto 1a con $F = 0$)*
+(a) Qual è il legame matematico e fisico con la rappresentazione particellare di 1.? *(Suggerimento: utilizzare la derivata totale rispetto al tempo di $f$ con $x = X(t)$, $v = V(t)$ da 1a con $F = 0$)*
 
-   (b) Che cosa cambia nell'Eq. (5) se introduciamo una forza $F(x)$?
+(b) Cosa cambia nell'Eq. (5) se introduciamo una forza $F(x)$?
 
-3. Se permettiamo le collisioni dell'insieme di particelle browniane con il fondo (ma non tra loro), l'Eq. (5) si modifica in
-   $$
-   \frac{\partial f(x, v, t)}{\partial t} + v\,\frac{\partial f(x, v, t)}{\partial x} = \nu_c\,\frac{\partial}{\partial v}\left[ v_T^2\,\frac{\partial f(x, v, t)}{\partial v} + v\,f(x, v, t) \right]. \tag{6}
-   $$
-   Qui lo zero al membro destro dell'Eq. (5) è stato sostituito da un operatore di collisione di Fokker–Planck, dove la frequenza di collisione $\nu_c$ misura quanto frequentemente avvengono le collisioni nel tempo, e la velocità termica $v_T = \sqrt{2T/M}$ è il modulo medio della velocità dell'insieme di particelle browniane se avesse la stessa temperatura $T$ del fondo.
+3. Se consentiamo le collisioni dell'insieme di particelle browniane con lo sfondo (non tra loro), l'Eq. (5) viene modificata in
+$$ \frac{\partial f(x, v, t)}{\partial t} + v\,\frac{\partial f(x, v, t)}{\partial x} = \nu_c\,\frac{\partial}{\partial v}\left[ v_T^2\,\frac{\partial f(x, v, t)}{\partial v} + v\,f(x, v, t) \right]. \tag{6} $$ Qui, lo zero al membro destro dell'Eq. (5) è stato sostituito da un operatore di collisione di Fokker–Planck, in cui la frequenza di collisione $\nu_c$ misura quanto spesso le collisioni avvengono nel tempo, e la velocità termica $v_T = \sqrt{2T/M}$ è il modulo della velocità media dell'insieme delle particelle browniane qualora avessero la stessa temperatura $T$ del mezzo circostante.
 
-   (a) Per un sistema omogeneo con $\partial f / \partial x = 0$, qual è la distribuzione stazionaria $f_\infty$ per cui $f$ non cambia più nel tempo?
+(a) Per un sistema omogeneo con $\partial f / \partial x = 0$, qual è la distribuzione stazionaria $f_\infty$ per cui $f$ non cambia più nel tempo?
 
-   (b) Qual è il significato fisico di $f_\infty$? La $\nu_c$ compare in $f_\infty$? Perché sì/no? Spiegare matematicamente e fisicamente.
+(b) Qual è il significato fisico di $f_\infty$? $\nu_c$ compare in $f_\infty$? Perché sì/perché no? Spiega dal punto di vista matematico e fisico.
 
-   (c) Qual è la distribuzione stazionaria nel caso generale con $\partial f / \partial x \neq 0$ con una forza conservativa $F(x)$ agente come nel punto 2b)?
+(c) Qual è la distribuzione stazionaria nel caso generale con $\partial f / \partial x \neq 0$, con una forza conservativa $F(x)$ che agisce come in 2b)?
 
-4. Tornando dall'insieme alla descrizione particellare, possiamo rappresentare l'orbita della particella browniana includendo la casualizzazione dovuta alle collisioni con il fondo usando
-   $$
-   V(t + \Delta t) - V(t) = \Delta V_{\text{orb}} - \nu_c V(t)\,\Delta t + \sqrt{2\nu_c v_T^2}\,\Theta\,\sqrt{\Delta t}. \tag{7}
-   $$
-   Qui $\Delta t$ è un passo temporale sufficientemente piccolo, $\Theta$ è un numero casuale tra $0$ e $1$ e $\Delta V_{\text{orb}}$ è preso dal punto 1b).
+4. Tornando dal quadro collettivo a quello delle particelle, possiamo rappresentare l'orbita della particella di Brownian, includendo la casualizzazione dovuta alle collisioni con il fondo, utilizzando
+$$ V(t + \Delta t) - V(t) = \Delta V_{\text{orb}} - \nu_c V(t)\,\Delta t + \sqrt{2\nu_c v_T^2}\,\Theta\,\sqrt{\Delta t}. \tag{7} $$ Qui, $\Delta t$ è un passo temporale sufficientemente piccolo, $\Theta$ è un numero casuale compreso tra $0$ e $1$, e $\Delta V_{\text{orb}}$ viene preso da 1b).
 
-   (a) Sulla base della forma simile di $\Delta V_{\text{orb}}$ del punto 1b), come si può interpretare il secondo termine al membro destro dell'Eq. (7) in termini di una forza agente sulla particella browniana?
+(a) Sulla base della forma simile di $\Delta V_{\text{orb}}$ di 1b), in che modo si può interpretare il secondo termine al membro destro dell'Eq. (7) in termini di una forza che agisce sulla particella browniana?
 
-   (b) Dove compare questa cosiddetta forza di trascinamento nell'equazione di Fokker–Planck? *(Suggerimento: spostare un termine dall'operatore al membro destro al membro sinistro)*
+(b) Dove compare questa cosiddetta forza di trascinamento nell'equazione di Fokker–Planck? *(Suggerimento: sposta un termine dall'operatore presente nel membro di destra al membro di sinistra)*
 
-   (c) In che modo un aumento o una diminuzione della frequenza di collisione $\nu_c$ influenza l'avvicinamento del sistema allo stato stazionario nel tempo?
+(c) In che modo un aumento o una diminuzione della frequenza delle collisioni $\nu_c$ influisce sull'avvicinamento del sistema allo stato stazionario nel corso del tempo?
 
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1QHsDQYUXgSqQ89h8-V5js1ViVneLxfGh/view)
 **Topic:** [[Kinetic Theory]], [[Mathematics]]
@@ -215,7 +196,7 @@ Questo problema riguarda il moto browniano unidimensionale generalizzato, che è
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="PLANCKS 2017 — Graz — Quesito 3" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/nuclear-and-particle-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/particle-beam"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="PLANCKS 2017 — Graz — Quesito 3" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/nuclear-and-particle-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/particle-beam,topic/nuclear-e-particle-physics,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -297,68 +278,68 @@ Figures 3–6 are graphical depictions of real collision events recorded at the 
 
 **Fisica delle particelle** *(Caterina Doglioni & Peter Christiansen, Università di Lund)*
 
-Gli esercizi seguenti riguardano le particelle e le forze fondamentali del nostro universo. La teoria che useremo come quadro di base è il Modello Standard della fisica delle particelle. Tutto ciò di cui avrai bisogno per gli esercizi seguenti sono i diagrammi seguenti e un po' di intuizione.
+Gli esercizi seguenti riguardano le particelle fondamentali e le forze del nostro universo. La teoria che utilizzeremo come quadro di riferimento di base è il Modello Standard della fisica delle particelle. Per gli esercizi seguenti, tutto ciò di cui avrai bisogno sono i diagrammi seguenti e un po' di intuizione.
 
-La figura 1 mostra uno schema delle particelle e delle interazioni all'interno del Modello Standard. Le particelle che interagiscono tra loro sono collegate da una linea. I diversi colori rappresentano forze diverse. Le particelle che sono mediatori delle forze hanno un confine più ampio dello stesso colore dell'interazione che mediano. Nell'interazione descritta dal Modello Standard, occorre conservare i seguenti numeri quantistici:
+La Figura 1 mostra uno schizzo delle particelle e delle interazioni all'interno del Modello Standard. Le particelle che interagiscono tra loro sono collegate da una linea. Colori diversi rappresentano forze diverse. Le particelle che mediano le forze hanno un bordo più spesso dello stesso colore dell'interazione che mediano. Nelle interazioni descritte dal Modello Standard, è necessario conservare i seguenti numeri quantici:
 
-- numero di leptoni, dove i leptoni e i neutrini carichi hanno un numero di leptoni $L_x$, dove $x$ è la famiglia (elettroni, muoni, tau);
-- numero di barioni, in cui i barioni come i protoni, i neutroni, i pioni e i kaoni hanno un numero di barioni di $1$ e gli anti-barioni hanno un numero di barioni di $-1$;
+- Numero leptonico, dove i leptoni carichi e i neutrini hanno un numero leptonico $L_x$, con $x$ che indica la famiglia (elettrone, muone, tau);
+- Numero barionico: i barioni come protoni, neutroni, pioni e kaoni hanno un numero barionico pari a $1$, mentre gli antibarioni hanno un numero barionico pari a $-1$;
 - Carica elettrica.
 
 ![[PLANCKS_2017_p3_f1.png]]
-*Figura 1: Una grafica illustrativa delle interazioni e delle forze SM.*
+*Figura 1: Un'illustrazione grafica delle interazioni e delle forze SM.*
 
-La figura 2 mostra come diversi tipi di particelle interagiscono in un rilevatore di uso generale come il rilevatore ATLAS e mostra una sezione trasversale del rilevatore ATLAS.
+La Figura 2 mostra come diversi tipi di particelle interagiscono in un rivelatore a uso generale come il rivelatore ATLAS, e mostra una sezione trasversale del rivelatore ATLAS.
 
 ![[PLANCKS_2017_p3_f2.png]]
-*Figura 2: Una illustrazione grafica delle interazioni di particelle che si verificano nel rilevatore ATLAS, insieme a una sezione trasversale del rilevatore stesso. Fonte: http://atlas.ch/ e http://www.particleadventure.org/*
+*Figura 2: Un'illustrazione grafica delle interazioni delle particelle che avvengono nel rivelatore ATLAS, insieme a una sezione trasversale del rivelatore stesso. Fonte: http://atlas.ch/ e http://www.particleadventure.org/*
 
-**1.1** Il centro di energia di massa al quale i protoni si schiantano al Grande Collider ad adroni è $13\ \mathrm{TeV}$. L'energia media in Joule di una cracker Wasa è $60$ di kilocalorie (fonte: un pacchetto di Wasa). $1\ \mathrm{eV}$ è equivalente a $3.83 \times 10^{-20}$ calorie. Utilizzare unità naturali, dove $h$ e $c = 1$.
+**1.1** L'energia del centro di massa a cui i protoni vengono fatti collidere presso il Large Hadron Collider è $13\ \mathrm{TeV}$. L'energia media, espressa in joule, di un cracker Wasa è $60$ kilocalorie (fonte: un pacchetto di Wasa). $1\ \mathrm{eV}$ equivale a $3.83 \times 10^{-20}$ calorie. Si usino le unità naturali, in cui $h$ e $c = 1$.
 
-a) Qual è l'energia del LHC, in calorie (supponendo che si possa trasformare tutta l'energia del cracker in energia cinetica che si potrebbe dare a un protone)?
+a) Qual è l'energia dell'LHC, in calorie (supponendo di poter trasformare tutta l'energia del cracker in energia cinetica da conferire a un protone)?
 
-b) Quanti crackers Wasa è necessario per equipararsi all'energia di una collisione del LHC $pp$?
+b) Quanti cracker Wasa servono per eguagliare l'energia di una collisione LHC $pp$?
 
-c) Perplesso? Come mai il LHC è considerato così potente?
+c) Perplesso? Com'è che l'LHC è considerato così potente?
 
-**1.2** Le seguenti reazioni di particelle sono classificate come forti, elettromagnetiche, deboli o impossibili, in base alle interazioni del Modello Standard e alle leggi di conservazione di cui sopra. In ciascuna reazione, specificare quale particella media la forza. Disegnare diagrammi che collegano particelle di stato iniziale, mediatori di forza e particelle di stato finale (" diagrammi di Feynman"), prestando attenzione alle leggi di conservazione ad ogni giunzione ("vertice "). Si noti che i mediatori dell'interazione non sono menzionati esplicitamente nelle reazioni di particelle di seguito.
+**1.2** Classifica le seguenti reazioni tra particelle come forti, elettromagnetiche, deboli o impossibili, sulla base delle interazioni del Modello Standard e delle leggi di conservazione sopra indicate. In ciascuna delle reazioni, specifica quale particella media la forza. Disegna diagrammi che colleghino le particelle dello stato iniziale, i mediatori della forza e le particelle dello stato finale ("diagrammi di Feynman"), prestando attenzione alle leggi di conservazione in ogni nodo ("vertice"). Si noti che i mediatori dell'interazione non sono menzionati esplicitamente nelle reazioni tra particelle riportate di seguito.
 
-   a) $\nu_e + \bar{\nu}_\tau \to e^- + \tau^+$
+a) $\nu_e + \bar{\nu}_\tau \to e^- + \tau^+$
 
-   b) $\mu^- + p \to \nu_\mu + n$
+b) $\mu^- + p \to \nu_\mu + n$
 
-   c) $K^- \to \mu^- + \bar{\nu}_\mu$
+c) $K^- \to \mu^- + \bar{\nu}_\mu$
 
-   d) $n \to p + e^-$
+d) $n \to p + e^-$
 
-   e) $\pi^0 \to \gamma + e^+ + e^-$
+e) $\pi^0 \to \gamma + e^+ + e^-$
 
-   f) $\Sigma^0 \to \Lambda + \gamma$
+f) $\Sigma^0 \to \Lambda + \gamma$
 
-   g) $e^- \to \mu^- + \nu$
+g) $e^- \to \mu^- + \nu$
 
-**1.3** Il rilevatore ATLAS è uno dei principali rilevatori polivalenti del Grande Collider ad Adroni, attualmente opera in un centro di energia di massa di $13\ \mathrm{TeV}$ per le collisioni $pp$.
+**1.3** Il rivelatore ATLAS è uno dei principali rivelatori polifunzionali del Large Hadron Collider; attualmente opera a un'energia nel centro di massa di $13\ \mathrm{TeV}$ per collisioni $pp$.
 
-Le figure 36 sono raffigurazioni grafiche di eventi di collisione reali registrati al Large Hadron Collider (LHC) dal rilevatore ATLAS nel 2010 e 2012. Non è possibile determinare esattamente cosa è successo, ma selezionare per ogni figura l'interazione più probabile che ha avuto luogo dalla lista di seguito (nota: non è necessario che ci sia una corrispondenza 1: 1), spiegando il vostro ragionamento dietro la scelta, e menzionare quale forza è coinvolta.
+Le figure 3–6 sono rappresentazioni grafiche di eventi di collisione reali registrati al Large Hadron Collider (LHC) dal rivelatore ATLAS nel 2010 e nel 2012. Non è possibile determinare con esattezza cosa sia accaduto, ma per ciascuna figura seleziona dall'elenco sottostante l'interazione più probabile che si sia verificata (nota: non è necessario che vi sia una corrispondenza 1:1), spiegando le ragioni della tua scelta e indicando quale forza è coinvolta.
 
-- $W \to \mu + \nu_\mu$ candidate
-- $Z \to \mu^+ + \mu^-$ candidate
-- $J/\Psi \to e^+ + e^-$ candidate
-- $p + p \to 2$ candidato a getti (in cui un jet è un flusso di hadroni collimato)
+- Candidato $W \to \mu + \nu_\mu$
+- Candidato $Z \to \mu^+ + \mu^-$
+- Candidato $J/\Psi \to e^+ + e^-$
+- Candidato per i getti $p + p \to 2$ (dove un getto è un flusso collimato di adroni)
 
-*Suggetta: Ignorare i processi di fondo sottostanti, concentrarsi sulle tracce evidenziate. La linea puntata si riferisce a una pista che, sebbene non sia osservata dal rilevatore, viene dedotta da qualche squilibrio energetico nell'evento.*
+*Suggerimento: ignora i processi di background sottostanti e concentrati sulle tracce evidenziate. La linea tratteggiata si riferisce a una traccia che, sebbene non sia stata osservata dal rivelatore, viene dedotta da un certo squilibrio energetico nell'evento.*
 
 ![[PLANCKS_2017_p3_f3.png]]
-*Figura 3: Una grafica del rilevatore ATLAS per l'evento 14321500, che mostra un profilo 3D del rilevatore interno, dei magneti e degli spettrometri di muoni.*
+*Figura 3: Un'illustrazione grafica del rivelatore ATLAS per l'evento 14321500, che mostra un profilo 3D del rivelatore interno, dei magneti e degli spettrometri dei muoni.*
 
 ![[PLANCKS_2017_p3_f4.png]]
-*Figura 4: Un'illustrazione grafica dell'evento 23181153. Sinistra: vista che guarda verso il basso del barile, dove gli anelli interni sono i caloriometri elettromagnetici e adronici e i pannelli esterni sono i rilevatori di muoni. Le tracce di interesse sono di colore rosa e le tracce grigie sono gli eventi di fondo. Verso a destra: vista laterale. Sotto a destra: le energie registrate dai caloriometri contro gli "angoli" della pista $\eta$.*
+*Figura 4: Illustrazione grafica dell'evento 23181153. A sinistra: vista lungo la canna, in cui gli anelli interni sono i calorimetri elettromagnetici e adronici e i pannelli esterni sono i rivelatori di muoni. Le tracce di interesse sono colorate di rosa e le tracce grigie sono gli eventi di fondo. In alto a destra: vista laterale. In basso a destra: energie registrate dai calorimetri in funzione degli "angoli" $\eta$ delle tracce.*
 
 ![[PLANCKS_2017_p3_f5.png]]
-*Figura 5: visualizzazione degli eventi ATLAS. Sinistra: vista lungo il tubo del fascio, con le tracce dell'evento e i calorimetri del rilevatore. Superiore a destra: un diagramma che mostra le energie delle due tracce (in giallo) registrate nei caloriometri contro il loro "angolo" $\eta$ (pseudo-rapidità). Sotto a destra: guardare il barile del rilevatore. Le tracce di fondo sono di colore blu.*
+*Figura 5: Visualizzazione dell'evento ATLAS. A sinistra: vista lungo il tubo del fascio, che mostra le tracce dell'evento e i calorimetri del rivelatore. In alto a destra: un grafico che mostra le energie delle due tracce (in giallo) registrate nei calorimetri in funzione del loro "angolo" $\eta$ (pseudorapidità). In basso a destra: vista lungo l'asse del rivelatore. Le tracce di fondo sono colorate in blu.*
 
 ![[PLANCKS_2017_p3_f6.png]]
-*Figura 6: visualizzazione degli eventi ATLAS. Questa è una sezione di mezzo 3D del rilevatore ATLAS, chiamata anche vista $R-z$: ciò che si vede in grigio e nero ombrati sono i magneti toroidali e le loro strutture di supporto. L'energia depositata nei caloriometri elettromagnetici e adronici è rappresentata come rettangoli gialli e verdi, di altezza proporzionale alla grandezza del momento trasversale registrato dai caloriometri.*
+*Figura 6: Visualizzazione degli eventi di ATLAS. Questa è una sezione intermedia tridimensionale del rivelatore ATLAS, detta anche visualizzazione $R-z$: ciò che si vede in grigio ombreggiato e nero sono i magneti toroidali e le loro strutture di supporto. L'energia depositata nei calorimetri elettromagnetici e adronici è rappresentata da rettangoli gialli e verdi, la cui altezza è proporzionale all'entità della quantità di moto trasversa registrata dai calorimetri.*
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1QHsDQYUXgSqQ89h8-V5js1ViVneLxfGh/view)
 **Topic:** [[Nuclear & Particle Physics]], [[Order-of-Magnitude Estimation]]
@@ -368,7 +349,7 @@ Le figure 36 sono raffigurazioni grafiche di eventi di collisione reali registra
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="PLANCKS 2017 — Graz — Quesito 4" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/nuclear-and-particle-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/nucleus"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="PLANCKS 2017 — Graz — Quesito 4" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/nuclear-and-particle-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/nucleus,topic/nuclear-e-particle-physics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -421,7 +402,7 @@ Figura 1: Scatter di un neutrone in un nucleo. Sistema di laboratorio (L) e sist
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="PLANCKS 2017 — Graz — Quesito 5" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/electron"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="PLANCKS 2017 — Graz — Quesito 5" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/electron,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -502,71 +483,26 @@ where $N_c$ is the number of electrons in the conduction band.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Fisica dello stato solido** *
+**Fisica dello stato solido** *(Dirk van der Marel, Università di Ginevra)*
 
-**I, Sottocondo:** Il colore di una sostanza è causato da selective, cioè di frequenza, di dissipazione e di dispersione delle radiazioni elettromagnetiche. Un potenziale vettoriale $A$ oscillante a frequenza $\omega$ induce una densità di corrente $j$ alla stessa frequenza. Questo è descritto dalla relazione lineare $j = i\omega\sigma(\omega)A$, dove $\sigma(\omega)$ è una funzione complessa a frequenza dipendente chiamata "conduttività ottica" che caratterizza le proprietà ottiche della sostanza. In tutto questo insieme di problemi si può supporre per semplicità che gli elettroni si muovono in uno spazio unidimensionale. La teoria quantistica della materia accoppiata alla radiazione fornisce la seguente espressione per la parte reale (dissipativa) della conduttività ottica
-$$
-\operatorname{Re}\sigma(\omega) = \operatorname{Re}\sigma(-\omega) = \frac{e^2}{V\hbar}\operatorname{Im}\int_0^\infty e^{i\omega t}\,\langle [\hat{x}(t), \hat{v}] \rangle\, dt \tag{1}
-$$
-dove $e$ è la carica di elettroni, $V$ il volume del campione e $\langle\,\rangle$ è una media complessiva sugli stati propri hamiltoniani della sostanza. Gli operatori di posizione ($x$) e velocità ($v$) soddisfano l'equazione di movimento
-$$
-\hat{v}(t) = \frac{i}{\hbar}\big[\hat{H}, \hat{x}(t)\big] \tag{2}
-$$
-Nel tempo $t = 0$ la rappresentazione di Heisenberg produce $\hat{v}(0) = \hat{v}$ e $\hat{x}(0) = \hat{x}$.
+**I, Contesto:** Il colore di una sostanza è causato da una dissipazione e da una dispersione selettive, cioè dipendenti dalla frequenza, della radiazione elettromagnetica. Un potenziale vettore $A$ che oscilla a una frequenza $\omega$ induce una densità di corrente $j$ alla stessa frequenza. Ciò è descritto dalla relazione lineare $j = i\omega\sigma(\omega)A$, dove $\sigma(\omega)$ è una funzione complessa dipendente dalla frequenza, detta "conduttività ottica", che caratterizza le proprietà ottiche della sostanza. In tutto questo insieme di problemi, per semplicità, si può assumere che gli elettroni si muovano in uno spazio unidimensionale. La teoria quantistica della materia accoppiata alla radiazione fornisce la seguente espressione per la parte reale (dissipativa) della conduttività ottica $$ \operatorname{Re}\sigma(\omega) = \operatorname{Re}\sigma(-\omega) = \frac{e^2}{V\hbar}\operatorname{Im}\int_0^\infty e^{i\omega t}\,\langle [\hat{x}(t), \hat{v}] \rangle\, dt \tag{1} $$, dove $e$ è la carica dell'elettrone, $V$ è il volume del campione e $\langle\,\rangle$ è una media sull'insieme degli autostati hamiltoniani della sostanza. Gli operatori di posizione ($x$) e di velocità ($v$) soddisfano l'equazione del moto $$ \hat{v}(t) = \frac{i}{\hbar}\big[\hat{H}, \hat{x}(t)\big] \tag{2} $$. Al tempo $t = 0$, la rappresentazione di Heisenberg fornisce $\hat{v}(0) = \hat{v}$ e $\hat{x}(0) = \hat{x}$.
 
-**Questa I:** Dimostra che la conduttività ottica soddisfa la seguente regola sommata
-$$
-\int_0^\infty \operatorname{Re}\sigma(\omega)\,d\omega = \frac{\pi e^2}{2V\hbar^2}\operatorname{Re}\big\langle \big[\hat{x}, [\hat{H}, \hat{x}]\big] \big\rangle \tag{3}
-$$
+**Domanda I:** Dimostrare che la conduttività ottica soddisfa la seguente regola di somma $$ \int_0^\infty \operatorname{Re}\sigma(\omega)\,d\omega = \frac{\pi e^2}{2V\hbar^2}\operatorname{Re}\big\langle \big[\hat{x}, [\hat{H}, \hat{x}]\big] \big\rangle \tag{3} $$
 
-**II, Sottocfronto:** L'operatore di quantità di moto $\hat{p}$ e l'operatore di posizione soddisfano la relazione di incertezza di Heisenberg
-$$
-[\hat{x}, \hat{p}] = i\hbar \tag{4}
-$$
-Eq. (4) rimane valida in un ambiente cristallino, ma l'insieme dei valori propri di $\hat{p}$
-$$
-\hat{p}\,|q\rangle = q\,|q\rangle \tag{5}
-$$
-è confinato ad un intervallo finito, $q \in \{-\hbar\pi/a;\ \hbar\pi/a\}$, dove $a$ è la costante della rete. In un metallo nella sua più semplice incarnazione, una delle bande (la "banda di condotta") è parzialmente occupata da elettroni e tutte le altre bande sono completamente occupate o completamente vuote. Le corrispondenti energie di banda $\varepsilon_c(q)$ sono i valori propri dell'operatore hamiltoniano
-$$
-\hat{H} = \varepsilon_c(\hat{p}) \tag{6}
-$$
-che in un ambiente solido è di solito una complessa funzione non lineare dell'operatore di quantità di moto $\hat{p}$. In vuoto si riduce a $\varepsilon(\hat{p}) = \hat{p}^2/2m$, ma in un ambiente solido la dipendenza $\hat{p}$ è diversa e varia fortemente da un materiale all'altro. La conducibilità ottica ha due tipi di contributi:
-$$
-\sigma(\omega) = \sigma_c(\omega) + \sigma_b(\omega) \tag{7}
-$$
-La corrente trasportata dagli elettroni nella banda di conduzione descritta da Eq. (6) dà luogo al contributo $\sigma_c(\omega)$, che corrisponde a una modalità a frequenza zero con larghezza finita a causa della dispersione. Il contributo di frequenza finita ("carica vincolata") definito come $\sigma_b(\omega)$, deriva da transizioni ottiche tra le bande (interamente e parzialmente) occupate e (interamente e parzialmente) vuote.
+**II, Contesto:** L'operatore della quantità di moto $\hat{p}$ e l'operatore di posizione soddisfano la relazione di indeterminazione di Heisenberg $$ [\hat{x}, \hat{p}] = i\hbar \tag{4} $$; l'Eq. (4) rimane valida in un ambiente cristallino, ma l'insieme degli autovalori di $\hat{p}$ $$ \hat{p}\,|q\rangle = q\,|q\rangle \tag{5} $$ è confinato in un intervallo finito, $q \in \{-\hbar\pi/a;\ \hbar\pi/a\}$, dove $a$ è la costante reticolare. In un metallo nella sua forma più semplice, una delle bande (la "banda di conduzione") è parzialmente occupata da elettroni, mentre tutte le altre bande sono oppure completamente occupate oppure completamente vuote. Le corrispondenti energie di banda $\varepsilon_c(q)$ sono gli autovalori dell'operatore hamiltoniano $$ \hat{H} = \varepsilon_c(\hat{p}) \tag{6} $$, il quale, in un ambiente solido, è di solito una qualche funzione non lineare complessa dell'operatore della quantità di moto $\hat{p}$. Nel vuoto, ciò si riduce all'espressione nota $\varepsilon(\hat{p}) = \hat{p}^2/2m$, ma in un ambiente solido la dipendenza da $\hat{p}$ è diversa e varia fortemente da un materiale all'altro. La conduttività ottica presenta due tipi di contributi: $$ \sigma(\omega) = \sigma_c(\omega) + \sigma_b(\omega) \tag{7} $$ La corrente trasportata dagli elettroni nella banda di conduzione, descritta dall'Eq. (6), dà origine al contributo $\sigma_c(\omega)$, che corrisponde a una modalità a frequenza nulla con una larghezza finita dovuta alla scattering. Il contributo a frequenza finita ("carica legata"), definito come $\sigma_b(\omega)$, deriva dalle transizioni ottiche tra le bande (completamente e parzialmente) occupate e (completamente e parzialmente) vuote.
 
-**Questione II:** Supponiamo che la sostanza contenga un singolo elettrone e che occupi un stato di quantità di moto proprio $|q\rangle$ nella banda di conduzione. Lascia tutte le altre band fuori considerazione e mostra con l'aiuto di Eqs. 3, 4 e 6 che $\sigma_c(\omega)$ soddisfa
-$$
-\int_0^\infty \operatorname{Re}\sigma_c(\omega)\,d\omega = \frac{\pi e^2}{2V}\,\frac{\partial^2\varepsilon_c(q)}{\partial q^2} \tag{8}
-$$
+**Questione II:** Supponiamo che la sostanza contenga un singolo elettrone e che occupi un stato di quantità di moto proprio $|q\rangle$ nella banda di conduzione. Si trascurino tutte le altre bande e, avvalendosi delle Eq. (3), (4) e (6), si dimostri che $\sigma_c(\omega)$ soddisfa $$ \int_0^\infty \operatorname{Re}\sigma_c(\omega)\,d\omega = \frac{\pi e^2}{2V}\,\frac{\partial^2\varepsilon_c(q)}{\partial q^2} \tag{8} $$
 
-**III, Sottopiede:** La generalizzazione multi-elettronica di Eq. (8) è un'attività piuttosto lunga che non vi chiediamo di fare. Ha il seguente risultato:
-$$
-\int_0^\infty \operatorname{Re}\sigma_c(\omega)\,d\omega = \frac{\pi e^2}{2V}\sum_k n_c(k)\,\frac{\partial^2\varepsilon_c(k)}{\partial k^2} \tag{9}
-$$
-in cui $n_c(k) \in \{0;1\}$ è il numero medio di elettroni di conduttività con quantità di moto $k$. Nel limite di temperatura molto elevata, $n_c(k)$ tende verso una costante indipendente da $k$: $\lim_{T\to\infty} n_c(k) = n_c$.
+**III, Contesto:** La generalizzazione a molti elettroni dell'Eq. (8) è un esercizio alquanto lungo che non vi chiediamo di svolgere. Dà il seguente risultato $$ \int_0^\infty \operatorname{Re}\sigma_c(\omega)\,d\omega = \frac{\pi e^2}{2V}\sum_k n_c(k)\,\frac{\partial^2\varepsilon_c(k)}{\partial k^2} \tag{9} $$, dove $n_c(k) \in \{0;1\}$ è il numero medio di elettroni di conduzione con momento $k$. Nel limite di temperature molto elevate, $n_c(k)$ tende a una costante indipendente da $k$: $\lim_{T\to\infty} n_c(k) = n_c$.
 
-**Questione III:** Mostra che
-$$
-\lim_{T\to\infty}\int_0^\infty \operatorname{Re}\sigma_c(\omega)\,d\omega = 0 \tag{10}
-$$
+**Domanda III:** Dimostrare che $$ \lim_{T\to\infty}\int_0^\infty \operatorname{Re}\sigma_c(\omega)\,d\omega = 0 \tag{10} $$
 
-**IV, Sostenibile:** Tuttavia, poiché gli elettroni possono essere eccitati termicamente da una banda all'altra, la limitazione a una singola banda non è giustificata a temperatura finita. Infatti la seguente regola somma per la piena conducibilità ($\sigma = \sigma_c + \sigma_b$) si applica a qualsiasi temperatura
-$$
-\int_0^\infty \operatorname{Re}\sigma(\omega)\,d\omega = \frac{\pi N e^2}{2 m_e V} \tag{11}
-$$
-in cui $m_e$ è la massa degli elettroni liberi e $N$ è il numero totale di elettroni sommato su tutte le bande occupate (parzialmente o completamente). Le leghe di bismuto-antimonio sono materiali molto interessanti che presentano una fase isolante topologica per determinate composizioni. Il bismuto puro è un semimetalo, per il quale le principali caratteristiche della struttura elettronica sono illustrate nella figura 1 (un'ulteriore fascia di portatori di buchi pesanti è esclusa per semplicità). La banda di conduzione di questi materiali è caratterizzata da un grande valore della massa effettiva inversa $1/m_c = \partial^2\varepsilon_c(q)/\partial q^2|_{q=0}$, in altre parole $m_c < m_e$. Poiché solo un piccolo numero di stati $q$ sono occupati, tutti $q \simeq 0$, il peso spettrale della modalità di energia zero soddisfa
-$$
-\int_0^\infty \operatorname{Re}\sigma_c(\omega)\,d\omega = \frac{\pi N_c e^2}{2 m_c V} \tag{12}
-$$
-dove $N_c$ è il numero di elettroni nella banda di conduzione.
+**IV, Contesto:** Tuttavia, poiché gli elettroni possono essere eccitati termicamente da una banda all'altra, la restrizione a una singola banda non è giustificata a temperatura finita. Infatti, la seguente regola di somma per la conduttività totale ($\sigma = \sigma_c + \sigma_b$) vale per qualsiasi temperatura $$ \int_0^\infty \operatorname{Re}\sigma(\omega)\,d\omega = \frac{\pi N e^2}{2 m_e V} \tag{11} $$, dove $m_e$ è la massa dell'elettrone libero e $N$ è il numero totale di elettroni sommato su tutte le bande (parzialmente o completamente) occupate. Le leghe di bismuto e antimonio sono materiali molto interessanti che presentano una fase isolante topologica per alcune composizioni. Il bismuto puro è un semimetallo, per il quale le caratteristiche principali della struttura elettronica sono mostrate nella Figura 1 (per semplicità, si trascura un'ulteriore banda di portatori di lacune pesanti). La banda di conduzione di questi materiali è caratterizzata da un valore elevato dell'inverso della massa efficace $1/m_c = \partial^2\varepsilon_c(q)/\partial q^2|_{q=0}$, in altre parole $m_c < m_e$. Poiché sono occupati solo pochi stati $q$, tutti con $q \simeq 0$, il peso spettrale della modalità a energia zero soddisfa $$ \int_0^\infty \operatorname{Re}\sigma_c(\omega)\,d\omega = \frac{\pi N_c e^2}{2 m_c V} \tag{12} $$, dove $N_c$ è il numero di elettroni nella banda di conduzione.
 
-**Questa IV:** Dato che $m_c < m_e$, la natura consentirebbe una situazione in cui la banda di conduttività (rossa nella Figura 1) sarebbe l'unica banda occupata (parzialmente o completamente), implicando che la banda blu sarebbe assente dalla Figura 1? Spiegate il perché o il perché no.
+**Domanda IV:** Dato $m_c < m_e$, la natura consentirebbe una situazione in cui la banda di conduzione (rossa nella Figura 1) sarebbe l'unica banda occupata (parzialmente o totalmente), il che implicherebbe che la banda blu non sarebbe presente nella Figura 1? Spiega perché sì o perché no.
 
 ![[PLANCKS_2017_p5_f1.png]]
-Figura 2: Sinistra: cristallo unico di bismuto. Pannello medio: Schema delle due bande vicine all'energia Fermi che sono le più rilevanti per lo spettro ottico mostrato nel pannello destro: la banda di conduzione (rosso) attraversa l'energia Fermi $E_F$. Una banda completamente occupata (blu) ha il suo massimo di circa $0.02\ \mathrm{eV}$ inferiore a $E_F$. Pannello a destra: conduttività ottica del bismuto. Si noti la presenza della modalità di frequenza zero, $\sigma_c(\omega)$, sotto $\hbar\omega \sim 0.02\ \mathrm{eV}$ per $T = 20\ \mathrm{K}$ (scensione ad energia superiore per temperature più elevate). L'aumento della conductività superiore a $0.02\ \mathrm{eV}$ corrisponde a $\sigma_b(\omega)$ e è dovuto a transizioni ottiche tra le due bande indicate nel pannello centrale.*
+*Figura 2: A sinistra: singolo cristallo di bismuto. Pannello centrale: schema delle due bande vicine all'energia di Fermi che sono le più rilevanti per lo spettro ottico mostrato nel pannello di destra: la banda di conduzione (rossa) interseca l'energia di Fermi $E_F$. Una banda completamente occupata (blu) ha il proprio massimo a circa $0.02\ \mathrm{eV}$ al di sotto di $E_F$. Pannello di destra: conduttività ottica del bismuto. Si noti la presenza della modalità a frequenza zero, $\sigma_c(\omega)$, al di sotto di $\hbar\omega \sim 0.02\ \mathrm{eV}$ per $T = 20\ \mathrm{K}$ (che si sposta verso energie più alte all'aumentare della temperatura). L'aumento della conduttività al di sopra di $0.02\ \mathrm{eV}$ corrisponde a $\sigma_b(\omega)$ ed è dovuto a transizioni ottiche tra le due bande indicate nel pannello centrale.*
 
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1QHsDQYUXgSqQ89h8-V5js1ViVneLxfGh/view)
 **Topic:** [[Modern-Quantum Physics]], [[Electromagnetism]]
@@ -576,7 +512,7 @@ Figura 2: Sinistra: cristallo unico di bismuto. Pannello medio: Schema delle due
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="PLANCKS 2017 — Graz — Quesito 6" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/special-relativity,argomento/fisica-moderna,difficolta/5,multidisciplina/mono,object/rope-string"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="PLANCKS 2017 — Graz — Quesito 6" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/special-relativity,argomento/fisica-moderna,difficolta/5,multidisciplina/mono,object/rope-string,topic/mathematics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -606,40 +542,40 @@ Marty, the driver in the first (front) locomotive is instructed to ignite his se
 **Topic:** [[Special Relativity]], [[Mathematics]]
 **Metodi:** [[Lorentz Transformation (metodo)|Lorentz Transformation]], [[Relativistic Energy-Momentum (metodo)|Relativistic Energy-Momentum]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Due locomotive ad acceleratore collegate da un telefono a contenitore** *(Anton Rebhan, TU Vienna) *
+**Due locomotive in accelerazione collegate da un telefono di latta** *(Anton Rebhan, TU Vienna)*
 
-Su una lunga ferrovia retta, due locomotive stanno per iniziare a muoversi nella stessa direzione a velocità relativistiche accendendo una serie di combustibili ad alta potenza (Presto Logs aka Superzündis) [^1], ognuna delle quali aumenterà istantaneamente la loro velocità della stessa quantità $\Delta v = \tfrac{3}{5}c = 0.6c$ rispetto al loro quadro inerziale attuale. Le due locomotive sono separate da uno spazio chiaro di $9\ \mathrm{m} = 30$ nanosecondi di luce (lns) su cui è speso un filo di gomma, collegando le due estremità di un telefono in latta, che funziona solo quando il filo di gomma è stato allungato alla sua lunghezza massima di $30\ \mathrm{lns}$, ma il filo si romperà se tenuto allungato qualsiasi quantità oltre che dopo la fase di accelerazione.
+Su una ferrovia rettilinea molto lunga, due locomotive stanno per mettersi in movimento nella stessa direzione a velocità relativistiche, accendendo una serie di combustibili ad alta potenza (Presto Logs, noti anche come Superzündis)[^1]; ciascuno di questi aumenterà istantaneamente la loro velocità di un identico valore $\Delta v = \tfrac{3}{5}c = 0.6c$ rispetto al loro attuale sistema di riferimento inerziale. Le due locomotive sono separate da uno spazio libero di $9\ \mathrm{m} = 30$ nanosecondi luce (lns), lungo il quale è tesa una cordicella di gomma che collega le due estremità di un telefono a lattina: il telefono funziona solo quando la cordicella di gomma è stata tesa fino alla sua lunghezza massima di $30\ \mathrm{lns}$, ma la cordicella si spezzerebbe se, dopo la fase di accelerazione, venisse mantenuta tesa anche solo di un po' oltre tale lunghezza.[^2]
 
-I conducenti del treno (Doc e Marty) sono dotati di orologi perfettamente precisi e sincronizzati. Incendieranno i loro registri presto secondo la tabella di tempo che gli è stata data. L'obiettivo è che raggiungano più di $95\%$ di $c$ e che il filo tra loro non si rompa e sia in funzione di una comunicazione in scatola di latta (con la quale i conducenti possono confrontare le loro letture di orologio quando si muovono pacificamente alla loro velocità finale).
+I macchinisti (Doc e Marty) sono dotati di orologi perfettamente precisi e sincronizzati. Accenderanno i loro ceppi presto secondo l'orario che è stato loro fornito. L'obiettivo è che raggiungano più di $95\%$ di $c$ e che il filo tra loro non si spezzi e resti in posizione per una comunicazione a lattina (tramite la quale i macchinisti potranno confrontare le letture dei loro orologi mentre si muovono pacificamente alla loro velocità finale).
 
-È chiaro (almeno per Doc) che non possono accendere i loro registri presto nello stesso momento di quelli dei rispettivi orologi. Spiegami il motivo!
+È chiaro (almeno per Doc) che non possono semplicemente dare fuoco ai loro ceppi presto esattamente nello stesso istante indicato dai rispettivi orologi. Spiega perché!
 
-Marty, il conducente della prima locomotiva (front) viene istruito a accendere il suo set di registri presto ogni $10$ secondi dopo $12{:}00$ sul suo orologio. - Esercizio fisico
+A Marty, il macchinista della prima locomotiva (quella anteriore), viene ordinato di accendere il suo set di ceppi presto ogni $10$ secondi dopo $12{:}00$ sul suo orologio. Calcola
 
-- quante ore di presto ogni conducente di treno ha bisogno di almeno,
+(a) quanti log Presto occorrono in via minima a ciascun macchinista,
 
-b) esattamente quando i tronchi della seconda locomotiva (arrivo) devono essere accesi da Doc,
+(b) esattamente quando i ceppi nella seconda locomotiva (quella posteriore) devono essere accesi da Doc,
 
-(c) quale è la differenza di tempo che Doc e Marty trovano quando confrontano i loro orologi con il telefono a telaio (supponendo che conoscano esattamente la velocità del suono nel cavo telefonica in modo da poter sottrarre con precisione gli ovvi ritardi nella loro comunicazione).
+(c) Qual è la differenza di tempo che Doc e Marty riscontrano quando confrontano i loro orologi tramite il telefono a lattina (supponendo che conoscano esattamente la velocità del suono nel loro cavo telefonico, così da poter sottrarre con precisione i ritardi evidenti nella loro comunicazione)?
 
-[^1]: *Ritorno al futuro Parte III*
+[^1]: *Ritorno al futuro - Parte III*
 
-[^2]: cioè, ignorare lo stress delle onde d'urto causate dall'accelerazione improvvisa delle estremità del filo di gomma (simplesemente supporre che non si slacci e che sia anche robusto sotto qualsiasi deformazione locale transitoria che può verificarsi quando viene spinto o tirato da una estremità fino a quando tutto si stabilisce in un nuovo quadro inerziale). Inoltre, trascurate le dimensioni delle locomotive e considerateli puntibili.
+[^2]: Cioè, si trascuri lo sforzo dovuto alle onde d'urto causate dall'accelerazione improvvisa delle estremità del filo di gomma (si assuma semplicemente che il filo non si allenti mai e che sia anche robusto di fronte a qualsiasi deformazione locale transitoria che possa verificarsi quando il filo viene spinto o tirato da un'estremità, finché tutto non si sia assestato in un nuovo sistema di riferimento inerziale). Si trascuri inoltre le dimensioni delle locomotive e si considerino come punti materiali.
 
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1QHsDQYUXgSqQ89h8-V5js1ViVneLxfGh/view)
 **Topic:** [[Special Relativity]], [[Mathematics]]
 **Metodi:** [[Lorentz Transformation (metodo)|Lorentz Transformation]], [[Relativistic Energy-Momentum (metodo)|Relativistic Energy-Momentum]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="PLANCKS 2017 — Graz — Quesito 7" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/thermodynamics,argomento/termodinamica,difficolta/5,multidisciplina/mono,object/gas,object/heat-engine"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="PLANCKS 2017 — Graz — Quesito 7" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/thermodynamics,argomento/termodinamica,difficolta/5,multidisciplina/mono,object/gas,object/heat-engine,topic/kinetic-theory"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -682,33 +618,30 @@ In the following points, calculate with the non-reduced quantities:
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Cicco di carnot con gas van-der-Waals** *(Robert Enzinger, TU Graz)*
+**Ciclo di Carnot con gas di van der Waals** *(Robert Enzinger, TU Graz)*
 
-Si tratta di un ciclo di Carnot (ciclo termodinamico adiabatico-isotermale) con gas van-der-Waals (vdW) come mezzo di lavoro.
+Stiamo considerando un ciclo di Carnot (ciclo termodinamico adiabatico-isotermo) con un gas di van der Waals (vdW) come fluido di lavoro.
 
-Al punto di partenza (1), il gas ha una temperatura ridotta di $T^r_1 = 1.5$, il suo volume ridotto (specifico) è $v^r_1 = 1$. Nel primo passo il gas viene esteso (isotermicamente) al doppio del suo volume di partenza, con il punto finale del successivo passo adiabatico sulla linea isotermica critica. La capacità termico specifica (a volume costante) è data da $\tfrac{C_V}{n} = 3R$, quindi $c_V = 3$.
+Nel punto iniziale (1), il gas ha una temperatura ridotta di $T^r_1 = 1.5$ e il suo volume (specifico) ridotto è $v^r_1 = 1$. Nel primo passaggio, il gas viene espanso (isotermicamente) fino a raggiungere il doppio del suo volume iniziale, e l'estremità finale del successivo passaggio adiabatico si trova sulla linea isotermica critica. Il calore specifico (a volume costante) è dato da $\tfrac{C_V}{n} = 3R$, quindi $c_V = 3$.
 
-*Signore:* L'equazione vdW del gas è data da $\left(p + \dfrac{a}{v^2}\right)(v - b) = RT$, dove $a$ dà l'attrazione media tra le particelle e $b$ è il volume di una mole di particelle. È caratterizzato dal punto critico con le coordinate $(p_k, v_k, T_k)$, dove $T_k = \dfrac{8a}{27Rb}$, $p_k = \dfrac{a}{27b^2}$ e $v_k = 3b$. I quantitativi ridotti sono indicati con $T^r = \dfrac{T}{T_k}$, $p^r = \dfrac{p}{p_k}$ e $v^r = \dfrac{v}{v_k}$.
+*Suggerimento:* L'equazione dei gas di van der Waals è data da $\left(p + \dfrac{a}{v^2}\right)(v - b) = RT$, dove $a$ rappresenta l'attrazione media tra le particelle e $b$ è il volume di una mole di particelle. Essa è caratterizzata dal punto critico con coordinate $(p_k, v_k, T_k)$, dove $T_k = \dfrac{8a}{27Rb}$, $p_k = \dfrac{a}{27b^2}$ e $v_k = 3b$. Le grandezze ridotte sono date da $T^r = \dfrac{T}{T_k}$, $p^r = \dfrac{p}{p_k}$ e $v^r = \dfrac{v}{v_k}$.
 
-a) Per un processo adiabatico con gas vdW, la seguente relazione tra temperatura $T$ e volume specifico $v$ è:
-$$
-T^{c_v}(v - b) = \text{const} \tag{1}
-$$
-Esprimere questa equazione e l'equazione vdW solo come funzione delle quantità ridotte.
+(a) Per un processo adiabatico con un gas vdW, vale la seguente relazione tra la temperatura $T$ e il volume specifico $v$:
+$$ T^{c_v}(v - b) = \text{const} \tag{1} $$ Esprimi questa equazione e l'equazione di van der Waals solo in funzione delle quantità ridotte.
 
-b) Calcolare esplicitamente le quantità ridotte in ogni punto del ciclo.
+(b) Calcolare esplicitamente le grandezze ridotte in ogni punto del ciclo.
 
-c) Sniciare qualitativamente il processo nel diagramma $pv$ di seguito. Il punto critico $k$ sulla linea isotermica critica $T_k$ è già tracciato insieme ad altre linee isotermiche.
+(c) Traccia qualitativamente il processo nel diagramma $pv$ sottostante. Il punto critico $k$ sulla linea isoterma critica $T_k$, insieme ad altre linee isoterme, è già stato riportato.
 
 ![[PLANCKS_2017_p6_f1.png]]
-*Il diagramma $pv$: punto critico $k$ sulla linea isotermica critica $T_k$, con altre linee isotermiche tracciate.*
+*Il diagramma $pv$: punto critico $k$ sull'isoterma critica $T_k$, con altre isoterme tracciate.*
 
-I seguenti punti sono calcolati con i quantitativi non ridotti:
+Nei punti seguenti, calcolate utilizzando le grandezze non ridotte:
 
-d) Derivare le formule per i quantitativi di calore specifici scambiati per ogni fase.
-*Signore:* Il differenziale per l'energia interna (specifica) del gas vdW è dato da $du = c_V R\,T + \dfrac{a}{v^2}\,dv$. Utilizzare la prima legge della termodinamica.
+(d) Deriva le formule per le quantità di calore specifico scambiate in ciascun passo.
+*Suggerimento:* Il differenziale dell'energia interna (specifica) per il gas vdW è dato da $du = c_V R\,T + \dfrac{a}{v^2}\,dv$. Utilizzare la prima legge della termodinamica.
 
-e) Indicare una formula per l'efficienza del ciclo termodinamico solo in funzione del volume specifico $v_i$ e delle temperature $T_i$ dei punti angolari. Mostrare che questa efficienza è la stessa di un ciclo Carnot che lavora con il gas ideale tra la stessa differenza di temperatura.
+(e) Fornire una formula per l'efficienza del ciclo termodinamico in funzione esclusivamente dei volumi specifici $v_i$ e delle temperature $T_i$ dei punti angolari. Dimostrare che tale efficienza è uguale all'efficienza di un ciclo di Carnot che utilizza il gas ideale tra la stessa differenza di temperatura.
 
 **Fonte:** [Testo (PDF) — p.15](https://drive.google.com/file/d/1QHsDQYUXgSqQ89h8-V5js1ViVneLxfGh/view)
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
@@ -718,7 +651,7 @@ e) Indicare una formula per l'efficienza del ciclo termodinamico solo in funzion
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="PLANCKS 2017 — Graz — Quesito 8" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="PLANCKS 2017 — Graz — Quesito 8" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,topic/mathematics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -779,51 +712,42 @@ As in Part A, determine the points (a)–(e) for the Trihex Tiling.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Geometria dei cristalli** *(Roland Resel, TU Graz) *
+**Geometria dei cristalli** *(Roland Resel, TU Graz)*
 
-### 8.1 Parte A  Cairo Tiling
+### 8.1 Parte A — Piastrellatura del Cairo
 
-Per il Cairo, un piano bidimensionale è pieno di pentagoni. La geometria di un singolo pentagono è costituita da quattro lunghezze laterali identiche (colore blu) e da una lunghezze laterali diverse (colore rosso) e da angoli di $90^\circ$ e $120^\circ$ (vedi figura 1. 1).
+Per il pavimentamento del Cairo, un piano bidimensionale viene riempito interamente da pentagoni. La geometria di un singolo pentagono è costituita da quattro lati di uguale lunghezza (colore blu) e da un lato di lunghezza diversa (colore rosso), nonché da angoli di $90^\circ$ e $120^\circ$ (vedi Fig. 1).
 
-- Determinazione della rete 2D Bravais della piastra del Cairo.
+(a) Determina la reticolazione di Bravais bidimensionale del pavimentamento di Cairo.
 
-b) Disegnare i vettori delle celle unità $\mathbf{a}$ e $\mathbf{b}$ e l'angolo chiuso $\gamma$.
+(b) Disegna i vettori della cella unitaria $\mathbf{a}$ e $\mathbf{b}$ e l'angolo compreso $\gamma$.
 
-c) Fornisce una derivazione (o un argomento) per l'angolo $\gamma$.
+(c) Fornisci una derivazione (o un argomento) per l'angolo dato $\gamma$.
 
-d) Quante piastrelle si trovano in una cella?
+(d) Quante piastrelle sono comprese in una cella unitaria?
 
-e) Determinare il gruppo di carta da parati bidimensionale del tessuto del Cairo. Tutti i possibili gruppi di carta da parati sono indicati in Figura 1. 2.
+(e) Determina il gruppo di pittura a parete bidimensionale del pavimento del Cairo. Tutti i possibili gruppi di pittura a parete sono riportati nella Fig. 2.
 
-Una rete di Bravais è un'insieme infinita di punti discreti generati da un insieme di vettori di traduzione discreti che sono multipli dei vettori di cellula unità $\mathbf{a}$ e $\mathbf{b}$. La tessitura deve essere riprodotta assegnando un insieme di tessere a ciascun punto della rete di Bravais.
+Una rete di Bravais è un insieme infinito di punti discreti generati da un insieme di vettori di traslazione discreti che sono multipli dei vettori della cella unitaria $\mathbf{a}$ e $\mathbf{b}$. Il rivestimento deve essere riprodotto assegnando un insieme di tessere a ciascun punto della rete di Bravais.
 
-Le cinque reti Bravais 2D esistenti:
-- cubic: $a = b$, $\gamma = 90^\circ$
-- esagonale: $a = b$, $\gamma = 120^\circ$
-- rettangolare: $a \neq b$, $\gamma = 90^\circ$
-- centro rettangolare: $a \neq b$, $\gamma = 90^\circ$ e due punti di reticolare per cellula unità
-- obliqua: $a \neq b$, $\gamma \neq 90^\circ$
+Le cinque reti di Bravais bidimensionali esistenti: - cubica: $a = b$, $\gamma = 90^\circ$ - esagonale: $a = b$, $\gamma = 120^\circ$ - rettangolare: $a \neq b$, $\gamma = 90^\circ$ - rettangolare centrata: $a \neq b$, $\gamma = 90^\circ$ e due punti di reticolo per cella elementare - obliqua: $a \neq b$, $\gamma \neq 90^\circ$
 
-Regole di priorità per la determinazione delle reti 2D Bravais:
-i. Sistemi di controllo di controllo di controllo
-ii. Piu' piccola superficie di cellula
-iii. Le costanti più piccole della rete $a$ e $b$
-iv. $a < b$, $\gamma \geq 90^\circ$
+Regole di priorità per determinare le reticolari di Bravais 2D: i. Simmetria massima (cubico > esagonale > rettangolare > obliquo) ii. Area della cella elementare minima iii. Costanti del reticolo $a$ e $b$ minime iv. $a < b$, $\gamma \geq 90^\circ$
 
 ![[PLANCKS_2017_p8_f1.png]]
-*Figura 1: Tiling del Cairo.*
+*Figura 1: Piastrellatura del Cairo.*
 
 ![[PLANCKS_2017_p8_f2.png]]
-Figura 2: I 17 possibili gruppi di carta da parati. P ... Rete primitiva; C ... Rete centralizzata.*
+*Figura 2: I 17 possibili gruppi delle carte da parati. P ... Rete primitiva; C ... Rete centrata.*
 
-### 8.2 Parte B  Tiling Trihex
+### 8.2 Parte B — Tassellazione Triesagonale
 
-Per il triangolo/esagono (TriHex) un piano bidimensionale è completamente riempito da due tipi diversi di piastrelle: un tipo di piastrella è un triangolo regolare e il secondo tipo di piastrella è un esagono. Sono coinvolti due lunghezze laterali diverse: blu e rosso con un rapporto di lunghezza rispettivamente di $3{:}2$. L'arredamento delle piastrelle è indicato in Fig. 3.
+Per il rivestimento con triangoli ed esagoni (TriHex), un piano bidimensionale viene riempito interamente da due tipi diversi di tasselli: un tipo di tassello è un triangolo equilatero, mentre il secondo tipo di tassello è un esagono. Sono coinvolte due lunghezze dei lati diverse: blu e rosse, con un rapporto di lunghezza pari a $3{:}2$, rispettivamente. La disposizione dei tasselli è illustrata nella Fig. 3.
 
-Come nella parte A, determinare i punti (a) (e) per il Tiling Trihex.
+Come nella Parte A, determina i punti (a)–(e) per il rivestimento triesagonale.
 
 ![[PLANCKS_2017_p8_f3.png]]
-*Figura 3: Tiling TriHex.*
+*Figura 3: Rivestimento TriHex.*
 
 **Fonte:** [Testo (PDF) — p.17](https://drive.google.com/file/d/1QHsDQYUXgSqQ89h8-V5js1ViVneLxfGh/view)
 **Topic:** [[Modern-Quantum Physics]], [[Mathematics]]
@@ -833,7 +757,7 @@ Come nella parte A, determinare i punti (a) (e) per il Tiling Trihex.
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="PLANCKS 2017 — Graz — Quesito 9" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/mono"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="PLANCKS 2017 — Graz — Quesito 9" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/mono,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -919,76 +843,44 @@ and the expectation value is evaluated with respect to the ground state of $H + 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Spin Qubits** *(Enrico Arrigoni, TU Graz) *
+**Qubit di spin** *(Enrico Arrigoni, TU Graz)*
 
-*Signore: Questo problema non deve essere affrontato con la forza brutale. È molto utile tenere conto dell'invarianza di rotazione dello spin.*
+*Suggerimento: questo problema non dovrebbe essere affrontato con la forza bruta. È molto utile tenere conto dell'invarianza rotazionale dello spin.*
 
-In particolare, quando si combinano due sistemi descritti dai momenti angolari $\vec{J}_1$ e $\vec{J}_2$, si può scegliere una base di vettori propri di $\vec{J}^2$ e $J_z$, dove $\vec{J} = \vec{J}_1 + \vec{J}_2$ è l'operatore di momento angolare totale. Pensate anche a come $\vec{J}^2$ sia correlato al prodotto scalare $\vec{J}_1 \cdot \vec{J}_2$.
+In particolare, quando si combinano due sistemi descritti da momenti angolari $\vec{J}_1$ e $\vec{J}_2$, allora si può scegliere una base di autovettori di $\vec{J}^2$ e $J_z$, dove $\vec{J} = \vec{J}_1 + \vec{J}_2$ è l'operatore del momento angolare totale. Si pensi inoltre a come $\vec{J}^2$ sia correlato al prodotto scalare $\vec{J}_1 \cdot \vec{J}_2$.
 
 ![[PLANCKS_2017_p9_f1.png]]
-*Figura 1: Impostazione costituita da quattro particelle spin-$\tfrac{1}{2}$.*
+*Figura 1: Configurazione costituita da quattro particelle con spin-$\tfrac{1}{2}$.*
 
-Considera una configurazione di qubit composta da quattro particelle spin-$\tfrac{1}{2}$ in un'arrangimento quadrato (vedi figura. 1). Lavoriamo in unità con $\hbar = 1$.
+Si consideri una configurazione di qubit costituita da quattro particelle con spin-$\tfrac{1}{2}$ disposte a formare un quadrato (vedi Fig. 1). Si opera in unità con $\hbar = 1$.
 
-L'amiltoniano del sistema è:
-$$
-H = \frac{1}{2}\sum_{i \neq j} J_{ij}\,\vec{S}_i \cdot \vec{S}_j \tag{1}
-$$
-dove
-$$
-\vec{S}_j = \left( S^x_j, S^y_j, S^z_j \right) \tag{2}
-$$
-indica le tre componenti dell'operatore di spin meccanico quantistico[^3] della particella $j$ ($j = 1,2,3,4$), e il punto "$\cdot$" indica il prodotto scalare su questi componenti. Le costanti di accoppiamento $J_{ij}$ possono avere i valori $J_A$ o $J_B$ a seconda della figura.
+L'hamiltoniana del sistema è: $$ H = \frac{1}{2}\sum_{i \neq j} J_{ij}\,\vec{S}_i \cdot \vec{S}_j \tag{1} $$, dove $$ \vec{S}_j = \left( S^x_j, S^y_j, S^z_j \right) \tag{2} $$ denota le tre componenti dell'operatore di spin della meccanica quantistica[^3] della particella $j$ ($j = 1,2,3,4$), e il punto "$\cdot$" denota il prodotto scalare su queste componenti. Le costanti di accoppiamento $J_{ij}$ possono assumere i valori $J_A$ o $J_B$ secondo la figura.
 
-Considerate in primo luogo il caso $J_A < 0$, $J_B < 0$:
+Si consideri per prima cosa il caso $J_A < 0$, $J_B < 0$:
 
-- Determinare l'energia e la degenerazione dello stato di base di Hamiltonian a partire da (1).
+(i) Determina l'energia e la degenerazione dello stato fondamentale dell'hamiltoniana di (1).
 
-Il sistema è preparato a $t = 0$ in uno stato composto da tutte le rotazioni orientate nella direzione $x$. Allo stesso tempo un campo magnetico, descritto dall'Hamiltoniano
-$$
-H_B = -B\sum_{i=1}^{4} S^z_i \tag{3}
-$$
-viene applicato nella direzione $z$.
+Il sistema è preparato a $t = 0$ in uno stato in cui tutti gli spin sono orientati nella direzione $x$. Contemporaneamente, viene applicato un campo magnetico, descritto dall'hamiltoniana $$ H_B = -B\sum_{i=1}^{4} S^z_i \tag{3} $$, nella direzione $z$.
 
-(ii) Quanto tempo ci vuole per il sistema di tornare allo stato con tutti i giri orientati nella direzione $x$?
+(ii) Quanto tempo ci vuole perché il sistema torni allo stato in cui tutti gli spin sono orientati nella direzione $x$?
 
-- Determinare la dipendenza temporale della magnetizzazione $M^x$ nella direzione $x$, quando
-$$
-M^\alpha \equiv \langle S^\alpha_{\text{tot}} \rangle, \qquad S^\alpha_{\text{tot}} \equiv \sum_{i=1}^{4} S^\alpha_i, \qquad \alpha = x, y, z. \tag{4}
-$$
-e il valore di attesa $\langle \cdots \rangle$ viene preso per quanto riguarda lo stato di dipendenza temporale sopra indicato.
+(iii) Determinare la dipendenza dal tempo della magnetizzazione $M^x$ nella direzione $x$, dove $$ M^\alpha \equiv \langle S^\alpha_{\text{tot}} \rangle, \qquad S^\alpha_{\text{tot}} \equiv \sum_{i=1}^{4} S^\alpha_i, \qquad \alpha = x, y, z. \tag{4} $$ e il valore atteso $\langle \cdots \rangle$ sono presi rispetto allo stato dipendente dal tempo sopra menzionato.
 
-Torniamo ora all'Hamiltoniano da (1) (senza campo magnetico (Eq. (3))):
+Ora torniamo all'hamiltoniana di (1) (senza campo magnetico (Eq. (3))):
 
-(iv) Per il caso $J_A = J_B$, determinare tutti i valori propri di $H$ e le loro degenerazioni.
+(iv) Nel caso $J_A = J_B$, determinare tutti gli autovalori di $H$ nonché le loro degenerazioni.
 
-(v) Considerate ora il caso $\Delta J \equiv J_B - J_A \neq 0$, ma $\Delta J$ abbastanza piccolo[^4]. Determina di nuovo tutti i valori propri di Eq. (1) nonché le loro degenerazioni.
+(v) Si consideri ora il caso $\Delta J \equiv J_B - J_A \neq 0$, ma $\Delta J$ sufficientemente piccolo[^4]. Si determinino di nuovo tutti gli autovalori dell'Eq. (1), nonché le loro degenerazioni.
 
-Da ora in poi consideriamo i casi $J_A > 0$, $J_B > 0$ e $\Delta J \neq 0$:
+D'ora in poi consideriamo il caso $J_A > 0$, $J_B > 0$ e $\Delta J \neq 0$:
 
-(vi) Riguardo l'azione di un campo magnetico (3). Determinare la sensibilità magnetica
-$$
-\chi \equiv \left.\frac{dM^z}{dB}\right|_{B=0} \tag{5}
-$$
-in cui il valore di attesa in Eq. (4) viene effettuata per lo stato di base di $H + H_B$.
+(vi) Si consideri di nuovo l'azione di un campo magnetico, (3). Si determini la suscettività magnetica $$ \chi \equiv \left.\frac{dM^z}{dB}\right|_{B=0} \tag{5} $$, dove il valore di aspettazione nell'Eq. (4) viene calcolato rispetto allo stato fondamentale di $H + H_B$.
 
-(vii) Considerate ora $\Delta J > 0$ e un campo magnetico applicato solo alla prima spina, descritto dal Hamiltonian
-$$
-H_{\text{loc}} = -b\,S^z_1. \tag{6}
-$$
-Determina la sensibilità locale
-$$
-\chi_{\text{loc}} \equiv \left.\frac{dm^z}{db}\right|_{b=0} \tag{7}
-$$
-dove
-$$
-m^z \equiv \langle S^z_1 \rangle \tag{8}
-$$
-e il valore di attesa viene valutato rispetto allo stato di base di $H + H_{\text{loc}}$ (nessun $H_B$!).
+(vii) Si consideri ora $\Delta J > 0$ e un campo magnetico applicato solo al primo spin, descritto dall'hamiltoniana $$ H_{\text{loc}} = -b\,S^z_1. \tag{6} $$. Si determini la suscettività locale $$ \chi_{\text{loc}} \equiv \left.\frac{dm^z}{db}\right|_{b=0} \tag{7} $$, dove $$ m^z \equiv \langle S^z_1 \rangle \tag{8} $$ e il valore di aspettazione si valuta rispetto allo stato fondamentale di $H + H_{\text{loc}}$ (nessun $H_B$!).
 
-[^3]: omettiamo il $\hat{}$ per indicare gli operatori.
+[^3]: Omettiamo il $\hat{}$ per indicare gli operatori.
 
-[^4]: Consideriamo sempre $\Delta J$ abbastanza piccolo da non avere niente incroci di livello né degenerazioni accidentali.
+[^4]: Consideriamo sempre $\Delta J$ sufficientemente piccolo affinché non vi siano né incroci di livelli né degenerazioni accidentali.
 
 **Fonte:** [Testo (PDF) — p.20](https://drive.google.com/file/d/1QHsDQYUXgSqQ89h8-V5js1ViVneLxfGh/view)
 **Topic:** [[Modern-Quantum Physics]], [[Magnetism]]
@@ -998,7 +890,7 @@ e il valore di attesa viene valutato rispetto allo stato di base di $H + H_{\tex
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="PLANCKS 2017 — Graz — Quesito 10" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/wave-optics,argomento/ottica,difficolta/5,multidisciplina/multi,object/slit,object/screen,object/electron"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="PLANCKS 2017 — Graz — Quesito 10" data-tags="kg/prova,paese/International,comp/PLANCKS,topic/wave-optics,argomento/ottica,difficolta/5,multidisciplina/multi,object/slit,object/screen,object/electron,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1042,34 +934,32 @@ $$\hbar = \frac{h}{2\pi} = 1.0546 \cdot 10^{-34}\,\mathrm{Js};\quad e = 1.6022 \
 
 <div class="qlang-split" data-lang="it"></div>
 
-"Merci per il nostro lavoro"
+**Omaggio a Joseph Ritter von Fraunhofer** *(Markus Koch & Andreas Hauser, TU Graz)*
 
-### 10.1 Parte A  Fraunhofer diffrazione  La singola fessura
+### 10.1 Parte A — Diffrazione di Fraunhofer — La fenditura singola
 
-a) Calcolare la distribuzione del campo elettrico $E(\Theta)$ e l'intensità (irradianza) $I(\Theta)$ dietro una singola fessura in funzione dell'angolo $\Theta$ nel limite Fraunhofer ($R \gg D$), secondo la figura. 1. La larghezza della fessura è $D$ (direzione $y$) e si presume che la fessura sia indefinitamente lunga (direzione $z$).
-*Suggetta: * Utilizzare l'espansione $r(y) = R - y\sin(\Theta)$.
+(a) Calcolare la distribuzione del campo elettrico $E(\Theta)$ nonché l'intensità (irradianza) $I(\Theta)$ dietro una singola fenditura in funzione dell'angolo $\Theta$ nel limite di Fraunhofer ($R \gg D$), secondo la Fig. 1. L'ampiezza della fenditura è $D$ (direzione $y$) e si assume che la fenditura sia di lunghezza indefinita (direzione $z$).
+*Suggerimento:* Usa l'espansione $r(y) = R - y\sin(\Theta)$.
 
 ![[PLANCKS_2017_p10_f1.png]]
-*Figura 1: La singola fessura.*
+*Figura 1: La fenditura singola.*
 
-b) Sfoglio della distribuzione dell'intensità.
+(b) Disegna lo schema della distribuzione dell'intensità.
 
-### 10.2 Parte B  Fraunhofer linee D1 e D2  Il doppio di sodio
+### 10.2 Parte B — Linee di Fraunhofer D1 e D2 — Il doppietto del sodio
 
-Le linee Fraunhofer D1 e D2 appaiono come caratteristiche scure (linee di assorbimento) nello spettro solare (Fig. 2). La linea D1, che è più elevata in energia, si trova a $589.0\ \mathrm{nm}$.
+Le righe di Fraunhofer D1 e D2 appaiono come caratteristiche scure (righe di assorbimento) nello spettro del Sole (Fig. 2). La riga D1, che ha un'energia maggiore, si trova a $589.0\ \mathrm{nm}$.
 
 ![[PLANCKS_2017_p10_f2.png]]
-*Figura 2: Spettro solare.*
+*Figura 2: Spettro del Sole.*
 
-La derivazione semiclassica del congiuntura spin-orbita negli atomi si basa su una trasformazione delle coordinate nel cornice di riposo dell'elettrone di valenza. In questa immagine, un ione in orbita (unicargiato) crea un campo $B = -(v \times E)/c^2$ sentito dall'elettrone di valenza. In questo campo $B$, il momento magnetico $\mu$ dell'elettrone, accoppiato allo spin $s$ dell'elettrone attraverso $\mu = \dfrac{g_s \cdot \mu_b \cdot s}{\hbar}$, dà luogo a un contributo energetico $E_{so} = -\mu \cdot B$, noto come energia di interazione spin-orbita. Qui è necessario aggiungere un fattore $0.5$ a causa dell'ipotesi erronea di un movimento lineare dell'elettrone nella trasformazione (Thomas-Factor).
+La derivazione semiclassica dell'accoppiamento spin-orbita negli atomi si basa su una trasformazione di coordinate nel sistema di riferimento a riposo dell'elettrone di valenza. In questa descrizione, uno ione in orbita (con carica unitaria positiva) genera un campo $B = -(v \times E)/c^2$ avvertito dall'elettrone di valenza. In questo campo $B$, il momento magnetico $\mu$ dell'elettrone, accoppiato allo spin dell'elettrone $s$ tramite $\mu = \dfrac{g_s \cdot \mu_b \cdot s}{\hbar}$, dà origine a un contributo energetico $E_{so} = -\mu \cdot B$, noto come energia dell'interazione spin-orbita. Qui è necessario aggiungere un fattore $0.5$ a causa dell'ipotesi errata di un moto lineare dell'elettrone nella trasformazione (fattore di Thomas).
 
-Quantità importanti:
-$$\mu_b = \frac{e\hbar}{2m};\quad g_s = 2;\quad m_e = 9.10939 \cdot 10^{-31}\,\mathrm{kg};\quad \epsilon_0 = 8.85 \cdot 10^{-12}\ \left[\tfrac{\mathrm{F}}{\mathrm{m}}\right];$$
-$$\hbar = \frac{h}{2\pi} = 1.0546 \cdot 10^{-34}\,\mathrm{Js};\quad e = 1.6022 \cdot 10^{-19}\,\mathrm{C}$$
+Quantità importanti: $$\mu_b = \frac{e\hbar}{2m};\quad g_s = 2;\quad m_e = 9.10939 \cdot 10^{-31}\,\mathrm{kg};\quad \epsilon_0 = 8.85 \cdot 10^{-12}\ \left[\tfrac{\mathrm{F}}{\mathrm{m}}\right];$$ $$\hbar = \frac{h}{2\pi} = 1.0546 \cdot 10^{-34}\,\mathrm{Js};\quad e = 1.6022 \cdot 10^{-19}\,\mathrm{C}$$
 
-a) Scrivere $E_{so}$ come funzione del momento angolare $l$ e dello spin $s$ dell'elettrone di valenza. Introduci il momento angolare totale $j = l + s$ e cerca di trovare un'espressione per $E_{so}$ in cui gli operatori possono essere sostituiti dai loro numeri quantistici corrispondenti $j$, $l$ e $s$. Il raggio di $n$th orbita può essere stimato tramite l'ansatz di Bohr $r_n = \dfrac{a_0 n^2}{z}$ con $a_0 = 0.529\ \text{Å}$ e $z = 11$.
+(a) Scrivi $E_{so}$ come funzione del momento angolare $l$ e dello spin $s$ dell'elettrone di valenza. Introduci il momento angolare totale $j = l + s$ e cerca di trovare un'espressione per $E_{so}$ in cui gli operatori possano essere sostituiti dai corrispondenti numeri quantici $j$, $l$ e $s$. Il raggio della $n$-esima orbita può essere stimato tramite l'ansatz di Bohr $r_n = \dfrac{a_0 n^2}{z}$ con $a_0 = 0.529\ \text{Å}$ e $z = 11$.
 
-b) Con questa formula calcolare la differenza di energia tra la linea D1 e D2 di sodio in $\mathrm{cm}^{-1}$. Questa divisione è una conseguenza del coppiaggio di SO in uno stato di sodio elettricamente eccitato in cui l'orbita $3p$ è occupata singolo.
+(b) Con questa formula, calcola la differenza di energia tra la riga D1 e la riga D2 del sodio in $\mathrm{cm}^{-1}$. Questa separazione è una conseguenza del accoppiamento SO in uno stato eccitato elettronicamente del sodio in cui l'orbitale $3p$ è occupato da un singolo elettrone.
 
 **Fonte:** [Testo (PDF) — p.22](https://drive.google.com/file/d/1QHsDQYUXgSqQ89h8-V5js1ViVneLxfGh/view)
 **Topic:** [[Wave Optics]], [[Modern-Quantum Physics]]

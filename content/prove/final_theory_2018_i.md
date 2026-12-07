@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Svizzera 2018 — Quesito 1" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/nucleus,object/sphere"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Svizzera 2018 — Quesito 1" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/nucleus,object/sphere,topic/nuclear-e-particle-physics,topic/electrostatics,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -113,35 +113,9 @@ Riadattato dalle Olimpiadi Italiane della Fisica
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 1: Mirror Nuclei (16 points)
+Exercise 1: Mirror Nuclei (16 points) In this problem, we aim to provide an estimate of the size and density of atomic nuclei. We will denote nuclei using the notation $^A_Z X_N$, where $A = Z + N$ is the mass number of the nucleus, $Z$ is the number of protons, and $N$ is the number of neutrons. We will assume that each nucleon (proton or neutron) is spherical and has a volumetric mass density $\delta$ that is uniform and the same for each nucleon. We will further assume that each nucleon (proton or neutron) has a mass $m$ (for the purposes of this exercise, the small mass difference—0.14%—between neutron and proton can be neglected). i. ( pt) The radius $R$ of nuclei depends on the mass number $A$; prove that the relationship between these two quantities is of the form: $R(A) = R_0 A^\alpha$. Find the expression for $R_0$ and the value of $\alpha$. In the remainder of the problem, we aim to derive a numerical value for $R_0$, and for this purpose a rough estimate of the electrostatic potential energy of a nucleus, $U_e$, will be needed. To this end, assume that the charge $+Ze$ of the nucleus is uniformly distributed throughout its volume (it is clear that this approximation will be reasonable only for $Z$ sufficiently large). Consider then a sphere of radius $R$ in which an electric charge quantity $+Ze$ is uniformly distributed. ii. (4 pt) Determine the electrostatic potential energy of the sphere; you will find an expression of the form $U_e = \beta Z^2 A^\gamma$. Determine $\beta$ and $\gamma$. We will say that two nuclei are mirror nuclei if the relations $Z_1 = N_2$ and $Z_2 = N_1$ hold, with the additional condition that the two elements are adjacent in the periodic table, that is, such that $Z_2 = Z_1 + 1$; for example, $^{13}_6 C_7$ and $^{13}_7 N_6$ form a pair of mirror nuclei. In nuclear physics, the binding energy, $E_l$, of a nucleus is defined as the energy required to separate all the nucleons that make it up. Based on a model proposed in 1939 by Bohr and Wheeler, which likens the atomic nucleus to a drop of liquid, Bethe and Weizsäcker derived a semi-empirical formula expressing the binding energy as the sum of • two terms due to the strong interaction that holds the nucleons together (a volume term, $a_V A$, and a surface term, $a_S A^{2/3}$); these terms depend only on $A$ (the strong interaction, in fact, does not distinguish between protons and neutrons), and we will denote them collectively by $F(A)$; • a term due to the electrostatic interaction between the protons, $U_e$, calculated above; this term has a negative sign, since the repulsion tends to disintegrate the nucleus; • two terms due to the Pauli exclusion principle; the first of these is directly proportional to $(A - 2Z)^2/A$; the second is zero in our case. Ultimately, then, for the mirror nuclei considered here, we can write $$E_l = F(A) - U_e + \eta\frac{(A - 2Z)^2}{A} \quad (1)$$, where $\eta$ is a proportionality coefficient. iii. (0.5 pt) Show that the difference in binding energy between two mirror nuclei is the opposite of their difference in electrostatic potential energy. iv. (1 pt) Write the difference in binding energy as a function of $A$, using for $U_e$ the expression derived in point ii, where, to take into account the fact that the repulsion occurs only for $Z > 1$, it is appropriate to replace $Z^2$ with $Z(Z - 1)$. The following table lists various pairs of mirror nuclei for different values of the mass number. For each nucleus, the binding energy is given in parentheses, in MeV ($1\ \text{eV} = 1.602 \times 10^{-19}$ J).
 
-In this problem, we aim to estimate the size and density of atomic nuclei. We will denote nuclei using the notation $^A_Z X_N$, where $A = Z + N$ is the mass number of the nucleus, $Z$ the number of protons, and $N$ the number of neutrons. We assume that each nucleon (proton, neutron) is spherical and has a uniform volumetric mass $\delta$, identical for all nucleons.
-
-Additionally, we assume that each nucleon (proton, neutron) has a mass $m$ (for the purposes of this exercise, the small difference in mass—0.14%—between neutron and proton may be neglected).
-
-i. (pt) The radius $R$ of nuclei depends on the mass number $A$; it must be shown that the relationship between these two quantities is of the form: $R(A) = R_0 A^\alpha$. Find the expression for $R_0$ and the value of $\alpha$.
-
-In the remainder of the problem, we aim to derive a numerical value for $R_0$, and for this purpose a rough estimate of the electrostatic potential energy of a nucleus, $U_e$, will be needed. To this end, suppose that the charge $+Ze$ of the nucleus is uniformly distributed throughout its volume (it is evident that this approximation will be reasonable only for $Z$ sufficiently large). Consider therefore a sphere of radius $R$ with a uniformly distributed electric charge quantity $+Ze$.
-
-ii. (4 pt) Determine the electrostatic potential energy of the sphere; an expression of the form $U_e = \beta Z^2 A^\gamma$ will be obtained. Determine $\beta$ and $\gamma$.
-We say that two nuclei are specular if the relations $Z_1 = N_2$ and $Z_2 = N_1$ hold, along with the additional condition that the two elements are adjacent in the periodic table, i.e., such that $Z_2 = Z_1 + 1$; they form a pair of specular nuclei, for example,
-$^{13}_6 C_7$ and $^{13}_7 N_6$.
-
-In nuclear physics, the binding energy, $E_l$, of a nucleus is defined as the energy required to separate all the nucleons that compose it. Based on a model proposed in 1939 by Bohr and Wheeler, which regards the atomic nucleus as a liquid drop, Bethe and Weizsäcker derived a semi-empirical formula expressing the binding energy as the sum of:
-• two terms due to the strong interaction that holds nucleons together (a volume term, $a_V A$, and a surface term, $a_S A^{2/3}$);
-these terms depend only on $A$ (since the strong interaction does not distinguish between protons and neutrons) and we will denote them collectively as $F(A)$;
-• a term due to the electrostatic interaction between protons, $U_e$, calculated above; this term has a negative sign because repulsion tends to disrupt the nucleus;
-• two terms due to Pauli's exclusion principle; the first of these is directly proportional to $(A - 2Z)^2/A$; the second vanishes in our case.
-
-Therefore, finally, we can write for the specular nuclei considered here,
-$$E_l = F(A) - U_e + \eta\frac{(A - 2Z)^2}{A} \quad (1)$$ where $\eta$ is a proportionality coefficient.
-iii. (0.5 pt) It is proven that the difference in binding energy between two mirror nuclei is the opposite of their difference in electrostatic potential energy.
-
-iv. (1 pt) Write the difference in binding energy as a function of $A$, using for $U_e$ the expression derived in point ii, where, to account for the fact that repulsion occurs only for $Z > 1$, it is appropriate to substitute $Z^2$ with $Z(Z - 1)$.
-
-The following table lists various pairs of mirror nuclei for different values of the mass number. For each nucleus, the binding energy in MeV ($1\ \text{eV} = 1.602 \times 10^{-19}$ J) is indicated in parentheses.
-
-| $A$ | Nucleus 1 | Nucleus 2 |
+| $A$ | Core 1 | Core 2 |
 |---|---|---|
 | 35 | $^{35}_{17}\text{Cl}_{18}$ (298.2) | $^{35}_{18}\text{Ar}_{17}$ (291.5) |
 | 45 | $^{45}_{22}\text{Ti}_{23}$ (385.0) | $^{45}_{23}\text{V}_{22}$ (377.1) |
@@ -149,24 +123,19 @@ The following table lists various pairs of mirror nuclei for different values of
 | 65 | $^{65}_{32}\text{Ge}_{33}$ (556.0) | $^{65}_{33}\text{As}_{32}$ (545.9) |
 | 75 | $^{75}_{37}\text{Rb}_{38}$ (633.6) | $^{75}_{38}\text{Sr}_{37}$ (622.3) |
 
-v. (4 pt) Using these data, draw an appropriate graph that allows for the easy determination of $\beta$. Subsequently determine $R_0$.
+v. (4 pts) Using these data, draw an appropriate graph that makes it easy to determine $\beta$. Next, determine $R_0$.
 
-vi. (1.5 points) Using the value found for $R_0$, provide an estimate of the mass density (assume the mass of a nucleon to be $1.674 \times 10^{-27}$ kg) of nuclei. Additionally, provide an estimate of the charge density $[\text{C}\cdot\text{m}^{-3}]$ of nucleus $^{35}_{18}\text{Ar}_{17}$.
+vi. (1.5 pts) Using the value found for $R_0$, give an estimate of the mass density (assuming the mass of a nucleon to be $1.674 \times 10^{-27}$ kg) of nuclei. Also give an estimate of the charge density $[\text{C}\cdot\text{m}^{-3}]$ of the nucleus $^{35}_{18}\text{Ar}_{17}$. Let us briefly return to the binding energy in its simplified form: $$E_l = a_V A - a_S A^{2/3} - \beta Z^2 A^\gamma + \eta\frac{(A - 2Z)^2}{A} \quad (2)$$ There are nuclear configurations that are more stable than others, depending on the number of nucleons contained in the nucleus. vii. (3 pts) For a known mass number $A$, what is the ideal neutron-proton ratio $N/Z$? Express the result in terms of $A$, $a_V$, $a_S$, $\beta$, $\eta$ (and of $\gamma$ if you have not found its value). Adapted from the Italian Physics Olympiad 2011.
 
-We briefly return to the binding energy in its simplified form:
-$$E_l = a_V A - a_S A^{2/3} - \beta Z^2 A^\gamma + \eta\frac{(A - 2Z)^2}{A} \quad (2)$$
-
-There exist nuclear configurations that are more stable than others, depending on the number of nucleons contained in the nucleus.
-
-vii. (3 points) For a known mass number $A$, what is the ideal neutron-to-proton ratio $N/Z$?
-Express your result in terms of $A$, $a_V$, $a_S$, $\beta$, $\eta$ (and of $\gamma$ if you did not find its value).
-
-Adapted from the Italian Physics Olympiad
-2011
+**Topic:** [[Nuclear & Particle Physics]], [[Electrostatics]], [[Modern-Quantum Physics]]
+**Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Graph Linearization (metodo)|Graph Linearization]]
+**Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Nucleus (object)|Nucleus]], [[Sphere (object)|Sphere]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/16GRyatJD7-hB9JAYcG-IqRrSxsHAh1kJ/view)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Svizzera 2018 — Quesito 2" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/mirror,object/diffraction-grating,object/slit,object/screen,object/planet"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Svizzera 2018 — Quesito 2" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/mirror,object/diffraction-grating,object/slit,object/screen,object/planet,topic/special-relativity,topic/wave-optics,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -280,71 +249,17 @@ Fonte : O. Gingerich, Sky & Telescope 28, 278, 1964.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 2: You Turn (16 points)
+Exercise 2: Turn (16 points) Part A. Reflect (5 points) A spacecraft emits monochromatic light of wavelength $\lambda_0$ in your direction while moving away from you at speed $v$. i. (2 pts) Show that the wavelength $\lambda'$ you observe satisfies the relation $$\lambda' = \sqrt{\frac{1 + \beta}{1 - \beta}}\,\lambda_0 \quad \text{dove} \quad \beta = \frac{v_r}{c}, \quad (3)$$, where $c$ is the speed of light and $v_r$ is the speed of the spacecraft relative to you (by convention, $v_r$ is positive when the spacecraft is moving away). ii. (0.5 pt) Now consider that you are emitting the same light of wavelength $\lambda_0$ in the direction of the spacecraft, which is moving away from you at speed $v$. What is the wavelength $\lambda'$ observed by a person on the spacecraft? Give your answer in terms of the given variables and physical constants. iii. (1 pt) A mirror is installed aboard the spacecraft; it reflects back toward you the light you emitted, which has wavelength $\lambda_0$. What is the wavelength $\lambda''$ you observe now? Give your answer in terms of the given variables and physical constants. iv. (1.5 pts) Show that, for small values of $\beta$ ($\beta \ll 1$), the difference $\Delta\lambda$ between the wavelengths $\lambda''$ and $\lambda_0$ satisfies the equation in $\beta$ $$\Delta\lambda = 2\beta\lambda_0. \quad (4)$$ Part B. Turn (2 points) Consider a planet of radius $R$ that rotates with angular velocity $\Omega$. The planet's axis of rotation is perpendicular to the $x$ axis, on which both you and the center of the planet lie. You are therefore on the plane defined by the planet's equator (cf. Fig. 1). Observer $x$ $z$ Observer $x$ $z$ Observer $x$ $z$ Fig. 1 – The direction of rotation is given by the black arrow. Consider the distance between you and the planet to be very large. i. (1 pt) On a graph, plot the projection onto the $x$ axis of the tangential velocity of a point on the planet's equator as a function of its $z$ coordinate. ii. (1 pt) On the same graph, sketch the minimum and maximum velocities, as functions of the $x$ axis, that a satellite in orbit around the planet must maintain, with orbit radius $r$ between $r_1$ and $r_2$ ($R < r_1 < r_2$). What is the relationship between the velocities and $r$? Part C. A Spectrum (4 points) When Saturn is in opposition to the Sun (that is, when Earth lies between the Sun and Saturn), astronomers measured the spectrum of sunlight reflected by Saturn by passing it through a slit and then through a diffraction grating before projecting it onto a screen (cf. Fig. 2). The slit height limits the height of the resulting projection, while the diffraction grating projects the light spectrum. Light sources with known wavelengths were placed at the ends of the slit to obtain a reference spectrum. The extent of the slit in $z$ is much greater than in $y$. The slit size in $y$ does not produce a light diffraction phenomenon. This part is provided by the diffraction grating and is independent of the next part. i. (0.5 pt) Sketch the 0th-order image of the projection onto the diffraction screen through the grating. Describe your drawing. ii. (3.5 pt) The first-order diffraction image obtained in configuration 2 is shown in Figure 3. Find the distance $L$ (measured along the $x$ axis) between the grating and the screen, knowing that the width of a slit in the grating is $d = 800$ nm. Use the spectrum shown in Figure 3 and assume that it is printed at a scale of 1:1). $z$ $x$ A B $y_A$ $y_B$ Fig. 2 – The distance between Saturn and the slit is not to scale: in reality, it is much greater. The line of sight $x$ and the $z$ axis are the same as in Figure 1. The $y$ axis on the screen is the same as the $y$ axis in Figure 3. The plane in which Saturn's rings lie is slightly inclined relative to the $xz$ axis. Part D. A Strange Spectrum (5 points) i. (1 pt) From which point on Saturn do the wavelengths similar to those of the reference spectra come? ii. (1 pt) Identify from which area of the screen (A or B) the illustrated spectrum comes. Justify your answer and indicate in which direction the $z$ axis should be indicated in the figure (from left to right or from right to left). iii. (2 pt) Calculate the angular velocity of Saturn's rotation using the given spectra. iv. (1 pt) Explain why the inclination of the ray spectrum in the ring region is opposite to that of the planet's ray spectrum. $y$ Fig. 3 – Part of the Saturn spectrogram measured by the Lick Observatory by H. Spinrad and L. Giver on 19 August 1964. Wavelengths are indicated on the $y$ axis in Å. Source: O. Gingerich, Sky & Telescope 28, 278, 1964.
 
-Part A. You Reflect (5 points)
-
-A spaceship emits a monochromatic light of wavelength $\lambda_0$ toward you while receding from you at velocity $v$.
-
-i. (2 pt) Show that the wavelength $\lambda'$ you observe satisfies the relation
-$$\lambda' = \sqrt{\frac{1 + \beta}{1 - \beta}}\,\lambda_0 \quad \text{dove} \quad \beta = \frac{v_r}{c}, \quad (3)$$, where $c$ is the speed of light and $v_r$ is the velocity of the spaceship relative to you (by convention, $v_r$ is positive when the spaceship recedes).
-
-ii. (0.5 pt) Now suppose you are emitting the same light of wavelength $\lambda_0$ toward the spaceship, which is receding from you at velocity $v$. What is the wavelength $\lambda'$ observed by a person on the spaceship? Give your answer in terms of the given variables and physical constants.
-
-iii. (1 pt) On board the spaceship, a mirror is installed that reflects back toward you the light you emitted with wavelength $\lambda_0$. What is the wavelength $\lambda''$ you now observe? Give your answer in terms of the given variables and physical constants.
-
-iv. (1.5 pt) Show that, for small values of $\beta$ ($\beta \ll 1$), the difference $\Delta\lambda$ between the wavelengths $\lambda''$ and $\lambda_0$ satisfies the equation in $\beta$
-$$\Delta\lambda = 2\beta\lambda_0. \quad (4)$$
-
-Part B. You Spin (2 points)
-
-Consider a planet of radius $R$ rotating with angular velocity $\Omega$. The planet's rotation axis is perpendicular to the axis $x$, on which both you and the center of the planet are located. You therefore lie in the plane defined by the planet's equator (cf., Fig. 1).
-Observer
-$x$
-$z$
-Observer
-$x$
-$z$
-Observer
-$x$
-$z$
-Fig. 1 – The direction of rotation is given by the black arrow.
-Consider the distance between you and the planet as very large.
-i. (1 pt) Draw on a graph the projection onto the $x$ axis of the tangential velocity of a point on the planet's equator as a function of its coordinate $z$.
-ii. (1 pt) On the same graph, sketch the minimum and maximum velocity as a function of the $x$ axis that a satellite orbiting the planet must maintain with orbit radius $r$ between $r_1$ and $r_2$ ($R < r_1 < r_2$).
-What is the relation between the velocities and $r$?
-Part C. A spectrum (4 points)
-When Saturn is in opposition to the sun (that is, the Earth is between the Sun and Saturn), astronomers measured the spectrum of sunlight reflected by Saturn by passing it through a slit and then through a diffraction grating, before projecting it onto a screen (see Fig. 2). The height of the slit limits the height of the projection obtained, while the diffraction grating projects the spectrum of the light. Light sources with known wavelength were placed at the ends of the slit to have a reference spectrum. The extension of the slit in
-$z$ is much greater than in $y$. The size of the slit in $y$ does not produce a light diffraction phenomenon.
-This part is given by the diffraction grating and is independent of the following part.
-i. (0.5 pt) Sketch the zero-order diffraction image projected on the screen through the grating. Describe your drawing.
-
-ii. (3.5 pt) The first-order diffraction image obtained in configuration 2 is shown in Figure 3. Determine the distance $L$ (measured along axis $x$) between the grating and the screen, given that the width of one slit in the grating is $d = 800$ nm. Use the spectrum shown in Figure 3 and assume it is drawn to scale (1:1).
-
-$z$
-$x$
-A
-B
-$y_A$
-$y_B$
-Figure 2 – The distance between Saturn and the slit is not to scale: it is actually much larger. Axis $x$ and axis $z$ are the same as in Figure 1. Axis $y$ on the screen corresponds to axis $y$ in Figure 3. The plane containing Saturn’s rings is slightly tilted with respect to axis $xz$.
-
-Part D. An Unusual Spectrum (5 points)
-
-i. (1 pt) From which point on Saturn do wavelengths similar to those in the reference spectra originate?
-
-ii. (1 pt) Identify whether the spectrum shown originates from region A or B of the screen. Justify your answer and indicate in which direction axis $z$ should be labeled on the figure (from left to right or from right to left).
-
-iii. (2 pt) Calculate Saturn’s rotational angular velocity using the provided spectra.
-iv. (1 pt) Explain why the inclination of the spectral lines in the ring region is opposite to that of the planet's spectral lines.
-$y$
-Fig. 3 –
-Part of the spectrogram of Saturn measured by the Lick Observatory on August 19, 1964, by H. Spinrad and L. Giver. Wavelengths are indicated on the $y$ axis in Å.
-Source: O. Gingerich, Sky & Telescope 28, 278, 1964.
+**Topic:** [[Special Relativity]], [[Wave Optics]], [[Astrophysics]]
+**Metodi:** [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Lorentz Transformation (metodo)|Lorentz Transformation]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Mirror (object)|Mirror]], [[Diffraction Grating (object)|Diffraction Grating]], [[Slit (object)|Slit]], [[Screen (object)|Screen]], [[Planet (object)|Planet]]
+**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/16GRyatJD7-hB9JAYcG-IqRrSxsHAh1kJ/view)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Svizzera 2018 — Quesito 3" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/magnetic-dipole,object/magnet,object/cylinder,object/coil"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Svizzera 2018 — Quesito 3" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/magnetic-dipole,object/magnet,object/cylinder,object/coil,topic/magnetism,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -454,76 +369,17 @@ Costanti fondamentali
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 3: Magnetic Dipoles (16 points)
+Exercise 3: Magnetic Dipoles (16 points) Part A. Gilbert Dipole (4.5 points) A Gilbert dipole consists of a pair of magnetic "monopoles" separated by a distance $d$ (the distance $d$ is small); both monopoles carry a charge $q_m$ but of opposite sign (see Fig. 4). In this case, the charge $-q_m$ is located at $z = 0$, and $+q_m$ at $z = d$. Fig. 4 – Gilbert Dipole Suppose that the magnetic monopoles are composed in a manner similar to electric monopoles, with a "Coulomb"-type force, $$F = \frac{\mu_0}{4\pi}\frac{q_{m1} q_{m2}}{r^2} \quad (5)$$, and a magnetic field $$B = \frac{F}{q_m}. \quad (6)$$. i. (1 pt) What are the dimensions of the charge $q_m$? Express your answer in SI units. ii. (2 pts) Determine the equation for the magnetic field $B(z)$ along the $z$ axis, for $z > d$. Express the result in terms of $q_m$, $d$, $z$, and the fundamental constants. iii. (1.5 pts) What does $B(z)$ become if $d \to 0$? Suppose that the product $q_m d \equiv p_m$ remains constant. Express the result in terms of $p_m$, $z$, and the fundamental constants. Part B. Ampère Dipole (7.5 points) An Ampère dipole is a magnetic dipole produced by a circular current $I$ around a circle of radius $r$, with $r$ suitably small. Suppose that the $z$ axis is the symmetry axis of the circle and that the circle lies in the $xy$ plane, at $z = 0$ (see Fig. 5). Fig. 5 – Ampère Dipole i. (4 pts) Determine the equation for the magnetic field $B(z)$ along the $z$ axis, for $z > 0$. Express the result in terms of $I$, $r$, and the fundamental constants. Suppose that the expression $kIr^\gamma$ has the same units as the quantity $q_m$ defined in Part A, where $k$ and $\gamma$ are dimensionless. ii. (1 pt) Determine the value of $\gamma$. iii. (1.5 pts) What does $B(z)$ become if $r \to 0$? Assume that the expression $kIr^\gamma \equiv p'_m$ remains constant. Express the result in terms of $p'_m$, $z$, and the fundamental constants. iv. (1 pt) Assuming from now on that the two approaches are equivalent, we will then have $p_m = p'_m$. What is the value of $k$ in this case? Part C. Dipoles Everywhere! (4 points) Now let's try to compare the two approaches if we model a magnet as if it were composed of microscopic dipoles arranged densely. Fig. 6 – A Cylindrical Magnet A cylinder made of this magnetic material has a radius $R$ and a length $L$. It is composed of $N$ magnetic dipoles, which may be of the Gilbert type or the Ampère type. $N$ is to be regarded as very large. The cylinder's axis of rotation, as well as all the dipoles, are aligned along the $z$ axis; moreover, all the dipoles point in the same direction (as defined previously), so that the magnetic field outside the magnet is the same in both dipole cases, as determined previously. Figure Fig. 7 illustrates the two dipole models: they are cubes with side lengths $d \ll R$ and $d \ll L$, with volume $V_m = d^3$. Fig. 7 – Gilbert dipole (on the left) and Ampère dipole (on the right). First, assume that $R \gg L$ and consider only Gilbert-type dipoles. i. (2 pts) Determine the magnitude and direction of the magnetic field $B$ at the center of the cylinder, in terms of $p_m$, $R$, $L$, $V_m$, and the fundamental constants. Now assume that $R \ll L$, and this time consider only Ampère-type dipoles. ii. (2 pts) Determine the magnitude and direction of the magnetic field $B$ at the center of the cylinder, in terms of $p_m$, $R$, $L$, $V_m$, and the fundamental constants. Adapted from the USA Physics Olympiad 2015.
 
-Part A. Gilbert Dipole (4.5 points)
-A Gilbert dipole consists of a pair of "monopoles" magnetically separated by a distance $d$ (the distance $d$ is small); both monopoles carry a magnetic charge $q_m$, but of opposite sign (see Fig. 4). In this case, the charge $-q_m$ is located at $z = 0$, and $+q_m$ at $z = d$.
+Swiss Physics Olympiad SwissPhO Aarau, 25 March 2018 Theoretical Part 1: 6 short questions Duration: 60 minutes Total: 24 points ($3\cdot16$) Permitted materials: - Non-programmable calculator - Writing and drawing materials NB: Start each problem on a new sheet Good luck!
 
-Fig. 4 – Gilbert Dipole
-
-Assume that magnetic monopoles behave similarly to electric monopoles, with a force of "Coulomb" type,
-$$F = \frac{\mu_0}{4\pi}\frac{q_{m1} q_{m2}}{r^2} \quad (5)$$ and a magnetic field
-$$B = \frac{F}{q_m}. \quad (6)$$.
-
-i. (1 pt) What are the dimensions of the magnetic charge $q_m$? Express your answer in SI units.
-
-ii. (2 pt) Determine the equation for the magnetic field $B(z)$ along the axis $z$, for $z > d$. Express the result in terms of $q_m$, $d$, $z$ and fundamental constants.
-
-iii. (1.5 pt) How does $B(z)$ behave when $d \to 0$? Assume that the product $q_m d \equiv p_m$ remains constant.
-Express the result in terms of $p_m$, $z$ and fundamental constants.
-
-Part B. Ampère Dipole (7.5 points)
-An Ampère dipole is a magnetic dipole generated by a circular current $I$ flowing around a circle of radius $r$, with $r$ appropriately small. Assume that the axis $z$ is the symmetry axis of the circle and that the circle lies in the plane $xy$, at $z = 0$ (see Fig. 5).
-Figure 5 – Ampère dipole i. (4 pts) Determine the equation of the magnetic field $B(z)$ along the axis $z$, for $z > 0$. Express the result in terms of $I$, $r$ and fundamental constants.
-
-Assume that the expression $kIr^\gamma$ has the same units as the quantity $q_m$ defined in part A, where $k$ and $\gamma$ are dimensionless.
-
-ii. (1 pt) Determine the value of $\gamma$.
-
-iii. (1.5 pts) How does $B(z)$ change if $r \to 0$? Assume that the expression $kIr^\gamma \equiv p'_m$ remains constant.
-Express the result in terms of $p'_m$, $z$ and fundamental constants.
-
-iv. (1 pt) Assuming from now on that the two approaches are equivalent, we then have $p_m = p'_m$. What is the value of $k$ in this case?
-
-Part C. Dipoles everywhere! (4 pts)
-Now we try to compare the two approaches by modeling a magnet as composed of densely packed microscopic dipoles.
-
-Figure 6 – A cylindrical magnet
-A cylinder made of this magnetic material has a radius $R$ and a length $L$. It consists of $N$ magnetic dipoles, which may be either Gilbert-type or Ampère-type. $N$ is to be considered very large. The rotation axis of the cylinder, as well as all dipoles, are aligned along the axis $z$; furthermore, all dipoles point in the same direction (as previously defined), so that the magnetic field outside the magnet is identical in both dipole cases, as previously determined. Figure Fig. 7 illustrates the two dipole models: they are cubes of side $d \ll R$ and $d \ll L$, with a volume $V_m = d^3$.
-
-Fig. 7 – Gilbert dipole (on the left) and Ampère dipole (on the right).
-
-First assume that $R \gg L$, and consider only Gilbert-type dipoles.
-
-i. (2 pt) Determine the magnitude and direction of the magnetic field $B$ at the center of the cylinder, in terms of $p_m$, $R$, $L$, $V_m$, and fundamental constants.
-
-Now assume that $R \ll L$, and consider only Ampère-type dipoles.
-
-ii. (2 pt) Determine the magnitude and direction of the magnetic field $B$ at the center of the cylinder, in terms of $p_m$, $R$, $L$, $V_m$, and fundamental constants.
-
-Adapted from the USA Physics Olympiad 2015.
-
-Swiss Physics Olympiad
-SwissPhO
-Aarau, March 25, 2018
-Theoretical Part 1: 6 short questions
-Duration: 60 minutes
-Total: 24 points ($3\cdot16$)
-
-Allowed materials:
-- Non-programmable calculator
-- Writing and drawing tools
-
-NB: Begin each problem on a new sheet
-Good luck!
-
-Fundamental Constants
+Fundamental constants
 
 | Quantity | Symbol | Value |
 |---|---|---|
 | Speed of light in vacuum | $c$ | $299\,792\,458\ \text{m}\cdot\text{s}^{-1}$ |
 | Magnetic permeability of vacuum | $\mu_0$ | $4\pi \times 10^{-7}\ \text{kg}\cdot\text{m}\cdot\text{A}^{-2}\cdot\text{s}^{-2}$ |
-| Electric permittivity of vacuum | $\epsilon_0$ | $8.854\,187\,817 \times 10^{-12}\ \text{A}^2\cdot\text{s}^4\cdot\text{kg}^{-1}\cdot\text{m}^{-3}$ |
+| Dielectric constant of vacuum | $\epsilon_0$ | $8.854\,187\,817 \times 10^{-12}\ \text{A}^2\cdot\text{s}^4\cdot\text{kg}^{-1}\cdot\text{m}^{-3}$ |
 | Planck constant | $h$ | $6.626\,069\,57 \times 10^{-34}\ \text{kg}\cdot\text{m}^2\cdot\text{s}^{-1}$ |
 | Elementary charge | $e$ | $1.602\,176\,565(35) \times 10^{-19}\ \text{A}\cdot\text{s}$ |
 | Gravitational constant | $G$ | $6.673\,84(80) \times 10^{-11}\ \text{m}^3\cdot\text{kg}^{-1}\cdot\text{s}^{-2}$ |
@@ -536,9 +392,15 @@ Fundamental Constants
 | Proton mass | $m_p$ | $1.672\,621\,71(29) \times 10^{-27}$ kg |
 | Neutron mass | $m_n$ | $1.674\,927\,28(29) \times 10^{-27}$ kg |
 
+**Topic:** [[Magnetism]], [[Electromagnetism]]
+**Metodi:** [[Biot-Savart Law (metodo)|Biot-Savart Law]], [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Symmetry Argument (metodo)|Symmetry Argument]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Magnetic Dipole (object)|Magnetic Dipole]], [[Magnet (object)|Magnet]], [[Cylinder (object)|Cylinder]], [[Coil (object)|Coil]]
+**Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/16GRyatJD7-hB9JAYcG-IqRrSxsHAh1kJ/view)
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Svizzera 2018 — Quesito 4" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/wire,object/spring"></span>
+
+<span class="atom-split" id="q04" data-atom="q04" data-title="Svizzera 2018 — Quesito 4" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/wire,object/spring,topic/magnetism,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -565,24 +427,17 @@ iii. (0.5 pt) A cosa può servire questo dispositivo ?
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 1: A Special Balance (4 points)
+Exercise 1: A Special Balance (4 points) Consider two parallel conducting wires, of length $L$, attached at their ends to two metal springs. Each spring has a resting length of $l_0$ and an elastic constant of $k$ (cf. Fig. 1). In this problem, we neglect the effect of gravity. Fig. 1 – Two wires attached by two springs. We pass a current $I$ through the device. i. (0.5 pt) Briefly describe what happens before and after current starts to be passed. ii. (3 pt) Determine the current $I$ required for the total length of each spring to be $l_1$. iii. (0.5 pt) What might this device be used for?
 
-Consider two parallel conducting wires, each of length $L$, attached at their ends to metal springs. Each spring has a natural (unstretched) length $l_0$ and a spring constant $k$ (see Fig. 1).
-In this problem, we neglect the effect of gravitational force.
-
-Fig. 1 – Two wires attached by two springs.
-
-A current $I$ is passed through the device.
-
-i. (0.5 pt) Briefly describe what happens before and after current begins to flow.
-
-ii. (3 pt) Determine the current $I$ required so that the total length of each spring becomes $l_1$.
-
-iii. (0.5 pt) What could this device be used for?
+**Topic:** [[Magnetism]], [[Newtonian Mechanics]]
+**Metodi:** [[Biot-Savart Law (metodo)|Biot-Savart Law]], [[Hooke's Law (metodo)|Hooke's Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Wire (object)|Wire]], [[Spring (object)|Spring]]
+**Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/16GRyatJD7-hB9JAYcG-IqRrSxsHAh1kJ/view)
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Svizzera 2018 — Quesito 5" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/lever,object/sphere,object/tank-container"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Svizzera 2018 — Quesito 5" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/lever,object/sphere,object/tank-container,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -600,23 +455,23 @@ inclina la bilancia, per mantenerla in equilibrio ?
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Lever (object)|Lever]], [[Sphere (object)|Sphere]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Lever (object)|Lever]], [[Sphere (object)|Sphere]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/16GRyatJD7-hB9JAYcG-IqRrSxsHAh1kJ/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 2: Another balance (4 points)
+Exercise 2: Another Balance (4 points) A two-armed balance is kept in equilibrium on one side by a lead sphere ($\rho_{Pb}$ = 11.3 $\times$ 10$^3$ $\text{kg}\cdot\text{m}^{-3}$) and on the other side by a gold sphere ($\rho_{Au}$ = 19.3 $\times$ 10$^3$ $\text{kg}\cdot\text{m}^{-3}$). The two arms are of equal length. i. (2.5 pts) The two spheres are immersed in two containers full of water; which way will the balance tilt? Justify your answer. ii. (1.5 pts) What density should the liquid in the container toward which the balance tilts have in order to keep the balance in equilibrium?
 
-A two-arm balance is kept in equilibrium by a lead sphere ($\rho_{Pb}$ = 11.3 $\times$ 10$^3$ $\text{kg}\cdot\text{m}^{-3}$) on one side and an gold sphere ($\rho_{Au}$ = 19.3 $\times$ 10$^3$ $\text{kg}\cdot\text{m}^{-3}$) on the other side. The two arms have equal length.
+**Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
+**Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Lever (object)|Lever]], [[Sphere (object)|Sphere]], [[Tank-Container (object)|Tank/Container]]
+**Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/16GRyatJD7-hB9JAYcG-IqRrSxsHAh1kJ/view)
 
-i. (2.5 points) The two spheres are immersed in two containers completely filled with water. On which side will the balance tilt? Justify your answer.
-
-ii. (1.5 points) What density should the liquid in the container toward which the balance tilts have, in order to keep the balance in equilibrium?
 
 
-
-<span class="atom-split" id="q06" data-atom="q06" data-title="Svizzera 2018 — Quesito 6" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/ball"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Svizzera 2018 — Quesito 6" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/ball,topic/newtonian-mechanics,topic/conservation-of-energy,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -639,18 +494,17 @@ ii. (2 pt) assumendo che rotolino senza scivolare ?
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 3: Marbles Track (4 points)
+Exercise 3: Marble Track (4 points) Two marbles roll in one of the flat sections of a marble track at the same speed $v_0$ and are a distance $d_0$ apart. After passing through a loop-de-loop, they find themselves in another flat section, at a height $\Delta h$ lower. What is the distance between the two marbles now: i. (2 pts) assuming they slide without friction? ii. (2 pts) assuming they roll without slipping?
 
-Two marbles roll along a flat section of a marble track at the same speed $v_0$, and are initially separated by a distance $d_0$. After passing through a loop-the-loop, they find themselves in another flat region, at a height $\Delta h$ lower than before.
-
-What is now the distance between the two marbles?
-
-i. (2 points) Assuming they slide without friction?
-ii. (2 points) Assuming they roll without slipping?
-
+**Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]], [[Rotational Dynamics]]
+**Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Ball (object)|Ball]]
+**Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/16GRyatJD7-hB9JAYcG-IqRrSxsHAh1kJ/view)
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Svizzera 2018 — Quesito 7" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/capacitor"></span>
+
+<span class="atom-split" id="q07" data-atom="q07" data-title="Svizzera 2018 — Quesito 7" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/capacitor,topic/electrostatics,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -673,17 +527,17 @@ Esprimete la risposta in funzione delle grandezze date.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 4: Capacitors in Series (4 points)
-Figure Fig. 2 shows two parallel-plate capacitors connected in series, where the central part of length $b$ can be moved vertically. The area of each plate is $S$. A constant voltage $U$ is maintained between points A and B.
+Exercise 4: Capacitors in Series (4 points) Figure Fig. 2 shows two parallel-plate capacitors connected in series, in which the central part, of length $b$, can be moved vertically. The area of each plate is $S$. A constant voltage $U$ is maintained between A and B. Fig. 2 – Two parallel-plate capacitors. i. (4 pts) How does the energy stored in the capacitors change when the central part is removed? Express your answer in terms of the given quantities.
 
-Fig. 2 – Two parallel-plate capacitors.
+**Topic:** [[Electrostatics]], [[Circuits]]
+**Metodi:** [[Electric Potential Method (metodo)|Electric Potential Method]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Capacitor (object)|Capacitor]]
+**Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/16GRyatJD7-hB9JAYcG-IqRrSxsHAh1kJ/view)
 
-i. (4 pt) How does the energy stored in the capacitors change when the central part is removed?
-Express your answer in terms of the given quantities.
 
 
-
-<span class="atom-split" id="q08" data-atom="q08" data-title="Svizzera 2018 — Quesito 8" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/tank-container,object/sphere"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="Svizzera 2018 — Quesito 8" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/tank-container,object/sphere,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -702,24 +556,25 @@ $$\int x^\alpha\, dx = \frac{x^{\alpha+1}}{\alpha + 1} + K, \quad \alpha \neq -1
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Calculus-Integration (metodo)|Calculus-Integration]], [[Differential Equations (metodo)|Differential Equations]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Sphere (object)|Sphere]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/16GRyatJD7-hB9JAYcG-IqRrSxsHAh1kJ/view)
 **Risposta:** **4πλ(T_in-T_out)r_in r_out/(r_out-r_in)** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 5: Heat flux in a spherical container (4 points)
-Inside a spherical container, a constant temperature $T_{in}$ is maintained. The inner wall is located at radius $r_{in}$. Measuring on the outer surface, at radius $r_{out} > r_{in}$, a temperature $T_{out}$ is obtained. The insulating material between the two walls has a thermal conductivity of $\lambda$.
+Exercise 5: Heat Flow in a Round Container (4 Points) Inside a spherical container, a constant temperature $T_{in}$ is maintained. The inner wall is at radius $r_{in}$. By measuring on the outer surface at radius $r_{out} > r_{in}$, a temperature $T_{out}$ is obtained. The insulating material between the two walls has a thermal capacity of $\lambda$. i. (4 pts) What is the value of the heat transfer power $Q$ from inside the sphere to the outside? Express the result in terms of the given constants, where the temperatures are in [K], the lengths in [m], the thermal capacity in $[\text{W/(m}\cdot\text{K)}]$, and the heat transfer power in [W]. Hint: $$\int x^\alpha\, dx = \frac{x^{\alpha+1}}{\alpha + 1} + K, \quad \alpha \neq -1 \qquad \int x^{-1}\, dx = \ln|x| + K$$
 
-i. (4 pt) What is the value of the thermal power transfer $Q$ from inside the sphere to the outside? Express your result in terms of the provided constants, where temperatures are in [K], lengths in [m], thermal conductivity in $[\text{W/(m}\cdot\text{K)}]$, and thermal power transfer in [W].
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Calculus-Integration (metodo)|Calculus-Integration]], [[Differential Equations (metodo)|Differential Equations]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Sphere (object)|Sphere]]
+**Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/16GRyatJD7-hB9JAYcG-IqRrSxsHAh1kJ/view)
+**Answer:** **4πλ(T_in-T_out)r_in r_out/(r_out-r_in)** · *deduced answer, not official*
 
-Hint:
-$$\int x^\alpha\, dx = \frac{x^{\alpha+1}}{\alpha + 1} + K, \quad \alpha \neq -1 \qquad \int x^{-1}\, dx = \ln|x| + K$$
 
 
-
-<span class="atom-split" id="q09" data-atom="q09" data-title="Svizzera 2018 — Quesito 9" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/star,object/planet"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="Svizzera 2018 — Quesito 9" data-tags="kg/prova,paese/Svizzera,comp/Svizze,cluster/Meccanica,object/star,object/planet,topic/astrophysics,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -743,11 +598,10 @@ ii. (1.5 pt) Calcolate la grandezza del semi-asse maggiore dell'orbita.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Problem 6: Exoplanet (4 points)
-Around the star Kepler-22 ($M_K = 0.97\,M_\text{Sole}$, $R_K = 0.979\,R_\text{Sole}$), an exoplanet named Kepler-22b orbits. The orbital plane of this planet is oriented such that, as seen from Earth, it passes in front of its star. During a transit, a decrease in brightness can be observed. The following graph shows the observed brightness during one such transit of Kepler-22b.
+Exercise 6: Exoplanet (4 points) An exoplanet, Kepler-22b, orbits the star Kepler-22 ($M_K = 0.97\,M_\text{Sole}$, $R_K = 0.979\,R_\text{Sole}$). The orbital plane of this planet is oriented such that, as viewed from Earth, the planet passes in front of its star. During a transit, a decrease in brightness can be observed. The following graph shows the observed brightness for one of these transits of Kepler-22b. i. (2.5 pts) Calculate the radius $R_p$ of the planet. Hint: $M_\text{Sole} \approx 1.989 \times 10^{30}$ kg, $R_\text{Sole} \approx 6.955 \times 10^5$ km. The period $\Delta T$ between the brightness decreases is 289.9 days. ii. (1.5 pts) Calculate the magnitude of the semi-major axis of the orbit.
 
-i. (2.5 points) Calculate the radius $R_p$ of the planet.
-Hint: $M_\text{Sole} \approx 1.989 \times 10^{30}$ kg, $R_\text{Sole} \approx 6.955 \times 10^5$ km.
-The period $\Delta T$ between successive brightness reductions is 289.9 days.
-
-ii. (1.5 points) Calculate the semi-major axis of the orbit.
+**Topic:** [[Astrophysics]], [[Gravitation]]
+**Metodi:** [[Kepler's Laws (metodo)|Kepler's Laws]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Star (object)|Star]], [[Planet (object)|Planet]]
+**Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/16GRyatJD7-hB9JAYcG-IqRrSxsHAh1kJ/view)

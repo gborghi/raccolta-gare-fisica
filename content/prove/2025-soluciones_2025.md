@@ -10,6 +10,11 @@ pdf: gare di altri paesi/Spagna/Samanca-locali/2025 Soluciones_2025.pdf
 cluster: Gravitazione e Astrofisica
 n_problemi: '12'
 tags:
+  - topic/gravitation
+  - topic/astrophysics
+  - topic/rotational-dynamics
+  - topic/newtonian-mechanics
+  - topic/wave-optics
   - kg/prova
   - anno/2025
   - paese/Spagna

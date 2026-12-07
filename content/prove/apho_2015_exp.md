@@ -11,7 +11,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2015 — Sperimentale — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/circuits,argomento/elettromagnetismo,difficolta/4,multidisciplina/multi,object/capacitor,object/inductor,object/spring"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="APhO 2015 — Sperimentale — Quesito 1" data-tags="kg/prova,paese/Asia,comp/APhO,topic/circuits,argomento/elettromagnetismo,difficolta/4,multidisciplina/multi,object/capacitor,object/inductor,object/spring,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -358,59 +358,59 @@ In the measured spectrum, identify the resonant peaks corresponding to the exist
 
 #### 1. Introduzione
 
-L'effetto piezoelettrico si riferisce al processo per cui, nei materiali solidi, si accumula carica elettrica in risposta a uno sforzo meccanico applicato (vedi Figura 1(a)). È reversibile, il che significa che i materiali che presentano l'effetto piezoelettrico presentano anche l'**effetto piezoelettrico inverso**, cioè la generazione interna di una deformazione meccanica risultante da un campo elettrico applicato (vedi Figura 1(b)).
+L'effetto piezoelettrico indica il processo mediante il quale carica elettrica si accumula nei materiali solidi in risposta a uno sforzo meccanico applicato (vedi Figura 1(a)). È reversibile, il che significa che i materiali che presentano l'effetto piezoelettrico presentano anche l'**effetto piezoelettrico inverso**, ossia la generazione interna di una deformazione meccanica derivante da un campo elettrico applicato (vedi Figura 1(b)).
 
 <!--fig:start-->
 ![[APhO_2015_exp_p3_f1.png]]
-*Figura 1. (a) L'effetto piezoelettrico. A sinistra: un cubo piezoelettrico giallo in assenza di sforzo meccanico. A destra: la carica elettrica si accumula sulle superfici opposte del cubo in risposta a uno sforzo meccanico applicato. (b) L'effetto piezoelettrico inverso. A sinistra: senza applicare un campo elettrico, il cubo è privo di sforzo e mantiene la sua forma naturale. A destra: il cubo è sottoposto a sforzo e deformato in seguito all'applicazione di un campo elettrico.*
+*Figura 1. (a) L'effetto piezoelettrico. A sinistra: un cubo piezoelettrico giallo privo di sollecitazioni meccaniche. A destra: la carica elettrica si accumula sulle facce opposte del cubo in risposta a una sollecitazione meccanica applicata. (b) L'effetto piezoelettrico inverso. A sinistra: senza applicare un campo elettrico, il cubo non è sollecitato e conserva la sua forma naturale. A destra: il cubo è sollecitato e si deforma a seguito dell'applicazione di un campo elettrico.*
 <!--fig:end-->
 
-I materiali piezoelettrici sono impiegati in un'ampia gamma di applicazioni, dall'industria e dalla manifattura alla vita quotidiana, come la produzione e la rivelazione del suono, la generazione di alte tensioni, le microbilance, la messa a fuoco ultra-fine di gruppi ottici, la sorgente di accensione degli accendini, i barbecue a propano ad accensione a pressione e gli orologi al quarzo.
+I materiali piezoelettrici vengono impiegati in un'ampia gamma di applicazioni, dall'ambito industriale e manifatturiero a quello della vita quotidiana, come la produzione e il rilevamento del suono, la generazione di alte tensioni, le microbilance, la messa a fuoco ultrafine degli assiemi ottici, la sorgente di accensione per accendini per sigarette, i barbecue a propano con avviamento a spinta e gli orologi al quarzo.
 
-Inoltre, i materiali piezoelettrici sono attivamente utilizzati nella ricerca scientifica. Poiché campi elettrici molto elevati corrispondono soltanto a variazioni minime delle dimensioni dei materiali piezoelettrici, essi sono lo strumento più importante per posizionare oggetti con estrema precisione. Sono alla base di alcuni strumenti di uso comune nella scienza delle superfici, il microscopio a effetto tunnel (STM) e le sue varianti. Il Premio Nobel per la fisica del 1986 fu assegnato a Gerd Binnig e Heinrich Rohrer per la loro progettazione dell'STM. Un altro pregio dei materiali piezoelettrici è che possono consentire la conversione di segnali tra modi diversi, come quello meccanico, elettrico e ottico. Con l'aiuto di temperature ultra-basse e di elettronica all'avanguardia, i ricercatori sono stati in grado di raffreddare il modo meccanico fino al suo stato fondamentale e di osservare la quantizzazione del moto. L'esperimento di creazione di una tale macchina quantistica, un risonatore meccanico realizzato in nitruro di alluminio piezoelettrico, fu intitolato "Breakthrough of the Year 2010" dalla rivista *Science*.
+Inoltre, i materiali piezoelettrici vengono utilizzati attivamente nella ricerca scientifica. Poiché campi elettrici molto elevati corrispondono a variazioni solo minime delle dimensioni dei materiali piezoelettrici, questi costituiscono lo strumento più importante per posizionare oggetti con estrema precisione. Essi sono alla base di alcuni strumenti comunemente impiegati nella scienza delle superfici: il microscopio a effetto tunnel (STM) e le sue varianti. Il Premio Nobel per la fisica del 1986 è stato assegnato a Gerd Binnig e Heinrich Rohrer per la progettazione dello STM. Un altro merito dei materiali piezoelettrici è che possono consentire la conversione dei segnali tra modalità diverse, come quelle meccanica, elettrica e ottica. Con l'aiuto di temperature ultra-basse e di elettronica all'avanguardia, i ricercatori sono riusciti a raffreddare la modalità meccanica fino al suo stato fondamentale e a osservare la quantizzazione del moto. L'esperimento volto a creare una macchina quantistica di questo tipo, un resonatore meccanico realizzato in nitruro di alluminio piezoelettrico, è stato definito dalla rivista *Science* "Scoperta dell'anno 2010".
 
-Esistono molti materiali piezoelettrici, sia naturali sia sintetici. Alcuni materiali presenti in natura includono il quarzo, l'osso e la seta; i materiali sintetici includono ceramiche, semiconduttori e polimeri. Il titanato zirconato di piombo ($\mathrm{Pb[Zr}_x\mathrm{Ti}_{1-x}\mathrm{]O}_3$), noto come **PZT**, è la ceramica piezoelettrica più diffusa oggi in uso, e presenta una forte piezoelettricità.
+Esistono molti materiali piezoelettrici, sia naturali che sintetici. Alcuni materiali di origine naturale includono il quarzo, l'osso e la seta; i materiali sintetici includono ceramiche, semiconduttori e polimeri. Il titanato di piombo e zirconato di piombo ($\mathrm{Pb[Zr}_x\mathrm{Ti}_{1-x}\mathrm{]O}_3$), noto come **PZT**, è la ceramica piezoelettrica più comune oggi in uso e presenta una forte piezoelettricità.
 
-In questo esperimento delle APhO 2015 esploriamo le proprietà del PZT e le sue applicazioni. Per una data piastrina di PZT, ne misuriamo il coefficiente piezoelettrico tramite il metodo risonante e ne stimiamo la temperatura di Curie mediante estrapolazione lineare. Realizziamo un trasduttore a partire da una piastrina di PZT per produrre moti meccanici e onde sonore in un mezzo, e un sensore a partire da una piastrina di PZT per rilevare l'intensità delle onde sonore. Con il trasduttore e il sensore costruiti a mano, misuriamo le velocità delle onde longitudinali e trasversali del suono in una barra di alluminio. Infine, usiamo le onde sonore per localizzare in modo risonante un difetto artificialmente progettato in un'altra barra di alluminio.
+In questo esperimento dell'APhO 2015, esploriamo le proprietà del PZT e le sue applicazioni. Per una data piastra di PZT, misuriamo il suo coefficiente piezoelettrico tramite il metodo di risonanza e stimiamo la sua temperatura di Curie mediante estrapolazione lineare. Realizziamo un trasduttore con una piastra di PZT per generare movimenti meccanici e onde sonore in un mezzo, e un sensore con una piastra di PZT per rilevare l'intensità delle onde sonore. Con il trasduttore e il sensore realizzati a mano, misuriamo le velocità delle onde sonore longitudinali e trasversali in una sbarra di alluminio. Infine, utilizziamo le onde sonore per localizzare per risonanza un difetto progettato artificialmente in un'altra sbarra di alluminio.
 
 #### 2. Precauzioni generali di sicurezza
 
-1. Assicurarsi di spegnere l'apparecchiatura prima di inserire/disinserire il cavo di alimentazione. In caso contrario possono verificarsi danni.
-2. Non accendere il bagno termostatico ad acqua se l'unità riscaldante non è coperta dall'acqua.
-3. Fare attenzione a non versare l'acqua sull'elettronica vicina e sulla presa di alimentazione elettrica.
-4. Fare attenzione all'acqua calda.
-5. Fare attenzione alle scosse elettriche.
-6. Non bere/consumare nessuno dei materiali forniti per l'esperimento.
+1. Assicurarsi di spegnere l'attrezzatura prima di collegare o scollegare il cavo di alimentazione. In caso contrario, potrebbero verificarsi danni.
+2. Non accendere il bagno d'acqua termostatico se l'unità di riscaldamento non è immersa nell'acqua.
+3. Fai attenzione a non versare l'acqua sugli apparecchi elettronici vicini e sulla presa elettrica.
+4. Fai attenzione all'acqua calda.
+5. Fate attenzione alle scosse elettriche.
+6. Non bere né consumare alcuno dei materiali forniti per l'esperimento.
 
-#### 3. Apparecchiatura
+#### 3. Apparato
 
-1. Un generatore di segnali in grado di fornire in uscita semplici forme d'onda elettriche ripetitive in un'ampia gamma di frequenze.
+1. Un generatore di segnali in grado di erogare forme d'onda elettriche semplici e ripetitive su un'ampia gamma di frequenze.
 2. Un multimetro digitale (DMM).
-3. 5 piastrine di PZT. Le due superfici piatte di ciascuna piastrina sono ricoperte con sottili film di argento.
-4. Un calibro a corsoio (calibro Vernier).
+3. 5 piastre PZT. Le due superfici piane di ciascuna piastra sono rivestite da sottili film di argento.
+4. Un calibro a vernier.
 5. Una bilancia elettronica.
-6. Una pinza Kelvin. La pinza Kelvin è costituita da una pinza a coccodrillo con due ganasce isolate, collegate rispettivamente a due spine a banana. Serve per bloccare una piastrina di PZT.
-7. Un cavo con due spine a banana che si collegano a due pinze a coccodrillo. Una ganascia di ciascuna pinza a coccodrillo è avvolta da un tubetto nero, perciò è importante rispettare la corretta polarità durante il bloccaggio.
-8. Un bagno termostatico ad acqua.
+6. Morsetto Kelvin. Il morsetto Kelvin è costituito da un morsetto a coccodrillo con due ganasce isolate, collegate rispettivamente a due spinotti banana. Viene utilizzato per stringere una piastra PZT.
+7. Un cavo con due spinotti banana collegati a due morsetti a coccodrillo. Una delle due ganasce di ciascun morsetto a coccodrillo è avvolta da un tubo nero, quindi è importante avere la polarità corretta durante la presa.
+8. Bagno d'acqua termostatato.
 9. Un sacchetto di plastica.
-10. Salviette di carta.
+10. Carta assorbente per piatti.
 11. Una clip di plastica.
-12. Un ciottolo.
+12. Un sassolino.
 13. Una barra di alluminio.
 14. Un metro a nastro d'acciaio.
 15. Una molla.
-16. Una gomma da cancellare.
-17. Una scatola di plastica trasparente per alloggiare insieme la barra di alluminio e le piastrine di PZT.
-18. Una scatola di plastica nera con all'interno una barra di alluminio. Un difetto, invisibile dall'esterno della scatola, è realizzato artificialmente in un punto lungo la barra.
-19. Un paio di tappi per le orecchie.
-20. 1,5 L di acqua in bottiglia.
+16. Una gomma.
+17. Una scatola di plastica trasparente per contenere insieme la barra di alluminio e le piastre PZT.
+18. Una scatola di plastica nera con all'interno una barra di alluminio. In un punto lungo la barra è stato creato artificialmente un difetto, invisibile dall'esterno della scatola.
+19. Una coppia di tappi per le orecchie.
+20. Acqua in bottiglia da 1,5 L.
 
 ##### Istruzioni per la bilancia elettronica (vedi Figura 2)
 
-- Collocare la bilancia su una superficie piana e molto stabile.
+- Posizionare la bilancia su una superficie piana e molto stabile.
 - Premere il pulsante "ON/OFF" per accendere la bilancia.
-- Attendere che la lettura sia stabile. Se la lettura non è zero, premere il pulsante "TARE" per riazzerarla.
-- Premere il pulsante "MODE" per commutare le unità tra "g", "gn", "oz", "ozt", "dwt", "ct" e "tl". Si raccomanda di usare l'unità "g" (grammo).
+- Attendi che la lettura si stabilizzi. Se la lettura non è zero, premi il pulsante "TARE" per riportarla a zero.
+- Premere il pulsante "MODE" per alternare le unità tra "g", "gn", "oz", "ozt", "dwt", "ct" e "tl". Si consiglia di utilizzare l'unità "g" (grammo).
 
 <!--fig:start-->
 ![[APhO_2015_exp_p7_f2.png]]
@@ -419,12 +419,12 @@ In questo esperimento delle APhO 2015 esploriamo le proprietà del PZT e le sue 
 
 ##### Istruzioni per il generatore di segnali (vedi Figura 3)
 
-- Per accendere lo strumento, collegare il cavo di alimentazione USB removibile (con l'alimentatore AC) alla presa del pannello posteriore e premere il pulsante di accensione sul pannello frontale.
-- Il "Pannello di visualizzazione" mostra la frequenza dell'onda e il tipo di onda (sinusoidale, quadra o triangolare). Raccomandiamo la sinusoidale per l'esperimento.
-- Usare la manopola "Amplitude" per regolare l'ampiezza del segnale. Usare la manopola "Adjust" per cambiare la frequenza del segnale. Usare il pulsante "◄" o "►" per spostare il cursore.
-- Fare attenzione nella regolazione della manopola "DC offset". Questa manopola cambia l'offset in continua del segnale. Un grande offset in continua può causare il clipping del segnale (vedi Figura 4(a)). Si raccomanda di calibrare l'offset in continua prima di usare il generatore di segnali: mentre si usa il DMM per monitorare la tensione continua dell'uscita, regolare la manopola "DC Offset" finché la tensione continua raggiunge lo zero.
-- Si raccomanda inoltre di non portare la manopola "Ampiezza" al massimo, per evitare il clipping del segnale (vedi Figura 4(b)). Si può regolare l'ampiezza di uscita a $3.0\ \mathrm{V}$ (rms) per l'esperimento: mentre si usa il DMM per monitorare la tensione alternata dell'uscita a una frequenza di, ad esempio, $1\ \mathrm{kHz}$, regolare la manopola "Ampiezza" finché la tensione alternata raggiunge circa $3.0\ \mathrm{V}$ (rms).
-- Se si preme un pulsante per errore e non si sa come tornare alla configurazione originale, riavviare lo strumento per ripristinare la configurazione predefinita.
+- Per accendere la macchina, collegare il cavo di alimentazione USB rimovibile (con l'adattatore AC) alla presa sul pannello posteriore e premere il pulsante di accensione sul pannello frontale.
+- Il "Pannello di visualizzazione" mostra la frequenza dell'onda e il tipo di onda (senoidale, quadrata o triangolare). Per l'esperimento, consigliamo l'onda senoidale.
+- Utilizzare la manopola "Amplitude" per regolare l'ampiezza del segnale. Utilizzare la manopola "Adjust" per modificare la frequenza del segnale. Utilizzare il pulsante "◄" o "►" per spostare il cursore.
+- Fai attenzione quando regoli la manopola "DC offset". Questa manopola modifica l'offset CC del segnale. Un offset CC elevato può causare il clipping del segnale (vedi Figura 4(a)). Si raccomanda di calibrare l'offset CC prima di utilizzare il generatore di segnali: mentre si utilizza un multimetro digitale per monitorare la tensione CC in uscita, regola la manopola "DC Offset" finché la tensione CC non raggiunge lo zero.
+- Si raccomanda inoltre di non regolare la manopola "Amplitude" al massimo, per evitare il clipping del segnale (vedi Figura 4(b)). Per l'esperimento, è possibile regolare l'ampiezza di uscita a $3.0\ \mathrm{V}$ (rms): mentre si utilizza il DMM per monitorare la tensione alternata in uscita a una frequenza di, ad esempio, $1\ \mathrm{kHz}$, regolare la manopola "Amplitude" finché la tensione alternata non raggiunge circa $3.0\ \mathrm{V}$ (rms).
+- Se premi un pulsante per errore e non sai come tornare alla configurazione originale, riavvia la macchina per ripristinare la configurazione predefinita.
 
 <!--fig:start-->
 ![[APhO_2015_exp_p8_f3.png]]
@@ -433,128 +433,120 @@ In questo esperimento delle APhO 2015 esploriamo le proprietà del PZT e le sue 
 
 <!--fig:start-->
 ![[APhO_2015_exp_p8_f4.png]]
-*Figura 4. Due sintomi del clipping del segnale. (a) Clipping del segnale quando l'offset in continua è diverso da zero. (b) Clipping del segnale quando l'ampiezza di uscita è troppo grande.*
+*Figura 4. Due sintomi di clipping del segnale. (a) Clipping del segnale quando lo scostamento di corrente continua non è nullo. (b) Clipping del segnale quando l'ampiezza di uscita è troppo elevata.*
 <!--fig:end-->
 
-##### Istruzioni per il multimetro digitale (DMM; vedi Figura 5)
+##### Istruzioni per il multimetro digitale (DMM; vedere la Figura 5)
 
-- Usare gli ingressi "V$\Omega$" e "COM" per misurare tensione, resistenza e capacità.
-- Usare gli ingressi "mA" e "COM" per misurare la corrente.
-- Usare il selettore rotativo per selezionare la funzione e la portata di misura appropriate.
-- Commutare tra i modi AC e DC premendo il pulsante GIALLO.
-- Il DMM entra in "modalità Sleep" e spegne il display se rimane inattivo per più di 20 minuti. Ruotare il selettore rotativo su OFF e di nuovo indietro per riattivarlo. Per disattivare la modalità Sleep, tenere premuto il pulsante GIALLO mentre si accende il DMM.
-- **Attenzione:** sebbene sia utilizzabile per l'esperimento con frequenze fino a $40\ \mathrm{kHz}$, il DMM non è progettato per misurare accuratamente i valori di ampiezza di segnali AC superiori a $1\ \mathrm{kHz}$. Per calibrare la tensione di uscita del generatore di segnali usando il DMM, si dovrebbe impostare la frequenza del segnale a $1\ \mathrm{kHz}$ o inferiore.
+- Utilizzare le prese d'ingresso "V$\Omega$" e "COM" per misurare tensione, resistenza e capacità.
+- Utilizzare le prese "mA" e "COM" per misurare la corrente.
+- Utilizzare l'interruttore rotativo per selezionare la funzione e l'intervallo di misura appropriati.
+- Passa dalla modalità AC a quella DC premendo il pulsante GIALLO.
+- Il DMM entra in "modalità di riposo" e cancella il display se rimane inattivo per più di 20 minuti. Girare l'interruttore rotativo su OFF e poi di nuovo indietro per riattivarlo. Per disabilitare la modalità di riposo, tenere premuto il pulsante GIALLO mentre si accende il DMM.
+- **Attenzione:** sebbene sia utilizzabile per l'esperimento con frequenze fino a $40\ \mathrm{kHz}$, il DMM non è progettato per misurare con precisione i valori di ampiezza dei segnali AC superiori a $1\ \mathrm{kHz}$. Per calibrare la tensione di uscita del generatore di segnali utilizzando il DMM, si dovrebbe impostare la frequenza del segnale a $1\ \mathrm{kHz}$ o a un valore inferiore.
 
 <!--fig:start-->
 ![[APhO_2015_exp_p9_f5.png]]
 *Figura 5. Un multimetro digitale.*
 <!--fig:end-->
 
-##### Istruzioni per il bagno termostatico ad acqua (vedi Figura 6)
+##### Istruzioni per il bagno d'acqua termostatico (vedi Figura 6)
 
 - Le superfici possono diventare calde durante l'uso.
-- È severamente vietato accendere lo strumento se l'unità riscaldante non è coperta dall'acqua.
-- Fare attenzione a non versare acqua sull'elettronica vicina e sulla presa di alimentazione.
-- Riempire d'acqua in bottiglia in modo che il bagno sia circa a metà. Collegare correttamente il cavo di alimentazione e accendere il bagno.
-- Per impostare la temperatura obiettivo, premere il pulsante "Set" per entrare in modalità "Set" (l'indicatore "Set" si illuminerà). Usare il pulsante "Increasing" ("Decreasing") per aumentare (diminuire) il valore visualizzato fino alla temperatura obiettivo. Premere di nuovo il pulsante "Set" per uscire dalla modalità "Set" e il bagno inizierà a riscaldare automaticamente. Controllare il "Temperature display" per le letture della temperatura effettiva.
-- Durante il riscaldamento, l'indicatore "Heat" si illumina. Dopo aver raggiunto la temperatura impostata, l'indicatore "Keep" si illuminerà e il riscaldamento si arresterà.
-- Si raccomanda di aumentare la temperatura gradualmente dal basso verso l'alto durante l'esperimento.
+- È assolutamente vietato accendere la macchina se l'unità di riscaldamento non è coperta d'acqua.
+- Fai attenzione a non versare acqua sugli apparecchi elettronici vicini e sulla presa di corrente.
+- Riempi la vasca con acqua in bottiglia in modo che sia circa a metà. Collega correttamente il cavo di alimentazione e accendi la vasca.
+- Per impostare la temperatura di destinazione, premere il pulsante "Set" per entrare nella modalità "Set" (l'indicatore "Set" si illuminerà). Utilizzare il pulsante "Aumento" ("Diminuzione") per aumentare (diminuire) il valore visualizzato fino a raggiungere la temperatura di destinazione. Premere di nuovo il pulsante "Set" per uscire dalla modalità "Set"; il bagno d'acqua inizierà automaticamente a riscaldarsi. Controllare il "Display della temperatura" per le letture effettive della temperatura.
+- Durante il riscaldamento, l'indicatore "Heat" si accende. Una volta raggiunta la temperatura impostata, si accenderà l'indicatore "Keep" e il riscaldamento si fermerà.
+- Si raccomanda di aumentare gradualmente la temperatura, da bassa ad alta, durante l'esperimento.
 
 <!--fig:start-->
 ![[APhO_2015_exp_p10_f6.png]]
-*Figura 6. Un bagno termostatico ad acqua.*
+*Figura 6. Bagno d'acqua termostatico.*
 <!--fig:end-->
 
 ---
 
-### Esperimento A — Misura di base [3.0 pts]
+### Esperimento A — Misurazione di base [3,0 punti]
 
-In questo esperimento, si richiede di misurare le dimensioni, la massa e la capacità di una piastrina di PZT, e poi di calcolarne la densità $\rho$ e la permettività relativa $\varepsilon_r$.
+In questo esperimento, è richiesto di misurare le dimensioni, la massa e la capacità di una piastra PZT, e poi di calcolarne la densità $\rho$ e la permittività relativa $\varepsilon_r$.
 
-Scegliere una piastrina di PZT. Si dovranno eseguire gli Esperimenti A, B e C usando questa stessa piastrina.
+Si prega di scegliere una piastra PZT. Si deve eseguire gli esperimenti A, B e C utilizzando la stessa piastra.
 
-Negli Esperimenti da A a E, l'analisi degli errori è richiesta se esplicitamente indicata; non è richiesta se non è indicata.
+Negli esperimenti da A a E, l'analisi degli errori è richiesta se viene dichiarata esplicitamente; non è richiesta se non viene dichiarata.
 
-**A.1** [1.6 pts]
-Scegliere una piastrina di PZT e usare il calibro Vernier per misurarne la lunghezza $l$, la larghezza $w$ e lo spessore $t$. Usare la bilancia elettronica per misurarne la massa $m$. Usare il DMM e la pinza Kelvin per misurarne la capacità $C$ (a temperatura ambiente).
-Considerando la lieve non uniformità nelle dimensioni della piastrina di PZT e le incertezze delle letture strumentali, ripetere ciascuna misura più volte e poi calcolare la media e l'errore standard.
+**A.1** [1,6 punti]
+Scegli una piastra PZT e usa il calibro vernier per misurarne la lunghezza $l$, la larghezza $w$ e lo spessore $t$. Usa la bilancia elettronica per misurarne la massa $m$. Usa il multimetro digitale e la pinza Kelvin per misurarne la capacità $C$ (a temperatura ambiente). Tenendo conto della lieve non uniformità delle dimensioni della piastra PZT e delle incertezze delle letture strumentali, ripeti ciascuna misurazione più volte e poi calcola la media e l'errore standard.
 
-> **Attenzione:** La permettività relativa della piastrina di PZT dipende dalla temperatura (vedi Esperimento C). Si deve eseguire la misura di capacità a temperatura ambiente. Evitare il riscaldamento diretto della piastrina con la mano.
+> **Attenzione:** La permittività relativa della piastra PZT dipende dalla temperatura (vedi Esperimento C). Si deve effettuare la misurazione della capacità a temperatura ambiente. Evitare di riscaldare direttamente la piastra con la mano.
 
-**A.2** [1.4 pts]
-Ora calcolare la densità $\rho$ e la permettività relativa $\varepsilon_r$ della piastrina di PZT. In base agli errori standard ottenuti in A.1, svolgere l'analisi degli errori per stimare le incertezze di $\rho$ e $\varepsilon_r$ (permettività del vuoto $\varepsilon_0 = 8.85\times10^{-12}\ \mathrm{F/m}$).
+**A.2** [1,4 punti]
+Ora calcolare la densità $\rho$ e la permittività relativa $\varepsilon_r$ della piastra PZT. Sulla base degli errori standard ottenuti da A.1, eseguire l'analisi degli errori per stimare le incertezze di $\rho$ e $\varepsilon_r$ (permittività del vuoto $\varepsilon_0 = 8.85\times10^{-12}\ \mathrm{F/m}$).
 
 ---
 
-### Esperimento B — Il metodo risonante per misurare il coefficiente piezoelettrico [4.5 pts]
+### Esperimento B — Il metodo risonante per misurare il coefficiente piezoelettrico [4,5 punti]
 
 <!--fig:start-->
 ![[APhO_2015_exp_p12_f7.png]]
-*Figura 7. La piastrina di PZT.*
+*Figura 7. La piastra PZT.*
 <!--fig:end-->
 
-Come descritto nell'introduzione, la piastrina piezoelettrica produce una distorsione (chiamata anche deformazione $S$) quando è sottoposta a un campo elettrico. Il coefficiente di proporzionalità $d$ della deformazione $S$ rispetto all'intensità del campo elettrico $E$ è definito come **coefficiente piezoelettrico**:
+Come descritto nell'introduzione, la piastra piezoelettrica produce distorsione (detta anche deformazione $S$) quando è sottoposta a un campo elettrico. Il coefficiente di proporzionalità $d$ della deformazione $S$ rispetto all'intensità del campo elettrico $E$ è definito come **coefficiente piezoelettrico**:
 
 $$d = \frac{S}{E}.$$
 
-In realtà, la piastrina di PZT è anisotropa. Esiste una direzione speciale chiamata **direzione di polarizzazione**. Durante la produzione della piastrina di PZT, si applica un forte campo elettrico continuo lungo la direzione del suo spessore (asse $z$ nella Figura 7) per allineare i dipoli molecolari della ceramica a una temperatura superiore alla temperatura di Curie (vedi Esperimento C). Questa polarizzazione permane dopo che la temperatura è ridotta al di sotto della temperatura di Curie e il campo elettrico continuo è rimosso.
+In realtà, la piastra PZT è anisotropa. Esiste una direzione speciale chiamata **direzione di polarizzazione**. Durante la produzione della piastra PZT, si applica un forte campo elettrico continuo lungo la direzione dello spessore (asse $z$ nella Figura 7) per allineare i dipoli molecolari della ceramica a una temperatura superiore a quella di Curie (vedi Esperimento C). Questa polarizzazione persiste dopo che la temperatura è stata portata al di sotto di quella di Curie e il campo elettrico continuo è stato rimosso.
 
-Le superfici piatte superiore e inferiore della piastrina sono ricoperte con film di argento come elettrodi (vedi Figura 7). Il campo elettrico è lungo l'asse $z$ (3) quando gli elettrodi sono collegati a una sorgente di tensione, e lo indicheremo con $E_3$. Qui definiamo
+Le superfici piane superiore e inferiore della piastra sono rivestite con film d'argento che fungono da elettrodi (vedi Figura 7). Il campo elettrico è lungo l'asse $z$ (3) quando gli elettrodi sono collegati a una sorgente di tensione, e lo indicheremo con $E_3$. Qui definiamo
 
 $$d_{31} = \frac{S_1}{E_3}, \qquad d_{33} = \frac{S_3}{E_3},$$
 
-dove $S_1 = \Delta l / l$ e $S_3 = \Delta t / t$ sono le deformazioni lungo l'asse $x$ (1) e l'asse $z$ (3), rispettivamente. Si noti che la deformazione non è necessariamente parallela al campo elettrico $E_3$. Per i materiali PZT, $d_{31}$ è all'incirca la metà di $d_{33}$. Secondo i parametri dell'Esperimento A, si può mostrare che la lunghezza $l$ è quella che cambia di più quando si applica una tensione $V$ agli elettrodi, cioè,
+dove $S_1 = \Delta l / l$ e $S_3 = \Delta t / t$ sono le deformazioni lungo l'asse $x$ (1) e l'asse $z$ (3), rispettivamente. Si noti che la deformazione non è necessariamente parallela al campo elettrico $E_3$. Per i materiali PZT, $d_{31}$ è all'incirca la metà di $d_{33}$. Secondo i parametri dell'Esperimento A, si può dimostrare che la lunghezza $l$ varia di più quando una tensione $V$ viene applicata tra gli elettrodi, cioè,
 
-$$\Delta l = l\,d_{31}E_3 = \frac{l}{t}\,d_{31}V,$$
-$$\Delta w = \frac{w}{t}\,d_{31}V,$$
-$$\Delta t = t\,d_{33}E_3 = d_{33}V \approx 2\,d_{31}V,$$
+$$\Delta l = l\,d_{31}E_3 = \frac{l}{t}\,d_{31}V,$$ $$\Delta w = \frac{w}{t}\,d_{31}V,$$ $$\Delta t = t\,d_{33}E_3 = d_{33}V \approx 2\,d_{31}V,$$
 
-dove $l/t \gg w/t \gg 2$. Per semplificare la trattazione teorica, per una piastrina così lunga e sottile, le vibrazioni lungo le direzioni della larghezza (asse $y$) e dello spessore (asse $z$) possono essere trascurate e il problema si riduce a un problema di vibrazione unidimensionale. Pertanto rimuoviamo il pedice ridondante e indichiamo semplicemente $d_{31}$ come $d$. Negli Esperimenti D ed E la vibrazione trascurata lungo la direzione della larghezza (asse $y$) può causare una lieve imperfezione nella misura.
+dove $l/t \gg w/t \gg 2$. Per semplificare l'analisi teorica, per una lastra lunga e sottile di questo tipo, si possono trascurare le vibrazioni lungo le direzioni della larghezza (asse $y$) e dello spessore (asse $z$), e il problema si riduce a un problema di vibrazione monodimensionale. Pertanto, rimuoviamo il pedice ridondante e indichiamo semplicemente $d_{31}$ come $d$. Negli esperimenti D ed E, la vibrazione trascurata lungo la direzione della larghezza (asse $y$) può causare una lieve imperfezione nella misurazione.
 
-La piastrina di PZT si comporta come un condensatore puro (con capacità $C$ da A.1) quando è pilotata da segnali a bassa frequenza. Tuttavia, all'aumentare della frequenza, la vibrazione della piastrina di PZT ne modifica significativamente il comportamento circuitale. A certe frequenze chiamate **frequenze di risonanza**, la piastrina vibra fortemente e la sua impedenza raggiunge un minimo. Insieme alle frequenze di risonanza, vi sono anche frequenze in cui l'impedenza raggiunge un massimo, che chiamiamo **frequenze di antirisonanza**.
+La piastra PZT si comporta come un condensatore puro (con una capacità $C$ secondo A.1) quando viene eccitata da segnali a bassa frequenza. Tuttavia, all'aumentare della frequenza, la vibrazione della piastra PZT modifica in modo significativo il comportamento del suo circuito. A certe frequenze, dette **frequenze di risonanza**, la piastra vibra intensamente e la sua impedenza raggiunge un valore minimo. Insieme alle frequenze di risonanza, esistono anche delle frequenze in cui l'impedenza raggiunge un valore massimo; le chiamiamo **frequenze di antirisonanza**.
 
-La prima frequenza di risonanza $f_r$ della piastrina è associata al suo modo di vibrazione fondamentale lungo la direzione della lunghezza (asse $x$). In prossimità di $f_r$, la piastrina di PZT può essere approssimata da un semplice circuito, con due condensatori ($C_0$ e $C_1$) e un induttore ($L_1$) disposti come mostrato nella Figura 8.
+La prima frequenza di risonanza $f_r$ della piastra è associata al suo modo di vibrazione fondamentale lungo la direzione della lunghezza (asse $x$). In prossimità di $f_r$, la piastra PZT può essere approssimata da un semplice circuito, in cui due condensatori ($C_0$ e $C_1$) e un induttore ($L_1$) sono disposti come mostrato nella Figura 8.
 
 <!--fig:start-->
 ![[APhO_2015_exp_p13_f8.png]]
-*Figura 8. Il modello circuitale equivalente (in risposta a un pilotaggio con segnale esterno) della piastrina di PZT in prossimità della sua prima frequenza di risonanza. La piastrina di PZT vibra nel suo modo fondamentale. Nella condizione di bordo libero, il punto medio lungo la direzione della lunghezza è il nodo.*
+*Figura 8. Il modello di circuito equivalente (in risposta a un segnale di eccitazione esterno) della piastra PZT in prossimità della sua prima frequenza di risonanza. La piastra PZT vibra nel suo modo fondamentale. Nelle condizioni al contorno libere, il punto medio lungo la direzione della lunghezza è un nodo.*
 <!--fig:end-->
 
-**B.1** [1.0 pts]
-Ricavare le espressioni per la frequenza di risonanza $f_r$ e la frequenza di antirisonanza $f_a$ del circuito equivalente.
+**B.1** [1,0 punti]
+Deriva le espressioni per la frequenza di risonanza $f_r$ e la frequenza di antirisonanza $f_a$ del circuito equivalente.
 
-Il coefficiente piezoelettrico $d$ può essere calcolato con la seguente formula:
+Il coefficiente piezoelettrico $d$ può essere calcolato mediante la seguente formula:
 
 $$d = \sqrt{\dfrac{\varepsilon_0\,\varepsilon_r}{128\,f_r^4\,l^2\,\rho\left[\dfrac{1}{(2\pi f_a)^2 - (2\pi f_r)^2} + \dfrac{1}{32 f_r^2}\right]}}\,.$$
 
-Ora eseguiamo l'esperimento per localizzare $f_r$ e $f_a$. Vedi gli schemi circuitali nella Figura 9. Manteniamo costante l'ampiezza di uscita (la tensione $V$) del generatore di segnali, in modo che l'impedenza della piastrina di PZT sia correlata alla corrente alternata nel circuito.
+Ora eseguiamo l'esperimento per localizzare $f_r$ e $f_a$. Si vedano gli schemi del circuito nella Figura 9. Manteniamo costante l'ampiezza di uscita (la tensione $V$) del generatore di segnali, in modo che l'impedenza della piastra PZT correli con la corrente alternata nel circuito.
 
 <!--fig:start-->
 ![[APhO_2015_exp_p14_f9.png]]
-*Figura 9. Schemi circuitali per misurare le frequenze di risonanza e antirisonanza.*
+*Figura 9. Schemi dei circuiti per la misurazione delle frequenze di risonanza e di antirisonanza.*
 <!--fig:end-->
 
-**B.2** [3.5 pts]
-Misurare la corrente alternata $I$ attraverso la piastrina di PZT in funzione della frequenza del segnale $f$. Disegnare la curva $I$–$f$ e trovare la frequenza di risonanza $f_r$ e la frequenza di antirisonanza $f_a$. Calcolare di conseguenza il coefficiente piezoelettrico $d$.
+**B.2** [3,5 punti]
+Misura la corrente alternata $I$ che attraversa la piastra PZT in funzione della frequenza del segnale $f$. Traccia la curva $I$–$f$ e determina la frequenza di risonanza $f_r$ e la frequenza di antirisonanza $f_a$. Calcola di conseguenza il coefficiente piezoelettrico $d$.
 
-Istruzioni:
-1. Collegare il generatore di segnali, il DMM e la piastrina di PZT secondo la Figura 9. Si noti che la piastrina di PZT deve essere bloccata nel punto medio lungo la direzione della lunghezza usando la pinza Kelvin, poiché il punto medio è il nodo nella condizione di bordo libero.
-2. L'ampiezza del segnale di uscita cambia poco con la frequenza se la manopola "Ampiezza" del generatore di segnali resta intatta. Tuttavia, il DMM potrebbe non rispondere a segnali con frequenza superiore a $40\ \mathrm{kHz}$. I dati oltre $40\ \mathrm{kHz}$ non sono richiesti.
-3. **Attenzione:** mantenere intatta la piastrina di PZT bloccata durante l'esperimento. Un lieve movimento può causare una deriva della lettura della corrente.
-4. **Attenzione:** come menzionato in A.1, si deve eseguire la misura a temperatura ambiente. Evitare il riscaldamento diretto della piastrina con la mano.
-5. **Attenzione:** se non si sente alcun suono acuto dalla piastrina in prova dopo aver spazzato la frequenza e si è fiduciosi del proprio setup di misura, si dovrebbe contattare l'organizzatore poiché gli strumenti potrebbero essere difettosi.
+Istruzioni: 1. Collegare il generatore di segnali, il multimetro digitale e la piastra PZT secondo la Figura 9. Si noti che la piastra PZT deve essere bloccata a metà lunghezza, nella direzione longitudinale, utilizzando la pinza Kelvin, poiché il punto medio è il nodo nella condizione al contorno libera. 2. L'ampiezza del segnale di uscita varia poco con la frequenza se la manopola "Amplitude" del generatore di segnali rimane invariata. Tuttavia, il multimetro digitale potrebbe non rispondere ai segnali con frequenza superiore a $40\ \mathrm{kHz}$. Non sono richiesti dati superiori a $40\ \mathrm{kHz}$. 3. **Attenzione:** mantenere intatta la piastra PZT bloccata durante l'esperimento. Un leggero spostamento potrebbe causare una deriva della lettura attuale. 4. **Attenzione:** come menzionato in A.1, si deve effettuare la misurazione a temperatura ambiente. Evitare di riscaldare direttamente la piastra con la mano. 5. **Attenzione:** se, dopo lo sweep di frequenza, non si sente alcun suono acuto provenire dalla piastra sottoposta a prova e si è certi della propria configurazione di misurazione, si deve contattare l'organizzatore, poiché gli strumenti potrebbero essere difettosi.
 
 ---
 
-### Esperimento C — La temperatura di Curie della piastrina di PZT [4.0 pts]
+### Esperimento C — La temperatura di Curie della piastra di PZT [4,0 punti]
 
-La maggior parte degli isolanti ha una suscettività dielettrica insensibile alle variazioni di temperatura. Tuttavia, la permettività relativa statica delle ceramiche PZT cambia con la temperatura secondo la relazione
+La maggior parte degli isolanti presenta una suscettività dielettrica insensibile alle variazioni di temperatura. Tuttavia, la permittività relativa statica delle ceramiche PZT varia con la temperatura secondo la relazione
 
 $$\varepsilon_r = A + \frac{B}{T - T_c}, \qquad \text{where } T > T_c.$$
 
-Qui $A$ e $B$ sono costanti indipendenti dalla temperatura. Questa relazione è nota come **legge di Curie–Weiss**. I parametri $B$ e $T_c$ sono chiamati rispettivamente **costante di Curie** e **temperatura di Curie**, in onore di Pierre Curie.
+Qui $A$ e $B$ sono costanti indipendenti dalla temperatura. Questa relazione è nota come **legge di Curie-Weiss**. I parametri $B$ e $T_c$ sono chiamati rispettivamente **costante di Curie** e **temperatura di Curie**, in onore di Pierre Curie.
 
-Una transizione di fase avviene alla temperatura di transizione $T_c$. Al di sopra di $T_c$, la sostanza è nella fase paraelettrica, in cui i dipoli elementari delle varie celle unitarie nel cristallo sono orientati casualmente. Al di sotto di $T_c$, i dipoli elementari interagiscono tra loro, dando origine a un campo interno che allinea i dipoli. In assenza di un campo elettrico applicato compare una polarizzazione spontanea. La permettività relativa al di sotto di $T_c$ è data da
+Si verifica una transizione di fase alla temperatura di transizione $T_c$. Al di sopra di $T_c$, la sostanza si trova nella fase paraelettrica, in cui i dipoli elementari delle varie celle unitarie del cristallo sono orientati casualmente. Al di sotto di $T_c$, i dipoli elementari interagiscono tra loro, generando un campo interno che allinea i dipoli. In assenza di un campo elettrico applicato, compare una polarizzazione spontanea. La permittività relativa al di sotto di $T_c$ è data da
 
 $$\varepsilon_r = 1 + \frac{B}{2(T_c - T)}, \qquad \text{where } T < T_c.$$
 
@@ -563,124 +555,101 @@ $$\varepsilon_r = 1 + \frac{B}{2(T_c - T)}, \qquad \text{where } T < T_c.$$
 *Pierre Curie.*
 <!--fig:end-->
 
-Dall'Esperimento A sappiamo che $\varepsilon_r \gg 1$. Possiamo trascurare il termine costante per ottenere un'approssimazione della permettività relativa statica come
+Dall'Esperimento A sappiamo che $\varepsilon_r \gg 1$. Possiamo trascurare il termine costante per ottenere un'approssimazione della permittività relativa statica pari a
 
 $$\varepsilon_r = \frac{B}{2(T_c - T)}, \qquad \text{where } T < T_c.$$
 
-Pertanto anche la capacità della piastrina di PZT ottenuta da A.1 può variare con la temperatura. Poiché la temperatura di Curie della piastrina di PZT è molto più alta della temperatura di ebollizione dell'acqua, ne stimeremo la temperatura di Curie mediante estrapolazione lineare.
+Pertanto, anche la capacità della piastra di PZT ottenuta da A.1 potrebbe variare con la temperatura. Poiché la temperatura di Curie della piastra di PZT è molto superiore alla temperatura di ebollizione dell'acqua, stimeremo la sua temperatura di Curie mediante estrapolazione lineare.
 
-**C.1** [1.5 pts]
-Ora misurare la capacità della piastrina di PZT a varie temperature e registrare i dati.
+**C.1** [1,5 punti]
+Ora misura la capacità della piastra PZT a varie temperature e registra i dati.
 
-Istruzioni:
-1. Usare il cavo con due spine a banana e due pinze a coccodrillo per collegare la piastrina di PZT al DMM. Prestare attenzione alla polarità delle due pinze a coccodrillo durante il bloccaggio della piastrina di PZT. Non usare la pinza Kelvin perché la sua plastica ABS si ammorbidisce se riscaldata.
-2. Mettere la piastrina di PZT dentro il sacchetto di plastica. Usare la clip di plastica per stringere il cavo e il sacchetto. **Attenzione:** un lato del sacchetto è aperto. Non strappare l'altro lato!
-3. Versare l'$1.5\ \mathrm{L}$ di acqua in bottiglia nel bagno ad acqua. Immergere il sacchetto di plastica nell'acqua. Usare il ciottolo per tenere il sacchetto di plastica nell'acqua.
-4. Accendere il bagno ad acqua e impostare la temperatura obiettivo. **Attenzione:** è severamente vietato accendere lo strumento se l'unità riscaldante non è coperta dall'acqua.
-5. **Attenzione:** fare molta attenzione all'acqua calda nel bagno. Ricordare che l'acqua a temperature superiori a $50\ ^\circ\mathrm{C}$ può provocare ustioni. Per sicurezza non impostare la temperatura a un valore superiore a $90\ ^\circ\mathrm{C}$.
-6. La temperatura salirà lentamente. Registrare la capacità $C$ della piastrina di PZT a diverse temperature.
-7. Spegnere il bagno ad acqua e staccare il cavo di alimentazione dalla presa quando la misura è terminata.
-8. **Suggerimento:** per velocizzare l'esperimento, si può scegliere di impostare la temperatura obiettivo a $90\ ^\circ\mathrm{C}$ e registrare la capacità mentre la temperatura sale.
+Istruzioni: 1. Utilizzare il cavo con due spinotti banana e due pinze a coccodrillo per collegare la piastra PZT al multimetro digitale. Prestare attenzione alla polarità delle due pinze a coccodrillo quando si fissa la piastra PZT. Non utilizzare la pinza Kelvin perché le sue plastiche ABS si ammorbidiscono quando vengono riscaldate. 2. Mettere la piastra PZT all'interno del sacchetto di plastica. Utilizzare la clip di plastica per fissare il cavo e il sacchetto. **Avvertenza:** un lato del sacchetto è aperto. Non strappare l'altro lato! 3. Versare l'acqua in bottiglia $1.5\ \mathrm{L}$ nel bagno d'acqua. Immergere il sacchetto di plastica nell'acqua. Utilizzare il ciottolo per tenere il sacchetto di plastica nell'acqua. 4. Accendere il bagno d'acqua e impostare la temperatura di destinazione. **Avvertenza:** è strettamente vietato accendere la macchina se l'unità di riscaldamento non è coperta d'acqua. 5. **Avvertenza:** prestare molta attenzione all'acqua calda nel bagno d'acqua. Ricordare che l'acqua a temperature superiori a $50\ ^\circ\mathrm{C}$ può causare ustioni. Per motivi di sicurezza, si prega di non impostare una temperatura superiore a $90\ ^\circ\mathrm{C}$. 6. La temperatura aumenterà lentamente. Si prega di registrare la capacità $C$ della piastra PZT a diverse temperature. 7. Spegnere il bagno d'acqua e staccare il cavo di alimentazione dalla presa di corrente al termine della misurazione. 8. **Suggerimento:** per accelerare l'esperimento, si può scegliere di impostare la temperatura di destinazione a $90\ ^\circ\mathrm{C}$ e registrare la capacità man mano che la temperatura aumenta.
 
-**C.2** [2.5 pts]
-Analizzare i dati, disegnare un grafico opportuno e calcolare di conseguenza la temperatura di Curie.
+**C.2** [2,5 punti]
+Analizza i dati, traccia un grafico appropriato e calcola di conseguenza la temperatura di Curie.
 
 ---
 
-### Esperimento D — Applicazione: misura della velocità del suono nell'alluminio [6.5 pts]
+### Esperimento D — Applicazione: misurazione della velocità del suono nell'alluminio [6,5 punti]
 
-Nei solidi, il suono può essere trasmesso sia come onde longitudinali sia come onde trasversali. I movimenti del mezzo responsabili dei due tipi di onde sono illustrati di seguito.
+Nei solidi, il suono può propagarsi sia come onde longitudinali sia come onde trasversali. Di seguito sono illustrati i movimenti del mezzo responsabili dei due tipi di onde.
 
 <!--fig:start-->
 ![[APhO_2015_exp_p17_f10.png]]
 *Figura 10. Onde longitudinali e trasversali nei solidi.*
 <!--fig:end-->
 
-Nelle **onde longitudinali**, l'oscillazione avviene nella direzione longitudinale, ovvero la direzione di propagazione dell'onda. Le onde longitudinali possono essere generate nei liquidi, oltre che nei solidi, perché l'energia viaggia attraverso la struttura atomica per mezzo di una serie di movimenti di compressione ed espansione.
+Nelle **onde longitudinali**, l'oscillazione avviene nella direzione longitudinale o nella direzione di propagazione dell'onda. Le onde longitudinali possono essere generate nei liquidi così come nei solidi, poiché l'energia si propaga attraverso la struttura atomica tramite una serie di movimenti di compressione ed espansione.
 
-Nelle **onde trasversali**, lo spostamento del mezzo è perpendicolare alla direzione di propagazione dell'onda. Le onde trasversali richiedono un mezzo solido per la propagazione e non possono propagarsi efficacemente nei liquidi o nei gas.
+Nelle **onde trasversali**, lo spostamento del mezzo è perpendicolare alla direzione di propagazione dell'onda. Le onde trasversali richiedono un mezzo solido per propagarsi e non possono propagarsi efficacemente nei liquidi o nei gas.
 
-In questo esperimento, misureremo le velocità delle onde longitudinali e trasversali del suono in una barra di alluminio. Misureremo prima la velocità dell'onda trasversale, e poi la velocità dell'onda longitudinale.
+In questo esperimento, misureremo le velocità delle onde sonore longitudinali e trasversali in una barra di alluminio. Misureremo prima la velocità dell'onda trasversale, poi quella dell'onda longitudinale.
 
-**D.1** [0.6 pts]
-Si assuma che la lunghezza della barra di alluminio sia $L$ e la velocità dell'onda sia $u$. Nella condizione di bordo libero, ricavare l'equazione per le frequenze $f_n$ delle onde stazionarie (risonanti) lungo la barra lunga. Poi ricavare l'equazione per la velocità dell'onda $u$ a partire da $f_n$.
+**D.1** [0,6 punti]
+Si assuma che la lunghezza della barra di alluminio sia $L$ e che la velocità dell'onda sia $u$. Sotto la condizione al contorno libera, si ricavi l'equazione per le frequenze $f_n$ delle onde stazionarie (risonanti) lungo la barra lunga. Successivamente, si ricavi l'equazione per la velocità dell'onda $u$ a partire da $f_n$.
 
-Ora, usiamo una piastrina di PZT come trasduttore per produrre onde sonore nella barra di alluminio, e usiamo un'altra piastrina di PZT come sensore di vibrazione per rilevare le onde sonore riflesse.
+Ora, utilizziamo una piastra PZT come trasduttore per generare onde sonore all'interno della barra di alluminio, e utilizziamo un'altra piastra PZT come sensore di vibrazione per rilevare le onde sonore riflesse.
 
-Prima misuriamo la velocità dell'onda trasversale. Come discusso nell'Esperimento B, la vibrazione lungo la direzione della lunghezza è dominante. Posizioniamo il trasduttore e il sensore a un'estremità della barra, come illustrato nella Figura 11. La vibrazione del trasduttore si propagherà nella barra tramite attrito, formando onde trasversali.
+Innanzitutto misuriamo la velocità dell'onda trasversale. Come discusso nell'Esperimento B, la vibrazione lungo la direzione della lunghezza è dominante. Posizioniamo il trasduttore e il sensore all'estremità della barra, come illustrato nella Figura 11. La vibrazione del trasduttore si propagherà all'interno della barra per attrito, formando onde trasversali.
 
 <!--fig:start-->
 ![[APhO_2015_exp_p18_f11.png]]
-*Figura 11. Illustrazione del setup per misurare la velocità dell'onda trasversale (vista dall'alto).*
+*Figura 11. Illustrazione della configurazione per la misurazione della velocità dell'onda trasversale (vista in pianta).*
 <!--fig:end-->
 
-**D.2** [1.6 pts]
-Usare il metro a nastro d'acciaio per leggere la lunghezza $L$ della barra di alluminio. Ripetere la misura più volte e calcolare la media e l'errore standard.
+**D.2** [1,6 punti]
+Utilizzare il metro a nastro d'acciaio per leggere la lunghezza $L$ della barra di alluminio. Si prega di ripetere la misurazione più volte e di calcolare la media e l'errore standard.
 
-Mentre si cambia la frequenza delle onde sonore prodotte dal trasduttore, registrare i valori di picco monitorati dal sensore. Disegnare uno spettro contenente tutti i picchi di risonanza misurati, simile a quello mostrato nella Figura 12.
+Mentre si modifica la frequenza delle onde sonore prodotte dal trasduttore, registrare i valori di picco monitorati dal sensore. Tracciare uno spettro contenente tutti i picchi di risonanza misurati, simile a quello mostrato nella Figura 12.
 
-Istruzioni:
-1. Seguire i passi da 2 a 4 per predisporre il setup sperimentale come illustrato nella Figura 11. Si noti che la scatola di plastica è specificamente progettata per alloggiare il setup.
-2. Collocare la barra di alluminio nella scanalatura lunga della scatola di plastica, e usare la gomma da cancellare per premere le piastrine di PZT contro un'estremità della barra di alluminio, come illustrato nella Figura 11. Le due piastrine non devono toccarsi.
-3. Mettere la molla sull'altra estremità della scanalatura per spingere delicatamente la barra contro le piastrine di PZT.
-4. Collegare una piastrina di PZT al generatore di segnali come trasduttore. Collegare l'altra piastrina di PZT al DMM come sensore. Prestare attenzione alla polarità quando si usano le pinze a coccodrillo.
-5. La piastrina di PZT è fragile e non c'è scorta di ricambio.
-6. Usare i tappi per le orecchie se si è infastiditi dal suono acuto.
-7. Si raccomanda di spazzare la frequenza nell'intervallo tra $0$ e $40\ \mathrm{kHz}$.
+Istruzioni: 1. Seguire i passaggi da 2 a 4 per disporre la configurazione sperimentale come illustrato nella Figura 11. Si noti che la scatola di plastica è progettata appositamente per contenere la configurazione. 2. Collocare la barra di alluminio nel canale lungo della scatola di plastica e usare la gomma per premere le piastre PZT contro un'estremità della barra di alluminio, come illustrato nella Figura 11. Le due piastre non devono toccarsi. 3. Mettere la molla sull'altra estremità del canale per spingere delicatamente la barra contro le piastre PZT. 4. Collegare una piastra PZT al generatore di segnali come trasduttore. Collegare l'altra piastra PZT al multimetro digitale come sensore. Prestare attenzione alla polarità quando si usano le pinze a coccodrillo. 5. La piastra PZT è fragile e non è disponibile alcuna piastra di ricambio. 6. Usare tappi per le orecchie se il suono acuto vi infastidisce. 7. Si raccomanda di eseguire una scansione della frequenza nell'intervallo compreso tra $0$ e $40\ \mathrm{kHz}$.
 
 <!--fig:start-->
 ![[APhO_2015_exp_p19_f12.png]]
 *Figura 12. Spettro esemplificativo che mostra tutti i picchi di risonanza.*
 <!--fig:end-->
 
-**D.3** [1.4 pts]
-Identificare i picchi di risonanza che verosimilmente derivano dalle onde trasversali. Calcolare di conseguenza la velocità dell'onda trasversale e svolgere l'analisi degli errori.
+**D.3** [1,4 punti]
+Identificare i picchi di risonanza che probabilmente derivano dalle onde trasversali. Calcolare di conseguenza la velocità delle onde trasversali ed effettuare l'analisi degli errori.
 
-> **Attenzione:** potrebbero esserci picchi irrilevanti causati dall'imperfezione del setup sperimentale, ad esempio una condizione di bordo libero imperfetta. Occorre esprimere un giudizio e ignorare i picchi irrilevanti durante l'analisi.
+> **Attenzione:** potrebbero esserci picchi irrilevanti causati dall'imperfezione della configurazione sperimentale, ad esempio da una condizione al contorno libera non perfetta. È necessario valutare la situazione e ignorare i picchi irrilevanti durante l'analisi.
 
-Cambiando il tipo di contatto tra le piastrine di PZT e la barra, possiamo anche misurare la velocità dell'onda longitudinale nella barra. Fissare il trasduttore e il sensore alla barra come illustrato nella Figura 13. La vibrazione lungo la direzione della lunghezza del trasduttore si propagherà nella barra tramite compressione, formando onde longitudinali.
+Modificando lo stile di contatto tra le piastre PZT e la sbarra, possiamo anche misurare la velocità dell'onda longitudinale nella sbarra. Fissare il trasduttore e il sensore alla sbarra come illustrato nella Figura 13. Le vibrazioni lungo la direzione longitudinale del trasduttore si propagheranno nella sbarra per compressione, formando onde longitudinali.
 
 <!--fig:start-->
 ![[APhO_2015_exp_p20_f13.png]]
-*Figura 13. Illustrazione del setup per misurare la velocità dell'onda longitudinale.*
+*Figura 13. Illustrazione della configurazione per misurare la velocità dell'onda longitudinale.*
 <!--fig:end-->
 
-Come discusso nell'Esperimento B, sebbene la vibrazione lungo la direzione della lunghezza sia dominante, esistono anche vibrazioni lungo altre direzioni, che potrebbero produrre onde sonore nella barra e introdurre picchi di risonanza aggiuntivi anche nello spettro. Si noti che le vibrazioni lungo altre direzioni introducono solo onde trasversali. Pertanto i picchi di risonanza aggiuntivi non coincideranno con i picchi causati dalle onde stazionarie longitudinali.
+Come discusso nell'Esperimento B, sebbene la vibrazione lungo la direzione della lunghezza sia dominante, esistono anche vibrazioni lungo altre direzioni, le quali potrebbero generare onde sonore all'interno della sbarra e introdurre ulteriori picchi di risonanza nello spettro. Si noti che le vibrazioni lungo altre direzioni introducono soltanto onde trasversali. Pertanto, gli ulteriori picchi di risonanza non coincideranno con i picchi causati dalle onde stazionarie longitudinali.
 
-**D.4** [1.5 pts]
-Mentre si cambia la frequenza delle onde sonore prodotte dal trasduttore, registrare i valori di picco monitorati dal sensore. Disegnare uno spettro contenente tutti i picchi di risonanza misurati, simile a quello mostrato nella Figura 12.
+**D.4** [1,5 punti]
+Mentre si modifica la frequenza delle onde sonore prodotte dal trasduttore, registrare i valori di picco monitorati dal sensore. Disegnare uno spettro contenente tutti i picchi di risonanza misurati, simile a quello mostrato nella Figura 12.
 
-Istruzioni:
-1. Seguire i passi da 2 a 5 per predisporre il setup sperimentale come illustrato nella Figura 13. Si noti che la scatola di plastica è specificamente progettata per alloggiare il setup.
-2. Allineare le due piastrine di PZT nelle due fessure strette, rispettivamente, a un'estremità della scatola di plastica.
-3. Con la barra di alluminio lunga nella scanalatura, usare la gomma da cancellare come cuscinetto per premere le piastrine di PZT contro un'estremità della barra.
-4. Inserire la molla nell'altra estremità per spingere delicatamente la barra contro le piastrine di PZT.
-5. Collegare una piastrina di PZT al generatore di segnali come trasduttore. Collegare l'altra piastrina di PZT al DMM come sensore. Notare la polarità quando si usano le pinze a coccodrillo.
-6. **Attenzione:** il tipo di contatto tra le piastrine di PZT e la barra è cruciale. Fare in modo che i bordi delle piastrine di PZT siano in pieno contatto con il fianco della barra, così da evitare un contatto puntuale o parziale.
-7. **Attenzione:** se si trovano troppi picchi di risonanza nello spettro, si può provare a ridurre l'ampiezza del segnale dal generatore di segnali e/o allentare leggermente la pressione tra le piastrine di PZT e la barra per ridurre la produzione di onde trasversali. Si può anche provare a rimuovere la molla sull'altra estremità se il contatto tra le piastrine di PZT e la barra è ancora buono senza la molla.
-8. Si raccomanda di spazzare la frequenza tra $0$ e $40\ \mathrm{kHz}$.
+Istruzioni: 1. Seguire i passaggi da 2 a 5 per disporre la configurazione sperimentale come illustrato nella Figura 13. Si noti che la scatola di plastica è progettata appositamente per ospitare la configurazione. 2. Allineare le due piastre PZT, rispettivamente, nelle due fessure sottili all'estremità di un lato della scatola di plastica. 3. Con la lunga barra di alluminio inserita nel solco, utilizzare la gomma come cuscinetto per premere le piastre PZT contro un'estremità della barra. 4. Inserire la molla sull'altra estremità per spingere delicatamente la barra contro le piastre PZT. 5. Collegare una piastra PZT al generatore di segnali come trasduttore. Collegare l'altra piastra PZT al multimetro digitale come sensore. Prestare attenzione alla polarità quando si utilizzano le pinze a coccodrillo. 6. **Attenzione:** lo stile di contatto tra le piastre PZT e la barra è fondamentale. Assicurarsi che i bordi delle piastre PZT siano a pieno contatto con il fianco della barra, per evitare un contatto puntiforme o parziale. 7. **Attenzione:** se si riscontrano troppi picchi di risonanza nello spettro, si può provare a ridurre l'ampiezza del segnale proveniente dal generatore di segnali e/o a allentare leggermente la pressione tra le piastre PZT e la barra, per ridurre la generazione di onde trasversali. Si può anche provare a rimuovere la molla sull'altra estremità, se il contatto tra le piastre PZT e la barra è comunque adeguato senza la molla. 8. Si raccomanda di eseguire una scansione in frequenza tra $0$ e $40\ \mathrm{kHz}$.
 
-**D.5** [1.4 pts]
-Confrontando con il risultato di D.2, identificare i picchi di risonanza causati dalle onde trasversali. Selezionare i picchi di risonanza che derivano dalle onde longitudinali e calcolare di conseguenza la velocità dell'onda longitudinale. Svolgere l'analisi degli errori.
+**D.5** [1,4 punti]
+Confronta con il risultato in D.2, identifica i picchi di risonanza causati dalle onde trasversali. Seleziona i picchi di risonanza derivanti dalle onde longitudinali e calcola di conseguenza la velocità dell'onda longitudinale. Effettua l'analisi degli errori.
 
 ---
 
-### Esperimento E — Applicazione: localizzazione di un difetto in una barra di alluminio [2.0 pts]
+### Esperimento E — Applicazione: localizzazione di un difetto in una barra di alluminio [2,0 punti]
 
 <!--fig:start-->
 ![[APhO_2015_exp_p22_f14.png]]
-*Figura 14. Illustrazione del setup per localizzare un difetto in una barra di alluminio.*
+*Figura 14. Illustrazione della configurazione per individuare un difetto in una barra di alluminio.*
 <!--fig:end-->
 
-Dopo aver conosciuto la velocità dell'onda longitudinale dall'Esperimento D, qui tentiamo di localizzare un difetto realizzato artificialmente, un taglio profondo, lungo la barra di alluminio lunga.
+Dopo aver determinato la velocità dell'onda longitudinale nell'Esperimento D, qui cerchiamo di individuare, lungo la lunga barra di alluminio, un difetto creato artificialmente, ossia un taglio profondo.
 
-Le onde sonore attraverso i materiali solidi sono state usate per rilevare cricche nascoste, vuoti e altre discontinuità interne in metalli, compositi, plastiche e ceramiche. I controlli industriali a ultrasuoni si eseguono generando ripetutamente un breve impulso di alcuni megahertz con ampiezza fino a diverse centinaia di volt per pilotare il trasduttore, e poi amplificando il segnale ricevuto per vedere se vi è qualche riflessione da un difetto. Questo è tecnicamente troppo complicato per il nostro setup attuale. Invece, come semplice dimostrazione, usiamo di nuovo il metodo risonante per rilevare un taglio profondo e piatto nella barra. A differenza del caso dell'Esperimento D, le onde sonore saranno rimbalzate indietro nel punto del taglio profondo invece che all'estremità lontana della barra. Pertanto la disposizione dei picchi di risonanza nello spettro sarà diversa da quella dell'Esperimento D, il che può essere il criterio per localizzare il punto del taglio profondo. La rilevazione può essere fatta usando le onde longitudinali.
+Le onde sonore che si propagano attraverso i materiali solidi sono state impiegate per rilevare crepe nascoste, cavità e altre discontinuità interne nei metalli, nei materiali compositi, nelle materie plastiche e nelle ceramiche. I test ultrasonici industriali vengono eseguiti generando ripetutamente un breve impulso di diversi megahertz con un'ampiezza fino a diverse centinaia di volt per azionare il trasduttore, e poi amplificando il segnale ricevuto per verificare se vi sia qualche riflessione proveniente da un difetto. Tecnicamente, ciò è troppo complicato per la nostra configurazione attuale. Invece, come semplice dimostrazione, utilizziamo di nuovo il metodo risonante per rilevare un taglio profondo e piatto sull'asta. A differenza di quanto avviene nell'Esperimento D, le onde sonore verranno rimandate indietro nel punto del taglio profondo anziché all'estremità lontana dell'asta. Pertanto, la disposizione dei picchi di risonanza nello spettro sarà diversa da quella dell'Esperimento D, e ciò potrà costituire il criterio per localizzare il punto del taglio profondo. Il rilevamento può essere effettuato utilizzando onde longitudinali.
 
-**E.1** [1.2 pts]
-Mentre si cambia la frequenza delle onde sonore prodotte dal trasduttore, registrare i valori di picco monitorati dal sensore. Disegnare uno spettro contenente tutti i picchi di risonanza misurati, simile a quello mostrato nella Figura 12.
+**E.1** [1,2 punti]
+Mentre si modifica la frequenza delle onde sonore prodotte dal trasduttore, registrare i valori di picco monitorati dal sensore. Tracciare uno spettro contenente tutti i picchi di risonanza misurati, simile a quello mostrato nella Figura 12.
 
-**E.2** [0.8 pts]
-Nello spettro misurato, identificare i picchi di risonanza corrispondenti alla presenza del taglio profondo. Stimare la distanza dal punto del taglio all'estremità della barra che è in contatto con le piastrine di PZT.
+**E.2** [0,8 punti]
+Nel spettro misurato, identificare i picchi di risonanza corrispondenti all'esistenza del taglio profondo. Stimare la distanza dallo spot del taglio all'estremità dell'asta a contatto con le piastre PZT.
 
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1yQ9dA9qBEEjkxRMzbEH_Rp4pVpVEPPZu/view)
 **Topic:** [[Circuits]], [[Oscillations & Waves]]

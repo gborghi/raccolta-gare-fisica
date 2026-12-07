@@ -37,16 +37,11 @@ Qual è la velocità dopo 6 s ?
 
 <div class="qlang-split" data-lang="en"></div>
 
-Q1
-The acceleration chart is shown in Figure
-time of an object that starts from a stationary to a time
-$t = 0$.
-•
-What 's the speed after 6 seconds ?
+Q1 The figure shows the acceleration–time graph of an object that starts from rest at time $t = 0$. • What is the velocity after 6 s?
 
 <!--fig:start-->
 ![[_attachments/2liv22T-quesiti/2liv22T-quesiti_p2_f1.png]]
-*time-acceleration chart subject to stop*
+*acceleration-time graph for an object at rest*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]]
@@ -85,15 +80,11 @@ Quale potenza viene fornita al circuito quando l’interruttore è chiuso?
 
 <div class="qlang-split" data-lang="en"></div>
 
-Q2
-In the circuit shown, a power supply maintains a constant potential difference between A and B. The two resistors have resistance $R$ and $3R$. When
-The S switch is open, the power supply provides the circuit with a power of 30 W.
-•
-What power is supplied to the circuit when the switch is closed?
+Q2 In the circuit shown in the figure, a power supply maintains a constant potential difference between A and B. The two resistors have resistances $R$ and $3R$. When switch S is open, the power supply delivers 30 W to the circuit. • What power is delivered to the circuit when the switch is closed?
 
 <!--fig:start-->
 ![[_attachments/2liv22T-quesiti/2liv22T-quesiti_p2_f2.png]]
-*circuit with S-switch and R 3R resistors *
+*circuit with switch S and resistors R 3R*
 <!--fig:end-->
 
 **Topic:** [[Circuits]]
@@ -133,16 +124,11 @@ Qual è la lunghezza delle molle?
 
 <div class="qlang-split" data-lang="en"></div>
 
-Q3
-Two identical springs of negligible mass, rest length $\ell_0 = 20\ \text{cm}$ and
-elastic constant $k = 60\ \text{N}\,\text{m}^{-1}$, are fixed to a ceiling and placed in parallel
-As shown in the figure. At their lower end a homogeneous block of 12 N weight is suspended
-•
-What is the length of the springs?
+Q3 Two identical springs, with negligible mass, a resting length of $\ell_0 = 20\ \text{cm}$ and a spring constant of $k = 60\ \text{N}\,\text{m}^{-1}$, are fixed to a ceiling and arranged in parallel as shown in the figure. A homogeneous block weighing 12 N is suspended from their lower ends. What is the length of the springs?
 
 <!--fig:start-->
 ![[_attachments/2liv22T-quesiti/2liv22T-quesiti_p3_f3.png]]
-*two springs parallel to the hanging block*
+*two springs in parallel with a suspended block*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]], [[Oscillations & Waves]]
@@ -220,17 +206,11 @@ ingrandito per renderlo ben visibile.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Q5
-The figure represents a metallic building photographed at a great distance with a telephoto lens pointed in a horizontal direction.
-At half the height of the great hemispheric dome the image of the Sun appears.
-•
-What was the angle of the sun's height on the horizon at that moment?
-NOTE: In fact the Sun would appear on the dome as a small bright spot; in the figure it was
-It's magnified to make it visible.
+Q5 The figure shows a metal building photographed from a great distance with a telephoto lens pointed horizontally. At half the height of the large hemispherical dome, the image of the Sun appears. • What was the Sun's angular altitude above the horizon at that instant? NOTE: In reality, the Sun would appear on the dome as a small bright point; in the figure, it has been enlarged to make it clearly visible.
 
 <!--fig:start-->
 ![[_attachments/2liv22T-quesiti/2liv22T-quesiti_p3_f4.png]]
-*building with a hemispheric dome image Sun*
+*building with a hemispherical dome, Sun image*
 <!--fig:end-->
 
 **Topic:** [[Geometric Optics]]
@@ -266,13 +246,7 @@ distanza una dall’altra?
 
 <div class="qlang-split" data-lang="en"></div>
 
-Q6
-Three identical particles of mass $m = 2 \times 10^{-12}$ g and charge $q = 2$ nC, initially stationary at large
-They are fixed at the vertices of an equilateral triangle. The work required for
-This operation is $L = 30$ nJ.
-•
-If the three particles are left free to move at the same time, what velocities do they reach at great
-distance from each other?
+Q6 Three identical particles with mass $m = 2 \times 10^{-12}$ g and charge $q = 2$ nC, initially at rest and far apart from one another, are fixed at the vertices of an equilateral triangle. The work required for this operation is $L = 30$ nJ. • If the three particles are released to move at the same instant, what speed do they attain when they are far apart from one another?
 
 **Topic:** [[Conservation of Energy]], [[Electrostatics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Coulomb's Law (metodo)|Coulomb's Law]]
@@ -306,12 +280,7 @@ Quale frazione d’aria è fuoriuscita dalla ruota della bicicletta?
 
 <div class="qlang-split" data-lang="en"></div>
 
-Q7
-The air chamber of a bicycle wheel contains 11.2 $\text{dm}^3$ of air (which can be treated as
-The gas is at a pressure of $5 \times 10^5$ Pa and a temperature of $9\ ^\circ\text{C}$. After a bicycle ride, the
-The volume of air has increased by 7%, the pressure is approximately $4 \times 10^5$ Pa and the temperature is $15\ ^\circ\text{C}$.
-•
-What is the amount of air that leaks out of the bicycle wheel?
+Q7 The inner tube of a bicycle wheel contains 11.2 $\text{dm}^3$ of air (which can be treated as an ideal gas) at a pressure of $5 \times 10^5$ Pa and a temperature of $9\ ^\circ\text{C}$. After a bicycle ride, the volume of air has increased by 7%, the pressure is about $4 \times 10^5$ Pa, and the temperature is $15\ ^\circ\text{C}$. • What fraction of the air has escaped from the bicycle wheel?
 
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]]
@@ -356,21 +325,11 @@ In condizioni stazionarie determinare $T_\text{G}$.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Q8
-Two cylindrical rods, joined together as in
-Figure: conducting heat between a temperature $T_1 = 470\ ^\circ\text{C}$ and a temperature
-$T_2 = -20\ ^\circ\text{C}$ (mantenute costanti).
-The entire side surface of the system is covered with material.
-The insulation.
-The first bar has a length $\ell$, diameter $d$ and thermal conduction coefficient $k$; the second has the same
-length, double diameter and coefficient $k' = 3k/2$.
-The G connection joint, due to its small thickness and high conduction coefficient, can be considered at uniform temperature $T_\text{G}$.
-•
-In stationary conditions determine $T_\text{G}$.
+Q8 Two cylindrical bars, connected as shown in the figure, conduct heat between an environment at temperature $T_1 = 470\ ^\circ\text{C}$ and one at temperature $T_2 = -20\ ^\circ\text{C}$ (both maintained constant). The entire lateral surface of the system is covered with insulating material. The first bar has length $\ell$, diameter $d$, and thermal conductivity coefficient $k$; the second has the same length, twice the diameter, and coefficient $k' = 3k/2$. Due to its small thickness and high thermal conductivity, the connecting joint G can be regarded as being at a uniform temperature $T_\text{G}$. • Under steady-state conditions, determine $T_\text{G}$.
 
 <!--fig:start-->
 ![[_attachments/2liv22T-quesiti/2liv22T-quesiti_p3_f5.png]]
-*two series of cylindrical bars of thermal conduction *
+*two cylindrical bars in series for heat conduction*
 <!--fig:end-->
 
 **Topic:** [[Thermodynamics]]
@@ -378,6 +337,7 @@ In stationary conditions determine $T_\text{G}$.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1FOgupzhLh6AHQ1AocoVdS-b9d4d8wx91/view)
+**Answer:** **T_G = 50 °C** \* · *doubtful answer: deduced, not official*
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/18S5KIElwRSHBZbN-FFH1Rr6mXB6J1rRY/view)
 
 
@@ -418,6 +378,8 @@ Q9 A spacecraft of mass $m$ is in a circular orbit of radius $R$ around Earth. T
 **Objects:** [[Satellite (object)|Satellite]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1FOgupzhLh6AHQ1AocoVdS-b9d4d8wx91/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/18S5KIElwRSHBZbN-FFH1Rr6mXB6J1rRY/view)
+
+
 
 <span class="atom-split" id="q10" data-atom="q10" data-title="OII 2022 2° Livello — Problema 10" data-tags="nazione/italia,tipo-gara/individuale,livello/2-livello,difficolta/3,multidisciplina/mono,topic/electrostatics,argomento/meccanica"></span>
 
@@ -566,121 +528,13 @@ Salvo diversa indicazione esplicita, questi dati si potranno utilizzare anche ad
 
 <div class="qlang-split" data-lang="en"></div>
 
-Q10 On a flat square plate, with side $\ell$ and negligible thickness, a positive electric charge $Q$ is distributed uniformly. A conducting plate, as extensive as the previous one, uncharged and isolated, is placed parallel to the first at a distance $d \ll \ell$.
-•
-At equilibrium, what are the induced charges on the two surfaces of the conducting plate, if this has a thickness $s \ll \ell$?
-Material prepared by the Group
-NOTE: This material may be used, reproduced, distributed, and communicated to the public under the following two conditions: cite the source; do not use the material, even partially, for commercial purposes.
+Q10 On a flat square plate with side $\ell$ and negligible thickness, a positive electric charge $Q$ is uniformly distributed. A conducting plate of the same extent as the previous one, discharged and insulated, is placed parallel to the first plate at a distance $d \ll \ell$. • At equilibrium, what are the values of the induced charges on the two surfaces of the conducting plate if this plate has a thickness $s \ll \ell$? Material prepared by the Group NOTA BENE: This material may be used, reproduced, distributed, and communicated to the public under the following two conditions: cite the source; do not use the material, even partially, for commercial purposes.
 
-Table of Physical Constants
-Primary Physical Constants
-[ Exact values by definition – (26.CGPM/16.11.2018) ]
-CONSTANT
-SYMB.
-VALUE
-UNIT
-Speed of light in vacuum c
-$2.997\,924\,58 \times 10^8$
-$\text{m}\,\text{s}^{-1}$
-Elementary charge e
-$1.602\,176\,634 \times 10^{-19}$
-C
-Planck constant h
-$6.626\,070\,15 \times 10^{-34}$
-J s
-Boltzmann constant k
-$1.380\,649 \times 10^{-23}$
-$\text{J}\,\text{K}^{-1}$
-Avogadro constant
-$N_\text{A}$
-$6.022\,140\,76 \times 10^{23}$
-$\text{mol}^{-1}$
-Other Physical Constants †
-Electron mass
-$m_\text{e}$
-$9.1094 \times 10^{-31}$ kg
-$= 5.1100 \times 10^2$
-$\text{keV}\,c^{-2}$
-Proton mass
-$m_\text{p}$
-$1.67262 \times 10^{-27}$ kg
-$= 9.3827 \times 10^2$
-$\text{MeV}\,c^{-2}$
-Neutron mass
-$m_\text{n}$
-$1.67493 \times 10^{-27}$ kg
-$= 9.3955 \times 10^2$
-$\text{MeV}\,c^{-2}$
-Magnetic permeability of vacuum
-$\mu_0$
-$4\pi \times 10^{-7} = 1.25664 \times 10^{-6}$
-$\text{H}\,\text{m}^{-1}$
-Dielectric constant of vacuum: $1/(\mu_0 c^2)$
-$\varepsilon_0$
-$8.8542 \times 10^{-12}$
-$\text{F}\,\text{m}^{-1}$
-Electrostatic constant: $1/(4\pi\varepsilon_0)$
-$k_\text{es}$
-$c^2 \times 10^{-7} = 8.9876 \times 10^9$
-$\text{m}\,\text{F}^{-1}$
-Universal gas constant: $N_\text{A} k$
-R
-8.3145
-$\text{J}\,\text{mol}^{-1}\,\text{K}^{-1}$
-Faraday constant: $N_\text{A} e$
-F
-$9.6485 \times 10^4$
-$\text{C}\,\text{mol}^{-1}$
-Stefan–Boltzmann constant
-$\sigma$
-$5.6704 \times 10^{-8}$
-$\text{W}\,\text{m}^{-2}\,\text{K}^{-4}$
-Universal gravitation constant
-G
-$6.674 \times 10^{-11}$
-$\text{m}^3\,\text{kg}^{-1}\,\text{s}^{-2}$
-Standard atmospheric pressure
-$p_0$
-$1.01325 \times 10^5$
-Pa
-Standard temperature ($0\ ^\circ\text{C}$)
-$T_0$
-273.15
-K
-Molar volume of an ideal gas under standard conditions ($p_0$, $T_0$)
-$V_\text{m}$
-$2.2414 \times 10^{-2}$
-$\text{m}^3\,\text{mol}^{-1}$
-Atomic mass unit u
-$1.66054 \times 10^{-27}$ kg
-Table of data that may be needed †
-Acceleration of gravity (conventional value)
-g
-9.80665
-$\text{m}\,\text{s}^{-2}$
-Density of water (at $4\ ^\circ\text{C}$)⋆
-$\rho_\text{a}$
-$1.00000 \times 10^3$
-$\text{kg}\,\text{m}^{-3}$
-Specific heat of water (at $20\ ^\circ\text{C}$)⋆
-$c_\text{a}$
-$4.182 \times 10^3$
-$\text{J}\,\text{kg}^{-1}\,\text{K}^{-1}$
-Density of ice (at $0\ ^\circ\text{C}$)⋆
-$\rho_{\text{g},0}$
-$0.917 \times 10^3$
-$\text{kg}\,\text{m}^{-3}$
-Heat of fusion of ice
-$\lambda_\text{f}$
-$3.344 \times 10^5$
-$\text{J}\,\text{kg}^{-1}$
-Heat of vaporization of water (at $100\ ^\circ\text{C}$)⋆
-$\lambda_\text{v}$
-$2.257 \times 10^6$
-$\text{J}\,\text{kg}^{-1}$
-†
-Rounded values, to be considered exact in solving the Physics Olympiad tests.
-⋆
-Unless explicitly stated otherwise, these data may also be used at other temperatures without significant errors.
+Table of Physical Constants Primary Physical Constants [Exact values by definition – (26th CGPM/16.11.2018)] CONSTANT SYMBOL VALUE UNIT Speed of light in vacuum c $2.997\,924\,58 \times 10^8$ $\text{m}\,\text{s}^{-1}$ Elementary charge e $1.602\,176\,634 \times 10^{-19}$ C Planck constant h $6.626\,070\,15 \times 10^{-34}$ J s Boltzmann constant k $1.380\,649 \times 10^{-23}$ $\text{J}\,\text{K}^{-1}$ Avogadro constant $N_\text{A}$ $6.022\,140\,76 \times 10^{23}$ $\text{mol}^{-1}$ Other Physical Constants † Electron mass $m_\text{e}$ $9.1094 \times 10^{-31}$ kg $= 5.1100 \times 10^2$ $\text{keV}\,c^{-2}$ Proton mass $m_\text{p}$ $1.67262 \times 10^{-27}$ kg $= 9.3827 \times 10^2$ $\text{MeV}\,c^{-2}$ Neutron mass $m_\text{n}$ $1.67493 \times 10^{-27}$ kg $= 9.3955 \times 10^2$ $\text{MeV}\,c^{-2}$ Magnetic permeability of vacuum $\mu_0$ $4\pi \times 10^{-7} = 1.25664 \times 10^{-6}$ $\text{H}\,\text{m}^{-1}$ Dielectric constant of vacuum: $1/(\mu_0 c^2)$ $\varepsilon_0$ $8.8542 \times 10^{-12}$ $\text{F}\,\text{m}^{-1}$ Electrostatic constant: $1/(4\pi\varepsilon_0)$ $k_\text{es}$ $c^2 \times 10^{-7} = 8.9876 \times 10^9$ $\text{m}\,\text{F}^{-1}$ Universal gas constant: $N_\text{A} k$ R 8.3145 $\text{J}\,\text{mol}^{-1}\,\text{K}^{-1}$ Faraday constant: $N_\text{A} e$ F $9.6485 \times 10^4$ $\text{C}\,\text{mol}^{-1}$ Stefan–Boltzmann constant $\sigma$ $5.6704 \times 10^{-8}$ $\text{W}\,\text{m}^{-2}\,\text{K}^{-4}$ Universal gravitational constant G $6.674 \times 10^{-11}$ $\text{m}^3\,\text{kg}^{-1}\,\text{s}^{-2}$ Standard atmospheric pressure $p_0$ $1.01325 \times 10^5$ Pa Standard temperature ($0\ ^\circ\text{C}$) $T_0$ 273.15 K Molar volume of an ideal gas under standard conditions ($p_0$, $T_0$) $V_\text{m}$ $2.2414 \times 10^{-2}$ $\text{m}^3\,\text{mol}^{-1}$ Atomic mass unit u $1.66054 \times 10^{-27}$ kg Table of Data That May Be Needed † Acceleration due to gravity (conventional value) g 9.80665 $\text{m}\,\text{s}^{-2}$ Density of water (at $4\ ^\circ\text{C}$)⋆ $\rho_\text{a}$ $1.00000 \times 10^3$ $\text{kg}\,\text{m}^{-3}$ Specific heat capacity of water (at $20\ ^\circ\text{C}$)⋆ $c_\text{a}$ $4.182 \times 10^3$ $\text{J}\,\text{kg}^{-1}\,\text{K}^{-1}$ Density of ice (at $0\ ^\circ\text{C}$)⋆ $\rho_{\text{g},0}$ $0.917 \times 10^3$ $\text{kg}\,\text{m}^{-3}$ Heat of fusion of ice $\lambda_\text{f}$ $3.344 \times 10^5$ $\text{J}\,\text{kg}^{-1}$ Heat of vaporization of water (at $100\ ^\circ\text{C}$)⋆ $\lambda_\text{v}$ $2.257 \times 10^6$ $\text{J}\,\text{kg}^{-1}$ † Rounded values; to be regarded as exact in solving problems for the Physics Olympiad. ⋆ Unless explicitly stated otherwise, these data may also be used at other temperatures without significant error.
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/18S5KIElwRSHBZbN-FFH1Rr6mXB6J1rRY/view)
+**Topic:** [[Electrostatics]]
+**Metodi:** [[Gauss's Law (metodo)|Gauss's Law]], [[Symmetry Argument (metodo)|Symmetry Argument]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1FOgupzhLh6AHQ1AocoVdS-b9d4d8wx91/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/18S5KIElwRSHBZbN-FFH1Rr6mXB6J1rRY/view)

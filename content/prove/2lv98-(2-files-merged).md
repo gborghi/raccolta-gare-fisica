@@ -58,36 +58,41 @@ Gara di 2° Livello del 26 febbraio 1998 — Parte Prima (10 quesiti, 4 punti ci
 
 2nd Level Competition of 26 February 1998 — Part One (10 questions, 4 points each).
 
-**Question 1.** A penguin of mass $m$ is on a flat floating ice block, with its feet at the same level as the water. What is the volume of the ice block? (Density of ice = $9/10$ that of water.)
+**Question 1.** A penguin of mass $m$ is on a flat floating block of ice, with its feet at the same level as the water. What is the volume of the block of ice? (Density of ice = $9/10$ that of water.)
 
-**Question 2.** Slides $24\times36\text{ mm}$ are projected in a room $8\text{ m}$ long, with an image of diagonal $D = 2{,}5\text{ m}$. Modeling the lens as a thin lens, what focal length is needed?
+**Question 2.** Slides $24\times36\text{ mm}$ are projected into a room $8\text{ m}$ long, with a diagonal image $D = 2{,}5\text{ m}$. If the objective is idealized as a thin lens, what focal length is required?
 
 **Question 3.** A copper cylinder: $h = 3{,}20\pm0{,}01\text{ cm}$, $d = 1{,}98\pm0{,}01\text{ cm}$, $m = 87{,}3\pm0{,}1\text{ g}$. Calculate the density of copper and the absolute uncertainty.
 
-**Question 4.** For the heat of evaporation of water, a constant power $P$ is supplied for $t_1 = 18\text{ min}$ (from $10°$ to $100°\text{C}$) and then for $t_2 = 23\text{ min}$ to evaporate $2/10$ of the mass. Determine $\lambda$.
+**Question 4.** For the heat of vaporization of water, a constant power of $P$ is supplied for $t_1 = 18\text{ min}$ (from $10°$ to $100°\text{C}$) and then for $t_2 = 23\text{ min}$ in order to vaporize the $2/10$ of the mass. Determine $\lambda$.
 
-**Question 5.** A compressor is connected to an ideal generator ($220\text{ V}$) with a cable of cross-section $A = 1{,}5\text{ mm}^2$. It works if the voltage is at least $200\text{ V}$, drawing $P = 1{,}2\text{ kW}$. At what maximum distance can it operate? ($\rho_{Cu} = 1{,}7\times10^{-8}\ \Omega\text{m}$, compressor as a resistance.)
+**Question 5.** A compressor is connected to an ideal generator ($220\text{ V}$) by a cable with cross-section $A = 1{,}5\text{ mm}^2$. It operates if the voltage is at least $200\text{ V}$, drawing $P = 1{,}2\text{ kW}$. What is the maximum distance at which it can operate? ($\rho_{Cu} = 1{,}7\times10^{-8}\ \Omega\text{m}$, the compressor treated as a resistor.)
 
-**Question 6.** A projectile of mass $m$ and speed $v$ embeds itself in a block of mass $M$ on a support of height $h$. At what distance from the foot of the support does the block with the projectile fall?
+**Question 6.** A projectile of mass $m$ and velocity $v$ embeds itself in a block of mass $M$ on a support of height $h$. At what distance from the base of the support does the block together with the projectile fall?
 
-**Question 7.** A laser ($\lambda = 632{,}8\text{ nm}$) passes through a slit of width $\ell$; the diffraction is observed at $L = 2{,}80\text{ m}$. The first minimum is at $x_1 = 1{,}8\text{ cm}$ from the center. Determine $\ell$.
+**Question 7.** A laser ($\lambda = 632{,}8\text{ nm}$) passes through a slit of width $\ell$; diffraction is observed at $L = 2{,}80\text{ m}$. The first minimum is at $x_1 = 1{,}8\text{ cm}$ from the center. Determine $\ell$.
 
-**Problem 8.** A real generator connected across $R_1 = 2\text{ k}\Omega$ delivers $i_1 = 1\text{ mA}$. With $R_2 = R_1/4$ the current triples. Determine the internal resistance.
+**Question 8.** A real generator connected across $R_1 = 2\text{ k}\Omega$ delivers $i_1 = 1\text{ mA}$. With $R_2 = R_1/4$, the current triples. Determine the internal resistance.
 
-**Problem 9.** A motorist, at the midpoint of a journey, has average speed $v_0$. At what average speed must he travel the second stretch in order to double the overall average speed?
+**Question 9.** A motorist has an average speed of $v_0$ halfway through the journey. At what average speed must they travel the second section in order to double the overall average speed?
 
-**Problem 10.** A heater of $75\text{ W}$, in a container of negligible heat capacity with $350\text{ g}$ of water, brings the water to $55°\text{C}$ (maximum). When it is switched off, after how much time does the temperature drop to $54°\text{C}$?
+**Question 10.** A heater of $75\text{ W}$, in a container with negligible heat capacity containing $350\text{ g}$ of water, brings the water to $55°\text{C}$ (maximum). If it is switched off, after how long does the temperature fall to $54°\text{C}$?
 
 <!--fig:start-->
 ![[_attachments/2lv98 (2 files merged)/2lv98 (2 files merged)_p3_f1.png]]
-*penguin on floating ice block*
+*penguin on a floating ice floe*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2lv98 (2 files merged)/2lv98 (2 files merged)_p4_f2.png]]
-*projectile embeds itself in block on support*
+*The projectile embeds itself in a block on a support*
 <!--fig:end-->
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1KzICuUAb49XF6rDQBJEK-RTJea3awJOJ/view)
+**Topic:** [[Fluid Mechanics]], [[Geometric Optics]], [[Thermodynamics]]
+**Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Error Propagation (metodo)|Error Propagation]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Error Propagation (competenza)|Error Propagation]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Block (object)|Block]], [[Lens (object)|Lens]], [[Cylinder (object)|Cylinder]], [[Slit (object)|Slit]], [[Projectile (object)|Projectile]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1KzICuUAb49XF6rDQBJEK-RTJea3awJOJ/view)
+**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1KzICuUAb49XF6rDQBJEK-RTJea3awJOJ/view)
 
 
 
@@ -109,7 +114,7 @@ Successivamente si chiude il rubinetto e si pone $B$ in contatto termico con una
 **Topic:** [[Kinetic Theory]], [[Thermodynamics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]], [[Conservation Laws (metodo)|Conservation Laws]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Gas (object)|Gas]], [[Manometer (object)|Manometer]], [[Pipe/Tube (object)|Pipe/Tube]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Manometer (object)|Manometer]], [[Pipe-Tube (object)|Pipe/Tube]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1KzICuUAb49XF6rDQBJEK-RTJea3awJOJ/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1KzICuUAb49XF6rDQBJEK-RTJea3awJOJ/view)
 
@@ -128,7 +133,7 @@ The tap is then closed and $B$ is put into thermal contact with a source at $T_1
 **Topic:** [[Kinetic Theory]], [[Thermodynamics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]], [[Conservation Laws (metodo)|Conservation Laws]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Gas (object)|Gas]], [[Manometer (object)|Manometer]], [[Pipe/Tube (object)|Pipe/Tube]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Manometer (object)|Manometer]], [[Pipe-Tube (object)|Pipe/Tube]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1KzICuUAb49XF6rDQBJEK-RTJea3awJOJ/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1KzICuUAb49XF6rDQBJEK-RTJea3awJOJ/view)
 
@@ -165,19 +170,19 @@ In una gara di atletica un lanciatore di peso scaglia l'attrezzo. La fase di acc
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Weight release: range and optimum angle**
+Shot Put: Range and Optimal Angle
 
-In an athletic competition, a weight thrower scales the equipment. The acceleration phase begins when the weight is $1{,}2\text{ m}$ and ends when it is dropped to $2{,}0\text{ m}$ from the ground. After $\Delta t = 1{,}87\text{ s}$ the weight lands at $x = 19{,}5\text{ m}$ from the edge of the pedal. The mass of the product shall be $M = 7{,}26\text{ kg}$.
+In an athletics competition, a shot putter hurls the implement. The acceleration phase begins when the shot is at $1{,}2\text{ m}$ and ends when it is released from the ground at $2{,}0\text{ m}$. After $\Delta t = 1{,}87\text{ s}$, the shot lands at $x = 19{,}5\text{ m}$ from the edge of the circle. Mass $M = 7{,}26\text{ kg}$.
 
-1. Determine the launch speed (module and direction).
-2. Calculate the work done by the pitcher.
-3. Find a relationship between the angle of launch tangent and the distance reached.
-4. If a distance is fixed, how many ways can it be reached at equal initial velocity?
-5. Calculate the maximum distance at the angle of change, at the same initial velocity.
+1. Determine the launch velocity (magnitude and direction).
+2. Calculate the work done by the thrower.
+3. Find a relationship between the tangent of the launch angle and the distance attained.
+4. Once a distance has been set, in how many ways can it be covered at the same initial speed?
+5. Calculate the maximum distance as the angle varies, with the same initial speed.
 
 <!--fig:start-->
 ![[_attachments/2lv98 (2 files merged)/2lv98 (2 files merged)_p12_f4.png]]
-The following shall be added to the list of the following:
+*parabolic trajectory, shot put throw*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]

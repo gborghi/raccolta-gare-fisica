@@ -98,78 +98,83 @@ Assumere che la conduttanza del fotoresistore ad ogni lunghezza d'onda sia diret
 
 <div class="qlang-split" data-lang="en"></div>
 
-**A CD ROM AS A SPECTROMETER**
+**A CD-ROM as a Spectrometer**
 
-> For this experiment only, **you are not required** to indicate uncertainties in your measurements.
+> Only for this experiment, you **ARE NOT** required to indicate the uncertainties in your measurements.
 
-The purpose of this experiment is to produce a graph of the conductance $G$ of a light-dependent resistor (LDR: *Light Dependent Resistance*, whose resistance varies when illuminated) as a function of wavelength across the entire visible spectrum.
+The purpose of this experiment is to produce a graph of the conductance $G$ of a photoresistor (LDR: Light Dependent Resistance, whose resistance varies when illuminated) as a function of wavelength across the entire visible spectrum.
 
-Conductance $G$ is the reciprocal of resistance and is measured in siemens (S): $1\,\text{S} = 1\,\Omega^{-1}$.
+The conductance $G$ is the reciprocal of resistance and is measured in siemens (S): $1\,\text{S} = 1\,\Omega^{-1}$.
 
-This experiment consists of five steps:
+This experiment consists of five phases:
 
-1. Produce the spectrum of light from a tungsten filament lamp (12 V, 50 W — identified by the letter "A") using as a reflection grating a curved (concave) strip obtained from a CD ROM.
-2. By scanning the first-order, well-focused spectrum, measure the conductance of the LDR for a sufficient number of wavelengths. Plot on a graph the measurements obtained as a function of wavelength.
-3. Demonstrate that the filament of lamp "A" behaves approximately like an ideal black body.
-4. Determine the temperature of the filament of lamp "A" when it is operated at 12 V.
-5. Account for the fact that energy in the emission spectrum of lamp "A" is not uniformly distributed, and accordingly correct the graph of conductance as a function of wavelength.
+1. Produce the spectrum of the light from a tungsten-filament lamp (12 V, 50 W — designated by the letter "A") using, as a reflection grating, a curved (concave) strip cut from a CD-ROM.
+2. By performing a well-focused first-order spectrum scan, measure the photoresistor conductance at an adequate number of wavelengths. Plot the measurements obtained as a function of wavelength.
+3. Show that the filament of light bulb "A" behaves approximately like an ideal black body.
+4. Find the temperature of the filament of lamp "A" when it is powered at 12 V.
+5. Take into account the fact that the energy in the emission spectrum of bulb "A" is not distributed uniformly, and accordingly correct the graph of conductance as a function of wavelength.
 
 ### Precautions
 
 - Be careful not to burn yourself.
-- The bulb marked with the letter "B" must never be supplied with a voltage exceeding 2.0 V.
-- The multimeter in its ohmmeter function must not be connected to powered circuits.
+- The bulb designated by the letter "B" must under no circumstances be supplied with a voltage greater than 2.0 V.
+- When used as an ohmmeter, the multimeter must not be connected to powered circuits.
 
 ### Procedure
 
-**(a)** The apparatus (shown in Figure 1) was set up so that the light from the bulb strikes the curved grating perpendicularly and the photoresistor is positioned at the first-order spectrum, well focused. Move the photoresistor along the first-order spectrum to observe how its resistance (measured with multimeter "X") changes with position.
+**(a)** The apparatus (shown in Figure 1) was set up so that the light from the bulb falls perpendicularly on the curved grating and the photoresistor is positioned at the well-focused first-order spectrum. Move the photoresistor along the first-order spectrum to observe how its resistance (measured with the multimeter "X") changes with position.
 
 **(b)**
 
-- (i) Take resistance measurements $R$ of the photoresistor at different positions along the first-order spectrum and record them in the provided table.
-- (ii) Plot a graph of conductance $G$ versus wavelength $\lambda$ on the millimeter paper provided.
+- (i) Measure the resistance $R$ of the photoresistor at various positions along the first-order spectrum and enter the values in the provided table.
+- (ii) Construct a graph of the conductance $G$ as a function of the wavelength $\lambda$, and plot it on the available graph paper.
 
-**Note.** The angle $\theta$ between the incident ray (white light) and the reflected ray from the grating (at wavelength $\lambda$) in the first-order spectrum (see Figure 1) is given by:
+**Note.** The angle $\theta$ between the incident beam (white light) and the beam reflected by the grating (at wavelength $\lambda$) in the first-order spectrum (see Figure 1) is given by:
 
 $$\sin\theta = \frac{\lambda}{d}$$
 
-where $d$ is the grating line spacing. The grating has 620 lines per millimeter.
+where $d$ is the spacing between the lines of the grating. The grating has 620 lines per millimeter.
 
-The graph obtained in (b)(ii) does not correctly reflect the photoresistor's sensitivity to different wavelengths because the emission characteristics of lamp "A" were not taken into account. These characteristics will be studied in parts (c) and (d), enabling the drawing (part e) of a more accurate sensitivity curve.
+The graph obtained in (b)(ii) does not correctly reflect the photoresistor's sensitivity to different wavelengths, since the emission characteristics of lamp "A" were not taken into account. These characteristics will be studied in parts (c) and (d), making it possible to plot (part e) a more accurate sensitivity curve.
 
-> Note that in part (c), three multimeters are connected as ammeters; these **MUST NOT** be adjusted or moved. Therefore, use only the fourth multimeter (identified by the letter "X") for all voltage measurements.
+Note that, in part (c), three multimeters are connected to operate as ammeters; these **MUST NOT** be adjusted or moved. Therefore, use only the fourth multimeter (identified by the letter "X") for all voltage measurements.
 
-**(c)** If the 50 W lamp emits like a black body, it can be shown that between the potential difference $V$ applied to the filament and the current $I$ passing through it, the following relation holds:
+**(c)** If the 50 W bulb behaves as a black body, it can be shown that the following relation holds between the potential difference $V$ applied to the filament and the current $I$ flowing through it:
 
 $$V^3 = C\,I^5$$
 
 where $C$ is a constant.
 
-Measure pairs of corresponding values of $V$ and $I$ for lamp "A" (inside the container). The ammeter is already connected and must not be touched.
+Measure corresponding pairs of values of $V$ and $I$ for the "A" bulb (in the container). The ammeter is already connected and must not be touched.
 
-- (i) Record in the table provided on the answer sheet all data and values of any calculated quantities.
-- (ii) On the supplied millimeter paper, plot an appropriate graph to demonstrate that the filament emits like a black body.
+- (i) Record in the table provided on the answers sheet the data and values of all calculated quantities.
+- (ii) On the graph paper provided, draw an appropriate graph to show that the filament emits like a black body.
 
-**(d)** To apply corrections to the graph constructed in (b)(ii), it is necessary to know the operating temperature of the filament of lamp "A". This can be determined by knowing how resistance varies with temperature.
+**(d)** To make the corrections to the graph constructed in (b)(ii), it is necessary to know the operating temperature of the filament of lamp "A". This can be determined by knowing how the resistance varies with temperature.
 
-A graph showing the variation of tungsten resistivity (measured in $\mu\Omega\,\text{cm}$) as a function of temperature (measured in Kelvin) has been provided.
+A graph was provided showing the variation of the resistivity of tungsten (measured in $\mu\Omega\,\text{cm}$) as a function of temperature (measured in Kelvin).
 
-If the resistance of lamp A's filament can be measured at a given temperature, then its temperature can be determined by measuring the resistance when it is operated at 12 V. Unfortunately, the filament's resistance at room temperature is too low to be measured with sufficient accuracy using this equipment. Therefore, a second smaller lamp, labeled "C," is provided: at room temperature, it has a higher and measurable resistance. Lamp "C" can be used as a reference component in the procedure described below. Additionally, another 12 V, 50 W lamp (labeled "B") is provided, identical to lamp "A." Lamps "B" and "C" are mounted on the base and connected as shown in Figure 2.
+If it is possible to measure the resistance of the filament of lamp "A" at a given temperature, then its temperature can be determined by measuring the resistance when it is supplied with 12 V. Unfortunately, at room temperature the resistance of this filament is too low to be measured with sufficient precision using this equipment. For this reason, a second, smaller lamp designated "C" is provided: at room temperature, this lamp has a higher and measurable resistance. Lamp "C" can be used as a supporting element in the procedure described below. Another 12 V, 50 W lamp (designated "B") is also provided; it is identical to lamp "A". Lamps "B" and "C" are mounted on the baseboard and connected in the manner shown in Figure 2.
 
-(i) Measure the resistance of lamp "C" when it is off and at room temperature. (Use multimeter "X," and assume the room temperature to be 300 K.) Record the value of this resistance, denoted as $R_{C1}$, on the answer sheet.
-- (ii) Use the circuit shown in Figure 2 to compare the filament temperatures of bulbs "B" and "C". If the smaller filament is cooler than the larger one, when aligned with the other it appears as a thin dark line. By adjusting the variable resistor, vary the current through bulb "C" until, when observing the filaments superimposed, it can be deduced that they have the same temperature. Once these conditions are achieved, measure the resistances of bulbs "B" and "C", and record the values of $R_{C2}$ and $R_B$ on the answer sheet. Remember that ammeters are already connected.
+- (i) Measure the resistance of the "C" light bulb when it is off and at room temperature. (Use the "X" multimeter and assume that the room temperature is 300 K.) Record the value of this resistance, denoted by $R_{C1}$, on the answer sheet.
+- (ii) Use the circuit shown in Figure 2 to compare the filament temperatures of bulbs "B" and "C". If the small filament is cooler than the large one, when viewed in alignment with the other, it appears as a thin dark line. Using the variable-resistance resistor, the current through bulb "C" can be varied until, by observing the filaments in superposition, it can be deduced that they are at the same temperature. Once these conditions have been reached, measure the resistances of bulbs "B" and "C" and enter the values of $R_{C2}$ and $R_B$ on the answer sheet. Remember that the ammeters are already connected.
+- (iii) Use the provided graph of resistivity as a function of temperature to determine the common temperature of the filaments of bulbs "B" and "C". Enter this temperature, $T_{2V}$, on the answer sheet.
+- (iv) Measure the resistance of the filament of light bulb "A" — inside the container — when it is connected to the 12 V power supply. Once again, note that the ammeter is already connected and must not be touched. Record this value, $R_{12V}$, on the answer sheet.
+- (v) Use the resistance values of lamp "A" when it is powered at 2 V and at 12 V, along with its temperature measured at 2 V, to determine its temperature when powered at 12 V. Enter this temperature value, $T_{12V}$, in the table on the answer sheet.
 
-- (iii) Use the provided graph of resistivity versus temperature to deduce the common temperature of the filaments of bulbs "B" and "C". Record this temperature, $T_{2V}$, on the answer sheet.
+You have received graphs showing the relative intensity of blackbody radiation (Planck curves) at the following temperatures: 2000 K, 2250 K, 2500 K, 2750 K, 3000 K, 3250 K.
 
-- (iv) Measure the resistance of the filament of bulb "A" — located in the container — when connected to the 12 V power supply. Once again, note that the ammeter is already connected and must not be touched. Record this value, $R_{12V}$, on the answer sheet.
+**(e)** Use these graphs and the result obtained in point (d)(v) to plot a correct graph of the photoresistor conductance (in arbitrary units) as a function of wavelength, using the graph paper provided.
 
-- (v) Use the resistance values of bulb "A" when supplied with 2 V and 12 V, along with its measured temperature at 2 V, to determine its temperature when supplied with 12 V. Record this temperature value, $T_{12V}$, in the table on the answer sheet.
+Assume that, at each wavelength, the conductance of the photoresistor is directly proportional to the radiation intensity at that wavelength. (This assumption is reasonable for the low intensities of the light incident on the photoresistor in this experiment.) Assume that the diffraction effect of the grating is the same in every part of the first-order spectrum.
 
-You have received graphs showing the relative intensity of blackbody radiation (Planck curves) at temperatures of: 2000 K, 2250 K, 2500 K, 2750 K, 3000 K, 3250 K.
+---
 
-**(e)** Use these graphs and the result obtained in point (d)(v) to draw a correct graph of the photoresistor's conductance (in arbitrary units) as a function of wavelength, using the millimeter paper provided.
-
-Assume that the photoresistor's conductance at each wavelength is directly proportional to the radiation intensity at that wavelength. (This assumption is reasonable under the low light intensity incident on the photoresistor in this experiment.) Assume that the diffraction effect of the grating is identical across all parts of the first-order spectrum.
+**Topic:** [[Wave Optics]], [[Thermodynamics]]
+**Metodi:** [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Ray Tracing (metodo)|Ray Tracing]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
+**Objects:** [[Diffraction Grating (object)|Diffraction Grating]], [[Resistor (object)|Resistor]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1w0xzRglSqtjDJrVOPHItGBs13nnRk7F-/view)
 
 
 
@@ -319,4 +324,3 @@ Suggest a mathematical model for interpreting the results obtained. Use the deri
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Error Propagation (competenza)|Error Propagation]], [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** [[Magnet (object)|Magnet]], [[Inclined Plane (object)|Inclined Plane]], [[Capacitor (object)|Capacitor]], [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1mLy-qaWe_FsP1hdv1TTVeodOY-mkiBLL/view)
-

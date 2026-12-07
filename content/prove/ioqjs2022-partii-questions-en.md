@@ -49,6 +49,7 @@ Sulla base delle informazioni precedenti, la dichiarazione vera è
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1He-dSGJtNQccn3-iQes-oxyhc2Z2DNq2/view)
+**Risposta:** **d**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/11QiYbHQKrr6BG-7HVNWBFK48LBZBIVw6/view)
 
 
@@ -89,6 +90,7 @@ Uno studente ha preso un campione di sabbia da una zona deserta, l'ha messo in u
 **Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1He-dSGJtNQccn3-iQes-oxyhc2Z2DNq2/view)
+**Risposta:** **b**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/11QiYbHQKrr6BG-7HVNWBFK48LBZBIVw6/view)
 
 
@@ -129,6 +131,7 @@ Quando il metallo argento viene riscaldato, la sua conducibilità elettrica dimi
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1He-dSGJtNQccn3-iQes-oxyhc2Z2DNq2/view)
+**Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/11QiYbHQKrr6BG-7HVNWBFK48LBZBIVw6/view)
 
 
@@ -163,13 +166,11 @@ Of the following substances present in this system, those which can be heated to
 
 <div class="qlang-split" data-lang="it"></div>
 
-Un processo industriale utilizza NaCl, $\text{CaCO}_3$, $\text{H}_2$ e $\text{N}_2$ come materie prime per ottenere $\text{NaHCO}_3$, utilizzando i seguenti processi che coinvolgono calore e catalizzatori
+Un processo industriale utilizza NaCl, $\text{CaCO}_3$, $\text{H}_2$ e $\text{N}_2$ come materie prime per ottenere $\text{NaHCO}_3$, avvalendosi dei seguenti processi che coinvolgono calore e catalizzatori
 
-$$3\text{H}_2\,(\text{g}) + \text{N}_2\,(\text{g}) \to 2\text{NH}_3\,(\text{g})$$
-$$\text{CaCO}_3\,(\text{s}) \to \text{CaO}\,(\text{s}) + \text{CO}_2\,(\text{g})$$
-$$\text{NaCl}\,(\text{aq}) + \text{H}_2\text{O}\,(\text{l}) + \text{CO}_2\,(\text{g}) + \text{NH}_3\,(\text{g}) \to \text{NaHCO}_3\,(\text{s}) + \text{NH}_4\text{Cl}\,(\text{aq})$$
+$$3\text{H}_2\,(\text{g}) + \text{N}_2\,(\text{g}) \to 2\text{NH}_3\,(\text{g})$$ $$\text{CaCO}_3\,(\text{s}) \to \text{CaO}\,(\text{s}) + \text{CO}_2\,(\text{g})$$ $$\text{NaCl}\,(\text{aq}) + \text{H}_2\text{O}\,(\text{l}) + \text{CO}_2\,(\text{g}) + \text{NH}_3\,(\text{g}) \to \text{NaHCO}_3\,(\text{s}) + \text{NH}_4\text{Cl}\,(\text{aq})$$
 
-Tra le seguenti sostanze presenti in questo sistema, quelle che possono essere riscaldate insieme in un'altra camera separata per ridurre il consumo di materie prime primarie in questo processo sono:
+Tra le seguenti sostanze presenti in questo sistema, quelle che possono essere riscaldate insieme in un'altra camera separata per ridurre il consumo di materia prima primaria in questo processo sono
 
 - (a) $\text{H}_2$, $\text{CaCO}_3$
 - (b) $\text{NH}_4\text{Cl}$, $\text{H}_2$
@@ -181,6 +182,7 @@ Tra le seguenti sostanze presenti in questo sistema, quelle che possono essere r
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1He-dSGJtNQccn3-iQes-oxyhc2Z2DNq2/view)
+**Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/11QiYbHQKrr6BG-7HVNWBFK48LBZBIVw6/view)
 
 
@@ -221,6 +223,7 @@ Una sottile foglia di alluminio viene spesso collocata su una ciotola per manten
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1He-dSGJtNQccn3-iQes-oxyhc2Z2DNq2/view)
+**Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/11QiYbHQKrr6BG-7HVNWBFK48LBZBIVw6/view)
 
 
@@ -261,6 +264,7 @@ In una giornata ventousa, mentre sei sul balcone, senti il fischio di un treno f
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1He-dSGJtNQccn3-iQes-oxyhc2Z2DNq2/view)
+**Risposta:** **a**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/11QiYbHQKrr6BG-7HVNWBFK48LBZBIVw6/view)
 
 
@@ -301,6 +305,7 @@ Madhav assemblò un carrello giocattoli con due ruote che erano ineguagliabili d
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cart (object)|Cart]], [[Wheel (object)|Wheel]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1He-dSGJtNQccn3-iQes-oxyhc2Z2DNq2/view)
+**Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/11QiYbHQKrr6BG-7HVNWBFK48LBZBIVw6/view)
 
 
@@ -341,6 +346,7 @@ Un blocco di legno galleggia, in parte immerso in una tazza d'acqua. Se l'impian
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1He-dSGJtNQccn3-iQes-oxyhc2Z2DNq2/view)
+**Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/11QiYbHQKrr6BG-7HVNWBFK48LBZBIVw6/view)
 
 
@@ -381,6 +387,7 @@ Una mutazione è stata trovata nel gene X dei topi. L'espressione di questo gene
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1He-dSGJtNQccn3-iQes-oxyhc2Z2DNq2/view)
+**Risposta:** **d**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/11QiYbHQKrr6BG-7HVNWBFK48LBZBIVw6/view)
 
 
@@ -421,6 +428,7 @@ La resistenza muscolare di un atleta è la sua capacità di eseguire un certo es
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1He-dSGJtNQccn3-iQes-oxyhc2Z2DNq2/view)
+**Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/11QiYbHQKrr6BG-7HVNWBFK48LBZBIVw6/view)
 
 
@@ -483,6 +491,7 @@ Sulla base dei dati, identificare il gruppo di organismi:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1He-dSGJtNQccn3-iQes-oxyhc2Z2DNq2/view)
+**Risposta:** **d**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/11QiYbHQKrr6BG-7HVNWBFK48LBZBIVw6/view)
 
 
@@ -523,6 +532,7 @@ Se il gameto di una pianta tetraploide contiene 26 cromosomi, il numero di croma
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1He-dSGJtNQccn3-iQes-oxyhc2Z2DNq2/view)
+**Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/11QiYbHQKrr6BG-7HVNWBFK48LBZBIVw6/view)
 
 
@@ -685,41 +695,39 @@ A third type of fire extinguisher is used specifically for vegetable oil fires. 
 
 <div class="qlang-split" data-lang="it"></div>
 
-La maggior parte degli incendi richiede tre componenti per sostenere la combustione:
+[12 punti] La maggior parte degli incendi richiede tre componenti per mantenere la combustione:
 
-i. combustibile
-ii. ossigeno
-iii. calore per avviare e sostenere la combustione.
+i. combustibile ii. ossigeno iii. calore per avviare e mantenere la combustione.
 
-Per controllare gli incendi non voluti o accidentali, si utilizzano vari metodi per spegnere l'incendio a seconda della natura del materiale che viene bruciato.
+Per controllare gli incendi indesiderati o accidentali, si ricorre a vari metodi per spegnere il fuoco a seconda della natura del materiale o dei materiali che stanno bruciando.
 
-Considerate diversi tipi di incendi alimentati dai seguenti materiali:
+Si considerino diversi tipi di incendi alimentati dai seguenti materiali:
 
-- I. pilastri di carta
-- II. un sacco di vestiti
-- III. scarico di olio vegetale
-- IV. benzina in tamburi
-- V. Cable elettrici con isolamento di plastica
+- I. pile di fogli
+- II. pila di vestiti
+- III. sversamento di olio vegetale
+- IV. benzina in fusti
+- V. Impianto elettrico con isolamento in plastica
 
-Diversi tipi di strategie di lotta contro gli incendi sono efficaci per diversi incendi. Qui analizziamo quattro strategie comuni.
+Diversi tipi di strategie di spegnimento degli incendi sono efficaci per incendi diversi. Qui esaminiamo quattro strategie comuni.
 
-La prima strategia è quella di spruzzare l'acqua sul fuoco.
+La prima strategia consiste nello spruzzare acqua sul fuoco.
 
-**14.1.** L'acqua di spruzzatura non può spegnere gli incendi a causa della benzina. Quale proprietà dell'acqua e della benzina impedisce all'acqua di spegnere il fuoco di benzina?
+**14.1.** La nebulizzazione di acqua non può spegnere gli incendi causati dalla benzina. Quale proprietà dell'acqua e della benzina impedisce all'acqua di spegnere l'incendio della benzina?
 
-Tra gli incendi sostenuti da materiali I  V, che possono essere estinti spruzzando acqua?
+**14.2.** Tra i fuochi sostenuti dai materiali I–V, quali possono essere spenti irrorando acqua?
 
-**14.3.** (a) Quale dei tre componenti del fuoco (i  iii) viene/sono ridotto immediatamente mediante spruzzatura d'acqua?
+**14.3.** (a) Quale/quali delle tre componenti del fuoco (i – iii) vengono ridotte immediatamente dallo spruzzamento d'acqua?
 
-b) La proprietà/i dell'acqua responsabile del ruolo di cui al punto 14.3 (a) è (indicate la corretta opzione)
+(b) La/e proprietà dell'acqua responsabili del ruolo menzionato in 14.3 (a) è/sono (indicare l'opzione/le opzioni corrette):
 
-- a) elevato calore latente di evaporazione
-- b) calore specifico elevato
-- c) bassa conducibilità termica
-- d) elevata conduttività elettrica
-- e) la sua proprietà di dissolvere anidride carbonica
+- (a) elevato calore latente di vaporizzazione
+- (b) elevato calore specifico
+- (c) bassa conducibilità termica
+- (d) elevata conduttività elettrica
+- (e) la sua proprietà di disciogliere l'anidride carbonica
 
-Un'altra strategia di lotta contro gli incendi prevede l'uso di estintori basati su $\text{CO}_2$. Un estintore a acido di soda fu brevettato per la prima volta nel 1866 da Francois Carlier e poi modificato nel 1881 negli Stati Uniti. - di Almon M. Granger. L' estintore contiene una soluzione di bicarbonato di sodio ($\text{NaHCO}_3$) con acido solforico contenuto in un flaconcino sigillato (tipo Ac nel diagramma). Quando si premono le bozzelle, il sigillo si rompe e l'acido cade in una soluzione di bicarbonato di sodio. Di conseguenza, si spruzzano sul fuoco anidride carbonica e acqua di acido carbonico.
+Un'altra strategia di spegnimento degli incendi prevede l'uso di estintori a base di $\text{CO}_2$. Un estintore a soda e acido fu brevettato per la prima volta nel 1866 da Francois Carlier e poi modificato nel 1881 negli Stati Uniti da Almon M Granger. L'estintore contiene una soluzione di bicarbonato di sodio ($\text{NaHCO}_3$) con acido solforico contenuto in un flaconcino sigillato (etichettato Ac nel diagramma). Quando si preme l'ugello, il sigillo si rompe e l'acido cade nella soluzione di bicarbonato di sodio. Di conseguenza, anidride carbonica e acqua acida carbonica vengono spruzzate sul fuoco.
 
 ```tikz
 \begin{document}
@@ -738,19 +746,19 @@ Un'altra strategia di lotta contro gli incendi prevede l'uso di estintori basati
 \end{document}
 ```
 
-Qual è il componente di fuoco (i) che l'acido di soda sopprime nel fuoco?
+**14.4.** Quale dei tre componenti del fuoco (i – iii) viene soppresso dal soda acido durante l'incendio?
 
-**14.5.** È opportuno utilizzare uno sticcatore a acido di soda per ridurre gli incendi a benzina e/o gli incendi nel cablaggio elettrico? Datemi ragione per la vostra risposta.
+**14.5.** Si dovrebbe utilizzare un estintore a polvere chimica secca per ridurre gli incendi di benzina e/o gli incendi nei cavi elettrici? Motiva la tua risposta.
 
-Un'altra versione di estintore basato su $\text{CO}_2$ è stata sviluppata negli anni '20 e contiene solo $\text{CO}_2$ compresso, che viene rilasciato a alta pressione premendo un fumo.
+Negli anni '20 fu sviluppata un'altra versione di $\text{CO}_2$ a base di estintore che contiene solo $\text{CO}_2$ compresso, il quale viene rilasciato ad alta pressione premendo un beccuccio.
 
-**14.6.** Può essere utilizzato uno sticcatore $\text{CO}_2$ per ridurre gli incendi a benzina e/o elettrici?
+**14.6.** Un estintore $\text{CO}_2$ può essere utilizzato per spegnere incendi di benzina e/o incendi elettrici?
 
-Un terzo tipo di estintore viene utilizzato specificamente per incendi con olio vegetale. Questi estintori di fuoco spruzzano un sottile spray di carbonato di potassio alcalino o acetato di potassio sull'olio che brucia. Questo sciacquato finissimo provoca la formazione di schiuma sulle superfici dell'olio.
+Un terzo tipo di estintore viene utilizzato specificamente per gli incendi di olio vegetale. Questi estintori spruzzano una nebbia fine di carbonato di potassio alcalino o di acetato di potassio sull'olio in combustione. Questa nebbia fine provoca la formazione di schiuma sulla superficie dell'olio.
 
-**14.7.** (a) In questo caso, quali dei tre componenti del fuoco (i  iii) vengono ridotti? Scrivere una frase per ciascun componente che spiega il meccanismo di riduzione.
+**14.7.** (a) In questo caso, quali dei tre componenti del fuoco (i – iii) vengono ridotti? Scrivi una frase per ciascun componente, spiegando il/i meccanismo/i di riduzione.
 
-b) Quali altri tipi di incendi (I, II, IV, V) possono essere estinti con questo estintore?
+(b) Quali degli altri tipi di incendio (I, II, IV, V) possono essere spenti utilizzando questo estintore?
 
 **Topic:** [[Chemistry]], [[Thermodynamics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]

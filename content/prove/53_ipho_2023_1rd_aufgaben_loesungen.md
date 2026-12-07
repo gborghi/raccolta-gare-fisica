@@ -10,6 +10,13 @@ pdf: gare di altri paesi/Germania/Rund1/53_IPhO_2023_1Rd_Aufgaben_Loesungen.pdf
 generator: llm-extracted
 tags:
   - kg/prova
+  - topic/geometric-optics
+  - topic/oscillations-e-waves
+  - topic/order-of-magnitude-estimation
+  - topic/newtonian-mechanics
+  - topic/rotational-dynamics
+  - topic/thermodynamics
+  - topic/rigid-body-statics
 title: '[IPhO-DE 2023 Round 1]'
 ---
 

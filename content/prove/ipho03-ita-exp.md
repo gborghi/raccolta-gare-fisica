@@ -92,32 +92,13 @@ Italy – Experimental problem
 
 <div class="qlang-split" data-lang="en"></div>
 
-p. 1 of 15
-1. Apparatus and materials:
-The available apparatus and materials are listed in the following table:
+p. 1 of 15 1. Apparatuses and materials: The available apparatuses and materials are listed in the following table: Apparatuses and materials Quantity Apparatuses and materials Quantity A Photodetector (PD) 1 I Batteries 2 B Polarizers including rotatable support 2 J Battery housing 1 C TN-type liquid crystal cell (yellow wires) including rotatable support 1 K Optical bench 1 D Function generator 1 L Partially transparent sheets of paper 2 E Diode laser (LD) 1 M Ruler 1 F Multimeter 2 N White adhesive tape* (to be applied to the apparatuses) 1 G Parallel-alignment LC cell (orange wires) 1 O Scissors 1 H Variable resistor 1 P Graph paper 10 * Do not mark directly on the apparatuses. When necessary, attach a piece of white adhesive tape to the objects and mark on the white tape. Italy – Experimental problem
 
-| Apparatus and materials | Quantity |
-|--------------------------|----------|
-| A Photodetector (PD)      | 1        |
-| B Rotatable polarizers including support | 2 |
-| C TN-type liquid crystal cell (yellow wires) including rotatable support | 1 |
-| D Function generator    | 1        |
-| E Diode laser (LD)      | 1        |
-| F Multimeter            | 2        |
-| G Parallel-aligned LC cell (orange wires) | 1 |
-| H Variable resistor     | 1        |
-| I Batteries             | 2        |
-| J Battery holder        | 1        |
-| K Optical bench         | 1        |
-| L Partially transparent paper sheets | 2 |
-| M Ruler                 | 1        |
-| N White adhesive tape* (to be applied on apparatus) | 1 |
-| O Scissors              | 1        |
-| P Graph paper           | 10       |
-
-* Do not draw marks directly on the apparatus. When necessary, attach a piece of white adhesive tape to the objects and draw marks on the white tape.
-
-Italy – Experimental problem
+**Topic:** [[Wave Optics]], [[Circuits]], [[Geometric Optics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Battery (object)|Battery]], [[Resistor (object)|Resistor]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1ftZ4xXMoqPm6hJ23ToKPsxYE8wkWduZu/view)
 
 
 
@@ -210,6 +191,9 @@ Italy – Experimental problem
 **p.2** — Setup of apparatus and materials A-K
 ![[_attachments/IPhO03 ITA EXP/IPhO03 ITA EXP_p2_f1.png]]
 <!--fig:end-->
+**Topic:** [[Circuits]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 
 
 
@@ -231,8 +215,13 @@ Italy – Experimental problem
 
 <div class="qlang-split" data-lang="en"></div>
 
-page 3 of 15
-Italy – Experimental Problem
+p. 3 of 15 Italy – Experimental problem
+
+**Topic:** [[Wave Optics]], [[Geometric Optics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ftZ4xXMoqPm6hJ23ToKPsxYE8wkWduZu/view)
 
 
 
@@ -340,6 +329,9 @@ Italy – Experimental problem
 **p.4** — Multimeter with connectors and selector
 ![[_attachments/IPhO03 ITA EXP/IPhO03 ITA EXP_p4_f2.png]]
 <!--fig:end-->
+**Topic:** [[Circuits]], [[Oscillations & Waves]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 
 
 
@@ -455,6 +447,9 @@ Italy – Experimental problem
 **p.5** — Waveform generator
 ![[_attachments/IPhO03 ITA EXP/IPhO03 ITA EXP_p5_f3.png]]
 <!--fig:end-->
+**Topic:** [[Wave Optics]], [[Circuits]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 
 
 
@@ -505,19 +500,23 @@ Italy – Experimental problem
 
 <div class="qlang-split" data-lang="en"></div>
 
-p. 6 of 15
-II. Experiment
-Characteristics of the diode laser and the photodetector
+p. 6 of 15 II. Cara Experiment
 
- To ensure reliable measurements in subsequent steps, it is essential to achieve proper optical alignment of the light rays among the various components of the experimental setup. Additionally, the light source and detector must operate under appropriate conditions. Part A addresses these issues.
+t teristic
 
-1. Mount the diode laser and photodetector on the optical bench along a horizontal line, as shown in Fig. 1. Connect the circuit consisting of the variable resistor, the battery pack, the multimeter set to ammeter function, a second multimeter set to voltmeter function, the diode laser, and the photodetector, following the diagram in Fig. 2. Adjust the value of the variable resistor so that the current flowing through the diode laser LD is approximately 25 mA and the laser emits light properly. Select the low-gain mode on the photodetector, with the switch set to Low. Align the diode laser and the photodetector so that the height of the laser beam coincides with the small hole in the detector housing, and the photodetector reading reaches its maximum value.
+of the laser
 
-Warning: Do not allow the red and black battery connectors to touch each other, as this could cause a short circuit.
+of a diode and of fo
 
-Fig. 1 Optical mounting (LD: diode laser; PD: photodetector)
-Fig. 2 Equivalent circuit for connecting the diode laser
-Italy – Experimental problem
+to detector
+
+In order to make the measurements taken subsequently reliable, it is essential to achieve good optical alignment of the light beams among the various components of the experimental apparatus. Furthermore, the light source and the detector should operate under the correct conditions. Part A addresses these issues. 1. Mount the diode laser and the photodetector on the optical bench along a horizontal line, as shown in Fig. 1. Connect the circuit consisting of the variable resistor, the battery pack, the multimeter set to ammeter mode, the second multimeter set to voltmeter mode, the diode laser, and the photodetector, following the diagram shown in Fig. 2. Adjust the value of the variable resistor so that the current flowing through the diode laser LD is approximately 25 mA and the diode laser emits light correctly. Select low-gain mode on the photodetector; set the switch to Low. Align the diode laser and the photodetector until the height of the laser beam is aligned with the small hole in the detector box and the photodetector reading reaches its maximum value. Caution: Do not bring the black and red battery connectors into contact with each other to avoid a short circuit. Fig. 1 Optical setup (LD: diode laser; PD: photodetector) Fig. 2 Equivalent circuit for connecting the diode laser Italy – Experimental problem
+
+**Topic:** [[Wave Optics]], [[Circuits]], [[Geometric Optics]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
+**Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]]
+**Objects:** [[Resistor (object)|Resistor]], [[Battery (object)|Battery]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1ftZ4xXMoqPm6hJ23ToKPsxYE8wkWduZu/view)
 
 
 
@@ -600,6 +599,10 @@ Italy – Experimental problem
 **p.7** — Fig. 2 Equivalent circuit for laser connection
 ![[_attachments/IPhO03 ITA EXP/IPhO03 ITA EXP_p7_f5.png]]
 <!--fig:end-->
+**Topic:** [[Wave Optics]], [[Circuits]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Error Propagation (metodo)|Error Propagation]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Error Propagation (competenza)|Error Propagation]]
+**Objects:** [[Resistor (object)|Resistor]]
 
 
 
@@ -669,6 +672,9 @@ Italy – Experimental problem
 **p.8** — Fig. 3 Alignment of laser and detector polarizers
 ![[_attachments/IPhO03 ITA EXP/IPhO03 ITA EXP_p8_f6.png]]
 <!--fig:end-->
+**Topic:** [[Wave Optics]], [[Electrostatics]], [[Geometric Optics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Superposition Principle (metodo)|Superposition Principle]], [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 
 
 
@@ -697,13 +703,13 @@ Italy – Experimental problem
 
 <div class="qlang-split" data-lang="en"></div>
 
-p. 9 of 15
-Fig. 4 Structure of an LC cell
-2. Rotated-director nematic LC cell with $90^\circ$
-In the cell shown in Fig. 5 (Rotated-director nematic LC cell with $90^\circ$, henceforth referred to as TN cell), the LC director on the back surface is rotated by $90^\circ$ relative to that on the front surface. A polarizer is placed in front, with its transmission axis parallel to the director of the front surface of the cell. Incident unpolarized light is converted into polarized light upon passing through the first polarizer.
+p. 9 of 15 Fig. 4 Structure of an LC cell 2. Nematic LC cell with rotated director by $90^\circ$ N In the cell shown in Fig. 5 (Nematic LC cell with rotated director by $90^\circ$, hereinafter referred to as the TN cell), the LC director at the rear surface is rotated by $90^\circ$ relative to that at the front surface. A polarizer is placed at the front, with its transmission axis parallel to the director at the front surface of the cell. Incident unpolarized light is converted into polarized light as it passes through the first polarizer. Fig. 5 TN cell Italy – Experimental problem
 
-Fig. 5 TN cell
-Italy – Experimental problem
+**Topic:** [[Wave Optics]], [[Geometric Optics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Superposition Principle (metodo)|Superposition Principle]], [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1ftZ4xXMoqPm6hJ23ToKPsxYE8wkWduZu/view)
 
 
 
@@ -807,6 +813,9 @@ Italy – Experimental problem
 **p.10** — Fig. 5 Rotated-direction TN cell
 ![[_attachments/IPhO03 ITA EXP/IPhO03 ITA EXP_p10_f8.png]]
 <!--fig:end-->
+**Topic:** [[Wave Optics]], [[Electrostatics]], [[Geometric Optics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Superposition Principle (metodo)|Superposition Principle]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 
 
 
@@ -843,25 +852,18 @@ Italy – Experimental problem
 
 <div class="qlang-split" data-lang="en"></div>
 
-p. 11 of 15
-Polarizer
-Analyzer
-TN Cell
-
-Question B-(1) (5.0 points)
-Perform the measurements, record them in a table, and construct a graph of the electro-optic switching curve (luminous intensity $J$ as a function of amplitude $V_{rms}$) for the TN cell in normal black (NB) mode. Determine its switching slope $\gamma$, where $\gamma$ is defined as $(V_{90} - V_{10})/V_{10}$.
-
-Question B-(2) (2.5 points)
-Determine the critical voltage difference $V_c$ for this TN cell in normal black (NB) mode. By constructing a detailed graph, explicitly explain how you obtain the value of $V_c$.
-
-Hint: When the applied voltage difference exceeds $V_c$, the transmitted light increases abruptly and rapidly.
-
-Italy – Experimental problem
+p. 11 of 15 Polarizer Analyzer TN Cell Question B-(1) (5.0 points) Perform the measurements, record them in a table, and construct a graph of the electro-optic switching curve (light intensity $J$ as a function of amplitude $V_{rms}$) for the TN cell in NB mode, and find its switching slope $\gamma$, where $\gamma$ is defined as $(V_{90} - V_{10})/V_{10}$. Question B-(2) (2.5 points) Find the critical potential difference $V_c$ of this TN cell in NB mode. By constructing a detailed graph, explicitly explain how you obtain the value of $V_c$. Hint: When the applied potential difference exceeds the $V_c$, the transmitted light increases abruptly and rapidly. Italy – Experimental problem
 
 <!--fig:start-->
-**p.11** — Fig. 6 Normal Black (NB) mode TN cell
+**p.11** — Fig. 6 NB mode, TN cell
 ![[_attachments/IPhO03 ITA EXP/IPhO03 ITA EXP_p11_f9.png]]
 <!--fig:end-->
+
+**Topic:** [[Wave Optics]], [[Electrostatics]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Error Propagation (competenza)|Error Propagation]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1ftZ4xXMoqPm6hJ23ToKPsxYE8wkWduZu/view)
 
 
 
@@ -908,23 +910,13 @@ Italy – Experimental problem
 
 <div class="qlang-split" data-lang="en"></div>
 
-p. 12 of 15
-Part C Optical Properties of a Nematic Liquid Crystal
-Electro-optic Switching Characteristics of a Parallel-aligned Liquid Crystal Cell
+p. 12 of 15 Part C Optical Properties of a Nematic Liquid Crystal Electro-Optical Switching Characteristics of a Parallel-Aligned Liquid Crystal Cell I. Introduction Homogeneous Parallel-Aligned Liquid Crystal Cell In a parallel-aligned LC cell, the directors of the front and rear surfaces are parallel to each other, as shown in Figure 7. When polarized light incident on such a cell is polarized parallel to the LC director (the rubbing direction), only phase modulation occurs, since the light behaves solely as an extraordinary ray. Fig. 7 Homogeneous Parallel-Aligned LC Cell Conversely, if linearly polarized light is incident orthogonally on a parallel-aligned cell but its polarization direction makes an angle $\theta$ with the direction of the LC directors (see Fig. 8), then a phase retardation occurs due to the different propagation speeds of the ordinary and extraordinary rays in the LC medium. For example, in this configuration, when the cell is placed between two mutually parallel polarizers with $\theta = 45^\circ$ relative to the director, the normalized transmission of a parallel-aligned LC cell is given by $$T_\parallel = \cos^2\frac{\delta}{2}$$, where the phase retardation $\delta$ is given by $$\delta = 2\pi d\,\Delta n(V,\lambda)/\lambda$$, in which $d$ is the thickness of the liquid crystal layer, $\lambda$ is the wavelength in air, $V$ is the root-mean-square amplitude of the applied AC voltage, $\Delta n (= n_e - n_o)$—a function of $\lambda$ and $V$—is the optical anisotropy coefficient. It should be noted that when $V = 0$, $\Delta n$ has its maximum value, and so does $\delta$. Furthermore, $\Delta n$ decreases when Italy – Experimental problem
 
-I. Introduction
-Parallel-aligned homogeneous liquid crystal cell
-
-In a parallel-aligned liquid crystal (LC) cell, the surface directors of the front and back substrates are parallel to each other, as illustrated in Figure 7. When linearly polarized light propagates along the LC director (sliding direction) incident on such a cell, only phase modulation occurs because the light behaves exclusively as an extraordinary ray.
-
-Fig. 7 Parallel-aligned homogeneous liquid crystal cell
-
-Conversely, if linearly polarized light is incident perpendicularly on a parallel-aligned cell but its polarization direction forms an angle $\theta$ with the LC director (see Figure 8), a phase delay arises due to the different propagation velocities of the ordinary and extraordinary rays within the LC medium. For example, in this configuration, placing the cell between two parallel polarizers oriented at $\theta = 45^\circ$ relative to the LC director, the normalized transmission of a parallel-aligned LC cell is given by
-$$T_\parallel = \cos^2\frac{\delta}{2}$$ where the phase delay $\delta$ is expressed as
-$$\delta = 2\pi d\,\Delta n(V,\lambda)/\lambda$$ with $d$ denoting the thickness of the liquid crystal layer, $\lambda$ the wavelength in air, $V$ the root-mean-square amplitude of the applied AC voltage, and $\Delta n (= n_e - n_o)$
-- function of $\lambda$ and $V$ - the optical anisotropy coefficient. It should be noted that when
-$V = 0$, $\Delta n$ reaches its maximum value, and likewise $\delta$. Moreover, $\Delta n$ decreases when
-Italy – Experimental problem
+**Topic:** [[Wave Optics]], [[Geometric Optics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Superposition Principle (metodo)|Superposition Principle]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1ftZ4xXMoqPm6hJ23ToKPsxYE8wkWduZu/view)
 
 
 
@@ -988,6 +980,9 @@ Italy – Experimental problem
 **p.13** — Fig. 7 LC cell with parallel alignment
 ![[_attachments/IPhO03 ITA EXP/IPhO03 ITA EXP_p13_f10.png]]
 <!--fig:end-->
+**Topic:** [[Wave Optics]], [[Geometric Optics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]]
+**Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 
 
 
@@ -1075,6 +1070,9 @@ Italy – Experimental problem
 **p.14** — Fig. 8 Diagram of the experimental setup
 ![[_attachments/IPhO03 ITA EXP/IPhO03 ITA EXP_p14_f11.png]]
 <!--fig:end-->
+**Topic:** [[Wave Optics]], [[Geometric Optics]]
+**Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 
 
 

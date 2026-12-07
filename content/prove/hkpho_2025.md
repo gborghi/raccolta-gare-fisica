@@ -61,6 +61,7 @@ Alice lancia una particella dalla superficie di un pianeta sferico, omogeneo e f
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Projectile (object)|Projectile]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.3](https://www.hkage.edu.hk/uploads/file/202602/62b9e3125d4d34cb31b1c8ead4067467.pdf#page=3) · [Soluzione ufficiale (PDF) — p.3](https://www.hkage.edu.hk/uploads/file/202602/7200fb1ebeed8b18d26d667b1a06d3d1.pdf#page=3)
+![[HKPhO_2025_Q01_sol1.png]]
 
 
 
@@ -120,6 +121,7 @@ Ordina i **moduli dell'accelerazione media** nell'intervallo di dieci secondi.
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://www.hkage.edu.hk/uploads/file/202602/62b9e3125d4d34cb31b1c8ead4067467.pdf#page=3) · [Soluzione ufficiale (PDF) — p.3](https://www.hkage.edu.hk/uploads/file/202602/7200fb1ebeed8b18d26d667b1a06d3d1.pdf#page=3)
+![[HKPhO_2025_Q02_sol1.png]]
 
 
 
@@ -179,6 +181,7 @@ Ordina i moduli dell'accelerazione istantanea all'istante $t = 5\ \mathrm{s}$.
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://www.hkage.edu.hk/uploads/file/202602/62b9e3125d4d34cb31b1c8ead4067467.pdf#page=3) · [Soluzione ufficiale (PDF) — p.4](https://www.hkage.edu.hk/uploads/file/202602/7200fb1ebeed8b18d26d667b1a06d3d1.pdf#page=4)
+![[HKPhO_2025_Q03_sol1.png]]
 
 
 
@@ -238,6 +241,7 @@ Ordina i **moduli dello spostamento** nell'intervallo di dieci secondi.
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://www.hkage.edu.hk/uploads/file/202602/62b9e3125d4d34cb31b1c8ead4067467.pdf#page=3) · [Soluzione ufficiale (PDF) — p.4](https://www.hkage.edu.hk/uploads/file/202602/7200fb1ebeed8b18d26d667b1a06d3d1.pdf#page=4)
+![[HKPhO_2025_Q04_sol1.png]]
 
 
 
@@ -286,6 +290,8 @@ Come in figura, i blocchetti $a$, $b$ e $c$ sono fermi su una superficie orizzon
 - **D.** $4V$
 - **E.** $5V$
 
+![[HKPhO_2025_Q05_sol2.png]]
+
 **Risposta:** **D**
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -295,10 +301,11 @@ Come in figura, i blocchetti $a$, $b$ e $c$ sono fermi su una superficie orizzon
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://www.hkage.edu.hk/uploads/file/202602/62b9e3125d4d34cb31b1c8ead4067467.pdf#page=4) · [Soluzione ufficiale (PDF) — p.4](https://www.hkage.edu.hk/uploads/file/202602/7200fb1ebeed8b18d26d667b1a06d3d1.pdf#page=4)
+![[HKPhO_2025_Q05_sol1.png]]
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="HKPhO 2025 — Problema 6" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,tipo-gara/individuale,livello/nazionale,difficolta/2,multidisciplina/multi,topic/conservation-of-momentum,topic/oscillations-and-waves,argomento/meccanica,object/spring,object/block"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="HKPhO 2025 — Problema 6" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,tipo-gara/individuale,livello/nazionale,difficolta/2,multidisciplina/multi,topic/conservation-of-momentum,topic/oscillations-and-waves,argomento/meccanica,object/spring,object/block,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -350,6 +357,7 @@ Come in figura, l'oggetto $Q$ è collegato a una molla di massa trascurabile ed 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Spring (object)|Spring]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://www.hkage.edu.hk/uploads/file/202602/62b9e3125d4d34cb31b1c8ead4067467.pdf#page=4) · [Soluzione ufficiale (PDF) — p.5](https://www.hkage.edu.hk/uploads/file/202602/7200fb1ebeed8b18d26d667b1a06d3d1.pdf#page=5)
+![[HKPhO_2025_Q06_sol1.png]]
 
 
 
@@ -404,6 +412,8 @@ Quale delle seguenti equazioni lega correttamente $t_1$ e $t_2$?
 - **D.** $t_1 = t_2\left(1+\dfrac{v_e}{v_p}\right)$
 - **E.** $t_1 = t_2 - \dfrac{v_e}{v_p}$
 
+![[HKPhO_2025_Q07_sol2.png]]
+
 **Risposta:** **B**
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -413,6 +423,7 @@ Quale delle seguenti equazioni lega correttamente $t_1$ e $t_2$?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://www.hkage.edu.hk/uploads/file/202602/62b9e3125d4d34cb31b1c8ead4067467.pdf#page=4) · [Soluzione ufficiale (PDF) — p.5](https://www.hkage.edu.hk/uploads/file/202602/7200fb1ebeed8b18d26d667b1a06d3d1.pdf#page=5)
+![[HKPhO_2025_Q07_sol1.png]]
 
 
 
@@ -464,6 +475,7 @@ Un blocco X che si muove con velocità $v_0$ va verso un altro blocco Y, inizial
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.5](https://www.hkage.edu.hk/uploads/file/202602/62b9e3125d4d34cb31b1c8ead4067467.pdf#page=5) · [Soluzione ufficiale (PDF) — p.6](https://www.hkage.edu.hk/uploads/file/202602/7200fb1ebeed8b18d26d667b1a06d3d1.pdf#page=6)
+![[HKPhO_2025_Q08_sol1.png]]
 
 
 
@@ -515,6 +527,7 @@ Considera un pianeta alieno A, molto lontano da noi. Il pianeta A non ruota e ne
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]], [[Satellite (object)|Satellite]]
 **Fonte:** [Testo (PDF) — p.5](https://www.hkage.edu.hk/uploads/file/202602/62b9e3125d4d34cb31b1c8ead4067467.pdf#page=5) · [Soluzione ufficiale (PDF) — p.6](https://www.hkage.edu.hk/uploads/file/202602/7200fb1ebeed8b18d26d667b1a06d3d1.pdf#page=6)
+![[HKPhO_2025_Q09_sol1.png]]
 
 
 
@@ -570,6 +583,7 @@ Un blocchetto si muove con velocità $v_0$ su una pista che comprende un giro de
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Block (object)|Block]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.5](https://www.hkage.edu.hk/uploads/file/202602/62b9e3125d4d34cb31b1c8ead4067467.pdf#page=5) · [Soluzione ufficiale (PDF) — p.7](https://www.hkage.edu.hk/uploads/file/202602/7200fb1ebeed8b18d26d667b1a06d3d1.pdf#page=7)
+![[HKPhO_2025_Q10_sol1.png]]
 
 
 
@@ -621,6 +635,7 @@ Due auto da corsa sono inizialmente ferme. Partono in avanti all'istante $t = 0\
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://www.hkage.edu.hk/uploads/file/202602/62b9e3125d4d34cb31b1c8ead4067467.pdf#page=5) · [Soluzione ufficiale (PDF) — p.7](https://www.hkage.edu.hk/uploads/file/202602/7200fb1ebeed8b18d26d667b1a06d3d1.pdf#page=7)
+![[HKPhO_2025_Q11_sol1.png]]
 
 
 
@@ -692,6 +707,7 @@ Due pianeti di masse diverse, $M$ e $4M$, si trovano a distanza $4d$ come in fig
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.6](https://www.hkage.edu.hk/uploads/file/202602/62b9e3125d4d34cb31b1c8ead4067467.pdf#page=6) · [Soluzione ufficiale (PDF) — p.8](https://www.hkage.edu.hk/uploads/file/202602/7200fb1ebeed8b18d26d667b1a06d3d1.pdf#page=8)
+![[HKPhO_2025_Q12_sol1.png]]
 
 
 
@@ -722,7 +738,7 @@ A block of mass $M = 1\ \mathrm{kg}$ is pulled with a rope. One end of the rope 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Block (object)|Block]], [[Pulley (object)|Pulley]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Block (object)|Block]], [[Pulley (object)|Pulley]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.6](https://www.hkage.edu.hk/uploads/file/202602/62b9e3125d4d34cb31b1c8ead4067467.pdf#page=6) · [Soluzione ufficiale (PDF) — p.8](https://www.hkage.edu.hk/uploads/file/202602/7200fb1ebeed8b18d26d667b1a06d3d1.pdf#page=8)
 
 
@@ -745,8 +761,9 @@ Un blocco di massa $M = 1\ \mathrm{kg}$ viene tirato con una fune. Un capo della
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Block (object)|Block]], [[Pulley (object)|Pulley]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Block (object)|Block]], [[Pulley (object)|Pulley]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.6](https://www.hkage.edu.hk/uploads/file/202602/62b9e3125d4d34cb31b1c8ead4067467.pdf#page=6) · [Soluzione ufficiale (PDF) — p.8](https://www.hkage.edu.hk/uploads/file/202602/7200fb1ebeed8b18d26d667b1a06d3d1.pdf#page=8)
+![[HKPhO_2025_Q13_sol1.png]]
 
 
 
@@ -802,6 +819,7 @@ Un pendolo semplice di massa $m = 3\ \mathrm{kg}$ e lunghezza $L = 1\ \mathrm{m}
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.6](https://www.hkage.edu.hk/uploads/file/202602/62b9e3125d4d34cb31b1c8ead4067467.pdf#page=6) · [Soluzione ufficiale (PDF) — p.9](https://www.hkage.edu.hk/uploads/file/202602/7200fb1ebeed8b18d26d667b1a06d3d1.pdf#page=9)
+![[HKPhO_2025_Q14_sol1.png]]
 
 
 
@@ -839,7 +857,7 @@ A container is divided into an upper and a lower compartment by a partition. The
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.7](https://www.hkage.edu.hk/uploads/file/202602/62b9e3125d4d34cb31b1c8ead4067467.pdf#page=7) · [Soluzione ufficiale (PDF) — p.9](https://www.hkage.edu.hk/uploads/file/202602/7200fb1ebeed8b18d26d667b1a06d3d1.pdf#page=9)
 
 
@@ -860,6 +878,8 @@ Un contenitore è diviso da un setto in un comparto superiore e uno inferiore. I
 - **D.** solo IV
 - **E.** I e IV
 
+![[HKPhO_2025_Q15_sol2.png]]
+
 **Risposta:** **D**
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -867,8 +887,9 @@ Un contenitore è diviso da un setto in un comparto superiore e uno inferiore. I
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.7](https://www.hkage.edu.hk/uploads/file/202602/62b9e3125d4d34cb31b1c8ead4067467.pdf#page=7) · [Soluzione ufficiale (PDF) — p.9](https://www.hkage.edu.hk/uploads/file/202602/7200fb1ebeed8b18d26d667b1a06d3d1.pdf#page=9)
+![[HKPhO_2025_Q15_sol1.png]]
 
 
 
@@ -924,6 +945,7 @@ Il modo più efficiente per inviare una sonda da un pianeta a un altro è un'orb
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Satellite (object)|Satellite]], [[Planet (object)|Planet]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.7](https://www.hkage.edu.hk/uploads/file/202602/62b9e3125d4d34cb31b1c8ead4067467.pdf#page=7) · [Soluzione ufficiale (PDF) — p.10](https://www.hkage.edu.hk/uploads/file/202602/7200fb1ebeed8b18d26d667b1a06d3d1.pdf#page=10)
+![[HKPhO_2025_Q16_sol1.png]]
 
 
 
@@ -954,7 +976,7 @@ One end of a post of weight $W$ and height $H$ rests on a rough horizontal surfa
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rod (object)|Rod]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rod (object)|Rod]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.7](https://www.hkage.edu.hk/uploads/file/202602/62b9e3125d4d34cb31b1c8ead4067467.pdf#page=7) · [Soluzione ufficiale (PDF) — p.11](https://www.hkage.edu.hk/uploads/file/202602/7200fb1ebeed8b18d26d667b1a06d3d1.pdf#page=11)
 
 
@@ -977,8 +999,9 @@ Un palo di peso $W$ e altezza $H$ poggia con un'estremità su una superficie ori
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rod (object)|Rod]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rod (object)|Rod]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.7](https://www.hkage.edu.hk/uploads/file/202602/62b9e3125d4d34cb31b1c8ead4067467.pdf#page=7) · [Soluzione ufficiale (PDF) — p.11](https://www.hkage.edu.hk/uploads/file/202602/7200fb1ebeed8b18d26d667b1a06d3d1.pdf#page=11)
+![[HKPhO_2025_Q17_sol1.png]]
 
 
 
@@ -1030,6 +1053,7 @@ All'interno di un fluido, un oggetto di massa $m$ parte da fermo e si muove vert
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://www.hkage.edu.hk/uploads/file/202602/62b9e3125d4d34cb31b1c8ead4067467.pdf#page=8) · [Soluzione ufficiale (PDF) — p.11](https://www.hkage.edu.hk/uploads/file/202602/7200fb1ebeed8b18d26d667b1a06d3d1.pdf#page=11)
+![[HKPhO_2025_Q18_sol1.png]]
 
 
 
@@ -1081,10 +1105,11 @@ L'estremità superiore di una fune leggera di lunghezza $L$ è fissata al soffit
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Ball (object)|Ball]], [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.8](https://www.hkage.edu.hk/uploads/file/202602/62b9e3125d4d34cb31b1c8ead4067467.pdf#page=8) · [Soluzione ufficiale (PDF) — p.12](https://www.hkage.edu.hk/uploads/file/202602/7200fb1ebeed8b18d26d667b1a06d3d1.pdf#page=12)
+![[HKPhO_2025_Q19_sol1.png]]
 
 
 
-<span class="atom-split" id="q20" data-atom="q20" data-title="HKPhO 2025 — Problema 20" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,tipo-gara/individuale,livello/nazionale,difficolta/2,multidisciplina/multi,topic/newtonian-mechanics,topic/oscillations-and-waves,argomento/meccanica,object/pendulum,object/ball,object/rope-string"></span>
+<span class="atom-split" id="q20" data-atom="q20" data-title="HKPhO 2025 — Problema 20" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,tipo-gara/individuale,livello/nazionale,difficolta/2,multidisciplina/multi,topic/newtonian-mechanics,topic/oscillations-and-waves,argomento/meccanica,object/pendulum,object/ball,object/rope-string,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1111,7 +1136,7 @@ A ball is held at rest at position A in the figure by two light strings, one hor
 **Topic:** [[Newtonian Mechanics]], [[Oscillations & Waves]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pendulum (object)|Pendulum]], [[Ball (object)|Ball]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Ball (object)|Ball]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.8](https://www.hkage.edu.hk/uploads/file/202602/62b9e3125d4d34cb31b1c8ead4067467.pdf#page=8) · [Soluzione ufficiale (PDF) — p.12](https://www.hkage.edu.hk/uploads/file/202602/7200fb1ebeed8b18d26d667b1a06d3d1.pdf#page=12)
 
 
@@ -1134,8 +1159,9 @@ Una pallina è tenuta ferma nella posizione A della figura da due fili leggeri, 
 **Topic:** [[Newtonian Mechanics]], [[Oscillations & Waves]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pendulum (object)|Pendulum]], [[Ball (object)|Ball]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Ball (object)|Ball]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.8](https://www.hkage.edu.hk/uploads/file/202602/62b9e3125d4d34cb31b1c8ead4067467.pdf#page=8) · [Soluzione ufficiale (PDF) — p.12](https://www.hkage.edu.hk/uploads/file/202602/7200fb1ebeed8b18d26d667b1a06d3d1.pdf#page=12)
+![[HKPhO_2025_Q20_sol1.png]]
 
 
 
@@ -1176,38 +1202,44 @@ An inextensible rope is placed over the edge of a table, as shown in the diagram
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Calculus-Integration (metodo)|Calculus-Integration]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.9](https://www.hkage.edu.hk/uploads/file/202602/62b9e3125d4d34cb31b1c8ead4067467.pdf#page=9) · [Soluzione ufficiale (PDF) — p.13](https://www.hkage.edu.hk/uploads/file/202602/7200fb1ebeed8b18d26d667b1a06d3d1.pdf#page=13)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Problema 1 — Fune che scivola da un tavolo**
+**Problema 1 — La corda che scivola giù dal tavolo**
 
-*Suggerimento.* Considera una forza che agisce su un oggetto della forma $F(x) = kx$, dove $x$ è lo spostamento dell'oggetto. Il lavoro compiuto da questa forza per spostare una particella da $x = a$ a $x = b$ è
+*Suggerimento.* Si consideri una forza che agisce su un oggetto della forma $F(x) = kx$, dove $x$ è lo spostamento dell'oggetto. Il lavoro compiuto da questa forza per spostare una particella da $x = a$ a $x = b$ è
 
 $$W_{a\to b} = \frac{k}{2}\left(b^2 - a^2\right)$$
 
-Una fune inestensibile è appoggiata sul bordo di un tavolo, come nello schema. La fune ha densità lineare di massa uniforme $\rho$, lunghezza totale $L$ ed è soggetta all'accelerazione di gravità $g$. La lunghezza iniziale della fune sul tavolo è $x_0$ e la fune è inizialmente ferma, cioè $x(t=0) = x_0$ e $v(t=0) = 0$. Si trascura l'effetto della piegatura della fune sul bordo (cioè si suppone che sul bordo non ci sia attrito e che la fune scorra su una carrucola senza attrito).
+Una fune inestensibile viene posta sopra il bordo di un tavolo, come mostrato nel diagramma. La fune ha densità lineare di massa uniforme $\rho$, lunghezza totale $L$, ed è soggetta all'accelerazione di gravità $g$. La lunghezza iniziale della fune sul tavolo è $x_0$, e inizialmente la fune è ferma, cioè $x(t=0) = x_0$ e $v(t=0) = 0$. Si trascura l'effetto della curvatura della fune sul bordo (ossia si assume che non vi sia attrito sul bordo e che la fune si muova su una puleggia priva di attrito).
 
 ![[HKPhO_2025_Q21_fig1.png]]
 
-**(a)** [4] Supponendo che non ci sia attrito tra la superficie del tavolo e la fune, esprimi l'accelerazione $a$ della fune che scivola in funzione della lunghezza $x$ di fune rimasta sul tavolo.
+**(a)** [4] Supponendo che non vi sia attrito tra la superficie del tavolo e la corda, esprimi l'accelerazione $a$ della corda che scivola in funzione della lunghezza $x$ della corda che rimane sul tavolo.
 
-**(b)** [5] Determina la velocità della fune in funzione della lunghezza $x$ rimasta sul tavolo.
+**(b)** [5] Determina la velocità della corda in funzione della lunghezza $x$ rimanente della corda sul tavolo.
 
-**(c)** [5] Considera ora che tra la superficie del tavolo e la fune ci sia attrito statico, con coefficiente $\mu$. Determina la lunghezza $x_m$ alla quale la fune comincia a scivolare al diminuire di $x$. Esprimi la risposta in funzione di $L$ e $\mu$.
+**(c)** [5] Ora si consideri che tra la superficie del tavolo e la corda c'è attrito statico, con coefficiente di attrito $\mu$. Determinare la lunghezza $x_m$ alla quale la corda inizia a scivolare all'aumentare di $x$. Esprimere la risposta in termini di $L$ e $\mu$.
 
-**(d)** [6] Sapendo che la lunghezza iniziale della fune sul tavolo è $x_0 = x_m$ e che tra tavolo e fune agisce anche l'attrito dinamico, con lo stesso coefficiente $\mu$, determina la velocità della fune nell'istante in cui lascia completamente il tavolo, cioè $v$ quando $x = 0$. Esprimi la risposta in funzione di $x_0$, $L$, $g$, $\rho$, $\mu$.
+**(d)** [6] Dato che la lunghezza iniziale della corda sul tavolo è $x_0 = x_m$ e che l'attrito cinetico agisce anche tra il tavolo e la corda, con lo stesso coefficiente $\mu$, determina la velocità della corda nel momento in cui abbandona completamente il tavolo, cioè trova $v$ quando $x = 0$. Esprimi la risposta in termini di $x_0$, $L$, $g$, $\rho$, $\mu$.
 
 **Risposta:** (a) $a=\left(1-\dfrac{x}{L}\right)g$; (b) $v(x)=\sqrt{\dfrac{g}{L}\left[(L-x)^2-(L-x_0)^2\right]}$; (c) $x_m=\dfrac{L}{1+\mu}$; (d) $v=\sqrt{\dfrac{Lg}{1+\mu}}$
 
-**Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
+**Soluzione:**
+
+![[HKPhO_2025_Q21_sol1.png]]
+
+![[HKPhO_2025_Q21_sol2.png]]
+
+*Official solution (Hong Kong Physics Olympiad 2025, HKAGE), from the [official PDF](https://www.hkage.edu.hk/uploads/file/202602/7200fb1ebeed8b18d26d667b1a06d3d1.pdf#page=13) — p. 13, 14.*
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Calculus-Integration (metodo)|Calculus-Integration]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.9](https://www.hkage.edu.hk/uploads/file/202602/62b9e3125d4d34cb31b1c8ead4067467.pdf#page=9) · [Soluzione ufficiale (PDF) — p.13](https://www.hkage.edu.hk/uploads/file/202602/7200fb1ebeed8b18d26d667b1a06d3d1.pdf#page=13)
 
 
@@ -1295,6 +1327,8 @@ Considera ora un carrello leggermente diverso, di larghezza $L$ incognita ma con
 
 **(g)** [3] Supponi che la particella urti il fondo del cesto esattamente una volta e almeno una volta una delle pareti laterali. Trova il massimo valore di $L$ per cui la particella riesce appena a uscire scavalcando la parete destra del cesto.
 
+![[HKPhO_2025_Q22_sol2.png]] ![[HKPhO_2025_Q22_sol3.png]]
+
 **Risposta:** (a) $v_T=\tfrac12 v_0\cos\theta$; (b) $-v_0\cos\theta$; (c) schema (nel riferimento del carrello la traiettoria segue la legge della riflessione: vedi la soluzione ufficiale); (di) $\theta<\arctan\frac22=45^\circ$; (dii) $\theta=\arctan\frac23\approx33{,}6^\circ$; (e) $\dfrac{2}{2m+1}<\tan\theta<\dfrac{2}{2m}$, $m=1,2,3,\dots$; (f) $1{,}5\ \mathrm{m}$; (g) $L=\tfrac23 v_0\sqrt{2H/g}\approx0{,}30\ \mathrm{m}$
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
@@ -1304,10 +1338,11 @@ Considera ora un carrello leggermente diverso, di larghezza $L$ incognita ma con
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Cart (object)|Cart]], [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.10](https://www.hkage.edu.hk/uploads/file/202602/62b9e3125d4d34cb31b1c8ead4067467.pdf#page=10) · [Soluzione ufficiale (PDF) — p.16](https://www.hkage.edu.hk/uploads/file/202602/7200fb1ebeed8b18d26d667b1a06d3d1.pdf#page=16)
+![[HKPhO_2025_Q22_sol1.png]]
 
 
 
-<span class="atom-split" id="q23" data-atom="q23" data-title="HKPhO 2025 — Problema 23" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/multi,topic/gravitation,topic/oscillations-and-waves,argomento/gravitazione-e-astrofisica,object/planet"></span>
+<span class="atom-split" id="q23" data-atom="q23" data-title="HKPhO 2025 — Problema 23" data-tags="kg/prova,paese/Hong Kong,comp/HKPhO,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/multi,topic/gravitation,topic/oscillations-and-waves,argomento/gravitazione-e-astrofisica,object/planet,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1355,32 +1390,38 @@ Suppose a straight narrow tunnel is dug through the Earth to connect Hong Kong a
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Problema 3 — Tunnel gravitazionale e teorema del guscio**
+**Problema 3 — Tunnel gravitazionale e teorema delle gusce**
 
-La legge di gravitazione di Newton vale solo per due oggetti puntiformi. Tuttavia, per oggetti estesi con distribuzione di massa a simmetria sferica, le forze gravitazionali restano semplici grazie al seguente *teorema del guscio*. La forza gravitazionale esercitata da un guscio sferico sottile (di spessore trascurabile) con densità di massa uniforme su una piccola massa di prova
+La legge di gravitazione universale di Newton vale solo per due oggetti puntiformi. Tuttavia, per oggetti di dimensioni finite con distribuzioni di massa simmetriche sfericamente, le forze gravitazionali restano semplici grazie al seguente *teorema della guscio*. La forza gravitazionale esercitata da un guscio sferico sottile (di spessore trascurabile) a densità di massa uniforme su una piccola massa di prova
 
-- (i) è la stessa che si avrebbe se tutta la massa del guscio fosse concentrata nel suo centro, se la massa di prova è all'esterno del guscio;
-- (ii) è nulla (nessuna forza gravitazionale risultante), se la massa di prova è all'interno del guscio.
+- (i) è uguale a quanto accadrebbe se tutta la sua massa fosse concentrata nel suo centro, se la massa di prova si trova all'esterno della guscio, e
+- (ii) è zero (nessuna forza gravitazionale netta) se la massa di prova si trova all'interno della guscio.
 
 ![[HKPhO_2025_Q23_fig1.png]]
 
-*Figura: teorema del guscio per (i) $r > R$ e (ii) $r < R$.*
+*Figura: teorema di Gauss per (i) $r > R$ e (ii) $r < R$.*
 
-In questo problema si suppone che la densità della Terra sia uniforme e si trascura la rotazione terrestre. Si trascurano anche tutti gli attriti. Dati utili: massa della Terra $M = 5.97\times10^{24}\ \mathrm{kg}$; raggio della Terra $R = 6370\ \mathrm{km}$. La distanza minima (lungo la superficie terrestre) tra Hong Kong e Mosca è $7.0\times10^{3}\ \mathrm{km}$.
+In questa domanda si assume che la densità della Terra sia uniforme e si trascura la rotazione terrestre. Si possono trascurare anche tutte le forze di attrito. Potrebbero esserle utili i seguenti dati: massa della Terra $M = 5.97\times10^{24}\ \mathrm{kg}$; raggio della Terra $R = 6370\ \mathrm{km}$. La distanza più breve (lungo la superficie terrestre) tra Hong Kong e Mosca è $7.0\times10^{3}\ \mathrm{km}$.
 
-Supponi di scavare attraverso la Terra un tunnel rettilineo e stretto che collega Hong Kong e Mosca. La superficie interna del tunnel è liscia e la massa scavata è trascurabile. Un piccolo oggetto di massa $m$ viene lasciato fermo all'imbocco del tunnel a Hong Kong e si muove nel tunnel fino a Mosca.
+Si supponga che venga scavato un tunnel rettilineo e stretto attraverso la Terra per collegare Hong Kong e Mosca. La superficie interna del tunnel è liscia e la massa di materiale rimosso è trascurabile. Un piccolo oggetto di massa $m$ viene lasciato partire da fermo all'estremità del tunnel situata a Hong Kong e si muove all'interno del tunnel verso Mosca.
 
-**(a)** [2] Qual è il modulo della forza gravitazionale che agisce sull'oggetto quando si trova nel tunnel a distanza $r$ dal centro della Terra?
+**(a)** [2] Qual è l'intensità della forza gravitazionale che agisce sull'oggetto quando esso si trova all'interno della galleria a una distanza $r$ dal centro della Terra?
 
-**(b)** [7] Qual è la velocità media durante il viaggio da Hong Kong a Mosca?
+**(b)** [7] Qual è la velocità media durante il suo viaggio da Hong Kong a Mosca?
 
-**(c)** [9] Se l'oggetto viene lanciato verso il basso lungo il tunnel con velocità $9.00\ \mathrm{km/s}$, quali sono la sua distanza minima e massima dal centro della Terra durante il viaggio, compreso il tratto dopo l'uscita dal tunnel a Mosca?
+**(c)** [9] Se l'oggetto viene lanciato con una velocità verso il basso di $9.00\ \mathrm{km/s}$ (lungo la galleria), quali sono le sue distanze minima e massima dal centro della Terra durante il suo percorso, inclusa la parte successiva all'uscita dalla galleria a Mosca?
 
-**(d)** [2] Un altro tunnel viene costruito allo stesso modo per collegare Hong Kong con il punto antipodale della Terra (cioè il tunnel passa per il centro della Terra). Qual è l'energia potenziale gravitazionale dell'oggetto nel tunnel a distanza $r$ dal centro? Assumi lo zero dell'energia potenziale all'infinito ed esprimi la risposta in funzione di $M$, $m$, $R$ e $r$.
+**(d)** [2] Un altro tunnel viene costruito nello stesso modo per collegare Hong Kong con il punto antipodale della Terra (ossia il tunnel passa attraverso il centro della Terra). Qual è l'energia potenziale gravitazionale dell'oggetto all'interno del tunnel a una distanza $r$ dal centro? Si assuma l'infinito come livello zero dell'energia potenziale gravitazionale e si esprima la risposta in termini di $M$, $m$, $R$ e $r$.
 
-**Risposta:** (a) $F=\dfrac{GMm}{R^3}\,r$; (b) $\bar v=\dfrac{2}{\pi}\sqrt{\dfrac{GM}{R}}\sin\dfrac{\theta}{2}\approx2{,}6\ \mathrm{km/s}$ con $\theta=D/R\approx1{,}10$ rad (mezzo periodo $\approx2530$ s, lunghezza del tunnel $\approx6650$ km); (c) $r_{\min}=R\cos\frac{\theta}{2}\approx5400\ \mathrm{km}$, $r_{\max}\approx14000\ \mathrm{km}$; (d) $U(r)=-\dfrac{GMm}{2R^3}\left(3R^2-r^2\right)$
+**Risposta:** (a) $F=\dfrac{GMm}{R^3}\,r$; (b) $\bar v=\dfrac{2}{\pi}\sqrt{\dfrac{GM}{R}}\sin\dfrac{\theta}{2}\approx2.6\ \mathrm{km/s}$ with $\theta=D/R\approx1.10$ rad (half period $\approx2530$ s, tunnel length $\approx6650$ km); (c) $r_{\min}=R\cos\frac{\theta}{2}\approx5400\ \mathrm{km}$, $r_{\max}\approx14000\ \mathrm{km}$; (d) $U(r)=-\dfrac{GMm}{2R^3}\left(3R^2-r^2\right)$
 
-**Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
+**Soluzione:**
+
+![[HKPhO_2025_Q23_sol1.png]]
+
+![[HKPhO_2025_Q23_sol2.png]]
+
+*Official solution (Hong Kong Physics Olympiad 2025, HKAGE), from the [official PDF](https://www.hkage.edu.hk/uploads/file/202602/7200fb1ebeed8b18d26d667b1a06d3d1.pdf#page=19) — p. 19, 20.*
 
 **Topic:** [[Gravitation]], [[Oscillations & Waves]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]

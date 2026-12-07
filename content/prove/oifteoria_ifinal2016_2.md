@@ -10,6 +10,15 @@ pdf: gare di altri paesi/Brasile/OBF2016_Provas/OIFTeoria_IFinal2016.pdf
 cluster: Meccanica
 n_problemi: '4'
 tags:
+  - topic/elasticity-e-materials
+  - topic/conservation-of-energy
+  - topic/newtonian-mechanics
+  - topic/thermodynamics
+  - topic/wave-optics
+  - topic/oscillations-e-waves
+  - topic/nuclear-e-particle-physics
+  - topic/modern-quantum-physics
+  - topic/special-relativity
   - kg/prova
   - anno/2016
   - paese/Brasile

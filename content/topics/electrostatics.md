@@ -5,12 +5,10 @@ concept_id: topic_electrostatics
 tags:
   - graph/topic
 ---
-<img class="concept-icon" src="../static/concept-icons/electrostatics.svg" alt="" loading="lazy">
 
 
-
-*Topic* — **1277** problemi/quesiti.
+*Topic* — **1262** problemi/quesiti.
 
 ## Problemi e quesiti
 
-<div class="paged-list" data-src="cl/150.json" data-count="1279"></div>
+<div class="paged-list" data-src="cl/152.json" data-count="1264"></div>

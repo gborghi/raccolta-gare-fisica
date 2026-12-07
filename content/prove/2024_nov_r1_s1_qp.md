@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="UK 2024 — Quesito 1" data-tags="kg/prova,paese/UK,comp/UK,cluster/Meccanica"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="UK 2024 — Quesito 1" data-tags="kg/prova,paese/UK,comp/UK,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -40,7 +40,7 @@ Una pietra viene abbassata dal riposo da un'altezza di 5,0 m sopra la superficie
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="UK 2024 — Quesito 2" data-tags="kg/prova,paese/UK,comp/UK,cluster/Meccanica,object/planet,object/star"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="UK 2024 — Quesito 2" data-tags="kg/prova,paese/UK,comp/UK,cluster/Meccanica,object/planet,object/star,topic/astrophysics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -71,7 +71,7 @@ La Terra orbita intorno al Sole a una distanza di 8,0 minuti luce. Il Sole si tr
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="UK 2024 — Quesito 3" data-tags="kg/prova,paese/UK,comp/UK,cluster/Meccanica,object/spring,object/block"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="UK 2024 — Quesito 3" data-tags="kg/prova,paese/UK,comp/UK,cluster/Meccanica,object/spring,object/block,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -102,7 +102,7 @@ Qual è il rapporto $\dfrac{x_1}{x_2}$, dove $x_1$ è la contrazione iniziale ne
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="UK 2024 — Quesito 4" data-tags="kg/prova,paese/UK,comp/UK,cluster/Meccanica,object/pendulum,object/rope-string"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="UK 2024 — Quesito 4" data-tags="kg/prova,paese/UK,comp/UK,cluster/Meccanica,object/pendulum,object/rope-string,topic/newtonian-mechanics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -117,7 +117,7 @@ A mass $m$ hangs from the end of a light string of length $l$, which is attached
 **Topic:** [[Newtonian Mechanics]], [[Oscillations & Waves]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pendulum (object)|Pendulum]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1oBVQwX0Y_MtQGexECB8aaaKO8XKCafZi/view)
 
 
@@ -132,12 +132,12 @@ Una massa $m$ è appesa alla fine di una stringa di luce di lunghezza $l$, che �
 **Topic:** [[Newtonian Mechanics]], [[Oscillations & Waves]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pendulum (object)|Pendulum]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1oBVQwX0Y_MtQGexECB8aaaKO8XKCafZi/view)
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="UK 2024 — Quesito 5" data-tags="kg/prova,paese/UK,comp/UK,cluster/Meccanica,object/lever,object/rod"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="UK 2024 — Quesito 5" data-tags="kg/prova,paese/UK,comp/UK,cluster/Meccanica,object/lever,object/rod,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -164,7 +164,7 @@ Una leva leggera a forma di lettera L, con braccia AB, BC di lunghezza $a$, $b$,
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="UK 2024 — Quesito 6" data-tags="kg/prova,paese/UK,comp/UK,cluster/Meccanica,object/beam,object/cart"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="UK 2024 — Quesito 6" data-tags="kg/prova,paese/UK,comp/UK,cluster/Meccanica,object/beam,object/cart,topic/rotational-dynamics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -213,7 +213,7 @@ Non si tratta di attrito.
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="UK 2024 — Quesito 7" data-tags="kg/prova,paese/UK,comp/UK,cluster/Meccanica"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="UK 2024 — Quesito 7" data-tags="kg/prova,paese/UK,comp/UK,cluster/Meccanica,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -240,7 +240,7 @@ Una macchina di prova dei razzi è costituita da una pista di lunghezza $L$, lun
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="UK 2024 — Quesito 8" data-tags="kg/prova,paese/UK,comp/UK,cluster/Meccanica"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="UK 2024 — Quesito 8" data-tags="kg/prova,paese/UK,comp/UK,cluster/Meccanica,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -283,7 +283,7 @@ $$y = 4.0 \times 10^{-6}\,\text{m} \cdot \cos\!\left(\frac{t}{1800\,\text{s}} + 
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="UK 2024 — Quesito 9" data-tags="kg/prova,paese/UK,comp/UK,cluster/Meccanica,object/pipe-tube"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="UK 2024 — Quesito 9" data-tags="kg/prova,paese/UK,comp/UK,cluster/Meccanica,object/pipe-tube,topic/oscillations-e-waves,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -298,7 +298,7 @@ The speed of a wave in air is given by $v = \sqrt{\dfrac{\gamma P}{\rho}}$ where
 **Topic:** [[Oscillations & Waves]], [[Thermodynamics]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Ideal Gas Law (metodo)|Ideal Gas Law]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1oBVQwX0Y_MtQGexECB8aaaKO8XKCafZi/view)
 
 
@@ -313,12 +313,12 @@ La velocità di un'onda nell'aria è data da $v = \sqrt{\dfrac{\gamma P}{\rho}}$
 **Topic:** [[Oscillations & Waves]], [[Thermodynamics]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Ideal Gas Law (metodo)|Ideal Gas Law]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1oBVQwX0Y_MtQGexECB8aaaKO8XKCafZi/view)
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="UK 2024 — Quesito 10" data-tags="kg/prova,paese/UK,comp/UK,cluster/Meccanica,object/tank-container"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="UK 2024 — Quesito 10" data-tags="kg/prova,paese/UK,comp/UK,cluster/Meccanica,object/tank-container,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -333,7 +333,7 @@ $c_\text{water} = 4180$ J kg$^{-1}$ °C$^{-1}$
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Conservation of Energy (metodo)|Conservation of Energy]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1oBVQwX0Y_MtQGexECB8aaaKO8XKCafZi/view)
 
 
@@ -348,12 +348,12 @@ $c_\text{water} = 4180$ J kg$^{-1}$ °C$^{-1}$
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Conservation of Energy (metodo)|Conservation of Energy]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1oBVQwX0Y_MtQGexECB8aaaKO8XKCafZi/view)
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="UK 2024 — Quesito 11" data-tags="kg/prova,paese/UK,comp/UK,cluster/Meccanica,object/resistor"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="UK 2024 — Quesito 11" data-tags="kg/prova,paese/UK,comp/UK,cluster/Meccanica,object/resistor,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -379,15 +379,15 @@ A circuit with an ideal diode in series with a resistor $R$ is shown in Fig. 2. 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il quadro mostra un circuito con una diodo ideale in serie con una resistenza $R$. 2. Sono inoltre mostrate due tensioni di alimentazione, ciascuna con ampiezza $V_0$ e frequenza $f = \dfrac{1}{T}$: a) come onda quadrata e b) una variazione sinusoidale nel tempo. Ottenere espressioni per la potenza media dissipata nella resistenza $R$ per
+Un circuito con un diodo ideale in serie con una resistenza $R$ è mostrato nella Fig. 2. Sono inoltre mostrate due tensioni di alimentazione, ciascuna con ampiezza $V_0$ e frequenza $f = \dfrac{1}{T}$: in (a) come onda quadra, e in (b) come variazione sinusoidale nel tempo. Si ricavino le espressioni per la potenza media dissipata nella resistenza $R$ per
 
-- il segnale di onda quadrata indicato alla lettera a), e
+(i) il segnale a onda quadra mostrato in (a), e
 
-- per la variazione sinusoidale indicata alla lettera b).
+(ii) per la variazione sinusoidale mostrata in (b).
 
 <!--fig:start-->
 ![[_attachments/2024_Nov_R1_S1_QP/2024_Nov_R1_S1_QP_p5_f2.png]]
-*Circuito di resistenza a diodi con alimentazione a onde quadrate e sinusoide*
+*Circuito diodo-resistore con alimentazione a onda quadra e a onda sinusoidale*
 <!--fig:end-->
 
 **Topic:** [[Circuits]]
@@ -398,7 +398,7 @@ Il quadro mostra un circuito con una diodo ideale in serie con una resistenza $R
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="UK 2024 — Quesito 12" data-tags="kg/prova,paese/UK,comp/UK,cluster/Meccanica,object/wire"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="UK 2024 — Quesito 12" data-tags="kg/prova,paese/UK,comp/UK,cluster/Meccanica,object/wire,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -435,7 +435,7 @@ Un filo uniforme di resistenza per lunghezza $\lambda$ è formato in un quadrato
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="UK 2024 — Quesito 13" data-tags="kg/prova,paese/UK,comp/UK,cluster/Meccanica,object/wire"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="UK 2024 — Quesito 13" data-tags="kg/prova,paese/UK,comp/UK,cluster/Meccanica,object/wire,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -484,7 +484,7 @@ Una lunghezza di filo resistente di diametro 1,4 mm e resistenza $3.0 \times 10^
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="UK 2024 — Quesito 14" data-tags="kg/prova,paese/UK,comp/UK,cluster/Meccanica"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="UK 2024 — Quesito 14" data-tags="kg/prova,paese/UK,comp/UK,cluster/Meccanica,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -519,7 +519,7 @@ Prima che un dispositivo sia completamente carico, la corrente che ne scorre a u
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="UK 2024 — Quesito 15" data-tags="kg/prova,paese/UK,comp/UK,cluster/Meccanica"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="UK 2024 — Quesito 15" data-tags="kg/prova,paese/UK,comp/UK,cluster/Meccanica,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -546,7 +546,7 @@ Un cono di sezione incrociata circolare si trova in un liquido di densità $\rho
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="UK 2024 — Quesito 16" data-tags="kg/prova,paese/UK,comp/UK,cluster/Meccanica"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="UK 2024 — Quesito 16" data-tags="kg/prova,paese/UK,comp/UK,cluster/Meccanica,topic/elasticity-e-materials,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -581,7 +581,7 @@ Tensione di rottura del calcestruzzo $= 30$ MPa
 
 
 
-<span class="atom-split" id="q17" data-atom="q17" data-title="UK 2024 — Quesito 17" data-tags="kg/prova,paese/UK,comp/UK,cluster/Meccanica,object/mirror"></span>
+<span class="atom-split" id="q17" data-atom="q17" data-title="UK 2024 — Quesito 17" data-tags="kg/prova,paese/UK,comp/UK,cluster/Meccanica,object/mirror,topic/wave-optics,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -618,7 +618,7 @@ Un raggio laser che entrasse nella regione tra due specchi ideali infiniti rifle
 
 
 
-<span class="atom-split" id="q18" data-atom="q18" data-title="UK 2024 — Quesito 18" data-tags="kg/prova,paese/UK,comp/UK,cluster/Meccanica,object/gas,object/pipe-tube,object/membrane"></span>
+<span class="atom-split" id="q18" data-atom="q18" data-title="UK 2024 — Quesito 18" data-tags="kg/prova,paese/UK,comp/UK,cluster/Meccanica,object/gas,object/pipe-tube,object/membrane,topic/thermodynamics,topic/kinetic-theory"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -629,7 +629,7 @@ In a closed tube of length $L$ and cross-section area $A$ there is a volume of h
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Gas (object)|Gas]], [[Pipe/Tube (object)|Pipe/Tube]], [[Membrane (object)|Membrane]]
+**Objects:** [[Gas (object)|Gas]], [[Pipe-Tube (object)|Pipe/Tube]], [[Membrane (object)|Membrane]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1oBVQwX0Y_MtQGexECB8aaaKO8XKCafZi/view)
 
 
@@ -640,5 +640,5 @@ In un tubo chiuso di lunghezza $L$ e di superficie di sezione trasversale $A$ si
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Gas (object)|Gas]], [[Pipe/Tube (object)|Pipe/Tube]], [[Membrane (object)|Membrane]]
+**Objects:** [[Gas (object)|Gas]], [[Pipe-Tube (object)|Pipe/Tube]], [[Membrane (object)|Membrane]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1oBVQwX0Y_MtQGexECB8aaaKO8XKCafZi/view)

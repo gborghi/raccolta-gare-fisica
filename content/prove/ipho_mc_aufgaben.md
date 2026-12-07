@@ -9,7 +9,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO · Quesiti a scelta multipla — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="IPhO · Quesiti a scelta multipla — Quesito 1" data-tags="kg/prova,paese/Germania,comp/IPhO,topic/newtonian-mechanics,topic/thermodynamics,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -56,7 +56,7 @@ D … la forza buoyant sul corpo equivale alla forza di trazione.
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO · Quesiti a scelta multipla — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,object/tank-container,object/rope-string"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="IPhO · Quesiti a scelta multipla — Quesito 2" data-tags="kg/prova,paese/Germania,comp/IPhO,object/tank-container,object/rope-string,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -79,7 +79,7 @@ D The cork sinks to the bottom of the bucket.
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1nRC2FUiu5lrr-aUHPHlPIrKE4iQzos-B/view)
 
 
@@ -102,12 +102,12 @@ D Il canne si scende al fondo del secchio.
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1nRC2FUiu5lrr-aUHPHlPIrKE4iQzos-B/view)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO · Quesiti a scelta multipla — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,object/tank-container,object/rope-string"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO · Quesiti a scelta multipla — Quesito 3" data-tags="kg/prova,paese/Germania,comp/IPhO,object/tank-container,object/rope-string,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -132,7 +132,7 @@ D … place a weight of mass $0{,}9\ \mathrm{kg}$ on the left-hand side of the b
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1nRC2FUiu5lrr-aUHPHlPIrKE4iQzos-B/view)
 
 
@@ -140,23 +140,29 @@ D … place a weight of mass $0{,}9\ \mathrm{kg}$ on the left-hand side of the b
 
 **Pietra in un bicchiere d'acqua**
 
-Un bicchiere pieno di acqua con densità $1000\ \mathrm{kg\,m^{-3}}$ è posto su una bilancia. La bilancia viene portata in equilibrio posizionando un peso su di essa.
+Un bicchiere pieno d'acqua di densità $1000\ \mathrm{kg\,m^{-3}}$ si trova su una bilancia. La bilancia viene portata in equilibrio ponendo un peso su di essa.
 
-Ora una pietra con volume $300\ \mathrm{cm^3}$ e densità $3000\ \mathrm{kg\,m^{-3}}$ viene immersa nell'acqua, appesa a un sottile filo fissato a un supporto, senza toccare il fondo.
+Ora una pietra con volume $300\ \mathrm{cm^3}$ e densità $3000\ \mathrm{kg\,m^{-3}}$ è immersa nell'acqua, sospesa a un filo sottile fissato a un supporto, senza toccare il fondo.
 
-Per ripristinare l'equilibrio della bilancia, si deve…
+Per riportare l'equilibrio in uno stato di equilibrio, bisogna …
 
-A … non fare nulla, poiché la bilancia rimane in equilibrio.
+A … non si fa nulla, poiché l'equilibrio rimane stabile.
 
-B … posizionare un peso di massa $0{,}3\ \mathrm{kg}$ sul lato sinistro della bilancia.
+B … colloca un peso di massa $0{,}3\ \mathrm{kg}$ sul lato sinistro della bilancia.
 
-C … posizionare un peso di massa $0{,}6\ \mathrm{kg}$ sul lato sinistro della bilancia.
+C … colloca un peso di massa $0{,}6\ \mathrm{kg}$ sul lato sinistro della bilancia.
 
-D … posizionare un peso di massa $0{,}9\ \mathrm{kg}$ sul lato sinistro della bilancia.
+D … colloca un peso di massa $0{,}9\ \mathrm{kg}$ sul lato sinistro della bilancia.
+
+**Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
+**Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Rope-String (object)|Rope/String]]
+**Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1nRC2FUiu5lrr-aUHPHlPIrKE4iQzos-B/view)
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="IPhO · Quesiti a scelta multipla — Quesito 4" data-tags="kg/prova,paese/Germania,comp/IPhO,object/bubble,object/tank-container"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="IPhO · Quesiti a scelta multipla — Quesito 4" data-tags="kg/prova,paese/Germania,comp/IPhO,object/bubble,object/tank-container,topic/fluid-mechanics,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -179,7 +185,7 @@ D The water levels in all glasses are unchanged.
 **Topic:** [[Fluid Mechanics]], [[Thermodynamics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Bubble (object)|Bubble]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Bubble (object)|Bubble]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1nRC2FUiu5lrr-aUHPHlPIrKE4iQzos-B/view)
 
 
@@ -202,12 +208,12 @@ D I livelli di acqua in tutti i bicchieri sono invariati.
 **Topic:** [[Fluid Mechanics]], [[Thermodynamics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Bubble (object)|Bubble]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Bubble (object)|Bubble]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1nRC2FUiu5lrr-aUHPHlPIrKE4iQzos-B/view)
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="IPhO · Quesiti a scelta multipla — Quesito 5" data-tags="kg/prova,paese/Germania,comp/IPhO,object/cylinder,object/rod"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="IPhO · Quesiti a scelta multipla — Quesito 5" data-tags="kg/prova,paese/Germania,comp/IPhO,object/cylinder,object/rod,topic/newtonian-mechanics,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -238,17 +244,17 @@ D More than twice the circumference of the can
 
 **Spostamento di un righello**
 
-L'estremità di un ruoter si trova su un cilindrico, che a sua volta si trova su un tavolo. Il ruoter è spostato orizzontalmente in modo che il can ruota attraverso il tavolo. Né il ruoter né il can slips.
+L'estremità di una riga poggia su una lattina cilindrica, che a sua volta poggia su un tavolo. La riga viene spostata orizzontalmente in modo che la lattina rotoli sul tavolo. Né la riga né la lattina scivolano.
 
-Per quale distanza si è spostato il rucker rispetto al tavolo quando il lattino ha fatto una rivoluzione completa?
+Di quanto si è spostata la riga rispetto al tavolo quando la lattina ha compiuto una rotazione completa?
 
-A: Metà della circonferenza della lattina
+A Metà della circonferenza della latta
 
-B La circonferenza del can
+B La circonferenza della lattina
 
-C Due volte la circonferenza del contenitore
+C Il doppio della circonferenza della lattina
 
-D Più di due volte la circonferenza del contenitore
+D Più del doppio della circonferenza della lattina
 
 **Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -258,7 +264,7 @@ D Più di due volte la circonferenza del contenitore
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="IPhO · Quesiti a scelta multipla — Quesito 6" data-tags="kg/prova,paese/Germania,comp/IPhO"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="IPhO · Quesiti a scelta multipla — Quesito 6" data-tags="kg/prova,paese/Germania,comp/IPhO,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -283,11 +289,17 @@ Which of the following graphs correctly represents the velocity $v$ of the body 
 
 Il grafico accanto mostra l'accelerazione $a$ di un corpo in un moto unidimensionale in funzione del tempo $t$.
 
-Quale dei seguenti grafici rappresenta correttamente la velocità $v$ del corpo in funzione del tempo? (Le opzioni di risposta A–D sono ciascuna un diagramma $v$-$t$.)
+Quale dei seguenti grafici rappresenta correttamente la velocità $v$ del corpo in funzione del tempo? (Ciascuna delle opzioni di risposta A–D è un diagramma $v$-$t$.)
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Calculus-Integration (metodo)|Calculus-Integration]]
+**Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1nRC2FUiu5lrr-aUHPHlPIrKE4iQzos-B/view)
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="IPhO · Quesiti a scelta multipla — Quesito 7" data-tags="kg/prova,paese/Germania,comp/IPhO,object/block,object/inclined-plane"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="IPhO · Quesiti a scelta multipla — Quesito 7" data-tags="kg/prova,paese/Germania,comp/IPhO,object/block,object/inclined-plane,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -338,7 +350,7 @@ D Al fondo dei piani inclinati entrambe le scatole hanno la stessa velocità.
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="IPhO · Quesiti a scelta multipla — Quesito 8" data-tags="kg/prova,paese/Germania,comp/IPhO,object/tank-container"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="IPhO · Quesiti a scelta multipla — Quesito 8" data-tags="kg/prova,paese/Germania,comp/IPhO,object/tank-container,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -355,7 +367,7 @@ Which of the graphs correctly represents the distance $x$ of the impact point as
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1nRC2FUiu5lrr-aUHPHlPIrKE4iQzos-B/view)
 
 
@@ -372,12 +384,12 @@ Qual è il grafico che rappresenta correttamente la distanza $x$ del punto di im
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1nRC2FUiu5lrr-aUHPHlPIrKE4iQzos-B/view)
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="IPhO · Quesiti a scelta multipla — Quesito 9" data-tags="kg/prova,paese/Germania,comp/IPhO,object/rope-string,object/rod"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="IPhO · Quesiti a scelta multipla — Quesito 9" data-tags="kg/prova,paese/Germania,comp/IPhO,object/rope-string,object/rod,topic/rotational-dynamics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -400,7 +412,7 @@ D This cannot be answered as stated.
 **Topic:** [[Rotational Dynamics]], [[Newtonian Mechanics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Conservation Laws (metodo)|Conservation Laws]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Rod (object)|Rod]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1nRC2FUiu5lrr-aUHPHlPIrKE4iQzos-B/view)
 
 
@@ -423,12 +435,12 @@ D Questo non può essere risposto come indicato.
 **Topic:** [[Rotational Dynamics]], [[Newtonian Mechanics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Conservation Laws (metodo)|Conservation Laws]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]], [[Rod (object)|Rod]]
+**Objects:** [[Rope-String (object)|Rope/String]], [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1nRC2FUiu5lrr-aUHPHlPIrKE4iQzos-B/view)
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="IPhO · Quesiti a scelta multipla — Quesito 10" data-tags="kg/prova,paese/Germania,comp/IPhO,object/planet"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="IPhO · Quesiti a scelta multipla — Quesito 10" data-tags="kg/prova,paese/Germania,comp/IPhO,object/planet,topic/gravitation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -459,25 +471,31 @@ D … four times the Earth's mass and four times the Earth's radius.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Caduta su un esopianeta**
+**Cadi su un esopianeta**
 
-Sulla superficie di un pianeta extrasolare (esopianeta), il tempo di caduta di un corpo da una piccola altezza $h$, trascurando tutti gli effetti di attrito, è esattamente il doppio rispetto a quello sulla Terra.
+Sulla superficie di un pianeta extrasolare (esopianeta), il tempo di caduta di un corpo da una piccola altezza $h$, trascurando tutti gli effetti dell'attrito, è esattamente il doppio di quello sulla Terra.
 
-Quale delle seguenti affermazioni è coerente con questo, supponendo una struttura sfericamente simmetrica dell'esopianeta?
+Quale delle seguenti affermazioni è coerente con ciò, supponendo una struttura sfericamente simmetrica dell'esopianeta?
 
-L'esopianeta ha…
+L'esopianeta ha …
 
-A … metà della massa terrestre e il doppio del raggio terrestre.
+A ... metà della massa terrestre e il doppio del raggio terrestre.
 
-B … esattamente la stessa massa della Terra e quattro volte il raggio terrestre.
+B … esattamente la massa della Terra e quattro volte il raggio della Terra.
 
 C … il doppio della massa terrestre e il doppio del raggio terrestre.
 
-D … quattro volte la massa terrestre e quattro volte il raggio terrestre.
+D... quattro volte la massa della Terra e quattro volte il raggio della Terra.
+
+**Topic:** [[Gravitation]], [[Newtonian Mechanics]]
+**Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Planet (object)|Planet]]
+**Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1nRC2FUiu5lrr-aUHPHlPIrKE4iQzos-B/view)
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="IPhO · Quesiti a scelta multipla — Quesito 11" data-tags="kg/prova,paese/Germania,comp/IPhO"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="IPhO · Quesiti a scelta multipla — Quesito 11" data-tags="kg/prova,paese/Germania,comp/IPhO,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -528,7 +546,7 @@ D $32\,I$
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="IPhO · Quesiti a scelta multipla — Quesito 12" data-tags="kg/prova,paese/Germania,comp/IPhO,object/planet"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="IPhO · Quesiti a scelta multipla — Quesito 12" data-tags="kg/prova,paese/Germania,comp/IPhO,object/planet,topic/gravitation,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -551,13 +569,19 @@ State which of the figures (A–D) is correct, and justify your answer.
 
 **Terra e Marte**
 
-Le figure seguenti devono mostrare, da destra a sinistra, cinque istantanee delle posizioni orbitali della Terra e di Marte, ciascuna acquisita a intervalli di tempo uguali. I rapporti tra i raggi orbitali sono in scala, ma i pianeti sono notevolmente ingranditi.
+Le figure seguenti hanno lo scopo di mostrare, da destra a sinistra, cinque istantanee delle posizioni orbitali della Terra e di Marte, ciascuna scattata a intervalli di tempo uguali. I rapporti tra i raggi orbitali sono in scala, ma i pianeti sono fortemente ingranditi.
 
-Indicate quale delle figure (A–D) è corretta e giustificate la vostra risposta.
+Indicate quale delle figure (A–D) è corretta e motivate la vostra risposta.
+
+**Topic:** [[Gravitation]], [[Astrophysics]]
+**Metodi:** [[Kepler's Laws (metodo)|Kepler's Laws]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Planet (object)|Planet]]
+**Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1nRC2FUiu5lrr-aUHPHlPIrKE4iQzos-B/view)
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="IPhO · Quesiti a scelta multipla — Quesito 13" data-tags="kg/prova,paese/Germania,comp/IPhO,object/black-hole,object/star"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="IPhO · Quesiti a scelta multipla — Quesito 13" data-tags="kg/prova,paese/Germania,comp/IPhO,object/black-hole,object/star,topic/astrophysics,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -612,7 +636,7 @@ D … $8 \times 10^8$ masse solari.
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="IPhO · Quesiti a scelta multipla — Quesito 14" data-tags="kg/prova,paese/Germania,comp/IPhO,object/pendulum,object/rope-string,object/pulley"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="IPhO · Quesiti a scelta multipla — Quesito 14" data-tags="kg/prova,paese/Germania,comp/IPhO,object/pendulum,object/rope-string,object/pulley,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -631,7 +655,7 @@ $$A\quad \ell' = \frac{m_A}{m_B}\,\ell \qquad B\quad \ell' = \frac{2\,m_A}{m_A +
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pendulum (object)|Pendulum]], [[Rope/String (object)|Rope/String]], [[Pulley (object)|Pulley]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Rope-String (object)|Rope/String]], [[Pulley (object)|Pulley]]
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1nRC2FUiu5lrr-aUHPHlPIrKE4iQzos-B/view)
 
 
@@ -639,17 +663,23 @@ $$A\quad \ell' = \frac{m_A}{m_B}\,\ell \qquad B\quad \ell' = \frac{2\,m_A}{m_A +
 
 **Pendolo in un ascensore**
 
-Due cabine di ascensore di masse $m_A$ e $m_B$ con $m_A < m_B$ sono appese agli estremi di una lunga fune che passa sopra una carrucola fissa. Un pendolo semplice di lunghezza $\ell$ è appeso nella cabina sinistra. Quando le cabine sono ferme e per piccole deviazioni, il periodo del pendolo è $T$.
+Due cabine di ascensore di masse $m_A$ e $m_B$, con $m_A < m_B$, pendono dalle estremità di una lunga fune che passa sopra una puleggia fissa. In una cabina a sinistra è sospeso un pendolo semplice di lunghezza $\ell$. Con le cabine ferme e per piccole deflessioni, il periodo del pendolo è $T$.
 
-Quando le cabine vengono rilasciate, si muovono senza attrito sotto l'azione della gravità.
+Quando le automobili vengono rilasciate, si muovono senza attrito sotto l'effetto della gravità.
 
-Come deve essere scelta la lunghezza $\ell'$ del pendolo semplice nella cabina sinistra affinché, dopo il rilascio della cabina, esso oscilli con periodo $T$?
+Come si deve scegliere la lunghezza $\ell'$ del pendolo semplice nel vagone di sinistra affinché, dopo il rilascio del vagone, esso oscilli con periodo $T$?
 
 $$A\quad \ell' = \frac{m_A}{m_B}\,\ell \qquad B\quad \ell' = \frac{2\,m_A}{m_A + m_B}\,\ell \qquad C\quad \ell' = \frac{2\,m_B}{m_A + m_B}\,\ell \qquad D\quad \ell' = \frac{m_B}{m_A}\,\ell$$
 
+**Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
+**Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Pendulum (object)|Pendulum]], [[Rope-String (object)|Rope/String]], [[Pulley (object)|Pulley]]
+**Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1nRC2FUiu5lrr-aUHPHlPIrKE4iQzos-B/view)
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="IPhO · Quesiti a scelta multipla — Quesito 15" data-tags="kg/prova,paese/Germania,comp/IPhO,object/pendulum,object/ball"></span>
+
+<span class="atom-split" id="q15" data-atom="q15" data-title="IPhO · Quesiti a scelta multipla — Quesito 15" data-tags="kg/prova,paese/Germania,comp/IPhO,object/pendulum,object/ball,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -688,7 +718,7 @@ Quale delle seguenti cifre (AD) mostra la posizione della palla $1{,}5\ \mathrm{
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="IPhO · Quesiti a scelta multipla — Quesito 16" data-tags="kg/prova,paese/Germania,comp/IPhO,object/spring,object/block"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="IPhO · Quesiti a scelta multipla — Quesito 16" data-tags="kg/prova,paese/Germania,comp/IPhO,object/spring,object/block,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -719,9 +749,9 @@ D $2{,}8\ \mathrm{Hz}$
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Pendolo a molla doppia**
+**Double spring pendulum**
 
-In ciascuno dei due pendoli a molla mostrati, un corpo di massa $m$ oscilla senza attrito. Le costanti elastiche $D_1$ e $D_2$ delle due molle di Hooke sono diverse, cosicché i corpi oscillano con frequenze diverse:
+In each of the two spring pendulums shown, a body of mass $m$ oscillates frictionlessly. Le costanti elastiche $D_1$ e $D_2$ delle due molle di Hooke sono diverse, cosicché i corpi oscillano con frequenze diverse:
 
 $$f_1 = 1{,}2\ \mathrm{Hz}, \qquad f_2 = 1{,}6\ \mathrm{Hz}$$
 
@@ -743,7 +773,7 @@ D $2{,}8\ \mathrm{Hz}$
 
 
 
-<span class="atom-split" id="q17" data-atom="q17" data-title="IPhO · Quesiti a scelta multipla — Quesito 17" data-tags="kg/prova,paese/Germania,comp/IPhO,object/conducting-sphere"></span>
+<span class="atom-split" id="q17" data-atom="q17" data-title="IPhO · Quesiti a scelta multipla — Quesito 17" data-tags="kg/prova,paese/Germania,comp/IPhO,object/conducting-sphere,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -794,7 +824,7 @@ D La forza rimane la stessa.
 
 
 
-<span class="atom-split" id="q18" data-atom="q18" data-title="IPhO · Quesiti a scelta multipla — Quesito 18" data-tags="kg/prova,paese/Germania,comp/IPhO,object/wire,object/cylinder"></span>
+<span class="atom-split" id="q18" data-atom="q18" data-title="IPhO · Quesiti a scelta multipla — Quesito 18" data-tags="kg/prova,paese/Germania,comp/IPhO,object/wire,object/cylinder,topic/magnetism,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -849,7 +879,7 @@ D 3
 
 
 
-<span class="atom-split" id="q19" data-atom="q19" data-title="IPhO · Quesiti a scelta multipla — Quesito 19" data-tags="kg/prova,paese/Germania,comp/IPhO,object/point-charge"></span>
+<span class="atom-split" id="q19" data-atom="q19" data-title="IPhO · Quesiti a scelta multipla — Quesito 19" data-tags="kg/prova,paese/Germania,comp/IPhO,object/point-charge,topic/electromagnetism,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -882,11 +912,11 @@ D $440\ \mathrm{V}$
 
 **Campi**
 
-Una particella leggera carica viene accelerata attraverso una differenza di potenziale $U$. Successivamente penetra in una regione permeata da un campo magnetico costante, perpendicolare alla sua direzione di moto. La particella descrive un arco circolare di raggio $r = 1{,}50\ \mathrm{cm}$.
+Una particella carica molto leggera viene accelerata attraverso una tensione di $U$. Successivamente, si dirige in una regione pervasa da un campo magnetico costante perpendicolare alla sua direzione di moto. La particella descrive un arco di cerchio di raggio $r = 1{,}50\ \mathrm{cm}$.
 
-Ora viene acceso un campo elettrico di intensità costante $E = 4{,}40 \times 10^4\ \mathrm{V\,m^{-1}}$, orientato perpendicolarmente sia al campo magnetico che alla direzione istantanea del moto della particella. Di conseguenza, la particella continua a muoversi in linea retta.
+Ora viene attivato un campo elettrico di intensità costante $E = 4{,}40 \times 10^4\ \mathrm{V\,m^{-1}}$, orientato perpendicolarmente sia al campo magnetico sia alla direzione istantanea del moto della particella. Di conseguenza, la particella continua a muoversi in linea retta.
 
-Qual è la differenza di potenziale $U$ con cui la particella era inizialmente accelerata?
+Qual è la tensione $U$ con cui la particella è stata inizialmente accelerata?
 
 A $110\ \mathrm{V}$
 
@@ -896,9 +926,15 @@ C $330\ \mathrm{V}$
 
 D $440\ \mathrm{V}$
 
+**Topic:** [[Electromagnetism]], [[Electrostatics]]
+**Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Electric Potential Method (metodo)|Electric Potential Method]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Point Charge (object)|Point Charge]]
+**Fonte:** [Testo (PDF) — p.16](https://drive.google.com/file/d/1nRC2FUiu5lrr-aUHPHlPIrKE4iQzos-B/view)
 
 
-<span class="atom-split" id="q20" data-atom="q20" data-title="IPhO · Quesiti a scelta multipla — Quesito 20" data-tags="kg/prova,paese/Germania,comp/IPhO,object/point-charge"></span>
+
+<span class="atom-split" id="q20" data-atom="q20" data-title="IPhO · Quesiti a scelta multipla — Quesito 20" data-tags="kg/prova,paese/Germania,comp/IPhO,object/point-charge,topic/electrostatics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -927,19 +963,19 @@ D about $13\ \mathrm{m\,s^{-1}}$
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Dust caricato**
+**Polvere carica**
 
-Sei identiche particelle di polvere di massa $m = 2{,}0 \times 10^{-10}\ \mathrm{kg}$ e carico $q = 2{,}0 \times 10^{-12}\ \mathrm{C}$ sono disposte in un vuoto ai vertici di un hexagono regolare di lunghezza di bordo $a = 10\ \mathrm{\mu m}$. Al centro dell'esagono si trova una settima particella di polvere, inizialmente a riposo, con la stessa massa $m$ ma carica opposta $-q$. Le particelle sono state rilasciate.
+Sei particelle di polvere identiche, inizialmente in quiete, di massa $m = 2{,}0 \times 10^{-10}\ \mathrm{kg}$ e carica $q = 2{,}0 \times 10^{-12}\ \mathrm{C}$, sono disposte nel vuoto ai vertici di un esagono regolare di lato $a = 10\ \mathrm{\mu m}$. Al centro dell'esagono si trova una settima particella di polvere, anch'essa inizialmente in quiete, con la stessa massa $m$ ma carica opposta $-q$. Ora le particelle vengono lasciate libere.
 
-Qual è la velocità di una delle particelle di polvere cariche positivamente rispetto alla particella di polvere carica negativamente, dopo che le particelle si sono spostate lontano l'una dall'altra?
+Qual è la velocità di una delle particelle di polvere cariche positivamente rispetto alla particella di polvere carica negativamente, dopo che le particelle si sono allontanate molto l'una dall'altra?
 
-A about $5{,}5\ \mathrm{m\,s^{-1}}$
+A circa $5{,}5\ \mathrm{m\,s^{-1}}$
 
-B about $6{,}0\ \mathrm{m\,s^{-1}}$
+B circa $6{,}0\ \mathrm{m\,s^{-1}}$
 
-C about $9{,}8\ \mathrm{m\,s^{-1}}$
+C circa $9{,}8\ \mathrm{m\,s^{-1}}$
 
-D about $13\ \mathrm{m\,s^{-1}}$
+D circa $13\ \mathrm{m\,s^{-1}}$
 
 **Topic:** [[Electrostatics]], [[Conservation of Energy]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
@@ -949,7 +985,7 @@ D about $13\ \mathrm{m\,s^{-1}}$
 
 
 
-<span class="atom-split" id="q21" data-atom="q21" data-title="IPhO · Quesiti a scelta multipla — Quesito 21" data-tags="kg/prova,paese/Germania,comp/IPhO,object/wire"></span>
+<span class="atom-split" id="q21" data-atom="q21" data-title="IPhO · Quesiti a scelta multipla — Quesito 21" data-tags="kg/prova,paese/Germania,comp/IPhO,object/wire,topic/electromagnetic-induction"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -978,11 +1014,11 @@ D $|U_a| < |U_b| = |U_c| < |U_d|$
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Induzione in anelli conduttori**
+**Induzione nei circuiti conduttori**
 
-I quattro anelli conduttori mostrati (a attraverso d) hanno ciascuno lunghezze di bordo $\ell$ o $2\ell$. Essi si muovono con velocità costante $v$ in una regione nettamente delimitata contenente un campo magnetico uniforme di densità di flusso $B$, orientato verso il piano del disegno.
+I quattro circuiti conduttori mostrati (da a a d) hanno ciascuno lunghezze dei lati pari a $\ell$ o $2\ell$. Si muovono con velocità costante $v$ verso una regione dai confini netti che contiene un campo magnetico uniforme di densità di flusso $B$, orientato perpendicolarmente verso l'interno del piano del disegno.
 
-Come si confrontano tra loro le tensioni $U_a$ attraverso $U_d$ indotte negli anelli nel preciso istante in cui entrano nella regione con il campo magnetico?
+In che modo le tensioni $U_a$ fino a $U_d$ indotte negli avvolgimenti proprio nel momento in cui questi entrano nella regione in cui è presente il campo magnetico si confrontano tra loro?
 
 A $|U_a| = |U_b| = |U_c| = |U_d|$
 
@@ -992,9 +1028,15 @@ C $|U_a| = |U_b| < |U_c| = |U_d|$
 
 D $|U_a| < |U_b| = |U_c| < |U_d|$
 
+**Topic:** [[Electromagnetic Induction]]
+**Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Lenz's Law (metodo)|Lenz's Law]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Wire (object)|Wire]]
+**Fonte:** [Testo (PDF) — p.17](https://drive.google.com/file/d/1nRC2FUiu5lrr-aUHPHlPIrKE4iQzos-B/view)
 
 
-<span class="atom-split" id="q22" data-atom="q22" data-title="IPhO · Quesiti a scelta multipla — Quesito 22" data-tags="kg/prova,paese/Germania,comp/IPhO,object/magnet,object/pipe-tube"></span>
+
+<span class="atom-split" id="q22" data-atom="q22" data-title="IPhO · Quesiti a scelta multipla — Quesito 22" data-tags="kg/prova,paese/Germania,comp/IPhO,object/magnet,object/pipe-tube,topic/electromagnetic-induction,topic/electromagnetism"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1027,7 +1069,7 @@ D $6{,}6 \times 10^7\ \mathrm{A\,V^{-1}\,m^{-1}}$
 **Topic:** [[Electromagnetic Induction]], [[Electromagnetism]]
 **Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Magnet (object)|Magnet]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Magnet (object)|Magnet]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.17](https://drive.google.com/file/d/1nRC2FUiu5lrr-aUHPHlPIrKE4iQzos-B/view)
 
 
@@ -1035,19 +1077,19 @@ D $6{,}6 \times 10^7\ \mathrm{A\,V^{-1}\,m^{-1}}$
 
 **Magnete in caduta**
 
-Un magnete cilindrico viene fatto cadere attraverso tre tubi verticalmente posizionati. I tubi hanno dimensioni identiche ma sono realizzati con materiali diversi: uno in Plexiglas, uno in ottone e uno in alluminio.
+Un magnete cilindrico viene lasciato cadere attraverso tre tubi diversi disposti verticalmente. I tubi hanno dimensioni identiche ma sono realizzati con materiali diversi: uno in plexiglass, uno in ottone e uno in alluminio.
 
-Per un percorso di caduta di $L = 1{,}0\ \mathrm{m}$ nei tubi, sono stati misurati i seguenti tempi di caduta:
+Per una distanza di caduta di $L = 1{,}0\ \mathrm{m}$ all'interno dei tubi, si misurano i seguenti tempi di caduta:
 
 | Materiale | Tempo di caduta |
 |---|---|
-| Plexiglas | $t_\text{Plexiglas} = 0{,}46\ \mathrm{s}$ |
+| Plexiglass | $t_\text{Plexiglas} = 0{,}46\ \mathrm{s}$ |
 | Ottone | $t_\text{Messing} = 2{,}15\ \mathrm{s}$ |
 | Alluminio | $t_\text{Aluminium} = 3{,}81\ \mathrm{s}$ |
 
-La conducibilità elettrica del tubo in alluminio è $\sigma_\text{Aluminium} = 3{,}7 \times 10^7\ \mathrm{A\,V^{-1}\,m^{-1}}$.
+La conduttività elettrica del tubo di alluminio è $\sigma_\text{Aluminium} = 3{,}7 \times 10^7\ \mathrm{A\,V^{-1}\,m^{-1}}$.
 
-Quale valore per la conducibilità elettrica $\sigma_\text{Messing}$ viene stimato a partire dai tempi di caduta?
+Quale valore per la conduttività elettrica $\sigma_\text{Messing}$ si ottiene come stima dai tempi di caduta?
 
 A $1{,}2 \times 10^7\ \mathrm{A\,V^{-1}\,m^{-1}}$
 
@@ -1057,9 +1099,15 @@ C $4{,}9 \times 10^7\ \mathrm{A\,V^{-1}\,m^{-1}}$
 
 D $6{,}6 \times 10^7\ \mathrm{A\,V^{-1}\,m^{-1}}$
 
+**Topic:** [[Electromagnetic Induction]], [[Electromagnetism]]
+**Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Magnet (object)|Magnet]], [[Pipe-Tube (object)|Pipe/Tube]]
+**Fonte:** [Testo (PDF) — p.17](https://drive.google.com/file/d/1nRC2FUiu5lrr-aUHPHlPIrKE4iQzos-B/view)
 
 
-<span class="atom-split" id="q23" data-atom="q23" data-title="IPhO · Quesiti a scelta multipla — Quesito 23" data-tags="kg/prova,paese/Germania,comp/IPhO,object/wire"></span>
+
+<span class="atom-split" id="q23" data-atom="q23" data-title="IPhO · Quesiti a scelta multipla — Quesito 23" data-tags="kg/prova,paese/Germania,comp/IPhO,object/wire,topic/electromagnetic-induction,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1094,7 +1142,7 @@ Quale dei grafici mostra un processo fisicamente possibile?
 
 
 
-<span class="atom-split" id="q24" data-atom="q24" data-title="IPhO · Quesiti a scelta multipla — Quesito 24" data-tags="kg/prova,paese/Germania,comp/IPhO,object/battery,object/resistor,object/galvanometer"></span>
+<span class="atom-split" id="q24" data-atom="q24" data-title="IPhO · Quesiti a scelta multipla — Quesito 24" data-tags="kg/prova,paese/Germania,comp/IPhO,object/battery,object/resistor,object/galvanometer,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1145,7 +1193,7 @@ D $2{,}3\ \mathrm{A}$
 
 
 
-<span class="atom-split" id="q25" data-atom="q25" data-title="IPhO · Quesiti a scelta multipla — Quesito 25" data-tags="kg/prova,paese/Germania,comp/IPhO,object/battery"></span>
+<span class="atom-split" id="q25" data-atom="q25" data-title="IPhO · Quesiti a scelta multipla — Quesito 25" data-tags="kg/prova,paese/Germania,comp/IPhO,object/battery,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1174,23 +1222,29 @@ D If the batteries are connected in parallel and the bulbs are likewise connecte
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Funzionamento della batteria**
+**Funzionamento a batteria**
 
-Una singola batteria può mantenere accesa una lampadina per un tempo $t$. Per semplicità, si assuma che la lampadina brilli con luminosità costante fino a quando la batteria non è esaurita, e che la resistenza della lampadina sia costante.
+Una singola batteria può mantenere accesa una lampadina per un tempo $t$. Per semplicità, si supponga che la lampadina emetta luce con luminosità costante finché la batteria non si esaurisce, e che la resistenza della lampadina sia costante.
 
-Quale affermazione è corretta quando si utilizzano due di queste batterie per alimentare due delle lampadine?
+Quale affermazione è corretta quando due di queste batterie vengono utilizzate per far funzionare due di queste lampadine?
 
-A Se le batterie sono collegate in serie e le lampadine sono collegate in serie, le lampadine possono essere alimentate per un tempo di circa $t/4$.
+A Se le batterie sono collegate in serie e le lampadine sono collegate in serie, le lampadine possono funzionare per circa un tempo $t/4$.
 
-B Se le batterie sono collegate in serie e le lampadine sono collegate in parallelo, le lampadine possono essere alimentate per un tempo di circa $t/2$.
+B Se le batterie sono collegate in serie e le lampadine sono collegate in parallelo, le lampadine possono funzionare per circa un tempo $t/2$.
 
-C Se le batterie sono collegate in parallelo e le lampadine sono collegate in serie, le lampadine possono essere alimentate per un tempo di circa $2t$.
+C Se le batterie sono collegate in parallelo e le lampadine sono collegate in serie, le lampadine possono funzionare per un tempo di circa $2t$.
 
-D Se le batterie sono collegate in parallelo e le lampadine sono anch'esse collegate in parallelo, le lampadine possono essere alimentate per un tempo di circa $t$.
+D Se le batterie sono collegate in parallelo e anche le lampadine sono collegate in parallelo, le lampadine possono funzionare per un tempo di circa $t$.
+
+**Topic:** [[Circuits]]
+**Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Battery (object)|Battery]]
+**Fonte:** [Testo (PDF) — p.19](https://drive.google.com/file/d/1nRC2FUiu5lrr-aUHPHlPIrKE4iQzos-B/view)
 
 
 
-<span class="atom-split" id="q26" data-atom="q26" data-title="IPhO · Quesiti a scelta multipla — Quesito 26" data-tags="kg/prova,paese/Germania,comp/IPhO,object/resistor"></span>
+<span class="atom-split" id="q26" data-atom="q26" data-title="IPhO · Quesiti a scelta multipla — Quesito 26" data-tags="kg/prova,paese/Germania,comp/IPhO,object/resistor,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1221,11 +1275,11 @@ D $R_1 = 470\ \Omega$ and $R_2 = 150\ \Omega$
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Diode e resistori**
+**Diodo e resistori**
 
-Un diodo è un componente elettronico che, in termini semplificati, agisce come un isolante completo in una direzione (la direzione inversa). Nella direzione opposta (la direzione diretta), il diodo lascia passare quasi nessuna corrente fino a una certa tensione; al di sopra di questa tensione, tuttavia, si comporta approssimativamente come un conduttore ideale.
+Un diodo è un componente elettronico che, in termini semplificati, funziona come un isolante perfetto in una direzione (la direzione inversa). Nell'altra direzione (la direzione diretta), il diodo non lascia passare quasi alcuna corrente fino a un certo valore di tensione; al di sopra di questa tensione, tuttavia, si comporta approssimativamente come un conduttore ideale.
 
-Il circuito mostrato contiene un diodo e due resistori con valori di resistenza $R_1$ e $R_2$. Il grafico mostra i valori misurati della corrente $I$ come funzione della tensione applicata $U$.
+Il circuito mostrato contiene un diodo e due resistori con valori di resistenza $R_1$ e $R_2$. Il grafico mostra i valori misurati della corrente $I$ in funzione della tensione applicata $U$.
 
 Quali valori di resistenza corrispondono meglio ai valori misurati mostrati?
 
@@ -1245,7 +1299,7 @@ D $R_1 = 470\ \Omega$ e $R_2 = 150\ \Omega$
 
 
 
-<span class="atom-split" id="q27" data-atom="q27" data-title="IPhO · Quesiti a scelta multipla — Quesito 27" data-tags="kg/prova,paese/Germania,comp/IPhO,object/inductor,object/capacitor"></span>
+<span class="atom-split" id="q27" data-atom="q27" data-title="IPhO · Quesiti a scelta multipla — Quesito 27" data-tags="kg/prova,paese/Germania,comp/IPhO,object/inductor,object/capacitor,topic/circuits,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1288,7 +1342,7 @@ $$A\quad \tfrac{2}{3}\,f \qquad B\quad \tfrac{3}{4}\,f \qquad C\quad \tfrac{4}{5
 
 
 
-<span class="atom-split" id="q28" data-atom="q28" data-title="IPhO · Quesiti a scelta multipla — Quesito 28" data-tags="kg/prova,paese/Germania,comp/IPhO,object/resistor,object/capacitor,object/inductor"></span>
+<span class="atom-split" id="q28" data-atom="q28" data-title="IPhO · Quesiti a scelta multipla — Quesito 28" data-tags="kg/prova,paese/Germania,comp/IPhO,object/resistor,object/capacitor,object/inductor,topic/circuits,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1323,7 +1377,7 @@ Quale dei seguenti diagrammi di circuito (AD) rappresenta correttamente il circu
 
 
 
-<span class="atom-split" id="q29" data-atom="q29" data-title="IPhO · Quesiti a scelta multipla — Quesito 29" data-tags="kg/prova,paese/Germania,comp/IPhO,object/disk"></span>
+<span class="atom-split" id="q29" data-atom="q29" data-title="IPhO · Quesiti a scelta multipla — Quesito 29" data-tags="kg/prova,paese/Germania,comp/IPhO,object/disk,topic/thermodynamics,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1374,7 +1428,7 @@ D Questa domanda non può essere risolta senza ulteriori informazioni.
 
 
 
-<span class="atom-split" id="q30" data-atom="q30" data-title="IPhO · Quesiti a scelta multipla — Quesito 30" data-tags="kg/prova,paese/Germania,comp/IPhO"></span>
+<span class="atom-split" id="q30" data-atom="q30" data-title="IPhO · Quesiti a scelta multipla — Quesito 30" data-tags="kg/prova,paese/Germania,comp/IPhO,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1403,9 +1457,9 @@ D $210\ ^\circ\mathrm{C}$
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Unità di temperatura**
+**Unità di misura della temperatura**
 
-L'unità di temperatura fittizia Nups è definita fissando $0\ \mathrm{K} = 1000\ \mathrm{Nups}$, $0\ ^\circ\mathrm{C} = 400\ \mathrm{Nups}$ e una variazione lineare con la temperatura.
+L'unità di temperatura fittizia Nups è definita impostando $0\ \mathrm{K} = 1000\ \mathrm{Nups}$, $0\ ^\circ\mathrm{C} = 400\ \mathrm{Nups}$ e una variazione lineare con la temperatura.
 
 Quale temperatura in $^\circ\mathrm{C}$ corrisponde più da vicino a $0\ \mathrm{Nups}$?
 
@@ -1417,9 +1471,15 @@ C $180\ ^\circ\mathrm{C}$
 
 D $210\ ^\circ\mathrm{C}$
 
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.23](https://drive.google.com/file/d/1nRC2FUiu5lrr-aUHPHlPIrKE4iQzos-B/view)
 
 
-<span class="atom-split" id="q31" data-atom="q31" data-title="IPhO · Quesiti a scelta multipla — Quesito 31" data-tags="kg/prova,paese/Germania,comp/IPhO"></span>
+
+<span class="atom-split" id="q31" data-atom="q31" data-title="IPhO · Quesiti a scelta multipla — Quesito 31" data-tags="kg/prova,paese/Germania,comp/IPhO,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1458,7 +1518,7 @@ A   B   C   D
 
 
 
-<span class="atom-split" id="q32" data-atom="q32" data-title="IPhO · Quesiti a scelta multipla — Quesito 32" data-tags="kg/prova,paese/Germania,comp/IPhO,object/tank-container"></span>
+<span class="atom-split" id="q32" data-atom="q32" data-title="IPhO · Quesiti a scelta multipla — Quesito 32" data-tags="kg/prova,paese/Germania,comp/IPhO,object/tank-container,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1483,7 +1543,7 @@ D $145\ \mathrm{g}$
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.24](https://drive.google.com/file/d/1nRC2FUiu5lrr-aUHPHlPIrKE4iQzos-B/view)
 
 
@@ -1491,11 +1551,11 @@ D $145\ \mathrm{g}$
 
 **Bollitore con cubetto di ghiaccio**
 
-L'acqua viene riscaldata in un bollitore. Durante il riscaldamento, un cubetto di ghiaccio alla temperatura $\vartheta_0 = 0\ ^\circ\mathrm{C}$ viene gettato nell'acqua. La figura mostra la temperatura dell'acqua in funzione del tempo. La temperatura iniziale dell'acqua è pari alla temperatura ambiente e può essere assunta uguale ovunque nel bollitore in ogni istante.
+L'acqua viene riscaldata in un bollitore. Durante il riscaldamento, un cubetto di ghiaccio a temperatura $\vartheta_0 = 0\ ^\circ\mathrm{C}$ viene gettato nell'acqua. La figura mostra la temperatura dell'acqua in funzione del tempo. Inizialmente, la temperatura dell'acqua è uguale alla temperatura ambiente e si può supporre che, in ogni istante, sia la stessa in tutto il bollitore.
 
-La potenza di riscaldamento del bollitore è $900\ \mathrm{W}$. Per il calore specifico dell'acqua, $c = 4{,}2\ \mathrm{kJ\,kg^{-1}\,K^{-1}}$, e per il calore latente di fusione (entalpia di fusione) del ghiaccio, $h = 335\ \mathrm{kJ\,kg^{-1}}$.
+La potenza termica del bollitore è $900\ \mathrm{W}$. Per la capacità termica specifica dell'acqua, $c = 4{,}2\ \mathrm{kJ\,kg^{-1}\,K^{-1}}$, e per il calore specifico di fusione (entalpia di fusione) del ghiaccio, $h = 335\ \mathrm{kJ\,kg^{-1}}$.
 
-Qual era la massa del cubetto di ghiaccio quando è stato gettato nell'acqua?
+Qual era la massa del cubetto di ghiaccio quando fu gettato nell'acqua?
 
 A $16\ \mathrm{g}$
 
@@ -1505,9 +1565,15 @@ C $56\ \mathrm{g}$
 
 D $145\ \mathrm{g}$
 
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
+**Fonte:** [Testo (PDF) — p.24](https://drive.google.com/file/d/1nRC2FUiu5lrr-aUHPHlPIrKE4iQzos-B/view)
 
 
-<span class="atom-split" id="q33" data-atom="q33" data-title="IPhO · Quesiti a scelta multipla — Quesito 33" data-tags="kg/prova,paese/Germania,comp/IPhO,object/tank-container,object/resistor"></span>
+
+<span class="atom-split" id="q33" data-atom="q33" data-title="IPhO · Quesiti a scelta multipla — Quesito 33" data-tags="kg/prova,paese/Germania,comp/IPhO,object/tank-container,object/resistor,topic/thermodynamics,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1532,31 +1598,37 @@ D With the voltage used, it is not possible to melt all the ice.
 **Topic:** [[Thermodynamics]], [[Circuits]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Resistor (object)|Resistor]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.25](https://drive.google.com/file/d/1nRC2FUiu5lrr-aUHPHlPIrKE4iQzos-B/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Ghiaccio che si scioglie**
+**Scioglimento del ghiaccio**
 
-In un freddo giorno invernale, tre scatole di legno identiche e non isolate si trovano all'esterno della casa, ognuna riempita con la stessa quantità di ghiaccio alla temperatura $0{,}0\ ^\circ\mathrm{C}$. Per fondere il ghiaccio, in ciascuna scatola è inserito un elemento riscaldante elettrico. Gli elementi riscaldanti sono identici, ma funzionano a tensioni diverse.
+In una fredda giornata invernale, all'esterno della casa si trovano tre scatole di legno identiche e non isolate; ciascuna è piena della stessa quantità di ghiaccio alla temperatura $0{,}0\ ^\circ\mathrm{C}$. Per far sciogliere il ghiaccio, in ciascuna scatola viene collocato un elemento riscaldante elettrico. Gli elementi riscaldanti sono identici, ma vengono fatti funzionare a tensioni diverse.
 
-Nella prima scatola l'elemento riscaldante è alimentato a una tensione di $80\ \mathrm{V}$ — tutto il ghiaccio si scioglie in $20{,}0\ \mathrm{min}$. Nella seconda scatola viene applicata una tensione di $120\ \mathrm{V}$ — il ghiaccio si scioglie in $4{,}0\ \mathrm{min}$. Nella terza scatola viene utilizzata una tensione di $40\ \mathrm{V}$.
+Nel primo contenitore, l'elemento riscaldante funziona a una tensione di $80\ \mathrm{V}$: tutto il ghiaccio si scioglie in $20{,}0\ \mathrm{min}$. Al l'elemento riscaldante del secondo contenitore viene applicata una tensione di $120\ \mathrm{V}$: il ghiaccio si scioglie in $4{,}0\ \mathrm{min}$. Nel terzo contenitore si utilizza una tensione di $40\ \mathrm{V}$.
 
-Quale delle seguenti affermazioni è corretta per lo scioglimento del ghiaccio nella terza scatola?
+Quale delle seguenti affermazioni è allora corretta per la fusione del ghiaccio nella terza scatola?
 
-A Sono necessari circa $80\ \mathrm{min}$ per fondere tutto il ghiaccio.
+A Per fondere tutto il ghiaccio servono circa $80\ \mathrm{min}$.
 
-B Sono necessari circa $100\ \mathrm{min}$ per fondere tutto il ghiaccio.
+B Occorrono $100\ \mathrm{min}$ per sciogliere tutto il ghiaccio.
 
-C Sono necessari circa $130\ \mathrm{min}$ per fondere tutto il ghiaccio.
+C Servono circa $130\ \mathrm{min}$ per sciogliere tutto il ghiaccio.
 
-D Con la tensione utilizzata, non è possibile fondere tutto il ghiaccio.
+D Con la tensione utilizzata, non è possibile sciogliere tutto il ghiaccio.
+
+**Topic:** [[Thermodynamics]], [[Circuits]]
+**Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Resistor (object)|Resistor]]
+**Fonte:** [Testo (PDF) — p.25](https://drive.google.com/file/d/1nRC2FUiu5lrr-aUHPHlPIrKE4iQzos-B/view)
 
 
 
-<span class="atom-split" id="q34" data-atom="q34" data-title="IPhO · Quesiti a scelta multipla — Quesito 34" data-tags="kg/prova,paese/Germania,comp/IPhO,object/rod"></span>
+<span class="atom-split" id="q34" data-atom="q34" data-title="IPhO · Quesiti a scelta multipla — Quesito 34" data-tags="kg/prova,paese/Germania,comp/IPhO,object/rod,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1589,15 +1661,15 @@ D $P_\mathrm{III} < P_\mathrm{II} < P_\mathrm{I}$
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Conduzione del calore**
+**Conduzione termica**
 
-Gli estremi di tre barre metalliche cilindriche realizzate con lo stesso materiale sono mantenuti a temperature costanti:
+Le estremità di tre barre metalliche rotonde, realizzate con un materiale identico, sono ciascuna mantenute a temperature costanti:
 
-- Barra I: diametro $2{,}0\ \mathrm{cm}$, lunghezza $20\ \mathrm{cm}$, estremi della barra: $50\ ^\circ\mathrm{C}$ e $20\ ^\circ\mathrm{C}$
-- Barra II: diametro $3{,}0\ \mathrm{cm}$, lunghezza $50\ \mathrm{cm}$, estremi della barra: $60\ ^\circ\mathrm{C}$ e $30\ ^\circ\mathrm{C}$
-- Barra III: diametro $4{,}0\ \mathrm{cm}$, lunghezza $80\ \mathrm{cm}$, estremi della barra: $70\ ^\circ\mathrm{C}$ e $40\ ^\circ\mathrm{C}$
+- Asta I: diametro $2{,}0\ \mathrm{cm}$, lunghezza $20\ \mathrm{cm}$, estremità dell'asta: $50\ ^\circ\mathrm{C}$ e $20\ ^\circ\mathrm{C}$
+- Asta II: diametro $3{,}0\ \mathrm{cm}$, lunghezza $50\ \mathrm{cm}$, estremità dell'asta: $60\ ^\circ\mathrm{C}$ e $30\ ^\circ\mathrm{C}$
+- Asta III: diametro $4{,}0\ \mathrm{cm}$, lunghezza $80\ \mathrm{cm}$, estremità dell'asta: $70\ ^\circ\mathrm{C}$ e $40\ ^\circ\mathrm{C}$
 
-Come si confrontano tra loro le potenze termiche $P_\mathrm{I}$, $P_\mathrm{II}$ e $P_\mathrm{III}$ trasferite attraverso le barre per conduzione termica?
+In che modo si confrontano tra loro le potenze termiche $P_\mathrm{I}$, $P_\mathrm{II}$ e $P_\mathrm{III}$, trasferite attraverso le aste per conduzione termica?
 
 A $P_\mathrm{I} < P_\mathrm{II} = P_\mathrm{III}$
 
@@ -1607,9 +1679,15 @@ C $P_\mathrm{II} < P_\mathrm{I} = P_\mathrm{III}$
 
 D $P_\mathrm{III} < P_\mathrm{II} < P_\mathrm{I}$
 
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Rod (object)|Rod]]
+**Fonte:** [Testo (PDF) — p.26](https://drive.google.com/file/d/1nRC2FUiu5lrr-aUHPHlPIrKE4iQzos-B/view)
 
 
-<span class="atom-split" id="q35" data-atom="q35" data-title="IPhO · Quesiti a scelta multipla — Quesito 35" data-tags="kg/prova,paese/Germania,comp/IPhO,object/resistor"></span>
+
+<span class="atom-split" id="q35" data-atom="q35" data-title="IPhO · Quesiti a scelta multipla — Quesito 35" data-tags="kg/prova,paese/Germania,comp/IPhO,object/resistor,topic/circuits,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1638,9 +1716,9 @@ D $20\ \Omega$ and $80\ \Omega$
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Resistor Heating**
+**Riscaldamento della resistenza**
 
-Due resistori dello stesso design sono collegati in parallelo a una fonte di tensione di $2{,}6\ \mathrm{V}$. A total current of $310\ \mathrm{mA}$ flows. Un'immagine del circuito è stata scattata con una fotocamera infrarossa. Dopo la calibrazione, la fotocamera può anche determinare le temperature di superficie dei due resistori: $33\ ^\circ\mathrm{C}$ e $67\ ^\circ\mathrm{C}$. La temperatura ambiente è $21\ ^\circ\mathrm{C}$.
+Due resistori dello stesso modello sono collegati in parallelo a una sorgente di tensione di $2{,}6\ \mathrm{V}$. Circola una corrente totale di $310\ \mathrm{mA}$. Viene scattata un'immagine del circuito con una telecamera a infrarossi. Dopo la calibrazione, la telecamera può anche determinare le temperature superficiali dei due resistori: esse sono $33\ ^\circ\mathrm{C}$ e $67\ ^\circ\mathrm{C}$. La temperatura ambiente è $21\ ^\circ\mathrm{C}$.
 
 Quali sono i valori approssimativi dei due resistori?
 
@@ -1660,7 +1738,7 @@ D $20\ \Omega$ e $80\ \Omega$
 
 
 
-<span class="atom-split" id="q36" data-atom="q36" data-title="IPhO · Quesiti a scelta multipla — Quesito 36" data-tags="kg/prova,paese/Germania,comp/IPhO"></span>
+<span class="atom-split" id="q36" data-atom="q36" data-title="IPhO · Quesiti a scelta multipla — Quesito 36" data-tags="kg/prova,paese/Germania,comp/IPhO,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1711,7 +1789,7 @@ D about $16\,P$
 
 
 
-<span class="atom-split" id="q37" data-atom="q37" data-title="IPhO · Quesiti a scelta multipla — Quesito 37" data-tags="kg/prova,paese/Germania,comp/IPhO,object/planet"></span>
+<span class="atom-split" id="q37" data-atom="q37" data-title="IPhO · Quesiti a scelta multipla — Quesito 37" data-tags="kg/prova,paese/Germania,comp/IPhO,object/planet,topic/thermodynamics,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1742,9 +1820,9 @@ D about $5{,}6\ \mathrm{K}$
 
 **Fermare il riscaldamento globale**
 
-Il folle scienziato Knox ha trovato un metodo per fermare il riscaldamento globale. A tale scopo, egli vuole aumentare il raggio $r$ dell'orbita terrestre, supposta circolare, di un valore $1{,}0\ \%$.
+Il folle scienziato Knox ha trovato un metodo per fermare il riscaldamento globale. A tal fine, vuole aumentare il raggio $r$ dell'orbita terrestre, supposta circolare, di $1{,}0\ \%$.
 
-Di circa quanto potrebbe diminuire la temperatura media $T$ alla superficie terrestre (attualmente circa $15\ ^\circ\mathrm{C}$) in tal modo?
+Di quanto, all'incirca, potrebbe così diminuire la temperatura media $T$ alla superficie terrestre (attualmente di circa $15\ ^\circ\mathrm{C}$)?
 
 A circa $0{,}7\ \mathrm{K}$
 
@@ -1754,9 +1832,15 @@ C circa $2{,}8\ \mathrm{K}$
 
 D circa $5{,}6\ \mathrm{K}$
 
+**Topic:** [[Thermodynamics]], [[Astrophysics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
+**Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Planet (object)|Planet]]
+**Fonte:** [Testo (PDF) — p.27](https://drive.google.com/file/d/1nRC2FUiu5lrr-aUHPHlPIrKE4iQzos-B/view)
 
 
-<span class="atom-split" id="q38" data-atom="q38" data-title="IPhO · Quesiti a scelta multipla — Quesito 38" data-tags="kg/prova,paese/Germania,comp/IPhO,object/gas"></span>
+
+<span class="atom-split" id="q38" data-atom="q38" data-title="IPhO · Quesiti a scelta multipla — Quesito 38" data-tags="kg/prova,paese/Germania,comp/IPhO,object/gas,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1811,7 +1895,7 @@ D Tutti e tre i grafici.
 
 
 
-<span class="atom-split" id="q39" data-atom="q39" data-title="IPhO · Quesiti a scelta multipla — Quesito 39" data-tags="kg/prova,paese/Germania,comp/IPhO,object/gas"></span>
+<span class="atom-split" id="q39" data-atom="q39" data-title="IPhO · Quesiti a scelta multipla — Quesito 39" data-tags="kg/prova,paese/Germania,comp/IPhO,object/gas,topic/thermodynamics,topic/kinetic-theory"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1844,11 +1928,11 @@ D about $3{,}0 \times 10^3\ \mathrm{g\,m^{-3}}$
 
 **Aria umida nel bagno**
 
-Dopo una lunga doccia, la temperatura nell'ambiente del bagno è $28\ ^\circ\mathrm{C}$ e l'umidità relativa è $80\ \%$.
+Dopo una lunga doccia, la temperatura nel bagno è $28\ ^\circ\mathrm{C}$ e l'umidità relativa è $80\ \%$.
 
-La curva della pressione di saturazione del vapore acqueo fornisce la massima pressione parziale del vapore acqueo $p_\text{sat}$ possibile a una temperatura $\vartheta$ prima che il vapore acqueo si condensi.
+La curva della pressione di saturazione del vapore acqueo fornisce la pressione massima del vapore acqueo $p_\text{sat}$ possibile a una temperatura $\vartheta$ prima che il vapore acqueo condensi.
 
-Quanta quantità di vapore acqueo (in $\mathrm{g\,m^{-3}}$) è presente nell'aria del bagno? Utilizzare $M_\text{Wasser} = 18{,}0\ \mathrm{g\,mol^{-1}}$.
+Quanta vapore acqueo (in $\mathrm{g\,m^{-3}}$) è presente nell'aria del bagno? Usa $M_\text{Wasser} = 18{,}0\ \mathrm{g\,mol^{-1}}$.
 
 A circa $22\ \mathrm{g\,m^{-3}}$
 
@@ -1858,9 +1942,15 @@ C circa $2{,}3 \times 10^2\ \mathrm{g\,m^{-3}}$
 
 D circa $3{,}0 \times 10^3\ \mathrm{g\,m^{-3}}$
 
+**Topic:** [[Thermodynamics]], [[Kinetic Theory]]
+**Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Gas (object)|Gas]]
+**Fonte:** [Testo (PDF) — p.29](https://drive.google.com/file/d/1nRC2FUiu5lrr-aUHPHlPIrKE4iQzos-B/view)
 
 
-<span class="atom-split" id="q40" data-atom="q40" data-title="IPhO · Quesiti a scelta multipla — Quesito 40" data-tags="kg/prova,paese/Germania,comp/IPhO"></span>
+
+<span class="atom-split" id="q40" data-atom="q40" data-title="IPhO · Quesiti a scelta multipla — Quesito 40" data-tags="kg/prova,paese/Germania,comp/IPhO,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1895,7 +1985,7 @@ Quale delle seguenti immagini mostra il percorso del raggio di luce refratto dop
 
 
 
-<span class="atom-split" id="q41" data-atom="q41" data-title="IPhO · Quesiti a scelta multipla — Quesito 41" data-tags="kg/prova,paese/Germania,comp/IPhO"></span>
+<span class="atom-split" id="q41" data-atom="q41" data-title="IPhO · Quesiti a scelta multipla — Quesito 41" data-tags="kg/prova,paese/Germania,comp/IPhO,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1920,15 +2010,21 @@ $$A\quad a\!\left(\sqrt{2}-1\right) \qquad B\quad a\!\left(2-\sqrt{3}\right) \qq
 
 **Blocco di vetro**
 
-Un fascio laser che si muove nel piano del disegno colpisce un blocco di vetro (indice di rifrazione $n = 1{,}5$) con lunghezze dei lati $a$ e $4a$ da sinistra con un angolo di incidenza $\alpha = 30^\circ$. Come indicato nel disegno, all'interno del blocco di vetro esso colpisce esattamente l'angolo in basso a destra.
+Un raggio laser che si propaga nel piano del disegno colpisce da sinistra un blocco di vetro (indice di rifrazione $n = 1{,}5$) con lunghezzе dei lati $a$ e $4a$, con un angolo di incidenza $\alpha = 30^\circ$. Come indicato nello schizzo, all'interno del blocco di vetro esso va infine a impattare esattamente l'angolo in basso a destra.
 
-Qual è la distanza $x$ del punto di entrata dalla superficie superiore del blocco?
+Qual è la distanza $x$ del punto di ingresso dalla superficie delimitatrice superiore del blocco?
 
 $$A\quad a\!\left(\sqrt{2}-1\right) \qquad B\quad a\!\left(2-\sqrt{3}\right) \qquad C\quad a\!\left(1-\frac{\sqrt{2}}{2}\right) \qquad D\quad a\!\left(1-\frac{\sqrt{3}}{3}\right)$$
 
+**Topic:** [[Geometric Optics]]
+**Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.31](https://drive.google.com/file/d/1nRC2FUiu5lrr-aUHPHlPIrKE4iQzos-B/view)
 
 
-<span class="atom-split" id="q42" data-atom="q42" data-title="IPhO · Quesiti a scelta multipla — Quesito 42" data-tags="kg/prova,paese/Germania,comp/IPhO,object/lens"></span>
+
+<span class="atom-split" id="q42" data-atom="q42" data-title="IPhO · Quesiti a scelta multipla — Quesito 42" data-tags="kg/prova,paese/Germania,comp/IPhO,object/lens,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1979,7 +2075,7 @@ D about $2\,d$
 
 
 
-<span class="atom-split" id="q43" data-atom="q43" data-title="IPhO · Quesiti a scelta multipla — Quesito 43" data-tags="kg/prova,paese/Germania,comp/IPhO,object/lens"></span>
+<span class="atom-split" id="q43" data-atom="q43" data-title="IPhO · Quesiti a scelta multipla — Quesito 43" data-tags="kg/prova,paese/Germania,comp/IPhO,object/lens,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -2018,13 +2114,13 @@ D Experiment 2: II & III · Experiment 3: II · Experiment 4: I & II · Experime
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Lens collection**
+**Collezione di lenti**
 
-Dal depths of the physics collection il vostro insegnante di fisica ha trovato una scatola con tre lenti sottili, etichettate I, II e III. I e II sono biconvex, il III è concavo su entrambi i lati.
+Dalle profondità della collezione di fisica, il tuo insegnante di fisica ha tirato fuori una scatola contenente tre lenti sottili, contrassegnate con I, II e III. Le lenti I e II sono biconvesse, la lente III è concava su entrambi i lati.
 
-Un oggetto è posizionato a una distanza di $50{,}0\ \mathrm{cm}$ da una delle lenti o da una combinazione di due lenti posizionate vicino all'altra, e la distanza dell'immagine è misurata:
+Un oggetto è posizionato a una distanza di $50{,}0\ \mathrm{cm}$ da una delle lenti o da una combinazione di due lenti disposte strettamente una dietro l'altra, e si misura la distanza dell'immagine:
 
-♬ esperimento ♬ lente ♬ immagine distance ♬
+| Esperimento | Lente/i | Distanza dell'immagine |
 |---|---|---|
 | 1 | I | $21{,}4\ \mathrm{cm}$ |
 | 2 | ? | $50{,}2\ \mathrm{cm}$ |
@@ -2032,15 +2128,15 @@ Un oggetto è posizionato a una distanza di $50{,}0\ \mathrm{cm}$ da una delle l
 | 4 | ? | $30{,}9\ \mathrm{cm}$ |
 | 5 | ? | $175{,}0\ \mathrm{cm}$ |
 
-Quale delle lenti è stato usato in ogni esperimento individuale?
+Quale/i delle lenti è/sono stata/e utilizzata/e in ciascuno degli esperimenti individuali 2–5?
 
-A esperimento 2: I & III · esperimento 3: I & II · esperimento 4: II · esperimento 5: II & III
+A Esperimento 2: I e III · Esperimento 3: I e II · Esperimento 4: II · Esperimento 5: II e III
 
-B esperimento 2: I & III · esperimento 3: II · esperimento 4: II & III · esperimento 5: I & II
+B Esperimento 2: I e III · Esperimento 3: II · Esperimento 4: II e III · Esperimento 5: I e II
 
-C esperimento 2: II · esperimento 3: I & II · esperimento 4: I & III · esperimento 5: II & III
+C Esperimento 2: II · Esperimento 3: I e II · Esperimento 4: I e III · Esperimento 5: II e III
 
-D Esperimento 2: II & III · Sperimento 3: II · Sperimento 4: I & II · Sperimento 5: I & III
+D Esperimento 2: II e III · Esperimento 3: II · Esperimento 4: I e II · Esperimento 5: I e III
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -2050,7 +2146,7 @@ D Esperimento 2: II & III · Sperimento 3: II · Sperimento 4: I & II · Sperime
 
 
 
-<span class="atom-split" id="q44" data-atom="q44" data-title="IPhO · Quesiti a scelta multipla — Quesito 44" data-tags="kg/prova,paese/Germania,comp/IPhO,object/lens"></span>
+<span class="atom-split" id="q44" data-atom="q44" data-title="IPhO · Quesiti a scelta multipla — Quesito 44" data-tags="kg/prova,paese/Germania,comp/IPhO,object/lens,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -2079,19 +2175,19 @@ D about $58\ \mathrm{cm}$
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Two images**
+**Due immagini**
 
-Una foto di una bottiglia da bere situata a una distanza di circa $35\ \mathrm{cm}$ dalla fotocamera è stata scattata con una fotocamera del telefono cellulare. In foto, il background, about $5{,}8\ \mathrm{m}$ away, appare sfocato. Se un obiettivo è ora posizionato direttamente davanti alla fotocamera, il fondo appare acuto nella foto attraverso il obiettivo.
+Con la fotocamera di un telefono cellulare si scatta una foto di una bottiglia per bevande posta a una distanza di circa $35\ \mathrm{cm}$ dalla fotocamera. Nella foto, lo sfondo, situato a circa $5{,}8\ \mathrm{m}$ di distanza, appare sfocato. Se ora si posiziona una lente direttamente di fronte alla fotocamera, nello scatto effettuato attraverso la lente lo sfondo appare nitido.
 
-Qual è la lunghezza focale della lente? (Lenti focali positive indicano lenti convergenti, quelle negative divergenti.)
+Qual è la lunghezza focale della lente? (Le lunghezze focali positive indicano lenti convergenti, quelle negative lenti divergenti.)
 
-A about $-35\ \mathrm{cm}$
+A circa $-35\ \mathrm{cm}$
 
-B about $-18\ \mathrm{cm}$
+B circa $-18\ \mathrm{cm}$
 
-C about $35\ \mathrm{cm}$
+C circa $35\ \mathrm{cm}$
 
-D about $58\ \mathrm{cm}$
+D circa $58\ \mathrm{cm}$
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Ray Tracing (metodo)|Ray Tracing]]
@@ -2101,7 +2197,7 @@ D about $58\ \mathrm{cm}$
 
 
 
-<span class="atom-split" id="q45" data-atom="q45" data-title="IPhO · Quesiti a scelta multipla — Quesito 45" data-tags="kg/prova,paese/Germania,comp/IPhO,object/diffraction-grating,object/screen"></span>
+<span class="atom-split" id="q45" data-atom="q45" data-title="IPhO · Quesiti a scelta multipla — Quesito 45" data-tags="kg/prova,paese/Germania,comp/IPhO,object/diffraction-grating,object/screen,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -2134,9 +2230,9 @@ D about $690\ \mathrm{nm}$
 
 **Interferenza**
 
-In un esperimento, una luce laser monocromatica incide perpendicolarmente su una graticola ottica con $300\ \mathrm{Linien\,mm^{-1}}$. Dietro la graticola, si osserva sullo schermo il pattern di interferenza (distanza schermo molto grande rispetto alle dimensioni del pattern).
+In un esperimento, la luce laser monocromatica incide perpendicolarmente su un reticolo ottico con $300\ \mathrm{Linien\,mm^{-1}}$. Dietro il reticolo, il motivo di interferenza viene osservato su uno schermo (la distanza dallo schermo è molto grande rispetto all'estensione del motivo).
 
-La lunghezza d'onda del primo laser è $650\ \mathrm{nm}$. Un secondo laser con una lunghezza d'onda sconosciuta produce un diverso pattern di interferenza, con una configurazione altrimenti identica.
+La lunghezza d'onda del primo laser è $650\ \mathrm{nm}$. Un secondo laser, con una lunghezza d'onda sconosciuta, produce un diverso schema di interferenza con una configurazione altrimenti identica.
 
 Qual è la lunghezza d'onda della luce emessa dal secondo laser?
 
@@ -2148,9 +2244,15 @@ C circa $610\ \mathrm{nm}$
 
 D circa $690\ \mathrm{nm}$
 
+**Topic:** [[Wave Optics]]
+**Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Diffraction Grating (object)|Diffraction Grating]], [[Screen (object)|Screen]]
+**Fonte:** [Testo (PDF) — p.34](https://drive.google.com/file/d/1nRC2FUiu5lrr-aUHPHlPIrKE4iQzos-B/view)
 
 
-<span class="atom-split" id="q46" data-atom="q46" data-title="IPhO · Quesiti a scelta multipla — Quesito 46" data-tags="kg/prova,paese/Germania,comp/IPhO"></span>
+
+<span class="atom-split" id="q46" data-atom="q46" data-title="IPhO · Quesiti a scelta multipla — Quesito 46" data-tags="kg/prova,paese/Germania,comp/IPhO,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -2181,13 +2283,13 @@ D about $9\ \mathrm{\mu m\,h^{-1}}$
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Riflessione su strato d'acqua**
+Riflessione dello strato d'acqua
 
-La superficie di una lastra di vetro liscia e orizzontale è ricoperta da uno strato sottile e piano d'acqua. Dall'alto, luce monocromatica di lunghezza d'onda $680\ \mathrm{nm}$ incide sulla superficie dell'acqua con un angolo $\alpha = 30^\circ$ rispetto alla normale alla superficie. L'indice di rifrazione della lastra di vetro è $1{,}50$ e quello dell'acqua è $1{,}33$.
+La superficie di una lastra di vetro liscia e orizzontale è ricoperta da uno strato sottile e piatto d'acqua. Dall'alto, una luce monocromatica di lunghezza d'onda $680\ \mathrm{nm}$ incide sulla superficie dell'acqua con un angolo $\alpha = 30^\circ$ rispetto alla normale alla superficie. L'indice di rifrazione della lastra di vetro è $1{,}50$ e quello dell'acqua è $1{,}33$.
 
-A causa dell'evaporazione dell'acqua, l'intensità della luce riflessa varia periodicamente. Tra due massimi di intensità si verifica un intervallo di tempo $15\ \mathrm{min}$.
+A causa dell'evaporazione dell'acqua, l'intensità della luce riflessa varia periodicamente. Tra l'occorrenza di due massimi di intensità trascorre un tempo di $15\ \mathrm{min}$.
 
-A quale velocità diminuisce lo spessore $d$ dello strato d'acqua?
+Con quale velocità diminuisce lo spessore $d$ dello strato d'acqua?
 
 A circa $0{,}3\ \mathrm{\mu m\,h^{-1}}$
 
@@ -2197,9 +2299,15 @@ C circa $3\ \mathrm{\mu m\,h^{-1}}$
 
 D circa $9\ \mathrm{\mu m\,h^{-1}}$
 
+**Topic:** [[Wave Optics]]
+**Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Snell's Law (metodo)|Snell's Law]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.34](https://drive.google.com/file/d/1nRC2FUiu5lrr-aUHPHlPIrKE4iQzos-B/view)
 
 
-<span class="atom-split" id="q47" data-atom="q47" data-title="IPhO · Quesiti a scelta multipla — Quesito 47" data-tags="kg/prova,paese/Germania,comp/IPhO"></span>
+
+<span class="atom-split" id="q47" data-atom="q47" data-title="IPhO · Quesiti a scelta multipla — Quesito 47" data-tags="kg/prova,paese/Germania,comp/IPhO,topic/wave-optics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -2250,7 +2358,7 @@ D $6{,}0\ \mathrm{GHz}$
 
 
 
-<span class="atom-split" id="q48" data-atom="q48" data-title="IPhO · Quesiti a scelta multipla — Quesito 48" data-tags="kg/prova,paese/Germania,comp/IPhO"></span>
+<span class="atom-split" id="q48" data-atom="q48" data-title="IPhO · Quesiti a scelta multipla — Quesito 48" data-tags="kg/prova,paese/Germania,comp/IPhO,topic/modern-quantum-physics,topic/nuclear-e-particle-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -2279,19 +2387,19 @@ D about $9{,}2\ \mathrm{cm}$
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Lead glass window**
+**Finestra in vetro al piombo**
 
-Le camere con dispositivi a raggi X sono protette da pareti e finestre spesse di vetro di piombo. Un lead-glass window with a thickness of $2{,}0\ \mathrm{cm}$ può già proteggere $75\ \%$ dell'intensità di radiazioni X.
+Le stanze dotate di apparecchi a raggi X sono schermate da pareti spesse e da finestre in vetro al piombo. Una finestra in vetro al piombo dello spessore di $2{,}0\ \mathrm{cm}$ può già schermare $75\ \%$ dell'intensità delle radiazioni X.
 
-Quanto deve essere spessa la finestra di vetro di piombo in modo che l'intensità della radiazione dietro la finestra sia solo $1\ \%$ dell'intensità di fronte alla finestra?
+Quanto deve essere spessa la finestra di vetro al piombo affinché l'intensità della radiazione dietro la finestra sia solo $1\ \%$ dell'intensità davanti alla finestra?
 
-A about $2{,}7\ \mathrm{cm}$
+A circa $2{,}7\ \mathrm{cm}$
 
-B about $4{,}0\ \mathrm{cm}$
+B circa $4{,}0\ \mathrm{cm}$
 
-C about $6{,}6\ \mathrm{cm}$
+C circa $6{,}6\ \mathrm{cm}$
 
-D about $9{,}2\ \mathrm{cm}$
+D circa $9{,}2\ \mathrm{cm}$
 
 **Topic:** [[Modern-Quantum Physics]], [[Nuclear & Particle Physics]]
 **Metodi:** [[Radioactive Decay Law (metodo)|Radioactive Decay Law]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -2301,7 +2409,7 @@ D about $9{,}2\ \mathrm{cm}$
 
 
 
-<span class="atom-split" id="q49" data-atom="q49" data-title="IPhO · Quesiti a scelta multipla — Quesito 49" data-tags="kg/prova,paese/Germania,comp/IPhO,object/atom"></span>
+<span class="atom-split" id="q49" data-atom="q49" data-title="IPhO · Quesiti a scelta multipla — Quesito 49" data-tags="kg/prova,paese/Germania,comp/IPhO,object/atom,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -2326,19 +2434,25 @@ Which of the spectra shown below (A–D), scaled linearly in wavelength, correct
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Spettri**
+**Spectra**
 
-Gli atomi di un elemento fittizio occupano stati sui livelli energetici
+Gli atomi di un elemento fittizio occupano stati sui livelli energetici.
 
 $$E_n = -\frac{C}{n^2}, \quad n = 1,\, 2,\, \ldots$$
 
-dove $C$ è una costante. Solo le righe della serie di transizioni allo stato fondamentale $n = 1$ si trovano nell'intervallo ottico, e lo fanno completamente.
+dove $C$ è una costante. Solo le righe della serie di transizioni verso lo stato fondamentale $n = 1$ ricadono nell'intervallo ottico, ma vi ricadono interamente.
 
-Quale degli spettri mostrati qui sotto (A–D), rappresentato con scala lineare della lunghezza d'onda, corrisponde correttamente alle righe di emissione dell'elemento descritto?
+Quale dei spettri mostrati di seguito (A–D), scalati linearmente in lunghezza d'onda, rappresenta correttamente le righe di emissione dell'elemento descritto?
+
+**Topic:** [[Modern-Quantum Physics]]
+**Metodi:** [[Bohr Model & Quantization (metodo)|Bohr Model & Quantization]], [[Photon Energy Relation (metodo)|Photon Energy Relation]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Atom (object)|Atom]]
+**Fonte:** [Testo (PDF) — p.36](https://drive.google.com/file/d/1nRC2FUiu5lrr-aUHPHlPIrKE4iQzos-B/view)
 
 
 
-<span class="atom-split" id="q50" data-atom="q50" data-title="IPhO · Quesiti a scelta multipla — Quesito 50" data-tags="kg/prova,paese/Germania,comp/IPhO,object/nucleus"></span>
+<span class="atom-split" id="q50" data-atom="q50" data-title="IPhO · Quesiti a scelta multipla — Quesito 50" data-tags="kg/prova,paese/Germania,comp/IPhO,object/nucleus,topic/nuclear-e-particle-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -2375,17 +2489,17 @@ D $1\!\to\!\mathrm{III}$, $2\!\to\!\mathrm{I}$, $3\!\to\!\mathrm{II}$
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Radioactive decay**
+**Decadimento radioattivo**
 
-In seguito, tre campioni radioattivi sono considerati. Inizialmente, a tempo $t = 0$, consistono $100\ \%$ di un singolo isotopo radioattivo (nucleide madre) con attività iniziale $A_0$. I prodotti di decomposizione diretta (nuclidi figli) sono quindi radioattivi. I nuclidi genitori e figli dei tre campioni sono:
+Di seguito vengono considerati tre campioni radioattivi. Inizialmente, al tempo $t = 0$, essi consistono $100\ \%$ in un unico isotopo radioattivo (nuclide genitore) con attività iniziale $A_0$. Anche i prodotti di decadimento diretti (nuclidi figli) sono radioattivi. I nuclidi genitori e figli dei tre campioni sono:
 
-| Sample | Parent nuclide | $T_\text{Mutter}$ | Daughter nuclide | $T_\text{Tochter}$ |
+| Campione | Nucleide genitore | $T_\text{Mutter}$ | Nucleide figlio | $T_\text{Tochter}$ |
 |---|---|---|---|---|
 | 1 | $^{226}\mathrm{Ra}$ | $1600\ \mathrm{a}$ | $^{222}\mathrm{Rn}$ | $3{,}8\ \mathrm{d}$ |
 | 2 | $^{211}\mathrm{Pb}$ | $36{,}1\ \mathrm{min}$ | $^{211}\mathrm{Bi}$ | $2{,}14\ \mathrm{min}$ |
 | 3 | $^{214}\mathrm{Pb}$ | $26{,}8\ \mathrm{min}$ | $^{214}\mathrm{Bi}$ | $19{,}9\ \mathrm{min}$ |
 
-I grafici I, II, III rappresentano l'evoluzione del tempo delle attività $A$ del nuclide genitore, del nuclide figlia e dell'attività totale (asse del tempo scalata in multipli di $T_\text{Tochter}$).
+I grafici I, II, III rappresentano l'evoluzione nel tempo delle attività $A$ del nuclide genitore, del nuclide figlio e dell'attività totale (l'asse temporale è scalato in multipli di $T_\text{Tochter}$).
 
 Quale delle tre coppie di nuclidi appartiene a quale diagramma?
 
@@ -2405,7 +2519,7 @@ D $1\!\to\!\mathrm{III}$, $2\!\to\!\mathrm{I}$, $3\!\to\!\mathrm{II}$
 
 
 
-<span class="atom-split" id="q51" data-atom="q51" data-title="IPhO · Quesiti a scelta multipla — Quesito 51" data-tags="kg/prova,paese/Germania,comp/IPhO"></span>
+<span class="atom-split" id="q51" data-atom="q51" data-title="IPhO · Quesiti a scelta multipla — Quesito 51" data-tags="kg/prova,paese/Germania,comp/IPhO,topic/special-relativity"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -2434,19 +2548,19 @@ D about $525\ \mathrm{h}$
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Galactic message in a bottle**
+**Messaggio galattico in bottiglia**
 
-Una nave spaziale lascia la Terra alla velocità costante $0{,}6\,c$, dove $c$ indica la velocità della luce in vuoto. Dopo $100\ \mathrm{h}$ a bordo, i viaggiatori spaziali gettano un messaggio in una bottiglia verso la Terra a una velocità di $0{,}8\,c$ relativa alla nave spaziale.
+Una nave spaziale lascia la Terra a velocità costante $0{,}6\,c$, dove $c$ indica la velocità della luce nel vuoto. Dopo $100\ \mathrm{h}$ a bordo, i viaggiatori spaziali lanciano un messaggio in bottiglia verso la Terra a una velocità di $0{,}8\,c$ rispetto alla nave spaziale.
 
-Quanto tempo dovranno aspettare gli abitanti della Terra tra il lancio della nave spaziale e l'arrivo del messaggio in bottiglia?
+Quanto tempo devono aspettare gli abitanti della Terra tra il lancio della nave spaziale e l'arrivo del messaggio in bottiglia?
 
-A about $256\ \mathrm{h}$
+A circa $256\ \mathrm{h}$
 
-B about $320\ \mathrm{h}$
+B circa $320\ \mathrm{h}$
 
-C about $400\ \mathrm{h}$
+C circa $400\ \mathrm{h}$
 
-D about $525\ \mathrm{h}$
+D circa $525\ \mathrm{h}$
 
 **Topic:** [[Special Relativity]]
 **Metodi:** [[Lorentz Transformation (metodo)|Lorentz Transformation]], [[Relativistic Energy-Momentum (metodo)|Relativistic Energy-Momentum]]
@@ -2456,7 +2570,7 @@ D about $525\ \mathrm{h}$
 
 
 
-<span class="atom-split" id="q52" data-atom="q52" data-title="IPhO · Quesiti a scelta multipla — Quesito 52" data-tags="kg/prova,paese/Germania,comp/IPhO"></span>
+<span class="atom-split" id="q52" data-atom="q52" data-title="IPhO · Quesiti a scelta multipla — Quesito 52" data-tags="kg/prova,paese/Germania,comp/IPhO,topic/order-of-magnitude-estimation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -2507,7 +2621,7 @@ D $8\,P$
 
 
 
-<span class="atom-split" id="q53" data-atom="q53" data-title="IPhO · Quesiti a scelta multipla — Quesito 53" data-tags="kg/prova,paese/Germania,comp/IPhO"></span>
+<span class="atom-split" id="q53" data-atom="q53" data-title="IPhO · Quesiti a scelta multipla — Quesito 53" data-tags="kg/prova,paese/Germania,comp/IPhO,topic/order-of-magnitude-estimation,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -2532,15 +2646,21 @@ $$A\quad P = \frac{32}{5}\,\frac{G^5\,m^5}{c^5\,r^4} \qquad B\quad P = \frac{32}
 
 **Potenza delle onde gravitazionali**
 
-La teoria della relatività generale prevede l'esistenza delle onde gravitazionali (onde nel tessuto dello spazio-tempo). Per due corpi di massa uguale $m$ che orbitano l'uno intorno all'altro a una distanza $r$, la potenza $P$ irraggiata da onde gravitazionali può essere espressa con l'aiuto della costante gravitazionale $G$ e della velocità della luce nel vuoto $c$.
+La teoria generale della relatività prevede l'esistenza delle onde gravitazionali (onde nel tessuto dello spaziotempo). Per due corpi di massa uguale $m$ che orbitano l'uno attorno all'altro a una distanza $r$, la potenza $P$ irradiata dalle onde gravitazionali può essere espressa con l'ausilio della costante gravitazionale $G$ e della velocità della luce nel vuoto $c$.
 
-Quale delle seguenti espressioni potrebbe rappresentare un'espressione idonea per la potenza $P$?
+Quale delle seguenti espressioni potrebbe rappresentare un'espressione adeguata per la potenza $P$?
 
 $$A\quad P = \frac{32}{5}\,\frac{G^5\,m^5}{c^5\,r^4} \qquad B\quad P = \frac{32}{5}\,\frac{G^5\,m^5}{c^4\,r^5} \qquad C\quad P = \frac{32}{5}\,\frac{G^5\,m^4}{c^5\,r^5} \qquad D\quad P = \frac{32}{5}\,\frac{G^4\,m^5}{c^5\,r^5}$$
 
+**Topic:** [[Order-of-Magnitude Estimation]], [[Gravitation]]
+**Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]]
+**Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.38](https://drive.google.com/file/d/1nRC2FUiu5lrr-aUHPHlPIrKE4iQzos-B/view)
 
 
-<span class="atom-split" id="q54" data-atom="q54" data-title="IPhO · Quesiti a scelta multipla — Quesito 54" data-tags="kg/prova,paese/Germania,comp/IPhO,object/planet,object/satellite"></span>
+
+<span class="atom-split" id="q54" data-atom="q54" data-title="IPhO · Quesiti a scelta multipla — Quesito 54" data-tags="kg/prova,paese/Germania,comp/IPhO,object/planet,object/satellite,topic/order-of-magnitude-estimation,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -2573,11 +2693,11 @@ D $\alpha = -3/2$, $\beta = 5/2$, $\gamma = 15/2$
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Tidal Heating**
+**Riscaldamento mareale**
 
-Sebbene un'épace strata di ghiaccio rifletta la maggior parte della luce solare che raggiunge la luna di Saturno, Enceladus, la sonda spaziale Cassini è stata in grado di fotografare fonti d'acqua a diverse centinaia di chilometri di altezza sulla sua superficie. La luna ottiene l'energia necessaria per questo dalle forze di marea, che lo riscaldano quando vengono convertite in lavoro di attrito.
+Sebbene uno spesso strato di ghiaccio rifletta la maggior parte della luce solare che raggiunge Encelado, luna di Saturno, la sonda spaziale Cassini è riuscita a fotografare fontane d'acqua alte diverse centinaia di chilometri sulla sua superficie. La luna ricava l'energia necessaria a questo scopo dalle forze di marea, le quali la riscaldano man mano che vengono convertite in lavoro di attrito.
 
-Considerare un corpo celeste di radius $r$ orbitando un pianeta di massa $M_P$ in un'orbita con semi-asse maggiore $a$ e eccentricità $e$ ($0 \le e < 1$). La potenza di riscaldamento può essere espresso come:
+Si consideri un corpo celeste di raggio $r$ in orbita attorno a un pianeta di massa $M_P$, su un'orbita con semiasse maggiore $a$ ed eccentricità $e$ ($0 \le e < 1$). La potenza termica può essere espressa come:
 
 $$P \approx \frac{21}{100}\,r^5\,e^2\,G^\alpha\,M_P^\beta\,a^\gamma$$
 
@@ -2599,7 +2719,7 @@ D $\alpha = -3/2$, $\beta = 5/2$, $\gamma = 15/2$
 
 
 
-<span class="atom-split" id="q55" data-atom="q55" data-title="IPhO · Quesiti a scelta multipla — Quesito 55" data-tags="kg/prova,paese/Germania,comp/IPhO,object/capacitor"></span>
+<span class="atom-split" id="q55" data-atom="q55" data-title="IPhO · Quesiti a scelta multipla — Quesito 55" data-tags="kg/prova,paese/Germania,comp/IPhO,object/capacitor,topic/modern-quantum-physics,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -2624,8 +2744,14 @@ $$A\quad F = \frac{\pi^2\,\hbar\,c}{240\,d^3}\,A \qquad B\quad F = \frac{\pi^2\,
 
 **Due piastre nel vuoto**
 
-Due lastre conduttrici parallele di area $A$ sono poste a una distanza $d$ l'una dall'altra nel vuoto. A causa dell’effetto Casimir, di natura quantistica, tra le lastre agisce una forza che dipende dalla velocità della luce $c$ nel vuoto e dalla costante di Planck ridotta $\hbar = \tfrac{h}{2\pi}$.
+Due piastre conduttrici parallele, di area $A$, sono disposte nel vuoto a una distanza di $d$ l'una dall'altra. A causa dell'effetto Casimir di natura quantomeccanica, tra le piastre agisce una forza che dipende dalla velocità della luce nel vuoto $c$ e dalla costante di Planck ridotta $\hbar = \tfrac{h}{2\pi}$.
 
-Quale delle seguenti espressioni potrebbe essere corretta per la forza $F$ con cui le lastre sono spinte l’una verso l’altra?
+Quale delle seguenti potrebbe essere un'espressione adeguata per la forza $F$ con cui le piastre vengono spinte l'una contro l'altra?
 
 $$A\quad F = \frac{\pi^2\,\hbar\,c}{240\,d^3}\,A \qquad B\quad F = \frac{\pi^2\,\hbar\,c}{240\,d^3}\,A^2 \qquad C\quad F = \frac{\pi^2\,\hbar\,c}{240\,d^4}\,A \qquad D\quad F = \frac{\pi^2\,\hbar\,c}{240\,d^4}\,A^2$$
+
+**Topic:** [[Modern-Quantum Physics]], [[Order-of-Magnitude Estimation]]
+**Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]]
+**Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Capacitor (object)|Capacitor]]
+**Fonte:** [Testo (PDF) — p.39](https://drive.google.com/file/d/1nRC2FUiu5lrr-aUHPHlPIrKE4iQzos-B/view)

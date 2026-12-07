@@ -71,7 +71,7 @@ encouraging them to pursue careers in science and technology.
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2017 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2017 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -105,37 +105,29 @@ anterior.
 
 <div class="qlang-split" data-lang="it"></div>
 
-2. Le iscrizioni
-2.1 Potranno partecipare alle Olimpiadi Brasiliane di Fisica gli studenti degli istituti di istruzione in cui vi sia almeno un docente accreditato.
-2.2 Per accreditarsi, il docente dovrà compilare la registrazione di iscrizione online secondo il calendario della OBF approvato e pubblicato nella pagina di divulgazione digitale della OBF di ogni anno.
-2.3 Potranno partecipare gli studenti che siano regolarmente iscritti all'8º e 9º anno della
-Scuola Secondaria di Primo Grado e alle 1ª, 2ª e 3ª classi della Scuola Secondaria di Secondo Grado e gli studenti della 4ª classe dell'Istruzione
-Tecnica e che non siano immatricolati a un corso di Istruzione Superiore.
-2.4 Lo studente deve iscriversi alla classe che sta frequentando, altrimenti l'istituto di istruzione potrà essere squalificato. La comprova della scolarità, se necessario, sarà di responsabilità dell'istituto di istruzione e del docente accreditato.
-2.5 Le Olimpiadi Brasiliane di Fisica saranno divise in tre fasi.
-2.5.1 – Oltre alle tre fasi, ogni edizione della OBF potrà, a discrezione della commissione della OBF (COBF), avere altre azioni denominate Attività Parallele e che saranno regolamentate in un Bando specifico.
-2.6 Le iscrizioni per la 1ª fase dovranno essere effettuate direttamente con il/gli docente/i accreditato/i
-dell'istituto di istruzione.
-2.7 Lo studente potrà partecipare alle fasi successive, 2ª e 3ª fase, solo se sarà classificato nella fase precedente.
+2. Dalle iscrizioni
+2.1 Potranno partecipare all'Olimpiade Brasiliana di Fisica gli studenti di istituti scolastici in cui sia presente almeno un insegnante accreditato. 2.2 Per ottenere l'accreditamento, l'insegnante dovrà compilare la registrazione online di iscrizione secondo il calendario dell'OBF approvato e pubblicato sulla pagina di divulgazione digitale dell'OBF di ciascun anno. 2.3 Potranno partecipare gli studenti regolarmente iscritti all'8° e al 9° anno della Scuola Primaria e Secondaria di Primo Grado e al 1°, 2° e 3° anno della Scuola Secondaria di Secondo Grado, nonché gli studenti del 4° anno dell'Istruzione Tecnica che non siano ancora entrati in un corso di Istruzione Superiore. 2.4 Lo studente deve iscriversi alla classe che sta frequentando; in caso contrario, l'istituto scolastico potrà essere escluso dalla competizione. La dimostrazione del livello di istruzione, se necessaria, sarà di responsabilità dell'istituto scolastico e dell'insegnante accreditato. 2.5 L'Olimpiade Brasiliana di Fisica sarà suddivisa in tre fasi. 2.5.1 – Oltre alle tre fasi, ciascuna edizione dell'OBF potrà, a discrezione del comitato dell'OBF (COBF), prevedere altre iniziative denominate Attività Parallele, che saranno regolamentate in un bando specifico. 2.6 Le iscrizioni per la 1ª fase dovranno essere effettuate direttamente con l'insegnante o gli insegnanti accreditati dell'istituto scolastico. 2.7 Lo studente potrà partecipare solo alle fasi successive, la 2ª e la 3ª fase, se sarà classificato nella fase precedente.
+
+**Topic:** [[Astrophysics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/15qWbtATQq4YxlVEOt4hosJqbxvWQdUrj/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-2. About the registrations
-2.1 Students from educational institutions in which there is at least one accredited teacher may participate in the Brazilian Physics Olympiad.
-2.2 To become accredited, the teacher must fill out the online registration form in accordance with the OBF calendar approved and published on the OBF's digital dissemination page each year.
-2.3 Students who are regularly enrolled in the 8th and 9th years of
-Elementary School and in the 1st, 2nd and 3rd years of High School and students in the 4th year of Technical
-Education and who have not entered a Higher Education course may participate.
-2.4 The student must register for the grade in which they are currently enrolled, otherwise the educational institution may be disqualified. Proof of schooling, if necessary, shall be the responsibility of the educational institution and the accredited teacher.
-2.5 The Brazilian Physics Olympiad will be divided into three phases.
-2.5.1 – In addition to the three phases, each edition of the OBF may, at the discretion of the OBF commission (COBF), have other actions called Parallel Activities, which will be regulated in a specific Call for Proposals.
-2.6 Registrations for the 1st phase must be made directly with the accredited teacher(s)
-of the educational institution.
-2.7 The student may only participate in the following phases, the 2nd and 3rd phases, if they are qualified in the previous phase.
+2. Of the inscriptions
+2.1 Students from educational institutions that have at least one accredited teacher may participate in the Brazilian Physics Olympiad. 2.2 To become accredited, the teacher must complete the online registration form in accordance with the OBF calendar approved and published on the digital dissemination page of the OBF for each year. 2.3 Students who are regularly enrolled in the 8th and 9th grades of elementary education and in the 1st, 2nd, and 3rd years of secondary education, as well as students in the 4th year of technical education who have not begun a higher education program, may participate. 2.4 The student must register for the grade they are currently attending; otherwise, the educational institution may be disqualified. If required, proof of educational status shall be the responsibility of the educational institution and the accredited teacher. 2.5 The Brazilian Physics Olympiad will be divided into three phases. 2.5.1 – In addition to the three phases, each edition of the OBF may, at the discretion of the OBF Committee (COBF), include other activities called Parallel Activities, which will be governed by a specific notice. 2.6 Registrations for the 1st Phase must be made directly with the accredited teacher(s) at the educational institution. 2.7 A student may only participate in the subsequent phases, the 2nd and 3rd phases, if they qualify in the previous phase.
+
+**Topic:** [[Astrophysics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/15qWbtATQq4YxlVEOt4hosJqbxvWQdUrj/view)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2017 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OBF 2017 — Quesito 3" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -189,44 +181,8 @@ digital da OBF de cada ano.
 
 <div class="qlang-split" data-lang="it"></div>
 
-3. Le prove della prima fase
-3.1 La prova di fase 1 sarà effettuata il giorno indicato nel calendario dell'OBF, approvato e pubblicato
-sulla pagina di diffusione digitale dell'OFB di ogni anno.
-3.1.1 - L'applicazione della prova di fase 1 è responsabilità del docente accreditato e sarà applicata
-nelle stanze dell'istituto di istruzione in uno dei seguenti periodi: mattina (7 a 12h), pomeriggio
-(a 13 alle 18h) sera (a 18:30 alle 23h).
-3.1.2 - Dopo l'applicazione della prova gli insegnanti devono raccogliere tutto il materiale (libro di insegnamento)
-le domande e le foglie di risposte) e tenere il materiale con voi fino a un giorno dopo la divulgazione del foglio
-(vedi calendario nella pagina di diffusione digitale dell'OFB). Gli studenti partecipanti devono
-essere istruiti dai docenti che non sono autorizzati a trasmettere/pubblicare commenti su
-il contenuto della prova (attraverso qualsiasi mezzo di comunicazione, social network o simile) durante la prova
-il giorno di applicazione della prova. La violazione di questo punto implicerà la sclassificazione dello studente.
-3.2 I file pdf delle prove per la prima fase saranno disponibili online per gli insegnanti
-I corsi di formazione sono stati accreditati da OBF Coordination (tra l'area di accesso)
-- il prof. La copia delle prove in quantità sufficiente per l'applicazione sarà di:
-responsabilità dell'istituzione educativa partecipante.
-3.3 La prova di fase 1 sarà a:
-Livello I - Livello fondamentale (studenti dell'ottavo e del nono anno di istruzione elementare)
-Livello II - Livello medio (studenti della prima e della seconda serie di istruzione secondaria)
-Livello III - Livello medio (studenti della terza elementare e della quarta elementare)
-3.3.1 Le prove di livello I contengono 20 (vinte) domande oggettive che devono essere risposte in base a
-con le istruzioni specifiche nel quaderno di domande.
-3.3.2 Gli esami di livello II avranno 25 (vinticinque) domande di carattere obiettivo di cui gli studenti devono rispondere.
-rispondere a 20 (vinte) domande secondo le specifiche istruzioni del quaderno di domande.
-3.3.3 Le prove di livello III avranno 20 (vinti) domande oggettive a cui rispondere in base alle seguenti modalità:
-con le istruzioni specifiche nel quaderno di domande.
-3.4 Le prove devono essere corrette dagli insegnanti dell'istituto di istruzione, in base alle seguenti disposizioni:
-L'obiettivo è quello di garantire che le persone che lavorano in questo settore abbiano un'opportunità di lavorare con i loro genitori.
-gli studenti.
-3.5 La prima fase sarà pubblicata alla data indicata nel calendario dell'OFF, approvata e
-pubblicato sulla pagina di diffusione digitale dell'OBF di ogni anno.
-3.6 I risultati delle prove della prima fase devono essere pubblicati nella banca dati dell'OFF per i
-docenti accreditati alla data indicata nel calendario dell'OFB, approvato e pubblicato su:
-di divulgazione digitale dell'OFB ogni anno, e secondo le linee guida date agli stabilimenti di
-l'istruzione nell'atto di accreditamento dei docenti.
-3.7 La COBF pubblicherà il numero minimo di voti necessari per il candidato a qualificarsi per il
-fase 2 fino alla data indicata nel calendario dell'OFF, approvata e pubblicata sulla pagina di divulgazione
-la digitalizzazione dell'O.B.F. di ogni anno.
+3. Prove della 1ª fase
+3.1 La prova della 1st Fase sarà svolta nel giorno stabilito nel calendario dell'OBF, approvato e pubblicato sulla pagina di divulgazione digitale dell'OBF di ciascun anno. 3.1.1 - La somministrazione della prova della 1st Fase è di responsabilità dell'insegnante accreditato e avverrà all'interno dei locali dell'istituto scolastico in uno dei seguenti periodi: mattina (dalle 7 alle 12), pomeriggio (dalle 13 alle 18), sera (dalle 18:30 alle 23). 3.1.2 - Dopo la somministrazione della prova, gli insegnanti dovranno raccogliere tutto il materiale (quaderno delle domande e fogli delle risposte) e conservarlo con sé fino a un giorno dopo la pubblicazione del modello di risposta ufficiale (vedere il calendario sulla pagina di divulgazione digitale dell'OBF). Gli studenti partecipanti devono essere istruiti dagli insegnanti sul fatto che non è consentita la trasmissione o la pubblicazione di commenti sul contenuto della prova (tramite qualsiasi mezzo di comunicazione, social network o simili) nel giorno della somministrazione della prova. La violazione di questo punto comporterà l'esclusione dello studente dalla competizione. 3.2 I file, in formato PDF, delle prove per la 1st Fase saranno resi disponibili online agli insegnanti accreditati degli istituti scolastici dalla Coordinazione dell'OBF (tramite l'area di accesso riservato per gli insegnanti). La copia delle prove in quantità sufficiente per la somministrazione sarà di responsabilità dell'istituto scolastico partecipante. 3.3 Le prove della 1st Fase saranno nei seguenti livelli: Livello I - Scuola primaria e secondaria di primo grado (studenti dell'8° e del 9° anno della Scuola primaria e secondaria di primo grado); Livello II - Scuola secondaria di secondo grado (studenti del 1° e del 2° anno della Scuola secondaria di secondo grado); Livello III - Scuola secondaria di secondo grado (studenti del 3° anno della Scuola secondaria di secondo grado e del 4° anno della Scuola tecnica). 3.3.1 Le prove del Livello I conterranno 20 (venti) domande a scelta multipla che dovranno essere risposte secondo le istruzioni specifiche riportate nel quaderno delle domande. 3.3.2 Le prove del Livello II conterranno 25 (venticinque) domande a scelta multipla, delle quali gli studenti dovranno rispondere a 20 (venti) domande secondo le istruzioni specifiche riportate nel quaderno delle domande. 3.3.3 Le prove del Livello III conterranno 20 (venti) domande a scelta multipla che dovranno essere risposte secondo le istruzioni specifiche riportate nel quaderno delle domande. 3.4 Le prove dovranno essere corrette dagli insegnanti dell'istituto scolastico, secondo le indicazioni e il modello di risposta forniti dalla Commissione dell'OBF (COBF), e i risultati dovranno essere comunicati agli studenti. 3.5 Il modello di risposta della 1st Fase sarà pubblicato nella data stabilita nel calendario dell'OBF, approvato e pubblicato sulla pagina di divulgazione digitale dell'OBF di ciascun anno. 3.6 I risultati delle prove della 1st Fase dovranno essere inseriti nel database dell'OBF dai docenti accreditati, nella data stabilita nel calendario dell'OBF, approvato e pubblicato sulla pagina di divulgazione digitale dell'OBF di ciascun anno, e secondo le indicazioni fornite agli istituti scolastici al momento dell'accreditamento dei docenti. 3.7 La COBF renderà noto il numero minimo di risposte corrette necessario affinché lo studente venga ammesso alla 2nd Fase entro la data stabilita nel calendario dell'OBF, approvato e pubblicato sulla pagina di divulgazione digitale dell'OBF di ciascun anno.
 
 **Topic:** [[Modern-Quantum Physics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -236,23 +192,14 @@ la digitalizzazione dell'O.B.F. di ogni anno.
 
 <div class="qlang-split" data-lang="en"></div>
 
-3. About the first phase exams
-3.1 The first phase exam will be held on the date determined in the OBF calendar, approved and published on the OBF digital dissemination page for each year.
-3.1.1 - The administration of the first phase exam is the responsibility of the accredited teacher and will be administered on the premises of the educational institution in one of the following periods: morning (7 to 12 h), afternoon (13 to 18 h), evening (18:30 to 23 h).
-3.1.2 - After administering the exam, teachers must collect all the material (question booklet and answer sheets) and keep the material with them until one day after the publication of the official answer key (see calendar on the OBF digital dissemination page). Participating students must be instructed by the teachers that it is not permitted to transmit/publish comments about the content of the exam (through any means of communication, social networks or similar) during the day the exam is administered. Violation of this item will result in the student's disqualification.
-3.2 Files, in pdf format, of the first phase exams will be made available online to the accredited teachers of the educational institutions by the OBF Coordination (through the teacher's restricted access area). Copying the exams in sufficient quantity for administration will be the responsibility of the participating educational institution.
-3.3 The first phase exams will be at the following levels:
-Level I - Elementary Level (students in the 8th and 9th year of Elementary School)
-Level II - Intermediate Level (students in the 1st and 2nd years of High School)
-Level III - Intermediate Level (students in the 3rd year of High School and 4th year of Technical Education)
-3.3.1 The Level I exams will have 20 (twenty) multiple-choice questions that must be answered according to the specific instructions in the question booklet.
-3.3.2 The Level II exams will have 25 (twenty-five) multiple-choice questions, of which students must answer 20 (twenty) questions according to the specific instructions in the question booklet.
-3.3.3 The Level III exams will have 20 (twenty) multiple-choice questions that must be answered according to the specific instructions in the question booklet.
-3.4 The exams must be graded by the teachers of the educational institution, according to the guidance and answer key provided by the OBF Commission (COBF), and their results must be disclosed to the students.
-3.5 The answer key for the 1st phase will be disclosed on the date determined in the OBF calendar, approved and published on the OBF digital disclosure page for each year.
-3.6 The results of the 1st phase exams must be entered into the OBF database by the accredited teachers on the date determined in the OBF calendar, approved and published on the OBF digital disclosure page for each year, and according to the guidance given to the educational institutions at the time of the teachers' accreditation.
-3.7 The COBF will disclose the minimum number of correct answers required for the student to be qualified for
-2nd phase until the date determined in the OBF calendar, approved and published on the OBF digital dissemination page for each year.
+3. From the 1st Phase Exams
+3.1 The 1st Phase exam will be held on the date set in the OBF calendar, which is approved and published on the digital dissemination page of the OBF for each year. 3.1.1 - Administering the 1st Phase exam is the responsibility of the accredited teacher, and the exam will be administered on the premises of the educational institution during one of the following periods: morning (7 a.m. to 12 p.m.), afternoon (1 p.m. to 6 p.m.), evening (6:30 p.m. to 11 p.m.). 3.1.2 - After the exam is administered, teachers must collect all materials (the question booklet and answer sheets) and keep the materials with them until one day after the official answer key is released (see the calendar on the OBF digital dissemination page). The participating students must be instructed by the teachers that, on the day the exam is administered, it is not permitted to transmit or publish comments about the exam content (through any means of communication, social networks, or similar channels). Violation of this item will result in the student's disqualification. 3.2 PDF files of the 1st Phase exams will be made available online to accredited teachers at the educational institutions by the OBF Coordination (through the teacher's restricted-access area). The educational institution participating in the exam will be responsible for producing enough copies of the exams for administration. 3.3 The 1st Phase exams will be offered at the following levels: Level I - Elementary Education Level (students in the 8th and 9th grades of Elementary Education); Level II - Secondary Education Level (students in the 1st and 2nd years of Secondary Education); Level III - Secondary Education Level (students in the 3rd year of Secondary Education and the 4th year of Technical Education). 3.3.1 The Level I exams will consist of 20 (twenty) objective questions, which must be answered in accordance with the specific instructions in the question booklet. 3.3.2 The Level II exams will consist of 25 (twenty-five) objective questions, of which students must answer 20 (twenty) questions in accordance with the specific instructions in the question booklet. 3.3.3 The Level III exams will consist of 20 (twenty) objective questions, which must be answered in accordance with the specific instructions in the question booklet. 3.4 The exams must be graded by the teachers at the educational institution, in accordance with the guidance and answer key provided by the OBF Commission (COBF), and the results must be communicated to the students. 3.5 The answer key for the 1st Phase will be released on the date set in the OBF calendar, which is approved and published on the digital dissemination page of the OBF for each year. 3.6 The results of the 1st Phase tests shall be entered into the OBF database by accredited teachers on the date specified in the OBF calendar, which is approved and published on the OBF digital dissemination page for each year, and in accordance with the guidance given to educational institutions at the time of the teachers' accreditation. 3.7 The COBF shall announce the minimum number of correct answers required for a student to qualify for the 2nd Phase by the date specified in the OBF calendar, which is approved and published on the OBF digital dissemination page for each year.
+
+**Topic:** [[Modern-Quantum Physics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/15qWbtATQq4YxlVEOt4hosJqbxvWQdUrj/view)
 
 
 
@@ -316,50 +263,8 @@ da realização das provas.
 
 <div class="qlang-split" data-lang="it"></div>
 
-4. Le prove delle fasi 2 e 3
-4.1 L'istituto di istruzione che partecipa alla fase 1 avrà automaticamente iscritti alla fase 2
-La fase di apprendimento è quella di tutti gli studenti che raggiungono il numero minimo di voti fissato dalla Commissione.
-- L'O.B.F. Le prove della seconda fase saranno applicate un sabato, dalle 13 alle 17 (ora locale), ai sottoordinatori statali definiti da ciascuna commissione statale alla data determinata nel calendario della
-OBF, approvato e pubblicato sulla pagina di diffusione digitale dell'OBF di ogni anno.
-4.2 La prova della seconda fase sarà ai seguenti livelli:
-Livello I - Livello fondamentale (studenti dell'ottavo e del nono anno di istruzione elementare)
-Livello II - Livello medio (studenti della prima e della seconda serie di istruzione secondaria)
-Livello III - Livello medio (studenti della terza elementare e della quarta elementare)
-4.2.1 Le prove di livello I avranno 8 (otto) domande di tesi che dovranno essere risposte in base alle seguenti domande:
-con le istruzioni specifiche del quaderno di domande.
-4.2.2 Gli esami di livello II avranno 12 (dodici) domande di disertazione di cui gli studenti devono
-rispondere a 08 (otto) domande secondo le specifiche istruzioni del quaderno di domande.
-4.2.3 Le prove di livello III avranno 8 (otto) domande di tesi a cui rispondere
-In base alle istruzioni specifiche del quaderno di questioni.
-4.3 L'istituto di istruzione che partecipa alla fase 2 avrà automaticamente iscritti alla fase 3
-La fase di apprendimento è quella di tutti gli studenti che raggiungono il numero minimo di voti fissato dalla Commissione.
-OBF, garantendo a ogni stato il minimo numero di studenti per serie. La prova della terza fase
-sarà effettuata la data indicata nel calendario dell'OFF, approvata e pubblicata sulla pagina
-la pubblicazione digitale dell'OFB ogni anno, in loco da pubblicare dal coordinatore statale.
-4.4 Le prove della terza fase saranno a:
-Livello I - Livello fondamentale (studenti dell'ottavo e del nono anno di istruzione elementare)
-Livello II - Livello medio (studenti della prima e della seconda serie di istruzione secondaria)
-Livello III - Livello medio (studenti della terza elementare e della quarta elementare)
-4.4.1 L'esame per gli studenti della scuola elementare (classe 9) e della scuola secondaria (seconda e seconda serie)
-sarà composta da una parte sperimentale e da una parte teorica. La prova per gli studenti del
-La scuola elementare (otto) e la scuola secondaria (terzo e quarto) saranno composte da una sola prova.
-La formazione professionale è un'attività di formazione professionale. La prova sperimentale sarà del 40% del punteggio finale. La prova teorica del livello
-I livelli I e III avranno 8 (otto) domande di tesi che dovranno essere risposte in base alle seguenti:
-le istruzioni specifiche nel quaderno di questioni. Il test teorico di livello II avrà 12 (dodici) domande
-Dissertativi di cui gli studenti dovranno rispondere a 08 (otto) domande secondo le istruzioni
-- il programma di ricerca e di ricerca.
-4.5 Per le prove, solo la matita, la gomma, la penna e la calce sono autorizzati.
-regola.
-4.6 Non sarà consentito l'uso di calcolatori, tranne che per la parte sperimentale.
-4.7 Lo studente che si ritarderà non potrà prendere l'esame.
-4.8 Lo studente non può uscire dal campo di prova prima di un'ora prima del suo inizio.
-4.9 Durante le prove, lo studente deve portare un documento d'identità con foto recenti e
-Il documento è stato rilasciato da un organo ufficiale (Secretaria dell'Educazione, Segretezza Pubblica, Forze Armate, UNE,
-Un'esame di qualità (Umes o Ministero del Lavoro) senza il quale lo studente non può superare l'esame.
-4.10 Se ci sono studenti che hanno bisogno di sostenere le prove di fase 2 e/o 3 in un altro Stato
-In caso di difficoltà di formazione, il docente responsabile deve contattare il coordinatore della sua scuola di studio e il
-Il trasferimento del luogo della prova deve essere effettuato tra le coordinate statali coinvolte prima
-di esecuzione delle prove.
+4. Dalle prove delle 2a e 3a fasi
+4.1 L'istituzione scolastica che parteciperà alla 1st Fase avrà automaticamente iscritti alla 2nd Fase tutti gli studenti che raggiungeranno il numero minimo di risposte corrette stabilito dalla Commissione dell'OBF. Le prove della 2nd Fase si svolgeranno di sabato, dalle 13:00 alle 17:00 (orario locale), presso le sottocoordinazioni statali definite da ciascuna commissione statale nella data stabilita nel calendario dell'OBF, approvato e pubblicato sulla pagina di divulgazione digitale dell'OBF di ciascun anno. 4.2 Le prove della 2nd Fase si svolgeranno nei seguenti livelli: Livello I - Scuola primaria e secondaria di primo grado (studenti dell'8° e del 9° anno della Scuola primaria e secondaria di primo grado); Livello II - Scuola secondaria di secondo grado (studenti del 1° e del 2° anno della Scuola secondaria di secondo grado); Livello III - Scuola secondaria di secondo grado (studenti del 3° anno della Scuola secondaria di secondo grado e del 4° anno della Formazione tecnica). 4.2.1 Le prove del Livello I conterranno 8 (otto) quesiti a risposta aperta che dovranno essere risposti secondo le istruzioni specifiche presenti nel quaderno dei quesiti. 4.2.2 Le prove del Livello II conterranno 12 (dodici) quesiti a risposta aperta, dei quali gli studenti dovranno rispondere a 08 (otto) quesiti secondo le istruzioni specifiche presenti nel quaderno dei quesiti. 4.2.3 Le prove del Livello III conterranno 8 (otto) quesiti a risposta aperta che dovranno essere risposti secondo le istruzioni specifiche presenti nel quaderno dei quesiti. 4.3 L'istituzione scolastica che parteciperà alla 2nd Fase avrà automaticamente iscritti alla 3rd Fase tutti gli studenti che raggiungeranno il numero minimo di risposte corrette stabilito dalla Commissione dell'OBF, garantendo a ciascuno Stato il numero minimo di uno studente per anno scolastico. La prova della 3rd Fase si svolgerà nella data stabilita nel calendario dell'OBF, approvato e pubblicato sulla pagina di divulgazione digitale dell'OBF di ciascun anno, in un luogo che sarà comunicato dalla Coordinazione statale. 4.4 Le prove della 3rd Fase si svolgeranno nei seguenti livelli: Livello I - Scuola primaria e secondaria di primo grado (studenti dell'8° e del 9° anno della Scuola primaria e secondaria di primo grado); Livello II - Scuola secondaria di secondo grado (studenti del 1° e del 2° anno della Scuola secondaria di secondo grado); Livello III - Scuola secondaria di secondo grado (studenti del 3° anno della Scuola secondaria di secondo grado e del 4° anno della Formazione tecnica). 4.4.1 La prova per gli studenti della Scuola primaria e secondaria di primo grado (9° anno) e della Scuola secondaria di secondo grado (1° e 2° anno) sarà composta da una parte sperimentale e da una parte teorica. La prova per gli studenti della Scuola primaria e secondaria di primo grado (8° anno) e della Scuola secondaria di secondo grado (3° e 4° anno) sarà costituita da un'unica prova teorica (Livello I e III). La prova sperimentale varrà il 40% del voto finale. La prova teorica del 1st Level e del 3rd Level avrà 8 (otto) domande a risposta aperta, che dovranno essere risposte secondo le istruzioni specifiche presenti nel quaderno delle domande. La prova teorica del 2nd Level avrà 12 (dodici) domande a risposta aperta, delle quali gli studenti dovranno rispondere a 08 (otto) domande secondo le istruzioni specifiche presenti nel quaderno delle domande. 4.5 Durante lo svolgimento delle prove sarà consentito l'uso esclusivo di matita o portamine, gomma, penna e righello. 4.6 Fatta eccezione per la parte sperimentale, non sarà consentito l'uso della calcolatrice. 4.7 Lo studente in ritardo non potrà sostenere la prova. 4.8 Lo studente non potrà allontanarsi dalla sede d'esame prima che sia trascorsa un'ora dall'inizio della prova. 4.9 Nei giorni delle prove, lo studente dovrà portare un documento d'identità con foto recente rilasciato da un ente ufficiale (Segretariato dell'Istruzione, Sicurezza Pubblica, Forze Armate, UNE, UMES o Ministero del Lavoro); senza tale documento, lo studente non potrà sostenere la prova. 4.10 Qualora vi siano studenti che abbiano necessità di sostenere le prove della 2a e/o 3a fase in uno Stato diverso da quello in cui si sono iscritti, il docente responsabile dovrà contattare il coordinatore del proprio Stato e il trasferimento della sede d'esame dovrà essere concordato tra i coordinamenti statali coinvolti prima dello svolgimento delle prove.
 
 **Topic:** [[Mathematics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -369,31 +274,14 @@ di esecuzione delle prove.
 
 <div class="qlang-split" data-lang="en"></div>
 
-4. About the exams of the 2nd and 3rd phases
-4.1 The educational institution that participates in the 1st phase will automatically have enrolled for the 2nd phase all students who reach the minimum number of correct answers stipulated by the OBF Commission. The 2nd phase exams will be administered on a Saturday, from 1:00 p.m. to 5:00 p.m. (local time), at the state sub-coordinations defined by each state commission on the date determined in the OBF calendar, approved and published on the OBF digital dissemination page each year.
-4.2 The 2nd phase exams will be at the following levels:
-Level I - Elementary Level (students in the 8th and 9th grades of Elementary School)
-Level II - High School Level (students in the 1st and 2nd years of High School)
-Level III - Intermediate Level (students in the 3rd year of High School and 4th year of Technical Education)
-4.2.1 The Level I exams will have 8 (eight) essay questions that must be answered according to the specific instructions in the question booklet.
-4.2.2 The Level II exams will have 12 (twelve) essay questions, of which students must answer 08 (eight) questions according to the specific instructions in the question booklet.
- 4.2.3 The Level III exams will have 8 (eight) essay questions that must be answered according to the specific instructions in the question booklet.
-4.3 The educational institution that participates in the 2nd phase will automatically have enrolled for the 3rd phase all students who achieve the minimum number of correct answers stipulated by the OBF Commission, guaranteeing each state the minimum number of one student per grade. The 3rd phase exam will be held on the date determined in the OBF calendar, approved and published on the OBF's digital dissemination page each year, at a location to be announced by the State Coordination.
-4.4 The 3rd phase exams will be at the following levels:
-Level I - Elementary Level (students in the 8th and 9th grades of Elementary School)
-Level II - High School Level (students in the 1st and 2nd years of High School)
-Level III - Intermediate Level (students in the 3rd year of High School and 4th year of Technical Education)
- 4.4.1 The exam for students of Elementary School (9th grade) and High School (1st and 2nd years)
-will consist of an experimental part and a theoretical part. The exam for students of
-Elementary School (8th grade) and High School (3rd and 4th years) will consist of a single theoretical exam (Level I and III). The experimental exam will be worth 40% of the final grade. The theoretical exam of Level
-I and Level III will have 8 (eight) essay questions that must be answered according to the specific instructions in the question booklet. The theoretical exam for Level II will have 12 (twelve) essay questions, of which students must answer 08 (eight) questions according to the specific instructions in the question booklet.
-4.5 When taking the exams, only the use of a pencil or mechanical pencil, eraser, pen and ruler will be allowed.
-4.6 Except for the experimental part, the use of a calculator will not be allowed.
-4.7 Students who arrive late will not be able to take the exam.
-4.8 Students may not leave the exam room before one hour has elapsed from its start.
-4.9 On the exam days, the student must carry a photo identification document, recently issued by an official body (Department of Education, Public Security, Armed Forces, UNE,
-UMES or Ministry of Labor), without which the student will not be able to take the exam.
-4.10 If there are students who need to take the exams of the 2nd and/or 3rd phase in a state different from the one in which they registered, the responsible teacher must contact the coordinator of their state and the transfer of the exam location must be arranged between the state coordinations involved before the exams take place.
+4. From the exams of the 2nd and 3rd phases
+4.1 The educational institution that participates in Phase 1 will automatically register for Phase 2 all students who achieve the minimum number of correct answers stipulated by the OBF Committee. The Phase 2 exams will be administered on a Saturday from 1 p.m. to 5 p.m. (local time) at the state sub-coordinations designated by each state committee on the date set in the OBF calendar, which is approved and published on the digital dissemination page of the OBF for each year. 4.2 The Phase 2 exams will be at the following levels: Level I – Elementary Level (students in the 8th and 9th grades of Elementary Education); Level II – Secondary Level (students in the 1st and 2nd years of Secondary Education); Level III – Secondary Level (students in the 3rd year of Secondary Education and the 4th year of Technical Education). 4.2.1 The Level I exams will consist of 8 (eight) essay questions that must be answered in accordance with the specific instructions in the question booklet. 4.2.2 The Level II exams will consist of 12 (twelve) essay questions, of which students must answer 08 (eight) questions in accordance with the specific instructions in the question booklet. 4.2.3 The Level III exams will consist of 8 (eight) essay questions that must be answered in accordance with the specific instructions in the question booklet. 4.3 The educational institution that participates in Phase 2 will automatically register for Phase 3 all students who achieve the minimum number of correct answers stipulated by the OBF Committee, with each state guaranteed a minimum of one student per grade. The Phase 3 exam will be held on the date set in the OBF calendar, which is approved and published on the digital dissemination page of the OBF for each year, at a location to be announced by the State Coordination. 4.4 The Phase 3 exams will be at the following levels: Level I – Elementary Level (students in the 8th and 9th grades of Elementary Education); Level II – Secondary Level (students in the 1st and 2nd years of Secondary Education); Level III – Secondary Level (students in the 3rd year of Secondary Education and the 4th year of Technical Education). 4.4.1 The exam for students in Elementary Education (9th grade) and Secondary Education (1st and 2nd years) will consist of an experimental part and a theoretical part. The exam for students in Elementary Education (8th grade) and Secondary Education (3rd and 4th years) will consist of a single theoretical exam (Levels I and III). The experimental exam will account for 40% of the final grade. The theoretical exam for Level I and Level III will have 8 (eight) essay questions, which must be answered in accordance with the specific instructions in the question booklet. The theoretical exam for Level II will have 12 (twelve) essay questions, of which students must answer 8 (eight) questions in accordance with the specific instructions in the question booklet. 4.5 During the exams, only pencils or mechanical pencils, erasers, pens, and rulers may be used. 4.6 Except for the experimental part, the use of a calculator will not be permitted. 4.7 A student who is late will not be allowed to take the exam. 4.8 A student may not leave the exam venue before one hour has elapsed since the exam began. 4.9 On exam days, the student must carry an official identification document with a recent photograph, issued by an official body (the Department of Education, Public Security, the Armed Forces, UNE, UMES, or the Ministry of Labor); without such document, the student will not be allowed to take the exam. 4.10 If there are students who need to take the exams for Phase 2 and/or Phase 3 in a state other than the one in which they registered, the responsible teacher must contact the coordinator in their state, and the transfer of the exam venue must be agreed upon between the state coordinators involved before the exams are held.
+
+**Topic:** [[Mathematics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** -
+**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/15qWbtATQq4YxlVEOt4hosJqbxvWQdUrj/view)
 
 
 
@@ -421,14 +309,8 @@ Olimpíadas Internacionais.
 
 <div class="qlang-split" data-lang="it"></div>
 
-5. I risultati
-5.1 I risultati di tutte le fasi saranno pubblicati sul sito ufficiale dell'OFF
-(http://www.obf.org.br).
-5.2 Le coordinate statali saranno responsabili della correzione delle prove della seconda fase.
-5.3 La correzione delle prove della terza fase incombe a una banca di esame nominata dalla COBF.
-5.4 Le prove saranno archiviate entro tre mesi dalla data della prova e non saranno accettate
-le richieste di revisione delle prove in nessuna delle fasi, incluse le prove selezionate per le
-Le Olimpiadi Internazionali.
+5. Due risultati
+5.1 I risultati di tutte le fasi saranno pubblicati sulla pagina ufficiale dell'OBF (http://www.obf.org.br). 5.2 Le Coordinazioni Statali saranno responsabili della correzione delle prove della 2a fase. 5.3 La correzione delle prove della 3a fase sarà affidata a una commissione d'esame nominata dalla COBF. 5.4 Le prove saranno archiviate per un periodo di tre mesi a partire dalla data della prova, e non saranno accettate richieste di revisione delle prove in nessuna delle fasi, comprese le prove selettive per le Olimpiadi Internazionali.
 
 **Topic:** [[Mathematics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -438,16 +320,18 @@ Le Olimpiadi Internazionali.
 
 <div class="qlang-split" data-lang="en"></div>
 
-5. Of the results
-5.1 The results of all phases will be published on the official OBF page (http://www.obf.org.br).
-5.2 The State Coordinations will be responsible for grading the exams of the 2nd phase.
-5.3 An examining board appointed by COBF will be responsible for grading the exams of the 3rd phase.
-5.4 The exams will be kept on file for a period of three months counting from the exam date, and requests for exam review will not be accepted in any of the stages, including the selective exams for the
-International Olympiads.
+5. Two results
+5.1 The results of all phases will be published on the official OBF website (http://www.obf.org.br). 5.2 The State Coordinations will be responsible for grading the exams of the 2nd Phase. 5.3 Grading the exams of the 3rd Phase will be the responsibility of an examination board appointed by the COBF. 5.4 The exams will be archived for a period of three months from the date of the exam, and no requests for exam review will be accepted at any stage, including the selection exams for the International Olympiads.
+
+**Topic:** [[Mathematics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** -
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/15qWbtATQq4YxlVEOt4hosJqbxvWQdUrj/view)
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2017 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="OBF 2017 — Quesito 6" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Fisica Moderna,topic/geometric-optics,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
@@ -566,102 +450,22 @@ aplicação da pr
 
 <div class="qlang-split" data-lang="it"></div>
 
-6. Dalle Olimpiadi Internazionali di Fisica (OIF)
-6.1 I 40 studenti della 1ª classe con il miglior rendimento nella 3ª fase della OBF di un determinato anno e che rispettino il limite di età richiesto dal Comitato della International Physics Olympiad (IPhO) e della Olimpiada Iberoamericana de Física (OIbF), saranno invitati a partecipare al processo di preparazione per le Olimpiadi Internazionali di Fisica (OIF) nell'anno successivo a quello dello svolgimento di questa OBF.
-6.2 I 20 migliori studenti del 9º anno dell'Insegnamento Fondamentale con il miglior rendimento nella 3ª fase della OBF di un determinato anno, saranno invitati a partecipare al processo di preparazione per le
-Olimpiadi Internazionali di Fisica (OIF), insieme ai 40 migliori studenti della 1a classe come indicato nel criterio del punto (6.1). L'ingresso nella squadra di preparazione per le OIF non garantisce automaticamente il posto nel gruppo di studenti che faranno la selezione per le OIF.
-6.3 I 10 migliori studenti della 1a classe della Scuola Superiore che parteciperanno alla OBFEP (Olimpiade Brasiliana di Fisica delle Scuole Pubbliche) e che non saranno classificati nella OBF secondo il criterio del punto 6.1 saranno invitati a partecipare al processo nell'anno successivo a quello dello svolgimento di questa OBFEP, di preparazione per le Olimpiadi Internazionali di Fisica (OIF).
-6.4 Durante il processo, gli studenti potranno partecipare ad attività differenziate (lezioni sperimentali, risoluzione di problemi, conferenze, visite a laboratori di ricerca nelle università dei loro stati). Le attività saranno organizzate dai coordinamenti statali.
-6.5 La selezione finale degli studenti che parteciperanno alle OIF sarà effettuata mediante esami basati sui programmi di queste olimpiadi dopo l'anno di preparazione per le OIF.
-6.6 Saranno presi in considerazione per la selezione: (i) il voto della 3a Fase della OBF dell'anno di preparazione per le OIF; (ii) il voto di una prova da somministrare in agosto/settembre dell'anno di preparazione per le
-OIF; (iii) nota di una prova da somministrare a dicembre/gennaio dell'anno di preparazione per le OIF, tutte di uguale peso. I programmi delle prove dei sottopunti (ii) e (iii) saranno gli stessi della IPhO. I dodici migliori studenti selezionati al 1° anno secondo i criteri dei punti (6.1) e (6.3), al termine di questa fase continueranno nel processo di selezione. I tre migliori studenti selezionati al 9° anno, secondo il criterio del punto (6.2), al termine di questa fase continueranno nel processo di selezione. Le date e la procedura saranno divulgate ai selezionati sulla pagina di divulgazione digitale della OBF dell'anno successivo. Gli studenti selezionati secondo il criterio dei punti (6.1), (6.2) e (6.3) dovranno iscriversi alla OBF dell'anno successivo.
-6.7 Per determinazione del Comitato dell'Olimpiade Internazionale di Fisica (IPhO), ogni paese potrà iscrivere fino a cinque (05) studenti regolarmente iscritti alla Scuola Secondaria Superiore e con età massima di 20 anni compiuti entro il 30 giugno dell'anno di svolgimento dell'IPhO.
-6.8 Su determinazione del Comitato dell'Olimpiade Iberoamericana di Fisica (OIbF), ogni paese potrà iscrivere fino a quattro (04) studenti regolarmente iscritti alla Scuola Secondaria Superiore e che non abbiano compiuto diciotto (18) anni di età entro il 31 dicembre dell'anno precedente a quello di svolgimento della OIbF, e che non abbiano nemmeno partecipato all'Olimpiade Internazionale di Fisica - IPhO.
-6.9 I dieci migliori studenti classificati della 2ª classe nell'ultima fase della OBF, escludendo i partecipanti alla preparazione per le OIF contemplati nei criteri dei punti (6,1) (6.2) (6.3), saranno invitati a sostenere una prova che sarà somministrata a dicembre/gennaio dell'anno di preparazione per le
-OIF equivalente a quello del sottopunto (iii) del punto (6.6), denominate come prove di ripescaggio. I due migliori studenti, secondo i criteri stabiliti nel punto (6.6) del Regolamento della OBF, continueranno il processo di selezione per le OIF di quell'anno
-6.10 Studenti non contemplati dai criteri dei punti (6.1), (6.2), (6.3), (6.9) e che presenteranno un punteggio eccezionale in qualche parte delle prove della OBF o OBFEP potranno essere invitati a partecipare alle prove di ripescaggio dell'anno successivo, e se otterranno una qualificazione superiore o uguale a quella definita nel punto (6.9) potranno essere invitati a partecipare al processo di selezione per le OIF dello stesso anno.
-Allegati - Informazioni, richieste, procedure e opzioni
-L'Olimpiade Brasiliana di Fisica è strutturata nel modo seguente:
-- Coordinamento Nazionale (COBF);
-- Comitato Nazionale;
-- Comitato Internazionale;
-- Coordinamenti Statali;
-- Sotto-Coordinamenti Statali;
-- Istituti di Istruzione registrati.
-A: ELABORAZIONE DELLE PROVE E RESPONSABILITÀ DELLA COMMISSIONE DELLE PROVE
-Ogni anno sarà nominato dalla COBF un coordinatore o un Comitato della Commissione delle Prove che comporrà la citata commissione e coordinerà i suoi lavori.
-La Commissione delle Prove sarà responsabile di:
-A1 - Elaborare le domande, i problemi e le loro rispettive soluzioni;
-A2 - Sottoporre il lavoro a consulenti invitati per la verifica della stesura e dell'adeguatezza;
-A3 - Elaborare i criteri di correzione per le prove della seconda e terza fase;
-A4 - Correggere le prove della terza fase;
-A5 - Elaborare un rapporto contenente gli aspetti positivi e negativi rilevati durante la correzione, dati e statistiche, che permettano a ciascun Coordinatore, Statale e/o Regionale, di operare per il miglioramento dell'insegnamento degli istituti di insegnamento del proprio stato o regione;
-A6 - Nella terza fase decidere insieme alla COBF i criteri finali di premiazione.
-B: REGISTRAZIONE
-Qualsiasi istituto di istruzione, di qualsiasi regione del paese, potrà registrarsi per partecipare all'Olimpiade Brasiliana di Fisica (OBF). Per questo è necessario compilare il modulo di iscrizione sulla pagina della OBF: http://www.obf.org.br.
-B1 – Per l'iscrizione dell'istituto di istruzione è necessario il suo codice presso l'INEP;
-B2 – Avere almeno un professore registrato responsabile della ricezione di tutta la corrispondenza della OBF effettuata esclusivamente per posta elettronica.
-C: LA CONTROPARTITA DEGLI ISTITUTI DI ISTRUZIONE
-La Commissione dell'Olimpiade Brasiliana di Fisica (COBF) chiede agli istituti di insegnamento una collaborazione per rendere fattibile lo svolgimento della OBF a livello nazionale nei seguenti aspetti:
-C1 - Nominare almeno un docente come Professore Accreditato della OBF presso l'istituto di insegnamento;
-C2 - Includere nel calendario dell'istituto di insegnamento le date della OBF affinché non vi siano conflitti con le attività normali;
-C3 - Stimolare lo svolgimento della prova della 1a fase, come attività interna dell'istituto di insegnamento;
-C4 - Riprodurre le prove della 1a fase per gli studenti partecipanti;
-C5 - Promuovere la divulgazione delle attività dell'OBF e organizzare l'infrastruttura per lo svolgimento delle prove;
-C6 - Coinvolgere i docenti e gli studenti nelle attività dell'OBF, consentendo, ad esempio, che gli studenti selezionati per la preparazione alle Olimpiadi Internazionali di Fisica (OIF) si dedichino a tale preparazione partecipando ad attività speciali, come lezioni su esercizi selezionati e pratiche sperimentali.
-D : IL CONTRIBUTO DELLE SOTTO-COORDINAZIONI STATALI
-D1 – Le sotto-coordinazioni statali potranno essere gli istituti di istruzione che partecipano alla
-OBF e coloro che volontariamente desiderano contribuire nella somministrazione delle prove della 2a fase o istituzioni scelte dal coordinamento statale.
-D2 – Gli istituti di insegnamento che desiderano essere sub-coordinamenti statali devono:
-D2.1 - Scegliere un docente responsabile dell'organizzazione dell'evento presso l'istituto di istruzione, che sarà l'interlocutore dello stesso con i coordinamenti nazionale e statale. Il docente sarà il responsabile di ricevere, mantenere la riservatezza delle prove e rispedire i quaderni delle risposte alla commissione statale entro il termine previsto dal Coordinamento Statale o COBF, seguendo le indicazioni specifiche riguardo alle procedure stabilite. Tutto il materiale relativo alla 2a fase (prove, quaderni delle risposte e istruzioni) sarà inviato dal coordinamento statale nella settimana precedente all'applicazione della pr
+6. Le Olimpiadi Internazionali di Fisica (OIF)
+6.1 I 40 studenti del 1st Year con i migliori risultati nella 3a Fase dell'OBF di un determinato anno, che soddisfino il limite di età richiesto dal Comitato dell'International Physics Olympiad (IPhO) e dell'Olimpiada Iberoamericana de Física (OIbF), saranno invitati a partecipare al processo di preparazione per le Olimpiadi Internazionali di Fisica (OIF) nell'anno successivo a quello di svolgimento di questa OBF. 6.2 I 20 migliori studenti del 9° anno dell'Istruzione di Base con i migliori risultati nella 3a Fase dell'OBF di un determinato anno saranno invitati a partecipare al processo di preparazione per le Olimpiadi Internazionali di Fisica (OIF), insieme ai 40 migliori studenti del 1st Year come indicato nel criterio del punto (6.1). L'ingresso nella squadra di preparazione per le OIF non garantisce automaticamente un posto nel gruppo di studenti che parteciperanno alla selezione per le OIF. 6.3 I 10 migliori studenti del 1st Year dell'Istruzione Secondaria Superiore che parteciperanno all'OBFEP (Olimpiada Brasileira de Física das Escolas Públicas) e che non saranno qualificati nell'OBF secondo il criterio del punto 6.1 saranno invitati a partecipare, nell'anno successivo a quello di svolgimento di questa OBFEP, al processo di preparazione per le Olimpiadi Internazionali di Fisica (OIF). 6.4 Durante il processo, gli studenti potranno partecipare ad attività differenziate (lezioni sperimentali, risoluzione di problemi, conferenze, visite a laboratori di ricerca presso le università dei loro stati). Le attività saranno organizzate dalle coordinazioni statali. 6.5 La selezione finale degli studenti che parteciperanno alle OIF avverrà mediante esami basati sui programmi di queste olimpiadi dopo l'anno di preparazione per le OIF. 6.6 Per la selezione saranno presi in considerazione: (i) il punteggio della 3a Fase dell'OBF dell'anno di preparazione per le OIF; (ii) il punteggio di una prova che sarà somministrata in agosto/settembre dell'anno di preparazione per le OIF; (iii) il punteggio di una prova che sarà somministrata in dicembre/gennaio dell'anno di preparazione per le OIF; tutti con lo stesso peso. I programmi delle prove dei sottopunti (ii) e (iii) saranno gli stessi di quelli dell'IPhO. I dodici migliori studenti selezionati nel 1st Year secondo i criteri dei punti (6.1) e (6.3), al termine di questa fase, continueranno nel processo di selezione. I tre migliori studenti selezionati nel 9° anno secondo il criterio del punto (6.2), al termine di questa fase, continueranno nel processo di selezione. Le date e la procedura saranno comunicate ai selezionati sulla pagina di divulgazione digitale dell'OBF dell'anno successivo. Gli studenti selezionati secondo i criteri degli articoli (6.1), (6.2) e (6.3) dovranno iscriversi all'OBF dell'anno successivo. 6.7 Per decisione del Comitato dell'Olimpiade Internazionale di Fisica (IPhO), ciascun paese potrà iscrivere fino a cinque (05) studenti regolarmente iscritti all'istruzione secondaria di secondo grado e con un'età massima di 20 anni compiuti entro il 30 giugno dell'anno in cui si svolge l'IPhO. 6.8 Per decisione del Comitato dell'Olimpiade Iberoamericana di Fisica (OIbF), ciascun paese potrà iscrivere fino a quattro (04) studenti regolarmente iscritti all'istruzione secondaria di secondo grado, che non abbiano compiuto diciotto (18) anni entro il 31 dicembre dell'anno precedente a quello in cui si svolge l'OIbF e che non abbiano partecipato all'Olimpiade Internazionale di Fisica - IPhO. 6.9 I dieci migliori studenti classificati della 2a serie nella fase finale dell'OBF, escludendo i partecipanti alla preparazione per le OIF contemplati dai criteri degli articoli (6,1) (6.2) (6.3), saranno invitati a sostenere una prova da somministrare in dicembre/gennaio dell'anno di preparazione per le OIF, equivalente a quella del subarticolo (iii) dell'articolo (6.6), denominata prova di ripescaggio. I due migliori studenti, secondo i criteri stabiliti nell'articolo (6.6) del Regolamento dell'OBF, proseguiranno il processo di selezione per le OIF di quell'anno. 6.10 Gli studenti non contemplati dai criteri degli articoli (6.1), (6.2), (6.3), (6.9) e che conseguano un punteggio eccezionale in una parte delle prove dell'OBF o dell'OBFEP potranno essere invitati a partecipare alle prove di ripescaggio dell'anno successivo e, se otterranno una qualificazione pari o superiore a quella definita nell'articolo (6.9), potranno essere invitati a partecipare al processo di selezione per le OIF dello stesso anno. Allegati - Informazioni, richieste, procedure e opzioni L'Olimpiade Brasiliana di Fisica è strutturata come segue: - Coordinamento Nazionale (COBF); - Comitato Nazionale; - Comitato Internazionale; - Coordinamenti Statali; - Sottocoordinamenti Statali; - Istituti di istruzione registrati. A: ELABORAZIONE DELLE PROVE E RESPONSABILITÀ DELLA COMMISSIONE DELLE PROVE Ogni anno la COBF nominerà un coordinatore o un Comitato della Commissione delle Prove, il quale farà parte della suddetta commissione e ne coordinerà i lavori. La Commissione delle Prove sarà responsabile di: A1 - Elaborare le domande, i problemi e le relative soluzioni; A2 - Sottoporre il lavoro a consulenti invitati per la verifica della redazione e dell'adeguatezza; A3 - Elaborare i criteri di correzione per le prove della seconda e della terza fase; A4 - Correggere le prove della terza fase; A5 - Elaborare un rapporto contenente gli aspetti positivi e negativi rilevati durante la correzione, dati e statistiche, tali da consentire a ciascun Coordinatore, statale e/o regionale, di operare per il miglioramento dell'insegnamento negli istituti scolastici del proprio stato o della propria regione; A6 - Nella terza fase, decidere insieme alla COBF i criteri finali di premiazione. B: ISCRIZIONE Qualsiasi istituto scolastico, di qualsiasi regione del paese, potrà iscriversi per partecipare all'Olimpiade Brasiliana di Fisica (OBF). A tal fine, è necessario compilare il modulo di iscrizione sulla pagina dell'OBF: http://www.obf.org.br. B1 – Per l'iscrizione dell'istituto scolastico è necessario il codice di quest'ultimo presso l'INEP; B2 – Avere almeno un docente iscritto responsabile del ricevimento di tutta la corrispondenza dell'OBF, inviata esclusivamente via e-mail. C: LA CONTRAPPARTITA DEGLI ISTITUTI SCOLASTICI La Commissione dell'Olimpiade Brasiliana di Fisica (COBF) chiede agli istituti scolastici una collaborazione per rendere realizzabile lo svolgimento dell'OBF a livello nazionale nei seguenti aspetti: C1 - Nominare almeno un docente come Professore Accreditato dell'OBF presso l'istituto scolastico; C2 - Inserire nel calendario dell'istituto scolastico le date dell'OBF affinché non vi siano conflitti con le attività ordinarie; C3 - Incoraggiare lo svolgimento della prova della 1a fase come attività interna dell'istituto scolastico; C4 - Riprodurre le prove della 1a fase per gli studenti partecipanti; C5 - Promuovere la divulgazione delle attività dell'OBF e organizzare l'infrastruttura per lo svolgimento delle prove; C6 - Coinvolgere i docenti e gli studenti nelle attività dell'OBF, consentendo, ad esempio, agli studenti classificati per la preparazione alle Olimpiadi Internazionali di Fisica (OIF) di dedicarsi a tale preparazione partecipando ad attività speciali, come lezioni su esercizi selezionati e pratiche sperimentali. D: IN CONTRAPARTITA DELLE SOTTO-COORDINAZIONI STATALI D1 – Le sottocoordinazioni statali potranno essere gli istituti scolastici che partecipano all'OBF e che desiderano volontariamente contribuire all'applicazione delle prove della 2ª fase, oppure le istituzioni scelte dalla coordinazione statale. D2 – Gli istituti scolastici che desiderano diventare sottocoordinazioni statali devono: D2.1 - Scegliere un docente responsabile dell'organizzazione dell'evento presso l'istituto scolastico, il quale sarà l'interlocutore dell'istituto stesso nei confronti delle coordinazioni nazionale e statale. Il docente sarà responsabile di ricevere le prove, mantenerne la riservatezza e rispedire i quaderni delle risposte alla commissione statale entro il termine previsto dalla Coordinazione Statale o dal COBF, seguendo le indicazioni specifiche relative alle procedure stabilite. Tutto il materiale relativo alla 2ª fase (prove, quaderni delle risposte e istruzioni) sarà inviato dalla coordinazione statale nella settimana precedente all'applicazione della pr
+
+**Topic:** [[Geometric Optics]], [[Modern-Quantum Physics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/15qWbtATQq4YxlVEOt4hosJqbxvWQdUrj/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-6. From the International Physics Olympiads (IPhO)
-6.1 The 40 students of the 1st year of high school with the best performance in the 3rd phase of the OBF of a given year and who meet the age limit required by the Committee of the International Physics Olympiad (IPhO) and of the Ibero-American Physics Olympiad (OIbF), will be invited to participate in the preparation process for the International Physics Olympiads (OIF) in the year following the holding of this OBF.
-6.2 The 20 best students of the 9th year of Elementary School with the best performance in the 3rd phase of the OBF of a given year will be invited to participate in the preparation process for the
-International Physics Olympiads (OIF), together with the 40 best students of the 1st year of high school as indicated in the criterion of item (6.1). Entry into the preparation team for the OIFs does not automatically guarantee a place in the group of students who will take part in the selection for the OIFs.
-6.3 The 10 best students of the 1st year of High School who participate in the OBFEP (Brazilian Physics Olympiad for Public Schools) and who are not classified in the OBF by the criterion of item 6.1 will be invited to participate in the process in the year following the holding of this OBFEP, of preparation for the International Physics Olympiads (OIF).
-6.4 During the process, students may participate in different activities (experimental classes, problem solving, lectures, visits to research laboratories at universities in their states). The activities will be organized by the state coordinations.
-6.5 The final selection of students who will participate in the OIF will be made through exams based on the programs of these olympiads after the preparation year for the OIF.
-6.6 The following will be taken into consideration for the selection: (i) grade of the 3rd Phase of the OBF of the preparation year for the OIF; (ii) grade of an exam to be administered in August/September of the preparation year for the
-OIF; (iii) grade of an exam to be administered in December/January of the preparation year for the OIF, all with equal weight. The programs of the exams of subitems (ii) and (iii) will be the same as those of the IPhO. The twelve best students selected in the 1st year by the criteria of items (6.1) and (6.3), at the end of this stage will continue in the selection process. The three best students selected in the 9th year, by the criterion of item (6.2), at the end of this stage will continue in the selection process. The dates and procedure will be announced to those selected on the digital announcement page of the OBF of the following year. The students selected by the criteria of items (6.1), (6.2) and (6.3) will have to register for the OBF of the following year.
-6.7 By determination of the International Physics Olympiad (IPhO) Committee, each country may register up to five (05) students regularly enrolled in High School and with a maximum age of 20 years completed by June 30 of the year in which the IPhO is held.
-6.8 By determination of the Ibero-American Physics Olympiad (OIbF) Committee, each country may register up to four (04) students regularly enrolled in High School and who have not completed eighteen (18) years of age by December 31 of the year preceding the one in which the OIbF is held, and who have not participated in the International Physics Olympiad - IPhO.
-6.9 The ten best classified students of the 2nd year in the last phase of the OBF, excluding the participants in the preparation for the OIFs covered by the criteria of items (6.1) (6.2) (6.3), will be invited to take an exam to be administered in December/January of the year of preparation for the
-OIF equivalent to that of subitem (iii) of item (6.6), called repechage exams. The two best students, according to the criteria established in item (6.6) of the OBF Regulation, will continue the selection process for the OIFs of that year
-6.10 Students not covered by the criteria of items (6.1), (6.2), (6.3), (6.9) and who achieve exceptional scores in some part of the OBF or OBFEP exams may be invited to participate in the following year's supplementary exams, and if they obtain a qualification equal to or above that defined in item (6.9), they may be invited to participate in the selection process for the same year's OIF.
-Annexes - Information, requests, procedures and options
-The Brazilian Physics Olympiad is structured as follows:
-- National Coordination (COBF);
-- National Committee;
-- International Committee;
-- State Coordinations;
-- State Sub-Coordinations;
-- Registered Educational Institutions.
-A: PREPARATION OF THE EXAMS AND RESPONSIBILITIES OF THE EXAM COMMITTEE
-Each year, the COBF shall appoint a coordinator or Committee of the Exam Committee who will make up the aforementioned committee and coordinate its work.
-The Exam Committee shall be responsible for:
-A1 - Preparing the questions, problems and their respective solutions;
-A2 - Submitting the work to invited consultants for verification of wording and adequacy;
-A3 - Preparing the grading criteria for the exams of the second and third phases;
-A4 - Grading the exams of the third phase;
-A5 - Preparing a report containing the positive and negative aspects perceived during grading, data and statistics, which allow each State and/or Regional Coordinator to act to improve the teaching of the educational institutions in their state or region;
-A6 - In the third phase, decide together with the COBF the final award criteria.
-B: REGISTRATION
-Any educational institution, from any region of the country, may register to participate in the Brazilian Physics Olympiad (OBF). To do so, it is necessary to fill out the registration form on the OBF page: http://www.obf.org.br.
-B1 – For the registration of the educational institution, its INEP code is required;
-B2 – Have at least one registered teacher responsible for receiving all OBF correspondence carried out exclusively by electronic mail.
-C: THE COUNTERPART OF EDUCATIONAL INSTITUTIONS
-The Brazilian Physics Olympiad Commission (COBF) requests from educational institutions a collaboration to make the holding of the OBF feasible at a national level in the following aspects:
-C1 - Appoint at least one faculty member as Accredited OBF Teacher at the educational institution;
-C2 - Include the OBF dates in the educational institution's calendar so that there are no conflicts with normal activities;
-C3 - Encourage the holding of the 1st phase exam, as an internal activity of the educational institution;
-C4 - Reproduce the 1st phase exams for the participating students;
-C5 - Promote the dissemination of OBF activities and organize the infrastructure for holding the exams;
-C6 - Involve teachers and students in OBF activities, allowing, for example, students selected for the preparation for the International Physics Olympiads (IPhO) to dedicate themselves to this preparation by participating in special activities, such as classes with selected exercises and experimental practices.
-D : THE COUNTERPART OF THE STATE SUB-COORDINATIONS
-D1 – The state sub-coordinations may be the educational institutions that participate in the
-OBF and that voluntarily wish to contribute to the administration of the 2nd phase exams or institutions chosen by the state coordination.
-D2 – Educational institutions that wish to be state sub-coordinations must:
-D2.1 - Choose a teacher responsible for organizing the event at the educational institution, who will be its liaison with the national and state coordinations. The teacher will be responsible for receiving, maintaining the confidentiality of the exams, and resending the answer booklets to the state committee within the deadline set by the State Coordination or COBF, following the specific guidelines regarding the established procedures. All material referring to the 2nd phase (exams, answer booklets, and instructions) will be sent by the state coordination in the week prior to the administration of the pr
+6. The International Physics Olympiad (OIF)
+6.1 The 40 1st-level students with the best performance in the 3rd phase of the OBF in a given year, who meet the age limit required by the Committee of the International Physics Olympiad (IPhO) and the Ibero-American Physics Olympiad (OIbF), will be invited to participate in the preparation process for the International Physics Olympiads (OIF) in the year following the year in which this OBF is held. 6.2 The 20 best 9th-grade students of Basic Education with the best performance in the 3rd phase of the OBF in a given year will be invited to participate in the preparation process for the International Physics Olympiads (OIF), together with the 40 best 1st-level students as indicated in the criterion of item (6.1). Entry into the OIF preparation team does not automatically guarantee a place in the group of students who will take the selection test for the OIFs. 6.3 The 10 best 1st-level High School students who participate in the OBFEP (Brazilian Physics Olympiad for Public Schools) and who are not selected in the OBF under the criterion of item 6.1 will be invited to participate, in the year following the year in which this OBFEP is held, in the preparation process for the International Physics Olympiads (OIF). 6.4 During the process, students may participate in specialized activities (experimental classes, problem-solving sessions, lectures, and visits to research laboratories at universities in their states). The activities will be organized by the state coordinations. 6.5 The final selection of the students who will participate in the OIFs will be made through exams based on the syllabi of these Olympiads after the year of OIF preparation. 6.6 The following will be taken into account for the selection: (i) the score in the 3rd Phase of the OBF in the year of OIF preparation; (ii) the score on an exam to be administered in August/September of the year of OIF preparation; (iii) the score on an exam to be administered in December/January of the year of OIF preparation—all with equal weight. The syllabi for the exams in subitems (ii) and (iii) will be the same as those of the IPhO. The twelve best students selected in the 1st level under the criteria of items (6.1) and (6.3) will continue in the selection process at the end of this stage. The three best students selected in the 9th grade under the criterion of item (6.2) will continue in the selection process at the end of this stage. The dates and procedure will be communicated to the selected students on the digital announcement page for the OBF of the following year. Students selected according to the criteria in items (6.1), (6.2), and (6.3) will have to register for the OBF in the following year. 6.7 By decision of the International Physics Olympiad (IPhO) Committee, each country may register up to five (05) students who are regularly enrolled in secondary education and who are at most 20 years of age on 30 June of the year in which the IPhO is held. 6.8 By decision of the Ibero-American Physics Olympiad (OIbF) Committee, each country may register up to four (04) students who are regularly enrolled in secondary education, have not yet completed eighteen (18) years of age as of 31 December of the year preceding the year in which the OIbF is held, and have not participated in the International Physics Olympiad – IPhO. 6.9 The ten best-ranked students from the 2nd year in the final phase of the OBF, excluding participants in the preparation for the OIFs covered by the criteria in items (6.1), (6.2), and (6.3), will be invited to take an exam to be administered in December/January of the preparation year for the OIFs; this exam will be equivalent to that specified in subitem (iii) of item (6.6) and will be known as the repechage exams. The two best students, in accordance with the criteria set out in item (6.6) of the OBF Regulations, will continue the selection process for the OIFs of that year. 6.10 Students not covered by the criteria in items (6.1), (6.2), (6.3), and (6.9) who achieve exceptional scores in any part of the OBF or OBFEP exams may be invited to take the repechage exams in the following year; if they obtain a qualification equal to or higher than that defined in item (6.9), they may be invited to participate in the selection process for the OIFs of the same year. Annexes – Information, Requests, Procedures, and Options The Brazilian Physics Olympiad is structured as follows: - National Coordination (COBF); - National Committee; - International Committee; - State Coordinations; - State Sub-Coordinations; - Registered Educational Institutions. A: PREPARATION OF THE EXAMS AND RESPONSIBILITIES OF THE EXAMS COMMISSION Each year, the COBF will appoint a coordinator or an Exams Commission Committee that will form the said commission and coordinate its work. The Examination Committee shall be responsible for: A1 - Preparing the questions, problems, and their respective solutions; A2 - Submitting the work to invited consultants for review of wording and appropriateness; A3 - Developing the marking criteria for the second- and third-phase examinations; A4 - Marking the third-phase examinations; A5 - Preparing a report containing the positive and negative aspects observed during marking, as well as data and statistics, to enable each State and/or Regional Coordinator to work toward improving teaching in the educational institutions in their state or region; A6 - In the third phase, deciding together with the COBF on the final award criteria. B: REGISTRATION Any educational institution, from any region of the country, may register to participate in the Brazilian Physics Olympiad (OBF). To do so, it is necessary to complete the registration form on the OBF website: http://www.obf.org.br. B1 – For the registration of the educational institution, its INEP code is required; B2 – There must be at least one registered teacher responsible for receiving all correspondence from the OBF, which shall be sent exclusively by email. C: THE CONTRIBUTION REQUIRED FROM EDUCATIONAL INSTITUTIONS The Brazilian Physics Olympiad Committee (COBF) requests educational institutions to collaborate in order to make the national-scale implementation of the OBF feasible in the following respects: C1 - Appointing at least one teacher as an OBF Accredited Teacher at the educational institution; C2 - Including the OBF dates in the educational institution's calendar so that there are no conflicts with normal activities; C3 - Encouraging the administration of the first-phase examination as an internal activity of the educational institution; C4 - Reproducing the first-phase examinations for participating students; C5 - Promoting the dissemination of OBF activities and organizing the infrastructure for conducting the examinations; C6 - Involving teachers and students in OBF activities, thereby allowing, for example, students who have qualified for preparation for the International Physics Olympiad (OIF) to devote themselves to this preparation by participating in special activities such as selected-exercise classes and experimental practical sessions. D: COUNTERPART OF THE STATE SUB-COORDINATIONS D1 – The state sub-coordinations may be educational institutions participating in the OBF and voluntarily wishing to contribute to the administration of the 2nd Phase exams, or institutions selected by the state coordination. D2 – Educational institutions wishing to be state sub-coordinations must: D2.1 - Select a teacher responsible for organizing the event at the educational institution; this teacher will be the point of contact for the event with the national and state coordinations. The teacher will be responsible for receiving the exams, maintaining their confidentiality, and resending the answer booklets to the state committee within the timeframe stipulated by the State Coordination or the COBF, in accordance with the specific guidance regarding the established procedures. All materials relating to the 2nd Phase (exams, answer booklets, and instructions) will be sent by the state coordination in the week preceding the administration of the pr
+
+**Topic:** [[Geometric Optics]], [[Modern-Quantum Physics]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/15qWbtATQq4YxlVEOt4hosJqbxvWQdUrj/view)

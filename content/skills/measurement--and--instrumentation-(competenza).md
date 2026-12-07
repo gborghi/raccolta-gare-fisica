@@ -5,11 +5,10 @@ concept_id: skill_measurement_&_instrumentation
 tags:
   - graph/skill
 ---
-<img class="concept-icon" src="../static/concept-icons/measurement-instrumentation-competenza.svg" alt="" loading="lazy">
 
 
-*Skill* — **507** problemi/quesiti.
+*Skill* — **506** problemi/quesiti.
 
 ## Problemi e quesiti
 
-<div class="paged-list" data-src="cl/136.json" data-count="506"></div>
+<div class="paged-list" data-src="cl/138.json" data-count="505"></div>

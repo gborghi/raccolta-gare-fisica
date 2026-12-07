@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="USAPhO 2023 — Quesito 1" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,object/ball,object/inclined-plane,object/point-charge,object/gas,object/piston"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="USAPhO 2023 — Quesito 1" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,object/ball,object/inclined-plane,object/point-charge,object/gas,object/piston,topic/newtonian-mechanics,topic/electrostatics,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -157,7 +157,7 @@ temperature $T_c(P_1)$. The engine then undergoes four reversible steps.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Puoi usare questo foglio per entrambe le parti dell'esame.
+Puoi utilizzare questo foglio per entrambe le parti dell'esame.
 
 $$\int \frac{dx}{\sqrt{1-x^2}} = \sin^{-1}(x) + C$$
 
@@ -185,105 +185,87 @@ $$\int \frac{dx}{(1-x)^{5/2}(1+x)^{3/2}} = \frac{1+2x-2x^2}{3(1-x)^{3/2}(1+x)^{1
 
 ### Parte A
 
-La domanda A1  Legge sul circo
+**Domanda A1 — Numero da circo**
 
-In questo problema consideriamo una piccola palla che rimbalza avanti e indietro tra due punti. In tutte le parti
-in seguito, l'accelerazione della gravità è $g$, le collisioni sono perfettamente elastiche, la resistenza all'aria è trascurabile, e
-i punti di impatto sono alla stessa altezza. I diagrammi non sono disegnati su scala.
+In questo problema consideriamo una piccola palla che rimbalza avanti e indietro tra due punti. In tutte le parti seguenti, l'accelerazione di gravità è $g$, gli urti sono perfettamente elastici, la resistenza dell'aria è trascurabile e i punti di impatto si trovano alla stessa altezza. I diagrammi non sono disegnati in scala.
 
-a. Considerate una palla che rimbalza tra due piani inclinati, che fanno ognuno un angolo $\theta < 90^\circ$ alla
-- L'orizzontale. La palla ha velocità $v_0$ nei punti di impatto, separati da una distanza $D$.
+a. Si consideri una palla che rimbalza tra due piani inclinati, ciascuno dei quali forma un angolo $\theta < 90^\circ$ con il
+Orizzontale. La palla ha una velocità di $v_0$ nei punti d'impatto, che sono separati da una distanza di $D$.
 
-  i. La palla può saltare avanti e indietro lungo lo stesso percorso, come mostrato.
+i. La palla può rimbalzare avanti e indietro lungo lo stesso percorso, come mostrato.
 
-Per quali valori di $\theta$ è possibile tale movimento? Per questi valori, quale è $v_0$?
+Per quali valori di $\theta$ questo moto è possibile? Per questi valori, qual è $v_0$?
 
-  ii. La palla può anche prendere una traiettoria mentre viaggia a destra, e una traiettoria separata
-quando si torna. L'angolo $\phi \neq 0$ deve essere l'angolo tra i percorsi ai punti di impatto.
+ii. La palla può seguire anche una traiettoria mentre si muove verso destra, e una traiettoria distinta quando torna indietro. Sia $\phi \neq 0$ l'angolo tra i percorsi nei punti di impatto.
 
-Per quali valori di $\theta$ e $\phi$ è possibile tale movimento? Per questi valori, quale è $v_0$?
+Per quali valori di $\theta$ e $\phi$ questo moto è possibile? Per questi valori, qual è $v_0$?
 
-b. Supponiamo che la palla rimbalzi all'interno di un pozzo emisfero di raggio di curvatura $R$. Come in parte
-a.ii, si alternano due percorsi distinti, con tempi di volo $t_1$ e $t_2 \neq t_1$.
+b. Ora supponiamo che la palla rimbalzi all'interno di una cavità emisferica con raggio di curvatura $R$. Come nella parte
+a.ii, alterna tra due percorsi distinti, con tempi di volo $t_1$ e $t_2 \neq t_1$.
 
-Trova tutti i valori possibili di $R$, in termini di $t_1$ e $t_2$.
+Trova tutti i valori possibili di $R$ in funzione di $t_1$ e $t_2$.
 
 c. Infine, supponiamo che il pozzo abbia una forma sinusoidale, descritta da $y(x) = -L\sin(2x/L)$. La palla
-prende due percorsi distinti con tempi di volo $t_1$ e $t_2 \neq t_1$ e la distanza orizzontale tra i
-punti di impatto inferiori a $\pi L$. Trova tutti i valori possibili di $L$, in termini di $t_1$ e $t_2$.
+Segue due percorsi distinti con tempi di volo $t_1$ e $t_2 \neq t_1$, e la distanza orizzontale tra i punti d'impatto è inferiore a $\pi L$. Determina tutti i valori possibili di $L$ in funzione di $t_1$ e $t_2$.
 
-**Questione A2  Il tempo è un cerchio piatto**
+**Domanda A2 — Il tempo è un cerchio piatto**
 
-Una particella di massa $m$ e carica negativa $-q$ è costretta a muoversi in piano orizzontale. Nel
-in situazioni descritte di seguito, questa particella può oscillare avanti e indietro in linea retta o muoversi
-in un cerchio. (Questi due modi di movimento sono interessanti perché generano in modo lineare e circolare
-la radiazione polarizzata, rispettivamente, ma in questo problema si può ignorare qualsiasi energia persa dalla radiazione.)
+Una particella di massa $m$ e carica negativa $-q$ è vincolata a muoversi in un piano orizzontale. Nelle situazioni descritte di seguito, questa particella può oscillare avanti e indietro lungo una linea retta oppure muoversi in cerchio. (Questi due modi di moto sono interessanti perché generano rispettivamente radiazione polarizzata linearmente e circolarmente, ma in questo problema si può trascurare qualsiasi energia persa sotto forma di radiazione.)
 
-a. Una grande carica positiva $Q \gg q$ è fissata a una distanza $R$ direttamente al di sotto dell'origine del piano.
+a. Una grande carica positiva $Q \gg q$ è fissata in posizione a una distanza $R$ direttamente al di sotto dell'origine del piano.
 
-  i. Quando la particella è a una distanza $r \ll R$ dall'origine, trovare un'espressione approssimativa per la sua
-energia potenziale dovuta alla carica $Q$ al secondo ordine in $r/R$, fino a una costante arbitraria.
-Potete utilizzare questo risultato per il resto del problema.
+i. Quando la particella si trova a una distanza $r \ll R$ dall'origine, determina un'espressione approssimata per la sua energia potenziale dovuta alla carica $Q$, fino al secondo ordine in $r/R$, a meno di una costante arbitraria. Puoi utilizzare questo risultato per il resto del problema.
 
-  ii. Se la particella oscilla linearmente con l'ampiezza $a \ll R$, qual è la sua frequenza angolare $\omega_\ell$?
+ii. Se la particella oscilla linearmente con ampiezza $a \ll R$, qual è la sua frequenza angolare $\omega_\ell$?
 
-iii. Se la particella svolge un movimento circolare con raggio $r \ll R$, qual è la sua frequenza angolare $\omega_c$?
+iii. Se la particella compie un moto circolare con raggio $r \ll R$, qual è la sua frequenza angolare $\omega_c$?
 
-b. Ora è fissata una carica negativa aggiuntiva $-q$ all'origine del piano.
+b. Ora una carica negativa aggiuntiva $-q$ è fissata in posizione all'origine del piano.
 
-  i. Qual è la distanza di equilibrio $r_0$ della particella dall'origine?
+i. Qual è la distanza di equilibrio $r_0$ della particella dall'origine?
 
-  ii. Se la particella oscilla linearmente con l'ampiezza $a \ll r_0$, qual è la sua frequenza angolare $\Omega_\ell$? Is
-superiore o inferiore a $\omega_\ell$?
+ii. Se la particella oscilla linearmente con ampiezza $a \ll r_0$, qual è la sua frequenza angolare $\Omega_\ell$? È maggiore o minore di $\omega_\ell$?
 
-iii. Supponiamo che la particella esegua un movimento circolare con raggio $r = r_0 + \delta r$, dove $\delta r \ll r_0$.
-Qual è la sua frequenza angolare $\Omega_c$, in termini di $\omega_c$, $r$ e $\delta r$? È superiore o inferiore a $\omega_c$?
+iii. Ora supponiamo che la particella compia un moto circolare con raggio $r = r_0 + \delta r$, dove $\delta r \ll r_0$. Qual è la sua frequenza angolare $\Omega_c$, in termini di $\omega_c$, $r$ e $\delta r$? È maggiore o minore di $\omega_c$?
 
-**Domanda A3  La forza motrice del ghiaccio**
+**Domanda A3 — La forza motrice del ghiaccio**
 
-Nel ciclo Carnot, un gas viene riscaldato a temperatura costante $T_H$ e raffreddato a temperatura costante
-$T_C$. Inoltre non si verifica nessun altro trasferimento di calore e tutte le altre fasi del ciclo sono reversibili. Il
-Le leggi della termodinamica affermano che un tale ciclo deve avere un'efficienza $\eta = W/Q_\text{in} = 1 - (T_C/T_H)$.
-Di seguito esploreremo altri due motori termosili che recuperano questa efficienza in certi limiti.
+Nel ciclo di Carnot, un gas viene riscaldato a temperatura costante $T_H$ e raffreddato a temperatura costante $T_C$. Inoltre, non si verifica alcun altro trasferimento di calore e tutte le altre fasi del ciclo sono reversibili. Le leggi della termodinamica stabiliscono che qualsiasi ciclo di questo tipo debba avere un'efficienza $\eta = W/Q_\text{in} = 1 - (T_C/T_H)$. Di seguito esploreremo altri due motori termici, i quali raggiungono questa efficienza entro determinati limiti.
 
-a. Considerate il seguente motore termico che prevede un mole di gas monatomo ideale. Il gas inizia a
+a. Si consideri il seguente motore termico che coinvolge un mole di gas ideale monatomico. Il gas inizia a
 temperatura $T_0$, pressione $P_0$ e volume $V_0$, e subisce quattro fasi reversibili.
 
-  1. Il gas viene ampliato a pressione costante fino a quando la sua temperatura aumenta a $(1 + \beta)T_0$.
-  2. Il gas viene ampliato a temperatura costante fino a quando la sua pressione scende a $P_0/\alpha$.
-  3. Il gas viene contraccato a pressione costante fino a quando la sua temperatura scende a $T_0$.
-  4. Il gas viene contratto a temperatura costante fino a quando la sua pressione non sale di nuovo a $P_0$.
+1. Il gas viene espanso a pressione costante finché la sua temperatura non sale a $(1 + \beta)T_0$.
+2. Il gas viene espanso a temperatura costante finché la sua pressione non scende a $P_0/\alpha$.
+3. Il gas viene compresso a pressione costante finché la sua temperatura non torna a $T_0$.
+4. Il gas viene compresso a temperatura costante finché la sua pressione non risale a $P_0$.
 
-  i. Quali passaggi richiedono il trasferimento del calore al gas? Per ogni passo, indicare il calore totale
-input in termini di $P_0$, $V_0$, $\alpha$ e $\beta$.
+i. Quali fasi richiedono che il calore venga trasferito al gas? Per ciascuna di tali fasi, indicare l'apporto termico totale in termini di $P_0$, $V_0$, $\alpha$ e $\beta$.
 
-  ii. In quali condizioni, su $\alpha$ e $\beta$, si dovrebbe aspettarsi che l'efficienza di questo motore termico si avvicini
-che un ciclo Carnot che opera tra le stesse temperature massime e minime?
+ii. In quali condizioni su $\alpha$ e $\beta$ ci si aspetterebbe che l'efficienza di questo motore termico si avvicinasse a quella di un ciclo di Carnot che opera tra le stesse temperature massima e minima?
 
-iii. Trova l'efficienza di questo motore termico per $\alpha$ e $\beta$ in generale.
+iii. Determina l'efficienza di questo motore termico per $\alpha$ e $\beta$ generali.
 
-La seconda metà del problema è sulla pagina successiva.
+La seconda metà del problema si trova nella pagina successiva.
 
-b. Ora consideriamo un motore termico costruito attorno al congelamento e allo scioglimento dell'acqua, che si verifica in un
-temperatura pressurizzata $T_c(P)$. Inizialmente, viene compresso sotto un volume di acqua $V$
-un pistone, in modo che essa subisca una pressione totale $P_1$, e l'acqua sia sul bordo del congelamento, con
-temperatura $T_c(P_1)$. Il motore subisce quindi quattro passi reversibili.
+b. Ora si consideri una macchina termica basata sul congelamento e sullo scioglimento dell'acqua, che avvengono a una
+Temperatura dipendente dalla pressione $T_c(P)$. Inizialmente, un volume di $V$ di acqua viene compresso sotto un pistone, cosicché l'acqua subisca una pressione totale di $P_1$ e si trovi sull'orlo del congelamento, con temperatura $T_c(P_1)$. Il motore subisce poi quattro fasi reversibili.
 
 <!--fig:start-->
 ![[_attachments/2023_USAPhO/2023_USAPhO_p4_f1.png]]
-Palla rimbalzante tra piani inclinati
+*Palla che rimbalza tra piani inclinati*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2023_USAPhO/2023_USAPhO_p4_f2.png]]
-Due traiettorie palla piani inclinati
+*Due traiettorie della palla sui piani inclinati*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2023_USAPhO/2023_USAPhO_p4_f3.png]]
-*Palla in pozzo emisferico raggio R *
+*Sfera in una cavità emisferica di raggio R*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2023_USAPhO/2023_USAPhO_p6_f4.png]]
-*Diagramma P-V ciclo termodinamico*
+*Diagramma P-V del ciclo termodinamico*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]], [[Electrostatics]], [[Thermodynamics]]
@@ -294,7 +276,7 @@ Due traiettorie palla piani inclinati
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="USAPhO 2023 — Quesito 2" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,object/piston,object/solenoid,object/rod,object/wire,object/satellite,object/photon"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="USAPhO 2023 — Quesito 2" data-tags="kg/prova,paese/USA,comp/USAPhO,cluster/Meccanica,object/piston,object/solenoid,object/rod,object/wire,object/satellite,object/photon,topic/thermodynamics,topic/electromagnetic-induction,topic/special-relativity"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -457,152 +439,118 @@ perpendicular to the line joining Earth and the supernova, and that neutrinos ha
 
 <div class="qlang-split" data-lang="it"></div>
 
-1. Una massa viene lentamente collocata sul pistone, aumentando la pressione totale a $P_2$.
-  2. L'acqua viene raffreddata a temperatura $T_c(P_2)$ e congelata.
-  3. La massa viene lentamente rimossa dal pistone, riducendo la pressione a $P_1$.
-  4. Il ghiaccio viene riscaldato a temperatura $T_c(P_1)$ e sciolto.
+1. Una massa viene posata lentamente sul pistone, facendo aumentare la pressione totale fino a $P_2$.
+2. L'acqua viene raffreddata fino alla temperatura $T_c(P_2)$ e congelata.
+3. La massa viene rimossa lentamente dal pistone, facendo tornare la pressione a $P_1$.
+4. Il ghiaccio viene riscaldato fino a raggiungere nuovamente la temperatura $T_c(P_1)$ e si scioglie.
 
-Supponiamo che l'acqua e il ghiaccio siano incompressibili, con densità fisse $\rho_w$ e $\rho_i$.
+Si assuma che l'acqua e il ghiaccio siano incomprimibili, con densità fisse $\rho_w$ e $\rho_i$.
 
-  i. Qual è il lavoro netto svolto da questo motore, in termini di $P_1$, $P_2$, $V$ e densità?
+i. Qual è il lavoro netto compiuto da questo motore, in termini di $P_1$, $P_2$, $V$ e delle densità?
 
-  ii. Supponiamo che il calore latente per unità di massa $L$ per sciogliere il ghiaccio sia grande, in modo che il congelamento e la fusione
-il calore è in sostanza il tutto del ciclo. Qual è l'efficienza del motore,
-in termini di $P_1$, $P_2$, $L$ e densità?
+ii. Si supponga che il calore latente per unità di massa $L$ necessario per fondere il ghiaccio sia elevato, cosicché la solidificazione e la fusione rappresentino sostanzialmente tutto il trasferimento di calore nel ciclo. Qual è l'efficienza del motore, in termini di $P_1$, $P_2$, $L$ e delle densità?
 
-iii. Poiché abbiamo supposto che tutto il trasferimento di calore si verifica durante la fusione o il congelamento, questo ciclo ha la stessa
-efficienza come ciclo Carnot. Nel limite in cui $P_1$ e $P_2$ sono molto vicini, utilizzare questo fatto per dedurre
-un'espressione per $dT_c/dP$ in termini di $T_c$, $L$ e densità.
+iii. Poiché abbiamo assunto che tutto il trasferimento di calore avvenga durante la fusione o la solidificazione, questo ciclo ha la stessa efficienza di un ciclo di Carnot. Nel limite in cui $P_1$ e $P_2$ sono molto vicini, utilizza questo fatto per dedurre un'espressione per $dT_c/dP$ in funzione di $T_c$, $L$ e delle densità.
 
 ### Parte B
 
-La domanda B1  Roulette elettrica
+**Domanda B1 — Roulette elettrica**
 
-Considerate un solenoide cilindrico con raggio $r$, lunghezza $\ell \gg r$ e giri $n$ per unità di lunghezza. È fatto
-di un filo continuo, con la parte superiore che si collega di nuovo alla parte inferiore, come mostrato a sinistra.
+Si consideri un solenoide cilindrico con raggio $r$, lunghezza $\ell \gg r$ e $n$ spire per unità di lunghezza. È costituito da un unico filo continuo, con la parte superiore che si collega di nuovo a quella inferiore come mostrato a sinistra.
 
-Nel mezzo del solenoide, una parte del filo viene sostituita con l'assemblaggio mostrato a destra. A
-l'asta conduttrice uniforme di massa $m$ e di raggio $r$ è collegata alla metà inferiore del solenoide,
-e è libero di ruotare attorno all'asse di simmetria del solenoide. L'estremità dell'asta scivola su una fissa
-Anello conduttore, che è attaccato alla metà superiore del solenoide. Questo assemblaggio e il solenoide
-formano un conduttore continuo, con corrente totale $I$.
+Al centro della solenoide, una parte del filo viene sostituita con il complesso mostrato a destra. Un'asta conduttrice uniforme di massa $m$ e raggio $r$ è collegata alla metà inferiore della solenoide ed è libera di ruotare attorno all'asse di simmetria della solenoide. L'estremità dell'asta scorre su un anello conduttore fisso, il quale è fissato alla metà superiore della solenoide. Questo complesso e la solenoide formano un unico conduttore continuo, che trasporta una corrente totale $I$.
 
-a. Qual è l'inductanza di questo sistema? Supponiamo $nr \gg 1$, in modo che il campo magnetico prodotto da
-la corrente nell'asta e nell'anello è trascurabile.
+a. Qual è l'induttanza di questo sistema? Si assuma $nr \gg 1$, in modo che il campo magnetico prodotto da
+La corrente nella barra e nell'anello è trascurabile.
 
-b. Quando l'asta è all'interno di un campo magnetico verticale uniforme $B$, trova la coppia che essa sperimenta in
-i termini $I$, $B$ e $r$.
+b. Quando la sbarra si trova all'interno di un campo magnetico verticale uniforme $B$, determina la coppia a cui è sottoposta in
+termini di $I$, $B$ e $r$.
 
-c. Se l'asta ruota con velocità angolare $\omega$, gli elettroni all'interno hanno una velocità tangenziale. Trova
-la forza elettromotrice attraverso l'asta in termini di $\omega$, $B$ e $r$.
+c. Se la barra ruota con velocità angolare $\omega$, gli elettroni al suo interno hanno una velocità tangenziale. Trova
+La forza elettromotrice ai capi della sbarra in funzione di $\omega$, $B$ e $r$.
 
-Ora consideriamo le dinamiche di questo sistema in alcune semplici situazioni. Per tutte le parti di seguito,
-trascurare le perdite energetiche dovute a attrito, resistenza e radiazioni.
+Ora considereremo la dinamica di questo sistema in alcune situazioni semplici. Per tutte le parti seguenti, si trascurino le perdite di energia dovute all'attrito, alla resistenza e alla radiazione.
 
-d. In primo luogo, supponiamo che il sistema inizialmente non porti corrente, e l'intero sistema è all'interno di un uniforme
-campo magnetico esterno $B_0$ parallelo all'asse del solenoide. Se all'asta viene data una piccola iniziale
-velocità angolare, la sua velocità angolare oscillerà nel tempo. Trova il periodo di queste oscillazioni.
+d. Innanzitutto, supponiamo che inizialmente il sistema non conduca corrente e che l'intero sistema si trovi all'interno di un uniforme
+Campo magnetico esterno $B_0$ parallelo all'asse della solenoide. Se all'asta viene impressa una piccola velocità angolare iniziale, la sua velocità angolare oscillerà nel tempo. Determina il periodo di queste oscillazioni.
 
-e. Quindi, supponiamo che non ci sia un campo magnetico esterno, $B_0 = 0$, e al tempo $t = 0$, il sistema porta
-corrente $I_0$ e l'asta ha velocità angolare zero.
+e. Successivamente, si supponga che non vi sia alcun campo magnetico esterno, $B_0 = 0$, e che al tempo $t = 0$ il sistema porti
+corrente $I_0$ e l'asta ha velocità angolare nulla.
 
-  i. La velocità angolare dell'asta $\omega(t)$ si avvicina a un valore $\omega_0$ dopo un lungo periodo di tempo. Che cos'è $\omega_0$?
+i. La velocità angolare dell'asta $\omega(t)$ si avvicina a un valore $\omega_0$ dopo molto tempo. Qual è $\omega_0$?
 
-  ii. Trova $\omega(t)/\omega_0$ in termini di $\omega_0$, $t$, $n$ e $\ell$. È possibile utilizzare gli integrali presenti nella scheda di riferimento.
+ii. Determina $\omega(t)/\omega_0$ in funzione di $\omega_0$, $t$, $n$ e $\ell$. Puoi utilizzare gli integrali presenti nel foglio di riferimento.
 
-D'altra parte, la domanda B2 è:
+**Domanda B2 — Fast and Furious**
 
-Un programma spaziale vuole accelerare una nave spaziale di massa finale $m = 100\ \text{kg}$ a velocità relativistiche di
-osservare le stelle lontane. Hanno due proposte da valutare.
+Un programma spaziale vuole accelerare un'astronave con massa finale $m = 100\ \text{kg}$ fino a velocità relativistiche per osservare stelle lontane. Ci sono due proposte da valutare.
 
-a. La loro prima proposta è quella di utilizzare la propulsione tradizionale dei razzi. Un razzo di massa iniziale $m_0$ e finale
-la massa $m$ che espelle il propellente con velocità di scarico $u$ rispetto al razzo raggiungerà una velocità
+a. La loro prima proposta è di utilizzare la propulsione a razzo tradizionale. Un razzo di massa iniziale $m_0$ e massa finale
+La massa $m$ che espelle il propellente con una velocità di scarico $u$ rispetto al razzo raggiungerà una velocità
 
 $$v = u \ln\left(\frac{m_0}{m}\right).$$
 
-Supponiamo che la velocità finale desiderata sia $v_f = 3c/5$. Nella sottoterra di seguito, si trascurano gli effetti relativistici
-e dare le risposte nella forma $10^n$, dove $n$ ha almeno due cifre significative.
+Supponiamo che la velocità finale desiderata sia $v_f = 3c/5$. Nelle sottoparti seguenti, trascurare gli effetti relativistici e fornire le risposte nella forma $10^n$, dove $n$ ha almeno due cifre significative.
 
-  i. Se il razzo ha una velocità di scarico $u = 3.5\ \text{km/s}$, quale deve essere la sua massa di partenza in chilogrammi?
+i. Se il razzo ha una velocità di scarico $u = 3.5\ \text{km/s}$, quale deve essere la sua massa iniziale in chilogrammi?
 
-  ii. Se il propellente si esaurisce a velocità $7.0\ \text{kg/s}$, quanto tempo ci vuole per accelerare, in secoli?
+ii. Se il propellente si esaurisce al tasso di $7.0\ \text{kg/s}$, quanto tempo dura l'accelerazione, in secoli?
 
-iii. Se la densità energetica del combustibile è $2.0\times10^7\ \text{J/kg}$, quanta energia totale è necessaria, in Joules?
+iii. Se la densità energetica del combustibile è $2.0\times10^7\ \text{J/kg}$, quanta energia totale è necessaria, in joule?
 
-Per il resto di questo problema, dovresti considerare la special relativity.
+Per il resto di questo problema, dovrai tenere conto della relatività speciale.
 
-b. Un'altra opzione è quella di utilizzare una nave spaziale con massa costante $m$, propulsa dalla luce prodotta dai laser
-sulla Terra, con potenza totale $P = 6\times10^{12}\ \text{W}$. La luce colpisce uniformemente una vela sulla nave spaziale,
-e riflette dalla vela direttamente verso la Terra. Non si deve attenersi al movimento orbitale della Terra.
-e date tutte le vostre risposte nel quadro della Terra.
+b. Un'altra opzione è utilizzare un'astronave a massa costante $m$, spinta dalla luce prodotta dai laser
+sulla Terra, con potenza totale $P = 6\times10^{12}\ \text{W}$. La luce colpisce uniformemente una vela sulla nave spaziale e si riflette dalla vela direttamente verso la Terra. Si trascuri il moto orbitale della Terra e si forniscano tutte le risposte nel sistema di riferimento terrestre.
 
-  i. Qual è la forza sulla nave spaziale quando la sua velocità è $v$?
+i. Qual è la forza che agisce sulla nave spaziale quando la nave spaziale ha una velocità di $v$?
 
-  ii. Quanto tempo ci vorrà per accelerare la nave spaziale a velocità $v_f = 3c/5$, in secondi? Puoi farlo.
-utilizzare gli integrali della scheda di riferimento.
+ii. Quanto tempo ci vorrà, in secondi, per accelerare la nave spaziale fino alla velocità $v_f = 3c/5$? Puoi utilizzare gli integrali presenti nel foglio di riferimento.
 
-iii. Nel momento in cui la nave spaziale raggiunge questa velocità, quanta energia totale è stata utilizzata per
-Potenziare i laser, a Joules?
+iii. Nel momento in cui l'astronave raggiunge questa velocità, quanta energia totale è stata impiegata per alimentare i laser, in joule?
 
-I seguenti risultati della relatività possono essere utili:
+I seguenti risultati della relatività potrebbero essere utili:
 
-- Il fattore Lorentz è definito come $\gamma = 1/\sqrt{1 - v^2/c^2}$.
+- Il fattore di Lorentz è definito come $\gamma = 1/\sqrt{1 - v^2/c^2}$.
 - Un oggetto di massa $m$ e velocità $v$ ha quantità di moto $p = \gamma m v$ ed energia $E = \gamma m c^2$. Il
-la forza è definita da $F = dp/dt$.
-- La quantità di moto e l'energia della luce sono correlati da $E = pc$.
-- In un telaio $S'$ con velocità $v\hat{x}$ rispetto a un telaio $S$, l'energia e la quantità di moto sono
-$$E' = \gamma(E - v p_x), \qquad p'_x = \gamma(p_x - vE/c^2).$$
+La forza è definita da $F = dp/dt$. - La quantità di moto e l'energia della luce sono legate da $E = pc$. - In un sistema di riferimento $S'$ con velocità $v\hat{x}$ rispetto a un sistema di riferimento $S$, l'energia e la quantità di moto sono $$E' = \gamma(E - v p_x), \qquad p'_x = \gamma(p_x - vE/c^2).$$
 
-La domanda B3  Messaggeri stellari
+**Domanda B3 — Messaggeri Stellati**
 
-Nel 1987, la luce della supernova SN1987A fu rilevata dai telescopi sulla Terra. La supernova
-si è verificata nella Grande Nuvola di Magellano, a una distanza $d = 1.5\times10^{21}\ \text{m}$, rendendola la più vicina
-secoli. Le osservazioni di questo evento ci dicono una notevole quantità di particelle elementari.
+Nel 1987, la luce della supernova SN1987A fu rilevata da telescopi sulla Terra. La supernova si verificò nella Grande Nube di Magellano, a una distanza di $d = 1.5\times10^{21}\ \text{m}$, il che la rende la più vicina da secoli. Le osservazioni di questo evento ci rivelano una quantità notevole di informazioni sulle particelle elementari.
 
-a. Sia la luce che i neutrini sono stati prodotti nel nucleo della supernova. I neutrini sono elementari.
-particelle che interagiscono estremamente debolmente con la materia ordinaria. I rilevatori sulla Terra hanno visto alcuni
-una dozzina di questi neutrini, in una esplosione che si è verificata circa $T = 3$ ore prima dell' arrivo della luce.
+a. Sia la luce sia i neutrini furono prodotti nel nucleo della supernova. I neutrini sono elementari.
+Particelle che interagiscono in modo estremamente debole con la materia ordinaria. I rivelatori sulla Terra hanno osservato poche decine di questi neutrini, in un burst avvenuto circa $T = 3$ ore prima dell'arrivo della luce.
 
-  i. Una spiegazione di queste osservazioni è che la velocità dei neutrini $v$ era più veloce della velocità
-di luce $c$, violare la relatività speciale. Se è così, trovare $v - c$ in m/s.
+i. Una spiegazione di queste osservazioni è che la velocità dei neutrini $v$ era superiore alla velocità della luce $c$, violando la relatività ristretta. Se così fosse, determina $v - c$ in m/s.
 
-  ii. Un'altra spiegazione è che la luce è stata rallentata dal gas nel sistema solare, mentre
-i neutrini si muovevano sempre a velocità $c$. Supponiamo che il sistema solare abbia un indice uniforme di
-rifrazione $n$ in un raggio $D = 10^{13}\ \text{m}$. Qual è la definizione di $n$ per spiegare il ritardo di tempo?
+ii. Un'altra spiegazione è che la luce fu rallentata dal gas presente nel sistema solare, mentre i neutrini si muovevano sempre alla velocità $c$. Supponiamo che il sistema solare abbia un indice di rifrazione uniforme $n$ entro un raggio $D = 10^{13}\ \text{m}$. Quanto dovrebbe essere $n$ per spiegare il ritardo temporale?
 
-Nessuna di queste spiegazioni sembra plausibile; l'esplicazione moderna accettata è che la
-la luce è stata intrappolata per un po' all'interno della supernova, mentre i neutrini sono stati in grado di lasciare
-- Non appena. Pertanto, per il resto di questo problema si dovrebbe assumere che la relatività speciale si applique.
-I risultati riportati nella pagina precedente possono essere utili.
+Nessuna di queste spiegazioni sembra plausibile; la spiegazione moderna accettata è che la luce sia rimasta intrappolata per un certo tempo all'interno della supernova, mentre i neutrini sono riusciti a uscire immediatamente. Pertanto, per il resto di questo problema, dovresti supporre che la relatività speciale valga. I risultati elencati nella pagina precedente potrebbero essere utili.
 
-I neutrini non sono arrivati tutti in una volta. Il primo è arrivato con un'energia di circa $E_1 = 40\ \text{MeV}$,
-L'ultima è arrivata circa $t = 10\ \text{s}$ più tardi con un'energia di circa $E_2 = 20\ \text{MeV}$.
+I neutrini non sono arrivati tutti insieme. Il primo è arrivato con un'energia di circa $E_1 = 40\ \text{MeV}$, e l'ultimo è arrivato circa $t = 10\ \text{s}$ più tardi con un'energia di circa $E_2 = 20\ \text{MeV}$.
 
-b. Una delle spiegazioni di queste osservazioni è che i neutrini hanno una piccola massa $m$, in modo che quando
-se hanno energia $E \gg mc^2$, la loro velocità $v$ è leggermente più lenta della velocità della luce.
+b. Una spiegazione di queste osservazioni è che i neutrini hanno una piccola massa $m$, cosicché quando essi
+Hanno energia $E \gg mc^2$; la loro velocità $v$ è leggermente inferiore a quella della luce.
 
-  i. Trova un'espressione approssimativa per $c - v$, per l'ordine non triviale di riferimento in $mc^2/E$.
+i. Trova un'espressione approssimata per $c - v$, all'ordine non banale principale in $mc^2/E$.
 
-  ii. Sfruttando le informazioni di cui sopra, si stima numericamente la massa dei neutrini $m$, in unità di $\text{eV}/c^2$.
+ii. Utilizzando le informazioni sopra riportate, stimare numericamente la massa del neutrino $m$, in unità di $\text{eV}/c^2$.
 
-c. Un'altra spiegazione è che i neutrini non viaggiavano in linee rette, ma erano deviati
-dal campo magnetico intergalattico. Supponiamo che questo campo sia uniforme, $B = 10^{-13}\ \text{T}$, e diretto
-perpendicolare alla linea che unisce la Terra e la supernova, e che i neutrini hanno carica $q = \epsilon e$.
+c. Un'altra spiegazione è che i neutrini non hanno viaggiato in linea retta, ma sono stati deviati.
+dal campo magnetico intergalattico. Si supponga che questo campo sia uniforme, $B = 10^{-13}\ \text{T}$, e diretto perpendicolarmente alla linea che unisce la Terra e la supernova, e che i neutrini abbiano carica $q = \epsilon e$.
 
-  i. Se un neutrino ha una quantità di moto $p$, allora in presenza del campo magnetico, viaggia in un
-circolo di raggio $r = p/(qB) \gg d$ e il suo percorso verso la Terra ha una lunghezza totale $\ell$. Trova un
-espressione approssimativa per $\ell - d$, all'ordine non triviale di riferimento in $d/r$.
+i. Se un neutrino ha una quantità di moto $p$, allora, in presenza del campo magnetico, si muove lungo una circonferenza di raggio $r = p/(qB) \gg d$, e il suo percorso verso la Terra ha una lunghezza totale $\ell$. Trova un'espressione approssimata per $\ell - d$, fino all'ordine non banale principale in $d/r$.
 
-  ii. Usando le informazioni di cui sopra, e assumendo che i neutrini siano ultrarrelativistici, numericamente
-stimare il carico $q$ (in unità di $e$) richiesto per spiegare lo spread nei tempi di arrivo.
+ii. Utilizzando le informazioni sopra riportate e supponendo che i neutrini siano ultrarelativistici, stimare numericamente la carica $q$ (in unità di $e$) necessaria per spiegare la dispersione nei tempi di arrivo.
 
 <!--fig:start-->
 ![[_attachments/2023_USAPhO/2023_USAPhO_p7_f5.png]]
-*Quattro stadi motore termico pistone*
+*Quattro fasi di un motore termico a pistoni*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2023_USAPhO/2023_USAPhO_p9_f6.png]]
-*Solenoide con astra rotante e anello conduttore *
+*Solenoide con asta rotante e anello conduttore*
 <!--fig:end-->
 
 **Topic:** [[Thermodynamics]], [[Electromagnetic Induction]], [[Special Relativity]]

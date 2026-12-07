@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 2005 Locale — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/conservation-of-energy,argomento/meccanica,difficolta/3,multidisciplina/mono,object/inclined-plane,object/rod"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Argentina 2005 Locale — Quesito 1" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/conservation-of-energy,argomento/meccanica,difficolta/3,multidisciplina/mono,object/inclined-plane,object/rod,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -50,22 +50,14 @@ c) El número de vueltas que dio el bastón
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT1 Sciatore e bastone (MCU)**
+**PT1 Sciatore e bastoncino (MCU)**
 
-PT1. San Miguel, Tucumán. Blu. 
+PT1. San Miguel, Tucumán. Azul.
  
-Uno sciatore che pesa 70 grammi
-kr
-cerca di impressionare un gruppo di persone facendo la seguente cosa:
-Fatto: con una velocità iniziale di 1 m/s (punto A) si scivola per la pendenza. C' è un tratto (da B a C)
-che presenta una certa rugosità, con un coefficiente di attrito di 0,73. Al punto D la sua velocità 
-La cosa più impressionante di questo è che passando per il punto A, lancia un bastone che acquista un
-MCU con velocità angolare di 14,6 rad/s. Al punto D lo sciatore vede il bastone proprio sopra di
-La testa e, qualche metro dopo, lo prende per lo stesso posto da cui lo aveva preso quando lo buttava. El 
-centro di massa del bastone raggiunge una altezza massima di 25 m. Calcolare: 
-a) Distanza BC 
-b) La velocità iniziale del bastone 
-c) Il numero di giri effettuati dal bastone
+Uno sciatore che pesa 70 g kr cerca di impressionare un gruppo di persone compiendo la seguente impresa: con una velocità iniziale di 1 m/s (punto A) scivola lungo il pendio. C'è un tratto (da B a C) che presenta una certa ruvidità, in cui il coefficiente di attrito è 0,73. Nel punto D la sua velocità è di 11 m/s. La cosa impressionante è che, passando per il punto A, lancia un bastone che acquisisce un MCU con una velocità angolare di 14,6 rad/s. Nel punto D lo sciatore vede il bastone proprio sopra la propria testa e, qualche metro dopo, lo afferra nello stesso punto in cui lo teneva quando lo ha lanciato. Il centro di massa del bastone raggiunge un'altezza massima di 25 m. Calcolare:
+a) La distanza BC
+b) La velocità iniziale del bastone
+c) Il numero di giri compiuti dal bastone
 
 
 <!--fig:start-->
@@ -80,22 +72,14 @@ c) Il numero di giri effettuati dal bastone
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PT1 Skiing and walking (MCU)**
+**PT1 Skier and Pole (MCU)**
 
-PT1. San Miguel, Tucumán. Blue, please. 
+PT1. San Miguel, Tucumán. Blue.
  
-A skier weighing 70 g
-kr
-He tries to impress a group of people by doing the following:
-Fate: at an initial speed of 1 m/s (Point A) it slides down the slope. There 's a section (B to C)
-which has a certain roughness where the coefficient of friction is 0.73. At point D your speed 
-The most impressive thing about this is that when you pass through point A you throw a stick that acquires a
-MCU with an angular speed of 14,6 rad/s. At point D the skier sees the stick right above 
-He's got his head and a few feet later he's caught by the same place he had his ass from when he threw it. El 
-The centre of mass of the rod shall reach a maximum height of 25 m. Calculation: 
-(a) The distance BC 
-(b) The initial rod speed 
-(c) The number of turns made by the rod
+A skier weighing 70 g kr tries to impress a group of people by performing the following feat: starting with an initial speed of 1 m/s (Point A), the skier slides down the slope. There is a section (from B to C) with a certain degree of roughness, where the coefficient of friction is 0.73. At point D, the skier's speed is 11 m/s. What is impressive about this is that, as the skier passes through point A, the skier throws a ski pole, which acquires a momentary center of rotation with an angular velocity of 14.6 rad/s. At point D, the skier sees the pole just above their head, and a few meters later, the skier catches the pole at the same point where they had been holding it when they threw it. The center of mass of the pole reaches a maximum height of 25 m. Calculate:
+a) The BC distance
+b) Initial stick speed
+c) The number of turns the stick made
 
 
 <!--fig:start-->
@@ -141,28 +125,22 @@ sumergido del cuerpo y el volumen total del cuerpo
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Continuity Equation (metodo)|Continuity Equation]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Block (object)|Block]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT2 Caneria per oggetti di legno (Bernoulli)**
+**PT2 Caneria con oggetto di legno (Bernoulli)**
 
-PT2. San Miguel, Tucumán. Blu. 
+PT2. San Miguel, Tucumán. Azul.
  
-Si dispone di un canale in cui si trova un oggetto di legno (come indica la figura). Tra le 
-Piano e legno, la friczione è sconsiderata. L'oggetto occupa l'intera sezione trasversale. Una parte
-La canalizzazione è immersa in acqua. In A la sezione trasversale ha un raggio di 4 cm e in B il
-il raggio è di 1 cm. 
-a) Calcolare la forza che agisce sull'oggetto 
-b) Connettere l'estremità sinistra del tubo ad una fonte di alimentazione idrica (con corrente di corrente)
-La pressione è costante. In A la pressione risultante è di 7.106 Pa e la
-velocità del liquido è di 3,5 m/s. Calcolare in queste circostanze la forza che agisce su 
-l'oggetto. 
-c) Dopo un certo tempo l'oggetto di legno esce dal tubo. Quando è in equilibrio, cosa?
-- Sta succedendo? (Flotto, flotante-semismergente o affondato). Si tenga conto del rapporto di volume 
-immersione corporea e volume totale del corpo
+Si consideri un tubo all'interno del quale si trova un oggetto di legno (come indicato nella figura). Tra il tubo e il legno, l'attrito è trascurabile. L'oggetto occupa l'intera sezione trasversale. Una parte del tubo è immersa nell'acqua. In A, la sezione trasversale ha un raggio di 4 cm, mentre in B il raggio è di 1 cm.
+a) Calcoli la forza che agisce sull'oggetto
+b) Collegare l'estremità sinistra della tubazione a una fonte di approvvigionamento idrico (con portata
+costante) esercitando una pressione costante. In A, la pressione risultante è di 7,106 Pa e la velocità del liquido è di 3,5 m/s. Calcolare, in queste condizioni, la forza che agisce sull'oggetto.
+c) Dopo un po' di tempo, l'oggetto di legno esce dal tubo. Quando è in equilibrio, cosa
+Succede? (Galleggia, galleggia semisommerso o affonda). Tenga presente la relazione tra il volume immerso del corpo e il volume totale del corpo.
 
 
 <!--fig:start-->
@@ -172,27 +150,21 @@ immersione corporea e volume totale del corpo
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Continuity Equation (metodo)|Continuity Equation]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Block (object)|Block]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PT2 Canaria for wood (Bernoulli)**
+**PT2 Caneria with wooden object (Bernoulli)**
 
-PT2. San Miguel, Tucumán. Blue, please. 
+PT2. San Miguel, Tucumán. Blue.
  
-A pipe is used to hold a wooden object (as shown in the figure). Between the 
-The friction is despicable. The object occupies the entire cross section. A part of it .
-The water from the pipeline is submerged in water. In A the cross section has a radius of 4 cm and in B the
-The radius is 1 cm. 
-(a) Calculate the force acting on the object 
-(b) The left end of the pipe is connected to a water supply source (with flow 
-The pressure is constant. In A the resulting pressure is 7.106 Pa and the
-The speed of the liquid is 3,5 m/s. Calculate under these circumstances the force acting on
-the object. 
-(c) After a while the wood object leaves the pipe. When you're in balance what?
-is it happening? (Float, semi-submerged or sinking) Consider the ratio of volume 
-body submerged and total body volume
+There is a pipe containing a wooden object (as shown in the figure). Between the pipe and the wood, the friction is negligible. The object occupies the entire cross-section. Part of the pipe is submerged in water. At A, the cross-section has a radius of 4 cm, and at B, the radius is 1 cm.
+a) Calculate the force acting on the object
+b) The left end of the pipe is connected to a water supply source (with flow rate
+constant) exerting constant pressure. At A, the resulting pressure is 7.106 Pa and the fluid velocity is 3.5 m/s. Under these conditions, calculate the force acting on the object.
+c) After some time, the wooden object comes out of the pipe. When it is in equilibrium, what
+What happens? (It floats, floats semi-submerged, or sinks). Take into account the relationship between the submerged volume of the body and the total volume of the body.
 
 
 <!--fig:start-->
@@ -202,12 +174,12 @@ body submerged and total body volume
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Continuity Equation (metodo)|Continuity Equation]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Block (object)|Block]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 2005 Locale — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Elettromagnetismo,topic/circuits,argomento/elettromagnetismo,difficolta/3,multidisciplina/multi,object/resistor,object/switch,object/calorimeter"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Argentina 2005 Locale — Quesito 3" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Elettromagnetismo,topic/circuits,argomento/elettromagnetismo,difficolta/3,multidisciplina/multi,object/resistor,object/switch,object/calorimeter,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -247,21 +219,9 @@ R2 = 4Ω
 
 **PT3 Circuito e temperatura del piombo**
 
-PT3. San Miguel, Tucumán. Blu. 
+PT3. San Miguel, Tucumán. Azul.
  
-Il circuito seguente è disponibile (vedi figura). Si chiude il interruttore per 40 anni e poi si apre secondo 
-dati per calcolare la temperatura finale del piombo (Ricorda che il sistema acqua-piombo-copro solo 
-(R3 è uno scambio di calore con l'ambiente) 
-Datati: 
-Volare. 1 litro di acqua
-Ce di Pb 0,031 cal/g°C 
-Ce del Cu 0,093 cal/g°C 
-T di acqua 20 °C 
-Il peso del Cu è di 2,5 Kg 
-Il peso del Pb è di 2,5 Kg 
-R1 = 3Ω 
-R totale di R2 e R3 = 2Ω 
-R2 = 4Ω
+Se si dispone del seguente circuito (vedi figura). Se si chiude l'interruttore per 40 s e poi si apre, in base ai dati forniti calcolare la temperatura finale del piombo (si tenga presente che nel sistema acqua-piombo-rame solo R3 è in interazione; si trascura lo scambio termico con l'ambiente). Dati: volume dell'acqua 1 litro, Ce del Pb 0,031 cal/g°C, Ce del Cu 0,093 cal/g°C, To dell'acqua 20 °C, massa del Cu pari a 2,5 kg, massa del Pb pari a 2,5 kg, R1 = 3 Ω, resistenza totale di R2 e R3 = 2 Ω, R2 = 4 Ω.
 
 
 <!--fig:start-->
@@ -276,23 +236,11 @@ R2 = 4Ω
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PT3 Lead circuit and temperature**
+**PT3 Lead Circuit and Temperature**
 
-PT3. San Miguel, Tucumán. Blue, please. 
+PT3. San Miguel, Tucumán. Blue.
  
-The following circuit is available (see figure). You close the switch for 40s and then open it accordingly.
-Data to calculate final lead temperature (Note that the water-lead-copper system only 
-They are interacting with R3 and heat exchange with the environment is being disregarded) 
-The data: 
-Flying . 1 litre of water 
-The Pb ce is 0,031 cal/g°C 
-The value of the cu 0,093 cal/g°C 
-The water content of the water 20 °C 
-The Cu's mass is 2.5 Kg.
-The mass of the Pb is 2.5 Kg 
-R1 = 3Ω 
-R total of R2 and R3 = 2Ω 
-R2 = 4Ω
+The following circuit is available (see figure). The switch is closed for 40 s and then opened; based on the data, calculate the final temperature of the lead (note that the water-lead-copper system is only interacting with R3, and heat exchange with the environment is neglected). Data: water volume 1 liter, Ce of Pb 0.031 cal/g°C, Ce of Cu 0.093 cal/g°C, water To 20 °C, copper mass 2.5 kg, lead mass 2.5 kg, R1 = 3 Ω, total resistance of R2 and R3 = 2 Ω, R2 = 4 Ω.
 
 
 <!--fig:start-->
@@ -369,45 +317,28 @@ Figura A
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT4 Circuito DC con regole di Kirchhoff**
+**PT4 Circuito DC con le leggi di Kirchhoff**
 
-PT4. Rio Segundo, Córdoba. Blu. 
+PT4. Río Segundo, Córdoba. Azul.
  
-I circuiti a corrente continua semplici includono elementi come batterie, resistori e
-I sistemi di accelerazione sono diversi. 
-L'analisi di questi circuiti è semplificata utilizzando le regole di Kirchhoff, che 
-Le leggi sulla conservazione dell'energia e della carica. 
-La maggior parte dei circuiti analizzati è presumibilmente in stato di stabilità, il che significa che 
-Le correnti sono di dimensioni e direzioni costanti. 
-I circuiti semplici possono essere analizzati usando la legge di Ohm e le regole per le combinazioni 
-in serie e in parallelo a resistori. Molto spesso, tuttavia, non è possibile ridurre un'incidenza di
-circuito a un solo lacci. La procedura per analizzare circuiti più complessi è molto più semplice 
-l'uso delle regole sopra menzionate. 
+I circuiti in corrente continua semplici comprendono elementi quali batterie, resistori e condensatori in varie combinazioni. L'analisi di questi circuiti viene semplificata mediante l'uso delle regole di Kirchhoff, che derivano dalle leggi di conservazione dell'energia e della carica. Si presume che la maggior parte dei circuiti analizzati si trovi in regime stazionario, il che significa che le correnti hanno intensità e direzione costanti. I circuiti semplici possono essere analizzati utilizzando la legge di Ohm e le regole per le combinazioni in serie e in parallelo dei resistori. Molto spesso, tuttavia, non è possibile ridurre un circuito a un unico maglia. La procedura per analizzare circuiti più complessi viene notevolmente semplificata dall'uso delle regole sopra menzionate.
  
-In questo problema viene chiesto di armare un circuito secondo le condizioni che vi vengono presentate e
-risolve gli articoli proposti. Per il circuito di figura A si chiede di calcolare il valore delle
-i1, i2 e i3 correnti. 
-Considera un circuito a quattro resistenze. Le resistenze sono R1, R2, R3 e R4 e sono collegate da 
-in modo che: 
+In questo problema ti si chiede di assemblare un circuito secondo le condizioni che ti vengono presentate e di risolvere gli item proposti. Per il circuito della figura A, si chiede di calcolare il valore delle correnti i1, i2 e i3. Si consideri un circuito con quattro resistenze. Le resistenze sono R1, R2, R3 e R4 e sono collegate in modo che:
  
-∗ 
-R1 e R2 sono in serie
-∗ 
-R3 e R4 sono in serie 
+∗ R1 e R2 sono in serie ∗ R3 e R4 sono in serie
  
-La resistenza interna è nulla. 
+La resistenza interna è nulla.
  
-a. Disegnare il circuito corrispondente. 
-In parallelo e un f.e.m. di 6V in parallelo con queste. 
+a. Disegnare il circuito corrispondente.
+In parallelo e una f.e.m. di 6 V in parallelo con queste.
 
  
  
-b. Disegnare sul circuito un amperimetro per misurare i1, i2, i3 e i4. 
-c. Si la iT = 1A. Qual è il valore di resistenza totale RT? 
-d. Si R1 = 20 Ω ∧ R2  = 28 Ω . Qual è il valore di i1 e i2? 
-e. R3 = R4 Qual è il valore di R3? ¿i3 e i4? 
-f. Calcolare il valore di V1, V2, V3, V4, V12, V34 e VT. 
-g. Disegna un voltometro per misurare V1, V4, V12 e VT. 
+b. Disegnare nel circuito un amperometro per misurare i1, i2, i3 e i4.
+c. Se iT = 1A, qual è il valore della resistenza totale RT?
+d. Sia R1 = 20 Ω e R2 = 28 Ω. Qual è il valore di i1 e i2?
+e. R3 = R4 Qual è il valore di R3? i3 e i4?
+f. Calcolare il valore di V1, V2, V3, V4, V12, V34 e VT. g. Disegna un voltmetro per misurare V1, V4, V12 e VT.
  
 Figura A
 
@@ -460,6 +391,10 @@ Figure A
 <!--fig:start-->
 ![[cuadernillo_2005_p04_f1.png]]
 <!--fig:end-->
+**Topic:** [[Circuits]]
+**Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Resistor (object)|Resistor]], [[Battery (object)|Battery]], [[Galvanometer (object)|Galvanometer]]
 
 
 
@@ -581,158 +516,102 @@ x(cm)
 **PT5 Caduta libera per fotografia (gravità)**
 
 PT5. Río Segundo, Córdoba. Azul.
-
-Un ricercatore decise di verificare le leggi che governano la caduta dei corpi. A tale scopo, lasciò cadere una borsa pesante e ne scattò una fotografia con flash multiplo a intervalli di
-30
-1 s. Ingrandì la foto, in modo tale che la scala fosse 1:1, e ottenne un'immagine come quella rappresentata nella figura corrispondente a questo problema.
-Con l'aiuto di un righello e di una calcolatrice, soltanto, riuscì a determinare il valore della gravità, la variazione della posizione e della velocità nel tempo.
-
+ 
+Un ricercatore decise di verificare le leggi che governano la caduta dei corpi. A tal fine, lasciò cadere un sacco pesante e gli scattò una fotografia a lampi multipli a intervalli di 30 1 s. Ingrandì la foto in modo che la scala fosse 1:1 e ottenne un'immagine come quella rappresentata nella figura corrispondente a questo problema. Con l'aiuto di un righello e di una calcolatrice, e soltanto di questi, riuscì a determinare il valore della gravità, la variazione della posizione e della velocità nel tempo.
+ 
 1. Perché pensi che abbia preso una borsa pesante?
-2. Misura la posizione della pallina in ogni istante di tempo e completa la tabella 1.
-3. Rappresenta i dati tabulati in un grafico cartesiano, dove porrai sull'asse orizzontale il tempo trascorso (t) e su quello verticale lo spazio percorso (x) [ prendi per t, unità di
-30
-1 ].
-Che tipo di grafico si ottiene?
-4. Potresti determinare, a partire dal grafico precedente, come è la dipendenza della posizione rispetto al tempo per un corpo che cade?
-
-Il ricercatore riuscì anche a determinare la velocità del corpo facendo il seguente ragionamento:
-si può stimare la velocità del mobile in qualsiasi posizione (per esempio, la quinta), calcolando la velocità media dell'intervallo compreso tra la posizione precedente e quella successiva (ossia, tra la quarta e la sesta posizione). Così, abbiamo che:
+2. Misura la posizione della palla in ogni istante di tempo e completa la tabella 1.
+3. Rappresenta i dati tabulati in un grafico cartesiano, in cui porrai sull'asse orizzontale il
+tempo trascorso (t) e sull'asse verticale lo spazio percorso (x) [per t, unità di 30 1]. Che tipo di grafico si ottiene? 4. Potresti determinare, a partire dal grafico precedente, com'è la dipendenza della posizione dal tempo per un corpo in caduta?
+ 
+Il ricercatore è riuscito anche a determinare la velocità del corpo seguendo il ragionamento seguente: si può stimare la velocità del mobile in qualsiasi posizione (ad esempio, nella quinta), calcolando la velocità media dell'intervallo compreso tra la posizione precedente e quella successiva (ossia tra la quarta e la sesta posizione). Pertanto, abbiamo che:
  
                                   
-5 m
-V
-=
-4
-6
-4
-6 t t x x
-−
-−
- = s cm
-30
-/
-2
-7,8
- = 130,5 s cm
+5 m V = 4 6 4 6 t t x x − − = s cm 30 / 2 7,8 = 130,5 s cm
+ 
+5. È ragionevole il modo in cui il ricercatore ha stimato la velocità in ciascuna posizione? Per
+Cosa? 6. Seguendo la stessa procedura, completa la tabella 2. 9 Ω 9 Ω 3 Ω 4 V 8 V 16 i3 i1 i2
 
-5. È ragionevole il modo in cui il ricercatore ha stimato la velocità in ciascuna posizione? Perché?
-6. Proseguendo con lo stesso procedimento, completa la tabella 2.
-9 Ω
-9 Ω
-3 Ω
-4 V
-8 V
-16 i3 i1 i2
-
-
-
-7. Rappresenta i dati tabulati in un grafico cartesiano, ponendo sull'asse orizzontale il tempo trascorso e su quello verticale la velocità. Che tipo di grafico si ottiene?
-8. Potresti determinare, a partire dal grafico precedente, come dipende la velocità dal tempo per un corpo che cade?
-9. Quanto vale l'accelerazione del corpo? Come si relazione questo valore con l'equazione trovata al punto 4?
-
-
-
-t(s)
-t2(s2)
-x(cm)
-0
-0
-0
-1/30
-
-
+ 
+ 
+7. Rappresenta i dati tabulati in un grafico cartesiano, collocando sull'asse orizzontale il
+tempo trascorso e, sull'asse verticale, la velocità. Che tipo di grafico si ottiene? 8. Potresti determinare, a partire dal grafico precedente, com'è la dipendenza della velocità dal tempo per un corpo in caduta? 9. Quanto vale l'accelerazione del corpo? Come si relaziona questo valore con l'equazione trovata nel punto 4?
+ 
+ 
+ 
+t(s) t2(s2) x(cm) 0 0 0 1/30
+ 
+ 
 2/30
-
-
+ 
+ 
 3/30
-
-
+ 
+ 
 4/30
-
-
+ 
+ 
 5/30
-
-
+ 
+ 
 6/30
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Ball (object)|Ball]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
 **PT5 Free fall by photography (gravity)**
 
-PT5. Río Segundo, Córdoba. Azul.
-
-A researcher decided to verify the laws governing the fall of bodies. To do this, he dropped a heavy bag and took a multiple-flash photograph of it at intervals of
-30
-1 s. He enlarged the photo, in such a way that the scale was 1:1, and obtained an image like the one represented in the figure corresponding to this problem.
-With the help of a ruler and calculator only, he managed to determine the value of gravity, the variation of position and of velocity over time.
-
-1. Why do you think he took a heavy bag?
-2. Measure the position of the ball at each instant of time and complete table 1.
-3. Represent the tabulated data in a Cartesian graph, where you will put the elapsed time (t) on the horizontal axis and the distance traveled (x) on the vertical axis [take for t, units of
-30
-1 ].
-What type of graph is obtained?
-4. Could you determine, from the previous graph, how the dependence of position on time is for a body that falls?
-
-The researcher also managed to determine the velocity of the body by making the following reasoning:
-the velocity of the moving object can be estimated at any position (for example, the fifth), by calculating the average velocity of the interval between the previous and subsequent position (that is, between the fourth and sixth position). Thus, we have that:
+PT5. Río Segundo, Córdoba. Blue.
+ 
+A researcher decided to test the laws governing the fall of bodies. To do so, they dropped a heavy bag and took a multiple-exposure photograph of it at 30 1 s intervals. They enlarged the photograph so that the scale was 1:1 and obtained an image like the one shown in the figure corresponding to this problem. Using only a ruler and a calculator, they managed to determine the value of gravity and the variation of position and velocity over time.
+ 
+1. Why do you think they took a heavy bag?
+2. Measure the position of the ball at each instant in time and complete Table 1.
+3. Represent the tabulated data in a Cartesian graph, where you will place the  on the horizontal axis
+Elapsed time (t) on the horizontal axis and distance traveled (x) on the vertical axis [for t, use 30 1 units]. What type of graph is obtained? 4. Could you determine, from the previous graph, what the dependence of position on time is like for a falling body?
+ 
+The researcher also managed to determine the body's speed by reasoning as follows: the speed of the moving object at any position (for example, the fifth position) can be estimated by calculating the average speed over the interval between the preceding and succeeding positions (that is, between the fourth and sixth positions). Thus, we have that:
  
                                   
-5 m
-V
-=
-4
-6
-4
-6 t t x x
-−
-−
- = s cm
-30
-/
-2
-7.8
- = 130.5 s cm
+5 m V = 4 6 4 6 t t x x − − = s cm 30 / 2 7,8 = 130,5 s cm
+ 
+5. Is the way the researcher estimated the speed at each position reasonable? By
+What? 6. Continuing with the same procedure, complete Table 2. 9 Ω 9 Ω 3 Ω 4 V 8 V 16 i3 i1 i2
 
-5. Is the way the researcher estimated the velocity at each position reasonable? Why?
-6. Following the same procedure, complete table 2.
-9 Ω
-9 Ω
-3 Ω
-4 V
-8 V
-16 i3 i1 i2
-
-
-
-7. Represent the tabulated data in a Cartesian graph, placing the elapsed time on the horizontal axis and the velocity on the vertical axis. What type of graph is obtained?
-8. Could you determine, from the previous graph, how the velocity depends on time for a falling body?
-9. What is the acceleration of the body? How is this value related to the equation found in item 4?
-
-
-
-t(s)
-t2(s2)
-x(cm)
-0
-0
-0
-1/30
-
-
+ 
+ 
+7. Represent the tabulated data in a Cartesian graph, placing on the horizontal axis the
+On the horizontal axis, elapsed time, and on the vertical axis, velocity. What type of graph is obtained? 8. Could you determine, from the previous graph, what the dependence of velocity on time is for a falling body? 9. What is the value of the body's acceleration? How does this value relate to the equation found in item 4?
+ 
+ 
+ 
+t(s) t2(s2) x(cm) 0 0 0 1/30
+ 
+ 
 2/30
-
-
+ 
+ 
 3/30
-
-
+ 
+ 
 4/30
-
-
+ 
+ 
 5/30
-
-
+ 
+ 
 6/30
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Ball (object)|Ball]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 
@@ -820,7 +699,7 @@ Sistema 2
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Block (object)|Block]], [[Rope/String (object)|Rope/String]], [[Pulley (object)|Pulley]]
+**Objects:** [[Block (object)|Block]], [[Rope-String (object)|Rope/String]], [[Pulley (object)|Pulley]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
@@ -828,73 +707,45 @@ Sistema 2
 
 **PT6 Leggi di Newton (sistemi)**
 
-PT6. Rio Segundo, Córdoba. Blu. 
+PT6. Río Segundo, Córdoba. Azul.
  
-Nel 1610, Galileo Galilei (1564-1642), discutendo del movimento, giunse ad un importante punto di vista.
-Conclusione: un corpo può muoversi senza alcuna forza che agisca su di esso. L'unico movimento.
-possibile in assenza di forze è il rettilineo e uniforme, cioè a velocità costante in modulo 
-e indirizzo. 
-Nel 1685, Isaac Newton formulava correttamente il principio di inerzia: un corpo rimarrà in
-a riposo o in movimento rettilineo uniforme, a meno che non vi sia una forza che agisca su di lui. 
-La seconda legge di Newton dice che: la somma vettoriale delle forze applicate a un
-Il corpo (risultante) produce un'accelerazione con lo stesso senso e direzione. La sua volta, la
-l'accelerazione acquisita dal corpo è inversamente proporzionale alla sua massa. 
+Nel 1610, Galileo Galilei (1564-1642), discutendo del moto, giunse a un'importante conclusione: un corpo può muoversi senza che alcuna forza agisca su di esso. L'unico moto possibile in assenza di forze è il moto rettilineo uniforme, cioè a velocità costante in modulo e direzione. Nel 1685, Isaac Newton formulò correttamente il principio di inerzia: un corpo rimarrà in quiete o in moto rettilineo uniforme, a meno che una forza non agisca su di esso. La seconda legge enunciata da Newton stabilisce che: la somma vettoriale delle forze applicate a un corpo (risultante) produce un'accelerazione con lo stesso verso e la stessa direzione. A sua volta, l'accelerazione (a) che il corpo acquisisce è inversamente proporzionale alla sua massa.
  
-Questa legge si esprime in simboli come:
+Questa legge è espressa con i seguenti simboli:
  
-a
-m
-Faplic
-⋅
-=
-∑
+a m Faplic ⋅ = ∑
  
  
-t(s) 
-v(cm/s) 
-0 
-0 
-1/30 
+t(s) v(cm/s) 0 0 1/30
  
-2/30 
+2/30
  
-3/30 
+3/30
  
-4/30 
+4/30
  
-5/30 
+5/30
  
-6/30 
+6/30
  
-Tabella 1
-Tabella 2
+Tabella 1 Tabella 2
 
  
  
-Questa è un'equazione vettoriale che può essere scritta come due equazioni scalari sugli assi x e y, 
-che è come si usa di solito: 
+Questa è un'equazione vettoriale che può essere scritta come due equazioni scalari sugli assi x e y, che è il modo in cui si usa di solito:
  
-                             Σ Fx = m . ax                 Σ Fy = m . ay      
+Σ Fx = m . ax Σ Fy = m . ay
  
-La terza legge di Newton: ogni volta che un corpo esercita una forza F su un corpo,
-il primo impone una forza sul primo, di valore uguale e in senso contrario a F. 
+La terza legge enunciata da Newton: ogni volta che un corpo esercita una forza F su un altro corpo, quest'ultimo applica sul primo una forza di uguale intensità e di verso opposto a F.
  
-In simboli: 
-                                   F12 = - F21  
+In simboli: F12 = - F21
  
-Sistema 1 
-Il sistema della figura si sposta a 0,5 
-2s
-m   . Il piatto che si appende ha una massa di 
-2kg. Il blocco che suppone sulla superficie orizzontale ha una massa di 4 kg. Quanto vale la tensione di 
-la corda? Quanto vale la forza di ruggine? Quanto vale la reazione normale sul blocco A? 
+Sistema 1 Il sistema della figura scorre con un'accelerazione di 0,5 m/s². Il piattello sospeso ha una massa di 2 kg. Il blocco a contatto con la superficie orizzontale ha una massa di 4 kg. Quanto vale la tensione della fune? Quanto vale la forza di attrito? Quanto vale la reazione normale sul blocco A?
  
-Sistema 2 
-Dal momento che il sistema seguente determina la massa che esercita una forza P1 sulla barra, al punto 
-indicato. All'altra estremità c'è un peso appeso di 1 kgf. 
+Sistema 2 Dato il seguente sistema, determini la massa su cui la forza P1 esercita un'azione sulla barra, nel punto indicato. All'altra estremità è appeso un peso di 1 kgf.
  
  
-Sistema 1 
+Sistema 1
  
  
  
@@ -904,7 +755,7 @@ Sistema 2
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Block (object)|Block]], [[Rope/String (object)|Rope/String]], [[Pulley (object)|Pulley]]
+**Objects:** [[Block (object)|Block]], [[Rope-String (object)|Rope/String]], [[Pulley (object)|Pulley]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -959,10 +810,12 @@ System 2
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Block (object)|Block]], [[Rope/String (object)|Rope/String]], [[Pulley (object)|Pulley]]
+**Objects:** [[Block (object)|Block]], [[Rope-String (object)|Rope/String]], [[Pulley (object)|Pulley]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Argentina 2005 Locale — Quesito 7" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,topic/thermodynamics,argomento/termodinamica,difficolta/4,multidisciplina/multi,object/cylinder,object/tank-container"></span>
+
+
+<span class="atom-split" id="q07" data-atom="q07" data-title="Argentina 2005 Locale — Quesito 7" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,topic/thermodynamics,argomento/termodinamica,difficolta/4,multidisciplina/multi,object/cylinder,object/tank-container,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -1048,7 +901,7 @@ Nota: Si Ud. no pudo determinar Ty, trabaje con 150ºC para responder a los íte
 **Topic:** [[Thermodynamics]], [[Elasticity & Materials]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Stress-Strain Analysis (metodo)|Stress-Strain Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Cylinder (object)|Cylinder]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
@@ -1056,140 +909,107 @@ Nota: Si Ud. no pudo determinar Ty, trabaje con 150ºC para responder a los íte
 
 **PT7 Dilatazione e conduzione del calore**
 
-PT7. Aguilar, Tucumán. Blu e verde. 
+PT7. Aguilares, Tucumán. Blu e Verde.
  
-Per verificare alcune proprietà dei materiali sottoposti a fonti di calore, un
-Lo studente ha messo a disposizione il dispositivo seguente: un recipiente cilindrico di alluminio (Al) (simile a un
-testata) di diametro interno di 2 cm e altezza (anche interna) di 10 cm, che ha una massa di 40 g. En 
-Ha messo 31 cm3 di mercurio (Hg), che dopo la prima parte delle sue ricerche metterà
-due cilindri massi: uno di rame (Cu) e uno di alluminio, entrambi di uguale lunghezza (l=10cm) e 
-sezione simile all'area del cilindro. Come fa le sue verifiche, è sconosciuto!
-Ma con calcoli possiamo prevedere alcuni dei suoi risultati, che ti chiediamo di fare. 
+Al fine di verificare alcune proprietà dei materiali quando vengono sottoposti a sorgenti di calore, uno studente ha assemblato il seguente dispositivo: un recipiente cilindrico di alluminio (Al), simile a una provetta, con diametro interno di 2 cm e altezza (sempre interna) di 10 cm, avente una massa di 40 g. Al suo interno ha collocato 31 cm³ di mercurio (Hg); dopo la prima parte delle sue ricerche, vi collocherà due cilindri massicci: uno di rame (Cu) e l'altro di alluminio, entrambi di uguale lunghezza (l=10 cm) e con sezione simile all'area del cilindro. In che modo effettua le sue verifiche, ci è sconosciuto! Tuttavia, mediante calcoli possiamo prevedere alcuni dei suoi risultati, e Le chiediamo di effettuarli Lei.
  
-Prendendo solo il recipiente cilindrico con il mercurio all'interno, che inizialmente hanno
-una temperatura di 20oC, determinare (vedi le costanti fisiche necessarie alla fine di questa frase): 
+Prendendo -solo- il recipiente cilindrico contenente il mercurio al suo interno, il quale inizialmente ha una temperatura di 20º °C, determini (vedere le costanti fisiche necessarie alla fine di questo enunciato):
  
-a1) L'altezza interna del contenitore in alluminio, quando la temperatura raggiunge 100 °C. 
+a1) L'altezza interna del recipiente di alluminio, quando la temperatura raggiunge i 100º°C.
  
-a2) Il volume del contenitore in alluminio, quando la temperatura raggiunge 100 °C. 
+a2) Il volume del recipiente di alluminio quando la temperatura raggiunge i 100º °C.
  
-b) La massa del mercurio. 
+b1) La massa del mercurio.
  
-b2) Il calore necessario per fornire il contenitore di alluminio, in forma 
-Insieme al mercurio raggiungono la temperatura di 350 K, a partire dalla temperatura iniziale. Supponiamo che
-che tutto il calore fornito passa direttamente a Al e Hg. 
+b2) Il calore necessario da fornire affinché il recipiente di alluminio, insieme al mercurio, raggiunga la temperatura di 350 K a partire dalla temperatura iniziale. Si supponga che tutto il calore fornito passi direttamente all'Al e al Hg.
  
-(c) Temperatura Ty in cui il mercurio raggiunge il livello superiore di contenitore di
-alluminio, non versato. Supponiamo che l'Hg non formino alcun menisco con le pareti del
-contenitore. 
+c) La temperatura Ty a cui il mercurio raggiunge il livello superiore del recipiente di
+alluminio, senza fuoriuscire. Si supponga che il Hg non formi alcun tipo di menisco con le pareti del recipiente.
  
-Una volta raggiunta la temperatura Ty - che in qualche modo si riesce a mantenere - si procede a
-e di mettere i cilindri massicci, come mostrato nella figura, per studiare la conduzione del calore. En 
-Questo montaggio, in alto (livello 3) si mantiene sempre la temperatura a 20°C e non c'è 
-perdite di calore nei lati di tutti i cilindri. 
+Una volta raggiunta la temperatura Ty — che in qualche modo si riesce a mantenere — si procede a collocare i cilindri massicci, come mostrato nella figura, per studiare la conduzione del calore. In questa configurazione, nella parte superiore (3° Level) la temperatura viene sempre mantenuta a 20º °C e non vi sono perdite di calore dai lati di tutti i cilindri.
  
-Conducimento del calore: se l'estremità di un corpo si avvicina a una fonte di calore, la sua temperatura
-Si aumenta gradualmente e si spinge verso l'altra estremità. I diversi materiali hanno 
-Le velocità di diffusione del calore sono diverse, determinando una costante fisica chiamata 
-conductività termica k. Il fisico francese Jean B. Fourier (1768-1830) si occupò dello studio della
-conduzione del calore e ha stabilito che: la quantità di calore Q che passa dall'estremità maggiore 
-La temperatura verso il minimo in un periodo di tempo t, sarà maggiore quando più estesa è la sezione 
-A del corpo e maggiore è la differenza di temperatura ∆T tra le estremità del corpo; e 
-diminuirà con lo spessore e (lenghezza tra le due estremità): 
+Conduzione del calore: Se l'estremità di un corpo si avvicina a una sorgente di calore, la sua temperatura aumenta gradualmente e il calore viene “condotto” verso l'altra estremità. I diversi materiali hanno diverse velocità di propagazione del calore, il che determina una costante fisica chiamata “conduttività termica” k. Il fisico francese Jean B. Fourier (1768-1830) si occupò dello studio della “conduzione del calore” e stabilì che: la quantità di calore Q che passa dall'estremità a temperatura più elevata a quella a temperatura più bassa in un intervallo di tempo t sarà maggiore quanto più estesa sarà la sezione A del corpo e quanto maggiore sarà la differenza di temperatura ∆T tra le estremità del corpo; e diminuirà con lo spessore e (lunghezza tra le due estremità):
  
-Q = k . A . ( ∆T / e ) . t 
+Q = k . A . ( ∆T / e ) . t
  
  
-La velocità di trasferimento di energia termica è spesso chiamata il coefficiente H = Q / t 
+La rapidità di trasferimento di energia termica viene solitamente chiamata il quoziente H = Q / t.
  
  
-Continuando con le previsioni dei risultati, del nostro studente ricercatore, viene chiesto di
-determinare: 
+Proseguendo con le previsioni dei risultati del nostro studente ricercatore, gli si chiede di determinare:
  
  
-d) Rapidità di trasferimento di energia termica H, solo per il cilindro di rame se 
-I loro estremi si mantengono a una temperatura di 20°C. Supponiamo che il diametro sia di 2 cm,
-(Ricorda che la sua lunghezza è di 10 cm). Vedi nota alla fine
+d) La rapidità del trasferimento di energia termica H, solo per il cilindro di rame se
+Le loro estremità vengono mantenute a una temperatura Ty e 20ºC. Si supponga che il diametro sia di 2 cm (si ricordi che la sua lunghezza è di 10 cm). Vedi nota alla fine.
  
  
-e) Prendendo l'assemblaggio della figura dove al livello 1 la temperatura è mantenuta a Ty e il
-livello 3 a 20oC, determinare la temperatura nell'interfaccia Cu  Al (nivel 2) una volta raggiunto lo stato 
-di equilibrio. 
+e) Prendendo l'assetto della figura in cui, al 1st Level, la temperatura si mantiene a Ty e il
+Livello 3 a 20ºC: determina la temperatura all'interfaccia Cu – Al (livello 2) una volta raggiunto lo stato di equilibrio.
 
  
  
-Costanti fisiche: 
-Coefficiente di dilatazione lineare dell ' alluminio: 2,4 . 10-5 ºC-1 
-Coefficiente di dilatazione cubica del mercurio di 1,82 . 10-4 ºC-1 
-Densità del mercurio a 20oC: 13,6 g/cm3. 
-Calore specifico dell'alluminio: 0,215 cal / g oC 
-Calore specifico del mercurio: 0,033 cal / g oC 
-Conducibilità termica del rame Kcu = 386 watt / m oC 
-Conducibilità termico dell'alluminio: si consideri KAl = 0,5 Kcu 
+Costanti fisiche: Coefficiente di dilatazione lineare dell'alluminio: 2,4 . 10-5 º°C-1 Coefficiente di dilatazione cubica del mercurio: 1,82 . 10-4 º°C-1 Densità del mercurio a 20º°C: 13,6 g/cm3. Calore specifico dell'alluminio: 0,215 cal/g °C Calore specifico del mercurio: 0,033 cal/g °C Conduttività termica del rame: Kcu = 386 watt/m °C Conduttività termica dell'alluminio: si consideri KAl = 0,5 Kcu
  
-Nota: se lei Non è stato possibile determinare il tipo di Ty, lavora a 150°C per rispondere alle lettere d) e e).
-
-
+Nota: Se non è stato possibile determinare Ty, si utilizzi 150ºC per rispondere ai punti d) ed e).
 
 **Topic:** [[Thermodynamics]], [[Elasticity & Materials]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Stress-Strain Analysis (metodo)|Stress-Strain Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Cylinder (object)|Cylinder]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PT7 Thermal expansion and heat conduction**
+**PT7 Thermal Expansion and Heat Conduction**
 
-PT7. Aguilares, Tucumán. Azul y Verde.
-
-In order to verify some properties of materials when subjected to heat sources, a student set up the following device: a cylindrical aluminum (Al) container (similar to a graduated cylinder) with an internal diameter of 2 cm and an internal height of 10 cm, which has a mass of 40 g. In it he placed 31 cm3 of mercury (Hg), to which, after the first part of his investigations, he will then add two solid cylinders: one of copper (Cu) and another of aluminum, both of the same length (l=10cm) and with a cross-section similar to the area of the cylinder. How he makes his checks is unknown to us!, but by means of calculations we can predict some of his results, which we ask you to carry out.
-
-Taking –only– the cylindrical container with the mercury inside it, which initially have a temperature of 20ºC, determine (see the necessary physical constants at the end of this statement):
-
-a1) The internal height of the aluminum container, when the temperature reaches 100ºC.
-
-a2) The volume of the aluminum container, when the temperature reaches 100ºC.
-
-b1) The mass of the mercury.
-
-b2) The heat that must be supplied so that the aluminum container, together with the mercury, reach a temperature of 350K, starting from the initial temperature. Assume that all the heat supplied goes directly to the Al and Hg.
+PT7. Aguilares, Tucumán. Blue and Green.
  
-c) The temperature Ty at which the mercury reaches the upper level of the aluminum container, without spilling. Assume that the Hg does not form any type of meniscus with the walls of the container.
-
-Once the temperature Ty is reached - which somehow is maintained - the solid cylinders are placed, as shown in the figure, to study heat conduction. In this setup, at the upper part (level 3) the temperature is always maintained at 20ºC and there are no heat losses through the sides of all the cylinders.
-
-Heat conduction: If the end of a body is brought close to a heat source, its temperature gradually increases and is "conducted" toward the other end. Different materials have different speeds of propagating heat, which determines a physical constant called
-"thermal conductivity" k. The French physicist Jean B. Fourier (1768-1830) studied
-"heat conduction" and established that: the amount of heat Q that passes from the end with the higher temperature to the one with the lower temperature over a time interval t will be greater the larger the cross-section
-A of the body and the greater the temperature difference ∆T between the ends of the body; and it will decrease with the thickness e (length between both ends):
-
+In order to verify certain properties of materials when subjected to heat sources, a student assembled the following device: a cylindrical aluminum (Al) container (similar to a test tube) with an internal diameter of 2 cm and an internal height of 10 cm, and a mass of 40 g. The student placed 31 cm³ of mercury (Hg) in it; after the first part of the research, the student will place two solid cylinders in it—one of copper (Cu) and one of aluminum—both having the same length (l = 10 cm) and a cross-section similar to the area of the cylinder. How the student carries out the checks is unknown to us! However, through calculations we can predict some of the results, and we ask you to carry out those results.
+ 
+Taking –only– the cylindrical container with the mercury inside, which initially have a temperature of 20º°C, determine (see the necessary physical constants at the end of this statement):
+ 
+a1) The internal height of the aluminum container when the temperature reaches 100º°C.
+ 
+a2) The volume of the aluminum container when the temperature reaches 100º°C.
+ 
+b1) The mass of mercury.
+ 
+b2) The heat that must be supplied so that the aluminum container, together with the mercury, reaches a temperature of 350 K from the initial temperature. Assume that all the heat supplied goes directly into the Al and Hg.
+ 
+c) The temperature Ty at which the mercury reaches the upper level of the container of
+Aluminum, without spilling. Assume that the Hg does not form any kind of meniscus with the walls of the container.
+ 
+Once the temperature Ty has been reached—and this temperature can somehow be maintained—the solid cylinders are placed as shown in the figure in order to study heat conduction. In this setup, at the top (3rd Level), the temperature is always maintained at 20º°C, and there are no heat losses through the sides of all the cylinders.
+ 
+Heat conduction: If one end of a body is brought near a heat source, its temperature gradually rises, and heat is gradually "conducted" toward the other end. Different materials have different rates of heat propagation, which determines a physical constant called "thermal conductivity" k. The French physicist Jean B. Fourier (1768–1830) studied "heat conduction" and established that the amount of heat Q that passes from the end at the higher temperature to the end at the lower temperature over a time interval t will be greater the larger the cross-sectional area A of the body and the greater the temperature difference ∆T between the ends of the body; and it will decrease with the thickness e (the length between the two ends):
+ 
 Q = k . A . ( ∆T / e ) . t
-
-
-The rate of thermal energy transfer is usually called H = Q / t 
  
  
-Continuing with the prediction of results, our student researcher is asked to determine:
+The rate of transfer of thermal energy is usually called the quotient H = Q / t.
+ 
+ 
+Continuing with the outcome predictions of our research student, they are asked to determine:
+ 
+ 
+d) The rate of thermal energy transfer H, only for the copper cylinder if
+Its ends are maintained at a temperature of Ty and 20ºC. Assume that the diameter is 2 cm (remember that its length is 10 cm). See the note at the end.
+ 
+ 
+e) Taking the setup in the figure where, at the 1st Level, the temperature is maintained at Ty and the
+Level 3 a 20ºC: determine the temperature at the Cu–Al interface (Level 2) once the equilibrium state has been reached.
 
+ 
+ 
+Physical constants: Linear expansion coefficient of aluminum: 2.4 × 10-5 º °C-1; Cubic expansion coefficient of mercury: 1.82 × 10-4 º °C-1; Density of mercury at 20º °C: 13.6 g/cm3; Specific heat of aluminum: 0.215 cal/g·°C; Specific heat of mercury: 0.033 cal/g·°C; Thermal conductivity of copper: Kcu = 386 W/m·°C; Thermal conductivity of aluminum: take KAl = 0.5 Kcu.
+ 
+Note: If you were unable to determine Ty, use 150ºC to answer items d) and e).
 
-d) The rate of heat energy transfer H, only for the copper cylinder if its ends are maintained at a temperature Ty and 20ºC. Assume that the diameter is 2 cm (remember that its length is 10 cm). See note at the end
-
-
-e) Taking the setup from the figure where at level 1 the temperature is maintained at Ty and at level 3 at 20ºC, determine the temperature at the Cu – Al interface (level 2) once the equilibrium state has been reached.
-
-
-
-Physical constants:
-Linear expansion coefficient of aluminum: 2.4 . 10-5 ºC-1
-Cubic expansion coefficient of mercury 1.82 . 10-4 ºC-1
-Density of mercury at 20ºC: 13.6 g/cm3.
-Specific heat of aluminum: 0.215 cal / g ºC
-Specific heat of mercury: 0.033 cal / g ºC
-Thermal conductivity of copper Kcu = 386 watt / m ºC
-Thermal conductivity of aluminum: consider KAl = 0.5 Kcu
-
-Note: If you could not determine Ty, work with 150ºC to answer items d) and e).
+**Topic:** [[Thermodynamics]], [[Elasticity & Materials]]
+**Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Stress-Strain Analysis (metodo)|Stress-Strain Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Tank-Container (object)|Tank/Container]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 
@@ -1289,81 +1109,62 @@ B
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT8 Ciclomotore ramp e salto**
+**PT8 Ciclomotore: rampa e salto**
 
-PT8. Aguilar, Tucumán. Blu e verde. 
+PT8. Aguilares, Tucumán. Blu e Verde.
  
-In una competizione di 50cc, una delle prove da superare è quella che si
-mostra nella figura alla fine della frase: partendo dal punto A, salire la pendenza che forma un 
-angolo di 30° con il orizzontale per arrivare a B, poi percorrere il tramo orizzontale BCD a 3m di 
-Altizza e volare verso il vuoto per raggiungere il punto E allo stesso livello di A- che si trova a 10m dalla
-Verticale che passa per D. Il massimo punteggio della competizione è raggiunto da chi arriva a E in
-il primo tentativo e percorri il tratto da A a E in meno tempo possibile. 
+In una competizione di ciclomotori da 50 cc, una delle prove da superare è quella mostrata nella figura alla fine dell'enunciato: partendo dal punto A, salire il pendio che forma un angolo di 30º con l'orizzontale per arrivare fino a B, poi percorrere il tratto orizzontale BCD a 3 m di altezza e "volare" nel vuoto per raggiungere il punto E – allo stesso livello di A – che si trova a 10 m dalla verticale passante per D. Il punteggio massimo della competizione lo ottiene chi riesce ad arrivare a E al primo tentativo e percorre il tratto – da A a E – nel minor tempo possibile.
  
-Uno dei concorrenti dispone di un motociclo, il cui motore può sviluppare solo un'accelerazione 
-massima di 6m/s2; la lunghezza del tratto AB è di 6m, quella del CD di 13,10m e l'altezza B-B1 = D-D1 = 
-3m; con questi dati è richiesto: 
+Uno dei concorrenti dispone di un ciclomotore il cui motore può sviluppare solo un'accelerazione massima di 6 m/s²; la lunghezza del tratto AB è di 6 m, quella del tratto CD è di 13,10 m, e l'altezza B-B1 = D-D1 = 3 m; con questi dati, gli si chiede di:
  
-a) Determina l'accelerazione netta sul mobile nel tratto AB, quando si arriva alla
-la massima velocità del motore. (considerare g = 9,8 m/s2) 
+a) Determina l'accelerazione risultante agente sul mobile nel tratto AB, quando sale alla
+massima accelerazione del suo motore. (si consideri g = 9,8 m/s2)
  
-b) Determina il tempo di percorrenza di AB. 
+b1) Determina il tempo impiegato per percorrere AB.
  
-b2) Determina la velocità VB con cui raggiunge il punto B. 
+b2) Determina la velocità VB con cui raggiunge il punto B.
  
-Una volta raggiunto il punto B, continua fino a C con velocità costante VB, il cui percorso lo effettua 
-In 3,63 secondi, da allora si accelera uniformemente fino a D per poter effettuare il salto.
-le informazioni sono richieste: 
+Una volta raggiunto il punto B, continua fino a C a velocità costante VB, percorrendo la distanza in 3,63 s; da quel momento accelera uniformemente fino a D per poter effettuare il salto; con questi dati, ti si chiede di:
  
-(c) Calcolare la velocità con cui si deve arrivare a D per raggiungere il punto E, in una prima
-- Cerco di farlo. 
+c) Calcoli la velocità con cui deve arrivare a D per raggiungere il punto E, in un primo
+intento.
  
-d) Determina l'accelerazione netta nel tratto CD. 
-Concipiente in alluminio con 
-Mercurio all'interno
-Massiccio cilindro di rame 
-Cinturone massiccio di alluminio 
-Livello 3
-Livello 2 
-Livello 1 
+d1) Determina l'accelerazione risultante nel tratto CD. Recipiente di alluminio contenente mercurio all'interno. Cilindro massiccio di rame. Cilindro massiccio di alluminio. 3rd Level. 2nd Level. 1st Level.
 
  
  
-d2) Determina il tempo necessario per percorrerne l'ABCDE. 
+d2) Determina il tempo necessario per percorrere la traiettoria ABCDE.
  
-Gli organizzatori dell'evento, decidono di aggiungere emozione? a la prova aggiungendo armadi in terra- 
-di 2 m di altezza e 1,15 m di larghezza, senza lasciare spazio tra di loro, a partire dalla verticale che passa attraverso 
-D. Se il cellulare è supposto di fare un lancio perfetto da D a E, allora:
+Gli organizzatori dell'evento decidono di aggiungere un po' di emozione alla prova inserendo degli armadi: sul pavimento, alti 2 m e larghi 1,15 m ciascuno, senza lasciare spazi tra di essi, a partire dalla verticale che passa per
+D. Se si suppone che il mobile compia una proiezione perfetta da D a E, allora:
  
-d) Quanti armadi possono essere aggiunti, per non invadere il percorso parabolico del 
-- Mobile? 
+d) Quanti armadi è possibile aggiungere, per non invadere la traiettoria parabolica del
+mobile?
  
-NOTA: Considera il cellulare come un corpo puntuale. 
+NOTA: Si consideri il mobile come un corpo puntiforme.
  
  
  
  
  
       
-B 
-           C 
+B C
  
  
-   D 
- 
- 
+D
  
  
  
-                   A  
-           B1 
+ 
+ 
+A B1
  
  
  
-               D1 
+D1
  
  
-       E
+E
 
 
 <!--fig:start-->
@@ -1378,81 +1179,62 @@ B
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following conditions shall apply:
+**PT8 Moped Ramp and Jump**
 
-PT8. The Eagles, Tucumán. Blue and Green. 
+PT8. Aguilares, Tucumán. Blue and Green.
  
-In a 50cc motorcycle competition, one of the tests to be passed is the one you are
-Figure at the end of the sentence: starting from point A, climb the slope forming a 
-angle of 30° with the horizontal to reach B, then travel the horizontal stretch BCD to 3m from 
-The height and the airplane are to be flown to the point E at the same level as A- which is 10m from the
-vertical that passes through D. The highest competitive score is achieved by the one who reaches E in
-The first attempt and travel the stretch from A to E in the shortest possible time. 
+In a 50cc moped competition, one of the challenges that must be completed is the one shown in the figure at the end of the statement: starting from point A, ascend the slope that makes an angle of 30º with the horizontal to reach point B; then travel along the horizontal section BCD at a height of 3 m and "fly" into empty space to reach point E—at the same level as A—which is 10 m from the vertical line passing through D. The highest score in the competition is achieved by the person who manages to reach E on the first attempt and covers the section from A to E in the shortest possible time.
  
-One of the competitors has a motorcycle, whose engine can only develop an acceleration.
-maximum 6m/s2; the length of the AB section is 6m, the CD section is 13,10m and the height B-B1 = D-D1 = 
-3m; with these data you are asked to: 
+One of the competitors has a moped whose engine can produce a maximum acceleration of only 6 m/s²; the length of section AB is 6 m, that of CD is 13.10 m, and the height B-B1 = D-D1 = 3 m; using this data, they are asked to:
  
-(a) Determine the net acceleration over the mobile in the AB segment, when it reaches the
-maximum engine speed. (see g = 9,8 m/s2) 
+a) Determine the net acceleration acting on the moving body in section AB when it ascends to the
+maximum acceleration of its engine. (consider g = 9.8 m/s²)
  
-(b1) Determine the time it takes for AB to travel. 
+b1) Determine the time taken to travel AB.
  
-(b2) Determine the VB speed at which it reaches point B. 
+b2) Determine the speed VB with which it reaches point B.
  
-Once at point B, it continues to C at constant speed VB, whose route it makes.
-In 3.63 seconds, it accelerates evenly to D to make the jump.
-This data is requested to: 
+Once point B has been reached, continue to C at a constant speed VB, covering the distance in 3.63 s; from that moment on, accelerate uniformly to D in order to be able to make the jump; with these data, you are asked to:
  
-(c) Calculate the speed at which you must reach D to reach the point E in a first
-I'm trying to. 
+c) Calculate the speed at which it must arrive at D in order to reach point E, in a first
+intent.
  
-(d1) Determine the net acceleration in the CD-span. 
-Aluminium container with 
-Mercury inside it 
-The cylinder is made of copper.
-Aluminium cylinder
-Level 3
-Level 2 .
-Level 1
+d1) Determine the net acceleration in section CD. Aluminum container containing mercury Copper solid cylinder Aluminum solid cylinder Level 3 Level 2 Level 1
 
  
  
-(d2) Determine the time it takes to travel the ABCDE path. 
+d2) Determine the time it takes to traverse the path ABCDE.
  
-The event organizers, decide to add emotion? to the test by adding cabinets to the floor-
-2 m high and 1,15 m wide, without any space between them, from the vertical passing through 
-D. If the mobile is supposed to make a perfect launch from D to E, then:
+The event organizers decide to add "excitement?" to the test by adding lockers—on the floor, 2 m high and 1.15 m wide each, with no space between them, starting from the vertical line that passes through
+D. If it is assumed that the moving body performs a perfect launch from D to E, then:
  
-(d) How many cabinets can be added to avoid invading the parabolic trajectory of the
-What about mobile? 
+d) How many cabinets can possibly be added so as not to intrude on the parabolic trajectory of the
+Mobile?
  
-NOTE: Consider the mobile as a point body. 
+NOTE: Treat the moving body as a point mass.
  
  
  
  
  
       
-B 
-           C 
+B C
  
  
-   D 
- 
- 
+D
  
  
  
-                   A  
-           B1 
+ 
+ 
+A B1
  
  
  
-               D1 
+D1
  
  
-       E
+E
 
 
 <!--fig:start-->
@@ -1467,7 +1249,7 @@ B
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="Argentina 2005 Locale — Quesito 9" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/conservation-of-energy,argomento/meccanica,difficolta/4,multidisciplina/multi,object/cart,object/pulley"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="Argentina 2005 Locale — Quesito 9" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/conservation-of-energy,argomento/meccanica,difficolta/4,multidisciplina/multi,object/cart,object/pulley,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -1535,58 +1317,41 @@ carro?
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT9 Carriere in miniera (lavoro e potenza)**
+**PT9 Ascensore per miniera (lavoro e potenza)**
 
-PT9. Aguilar, Tucumán. Blu e verde. 
+PT9. Aguilares, Tucumán. Blu e Verde.
  
-Nell'antica miniera di rame situata a Capillitas, nel nord-ovest argentino, vicino al confine occidentale con
-Tucumán, un meccanismo simile a quello della figura era usato per sollevare il minerale che consisteva
-basicamente in un'elettricità che si eleva attraverso un tunnel verticale con un carro che quando arriva alla parte
-più alto continuava il suo percorso attraverso un tratto di ferrovie. Si possono trovare varie variazioni in questa situazione.
-- Per te. Rispondi. 
+Nella vecchia miniera di rame situata a Capillitas, nel nord-ovest dell'Argentina, vicino al confine occidentale con Tucumán, si utilizzava un meccanismo simile a quello della figura per sollevare il minerale; tale meccanismo consisteva essenzialmente in una piattaforma elevatrice che saliva attraverso un pozzo verticale con un carrello il quale, giunto alla parte più alta, proseguiva il proprio percorso su un tracciato di rotaie. In relazione a questa situazione, vengono fornite alcune variabili affinché Lei risponda.
  
-La massa del carrello di montaggio supposto  è di 100 kg e quella del carrello con il minerale è di 200 kg; l'altezza 
-Il tempo di ritiro è di 30 metri. In queste circostanze, rispondi:
+La massa dell'ascensore per materiali – presunta – è di 100 kg, mentre quella del carrello con il minerale è di 200 kg; l'altezza del tunnel verticale è di 50 m e il tempo per salire è di 30 s. In queste circostanze, risponda:
  
-a1) qual è il lavoro svolto nell'ascesa? 
+a1) Qual è il lavoro compiuto durante la salita?
  
-a2) Qual è la potenza utile sviluppata? 
+a2) Qual è la potenza utile sviluppata?
  
-Tuttavia, si constata che l'energia fornita dal motore elettrico durante l'ascesa è stata di
-La capacità di questo motore è nota per essere del 50%, in queste circostanze è richiesta.
-Rispondi: 
+Tuttavia, se si osserva che l'energia fornita dal motore elettrico durante la salita è stata di 0,1 kWh e che l'efficienza di detto motore è nota essere del 50%, in queste circostanze si chiede di rispondere:
  
-b) Qual è il valore della forza di rottura media che agisce durante l'ascesa? 
+b) Qual è il valore della forza di attrito media che agisce durante la salita?
  
-c1) Se la volta di rete è di 220 V: qual è il valore del corrente con cui opera il motore? 
+c1) Se la tensione di rete è di 220 V: qual è il valore della corrente con cui funziona il motore?
  
-c2) Qual è la potenza del motore, espressa in HP? 
+c2) Qual è la potenza del motore, espressa in HP?
  
-Quando il carro esce dal montecarga punto A in figura- (massa = 200kg), inizialmente a riposo, 
-percorre un tratto orizzontale in un tempo di 10 secondi, arrivando alla fine dello stesso punto B- con un
-velocità di 6 m/s; se il coefficiente di attrito cinetico tra ruote e rulli è di 0,15, è richiesto 
-che risponde: 
+Quando il carrello esce dall'ascensore per carichi –punto A nella figura– (massa = 200 kg), inizialmente fermo, percorre un tratto orizzontale in 10 s, arrivando alla fine dello stesso –punto B– con una velocità di 6 m/s; se il coefficiente di attrito cinetico tra ruote e rotaie è 0,15, si chiede di rispondere:
  
-d) Qual è il valore della forza media che spinge il carro? 
+d) Qual è il valore della forza media che spinge il carrello?
  
-Arrivati al punto B, dove si alza una curva, come la velocità raggiunta non è abbastanza 
-per salire in alto, si sposta parte del carico, così ora carro e carico
-armadi
+Arrivato al punto B, dove inizia una pendenza curva, poiché la velocità raggiunta non è sufficiente per salire fino alla parte più alta, una parte del carico si stacca, cosicché ora carrello e carico armadi
 
  
  
-- la massa è di metà, e si perde energia del 10% durante l'ascesa e/o
-Scendere, viene richiesto di rispondere ai seguenti punti:
+Rimangono con la metà della massa e, essendo prevista una perdita di energia del 10% durante la salita e/o la discesa, si chiede –infine– di rispondere ai seguenti punti:
  
-e) Qual è l'altezza raggiunta nel tratto curvo? 
+e) Qual è l'altezza che raggiunge nel tratto curvo?
  
-Poiché la carrozza non arriva alla parte più alta, si ritira e deve frenare nel tratto AB per non cadere.
-Foso: 
+Poiché il carrello non raggiunge la parte più alta, indietreggia e bisogna frenare nel tratto AB per non cadere nella fossa:
  
-(f) Qual è la forza minima del meccanismo di frenata per fermare il frenaggio?
-- La macchina?
-
-
+f) Quale deve essere l'entità minima della forza del meccanismo di frenatura per fermare il carrello?
 
 **Topic:** [[Conservation of Energy]], [[Circuits]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -1596,43 +1361,47 @@ Foso:
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PT9 Forklift in a mine (work and power)**
+**PT9 Mine hoist (work and power)**
 
-PT9. Aguilares, Tucumán. Azul y Verde.
-
-In the old copper mine located in Capillitas, in northwestern Argentina, near the western border with
-Tucumán, a mechanism similar to the one in the figure was used to lift the ore, consisting basically of a forklift that rises through a vertical tunnel with a cart that, upon reaching the highest part, continued its journey along a track of rails. Regarding this situation, some variables are given for you to answer.
-
-The mass of the forklift –assumed– is 100 kg and that of the cart with the ore is 200 kg; the height of the vertical tunnel is 50 m and the time to ascend is 30 s. Under these circumstances, answer:
-
-a1) What is the work done in ascending?
-
-a2) What is the useful power developed?
-
-However, it is observed that the energy supplied by the electric motor, during the ascent, was
-0.1 kWh and the efficiency of said motor is known to be 50%; under these circumstances you are asked to answer:
-
-b) What is the value of the average friction force acting during the ascent?
-
-c1) If the mains voltage is 220 V: what is the value of the current with which the motor operates?
-
-c2) What is the power of the motor, expressed in HP? 
+PT9. Aguilares, Tucumán. Blue and Green.
  
-When the cart leaves the forklift –point A in the figure– (mass = 200kg), initially at rest, it travels a horizontal section in a time of 10s, reaching the end of it –point B– with a speed of 6m/s; if the coefficient of kinetic friction between wheels and rails is 0.15, you are asked to answer:
-
+In the old copper mine located in Capillitas, in northwestern Argentina, near the western border with Tucumán, a mechanism similar to that shown in the figure was used to lift the ore; it basically consisted of a hoist that rose through a vertical shaft with a cart which, upon reaching the highest point, continued its journey along a track. Regarding this situation, some variables are provided for you to respond to.
+ 
+The assumed mass of the hoist is 100 kg, and the mass of the cart with the ore is 200 kg; the height of the vertical tunnel is 50 m, and the time taken to ascend is 30 s. Under these circumstances, please answer:
+ 
+a1) What is the work done when ascending?
+ 
+a2) What is the useful power developed?
+ 
+However, it is observed that the energy supplied by the electric motor during the ascent was 0.1 kWh, and the efficiency of said motor is known to be 50%; under these circumstances, you are requested to respond:
+ 
+b) What is the value of the average frictional force acting during the ascent?
+ 
+c1) If the mains voltage is 220 V, what is the value of the current at which the motor operates?
+ 
+c2) What is the engine power expressed in HP?
+ 
+When the cart leaves the freight elevator—point A in the figure—(mass = 200 kg), initially at rest, it travels a horizontal section in 10 s, reaching the end of the section—point B—with a speed of 6 m/s; if the coefficient of kinetic friction between the wheels and the rails is 0.15, you are asked to answer:
+ 
 d) What is the value of the average force that drives the cart?
+ 
+Upon reaching point B, where a curved slope begins, since the speed achieved is not sufficient to ascend to the highest part, part of the load comes loose, so now the cart and the load are cabinets.
 
-Upon reaching point B, where it goes up a curved slope, since the speed reached is not enough to ascend to the highest part, part of the load is detached, so that now cart and load cabinets
+ 
+ 
+They are left with half the mass, and given that there is a 10% energy loss during ascent and/or descent, they are finally asked to answer the following items:
+ 
+e) What is the height it reaches in the curved section?
+ 
+Since the cart doesn't reach the highest point, it rolls back, and it must be braked on section AB so that it doesn't fall into the pit:
+ 
+f) What should be the minimum magnitude of the force from the braking mechanism to stop the cart?
 
-
-
-they are left with half the mass, and there being a 10% energy loss during the ascent and/or descent, you are asked –finally– to answer the following items:
-
-e) What is the height it reaches on the curved section?
-
-Since the cart does not reach the highest part, it goes back and must be braked on section AB so as not to fall into the pit:
-
-f) What must be the minimum magnitude of the force of the braking mechanism to stop the cart?
+**Topic:** [[Conservation of Energy]], [[Circuits]]
+**Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Cart (object)|Cart]], [[Pulley (object)|Pulley]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 
@@ -1707,6 +1476,8 @@ d. What is the position of the ball 1 second before it reaches the ground?
 **Objects:** [[Projectile (object)|Projectile]], [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
+
+
 <span class="atom-split" id="q11" data-atom="q11" data-title="Argentina 2005 Locale — Quesito 11" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/conservation-of-momentum,argomento/meccanica,difficolta/3,multidisciplina/mono,object/ball"></span>
 
 <div class="qlang-switch" data-default="es"></div>
@@ -1746,29 +1517,23 @@ A
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT11 Tennis a impulso e colpo elastico**
+**PT11 Tennis: impulso e urto elastico**
 
-PT11. Città di Buenos Aires. Blu. 
+PT11. Città di Buenos Aires. Azul.
  
-a. Una palla di tennis ha una massa di 70 g e si avvicina a una racket con una velocità di 6 m.s-1. 
-La palla rimbalza e torna sulla stessa strada da cui veniva con una velocità di 5 m.s-1. Il pallone
-è in contatto con la racket per 0,2 secondi. Calcolare: 
+a. Una palla da tennis ha una massa di 70 g e si avvicina a una racchetta con una velocità di 6 m·s⁻¹.
+La palla rimbalza e torna indietro per la stessa strada da cui era venuta, con una velocità di 5 m·s⁻¹. La palla è a contatto con la racchetta per 0,2 s. Calcolare:
  
-i. la quantità di moto finale e iniziale della palla; 
+i. la quantità di moto finale e iniziale della palla;
  
-ii. l'impulso trasmesso alla palla; 
+ii. la quantità di moto trasmesso alla palla;
  
-iii. la forza media fornita dalla racket alla palla. 
+iii. la forza media fornita dalla racchetta alla palla.
  
-b. Due palle di massa M e 2M si avvicinano, una verso l'altra, in direzioni opposte alla stessa 
-velocità U sull'asse orizzontale e hanno una collisione elastica. 
+b. Due sfere di massa M e 2M si avvicinano l'una all'altra, in direzioni opposte, con la stessa
+La velocità U sull'asse orizzontale e hanno una collisione elastica.
  
-Qual è la velocità di entrambe le masse dopo la collisione ? 
-  h 
-- Ho fatto un po ' di foso.
-- Carro .
-B 
-A
+Quali sono le velocità di entrambe le masse dopo la collisione? h fossa carrello B A
 
 **Topic:** [[Conservation of Momentum]]
 **Metodi:** [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
@@ -1801,6 +1566,8 @@ What are the velocities of both masses after the collision? h pit car B A
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
+
+
 
 <span class="atom-split" id="q12" data-atom="q12" data-title="Argentina 2005 Locale — Quesito 12" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Elettromagnetismo,topic/circuits,argomento/elettromagnetismo,difficolta/2,multidisciplina/mono,object/resistor,object/battery"></span>
 
@@ -1837,16 +1604,16 @@ d. ¿ Cuál es la corriente que circula por cada una de las resistencias de 25 �
 
 **PT12 Circuito con batterie e resistenze**
 
-PT12. Città di Buenos Aires. Blu. 
+PT12. Città di Buenos Aires. Azul.
  
-Il circuito della figura è collegato a una batteria. 
+Il circuito della figura è collegato a una batteria.
  
  
-La potenza dissipata alla resistenza di 100 Ω è di 0,81 W. 
-a. Calcolare l'ef.e.m della batteria. 
-b. Qual è la potenza dissipata in ciascuna delle resistenze di 25 Ω ? 
-c. Scoprire la resistenza equivalente del circuito
-d. Qual è il corrente che circola per ciascuna delle resistenze di 25 Ω ?
+La potenza dissipata nella resistenza da 100 Ω è di 0,81 W.
+a. Calcolare la f.e.m. della batteria.
+b. Qual è la potenza dissipata in ciascuna delle resistenze da 25 Ω?
+c. Determinare la resistenza equivalente del circuito
+d. Qual è la corrente che scorre attraverso ciascuna delle resistenze da 25 Ω?
 
 
 <!--fig:start-->
@@ -1967,15 +1734,11 @@ g = 10 m/s2 )
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT14 Cisterna cilindrica galleggiante (Archimedes)**
+**PT14 Recipiente cilindrico flottante (Archimede)**
 
-PT14. San Salvador, Jujuy. Blu. 
+PT14. San Salvador, Jujuy. Azul.
  
-Un contenitore cilindrico ha un diametro di 20 cm e galleggia in acqua con 10 cm di altezza fuori dall'acqua.
-Allo stesso tempo che un blocco di ferro di 10 kgf, è soggetto esternamente al fondo del
-contenitore. Se questo blocco fosse trasferito all'interno del contenitore, quale sarà il valore dell'altezza del contenitore?
-cilindro che rimarrà fuori dall'acqua? (Considera il peso specifico del ferro pari a 7,8 kgf/dm3 e 
-g = 10 m/s2 )
+Un recipiente cilindrico ha un diametro di 20 cm e galleggia nell'acqua con 10 cm della sua altezza fuori dall'acqua, mentre un blocco di ferro di 10 kgf è trattenuto esternamente sul fondo del recipiente. Se questo blocco venisse trasferito all'interno del recipiente, quale sarà il valore dell'altezza del cilindro che rimarrà fuori dall'acqua? (Si consideri il peso specifico del ferro pari a 7,8 kgf/dm³ e g = 10 m/s²)
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
@@ -1985,15 +1748,11 @@ g = 10 m/s2 )
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following table shows the results of the calculations:
+**PT14 Floating cylindrical vessel (Archimedes)**
 
-PT14. San Salvador, Jujuy. Blue, please. 
+PT14. San Salvador, Jujuy. Blue.
  
-A cylindrical container is 20 cm in diameter and floats in water with 10 cm of height out of the water.
-At the same time as a 10 kgf block of iron, it is externally attached to the bottom of the
-container. If this block were transferred inside the container What will be the value of the height of the container?
-A cylinder that's going to stay out of the water? (Consider the specific weight of iron equal to 7.8 kgf/dm3 and 
-g = 10 m/s2 )
+A cylindrical container has a diameter of 20 cm and floats in water with 10 cm of its height above the water, while an iron block weighing 10 kgf is externally supported at the bottom of the container. If this block were transferred inside the container, what would be the height of the cylinder that remains above the water? (Assume the specific weight of iron to be 7.8 kgf/dm³ and g = 10 m/s².)
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
@@ -2003,7 +1762,7 @@ g = 10 m/s2 )
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="Argentina 2005 Locale — Quesito 15" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/conservation-of-energy,argomento/meccanica,difficolta/3,multidisciplina/mono,object/pendulum,object/cart"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="Argentina 2005 Locale — Quesito 15" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/conservation-of-energy,argomento/meccanica,difficolta/3,multidisciplina/mono,object/pendulum,object/cart,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -2043,18 +1802,15 @@ V0
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT15 C'è un oggetto appeso a carrozzina che colpisce**
+**PT15 Oggetto appeso a un'auto che si scontra**
 
-PT15. San Salvador, Jujuy. Blu. 
+PT15. San Salvador, Jujuy. Azul.
  
-Un oggetto di massa m si appende dalla parte superiore di un carrozzino con una corda di 1,2 m di lunghezza. 
-Il carro e l' oggetto inizialmente si muovono a destra a velocità costante v0 . Il carro è stato
-si ferma dopo l ' incrocio e l ' oggetto sospeso si oscilla e forma un angolo di 35 o , trova la
-velocità iniziale della vettura. 
+Un oggetto di massa m pende dalla parte superiore di un carrello mediante una corda lunga 1,2 m. Inizialmente, il carrello e l'oggetto si muovono verso destra a velocità costante v0. Il carrello si ferma dopo l'urto, e l'oggetto sospeso oscilla formando un angolo di 35 º; determinare la velocità iniziale del carrello.
  
  
  
-V0 
+V0
  
  
  
@@ -2065,28 +1821,26 @@ V0
  
  
  
-        35º
+35º
 
 **Topic:** [[Conservation of Energy]], [[Conservation of Momentum]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Pendulum (object)|Pendulum]], [[Cart (object)|Cart]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
+**Risposta:** **2,06 m/s** \* · *risposta dubbia: dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PT15 Strike-on vehicle suspended object**
+**PT15 Hanging object on a colliding car**
 
-PT15. San Salvador, Jujuy. Blue, please. 
+PT15. San Salvador, Jujuy. Blue.
  
-An object of m mass hangs from the top of a wagon by a rope of 1,2 m length. 
-The carriage and the object are initially moving to the right at constant velocity v0 . The car is .
-stops after impact and the suspended object is swayed and forms an angle of 35 o , find the 
-the initial speed of the car. 
+An object of mass m hangs from the top of a cart by means of a rope 1.2 m long. Initially, the cart and the object move to the right at a constant speed v0. After the collision, the cart comes to a stop, and the suspended object swings and forms an angle of 35 º; find the initial speed of the cart.
  
  
  
-V0 
+V0
  
  
  
@@ -2097,17 +1851,18 @@ V0
  
  
  
-        35º
+35º
 
 **Topic:** [[Conservation of Energy]], [[Conservation of Momentum]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Pendulum (object)|Pendulum]], [[Cart (object)|Cart]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
+**Answer:** **2,06 m/s** \* · *doubtful answer: deduced, not official*
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="Argentina 2005 Locale — Quesito 16" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/rigid-body-statics,argomento/meccanica,difficolta/4,multidisciplina/multi,object/lever,object/block,object/tank-container,object/droplet"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="Argentina 2005 Locale — Quesito 16" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/rigid-body-statics,argomento/meccanica,difficolta/4,multidisciplina/multi,object/lever,object/block,object/tank-container,object/droplet,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -2181,71 +1936,32 @@ hs, ¿A qué distancia de B debe colocar el balde A?
 **Topic:** [[Rigid Body Statics]], [[Fluid Mechanics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Lever (object)|Lever]], [[Block (object)|Block]], [[Tank/Container (object)|Tank/Container]], [[Droplet (object)|Droplet]]
+**Objects:** [[Lever (object)|Lever]], [[Block (object)|Block]], [[Tank-Container (object)|Tank/Container]], [[Droplet (object)|Droplet]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT16 Svegliatore di Kompliketti (livello)**
+**PT16 Sveglia di Kompliketti (levette)**
 
-PT16. San Carlo di Bariloche, Rio Negro. Blu e verde. 
+PT16. San Carlos de Bariloche, Río Negro. Blu e verde.
  
-Conosciamo Kompliketti, un professore di fisica che è un po' complicato a fare le cose. Il nostro .
-amico, ha un grosso problema, e' che si addormenta sempre la mattina e arriva tardi al suo
-- lavoro. Stanco di questa situazione, decide di sviluppare un (denominato da lui) dispositivo interruttore 
-di sonno programmabile nel tempo, cioè un orologio di sveglia. Invece di comprarlo in
-La sua è stata la sua.
-che si risolverebbe semplicemente cambiando il cornetto, il suo maschio (la gallina Klueky) e altri.
-Gli elementi che conservava nel suo laboratorio di casa, gli viene in mente il seguente dispositivo:
+Conosciamo Kompliketti, un professore di fisica un po' complicato nel modo di fare le cose. Il nostro amico ha un grosso problema: ogni mattina si addormenta e arriva in ritardo al lavoro. Stanco di questa situazione, decide di sviluppare un (così lo definisce lui) "dispositivo interruttore del sonno programmabile nel tempo", vale a dire una sveglia. Invece di comprarla all'orologeria all'angolo, decide di costruirsi la propria... Sfruttando una vecchia perdita da un rubinetto (che si sarebbe risolta semplicemente sostituendo la guarnizione), il suo animale domestico (la gallina Klueky) e altri elementi che teneva nel laboratorio di casa, gli viene in mente il seguente dispositivo:
  
  
-L'idea è semplice, il bacino A si riempie di acqua fino a che a un certo punto il blocco C
-Comincia a spingere il blocco D. A un certo punto, il blocco G si allontana un po'
-verso la destra e cade scivolando sulla rampa GI per poi percorrere il percorso IJ e iniziare a
-Spingere la molla J. La molla si comprimerà fino a quando il pulsatore J non accenderà il interruttore K (una ).
-una volta avviato non si può premere di nuovo per spegnere il interruttore) accendendo la lampada 
-elettrica della sua stanza. Quando la lampada elettrica si accende, Klueky inizia a cacare. 
+L'idea è semplice: il secchio A si riempie d'acqua finché, a un certo punto, il blocco C inizia a spingere il blocco D. In un momento successivo, il blocco G arriva a inclinarsi leggermente verso destra e cade, scivolando lungo la rampa GI, per poi percorrere il tratto IJ e iniziare a spingere la molla J. La molla si comprimerà finché il pulsante J azionerà l'interruttore K (una volta azionato, non si può premere di nuovo per spegnere l'interruttore), accendendo la lampadina elettrica della sua stanza. Quando la lampadina elettrica si accende, Klueky inizia a chiocciare.
  
-Più semplice impossibile! 
+Più semplice di così non si può!
  
-Considerando che Kompliketti ha armato il dispositivo con le seguenti caratteristiche: 
+Tenendo conto che Kompliketti ha assemblato il dispositivo con le seguenti caratteristiche:
  
-• 
-La vasca A ha una massa di 1 Kg 
-• 
-La distanza BC è di 0,9 m 
-• 
-Il blocco C ha una massa di 2 Kg 
-• 
-Il blocco D ha una massa di 3 Kg 
-• 
-Il blocco G ha una massa di 1 Kg 
-• 
-La distanza DE e FG è di 0,6 m 
-• 
-La distanza EF è di 1,2 m 
-• 
-La distanza tra G e H è scarsa, e quindi appena il blocco G si muove verso la
-Giusto, inizia a scivolare per la rampa GI. 
-• 
-La distanza GI è di 2 m 
-• 
-L'altezza tra G e il pavimento è di 1 m
-• 
-Il coefficiente di rottura sul rampo GI è μ = 0,25 
-• 
-La distanza tra J e il muro è di 1,5 m 
-• 
-La resorte ha una costante di recupero di k = 45 N/m 
-• 
-La caniglia perde una goccia al secondo e ogni goccia ha un volume di 70 mm3.
+• Il secchio A ha una massa di 1 kg • La distanza BC è di 0,9 m • Il blocco C ha una massa di 2 kg • Il blocco D ha una massa di 3 kg • Il blocco G ha una massa di 1 kg • Le distanze DE e FG sono di 0,6 m • La distanza EF è di 1,2 m • La distanza tra G e H è trascurabile; pertanto, non appena il blocco G si muove verso destra, inizia a scivolare lungo la rampa GI. • La distanza GI è di 2 m • L'altezza tra G e il pavimento è di 1 m • Il coefficiente di attrito sulla rampa GI è µ = 0,25 • La distanza tra J e il muro è di 1,5 m • La molla ha una costante elastica di k = 45 N/m • Il rubinetto perde una goccia al secondo e ogni goccia ha un volume di 70 mm³
  
-, si chiede: 
+, si richiede quanto segue:
  
-a) Calcolare le reazioni nei punti E e F prima che il bidone abbia acqua. 
-b) Supponiamo che Kompliketti svuota il bucato alle 23:00 e voglia svegliarsi alle 07:00 
-hs, a che distanza da B deve essere posta la scatola A?
+a) Calcolare le reazioni nei punti E e F prima che il secchio contenga acqua.
+b) Supponendo che Kompliketti svuoti il secchio alle 23:00 e voglia svegliarsi alle 07:00
+hs, a che distanza da B deve collocare il secchio A?
 
 
 <!--fig:start-->
@@ -2255,70 +1971,31 @@ hs, a che distanza da B deve essere posta la scatola A?
 **Topic:** [[Rigid Body Statics]], [[Fluid Mechanics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Lever (object)|Lever]], [[Block (object)|Block]], [[Tank/Container (object)|Tank/Container]], [[Droplet (object)|Droplet]]
+**Objects:** [[Lever (object)|Lever]], [[Block (object)|Block]], [[Tank-Container (object)|Tank/Container]], [[Droplet (object)|Droplet]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following table shows the results of the calculation of the calculation of the risk of the risk of a collision with the vehicle:
+**PT16 Kompliketti Alarm Clock (levers)**
 
-PT16. St. Charles of Bariloche, Rio Negro. Blue and Green. 
+PT16. San Carlos de Bariloche, Río Negro. Blue and Green.
  
-Let's meet Kompliketti, a physics professor who's a little complicated at doing things. Our .
-My friend, he has a big problem, and it's that he always gets up in the morning and gets up late.
-I'm working. Tired of this situation, he decides to develop a device called a switch
-The sleep programming time, that is, an alarm clock. Instead of buying it at the 
-The company, which is a corner watchmaker, decided to make its own using an old drain from a can (the
-Which would be solved by simply changing the hornet, your pet (the Klueky chicken) and others.
-The items he kept in his home's workshop, he thinks of the following device:
+Let's meet Kompliketti, a somewhat complicated physics teacher when it comes to getting things done. Our friend has a major problem: he always falls asleep in the mornings and gets to work late. Tired of this situation, he decides to develop what he calls a "time-programmable sleep-switch device"—that is, an alarm clock. Instead of buying one at the corner watch shop, he decides to make his own… Taking advantage of an old leak from a faucet (which could simply be fixed by replacing the rubber washer), his pet (the chicken Klueky), and other items he kept in his home workshop, he comes up with the following device:
  
  
-The idea is simple, bucket A is getting filled with water until at some point block C
-It starts to push block D. At some point later, the G-block gets a little slanted.
-It slips down the GI ramp and then goes down the GI path and starts to
-Push spring J. The spring will be compressed until the J button turns on the K switch (one 
-Once powered, you cannot press again to turn off the switch) by turning on the flashlight.
-electrical from his room. When the electric light turns on, Klueky starts to peck. 
+The idea is simple: bucket A fills with water until, at some point, block C starts pushing block D. At some later point, block G comes to lean slightly to the right and falls, sliding down ramp GI, then travels along path IJ and starts pushing spring J. The spring will compress until pusher J actuates switch K (once actuated, it cannot be pressed again to turn the switch off), thereby turning on the electric lamp in your room. When the electric lamp turns on, Klueky starts clucking.
  
-More simple than impossible! 
+Simpler than this is impossible!
  
-Considering that Kompliketti armed the device with the following features: 
+Considering that Kompliketti assembled the device with the following characteristics:
  
-• 
-Boil A has a mass of 1 Kg 
-• 
-The BC distance is 0.9 m 
-• 
-Block C has a mass of 2 kg 
-• 
-Block D has a mass of 3 kg 
-• 
-The G block has a mass of 1 kg 
-• 
-The distance between the DE and the FG is 0.6 m 
-• 
-The EF distance is 1.2 m 
-• 
-The distance between G and H is negligible, so as soon as the G block moves towards the
-Right, start sliding down the GI ramp. 
-• 
-The GI distance is 2 m 
-• 
-The height between G and the floor is 1 m.
-• 
-The friction coefficient on the GI ramp is μ = 0,25 
-• 
-The distance between J and the wall is 1.5 m 
-• 
-The spring has a recovery constant of k = 45 N/m 
-• 
-The canilla loses one drop per second and each drop has a volume of 70 mm3
+• Bucket A has a mass of 1 kg • The distance BC is 0.9 m • Block C has a mass of 2 kg • Block D has a mass of 3 kg • Block G has a mass of 1 kg • The distances DE and FG are 0.6 m • The distance EF is 1.2 m • The distance between G and H is negligible; therefore, as soon as block G moves to the right, it begins to slide down ramp GI. • The distance GI is 2 m • The height between G and the floor is 1 m • The coefficient of friction on ramp GI is µ = 0.25 • The distance between J and the wall is 1.5 m • The spring has a spring constant of k = 45 N/m • The tap loses one drop per second, and each drop has a volume of 70 mm³
  
-, the following is requested: 
+, the following is requested:
  
-(a) Calculate the reactions at points E and F before the bucket has water. 
-(b) Assuming Kompliketti empties the bucket at 11:00 p.m. and wants to wake up at 07:00 
-hs, how far from B should I place bucket A?
+a) Calculate the reactions at points E and F before the bucket contains any water.
+b) Assuming Kompliketti empties the bucket at 23:00 and wants to wake up at 07:00
+hs, at what distance from B should bucket A be placed?
 
 
 <!--fig:start-->
@@ -2328,7 +2005,7 @@ hs, how far from B should I place bucket A?
 **Topic:** [[Rigid Body Statics]], [[Fluid Mechanics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Lever (object)|Lever]], [[Block (object)|Block]], [[Tank/Container (object)|Tank/Container]], [[Droplet (object)|Droplet]]
+**Objects:** [[Lever (object)|Lever]], [[Block (object)|Block]], [[Tank-Container (object)|Tank/Container]], [[Droplet (object)|Droplet]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
@@ -2359,16 +2036,15 @@ que el pulsador J lo toque apenas, encendiendo así la lamparita eléctrica?
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT17 Ramp e interruttore a uscita**
+**PT17 Rampa e interruttore a molla**
 
-PT17. San Carlo di Bariloche, Rio Negro. Blu e verde. 
+PT17. San Carlos de Bariloche, Río Negro. Blu e verde.
  
-Se nel dispositivo progettato da Kompliketti si dispensa il meccanismo di leva iniziale e si
-Ci concentriamo sull'analisi del rampo e dello scambio a uscita, ti viene chiesto di calcolare:
+Se, nel dispositivo progettato da Kompliketti, prescindiamo dal meccanismo iniziale a leve e ci concentriamo sull'analisi della rampa e dell'interruttore a molla, ti si chiede di calcolare:
  
-c) A che velocità il blocco G arriva al punto I? 
-d) A che distanza dal muro deve essere appeso dal tetto il supporto del interruttore K in modo che 
-che il pulsatore J lo tocchi appena, accendendo così la lampada elettrica?
+c) Con quale velocità il blocco G raggiunge il punto I?
+d) A che distanza dal muro deve essere sospeso al soffitto il supporto dell'interruttore K di modalità?
+Che il pulsante J lo tocchi appena, accendendo così la lampadina elettrica?
 
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Hooke's Law (metodo)|Hooke's Law]]
@@ -2380,14 +2056,13 @@ che il pulsatore J lo tocchi appena, accendendo così la lampada elettrica?
 
 **PT17 Ramp and spring switch**
 
-PT17. St. Charles of Bariloche, Rio Negro. Blue and Green. 
+PT17. San Carlos de Bariloche, Río Negro. Blue and Green.
  
-If the device designed by Kompliketti is not used as a starting lever and we are
-We're focusing on analyzing the ramp and the spring switch, you're asked to calculate:
+If, in the device designed by Kompliketti, we dispense with the initial lever mechanism and focus on analyzing the ramp and the spring switch, you are asked to calculate:
  
-(c) How fast does block G reach point I? 
-(d) How far from the wall should the K-switch support be hung from the ceiling so that 
-The J button touches it hardly, thus turning on the electric light?
+c) At what speed does block G reach point I?
+d) At what distance from the wall should the support for switch K be suspended from the ceiling in mode
+That the J pushbutton just touches it, thereby turning on the little electric lamp?
 
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Hooke's Law (metodo)|Hooke's Law]]
@@ -2397,7 +2072,7 @@ The J button touches it hardly, thus turning on the electric light?
 
 
 
-<span class="atom-split" id="q18" data-atom="q18" data-title="Argentina 2005 Locale — Quesito 18" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,topic/thermodynamics,argomento/termodinamica,difficolta/3,multidisciplina/multi,object/calorimeter"></span>
+<span class="atom-split" id="q18" data-atom="q18" data-title="Argentina 2005 Locale — Quesito 18" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,topic/thermodynamics,argomento/termodinamica,difficolta/3,multidisciplina/multi,object/calorimeter,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -2437,30 +2112,19 @@ kerosén que el calculado.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT18 Lampara kerosene e energia**
+**PT18 Lampada a cherosene ed energia**
 
-PT18. San Carlo di Bariloche, Rio Negro. Blu e verde. 
+PT18. San Carlos de Bariloche, Río Negro. Blu e verde.
  
-La mattina in cui Kompliketti ha provato il suo svegliaio, la luce è stata spenta e quindi è rimasto addormentato. 
-Quella stessa notte decide di cambiare il modo in cui Klueky riceve la luce per svegliarsi, per questo.
-sostituisce la lampada elettrica da 25 watt associata al circuito elettrico con una lampada a cherosene 
-per il campeggio che emette tanta luce come la lamparita elettrica e che si accende anche grazie al
-il contatto precedente J/K. Supponiamo che il rendimento di conversione di calore in luce sia lo stesso per 
-la lampada di cherosene che per la lamparita elettrica (che non è davvero corretto) e che il calore 
-di combustione (cioè la quantità di calore prodotta dalla combustione di una determinata quantità 
-di combustibile) è di 11.000 cal/g, si richiede: 
+La mattina in cui Kompliketti provò la sua sveglia, mancò la corrente e quindi si addormentò. Quella stessa notte decise di cambiare il modo in cui Klueky riceve la luce per svegliarsi; a tal fine sostituì la lampadina elettrica da 25 watt collegata al circuito elettrico con una lampada da campeggio a cherosene che emette tanta luce quanta ne emette la lampadina elettrica e che si accende anche grazie al contatto J/K precedente. Ipotizzando che l'efficienza di conversione del calore in luce sia la stessa per la lampada a cherosene e per la lampadina elettrica (il che non è del tutto corretto) e che il calore di combustione (ossia la quantità di calore prodotta dalla combustione di una determinata quantità di combustibile) sia di 11.000 cal/g, si chiede quanto segue:
  
-a) Dal momento che Klueky ha bisogno di 30 minuti per svegliarsi, per vedere la luce e
-Come iniziare a cacare, quanta energia consuma la lampadina elettrica durante quel tempo? 
-b) Quanti grammi di cherosene sono necessari per ottenere lo stesso risultato? 
-c) Supponendo che in entrambi i casi il 30% dell'energia sia convertito in luce e l'altro 70% in
-Calore, che temperatura raggiungeranno 100 g di acqua che erano, prima di accendere la lamparita, a
-10°C e supponendo che tutto il calore fornito dalla lamparita sia utilizzato per riscaldare l'acqua? 
-Calore specifico dell'acqua: 1 cal/g°C. 
-1 cal = 4.182 J. 
+a) Poiché Klueky ha bisogno di 30 minuti per potersi svegliare, rendersi conto della luce e
+Iniziare a cacareare, quanta energia consuma la lampadina elettrica durante quel tempo?
+b) Quanti grammi di cherosene servono per ottenere lo stesso risultato?
+c) Supponendo che in entrambi i casi il 30% dell'energia si trasformi in luce e il restante 70% in
+Calore, quale temperatura raggiungeranno 100 g di acqua che, prima di accendere la lampadina, si trovavano a 10°C, supponendo che tutto il calore ceduto dalla lampadina venga utilizzato per riscaldare l'acqua? Calore specifico dell'acqua: 1 cal/g°C. 1 cal = 4,182 J.
  
-Nota: Le lampade reali hanno un rendimento molto inferiore a quello ottenuto e quindi sono necessarie più
-più che calcolato.
+Nota: Il rendimento delle lampade reali è molto inferiore a quello ottenuto e pertanto occorre più cherosino di quanto calcolato.
 
 **Topic:** [[Thermodynamics]], [[Circuits]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Conservation Laws (metodo)|Conservation Laws]]
@@ -2470,30 +2134,19 @@ più che calcolato.
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following table shows the results of the study:
+**PT18 Kerosene Lamp and Energy**
 
-PT18. St. Charles of Bariloche, Rio Negro. Blue and Green. 
+PT18. San Carlos de Bariloche, Río Negro. Blue and Green.
  
-The morning Kompliketti tested his alarm clock, the light went out and he fell asleep. 
-That same night he decides to change the way Klueky receives the light to wake up, for that.
-replaces the 25 watt electrical lamp associated with the electrical circuit with a kerosene lamp 
-For camping which emits as much light as the electric light bulb and which is also lit thanks to the
-contact J/K prior to. Assuming the heat-to-light conversion rate is the same for 
-The kerosene lamp that for the electric lamp (which is not really correct) and that heat 
-The amount of heat produced by the combustion of a given quantity
-The fuel (s) is 11.000 cal/g, the following is required: 
+On the morning when Kompliketti tried his alarm clock, the power went out and so he fell back asleep. That very night, he decides to change the way Klueky receives light to wake up; to that end, he replaces the 25-watt electric lamp associated with the electrical circuit with a kerosene camping lamp that emits as much light as the electric lamp and that is also switched on by means of the aforementioned J/K contact. Assuming that the heat-to-light conversion efficiency is the same for the kerosene lamp as for the electric lamp (which is not really correct) and that the heat of combustion (that is, the amount of heat produced by the combustion of a given quantity of fuel) is 11,000 cal/g, the following is requested:
  
-(a) Since Klueky needs 30 minutes to wake up, to notice the light and
-Starting to peck, how much energy does the electric lamp consume during that time? 
-(b) How many grams of kerosene are needed to produce the same result? 
-(c) Assuming that in both cases 30% of the energy is converted to light and the other 70% to electricity.
-heat, what temperature will 100 g of water reach before the lamp is lit?
-10°C and assuming that all the heat delivered by the lamp is used to heat the water? 
-The specific heat of the water: 1 cal/g°C. 
-1 cal = 4,182 J. 
+a) Since Klueky needs 30 minutes to be able to wake up, become aware of the light and
+Start clucking—how much energy does the little electric lamp consume during that time?
+b) How many grams of kerosene are needed to achieve the same result?
+c) Assuming that in both cases 30% of the energy is converted into light and the other 70% into
+Heat: what temperature will 100 g of water reach, given that before the little lamp was turned on the water was at 10°C and assuming that all the heat delivered by the little lamp is used to heat the water? Specific heat capacity of water: 1 cal/g°C. 1 cal = 4.182 J.
  
-Note: The performance of the actual lamps is much lower than the resulting lamps and therefore more is needed 
-I'm more than calculated.
+Note: The performance of actual lamps is much lower than that achieved, and therefore more kerosene is needed than calculated.
 
 **Topic:** [[Thermodynamics]], [[Circuits]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Conservation Laws (metodo)|Conservation Laws]]
@@ -2537,41 +2190,34 @@ DATOS : g = 9,8 m/s2 - δ agua =1g/cm3
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT19 Vaso con buco (Torricelli)**
+**PT19 Vaso con foro (Torricelli)**
 
-PT19. Città di Buenos Aires. Blu. 
+PT19. Città di Buenos Aires. Azul.
  
-Un vaso cilindrico di 7 cm di diametro pieno di acqua si trova al bordo di un tavolo di 80 cm di diametro.
-- Alzate! Sul muro del bicchiere, quasi al di là del
-Sotto c'è un buco che porta fuori un
-scorrere (orizzontale) di acqua a velocità di 
-1,5 m/s. 
-a) Calcolare il tempo necessario per arrivare al pavimento 
-Il piccolo. 
-b) Calcolare la distanza orizzontale percorsa 
-prima di arrivare al pavimento. 
-c) Se si mette una bocca per far scorrere il
-Scaccia verso l'alto, in direzione verticale, cosa?
-Altizza massima raggiungibile. 
-d) Calcolare il volume del 
-- Un bicchiere. 
-e) Se si scarica il vaso e il vaso cade a terra
-Qual è la velocità di uscita del corridoio? 
+Un vaso cilindrico di 7 cm di diametro, pieno d'acqua, si trova sul bordo di un tavolo alto 80 cm. Sulla parete del vaso, quasi all'altezza del fondo, c'è un piccolo foro da cui esce un sottile getto (orizzontale) d'acqua a una velocità di 1,5 m/s.
+a) Calcolare il tempo che impiega per arrivare al piano
+el chorrito.
+b) Calcolare quale distanza orizzontale percorre
+Prima di arrivare all'appartamento.
+c) Se si posiziona un ugello affinché il piccolo getto
+Salga verso l'alto, con direzione verticale: quale altezza massima raggiunge?
+d) Utilizzando il punto c), calcolare il volume del
+vaso.
+e) Se si lascia andare il bicchiere e questo cade verso il pavimento
+Qual è la velocità di uscita del getto?
  
 DATI: g = 9,8 m/s2 - δ acqua = 1 g/cm3
-
-
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -2597,8 +2243,10 @@ DATA: g = 9.8 m/s² - δ water = 1 g/cm³
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
+
+
 
 <span class="atom-split" id="q20" data-atom="q20" data-title="Argentina 2005 Locale — Quesito 20" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,topic/thermodynamics,argomento/termodinamica,difficolta/3,multidisciplina/mono,object/tank-container"></span>
 
@@ -2628,7 +2276,7 @@ DATOS: Coef. de dilatación volumétrico γ mercurio =1,8.10-4 1/ºC -  Cmercuri
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
@@ -2636,52 +2284,55 @@ DATOS: Coef. de dilatación volumétrico γ mercurio =1,8.10-4 1/ºC -  Cmercuri
 
 **PT20 Vaso Pyrex con mercurio (dilatazione)**
 
-PT20. Città di Buenos Aires. Blu. 
+PT20. Città di Buenos Aires. Azul.
  
-Un bicchiere di Pyrex con una capacità di 1000 cm3 a 20 °C contiene 990 cm3 di mercurio a quella temperatura. 
-a) Calcolare la massa di mercurio presente nel vaso. 
+Un recipiente Pyrex con una capacità di 1000 cm³ a 20º °C contiene 990 cm³ di mercurio a quella temperatura.
+a) Calcolare la massa di mercurio presente nel bicchiere.
  
-Il bicchiere viene riscaldato con il mercurio fino a raggiungere una temperatura di 50°C. Usando la legge di 
-dilatazione volumetrica: ∆V=V0. γ. ∆T 
+Si riscalda il vaso contenente il mercurio fino a portarli a una temperatura di 50º °C. Utilizzando la legge della dilatazione volumica: ∆V=V0·γ·∆T
  
-b) Calcolare la quantità di calore necessaria per questo. 
-c) Calcolare il volume e la massa di mercurio che c'è ora nel vaso. 
-d) Calcolare la densità del mercurio a 50oC e a 100oC. 
-e) A che temperatura deve essere portato il mercurio per riempire completamente il vaso? 
-Sminuire la capacità calorica e di dilatazione del bicchiere Pyrex. 
+b) Calcolare la quantità di calore necessaria per questo.
+c) Calcolare il volume e la massa del mercurio che si trova ora nel bicchiere.
+d) Calcolare la densità del mercurio a 50º°C e a 100º°C.
+e) A quale temperatura si deve portare il mercurio affinché riempia completamente il recipiente?
+Sottovalutare la capacità termica e la dilatazione del contenitore Pyrex.
  
-Dati: Coef. di dilatazione volumetrica γ mercurio =1,8.10-4 1/oC - Mercurio =0,033cal/g oC  
-δ mercurio = 13,6 g/cm3
+DATI: Coeff. di dilatazione volumica γ del mercurio =1,8.10-4 1/ºC - Cmercurio =0,033cal/g ºC – δ del mercurio =13,6g/cm3
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PT20 Pyrex vessel with mercury (expansion)**
+**PT20 Pyrex Vessel with Mercury (Expansion)**
 
 PT20. City of Buenos Aires. Azul.
-
-A Pyrex vessel with a capacity of 1000cm3 at 20ºC contains 990cm3 of mercury at that temperature.
+ 
+A Pyrex vessel with a capacity of 1000 cm³ at 20º°C contains 990 cm³ of mercury at that temperature.
 a) Calculate the mass of mercury in the vessel.
+ 
+The vessel containing the mercury is heated until both reach a temperature of 50º°C. Using the law of volumetric expansion: ∆V = V0 · γ · ∆T
+ 
+b) Calculate the amount of heat required for this.
+c) Calculate the volume and mass of the mercury currently in the vessel.
+d) Calculate the density of mercury at 50º°C and at 100º°C.
+e) At what temperature should the mercury be brought to so that it completely fills the vessel?
+Disregard the heat capacity and expansion of the Pyrex vessel.
+ 
+DATA: Volumetric expansion coefficient of mercury γ = 1.8×10⁻⁴ 1/°C - C_mercury = 0.033 cal/g·°C – δ_mercury = 13.6 g/cm³
 
-The vessel with the mercury is heated until they reach a temperature of 50ºC. Using the volumetric expansion law: ∆V=V0. γ. ∆T
-
-b) Calculate the amount of heat necessary for this.
-c) Calculate the volume and mass of mercury now in the vessel.
-d) Calculate the density of mercury at 50ºC and at 100ºC.
-e) To what temperature must the mercury be brought so that it completely fills the vessel?
-Neglect the heat capacity and expansion of the Pyrex vessel.
-
-DATA: Volumetric expansion coefficient γ mercury =1.8.10-4 1/ºC -  Cmercury =0.033cal/g ºC –
-δ mercury =13.6g/cm3
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 
-<span class="atom-split" id="q21" data-atom="q21" data-title="Argentina 2005 Locale — Quesito 21" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Fluidi,topic/fluid-mechanics,argomento/fluidi,difficolta/5,multidisciplina/multi,object/tank-container,object/sphere"></span>
+<span class="atom-split" id="q21" data-atom="q21" data-title="Argentina 2005 Locale — Quesito 21" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Fluidi,topic/fluid-mechanics,argomento/fluidi,difficolta/5,multidisciplina/multi,object/tank-container,object/sphere,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -2722,88 +2373,64 @@ aire = 1
 **Topic:** [[Fluid Mechanics]], [[Geometric Optics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Snell's Law (metodo)|Snell's Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Sphere (object)|Sphere]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT21 Vaso con benzina accelerata, ghiaccio e refraczione**
+**PT21 Vaso con benzene accelerato, ghiaccio e rifrazione**
 
-PT21. Città di Buenos Aires. Blu. 
+PT21. Città di Buenos Aires. Azul.
  
-In un vaso di vetro, i cui muri laterali sono specchiati si pone una
-una semisfera di vetro di 5 cm di raggio, e si riempie di benzene. La massa totale è di 
-999 grammi. Si mette su una lastra di ghiaccio 0°C e di 1 grammo di massa. 
-Poi lo mette sul tavolo e lo attacca ad un'altra massa, come si vede in
-- Figura. Il vaso si accelera e la superficie dell'acqua forma un angolo di 43° con la
-- L'orizzontale. 
+In un recipiente di vetro, le cui pareti laterali sono specchiate, si colloca una semisfera di vetro di 5 cm di raggio e lo si riempie di benzene. La massa totale è di 999 grammi. Il recipiente viene posto su una piccola lastra di ghiaccio a 0°C e di 1 grammo di massa. Poi lo si mette sul tavolo e lo si aggancia a un'altra massa, come si vede nella figura. Il recipiente viene accelerato e la superficie dell'acqua forma un angolo di 43° con l'orizzontale.
  
  
-a) Calcolare l' acceleration del bicchiere 
-e la massa del peso. 
-b) Calcolare il tempo in cui 
-Ci vorrà tempo per sciogliere tutto il ghiaccio e che distanza
-sarebbe stato un viaggio in quel tempo. (Il bicchiere parte del riposo, 
-Considerare l'accelerazione costante). 
-c) Dopo aver sciolto tutto il ghiaccio, quale angolo?
-La superficie dell'acqua si forma con l'orizzontale? 
+a) Calcolare l'accelerazione del recipiente
+e la massa del peso.
+b) Calcolare il tempo in cui
+Tutto il ghiaccio tarderà a sciogliersi, e quale distanza percorrerebbe in quel lasso di tempo? (Il bicchiere parte da fermo; si consideri che l'accelerazione è costante).
+c) Dopo che tutto il ghiaccio si sarà sciolto, quale angolo
+L'acqua formerà un angolo con l'orizzontale?
  
-In un tratto del percorso si trova una lanterna da cui escono raggi verticali. 
-d) Disegnare il percorso dei raggi quando la lampada è al centro. Indicando tutti gli angoli. 
-e) Lo stesso vale quando la lampada è a 3 cm a sinistra del centro. 
+In un tratto del percorso si trova una lanterna da cui escono raggi verticali.
+d) Disegnare la traiettoria dei raggi quando la torcia è al centro, indicando tutti gli angoli.
+e) Lo stesso, quando la lanterna si trova a 3 cm a sinistra del centro.
  
-DATI: g = 9,8 m/s2 - μ ghiaccio - tavolo = 0,05 - μ vetro - tavolo = 0,7 - 1 cal = 4,18 J - 
-Calore latente di fusione del ghiaccio = 540 cal/g - Indice di refraczione del vetro = 1,7 - 
-Indice di refraczione del benzina =1,5 - Indice di refraczione del ghiaccio =1,31 - Indice di refraczione del ghiaccio 
-aria = 1
-
-
+DATI: g = 9,8 m/s2 - µ ghiaccio - tavolo = 0,05 - µ vetro - tavolo = 0,7 - 1 cal = 4,18 J Calore latente di fusione del ghiaccio = 540 cal/g - Indice di rifrazione del vetro = 1,7 Indice di rifrazione del benzene = 1,5 - Indice di rifrazione del ghiaccio = 1,31 - Indice di rifrazione dell'aria = 1
 
 **Topic:** [[Fluid Mechanics]], [[Geometric Optics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Snell's Law (metodo)|Snell's Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Sphere (object)|Sphere]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PT21 Glass with accelerated benzene, ice and refractive**
+**PT21 Vessel with Accelerated Benzene, Ice, and Refraction**
 
-PT21. City of Buenos Aires. Blue, please. 
+PT21. City of Buenos Aires. Azul.
  
-In a glass glass whose side walls are mirrored, a glass is placed.
-glass semisphere with a radius of 5 cm, and is filled with benzene. The total mass is 
-999 grams. It is placed on an ice sheet at 0°C and weighing 1 gram. 
-Then you put it on the table and you hook it up to another mass, as you can see in the 
-It's a figure. The glass is accelerated and the surface of the water forms an angle of 43° with the
-horizontal. 
+In a glass vessel whose side walls are mirrored, a glass hemisphere with a radius of 5 cm is placed, and the vessel is filled with benzene. The total mass is 999 grams. It is placed on a small ice slab at 0°C and with a mass of 1 gram. Then it is put on the table and hooked to another mass, as shown in the figure. The vessel is accelerated, and the water surface forms an angle of 43° with the horizontal.
  
  
-(a) Calculate the acceleration of the glass 
-and the mass of the weight. 
-(b) Calculate the time in which 
-It will take all the ice to melt and how far away.
-I'd travel back in time. (The glass is part of the rest, 
-(see paragraphs 1 and 2 above). 
-(c) After all the ice has melted, what angle 
-Will the water form with the horizontal? 
+a) Calculate the acceleration of the vessel
+and the mass of the weight.
+b) Calculate the time in which
+How long will it take for all the ice to melt, and what distance would it travel in that time? (The glass starts from rest; assume the acceleration is constant.)
+c) After all the ice has melted, what angle
+Will it form an angle with the horizontal?
  
-On one side of the trail is a flashlight with vertical rays. 
-(d) Draw the trajectory of the lightning, when the flashlight is in the centre. Pointing at all angles. 
-(e) The same when the flashlight is 3 cm to the left of the centre. 
+On a section of the route, there is a lantern from which vertical rays emerge.
+d) Draw the path of the rays when the flashlight is in the center, indicating all the angles.
+e) The same, when the lantern is 3 cm to the left of the center.
  
-DATES: g = 9.8 m/s2 - μ ice - table = 0.05 - μ glass - table = 0.7 - 1 cal = 4.18 J - 
-Latent heat of ice melting = 540 cal/g - Refraction index of glass = 1,7 - 
-Benzen refractive index =1.5 - Ice refractive index =1.31 - The refractive index of the
-Air = 1
-
-
+DATA: g = 9.8 m/s² - µ ice-table = 0.05 - µ glass-table = 0.7 - 1 cal = 4.18 J Latent heat of fusion of ice = 540 cal/g - Refractive index of glass = 1.7 Refractive index of benzene = 1.5 - Refractive index of ice = 1.31 - Refractive index of air = 1
 
 **Topic:** [[Fluid Mechanics]], [[Geometric Optics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Snell's Law (metodo)|Snell's Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Sphere (object)|Sphere]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
@@ -2828,46 +2455,36 @@ calcular las tensiones T1, T2 y T3 en los cables.
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT22 Sacco a tre fili (equilibrio)**
+**PT22 Sacco sospeso a tre cavi (equilibrio)**
 
-PT22. Villa La Angostura, Neuquén. Blu. 
+PT22. Villa La Angostura, Neuquén. Azul.
  
-Un sacchetto di cemento di 325 N di peso è appeso a tre fili uniti come se
-Il problema è il problema che si presenta nella figura. Due dei cavi formano angoli di
-θ1=60,0o e θ2=25,0o con la linea orizzontale. Se il sistema è in equilibrio,
-calcolare le tensioni T1, T2 e T3 nei cavi.
-
-
+Un sacco di cemento del peso di 325 N pende da tre cavi collegati come indicato nella figura di questo problema. Due dei cavi formano con l'orizzontale angoli di θ1=60,0º e θ2=25,0º. Se il sistema è in equilibrio, calcolare le tensioni T1, T2 e T3 nei cavi.
 
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following is the list of the types of equipment used:
+**PT22 Hanging Bag Suspended by Three Cables (Balance)**
 
-PT22. The village of La Angostura, Neuquén. Blue, please. 
+PT22. Villa La Angostura, Neuquén. Blue.
  
-A 325 N weight cement sack hangs from three wires attached as it is
-The figure for this problem shows. Two of the wires form angles of 
-θ1 = 60,0o and θ2 = 25,0o with the horizontal. If the system is in balance,
-calculate the T1, T2 and T3 voltages on the cables.
-
-
+A sack of cement weighing 325 N hangs from three cables connected as indicated in the figure for this problem. Two of the cables make angles θ1=60,0º and θ2=25,0º with the horizontal. If the system is in equilibrium, calculate the tensions T1, T2, and T3 in the cables.
 
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Rope/String (object)|Rope/String]]
+**Objects:** [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
@@ -2912,26 +2529,9 @@ L
 
 **PT23 Densimetro (dimostrazione)**
 
-PT23. Villa La Angostura, Neuquén. Blu. 
+PT23. Villa La Angostura, Neuquén. Azul.
  
-Per misurare la densità di un liquido si usa un strumento chiamato 
-densitario. Uno dei più semplici è mostrato nella figura. Con una .
-la siringa si aspira un campione del liquido di cui si vuole conoscere la
-densità, in modo che si eleva attraverso un tubo che contiene una barra di 
-densità nota. La barra di lunghezza L e densità ρ0, flotta 
-in parte immerso nel fluido di densità ρ. Una porzione di 
-la barra di lunghezza h si estende dalla superficie del liquido. Mostrare che 
-La densità del liquido viene data dall'equazione: 
-h
-L
-L
-−
-=
-0
-ρ
-ρ
-
-
+Per misurare la densità di un liquido, si utilizza uno strumento chiamato densimetro. Uno dei più semplici è mostrato nella figura. Con una siringa si aspira un campione del liquido di cui si vuole conoscere la densità, in modo che il campione risalga attraverso un tubo che contiene una barretta di densità nota. La barretta, di lunghezza L e densità ρ0, galleggia parzialmente immersa nel fluido di densità ρ. Una porzione della barretta, di lunghezza h, sporge dalla superficie del liquido. Dimostrare che la densità del liquido è data dall'equazione: h L L − = 0 ρ ρ
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
@@ -2941,28 +2541,11 @@ L
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following information shall be provided:
+**PT23 Densitometer (demonstration)**
 
-PT23. The village of La Angostura, Neuquén. Blue, please. 
+PT23. Villa La Angostura, Neuquén. Blue.
  
-To measure the density of a liquid, an instrument called 
-density. One of the simplest is shown in the figure. With one .
-The syringe is sucked into a sample of the liquid from which the patient is being tested.
-density, so that it rises through a tube containing a bar of 
-density known. The length bar L and density ρ0, floating 
-partially submerged in the ρ-density fluid. A portion of the
-The length bar h protrudes from the surface of the liquid. Show that 
-The density of the liquid is given by the equation: 
-h
-L
-L
-−
-=
-0
-ρ
-ρ
-
-
+To measure the density of a liquid, an instrument called a hydrometer is used. One of the simplest such instruments is shown in the figure. Using a syringe, a sample of the liquid whose density is to be determined is drawn in so that it rises through a tube containing a rod of known density. The rod, of length L and density ρ0, floats partially submerged in the fluid of density ρ. A portion of the rod, of length h, protrudes above the liquid surface. Show that the density of the liquid is given by the equation: h/L = 1 − ρ0/ρ
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
@@ -3002,15 +2585,14 @@ agrupamiento.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT24 Capacità e carico equivalenti**
+**PT24 Capacità equivalente e carico**
 
-PT24. Villa La Angostura, Neuquén. Blu. 
+PT24. Villa La Angostura, Neuquén. Azul.
  
-Nella figura di questo problema, una differenza di potenziale 
-VAB = 200V è stato applicato tra punti A e B. Determinare: 
-a. La capacità equivalente della connessione. 
-b. Il carico totale immagazzinato in tale 
-Gruppo di persone.
+Nella figura di questo problema, una differenza di potenziale VAB = 200 V è stata applicata tra i punti A e B. Determinare:
+a. La capacità equivalente della connessione.
+b. Il carico totale immagazzinato in tale
+raggruppamento.
 
 
 <!--fig:start-->
@@ -3027,13 +2609,12 @@ Gruppo di persone.
 
 **PT24 Equivalent capacity and load**
 
-PT24. The village of La Angostura, Neuquén. Blue, please. 
+PT24. Villa La Angostura, Neuquén. Blue.
  
-In the figure of this problem, a potential difference 
-VAB = 200V was applied between points A and B. Determine: 
-a. The equivalent capacity of the connection. 
-b. Total load stored in such 
-grouping.
+In the figure for this problem, a potential difference VAB = 200 V was applied between points A and B. Determine:
+a. The equivalent capacity of the connection.
+b. The total charge stored in such
+Grouping.
 
 
 <!--fig:start-->
@@ -3084,26 +2665,20 @@ los 10 disparos?
 
 <div class="qlang-split" data-lang="it"></div>
 
-PT25 Rifle spara un proiettile su un blocco
+**PT25 Il fucile spara un proiettile sul blocco**
 
-PT25. - Buona erba, Tucumán. Blu. 
+PT25. Yerba Buena, Tucumán. Azul.
   
-Il fucile di un cacciatore tira una pallottola da 0,012 kg. Con una velocità di uscita di 
-600 m/s a destra. Il fucile pesa 4 kg. 
-La pallottola viene sparata su un blocco di 3,5 kg , inizialmente a riposo all' estremità di un tavolo senza
-un'altitudine di 1 m. 
-Il proiettile rimane nel blocco, e dopo l'impatto il blocco cade a terra. 
+Il fucile di un cacciatore spara un proiettile di 0,012 kg con una velocità di uscita di 600 m/s verso destra. La massa del fucile è di 4 kg. Il proiettile viene sparato contro un blocco di 3,5 kg, inizialmente in quiete all'estremità di un tavolo privo di attrito alto 1 m. Il proiettile rimane nel blocco e, dopo l'impatto, il blocco cade a terra.
  
-a) Qual è la velocità di retrocesso del fucile quando la pallottola esce? 
-b) Se il fucile si ferma per lo spalla del cacciatore a una distanza di 2,5 cm. Qual è la forza?
-media esercitata sulla spalla dal fucile? 
-c) Se la spalla è parzialmente restritta in ritirata, la forza esercitata sulla spalla sarà la
-Proprio come l'articolo precedente? Spiegami. 
-d) Calcolare la ragione dell'energia cinetica della pallottola a quella del fucile. 
-e) Determinare la distanza dalla base del tavolo dal blocco. 
-f) Supponiamo che un uomo di 75 kg indossa pattinate su ruote e faccia 10
-Le sparo con lo stesso fucile, se si muove indietro senza rottura, qual è la sua velocità dopo?
-- Le 10 sparole?
+a) Qual è la velocità di rinculo del fucile quando il proiettile esce?
+b) Se il fucile si ferma a causa della spalla del cacciatore a una distanza di 2,5 cm, qual è la forza?
+Media della forza esercitata sulla spalla dal fucile?
+c) Se durante il rinculo la spalla viene parzialmente compressa, la forza esercitata sulla spalla sarà la
+Identica all'elemento precedente? Spieghi.
+d) Calcolare il rapporto tra l'energia cinetica del proiettile e quella del fucile.
+e) Determinare a che distanza dalla base del tavolo cade il blocco.
+f) Supponendo che l'uomo che pesa 75 kg indossi dei pattini a rotelle e effettui 10 spari con lo stesso fucile, se si muove all'indietro senza attrito, qual è la sua velocità dopo i 10 spari?
 
 **Topic:** [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -3113,26 +2688,20 @@ Le sparo con lo stesso fucile, se si muove indietro senza rottura, qual è la su
 
 <div class="qlang-split" data-lang="en"></div>
 
-The PT25 Rifle fires bullet over block
+**PT25 Rifle fires a bullet over the block**
 
-PT25. It's good grass, Tucumán. Blue, please. 
+PT25. Yerba Buena, Tucumán. Blue.
   
-A hunter's rifle fires a 0.012-pound bullet. With an output speed of 
-600 m/s to the right. The rifle weighs 4 kg. 
-The bullet is fired over a 3.5 kg block , initially resting at the end of a table without a gun .
-friction of 1 m in height. 
-The bullet remains in the block, and after impact the block falls to the ground. 
+A hunter's rifle fires a bullet of 0.012 kg at an exit velocity of 600 m/s to the right. The mass of the rifle is 4 kg. The bullet is fired at a 3.5 kg block that is initially at rest at the end of a frictionless table 1 m high. The bullet remains embedded in the block, and after the impact the block falls to the floor.
  
-(a) What is the rate of recoil of the rifle when the bullet comes out? 
-(b) If the rifle is stopped by the shoulder of the hunter at a distance of 2.5 cm. What is the force 
-Average shoulder strain from the rifle? 
-(c) If the shoulder is partially restrained in the retreat, will the force exerted on the shoulder be the
-same as the previous item? - Explain that. 
-(d) Calculate the ratio of the kinetic energy of the bullet to that of the rifle. 
-(e) Determine the distance from the base of the table to which the block falls. 
-(f) Suppose that a man weighing 75 kg has on some wheel skates and performs 10
-Shoot with the same rifle, if it moves back without a scratch what's its speed after the end of 
-The 10 shots?
+a) What is the recoil velocity of the rifle when the bullet leaves?
+b) If the rifle is stopped by the hunter's shoulder at a distance of 2.5 cm, what is the force?
+Average force exerted on the shoulder by the rifle?
+c) If the shoulder is partially restricted during recoil, will the force exerted on the shoulder be the
+The same as the previous item? Explain.
+d) Calculate the ratio of the bullet's kinetic energy to that of the rifle.
+e) Determine at what distance from the base of the table the block lands.
+f) Assuming that the man weighing 75 kg is wearing roller skates and fires 10 shots with the same rifle, if he moves backward with no friction, what is his speed after the 10 shots?
 
 **Topic:** [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -3183,31 +2752,25 @@ f) Si flota, ¿Cuánto sobresale el cilindro del agua?
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT26 cilindro di alluminio galleggiante con blocco**
+**PT26 Cilindro di alluminio galleggiante con blocco**
 
-PT26. - Buona erba, Tucumán. Blu. 
+PT26. Yerba Buena, Tucumán. Azul.
  
-Un cilindro vuoto di alluminio (senza copertura) di 1 mm di spessore, 45 cm di altezza e 20 cm di diametro fluttuante 
-Verticalmente sopra il livello dell'acqua quando si sospende un blocco di ferro di 10 kg dal suo 
-fondo. Poi si colloca il blocco all'interno del cilindro. 
-Datati: 
-Densità di alluminio: 2.600 kg/m3. 
-Densità dell'acqua: 1000 kg/m3. 
-Densità del ferro: 7900 kg/m3 
+Un cilindro vuoto di alluminio (senza coperchio), con spessore di 1 mm, altezza di 45 cm e diametro di 20 cm, galleggia verticalmente al di sopra del livello dell'acqua quando dal suo fondo si sospende un blocco di ferro di 10 kg. Successivamente, il blocco viene collocato all'interno del cilindro. Dati: densità dell'alluminio: 2.600 kg/m³. Densità dell'acqua: 1.000 kg/m³. Densità del ferro: 7.900 kg/m³.
  
 
  
  
-Si chiede:
+Si richiede:
  
-a) Qual è il peso del cilindro vuoto? 
-b) Che impulso riceve inizialmente il cilindro e il blocco? (non considerare il contenuto di aria in
-cilindro) 
-c) Quanto è alto il cilindro dell'acqua? 
-Con il blocco dentro il cilindro:
-d) Che spinta riceve il cilindro? 
-e) Flotta o si fonda? 
-f) Se si naviga, quanto si estende il cilindro d'acqua?
+a) Qual è il peso del cilindro vuoto?
+b) Quale spinta ricevono inizialmente il cilindro e il blocco? (non considerare il contenuto d'aria nel
+cilindro)
+c) Quanto sporge il cilindro dall'acqua?
+Con il blocco all'interno del cilindro:
+d) Quale spinta riceve il cilindro?
+e) Galleggia o affonda?
+f) Si galleggia: quanto sporge il cilindro dall'acqua?
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
@@ -3217,31 +2780,25 @@ f) Se si naviga, quanto si estende il cilindro d'acqua?
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PT26 Floating aluminium cylinder with block**
+**PT26 Floating aluminum cylinder with block**
 
-PT26. It's good grass, Tucumán. Blue, please. 
+PT26. Yerba Buena, Tucumán. Blue.
  
-An empty aluminium cylinder (without cap) 1mm thick, 45cm high and 20cm in diameter floating 
-Vertically above water level when a 10kg block of iron is suspended from its 
-The bottom. The block is then placed inside the cylinder. 
-The data: 
-The following is the list of the products used in the manufacture of the product: 
-The following conditions shall apply: 
-The following is the list of the main components of the production process:
+An empty aluminum cylinder (without a lid), 1 mm thick, 45 cm high, and 20 cm in diameter, floats vertically above the water level when a 10 kg iron block is suspended from its base. Next, the block is placed inside the cylinder. Data: density of aluminum: 2,600 kg/m³; density of water: 1,000 kg/m³; density of iron: 7,900 kg/m³.
  
 
  
  
-It asks: 
+Requested:
  
-(a) What is the weight of the empty cylinder? 
-(b) What initial thrust does the cylinder and the block receive? (not considering the air content in the
-(cylinder) 
-(c) How much does the water cylinder stand out? 
-With the block inside the cylinder: 
-(d) What thrust does the cylinder receive? 
-(e) Floats or sinks? 
-(f) If floating, how much does the water cylinder stand out?
+a) What is the weight of the empty cylinder?
+b) What thrust do the cylinder and the block initially receive? (do not consider the air content in the
+cylinder)
+c) How much does the cylinder protrude above the water?
+With the block inside the cylinder:
+d) What thrust does the cylinder receive?
+e) Does it float or sink?
+f) If it floats, how far does the cylinder protrude above the water?
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
@@ -3251,7 +2808,7 @@ With the block inside the cylinder:
 
 
 
-<span class="atom-split" id="q27" data-atom="q27" data-title="Argentina 2005 Locale — Quesito 27" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,topic/thermodynamics,argomento/termodinamica,difficolta/4,multidisciplina/multi,object/resistor,object/tank-container"></span>
+<span class="atom-split" id="q27" data-atom="q27" data-title="Argentina 2005 Locale — Quesito 27" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,topic/thermodynamics,argomento/termodinamica,difficolta/4,multidisciplina/multi,object/resistor,object/tank-container,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -3285,79 +2842,57 @@ necesaria? Aclarar todo los supuestos.
 **Topic:** [[Thermodynamics]], [[Circuits]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Resistor (object)|Resistor]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Resistor (object)|Resistor]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT27 Caldazione della cabina (carbone, stufa, acqua)**
+**PT27 Riscaldamento della capanna (carbone, stufa, acqua)**
 
-PT27. - Buona erba, Tucumán. Blu. 
+PT27. Yerba Buena, Tucumán. Azul.
  
-Una cabina di 6m x 5m x 2m brucia 10 T di carbone in un impianto di riscaldamento, le quali sono le
-Per quanto riguarda le perdite totali del 15% in combustione, (calore di combustione del carbone è di 6500 kcal/kg). En 
-Al posto del carbone ci sono altre due alternative per il riscaldamento del luogo: 
-(1) Una stufa con due candele di quarzo collegate in parallelo e di 50 ohm di temperatura. La stessa si collega.
-a una tensione continua di 200 volt e ha un rendimento del 93,75% . 
-(2) Un grande deposito d'acqua che viene riscaldato dalla radiazione solare in estate, e l'energia 
-il materiale conservato viene utilizzato come riscaldamento durante l'inverno. L'acqua dovrebbe essere riscaldata a 50°C
-In estate, si raffredda fino a 25°C in inverno. 
+Una capanna di 6 m x 5 m x 2 m brucia 10 t di carbone in un impianto di riscaldamento, con perdite totali del 15% nella combustione (il calore di combustione del carbone è di 6500 kcal/kg). Al posto del carbone, ci sono altre due alternative per riscaldare il locale: (1) Una stufa con due resistenze quarzo collegate in parallelo, ciascuna da 50 ohm. La stufa viene collegata a una tensione continua di 200 volt e ha un rendimento del 93,75%. (2) Un grande serbatoio d'acqua che in estate viene riscaldato mediante la radiazione solare, e l'energia immagazzinata viene utilizzata per il riscaldamento durante l'inverno. Si suppone che in estate l'acqua venga riscaldata fino a 50º °C e che in inverno si raffreddi fino a 25º °C.
  
-Si chiede di calcolare: 
-a) Quanti kcal sono necessari per riscaldare la casa utilizzando il carbone? 
-b) Quanto calore deve assorbire l'aria per elevarne la temperatura di 10°C? 
-c) Quale potenza è stata fornita dall'istovato in forma di calore all'ambiente? 
-d) Quanta carbone è necessario bruciare per ottenere un aumento della temperatura di 10°C? 
-e) Considerando il calore perso per unità di tempo dalle finestre è Qv = 300 cal/s, 
-trovare il tempo necessario per accendere il stufa per riscaldare l'ambiente a 10°C. 
-(f) Che potenza sarebbe fornita dal forno se si toglie una delle candele di quarzo, supponendo che il
-- Non si può cambiare? 
-g) Quali dimensioni deve avere il serbatoio, presumibilmente cubic, per conservare una quantità di energia 
-necessaria? Chiarificare tutte le ipotesi.
+Si chiede di calcolare:
+a) Quante kcal sono necessarie per riscaldare la casa utilizzando il carbone?
+b) Quanta calore deve assorbire l'aria per aumentare la propria temperatura di 10º °C?
+c) Quale potenza è stata ceduta dalla stufa sotto forma di calore all'ambiente circostante?
+d) Quanta quantità di carbone è necessario bruciare per riuscire ad aumentare la temperatura di 10º °C?
+e) Tenendo conto del calore perso per unità di tempo dalle finestre, si ha Qv = 300 cal/s,
+Trovare il tempo necessario per cui la stufa deve restare accesa affinché l'ambiente venga riscaldato a 10º°C. f) Quale potenza fornirebbe la stufa se si rimuovesse una delle candele di quarzo, supponendo che il rendimento non variasse? g) Quali dimensioni deve avere il serbatoio, supposto cubico, per immagazzinare una quantità di energia necessaria? Chiarire tutte le ipotesi.
 
 **Topic:** [[Thermodynamics]], [[Circuits]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Resistor (object)|Resistor]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Resistor (object)|Resistor]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PT27 Heating of the cabin (carbon, stove, water)**
+**PT27 Cabin Heating (coal, stove, water)**
 
-PT27. It's good grass, Tucumán. Blue, please. 
+PT27. Yerba Buena, Tucumán. Blue.
  
-A 6m x 5m x 2m cabin burns 10 T of coal in a heating installation, with the heating system being the
-total losses of 15% in combustion (heat of combustion of coal is 6500 kcal/kg). En 
-Instead of coal there are two other alternatives to heating the place: 
-(1) A stove with two quartz candles connected in parallel and 50 ohm c/u. It 's connecting .
-It 's a continuous voltage of 200 volts and has a performance of 93.75% . 
-(2) A large reservoir of water which is heated by solar radiation in summer, and energy 
-stored is used as heating during the winter. The water is supposed to be heated to 50 degrees.
-It's cold in the summer and it's cool to 25 degrees in the winter. 
+A cabin measuring 6 m x 5 m x 2 m burns 10 tonnes of coal in a heating system, with total combustion losses of 15% (the heat of combustion of the coal is 6500 kcal/kg). Instead of coal, there are two other alternatives for heating the premises: (1) A stove with two quartz heaters connected in parallel, each having a resistance of 50 ohms. The stove is connected to a DC voltage of 200 volts and has an efficiency of 93.75%. (2) A large water tank that is heated by solar radiation in summer, and the stored energy is used for heating during winter. It is assumed that the water is heated to 50º°C in summer and cools to 25º°C in winter.
  
-Calculation is requested: 
-(a) How many kcal are needed to heat the house using coal? 
-(b) How much heat should the air absorb to raise its temperature by 10°C? 
-(c) What power was delivered by the stove in the form of heat to the environment? 
-(d) How much coal is needed to burn to raise the temperature by 10°C? 
-(e) Taking into account the heat lost per unit of time by windows is Qv = 300 cal/s, 
-find the time it takes for the stove to be on to heat the room at 10°C. 
-(f) What power would the stove deliver if one of the quartz candles were removed assuming that the
-The performance would not vary? 
-(g) What dimensions must the tank, assuming a cubic, have to store an amount of energy 
-- What? Clear all the assumptions.
+It is required to calculate:
+a) How many kcal are needed to heat the house using coal?
+b) What amount of heat must the air absorb to raise its temperature by 10º°C?
+c) What power was delivered by the stove to the environment in the form of heat?
+d) What quantity of coal needs to be burned to raise the temperature by 10º°C?
+e) Taking into account the heat lost per unit time through the windows, Qv = 300 cal/s,
+Find the time required for the stove to remain on in order to heat the environment to 10º°C. f) What power would the stove deliver if one of the quartz candles were removed, assuming that the efficiency did not change? g) What dimensions must the tank—assumed to be cubic—have in order to store the required amount of energy? Clarify all assumptions.
 
 **Topic:** [[Thermodynamics]], [[Circuits]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Resistor (object)|Resistor]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Resistor (object)|Resistor]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 
-<span class="atom-split" id="q28" data-atom="q28" data-title="Argentina 2005 Locale — Quesito 28" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/newtonian-mechanics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/pulley,object/rope-string,object/spring"></span>
+<span class="atom-split" id="q28" data-atom="q28" data-title="Argentina 2005 Locale — Quesito 28" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/newtonian-mechanics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/pulley,object/rope-string,object/spring,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -3408,48 +2943,34 @@ ascensor.
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Hooke's Law (metodo)|Hooke's Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pulley (object)|Pulley]], [[Rope/String (object)|Rope/String]], [[Spring (object)|Spring]]
+**Objects:** [[Pulley (object)|Pulley]], [[Rope-String (object)|Rope/String]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT28 Carri montanti in cavità di ascensore**
+**PT28 Montacarichi in vano ascensore**
 
-PT28. Mar del Plata, Buenos Aires. Blu. 
+PT28. Mar del Plata, Buenos Aires. Azul.
  
-In un cantiere si armano dentro un buco di
-Un ascensore a carico semplice, con un 
-piattaforma, corda, coppia di pollici e motore (M) 
-attaccato alla struttura dell'ascensore come mostra la figura. 
-Il massa del set di piattaforma-motore è di 200 Kg. Ai
-50 m di altezza si sale al carrello un uomo di 80 Kg e
-un grumo di 40 kg. Dimensioni della gabbia dell'ascensore 
-sono: distanza AB = 8 metri Altezza = 3 metri 
+In un cantiere edile, all'interno di un vano ascensore, viene allestito un montacarichi semplice, mediante una piattaforma, una fune, una coppia di pulegge e un motore (M) ancorato alla struttura dell'ascensore come mostra la figura. La massa dell'insieme piattaforma-motore è di 200 kg. A 50 m di altezza, sul montacarichi vengono fatti salire un uomo di 80 kg e un fardello di 40 kg. Le dimensioni della cabina dell'ascensore sono: distanza AB = 8 metri, altezza = 3 metri.
  
  
  
  
-a) Calcolare la forza con cui il motore tira la corda 
-per accelerare il carico in basso facendo così.
-percorrere 10 metri in 5 secondi partendo dal riposo. 
+a) Calcolare la forza con cui il motore tira la corda
+Per accelerare verso il basso l'ascensore da carichi, facendolo percorrere 10 metri in 5 secondi partendo da fermo.
 b) Durante questi 10 metri di movimento accelerato al
-L'operatore si occupa di spingere il polpo da A a B,
-Accelerando dal riposo per 5 secondi con 
-una forza costante di 500N. Qual è il coefficiente?
-di rottura tra il covo e la piattaforma? 
+Se l'operaio dovesse spingere il carico da A a B, accelerandolo da fermo per 5 secondi con una forza costante di 500 N, quale sarà il coefficiente di attrito tra il carico e la piattaforma?
 
  
  
-c) Calcolare la velocità del blocco rispetto al suolo in modulo, direzione e direzione in istante 
-che arriva a B. Accompagnare un diagramma vettoriale corrispondente all'istante B. 
-d) Arrivare a B, il motore si decompone e la corda si taglia, lasciando cadere l'ascensore 
-- Libero. A metà del vuoto si apre un'apertura sul muro del pozzo dell'ascensore di 2
-alto di un metro. Calcolare il tempo per il quale il lavoratore può chiedere aiuto passando per il
-apertura. 
-e) Al termine del pozzo ci sono quattro molle con una costante di elasticità K = 25 kN/m ciascuna, 
-che ammortizzano il caduta. Calcolare quanti metri si comprimono le molle fino a fermare il
-- Ascensione.
+c) Calcolare la velocità del carico rispetto al suolo in modulo, direzione e verso nell'istante
+in cui si giunge a B. Allegare un diagramma vettoriale corrispondente all'istante B.
+d) Giunto in B, il motore si guasta e la fune si spezza, facendo sì che l'ascensore cada
+Liberamente. A metà della cavità si apre, sulla parete del pozzo dell'ascensore, un'apertura alta 2 metri. Calcolare per quanto tempo l'operaio può chiedere aiuto mentre passa attraverso l'apertura.
+e) In fondo al pozzo ci sono quattro molle, ciascuna con una costante elastica K = 25 kN/m,
+Che attenuano la caduta. Calcolare di quanti metri si comprimono le molle fino a fermare l'ascensore.
 
 
 <!--fig:start-->
@@ -3459,47 +2980,33 @@ che ammortizzano il caduta. Calcolare quanti metri si comprimono le molle fino a
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Hooke's Law (metodo)|Hooke's Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pulley (object)|Pulley]], [[Rope/String (object)|Rope/String]], [[Spring (object)|Spring]]
+**Objects:** [[Pulley (object)|Pulley]], [[Rope-String (object)|Rope/String]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following conditions shall apply:
+**PT28 Freight elevators in the elevator shaft**
 
-PT28. The city of Mar del Plata, Buenos Aires. Blue, please. 
+PT28. Mar del Plata, Buenos Aires. Azul.
  
-In a construction site it is armed within a hole of 
-A simple elevator, by means of a 
-platform, rope, a pair of pulleys and a motor (M) 
-mounted to the lift structure as shown in the figure. 
-The mass of the platform-engine set is 200 kg. To the
-50 m tall , a man weighing 80 kg climbs the elevator .
-a lump of 40 kg. The dimensions of the elevator cage 
-are: distance AB = 8 meters Height = 3 meters 
+On a construction site, a simple goods lift is set up inside an elevator shaft using a platform, a rope, a pair of pulleys, and a motor (M) secured to the elevator structure, as shown in the figure. The mass of the platform-motor assembly is 200 kg. At a height of 50 m, a man weighing 80 kg and a package weighing 40 kg are loaded onto the goods lift. The dimensions of the elevator car are: distance AB = 8 metres, height = 3 metres.
  
  
  
  
-(a) Calculate the force with which the engine pulls the rope 
-to accelerate down the forklift by doing so 
-Run 10 meters in 5 seconds starting from rest. 
-(b) During these 10 metres of accelerated movement to the
-You think you can push the bullet from A to B.
-Accelerating from rest for 5 seconds with 
-a constant force of 500N. What will be the coefficient 
-of rubbing between the bulk and the platform? 
+a) Calculate the force with which the motor pulls the rope
+To accelerate the elevator downward so that it travels 10 meters in 5 seconds starting from rest.
+b) During these 10 meters of accelerated motion at
+If the worker decides to push the load from A to B, accelerating it from rest for 5 seconds with a constant force of 500 N, what will be the coefficient of friction between the load and the platform?
 
  
  
-(c) Calculate the velocity of the bullet with respect to the ground in the mode, direction and direction at the instant 
-It's going to be B. Accompany a vector diagram corresponding to the B instance. 
-(d) On reaching B the engine breaks down and the rope is cut, leaving the lift to fall.
-freely. Halfway through the hole an opening opens up on the wall of the elevator pit of 2
-- Height of a meter. Calculate how long the worker can ask for help when going through the
-The opening. 
-(e) At the end of the well there are four springs with a constant of elasticity K = 25 kN/m each, 
-They're a buffer for the fall. Calculate how many meters the springs are compressed until the springs stop.
-The elevator.
+c) Calculate the velocity of the load relative to the ground in terms of magnitude, direction, and sense at the instant
+at which it reaches B. Attach a vector diagram corresponding to instant B.
+d) On reaching B, the motor breaks down and the rope snaps, allowing the elevator to fall
+Freely. Midway in the shaft, an opening 2 metres high is provided in the wall of the elevator pit. Calculate for how long the worker can call for help when passing through the opening.
+e) At the bottom of the well, there are four springs, each with a spring constant K = 25 kN/m,
+That cushion the fall. Calculate how many metres the springs compress until the elevator comes to a stop.
 
 
 <!--fig:start-->
@@ -3509,12 +3016,12 @@ The elevator.
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Hooke's Law (metodo)|Hooke's Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pulley (object)|Pulley]], [[Rope/String (object)|Rope/String]], [[Spring (object)|Spring]]
+**Objects:** [[Pulley (object)|Pulley]], [[Rope-String (object)|Rope/String]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 
-<span class="atom-split" id="q29" data-atom="q29" data-title="Argentina 2005 Locale — Quesito 29" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Fluidi,topic/fluid-mechanics,argomento/fluidi,difficolta/4,multidisciplina/multi,object/pipe-tube"></span>
+<span class="atom-split" id="q29" data-atom="q29" data-title="Argentina 2005 Locale — Quesito 29" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Fluidi,topic/fluid-mechanics,argomento/fluidi,difficolta/4,multidisciplina/multi,object/pipe-tube,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -3545,38 +3052,27 @@ manguera. ¿Explique fuerza debe hacer usted contra el piso para mantener la man
 **Topic:** [[Fluid Mechanics]], [[Conservation of Momentum]]
 **Metodi:** [[Continuity Equation (metodo)|Continuity Equation]], [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT29 Mangueira con il fianco (cappello d'acqua)**
+**PT29 Tubo flessibile con gomito (getto d'acqua)**
 
-PT29. Mar del Plata, Buenos Aires. Blu. 
+PT29. Mar del Plata, Buenos Aires. Azul.
  
-Come buon cittadino, ti trovi a contribuire all'estinzione di un incendio di erbacce in un'area di...
-campo vicino. Tenere un tubo con un gomito come indicato nella figura. Dal tubo usce
-acqua in un jet di 1,5 cm di raggio a una velocità di 20 m/s. 
-Il raggio della manguera è triplo del raggio del picco. L'ultimo è stato
-si mantiene parallela orizzontale e a 1,5 m dal pavimento. 
-a) Calcolare il punto di impatto dell'acqua sul pavimento. 
-b) Quanti litri di acqua usciranno dal tubo in un secondo? 
-c) Qual è la velocità dell'acqua nel tubo? 
-d) Qual è la massa per unità di tempo che esce dal picco? 
-e) Prima di raggiungere l'angolo l'acqua ha un certo numero di movimenti.
-verso l'alto, mentre dopo è orizzontale. Disegna il diagramma
-Vettorial dei vettori quantità di movimento dell'acqua e il suo 
-variazione, nell'albero, per unità di tempo. 
-f) Sviluppare un diagramma del corpo isolato dell'uomo che sostiene la
-Manubra. Spiega la forza che devi fare contro il pavimento per mantenere il tubo orizzontale?
-
-
+In quanto buon cittadino, lei sta collaborando allo spegnimento di un incendio di erba secca in un campo vicino. Tiene un tubo flessibile con un gomito, come indicato nella figura. Dal tubo esce acqua in un getto di raggio 1,5 cm con una velocità di 20 m/s. Il raggio del tubo è il triplo del raggio dell'ugello. Quest'ultimo rimane parallelo all'orizzontale e a 1,5 m dal suolo. a) Calcoli il punto di impatto dell'acqua sul suolo.
+b) Quanti litri d'acqua escono dal tubo flessibile in 1 secondo?
+c) Qual è la velocità dell'acqua nel tubo flessibile?
+d) Qual è la massa per unità di tempo che esce dal picco?
+e) Prima di raggiungere il gomito, l'acqua possiede una quantità di moto
+Verso l'alto, mentre in seguito è orizzontale. Disegni il diagramma vettoriale dei vettori quantità di moto dell'acqua e della loro variazione, nel gomito, per unità di tempo. f) Realizzi un diagramma del corpo libero dell'uomo che tiene la manichetta. Spieghi quale forza deve esercitare contro il pavimento per mantenere la manichetta orizzontale?
 
 **Topic:** [[Fluid Mechanics]], [[Conservation of Momentum]]
 **Metodi:** [[Continuity Equation (metodo)|Continuity Equation]], [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -3595,10 +3091,12 @@ Upward, whereas afterward it is horizontal. Draw the vector diagram of the water
 **Topic:** [[Fluid Mechanics]], [[Conservation of Momentum]]
 **Metodi:** [[Continuity Equation (metodo)|Continuity Equation]], [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
-<span class="atom-split" id="q30" data-atom="q30" data-title="Argentina 2005 Locale — Quesito 30" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Onde e Oscillazioni,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/4,multidisciplina/multi,object/pendulum,object/sphere"></span>
+
+
+<span class="atom-split" id="q30" data-atom="q30" data-title="Argentina 2005 Locale — Quesito 30" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Onde e Oscillazioni,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/4,multidisciplina/multi,object/pendulum,object/sphere,topic/oscillations-e-waves,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -3633,21 +3131,15 @@ oscilación calculado anteriormente?
 
 **PT30 Pendolo caricato vicino alla lamina**
 
-PT30. Mar del Plata, Buenos Aires. Blu. 
+PT30. Mar del Plata, Buenos Aires. Azul.
  
-Un corpo sferico di massa di 200 g si appende come mostra la figura di un
-filo di lunghezza l = 0,8 m. A distanza di h = 40 cm si trova un 
-una lamina di metallo molto estesa parallela al pavimento. 
-a) Calcolare il periodo di oscillazione per angoli piccoli quando solo 
-la forza gravitazionale agisce. 
-b) Determina per la condizione precedente la tensione massima della corda. Si 
-Ora carica la sfera con 2 × 10-9 C: c) Sviluppa un diagramma delle linee 
-di forza che si manifestano tra la sfera e la lamina quando la sfera viene caricata. 
-d) Se la massa è a riposo e tenendo conto della simmetria del grafico precedente, calcola la forza 
-elettrica che agisce sulla massa. (e) Che effetto ha la presenza del carico sul periodo di
-oscillazione calcolata prima?
-
-
+Un corpo sferico di massa 200 g viene sospeso, come mostrato in figura, a un filo di lunghezza l = 0,8 m. A una distanza h = 40 cm si trova una lamina metallica molto estesa, parallela al pavimento.
+a) Calcoli il periodo di oscillazione per piccoli angoli quando solo
+Agisce la forza di gravità.
+b) Per la condizione precedente, determina la tensione massima nella fune. Se
+Ora la sfera viene caricata con 2 × 10⁻⁹ C: c) Tracciare un diagramma delle linee di forza che compaiono tra la sfera e la lamina quando la sfera viene caricata.
+d) Se la massa è in quiete e tenendo conto della simmetria del grafico precedente, calcoli la forza
+elettrica che agisce sulla massa. e) Quale effetto ha la presenza della carica sul periodo di oscillazione calcolato in precedenza?
 
 **Topic:** [[Oscillations & Waves]], [[Electrostatics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Coulomb's Law (metodo)|Coulomb's Law]]
@@ -3657,23 +3149,17 @@ oscillazione calcolata prima?
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PT30 Pendulum loaded near the sheet**
+**PT30 Charged pendulum near the plate**
 
-PT30. The city of Mar del Plata, Buenos Aires. Blue, please. 
+PT30. Mar del Plata, Buenos Aires. Azul.
  
-A spherical body of 200 g mass hangs as shown in the figure of a
-wire length l = 0,8 m. At a distance h = 40 cm, there is a 
-very long sheet metal parallel to the floor. 
-(a) Calculate the oscillation period for small angles when only 
-The gravitational force is acting. 
-(b) Determine for the above condition the maximum tension on the rope. Si 
-Now the sphere is loaded with 2 × 10-9 C: c) Draw a line diagram 
-The force that appears between the sphere and the sheet when the sphere is loaded. 
-(d) If the mass is at rest and taking into account the symmetry of the above graph, calculate the force 
-electrical energy acting on the mass. (e) What effect does the presence of the load have on the period of 
-previously calculated oscillation?
-
-
+A spherical body with a mass of 200 g is suspended, as shown in the figure, from a thread of length l = 0.8 m. At a distance h = 40 cm, there is a very large metal plate parallel to the floor.
+a) Calculate the oscillation period for small angles when only
+Gravitational force acts.
+b) For the preceding condition, determine the maximum tension in the rope. If
+Now the sphere is charged with 2 × 10⁻⁹ C: c) Draw a diagram of the field lines that appear between the sphere and the plate when the sphere is charged.
+d) If the mass is at rest and, taking into account the symmetry of the preceding graph, calculate the force
+electric force acting on the mass. e) What effect does the presence of the charge have on the oscillation period calculated earlier?
 
 **Topic:** [[Oscillations & Waves]], [[Electrostatics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Coulomb's Law (metodo)|Coulomb's Law]]
@@ -3683,7 +3169,7 @@ previously calculated oscillation?
 
 
 
-<span class="atom-split" id="q31" data-atom="q31" data-title="Argentina 2005 Locale — Quesito 31" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,topic/thermodynamics,argomento/termodinamica,difficolta/2,multidisciplina/multi"></span>
+<span class="atom-split" id="q31" data-atom="q31" data-title="Argentina 2005 Locale — Quesito 31" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,topic/thermodynamics,argomento/termodinamica,difficolta/2,multidisciplina/multi,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -3708,11 +3194,9 @@ variación máxima de la temperatura que se permite durante la graduación? (α 
 
 **PT31 Scala metrica e dilatazione dell'acciaio**
 
-PT31. San Fernando, Catamarca. Blu. 
+PT31. San Fernando, Catamarca. Azul.
  
-In un laboratorio è necessario gradire una scala metrica in modo tale che gli intervalli di millimetri
-sono accurate con precisione di 5x10-5 mm a una certa temperatura. Se si usa l'acciaio, qual è la 
-La temperatura massima consentita durante la laurea? (α dell'acciaio = 11x10-61/oC)
+In un laboratorio è necessario graduare una scala metrica in modo che gli intervalli di un millimetro siano esatti con una precisione di 5x10-5 mm a una certa temperatura. Se si utilizza l'acciaio, qual è la variazione massima di temperatura consentita durante la graduazione? (α dell'acciaio = 11x10-61/ºC)
 
 **Topic:** [[Thermodynamics]], [[Elasticity & Materials]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
@@ -3722,11 +3206,17 @@ La temperatura massima consentita durante la laurea? (α dell'acciaio = 11x10-61
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PT31 Metric scale and steel expansion**
+**PT31 Metric Scale and Steel Expansion**
 
-PT31. San Fernando, Catamarca. Azul.
+PT31. San Fernando, Catamarca. Blue.
+ 
+In a laboratory, a metric scale needs to be graduated such that the millimeter intervals are exact to a precision of 5×10⁻⁵ mm at a certain temperature. If steel is used, what is the maximum allowable temperature variation during graduation? (α for steel = 11×10⁻⁶ 1/°C)
 
-In a laboratory it is necessary to graduate a metric scale in such a way that the millimeter intervals are exact with a precision of 5x10-5 mm at a certain temperature. If steel is used, what is the maximum temperature variation allowed during graduation? (α of steel = 11x10-61/ºC)
+**Topic:** [[Thermodynamics]], [[Elasticity & Materials]]
+**Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 
@@ -3755,14 +3245,11 @@ b) el tiempo de caída total del fragmento.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT32 Scalata libera per strato (ultimo secondo)**
+**PT32 Caduta libera per strato (ultimo secondo)**
 
-PT32. San Fernando, Catamarca. Blu. 
+PT32. San Fernando, Catamarca. Azul.
  
-Un studente di Geologia si trova in piedi in cima a un corte naturale.
-Verticale, cercando di misurare lo spessore dello strato orizzontale superiore. Per questo lascia cadere un pezzo .
-La roccia in caduta libera, ma riesce solo a cronometrare l'ultimo secondo della caduta che percorre la
-a) il strato è spessore, e 
+Uno studente del corso di laurea in Geologia si trova in piedi sulla sommità di un taglio naturale verticale, cercando di misurare lo spessore dello strato orizzontale superiore. A tal fine, lascia cadere in caduta libera un frammento di roccia, ma riesce a cronometrare soltanto l'ultimo secondo della caduta, durante il quale il frammento percorre metà dello spessore dello strato, trascurando la resistenza dell'aria; determinare a) lo spessore che ha lo strato, e
 b) il tempo di caduta totale del frammento.
 
 **Topic:** [[Newtonian Mechanics]]
@@ -3773,15 +3260,12 @@ b) il tempo di caduta totale del frammento.
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following table shows the results of the test:
+**PT32 Free fall by stratum (last second)**
 
-PT32. San Fernando, Catamarca, is where we are. Blue, please. 
+PT32. San Fernando, Catamarca. Blue.
  
-A geology student stands on top of a natural cutting.
-vertical, trying to measure the thickness of the upper horizontal layer. For that , drop a fragment .
-The first time the rock fell, it was only in the last second of the fall.
-(a) the thickness of the layer, and
-(b) the total time of fall of the fragment.
+A Geology student is standing at the top of a natural vertical cross-section, trying to measure the thickness of the upper horizontal stratum. To do this, they drop a piece of rock in free fall, but they only manage to time the final second of the fall during which the rock travels half the thickness of the stratum, neglecting air resistance; find a) the thickness of the stratum, and
+b) the total fall time of the fragment.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -3791,7 +3275,7 @@ The first time the rock fell, it was only in the last second of the fall.
 
 
 
-<span class="atom-split" id="q33" data-atom="q33" data-title="Argentina 2005 Locale — Quesito 33" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Elettromagnetismo,topic/circuits,argomento/elettromagnetismo,difficolta/2,multidisciplina/multi,object/resistor"></span>
+<span class="atom-split" id="q33" data-atom="q33" data-title="Argentina 2005 Locale — Quesito 33" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Elettromagnetismo,topic/circuits,argomento/elettromagnetismo,difficolta/2,multidisciplina/multi,object/resistor,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -3827,63 +3311,37 @@ con silicona. Los tubos operan a 220V y tienen una resistencia de 1,2x103Ω.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT33 Perduto dalla luce in camera frigorifera**
+**PT33 Perdita dovuta all'illuminazione in cella frigorifera**
 
-PT33. San Fernando, Catamarca. Blu. 
+PT33. San Fernando, Catamarca. Azul.
  
-In Catamarca, una condizione fondamentale per la salute della popolazione è il corretto mantenimento di
-il cibo, poiché i salti di calore in un giorno sono spesso molto elevati. Per questo è
-è necessaria una buona valutazione del funzionamento degli impianti destinati a tal fine. 
-In un impianto frigorifero, per esempio, è indispensabile valutare con la massima precisione la
-La quantità di calore che viene evacuato dalla camera, dato che il circuito frigorifero è un sistema che
-prende il calore dal mezzo per raffreddarlo (la camera) lo cede ad un altro (l'ambiente esterno). Il carico termico totale 
-Il numero di frigoriferi è il numero di calorie che devono essere estratte.
-per mantenere la temperatura desiderata nella camera. Questo dato viene dal calore totale che
-entra nello spazio per frigorificare. Uno dei fattori è la perdita di illuminazione. Potenza
-Il calore risultante dipende direttamente dal numero di apparecchi, dalla potenza consumata da 
-L'indice di fluorescenza è il numero di fluorescenze per luminaria e un fattore calcolato a 1,3 che rappresenta il 
-Un aumento del 30% per il consumo della reazione. 
-Calcolare la perdita di illuminazione (potenza calorica risultante) di una camera in cui si
-Trovano 12 luci di 2 tubi fluorescenti ciascuna staccata in un vassoio termoplastico e sigillato 
-con silicone. I tubi funzionano a 220 V e hanno una resistenza di 1,2x103Ω.
+In Catamarca, una condizione fondamentale per la salute della popolazione è la corretta conservazione degli alimenti, poiché i sbalzi termici nell'arco di una giornata sono talvolta molto elevati. A tal fine, è necessaria una buona valutazione del funzionamento degli impianti destinati a tale scopo. Ad esempio, in un impianto frigorifero è indispensabile valutare con la massima precisione possibile la quantità di calore che sarà evacuata dalla camera, poiché il circuito frigorifero è un sistema che preleva calore dal mezzo da raffreddare (la camera) e lo cede a un altro (l'ambiente esterno). Il carico termico totale dell'impianto frigorifero è il numero di frigorie, ossia la quantità di calorie che devono essere sottratte per mantenere la temperatura desiderata nella camera. Tale valore deriva dal totale del calore che entra nello spazio da refrigerare. Uno dei fattori è la perdita dovuta all'illuminazione. La potenza termica risultante dipende direttamente dal numero di apparecchi di illuminazione, dalla potenza assorbita da ciascuna lampada fluorescente, dal numero di lampade fluorescenti per apparecchio di illuminazione e da un fattore calcolato in 1,3, che rappresenta un aumento del 30% dovuto al consumo della reattanza. Calcolare la perdita dovuta all'illuminazione (potenza termica risultante) di una camera in cui si trovano 12 apparecchi di illuminazione, ciascuno dotato di 2 tubi fluorescenti, ermetici in vaschetta termoplastica e sigillati con silicone. I tubi funzionano a 220 V e hanno una resistenza di 1,2x10³ Ω.
 
 **Topic:** [[Circuits]], [[Thermodynamics]]
 **Metodi:** [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
+**Risposta:** **1258,4 W** · *risposta dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PT33 Lost by lighting in the refrigerated chamber**
+**PT33 Loss due to lighting in cold storage room**
 
-PT33. San Fernando, Catamarca, is where we are. Blue, please. 
+PT33. San Fernando, Catamarca. Blue.
  
-In Catalonia, the right maintenance of health is a fundamental condition for the health of the population.
-food, as the heat leaps in a day are often very high. That 's what it 's for .
-a good assessment of the operation of the facilities intended for this purpose is necessary. 
-For example, in a refrigeration facility it is essential to assess the quality of the refrigeration as accurately as possible.
-The amount of heat that's going to be evacuated from the chamber, since the refrigeration circuit is a system that
-It takes heat from the environment to cool it off (the chamber) and gives it to another (the outside environment). Total thermal load 
-The number of refrigerators in the refrigeration facility is the number of calories to be extracted.
-to maintain the desired temperature in the chamber. This figure comes from the total heat that
-He goes into the space to cool. One of the factors is the loss of light. The power 
-The resulting heat output depends directly on the number of luminaires, the power consumed by the
-fluorescent, the number of fluorescent per luminaire and a factor calculated at 1.3 representing the 
-30% increase in the fuel consumption of the reactor. 
-Calculate the loss of lighting (resultant heat output) of a chamber in which it is
-They find 12 luminaires with 2 fluorescent tubes each held in a sealed thermoplastic bucket.
-with silicone. The tubes operate at 220V and have a resistance of 1,2x103Ω.
+In Catamarca, a fundamental condition for public health is the proper preservation of food, since temperature swings within a single day are sometimes very large. To this end, a proper assessment of the operation of the facilities intended for this purpose is necessary. For example, in a refrigeration facility, it is essential to assess with the greatest possible accuracy the amount of heat to be removed from the chamber, since the refrigeration circuit is a system that draws heat from the medium to be cooled (the chamber) and transfers it to another medium (the outside environment). The total thermal load of the refrigeration facility is the number of refrigeration calories—that is, the number of calories that must be removed in order to maintain the desired temperature in the chamber. This figure comes from the total heat entering the space to be refrigerated. One of the factors is heat loss due to lighting. The resulting heat output depends directly on the number of luminaires, the power consumed by each fluorescent tube, the number of fluorescent tubes per luminaire, and a factor calculated at 1.3, which represents a 30% increase due to the power consumed by the ballast. Calculate the heat loss due to lighting (the resulting heat output) for a chamber containing 12 luminaires, each with 2 fluorescent tubes; the luminaires are sealed in a thermoplastic trough and sealed with silicone. The tubes operate at 220 V and have a resistance of 1.2 × 10³ Ω.
 
 **Topic:** [[Circuits]], [[Thermodynamics]]
 **Metodi:** [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
+**Answer:** **1258,4 W** · *deduced answer, not official*
 
 
 
-<span class="atom-split" id="q34" data-atom="q34" data-title="Argentina 2005 Locale — Quesito 34" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/newtonian-mechanics,argomento/meccanica,difficolta/2,multidisciplina/mono,object/projectile"></span>
+<span class="atom-split" id="q34" data-atom="q34" data-title="Argentina 2005 Locale — Quesito 34" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/newtonian-mechanics,argomento/meccanica,difficolta/2,multidisciplina/mono,object/projectile,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -3917,24 +3375,17 @@ d) esquematice la situación.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT34 Rifle calibro 22 (forza e retrocesso)**
+**PT34 Fucile calibro 22 (forza e rinculo)**
 
-PT34. - È bellissimo. Blu. 
+PT34. Formosa. Azul.
  
-Un fucile calibro 22 è quello il cui cannone ha un diametro di 0,22 pollici (5,6 mm) e una lunghezza di
-circa 58 cm. Il peso di questa pistola è di circa 5 kg. 
-Quando si fa un colpo, la pallottola di massa di 7 g attraversa il tubo in 0,002 secondi e esce con una
-velocità di 600 m/s, che equivale ad un'accelerazione di 300.000 m/s2. 
-Con questi dati: 
-a) l'intensità della forza che produce tale accelerazione. 
-b) in base a quanto stabilito dal Principio e dall'Azione e dalla Reazione, sappiamo che se esiste una forza 
-Se la proiettile spinge in avanti, deve esserci un'altra forza di uguale intensità che spinge la pistola in avanti.
-e che si manifesta sulla spalla del tiratore. 
-Qual è l'accelerazione del fucile in ritardo? 
-c) Qual è il valore della velocità di rottura, considerando che tale accelerazione è solo attiva 
-0,002 secondi. 
-Questo valore di velocità può essere supportato dal tiratore senza causare problemi. 
-(d) illustra la situazione.
+Un fucile calibro 22 è quello il cui canna ha un diametro di 0,22 pollici (5,6 mm) e una lunghezza di circa 58 cm. La massa di questo fucile è di circa 5 kg. Quando si effettua uno sparo, il proiettile di 7 g di massa percorre la canna in 0,002 secondi ed esce con una velocità di 600 m/s, il che equivale a un'accelerazione di 300.000 m/s2. Con questi dati:
+a) Qual è l'intensità della forza che produce tale accelerazione.
+b) In conformità con quanto stabilisce il Principio di Azione e Reazione, sappiamo che se esiste una forza
+La forza che spinge il proiettile in avanti deve avere un'altra forza di uguale intensità che spinge il fucile all'indietro e che si manifesta sulla spalla del tiratore. Qual è l'accelerazione del fucile in rinculo?
+c) Qual è il valore della velocità di rinculo, tenendo conto che tale accelerazione agisce solo a
+0,002 secondo. Questo valore di velocità può essere sostenuto dal tiratore senza causargli problemi.
+d) Schematizza la situazione.
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
@@ -3944,24 +3395,17 @@ Questo valore di velocità può essere supportato dal tiratore senza causare pro
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following is the list of the main types of rifles used:
+**PT34 Rifle caliber .22 (force and recoil)**
 
-PT34. That's great. Blue, please. 
+PT34. Formosa. Blue.
  
-A .22 caliber rifle is one whose barrel has a diameter of 0.22 inches (5.6 mm) and a length of 
-approximately 58 cm. The mass of this rifle is about 5 kg. 
-When a shot is fired, the 7 g bullet travels through the barrel in 0.002 seconds and leaves with a
-speed of 600 m/s, which is equivalent to an acceleration of 300,000 m/s2. 
-With these data: 
-(a) the intensity of the force which produces such acceleration. 
-(b) according to the Principle and Action and Reaction, we know that if there is a force 
-If the bullet is pushed forward, there must be another force of equal intensity pushing the rifle toward the gun.
-back and it manifests on the shoulder of the shooter. 
-What's the recoil rifle's acceleration? 
-(c) What is the value of the retracement speed given that the acceleration only acts 
-0.002 second. 
-This speed value can be borne by the shooter without causing him any problems. 
-(d) outline the situation.
+A .22-caliber rifle is one whose barrel has a diameter of 0.22 inches (5.6 mm) and a length of approximately 58 cm. The mass of this rifle is about 5 kg. When a shot is fired, the bullet, which has a mass of 7 g, travels through the barrel in 0.002 seconds and exits with a velocity of 600 m/s, which corresponds to an acceleration of 300,000 m/s². With these data:
+a) What is the magnitude of the force that produces said acceleration?
+b) In accordance with what is set out in the Principle of Action and Reaction, we know that if there is a force
+The force that propels the bullet forward must be accompanied by another force of equal magnitude that pushes the rifle backward and is felt in the shooter's shoulder. What is the acceleration of the recoiling rifle?
+c) What is the value of the recoil velocity, given that said acceleration acts only
+0.002 seconds. The shooter can tolerate this speed value without it causing any problem for them.
+d) Sketch the situation.
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
@@ -4057,15 +3501,14 @@ profundidad aparente cuando se mira con incidencia normal?
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT36 Rifrazione su ghiaccio (angolo limite)**
+**PT36 Rifrazione nel ghiaccio (angolo limite)**
 
-PT36. - È bellissimo. Blu. 
+PT36. Formosa. Azul.
  
-Un raggio di luce che si diffonde nell'aria, forma un angolo di incidenza di 45° con la superficie di 
-un livello di ghiaccio. Il raggio si rifracta all'interno del ghiaccio ad un angolo di 30° 
-a) quale è l'angolo limite per il ghiaccio? 
-b) Un motito di fango è imbottito a 1,80 cm sotto la superficie del ghiaccio? Qual è il suo 
-profondità apparente quando si guarda con incidenza normale?
+Un raggio di luce che si propaga nell'aria forma un angolo di incidenza di 45º con la superficie di uno strato di ghiaccio. Il raggio si rifrange all'interno del ghiaccio con un angolo di 30º
+a) Qual è l'angolo limite per il ghiaccio?
+b) Un motita di fango è incassato 1,80 cm al di sotto della superficie del ghiaccio? Qual è il suo
+Profondità apparente quando si osserva con incidenza normale?
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]]
@@ -4075,13 +3518,20 @@ profondità apparente quando si guarda con incidenza normale?
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PT36 Refraction in ice (critical angle)**
+**PT36 Refraction in Ice (Limit Angle)**
 
 PT36. Formosa. Blue.
-
-A light ray propagating through air forms an angle of incidence of 45º with the surface of a layer of ice. The ray is refracted inside the ice at an angle of 30º
+ 
+A ray of light propagating through air forms an angle of incidence of 45º with the surface of a layer of ice. The ray refracts inside the ice at an angle of 30º.
 a) What is the critical angle for ice?
-b) A speck of mud is embedded 1.80 cm below the surface of the ice. What is its apparent depth when viewed at normal incidence?
+b) A clay lump is embedded 1.80 cm below the ice surface? What is its
+Apparent depth when viewed at normal incidence?
+
+**Topic:** [[Geometric Optics]]
+**Metodi:** [[Snell's Law (metodo)|Snell's Law]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 
@@ -4136,41 +3586,29 @@ Justifique su respuesta calculando la nueva posición del punto B.-
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT37 Due carichi puntati e forza su q3**
+**PT37 Due cariche puntiformi e forza su q3**
 
-PT37. - È bellissimo. Blu. 
+PT37. Formosa. Azul.
  
-Due carichi puntati q1=2 μC e q2=8 μC sono posizionati come mostrato nella figura: 
+Due cariche puntiformi q1 = 2 µC e q2 = 8 µC sono posizionate come mostrato nella figura:
               
-                                                            q1= 2 µC                                     A                     q2 = 8 µC 
+q1= 2 µC A q2 = 8 µC
  
-                                                                                                                     10 cm 
+10 cm
  
-                                                                                 30 cm 
+30 cm
   
  
-In un punto A, situato tra le due cariche e distante 10 cm da q2, si colloca q3 = 3 μC.
-a).- Calcolare il modulo di forza F31 che q1 esercita su q3.-
-b) Calcolare il modulo della forza F32 che q2 esercita su q3.-
-c) riproduce nella sua foglia la figura 1 e rappresenta senza scale vettoralmente le forze F31 e F32.
-d) Calcolare il modulo di forza FT che agisce su q3, a causa del sistema di cariche q1,q2.
-Rappresenta vectoralmente FT nel suo disegno.
-e).- Trova la posizione di un punto B, sulla retta che collega q1 e q2, in modo che se si mette q3 lì, 
-- la FT è nulo.
-f) La posizione del punto B
-DIPENDENZA/ NON DIPENDENZA (classifica ciò che non corrisponde) 
-- del valore della carica q3. - giustifica la tua risposta.
-g).- Se la carica q3 esce dalla retta che unisce q1 a q2: 
-Può / non può (tacca ciò che non corrisponde) 
-- trovare un punto dove la forza FT è nulla. - Fondamentalmente la sua risposta.
-h) - se si modifica il segno di q2= - 8 μC, mantenendo i valori di q1 e q3, punto B dove si
-l'anula FT sarà sulla retta determinata da q1 e q2: 
+In un punto A, situato tra le due cariche e distante 10 cm da q2, si colloca q3 = 3 µC.
+a).- Calcoli il modulo della forza F31 che q1 esercita su q3.-
+b).- Calcoli il modulo della forza F32 che q2 esercita su q3.-
+c).- Riproduca sulla sua scheda la figura 1 e rappresenti in forma vettoriale, senza scale, le forze F31 e F32.-
+d).- Calcoli il modulo della forza FT che agisce su q3, dovuta al sistema di cariche q1, q2.
+Rappresenta vettorialmente FT nel tuo disegno.
+e).- Determini la posizione di un punto B, sulla retta che congiunge q1 e q2, tale che, se si colloca q3 in quel punto,
+La forza FT è nulla.f).- La posizione del punto B DIPENDE/NON DIPENDE (cancellare quanto non è pertinente) -dal valore della carica q3.- Giustifichi la sua risposta.g).- Se la carica q3 esce dalla retta che unisce q1 e q2: PUÒ/NON PUÒ (cancellare quanto non è pertinente) -trovare un punto in cui la forza FT sia nulla.- Motivi la sua risposta.h).- Se si modifica il segno di q2= -8 µC, mantenendo i valori di q1 e q3, il punto B in cui FT si annulla sarà sulla retta determinata da q1 e q2:
  
-INTRO I CARGI / A LA RIGHT di q1 / A LA RIGHT di q2 
-(cris di non corrispondenza) 
-giustifica la tua risposta calcolando la nuova posizione del punto B.
-
-
+TRA I CARICHI / A SINISTRA DI q1 / A DESTRA DI q2 (cancellare quanto non corrisponde) Giustifichi la sua risposta calcolando la nuova posizione del punto B.
 
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Superposition Principle (metodo)|Superposition Principle]]
@@ -4180,41 +3618,29 @@ giustifica la tua risposta calcolando la nuova posizione del punto B.
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PT37 Two point loads and force on q3**
+**PT37 Two point charges and the force on q3**
 
-PT37. That's great. Blue, please. 
+PT37. Formosa. Blue.
  
-Two point loads q1=2 μC and q2=8 μC are located as shown in the figure: 
+Two point charges, q1 = 2 µC and q2 = 8 µC, are located as shown in the figure:
               
-                                                            q1= 2 µC                                     A                     q2 = 8 µC 
+q1= 2 µC A q2 = 8 µC
  
-                                                                                                                     10 cm 
+10 cm
  
-                                                                                 30 cm 
+30 cm
   
  
-At a point A, located between both loads and 10 cm from q2, q3 = 3 μC is placed.
-a).- Calculate the force modulus F31 that q1 exerts on q3.-
-(b) Calculate the modulus of force F32 that q2 exerts on q3.-
-(c) - Reproduce Figure 1 on its sheet and vectorally represent the forces F31 and F32 without scales.
-d) Calculate the FT force module acting on q3, due to the q1,q2 load system.
-It vectorically represents FT in its drawing.
-e).- Find the location of a point B, on the straight line joining q1 and q2, such that if q3 is placed there, 
-The FT is zero.
-(f) - Position of point B
-DEFEND/ DO NOT DEFEND (check what is not relevant) 
-- of the value of the load q3. - Justify your answer.
-g).- If the q3 load is removed from the straight line joining q1 to q2: 
-You can / You can 't (tack what doesn 't fit) 
-- find a point where the FT force is zero. - Basically your answer.
-(h).- If the sign of q2= - 8 μC is changed, keeping the values of q1 and q3, point B where 
-the FT ring shall be on the straight determined by q1 and q2: 
+At point A, which lies between the two charges and is 10 cm away from q2, q3 = 3 µC is placed.
+a).- Calculate the magnitude of the force F31 exerted by q1 on q3.-
+b).- Calculate the magnitude of the force F32 exerted by q2 on q3.-
+c).- On your sheet, reproduce Figure 1 and represent the forces F31 and F32 vectorially without scales.
+d).- Calculate the magnitude of the force FT acting on q3 due to the system of charges q1, q2.
+Represent FT vectorially in your drawing.-
+e).- Find the location of a point B on the line joining q1 and q2 such that if q3 is placed there,
+Let FT be zero.f).- The position of point B DEPENDS/DOES NOT DEPEND (strike out what does not apply) on the value of the charge q3.- Justify your answer.g).- If the charge q3 lies outside the straight line joining q1 and q2: IT CAN/IT CANNOT (strike out what does not apply) find a point where the force FT is zero.- Reason your answer.h).- If the sign of q2 = -8 µC is changed, while the values of q1 and q3 are kept, the point B where FT vanishes will lie on the straight line determined by q1 and q2:
  
-IN THE CARGES / To the left of q1 / to the right of q2 
-(tackle what does not correspond) 
-Justify your answer by calculating the new position of point B.
-
-
+AMONG THE LOADS / TO THE LEFT OF q1 / TO THE RIGHT OF q2 (cross out what does not apply) Justify your answer by calculating the new position of point B.
 
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Superposition Principle (metodo)|Superposition Principle]]
@@ -4247,41 +3673,47 @@ agua?.-
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Mirror (object)|Mirror]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Mirror (object)|Mirror]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT38 Fa luce in acquario con specchio**
+**PT38 Raggio di luce in acquario con specchio**
 
-PT38. - È bellissimo. Blu. 
+PT38. Formosa. Azul.
  
-Un raggio stretto di luce entra attraverso la superficie superiore dell'acqua in un acquario rettangolare.
-angolo di 40°. - Il fascio rifractato continua fino al fondo del serbatoio, incidendo su uno specchio piatto.
-L'aria è orizzontale, che la riflette di nuovo fino alla superficie dove si rifracta un'altra vespa quando esce in aria.
-a) Qual è l'angolo formato dal raggio incidente che entra nell'acqua con il raggio riflesso che esce dall'acqua? 
-b) Se la profondità dell'acqua è di 10 cm, quale distanza esiste tra i punti della superficie del
-- l'acqua che corrisponde all'incidente e all'emergenza?
-Fare il grafico e risolverlo analiticamente (n di H2O = 1.33 e n di aria = 1).- 
-c) Qual è l'angolo di incidenza se il raggio si rifracta sulla superficie di separazione dell'aria?
-- acqua?
+Un fascio stretto di luce entra attraverso la superficie superiore dell'acqua in un acquario rettangolare.- Con un angolo di 40º.- Il fascio rifratto prosegue fino al fondo della vasca, incidendo su uno specchio piano orizzontale, che lo riflette di nuovo verso la superficie, dove si rifrange ancora una volta uscendo nell'aria.-
+a).- Che angolo forma il raggio incidente che entra nell'acqua con il raggio riflesso che esce dall'acqua?
+b).- Se la profondità dell'acqua è di 10 cm, qual è la distanza tra i punti sulla superficie del
+Acqua che corrisponde all'incidenza e all'emergenza? Tracciare il grafico e risolverlo analiticamente (n dell'H2O = 1,33 e n dell'aria = 1).
+c).- Quale sarebbe l'angolo di incidenza se il raggio si rifrangesse sulla superficie di separazione tra aria e
+acqua?.-
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Mirror (object)|Mirror]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Mirror (object)|Mirror]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PT38 Light beam in aquarium with mirror**
+**PT38 Light beam in an aquarium with a mirror**
 
 PT38. Formosa. Blue.
+ 
+A narrow beam of light enters through the upper surface of the water in a rectangular aquarium—at an angle of 40º. The refracted beam continues to the bottom of the tank, strikes a horizontal plane mirror, which reflects it back to the surface, where it refracts once again as it emerges into the air.
+a).- What angle does the incident ray entering the water form with the reflected ray exiting the water?
+b).- If the water depth is 10 cm, what is the distance between the points on the surface of the
+Water corresponding to incidence and emergence? Draw the diagram and solve it analytically (n of H2O = 1.33 and n of air = 1).
+c).- What would the angle of incidence be if the ray is refracted at the air- separation surface?
+water?.-
 
-A narrow beam of light enters through the upper surface of the water in a rectangular aquarium.- At an angle of 40º.- The refracted beam continues to the bottom of the tank, striking a horizontal flat mirror, which reflects it back to the surface where it refracts again upon exiting into the air.- a).- What angle does the incident ray that enters the water form with the reflected ray that exits the water?
-b).- If the depth of the water is 10 cm.- what distance exists between the points on the water surface corresponding to the incidence and to the emergence?.-
-Draw the graph and solve it analytically ( n of H2O = 1.33 and n of air = 1).- c).- What would be the angle of incidence if the ray refracts at the air-water interface?.-
+**Topic:** [[Geometric Optics]]
+**Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Mirror (object)|Mirror]], [[Tank-Container (object)|Tank/Container]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 
@@ -4309,14 +3741,11 @@ recorrida por el auto. Hacer un gráfico de aceleración en función del tiempo.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT39 Auto MRUA e rallentamento (distanza)**
+**PT39 Moto MRUA e decelerazione (distanza)**
 
-PT39. - È bellissimo. Blu. 
+PT39. Formosa. Azul.
  
-Una macchina parte dal riposo e si muove ad un'accelerazione di 1m/s2 per 1 secondo. Poi si è
-spegne il motore e la macchina rallenta a causa del friczione per 10 secondi a una media di 5 cm/s2 . 
-Poi si appongono i freni e la macchina si ferma in altri 5 secondi. Calcolare la distanza totale 
-- Viaggio in auto. Fare un grafico di accelerazione in base al tempo.
+Un'auto parte da ferma e si muove con un'accelerazione di 1 m/s² per 1 secondo. Poi il motore si spegne e l'auto decelera a causa dell'attrito per 10 secondi con una decelerazione media di 5 cm/s². Successivamente si azionano i freni e l'auto si ferma in altri 5 secondi. Calcolare la distanza totale percorsa dall'auto. Tracciare un grafico dell'accelerazione in funzione del tempo.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -4337,6 +3766,8 @@ A car starts from rest and moves with an acceleration of 1 m/s² for 1 second. T
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
+
+
 
 <span class="atom-split" id="q40" data-atom="q40" data-title="Argentina 2005 Locale — Quesito 40" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/newtonian-mechanics,argomento/meccanica,difficolta/2,multidisciplina/mono"></span>
 
@@ -4369,21 +3800,18 @@ d) ¿Qué distancia recorre cando se aleja del punto de partida?
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT40 Grafico v-t di auto**
+**PT40 Grafico v-t dell'automobile**
 
-PT40. La Plata, Buenos Aires. Blu. 
+PT40. La Plata, Buenos Aires. Azul.
  
-A partire dal grafico, che rappresenta la variazione della velocità di un'auto in funzione del 
-tempo, indicare: 
-a) Gli intervalli in cui l'automobile descrive un movimento rettilineo uniforme e un
-movimento accelerato. 
-b) Cosa potrebbe accadere all'auto nell'intervallo [8,20] 
-       v(m/s) 
+A partire dal grafico che rappresenta la variazione della velocità di un'automobile in funzione del tempo, indicare:
+a) Gli intervalli in cui l'automobile descrive un moto rettilineo uniforme e un
+Movimento accelerato.
+b) Ciò che poteva accadere all'automobile nell'intervallo [8,20]
+v(m/s)
  
-c) La macchina è fermata in qualche momento? 
-d) Che distanza percorre quando si allontana dal punto di partenza?
-
-
+c) L'automobile resta ferma in qualche momento?
+d) Quale distanza percorre quando si allontana dal punto di partenza?
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Graph Linearization (metodo)|Graph Linearization]]
@@ -4393,21 +3821,18 @@ d) Che distanza percorre quando si allontana dal punto di partenza?
 
 <div class="qlang-split" data-lang="en"></div>
 
-The vehicle is equipped with a separate engine.
+**PT40 Car v-t Graph**
 
-PT40. The Silver, Buenos Aires. Blue, please. 
+PT40. La Plata, Buenos Aires. Azul.
  
-From the graph, which represents the variation in the speed of a car based on the
-time, indicate: 
-(a) The intervals in which the car describes a uniform straight line movement and a
-The speed of the movement. 
-(b) What could have happened to the car in the interval [8,20] 
-       v(m/s) 
+Based on the graph, which represents the variation of a car's speed as a function of time, indicate:
+a) The intervals in which the car undergoes uniform rectilinear motion and a
+Accelerated motion.
+b) What could have happened to the car in the interval [8,20]
+v(m/s)
  
-c) Is the car still at any time? 
-(d) What distance does it travel when it moves away from the starting point?
-
-
+c) Is the car at rest at any point?
+d) What distance does it travel when it moves away from the starting point?
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Graph Linearization (metodo)|Graph Linearization]]
@@ -4572,19 +3997,18 @@ de calor, calcule la variación de energía interna y el trabajo realizado sobre
 
 **PT43 Gas ideale compresso (termodinamica)**
 
-PT43. Città di Buenos Aires. Verde. 
+PT43. Città di Buenos Aires. Verde.
  
-Si dispone di un gas ideale di 22,4 l a 0 °C; viene compresso in forma di 
-Reversibile fino a metà del volume raggiungendo una temperatura 160 °C. 
+Se si dispone di un gas ideale che occupa un volume di 22,4 l a 0 °C, se lo si comprime in modo reversibile fino alla metà del suo volume, raggiungendo una temperatura 160 °C.
  
-a) Calcolare la variazione della pressione. 
-b) Se la compressione è effettuata a pressione costante di 1 atm, calcola il lavoro effettuato 
-sul sistema. 
-c) Se la compressione è effettuata isotermicamente, calcola la quantità di calore ceduta. 
-d) Se si comprima adiabatamente e si consegna al sistema un lavoro di 1320 J e se la
-se la temperatura saliva a 160 °C, calcola la variazione di energia interna. 
-e) Se la compressione fosse effettuata a temperatura costante di 160 °C, fornendo al medio 2550 J 
-Calcola la variazione di energia interna e il lavoro svolto sul sistema.
+a) Calcoli la variazione di pressione.
+b) Se la compressione venisse effettuata a pressione costante di valore 1 atm, calcoli il lavoro compiuto
+sul sistema.
+c) Se la compressione avvenisse in modo isotermo, calcoli la quantità di calore ceduta.
+d) Se venisse compresso adiabaticamente e al sistema venisse fornito un lavoro di 1320 J e se la
+Se la temperatura aumenta fino a 160 °C, calcoli la variazione di energia interna.
+e) Se la compressione venisse effettuata a temperatura costante di 160 °C, cedendo al mezzo 2550 J
+In termini di calore, calcoli la variazione di energia interna e il lavoro compiuto sul sistema.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
@@ -4594,21 +4018,20 @@ Calcola la variazione di energia interna e il lavoro svolto sul sistema.
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following table shows the results of the calculations:
+**PT43 Compressed ideal gas (thermodynamics)**
 
-PT43. City of Buenos Aires. Green, please. 
+PT43. City of Buenos Aires. Green.
  
-An ideal gas of 22.4 l at 0 ° C is available; it is compressed into the form 
-Reversible to half its volume at a temperature of 160 °C. 
+An ideal gas is available, occupying a volume of 22.4 L at 0 °C; it is reversibly compressed to half its volume, reaching a temperature of 160 °C.
  
-(a) Calculate the pressure variation. 
-(b) If compression is performed at a constant pressure of 1 atm, calculate the work done 
-about the system. 
-(c) If the compression is isothermic, calculate the amount of heat transferred. 
-(d) If adiabatically compressed and given to the system a work of 1320 J and if the
-If the temperature is 160 °C, calculate the internal energy variation. 
-(e) If the compression was performed at a constant temperature of 160 °C giving the medium 2550 J 
-The heat output is calculated by calculating the internal energy variation and the work performed on the system.
+a) Calculate the pressure change.
+b) If the compression were carried out at a constant pressure of 1 atm, calculate the work done.
+about the system.
+c) If the compression were carried out isothermally, calculate the amount of heat released.
+d) If it were adiabatically compressed and 1320 J of work were done on the system, and if the
+If the temperature rises to 160 °C, calculate the change in internal energy.
+e) If the compression were carried out at a constant temperature of 160 °C, delivering 2550 J to the medium
+For heat, calculate the change in internal energy and the work done on the system.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
@@ -4665,24 +4088,11 @@ compresión máxima del nuevo resorte.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT44 Carro in loop con resor**
+**PT44 Carrello in loop con molla**
 
-PT44. Città di Buenos Aires. Verde. 
+PT44. Città di Buenos Aires. Verde.
  
-Una forza esterna spinge un carrello di massa di 1 kg lungo un piano orizzontale, senza
-il frattura, che termina in un loop di 2 m di radio. 
- 
- 
- 
- 
- 
- 
- 
-a) Sviluppa il diagramma delle forze che agiscono in C. 
-b) Calcolare la velocità con cui il carrello raggiunge il punto più alto del loop. 
-(c) Se il carrello è stato spinto da una molla di 0,4 m di lunghezza naturale,
-La parte IJ ha un'arrestazione μC = 0,3 e 4 m di 
-lunghezza. 
+Una forza esterna spinge un carrello di massa 1 kg lungo un piano orizzontale privo di attrito, il quale termina con un loop di raggio 2 m.
  
  
  
@@ -4690,12 +4100,21 @@ lunghezza.
  
  
  
-Calcola la costante elastica della molla così che possa arrivare al punto C e poter girare. 
+a) Tracci il diagramma relativo alle forze che agiscono in C.
+b) Calcoli la velocità con cui il carrello raggiunge il punto più alto dell'anello.
+c) Nel caso in cui il carrello fosse spinto da una molla di lunghezza naturale 0,4 m e
+Allungamento massimo 0,5 m (vedi figura); il tratto IJ presenta un coefficiente di attrito µC = 0,3 e una lunghezza di 4 m.
  
-d) Se in J fosse inserita un'altra molla con una costante elastica uguale a quella precedente, calcola la
-compressione massima della nuova stagione.
-
-
+ 
+ 
+ 
+ 
+ 
+ 
+Calcoli la costante elastica della molla affinché possa raggiungere il punto C e possa girare.
+ 
+d) Se in J si collocasse un'altra molla con la stessa costante elastica della precedente, calcoli la
+Compressione massima della nuova molla.
 
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Hooke's Law (metodo)|Hooke's Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -4705,24 +4124,11 @@ compressione massima della nuova stagione.
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PT44 Looped spring carriage**
+**PT44 Spring-loaded loop cart**
 
-PT44. City of Buenos Aires. Green, please. 
+PT44. City of Buenos Aires. Green.
  
-An external force pushes a 1 kg weight cart along a horizontal plane without
-friction, which ends in a loop of 2 m radius. 
- 
- 
- 
- 
- 
- 
- 
-(a) Draw the diagram corresponding to the forces acting in C. 
-(b) Calculate the speed at which the cart reaches the highest point of the loop. 
-(c) In the case of a natural spring of 0,4 m length, the cart was driven by a spring and
-The maximum stretch is 0.5 m (see figure); the IJ section has a μC friction = 0.3 and 4 m of 
-length. 
+An external force propels a cart of mass 1 kg along a horizontal, frictionless plane that ends in a loop with a radius of 2 m.
  
  
  
@@ -4730,12 +4136,21 @@ length.
  
  
  
-Calculate the spring elastic constant so you can get to point C and you can turn around. 
+a) Draw the diagram corresponding to the forces acting at C.
+b) Calculate the speed at which the cart reaches the highest point of the loop.
+c) In the event that the cart were propelled by a spring with a natural length of 0.4 m and
+Maximum elongation 0.5 m (see figure); segment IJ has a friction coefficient µC = 0.3 and a length of 4 m.
  
-(d) If another spring with an elastic constant equal to the previous spring was placed in J, calculate the 
-maximum compression of the new spring.
-
-
+ 
+ 
+ 
+ 
+ 
+ 
+Calculate the spring's elastic constant so that it can reach point C and can turn around.
+ 
+d) If another spring with the same spring constant as the previous one were placed at J, calculate the
+Maximum compression of the new spring.
 
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Hooke's Law (metodo)|Hooke's Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -4781,7 +4196,7 @@ c) ¿A que altura de la S.L. debe practicarse el orificio para que el alcance se
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
@@ -4817,38 +4232,35 @@ c) A che altezza della S.L. Il foro deve essere praticato per rendere il raggiun
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PT45 Hole in a container (maximum range)**
+**PT45 Orifice in vessel (maximum range)**
 
 PT45. City of Buenos Aires. Green.
-
-In the container shown in the figure, a hole was made and the liquid reaches position R.
-
+ 
+In the container shown in the figure, a hole was made, and the liquid reaches position R.
+ 
 a) Calculate the range d as a function of L1 and L2.
-I
-J
-C
-O
-D
-C
-F
-I
-J
-O
-D
+I J C O D C F I J O D
+
+ 
+ 
+b) At what height above the free surface must another hole be made such that the
+Does the liquid have the same scope as the previous one?
+c) At what height along the S.L. should the hole be made so that the reach is maximal?
+
+**Topic:** [[Fluid Mechanics]]
+**Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 
-b) At what height from the free surface must another hole be made so that the liquid has the same range as the previous one?
-c) At what height from the F.S. must the hole be made so that the range is maximum?
-
-
-
-<span class="atom-split" id="q46" data-atom="q46" data-title="Argentina 2005 Locale — Quesito 46" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/newtonian-mechanics,argomento/meccanica,difficolta/4,multidisciplina/multi,object/block,object/mirror"></span>
+<span class="atom-split" id="q46" data-atom="q46" data-title="Argentina 2005 Locale — Quesito 46" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/newtonian-mechanics,argomento/meccanica,difficolta/4,multidisciplina/multi,object/block,object/mirror,topic/geometric-optics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -4910,48 +4322,36 @@ Parabola de tiro
 
 **PT46 Blocco di alluminio (lavoro, specchio, dilatazione)**
 
-PT46. Caseros, Buenos Aires. Blu. 
+PT46. Caseros, Buenos Aires. Azul.
  
-Un caldo mezzogiorno di gennaio, i lavoratori di una metalurgia dovevano fare un giro in laboratorio in
-che lavoravano per poter trovare un nuovo scaffale. Hanno spostato diverse macchine e spinto .
-verso il patio un blocco di alluminio, una delle materie prime più utilizzate in quella industria, che
-Era a metà strada. Il corpo misurava 110 cm di altezza, 70 cm di larghezza e 60 cm di lunghezza. 
+In una calda mezzogiornata di gennaio, gli operai di una fonderia dovettero liberare spazio nel laboratorio in cui lavoravano per poter collocare un nuovo bilanciere. Spostarono varie macchine e spinsero nel cortile un blocco di alluminio, una delle materie prime più utilizzate in quel settore industriale, che si trovava a metà strada. Il corpo misurava 110 cm di altezza, 70 cm di larghezza e 60 cm di lunghezza.
  
-δA l= 2600 Kg / m3  
-CeAl = 0,217 Cal / g oC λ = 2,4 .10−5 1 / oC 
+δA l= 2600 kg/m³ CeAl = 0,217 cal/g °C λ = 2,4·10⁻⁵ 1/°C
  
-a) Per poterlo spostare, gli sono state applicate una forza costante di 180N. Per azioni della stessa, il
-corpo raggiunse una velocità v in un tempo t (senza considerare il ruggine). 
+a) Per poterlo spostare, gli hanno applicato una forza costante di 180 N. Per effetto di tale forza, il
+Il corpo ha raggiunto una velocità “v” in un tempo “t” (senza considerare l'attrito).
  
-1) Qual era il peso del blocco? 
-2) Qual è stato il lavoro di forza svolto nel 15° secolo? 
-3) Che energia cinetica ha acquisito il corpo nel XX secolo? 
+1) Qual era il peso del blocco?
+2) Qual è stato il lavoro svolto dalla forza a 15 s?
+3) Quale energia cinetica ha acquisito il corpo a 20 s?
  
-b) Una volta posizionato, è rimasto a 150 cm dal specchio convexo che controllava i movimenti del cancello.
-- Il posto. Se lo specchio avesse un raggio di 100 centimetri:
+b) Una volta posizionato, si trovava a 150 cm dallo specchio convesso che controllava i movimenti del cancello
+del luogo. Se lo specchio aveva un raggio di 100 cm:
  
-1) Qual è stata la posizione e l'altezza dell'immagine riflessa? 
-2) realizzare il grafico e dare le caratteristiche dell'immagine. 
+1) Quali erano la posizione e l'altezza dell'immagine riflessa?
+2) Realizzare il grafico e fornire le caratteristiche dell'immagine.
  
-c) All'interno del laboratorio avevano installato un buon sistema di refrigerazione e la temperatura era molto alta.
-18°C, ma nel cortile scoperto dove hanno lasciato l'alluminio si misurò una temperatura di 40°C. 
+c) All'interno dell'officina avevano installato un ottimo sistema di raffreddamento e la temperatura lì era
+de 18º°C, ma nel cortile scoperto dove avevano lasciato l'alluminio si misurava una temperatura di 40º°C.
  
  
-1) Che volume ha raggiunto il corpo quando la temperatura è superata del 10% al
-temperatura all'esterno? 
-2) Qual è stata la dilatazione volumetrica? 
+1) Quale volume ha raggiunto il corpo quando la sua temperatura è risultata superiore del 10% alla
+Temperatura dell'esterno? 2) Qual è stata la dilatazione volumica?
  
  
  
  
-S.L
-L1
-L2 
-  v 
- L 
-R
-Portata d
-Parabola di lancio
+S.L L1 L2 v L R Portata d Parabola di tiro
 
 **Topic:** [[Newtonian Mechanics]], [[Geometric Optics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
@@ -4961,50 +4361,38 @@ Parabola di lancio
 
 <div class="qlang-split" data-lang="en"></div>
 
-The manufacturer shall ensure that the product is not exposed to any of the following:
+**PT46 Aluminum block (machining, mirror finish, expansion)**
 
-PT46. The housewives, Buenos Aires. Blue, please. 
+PT46. Caseros, Buenos Aires. Blue.
  
-On a hot January noon, metalworkers had to make their way into the workshop in 
-The one who worked to find a new swing. They moved different machines and pushed .
-Towards the yard a block of aluminum, one of the most used raw materials in that industry, which
-I was halfway there. The body measured 110cm high, 70cm wide and 60cm long. 
+On a hot midday in January, the workers at a metalworking plant had to make room in the workshop where they worked so that they could position a new rocker arm. They moved various machines and pushed an aluminum block—one of the most commonly used raw materials in that industry—out into the yard; the block was halfway there. The block measured 110 cm in height, 70 cm in width, and 60 cm in length.
  
-δA l= 2600 Kg / m3  
-The following table shows the results of the calculation of the average temperature of the product:
+δA l= 2600 kg/m³ CeAl = 0.217 cal/g·°C λ = 2.4×10⁻⁵ 1/°C
  
-(a) To move it, a constant force of 180N was applied. By action of the same, the
-body reached a speed of v in a time of t (without regard to the friction). 
+a) To be able to move it, they applied a constant force of 180 N to it. As a result of this force, the
+The body reached a speed “v” in a time “t” (without considering friction).
  
-1) What was the block weight? 
-2) What was the work done by force in the 15th century? 
-3) What kinetic energy did the body acquire in the 20s? 
+1) What was the block weight?
+2) What work was done by the force at 15 s?
+3) What kinetic energy did the body acquire at 20 s?
  
-(b) Once located, it was 150 cm from the convex mirror controlling the movement of the gate.
+b) Once positioned, it was 150 cm from the convex mirror that controlled the movements of the gate.
 of the place. If the mirror had a radius of 100 cm:
  
-1) What was the position and height of the reflected image? 
-2) Make the graph and give the characteristics of the image. 
+1) What were the position and the height of the reflected image?
+2) Create the graph and provide the characteristics of the image.
  
-c) Inside the workshop they had a very good cooling system installed and the temperature there was 
-18 degrees Celsius, but in the open courtyard where they left the aluminum, a temperature of 40 degrees Celsius was measured. 
+c) Inside the workshop, they had a very good cooling system installed, and the temperature there was
+de 18ºC, but in the open courtyard where the aluminium was left, a temperature of 40ºC was measured.
  
  
-1) What volume did the body reach when its temperature exceeded 10% at the
-the outside temperature? 
-2) What was the volumetric dilation? 
- 
+1) What volume did the body reach when its temperature exceeded the  by 10%?
+Outdoor temperature? 2) What was the volumetric expansion?
  
  
  
-S.L
-L1
-L2 
-  v 
- L 
-R
-Scope d
-The following is the list of the aircraft types:
+ 
+S.L L1 L2 v L R Range d Shot parabola
 
 **Topic:** [[Newtonian Mechanics]], [[Geometric Optics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
@@ -5014,7 +4402,7 @@ The following is the list of the aircraft types:
 
 
 
-<span class="atom-split" id="q47" data-atom="q47" data-title="Argentina 2005 Locale — Quesito 47" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Gravitazione e Astrofisica,topic/gravitation,argomento/gravitazione-e-astrofisica,difficolta/3,multidisciplina/multi,object/calorimeter"></span>
+<span class="atom-split" id="q47" data-atom="q47" data-title="Argentina 2005 Locale — Quesito 47" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Gravitazione e Astrofisica,topic/gravitation,argomento/gravitazione-e-astrofisica,difficolta/3,multidisciplina/multi,object/calorimeter,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -5062,38 +4450,24 @@ de 255K. Después de un cierto tiempo en que su temperatura aumenta 3ºC se le e
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT47 Don Carlos (peso lunare, caloriometria, ghiaccio)**
+**PT47 Don Carlos (peso lunare, calorimetria, ghiaccio)**
 
-PT47. Caseros, Buenos Aires. Blu. 
+PT47. Caseros, Buenos Aires. Azul.
  
-Don Carlos, docente di fisica, è un nonno speciale. Ha tre nipoti molto studiosi,
-I bambini vanno dai 13 ai 17 anni, che vogliono seguire i loro passi. Ogni quindici giorni aspetta 
-i suoi ragazzi per condividere un'alba di sfide e problemi. Li ricompensa con deliziosi torte
-e cioccolato che condividono mentre mettono insieme la risoluzione delle stesse. 
-In questo incontro, le domande sono:
+Don Carlos, docente di fisica, è un nonno speciale. Ha tre nipoti molto studiosi, le cui età vanno dai 13 ai 17 anni, che vogliono seguire le sue orme. Ogni quindici giorni aspetta i suoi ragazzi per trascorrere insieme un pomeriggio fatto di sfide e problemi. Li premia con squisite torte e cioccolata calda, che condividono mentre mettono in comune la soluzione dei problemi stessi. In questo incontro loro propone i seguenti:
  
-Per Marcela, 13 anni:
-Un astronauta pesa sulla Terra 833N . Si desidera sapere: 
-a) Se la sua massa sulla Terra è uguale a quella della Luna. Giustificare. 
-b) Se il suo peso sulla Terra è uguale a quello della Luna. Giustificare. 
-c) Quanta massa di lastre dobbiamo mettere per pesare sulla Luna come in
-la Terra? 
-d) Quanto peserebbe questo astronauta con la lastra qui sulla Terra? 
+Per Marcela, 13 anni: Un astronauta pesa 833 N sulla Terra. Si vuole sapere:
+a) La massa di un oggetto è uguale sulla Terra e sulla Luna. Giustificare.
+b) Il peso è uguale sulla Terra e sulla Luna. Giustificare.
+c) Quanta massa di zavorra dobbiamo mettergli affinché pesi sulla Luna quanto su
+la Terra?
+d) Quanto peserebbe questo astronauta con il contrappeso qui sulla Terra?
  
-L'esistenza di una superficie di circa 1 500 m2
+gluna= 1,620 m/s²
  
-Per Leonardo, 15 anni:
-Un pezzo di acciaio (Ce= 0,115 Cal / g oC) di 50 g viene introdotto in
-un forno fino a quando non ha acquisito la temperatura di questo, poi lo immerge in un calometro che
-contiene 200 g di acqua a 16 °C. La temperatura di equilibrio è di 28°C. Che temperatura ha avuto il 
-- Il forno? 
+Per Leonardo, 15 anni: Un pezzo d'acciaio, (Ce= 0,115 Cal / g ºC), del peso di 50 g, viene introdotto in un forno finché non raggiunge la temperatura di quest'ultimo; successivamente viene immerso in un calorimetro che contiene 200 g d'acqua a 16º °C. La temperatura di equilibrio è di 28º °C. Qual era la temperatura del forno?
  
-Per Manuel, 17 anni: 
-Un pezzo di ghiaccio di 9,8 N viene estratto da un congelatore a temperatura
-de 255K. Dopo un certo tempo, quando la temperatura aumenta di 3°C, viene dato 750 Kcal. 
-(pressione ecc. di 1 atmosfera) 
-1) La massa intera si trasforma in vapore? 
-2) Che temperatura raggiunge?
+Per Manuel, 17 anni: Un pezzo di ghiaccio di 9,8 N viene estratto da un congelatore a una temperatura di 255 K. Dopo un certo tempo, durante il quale la sua temperatura aumenta di 3º °C, gli vengono fornite 750 kcal (a pressione costante di 1 atmosfera). 1) Tutta la massa si trasforma in vapore? 2) Quale temperatura raggiunge?
 
 **Topic:** [[Gravitation]], [[Thermodynamics]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
@@ -5103,38 +4477,24 @@ de 255K. Dopo un certo tempo, quando la temperatura aumenta di 3°C, viene dato 
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following table shows the results of the calculations:
+**PT47 Don Carlos (lunar weight, calorimetry, ice)**
 
-PT47. The housewives, Buenos Aires. Blue, please. 
+PT47. Caseros, Buenos Aires. Azul.
  
-Don Carlos, a physics teacher, is a special grandfather. She has three very scholarly grandchildren, whose
-ages range from 13 to 17 years old, who want to follow in their footsteps. Every 15 days he waits for me .
-Your boys to share an afternoon of challenges and problems. He rewards them with exquisite cakes .
-And chocolate they share while they share the resolution of the same. 
-In this meeting he asks them: 
+Don Carlos, a physics teacher, is a special grandfather. He has three very studious grandchildren, aged between 13 and 17, who want to follow in his footsteps. Every fortnight, he awaits his boys to spend an afternoon together with challenges and problems. He rewards them with exquisite cakes and hot chocolate, which they share while pooling their solutions to the problems. At this gathering, he presents them with the following:
  
-For Marcela, 13 years old:
-An astronaut weighs 833N on Earth . You want to know: 
-(a) If its mass is the same on Earth as on the Moon. Justify it. 
-(b) If its weight is the same on Earth as on the Moon. Justify it. 
-(c) How much ballast mass do we have to place on the Moon to weigh the same as in 
-the Earth? 
-d) How much would this astronaut weigh with the ballast here on Earth? 
+For Marcela, aged 13: An astronaut weighs 833 N on Earth. The following is to be determined:
+a) If its mass is the same on Earth as on the Moon. Justify.
+b) If your weight is the same on Earth as on the Moon. Justify.
+c) How much ballast mass do we have to attach to it so that its weight on the Moon is the same as on
+Earth?
+d) How much would this astronaut weigh with the ballast here on Earth?
  
-The average of the total weight of the product is approximately 1 tonne.
+gluna = 1,620 m/s²
  
-For Leonardo, who is 15 years old: 
-A piece of steel (Ce= 0.115 Cal/ g oC) of 50 g is introduced into the
-A furnace until it has gained its temperature, then it is immersed in a thermometer that
-It contains 200 g of water at 16 °C. The equilibrium temperature is 28oC. What temperature was the temperature?
-The oven? 
+For Leonardo, aged 15: A piece of steel, (Ce = 0.115 Cal/g °C), weighing 50 g, is placed in an oven until it reaches the oven's temperature; it is then immersed in a calorimeter containing 200 g of water at 16º°C. The equilibrium temperature is 28º°C. What was the temperature of the oven?
  
-For Manuel, 17, 
-A piece of 9.8N ice is taken from a freezer with a temperature.
-de 255K. After a certain time when your temperature rises 3 degrees Celsius, you're given 750Kcal. 
-(pressure and etc. 1 atmosphere) 
-1) Does all the mass become steam? 
-2) What temperature does it reach?
+For Manuel, aged 17: A piece of ice weighing 9.8 N is removed from a freezer at a temperature of 255 K. After some time during which its temperature rises by 3º °C, 750 kcal are supplied to it (at a constant pressure of 1 atmosphere). 1) Does the entire mass turn into vapor? 2) What temperature does it reach?
 
 **Topic:** [[Gravitation]], [[Thermodynamics]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
@@ -5199,45 +4559,36 @@ donde la había arrojado:
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT48 Karting in strada scarpita**
+**PT48 Karting in strada in pendenza**
 
-PT48. Caseros, Buenos Aires. Blu. 
+PT48. Caseros, Buenos Aires. Azul.
  
-Mariano faceva diversi test e calcoli con il suo karting a motore. Un domenica pomeriggio, sapendo
-che c'è poco traffico nel quartiere, è salito con il suo cellulare al punto più alto di una strada scossa e si è
-Ha lasciato cadere il motore spento. Sprezzando il taglio. 
+Mariano faceva vari test e calcoli con il suo kart a motore. Una domenica pomeriggio, sapendo che nel quartiere c'è poco traffico, salì con il suo cellulare fino al punto più alto di una strada ripida e si lasciò scendere con il motore spento. Disprezzando l'attrito.
  
-a) Se Mariano che insieme al suo karting pesano 90Kg. Ci sono voluti 7 secondi. per scendere sulla strada, il cui angolo era
-de 10º. 
+a) Si Mariano, che insieme al suo karting pesava 90 kg, impiegò 7 s per scendere per la strada, il cui angolo era
+de 10º.
  
-1) Qual era la lunghezza della pendenza? 
+1) Qual era la lunghezza del pendio?
  
-2) A che velocità è arrivato? 
+2) A che velocità è arrivato?
  
-3) Da che altezza si è gettato? 
+3) Da quale altezza è stato lanciato?
  
-b) Quando arrivò a piedi, mantenne la sua velocità costante per quindici metri. In quel momento accende il 
-il motore, stampandogli un'accelerazione di 0,5 m/sec2 per 5 secondi. Lì vede che per le vie del 
-fondo strada inizia a passare il grande treno di merci di ogni domenica. Mariano ci vuole un secondo. 
-- Come? - Come? 
-1) A che distanza si trovava dal treno se tra le piste e la fine della pendicia c'era una
-Distanza di 170 metri, 8 secondi per fermarsi? 
-2) Qual è stato il tempo totale che Mariano è stato in movimento? 
+b) Quando arrivò al piede, mantenne la sua velocità costante per quindici metri. In quell'istante accende il
+motore, imprimendogli un'accelerazione di 0,5 m/s² per 5 secondi. Lì vede che sui binari in fondo alla strada comincia a passare il grande treno merci di tutti i domeniche. A Mariano occorre 1 s per iniziare a premere il freno. 1) A che distanza rimase dal treno, se tra i binari e la fine della pendenza c'era una distanza di 170 m e gli occorse 8 s per fermarsi? 2) Qual fu il tempo totale in cui Mariano fu in movimento?
  
-C) Curioso e calcolatore, per non annoiarsi mentre passava il treno, voleva sapere quale era.
-circa la altezza dei grandi alberi del vialetto. Si è tirato fuori dal suo karting, ha preso un po' di
-Le pietre del pavimento e da 1 m rispetto al pavimento le ha tirate verso l'alto fino a quando ha riuscito a prendere il
+c) Curioso e calcolatore, per non annoiarsi mentre passava il treno, volle sapere qual era il
+All'incirca l'altezza dei grandi alberi della frazione. Scese dal suo kart, raccolse alcune pietre da terra e, da 1 m rispetto al suolo, le lanciò verso l'alto finché non riuscì a prendere il
 
  
  
-tempo che ha raggiunto la fine delle coppe. Se ci sono voluti 3 secondi per passare dallo stesso punto da 
-dove l'avevo gettata:
+tempo di quella che è arrivata alla fine delle coppe. Se ha impiegato 3 secondi per passare per lo stesso punto da cui era stata lanciata:
  
-1) Qual era la altezza degli alberi? 
+1) Qual era l'altezza degli alberi?
  
-2) Che velocità e altezza aveva la pietra a 2 secondi. - Se ne fosse andata? 
+2) Quali erano la velocità e l'altezza della pietra a 2 s dal momento in cui era partita?
  
-3) Quanto tempo ci è voluto per toccare il terreno e a che velocità è arrivato?
+3) Quanto tempo ci è voluto perché toccasse il suolo, e a che velocità è arrivato?
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -5247,40 +4598,46 @@ dove l'avevo gettata:
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PT48 Karting on a steep street**
+**PT48 Karting on a Steep Street**
 
 PT48. Caseros, Buenos Aires. Azul.
-
-Mariano was doing different tests and calculations with his motorized kart. One Sunday afternoon, knowing that there is little traffic in the neighborhood, he went up with his mobile to the highest point of a steep street and let himself fall with the engine off. Neglecting friction.
-
-a) If Mariano, who together with his kart weighed 90 kg, took 7 s to go down the street, whose angle was 10°.
-
+ 
+Mariano was carrying out various tests and calculations with his motorized kart. One Sunday afternoon, knowing that there was little traffic in the neighborhood, he drove his phone up to the highest point of a steep street and let himself roll down with the engine off, disregarding friction.
+ 
+a) Mariano, who together with his karting weighed 90 kg, took 7 s to go down the street, whose angle was
+of 10º.
+ 
 1) What was the length of the slope?
-
-2) What speed did he reach?
-
-3) From what height did he throw himself?
-
-b) When he reached the bottom, he maintained his constant speed for fifteen meters. At that instant he turns on the engine, giving it an acceleration of 0.5 m/s2 for 5 seconds. There he sees that along the tracks at the end of the street the great Sunday freight train begins to pass. Mariano takes 1 s
-to begin pressing the brake.
-1) At what distance was he left from the train if between the tracks and the end of the slope there was a distance of 170 m, taking 8 seconds to stop?
-2) What was the total time that Mariano was in motion?
-
-c) Curious and calculating, so as not to get bored while the train passed, he wanted to know approximately what the height of the large trees on the sidewalk was. He got off his kart, picked up some stones from the ground and, from 1 m above the floor, threw them upward until he managed to take the
+ 
+2) At what speed did it arrive?
+ 
+3) From what height was it thrown?
+ 
+b) When he reached the foot, he maintained a constant speed for fifteen metres. At that instant, he switches on the
+motor, imparting an acceleration of 0.5 m/s² for 5 seconds. There he sees that the large freight train that runs every Sunday is beginning to pass along the tracks at the far end of the street. It takes Mariano 1 s to start applying the brake. 1) How far was he from the train if the distance between the tracks and the end of the slope was 170 m, and it took him 8 s to come to a stop? 2) What was the total time Mariano was in motion?
+ 
+c) Curious and calculating, so as not to get bored while the train was passing, he wanted to know what the  was.
+Approximately the height of the large trees in the hamlet. He got out of his kart, picked up some stones from the ground, and from 1 m above the ground kept throwing them upward until he managed to grab the
 
  
  
-time than the one that reached the end of the cups. If it took 3 seconds to pass through the same point from where it had been thrown:
-
+Time from when it reached the end of the cups. If it took 3 seconds to pass through the same point from which it had been thrown:
+ 
 1) What was the height of the trees?
+ 
+2) What speed and height did the stone have 2 seconds after it started?
+ 
+3) How long did it take to hit the ground, and at what speed did it arrive?
 
-2) What velocity and height did the stone have 2 seconds after it started?
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Inclined Plane (object)|Inclined Plane]], [[Cart (object)|Cart]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
-3) How long did it take to touch the ground and with what velocity did it arrive?
 
 
-
-<span class="atom-split" id="q49" data-atom="q49" data-title="Argentina 2005 Locale — Quesito 49" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,topic/thermodynamics,argomento/termodinamica,difficolta/4,multidisciplina/multi,object/resistor,object/calorimeter"></span>
+<span class="atom-split" id="q49" data-atom="q49" data-title="Argentina 2005 Locale — Quesito 49" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,topic/thermodynamics,argomento/termodinamica,difficolta/4,multidisciplina/multi,object/resistor,object/calorimeter,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -5312,22 +4669,20 @@ Datos:   Cagua = 1 Cal/g ºC ;  LV = 540 Cal/g ;  LF = 80 Cal/g ;  1 Cal = 4,18 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT49 Acqua, vapore, ghiaccio resistente**
+**PT49 Acqua, vapore, ghiaccio con resistenza**
 
-PT49. San Miguel, Tucumán. Verde. 
+PT49. San Miguel, Tucumán. Verde.
  
-Un recipiente isolato dall'esterno ha 100 g di acqua e 20 g di vapore, a 100 ° C di temperatura; 
-ha anche resistenza al riscaldamento all'interno. Si aggiungono 200 gr di g di ghiaccio a 0°C. 
-Dopo 10 minuti si misura la temperatura interna e si raggiunge i 50°C. 
+Un recipiente isolato dall'esterno contiene 100 g di acqua e 20 g di vapore, a una temperatura di 100º °C; all'interno del recipiente è presente anche una resistenza di riscaldamento. Vi si aggiungono 200 g di ghiaccio a 0º °C. Dopo 10 minuti si misura la temperatura interna, che risulta essere di 50º °C.
  
-a) Rendi un grafico di temperatura in funzione del calore. 
+a) Tracciare un grafico della temperatura in funzione del calore.
  
-b) Qual è la potenza della resistenza? 
+b) Qual è la potenza della resistenza?
  
-c) Se la resistenza è alimentata da una fonte di 200 V. Quanto vale il R e la corrente che circola 
-? 
+c) Se la Resistenza è alimentata da una sorgente di 200 V, quanto valgono "R" e la corrente che circola?
+?
  
-Dati: Acqua = 1 Cal/g oC; LV = 540 Cal/g; LF = 80 Cal/g; 1 Cal = 4,18 J
+Dati: Cagua = 1 Cal/g ºC; LV = 540 Cal/g; LF = 80 Cal/g; 1 Cal = 4,18 J
 
 **Topic:** [[Thermodynamics]], [[Circuits]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
@@ -5337,22 +4692,20 @@ Dati: Acqua = 1 Cal/g oC; LV = 540 Cal/g; LF = 80 Cal/g; 1 Cal = 4,18 J
 
 <div class="qlang-split" data-lang="en"></div>
 
-Water, steam, ice with resistance
+**PT49 Water, steam, ice with resistance**
 
-PT49. San Miguel, Tucumán. Green, please. 
+PT49. San Miguel, Tucumán. Green.
  
-An insulated container outside has 100 g of water and 20 g of steam, at 100 °C temperature; 
-It also has a heating resistance inside. Add 200 grams of ice at 0°C. 
-After 10 minutes the temperature inside is measured and is 50 degrees Celsius. 
+An insulated container holds 100 g of water and 20 g of steam at a temperature of 100º °C; it also has a heating resistor inside it. 200 g of ice at 0º °C is added to it. After 10 minutes, the internal temperature is measured and is 50º °C.
  
-(a) Draw a temperature chart based on heat. 
+a) Plot a graph of temperature versus heat.
  
-(b) What is the Power of Resistance? 
+b) What is the Power of the Resistor?
  
-(c) If the resistance is fed by a 200 V source. How much is R and the current circulating 
-? 
+c) If the Resistor is powered by a 200 V source, what are the values of “R” and the current flowing?
+?
  
-The data are: Water = 1 Cal/g oC; LV = 540 Cal/g; LF = 80 Cal/g; 1 Cal = 4,18 J
+Data: Cagua = 1 Cal/g °C; LV = 540 Cal/g; LF = 80 Cal/g; 1 Cal = 4.18 J
 
 **Topic:** [[Thermodynamics]], [[Circuits]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
@@ -5362,7 +4715,7 @@ The data are: Water = 1 Cal/g oC; LV = 540 Cal/g; LF = 80 Cal/g; 1 Cal = 4,18 J
 
 
 
-<span class="atom-split" id="q50" data-atom="q50" data-title="Argentina 2005 Locale — Quesito 50" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/newtonian-mechanics,argomento/meccanica,difficolta/3,multidisciplina/mono,object/inclined-plane"></span>
+<span class="atom-split" id="q50" data-atom="q50" data-title="Argentina 2005 Locale — Quesito 50" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/newtonian-mechanics,argomento/meccanica,difficolta/3,multidisciplina/mono,object/inclined-plane,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -5414,13 +4767,11 @@ Datos:   δagua = 1000 kg/cm3 ;  δcuerpo = 800 kg/cm3
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT50 Patina rampa e caduta in pile**
+**PT50 Skateboard: rampa e caduta in piscina**
 
-PT50. San Miguel, Tucumán. Verde. 
+PT50. San Miguel, Tucumán. Verde.
  
-Un Giovane gioca con un pattinetto sul bordo di una pila. Preparare una rampa inclinata a 30° rispetto a 
-la linea orizzontale. Si lancia per la rampa e riesce a mantenere una velocità di 18 Km/h. 
-Salta sulla pila e lascia scorrere il pattinetto. 
+Un giovane gioca con uno skateboard sul bordo di una piscina. Prepara una rampa inclinata di 30º rispetto all'orizzontale. Si lancia lungo la rampa e riesce a mantenere una velocità di 18 km/h. Salta sopra la piscina lasciando andare lo skateboard.
  
  
  
@@ -5432,17 +4783,16 @@ Salta sulla pila e lascia scorrere il pattinetto.
  
  
  
-a) A che distanza dal bordo della pila si arriva all'acqua? 
+a) A che distanza dal bordo della piscina raggiunge l'acqua?
  
-b) Quanto tempo ha volato per arrivare in acqua? 
+b) Per quanto tempo ha volato prima di raggiungere l'acqua?
  
-c) A che altezza si è raggiunto rispetto all'acqua? 
+c) A che altezza è arrivato rispetto all'acqua?
  
-d) A che velocità arriva in acqua? 
+d) Con quale velocità raggiunge l'acqua?
  
-e) Supponiamo che quando cade nell'acqua, penetrando in essa, agisca come un corpo puntuale e che non ci sia in acqua 
-La spirale si fronta e quando arriva, si affonda completamente e istantaneamente. Il Giovane si ferma o arriva fino al
-fondo? (profondità di 10 metri). Lo fa per lavoro e energia. 
+e) Si supponga che, cadendo in acqua e penetrandovi, esso si comporti come un corpo puntiforme e che nell'acqua non ci sia
+Roccia e, al momento dell'impatto, affonda completamente e istantaneamente. Il Giovane si ferma o arriva fino in fondo? (Profondità: 10 m). Calcoli mediante lavoro ed energia.
  
 Dati: δacqua = 1000 kg/cm3; δcorpo = 800 kg/cm3
 
@@ -5499,7 +4849,9 @@ Data: δwater = 1000 kg/cm3; δbody = 800 kg/cm3
 **Objects:** [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
-<span class="atom-split" id="q51" data-atom="q51" data-title="Argentina 2005 Locale — Quesito 51" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/conservation-of-momentum,argomento/meccanica,difficolta/3,multidisciplina/mono,object/ball"></span>
+
+
+<span class="atom-split" id="q51" data-atom="q51" data-title="Argentina 2005 Locale — Quesito 51" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/conservation-of-momentum,argomento/meccanica,difficolta/3,multidisciplina/mono,object/ball,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -5548,35 +4900,13 @@ velocidades después del choque, y “v” velocidades antes del choque.
 
 **PT51 Coefficiente di restituzione (dimostrazione)**
 
-PT51. San Miguel, Tucumán. Verde. 
+PT51. San Miguel, Tucumán. Verde.
  
-• 
-Sulla base del colpo tra una palla e il pavimento , trova il rapporto:
-Ca
-Cd
-E
-E
-k =
+• Sulla base dell'urto tra una palla e il pavimento, trovi la relazione: Ca Cd E E k =
  
-rispetto all'altezza del corpo che può misurare. k è il rapporto di energia cinetica dopo 
-l'impatto e l'energia cinetica prima dell'impatto. 
-• 
-Trova:
-1
-2
-1
-2
-v
-v
-u
-u
-−
-−
-=
-ε
+Rispetto all'altezza del corpo che può misurare. “k” è il rapporto tra l'energia cinetica dopo l'urto e l'energia cinetica prima dell'urto. • Si determini: 1 2 1 2 v v u u − − = ε
  
-rispetto all'altezza del corpo che può misurare. ε è il cosiddetto Coefficiente di restituzione. “U” 
-velocità dopo l'impatto, e velocità prima dell'impatto.
+Rispetto all'altezza del corpo che può misurare. "ε" è il cosiddetto coefficiente di restituzione. "U" indica le velocità dopo l'urto, e "v" indica le velocità prima dell'urto.
 
 **Topic:** [[Conservation of Momentum]], [[Conservation of Energy]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -5602,7 +4932,9 @@ With respect to the body height that can be measured. “ε” is the so-called 
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
-<span class="atom-split" id="q52" data-atom="q52" data-title="Argentina 2005 Locale — Quesito 52" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/conservation-of-momentum,argomento/meccanica,difficolta/5,multidisciplina/multi,object/ball,object/pulley,object/droplet"></span>
+
+
+<span class="atom-split" id="q52" data-atom="q52" data-title="Argentina 2005 Locale — Quesito 52" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/conservation-of-momentum,argomento/meccanica,difficolta/5,multidisciplina/multi,object/ball,object/pulley,object/droplet,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -5655,43 +4987,19 @@ Masa del cajón vacío = 1,7 kg                       Radio del cilindro: Rc = 0
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT52 Scarica con piano inclinato e colpi**
+**PT52 Sveglia con piano inclinato e urti**
 
-PT52. Rosario, Santa Fe. Verde. 
+PT52. Rosario, Santa Fe. Verde.
  
-Che difficile è alzarsi presto!!!!! 
+Che difficile è alzarsi presto!!!!!
  
-Un studente di fisica ha, come tutti, molte preoccupazioni che cerca di conciliare. D' un lato ,
-Si tratta di un problema di alzarsi presto e cercare di stare a letto il più tempo possibile, per un altro di cercare di
-rispettare il più possibile l'ambiente e risparmiare energia. In conseguenza ha deciso di creare un meccanismo 
-che funziona come un sveglio e allo stesso tempo ti risparmia tempo al rialzo. Si tratta essenzialmente di un
-contenitore che possiede un dispositivo che rilascia una piattaforma quando il contenitore contiene un litro di 
-liquido. Sopra la piattaforma c'è una sfera di massa MB che cade verticalmente su un piano inclinato.
-a 45°, dove colpisce perfettamente elasticamente. La palla dopo il colpo cade e resta
-depositato in un contenitore allineato da due guide senza rasatura, questo contenitore inizia a
-Scendere e abbattere il velo della finestra. 
-Come potete vedere, si è proposto di mettere a punto un dispositivo piuttosto complicato e è necessario dargli una mano. 
-Per questo ti viene chiesto di fare alcuni calcoli:
-1. Se vuoi dormire 8 ore, qual è la frequenza delle gocce d'acqua che devono cadere dal picco?
-Scarica V per far sì che il recipiente abbia il litro di liquido necessario per far sparare il
-il guidatore che sostiene la palla B? Il raggio della goccia è previsto a 2 mm. 
-2. Se la palla B ha una massa di 300 g e cade da un'altezza di 1 metro. A che distanza dal punto?
-di colpire la sfera con il piano si deve posizionare il cassetto dove si verifica lo scontro 
-- La plastica? 
-3. Se il cassone ha una massa di 1,7 kg e il colpo si verifica per un tempo medio di 0,1 s 
-Qual è il radio minimo della pollice (Rp) per avviare il rotolamento della cortina?
-di una finestra su un cilindro di raggio Rc = 0,05 m se il sipario ha una massa di 2 kg.? 
+Uno studente di fisica, come tutti, ha diverse preoccupazioni che cerca di conciliare. Da un lato gli riesce difficile alzarsi presto e cerca di stare a letto il più a lungo possibile; dall'altro cerca di rispettare il più possibile l'ambiente e di risparmiare energia. Di conseguenza ha deciso di costruire un meccanismo che funzioni da sveglia e allo stesso tempo gli faccia risparmiare tempo al momento di alzarsi. In sostanza, consiste in un recipiente dotato di un dispositivo che rilascia una piattaforma quando nel recipiente c'è un litro di liquido. Sulla piattaforma c'è una sfera di massa MB che cade verticalmente su un piano inclinato di 45º, dove urta in modo perfettamente elastico. Dopo l'urto, la sfera cade e si deposita in un recipiente guidato da due guide prive di attrito; questo recipiente inizia a scendere e avvolge la tenda della finestra. Come vedi, si è proposto di assemblare un dispositivo piuttosto complicato ed è necessario dargli una mano. A tal fine, ti si chiede di effettuare alcuni calcoli: 1. Se vuole dormire 8 h, quale deve essere la frequenza delle gocce d'acqua che devono cadere dalla bocca di troppo pieno V affinché il recipiente contenga il litro di liquido necessario a far scattare il grilletto che sorregge la sfera B? Si prevede che il raggio della goccia sarà di 2 mm. 2. Se la sfera B ha una massa di 300 g e cade da un'altezza di 1 m, a che distanza dal punto d'urto della sfera con il piano si deve collocare il cassetto in cui avviene l'urto plastico? 3. Se il cassetto ha una massa di 1,7 kg e l'urto avviene per una durata media di 0,1 s, quale deve essere il raggio minimo della puleggia (Rp) affinché inizi l'avvolgimento della tenda della finestra su un cilindro di raggio Rc = 0,05 m, se la tenda ha una massa di 2 kg?
  
  
 
  
  
-Dati utili 
-Massa della palla: MB = 0,3 kg Massa della polla: Mp = 0,5 kg 
-Massa della cortina: Mw = 2 kg Massa del cilindro: Mc= 0,4 kg 
-Moment di inerzia della polla e del cilindro: I = 1⁄2 MR2 
-g = 9.8 m/s2  
-Massa del cassone vuoto = 1,7 kg Radios del cilindro: Rc = 0,05 m
+Dati utili Massa della sfera: MB = 0,3 kg Massa della puleggia: Mp = 0,5 kg Massa della tenda: Mw = 2 kg Massa del cilindro: Mc = 0,4 kg Momento d'inerzia della puleggia e del cilindro: I = ½ MR2 g = 9,8 m/s2 Massa del cassetto vuoto = 1,7 kg Raggio del cilindro: Rc = 0,05 m
 
 **Topic:** [[Conservation of Momentum]], [[Rotational Dynamics]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
@@ -5701,43 +5009,19 @@ Massa del cassone vuoto = 1,7 kg Radios del cilindro: Rc = 0,05 m
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following table shows the results of the tests:
+**PT52 Alarm Clock with Inclined Plane and Collisions**
 
-PT52. Rosario, Santa Fe. Green, please. 
+PT52. Rosario, Santa Fe. Green.
  
-How hard it is to get up early!!!!! 
+How hard it is to get up early!!!!!
  
-A physics student, like everyone else, has several concerns that he tries to reconcile. On the one hand , he 's
-He's hard to get up early and he tries to be in bed as long as possible, but another tries to.
-respect the environment and save energy as much as possible. Consequently he decided to create a mechanism 
-It works as an alarm clock and saves you time to get up. It basically consists of a 
-container with a device that releases a platform when there is one litre of 
-liquid. Above the platform is a MB mass ball that falls vertically on an inclined plane.
-45° where it hits perfectly elastically. The ball after the impact falls and stays
-deposited in a container lined by two unroasted guides, this container begins at 
-Get down and roll over the window curtain. 
-As you can see, a rather complicated device has been proposed and a hand is needed. 
-For this you are asked to perform some calculations: 
-1. If you want to sleep 8 hours, what should be the frequency of the water droplets that should fall from the peak?
-V dumpster so that the container has the litre of liquid needed to fire the
-The trigger that holds the B ball? The radius of the drop is expected to be 2 mm. 
-2. If ball B has a mass of 300g and falls from a height of 1m. What distance from the point?
-If the sphere collides with the plane, the drawer must be placed where the collision takes place.
-What about plastic? 
-3. If the drawer has a mass of 1.7 kg and the impact occurs over an average time of 0.1s 
-What is the minimum pole radius (Rp) to start the curtain rolling?
-of the window on a cylinder of radius Rc = 0,05 m if the curtain has a mass of 2 kg.? 
+A physics student, like everyone else, has several concerns that they try to reconcile. On the one hand, they find it hard to get up early and try to stay in bed for as long as possible; on the other hand, they try to be as considerate of the environment as possible and to save energy. Consequently, they decided to build a mechanism that would function as an alarm clock and at the same time save them time when getting up. Basically, it consists of a container equipped with a device that releases a platform when there is one liter of liquid in the container. On the platform there is a ball of mass MB that falls vertically onto an inclined plane at 45º, where it collides perfectly elastically. After the collision, the ball falls and comes to rest in a container guided by two frictionless guides; this container begins to descend and winds up the window curtain. As you can see, they have proposed building a rather complicated device, and someone needs to lend a hand. To that end, you are asked to perform some calculations: 1. If they want to sleep for 8 hours, what should the frequency of the water drops falling from the overflow spout V be so that the container holds the one liter of liquid needed to trigger the latch holding ball B? The drop radius is expected to be 2 mm. 2. If ball B has a mass of 300 g and falls from a height of 1 m, how far from the point where the sphere hits the plane should the box in which the plastic collision occurs be placed? 3. If the box has a mass of 1.7 kg and the collision lasts an average of 0.1 s, what must the minimum pulley radius (Rp) be for the winding of the window curtain onto a cylinder of radius Rc = 0.05 m to begin, given that the curtain has a mass of 2 kg?
  
  
 
  
  
-Useful data 
-The ball mass: MB = 0,3 kg The pole mass: Mp = 0,5 kg 
-The weight of the curtain: Mw = 2 kg The weight of the cylinder: Mc = 0,4 kg 
-Moment of inertia of the pulley and cylinder: I = 1⁄2 MR2 
-g = 9.8 m/s2  
-Mass of empty drawer = 1,7 kg Radius of cylinder: Rc = 0,05 m
+Useful data: Mass of the ball: MB = 0.3 kg; Mass of the pulley: Mp = 0.5 kg; Mass of the curtain: Mw = 2 kg; Mass of the cylinder: Mc = 0.4 kg; Moment of inertia of the pulley and the cylinder: I = ½ MR²; g = 9.8 m/s²; Mass of the empty box = 1.7 kg; Radius of the cylinder: Rc = 0.05 m
 
 **Topic:** [[Conservation of Momentum]], [[Rotational Dynamics]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
@@ -5747,7 +5031,7 @@ Mass of empty drawer = 1,7 kg Radius of cylinder: Rc = 0,05 m
 
 
 
-<span class="atom-split" id="q53" data-atom="q53" data-title="Argentina 2005 Locale — Quesito 53" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Fluidi,topic/fluid-mechanics,argomento/fluidi,difficolta/5,multidisciplina/multi,object/cylinder,object/gas"></span>
+<span class="atom-split" id="q53" data-atom="q53" data-title="Argentina 2005 Locale — Quesito 53" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Fluidi,topic/fluid-mechanics,argomento/fluidi,difficolta/5,multidisciplina/multi,object/cylinder,object/gas,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -5806,47 +5090,17 @@ Número de Avogadro: N0 = 6,022 x 1023 partículas/mol
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT53 Cottura immersa con riscaldamento (dilatazione, gas)**
+**PT53 Recipiente sommerso con riscaldamento (dilatazione, gas)**
 
-PT53. Rosario, Santa Fe. Verde. 
+PT53. Rosario, Santa Fe. Verde.
  
-E' su o giù? 
+Y… sale o scende?
  
-Due studenti di fisica discutono sull'effetto della temperatura su un sistema costituito da una
-massa d'acqua e un recipiente immerso. Il problema è questo:
-Un recipiente cilindrico di alluminio è immerso in acqua a tre quarti della sua altezza.
-15 oC di temperatura. La temperatura dell'acqua si eleva lentamente fino a 85 oC, raggiungendo
-A questo punto consideriamo che la temperatura dell'acqua e del recipiente in alluminio siano omogenee. 
-Le caratteristiche del recipiente sono: radius R = 5 cm e altezza L = 20 cm (misure esterne) e
-le tappe inferiori e superiori hanno lo stesso spessore, e = 5 mm, del muro laterale. 
-L'analisi di questa situazione ha portato loro a considerare diversi problemi e vi chiediamo di aiutarli a risolvere questi problemi.
-rispondere. 
-1. Il recipiente resterà immerso fino a tre quarti dell'altezza? Se non fosse così, quale sarebbe la
-nuova parte immersa? 
-2. Se il recipiente contiene aria all'interno che è stata inizialmente pressurizzata
-La pressione atmosferica sarà diversa se si considera che la chiusura è ermetica. Considerate
-che per queste pressioni e temperature l'aria si comporta come un gas ideale diatomico. 
-3. Quanta energia ha assorbito il recipiente per raggiungere la temperatura di 85 oC? 
-4. Se a questo punto (85 oC) si verifica una fessura nella parte non immersa del recipiente e si esce 
-Parte dell'aria fino a quando la pressione interna si equilibra con l'atmosfera.
-si è perso se si considera che l'aria all'interno ha mantenuto la stessa temperatura? 
+Due studenti di fisica discutono dell'effetto della temperatura su un sistema costituito da una massa d'acqua e da un recipiente immerso. Il problema è il seguente: un recipiente cilindrico di alluminio è immerso per tre quarti della sua altezza in acqua a una temperatura di 15 º °C. Si innalza lentamente la temperatura dell'acqua finché non raggiunge 85 º °C; una volta raggiunto questo punto, si considera che la temperatura dell'acqua e del recipiente di alluminio sia omogenea. Le caratteristiche del recipiente sono: raggio R = 5 cm e altezza L = 20 cm (dimensioni esterne); le basi inferiore e superiore hanno lo stesso spessore, e = 5 mm, della parete laterale. L'analisi di questa situazione li ha portati a considerare diverse questioni, e ti chiediamo di aiutarli a rispondervi. 1. Il recipiente rimarrà immerso per tre quarti della sua altezza? Se non fosse così, quale sarà la nuova parte immersa? 2. Se il recipiente contiene all'interno dell'aria che inizialmente si trovava a pressione atmosferica, quale sarà la nuova pressione se si considera che la chiusura è ermetica? Si consideri che, a queste pressioni e temperature, l'aria si comporta come un gas ideale diatomico. 3. Quanta energia ha assorbito il recipiente per raggiungere la temperatura di 85 º °C? 4. Se in questo punto (85 º °C) si produce una fessura nella parte non immersa del recipiente e esce una parte dell'aria finché la pressione interna si equilibra con quella atmosferica, quanta aria si è persa se si considera che l'aria all'interno ha mantenuto la stessa temperatura?
  
-Dati utili 
-L'acqua 15 oC = 999,0 kg/m3
-85 oC = 968,6 kg/m3
-ρAl = 2.997 x 103 kg/m3 
-αAl = 25 x 10-6 oC-1 
-CAl = 900 J/(kg K) 
-Compostazione dell'aria 21% O2 e 79% N2 
-MO2
-= 32 gr/mol 
-MN2
-= 28 gr/mol 
-Gasi diatomici = cp/ cv = 1,4 
-po = 1.013 x 105 Pa 
-k = 1,38 x 10-23 J/K 
+Dati utili ρacqua 15 ºC = 999,0 kg/m3 ρacqua 85 ºC = 968,6 kg/m3 ρAl = 2,997 x 103 kg/m3 αAl = 25 x 10-6 ºC-1 cAl = 900 J/(kg K) Composizione dell'aria: 21% O2 e 79% N2 MO2 = 32 g/mol MN2 = 28 g/mol γgas diatomico = cp/ cv = 1,4 po = 1,013 x 105 Pa k = 1,38 x 10-23 J/K
  
-R = 8,31 J/mol K 
+R = 8,31 J/mol K
  
 Numero di Avogadro: N0 = 6,022 x 1023 particelle/mol
 
@@ -5878,7 +5132,9 @@ Avogadro's number: N0 = 6.022 x 10^23 particles/mol
 **Objects:** [[Cylinder (object)|Cylinder]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
-<span class="atom-split" id="q54" data-atom="q54" data-title="Argentina 2005 Locale — Quesito 54" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Elettromagnetismo,topic/electrostatics,argomento/elettromagnetismo,difficolta/5,multidisciplina/multi,object/capacitor"></span>
+
+
+<span class="atom-split" id="q54" data-atom="q54" data-title="Argentina 2005 Locale — Quesito 54" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Elettromagnetismo,topic/electrostatics,argomento/elettromagnetismo,difficolta/5,multidisciplina/multi,object/capacitor,topic/biology"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -6051,158 +5307,60 @@ log
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT54 Axon come condensatore (sistema nervoso)**
+**PT54 Assone come condensatore (sistema nervoso)**
 
 PT54. Rosario, Santa Fe. Verde
  
-Non siate nervosi!!!!!...... 
+Non agitatevi!!!!!......
  
-Il sistema nervoso in esseri umani e animali superiori è così complesso che ci permette di
-connetterci con il mondo, comunicare le diverse parti del corpo, governare i nostri muscoli. 
+Il sistema nervoso negli esseri umani e negli animali superiori è così complesso che ci consente di connetterci con il mondo, di mettere in comunicazione le diverse parti del corpo e di controllare i nostri muscoli.
 
  
  
-Sappiamo che i messaggi vengono trasmessi attraverso questo sistema da segnali elettrici che vanno
-attraverso i neuroni (che sono cellule molto particolari, che formano il sistema nervoso). El 
-Il passaggio del segnale elettrico da o verso il neurone è chiamato sinapsi. 
+Sappiamo che i messaggi vengono trasmessi attraverso questo sistema per mezzo di segnali elettrici che attraversano i neuroni (che sono cellule molto particolari, formanti il sistema nervoso). Il passaggio del segnale elettrico dal neurone o verso il neurone si chiama sinapsi.
  
-Ma come e quando si trasmette? 
-In quasi tutte le cellule e naturalmente nei neuroni, c'è una carica netta positiva sulla superficie.
-La presenza di una carenza negativa sulla superficie interna della membrana cellulare, che implica un
-differenze di potenziale tra i due lati di tale membrana. 
-Quando il neurone non trasmette il segnale, la differenza di potenziale sarà chiamata potenziale di riposo e
-è legato alla concentrazione di ioni dentro e fuori la membrana. Gli ioni più comuni 
-sono: K+ ; Na+ ; Cl-, la cui normale concentrazione in equilibrio è: 
+Ma: come e quando avviene la trasmissione? In quasi tutte le cellule e, naturalmente, nei neuroni, sulla superficie esterna della membrana cellulare è presente una carica netta positiva, mentre sulla superficie interna è presente una carica negativa; ciò comporta una differenza di potenziale tra i due lati di detta membrana. Quando il neurone non trasmette segnale, la differenza di potenziale è il cosiddetto potenziale di riposo ed è legata alla concentrazione degli ioni all'interno e all'esterno della membrana. Gli ioni più comuni sono: K+; Na+; Cl-; la loro concentrazione abituale in condizioni di equilibrio è:
  
-Ione 
-Concentramento all'interno 
-di un'azione, Cd (mol/m3) 
-Concentratene fuori.
-di un'azione, CF (mol/m3) 
-K+ 
-140 
-5 
-Na+ 
-15 
-140 
-Cl- 
-9 
-125 
+Ione Concentrazione all'interno dell'assone, Cd (mol/m3) Concentrazione all'esterno dell'assone, CF (mol/m3) K+ 140 5 Na+ 15 140 Cl- 9 125
  
-A causa della differenza di concentrazione, gli ioni tendono a diffondersi attraverso la membrana. 
-All'interno della cellula c'è una maggiore concentrazione di K+ e tende a diffondersi verso l'esterno, e con il Cl-
-E' il contrario. Entrambi gli ioni, dopo aver attraversato la membrana (o il muro dell' assione), rimangono in loro.
-superfici, formando un doppio strato caricato su entrambi i lati e attraendo attraverso di esso. (all'interno)
-Negativo e positivo) 
+A causa della differenza di concentrazione, gli ioni tendono a diffondersi attraverso la membrana. All'interno della cellula la concentrazione di K+ è maggiore e il K+ tende a diffondersi verso l'esterno; per il Cl-, invece, accade il contrario. Dopo aver attraversato la membrana (o la parete dell'assone), entrambi gli ioni rimangono sulle sue superfici, formando uno strato doppio carico su entrambi i lati e attraendosi attraverso di esso. (all'interno negativo e all'esterno positivo)
  
  
-Quando la differenza di concentrazione è compensata dalla differenza di potenziale, cessa il 
-Il fenomeno di diffusione e si raggiunge l'equilibrio; questo rapporto si esprime nell'Equatoria di Nernst: 
-d
-f
-f
-d
-C
-C
-e
-Z
-T
-k
-V
-V
-V
-log
-.
-.
-3,2
-=
-−
-=
-(potenzialmente di riposo) 
-Essendo:
-V. differenza di potenziale tra l'interno (dentro) e l'esterno (esterno) della membrana cellulare 
-Vd: potenziale all'interno della cellula
-Vf: potenziale fuori cellulare
-k: costante di Boltzman = 1,38,10-23 J/K 
-T: temperatura assoluta (K) 
-Z: numero di ossidazione con cui l'ion si interviene nello scambio (quantità di carico dell'ion) 
-e: carico elementare dell'elettrone = 1,6.10-19 C 
-Cd: concentrazione dell'ion considerato all'interno della cellula (neurone) 
-Cf: concentrazione dell'ion considerato fuori cellula 
+Quando la differenza di concentrazione viene compensata dalla differenza di potenziale, il fenomeno di diffusione cessa e si raggiunge l'equilibrio; questa relazione è espressa dall'equazione di Nernst: d f f d C C e Z T k V V V log . . 3,2 = − = (potenziale a riposo). Dove: V: differenza di potenziale tra l'interno e l'esterno della membrana cellulare; Vd: potenziale all'interno della cellula; Vf: potenziale all'esterno della cellula; k: costante di Boltzmann = 1,38·10⁻²³ J/K; T: temperatura assoluta (K); Z: numero di ossidazione con cui l'ione partecipa allo scambio (quantità di carica dell'ione); e: carica elementare dell'elettrone = 1,6·10⁻¹⁹ C; Cd: concentrazione dell'ione considerato all'interno della cellula (neurone); Cf: concentrazione dell'ione considerato all'esterno della cellula.
 
  
  
-Questa equazione vale per gli ioni menzionati e riportati nella tabella. 
+Questa equazione è valida per gli ioni menzionati e riportati nella tabella.
  
-Si è trovato: che i K+ diffondono verso l'esterno e i Na+ verso l'interno 
-L'importanza dei neuroni è che possono condurre segnali elettrici attraverso di esso quando
-riceve uno stimolo (termale, chimico, elettrico, differenza di pressione, luce). 
-Quando lo stimolo supera un certo limite, si diffonde (per l'asse) un impulso di tensione, e si
-Il potenziale di azione. 
+"È stato riscontrato che gli ioni K+ diffondono verso l'esterno e gli ioni Na+ verso l'interno". L'importanza dei neuroni risiede nel fatto che essi possono condurre segnali elettrici attraverso di sé quando ricevono uno stimolo (termico, chimico, elettrico, differenza di pressione, luce). Quando lo stimolo supera una certa soglia, si propaga (attraverso l'assone) un impulso di tensione, che viene denominato potenziale d'azione.
  
-Il potenziale aumenta dal -70 mV di riposo a 30 o 40 mV (positivi), in un tempo approssimativo 
-di 1 ms, che si diffonde per l'asse a velocità compresa tra 30 m/s e 150 m/s. 
-La grandezza del potenziale di azione è indipendente dall'intensità dello stimolo; il neurone se 
-- Sparare o no. 
-Un stimolo più intenso non produce un maggiore potenziale di azione; invece, genera più impulsi; 
-uno dietro l'altro. 
-Ma cosa è che crea il potenziale di azione? 
-Apparentemente, la membrana cellulare modifica la sua permeabilità al punto in cui riceve uno stimolo.
-e lascia che gli ioni Na+ penetrino bruscamente verso l'interno della cellula, acquisendo lì cariche positive.
-- In un momento. 
-A questa regione interna con carichi positivi si sentono attirati i negativi, i vicini, anche del
-La parte interna della membrana, spostando i positivi a destra e a sinistra; ma continuiamo, per esempio. a 
-a destra come mostra la figura, e lungo l'asse, producendo la trasmissione. 
+Il potenziale aumenta dal valore di riposo di -70 mV fino a 30 o 40 mV (positivi), in un tempo approssimativo di 1 ms, propagandosi lungo l'assone a una velocità compresa tra 30 m/s e 150 m/s. L'ampiezza del potenziale d'azione è indipendente dall'intensità dello stimolo; il neurone "scatta" oppure no. Uno stimolo più intenso non dà luogo a un potenziale d'azione maggiore, ma genera più impulsi, uno dietro l'altro. Ma cosa dà origine al potenziale d'azione? Apparentemente, la membrana cellulare modifica la propria permeabilità nel punto in cui riceve uno stimolo e lascia penetrare bruscamente ioni Na+ all'interno della cellula, la quale acquisisce lì, momentaneamente, cariche positive. Verso questa regione interna carica positivamente vengono attratte le cariche negative vicine, anch'esse all'interno della membrana; le cariche positive si spostano verso destra e verso sinistra; ma proseguiamo, per esempio, verso destra come mostra la figura, e lungo l'assone, producendo la trasmissione.
  
  
-Possiamo trattare l'axon (quando è in azione) come un capacitore. 
+Dopo questa descrizione, possiamo trattare l'assone (quando è in azione) come se fosse un condensatore.
  
-E ora, risolvere! 
+E ora, a risolvere!
  
-1) Qual è l'intensità del campo elettrico nella membrana di un asse di 1,10-8 m di spessore se 
-Il potenziale di riposo è -70 mV? 
+1) Qual è l'intensità del campo elettrico sulla membrana di un assone dello spessore di 1,10⁻⁸ m se
+Il potenziale a riposo è -70 mV?
  
-2) Se la concentrazione di K+ fuori dell'axo fosse di 5 mol/m3, qual sarà la concentrazione di K+ 
-all'interno dell'asse se il potassio fosse in equilibrio, con lo stesso potenziale di riposo di 
-Il numero di persone che hanno un'attività fisica non è più di 30 °C. 
+2) Se la concentrazione di K+ all'esterno dell'assone fosse di 5 mol/m3, quale sarà la concentrazione di K+?
+All'interno dell'assone, se il potassio fosse in equilibrio, con lo stesso potenziale di riposo dell'elemento precedente, e la temperatura dell'organismo di 37ºC.
  
 
  
  
-3) Se questo asse (o nervo) viene stimato con un impulso elettrico, e il potenziale di azione viene rilevato 
-a un punto situato 0,034 mm più in basso sull'asse 0,0052 ms dopo. Quando viene rilevato
-il potenziale di azione a 0,072 mm, il tempo totale trascorso è di 0,0063 ms. Qual è la 
-velocità del polso elettrico lungo l'asse? 
+3) Se si stimola questo assone (o questo nervo) con un impulso elettrico, e il potenziale d'azione viene rilevato
+in un punto situato 0,034 mm più in basso sull'assone 0,0052 ms più tardi. Quando il potenziale d'azione viene rilevato a 0,072 mm, il tempo totale trascorso è 0,0063 ms. Qual è la velocità dell'impulso elettrico lungo l'assone?
  
-4) A- Se l'axo, considerato cilindrico, è di 0,1 mm di lunghezza, 1μm (1,10-6m) di
-radius: il grosso della membrana è di circa 1,10-8 m, e la costante dielettrica vale 
-3. Qual è la sua capacità? 
-B- Quanti carichi possono essere spostati in seguito a un potenziale di azione (tra 
--70 mV y 30 mV). 
-     ε0 = 8,85.10-12 C2/ N m2 
-Area del cilindro: 2πrl 
+4) A- Se l'assone, considerato cilindrico, ha una lunghezza di 0,1 mm e 1 µm (1,10⁻⁶ m) di
+radio: lo spessore della membrana è di circa 1,1·10⁻⁸ m, e la costante dielettrica vale 3. Quale sarà la sua capacità? B- Quanta carica potrà spostarsi in seguito a un potenziale d'azione (tra -70 mV e 30 mV)? ε0 = 8,85·10⁻¹² C²/(N·m²) Area del cilindro: 2πrl
  
-5) A- Quanta energia è necessaria per trasmettere un potenziale di azione lungo l'asse del 
-- E' stato prima? Suggerimento: 1 polso equivale a caricare e scaricare la capacità dell'asse. 
-B- Che potenza media minima è necessaria per 104 neuroni a trasmettere 100 pulsi al giorno?
-Secondo? 
+5) A- Quanta energia è necessaria per trasmettere un potenziale d'azione lungo l'assone del
+Elemento precedente? Suggerimento: 1 impulso equivale a caricare e scaricare la capacità dell'assone. B- Quale potenza media minima è necessaria affinché 104 neuroni trasmettano 100 impulsi al secondo?
  
-6) Durante l'applicazione del potenziale di azione, Na+ penetra nella cellula a un tasso di circa 3.10-7.
-Mol/m2.s Quanta potenza deve generare il sistema di trasporto attivo per generare questa potenza 
-circolazione contro un differenziazione di potenziale di +30 mV? 
-Supponiamo lo stesso asse precedente di 0,1 mm di lunghezza, ma con diametro di 1,10-8 m e 
-cilindrico. 
-N0 = 6.023.1023 (numero di Avogadro) 
-Ricordate:
-B
-A
-B
-A
-log
-log
-log
-−
-=
+6) Durante l'applicazione del potenziale d'azione, il Na+ penetra nella cellula a una velocità di circa 3.10-7
+mol/m2.s Quanta potenza deve generare il sistema di trasporto attivo per dare origine a questa circolazione contro una differenza di potenziale di +30 mV? Si supponga lo stesso assone precedente, di 0,1 mm di lunghezza, ma con un diametro di 1.10-8 m e di forma cilindrica. N0= 6,023.1023 (numero di Avogadro) Ricordare: B A B A log log log − =
 
 
 <!--fig:start-->
@@ -6283,6 +5441,8 @@ mol/m²·s How much power must the active transport system generate to produce t
 **Objects:** [[Capacitor (object)|Capacitor]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
+
+
 <span class="atom-split" id="q55" data-atom="q55" data-title="Argentina 2005 Locale — Quesito 55" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/newtonian-mechanics,argomento/meccanica,difficolta/3,multidisciplina/mono"></span>
 
 <div class="qlang-switch" data-default="es"></div>
@@ -6338,7 +5498,9 @@ A car departs from Santiago for Buenos Aires at 6:00 a.m. with a constant accele
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
-<span class="atom-split" id="q56" data-atom="q56" data-title="Argentina 2005 Locale — Quesito 56" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/conservation-of-momentum,argomento/meccanica,difficolta/3,multidisciplina/mono,object/block,object/inclined-plane,object/projectile"></span>
+
+
+<span class="atom-split" id="q56" data-atom="q56" data-title="Argentina 2005 Locale — Quesito 56" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/conservation-of-momentum,argomento/meccanica,difficolta/3,multidisciplina/mono,object/block,object/inclined-plane,object/projectile,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -6365,17 +5527,16 @@ b) Entre el bloque y el plano hay un rozamiento -       u= 0,4
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT56 Balla bloccata in salita piano inclinato**
+**PT56 Sfera in blocco sale su piano inclinato**
 
-PT56. Santiago del Estero. Blu. 
+PT56. Santiago del Estero. Azul.
  
-Una pallottola da 25 grammi. è incrustato in un blocco di legno di 1 Kg di massa a una velocità di 200 m/sec 
-e si levano su un piano inclinato. Calcolare l'altezza che raggiungono sul piano se: 
-a) non si deve rottura sul piano inclinato. 
-b) Tra il blocco e il piano c'è un rasore - u= 0,4 
+Un proiettile di 25 g si incastra in un blocco di legno di 1 kg di massa con una velocità di 200 m/s, e salgono lungo un piano inclinato. Calcolare a quale altezza arrivano sul piano se:
+a) Non c'è attrito sul piano inclinato.
+b) Tra il blocco e il piano c'è un attrito -       u= 0,4
  
  
-                                                             30°                         h = ?
+30° h = ?
 
 **Topic:** [[Conservation of Momentum]], [[Conservation of Energy]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -6385,17 +5546,16 @@ b) Tra il blocco e il piano c'è un rasore - u= 0,4
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following table shows the results of the tests:
+**PT56 Block ball ascending an inclined plane**
 
-PT56. The first is the Spanish. Blue, please. 
+PT56. Santiago del Estero. Azul.
  
-A 25 gram bullet. It is embedded in a 1 kg block of wood at a speed of 200 m/s 
-and they ascend a steep slope. Calculate the height they reach on the plane if: 
-(a) no rubbing on the sloping plane. 
-(b) Between the block and the plane there is a friction - u= 0.4 
+A bullet weighing 25 g embeds itself in a wooden block with a mass of 1 kg at a speed of 200 m/s, and they ascend along an inclined plane. Calculate the height they reach on the plane if:
+a) There is no friction on the inclined plane.
+b) Between the block and the plane there is friction -       u= 0.4
  
  
-                                                             30°                         h = ?
+30° h = ?
 
 **Topic:** [[Conservation of Momentum]], [[Conservation of Energy]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -6454,7 +5614,9 @@ Suppose we have a concave mirror with a radius of curvature of 50 cm. Where must
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
-<span class="atom-split" id="q58" data-atom="q58" data-title="Argentina 2005 Locale — Quesito 58" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/rotational-dynamics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/projectile"></span>
+
+
+<span class="atom-split" id="q58" data-atom="q58" data-title="Argentina 2005 Locale — Quesito 58" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/rotational-dynamics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/projectile,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -6499,35 +5661,23 @@ resultados obtenidos.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT58 Chapulin spinning splice (MCUV e tiro)**
+**PT58 Chapulin chipote girando (MCUV e tiro)**
 
-PT58. Salta. Salta. Blu. 
+PT58. Salta. Azul.
  
-E chi ci può aiutare adesso?
+E ora chi potrà aiutarci?
  
-L' astuto Chapulin Colorado osserva da un piccolo pianura che un ladro ha commesso un rapino e tenta di farlo.
-Andare verso una macchina dove lo aspetta un complice. 
-Il Chapulin, prima che il villain si allontana, inizia a girare con le braccia allungate con
-un'accelerazione angolare di 0,447 rad/sec 2 per dare al suo piccione il sufficiente impulso per che
-quando viene lanciato colpisce la testa del ladro con l'intento di fargli perdere la vista e impedire così la sua fuga. 
-L'armo del Chipote Chillón si trova a 1,45 m dal suolo di un roccia alto 20 m, e la
-La testa del chipote chilone è a 85 cm dall'asse di rotazione del Chapulin e ha 1 Kg di massa. 
-Il ladro di 1,70 m di altezza inizia a correre a velocità di 5 m/s in precisione.
-Il momento in cui il pugno esce dalla mano del Chapulin, a 10 metri dal rocciaio. 
+L'astuto Chapulin Colorado, da uno scoglio, osserva che un ladro ha commesso una rapina e sta cercando di dirigersi verso un'auto in cui lo attende un complice. Prima che questo malvagio fugga, Chapulin inizia a ruotare con le braccia tese, con un'accelerazione angolare di 0,447 rad/s², per dare al suo Chipote Chillón l'impulso sufficiente affinché, una volta lanciato, colpisca la testa del ladro con l'intento di farlo svenire e impedirgli così la fuga. Il braccio del Chipote Chillón si trova a 1,45 m dal suolo di uno scoglio alto 20 m; la testa del Chipote Chillón è a 85 cm dall'asse di rotazione di Chapulin e ha una massa di 1 kg. Il ladro, alto 1,70 m, inizia a correre a una velocità di 5 m/s nel preciso istante in cui il Chipote Chillón esce dalla mano di Chapulin, a 10 m dallo scoglio.
  
-a-Scrivere l'equazione oraria per il villan misurata dalla base del rocciaio 
+a-Scrivere l'equazione oraria per il cattivo, misurata dalla base della rupe
  
-b-Calcolare la distanza che il ladro ha percorso fino a quando il martello ha raggiunto la sua testa. 
+b - Calcolare la distanza che il ladro avrà percorso fino a quando il martello gli arriverà sulla testa.
  
-C-Quando ha dovuto girare il colpo di chicco per raggiungere il suo obiettivo? 
+c- Quanto tempo ha dovuto girare il chipote chillón per raggiungere il suo obiettivo?
  
-D-Calcolare la velocità con cui arrivo alla testa. 
+d-Calcolare la velocità con cui arrivo alla testa.
  
-e-Se il Chapulin avesse preso la chiquitolina 1, che gli produce un restringimento verticale
-H(t) = Ho –Kt 
-Dove Ho è l'altezza in cui si trova l'armo sopra il roccia e K è un cte noto
-Come risolvere il punto c, se può essere risolto? Smettila di fare un modello e discuti di loro.
-risultati ottenuti.
+E se El Chapulín avesse preso la chiquitolina 1, quella che gli provoca una riduzione verticale secondo H(t) = Ho – Kt, dove Ho è l'altezza a cui si trova il braccio sopra la roccia e K è una costante nota? Come si potrebbe risolvere il punto c (se è possibile risolverlo)? Proponete un modello e discutete i risultati ottenuti.
 
 **Topic:** [[Rotational Dynamics]], [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
@@ -6561,7 +5711,9 @@ e-Si El Chapulin had taken the little one 1, the one that causes him a vertical 
 **Objects:** [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
-<span class="atom-split" id="q59" data-atom="q59" data-title="Argentina 2005 Locale — Quesito 59" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/conservation-of-energy,argomento/meccanica,difficolta/5,multidisciplina/multi,object/spring,object/ball,object/pipe-tube"></span>
+
+
+<span class="atom-split" id="q59" data-atom="q59" data-title="Argentina 2005 Locale — Quesito 59" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/conservation-of-energy,argomento/meccanica,difficolta/5,multidisciplina/multi,object/spring,object/ball,object/pipe-tube,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -6629,75 +5781,41 @@ inicial de la placa 20oC
 **Topic:** [[Conservation of Energy]], [[Thermodynamics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Hooke's Law (metodo)|Hooke's Law]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Spring (object)|Spring]], [[Ball (object)|Ball]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Spring (object)|Spring]], [[Ball (object)|Ball]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT59 Pelotite di resortimento e placca di rame dilatata**
+**PT59 Pelotita molla e piastra di rame dilatata**
 
-PT59. Salta. Salta. Blu. 
+PT59. Salta. Azul.
  
-Apparecchio solo per le Olimpiadi 
+Dispositivo ingombrante, solo per le Olimpiadi
  
-Un contenitore di palline metalliche è disposto come indicato nella figura, una pallina di 10,02 
-cm. e di 0,1 kg viene abbassato da un tubo lungo 10 m, nella parte inferiore del tubo si trova un 
-Molla, pronta a lanciare la palla a destra, due secondi dopo che è caduta. 
-La molla gli permetterà di raggiungere il centro di una piastra quadrata di rame, grazie a una compressione di 5
-cm, la targa ha 50 cm di lato, proprio al centro c'è un piccolo spazio quadrato di 10 cm di
-L'estensione della targa è di 5 mm. 
-Una fonte stabilirà un'elettricità in modo tale che la placca riceva calore uniforme.
-abbastanza da far sì che il quadrato centrale si dilatasse e la palla possa passare attraverso di esso. 
-La temperatura che raggiunge la placca in funzione del tempo è descritta nella tabella seguente. 
+Un contenitore di piccole sfere metalliche è disposto come indicato nella figura; una sfera di 10,02 cm e di 0,1 kg viene lasciata cadere lungo un tubo lungo 10 m; nella parte inferiore del tubo si trova una molla, predisposta per proiettare la sfera verso destra due secondi dopo che questa sia caduta. La molla permetterà alla sfera di raggiungere il centro di una piastra quadrata di rame, grazie a una compressione di 5 cm; la piastra ha i lati di 50 cm, esattamente al centro vi è una piccola cavità quadrata con i lati di 10 cm, lo spessore della piastra è di 5 mm. Una sorgente stabilisce una corrente elettrica in modo tale che la piastra riceva un calore uniforme sufficiente affinché il quadrato centrale si dilati e la sfera possa passarvi attraverso. La temperatura raggiunta dalla piastra in funzione del tempo è descritta nella tabella seguente.
  
-t(seg) 
-T (gradi) 
-0 
-20 
-1000 
-31 
-2000 
-42 
-3000 
-53 
-4000 
-64 
-5000 
-75 
-6000 
-86 
-7000 
-97 
-8000 
-108 
+t(sec) T(gradi) 0 20 1000 31 2000 42 3000 53 4000 64 5000 75 6000 86 7000 97 8000 108
  
 
  
  
-a-Calcolare la velocità con cui la palla esce dal tubo, la velocità iniziale con cui si dirige verso il
-quadrato dopo aver interagito con la resorte e il coefficiente di rasatura tra la pelotite e la
-superficie della piastra di rame (la pallottola non ruota). 
+Calcolare la velocità con cui la pallina esce dal tubo, la velocità iniziale con cui si dirige verso il quadrato dopo l'interazione con la molla e il coefficiente di attrito tra la pallina e la superficie della piastra di rame (la pallina non rotola).
  
-b- Calcolare la temperatura necessaria che la placca deve raggiungere per consentire alla palletita di
-- Per attraversarla. 
+b- Calcolare la temperatura necessaria che la piastra dovrà raggiungere affinché la pallina possa attraversarla.
  
-c-Graficare la temperatura della piastra in base al tempo e trovare il rapporto funzionale tra la temperatura e la temperatura.
-Potenza calorica consegnata alla scheda e variazione temporale della temperatura 
+c- Graficare la temperatura della piastra in funzione del tempo e trovare la relazione funzionale tra la potenza termica fornita alla piastra e la variazione temporale della temperatura.
  
-d- Calcolare il tempo totale dal momento in cui la palla esce dal contenitore fino a quando potrà finalmente
-- Per attraversarla. 
+d-Calcolare il tempo totale da quando la pallina esce dal contenitore fino a quando riesce finalmente a attraversarlo.
  
-Qual è il valore del corrente elettrica che circola attraverso la scheda per ottenere il suo compito? 
+e- Qual è il valore della corrente elettrica che circola attraverso la piastra per consentirle di svolgere il proprio compito?
     
-Datati: 
-V=3 Volt, δCu=9 g/cm3, α=1.67 Exp(-5) 1/grad, Cp=0, 09 cal/g.grad , k=60 N/m, T0 temperatura 
-iniziale della targa 20oC
+Dati: V= 3 volt, δCu=9 g/cm³, α= 1,67 Exp(-5) 1/grado, Cp=0,09 cal/g·grado, k=60 N/m, T0 temperatura iniziale della piastra 20 °C
 
 **Topic:** [[Conservation of Energy]], [[Thermodynamics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Hooke's Law (metodo)|Hooke's Law]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Spring (object)|Spring]], [[Ball (object)|Ball]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Spring (object)|Spring]], [[Ball (object)|Ball]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -6730,10 +5848,12 @@ Data: V = 3 volts, δCu = 9 g/cm³, α = 1.67 × 10⁻⁵ 1/°C, Cp = 0.09 cal/g
 **Topic:** [[Conservation of Energy]], [[Thermodynamics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Hooke's Law (metodo)|Hooke's Law]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Spring (object)|Spring]], [[Ball (object)|Ball]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Spring (object)|Spring]], [[Ball (object)|Ball]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
-<span class="atom-split" id="q60" data-atom="q60" data-title="Argentina 2005 Locale — Quesito 60" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,topic/thermodynamics,argomento/termodinamica,difficolta/5,multidisciplina/multi,object/wheel,object/gas"></span>
+
+
+<span class="atom-split" id="q60" data-atom="q60" data-title="Argentina 2005 Locale — Quesito 60" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,topic/thermodynamics,argomento/termodinamica,difficolta/5,multidisciplina/multi,object/wheel,object/gas,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -6802,97 +5922,63 @@ K(corcho).0,04 W/m(grad)
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT60 Criceto nella ruota (termodinamica e attrito)**
+**PT60 Criceto sulla ruota (termodinamica e attrito)**
 
-PT60. Salta. Blu.
-
-"La fisica visita la gabbia del criceto"
-
-Un biologo dedito a studiare gli sforzi dei criceti è interessato a sperimentare con essi usando le leggi della Fisica come guida di osservazione.
-Per questo dispone di un simpatico criceto di 50 grammi di massa situato in una scatola che contiene 0,5 m3 di aria, che in principio non scambia calore con il mezzo esterno; in detta scatola si trova la tipica rotellina girevole di 15 cm di raggio affinché l'animaletto faccia la sua ginnastica abituale.
-Si dispone inoltre di un equipo di sensori collegati a un PC, che indicheranno i cambiamenti di temperatura nell'aria racchiusa nella scatola e la velocità angolare della rotellina; sappiamo inoltre che il criceto produce 0.0625 W di potenza termica.
-Dopo un'ora di non fare nulla, il Criceto sale sulla rotellina e raggiunge rapidamente una velocità uniforme di 12 RPM.
-
-a-Prevedere la temperatura che raggiungerà l'aria della scatola dopo aver collocato il criceto durante un'ora.
-
-
-
-
-b-Quanto cambia la pressione all'interno della scatola? Indicare tutte le supposizioni che ha fatto per calcolarla.
-
-c-Disegnare le forze che agiscono sul Criceto, quando questo cammina all'interno della ruota con una velocità costante, indicando inoltre la natura di ciascuna di esse.
+PT60. Salta. Azul.
  
-d- Trovare l'espressione del coefficiente di attrito tra il criceto e la ruota, sapendo che la temperatura dell'aria varia a ragione costante con il tempo secondo ∆T/t =β.oC/seg Calcolarlo per β =4,4 exp(-4) oC/seg.
+La fisica visita la gabbia del criceto
+ 
+Un biologo dedito a studiare gli sforzi dei criceti è interessato a sperimentare con gli stessi utilizzando le leggi della Fisica come guida all'osservazione. A tal fine, dispone di un simpatico criceto di 50 grammi di massa, collocato in una scatola che contiene 0,5 m³ di aria, la quale in linea di principio non scambia calore con l'ambiente esterno; in detta scatola si trova la tipica ruotina girevole di 15 cm di raggio, affinché il piccolino faccia la sua solita ginnastica. Si dispone inoltre di un sistema di sensori collegati a un PC, i quali indicheranno le variazioni di temperatura nell'aria racchiusa nella scatola e la velocità angolare della ruotina; sappiamo inoltre che il criceto produce una potenza termica di 0,0625 W. Dopo un'ora trascorsa senza fare nulla, il criceto sale sulla ruotina e raggiunge rapidamente una velocità uniforme di 12 giri al minuto.
+ 
+a-Prevedere la temperatura che raggiungerà l'aria all'interno della gabbia dopo aver messo il criceto all'interno per un'ora.
 
-e- In un dato momento i registri di temperatura non coincidono con quanto si deduce dal modello di bilancio energetico proposto per calcolare il coefficiente di attrito del punto precedente, poiché la temperatura registrata è al di sopra di quella ottenuta teoricamente, può presentare un modello più realistico e indicare tutto ciò che si deve tenere in conto e trovare un'espressione del coefficiente di attrito tra il criceto e la ruota, con le modifiche che Lei ritiene necessarie?
+ 
+ 
+ 
+b-Quanto cambia la pressione all'interno della scatola? Indicare tutte le ipotesi fatte per calcolarla.
+ 
+c - Disegnare le forze che agiscono sull'hamster quando cammina all'interno della ruota a velocità costante, indicando inoltre la natura di ciascuna di esse.
+ 
+d- Trovare l'espressione del coefficiente di attrito tra il criceto e la ruotina, sapendo che la temperatura dell'aria varia con andamento costante nel tempo secondo ∆T/t = β °C/s. Calcolarlo per β = 4,4 exp(-4) °C/s.
+ 
+e- In un dato momento, le registrazioni della temperatura non coincidono con quanto si ricava dal modello di bilancio energetico proposto per calcolare il coefficiente di attrito del punto precedente, poiché la temperatura registrata è superiore a quella ottenuta teoricamente; può presentare un modello più realistico, indicare tutto ciò che occorre tenere in considerazione e trovare un'espressione del coefficiente di attrito tra il criceto e la ruotina, con le modifiche che Lei ritiene necessarie?
+ 
+f- I dati registrati dal PC ci informano che la temperatura dell'aria varia molto poco dopo i 4000 secondi, stabilendosi a 21,50 °C. Se la parte superiore della scatola viene sostituita da due piastre sovrapposte, una in tergopol e una in sughero, con spessori rispettivamente di 3 e 4 cm, in modo da prodursi uno scambio di calore con l'ambiente esterno. Qual è il valore della temperatura nel giunto tergopol-sughero?
+ 
+DATI Temperatura iniziale all'interno della cassa: 20 °C Temperatura all'esterno: 22 °C Cp(aria): 1020 J/kg·K tergopol: 0,01 W/m·K sughero: 0,04 W/m·K
 
-f- I dati registrati dal PC ci informano che la temperatura dell'aria varia molto poco dopo i
-4000 secondi stabilizzandosi a 21.50 oC.
-Se la parte superiore della scatola è sostituita da due lastre sovrapposte una di polistirolo e sughero di
-3 e 4 cm di spessore rispettivamente, in modo che si produce uno scambio di calore con il mezzo esterno. Qual è il valore della temperatura nel giunto polistirolo-sughero?
-
-DATI
-Temperatura iniziale all'interno della scatola: 20 oC
-Temperatura all'esterno: 22 oC
-Cp(aria). 1020 J/Kg.Grad
-K (polistirolo):0,01 W/m.(grad)
-K(sughero).0,04 W/m(grad)
+**Topic:** [[Thermodynamics]], [[Newtonian Mechanics]]
+**Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Wheel (object)|Wheel]], [[Gas (object)|Gas]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PT60 Hamster on wheels (thermodynamics and friction)**
+**PT60 Hamster on a Wheel (Thermodynamics and Friction)**
 
-PT60. Jump in. Blue, please. 
+PT60. Jump. Blue.
  
-Physics is visiting the hamster's cage.
+Physics Visits the Hamster Cage
  
-A biologist dedicated to studying hamster efforts is interested in experimenting with hamsters.
-They're using the laws of physics as a guide to observation. 
-For this purpose, a 50 gram hamster is placed in a box containing 0.5 g.
-The air in the box is not heat exchanged with the outside environment.
-A typical rotating wheel with a radius of 15 cm for the little boy to do his usual gymnastics. 
-A sensor system connected to a PC is also available, which will indicate changes in the
-temperature in the air locked in the box and the angular velocity of the wheel, we also know that
-The hamster produces 0.0625 W of calorie output. 
-After an hour of doing nothing, the Hamster climbs onto the wheel and quickly reaches a
-uniform speed of 12 RPM. 
+A biologist dedicated to studying hamsters' efforts is interested in experimenting with them using the laws of physics as a guide for observation. To this end, they have a cute hamster with a mass of 50 grams, placed in a box containing 0.5 m³ of air that, in principle, does not exchange heat with the outside environment; inside the box is the typical rotating wheel with a radius of 15 cm, so that the little creature can do its usual exercise. There is also a set of sensors connected to a PC, which will indicate changes in the temperature of the air enclosed in the box and the angular velocity of the wheel; we also know that the hamster produces 0.0625 W of thermal power. After an hour of doing nothing, the hamster climbs onto the wheel and quickly reaches a constant speed of 12 RPM.
  
-a-predict the temperature that the air in the box will reach after placing the hamster during
-- One hour. 
+a-Predict the temperature that the air inside the cage will reach after the hamster has been placed in it for one hour.
 
  
  
  
-b-How much does the pressure inside the box change?
-Calculate it. 
+b- How much does the pressure inside the box change? State all the assumptions you made to calculate it.
  
-Draw the forces acting on the hamster as it walks through the inside of the wheel with 
-a constant velocity, further indicating the nature of each. 
+c- Draw the forces acting on the hamster when it walks inside the wheel at a constant speed, and also indicate the nature of each force.
  
-d- Find the expression of the coefficient of friction between the hamster and the wheel, knowing that the
-Air temperature varies at a constant rate over time according to ∆T/t =β.oC/seg Calculate for β =4,4 
-The following conditions shall apply: 
+d- Find the expression for the coefficient of friction between the hamster and the small wheel, given that the air temperature varies at a constant rate with time according to ∆T/t = β °C/s. Calculate it for β = 4.4 exp(-4) °C/s.
  
-e-At a given moment the temperature records do not match what is shown from the model 
-The proposed energy balance for calculating the friction coefficient in the previous paragraph is as follows:
-The temperature recorded above the theoretically obtained temperature can be a model 
-The most realistic and indicate everything that needs to be taken into account and find an expression of the coefficient of 
-friction between the hamster and the wheel, with modifications that you Do you think it's necessary? 
+e- At a given moment, the temperature records do not match what follows from the proposed energy-balance model used to calculate the friction coefficient from the previous clause, since the recorded temperature is higher than the theoretically obtained temperature; could you present a more realistic model, indicate everything that should be taken into account, and find an expression for the friction coefficient between the hamster and the small wheel, with such modifications as you deem necessary?
  
-f- Data recorded by the PC informs us that air temperature varies very little after the
-4000 seconds settling at 21.50 oC. 
-If the top of the box is replaced by two plates overlaid one of tergopol and cork of 
-3 and 4 cm thick respectively, so that a heat exchange with the medium occurs 
-outside. What is the temperature value in the tergopol-cork joint? 
+f- The data recorded by the PC indicate that the air temperature varies very little after 4000 seconds and settles at 21.50 °C. If the top of the box is replaced by two overlapping plates—one of Tergopol and one of cork—with thicknesses of 3 cm and 4 cm respectively, so that heat exchange with the external environment occurs, what is the temperature at the Tergopol-cork junction?
  
-The data
-Initial temperature inside the box: 20 oC 
-The temperature outside: 22 oC 
-Air. The following table shows the results of the evaluation:
-The following is the list of the types of energy efficiency measures:
-The following table shows the results of the calculation:
-
-
+DATA Initial temperature inside the box: 20 °C; Outside temperature: 22 °C; Cp(air): 1020 J/kg·K; K(tergopol): 0.01 W/m·K; K(cork): 0.04 W/m·K
 
 **Topic:** [[Thermodynamics]], [[Newtonian Mechanics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -6948,36 +6034,24 @@ Nota: considere a la aceleración de la gravedad, g = 9,8 m/s2
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT61 Rally: rampa, marcia e curva**
+**PT61 Rally: rampa, palude e curva**
 
-PT61. Città di Buenos Aires. Verde. 
+PT61. Città di Buenos Aires. Verde.
  
-Una carriera.
+Una corsa
  
-E1 proprietario di un piccolo veicolo, di 500 kg di peso, decide di partecipare a un rally di regolarità. 
-Il regolamento di prova richiede che la velocità dei veicoli sul pavimento sia di:
-mantenuto costante e pari a 80 km/h. Un tratto della pista in cui si svolge la competizione, 
-visto dall'aria, è mostrato nella figura 1. In uno dei suoi tratti retti la pista ha un rampa di
-10 m di lunghezza e un'inclinazione 6° rispetto alla linea orizzontale (segmento a-b in figura 2). 
-Subito dopo quella rampa c'è una palude molto profonda di 15 metri di lunghezza e di tutto il
-- La larghezza del tracciato. (segmento b-c in figura 2). 
+E1, proprietario di un veicolo piccolo del peso di 500 kg, decide di partecipare a un rally di regolarità. Il regolamento della prova richiede che la velocità dei veicoli sul manto stradale sia mantenuta costante e pari a 80 km/h. Un tratto del percorso in cui si svolge la competizione, visto dall'alto, è mostrato nella figura 1. In uno dei suoi tratti rettilinei, il percorso presenta una rampa lunga 10 m e con un'inclinazione di 6° rispetto all'orizzontale (segmento a-b nella figura 2). Immediatamente dopo quella rampa c'è una palude molto profonda, lunga 15 m e larga quanto l'intero percorso (segmento b-c nella figura 2).
  
-1-Che forza aggiuntiva deve essere impartita al veicolo (attraverso il meccanismo motore-trasmissione) 
-per mantenere la velocità a 80 km/h lungo l'intero tratto (a-b)? 
+1-Quale forza aggiuntiva deve essere trasmessa al veicolo (tramite il meccanismo motore-trasmissione) affinché la sua velocità rimanga pari a 80 km/h lungo tutto il tratto (a-b)?
  
-2- Date le condizioni previste dal regolamento, il veicolo riuscirà a saltare da un lato all'altro del
-- Il marciapiede? giustifica la tua risposta. 
+2- Dati i vincoli imposti dal regolamento, il veicolo riuscirà a saltare da una parte all'altra della palude? Motivi la sua risposta.
  
-3- Prima di trovare la rampa e la palude, il conducente deve passare per la curva mostrata nella
-Figura 1. Questa curva è di forma circolare con radius interno r1 = 60 m e radius esterno r2 = 70 m. 
-Sapendo che il coefficiente di rottura statico tra le gomme dell'auto e il pavimento
-è μ = 0,8 e supponendo che il conducente si incroci in un percorso circolare, quale è 
-il minimo raggio di quella circonferenza per evitare che il veicolo colpisca? 
+3- Prima di incontrare la rampa e la palude, il conducente dovrà percorrere la curva mostrata nella figura 1. Questa curva è di forma circolare, con raggio interno r1 = 60 m e raggio esterno r2 = 70 m. Sapendo che il coefficiente di attrito statico tra gli pneumatici dell'automobile e il pavimento è µ = 0,8 e supponendo che il conducente percorra la curva seguendo una traiettoria circolare, qual è il raggio minimo di tale circonferenza affinché il veicolo non slitti?
  
 
  
  
-Nota: considera l'accelerazione della gravità, g = 9,8 m/s2
+Nota: si consideri l'accelerazione di gravità, g = 9,8 m/s²
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -6987,36 +6061,24 @@ Nota: considera l'accelerazione della gravità, g = 9,8 m/s2
 
 <div class="qlang-split" data-lang="en"></div>
 
-The rally is held on the same day as the rally.
+**PT61 Rally: ramp, bog, and curve**
 
-PT61. City of Buenos Aires. Green, please. 
+PT61. City of Buenos Aires. Green.
  
-A career .
+A race
  
-E1 owner of a small vehicle, weighing 500 kg, decides to participate in a regular rally. 
-The test regulations require that the speed of the vehicles on the pavement must be 
-maintained constant and equal to 80 km/h. A stretch of track where the competition takes place, 
-The air-view is shown in Figure 1. On one of its straight sections the track has a ramp of 
-10 m long and a slope of 6° relative to and horizontal (section a-b in Figure 2). 
-Immediately after that ramp there is a very deep swamp 15 meters long and all the way
-wide of the track. (section b-c in Figure 2). 
+E1, the owner of a small vehicle weighing 500 kg, decides to take part in a regularity rally. The event regulations require that the vehicles' speed on the pavement be kept constant at 80 km/h. One section of the course on which the competition is held, viewed from the air, is shown in Figure 1. On one of its straight sections, the course has a ramp 10 m long with an inclination of 6° relative to the horizontal (segment a-b in Figure 2). Immediately after that ramp, there is a very deep swamp 15 m long and spanning the full width of the course (segment b-c in Figure 2).
  
-1-What additional force must be applied to the vehicle (through the engine-transmission mechanism) 
-to maintain its speed at 80 km/h throughout the whole stretch (a-b)? 
+1-What additional force must be applied to the vehicle (via the engine-transmission mechanism) so that its speed remains at 80 km/h throughout the entire section (a-b)?
  
-2- Given the conditions imposed by the regulation, will the vehicle be able to jump from one side of the vehicle to the other?
-The swamp? Justify your answer. 
+2- Given the conditions imposed by the regulations, will the vehicle manage to leap from one side of the swamp to the other? Justify your answer.
  
-3- Before finding the ramp and the swamp, the driver must pass along the curve shown in the
-The following table shows the following: This curve is circular with internal radius r1 = 60 m and external radius r2 = 70 m. 
-Knowing that the static friction coefficient between the car tires and the pavement
-is μ = 0.8 and assuming that the driver will take the curve following a circular path, what is 
-the minimum radius of that circumference so that the vehicle does not crash? 
+3- Before encountering the ramp and the swamp, the driver must negotiate the curve shown in Figure 1. This curve is circular, with an inner radius r1 = 60 m and an outer radius r2 = 70 m. Given that the coefficient of static friction between the car's tires and the pavement is µ = 0.8, and assuming that the driver will negotiate the curve along a circular path, what is the minimum radius of that circle to ensure that the vehicle does not skid?
  
 
  
  
-Note: consider the acceleration of gravity, g = 9,8 m/s2
+Note: consider the acceleration due to gravity, g = 9.8 m/s²
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -7104,63 +6166,46 @@ permitividad del vacío: ε0 = 8,85 . 10-12 F/m
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT62 Funzionazione di elettroni tra schede (deflezione)**
+**PT62 Fascio di elettroni tra le placche (deviazione)**
 
-PT62. Città di Buenos Aires. Verde. 
+PT62. Città di Buenos Aires. Verde.
  
-Colpi e luci
+Urti e luci
  
-Un fascio di elettroni attraversa il campo elettrico esistente tra due placche quadrate parallele di 
-lunghezza 0,1 m (L) separate da una distanza di 0,034 m (d). 
-Dopo essere stato deviato tra le placche, il fascio colpisce uno schermo di fosforo che si trova
-a una distanza di 0,3 m (A), producendo un punto luminoso dove colpisce lo schermo. 
+Un fascio di elettroni attraversa il campo elettrico presente tra due piastre quadrate parallele di lunghezza 0,1 m (L), distanziate di 0,034 m (d). Dopo essere stato deviato tra le piastre, il fascio impatta su uno schermo fosforescente situato a una distanza di 0,3 m (A), producendo un punto luminoso nel punto in cui colpisce lo schermo.
  
-Tra le plache esiste una differenza di potenziale elettrico V che può essere regolata. 
+Tra le piastre esiste una differenza di potenziale elettrico V che può essere regolata.
  
-Questo sistema è utilizzato in vari apparecchi, come il televisore, l'oscilloscopio, ecc. 
-Il campo elettrico tra le due schede parallele può essere considerato costante e
-Uniforme, e nulla fuori di loro. 
+Questo sistema viene utilizzato in vari apparecchi, ad esempio nel televisore, nell'oscilloscopio, ecc. Il campo elettrico tra le due piastre parallele può essere considerato costante e uniforme, e nullo all'esterno di esse.
  
  
  
-Sapendo che il fascio non può scontrarsi con le placche. 
+Sapendo che il fascio non può scontrarsi con le piastre.
  
-a. Calcolare l'altezza massima a cui si può formare un punto luminoso sulla
-schermo. 
+a. Calcoli qual è l'altezza massima alla quale si può formare un punto luminoso sopra la
+schermo.
  
-Sapendo che prima di entrare nel campo gli elettroni viaggiano orizzontalmente a una velocità di 3. 
-106 m/s. 
+Sapendo che, prima di entrare nel campo, gli elettroni si muovono orizzontalmente a una velocità di 3·10^6 m/s.
  
 
  
  
-b. Calcola quanto la differenza deve valere (il potenziale V per far apparire il punto a 0,1 m)
-sopra il centro dello schermo. 
+b. Calcoli quanto deve valere la differenza (il potenziale V) affinché il punto appaia a 0,1 m
+Sopra il centro dello schermo.
  
-e. Calcolare il valore della capacità formata dalle placche. 
+e. Calcoli il valore della capacità formata dalle piastre.
  
-Per motivi tecnici il corrente che circola nel circuito non deve superare un massimo.
-de 10 µA. 
+Per motivi tecnici, la corrente che circola nel circuito non deve superare una corrente massima di 10 µA.
  
-d. Considerando questa limitazione calcoli quale sia la velocità massima con cui puoi
-spostare un punto sullo schermo. 
+d. Tenendo conto di questo limite, calcoli qual è la velocità massima con cui si può
+Spostare un punto sullo schermo.
  
-Per poter disegnare in due dimensioni sullo schermo si mettono due coppie di tavole una dietro la
-Un'altra, in direzione verticale e l'altra, in direzione orizzontale (corno mostra la figura). - Entrambi .
-le coppie di schede hanno le stesse caratteristiche di quelle studiate nei punti precedenti e sullo schermo 
-è a 0,3 m dalla prima coppia e a 0,2 m dalla seconda. Il par (1) regola la posizione (y) e ha un 
-V1 differenziazione di potenziale, mentre par (2) regola la posizione (x) e ha una differenza di 
-Potenzialmente V2. 
+Per poter disegnare in due dimensioni sullo schermo, si dispongono due coppie di piastre una dietro l'altra, una in direzione verticale e l'altra in direzione orizzontale (come mostra la figura). Entrambe le coppie di piastre hanno le stesse caratteristiche di quella studiata nei punti precedenti, e lo schermo si trova a 0,3 m dalla prima coppia e a 0,2 m dalla seconda. La coppia (1) regola la posizione (y) e presenta una differenza di potenziale V1, mentre la coppia (2) regola la posizione (x) e presenta una differenza di potenziale V2.
  
-e. Fai un grafico di (V1) in funzione del tempo e (V2) in funzione del tempo per il punto 
-luminoso si muove a velocità costante in un rettangolo con centro al centro 
-di 0,2 m in (y) e 0,1 m in (x) e che di 1.000 giri al secondo. (Disegna)
-almeno due cicli). 
+e. Tracciare un grafico di (V1) in funzione del tempo e di (V2) in funzione del tempo affinché il punto
+Luminoso se si muove ruotando a velocità costante all'interno di un rettangolo con centro nel centro dello schermo e lati di 0,2 m in (y) e 0,1 m in (x), e se compie 1.000 giri al secondo. (Disegni almeno due cicli).
  
-Datati: 
-massa dell'elettrone: me = 9,1 . 10-31 kg 
-carico dell' elettrone: e = 1,6 . 10-19 C 
-Permito del vuoto: ε0 = 8,85 . 10-12 F/m
+Dati: massa dell'elettrone: me = 9,1 · 10⁻³¹ kg; carica dell'elettrone: e = 1,6 · 10⁻¹⁹ C; permittività del vuoto: ε0 = 8,85 · 10⁻¹² F/m
 
 
 <!--fig:start-->
@@ -7175,63 +6220,46 @@ Permito del vuoto: ε0 = 8,85 . 10-12 F/m
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PT62 Electron make-up between plates (deflection)**
+**PT62 Electron Beam Between Plates (Deflection)**
 
-PT62. City of Buenos Aires. Green, please. 
+PT62. City of Buenos Aires. Green.
  
-Shocks and lights .
+Shocks and Lights
  
-An electron beam crosses the electric field between two parallel square plates of 
-length 0,1 m (L) separated by a distance of 0,034 m (d). 
-After being deflected between the plates, the beam collides with a matching match screen.
-at a distance of 0.3 m (A), producing a bright spot where it impacts the screen. 
+A beam of electrons passes through the electric field present between two parallel square plates, each 0.1 m (L) long and separated by a distance of 0.034 m (d). After being deflected between the plates, the beam strikes a phosphor screen located at a distance of 0.3 m (A), producing a bright spot where it impacts the screen.
  
-Between the plates there is a V electric potential difference that can be regulated. 
+Between the plates, there is an electric potential difference V that can be adjusted.
  
-This system is used in various devices, for example in the television, the oscilloscope, etc. 
-The electric field between the two parallel plates can be considered constant and 
-uniform, and zero out of them. 
+This system is used in various devices, for example in the television, the oscilloscope, etc. The electric field between the two parallel plates can be considered constant and uniform, and zero outside them.
  
  
  
-Knowing that the beam can't hit the plates. 
+Knowing that the beam cannot collide with the plates.
  
-a. Calculate the maximum height at which a light point can form over the
-screen. 
+a. Calculate what the maximum height is at which a luminous point can form above the
+screen.
  
-Knowing that before entering the field the electrons travel horizontally at a speed of 3. 
-106 m/s. 
+Knowing that, before entering the field, the electrons travel horizontally at a speed of 3 × 10^6 m/s.
  
 
  
  
-b. Calculate how much the difference has to be worth (the potential V for the point to appear at 0.1 m)
-above the center of the screen. 
+b. Calculate what the potential difference V must be for the point to appear at 0.1 m
+Above the center of the screen.
  
-e. Calculate the value of the capacity formed by the plates. 
+e. Calculate the value of the capacitance formed by the plates.
  
-For technical reasons, the current circulating in the circuit must not exceed a maximum current.
-de 10 µA. 
+For technical reasons, the current flowing through the circuit must not exceed a maximum current of 10 µA.
  
-d. Given this limitation, calculate the maximum speed you can
-Move a dot on the screen. 
+d. Taking this limitation into account, calculate what the maximum speed at which one can is
+Move a point on the screen.
  
-To draw in two dimensions on the screen, two pairs of plates are placed one behind the other.
-One is in vertical direction and the other is in horizontal direction (horn shows the figure). Both of you .
-The pairs of plates have the same characteristics as the one studied in the previous points and the screen 
-It is 0.3 m from the first pair and 0.2 m from the second pair. The pair (1) regulates position (y) and has a 
-potential difference V1, whereas par (2) regulates position (x) and has a difference of 
-V2 potential. 
+To enable two-dimensional drawing on the screen, two pairs of plates are placed one behind the other—one oriented vertically and the other horizontally (as shown in the figure). Both pairs of plates have the same characteristics as those studied in the preceding sections, and the screen is 0.3 m from the first pair and 0.2 m from the second. Pair (1) controls the (y) position and has a potential difference V1, whereas pair (2) controls the (x) position and has a potential difference V2.
  
-e. Make a graph of (V1) as a function of time and (V2) as a function of time so that the point 
-The luminous circle moves at constant speed in a centered rectangle.
-The screen and sides are 0,2 m in (y) and 0,1 m in (x) and that of 1,000 rounds per second. (Drawing)
-at least two cycles). 
+e. Plot (V1) against time and (V2) against time so that the point
+A luminous point moves in circles at a constant speed within a rectangle whose center is at the center of the screen and whose sides are 0.2 m in (y) and 0.1 m in (x), and it completes 1,000 revolutions per second. (Draw at least two cycles.)
  
-The data: 
-mass of the electron: me = 9.1 . 10-31 kg 
-electron charge: e = 1.6 . 10-19 C 
-Permit of the vacuum: ε0 = 8.85 . 10-12 F/m
+Data: electron mass: me = 9.1 × 10⁻³¹ kg; electron charge: e = 1.6 × 10⁻¹⁹ C; vacuum permittivity: ε0 = 8.85 × 10⁻¹² F/m
 
 
 <!--fig:start-->
@@ -7302,41 +6330,32 @@ nagua = 1,33
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT63 Linterna di Giovanni (geometria e lente)**
+**PT63 Lanterna di Juan (geometria e lente)**
 
-PT63. Città di Buenos Aires. Verde. 
+PT63. Città di Buenos Aires. Verde.
  
 Juan e la sua lanterna
  
-Juan ha una lanterna che consiste di un cilindro, di 5 cm.
-opaco di raggio e lungo 25 cm, 
-di un materiale opaco, ad eccezione di una sua faccia che è di un materiale trasparente di
-La larghezza è scarsa, come mostra la figura. 
-Su una delle facce opache ha una lamparetta che può essere considerata come una fonte puntuale di 
-luce. 
-Juan pone il linterna puntando su uno schermo che si trova a 2 metri dalla copertura trasparente. 
+Juan ha una torcia composta da un cilindro opaco, con raggio di 5 cm e lunghezza di 25 cm, realizzato in un materiale opaco salvo una delle sue facce, che è in un materiale trasparente di larghezza trascurabile, come mostra la figura. Su una delle facce opache c'è una piccola lampadina che può essere considerata una sorgente luminosa puntiforme. Juan orienta la sua torcia verso uno schermo situato a 2 m dal coperchio trasparente.
 
  
  
  
-a. Fate un disegno che indichi la forma e le dimensioni della zona illuminata sullo schermo. 
+a. Disegni una figura in cui siano indicati la forma e le dimensioni dell'area illuminata sullo schermo.
  
-Ora Juan si occupa di riempire il cilindro con acqua. 
+Ora a Juan viene in mente di riempire il cilindro d'acqua.
  
  
-b. Quale di queste tre figure rappresenta meglio l'intensità della luce sullo schermo? giustifica. 
+b. Quale di queste tre figure rappresenta meglio l'intensità della luce sullo schermo? Motiva la risposta.
  
-c. Qual è il minimo raggio che il cilindro deve avere per far uscire luce dalla lampada in tutte le
-possibili indirizzi (ossia in 180°)? 
+c. Qual è il raggio minimo che deve avere il cilindro affinché dalla lanterna esca luce in tutte le
+Direzioni possibili (cioè in 180°)?
  
-Juan poi colloca a 1 m dello schermo una lente convergente di distanza focale (f = 20 cm) il cui asse 
-corrisponde all'asse del cilindro, e grande abbastanza da coprire tutti i
-- I raggi che uscivano dal torchetto. 
+Poi Juan posiziona a 1 m dallo schermo una lente convergente con distanza focale (f = 20 cm), il cui asse coincide con l'asse del cilindro e le cui dimensioni sono sufficientemente grandi da comprendere tutti i raggi che escono dalla lanterna.
  
-d. Calcola a che distanza dal display si incontrano i raggi. 
+d. Calcola a quale distanza dallo schermo i raggi si incontrano.
  
-Data: naire = 1 
-Naua = 1,33
+Dati: naire = 1 nagua = 1,33
 
 
 <!--fig:start-->
@@ -7351,41 +6370,32 @@ Naua = 1,33
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following table shows the results of the calculations:
+**PT63 Juan's Lantern (geometry and lens)**
 
-PT63. City of Buenos Aires. Green, please. 
+PT63. City of Buenos Aires. Green.
  
-John and his flashlight .
+Juan and His Lantern
  
-John has a flashlight that consists of a cylinder, 5 cm.
-opaque in radius and 25 cm long, 
-made of an opaque material except one of its faces which is a transparent material of 
-The size of the sample is not very large. 
-On one of the opaque faces has a small lamp which can be considered as a point source of 
-Light. 
-Juan puts his flashlight on a screen that is 2 m from the transparent lid. 
+Juan has a flashlight consisting of a cylinder that is 5 cm in opaque radius and 25 cm long; the cylinder is made of an opaque material except for one of its faces, which is made of a transparent material of negligible width, as shown in the figure. On one of the opaque faces, there is a small lamp that can be regarded as a point light source. Juan positions his flashlight so that it is aimed at a screen located 2 m from the transparent end cap.
 
  
  
  
-a. Draw a drawing indicating the shape and dimensions of the illuminated area on the screen. 
+a. Draw a diagram showing the shape and dimensions of the illuminated area on the screen.
  
-Now John thinks of filling the cylinder with water. 
+Now Juan has the idea of filling the cylinder with water.
  
  
-b. Which of these three figures best represents the intensity of light on the screen? You justify it. 
+b. Which of these three figures best represents the intensity of the light on the screen? Justify your answer.
  
-c. What is the minimum radius the cylinder must have to allow light to come out of the flashlight at all times?
-possible addresses (i.e. in 180°)? 
+c. What is the minimum radius that the cylinder must have for light to come out of the lantern in all the
+Possible directions (that is, in 180°)?
  
-Then Juan places 1 m from the screen a focal length convergent lens (f = 20 cm) whose axis 
-It matches the cylinder axis, and is large enough to cover all the
-Lightning coming out of the flashlight. 
+Then Juan places a converging lens, 1 m from the screen, with a focal length of (f = 20 cm), whose axis coincides with the axis of the cylinder, and which is large enough to encompass all the rays emerging from the lantern.
  
-d. Calculate how far from the screen the rays meet. 
+d. Calculate how far from the screen the rays meet.
  
-The data: naire = 1 
-The following is the list of the following:
+Data: naire = 1 nagua = 1.33
 
 
 <!--fig:start-->
@@ -7400,7 +6410,7 @@ The following is the list of the following:
 
 
 
-<span class="atom-split" id="q64" data-atom="q64" data-title="Argentina 2005 Locale — Quesito 64" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,topic/thermodynamics,argomento/termodinamica,difficolta/5,multidisciplina/multi"></span>
+<span class="atom-split" id="q64" data-atom="q64" data-title="Argentina 2005 Locale — Quesito 64" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,topic/thermodynamics,argomento/termodinamica,difficolta/5,multidisciplina/multi,topic/biology"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -7556,137 +6566,66 @@ Ta: Temperatura ambiente = 15 oC
 
 **PT64 Regolazione termica del corpo (conduzione, radiazione)**
 
-PT64. Città di Buenos Aires. Blu. 
+PT64. Città di Buenos Aires. Azul.
  
-Regolando la temperatura corporea
-Gli esseri umani e gli altri animali di sangue caldo devono mantenere la loro temperatura corporea quasi a
-livelli costanti. Per esempio, la temperatura interna normale di una persona di 37 oC, una temperatura di
-Una deviazione di 1 o 2 gradi in qualsiasi direzione è un segno di anomalia. 
-Dalla sua attività metabolica il corpo genera calore. La maggior parte di tale calore viene generato nel
-La profondezza del corpo, quindi per poterla eliminare deve essere portata alla pelle. Per questo...
-Se succede, la temperatura della pelle deve essere inferiore all'interno del corpo. Usando l'equazione 1 si può 
-calcolare il flusso di calore per conduzione tra l'interno del corpo e la pelle. 
+Regolando la temperatura del corpo, gli esseri umani e gli altri animali a sangue caldo devono mantenere la propria temperatura corporea pressoché costante. Ad esempio, la temperatura interna normale di una persona è di 37 °C; una deviazione di 1 o 2 gradi in qualsiasi direzione è segno di un'anomalia. Attraverso la propria attività metabolica, il corpo genera calore. La maggior parte di tale calore viene prodotta in profondità nel corpo, per cui, per poterlo eliminare, deve essere condotto alla pelle. Affinché ciò avvenga, la temperatura della pelle deve essere inferiore a quella interna del corpo. Utilizzando l'equazione 1, è possibile calcolare il flusso di calore per conduzione tra l'interno del corpo e la pelle.
  
-L
-T
-KA
-H
-∆
-=
+L T KA H ∆ =
  
  
  
  
  
-(1) 
+(1)
  
-Dove?
-H: flusso di calore 
-K: Conductività termica 
-A: Area di contatto 
-∆T: Differenza di temperatura tra l'interno del corpo e la pelle 
-L: Spessore dei tessuti tra l'interno del corpo e la pelle 
+Dove H: Flusso di calore K: Conduttività termica A: Area di contatto ∆T: Differenza di temperatura tra l'interno del corpo e la pelle L: Spessore dei tessuti tra l'interno del corpo e la pelle
  
-a) Calcolare il flusso di calore per conduzione considerando un spessore di tessuti di 3 cm , una
-area di contatto di 1,5 m2 e un ∆T di 2 oC 
-Considerando che una persona durante un'attività moderata .sica consuma 260 KCal/h di cui
-Solo il 20% viene utilizzato per il lavoro esterno. 
+a) Calcoli il flusso di calore per conduzione considerando uno spessore dei tessuti di 3 cm, una
+Area di contatto di 1,5 m² e una ∆T di 2 °C, considerando che una persona durante un'attività fisica moderata consuma 260 KCal/h, di cui solo il 20 % viene utilizzato per compiere lavoro esterno.
  
-b) Qual è la temperatura della pelle per evitare che la temperatura interna aumenti?
-del corpo? 
+b) Quale dovrebbe essere la temperatura della pelle affinché la temperatura all'interno non aumenti?
+del corpo?
 
  
  
-Fortunatamente il corpo sviluppa un metodo più efficace per trasferire calore, il quale consiste
-regolare il flusso di sangue nella pelle. Così il calore può essere trasferito attraverso il sistema.
-- Circolazione. 
+Fortunatamente, il corpo ha sviluppato un metodo più efficace per trasferire il calore; tale metodo consiste nel regolare il flusso sanguigno nella pelle, in modo che il calore possa essere trasferito tramite il sistema circolatorio.
  
-c) Per un'attività fisica moderata di base (60 KCal/h) e una temperatura della pelle di 35 oC 
-Calcola quale percentuale di calore viene trasferito per conduzione e quale percentuale per conduzione 
-- Il sangue. 
-Una volta che il calore prodotto dal corpo raggiunge il super.e deve essere trasferito nel mezzo.
-ambiente. 
+c) Per un'attività basale (60 kcal/h), un'attività fisica moderata e una temperatura cutanea di 35 °C
+Calcola quale percentuale del calore viene trasferita per conduzione e quale percentuale per conduzione del sangue. Una volta che il calore prodotto dal corpo raggiunge la superficie, esso deve essere trasferito all'ambiente.
  
-d) Calcolare il flusso di calore per conduzione trasmessa all'aria utilizzando l'equazione 1. 
-considerando la temperatura della pelle pari a 35 oC e un spessore di aria di 10 cm 
-Apparentemente , la conduzione non è un buon meccanismo per rimuovere il calore dalla supercopia della pelle ,
-La temperatura si raffredda principalmente con radiazioni e convezione. 
-Se un corpo di temperatura T1 viene messo in un ambiente a temperatura T2 il flusso di calore
-può essere calcolato mediante la seguente equazione: 
+d) Utilizzando l'equazione 1, calcoli il flusso di calore per conduzione trasmesso all'aria,
+Considerando la temperatura della pelle pari a 35 °C e uno spessore dell'aria di 10 cm. A quanto pare, la conduzione non è un buon meccanismo per rimuovere il calore dalla superficie della pelle; la pelle si raffredda principalmente per irraggiamento e convezione. Se un corpo a temperatura T1 viene collocato in un ambiente a temperatura T2, il flusso di calore può essere calcolato mediante la seguente equazione:
  
-)
-(
-4
-2
-4
-1
-T
-T
-A
-H r
-−
-=
-σ
+) ( 4 2 4 1 T T A H r − = σ
  
  
-Dove?
-Hr: Fluo di calore da radiazioni 
-A: Area esposta 
-σ: Costante di Stefan-Boltzman: 5.67 10-8 
-4
-2K
-m
-W
+Dove Hr: Flusso termico per radiazione A: Area esposta σ: Costante di Stefan-Boltzmann: 5,67 10⁻⁸ W m⁻² K⁻⁴
  
  
-e) Calcolare il flusso di calore da radiazione per una persona a temperatura superficiale di 35 oC 
-in una stanza a 20 oC 
-Quando la pelle è esposta all'aria aperta o ad altri effetti , il calore viene rimosso dalle correnti di
-convezione. Il .goccio di calore per convezione può essere calcolato tramite l'equazione 2 
+e) Calcoli il flusso termico per irraggiamento per una persona con temperatura superficiale di 35 °C
+in una stanza a 20 °C Quando la pelle è esposta all'aria aperta o a un altro fluido, il calore viene rimosso tramite le correnti di convezione. Il flusso di calore per convezione può essere calcolato mediante l'equazione 2
  
-T
-A
-K
-H c
-∆
-=
-´
+T A K H c ∆ = ´
  
  
  
  
  
-(2) 
+(2)
  
-Dove?
-Hc: Flusso di calore convezione 
-K ': Coefficiente di convezione, il cui valore dipende dalla velocità e può essere ottenuto dalla figura 1 
-A: Area esposta 
-∆T: differenza di temperatura tra pelle e aria 
+Dove Hc: flusso di calore per convezione; K': coefficiente di convezione, il cui valore dipende dalla velocità e può essere ricavato dalla figura 1; A: area esposta; ∆T: differenza di temperatura tra la pelle e l'aria
  
-Figura 1: Coefficiente di convezione a seconda della velocità dell'aria 
+Figura 1: Coefficiente di convezione in funzione della velocità dell'aria
 
  
  
-f) Qual è la velocità dell'aria necessaria per generare tutto il calore generato da attività moderata 
-La temperatura della pelle è di 35 oC e l'area di contatto 
-de 1,5 m2 
+f) Quale velocità dell'aria sarà necessaria affinché tutto il calore generato da un'attività fisica moderata (260 KCal/h) venga rimosso, considerando una temperatura della pelle di 35 °C e un'area di contatto di 1,5 m²?
  
-Datos 
-Kt: Conducibilità termica dei tessuti = 0,18 
-C
-Mhr
-KCal
-o
+Dati Kt: Conduttività termica dei tessuti = 0,18 C mhr KCal o
  
-Ka: conduzione termica dell'aria = 0,02 
-C
-Mhr
-KCal
-o
+Ka: Conduttività termica dell'aria = 0,02 C mhr KCal o
  
-Ta: Temperatura ambiente = 15 oC 
-1 KCal/h = 4,9 W
+Ta: Temperatura ambiente = 15 °C 1 kcal/h = 4,9 W
 
 
 <!--fig:start-->
@@ -7701,139 +6640,68 @@ Ta: Temperatura ambiente = 15 oC
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PT64 Thermal control of the body (conduct, radiation)**
+**PT64 Body Thermal Regulation (Conduction, Radiation)**
 
-PT64. City of Buenos Aires. Blue, please. 
+PT64. City of Buenos Aires. Azul.
  
-By regulating body temperature .
-Humans and other warm-blooded animals must maintain their body temperature at almost
-The level of the test is constant. For example, a person's normal internal temperature of 37 oC, a
-A deviation of 1 or 2 degrees in any direction is a sign of an abnormality. 
-From its metabolic activity, the body generates heat. Most of this heat is generated in the
-It's deep inside the body, so to remove it, it needs to be taken to the skin. So this is
-If it happens, the skin temperature should be lower than the inside of the body. Using equation 1 you can 
-Calculate conductive heat flow between the inside of the body and the skin. 
+Regulating body temperature: Humans and other warm-blooded animals must maintain their body temperature at nearly constant levels. For example, a person's normal internal temperature is 37 °C; a deviation of 1 or 2 degrees in either direction is a sign of abnormality. The body generates heat through its metabolic activity. Most of this heat is generated deep within the body, so in order to eliminate it, it must be conducted to the skin. For this to happen, the skin temperature must be lower than the internal body temperature. Using Equation 1, you can calculate the heat flux by conduction between the interior of the body and the skin.
  
-L
-T
-KA
-H
-∆
-=
+L T KA H ∆ =
  
  
  
  
  
-(1) 
+(1)
  
-Where ?
-H: Heat flow 
-K: Thermal conductivity 
-A: Contact area 
-∆T: Temperature difference between the inside of the body and the skin 
-L: Tissue thickness between the inside of the body and the skin 
+Where H: Heat flow; K: Thermal conductivity; A: Contact area; ∆T: Temperature difference between the interior of the body and the skin; L: Thickness of the tissues between the interior of the body and the skin
  
-(a) Calculate the conductive heat flow by considering a thickness of the tissues of 3 cm , a
-contact area of 1,5 m2 and a ∆T of 2 oC 
-Whereas a person during moderate physical activity consumes 260 KCal/hr of which
-Only 20% is used for external work. 
+a) Calculate the heat flux by conduction considering a tissue thickness of 3 cm, a
+Contact area of 1.5 m² and a ∆T of 2 °C, assuming that a person engaged in moderate physical activity consumes 260 kcal/hr, of which only 20% is used to perform external work.
  
-(b) What should the temperature of the skin be so that the temperature inside does not increase 
-of the body? 
+b) What should the skin temperature be so that the internal temperature does not rise?
+of the body?
 
  
  
-Fortunately, the body develops a more effective method of heat transfer, which consists of
-regulating blood flow to the skin. So the heat can be transferred through the system 
-circulatory system. 
+Fortunately, the body has developed a more effective method of transferring heat; this method consists of regulating blood flow in the skin, so that heat can be transferred through the circulatory system.
  
-(c) For a moderate basal physical activity (60 KCal/h) and a skin temperature of 35 oC 
-Calculate the percentage of heat transferred by conduction and the percentage by conduction 
-of blood. 
-Once the body heat reaches the super.e must be transferred to the medium.
-The environment. 
+c) For a basal activity (60 kcal/h), moderate physical activity, and a skin temperature of 35 °C
+Calculate what percentage of the heat is transferred by conduction and what percentage is transferred by conduction through the blood. Once the heat produced by the body reaches the surface, it must be transferred to the environment.
  
-(d) Using equation 1, calculate the conduction heat flow to air, 
-Considering the skin temperature of 35 oC and an air thickness of 10 cm 
-Apparently conduction is not a good mechanism to remove heat from the superficial skin , the skin .
-It is mainly cooled by radiation and convection. 
-If a body of T1 temperature is placed in an environment at a temperature of T2 the heat flow
-can be calculated by the following equation: 
+d) Using equation 1, calculate the conductive heat flux transferred to the air,
+Considering the skin temperature to be 35 °C and the air thickness to be 10 cm, apparently conduction is not a good mechanism for removing heat from the skin surface; the skin cools mainly by radiation and convection. If a body with temperature T1 is placed in an environment at temperature T2, the heat flow can be calculated using the following equation:
  
-)
-(
-4
-2
-4
-1
-T
-T
-A
-H r
-−
-=
-σ
+) ( 4 2 4 1 T T A H r − = σ
  
  
-Where ?
-Hr: Radiation heat flow 
-A: Exposure area 
-σ: Stefan-Boltzman constant: 5.67 10-8 
-4
-2K
-m
-W
+Where Hr: radiative heat flux; A: exposed area; σ: Stefan-Boltzmann constant: 5.67 × 10⁻⁸ W·m⁻²·K⁻⁴
  
  
-(e) Calculate radiation heat flow for a person with a surface temperature of 35 oC 
-In a room at 20 oC 
-When the skin is exposed to open air or other sound , heat is removed by the currents of
-The convection. The heat flow per convection can be calculated by equation 2 
+e) Calculate the radiative heat flux for a person with a surface temperature of 35 °C.
+In a room at 20 °C. When the skin is exposed to open air or another fluid, heat is removed by convection currents. The convective heat flux can be calculated using equation 2.
  
-T
-A
-K
-H c
-∆
-=
-´
+T A K H c ∆ = ´
  
  
  
  
  
-(2) 
+(2)
  
-Where ?
-Hc: Heat flow by convection 
-K ': Convection coefficient, whose value depends on speed and can be obtained from Figure 1 
-A: Exposure area 
-∆T: Difference in temperature between skin and air 
+Where Hc: convective heat flux; K': convection coefficient, whose value depends on velocity and can be obtained from Figure 1; A: exposed area; ∆T: temperature difference between the skin and the air
  
-Figure 1: Convection coefficient as a function of air velocity 
+Figure 1: Convection coefficient as a function of air velocity
 
  
  
-(f) What air velocity will be required for all heat generated by moderate activity?
-The physical temperature (260 KCal/h) is removed , taking into account skin temperature 35 oC and contact area 
-de 1,5 m2 
+f) What air velocity will be required for all the heat generated by moderate physical activity (260 kcal/h) to be removed, assuming a skin temperature of 35 °C and a contact area of 1.5 m²?
  
-Data from the report 
-Kt: Tissue thermal conductivity = 0,18 
-C
-Mr. President
-KCal
-o
+Kt Data: Thermal conductivity of tissues = 0.18 C mhr KCal o
  
-Ka: Air thermal conductivity = 0,02 
-C
-Mr. President
-KCal
-o
+Ka: Thermal conductivity of air = 0.02 C mhr KCal o
  
-The temperature of the room is 15 oC.
-1 KCal/h = 4,9 W
+Ta: Ambient temperature = 15 °C; 1 kcal/h = 4.9 W
 
 
 <!--fig:start-->
@@ -7848,7 +6716,7 @@ The temperature of the room is 15 oC.
 
 
 
-<span class="atom-split" id="q65" data-atom="q65" data-title="Argentina 2005 Locale — Quesito 65" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Fluidi,topic/fluid-mechanics,argomento/fluidi,difficolta/4,multidisciplina/multi,object/block"></span>
+<span class="atom-split" id="q65" data-atom="q65" data-title="Argentina 2005 Locale — Quesito 65" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Fluidi,topic/fluid-mechanics,argomento/fluidi,difficolta/4,multidisciplina/multi,object/block,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -7898,34 +6766,25 @@ d) Calcule la velocidad de salida del surfista en funcion de la altura de la ola
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT65 Fisica del surf (flottazione e ondate)**
+**PT65 Fisica del surf (galleggiamento e onde)**
 
-PT65. Città di Buenos Aires. Blu. 
+PT65. Città di Buenos Aires. Azul.
  
-Fisica del surf 
-In questo problema, studiamo la fisica di uno sport molto divertente: il surf. 
-In questo sport la persona galleggia su una tavola sulla superficie del mare in attesa dell'arrivo di
-le onde per poterle cavalcare. 
+Fisica del Surf In questo problema studieremo la fisica di uno "sport" molto divertente: il surf. In questo sport, la persona galleggia sopra una tavola sulla superficie del mare in attesa dell'arrivo delle onde per poterle "cavalcare".
  
-a) Supponendo che la massa della tavola sia pari a m e la massa della persona sia pari a M. Calcolare il 
-Spingere sulla tavola 
+a) Supponendo che la massa del tavolo sia pari a m e che la massa della persona sia pari a M. Calcolare il
+spinta sulla tabella
  
-b) Supponendo per la tabella superficie s e spessore e. Calcolare la densità massima della tabella di 
-Così la persona può galleggiare sopra di essa. 
-Le onde marine sono composte da molte molecole di acqua che fanno un movimento circolare in senso
-orario (vedi figura 1). Il diametro del percorso è uguale all'altezza dell'onda. Per i grandi
-Le profondità possono essere approximate in modo che le molecole nella parte inferiore non si muovono. 
+b) Assumendo per la tavola superficie s e spessore e. Calcolare la densità massima della tavola di
+in modo che la persona possa fluttuare sopra di essa. Le onde marine sono costituite da molte molecole d'acqua che compiono un movimento circolare in senso orario (vedi figura 1). Il diametro della traiettoria è uguale all'altezza dell'onda. Per grandi profondità, si può approssimare che le molecole all'estremità inferiore non si muovano.
  
-Figura 1: Movimento delle molecole d'acqua all'interno della onda
+Figura 1: Movimento delle molecole d'acqua all'interno dell'onda
  
-c) Qual è la velocità delle molecole d'acqua all'estremità superiore dell'onda 
-Vedere un surfista entrare nella onda è interessante perché la onda e il surfista devono in qualche modo raggiungere
-la stessa velocità. Questo si ottiene in due modi, bracciando avanti il più forte possibile una
-Una volta raggiunto l'estremità massima dell'onda, scendeva per la stessa come se fosse un piano.
-inclinato (vedi figura 2). 
+c) Qual è la velocità delle molecole d'acqua all'estremità superiore dell'onda?
+Vedere un surfista entrare nell'onda è interessante, poiché l'onda e il surfista devono in qualche modo raggiungere la stessa velocità. Ciò si ottiene in due modi: remando in avanti con tutta la forza possibile una volta raggiunto l'estremo massimo dell'onda, scendendo lungo l'onda come se si trattasse di un piano inclinato (vedi figura 2).
  
-Figura 2: Correre la marea
-d) Calcolare la velocità di uscita del surfista in funzione dell'altezza della onda.
+Figura 2: Correndo l'onda
+d) Calcoli la velocità di uscita del surfista in funzione dell'altezza dell'onda.
 
 
 <!--fig:start-->
@@ -7973,7 +6832,9 @@ d) Calculate the surfer's exit velocity as a function of the wave height.
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
-<span class="atom-split" id="q66" data-atom="q66" data-title="Argentina 2005 Locale — Quesito 66" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Onde e Oscillazioni,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/5,multidisciplina/multi"></span>
+
+
+<span class="atom-split" id="q66" data-atom="q66" data-title="Argentina 2005 Locale — Quesito 66" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Onde e Oscillazioni,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/5,multidisciplina/multi,topic/oscillations-e-waves,topic/biology"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -8070,81 +6931,43 @@ f) Calcule ∆f para f0 = 8 Mhz y v = 4, 25 m/s
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT66 Ecografo (ultrasonico e effetto Doppler)**
+**PT66 Ecografo (ultrasuoni ed effetto Doppler)**
 
-PT66. Città di Buenos Aires. Blu. 
+PT66. Città di Buenos Aires. Azul.
  
-Come funziona un' ecografa ? 
-L'uso di onde ultrasuoniche che interagiscono con i diversi tessuti del corpo umano,
-Il programma di ricerca e di ricerca è stato sviluppato per consentire di ottenere immagini in tempo reale e a grande risoluzione, contribuendo a
-La maggior parte delle ricerche sono state condotte per la diagnosi medica. 
-Il metodo si basa sulla trasmissione di impulsi di ultrasuoni che si diffondono attraverso i tessuti.
-La trasmissione è effettuata con l'elemento stesso che la trasmette, il 
-- Il trasduttore. Queste riflessioni contengono le informazioni che permettono di ricostruire le immagini. 
-La maggior parte degli ecografi ha una profondità di esplorazione massima media di 20 cm. 
-Sapendo che la velocità del suono nei tessuti è di circa 1540 m/s. 
+Come funziona un ecografo? L'utilizzo di onde ultrasonore che interagiscono con i diversi tessuti del corpo umano consente di ottenere immagini degli stessi in tempo reale e con elevata risoluzione, il che contribuisce in larga misura alla diagnosi medica. Il metodo si basa sull'invio di impulsi ultrasonori che, propagandosi attraverso i tessuti molli, generano riflessioni captate dallo stesso elemento che effettua la trasmissione, il trasduttore. Queste riflessioni contengono le informazioni che consentono la ricostruzione delle immagini. La maggior parte degli ecografi presenta una profondità massima media di esplorazione di 20 cm. Sapendo che la velocità del suono nei tessuti è di circa 1540 m/s.
  
-a) Calcolare il tempo impiegato dall'emissione del raggio ultrasonica fino alla ricezione delle
-riflessioni provenienti dalle interfacce più profonde. 
-Il fascio di ultrasuoni deve percorrere il corpo tessuti a velocità diverse da
-diffusione. 
-Supponiamo che la fascia incida su una struttura simile a quella della figura 1. Dove la velocità in primo 
-La velocità della seconda media è di 1000 m/s, d1=d2=10 cm e α=30o. 
+a) Calcoli il tempo impiegato dall'emissione del fascio ultrasonico alla ricezione delle
+Riflessioni provenienti dalle interfacce più profonde. Il fascio di ultrasuoni deve attraversare, all'interno del corpo, tessuti con diverse velocità di propagazione. Supponendo che il fascio incida su una struttura come quella della figura 1, dove la velocità nel primo mezzo è di 1500 m/s, la velocità nel secondo mezzo è di 1000 m/s, d1=d2=10 cm e α=30°.
  
  
-Figura 1: Corso del fascio 
+Figura 1: Percorso del fascio
  
-b) Sviluppa un schema con il percorso del raggio e le sue riflessioni. 
+b) Elabori uno schema con la traiettoria del raggio e le sue riflessioni.
  
-c) Calcolare il tempo di arrivo delle riflessioni 
-Le onde ultrasonore sono anche usate per misurare la velocità di flusso del sangue nelle
-arteriose. Per questo si utilizza la corrispondenza di frequenza delle onde riflette in funzione della
-velocità della superficie riflettente (effetto doppler). 
+c) Calcoli il tempo di arrivo delle riflessioni
+Anche le onde ultrasonore vengono utilizzate per misurare la velocità di flusso del sangue nelle arterie. A tal fine si sfrutta lo spostamento di frequenza delle onde riflesse in funzione della velocità della superficie riflettente (effetto Doppler).
  
  
-Figura 2: Misurazione della velocità delle cellule. Dove T è il trasduttore, R la cellula rossa, d la 
-Distanza tra loro , v velocità della cellula e c velocità di diffusione dell' ultrasuono 
+Figura 2: Misurazione della velocità delle cellule. Dove T è il trasduttore, R è la cellula rossa, d è la distanza tra di essi, v è la velocità della cellula e c è la velocità di propagazione degli ultrasuoni.
  
-d) Calcolare il tempo impiegato dall'emissione del raggio ultrasonica al ricevimento degli ecos 
-provenienti dalle cellule in movimento a tempi t = 0 e t = T (dove T è 1/f0 della frequenza di
-il controllo delle radiazioni. 
+d) Calcoli il tempo impiegato dall'emissione del fascio ultrasonico alla ricezione degli echi
+provenienti dalle cellule in movimento ai tempi t = 0 e t = T (dove T è 1/f0, frequenza del fascio di ultrasuoni).
  
-e) Dimostra che il flusso di frequenza catturato dal ricevente è: 
+e) Dimostri che lo spostamento di frequenza captato dal ricevitore è:
  
 
  
  
-c
-v
-f
-f
-0
-2
-=
-∆
+c v f f 0 2 = ∆
  
  
-Dove?
-∆f: Corso di frequenza 
-f0: frequenza del fascio ultrasuono 
-v: velocità della cellula 
-c: velocità di diffusione dell'ultrasuono 
+Dove ∆f: spostamento di frequenza, f0: frequenza del fascio di ultrasuoni, v: velocità della cellula, c: velocità di propagazione degli ultrasuoni
  
-Nota: Potrebbe essere necessario il seguente approccio per x << 1: 
-x
-x
-x
-2
-1
-1
-1
-+
-≈
-−
-+
+Nota: Potrebbe essere necessaria la seguente approssimazione per x << 1: x x x 2 1 1 1 + ≈ − +
  
  
-f) Calcolare ∆f per f0 = 8 Mhz e v = 4, 25 m/s
+f) Calcoli ∆f per f0 = 8 MHz e v = 4,25 m/s
 
 
 <!--fig:start-->
@@ -8220,6 +7043,9 @@ f) Calculate ∆f for f0 = 8 MHz and v = 4.25 m/s
 ![[cuadernillo_2005_p38_f1.png]]
 ![[cuadernillo_2005_p38_f2.png]]
 <!--fig:end-->
+**Topic:** [[Oscillations & Waves]], [[Biology]]
+**Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 
 
 
@@ -8258,25 +7084,20 @@ cabo de los 10 disparos?
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT67 Rifle lancia proiettile su blocco (ripetito)**
+**PT67 Il fucile spara un proiettile contro il blocco (ripetuto)**
 
-PT67. San Miguel, Tucumán. Blu. 
+PT67. San Miguel, Tucumán. Blu.
  
-Il fucile di un cacciatore tira una pallottola da 0,012 kg. Con una velocità di uscita di 600 m/sec verso la
-- Si', si'. Il fucile pesa 4 kg. 
-La pallottola viene sparata su un blocco di 3,5 kg , inizialmente a riposo all' estremità di un tavolo senza
-un'altitudine di 1 m. 
-Il proiettile rimane nel blocco, e dopo l'impatto il blocco cade a terra. 
+Il fucile di un cacciatore spara un proiettile di 0,012 kg con una velocità di uscita di 600 m/s verso destra. La massa del fucile è di 4 kg. Il proiettile viene sparato contro un blocco di 3,5 kg, inizialmente in quiete all'estremità di un tavolo privo di attrito alto 1 m. Il proiettile rimane nel blocco e, dopo l'impatto, il blocco cade a terra.
  
-a) Qual è la velocità di retrocesso del fucile quando la pallottola esce? 
-b) Se il fucile si ferma per lo spalla del cacciatore a una distanza di 2,5 cm. Qual è la forza?
-media esercitata sulla spalla dal fucile? 
-c) Se la spalla è parzialmente restringuta in ritirata, sarà la forza esercitata sulla spalla 
-la stessa cosa dell'articolo precedente? Spiegate.
-d) Determinare la distanza dalla base della tavola dal blocco. 
-e) Supponiamo che un uomo che pesa 75 kg indossa un paio di pattinetti e faccia 10
-- Le sparo con la stessa pistola, se si muove indietro senza rossare, qual è la sua velocità al
-- Dopo i 10 colpi?
+a) Qual è la velocità di rinculo del fucile quando la pallottola esce?
+b) Se il fucile si ferma a causa della spalla del cacciatore a una distanza di 2,5 cm, qual è la forza?
+Media della forza esercitata sulla spalla dal fucile?
+c) Se durante il rinculo la spalla viene parzialmente compressa, la forza esercitata sulla spalla sarà
+La stessa dell'elemento precedente? Spieghi.
+d) Determinare a che distanza dalla base del tavolo cade il blocco.
+e) Supponendo che l'uomo che pesa 75 kg indossi dei pattini a rotelle e compia 10
+Colpi sparati con lo stesso fucile; se si sposta all'indietro senza attrito, qual è la sua velocità dopo i 10 colpi?
 
 **Topic:** [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -8306,6 +7127,8 @@ Shots fired with the same rifle—if it moves backward with no friction, what is
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]], [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
+
+
 
 <span class="atom-split" id="q68" data-atom="q68" data-title="Argentina 2005 Locale — Quesito 68" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Fluidi,topic/fluid-mechanics,argomento/fluidi,difficolta/3,multidisciplina/mono,object/cylinder,object/block"></span>
 
@@ -8351,34 +7174,25 @@ C
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT68 cilindro di alluminio galleggiante con blocco (ripetito)**
+**PT68 Cilindro in alluminio galleggiante con blocco (ripetuto)**
 
-PT68. San Miguel, Tucumán. Blu. 
+PT68. San Miguel, Tucumán. Azul.
  
-Un cilindro vuoto di alluminio (senza copertura) di 1 mm di spessore, 45 cm di altezza e 20 cm di diametro fluttuante 
-Verticalmente sopra il livello dell'acqua quando si sospende un blocco di ferro di 10 kg dal suo 
-fondo. Poi si colloca il blocco all'interno del cilindro. 
-Datati: 
-Densità di alluminio: 2.600 kg/m3. 
-Densità dell'acqua: 1000 kg/m3. 
-Densità del ferro: 7900 kg/m3 
+Un cilindro cavo di alluminio (senza coperchio), con spessore di 1 mm, altezza di 45 cm e diametro di 20 cm, galleggia in posizione verticale al di sopra del livello dell'acqua quando dal suo fondo si sospende un blocco di ferro di 10 kg. Successivamente, il blocco viene collocato all'interno del cilindro. Dati: densità dell'alluminio: 2.600 kg/m³. Densità dell'acqua: 1.000 kg/m³. Densità del ferro: 7.900 kg/m³.
  
-Si chiede:
+Si richiede:
  
-a) Qual è il peso del cilindro vuoto? 
-b) Che impulso riceve inizialmente il cilindro e il blocco? (non considerare il contenuto di aria in 
-il cilindro) 
-c) Quanto è alto il cilindro dell'acqua? 
-Con il blocco dentro il cilindro:
-d) Che spinta riceve il cilindro? 
+a) Qual è il peso del cilindro vuoto?
+b) Quale spinta ricevono inizialmente il cilindro e il blocco? (non considerare il contenuto d'aria in
+il cilindro)
+c) Quanto sporge il cilindro dall'acqua?
+Con il blocco all'interno del cilindro:
+d) Quale spinta riceve il cilindro?
  
 
  
  
-A
-B
-C
-100m
+A B C 100m
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
@@ -8388,34 +7202,25 @@ C
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following table shows the manufacturer's technical specifications for the manufacturer's products:
+**PT68 Floating aluminum cylinder with block (repeated)**
 
-PT68. San Miguel, Tucumán. Blue, please. 
+PT68. San Miguel, Tucumán. Blue.
  
-An empty aluminium cylinder (without cap) 1mm thick, 45cm high and 20cm in diameter floating 
-Vertically above water level when a 10kg block of iron is suspended from its 
-The bottom. The block is then placed inside the cylinder. 
-The data: 
-The following is the list of the products used in the manufacture of the product: 
-The following conditions shall apply: 
-The following is the list of the main components of the production process:
+An empty aluminum cylinder (without a lid), 1 mm thick, 45 cm high, and 20 cm in diameter, floats vertically above the water level when a 10 kg iron block is suspended from its base. The block is then placed inside the cylinder. Data: density of aluminum: 2,600 kg/m³. density of water: 1,000 kg/m³. density of iron: 7,900 kg/m³.
  
-It asks: 
+Requested:
  
-(a) What is the weight of the empty cylinder? 
-(b) What initial thrust does the cylinder and the block receive? (not considering the air content in 
-the cylinder) 
-(c) How much does the water cylinder stand out? 
-With the block inside the cylinder: 
-(d) What thrust does the cylinder receive? 
+a) What is the weight of the empty cylinder?
+b) What thrust do the cylinder and the block initially receive? (do not consider the air content in
+the cylinder)
+c) How much does the cylinder protrude above the water?
+With the block inside the cylinder:
+d) What thrust does the cylinder receive?
  
 
  
  
-A
-B
-C
-100m
+A B C 100m
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
@@ -8425,7 +7230,7 @@ C
 
 
 
-<span class="atom-split" id="q69" data-atom="q69" data-title="Argentina 2005 Locale — Quesito 69" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,topic/thermodynamics,argomento/termodinamica,difficolta/4,multidisciplina/multi,object/resistor,object/tank-container"></span>
+<span class="atom-split" id="q69" data-atom="q69" data-title="Argentina 2005 Locale — Quesito 69" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,topic/thermodynamics,argomento/termodinamica,difficolta/4,multidisciplina/multi,object/resistor,object/tank-container,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -8457,70 +7262,52 @@ cantidad de energia necesaria? Aclarar todos los supuestos.
 **Topic:** [[Thermodynamics]], [[Circuits]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Resistor (object)|Resistor]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Resistor (object)|Resistor]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT69 Caldazione di cabina (ripetito)**
+**PT69 Riscaldamento della capanna (ripetuto)**
 
-PT69. San Miguel, Tucumán. Blu. 
+PT69. San Miguel, Tucumán. Azul.
  
-Una cabina di 6m x 5m x 2m brucia 10 T di carbone in un impianto di riscaldamento, le quali sono le
-Per quanto riguarda le perdite totali del 15% in combustione, (calore di combustione del carbone è di 6500 kcal/kg). En 
-Al posto del carbone ci sono altre due alternative per il riscaldamento del luogo: 
-(1) 
-Una stufa con due candele di quarzo collegate in parallelo e di 50 ohm c/u. La stessa .
-si collega a una tensione continua di 200 volt e ha un rendimento del 93,75% . 
-(2) 
-Un grande serbatoio di acqua che viene riscaldato dalla radiazione solare in estate, e
-l'energia immagazzinata è utilizzata per il riscaldamento durante l'inverno. L'acqua dovrebbe essere
-In estate si riscaldano a 50°C e in inverno si raffreddano a 25°C. 
+Una capanna di 6 m x 5 m x 2 m brucia 10 t di carbone in un impianto di riscaldamento, con perdite totali del 15% nella combustione (il calore di combustione del carbone è di 6500 kcal/kg). Al posto del carbone, ci sono altre due alternative per riscaldare il locale: (1) Una stufa con due resistenze quarzo collegate in parallelo, ciascuna da 50 ohm. La stufa viene collegata a una tensione continua di 200 volt e ha un rendimento del 93,75%. (2) Un grande serbatoio d'acqua che in estate viene riscaldato mediante la radiazione solare, e l'energia immagazzinata viene utilizzata per il riscaldamento durante l'inverno. Si presume che in estate l'acqua venga riscaldata fino a 50º °C e che in inverno si raffreddi fino a 25º °C.
  
-Si chiede di calcolare: 
-a) Quanti kcal sono necessari per riscaldare la casa utilizzando il carbone? 
-b) Quanta calore deve assorbire l'aria per elevarne la temperatura a 
-10ºC? 
-c) Quale potenza è stata fornita dall'istovato in forma di calore all'ambiente? 
-d) Quali dimensioni deve avere il serbatoio, presunto cubo, per conservare una
-quanta energia è necessaria? Chiarificare tutte le ipotesi.
+Si richiede di calcolare:
+a) Quante kcal servono per riscaldare la casa utilizzando il carbone?
+b) Quanta calore deve assorbire l'aria per aumentare la sua temperatura di
+10ºC?
+c) Quale potenza è stata ceduta dalla stufa sotto forma di calore all'ambiente circostante?
+d) Quali dimensioni deve avere il serbatoio, ipotizzato cubico, per immagazzinare una
+Quantità di energia necessaria? Chiarire tutte le ipotesi.
 
 **Topic:** [[Thermodynamics]], [[Circuits]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Resistor (object)|Resistor]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Resistor (object)|Resistor]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following table shows the results of the calculation of the total energy consumption of the product:
+**PT69 Cabin Heating (repeated)**
 
-PT69. San Miguel, Tucumán. Blue, please. 
+PT69. San Miguel, Tucumán. Blue.
  
-A 6m x 5m x 2m cabin burns 10 T of coal in a heating installation, with the heating system being the
-total losses of 15% in combustion (heat of combustion of coal is 6500 kcal/kg). En 
-Instead of coal there are two other alternatives to heating the place: 
-(1) 
-A stove with two quartz candles connected in parallel and 50 ohm c/u. The same one .
-It 's connected to a continuous voltage of 200 volts and has a performance of 93.75% . 
-(2) 
-A large reservoir of water that is heated by solar radiation in the summer, and 
-the stored energy is used as heating during the winter. The water is supposed to be
-It warms to 50°C in summer and cools to 25°C in winter. 
+A 6 m x 5 m x 2 m cabin burns 10 tonnes of coal in a heating system, with total combustion losses of 15% (the heat of combustion of the coal is 6500 kcal/kg). Instead of coal, there are two other alternatives for heating the premises: (1) A stove with two quartz lamps connected in parallel, each having a resistance of 50 ohms. The stove is connected to a DC voltage of 200 volts and has an efficiency of 93.75%. (2) A large water tank that is heated by solar radiation in summer, and the stored energy is used for heating during winter. It is assumed that the water is heated to 50º°C in summer and cools to 25º°C in winter.
  
-Calculation is requested: 
-(a) How many kcal are needed to heat the house using coal? 
-(b) How much heat should the air absorb to raise its temperature by 
-10ºC? 
-(c) What power was delivered by the stove in the form of heat to the environment? 
-(d) What dimensions must the tank, assuming a cubic, have to store a
-the amount of energy required? Clear all the assumptions.
+It is requested to calculate:
+a) How many kcal are needed to heat the house using coal?
+b) What quantity of heat must the air absorb to raise its temperature by
+10ºC?
+c) What power was delivered by the stove to the environment in the form of heat?
+d) What dimensions must the tank, assuming it is cubic, have in order to store a
+Amount of energy required? Clarify all assumptions.
 
 **Topic:** [[Thermodynamics]], [[Circuits]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Resistor (object)|Resistor]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Resistor (object)|Resistor]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
@@ -8596,56 +7383,36 @@ MJosé = 80 kg
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT70 Attraversando il fiume (vettorie e corrente)**
+**PT70 Attraversando il fiume (vettori e corrente)**
 
-PT70. Città di Buenos Aires. Blu. 
+PT70. Città di Buenos Aires. Azul.
  
 Attraversando il fiume
  
-Il nuotatore José sta allenando per le Olimpiadi di Pechino nel 2008. Per questo ha deciso di andare a
-allenare un fiume. La larghezza del fiume è di 100 metri. 
-a) Quanto tempo ci vuole per attraversare il fiume se la sua velocità è costante e di 5 km/h e vuole
-- In breve tempo? Indicare in un schema il percorso del nuotatore. 
+José il nuotatore si sta allenando per le Olimpiadi di Pechino del 2008. Per questo ha deciso di andare ad allenarsi in un fiume. La larghezza del fiume è di 100 m.
+a) Quanto tempo impiega José a attraversare il fiume se la sua velocità è costante e pari a 5 km/h e vuole
+Farlo nel minor tempo possibile? Indichi in uno schema la traiettoria del nuotatore.
  
-José voleva andare dal punto A al punto B che sono esattamente di fronte, ma non ha tenuto conto del corrente 
-Il fiume che lo ha spostato a destra e è di 4 km/h 
-b) Determina la distanza da A a C in modo tale che partendo da C Jose si raggiunga il 
-punto B nello stesso momento in cui era stato prima. Grafica il percorso. 
+José voleva andare dal punto A al punto B, che sono esattamente uno di fronte all'altro, ma non ha tenuto conto della corrente del fiume, che lo ha spostato verso destra e ha una velocità di 4 km/h.
+b) Determina la distanza tra il punto A e il punto C in modo che, partendo da C, José arrivi al
+punto B nello stesso tempo di prima. Tracci il grafico della traiettoria.
  
-Ma non è tutto così semplice come sembra, dopo mezzo minuto di nuoto da C José riduce il suo 
-velocità di mezzo chilometro all'ora per la stanchezza. 
-c) Quanto tempo ci vuole per arrivare all'altra parte? A che distanza da B arriva? 
+Ma non tutto è così semplice come sembra: dopo mezzo minuto di nuoto, partendo da C, José riduce la propria velocità di mezzo chilometro orario a causa della stanchezza.
+c) Quanto tempo ci vuole ora per arrivare dall'altra parte? A che distanza da B si arriva?
  
-I problemi non finiscono e il posto dove è arrivato José la riva è impassibile e può appena
-Andare a piedi, e per lui la sua unica opzione è tornare al punto B, visto che c'è un'altra cascata alla
-- Si', si'. Per complicare la situazione, in quella zona la velocità del corrente è di 6 km/h. Per fortuna .
-Non fu poco precauto e il suo amico Martin che era vicino gli lanciò due zampe di rana. José torna a B 
-In sei secondi, solo usando le zampe di rana. Supponiamo che eserciti una forza costante con le
-- Sono stati loro. 
-d) Qual è la 
-La forza che ha
-sulle gambe.
-- José? Che cos'è?
-la potenza di 
-il nostro 
-- Nuotatore? 
+I problemi non finiscono e, nel punto in cui è arrivato José, la riva è impraticabile e a malapena percorribile a piedi; per lui l'unica opzione è tornare al punto B, poiché più a destra c'è una cascata. Per complicare ulteriormente le cose, in quella zona la velocità della corrente è di 6 km/h. Per fortuna non è stato poco prudente, e il suo amico Martín, che era nei paraggi, gli ha lanciato due pinne. José torna a B in 6 secondi usando soltanto le pinne. Supponiamo che con le pinne eserciti una forza costante.
+d) Qual è la
+Che forza ha José nelle gambe? Qual è la potenza del nostro nuotatore?
  
-Ora José decide di tornare al punto A. Ma in questo caso non lo farà guardando verso il litorale opposto.
-lo farà formando un angolo. Il flusso del fiume è di 2,5 km/h e José è
-Così bene che non si stancherà in mezzo.
+Ora José decide di tornare al punto A. Ma in questo caso non lo farà guardando verso la riva opposta, bensì formando un angolo. La corrente del fiume in questo momento è di 2,5 km/h e José sta così bene che non si stancherà a metà strada.
 
  
  
-20cm 
-21cm 
-10cm 
-10,5cm
-2cm 
-e) Che angolo deve formare il bordo per arrivare proprio al punto A? Quanto tempo ci vuole per
-- Di fronte a me? 
+20cm 21cm 10cm 10,5cm 2cm
+e) Quale angolo deve formare con la riva per arrivare esattamente nel punto A? Quanto tempo impiega a
+attraversare?
  
-Datati: 
-MJosé = 80 kg
+Dati: MJosé = 80 kg
 
 
 <!--fig:start-->
@@ -8660,56 +7427,36 @@ MJosé = 80 kg
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PT70 Crossing the river (vectors and current)**
+**PT70 Crossing the River (Vectors and Current)**
 
-PT70. City of Buenos Aires. Blue, please. 
+PT70. City of Buenos Aires. Azul.
  
-Crossing the river .
+Crossing the river
  
-Jose the swimmer is training for the Beijing Olympics in 2008. That 's why he decided to go to 
-train a river. The river's width is 100 meters. 
-(a) How long does it take Joseph to cross the river if his speed is constant and 5 km/h and he wants to?
-Do it in the shortest time possible? Indicate on a diagram the trajectory of the swimmer. 
+José the swimmer is training for the 2008 Beijing Olympics. For that purpose, he decided to go and train by a river. The river is 100 m wide.
+a) What is the time it takes José to cross the river if his speed is constant at 5 km/h and he wants to
+Do it in the shortest possible time? Indicate the swimmer's path in a diagram.
  
-Jose wanted to go from point A to point B that they're exactly facing, but he didn't take into account the current.
-The river that drove it to the right and it's 4 km/h 
-(b) Determine the distance from point A to point C such that starting from point C José reaches the
-point B at the same time as before. Graph the trajectory. 
+José wanted to go from point A to point B, which are exactly opposite each other, but he did not take into account the river current, which carried him to the right and was 4 km/h.
+b) Determine the distance from point A to C such that, starting from C, José reaches the
+Point B at the same time as before. Plot the trajectory.
  
-But not everything is as simple as it seems, after half a minute of swimming from C Joseph reduces his 
-speed at half a mile an hour because of fatigue. 
-(c) How long does it take to get to the other side now? How far from B is it? 
+But not everything is as simple as it seems: after half a minute of swimming, starting from C, José reduces his speed by half a kilometre per hour due to fatigue.
+c) How long does it now take to reach the other side? How far from B does it arrive?
  
-The trouble never ends and the place where Joseph came the shore is impassable and can barely pass
-He's walking around, and for him his only option is to get back to point B, as there's another waterfall to the
-Right. To make matters more complicated, in that area the current speed is 6km/h. Thankfully .
-He was not too cautious and his friend Martin who was nearby threw two frog legs at him. Joseph returns to B.
-In six seconds, using only frog's legs. Suppose it exerts a constant force with the
-They're all the same. 
-(d) What is the 
-The strength he has .
-In the legs .
-- What? What is it?
-The power of 
-Our .
-swimmer? 
+The problems don't end: at the place José has reached, the shore is impassable and can barely be traversed on foot; for him, his only option is to return to point B, since there's another waterfall further to the right. To make things even more complicated, in that area the current speed is 6 km/h. Fortunately, he hadn't been too careless, and his friend Martín, who was nearby, threw him two fins. José returns to B in 6 seconds using only the fins. We assume that he applies a constant force with them.
+d) What is the
+What force does José have in his legs? What is the power of our swimmer?
  
-Now Joseph decides to return to point A. But in this case it won 't do it looking at the opposite shore .
-But it will do it by forming an angle. The current of the river at this time is 2.5 km/h and Jose is 
-So well that you won 't get tired in the middle .
+Now José decides to return to point A. But in this case, he won't do so looking toward the opposite bank; instead, he'll do it at an angle. At this moment, the river current is 2.5 km/h, and José is feeling so good that he won't get tired in the middle.
 
  
  
-20cm 
-21cm 
-10cm 
-10,5cm
-2cm 
-(e) What angle should it form with the shore to reach just to point A? How long does it take to 
-cross? 
+20cm 21cm 10cm 10.5cm 2cm
+e) What angle must it form with the shore in order to reach point A exactly? How long does it take to
+Cross?
  
-The data: 
-MJosé = 80 kg
+Data: MJosé = 80 kg
 
 
 <!--fig:start-->
@@ -8805,78 +7552,40 @@ FL
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Gas (object)|Gas]], [[Piston (object)|Piston]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Gas (object)|Gas]], [[Piston (object)|Piston]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT71 Controllo di pressione (calorimetria, gas, tappo)**
+**PT71 Pentola a pressione (calorimetria, gas, tappo)**
 
-PT71. Città di Buenos Aires. Blu. 
+PT71. Città di Buenos Aires. Azul.
  
 La pentola a pressione
  
-Don Joule voleva fare un stufato. Per questo utilizza un vaso di alluminio a pressione in forma cilindrica di
-radius interno 10cm e radius esterno 10,5cm e 20cm di altezza interno e 21cm esterno a temperatura 
-ambiente. In esso si inserisce acqua fino alla metà del contenuto. 
-a) Calcolare la massa di acciaio del pot e la massa di acqua che Joule ha introdotto. 
+Don Joule voleva preparare uno stufato. A tal fine, utilizza una pentola a pressione in alluminio di forma cilindrica, con raggio interno di 10 cm e raggio esterno di 10,5 cm, altezza interna di 20 cm e altezza esterna di 21 cm, a temperatura ambiente. Vi versa acqua fino a riempire la pentola a metà.
+a) Calcoli la massa d'acciaio della pentola e la massa d'acqua che Joule introdusse.
  
-Per riscaldare il cibo si utilizza un forno che fornisce 1000 cal/sec. La temperatura ambiente è di
-20ºC 
-b) Quanto tempo ci vuole per riscaldare il sistema di potenza più acqua fino al punto di ebollizione? 
+Per riscaldare il cibo, usa una fiamma che fornisce 1000 cal/s. La temperatura ambiente è di 20º °C.
+b) Quanto tempo impiega il sistema pentola più acqua a riscaldarsi fino a portare il tutto al punto di ebollizione?
  
-Il forno ha un orizzonte che è coperto da un piccolo cilindro di alluminio di 2 cm e 0,5 cm di radio.
-di alto, come mostra la figura. Questo è chiuso dopo aver evacuato tutto l'aria che c'era dentro.
-Pot. 
-c) Quanto tempo ci vuole per portare il sistema dal punto di ebollizione al momento in cui si
-che il tappo si spenga? Supponiamo che questo accada quando la forza che esercita la pressione del vapore
-è uguale al peso della tappa più la forza della pressione atmosferica esterna. Disprezza la variazione di 
-volume di acqua liquida. 
+La pentola possiede un foro coperto da un piccolo cilindro di alluminio di raggio 2 cm e altezza 0,5 cm, come mostrato nella figura. Questo viene chiuso dopo aver espulso tutto l'aria che si trovava all'interno della pentola.
+c) Quanto tempo occorre per portare il sistema dal punto di ebollizione fino al momento in
+Quando si stacca il tappo? Supponiamo che ciò accada quando la forza esercitata dalla pressione del vapore è uguale al peso del tappo più la forza della pressione atmosferica esterna. Si trascuri la variazione di volume dell'acqua liquida.
  
-Ma non abbiamo preso in considerazione che il vaso si dilatasse quando si riscaldò. La dilatazione lineare dei 
-i solidi risponde alla formula Lf = Lo (1 + λ).
-λ.λ.
-λ.t) dove Lf e Lo sono le lunghezze iniziali e finali, t 
-è la variazione della temperatura e λ è il coefficiente di dilatazione lineare. 
-d) Calcolare il nuovo volume interno della vaso. 
+Tuttavia, facendo così, non abbiamo tenuto conto del fatto che la pentola, quando si riscalda, si dilata. La dilatazione lineare dei solidi segue la formula Lf = Lo (1 + λ. λ.λ. λ.t), dove Lf e Lo sono le lunghezze iniziale e finale, t è la variazione di temperatura e λ è il coefficiente di dilatazione lineare.
+d) Calcoli il nuovo volume interno della pentola. Ora ci vorrà più o meno tempo per staccarsi?
  
-Purtroppo il vaso di vino fallito e il materiale con cui era fatto il tappo possedeva un
-il coefficiente di dilatazione più grande del resto della pentola e il suo peso era di 0,3N. Di conseguenza 
-c'era una forza di ruggine tra questo e il pot è stato lo stesso μ = 0,5 e la pressione di contatto 
-verso i lati era di 1 N/cm2. 
-e) Calcola ora la pressione che deve esistere all'interno di 
-la pentola per poter decollare la copertura. 
-Supponiamo che la forza della pressione agisca sul
-copertura per 0,1 secondi. Considerate la forza atmosferica.
-all'esterno. 
-f) Quale altezza massima può raggiungere il tappeto dopo?
-Di essere licenziata? 
+Purtroppo la pentola del vino era difettosa, e il materiale con cui era fatto il tappo aveva un coefficiente di dilatazione maggiore rispetto al resto della pentola; il suo peso era di 0,3 N. Di conseguenza, tra questo e la pentola esisteva una forza di attrito, con µ = 0,5, e la pressione di contatto laterale era di 1 N/cm².
+e) Calcoli ora la pressione che deve esserci all'interno di
+la pentola per poter staccare il coperchio. Si supponga che la forza della pressione agisca sul tappo per 0,1 s. Si consideri la forza atmosferica esterna. f) Quale altezza massima può raggiungere il coperchietto dopo essere stato scagliato via?
  
-Nota: considera il vapore idrico come un gas ideale 
-Datati: 
-Calcio = 0,22 cal / g oC 
-Acqua = 1 cal / g oC 
-Lagua-vappr = 540 cal / g
-L' alluminio = 23,8 . 10-6 
-1/ºC 
-δacqua = 1 g / cm3 
-δalluminio = 2,7 g / cm3 
-Mragua = 18 g / mol 
-1 J = 0,24 cal 
-R            = 8,31 J/(ºK . Mol) G = 9,82 m/s2 
-Patm normale = 10,13 N/cm2 
+Nota: considerare il vapore acqueo come un gas ideale Dati: Caluminio = 0,22 cal / g ºC Cacqua = 1 cal / g ºC Lacqua-vappr = 540 cal / g λalluminio = 23,8 . 10-6 1/ºC δacqua = 1 g / cm3 δalluminio = 2,7 g / cm3 Mracqua = 18 g / mol 1 J = 0,24 cal R = 8,31 J/(ºK . mol) G = 9,82 m/s2 Patm normale =10,13 N/cm2
 
  
  
-Terra
-Luna
-RT 
-RL 
-D
-- Perfetto.
-FT 
-FL
+Tierra Luna RT RL D Pto.eq. FT FL
 
 
 <!--fig:start-->
@@ -8886,7 +7595,7 @@ FL
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Gas (object)|Gas]], [[Piston (object)|Piston]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Gas (object)|Gas]], [[Piston (object)|Piston]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -8928,8 +7637,10 @@ Earth Moon RT RL D Pto.eq. FT FL
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Gas (object)|Gas]], [[Piston (object)|Piston]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Gas (object)|Gas]], [[Piston (object)|Piston]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
+
+
 
 <span class="atom-split" id="q72" data-atom="q72" data-title="Argentina 2005 Locale — Quesito 72" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Gravitazione e Astrofisica,topic/gravitation,argomento/gravitazione-e-astrofisica,difficolta/4,multidisciplina/mono,object/planet,object/satellite"></span>
 
@@ -8998,57 +7709,38 @@ RadioLUNA  = 1740 km
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT72 Da Terra alla Luna (gravitazione)**
+**PT72 Dalla Terra alla Luna (gravitazione)**
 
-PT72. Città di Buenos Aires. Blu. 
+PT72. Città di Buenos Aires. Azul.
  
 Dalla Terra alla Luna
  
-La luna gira intorno alla Terra completando una rivoluzione in 27,4 giorni. La distanza tra i 
-I centri dei pianeti sono a 384.000 km. Supponiamo che il movimento sia circolare.
-a) Calcolare la velocità angolare Ω e la velocità tangenziale della Luna in orbita. A partire da queste.
-Calcola l'accelerazione e la forza centrifugante della Luna. 
+La Luna gira attorno alla Terra compiendo una rivoluzione in 27,4 giorni. La distanza tra i centri dei pianeti è di 384.000 km. Si supponga che il moto sia circolare.
+a) Calcoli la velocità angolare Ω e la velocità tangenziale della Luna nella sua orbita. A partire da queste
+Calcola l'accelerazione e la forza centrifuga che subisce la Luna.
  
-Chiaramente la Luna sente una forza di attrazione verso la Terra, che la tiene in orbita e
-è esattamente uguale alla forza centrifugante descritta dal suo movimento circolare. Questa forza sta arrivando
-dato dalla Legge di Gravità di Newton: 
-F = G M.m 
-dove G è la costante di gravitazione universale e D la distanza
+Chiaramente la Luna subisce una forza di attrazione verso la Terra, che è quella che la mantiene in orbita ed è esattamente uguale alla forza centrifuga descritta dal suo moto circolare. Questa forza è data dalla legge di gravitazione di Newton: F = G M.m, dove G è la costante di gravitazione universale e D la distanza.
  
-  D2 
-tra i centri dei corpi. M e m sono le masse dei due corpi che
-interagiscono. 
-b) Calcola la costante di gravità universale con le rispettive unità 
+D2 tra i centri dei corpi. M e m sono le masse dei due corpi che interagiscono.
+b) Calcoli la costante di gravitazione universale con le rispettive unità di misura
  
-Se introduciamo un altro corpo tra la Terra e la Luna, subirà due forze attraenti.
-c) Trova il punto di equilibrio dove un corpo di massa m non sentirebbe alcuna forza, cioè 
-non cadrebbe sulla Terra o sulla Luna
+Se introduciamo un altro corpo tra la Terra e la Luna, questo subirà due forze attrattive.
+c) Trovi il punto di equilibrio in cui un corpo di massa m non subirebbe alcuna forza, cioè
+Non cadrebbe né sulla Terra né sulla Luna
  
-La forza gravitazionale terrestre ha un'energia potenziale associata. Questa è:
-V = - G MTm Un corpo m a distanza D dal centro della Terra avrà quella
+La forza gravitazionale terrestre ha un'energia potenziale associata. Questa è: V = - G MTm Un corpo m a una distanza D dal centro della Terra avrà quella
  
-    D 
-energia. Per poter sfuggire all'attrazione terrestre, bisogna dare un corpo di
-Mass m a velocità molto grande. Supponiamo ora che la Luna non sia trovata. 
-(d) Che velocità minima deve essere data a un corpo di massa m per poter sfuggire alla
-attrazione terrestre? Si ritiene che questo accada se l'energia potenziale finale è zero e la velocità
-Anche tu. Utilizzare la conservazione dell'energia. 
+D di energia. Per poter sfuggire all'attrazione terrestre, a un corpo di massa m si deve impartire una velocità molto elevata. Supponga ora che la Luna non esista.
+d) Quale velocità minima si deve impartire a un corpo di massa m affinché possa sfuggire alla
+Attrazione terrestre? Si ritiene che ciò accada se l'energia potenziale finale è nulla e anche la velocità è nulla. Utilizzare la conservazione dell'energia.
  
-Torna alle condizioni normali e rimetti la Luna in posizione.
-e) Qual è la velocità di fuga in questa circostanza? Aiuto: per scappare ora il corpo deve 
-essere in grado di raggiungere il punto di equilibrio calcolato in c) 
-a velocità zero 
+Torni alle condizioni normali e riporti la Luna al suo posto.
+e) Qual è la velocità di fuga in questa circostanza? Aiuto: per fuggire ora, il corpo deve
+Poter raggiungere il punto di equilibrio calcolato in c) con velocità nulla
  
-Datati: 
+Dati:
  
-MTIERRA 
-= 5,98 . 1024 kg          
-MLUNA 
-= 7,34 . 1022 kg 
-RadioTIERRA = 6370 km 
-RadioLUNA = 1740 km
-
-
+Massa Terra = 5,98 · 10^24 kg Massa Luna = 7,34 · 10^22 kg Raggio Terra = 6370 km Raggio Luna = 1740 km
 
 **Topic:** [[Gravitation]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -9058,57 +7750,38 @@ RadioLUNA = 1740 km
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following table shows the results of the calculations:
+**PT72 From the Earth to the Moon (Gravity)**
 
-PT72. City of Buenos Aires. Blue, please. 
+PT72. City of Buenos Aires. Azul.
  
 From the Earth to the Moon
  
-The moon orbits the Earth completing a revolution in 27.4 days. The distance between the 
-The centers of the planets are 384,000 km. Suppose the motion is circular.
-(a) Calculate the angular velocity Ω and the tangential velocity of the Moon in its orbit. From these .
-Calculate the acceleration and centrifugal force the Moon is experiencing. 
+The Moon orbits the Earth, completing one revolution in 27.4 days. The distance between the centers of the planets is 384,000 km. Assume that the motion is circular.
+a) Calculate the angular velocity Ω and the tangential velocity of the Moon in its orbit. Based on these
+Calculate the acceleration and the centrifugal force experienced by the Moon.
  
-Clearly the moon feels a force of attraction towards the earth, which is what keeps it in orbit and
-is exactly equal to the centrifugal force described by its circular motion. This force is coming .
-given by Newton's Law of Gravitation: 
-F = G M.m 
-where G is the universal gravitational constant and D is the distance 
+Clearly, the Moon experiences an attractive force toward the Earth; this is the force that keeps it in orbit and is exactly equal to the centrifugal force arising from its circular motion. This force is given by Newton's Law of Universal Gravitation: F = G M.m, where G is the universal gravitational constant and D is the distance.
  
-  D2 
-between the centers of the bodies. M and m are the masses of the two bodies that 
-They interact. 
-(b) Calculate the universal gravitational constant with its respective units 
+D2 between the centers of the bodies. M and m are the masses of the two interacting bodies.
+b) Calculate the universal gravitational constant with its respective units
  
-If we put another body between the Earth and the Moon, it will suffer two attractive forces.
-(c) Find the equilibrium point where a mass body m would feel no force, i.e.
-It would not fall to the earth or the moon.
+If we introduce another body between the Earth and the Moon, this body will be subject to two attractive forces.
+c) Find the equilibrium point where a body of mass m would feel no force, that is,
+It would not fall to Earth or to the Moon
  
-The Earth's gravitational force has a potential energy associated with it. This is:
-V = - G MTm A body m at a distance D from the Earth's center will have that 
+Earth's gravitational force has an associated potential energy. This is: V = - G MTm A body m at a distance D from the center of the Earth will have that
  
-    D 
-energy. To escape the Earth's attraction, you must give it a body of
-Mass m a very high speed. Now suppose the moon is not found. 
-(d) What is the minimum speed to be given to a body of m mass so that it can escape from the
-Earth attraction? This is considered to occur if the final potential energy is zero and the velocity is zero.
-I'm going to be there, too. Use the energy conservation. 
+D energy. To escape Earth's gravitational pull, a body of mass m must be given a very high velocity. Now suppose the Moon is not present.
+d) What minimum speed must be imparted to a body of mass m so that it can escape from the
+Terrestrial attraction? This is considered to occur if the final potential energy is zero and the velocity is also zero. Use conservation of energy.
  
-Return to normal conditions and put the moon back in place .
-(e) What is the escape velocity in this circumstance? Help: to escape now the body must 
-be able to reach the equilibrium point calculated in (c) 
-With zero speed 
+Return to normal conditions and put the Moon back in its place.
+e) What is the escape velocity in this circumstance? Help: to escape now, the body must
+To be able to reach the equilibrium point calculated in c) with zero velocity
  
-The data: 
+Data:
  
-I 'm not .
-= 5,98 . 1024 kg          
-MLUNA 
-= 7,34 . 1022 kg 
-The number of people who have been killed in the accident is not known.
-RadioLUNA = 1740 km
-
-
+Earth mass = 5.98 × 10^24 kg, Moon mass = 7.34 × 10^22 kg, Earth radius = 6370 km, Moon radius = 1740 km
 
 **Topic:** [[Gravitation]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -9118,7 +7791,7 @@ RadioLUNA = 1740 km
 
 
 
-<span class="atom-split" id="q73" data-atom="q73" data-title="Argentina 2005 Locale — Quesito 73" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Fisica Moderna,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/atom,object/electron,object/point-charge"></span>
+<span class="atom-split" id="q73" data-atom="q73" data-title="Argentina 2005 Locale — Quesito 73" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Fisica Moderna,topic/modern-quantum-physics,argomento/fisica-moderna,difficolta/5,multidisciplina/multi,object/atom,object/electron,object/point-charge,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -9261,43 +7934,34 @@ G = 6,67 .10-11 N . m2 / kg2
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT73 Fisica quantistica (Bohr e atomo di idrogeno)**
+**PT73 Fisica quantistica (Bohr e l'atomo di idrogeno)**
 
-PT73. Città di Buenos Aires. Verde. 
+PT73. Città di Buenos Aires. Verde.
  
-Un po ' di fisica quantistica .
+Un po' di fisica quantistica
  
-Un corpo puntuale di massa m1 e carico Q1 = -10ηC si trova fisso nello spazio. Attorno a lui,
-un altro corpo punteggiato di massa m2 = 5 kg e di carico Q2 = 5 ηC in orbita descrivendo un movimento 
-circolare uniformemente. 
+Un corpo puntiforme di massa m1 e carica Q1 = -10 ηC è fisso nello spazio. Attorno ad esso, un altro corpo puntiforme di massa m2 = 5 kg e carica Q2 = 5 ηC orbita descrivendo un moto circolare uniforme.
  
-a. Se la sua energia cinetica è Ec = 0,2 J, trovi: 
+a. Se l'energia cinetica è Ec = 0,2 J, determinare:
  
- 
-il raggio di orbita 
- 
-la frequenza di movimento 
- 
-il momento angolare della particella 2 
+ 
+il raggio dell'orbita
+ 
+la frequenza del movimento
+ 
+il momento angolare della particella 2
  
 
  
  
-b. Supponiamo ora che il momento angolare della particella 2 sia il doppio di quello calcolato in a. - Halle .
-Il nuovo raggio di orbita. 
+b. Supponga ora che il momento angolare della particella 2 sia il doppio di quello calcolato in a. Determini
+il nuovo raggio dell'orbita.
  
-L'atomo di idrogeno è l'atomo più semplice. Consiste in una particella carica positivamente
-chiamato protone di carica Q = + e e un altro carico negativo chiamato elettrone di carica Q = - e. La 
-Il secondo, di massa molto inferiore al primo, orbita intorno a questo. Le dimensioni di entrambi 
-Le particelle possono essere sprecate rispetto al raggio di orbita che descrive l'elettrone, cioè se
-che possono essere considerate particelle puntate. 
-Nel 1912, Niels Bohr postula che queste orbite erano circolari e che il momento angolare dell'elettrone
-L'atomo di idrogeno era quantizzato, cioè non poteva prendere alcun valore, ma un
-serie di valori discreti: 
+L'atomo di idrogeno è l'atomo più semplice. È costituito da una particella carica positivamente chiamata protone, con carica Q = + e, e da un'altra particella carica negativamente chiamata elettrone, con carica Q = - e. Questa seconda particella, di massa molto inferiore a quella della prima, le orbita attorno. Le dimensioni di entrambe le particelle possono essere trascurate rispetto al raggio dell'orbita descritta dall'elettrone; in altre parole, si possono considerare particelle puntiformi. Nel 1912, Niels Bohr postulò che queste orbite fossero circolari e che il momento angolare dell'elettrone nell'atomo di idrogeno fosse quantizzato, vale a dire che non potesse assumere qualsiasi valore, bensì una serie di valori discreti:
  
  
  
-L = n· h / 2 π 
+L = n· h / 2 π
  
  
  
@@ -9307,87 +7971,70 @@ L = n· h / 2 π
  
  
  
-(1) 
+(1)
  
-dove L è il modulo del momento angolare dell'elettrone, h è una costante universale chiamata 
-costante di Planck (dopo lo scienziato tedesco) e n è un intero positivo: 
- 
- 
- 
-N = 1, 2, 3, 4, ecc.
- 
-Il numero n è chiamato numero quantistico. Quando n = 1, si dice che l'atomo di idrogeno si
-si trova nello stato fondamentale, quando n = 2, si dice che si trova nel suo primo stato 
-eccitato, n = 3 al secondo, e così via. 
- 
-Usando concetti di meccanica elementare e il suo postulato di quantizzazione del momento angolare del 
-L'elettrone (1), Bohr dedusse un'importante espressione per il raggio di orbita dell'atomo di idrogeno 
-(assumendo orbite circolari). 
- 
-c. Ottieni questa espressione in funzione di n, h, m, e e ε0 
- 
-d. Qual è la percentuale della velocità della luce che rappresenta la velocità dell'elettrone dell'atomo di idrogeno in
-il terzo stato eccitato? 
-e. Trova il raggio orbitale allo stato di base. 
-Supponiamo ora che la Terra girando in cerchi intorno al Sole per azione gravitazionale forma un
-sistema quantistico simile a quello dell'atomo di idrogeno. 
- 
-f. Trovare il numero quantistico n approssimativo - il risultato non sarà intero - di questo sistema usando 
-la quantizzazione del momento angolare di Bohr . (1) 
- 
-Appendice: In un movimento circolare uniforme, si definisce il modulo del momento angolare (o quantità 
-La massa di un'azionista di un'azionista di un'azionista di un'azionista di un'azionista di un'azionista di un'azionista di un'azionista di un'azionista di un'azionista di un'azionista di un'azionista di un'azionista di un'azionista di una azionista di una azionista di un'azionista di un'azionista di un'azionista di una azionista di una azionista di una azionista di una azionista di una azionista di una azionista di una azionista di una azionista di una azionista di una azionista di una azionista di una azionista di una azionista di una azionista di una azionista di una azionista di una azionista di una azionista di una azionista di una azionista di una azionista di una azionista di una azionista di una azionista di una azionista di una azionista di una azionista di una azionista di una azionista di una azionista di una azionista di una azionista di una azionista di una azionista di una azionista di una di una azionista di una di una di una di una di una dizionista di una di una di una di una dizionista di una di una di una di una di unita di una di unita di unita di unita di unita di unita di unita di una di unita di una di unita di unita di unita di unita di di unita di di unita di di unita di di unita di unita di di.
-particella che gira, per il raggio di rotazione per la sua velocità tangenziale. 
- 
-L =  r·m· v   (2) 
- 
-Questa magnitudine è analogo al momento lineare (o quantità di movimento di traslazione o semplicemente 
-La quantità di movimento) ma per movimenti circolari. 
- 
-Datati: 
- 
-Permittività del vuoto 
- 
-ε0 = 8,85 .10-12 C2 / N1m2 
-Carga dell'elettrone 
+dove L è il modulo del momento angolare dell'elettrone, h è una costante universale chiamata costante di Planck (in onore dello scienziato tedesco) e n è un numero intero positivo:
  
  
  
-e = 1,6 .10-19 C 
-Massa dell'elettrone 
+n = 1, 2, 3, 4, ecc…
+ 
+Il numero n è chiamato numero quantico. Quando n = 1, si dice che l'atomo di idrogeno si trova nel suo stato fondamentale; quando n = 2, si dice che si trova nel suo primo stato eccitato; con n = 3, nel suo secondo stato eccitato, e così via.
+ 
+Utilizzando i concetti della meccanica elementare e il suo postulato sulla quantizzazione del momento angolare dell'elettrone (1), Bohr ricavò un'importante espressione per il raggio dell'orbita dell'atomo di idrogeno (assumendo orbite circolari).
+ 
+c. Ottenga questa espressione in funzione di n, h, m, e ε0
+ 
+d. Quale frazione della velocità della luce è la velocità dell'elettrone dell'atomo di idrogeno in
+il terzo stato eccitato?
+e. Calcola il raggio dell'orbita nello stato fondamentale.
+Supponiamo ora che la Terra, ruotando in cerchio attorno al Sole per effetto della forza gravitazionale, formi un sistema quantistico simile a quello dell'atomo di idrogeno.
+ 
+f. Determinare il numero quantico n approssimato - il risultato non sarà un numero intero - di questo sistema utilizzando la quantizzazione del momento angolare di Bohr. (1)
+ 
+Appendice: In un moto circolare uniforme, il modulo del momento angolare (o quantità di moto angolare o quantità di moto di rotazione) si definisce come il prodotto della massa della particella che ruota per il raggio di rotazione per la sua velocità tangenziale.
+ 
+L = r·m· v (2)
+ 
+Questa grandezza è analoga alla quantità di moto lineare (o quantità di moto traslatorio, o semplicemente quantità di moto), ma per i moti circolari.
+ 
+Dati:
+ 
+Permittività del vuoto
+ 
+ε0 = 8,85 .10-12 C2 / N1m2 Carica dell'elettrone
  
  
  
-me = 9,09 .10-31 kg 
-Massa della Terra 
+e = 1,6 .10-19 C Massa dell'elettrone
  
  
  
-Mt = 5,97 . 1024 kg 
-Massa del Sole 
+me = 9,09·10⁻³¹ kg Massa della Terra
  
  
  
-Ms= 1,989 . 1030 kg 
+Mt = 5,97 . 1024 kg Massa del Sole
+ 
+ 
+ 
+Ms= 1,989 . 1030 kg
 
  
  
-Radio medio dell'orbita terrestre 
+Raggio medio dell'orbita terrestre
  
-Rt = 149.675.000 km 
-Costante di Planck 
- 
- 
- 
-h = 6,63 .10-34 J.s 
-La velocità della luce 
+Rt = 149.675.000 km Costante di Planck
  
  
  
-c = 3 . 108 m/s 
-Costante di gravità universale 
+h = 6,63 .10-34 J·s Velocità della luce
  
-G = 6,67 .10-11 N . m2 / kg2
+ 
+ 
+c = 3 . 108 m/s Costante di gravitazione universale
+ 
+G = 6,67·10⁻¹¹ N·m²/kg²
 
 **Topic:** [[Modern-Quantum Physics]], [[Electrostatics]]
 **Metodi:** [[Bohr Model & Quantization (metodo)|Bohr Model & Quantization]], [[Coulomb's Law (metodo)|Coulomb's Law]]
@@ -9397,43 +8044,34 @@ G = 6,67 .10-11 N . m2 / kg2
 
 <div class="qlang-split" data-lang="en"></div>
 
-Quantum physics (Bohr and hydrogen atom)
+**PT73 Quantum Physics (Bohr and the Hydrogen Atom)**
 
-PT73. City of Buenos Aires. Green, please. 
+PT73. City of Buenos Aires. Green.
  
-A little bit of quantum physics .
+A Little Quantum Physics
  
-A point body of mass m1 and charge Q1 = -10ηC is fixed in space. Around him,
-other point body of mass m2 = 5 kg and load Q2 = 5 ηC orbit describing a movement 
-uniformly circulated. 
+A point-like body with mass m1 and charge Q1 = -10 ηC is fixed in space. Around it, another point-like body with mass m2 = 5 kg and charge Q2 = 5 ηC orbits in uniform circular motion.
  
-a. If its kinetic energy is Ec = 0,2 J, find: 
+a. If its kinetic energy is Ec = 0.2 J, find:
  
- 
-the radius of the orbit 
- 
-the frequency of movement 
- 
-the angular moment of the particle 2 
+ 
+the radius of the orbit
+ 
+the frequency of the motion
+ 
+The angular momentum of particle 2
  
 
  
  
-b. Now suppose the angular momentum of particle 2 is twice that calculated in a. - What ?
-The new radius of the orbit. 
+b. Now suppose that the angular momentum of particle 2 is twice that calculated in a. Find
+The new radius of the orbit.
  
-The hydrogen atom is the simplest atom. It consists of a positively charged particle .
-called a charged proton Q = + e and another negatively charged proton called a charged electron Q = - e. La 
-Second, much smaller than the first, orbits around this one. The dimensions of both 
-The particles can be scorned in front of the radius of the orbit describing the electron, that is, they are
-They can be considered as point particles. 
-In 1912, Niels Bohr postulated that these orbits were circular and that the angular momentum of the electron
-The hydrogen atom was quantized, that is, it could not take any value but one.
-the discrete set of values: 
+The hydrogen atom is the simplest atom. It consists of a positively charged particle called a proton with charge Q = +e and another negatively charged particle called an electron with charge Q = -e. The second, whose mass is much smaller than that of the first, orbits around the first. The dimensions of both particles can be neglected compared with the radius of the orbit described by the electron; that is, they can be regarded as point particles. In 1912, Niels Bohr postulated that these orbits were circular and that the angular momentum of the electron in the hydrogen atom was quantized—that is, it could not take any value but rather a series of discrete values:
  
  
  
-L = n· h / 2 π 
+L = n· h / 2 π
  
  
  
@@ -9443,87 +8081,70 @@ L = n· h / 2 π
  
  
  
-(1) 
+(1)
  
-where L is the modulus of electron angular momentum, h is a universal constant called 
-Planck's constant (in honour of the German scientist) and n is a positive integer: 
- 
- 
- 
-The following is the list of the following:
- 
-The number n is called the quantum number. When n = 1, we say that the hydrogen atom is
-is in its fundamental state, when n = 2, it is said to be in its first state.
-excited, n = 3 in its second, and so on. 
- 
-Using concepts of elementary mechanics and its postulate of the quantization of angular momentum of the
-electron (1), Bohr deduced an important expression for the radius of the orbit of the hydrogen atom 
-(assuming circular orbits). 
- 
-c. Get this expression as a function of n, h, m, e and ε0 
- 
-d. What's the fraction of the speed of light is the electron speed of the hydrogen atom in 
-The third excited state? 
-e. Find the radius of the orbit in the fundamental state. 
-Now suppose that the Earth rotating in circles around the Sun by gravitational action forms a
-A quantum system, similar to that of the hydrogen atom. 
- 
-f. Find the approximate quantum number n - the result will not be integer - of this system using 
-The Bohr angular momentum quantization . (1) 
- 
-Appendix: In a uniform circular motion, the angular momentum module (or quantity ) is defined.
-The resulting mass of the sample is the mass of the sample.
-The particles rotate, by their radius of rotation by their tangential velocity. 
- 
-L =  r·m· v   (2) 
- 
-This magnitude is analogous to linear momentum (or translational motion quantity or simply 
-The number of movements is not limited to the number of movements. 
- 
-The data: 
- 
-Permittedness of the vacuum 
- 
-ε0 = 8,85 .10-12 C2 / N1m2 
-Electron charge 
+where L is the magnitude of the electron's angular momentum, h is a universal constant called Planck's constant (in honor of the German scientist), and n is a positive integer:
  
  
  
-e = 1,6 .10-19 C 
-Electron mass 
+n = 1, 2, 3, 4, etc…
+ 
+The number n is called the quantum number. When n = 1, the hydrogen atom is said to be in its ground state; when n = 2, it is said to be in its first excited state; when n = 3, in its second excited state, and so on.
+ 
+Using concepts from elementary mechanics and his postulate concerning the quantization of the electron's angular momentum (1), Bohr derived an important expression for the radius of the hydrogen atom's orbit (assuming circular orbits).
+ 
+c. Obtain this expression in terms of n, h, m, e, and ε0
+ 
+d. What fraction of the speed of light is the speed of the electron in the hydrogen atom at
+the third excited state?
+e. Find the radius of the orbit in the ground state.
+Now suppose that the Earth, orbiting in circles around the Sun under the influence of gravity, forms a quantum system similar to that of the hydrogen atom.
+ 
+f. Find the approximate quantum number n—the result will not be an integer—for this system using Bohr's quantization of angular momentum. (1)
+ 
+Appendix: In uniform circular motion, the magnitude of angular momentum (or angular momentum or rotational momentum) is defined as the product of the mass of the rotating particle, the radius of rotation, and its tangential velocity.
+ 
+L = r·m· v (2)
+ 
+This quantity is analogous to linear momentum (or translational momentum, or simply momentum) but for circular motions.
+ 
+Data:
+ 
+Permittivity of free space
+ 
+ε0 = 8.85 × 10⁻¹² C²/N·m² Charge of the electron
  
  
  
-me = 9,09 .10-31 kg 
-Mass of the Earth 
+e = 1.6 × 10⁻¹⁹ C Electron mass
  
  
  
-Mt = 5,97 . 1024 kg 
-Mass of the Sun 
+me = 9.09 × 10⁻³¹ kg Mass of the Earth
  
  
  
-Ms= 1,989 . 1030 kg 
+Mt = 5.97 × 10^24 kg Mass of the Sun
+ 
+ 
+ 
+Ms = 1.989 × 10^30 kg
 
  
  
-The average radius of Earth orbit 
+Mean radius of the Earth's orbit
  
-Rt = 149.675.000 km 
-Planck constant 
- 
- 
- 
-h = 6,63 .10-34 J.s 
-Speed of light 
+Rt = 149.675.000 km Planck constant
  
  
  
-c = 3 . 108 m/s 
-Universal gravity constant .
+h = 6.63 × 10⁻³⁴ J·s Speed of light
  
-G = 6,67 .10-11 N . m2 / kg2
+ 
+ 
+c = 3 × 10^8 m/s Universal Gravitational Constant
+ 
+G = 6.67 × 10⁻¹¹ N·m²/kg²
 
 **Topic:** [[Modern-Quantum Physics]], [[Electrostatics]]
 **Metodi:** [[Bohr Model & Quantization (metodo)|Bohr Model & Quantization]], [[Coulomb's Law (metodo)|Coulomb's Law]]
@@ -9582,104 +8203,70 @@ calor específico del agua cagua= 4190 J/kg.K calor de fusión del agua: Lf= 3,3
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Gas (object)|Gas]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT74 Giornata all'aperto (gas, conduzione, energia)**
+**PT74 Diametro all'aperto (gas, conduzione, energia)**
 
-PT74. Città di Buenos Aires. Verde. 
+PT74. Città di Buenos Aires. Verde.
  
-Un giorno all'aria aperta
+Una giornata all'aria aperta
  
-Gli studenti che si preparano per le Olimpiadi di Fisica, fanno un passo indietro nel loro compito.
-intellettuali e decidono di viaggiare alla fattoria del padre di uno di loro che ha una griglia a gas ma che
-Non ha il servizio di Metrogas, quindi comprano un carro cilindrico di 1,00m di
-altezza con diametro interno di 0,120 m contenente gas propano (M=44,1 g/mol) e da utilizzare per la
-- Grigliata. Inizialmente, il serbatoio si trova pieno fino a quando la pressione manometrica è di 1,30.106
-Pa e la temperatura è di 22°C. La temperatura del gas è costante finché il serbatoio si agita.
-La pressione di manometria è pari a 2,50,105 Pa. 
+Gli studenti che si stanno preparando per l'Olimpiade di Fisica interrompono il loro lavoro intellettuale e decidono di recarsi nella villetta del padre di uno di loro, che dispone di una griglia a gas ma non è servita da Metrogas; perciò acquistano una bombola di forma cilindrica, alta 1,00 m e con diametro interno di 0,120 m, contenente gas propano (M=44,1 g/mol), che sarà utilizzata per la grigliata. Inizialmente la bombola è piena finché la pressione manometrica è di 1,30·10^6 Pa e la temperatura è di 22,0º °C. La temperatura del gas rimane costante mentre la bombola si svuota parzialmente, fino a quando la pressione manometrica è di 2,50·10^5 Pa.
  
-a. Calcola la massa di propano consumata. 
+a. Calcoli la massa di propano consumata.
  
-Per portare bevande fresche, si utilizza una geladerita portatile che consiste in una scatola di schiuma di 
-poliuretano con una superficie totale (inclusi il coperchio) di 0,80 m2 e uno spessore di parete di 2,0 cm. En el 
-Quando scendono gli elementi del furgone che li ha portati a destinazione, la temperatura esterna è
-La geladerita è costituita da gaseosi, ghiaccio e acqua. 
+Per trasportare bevande fresche, utilizzano una "piccola frigobox" portatile costituita da una cassa in schiuma di poliuretano con una superficie totale (incluso il coperchio) di 0,80 m² e uno spessore della parete di 2,0 cm. Nel momento in cui vengono scaricati dal furgone che li ha portati a destinazione, la temperatura esterna è di 22º °C e all'interno della "piccola frigobox" si trovano le bibite gassate, il ghiaccio e l'acqua.
  
-b. Quanta calore, per unità di tempo, scorre all'interno della gelateria. 
-c. Quanto ghiaccio si scioglie all'ora? 
+b. Quale quantità di calore, per unità di tempo, fluisce all'interno della "piccola gelateria"?
+c. Quanto ghiaccio si scioglie all'ora?
  
-Dopo pranzo, in misura considerevole, i ragazzi stimano di aver ingerito circa
-6.9106 J e consumato nell'attività 7.105 J, allora il padrone di casa propone loro di "abbassare il cibo". 
-Per questo, li porta su un grande slitino di 25 metri di altezza al quale devono salire su una scala e
-Scendere su un tappeto. Supponiamo che il peso medio dei giovani fosse di 75 kg, e che
-"nulla" il corpo consuma 5.105 J all'ora. Sapendo che ci vogliono 4 minuti per salire, scendere e...
-Torna nello stesso posto,
+Dopo pranzo, in misura considerevole, i ragazzi ritengono di aver ingerito circa 6,9106 J e di aver consumato 7,105 J durante l'attività; allora il padrone di casa propone loro di "far scendere il cibo". A tal fine, li porta a uno scivolo grande alto 25 m, sul quale devono salire per mezzo di una scala e scendere sopra un tappeto. Supponendo che la massa media dei giovani fosse di 75 kg e che, "non facendo nulla", l'organismo consumi 5.105 J all'ora. Sapendo che impiegano 4 minuti per salire, scendere e tornare nello stesso punto,
  
-d. Quante volte dovrei salire sulla piattaforma di lancio per spendere tutta l'energia?
-- Il surplus ottenuto a pranzo? 
-e. Quanto tempo ci metterebbe? 
+d. Quante volte dovrei salire sulla "piattaforma di lancio" per consumare tutta l'energia?
+Eccesso ottenuto a pranzo?
+e. Quanto tempo richiederebbe?
  
-Datati: 
-R=8,31447 J/mol.K; patm=101300 Pa; g=9,8 m/s2 
-Il coefficiente di conduzione termico per il poliuretano: k=0,010 W/m.K 
-Calore specifico dell'acqua d'acqua= 4190 J/kg.K calore di fusione dell'acqua: Lf= 3,34.105 J/Kg
+Dati: R=8,31447 J/mol·K; patm=101300 Pa; g=9,8 m/s2; coefficiente di conducibilità termica del poliuretano: k=0,010 W/m·K; calore specifico dell'acqua cagua=4190 J/kg·K; calore di fusione dell'acqua: Lf=3,34·10^5 J/kg
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Gas (object)|Gas]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following table shows the results of the evaluation:
+**PT74 Outdoor diameter (gas, conduction, energy)**
 
-PT74. City of Buenos Aires. Green, please. 
+PT74. City of Buenos Aires. Green.
  
-A day out .
+A Day Outdoors
  
-Students preparing for the Olympics in Physics, make a break in their homework.
-And they decide to travel to the father's farm of one of them who has a gas grill but who
-They don't have Metrogas service so they buy a cylinder-shaped tank of 1.00m from 
-height with an internal diameter of 0,120m containing propane gas (M=44,1g/mol) and to be used in the 
-Grilled. Initially, the tank is filled until the manometer pressure is 1.30.106.
-Pa and the temperature is 22.0 degrees. The gas temperature remains constant as long as the tank is running.
-partially empty until the manometric pressure is 2,50,105 Pa. 
+Students who are preparing for the Physics Olympiad take a break from their intellectual work and decide to travel to the country house of one of them's father, which has a gas grill but does not have Metrogas service; so they buy a cylindrical tank 1.00 m high with an internal diameter of 0.120 m, containing propane gas (M=44.1 g/mol), and this tank will be used for the barbecue. Initially, the tank is full, with a gauge pressure of 1.30×10^6 Pa and a temperature of 22,0º°C. The gas temperature is kept constant while the tank is partially emptied until the gauge pressure is 2.50×10^5 Pa.
  
-a. Calculate the mass of propane consumed. 
+a. Calculate the mass of propane consumed.
  
-To carry fresh drinks, they use a portable "cheladerite" consisting of a foam box of
-polyurethane with a total area (including cover) of 0,80 m2 and a wall thickness of 2,0 cm. En el 
-As the elements of the truck that drove them down their way, the outside temperature is
-The temperature of the ice sheet is 22°C and within the "gladerite" are the gases, ice and water. 
+To transport cold drinks, they use a portable "small cooler" consisting of a polyurethane foam box with a total area (including the lid) of 0.80 m² and a wall thickness of 2.0 cm. At the moment they unload the items from the van that took them to their destination, the outside temperature is 22º°C, and inside the "small cooler" there are soft drinks, ice, and water.
  
-b. How much heat, per unit of time, flows into the inside of the "glacier". 
-c. How much ice melts per hour? 
+b. What amount of heat, per unit time, flows into the "little ice cream"?
+c. How much ice melts per hour?
  
-After lunch, the boys estimate that they have ingested around 
-6,9106 J and consumed in the activity 7,105 J, then the landlord proposes to you "lower the food". 
-To do this, he takes them to a large 25m high slide to which they must climb a ladder and
-I'm going down on a rug. Assuming that the average weight of the young people was 75 kg, and that 
-"doing nothing" the organism consumes 5,105 J per hour. Knowing it takes four minutes to get up, down and...
-Go back to the same place,
+After lunch, to a considerable extent, the boys estimate that they have ingested about 6.9106 J and expended 7.105 J in the activity; the host then suggests that they "work off the food." To that end, he takes them to a large slide 25 m high, up which they must climb using a ladder and down which they must slide on a mat. Assuming that the average mass of the young people is 75 kg and that, "doing nothing," the body consumes 5.105 J per hour. Knowing that it takes 4 minutes to climb, slide down, and return to the same spot,
  
-d. How many times should I go up to the launch pad to spend all my energy?
-Surplus from lunch? 
-e. How long would it take? 
+d. How many times should I go up to the "launch platform" to use up all the energy?
+Surplus obtained at lunch?
+e. How much time would it take?
  
-The data: 
-The following table shows the results of the calculations:
-The heat conductivity coefficient for polyurethane: k=0,010 W/m.K 
-The water is not used for the production of water.
+Data: R=8.31447 J/mol·K; patm=101300 Pa; g=9.8 m/s²; thermal conductivity coefficient for polyurethane: k=0.010 W/m·K; specific heat of water cagua=4190 J/kg·K; heat of fusion of water: Lf=3.34×10⁵ J/kg
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Gas (object)|Gas]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
@@ -9718,20 +8305,15 @@ que la masa de ambos autos.
 
 **PT75 Consumo di nafta e sistemi di riferimento**
 
-PT75. Città di Buenos Aires. Verde. 
+PT75. Città di Buenos Aires. Verde.
  
-Consumo di Nafta 
+Consumo di nafta
  
-Due auto viaggiano a velocità v su una rotta. A un certo punto uno di loro accelera fino a un'altra.
-velocità di 2v. In un sistema di riferimento inizialmente fissato alla Terra il cambiamento di energia
-La cinetica dell'auto è di ∆Ec=1/2m (2v)2-1/2m v2=3/2m v2, tuttavia da un sistema inizialmente 
-Se si fissano entrambe le auto, il cambiamento dell'energia cinetica della macchina si ottiene ∆Ec=1/2m v2- 0 =1/2m v2. 
-È chiaro che il consumo di nafta non può dipendere dal sistema di riferimento utilizzato. Come può?
+Due automobili percorrono un percorso a velocità v. In un dato istante, una delle due accelera fino a raggiungere una velocità di 2v. In un sistema di riferimento inizialmente solidale con la Terra, la variazione dell'energia cinetica dell'automobile è ∆Ec=1/2m (2v)²-1/2m v²=3/2m v²; tuttavia, da un sistema inizialmente solidale con entrambe le automobili, la variazione dell'energia cinetica dell'automobile risulta ∆Ec=1/2m v²- 0 =1/2m v². Chiaramente, il consumo di benzina non può dipendere dal sistema di riferimento utilizzato. Come può
 
  
  
-spiegare questa differenza? Considerate le tracce rettilinee e che la massa della Terra è molto più grande.
-che la massa di entrambe le auto.
+Spiegare questa differenza? Si considerino traiettorie rettilinee e si supponga che la massa della Terra sia molto maggiore della massa di entrambe le auto.
 
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -9741,18 +8323,23 @@ che la massa di entrambe le auto.
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PT75 Fuel consumption and reference frames**
+**PT75 Gasoline Consumption and Reference Systems**
 
 PT75. City of Buenos Aires. Green.
+ 
+Petrol Consumption
+ 
+Two cars travel at speed v along a route. At a given moment, one of the two accelerates to a speed of 2v. In a reference frame initially fixed to the Earth, the change in the car's kinetic energy is ∆Ec = 1/2m (2v)² - 1/2m v² = 3/2m v²; however, from a reference frame initially fixed to both cars, the change in the car's kinetic energy is ∆Ec = 1/2m v² - 0 = 1/2m v². Clearly, fuel consumption cannot depend on the reference frame used. How can
 
-Fuel Consumption
+ 
+ 
+Explain this difference? Consider rectilinear trajectories and assume that the mass of the Earth is much greater than the mass of both cars.
 
-Two cars travel at speed v along a road. At a given moment one of the two accelerates to a speed of 2v. In a reference frame initially fixed to the Earth, the change in the car's kinetic energy is ∆Ec=1/2m (2v)2-1/2m v2=3/2m v2, however from a frame initially fixed to both cars the change in the car's kinetic energy turns out to be ∆Ec=1/2m v2- 0 =1/2m v2.
-Clearly the fuel consumption cannot depend on the reference frame used. How can
-
-
-
-this difference be explained? Consider straight-line trajectories and that the mass of the Earth is much greater than the mass of both cars.
+**Topic:** [[Conservation of Energy]]
+**Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 
@@ -9783,17 +8370,15 @@ d) La perdida de energía cinética que sufre el proyectil.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT76 Progetto attraverso tacco di legno**
+**PT76 Proiettile attraversa un tappo di legno**
 
-PT76. Victorica, La Pampa. Blu. 
+PT76. Victorica, La Pampa. Azul.
  
-Un proiettile di 5g viene sparato orizzontalmente su un palo di legno di 2 kg di massa.
-si trova a riposo su un piano orizzontale. La pallottola penetra nel taco a 600 m/s e esce a 150 m/s. 
-Il taco scivola 20 cm prima di fermarsi. Calcola:
-a) La velocità iniziale del taco. 
-b) Il tempo necessario per fermarsi. 
-c) Il coefficiente cinetico di rottura tra il tacco e la superficie 
-d) La perdita di energia cinetica del proiettile.
+Un proiettile di 5 g viene sparato orizzontalmente contro un blocco di legno la cui massa è di 2 kg e che si trova in quiete su un piano orizzontale. Il proiettile penetra nel blocco a 600 m/s e ne esce a 150 m/s. Il blocco scivola per 20 cm prima di fermarsi. Calcoli:
+a) La velocità iniziale del tacco.
+b) Il tempo che ha impiegato per fermarsi.
+c) Il coefficiente di attrito cinetico tra il tacco e la superficie
+d) La perdita di energia cinetica subita dal proiettile.
 
 **Topic:** [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -9848,32 +8433,27 @@ e)el peso específico del ácido sulfúrico diluido
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT77 Densimetro di tubo di vetro**
+**PT77 Densimetro a tubo di vetro**
 
-PT77. Victorica, La Pampa. Blu. 
+PT77. Victorica, La Pampa. Azul.
  
-Si costruisce un densimetro con un tubo di vetro (Pe= 2,6 gf / cm3) di 39,80 cm di altezza, chiuso in
-un'estremità con una copertura dello stesso materiale di 0,2 cm di altezza e 2 cm di radio(corrispondente al 
-spessore del muro di vetro e il suo raggio esterno). Lo trovo in modo tale che , posto in
-l'acqua, si immerge 30 cm, mentre quando viene messo in acido solforico diluito lo fa a 21,42 
-cm. 
-Calcola:
-a) il volume di vetro del densimetro 
-b) il peso del densimetro senza scarico 
-c) il peso della tarra posta 
-d) il volume immerso in acido sulfuro diluito 
-e) il peso specifico dell'acido sulfuro diluito
+Si costruisce un densimetro con un tubo di vetro (Pe= 2,6 gf/cm³) alto 39,80 cm, chiuso a un'estremità da un tappo dello stesso materiale, alto 0,2 cm e con raggio di 2 cm (il che corrisponde allo spessore della parete di vetro e al raggio esterno dello stesso). Lo si tara in modo tale che, immerso nell'acqua, si immerga per 30 cm, mentre, quando viene immerso in acido solforico diluito, si immerge per 21,42 cm. Calcoli:
+a) il volume di vetro del densimetro
+b) il peso del densimetro non tarato
+c) il peso del tara collocato
+d) il volume immerso in acido solforico diluito
+e) il peso specifico dell'acido solforico diluito
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -9892,8 +8472,10 @@ e) Specific weight of diluted sulfuric acid
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
+
+
 
 <span class="atom-split" id="q78" data-atom="q78" data-title="Argentina 2005 Locale — Quesito 78" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Ottica,topic/geometric-optics,argomento/ottica,difficolta/3,multidisciplina/mono"></span>
 
@@ -9921,16 +8503,14 @@ c) el desplazamiento lateral del rayo emergente, si el espesor de cada lámina e
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT78 Raggio attraverso due lamelle parallele**
+**PT78 Raggi attraverso due lamine parallele**
 
-PT78. Victorica, La Pampa. Blu. 
+PT78. Victorica, La Pampa. Azul.
  
-Un raggio luminoso passa attraverso due fogli di facce parallele i cui indici assoluti sono:
-nB=1,625 y nC= 1,250. Supponiamo che il mezzo che circonda le foglie sia l'acqua, per la quale nA= 
-1,333 e che l'angolo di incidenza sia i= 60°, calcola: 
-a) l'angolo di emergenza 
-b) gli angoli r e r di rifrazione (sulle due lastre) 
-c) il spostamento laterale del raggio emergente, se il spessore di ciascuna lamina è e=10 cm.
+Un raggio luminoso passa attraverso due lamine a facce parallele i cui indici assoluti sono: nB=1,625 e nC=1,250. Supponendo che il mezzo che circonda le lamine sia l'acqua, per la quale nA=1,333, e che l'angolo di incidenza sia i=60°, calcoli:
+a) l'angolo di emergenza
+b) gli angoli di rifrazione r e r' (in entrambe le lamine)
+c) lo spostamento laterale del raggio emergente, se lo spessore di ogni lamina è e=10 cm.
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]]
@@ -9940,16 +8520,14 @@ c) il spostamento laterale del raggio emergente, se il spessore di ciascuna lami
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PT78 Lightning through two parallel layers**
+**PT78 Ray Through Two Parallel Plates**
 
-PT78. Victorica, the Pampa. Blue, please. 
+PT78. Victorica, La Pampa. Blue.
  
-A lightning beam passes through two sheets of parallel faces whose absolute indices are:
-nB=1,625 y nC= 1,250. Suppose the medium surrounding the sheets is water, for which nA= 
-1,333 and the angle of incidence is i= 60° , calculate: 
-(a) the emergency angle 
-(b) the angles r and r of refraction (on both sheets) 
-(c) the lateral displacement of the emerging beam, if the thickness of each sheet is e=10 cm.
+A ray of light passes through two parallel-faced plates whose absolute refractive indices are nB=1.625 and nC=1.250. Assuming that the medium surrounding the plates is water, for which nA=1.333, and that the angle of incidence is i=60°, calculate:
+a) the emergence angle
+b) the refraction angles r and r' (in both plates)
+c) the lateral displacement of the emergent ray, if the thickness of each lamina is e=10 cm.
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]]
@@ -9959,7 +8537,7 @@ nB=1,625 y nC= 1,250. Suppose the medium surrounding the sheets is water, for wh
 
 
 
-<span class="atom-split" id="q79" data-atom="q79" data-title="Argentina 2005 Locale — Quesito 79" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Gravitazione e Astrofisica,topic/gravitation,argomento/gravitazione-e-astrofisica,difficolta/4,multidisciplina/mono,object/star,object/planet"></span>
+<span class="atom-split" id="q79" data-atom="q79" data-title="Argentina 2005 Locale — Quesito 79" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Gravitazione e Astrofisica,topic/gravitation,argomento/gravitazione-e-astrofisica,difficolta/4,multidisciplina/mono,object/star,object/planet,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -10030,90 +8608,76 @@ G: 6.67x10-11 Nm2kg-2
 **PT79 Esopianeti (velocità radiale, centro di massa)**
 
 PT79. Olivos, Buenos Aires. Azul.
-
-La ricerca di esopianeti (pianeti extrasolari) è legata a una delle domande motrici della scienza. Siamo soli nell'Universo?
-Uno dei metodi attualmente utilizzati per rilevare esopianeti è il cosiddetto metodo della
-Velocità Radiale (velocità lineare).
-In sostanza, la rotazione di un pianeta attorno a una stella è in realtà una rotazione congiunta del sistema pianeta-stella attorno al centro di massa comune.
-Questo movimento della stella è chiamato oscillazione (stellar wobble, in inglese) e determinare la velocità della stella in tale oscillazione (con tecniche legate all'emissione di luce della stella)
-è ciò che permette di identificare la presenza del pianeta extrasolare, che non può essere visto direttamente con la tecnologia attuale.
-
-
-
-
-Supponga che la massa della stella sia M, la massa del pianeta sia α M, (α ≪ 1), e che la distanza dal centro della stella al centro del pianeta sia R.
-Vedere il diagramma.
-
-
-
-
-
-         M                           R                            α M
-
-a) Trovi un'equazione per esprimere il modulo della velocità della stella attorno al centro di massa del sistema pianeta-stella in funzione di α, M, G e R. Esprima il risultato riducendo l'espressione alla potenza minima di α,.
  
-b) Determina la posizione del centro di massa del sistema Sole-Terra utilizzando i dati che risultano necessari tra quelli offerti in calce a questo problema.
+La ricerca di esopianeti (pianeti extrasolari) è collegata a una delle domande fondamentali della scienza. Siamo soli nell'Universo? Uno dei metodi attualmente utilizzati per rilevare gli esopianeti è il cosiddetto metodo della velocità radiale (velocità lineare). In sostanza, la rotazione di un pianeta attorno a una stella è in realtà una rotazione congiunta del sistema pianeta-stella attorno al centro di massa comune. Questo movimento della stella è chiamato oscillazione stellare (stellar wobble, in inglese), e determinare la velocità della stella in tale oscillazione (con tecniche legate all'emissione di luce della stella) è ciò che permette di individuare la presenza del pianeta extrasolare, il quale non può essere visto direttamente con la tecnologia attuale.
+ 
 
-c) La sensibilità delle tecniche attuali permette di determinare velocità lineari in stelle dell'ordine di 3 ms-1. Qual è la massima distanza alla quale un pianeta della massa della Terra può trovarsi da una stella della massa del Sole ed essere comunque rilevato?
+ 
+ 
+Si supponga che la massa della stella sia M, la massa del pianeta sia α M (α ≪ 1) e che la distanza dal centro della stella al centro del pianeta sia R. Vedere il diagramma.
+ 
+ 
+ 
+ 
+ 
+M R α M
+ 
+a) Trovi un'equazione per esprimere il modulo della velocità della stella attorno al centro
+Le masse del sistema pianeta-stella in funzione di α, M, G e R. Esprima il risultato riducendo l'espressione alla minima potenza di α,.
+ 
+b) Determina la posizione del centro di massa del sistema Sole-Terra utilizzando i dati che risultino
+necessari tra quelli offerti in fondo a questo problema.
+ 
+c) La sensibilità delle tecniche attuali consente di determinare persino le velocità lineari nelle stelle.
+Dell'ordine di 3 ms⁻¹. Qual è la distanza massima alla quale un pianeta di massa terrestre può trovarsi da una stella di massa solare e poter comunque essere rilevato?
+ 
+Dati: la forza di attrazione gravitazionale tra due masse è F : 2 2 1 R M GM
+ 
+Massa del Sole: 2,0x10^30 kg α per la Terra: 3,0x10^-6 Distanza Terra-Sole: 1,5x10^11 m G: 6,67x10^-11 Nm^2kg^-2
 
-Dati
-La forza di attrazione gravitazionale tra due masse è F :
-2
-2
-1
-R
-M
-GM
-
-Massa del Sole: 2.0x1030 kg
-α per la Terra: 3.0x10-6
-Distanza Terra Sole : 1.5x1011 m
-G: 6.67x10-11 Nm2kg-2
+**Topic:** [[Gravitation]], [[Astrophysics]]
+**Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Star (object)|Star]], [[Planet (object)|Planet]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
 **PT79 Exoplanets (radial velocity, center of mass)**
 
-PT79. Olivos, Buenos Aires. Azul.
-
-The search for exoplanets (extrasolar planets) is connected with one of the driving questions of science. Are we alone in the Universe?
-One of the methods currently used to detect exoplanets is the so-called
-Radial Velocity (linear velocity) method.
-Basically, the rotation of a planet around a star is actually a joint rotation of the planet-star system around the common center of mass.
-This motion of the star is called wobble (stellar wobble, in English) and determining the velocity of the star in that wobble (with techniques related to the emission of light from the star)
-is what allows identifying the presence of the extrasolar planet, which cannot be seen directly with current technology.
-
-
-
-
-Assume that the mass of the star is M, the mass of the planet is  α M, (α ≪ 1), and that the distance from the center of the star to the center of the planet is R.
-See diagram.
-
-
-
-
-
-         M                           R                            α M
-
-a) Find an equation to express the magnitude of the velocity of the star around the center of mass of the planet-star system as a function of α, M, G and R. Express the result by reducing the expression to the lowest power of α,.
+PT79. Olivos, Buenos Aires. Blue.
  
-b) Determine the position of the center of mass of the Sun-Earth system using the data from those offered at the foot of this problem that are necessary.
+The search for exoplanets (extrasolar planets) is linked to one of the driving questions of science. Are we alone in the Universe? One of the methods currently used to detect exoplanets is the so-called radial velocity method (linear velocity). Basically, a planet's orbit around a star is in fact a joint rotation of the planet-star system around the common center of mass. This motion of the star is called stellar wobble, and determining the star's velocity in that wobble (using techniques related to the star's light emission) is what makes it possible to identify the presence of the extrasolar planet, which cannot be seen directly with current technology.
+ 
 
-c)  The sensitivity of current techniques makes it possible to determine linear velocities in stars of the order of 3 ms-1. What is the maximum distance at which a planet with the mass of the Earth can be from a star with the mass of the Sun and still be detected?
+ 
+ 
+Suppose the mass of the star is M, the mass of the planet is α M (α ≪ 1), and the distance from the center of the star to the center of the planet is R. See the diagram.
+ 
+ 
+ 
+ 
+ 
+M R α M
+ 
+a) Find an equation to express the magnitude of the star's velocity around the center.
+Masses of the planet-star system as a function of α, M, G, and R. Express the result by reducing the expression to the lowest power of α.
+ 
+b) Determine the position of the center of mass of the Sun–Earth system using the data obtained.
+Necessary ones from those offered at the foot of this problem.
+ 
+c) The sensitivity of current techniques makes it possible to determine linear velocities in stars, up to certain values.
+On the order of 3 m/s. What is the maximum distance at which a planet with the mass of Earth can be from a star with the mass of the Sun and still be detected?
+ 
+Data: The gravitational attractive force between two masses is F : 2 2 1 R M GM
+ 
+Mass of the Sun: 2.0x1030 kg α for Earth: 3.0x10-6 Earth-Sun distance: 1.5x1011 m G: 6.67x10-11 Nm2kg-2
 
-Data
-The gravitational force of attraction between two masses is F :
-2
-2
-1
-R
-M
-GM
-
-Mass of the Sun: 2.0x1030 kg
-α for the Earth: 3.0x10-6
-Earth-Sun distance : 1.5x1011 m
-G: 6.67x10-11 Nm2kg-2
+**Topic:** [[Gravitation]], [[Astrophysics]]
+**Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Star (object)|Star]], [[Planet (object)|Planet]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 
@@ -10165,38 +8729,27 @@ d) Estime el incremento de temperatura de la bala durante el recorrido hasta imp
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT80 Forensi: proiettile a resistenza all'aria**
+**PT80 Forense: proiettile con resistenza dell'aria**
 
-PT80. Olivos, Buenos Aires. Blu. 
+PT80. Olivos, Buenos Aires. Azul.
  
-Un team forense sta indagando su un possibile omicidio e ha bisogno di effettuare alcune operazioni.
-- Le determinazioni. 
-Con la conoscenza delle caratteristiche della pallottola trovata, si sa che la velocità iniziale all'essere
-Il tiro è di 360 ms-1. 
+Una squadra forense sta indagando su un possibile omicidio e deve effettuare alcune determinazioni. In base alla conoscenza delle caratteristiche del proiettile rinvenuto, si sa che la velocità iniziale al momento dello sparo è di 360 m/s.
  
-a) Supponiamo che la vittima si trovi a 20 metri di distanza, e che l'assassino spari in modo orizzontale 
-puntando al cuore, determinando a quale distanza verticale si verificherà l'impatto. 
+a) Supponendo che la vittima si trovasse a 20 metri e che l'assassino spari orizzontalmente
+Puntando al cuore, determinare a quale distanza verticale da esso avverrà l'impatto.
  
-b) Un nuovo modello più elaborato cerca di ricalcolare il valore di a), tenendo conto della resistenza 
-L'effetto di questo tipo di reazione è stimato da un'alta velocità di raggiungimento.
-- Sono importanti. 
-Si sa da esperienza che quando la pallottola viene lasciata cadere da una notevole altitudine arriva a
-una velocità terminale di 90 ms-1. La massa della pallottola è di 20 grammi, quindi è facile da determinare.
-la resistenza dell'aria in questo caso. Supponendo che la resistenza dell'aria sia proporzionale al quadrato di 
-la velocità, determinare l'insorgenza dell'aria al movimento della pallottola quando viene sparata, e utilizzare
-tale valore per calcolare la nuova distanza verticale che la pallottola si precipiterà sul fuoco del caso a). Spiegate.
-- E' un'idea che non si può fare. 
+b) Un nuovo modello più elaborato tenta di ricalcolare il valore di a), tenendo conto della resistenza
+dell'aria nella direzione orizzontale, poiché a tali alte velocità è ragionevole ritenere che gli effetti siano significativi. Dall'esperimento si sa che, quando il proiettile viene lasciato cadere da una altezza considerevole, raggiunge una velocità terminale di 90 m/s. La massa del proiettile è di 20 grammi, per cui è facile determinare la resistenza dell'aria in quel caso. Ipotizzando che la resistenza dell'aria sia proporzionale al quadrato della velocità, determini la resistenza iniziale dell'aria al moto del proiettile al momento dello sparo, e utilizzi tale valore per calcolare la nuova distanza verticale di caduta del proiettile nello sparo del caso a). Spieghi con cura tutte le ipotesi che deve formulare.
  
-(c) Si stima che circa il 60% dell'energia rilasciata nell'esplosione della polvere sia stata
-si trasforma in energia cinetica della pallottola. Il restante 40% viene trasferito nella pallottola come calore. Valutate il
-aumento della temperatura della pallottola all'uscita della pistola. 
+c) Se si stima che circa il 60% dell'energia rilasciata nell'esplosione della polvere da sparo si
+Si trasforma in energia cinetica del proiettile. Il 40% rimanente viene trasferito al proiettile sotto forma di calore. Stimi l'incremento di temperatura del proiettile all'uscita dall'arma.
  
 
  
  
-calore specifico della pallottola: 280 J kg-1 oC-1 
+Calore specifico del proiettile: 280 J kg-1 ºC-1
  
-d) Calcolare l'aumento della temperatura della pallottola durante il percorso fino all'impatto sul bersaglio.
+d) Stimi l'incremento di temperatura del proiettile durante il percorso fino all'impatto sul bersaglio.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
@@ -10206,26 +8759,33 @@ d) Calcolare l'aumento della temperatura della pallottola durante il percorso fi
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PT80 Forensics: bullet with air resistance**
+**PT80 Forensic: bullet with air resistance**
 
 PT80. Olivos, Buenos Aires. Blue.
-
-A forensic team is investigating a possible murder and needs to make some determinations.
-From knowledge of the characteristics of the bullet found, it is known that the initial velocity when fired is 360 ms-1.
-
-a) Assuming that the victim was 20 meters away, and that the murderer fires horizontally aiming at the heart, determine at what vertical distance from it the impact will occur.
-
-b) A new, more elaborate model attempts to recalculate the value in a), taking into account air resistance in the horizontal direction, since at such high velocities it is estimable that the effects are important.
-It is known from experimentation that when the bullet is dropped from a considerable height it reaches a terminal velocity of 90 ms-1. The mass of the bullet is 20 grams, with which it is easy to determine the air resistance in that case. Assuming that air resistance is proportional to the square of the velocity, determine the initial air resistance to the bullet's motion when fired, and use that value to calculate the new vertical distance the bullet will fall in the shot of case a). Carefully explain all the assumptions you need to make.
  
-c) It is estimated that approximately 60% of the energy released in the gunpowder explosion is transformed into kinetic energy of the bullet. The remaining 40% is transferred to the bullet as heat. Estimate the increase in temperature of the bullet at the exit of the weapon.
+A forensic team is investigating a possible murder and needs to carry out some determinations. Based on knowledge of the characteristics of the bullet found, it is known that its initial velocity upon being fired is 360 m/s.
+ 
+a) Assuming the victim was 20 meters away, and that the murderer fires horizontally
+Aiming at the heart, determine at what vertical distance from it the impact will occur.
+ 
+b) A new, more elaborate model attempts to recalculate the value of a), taking resistance into account
+of air in the horizontal direction, since at those high speeds it is reasonable to expect that the effects will be significant. Experimentation has shown that when the bullet is dropped from a considerable height, it reaches a terminal velocity of 90 m s⁻¹. The mass of the bullet is 20 grams, so it is easy to determine the air resistance in that case. Assuming that the air resistance is proportional to the square of the velocity, determine the initial air resistance to the bullet's motion when it is fired, and use that value to calculate the new vertical distance the bullet will fall in the firing in case a). Carefully explain all the assumptions you need to make.
+ 
+c) It is estimated that approximately 60% of the energy released in the gunpowder explosion is s
+It is converted into the bullet's kinetic energy. The remaining 40% is transferred to the bullet as heat. Estimate the increase in the bullet's temperature at the muzzle.
+ 
 
+ 
+ 
+Specific heat of the bullet: 280 J kg-1 ºC-1
+ 
+d) Estimate the temperature increase of the bullet during its travel until it strikes the target.
 
-
-
- specific heat of the bullet: 280 J kg-1 ºC-1
-
-d) Estimate the increase in temperature of the bullet during its travel until it hits the target.
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Projectile (object)|Projectile]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 
@@ -10300,57 +8860,29 @@ e) El fabricante de la pila informa que el valor de la resistencia interna r es 
 
 **PT81 Pila con resistenza interna (potenza massima)**
 
-PT81. Olivos, Buenos Aires. Blu. 
+PT81. Olivos, Buenos Aires. Azul.
  
-Un circuito in serie con una pila di resistenza interna r, resistenza variabile esterna R e un 
-Amperimetro se 
+Un circuito in serie con una pila di resistenza interna r, resistenza variabile esterna R e un amperometro si
  
-La resistenza variabile R è utilizzata per determinare la resistenza r sconosciuta. 
-Il seguente tabella mostra il valore registrato dall'ampie-metro nel circuito per diversi 
-Valori di R. L'ultimo colonna mostra il valore calcolato della potenza R dissipata in essa. 
+Si utilizza la resistenza variabile R per determinare la resistenza r sconosciuta. La tabella seguente mostra il valore registrato dall'amperometro nel circuito per diversi valori di R. Nell'ultima colonna è riportato il valore calcolato della potenza R dissipata in essa.
  
-Resistenza / Ω 
-Corrente / A 
-Potenza / W 
-0 
-1,50 
-0 
-1,0 
-1,20 
-1,4 
-2,0 
-1,00 
-2,0 
-3,0 
-0,86 
-2,2 
-4,0 
-0,75 
-2,3 
-6,0 
-0,60 
-2,2 
-8,0 
-0,50 
-2,0 
-10,0 
-0,43 
+Resistenza / Ω Corrente / A Potenza / W 0 1,50 0 1,0 1,20 1,4 2,0 1,00 2,0 3,0 0,86 2,2 4,0 0,75 2,3 6,0 0,60 2,2 8,0 0,50 2,0 10,0 0,43
  
  
-a) Completa l'ultimo valore della potenza nella tabella. 
+a) Completa l'ultimo valore della Potenza nella tabella.
  
-b) Supponendo che il valore della resistenza R sia conosciuto con un 10% di tolleranza, determinare la 
-l'incertezza assoluta della potenza calcolata. 
+b) Supponendo che il valore della resistenza R sia noto con una tolleranza del 10%, determini la
+Incertezza assoluta della potenza calcolata.
  
-c) Grafica la variazione della potenza rispetto a R 
+c) Grafichi la variazione della potenza in funzione di R
  
-d) Provare a dimostrare teoricamente che la potenza dissipata nella resistenza variabile R è un 
-massimo quando il suo valore R corrisponde al valore della resistenza interna r. 
+d) Tentare di dimostrare in via teorica che la potenza dissipata nella resistenza variabile R è un
+Massimo quando il suo valore R coincide con il valore della resistenza interna r.
  
-d) Usare il risultato di d) e del grafico di c) per trovare il valore di r. 
+d) Utilizzi quanto dimostrato in d) e il grafico di c) per trovare il valore di r.
  
-e) Il fabbricante della pila informa che il valore della resistenza interna r è di 
-4.50 Ω ± 0,01 . Questo valore è congruente con quello trovato nel grafico? Spiegami.
+e) Il produttore della pila comunica che il valore della resistenza interna r è di
+4.50 Ω ± 0,01. Questo valore è coerente con quello riscontrato nel grafico? Spieghi.
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Error Propagation (metodo)|Error Propagation]]
@@ -10360,59 +8892,31 @@ e) Il fabbricante della pila informa che il valore della resistenza interna r è
 
 <div class="qlang-split" data-lang="en"></div>
 
-The test results shall be presented in accordance with the following table:
+**PT81 Cell with internal resistance (maximum power)**
 
-PT81. Olive trees, from Buenos Aires. Blue, please. 
+PT81. Olivos, Buenos Aires. Blue.
  
-A series circuit with an internal resistance stack r, external variable resistance R and a 
-The ammeter is 
+A series circuit with a cell having internal resistance r, an external variable resistance R, and an ammeter is
  
-The variable resistance R is used to determine the unknown resistance r. 
-The following table shows the value recorded by the ampere in the circuit for different 
-R values The last column shows the calculated value of the power R dissipated in it. 
+The variable resistor R is used to determine the unknown resistance r. The table below shows the value recorded by the ammeter in the circuit for different values of R. The last column shows the calculated value of the power R dissipated in it.
  
-The resistance / Ω 
-Current / A 
-Power / W 
-0 
-1,50 
-0 
-1,0 
-1,20 
-1,4 
-2,0 
-1,00 
-2,0 
-3,0 
-0,86 
-2,2 
-4,0 
-0,75 
-2,3 
-6,0 
-0,60 
-2,2 
-8,0 
-0,50 
-2,0 
-10,0 
-0,43 
+Resistance / Ω Current / A Power / W 0 1.50 0 1.0 1.20 1.4 2.0 1.00 2.0 3.0 0.86 2.2 4.0 0.75 2.3 6.0 0.60 2.2 8.0 0.50 2.0 10.0 0.43
  
  
-(a) Complete the last Power value in the table. 
+a) Complete the last value of Power in the table.
  
-(b) Assuming that the resistance value R is known at 10% tolerance, determine the 
-absolute uncertainty of the calculated power. 
+b) Assuming that the value of resistance R is known with a 10% tolerance, determine the
+Absolute uncertainty of the calculated power.
  
-(c) Chart the variation in power with respect to R 
+c) Graph the variation of power with respect to R
  
-(d) Try to show theoretically that the dissipated power at the variable resistance R is a 
-maximum when its value R is equal to the value of the internal resistance r. 
+d) Try to demonstrate theoretically that the power dissipated in the variable resistor R is a
+Maximum when its value R coincides with the value of the internal resistance r.
  
-(d) Use the shown in (d) and the graph of (c) to find the value of r. 
+d) Use what was demonstrated in d) and the graph from c) to find the value of r.
  
-(e) The battery manufacturer shall report that the value of the internal resistance r is 
-4.50 Ω ± 0,01 . Is this value congruent with the one found in the graph? - Explain that.
+e) The battery manufacturer reports that the value of the internal resistance r is
+4.50 Ω ± 0.01. Is this value consistent with the value found in the graph? Explain.
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Error Propagation (metodo)|Error Propagation]]
@@ -10453,21 +8957,18 @@ f.- La ley de Arquímedes se cumple dentro de una nave cósmica, justifique.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT82 sfera di demolizione in caduta libera**
+**PT82 Sfera di demolizione in caduta libera**
 
-PT82. Felipe Sola, Buenos Aires. Blu. 
+PT82. Felipe Sola, Buenos Aires. Azul.
  
-Una sfera di demolizione si trova appesa a riposo da un grilletto quando improvvisamente si rompe il
-il cavo che la sostiene. Il tempo che ci vuole per la sfera di cadere a metà strada verso il suolo è di 
-1.2 s. Supponiamo che si disprezzi la resistenza dell'aria:
-a.- Scegli un sistema di riferimento e scrivi equazioni che determinano la variazione della posizione e la
-velocità nel tempo. 
-b. Trovare il tempo che la sfera deve impiegare per cadere dal riposo al suolo. 
-c. Calcolare la velocità della sfera dopo 1,2 s. 
-d. Calcolare la velocità all'istante dell'impatto. 
-e.- Realizzare i grafici che rappresentano la variazione della velocità e della posizione in funzione del 
-tempo. 
-f. La legge di Archimede si adempie all'interno di una nave cosmica, giustifica.
+Una sfera demolitrice è sospesa in quiete a una gru quando all'improvviso si rompe il cavo che la sorregge. Il tempo che la sfera impiega a percorrere metà della distanza verso il suolo è di 1,2 s. Supponendo di trascurare la resistenza dell'aria:
+a.- Scelga un sistema di riferimento e scriva le equazioni che determinano la variazione della posizione e la
+Velocità nel tempo.
+b.- Determinare il tempo che impiega la sfera a cadere da ferma fino a terra.
+c. Calcolare la velocità della sfera dopo 1,2 s.
+d.- Calcolare la velocità nell'istante dell'impatto.
+e.- Realizzare i grafici che rappresentino la variazione della velocità e della posizione in funzione del
+tempo. f.- La legge di Archimede vale all'interno di un'astronave; giustifichi.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -10477,21 +8978,18 @@ f. La legge di Archimede si adempie all'interno di una nave cosmica, giustifica.
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following is the list of the types of vehicles that are subject to the approval procedure:
+**PT82 Demolition Sphere in Free Fall**
 
-PT82. Felipe Sola, from Buenos Aires. Blue, please. 
+PT82. Felipe Sola, Buenos Aires. Azul.
  
-A demolition sphere is found hanging at rest from a crane when suddenly the crane breaks.
-cable that holds it. The time it takes the sphere to fall halfway down to the ground is about 
-1.2 s. Assuming you despise the resistance of the air:
-a. Choose a reference system and write equations that determine the variation in position and the
-speed with time. 
-b. Find the time it takes the sphere to fall from rest to the ground. 
-c. Calculate the speed of the sphere after 1.2 seconds. 
-d. Calculate the velocity at the instant of impact. 
-e. To produce graphs representing the variation in speed and position according to the
-time. 
-f. Archimedes' law is fulfilled within a cosmic ship, justify.
+A demolition sphere is hanging at rest from a crane when the cable holding it suddenly breaks. The time it takes the sphere to fall half the distance to the ground is 1.2 s. Assuming air resistance is neglected:
+a.- Choose a reference system and write equations that determine the variation of the position and the
+Velocity over time.
+b.- Find the time it takes for the sphere to fall from rest to the ground.
+c. Calculate the speed of the sphere after 1.2 s.
+d.- Calculate the velocity at the instant of impact.
+e.- Create the graphs that represent the variation of velocity and position as a function of the
+Time. f.- Archimedes' law holds inside a spacecraft; justify.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -10520,40 +9018,41 @@ conocer como dato.
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT83 Ghiaccio con piombo in galleggiamento (ghiaccio)**
+**PT83 Ghiaccio con piombo galleggiante (scioglimento del ghiaccio)**
 
-PT83. Felipe Sola, Buenos Aires. Blu. 
+PT83. Felipe Sola, Buenos Aires. Azul.
  
-In un recipiente cilindrico e di superficie S, versare acqua in cui galleggia un pezzo di ghiaccio.
-con un po' di piombo dentro. Il volume del pezzo di ghiaccio insieme alla pallina è V; 
-sul livello dell'acqua si esce 1/20 di tale volume. A che altezza scende il livello dell'acqua?
-il recipiente, una volta che il ghiaccio si è sciolto? Le densità di acqua, ghiaccio e piombo si danno a
-conoscere come dato.
+In un recipiente cilindrico avente area pari a S, versiamo dell'acqua in cui galleggia un pezzo di ghiaccio con una piccola sfera di piombo all'interno. Il volume del pezzo di ghiaccio insieme alla sfera è pari a V; al di sopra del livello dell'acqua sporge 1/20 di tale volume. Di quanti metri il livello dell'acqua nel recipiente si abbassa, una volta che il ghiaccio si sarà sciolto? Le densità dell'acqua, del ghiaccio e del piombo sono fornite come dati.
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PT83 Ice with lead floating (melting)**
+**PT83 Ice with Floating Lead (Thaw)**
 
-PT83. Felipe Sola, Buenos Aires. Blue.
+PT83. Felipe Sola, Buenos Aires. Azul.
+ 
+In a cylindrical container with an area equal to S, we pour water in which a piece of ice with a small lead ball inside it floats. The volume of the piece of ice together with the ball is equal to V; 1/20 of this volume protrudes above the water surface. By how much does the water level in the container drop once the ice has melted? The densities of water, ice, and lead are given as data.
 
-In a cylindrical container with an area equal to S, we pour water in which a piece of ice with a small lead ball inside floats. The volume of the piece of ice together with the small ball is equal to V;
-1/20 of said volume protrudes above the water level. What height does the water level in the container descend, once the ice has melted? The densities of water, ice and lead are given as data.
+**Topic:** [[Fluid Mechanics]]
+**Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 
-<span class="atom-split" id="q84" data-atom="q84" data-title="Argentina 2005 Locale — Quesito 84" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Onde e Oscillazioni,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/4,multidisciplina/mono,object/pipe-tube"></span>
+<span class="atom-split" id="q84" data-atom="q84" data-title="Argentina 2005 Locale — Quesito 84" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Onde e Oscillazioni,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/4,multidisciplina/mono,object/pipe-tube,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -10576,52 +9075,44 @@ el peso de un cilindro de Hg de (2x) cm de altura y 1.2 cm de diámetro.
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT84 Mercurio in tubo in U (oscillazione)**
+**PT84 Mercurio in tubo a U (oscillazione)**
 
-PT84. Felipe Sola, Buenos Aires. Blu. 
+PT84. Felipe Sola, Buenos Aires. Azul.
  
-9 Kg di mercurio vengono versati all'interno di un tubo di vetro in forma di U di sezione uniforme di
-1, 2 cm di diametro. Il mercurio oscilla liberamente verso l'alto e verso il basso della sua posizione di
-equilibrio. Calcolare: 
-a.- Relazione tra la forza di recupero sulla colonna di mercurio e il suo allungamento dal
-posizione di equilibrio. 
-b. Il periodo di oscillazione. (Si sa che il peso di un centimetro di Hg vale 13,6 g e viene disprezzato)
-l'influenza della tensione superficiale. 
-Quando la colonna di Hg si sposta x cm dalla posizione di equilibrio, la forza di recupero è 
-il peso di un cilindro di Hg di (2x) cm di altezza e di 1,2 cm di diametro.
+Si versano 9 kg di mercurio all'interno di un tubo di vetro a U, a sezione uniforme e di 1,2 cm di diametro. Il mercurio oscilla liberamente verso l'alto e verso il basso rispetto alla sua posizione di equilibrio. Calcolare:
+a.- La relazione tra la forza di richiamo agente sulla colonna di mercurio e la sua elongazione a partire dalla
+posizione di equilibrio.
+b.- Il periodo dell'oscillazione. (Si sa che la massa di un centimetro di Hg è pari a 13,6 g e si trascura
+L'influenza della tensione superficiale. Quando la colonna di Hg si sposta di x cm dalla posizione di equilibrio, la forza di richiamo è il peso di un cilindro di Hg alto (2x) cm e con diametro 1,2 cm.
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-The value of the product shall be calculated on the basis of the following data:
+**PT84 Mercury in a U-tube (oscillation)**
 
-PT84. Felipe Sola, from Buenos Aires. Blue, please. 
+PT84. Felipe Sola, Buenos Aires. Blue.
  
-9 kg of mercury is poured into a U-shaped glass tube with a uniform section of
-1.2 cm in diameter. Mercury oscillates freely up and down its position of
-The balance. Calculation: 
-a. The ratio of the recuperative force on the mercury column to its elongation from the
-The balance position. 
-b. The period of oscillation. (It is known that the mass of one centimetre of Hg is worth 13.6 g and is despised 
-the influence of surface tension. 
-When the Hg column is moved x cm from the equilibrium position, the recuperative force is 
-the weight of a cylinder of Hg of (2x) cm in height and 1.2 cm in diameter.
+9 kg of mercury are poured into a U-shaped glass tube with a uniform cross-section and a diameter of 1.2 cm. The mercury oscillates freely up and down about its equilibrium position. Calculate:
+a.- The relationship between the restoring force on the mercury column and its elongation from the
+equilibrium position.
+b.- The period of oscillation. (It is known that the mass of one centimeter of Hg is 13.6 g, and it is neglected
+The influence of surface tension. When the column of Hg shifts by x cm from the equilibrium position, the restoring force is the weight of a cylinder of Hg having a height of (2x) cm and a diameter of 1.2 cm.
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
@@ -10716,16 +9207,11 @@ resultado en los tres sistemas.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT86 Cavallo trascina carro (lavoro)**
+**PT86 Il cavallo trascina il carro (lavoro)**
 
-PT86. Navarro, Buenos Aires. Blu. 
+PT86. Navarro, Buenos Aires. Azul.
  
-Un cavallo trascina un carro da 1.000 Kg, su un sentiero orizzontale, lungo 50 metri. La porta .
-dal riposo fino a una velocità di 6 m/sec. La forza che fa il cavallo, che è di 500 N, forma
-un angolo di 15° con la direzione di avanzamento del carrello. 
-a- Che variazione di energia cinetica sperimenta il carro? 
-b- Quanto vale il lavoro fatto dalla forza che il cavallo esercita sul carro? Esprimere il 
-Il risultato è stato ottenuto in tutti e tre i sistemi.
+Un cavallo trascina un carro di 1.000 kg, lungo un percorso orizzontale, per una distanza di 50 m. Lo porta da fermo fino a una velocità di 6 m/s. La forza esercitata dal cavallo, pari a 500 N, forma un angolo di 15º con la direzione di avanzamento del carro. a- Quale variazione di energia cinetica subisce il carro? b- Quanto vale il lavoro compiuto dalla forza che il cavallo esercita sul carro? Esprimere il risultato nei tre sistemi.
 
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -10735,13 +9221,17 @@ Il risultato è stato ottenuto in tutti e tre i sistemi.
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PT86 Horse drags cart (work)**
+**PT86 Horse Drags a Cart (Work)**
 
 PT86. Navarro, Buenos Aires. Azul.
+ 
+A horse drags a cart weighing 1,000 kg along a horizontal path for a distance of 50 m. It accelerates the cart from rest to a speed of 6 m/s. The force exerted by the horse, which is 500 N, makes an angle of 15º with the direction of the cart's motion. a- What change in kinetic energy does the cart undergo? b- What is the value of the work done by the force that the horse exerts on the cart? Express the result in all three systems.
 
-A horse drags a 1,000 kg cart along a horizontal road for 50 m. It takes it from rest to a speed of 6 m/s. The force exerted by the horse, which is 500 N, forms an angle of 15º with the direction of advance of the cart.
-a- What change in kinetic energy does the cart undergo?
-b- What is the work done by the force exerted by the horse on the cart? Express the result in the three systems.
+**Topic:** [[Conservation of Energy]]
+**Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Vector Decomposition (metodo)|Vector Decomposition]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Cart (object)|Cart]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 
@@ -10870,13 +9360,11 @@ e) El objeto se mueve a velocidad constante.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT88 Grafico spazio-tempo (opzione multiple)**
+**PT88 Grafico spazio-tempo (opzione multipla)**
 
-PT88. San Luis. Blu. 
+PT88. San Luis. Azul.
  
-Il grafico seguente rappresenta il movimento di un oggetto. Qual è l'affermazione seguente?
-- È vero? 
-Spazio 
+Il grafico seguente rappresenta il moto di un oggetto. Quale delle seguenti affermazioni è corretta? Spazio
  
  
  
@@ -10884,13 +9372,11 @@ Spazio
  
  
 Tempo
-a) L'oggetto si muove ad accelerare costantemente non nulla 
-b) L'oggetto non si muove 
-c) L'oggetto si muove a velocità uniformemente crescente 
-d) L'oggetto si muove con un'accelerazione uniformemente crescente 
+a) L'oggetto si muove con un'accelerazione costante non nulla
+b) L'oggetto non si muove
+c) L'oggetto si muove con una velocità in aumento uniforme
+d) L'oggetto si muove con un'accelerazione in continua crescita.
 e) L'oggetto si muove a velocità costante.
-
-
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Graph Linearization (metodo)|Graph Linearization]]
@@ -10924,6 +9410,8 @@ e) The object moves at a constant speed.
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
+
+
 <span class="atom-split" id="q89" data-atom="q89" data-title="Argentina 2005 Locale — Quesito 89" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/rotational-dynamics,argomento/meccanica,difficolta/2,multidisciplina/mono"></span>
 
 <div class="qlang-switch" data-default="es"></div>
@@ -10955,21 +9443,17 @@ f) La velocidad angular del auto es la misma  en las dos curvas
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT89 Auto in rotta sinuosa (MCU comparativo)**
+**PT89 Auto su strada sinuosa (MCU comparativo)**
 
-PT89. San Luis. Blu. 
+PT89. San Luis. Azul.
  
-Una macchina percorre una strada sinuosa, come si vede nella figura. Considerando che il radio della
-prima curva è due (2) volte il raggio della seconda curva e che il tempo che prende la macchina 
-percorrere la prima curva è lo stesso che si svolge quando si percorrono la seconda. Di ' quale o quali di 
-le seguenti affermazioni sono corrette: 
-a) La velocità tangenziale è maggiore nella prima curva 
-b) La velocità tangenziale è maggiore nella seconda curva 
-c) La velocità tangenziale è la stessa per entrambe le curve 
-d) In entrambe le curve l'accelerazione è la stessa 
-e) La velocità angolare della macchina è maggiore nella seconda curva 
-f) La velocità angolare della macchina è la stessa nelle due curve 
-(Nota dell'OAF: non è stata ricevuta la figura né nella versione digitale né nella versione cartacea)
+Un'automobile percorre una strada sinuosa, come mostrato nella figura. Considerando che il raggio della prima curva è due (2) volte il raggio della seconda curva e che il tempo impiegato dall'automobile per percorrere la prima curva è uguale a quello che trascorre quando percorre la seconda, dica quale o quali delle seguenti affermazioni sono corrette:
+a) La velocità tangenziale è maggiore nella prima curva
+b) La velocità tangenziale è maggiore nella seconda curva
+c) La velocità tangenziale è la stessa per entrambe le curve.
+d) In entrambe le curve l'accelerazione è la stessa
+e) La velocità angolare dell'auto è maggiore nella seconda curva.
+f) La velocità angolare dell'auto è la stessa nelle due curve (Nota di OAF: non è stata ricevuta la figura né nella versione digitale né in quella cartacea)
 
 **Topic:** [[Rotational Dynamics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -10979,21 +9463,17 @@ f) La velocità angolare della macchina è la stessa nelle due curve
 
 <div class="qlang-split" data-lang="en"></div>
 
-The vehicle is equipped with a separate engine.
+**PT89 Auto on a winding road (comparative MCU)**
 
-PT89. It's St. Louis. Blue, please. 
+PT89. San Luis. Azul.
  
-A car is traveling along a winding road, as shown in the figure. Whereas the radius of the
-first curve is twice the radius of the second curve and that's the time it takes the car
-The curve of the first curve is the same as the curve of the second curve. Tell me which one or which ones .
-The following statements are correct: 
-(a) The tangential velocity is greater on the first curve 
-(b) The tangential velocity is higher on the second curve 
-(c) The tangential velocity is the same for both curves 
-d) In both curves the acceleration is the same 
-(e) The angular speed of the car is higher on the second curve 
-(f) The angular speed of the car is the same on both corners 
-(OAF note: the figure was not received in the digital or paper version)
+A car travels along a winding road, as shown in the figure. Assuming that the radius of the first curve is two (2) times the radius of the second curve and that the time it takes the car to travel the first curve is the same as the time it takes to travel the second curve, state which of the following statements are correct:
+a) The tangential velocity is greater in the first curve.
+b) The tangential speed is greater in the second curve.
+c) The tangential speed is the same for both curves.
+d) In both curves, the acceleration is the same.
+e) The angular velocity of the car is greater in the second curve.
+f) The angular velocity of the car is the same in both curves (OAF note: neither the figure nor the figure was received, neither in the digital version nor in the paper version)
 
 **Topic:** [[Rotational Dynamics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -11054,6 +9534,8 @@ A cannon fires a projectile with an initial velocity of 90 m/s and an inclinatio
 **Objects:** [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
+
+
 <span class="atom-split" id="q91" data-atom="q91" data-title="Argentina 2005 Locale — Quesito 91" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/newtonian-mechanics,argomento/meccanica,difficolta/3,multidisciplina/mono,object/block,object/rope-string,object/inclined-plane"></span>
 
 <div class="qlang-switch" data-default="es"></div>
@@ -11085,7 +9567,7 @@ c) Calcular la aceleración a la que esta sometido cada cuerpo (no hay rozamient
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Block (object)|Block]], [[Rope/String (object)|Rope/String]], [[Inclined Plane (object)|Inclined Plane]]
+**Objects:** [[Block (object)|Block]], [[Rope-String (object)|Rope/String]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
@@ -11116,7 +9598,7 @@ c) Calcolare l'accelerazione a cui è sottoposta ogni corpo (nessun ruggine).
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Block (object)|Block]], [[Rope/String (object)|Rope/String]], [[Inclined Plane (object)|Inclined Plane]]
+**Objects:** [[Block (object)|Block]], [[Rope-String (object)|Rope/String]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -11146,8 +9628,10 @@ M3 = 130 kg
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Block (object)|Block]], [[Rope/String (object)|Rope/String]], [[Inclined Plane (object)|Inclined Plane]]
+**Objects:** [[Block (object)|Block]], [[Rope-String (object)|Rope/String]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
+
+
 
 <span class="atom-split" id="q92" data-atom="q92" data-title="Argentina 2005 Locale — Quesito 92" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Elettromagnetismo,topic/circuits,argomento/elettromagnetismo,difficolta/3,multidisciplina/mono,object/resistor,object/switch,object/battery"></span>
 
@@ -11184,20 +9668,17 @@ F1:
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT92 Circuito con quattro lampadine e interruttore**
+**PT92 Circuito con quattro lampade e interruttore**
 
-PT92. San Luis. Blu. 
+PT92. San Luis. Azul.
  
-In questo circuito viene mostrato quattro (4) lampadine identiche.
-a) Con il interruttore aperto classifica la luminosità di 
-le lampade. 
+Nel seguente circuito sono presenti quattro (4) lampade (bulbi) identiche.
+a) Con l'interruttore aperto, classifichi la luminosità di
+le lampade.
  
  
-b) Se si chiude il interruttore, la luce della lampada 
-F1: 
-1. Aumentare 
-2. - Si ridurrà .
-3. Sarà lo stesso.
+b) Se si chiude l'interruttore, la luminosità della lampada
+F1: 1. Aumenterà 2. Diminuirà 3. Sarà lo stesso.
 
 
 <!--fig:start-->
@@ -11235,6 +9716,8 @@ F1: 1. Will increase 2. Will decrease 3. Will remain the same.
 **Objects:** [[Resistor (object)|Resistor]], [[Switch (object)|Switch]], [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
+
+
 <span class="atom-split" id="q93" data-atom="q93" data-title="Argentina 2005 Locale — Quesito 93" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/conservation-of-energy,argomento/meccanica,difficolta/2,multidisciplina/mono,object/spring"></span>
 
 <div class="qlang-switch" data-default="es"></div>
@@ -11262,17 +9745,11 @@ respuesta, despreciás la acción de las fuerzas de rozamiento.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT93 Resorte ferma il treno (energia)**
+**PT93 Resorte detiene tren (energia)**
 
-PT93. San Luis. Blu. 
+PT93. San Luis. Azul.
  
-Alla stazione ferroviaria, si nota una grande molla orizzontale alla fine del binario per il treno. Questo .
-è un dispositivo di sicurezza per fermare il treno in modo che non attraversasse la stazione se il treno
-il macchinista calcola male la distanza di frenata. Mentre aspetti, ti chiedi quale sarà il treno più prossimo.
-rapido quanto la molla può fermare quando è completamente compressa, 90 cm? Per mantenere i
-Quando la molla ferma il treno, supponi che l'accelerazione massima sia
-di frenatura del treno è g/2. Supponi che il treno abbia una massa di 500.000 kg. Per ottenere il tuo 
-Risposta, disprezzi l'azione delle forze di ruggine.
+Alla stazione ferroviaria, noti una grande molla orizzontale all'estremità del binario su cui arriva il treno. Si tratta di un dispositivo di sicurezza per fermare il treno, in modo che non attraversi la stazione se il macchinista calcola male la distanza di frenata. Mentre aspetti, ti chiedi quale sarà il treno più veloce che la molla può fermare quando è completamente compressa, per 90 cm. Per mantenere i passeggeri il più al sicuro possibile quando la molla fermerà il treno, supponi che l'accelerazione massima di frenata del treno sia g/2. Supponi che il treno abbia una massa di 500.000 kg. Per ottenere la tua risposta, trascuri l'azione delle forze di attrito.
 
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Hooke's Law (metodo)|Hooke's Law]]
@@ -11282,17 +9759,11 @@ Risposta, disprezzi l'azione delle forze di ruggine.
 
 <div class="qlang-split" data-lang="en"></div>
 
-The power supply is the power supply.
+**PT93 Spring stops train (energy)**
 
-PT93. It's St. Louis. Blue, please. 
+PT93. San Luis. Azul.
  
-At the train station, you notice a large horizontal spring at the end of the railway through which the train arrives. This one .
-It is a safety device to stop the train so that it does not pass through the station if the train is not moving.
-The braking distance is miscalculated. While you wait, you wonder what the next train will be.
-fast as the spring can stop when fully compressed, 90cm? To maintain the
-passengers as safe as possible when the spring stops the train, assume the maximum acceleration
-The train braking rate is g/2. Suppose the train has a mass of 500,000 kg. To get your 
-Answer, you despise the action of the forces of friction.
+At the train station, you notice a large horizontal spring at the end of the track along which the train arrives. This is a safety device to stop the train so that it doesn't run through the station if the driver misjudges the braking distance. While you're waiting, you wonder: what will be the fastest train that the spring can stop when it is fully compressed by 90 cm? To keep the passengers as safe as possible when the spring stops the train, you assume that the train's maximum braking acceleration is g/2. You assume that the train has a mass of 500,000 kg. To get your answer, you neglect the effect of frictional forces.
 
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Hooke's Law (metodo)|Hooke's Law]]
@@ -11360,7 +9831,7 @@ high in ethyl alcohol (ρ= 806 kg/m3).
 
 
 
-<span class="atom-split" id="q95" data-atom="q95" data-title="Argentina 2005 Locale — Quesito 95" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,topic/thermodynamics,argomento/termodinamica,difficolta/2,multidisciplina/multi"></span>
+<span class="atom-split" id="q95" data-atom="q95" data-title="Argentina 2005 Locale — Quesito 95" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,topic/thermodynamics,argomento/termodinamica,difficolta/2,multidisciplina/multi,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -11386,16 +9857,11 @@ encontrás que el coeficiente de dilatación del acero es de 1,2 x 10-7 1/ºC, t
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT95 Strade ferroviarie (dilatazione termico)**
+**PT95 Vie ferroviarie (dilatazione termica)**
 
-PT95. San Luis. Blu. 
+PT95. San Luis. Azul.
  
-A causa della tua formazione scientifica, sei stato assunto per aiutare a pianificare la costruzione di un tratto.
-di ferrovie. Si desidera coprire un ramo di 560 km con ferrovie in acciaio, di 25 m di lunghezza ciascuna 
-uno a 20°C. Per evitare che le vie si pieghino, complicando il traffico dei treni, ti viene chiesto
-determinare quanti devono essere posti per chilometro. Considerando che la temperatura del 
-La zona varia in estate da 9oC a 37oC e da 10oC a 12oC in inverno e consultando le tue note 
-Se trovi che il coefficiente di dilatazione dell'acciaio è di 1,2 x 10-7 1/oC, ti prepari a fare il tuo lavoro.
+A causa della tua formazione scientifica, sei stato assunto per aiutare a pianificare la costruzione di un tratto di linea ferroviaria. Si intende coprire un tratto di 560 km con rotaie d'acciaio, ciascuna lunga 25 m, a 20º°C. Per evitare che le rotaie si pieghino, complicando il transito dei treni, ti si chiede di determinare quante rotaie vanno posate per ogni chilometro. Tenendo conto che la temperatura della zona varia in estate da 9º°C a 37º°C e da –10 º°C a 12 º°C in inverno, e consultando i tuoi appunti, scopri che il coefficiente di dilatazione dell'acciaio è pari a 1,2 x 10-7 1/°C; ti accingi quindi a svolgere il tuo lavoro.
 
 **Topic:** [[Thermodynamics]], [[Elasticity & Materials]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
@@ -11408,8 +9874,14 @@ Se trovi che il coefficiente di dilatazione dell'acciaio è di 1,2 x 10-7 1/oC, 
 **PT95 Railway tracks (thermal expansion)**
 
 PT95. San Luis. Azul.
+ 
+Due to your scientific training, you have been hired to help plan the construction of a section of railway track. It is desired to cover a 560 km branch with steel rails, each 25 m long, at 20º°C. To prevent the tracks from bending and thus complicating train traffic, you are asked to determine how many rails should be laid per kilometre. Taking into account that the temperature in the area varies from 9º°C to 37º°C in summer and from –10 º°C to 12 º°C in winter, and consulting your notes, you find that the coefficient of thermal expansion of steel is 1.2 x 10⁻⁷ 1/°C; you are now preparing to carry out your task.
 
-Due to your scientific training, you have been hired to help plan the construction of a section of railway tracks. It is desired to cover a branch of 560 km with steel rails, each 25 m long at 20ºC. To prevent the tracks from bending, complicating train traffic, you are asked to determine how many should be placed per kilometer. Taking into account that the temperature in the area varies in summer from 9ºC to 37ºC and from –10 ºC to 12 ºC in winter, and consulting your notes you find that the coefficient of expansion of steel is 1.2 x 10-7 1/ºC, you set out to carry out your task.
+**Topic:** [[Thermodynamics]], [[Elasticity & Materials]]
+**Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 
@@ -11441,17 +9913,15 @@ e. ¿A qué velocidad debería viajar Pedro para alcanzar a Juan a los 80 Km?
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT96 Giovanni e Pietro (incontro cinematografico)**
+**PT96 Juan y Pedro (incontro cinematico)**
 
-PT96. Due maggio, missioni. Blu. 
+PT96. Dos de Mayo, Misiones. Azul.
  
-Giovanni e Pietro si trovano a casa di Pietro. Juan si dirige verso casa sua, che si trova a 240 Km, a 
-una velocità che consideriamo costante di 40 km/h. Un'ora dopo Pietro vede che Giovanni si è dimenticato.
-Ha preso le chiavi della sua casa e ha partito per cercare di raggiungerlo, a velocità costante di 60 Km/h. 
-a. Pedro può raggiungere Juan prima che arrivi a casa sua? 
-b. A che distanza dalla casa di Pietro si trovano? 
-c. Fate un grafico che rappresenti il movimento di entrambi. 
-d. In quanto tempo Pietro raggiunge Giovanni? 
+Juan e Pedro si trovano a casa di Pedro. Juan parte verso casa sua, che dista 240 km, a una velocità che considereremo costante e pari a 40 km/h. Un'ora dopo, Pedro si accorge che Juan ha dimenticato le chiavi di casa sua e parte per cercare di raggiungerlo, a una velocità costante di 60 km/h.
+a. Pedro può raggiungere Juan prima che questi arrivi a casa sua?
+b. A che distanza dalla casa di Pedro si incontreranno?
+c. Realizza un grafico che rappresenti il moto di entrambi.
+d. In quanto tempo Pedro raggiunge Juan?
 e. A che velocità dovrebbe viaggiare Pedro per raggiungere Juan a 80 km?
 
 **Topic:** [[Newtonian Mechanics]]
@@ -11462,16 +9932,22 @@ e. A che velocità dovrebbe viaggiare Pedro per raggiungere Juan a 80 km?
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PT96 Juan and Pedro (kinematic encounter)**
+**PT96 Juan and Pedro (Cinematic Encounter)**
 
 PT96. Dos de Mayo, Misiones. Blue.
-
-Juan and Pedro are at Pedro's house. Juan leaves for his house, which is 240 km away, at a speed that we will consider constant at 40 km/h. 1 hour later Pedro sees that Juan forgot the keys to his house and set off to try to catch up with him, at a constant speed of 60 km/h.
-a. Can Pedro catch up with Juan before he reaches his house?
-b. At what distance from Pedro's house will they meet?
-c. Make a graph that represents the motion of both.
+ 
+Juan and Pedro are at Pedro's house. Juan sets off for his own house, which is 240 km away, at a speed we will assume to be constant at 40 km/h. One hour later, Pedro sees that Juan forgot his house keys and sets off to try to catch up with him at a constant speed of 60 km/h.
+a. Can Pedro catch up with Juan before Juan gets home?
+b. How far from Pedro's house will they meet?
+c. Create a graph representing the motion of both.
 d. In how much time does Pedro catch up with Juan?
-e. At what speed should Pedro travel to catch up with Juan at 80 km?
+e. At what speed should Pedro travel in order to catch up with Juan at 80 km?
+
+**Topic:** [[Newtonian Mechanics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 
@@ -11502,17 +9978,15 @@ d. ¿Cuánta energía cinética tiene en el momento de llegar al suelo?
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT97 Avione scaricato pacchetto (energia potenziale)**
+**PT97 Avion rilascia un pacco (energia potenziale)**
 
-PT97. Due maggio, missioni. Blu. 
+PT97. Dos de Mayo, Misiones. Azul.
  
-Un aereo si trova a volare a 2500 metri di altitudine, quando rilascia un pacchetto.
-de 500 Kg. Supponendo che non ci sia un'aria che si sgretola, e che l'accelerazione della gravità del
-luogo ha un valore di 9,8m/s2 
-a. Qual è il valore dell'energia potenziale del pacchetto al momento del rilascio? 
-b. Quanto tempo ci vuole per arrivare al suolo? 
-c. A che velocità arriva al suolo? 
-d. Quanto energia cinetica ha quando arriva al suolo?
+Un aereo sta volando a un'altitudine di 2500 metri sopra il suolo quando lascia cadere un pacco di 500 kg. Supponendo che non ci sia attrito con l'aria e che l'accelerazione di gravità del luogo abbia un valore di 9,8 m/s²
+a. Qual è il valore dell'energia potenziale del pacco nel momento in cui viene lasciato andare?
+b. Quanto tempo impiega il pacco ad arrivare a terra?
+c. Con quale velocità raggiunge il suolo?
+d. Quanta energia cinetica ha nel momento in cui tocca il suolo?
 
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -11522,18 +9996,25 @@ d. Quanto energia cinetica ha quando arriva al suolo?
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PT97 Airplane releases package (potential energy)**
+**PT97 Plane Drops Package (Potential Energy)**
 
-PT97. Dos de Mayo, Misiones. Azul.
+PT97. Dos de Mayo, Misiones. Blue.
+ 
+An airplane is flying at an altitude of 2500 meters above the ground when it drops a package weighing 500 kg. Assuming there is no air friction and that the local acceleration due to gravity is 9.8 m/s²
+a. What is the value of the potential energy of the package at the moment it is released?
+b. How long does it take for the package to reach the ground?
+c. At what speed does it reach the ground?
+d. How much kinetic energy does it have when it reaches the ground?
 
-An airplane is flying at an altitude of 2500 meters above the ground, when it releases a 500 kg package. Assuming there is no air friction, and that the acceleration due to gravity at the location has a value of 9.8 m/s2 a. What is the value of the potential energy of the package at the moment it is released?
-b. How much time does the package take to reach the ground?
-c. With what speed does it reach the ground?
-d. How much kinetic energy does it have at the moment it reaches the ground?
+**Topic:** [[Conservation of Energy]]
+**Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Projectile (object)|Projectile]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 
-<span class="atom-split" id="q98" data-atom="q98" data-title="Argentina 2005 Locale — Quesito 98" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/newtonian-mechanics,argomento/meccanica,difficolta/2,multidisciplina/mono"></span>
+<span class="atom-split" id="q98" data-atom="q98" data-title="Argentina 2005 Locale — Quesito 98" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/newtonian-mechanics,argomento/meccanica,difficolta/2,multidisciplina/mono,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -11567,20 +10048,16 @@ del estudio de mercado?
 
 **PT98 Automobile con buona accelerazione (energia, potenza)**
 
-PT98. Due maggio, missioni. Blu. 
+PT98. Dos de Mayo, Misiones. Azul.
  
-Una fabbrica deve costruire una nuova auto che, secondo la sua ricerca di mercato, deve avere un'automobile di
-Buona accelerazione. Quindi decidono di costruire un'auto di 1200 Kg di massa, inclusa la
-motore; raggiunge una velocità di 108 Km/h (30 m/s) in 6 secondi. 
-a. Determina la velocità che la macchina può raggiungere. 
-b. Qual è il valore della velocità raggiunta 3 secondi dopo aver avuto
-partita del riposo? 
-c. Qual è la distanza percorsa dalla macchina fino a raggiungere i 108 Km/h? 
-d. Quanto energia cinetica ottiene l'auto ogni sei secondi? 
-e. Supponendo che non ci siano perdite da rottura, quanta energia consuma?
-il motore fino a raggiungere la velocità di 30 m/s? 
-f. Qual è la potenza che deve essere sviluppata dal motore dell'automobile per soddisfare i requisiti?
-- Lo studio di mercato?
+Una fabbrica deve costruire una nuova automobile che, secondo il suo studio di mercato, deve avere una buona accelerazione. Decidono quindi di costruire un'automobile con una massa di 1200 kg, motore incluso, che raggiunga una velocità di 108 km/h (30 m/s) in 6 secondi.
+a. Determina l'accelerazione che l'automobile può raggiungere.
+b. Qual è il valore della velocità raggiunta a 3 secondi dopo aver...
+partita del riposo?
+c. Quale distanza percorre l'automobile fino a raggiungere i 108 km/h?
+d. Quanta energia cinetica acquisisce l'automobile ai 6 secondi?
+e. Supponendo che non ci siano perdite per attrito, quanta energia consuma
+Il motore, fino a raggiungere la velocità di 30 m/s? f. Che potenza deve sviluppare il motore dell'automobile per soddisfare i requisiti dello studio di mercato?
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -11608,6 +10085,8 @@ the engine until it reaches a speed of 30 m/s? f. What power must the car's engi
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
+
+
 
 <span class="atom-split" id="q99" data-atom="q99" data-title="Argentina 2005 Locale — Quesito 99" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/newtonian-mechanics,argomento/meccanica,difficolta/4,multidisciplina/mono,object/cart,object/sphere,object/rope-string"></span>
 
@@ -11675,19 +10154,17 @@ el último  carrito
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Cart (object)|Cart]], [[Sphere (object)|Sphere]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Cart (object)|Cart]], [[Sphere (object)|Sphere]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT99 Carri con sfere cadenti (sistema accoppiato)**
+**PT99 Carrelli con sfere che cadono (sistema accoppiato)**
 
-PT99. Olivos, Buenos Aires. Blu. 
+PT99. Olivos, Buenos Aires. Azul.
  
-(Per l'intero test, g = 10 m/s2) 
- 
- 
+(Per tutta la prova, g = 10 m/s2)
  
  
  
@@ -11709,29 +10186,20 @@ PT99. Olivos, Buenos Aires. Blu.
  
  
  
-Lo schema mostra tre carri separati tra loro per una distanza di tre metri, uniti a una massa 
-sospesa di 3 kg. La massa dei carri è scarsa e ogni sfera ha una massa di 2 kg.
-RELOJ
-   0.00 
-Pulsante
-2 
-1 
-3 
-3 kg 
+ 
+ 
+Lo schema mostra 3 carrelli separati tra loro da una distanza di tre metri, collegati a una massa sospesa di 3 kg. La massa dei carrelli è trascurabile e ogni sfera ha una massa di 2 kg OROLOGIO 0.00 Pulsante 2 1 3 3 kg
 
  
  
-Il pulsatore mette in moto l'orologio e apre la base del contenitore per far cadere le sfere. 
-A t0 = 0 si premere il pulsatore, e quando la prima sfera cade nel carrello (1) il sistema di corpi 
-comincia a muoversi. 
-a) Determine il tempo di caduta di ciascuna sfera fino al carrello. 
-b) Calcolare l'accelerazione iniziale del sistema di carrelli con la prima sfera 
-c) Indicare il tempo t1 in cui il pulsatore deve essere premuto per far cadere la seconda sfera 
-- nel carrello successivo. 
-d) La velocità del sistema nel momento in cui la seconda sfera cade. 
-e) Accelerazione del sistema con le due sfere. 
-f) Indicare il tempo t2 in cui il pulsatore deve essere premuto per far cadere la terza sfera in 
-l'ultimo carrello
+Il pulsante avvia l'orologio e apre la base del contenitore affinché le sfere cadano. In t0 = 0 si preme il pulsante e, quando la prima sfera cade sul carrello (1), il sistema di corpi inizia a muoversi.
+a) Determinare il tempo di caduta di ogni sfera fino a quando non raggiunge il carrello.
+b) Calcolare l'accelerazione iniziale del sistema di carrelli con la prima sfera
+c) Indicare il tempo t1 in cui si deve premere il pulsante affinché la seconda sfera cada
+Nel carrello seguente.
+d) Velocità del sistema nell'istante in cui cade la seconda sfera.
+e) Accelerazione del sistema con le due sfere.
+f) Indicare il tempo t2 in cui si deve premere il pulsante affinché la terza sfera cada sull'ultimo carrello.
 
 
 <!--fig:start-->
@@ -11741,18 +10209,16 @@ l'ultimo carrello
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Cart (object)|Cart]], [[Sphere (object)|Sphere]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Cart (object)|Cart]], [[Sphere (object)|Sphere]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PT99 Cars with falling spheres (coupled system)**
+**PT99 Carts with Falling Spheres (Coupled System)**
 
-PT99. Olive trees, from Buenos Aires. Blue, please. 
+PT99. Olivos, Buenos Aires. Blue.
  
-(For the whole test, g = 10 m/s2) 
- 
- 
+(For the entire test, g = 10 m/s²)
  
  
  
@@ -11774,29 +10240,20 @@ PT99. Olive trees, from Buenos Aires. Blue, please.
  
  
  
-The diagram shows 3 carriages separated by a distance of three meters, joined to a mass.
-suspended by 3 kg. The mass of the carts is despicable and each sphere has a mass of 2 kg.
-RELOJ
-   0.00 
-Pusher .
-2 
-1 
-3 
-3 kg 
+ 
+ 
+The diagram shows 3 carts spaced three meters apart, connected to a suspended mass of 3 kg. The mass of the carts is negligible, and each sphere has a mass of 2 kg CLOCK 0.00 Button 2 1 3 3 kg
 
  
  
-The button starts the clock and opens the bottom of the container so the spheres fall. 
-At t0 = 0, press the button, and when the first sphere falls on the cart (1) the body system 
-It starts moving. 
-(a) Determine the time of fall of each sphere until it reaches the cart. 
-(b) Calculate the initial acceleration of the cart system with the first sphere 
-(c) Indicate the time t1 at which the button must be pressed to drop the second sphere 
-In the next cart. 
-(d) The speed of the system at the moment the second sphere falls. 
-(e) Acceleration of the system with both spheres. 
-(f) Indicate the time t2 at which the button must be pressed to drop the third sphere into 
-The last cart
+The push button starts the clock and opens the base of the container so that the balls fall out. At t0 = 0, the push button is pressed, and when the first ball falls into cart (1), the system of bodies begins to move.
+a) Determine the fall time of each sphere until it reaches the cart.
+b) Calculate the initial acceleration of the cart system with the first sphere
+c) Indicate the time t1 at which the button must be pressed for the second sphere to fall.
+In the following cart.
+d) The speed of the system at the instant when the second sphere falls.
+e) Acceleration of the system with the two spheres.
+f) Indicate the time t2 at which the push-button must be pressed so that the third sphere falls into the last cart.
 
 
 <!--fig:start-->
@@ -11806,12 +10263,12 @@ The last cart
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Cart (object)|Cart]], [[Sphere (object)|Sphere]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Cart (object)|Cart]], [[Sphere (object)|Sphere]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 
-<span class="atom-split" id="q100" data-atom="q100" data-title="Argentina 2005 Locale — Quesito 100" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/rotational-dynamics,argomento/meccanica,difficolta/5,multidisciplina/mono,object/sphere,object/disk"></span>
+<span class="atom-split" id="q100" data-atom="q100" data-title="Argentina 2005 Locale — Quesito 100" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/rotational-dynamics,argomento/meccanica,difficolta/5,multidisciplina/mono,object/sphere,object/disk,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -11880,11 +10337,11 @@ PISO
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT100 Arco rotativo con sfere (MCU e tiro)**
+**PT100 Anello girevole con sfere (MCU e tiro)**
 
-PT100. Olivos, Buenos Aires. Blu. 
+PT100. Olivos, Buenos Aires. Azul.
  
-(Per l'intero test, g = 10 m/s2) 
+(Per tutta la prova, g = 10 m/s²)
  
  
  
@@ -11898,36 +10355,20 @@ PT100. Olivos, Buenos Aires. Blu.
                                                                   
  
  
-Un anello di 40 cm di raggio gira orario a 5 giri al secondo, ha soggetti.
-sfere di massa M uniformemente distribuite sull'anello, che possono liberamente svanire 
-quando è necessario. Supponiamo che in un certo momento (t = 0 secondo) l'anello si trova in 
-La posizione che indica e che sbatte le sfere. 
-a) Rappresentare il vettore velocità di sfera A, B e C sullo schema, senza scala. 
-b) Calcolare il modulo delle velocità delle sfere. 
-c) Prendendo come centro di coordinate il centro di rotazione dell'anello, trovare la posizione della sfera B in t 
-= 2 s. 
-d) Calcolare il tempo che la sfera E deve impiegare per raggiungere il pavimento. 
-e) Determinare l'energia meccanica in base alla massa della sfera E quando raggiunge il pavimento. 
-f) Calcolare la distanza che separa le sfere G e C quando arrivano al pavimento. 
-g) Riprendere l'esperienza, calcolare i PPR che il sistema dovrebbe avere, in modo che
-quando si svelta la sfera H, raggiungere un'altezza massima di 10 metri misurata dal pavimento. 
-h) Riprendere l'esperienza per la seconda volta. Arrivare alla posizione dello schema si libera solo a
-sfera A. Determinare la velocità angolare del sistema per il quale la sfera A colpisce la sfera H
-(che è ancora attaccata all'anello) quando questa passa per la prima volta, dal punto di lancio della sfera A. 
+Un anello di 40 cm di raggio ruota in senso orario a una velocità di 5 giri al secondo; sull'anello sono fissate sfere di massa M distribuite uniformemente, le quali possono staccarsi liberamente quando necessario. Supponiamo che in un certo istante (t = 0 secondi) l'anello si trovi nella posizione indicata e che le sfere si stacchino.
+a) Rappresentare il vettore velocità delle sfere A, B e C sullo schema, senza scala.
+b) Calcolare il modulo delle velocità delle sfere.
+c) Prendendo come centro di coordinate il centro di rotazione dell'anello, determinare la posizione della sfera B in t.
+= 2 s.
+d) Determinare il tempo che impiega la sfera E per raggiungere il pavimento.
+e) Determinare l'energia meccanica in funzione della massa della sfera E quando questa raggiunge il pavimento.
+f) Determinare la distanza che separa le sfere G e C quando arrivano al pavimento. g) Si riavvia nuovamente l'esperimento; calcolare i giri al minuto che il sistema dovrebbe avere affinché, quando la sfera H si stacca, raggiunga un'altezza massima di 10 metri misurata a partire dal pavimento. h) Si riavvia l'esperimento per la seconda volta. Quando si raggiunge la posizione indicata nello schema, si libera solo la sfera A. Determinare la velocità angolare del sistema per cui la sfera A urti la sfera H (che rimane ancorata all'anello) quando questa passa per la prima volta per il punto di lancio della sfera A.
  
  
  
  
  
-D 
-E 
-B 
-A 
-F 
-H 
-G 
-8 metri 
-PISO
+D E B A F H G 8 metri PIANO
 
 
 <!--fig:start-->
@@ -11942,11 +10383,11 @@ PISO
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PT100 Spinning beam with spheres (MCU and shot)**
+**PT100 Rotating Ring with Spheres (MCU and Pull)**
 
-PT100. Olive trees, from Buenos Aires. Blue, please. 
+PT100. Olivos, Buenos Aires. Blue.
  
-(For the whole test, g = 10 m/s2) 
+(For the entire test, g = 10 m/s²)
  
  
  
@@ -11960,36 +10401,20 @@ PT100. Olive trees, from Buenos Aires. Blue, please.
                                                                   
  
  
-A 40 cm radius ring rotates clockwise at a rate of 5 turns per second, has subjects.
-M-mass spheres evenly distributed over the ring, which can be freely detached 
-when required. Suppose at some point (t = 0 second) the ring is at 
-The position is indicated and the spheres are removed. 
-(a) Representing the speed vector of sphere A, B and C over the scheme, without scale. 
-(b) Calculate the modulus of the velocities of the spheres. 
-(c) Taking as the centre of coordinates the center of rotation of the ring, find the position of the sphere B in t 
-= 2 s. 
-(d) Find the time it takes the E-sphere to reach the floor. 
-(e) Determine the mechanical energy based on the mass of the E-sphere when it reaches the floor. 
-(f) Find the distance between the G and C spheres when they reach the floor. 
-g) Restart the experiment, calculate the RPMs the system should have, so that 
-When the H-sphere is removed, reach a maximum height of 10 metres measured from the floor. 
-(h) Re-start the experiment for the second time. When you get to the scheme position you release only a
-Sphere A. Determine the angular velocity of the system for which , the sphere A collides with the sphere H 
-(which is still attached to the ring) when it passes first, through the launch point of the sphere A. 
+A hoop with a radius of 40 cm rotates clockwise at a rate of 5 revolutions per second; spheres of mass M are attached to it and distributed uniformly around the hoop; the spheres can detach freely when needed. Suppose that at a certain moment (t = 0 seconds) the hoop is in the position shown, and the spheres detach.
+a) Represent the velocity vectors of spheres A, B, and C on the diagram, without scale.
+b) Calculate the magnitude of the velocities of the spheres.
+c) Taking the center of rotation of the ring as the coordinate origin, find the position of sphere B at t.
+= 2 s.
+d) Find the time it takes for sphere E to reach the floor.
+e) Determine the mechanical energy of the sphere E as a function of mass when it reaches the floor.
+f) Find the distance between spheres G and C when they reach the floor. g) The experiment is restarted; calculate the RPM that the system should have so that, when sphere H is released, it reaches a maximum height of 10 meters measured from the floor. h) The experiment is restarted a second time. When the position shown in the diagram is reached, only sphere A is released. Determine the angular velocity of the system for which sphere A collides with sphere H (which remains attached to the ring) when sphere H passes for the first time through the launch point of sphere A.
  
  
  
  
  
-D 
-E 
-B 
-A 
-F 
-H 
-G 
-8 meters 
-The PISO
+D E B A F H G 8 meters FLOOR
 
 
 <!--fig:start-->
@@ -12004,7 +10429,7 @@ The PISO
 
 
 
-<span class="atom-split" id="q101" data-atom="q101" data-title="Argentina 2005 Locale — Quesito 101" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Fluidi,topic/fluid-mechanics,argomento/fluidi,difficolta/4,multidisciplina/multi,object/lever,object/tank-container"></span>
+<span class="atom-split" id="q101" data-atom="q101" data-title="Argentina 2005 Locale — Quesito 101" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Fluidi,topic/fluid-mechanics,argomento/fluidi,difficolta/4,multidisciplina/multi,object/lever,object/tank-container,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -12063,7 +10488,7 @@ hilo.
 **Topic:** [[Fluid Mechanics]], [[Rigid Body Statics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Lever (object)|Lever]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Lever (object)|Lever]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
@@ -12071,26 +10496,19 @@ hilo.
 
 **PT101 Prisma di ferro in acqua con leva**
 
-PT101. Olivos, Buenos Aires. Blu. 
+PT101. Olivos, Buenos Aires. Azul.
  
-(Per l'intero test, g = 10 m/s2) 
+(Per tutta la prova, g = 10 m/s²)
  
                                                                                                                                          
-                                                     C                                               0                                A              
+C 0 A
  
  
  
  
  
    
-                                                                                                                 . 
-                                                 B                                                     
-A
-O
-O
-C
-.2
-=
+. B A O O C .2 =
  
  
  
@@ -12103,52 +10521,38 @@ C
  
  
  
-Un prisma di ferro sospeso da un dinamometro, ha metà del suo volume immerso in
-acqua. 
-a) Calcolare il volume del corpo 
-b) Calcolare il peso corporeo 
-c) Calcolare la forza all'estremità A della leva il cui peso è di 100 N. 
-d) Poi si taglia il filo in B. Scommettere la viscosità, creare un grafico
-che correla la forza netta a funzione di x, fino a quando non si immerge completamente da x 
-/ 2 fino a x (sendo x la altezza totale del corpo) 
-e) Scommettere gli arruggi e trovare l'accelerazione del corpo durante il suo
-immersione e fino al fondo. 
-f) Per salvare il corpo dal fondo, legare un pallone pieno di aria (vedi schema). 
-Determinare il minimo volume di tale bulbo, disprezzando il peso del materiale e il volume di
-filo.
-
-
+Un prisma di ferro sospeso a un dinamometro ha metà del proprio volume immerso nell'acqua.
+a) Calcolare il volume del corpo
+b) Calcolare il peso del corpo
+c) Calcolare la forza all'estremità A della leva il cui peso è di 100 N.
+d) Successivamente, si taglia il filo in B. Trascurando la viscosità, costruire un grafico
+che metta in relazione la forza risultante in funzione di x, fino a quando non si immerge completamente da x/2 a x (dove x è l'altezza totale del corpo)
+e) Trascurando gli attriti, determinare l'accelerazione che il corpo possiede durante il suo
+Immersione e fino a quando raggiunge il fondo. f) Per recuperare il corpo dal fondo, lo lego a un pallone pieno d'aria (vedi schema). Determinare il volume minimo di detto pallone, trascurando il peso del materiale e del filo.
 
 **Topic:** [[Fluid Mechanics]], [[Rigid Body Statics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Lever (object)|Lever]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Lever (object)|Lever]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PT101 Water-based iron prism with lever**
+**PT101 Iron Prism in Water with Lever**
 
-PT101. Olive trees, from Buenos Aires. Blue, please. 
+PT101. Olivos, Buenos Aires. Blue.
  
-(For the whole test, g = 10 m/s2) 
+(For the entire test, g = 10 m/s²)
  
                                                                                                                                          
-                                                     C                                               0                                A              
+C 0 A
  
  
  
  
  
    
-                                                                                                                 . 
-                                                 B                                                     
-A
-O
-O
-C
-.2
-=
+. B A O O C .2 =
  
  
  
@@ -12161,26 +10565,19 @@ C
  
  
  
-A prism of iron suspended from a dynamometer, has half its volume submerged in
-- What? 
-(a) Calculate the body volume 
-(b) Calculate body weight 
-(c) Calculate the force at the A-end of the lever whose weight is 100 N. 
-(d) Then cut the thread in B . Disregarding viscosity, making a chart.
-So we're going to have to relate the net force to x, until it completely submerges from x.
-/ 2 to x (being x the total height of the body) 
-e) Disregarding the friction find the acceleration the body has during its
-I'm going to dive in and get to the bottom of it. 
-f) To rescue the body from the bottom, tie it to an air balloon (see diagram). 
-Determine the minimum volume of the balloon, regardless of the weight of the material and the volume of the balloon.
-I'm going to do it.
-
-
+An iron prism suspended from a dynamometer has half of its volume submerged in water.
+a) Calculate the volume of the body
+b) Calculate the weight of the body
+c) Calculate the force at end A of the lever whose weight is 100 N.
+d) Then the thread is cut at B. Ignoring viscosity, construct a graph.
+that relates the net force as a function of x, up to the point at which it becomes fully submerged from x/2 to x (where x is the total height of the body)
+e) Ignoring friction, find the acceleration of the body during its
+Immersion and until it reaches the bottom. f) To rescue the body from the bottom, I tie it to a balloon filled with air (see diagram). Determine the minimum volume of said balloon, neglecting the weight of the material and the thread.
 
 **Topic:** [[Fluid Mechanics]], [[Rigid Body Statics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Lever (object)|Lever]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Lever (object)|Lever]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
@@ -12247,47 +10644,28 @@ tiempo alcanzará la temperatura de 230ºC, si la potencia del calentador es de 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT102 Calore liquido (grafico Q-T)**
+**PT102 Riscaldamento del liquido (grafico Q-T)**
 
-PT102. Santiago del Estero. Blu. 
+PT102. Santiago del Estero. Azul.
  
-Un campione di 20 grammi di liquido viene riscaldato in un recipiente fermo, secondo il
-mostra il seguente grafico: 
+Un campione di 20 grammi di un liquido viene riscaldato in un recipiente chiuso ermeticamente, come mostra il grafico seguente:
  
-A(50, 0)
-D(230, 
-1540)
-C(80, 1360)
-B(80, 360)
-0
-500
-1000
-1500
-2000
-0
-100
-200
-300
-ToC
-Q(cal)
-Serie 1
+A(50, 0) D(230, 1540) C(80, 1360) B(80, 360) 0 500 1000 1500 2000 0 100 200 300 TºC Q(cal) Serie1
  
-Indicazione del 
-Dinoimetro: 500 N 
-Pe(Fe) = 7,8 104 N/m3 
+Indicazione del dinamometro: 500 N Pe(Fe) = 7,8 104 N/m3
  
-Pe(acqua) = 104 N/m3 
+Pe(Acqua) = 104 N/m3
  
-Pe(Aire) = 1,3 10 N/m3 
+Pe(Aire) = 1,3 10 N/m3
 
  
  
-Determina: 
-a) Qual è la temperatura iniziale e la temperatura finale del campione? 
-b) cosa è successo al sistema negli Stati rappresentati nei punti B-C? 
-c) Qual è la specificità di calore della sostanza tra A-B e C-D? 
-d) Se il recipiente perde il 10% dell'energia per radiazioni e convezione, per quanto?
-Il tempo raggiungerà la temperatura di 230°C, se la potenza del riscaldatore è di 80W?
+Determinare:
+a) Quali sono la temperatura iniziale e quella finale del campione?
+b) Che cosa è successo al sistema negli stati rappresentati nei punti B-C?
+c) Qual è il calore specifico della sostanza tra A-B e tra C-D?
+d) Se ora il recipiente perde per radiazione e convezione il 10% dell'energia, di quanto
+Il tempo necessario per raggiungere la temperatura di 230º °C, se la potenza del riscaldatore è di 80 W?
 
 
 <!--fig:start-->
@@ -12302,47 +10680,28 @@ Il tempo raggiungerà la temperatura di 230°C, se la potenza del riscaldatore �
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following table shows the results of the calculation of the total energy consumption of the product:
+**PT102 Liquid Heating (Q-T Graph)**
 
-PT102. The first is the Spanish. Blue, please. 
+PT102. Santiago del Estero. Azul.
  
-A sample of 20 grams of a liquid is heated in an airtight container, according to the
-The following graph is shown: 
+A 20-gram sample of a liquid is heated in a tightly sealed container, as shown in the following graph:
  
-A(50, 0)
-D(230, 
-1540)
-C(80, 1360)
-B(80, 360)
-0
-500
-1000
-1500
-2000
-0
-100
-200
-300
-ToC
-(Q)
-The following is the list of the categories of products:
+A(50, 0) D(230, 1540) C(80, 1360) B(80, 360) 0 500 1000 1500 2000 0 100 200 300 TºC Q(cal) Series1
  
-Indication of the 
-The dynamometer shall be: 500 N
-Pe(Fe) = 7,8 104 N/m3 
+Dynamometer reading: 500 N Pe(Fe) = 7.8 × 10⁴ N/m³
  
-Pe(Water) = 104 N/m3 
+Pe(Water) = 104 N/m3
  
-Pe(Aire) = 1.3 10 N/m3 
+Pe(Air) = 1.3 10 N/m³
 
  
  
-Determine the following: 
-(a) What is the starting and end temperature of the sample? 
-(b) what happened to the system in the states represented in points B-C? 
-(c) What is the specific heat of the substance between A-B and C-D? 
-(d) If the container now loses 10% of its energy due to radiation and convection, how much
-Time will reach 230 degrees Celsius if the heater power is 80W?
+Determine:
+a) What are the initial and final temperatures of the sample?
+b) What happened to the system in the states represented at points B-C?
+c) What is the specific heat of the substance between A-B and between C-D?
+d) If now the container loses 10% of the energy by radiation and convection, by how much
+How long will it take to reach a temperature of 230º°C if the heater power is 80 W?
 
 
 <!--fig:start-->
@@ -12386,15 +10745,9 @@ Justificar las respuestas numéricamente.
 
 **PT103 Insetto tra due blocchi (Newton)**
 
-PT103. Santiago del Estero. Blu. 
+PT103. Santiago del Estero. Azul.
  
-Un piccolo insetto viene posto tra due blocchi di massa Mp=20 Kg e Ms=10 kg su un tavolo
-orizzontale senza attrito. Una forza orizzontale F= 30 N può essere applicata a Mp o Ms come 
-mostra la figura. a) In quale caso l'insetto ha la maggiore probabilità di sopravvivere? b) La 
-l'accelerazione è la stessa in entrambi i casi? 
-Giustificare numericamente le risposte.
-
-
+Un piccolo insetto viene collocato tra due blocchi di massa Mp= 20 kg e Ms= 10 kg su un tavolo orizzontale privo di attrito. Una forza orizzontale F= 30 N può essere applicata oppure a Mp oppure a Ms, come mostrato nella figura. a) In quale dei due casi l'insetto ha maggiori possibilità di sopravvivere? b) L'accelerazione è la stessa in entrambi i casi? Giustificare le risposte numericamente.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -12404,17 +10757,11 @@ Giustificare numericamente le risposte.
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PT103 Insect between two blocks (Newton)**
+**PT103 Insect between Two Blocks (Newton)**
 
-PT103. The first is the Spanish. Blue, please. 
+PT103. Santiago del Estero. Azul.
  
-A small insect is placed between two blocks of mass Mp=20 kg and Ms=10 kg on a table.
-horizontal without friction. A horizontal force F= 30 N can be applied to either Mp or Ms as 
-It shows the figure. (a) In which of the two cases is the insect most likely to survive? b) La 
-Is the acceleration the same in both cases? 
-Justify the answers numerically.
-
-
+A small insect is placed between two blocks of mass Mp = 20 kg and Ms = 10 kg on a horizontal frictionless table. A horizontal force F = 30 N can be applied to either Mp or Ms, as shown in the figure. a) In which of the two cases does the insect have a greater chance of surviving? b) Is the acceleration the same in both cases? Justify the answers numerically.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -12424,7 +10771,7 @@ Justify the answers numerically.
 
 
 
-<span class="atom-split" id="q104" data-atom="q104" data-title="Argentina 2005 Locale — Quesito 104" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Fluidi,topic/fluid-mechanics,argomento/fluidi,difficolta/3,multidisciplina/multi"></span>
+<span class="atom-split" id="q104" data-atom="q104" data-title="Argentina 2005 Locale — Quesito 104" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Fluidi,topic/fluid-mechanics,argomento/fluidi,difficolta/3,multidisciplina/multi,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -12448,14 +10795,11 @@ de su recorrido, hasta llegar a dicha profundidad.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT104 Rottura e ingresso in acqua (push)**
+**PT104 Caduta e ingresso in acqua (spinta)**
 
-PT104. Santiago del Estero. Blu. 
+PT104. Santiago del Estero. Azul.
  
-Da quando è stato abbassato un oggetto, densità 0,8 gr/cm3 che si immerge in acqua 
-fino a 2,5 cm di profondità, se quando entra nell'acqua si allontana 5 cm3. Calcola anche il tempo totale 
-dal suo percorso, fino a raggiungere tale profondità. 
-(considerare solo la spinta come opponente al movimento, densità dell'acqua 1 gr/ cm3, g= 9,8 m/s2)
+Da quale altezza è stato lasciato cadere un oggetto, la cui densità è di 0,8 g/cm³, che si immerge in acqua fino a una profondità di 2,5 cm, se, entrando in acqua, sposta 5 cm³? Calcoli inoltre il tempo totale del suo percorso fino al raggiungimento di tale profondità. (Si consideri solo la spinta di Archimede come forza opposta al moto; densità dell'acqua 1 g/cm³; g = 9,8 m/s²)
 
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -12476,6 +10820,8 @@ Since an object with a density of 0.8 g/cm³ was dropped from a certain height, 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
+
+
 
 <span class="atom-split" id="q105" data-atom="q105" data-title="Argentina 2005 Locale — Quesito 105" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Fluidi,topic/fluid-mechanics,argomento/fluidi,difficolta/4,multidisciplina/mono,object/cylinder,object/tank-container"></span>
 
@@ -12527,47 +10873,27 @@ Esquema A
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Cylinder (object)|Cylinder]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT105 Cork in acqua (forza, ascesa, altezza)**
+**PT105 Sughero in acqua (forze, salita, altezza)**
 
-PT105. Città di Buenos Aires. Verde. 
+PT105. Città di Buenos Aires. Verde.
  
-Vediamo chi si sposa!!!! 
+!!!! Vediamo chi si sposa!!!!
  
-In un recipiente di vetro alto 10 centimetri e di diametro 7 centimetri, contenente acqua 
-come indicato nello schema A, è sostenuto da un filo di cotone, un cork (cilindrico) di 2 
-centimetri di diametro e 3 centimetri di altezza. Il modulo della differenza di pressione tra il punto a 
-e il punto b è 0,03 Pascal, e la pressione sostenuta al punto a (sulla superficie superiore del 
-Cork) è 101.594 Pasquali. 
-I) 
-Squematizzare le forze che agiscono sul cork, se il filo fosse tagliato, e non lo sapremmo.
-che liquido e che materiale sono, analizzare cosa accadrebbe in caso di liquido di maggiore densità 
-che il solido, e viceversa. 
-II) 
-Se il filo viene tagliato, calcolare: 
-a. Velocità finale, prima di uscire dall'acqua. Analizzare e 
-schematizzare le forze che agiscono nel cork in
-Il momento in cui esce dall'acqua
-b. Il tempo che ci vuole per salire fino alla superficie
-senza uscire dal liquido. Indicare diagrammi di forza che 
-- di cui si tratta, in particolare, di un'azione di
-Le forze di calcolo del tempo chiariscono il
-la forza di cui trattasi. 
-c. Considerando che il cork è appena uscito .
-completamente fuori dall'acqua, altezza massima raggiunta.
-- Per lui. Esprimi quale valore di velocità iniziale 
-Prende per la promozione, e giustifica. 
+In un recipiente di vetro alto 10 centimetri e con diametro di 7 centimetri, che contiene acqua come indicato nello schema A, è sostenuto da un filo di cotone un tappo di sughero (cilindrico) di 2 centimetri di diametro e 3 centimetri di altezza. Il modulo della differenza di pressione tra il punto a e il punto b è 0,03 pascal, e la pressione sostenuta nel punto a (sulla superficie superiore del tappo di sughero) è 101,594 pascal. I) Schematizzare le forze che agiscono sul tappo di sughero qualora il filo venisse tagliato e non si sapesse che liquido e che materiale siano; analizzare cosa accadrebbe nel caso di un liquido di densità maggiore di quella del solido, e viceversa. II) Se il filo viene tagliato, calcolare:
+a. Velocità finale, prima di uscire dall'acqua. Analizzare e
+Schematizzare le forze che agiscono sul sughero nel momento in cui esce dall'acqua
+b. Tempo necessario per risalire fino alla superficie
+Senza uscire dal liquido. Indicare i diagrammi delle forze agenti e, qualora non si utilizzi una di tali forze per il calcolo del tempo, chiarire il criterio per escludere tale forza.
+c. Considerando che il sughero è appena uscito
+completamente dell'acqua, altezza massima raggiunta da esso. Spiegare quale valore di velocità iniziale si assume per la salita e giustificare.
  
-    Mp
-Ms
-Mp 
-Ms 
-Schema A
+Mp Ms Mp Ms Schema A
 
 
 <!--fig:start-->
@@ -12577,7 +10903,7 @@ Schema A
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Cylinder (object)|Cylinder]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -12605,6 +10931,10 @@ Diagram A
 <!--fig:start-->
 ![[cuadernillo_2005_p54_f1.png]]
 <!--fig:end-->
+**Topic:** [[Fluid Mechanics]]
+**Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Cylinder (object)|Cylinder]], [[Tank-Container (object)|Tank/Container]]
 
 
 
@@ -12637,19 +10967,13 @@ tiene que ver con la transferencia de calor)
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT106 Coppa gelata refrigerata con ghiaccio (calorimetria)**
+**PT106 Sfera di rame raffreddata con ghiaccio (calorimetria)**
 
-PT106. Città di Buenos Aires. Verde. 
+PT106. Città di Buenos Aires. Verde.
  
-La palla folle!!!! 
+!!!!La pallina pazza!!!!
  
-Un ricco mercante di metallo in un rapimento di follia, e dopo aver lavorato 48 ore senza sosta in
-il suo laboratorio, prevede di utilizzare un contenitore di plastica contenente 500 millilitri di acqua, e 30
-I grammo di ghiaccio (il sistema è in equilibrio) per raffreddare una pallina di rame di 4 
-diametro di 95 °C. 
-Come noi apprezziamo il contenitore, chiediamo, smentisce o acconsente al commerciante a seconda del suo desiderio, grado.
-di follia, morale o saldo in conto bancario. (Indicare se il motivo per cui non lo ritieni possibile 
-(che riguarda il trasferimento di calore)
+Un facoltoso commerciante di metalli, in un impeto di follia e dopo aver lavorato per 48 ore senza sosta nel proprio laboratorio, progetta di utilizzare un contenitore di plastica che contiene 500 millilitri d'acqua e 30 grammi di ghiaccio (il sistema è in equilibrio) per raffreddare una pallina di rame del diametro di 4 centimetri a 95 °C. Poiché stiamo valutando il contenitore, gli chiediamo di smentire o avallare il commerciante a seconda dei propri umori, del proprio grado di follia, della propria morale o del saldo sul conto bancario. (Indicare se il motivo per cui si ritiene che ciò non sia possibile abbia a che fare con il trasferimento di calore)
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
@@ -12659,19 +10983,13 @@ di follia, morale o saldo in conto bancario. (Indicare se il motivo per cui non 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PT106 Ice-cooled copper bowl (calorimetry)**
+**PT106 Copper pellet cooled with ice (calorimetry)**
 
-PT106. City of Buenos Aires. Green, please. 
+PT106. City of Buenos Aires. Green.
  
-The crazy little ball!!!! 
+!!!!The Crazy Little Ball!!!!
  
-A wealthy metal trader in a crazy kidnapping, and after working 48 hours nonstop at
-His lab plans to use a plastic container containing 500 milliliters of water, and 30 
-The system is in equilibrium to cool a copper ball of 4 grams.
-The following conditions shall apply: 
-As we value the container, we ask, deny or approve the merchant according to his desire, degree.
-of insanity, morals, or bank account balance. (Include whether the reason you do not believe it possible 
-(It's about heat transfer)
+A wealthy metal merchant, in a fit of madness and after working 48 hours straight in his laboratory, plans to use a plastic container holding 500 milliliters of water and 30 grams of ice (the system is in equilibrium) to cool a small copper ball 4 centimeters in diameter to 95 °C. Since we are estimating the container, we ask you to refute or endorse the merchant as you see fit—depending on your whims, degree of madness, moral compass, or bank account balance. (Indicate whether the reason you do not believe this is possible has to do with heat transfer.)
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
@@ -12681,7 +10999,7 @@ of insanity, morals, or bank account balance. (Include whether the reason you do
 
 
 
-<span class="atom-split" id="q107" data-atom="q107" data-title="Argentina 2005 Locale — Quesito 107" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Elettromagnetismo,topic/circuits,argomento/elettromagnetismo,difficolta/4,multidisciplina/multi,object/resistor"></span>
+<span class="atom-split" id="q107" data-atom="q107" data-title="Argentina 2005 Locale — Quesito 107" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Elettromagnetismo,topic/circuits,argomento/elettromagnetismo,difficolta/4,multidisciplina/multi,object/resistor,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -12724,24 +11042,15 @@ Esquema B
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT107 Circuito con resistenza a temperatura**
+**PT107 Circuito con resistività dipendente dalla temperatura**
 
-PT107. Città di Buenos Aires. Verde. 
+PT107. Città di Buenos Aires. Verde.
  
-Resistenza al freddo!!!! 
+!!!!Resistenza al freddo!!!!
  
-Il circuito di Schema B, alimentato con una differenza di potenziale di 220 V, è fabbricato in una
-città dove la temperatura media è 20 °C. Se lo stesso circuito viene portato in un'altra città, dove
-La temperatura media è di  20 °C, che modifiche devono essere apportate al circuito considerando il 
-Coefficiente di variazione della resistenza termico pari a 0,00391. 
+Se si realizza il circuito dello Schema B, alimentato da una differenza di potenziale di 220 V, in una città dove la temperatura media è di 20 °C. Se lo stesso circuito viene trasferito in un'altra città, dove la temperatura media è di – 20 °C, quali modifiche bisogna apportare al circuito considerando il coefficiente di variazione della resistività termica pari a 0,00391?
  
-R1 = 2 Ω 
-R2 = 20 Ω 
-R3 = 1 Ω 
-R4 = 5 Ω 
-R5 = 10 Ω 
-R6 = 10 Ω 
-R7 = 16 Ω 
+R1 = 2 Ω R2 = 20 Ω R3 = 1 Ω R4 = 5 Ω R5 = 10 Ω R6 = 10 Ω R7 = 16 Ω
  
  
                                             
@@ -12760,24 +11069,15 @@ Schema B
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PT107 Temperature-dependent resistivity circuit**
+**PT107 Circuit with Temperature-Dependent Resistivity**
 
-PT107. City of Buenos Aires. Green, please. 
+PT107. City of Buenos Aires. Green.
  
-Resistance to cold! 
+!!!!Cold Resistance!!!!
  
-The Scheme B circuit, which is fed with a potential difference of 220 V, is manufactured in a 
-city where the average temperature is 20 °C. If the same circuit is taken to another city, where 
-The average temperature is  20 °C, which changes must be made to the circuit considering the 
-The coefficient of variation of thermal resistance is 0.00391. 
+Circuit B is manufactured and powered by a potential difference of 220 V in a city where the average temperature is 20 °C. If the same circuit is taken to another city where the average temperature is –20 °C, what modifications must be made to the circuit considering the thermal resistivity variation coefficient equal to 0.00391?
  
-R1 = 2 Ω 
-R2 = 20 Ω 
-R3 = 1 Ω 
-R4 = 5 Ω 
-R5 = 10 Ω 
-R6 = 10 Ω 
-R7 = 16 Ω 
+R1 = 2 Ω R2 = 20 Ω R3 = 1 Ω R4 = 5 Ω R5 = 10 Ω R6 = 10 Ω R7 = 16 Ω
  
  
                                             
@@ -12819,13 +11119,11 @@ persona y dónde está colocada la carga?
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT108 Due persone portano carico su una barra (levante)**
+**PT108 Due persone trasportano un carico su barra (leva)**
 
-PT108. Eduardo Castex, La Pampa. Blu. 
+PT108. Eduardo Castex, La Pampa. Azul.
  
-Due persone portano un carico di 120 kg. appesa a una barra orizzontale di 2,7 metri. Lungo, che 
-sostengono per gli estremi. La parte anteriore tiene una parte pari a 40 kg. Che sforzo fa l' altra?
-persona e dove è posta la carica?
+Due persone sorreggono un carico di 120 kg appeso a una barra orizzontale lunga 2,7 m, tenendola per le estremità. Quella davanti sostiene una parte pari a 40 kg. Quale sforzo compie l'altra persona e dove è posizionato il carico?
 
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
@@ -12837,9 +11135,15 @@ persona e dove è posta la carica?
 
 **PT108 Two people carry a load on a bar (lever)**
 
-PT108. Eduardo Castex, La Pampa. Azul.
+PT108. Eduardo Castex, La Pampa. Blue.
+ 
+Two people are carrying a 120 kg load suspended from a horizontal bar 2.7 m long, which they hold at the ends. The person at the front is supporting a portion equal to 40 kg. What force is the other person exerting, and where is the load positioned?
 
-Two people carry a 120 kg load hanging from a horizontal bar 2.7 m long, which they hold by the ends. The person in front supports a part equal to 40 kg. What effort does the other person make and where is the load placed?
+**Topic:** [[Rigid Body Statics]]
+**Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Beam (object)|Beam]], [[Lever (object)|Lever]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 
@@ -12876,6 +11180,7 @@ Quanti chili. Agua a 10°C deve essere miscelato con 70 kg. di acqua a 50°C per
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
+**Risposta:** **42 kg** · *risposta dedotta, non ufficiale*
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -12890,6 +11195,9 @@ How many kg of water at 10º c must be mixed with 70 kg of water at 50º c to ob
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
+**Answer:** **42 kg** · *deduced answer, not official*
+
+
 
 <span class="atom-split" id="q110" data-atom="q110" data-title="Argentina 2005 Locale — Quesito 110" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Ottica,topic/geometric-optics,argomento/ottica,difficolta/2,multidisciplina/mono,object/mirror"></span>
 
@@ -12940,6 +11248,8 @@ Using a concave mirror, the image of an object placed 8 cm from the mirror is ob
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
+
+
 <span class="atom-split" id="q111" data-atom="q111" data-title="Argentina 2005 Locale — Quesito 111" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/conservation-of-momentum,argomento/meccanica,difficolta/2,multidisciplina/mono"></span>
 
 <div class="qlang-switch" data-default="es"></div>
@@ -12966,15 +11276,15 @@ grande con 4 m/s.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT111 Pesce che ingoia un altro (scontro inelastico)**
+**PT111 Sfera che trascina un'altra (urto anelastico)**
 
-PT111. Città di Córdoba. Blu. 
+PT111. Città di Córdoba. Azzurro.
  
-a) Considerare un pesce di 6 kg che nuota verso un pesce di 2 kg che sta a riposo e lo ingoia. Se il pesce 
-grande nulla a 1 m/s, qual è la sua velocità immediatamente dopo il pranzo? 
-b) Supponiamo che il pesce piccolo non sia a riposo ma che stia nuotando verso il pesce grande a 2 m/s,
-mentre questo si muove come in a). Qual è la velocità del grande dopo averlo inghiottito? 
-c) Infine, si chiede quale sarebbe la velocità se il pesce piccolo nuotasse verso il pesce prima del pranzo 
+a) Considera un pesce di 6 kg che nuota verso un altro pesce di 2 kg che è fermo e lo inghiotte. Se il pesce
+Grande nada a 1 m/s, qual è la sua velocità subito dopo pranzo?
+b) Supponiamo che il pesce piccolo non sia fermo, ma nuoti verso il pesce grande a 2 m/s,
+Mentre questo si muove come in a). Quale sarà ora la velocità del grande dopo averlo ingoiato?
+c) Infine, rispondi quale sarebbe la velocità se il pesce piccolo nuotasse prima di pranzo verso il pesce
 grande con 4 m/s.
 
 **Topic:** [[Conservation of Momentum]]
@@ -13002,7 +11312,9 @@ large at 4 m/s.
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
-<span class="atom-split" id="q112" data-atom="q112" data-title="Argentina 2005 Locale — Quesito 112" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,topic/thermodynamics,argomento/termodinamica,difficolta/3,multidisciplina/multi,object/rod"></span>
+
+
+<span class="atom-split" id="q112" data-atom="q112" data-title="Argentina 2005 Locale — Quesito 112" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,topic/thermodynamics,argomento/termodinamica,difficolta/3,multidisciplina/multi,object/rod,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -13029,16 +11341,13 @@ c) ¿ Cuál fue la variación del diámetro?
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT112 Basti di ferro (dilatazione e calore)**
+**PT112 Barre di ferro (dilatazione e calore)**
 
-PT112. Città di Córdoba. Blu. 
+PT112. Ciudad de Córdoba. Blu.
  
-In un'industria delle auto-particelle si lavorano con bastone cilindrici di ferro di un centimetro di diametro, i cui
-il cui coefficiente di dilatazione lineare è di 0,000011 oC-1 e il cui calore specifico è di 0,11 cal/g.oC,
-30 010 cm di lunghezza delle bacche a 15 oC e dopo averli sottoposti a una
-la fonte termico è di 30,022 cm. La densità del ferro è di 7,6 g(cm3. 
-a) A che temperatura sono state sottoposte le bacche? 
-b) Quanta calore è stato necessario? 
+In un'industria di componenti per autoveicoli si lavora con barre cilindriche di ferro del diametro di 1 cm, il cui coefficiente di dilatazione lineare è 0,000011 ºC-1 e il cui calore specifico è di 0,11 cal/g.ºC; la lunghezza delle barre è di 30,010 cm a una temperatura di 15 ºC, e dopo essere state sottoposte a una sorgente termica è di 30,022 cm. La densità del ferro è di 7,6 g/cm³.
+a) A quale temperatura sono state sottoposte le barrette?
+b) Qual è stata la quantità di calore necessaria?
 c) Qual è stata la variazione del diametro?
 
 **Topic:** [[Thermodynamics]], [[Elasticity & Materials]]
@@ -13064,7 +11373,9 @@ c) What was the variation in the diameter?
 **Objects:** [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
-<span class="atom-split" id="q113" data-atom="q113" data-title="Argentina 2005 Locale — Quesito 113" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Onde e Oscillazioni,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/3,multidisciplina/multi,object/pendulum"></span>
+
+
+<span class="atom-split" id="q113" data-atom="q113" data-title="Argentina 2005 Locale — Quesito 113" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Onde e Oscillazioni,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/3,multidisciplina/multi,object/pendulum,topic/oscillations-e-waves,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -13097,14 +11408,12 @@ c) ¿ Cuál será el período de este péndulo?
 
 **PT113 Pendolo con chiodo (energia e periodo)**
 
-PT113. Città di Córdoba. Blu. 
+PT113. Città di Córdoba. Blu.
  
-Un pendolo di un metro. La durata è inizialmente mantenuta con un 
-angolo di 20 o con la verticale. Quando lo rilascia, il filo si trova con un
-un'unghia a metà della lunghezza. 
-a) Qual è la sua energia potenziale iniziale? 
-b) Quale angolo raggiungerà quando arriverà al punto M? 
-c) Qual è il periodo di questo pendolo?
+Un pendolo di 1 m di lunghezza è inizialmente tenuto con un angolo di 20 º rispetto alla verticale. Quando viene lasciato andare, il filo incontra un chiodo situato a metà della lunghezza.
+a) Quale sarà la sua energia potenziale iniziale?
+b) Che angolo raggiungerà quando arriverà nel punto M?
+c) Quale sarà il periodo di questo pendolo?
 
 
 <!--fig:start-->
@@ -13119,16 +11428,14 @@ c) Qual è il periodo di questo pendolo?
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following table shows the results of the calculations:
+**PT113 Pendulum with Nail (Energy and Period)**
 
-PT113. The city of Cordoba. Blue, please. 
+PT113. City of Córdoba. Blue.
  
-A 1 m pendulum. The length is initially maintained with a 
-angle of 20 or with the vertical. When you let it go, the thread comes up with a
-nail located halfway along the length. 
-(a) What will be its initial potential energy? 
-(b) What angle will it reach when it reaches point M? 
-(c) What will be the period of this pendulum?
+A pendulum 1 m long is initially held at an angle of 20 º to the vertical. When released, the string encounters a nail located at half the length.
+a) What will its initial potential energy be?
+b) What angle will it reach when it arrives at point M?
+c) What will the period of this pendulum be?
 
 
 <!--fig:start-->
@@ -13173,27 +11480,24 @@ constante?
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Block (object)|Block]], [[Pulley (object)|Pulley]], [[Inclined Plane (object)|Inclined Plane]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Block (object)|Block]], [[Pulley (object)|Pulley]], [[Inclined Plane (object)|Inclined Plane]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT114 Due blocchi in piatto con polla**
+**PT114 Due blocchi in piani con puleggia**
 
-PT114. Città di Buenos Aires. Verde. 
+PT114. Città di Buenos Aires. Verde.
  
-Due blocchi uniti da una corda che passa da una piccola .
-pollea senza rottura si mantiene a riposo su piani lisci, 
-Perché l'insieme è bloccato in qualche modo.
-a) In che senso il sistema si muoverà quando sarà liberato? 
-b) Qual è l'accelerazione dei blocchi? 
-c) Qual è la tensione della corda? 
-d) Se i piani sono rugosi, cambierà il senso del
-movimento? 
-e) Calcolare l'accelerazione se il coefficiente di rottura è ora μ = 0,1 
-f) Quanto deve valere il coefficiente di rottura per muovere i corpi alla velocità 
-costante?
+Due blocchi uniti da una corda che passa attorno a una piccola puleggia priva di attrito restano in quiete su piani lisci, perché l'insieme è in qualche modo bloccato.
+a) In quale direzione si muoverà il sistema quando verrà rilasciato?
+b) Quale sarà l'accelerazione dei blocchi?
+c) Quale sarà la tensione della corda?
+d) Se i piani fossero ruvidi, cambierà il senso del
+movimento?
+e) Calcolare l'accelerazione se il coefficiente di attrito è ora µ = 0,1
+f) Quanto deve valere il coefficiente di attrito affinché i corpi si muovano a velocità costante?
 
 
 <!--fig:start-->
@@ -13203,7 +11507,7 @@ costante?
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Block (object)|Block]], [[Pulley (object)|Pulley]], [[Inclined Plane (object)|Inclined Plane]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Block (object)|Block]], [[Pulley (object)|Pulley]], [[Inclined Plane (object)|Inclined Plane]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -13229,8 +11533,10 @@ f) What value must the coefficient of friction have for the bodies to move at a 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Block (object)|Block]], [[Pulley (object)|Pulley]], [[Inclined Plane (object)|Inclined Plane]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Block (object)|Block]], [[Pulley (object)|Pulley]], [[Inclined Plane (object)|Inclined Plane]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
+
+
 
 <span class="atom-split" id="q115" data-atom="q115" data-title="Argentina 2005 Locale — Quesito 115" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,topic/thermodynamics,argomento/termodinamica,difficolta/2,multidisciplina/mono"></span>
 
@@ -13311,6 +11617,8 @@ b) What is the state of the tin when 3000 cal have been supplied to it?
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
+
+
 <span class="atom-split" id="q116" data-atom="q116" data-title="Argentina 2005 Locale — Quesito 116" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Ottica,topic/geometric-optics,argomento/ottica,difficolta/4,multidisciplina/mono,object/lens,object/mirror"></span>
 
 <div class="qlang-switch" data-default="es"></div>
@@ -13347,15 +11655,14 @@ Pruebas Experimentales
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT116 Biconvexa e specchio concave (insieme)**
+**PT116 Lente biconvessa e specchio concavo (insieme)**
 
-PT116. Città di Buenos Aires. Verde. 
+PT116. Città di Buenos Aires. Verde.
  
-Dispone di un biconvex di f+10cm e di uno specchio concave, anche di f+10cm 
-a) Trovare la distanza D per rendere l'immagine finale che dà l'insieme lente-rispetto dell'oggetto, 
-rimane nello stesso posto che lui. 
-L'immagine, è dritta o inversa? 
-b) a) Soluzione analitica. 
+Se si dispone di una lente biconvessa con f+10 cm e di uno specchio concavo, anch'esso con f+10 cm
+a) Trovare la distanza "D" affinché l'immagine finale dell'oggetto prodotta dall'insieme lente-specchio,
+Rimanga nello stesso luogo di lui, (SOLUZIONE GRAFICA). L'immagine è diritta o invertita?
+b) Idem a), SOLUZIONE ANALITICA.
  
  
  
@@ -13364,9 +11671,7 @@ b) a) Soluzione analitica.
 
  
  
-Provate sperimentali
-
-
+Prove sperimentali
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Ray Tracing (metodo)|Ray Tracing]]
@@ -13458,43 +11763,22 @@ Todos aquellos comentarios que considere relevantes para el informe
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PE1 velocità di lancio alla fine della pista**
+**PE1 Velocità della pallina alla fine della pista**
 
-PE1. San Miguel, Tucumán. Blu. 
+PE1. San Miguel, Tucumán. Azul.
  
-Si desidera determinare, con il minor errore possibile, la velocità con cui la pallina arriva al termine della
-pista per diverse altezze del piano. Per questo, utilizzerà i concetti di Energia cinetica e Energia.
-Potenzialmente gravitativo e userà anche per calcolare la distanza dal basso della tavola fino a 
-dove la pallina tocca il piano d = v.t 
+Se desidera determinare, con il minor errore possibile, la velocità con cui la pallina arriva alla fine della pista per diverse altezze del piano. A tal fine, utilizzerà i concetti di energia cinetica ed energia potenziale gravitazionale, e utilizzerà anche la formula d=v·t per calcolare la distanza dalla base del tavolo fino al punto in cui la pallina tocca il pavimento.
  
-Materiali disponibili 
-1 pallotto
-1 cronometro 
-1 nastro metrico 
-1 cartolina 
-1 carta carbonica 
-1 piano 
-c) Determinare, con il minor errore possibile, la velocità con cui la pallina arriva al termine della
-pista per diverse altezze del piano 
-d) Quali dimensioni deve misurare? 
-e) Indicare il valore ottenuto 
-f) Qual è la maggiore errore? 
+Materiali disponibili: 1 biglia, 1 cronometro, 1 nastro metrico, 1 cartoncino, 1 carta carbone, 1 pianta
+c) Determinare, con il minor errore possibile, la velocità con cui la pallina arriva alla fine della
+Pista per diverse altezze del piano
+d) Quali grandezze dovrà misurare?
+e) Arrotondi il valore ottenuto
+f) Quale o quali delle grandezze hanno introdotto l'errore maggiore?
  
-Nota: Metti la cartolina con il carbonio sul pavimento, stimando più o meno dove cadrà la pallina 
+Nota: Posiziona il cartoncino con il carbonico sul pavimento, stimando più o meno dove cadrà la pallina.
  
-Scrivi un rapporto sull'esperienza che contiene: 
-- 
-Obiettivi del suo lavoro  Piantagione analitica 
-- 
-Esperienza  metodo sperimentale utilizzato 
-- 
-Valori ottenuti dalle misurazioni effettuate 
-- 
-Fonti di errori e analisi di come influenzano il risultato finale 
-- 
-Risultato finale annullato 
-- 
-Tutti i commenti che ritiene pertinenti per il rapporto
+Rediga un rapporto sulla sua esperienza in cui siano riportati: obiettivi del suo lavoro – impostazione analitica, esperienza – metodo sperimentale utilizzato, valori ottenuti nelle misurazioni effettuate, fonti di errore e analisi di come influiscono sul risultato finale, risultato finale delimitato, tutti i commenti che ritiene rilevanti per il rapporto.
 
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -13526,6 +11810,8 @@ Draft a report on your experience that includes: Objectives of your work – Ana
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** [[Ball (object)|Ball]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
+
+
 
 <span class="atom-split" id="q118" data-atom="q118" data-title="Argentina 2005 Locale — Quesito 118" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Fluidi,topic/fluid-mechanics,argomento/fluidi,difficolta/3,multidisciplina/mono,object/tank-container"></span>
 
@@ -13916,41 +12202,35 @@ flotación y de las masas de los cuerpos que han interactuado?.
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PE2 Lavorare con liquidi (densità e flottazione)**
+**PE2 Lavorare con i liquidi (densità e galleggiamento)**
 
-PE2. Rio Segundo, Córdoba. Blu. 
+PE2. Río Segundo, Córdoba. Azul.
  
-Lavorando con liquidi. 
+Lavorando con i liquidi.
  
-Parte I: Relazione massa/volume 
+Parte I: Rapporto massa/volume
  
-A. Considerazioni teoriche 
+A. Considerazioni teoriche
  
-Se paragoniamo due scatole di identica dimensione, una occupata dall'aria (abitualmente detto 
-vuoto) e l'altro pieno di sabbia: 
- 
+Se confrontiamo due scatole di scarpe della stessa dimensione, una occupata dall'aria (di solito si dice vuota) e l'altra piena di sabbia:
  
  
  
-Cassa vuota Cassa di sabbia
-Lo spazio che occupa la scatola è uguale o diverso? 
-In quale di queste ci sono più materia? 
  
-Si può quindi dedurre che spazi ……. possono contenere ……… quantità di materia. 
+Scatola vuota Scatola con sabbia Lo spazio occupato dalle scatole è uguale o diverso? In quale di esse c'è una quantità maggiore di materia?
+ 
+Pertanto, si può dedurre che gli spazi ……. possano contenere ……… quantità di materia.
 
  
  
  
-Come lo spazio di ciascuna di esse costituisce il volume e la quantità di materia si
-denominare massa si può affermare che: 
-I volumi uguali possono contenere masse diverse. 
-* Quando si confronta acqua liquida a 4 oC con acqua congelata a 0 oC: 
+Poiché lo spazio occupato da ciascuna di esse costituisce il volume e la quantità di materia è chiamata massa, si può affermare che: volumi uguali possono contenere masse diverse. * Quando si confronta l'acqua liquida a 4 º°C con l'acqua congelata a 0 º°C:
  
  
  
@@ -13960,19 +12240,15 @@ I volumi uguali possono contenere masse diverse.
  
  
  
-Acqua liquida (4 oC) Acqua congelata (0 oC) 
+Acqua liquida (4 ºC) Acqua congelata (0 ºC)
  
-La massa dell'acqua, prima e dopo il congelamento, è uguale o diversa? 
-E il volume? 
+La massa dell'acqua, prima e dopo il congelamento, è uguale o diversa? E il volume?
   
-Sperimentando con altri materiali, si osserva anche che modificando la stessa temperatura
-la massa occupa volumi diversi. 
-Si può quindi dire che:
+Sperimentando con altri materiali, si osserva anche che, modificando la temperatura, una stessa massa occupa volumi diversi. Pertanto, si può dire che:
  
-Masse uguali possono occupare volumi diversi 
+Masse uguali possono occupare volumi diversi.
  
-Consideramo il seguente caso costituito da cinque cubetti i cui volumi sono uguali ma 
-contengono sostanze diverse: 
+Consideriamo il seguente caso costituito da cinque cubi i cui volumi sono uguali ma che contengono sostanze diverse:
  
   
  
@@ -13982,108 +12258,45 @@ contengono sostanze diverse:
  
  
  
-Tutti i cubetti hanno lo stesso volume (1L) ma le masse sono diverse. Questo consente di dedurre che 
-I volumi uguali di sostanze diverse hanno masse diverse. 
-Quando si analizza il rapporto tra massa e volume dell'acqua si può osservare che
-di seguito: 
+Tutti i cubi hanno lo stesso volume (1 L), ma le masse sono diverse. Ciò permette di dedurre che volumi uguali di sostanze diverse hanno masse diverse. Quando si analizza la relazione che esiste tra la massa e il volume dell'acqua, si può osservare quanto segue:
  
-* Nel caso dell'acqua, se il litro di massa (1 L) è di 1 kg, quello di mezzo litro (0,5 L) è di 0,5 kg o il
-di un quarto di litro (0,25 L) è di 0,25 kg. Allora:
+* Nel caso dell'acqua, se la massa di un litro (1 L) è di 1 kg, quella di mezzo litro (0,5 L) è di 0,5 kg o la
+Di un quarto di litro (0,25 L) è di 0,25 kg. Allora:
  
-volume
-massa
- =  
-L
-kg
-1
-1
- = 
-L
-kg
-5,0
-5,0
- = 
-L
-kg
-25
-,0
-25
-,0
- = 1 L
-kg  
+volume massa = L kg 1 1 = L kg 5,0 5,0 = L kg 25 ,0 25 ,0 = 1 L kg
  
-Si può analizzare in modo analogo con gli altri elementi citati, che permettono di dedurre che: 
+Allo stesso modo, si può analizzare con gli altri elementi citati, il che consente di dedurre che:
  
-Il ________ tra massa e volume di una sostanza è un valore _________. 
+Il ________ tra la massa e il volume di una sostanza è un valore _________.
  
-Questa relazione è una proprietà molto importante che è conosciuta come DENSITÀ. 
+Questa relazione è una proprietà molto importante nota con il nome di DENSITÀ.
  
-Prima di eseguire l'esame sperimentale risponde alle seguenti consigli: 
+Prima di sostenere l'esame sperimentale, rispondi alle seguenti istruzioni:
  
-   I 
-   II 
-III 
- IV 
-  V 
-Nafta 
-Vol: 1 L 
-Massa: 0,7 kg 
-Acqua
-Vol: 1 L 
-Massa: 1 kg 
-Ferro
-Vol: 1 L 
-Massa: 7,8 kg 
-Pilo
-Vol: 1 L 
-Massa: 11,3 kg 
-Mercurio
-Vol: 1 L 
-Massa: 13,5 kg 
+I II III IV V Nafta Vol: 1 L Massa: 0,7 kg Acqua Vol: 1 L Massa: 1 kg Ferro Vol: 1 L Massa: 7,8 kg Piombo Vol: 1 L Massa: 11,3 kg Mercurio Vol: 1 L Massa: 13,5 kg
  
-Massa: 1 kg 
-Volume: 1,1 L 
+Massa: 1 kg Volume: 1,1 L
  
-Massa: 1 kg 
-Volume: 1 L 
+Massa: 1 kg Volume: 1 L
 
  
  
-a. Cosa significa peso specifico? 
-b. In quali unità si misura? 
-c. Densità e peso specifico sono la stessa cosa? 
-d. In quali unità si misura la densità? 
-e. Quali magnitudini devono essere correlati per determinare la densità di una sostanza? 
-f. Quali strumenti di misura usate per determinare la densità di una sostanza? 
+a. Che cosa si intende per peso specifico?
+b. In quali unità si misura?
+c. Densità e peso specifico sono la stessa cosa?
+d. In quali unità si misura la densità?
+e. Quali grandezze devono essere messe in relazione per determinare la densità di una sostanza?
+f. Quali strumenti di misura utilizzeresti per determinare la densità di una sostanza?
  
 B. Sviluppo
  
-Equipaggiamento/Materiali: 
-- 
-Provata graduata. 
-- 
-Sbalza. 
-- 
-Diversi pezzi di vetro di colore diverso (bianco, verde e marrone). 
-- 
-Vaso di precipitazione di 600 ml. 
-- 
-Seringa, brocca. 
-- 
-Ricevitore di laurea. 
-- 
-Acqua, olio e alcol. 
+Attrezzatura/Materiali: Provetta graduata. Bilancia. Diversi pezzi di vetro di colore diverso (bianco, verde e marrone). Becher da 600 ml. Siringa, fermaglio. Recipiente graduato. Acqua, olio e alcol.
   
-Completa la tabella seguente con i dati richiesti per ogni colore e dimensione di vetro. Se 
-raccomanda di effettuare almeno 4 misure per ogni colore. 
+Completa la seguente tabella con i dati richiesti per ciascun colore e ciascuna dimensione del vetro. Si raccomanda di effettuare almeno 4 misurazioni per ogni colore.
  
-Elemento numero uno: VISTO COLORE BLANCO 
+Elemento n. 1: VETRO DI COLORE BIANCO
  
-Massa 
-Peso del pezzo 
-di vetro 
-Volume 
-Densità 
+Massa Peso del pezzo di vetro Volume Densità
  
  
  
@@ -14102,13 +12315,9 @@ Densità
  
  
  
-Elemento n. 2: VISTO COLORE VERDE 
+Elemento n. 2: VETRO DI COLORE VERDE
  
-Massa 
-Peso del pezzo 
-di vetro 
-Volume 
-Densità 
+Massa Peso del pezzo di vetro Volume Densità
  
  
  
@@ -14133,13 +12342,9 @@ Densità
 
  
  
-Elemento n. 3: VISTO COLORE MARRON
+Elemento n. 3: VETRO DI COLORE MARRONE
  
-Massa 
-Peso del pezzo 
-di vetro 
-Volume 
-Densità 
+Massa Peso del pezzo di vetro Volume Densità
  
  
  
@@ -14157,206 +12362,140 @@ Densità
  
  
  
-Cotejo di dati finali: 
-- 
-Densità del vetro bianco: 
-- 
-Densità del vetro verde: 
-- 
-Densità del vetro di colore marrone: 
+Confronto dei dati finali: Densità del vetro di colore bianco: Densità del vetro di colore verde: Densità del vetro di colore marrone:
  
-a). Descriva tutto ciò che hai fatto per realizzare questa esperienza (passo dopo passo). 
-b). La densità del vetro nei suoi diversi colori ha lo stesso valore? Potresti determinare il por 
-- Che cosa? Che metodo di lavoro sperimentale hai usato? - Perché? 
-c). Misurare 60 ml di alcol. Poi aggiungere acqua fino a completare i 100 ml. Agitare con la verga di 
-- Il vetro. Infine, immergere la goccia o la siringa con olio nel liquido e far cadere alcune gocce
-(circa 5 cm3). Osservare e descrivere ciò che accade. 
-Trova la densità dell'olio dalla miscela di acqua e alcol. Ricorda che la densità del 
-l'acqua è δ = 1 g/cm3 e la densità dell'olio è δ = g/cm3. 
-Completato: 
-• 
-Un corpo immerso in un liquido viene depositato nel ______________ del recipiente se il suo
-densità è ______________ di quella del liquido. 
-• 
-Un corpo ____________ sulla superficie del liquido se la densità è ___________ che la densità del liquido
-del liquido. 
-• 
-Un ______________ flotta nel seno di un ____________ se la sua densità è _____________ a 
-la liquidazione. 
-d). Elabora una conclusione che descrive perché la densità del vetro è diversa per diversi colori. 
-e). Si potrebbe usare questa tecnica per determinare la densità del sale comune? - Perché? 
+a). Descrivi tutto ciò che hai fatto per realizzare questa esperienza (passo dopo passo).
+b). La densità del vetro nei suoi diversi colori ha lo stesso valore? Potresti determinare il per
+Qué. Quale metodo di lavoro sperimentale hai utilizzato? Perché?
+c). Misurare 60 ml di alcol. Poi aggiungere acqua fino a raggiungere i 100 ml. Agitare con la bacchetta di
+Vetro. Infine, immergere nel liquido il contagocce o la siringa contenente olio e far cadere alcune gocce (circa 5 cm³). Osservare e descrivere ciò che accade. Determina la densità dell'olio a partire dalla miscela di acqua e alcol. Ricorda che la densità dell'acqua è δ = 1 g/cm³ e la densità dell'olio è δ = g/cm³. Completa: • Un corpo immerso in un liquido si deposita sul ______________ del recipiente se la sua densità è ______________ di quella del liquido. • Un corpo ____________ sulla superficie del liquido se la sua densità è ___________ di quella del liquido. • Un ______________ galleggia all'interno di un ____________ se la sua densità è _____________ a quella del liquido.
+d). Elabora una conclusione che descriva perché la densità del vetro è diversa per i diversi colori.
+e). Si potrebbe utilizzare questa tecnica per determinare la densità del sale comune? Perché?
  
-Parte II: Sfondere o fluttuare 
+Parte II: Affondare o galleggiare
  
-Obiettivo: Applicazione del principio di Archimede e del principio di fluttuazione. 
+Obiettivo: applicazione del principio di Archimede e del principio di galleggiamento.
  
-A. Considerazioni teoriche 
+A. Considerazioni teoriche
  
-Un oggetto immerso in acqua occupa spazio e spinge l'acqua da parte per occupare quel spazio. Si dice che
-che l'acqua è stata spostata. È interessante sapere che l'acqua che è stata spostata spinge
-anche all'oggetto immerso. Per esempio, se l'oggetto spinge un volume di acqua di peso equivalente 
-a 10 N, e lo spostano, l'acqua reagisce restituendo all'oggetto lo stesso impulso di 10 N. In questo .
-L'esperimento si svolge per scoprire cosa determina che un oggetto si affonda o si fluttue in acqua. 
+Un oggetto immerso nell'acqua occupa spazio e spinge l'acqua di lato per occupare quello spazio. Si dice che l'acqua è stata spostata. È interessante sapere che l'acqua spostata spinge anch'essa l'oggetto immerso. Per esempio, se l'oggetto spinge un volume d'acqua il cui peso equivale a 10 N e lo sposta, l'acqua reagisce restituendo all'oggetto la stessa spinta di 10 N. In questo esperimento indagherai cosa determina se un oggetto affonda o galleggia nell'acqua.
  
-Equipaggiamento/Materiali: 
+Attrezzatura/Materiali:
  
-- Dinamometro. 
-- Sbalza. 
-- Cordo (ililo). 
+- Dinamometro.
+- Bilancia.
+- Cordel (filo).
 
  
  
-- Masse di gomma. 
-- Un bicchiere di precipitazione di 600ml. 
-- Prova. 
-- Ricevitore di laurea. 
-- L'acqua. 
-- Cintura adesiva. 
-- Un pezzo di legno. 
-- Argile da plastica. 
-- Supporto. 
+- Masse di gomma.
+- Becher da 600 ml.
+- Prova.
+- Recipiente graduato.
+- Acqua.
+- Nastro adesivo.
+- Pezzo di legno.
+- Argilla da modellare (plastilina).
+- Supporto.
  
 Sviluppo
  
-1. Determina il peso di un oggetto (pietra o massa proporzionata) prima in aria e poi sotto il
-acqua. Scrivi i pesi e la forza di galleggiamento. 
+1. Determina il peso di un oggetto (una pietra o una massa proporzionata) prima in aria e poi sotto il
+Acqua. Annota i pesi e la forza di galleggiamento.
  
-• 
-Peso dell'oggetto in aria: 
-• 
-Peso apparente dell'oggetto in acqua: 
-• 
-Forza di galleggiamento sull'oggetto: 
-• 
-Qual è la forza di fluttuazione? Come si può calcolare?: 
+• Peso dell'oggetto in aria: • Peso apparente dell'oggetto in acqua: • Forza di galleggiamento sull'oggetto: • Che cos'è la forza di galleggiamento? Come si può calcolare?:
  
-2. Progettare un esperimento per determinare il volume di acqua spostata dall'oggetto. - Scrivi il giorno
-volume di acqua spostata. Calcola la massa e il peso di quel volume di acqua (ricorda che 1 ml di
-acqua ha una massa di 1 g e un peso di 0,01 N). 
+2. Progetta un esperimento per determinare il volume dell'acqua spostata dall'oggetto. Annota il
+Volume dell'acqua spostata. Calcola la massa e il peso di tale volume d'acqua (ricorda che 1 ml d'acqua ha una massa di 1 g e un peso di 0,01 N).
  
-• 
-Volume di acqua spostata: 
-• 
-Massa dell'acqua spostata: 
-• 
-Peso dell'acqua spostata: 
-• 
-Come è la forza di fluttuazione sull'oggetto immerso, rispetto al peso del 
-acqua spostata?: 
+• Volume dell'acqua spostata: • Massa dell'acqua spostata: • Peso dell'acqua spostata: • Come è la forza di galleggiamento sull'oggetto immerso, in confronto al peso dell'acqua spostata?:
  
-3. Determina la massa di un pezzo di legno e annotate la massa nella tabella di dati A. 
+3. Determina la massa di un pezzo di legno e annota la massa nella tabella dei dati A.
  
-NOTA: Per semplificare i calcoli, da qui in avanti in questo esperimento si misureranno e si determineranno
-massa, senza calcolare pesanti equivalenti. Ma non dimenticare che un oggetto galleggia grazie alla forza.
-di fluttuazione. Questa forza è causata dal peso dell'acqua spostata. 
-Misura il volume di acqua spostata quando il legno galleggia. 
-Nota nella tabella dati A il volume e la massa spostati. 
+NOTA: Per semplificare i calcoli, d'ora in poi, in questo esperimento, misurerai e determinerai le masse, senza calcolare i pesi equivalenti. Tuttavia, non dimenticare che un oggetto galleggia grazie alla spinta di Archimede. Questa forza è causata dal peso dell'acqua spostata. Misura il volume dell'acqua spostata quando il legno galleggia. Annota nella tabella dei dati A il volume e la massa spostata.
  
-TABELLA DI DATI A 
+TABELLA DEI DATI A
  
-Oggetto:
-MaSA 
-Volume di acqua 
-spostato (ml) 
-Massa dell'acqua
-- spostato
-Legno
+OGGETTO MASSA Volume dell'acqua spostata (ml) Massa dell'acqua spostata Legno
  
  
  
-Legno e massa di 
-gomma 
+Legno e massa di gomma
  
  
  
-Sfera di plastilina 
+Sfera di plastilina
  
  
  
  
-i. 
-Qual è la relazione tra la forza di galleggiamento esercitata su qualsiasi oggetto che galleggia e il
-peso dell'oggetto stesso? 
-ii. Come è la massa del legno che galleggia rispetto alla massa dell'acqua spostata? 
-iii. Come è la forza di galleggiamento sul legno rispetto al peso dell'acqua?
-- la disoccupazione. 
+i. Qual è la relazione tra la spinta di Archimede esercitata su qualsiasi oggetto che galleggia e il peso dello stesso oggetto? ii. Come si confronta la massa del legno che galleggia con la massa dell'acqua spostata? iii. Come si confronta la spinta di Archimede sul legno con il peso dell'acqua spostata?
 
  
  
-4. Metti una massa (determina il suo valore) sopra il pezzo di legno, in modo che questo si muova più
-acqua, ma ancora galleggiante. Quella massa deve essere sopra il legno. Misura il volume di acqua spostata, 
-Calcola la massa, e annotate questi valori nella tabella di dati A. 
+4. Posiziona una massa (determina il suo valore) sopra il pezzo di legno, in modo che questo sposti di più
+acqua, ma che galleggi ancora. Quella massa deve trovarsi sopra il legno. Misura il volume d'acqua spostata, calcola la massa e annota questi valori nella tabella dei dati A.
  
-5. Come è la forza di fluttuazione combinata sul legno e quella massa, rispetto al
-peso dell'acqua spostata? 
+5. Com'è la forza di galleggiamento combinata sul legno e su quella massa, in confronto al
+Peso dell'acqua spostata?
  
-6. Determina la massa di una sfera di argilla da modellare. Misura il volume di acqua che la sfera 
-si spostano quando si affondano fino al fondo. Calcola la massa dell'acqua spostata e annotate tutte le
-i volumi della tabella di dati A. 
-e Come è la massa dell'acqua spostata dall'argilla, rispetto alla massa dell'argilla? 
-ii. La forza di galleggiamento sull'argilla immersa è maggiore, minore o uguale al suo peso in aria? 
-Spiega. 
+6. Determina la massa di una sfera di argilla da modellare. Misura il volume d'acqua che la sfera
+Spinge da parte l'acqua quando affonda fino in fondo. Calcola la massa dell'acqua spostata e annota tutti i volumi nella tabella dei dati A. i. Qual è la massa dell'acqua spostata dall'argilla, in confronto alla massa dell'argilla? ii. La forza di galleggiamento sull'argilla immersa è maggiore, minore o uguale al suo peso in aria? Spiega.
  
-7. Cosa determina che un corpo affonda o fluttue? Spiega. 
+7. Cosa determina se un corpo affonda o galleggia? Spiega.
  
-8. Che conclusioni potresti trarre dopo aver fatto questo esperimento sulla forza di
-La flottazione e le masse dei corpi che hanno interagito.
+8. Quali conclusioni potresti trarre dopo aver eseguito questo esperimento riguardo alla forza di
+della galleggiabilità e delle masse dei corpi che hanno interagito?
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PE2 Working with liquids (density and flotation)**
+**PE2 Working with Liquids (Density and Buoyancy)**
 
-PE2. Río Segundo, Córdoba. Azul.
-
+PE2. Río Segundo, Córdoba. Blue.
+ 
 Working with liquids.
+ 
+Part I: Mass/Volume Ratio
+ 
+A. Theoretical Considerations
+ 
+If we compare two shoeboxes of the same size, one containing air (which we are accustomed to calling empty) and the other filled with sand:
+ 
+ 
+ 
+ 
+Empty box Box with sand Is the space occupied by the boxes the same or different? In which of them is there a greater amount of matter?
+ 
+Therefore, it can be inferred that spaces ……. can contain ……… amounts of matter.
 
-Part I: Mass/volume relationship
-
-A. Theoretical considerations
-
-If we compare two shoe boxes of equal size, one occupied by air (which we are used to calling empty) and the other filled with sand:
-
-
-
-
-                                 Empty box                                               Box with sand
-Is the space occupied by the boxes the same or different?
-In which of them is there a greater amount of matter?
-
-Therefore, it can be deduced that spaces ……. can contain ……… amounts of matter.
-
-
-
-
-Since the space occupied by each of them constitutes the volume and the amount of matter is called mass, it can be stated that:
-Equal volumes can contain different masses.
-* When liquid water at 4 ºC is compared with frozen water at 0 ºC:
-
-
-
-
-
-
-
-
-
-Liquid water (4 ºC)                               Frozen water (0 ºC)
-
-Is the mass of the water, before and after freezing, the same or different?
-And the volume?
-
-Experimenting with other materials, it is also observed that when the temperature is modified, the same mass occupies different volumes.
-Therefore, it can be said that:
-
-Equal masses can occupy different volumes
-
-Let us consider the following case consisting of five cubes whose volumes are equal but which contain different substances:
+ 
+ 
+ 
+Since the space occupied by each of them constitutes volume and the quantity of matter is called mass, it can be stated that equal volumes can contain different masses. * When liquid water at 4 º°C is compared with frozen water at 0 º°C:
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Liquid water (4 ºC) Frozen water (0 ºC)
+ 
+Is the mass of water the same or different before and after it freezes? And what about the volume?
+  
+When experimenting with other materials, it is also observed that, when the temperature is changed, the same mass occupies different volumes. Therefore, it can be said that:
+ 
+Equal masses can occupy different volumes.
+ 
+Let us consider the following case, which consists of five cubes with equal volumes but containing different substances:
  
   
  
@@ -14366,283 +12505,200 @@ Let us consider the following case consisting of five cubes whose volumes are eq
  
  
  
-All the cubes have the same volume (1 L) but different masses. This allows us to deduce that equal volumes of different substances have different masses.
-When the relationship between the mass and the volume of water is analyzed, the following can be observed:
-
-* In the case of water, if the mass of one liter (1 L) is 1 kg, that of half a liter (0.5 L) is 0.5 kg, or that of a quarter of a liter (0.25 L) is 0.25 kg. Then:
-
-volume mass
- =
-L kg
-1
-1
- =
-L kg
-0.5
-0.5
- =
-L kg
-0.25
-0.25
- = 1 L kg
-
-In the same way it can be analyzed with the other elements cited, allowing us to deduce that:
-
+All the cubes have the same volume (1 L), but their masses are different. This makes it possible to infer that equal volumes of different substances have different masses. When the relationship between the mass and the volume of water is examined, the following can be observed:
+ 
+* In the case of water, if the mass of one liter (1 L) is 1 kg, then the mass of half a liter (0.5 L) is 0.5 kg or the
+A quarter of a liter (0.25 L) is 0.25 kg. So:
+ 
+mass volume = L kg 1 1 = L kg 5.0 5.0 = L kg 25.0 25.0 = 1 L kg
+ 
+In the same way, it can be analyzed with the other elements cited, making it possible to infer that:
+ 
 The ________ between the mass and the volume of a substance is a _________ value.
-
+ 
 This relationship is a very important property known as DENSITY.
+ 
+Before taking the experimental exam, answer the following instructions:
+ 
+I II III IV V Kerosene Volume: 1 L Mass: 0.7 kg Water Volume: 1 L Mass: 1 kg Iron Volume: 1 L Mass: 7.8 kg Lead Volume: 1 L Mass: 11.3 kg Mercury Volume: 1 L Mass: 13.5 kg
+ 
+Mass: 1 kg Volume: 1.1 L
+ 
+Mass: 1 kg Volume: 1 L
 
-Before carrying out the experimental examination, answer the following questions:
-
-   I
-   II
-  III
- IV
-  V
-Gasoline
-Vol: 1 L
-Mass: 0.7 kg
-Water
-Vol: 1 L
-Mass: 1  kg
-Iron
-Vol: 1 L
-Mass: 7.8 kg
-Lead
-Vol: 1 L
-Mass: 11.3 kg
-Mercury
-Vol: 1 L
-Mass: 13.5  kg
-
-Mass: 1 kg
-Volume: 1.1 L
-
-Mass: 1 kg
-Volume: 1 L
-
-
-
-a. What do you understand by specific weight?
+ 
+ 
+a. What do you mean by specific weight?
 b. In what units is it measured?
-c. Are density and specific weight the same?
+c. Is density the same as specific weight?
 d. In what units is density measured?
-e. What quantities must be related to determine the density of a substance?
+e. Which quantities must be related to determine the density of a substance?
 f. What measuring instruments would you use to determine the density of a substance?
+ 
+B. Development
+ 
+Equipment/Materials: Graduated cylinder. Balance. Various pieces of glass in different colors (white, green, and brown). 600 ml beaker. Syringe, clip. Graduated container. Water, oil, and alcohol.
+  
+Complete the following table with the requested data for each glass color and size. It is recommended to take at least 4 measurements for each color.
+ 
+Element No. 1: WHITE-COLORED GLASS
+ 
+Mass Weight of the Glass Piece Volume Density
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Item No. 2: GREEN GLASS
+ 
+Mass Weight of the Glass Piece Volume Density
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
 
-B. Development 
+ 
+ 
+Item No. 3: BROWN GLASS
+ 
+Mass Weight of the Glass Piece Volume Density
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Final data comparison: Density of white glass: Density of green glass: Density of brown glass:
+ 
+a). Describe everything you have done to carry out this experience (step by step).
+b). Does the density of glass have the same value across its different colors? You could determine the per
+What? What experimental work method did you use? Why?
+c). Measure 60 ml of alcohol. Then add water to make up a total of 100 ml. Stir with the rod of
+Glass. Finally, submerge the dropper or syringe containing oil into the liquid and let a few drops fall (approximately 5 cm³). Observe and describe what happens. Determine the density of the oil from the mixture of water and alcohol. Remember that the density of water is δ = 1 g/cm³ and the density of the oil is δ = g/cm³. Complete: • A body submerged in a liquid settles at the ______________ of the container if its density is ______________ than that of the liquid. • A body ____________ on the surface of the liquid if its density is ___________ than that of the liquid. • A ______________ floats within a ____________ if its density is _____________ to that of the liquid.
+d). Prepare a conclusion explaining why the density of glass differs for different colors.
+e). Could this technique be used to determine the density of table salt? Why?
+ 
+Part II: Sink or Float
+ 
+Objective: Application of Archimedes' Principle and the principle of buoyancy.
+ 
+A. Theoretical Considerations
+ 
+An object submerged in water occupies space and pushes water aside to occupy that space. It is said that the water has been displaced. It is interesting to know that the water that has been displaced also pushes on the submerged object. For example, if the object pushes aside a volume of water whose weight is equivalent to 10 N and displaces it, the water reacts by pushing back on the object with the same force of 10 N. In this experiment, you will investigate what determines whether an object sinks or floats in water.
  
 Equipment/Materials:
--
-Graduated cylinder.
--
-Balance.
--
-Different pieces of glass of different colors (white, green and brown).
--
-600 ml beaker.
--
-Syringe, clamp.
--
-Graduated container.
--
-Water, oil and alcohol.
-
-Complete the following table with the data requested for each color and size of glass. It is recommended to take at least 4 measurements for each color.
-
-Element No. 1: WHITE GLASS
-
-Mass
-Weight of the piece of glass
-Volume
-Density
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Element No. 2: GREEN GLASS
-
-Mass
-Weight of the piece of glass
-Volume
-Density
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Element No. 3: BROWN GLASS
-
-Mass
-Weight of the piece of glass
-Volume
-Density
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Comparison of final data:
--
-Density of white glass:
--
-Density of green glass:
--
-Density of brown glass: 
  
-a). Describe everything you have done to carry out this experiment (step by step).
-b). Does the density of glass in its different colors have the same value? You could determine why. What experimental work method did you use? Why?
-c). Measure 60 ml of alcohol. Then add water until reaching 100 ml. Stir with the glass rod. Finally, immerse the dropper or syringe with oil in the liquid and let a few drops fall (approximately 5 cm3). Observe and describe what happens.
-Find the density of the oil from the mixture of water and alcohol. Remember that the density of water is δ = 1 g/cm3 and the density of the oil is δ = g/cm3.
-Complete:
-•
-A body submerged in a liquid settles at the ______________ of the container if its density is ______________ than that of the liquid.
-•
-A body ____________ on the surface of the liquid if its density is ___________ than that of the liquid.
-•
-A ______________ floats within a ____________ if its density is _____________ to that of the liquid.
-d). Write a conclusion that describes why the density of glass is different for different colors.
-e). Could this technique be used to determine the density of common salt? Why?
-
-Part II: Sink or float
-
-Objective: Application of Archimedes' Principle and the principle of flotation.
-
-A. Theoretical Considerations 
- 
-An object submerged in water takes up space and pushes water aside to occupy that space. The water is said to have been displaced. It is interesting to know that the water that has been displaced also pushes the submerged object. For example, if the object pushes a volume of water whose weight is equivalent to 10 N, and displaces it, the water reacts by pushing back on the object with the same 10 N push. In this experiment you will investigate what determines whether an object sinks or floats in water.
-
-Equipment/Materials:
-
 - Dynamometer.
 - Balance.
-- String (thread).
+- Cordel (thread).
 
-
-
+ 
+ 
 - Rubber masses.
 - 600 ml beaker.
-- Graduated cylinder.
+- Test specimen.
 - Graduated container.
 - Water.
 - Adhesive tape.
 - Piece of wood.
 - Modeling clay (plasticine).
-- Stand.
-
-Procedure
-
-1. Determine the weight of an object (a stone or a provided mass) first in air and then under water. Record the weights and the buoyant force.
-
-•
-Weight of the object in air:
-•
-Apparent weight of the object in water:
-•
-Buoyant force on the object:
-•
-What is the buoyant force? How can it be calculated?:
-
-2. Design an experiment to determine the volume of water displaced by the object. Record the volume of the displaced water. Calculate the mass and the weight of that volume of water (remember that 1 ml of water has a mass of 1 g and a weight of 0.01 N).
+- Support.
  
-•
-Volume of displaced water:
-•
-Mass of displaced water:
-•
-Weight of displaced water:
-•
-How is the buoyant force on the submerged object compared with the weight of the displaced water?:
-
-3. Determine the mass of a piece of wood, and record the mass in data table A.
-
-NOTE: To simplify the calculations, from here on in this experiment you will measure and determine masses, without calculating equivalent weights. However, do not forget that an object floats thanks to the buoyant force. This force is caused by the weight of the displaced water.
-Measure the volume of displaced water when the wood floats.
-Record in data table A the volume and the displaced mass.
-
+Development
+ 
+1. Determine the weight of an object (a stone or a provided mass), first in air and then under the
+Water. Record the weights and the buoyant force.
+ 
+• Weight of the object in air: • Apparent weight of the object in water: • Buoyant force on the object: • What is buoyant force? How can it be calculated?:
+ 
+2. Design an experiment to determine the volume of water displaced by the object. Note the
+Volume of the displaced water. Calculate the mass and weight of that volume of water (remember that 1 ml of water has a mass of 1 g and a weight of 0.01 N).
+ 
+• Volume of displaced water: • Mass of displaced water: • Weight of displaced water: • How does the buoyant force on the submerged object compare with the weight of the displaced water?:
+ 
+3. Determine the mass of a piece of wood, and record the mass in Data Table A.
+ 
+NOTE: To simplify the calculations, from now on in this experiment you will measure and determine masses without calculating equivalent weights. However, do not forget that an object floats thanks to the buoyant force. This force is caused by the weight of the displaced water. Measure the volume of the displaced water when the wood is floating. Record the volume and the displaced mass in Data Table A.
+ 
 DATA TABLE A
-
-OBJECT
-MASS
-Volume of displaced water (ml)
-Mass of displaced water
-Wood
-
-
-
-Wood and rubber mass
-
-
-
-Plasticine sphere
-
-
-
-
-i.
-What relationship is there between the buoyant force exerted on any floating object and the weight of the object itself?
-ii. How is the mass of the floating wood compared with the mass of the displaced water?.
-iii. How is the buoyant force on the wood compared with the weight of the displaced water?.
-
-
-
-4. Place a mass (determine its value) on top of the piece of wood, so that it displaces more water but still floats. That mass must be on top of the wood. Measure the volume of displaced water, calculate the mass, and record these values in data table A.
  
-5. How is the combined buoyant force on the wood and that mass, compared with the weight of the displaced water?
+OBJECT MASS Volume of displaced water (ml) Mass of displaced water Wood
+ 
+ 
+ 
+Wood and rubber compound
+ 
+ 
+ 
+Plasticine sphere
+ 
+ 
+ 
+ 
+i. What is the relationship between the buoyant force exerted on any object that is floating and the weight of the object itself? ii. How does the mass of the wood that is floating compare with the mass of the water displaced? iii. How does the buoyant force on the wood compare with the weight of the water displaced?
 
-6. Determine the mass of a modeling clay sphere. Measure the volume of water that the sphere displaces when it sinks to the bottom. Calculate the mass of the displaced water and record all the volumes in data table A.
-i. How is the mass of the water displaced by the clay, compared with the mass of the clay?
-ii. Is the buoyant force on the submerged clay greater than, less than, or equal to its weight in air?
-Explain.
+ 
+ 
+4. Place a mass (determine its value) on top of the piece of wood, so that the wood displaces more
+Water, but still floating. That mass must be above the wood. Measure the volume of displaced water, calculate the mass, and record these values in Data Table A.
+ 
+5. What is the combined buoyant force on the wood and that mass, compared with the
+Weight of the displaced water?
+ 
+6. Determine the mass of a modeling clay sphere. Measure the volume of water that the sphere
+It displaces fluid when it sinks to the bottom. Calculate the mass of the water displaced and record all volumes in Data Table A. i. How does the mass of the water displaced by the clay compare with the mass of the clay? ii. Is the buoyant force on the submerged clay greater than, less than, or equal to its weight in air? Explain.
+ 
+7. What determines whether an object sinks or floats? Explain.
+ 
+8. What conclusions could you draw after carrying out this experiment regarding the force of
+buoyancy and the masses of the bodies that have interacted?
 
-7. What determines whether a body sinks or floats? Explain.
-
-8. What conclusions could you establish after performing this experiment about the buoyant force and the masses of the bodies that have interacted?
+**Topic:** [[Fluid Mechanics]]
+**Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 
@@ -14730,7 +12786,7 @@ cuáles influyen más y toda otra consideración que crea necesario agregar al i
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Graph Linearization (metodo)|Graph Linearization]], [[Error Propagation (metodo)|Error Propagation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
@@ -14738,83 +12794,55 @@ cuáles influyen más y toda otra consideración que crea necesario agregar al i
 
 **PE3 Coefficiente di dilatazione cubica dell'acqua**
 
-PE3. Aguilar, Tucumán. Blu e verde. 
+PE3. Aguilares, Tucumán. Blu e Verde.
  
-CONSIGNA: 
-Si desidera determinare il coefficiente di dilatazione cubica dell'acqua. 
+ISTRUZIONE: Se si desidera determinare il coefficiente di dilatazione cubica dell'acqua.
  
-Per questo è fornito il seguente: 
-Erlenmeyer. 
-Provaci. 
-Termodinamica. 
-Calibro. 
-Regola. 
-Conno di legno allungato di diametro crescente da 1,0 a 5,0 mm. 
-Cappello con due fori. 
-Più di vetro. 
-Supporto universale con tela di asporto e tela di anello. 
-- Mechero. 
-Due noci (2) e trame. 
-Un vaso d'acqua. 
-Papero millimetrico. 
+A tal fine, vengono forniti i seguenti elementi: matraccio Erlenmeyer. Provetta. Termometro. Calibro. Righello. Cono allungato in legno con diametro crescente da 1,0 a 5,0 mm. Tappo con due fori. Tubo di vetro. Supporto universale con stelo, anello e tela di amianto. Becco Bunsen. Doppio dado (2) e stelo. Flacone con acqua. Carta millimetrata.
  
-MARCO Teorico. 
-Uno degli effetti del calore è la dilatazione dei corpi; solidi, liquidi o gassosi. 
-Ogni sostanza presenta variazioni di volume rispetto agli stessi aumenti di temperatura; 
-Questa caratteristica è quantificata con il cubic dilatazione coefficiente α. 
+QUADRO TEORICO. Uno degli effetti del calore è la “dilatazione dei corpi”, solidi, liquidi o gassosi. Ogni sostanza presenta diverse variazioni di volume in risposta a uguali aumenti di temperatura; questa caratteristica viene quantificata con il “coefficiente di dilatazione cubica α”.
  
-Il coefficiente di dilatazione cubica α può essere definito come:
-unità di volume e di temperatura, anche se espressa in unità oC-1, risultando: 
+Il "coefficiente di dilatazione cubica α" può essere definito come: "la variazione di volume per unità di volume e per unità di temperatura", sebbene venga espresso con l'unità ºC-1, con il risultato:
  
-α  =     . ∆V  . 
+α = . ∆V .
  
-Vo ∆T 
+Vo ∆T
   
-α: Coefficiente di dilatazione cubica. 
-∆V: variazione del volume. 
-Vo: volume iniziale. 
+α: coefficiente di dilatazione cubica. ∆V: variazione di volume. Vo: volume iniziale.
 
  
  
-∆T: variazione della temperatura. 
+∆T: variazione di temperatura.
  
-METTO 
+METODO
  
-Indipendentemente dai metodi che potrebbero esistere per la sua determinazione, il
-Proponiamo di lavorare su: 
-a) Mettere un volume iniziale di acqua nell'Erlenmeyer utilizzando la prova. (El 
-Il volume deve essere tale che il tappo non sia più in aria e il liquido emana minimamente dal
-tubo che attraversa il tappo). 
-b) Mettere il tubo attraverso una perforazione del tappo (precedentemente misurato il diametro interno 
-La temperatura del tubo () e la perforazione di un termometro. 
-c) Impostare il tappo con entrambi gli elementi in modo che il tappo Erlenmeyer (senza lasciare)
-aria dentro di lei, perché?). 
-d) montare l'Erlenmeyer sul tessuto con amianto di supporto universale. 
-e) Localizzare la regola per misurare la variazione di altezza, quando il liquido si dilata. 
-f) Agire in questo caso. 
-g) Accendi il lampadino. 
-h) Eseguire le misure corrispondenti a seguito del riscaldamento del liquido. (Se le 
-suggerisce di fare le misurazioni fino a 70°C, salvo criteri migliori di quelli che lei ha. determinare.) 
+Indipendentemente dai metodi che potrebbero esistere per la sua determinazione, le proponiamo di lavorare con il seguente:
+a) Versare un volume iniziale d'acqua nell'Erlenmeyer utilizzando la provetta. (Il
+Il volume deve essere tale che, una volta inserito il tappo, non rimanga aria e il liquido fuoriesca appena dal tubo che attraversa il tappo).
+b) Inserire il tubo attraverso un foro del tappo ("misuri in precedenza il diametro interno
+del tubo") e, attraverso l'altro foro, inserire il termometro.
+c) Posizionare il tappo con entrambi gli elementi in modo che copra l'Erlenmeyer (senza lasciare
+aria all'interno, perché?).
+d) Montare l'Erlenmeyer sulla tela di amianto del supporto universale.
+e) Posizionare la riga per misurare la variazione dell'altezza quando il liquido si espande.
+f) Effettui le misurazioni appropriate in questa situazione. g) Proceda ad accendere il becco Bunsen. h) Effettui le misurazioni appropriate man mano che il liquido si riscalda. (Si suggerisce di effettuare le misurazioni fino a 70º °C, salvo diverso criterio da Lei stabilito.)
  
-Trattamento dei dati 
+TRATTAMENTO DEI DATI
  
-1. Successivamente, scegliere una scala adeguata per graficare la variazione di volume in
-funzione della temperatura. 
+1. Successivamente, proceda a rappresentare graficamente (scegliendo una scala adeguata) la variazione del volume in
+funzione della temperatura.
  
-2. Nella grafica corrispondente, determinare la retta migliore e ottenere la pendenza. 
+2. Nel grafico corrispondente, determini la "retta migliore" e ottenga la pendenza.
  
-3. Infine, determinare il  cubic dilatazione coefficiente α richiesto, con il relativo 
-errore. 
+3. Infine, determini il richiesto "coefficiente di dilatazione cubica α", con il corrispondente
+errore.
  
-Nota: 
-Durante il corso delle esperienze o alla fine, esegue un rapporto che tenga conto dei seguenti aspetti:
-le procedure utilizzate, le difficoltà incontrate, le ipotesi fatte, gli errori di misurazione, 
-Le informazioni che sono più influenzanti e qualsiasi altra considerazione che ritieni necessario aggiungere al rapporto.
+NOTA: Durante lo svolgimento delle esperienze o al termine, redigi una relazione che tenga conto delle procedure impiegate, delle difficoltà riscontrate, delle ipotesi formulate, degli errori di misurazione, di quali errori abbiano l'influenza maggiore e di qualsiasi altra considerazione ritenga necessario aggiungere alla relazione.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Graph Linearization (metodo)|Graph Linearization]], [[Error Propagation (metodo)|Error Propagation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -14822,66 +12850,55 @@ Le informazioni che sono più influenzanti e qualsiasi altra considerazione che 
 **PE3 Cubic expansion coefficient of water**
 
 PE3. Aguilares, Tucumán. Blue and Green.
-
-INSTRUCTIONS:
-The aim is to determine the cubic expansion coefficient of water.
-
-For this purpose, the following items are provided:
- Erlenmeyer flask.
- Graduated cylinder.
- Thermometer.
- Caliper.
- Ruler.
- Elongated wooden cone of increasing diameter 1.0 to 5.0 mm.
- Stopper with two holes.
- Glass tube.
- Universal stand with rod with ring and asbestos cloth.
- Bunsen burner.
- Double clamp (2) and rod.
- Jar with water.
- Millimeter paper.
-
-THEORETICAL FRAMEWORK.
-One of the effects of heat is the "expansion of bodies"; solids, liquids or gases.
-Each substance presents different volume variations for equal temperature increases;
-this characteristic is quantified with the "cubic expansion coefficient α".
-
-The "cubic expansion coefficient α" can be defined as: "the volume variation per unit volume and temperature", although it is expressed with the unit ºC-1, resulting in:
-
-α  =     .   ∆V  .
-
+ 
+INSTRUCTION: If you wish to determine the cubic coefficient of expansion of water.
+ 
+To this end, the following items are provided: Erlenmeyer flask. Graduated cylinder. Thermometer. Caliper. Ruler. Elongated wooden cone with an increasing diameter from 1.0 to 5.0 mm. Stopper with two holes. Glass tube. Universal stand with a rod, ring, and asbestos cloth. Bunsen burner. Double nut (2) and rod. Flask containing water. Graph paper.
+ 
+THEORETICAL FRAMEWORK. One of the effects of heat is the "expansion of bodies"—whether solid, liquid, or gaseous. Each substance exhibits different volume changes in response to equal temperature increases; this characteristic is quantified by the "cubic expansion coefficient α".
+ 
+The "cubic dilatation coefficient α" can be defined as: "the change in volume per unit volume per unit temperature"; although it is expressed in the unit °C⁻¹, resulting in:
+ 
+α = . ∆V .
+ 
 Vo ∆T
+  
+α: coefficient of cubic expansion. ∆V: change in volume. Vo: initial volume.
 
-α : Cubic expansion coefficient.
-∆V :  volume variation.
-Vo : initial volume.
-
-
-
-∆T : temperature variation.
-
-METHOD 
  
-Regardless of the methods that might exist for its determination, we suggest working with the following:
-a) Place an initial volume of water in the Erlenmeyer flask using the graduated cylinder. (The volume must be such that when the stopper is placed no air remains and the liquid emerges minimally through the tube that passes through the stopper).
-b) Place the tube through one hole of the stopper ("previously measure the internal diameter of the tube") and through the other hole place the thermometer.
-c) Place the stopper with both elements so that it covers the Erlenmeyer flask (without leaving air inside, why?).
-d) Mount the Erlenmeyer flask on the asbestos cloth of the universal stand.
-e) Position the ruler to measure the variation in height when the liquid expands.
-f) Take the corresponding measurements in this situation.
-g) Proceed to light the burner.
-h) Take the corresponding measurements as the liquid heats up. (It is suggested to take measurements up to 70ºC, unless you determine a better criterion.)
-
-DATA TREATMENT
-
-1. Next proceed to graph (choosing an appropriate scale) the volume variation as a function of temperature.
-
-2. On the corresponding graph determine the "best straight line" and obtain the slope.
-
-3. Finally determine the requested "cubic expansion coefficient α", with its corresponding error.
  
-NOTE:
-During the development of the experiments or at the end, prepare a report that takes into account: the procedures used, difficulties encountered, assumptions made, measurement errors, which ones have the greatest influence, and any other consideration that you deem necessary to add to the report.
+∆T: temperature variation.
+ 
+METHOD
+ 
+Regardless of the methods that might exist for determining it, we propose that you work with the following:
+a) Place an initial volume of water in the Erlenmeyer flask using the graduated cylinder. (The
+The volume must be such that, when the stopper is placed in, no air remains and the liquid emerges minimally through the tube that passes through the stopper.
+b) Insert the tube through a hole in the stopper ("first measure the internal diameter
+of the tube”) and place the thermometer through the other hole.
+c) Place the stopper with both elements so that it covers the Erlenmeyer flask (without leaving
+air inside it—why?).
+d) Place the Erlenmeyer flask on the asbestos cloth of the universal stand.
+e) Position the ruler for measuring the change in height when the liquid expands.
+f) Take the appropriate measurements in this situation. g) Proceed to light the burner. h) Take the appropriate measurements as the liquid heats up. (It is suggested that you take the measurements up to 70º°C, unless you determine otherwise based on better judgment.)
+ 
+DATA PROCESSING
+ 
+1. Next, plot (choosing an appropriate scale) the volume variation in
+function of temperature.
+ 
+2. On the corresponding graph, determine the "best straight line" and obtain the slope.
+ 
+3. Finally, determine the requested "cubic expansion coefficient α", with its corresponding
+error.
+ 
+NOTE: During or at the end of carrying out the experiments, prepare a report that takes into account: the procedures used, the difficulties encountered, the assumptions made, the measurement errors, which ones have the greatest impact, and any other considerations you deem necessary to add to the report.
+
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Graph Linearization (metodo)|Graph Linearization]], [[Error Propagation (metodo)|Error Propagation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Pipe-Tube (object)|Pipe/Tube]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 
@@ -14991,90 +13008,60 @@ Explicar, si es posible,  cuál de los dos valores de f  puede ser más preciso.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PE4 Distanza focale di lente convergente**
+**PE4 Distanza focale della lente convergente**
 
-PE4. Città di Buenos Aires. Blu. 
+PE4. Città di Buenos Aires. Azul.
  
-a. Obiettivo 
-L'obiettivo dell'esperimento è determinare la distanza focale di una lente convergente. 
+a. Obiettivo
+L'obiettivo dell'esperimento è determinare la distanza focale di una lente convergente.
  
-b. Materiali 
-I materiali da utilizzare sono: supporto per lenti, lenti convergenti, schermo bianco,
-schermo con un agugero con due fili verticali e uno orizzontale (agiscono da oggetto), una fonte di luce 
-per illuminare l'oggetto, una regola di un metro e una piccola quantità di plastilina. 
+b. Materiali
+I materiali da utilizzare sono: un supporto per lenti, una lente convergente, uno schermo bianco, uno schermo con un foro e due fili verticali e un filo orizzontale (fungono da oggetto), una sorgente luminosa per illuminare l'oggetto, un righello da un metro e una piccola quantità di plastilina.
  
-c. Procedura 
-i. Mettere la lente sul supporto in posizione verticale (utilizzare plastilina se necessario). 
+c. Procedura
+i. Posizionare la lente sul supporto in posizione verticale (utilizzare la plastilina se necessario).
  
-ii. Misurare la distanza w, in cm, tra i due fili verticali come mostrato in Fig.1.1. Usare il 
-filo orizzontale come guida. Registrare il valore di w: w = ………..……. 
+ii. Misurare la distanza w, in cm, tra i due fili verticali come mostrato nella Fig.1.1. Utilizzare il filo orizzontale come guida. Registrare il valore di w: w = ………..…….
 
  
  
  
-iii. Posizionare i due schermi a una distanza (d) di 55,0 cm e il supporto con l'obiettivo tra i schermi 
-come mostrato in Fig. 1.2. 
+iii. Posizionare i due schermi a una distanza (d) di 55,0 cm e collocare il supporto con la lente tra gli schermi, come mostrato nella Fig.1.2.
  
  
  
  
-iv. Spostare la lente tra i due schermi finché non si vede un'immagine aumentata dei due fili.
-Verticali sullo schermo bianco. Misurare la larghezza della distanza w1, (in cm) tra le immagini dei 
-due fili: w1 = ………………….. 
+iv. Spostare la lente tra i due schermi finché sullo schermo bianco non si osserva un'immagine ingrandita dei due fili verticali. Misurare l'ampiezza della distanza w1 (in cm) tra le immagini dei due fili: w1 = …………………..
  
-v. Determinare l'aumento M dell'immagine usando la formula: 
-w
-w
-M
-1
-=
+v. Determinare l'aumento M dell'immagine utilizzando la formula: w w M 1 =
  
  
-M = ………… 
+M = …………
  
-vi. Mantenendo la distanza d costante, spostare la lente in modo da poter vedere un'immagine
-diminuito sullo schermo. Misurare la larghezza corrispondente w2 (in cm): w2 = ….. 
+vi. Mantenendo costante la distanza d, spostare la lente in modo da poter vedere un'immagine ridotta sullo schermo. Misurare la larghezza corrispondente w2 (in cm): w2 = …..
  
 
  
  
-7°. Variare d tra 45,0 cm e 65,0 cm e ripetere i passi iv. y vi. fino a cinque valori 
-corrispondenti a d, w1 e w2. Tabellare le misure inclusi i valori di (w1 + w2) per ciascuna 
-- Il caso. 
+vii. Variare d tra 45,0 cm e 65,0 cm e ripetere i passaggi iv. e vi. finché non si ottengono cinque valori corrispondenti di d, w1 e w2. Tabulare le misurazioni includendo i valori di (w1 + w2) per ciascun caso.
  
-- E' il mio primo. Grafica (w1+w2) vs. d inclusa la puntella (0,0). 
+viii. Tracciare il grafico di (w1+w2) in funzione di d, includendo il punto (0,0).
  
-d. Analisi 
+d. Analisi
  
-La teoria suggerisce che:
-,
-2
-)
-(
-2
-1
-w
-d
-w
-w
-f
-w
-−
-=
-+
+La teoria suggerisce che: , 2 ) ( 2 1 w d w w f w − = +
  
-dove f è la distanza focale. 
+dove f è la distanza focale.
  
-i. Dimostra che la pendenza del grafico è: w / f . 
+i. Dimostrare che la pendenza del grafico è: w / f.
  
-ii. Determinare la pendenza del grafico. 
+ii. Determinare la pendenza del grafico.
  
-iii. Calcolare il valore di f. 
+iii. Calcolare il valore di f.
  
-iv. Determinare l'intersezione con l'asse orizzontale. 
+iv. Determinare l'intersezione con l'asse orizzontale.
  
-v. Il valore ottenuto in iv. deve essere pari a 2.f. A partire da questo fatto, calcoli un altro valore per f. 
-Spiegare, se possibile, quale dei due valori di f può essere più preciso.
+v. Il valore ottenuto in iv. deve essere uguale a 2.f. A partire da questo fatto, calcolare un altro valore per f. Spiegare, se possibile, quale dei due valori di f possa essere più preciso.
 
 
 <!--fig:start-->
@@ -15162,6 +13149,10 @@ Explain, if possible, which of the two values of f can be more precise.
 ![[cuadernillo_2005_p65_f1.png]]
 ![[cuadernillo_2005_p65_f2.png]]
 <!--fig:end-->
+**Topic:** [[Geometric Optics]]
+**Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Lens (object)|Lens]], [[Screen (object)|Screen]]
 
 
 
@@ -15230,25 +13221,21 @@ Presenta i risultati in un rapporto contenente:
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PE5 Speed of a sphere when it reaches the floor (inclined plane)**
+**PE5 Sphere Speed at Impact with the Floor (Inclined Plane)**
 
 PE5. San Salvador, Jujuy. Blue.
+ 
+OBJECTIVE: To determine the speed at which the small ball or sphere reaches the floor.
+ 
+ELEMENTS TO USE: - Metal or cardboard channel. (Inclined plane) - Metal sphere or ball. - Carbon paper and sheets of white paper. - Adhesive tape. - Long ruler or measuring tape.
+ 
+REPORT: Present the results in a report that includes: 1- A description of the procedure carried out. 2- The experimental values obtained from direct measurements performed by you. 3- Calculation of the final velocity of the ball. 4- Determination of the experimental errors for each of the measurements and for the result of what was requested.
 
-OBJECTIVE: Determine the speed with which the ball or sphere reaches the floor.
-
-ELEMENTS TO USE:
-- Metal or cardboard channel. (Inclined plane)
-- Metal sphere or ball.
-- Carbon paper and sheets of white paper.
-- Adhesive tape.
-- Large ruler or measuring tape.
-
-REPORT:
-Present the results in a report containing:
-1- Description of the procedure carried out.
-2- The experimental values obtained from direct measurements made by you.
-3- Calculation of the final speed of the ball.
-4- Determination of the experimental errors for each of the measurements and for the result of what is requested.
+**Topic:** [[Conservation of Energy]]
+**Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Ball (object)|Ball]], [[Inclined Plane (object)|Inclined Plane]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 
@@ -15335,95 +13322,73 @@ cuenta, simplificaciones realizadas y sobre los resultados obtenidos.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PE6 Proporzione di alcol tramite densità (densimetro)**
+**PE6 Proporzione di alcol in base alla densità (densimetro)**
 
-PE6. San Carlos de Bariloche, Río Negro. Azul e Verde.
-
+PE6. San Carlos de Bariloche, Río Negro. Blu e verde.
+ 
 Quando la soluzione è il problema.
+ 
+Considerazioni teoriche. Quando pensiamo a soluzioni formate da due liquidi, come ad esempio tra acqua e alcol, sappiamo che è molto semplice ottenere la stessa soluzione avendo entrambi i liquidi in stato di purezza e mescolando la proporzione desiderata nello stesso recipiente. Il problema si presenta quando, data una determinata soluzione, si conoscono i componenti (in questo caso acqua e alcol) e si vuole determinare le proporzioni in cui ciascuno di essi si trova in
 
-Considerazioni teoriche.
-Quando pensiamo a soluzioni formate da due liquidi, come per esempio tra acqua e alcol, sappiamo che è molto semplice ottenerla avendo entrambi i liquidi allo stato puro e mescolando la proporzione desiderata in uno stesso recipiente.
-Il problema si presenta quando, data una determinata soluzione, si conoscono i componenti (in questo caso acqua e alcol) e si vogliono determinare le proporzioni in cui ciascuno di essi si trova nella
-
-
-
-stessa. Un modo di determinazione consisterebbe nel realizzare una distillazione della soluzione, ma un buon metodo che richiede meno materiale sarebbe determinare la densità della soluzione e con questo dato riuscire a stimare con la maggior precisione possibile la percentuale in cui si trova ciascun componente.
-La determinazione della densità si può fare con densimetri che sono apparecchi che, galleggiando parzialmente immersi nel liquido, per mezzo di una scala graduata al loro interno e calibrati correttamente, permettono di fare la lettura della densità corrispondente. Utilizzando un densimetro e disponendo di cinque campioni di riferimento (soluzioni di alcol in acqua con una proporzione in volume dello 0%, 10%, 20%, 30% e 40% e preparate con molta precisione) si dovrà determinare la proporzione in volume di alcol in acqua di una soluzione incognita.
-Per fare ciò puoi determinare con il tuo densimetro la densità di ciascun campione standard. Non dimenticare di stimare l'errore della tua misurazione. Poi puoi costruire un grafico cartesiano in cui le ascisse rappresentano la proporzione in volume di alcol in acqua e le ordinate la densità. Riportando i valori ottenuti e lavorando su una scala adeguata puoi costruire la retta che meglio approssima i punti e questa retta ti permetterà di determinare graficamente la proporzione del contenuto del tuo campione incognito.
-Poiché supponiamo che il grafico sia lineare (il che si avvicina abbastanza alla realtà nell'intervallo di soluzione in cui lavoriamo) ti viene chiesto di trovare l'equazione di tale retta determinando il coefficiente angolare (A) e l'intercetta all'origine (B), espressa nella seguente forma:
-Bx
-A y
-+
-=
-
-Dove: y rappresenta la densità e x la proporzione di alcol in acqua. Per la determinazione dei coefficienti A e B puoi utilizzare le tue conoscenze di funzione lineare o questioni di statistica secondo il metodo dei minimi quadrati.
-Con l'equazione della retta puoi determinare la proporzione di alcol nella soluzione incognita, ricavandola dalla stessa. Inoltre quest'ultima espressione ti permetterà di trovare l'errore associato alla tua determinazione utilizzando la propagazione degli errori.
-
-Obiettivo dell'esperienza: Determinare la proporzione in volume di alcol in acqua di una soluzione incognita utilizzando come proprietà la densità.
-
-Elementi disponibili: Per realizzare questa esperienza si dispone di: 
+ 
+ 
+La stessa. Una forma di determinazione consisterebbe nel sottoporre la soluzione a distillazione, ma un buon metodo che richiede meno materiale sarebbe determinare la densità della soluzione e, con tale dato, riuscire a stimare con la massima precisione possibile la percentuale in cui si trova ciascun componente. La determinazione della densità può essere effettuata con densimetri, che sono apparecchi i quali, galleggiando parzialmente immersi nel liquido, mediante una scala graduata all'interno e una corretta taratura, consentono di leggere la densità corrispondente. Utilizzando un densimetro e disponendo di cinque campioni di riferimento (soluzioni di alcol in acqua con una proporzione in volume del 0%, 10%, 20%, 30% e 40%, preparate con molta precisione), si dovrà determinare la proporzione in volume di alcol in acqua di una soluzione sconosciuta. A tal fine, puoi determinare con il tuo densimetro la densità di ciascun campione di riferimento. Non dimenticare di stimare l'errore della tua misurazione. Poi puoi costruire un grafico cartesiano in cui le ascisse rappresentano la proporzione in volume di alcol in acqua e le ordinate la densità. Inserendo i valori ottenuti e lavorando su una scala adeguata, puoi costruire la migliore retta che si adatti ai punti; questa retta ti permetterà di determinare graficamente la proporzione del contenuto della tua campione sconosciuta. Poiché supponiamo che il grafico sia lineare (il che si avvicina abbastanza alla realtà nell'intervallo di soluzioni in cui operiamo), ti si chiede di trovare l'equazione di tale retta determinando la pendenza (A) e l'ordinata all'origine (B), con l'equazione espressa nel modo seguente: Bx A y + =
+ 
+Dove: y rappresenta la densità e x la proporzione di alcol nell'acqua. Per la determinazione dei coefficienti A e B puoi utilizzare le tue conoscenze di funzione lineare o questioni di statistica secondo il metodo dei minimi quadrati. Con l'equazione della retta puoi determinare la proporzione di alcol nella soluzione incognita, isolando la variabile dall'equazione. Inoltre, quest'ultima espressione ti permetterà di trovare l'errore associato alla tua determinazione utilizzando la propagazione degli errori.
+ 
+Obiettivo dell'esperienza: determinare il rapporto in volume tra alcol e acqua di una soluzione sconosciuta, utilizzando la densità come proprietà.
+ 
+Elementi disponibili: Per svolgere questa esperienza, si hanno a disposizione:
  
 - Un densimetro
-- Cinque soluzioni standard
-- Una soluzione incognita
+- Cinque soluzioni modello
+- Una soluzione sconosciuta
 - Carta assorbente
 - Carta millimetrata
-- Strumenti di lavoro: calcolatrice, matita, ecc.
+- Materiali di lavoro: calcolatrice, matita, ecc.
+ 
+Requisiti: Al termine dell'esperienza, si dovrà consegnare una relazione in cui siano riportati: la tabella dei valori delle densità dei campioni campione e della soluzione incognita; il grafico cartesiano densità vs. percentuale in volume della concentrazione; la determinazione grafica della percentuale in volume di alcol nella soluzione richiesta; l'equazione della retta che rappresenta la correlazione lineare tra le due variabili; la determinazione analitica della percentuale in volume di alcol nella soluzione richiesta; la valutazione dell'errore associato alla determinazione effettuata; la discussione e i commenti sul metodo sperimentale utilizzato, sulle considerazioni da tenere presenti, sulle semplificazioni apportate e sui risultati ottenuti.
 
-Requisiti: Al termine dell'esperienza si dovrà consegnare una relazione che contenga:
- Tabella dei valori delle densità dei campioni standard e della soluzione incognita.
- Grafico cartesiano densità vs. percentuale in volume della concentrazione.
- Determinazione grafica della percentuale in volume di alcol nella soluzione richiesta.
- Equazione della retta che rappresenta la correlazione lineare tra le due variabili.
- Determinazione analitica della percentuale in volume di alcol nella soluzione richiesta.
- Valutazione dell'errore associato alla determinazione effettuata.
- Discussione e commenti sul metodo sperimentale utilizzato, considerazioni da tenere presenti, semplificazioni effettuate e sui risultati ottenuti.
+**Topic:** [[Fluid Mechanics]]
+**Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Curve Fitting (metodo)|Curve Fitting]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PE6 Alcohol proportion by density (hydrometer)**
+**PE6 Alcohol proportion by density (densitometer)**
 
 PE6. San Carlos de Bariloche, Río Negro. Blue and Green.
-
+ 
 When the solution is the problem.
+ 
+Theoretical considerations. When we think of solutions formed by two liquids, such as water and alcohol, we know that it is very easy to obtain such a solution when both liquids are pure and the desired proportions are mixed in the same container. The problem arises when, given a particular solution, the components are known (in this case, water and alcohol) and one wishes to determine the proportions in which each of them is present in
 
-Theoretical considerations.
-When we think of solutions made up of two liquids, such as water and alcohol, we know that it is very simple to achieve one by having both liquids in a pure state and mixing the desired proportion in the same container.
-The problem arises when, given a certain solution, its components are known (in this case water and alcohol) and one wants to determine the proportions in which each of them is found in
-
-
-
-it. One way of determining this would consist of carrying out a distillation of the solution, but a good method that requires less material would be to determine the density of the solution and with that data manage to estimate as precisely as possible the percentage in which each component is present.
-The determination of the density can be done with hydrometers, which are devices that, floating partially submerged in the liquid, by means of a scale graduated on their interior and correctly calibrated, allow the corresponding density to be read. Using a hydrometer and having five standard samples (alcohol-in-water solutions with a volume proportion of 0%, 10%, 20%, 30% and 40% and prepared with great precision), the volume proportion of alcohol in water of an unknown solution must be determined.
-For this, you can determine the density of each standard sample with your densimeter. Do not forget to estimate the error of your measurement. Then you can construct a Cartesian graph where the abscissas represent the proportion by volume of alcohol in water and the ordinates represent density. By plotting the obtained values and working on an appropriate scale, you can construct the best straight line that fits the points, and this line will allow you to determine graphically the proportion of the content of your unknown sample.
-Since we assume that the graph is linear (which is quite close to reality in the range of solution in which we are working), you are asked to find the equation of this straight line by determining the slope (A) and the y-intercept (B), expressed in the following form:
-Bx
-A y
-+
-=
-
-Where: y represents density and x the proportion of alcohol in water. To determine the coefficients A and B, you can use your knowledge of linear functions or statistical methods according to the least squares method.
-With the equation of the line, you can determine the proportion of alcohol in the unknown solution by solving for it. Moreover, this last expression will allow you to find the error associated with your determination using error propagation.
-
-Objective of the experiment: To determine the proportion by volume of alcohol in water of an unknown solution using density as the property.
-
-Available elements: To carry out this experiment, the following are available: 
+ 
+ 
+The same one. One method of determination would be to distill the solution, but a good method requiring less material would be to determine the density of the solution and, using that data, to estimate as accurately as possible the percentage of each component present. The density can be determined using hydrometers, which are devices that, when partially submerged and floating in the liquid, have a graduated scale inside and, if properly calibrated, allow the corresponding density to be read. Using a hydrometer and having five standard samples (solutions of alcohol in water with volume proportions of 0%, 10%, 20%, 30%, and 40%, prepared with great precision), you will have to determine the volume proportion of alcohol in water in an unknown solution. To do this, you can use your hydrometer to determine the density of each standard sample. Don't forget to estimate the error of your measurement. Then you can construct a Cartesian graph in which the abscissas represent the volume proportion of alcohol in water and the ordinates represent the density. By plotting the values obtained and working on an appropriate scale, you can construct the best straight line that fits the points, and this line will allow you to determine graphically the proportion of the content of your unknown sample. Since we assume that the graph is linear (which comes fairly close to reality in the solution range we are working in), you are asked to find the equation of that line by determining the slope (A) and the y-intercept (B); the equation is expressed as follows: y = Ax + B
+ 
+Where: y represents density and x represents the alcohol proportion in water. To determine the coefficients A and B, you can use your knowledge of linear functions or statistical methods based on the least squares method. Using the equation of the straight line, you can determine the alcohol proportion in the unknown solution by isolating the variable in the equation. Furthermore, this last expression will allow you to find the error associated with your determination using error propagation.
+ 
+Objective of the experiment: To determine the volume proportion of alcohol in water in an unknown solution, using density as a property.
+ 
+Available elements: To carry out this experiment, the following are available:
  
 - A hydrometer
-- Five standard solutions
+- Five pattern solutions
 - One unknown solution
 - Absorbent paper
 - Graph paper
-- Work items: calculator, pencil, etc.
+- Working materials: calculator, pencil, etc.
+ 
+Requirements: At the end of the experiment, a report must be submitted containing: a table of density values for standard samples and the unknown solution; a Cartesian graph of density versus volume percentage of concentration; a graphical determination of the volume percentage of alcohol in the requested solution; the equation of the straight line representing the linear correlation between the two variables; an analytical determination of the volume percentage of alcohol in the requested solution; an evaluation of the error associated with the determination performed; and a discussion and comments on the experimental method used, considerations to be taken into account, simplifications made, and the results obtained.
 
-Requirements: At the end of the experiment, a report must be submitted containing:
- Table of density values of standard samples and unknown solution.
- Cartesian graph of density vs. volume percentage of concentration.
- Graphical determination of the volume percentage of alcohol in the requested solution.
- Equation of the line representing the linear correlation between both variables.
- Analytical determination of the volume percentage of alcohol in the requested solution.
- Evaluation of the error associated with the determination made.
- Discussion and comments on the experimental method used, considerations to be taken into account, simplifications made and on the results obtained.
+**Topic:** [[Fluid Mechanics]]
+**Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Curve Fitting (metodo)|Curve Fitting]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 
@@ -15506,69 +13471,29 @@ DATOS: δ AGUA =1.00 g/cm3
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PE7 Densità di plastilina per vari metodi**
+**PE7 Densità della plastilina con vari metodi**
 
-PE7. Città di Buenos Aires. Blu. 
+PE7. Città di Buenos Aires. Azul.
  
-Obiettivo: Calcolare la densità della plastilina utilizzando diversi metodi. 
+Obiettivo: Calcolare la densità della plastilina utilizzando metodi diversi.
  
-Materiali: 
-• 
-Plastici
+Materiali: • Plasticina
 
  
  
-• 
-Prova
-• 
-Dinamometro 
-• 
-Vaso di plastica 
-• 
-Vaso di acciaio 
-• 
-Tanza 
-• 
-Carpette di plastica (Coccola) 
-• 
-Piedi
-• 
-Scialdo
-• 
-Regola 
-• 
-Acqua
+• Prova • Dinamometro • Vaso di plastica • Vaso d'acciaio • Tansa • Tappino di plastica (Coca-Cola) • Piede • Forbici • Righello • Acqua
  
-Potranno anche utilizzare orologi, quadri, calcolatori, fogli di millimetro, ecc. 
+Potranno inoltre utilizzare un orologio, un righello a squadra, una calcolatrice, fogli millimetrati, ecc.
  
-Procedura: 
-L'idea è di misurare la densità della plastilina con almeno due metodi. 
+Procedimento: L'idea è misurare la densità della plastilina con almeno due metodi.
  
-• 
-Metodo 1: Usando il dinamometro 
-Calcolare il peso e il volume di singoli pezzi di plastilina e ottenere la loro densità graficando il peso 
-Valutazione dei dati (Per calcolare il volume, si possono utilizzare diversi metodi:
-dinamometro - usando Archimede -, per calcoli geometrici usando la regola, ecc.) 
+• Metodo 1: Utilizzando il dinamometro, calcolare il peso e il volume di diversi pezzi di plastilina e determinarne la densità tracciando un grafico del peso in funzione del volume. (Per calcolare il volume, si considerino vari metodi: con la provetta, con il dinamometro - usando il principio di Archimede -, tramite calcoli geometrici con l'asta metrica, ecc.)
  
-• 
-Metodo 2: Senza usare il dinamometro 
-Aiuto: Armati una barca di plastilina che galleggia in acqua e misura i volumi. Sottoprendere la densità usando 
-La legge di Archimede. È possibile ripetere la procedura per diverse dimensioni di plastilina. 
+• Metodo 2: Senza utilizzare il dinamometro. Aiuto: costruisci una barchetta di plastilina che galleggi sull'acqua e misura i volumi. Ricava la densità usando la legge di Archimede. Puoi ripetere la procedura per diverse dimensioni di plastilina.
  
-Rapporto: 
-Presentare un rapporto con le seguenti parti: 
-• 
-Descrizione e schema dei metodi di misurazione utilizzati. 
-• 
-Tutti i valori sperimentali ottenuti nelle misurazioni, e i loro errori. 
-• 
-Trattamento dei valori misurati, calcolo degli errori e grafici utilizzati. 
-• 
-I risultati finali ottenuti con i rispettivi errori. 
-• 
-Conclusioni. 
+Relazione: Presentare una relazione con le seguenti parti: • Descrizione e schema dei metodi di misura utilizzati. • Tutti i valori sperimentali ottenuti nelle misurazioni e i loro errori. • L'elaborazione dei valori misurati, il calcolo degli errori e i grafici utilizzati. • I risultati finali ottenuti con i rispettivi errori. • Conclusioni.
  
-Dati: δ AGUA = 1,00 g/cm3
+DATI: δ ACQUA =1.00 g/cm3
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -15607,6 +13532,8 @@ DATA: δ WATER = 1.00 g/cm3
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
+
+
 
 <span class="atom-split" id="q124" data-atom="q124" data-title="Argentina 2005 Locale — Quesito 124" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/newtonian-mechanics,argomento/meccanica,difficolta/3,multidisciplina/mono,object/cart,object/pulley,object/rope-string"></span>
 
@@ -15680,155 +13607,99 @@ Observaciones y conclusiones.
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Cart (object)|Cart]], [[Pulley (object)|Pulley]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Cart (object)|Cart]], [[Pulley (object)|Pulley]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PE8 Variazione della velocità di movimento (forza)**
+**PE8 Variazione della velocità del veicolo (forza)**
 
-PE8. Villa La Angostura, Neuquén. Blu. 
+PE8. Villa La Angostura, Neuquén. Azul.
  
-Obiettivo: Misurare la variazione della velocità di un mobile sotto l'azione di una forza di tre.
-in modi diversi. 
+Obiettivo: misurare la variazione di velocità di un corpo in movimento sotto l'azione di una forza in tre modi diversi.
  
-Materiali: 
+Materiali:
  
-un carrello giocattolo a batteria. 
+Un passeggino giocattolo a pile.
  
-un pollice o qualsiasi dispositivo cilindrico. 
+una puleggia o un dispositivo cilindrico qualsiasi.
  
-un cordone. 
+un cordone.
  
-una regola lunga (non inferiore a 50 cm) 
+una riga lunga (non inferiore a 50 cm)
  
-un corpo geometrico di massa nota. 
+Un corpo geometrico di massa nota.
  
-Requisiti: 
-Prendi il carrello giocattolo e mettilo a funzionare sulla superficie di un tavolo; osserva che 
-si muove a velocità praticamente costante. 
-Misurano il valore della velocità con cui si muove. 
+Requisiti: prenda il passeggino giocattolo e faccia in modo che si muova sulla superficie di un tavolo; osservi che avanza con una velocità praticamente costante. Misurino il valore della velocità con cui avanza.
  
 
  
  
-1. Fate un montaggio simile al mostrato nella figura di questa esperienza. Metti in movimento
-il carrello sullo stesso tratto del cordone e in direzione A verso B. Guarda la velocità.
-della carrozza e, subito, attaccarlo alla punta del
-il cordone, per farla soffrire dall'azione del peso appeso. 
-Determinare la velocità per l'azione del corpo
-- Non ci sono. 
+1. Realizzi un montaggio simile a quello mostrato nella figura di questa esperienza. Metta in movimento
+Il carrello si trova sulla stessa linea retta della corda e nel verso da A verso B. Osservi la velocità del carrello e, subito dopo, leghi a esso l'estremità della corda, affinché subisca l'azione del peso sospeso. Determini la velocità per effetto dell'azione del corpo sospeso.
  
-2. Ora metti in moto il carro in direzione B.
-verso A. Ripeta l'esperienza tante volte che vuoi.
-- E' un'idea che credo sia necessaria. Determinare la variazione della
-velocità del cellulare per questo caso. 
+2. Ora avvii il carrellino in direzione di B
+Verso A. Ripeta l'esperienza quante volte ritiene necessario. Determini la variazione della velocità del mobile in questo caso.
  
-3. Attacca il cordone a un lato del carrello e mettilo in
-- il marcia a partire dalla posizione A sulla tavola (vedere 
-(cfr. Passando per una posizione B qualsiasi,
-stringete il cordone, tenendolo stretto e cercando
-- il sistema deve essere mantenuto perpendicolare al
-- Il carrozzino. Notate che inizia a descrivere una
-Traccia circolare, sotto l'azione della forza 
-centripede esercitata con il cordone. - Dopo .
-di un certo tempo, rilasciare il cordone, per esempio, in
-posizione C della figura. Notate che, come la forza 
-Centripetto smette di agire, il carrello comincia a
-spostarsi in linea retta. Prova a ripetere il 
-sperimentare con cordoni di diverse lunghezze. 
+3. Leghi il cordino a un lato del carrello e lo metta in
+Movimento a partire dalla posizione A sul tavolo (vedi la figura). Passando per una qualsiasi posizione B, tenga il cordone, mantenendolo teso e cercando di far sì che rimanga sempre perpendicolare al carrellino. Osservi che il carrellino inizia a descrivere una traiettoria circolare, sotto l'azione della forza centripeta esercitata tramite il cordone. Dopo un certo tempo, lasci il cordone, ad esempio nella posizione C della figura. Osservi che, poiché la forza centripeta cessa di agire, il carrellino inizia a muoversi in linea retta. Cercare di ripetere l'esperimento con cordoni di lunghezza diversa.
  
-4. Preparare un rapporto contenente i seguenti elementi: 
-- 
-Descrizione dell'equipaggiamento. 
-- 
-Modello matematico utilizzato. 
-- 
-La raccolta e la elaborazione dei dati. 
-- 
-Le osservazioni e le conclusioni.
+4. Elaborare un rapporto che contenga i seguenti elementi:
+Descrizione dell'equipaggiamento. Modello matematico utilizzato. Acquisizione ed elaborazione dei dati. Osservazioni e conclusioni.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Cart (object)|Cart]], [[Pulley (object)|Pulley]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Cart (object)|Cart]], [[Pulley (object)|Pulley]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-The vehicle shall be equipped with a single engine.
+**PE8 Variation in Vehicle Speed (Force)**
 
-PE8. The village of La Angostura, Neuquén. Blue, please. 
+PE8. Villa La Angostura, Neuquén. Blue.
  
-Objective: Measure the change in speed of a mobile device under the action of a force of three 
-different ways. 
+Objective: To measure the change in velocity of a moving body under the action of a force in three different ways.
  
-Materials: 
+Materials:
  
-A battery-powered toy carriage. 
+A battery-powered toy car.
  
-a pulley or any cylindrical device. 
+a pulley or any cylindrical device.
  
-a cord. 
+a cord.
  
-a long rule (not less than 50 cm) 
+A long ruler (not less than 50 cm)
  
-A geometric body of known mass. 
+A geometric body with known mass.
  
-Requirements: 
-Take the toy carriage and put it on the surface of a table; note that 
-It's moving at a practically constant speed. 
-They measure the value of the speed at which it moves. 
+Requirements: Take the toy car and set it in motion on the surface of a table; observe that it moves forward at an almost constant speed. Measure the value of the speed at which it moves forward.
  
 
  
  
-1. Make a similar assembly to the display in the figure of this experience. Put it in motion .
-The stroller is in the same straight line as the rope and in the A-way to B-way. Watch the speed .
-of the stroller and then tie it to the end of the
-cord, so that it suffers the action of the hanging weight. 
-Determine the speed by the body 's action .
-suspended. 
+1. Assemble something similar to what is shown in the figure for this experiment. Set in motion
+The cart is on the same straight line as the cord and in the direction from A to B. Observe the speed of the cart and, immediately afterward, tie the end of the cord to it so that it is subjected to the action of the hanging weight. Determine the speed due to the action of the suspended body.
  
-2. Now start the stroller in the B direction.
-to A. Repeat the experience as many times as you can.
-I think it's necessary. Determine the variation of the 
-mobile speed for this case. 
+2. Now start the little car in the direction of B
+Towards A. Repeat the experiment as many times as you deem necessary. Determine the change in the speed of the moving body in this case.
  
-3. Tie the cord to one side of the cart and put it on .
-The following table shows the steps to be taken:
-the figure). By going through any B position,
-Hold the cord, keeping it stretched and looking.
-Make it always perpendicular to the
-The little car. Notice he starts describing one.
-Circular path under the action of force 
-centrifuge that is exercised by the cord. Afterwards .
-At some point, untie the cord, for example in the
-position C of the figure. Notice that, as the force 
-The centrifuge stops working, the stroller starts to go.
-moving in a straight line. Try repeating the 
-I experimented with strings of varying lengths. 
+3. Tie the cord to one side of the cart and put it in
+Motion starting from position A on the table (see the figure). When passing through any position B, hold the cord, keeping it taut and trying to ensure that it remains perpendicular to the cart at all times. Note that, under the action of the centripetal force exerted by the cord, the cart begins to follow a circular path. After some time, release the cord, for example at position C in the figure. Note that, since the centripetal force ceases to act, the cart begins to move in a straight line. Try to repeat the experiment with cords of different lengths.
  
-4. Draft a report containing the following items: 
-- 
-Description of the equipment. 
-- 
-Mathematical model used. 
-- 
-Obtaining and processing data. 
-- 
-Observations and conclusions.
+4. Prepare a report containing the following items:
+Description of the equipment. Mathematical model used. Data collection and processing. Remarks and conclusions.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Cart (object)|Cart]], [[Pulley (object)|Pulley]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Cart (object)|Cart]], [[Pulley (object)|Pulley]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 
-<span class="atom-split" id="q125" data-atom="q125" data-title="Argentina 2005 Locale — Quesito 125" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Onde e Oscillazioni,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/3,multidisciplina/mono,object/pendulum"></span>
+<span class="atom-split" id="q125" data-atom="q125" data-title="Argentina 2005 Locale — Quesito 125" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Onde e Oscillazioni,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/3,multidisciplina/mono,object/pendulum,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -15935,79 +13806,58 @@ Tus conclusiones.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PE9 Misura di g con il pendolo**
+**PE9 Misurazione di g con il pendolo**
 
-PE9. Yerba Buena, Tucumán. Azul.
-
-Misura di g con un pendolo
-
-Obiettivo: Determinare il valore dell'accelerazione di gravità a Tucumán.
-
-Metodo: Pendolo matematico e graficazione.
-
-Svolgimento
-
-La relazione tra il periodo e la sua lunghezza è data da:
-
-
-g
-L
-T
-π
-2
-=
-
-
-Dove π è 3,14159, l è la lunghezza della corda che sostiene il pendolo e g è l'accelerazione di gravità nel luogo in cui oscilla il pendolo.
-
-Per poter determinare il valore di g procederemo nel modo seguente.
-
-
-
-
-a) Scegliamo 5 lunghezze diverse per far oscillare un pendolo e stimiamo i valori che otterremo dai corrispondenti periodi.
-
-b) Misuriamo il periodo di oscillazione di ciascuna delle lunghezze scelte, almeno tre volte con ciascuna, e ne facciamo la media e la delimitiamo con il suo errore. (Poiché nel misurare un tempo commettiamo un errore chiamato di reazione dell'ordine di 0,2 s) come vediamo questo valore è molto grande per i periodi stimati, correggiamo questo errore nel modo seguente: contiamo tra 5 e
-10 periodi consecutivi e prendiamo il tempo che il pendolo impiega a compiere quel numero di oscillazioni e poi lo dividiamo, in questo modo anche l'errore si divide, risultando tanto minore quanto maggiore è il numero di periodi consecutivi che misuriamo.
+PE9. Yerba Buena, Tucumán. Azzurro.
  
-c) Sul grafico riportiamo sull'asse verticale i periodi elevati al quadrato, con il loro errore, e sull'asse orizzontale i valori corrispondenti delle lunghezze con il proprio errore.
+Misurazione di g con un pendolo
+ 
+Obiettivo: Determinare il valore dell'accelerazione di gravità a Tucumán.
+ 
+Metodo: Pendolo matematico e graficazione.
+ 
+Sviluppo
+ 
+La relazione tra il periodo e la sua durata è data da:
+ 
+                                 
+g L T π 2 =
+ 
+ 
+Dove π è 3,14159, l è la lunghezza del filo che sostiene il pendolo e g è l'accelerazione di gravità nel luogo in cui oscilla il pendolo.
+ 
+Per poter determinare il valore di g, procederemo nel modo seguente.
+ 
 
-d) Quello che si dovrebbe ottenere è una retta. Perché? Calcoliamo il valore della pendenza prendendo due punti sulla retta che abbiamo ottenuto e con essi calcoliamo il valore della pendenza dal quale possiamo ricavare g nel modo seguente:
-
-
-g m
-π
-2
-=
-
-2
-2
-4 m g
-π
-=
-
-
+ 
+ 
+a) Scegliamo 5 lunghezze diverse per far oscillare un pendolo e stimiamo i valori che
+Lo otterremo dai periodi corrispondenti.
+ 
+b) Misuriamo il periodo di oscillazione di ciascuna delle lunghezze scelte, almeno tre volte
+Con ciascuna, ne calcoliamo la media e la delimitiamo con il suo errore. (Poiché, misurando un tempo, commettiamo un errore detto errore di reazione, dell'ordine di 0,2 s) Come vediamo, questo valore è molto grande rispetto ai periodi stimati; correggiamo questo errore nel modo seguente: contiamo tra 5 e 10 periodi consecutivi e prendiamo il tempo che il pendolo impiega a compiere quel numero di oscillazioni, poi lo dividiamo; in questo modo anche l'errore si divide, risultando minore quanto maggiore è il numero di periodi consecutivi che misuriamo.
+ 
+c) Sull'asse verticale rappresentiamo graficamente i periodi elevati al quadrato, con l'intervallo di errore corrispondente.
+e sull'asse orizzontale i valori corrispondenti delle lunghezze con il proprio errore.
+ 
+d) Quello che si dovrebbe ottenere è una retta. Perché? Calcoliamo il valore della pendenza prendendo due
+punti sulla retta che abbiamo ottenuto e, con essi, calcoliamo il valore della pendenza da cui possiamo ricavare g nel modo seguente:
+ 
+                                     
+g m π 2 =
+                           
+2 2 4 m g π =
+     
+ 
 In questo modo possiamo dire di aver "mediato graficamente" il valore delle 5 misurazioni che abbiamo effettuato.
+ 
+Successivamente, redigi un rapporto dettagliato di tutti i passaggi che hai seguito per determinare sperimentalmente il valore di g a Tucumán. In questo resoconto della tua esperienza devi indicare: • I tuoi dati • Gli obiettivi dell'esperimento • L'esperienza da svolgere • Il resoconto di tutti i dettagli che si sono verificati durante le misurazioni, di come hai eseguito ciascuna di esse e dei valori ottenuti • Le ipotesi che hai formulato (come il fatto che il filo sia inestensibile, che la massa del peso sia molto minore di quella del filo, che non vi sia attrito con l'aria, ecc.). Descrivi come hai tenuto conto di questi fattori e in che modo hanno influito sulla tua esperienza. • Devi mostrare il grafico e SPIEGARE i risultati che esso fornisce. • Come hai calcolato g e quali valori hai attribuito a π? Perché? • Forniscici il valore limitato che hai ottenuto per g. • Le tue conclusioni.
 
-Di seguito, realizza una relazione dettagliata di tutti i passaggi che hai seguito per determinare sperimentalmente il valore di g a Tucumán. In questo resoconto della tua esperienza devi far constare:
-•
-I tuoi dati
-•
-Gli obiettivi dell'esperimento
-•
-L'esperienza da realizzare
-•
-Resoconto di tutti i dettagli che si sono verificati durante le misurazioni e di come hai realizzato ciascuna di esse e i valori ottenuti
-•
-Le ipotesi che hai fatto (come che il filo sia inestensibile, che la massa del peso sia molto minore di quella del filo, che non ci sia attrito con l'aria, ecc.) Descrivi come hai tenuto conto di questi fattori e in che modo hanno influito sul tuo esperimento.
-•
-Devi mostrare il grafico e SPIEGARE i risultati di essi.
-•
-Come hai calcolato g e quali valori hai dato a π, perché?.
-•
-Dacci il valore con errore che hai ottenuto di g.
-•
-Le tue conclusioni.
+**Topic:** [[Oscillations & Waves]]
+**Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Pendulum (object)|Pendulum]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -16063,6 +13913,8 @@ Next, prepare a detailed report of all the steps you took to experimentally dete
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
+
+
 
 <span class="atom-split" id="q126" data-atom="q126" data-title="Argentina 2005 Locale — Quesito 126" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Elettromagnetismo,topic/circuits,argomento/elettromagnetismo,difficolta/3,multidisciplina/mono,object/resistor"></span>
 
@@ -16158,84 +14010,55 @@ E- Resultados experimentales
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PE10 Spessore di strato di graffito (resistenza)**
+**PE10 Spessore dello strato di grafite (resistenza)**
 
-PE10. Mar del Plata, Buenos Aires. Blu. 
+PE10. Mar del Plata, Buenos Aires. Azul.
  
-A- Obiettivo. 
- 
- 
-L'obiettivo di questo test sperimentale è determinare, mediante un metodo indiretto, lo spessore di
-un strato di graffito, prodotto dal tracciato di una matita. 
- 
-B - Teoria. 
+A- Obiettivo.
  
  
-Quando un flusso di elettroni è costretto a attraversare un materiale conduttore, attraverso 
-una differenza di potenziale (DPD) o voltage , queste particelle si accelerano e si scontrano contro gli atomi e
-molecole del materiale. Quindi possiamo dedurre che il passaggio di questo corrente elettrica (che è
-(cfr. l'articolo 6 del regolamento) non sarà libero di opposizione;
+L'obiettivo di questa prova sperimentale è determinare, con un metodo indiretto, lo spessore di uno strato di grafite prodotto dalla traccia di una matita.
+ 
+B- Teoria.
+ 
+ 
+Quando un flusso di elettroni è costretto a attraversare un materiale conduttore, per mezzo di una differenza di potenziale (DDP) o di una tensione, queste particelle vengono accelerate e si scontrano con gli atomi e le molecole del materiale. Pertanto possiamo dedurre che il passaggio di questa corrente elettrica (che è il nome comune con cui si indica questa circolazione di cariche) non sarà privo di opposizione; al contrario,
 
  
  
-Questa opposizione è sempre presente e può essere maggiore o minore, a seconda della natura.
-la cristalina del conducente e le sue caratteristiche geometriche. 
+Questa opposizione è sempre presente e può essere maggiore o minore, a seconda della natura cristallina del conduttore e delle sue caratteristiche geometriche.
  
-Per caratterizzare questo impedimento che un conducente offre al passaggio di corrente, definiamo 
-una magnitudo che chiamiamo resistenza elettrica (R) del conduttore. 
+Per caratterizzare questa impedenza che un conduttore oppone al passaggio della corrente, definiamo una grandezza che chiamiamo resistenza elettrica (R) del conduttore.
  
-Per quanto riguarda le sue caratteristiche geometriche: maggiore è la sezione di
-L'elettro si fa più facilmente attraversare il materiale e la resistenza totale diminuisce. 
-Al contrario, più lungo è il percorso, più lungo gli elettroni andranno e quindi
-più struttura cristallina troveranno nel loro cammino e la resistenza totale aumenta. Queste conclusioni sono state
-riassumono in questa espressione:
+Per quanto riguarda le caratteristiche geometriche: maggiore è la sezione del conduttore, più facilmente gli elettroni riescono a attraversare il materiale e la resistenza totale diminuisce. Al contrario, maggiore è la lunghezza, più lungo sarà il percorso degli elettroni e quindi più struttura cristallina incontreranno lungo il loro cammino, e la resistenza totale aumenta. Queste conclusioni sono riassunte nella seguente espressione.
  
-A
-L
-R
-⋅
-= ρ
+A L R ⋅ = ρ
  
  
  
-R: resistenza elettrica del materiale 
+R: resistenza elettrica del materiale
  
-ρ: resistenza elettrica del materiale. 
+ρ: resistività elettrica del materiale.
  
-L: lunghezza del conducente 
+L: lunghezza del conduttore
  
-A: Area del conducente 
+A: Area del conduttore
  
  
  
-La resistenza elettrica nel sistema MKS è misurata in un'unità chiamata Ohm, simboleggiata
-per la lettera greca omega Ω 
+Nel sistema MKS, la resistenza elettrica si misura in un'unità chiamata ohm, simboleggiata dalla lettera greca omega Ω.
  
-La resistenza elettrica è una costante di proporzionalità all'interno dell'espressione e
-Dipende dalla sostanza utilizzata. Si ottiene sperimentalmente e si misura in unità di ohm per 
-metro, Ω. m 
+La resistività elettrica è una costante di proporzionalità all'interno dell'espressione e dipende dalla sostanza utilizzata. Si ottiene sperimentalmente e si misura in unità di ohm per metro, Ω·m.
  
-C- Materiale 
+C- Materiale
  
-Un tester
-Una barra di graffito .
-Una regola .
+Un tester, una barra di grafite, un righello
  
-D- Metodo 
+D- Metodo
  
-1- Misurare le dimensioni necessarie della barra di graffito per determinare la sua resistenza 
-2- Disegnare su carta un sottile tratto di graffito (circa 1 mm di larghezza) 
-3- Riconoscere 10 volte il tracciato per formare un'uscita uniforme di graffito 
-4- suddividere longitudinalmente il tracciato in 10 parti uguali 
-5- Prendere diverse misure per ottenere R = f (L) 
-6- Organizzare i dati ottenuti in passi 1 e 5 attraverso una tabella 
-E- Risultati sperimentali 
+1- Misurare le grandezze necessarie della barretta di grafite per poterne determinare la resistività 2- Disegnare sul foglio una traccia sottile di grafite (larghezza di circa 1 mm) 3- Ritracciare 10 volte la traccia per formare uno strato uniforme di grafite 4- Suddividere longitudinalmente la traccia in 10 parti uguali 5- Effettuare misure diverse per ottenere R = f(L) 6- Organizzare i dati ottenuti nei passaggi 1 e 5 mediante una tabella E- Risultati sperimentali
  
-1- Calcolare la resistenza del graffito 
-2- Grafica R = f (L) 
-3- Calcolare la pendenza del grafico precedente 
-4- Determinare lo spessore del tracciato di graffito disegnato 
-5- Analizzare la fonte di errore delle misurazioni
+1- Calcolare la resistività del grafite 2- Graficare R = f(L) 3- Calcolare la pendenza del grafico precedente 4- Determinare lo spessore della traccia di grafite disegnata 5- Analizzare la fonte di errore delle misurazioni
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -16245,84 +14068,55 @@ E- Risultati sperimentali
 
 <div class="qlang-split" data-lang="en"></div>
 
-The weight of the product shall be calculated on the basis of the weight of the product.
+**PE10 Graphite layer thickness (resistance)**
 
-PE10. The city of Mar del Plata, Buenos Aires. Blue, please. 
+PE10. Mar del Plata, Buenos Aires. Azul.
  
-A- Goal. 
- 
- 
-The objective of this experimental test is to determine by an indirect method the thickness of the
-a layer of graphite, produced by the stroke of a pencil. 
- 
-B- Theory. 
+A- Objective.
  
  
-When an electron flow is forced through a conductive material, by means of 
-a potential difference (DPD) or voltage , these particles accelerate and collide with atoms and
-the molecules of the material. So we can infer that the passage of this electric current (which is 
-(i) the goods are not free of opposition;
+The aim of this experimental test is to determine, by an indirect method, the thickness of a layer of graphite produced by a pencil mark.
+ 
+B- Theory.
+ 
+ 
+When an electron flow is forced to pass through a conductive material by means of a potential difference (DDP) or voltage, these particles are accelerated and collide with the atoms and molecules of the material. Therefore, we can infer that the passage of this electric current (which is the common name for this circulation of charges) will not be without opposition; on the contrary,
 
  
  
-This opposition is always present and may be greater or lesser depending on the nature.
-the crystalline conductor and its geometric characteristics. 
+This opposition is always present and can be greater or lesser, depending on the crystalline nature of the conductor and its geometric characteristics.
  
-To characterize this impediment that a driver offers to the flow of current, we define 
-a magnitude we call the electrical resistance (R) of the conductor. 
+To characterize this opposition that a conductor offers to the flow of current, we define a quantity that we call the electrical resistance (R) of the conductor.
  
-As far as their geometric characteristics are concerned: the larger the section of the
-The electrons will more easily pass through the material and the total resistance will decrease. 
-On the contrary, the longer the length, the longer the electrons will travel and therefore 
-More crystalline structure will find in their path and the total resistance increases. These conclusions are
-summarize in the following expression 
+With regard to its geometric characteristics: the larger the conductor's cross-section, the more easily electrons will be able to pass through the material, and the total resistance will decrease. Conversely, the greater the length, the longer the path the electrons will travel and therefore the more crystalline structure they will encounter in their path, and the total resistance will increase. These conclusions are summarized in the following expression.
  
-A
-L
-R
-⋅
-= ρ
+A L R ⋅ = ρ
  
  
  
-A: Electrical resistance of the material 
+R: electrical resistance of the material
  
-ρ: electrical resistance of the material. 
+ρ: electrical resistivity of the material.
  
-L: length of the driver 
+L: conductor length
  
-A: Area of the driver 
+A: Conductor area
  
  
  
-The electrical resistance in the MKS system is measured in a unit called the Ohm, symbolized 
-by the Greek letter omega Ω 
+In the MKS system, electrical resistance is measured in a unit called the ohm, symbolized by the Greek letter omega Ω.
  
-The electrical resistance is a proportionality constant within the expression and
-depending on the substance used. It is obtained experimentally and measured in units of ohm per 
-- I'm going to get a meter, Ω. m 
+Electrical resistivity is a constant of proportionality within the expression and depends on the substance used. It is obtained experimentally and is measured in units of ohm per metre, Ω·m.
  
-C- Material 
+C- Material
  
-A tester .
-A graphite bar .
-A rule .
+A tester A graphite rod A ruler
  
-D- Method 
+D- Method
  
-1- Measure the necessary magnitude of the graphite bar to determine its resistivity 
-2- Draw on paper a fine graphite strip (approximately 1 mm wide) 
-3- Remark the pattern 10 times to form a uniform layer of graphite 
-4- Subdivide the plot longitudinally into 10 equal parts 
-5- Take different measures to obtain R = f (L) 
-6- Organize the data obtained in steps 1 and 5 through a table 
-E- Experimental results 
+1- Measure the necessary quantities of the graphite bar in order to determine its resistivity 2- Draw a thin graphite line on the paper (approximately 1 mm wide) 3- Overdraw the line 10 times to form a uniform layer of graphite 4- Subdivide the line lengthwise into 10 equal parts 5- Take various measurements to obtain R = f(L) 6- Organize the data obtained in steps 1 and 5 using a table E- Experimental results
  
-1- Calculate the resistivity of the graphite 
-2- Graph R = f (L) 
-3- Calculate the slope of the previous chart 
-4- Determine the thickness of the drawn graphite strip 
-5- Analyze the source of measurement error
+1- Calculate the resistivity of graphite 2- Plot R = f(L) 3- Calculate the slope of the previous graph 4- Determine the thickness of the drawn graphite trace 5- Analyze the source of error in the measurements
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -16441,99 +14235,71 @@ Requerimientos:
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PE11 Distanza focale di lente convergente (immagini)**
+**PE11 Distanza focale di una lente convergente (immagini)**
 
-PE11. San Fernando, Catamarca. Blu. 
+PE11. San Fernando, Catamarca. Azul.
  
-Obiettivo: 
-- osservare le posizioni e le caratteristiche delle immagini prodotte da lenti convergenti. 
-- Determinare la distanza focale di un obiettivo convergente. 
+Obiettivo: - Osservare le posizioni e le caratteristiche delle immagini prodotte da lenti convergenti. - Determinare la distanza focale di una lente convergente.
  
-Lista dei materiali: 
-- Lente convergente
-- Metri di legno .
-- Due supporti di metro o legno. 
-- Scatto di cartone. 
-- Fonte luminosa .
-- Supporti per lo schermo, la fonte e il lente.
-- Regola di metrica. 
+Elenco dei materiali: - Lente convergente - Metri di legno - Due supporti di legno o di metallo. - Schermo di cartone. - Sorgente luminosa - Supporti per lo schermo, la sorgente e la lente - Righello metrico.
  
-Procedura: 
+Procedura:
  
-A) Lunghezza focale di un obiettivo convergente 
+A) Distanza focale di una lente convergente
  
-1) Per trovare la distanza folcolare della lente convergente, regola il tuo lente, il mitratore e lo schermo come 
-è mostrato in figura 1. Si rivolge la lente verso un oggetto lontano e si muove lo schermo verso 
-avanti e indietro fino a ottenere un'immagine chiara e nitida dell'oggetto. (è più facile osservare la
-immagine nel buio). 
-2) Segna nella tabella 1 la misurazione della lunghezza focale. 
-3) Calcola la distanza 2F e registra questo valore in Tabella 1 
+1) Per trovare la distanza focale della lente convergente, disponi la tua lente, il metro e lo schermo come
+Viene mostrato nella Figura n. 1. Orienta la lente verso un oggetto distante e sposta lo schermo in avanti e all'indietro finché non ottieni un'immagine chiara e nitida dell'oggetto. (È più facile osservare l'immagine al buio). 2) Registra nella Tabella 1 la tua misura della lunghezza focale. 3) Calcola la distanza 2F e registra questo valore nella Tabella 1
  
-Lunghezza focale (cm.) 
+Lunghezza focale (cm)
  
-2F(cm.) 
+2F(cm.)
  
-Altura della fonte luminosa (cm.) 
+Altezza della sorgente luminosa (cm)
  
  
  
  
-B) Lente convergente 
+B) Lente convergente
  
-1) Armare il dispositivo come mostrato in Figura 2. Metti la fonte luminosa da qualche parte,
-oltre 2F su uno dei lati del lente e metti il display sul lato opposto. Muovete lo schermo
-finché non si forma in questa un'immagine chiara e nitida. Nota nella tabella 1 la altezza della fonte 
-luminosa (ho). 
+1) Configura il dispositivo come mostrato nella Figura n. 2. Posiziona la sorgente luminosa da qualche parte,
+Oltre 2F su uno dei lati della lente e posiziona lo schermo sul lato opposto. Sposta lo schermo finché su di esso non si forma un'immagine chiara e nitida. Annota nella Tabella 1 l'altezza della sorgente luminosa (ho).
  
  
 
  
  
-2) Registra nella tabella 2 le misure di distanza dell'oggetto), di distanza dell'immagine), di altezza dell'immagine) e
-le sue osservazioni sull'immagine. 
-3) Spostare la fonte luminosa a 2F. Spostate lo schermo fino a quando non appaia l'immagine chiara e nitida. 
-Nota le misure ottenute in tabella 2. 
-4) Ripetere la procedura precedente, posizionando la fonte luminosa in una posizione tra F e 2F. 
+2) Registra nella Tabella 2 le misure di do(distanza oggetto), di(distanza immagine), hi(altezza immagine) e
+le tue osservazioni sull'immagine. 3) Sposta la sorgente luminosa in 2F. Sposta lo schermo finché non compare un'immagine chiara e nitida. Annota le misure ottenute nella Tabella 2. 4) Ripeti la procedura precedente posizionando la sorgente luminosa in una posizione compresa tra F e 2F.
  
-Posizione dell'oggetto 
-Oltre 2F (cm)
-En 2F(cm.) 
-Tra 2F e F (cm.) 
-do 
+Posizione dell'oggetto Oltre 2F(cm.) A 2F(cm.) Tra 2F e F (cm.) do
  
  
  
-di 
+di
  
  
  
-hi 
+ciao
  
  
  
-Tipo immagine: reale, 
-nessuna o virtuale 
+Tipo di immagine: reale, nessuna o virtuale
  
  
  
-Posizione dell'immagine: 
-inversa o normale 
+Posizione dell'immagine: invertita o normale
  
  
  
  
  
-Analisi: 
-a) Riassume le caratteristiche delle immagini costituite da lenti convergenti in ciascuna delle
-situazioni analizzate. 
-b) Per ciascuna delle immagini reali che ha osservato, calcola la lunghezza focale del lente, utilizzando la
-corrispondente equazione. Determina l'errore commesso. 
+Analisi:
+a) Riassumi le caratteristiche delle immagini formate da lenti convergenti in ciascuna delle
+Situazioni analizzate.
+b) Per ciascuna delle immagini reali che ha osservato, calcoli la lunghezza focale della lente, utilizzando la
+equazione corrispondente. Determina l'errore commesso.
  
-Requisiti: 
-- Introduzione 
-- Metodi:
-- Risultati
-- Discussione
+Requisiti: - Introduzione - Metodi: - Risultati - Discussione
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -16545,87 +14311,75 @@ Requisiti:
 
 **PE11 Focal length of a converging lens (images)**
 
-PE11. San Fernando, Catamarca. Azul.
-
-Objective:
-- Observe the positions and characteristics of images produced by converging lenses.
-- Determine the focal length of a converging lens.
-
-List of materials:
-- Converging lens
-- Wooden meter sticks
-- Two meter or wooden supports.
-- Cardboard screen.
-- Light source
-- Supports for the screen, the source and the lens
-- Metric ruler.
-
+PE11. San Fernando, Catamarca. Blue.
+ 
+Objective: - Observe the positions and characteristics of images produced by converging lenses. - Determine the focal length of a converging lens.
+ 
+List of materials: - Converging lens - Wooden meters - Two supports made of meter or wood. - Cardboard screen. - Light source - Supports for the screen, the light source, and the lens - Metric ruler.
+ 
 Procedure:
-
+ 
 A) Focal length of a converging lens
-
-1) To find the focal length of the converging lens, arrange your lens, the meter stick and the screen as shown in Figure No. 1. Point the lens toward a distant object and move the screen forward and backward until you obtain a clear and sharp image of the object. (it is easier to observe the image in the dark).
-2) Record your focal length measurement in Table 1.
-3) Calculate the distance 2F and record this value in Table 1
-
-Focal length (cm.)
-
-2F (cm.)
-
-Height of the light source (cm.)
-
-
-
-
+ 
+1) To find the focal distance of the converging lens, arrange your lens, the meter, and the screen as
+It is shown in Figure No. 1. Point the lens toward a distant object and move the screen back and forth until you obtain a clear, sharp image of the object. (It is easier to observe the image in the dark.) 2) Record your focal length measurement in Table 1. 3) Calculate the 2F distance and record this value in Table 1.
+ 
+Focal length (cm)
+ 
+2F(cm.)
+ 
+Height of the light source (cm)
+ 
+ 
+ 
+ 
 B) Converging lens
-
-1) Set up the device as shown in Figure No. 2. Place the light source somewhere beyond 2F on one side of the lens and place the screen on the opposite side. Move the screen until a clear and sharp image is formed on it. Record in Table 1 the height of the light source (ho).
+ 
+1) Assemble the device as shown in Figure No. 2. Place the light source somewhere,
+Beyond 2F on one side of the lens, and place the screen on the opposite side. Move the screen until a clear, sharp image forms on it. Record the height of the light source (ho) in Table 1.
  
  
 
  
  
-2) Record in Table 2 the measurements of do (object distance), di (image distance), hi (image height), and your observations of the image.
-3) Move the light source to 2F. Move the screen until a clear and sharp image appears.
-Write down the measurements obtained in Table 2.
-4) Repeat the previous procedure placing the light source at a position between F and 2F.
-
-Object position
-Beyond 2F (cm.)
-At 2F (cm.)
-Between 2F and F (cm.)
-do
-
-
-
-di
-
-
-
+2) Record in Table 2 the measurements of do (object distance), di (image distance), hi (image height), and
+Your observations of the image. 3) Move the light source to 2F. Move the screen until a clear and sharp image appears. Record the measurements obtained in Table 2. 4) Repeat the previous procedure by placing the light source at a position between F and 2F.
+ 
+Object position: Beyond 2F(cm.) At 2F(cm.) Between 2F and F(cm.) do
+ 
+ 
+ 
+of
+ 
+ 
+ 
 hi
-
-
-
-Type of image: real, none or virtual
-
-
-
-Image position:
-inverted or upright
-
-
-
-
-
+ 
+ 
+ 
+Image type: real, none, or virtual
+ 
+ 
+ 
+Image position: inverted or normal
+ 
+ 
+ 
+ 
+ 
 Analysis:
-a) Summarize the characteristics of the images formed by converging lenses in each of the situations analyzed.
-b) For each of the real images you observed, calculate the focal length of the lens, using the corresponding equation. Determine the error made.
+a) Summarize the characteristics of the images formed by converging lenses in each of the
+Situations analyzed.
+b) For each of the real images you observed, calculate the focal length of the lens, using the
+Corresponding equation. Determine the error made.
+ 
+Requirements: - Introduction - Methods: - Results - Discussion
 
-Requirements:
-- Introduction
-- Methods:
-- Results
-- Discussion
+**Topic:** [[Geometric Optics]]
+**Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Lens (object)|Lens]], [[Screen (object)|Screen]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 
@@ -16678,39 +14432,19 @@ Conclusiones
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PE12 Densità e peso specifico di alluminio**
+**PE12 Densità e peso specifico dell'alluminio**
 
-PE12. - È bellissimo. Blu. 
+PE12. Formosa. Azul.
  
-L'obiettivo: 
-Calcolare la densità e il peso specifici di un solido. 
+OBIETTIVO: Calcolare la densità e il peso specifico di un solido.
  
-I materiali: 
-Acqua
-Supporto universale 
-Permette di effettuare un'operazione di controllo.
-Dinamometro 
-Felli di seta 
-Nove doppi
-Prova graduata di 100 ml 
-- Scalza di supporto .
+MATERIALI: Acqua, Supporto universale, Parallelepipedo di alluminio (peso specifico dell'Al = 2,7 kg/dm³), Dinamometro, Filo di seta, Dado doppio, Provetta graduata da 100 ml, Asta di supporto
  
-SUSPORT: 
-a) presenta le corrispondenti equazioni ricordando che E = p  p = v . Per calcolare il
-Ricordate che state lavorando con acqua il cui Pe è 1 kg/dm3. 
-b) presenta un rapporto che comprende: 
-• 
-dedurre le equazioni da utilizzare 
-• 
-Misure effettuate 
-• 
-Risultati finali 
-• 
-Calcolo degli errori 
-• 
-Grafico
-• 
-Conclusioni
+SUGGERIMENTO:
+a) propone le equazioni corrispondenti, ricordando che E = p – p’ = v . Pe e che per calcolare il
+Peso specifico del corpo: devi ricordare che stai lavorando con acqua il cui Pe è pari a 1 kg/dm³.
+b) Presenta una relazione includendo i seguenti aspetti:
+• Derivazione delle equazioni da utilizzare • Misurazioni effettuate • Risultati finali • Calcolo degli errori • Grafico • Conclusioni
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -16720,37 +14454,25 @@ Conclusioni
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PE12 Density and specific weight of aluminum**
+**PE12 Density and Specific Weight of Aluminum**
 
 PE12. Formosa. Blue.
-
-OBJECTIVE:
-Calculate the density and specific weight of a solid.
-
-MATERIALS:
-Water
-Universal stand
-Aluminum parallelepiped (specific weight of Al = 2.7 kg/dm3)
-Dynamometer
-Silk thread
-Double bosshead
-100 ml graduated cylinder
-Support rod
-
+ 
+OBJECTIVE: Calculate the density and specific weight of a solid.
+ 
+MATERIALS: Water, Universal support, Aluminum parallelepiped (density of Al = 2.7 kg/dm³), Dynamometer, Silk thread, Double nut, 100 ml graduated cylinder, Support rod
+ 
 SUGGESTION:
-a) set up the corresponding equations remembering that E = p – p’ = v . specific weight and that to calculate the specific weight of the body you must remember that you are working with water whose specific weight = 1 kg/dm3.
-b) Present a report including the following aspects:
-• deduction of the equations to be used
-•
-Measurements taken
-•
-Final results
-•
-Error calculation
-•
-Graph
-•
-Conclusions
+a) sets up the corresponding equations, recalling that E = p – p’ = v . Pe and that to calculate the
+Specific weight of the body: you must remember that you are working with water whose specific weight is 1 kg/dm³.
+b) Submit a report including the following aspects:
+• Derivation of the equations to be used • Measurements taken • Final results • Error calculation • Graph • Conclusions
+
+**Topic:** [[Fluid Mechanics]]
+**Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Block (object)|Block]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 
@@ -16803,39 +14525,19 @@ Conclusiones
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PE13 Densità e peso specifico di ferro**
+**PE13 Densità e peso specifico del ferro**
 
-PE13. - È bellissimo. Blu. 
+PE13. Formosa. Azul.
  
-L'obiettivo: 
-Calcolare la densità e il peso specifici di un solido. 
+OBIETTIVO: Calcolare la densità e il peso specifico di un solido.
  
-I materiali: 
-Acqua
-Supporto universale 
-Per il peso di ferro (Pe del Fe: 7,85 kg/dm3 
-Dinamometro 
-Felli di seta 
-Nove doppi
-Prova graduata di 100 ml 
-- Scalza di supporto .
+MATERIALI: Acqua, Supporto universale, Parallelepipedo di ferro (peso specifico del Fe: 7,85 kg/dm³), Dinamometro, Filo di seta, Dado doppio, Provetta graduata da 100 ml, Asta di supporto
     
-SUSPORT: 
-a) presenta i relativi lamentazioni ricordando che l' E = p  p = v . Per calcolare
-il peso specifico del corpo, ricordate che state lavorando con acqua il cui Pe è 1 kg/dm3. 
-b) presenta un rapporto che comprende: 
-• 
-- il numero di lamentazioni da utilizzare
-• 
-Misure effettuate 
-• 
-Risultati finali 
-• 
-Calcolo degli errori 
-• 
-Grafico
-• 
-Conclusioni
+SUGGERIMENTO:
+a) propone le limitazioni corrispondenti, ricordando che E = p – p’ = v . Pe e che per calcolare
+Per il peso specifico del corpo, devi ricordare che stai lavorando con acqua il cui Pe è 1 kg/dm³.
+b) Presenta una relazione includendo i seguenti aspetti:
+• Deduzione dell'alimentazione da utilizzare • Misurazioni effettuate • Risultati finali • Calcolo degli errori • Grafico • Conclusioni
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -16845,37 +14547,25 @@ Conclusioni
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PE13 Density and specific weight of iron**
+**PE13 Density and Specific Weight of Iron**
 
-PE13. Formosa. Azul.
-
-OBJECTIVE:
-Calculate the density and specific weight of a solid.
-
-MATERIALS:
-Water
-Universal stand
-Iron parallelepiped (Sp of Fe: 7.85 kg/dm3
-Dynamometer
-Silk thread
-Double bosshead
-100 ml graduated cylinder
-Support rod
-
+PE13. Formosa. Blue.
+ 
+OBJECTIVE: Calculate the density and specific weight of a solid.
+ 
+MATERIALS: Water, Universal support, Iron parallelepiped (density of Fe: 7.85 kg/dm³), Dynamometer, Silk thread, Double nut, 100 ml graduated cylinder, Support rod
+    
 SUGGESTION:
-a)  set out the corresponding 'limentaci remembering that E = p – p’ = v . Sp   and that to calculate the specific weight of the body you must remember that you are working with water whose Sp = 1 kg/dm3.
+a) Puts forward the corresponding limitations, recalling that E = p – p’ = v . Pe and that to calculate
+Regarding the specific weight of the body, you must remember that you are working with water whose specific weight is 1 kg/dm³.
 b) Present a report including the following aspects:
-• deduction of the limentaci to be used
-•
-Measurements taken
-•
-Final results
-•
-Error calculation
-•
-Graph
-•
-Conclusions
+• Deduction of alimentation to be used • Measurements taken • Final results • Error calculation • Graph • Conclusions
+
+**Topic:** [[Fluid Mechanics]]
+**Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Block (object)|Block]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 
@@ -16938,49 +14628,23 @@ Conclusiones
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PE14 MCU: omega, v e radio del tamburo**
+**PE14 MCU: omega, v y raggio del tamburo**
 
-PE14. - È bellissimo. Blu. 
+PE14. Formosa. Azul.
  
-L'obiettivo: 
-Calcolare ω, v e radius del tamburo, in movimento circolare uniforme. 
+OBIETTIVO: Calcolare ω, v e il raggio del tamburo nel moto circolare uniforme.
  
-I materiali: 
-Conno di pollice
-Cronometro
-Disco di carta stampata 
-Disco di supporto 
-- Un'axe tamburo .
-Fonte di alimentazione 
-Il filo
-Gioco di pesi 
-- Convegno toraico .
-Metrometro metallico 
-Motore riduttore 
-Nove doppi
-Portafogli
-Torino da tavolo (2) 
-Scalone di supporto di 250 mm (2) 
+MATERIALI: Cono di pulegge, Cronometro, Disco di carta stampato, Disco di supporto, Albero del tamburo, Alimentatore, Filo, Set di pesi, O-ring, Metro metallico, Motore riduttore, Dado doppio, Supporto per pesi, Vite da tavolo (2), Asta di supporto da 250 mm (2)
  
-SUSPORT: 
-a) presenta le corrispondenti equazioni ricordando le caratteristiche del movimento circolare 
-Uniforme. 
-b) presenta un rapporto che comprende: 
-• 
-dedurre le equazioni da utilizzare 
+SUGGERIMENTO:
+a) pone le equazioni corrispondenti, ricordando le caratteristiche del moto circolare
+uniforme.
+b) Presenta una relazione includendo i seguenti aspetti:
+• deduzione delle equazioni da utilizzare
 
  
  
-• 
-Misure effettuate 
-• 
-Risultati finali e verifica 
-• 
-Calcolo degli errori 
-• 
-Grafico o schema del dispositivo utilizzato 
-• 
-Conclusioni
+• Misurazioni effettuate • Risultati finali e verifica • Calcolo degli errori • Grafico o schema del dispositivo utilizzato • Conclusioni
 
 **Topic:** [[Rotational Dynamics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -16990,47 +14654,29 @@ Conclusioni
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PE14 MCU: omega, v and drum radius**
+**PE14 MCU: omega, v y drum radius**
 
 PE14. Formosa. Blue.
-
-OBJECTIVE:
-Calculate ω, v and drum radius, in uniform circular motion.
-
-MATERIALS:
-Pulley cone
-Stopwatch
-Printed paper disc
-Support disc
-Drum shaft
-Power supply
-String
-Set of weights
-O-ring
-Metal tape measure
-Gear motor
-Double bosshead
-Weight hanger
-Table clamp (2)
-250 mm support rod (2)
-
+ 
+OBJECTIVE: Calculate ω, v, and the drum radius in uniform circular motion.
+ 
+MATERIALS: Pulley cone, stopwatch, printed paper disc, support disc, drum shaft, power supply, thread, weight set, O-ring, metal tape measure, geared motor, double nut, weight holder, table screw (2), 250 mm support rod (2)
+ 
 SUGGESTION:
-a) set up the corresponding equations recalling the characteristics of uniform circular motion.
-b) Submit a report including the following aspects:
-• deduction of the equations to be used
+a) sets up the corresponding equations, recalling the characteristics of circular motion
+Uniform.
+b) Present a report including the following aspects:
+• Derivation of the equations to be used
 
+ 
+ 
+• Measurements taken • Final results and verification • Error calculation • Graph or diagram of the device used • Conclusions
 
-
-•
-Measurements taken
-•
-Final results and verification
-•
-Error calculation
-•
-Graph or diagram of the device used
-•
-Conclusions
+**Topic:** [[Rotational Dynamics]]
+**Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Pulley (object)|Pulley]], [[Disk (object)|Disk]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 
@@ -17059,15 +14705,13 @@ materiales conocidos.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PE15 Identificare il materiale per densità**
+**PE15 Identificare il materiale in base alla densità**
 
-PE15. La Plata, Buenos Aires. Blu. 
+PE15. La Plata, Buenos Aires. Azul.
  
-Obiettivo: Determinare il tipo di materiale che compone il corpo irregolare presentato 
+Obiettivo: Determinare il tipo di materiale che compone il corpo irregolare presentato.
  
-Materiali da utilizzare: 
-Provette, bilanci, filo, calcolatore, corpo di materiale sconosciuto e tabella con densità di 
-materiali noti.
+Materiali da utilizzare: provini, bilance, filo, calcolatrice, corpo di materiale sconosciuto e tabella con le densità dei materiali noti.
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -17077,15 +14721,13 @@ materiali noti.
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following information shall be provided:
+**PE15 Identify material by density**
 
-PE15. The Silver, Buenos Aires. Blue, please. 
+PE15. La Plata, Buenos Aires. Azul.
  
-Objective: Determine the type of material that makes up the present irregular body 
+Objective: To determine the type of material that makes up the presented irregular body.
  
-Materials to be used: 
-Samples, scales, thread, calculator, body of unknown material and table with densities of 
-known materials.
+Materials to be used: test specimens, scales, thread, calculator, a body made of unknown material, and a table of the densities of known materials.
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -17095,7 +14737,7 @@ known materials.
 
 
 
-<span class="atom-split" id="q132" data-atom="q132" data-title="Argentina 2005 Locale — Quesito 132" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Onde e Oscillazioni,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/3,multidisciplina/mono,object/spring"></span>
+<span class="atom-split" id="q132" data-atom="q132" data-title="Argentina 2005 Locale — Quesito 132" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Onde e Oscillazioni,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/3,multidisciplina/mono,object/spring,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -17151,46 +14793,31 @@ y compárelos con los que encontró en el punto anterior.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PE16 Costante elastica di resorgenza (K)**
+**PE16 Costante elastica della molla (K)**
 
-PE16. Città di Buenos Aires. Verde. 
+PE16. Città di Buenos Aires. Verde.
  
-Obiettivo: Determinare la costante elastica di una molla (K). 
+Obiettivo: Determinare la costante elastica di una molla (K).
  
-Elementi: 
+Elementi:
  
-• 
-Resorte con il suo supporto
-• 
-Gioco di pesi 
-• 
-Regola 
-• 
-Cronometro
+• Molla con supporto • Set di pesi • Righello • Cronometro
  
-Procedura: 
+Procedura:
  
-1. Metodo statico: appendiamo la resorte del supporto e misuriamo la sua lunghezza a riposo. 
-Registriamo il valore della massa M e la lunghezza della molla. Cambiamo la massa M 
-e poi ci mettiamo a prendere nota delle masse e delle lunghezze. Determina il valore di K mediante 
-il regolamento di una retta con almeno cinque punti. 
+1. Metodo statico: appendiamo la molla al supporto e misuriamo la sua lunghezza a riposo.
+Registriamo il valore della massa M e la lunghezza della molla. Cambiamo la massa M più volte e andiamo annotando le masse e le lunghezze. Determini il valore di K mediante l'adattamento di una retta con almeno cinque punti.
  
-2. Metoda dinamica: Registra il valore della massa M. Tendiamo leggermente il sistema.
-Elastico, poi lo rilasciamo e otteniamo così un semplice movimento armonico. 
-Misurato il tempo che il sistema impiega per effettuare 10 oscillazioni. Cambiamo la massa M 
-E' stato ripetuto. L'espressione che relaziona il periodo di oscillazioni 
-con la costante elastica della molla è: 
+2. Metodo dinamico: Registriamo il valore della massa M. Tendiamo leggermente il sistema
+Elastico: poi lo lasciamo andare e in questo modo otteniamo un moto armonico semplice. Misuriamo il tempo che il sistema impiega a compiere 10 oscillazioni. Cambiamo la massa M più volte e si ripete il processo. L'espressione che lega il periodo delle oscillazioni alla costante elastica della molla è:
  
-T2 = 4π2 · M / K 
+T2 = 4π2 · M / K
  
-3. Se si tiene in considerazione la massa della molla (m), il tempo di oscillazione segue la seguente 
-espressione: T2 = 4π2 · (M + fm) / K dove f è una certa frazione. Determina il valore di 
-K e il valore di f mediante regolazione di una retta, utilizzando almeno cinque masse diverse. 
+3. Se si tiene conto della massa della molla (m), il tempo di oscillazione segue la seguente
+Espressione: T2 = 4π2 · (M + fm) / K, dove f è una certa frazione. Determina il valore di K e il valore di f mediante l'adattamento di una retta, utilizzando almeno cinque masse diverse.
  
-4. Per una massa che ritieni adeguata, determina il cambiamento di ampiezza di oscillazione in 
-funzione del tempo. Mostra graficamente il suo comportamento e proponga una formula
-analisi di regolazione. Trova per alcune delle diverse ampiezze misurate il valore di K 
-e li paragoni con quelli che hai trovato nel punto precedente.
+4. Per una massa che ritiene adeguata, determini la variazione dell'ampiezza dell'oscillazione in
+Funzione del tempo. Mostri il suo comportamento graficamente e proponga una formula analitica di adattamento. Per alcune delle diverse ampiezze misurate, determini il valore di K e lo confronti con quelli trovati nel punto precedente.
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Hooke's Law (metodo)|Hooke's Law]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -17231,6 +14858,8 @@ As a function of time. Illustrate its behavior graphically and propose an analyt
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
+
+
 
 <span class="atom-split" id="q133" data-atom="q133" data-title="Argentina 2005 Locale — Quesito 133" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Ottica,topic/geometric-optics,argomento/ottica,difficolta/2,multidisciplina/mono,object/lens,object/screen"></span>
 
@@ -17399,49 +15028,33 @@ el cálculo que corrobore tu respuesta.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PE17 Formazione di immagini con lenti**
+**PE17 Formazione di immagini con lente**
 
-PE17. Caseros, Buenos Aires. Blu. 
+PE17. Caseros, Buenos Aires. Azul.
  
-Tema: 
-Studio della formazione delle immagini davanti a una lente 
+Tema: Studio della formazione delle immagini di fronte a una lente
  
-Materiali forniti: 
-Lupa con supporto
-Lanterna
-supporto per torchetta 
-schermo
-metro
-regola millimetrica 
-ambiente semi-oscuro. 
+Materiali forniti: lente d'ingrandimento con supporto per lanterna, supporto per lanterna, schermo, metro, riga millimetrata, ambiente semi-oscurato.
  
-Schema: 
+Schema:
  
  
-Con i materiali forniti, è richiesto di svolgere i seguenti compiti:
+Con i materiali forniti, ti si chiede di svolgere i seguenti compiti:
  
-1) Monta il dispositivo come indicato nella figura. 
+1) Monta il dispositivo come indicato nella figura.
  
-2) Scegli un sistema di riferimento appropriato. 
+2) Scegli un sistema di riferimento adeguato.
  
-3) Misura la dimensione dell'oggetto Y 
+3) Misura le dimensioni dell'oggetto Y
  
-4) In un ambiente oscuro modifica e misura 10 volte i valori di X, X, e Y, facendo sì che si formino
-l'immagine chiara sullo schermo, rivolgete questi valori nella tabella. 
+4) In un ambiente oscurato, modifica e misura 10 volte i valori di X, X´ e Y´, facendo attenzione a far sì che si formi
+L'immagine nitida sullo schermo: trasferisci questi valori nella tabella.
  
-5) Eseguire i calcoli indicati nella stessa e completare le unità. 
+5) Esegui i calcoli indicati nello stesso e completa le unità.
  
-Tabella di valori: 
+Tabella dei valori:
  
-Nº 
-X  [  ] 
-X´[  ] 
-Y´[  ] 
-1/f = 1/X - 1/X´ [   ] 
-f [    ] 
-X´/X 
-Y´/Y 
-1 
+Nº X [ ] X´[ ] Y´[ ] 1/f = 1/X - 1/X´ [ ] f [ ] X´/X Y´/Y 1
  
  
  
@@ -17449,7 +15062,7 @@ Y´/Y
  
  
  
-2 
+2
  
  
  
@@ -17457,7 +15070,7 @@ Y´/Y
  
  
  
-3 
+3
  
  
  
@@ -17465,7 +15078,7 @@ Y´/Y
  
  
  
-4 
+4
  
  
  
@@ -17473,7 +15086,7 @@ Y´/Y
  
  
  
-5 
+5
  
  
  
@@ -17481,7 +15094,7 @@ Y´/Y
  
  
  
-6 
+6
  
  
  
@@ -17489,7 +15102,7 @@ Y´/Y
  
  
  
-7 
+7
  
  
  
@@ -17497,7 +15110,7 @@ Y´/Y
  
  
  
-8 
+8
  
  
  
@@ -17505,7 +15118,7 @@ Y´/Y
  
  
  
-9 
+9
  
  
  
@@ -17513,7 +15126,7 @@ Y´/Y
  
  
  
-10 
+10
  
  
  
@@ -17524,27 +15137,20 @@ Y´/Y
 
  
  
-Basandosi sui risultati ottenuti, fai il seguente: 
+A partire dai risultati ottenuti, fai quanto segue:
  
-6) Trova il valore più probabile della distanza focale del lente con il suo errore. 
+6) Trova il valore più probabile della distanza focale della lente, insieme al suo errore.
  
-7) Dici che tipo di lente è. - Giustifica. 
+7) Di che tipo di lente si tratta? Giustifica.
  
-8) Traccia il percorso dei raggi che determinano l'immagine sullo schermo e, se puoi, deduci 
-geometricamente l'equazione: 
-Y
-Y´
-X
-X´
-A
-=
-=
+8) Traccia la traiettoria dei raggi che determinano l'immagine sullo schermo e, se puoi, deduci
+Geometricamente l'equazione: Y Y´ X X´ A = =
  
  
-9) Di' che succede con l'immagine quando l'oggetto è messo al fuoco. Fai il percorso dei raggi e...
-il calcolo che corrobora la tua risposta. 
+9) Cosa succede all'immagine quando l'oggetto viene collocato nel fuoco? Traccia il percorso dei raggi e
+il calcolo che confermi la tua risposta.
  
-10) Dica che tipo di immagine si forma.
+10) Di che tipo di immagine si forma.
 
 
 <!--fig:start-->
@@ -17694,7 +15300,9 @@ The calculation that corroborates your answer.
 **Objects:** [[Lens (object)|Lens]], [[Screen (object)|Screen]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
-<span class="atom-split" id="q134" data-atom="q134" data-title="Argentina 2005 Locale — Quesito 134" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/conservation-of-momentum,argomento/meccanica,difficolta/3,multidisciplina/mono,object/ball"></span>
+
+
+<span class="atom-split" id="q134" data-atom="q134" data-title="Argentina 2005 Locale — Quesito 134" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/conservation-of-momentum,argomento/meccanica,difficolta/3,multidisciplina/mono,object/ball,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -17766,58 +15374,28 @@ d) Realice gráfico (con sus errores) de “ε” – √hd en función de √ha
 
 **PE18 Coefficiente di restituzione (progettazione sperimentale)**
 
-PE18. San Miguel, Tucumán. Verde. 
+PE18. San Miguel, Tucumán. Verde.
  
-Progettare un metodo per conoscere il Coefficiente di restituzione (ε) in un colpo tra una palla e il 
-La relazione tra energia cinetica prima e dopo lo scontro deve essere misurata.
-(“k”); 
+Progettare un metodo per determinare il coefficiente di restituzione ("ε") in una collisione tra una palla e il pavimento; si deve inoltre misurare il rapporto tra l'energia cinetica prima dell'urto e quella dopo l'urto ("k");
  
-1
-2
-1
-2
-v
-v
-u
-u
-−
-−
-=
-ε
+1 2 1 2 v v u u − − = ε
  
  
  
-Ca
-Cd
-E
-E
-k =
+Ca Cd E E k =
  
  
  
-(a) I materiali e gli strumenti disponibili sul tavolo del
-laboratorio. 
+a) Si devono utilizzare i materiali e gli strumenti disponibili che si trovano sul tavolo del
+laboratorio.
  
-b) Deve essere redatto un test guide contenente almeno: 
-• 
-Fondamenti teorici. 
-• 
-Lista dei materiali. 
-• 
-Schemi. 
-• 
-Quadro dei valori delle rispettive misurazioni. 
-• 
-Calcoli e quote di errore. 
-• 
-- Osservazioni. 
-• 
-Conclusioni. 
+b) Si deve redigere una guida all'esperimentazione che contenga almeno:
+• Fondamenti teorici. • Elenco dei materiali. • Schemi. • Tabella dei valori delle rispettive misurazioni. • Calcoli e margini di errore. • Osservazioni. • Conclusioni.
  
-c) Grafica (con i suoi errori) di hd (art. Dopo il colpo) in funzione di ha (alt. 
-prima dello scontro). 
+c) Tracciare un grafico (con i suoi errori) di “hd” (alt. Dopo l'urto) in funzione di “ha” (alt.
+prima dell'urto).
  
-d) Grafica (con i suoi errori) di ε  √hd in funzione di √ha
+d) Tracciare un grafico (con i propri errori) di “ε” – √hd in funzione di √ha
 
 **Topic:** [[Conservation of Momentum]], [[Conservation of Energy]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -17857,6 +15435,8 @@ d) Produce a plot (with its errors) of “ε” – √hd versus √ha
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
+
+
 
 <span class="atom-split" id="q135" data-atom="q135" data-title="Argentina 2005 Locale — Quesito 135" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,topic/thermodynamics,argomento/termodinamica,difficolta/3,multidisciplina/mono,object/calorimeter"></span>
 
@@ -17937,65 +15517,28 @@ Confecciona un Informe de este trabajo, en el que detalles cada uno de los pasos
 
 **PE19 Calore specifico della glicerina**
 
-PE19. Rosario, Santa Fe. Verde. 
+PE19. Rosario, Santa Fe. Verde.
  
-Titolo: Calore specifico di un liquido. 
+Titolo: Calore specifico di un liquido.
  
-Obiettivo: Determinare la temperatura specifica della glycerina. 
+Obiettivo: determinare il calore specifico della glicerina.
  
 
  
  
-Introduzione: La Glicerina è un alcool poliidrossilico; si inserisce in una grande quantità di
-prodotti come umidicante; è usato nell'industria alimentare, cosmetica, farmaceutica, 
-anche come lubrificante, plastificante, agente di spessamento; come componente di alcune resine e altro. 
-Tra le sue caratteristiche fisiche sono importanti la temperatura di fusione: 18 oC e la temperatura di
-Bollente: 290 oC. 
-La sua formula chimica: HOCH2-CHOH-CH2-OH 
+Introduzione: La glicerina è un alcol poliidrossilico; viene incorporata in una grande quantità di prodotti come umettante; viene utilizzata nell'industria alimentare, cosmetica e farmaceutica, anche come lubrificante, plastificante e agente addensante; come componente di alcune resine e altro ancora. Tra le sue caratteristiche fisiche, sono rilevanti la temperatura di fusione: 18 º°C e la temperatura di ebollizione: 290 º°C. La sua formula chimica: HOCH2-CHOH-CH2-OH
  
-Materiali disponibili: 
-• 
-Calorimetro di telgopor con interno di vetro 
-• 
-Termodermico
-• 
-Sbalzo
-• 
-- Cristalizatore.
-• 
-Prova
-• 
-Acqua
-• 
-Glicerina
-• 
-Papero millimetrico 
-• 
-Papero assorbente 
+Materiali disponibili: • Calorimetro in polistirolo espanso con interno in vetro • Termometro • Bilancia • Cristallizzatore • Provetta • Acqua • Glicerina • Carta millimetrata • Carta assorbente
  
-Proposta di lavoro: 
-Pianifica le misurazioni che deve eseguire per poter calcolare la calore specifica della glicerina, a
-a partire dalle equazioni del bilancio dell'energia. 
+Proposta di lavoro: Pianifica le misurazioni che devi effettuare per poter calcolare il calore specifico della glicerina, a partire dalle equazioni del bilancio energetico.
  
-Precauzioni: 
-• 
-La temperatura di ebollizione della glicerina è molto elevata rispetto alla gamma di
-La temperatura della glicerina durante l'esperimento deve essere 
-controllata per evitare che si rompano. 
-• 
-La glicerina è solubile in acqua, quindi non si deve mescolare, poiché viene rilasciata una
-la quantità di calore nella soluzione che non può essere valutata in questo esperimento. 
+Precauzioni: • Il punto di ebollizione della glicerina è molto elevato rispetto all'intervallo di misura dei termometri; pertanto, durante l'esperimento, la temperatura della glicerina dovrà essere controllata per evitare che i termometri si rompano. • La glicerina è solubile in acqua; pertanto si raccomanda di non mescolarle, poiché durante la dissoluzione si libera una quantità di calore che non può essere valutata in questo esperimento.
  
-Clarificazione: 
-A causa della portata delle bilanciature del laboratorio, se hai bisogno di determinare la massa di un liquido,
-dovrai usare il cristallizzatore e metterlo vuoto. Per questo si pone sulla bilancia e si preme il
-il pulsante di accensione; il display rimarrà di nuovo a 0,0 g , con il cristallizzatore sopra il
-- La ciambella. 
+Chiarimento: a causa della portata delle bilance da laboratorio, se hai bisogno di determinare la massa di un liquido, dovrai utilizzare il cristallizzatore e tararlo a vuoto. A tal fine, lo si pone sulla bilancia e si preme il pulsante di accensione; quindi il display tornerà a indicare 0,0 g, con il cristallizzatore posato sul piatto della bilancia.
  
-Data: Calore specifico dell'acqua: 1 cal/g oC o 4,186 kJ/kg K 
-Densità dell'acqua: 1000 kg/m3 
+Dati: Calore specifico dell'acqua: 1 cal/g °C o 4,186 kJ/kg K Densità dell'acqua: 1000 kg/m3
  
-Confezionare un rapporto di questo lavoro, in cui si descrivono le fasi successive.
+Redigi un rapporto su questo lavoro, in cui descrivi in dettaglio ciascuno dei passaggi seguiti.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -18005,57 +15548,36 @@ Confezionare un rapporto di questo lavoro, in cui si descrivono le fasi successi
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PE19 Specific heat of glycerin**
+**PE19 Specific Heat of Glycerin**
 
 PE19. Rosario, Santa Fe. Green.
-
-Title: Specific heat of a liquid.
-
-Objective: To determine the specific heat of glycerin.
-
-
-
-
-Introduction: Glycerin is a polyhydroxy alcohol; it is incorporated into a large number of products as a humectant; it is used in the food, cosmetics, and pharmaceutical industries, also as a lubricant, plasticizer, thickening agent; as a component of some resins and more.
-Among its physical characteristics, the following are relevant: melting temperature: 18 ºC and boiling temperature: 290 ºC.
-Its chemical formula: HOCH2-CHOH-CH2-OH
-
-Available materials:
-•
-Styrofoam calorimeter with glass interior
-•
-Thermometer
-•
-Balance
-•
-Crystallizing dish
-•
-Graduated cylinder
-•
-Water
-•
-Glycerin
-•
-Graph paper
-•
-Absorbent paper
-
-Work proposal:
-Plan the measurements that must be carried out in order to calculate the specific heat of glycerin, based on the energy balance equations.
-
-Precautions:
-•
-The boiling temperature of glycerin is very high compared with the range of the thermometers, so the temperature of the glycerin during the experiment must be controlled to prevent them from breaking.
-•
-Glycerin is soluble in water; therefore, it is indicated not to mix them, since an amount of heat is released in the dissolution that cannot be evaluated in this experiment.
  
-Clarification:
-Due to the range of the laboratory balances; if you need to determine the mass of any liquid, you must use the crystallizing dish and tare it empty. To do this, it is placed on the balance and the power button is pressed; then the display will again read 0.0 g, with the crystallizing dish on the pan.
+Title: Specific Heat of a Liquid.
+ 
+Objective: To determine the specific heat of glycerin.
+ 
 
-Data: Specific heat of water: 1 cal/g ºC or 4.186 kJ/kg K
-            Density of water: 1000 kg/m3
+ 
+ 
+Introduction: Glycerin is a polyhydric alcohol; it is incorporated into a large number of products as a humectant; it is used in the food, cosmetics, and pharmaceutical industries, and also as a lubricant, plasticizer, and thickening agent; as a component of some resins and more. Among its physical properties, the melting point: 18 º°C and the boiling point: 290 º°C are noteworthy. Its chemical formula: HOCH2-CHOH-CH2-OH
+ 
+Available materials: • Styrofoam calorimeter with a glass interior • Thermometer • Balance • Crystallizer • Graduated cylinder • Water • Glycerin • Graph paper • Absorbent paper
+ 
+Work proposal: Plan the measurements you need to carry out in order to calculate the specific heat of glycerin using the energy balance equations.
+ 
+Precautions: • The boiling point of glycerin is much higher than the range of thermometers; therefore, during the experiment, the temperature of the glycerin must be controlled to prevent the thermometers from breaking. • Glycerin is soluble in water; therefore, it is advised not to mix them, since a quantity of heat is released during dissolution that cannot be assessed in this experiment.
+ 
+Clarification: Due to the measuring range of the laboratory balances, if you need to determine the mass of any liquid, you must use the crystallizer and tare it when empty. To do this, place it on the balance and press the power button; the display will then return to 0.0 g with the crystallizer on the pan.
+ 
+Data: Specific heat of water: 1 cal/g·°C or 4.186 kJ/kg·K; Density of water: 1000 kg/m³
+ 
+Prepare a report on this work, in which you detail each of the steps taken.
 
-Prepare a Report on this work, in which you detail each of the steps followed.
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Calorimeter (object)|Calorimeter]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 
@@ -18154,30 +15676,21 @@ utilizada.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PE21 Indice di refrazione dell'acrilico**
+**PE21 Indice di rifrazione dell'acrilico**
 
-PE21. Salta. Salta. Blu. 
+PE21. Salta. Azul.
  
-Hai la seguente documentazione:
+Ud dispone del seguente materiale
  
-- Un acrilico.
--Sfiltri con teste colorate.
+-Un acrilico -Spilli con testine colorate
 
  
  
-- Regola, compassione,
-- Papero di millimetro. 
-- Una targa di tergopol.
+-Regolo, compasso, -Carta millimetrata. -Una lastra di tergopol
  
-Vi viene chiesto di:
+Ti chiede di:
  
-Con questi elementi, si ottiene l'indice di refraczione dell'acrilico, dalle misurazioni 
-- Le leggi che lei ha conosce, abbracciando la misura dell'indice di refraczione con l'errore 
-corrispondente. 
-È possibile farlo con più metodi se si - che si ritiene opportuno, discute le possibili cause di
-errori e le buonezze di uno o di altri metodi utilizzati. 
-Presenta un rapporto con tutti i trattamenti di errori corrispondenti analizzando la metodologia 
-utilizzato.
+Con questi elementi, determini l'indice di rifrazione dell'acrilico a partire dalle misurazioni orientate dalle leggi che Lei conosce, delimitando la misura dell'indice di rifrazione con l'errore corrispondente. Può procedere con più di un metodo se lo ritiene opportuno, discuta le possibili cause degli errori e i vantaggi di ciascuno dei metodi utilizzati. Presenti una relazione con tutti i trattamenti degli errori pertinenti, analizzando la metodologia utilizzata.
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -18187,30 +15700,21 @@ utilizzato.
 
 <div class="qlang-split" data-lang="en"></div>
 
-The manufacturer shall ensure that the following conditions are met:
+**PE21 Refractive Index of Acrylic**
 
-PE21. Jump in. Blue, please. 
+PE21. Jump. Blue.
  
-You have the following material:
+Ud has the following material.
  
-- An acrylic.
--Snipers with colored heads.
+-An acrylic painting -Pins with colored heads
 
  
  
-- Rule, compass,
-- It's a millimeter of paper. 
-- A plate of tergopol
+-Ruler, compass, -Graph paper. -A Tergopol plate
  
-You are asked to: 
+You are asked to:
  
-Using these elements, obtain the refractive index of acrylic from the measurements 
-Guided by the laws that you have. The measurement of the refractive index is known by the error.
-the corresponding. 
-You can do this with more than one method if you He considers it appropriate, discusses the possible causes of
-The problem is that the problem is that the problem is not solved. 
-Present a report with all relevant error treatments analysing the methodology 
-used.
+Using these elements, determine the refractive index of acrylic from measurements guided by the laws you know, bounding the measured refractive index with the corresponding error. If you deem it appropriate, you may use more than one method; discuss the possible sources of error and the merits of each method used. Present a report including all relevant error treatments and analyzing the methodology used.
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -18280,46 +15784,32 @@ error en la medida del Bterrestre.
 
 **PE22 Componente orizzontale del campo magnetico terrestre**
 
-PE22. Città di Buenos Aires. Verde. 
+PE22. Città di Buenos Aires. Verde.
  
-Determinazione dell'intensità della componente orizzontale del campo magnetico terrestre. 
+Determinazione dell'intensità della componente orizzontale del campo magnetico terrestre.
  
-I dipoli magnetici si comportano nei confronti dei campi magnetici come fa un ago magneto:
-tendono a girare e allinearsi al campo. La compassa millenaria sfrutta questa proprietà: il suo ago.
-Magnetico è un dipolo magnetico che può girare liberamente su un supporto e si orienta fino a rimanere
-allineato al campo magnetico terrestre. Se questo campo viene superposto da un altro campo magnetico, la
-Il punto di riferimento della compassa si allineerà al campo magnetico risultante. Questo è il fatto che si è
-sfrutta l'esperienza. 
+I dipoli magnetici, di fronte ai campi magnetici, si comportano come fa un ago magnetizzato: tendono a ruotare e ad allinearsi con il campo. La bussola millenaria sfrutta questa proprietà: il suo ago magnetizzato è un dipolo magnetico che può ruotare liberamente su un supporto e si orienta fino a restare allineato con il campo magnetico terrestre. Se a questo campo si sovrappone un altro campo magnetico, allora l'ago della bussola si allineerà con il campo magnetico risultante. È proprio questo fenomeno che viene sfruttato nell'esperimento.
  
-Il dispositivo di misurazione è costituito da una bobina circolare che, quando circola corrente elettrica per 
-che genera un campo magnetico. L'intensità di tale campo al centro della bobina è data da
-l'espressione: 
+Il dispositivo di misura è costituito da una bobina circolare che, quando vi circola una corrente elettrica, genera un campo magnetico. L'intensità di tale campo al centro della bobina è data dall'espressione:
  
-Bbobina = μ0 . I . N/ 2 . R 
+Bbobina = µ0 . I . N/ 2 . R
  
-I è l'intensità del corrente elettrica nel coil 
-N è il numero di giri della bobina 
-R è il raggio della bobina
-μ0 è una costante chiamata permtività magnetica del vuoto e il suo valore è 
+I è l'intensità della corrente elettrica nella bobina; N è il numero di spire della bobina; R è il raggio della bobina; µ0 è una costante chiamata permeabilità magnetica del vuoto, e il suo valore è
  
-µ0 = 4 . π . 10-7 T.m/A 
+µ0 = 4 . π . 10-7 T.m/A
  
-Procedura 
-a) posizionare la compassa in modo che la ago sia orientata in parallelo con il piano della bobina. 
-b) Circolare il flusso nella bobina, misurare la sua intensità. 
-c) l'ago della compassa si è allontanato per effetto del campo generato dalla bobina. Misurare il 
-angolo α, che forma la nuova orientamento della compassa con la direzione corrispondente a I = 0 (è il 
-angolo tra la componente orizzontale del vettore del campo magnetico terrestre, Bterrestre, e il vettore 
-campo magnetico della bobina nella posizione dell'ago, Bbobina) 
-d) Calcolare l'intensità della componente orizzontale del campo terrestre a partire dal rapporto 
-tg α = Bbobina/ Bterrestre 
+Procedura
+a) Posizionare la bussola in modo che l'ago risulti orientato parallelamente al piano della bobina.
+b) Far circolare corrente nella bobina e misurarne l'intensità.
+c) L'ago della bussola sarà stato deviato per effetto del campo generato dalla bobina. Misurare il
+angolo α, che la nuova orientazione della bussola forma con la direzione corrispondente a I = 0 (è l'angolo tra la componente orizzontale del vettore del campo magnetico terrestre, Bterrestre, e il vettore del campo magnetico della bobina nella posizione dell'ago, Bbobina)
+d) Calcolare l'intensità della componente orizzontale del campo terrestre a partire dalla relazione
+tg α = Bbobina/ Bterrestre
  
-Valutare l'errore nella determinazione di Bterrestre da tutti gli errori di misurazione coinvolti. 
+Stimare l'errore nella determinazione di Bterrestre a partire da tutti gli errori di misura coinvolti.
  
-e) Ripetere la procedura con un altro valore di corrente in bobina e, di conseguenza, con un valore di corrente diverso 
-intensità di Bbobina. Determinare il valore di Bterrestre e il suo nuovo margine di errore. Compararlo con quello di 
-La misura precedente e l'analisi del contributo di ciascuna variabile sperimentale al margine di 
-errore di misurazione della Terra.
+e) Ripetere la procedura con un altro valore di corrente nella bobina e, di conseguenza, una diversa
+Intensità della bobina. Determinare il valore di Bterrestre e il suo nuovo margine di errore. Confrontarlo con quello della misura precedente e analizzare il contributo di ciascuna delle variabili sperimentali al margine di errore nella misura di Bterrestre.
 
 **Topic:** [[Magnetism]]
 **Metodi:** [[Biot-Savart Law (metodo)|Biot-Savart Law]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -18329,39 +15819,44 @@ errore di misurazione della Terra.
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PE22 Horizontal component of the Earth's magnetic field**
+**PE22 Horizontal Component of the Earth's Magnetic Field**
 
 PE22. City of Buenos Aires. Green.
-
+ 
 Determination of the intensity of the horizontal component of the Earth's magnetic field.
-
-Magnetic dipoles behave in magnetic fields as a magnetized needle does:
-they tend to rotate and align with the field. The ancient compass takes advantage of this property: its magnetized needle is a magnetic dipole that can rotate freely on a support and orients itself until it is aligned with the Earth's magnetic field. If another magnetic field is superimposed on this field, the compass needle will then align with the resulting magnetic field. This fact is what is used in the experiment.
-
-The measuring device consists of a circular coil that, when electric current flows through it, generates a magnetic field. The intensity of said field at the center of the coil is given by the expression:
-
-Bbobina = µ0 . I . N/ 2 . R
-
-I is the intensity of the electric current in the coil
-N is the number of turns of the coil
-R is the radius of the coil
-µ0 is a constant called the magnetic permeability of vacuum and its value is
-
-µ0 = 4 . π . 10-7 T.m/A 
+ 
+Magnetic dipoles behave in magnetic fields in the same way as a magnetized needle: they tend to rotate and align with the field. The age-old compass exploits this property: its magnetized needle is a magnetic dipole that can rotate freely on a pivot and orients itself until it is aligned with the Earth's magnetic field. If another magnetic field is superimposed on this field, the compass needle will then align with the resulting magnetic field. It is this fact that is exploited in the experiment.
+ 
+The measuring device consists of a circular coil that generates a magnetic field when an electric current flows through it. The strength of this field at the center of the coil is given by the expression:
+ 
+Bbobina = µ0 · I · N/2 · R
+ 
+I is the electric current intensity in the coil; N is the number of turns of the coil; R is the radius of the coil; µ0 is a constant called the magnetic permability of free space, and its value is
+ 
+µ0 = 4 . π . 10-7 T.m/A
  
 Procedure
 a) Position the compass so that the needle is oriented parallel to the plane of the coil.
-b) Pass current through the coil, measure its intensity.
-c) The compass needle will have deflected due to the effect of the field generated by the coil. Measure the angle α, which the new orientation of the compass forms with the direction corresponding to I = 0 (it is the angle between the horizontal component of the Earth's magnetic field vector, Bterrestre, and the magnetic field vector of the coil at the position of the needle, Bbobina)
-d) Calculate the intensity of the horizontal component of the Earth's field from the relation tg α = Bbobina/ Bterrestre
+b) Pass current through the coil and measure its intensity.
+c) The compass needle will have been deflected by the field generated by the coil. Measure the
+Angle α, which the new compass orientation forms with the direction corresponding to I = 0 (it is the angle between the horizontal component of the Earth's magnetic field vector, Bterrestre, and the coil magnetic field vector at the needle position, Bbobina)
+d) Calculate the intensity of the horizontal component of the Earth's magnetic field from the relation
+tan α = Bcoil / Bterrestrial
+ 
+Estimate the error in determining Bterrestre from all the measurement errors involved.
+ 
+e) Repeat the procedure with another current value in the coil and, consequently, a different
+Coil intensity. Determine the value of Earth B and its new error margin. Compare it with that of the previous measurement and analyze the contribution of each experimental variable to the error margin in the measurement of Earth B.
 
-Estimate the error in the determination of Bterrestre from all the measurement errors involved.
+**Topic:** [[Magnetism]]
+**Metodi:** [[Biot-Savart Law (metodo)|Biot-Savart Law]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Coil (object)|Coil]], [[Magnetic Dipole (object)|Magnetic Dipole]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
-e) Repeat the procedure with another value of current in the coil and, consequently, a different intensity of Bbobina. Determine the value of Bterrestre and its new margin of error. Compare it with that of the previous measurement and analyze the contribution of each of the experimental variables to the margin of error in the measurement of Bterrestre.
 
 
-
-<span class="atom-split" id="q139" data-atom="q139" data-title="Argentina 2005 Locale — Quesito 139" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/elasticity-and-materials,argomento/meccanica,difficolta/5,multidisciplina/multi,object/beam,object/magnet"></span>
+<span class="atom-split" id="q139" data-atom="q139" data-title="Argentina 2005 Locale — Quesito 139" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/elasticity-and-materials,argomento/meccanica,difficolta/5,multidisciplina/multi,object/beam,object/magnet,topic/elasticity-e-materials,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -18554,174 +16049,102 @@ tope.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PE23 Modulo Young e risonanza di fiocco di gerda**
+**PE23 Modulo di Young e risonanza della lama della sega**
 
-PE23. Città di Buenos Aires. Blu. 
-Modulo Young e Resonanza 
+PE23. Città di Buenos Aires. Azul. Modulo di Young e Risonanza
  
-I. Obiettivo 
-L'obiettivo di questa esperienza è quello di studiare l'elasticità (modulo di Young) dell'acciaio e i modi di
-risonanza di una foglia di gerda. 
+I.- Obiettivo L'obiettivo di questa esperienza è studiare l'elasticità (modulo di Young) dell'acciaio e i modi di risonanza di una lama di sega.
  
-II. Introduzione 
-Quando una forza viene applicata a un corpo la forma del corpo viene modificata. L'elasticità è la
-Proporzione dei corpi di tornare alla loro forma originale una volta che la forza applicata è stata spostata. 
-La deformazione di una barra ∆L può essere calcolata come (vedi figura 1): 
+II.- Introduzione Quando una forza viene applicata a un corpo, la forma di quest'ultimo si modifica. L'elasticità è la proprietà dei corpi di tornare alla loro forma originale una volta rimossa la forza applicata. La deformazione di una barra ∆L può essere calcolata come (vedi figura 1):
  
-AE
-LF
-L =
-∆
+AE LF L = ∆
  
  
  
  
  
-(1) 
+(1)
  
-Dove?
-L: Lunghezza della barra 
-E: Modulo di Young 
-F: Forza applicata 
-A: Superficie della barra 
-Il modulo di Young sarà una costante che caratterizzerà l'elasticità dei diversi materiali. 
+Dove L: lunghezza della barra; E: modulo di Young; F: forza applicata; A: area della barra. Il modulo di Young sarà una costante che caratterizzerà l'elasticità dei diversi materiali.
  
  
-Figura 1: Deformazione di un cilindro 
+Figura 1: Deformazione di un cilindro
  
-Uno dei modi per determinare il modulo di Young di una barra è fissarla in un'estremità e
-misurando la deflessione verticale dell'altro in funzione del peso che colpisce l'altro (vedere figura 2) 
+Uno dei modi per determinare il modulo di Young di una barra consiste nel fissarla a un'estremità e nel misurare la flessione verticale dell'altra estremità in funzione del peso appeso a quest'ultima (vedi figura 2).
  
  
-Figura 2: Deflezione della barra 
+Figura 2: Deflessione della barra
  
-Per le piccole deflessioni si può usare la seguente equazione:
+Per piccole deflessioni si può utilizzare la seguente equazione:
  
-3
-3
-4
-Eea
-PL
-y =
+3 3 4 Eea PL y =
  
  
  
  
  
-(2) 
+(2)
  
-Dove?
-e: Deflezione dell'estremità libera 
-P: Peso appeso all'estremità libera 
-E: Modulo di Young 
-a: Larghezza della barra (vedere figura 3) 
-L: Lunghezza della barra (vedere figura 3) 
-e: Spessore della barra (vedere figura 3) 
+Dove y: flessione dell'estremità libera; P: peso sospeso all'estremità libera; E: modulo di Young; a: larghezza della barra (vedi figura 3); L: lunghezza della barra (vedi figura 3); e: spessore della barra (vedi figura 3)
 
  
  
  
  
-Figura 3: Dimensioni della barra 
+Figura 3: Dimensioni della barra
  
-Un altro fenomeno da studiare sarà la risonanza.
-Si produce quando un corpo in grado di vibrare è sottoposto all'azione di una forza periodica, la cui
-La frequenza di vibrazione corrisponde alle frequenze di vibrazione caratteristiche (o frequenze di 
-La risonanza di tale corpo. 
-Una volta che si è trovata la prima frequenza di risonanza si possono cercare le seguenti:
-che chiameremo armonici. Ogni armonica avrà associato un modo di vibrazione caratteristico con
-i suoi nodi (ampiezza di vibrazione zero) e gli anti-nodi (ampiezza di vibrazione massima) (vedere figura 4 
-(come esempio). 
+Un altro dei fenomeni che studierai sarà la risonanza. La risonanza è un fenomeno che si verifica quando un corpo capace di vibrare è sottoposto all'azione di una forza periodica, la cui frequenza di vibrazione coincide con le frequenze di vibrazione caratteristiche (o frequenze di risonanza) di detto corpo. Una volta trovata la prima frequenza di risonanza, si possono cercare quelle successive, che chiameremo armoniche; a ciascuna armonica sarà associato un modo di vibrazione caratteristico con i suoi nodi (ampiezza di vibrazione nulla) e antinodi (ampiezza di vibrazione massima) (vedi la figura 4 come esempio).
  
-Figura 4: Esempio di modalità di risonanza 
+Figura 4: Esempio di modi di risonanza
  
-Le frequenze di risonanza dipenderanno dalle caratteristiche del corpo. Per il caso della foglia di
-Serra saranno: 
+Le frequenze di risonanza dipenderanno dalle caratteristiche del corpo. Nel caso della lama della sega, saranno:
  
-3
-3
-12mL
-Eae
-C
-f
-m
-=
+3 3 12mL Eae C f m =
  
  
  
  
  
-(3) 
+(3)
  
-Dove?
-F: Frequenza di risonanza 
-Cm: Costante, dipende dal modo di risonanza 
-m: Massa della foglia di gerda 
-E, a, L e e: sono già stati definiti
+Dove f: frequenza di risonanza; Cm: costante, dipende dal modo di risonanza; m: massa della lama della sega; E, a, L ed e: sono già state definite
  
-III. Lista dei materiali 
-• Fiore di gerda, m = 19,0 ± 0,5 g 
-• Un magnete permanente 
-• Un elettroiman
-• Generatore di segnali con il cavo di connessione 
-• Pese 4,5 ± 0,5 g
-• fogli di carta bianca e di millimetri 
-• Morsa 
-• Calibro 
-• Piede universale 
-• Regolamento 
+III.- Elenco dei materiali • Lama di sega, m = 19,0 ± 0,5 g • Un magnete permanente • Un elettromagnete • Generatore di segnali con il suo cavo di collegamento • Pesi da 4,5 ± 0,5 g • Fogli di carta bianca e millimetrati • Morsa • Calibro • Piede universale • Righello
 
  
  
-IV. Procedura sperimentale 
-1. Misura le dimensioni della foglia di gerda
-2. Ho fissato la sega sulla tavola usando la morsa 
-3. Misura la deflessione della fiamma di gerda in funzione della massa posta all'estremità libera 
-4. Armi il schema di figura 5 
-5. Per una data lunghezza si misura l'ampiezza di oscillazione della fiamma di siera in funzione della frequenza 
-di un generatore di segnali (vedere allegato) 
-6. Misura la frequenza di risonanza in funzione della lunghezza della foglia di siera 
+IV.- Procedimento sperimentale 1. Misuri le dimensioni della lama della sega 2. Fissi la lama della sega al tavolo utilizzando la morsa 3. Misuri la flessione della lama della sega in funzione della massa posta sull'estremità libera 4. Monti lo schema della figura 5 5. Per una data lunghezza, misuri l'ampiezza di oscillazione della lama della sega in funzione della frequenza del generatore di segnali (vedere l'allegato) 6. Misuri la frequenza di risonanza in funzione della lunghezza della lama della sega
  
  
-Figura 5: Oscillazioni forzate nella barra 
+Figura 5: Oscillazioni forzate nella barra
  
-V. È necessario: 
-Nota: descrivere in dettaglio i criteri utilizzati per determinare gli errori. 
+V.- Se richiesto: Nota: Descrivere in dettaglio i criteri utilizzati nella determinazione degli errori.
  
-a) Misurare le dimensioni della fiamma di gergelia consegnata 
+a) Misurare le dimensioni della lama di sega consegnata
  
-b) Grafica della deflessione della barra e in funzione del peso P 
+b) Tracciare un grafico della flessione della barra in funzione del peso P
  
-c) Sulla base del grafico precedente, determinare il modulo di Young E 
+c) A partire dalla grafica precedente, determinare il modulo di Young E
  
-d) Per una singola lunghezza, fare un grafico di ampiezza di oscillazione in funzione della
-Frequenza 
+d) Per una sola lunghezza, tracciare un grafico dell'ampiezza dell'oscillazione in funzione della
+frequenza
  
-e) Trovare la frequenza (e) di risonanza 
+e) Trovare la o le frequenze di risonanza
  
-f) Sviluppa un schema della forma della vibrazione per ogni risonanza, posizionando i nodi in 
-ogni caso 
+f) Realizzare uno schema della forma della vibrazione per ciascuna risonanza, collocando i nodi in ogni caso.
  
-g) Grafica della prima frequenza di risonanza in funzione di L. Linealizzando la
-- Come si fa? - E' un'idea che ti conviene. 
+g) Tracciare un grafico della prima frequenza di risonanza in funzione di L. Linearizzare nel modo che ritiene opportuno.
  
-h) Sulla base del grafico precedente, determinare la costante C1 per la prima risonanza 
+h) A partire dalla grafica precedente, determinare C1 costante per la prima risonanza
  
-Allegato
-I. Come usare il generatore di funzioni
+Allegato I.- Come utilizzare il generatore di funzioni
  
  
-Figura 1: Generatore di funzioni 
-Un Function Generator è un dispositivo elettronico che produce onde senoidali. 
-Raccomandazioni per l'uso: 
-• Verificare che siano premuti solo i pulsanti indicati in nero in schema 1. 
+Figura 1: Generatore di funzioni Un generatore di funzioni è un apparecchio elettronico che produce onde sinusoidali. Raccomandazioni per l'utilizzo: • Verificare che siano premuti solo i pulsanti indicati in nero nello schema 1.
 
  
  
-• Verificare che la perla indicata in nero in schema 1 sia girata orario a
-- E' tutto finito. 
-• Collegare il cavo tra il connettore e l'elettroiman. 
-• Utilizzare il perilo sotto il display per variare la frequenza di uscita.
+• Verificare che la manopola indicata in nero nello schema 1 sia girata in senso orario fino in fondo. • Collegare il cavo tra il connettore e l'elettromagnete. • Utilizzare la manopola sotto il display per variare la frequenza di uscita.
 
 
 <!--fig:start-->
@@ -18742,150 +16165,101 @@ Raccomandazioni per l'uso:
 
 **PE23 Young's Modulus and Saw Blade Resonance**
 
-PE23. City of Buenos Aires. Blue.
-Young's Modulus and Resonance
-
-I.- Objective
-The objective of this experiment is to study the elasticity (Young's modulus) of steel and the resonance modes of a saw blade.
-
-II.- Introduction
-When a force is applied to a body, its shape changes. Elasticity is the property of bodies to return to their original shape once the applied force is removed.
-The deformation of a bar ∆L can be calculated as (see figure 1):
-
-AE
-LF
-L =
-∆
-
-
-
-
-
+PE23. City of Buenos Aires. Azul. Young's Modulus and Resonance
+ 
+I.- Objective: The objective of this experiment is to study the elasticity (Young's modulus) of steel and the resonance modes of a saw blade.
+ 
+II.- Introduction When a force is applied to a body, its shape changes. Elasticity is the property of bodies to return to their original shape once the applied force is removed. The deformation of a bar, ∆L, can be calculated as follows (see Figure 1):
+ 
+AE LF L = ∆
+ 
+ 
+ 
+ 
+ 
 (1)
-
-Where
-L: Length of the bar
-E: Young's modulus
-F: Applied force
-A: Surface area of the bar
-Young's modulus will be a constant that characterizes the elasticity of different materials.
-
-
-Figure 1: Deformation of a cylinder
-
-One of the ways to determine Young's modulus of a bar is by fixing it at one end and measuring the vertical deflection of the other end as a function of the weight hung from it (see figure 2)
-
-
+ 
+Where L: length of the bar; E: Young's modulus; F: applied force; A: cross-sectional area of the bar. Young's modulus will be a constant that characterizes the elasticity of different materials.
+ 
+ 
+Figure 1: Deformation of a Cylinder
+ 
+One way to determine the Young's modulus of a bar is to fix one end of the bar and measure the vertical deflection of the other end as a function of the weight hung from that end (see Figure 2).
+ 
+ 
 Figure 2: Deflection of the bar
-
-For small deflections the following equation can be used:
-
-3
-3
-4
-Eea
-PL y =
-
-
-
-
-
+ 
+For small deflections, the following equation can be used:
+ 
+3 3 4 Eea PL y =
+ 
+ 
+ 
+ 
+ 
 (2)
-
-Where y: Deflection of the free end
-P: Weight hung from the free end
-E: Young's modulus a: Width of the bar (see figure 3)
-L: Length of the bar (see figure 3)
-e: Thickness of the bar (see figure 3)
-
-
-
-
-
-Figure 3: Dimensions of the bar 
  
-Another phenomenon you will study is resonance. Resonance is a phenomenon that occurs when a body capable of vibrating is subjected to the action of a periodic force whose vibration frequency coincides with the characteristic vibration frequencies (or resonance frequencies) of that body.
-Once the first resonance frequency has been found, the subsequent ones can be sought, which we will call harmonics. Each harmonic will have an associated characteristic mode of vibration with its nodes (zero vibration amplitude) and antinodes (maximum vibration amplitude) (see Figure 4 as an example).
+Where y: deflection of the free end; P: weight suspended from the free end; E: Young's modulus; a: width of the bar (see Figure 3); L: length of the bar (see Figure 3); e: thickness of the bar (see Figure 3)
 
+ 
+ 
+ 
+ 
+Figure 3: Dimensions of the bar
+ 
+Another of the phenomena you will study will be resonance. Resonance is a phenomenon that occurs when a body capable of vibrating is subjected to the action of a periodic force whose vibration frequency coincides with the characteristic vibration frequencies (or resonance frequencies) of that body. Once the first resonance frequency has been found, the subsequent ones can be sought; we will call these harmonics. Each harmonic will be associated with a characteristic mode of vibration having its nodes (where the vibration amplitude is zero) and antinodes (where the vibration amplitude is maximum) (see Figure 4 as an example).
+ 
 Figure 4: Example of resonance modes
-
-The resonance frequencies will depend on the characteristics of the body. For the case of the saw blade they will be:
-
-3
-3
-12mL
-Eae
-C f m
-=
-
-
-
-
-
+ 
+The resonance frequencies will depend on the characteristics of the body. In the case of the saw blade, they will be:
+ 
+3 3 12mL Eae C f m =
+ 
+ 
+ 
+ 
+ 
 (3)
-
-Where f: Resonance frequency
-Cm: Constant, depends on the resonance mode m: Mass of the saw blade
-E, a, L and e: Were already defined
-
-III.- List of materials
-• Saw blade, m = 19.0 ± 0.5 g
-• A permanent magnet
-• An electromagnet
-• Signal generator with its connection cable
-• 4.5 ± 0.5 g weights
-• Sheets of white and millimeter paper
-• Vise
-• Caliper
-• Universal stand
-• Ruler 
+ 
+Where f: Resonance frequency; Cm: Constant, depends on the resonance mode; m: Mass of the saw blade; E, a, L, and e: Have already been defined.
+ 
+III.- List of Materials • Saw blade, m = 19.0 ± 0.5 g • One permanent magnet • One electromagnet • Signal generator with its connecting cable • Weights of 4.5 ± 0.5 g • Sheets of white paper and graph paper • Vise • Caliper • Universal stand • Ruler
 
  
  
-IV.- Experimental Procedure
-1. Measure the dimensions of the saw blade
-2. Fix the saw blade to the table using the vise
-3. Measure the deflection of the saw blade as a function of the mass placed at the free end
-4. Set up the scheme of figure 5
-5. For a given length, measure the amplitude of oscillation of the saw blade as a function of the frequency of the signal generator (See annex)
-6. Measure the resonance frequency as a function of the length of the saw blade
-
-
+IV.- Experimental Procedure 1. Measure the dimensions of the saw blade. 2. Secure the saw blade to the table using the vice. 3. Measure the deflection of the saw blade as a function of the mass placed at the free end. 4. Assemble the setup shown in Figure 5. 5. For a given length, measure the oscillation amplitude of the saw blade as a function of the frequency of the signal generator (see appendix). 6. Measure the resonance frequency as a function of the length of the saw blade.
+ 
+ 
 Figure 5: Forced oscillations in the bar
-
-V.- Required:
-Note: Describe in detail the criteria used in determining the errors.
-
-a) Measure the dimensions of the provided saw blade
-
-b) Make a graph of the deflection of the bar as a function of the weight P
-
-c) From the previous graph, determine Young's modulus E
-
-d) For a single length, make a graph of oscillation amplitude as a function of frequency
-
+ 
+V.- Required: Note: Describe in detail the criteria used in determining the errors.
+ 
+a) Measure the dimensions of the supplied saw blade
+ 
+b) Draw a graph of the bar's deflection as a function of the weight P
+ 
+c) Based on the preceding graph, determine the Young's modulus E.
+ 
+d) For a single length, plot the oscillation amplitude as a function of the
+frequency
+ 
 e) Find the resonance frequency or frequencies
-
-f) Make a sketch of the shape of the vibration for each resonance, locating the nodes in each case
-
-g) Make a graph of the first resonance frequency as a function of L. Linearize it in the way you deem convenient.
-
-h) From the previous graph, determine the constant C1 for the first resonance
-
-Annex
-I.- How to use the function generator 
+ 
+f) Draw a diagram of the shape of the vibration for each resonance, locating the nodes in each case.
+ 
+g) Plot the first resonance frequency as a function of L, linearizing it in the manner you deem appropriate.
+ 
+h) Using the preceding graph, determine the constant C1 for the first resonance.
+ 
+Annex I.- How to Use the Function Generator
  
  
-Figure 1: Function Generator
-A Function Generator is an electronic device that produces sinusoidal waves.
-Recommendations for using it:
-• Check that only the buttons indicated in black in diagram 1 are pressed.
+Figure 1: Function Generator A Function Generator is an electronic device that produces sine waves. Recommendations for using it: • Verify that only the buttons indicated in black in Diagram 1 are pressed.
 
+ 
+ 
+• Verify that the knob indicated in black in Diagram 1 is turned fully clockwise. • Connect the cable between the connector and the solenoid. • Use the knob below the display to vary the output frequency.
 
-
-• Check that the knob indicated in black in diagram 1 is turned clockwise all the way.
-• Connect the cable between the connector and the electromagnet.
-• Use the knob below the display to vary the output frequency.
 
 <!--fig:start-->
 ![[cuadernillo_2005_p80_f2.png]]
@@ -18894,6 +16268,12 @@ Recommendations for using it:
 ![[cuadernillo_2005_p82_f5.png]]
 ![[cuadernillo_2005_p82_f6.png]]
 <!--fig:end-->
+
+**Topic:** [[Elasticity & Materials]], [[Oscillations & Waves]]
+**Metodi:** [[Stress-Strain Analysis (metodo)|Stress-Strain Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Beam (object)|Beam]], [[Magnet (object)|Magnet]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 
@@ -18942,7 +16322,7 @@ acotados y todos aquellos comentarios que considere relevantes para el informe.
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Continuity Equation (metodo)|Continuity Equation]], [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
@@ -18950,76 +16330,49 @@ acotados y todos aquellos comentarios que considere relevantes para el informe.
 
 **PE24 Velocità di uscita di un rubinetto**
 
-PE24. San Miguel, Tucumán. Blu. 
+PE24. San Miguel, Tucumán. Azul.
  
-OGITIVO: Trovare la velocità di uscita di un rubinetto. 
+OBIETTIVO: Trovare la velocità di uscita di un rubinetto.
  
-I materiali: 
-- Cisterna cilindrica
-- 
-Cronometro
-- 
-Regola 
-- 
-Calibro
+MATERIALI: - Recipiente cilindrico, cronometro, riga, calibro
  
-Procedura: 
+PROCEDURA:
  
-1) Determinare il volume del contenitore. 
-2) Determinare per i diversi volumi del recipiente il tempo necessario 
-- di riempirlo. Costruisci un grafico. 
-3) Determinare il flusso (volume di acqua per unità di tempo) 
-4) Misurare la sezione del rubinetto e calcolare la velocità di uscita dell'acqua. 
-5) Il diametro del jet diminuisce man mano che si allontana dal rubinetto. La 
-Relazione tra la velocità di uscita del rubinetto e la velocità che 
-ha a distanza h dal rubinetto è dato da: 
-                                                          V2
-2 – V1
-2 = 2 g h 
-Trovare la velocità di uscita del rubinetto usando solo 
-Una regola. Spiega se la distanza tra il rubinetto e il recipiente 
-hanno influenzato le misure prese . 
+1) Determinare il volume del recipiente.
+2) Determinare, per diversi volumi del recipiente, il tempo che impiega
+per riempirlo. Costruisca un grafico. 3) Determinare la portata (volume d'acqua per unità di tempo). 4) Misuri la sezione del rubinetto e calcoli la velocità di uscita dell'acqua. 5) Il diametro del getto diminuisce man mano che ci si allontana dal rubinetto. La relazione tra la velocità di uscita dal rubinetto e la velocità che il getto ha a una distanza h dal rubinetto è data da: V2 2 – V1 2 = 2 g h. Determini la velocità di uscita dal rubinetto utilizzando soltanto un righello. Spieghi se la distanza tra il rubinetto e il recipiente abbia influenzato le misurazioni effettuate.
  
-Scrivere un rapporto che descriva tutti i passi compiuti, nonché le considerazioni e le misure adottate.
-le ipotesi che hai fatto, le fonti di errore e l'analisi di come influenzano i risultati finali 
-le informazioni corrispondenti e tutti i commenti che ritiene pertinenti per il rapporto.
+Redigere una relazione in cui siano riportati tutti i passaggi effettuati, nonché le considerazioni e le ipotesi formulate, le fonti di errore e l'analisi di come queste influenzano i risultati finali definiti, oltre a tutti quei commenti ritenuti rilevanti per la relazione.
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Continuity Equation (metodo)|Continuity Equation]], [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PE24 Outflow velocity of a faucet**
+**PE24 Faucet Outlet Velocity**
 
 PE24. San Miguel, Tucumán. Blue.
-
-OBJECTIVE: To find the outflow velocity of a faucet.
-
-MATERIALS:
-                           - Cylindrical container
--
-Stopwatch
--
-Ruler
--
-Caliper
-
+ 
+OBJECTIVE: To determine the outflow velocity from a tap.
+ 
+MATERIALS: - Cylindrical container, stopwatch, ruler, caliper
+ 
 PROCEDURE:
-
+ 
 1) Determine the volume of the container.
-2) Determine, for different volumes of the container, the time it takes to fill it. Construct a graph.
-3) Determine the flow rate (volume of water per unit time)
-4) Measure the cross-section of the faucet and calculate the outflow velocity of the water.
-5) The diameter of the stream decreases as it moves away from the faucet. The relationship between the outflow velocity of the faucet and the velocity it has at a distance h from the faucet is given by:
-                                                          V2
-2 – V1
-2 = 2 g h
-                                        Find the outflow velocity of the faucet using only a ruler. Explain whether the distance between the faucet and the container has influenced the measurements taken.
+2) Determine, for different volumes of the container, the time it takes to
+when filling it. Draw a graph. 3) Determine the flow rate (volume of water per unit time). 4) Measure the cross-section of the tap and calculate the water's exit velocity. 5) The diameter of the jet decreases as it moves farther from the tap. The relationship between the tap's exit velocity and the velocity at a distance h from the tap is given by: V2² – V1² = 2 g h. Find the tap's exit velocity using only a ruler. Explain whether the distance between the tap and the container affected the measurements taken.
+ 
+Draft a report that records all the steps taken, as well as the considerations and assumptions made, the sources of error and an analysis of how they affect the defined final results, and all such comments as you consider relevant to the report.
 
-Write a report stating all the steps carried out, as well as the considerations and assumptions you have made, sources of error and an analysis of how they influence the final results within bounds, and all those comments you consider relevant for the report.
+**Topic:** [[Fluid Mechanics]]
+**Metodi:** [[Continuity Equation (metodo)|Continuity Equation]], [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 
@@ -19147,7 +16500,7 @@ Y cualquier información que considere relevante
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
@@ -19155,228 +16508,111 @@ Y cualquier información que considere relevante
 
 **PE25 Peso specifico e Archimede (concentrazione)**
 
-PE25. Città di Buenos Aires. Blu. 
+PE25. Città di Buenos Aires. Azul.
  
-Il peso specifico e Archimede
+Peso specifico e Archimede
  
-Obiettivo: 
-Quando immergiamo un corpo in un liquido vediamo che riceve una forza verso l'alto chiamata
-Spingete. Quando il suo valore è uguale al peso del corpo, questo sarà in galleggiamento. 
-L'obiettivo di questo esperimento è quello di determinare il peso specifico dell'acqua pura e di una soluzione di
-acqua salina con la formula di Archimedes, per poi determinare la concentrazione della soluzione. 
+Obiettivo: Quando si immerge un corpo in un liquido, si osserva che esso subisce una forza verso l'alto chiamata spinta. Quando il suo valore è uguale al peso del corpo, il corpo rimane a galla. L'obiettivo di questo esperimento è determinare il peso specifico dell'acqua pura e quello di una soluzione di acqua e sale mediante la formula di Archimede, per poi determinare la concentrazione della soluzione.
  
-Lista dei materiali: 
-• 
-Provetta graduata 
-• 
-Più o meno.
-• 
-Plastici
-• 
-Soluzione di acqua e sale 
-• 
-Acqua
-• 
-Sbalzo di precisione 
-• 
-Foli di carta millimetrica 
+Elenco dei materiali: • Provetta graduata • Provetta da laboratorio • Plasticina • Soluzione di acqua e sale • Acqua • Bilancia di precisione • Fogli di carta millimetrata
 
  
  
-Instruzioni: 
+Istruzioni:
  
-Commenti generali: 
-1) Prima di iniziare, leggi tutte le istruzioni 
-2) Aggiungere nel rapporto le osservazioni che chiariscono l'esatta procedura utilizzata in ciascuna delle
-Passate. Se possibile, includere anche un disegno chiaritorio. 
-3) Scrivi in tabella i dati ottenuti dalle misurazioni 
-4) Acclarare qualsiasi modifica o deviazione rispetto alle istruzioni, accompagnata da una breve spiegazione di
-il suo motivo. 
-5) Cerca di essere prolico. 
+Commenti generali: 1) Prima di iniziare, leggi tutte le istruzioni 2) Aggiungi nel rapporto i commenti che chiariscano la procedura esatta utilizzata in ogni fase. Se possibile, includi anche un disegno esplicativo. 3) Scrivi in tabelle i dati ottenuti dalle misurazioni 4) Chiarisci eventuali modifiche o deviazioni rispetto alle istruzioni, fornendo anche una breve spiegazione del motivo. 5) Cerca di essere accurato.
  
-Introduzione teorica 
-Le forze alle quali sono soggette i corpi immersi sono il peso e la spinta. 
+Introduzione teorica Le forze a cui sono sottoposti i corpi immersi sono il peso e la spinta di Archimede.
  
-P = m.g 
+P = m.g
  
  
  
-E = pe.Vs 
-m: massa del corpo 
+E = pe.Vs m: massa del corpo
  
  
-Pe: peso specifico del liquido = Peso / Volume 
+pe: peso specifico del liquido = Peso / Volume
  
-g: gravità = 9,82 m/s2 
+g: gravità = 9,82 m/s²
  
-Vs: volume immerso 
+Vs: Volume immerso
  
-La condizione di equilibrio o di fluttuazione è: 
+La condizione di equilibrio o di galleggiamento è:
  
-P = E;  P = pe.Vs 
+P = E; P = pe.Vs
  
-(1) 
+(1)
  
-Parte 1: Procedura e misurazioni 
-1) Calcolare la massa del corpo galleggiante (tubo più plastilina) con la bilancia di precisione 
-2) Metti il liquido dentro il campione fino a che non si riempia circa la metà. 
-3) Inserire il tubo di prova con pezzi di plastilina dentro con la parte aperta verso l'alto. - Prendila .
-la precauzione per evitare che il liquido entri nel tubo. 
-4) Misurare il volume iniziale e il volume finale all'interno del campione per calcolare il volume immerso. 
-5) Ripetere queste misure per almeno 10 pesi diversi, e una volta con ogni liquido. 
-6) Grafica i risultati ottenuti e ottieni il rapporto peso-volume immerso del
-corpo. Determina il peso specifico di ciascun liquido utilizzato. Qual è il numero di persone che
-acqua pura e quale soluzione? 
+Parte 1: Procedura e misurazioni 1) Calcoli la massa del corpo galleggiante (tubo più plastilina) con la bilancia di precisione 2) Versi il liquido all'interno della provetta fino a riempirla all'incirca a metà. 3) Introduca la provetta contenente i pezzi di plastilina con l'apertura rivolta verso l'alto. Si assicuri che non entri liquido all'interno della provetta. 4) Misuri il volume iniziale e finale all'interno della provetta per poter calcolare il volume immerso. 5) Ripeta queste misurazioni per almeno 10 pesi diversi, e una volta con ciascun liquido. 6) Tracci il grafico dei risultati ottenuti e determini la relazione tra il peso e il volume immerso del corpo. Determini il peso specifico di ciascuno dei liquidi utilizzati. Quale corrisponde all'acqua pura e quale alla soluzione?
  
-Parte 2: Calcolo della concentrazione della soluzione 
-Le soluzioni sono caratterizzate da due componenti: solvente e soluto. Nel nostro caso il
-Il solvente è l'acqua e il soluto è il sale. Uno dei modi di esprimere la concentrazione di una soluzione
-è con l'espressione m / v sto / sc, questo è quanti grammi di soluto ci sono in 100ml di soluzione. Per 
-ad esempio una soluzione di 10 m/v ha 10 g di soluto in 100 ml di soluzione; quindi 50 ml di quella soluzione
-La soluzione avrà 5g di soluto. 
-La soluzione deve essere calcolata a partire dal peso specifico e da
-a partire dal peso specifico dell'acqua. Sminuisci il volume del sale nella soluzione. 
+Parte 2: Calcolo della concentrazione della soluzione. Le soluzioni sono caratterizzate dal possedere due componenti: solvente e soluto. Nel nostro caso, il solvente è l'acqua e il soluto è il sale. Uno dei modi per esprimere la concentrazione di una soluzione è l'espressione m/v sto/sc, cioè quanti grammi di soluto ci sono in 100 ml di soluzione. Ad esempio, una soluzione 10 m/v contiene 10 g di soluto in 100 ml di soluzione; quindi 50 ml di tale soluzione conterranno 5 g di soluto. Ciò che si chiede è di calcolare la concentrazione m/v della soluzione a partire dal suo peso specifico e dal peso specifico dell'acqua. Si trascuri il volume occupato dal sale nella soluzione.
  
-Parte 3: Preparare un rapporto 
-Scrivi un rapporto sull'esperienza svolta che contiene le seguenti informazioni: 
-• 
-Titolo 
-• 
-Introduzione (breve) 
-• 
-Ipotesi 
-• 
-Descrizione del dispositivo sperimentale (testo e disegno) 
-• 
-Dettagli su come le misure sono state effettuate (testo e disegno) 
-• 
-Misure / tabelle 
-• 
-Grafici (in foglio in millimetri) 
-• 
-Calcoli
-• 
-Calcoli errori 
-• 
-Risultati ottenuti 
+Parte 3: Redazione di una relazione. Scriva una relazione sull'esperienza svolta che contenga le seguenti informazioni: • Titolo • Introduzione (breve) • Ipotesi • Descrizione del dispositivo sperimentale (testo e disegno) • Dettagli su come sono state effettuate le misurazioni (testo e disegno) • Misure / Tabelle • Grafici (su carta millimetrata) • Calcoli • Calcoli degli errori • Risultati ottenuti
 
  
  
-• 
-Commenti conclusivi 
-• 
-Conclusioni 
-E qualsiasi informazione che ritenga rilevante
+• Commenti finali • Conclusioni e qualsiasi informazione che ritenga rilevante
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PE25 Specific weight and Archimedes (concentration)**
+**PE25 Specific Weight and Archimedes (Concentration)**
 
-PE25. City of Buenos Aires. Blue.
-
+PE25. City of Buenos Aires. Azul.
+ 
 Specific weight and Archimedes
+ 
+Objective: When a body is immersed in a liquid, we see that it experiences an upward force called buoyancy. When this force is equal to the weight of the body, the body will float. The aim of this experiment is to determine the specific weight of pure water and that of a salt-water solution using Archimedes' formula, and then to determine the concentration of the solution.
+ 
+List of materials: • Graduated cylinder • Test tube • Plasticine • Salt water solution • Water • Precision balance • Graph paper sheets
 
-Objective:
-When submerging a body in a liquid we see that it receives an upward force called buoyancy. When its value is equal to the weight of the body, the body will remain floating.
-The objective in this experiment is to determine the specific weight of pure water and that of a salt water solution with Archimedes' formula, in order to then determine the concentration of the solution.
-
-List of materials:
-•
-Graduated cylinder
-•
-Test tube
-•
-Plasticine
-•
-Salt water solution
-•
-Water
-•
-Precision balance
-•
-Sheets of graph paper
-
-
-
+ 
+ 
 Instructions:
-
-General comments:
-1) Before starting, read all the instructions
-2) Add to the report the comments that clarify the exact procedure you used in each step. If possible also include a clarifying drawing.
-3) Write the data obtained in the measurements in tables
-4) Clarify any change or deviation from the instructions, together with a brief explanation of its reason.
-5) Try to be neat.
-
-Theoretical introduction
-The forces to which submerged bodies are subject are weight and buoyancy.
-
+ 
+General comments: 1) Before starting, read all the instructions. 2) Add to the report comments that clarify the exact procedure you used at each step. If possible, also include an explanatory drawing. 3) Record the data obtained from the measurements in tables. 4) Clarify any changes or deviations from the instructions, along with a brief explanation of the reason. 5) Try to be neat and orderly.
+ 
+Theoretical Introduction: The forces acting on submerged bodies are weight and buoyancy.
+ 
 P = m.g
-
-
-
+ 
+ 
+ 
 E = pe.Vs m: mass of the body
-
-
-pe: specific weight of the liquid = Weight  / Volume
-
-g: gravity = 9.82 m/s2
-
+ 
+ 
+pe: specific weight of the liquid = Weight / Volume
+ 
+g: gravity = 9.82 m/s²
+ 
 Vs: Submerged volume
-
-The equilibrium or floating condition is:
-
-P = E;  P = pe.Vs
-
-(1) 
  
-Part 1: Procedure and measurements
-1) Calculate the mass of the floating body (tube plus modeling clay) with the precision balance
-2) Place the liquid inside the graduated cylinder until it is approximately half full.
-3) Insert the test tube with pieces of modeling clay inside it, with the open part facing upward. Take care that no liquid enters the tube.
-4) Measure the initial and final volume inside the graduated cylinder in order to calculate the submerged volume.
-5) Repeat these measurements for at least 10 different weights, and once with each liquid.
-6) Plot the results obtained and obtain the relationship between the weight and the submerged volume of the body. Determine the specific weight of each of the liquids used. Which one corresponds to pure water and which one to the solution?
-
-Part 2: Calculation of the concentration of the solution
-Solutions are characterized by having two components: solvent and solute. In our case the solvent is water and the solute is salt. One of the ways to express the concentration of a solution is with the expression m / v sto/sc, that is, how many grams of solute there are in 100 ml of solution. For example, a 10 m/v solution has 10 g of solute in 100 ml of solution; then 50 ml of that solution will have 5 g of solute.
-What is asked is that you calculate the m/v concentration of the solution from its specific weight and from the specific weight of water. Neglect the volume occupied by the salt in the solution.
+The condition for equilibrium or flotation is:
  
-Part 3: Preparation of a report
-Write a report on the experiment carried out that contains the following information:
-•
-Title
-•
-Introduction (brief)
-•
-Hypothesis
-•
-Description of the experimental setup (text and drawing)
-•
-Details about how the measurements were made (text and drawing)
-•
-Measurements / Tables
-•
-Graphs (on graph paper)
-•
-Calculations
-•
-Error calculations
-•
-Results obtained
+P = E; P = pe.Vs
+ 
+(1)
+ 
+Part 1: Procedure and Measurements 1) Calculate the mass of the floating body (tube plus plasticine) using the precision balance. 2) Pour the liquid into the graduated cylinder until it is approximately half full. 3) Insert the test tube containing pieces of plasticine, with its open end facing upward. Be careful that no liquid enters the tube. 4) Measure the initial and final volumes inside the graduated cylinder so that you can calculate the submerged volume. 5) Repeat these measurements for at least 10 different weights, and once with each liquid. 6) Plot the results obtained and determine the relationship between the weight and the submerged volume of the body. Determine the specific weight of each of the liquids used. Which one corresponds to pure water and which one to the solution?
+ 
+Part 2: Calculation of the concentration of the solution. Solutions are characterized by having two components: solvent and solute. In our case, the solvent is water and the solute is salt. One way of expressing the concentration of a solution is using the m/v sto/sc expression, which indicates how many grams of solute are present in 100 ml of solution. For example, a 10 m/v solution contains 10 g of solute in 100 ml of solution; therefore, 50 ml of that solution will contain 5 g of solute. What is required is to calculate the m/v concentration of the solution from its specific gravity and from the specific gravity of water. Ignore the volume occupied by the salt in the solution.
+ 
+Part 3: Preparation of a Report Write a report on the experiment carried out that includes the following information: • Title • Introduction (brief) • Hypothesis • Description of the experimental setup (text and drawing) • Details on how the measurements were taken (text and drawing) • Measurements / Tables • Graphs (on graph paper) • Calculations • Error calculations • Results obtained
 
+ 
+ 
+• Final comments • Conclusions And any information you consider relevant
 
-
-•
-Final comments
-•
-Conclusions
-And any information you consider relevant
+**Topic:** [[Fluid Mechanics]]
+**Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 
@@ -19465,71 +16701,17 @@ ELEMENTOS:
 
 **PE26 Umidità relativa del laboratorio**
 
-PE26. Città di Buenos Aires. Verde. 
+PE26. Città di Buenos Aires. Verde.
  
-Obiettivi: 
-L'obiettivo di questa pratica è determinare l'umidità relativa del laboratorio. 
+OBIETTIVI: L'obiettivo di questa pratica è determinare l'umidità relativa del laboratorio.
  
-INTRODUZIONE: 
-L'aria che respiriamo ha dissolto una quantità di vapore d'acqua. Questo vapore esercita una pressione.
-la pressione del vapore d'acqua. Per ogni temperatura si verifica una pressione massima di saturazione
-Relata alla quantità massima di vapore d'acqua che l'aria può contenere. Se il vapore d'acqua si sta
-si trova alla pressione di saturazione e cerca di evaporare più acqua, l'aria non può più accettare
-la vapore d'acqua, e quindi si verifica una condensazione. La tabella seguente contiene le pressioni 
-di saturazione a temperature particolari. 
+INTRODUZIONE: L'aria che respiriamo contiene una certa quantità di vapore acqueo disciolto. Questo vapore esercita una pressione denominata pressione del vapore acqueo. Per ogni temperatura esiste una pressione massima di saturazione, legata alla quantità massima di vapore acqueo che l'aria può contenere. Se il vapore acqueo si trova alla pressione di saturazione e si tenta di far evaporare altra acqua, l'aria non può accogliere ulteriore vapore acqueo e pertanto si verifica una condensazione. La tabella seguente riporta le pressioni di saturazione per alcune temperature.
  
-T   [ºC] 
-p   [pa] 
-t   [ºC] 
-p   [pa] 
-t   [ºC] 
-p   [pa] 
--10 
-261 
-2 
-705 
-50 
-12340 
--5 
-403 
-5 
-872 
-60 
-19920 
--2 
-518 
-10 
-1227 
-70 
-31160 
--1 
-562 
-20 
-2337 
-80 
-47360 
-0 
-611 
-30 
-4242 
-90 
-70110 
-1 
-656 
-40 
-7375 
-100 
-101325 
+T [ºC] p [pa] t [ºC] p [pa] t [ºC] p [pa] -10 261 2 705 50 12340 -5 403 5 872 60 19920 -2 518 10 1227 70 31160 -1 562 20 2337 80 47360 0 611 30 4242 90 70110 1 656 40 7375 100 101325
  
-L'umidità relativa può essere ottenuta mediante il coefficiente tra la pressione di vapore d'acqua e la pressione di
-pressione di saturazione del vapore d'acqua per la temperatura esistente. 
+L'umidità relativa può essere ottenuta mediante il quoziente tra la pressione del vapore acqueo e la pressione di saturazione del vapore acqueo alla temperatura esistente.
  
-Elementi: 
-Acqua
-- Cacchetti di vetro. 
-Termodinamici. 
-Il ghiaccio. 
-Fabbriche di millimetri
+ELEMENTI: Acqua, contenitori di vetro, termometri, ghiaccio, fogli millimetrati
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Statistical Averaging (metodo)|Statistical Averaging]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -19539,67 +16721,25 @@ Fabbriche di millimetri
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PE26 Relative humidity of the laboratory**
+**PE26 Laboratory Relative Humidity**
 
 PE26. City of Buenos Aires. Green.
+ 
+OBJECTIVES: The objective of this practical exercise is to determine the relative humidity of the laboratory.
+ 
+INTRODUCTION: The air we breathe contains a certain amount of water vapor dissolved in it. This vapor exerts a pressure known as water vapor pressure. For each temperature, there is a maximum saturation pressure associated with the maximum amount of water vapor that the air can hold. If the water vapor is at the saturation pressure and an attempt is made to evaporate more water, the air cannot hold any more water vapor, and therefore condensation occurs. The following table contains the saturation pressures for some temperatures.
+ 
+T [°C] p [Pa] t [°C] p [Pa] t [°C] p [Pa] -10 261 2 705 50 12340 -5 403 5 872 60 19920 -2 518 10 1227 70 31160 -1 562 20 2337 80 47360 0 611 30 4242 90 70110 1 656 40 7375 100 101325
+ 
+Relative humidity can be obtained by taking the ratio of the water vapor pressure to the saturation vapor pressure of water at the prevailing temperature.
+ 
+ELEMENTS: Water, glass containers, thermometers, ice, millimeter paper.
 
-OBJECTIVES:
-The objective of this experiment is to determine the relative humidity of the laboratory.
-
-INTRODUCTION:
-The air we breathe has a certain amount of water vapor dissolved in it. This vapor exerts a pressure called water vapor pressure. For each temperature there is a maximum saturation pressure related to the maximum amount of water vapor that the air can admit. If the water vapor is at the saturation pressure and more water is to be evaporated, the air cannot admit more water vapor, and therefore condensation occurs. The following table contains the saturation pressures for some temperatures.
-
-T   [ºC]
-p   [pa]
-t   [ºC]
-p   [pa]
-t   [ºC]
-p   [pa]
--10
-261
-2
-705
-50
-12340
--5
-403
-5
-872
-60
-19920
--2
-518
-10
-1227
-70
-31160
--1
-562
-20
-2337
-80
-47360
-0
-611
-30
-4242
-90
-70110
-1
-656
-40
-7375
-100
-101325
-
- The relative humidity can be obtained from the ratio between the water vapor pressure and the saturation water vapor pressure at the existing temperature.
-
-ELEMENTS:
- Water
- Glass containers.
- Thermometers.
- Ice.
- Millimeter graph paper.
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[Statistical Averaging (metodo)|Statistical Averaging]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
 
@@ -19641,28 +16781,15 @@ Elementos provistos
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PE27 Indice di refraczione del corpo trasparente**
+**PE27 Indice di rifrazione di un corpo trasparente**
 
-PE27. Victorica, La Pampa. Blu. 
+PE27. Victorica, La Pampa. Azul.
  
-Determinare l' indice di refraczione di un corpo trasparente 
+Determinare l'indice di rifrazione di un corpo trasparente
  
-Si chiede:
-- 
-Indice di refraczione rispetto all'aria 
-- 
-Descrizione di ciò che è stato fatto 
-- 
-Valori ottenuti da misurazioni dirette 
-- 
-Il risultato finale con il suo errore calcolo 
+Si richiede: l'indice di rifrazione rispetto all'aria, la descrizione di quanto eseguito, i valori ottenuti da misurazioni dirette, il risultato finale con il relativo calcolo dell'errore.
  
-Elementi forniti 
-Un disco semicircolare al quale si vuole determinare l'indice di refraczione 
-Un laser .
-Regola graduata in millimetri 
-Un compasso
-Alfilatori
+Elementi forniti: un disco semicircolare di cui si vuole determinare l'indice di rifrazione; un laser; una riga graduata in millimetri; un compasso; spilli.
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -19688,7 +16815,9 @@ Provided items: a semicircular disk for which the refractive index is to be dete
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
-<span class="atom-split" id="q144" data-atom="q144" data-title="Argentina 2005 Locale — Quesito 144" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Onde e Oscillazioni,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/4,multidisciplina/mono,object/spring,object/rod,object/sphere"></span>
+
+
+<span class="atom-split" id="q144" data-atom="q144" data-title="Argentina 2005 Locale — Quesito 144" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Onde e Oscillazioni,topic/oscillations-and-waves,argomento/onde-e-oscillazioni,difficolta/4,multidisciplina/mono,object/spring,object/rod,object/sphere,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -19746,42 +16875,33 @@ sugerida por la teoría
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PE28 Oscillazioni torsionali della barra sulla molla**
+**PE28 Oscillazioni torsionali di una barra a molla**
 
-PE28. Olivos, Buenos Aires. Blu. 
+PE28. Olivos, Buenos Aires. Azul.
  
-L'esperimento si basa sull'indagine sulle oscillazioni torsionali di una barra carica.
-sospesa da una molla. 
-La molla è stata collocata nel cork in modo tale da rimanere collocata al centro della barra. 
-Prendi i due pacchetti di plastilina e moldali in forma di sfera. Metti le due sfere in entrambi i punti.
-i lati della barra in modo tale che i loro centri siano a uguale distanza d dalla molla. Il valore
-l'inizio di d dovrebbe essere di circa 10 cm. 
-Aggiusta la parte superiore della molla usando i blocchi forniti cercando di far sì che la barra e le
-le sfere sono sospese orizzontalmente come mostrato in figura 1.1 
+L'esperimento si basa sullo studio delle oscillazioni torsionali di una barra caricata, sospesa a una molla. La molla è stata collocata nel tappo di sughero in modo da trovarsi al centro della barra. Prendete i due pacchetti di plastilina e modellateli a forma di sfera. Posizionate le due sfere ai due lati della barra in modo che i loro centri distino ugualmente d dalla molla. Il valore iniziale di d dovrebbe essere di circa 10 cm. Regolate la parte superiore della molla utilizzando i blocchi forniti, cercando di far sì che la barra e le sfere rimangano sospese orizzontalmente come mostrato nella figura 1.1.
  
  
  
  
 vista dall'alto
  
-a) spostando la barra in modo che oscilla in forma torsionale, come descritto in 
-vista da sopra, esegue tutte le misure necessarie per indagare sulla variazione del periodo 
-- Si tratta di un'operazione che si svolge in base alla posizione delle masse. Si consiglia di lavorare a intervalli di d di mezzo.
-6 y 12 cm. 
+a) Spostando la barra dolcemente affinché oscilli in modo torsionale, come descritto nella
+Vista dall'alto, effettui tutte le misurazioni necessarie per investigare la variazione del periodo in funzione della posizione delle masse. Si raccomanda di lavorare in un intervallo per d compreso tra 6 e 12 cm.
  
-b) Registrare i dati raccolti. 
+b) Registri i dati raccolti.
  
-c) La teoria suggerisce che il periodo T e la distanza d tra le masse seguono l'equazione 
+c) La teoria suggerisce che il periodo T e la distanza d tra le masse seguano l'equazione
  
-dove m è la massa di una delle sfere, I0 il momento di inerzia del sistema e k sono costanti 
+dove m è la massa di una delle sfere, I0 è il momento d'inerzia del sistema e k sono costanti
  
-d) Graficare il rapporto tra i dati raccolti in modo appropriato per ottenere i valori di 
-I0 y k. Supponiamo che la massa utilizzata in ogni sfera sia di 20 g. 
+d) Grafichi la relazione tra i dati raccolti in modo appropriato, per ottenere i valori di
+I0 y k. Si assuma che la massa utilizzata in ciascuna sfera sia di 20 g.
  
 
  
  
-e) Analizzare le limitazioni della sua sperimentazione e concludere sulla validità della formula 
+e) Analizzi le limitazioni della propria sperimentazione e tragga una conclusione sulla validità della formula
 suggerita dalla teoria
 
 
@@ -19837,7 +16957,9 @@ suggested by the theory
 **Objects:** [[Spring (object)|Spring]], [[Rod (object)|Rod]], [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
-<span class="atom-split" id="q145" data-atom="q145" data-title="Argentina 2005 Locale — Quesito 145" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Fluidi,topic/fluid-mechanics,argomento/fluidi,difficolta/3,multidisciplina/multi,object/pipe-tube,object/pendulum"></span>
+
+
+<span class="atom-split" id="q145" data-atom="q145" data-title="Argentina 2005 Locale — Quesito 145" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Fluidi,topic/fluid-mechanics,argomento/fluidi,difficolta/3,multidisciplina/multi,object/pipe-tube,object/pendulum,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -19863,7 +16985,7 @@ Materiales: Péndulo. (provisto por la cátedra).
 **Topic:** [[Fluid Mechanics]], [[Oscillations & Waves]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Pendulum (object)|Pendulum]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
@@ -19889,7 +17011,7 @@ Materiali: pendolo. (provvisato dalla cattedra).
 **Topic:** [[Fluid Mechanics]], [[Oscillations & Waves]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Pendulum (object)|Pendulum]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 <div class="qlang-split" data-lang="en"></div>
@@ -19913,8 +17035,10 @@ Materials: Pendulum. (provided by the department).
 **Topic:** [[Fluid Mechanics]], [[Oscillations & Waves]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Pendulum (object)|Pendulum]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
+
+
 
 <span class="atom-split" id="q146" data-atom="q146" data-title="Argentina 2005 Locale — Quesito 146" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Fluidi,topic/fluid-mechanics,argomento/fluidi,difficolta/2,multidisciplina/mono"></span>
 
@@ -19968,6 +17092,8 @@ It is required to determine the density of lead. Using the available materials�
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
+
+
 
 <span class="atom-split" id="q147" data-atom="q147" data-title="Argentina 2005 Locale — Quesito 147" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Fluidi,topic/fluid-mechanics,argomento/fluidi,difficolta/1,multidisciplina/mono"></span>
 
@@ -20032,52 +17158,33 @@ d =
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PE31 Volume e massa di oggetto irregolare (densità)**
+**PE31 Volume e massa di un oggetto irregolare (densità)**
 
-PE31. Due maggio, missioni. Blu. 
+PE31. Dos de Mayo, Misiones. Azul.
  
-Le sostanze presenti in natura sono caratterizzate dal fatto che l'unità di volume 
-(cm3) ha una massa diversa. Per esempio, la massa di un centimetro cubo di ferro è di 7,8 g, mentre 
-che lo stesso volume di glicerina ha una massa di 1,26 g. 
-La densità assoluta di una sostanza omogenea è la massa dell'unità di volume di tale sostanza.
-sostanza. 
-Se una massa m occupa un volume v, la densità è uguale a: 
+Le diverse sostanze che esistono in natura si caratterizzano per il fatto che l'unità di volume (cm³) ha una massa diversa. Ad esempio, la massa di un centimetro cubo di ferro è di 7,8 g, mentre lo stesso volume di glicerina ha una massa di 1,26 g. La densità assoluta di una sostanza omogenea è la massa dell'unità di volume di tale sostanza. Se una massa m occupa un volume v, la densità è uguale a:
  
  
-Obiettivi: 
- 
-Determinare il volume di un oggetto irregolare 
- 
-Calcolare la massa di un oggetto utilizzando la sua densità 
+Obiettivi:
  
-Materiali: 
-Provetta graduata 
-Oggetto irregolare di densità nota 
-3
-1,0
-6,7
-cm
-g
-d
-±
-=
+Determinare il volume di un oggetto irregolare
  
-Cisterna con acqua 
+Calcolare la massa di un oggetto utilizzando la sua densità
  
-Attività: 
+Materiali: Provetta graduata, oggetto irregolare di densità nota 3 1,0 6,7 cm g d ± =
  
-Se potete fare le misurazioni, dovete indicare l'errore.
+Recipiente con acqua
  
-1. Metti nella prova una quantità sufficiente di acqua per coprire l' oggetto.
-proporzionato e misurato il volume dell'acqua. 
-2. Introduce l'oggetto nella prova e ri misura il volume. 
-v
-m
-d =
+Attività:
+ 
+Nelle misurazioni che effettui, se puoi, devi indicare l'errore.
+ 
+1. Metti nella provetta una quantità d'acqua sufficiente a coprire l'oggetto.
+Proporzionato e misura il volume dell'acqua. 2. Introduci l'oggetto nella provetta e misura di nuovo il volume. v m d =
 
  
  
-3. Con i dati ottenuti e le informazioni fornite determina la massa dell' oggetto 
+3. Con i dati ottenuti e le informazioni fornite, determina la massa dell'oggetto.
 4. Presenta un rapporto sulle attività svolte e sui dati ottenuti.
 
 **Topic:** [[Fluid Mechanics]]
@@ -20088,53 +17195,34 @@ d =
 
 <div class="qlang-split" data-lang="en"></div>
 
-**PE31 Volume and mass of irregular object (density)**
+**PE31 Volume and Mass of an Irregular Object (Density)**
 
-PE31. May 2nd, missions. Blue, please. 
+PE31. Dos de Mayo, Misiones. Blue.
  
-The different substances that exist in nature are characterized by the fact that the unit of volume 
-(cm3) has a different mass. For example, the mass of one cubic centimetre of iron is 7.8 g, while 
-that the same volume of glycerin has a mass of 1,26 g. 
-The absolute density of a homogeneous substance is the mass of the unit volume of that substance.
-substance. 
-If a mass m occupies a volume v, the density is equal to: 
+The different substances found in nature are characterized by the fact that the unit volume (cm³) has a different mass. For example, the mass of one cubic centimeter of iron is 7.8 g, whereas the same volume of glycerin has a mass of 1.26 g. The absolute density of a homogeneous substance is the mass of the unit volume of that substance. If a mass m occupies a volume v, the density is equal to:
  
  
-Objectives: 
- 
-Determine the volume of an irregular object 
- 
-Calculate the mass of an object using its density 
+Objectives:
  
-Materials: 
-Graduated test
-Irregular object of known density 
-3
-1,0
-6,7
-cm
-g
-d
-±
-=
+Determine the volume of an irregular object
  
-Water container 
+Calculate the mass of an object using its density.
  
-Activities: 
+Materials: Graduated cylinder, irregular object of known density 3 1.0 6.7 cm g d ± =
  
-In the measurements you make if you can you must indicate the error
+Container with water
  
-1. Place in the sample enough water to cover the object.
-The water volume is proportional and measured. 
-2. Enter the object into the probe and measure the volume again. 
-v
-m
-d =
+Activities:
+ 
+In the measurements you carry out, if possible, you should indicate the error.
+ 
+1. Place enough water in the test tube to cover the object.
+Proportional and measures the volume of water. 2. Insert the object into the graduated cylinder and measure the volume again. v m d =
 
  
  
-3. The data obtained and the information provided determine the mass of the object 
-4. It shall report on the activities carried out and the data obtained.
+3. Using the data obtained and the information provided, determine the mass of the object.
+4. Present a report on the activities carried out and the data obtained.
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -20144,7 +17232,7 @@ d =
 
 
 
-<span class="atom-split" id="q148" data-atom="q148" data-title="Argentina 2005 Locale — Quesito 148" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/conservation-of-momentum,argomento/meccanica,difficolta/4,multidisciplina/mono,object/sphere"></span>
+<span class="atom-split" id="q148" data-atom="q148" data-title="Argentina 2005 Locale — Quesito 148" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Meccanica,topic/conservation-of-momentum,argomento/meccanica,difficolta/4,multidisciplina/mono,object/sphere,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -20212,53 +17300,49 @@ Hb hasta que llega al piso ).
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PE32 Stringimento e conservazione dell'energia**
+**PE32 Urto elastico e conservazione dell'energia**
 
-PE32. Olivos, Buenos Aires. Blu. 
+PE32. Olivos, Buenos Aires. Azul.
  
-Colpo elastico - Conservazione dell'energia 
+Urto elastico - Conservazione dell'energia
  
-(Per sviluppare questa pratica si devono tenere conto degli errori di misurazione e della loro diffusione)
+(Per lo svolgimento di questa esercitazione, tenere conto degli errori nelle misurazioni e della loro propagazione)
  
   
  
  
  
  
-                                                                                     A 
+A
  
-                      H A 
-                                                                                                                B   
- 
+H A B
  
  
  
-                                                                                                                    H b 
+ 
+H b
          
  
-                                                                                                                                          X 
-....................................................................................................................................................................
-...... 
+X .................................................................................................................................................................... ......
  
  
  
  
  
  
-Obiettivo: Verificare la conservazione dell'energia e la quantità di movimento. 
+Obiettivo: verificare la conservazione dell'energia e della quantità di moto.
  
-Materiali necessari: sfere di massa diversa .(MA ,MB) 
+Materiali necessari: sfere di masse diverse (MA, MB)
  
-a) Determinare il valore teorico della velocità con cui la sfera A colpisce la sfera B (MA=MB) 
+a) Determinare il valore teorico della velocità con cui la sfera A urta la sfera B (MA=MB)
  
-b) Calcolare la velocità iniziale della sfera B dopo l'impatto, a partire dai dati ottenuti in 
-caduta da quel corpo. 
+b) Calcolare la velocità iniziale della sfera B dopo l'urto, a partire dai dati ottenuti nel
+caduta di detto corpo.
  
-c) Ripetere l' esperienza con (MA > MB) e trarre conclusioni . 
+c) Ripetere l'esperienza con (MA > MB) e trarre delle conclusioni.
  
-(d) Confezionare due grafici, uno per la sfera B di massa maggiore e l'altro per quella di massa inferiore, che 
-Rappresentano la variazione di energia potenziale e cinetica in funzione dell'altezza di caduta (da H= 
-Hb fino a quando non arriva al pavimento).
+d) Preparare due grafici, uno per la sfera B di massa maggiore e l'altro per quella di massa minore, che
+Rappresentano la variazione dell'energia potenziale e cinetica in funzione dell'altezza di caduta (da H=Hb fino a quando non si raggiunge il pavimento).
 
 
 <!--fig:start-->
@@ -20328,6 +17412,8 @@ They represent the variation of potential and kinetic energy as a function of th
 **Objects:** [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
+
+
 <span class="atom-split" id="q149" data-atom="q149" data-title="Argentina 2005 Locale — Quesito 149" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Fluidi,topic/fluid-mechanics,argomento/fluidi,difficolta/1,multidisciplina/mono"></span>
 
 <div class="qlang-switch" data-default="es"></div>
@@ -20372,34 +17458,19 @@ Todos aquellos comentarios que considere relevante para el informe.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PE33 Densità di oggetto di legno**
+**PE33 Densità di un oggetto di legno**
 
-PE33. Santiago del Estero. Blu. 
+PE33. Santiago del Estero. Azul.
  
-Si desidera determinare la densità di un oggetto di legno. Per questo viene fornito la massa di esso.
-42,9 gr ± 0,1 gr 
-Carta carbonica 
+Se si desidera determinare la densità di un oggetto di legno. A tal fine, viene fornita la massa dello stesso: 42,9 g ± 0,1 g carta carbone
 
  
  
-I materiali disponibili sono: 
-Corpo di legno di massa nota 
-Regola millimetrica 
+I materiali disponibili sono: corpo di legno di massa nota, riga millimetrata.
  
-Scrivi un rapporto sull'esperienza che contiene: 
+Redigate una relazione sulla vostra esperienza in cui si riportino:
  
-• 
-Obiettivo del suo lavoro 
-• 
-Metodo sperimentale utilizzato 
-• 
-Valori ottenuti dalle misurazioni effettuate 
-• 
-Fonti di errori e analisi di come influenzano il risultato finale 
-• 
-Risultato finale annullato 
-• 
-Tutti i commenti che ritiene pertinenti per il rapporto.
+• Obiettivo del suo lavoro • Metodo sperimentale utilizzato • Valori ottenuti nelle misurazioni effettuate • Fonti di errori e analisi di come influiscono sul risultato finale • Risultato finale delimitato • Tutti quei commenti che ritiene rilevanti per il rapporto.
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -20428,6 +17499,8 @@ Draft a report on your experience that includes:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
+
+
 
 <span class="atom-split" id="q150" data-atom="q150" data-title="Argentina 2005 Locale — Quesito 150" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Termodinamica,topic/thermodynamics,argomento/termodinamica,difficolta/5,multidisciplina/mono,object/calorimeter"></span>
 
@@ -20660,214 +17733,110 @@ ESQUEMA C
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PE34 Coefficiente di trasmissione totale acqua-crisso-acqua**
+**PE34 Coefficiente di trasmissione totale acqua-vetro-acqua**
 
-PE34. Città di Buenos Aires. Verde. 
+PE34. Città di Buenos Aires. Verde.
  
-Introduzione teorica 
-La differenza di temperatura tra due punti di un sistema provoca il passaggio di una quantità di 
-calore in senso di diminuzione delle temperature. Se la temperatura di ogni punto rimane
-In questo modo, la temperatura è sempre più elevata e la temperatura è più elevata.
-La temperatura di ogni punto è solo una funzione delle sue coordinate: t=f(x;y;z); in questo caso, il regime di 
-La trasmissione di calore si chiama stazionaria. 
-Invece, se la temperatura di ogni punto varia con le s coordinate e anche con il tempo, la temperatura varia con il tempo.
-La quantità di calore non viene trasmessa completamente, t=f(x;y;z;τ); in questo caso il regime è chiamato variabile. 
+Introduzione teorica La differenza di temperatura tra due punti di un sistema provoca il passaggio di una quantità di calore nella direzione delle temperature decrescenti. Se la temperatura di ciascun punto rimane invariabile nel tempo, la quantità di calore viene trasmessa interamente; di conseguenza, la temperatura di ciascun punto è funzione solo delle sue coordinate: t=f(x;y;z); in questo caso, il regime di trasmissione del calore è detto stazionario. Al contrario, se la temperatura di ciascun punto varia con le coordinate e inoltre con il tempo, la quantità di calore non viene trasmessa interamente, t=f(x;y;z;τ); in questo caso il regime è detto variabile.
  
-Forme di trasmissione del calore 
-Conducere
-Si produce mediante lo scambio di energia cinetica molecolare. La trasmissione è effettuata senza variare le
-le posizioni relative delle particelle del corpo, sia esso solido, liquido o gas. Si effettua attraverso il 
-e che è prevalente nei solidi. L'espressione matematica nota come legge di Fourier, regola 
-Questo fenomeno: 
-∆Q                        σt 
----- = - λ x ∆S x  ---- 
-∆ζ                        σe 
-Dove: 
-λ = Coefficiente di guida 
-∆S = superficie di contatto 
-σe = spessore 
-∆Q = quantità di calore trasferita 
-σt = differenziale di temperatura 
-∆ζ = Tempo 
+Modalità di trasmissione del calore: conduzione. Si verifica per scambio di energia cinetica molecolare. La trasmissione avviene senza che variano le posizioni relative delle particelle del corpo, che sia solido, liquido o gassoso. Avviene attraverso lo stesso corpo e predomina nei solidi. L'espressione matematica nota come legge di Fourier governa questo fenomeno: ∆Q σt ---- = - λ x ∆S x ---- ∆ζ σe Dove: λ = coefficiente di conduzione ∆S = superficie di contatto σe = spessore ∆Q = quantità di calore trasferita σt = differenziale di temperatura ∆ζ = tempo
  
-Convezione
-Quando un corpo in stato fluido entra in contatto con una superficie solida la cui temperatura è
-La temperatura variabile è la temperatura del corpo, che varia in modo significativo.
-sia il loro peso relativo specifico, causando un spostamento della porzione che scambia calore, 
-creando un movimento nel fluido. Questo processo è chiamato convezione. L'espressione matematica 
-nota come legge di Newton, regge questo fenomeno:
-∆Q                       
----- = - h x ∆S x  (t2-θ2) 
-∆ζ                        
+Convezione Quando un corpo in stato fluido entra in contatto con una superficie solida la cui temperatura è diversa dalla propria, si verifica uno scambio di calore che farà variare il suo stato termico e quindi il suo peso specifico relativo, provocando uno spostamento della porzione che scambia calore e creando un movimento nel fluido. Questo processo è chiamato convezione. L'espressione matematica nota come legge di Newton governa questo fenomeno: ∆Q ---- = - h x ∆S x (t2-θ2) ∆ζ
  
-Dove: 
-h = Coefficiente di convezione 
+Dove: h = coefficiente di convezione
 
  
  
-∆S = superficie di contatto 
-∆Q = quantità di calore trasferita 
-∆ζ = Tempo 
-(t2-θ2) = differenziale di temperatura 
+∆S = Superficie di contatto ∆Q = Quantità di calore trasferita ∆ζ = Tempo (t2-θ2) = Differenziale di temperatura
  
-Trasmissione di calore attraverso un muro indefinito di facce parallele e piane. 
-Quando due fluidi di temperatura θ1 e θ2 sono uniformi, essendo θ1 > θ2 separati da un muro di 
-spessore e come indicato in figura 1, la quantità di calore trasmessa attraverso il muro da 
-unità di tempo su una superficie si può scrivere: 
-∆Q                       
----- = k x ∆S x  (θ1 -θ2) 
-∆ζ                        
-dove 
-k = Coefficiente di trasmissione totale 
-∆S = superficie di contatto 
-∆Q = quantità di calore trasferita 
-∆ζ = Tempo 
-(θ1 -θ2) = differenziale di temperatura 
+Trasmissione del calore attraverso un muro indefinito dalle facce parallele e piane. Quando due fluidi a temperatura uniforme θ1 e θ2, con θ1 > θ2, sono separati da un muro di spessore e come quello indicato nella figura 1, la quantità di calore trasmessa attraverso il muro per unità di tempo su una superficie può essere espressa come: ∆Q ---- = k x ∆S x (θ1 - θ2) ∆ζ, dove k = coefficiente di trasmissione totale, ∆S = superficie di contatto, ∆Q = quantità di calore trasferita, ∆ζ = tempo, (θ1 - θ2) = differenza di temperatura.
  
-(Questo è correlato ai coefficienti di conduzione del muro λ e di convezione apparente di 
-le superfici.) 
+(Ciò è correlato ai coefficienti di conduzione della parete λ e di convezione apparente delle superfici.)
  
-- Il raffreddamento di un corpo.
-Se si ha un corpo di superficie S e massa m con una temperatura superficiale iniziale tc e si lo 
-immerge nel seno di un fluido infinito a temperatura uniforme θ, se si rivela che tc > θ il corpo 
-si raffredderebbe, seguendo nel tempo la legge mostrata nella figura 2, e la cui espressione matematica
-si deduce di seguito 
+Raffreddamento di un corpo Se si ha un corpo di superficie S e massa m con una temperatura superficiale iniziale tc e lo si immerge in un fluido infinito a temperatura uniforme θ, se dovesse risultare che tc > θ, il corpo si raffredderebbe, seguendo nel tempo la legge mostrata nella figura 2, la cui espressione matematica si deduce di seguito
  
-Si pone un equilibrio, sapendo che il calore ceduto dal corpo è totale ed esclusivamente ricevuto.
-per il fluido: 
+Proponiamo un bilancio, sapendo che il calore ceduto dal corpo è ricevuto in modo totale ed esclusivo dal fluido:
  
-- m (massa) x C (calore specifico) x dt (diferenziale di temperatura) = hap (coefficiente di trasmissione 
-apparente) x S (superficia) x (t- θ) x dζ (diferenziale di tempo) 
+- m (massa) x C (calore specifico) x dt (differenziale di temperatura) = hap (coefficiente di trasmissione
+apparente) x S (superficie) x (t- θ ) x dζ (differenziale di tempo)
  
-Ordine le variabili: 
+Ordinando le variabili si ottiene:
  
-dt hap x S x dζ 
---------  =  -  --------------- 
- (t- θ )                  m 
+dt hap x S x dζ -------- = - --------------- (t- θ ) m
  
-Integrando entrambi i membri tra t0 e t: 
+Integrando entrambi i membri tra t0 e t:
  
-t 
+t
  
-                       ζ 
+ζ
  
-dt hap x S x dζ 
+dt hap x S x dζ
  
---------  =  -  -----------  
+-------- = - -----------
   
- (t- θ )                  m 
+(t- θ ) m
  
-t0  
+t0
  
-                     ζ0 
-Applicando l'antilogaritmo su entrambi gli arti, operando matematicamente, possiamo arrivare alla
-la seguente espressione: 
+ζ0 Applicando l'antilogaritmo a entrambi i membri e operando matematicamente, possiamo giungere alla seguente espressione:
  
-∆Q                               ∆Q 
----- = hap x S x (t -ta) = ------ 
-∆ζ                                ∆ζ    ζ1                 
+∆Q ∆Q ---- = hap x S x (t -ta) = ------ ∆ζ ∆ζ ζ1
  
  
 
  
  
-Materiali da utilizzare: 
+Materiali da utilizzare:
  
-1 calorimetro con copertura 
-2 termometri
-1 pallone di 50 ml 
-Quantità di acqua necessaria 
-1 tappo di gomma 
-1 Tripiede
-1 pinza con noci 
-1 Mechero 
-1 Tessuto metallico 
-Foli millimetrici 
-1 Cronometro 
-1 prova di 1 L 
-1 bicchiere di precipitati 500 ml 
-Servetti di carta
-1 calibro 
+1 calorimetro con coperchio, 2 termometri, 1 pallone da 50 ml, acqua in quantità necessaria, 1 tappo di gomma, 1 treppiede, 1 pinza con dado, 1 becco Bunsen, 1 rete metallica, fogli millimetrati, 1 cronometro, 1 provetta da 1 L, 1 becher da 500 ml, tovaglioli di carta, 1 calibro
  
-Obiettivo del pratico 
-Determinare il coefficiente di trasmissione totale acqua  vetro - acqua 
+Obiettivo della prova pratica: determinare il coefficiente di trasmissione totale acqua – vetro - acqua
  
-Sviluppo pratico: 
+Sviluppo Pratico:
  
-1- Si inserisce acqua nel caloriometro, la quantità necessaria per immergere il pallone,
-si misura la quantità di acqua immessa e si prende la temperatura (ta) 
-2- Riempi il pallone di 50 ml di acqua, chiudile con un tappo che supporta un termometro,
-precauzione: il bulbo rimanga al centro della palla. 
-3- Si riscaldano in bagno Maria, fino a una temperatura superiore a 95 °C, si ritira dal bagno Maria, si
-Se seccato, viene messo nel calometro. Gli elementi devono essere disposti come dimostrato dal
-schema C. 
-Precauzioni: 
-a) L'acqua del calometro deve coprire completamente la palla.
-b) Le lampadine dei termometri devono essere uguali.
-c) Il termometro del calometro deve essere il più vicino possibile al calometro senza toccarlo.
-4- il momento in cui la palla viene inserita nel caloriometro, il cronometro viene avviato. 
-Non deve agitarsi. Le letture dei due termometri sono riportate a intervalli di 30 secondi fino al
-Il momento in cui la differenza di temperatura del pallone e della temperatura del calometro è intorno
-di 2 gradi. 
-5- Si misura con calibro il diametro della palla (D). (Fare varie misurazioni e misurare, avere in
-quanto è errore di misura) 
+1- Se si introduce acqua all'interno del calorimetro, nella quantità necessaria affinché il pallone rimanga immerso, si misura la quantità d'acqua introdotta e si rileva la temperatura (ta). 2- Si riempie il pallone con 50 ml di acqua, lo si chiude con un tappo che sostiene un termometro, facendo attenzione che il bulbo del termometro si trovi al centro del pallone. 3- Si riscalda a bagnomaria fino a una temperatura superiore a 95 °C, lo si toglie dal bagnomaria, lo si asciuga e lo si colloca nel calorimetro. Gli elementi dovranno essere disposti come mostra lo schema C. Precauzioni:
+a) L'acqua del calorimetro deve coprire completamente il pallone
+b) I bulbi dei termometri devono trovarsi alla stessa altezza
+c) Il termometro del calorimetro deve trovarsi il più vicino possibile al calorimetro senza toccarlo.
+4- Nel momento in cui la palla viene introdotta nel calorimetro, si avvia il cronometro. Non va agitata. Si registrano le letture dei due termometri a intervalli di 30 secondi fino al momento in cui la differenza di temperatura tra la palla e la temperatura del calorimetro sia di circa 2 gradi. 5- Si misura con un calibro il diametro della palla (D). (Effettuare diverse misurazioni e calcolarne la media; tenere conto dell'errore di misurazione)
  
-Sviluppo teorico 
-1- Con la tabella di valori ζ vs. Tb. (temperature della palla) e tc (temperature del caloriometro) si
-tracciano nello stesso grafico il raffreddamento della palla e il riscaldamento del calometro. 
-2- Per un istante ζ1 si può sollevare la seguente equazione di trasmissione di calore per convezione 
-secondo: 
-∆Q                       
----- = k x ∆S x  (tb-tc) i  
-∆ζ               
-dove k è il coefficiente di trasmissione totale di acqua  vetro - acqua 
-3- Per lo stesso istante ζ1 si può formulare un'equazione calorimetrica secondo: 
-∆Q                        
+Sviluppo teorico 1- Con la tabella dei valori ζ vs. Tb (temperature della sfera) e tc (temperatura del calorimetro) si tracciano, nello stesso grafico, il raffreddamento della sfera e il riscaldamento del calorimetro. 2- Per un istante ζ1 si può formulare la seguente equazione di trasmissione del calore per convezione secondo: ∆Q ---- = k x ∆S x (tb-tc) i ∆ζ dove k è il coefficiente di trasmissione totale acqua – vetro – acqua 3- Per lo stesso istante ζ1 si può formulare un'equazione calorimetrica secondo: ∆Q
  
-             σt 
----- = massa acqua x calore specifico acqua x ---- 
-∆ζ                         
+σt ---- = massa acqua x Calore specifico acqua x ---- ∆ζ
  
-             σζ     i 
+σζ i
  
 
  
  
-4- Pareggiando membro a membro e effettuando il corrispondente sgorgamento del coefficiente K se
-ottiene: 
+4- Uguagliando membro a membro e effettuando la relativa isolazione del coefficiente K si ottiene:
  
  
  
-          σt 
-massa acqua x Calore specifico acqua x ---- 
+σt massa acqua x calore specifico acqua x ----
  
  
  
-          σζ 
-k = ---------------------------------------------------  
+σζ k = ---------------------------------------------------
  
            
  
-S x (tb-tc)  
+S x (tb-tc)
  
-5- La differenza di temperatura (tb-tc) e la derivata σt possono essere misurate sul grafico 
-o si calcola a partire dal tabella dei valori. 
-              ---   
+5- La differenza di temperatura (tb-tc) e la derivata σt possono essere misurate sul grafico o calcolate a partire dalla tabella dei valori.
  
  
  
  
  
-               σζ  
-6- La superficie S è calcolata con: 
-S = π x r 2 
+σζ 6- La superficie S si calcola con: S = π x r²
  
-7- Calcolato K 
+7- Si calcola K
  
-8- Determinare l'errore di K. 
+8- Determinare l'errore di K.
  
  
-ESCEMO C
+SCHEMA C
 
 
 <!--fig:start-->
@@ -21042,6 +18011,10 @@ DIAGRAM C
 ![[cuadernillo_2005_p92_f2.png]]
 ![[cuadernillo_2005_p92_f3.png]]
 <!--fig:end-->
+**Topic:** [[Thermodynamics]]
+**Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Calorimeter (object)|Calorimeter]]
 
 
 
@@ -21094,30 +18067,21 @@ Conclusión: …………….
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PE35 Spinta dei liquidi (risorsa)**
+**PE35 Spinta dei liquidi (molla)**
 
-PE35. Eduardo Castex, La Pampa. Blu. 
+PE35. Eduardo Castex, La Pampa. Azul.
  
-Tema: Spinta dei liquidi 
-Materiale necessario: 1 gomma o banda di plastica - Risorsa 
+Tema: Spinta dei liquidi Materiale necessario: 1 gomma o fascia di plastica - Molla
  
-3 bullo o nocciolo 
+3 bulloni o dadi
  
-1 bilancia 
+1 bilancia
  
-1 contenitore di acqua 
+1 recipiente con acqua
  
-1 regola 
-La ricerca è stata effettuata per determinare il livello di impulso che i corpi ricevono quando si immerge.
-in un liquido. 
+1ª Regola: con gli elementi disponibili, si tratta di determinare la spinta che i corpi ricevono quando vengono immersi in un liquido.
  
-Peso in gr. 
-- Long. En 
-cm. - Aereo .
-- Long. En 
-cm. - L'acqua. 
-- Long. 
-Spingete. 
+Peso in g. Lunghezza in cm. Aria: lunghezza in cm. Acqua: lunghezza: spinta.
  
  
  
@@ -21167,7 +18131,9 @@ Conclusion: …………….
 **Objects:** [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
-<span class="atom-split" id="q152" data-atom="q152" data-title="Argentina 2005 Locale — Quesito 152" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Elettromagnetismo,topic/circuits,argomento/elettromagnetismo,difficolta/3,multidisciplina/multi,object/resistor,object/calorimeter"></span>
+
+
+<span class="atom-split" id="q152" data-atom="q152" data-title="Argentina 2005 Locale — Quesito 152" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Elettromagnetismo,topic/circuits,argomento/elettromagnetismo,difficolta/3,multidisciplina/multi,object/resistor,object/calorimeter,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -21217,36 +18183,21 @@ c) Analice las fuentes de posibles errores y determine el error del resultado.
 
 **PE36 Resistenza elettrica di un riscaldatore**
 
-PE36. Città di Córdoba. Blu. 
+PE36. Ciudad de Córdoba. Azzurro.
  
-Determinare la resistenza elettrica di un riscaldatore. 
+Determinare la resistenza elettrica di un riscaldatore.
  
-Elementi: 
-Fuore di 12 Volt 
-Mechero di Bunsen 
-Caldaio elettrico 
-Tripiede
-La piastra di Amianto 
-Termodermico
-Calorimetro 
-Cronometro
-Vaso di graduazione 
-Acqua
+Elementi: Alimentatore da 12 volt, Becco Bunsen, Riscaldatore elettrico, Treppiede, Piastra di amianto, Termometro, Calorimetro, Cronometro, Provetta graduata, Acqua
  
-Requisiti: 
+Requisiti:
  
-- Potrà usare solo gli elementi forniti, carta, lapislatura, calcolatore. 
-- alla fine del lavoro deve presentare un rapporto che include i seguenti punti: 
-a) Determinazione della capacità termico del calorimetro. Utilizzare la macchia per riscaldare 
-La temperatura di calorifera è di circa
-equilibrio. Calcola il calore fornito dall'acqua in ogni caso. 
-Grafica la funzione ∆Q x ∆To del Calorimetro. Analizzare il grafico e ottenere conclusioni. 
-b) Determinazione della resistenza elettrica di un riscaldatore. Per diverse masse d'acqua 
-Se si trovano le variazioni di temperatura, misurare e graficare le variazioni di temperatura in funzione del calorilitore.
-tempo. Controlla il grafico. 
-Determina la potenza del riscaldatore dal calore fornito. Poi determina la
-Resistenza elettrica. Sconcludete qualcosa. 
-c) analizzare le fonti di eventuali errori e determinare l'errore del risultato.
+- Potrà utilizzare solo gli elementi forniti: carta, penna, calcolatrice.
+- Al termine del lavoro, dovrà presentare una relazione che includa i seguenti punti:
+a) Determinazione della capacità termica del calorimetro. Utilizzare la fiamma per riscaldare
+Diverse masse d'acqua, che poi collocherà nel calorimetro, raggiungendo la temperatura di equilibrio. Calcoli il calore fornito dall'acqua in ciascun caso. Tracci il grafico della funzione ∆Q x ∆Tº del calorimetro. Analizzi il grafico e tragga delle conclusioni.
+b) Determinazione della resistenza elettrica di un riscaldatore. Per diverse masse d'acqua
+Una volta collocate nel calorimetro, misuri e rappresenti graficamente le variazioni di temperatura in funzione del tempo. Analizzi il grafico. Determini la potenza del riscaldatore a partire dal calore fornito. Successivamente, determini la resistenza elettrica. Tragga delle conclusioni.
+c) Analizzi le fonti di eventuali errori e determini l'errore del risultato.
 
 **Topic:** [[Circuits]], [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -21279,6 +18230,8 @@ c) Analyze the sources of possible errors and determine the error in the result.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** [[Resistor (object)|Resistor]], [[Calorimeter (object)|Calorimeter]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
+
+
 
 <span class="atom-split" id="q153" data-atom="q153" data-title="Argentina 2005 Locale — Quesito 153" data-tags="kg/prova,paese/Argentina,comp/Argent,cluster/Fluidi,topic/fluid-mechanics,argomento/fluidi,difficolta/4,multidisciplina/multi,object/tank-container"></span>
 
@@ -21450,7 +18403,7 @@ g = ∆V / ∆t = (V2-V1) / t1-2 =
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Continuity Equation (metodo)|Continuity Equation]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
 
 
@@ -21552,6 +18505,10 @@ v. Calcolo dell'accelerazione "g" di gravità g = ∆V / ∆t = (V2-V1) / t1-2 =
 ![[cuadernillo_2005_p95_f3.png]]
 ![[cuadernillo_2005_p95_f4.png]]
 <!--fig:end-->
+**Topic:** [[Fluid Mechanics]]
+**Metodi:** [[Continuity Equation (metodo)|Continuity Equation]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -21649,3 +18606,7 @@ v. Calculation of the acceleration "g" of gravity g = ∆V / ∆t = (V2-V1) / t1
 ![[cuadernillo_2005_p95_f3.png]]
 ![[cuadernillo_2005_p95_f4.png]]
 <!--fig:end-->
+**Topic:** [[Fluid Mechanics]]
+**Metodi:** [[Continuity Equation (metodo)|Continuity Equation]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]

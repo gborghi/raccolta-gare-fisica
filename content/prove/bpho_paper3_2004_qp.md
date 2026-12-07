@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="BPhO 2004 — Quesito 1" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/pipe-tube,object/point-charge,object/gas,object/cylinder,object/piston"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="BPhO 2004 — Quesito 1" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/pipe-tube,object/point-charge,object/gas,object/cylinder,object/piston,topic/fluid-mechanics,topic/magnetism,topic/kinetic-theory"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -206,181 +206,67 @@ Total 40
 **Topic:** [[Fluid Mechanics]], [[Magnetism]], [[Kinetic Theory]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Point Charge (object)|Point Charge]], [[Gas (object)|Gas]], [[Cylinder (object)|Cylinder]], [[Piston (object)|Piston]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Point Charge (object)|Point Charge]], [[Gas (object)|Gas]], [[Cylinder (object)|Cylinder]], [[Piston (object)|Piston]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1qhh7PVXxTDJ9zzDPBL1IbisfHPdpVdFr/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Q1
-In questa domanda vi viene chiesto di fare stime e ipotesi motivate. Questi devono essere chiaramente
-- E' stato detto.
+Q1 In questa domanda ti viene chiesto di formulare stime e ipotesi motivate. Queste devono essere dichiarate chiaramente.
 a)
-(i) Insensatamente accendo il rubinetto quando la testa della doccia sta appoggiata sul pavimento - la flessibilità
-La pipa si batte come un serpente di Berserk. Spiega questo comportamento.
+(i) Stupidamente, apro il rubinetto della doccia quando la testina della doccia è appoggiata a terra: il tubo flessibile si agita furiosamente come un serpente impazzito. Spiega questo comportamento.
  [2]
-- il tubo di giardino è lungo 50 m e collegato a un rubinetto. E' poi accesa. Chiudo parzialmente .
-il buco che emette l'acqua. L'acqua scorre più velocemente. - Perché? - Perché? [2]
-(iii) Come posso misurare l'aumento della velocità dell'acqua?
+(ii) Il tubo da giardino è lungo 50 m ed è collegato a un rubinetto. Poi si apre il rubinetto. Chiudo parzialmente il foro da cui esce l'acqua. L'acqua sgorga fuori più velocemente. Perché? [2] (iii) Come potrei misurare l'aumento della velocità dell'acqua, se ho a disposizione solo un righello?
  [2]
 
 b)
 
-Protone del Sole
-N
-Terra
-North Geographic
-- Polio.
-Linea di campo magnetico, B.
-Figura 1.1
+Protone dal Sole N Polo geografico nord della Terra. Linea di campo magnetico, B. Figura 1.1
 
-(i) La figura 1.1 mostra una sezione trasversale della Terra e una linea tipica del campo magnetico. Un protone
-dal Sole è mostrato avvicinarsi alla Terra. Segna il percorso del protone. Quali effetti
-possono essere osservati quando questi protoni raggiungono l'atmosfera terrestre. [2.2]
+(i) La Figura 1.1 mostra una sezione trasversale della Terra e una tipica linea di campo magnetico. È mostrato un protone proveniente dal Sole che si avvicina alla Terra. Disegna lo schizzo della traiettoria del protone. Quali effetti si possono osservare quando questi protoni raggiungono l'atmosfera terrestre? [2.2]
 
-(ii) Particella carica, massa m, carica q, che viaggia in un cerchio di raggio r in un campo magnetico B a
-gli angoli rettissimi verso il piano del cerchio emettono radiazioni elettromagnetiche di frequenza f, dove f è
-data da
-m
-Bq
-f
-$\pi$
-2
-=
-.
-Mostrare che questo è uguale alla frequenza di rotazione della particella carica che ruota in un piano a
-angoli rettissimi verso la direzione del movimento.
+(ii) Una particella carica, di massa m e carica q, che si muove lungo una circonferenza di raggio r in un campo magnetico B perpendicolare al piano della circonferenza, emette radiazione elettromagnetica di frequenza f, dove f è data da m Bq f $\pi$ 2 = . Dimostrare che questa è uguale alla frequenza di rotazione della particella carica che ruota in un piano perpendicolare alla direzione del moto.
 
  [2]
 
-(iii) La velocità del protone è di 2
-m s
-5
-10
-1. $\times$
--1 e la densità del campo magnetico, B, è di 1,0 $\mu$ T.
-Calcolare la frequenza delle onde elettromagnetiche emesse.
+(iii) La velocità del protone è 2 m s 5 10 1. $\times$ -1 e la densità di flusso magnetico, B, è 1.0 $\mu$ T. Calcolare la frequenza delle onde elettromagnetiche emesse.
  [1]
 
 c)
 Figura 1.2
 
-La figura 1.2 mostra il diagramma di circuito necessario per testare un dispositivo a tre terminali, D. Si è rilevato che
-entro i limiti di funzionamento del dispositivo che:
-b
-c
-kI
-I =
-,
-dove k è una costante. La formula è valida solo se Ib > 0.
-D
-Ic
-+5V
-Ib
-0
-Ie
-3
+La Figura 1.2 mostra lo schema del circuito necessario per testare un dispositivo a tre terminali, D. Si osserva che, entro i limiti di funzionamento del dispositivo, vale: b c kI I = , dove k è una costante. La formula è valida solo se Ib > 0. D Ic +5V Ib 0 Ie 3
 
-(i)
-Scrivi una relazione tra le tre correnti.
+(i) Scrivi una relazione tra le tre correnti.
 
  [2]
-(ii)
-Come si modifica il circuito in modo che un piccolo cambiamento p d $\pm$
-in
-v
-$\delta$
-, (dove
-V
-vin
-5
-<<
-$\delta$
-) ha dato un tasso di variazione molto maggiore,
-fuori
-v
-$\delta$
-- E' fuori?
+(ii) Come modificheresti il circuito affinché una piccola variazione di p d $\pm$ in v $\delta$, (dove V vin 5 << $\delta$), producesse una variazione di p d, out v $\delta$, out molto più grande?
 
  [7]
 
 d)
-Secondo la teoria cinetica dei gas per un gas perfetto:
-2
-3
-1 c
-p
-$\rho$
-=
- ,
-dove p è la pressione del gas, $\rho$ è la densità del gas e c è la media quadrata radicale
-velocità delle molecole di gas.
+Secondo la teoria cinetica dei gas per un gas perfetto: 2 3 1 c p $\rho$ = , dove p è la pressione del gas, $\rho$ è la densità del gas e c è la velocità quadratica media delle molecole del gas.
 
-Trova un'espressione del tasso di perdita di un gas da un piccolo buco, area di sezione trasversale a, in un
-contenitore cubo, lato I,
-a
->>
-l
-.
+Trovare un'espressione per la velocità di fuoriuscita di un gas da un piccolo foro di area della sezione trasversale a, all'interno di un contenitore cubico di lato l, con a >> l.
 
  [5]
 
-Un cilindro contenente elio ha un diametro di 300 mm e una lunghezza di 1,5 m. La pressione
-di gas contenuto nel cilindro è di 10 atmosfere sopra la pressione atmosferica ambientale. C'è una piccola
-buco nel pistone, di diametro 2 mm. Calcolare il tasso di calo della pressione nel cilindro
-se si presume che l'espansione sia isotermica. [3]
+Un cilindro che contiene elio ha un diametro di 300 mm e una lunghezza di 1,5 m. La pressione del gas all'interno del cilindro è superiore di 10 atmosfere rispetto alla pressione dell'aria ambiente. Il pistone presenta un piccolo foro di 2 mm di diametro. Calcolare la velocità di diminuzione della pressione all'interno del cilindro supponendo che l'espansione sia isoterma. [3]
 
 e)
 
-Figura 1.3,
-Piccolo emisfero
-Superficie del
-terreno umido.
-$\delta r$
-Vstrike
-r
-a
+Figura 1.3, Superficie della piccola emisfera del terreno umido. $\delta r$ Vstrike r a
 
-La figura 1.3 mostra un diagramma di un modello teorico di luce che colpisce il terreno umido. Il
-Il potenziale costante del piccolo emisfero centrale, raggio a, è Vstrike. A una distanza molto lunga
-lontano, dalla regione in cui il fulmine colpisce la Terra, il potenziale di un punto in e su
-la Terra è zero. Il raggio dell'emisfero nella figura 1.3 è r e un'emisfera sottile
-con un di spessore $\delta r$, di raggio r. Si può presumere che la specificità di resistenza dell'umidità
-La superficie della terra è molto inferiore a quella dell'aria e che la corrente fluisce radialmente attraverso il
-- L'emisfero. Si presume una simmetria sferica su e sotto il suolo.
-Sketch grafici (i) la densità di corrente $\sigma$, (ii) il gradiente potenziale E, rispetto a r il radial
-Distanza dal centro.
-Mostra che per una piccola variazione di r, $\delta r$, vi è una piccola variazione del potenziale $\delta V$, data da:
-r
-r
-K
-V
-$\delta$
-$\pi$
-$\rho$
-$\delta$
-2
-2
-$-$
-=
-,
-dove $\rho$ è la resistenza specifica della terra (Ω m) e K è una costante. Cos'è la fisica
-significato di K?
+La Figura 1.3 mostra un diagramma di un modello teorico di un fulmine che colpisce il terreno umido. Il potenziale costante dell'emisfero centrale di piccole dimensioni, di raggio a, è Vstrike. A una distanza molto grande, a partire dalla regione in cui il fulmine colpisce la Terra, il potenziale di un punto all'interno e sulla superficie della Terra è nullo. Il raggio dell'emisfero nella Figura 1.3 è r, e una sottile guscio emisferico, di raggio r, ha spessore $\delta r$. Si può supporre che la resistività specifica del terreno umido sia molto minore di quella dell'aria e che la corrente fluisca radialmente attraverso l'emisfero. Si deve assumere la simmetria sferica sulla superficie del terreno e al di sotto di essa. Disegna a mano libera i grafici (i) della densità di corrente $\sigma$, (ii) del gradiente di potenziale E, in funzione di r, la distanza radiale dal centro. Dimostra che, per una piccola variazione di r, $\delta r$, si ha una piccola variazione di potenziale $\delta V$, data da: r r K V $\delta$ $\pi$ $\rho$ $\delta$ 2 2 $-$ = , dove $\rho$ è la resistività specifica della Terra (Ω m) e K è una costante. Qual è il significato fisico di K?
 
 [3]
-In questo modo o in altro modo trovare un'espressione del potenziale con la distanza dal centro della
-Strike e schizzo V(r) contro r.
+Quindi, o in altro modo, trova un'espressione per il potenziale in funzione della distanza dal centro della scarica e traccia un grafico di V(r) in funzione di r.
 
 [4]
-In un rapporto di giornale si diceva che un fulmine colpì un campo dove c'era un gregge
-La maggior parte delle mucche sono state uccise. Tuttavia in un altro incidente fulmine ha colpito un rugby
-lanciare mentre la partita era in corso. Tutti, tranne uno, erano feriti.
-- Sono scioccato. L'uomo ferito si è ripreso. Suggerire una ragione fisica per le diverse cure mediche
-Gli effetti dei due incidenti.
+In un articolo di giornale si affermava che un fulmine aveva colpito un campo in cui si trovava una mandria di mucche, e che la maggior parte delle mucche era stata uccisa. Tuttavia, in un altro incidente, un fulmine aveva colpito un campo da rugby mentre era in corso una partita. Tutti i giocatori, tranne uno, erano illesi, sebbene sotto shock. L'uomo ferito si è ripreso. Suggerisca una ragione fisica per gli effetti medici diversi nei due incidenti.
 
 [3]
-Complessivamente 40
-4
+Totale 40 4
 
 
 <!--fig:start-->
@@ -389,22 +275,22 @@ Complessivamente 40
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/BPhO_Paper3_2004_QP/BPhO_Paper3_2004_QP_p2_f2.png]]
-*circuito dispositivo a tre terminali D *
+*circuito dispositivo a tre terminali D*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/BPhO_Paper3_2004_QP/BPhO_Paper3_2004_QP_p3_f3.png]]
-* modello emisferico fulmine su terreno bagnato *
+*modello emisferico fulmine su terreno bagnato*
 <!--fig:end-->
 
 **Topic:** [[Fluid Mechanics]], [[Magnetism]], [[Kinetic Theory]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Point Charge (object)|Point Charge]], [[Gas (object)|Gas]], [[Cylinder (object)|Cylinder]], [[Piston (object)|Piston]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]], [[Point Charge (object)|Point Charge]], [[Gas (object)|Gas]], [[Cylinder (object)|Cylinder]], [[Piston (object)|Piston]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1qhh7PVXxTDJ9zzDPBL1IbisfHPdpVdFr/view)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="BPhO 2004 — Quesito 2" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/resistor,object/battery"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="BPhO 2004 — Quesito 2" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/resistor,object/battery,topic/circuits"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -468,49 +354,27 @@ i1
 
 Q2
 a)
-Come alterano le correnti elettriche nei bracci di una rete, contenente resistenti e batterie,
-se le connessioni a tutte le batterie sono invertite?
+In che modo cambiano le correnti elettriche nei bracci di una rete che contiene resistori e batterie, se le connessioni a tutte le batterie vengono invertite?
 
 b)
-Nella figura 2.1 tutte le resistenze hanno resistenza R e la cella ha un emf di E. Le correnti
-indicati nei bracci sono i1, i2, i3, i4, i5 e i6.
-(i)
-Invertendo la polarità dei terminali della batteria, dedurre, utilizzando un argomento di simmetria, due
-Le relazioni tra le correnti.
-(ii) Mostra che i1, = 0.
-(iii)
-Determina i1, i2 e i6.
+Nella Figura 2.1, tutte le resistenze hanno valore R e la pila ha una forza elettromotrice E. Le correnti indicate nei rami sono i1, i2, i3, i4, i5 e i6. (i) Invertendo la polarità dei morsetti della batteria, deduci, mediante un ragionamento di simmetria, due relazioni tra le correnti. (ii) Dimostra che i1 = 0. (iii) Determina i1, i2 e i6.
 
 E
 
-(i)
-Invertendo la polarità dei terminali della batteria, dedurre, con le opportune
-La relazione è stata approvata dal Consiglio.
-(ii)
-Determinare un valore di i1 in termini di E e R.
-(iii)
-Calcolare la resistenza totale X attraverso la cellula in termini di R.
-Figura 2.1
-i2
+(i) Invertendo la polarità dei morsetti della batteria, deduci, con una spiegazione adeguata, le relazioni tra le correnti. (ii) Determina un valore di i1 in funzione di E e R. (iii) Calcola la resistenza totale X ai capi della cella in funzione di R. Figura 2.1 i2
 c)
-Nel circuito mostrato alla figura 2.2, tutte le resistenze hanno una resistenza R
-Figura 2.2
-i4
-i1
-i3
-i5
-i1
+Nel circuito mostrato nella Figura 2.2, tutte le resistenze hanno un valore R. Figura 2.2 i4 i1 i3 i5 i1
 [20]
 5
 
 
 <!--fig:start-->
 ![[_attachments/BPhO_Paper3_2004_QP/BPhO_Paper3_2004_QP_p4_f4.png]]
-*resistori con batteri
+*rete di resistori con batteria Figura 2.1*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/BPhO_Paper3_2004_QP/BPhO_Paper3_2004_QP_p4_f5.png]]
-*rete pentagonale resistori Figura 2.2*
+*rete pentagonale di resistori Figura 2.2*
 <!--fig:end-->
 
 **Topic:** [[Circuits]]
@@ -521,7 +385,7 @@ i1
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="BPhO 2004 — Quesito 3" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/satellite,object/planet"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="BPhO 2004 — Quesito 3" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/satellite,object/planet,topic/gravitation,topic/oscillations-e-waves,topic/special-relativity"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -620,83 +484,27 @@ Observer
 
 <div class="qlang-split" data-lang="it"></div>
 
-Q3
-La questione riguarda un sistema di navigazione satellitare proposto.
+Q3 Questa domanda riguarda un sistema di navigazione satellitare proposto.
 
-(a) Un satellite orbita intorno alla Terra, a raggio RE, in un'orbita polare circolare con un periodo, T, e un
-altezza, h, sopra la superficie terrestre. Trova h in termini di T.
-b) Segnare un'orbita del satellite su una mappa di proiezione Mercator della Terra e
-orbite successive in un momento $\tau$ successivo. T < 24 ore e $\tau>T$.
+(a) Un satellite orbita attorno alla Terra, con raggio RE, in un'orbita polare circolare con periodo T e un
+altezza, h, sopra la superficie terrestre. Determina h in funzione di T.
+(b) Disegna uno schizzo dell'orbita del satellite su una mappa approssimativa della Terra in proiezione Mercatore, e a
+Orbita successiva dopo un intervallo di tempo di $\tau$. T <24 ore e $\tau>T$.
 
-c) Il satellite trasmette una frequenza radio. Questa frequenza è monitorata da un atomo
-- L'orologio.
-Sosteniamo che questa frequenza sarà osservata da un osservatore sulla
-Terra come f dove
-$\theta$
-cos
-c
-v
-f
-f
-f
-o
-o $\pm$
-=
-,
-v è la velocità del satellite e $\theta$ è l'angolo tra il satellites istantaneo
-direzione e l'osservatore, figura 3.1. Supponiamo che v<<c dove c è la velocità della luce.
-d) Un satellite in bassa orbita è monitorato da un osservatore a latitudine 0o e longitudine di
-0o. Segna un grafico di
-,
-cos
+(c) Il satellite emette una frequenza radio fo. Questa frequenza è monitorata da un atomico
+orologio. Dimostrare partendo dai primi principi che un osservatore sulla Terra osserverà questa frequenza come f, dove $\theta$ cos c v f f f o o $\pm$ = , v è la velocità del satellite e $\theta$ è l'angolo tra la direzione istantanea del satellite e l'osservatore, Figura 3.1. Si assuma v<<c, dove c è la velocità della luce.
+(d) Un satellite in orbita bassa è monitorato da un osservatore a una latitudine di 0° e a una longitudine di
+0°. Disegna un grafico di , cos
 
-dove
-,
-$\theta$
-c
-v
-f
-f
-f
-o
-=
-$\Delta$
-$\Delta$
-contro il tempo, t, come il satellite
-- i) avvicinamenti ii) passano oltre e iii) scompaiono dall'osservatore.
-(e) Trova espressioni per asintot e punti di svolta sul grafico.
-f) L'osservatore si muove verso est. L'altezza del satellite è di 200 km. Qual è l' effetto
-sulla frequenza dei segnali osservati quando il satellite si avvicina e si allontana
-tempo in cui il satellite passa sopra la posizione latitudine 0o e longitudine 0o?
-(g) La teoria speciale della relatività prevede che, oltre a uno qualsiasi degli effetti sopra indicati,
-gli orologi in movimento sembrano funzionare lentamente, cioè “
-2
-/
-1
-2
-2
-1
+dove , $\theta$ c v f f f o = $\Delta$ $\Delta$ in funzione del tempo, t, mentre il satellite (i) si avvicina, (ii) passa sopra e (iii) scompare all'osservatore.
+(e) Trova le espressioni per le asintoti e i punti di flesso sul tuo grafico.
+(f) L'osservatore si sposta di 1° verso est. L'altitudine del satellite è di 200 km. Qual è l'effetto sulla frequenza dei segnali osservati quando il satellite si avvicina e si allontana la prossima volta che il satellite passa sopra la posizione di latitudine 0° e longitudine 0°? (g) La teoria della relatività ristretta prevede che, oltre a uno qualsiasi degli effetti sopra indicati, gli orologi in movimento sembrano scorrere più lentamente, cioè “ 2 / 1 2 2 1
 
- $-$
-$\Delta\Xi$
-=
-$\Delta\Xi$
-c
-v
-osservato
- dove $\Xi$ è il tempo
-variabile, $\Delta\Xi$ è un intervallo temporale nel quadro inerziale dell'orologio e v è il relativo
-velocità dell'orologio rispetto all'osservatore. Qual è l'errore che si è verificato se
-le equazioni non relativistiche sono state presunte?
+$-$ $\Delta\Xi$ = $\Delta\Xi$ c v osservato, dove $\Xi$ è la variabile temporale, $\Delta\Xi$ è un intervallo di tempo nel sistema di riferimento inerziale dell'orologio e v è la velocità relativa dell'orologio rispetto all'osservatore. Quale errore si sarà verificato se si assumono equazioni non relativistiche?
 
 [20]
 
-$\theta$
-Traccia del satellite.
-Figura 3.1
-Superficie della Terra
-Osservatore
-6
+$\theta$ Traiettoria del satellite. Figura 3.1 Superficie della Terra Osservatore 6
 
 
 <!--fig:start-->
@@ -712,7 +520,7 @@ Osservatore
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="BPhO 2004 — Quesito 4" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/inclined-plane,object/sphere"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="BPhO 2004 — Quesito 4" data-tags="kg/prova,paese/UK,comp/BPhO,cluster/Meccanica,object/inclined-plane,object/sphere,topic/newtonian-mechanics,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -825,3 +633,7 @@ $\theta$ h
 ![[_attachments/BPhO_Paper3_2004_QP/BPhO_Paper3_2004_QP_p6_f9.png]]
 *sfera su piano inclinato due strati sfere*
 <!--fig:end-->
+**Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
+**Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Inclined Plane (object)|Inclined Plane]], [[Sphere (object)|Sphere]]

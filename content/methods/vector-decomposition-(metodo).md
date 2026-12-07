@@ -5,8 +5,6 @@ concept_id: method_vector_decomposition
 tags:
   - graph/method
 ---
-<img class="concept-icon" src="../static/concept-icons/vector-decomposition-metodo.svg" alt="" loading="lazy">
-
 
 
 *Method* — **1427** problemi/quesiti.

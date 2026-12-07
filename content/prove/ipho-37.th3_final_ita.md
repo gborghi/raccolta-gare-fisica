@@ -79,6 +79,7 @@ Find the required Mpix number $N$ that the CCD chip should have to ensure the op
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1wWTEH9nGvCM7ye_SeNbYjDx3_PFqFlZn/view)
+**Answer:** **≈823 Mpix (≈8·10² Mpix)** \* · *doubtful answer: deduced and checked against the official solution*
 
 
 
@@ -115,6 +116,7 @@ Sometimes photographers try to use the camera with the least possible aperture. 
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1wWTEH9nGvCM7ye_SeNbYjDx3_PFqFlZn/view)
+**Answer:** **F# = 11** \* · *doubtful answer: deduced and checked against the official solution*
 
 
 
@@ -186,18 +188,20 @@ Un uovo, preso direttamente dal frigorifero ad una temperatura $T_0 = 4\,°\text
 
 <div class="qlang-split" data-lang="en"></div>
 
-**A Hard-Boiled Egg**
+**A hard-boiled egg**
 
-An egg, taken directly from the refrigerator at a temperature $T_0 = 4\,°\text{C}$, is thrown into a saucepan containing water kept constantly at temperature $T_w = 100\,°\text{C}$.
+An egg, taken directly from the refrigerator at a temperature of $T_0 = 4\,°\text{C}$, is thrown into a small saucepan containing water that is kept constantly at a temperature of $T_w = 100\,°\text{C}$.
 
-**Data:**
-- Egg density: $\rho = 10^3$ kg m$^{-3}$
-- Specific heat capacity of the egg: $C = 4.2$ J K$^{-1}$ g$^{-1}$
-- Egg radius: $R = 2.5$ cm
-- Albumen coagulation temperature: $T_c = 65\,°\text{C}$
-- Thermal conductivity: $\kappa = 0.64$ W K$^{-1}$ m$^{-1}$
+**Data:** - Egg density: $\rho = 10^3$ kg m$^{-3}$ - Specific heat of the egg: $C = 4.2$ J K$^{-1}$ g$^{-1}$ - Egg radius: $R = 2.5$ cm - Albumin coagulation temperature: $T_c = 65\,°\text{C}$ - Thermal conductivity: $\kappa = 0.64$ W K$^{-1}$ m$^{-1}$
 
 **3.5** (0.5 pt) What is the amount of energy $E$ required to completely coagulate the egg?
+
+**Topic:** [[Thermodynamics]], [[Order-of-Magnitude Estimation]]
+**Metodi:** [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1wWTEH9nGvCM7ye_SeNbYjDx3_PFqFlZn/view)
+**Answer:** **≈1,7·10⁴ J** \* · *doubtful answer: deduced and checked against the official solution*
 
 
 
@@ -234,6 +238,7 @@ An egg (radius $R = 2.5$ cm, thermal conductivity $\kappa = 0.64$ W K$^{-1}$ m$^
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1wWTEH9nGvCM7ye_SeNbYjDx3_PFqFlZn/view)
+**Answer:** **≈2,5·10³ W/m²** \* · *doubtful answer: deduced and checked against the official solution*
 
 
 
@@ -270,6 +275,7 @@ An egg (radius $R = 2.5$ cm) is immersed in water at $T_w = 100\,°\text{C}$.
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1wWTEH9nGvCM7ye_SeNbYjDx3_PFqFlZn/view)
+**Answer:** **≈19 W** \* · *doubtful answer: deduced and checked against the official solution*
 
 
 
@@ -306,6 +312,7 @@ How long does it take to cook the egg to make it solid?
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1wWTEH9nGvCM7ye_SeNbYjDx3_PFqFlZn/view)
+**Answer:** **≈870 s (≈14,5 min)** \* · *doubtful answer: deduced and checked against the official solution*
 
 
 
@@ -361,6 +368,9 @@ Refer to the simplified curve of current pulse versus time between cloud and gro
 ![[_attachments/IPhO-37.Th3_final_ITA/IPhO-37.Th3_final_ITA_p2_f1.png]]
 *Lightning current pulse vs time*
 <!--fig:end-->
+**Topic:** [[Electrostatics]], [[Order-of-Magnitude Estimation]]
+**Metodi:** [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]], [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 
 
 
@@ -455,7 +465,7 @@ Per la circolazione sistemica, il flusso totale vale $D = 100$ cm$^3$ s$^{-1}$ p
 **Topic:** [[Fluid Mechanics]], [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]], [[Physical Modeling (metodo)|Physical Modeling]], [[Continuity Equation (metodo)|Continuity Equation]]
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1wWTEH9nGvCM7ye_SeNbYjDx3_PFqFlZn/view)
 
 
@@ -476,7 +486,7 @@ How many capillaries are there in the human body?
 **Topic:** [[Fluid Mechanics]], [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]], [[Physical Modeling (metodo)|Physical Modeling]], [[Continuity Equation (metodo)|Continuity Equation]]
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1wWTEH9nGvCM7ye_SeNbYjDx3_PFqFlZn/view)
 
 
@@ -496,17 +506,23 @@ Stesse condizioni del problema 3.12 (capillari in parallelo, $r = 4\,\mu$m, $L =
 **Topic:** [[Fluid Mechanics]], [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]], [[Continuity Equation (metodo)|Continuity Equation]]
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1wWTEH9nGvCM7ye_SeNbYjDx3_PFqFlZn/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Capillary vessels (continued)**
+**Capillaries (continued)**
 
-Same conditions as in problem 3.12 (capillaries in parallel, $r = 4\,\mu$ m, $L = 1$ mm, $\Delta p = 1$ kPa, $\eta = 4.5 \times 10^{-3}$ kg m$^{-1}$ s$^{-1}$, Poiseuille's law).
+Same conditions as in problem 3.12 (capillaries in parallel, $r = 4\,\mu$m, $L = 1$ mm, $\Delta p = 1$ kPa, $\eta = 4.5 \times 10^{-3}$ kg m$^{-1}$ s$^{-1}$, Poiseuille's law).
 
-**3.13** (0.5 pt) What is the velocity $v$ at which blood flows through a capillary vessel?
+**3.13** (0.5 pt) What is the $v$ velocity at which blood flows through a capillary vessel?
+
+**Topic:** [[Fluid Mechanics]], [[Order-of-Magnitude Estimation]]
+**Metodi:** [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]], [[Continuity Equation (metodo)|Continuity Equation]]
+**Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1wWTEH9nGvCM7ye_SeNbYjDx3_PFqFlZn/view)
 
 
 
@@ -536,16 +552,19 @@ Alla base di un grattacielo alto 1000 m, la temperatura esterna è $T_{\text{bot
 
 <div class="qlang-split" data-lang="en"></div>
 
-**A Skyscraper**
+A skyscraper
 
-At the base of a 1000 m high skyscraper, the external temperature is $T_{\text{bot}} = 30\,°\text{C}$. The goal is to estimate the external temperature $T_{\text{top}}$ at the top. Consider a thin layer of air (perfect nitrogen gas with adiabatic coefficient $\gamma = 7/5$) rising slowly to a height $z$, where the pressure is lower, and assume this layer expands adiabatically such that its temperature adjusts to that of the surrounding air.
+At the base of a 1000 m tall skyscraper, the outside temperature is $T_{\text{bot}} = 30\,°\text{C}$. The goal is to estimate the outside temperature $T_{\text{top}}$ at the top. Consider a thin layer of air (a perfect nitrogen gas with an adiabatic coefficient of $\gamma = 7/5$) that rises slowly to an altitude of $z$ where the pressure is lower, and assume that this layer expands adiabatically in such a way that its temperature comes to match the temperature of the surrounding air.
 
-**Data:**
-- Boltzmann constant: $k = 1.38 \times 10^{-23}$ J K$^{-1}$
-- Mass of a nitrogen molecule: $m = 4.65 \times 10^{-26}$ kg
-- Acceleration due to gravity: $g = 9.80$ m s$^{-2}$
+**Data:** - Boltzmann constant: $k = 1.38 \times 10^{-23}$ J K$^{-1}$ - Mass of a nitrogen molecule: $m = 4.65 \times 10^{-26}$ kg - Acceleration due to gravity: $g = 9.80$ m s$^{-2}$
 
-**3.14** (0.5 pt) What is the relative change in temperature $dT/T$ as a function of the relative change in pressure $dp/p$?
+**3.14** (0.5 pt) What is the value of the relative temperature change $dT/T$ as a function of the relative pressure change $dp/p$?
+
+**Topic:** [[Thermodynamics]], [[Order-of-Magnitude Estimation]]
+**Metodi:** [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]]
+**Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Gas (object)|Gas]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1wWTEH9nGvCM7ye_SeNbYjDx3_PFqFlZn/view)
 
 
 
@@ -570,11 +589,17 @@ Stesse condizioni del problema 3.14 (strato di aria che si espande adiabaticamen
 
 <div class="qlang-split" data-lang="en"></div>
 
-**A skyscraper (continued)**
+**A Skyscraper (continued)**
 
-Same conditions as problem 3.14 (adiabatic expansion of an air layer, nitrogen gas, $g = 9.80$ m s$^{-2}$, $m = 4.65 \times 10^{-26}$ kg, $k = 1.38 \times 10^{-23}$ J K$^{-1}$).
+Same conditions as in problem 3.14 (layer of air expanding adiabatically, nitrogen gas, $g = 9.80$ m s$^{-2}$, $m = 4.65 \times 10^{-26}$ kg, $k = 1.38 \times 10^{-23}$ J K$^{-1}$).
 
-**3.15** (0.5 pt) Express the pressure difference $dp$ as a function of $dz$, the change in altitude.
+**3.15** (0.5 pt) Express the pressure difference $dp$ in terms of $dz$, the change in elevation.
+
+**Topic:** [[Thermodynamics]], [[Fluid Mechanics]], [[Order-of-Magnitude Estimation]]
+**Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]]
+**Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Gas (object)|Gas]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1wWTEH9nGvCM7ye_SeNbYjDx3_PFqFlZn/view)
 
 
 
@@ -599,8 +624,14 @@ Stesse condizioni e dati dei problemi 3.14–3.15. Si sa che $T_{\text{bot}} = 3
 
 <div class="qlang-split" data-lang="en"></div>
 
-**A skyscraper (continued)**
+**A Skyscraper (continued)**
 
-Same conditions and data as in problems 3.14–3.15. It is known that $T_{\text{bot}} = 30\,°\text{C}$ at the base (altitude 0), and the skyscraper is 1000 m high.
+Same conditions and data as in problems 3.14–3.15. It is known that $T_{\text{bot}} = 30\,°\text{C}$ at the base (elevation 0) and that the skyscraper is 1000 m tall.
 
 **3.16** (1.0 pt) What is the temperature $T_{\text{top}}$ obtained at the top of the building?
+
+**Topic:** [[Thermodynamics]], [[Order-of-Magnitude Estimation]]
+**Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]], [[Differential Equations (metodo)|Differential Equations]]
+**Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Objects:** [[Gas (object)|Gas]]
+**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1wWTEH9nGvCM7ye_SeNbYjDx3_PFqFlZn/view)

@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Brazil 2013 — Quesito 1" data-tags="kg/prova,paese/Brazil,comp/Brazil,cluster/Meccanica,object/nucleus"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Brazil 2013 — Quesito 1" data-tags="kg/prova,paese/Brazil,comp/Brazil,cluster/Meccanica,object/nucleus,topic/conservation-of-momentum,topic/conservation-of-energy,topic/special-relativity"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -213,10 +213,14 @@ p) Come definiresti l'efficienza di tale reazione? Con la tua definizione, calco
 ![[_attachments/Brazil-TST-2013-3/Brazil-TST-2013-3_p1_f1.png]]
 *Collisione tra due particelle con angoli di scattering*
 <!--fig:end-->
+**Topic:** [[Conservation of Momentum]], [[Conservation of Energy]], [[Special Relativity]]
+**Metodi:** [[Conservation Laws (metodo)|Conservation Laws]], [[Lorentz Transformation (metodo)|Lorentz Transformation]], [[Relativistic Energy-Momentum (metodo)|Relativistic Energy-Momentum]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Nucleus (object)|Nucleus]]
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Brazil 2013 — Quesito 2" data-tags="kg/prova,paese/Brazil,comp/Brazil,cluster/Meccanica,object/black-hole,object/piston"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Brazil 2013 — Quesito 2" data-tags="kg/prova,paese/Brazil,comp/Brazil,cluster/Meccanica,object/black-hole,object/piston,topic/thermodynamics,topic/astrophysics,topic/modern-quantum-physics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -304,73 +308,48 @@ substance up until
 
 2. Motore a buco nero
 
-È possibile che due buchi neri si uniscano per formare un altro buco nero più grande, in un processo che
-aumenta l'entropia dell'universo. È anche possibile che siano utilizzati come due
-riserve da cui è possibile estrarre il lavoro. In questo problema, esamineremo e
-processo isentropico (a entropia costante) in cui due buchi neri si uniscono formando un altro, in
-un processo in cui si può estrarre una certa quantità di lavoro.
+È possibile che due buchi neri si uniscano per formare un altro buco nero più grande, in un processo che aumenta l'entropia dell'universo. È anche possibile che vengano utilizzati come due serbatoi termici da cui sia possibile estrarre lavoro. In questo problema, esamineremo un processo isentropico (a entropia costante) in cui due buchi neri si uniscono formandone un altro, in un processo in cui si può estrarre una certa quantità di lavoro.
 
-2.1 Reservatorio termico
+2.1 Serbatoio Termico
 
-La funzione di entropia proposta da Bekenstein per una casa nera è una funzione che dipende da
-il quadrato della massa del buco
+La funzione di entropia proposta da Bekenstein per un buco nero è una funzione che dipende dal quadrato della massa del buco.
 
-dove m_p è una costante di base della natura chiamata massa di Planck. Può essere ottenuto come funzione
-di soli le costanti di base $\hbar$ (constante di Plancks ridotta), c (velocità della luce nel vuoto) e
-G (constante di gravitazione di Newton) e di nessuna costante non dimensionale.
+dove m_p è una costante fondamentale della natura chiamata massa di Planck. Può essere ottenuta come funzione soltanto delle costanti fondamentali $\hbar$ (costante di Planck ridotta), c (velocità della luce nel vuoto) e G (costante di gravitazione universale di Newton), e di nessuna costante adimensionale.
 
 a) Determina m_p e il suo valore numerico.
 
-Considerate un modello in cui un buco nero si trova all'interno di una scatola riempita da elettromagnetici
-- La radiazione. Le pareti della scatola sono perfettamente riflettenti, isolando il mondo esterno dal
-il mondo interno, conservando così l'energia all'interno. Considera che il buco nero è in
-equilibrio con la radiazione.
+Si consideri un modello in cui un buco nero si trova all'interno di una scatola riempita di radiazione elettromagnetica. Le pareti della scatola sono perfettamente riflettenti, isolano il mondo esterno da quello interno e quindi conservano l'energia all'interno. Si supponga che il buco nero sia in equilibrio con la radiazione.
 
 L'energia totale del sistema è
 
-Il primo termine rappresenta l'energia del buco nero e il secondo è il
-energia dovuta alla radiazione, con
-V è il volume della scatola e T è la temperatura della radiazione. Nella equazione di cui sopra, k
-è la costante di Boltzmann.
+dove il primo termine rappresenta l'energia del buco nero e il secondo è l'energia dovuta alla radiazione, con V che è il volume della scatola e T che è la temperatura della radiazione. Nell'equazione sopra, k è la costante di Boltzmann.
 
 b) Trova la temperatura
-del buco nero e del suo raggio Schwarzschild
-, espresso
-in funzione del
-.
+del buco nero e del suo raggio di Schwarzschild, esprimi come funzione di .
 
-L'entropia totale del sistema può essere scritta come
-, dove S_BN è
-l'entropia del buco nero e S_rad è l'entropia del campo di radiazione. Quest' ultima può
-essere scritta come
+L'entropia totale del sistema può essere espressa come , dove S_BN è l'entropia del buco nero e S_rad è l'entropia del campo di radiazione. Quest'ultima può essere espressa come
 
-c) Scrivere l'entropia totale del campo di radiazione del sistema + buco nero come funzione della sua massa
-M e la massa totale del sistema
-, e costanti di base.
+c) Scrivere l'entropia totale del sistema costituito dal campo di radiazione e dal buco nero in funzione della sua massa
+M e la massa totale del sistema, e le costanti fondamentali.
 
 La condizione di equilibrio per l'esistenza del buco nero in questo sistema è
 
-d) Determinare l'equazione che collega la massa M al volume V nell'equilibrio
-condizione. Qual è la condizione del volume V per poter essere
-soddisfatto, cioè la scatola può essere molto grande (piccola)?
+d) Determina l'equazione che lega la massa M al volume V in equilibrio
+condizione. Quale deve essere la condizione sul volume V affinché questa condizione possa essere soddisfatta, cioè affinché la scatola possa essere molto grande (piccola)?
 
 2.2 Processo di Carnot
 
-Consideriamo il ciclo di Carnot eseguito dal sistema illustrato nella figura seguente,
-se la sostanza di lavoro utilizzata è la radiazione. Il sistema è composto da due buchi neri,
-uno grande e uno piccolo, immersi in campi di radiazioni freddi e caldi, rispettivamente.
-Il processo consiste in 4 fasi:
+Consideriamo il ciclo di Carnot compiuto dal sistema illustrato nella figura sottostante, in cui la sostanza di lavoro utilizzata è la radiazione. Il sistema è costituito da due buchi neri, uno grande e uno piccolo, immersi rispettivamente in campi di radiazione freddo e caldo. Il processo consta di 4 fasi:
 
-1. Il pistone viene aperto nel serbatoio caldo e si muove per aumentare il volume del lavoro
-sostanza fino a
-.
+1. Il pistone viene aperto nel serbatoio caldo e si sposta per aumentare il volume del lavoro.
+sostanza fino a .
 
-2. Il cilindro è isolato e la radiazione si espandono adiabaticamente.
+2. Il cilindro è isolato e la radiazione si espande adiabaticamente.
 
 
 <!--fig:start-->
 ![[_attachments/Brazil-TST-2013-3/Brazil-TST-2013-3_p6_f2.png]]
-Ciclo di Carnot con due buchi e pistone
+*Ciclo di Carnot con due buchi neri e pistone*
 <!--fig:end-->
 
 **Topic:** [[Thermodynamics]], [[Astrophysics]], [[Modern-Quantum Physics]]
@@ -381,7 +360,7 @@ Ciclo di Carnot con due buchi e pistone
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Brazil 2013 — Quesito 3" data-tags="kg/prova,paese/Brazil,comp/Brazil,cluster/Meccanica"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Brazil 2013 — Quesito 3" data-tags="kg/prova,paese/Brazil,comp/Brazil,cluster/Meccanica,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -420,7 +399,7 @@ Ciclo di Carnot con due buchi e pistone
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Brazil 2013 — Quesito 4" data-tags="kg/prova,paese/Brazil,comp/Brazil,cluster/Meccanica,object/black-hole,object/piston,object/electron,object/star"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Brazil 2013 — Quesito 4" data-tags="kg/prova,paese/Brazil,comp/Brazil,cluster/Meccanica,object/black-hole,object/piston,object/electron,object/star,topic/modern-quantum-physics,topic/gravitation,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -557,127 +536,82 @@ Will the radius vibrate harmonically? With what frequency? Discuss.
 
 <div class="qlang-split" data-lang="it"></div>
 
-4. Il pistone si sposta attraverso il cilindro vuoto, tornando alla posizione iniziale.
+4. Il pistone percorre il cilindro vuoto per tornare alla sua posizione iniziale.
 
-e) considerando che il cilindro che unisce le due scatole ha un volume trascurabile e che il cilindro è
-la pressione della radiazione termica è data da
+e) Considerando che il cilindro che unisce le due scatole ha un volume trascurabile e che il
+La pressione di radiazione termica è data da
 
 ,
 
-disegnare il grafico del processo di Carnot eseguito dalla sostanza di lavoro in un diagramma fotovoltaico
-(volume di pressione X) e in un diagramma ST (temperatura di entropia X).
+Tracciare il grafico del ciclo di Carnot compiuto dal fluido di lavoro in un diagramma PV (pressione vs volume) e in un diagramma ST (entropia vs temperatura).
 
-f) Determinare il totale dei lavori effettuati in ciascuna fase del ciclo e il calore scambiato.
+f) Determinare il lavoro totale compiuto in ciascuna fase del ciclo e il calore scambiato.
 
-g) Trovare l'efficienza del processo.
-2.3 Estrattione di energia
+g) Determinare l'efficienza del processo. 2.3 Estrazione di energia
 
-Nella parte precedente è stato considerato solo un ciclo, in cui le proprietà di ciascun serbatoio sono state
-- Non cambiano quasi. Tuttavia, poiché in ogni ciclo vi è un cambiamento di energia in ogni ciclo, il
-La loro proprietà cambiano col tempo.
+Nell'ultima parte è stato considerato un solo ciclo, in cui le proprietà di ciascun serbatoio praticamente non cambiano. Tuttavia, poiché in ogni ciclo c'è una variazione di energia in ciascun serbatoio, le loro proprietà cambiano nel tempo.
 
-h) Determinare il rapporto tra il calore scambiato e la perdita (o il guadagno) di massa in
-i processi 1 e 3 del ciclo descritto nell'ultima parte.
+h) Determinare la relazione tra il calore scambiato e la perdita (o il guadagno) di massa nei processi 1 e 3 del ciclo descritto nell'ultima parte.
 
-i) Determinare il rapporto tra le masse ottenute nell'ultima domanda e le masse ottenute nell'ultimo
-le temperature di ciascun serbatoio.
+i) Determina la relazione tra le masse ottenute nell'ultima domanda e le temperature di ciascun serbatoio.
 
-j) dimostrare che le masse M_1 e M_2 del serbatoio sono correlate alle loro masse iniziali
-M_10 e M_20 attraverso la relazione
+j) Dimostrare che le masse M_1 e M_2 del serbatoio sono legate alle loro masse iniziali M_10 e M_20 dalla relazione
 
-k) Mostra che, durante il processo, il serbatoio caldo perde massa e si calda mentre il serbatoio caldo è caldo.
-il serbatoio freddo aumenta di massa e diventa più freddo, anche se questo è contrario all'intuizione.
+k) Dimostrare che, durante il processo, il serbatoio caldo perde massa e diventa più caldo, mentre il serbatoio freddo acquista massa e diventa più freddo, sebbene ciò sia controintuitivo.
 
-L) Alla fine del processo, quando uno dei buchi neri scompare, quale sarà il totale
-la quantità di lavoro estratta dal sistema?
+l) Al termine del processo, quando uno dei buchi neri scompare, qual sarà la quantità totale di lavoro estratta dal sistema?
 
-3. Nani Bianchi
+3. Nana Bianca
 
-Il principio di esclusione di Pauli è responsabile di molte proprietà della materia, sia quelle che
-La resistenza dei materiali solidi è un po' più strana.
-cose, come il comportamento delle nane bianche, che sono stelle molto dense. In questo problema
-La ricerca di queste stelle è stata messa alla prova per ottenere risultati importanti.
+Il principio di esclusione di Pauli è responsabile di molte proprietà della materia, sia di quelle a noi familiari, come la tenacità dei materiali solidi, sia di aspetti alquanto più strani, come il comportamento delle nane bianche, che sono stelle molto dense. In questo problema, ti viene proposta la sfida di ottenere alcuni risultati importanti nello studio di queste stelle.
 
-La materia nelle nane bianche è costituita fondamentalmente da elettroni e nuclei atomici, che sono fondamentalmente
-carbonio e ossigeno. A causa del fatto che sono neutrali, la quantità di protoni e
-Gli elettroni sono uguali. Inoltre, il numero di protoni e neutroni è lo stesso, a causa della
-composizione delle stelle.
+La materia nelle nane bianche è costituita fondamentalmente da elettroni e nuclei atomici, i quali sono essenzialmente composti da carbonio e ossigeno. Poiché sono neutre, la quantità di protoni e di elettroni è la stessa. Inoltre, anche il numero di protoni e di neutroni è uguale, a causa della composizione delle stelle.
 
-In questo problema esamineremo l'equilibrio delle nane bianche a causa di entrambi i due
-Interazione e respiro statistico dei fermioni (elettroni, protoni e
-neutroni) che compongono la stella.
+In questo problema esamineremo l'equilibrio delle nane bianche, dovuto sia all'interazione gravitazionale sia alla repulsione statistica subita dai fermioni (elettroni, protoni e neutroni) che compongono la stella.
 
-3.1 Energia cinetica della stella
-In questo problema consideriamo che le particelle che compongono la stella sono non relativistiche.
+3.1 Energia cinetica della stella In questo problema supporremo che le particelle che compongono la stella siano non relativistiche.
 
-a) Per una determinata particella di massa m (neutron, protone o elettrone), scrivere la sua energia cinetica $\epsilon$ come
-funzione della sua massa, numero d'onda $k=(2\pi)/\lambda$ e le necessarie costanti fisiche.
+a) Per una data particella di massa m (neutrone, protone o elettrone), esprimi la sua energia cinetica $\epsilon$ come una
+funzione della sua massa, del numero d'onda $k=(2\pi)/\lambda$ e delle costanti fisiche necessarie.
 
-Ora, considerate, come modello per la stella, una scatola infinita, cioè una scatola cubica di lato L da dove
-Le particelle non possono scappare. Questo modello è analogo a una corda legata alle sue estremità.
+Ora, come modello per la stella, si consideri una scatola infinita, cioè una scatola cubica di lato L da cui le particelle non possono sfuggire. Questo modello è analogo a una corda legata alle estremità.
 
-In questo modello, ogni particella può avere solo valori discreti del numero d'onda k. L'onda
-Il numero viene detto quantizzato, nelle direzioni x, y e z.
+In questo modello, ogni particella può assumere solo valori discreti del numero d'onda k. Si dice che il numero d'onda sia quantizzato nelle direzioni x, y e z.
 
-b) Determinare la condizione di quantizzazione di k_x, k_y e k_z in termini di numeri quantistici
-n_x, n_y e n_z per ciascuna delle direzioni. Spiegate cosa significano questi numeri.
+b) Determina la condizione di quantizzazione di k_x, k_y e k_z in termini di numeri quantici
+n_x, n_y e n_z per ciascuna delle direzioni. Spiega cosa significano questi numeri.
 
-Poiché l'elettrone è la particella con la più piccola massa, è la particella che contribuisce alla
-la maggior parte dell'energia cinetica totale del sistema. Lasciate m_e essere la massa di elettrone e m_p il
-la massa dei protoni e dei neutroni, considerati identici in questo problema.
+Poiché l'elettrone è la particella con la massa più piccola, è la particella che contribuisce di più all'energia cinetica totale del sistema. Sia m_e la massa dell'elettrone e m_p la massa dei protoni e dei neutroni, considerati identici in questo problema.
 
-c) Considerando che la massa totale della stella è M e la massa degli elettroni è molto
-più grande di quello dei protoni (e dei neutroni), determina il numero di elettroni N contenuti in
-la stella.
+c) Considerando che la massa totale della stella è M e che la massa degli elettroni è molto
+maggiore di quella dei protoni (e dei neutroni), determinano il numero N di elettroni contenuti nella stella.
 
-d) Determinare la più piccola differenza $\Delta k_i$ tra i valori possibili di k_i (i=x, y, z).
+d) Determina la differenza minima $\Delta k_i$ tra i valori possibili di k_i (i=x, y, z).
 
-È possibile assegnare ad ogni elettrone un cubo di borda $\Delta k_i$, calcolato nel precedente
-La domanda, nello spazio numero d'onda. Ciò significa che un elettrone con numero d'onda
-occupa un cubo di lati $\Delta k_i$ in posizione
-, as
-mostrato nella figura seguente (la figura mostra il caso particolare di dimensioni 2 (2D))
+È possibile assegnare a ciascun elettrone un cubo di spigolo $\Delta k_i$, calcolato nella domanda precedente, nello spazio dei numeri d'onda. Ciò significa che un elettrone con numero d'onda occupa un cubo di lato $\Delta k_i$ nella posizione , come mostrato nella figura sottostante (la figura mostra il caso particolare di 2 dimensioni (2D))
 
-La figura mostra anche il momento di Fermis k_F del sistema, cioè il momento della
-l'elettrone di energia più alta.
-In questa figura, il quadrato indica la regione che occupa due elettroni, a causa del Pauli
-Il principio di esclusione.
+La figura mostra inoltre il momento di Fermi k_F del sistema, ossia il momento dell'elettrone di energia più alta. In questa figura, il quadrato indica la regione occupata da due elettroni, a causa del principio di esclusione di Pauli.
 
-e) Supponendo che tutti i cubetti siano riempiti, a partire da 0 fino al momento di Fermi k_F
-con un massimo di 2 elettroni per cubo, trovare il valore del momento di Fermis k_F del
-sistema in termini di densità di elettroni
-del sistema.
-Considera che la lunghezza L è molto grande. Considerate che solo i valori positivi di
-- Sono ammessi.
+e) Supponendo che tutti i cubi siano riempiti, partendo da 0 fino al momento di Fermi k_F
+Con un numero massimo di 2 elettroni per cubo, determina il valore del momento di Fermi k_F del sistema in funzione della densità elettronica del sistema. Si consideri che la lunghezza L è molto grande. Si consideri che sono ammessi solo valori positivi di .
 
-f) Trova l'energia cinetica totale degli elettroni nel sistema come funzione dei Fermis
-momento e numero di elettroni nella stella.
+f) Determinare l'energia cinetica totale degli elettroni nel sistema in funzione del momento di Fermi e del numero di elettroni nella stella.
 
-g) Con il risultato ottenuto nella domanda precedente, scrivere l'energia cinetica totale della
-componenti della stella in funzione della sua massa totale M e del suo raggio R. Suggerimento: Usa lo stesso
-Il risultato ottenuto in precedenza, ma sostituire il volume V con il volume della stella, ora
-considerato sferico.
+g) Utilizzando il risultato ottenuto nella domanda precedente, esprimi l'energia cinetica totale delle componenti della stella in funzione della sua massa totale M e del suo raggio R. Suggerimento: usa lo stesso risultato ottenuto in precedenza, ma sostituisci il volume V con il volume della stella, ora considerata sferica.
 
 3.2 Energia potenziale
 
-Ora consideriamo che la massa della stella è interamente dovuta ai protoni e ai neutroni. In questo
-In questo caso, gli elettroni non contribuiscono al meccanismo di attrazione gravitazionale che mantiene la stella
-- E' vivo.
-h) Trova l'energia gravitazionale potenziale totale della stella in funzione della sua massa M e
-radius R.
+Ora si consideri che la massa della stella è dovuta interamente ai protoni e ai neutroni. In questo caso, gli elettroni non contribuiscono al meccanismo di attrazione gravitazionale che mantiene in vita la stella. h) Si determini l'energia potenziale gravitazionale totale della stella in funzione della sua massa M e del suo raggio R.
 
-i) Segna il grafico dell'energia totale della stella in funzione del raggio R.
+i) Disegna lo schema del grafico dell'energia totale della stella in funzione del raggio R.
 
-j) Discutere quale meccanismo (gravità o respiro statistico) è il più importante, nel campo della
-nel caso in cui il raggio R è piccolo e nel caso in cui è grande.
+j) Discutere quale meccanismo (la gravità o la repulsione statistica) sia il più importante, nel caso in cui il raggio R sia piccolo e nel caso in cui sia grande.
 
-k) Trova il raggio di equilibrio stabile della stella, r_0.
+k) Determinare il raggio di equilibrio stabile della stella, r_0.
 
-Ora, supponiamo che, in qualche modo, sia possibile comprimere leggermente tutta la massa della stella e
-ridurre il suo raggio di radio a $r_0-\Delta r$, con $\Delta r/r_0$ <<1, mantenendo la densità uniforme.
+Ora, supponiamo che, in qualche modo, sia possibile comprimere leggermente tutta la massa della stella e ridurne il raggio a $r_0-\Delta r$, con $\Delta r/r_0$ <<1, mantenendo uniforme la densità.
 
-L) Cosa succederà alla stella? Collasserà (cioè il raggio R diminuirà continuamente)?
-Il raggio vibrante' armonicamente? Con che frequenza? - Discutete.
+l) Cosa accadrà alla stella? Collasserà (ossia il raggio R diminuirà continuamente)? Il raggio vibrerà in modo armonico? Con quale frequenza? Discutete.
 
 **Topic:** [[Modern-Quantum Physics]], [[Gravitation]], [[Astrophysics]]
 **Metodi:** [[Calculus-Integration (metodo)|Calculus-Integration]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]

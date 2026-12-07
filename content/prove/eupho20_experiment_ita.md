@@ -96,74 +96,73 @@ Il programma al termine si predispone per consentire l'inserimento di una nuova 
 
 <div class="qlang-split" data-lang="en"></div>
 
-## Problem 1 — Hidden Charge
+## Problem 1 — An Unknown Charge
 
 ### 1.1 Introduction
 
-An unknown point charge $Q$ is fixed in a region of space. Electrons launched parallel to the $z$ axis far from the charge will scatter electrostatically off of the fixed charge and strike a detecting screen. It is possible learn about the details of the hidden charge by varying the initial kinetic energy as well as the initial $x_i$ and $y_i$ coordinates of the electron beam and measuring the final coordinates $x_f$ and $y_f$ of where an electron strikes a finite flat screen perpendicular to the $z$ axis and located at $z = 0$.
+A point charge of unknown value $Q$ is held stationary in a region of space. Electrons are launched parallel to the $z$ axis from far away relative to the charge and are deflected due to the electrostatic force produced by the fixed charge, and thus strike a detection screen. It is possible to determine the details of the unknown charge by varying the initial kinetic energy and the initial coordinates $x_i$ and $y_i$ of the electron beam and by measuring the final coordinates $x_f$ and $y_f$ of the point at which the electron strikes the flat detection screen, which has finite dimensions, is perpendicular to the $z$ axis, and is located at $z = 0$.
 
-It is useful to know the Rutherford scattering formula,
+It is useful to know the formula for Rutherford scattering,
 
 $$b = \frac{kqQ}{2E} \frac{1}{\tan(\theta/2)}$$
 
-where $b$ is the impact parameter, $E$ is the energy of the electron, $q = -1.602 \times 10^{-19}\,\text{C}$ is the charge of the electron, $k = 8.99 \times 10^9\,\text{N}\,\text{m}^2/\text{C}^2$, and $\theta$ is the scattering angle. The impact parameter is defined as the closest approach of the electron to the target, assuming that the electron were unaffected by the target and hence would move in a straight line; the scattering angle is angle between the original velocity vector of the electron far from the target and the final velocity vector of the electron far from the target after scattering.
+where $b$ is the impact parameter, $E$ is the electron energy, $q = -1.602 \times 10^{-19}\,\text{C}$ is the electron charge, $k = 8.99 \times 10^9\,\text{N}\,\text{m}^2/\text{C}^2$, and $\theta$ is the scattering angle. The impact parameter is defined as the minimum distance of the electron from the target, assuming that the electron is not affected by the target and therefore moves in a straight line; the scattering angle is the angle between the electron's initial velocity vector when it is far from the target and the electron's final velocity vector when it is far from the target after scattering.
 
-<!--fig:start-->
-![[_attachments/EuPhO20_experiment_ITA/EuPhO20_experiment_ITA_p1_f1.png]]
-*Electron trajectory: impact parameter b and scattering angle θ*
-<!--fig:end-->
+### 1.2 Purpose
 
-### 1.2 Task
+The aim is to determine the position $(x_Q, y_Q, z_Q)$ and also the magnitude and sign of the fixed charge $Q$ as precisely as possible. It is necessary to provide approximate estimates and orders of magnitude for these results. There is a Gaussian error associated with the initial position of the beam on the order of $0.5\,\text{mm}$.
 
-The task is to determine the position $(x_Q, y_Q, z_Q)$ and also the magnitude and sign of the fixed charge $Q$, as precisely as possible. You should provide rough, order of magnitude error estimates on these results. There is Gaussian error associated with initial beam location that is on the order of $0.5\,\text{mm}$.
-
-As with all experiments, you must provide clearly labelled tables of data, clearly labelled graphs, and sufficient formulae derivations to make it clear what you have measured, and how you are deriving your results.
+As with all experiments, you must provide clearly labeled data tables, clearly labeled graphs, and sufficient formula derivations to clarify what you measured and how you are obtaining the results.
 
 ### 1.3 Program Interface
 
-The program asks for an accelerating voltage with the prompt
+The program requires entering an acceleration voltage value via the keyboard.
 
 ```
 Beam accelerating voltage in V:
 ```
 
-Enter a number between 1 and 10000, and press return. The program then asks for the initial launch coordinates, starting with $x_i$, with the prompt
+Type a number between 1 and 10000 on the keyboard and press Return. The program will then ask for the initial starting coordinates, beginning with $x_i$:
 
 ```
 x-coordinate of the electron beam in cm:
 ```
 
-Enter a number between -20 and 20 and then press return. Finally, the program asks for $y_i$, with the prompt
+Type a number between -20 and 20 on the keyboard and press Return. Finally, the program requires $y_i$ to be entered from the keyboard:
 
 ```
 y-coordinate of the electron beam in cm:
 ```
 
-Enter a number between -20 and 20 and then press return. If you enter an invalid number for any of these three, the program will prompt you with `Invalid entry.` and will then prompt you for the value again, reminding you of the allowed limits.
+Type a number between -20 and 20 on the keyboard and press Return. If an invalid number is entered in any of the three previous cases, the program will respond with `Invalid entry.` and ask for the value again, reminding you of the allowed limits.
 
-After the three numbers have been entered, the program will output
+After entering the three numbers, the program will provide:
 
 ```
 Electron beam fired with parameters (x, y, V) =
 ```
 
-and it will restate your entered values, and then
+And it will reconfirm the entered values, therefore:
 
 ```
 Electron detected at (x, y) =
 ```
 
-and give the screen location of the detected electron. However, if the electron misses the finite size screen, you will be told
+And it will indicate the position on the screen of the measured electron. However, if the electron does not strike the screen of finite size, it will be said:
 
 ```
 Electron not detected...
 ```
 
-The program then repeats, allowing you to enter in a new set of initial coordinates.
+At the end, the program prepares itself to allow the entry of a new set of initial coordinates.
 
 <!--fig:start-->
+![[_attachments/EuPhO20_experiment_ITA/EuPhO20_experiment_ITA_p1_f1.png]]
+*Rutherford scattering scheme with parameter b and angle θ*
+<!--fig:end-->
+<!--fig:start-->
 ![[_attachments/EuPhO20_experiment_ITA/EuPhO20_experiment_ITA_p1_f2.png]]
-*Black box with masses and springs*
+*Black-box diagram with masses and springs*
 <!--fig:end-->
 
 **Topic:** [[Electrostatics]], [[Newtonian Mechanics]]
@@ -249,7 +248,7 @@ Dopo la conclusione della simulazione è possibile iniziarne un'altra.
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Hooke's Law (metodo)|Hooke's Law]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Spring (object)|Spring]], [[Block (object)|Block]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Spring (object)|Spring]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1TA013Qzdvm8X5oG3yUWo2qwojp5QU6xI/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1i2EQfs_tWpOxycssXq4GtRs5-G6niWF5/view)
 
@@ -322,6 +321,6 @@ After the experiment ends, you can start another experiment.
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Hooke's Law (metodo)|Hooke's Law]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]], [[Spring (object)|Spring]], [[Block (object)|Block]]
+**Objects:** [[Tank-Container (object)|Tank/Container]], [[Spring (object)|Spring]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1TA013Qzdvm8X5oG3yUWo2qwojp5QU6xI/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1i2EQfs_tWpOxycssXq4GtRs5-G6niWF5/view)

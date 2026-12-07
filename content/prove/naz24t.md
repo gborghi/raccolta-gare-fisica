@@ -107,6 +107,10 @@ $\vec{A}(t)$, the normal reaction of the plane $\vec{N}(t)$ and of $\vec{F}(t)$.
 ![[_attachments/Naz24T/Naz24T_p4_f2.png]]
 <!--fig:end-->
 
+**Topic:** [[Rotational Dynamics]], [[Newtonian Mechanics]], [[Oscillations & Waves]]
+**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Disk (object)|Disk]]
 **Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1d1doLMv1XMSdXoy514xsm5UxXDrt_IL2/view)
 
 
@@ -170,7 +174,7 @@ velocità è data da $\langle u\rangle = \sqrt{\dfrac{2RT}{\pi m}}$ .
 **Topic:** [[Thermodynamics]], [[Oscillations & Waves]], [[Kinetic Theory]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]], [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
-**Objects:** [[Gas (object)|Gas]], [[Cylinder (object)|Cylinder]], [[Piston (object)|Piston]], [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Gas (object)|Gas]], [[Cylinder (object)|Cylinder]], [[Piston (object)|Piston]], [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1GLVMilUOgLA6bxk3UGW--ZxlUZ3H_iEC/view)
 **Risposta:** **1) $p_1$ = 1.04 × 10⁵ Pa · 2) $h_1$ = 38.9 cm, $T_1$ = 275 K · 3) τ = 661 ms · 4) $T_2$ = 273 K, $h_2$ = 34.5 cm, $\tau_1$ = 659 ms · 5) |v| = 0.315 mm s⁻¹; d = 0.208 mm**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1d1doLMv1XMSdXoy514xsm5UxXDrt_IL2/view)
@@ -204,7 +208,12 @@ Hint: recall that for an air particle at temperature $T$, the average of one of 
 ![[_attachments/Naz24T/Naz24T_p5_f3.png]]
 <!--fig:end-->
 
+**Topic:** [[Thermodynamics]], [[Oscillations & Waves]], [[Kinetic Theory]]
+**Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]], [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Gas (object)|Gas]], [[Cylinder (object)|Cylinder]], [[Piston (object)|Piston]], [[Tank-Container (object)|Tank/Container]]
 **Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1d1doLMv1XMSdXoy514xsm5UxXDrt_IL2/view)
+**Answer:** **1) $p_1$ = 1.04 × 10⁵ Pa · 2) $h_1$ = 38.9 cm, $T_1$ = 275 K · 3) τ = 661 ms · 4) $T_2$ = 273 K, $h_2$ = 34.5 cm, $\tau_1$ = 659 ms · 5) |v| = 0.315 mm s⁻¹; d = 0.208 mm**
 
 
 
@@ -258,37 +267,10 @@ condizioni: citare la fonte; non usare il materiale, nemmeno parzialmente, per f
 
 <div class="qlang-split" data-lang="en"></div>
 
-P3
-Conductor with cavity
-The following points shall be added:
-Magnetic energy $E_m$ associated with a circuit consisting of a net travelling by current
-can be expressed in terms of a parameter called self-induction coefficient $L$, given by the flow ratio
-The magnetic field $\Phi(\vec{B})$, which is connected to the mesh itself, and the current $i$ flowing through the circuit. $L$ depends on the
-only by the geometry of the circuit and the medium in which the circuit is placed.
-In a circuit powered by a DC generator, each change of $L$ results in a change
-di energia magnetica $\Delta E_m$, a spese del generatore che alimenta il circuito.
-1. Show that the work done by the generator is given by $2\,\Delta E_m$ plus the energy dissipated by Joule effect.
-Consider now a circuit in which a straight line electrical conductor of length $\ell$ is present, circular section
-a radius $R \ll \ell$ having a cylindrical cavity of radius $r$ whose axis is parallel to the conductor axis; and
-distance $d$ from this, as shown in Fig. 1.
-The circuit is closed at a great distance from the region under study and a generator keeps the
-current $i$ flowing in the conductor; current density $j$ is uniform in each section of the conductor.
-2. Find the shape, direction and direction of the magnetic field $\vec{B}$ in points A, B and C shown in Fig. 2.
-3. Demonstrate that the magnetic field in the cavity region is uniform.
-The conductor is immersed vertically, half its length, in a large container containing
-a paramagnetic liquid of magnetic permeability $\mu$ and density $\rho$; a porous air membrane, set at
-half of the cavity, keeps the liquid at the same height as the outside. Let's see if this is the initial state of the system.
-It is noted that, when the membrane is removed, the liquid rises to a height which, when in equilibrium, exceeds
-$h$ the liquid level outside the cylinder, as shown in Fig. 3.
-4. Determine the magnetic energy present in the conductor cavity, as a function of $h$.
-5. Express, according to $h$, the additional work done by the generator due to the change in the system configuration.
-6. Determine the expression of $h$.
-Good note .
-You can use, reproduce, distribute, communicate this material to the public to the following two
-Conditions: citing the source; not using the material, even partially, for commercial purposes.
+P3 Conductor with Cavity, 100 Points The magnetic energy $E_m$ associated with a circuit consisting of a loop carrying current can be expressed in terms of a parameter called the "self-inductance coefficient" $L$, given by the ratio of the magnetic flux $\Phi(\vec{B})$ linking the loop itself to the current $i$ flowing in the circuit. $L$ depends only on the geometry of the circuit and of the medium in which the circuit is placed. In a circuit supplied by a constant-current generator, any variation in $L$ causes a variation in magnetic energy $\Delta E_m$, at the expense of the generator supplying the circuit. 1. Show that the work done by the generator is given by $2\,\Delta E_m$ plus the energy dissipated by Joule heating. Consider now a circuit containing a straight electrical conductor of length $\ell$ and circular cross-section of radius $R \ll \ell$, which has a cylindrical cavity of radius $r$ whose axis is parallel to the conductor's axis and at a distance $d$ from it, as shown in Fig. 1. The circuit is closed at a great distance from the region under study, and a generator keeps constant the current $i$ flowing in the conductor; the current density $j$ is uniform in every cross-section of the conductor. 2. Find the magnitude, direction, and sense of the magnetic field $\vec{B}$ at points A, B, and C indicated in Fig. 2. 3. Prove that the magnetic field in the cavity region is uniform. The conductor is immersed vertically, to half its length, in a large vessel containing a paramagnetic liquid of magnetic permeability $\mu$ and density $\rho$; an air-permeable porous membrane placed halfway through the cavity keeps the liquid at the same level as the liquid outside. Let this be the initial state of the system. It is observed that, when the membrane is removed, the liquid rises to a height which, at equilibrium, exceeds the level of the liquid outside the cylinder by a distance $h$, as in Fig. 3. 4. Determine the magnetic energy present in the conductor's cavity as a function of $h$. 5. Express, as a function of $h$, the additional work done by the generator due to the change in the system's configuration. 6. Determine the expression for $h$. IMPORTANT NOTE: This material may be used, reproduced, distributed, and communicated to the public under the following two conditions: cite the source; do not use the material, even partially, for commercial purposes.
 
 <!--fig:start-->
-**p.6** — Conduttore cilindrico con cavita, Fig.1-2-3
+**p.6** — Cylindrical conductor with cavity, Figs. 1-2-3
 ![[_attachments/Naz24T/Naz24T_p6_f4.png]]
 <!--fig:end-->
 

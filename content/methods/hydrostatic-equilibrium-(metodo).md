@@ -5,8 +5,6 @@ concept_id: method_hydrostatic_equilibrium
 tags:
   - graph/method
 ---
-<img class="concept-icon" src="../static/concept-icons/hydrostatic-equilibrium-metodo.svg" alt="" loading="lazy">
-
 
 
 *Method* — **1154** problemi/quesiti.

@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2025 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,object/satellite,object/planet"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2025 — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,object/satellite,object/planet,topic/gravitation,topic/conservation-of-energy,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -182,103 +182,45 @@ FASE DE ARAGÓN
 
 <div class="qlang-split" data-lang="it"></div>
 
-P1. Slingshot gravitazionale verso Giove
-Le manovre gravitazionali, conosciute anche come slingshots, sono tecniche fondamentali per la
-esplorazione spaziale utilizzata per aumentare la velocità di una nave senza bisogno di carburante
-- Un altro. Passando vicino a un pianeta, una nave può sfruttare la sua gravità per guadagnare impulso e
-modificare la sua traccia, consentendole di raggiungere la destinazione con maggiore efficienza energetica.
-Questo tipo di manovra è stato utilizzato in missioni spaziali come quelle delle sonde Voyager o Juice
-(Jupiter Icy Moons Explorer), ed è essenziale per viaggiare verso destinazioni lontane del Sistema Solare senza dipendere
-il combustibile della nave.
-In questo problema, consideriamo una sonda spaziale lanciata dalla Terra con la missione di raggiungere Giove. Per risparmiare carburante, usa una manovra di assistenza gravitazionale quando passa vicino a Venere.
-Supponiamo che la sonda (massa $m$) inizia il suo movimento verso Venere al punto A, con una velocità $v_0$ rispetto al Sole. Considera inoltre che Venere (massa $M_V$) orbita intorno al Sole a una velocità $v_V$
-e che la direzione della velocità iniziale della sonda rispetto al Sole prima della manovra è la stessa della
-di Venere (vedi Figura 1. 1). Sea $d$ la distanza minima al centro di Venere durante la manovra di assistenza
-gravità.
+P1. Fionda gravitazionale verso Giove Le manovre gravitazionali, note anche come fionde gravitazionali, sono tecniche fondamentali nell'esplorazione spaziale e vengono utilizzate per aumentare la velocità di un veicolo spaziale senza bisogno di carburante aggiuntivo. Passando vicino a un pianeta, un veicolo spaziale può sfruttare la gravità di quest'ultimo per acquisire slancio e modificare la propria traiettoria, il che gli consente di raggiungere la destinazione con maggiore efficienza energetica. Questo tipo di manovre è stato impiegato in missioni spaziali come quelle delle sonde Voyager o Juice (Jupiter Icy Moons Explorer), ed è essenziale per raggiungere destinazioni lontane nel Sistema Solare senza dipendere esclusivamente dal carburante del veicolo spaziale. In questo problema, consideriamo una sonda spaziale lanciata dalla Terra con la missione di raggiungere Giove. Per risparmiare carburante, la sonda utilizza una manovra di assistenza gravitazionale passando vicino a Venere. Si supponga che la sonda (massa $m$) inizi il proprio movimento verso Venere nel punto A, con una velocità $v_0$ rispetto al Sole. Si consideri inoltre che Venere (massa $M_V$) orbita attorno al Sole con una velocità $v_V$ e che la direzione della velocità iniziale della sonda rispetto al Sole prima della manovra sia la stessa di quella di Venere (vedi Fig. 1). Sia $d$ la distanza minima dal centro di Venere durante la manovra di assistenza gravitazionale.
 a)
-Determina la velocità rispetto a Venere raggiunta dalla sonda nei punti A, B e C.
-b) Desegna il percorso approssimativo della sonda nel quadro di riferimento di Venere durante la manovra.
-Dopo la manovra, la sonda ottiene un guadagno nella sua velocità relativa al Sole a causa della
-aiuto gravitazionale fornito da Venere e sperimenta un cambiamento nella direzione della sua traiettoria.
+Determina la velocità rispetto a Venere che la sonda raggiunge nei punti A, B e C.
+b) Disegna la traiettoria approssimativa della sonda nel sistema di riferimento di Venere durante la manovra.
+Dopo la manovra, la sonda ottiene un aumento della propria velocità relativa al Sole grazie all'“assistenza gravitazionale” fornita da Venere e subisce una variazione nella direzione della propria traiettoria.
 c)
-Calcola la velocità della sonda rispetto al Sole al punto C.
-La sonda, dopo questa manovra, segue una traiettoria rettilinea verso Giove, che si
-si trova a una distanza $d_{V\text{-}J}$ da Venere in quel momento.
-d) Calcola il tempo di viaggio della sonda da Venere a Giove. Qual è il tasso di riduzione
-Il tempo di viaggio grazie alla manovra gravitazionale su Venere?
-A causa dell'influenza gravitazionale del Sole e di altri pianeti, è davvero complicato che la sonda
-mantenere un percorso rettilineo. Considera che si rileva una deviazione nella sua traccia verso Giove e
-che, per correggere questa deviazione, il sistema di propulsione effettua un regolamento che applica un impulso
-perpendicolare alla direzione di movimento attuale, fornendo un aumento della velocità laterale $\Delta v$.
+Calcola la velocità della sonda rispetto al Sole nel punto C. Considera che, dopo questa manovra, la sonda segue una traiettoria rettilinea verso Giove, che in quel momento si trova a una distanza di $d_{V\text{-}J}$ da Venere.
+d) Calcola il tempo di viaggio della sonda da Venere a Giove. Qual è la percentuale di riduzione?
+del tempo di viaggio grazie alla manovra gravitazionale su Venere? A causa dell'influenza gravitazionale del Sole e degli altri pianeti, è davvero complicato che la sonda mantenga una traiettoria rettilinea. Si consideri che viene rilevata una deviazione nella sua traiettoria verso Giove e che, per correggere questa deviazione, il sistema di propulsione effettua un aggiustamento che applica un impulso perpendicolare alla direzione attuale del moto, fornendo un incremento di velocità laterale $\Delta v$.
 e)
-Calcola il cambiamento di energia cinetica della sonda a causa di questo impulso. Comparare questa energia con la
-La maggior parte delle persone che hanno un'energia cinetica in questo campo sono i primi a ottenere un'energia cinetica grazie alla manovra gravitazionale su Venere.
+Calcola la variazione dell'energia cinetica della sonda dovuta a questo impulso. Confronta questa energia con l'aumento di energia cinetica ottenuto grazie alla manovra gravitazionale su Venere.
 
-36 Olimpiadi di fisica spagnoli
-Fase di ARAGON
-Considera che la spinta sia effettuata da un sistema di propulsione che utilizza un combustibile chimico
-(propellente) che fornisce 25 MJ/kg, con un rendimento dell'85% in conversione di energia.
-f)
-Calcola la quantità di combustibile necessaria per ottenere l'aumento della velocità laterale $\Delta v$.
-Rispetto alla quantità di combustibile che sarebbe stata necessaria per ottenere l'aumento di
-velocità fornita dalla manovra di assistenza gravitazionale.
+36ª OLIMPIADE SPAGNOLA DI FISICA - FASE D'ARAGONA Si consideri che l'impulso è fornito da un sistema di propulsione che utilizza un combustibile chimico (propellente) in grado di fornire 25 MJ/kg, con un rendimento dell'85% nella conversione dell'energia. f) Calcola la quantità di combustibile necessaria per ottenere l'incremento di velocità laterale $\Delta v$. Confrontala con la quantità di combustibile che sarebbe stata necessaria per ottenere l'incremento di velocità fornito dalla manovra di assistenza gravitazionale.
 
-Dati:
-Costante di gravitazione universale
-Massa della sonda
-Velocità iniziale della sonda rispetto al Sole
-Massa di Venere
-Distanza minima al centro di Venere
-Velocità di Venere rispetto al Sole
-Distanza tra Venere e Giove
-Aumento della velocità laterale della sonda
+Dati: Costante di gravitazione universale Massa della sonda Velocità iniziale della sonda rispetto al Sole Massa di Venere Distanza minima dal centro di Venere Velocità di Venere rispetto al Sole Distanza tra Venere e Giove Aumento di velocità laterale della sonda
 
-$G = 6{,}67\times10^{-11}\ \text{Nm}^2\text{kg}^{-2}$
-$m = 5000\ \text{kg}$
-$v_0 = 10\ \text{km s}^{-1}$
-$M_V = 4{,}87\times10^{24}\ \text{kg}$
-$d = 1{,}10\times10^7\ \text{m}$
-$v_V = 35\ \text{km s}^{-1}$
-$d_{V\text{-}J} = 6{,}30\times10^{11}\ \text{m}$
-$\Delta v = 0{,}2\ \text{km s}^{-1}$
-36 Olimpiadi di fisica spagnoli
-Fase di ARAGON
-P1. Soluzione
+$G = 6{,}67\times10^{-11}\ \text{Nm}^2\text{kg}^{-2}$ $m = 5000\ \text{kg}$ $v_0 = 10\ \text{km s}^{-1}$ $M_V = 4{,}87\times10^{24}\ \text{kg}$ $d = 1{,}10\times10^7\ \text{m}$ $v_V = 35\ \text{km s}^{-1}$ $d_{V\text{-}J} = 6{,}30\times10^{11}\ \text{m}$ $\Delta v = 0{,}2\ \text{km s}^{-1}$ 36ª Olimpiade Spagnola di Fisica, Fase di Aragona, P1. Soluzione
 a)
-Prima della manovra, la sonda si avvicina a Venere a velocità $\vec{v}_0$ rispetto al Sole. E a sua volta,
-Venere si avvicina alla sonda a velocità $\vec{v}_V$ rispetto al Sole. Il problema è che, in questo caso, il
-di Venere, la sonda si avvicina al punto A con velocità $\vec{v}_A$ data da
+Prima della manovra, la sonda si avvicina a Venere con velocità $\vec{v}_0$ rispetto al Sole. A sua volta, Venere si avvicina alla sonda con velocità $\vec{v}_V$ rispetto al Sole. Pertanto, dal punto di vista di Venere, la sonda si avvicina nel punto A con velocità $\vec{v}_A$ data da
 
 $$\vec{v}_A = \vec{v}_0 - \vec{v}_V \quad\Rightarrow\quad v_A = v_0 + v_V \quad\Rightarrow\quad v_A = 45\ \text{km/s} \quad (1)$$
 
-Per calcolare la velocità della sonda rispetto a Venere al punto B, $v_B$, usiamo il principio di
-la conservazione dell'energia meccanica. La sonda si avvicina a velocità $v_A$ da un punto molto lontano,
-dove la sua energia potenziale è zero, quindi:
+Per calcolare la velocità della sonda rispetto a Venere nel punto B, $v_B$, utilizziamo il principio di conservazione dell'energia meccanica. La sonda si avvicina con velocità $v_A$ da un punto molto lontano, dove la sua energia potenziale è nulla, pertanto:
 
 $$E_{cA} = E_{cB} + E_{pB} \quad\Rightarrow\quad \tfrac{1}{2}mv_A^2 = \tfrac{1}{2}mv_B^2 - G\frac{M_V m}{d}, \quad (2)$$
 
-da cui possiamo scaricare $v_B$,
+da cui possiamo isolare $v_B$,
 
 $$v_B = \sqrt{v_A^2 + \frac{2GM_V}{d}} = \sqrt{(45\times10^3)^2 + \frac{2\times6{,}67\times10^{-11}\times4{,}87\times10^{24}}{1{,}10\times10^7}} \quad\Rightarrow\quad v_B = 45{,}7\ \text{km/s}. \quad (3)$$
 
-Dopo la manovra, quando la sonda abbandona il campo gravitazionale di Venere al punto C, si riproduce
-annulla la sua energia potenziale, e quindi la sua energia cinetica torna a essere quella che aveva prima di interagire
-con Venere. Cioè, la velocità della sonda in C rispetto a Venere, $v_C$, è
+Dopo la manovra, quando la sonda abbandona il campo gravitazionale di Venere nel punto C, la sua energia potenziale viene di nuovo annullata, per cui l'energia cinetica torna a essere quella che aveva prima di interagire con Venere. Vale a dire che la velocità della sonda in C rispetto a Venere, $v_C$, è
 
 $$v_C = v_A \quad\Rightarrow\quad v_C = 45\ \text{km/s} \quad (4)$$
 
-b) Dato che a una grande distanza da Venere la sonda ha velocità, l'energia
-La meccanica è positiva, quindi la sonda descriverà un percorso in forma di
-iperbola, come rappresentato dalla figura 2. A una grande distanza da Venere le velocità
-Inizialmente e infine saranno parallele e di senso contrario, avvicinandosi a Venere nel
-Il primo caso e la distanza da Venere nel secondo.
+b) Poiché a una distanza molto grande da Venere la sonda ha una velocità, l'energia
+La meccanica è positiva, per cui la sonda descriverà una traiettoria a forma di iperbole, come mostra la figura 2. A grande distanza da Venere, le velocità iniziale e finale saranno parallele e aventi verso opposto: nel primo caso la sonda si avvicinerà a Venere, nel secondo si allontanerà da Venere.
 
 c)
-Per calcolare la velocità iniziale della sonda rispetto a Venere, abbiamo sottraito vettoricamente la velocità di
-velocità di Venere. Quindi, per calcolare la velocità finale della sonda rispetto al Sole, dobbiamo
-Svanire questo cambiamento, sommando vettoralmente la velocità di Venere. In questo caso, sia Venus che
-La sonda si muove nella stessa direzione, quindi il modulo della velocità finale sarà la somma di
-Entrambi,
+Per calcolare la velocità iniziale della sonda rispetto a Venere, abbiamo sottratto vettorialmente la velocità di Venere. Pertanto, per calcolare la velocità finale della sonda rispetto al Sole, dobbiamo annullare questa trasformazione sommando vettorialmente la velocità di Venere. In questo caso, sia Venere sia la sonda si muovono nello stesso verso, per cui il modulo della velocità finale sarà la somma dei due moduli,
 
 $$\vec{v}_f = \vec{v}_C + \vec{v}_V \quad\Rightarrow\quad v_f = v_C + v_V \quad\Rightarrow\quad v_f = 80\ \text{km/s} \quad (5)$$
 
@@ -286,54 +228,41 @@ d) Il tempo di viaggio da Venere a Giove è
 
 $$t_{\text{post-maniobra}} = \frac{d_{V\text{-}J}}{v_f} = \frac{6{,}3\times10^{11}}{80\times10^3} \quad\Rightarrow\quad t_{\text{post-maniobra}} = 7{,}87\times10^6\ \text{s} = 91{,}1\ \text{días} \quad (6)$$
 
-Se, invece della manovra gravitazionale, la sonda avesse viaggiato con la velocità iniziale $v_0$, il tempo
-che ci sarebbe voluto molto tempo per arrivare a Giove sarebbe stato
+Sì, invece della manovra gravitazionale, la sonda avrebbe viaggiato con la velocità iniziale $v_0$; il tempo che avrebbe impiegato per arrivare a Giove sarebbe
 
 $$t_{\text{sin maniobra}} = \frac{d_{V\text{-}J}}{v_0} = \frac{6{,}3\times10^{11}}{10\times10^3} \quad\Rightarrow\quad t_{\text{sin maniobra}} = 6{,}30\times10^6\ \text{s} = 729{,}2\ \text{días} \quad (7)$$
 
-Figura 2
-36 Olimpiadi di fisica spagnoli
-Fase di ARAGON
-Quindi, la percentuale di riduzione del tempo di viaggio grazie alla manovra gravitazionale su Venere è
+Figura 2 36ª OLIMPIADE SPAGNOLA DI FISICA FASE D'ARAGONA Pertanto, la percentuale di riduzione del tempo di viaggio grazie alla manovra gravitazionale su Venere è
 
 $$\text{Reducción}(\%) = \left(1 - \frac{t_{\text{post-maniobra}}}{t_{\text{sin maniobra}}}\right)\times100 \quad\Rightarrow\quad \text{Reducción}(\%) = 87\ \% \quad (8)$$
 
 e)
-Poiché l'aumento di velocità $\Delta v$ si verifica in direzione perpendicolare al percorso della sonda,
-il modulo del vettore di velocità dopo l'impostazione propulsiva sarà
+Poiché l'incremento di velocità $\Delta v$ avviene in direzione perpendicolare alla traiettoria della sonda, il modulo del vettore velocità dopo la regolazione propulsiva sarà
 
 $$v^2 = v_f^2 + \Delta v^2 \quad (9)$$
 
-Quindi il cambiamento di energia cinetica nell'aggiustamento è
+Cosicché la variazione di energia cinetica nell'impostazione è
 
 $$\Delta E_c = \tfrac{1}{2}m\Delta v^2 = \tfrac{1}{2}\,5000\times(0{,}2\times10^3)^2 \quad\Rightarrow\quad \Delta E_c = 1{,}00\times10^8\ \text{J} \quad (10)$$
 
-Il cambiamento di energia cinetica ottenuto dopo la manovra gravitazionale è
+La variazione di energia cinetica ottenuta dopo la manovra gravitazionale è
 
 $$E_{cf} - E_{c0} = \tfrac{1}{2}mv_f^2 - \tfrac{1}{2}mv_0^2 = \tfrac{1}{2}\,5000\times\left[(80\times10^3)^2 - (10\times10^3)^2\right] \quad\Rightarrow\quad E_{cf} - E_{c0} = 1{,}58\times10^{13}\ \text{J} \quad (11)$$
 
-Il sistema propulsivo richiede quindi solo lo 0,0006% dell'energia cinetica ottenuta dalla manovra.
-gravità, che mostra che le manovre gravitazionali sono straordinariamente efficienti nel
-il confronto con gli aggiustamenti effettuati con propulsione.
-f)
-Per calcolare l'energia totale da fornire al combustibile, si deve tenere conto che l'energia
-total requerida es mayor que el cambio de energía cinética debido al rendimiento $\eta$ del sistema de
-Propulsione. La quantità di combustibile necessaria sarà
+Pertanto, la correzione propulsiva richiede appena lo 0,0006% dell'energia cinetica acquisita dalla manovra gravitazionale, il che dimostra che le manovre gravitazionali sono straordinariamente efficienti rispetto alle correzioni effettuate mediante propulsione. f) Per calcolare l'energia totale che deve essere fornita dal combustibile, si deve tenere conto del fatto che l'energia totale richiesta è maggiore della variazione di energia cinetica a causa del rendimento $\eta$ del sistema di propulsione. La quantità di combustibile necessaria sarà
 
 $$m_{\text{combustible}} = \frac{\Delta E_c/\eta}{E_{\text{combustible}}} = \frac{1{,}00\times10^8\ /\ 0{,}85}{25\times10^6} \quad\Rightarrow\quad m_{\text{combustible}} = 4{,}71\ \text{kg} \quad (12)$$
 
-La quantità di combustibile necessaria per ottenere l'aumento di velocità fornito dalla
-manovra di assistenza gravitazionale sarebbe stato
+La quantità di combustibile necessaria per ottenere l'incremento di velocità fornito dalla manovra di assistenza gravitazionale sarebbe stata
 
 $$m'_{\text{combustible}} = \frac{(E_{cf} - E_{c0})/\eta}{E_{\text{combustible}}} = \frac{1{,}58\times10^{13}\ /\ 0{,}85}{25\times10^6} \quad\Rightarrow\quad m'_{\text{combustible}} = 7{,}41\times10^5\ \text{kg} = 741\ \text{t} \quad (13)$$
 
-36 Olimpiadi di fisica spagnoli
-Fase di ARAGON
+36ª Olimpiade Spagnola di Fisica - Fase di Aragona
 
 
 <!--fig:start-->
 ![[_attachments/2025 36 OAF 2025 PRUEBA TEORICA/2025 36 OAF 2025 PRUEBA TEORICA_p2_f1.png]]
-*Manovra slingshot gravitazionale attorno a Venere*
+*Manovra a fionda gravitazionale attorno a Venere*
 <!--fig:end-->
 
 **Topic:** [[Gravitation]], [[Conservation of Energy]], [[Newtonian Mechanics]]
@@ -474,10 +403,14 @@ ARAGON REGIONAL ROUND
 ![[_attachments/2025 36 OAF 2025 PRUEBA TEORICA/2025 36 OAF 2025 PRUEBA TEORICA_p2_f1.png]]
 *Gravitational slingshot maneuver around Venus*
 <!--fig:end-->
+**Topic:** [[Gravitation]], [[Conservation of Energy]], [[Newtonian Mechanics]]
+**Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Satellite (object)|Satellite]], [[Planet (object)|Planet]]
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2025 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2025 — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,topic/oscillations-e-waves,topic/thermodynamics,topic/kinetic-theory"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -761,6 +694,9 @@ FASE DI ARAGÓN
 ![[_attachments/2025 36 OAF 2025 PRUEBA TEORICA/2025 36 OAF 2025 PRUEBA TEORICA_p8_f3.png]]
 *Geometria interferenza due altoparlanti a e a'*
 <!--fig:end-->
+**Topic:** [[Oscillations & Waves]], [[Thermodynamics]], [[Kinetic Theory]]
+**Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Superposition Principle (metodo)|Superposition Principle]], [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Ideal Gas Law (metodo)|Ideal Gas Law]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -877,10 +813,13 @@ ARAGON REGIONAL ROUND
 ![[_attachments/2025 36 OAF 2025 PRUEBA TEORICA/2025 36 OAF 2025 PRUEBA TEORICA_p8_f3.png]]
 *Interference geometry of two loudspeakers at e a'*
 <!--fig:end-->
+**Topic:** [[Oscillations & Waves]], [[Thermodynamics]], [[Kinetic Theory]]
+**Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Superposition Principle (metodo)|Superposition Principle]], [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Ideal Gas Law (metodo)|Ideal Gas Law]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2025 — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,object/point-charge"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2025 — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Onde e Oscillazioni,object/point-charge,topic/electrostatics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -1127,6 +1066,10 @@ Figura 5
 ![[_attachments/2025 36 OAF 2025 PRUEBA TEORICA/2025 36 OAF 2025 PRUEBA TEORICA_p10_f7.png]]
 *Sistema coordinate potenziale nullo (Figura 4)*
 <!--fig:end-->
+**Topic:** [[Electrostatics]]
+**Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Gauss's Law (metodo)|Gauss's Law]], [[Electric Potential Method (metodo)|Electric Potential Method]], [[Symmetry Argument (metodo)|Symmetry Argument]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Point Charge (object)|Point Charge]]
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -1238,3 +1181,7 @@ Figure 5
 ![[_attachments/2025 36 OAF 2025 PRUEBA TEORICA/2025 36 OAF 2025 PRUEBA TEORICA_p10_f7.png]]
 *Coordinate system for zero potential (Figure 4)*
 <!--fig:end-->
+**Topic:** [[Electrostatics]]
+**Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Gauss's Law (metodo)|Gauss's Law]], [[Electric Potential Method (metodo)|Electric Potential Method]], [[Symmetry Argument (metodo)|Symmetry Argument]]
+**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
+**Objects:** [[Point Charge (object)|Point Charge]]

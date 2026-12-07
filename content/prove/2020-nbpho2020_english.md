@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Nordic-Baltic 2020 — Quesito 1" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Termodinamica,object/gas"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Nordic-Baltic 2020 — Quesito 1" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Termodinamica,object/gas,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -72,47 +72,21 @@ atmospheric pressure.
 
 <div class="qlang-split" data-lang="it"></div>
 
-1. FASE DELLA ACCA (6 punti)
- Johan
-- Runeson.
-In questo problema si esaminerà
-il diagramma di fase dell'acqua (vedi grafici di
-una pagina separata). La prima figura mostra la
-diagramma di fase in una regione vicina al triplo
-punto [(s)  solido, (l)  liquido, (g)  gas], mentre
-la seconda figura mostra la curva di fusione.
-Quando due fasi $\alpha$ e $\beta$ sono in equilibrio,
-la curva di transizione di fase segue la legge di
-ClausiusClapeyron:
+1. FASI DELL'ACQUA (6 punti)
+— Johan Runeson. In questo problema esamineremo il diagramma di fase dell'acqua (vedi i grafici su una pagina separata). La prima figura mostra il diagramma di fase in una regione vicina al punto triplo [(s) – solido, (l) – liquido, (g) – gas], mentre la seconda figura mostra la curva di fusione. Quando due fasi $\alpha$ e $\beta$ sono in equilibrio, la curva di transizione di fase segue la legge di Clausius–Clapeyron:
 
 $$\frac{dp}{dT} = \frac{1}{T}\frac{H_\beta - H_\alpha}{V_\beta - V_\alpha},$$
 
-in cui $H_\alpha$ è l'entalpia specifica (entalpia)
-per massa) di fase $\alpha$ e $V_\alpha$ è la specifica
-volume (volume per massa).
-I) (1,5 punti) Usando il $V_g \gg V_l$, si trova un
-espressione per la curva di transizione gas-liquido
-$p(T)$ in termini di calore latente di evaporazione $\Delta H_{lg} \equiv H_l - H_g$, la pressione $p_0$ a qualsiasi punto
-punto di riferimento lungo la curva, costante del gas $R$ e massa molare $\mu$.
-(ii) (1,5 punti) Approximare la Terra come
-sistema di atmosfera omogenea, costituito da aria e vapore acqueo, in equilibrio con un mare di acqua liquida.
-Se la temperatura atmosferica aumenta di $3\ ^\circ\text{C}$, di quale
-percentuale della pressione del vapore d'acqua
-- Si alza? (La temperatura attuale della Terra)
-is $15\ ^\circ\text{C}$.)
-Potrebbe essere necessario utilizzare i valori $R = 8.314\ \text{J mol}^{-1}\text{K}^{-1}$ e $\mu = 18.015\ \text{g mol}^{-1}$.
-iii) (3 punti) Utilizzare approssimazioni ragionevoli
-e calcolare $V_l - V_s$, la differenza di volume specifico tra acqua liquida e ghiaccio, a
-pressione atmosferica.
+dove $H_\alpha$ è l'entalpia specifica (entalpia per unità di massa) della fase $\alpha$, e $V_\alpha$ è il volume specifico (volume per unità di massa). i) (1,5 punti) Utilizzando $V_g \gg V_l$, trovare un'espressione per la curva di transizione liquido-gas $p(T)$ in termini del calore latente di evaporazione $\Delta H_{lg} \equiv H_l - H_g$, della pressione $p_0$ in un qualsiasi punto di riferimento lungo la curva, della costante dei gas $R$ e della massa molare $\mu$. ii) (1,5 punti) Approssimare la Terra come un sistema costituito da un'atmosfera omogenea, formata da aria e vapore acqueo, in equilibrio con un mare di acqua liquida. Se la temperatura atmosferica aumenta di $3\ ^\circ\text{C}$, di quale percentuale aumenta la pressione del vapore acqueo? (L'attuale temperatura della Terra è $15\ ^\circ\text{C}$.) Potrebbero essere necessari i valori $R = 8.314\ \text{J mol}^{-1}\text{K}^{-1}$ e $\mu = 18.015\ \text{g mol}^{-1}$. iii) (3 punti) Utilizzare approssimazioni ragionevoli e calcolare $V_l - V_s$, la differenza di volume specifico tra acqua liquida e ghiaccio, a pressione atmosferica.
 
 
 <!--fig:start-->
 ![[_attachments/2020 NBPhO2020_english/2020 NBPhO2020_english_p3_f3.png]]
-*Diagramma di fase dell'acqua (vicino triplo punto) *
+*Diagramma di fase dell'acqua (vicino al punto triplo)*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2020 NBPhO2020_english/2020 NBPhO2020_english_p4_f4.png]]
-*Curva di fusione del ghiaccio p-T *
+*Curva di fusione del ghiaccio p-T*
 <!--fig:end-->
 
 **Topic:** [[Thermodynamics]]
@@ -120,10 +94,11 @@ pressione atmosferica.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1c9OvO2VIlKW1gL5rccu4M_yhScMQQQdQ/view)
+**Risposta:** **i) p = p₀ exp(−µ|ΔH_lg|/(RT)) · ii) la pressione di vapore cresce del 21 % circa (|ΔH_lg| ≈ 2503 kJ/kg) · iii) V_l − V_s ≈ −9.2 × 10⁻⁵ m³/kg (|ΔH_sl| ≈ 325 kJ/kg)**
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Nordic-Baltic 2020 — Quesito 2" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Termodinamica,object/battery,object/inductor,object/capacitor,object/switch,object/resistor"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Nordic-Baltic 2020 — Quesito 2" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Termodinamica,object/battery,object/inductor,object/capacitor,object/switch,object/resistor,topic/circuits,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -299,10 +274,15 @@ vii) (2 punti) Proseguendo con la domanda precedente, si può dimostrare che il 
 ![[_attachments/2020 NBPhO2020_english/2020 NBPhO2020_english_p1_f2.png]]
 *Circuiti (a)(b)(c)(d) con diodo tunnel*
 <!--fig:end-->
+**Topic:** [[Circuits]], [[Oscillations & Waves]]
+**Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Differential Equations (metodo)|Differential Equations]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Graph Linearization (competenza)|Graph Linearization]]
+**Objects:** [[Battery (object)|Battery]], [[Inductor (object)|Inductor]], [[Capacitor (object)|Capacitor]], [[Switch (object)|Switch]], [[Resistor (object)|Resistor]]
+**Risposta:** **i) V ≈ 20 mV, I ≈ 15.3 mA · ii) t₁ = LI₁/ℰ = 4 × 10⁻⁸ s · iii) t₂ + t₃ ≈ 4.2 × 10⁻⁸ s · iv) oscillazione a dente di sega tra 1 mA e 21 mA (ampiezza 10 mA attorno a 11 mA), periodo T = 2t₁ = 8 × 10⁻⁸ s · v) quattro regimi: corrente costante 21 mA (ℰ sotto il primo picco, 50 mV); media 11 mA (tra i due picchi); 1 mA (tra il secondo picco e 500 mV); oltre 500 mV la corrente non è definita · vi) V₀ ≈ 125 mV, I₀ ≈ 11.9 mA, R_d ≈ −7.1 Ω · vii) L < |R_d| r C ≈ 0.43 nH**
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Nordic-Baltic 2020 — Quesito 3" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Termodinamica,object/projectile"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Nordic-Baltic 2020 — Quesito 3" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Termodinamica,object/projectile,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -328,25 +308,19 @@ the cone?
 
 <div class="qlang-split" data-lang="it"></div>
 
-3. CONICAL ROOM (3 punti)  Maté Vigh.
-L'interno di un museo moderno è un cono perfetto e retto con un angolo medio-apice $60^{\circ}$ (cioè
-le pareti sono inclinate da $60^{\circ}$ rispetto a
-la verticale). Lanciato dal centro di
-la base del cono, la velocità minima necessaria
-per un proiettile che raggiunge l'apice (cioè il
-il punto più alto delle pareti) è $v_0$. Che cos'è
-velocità minima necessaria per raggiungere la parete di
-Il cono?
+3. STANZA CONICA (3 punti) — Maté Vigh.
+L'interno di un museo moderno è un cono retto perfetto con angolo semiapicale $60^{\circ}$ (ossia le pareti formano un angolo di $60^{\circ}$ con la verticale). Lanciato dal centro della base del cono, il modulo minimo della velocità necessario affinché un proiettile raggiunga l'apice (ossia il punto più alto delle pareti) è $v_0$. Qual è il modulo minimo della velocità richiesto per raggiungere la parete del cono?
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Calculus-Integration (metodo)|Calculus-Integration]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1c9OvO2VIlKW1gL5rccu4M_yhScMQQQdQ/view)
+**Risposta:** **(√3/2)v₀** \* · *risposta dubbia: presa dal PDF delle soluzioni, da confermare*
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Nordic-Baltic 2020 — Quesito 4" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Termodinamica,object/block,object/rope-string"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Nordic-Baltic 2020 — Quesito 4" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Termodinamica,object/block,object/rope-string,topic/newtonian-mechanics,topic/thermodynamics,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -397,64 +371,32 @@ mass off the ground. You may neglect the effect of turbulence on droneʼs thrust
 **Topic:** [[Newtonian Mechanics]], [[Thermodynamics]], [[Fluid Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Block (object)|Block]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Block (object)|Block]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1c9OvO2VIlKW1gL5rccu4M_yhScMQQQdQ/view)
 **Risposta:** **i) µ = tg α ≈ 0.659 · ii) M = 0.796 m ≈ 0.796 kg · iii) ρ(z) = ρ₀(1 − gz/(c_pT₀))^(1/(γ − 1)) · iv) z_max = (c_pT₀/g)(1 − 1.5^(−3(γ − 1))) ≈ 11.3 km**
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-4. Drone (9 punti)  Lasse Franti e Jaan
-Calda, non è così. Un drone sta tirando un cuboide con una corda
-Come mostrato nello schizzo; il cuboide si scivola
-lentamente, con una velocità costante, sul pavimento orizzontale. Il cuboide è realizzato da un materiale omogeneo. È possibile effettuare le misure dal disegno (su una pagina separata)
-presumendo che le dimensioni e le distanze
-su di essa sono corrette in una scala sconosciuta
-fattore.
-Per aiutarvi nel caso in cui
-non hanno accesso a una stampante e hanno bisogno di
-Leggi i testi del problema direttamente dallo schermo del computer, alcune linee a colpi di marchio ausiliari sono
-(che potrebbe o potrebbe essere
-non sono utili).
-i) (2 punti) Trova il coefficiente di attrito
-tra il cuboide e il pavimento.
-(ii) (2 punti) Trova la massa del cubo se il
-la massa del drone è $m = 1\ \text{kg}$.
-iii) (2 punti) In seguito si esaminerà il
-volo di un drone in atmosfera adiabatica. In
-atmosfera adiabatica, i pacchetti d'aria si muovono
-continuamente su o giù, e mentre lo fa,
-espandere o contraere adiabaticamente. - Potrebbe essere
-dimostrato che nell'atmosfera adiabatica la temperatura è una funzione lineare dell'altezza $z$:
-$T = T_0 - zg/c_p$, dove $T_0 = 293\ \text{K}$ è la temperatura sul terreno, $c_p = 1.00\ \text{J g}^{-1}\text{K}^{-1}$ è
-il calore specifico dell'aria a pressione costante,
-e $g = 9.81\ \text{m/s}^2$. Trova la dipendenza di
-densità dell'aria $\rho$ in funzione dell'altezza, in termini
-di densità $\rho_0$ a livello del suolo ($z = 0$),
-calore specifico dell'aria a volume costante $c_v = 0.718\ \text{J g}^{-1}\text{K}^{-1}$, e altre previamente definite
-quantità.
-iv) (3 punti) Supponendo che il massimo di
-l'altezza di volo $z_\text{max}$ di un drone senza carico è
-limitato dalla potenza del motore, trova $z_\text{max}$
-se si sa che la potenza è abbastanza
-per il drone di sollevare un carico pari al 50% della sua
-massa fuori dal terreno. Potresti trascurare l'effetto della turbolenza sulla spinta del drone.
+4. DRONE (9 punti) — Lasse Franti e Jaan
+Kalda. Un drone sta tirando un parallelepipedo rettangolo con una corda, come mostrato nello schizzo; il parallelepipedo scivola lentamente, a velocità costante, sul pavimento orizzontale. Il parallelepipedo è fatto di un materiale omogeneo. È possibile effettuare misurazioni a partire dallo schizzo (su una pagina separata), supponendo che le dimensioni e le distanze riportate su di esso siano corrette entro un fattore di scala sconosciuto. Per aiutarti nel caso in cui non abbia accesso a una stampante e debba leggere i testi del problema direttamente dallo schermo del computer, nel diagramma sono mostrate alcune linee tratteggiate ausiliarie (che potrebbero essere utili oppure no). i) (2 punti) Determina il coefficiente di attrito tra il parallelepipedo e il pavimento. ii) (2 punti) Determina la massa del parallelepipedo sapendo che la massa del drone è $m = 1\ \text{kg}$. iii) (2 punti) In seguito studieremo il volo di un drone in un'atmosfera adiabatica. In un'atmosfera adiabatica, i pacchetti d'aria si muovono continuamente verso l'alto o verso il basso e, nel farlo, si espandono o si contraggono adiabaticamente. Si può dimostrare che, in un'atmosfera adiabatica, la temperatura è una funzione lineare dell'altezza $z$: $T = T_0 - zg/c_p$, dove $T_0 = 293\ \text{K}$ è la temperatura al suolo, $c_p = 1.00\ \text{J g}^{-1}\text{K}^{-1}$ è il calore specifico dell'aria a pressione costante e $g = 9.81\ \text{m/s}^2$. Determina la dipendenza della densità dell'aria $\rho$ in funzione dell'altezza, in termini della densità $\rho_0$ al livello del suolo ($z = 0$), del calore specifico dell'aria a volume costante $c_v = 0.718\ \text{J g}^{-1}\text{K}^{-1}$ e delle altre grandezze definite in precedenza. iv) (3 punti) Supponendo che l'altezza massima di volo $z_\text{max}$ di un drone senza carico sia limitata dalla potenza del suo motore, determina $z_\text{max}$ sapendo che la potenza è appena sufficiente perché il drone sollevi da terra un carico pari al 50% della sua massa. Si può trascurare l'effetto della turbolenza sulla spinta del drone.
 
 
 <!--fig:start-->
 ![[_attachments/2020 NBPhO2020_english/2020 NBPhO2020_english_p5_f5.png]]
-Doni che trascinano cuboide con fune
+*Drone che trascina un cuboide con una fune*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]], [[Thermodynamics]], [[Fluid Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Block (object)|Block]], [[Rope/String (object)|Rope/String]]
+**Objects:** [[Block (object)|Block]], [[Rope-String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1c9OvO2VIlKW1gL5rccu4M_yhScMQQQdQ/view)
+**Risposta:** **i) µ = tg α ≈ 0.659 · ii) M = 0.796 m ≈ 0.796 kg · iii) ρ(z) = ρ₀(1 − gz/(c_pT₀))^(1/(γ − 1)) · iv) z_max = (c_pT₀/g)(1 − 1.5^(−3(γ − 1))) ≈ 11.3 km**
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Nordic-Baltic 2020 — Quesito 5" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Termodinamica,object/tank-container"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Nordic-Baltic 2020 — Quesito 5" data-tags="kg/prova,paese/Nordic-Baltic,comp/Nordic,cluster/Termodinamica,object/tank-container,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -549,101 +491,21 @@ $p$ (Pa)
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1c9OvO2VIlKW1gL5rccu4M_yhScMQQQdQ/view)
 **Risposta:** **valori della soluzione ufficiale (sperimentale): i) la frequenza cresce con il volume d'acqua V: da 144 Hz (V = 0) a 520 Hz (V = 930 ml) · ii) f = (1/2π)√(γRTA²/(µv(V₀ − V))), cioè f ∝ 1/√(V₀ − V) · iii) T² lineare in V: T² = 48 (ms)² − V · 48 (ms)²/l**
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-5. Bottle's Sound (8 punti)  Jaan Kalda
-E Eero Uustalu.
-Strumenti:
-un litro vuoto
-bottiglia, una piccola tazza (circa 100 ml) di acqua nota
-volume (o altro strumento di misurazione dell'acqua)
-volume), uno smartphone con installato Fisics Toolbox Sensor Suite o Fisics Toolbox
-Pro (indicare sulla carta, quale versione ha fatto
-- non utilizzate).
-Se soffri vicino alla bocca della bottiglia, un
-il suono fischiante può essere generato: un suono delicato
-(a moderata forza) il flusso d'aria deve passare
-la bocca della bottiglia perpendicolare alla
-L'asse della bottiglia.
-Il vostro compito è studiare la dipendenza della frequenza $f$ del
-il suono in funzione del volume $V$ occupato dall'acqua all'interno della bottiglia.
-i) (4 punti) mentre soffiamo vicino alla bottiglia
-per la voce, misurare la frequenza sonora utilizzando
-Il sensore di tono o l'analista di spettro della scatola di strumenti di fisica (una volta che l'app è stata
-è lanciato, il menu può essere tirato da
-l'angolo superiore sinistro dello schermo).
-Se tu
-il controllo di ottenere un bel suono distinto, uso
-il rilevatore di tono; altrimenti utilizzare l'analista di spettro per determinare la frequenza di
-Il picco dello spettro. Tabellare i dati di misurazione.
-II) (1 punto) Basandosi su considerazioni teoriche o sull'analisi dei dati, suggerire una
-dipendenza funzionale di $f$ da $V$.
-iii) (3 punti) Testare la validità del vostro suggerimento di questa dipendenza in modo grafico e determinare i parametri di essa. Analisi degli errori
-non è richiesto.
+5. IL SUONO DELLA BOTTIGLIA (8 punti) — Jaan Kalda
+e Eero Uustalu. Strumenti: una bottiglia vuota da 1 litro, una tazza piccola (circa 100 ml) di volume noto (o altro strumento per misurare i volumi d'acqua), uno smartphone con installata “Physics Toolbox Sensor Suite” o “Physics Toolbox Pro” (segna sul foglio quale versione hai utilizzato). Se soffi vicino all'apertura della bottiglia, si può generare un suono fischiante: un flusso d'aria lieve (fino a moderatamente intenso) deve passare attraverso l'apertura della bottiglia perpendicolarmente all'asse della bottiglia. Il tuo compito è studiare la dipendenza della frequenza $f$ del suono generato in funzione del volume $V$ occupato dall'acqua all'interno della bottiglia. i) (4 punti) Mentre soffi vicino all'apertura della bottiglia, misura la frequenza del suono utilizzando il “rilevatore di toni” o l'“analizzatore di spettro” di “Physics Toolbox” (una volta avviata l'app, il menu si può richiamare dall'angolo in alto a sinistra dello schermo). Se riesci a ottenere un suono bello e ben distinto, usa il “rilevatore di toni”; altrimenti usa l'“analizzatore di spettro” per determinare la frequenza del picco dello spettro. Tabella i tuoi dati di misura. ii) (1 punto) Sulla base di considerazioni teoriche o dell'analisi dei dati, suggerisci una dipendenza funzionale di $f$ da $V$. iii) (3 punti) Verifica graficamente la validità del tuo suggerimento riguardo a questa dipendenza e determina i suoi parametri. Non è richiesta l'analisi degli errori.
 
-$-20$
-$-15$
-$-10$
-$-5$
-0
-5
-10
-15
-20
-$T\ (^\circ\text{C})$
-0
-250
-500
-750
-1000
-1250
-1500
-1750
-$p$ (Pa)
-0
-150
-300
-$T\ (^\circ\text{C})$
-$10^3$
-$10^5$
-$10^7$
-$p$ (Pa)
-(l)
-(s)
-(g)
-$-20$
-$-15$
-$-10$
-$-5$
-0
-$T\ (^\circ\text{C})$
-0.00
-0.25
-0.50
-0.75
-1.00
-1.25
-1.50
-1.75
-2.00
-$p$ (Pa)
-$\times 10^8$
-0
-150
-300
-$T\ (^\circ\text{C})$
-$10^3$
-$10^5$
-$10^7$
-$p$ (Pa)
+$-20$ $-15$ $-10$ $-5$ 0 5 10 15 20 $T\ (^\circ\text{C})$ 0 250 500 750 1000 1250 1500 1750 $p$ (Pa) 0 150 300 $T\ (^\circ\text{C})$ $10^3$ $10^5$ $10^7$ $p$ (Pa) (l) (s) (g) $-20$ $-15$ $-10$ $-5$ 0 $T\ (^\circ\text{C})$ 0.00 0.25 0.50 0.75 1.00 1.25 1.50 1.75 2.00 $p$ (Pa) $\times 10^8$ 0 150 300 $T\ (^\circ\text{C})$ $10^3$ $10^5$ $10^7$ $p$ (Pa)
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1c9OvO2VIlKW1gL5rccu4M_yhScMQQQdQ/view)
+**Risposta:** **valori della soluzione ufficiale (sperimentale): i) la frequenza cresce con il volume d'acqua V: da 144 Hz (V = 0) a 520 Hz (V = 930 ml) · ii) f = (1/2π)√(γRTA²/(µv(V₀ − V))), cioè f ∝ 1/√(V₀ − V) · iii) T² lineare in V: T² = 48 (ms)² − V · 48 (ms)²/l**

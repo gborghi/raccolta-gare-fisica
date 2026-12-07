@@ -10,6 +10,14 @@ pdf: gare di altri paesi/India/biologia/NSEB_2023_Question.pdf
 cluster: Meccanica
 n_problemi: '60'
 tags:
+  - topic/newtonian-mechanics
+  - topic/thermodynamics
+  - topic/fluid-mechanics
+  - topic/kinetic-theory
+  - topic/electrostatics
+  - topic/order-of-magnitude-estimation
+  - topic/wave-optics
+  - topic/geometric-optics
   - kg/prova
   - anno/2023
   - paese/India

@@ -380,4 +380,8 @@ Figure 3: Experimental setup for particle identification using a tracking chambe
 ![[_attachments/cnn4lG-IPhO16 - Theory Q3 - Italiano/cnn4lG-IPhO16 - Theory Q3 - Italiano_p6_f3.png]]
 <!--fig:end-->
 
+**Topic:** [[Special Relativity]], [[Electromagnetism]], [[Nuclear & Particle Physics]]
+**Metodi:** [[Relativistic Energy-Momentum (metodo)|Relativistic Energy-Momentum]], [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[Kinematic Equations (metodo)|Kinematic Equations]]
+**Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Objects:** [[Particle Beam (object)|Particle Beam]], [[Electron (object)|Electron]]
 **Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Ceup2ygIG6iTWFdE8OlJsb-p8yHg3xj5/view)

@@ -5,8 +5,6 @@ concept_id: method_first_law_of_thermodynamics
 tags:
   - graph/method
 ---
-<img class="concept-icon" src="../static/concept-icons/first-law-of-thermodynamics-metodo.svg" alt="" loading="lazy">
-
 
 
 *Method* — **1360** problemi/quesiti.

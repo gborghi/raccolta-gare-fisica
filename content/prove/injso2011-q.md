@@ -85,6 +85,7 @@ Le soluzioni separate di HCl (aq) e $\text{H}_2\text{SO}_4$ della stessa concent
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -133,6 +134,7 @@ La figura seguente indica il livello di ormoni ovarici e gonadotropici in un cam
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -171,6 +173,7 @@ I muscoli contenenti grandi quantità di mioglobina sono probabilmente trovati i
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -209,6 +212,7 @@ Il numero massimo di legami ad idrogeno in cui può partecipare la molecola di f
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -284,6 +288,7 @@ Quando un numero diseguale di elettroni non accoppiati è allineato in direzione
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -322,6 +327,7 @@ Un uomo di altezza $h$ che si allontana da un palo di lampada trova la sua ombra
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -360,6 +366,7 @@ Anil, studente di 8° grado, fu chiesto di disegnare una figura che spiegasse co
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -379,7 +386,7 @@ In a housing society, a water pump of efficiency 80% is used to lift water upto 
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
 **Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
@@ -396,8 +403,9 @@ In una società abitativa, una pompa d'acqua di efficienza dell'80% viene utiliz
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -436,6 +444,7 @@ Quando un gas compresso è permesso di espandersi attraverso un piccolo effetto 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -474,6 +483,7 @@ Come sappiamo, un codice di tre basi di azoto è responsabile della specifica di
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -512,6 +522,7 @@ Uno studente aggiunge 5,85 g di NaCl a 1 litro di acqua (il cui pH è stato misu
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -550,6 +561,7 @@ Alcuni epifiti sono anche chiamati "parassiti spaziali" perché [1]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -582,24 +594,23 @@ Which of the above is/are in correct? [1]
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il movimento perpetuo di un corpo non può essere raggiunto sulla terra , in quanto viola la legge della
+Il moto perpetuo di un corpo non può essere realizzato sulla Terra, poiché viola la legge di
 
-i) conservazione della quantità di moto
-ii) conservazione dell'energia
-iii) legge di conservazione della massa
+i) conservazione della quantità di moto ii) conservazione dell'energia iii) legge di conservazione della massa
 
-Qual è/sono corretto? [1]
+Quale/i di quelli sopra è/sono corretto/i? [1]
 
 - (a) solo i
-- b) solo ii
+- (b) solo ii
 - (c) i e ii
-- d) i, ii e iii
+- (d) i, ii e iii
 
 **Topic:** [[Conservation of Energy]], [[Conservation of Momentum]]
 **Metodi:** [[Conservation Laws (metodo)|Conservation Laws]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -638,6 +649,7 @@ Due specie vivono nella stessa località ma ognuna si riproduce in tempi diversi
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -676,6 +688,7 @@ Una sostanza cristallina "A" ha prodotto un precipitato quando trattata con nitr
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -724,6 +737,7 @@ Un veicolo si muove su una strada. Le gocce di inchiostro cadono, una alla volta
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -762,6 +776,7 @@ Una stazione spaziale è fatta girare attorno ad un asse in modo che gli astrona
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -800,6 +815,7 @@ Di seguito sono menzionate alcune coppie di frutta. Usando i criteri di classifi
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -838,6 +854,7 @@ Quale delle seguenti soluzioni avrà un pH vicino a 1,0? [1]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -876,6 +893,7 @@ Un blocco di massa di 5 kg deve essere trascinato lungo una superficie orizzonta
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -914,6 +932,7 @@ Il pKa dell'aspirina, un acido debole, è di 3,5. Il pH del succo gastrico nello
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -962,6 +981,7 @@ Nella croce seguente, il carattere indicato dai maschi (quadrati scuri) e dalle 
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -1000,6 +1020,7 @@ Newton e Einstein avrebbero stretto le mani, quale forza fondamentale avrebbero 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -1038,6 +1059,7 @@ Il composto la cui soluzione di base è di 0,1 M è [1]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -1076,6 +1098,7 @@ Una molecola di DNA ha la sequenza CAT CAT CAT. Se all'inizio della sequenza vie
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -1102,12 +1125,19 @@ What will be the volume of $\text{Cl}_2$ at STP produced during electrolysis of 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quale sarà il volume di $\text{Cl}_2$ in condizioni STP prodotto durante l'elettrolisi di $\text{MgCl}_2$ che produce 6,5 g di Mg (massa atomica di Mg = 24,3 g, Cl = 35,5 g) [1]
+Quale sarà il volume di $\text{Cl}_2$, alle condizioni normali di temperatura e pressione, prodotto durante l'elettrolisi di $\text{MgCl}_2$, che produce 6,5 g di Mg (peso atomico del Mg = 24,3 g, del Cl = 35,5 g) [1]?
 
 - (a) 5,099 litri
 - (b) 5,99 litri
 - (c) 12,02 litri
 - (d) 3,099 litri
+
+**Topic:** [[Chemistry]]
+**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
+**Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
+**Objects:** —
+**Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -1156,6 +1186,7 @@ Calcolare la resistenza equivalente tra i punti A e B nel circuito seguente. [1]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -1194,6 +1225,7 @@ Si sa che tra le piante di mais, un tratto di pianta alta (T) è dominante su na
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -1242,6 +1274,7 @@ Ciascuno dei seguenti quattro immagini rappresenta le catene alimentari. Il punt
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -1280,6 +1313,7 @@ Una certa quantità di gas occupa un volume di 0,1 L quando viene raccolta sopra
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -1318,6 +1352,7 @@ La forza (F), la velocità (v), il tempo (T) e la temperatura ($\theta$) sono sc
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -1366,6 +1401,7 @@ Il grafico temporale di velocità di quattro atleti per un determinato intervall
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -1404,6 +1440,7 @@ Un determinato campione di acido cloridrico concentrato contiene 50% di HCl in m
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -1452,6 +1489,7 @@ Il diagramma di seguito rappresenta il "Dogma centrale" della biologia molecolar
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -1490,6 +1528,7 @@ Quale dei seguenti è un metodo di conservazione ex situ **? [1]**
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -1528,6 +1567,7 @@ Tre specchi piani sono tenuti reciprocamente perpendicolari. Da un certo punto d
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -1559,19 +1599,19 @@ ii) $\text{ZnS (s)} + \text{4O}_2\text{(g)} \longrightarrow \text{ZnSO}_4\text{(
 
 Nella reazione:
 
-i) $\text{BaO}_2\text{(s)} + \text{O}_2\text{(g)} \longrightarrow \text{BaO (s)} + 2\text{O}_2\text{(g)}$
-ii) $\text{ZnS (s)} + \text{4O}_2\text{(g)} \longrightarrow \text{ZnSO}_4\text{(s)} + 4\text{O}_2\text{(g)}$ [1]
+i) $\text{BaO}_2\text{(s)} + \text{O}_2\text{(g)} \longrightarrow \text{BaO (s)} + 2\text{O}_2\text{(g)}$ ii) $\text{ZnS (s)} + \text{4O}_2\text{(g)} \longrightarrow \text{ZnSO}_4\text{(s)} + 4\text{O}_2\text{(g)}$ [1]
 
-- a) il $\text{O}_2$ è ridotto sia in i) che in ii)
-- b) $\text{O}_2$ è ossidato sia in i) che in ii)
-- (c) $\text{O}_2$ si ossida in i) e si riduce in ii)
-- (d) $\text{O}_2$ è ridotto a i) e ossidato a ii)
+- (a) $\text{O}_2$ è ridotto sia in i) che in ii)
+- (b) $\text{O}_2$ viene ossidato sia in i) sia in ii)
+- (c) $\text{O}_2$ viene ossidato in i) e ridotto in ii)
+- (d) $\text{O}_2$ viene ridotto in i) e ossidato in ii)
 
 **Topic:** [[Chemistry]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -1610,6 +1650,7 @@ L'alluminio aiuta a purificare l'acqua con [1]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -1664,6 +1705,7 @@ Supponiamo che ci sia un insieme di triplici in cui due di loro erano identici, 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -1702,6 +1744,7 @@ Tre lampadine elettriche identiche sono collegate parallele tra loro. Quando si 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -1777,6 +1820,7 @@ La ruggine è una miscela di [1]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -1829,6 +1873,7 @@ Shirin era in vacanza a Ooty. Nella sua scuola, ha studiato l'interessante mondo
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -1867,6 +1912,7 @@ Se il prodotto della temperatura della costante del gas R e della temperatura NT
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -1905,6 +1951,7 @@ Da una distanza molto superiore a 2R (R = raggio di curvatura), un oggetto reale
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -1943,6 +1990,7 @@ Una pianta nana pura *Pisum sativum* (piè) è stata trattata con acido gibberel
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -1995,6 +2043,7 @@ Nella tabella seguente, la colonna A rappresenta proteine diverse e la colonna B
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -2023,34 +2072,35 @@ Which of the above options are correct? [1]
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Continuity Equation (metodo)|Continuity Equation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
 **Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Nella figura riportata di seguito, ci sono due serbatoi I e II con superficie trasversale $A_1$ e $A_2$, rispettivamente. Il tasso di flusso d'acqua tra I e II dipenderà da
+Nella figura mostrata di seguito, ci sono due serbatoi I e II con area della sezione trasversale pari rispettivamente a $A_1$ e $A_2$. La portata dell'acqua tra I e II dipenderà da
 
 i) $h_2 - h_3$ ii) $h_1 - h_2$ iii) $A_2/A_1$
 
 <!--fig:start-->
-**Quesito 50**
+**Domanda 50**
 ![[injso2011-Q_p13_f1.png]]
 <!--fig:end-->
 
 Quali delle opzioni sopra indicate sono corrette? [1]
 
-- a) ii e iii
-- b) solo ii
+- (a) ii e iii
+- (b) solo ii
 - (c) solo i
-- d) i e iii
+- (d) i e iii
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Continuity Equation (metodo)|Continuity Equation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** [[Tank/Container (object)|Tank/Container]]
+**Objects:** [[Tank-Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -2089,6 +2139,7 @@ Nel processo Haber per la sintesi dell'ammoniaca, la quantità di ammoniaca form
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -2127,6 +2178,7 @@ Qual è la sequenza corretta in termini di polarità del legame [1]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -2165,6 +2217,7 @@ Quale delle seguenti cose non accade durante il ciclo calvino? [1]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -2203,6 +2256,7 @@ Due cilindri solidi 1 e 2 (massa $M_1 > M_2$ e raggio $R_1 > R_2$) ruotano dal r
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cylinder (object)|Cylinder]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -2255,6 +2309,7 @@ Il primo è che il bambino è stato infettato da varicose di polpo. |
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -2293,6 +2348,7 @@ Se la molecola di HCl è completamente ionica, gli ioni $\text{H}^+$ e $\text{Cl
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.15](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -2345,6 +2401,7 @@ Un rulli si basa su una superficie meno attritiva. Due forze di magnitudo F sono
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.15](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -2383,6 +2440,7 @@ Il pH della soluzione X è 2 e quello di Y è 4. Quale affermazione è corretta 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.15](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -2431,6 +2489,7 @@ Nella figura seguente quale è il valore di R tra i punti A e B? [1]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.16](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -2469,6 +2528,7 @@ Il peso molecolare medio di un aminoacido standard è di 128 dalton. Supponiamo 
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.16](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 
@@ -2520,38 +2580,38 @@ B) In which direction will water move by osmosis? (1 Mark)
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Sezione B (interrogazioni analisiche / lunghe).** Le domande da 61 a 68 contengono 5 punti ciascuno. Le domande sono inoltre segnalate se sono costituite da più di una parte.
+**Sezione B (domande analitiche/estese).** Le domande da 61 a 68 valgono 5 punti ciascuna. I punti saranno indicati anche nelle domande qualora queste abbiano più di una parte.
 
-L'osmosi è il movimento delle molecole d'acqua da una regione della loro maggiore concentrazione (solvente diluito) a una regione della loro concentrazione inferiore (solvente concentrata) attraverso una membrana semipermeabile. Il potenziale dell'acqua è la tendenza delle molecole d'acqua a spostarsi da un luogo all'altro attraverso le membrane. È indicato da $\psi$ ed è misurato in termini di unità denominate "pascals".
+L'osmosi è il movimento delle molecole d'acqua da una regione in cui la loro concentrazione è maggiore (soluzione diluita) a una regione in cui la loro concentrazione è minore (soluzione concentrata), attraverso una membrana semipermeabile. Il potenziale idrico è la tendenza delle molecole d'acqua a spostarsi da un luogo all'altro attraverso le membrane. È indicato con $\psi$ e viene misurato in termini dell'unità chiamata "pascals".
 
-Il potenziale idrico di una cellula vegetale è influenzato da due fattori: la concentrazione di soluto $\psi_s$ e la pressione generata quando il soluto entra e gonfia una cellula vegetale. Quando un soluto si dissolve in acqua pura, la concentrazione delle molecole d'acqua diminuisce e quindi il potenziale idrico diminuisce. La quantità di questa riduzione è conosciuta come potenziale di soluto. Il potenziale idrico si riduce quindi quando viene aggiunto al sistema un soluto. Applicato all'acqua pura o a una soluzione, aumenta il suo potenziale idrico. Questo avviene perché la pressione tende a forzare l'acqua da un luogo all'altro. Quando l'acqua viene pompata nella cella della pianta, la pressione generata è denominata **potenziale di pressione** ed è indicata da $\psi_p$. Il potenziale idrico è influenzato sia dal potenziale di soluto che dal potenziale di pressione. La relazione tra loro è data come:
+Il potenziale idrico di una cellula vegetale è influenzato da 2 fattori, vale a dire: la concentrazione del soluto $\psi_s$ e la pressione generata quando il soluto entra nella cellula vegetale e la gonfia. Quando un soluto si dissolve in acqua pura, la concentrazione delle molecole d'acqua diminuisce e di conseguenza il potenziale idrico si abbassa. L'entità di questa diminuzione è nota come potenziale del soluto. Pertanto, il potenziale idrico si riduce quando si aggiunge un soluto al sistema. Se viene applicata pressione all'acqua pura o a una soluzione, il suo potenziale idrico aumenta. Ciò accade perché la pressione tende a spingere l'acqua da un luogo all'altro. Man mano che l'acqua viene pompata nella cellula vegetale, la pressione generata è definita **potenziale di pressione** e viene indicata con $\psi_p$. Il potenziale idrico è influenzato sia dal potenziale del soluto sia dal potenziale di pressione. La relazione tra essi è data da -
 
 $$\psi = \psi_s + \psi_p$$
 
-Usando la descrizione sopra, rispondi alle seguenti domande.
+Utilizzando la descrizione sopra, rispondi alle seguenti domande.
 
-1. Quale delle seguenti affermazioni è corretta? (1 Marco)
+1. Quale delle seguenti affermazioni è corretta? (1 punto)
 
-- l'acqua pura ha il massimo potenziale idrico, che è sempre positivo.
-b) L'acqua pura ha un potenziale idrico minimo che è sempre negativo.
-c) Tutte le soluzioni hanno potenziali idrici più elevati rispetto all'acqua pura e hanno valori positivi di $\psi$.
-d) Tutte le soluzioni hanno potenziali idrici inferiori a quelli dell'acqua pura e hanno valori negativi di $\psi$.
+(a) L'acqua pura ha il potenziale idrico massimo, che è sempre positivo.
+(b) L'acqua pura ha il potenziale idrico minimo, che è sempre negativo.
+(c) Tutte le soluzioni hanno potenziali idrici superiori a quelli dell'acqua pura e presentano valori positivi di $\psi$.
+(d) Tutte le soluzioni hanno potenziali idrici inferiori a quelli dell'acqua pura e presentano valori negativi di $\psi$.
 
-2. Che cos'è $\psi_p$ di una cellula flaccida? (1 Marco)
+2. Qual è $\psi_p$ di una cellula flaccida? (1 punto)
 
-3. Seguono due cellule vegetali vicine che entrano in contatto tra loro.
+3. Di seguito sono riportate due cellule vegetali adiacenti a contatto tra loro.
 
 <!--fig:start-->
 **Quesito 61**
 ![[injso2011-Q_p17_f1.png]]
 <!--fig:end-->
 
-A) Quale cellula ha il potenziale idrico più elevato? (1 Marco)
-B) In che direzione si muoverà l'acqua con l'ossosi? (1 Marco)
+A) Quale cellula ha il potenziale idrico più elevato? (1 punto)
+B) In quale direzione si muoverà l'acqua per osmosi? (1 punto)
 
-4. Al momento dell'equilibrio due celle avranno lo stesso potenziale idrico. Qual sarà il potenziale idrico in equilibrio? (0,5 Marca)
+4. All'equilibrio, due cellule avranno lo stesso potenziale idrico. Quale sarà il loro potenziale idrico all'equilibrio? (0,5 punti)
 
-5. Supponendo che $\psi_s$ non cambi significativamente, quale sarebbe $\psi_p$ in equilibrio nella cellula A e nella cellula B. (1 Marco)
+5. Ipotizzando che $\psi_s$ non cambi in modo significativo, quale sarebbe $\psi_p$ all'equilibrio nella Cella A e nella Cella B? (1 punto)
 
 **Topic:** [[Biology]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -2615,13 +2675,13 @@ e) How many orbitals are possible in 4th energy level of the given element? (0.5
 
 <div class="qlang-split" data-lang="it"></div>
 
-Un atomo è costituito da un nucleo estremamente piccolo e denso e da uno spazio estranucleare. Il nucleo contiene protoni carichi positivamente, neutroni neutri e queste particelle sono chiamate collettivamente nucleoni. Nel spazio estranucleare gli elettroni carichi negativamente ruotano intorno al nucleo. Una regione dello spazio intorno al nucleo dell'atomo dove è più probabile che l'elettrone sia trovato è chiamata orbitale. In un atomo un grande no. di orbitali elettronici sono presenti. Questi orbitali sono designati da un insieme di numeri noti come numeri quantistici. descrivere la configurazione elettronica, l'energia di un elettrone nell'atomo, la dimensione, la forma e l'orientamento dell'orbita elettronica. Un elemento ha elettroni 2K, 8L, 13M e 1N. [1,5 punti]
+Un atomo è costituito da un nucleo estremamente piccolo e denso e da uno spazio extranucleare. Il nucleo contiene protoni carichi positivamente e neutroni neutri; queste particelle sono collettivamente chiamate nucleoni. Nello spazio extranucleare, gli elettroni carichi negativamente ruotano attorno al nucleo. Una regione dello spazio attorno al nucleo dell'atomo in cui è più probabile trovare l'elettrone è chiamata orbitale. In un atomo sono presenti un gran numero di orbitali elettronici. Questi orbitali sono designati da un insieme di numeri noti come numeri quantici; essi descrivono la configurazione elettronica, l'energia di un elettrone nell'atomo, le dimensioni, la forma e l'orientamento dell'orbitale elettronico. Un elemento ha 2 elettroni K, 8 elettroni L, 13 elettroni M e 1 elettrone N. [1,5 punti]
 
-a) Identificare l'elemento e scrivere la sua configurazione elettronica con l'aiuto del principio di Aufbau. 1,5 marchi)
-b) Quante sotto-conchiglie, orbitali e elettroni non abbinati ha? 1,5 marchi)
-c) Quanti elettroni hanno $l = 1$ e $l = 2$? (1 Marco)
-d) Quanti elettroni nel sotto-caso $d$ hanno $m = 0$ nell'elemento dato? (0,5 Marca)
-e) Quanti orbitali sono possibili nel quarto livello energetico dell'elemento dato? (0,5 Marca)
+a) Identifica l'elemento e scrivine la configurazione elettronica con l'aiuto del principio di Aufbau. (1,5 punti)
+b) Quante sottocapsule, orbitali ed elettroni spaiati possiede? (1,5 punti)
+c) Quanti elettroni hanno $l = 1$ e $l = 2$? (1 punto)
+d) Quanti elettroni nello sottoguscio $d$ hanno $m = 0$ nell'elemento dato? (0,5 punti)
+e) Quanti orbitali sono possibili nel 4th Level energetico del dato elemento? (0,5 punti)
 
 **Topic:** [[Modern-Quantum Physics]]
 **Metodi:** [[Bohr Model & Quantization (metodo)|Bohr Model & Quantization]]

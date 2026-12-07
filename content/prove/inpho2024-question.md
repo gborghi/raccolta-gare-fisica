@@ -38,8 +38,8 @@ Figure out which measurement (A, B, C, D) belongs to which experiment (1, 2, 3, 
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** [[Conducting Sphere (object)|Conducting Sphere]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/19BIdVESzJ5kLWXkRKmx9J2Qy0gVAsBZQ/view)
-**Risposta:** **esperimento 1: D · esperimento 2: A · esperimento 3: C · esperimento 4: B**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kCHJ-5CleGcc2ZIYdhj9grOn3tt8UOzp/view)
+**Risposta:** **esperimento 1: D · esperimento 2: A · esperimento 3: C · esperimento 4: B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -68,6 +68,8 @@ Scoprire quale misura (A, B, C, D) appartiene a quale esperimento (1, 2, 3, 4). 
 **Objects:** [[Conducting Sphere (object)|Conducting Sphere]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/19BIdVESzJ5kLWXkRKmx9J2Qy0gVAsBZQ/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kCHJ-5CleGcc2ZIYdhj9grOn3tt8UOzp/view)
+
+**Risposta:** **esperimento 1: D · esperimento 2: A · esperimento 3: C · esperimento 4: B**
 
 
 
@@ -141,70 +143,70 @@ Find the angle ($\beta$) between the bases of the two prisms if each prism is in
 **Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
 **Objects:** [[Prism (object)|Prism]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/19BIdVESzJ5kLWXkRKmx9J2Qy0gVAsBZQ/view)
-**Risposta:** **a) risposta descrittiva e grafica (procedura con quattro spilli, in cui l'angolo δ è la deviazione minima quando il raggio rifratto è parallelo alla base BC) · b) immagine virtuale dietro la faccia ACDF, identica all'oggetto ma spostata lateralmente (due riflessioni totali interne) · c) immagine virtuale dietro la faccia BCFE, con riflessione totale interna · d) il secondo prisma ha la faccia C'F'E'B' nel piano YZ, a contatto con la faccia CADF del primo, con C' = (0, 1, 0), F' = (0, 0, 0), E' = (0, 0, √2), B' = (0, 1, √2); l'osservatore sta nel piano YZ e guarda la faccia C'F'E'B' del secondo prisma · e) α = sin⁻¹(μ₁ sin(A/2)) + sin⁻¹(μ₂ sin(A/2)) = 105°44′, β = 240° − [sin⁻¹(μ₁ sin(A/2)) + sin⁻¹(μ₂ sin(A/2))] = 134°16′, deviazione totale δ = 2·[sin⁻¹(μ₁ sin(A/2)) + sin⁻¹(μ₂ sin(A/2)) − A] = 91°28′**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kCHJ-5CleGcc2ZIYdhj9grOn3tt8UOzp/view)
+**Risposta:** **a) risposta descrittiva e grafica (procedura con quattro spilli, in cui l'angolo δ è la deviazione minima quando il raggio rifratto è parallelo alla base BC) · b) immagine virtuale dietro la faccia ACDF, identica all'oggetto ma spostata lateralmente (due riflessioni totali interne) · c) immagine virtuale dietro la faccia BCFE, con riflessione totale interna · d) il secondo prisma ha la faccia C'F'E'B' nel piano YZ, a contatto con la faccia CADF del primo, con C' = (0, 1, 0), F' = (0, 0, 0), E' = (0, 0, √2), B' = (0, 1, √2); l'osservatore sta nel piano YZ e guarda la faccia C'F'E'B' del secondo prisma · e) α = sin⁻¹(μ₁ sin(A/2)) + sin⁻¹(μ₂ sin(A/2)) = 105°44′, β = 240° − [sin⁻¹(μ₁ sin(A/2)) + sin⁻¹(μ₂ sin(A/2))] = 134°16′, deviazione totale δ = 2·[sin⁻¹(μ₁ sin(A/2)) + sin⁻¹(μ₂ sin(A/2)) − A] = 91°28′**
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**2. Un Potpourri di Problemi di Prisma**
+**2. Un potpourri di problemi sui prismi**
 
-(a) **[7 marchi]** Nel metodo più comune per determinare l'angolo di deviazione minima con un prisma, si registrano gli angoli di deviazione ($\delta$) per vari angoli di incidenza ($i$) e poi si disegna un grafico. Tuttavia, il professor Joseph propose un'idea ingegnosa per determinare l'angolo di deviazione minima con un solo angolo di incidenza. Desideroso di condividere la sua scoperta, scrisse una lettera al suo amico, il professor Amal Nathan, descrivendo il suo metodo per un prisma equilaterale. Secondo il professor Joseph, gli unici strumenti necessari erano quattro stivali, una tavola, una penna o una matita, una scala, un prolungatore e, naturalmente, il prisma. Egli affermò persino che non si potrebbero avere bisogno di tutti i materiali elencati.
+(a) **[7 punti]** Nel metodo più comune per determinare l'angolo di deviazione minima tramite un prisma, si registrano gli angoli di deviazione ($\delta$) per vari angoli di incidenza ($i$) e poi si traccia un grafico. Tuttavia, il professor Joseph ha proposto un'idea ingegnosa per determinare l'angolo di deviazione minima con un unico angolo di incidenza. Desideroso di condividere la sua scoperta, ha scritto una lettera al suo amico, il professor Amal Nathan, illustrando il suo metodo per un prisma equilatero. Secondo il professor Joseph, gli unici strumenti necessari erano quattro spilli, una tavola, un pennarello o una matita, un righello, un goniometro e, naturalmente, il prisma. Ha persino affermato che potrebbe non essere necessario disporre di tutti i materiali elencati.
 
-Nella sua lettera, il professor Joseph cominciò a disegnare una figura per illustrare il metodo. Qui il triangolo ABC è la traccia del prisma. La curva tracciata è un arco di un cerchio centrato su A. I cerchi puntati sono incentrati sui punti di intersezione dell'arco con i lati del triangolo. Purtroppo, ha dimenticato di completare la figura. Puoi descrivere il metodo sperimentale per determinare l'angolo di deviazione minima usando la figura incompiuta del professor Joseph? Deve fornire quanto segue:
+Nella sua lettera, il professor Joseph iniziò a abbozzare una figura per illustrare il metodo. Qui il triangolo ABC è la traccia del prisma. La curva tratteggiata è un arco di cerchio avente centro in A. I cerchi a puntini hanno centro nei punti di intersezione dell'arco con i lati del triangolo. Purtroppo, dimenticò di completare la figura. Riesci a descrivere il metodo sperimentale per determinare l'angolo di deviazione minima utilizzando la figura incompleta del professor Joseph? Devi fornire quanto segue:
 
-1. Un diagramma completo dei raggi utilizzando la figura data. Potete usare quello già indicato sulla scheda di risposte o disegnare una nuova.
-2. Descrizione delle fasi sperimentali essenziali utilizzando parte o tutta l'attrezzatura sopra menzionata e niente di più. Per questo, utilizzare il foglio di risposta dettagliato.
+1. Un diagramma dei raggi completo, basato sulla figura fornita. Puoi utilizzare quello già fornito sul foglio delle risposte oppure disegnarne uno nuovo.
+2. Tracciato delle fasi sperimentali essenziali, utilizzando alcuni o tutti i dispositivi menzionati sopra e nient'altro. A tale scopo, usa il foglio delle risposte dettagliato.
 
 <!--fig:start-->
-**Quesito 2**
+**Domanda 2**
 ![[INPHO2024-Question_p2_f2.png]]
 <!--fig:end-->
 
-b) **[1,5 punti]** Considerate un prisma a angolo retto con isosceles come illustrato di seguito. Il prisma è posizionato su un tavolo (piano $x$-$y$). Le facce triangolari sono superfici non refratte. L'indice di rifrazione del prisma è di 1,50. I lati AB = AC = AD = 1 unità. Il prisma è posizionato in modo tale che il punto D sia all'origine, con gli assi definiti nella figura. Un oggetto a forma di freccia è incollato sulla facciata BCFE del prisma come mostrato. Disegnare l'immagine dell'oggetto vista da un osservatore davanti alla faccia BCFE.
+(b) **[1,5 punti]** Si consideri un prisma isoscele rettangolo come raffigurato di seguito. Il prisma è collocato su un tavolo (piano $x$-$y$). Le facce triangolari sono superfici non rifrangenti. L'indice di rifrazione del prisma è 1,50. I lati AB = AC = AD misurano 1 unità. Il prisma è posizionato in modo che il punto D sia all'origine, con gli assi definiti nella figura. Un oggetto a forma di freccia è incollato sulla faccia BCFE del prisma come mostrato. Disegnare l'immagine dell'oggetto così come è vista da un osservatore di fronte alla faccia BCFE.
 
 <!--fig:start-->
-**Quesito 2**
+**Domanda 2**
 ![[INPHO2024-Question_p3_f1.png]]
 <!--fig:end-->
 
-(c) **[1,5 segni]** Ora un oggetto, a forma della lettera "P" come illustrato nella figura a sinistra qui sotto, è tenuto davanti alla faccia ABED del prisma, posizionato su un tavolo ($x$-$y$ piano). La corrispondente vista superiore di questa configurazione è presentata anche nella figura a destra qui sotto.
+(c) **[1,5 punti]** Ora un oggetto, a forma della lettera "P" come illustrato nella figura a sinistra qui sotto, viene tenuto davanti alla faccia ABED del prisma, che è collocato su un tavolo (piano $x$-$y$). La corrispondente vista in pianta di questa configurazione è presentata anche nella figura a destra qui sotto.
 
 <!--fig:start-->
-**Quesito 2**
+**Domanda 2**
 ![[INPHO2024-Question_p3_f2.png]]
 <!--fig:end-->
 
-Disegnare l'immagine della "P" vista da un osservatore davanti al viso ACFD. Inoltre, disegna un diagramma di raggi qualitativo che illustra la formazione dell'immagine.
+Traccia l'immagine della "P" così come appare a un osservatore di fronte alla faccia ACFD. Inoltre, traccia uno schema qualitativo dei raggi che illustri la formazione dell'immagine.
 
-(d) **[5 segni]** In questa parte, accanto all'impostazione della parte (c) con il prisma ABCDEF e l'oggetto "P" posizionato davanti alla sua faccia ABED, si introduce un altro prisma identico, A'B'C'D'E'F' (vedere sotto).
+(d) **[5 punti]** In questa parte, accanto alla configurazione della parte (c) con il prisma ABCDEF e l'oggetto "P" posizionato davanti alla sua faccia ABED, introduciamo un altro prisma identico, A'B'C'D'E'F' (vedi sotto).
 
 <!--fig:start-->
-**Quesito 2**
+**Domanda 2**
 ![[INPHO2024-Question_p3_f3.png]]
 <!--fig:end-->
 
-Un esperimento specifico richiede di posizionare il prisma A'B'C'D'E'F' in combinazione con l'impostazione esistente in modo da ottenere la seguente immagine (come mostrato di seguito) dell'oggetto "P".
+Un esperimento specifico richiede di posizionare il prisma A'B'C'D'E'F' in combinazione con la configurazione esistente, in modo da poter ottenere l'immagine seguente (come mostrato di seguito) dell'oggetto "P".
 
 <!--fig:start-->
-**Quesito 2**
+**Domanda 2**
 ![[INPHO2024-Question_p3_f4.png]]
 <!--fig:end-->
 
-Senza disturbare il prisma ABCDEF, dove e come si potrebbe tenere il prisma A'B'C'D'E'F' per ottenere questa immagine risultante?
+Senza disturbare il prisma ABCDEF, dove e come terresti il prisma A'B'C'D'E'F' per ottenere questa immagine risultante?
 
-Fornisci la tua risposta in termini di coordinate delle vertici del prisma A'B'C'D'E'F', prendendo come origine il vertice D del primo prisma. Inoltre, specifica che per vedere una tale immagine, lo spettatore deve essere rivolto verso quale particolare volto del prisma.
+Fornisci la tua risposta in termini delle coordinate dei vertici del prisma A'B'C'D'E'F', prendendo il vertice D del primo prisma come origine. Inoltre, specifica verso quale faccia particolare del prisma deve essere rivolto lo spettatore per visualizzare un'immagine del genere.
 
-*Signore:* La posizione del secondo prisma è tale che qualsiasi delle parti (come almeno una delle vertici, bordi o facce) tocchi il tavolo. Il visitatore deve essere posizionato in modo da consentire una chiara linea di visione verso l'area in cui si forma l'immagine, assicurando una visione senza ostacoli dell'immagine desiderata.
+*Suggerimento:* La posizione del secondo prisma è tale che una qualsiasi delle parti (ad esempio almeno uno dei vertici, dei spigoli o delle facce) tocchi il tavolo. L'osservatore dovrebbe essere posizionato in modo da avere una linea di vista chiara verso l'area in cui si forma l'immagine, garantendo così una visuale non ostruita dell'immagine desiderata.
 
-(e) **[3 segni]** In uno spettrografo, due prismi equilaterali indicati come 1 e 2 con indici di rifrazione $\mu_1 = 1.50$ e $\mu_2 = 1.68$, rispettivamente, sono posizionati uno dopo l'altro (vedere figura seguente). Il raggio incidente è mostrato a sinistra e il raggio emergente finale è mostrato a destra.
+(e) **[3 punti]** In uno spettrografo, due prismi equilateri indicati con 1 e 2, con indici di rifrazione rispettivamente pari a $\mu_1 = 1.50$ e $\mu_2 = 1.68$, sono disposti uno dopo l'altro (vedi la figura sottostante). Il raggio incidente è mostrato a sinistra e il raggio emergente finale è mostrato a destra.
 
 <!--fig:start-->
-**Quesito 2**
+**Domanda 2**
 ![[INPHO2024-Question_p4_f1.png]]
 <!--fig:end-->
 
-Trova l'angolo ($\beta$) tra le basi dei due prismi se ciascun prisma è individualmente regolato per la deviazione minima dei rispettivi raggi incidenti. Ottenere la deviazione totale $\delta$ del fascio luminoso in questa configurazione. Esprimere le risposte in termini di $\mu_1, \mu_2, A$. Calcolare $\beta$ e $\delta$ in gradi.
+Trova l'angolo ($\beta$) tra le basi dei due prismi se ciascun prisma viene regolato individualmente per la deviazione minima rispetto ai rispettivi raggi incidenti. Determina la deviazione totale $\delta$ del fascio di luce in questa configurazione. Esprimi le tue risposte in termini di $\mu_1, \mu_2, A$. Calcola $\beta$ e $\delta$ in gradi.
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]]
@@ -212,6 +214,7 @@ Trova l'angolo ($\beta$) tra le basi dei due prismi se ciascun prisma è individ
 **Objects:** [[Prism (object)|Prism]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/19BIdVESzJ5kLWXkRKmx9J2Qy0gVAsBZQ/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kCHJ-5CleGcc2ZIYdhj9grOn3tt8UOzp/view)
+**Risposta:** **a) risposta descrittiva e grafica (procedura con quattro spilli, in cui l'angolo δ è la deviazione minima quando il raggio rifratto è parallelo alla base BC) · b) immagine virtuale dietro la faccia ACDF, identica all'oggetto ma spostata lateralmente (due riflessioni totali interne) · c) immagine virtuale dietro la faccia BCFE, con riflessione totale interna · d) il secondo prisma ha la faccia C'F'E'B' nel piano YZ, a contatto con la faccia CADF del primo, con C' = (0, 1, 0), F' = (0, 0, 0), E' = (0, 0, √2), B' = (0, 1, √2); l'osservatore sta nel piano YZ e guarda la faccia C'F'E'B' del secondo prisma · e) α = sin⁻¹(μ₁ sin(A/2)) + sin⁻¹(μ₂ sin(A/2)) = 105°44′, β = 240° − [sin⁻¹(μ₁ sin(A/2)) + sin⁻¹(μ₂ sin(A/2))] = 134°16′, deviazione totale δ = 2·[sin⁻¹(μ₁ sin(A/2)) + sin⁻¹(μ₂ sin(A/2)) − A] = 91°28′**
 
 
 
@@ -264,27 +267,27 @@ where $v_r = \dot{r}$ is the "radial" speed and $v_t = r\dot{\theta}$ is the "ta
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Satellite (object)|Satellite]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/19BIdVESzJ5kLWXkRKmx9J2Qy0gVAsBZQ/view)
-**Risposta:** **a) v_r = −(e·l/(m·r₀))·sin θ = −e·√(GM/(a(1 − e²)))·sin θ; v_t = l/(m·r) = √(GM/(a(1 − e²)))·(1 − e cos θ), con l = m·r₀·√(GM/(a(1 − e²))); v_p = √(GM(1 + e)/(a(1 − e))), v_a = √(GM(1 − e)/(a(1 + e))) · b) E = −GMm/(2a) · c) KE = GMm(1 + e² − 2e cos θ)/(2a(1 − e²)), con minimo GMm(1 − e)/(2a(1 + e)) per θ = 0 e massimo GMm(1 + e)/(2a(1 − e)) per θ = π · d) T = 10.75 h · e) Δv = v_p' − v_p = 10.327 − 10.251 = 0.076 km/s · f) Δv' = v_m − v_mp = 1.633 − 1.838 = −0.205 km/s**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kCHJ-5CleGcc2ZIYdhj9grOn3tt8UOzp/view)
+**Risposta:** **a) v_r = −(e·l/(m·r₀))·sin θ = −e·√(GM/(a(1 − e²)))·sin θ; v_t = l/(m·r) = √(GM/(a(1 − e²)))·(1 − e cos θ), con l = m·r₀·√(GM/(a(1 − e²))); v_p = √(GM(1 + e)/(a(1 − e))), v_a = √(GM(1 − e)/(a(1 + e))) · b) E = −GMm/(2a) · c) KE = GMm(1 + e² − 2e cos θ)/(2a(1 − e²)), con minimo GMm(1 − e)/(2a(1 + e)) per θ = 0 e massimo GMm(1 + e)/(2a(1 − e)) per θ = π · d) T = 10.75 h · e) Δv = v_p' − v_p = 10.327 − 10.251 = 0.076 km/s · f) Δv' = v_m − v_mp = 1.633 − 1.838 = −0.205 km/s**
 
 
 <div class="qlang-split" data-lang="it"></div>
 
 **3. Chandrayaan-3**
 
-Il 14 luglio 2023, il satellite lunare dell'India, Chandrayaan-3, è stato lanciato con successo dall'Organizzazione indiana per la ricerca spaziale (ISRO). Chandrayaan-3 (massa $m = 3900\ \text{kg}$) è stato portato sulla Luna attraverso una serie di orbite Earth Bound Manoeuvres (Eliptica) come descritto nella figura di seguito.
+Il 14 luglio 2023, il satellite della missione lunare indiana Chandrayaan-3 è stato lanciato con successo dall'Organizzazione indiana per la ricerca spaziale (ISRO). Chandrayaan-3 (massa $m = 3900\ \text{kg}$) è stato portato sulla Luna attraverso una serie di orbite ellittiche di manovre vincolate alla Terra (EBN), come mostrato nella figura sottostante.
 
 <!--fig:start-->
-**Quesito 3**
+**Domanda 3**
 ![[INPHO2024-Question_p4_f2.png]]
 <!--fig:end-->
 
-In questo problema, esploreremo la fisica che governa una parte del suo viaggio, utilizzando un modello semplificato. Per tutte le parti di questo problema tranne la parte (f), consideriamo che Chandrayaan-3 si muova solo sotto l'influenza della gravità terrestre (una forza centrale).
+In questo problema, esploreremo la fisica che governa una parte del suo viaggio, utilizzando un modello semplificato. Per tutte le parti di questo problema ad eccezione della parte (f), consideriamo che Chandrayaan-3 si muova solo sotto l'influenza della gravità terrestre (una forza centrale).
 
-(a) **[6 marks]** Al lancio, Chandrayaan-3 è entrata in orbita ellittica attorno alla Terra, con la Terra a uno dei foci (E) come mostrato di seguito. I punti P e A sono il perigeo (punto più vicino alla Terra) e l'apoggio (punto più lontano dalla Terra), rispettivamente. Introducendo il sistema di coordinate polari ($r,\theta$), dove $\vec{r}$ è il vettore dal centro della Terra (originario) al satellite, e $\theta$ è l'angolo che $\vec{r}$ fa con l'asse principale (PA $= 2a$). Le direzioni dei vettori unitari $\hat{r}$ e $\hat{\theta}$ sono indicate nella figura.
+(a) **[6 punti]** Al lancio, Chandrayaan-3 è entrato in un'orbita ellittica attorno alla Terra, con la Terra in uno dei fuochi (E), come mostrato di seguito. I punti P e A sono rispettivamente il perigeo (il punto più vicino alla Terra) e l'apogeo (il punto più lontano dalla Terra). Introduciamo il sistema di coordinate polari ($r,\theta$), in cui $\vec{r}$ è il vettore che va dal centro della Terra (origine) al satellite, e $\theta$ è l'angolo che $\vec{r}$ forma con l'asse maggiore (PA $= 2a$). Le direzioni dei vettori unitari $\hat{r}$ e $\hat{\theta}$ sono mostrate nella figura.
 
 <!--fig:start-->
-**Quesito 3**
+**Domanda 3**
 ![[INPHO2024-Question_p5_f1.png]]
 <!--fig:end-->
 
@@ -292,21 +295,21 @@ L'equazione dell'ellisse può essere scritta in coordinate polari come
 
 $$r = \frac{r_0}{(1 - e \cos\theta)}$$
 
-dove $e$ è l'escentricità dell'orbita ($0 < e < 1$) e $r_0$ si chiama latus rectum. La velocità $\vec{v}$ del satellite in coordinate polari può essere scritta come
+dove $e$ è l'eccentricità dell'orbita ($0 < e < 1$) e $r_0$ è chiamato latus rectum. La velocità $\vec{v}$ del satellite in coordinate polari può essere espressa come
 
 $$\vec{v} = v_r\hat{r} + v_t\hat{\theta} = \dot{r}\hat{r} + r\dot{\theta}\hat{\theta}$$
 
-dove $v_r = \dot{r}$ è la velocità "radial" e $v_t = r\dot{\theta}$ è la velocità "tangenziale". Rendere diagrammi schematici delle velocità $v_r$ e $v_t$ come funzioni di $\theta$ su un'orbita completa. Indicare i punti significativi delle parti in termini di $a$, $e$ e di altre variabili.
+dove $v_r = \dot{r}$ è la velocità "radiale" e $v_t = r\dot{\theta}$ è la velocità "tangenziale". Traccia grafici schematici delle velocità $v_r$ e $v_t$ in funzione di $\theta$ nell'arco di un'orbita completa. Segna sui grafici i punti significativi in termini di $a$, $e$ e altre variabili.
 
-b) **[1,5 punti]** Ottenere un'espressione dell'energia totale ($E$) del satellite in orbita in termini di $a$ e di altre costanti.
+(b) **[1,5 punti]** Ottenere un'espressione per l'energia totale ($E$) del satellite in orbita in funzione di $a$ e di altre costanti.
 
-c) **[1 segni]** Tracciare l'energia cinetica (KE) del satellite come funzione di $\theta$ su un'orbita completa. Indicare i punti significativi in termini di $a$, $e$ e di altre variabili.
+(c) **[1 punto]** Traccia l'energia cinetica (KE) del satellite in funzione di $\theta$ nell'arco di un'orbita completa. Segna eventuali punti significativi in termini di $a$, $e$ e altre variabili.
 
-d) **[1,5 marchi]** Il perigeo e l'apoggio dell'orbita ellittica nella parte (a) sono rispettivamente 200 km e 36500 km. Generalmente viene descritta come un'orbita ($200 \times 36500$) km. Qui le distanze sono definite dalla superficie della Terra. Calcolare il periodo di rotazione $T$ (in ore) di Chandrayaan-3 in questa orbita.
+(d) **[1,5 punti]** Il perigeo e l'apogeo dell'orbita ellittica della parte (a) sono rispettivamente di 200 km e 36.500 km. Generalmente viene descritta come un'orbita di ($200 \times 36500$) km. Qui le distanze sono misurate a partire dalla superficie della Terra. Calcola il periodo di rotazione $T$ (in ore) di Chandrayaan-3 in questa orbita.
 
-(e) **[2,5 punti]** Per spostare Chandrayaan-3 dalla prima orbita (parte (d)) verso un'altra orbita ellittica EBN-1, è stato applicato un impulso istantaneo al perigeo cambiando la velocità di $\Delta v$, senza alterare la direzione. Questo ha cambiato l'apoggio a 41800 km sopra la superficie terrestre mantenendo il perigeo invariato. Calcolare $\Delta v$.
+(e) **[2,5 punti]** Per spostare Chandrayaan-3 dalla prima orbita (nella parte (d)) a un'altra orbita ellittica, EBN-1, al perigeo è stata applicata una spinta istantanea modificando la velocità di $\Delta v$, senza alterare la direzione. Ciò ha portato l'apogeo a 41800 km sopra la superficie terrestre, mantenendo invariato il perigeo. Calcola $\Delta v$.
 
-(f) **[1,5 punti]** Dopo una serie di manovre, Chandrayaan-3 è stato posizionato in un'orbita ellittica di ($100 \times 1437$) km intorno alla Luna. Qui le distanze sono calcolate dalla superficie della Luna. Calcolare il cambiamento di velocità $\Delta v'$, applicato al perigeo, che è necessario per portare Chandrayaan-3 da questa orbita ellittica ad un'orbita circolare a una distanza di 100 km dalla superficie della Luna. Per questa parte, supponiamo che Chandrayaan-3 sia solo sotto l'influenza del campo gravitazionale della Luna.
+(f) **[1,5 punti]** Dopo una serie di manovre, Chandrayaan-3 è stato inserito in un'orbita ellittica di ($100 \times 1437$) km attorno alla Luna. Qui le distanze sono calcolate a partire dalla superficie della Luna. Calcola la variazione di velocità $\Delta v'$, applicata al perigeo, necessaria per portare Chandrayaan-3 da questa orbita ellittica a un'orbita circolare a una distanza di 100 km dalla superficie della Luna. Per questa parte, si assuma che Chandrayaan-3 sia sottoposto esclusivamente all'influenza del campo gravitazionale della Luna.
 
 **Topic:** [[Gravitation]], [[Astrophysics]]
 **Metodi:** [[Kepler's Laws (metodo)|Kepler's Laws]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]]
@@ -314,6 +317,7 @@ d) **[1,5 marchi]** Il perigeo e l'apoggio dell'orbita ellittica nella parte (a)
 **Objects:** [[Satellite (object)|Satellite]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/19BIdVESzJ5kLWXkRKmx9J2Qy0gVAsBZQ/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kCHJ-5CleGcc2ZIYdhj9grOn3tt8UOzp/view)
+**Risposta:** **a) v_r = −(e·l/(m·r₀))·sin θ = −e·√(GM/(a(1 − e²)))·sin θ; v_t = l/(m·r) = √(GM/(a(1 − e²)))·(1 − e cos θ), con l = m·r₀·√(GM/(a(1 − e²))); v_p = √(GM(1 + e)/(a(1 − e))), v_a = √(GM(1 − e)/(a(1 + e))) · b) E = −GMm/(2a) · c) KE = GMm(1 + e² − 2e cos θ)/(2a(1 − e²)), con minimo GMm(1 − e)/(2a(1 + e)) per θ = 0 e massimo GMm(1 + e)/(2a(1 − e)) per θ = π · d) T = 10.75 h · e) Δv = v_p' − v_p = 10.327 − 10.251 = 0.076 km/s · f) Δv' = v_m − v_mp = 1.633 − 1.838 = −0.205 km/s**
 
 
 
@@ -343,8 +347,8 @@ $$\vec{B} = \begin{cases} B\hat{z} & \text{for } x \le 0 \\ 0 & \text{for } x \g
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Coil (object)|Coil]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/19BIdVESzJ5kLWXkRKmx9J2Qy0gVAsBZQ/view)
-**Risposta:** **a) x(t) = (g/ω₀²)·(1 − cos ω₀t), con ω₀² = B²w²/(mL) · b) il telaio oscilla (con ampiezza x_m = 2g/ω₀² = 2gmL/(B²w²)) se m < m₀ = hB²w²/(2gL); per m > m₀ esce dal campo magnetico**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kCHJ-5CleGcc2ZIYdhj9grOn3tt8UOzp/view)
+**Risposta:** **a) x(t) = (g/ω₀²)·(1 − cos ω₀t), con ω₀² = B²w²/(mL) · b) il telaio oscilla (con ampiezza x_m = 2g/ω₀² = 2gmL/(B²w²)) se m < m₀ = hB²w²/(2gL); per m > m₀ esce dal campo magnetico**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -370,6 +374,8 @@ b) **[6 punti]** Immaginate diversi possibili scenari per la natura del moviment
 **Objects:** [[Coil (object)|Coil]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/19BIdVESzJ5kLWXkRKmx9J2Qy0gVAsBZQ/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kCHJ-5CleGcc2ZIYdhj9grOn3tt8UOzp/view)
+
+**Risposta:** **a) x(t) = (g/ω₀²)·(1 − cos ω₀t), con ω₀² = B²w²/(mL) · b) il telaio oscilla (con ampiezza x_m = 2g/ω₀² = 2gmL/(B²w²)) se m < m₀ = hB²w²/(2gL); per m > m₀ esce dal campo magnetico**
 
 
 
@@ -407,8 +413,8 @@ You may leave the answer in terms of a suitable integral involving $L_0, M$ and 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cylinder (object)|Cylinder]], [[Piston (object)|Piston]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/19BIdVESzJ5kLWXkRKmx9J2Qy0gVAsBZQ/view)
-**Risposta:** **a) v_p = √((C_v/M)·(T₀ − T)); il processo smette di essere quasistatico per T < T_c = C_v·T₀·m/(3RM + m·C_v) ≈ 3 K (m = massa molare del gas; con la velocità media 3.5 K, con la più probabile 4.4 K) · b) t = −(1/(B₁T₀²))·∫ du/(u^(5/2)·(1 − u)^(1/2)) con u da u₀ = 1 a u = T/T₀ e B₁ = 2√(2/3)·√(N_A·k/M)/(L₀·T₀^(3/2)) · c) dT/dt è sempre negativo, nullo per T = 300 K, con un minimo per T = 250 K · d) T = 20 K dopo t = 0.232 s, con v_p = 132.1 m/s**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kCHJ-5CleGcc2ZIYdhj9grOn3tt8UOzp/view)
+**Risposta:** **a) v_p = √((C_v/M)·(T₀ − T)); il processo smette di essere quasistatico per T < T_c = C_v·T₀·m/(3RM + m·C_v) ≈ 3 K (m = massa molare del gas; con la velocità media 3.5 K, con la più probabile 4.4 K) · b) t = −(1/(B₁T₀²))·∫ du/(u^(5/2)·(1 − u)^(1/2)) con u da u₀ = 1 a u = T/T₀ e B₁ = 2√(2/3)·√(N_A·k/M)/(L₀·T₀^(3/2)) · c) dT/dt è sempre negativo, nullo per T = 300 K, con un minimo per T = 250 K · d) T = 20 K dopo t = 0.232 s, con v_p = 132.1 m/s**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -442,6 +448,8 @@ d) **[4 punti]** A che ora $t$ la temperatura $T$ del gas raggiunge i 20K? Qual 
 **Objects:** [[Cylinder (object)|Cylinder]], [[Piston (object)|Piston]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/19BIdVESzJ5kLWXkRKmx9J2Qy0gVAsBZQ/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kCHJ-5CleGcc2ZIYdhj9grOn3tt8UOzp/view)
+
+**Risposta:** **a) v_p = √((C_v/M)·(T₀ − T)); il processo smette di essere quasistatico per T < T_c = C_v·T₀·m/(3RM + m·C_v) ≈ 3 K (m = massa molare del gas; con la velocità media 3.5 K, con la più probabile 4.4 K) · b) t = −(1/(B₁T₀²))·∫ du/(u^(5/2)·(1 − u)^(1/2)) con u da u₀ = 1 a u = T/T₀ e B₁ = 2√(2/3)·√(N_A·k/M)/(L₀·T₀^(3/2)) · c) dT/dt è sempre negativo, nullo per T = 300 K, con un minimo per T = 250 K · d) T = 20 K dopo t = 0.232 s, con v_p = 132.1 m/s**
 
 
 
@@ -483,10 +491,10 @@ Help her to analyse the experiment.
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/19BIdVESzJ5kLWXkRKmx9J2Qy0gVAsBZQ/view)
-**Risposta:** **valori della soluzione ufficiale (sperimentale): a) c_s = 4f·(L − (Q/A)·t + 0.3d)/n, con A = πd²/4 e n intero dispari · b) 1/f = −4(Q/A)·t/(n·c_s) + 4(L + 0.3d)/(n·c_s), grafico di 1/f in funzione di t: fondamentale (n = 1) pendenza −2.84×10⁻⁵, intercetta 3.42×10⁻³, c_s = 359 m/s, Q = 1.20 mL/s; terza armonica (n = 3) pendenza −1.12×10⁻⁵, intercetta 1.12×10⁻³, c_s = 366 m/s, Q = 1.24 mL/s**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kCHJ-5CleGcc2ZIYdhj9grOn3tt8UOzp/view)
+**Risposta:** **valori della soluzione ufficiale (sperimentale): a) c_s = 4f·(L − (Q/A)·t + 0.3d)/n, con A = πd²/4 e n intero dispari · b) 1/f = −4(Q/A)·t/(n·c_s) + 4(L + 0.3d)/(n·c_s), grafico di 1/f in funzione di t: fondamentale (n = 1) pendenza −2.84×10⁻⁵, intercetta 3.42×10⁻³, c_s = 359 m/s, Q = 1.20 mL/s; terza armonica (n = 3) pendenza −1.12×10⁻⁵, intercetta 1.12×10⁻³, c_s = 366 m/s, Q = 1.24 mL/s**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -523,6 +531,8 @@ b) **[8 punti]** Scegliere una coppia di variabili adatte e disegnare un grafico
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
-**Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
+**Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/19BIdVESzJ5kLWXkRKmx9J2Qy0gVAsBZQ/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kCHJ-5CleGcc2ZIYdhj9grOn3tt8UOzp/view)
+
+**Risposta:** **valori della soluzione ufficiale (sperimentale): a) c_s = 4f·(L − (Q/A)·t + 0.3d)/n, con A = πd²/4 e n intero dispari · b) 1/f = −4(Q/A)·t/(n·c_s) + 4(L + 0.3d)/(n·c_s), grafico di 1/f in funzione di t: fondamentale (n = 1) pendenza −2.84×10⁻⁵, intercetta 3.42×10⁻³, c_s = 359 m/s, Q = 1.20 mL/s; terza armonica (n = 3) pendenza −1.12×10⁻⁵, intercetta 1.12×10⁻³, c_s = 366 m/s, Q = 1.24 mL/s**
